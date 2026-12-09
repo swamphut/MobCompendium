@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 5761 ===
--- generated: b907bfb61a45
+-- generated: 7e0e1abfae69
 NS.RegisterNamedMob(5761, {
     name = "Deviate Shambler",
     subtitle = "Bog beast · Deviate",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(5761, {
         { "Location", "Wailing Caverns" },
     },
     summary = [=[Deviate Shambler can be found in Wailing Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7948,
@@ -36,7 +35,7 @@ NS.RegisterNamedMob(5761, {
 -- === END: 5761 ===
 
 -- === ENTRY: 5055 ===
--- generated: 1df6ed45aed7
+-- generated: 4aac6d5995eb
 NS.RegisterNamedMob(5055, {
     name = "Deviate Lasher",
     subtitle = "Lasher · Deviate",
@@ -50,7 +49,6 @@ NS.RegisterNamedMob(5055, {
         { "Location", "Wailing Caverns" },
     },
     summary = [=[Deviate Lashers can be found in the Wailing Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7342,
@@ -92,7 +90,7 @@ NS.RegisterNamedMob(3637, {
 -- === END: 3637 ===
 
 -- === ENTRY: 3634 ===
--- generated: c0070d0dd121
+-- generated: 3bbaba07531f
 NS.RegisterNamedMob(3634, {
     name = "Deviate Stalker",
     subtitle = "Raptor · Deviate",
@@ -108,7 +106,6 @@ NS.RegisterNamedMob(3634, {
     summary = [=[
         Deviate Stalkers are raptors found outside the instanced portion of the Wailing Caverns. They roam around sneaking when not engaged in combat with players. This reduces their movement speed by 50% and makes them difficult to see except at close range.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22766,
@@ -174,7 +171,7 @@ NS.RegisterNamedMob(116786, {
 -- === END: 116786 ===
 
 -- === ENTRY: 3669 ===
--- generated: 05814fec691f
+-- generated: 8b681c61d0d6
 NS.RegisterNamedMob(3669, {
     name = "Lord Cobrahn",
     subtitle = "Night elf · Druids of the Fang",
@@ -189,7 +186,6 @@ NS.RegisterNamedMob(3669, {
         { "Status", "Deceased (lore) / Killable (WoW)" },
     },
     summary = [=[Lord Cobrahn (formerly known as Jarlaxla) is an elite night elf in the Wailing Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7965,
@@ -260,7 +256,7 @@ NS.RegisterNamedMob(3669, {
 -- === END: 3669 ===
 
 -- === ENTRY: 5053 ===
--- generated: d983dce81333
+-- generated: 1cdbded523d6
 NS.RegisterNamedMob(5053, {
     name = "Deviate Crocolisk",
     subtitle = "Crocolisk · Deviate",
@@ -277,7 +273,6 @@ NS.RegisterNamedMob(5053, {
     summary = [=[
         Deviate Crocolisks are crocolisks found in the Wailing Caverns. They are very easy to kill, being little more than a nuisance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -398,7 +393,7 @@ NS.RegisterNamedMob(5762, {
 -- === END: 5762 ===
 
 -- === ENTRY: 3633 ===
--- generated: fdde2c7f5907
+-- generated: 383ffce38528
 NS.RegisterNamedMob(3633, {
     name = "Deviate Slayer",
     subtitle = "Raptor · Deviate",
@@ -418,7 +413,6 @@ NS.RegisterNamedMob(3633, {
 
         While at Overgrowth, they were acting strangely due to the appearance of Azerite in the Wailing Caverns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7938,
@@ -443,7 +437,7 @@ NS.RegisterNamedMob(3633, {
 -- === END: 3633 ===
 
 -- === ENTRY: 5048 ===
--- generated: e3d430f74482
+-- generated: c4ce4a01e3ea
 NS.RegisterNamedMob(5048, {
     name = "Deviate Adder",
     subtitle = "Snake · Deviate",
@@ -462,7 +456,6 @@ NS.RegisterNamedMob(5048, {
 
         Adventurers seek them out for their Deviate Hides, which Nalpak uses to make leather goods. They also drop Deviate Scales and Perfect Deviate Scales of use to leatherworkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -520,7 +513,7 @@ NS.RegisterNamedMob(116788, {
 -- === END: 116788 ===
 
 -- === ENTRY: 5756 ===
--- generated: a2ef6d338940
+-- generated: 14a73ebbadd1
 NS.RegisterNamedMob(5756, {
     name = "Deviate Venomwing",
     subtitle = "Wind Serpent · Deviate",
@@ -536,7 +529,6 @@ NS.RegisterNamedMob(5756, {
     summary = [=[
         Deviate Venomwings are wind serpents that can be found in the Wailing Caverns. When Deviate Venomwing is tamed by a hunter it teaches Lightning Breath Rank 2. Lightning Breath Rank 2 will requires 5 training points to train your other pets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7951,
@@ -599,7 +591,7 @@ NS.RegisterNamedMob(116791, {
 -- === END: 116791 ===
 
 -- === ENTRY: 3673 ===
--- generated: 51640c428526
+-- generated: e80949bd2552
 NS.RegisterNamedMob(3673, {
     name = "Lord Serpentis",
     subtitle = "Night elf · Druids of the Fang",
@@ -614,7 +606,6 @@ NS.RegisterNamedMob(3673, {
         { "Status", "Deceased (lore) / Killable (WoW)" },
     },
     summary = [=[Lord Serpentis is a night elf located in the Wailing Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23381,
@@ -696,7 +687,7 @@ NS.RegisterNamedMob(116793, {
 -- === END: 116793 ===
 
 -- === ENTRY: 3674 ===
--- generated: 6729cfdd4fce
+-- generated: 60e6ce810dd2
 NS.RegisterNamedMob(3674, {
     name = "Skum",
     subtitle = "Thunder lizard",
@@ -710,7 +701,6 @@ NS.RegisterNamedMob(3674, {
         { "Status", "Killable" },
     },
     summary = [=[Skum is a thunder lizard boss in the Wailing Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6254,
@@ -799,7 +789,7 @@ NS.RegisterNamedMob(116792, {
 -- === END: 116792 ===
 
 -- === ENTRY: 5755 ===
--- generated: 98382fb7336b
+-- generated: 5bd8e17ebf5f
 NS.RegisterNamedMob(5755, {
     name = "Deviate Viper",
     subtitle = "Snake · Deviate",
@@ -813,7 +803,6 @@ NS.RegisterNamedMob(5755, {
         { "Location", "Wailing Caverns" },
     },
     summary = [=[Deviate Vipers are snakes that can be found in the Wailing Caverns. Their coloration is unique.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7947,
@@ -851,7 +840,7 @@ NS.RegisterNamedMob(3640, {
 -- === END: 3640 ===
 
 -- === ENTRY: 5775 ===
--- generated: 804c0a9ab532
+-- generated: 9568bfa54178
 NS.RegisterNamedMob(5775, {
     name = "Verdan the Everliving",
     subtitle = "Bog beast",
@@ -870,7 +859,6 @@ NS.RegisterNamedMob(5775, {
 
         The body of the bog beast is seen during the Wailing Critters scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8142,
@@ -902,7 +890,7 @@ NS.RegisterNamedMob(5775, {
 -- === END: 5775 ===
 
 -- === ENTRY: 3670 ===
--- generated: 43deb22c04ce
+-- generated: e459aaf14947
 NS.RegisterNamedMob(3670, {
     name = "Lord Pythas",
     subtitle = "Night elf · Druids of the Fang",
@@ -917,7 +905,6 @@ NS.RegisterNamedMob(3670, {
         { "Status", "Deceased (lore) / Killable (WoW)" },
     },
     summary = [=[Lord Pythas (formerly known as Aryn) is an elite night elf found in the Wailing Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11431,

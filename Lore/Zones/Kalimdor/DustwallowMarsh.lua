@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 114992 ===
--- generated: 6d2e691a9ac1
+-- generated: d42b0190000a
 NS.RegisterNamedMob(114992, {
     name = "Copper Arachnodrone",
     subtitle = "Mechanical spider",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(114992, {
     summary = [=[
         The Copper Arachnodrone is a mechanical spider found on Alcaz Island in Dustwallow Marsh. Hunters may tame it, after using an Electrified Key and bringing it below 30% hp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229769,
@@ -76,7 +75,7 @@ NS.RegisterNamedMob(2937, {
 -- === END: 2937 ===
 
 -- === ENTRY: 4357 ===
--- generated: 54ff99140c88
+-- generated: 7d6f8499f829
 NS.RegisterNamedMob(4357, {
     name = "Bloodfen Lashtail",
     subtitle = "Raptor",
@@ -90,7 +89,6 @@ NS.RegisterNamedMob(4357, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfen Lashtail can be found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dropped Weapon",
@@ -138,7 +136,7 @@ NS.RegisterNamedMob(5046, {
 -- === END: 5046 ===
 
 -- === ENTRY: 4414 ===
--- generated: a4f648fb4e42
+-- generated: d1a0c8e3aaaa
 NS.RegisterNamedMob(4414, {
     name = "Darkfang Venomspitter",
     subtitle = "Tarantula",
@@ -151,7 +149,6 @@ NS.RegisterNamedMob(4414, {
         { "Location", "Dustwallow Marsh" },
     },
     summary = [=[Darkfang Venomspitters are tarantulas found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7951,
@@ -165,7 +162,7 @@ NS.RegisterNamedMob(4414, {
 -- === END: 4414 ===
 
 -- === ENTRY: 4394 ===
--- generated: 16b3f706ce57
+-- generated: 06bde1afe218
 NS.RegisterNamedMob(4394, {
     name = "Bubbling Swamp Ooze",
     subtitle = "Ooze",
@@ -179,7 +176,6 @@ NS.RegisterNamedMob(4394, {
         { "Status", "Killable" },
     },
     summary = [=[Bubbling Swamp Oozes are oozes located at Beezil's Wreck in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43135,
@@ -193,7 +189,7 @@ NS.RegisterNamedMob(4394, {
 -- === END: 4394 ===
 
 -- === ENTRY: 45227 ===
--- generated: 0b148b41da14
+-- generated: c10a2bd5076d
 NS.RegisterNamedMob(45227, {
     name = "Darkmist Broodqueen",
     subtitle = "Spider",
@@ -207,7 +203,6 @@ NS.RegisterNamedMob(45227, {
         { "Status", "Killable" },
     },
     summary = [=[Darkmist Broodqueen is a giant spider located in the Darkmist Cavern of Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69964,
@@ -246,7 +241,7 @@ NS.RegisterNamedMob(50784, {
 -- === END: 50784 ===
 
 -- === ENTRY: 38006 ===
--- generated: fc7c5bcd59d7
+-- generated: 183f6e8458b4
 NS.RegisterNamedMob(38006, {
     name = "Crown Hoodlum",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -263,7 +258,6 @@ NS.RegisterNamedMob(38006, {
     summary = [=[
         Crown Hoodlums are Forsaken of the Crown Chemical Company found northeast of Theramore Isle and just east of Sentry Point in Dustwallow Marsh. They were originally guarding the Chemical Wagons nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70074,
@@ -308,7 +302,7 @@ NS.RegisterNamedMob(4412, {
 -- === END: 4412 ===
 
 -- === ENTRY: 50735 ===
--- generated: 579b38e0bce7
+-- generated: e53a534128a3
 NS.RegisterNamedMob(50735, {
     name = "Blinkeye the Rattler",
     subtitle = "Snake",
@@ -324,7 +318,6 @@ NS.RegisterNamedMob(50735, {
     summary = [=[
         Blinkeye the Rattler is a rare snake found to the northwest of Swamplight Manor in Dustwallow Marsh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7992,
@@ -338,7 +331,7 @@ NS.RegisterNamedMob(50735, {
 -- === END: 50735 ===
 
 -- === ENTRY: 4356 ===
--- generated: ef8e5f6088f4
+-- generated: 67228deccc7a
 NS.RegisterNamedMob(4356, {
     name = "Bloodfen Razormaw",
     subtitle = "Raptor",
@@ -351,7 +344,6 @@ NS.RegisterNamedMob(4356, {
         { "Location", "Dustwallow Marsh" },
     },
     summary = [=[Bloodfen Razormaws are raptors found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Infected Wound",
@@ -412,7 +404,7 @@ NS.RegisterNamedMob(14230, {
 -- === END: 14230 ===
 
 -- === ENTRY: 14236 ===
--- generated: 421505e7c9f1
+-- generated: 4c35ba2cb77b
 NS.RegisterNamedMob(14236, {
     name = "Lord Angler",
     subtitle = "Makrura · Muckshell",
@@ -427,7 +419,6 @@ NS.RegisterNamedMob(14236, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Angler can be found in Tidefury Cove in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13496,
@@ -449,7 +440,7 @@ NS.RegisterNamedMob(14236, {
 -- === END: 14236 ===
 
 -- === ENTRY: 4339 ===
--- generated: fc3593d6273f
+-- generated: 95ea225dbbaa
 NS.RegisterNamedMob(4339, {
     name = "Brimgore",
     subtitle = "Black drake · Black dragonflight",
@@ -464,7 +455,6 @@ NS.RegisterNamedMob(4339, {
         { "Status", "Killable" },
     },
     summary = [=[Brimgore is a rare black drake found in the Dragonmurk in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8873,
@@ -482,7 +472,7 @@ NS.RegisterNamedMob(4339, {
 -- === END: 4339 ===
 
 -- === ENTRY: 4341 ===
--- generated: f735a5d9a2e3
+-- generated: 9dc94a3772bc
 NS.RegisterNamedMob(4341, {
     name = "Drywallow Crocolisk",
     subtitle = "Crocolisk",
@@ -496,7 +486,6 @@ NS.RegisterNamedMob(4341, {
         { "Status", "Killable" },
     },
     summary = [=[Drywallow Crocolisks are crocolisks found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -510,7 +499,7 @@ NS.RegisterNamedMob(4341, {
 -- === END: 4341 ===
 
 -- === ENTRY: 115477 ===
--- generated: 72f2b8df30ee
+-- generated: 222433db61a1
 NS.RegisterNamedMob(115477, {
     name = "Drudge Supervisor",
     subtitle = "Gnome",
@@ -524,7 +513,6 @@ NS.RegisterNamedMob(115477, {
         { "Status", "Killable" },
     },
     summary = [=[Drudge Supervisors are gnomes found on Alcaz Island in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229809,
@@ -538,7 +526,7 @@ NS.RegisterNamedMob(115477, {
 -- === END: 115477 ===
 
 -- === ENTRY: 4376 ===
--- generated: 1035aa3f7b9b
+-- generated: 92988d99476d
 NS.RegisterNamedMob(4376, {
     name = "Darkmist Spider",
     subtitle = "Spider",
@@ -552,7 +540,6 @@ NS.RegisterNamedMob(4376, {
         { "Status", "Killable" },
     },
     summary = [=[Darkmist Spiders are spiders found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69964,
@@ -573,7 +560,7 @@ NS.RegisterNamedMob(4376, {
 -- === END: 4376 ===
 
 -- === ENTRY: 23590 ===
--- generated: e46e6b5197b3
+-- generated: 7aff64b5b64d
 NS.RegisterNamedMob(23590, {
     name = "Defias Conjuror",
     subtitle = "Human · Defias Brotherhood",
@@ -588,7 +575,6 @@ NS.RegisterNamedMob(23590, {
         { "Status", "Killable" },
     },
     summary = [=[Defias Conjurors are humans located in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -602,7 +588,7 @@ NS.RegisterNamedMob(23590, {
 -- === END: 23590 ===
 
 -- === ENTRY: 14232 ===
--- generated: 932501c55088
+-- generated: 3b7c41088758
 NS.RegisterNamedMob(14232, {
     name = "Dart",
     subtitle = "Raptor",
@@ -616,7 +602,6 @@ NS.RegisterNamedMob(14232, {
         { "Status", "Killable" },
     },
     summary = [=[Dart is a rare raptor located in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3147,
@@ -634,7 +619,7 @@ NS.RegisterNamedMob(14232, {
 -- === END: 14232 ===
 
 -- === ENTRY: 4379 ===
--- generated: 57ca3883fa8b
+-- generated: 78554c6d8d70
 NS.RegisterNamedMob(4379, {
     name = "Darkmist Silkspinner",
     subtitle = "Spider",
@@ -647,7 +632,6 @@ NS.RegisterNamedMob(4379, {
         { "Location", "Dustwallow Marsh" },
     },
     summary = [=[Darkmist Silkspinners are spiders found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -692,7 +676,7 @@ NS.RegisterNamedMob(4343, {
 -- === END: 4343 ===
 
 -- === ENTRY: 23591 ===
--- generated: 43572154d46c
+-- generated: 1f20c27a895b
 NS.RegisterNamedMob(23591, {
     name = "Defias Diver",
     subtitle = "Human · Defias Brotherhood",
@@ -709,7 +693,6 @@ NS.RegisterNamedMob(23591, {
     summary = [=[
         The Defias Diver is found swimming underwater between Alcaz Island and Dreadmurk Shore of Dustwallow Marsh, but can also fight on land.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spear Throw",
@@ -724,7 +707,7 @@ NS.RegisterNamedMob(23591, {
 -- === END: 23591 ===
 
 -- === ENTRY: 4390 ===
--- generated: 62ce80ca9082
+-- generated: e53b877727fb
 NS.RegisterNamedMob(4390, {
     name = "Elder Murk Thresher",
     subtitle = "Threshadon",
@@ -738,7 +721,6 @@ NS.RegisterNamedMob(4390, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Murk Threshers are threshadons found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -757,7 +739,7 @@ NS.RegisterNamedMob(4390, {
 -- === END: 4390 ===
 
 -- === ENTRY: 4378 ===
--- generated: 6918b33dc1b5
+-- generated: 326002b99266
 NS.RegisterNamedMob(4378, {
     name = "Darkmist Recluse",
     subtitle = "Spider",
@@ -771,7 +753,6 @@ NS.RegisterNamedMob(4378, {
         { "Status", "Killable" },
     },
     summary = [=[Darkmist Recluses are spiders found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43133,
@@ -792,7 +773,7 @@ NS.RegisterNamedMob(4378, {
 -- === END: 4378 ===
 
 -- === ENTRY: 10321 ===
--- generated: 7ce09f665cd3
+-- generated: 0a0307b72efe
 NS.RegisterNamedMob(10321, {
     name = "Emberstrife",
     subtitle = "Black drake · Black dragonflight",
@@ -811,7 +792,6 @@ NS.RegisterNamedMob(10321, {
 
         Only a few dragonspawn pass his tests and only the strongest of them are allowed entry into the lair of the brood mother. Many trials must be passed and the key to enter ceremoniously enchanted by General Drakkisath himself.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -848,7 +828,7 @@ NS.RegisterNamedMob(10321, {
 -- === END: 10321 ===
 
 -- === ENTRY: 4345 ===
--- generated: db8b955c51a8
+-- generated: 9f72ee4e4f3c
 NS.RegisterNamedMob(4345, {
     name = "Drywallow Daggermaw",
     subtitle = "Crocolisk",
@@ -862,7 +842,6 @@ NS.RegisterNamedMob(4345, {
         { "Status", "Killable" },
     },
     summary = [=[Drywallow Daggermaws are crocolisks found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -876,7 +855,7 @@ NS.RegisterNamedMob(4345, {
 -- === END: 4345 ===
 
 -- === ENTRY: 4331 ===
--- generated: d34b19d7fd18
+-- generated: 08c1ed31db23
 NS.RegisterNamedMob(4331, {
     name = "Firemane Ash Tail",
     subtitle = "Black dragonspawn · Firemane",
@@ -891,7 +870,6 @@ NS.RegisterNamedMob(4331, {
         { "Status", "Killable" },
     },
     summary = [=[Firemane Ash Tails are black dragonspawn found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11969,
@@ -916,7 +894,7 @@ NS.RegisterNamedMob(4331, {
 -- === END: 4331 ===
 
 -- === ENTRY: 115459 ===
--- generated: d112b25458fe
+-- generated: bf379255d8a6
 NS.RegisterNamedMob(115459, {
     name = "Festering Assistant",
     subtitle = "Gnome",
@@ -930,7 +908,6 @@ NS.RegisterNamedMob(115459, {
         { "Status", "Killable" },
     },
     summary = [=[Festering Assistants are gnomes found on Alcaz Island in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229802,
@@ -946,7 +923,7 @@ NS.RegisterNamedMob(115459, {
 -- === END: 115459 ===
 
 -- === ENTRY: 4841 ===
--- generated: f3099be80cd0
+-- generated: d83aace3cd3d
 NS.RegisterNamedMob(4841, {
     name = "Deadmire",
     subtitle = "Crocolisk",
@@ -962,7 +939,6 @@ NS.RegisterNamedMob(4841, {
     summary = [=[
         Deadmire is a crocolisk found roaming a limited area to the east of Tabetha's Farm in southern Dustwallow Marsh. Melor Stonehoof in Thunder Bluff wants Deadmire killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -985,7 +961,7 @@ NS.RegisterNamedMob(4841, {
 -- === END: 4841 ===
 
 -- === ENTRY: 4334 ===
--- generated: 24a11a09a0c3
+-- generated: a26e6e03d963
 NS.RegisterNamedMob(4334, {
     name = "Firemane Flamecaller",
     subtitle = "Black dragonspawn · Firemane",
@@ -1002,7 +978,6 @@ NS.RegisterNamedMob(4334, {
     summary = [=[
         Firemane Flamecallers are black dragonspawn found in Dustwallow Marsh, notably around Onyxia's Lair entrance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18968,
@@ -1034,7 +1009,7 @@ NS.RegisterNamedMob(4334, {
 -- === END: 4334 ===
 
 -- === ENTRY: 4380 ===
--- generated: 3159113271bb
+-- generated: 4a5ed8a68cc2
 NS.RegisterNamedMob(4380, {
     name = "Darkmist Widow",
     subtitle = "Spider",
@@ -1048,7 +1023,6 @@ NS.RegisterNamedMob(4380, {
         { "Status", "Killable" },
     },
     summary = [=[Darkmist Widow is a rare spider in Dustwallow Marsh, found outside the Darkmist Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1066,7 +1040,7 @@ NS.RegisterNamedMob(4380, {
 -- === END: 4380 ===
 
 -- === ENTRY: 23589 ===
--- generated: 3aee76d8146e
+-- generated: 531e0f2750f9
 NS.RegisterNamedMob(23589, {
     name = "Defias Rummager",
     subtitle = "Defias Brotherhood",
@@ -1079,7 +1053,6 @@ NS.RegisterNamedMob(23589, {
         { "Status", "Killable" },
     },
     summary = [=[Defias Rummagers are humans and goblins located in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38557,
@@ -1093,7 +1066,7 @@ NS.RegisterNamedMob(23589, {
 -- === END: 23589 ===
 
 -- === ENTRY: 23637 ===
--- generated: f7a76dcc254a
+-- generated: 05a4e5fd87e3
 NS.RegisterNamedMob(23637, {
     name = "Deserter Lieutenant",
     subtitle = "Human",
@@ -1108,7 +1081,6 @@ NS.RegisterNamedMob(23637, {
     summary = [=[
         Theramore Deserter is a human that was once a lieutenant within the Theramore Guard. They deserted their positions and attack anyone they see fit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -1124,7 +1096,7 @@ NS.RegisterNamedMob(23637, {
 -- === END: 23637 ===
 
 -- === ENTRY: 14231 ===
--- generated: 4d5d735c903e
+-- generated: 356e9e6ca256
 NS.RegisterNamedMob(14231, {
     name = "Drogoth the Roamer",
     subtitle = "Bog beast",
@@ -1138,7 +1110,6 @@ NS.RegisterNamedMob(14231, {
         { "Status", "Killable" },
     },
     summary = [=[Drogoth the Roamer is a rare bog beast found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81146,
@@ -1156,7 +1127,7 @@ NS.RegisterNamedMob(14231, {
 -- === END: 14231 ===
 
 -- === ENTRY: 14234 ===
--- generated: d365be931d18
+-- generated: 6e713fa4e379
 NS.RegisterNamedMob(14234, {
     name = "Hayoc",
     subtitle = "Wind serpent",
@@ -1170,7 +1141,6 @@ NS.RegisterNamedMob(14234, {
         { "Status", "Killable" },
     },
     summary = [=[Hayoc is a rare wind serpent found at the Quagmire in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21059,
@@ -1189,7 +1159,7 @@ NS.RegisterNamedMob(14234, {
 -- === END: 14234 ===
 
 -- === ENTRY: 4329 ===
--- generated: b3393b3daccc
+-- generated: 907540362799
 NS.RegisterNamedMob(4329, {
     name = "Firemane Scout",
     subtitle = "Black dragonspawn · Firemane",
@@ -1204,7 +1174,6 @@ NS.RegisterNamedMob(4329, {
         { "Status", "Killable" },
     },
     summary = [=[Firemane Scouts are black dragonspawn found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18968,
@@ -1228,7 +1197,7 @@ NS.RegisterNamedMob(4329, {
 -- === END: 4329 ===
 
 -- === ENTRY: 4328 ===
--- generated: f9ba7404f49a
+-- generated: ec07038a6b17
 NS.RegisterNamedMob(4328, {
     name = "Firemane Scalebane",
     subtitle = "Black dragonspawn · Firemane, Black dragonflight",
@@ -1245,7 +1214,6 @@ NS.RegisterNamedMob(4328, {
     summary = [=[
         Firemane Scalebanes are black dragonspawn found in Dustwallow Marsh and at the entrance of Onyxia's Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18968,
@@ -1330,7 +1298,7 @@ NS.RegisterNamedMob(23979, {
 -- === END: 23979 ===
 
 -- === ENTRY: 15591 ===
--- generated: a34d5fb2d947
+-- generated: c8a1718f0a09
 NS.RegisterNamedMob(15591, {
     name = "Hardened Defense Turret",
     subtitle = "Cannon",
@@ -1343,7 +1311,6 @@ NS.RegisterNamedMob(15591, {
         { "Location", "Alcaz Island, Dustwallow Marsh" },
     },
     summary = [=[Hardened Defense Turret are cannons found on Alcaz Island in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229701,
@@ -1357,7 +1324,7 @@ NS.RegisterNamedMob(15591, {
 -- === END: 15591 ===
 
 -- === ENTRY: 50957 ===
--- generated: efb86a7fdb87
+-- generated: 8b716e147aea
 NS.RegisterNamedMob(50957, {
     name = "Hugeclaw",
     subtitle = "Deepsea crab",
@@ -1371,7 +1338,6 @@ NS.RegisterNamedMob(50957, {
         { "Status", "Killable" },
     },
     summary = [=[Hugeclaw is a rare deepsea crab found on one of the islands in Dustwallow Bay in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79175,
@@ -1444,7 +1410,7 @@ NS.RegisterNamedMob(24133, {
 -- === END: 24133 ===
 
 -- === ENTRY: 23714 ===
--- generated: 52e490d9319a
+-- generated: e65da531d6b6
 NS.RegisterNamedMob(23714, {
     name = "Grimtotem Elder",
     subtitle = "Tauren · Shaman",
@@ -1459,7 +1425,6 @@ NS.RegisterNamedMob(23714, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Elders are tauren found in Blackhoof Village in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11986,
@@ -1485,7 +1450,7 @@ NS.RegisterNamedMob(23714, {
 -- === END: 23714 ===
 
 -- === ENTRY: 114991 ===
--- generated: 7690dfc56a41
+-- generated: ff49249d7219
 NS.RegisterNamedMob(114991, {
     name = "Golden Arachnodrone",
     subtitle = "Mechanical spider",
@@ -1500,7 +1465,6 @@ NS.RegisterNamedMob(114991, {
     summary = [=[
         The Golden Arachnodrone is a mechanical spider found on Alcaz Island in Dustwallow Marsh. Hunters may tame it, after using an Electrified Key and bringing it below 30% hp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229770,
@@ -1529,7 +1493,7 @@ NS.RegisterNamedMob(114991, {
 -- === END: 114991 ===
 
 -- === ENTRY: 5045 ===
--- generated: 36b501cd8421
+-- generated: 93a9a31aa1e3
 NS.RegisterNamedMob(5045, {
     name = "Private Hallan",
     subtitle = "Human · Theramore Guard",
@@ -1546,7 +1510,6 @@ NS.RegisterNamedMob(5045, {
     summary = [=[
         Private Hallan is a human who accompanied Lieutenant Caldwell to deal with Paval Reethe. She shot him but in turn, the whole Theramore group was killed by the Horde adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7105,
@@ -1560,7 +1523,7 @@ NS.RegisterNamedMob(5045, {
 -- === END: 5045 ===
 
 -- === ENTRY: 199740 ===
--- generated: a0de16712666
+-- generated: 2f1cd3cd69ce
 NS.RegisterNamedMob(199740, {
     name = "Turi Flickerflame",
     subtitle = "Gnome · Sullied Banner, Kirin Tor",
@@ -1580,7 +1543,6 @@ NS.RegisterNamedMob(199740, {
 
         After Dalaran was destroyed, Turi answered Aethas Sunreaver's call for aid in cleansing its ruins. However, the arcane energy emitted from city's ruins interfered with long-range teleportation, causing her to be trapped within her portal. She was eventually freed by an adventurer, after which she moved to Aethas' camp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382143,
@@ -1633,7 +1595,7 @@ NS.RegisterNamedMob(199740, {
 -- === END: 199740 ===
 
 -- === ENTRY: 23593 ===
--- generated: 4cda81fb6fb7
+-- generated: d26892f6c83f
 NS.RegisterNamedMob(23593, {
     name = "Grimtotem Spirit-Shifter",
     subtitle = "Tauren · Grimtotem tribe",
@@ -1648,7 +1610,6 @@ NS.RegisterNamedMob(23593, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Spirit-Shifters are tauren located in Dustwallow Marsh. They summon spirit wolves.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11824,
@@ -1667,7 +1628,7 @@ NS.RegisterNamedMob(23593, {
 -- === END: 23593 ===
 
 -- === ENTRY: 23873 ===
--- generated: 6d30aed5677f
+-- generated: 4ea0c9c1be40
 NS.RegisterNamedMob(23873, {
     name = "Goreclaw the Ravenous",
     subtitle = "Raptor",
@@ -1681,7 +1642,6 @@ NS.RegisterNamedMob(23873, {
         { "Status", "Killable" },
     },
     summary = [=[Goreclaw the Ravenous is a raptor in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -1704,7 +1664,7 @@ NS.RegisterNamedMob(23873, {
 -- === END: 23873 ===
 
 -- === ENTRY: 23595 ===
--- generated: 4e8a0a39649b
+-- generated: e4d9b8dbe515
 NS.RegisterNamedMob(23595, {
     name = "Grimtotem Earthbinder",
     subtitle = "Tauren · Grimtotem tribe",
@@ -1719,7 +1679,6 @@ NS.RegisterNamedMob(23595, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Earthbinders are tauren located in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15786,
@@ -1739,7 +1698,7 @@ NS.RegisterNamedMob(23595, {
 -- === END: 23595 ===
 
 -- === ENTRY: 4415 ===
--- generated: 9d1c13c3b8bc
+-- generated: b910e69083ea
 NS.RegisterNamedMob(4415, {
     name = "Giant Darkfang Spider",
     subtitle = "Tarantula",
@@ -1752,7 +1711,6 @@ NS.RegisterNamedMob(4415, {
         { "Location", "Dustwallow Marsh" },
     },
     summary = [=[Giant Darkfang Spiders are tarantulas found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1766,7 +1724,7 @@ NS.RegisterNamedMob(4415, {
 -- === END: 4415 ===
 
 -- === ENTRY: 23592 ===
--- generated: eb9b930a3a91
+-- generated: 80339a8ab88a
 NS.RegisterNamedMob(23592, {
     name = "Grimtotem Breaker",
     subtitle = "Tauren · Grimtotem tribe",
@@ -1781,7 +1739,6 @@ NS.RegisterNamedMob(23592, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Breakers are tauren of the Grimtotem tribe found in northern Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bone Breaker",
@@ -1798,7 +1755,7 @@ NS.RegisterNamedMob(23592, {
 -- === END: 23592 ===
 
 -- === ENTRY: 23594 ===
--- generated: 20563e173319
+-- generated: 2ef36eb1aa5a
 NS.RegisterNamedMob(23594, {
     name = "Grimtotem Destroyer",
     subtitle = "Tauren · Grimtotem tribe",
@@ -1813,7 +1770,6 @@ NS.RegisterNamedMob(23594, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Destroyers are tauren fighting Theramore Highway Guards in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11876,
@@ -1831,7 +1787,7 @@ NS.RegisterNamedMob(23594, {
 -- === END: 23594 ===
 
 -- === ENTRY: 50342 ===
--- generated: feb5e23f4e55
+-- generated: c2728f3979df
 NS.RegisterNamedMob(50342, {
     name = "Heronis",
     subtitle = "Eagle",
@@ -1845,7 +1801,6 @@ NS.RegisterNamedMob(50342, {
         { "Status", "Killable" },
     },
     summary = [=[Heronis is a rare eagle found just to the east of Brackenwall Village in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30285,
@@ -1864,7 +1819,7 @@ NS.RegisterNamedMob(50342, {
 -- === END: 50342 ===
 
 -- === ENTRY: 4346 ===
--- generated: b04f4b6bd463
+-- generated: ce2e17404419
 NS.RegisterNamedMob(4346, {
     name = "Noxious Flayer",
     subtitle = "Wind serpent",
@@ -1878,7 +1833,6 @@ NS.RegisterNamedMob(4346, {
         { "Status", "Killable" },
     },
     summary = [=[Noxious Flayers are wind serpents located in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43132,
@@ -1927,7 +1881,7 @@ NS.RegisterNamedMob(23679, {
 -- === END: 23679 ===
 
 -- === ENTRY: 23701 ===
--- generated: 5850b9c8f877
+-- generated: 735a5b78b2b6
 NS.RegisterNamedMob(23701, {
     name = "Mirefin Ambusher",
     subtitle = "Murloc · Mirefin tribe",
@@ -1944,7 +1898,6 @@ NS.RegisterNamedMob(23701, {
     summary = [=[
         Mirefin Ambusher are murlocs found in northeastern Dustwallow Marsh during the quest Recover the Cargo!. They are part of the Mirefin tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9462,
@@ -1958,7 +1911,7 @@ NS.RegisterNamedMob(23701, {
 -- === END: 23701 ===
 
 -- === ENTRY: 4404 ===
--- generated: a3f404816864
+-- generated: 77d5902a49a5
 NS.RegisterNamedMob(4404, {
     name = "Muckshell Scrabbler",
     subtitle = "Makrura · Muckshell",
@@ -1972,7 +1925,6 @@ NS.RegisterNamedMob(4404, {
         { "Location", "Tidefury Cove, Dustwallow Marsh" },
     },
     summary = [=[Muckshell Scrabblers are makrura found in Tidefury Cove in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8005,
@@ -1995,7 +1947,7 @@ NS.RegisterNamedMob(4404, {
 -- === END: 4404 ===
 
 -- === ENTRY: 4363 ===
--- generated: 013a90b7e112
+-- generated: f8249485ca93
 NS.RegisterNamedMob(4363, {
     name = "Mirefin Oracle",
     subtitle = "Murloc · Mirefin tribe",
@@ -2012,7 +1964,6 @@ NS.RegisterNamedMob(4363, {
     summary = [=[
         Mirefin Oracles are murlocs found in northeastern Dustwallow Marsh. They are part of the Mirefin tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12550,
@@ -2057,7 +2008,7 @@ NS.RegisterNamedMob(4363, {
 -- === END: 4363 ===
 
 -- === ENTRY: 4361 ===
--- generated: 457dcde0028c
+-- generated: 155a30fa7334
 NS.RegisterNamedMob(4361, {
     name = "Mirefin Muckdweller",
     subtitle = "Murloc · Mirefin tribe",
@@ -2074,7 +2025,6 @@ NS.RegisterNamedMob(4361, {
     summary = [=[
         Mirefin Muckdwellers are murlocs found in northeastern Dustwallow Marsh. They are part of the Mirefin tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6278,
@@ -2097,7 +2047,7 @@ NS.RegisterNamedMob(4361, {
 -- === END: 4361 ===
 
 -- === ENTRY: 4389 ===
--- generated: 5a5c7af8e0e4
+-- generated: bc22dc016bea
 NS.RegisterNamedMob(4389, {
     name = "Murk Thresher",
     subtitle = "Threshadon",
@@ -2111,7 +2061,6 @@ NS.RegisterNamedMob(4389, {
         { "Status", "Killable" },
     },
     summary = [=[Murk Threshers are threshadons found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -2125,7 +2074,7 @@ NS.RegisterNamedMob(4389, {
 -- === END: 4389 ===
 
 -- === ENTRY: 115479 ===
--- generated: 3bd2dbf3c7ee
+-- generated: 4f99b4fa7db6
 NS.RegisterNamedMob(115479, {
     name = "Model GU-4RD-3R",
     subtitle = "Mechanical wolf",
@@ -2138,7 +2087,6 @@ NS.RegisterNamedMob(115479, {
         { "Location", "Alcaz Island, Dustwallow Marsh" },
     },
     summary = [=[The Model GU-4RD-3R is a mechanical wolf found on Alcaz Island in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229821,
@@ -2157,7 +2105,7 @@ NS.RegisterNamedMob(115479, {
 -- === END: 115479 ===
 
 -- === ENTRY: 4344 ===
--- generated: 53412d93ebd3
+-- generated: 73821dabf031
 NS.RegisterNamedMob(4344, {
     name = "Mottled Drywallow Crocolisk",
     subtitle = "Crocolisk",
@@ -2170,7 +2118,6 @@ NS.RegisterNamedMob(4344, {
         { "Location", "Dustwallow Marsh" },
     },
     summary = [=[Mottled Drywallow Crocolisks can be found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Jagged Tooth Snap",
@@ -2209,7 +2156,7 @@ NS.RegisterNamedMob(4397, {
 -- === END: 4397 ===
 
 -- === ENTRY: 199739 ===
--- generated: 735777b817e6
+-- generated: e57f5dab6f74
 NS.RegisterNamedMob(199739, {
     name = "Militant Arcanist",
     subtitle = "Human · Sullied Banner",
@@ -2226,7 +2173,6 @@ NS.RegisterNamedMob(199739, {
     summary = [=[
         Militant Arcanists are human mages located in Theramore Isle in Dustwallow Marsh. After being pacified, they become captured.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389583,
@@ -2262,7 +2208,7 @@ NS.RegisterNamedMob(199739, {
 -- === END: 199739 ===
 
 -- === ENTRY: 4362 ===
--- generated: a313ef1fb152
+-- generated: d38a2015011d
 NS.RegisterNamedMob(4362, {
     name = "Mirefin Coastrunner",
     subtitle = "Murloc · Mirefin tribe",
@@ -2279,7 +2225,6 @@ NS.RegisterNamedMob(4362, {
     summary = [=[
         Mirefin Coastrunners are murlocs found in northeastern Dustwallow Marsh. They are part of the Mirefin tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37998,
@@ -2308,7 +2253,7 @@ NS.RegisterNamedMob(4362, {
 -- === END: 4362 ===
 
 -- === ENTRY: 4401 ===
--- generated: dcfd02ce035c
+-- generated: 4b659b1af163
 NS.RegisterNamedMob(4401, {
     name = "Muckshell Clacker",
     subtitle = "Makrura · Muckshell",
@@ -2322,7 +2267,6 @@ NS.RegisterNamedMob(4401, {
         { "Location", "Tidefury Cove, Dustwallow Marsh" },
     },
     summary = [=[Muckshell Clackers can be found in Tidefury Cove in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -2340,7 +2284,7 @@ NS.RegisterNamedMob(4401, {
 -- === END: 4401 ===
 
 -- === ENTRY: 4347 ===
--- generated: ee07845c6ee7
+-- generated: ee369be9302b
 NS.RegisterNamedMob(4347, {
     name = "Noxious Reaver",
     subtitle = "Wind serpent",
@@ -2354,7 +2298,6 @@ NS.RegisterNamedMob(4347, {
         { "Status", "Killable" },
     },
     summary = [=[Noxious Reavers are wind serpents located in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2373,7 +2316,7 @@ NS.RegisterNamedMob(4347, {
 -- === END: 4347 ===
 
 -- === ENTRY: 4348 ===
--- generated: e178d7a293e5
+-- generated: c65d43bf81f3
 NS.RegisterNamedMob(4348, {
     name = "Noxious Shredder",
     subtitle = "Wind serpent",
@@ -2387,7 +2330,6 @@ NS.RegisterNamedMob(4348, {
         { "Status", "Killable" },
     },
     summary = [=[Noxious Shredders are wind serpents found in central Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2434,7 +2376,7 @@ NS.RegisterNamedMob(4402, {
 -- === END: 4402 ===
 
 -- === ENTRY: 4359 ===
--- generated: da0069eeb630
+-- generated: ab75937296a6
 NS.RegisterNamedMob(4359, {
     name = "Mirefin Murloc",
     subtitle = "Murloc · Mirefin tribe",
@@ -2451,7 +2393,6 @@ NS.RegisterNamedMob(4359, {
     summary = [=[
         Mirefin Murlocs are murlocs found in northeastern Dustwallow Marsh. They are part of the Mirefin tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8656,
@@ -2535,7 +2476,7 @@ NS.RegisterNamedMob(4403, {
 -- === END: 4403 ===
 
 -- === ENTRY: 4324 ===
--- generated: e127d18d27ad
+-- generated: 138df229b18a
 NS.RegisterNamedMob(4324, {
     name = "Searing Whelp",
     subtitle = "Black whelp · Black dragonflight",
@@ -2550,7 +2491,6 @@ NS.RegisterNamedMob(4324, {
         { "Status", "Killable" },
     },
     summary = [=[Searing Whelps are black whelps found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11021,
@@ -2572,7 +2512,7 @@ NS.RegisterNamedMob(4324, {
 -- === END: 4324 ===
 
 -- === ENTRY: 14235 ===
--- generated: df18f923b557
+-- generated: f00bf7695d0f
 NS.RegisterNamedMob(14235, {
     name = "The Rot",
     subtitle = "Ooze",
@@ -2586,7 +2526,6 @@ NS.RegisterNamedMob(14235, {
         { "Status", "Killable" },
     },
     summary = [=[The Rot is a rare ooze found at Beezil's Wreck in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -2611,7 +2550,7 @@ NS.RegisterNamedMob(14235, {
 -- === END: 14235 ===
 
 -- === ENTRY: 15553 ===
--- generated: 5ec8e5b5d7e9
+-- generated: debe3d2595f5
 NS.RegisterNamedMob(15553, {
     name = "Security Bot",
     subtitle = "Steam armor",
@@ -2624,7 +2563,6 @@ NS.RegisterNamedMob(15553, {
         { "Location", "Alcaz Island, Dustwallow Marsh" },
     },
     summary = [=[Security Bots are steam armors found on Alcaz Island in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229770,
@@ -2643,7 +2581,7 @@ NS.RegisterNamedMob(15553, {
 -- === END: 15553 ===
 
 -- === ENTRY: 23555 ===
--- generated: 01d6f9c91322
+-- generated: 30c053360aec
 NS.RegisterNamedMob(23555, {
     name = "Risen Husk",
     subtitle = "Zombie",
@@ -2659,7 +2597,6 @@ NS.RegisterNamedMob(23555, {
     summary = [=[
         Risen Husks are zombies that can be found at Witch Hill in Dustwallow Marsh. Upon being killed, a Restless Apparition will spawn for a couple of seconds before disappearing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37933,
@@ -2679,7 +2616,7 @@ NS.RegisterNamedMob(23555, {
 -- === END: 23555 ===
 
 -- === ENTRY: 14233 ===
--- generated: e66cd3b8d210
+-- generated: 665d6286bc90
 NS.RegisterNamedMob(14233, {
     name = "Ripscale",
     subtitle = "Crocolisk",
@@ -2693,7 +2630,6 @@ NS.RegisterNamedMob(14233, {
         { "Status", "Killable" },
     },
     summary = [=[Ripscale is a rare crocolisk in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7367,
@@ -2714,7 +2650,7 @@ NS.RegisterNamedMob(14233, {
 -- === END: 14233 ===
 
 -- === ENTRY: 23789 ===
--- generated: 798d30b08f5d
+-- generated: dbbe5989633c
 NS.RegisterNamedMob(23789, {
     name = "Smolderwing",
     subtitle = "Black drake · Black dragonflight",
@@ -2731,7 +2667,6 @@ NS.RegisterNamedMob(23789, {
     summary = [=[
         Smolderwing is a black drake, Brogg wish adventurers to slay the drake because of revenge due the slaughter the black dragonflight done to the Stonemaul clan. He comes forth when the adventurer places the Stonemaul Banner down in front of Onyxia's Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42433,
@@ -2756,7 +2691,7 @@ NS.RegisterNamedMob(23789, {
 -- === END: 23789 ===
 
 -- === ENTRY: 50945 ===
--- generated: 13e046ca1aa1
+-- generated: 2283cd1f07aa
 NS.RegisterNamedMob(50945, {
     name = "Scruff",
     subtitle = "Boar",
@@ -2769,7 +2704,6 @@ NS.RegisterNamedMob(50945, {
         { "Location", "Dustwallow Marsh" },
     },
     summary = [=[Scruff is a rare boar found wandering just north of Shady Rest Inn in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44530,
@@ -2783,7 +2717,7 @@ NS.RegisterNamedMob(50945, {
 -- === END: 50945 ===
 
 -- === ENTRY: 4323 ===
--- generated: b0d1a3672046
+-- generated: 7886a2c6df9c
 NS.RegisterNamedMob(4323, {
     name = "Searing Hatchling",
     subtitle = "Black whelp · Black dragonflight",
@@ -2798,7 +2732,6 @@ NS.RegisterNamedMob(4323, {
         { "Status", "Killable" },
     },
     summary = [=[Searing Hatchlings are black whelps found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11985,
@@ -2820,7 +2753,7 @@ NS.RegisterNamedMob(4323, {
 -- === END: 4323 ===
 
 -- === ENTRY: 50764 ===
--- generated: b61a8aa026f0
+-- generated: 36cd7c8796f8
 NS.RegisterNamedMob(50764, {
     name = "Paraliss",
     subtitle = "Bone spider",
@@ -2834,7 +2767,6 @@ NS.RegisterNamedMob(50764, {
         { "Status", "Killable" },
     },
     summary = [=[Paraliss is a rare bone spider found just to the west of Mudsprocket in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2853,7 +2785,7 @@ NS.RegisterNamedMob(50764, {
 -- === END: 50764 ===
 
 -- === ENTRY: 51069 ===
--- generated: d9964bc8c8f2
+-- generated: 74f152aa23f0
 NS.RegisterNamedMob(51069, {
     name = "Scintillex",
     subtitle = "Shale Spider",
@@ -2867,7 +2799,6 @@ NS.RegisterNamedMob(51069, {
         { "Status", "Killable" },
     },
     summary = [=[Scintillex is a rare shale spider found inside Emberstrife's Den in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86570,
@@ -2886,7 +2817,7 @@ NS.RegisterNamedMob(51069, {
 -- === END: 51069 ===
 
 -- === ENTRY: 114993 ===
--- generated: 0addff423604
+-- generated: 5370afd030b3
 NS.RegisterNamedMob(114993, {
     name = "Silver Arachnodrone",
     subtitle = "Mechanical spider",
@@ -2901,7 +2832,6 @@ NS.RegisterNamedMob(114993, {
     summary = [=[
         The Silver Arachnodrone is a mechanical spider found on Alcaz Island in Dustwallow Marsh. Hunters may tame it, after using an Electrified Key and bringing it below 30% hp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229768,
@@ -2941,7 +2871,7 @@ NS.RegisterNamedMob(23687, {
 -- === END: 23687 ===
 
 -- === ENTRY: 14237 ===
--- generated: 3214a61b22c8
+-- generated: f4babfc71ec7
 NS.RegisterNamedMob(14237, {
     name = "Oozeworm",
     subtitle = "Rock borer",
@@ -2955,7 +2885,6 @@ NS.RegisterNamedMob(14237, {
         { "Status", "Killable" },
     },
     summary = [=[Oozeworm is a rare rock borer found in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66954,
@@ -3026,7 +2955,7 @@ NS.RegisterNamedMob(51061, {
 -- === END: 51061 ===
 
 -- === ENTRY: 50875 ===
--- generated: 25ac22628bc6
+-- generated: 404ca45bf22b
 NS.RegisterNamedMob(50875, {
     name = "Nychus",
     subtitle = "Raptor",
@@ -3040,7 +2969,6 @@ NS.RegisterNamedMob(50875, {
         { "Status", "Killable" },
     },
     summary = [=[Nychus is a rare raptor found in the Dragonmurk in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -3054,7 +2982,7 @@ NS.RegisterNamedMob(50875, {
 -- === END: 50875 ===
 
 -- === ENTRY: 23554 ===
--- generated: 2a4c870bb94b
+-- generated: 265b013f78fa
 NS.RegisterNamedMob(23554, {
     name = "Risen Spirit (Dustwallow Marsh)",
     subtitle = "Wraith",
@@ -3070,7 +2998,6 @@ NS.RegisterNamedMob(23554, {
     summary = [=[
         Risen Spirits are wraiths that can be found at Witch Hill in Dustwallow Marsh. Upon being killed, a Restless Apparition will spawn for a couple of seconds before disappearing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43127,
@@ -3110,7 +3037,7 @@ NS.RegisterNamedMob(23620, {
 -- === END: 23620 ===
 
 -- === ENTRY: 115539 ===
--- generated: 60be5ab3bde5
+-- generated: b3b2b159d151
 NS.RegisterNamedMob(115539, {
     name = "Swarming Junkbot",
     subtitle = "Crowd pummeler",
@@ -3123,7 +3050,6 @@ NS.RegisterNamedMob(115539, {
         { "Location", "Alcaz Island, Dustwallow Marsh" },
     },
     summary = [=[Swarming Junkbots are crowd pummelers found on Alcaz Island in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229769,
@@ -3137,7 +3063,7 @@ NS.RegisterNamedMob(115539, {
 -- === END: 115539 ===
 
 -- === ENTRY: 44390 ===
--- generated: c69468c469c5
+-- generated: 62b4c05eb54d
 NS.RegisterNamedMob(44390, {
     name = "Spiny Rock Crab",
     subtitle = "Deepsea crab",
@@ -3151,7 +3077,6 @@ NS.RegisterNamedMob(44390, {
         { "Status", "Killable" },
     },
     summary = [=[Spiny Rock Crabs are deepsea crabs found at the coast of Theramore in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -3173,7 +3098,7 @@ NS.RegisterNamedMob(44390, {
 -- === END: 44390 ===
 
 -- === ENTRY: 23899 ===
--- generated: a1d7224fcf30
+-- generated: c2ad1f03ba1d
 NS.RegisterNamedMob(23899, {
     name = "Tethyr",
     subtitle = "Kraken",
@@ -3187,7 +3112,6 @@ NS.RegisterNamedMob(23899, {
         { "Status", "Killable" },
     },
     summary = [=[Tethyr is an elite kraken who is part of the Take Down Tethyr! questline.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42574,
@@ -3217,7 +3141,7 @@ NS.RegisterNamedMob(23899, {
 -- === END: 23899 ===
 
 -- === ENTRY: 4385 ===
--- generated: b4b0fe61137e
+-- generated: 8366835ce2ce
 NS.RegisterNamedMob(4385, {
     name = "Withervine Rager",
     subtitle = "Bog beast",
@@ -3231,7 +3155,6 @@ NS.RegisterNamedMob(4385, {
         { "Status", "Killable" },
     },
     summary = [=[Withervine Ragers are bog beasts located in Bluefen in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -3249,7 +3172,7 @@ NS.RegisterNamedMob(4385, {
 -- === END: 4385 ===
 
 -- === ENTRY: 4374 ===
--- generated: 889d2c42660b
+-- generated: b0c2344290f0
 NS.RegisterNamedMob(4374, {
     name = "Strashaz Hydra",
     subtitle = "Hydra · Strashaz",
@@ -3264,7 +3187,6 @@ NS.RegisterNamedMob(4374, {
         { "Status", "Killable" },
     },
     summary = [=[Strashaz Hydras are hydras that inhabit the waters around Alcaz Island in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -3308,7 +3230,7 @@ NS.RegisterNamedMob(5044, {
 -- === END: 5044 ===
 
 -- === ENTRY: 4382 ===
--- generated: 76443578e705
+-- generated: 70ed6cc2c29d
 NS.RegisterNamedMob(4382, {
     name = "Withervine Creeper",
     subtitle = "Bog beast",
@@ -3322,7 +3244,6 @@ NS.RegisterNamedMob(4382, {
         { "Status", "Killable" },
     },
     summary = [=[Withervine Creepers are bog beasts located in Bluefen in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43130,
@@ -3378,7 +3299,7 @@ NS.RegisterNamedMob(23786, {
 -- === END: 23786 ===
 
 -- === ENTRY: 15552 ===
--- generated: 91c232819d79
+-- generated: 1893cde355ac
 NS.RegisterNamedMob(15552, {
     name = "Doctor Weavil",
     subtitle = "Gnome",
@@ -3397,7 +3318,6 @@ NS.RegisterNamedMob(15552, {
 
         Doctor Weavil returned for Return to Alcaz Isle, a world event, now tuned for players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mind Shatter",
@@ -3618,7 +3538,7 @@ NS.RegisterNamedMob(5057, {
 -- === END: 5057 ===
 
 -- === ENTRY: 115538 ===
--- generated: 7c7699a34b1c
+-- generated: f4495aadb93d
 NS.RegisterNamedMob(115538, {
     name = "Spider Tank Scout",
     subtitle = "Mechano-tank",
@@ -3631,7 +3551,6 @@ NS.RegisterNamedMob(115538, {
         { "Location", "Alcaz Island, Dustwallow Marsh" },
     },
     summary = [=[Spider Tank Scouts are mechano-tanks found on Alcaz Island in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229768,
@@ -3682,7 +3601,7 @@ NS.RegisterNamedMob(23864, {
 -- === END: 23864 ===
 
 -- === ENTRY: 50901 ===
--- generated: c3dad26ed199
+-- generated: db33ce208ece
 NS.RegisterNamedMob(50901, {
     name = "Teromak",
     subtitle = "Wasp",
@@ -3696,7 +3615,6 @@ NS.RegisterNamedMob(50901, {
         { "Status", "Killable" },
     },
     summary = [=[Teromak is a rare wasp found northwest of Direhorn Post in Dustwallow Marsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32330,

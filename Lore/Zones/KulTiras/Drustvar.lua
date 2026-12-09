@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 137011 ===
--- generated: 75b4922fe275
+-- generated: 24ef89ea896b
 NS.RegisterNamedMob(137011, {
     name = "Anchorface",
     subtitle = "Shark",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(137011, {
     summary = [=[
         Anchorface is a shark swimming near Anyport in Drustvar. It ate Captain Slagbolt's legs and crew so the captain put a bounty on it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270547,
@@ -71,7 +70,7 @@ NS.RegisterNamedMob(137724, {
 -- === END: 137724 ===
 
 -- === ENTRY: 137336 ===
--- generated: 9f78610b8f1a
+-- generated: faee9539c141
 NS.RegisterNamedMob(137336, {
     name = "Ashenwood Doe",
     subtitle = "Doe",
@@ -85,7 +84,6 @@ NS.RegisterNamedMob(137336, {
         { "Status", "Killable" },
     },
     summary = [=[Ashenwood Does are deer located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269906,
@@ -126,7 +124,7 @@ NS.RegisterNamedMob(138242, {
 -- === END: 138242 ===
 
 -- === ENTRY: 137529 ===
--- generated: ea3b073285d7
+-- generated: f50b7fdf7461
 NS.RegisterNamedMob(137529, {
     name = "Arvon the Betrayed",
     subtitle = "Human · Crimson Cuttroats",
@@ -141,7 +139,6 @@ NS.RegisterNamedMob(137529, {
         { "Status", "Killable" },
     },
     summary = [=[Arvon the Betrayed is a human ghost located at the Iceveil Glacier in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270315,
@@ -194,7 +191,7 @@ NS.RegisterNamedMob(137529, {
 -- === END: 137529 ===
 
 -- === ENTRY: 148280 ===
--- generated: 762dd9e6f190
+-- generated: e39e96458906
 NS.RegisterNamedMob(148280, {
     name = "Arom's Stand Inquisitor",
     subtitle = "Human · Order of Embers",
@@ -209,7 +206,6 @@ NS.RegisterNamedMob(148280, {
         { "Status", "Killable" },
     },
     summary = [=[Arom's Stand Inquisitors are humans located in Drustvar during the Faction Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -242,7 +238,7 @@ NS.RegisterNamedMob(148280, {
 -- === END: 148280 ===
 
 -- === ENTRY: 126542 ===
--- generated: e1899788fdda
+-- generated: 592bb4ba9d8f
 NS.RegisterNamedMob(126542, {
     name = "Ancient Sentinel",
     subtitle = "Drust construct",
@@ -257,7 +253,6 @@ NS.RegisterNamedMob(126542, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Sentinels are Drust constructs located at Gol Koval in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257656,
@@ -297,7 +292,7 @@ NS.RegisterNamedMob(126542, {
 -- === END: 126542 ===
 
 -- === ENTRY: 137469 ===
--- generated: d866ea072466
+-- generated: def4e63f0fe1
 NS.RegisterNamedMob(137469, {
     name = "Angry Rat",
     subtitle = "Rat",
@@ -311,7 +306,6 @@ NS.RegisterNamedMob(137469, {
         { "Status", "Killable" },
     },
     summary = [=[Angry Rat is a rat located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bite",
@@ -324,7 +318,7 @@ NS.RegisterNamedMob(137469, {
 -- === END: 137469 ===
 
 -- === ENTRY: 133350 ===
--- generated: 6a8685318074
+-- generated: 76d9af65c318
 NS.RegisterNamedMob(133350, {
     name = "Matron Adeline",
     subtitle = "Matron · Heartsbane Coven",
@@ -339,7 +333,6 @@ NS.RegisterNamedMob(133350, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Adeline is a matron located in Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256951,
@@ -381,7 +374,7 @@ NS.RegisterNamedMob(133350, {
 -- === END: 133350 ===
 
 -- === ENTRY: 137824 ===
--- generated: 367cc4f1a745
+-- generated: 6e2e5e3f7319
 NS.RegisterNamedMob(137824, {
     name = "Arclight",
     subtitle = "Eel",
@@ -395,7 +388,6 @@ NS.RegisterNamedMob(137824, {
         { "Status", "Killable" },
     },
     summary = [=[Arclight is an eel located at Falconhurst in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271149,
@@ -427,7 +419,7 @@ NS.RegisterNamedMob(137824, {
 -- === END: 137824 ===
 
 -- === ENTRY: 142454 ===
--- generated: 78977e47461a
+-- generated: 1b512fd90c02
 NS.RegisterNamedMob(142454, {
     name = "Ashtail Bandicoon",
     subtitle = "Raccoon",
@@ -441,7 +433,6 @@ NS.RegisterNamedMob(142454, {
         { "Status", "Killable" },
     },
     summary = [=[Ashtail Bandicoons are raccoons located on Tidebreak Summit in Stormsong Valley and in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273570,
@@ -526,7 +517,7 @@ NS.RegisterNamedMob(127630, {
 -- === END: 127630 ===
 
 -- === ENTRY: 131671 ===
--- generated: 36053d662862
+-- generated: 57a40ec5854d
 NS.RegisterNamedMob(131671, {
     name = "Sister Adela",
     subtitle = "Witch · Heartsbane Coven",
@@ -541,7 +532,6 @@ NS.RegisterNamedMob(131671, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Adela is a witch located at Watchman's Rise in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256924,
@@ -566,7 +556,7 @@ NS.RegisterNamedMob(131671, {
 -- === END: 131671 ===
 
 -- === ENTRY: 147286 ===
--- generated: 9acd7f882d1d
+-- generated: 1e5f74192448
 NS.RegisterNamedMob(147286, {
     name = "Animated Golem",
     subtitle = "Wicker man",
@@ -580,7 +570,6 @@ NS.RegisterNamedMob(147286, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Golem is a wicker man located in Iwen's Sanctum in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257254,
@@ -637,7 +626,7 @@ NS.RegisterNamedMob(127822, {
 -- === END: 127822 ===
 
 -- === ENTRY: 137353 ===
--- generated: 8f0331dc3058
+-- generated: 75250a39aa89
 NS.RegisterNamedMob(137353, {
     name = "Ashenwood Prowler",
     subtitle = "Fox",
@@ -651,7 +640,6 @@ NS.RegisterNamedMob(137353, {
         { "Status", "Killable" },
     },
     summary = [=[Ashenwood Prowlers are foxes found at Ashenwood Grove in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -680,7 +668,7 @@ NS.RegisterNamedMob(137353, {
 -- === END: 137353 ===
 
 -- === ENTRY: 137349 ===
--- generated: ee52d485dfef
+-- generated: 9681c6bd0fb3
 NS.RegisterNamedMob(137349, {
     name = "Ashenwood Stag",
     subtitle = "Stag",
@@ -694,7 +682,6 @@ NS.RegisterNamedMob(137349, {
         { "Status", "Killable" },
     },
     summary = [=[Ashenwood Stags are stags found at Ashenwood Grove in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256379,
@@ -723,7 +710,7 @@ NS.RegisterNamedMob(137349, {
 -- === END: 137349 ===
 
 -- === ENTRY: 126355 ===
--- generated: 7e761f67dbd9
+-- generated: cc0b42f5cafb
 NS.RegisterNamedMob(126355, {
     name = "Awoken Guardian",
     subtitle = "Drust construct",
@@ -738,7 +725,6 @@ NS.RegisterNamedMob(126355, {
         { "Status", "Killable" },
     },
     summary = [=[Awoken Guardians are Drust constructs located at Gol Koval in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257552,
@@ -771,7 +757,7 @@ NS.RegisterNamedMob(126355, {
 -- === END: 126355 ===
 
 -- === ENTRY: 126144 ===
--- generated: 8ad2176da611
+-- generated: 3587138bb593
 NS.RegisterNamedMob(126144, {
     name = "Sister Ashwell",
     subtitle = "Human · Heartsbane Coven",
@@ -786,7 +772,6 @@ NS.RegisterNamedMob(126144, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Ashwell is a human located at the Fletcher's Hollow in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -813,7 +798,7 @@ NS.RegisterNamedMob(126144, {
 -- === END: 126144 ===
 
 -- === ENTRY: 124548 ===
--- generated: b0e2ce3091c0
+-- generated: a0c75074cd50
 NS.RegisterNamedMob(124548, {
     name = "Betsy",
     subtitle = "Pig",
@@ -827,7 +812,6 @@ NS.RegisterNamedMob(124548, {
         { "Status", "Killable" },
     },
     summary = [=[Betsy is a pig located in Fallhaven in Drustvar. It cannot be tamed. It was Griffith Shelvey's pig.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256091,
@@ -878,7 +862,7 @@ NS.RegisterNamedMob(124548, {
 -- === END: 124548 ===
 
 -- === ENTRY: 127080 ===
--- generated: 914c925adde6
+-- generated: fd422950c44e
 NS.RegisterNamedMob(127080, {
     name = "Lord Autumnvale",
     subtitle = "Human · Wickerites",
@@ -896,7 +880,6 @@ NS.RegisterNamedMob(127080, {
     summary = [=[
         Lord Autumnvale is a human located in Autumnvale in Drustvar. He leads a cult called the Wickerites that is focused on worshipping a dormant wicker construct built by the Heartsbane Coven. When trying to sacrifice one of his cult members, Edwin Maldus, Lord Autumnvale was slain by the Alliance adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269708,
@@ -941,7 +924,7 @@ NS.RegisterNamedMob(127080, {
 -- === END: 127080 ===
 
 -- === ENTRY: 143953 ===
--- generated: 6908742b84a1
+-- generated: 4fa4f6881d68
 NS.RegisterNamedMob(143953, {
     name = "Bewitched Seal",
     subtitle = "Lion seal",
@@ -955,7 +938,6 @@ NS.RegisterNamedMob(143953, {
         { "Status", "Killable" },
     },
     summary = [=[Bewitched Seals are lion seals located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185729,
@@ -980,7 +962,7 @@ NS.RegisterNamedMob(143953, {
 -- === END: 143953 ===
 
 -- === ENTRY: 126974 ===
--- generated: 4c6d37d64e69
+-- generated: 0d45d7a3e9f3
 NS.RegisterNamedMob(126974, {
     name = "Barbthorn Worker",
     subtitle = "Bee",
@@ -996,7 +978,6 @@ NS.RegisterNamedMob(126974, {
     summary = [=[
         Barbthorn Workers are bees located at Barbthorn Ridge in Drustvar. They can be found near Barbthorn Hives.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258222,
@@ -1017,7 +998,7 @@ NS.RegisterNamedMob(126974, {
 -- === END: 126974 ===
 
 -- === ENTRY: 132317 ===
--- generated: 60deb57d0b6e
+-- generated: 28bde585ff8c
 NS.RegisterNamedMob(132317, {
     name = "Bilefang Hunter",
     subtitle = "Bone spider",
@@ -1031,7 +1012,6 @@ NS.RegisterNamedMob(132317, {
         { "Status", "Killable" },
     },
     summary = [=[Bilefang Hunters are bone spiders located at the Bleak Hills Mine in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -1057,7 +1037,7 @@ NS.RegisterNamedMob(132317, {
 -- === END: 132317 ===
 
 -- === ENTRY: 136490 ===
--- generated: 0917357e8cc0
+-- generated: 7e8d05526f90
 NS.RegisterNamedMob(136490, {
     name = "Awakened Dead",
     subtitle = "Skeleton",
@@ -1072,7 +1052,6 @@ NS.RegisterNamedMob(136490, {
         { "Status", "Killable" },
     },
     summary = [=[Awakened Dead are Drust skeletons located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257514,
@@ -1104,7 +1083,7 @@ NS.RegisterNamedMob(136490, {
 -- === END: 136490 ===
 
 -- === ENTRY: 136615 ===
--- generated: c08dcf281328
+-- generated: 64048226d20b
 NS.RegisterNamedMob(136615, {
     name = "Azerite-Infused Elemental",
     subtitle = "Azerite elemental",
@@ -1121,7 +1100,6 @@ NS.RegisterNamedMob(136615, {
     summary = [=[
         Azerite-Infused Elementals are Azerite elementals located in Stormsong Valley, Drustvar, Tiragarde Sound, Nazmir, Vol'dun, and Zuldazar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272343,
@@ -1171,7 +1149,7 @@ NS.RegisterNamedMob(138347, {
 -- === END: 138347 ===
 
 -- === ENTRY: 126695 ===
--- generated: c48fb288240d
+-- generated: 4dbfee843b9e
 NS.RegisterNamedMob(126695, {
     name = "Baleful Raven",
     subtitle = "Raven",
@@ -1185,7 +1163,6 @@ NS.RegisterNamedMob(126695, {
         { "Status", "Killable" },
     },
     summary = [=[Baleful Ravens are ravens located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -1206,7 +1183,7 @@ NS.RegisterNamedMob(126695, {
 -- === END: 126695 ===
 
 -- === ENTRY: 126973 ===
--- generated: 93fc925ee560
+-- generated: 135d86e7ebfe
 NS.RegisterNamedMob(126973, {
     name = "Barbthorn Drone",
     subtitle = "Bee",
@@ -1220,7 +1197,6 @@ NS.RegisterNamedMob(126973, {
         { "Status", "Killable" },
     },
     summary = [=[Barbthorn Drones are bees located at Barbthorn Ridge in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -1271,7 +1247,7 @@ NS.RegisterNamedMob(127957, {
 -- === END: 127957 ===
 
 -- === ENTRY: 124885 ===
--- generated: 3eee2b0a7274
+-- generated: 0a8c831648c4
 NS.RegisterNamedMob(124885, {
     name = "Bewitched Darkmaw",
     subtitle = "Wolf",
@@ -1285,7 +1261,6 @@ NS.RegisterNamedMob(124885, {
         { "Status", "Killable" },
     },
     summary = [=[Bewitched Darkmaws are wolves located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -1311,7 +1286,7 @@ NS.RegisterNamedMob(124885, {
 -- === END: 124885 ===
 
 -- === ENTRY: 145358 ===
--- generated: 8b48b0940074
+-- generated: c72d6b054a02
 NS.RegisterNamedMob(145358, {
     name = "Azerite Stonemelder",
     subtitle = "Azerite elemental",
@@ -1327,7 +1302,6 @@ NS.RegisterNamedMob(145358, {
     summary = [=[
         Azerite Stonemelders are Azerite elementals located in Dead Man's Pass in Vol'dun and in Drustvar during the Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272343,
@@ -1345,7 +1319,7 @@ NS.RegisterNamedMob(145358, {
 -- === END: 145358 ===
 
 -- === ENTRY: 129805 ===
--- generated: 844e39d90bda
+-- generated: 486fdcf045a6
 NS.RegisterNamedMob(129805, {
     name = "Beshol",
     subtitle = "Tarantula",
@@ -1361,7 +1335,6 @@ NS.RegisterNamedMob(129805, {
     summary = [=[
         Beshol is a tarantula located in a cave near Fallhaven in Drustvar. It spawns when the player opens the Obviously Safe Chest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -1406,7 +1379,7 @@ NS.RegisterNamedMob(129805, {
 -- === END: 129805 ===
 
 -- === ENTRY: 137825 ===
--- generated: 1c5dcddbc91b
+-- generated: e6dd782f4c17
 NS.RegisterNamedMob(137825, {
     name = "Avalanche (gryphon)",
     subtitle = "Gryphon",
@@ -1420,7 +1393,6 @@ NS.RegisterNamedMob(137825, {
         { "Status", "Killable" },
     },
     summary = [=[Avalanche is a gryphon located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271147,
@@ -1462,7 +1434,7 @@ NS.RegisterNamedMob(137825, {
 -- === END: 137825 ===
 
 -- === ENTRY: 130143 ===
--- generated: c8b33dbc2e87
+-- generated: dbc998d03192
 NS.RegisterNamedMob(130143, {
     name = "Balethorn",
     subtitle = "Wicker man",
@@ -1476,7 +1448,6 @@ NS.RegisterNamedMob(130143, {
         { "Status", "Killable" },
     },
     summary = [=[Balethorn is a wicker man located at the Shrouded Foothills in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257254,
@@ -1516,7 +1487,7 @@ NS.RegisterNamedMob(130143, {
 -- === END: 130143 ===
 
 -- === ENTRY: 142070 ===
--- generated: 7c0f441b9e62
+-- generated: 1d8639e01d37
 NS.RegisterNamedMob(142070, {
     name = "Azerite Nibbler",
     subtitle = "Shale spider",
@@ -1531,7 +1502,6 @@ NS.RegisterNamedMob(142070, {
         { "Status", "Killable" },
     },
     summary = [=[Azerite Nibblers are shale spiders located in Tiragarde Sound and Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277623,
@@ -1556,7 +1526,7 @@ NS.RegisterNamedMob(142070, {
 -- === END: 142070 ===
 
 -- === ENTRY: 127333 ===
--- generated: fa0e988874b3
+-- generated: cd62b88bb67d
 NS.RegisterNamedMob(127333, {
     name = "Barbthorn Queen",
     subtitle = "Bee",
@@ -1570,7 +1540,6 @@ NS.RegisterNamedMob(127333, {
         { "Status", "Killable" },
     },
     summary = [=[The Barbthorn Queen is a bee located in a cave in Barbthorn Ridge in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -1614,7 +1583,7 @@ NS.RegisterNamedMob(127333, {
 -- === END: 127333 ===
 
 -- === ENTRY: 132318 ===
--- generated: 5df6ac425d4f
+-- generated: e9810d5c7ce2
 NS.RegisterNamedMob(132318, {
     name = "Bilefang Skitterer",
     subtitle = "Bone spider",
@@ -1629,7 +1598,6 @@ NS.RegisterNamedMob(132318, {
         { "Status", "Killable" },
     },
     summary = [=[Bilefang Skitterers are bone spiders located at the Bleak Hills Mine in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261798,
@@ -1650,7 +1618,7 @@ NS.RegisterNamedMob(132318, {
 -- === END: 132318 ===
 
 -- === ENTRY: 137568 ===
--- generated: d852a0c4de19
+-- generated: 3d8710dc6c9a
 NS.RegisterNamedMob(137568, {
     name = "Blighted Horror",
     subtitle = "Drust",
@@ -1664,7 +1632,6 @@ NS.RegisterNamedMob(137568, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Horrors are Drust located in Upper Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Claw",
@@ -1688,7 +1655,7 @@ NS.RegisterNamedMob(137568, {
 -- === END: 137568 ===
 
 -- === ENTRY: 135902 ===
--- generated: b2d5eebc6718
+-- generated: 8939817b4626
 NS.RegisterNamedMob(135902, {
     name = "Bloodbough Fungalmancer",
     subtitle = "Fungarian · Bloodbough",
@@ -1703,7 +1670,6 @@ NS.RegisterNamedMob(135902, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodbough Fungalmancers are fungarians located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explosive Spores",
@@ -1764,7 +1730,7 @@ NS.RegisterNamedMob(135902, {
 -- === END: 135902 ===
 
 -- === ENTRY: 144966 ===
--- generated: 61275b59a017
+-- generated: 13326189caab
 NS.RegisterNamedMob(144966, {
     name = "Blight Technician",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -1779,7 +1745,6 @@ NS.RegisterNamedMob(144966, {
         { "Status", "Killable" },
     },
     summary = [=[Blight Technicians are Forsaken located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248956,
@@ -1793,7 +1758,7 @@ NS.RegisterNamedMob(144966, {
 -- === END: 144966 ===
 
 -- === ENTRY: 137851 ===
--- generated: 1729355da7db
+-- generated: 04b1b53307ea
 NS.RegisterNamedMob(137851, {
     name = "Blighted Essence",
     subtitle = "Fleshbeast",
@@ -1807,7 +1772,6 @@ NS.RegisterNamedMob(137851, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Essences are fleshbeasts located at the Elderstone Mine in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270593,
@@ -1833,7 +1797,7 @@ NS.RegisterNamedMob(137851, {
 -- === END: 137851 ===
 
 -- === ENTRY: 144189 ===
--- generated: da82a6cd310e
+-- generated: c45fc5a00653
 NS.RegisterNamedMob(144189, {
     name = "Blackfin Tideskipper",
     subtitle = "Dolphin",
@@ -1847,7 +1811,6 @@ NS.RegisterNamedMob(144189, {
         { "Status", "Killable" },
     },
     summary = [=[Blackfin Tideskippers are dolphins located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275986,
@@ -1887,7 +1850,7 @@ NS.RegisterNamedMob(137564, {
 -- === END: 137564 ===
 
 -- === ENTRY: 127092 ===
--- generated: d70ba9e08a71
+-- generated: 240b25540458
 NS.RegisterNamedMob(127092, {
     name = "Bonegnasher Skullcrusher",
     subtitle = "Trogg · Bonegnasher",
@@ -1902,7 +1865,6 @@ NS.RegisterNamedMob(127092, {
         { "Status", "Killable" },
     },
     summary = [=[Bonegnasher Skullcrushers are troggs located at the North Pass Caverns in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257100,
@@ -1938,7 +1900,7 @@ NS.RegisterNamedMob(127092, {
 -- === END: 127092 ===
 
 -- === ENTRY: 137596 ===
--- generated: 1b7f00249933
+-- generated: 4e6472c6d221
 NS.RegisterNamedMob(137596, {
     name = "Matron Wilona Blackwood",
     subtitle = "Matron",
@@ -1953,7 +1915,6 @@ NS.RegisterNamedMob(137596, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Wilona Blackwood is a matron located in the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -2014,7 +1975,7 @@ NS.RegisterNamedMob(124173, {
 -- === END: 124173 ===
 
 -- === ENTRY: 134213 ===
--- generated: c44db14d6cf8
+-- generated: c565b966694b
 NS.RegisterNamedMob(134213, {
     name = "Executioner Blackwell",
     subtitle = "Human",
@@ -2030,7 +1991,6 @@ NS.RegisterNamedMob(134213, {
     summary = [=[
         Executioner Blackwell is a human located at Upper Corlain in Drustvar. He is about to execute some civilians in Corlain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270122,
@@ -2067,7 +2027,7 @@ NS.RegisterNamedMob(134213, {
 -- === END: 134213 ===
 
 -- === ENTRY: 135901 ===
--- generated: f8bb7bbfa614
+-- generated: 35938f3b030c
 NS.RegisterNamedMob(135901, {
     name = "Bloodbough Funggarian",
     subtitle = "Fungarian · Bloodbough",
@@ -2082,7 +2042,6 @@ NS.RegisterNamedMob(135901, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodbough Funggarians are fungarians located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explosive Spores",
@@ -2166,7 +2125,7 @@ NS.RegisterNamedMob(127127, {
 -- === END: 127127 ===
 
 -- === ENTRY: 138667 ===
--- generated: f52fa88ed904
+-- generated: d921c3834bb6
 NS.RegisterNamedMob(138667, {
     name = "Blighted Monstrosity",
     subtitle = "Drust",
@@ -2182,7 +2141,6 @@ NS.RegisterNamedMob(138667, {
     summary = [=[
         The Blighted Monstrosity is a Drust located on a terrace northeast of Waycrest Manor in Drustvar while the world quest Blighted Monstrosity (quest) is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dread Blight",
@@ -2213,7 +2171,7 @@ NS.RegisterNamedMob(138667, {
 -- === END: 138667 ===
 
 -- === ENTRY: 132319 ===
--- generated: 1fcfbeaa3fd7
+-- generated: e36d1026e2df
 NS.RegisterNamedMob(132319, {
     name = "Bilefang Mother",
     subtitle = "Bone spider",
@@ -2229,7 +2187,6 @@ NS.RegisterNamedMob(132319, {
     summary = [=[
         The Bilefang Mother is a bone spider located in the Bleak Hills Mine in Drustvar. The patches of webbing surrounding her hide Bilefang Skitterers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269788,
@@ -2268,7 +2225,7 @@ NS.RegisterNamedMob(132319, {
 -- === END: 132319 ===
 
 -- === ENTRY: 138543 ===
--- generated: e0e12b25227e
+-- generated: 999495a47320
 NS.RegisterNamedMob(138543, {
     name = "Blighted Echo",
     subtitle = "Shade",
@@ -2282,7 +2239,6 @@ NS.RegisterNamedMob(138543, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Echoes are shades that appear when interacting with Dark Fissures in Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273537,
@@ -2307,7 +2263,7 @@ NS.RegisterNamedMob(138543, {
 -- === END: 138543 ===
 
 -- === ENTRY: 141943 ===
--- generated: 66923615ded1
+-- generated: 1800b65b063b
 NS.RegisterNamedMob(141943, {
     name = "Blighted Malice",
     subtitle = "Fleshbeast",
@@ -2322,7 +2278,6 @@ NS.RegisterNamedMob(141943, {
         { "Status", "killable" },
     },
     summary = [=[Blighted Malices are fleshbeasts located in Drustvar and Thros.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blighted Discharge",
@@ -2366,7 +2321,7 @@ NS.RegisterNamedMob(137850, {
 -- === END: 137850 ===
 
 -- === ENTRY: 141930 ===
--- generated: bedee24d624a
+-- generated: a0c183b28450
 NS.RegisterNamedMob(141930, {
     name = "Blighted Haunter",
     subtitle = "Drust",
@@ -2381,7 +2336,6 @@ NS.RegisterNamedMob(141930, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Haunters are Drust located in Drustvar and Thros.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Claw",
@@ -2430,7 +2384,7 @@ NS.RegisterNamedMob(135905, {
 -- === END: 135905 ===
 
 -- === ENTRY: 131901 ===
--- generated: ca182279c9a3
+-- generated: e2c13c9d866b
 NS.RegisterNamedMob(131901, {
     name = "Briarwood Annihilator",
     subtitle = "Wicker man · Briarwood",
@@ -2445,7 +2399,6 @@ NS.RegisterNamedMob(131901, {
         { "Status", "Killable" },
     },
     summary = [=[Briarwood Annihilator is a wicker man located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257254,
@@ -2469,7 +2422,7 @@ NS.RegisterNamedMob(131901, {
 -- === END: 131901 ===
 
 -- === ENTRY: 127553 ===
--- generated: 8aa7e9708d69
+-- generated: c5337cc77172
 NS.RegisterNamedMob(127553, {
     name = "Brinebeak",
     subtitle = "Seagull",
@@ -2483,7 +2436,6 @@ NS.RegisterNamedMob(127553, {
         { "Status", "Killable" },
     },
     summary = [=[Brinebeak is a seagull located at Mudfish Lodge in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -2515,7 +2467,7 @@ NS.RegisterNamedMob(127553, {
 -- === END: 127553 ===
 
 -- === ENTRY: 129812 ===
--- generated: 0b727fc0f19c
+-- generated: 33b0cef2cd85
 NS.RegisterNamedMob(129812, {
     name = "Brambleworg",
     subtitle = "Wicker beast",
@@ -2529,7 +2481,6 @@ NS.RegisterNamedMob(129812, {
         { "Status", "Killable" },
     },
     summary = [=[Brambleworgs are wicker beasts located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Jagged Fangs",
@@ -2548,7 +2499,7 @@ NS.RegisterNamedMob(129812, {
 -- === END: 129812 ===
 
 -- === ENTRY: 131898 ===
--- generated: b25aa64e3ace
+-- generated: 7513eeeae4bf
 NS.RegisterNamedMob(131898, {
     name = "Briarwood Siegebreaker",
     subtitle = "Wicker behemoth · Briarwood",
@@ -2563,7 +2514,6 @@ NS.RegisterNamedMob(131898, {
         { "Status", "Killable" },
     },
     summary = [=[The Briarwood Siegebreaker is a wicker behemoth who assaulted the town of Falconhurst in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257400,
@@ -2588,7 +2538,7 @@ NS.RegisterNamedMob(131898, {
 -- === END: 131898 ===
 
 -- === ENTRY: 132734 ===
--- generated: b0b8365321ee
+-- generated: 862b4d3c1f88
 NS.RegisterNamedMob(132734, {
     name = "Bramblethorn",
     subtitle = "Wicker brute",
@@ -2602,7 +2552,6 @@ NS.RegisterNamedMob(132734, {
         { "Status", "Killable" },
     },
     summary = [=[Bramblethorn is a wicker brute located in the basement of a house in Falconhurst in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257390,
@@ -2629,7 +2578,7 @@ NS.RegisterNamedMob(132734, {
 -- === END: 132734 ===
 
 -- === ENTRY: 171303 ===
--- generated: 86471f49ae2f
+-- generated: 8207993f42f9
 NS.RegisterNamedMob(171303, {
     name = "Briarthorn Hag",
     subtitle = "Witch",
@@ -2643,7 +2592,6 @@ NS.RegisterNamedMob(171303, {
         { "Status", "Killable" },
     },
     summary = [=[Briarthorn Hags are witches located in Gol Inath in Drustvar during Into the Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256878,
@@ -2661,7 +2609,7 @@ NS.RegisterNamedMob(171303, {
 -- === END: 171303 ===
 
 -- === ENTRY: 131388 ===
--- generated: 778e7be80636
+-- generated: f053b3af2878
 NS.RegisterNamedMob(131388, {
     name = "Briarwood Subjugator",
     subtitle = "Wicker brute · Briarwood",
@@ -2676,7 +2624,6 @@ NS.RegisterNamedMob(131388, {
         { "Status", "Killable" },
     },
     summary = [=[Briarwood Subjugators are wicker brutes located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257279,
@@ -2703,7 +2650,7 @@ NS.RegisterNamedMob(131388, {
 -- === END: 131388 ===
 
 -- === ENTRY: 132395 ===
--- generated: 3ce3f6158e3b
+-- generated: 9e26f3f1074e
 NS.RegisterNamedMob(132395, {
     name = "Sister Noella Briarwood",
     subtitle = "Matron · Heartsbane Coven, Briarwood",
@@ -2718,7 +2665,6 @@ NS.RegisterNamedMob(132395, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Noella Briarwood is a matron located at Falconhurst in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -2766,7 +2712,7 @@ NS.RegisterNamedMob(132395, {
 -- === END: 132395 ===
 
 -- === ENTRY: 133072 ===
--- generated: f0b1633c4e48
+-- generated: f787c503f617
 NS.RegisterNamedMob(133072, {
     name = "Briarwood Bulwark",
     subtitle = "Wicker brute",
@@ -2781,7 +2727,6 @@ NS.RegisterNamedMob(133072, {
         { "Status", "Killable" },
     },
     summary = [=[Briarwood Bulwarks are wicker brutes located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crash",
@@ -2839,7 +2784,7 @@ NS.RegisterNamedMob(129658, {
 -- === END: 129658 ===
 
 -- === ENTRY: 135492 ===
--- generated: d775bd8e217e
+-- generated: 3014332886bc
 NS.RegisterNamedMob(135492, {
     name = "Briarwood Warcaster",
     subtitle = "Witch · Briarwood",
@@ -2854,7 +2799,6 @@ NS.RegisterNamedMob(135492, {
         { "Status", "Killable" },
     },
     summary = [=[Briarwood Warcaster is a witch located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -2873,7 +2817,7 @@ NS.RegisterNamedMob(135492, {
 -- === END: 135492 ===
 
 -- === ENTRY: 131899 ===
--- generated: 771ded4c2bf9
+-- generated: 1013c0b4da2c
 NS.RegisterNamedMob(131899, {
     name = "Briarwood Eradicator",
     subtitle = "Wicker beast · Briarwood",
@@ -2888,7 +2832,6 @@ NS.RegisterNamedMob(131899, {
         { "Status", "Killable" },
     },
     summary = [=[Briarwood Eradicator is a wicker beast located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257223,
@@ -2909,7 +2852,7 @@ NS.RegisterNamedMob(131899, {
 -- === END: 131899 ===
 
 -- === ENTRY: 124382 ===
--- generated: 5849819d3545
+-- generated: 0fa34bfc413c
 NS.RegisterNamedMob(124382, {
     name = "Bonepicker Raven",
     subtitle = "Raven",
@@ -2923,7 +2866,6 @@ NS.RegisterNamedMob(124382, {
         { "Status", "Killable" },
     },
     summary = [=[Bonepicker Ravens are ravens located in Fallhaven in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255977,
@@ -2947,7 +2889,7 @@ NS.RegisterNamedMob(124382, {
 -- === END: 124382 ===
 
 -- === ENTRY: 135486 ===
--- generated: 4e1841f5402e
+-- generated: 96c619c19c17
 NS.RegisterNamedMob(135486, {
     name = "Briarwood Evoker",
     subtitle = "Witch · Briarwood",
@@ -2962,7 +2904,6 @@ NS.RegisterNamedMob(135486, {
         { "Status", "Killable" },
     },
     summary = [=[Briarwood Evokers are witches located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -2989,7 +2930,7 @@ NS.RegisterNamedMob(135486, {
 -- === END: 135486 ===
 
 -- === ENTRY: 131373 ===
--- generated: 9758879947f1
+-- generated: f17b8e023653
 NS.RegisterNamedMob(131373, {
     name = "Briarwood Invader",
     subtitle = "Beastman · Briarwood",
@@ -3005,7 +2946,6 @@ NS.RegisterNamedMob(131373, {
         { "Status", "Killable" },
     },
     summary = [=[Briarwood Invaders are beastmen located in Falconhurst in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257254,
@@ -3049,7 +2989,7 @@ NS.RegisterNamedMob(131373, {
 -- === END: 131373 ===
 
 -- === ENTRY: 137715 ===
--- generated: 6ae1bef9d216
+-- generated: 22126492ca03
 NS.RegisterNamedMob(137715, {
     name = "Brittle Shardling",
     subtitle = "Unbound earth elemental",
@@ -3063,7 +3003,6 @@ NS.RegisterNamedMob(137715, {
         { "Status", "Killable" },
     },
     summary = [=[Brittle Shardlings are unbound earth elementals created by the Stone Golem in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270886,
@@ -3079,7 +3018,7 @@ NS.RegisterNamedMob(137715, {
 -- === END: 137715 ===
 
 -- === ENTRY: 127901 ===
--- generated: 1361feb4c783
+-- generated: 95a4ffda345b
 NS.RegisterNamedMob(127901, {
     name = "Henry Breakwater",
     subtitle = "Human",
@@ -3095,7 +3034,6 @@ NS.RegisterNamedMob(127901, {
     summary = [=[
         Henry Breakwater is a human ghost located at Hunter's Run in Drustvar. He is locked in eternal combat with Longfang.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259306,
@@ -3130,7 +3068,7 @@ NS.RegisterNamedMob(127901, {
 -- === END: 127901 ===
 
 -- === ENTRY: 133036 ===
--- generated: 04476e721d71
+-- generated: b084a5b9a855
 NS.RegisterNamedMob(133036, {
     name = "Briarwood Sentry",
     subtitle = "Wicker man · Briarwood",
@@ -3145,7 +3083,6 @@ NS.RegisterNamedMob(133036, {
         { "Status", "Killable" },
     },
     summary = [=[Briarwood Sentries are wicker men located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257254,
@@ -3177,7 +3114,7 @@ NS.RegisterNamedMob(133036, {
 -- === END: 133036 ===
 
 -- === ENTRY: 131372 ===
--- generated: 4303e129b57d
+-- generated: 1c1e82c889aa
 NS.RegisterNamedMob(131372, {
     name = "Briarwood Hound",
     subtitle = "Wicker beast · Briarwood",
@@ -3192,7 +3129,6 @@ NS.RegisterNamedMob(131372, {
         { "Status", "Killable" },
     },
     summary = [=[Briarwood Hounds are wicker beasts located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257223,
@@ -3221,7 +3157,7 @@ NS.RegisterNamedMob(131372, {
 -- === END: 131372 ===
 
 -- === ENTRY: 126621 ===
--- generated: fa9ab58c2ecc
+-- generated: a3475cafc4d2
 NS.RegisterNamedMob(126621, {
     name = "Bonesquall",
     subtitle = "Wicker man",
@@ -3235,7 +3171,6 @@ NS.RegisterNamedMob(126621, {
         { "Status", "Killable" },
     },
     summary = [=[Bonesquall is a wicker man located in the Wayward Thicket in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270219,
@@ -3301,7 +3236,7 @@ NS.RegisterNamedMob(139632, {
 -- === END: 139632 ===
 
 -- === ENTRY: 127682 ===
--- generated: 23ff5b0f9fd2
+-- generated: dff98d5cd470
 NS.RegisterNamedMob(127682, {
     name = "Chillfur Yeti",
     subtitle = "Yeti",
@@ -3316,7 +3251,6 @@ NS.RegisterNamedMob(127682, {
         { "Status", "Killable" },
     },
     summary = [=[Chillfur Yetis are yetis located at the Alpine Rise in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259264,
@@ -3338,7 +3272,7 @@ NS.RegisterNamedMob(127682, {
 -- === END: 127682 ===
 
 -- === ENTRY: 140116 ===
--- generated: 816606aff9eb
+-- generated: f26a4de5b3ba
 NS.RegisterNamedMob(140116, {
     name = "Corpseblood Scavenger",
     subtitle = "Wicker man",
@@ -3354,7 +3288,6 @@ NS.RegisterNamedMob(140116, {
     summary = [=[
         Corpseblood Scavengers are wicker men located in Drustvar during What Remains of Marshal M. Valentine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278919,
@@ -3403,7 +3336,7 @@ NS.RegisterNamedMob(135527, {
 -- === END: 135527 ===
 
 -- === ENTRY: 148380 ===
--- generated: 8734805e4477
+-- generated: 45c9e7bc678b
 NS.RegisterNamedMob(148380, {
     name = "Vindicator Caeduum",
     subtitle = "Lightforged draenei · Purified, 7th Legion, Army of the Light",
@@ -3420,7 +3353,6 @@ NS.RegisterNamedMob(148380, {
     summary = [=[
         Vindicator Caeduum is a Lightforged draenei located in Arom's Stand in Drustvar during the Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165747,
@@ -3482,7 +3414,7 @@ NS.RegisterNamedMob(128852, {
 -- === END: 128852 ===
 
 -- === ENTRY: 135574 ===
--- generated: 7552f34f2081
+-- generated: 7466a4a51aad
 NS.RegisterNamedMob(135574, {
     name = "Coastal Raven",
     subtitle = "Raven",
@@ -3498,7 +3430,6 @@ NS.RegisterNamedMob(135574, {
     summary = [=[
         Coastal Ravens are ravens located at Falconhurst in Drustvar and Anglepoint Packing District in Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -3519,7 +3450,7 @@ NS.RegisterNamedMob(135574, {
 -- === END: 135574 ===
 
 -- === ENTRY: 145356 ===
--- generated: 3f55ef64ad3f
+-- generated: d4490f567c32
 NS.RegisterNamedMob(145356, {
     name = "Bubbling Azerite (Faction Assaults)",
     subtitle = "Ooze",
@@ -3535,7 +3466,6 @@ NS.RegisterNamedMob(145356, {
     summary = [=[
         Bubbling Azerite are Azerite elemental oozelings that appear in Dead Man's Pass in Vol'dun and Drustvar during Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Azerite Expulsion",
@@ -3552,7 +3482,7 @@ NS.RegisterNamedMob(145356, {
 -- === END: 145356 ===
 
 -- === ENTRY: 130359 ===
--- generated: 6d3f7d716a92
+-- generated: 86f30ac0bc10
 NS.RegisterNamedMob(130359, {
     name = "Coastal Osprey",
     subtitle = "Hawk",
@@ -3566,7 +3496,6 @@ NS.RegisterNamedMob(130359, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Ospreys are hawks located at and near Hawthorne's Plot in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pallid Glare",
@@ -3591,7 +3520,7 @@ NS.RegisterNamedMob(130359, {
 -- === END: 130359 ===
 
 -- === ENTRY: 137131 ===
--- generated: 82c6b98aff28
+-- generated: 4c74b3e16bfb
 NS.RegisterNamedMob(137131, {
     name = "Coven Hexcaller",
     subtitle = "Witch · Heartsbane Coven",
@@ -3607,7 +3536,6 @@ NS.RegisterNamedMob(137131, {
         { "Status", "Killable" },
     },
     summary = [=[Coven Hexcallers are witches located at the Upper Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256915,
@@ -3652,7 +3580,7 @@ NS.RegisterNamedMob(137131, {
 -- === END: 137131 ===
 
 -- === ENTRY: 136294 ===
--- generated: 7d7cd2443580
+-- generated: 488b8b99fc7e
 NS.RegisterNamedMob(136294, {
     name = "Gary Cofferdam",
     subtitle = "Human · Irontide Raiders",
@@ -3667,7 +3595,6 @@ NS.RegisterNamedMob(136294, {
         { "Status", "Killable" },
     },
     summary = [=[Gary Cofferdam is a human located in the Drust Bar in Anyport in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270525,
@@ -3692,7 +3619,7 @@ NS.RegisterNamedMob(136294, {
 -- === END: 136294 ===
 
 -- === ENTRY: 127874 ===
--- generated: 6d950af47507
+-- generated: 7fa0aed8aad0
 NS.RegisterNamedMob(127874, {
     name = "Chillmist Prowler",
     subtitle = "Wolf",
@@ -3706,7 +3633,6 @@ NS.RegisterNamedMob(127874, {
         { "Status", "Killable" },
     },
     summary = [=[Chillmist Prowlers are wolves located at Hunter's Run in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -3725,7 +3651,7 @@ NS.RegisterNamedMob(127874, {
 -- === END: 127874 ===
 
 -- === ENTRY: 133307 ===
--- generated: 8215b33ca238
+-- generated: d2f6a9f440e8
 NS.RegisterNamedMob(133307, {
     name = "Matron Ceridwen",
     subtitle = "Matron · Heartsbane Coven",
@@ -3740,7 +3666,6 @@ NS.RegisterNamedMob(133307, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Ceridwen is a matron located in Corlain in Drustvar. She comes from Upper Corlain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256951,
@@ -3782,7 +3707,7 @@ NS.RegisterNamedMob(133307, {
 -- === END: 133307 ===
 
 -- === ENTRY: 134240 ===
--- generated: b8d6b4336505
+-- generated: e0df47413733
 NS.RegisterNamedMob(134240, {
     name = "Coven Headmistress",
     subtitle = "Matron · Heartsbane Coven",
@@ -3797,7 +3722,6 @@ NS.RegisterNamedMob(134240, {
         { "Status", "Killable" },
     },
     summary = [=[Coven Headmistresses are matrons located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256951,
@@ -3874,7 +3798,7 @@ NS.RegisterNamedMob(127876, {
 -- === END: 127876 ===
 
 -- === ENTRY: 122673 ===
--- generated: d7840c02fe14
+-- generated: 1cfd7246e1b2
 NS.RegisterNamedMob(122673, {
     name = "Conjured Horror",
     subtitle = "Wicker beast",
@@ -3890,7 +3814,6 @@ NS.RegisterNamedMob(122673, {
     summary = [=[
         Conjured Horror is a wicker beast summoned by interacting with a Teapot at the Glenbrook Hunting Grounds in Drustvar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257250,
@@ -3923,7 +3846,7 @@ NS.RegisterNamedMob(122673, {
 -- === END: 122673 ===
 
 -- === ENTRY: 129904 ===
--- generated: 7136a96f3523
+-- generated: f2f1751181a2
 NS.RegisterNamedMob(129904, {
     name = "Cottontail Matron",
     subtitle = "Rabbit",
@@ -3939,7 +3862,6 @@ NS.RegisterNamedMob(129904, {
     summary = [=[
         Cottontail Matron is a rabbit summoned by interacting with the Beastly Ritual Skull in a cave in the Glenbrook Hunting Grounds in Drustvar, along with Frenzied Cottontails.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259331,
@@ -4017,7 +3939,7 @@ NS.RegisterNamedMob(137841, {
 -- === END: 137841 ===
 
 -- === ENTRY: 134753 ===
--- generated: 9e3b4eb44c78
+-- generated: 4f1a43f5f5b2
 NS.RegisterNamedMob(134753, {
     name = "Cursed Brambleback",
     subtitle = "Bramblebear",
@@ -4032,7 +3954,6 @@ NS.RegisterNamedMob(134753, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Bramblebacks are bramblebears located in the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270121,
@@ -4057,7 +3978,7 @@ NS.RegisterNamedMob(134753, {
 -- === END: 134753 ===
 
 -- === ENTRY: 130083 ===
--- generated: 88d22ccba0d8
+-- generated: 00330e8d0966
 NS.RegisterNamedMob(130083, {
     name = "Curseformed Ravager",
     subtitle = "Wicker man",
@@ -4072,7 +3993,6 @@ NS.RegisterNamedMob(130083, {
         { "Status", "Killable" },
     },
     summary = [=[Curseformed Ravager is a wicker man located at Fletcher's Hollow in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257254,
@@ -4144,7 +4064,7 @@ NS.RegisterNamedMob(137671, {
 -- === END: 137671 ===
 
 -- === ENTRY: 134076 ===
--- generated: a65015148bbc
+-- generated: 7eda12aee195
 NS.RegisterNamedMob(134076, {
     name = "Crimson Evoker",
     subtitle = "Witch",
@@ -4159,7 +4079,6 @@ NS.RegisterNamedMob(134076, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Evokers are witches located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -4188,7 +4107,7 @@ NS.RegisterNamedMob(134076, {
 -- === END: 134076 ===
 
 -- === ENTRY: 134077 ===
--- generated: 5de301e49e35
+-- generated: e9775ff1ffb8
 NS.RegisterNamedMob(134077, {
     name = "Crimson Ritualist",
     subtitle = "Witch",
@@ -4202,7 +4121,6 @@ NS.RegisterNamedMob(134077, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Ritualists are witches located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256878,
@@ -4228,7 +4146,7 @@ NS.RegisterNamedMob(134077, {
 -- === END: 134077 ===
 
 -- === ENTRY: 129059 ===
--- generated: 9f25cf49f5c3
+-- generated: c6da90e192b5
 NS.RegisterNamedMob(129059, {
     name = "Curseformed Servitor",
     subtitle = "Wicker man",
@@ -4242,7 +4160,6 @@ NS.RegisterNamedMob(129059, {
         { "Status", "Killable" },
     },
     summary = [=[Curseformed Servitors are wicker men located at the Elderstone Mine in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257254,
@@ -4273,7 +4190,7 @@ NS.RegisterNamedMob(129059, {
 -- === END: 129059 ===
 
 -- === ENTRY: 137550 ===
--- generated: 3de6d3d22623
+-- generated: 1bbf0904c18f
 NS.RegisterNamedMob(137550, {
     name = "Wallis Crowder",
     subtitle = "Human · Crimson Cutthroats",
@@ -4290,7 +4207,6 @@ NS.RegisterNamedMob(137550, {
     summary = [=[
         Wallis Crowder is a human located at the Crimson Coast in Drustvar. He is a part of the Crimson Cutthroats, a notorious band of outlaws.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270535,
@@ -4318,7 +4234,7 @@ NS.RegisterNamedMob(137550, {
 -- === END: 137550 ===
 
 -- === ENTRY: 138086 ===
--- generated: dbbb45f44973
+-- generated: e845576f0fdc
 NS.RegisterNamedMob(138086, {
     name = "Darkmaw Den Mother",
     subtitle = "Wolf",
@@ -4333,7 +4249,6 @@ NS.RegisterNamedMob(138086, {
         { "Status", "Killable" },
     },
     summary = [=[Darkmaw Den Mothers are wolves located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -4352,7 +4267,7 @@ NS.RegisterNamedMob(138086, {
 -- === END: 138086 ===
 
 -- === ENTRY: 137150 ===
--- generated: 0391ca2ec061
+-- generated: 516031896516
 NS.RegisterNamedMob(137150, {
     name = "Crimsonwood Witch",
     subtitle = "Witch",
@@ -4366,7 +4281,6 @@ NS.RegisterNamedMob(137150, {
         { "Status", "Killable" },
     },
     summary = [=[Crimsonwood Witch is a witch located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -4384,7 +4298,7 @@ NS.RegisterNamedMob(137150, {
 -- === END: 137150 ===
 
 -- === ENTRY: 132240 ===
--- generated: b0b27fd6eff8
+-- generated: ccb23af81dbd
 NS.RegisterNamedMob(132240, {
     name = "Cursed Falcon",
     subtitle = "Falcon",
@@ -4399,7 +4313,6 @@ NS.RegisterNamedMob(132240, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Falcons are falcons located at the Pikeman's Ridge in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256498,
@@ -4437,7 +4350,7 @@ NS.RegisterNamedMob(137641, {
 -- === END: 137641 ===
 
 -- === ENTRY: 127125 ===
--- generated: 70f9827508e9
+-- generated: e0cc63324f90
 NS.RegisterNamedMob(127125, {
     name = "Cragg the Stoneshaker",
     subtitle = "Trogg · Bonegnasher",
@@ -4454,7 +4367,6 @@ NS.RegisterNamedMob(127125, {
     summary = [=[
         Cragg the Stoneshaker is a trogg located at the North Pass Caverns in Drustvar. He was getting ready to cook Nigel Rifthold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257100,
@@ -4499,7 +4411,7 @@ NS.RegisterNamedMob(127125, {
 -- === END: 127125 ===
 
 -- === ENTRY: 126151 ===
--- generated: d8d1a22fac5e
+-- generated: a17a88f50f9d
 NS.RegisterNamedMob(126151, {
     name = "Curseformed Familiar",
     subtitle = "Wicker beast",
@@ -4513,7 +4425,6 @@ NS.RegisterNamedMob(126151, {
         { "Status", "Killable" },
     },
     summary = [=[Curseformed Familiars are wicker beasts located at Fletcher's Hollow in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257223,
@@ -4615,7 +4526,7 @@ NS.RegisterNamedMob(129058, {
 -- === END: 129058 ===
 
 -- === ENTRY: 122961 ===
--- generated: e93c15a39306
+-- generated: fb04aaeeb10a
 NS.RegisterNamedMob(122961, {
     name = "Cursed Game-hawk",
     subtitle = "Hawk",
@@ -4629,7 +4540,6 @@ NS.RegisterNamedMob(122961, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Game-hawks are hawks located at the Glenbrook Hunting Grounds in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256498,
@@ -4651,7 +4561,7 @@ NS.RegisterNamedMob(122961, {
 -- === END: 122961 ===
 
 -- === ENTRY: 131780 ===
--- generated: b1aefd32b3ff
+-- generated: 58b1f2dc7838
 NS.RegisterNamedMob(131780, {
     name = "Cursed Gyrfalcon",
     subtitle = "Falcon",
@@ -4666,7 +4576,6 @@ NS.RegisterNamedMob(131780, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Gyrfalcons are falcons located at and near Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269800,
@@ -4704,7 +4613,7 @@ NS.RegisterNamedMob(131780, {
 -- === END: 131780 ===
 
 -- === ENTRY: 129744 ===
--- generated: adbf1f578c5b
+-- generated: e5390dee0bb3
 NS.RegisterNamedMob(129744, {
     name = "Craghopper Kid",
     subtitle = "Goat",
@@ -4720,7 +4629,6 @@ NS.RegisterNamedMob(129744, {
     summary = [=[
         Craghopper Kids are small goats found at Barbthorn Ridge and just west of Fletcher's Hollow in Drustvar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256222,
@@ -4734,7 +4642,7 @@ NS.RegisterNamedMob(129744, {
 -- === END: 129744 ===
 
 -- === ENTRY: 137640 ===
--- generated: e4a4ef9aab16
+-- generated: 29a8e084dfdd
 NS.RegisterNamedMob(137640, {
     name = "Crimsonwood Prowler",
     subtitle = "Fox",
@@ -4748,7 +4656,6 @@ NS.RegisterNamedMob(137640, {
         { "Status", "Killable" },
     },
     summary = [=[Crimsonwood Prowlers are foxes found at the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -4767,7 +4674,7 @@ NS.RegisterNamedMob(137640, {
 -- === END: 137640 ===
 
 -- === ENTRY: 144778 ===
--- generated: dc62c8d0d0e4
+-- generated: d68da4952bdb
 NS.RegisterNamedMob(144778, {
     name = "Darktide Champion",
     subtitle = "Naga · Darktide",
@@ -4785,7 +4692,6 @@ NS.RegisterNamedMob(144778, {
     summary = [=[
         Darktide Champions are naga found at various locations throughout Kul Tiras and Zandalar that have come under naga attacks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -4827,7 +4733,7 @@ NS.RegisterNamedMob(144778, {
 -- === END: 144778 ===
 
 -- === ENTRY: 150875 ===
--- generated: 2f894e8c3fb1
+-- generated: 6090b6efa833
 NS.RegisterNamedMob(150875, {
     name = "Drust Manifestation",
     subtitle = "Drust",
@@ -4843,7 +4749,6 @@ NS.RegisterNamedMob(150875, {
     summary = [=[
         Drust Manifestation is a Drust ghost located in Ulfar's Den in Drustvar during Balance in All Things.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294530,
@@ -4881,7 +4786,7 @@ NS.RegisterNamedMob(144816, {
 -- === END: 144816 ===
 
 -- === ENTRY: 125464 ===
--- generated: 790e7ef8dcd8
+-- generated: ad5f15de2d25
 NS.RegisterNamedMob(125464, {
     name = "Darkmaw Prowler",
     subtitle = "Wolf",
@@ -4898,7 +4803,6 @@ NS.RegisterNamedMob(125464, {
     summary = [=[
         Darkmaw Prowler are wolves located at the Hangman's Point, Glenbrook Homestead, and Watcher's Wood in Drustvar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -4924,7 +4828,7 @@ NS.RegisterNamedMob(125464, {
 -- === END: 125464 ===
 
 -- === ENTRY: 134706 ===
--- generated: 0775556ece38
+-- generated: 4be2e4937dff
 NS.RegisterNamedMob(134706, {
     name = "Deathcap",
     subtitle = "Fungarian",
@@ -4938,7 +4842,6 @@ NS.RegisterNamedMob(134706, {
         { "Status", "Killable" },
     },
     summary = [=[Deathcap is a fungarian located in the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270152,
@@ -5012,7 +4915,7 @@ NS.RegisterNamedMob(129791, {
 -- === END: 129791 ===
 
 -- === ENTRY: 129794 ===
--- generated: c6cb05141136
+-- generated: ce6c176376e4
 NS.RegisterNamedMob(129794, {
     name = "Deep Woods Leaper",
     subtitle = "Frog",
@@ -5026,7 +4929,6 @@ NS.RegisterNamedMob(129794, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Woods Leapers are frogs located at Shrouded Foothills in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259235,
@@ -5060,7 +4962,7 @@ NS.RegisterNamedMob(128600, {
 -- === END: 128600 ===
 
 -- === ENTRY: 137594 ===
--- generated: e67c9af79904
+-- generated: eb9ff14a2d66
 NS.RegisterNamedMob(137594, {
     name = "Matron Stefania Denholm",
     subtitle = "Matron",
@@ -5074,7 +4976,6 @@ NS.RegisterNamedMob(137594, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Wilona Blackwood is a matron located in the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -5104,7 +5005,7 @@ NS.RegisterNamedMob(137594, {
 -- === END: 137594 ===
 
 -- === ENTRY: 137758 ===
--- generated: 9289e4455165
+-- generated: f64e4c5b2466
 NS.RegisterNamedMob(137758, {
     name = "Drust Evoker",
     subtitle = "Skeleton",
@@ -5118,7 +5019,6 @@ NS.RegisterNamedMob(137758, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Evokers are Drust skeletons located at Gol Osigr in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271144,
@@ -5152,7 +5052,7 @@ NS.RegisterNamedMob(137758, {
 -- === END: 137758 ===
 
 -- === ENTRY: 171251 ===
--- generated: fe56e74305a7
+-- generated: f835af50fa36
 NS.RegisterNamedMob(171251, {
     name = "Drust Behemoth",
     subtitle = "Drust",
@@ -5166,7 +5066,6 @@ NS.RegisterNamedMob(171251, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Behemoth is a Drust located in Gol Inath in Drustvar during Into the Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325549,
@@ -5280,7 +5179,7 @@ NS.RegisterNamedMob(128614, {
 -- === END: 128614 ===
 
 -- === ENTRY: 128345 ===
--- generated: 2f28cffc85aa
+-- generated: ccfefd0bbaf8
 NS.RegisterNamedMob(128345, {
     name = "Deathcursed Terror",
     subtitle = "Wicker man",
@@ -5294,7 +5193,6 @@ NS.RegisterNamedMob(128345, {
         { "Status", "Killable" },
     },
     summary = [=[Deathcursed Terror is a wicker man that appears in Fallhaven after breaking the Cursed Effigy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 281007,
@@ -5354,7 +5252,7 @@ NS.RegisterNamedMob(145495, {
 -- === END: 145495 ===
 
 -- === ENTRY: 145098 ===
--- generated: c57400f48503
+-- generated: 69a2e6a0dd75
 NS.RegisterNamedMob(145098, {
     name = "Deep Watcher",
     subtitle = "Human",
@@ -5370,7 +5268,6 @@ NS.RegisterNamedMob(145098, {
     summary = [=[
         Deep Watchers are humans located at Falcon's Rest in Drustvar during Unintended Consequences. Under the command of Inanis, they performed a ritual on the Void Stone, until they were killed by the adventurers at the behest of Xal'atath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246021,
@@ -5426,7 +5323,7 @@ NS.RegisterNamedMob(144780, {
 -- === END: 144780 ===
 
 -- === ENTRY: 138079 ===
--- generated: f5f86ac3c31a
+-- generated: 3bec4e76207a
 NS.RegisterNamedMob(138079, {
     name = "Darkmaw Pup",
     subtitle = "Wolf",
@@ -5440,7 +5337,6 @@ NS.RegisterNamedMob(138079, {
         { "Status", "Killable" },
     },
     summary = [=[Darkmaw Pups are small wolves found inside a cave just northwest of Arom's Stand in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -5494,7 +5390,7 @@ NS.RegisterNamedMob(134183, {
 -- === END: 134183 ===
 
 -- === ENTRY: 130234 ===
--- generated: 680b9dfa7316
+-- generated: fd8dc78bbb3f
 NS.RegisterNamedMob(130234, {
     name = "Falls Eel",
     subtitle = "Eel",
@@ -5508,7 +5404,6 @@ NS.RegisterNamedMob(130234, {
         { "Status", "Killable" },
     },
     summary = [=[Falls Eels are eels located in the river passing by Fallhaven in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259218,
@@ -5522,7 +5417,7 @@ NS.RegisterNamedMob(130234, {
 -- === END: 130234 ===
 
 -- === ENTRY: 129877 ===
--- generated: efac8e4f8f3b
+-- generated: ff98c968c7e9
 NS.RegisterNamedMob(129877, {
     name = "Ensorcelled Hare",
     subtitle = "Rabbit",
@@ -5536,7 +5431,6 @@ NS.RegisterNamedMob(129877, {
         { "Status", "Killable" },
     },
     summary = [=[Ensorcelled Hares are rabbits located at the Glenbrook Hunting Grounds in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3150,
@@ -5567,7 +5461,7 @@ NS.RegisterNamedMob(129877, {
 -- === END: 129877 ===
 
 -- === ENTRY: 138871 ===
--- generated: c585d87b4bc2
+-- generated: ead116941d57
 NS.RegisterNamedMob(138871, {
     name = "Ernie",
     subtitle = "Fungarian",
@@ -5581,7 +5475,6 @@ NS.RegisterNamedMob(138871, {
         { "Status", "Killable" },
     },
     summary = [=[Ernie is a fungarian located with Mick and Mack in a cave in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269906,
@@ -5606,7 +5499,7 @@ NS.RegisterNamedMob(138871, {
 -- === END: 138871 ===
 
 -- === ENTRY: 124890 ===
--- generated: 62035ae9903f
+-- generated: 0259da5545ed
 NS.RegisterNamedMob(124890, {
     name = "Ensorcelled Bonepicker",
     subtitle = "Raven",
@@ -5620,7 +5513,6 @@ NS.RegisterNamedMob(124890, {
         { "Status", "Killable" },
     },
     summary = [=[Ensorcelled Bonepickers are ravens located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255977,
@@ -5644,7 +5536,7 @@ NS.RegisterNamedMob(124890, {
 -- === END: 124890 ===
 
 -- === ENTRY: 130849 ===
--- generated: ccb126e01e20
+-- generated: f8235fc10fe8
 NS.RegisterNamedMob(130849, {
     name = "Fallen Defender (Drustvar)",
     subtitle = "Skeleton",
@@ -5659,7 +5551,6 @@ NS.RegisterNamedMob(130849, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Defenders are Drust skeletons located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rotten Strike",
@@ -5731,7 +5622,7 @@ NS.RegisterNamedMob(130194, {
 -- === END: 130194 ===
 
 -- === ENTRY: 140124 ===
--- generated: 107ba4aba547
+-- generated: f2904fb01e14
 NS.RegisterNamedMob(140124, {
     name = "Echo of Marshal M. Valentine",
     subtitle = "Human",
@@ -5745,7 +5636,6 @@ NS.RegisterNamedMob(140124, {
         { "Status", "Killable" },
     },
     summary = [=[Echo of Marshal M. Valentine is a human ghost located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270697,
@@ -5797,7 +5687,7 @@ NS.RegisterNamedMob(130163, {
 -- === END: 130163 ===
 
 -- === ENTRY: 124170 ===
--- generated: bea27aec3f72
+-- generated: 1d24191264bc
 NS.RegisterNamedMob(124170, {
     name = "Fallhaven Pig",
     subtitle = "Pig",
@@ -5811,7 +5701,6 @@ NS.RegisterNamedMob(124170, {
         { "Status", "Killable" },
     },
     summary = [=[Fallhaven Pigs are pigs located in Fallhaven in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258203,
@@ -5835,7 +5724,7 @@ NS.RegisterNamedMob(124170, {
 -- === END: 124170 ===
 
 -- === ENTRY: 126264 ===
--- generated: a62c6902d5f5
+-- generated: 31574d4b7fcf
 NS.RegisterNamedMob(126264, {
     name = "Enraged Spirit",
     subtitle = "Human",
@@ -5849,7 +5738,6 @@ NS.RegisterNamedMob(126264, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Spirits are human ghosts located at Barrowknoll Cemetery in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258179,
@@ -5881,7 +5769,7 @@ NS.RegisterNamedMob(126264, {
 -- === END: 126264 ===
 
 -- === ENTRY: 127794 ===
--- generated: a626011d18ab
+-- generated: d7c390ec42f4
 NS.RegisterNamedMob(127794, {
     name = "Frostmange",
     subtitle = "Yeti",
@@ -5895,7 +5783,6 @@ NS.RegisterNamedMob(127794, {
         { "Status", "Killable" },
     },
     summary = [=[Frostmange is a yeti located at Alpine Rise in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259336,
@@ -5920,7 +5807,7 @@ NS.RegisterNamedMob(127794, {
 -- === END: 127794 ===
 
 -- === ENTRY: 137828 ===
--- generated: b5a24a7aa75e
+-- generated: fdfca5b2170d
 NS.RegisterNamedMob(137828, {
     name = "Danir Emberlight",
     subtitle = "Knights of the Ebon Blade",
@@ -5935,7 +5822,6 @@ NS.RegisterNamedMob(137828, {
     summary = [=[
         Danir Emberlight is a Darkfallen death knight located in Drustvar. He attempted to raise Vadekius, opposing the red dragonflight, but was slain by an Alliance adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271140,
@@ -6048,7 +5934,7 @@ NS.RegisterNamedMob(148891, {
 -- === END: 148891 ===
 
 -- === ENTRY: 146917 ===
--- generated: 480e86ebc913
+-- generated: cfcfb27ed8d8
 NS.RegisterNamedMob(146917, {
     name = "Enraged Azerite Elemental",
     subtitle = "Azerite elemental",
@@ -6064,7 +5950,6 @@ NS.RegisterNamedMob(146917, {
     summary = [=[
         Enraged Azerite Elementals are Azerite elementals located in Dead Man's Pass in Vol'dun and in Drustvar during Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -6101,7 +5986,7 @@ NS.RegisterNamedMob(146917, {
 -- === END: 146917 ===
 
 -- === ENTRY: 126522 ===
--- generated: 9935a2a86044
+-- generated: 03b76cea3f03
 NS.RegisterNamedMob(126522, {
     name = "Sister Early",
     subtitle = "Human · Heartsbane Coven",
@@ -6116,7 +6001,6 @@ NS.RegisterNamedMob(126522, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Early is a human located at the Fletcher's Hollow in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256878,
@@ -6175,7 +6059,7 @@ NS.RegisterNamedMob(140252, {
 -- === END: 140252 ===
 
 -- === ENTRY: 127129 ===
--- generated: 9cb1d0fed089
+-- generated: 14ea6a9f0e94
 NS.RegisterNamedMob(127129, {
     name = "Grozgore",
     subtitle = "Trogg · Bonegnasher",
@@ -6190,7 +6074,6 @@ NS.RegisterNamedMob(127129, {
         { "Status", "Killable" },
     },
     summary = [=[Grozgore is a trogg located at the North Pass Caverns in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257181,
@@ -6247,7 +6130,7 @@ NS.RegisterNamedMob(127129, {
 -- === END: 127129 ===
 
 -- === ENTRY: 137914 ===
--- generated: 783d7ee3e140
+-- generated: fa374790f971
 NS.RegisterNamedMob(137914, {
     name = "Grotesque Butcher",
     subtitle = "Beastman",
@@ -6261,7 +6144,6 @@ NS.RegisterNamedMob(137914, {
         { "Status", "Killable" },
     },
     summary = [=[Grotesque Butchers are beastmen located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rend and Tear",
@@ -6325,7 +6207,7 @@ NS.RegisterNamedMob(134190, {
 -- === END: 134190 ===
 
 -- === ENTRY: 124922 ===
--- generated: 570be0223cf8
+-- generated: 36323e286579
 NS.RegisterNamedMob(124922, {
     name = "Helena Gentle",
     subtitle = "Named Creature",
@@ -6340,7 +6222,6 @@ NS.RegisterNamedMob(124922, {
     summary = [=[
         Helena Gentle is a witch located at the Fallhaven in Drustvar. Posing as an old woman, she took up residence in a house down the road from Fallhaven and was involved with a variety of maladies that struck the village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -6374,7 +6255,7 @@ NS.RegisterNamedMob(124922, {
 -- === END: 124922 ===
 
 -- === ENTRY: 138675 ===
--- generated: ffc7b738ecd4
+-- generated: 21a01a860a1e
 NS.RegisterNamedMob(138675, {
     name = "Gorged Boar",
     subtitle = "Boar",
@@ -6388,7 +6269,6 @@ NS.RegisterNamedMob(138675, {
         { "Status", "Killable" },
     },
     summary = [=[Gorged Boar is a boar located at Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge",
@@ -6416,7 +6296,7 @@ NS.RegisterNamedMob(138675, {
 -- === END: 138675 ===
 
 -- === ENTRY: 137748 ===
--- generated: fb7591a41c22
+-- generated: 856262195fa1
 NS.RegisterNamedMob(137748, {
     name = "Grotesque Thrall",
     subtitle = "Beastman",
@@ -6431,7 +6311,6 @@ NS.RegisterNamedMob(137748, {
         { "Status", "Killable" },
     },
     summary = [=[Grotesque Thralls are beastmen located at Fletcher's Hollow in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rotten Discharge",
@@ -6468,7 +6347,7 @@ NS.RegisterNamedMob(137748, {
 -- === END: 137748 ===
 
 -- === ENTRY: 137468 ===
--- generated: 6b8138f1b928
+-- generated: d4bb939ce470
 NS.RegisterNamedMob(137468, {
     name = "Gorging Raven",
     subtitle = "Raven",
@@ -6484,7 +6363,6 @@ NS.RegisterNamedMob(137468, {
     summary = [=[
         Gorging Ravens are ravens located just south of Whitegrove Chapel and around Corlain in Drustvar. They are feasting on the remains of an Unfortunate Merchant. One of them is carrying the keys to the Merchant's Chest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -6505,7 +6383,7 @@ NS.RegisterNamedMob(137468, {
 -- === END: 137468 ===
 
 -- === ENTRY: 127844 ===
--- generated: c53fec1cc66b
+-- generated: 0ff0716c3a85
 NS.RegisterNamedMob(127844, {
     name = "Gluttonous Yeti",
     subtitle = "Yeti",
@@ -6521,7 +6399,6 @@ NS.RegisterNamedMob(127844, {
     summary = [=[
         The Gluttonous Yeti is a yeti located in Gol Koval in Drustvar. It appears after interacting with the Lost Goat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259264,
@@ -6561,7 +6438,7 @@ NS.RegisterNamedMob(127844, {
 -- === END: 127844 ===
 
 -- === ENTRY: 124921 ===
--- generated: f6b998eb86d0
+-- generated: a5daeab60313
 NS.RegisterNamedMob(124921, {
     name = "Harbor Raven",
     subtitle = "Raven",
@@ -6575,7 +6452,6 @@ NS.RegisterNamedMob(124921, {
         { "Status", "Killable" },
     },
     summary = [=[Harbor Ravens are ravens located at Carver's Harbor in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -6596,7 +6472,7 @@ NS.RegisterNamedMob(124921, {
 -- === END: 124921 ===
 
 -- === ENTRY: 135868 ===
--- generated: 2059962635be
+-- generated: 5b1ba1ff22d5
 NS.RegisterNamedMob(135868, {
     name = "Greenstalker",
     subtitle = "Wolf",
@@ -6613,7 +6489,6 @@ NS.RegisterNamedMob(135868, {
     summary = [=[
         Greenstalker is a wolf located in the Snowmelt Foothills in Drustvar. Once a protector of Drustvar's forests, he has been corrupted by the Heartsbane Coven.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -6646,7 +6521,7 @@ NS.RegisterNamedMob(135868, {
 -- === END: 135868 ===
 
 -- === ENTRY: 128623 ===
--- generated: 5f4d842d59cd
+-- generated: 52f13f0646c3
 NS.RegisterNamedMob(128623, {
     name = "Harbor Crab",
     subtitle = "Crab",
@@ -6660,7 +6535,6 @@ NS.RegisterNamedMob(128623, {
         { "Status", "Killable" },
     },
     summary = [=[Harbor Crabs are crabs located on Brackish Coast in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243563,
@@ -6674,7 +6548,7 @@ NS.RegisterNamedMob(128623, {
 -- === END: 128623 ===
 
 -- === ENTRY: 133841 ===
--- generated: 1aefccf4cff5
+-- generated: ddf1133c553e
 NS.RegisterNamedMob(133841, {
     name = "Captain Goodspeed",
     subtitle = "Human · Goodspeed's Guard",
@@ -6689,7 +6563,6 @@ NS.RegisterNamedMob(133841, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Goodspeed is a human located at Pikeman's Ridge in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270538,
@@ -6721,7 +6594,7 @@ NS.RegisterNamedMob(133841, {
 -- === END: 133841 ===
 
 -- === ENTRY: 133103 ===
--- generated: b8e243077b9e
+-- generated: 69d4fea80cec
 NS.RegisterNamedMob(133103, {
     name = "Matron Elsbeth Garrick",
     subtitle = "Matron · Heartsbane Coven",
@@ -6737,7 +6610,6 @@ NS.RegisterNamedMob(133103, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Elsbeth Garrick is a matron located in the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -6789,7 +6661,7 @@ NS.RegisterNamedMob(133103, {
 -- === END: 133103 ===
 
 -- === ENTRY: 129835 ===
--- generated: 39b23cc022a1
+-- generated: 93e7b2ebb87f
 NS.RegisterNamedMob(129835, {
     name = "Gorehorn",
     subtitle = "Stag",
@@ -6803,7 +6675,6 @@ NS.RegisterNamedMob(129835, {
         { "Status", "Killable" },
     },
     summary = [=[Gorehorn is a stag located at the Glenbrook Hunting Grounds in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256378,
@@ -6858,7 +6729,7 @@ NS.RegisterNamedMob(129835, {
 -- === END: 129835 ===
 
 -- === ENTRY: 128625 ===
--- generated: 3c146b2b0693
+-- generated: 0c46a5da9d5e
 NS.RegisterNamedMob(128625, {
     name = "Harbor Gull",
     subtitle = "Seagull",
@@ -6874,7 +6745,6 @@ NS.RegisterNamedMob(128625, {
     summary = [=[
         Harbor Gulls are seagulls located in Anyport in Drustvar and at Mariner's Stand in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -6888,7 +6758,7 @@ NS.RegisterNamedMob(128625, {
 -- === END: 128625 ===
 
 -- === ENTRY: 137329 ===
--- generated: 133736882183
+-- generated: 63498b7b4797
 NS.RegisterNamedMob(137329, {
     name = "Grove Watcher",
     subtitle = "Raven",
@@ -6902,7 +6772,6 @@ NS.RegisterNamedMob(137329, {
         { "Status", "Killable" },
     },
     summary = [=[Grove Watchers are ravens located around Teller Farm in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -6923,7 +6792,7 @@ NS.RegisterNamedMob(137329, {
 -- === END: 137329 ===
 
 -- === ENTRY: 133183 ===
--- generated: 08d97b661637
+-- generated: 9d6f10e0d44b
 NS.RegisterNamedMob(133183, {
     name = "Gnarled Brute",
     subtitle = "Wicker brute",
@@ -6938,7 +6807,6 @@ NS.RegisterNamedMob(133183, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarled Brutes are wicker brutes located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crash",
@@ -6964,7 +6832,7 @@ NS.RegisterNamedMob(133183, {
 -- === END: 133183 ===
 
 -- === ENTRY: 124882 ===
--- generated: 0f72900be129
+-- generated: d97852de2e62
 NS.RegisterNamedMob(124882, {
     name = "Roland Hacksaw",
     subtitle = "Human",
@@ -6980,7 +6848,6 @@ NS.RegisterNamedMob(124882, {
     summary = [=[
         Roland Hacksaw is a human located at the Carver's Harbor in Drustvar. He is considered one of the finest butchers in the region. Roland has been afflicted by the witches' curse and is constantly grinding meat - not caring if the meat is from a standard pig or a hexed human.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258197,
@@ -7019,7 +6886,7 @@ NS.RegisterNamedMob(124882, {
 -- === END: 124882 ===
 
 -- === ENTRY: 137132 ===
--- generated: 02e0cb986cd1
+-- generated: 4ae0f4a6e391
 NS.RegisterNamedMob(137132, {
     name = "Hexbound Familiar",
     subtitle = "Wicker beast",
@@ -7033,7 +6900,6 @@ NS.RegisterNamedMob(137132, {
         { "Status", "Killable" },
     },
     summary = [=[Hexbound Familiars are wicker beasts located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soulsteal",
@@ -7062,7 +6928,7 @@ NS.RegisterNamedMob(137132, {
 -- === END: 137132 ===
 
 -- === ENTRY: 143951 ===
--- generated: d632ea88866e
+-- generated: 442a009bda90
 NS.RegisterNamedMob(143951, {
     name = "Hexed Dreadmaw",
     subtitle = "Thresher shark",
@@ -7076,7 +6942,6 @@ NS.RegisterNamedMob(143951, {
         { "Status", "Killable" },
     },
     summary = [=[Hexed Dreadmaws are thresher sharks located in the waters around the Crimson Coast in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270591,
@@ -7095,7 +6960,7 @@ NS.RegisterNamedMob(143951, {
 -- === END: 143951 ===
 
 -- === ENTRY: 143929 ===
--- generated: 208e9c056c0c
+-- generated: 53b7225406a1
 NS.RegisterNamedMob(143929, {
     name = "Hexed Craghopper",
     subtitle = "Goat",
@@ -7111,7 +6976,6 @@ NS.RegisterNamedMob(143929, {
     summary = [=[
         Hexed Craghoppers are cursed goats located atop a small mountain peak in northern Drustvar, east of the North Pass Caverns and west of Autumnvale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256222,
@@ -7130,7 +6994,7 @@ NS.RegisterNamedMob(143929, {
 -- === END: 143929 ===
 
 -- === ENTRY: 133501 ===
--- generated: bfb6d8db8e27
+-- generated: a317eb413b00
 NS.RegisterNamedMob(133501, {
     name = "Hexed Brambleback",
     subtitle = "Bramblebear",
@@ -7144,7 +7008,6 @@ NS.RegisterNamedMob(133501, {
         { "Status", "Killable" },
     },
     summary = [=[Hexed Bramblebacks are bramblebears located in the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270121,
@@ -7167,7 +7030,7 @@ NS.RegisterNamedMob(133501, {
 -- === END: 133501 ===
 
 -- === ENTRY: 137129 ===
--- generated: 3ce100f909ae
+-- generated: 4c99a84514e2
 NS.RegisterNamedMob(137129, {
     name = "Hexbound Construct",
     subtitle = "Wicker brute",
@@ -7182,7 +7045,6 @@ NS.RegisterNamedMob(137129, {
         { "Status", "Killable" },
     },
     summary = [=[Hexbound Constructs are wicker brutes located in Arom's Crossing in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257275,
@@ -7211,7 +7073,7 @@ NS.RegisterNamedMob(137129, {
 -- === END: 137129 ===
 
 -- === ENTRY: 145299 ===
--- generated: 48aef36c7b8c
+-- generated: 3eafcaeac8ff
 NS.RegisterNamedMob(145299, {
     name = "Harpoon Launcher",
     subtitle = "Ballista · Darktide",
@@ -7226,7 +7088,6 @@ NS.RegisterNamedMob(145299, {
         { "Status", "Destroyable" },
     },
     summary = [=[Harpoon Launchers are ballistae located on Kul Tiras and Zandalar during Naga Attack!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 282887,
@@ -7266,7 +7127,7 @@ NS.RegisterNamedMob(145299, {
 -- === END: 145299 ===
 
 -- === ENTRY: 132195 ===
--- generated: 11a2638697a7
+-- generated: 08a5006a6d8b
 NS.RegisterNamedMob(132195, {
     name = "Hexenwolf Tracker",
     subtitle = "Wolf",
@@ -7280,7 +7141,6 @@ NS.RegisterNamedMob(132195, {
         { "Status", "Killable" },
     },
     summary = [=[Hexenwolf Trackers are wolves located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -7303,7 +7163,7 @@ NS.RegisterNamedMob(132195, {
 -- === END: 132195 ===
 
 -- === ENTRY: 134774 ===
--- generated: 065bb2a7edc1
+-- generated: 9593357cdef0
 NS.RegisterNamedMob(134774, {
     name = "Hexed Raven",
     subtitle = "Raven",
@@ -7317,7 +7177,6 @@ NS.RegisterNamedMob(134774, {
         { "Status", "Killable" },
     },
     summary = [=[Hexed Ravens are ravens located at the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -7338,7 +7197,7 @@ NS.RegisterNamedMob(134774, {
 -- === END: 134774 ===
 
 -- === ENTRY: 131538 ===
--- generated: f43153e802dd
+-- generated: a1e8d11a2a51
 NS.RegisterNamedMob(131538, {
     name = "Heartsbane Sister",
     subtitle = "Witch · Heartsbane Coven",
@@ -7354,7 +7213,6 @@ NS.RegisterNamedMob(131538, {
         { "Status", "Killable" },
     },
     summary = [=[Heartsbane Sisters are witches located at the Corlain Armory in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256915,
@@ -7394,7 +7252,7 @@ NS.RegisterNamedMob(131538, {
 -- === END: 131538 ===
 
 -- === ENTRY: 138618 ===
--- generated: fc50a4ccfdae
+-- generated: 42b28e94c323
 NS.RegisterNamedMob(138618, {
     name = "Haywire Golem",
     subtitle = "Harvest golem",
@@ -7408,7 +7266,6 @@ NS.RegisterNamedMob(138618, {
         { "Status", "Killable" },
     },
     summary = [=[Haywire Golem is a harvest golem located at Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Malfunctioning Jolt",
@@ -7440,7 +7297,7 @@ NS.RegisterNamedMob(138618, {
 -- === END: 138618 ===
 
 -- === ENTRY: 137587 ===
--- generated: f2e930080621
+-- generated: 1491014da09c
 NS.RegisterNamedMob(137587, {
     name = "Haunted Servitor (Drustvar)",
     subtitle = "Wicker man",
@@ -7454,7 +7311,6 @@ NS.RegisterNamedMob(137587, {
         { "Status", "Killable" },
     },
     summary = [=[Haunted Servitors are wicker men located in Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 281007,
@@ -7501,7 +7357,7 @@ NS.RegisterNamedMob(137587, {
 -- === END: 137587 ===
 
 -- === ENTRY: 142278 ===
--- generated: e62935a97a0f
+-- generated: 75e6248bb70e
 NS.RegisterNamedMob(142278, {
     name = "Hexed Thornclaw",
     subtitle = "Thornclaw",
@@ -7515,7 +7371,6 @@ NS.RegisterNamedMob(142278, {
         { "Status", "Killable" },
     },
     summary = [=[Hexed Thornclaws are thornclaws located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187645,
@@ -7564,7 +7419,7 @@ NS.RegisterNamedMob(128347, {
 -- === END: 128347 ===
 
 -- === ENTRY: 129764 ===
--- generated: 2224e92409da
+-- generated: f18c4b29292c
 NS.RegisterNamedMob(129764, {
     name = "Hexcrazed Doe",
     subtitle = "Deer",
@@ -7578,7 +7433,6 @@ NS.RegisterNamedMob(129764, {
         { "Status", "Killable" },
     },
     summary = [=[Hexcrazed Does are deer located at the Glenbrook Hunting Grounds in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256382,
@@ -7600,7 +7454,7 @@ NS.RegisterNamedMob(129764, {
 -- === END: 129764 ===
 
 -- === ENTRY: 124814 ===
--- generated: 5fc4cb4ce2be
+-- generated: 9ae89e0132ab
 NS.RegisterNamedMob(124814, {
     name = "Hexed Howler",
     subtitle = "Wolf",
@@ -7614,7 +7468,6 @@ NS.RegisterNamedMob(124814, {
         { "Status", "Killable" },
     },
     summary = [=[Hexed Howlers are wolves located at Carver's Harbor in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -7640,7 +7493,7 @@ NS.RegisterNamedMob(124814, {
 -- === END: 124814 ===
 
 -- === ENTRY: 134237 ===
--- generated: 6345f6dfc639
+-- generated: 6d09e7f33d2e
 NS.RegisterNamedMob(134237, {
     name = "Heartsbane Disciple",
     subtitle = "Human · Heartsbane Coven",
@@ -7656,7 +7509,6 @@ NS.RegisterNamedMob(134237, {
         { "Status", "Killable" },
     },
     summary = [=[Heartsbane Disciples are humans located at Upper Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ruinous Bolt",
@@ -7696,7 +7548,7 @@ NS.RegisterNamedMob(134237, {
 -- === END: 134237 ===
 
 -- === ENTRY: 128361 ===
--- generated: cbbfd7d6098c
+-- generated: 4e4f61e20ed2
 NS.RegisterNamedMob(128361, {
     name = "Hexcrazed Greatstag",
     subtitle = "Stag",
@@ -7710,7 +7562,6 @@ NS.RegisterNamedMob(128361, {
         { "Status", "Killable" },
     },
     summary = [=[Hexcrazed Greatstags are stags located at the Glenbrook Hunting Grounds in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256387,
@@ -7734,7 +7585,7 @@ NS.RegisterNamedMob(128361, {
 -- === END: 128361 ===
 
 -- === ENTRY: 126410 ===
--- generated: f4d76a897b20
+-- generated: 718b70befd01
 NS.RegisterNamedMob(126410, {
     name = "Heartsbane Acolyte",
     subtitle = "Human · Heartsbane Coven",
@@ -7749,7 +7600,6 @@ NS.RegisterNamedMob(126410, {
         { "Status", "Killable" },
     },
     summary = [=[Heartsbane Acolytes are humans located at the Elderstone Mine in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -7775,7 +7625,7 @@ NS.RegisterNamedMob(126410, {
 -- === END: 126410 ===
 
 -- === ENTRY: 132194 ===
--- generated: be4645e610cc
+-- generated: 6f2a4cfb4349
 NS.RegisterNamedMob(132194, {
     name = "Hexenwolf Alpha",
     subtitle = "Wolf",
@@ -7789,7 +7639,6 @@ NS.RegisterNamedMob(132194, {
         { "Status", "Killable" },
     },
     summary = [=[Hexenwolf Alphas are wolves located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256476,
@@ -7809,7 +7658,7 @@ NS.RegisterNamedMob(132194, {
 -- === END: 132194 ===
 
 -- === ENTRY: heartwood_soldier ===
--- generated: 9f6fd2110e31
+-- generated: 63969f3c78d8
 NS.RegisterNamedMob("heartwood_soldier", {
     name = "Heartwood Soldier",
     subtitle = "Wicker man",
@@ -7823,7 +7672,6 @@ NS.RegisterNamedMob("heartwood_soldier", {
         { "Status", "Killable" },
     },
     summary = [=[Heartwood Soldiers are wicker men located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257258,
@@ -7846,7 +7694,7 @@ NS.RegisterNamedMob("heartwood_soldier", {
 -- === END: heartwood_soldier ===
 
 -- === ENTRY: 134754 ===
--- generated: fc00a165da86
+-- generated: 4e62fd7765d6
 NS.RegisterNamedMob(134754, {
     name = "Hyo'gi",
     subtitle = "Bramblebear",
@@ -7860,7 +7708,6 @@ NS.RegisterNamedMob(134754, {
         { "Status", "Killable" },
     },
     summary = [=[Hyo'gi is a bramblebear located in the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270119,
@@ -7907,7 +7754,7 @@ NS.RegisterNamedMob(134754, {
 -- === END: 134754 ===
 
 -- === ENTRY: hexthralled_crossbowman ===
--- generated: ba6e4617998a
+-- generated: b80b6b209a5f
 NS.RegisterNamedMob("hexthralled_crossbowman", {
     name = "Hexthralled Crossbowman",
     subtitle = "Human · Goodspeed's Guard",
@@ -7922,7 +7769,6 @@ NS.RegisterNamedMob("hexthralled_crossbowman", {
         { "Status", "Killable" },
     },
     summary = [=[Hexthralled Crossbowmen are humans located at the Watchman's Rise in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277441,
@@ -7980,7 +7826,7 @@ NS.RegisterNamedMob("hexthralled_crossbowman", {
 -- === END: hexthralled_crossbowman ===
 
 -- === ENTRY: 134307 ===
--- generated: 87d883bffcd9
+-- generated: 492f467f3989
 NS.RegisterNamedMob(134307, {
     name = "Hexthralled Courser",
     subtitle = "Horse · Heartsbane Coven",
@@ -7995,7 +7841,6 @@ NS.RegisterNamedMob(134307, {
         { "Status", "Killable" },
     },
     summary = [=[Hexthralled Coursers are horses located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Surge",
@@ -8016,7 +7861,7 @@ NS.RegisterNamedMob(134307, {
 -- === END: 134307 ===
 
 -- === ENTRY: 131534 ===
--- generated: b5e6ee3df7ae
+-- generated: d2f285533da3
 NS.RegisterNamedMob(131534, {
     name = "Hexthralled Guardsman",
     subtitle = "Human",
@@ -8031,7 +7876,6 @@ NS.RegisterNamedMob(131534, {
         { "Status", "Killable" },
     },
     summary = [=[Hexthralled Guardsmen are humans located at the Watchman's Rise in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261827,
@@ -8099,7 +7943,7 @@ NS.RegisterNamedMob(130165, {
 -- === END: 130165 ===
 
 -- === ENTRY: 138295 ===
--- generated: ae0ae88c2dfe
+-- generated: d11a55a5c0e3
 NS.RegisterNamedMob(138295, {
     name = "Sister Hilga",
     subtitle = "Witch · Heartsbane Coven",
@@ -8114,7 +7958,6 @@ NS.RegisterNamedMob(138295, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Hilga is a witch located in Arom's Crossing in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277626,
@@ -8149,7 +7992,7 @@ NS.RegisterNamedMob(138295, {
 -- === END: 138295 ===
 
 -- === ENTRY: 131735 ===
--- generated: 67cab0058de5
+-- generated: 8b98a56b9717
 NS.RegisterNamedMob(131735, {
     name = "Idej the Wise",
     subtitle = "Gnome",
@@ -8165,7 +8008,6 @@ NS.RegisterNamedMob(131735, {
     summary = [=[
         Idej the Wise is a gnome located in Drustvar. He constantly walks around a campfire while talking to Taptaf, pausing to unsuccessfully test a fire spell on it. He must be killed to initiate the quest Taptaf the Pig!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball",
@@ -8214,7 +8056,7 @@ NS.RegisterNamedMob(131735, {
 -- === END: 131735 ===
 
 -- === ENTRY: 137134 ===
--- generated: 07acfd25940c
+-- generated: bd5ef7600105
 NS.RegisterNamedMob(137134, {
     name = "Hexthralled Soldier",
     subtitle = "Human · Heartsbane Coven",
@@ -8229,7 +8071,6 @@ NS.RegisterNamedMob(137134, {
         { "Status", "Killable" },
     },
     summary = [=[Hexthralled Soldiers are humans located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Saber Slice",
@@ -8269,7 +8110,7 @@ NS.RegisterNamedMob(137134, {
 -- === END: 137134 ===
 
 -- === ENTRY: 131519 ===
--- generated: da804a158c51
+-- generated: 27cca24aa838
 NS.RegisterNamedMob(131519, {
     name = "Hexthralled Falconer",
     subtitle = "Human · Heartsbane Coven",
@@ -8285,7 +8126,6 @@ NS.RegisterNamedMob(131519, {
         { "Status", "Killable" },
     },
     summary = [=[Hexthralled Falconers are humans located at the Corlain Aviary in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261861,
@@ -8323,7 +8163,7 @@ NS.RegisterNamedMob(131519, {
 -- === END: 131519 ===
 
 -- === ENTRY: 133111 ===
--- generated: 6375dd18ab78
+-- generated: 3a8d3469d717
 NS.RegisterNamedMob(133111, {
     name = "Hexwood Seer",
     subtitle = "Witch",
@@ -8338,7 +8178,6 @@ NS.RegisterNamedMob(133111, {
         { "Status", "Killable" },
     },
     summary = [=[Hexwood Seers are witches located in the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -8374,7 +8213,7 @@ NS.RegisterNamedMob(133111, {
 -- === END: 133111 ===
 
 -- === ENTRY: 148212 ===
--- generated: f2aa7410abb7
+-- generated: d43e744eeb03
 NS.RegisterNamedMob(148212, {
     name = "Infested Grunt",
     subtitle = "Infested",
@@ -8388,7 +8227,6 @@ NS.RegisterNamedMob(148212, {
         { "Status", "Killable" },
     },
     summary = [=[Infested Grunts are infested located in Teller Farm in Drustvar during Faction Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174923,
@@ -8416,7 +8254,7 @@ NS.RegisterNamedMob(148212, {
 -- === END: 148212 ===
 
 -- === ENTRY: 152589 ===
--- generated: 180f0d1dc1c9
+-- generated: a0958ea4f62c
 NS.RegisterNamedMob(152589, {
     name = "Inanis",
     subtitle = "High elf",
@@ -8433,7 +8271,6 @@ NS.RegisterNamedMob(152589, {
     summary = [=[
         Inanis is a high elf found in Falcon's Rest in Drustvar, leading a group of novice Deep Watchers in a ritual to harness the power of the Void Stone. She is killed by the adventurer at the behest of Xal'atath, who then coaxes them into unleashing the Void Stone's power, giving her the strength needed to escape the blade and possess Inanis's body, corrupting it in the process. Inanis's final words suggest that she accepted becoming a vessel for Xal'atath as her true purpose.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260235,
@@ -8463,7 +8300,7 @@ NS.RegisterNamedMob(152589, {
 -- === END: 152589 ===
 
 -- === ENTRY: 133889 ===
--- generated: aa418b2eeba6
+-- generated: 76b64e46593a
 NS.RegisterNamedMob(133889, {
     name = "Hexthralled Halberdier",
     subtitle = "Human · Goodspeed's Guard",
@@ -8479,7 +8316,6 @@ NS.RegisterNamedMob(133889, {
         { "Status", "Killable" },
     },
     summary = [=[Hexthralled Halberdiers are humans located at the Pikeman's Ridge in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270451,
@@ -8506,7 +8342,7 @@ NS.RegisterNamedMob(133889, {
 -- === END: 133889 ===
 
 -- === ENTRY: 146608 ===
--- generated: fa997f419a82
+-- generated: 95b7a7afcb9f
 NS.RegisterNamedMob(146608, {
     name = "Hexthralled Lumberjack",
     subtitle = "Human",
@@ -8520,7 +8356,6 @@ NS.RegisterNamedMob(146608, {
         { "Status", "Killable" },
     },
     summary = [=[Hexthralled Lumberjacks are humans located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279039,
@@ -8550,7 +8385,7 @@ NS.RegisterNamedMob(146608, {
 -- === END: 146608 ===
 
 -- === ENTRY: 133112 ===
--- generated: 22307ae147f1
+-- generated: e35edbbdd8d3
 NS.RegisterNamedMob(133112, {
     name = "Hexwood Binder",
     subtitle = "Witch",
@@ -8565,7 +8400,6 @@ NS.RegisterNamedMob(133112, {
         { "Status", "Killable" },
     },
     summary = [=[Hexwood Binders are witches located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256878,
@@ -8674,7 +8508,7 @@ NS.RegisterNamedMob(130164, {
 -- === END: 130164 ===
 
 -- === ENTRY: 138088 ===
--- generated: be92b7c57f69
+-- generated: 795f633b6204
 NS.RegisterNamedMob(138088, {
     name = "Hexwood Sentry",
     subtitle = "Wicker brute",
@@ -8688,7 +8522,6 @@ NS.RegisterNamedMob(138088, {
         { "Status", "Killable" },
     },
     summary = [=[Hexwood Sentries are wicker brutes located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crash",
@@ -8716,7 +8549,7 @@ NS.RegisterNamedMob(138088, {
 -- === END: 138088 ===
 
 -- === ENTRY: 133351 ===
--- generated: e281c7a51798
+-- generated: e96d9332fa28
 NS.RegisterNamedMob(133351, {
     name = "Matron Letitia",
     subtitle = "Matron · Heartsbane Coven",
@@ -8731,7 +8564,6 @@ NS.RegisterNamedMob(133351, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Letitia is a matron located at Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257015,
@@ -8768,7 +8600,7 @@ NS.RegisterNamedMob(133351, {
 -- === END: 133351 ===
 
 -- === ENTRY: 136614 ===
--- generated: c93dc0efc9ba
+-- generated: a6d338b0307a
 NS.RegisterNamedMob(136614, {
     name = "Infused Bedrock",
     subtitle = "Azerite elemental",
@@ -8785,7 +8617,6 @@ NS.RegisterNamedMob(136614, {
     summary = [=[
         Infused Bedrocks are Azerite elementals located in Stormsong Valley, Drustvar, Tiragarde Sound, Nazmir, Vol'dun, and Zuldazar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275507,
@@ -8812,7 +8643,7 @@ NS.RegisterNamedMob(136614, {
 -- === END: 136614 ===
 
 -- === ENTRY: 135771 ===
--- generated: 815821da070a
+-- generated: 98b49ffed25e
 NS.RegisterNamedMob(135771, {
     name = "Irontide Brigand",
     subtitle = "Human · Irontide Raiders",
@@ -8828,7 +8659,6 @@ NS.RegisterNamedMob(135771, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Brigands are humans located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269996,
@@ -8868,7 +8698,7 @@ NS.RegisterNamedMob(135771, {
 -- === END: 135771 ===
 
 -- === ENTRY: 142097 ===
--- generated: be1ab4f73251
+-- generated: 14442ac3bf5e
 NS.RegisterNamedMob(142097, {
     name = "Korvash",
     subtitle = "Skeleton",
@@ -8882,7 +8712,6 @@ NS.RegisterNamedMob(142097, {
         { "Status", "Killable" },
     },
     summary = [=[Korvash is a skeletal Drust located in Drustvar. He uses a fairly unique model for such a mob.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of the Drust",
@@ -8903,7 +8732,7 @@ NS.RegisterNamedMob(142097, {
 -- === END: 142097 ===
 
 -- === ENTRY: 126441 ===
--- generated: 0175b30a71ac
+-- generated: 3aeaa68a835f
 NS.RegisterNamedMob(126441, {
     name = "Matron Levae",
     subtitle = "Matron · Heartsbane Coven",
@@ -8920,7 +8749,6 @@ NS.RegisterNamedMob(126441, {
     summary = [=[
         Matron Levae is a matron located at the Elderstone Mine in Drustvar. She ordered her minions to take the town of Fletcher's Hollow, but was stopped by adventurers sent by Evelyn Pare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -8943,7 +8771,7 @@ NS.RegisterNamedMob(126441, {
 -- === END: 126441 ===
 
 -- === ENTRY: 137371 ===
--- generated: b80de3741cb7
+-- generated: 9b656cc76de8
 NS.RegisterNamedMob(137371, {
     name = "Sister Lilias",
     subtitle = "Witch · Heartsbane Coven",
@@ -8960,7 +8788,6 @@ NS.RegisterNamedMob(137371, {
     summary = [=[
         Sister Lilias is a witch located north of Corlain in Drustvar. She is guarded by two Thorned Snarler.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256880,
@@ -8985,7 +8812,7 @@ NS.RegisterNamedMob(137371, {
 -- === END: 137371 ===
 
 -- === ENTRY: 125401 ===
--- generated: afd70181b09d
+-- generated: 6c9b286d3329
 NS.RegisterNamedMob(125401, {
     name = "Invasive Quillrat",
     subtitle = "Porcupine",
@@ -8999,7 +8826,6 @@ NS.RegisterNamedMob(125401, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Quillrats are porcupines located at Hawthorne's Plot in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256314,
@@ -9031,7 +8857,7 @@ NS.RegisterNamedMob(125401, {
 -- === END: 125401 ===
 
 -- === ENTRY: 137454 ===
--- generated: 967e370b6334
+-- generated: f9e82832b872
 NS.RegisterNamedMob(137454, {
     name = "Interdimensional Abomination",
     subtitle = "Fleshbeast",
@@ -9047,7 +8873,6 @@ NS.RegisterNamedMob(137454, {
     summary = [=[
         Interdimensional Abomination is a fleshbeast that appears from the Wormhole during the construction of the inn in Krazzlefrazz Outpost in Drustvar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273632,
@@ -9063,7 +8888,7 @@ NS.RegisterNamedMob(137454, {
 -- === END: 137454 ===
 
 -- === ENTRY: 127877 ===
--- generated: 43509b771306
+-- generated: ad89b10483ae
 NS.RegisterNamedMob(127877, {
     name = "Longfang",
     subtitle = "Wolf",
@@ -9079,7 +8904,6 @@ NS.RegisterNamedMob(127877, {
     summary = [=[
         Longfang is a wolf located at Hunter's Run in Drustvar. The wolf is locked in eternal combat with Henry Breakwater.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -9127,7 +8951,7 @@ NS.RegisterNamedMob(127877, {
 -- === END: 127877 ===
 
 -- === ENTRY: 135777 ===
--- generated: 984548350f9b
+-- generated: b023670b2dd6
 NS.RegisterNamedMob(135777, {
     name = "Irontide Bruiser",
     subtitle = "Human · Irontide Raiders",
@@ -9142,7 +8966,6 @@ NS.RegisterNamedMob(135777, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Bruisers are humans located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269999,
@@ -9165,7 +8988,7 @@ NS.RegisterNamedMob(135777, {
 -- === END: 135777 ===
 
 -- === ENTRY: 136236 ===
--- generated: d77f12e52eca
+-- generated: 6af5d80d5be6
 NS.RegisterNamedMob(136236, {
     name = "Irontide Enforcer",
     subtitle = "Human · Irontide Raiders",
@@ -9181,7 +9004,6 @@ NS.RegisterNamedMob(136236, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Enforcers are humans located in Anyport in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269999,
@@ -9211,7 +9033,7 @@ NS.RegisterNamedMob(136236, {
 -- === END: 136236 ===
 
 -- === ENTRY: 135796 ===
--- generated: 055a3d368b68
+-- generated: 34c5ef0ac955
 NS.RegisterNamedMob(135796, {
     name = "Captain Leadfist",
     subtitle = "Human · Irontide Raiders",
@@ -9227,7 +9049,6 @@ NS.RegisterNamedMob(135796, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Leadfist is a human located at Chandlery Wharf in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270132,
@@ -9291,7 +9112,7 @@ NS.RegisterNamedMob(137937, {
 -- === END: 137937 ===
 
 -- === ENTRY: 140120 ===
--- generated: 3a2de02af085
+-- generated: 1d358fa0aabc
 NS.RegisterNamedMob(140120, {
     name = "Long-Forgotten Shade",
     subtitle = "Shade",
@@ -9305,7 +9126,6 @@ NS.RegisterNamedMob(140120, {
         { "Status", "Killable" },
     },
     summary = [=[Long-Forgotten Shades are shades located in Drustvar during What Remains of Marshal M. Valentine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273537,
@@ -9330,7 +9150,7 @@ NS.RegisterNamedMob(140120, {
 -- === END: 140120 ===
 
 -- === ENTRY: 128385 ===
--- generated: c887c1b0c2d0
+-- generated: 89d43984729c
 NS.RegisterNamedMob(128385, {
     name = "Lowlands Doe",
     subtitle = "Deer",
@@ -9344,7 +9164,6 @@ NS.RegisterNamedMob(128385, {
         { "Status", "Killable" },
     },
     summary = [=[Lowlands Does is a deer located in the Shrouded Foothills in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256382,
@@ -9385,7 +9204,7 @@ NS.RegisterNamedMob(131364, {
 -- === END: 131364 ===
 
 -- === ENTRY: 135773 ===
--- generated: 99c6930d01d2
+-- generated: 1a73bb089564
 NS.RegisterNamedMob(135773, {
     name = "Irontide Mastiff",
     subtitle = "Mastiff · Irontide Raiders",
@@ -9400,7 +9219,6 @@ NS.RegisterNamedMob(135773, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Mastiffs are mastiffs located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -9421,7 +9239,7 @@ NS.RegisterNamedMob(135773, {
 -- === END: 135773 ===
 
 -- === ENTRY: 148601 ===
--- generated: 808f8ae6a132
+-- generated: d346c3936a26
 NS.RegisterNamedMob(148601, {
     name = "Soulbinder Kraj'tess",
     subtitle = "Naga · Darktide",
@@ -9436,7 +9254,6 @@ NS.RegisterNamedMob(148601, {
         { "Status", "Killable" },
     },
     summary = [=[Soulbinder Kraj'tess is a naga located at Carver's Harbor in Drustvar and in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277822,
@@ -9471,7 +9288,7 @@ NS.RegisterNamedMob(148601, {
 -- === END: 148601 ===
 
 -- === ENTRY: 136613 ===
--- generated: 3f0512dba4ad
+-- generated: ab1b961774fb
 NS.RegisterNamedMob(136613, {
     name = "Infused Crag",
     subtitle = "Azerite elemental",
@@ -9488,7 +9305,6 @@ NS.RegisterNamedMob(136613, {
     summary = [=[
         Infused Crags are Azerite elementals located in Stormsong Valley, Drustvar, Tiragarde Sound, Nazmir, Vol'dun, and Zuldazar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272348,
@@ -9515,7 +9331,7 @@ NS.RegisterNamedMob(136613, {
 -- === END: 136613 ===
 
 -- === ENTRY: 137921 ===
--- generated: 3974a7b3f48d
+-- generated: 417282c625e1
 NS.RegisterNamedMob(137921, {
     name = "Invading Timberclaw",
     subtitle = "Wicker man",
@@ -9531,7 +9347,6 @@ NS.RegisterNamedMob(137921, {
     summary = [=[
         Invading Timberclaws are wicker men found at Whitegrove Chapel in Drustvar when Wedding Crashers is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257258,
@@ -9549,7 +9364,7 @@ NS.RegisterNamedMob(137921, {
 -- === END: 137921 ===
 
 -- === ENTRY: 136616 ===
--- generated: 7acb7a8a4e25
+-- generated: be9667414ab4
 NS.RegisterNamedMob(136616, {
     name = "Minor Azerite Infused Elemental",
     subtitle = "Azerite elemental",
@@ -9565,7 +9380,6 @@ NS.RegisterNamedMob(136616, {
     summary = [=[
         Minor Azerite Infused Elementals are Azerite elemental oozelings located in Stormsong Valley, Drustvar, Tiragarde Sound, Nazmir, Vol'dun, and Zuldazar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272342,
@@ -9603,7 +9417,7 @@ NS.RegisterNamedMob(129913, {
 -- === END: 129913 ===
 
 -- === ENTRY: 138870 ===
--- generated: f5ef82ce7c11
+-- generated: 6d36aa07fca1
 NS.RegisterNamedMob(138870, {
     name = "Mick",
     subtitle = "Fungarian",
@@ -9617,7 +9431,6 @@ NS.RegisterNamedMob(138870, {
         { "Status", "Killable" },
     },
     summary = [=[Mick is a fungarian located with Mack and Ernie in a cave in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273498,
@@ -9640,7 +9453,7 @@ NS.RegisterNamedMob(138870, {
 -- === END: 138870 ===
 
 -- === ENTRY: 137704 ===
--- generated: 65721308c42a
+-- generated: eb7b76c186e3
 NS.RegisterNamedMob(137704, {
     name = "Matron Morana",
     subtitle = "Matron · Heartsbane Coven",
@@ -9655,7 +9468,6 @@ NS.RegisterNamedMob(137704, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Morana is a matron located in Upper Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270830,
@@ -9805,7 +9617,7 @@ NS.RegisterNamedMob(127806, {
 -- === END: 127806 ===
 
 -- === ENTRY: 148605 ===
--- generated: 8fd31e4a8395
+-- generated: cf47ad1aa689
 NS.RegisterNamedMob(148605, {
     name = "Commander Naj'ezen",
     subtitle = "Naga lord · Darktide",
@@ -9820,7 +9632,6 @@ NS.RegisterNamedMob(148605, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Naj'ezen is a naga lord located in Drustvar and Zuldazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -9863,7 +9674,7 @@ NS.RegisterNamedMob(148605, {
 -- === END: 148605 ===
 
 -- === ENTRY: 126523 ===
--- generated: 805cbfa9d61b
+-- generated: 99a4de9e87b9
 NS.RegisterNamedMob(126523, {
     name = "Sister Mooring",
     subtitle = "Human · Heartsbane Coven",
@@ -9878,7 +9689,6 @@ NS.RegisterNamedMob(126523, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Mooring is a human located at the Fletcher's Hollow in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -9908,7 +9718,7 @@ NS.RegisterNamedMob(126523, {
 -- === END: 126523 ===
 
 -- === ENTRY: 138866 ===
--- generated: 74efa01bba30
+-- generated: fbafb1cfa3c4
 NS.RegisterNamedMob(138866, {
     name = "Mack",
     subtitle = "Fungarian",
@@ -9922,7 +9732,6 @@ NS.RegisterNamedMob(138866, {
         { "Status", "Killable" },
     },
     summary = [=[Mack is a fungarian located with Mick and Ernie in a cave in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273514,
@@ -9944,7 +9753,7 @@ NS.RegisterNamedMob(138866, {
 -- === END: 138866 ===
 
 -- === ENTRY: 128596 ===
--- generated: 0541524063bd
+-- generated: e0ee624fb1a6
 NS.RegisterNamedMob(128596, {
     name = "Misshapen Thrall",
     subtitle = "Beastman",
@@ -9957,7 +9766,6 @@ NS.RegisterNamedMob(128596, {
         { "Location", "Drustvar" },
     },
     summary = [=[Misshapen Thrall is a beastman located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Manic Cackle",
@@ -9976,7 +9784,7 @@ NS.RegisterNamedMob(128596, {
 -- === END: 128596 ===
 
 -- === ENTRY: 130138 ===
--- generated: 9781052adf1f
+-- generated: 1bb7a59a2252
 NS.RegisterNamedMob(130138, {
     name = "Nevermore (raven)",
     subtitle = "Raven",
@@ -9990,7 +9798,6 @@ NS.RegisterNamedMob(130138, {
         { "Status", "Killable" },
     },
     summary = [=[Nevermore is a raven located at Barrowknoll Cemetery in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259343,
@@ -10027,7 +9834,7 @@ NS.RegisterNamedMob(130138, {
 -- === END: 130138 ===
 
 -- === ENTRY: 129031 ===
--- generated: 9ff6aaf0991f
+-- generated: a9bbd71f10ba
 NS.RegisterNamedMob(129031, {
     name = "Manifested Hate",
     subtitle = "Fleshbeast",
@@ -10043,7 +9850,6 @@ NS.RegisterNamedMob(129031, {
     summary = [=[
         Manifested Hates are fleshbeasts located in Fletcher's Hollow in Drustvar. They appear after the Seething Cache has been interacted with.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259296,
@@ -10057,7 +9863,7 @@ NS.RegisterNamedMob(129031, {
 -- === END: 129031 ===
 
 -- === ENTRY: 127807 ===
--- generated: df0a64083df5
+-- generated: bc31ff08e054
 NS.RegisterNamedMob(127807, {
     name = "Mountain Doe",
     subtitle = "Deer",
@@ -10071,7 +9877,6 @@ NS.RegisterNamedMob(127807, {
         { "Status", "Killable" },
     },
     summary = [=[Mountain Doe are deer located at Hunter's Run in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256382,
@@ -10113,7 +9918,7 @@ NS.RegisterNamedMob(134317, {
 -- === END: 134317 ===
 
 -- === ENTRY: 138863 ===
--- generated: 1ab34d17b77e
+-- generated: fad3af3d2208
 NS.RegisterNamedMob(138863, {
     name = "Sister Martha",
     subtitle = "Witch",
@@ -10127,7 +9932,6 @@ NS.RegisterNamedMob(138863, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Martha is a witch located at the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273397,
@@ -10159,7 +9963,7 @@ NS.RegisterNamedMob(138863, {
 -- === END: 138863 ===
 
 -- === ENTRY: 129995 ===
--- generated: 91d49ae7a0d7
+-- generated: 84bf5c109dd7
 NS.RegisterNamedMob(129995, {
     name = "Emily Mayville",
     subtitle = "Named Creature",
@@ -10174,7 +9978,6 @@ NS.RegisterNamedMob(129995, {
     summary = [=[
         Emily Mayville is a witch disguised as a human located in Drustvar. She is found weeping by the Lost Sailors' Memorial.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256871,
@@ -10259,7 +10062,7 @@ NS.RegisterNamedMob(129886, {
 -- === END: 129886 ===
 
 -- === ENTRY: 134926 ===
--- generated: 402b22b5ab1d
+-- generated: 789b2982e5e3
 NS.RegisterNamedMob(134926, {
     name = "Red Hand Assassin",
     subtitle = "Human · Red Hand",
@@ -10274,7 +10077,6 @@ NS.RegisterNamedMob(134926, {
         { "Status", "Killable" },
     },
     summary = [=[Red Hand Assassins were humans located in Whitegrove Chapel in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270697,
@@ -10304,7 +10106,7 @@ NS.RegisterNamedMob(134926, {
 -- === END: 134926 ===
 
 -- === ENTRY: marshal_everit_reade ===
--- generated: 4f09b304275d
+-- generated: 7f37eb22146b
 NS.RegisterNamedMob("marshal_everit_reade", {
     name = "Marshal Everit Reade",
     subtitle = "Human · Waycrest Guard",
@@ -10321,7 +10123,6 @@ NS.RegisterNamedMob("marshal_everit_reade", {
     summary = [=[
         Marshal Everit Reade was a Kul Tiran officer and House Waycrest retainer who served as head of the Waycrest Guard. A personal friend to Lucille Waycrest, he played a large role in the Drust incursion and the subsequent refounding of the Order of Embers. After helping to lead the campaign against the Heartsbane Coven, Reade was bewitched by the Coven's leader, Meredith Waycrest, forcing his allies to slay him. After the victory over the Heartsbane, he was succeeded as Marshal by Inquisitor Joan Cleardawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270609,
@@ -10417,7 +10218,7 @@ NS.RegisterNamedMob("marshal_everit_reade", {
 -- === END: marshal_everit_reade ===
 
 -- === ENTRY: 127530 ===
--- generated: 7e881f6f90c0
+-- generated: 02c40de2e655
 NS.RegisterNamedMob(127530, {
     name = "Ravenous Gull",
     subtitle = "Seagull",
@@ -10431,7 +10232,6 @@ NS.RegisterNamedMob(127530, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Gulls are seagulls located at Mudfish Lodge in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -10459,7 +10259,7 @@ NS.RegisterNamedMob(127530, {
 -- === END: 127530 ===
 
 -- === ENTRY: 125453 ===
--- generated: 72715aecbe25
+-- generated: be6b299728a5
 NS.RegisterNamedMob(125453, {
     name = "Quillrat Matriarch",
     subtitle = "Porcupine",
@@ -10473,7 +10273,6 @@ NS.RegisterNamedMob(125453, {
         { "Status", "Killable" },
     },
     summary = [=[The Quillrat Matriarch is a porcupine located at Hawthorne's Plot in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256314,
@@ -10520,7 +10319,7 @@ NS.RegisterNamedMob(125453, {
 -- === END: 125453 ===
 
 -- === ENTRY: 143510 ===
--- generated: b3f714c54e93
+-- generated: e4e1db0a90ff
 NS.RegisterNamedMob(143510, {
     name = "Pollen-Coated Drone",
     subtitle = "Bee",
@@ -10534,7 +10333,6 @@ NS.RegisterNamedMob(143510, {
         { "Status", "Killable" },
     },
     summary = [=[Pollen-Coated Drones are bees located in Tiragarde Sound, Drustvar, and Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267545,
@@ -10575,7 +10373,7 @@ NS.RegisterNamedMob(148975, {
 -- === END: 148975 ===
 
 -- === ENTRY: 145790 ===
--- generated: 8f62b3b2a65c
+-- generated: e3f9cb1f436a
 NS.RegisterNamedMob(145790, {
     name = "Remote-Controlled Mechanogorilla",
     subtitle = "Mechanized animal",
@@ -10592,7 +10390,6 @@ NS.RegisterNamedMob(145790, {
     summary = [=[
         Remote-Controlled Mechanogorillas are mechanized gorillas located at Krazzlefrazz Outpost in Drustvar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275366,
@@ -10627,7 +10424,7 @@ NS.RegisterNamedMob(145790, {
 -- === END: 145790 ===
 
 -- === ENTRY: 149440 ===
--- generated: 08e8e0d87edf
+-- generated: a5b0a849cc4a
 NS.RegisterNamedMob(149440, {
     name = "Purified World-Cleanser",
     subtitle = "Warframe · Purified",
@@ -10641,7 +10438,6 @@ NS.RegisterNamedMob(149440, {
         { "Location", "Drustvar" },
     },
     summary = [=[Purified World-Cleansers are warframes located in Drustvar during the Faction Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Purified Core",
@@ -10670,7 +10466,7 @@ NS.RegisterNamedMob(149440, {
 -- === END: 149440 ===
 
 -- === ENTRY: 145788 ===
--- generated: cfb228b81000
+-- generated: b896d578e05f
 NS.RegisterNamedMob(145788, {
     name = "Remote-Controlled Tank",
     subtitle = "Siege engine",
@@ -10685,7 +10481,6 @@ NS.RegisterNamedMob(145788, {
         { "Status", "Destroyable" },
     },
     summary = [=[Remote-Controlled Tanks are siege engines that briefly appear at Arom's Crossing in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286388,
@@ -10717,7 +10512,7 @@ NS.RegisterNamedMob(145788, {
 -- === END: 145788 ===
 
 -- === ENTRY: 145791 ===
--- generated: c60d9bd71c2a
+-- generated: 8fe8ff027d68
 NS.RegisterNamedMob(145791, {
     name = "Remote-Controlled Mechanotiger",
     subtitle = "Mechanocat",
@@ -10732,7 +10527,6 @@ NS.RegisterNamedMob(145791, {
         { "Status", "Killable" },
     },
     summary = [=[Remote-Controlled Mechanotigers are mechanized tigers located at Krazzlefrazz Outpost in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162248,
@@ -10762,7 +10556,7 @@ NS.RegisterNamedMob(145791, {
 -- === END: 145791 ===
 
 -- === ENTRY: 139322 ===
--- generated: 106664dcd257
+-- generated: be7a125ad2cb
 NS.RegisterNamedMob(139322, {
     name = "Whitney \"Steelclaw\" Ramsay",
     subtitle = "Human",
@@ -10776,7 +10570,6 @@ NS.RegisterNamedMob(139322, {
         { "Status", "Killable" },
     },
     summary = [=[Whitney "Steelclaw" Ramsay is a human located at the Crimson Coast in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273918,
@@ -10831,7 +10624,7 @@ NS.RegisterNamedMob(139322, {
 -- === END: 139322 ===
 
 -- === ENTRY: 145789 ===
--- generated: d96cf6bf1808
+-- generated: 3d69a6f5d454
 NS.RegisterNamedMob(145789, {
     name = "Remote-Controlled Mechanostrider",
     subtitle = "Mechanostrider",
@@ -10848,7 +10641,6 @@ NS.RegisterNamedMob(145789, {
     summary = [=[
         Remote-Controlled Mechanostriders are mechanostriders that briefly appear at Arom's Crossing in Drustvar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278012,
@@ -10907,7 +10699,7 @@ NS.RegisterNamedMob(148289, {
 -- === END: 148289 ===
 
 -- === ENTRY: 136715 ===
--- generated: ef0376ff5e4b
+-- generated: 543861e31489
 NS.RegisterNamedMob(136715, {
     name = "Sister Redweather",
     subtitle = "Witch · Heartsbane Coven",
@@ -10922,7 +10714,6 @@ NS.RegisterNamedMob(136715, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Redweather is a witch located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264033,
@@ -10957,7 +10748,7 @@ NS.RegisterNamedMob(136715, {
 -- === END: 136715 ===
 
 -- === ENTRY: 148366 ===
--- generated: fd049b5e2ce3
+-- generated: d905973479e4
 NS.RegisterNamedMob(148366, {
     name = "Purified Soldier",
     subtitle = "Purified",
@@ -10973,7 +10764,6 @@ NS.RegisterNamedMob(148366, {
     summary = [=[
         Purified Soldiers are draenei, humans, and Lightforged draenei soldiers empowered by the Light. They are located in Drustvar, where they protect the people of the region during the Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mortal Strike",
@@ -11040,7 +10830,7 @@ NS.RegisterNamedMob(148197, {
 -- === END: 148197 ===
 
 -- === ENTRY: 144834 ===
--- generated: 443f4c1f5c8e
+-- generated: c662c0b2467d
 NS.RegisterNamedMob(144834, {
     name = "Plague Bombadier",
     subtitle = "Orc",
@@ -11054,7 +10844,6 @@ NS.RegisterNamedMob(144834, {
         { "Status", "Killable" },
     },
     summary = [=[Plague Bombadiers are orcs located on the Horde Airship in Drustvar during Faction Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 289976,
@@ -11075,7 +10864,7 @@ NS.RegisterNamedMob(144834, {
 -- === END: 144834 ===
 
 -- === ENTRY: 148417 ===
--- generated: 1677ea006574
+-- generated: 27e86e1e2389
 NS.RegisterNamedMob(148417, {
     name = "Remote-Controlled Mechawolf",
     subtitle = "Mechanical wolf",
@@ -11091,7 +10880,6 @@ NS.RegisterNamedMob(148417, {
     summary = [=[
         Remote-Controlled Mechawolves are mechanical wolves that briefly appear at Arom's Crossing in Drustvar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 281900,
@@ -11121,7 +10909,7 @@ NS.RegisterNamedMob(148417, {
 -- === END: 148417 ===
 
 -- === ENTRY: 129888 ===
--- generated: 0f2c5aa0b850
+-- generated: 277a80e2d5cf
 NS.RegisterNamedMob(129888, {
     name = "Rimed Peeper",
     subtitle = "Frog",
@@ -11135,7 +10923,6 @@ NS.RegisterNamedMob(129888, {
         { "Status", "Killable" },
     },
     summary = [=[Rimed Peepers are frogs found along the river just southwest of Fallhaven in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259235,
@@ -11177,7 +10964,7 @@ NS.RegisterNamedMob(135197, {
 -- === END: 135197 ===
 
 -- === ENTRY: 128937 ===
--- generated: ffcbdf0b80d4
+-- generated: 10963ea2aa9b
 NS.RegisterNamedMob(128937, {
     name = "Scavenging Raven",
     subtitle = "Raven",
@@ -11191,7 +10978,6 @@ NS.RegisterNamedMob(128937, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Ravens are ravens located at Fletcher's Hollow in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255978,
@@ -11217,7 +11003,7 @@ NS.RegisterNamedMob(128937, {
 -- === END: 128937 ===
 
 -- === ENTRY: 134992 ===
--- generated: 147f25842f56
+-- generated: f459c25bc382
 NS.RegisterNamedMob(134992, {
     name = "Roland the Knife",
     subtitle = "Human · Red Hand",
@@ -11234,7 +11020,6 @@ NS.RegisterNamedMob(134992, {
     summary = [=[
         Roland the Knife is a human whose skeleton is located at Whitegrove Chapel in Drustvar. He was hired by Lady Meredith Waycrest to assassinate Alexander Treadward on his wedding day with Lucille Waycrest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269996,
@@ -11296,7 +11081,7 @@ NS.RegisterNamedMob(129810, {
 -- === END: 129810 ===
 
 -- === ENTRY: 141992 ===
--- generated: 85e530c8d374
+-- generated: 47bba89f8603
 NS.RegisterNamedMob(141992, {
     name = "Sabersnout Shark",
     subtitle = "Shark",
@@ -11312,7 +11097,6 @@ NS.RegisterNamedMob(141992, {
     summary = [=[
         Sabersnout Sharks are sharks located in the waters along the southern coast of Drustvar and northern coast of Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Feeding Frenzy",
@@ -11372,7 +11156,7 @@ NS.RegisterNamedMob(138134, {
 -- === END: 138134 ===
 
 -- === ENTRY: 135914 ===
--- generated: dd6b2e7194c0
+-- generated: 40cec3d26f4e
 NS.RegisterNamedMob(135914, {
     name = "Lichenlord Ripp",
     subtitle = "Fungarian",
@@ -11388,7 +11172,6 @@ NS.RegisterNamedMob(135914, {
     summary = [=[
         Lichenlord Ripp is a fungarian located in Ashenwood Grove in Drustvar. Behind it is Amalie Oakseeker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269909,
@@ -11469,7 +11252,7 @@ NS.RegisterNamedMob("runic_warrior", {
 -- === END: runic_warrior ===
 
 -- === ENTRY: 141970 ===
--- generated: 0c08793e5848
+-- generated: 6edeeba93169
 NS.RegisterNamedMob(141970, {
     name = "Rotbough",
     subtitle = "Wicker brute",
@@ -11483,7 +11266,6 @@ NS.RegisterNamedMob(141970, {
         { "Status", "Killable" },
     },
     summary = [=[Rotbough is a wicker brute located in a cave in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277649,
@@ -11510,7 +11292,7 @@ NS.RegisterNamedMob(141970, {
 -- === END: 141970 ===
 
 -- === ENTRY: 128707 ===
--- generated: c713954ab3bf
+-- generated: 328a56bc0508
 NS.RegisterNamedMob(128707, {
     name = "Rimestone",
     subtitle = "Unbound water elemental",
@@ -11524,7 +11306,6 @@ NS.RegisterNamedMob(128707, {
         { "Status", "Killable" },
     },
     summary = [=[Rimestone is an unbound water elemental located at Gol Koval in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269764,
@@ -11564,7 +11345,7 @@ NS.RegisterNamedMob(128707, {
 -- === END: 128707 ===
 
 -- === ENTRY: 130160 ===
--- generated: 21a0d1262d47
+-- generated: ac147615b15f
 NS.RegisterNamedMob(130160, {
     name = "Saltrock Terrapin",
     subtitle = "Dragon Turtle",
@@ -11578,7 +11359,6 @@ NS.RegisterNamedMob(130160, {
         { "Status", "Killable" },
     },
     summary = [=[Saltrock Terrapin are dragon turtles located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -11592,7 +11372,7 @@ NS.RegisterNamedMob(130160, {
 -- === END: 130160 ===
 
 -- === ENTRY: 130946 ===
--- generated: 6a19885f78a0
+-- generated: 59abf2a23904
 NS.RegisterNamedMob(130946, {
     name = "Runekeeper Construct",
     subtitle = "Drust construct",
@@ -11606,7 +11386,6 @@ NS.RegisterNamedMob(130946, {
         { "Status", "Killable" },
     },
     summary = [=[Runekeeper Construct is a Drust construct located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257656,
@@ -11638,7 +11417,7 @@ NS.RegisterNamedMob(130946, {
 -- === END: 130946 ===
 
 -- === ENTRY: 129873 ===
--- generated: e9d1f1ea1ed4
+-- generated: 7cfa7648e4d3
 NS.RegisterNamedMob(129873, {
     name = "Ruin Sentinel",
     subtitle = "Drust construct",
@@ -11652,7 +11431,6 @@ NS.RegisterNamedMob(129873, {
         { "Status", "Killable" },
     },
     summary = [=[Ruin Sentinels are Drust constructs located in Drustvar. They are guarding old Drust ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257552,
@@ -11676,7 +11454,7 @@ NS.RegisterNamedMob(129873, {
 -- === END: 129873 ===
 
 -- === ENTRY: 139166 ===
--- generated: 1a448192e23b
+-- generated: 2df14f3abe13
 NS.RegisterNamedMob(139166, {
     name = "Ringtail Bandicoon",
     subtitle = "Raccoon",
@@ -11690,7 +11468,6 @@ NS.RegisterNamedMob(139166, {
         { "Status", "Killable" },
     },
     summary = [=[Ringtail Bandicoons are raccoons located in Tiragarde Sound and Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273570,
@@ -11704,7 +11481,7 @@ NS.RegisterNamedMob(139166, {
 -- === END: 139166 ===
 
 -- === ENTRY: 142630 ===
--- generated: 288f35295aad
+-- generated: a7ae4151d1e0
 NS.RegisterNamedMob(142630, {
     name = "Scaleback Sea Turtle",
     subtitle = "Sea turtle",
@@ -11718,7 +11495,6 @@ NS.RegisterNamedMob(142630, {
         { "Status", "Killable" },
     },
     summary = [=[Scaleback Sea Turtles are sea turtles located in the Great Sea around Kul Tiras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271295,
@@ -11732,7 +11508,7 @@ NS.RegisterNamedMob(142630, {
 -- === END: 142630 ===
 
 -- === ENTRY: 133822 ===
--- generated: 4236ab73b27a
+-- generated: ad7fead405e4
 NS.RegisterNamedMob(133822, {
     name = "Scavenging Boar",
     subtitle = "Boar",
@@ -11746,7 +11522,6 @@ NS.RegisterNamedMob(133822, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Boars are boars located at Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256091,
@@ -11790,7 +11565,7 @@ NS.RegisterNamedMob(136690, {
 -- === END: 136690 ===
 
 -- === ENTRY: 144805 ===
--- generated: a21e62e3497b
+-- generated: 94457c922db1
 NS.RegisterNamedMob(144805, {
     name = "Skrog Tidebreaker",
     subtitle = "Sea giant · Darktide",
@@ -11807,7 +11582,6 @@ NS.RegisterNamedMob(144805, {
     summary = [=[
         Skrog Tidebreakers are sea giants located in Drustvar, Stormsong Valley, Nazmir, and Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276754,
@@ -11825,7 +11599,7 @@ NS.RegisterNamedMob(144805, {
 -- === END: 144805 ===
 
 -- === ENTRY: 125452 ===
--- generated: 0e1d059c06e6
+-- generated: db19b25496e2
 NS.RegisterNamedMob(125452, {
     name = "Shallows Saurolisk",
     subtitle = "Saurolisk",
@@ -11839,7 +11613,6 @@ NS.RegisterNamedMob(125452, {
         { "Status", "Killable" },
     },
     summary = [=[Shallows Saurolisks are saurolisks located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256350,
@@ -11867,7 +11640,7 @@ NS.RegisterNamedMob(125452, {
 -- === END: 125452 ===
 
 -- === ENTRY: 126263 ===
--- generated: 734d8788054e
+-- generated: c3f14e301625
 NS.RegisterNamedMob(126263, {
     name = "Soulgorged Gravestalker",
     subtitle = "Skeletal hound",
@@ -11881,7 +11654,6 @@ NS.RegisterNamedMob(126263, {
         { "Status", "Killable" },
     },
     summary = [=[Soulgorged Gravestalkers are skeletal hounds located at Barrowknoll Cemetery in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257228,
@@ -11943,7 +11715,7 @@ NS.RegisterNamedMob(127526, {
 -- === END: 127526 ===
 
 -- === ENTRY: 131548 ===
--- generated: 351b7aa3518d
+-- generated: 29671c56594c
 NS.RegisterNamedMob(131548, {
     name = "Splintered Fiend",
     subtitle = "Wicker beast",
@@ -11957,7 +11729,6 @@ NS.RegisterNamedMob(131548, {
         { "Status", "Killable" },
     },
     summary = [=[Splintered Fiends are wicker beasts located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257250,
@@ -12014,7 +11785,7 @@ NS.RegisterNamedMob(125132, {
 -- === END: 125132 ===
 
 -- === ENTRY: 127975 ===
--- generated: 55cf3a9d7356
+-- generated: 4905137457d1
 NS.RegisterNamedMob(127975, {
     name = "Stonebound Guardian",
     subtitle = "Drust construct",
@@ -12028,7 +11799,6 @@ NS.RegisterNamedMob(127975, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Guardian is a Drust construct located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257656,
@@ -12099,7 +11869,7 @@ NS.RegisterNamedMob(130132, {
 -- === END: 130132 ===
 
 -- === ENTRY: 137551 ===
--- generated: 4551aea55118
+-- generated: 0d170f31d331
 NS.RegisterNamedMob(137551, {
     name = "Mareen Sherwood",
     subtitle = "Human · Crimson Cutthroats",
@@ -12116,7 +11886,6 @@ NS.RegisterNamedMob(137551, {
     summary = [=[
         Mareen Sherwood is a human located at the Crimson Coast in Drustvar. She is a part of the Crimson Cutthroats, a notorious band of outlaws.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270529,
@@ -12144,7 +11913,7 @@ NS.RegisterNamedMob(137551, {
 -- === END: 137551 ===
 
 -- === ENTRY: 137708 ===
--- generated: 05a9d52c349c
+-- generated: 9246b5024524
 NS.RegisterNamedMob(137708, {
     name = "Stone Golem (Drustvar)",
     subtitle = "Drust construct",
@@ -12159,7 +11928,6 @@ NS.RegisterNamedMob(137708, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Golem is a Drust construct located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257657,
@@ -12197,7 +11965,7 @@ NS.RegisterNamedMob(137708, {
 -- === END: 137708 ===
 
 -- === ENTRY: 152166 ===
--- generated: 7392109cffec
+-- generated: a37287b615bf
 NS.RegisterNamedMob(152166, {
     name = "Spectral Guardian (Drustvar)",
     subtitle = "Human",
@@ -12210,7 +11978,6 @@ NS.RegisterNamedMob(152166, {
         { "Location", "Whitegrove Chapel, Drustvar" },
     },
     summary = [=[Spectral Guardians are human ghosts located in Whitegrove Chapel in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273967,
@@ -12236,7 +12003,7 @@ NS.RegisterNamedMob(152166, {
 -- === END: 152166 ===
 
 -- === ENTRY: 137665 ===
--- generated: 82d6c4c114d7
+-- generated: becc81d8f8ec
 NS.RegisterNamedMob(137665, {
     name = "Soul Goliath",
     subtitle = "Wicker construct",
@@ -12250,7 +12017,6 @@ NS.RegisterNamedMob(137665, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Goliath is a wicker construct located in the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270818,
@@ -12298,7 +12064,7 @@ NS.RegisterNamedMob(137665, {
 -- === END: 137665 ===
 
 -- === ENTRY: 131547 ===
--- generated: 26333851df18
+-- generated: 782ac8042f3b
 NS.RegisterNamedMob(131547, {
     name = "Splintered Servitor",
     subtitle = "Wicker man",
@@ -12312,7 +12078,6 @@ NS.RegisterNamedMob(131547, {
         { "Status", "Killable" },
     },
     summary = [=[Splintered Servitors are wicker men located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257254,
@@ -12394,7 +12159,7 @@ NS.RegisterNamedMob(138176, {
 -- === END: 138176 ===
 
 -- === ENTRY: 137461 ===
--- generated: 109b81829d4e
+-- generated: e02bcfc0babd
 NS.RegisterNamedMob(137461, {
     name = "Starving Darkmaw",
     subtitle = "Wolf",
@@ -12408,7 +12173,6 @@ NS.RegisterNamedMob(137461, {
         { "Status", "Killable" },
     },
     summary = [=[Starving Darkmaws are wolves found around Corlain in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -12427,7 +12191,7 @@ NS.RegisterNamedMob(137461, {
 -- === END: 137461 ===
 
 -- === ENTRY: 133116 ===
--- generated: 1db6d82b1667
+-- generated: 94343a75a29e
 NS.RegisterNamedMob(133116, {
     name = "Timber Mongrel",
     subtitle = "Wicker beast",
@@ -12442,7 +12206,6 @@ NS.RegisterNamedMob(133116, {
         { "Status", "Killable" },
     },
     summary = [=[Timber Mongrels are wicker beasts located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Jagged Fangs",
@@ -12474,7 +12237,7 @@ NS.RegisterNamedMob(133116, {
 -- === END: 133116 ===
 
 -- === ENTRY: 130232 ===
--- generated: 88a3959aca80
+-- generated: 58acc7f8216f
 NS.RegisterNamedMob(130232, {
     name = "Venomous Coilscale",
     subtitle = "Eel",
@@ -12488,7 +12251,6 @@ NS.RegisterNamedMob(130232, {
         { "Status", "Killable" },
     },
     summary = [=[Venomous Coilscales are eels located in Driftwood Shore in Tiragarde Sound and Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -12551,7 +12313,7 @@ NS.RegisterNamedMob(129341, {
 -- === END: 129341 ===
 
 -- === ENTRY: 129950 ===
--- generated: 307bfc99f564
+-- generated: c2c1aa1df5a4
 NS.RegisterNamedMob(129950, {
     name = "Talon",
     subtitle = "Falcon",
@@ -12565,7 +12327,6 @@ NS.RegisterNamedMob(129950, {
         { "Status", "Killable" },
     },
     summary = [=[Talon is a falcon located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256499,
@@ -12608,7 +12369,7 @@ NS.RegisterNamedMob(129950, {
 -- === END: 129950 ===
 
 -- === ENTRY: 137548 ===
--- generated: b5f821bf7e0b
+-- generated: 09846460e9a0
 NS.RegisterNamedMob(137548, {
     name = "Thorn Sutton",
     subtitle = "Human · Crimson Cutthroats",
@@ -12625,7 +12386,6 @@ NS.RegisterNamedMob(137548, {
     summary = [=[
         Thorn Sutton is a human located at the Crimson Coast in Drustvar. He is a part of the Crimson Cutthroats, a notorious band of outlaws.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270533,
@@ -12654,7 +12414,7 @@ NS.RegisterNamedMob(137548, {
 -- === END: 137548 ===
 
 -- === ENTRY: 137372 ===
--- generated: 6aec796adcee
+-- generated: 3d2389a7ca05
 NS.RegisterNamedMob(137372, {
     name = "Thorned Snarler",
     subtitle = "Wicker beast",
@@ -12668,7 +12428,6 @@ NS.RegisterNamedMob(137372, {
         { "Status", "Killable" },
     },
     summary = [=[Thorned Snarlers are wicker beasts located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257250,
@@ -12721,7 +12480,7 @@ NS.RegisterNamedMob(128389, {
 -- === END: 128389 ===
 
 -- === ENTRY: 128703 ===
--- generated: a51a28019379
+-- generated: 42c6e05d2a92
 NS.RegisterNamedMob(128703, {
     name = "Vengeful Bones",
     subtitle = "Skeleton",
@@ -12735,7 +12494,6 @@ NS.RegisterNamedMob(128703, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Bones are Drust skeletons located at Gol Koval in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257514,
@@ -12798,7 +12556,7 @@ NS.RegisterNamedMob(129742, {
 -- === END: 129742 ===
 
 -- === ENTRY: 139358 ===
--- generated: 992450ddd9cc
+-- generated: 25ad0450f619
 NS.RegisterNamedMob(139358, {
     name = "The Caterer",
     subtitle = "Human",
@@ -12816,7 +12574,6 @@ NS.RegisterNamedMob(139358, {
 
         He is most likely the very same caterer that was killed in the attack on the wedding of the Groom and the Angry Bride.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273982,
@@ -12899,7 +12656,7 @@ NS.RegisterNamedMob(139358, {
 -- === END: 139358 ===
 
 -- === ENTRY: 136474 ===
--- generated: d56c7bfcb4e0
+-- generated: c367f39ebd72
 NS.RegisterNamedMob(136474, {
     name = "Richard Tornsail",
     subtitle = "Human · Irontide Raiders",
@@ -12914,7 +12671,6 @@ NS.RegisterNamedMob(136474, {
         { "Status", "Killable" },
     },
     summary = [=[Richard Tornsail is a human located in Anyport in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270527,
@@ -12950,7 +12706,7 @@ NS.RegisterNamedMob(136474, {
 -- === END: 136474 ===
 
 -- === ENTRY: 127699 ===
--- generated: 1bd03ec3c714
+-- generated: 1416b872cedd
 NS.RegisterNamedMob(127699, {
     name = "Tamed Boar",
     subtitle = "Boar",
@@ -12964,7 +12720,6 @@ NS.RegisterNamedMob(127699, {
         { "Status", "Killable" },
     },
     summary = [=[Tamed Boar is a boar located in North Pass Caverns in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256089,
@@ -12993,7 +12748,7 @@ NS.RegisterNamedMob(127699, {
 -- === END: 127699 ===
 
 -- === ENTRY: 139136 ===
--- generated: 378adaad9337
+-- generated: a776a615e97a
 NS.RegisterNamedMob(139136, {
     name = "Brutus Thornton",
     subtitle = "Human",
@@ -13009,7 +12764,6 @@ NS.RegisterNamedMob(139136, {
     summary = [=[
         Brutus Thornton is a human located at Barrowknoll Cemetery in Drustvar. He will occasionally summon Animated Skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273605,
@@ -13040,7 +12794,7 @@ NS.RegisterNamedMob(139136, {
 -- === END: 139136 ===
 
 -- === ENTRY: 149942 ===
--- generated: 83cb8cd14328
+-- generated: 6270ab200b9c
 NS.RegisterNamedMob(149942, {
     name = "Trapped Soul (Drustvar)",
     subtitle = "Named Creature",
@@ -13052,7 +12806,6 @@ NS.RegisterNamedMob(149942, {
         { "Location", "Drustvar" },
     },
     summary = [=[Trapped Soul is located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260162,
@@ -13076,7 +12829,7 @@ NS.RegisterNamedMob(149942, {
 -- === END: 149942 ===
 
 -- === ENTRY: 136697 ===
--- generated: d38037a87259
+-- generated: 61326a5eb69b
 NS.RegisterNamedMob(136697, {
     name = "The Rime Huntress",
     subtitle = "Wolf",
@@ -13090,7 +12843,6 @@ NS.RegisterNamedMob(136697, {
         { "Status", "Killable" },
     },
     summary = [=[The Rime Huntress is a wolf located in Highroad Pass in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270465,
@@ -13158,7 +12910,7 @@ NS.RegisterNamedMob(129633, {
 -- === END: 129633 ===
 
 -- === ENTRY: 128181 ===
--- generated: 74f5f4ca8191
+-- generated: 1f06d4cbcbfc
 NS.RegisterNamedMob(128181, {
     name = "Vengeful Dead",
     subtitle = "Skeleton",
@@ -13174,7 +12926,6 @@ NS.RegisterNamedMob(128181, {
     summary = [=[
         Vengeful Dead are skeletons that spawn after interacting with the Ancient Sarcophagus inside a cave at the Alpine Rise in Drustvar. One wave of two will spawn, and then two waves of three.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269753,
@@ -13253,7 +13004,7 @@ NS.RegisterNamedMob("wicker_man", {
 -- === END: wicker_man ===
 
 -- === ENTRY: 127651 ===
--- generated: 3e0b6d23236b
+-- generated: 252e0dbfa1da
 NS.RegisterNamedMob(127651, {
     name = "Vicemaul",
     subtitle = "Crab",
@@ -13267,7 +13018,6 @@ NS.RegisterNamedMob(127651, {
         { "Status", "Killable" },
     },
     summary = [=[Vicemaul is a crab located at the Timbered Strand in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256458,
@@ -13304,7 +13054,7 @@ NS.RegisterNamedMob(127651, {
 -- === END: 127651 ===
 
 -- === ENTRY: 128973 ===
--- generated: 518acc515ba7
+-- generated: 2432a3119587
 NS.RegisterNamedMob(128973, {
     name = "Whargarble the Ill-Tempered",
     subtitle = "Lion seal",
@@ -13318,7 +13068,6 @@ NS.RegisterNamedMob(128973, {
         { "Status", "Killable" },
     },
     summary = [=[Whargarble the Ill-Tempered is a lion seal located at the Brackish Coast in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256506,
@@ -13361,7 +13110,7 @@ NS.RegisterNamedMob(128973, {
 -- === END: 128973 ===
 
 -- === ENTRY: 137362 ===
--- generated: c055fb7b25c5
+-- generated: 232395bf9b97
 NS.RegisterNamedMob(137362, {
     name = "Wildwood Slaverer",
     subtitle = "Wicker beast",
@@ -13375,7 +13124,6 @@ NS.RegisterNamedMob(137362, {
         { "Status", "Killable" },
     },
     summary = [=[Wildwood Slaverer is wicker beast located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257223,
@@ -13400,7 +13148,7 @@ NS.RegisterNamedMob(137362, {
 -- === END: 137362 ===
 
 -- === ENTRY: 126353 ===
--- generated: 69637a287e5b
+-- generated: f699c4fecdd1
 NS.RegisterNamedMob(126353, {
     name = "Woodland Bat",
     subtitle = "Bat",
@@ -13414,7 +13162,6 @@ NS.RegisterNamedMob(126353, {
         { "Status", "Killable" },
     },
     summary = [=[Woodland Bats are bats located in Wayward Thicket in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256053,
@@ -13433,7 +13180,7 @@ NS.RegisterNamedMob(126353, {
 -- === END: 126353 ===
 
 -- === ENTRY: 125130 ===
--- generated: c69ade74d92b
+-- generated: 3aaa9f68a688
 NS.RegisterNamedMob(125130, {
     name = "Venomous Weaver",
     subtitle = "Bone spider",
@@ -13447,7 +13194,6 @@ NS.RegisterNamedMob(125130, {
         { "Status", "Killable" },
     },
     summary = [=[Venomous Weavers are bone spiders located in the Wayward Thicket in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -13474,7 +13220,7 @@ NS.RegisterNamedMob(125130, {
 -- === END: 125130 ===
 
 -- === ENTRY: 138246 ===
--- generated: 2c79030ddeb5
+-- generated: 3da4761239c3
 NS.RegisterNamedMob(138246, {
     name = "Wicker Soldier",
     subtitle = "Wicker man",
@@ -13488,7 +13234,6 @@ NS.RegisterNamedMob(138246, {
         { "Status", "Killable" },
     },
     summary = [=[Wicker Soldiers are wicker men located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Scratch",
@@ -13501,7 +13246,7 @@ NS.RegisterNamedMob(138246, {
 -- === END: 138246 ===
 
 -- === ENTRY: 126245 ===
--- generated: ff1fa32f35cd
+-- generated: 62be889afd62
 NS.RegisterNamedMob(126245, {
     name = "Sister Westwood",
     subtitle = "Witch",
@@ -13515,7 +13260,6 @@ NS.RegisterNamedMob(126245, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Westwood is a witch located at Barrowknoll Cemetery in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256878,
@@ -13548,7 +13292,7 @@ NS.RegisterNamedMob(126245, {
 -- === END: 126245 ===
 
 -- === ENTRY: 132347 ===
--- generated: da036785e0d8
+-- generated: 8ae026a92800
 NS.RegisterNamedMob(132347, {
     name = "Quintin Whalgrene",
     subtitle = "Named Creature",
@@ -13561,7 +13305,6 @@ NS.RegisterNamedMob(132347, {
         { "Status", "Deceased" },
     },
     summary = [=[Quintin Whalgrene is a human located in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257688,
@@ -13602,7 +13345,7 @@ NS.RegisterNamedMob(132347, {
 -- === END: 132347 ===
 
 -- === ENTRY: 171302 ===
--- generated: 04c1876b2a4d
+-- generated: 4fa62d3b2cf0
 NS.RegisterNamedMob(171302, {
     name = "Wicker Horror",
     subtitle = "Wicker man",
@@ -13616,7 +13359,6 @@ NS.RegisterNamedMob(171302, {
         { "Status", "Killable" },
     },
     summary = [=[Wicker Horrors are wicker men located in Gol Inath in Drustvar during Into the Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257254,
@@ -13640,7 +13382,7 @@ NS.RegisterNamedMob(171302, {
 -- === END: 171302 ===
 
 -- === ENTRY: 134080 ===
--- generated: a80cf65e8e31
+-- generated: fbd9da22109b
 NS.RegisterNamedMob(134080, {
     name = "Wildwood Mongrel",
     subtitle = "Wicker beast",
@@ -13654,7 +13396,6 @@ NS.RegisterNamedMob(134080, {
         { "Status", "Killable" },
     },
     summary = [=[Wildwood Mongrels are wicker beasts located at the Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257225,
@@ -13677,7 +13418,7 @@ NS.RegisterNamedMob(134080, {
 -- === END: 134080 ===
 
 -- === ENTRY: wicker_golem ===
--- generated: d360325b6b9c
+-- generated: 94c31e2f0a34
 NS.RegisterNamedMob("wicker_golem", {
     name = "Wicker Golem",
     subtitle = "Wicker golem",
@@ -13691,7 +13432,6 @@ NS.RegisterNamedMob("wicker_golem", {
         { "Status", "Killable" },
     },
     summary = [=[Wicker Golems are wicker golems located in Arom's Crossing in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257464,
@@ -13727,7 +13467,7 @@ NS.RegisterNamedMob("wicker_golem", {
 -- === END: wicker_golem ===
 
 -- === ENTRY: 128582 ===
--- generated: f1701ee674e9
+-- generated: 9bbed05f305b
 NS.RegisterNamedMob(128582, {
     name = "Sister Widdowson",
     subtitle = "Witch · Heartsbane Coven",
@@ -13742,7 +13482,6 @@ NS.RegisterNamedMob(128582, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Widdowson is a witch located at Hangman's Point in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256880,
@@ -13771,7 +13510,7 @@ NS.RegisterNamedMob(128582, {
 -- === END: 128582 ===
 
 -- === ENTRY: 139321 ===
--- generated: f2372c38e5e1
+-- generated: 694c0c109e66
 NS.RegisterNamedMob(139321, {
     name = "Braedan Whitewall",
     subtitle = "Human",
@@ -13785,7 +13524,6 @@ NS.RegisterNamedMob(139321, {
         { "Status", "Killable" },
     },
     summary = [=[Braedan Whitewall is a human druid in the bramblebear form located in Crimson Forest in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273900,
@@ -13843,7 +13581,7 @@ NS.RegisterNamedMob(139321, {
 -- === END: 139321 ===
 
 -- === ENTRY: 121610 ===
--- generated: 25c67a60bcf4
+-- generated: c92c348c6a7c
 NS.RegisterNamedMob(121610, {
     name = "Watchful Raven",
     subtitle = "Raven",
@@ -13858,7 +13596,6 @@ NS.RegisterNamedMob(121610, {
         { "Status", "Killable" },
     },
     summary = [=[Watchful Ravens are ravens located at the Glenbrook Homestead in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -13886,7 +13623,7 @@ NS.RegisterNamedMob(121610, {
 -- === END: 121610 ===
 
 -- === ENTRY: 135977 ===
--- generated: b6a5108a86c8
+-- generated: fb3d276e1d12
 NS.RegisterNamedMob(135977, {
     name = "Wandering Runewraith",
     subtitle = "Drust construct",
@@ -13900,7 +13637,6 @@ NS.RegisterNamedMob(135977, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Runewraiths are Drust constructs located at the Iceveil Glacier in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257552,
@@ -13919,7 +13655,7 @@ NS.RegisterNamedMob(135977, {
 -- === END: 135977 ===
 
 -- === ENTRY: 126262 ===
--- generated: 3c3811f6bd54
+-- generated: f83a559a6648
 NS.RegisterNamedMob(126262, {
     name = "Wicker-Bound Hunter",
     subtitle = "Wicker man",
@@ -13933,7 +13669,6 @@ NS.RegisterNamedMob(126262, {
         { "Status", "Killable" },
     },
     summary = [=[Wicker-Bound Hunter is a wicker man located at Barrowknoll Cemetery in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crush",
@@ -13969,7 +13704,7 @@ NS.RegisterNamedMob(126262, {
 -- === END: 126262 ===
 
 -- === ENTRY: 130147 ===
--- generated: b2fe20304a3e
+-- generated: f7c4d2fc420f
 NS.RegisterNamedMob(130147, {
     name = "Watcher Raven",
     subtitle = "Raven",
@@ -13983,7 +13718,6 @@ NS.RegisterNamedMob(130147, {
         { "Status", "Killable" },
     },
     summary = [=[Watcher Ravens are ravens found just northwest of Arom's Stand in Drustvar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -13997,7 +13731,7 @@ NS.RegisterNamedMob(130147, {
 -- === END: 130147 ===
 
 -- === ENTRY: theramore_citizen_thros ===
--- generated: 4892005bebb9
+-- generated: 40938b9bb527
 NS.RegisterNamedMob("theramore_citizen_thros", {
     name = "Theramore Citizen (Thros)",
     subtitle = "Human · Theramore",
@@ -14011,7 +13745,6 @@ NS.RegisterNamedMob("theramore_citizen_thros", {
         { "Location", "Thros" },
     },
     summary = [=[Theramore Citizens are and humans located in Thros.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Rock",
@@ -14070,7 +13803,7 @@ NS.RegisterNamedMob(143002, {
 -- === END: 143002 ===
 
 -- === ENTRY: 138195 ===
--- generated: c0bfae05a5cd
+-- generated: ec1d0d8e488f
 NS.RegisterNamedMob(138195, {
     name = "Servant of Thros",
     subtitle = "Wicker man",
@@ -14085,7 +13818,6 @@ NS.RegisterNamedMob(138195, {
         { "Status", "Killable" },
     },
     summary = [=[Servants of Thros are wicker men located in Thros.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Release",

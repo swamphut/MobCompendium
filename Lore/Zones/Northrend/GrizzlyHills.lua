@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 105110 ===
--- generated: 52c53bf291cb
+-- generated: 391069f5dfd5
 NS.RegisterNamedMob(105110, {
     name = "Ancestral Shaman",
     subtitle = "Furbolg",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(105110, {
     summary = [=[
         Ancestral Shaman are furbolg ghost located in Grizzlemaw in Grizzly Hills. They are also present in Ursoc's Lair, being attacked by Rothoof Defilers. Once the satyr is killed, the shaman run away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -48,7 +47,7 @@ NS.RegisterNamedMob(105110, {
 -- === END: 105110 ===
 
 -- === ENTRY: 26334 ===
--- generated: 22f8e2acc05f
+-- generated: abfeb9872f9c
 NS.RegisterNamedMob(26334, {
     name = "Forgemaster Damrath",
     subtitle = "Iron dwarf · Loken",
@@ -65,7 +64,6 @@ NS.RegisterNamedMob(26334, {
     summary = [=[
         Forgemaster Damrath is an iron dwarf located at the Thor Modan in Grizzly Hills. He is trying to hold the earthen from attacking the capital.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52640,
@@ -92,7 +90,7 @@ NS.RegisterNamedMob(26334, {
 -- === END: 26334 ===
 
 -- === ENTRY: 29082 ===
--- generated: 249a014a6706
+-- generated: 91cf54de453a
 NS.RegisterNamedMob(29082, {
     name = "Bloodmoon Servant",
     subtitle = "Worgen · Wolfcult",
@@ -109,7 +107,6 @@ NS.RegisterNamedMob(29082, {
     summary = [=[
         Bloodmoon Servants are summoned during the battle with the Shade of Arugal. He first summons 3 of them, then 9, forcing his assailants to fight them while he waits patiently.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32714,
@@ -123,7 +120,7 @@ NS.RegisterNamedMob(29082, {
 -- === END: 29082 ===
 
 -- === ENTRY: 26812 ===
--- generated: c6326e3e77b0
+-- generated: fe53433ef8d7
 NS.RegisterNamedMob(26812, {
     name = "Ancient Drakkari Soothsayer",
     subtitle = "Ice troll · Drakkari tribe",
@@ -138,7 +135,6 @@ NS.RegisterNamedMob(26812, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Drakkari Soothsayers are ice troll ghosts located in Drakil'jin Ruins in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9734,
@@ -176,7 +172,7 @@ NS.RegisterNamedMob(26812, {
 -- === END: 26812 ===
 
 -- === ENTRY: 27018 ===
--- generated: 983c019168bf
+-- generated: 916a40998e98
 NS.RegisterNamedMob(27018, {
     name = "Shade of Arugal",
     subtitle = "Ghost · Undead Scourge, Wolfcult",
@@ -193,7 +189,6 @@ NS.RegisterNamedMob(27018, {
     summary = [=[
         The Shade of Arugal is an undead located at Shadowfang Tower on Bloodmoon Isle off the coast of the Grizzly Hills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 53052,
@@ -275,7 +270,7 @@ NS.RegisterNamedMob(27018, {
 -- === END: 27018 ===
 
 -- === ENTRY: 26406 ===
--- generated: fab1b9538fb7
+-- generated: 2cd56f6bd314
 NS.RegisterNamedMob(26406, {
     name = "The Anvil",
     subtitle = "Iron golem",
@@ -293,7 +288,6 @@ NS.RegisterNamedMob(26406, {
 
         The Anvil has one ability, Molten Blast: Unleashes a wave of flame, inflicting Fire damage to nearby enemies and reducing their movement speed for 6 sec.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61577,
@@ -313,7 +307,7 @@ NS.RegisterNamedMob(26406, {
 -- === END: 26406 ===
 
 -- === ENTRY: 27461 ===
--- generated: 8e52953214b1
+-- generated: bef036a84dbf
 NS.RegisterNamedMob(27461, {
     name = "Bambina",
     subtitle = "Deer",
@@ -331,7 +325,6 @@ NS.RegisterNamedMob(27461, {
 
         After Bambina's mother dies, Bambina says "NOOOOO! Mother! We'll avenge you!" She then gains a buff entitled "Bambina's Vengeance", which increases her attack speed by 150% and damage dealt by 2000%, and proceeds to kill the hunter. A player killing both Bambina's mother and her friends appears to have the same effect.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48869,
@@ -345,7 +338,7 @@ NS.RegisterNamedMob(27461, {
 -- === END: 27461 ===
 
 -- === ENTRY: 26871 ===
--- generated: aacc731c5362
+-- generated: af215bdd7991
 NS.RegisterNamedMob(26871, {
     name = "Ancient Drakkari King",
     subtitle = "Ice troll · Drakkari Empire",
@@ -362,7 +355,6 @@ NS.RegisterNamedMob(26871, {
     summary = [=[
         Ancient Drakkari Kings are ice troll ghosts that once ruled the Drakkari Empire. They can be found within the burial grounds of the Drakil'jin Ruins located in Grizzly Hills. They attack Harrison Jones and the adventurer during Dun-da-Dun-tah!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52466,
@@ -376,7 +368,7 @@ NS.RegisterNamedMob(26871, {
 -- === END: 26871 ===
 
 -- === ENTRY: 26811 ===
--- generated: e2fcc5a36322
+-- generated: 86480cdf748b
 NS.RegisterNamedMob(26811, {
     name = "Ancient Drakkari Warmonger",
     subtitle = "Ice troll · Drakkari tribe",
@@ -391,7 +383,6 @@ NS.RegisterNamedMob(26811, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Drakkari Warmongers are ice troll ghosts located in Drakil'jin Ruins in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50370,
@@ -426,7 +417,7 @@ NS.RegisterNamedMob(26811, {
 -- === END: 26811 ===
 
 -- === ENTRY: 28938 ===
--- generated: 944e1040ce54
+-- generated: 6bf3d62d807a
 NS.RegisterNamedMob(28938, {
     name = "Charged Sentry Totem",
     subtitle = "Totem",
@@ -440,7 +431,6 @@ NS.RegisterNamedMob(28938, {
         { "Status", "Destroyable" },
     },
     summary = [=[Charged Sentry Totems are totems summoned by Lightning Sentries at Dun Argol in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52705,
@@ -536,7 +526,7 @@ NS.RegisterNamedMob(29492, {
 -- === END: 29492 ===
 
 -- === ENTRY: 28854 ===
--- generated: 6c622e39a112
+-- generated: 5c86dafabbe2
 NS.RegisterNamedMob(28854, {
     name = "Blood of the Old God (Grizzly Hills)",
     subtitle = "Ooze",
@@ -550,7 +540,6 @@ NS.RegisterNamedMob(28854, {
         { "Status", "Killable" },
     },
     summary = [=[Blood of the Old God is an ooze located in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corruption of the Old God",
@@ -563,7 +552,7 @@ NS.RegisterNamedMob(28854, {
 -- === END: 28854 ===
 
 -- === ENTRY: 104714 ===
--- generated: 723c26e9543f
+-- generated: 05073fd264e6
 NS.RegisterNamedMob(104714, {
     name = "Ancestral Champion",
     subtitle = "Furbolg",
@@ -579,7 +568,6 @@ NS.RegisterNamedMob(104714, {
     summary = [=[
         Ancestral Champion is a furbolg ghost that appears in Grizzlemaw in Grizzly Hills during The First Trial of Ursol.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85415,
@@ -601,7 +589,7 @@ NS.RegisterNamedMob(104714, {
 -- === END: 104714 ===
 
 -- === ENTRY: 27020 ===
--- generated: 0e566e1de96f
+-- generated: 2a0a6ffe9b17
 NS.RegisterNamedMob(27020, {
     name = "Bloodmoon Worgen",
     subtitle = "Worgen · Wolfcult",
@@ -616,7 +604,6 @@ NS.RegisterNamedMob(27020, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmoon Worgen can be found on Bloodmoon Isle in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32714,
@@ -662,7 +649,7 @@ NS.RegisterNamedMob(26923, {
 -- === END: 26923 ===
 
 -- === ENTRY: 27024 ===
--- generated: 7517bae1df88
+-- generated: fa03c389e0f1
 NS.RegisterNamedMob(27024, {
     name = "Bloodmoon Cultist",
     subtitle = "Worgen · Wolfcult",
@@ -679,7 +666,6 @@ NS.RegisterNamedMob(27024, {
     summary = [=[
         Bloodmoon Cultists can be found on Bloodmoon Isle in the Grizzly Hills. Initially humans trappers of Silverbrook, they are now members of the Wolfcult. Most of them are human, however Arugal can be seen transforming some of them into worgen atop Shadowfang Tower. Unlike other worgen, these turn back into humans upon death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lycanthropy",
@@ -709,7 +695,7 @@ NS.RegisterNamedMob(27024, {
 -- === END: 27024 ===
 
 -- === ENTRY: 38453 ===
--- generated: db638f00872c
+-- generated: 58b0cbc619b5
 NS.RegisterNamedMob(38453, {
     name = "Arcturis",
     subtitle = "Spirit beast",
@@ -724,7 +710,6 @@ NS.RegisterNamedMob(38453, {
     summary = [=[
         Arcturis is a bear spirit beast found near Amberpine Lodge, in Grizzly Hills. He is the first Spirit Beast to have the look of a bear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61186,
@@ -772,7 +757,7 @@ NS.RegisterNamedMob(29275, {
 -- === END: 29275 ===
 
 -- === ENTRY: 27260 ===
--- generated: 3a5e3b25d1b4
+-- generated: 73831a575b6a
 NS.RegisterNamedMob(27260, {
     name = "Dragonflayer Huscarl",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -787,7 +772,6 @@ NS.RegisterNamedMob(27260, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Huscarls are vrykul located in Voldrune in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -859,7 +843,7 @@ NS.RegisterNamedMob(27421, {
 -- === END: 27421 ===
 
 -- === ENTRY: 27555 ===
--- generated: 2e4252d3d610
+-- generated: 97cd101c0f65
 NS.RegisterNamedMob(27555, {
     name = "Drakkari Witch Doctor",
     subtitle = "Ice troll · Drakkari tribe",
@@ -874,7 +858,6 @@ NS.RegisterNamedMob(27555, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Witch Doctors are ice trolls located in Drak'atal Passage in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32194,
@@ -901,7 +884,7 @@ NS.RegisterNamedMob(27555, {
 -- === END: 27555 ===
 
 -- === ENTRY: 26919 ===
--- generated: 81f07d4f3c35
+-- generated: 8608d9e69e8f
 NS.RegisterNamedMob(26919, {
     name = "Drak'aguul",
     subtitle = "Ice troll",
@@ -915,7 +898,6 @@ NS.RegisterNamedMob(26919, {
         { "Status", "Killable" },
     },
     summary = [=[Drak'aguul is an ice troll located at the Drakil'jin Ruins in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52460,
@@ -968,7 +950,7 @@ NS.RegisterNamedMob(27458, {
 -- === END: 27458 ===
 
 -- === ENTRY: 26457 ===
--- generated: afb384e9993a
+-- generated: 8d44fea23dd7
 NS.RegisterNamedMob(26457, {
     name = "Diseased Drakkari",
     subtitle = "Scourge troll · Scourge",
@@ -983,7 +965,6 @@ NS.RegisterNamedMob(26457, {
         { "Status", "Killable" },
     },
     summary = [=[Diseased Drakkari are Scourge trolls located in Zeb'Halak in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34363,
@@ -997,7 +978,7 @@ NS.RegisterNamedMob(26457, {
 -- === END: 26457 ===
 
 -- === ENTRY: 26366 ===
--- generated: edd145476d91
+-- generated: 3e7773a6b407
 NS.RegisterNamedMob(26366, {
     name = "Entropic Ooze",
     subtitle = "Ooze",
@@ -1013,7 +994,6 @@ NS.RegisterNamedMob(26366, {
     summary = [=[
         Entropic Oozes are oozes located at the caves at Vordrassil's Heart, Vordrassil's Tears, and Vordrassil's Limb in Grizzly Hills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52334,
@@ -1034,7 +1014,7 @@ NS.RegisterNamedMob(26366, {
 -- === END: 26366 ===
 
 -- === ENTRY: 26795 ===
--- generated: 19729b5b2140
+-- generated: 0ca17103335f
 NS.RegisterNamedMob(26795, {
     name = "Drakkari Oracle",
     subtitle = "Ice troll · Drakkari tribe",
@@ -1049,7 +1029,6 @@ NS.RegisterNamedMob(26795, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Oracles are ice trolls located in Drakil'jin Ruins in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -1081,7 +1060,7 @@ NS.RegisterNamedMob(26795, {
 -- === END: 26795 ===
 
 -- === ENTRY: 26425 ===
--- generated: 721d77a1e8fb
+-- generated: fea4e47db5ab
 NS.RegisterNamedMob(26425, {
     name = "Drakkari Warrior",
     subtitle = "Ice troll · Drakkari tribe",
@@ -1100,7 +1079,6 @@ NS.RegisterNamedMob(26425, {
 
         Two are help captive in Conquest Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52309,
@@ -1118,7 +1096,7 @@ NS.RegisterNamedMob(26425, {
 -- === END: 26425 ===
 
 -- === ENTRY: 27408 ===
--- generated: f31ef122c366
+-- generated: 770c8e733718
 NS.RegisterNamedMob(27408, {
     name = "Duskhowl Prowler",
     subtitle = "Worg",
@@ -1132,7 +1110,6 @@ NS.RegisterNamedMob(27408, {
         { "Status", "Killable" },
     },
     summary = [=[Duskhowl Prowlers are worgs located in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -1150,7 +1127,7 @@ NS.RegisterNamedMob(27408, {
 -- === END: 27408 ===
 
 -- === ENTRY: 26704 ===
--- generated: f35c35fa1a74
+-- generated: 859d44e1afd1
 NS.RegisterNamedMob(26704, {
     name = "Drakkari Defender",
     subtitle = "Ice troll · Drakkari tribe",
@@ -1165,7 +1142,6 @@ NS.RegisterNamedMob(26704, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Defenders are ice trolls located at Drak'atal Passage in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1183,7 +1159,7 @@ NS.RegisterNamedMob(26704, {
 -- === END: 26704 ===
 
 -- === ENTRY: 27941 ===
--- generated: 3c148225bddf
+-- generated: 8300c2f7e4b0
 NS.RegisterNamedMob(27941, {
     name = "Drakkari Plague Spreader",
     subtitle = "Dire troll · Scourge",
@@ -1198,7 +1174,6 @@ NS.RegisterNamedMob(27941, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Plague Spreaders are dire trolls located in Zeb'Halak in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52230,
@@ -1214,7 +1189,7 @@ NS.RegisterNamedMob(27941, {
 -- === END: 27941 ===
 
 -- === ENTRY: 26447 ===
--- generated: 210ca23cd679
+-- generated: 853b92297970
 NS.RegisterNamedMob(26447, {
     name = "Drakkari Shaman (Grizzly Hills)",
     subtitle = "Ice troll · Drakkari tribe",
@@ -1231,7 +1206,6 @@ NS.RegisterNamedMob(26447, {
     summary = [=[
         Drakkari Shaman are ice trolls located in the Ruins of Drak'Zin in the Grizzly Hills. Others are found captured in Conquest Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -1277,7 +1251,7 @@ NS.RegisterNamedMob(26409, {
 -- === END: 26409 ===
 
 -- === ENTRY: 26797 ===
--- generated: 524c099dd6f3
+-- generated: 9a2a3c673289
 NS.RegisterNamedMob(26797, {
     name = "Drakkari Protector",
     subtitle = "Ice troll · Drakkari tribe",
@@ -1292,7 +1266,6 @@ NS.RegisterNamedMob(26797, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Protectors are ice trolls located in Drakil'jin Ruins in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52425,
@@ -1390,7 +1363,7 @@ NS.RegisterNamedMob(26570, {
 -- === END: 26570 ===
 
 -- === ENTRY: 27259 ===
--- generated: 58048577f403
+-- generated: 5e173f0c2915
 NS.RegisterNamedMob(27259, {
     name = "Dragonflayer Flamebinder",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1405,7 +1378,6 @@ NS.RegisterNamedMob(27259, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Flamebinders are vrykul located in Voldrune in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52208,
@@ -1433,7 +1405,7 @@ NS.RegisterNamedMob(27259, {
 -- === END: 27259 ===
 
 -- === ENTRY: 27377 ===
--- generated: bbdf44ff87eb
+-- generated: bc7a5dcf7c11
 NS.RegisterNamedMob(27377, {
     name = "Thane Torvald Eriksson",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1448,7 +1420,6 @@ NS.RegisterNamedMob(27377, {
         { "Status", "Killable" },
     },
     summary = [=[Thane Torvald Eriksson is a vrykul found in Voldrune in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34829,
@@ -1514,7 +1485,7 @@ NS.RegisterNamedMob(169465, {
 -- === END: 169465 ===
 
 -- === ENTRY: 26434 ===
--- generated: 2d6d47457346
+-- generated: 3f0d49a26df2
 NS.RegisterNamedMob(26434, {
     name = "Frostpaw Trapper",
     subtitle = "Furbolg · Frostpaw tribe",
@@ -1529,7 +1500,6 @@ NS.RegisterNamedMob(26434, {
         { "Status", "Killable" },
     },
     summary = [=[Frostpaw Trappers are furbolgs located in Grizzlemaw in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30614,
@@ -1557,7 +1527,7 @@ NS.RegisterNamedMob(26434, {
 -- === END: 26434 ===
 
 -- === ENTRY: 26428 ===
--- generated: 746482bbf0fa
+-- generated: ce8299d3c63b
 NS.RegisterNamedMob(26428, {
     name = "Frostpaw Shaman",
     subtitle = "Furbolg · Frostpaw tribe",
@@ -1572,7 +1542,6 @@ NS.RegisterNamedMob(26428, {
         { "Status", "Killable" },
     },
     summary = [=[Frostpaw Shaman are furbolgs located in Grizzlemaw in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -1597,7 +1566,7 @@ NS.RegisterNamedMob(26428, {
 -- === END: 26428 ===
 
 -- === ENTRY: 26446 ===
--- generated: d744ee66c8de
+-- generated: 51275567f4a6
 NS.RegisterNamedMob(26446, {
     name = "Ice Serpent",
     subtitle = "Wind serpent",
@@ -1611,7 +1580,6 @@ NS.RegisterNamedMob(26446, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Serpents are wind serpents located at the Ruins of Drak'Zin in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51878,
@@ -1629,7 +1597,7 @@ NS.RegisterNamedMob(26446, {
 -- === END: 26446 ===
 
 -- === ENTRY: 26806 ===
--- generated: 607b58dd0e95
+-- generated: 13fa3fa5dd9e
 NS.RegisterNamedMob(26806, {
     name = "Guardian Serpent",
     subtitle = "Wind serpent",
@@ -1643,7 +1611,6 @@ NS.RegisterNamedMob(26806, {
         { "Status", "Killable" },
     },
     summary = [=[Guardian Serpent is a wind serpent located in Drakil'jin Ruins in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34811,
@@ -1657,7 +1624,7 @@ NS.RegisterNamedMob(26806, {
 -- === END: 26806 ===
 
 -- === ENTRY: 27523 ===
--- generated: 9fb5b2c38afb
+-- generated: 0d4810160516
 NS.RegisterNamedMob(27523, {
     name = "Grizzlesnout",
     subtitle = "Worg",
@@ -1671,7 +1638,6 @@ NS.RegisterNamedMob(27523, {
         { "Status", "Killable" },
     },
     summary = [=[Grizzlesnout is a worg found in eastern Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50047,
@@ -1716,7 +1682,7 @@ NS.RegisterNamedMob(27718, {
 -- === END: 27718 ===
 
 -- === ENTRY: 26592 ===
--- generated: f1ca444e67ca
+-- generated: 270cfcb55fb6
 NS.RegisterNamedMob(26592, {
     name = "Graymist Hunter",
     subtitle = "Worg",
@@ -1730,7 +1696,6 @@ NS.RegisterNamedMob(26592, {
         { "Status", "Killable" },
     },
     summary = [=[Graymist Hunters are worgs that can be found throughout the western part of the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -1751,7 +1716,7 @@ NS.RegisterNamedMob(26592, {
 -- === END: 26592 ===
 
 -- === ENTRY: 26586 ===
--- generated: 1623b720be09
+-- generated: 6e5e29e998af
 NS.RegisterNamedMob(26586, {
     name = "Hungry Worg",
     subtitle = "Worg",
@@ -1765,7 +1730,6 @@ NS.RegisterNamedMob(26586, {
         { "Status", "Killable" },
     },
     summary = [=[A Hungry Worg spawns to attack Mr. Floppy during Mr. Floppy's Perilous Adventure in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -1779,7 +1743,7 @@ NS.RegisterNamedMob(26586, {
 -- === END: 26586 ===
 
 -- === ENTRY: 26405 ===
--- generated: 59d6582447dc
+-- generated: 82ebeab57178
 NS.RegisterNamedMob(26405, {
     name = "Iron Thane Furyhammer",
     subtitle = "Iron dwarf",
@@ -1794,7 +1758,6 @@ NS.RegisterNamedMob(26405, {
     summary = [=[
         Iron Thane Furyhammer is the current thane of the iron dwarves located in Dun Argol. His death is the objective of the quests Bringing Down the Iron Thane and The Iron Thane and His Anvil. He is always close to his companion, The Anvil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7588,
@@ -1820,7 +1783,7 @@ NS.RegisterNamedMob(26405, {
 -- === END: 26405 ===
 
 -- === ENTRY: 23740 ===
--- generated: 619f146b8c98
+-- generated: 32e6cfaa20ab
 NS.RegisterNamedMob(23740, {
     name = "Frosthorn Ram",
     subtitle = "Ram",
@@ -1836,7 +1799,6 @@ NS.RegisterNamedMob(23740, {
     summary = [=[
         Frosthorn Rams are rams located near the Frostblade Peak area and at Gjalerhorn in the Howling Fjord. They are sometimes accompanied by Frosthorn Kids.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29577,
@@ -1884,7 +1846,7 @@ NS.RegisterNamedMob(27131, {
 -- === END: 27131 ===
 
 -- === ENTRY: 27578 ===
--- generated: 1ee1c6b252ce
+-- generated: 2797048e311e
 NS.RegisterNamedMob(27578, {
     name = "Goremaw",
     subtitle = "Worg · Wolfcult",
@@ -1903,7 +1865,6 @@ NS.RegisterNamedMob(27578, {
 
         While the adventurers attacked the tower and managed to kill Arugal, its death was ordered by Sasha who accompanied them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carnivorous Bite",
@@ -1956,7 +1917,7 @@ NS.RegisterNamedMob(26583, {
 -- === END: 26583 ===
 
 -- === ENTRY: 26472 ===
--- generated: 8435cd5585fc
+-- generated: 93f1e9f3b927
 NS.RegisterNamedMob(26472, {
     name = "Highland Mustang",
     subtitle = "Horse",
@@ -1969,7 +1930,6 @@ NS.RegisterNamedMob(26472, {
         { "Location", "Boulder Hills, Grizzly Hills" },
     },
     summary = [=[Highland Mustangs are horses found in northeastern Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49285,
@@ -2028,7 +1988,7 @@ NS.RegisterNamedMob(26582, {
 -- === END: 26582 ===
 
 -- === ENTRY: 26357 ===
--- generated: 7cc58601a29e
+-- generated: 0aec575a21e2
 NS.RegisterNamedMob(26357, {
     name = "Frostpaw Warrior",
     subtitle = "Furbolg · Frostpaw tribe",
@@ -2043,7 +2003,6 @@ NS.RegisterNamedMob(26357, {
         { "Status", "Killable" },
     },
     summary = [=[Frostpaw Warriors are furbolgs located in Grizzlemaw and at Rage Fang Shrine in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -2075,7 +2034,7 @@ NS.RegisterNamedMob(26357, {
 -- === END: 26357 ===
 
 -- === ENTRY: 169460 ===
--- generated: a245aa10a543
+-- generated: c27982de2abf
 NS.RegisterNamedMob(169460, {
     name = "Horker",
     subtitle = "Lion seal",
@@ -2089,7 +2048,6 @@ NS.RegisterNamedMob(169460, {
         { "Status", "Killable" },
     },
     summary = [=[Horker is a lion seal located in Venture Bay in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256506,
@@ -2109,7 +2067,7 @@ NS.RegisterNamedMob(169460, {
 -- === END: 169460 ===
 
 -- === ENTRY: 32422 ===
--- generated: ce4aeee446dc
+-- generated: a575f945249b
 NS.RegisterNamedMob(32422, {
     name = "Grocklar",
     subtitle = "Stone giant",
@@ -2123,7 +2081,6 @@ NS.RegisterNamedMob(32422, {
         { "Status", "Killable" },
     },
     summary = [=[Grocklar is a rare elite stone giant wandering southwestern Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49676,
@@ -2182,7 +2139,7 @@ NS.RegisterNamedMob(27554, {
 -- === END: 27554 ===
 
 -- === ENTRY: 26706 ===
--- generated: 8458738878e6
+-- generated: 1e62fdc9fadc
 NS.RegisterNamedMob(26706, {
     name = "Infected Grizzly Bear",
     subtitle = "Plagued bear",
@@ -2196,7 +2153,6 @@ NS.RegisterNamedMob(26706, {
         { "Status", "Killable" },
     },
     summary = [=[Infected Grizzly Bears are plagued grizzly bears found in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49861,
@@ -2212,7 +2168,7 @@ NS.RegisterNamedMob(26706, {
 -- === END: 26706 ===
 
 -- === ENTRY: 26369 ===
--- generated: 004d1ca99a94
+-- generated: 80cbabc1dcf9
 NS.RegisterNamedMob(26369, {
     name = "Imperial Eagle",
     subtitle = "Eagle",
@@ -2226,7 +2182,6 @@ NS.RegisterNamedMob(26369, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Eagles are eagles found perched around the areas north and east of Amberpine Lodge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55079,
@@ -2275,7 +2230,7 @@ NS.RegisterNamedMob(26270, {
 -- === END: 26270 ===
 
 -- === ENTRY: 26407 ===
--- generated: 04b7fb79262e
+-- generated: 4173652ceabb
 NS.RegisterNamedMob(26407, {
     name = "Lightning Sentry",
     subtitle = "Lightning elemental",
@@ -2291,7 +2246,6 @@ NS.RegisterNamedMob(26407, {
     summary = [=[
         Lightning Sentries are lightning elementals located at Dun Argol in the Grizzly Hills. They summon Charged Sentry Totems.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52703,
@@ -2309,7 +2263,7 @@ NS.RegisterNamedMob(26407, {
 -- === END: 26407 ===
 
 -- === ENTRY: 26922 ===
--- generated: b8702739d0a6
+-- generated: fd6e58127967
 NS.RegisterNamedMob(26922, {
     name = "Overseer Lochli",
     subtitle = "Iron dwarf · Loken",
@@ -2324,7 +2278,6 @@ NS.RegisterNamedMob(26922, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Lochli is an iron dwarf located at the Ruins of Tethys in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52717,
@@ -2351,7 +2304,7 @@ NS.RegisterNamedMob(26922, {
 -- === END: 26922 ===
 
 -- === ENTRY: 26860 ===
--- generated: 01e6b8f10188
+-- generated: 90f46918ba54
 NS.RegisterNamedMob(26860, {
     name = "Conqueror Krenna",
     subtitle = "Orc · Warsong Offensive, Warsong clan",
@@ -2371,7 +2324,6 @@ NS.RegisterNamedMob(26860, {
 
         She was said to be aggressive even for an orc.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -2453,7 +2405,7 @@ NS.RegisterNamedMob(26860, {
 -- === END: 26860 ===
 
 -- === ENTRY: 24901 ===
--- generated: 6bea6d2d012e
+-- generated: ad0c8adf96dc
 NS.RegisterNamedMob(24901, {
     name = "Maddened Frosthorn",
     subtitle = "Ram",
@@ -2469,7 +2421,6 @@ NS.RegisterNamedMob(24901, {
     summary = [=[
         Maddened Frosthorns are rams located in the mountains between the Grizzly Hills and the northwestern Howling Fjord. They can frequently be seen fighting each other.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -2483,7 +2434,7 @@ NS.RegisterNamedMob(24901, {
 -- === END: 24901 ===
 
 -- === ENTRY: 27715 ===
--- generated: 5fae84e174fe
+-- generated: 6d771ed2c97c
 NS.RegisterNamedMob(27715, {
     name = "Ironhide",
     subtitle = "Black bear",
@@ -2496,7 +2447,6 @@ NS.RegisterNamedMob(27715, {
         { "Location", "Conquest Pit, Grizzly Hills" },
     },
     summary = [=[Ironhide is a black bear that will appear in the Conquest Pit in Conquest Hold in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32323,
@@ -2597,7 +2547,7 @@ NS.RegisterNamedMob(27199, {
 -- === END: 27199 ===
 
 -- === ENTRY: 26408 ===
--- generated: 9c5200b810cd
+-- generated: 39f8c111cf1b
 NS.RegisterNamedMob(26408, {
     name = "Iron Rune-Smith",
     subtitle = "Iron dwarf",
@@ -2611,7 +2561,6 @@ NS.RegisterNamedMob(26408, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune-Smiths are iron dwarves found at Dun Argol in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52701,
@@ -2689,7 +2638,7 @@ NS.RegisterNamedMob(26921, {
 -- === END: 26921 ===
 
 -- === ENTRY: 27177 ===
--- generated: bf4a26577636
+-- generated: 9a69f17177ac
 NS.RegisterNamedMob(27177, {
     name = "Iron Rune Overseer",
     subtitle = "Iron dwarf",
@@ -2703,7 +2652,6 @@ NS.RegisterNamedMob(27177, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune Overseers are iron dwarves found at Dun Argol in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32018,
@@ -2725,7 +2673,7 @@ NS.RegisterNamedMob(27177, {
 -- === END: 27177 ===
 
 -- === ENTRY: 26418 ===
--- generated: 1c8f70bce14b
+-- generated: 097b3b369419
 NS.RegisterNamedMob(26418, {
     name = "Longhoof Grazer",
     subtitle = "Shoveltusk",
@@ -2739,7 +2687,6 @@ NS.RegisterNamedMob(26418, {
         { "Status", "Killable" },
     },
     summary = [=[Longhoof Grazers are shoveltusk located near the eastern coast of the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42320,
@@ -2757,7 +2704,7 @@ NS.RegisterNamedMob(26418, {
 -- === END: 26418 ===
 
 -- === ENTRY: 26820 ===
--- generated: d4ef415733e3
+-- generated: 2d4c5fdc40d7
 NS.RegisterNamedMob(26820, {
     name = "Iron Rune-Weaver",
     subtitle = "Iron dwarf",
@@ -2773,7 +2720,6 @@ NS.RegisterNamedMob(26820, {
     summary = [=[
         Iron Rune-Weavers are iron dwarves who can be found at the Eastwind Shore in the Grizzly Hills. Four of them can be found channeling at each of the four Runes of Compulsion found in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52713,
@@ -2791,7 +2737,7 @@ NS.RegisterNamedMob(26820, {
 -- === END: 26820 ===
 
 -- === ENTRY: 26786 ===
--- generated: 73775e37c253
+-- generated: e870b8bb7660
 NS.RegisterNamedMob(26786, {
     name = "Iron Rune Avenger",
     subtitle = "Iron dwarf",
@@ -2807,7 +2753,6 @@ NS.RegisterNamedMob(26786, {
     summary = [=[
         Iron Rune Avengers are iron dwarves who can be found at the Boulder Hills in the Grizzly Hills. After the player uses the Shard of the Earth on Grizzly Hills Giants, these mobs will emerge from the ground via mole machine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52628,
@@ -2837,7 +2782,7 @@ NS.RegisterNamedMob(26786, {
 -- === END: 26786 ===
 
 -- === ENTRY: 26436 ===
--- generated: 094c714f342e
+-- generated: 0e33bb417e27
 NS.RegisterNamedMob(26436, {
     name = "Redfang Elder",
     subtitle = "Furbolg · Redfang tribe",
@@ -2852,7 +2797,6 @@ NS.RegisterNamedMob(26436, {
         { "Status", "Killable" },
     },
     summary = [=[Redfang Elders are furbolgs found in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14900,
@@ -2886,7 +2830,7 @@ NS.RegisterNamedMob(26436, {
 -- === END: 26436 ===
 
 -- === ENTRY: 26681 ===
--- generated: 1376e90c0670
+-- generated: acc4691e31fb
 NS.RegisterNamedMob(26681, {
     name = "Grumbald One-Eye",
     subtitle = "Furbolg · Redfang tribe",
@@ -2901,7 +2845,6 @@ NS.RegisterNamedMob(26681, {
         { "Status", "Killable" },
     },
     summary = [=[Grumbald One-Eye is a powerful furbolg shaman found at Heart's Blood Shrine in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52495,
@@ -2936,7 +2879,7 @@ NS.RegisterNamedMob(26681, {
 -- === END: 26681 ===
 
 -- === ENTRY: 26268 ===
--- generated: ac65176e349d
+-- generated: 3575ab235672
 NS.RegisterNamedMob(26268, {
     name = "Rune Reaver",
     subtitle = "Iron dwarf",
@@ -2950,7 +2893,6 @@ NS.RegisterNamedMob(26268, {
         { "Status", "Killable" },
     },
     summary = [=[Rune Reavers are iron dwarves located at Thor Modan in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47007,
@@ -2983,7 +2925,7 @@ NS.RegisterNamedMob(26268, {
 -- === END: 26268 ===
 
 -- === ENTRY: 26417 ===
--- generated: 79851cc29129
+-- generated: 7e3a280e39a8
 NS.RegisterNamedMob(26417, {
     name = "Runed Giant",
     subtitle = "Stone giant",
@@ -2999,7 +2941,6 @@ NS.RegisterNamedMob(26417, {
     summary = [=[
         Runed Giants are strange, magical stone giants who wander the northeastern areas of the Grizzly Hills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49718,
@@ -3049,7 +2990,7 @@ NS.RegisterNamedMob(27617, {
 -- === END: 27617 ===
 
 -- === ENTRY: 26590 ===
--- generated: 8f05a5847d2b
+-- generated: 032257d94764
 NS.RegisterNamedMob(26590, {
     name = "Ravenous Worg",
     subtitle = "Worg",
@@ -3065,7 +3006,6 @@ NS.RegisterNamedMob(26590, {
     summary = [=[
         A Ravenous Worg spawns to attack Mr. Floppy during Mr. Floppy's Perilous Adventure in Grizzly Hills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -3098,7 +3038,7 @@ NS.RegisterNamedMob(27438, {
 -- === END: 27438 ===
 
 -- === ENTRY: 26646 ===
--- generated: 729833655f82
+-- generated: 888916d614f7
 NS.RegisterNamedMob(26646, {
     name = "Saronite Horror",
     subtitle = "Bog beast",
@@ -3112,7 +3052,6 @@ NS.RegisterNamedMob(26646, {
         { "Status", "Killable" },
     },
     summary = [=[Saronite Horrors are bog beasts located in the cave at Vordrassil's Heart in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Seething Evil",
@@ -3129,7 +3068,7 @@ NS.RegisterNamedMob(26646, {
 -- === END: 26646 ===
 
 -- === ENTRY: 27717 ===
--- generated: ae4f263c931e
+-- generated: cc51750839c7
 NS.RegisterNamedMob(27717, {
     name = "Rustblood",
     subtitle = "Iron golem",
@@ -3144,7 +3083,6 @@ NS.RegisterNamedMob(27717, {
     summary = [=[
         Rustblood is a lightning-powered Iron golem in the Conquest Pit in Conquest Hold in Grizzly Hills. It was stolen from the depths of Thor Modan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42746,
@@ -3177,7 +3115,7 @@ NS.RegisterNamedMob(27717, {
 -- === END: 27717 ===
 
 -- === ENTRY: 27615 ===
--- generated: 031f6aa4960d
+-- generated: 9fcc5739ccf3
 NS.RegisterNamedMob(27615, {
     name = "Scourge Deathspeaker",
     subtitle = "Human · Scourge",
@@ -3194,7 +3132,6 @@ NS.RegisterNamedMob(27615, {
     summary = [=[
         Scourge Deathspeakers are humans located in Zeb'Halak in Grizzly Hills. They are channeling magic into the Seer of Zeb'Halak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52282,
@@ -3280,7 +3217,7 @@ NS.RegisterNamedMob(26461, {
 -- === END: 26461 ===
 
 -- === ENTRY: 169520 ===
--- generated: ae2bc65e2d82
+-- generated: 0cc73315c680
 NS.RegisterNamedMob(169520, {
     name = "Great Mua'kin",
     subtitle = "Makrura",
@@ -3296,7 +3233,6 @@ NS.RegisterNamedMob(169520, {
     summary = [=[
         Great Mua'kin is a makrura located underwater near a sunken ship in southwestern Venture Bay in Grizzly Hills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298945,
@@ -3326,7 +3262,7 @@ NS.RegisterNamedMob(169520, {
 -- === END: 169520 ===
 
 -- === ENTRY: 26347 ===
--- generated: 2c5d371ccd65
+-- generated: af25477ebd4e
 NS.RegisterNamedMob(26347, {
     name = "Runic War Golem",
     subtitle = "Iron golem",
@@ -3342,7 +3278,6 @@ NS.RegisterNamedMob(26347, {
     summary = [=[
         Runic War Golems are iron golems located at Dun Argol in the Grizzly Hills. They come in three color variations. When defeated, they may leave off War Golem Parts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52702,
@@ -3360,7 +3295,7 @@ NS.RegisterNamedMob(26347, {
 -- === END: 26347 ===
 
 -- === ENTRY: 26356 ===
--- generated: 01d04b979e95
+-- generated: c6b6482adc3c
 NS.RegisterNamedMob(26356, {
     name = "Redfang Hunter",
     subtitle = "Furbolg · Redfang tribe",
@@ -3375,7 +3310,6 @@ NS.RegisterNamedMob(26356, {
         { "Status", "Killable" },
     },
     summary = [=[Redfang Hunters are furbolgs found in Heart's Blood Shrine in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30639,
@@ -3434,7 +3368,7 @@ NS.RegisterNamedMob(169436, {
 -- === END: 169436 ===
 
 -- === ENTRY: 26284 ===
--- generated: 4f9a77ecc086
+-- generated: ba0805996574
 NS.RegisterNamedMob(26284, {
     name = "Runic Battle Golem",
     subtitle = "Iron golem",
@@ -3448,7 +3382,6 @@ NS.RegisterNamedMob(26284, {
         { "Status", "Killable" },
     },
     summary = [=[Runic Battle Golems are found to the north-east of Westfall Brigade Encampment in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52630,
@@ -3466,7 +3399,7 @@ NS.RegisterNamedMob(26284, {
 -- === END: 26284 ===
 
 -- === ENTRY: 26414 ===
--- generated: 984caf727546
+-- generated: c0520df90640
 NS.RegisterNamedMob(26414, {
     name = "Runic Lightning Gunner",
     subtitle = "Iron dwarf",
@@ -3480,7 +3413,6 @@ NS.RegisterNamedMob(26414, {
         { "Status", "Killable" },
     },
     summary = [=[Runic Lightning Gunners are iron dwarves located at Dun Argol in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46982,
@@ -3498,7 +3430,7 @@ NS.RegisterNamedMob(26414, {
 -- === END: 26414 ===
 
 -- === ENTRY: 27546 ===
--- generated: 92a3bc0f8279
+-- generated: 58d88bb75a8e
 NS.RegisterNamedMob(27546, {
     name = "Silverbrook Hunter",
     subtitle = "Worgen · Trappers, Wolfcult",
@@ -3514,7 +3446,6 @@ NS.RegisterNamedMob(27546, {
     summary = [=[
         Silverbrook Hunters are Wolfcult trappers located at Forest's Edge Post in Grizzly Hills. They transform into worgen when their health gets low.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47168,
@@ -3548,7 +3479,7 @@ NS.RegisterNamedMob(27546, {
 -- === END: 27546 ===
 
 -- === ENTRY: 26891 ===
--- generated: c23ef4710d3d
+-- generated: 8311826c1287
 NS.RegisterNamedMob(26891, {
     name = "Undead Miner",
     subtitle = "Undead · Scourge",
@@ -3565,7 +3496,6 @@ NS.RegisterNamedMob(26891, {
     summary = [=[
         Undead Miners are undead located in the Hollowstone Mine in the Grizzly Hills. Former trappers, they were cursed to undeath by the Shade of Arugal for refusing to join the Wolfcult. Their surviving comrade Petrov wants to put their souls at rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48374,
@@ -3590,7 +3520,7 @@ NS.RegisterNamedMob(26891, {
 -- === END: 26891 ===
 
 -- === ENTRY: 32429 ===
--- generated: f36a935d6401
+-- generated: 2e67c5a8ef3c
 NS.RegisterNamedMob(32429, {
     name = "Seething Hate",
     subtitle = "Fleshbeast",
@@ -3607,7 +3537,6 @@ NS.RegisterNamedMob(32429, {
 
         Negative emotions being given form by the powers of an Old God was a concept later extended upon with the sha.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52342,
@@ -3659,7 +3588,7 @@ NS.RegisterNamedMob(27626, {
 -- === END: 27626 ===
 
 -- === ENTRY: 27716 ===
--- generated: 16970d465a9d
+-- generated: 509b26ecadfe
 NS.RegisterNamedMob(27716, {
     name = "Torgg Thundertotem",
     subtitle = "Furbolg",
@@ -3673,7 +3602,6 @@ NS.RegisterNamedMob(27716, {
         { "Status", "Killable" },
     },
     summary = [=[Torgg Thundertotem is a furbolg summoned in the Conquest Pit in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16033,
@@ -3710,7 +3638,7 @@ NS.RegisterNamedMob(27716, {
 -- === END: 27716 ===
 
 -- === ENTRY: 26644 ===
--- generated: f4a50b222627
+-- generated: 11e146d3be23
 NS.RegisterNamedMob(26644, {
     name = "Ursus Mauler",
     subtitle = "Grizzly bear",
@@ -3724,7 +3652,6 @@ NS.RegisterNamedMob(26644, {
         { "Status", "Killable" },
     },
     summary = [=[Ursus Maulers are grizzly bears found in Ursoc's Den in the Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12161,
@@ -3811,7 +3738,7 @@ NS.RegisterNamedMob(27230, {
 -- === END: 27230 ===
 
 -- === ENTRY: 26363 ===
--- generated: f0a79bac9bc5
+-- generated: af20adcf6a26
 NS.RegisterNamedMob(26363, {
     name = "Tallhorn Stag",
     subtitle = "Stag",
@@ -3825,7 +3752,6 @@ NS.RegisterNamedMob(26363, {
         { "Status", "Killable" },
     },
     summary = [=[Tallhorn Stags are stags located most commonly in the western Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -3843,7 +3769,7 @@ NS.RegisterNamedMob(26363, {
 -- === END: 26363 ===
 
 -- === ENTRY: 29693 ===
--- generated: 8f14789c32a4
+-- generated: 4f7841ca5dab
 NS.RegisterNamedMob(29693, {
     name = "Serpent Defender",
     subtitle = "Wind serpent",
@@ -3857,7 +3783,6 @@ NS.RegisterNamedMob(29693, {
         { "Status", "Killable" },
     },
     summary = [=[Serpent Defenders are wind serpents located in Grizzly Hills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34811,
@@ -3875,7 +3800,7 @@ NS.RegisterNamedMob(29693, {
 -- === END: 29693 ===
 
 -- === ENTRY: 27580 ===
--- generated: 264b9914350a
+-- generated: fb7596659263
 NS.RegisterNamedMob(27580, {
     name = "Selas",
     subtitle = "Worgen · Wolfcult",
@@ -3892,7 +3817,6 @@ NS.RegisterNamedMob(27580, {
     summary = [=[
         Selas is a worgen found on Bloodmoon Isle in Grizzly Hills. While the adventurers attacked the tower and managed to kill Arugal, his death was ordered by Sasha who accompanied them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Axe Volley",
@@ -3913,7 +3837,7 @@ NS.RegisterNamedMob(27580, {
 -- === END: 27580 ===
 
 -- === ENTRY: 27417 ===
--- generated: d743cf78a2f3
+-- generated: 8f780f0fe641
 NS.RegisterNamedMob(27417, {
     name = "Silverbrook Worgen",
     subtitle = "Worgen · Wolfcult",
@@ -3929,7 +3853,6 @@ NS.RegisterNamedMob(27417, {
     summary = [=[
         Silverbrook Worgen chase you from Silverbrook to Amberpine Lodge during the quest Escape from Silverbrook.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36589,
@@ -3964,7 +3887,7 @@ NS.RegisterNamedMob(27613, {
 -- === END: 27613 ===
 
 -- === ENTRY: 32438 ===
--- generated: a80006923f72
+-- generated: 6aa30ba13778
 NS.RegisterNamedMob(32438, {
     name = "Syreian the Bonecarver",
     subtitle = "Vrykul",
@@ -3982,7 +3905,6 @@ NS.RegisterNamedMob(32438, {
 
         Syreian the Bonecarver is a rare elite vrykul wandering around eastern Grizzly Hills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38952,
@@ -4023,7 +3945,7 @@ NS.RegisterNamedMob(32438, {
 -- === END: 32438 ===
 
 -- === ENTRY: 27627 ===
--- generated: ef8f9e20c83f
+-- generated: b7adfb557607
 NS.RegisterNamedMob(27627, {
     name = "Tatjana",
     subtitle = "Human · Trappers, Wolfcult",
@@ -4040,7 +3962,6 @@ NS.RegisterNamedMob(27627, {
     summary = [=[
         Tatjana is a human trapper and Wolfcult initiate located in the White Pine Trading Post in the Grizzly Hills, mounted on Tatjana's Horse. She is the wife of Anatoly. Sasha (who knew Tatjana before the Wolfcult arrived) tells adventurers to shoot her with a tranquilizer dart, then bring her back to Sasha and Anatoly in order to force Anatoly to reveal the location of Sasha's captive sister, Anya. Anatoly does so out of concern for his wife, but when Sasha demands to also know the location of the Shade of Arugal, Anatoly—out of fear that Arugal will punish them if they reveal his location—kills Tatjana and is killed by Sasha in turn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32009,
@@ -4058,7 +3979,7 @@ NS.RegisterNamedMob(27627, {
 -- === END: 27627 ===
 
 -- === ENTRY: 26389 ===
--- generated: 2da5cb2da98d
+-- generated: f0563afc6c12
 NS.RegisterNamedMob(26389, {
     name = "Solstice Hunter",
     subtitle = "Worgen · Wolfcult, trappers",
@@ -4075,7 +3996,6 @@ NS.RegisterNamedMob(26389, {
     summary = [=[
         Solstice Hunters are Wolfcult trappers located in Solstice Village in the Grizzly Hills. They transform into worgen when their health gets low.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52606,
@@ -4121,7 +4041,7 @@ NS.RegisterNamedMob(26389, {
 -- === END: 26389 ===
 
 -- === ENTRY: 26865 ===
--- generated: c6d4bdc14ff5
+-- generated: 3e94df8830cd
 NS.RegisterNamedMob(26865, {
     name = "Tecahuna",
     subtitle = "Snake",
@@ -4138,7 +4058,6 @@ NS.RegisterNamedMob(26865, {
 
         It seems to be the guardian of the chamber where ancient Drakkari kings lay.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tecahuna Venom Spit",
@@ -4155,7 +4074,7 @@ NS.RegisterNamedMob(26865, {
 -- === END: 26865 ===
 
 -- === ENTRY: 27547 ===
--- generated: 30c99ba7cad0
+-- generated: 79088598ead3
 NS.RegisterNamedMob(27547, {
     name = "Vladek",
     subtitle = "Worgen · Wolfcult, trappers",
@@ -4172,7 +4091,6 @@ NS.RegisterNamedMob(27547, {
     summary = [=[
         Vladek is the leader of a group of Wolfcult trappers from Silverbrook who have taken up residence at Forest's Edge Post in the Grizzly Hills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32714,
@@ -4218,7 +4136,7 @@ NS.RegisterNamedMob(26872, {
 -- === END: 26872 ===
 
 -- === ENTRY: 26544 ===
--- generated: ca95110b4283
+-- generated: 15302d7ef33f
 NS.RegisterNamedMob(26544, {
     name = "Warlord Zim'bo",
     subtitle = "Ice troll",
@@ -4234,7 +4152,6 @@ NS.RegisterNamedMob(26544, {
     summary = [=[
         Warlord Zim'bo is an ice troll found in Zim'bo's Hideout of Zeb'Halak in Grizzly Hills. Drakuru wants you to slay him and collect his mojo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3551,
@@ -4295,7 +4212,7 @@ NS.RegisterNamedMob(27570, {
 -- === END: 27570 ===
 
 -- === ENTRY: 26416 ===
--- generated: 19382a5eddee
+-- generated: c7b4eedfe9a9
 NS.RegisterNamedMob(26416, {
     name = "Wolfcult Initiate",
     subtitle = "Worgen · Trappers, Wolfcult",
@@ -4311,7 +4228,6 @@ NS.RegisterNamedMob(26416, {
     summary = [=[
         Wolfcult Initiates are located in Solstice Village in the Grizzly Hills. They transform into worgen when their health gets low.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lycanthropy",
@@ -4324,7 +4240,7 @@ NS.RegisterNamedMob(26416, {
 -- === END: 26416 ===
 
 -- === ENTRY: 27830 ===
--- generated: 947c39931d65
+-- generated: 5a19bd3f72bb
 NS.RegisterNamedMob(27830, {
     name = "Venture Co. Evacuee",
     subtitle = "Venture Company",
@@ -4343,7 +4259,6 @@ NS.RegisterNamedMob(27830, {
 
         Evacuees are worth 5 reputation with Booty Bay and do not affect Bloodsail Buccaneers reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50054,
@@ -4357,7 +4272,7 @@ NS.RegisterNamedMob(27830, {
 -- === END: 27830 ===
 
 -- === ENTRY: 27579 ===
--- generated: 11bd3ad1b790
+-- generated: 63828d818133
 NS.RegisterNamedMob(27579, {
     name = "Varlam",
     subtitle = "Human · Wolfcult",
@@ -4374,7 +4289,6 @@ NS.RegisterNamedMob(27579, {
     summary = [=[
         Varlam is a high ranking member of the Wolfcult and lieutenant to Arugal. He can be found on Bloodmoon Isle in Grizzly Hills. While the adventurers attacked the tower and managed to kill Arugal, his death was ordered by Sasha who accompanied them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,

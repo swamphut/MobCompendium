@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 226404 ===
--- generated: 3e5d71626777
+-- generated: 9598998b4a84
 NS.RegisterNamedMob(226404, {
     name = "Geezle Gigazap",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(226404, {
         { "Status", "Killable" },
     },
     summary = [=[Geezle Gigazap is the final boss of Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465456,
@@ -162,7 +161,7 @@ NS.RegisterNamedMob(226404, {
 -- === END: 226404 ===
 
 -- === ENTRY: 226403 ===
--- generated: f7166ab1ef23
+-- generated: 78bc99bc20b4
 NS.RegisterNamedMob(226403, {
     name = "Demolition Duo",
     subtitle = "Venture Company",
@@ -177,7 +176,6 @@ NS.RegisterNamedMob(226403, {
     summary = [=[
         Demolition Duo is a council encounter consisting of Keeza Quickfuse and Bront in Operation: Floodgate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 460867,
@@ -312,7 +310,7 @@ NS.RegisterNamedMob(226403, {
 -- === END: 226403 ===
 
 -- === ENTRY: 226402 ===
--- generated: 21c649eaaa1a
+-- generated: 67a0c89127b4
 NS.RegisterNamedMob(226402, {
     name = "Bront",
     subtitle = "Hobgoblin · Venture Company",
@@ -327,7 +325,6 @@ NS.RegisterNamedMob(226402, {
         { "Status", "Killable" },
     },
     summary = [=[Bront is a hobgoblin located in Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 459779,
@@ -351,7 +348,7 @@ NS.RegisterNamedMob(226402, {
 -- === END: 226402 ===
 
 -- === ENTRY: 226396 ===
--- generated: c6fa7157d1d5
+-- generated: 460bc8e2069e
 NS.RegisterNamedMob(226396, {
     name = "Swampface",
     subtitle = "Bog beast",
@@ -365,7 +362,6 @@ NS.RegisterNamedMob(226396, {
         { "Status", "Killable" },
     },
     summary = [=[Swampface is the third boss encounter of Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470039,
@@ -461,7 +457,7 @@ NS.RegisterNamedMob(226396, {
 -- === END: 226396 ===
 
 -- === ENTRY: 226398 ===
--- generated: 5cb1dbb953fd
+-- generated: 9b61bd60c7ce
 NS.RegisterNamedMob(226398, {
     name = "Big M.O.M.M.A.",
     subtitle = "Darkfuse Enforcement",
@@ -474,7 +470,6 @@ NS.RegisterNamedMob(226398, {
         { "Status", "Killable" },
     },
     summary = [=[Big M.O.M.M.A. is a boss encounter found in Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 460156,
@@ -605,7 +600,7 @@ NS.RegisterNamedMob(227145, {
 -- === END: 227145 ===
 
 -- === ENTRY: 228424 ===
--- generated: ab02e6aad290
+-- generated: 336146d4c513
 NS.RegisterNamedMob(228424, {
     name = "Darkfuse Mechadrone",
     subtitle = "Goblin drone · Darkfuse Enforcement",
@@ -619,7 +614,6 @@ NS.RegisterNamedMob(228424, {
         { "Location", "Waterworks, Operation: Floodgate" },
     },
     summary = [=[Darkfuse Mechadrones are goblin drones located in the Waterworks at Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472454,
@@ -640,7 +634,7 @@ NS.RegisterNamedMob(228424, {
 -- === END: 228424 ===
 
 -- === ENTRY: 230748 ===
--- generated: c3b28c95e6ba
+-- generated: 02b143867842
 NS.RegisterNamedMob(230748, {
     name = "Darkfuse Bloodwarper",
     subtitle = "Hobgoblin · Darkfuse Enforcement",
@@ -654,7 +648,6 @@ NS.RegisterNamedMob(230748, {
         { "Location", "Operation: Floodgate" },
     },
     summary = [=[Darkfuse Bloodwarpers are hobgoblins located in Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465871,
@@ -675,7 +668,7 @@ NS.RegisterNamedMob(230748, {
 -- === END: 230748 ===
 
 -- === ENTRY: 231197 ===
--- generated: 47f874a97248
+-- generated: 063e47f2a773
 NS.RegisterNamedMob(231197, {
     name = "Bubbles (skipper)",
     subtitle = "Mudskip",
@@ -693,7 +686,6 @@ NS.RegisterNamedMob(231197, {
 
         A particularly annoying mini-boss, The War Within Season 3 PTR notes read that Bubbles’ location has been adjusted. Bubbles was moved to an event where the skipper is killed by Swampface, bypassing the encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 469811,
@@ -728,7 +720,7 @@ NS.RegisterNamedMob(231197, {
 -- === END: 231197 ===
 
 -- === ENTRY: 231325 ===
--- generated: 4529cf291a8e
+-- generated: 1d1606b818a7
 NS.RegisterNamedMob(231325, {
     name = "Darkfuse Jumpstarter",
     subtitle = "Hobgoblin · Darkfuse Enforcement",
@@ -742,7 +734,6 @@ NS.RegisterNamedMob(231325, {
         { "Location", "Operation: Floodgate" },
     },
     summary = [=[Darkfuse Jumpstarters are hobgoblins located in Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216607,
@@ -765,7 +756,7 @@ NS.RegisterNamedMob(231325, {
 -- === END: 231325 ===
 
 -- === ENTRY: 231014 ===
--- generated: 4248bcacb574
+-- generated: 7f21631f136f
 NS.RegisterNamedMob(231014, {
     name = "Loaderbot",
     subtitle = "Clockwerk goblin · Darkfuse Enforcement",
@@ -780,7 +771,6 @@ NS.RegisterNamedMob(231014, {
         { "Status", "Destroyable" },
     },
     summary = [=[Loaderbots are clockwerk goblins located in Waterworks in Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465120,
@@ -803,7 +793,7 @@ NS.RegisterNamedMob(231014, {
 -- === END: 231014 ===
 
 -- === ENTRY: 229069 ===
--- generated: 6c6c88218232
+-- generated: c5dfbbea099e
 NS.RegisterNamedMob(229069, {
     name = "Mechadrone Sniper",
     subtitle = "Goblin drone",
@@ -816,7 +806,6 @@ NS.RegisterNamedMob(229069, {
         { "Location", "Operation: Floodgate" },
     },
     summary = [=[Mechadrone Snipers are goblin drones located in Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464655,
@@ -837,7 +826,7 @@ NS.RegisterNamedMob(229069, {
 -- === END: 229069 ===
 
 -- === ENTRY: 230740 ===
--- generated: 6b1461b49d48
+-- generated: b3293d621b1c
 NS.RegisterNamedMob(230740, {
     name = "Shreddinator 3000",
     subtitle = "Goblin shredder",
@@ -850,7 +839,6 @@ NS.RegisterNamedMob(230740, {
         { "Location", "Operation: Floodgate" },
     },
     summary = [=[Shreddinator 3000 is a goblin shredder located in Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465754,
@@ -907,7 +895,7 @@ NS.RegisterNamedMob(231496, {
 -- === END: 231496 ===
 
 -- === ENTRY: 231312 ===
--- generated: 923134b6cba7
+-- generated: 3a85ebdf7af9
 NS.RegisterNamedMob(231312, {
     name = "Venture Co. Electrician",
     subtitle = "Goblin · Venture Company",
@@ -922,7 +910,6 @@ NS.RegisterNamedMob(231312, {
         { "Location", "Operation: Floodgate" },
     },
     summary = [=[Venture Co. Electricians are goblins located in Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465595,
@@ -970,7 +957,7 @@ NS.RegisterNamedMob(230927, {
 -- === END: 230927 ===
 
 -- === ENTRY: 231385 ===
--- generated: 4945cd89f7e8
+-- generated: 9b269b8b6714
 NS.RegisterNamedMob(231385, {
     name = "Darkfuse Inspector",
     subtitle = "Goblin · Darkfuse Solutions",
@@ -985,7 +972,6 @@ NS.RegisterNamedMob(231385, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Inspectors are goblins located in Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465682,
@@ -1022,7 +1008,7 @@ NS.RegisterNamedMob(231424, {
 -- === END: 231424 ===
 
 -- === ENTRY: 229212 ===
--- generated: 4211f9c329c0
+-- generated: ad9ebaf3d690
 NS.RegisterNamedMob(229212, {
     name = "Darkfuse Demolitionist",
     subtitle = "Goblin · Darkfuse Solutions",
@@ -1037,7 +1023,6 @@ NS.RegisterNamedMob(229212, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Demolitionists are goblins located in Operation: Floodgate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 461805,

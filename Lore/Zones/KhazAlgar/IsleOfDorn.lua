@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 219281 ===
--- generated: 3b17957f27c0
+-- generated: b986fd6833ab
 NS.RegisterNamedMob(219281, {
     name = "Alunira",
     subtitle = "Cloudrook",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(219281, {
     summary = [=[
         Alunira is a cloudrook circling the peak of Dhar Oztan on the Isle of Dorn. The cloudrook is protected by a shield which can only be broken with a Storm Vessel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 447955,
@@ -68,7 +67,7 @@ NS.RegisterNamedMob(223096, {
 -- === END: 223096 ===
 
 -- === ENTRY: 222618 ===
--- generated: aa812da25882
+-- generated: d73dc76d8c4b
 NS.RegisterNamedMob(222618, {
     name = "Alert Shalehorn",
     subtitle = "Shalehorn",
@@ -82,7 +81,6 @@ NS.RegisterNamedMob(222618, {
         { "Status", "Killable" },
     },
     summary = [=[Alert Shalehorns are shalehorns located in central Isle of Dorn and near Dornogal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446535,
@@ -105,7 +103,7 @@ NS.RegisterNamedMob(222618, {
 -- === END: 222618 ===
 
 -- === ENTRY: 223852 ===
--- generated: cffe7a69f0f5
+-- generated: 9ca633f9645f
 NS.RegisterNamedMob(223852, {
     name = "Babbling Book",
     subtitle = "Flying tome",
@@ -119,7 +117,6 @@ NS.RegisterNamedMob(223852, {
         { "Status", "Killable" },
     },
     summary = [=[Babbling Book is a flying tome located in the Tranquil Strand on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378850,
@@ -141,7 +138,7 @@ NS.RegisterNamedMob(223852, {
 -- === END: 223852 ===
 
 -- === ENTRY: 222612 ===
--- generated: dd313ce7762c
+-- generated: ee776c858dca
 NS.RegisterNamedMob(222612, {
     name = "Shadowspinner Azarak",
     subtitle = "Nerubian · Azj-Kahet",
@@ -159,7 +156,6 @@ NS.RegisterNamedMob(222612, {
     summary = [=[
         Shadowspinner Azarak is a nerubian located with Shipwright Isaebela in the Silkwood Grotto on the Isle of Dorn. In Nightshade Hideout, he caught Lamplighter Kaerter and his adventuring companion in webs before leaving the cave with Isabella. Afterward, he was killed by the adventurer, along with Isaebela.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457183,
@@ -177,7 +173,7 @@ NS.RegisterNamedMob(222612, {
 -- === END: 222612 ===
 
 -- === ENTRY: 226299 ===
--- generated: a7ce7631888a
+-- generated: 8662873b8ac2
 NS.RegisterNamedMob(226299, {
     name = "Anub'esska",
     subtitle = "Nerubian spiderlord",
@@ -191,7 +187,6 @@ NS.RegisterNamedMob(226299, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'esska is a nerubian spiderlord located on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449896,
@@ -241,7 +236,7 @@ NS.RegisterNamedMob(223932, {
 -- === END: 223932 ===
 
 -- === ENTRY: 217624 ===
--- generated: 09fde2b11aab
+-- generated: f837e513e52e
 NS.RegisterNamedMob(217624, {
     name = "Ashen Stonestalker",
     subtitle = "Deepflayer",
@@ -255,7 +250,6 @@ NS.RegisterNamedMob(217624, {
         { "Status", "Killable" },
     },
     summary = [=[Ashen Stonestalker is a deepflayer located in the Orecreg on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445819,
@@ -300,7 +294,7 @@ NS.RegisterNamedMob(218766, {
 -- === END: 218766 ===
 
 -- === ENTRY: 222846 ===
--- generated: 12ac1c16b689
+-- generated: 4e5d4885c175
 NS.RegisterNamedMob(222846, {
     name = "Amber Honeyslime",
     subtitle = "Living honey",
@@ -314,7 +308,6 @@ NS.RegisterNamedMob(222846, {
         { "Status", "Killable" },
     },
     summary = [=[Amber Honeyslimes are living honey ooze located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451734,
@@ -364,7 +357,7 @@ NS.RegisterNamedMob(224096, {
 -- === END: 224096 ===
 
 -- === ENTRY: 226296 ===
--- generated: 267425ee4d14
+-- generated: f621c682d8e6
 NS.RegisterNamedMob(226296, {
     name = "Adolescent Darkwolf",
     subtitle = "Worg",
@@ -380,7 +373,6 @@ NS.RegisterNamedMob(226296, {
     summary = [=[
         Adolescent Darkwolves are worgs located south of Rambleshire on the Isle of Dorn. They are part of Stormscar's pack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445251,
@@ -396,7 +388,7 @@ NS.RegisterNamedMob(226296, {
 -- === END: 226296 ===
 
 -- === ENTRY: 225889 ===
--- generated: 8516c05fd609
+-- generated: b4168bfda9c0
 NS.RegisterNamedMob(225889, {
     name = "Angry Sandsnapper",
     subtitle = "Crab",
@@ -412,7 +404,6 @@ NS.RegisterNamedMob(225889, {
     summary = [=[
         Angry Sandsnappers are crabs that appear after interacting with Fishing Rods on the Three Shields on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -430,7 +421,7 @@ NS.RegisterNamedMob(225889, {
 -- === END: 225889 ===
 
 -- === ENTRY: 212578 ===
--- generated: 2dcc13785043
+-- generated: 1e0efbf9b400
 NS.RegisterNamedMob(212578, {
     name = "Agaric Spreader",
     subtitle = "Fungarian",
@@ -445,7 +436,6 @@ NS.RegisterNamedMob(212578, {
         { "Status", "Killable" },
     },
     summary = [=[Agaric Spreaders are fungarians located in the Orecreg on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 461446,
@@ -468,7 +458,7 @@ NS.RegisterNamedMob(212578, {
 -- === END: 212578 ===
 
 -- === ENTRY: 218423 ===
--- generated: 1efc4d7699d5
+-- generated: 184403ef53e6
 NS.RegisterNamedMob(218423, {
     name = "Acute Blightspore",
     subtitle = "Fungarian",
@@ -482,7 +472,6 @@ NS.RegisterNamedMob(218423, {
         { "Status", "Killable" },
     },
     summary = [=[Acute Blightspores are fungarians located in Gemvein Tunnels on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -524,7 +513,7 @@ NS.RegisterNamedMob(226631, {
 -- === END: 226631 ===
 
 -- === ENTRY: 225762 ===
--- generated: 5a1ebfbd8b4d
+-- generated: 6e37e031a869
 NS.RegisterNamedMob(225762, {
     name = "Armored Tunneler",
     subtitle = "Nerubian · Azj-Kahet, Order of Night",
@@ -539,7 +528,6 @@ NS.RegisterNamedMob(225762, {
         { "Status", "Killable" },
     },
     summary = [=[Armored Tunnelers are nerubians located in Silkwood Grotto on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432142,
@@ -560,7 +548,7 @@ NS.RegisterNamedMob(225762, {
 -- === END: 225762 ===
 
 -- === ENTRY: 225765 ===
--- generated: 3e70f9645192
+-- generated: f22b4c0c75de
 NS.RegisterNamedMob(225765, {
     name = "Apprentice Shipbuilder",
     subtitle = "Arathi · Order of Night",
@@ -575,7 +563,6 @@ NS.RegisterNamedMob(225765, {
         { "Status", "Killable" },
     },
     summary = [=[Apprentice Shipbuilders are Arathi located in Silkwood Grotto on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443111,
@@ -589,7 +576,7 @@ NS.RegisterNamedMob(225765, {
 -- === END: 225765 ===
 
 -- === ENTRY: 231044 ===
--- generated: 88e973004d11
+-- generated: 708b546f5d6c
 NS.RegisterNamedMob(231044, {
     name = "Voidbringer Aqu'lir",
     subtitle = "Void revenant · Twilight's Blade",
@@ -606,7 +593,6 @@ NS.RegisterNamedMob(231044, {
     summary = [=[
         Voidbringer Aqu'lir is a void revenant who led the Twilight's Blade's assault on Vereesa Windrunner and Arator on Oztan Isle on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1254247,
@@ -626,7 +612,7 @@ NS.RegisterNamedMob(231044, {
 -- === END: 231044 ===
 
 -- === ENTRY: 217524 ===
--- generated: d80df81513b1
+-- generated: 117b45631ea0
 NS.RegisterNamedMob(217524, {
     name = "Armored Riplisk",
     subtitle = "Basilisk",
@@ -640,7 +626,6 @@ NS.RegisterNamedMob(217524, {
         { "Status", "Killable" },
     },
     summary = [=[Armored Riplisks are basilisks located in Golgrin's Reach on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374192,
@@ -681,7 +666,7 @@ NS.RegisterNamedMob(223097, {
 -- === END: 223097 ===
 
 -- === ENTRY: 217735 ===
--- generated: 8bd6494f3b9a
+-- generated: f31aa19e7d8a
 NS.RegisterNamedMob(217735, {
     name = "Charged Storm Wolf",
     subtitle = "Storm worg",
@@ -695,7 +680,6 @@ NS.RegisterNamedMob(217735, {
         { "Status", "Killable" },
     },
     summary = [=[Charged Storm Wolves are storm worgs located in Dhar Oztan on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448002,
@@ -718,7 +702,7 @@ NS.RegisterNamedMob(217735, {
 -- === END: 217735 ===
 
 -- === ENTRY: 224018 ===
--- generated: a8c30746c869
+-- generated: 06c65b62adf9
 NS.RegisterNamedMob(224018, {
     name = "Bloated Sea Gull",
     subtitle = "Seagull",
@@ -732,7 +716,6 @@ NS.RegisterNamedMob(224018, {
         { "Status", "Killable" },
     },
     summary = [=[Bloated Sea Gulls are seagulls located on Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -750,7 +733,7 @@ NS.RegisterNamedMob(224018, {
 -- === END: 224018 ===
 
 -- === ENTRY: 213679 ===
--- generated: 73a0c27007d6
+-- generated: 4cbeca348cbb
 NS.RegisterNamedMob(213679, {
     name = "Grand-Heister Bokk",
     subtitle = "Kobold · Candlelit",
@@ -767,7 +750,6 @@ NS.RegisterNamedMob(213679, {
     summary = [=[
         Grand-Heister Bokk is a kobold located in a cave north of Mourning Rise on the Isle of Dorn. He is the leader of the Candlelit kobolds who were ransacking Mourning Rise and is slain by adventurers sent by Urtago, the caretaker of the place. The Kobold Cheese can be found on a chair in his cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456823,
@@ -799,7 +781,7 @@ NS.RegisterNamedMob(213679, {
 -- === END: 213679 ===
 
 -- === ENTRY: 214545 ===
--- generated: e5ffae3e5d1e
+-- generated: 854d827b765c
 NS.RegisterNamedMob(214545, {
     name = "Burgle-gurgle",
     subtitle = "Gorloc · Pearlfin",
@@ -814,7 +796,6 @@ NS.RegisterNamedMob(214545, {
         { "Status", "Killable" },
     },
     summary = [=[Burgle-gurgle is a gorloc located in the Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451501,
@@ -841,7 +822,7 @@ NS.RegisterNamedMob(214545, {
 -- === END: 214545 ===
 
 -- === ENTRY: 222284 ===
--- generated: a666019f46cd
+-- generated: cabfeebc2ef5
 NS.RegisterNamedMob(222284, {
     name = "Beebiter",
     subtitle = "Cindermite",
@@ -854,7 +835,6 @@ NS.RegisterNamedMob(222284, {
         { "Location", "Cinderwold, Isle of Dorn" },
     },
     summary = [=[Beebiter is a cindermite located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457388,
@@ -881,7 +861,7 @@ NS.RegisterNamedMob(222284, {
 -- === END: 222284 ===
 
 -- === ENTRY: 217561 ===
--- generated: 8c90c100460a
+-- generated: 1e60918ffb45
 NS.RegisterNamedMob(217561, {
     name = "Brushmane Wolf",
     subtitle = "Worg",
@@ -896,7 +876,6 @@ NS.RegisterNamedMob(217561, {
         { "Status", "Killable" },
     },
     summary = [=[Brushmane Wolves are worgs located near Freywold Village and the Opalcreg on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445251,
@@ -912,7 +891,7 @@ NS.RegisterNamedMob(217561, {
 -- === END: 217561 ===
 
 -- === ENTRY: 218771 ===
--- generated: 5892a98c6f4a
+-- generated: 89bdf344a0bb
 NS.RegisterNamedMob(218771, {
     name = "Bluebell Peacock",
     subtitle = "Peafowl",
@@ -926,7 +905,6 @@ NS.RegisterNamedMob(218771, {
         { "Status", "Killable" },
     },
     summary = [=[Bluebell Peacocks are peafowls located northeast of Boulder Springs on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446325,
@@ -942,7 +920,7 @@ NS.RegisterNamedMob(218771, {
 -- === END: 218771 ===
 
 -- === ENTRY: 220890 ===
--- generated: 5ace2cc874a1
+-- generated: 054544e048ea
 NS.RegisterNamedMob(220890, {
     name = "Matriarch Charfuria",
     subtitle = "Storm worg",
@@ -956,7 +934,6 @@ NS.RegisterNamedMob(220890, {
         { "Status", "Killable" },
     },
     summary = [=[Matriarch Charfuria is a storm worg located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452013,
@@ -998,7 +975,7 @@ NS.RegisterNamedMob(220890, {
 -- === END: 220890 ===
 
 -- === ENTRY: 220547 ===
--- generated: 7934375869bd
+-- generated: b6604efff8e7
 NS.RegisterNamedMob(220547, {
     name = "Briney Kelpcore",
     subtitle = "Algan",
@@ -1012,7 +989,6 @@ NS.RegisterNamedMob(220547, {
         { "Status", "Killable" },
     },
     summary = [=[Briney Kelpcores are algan located in Dhar Bandar on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446409,
@@ -1030,7 +1006,7 @@ NS.RegisterNamedMob(220547, {
 -- === END: 220547 ===
 
 -- === ENTRY: 214594 ===
--- generated: 3abf7fe17535
+-- generated: 1e09bece76c9
 NS.RegisterNamedMob(214594, {
     name = "Cascade Guardian",
     subtitle = "Tidal guardian",
@@ -1045,7 +1021,6 @@ NS.RegisterNamedMob(214594, {
         { "Status", "Killable" },
     },
     summary = [=[Cascade Guardians are tidal guardians located in the water near Rambleshire on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 447921,
@@ -1083,7 +1058,7 @@ NS.RegisterNamedMob(212577, {
 -- === END: 212577 ===
 
 -- === ENTRY: 219264 ===
--- generated: b6e9ada9793f
+-- generated: 9b9b55b4cad5
 NS.RegisterNamedMob(219264, {
     name = "Bloodmaw (wolf)",
     subtitle = "Storm worg",
@@ -1099,7 +1074,6 @@ NS.RegisterNamedMob(219264, {
     summary = [=[
         Bloodmaw is a rare storm worg located south of Freywold Village on the Isle of Dorn. He is accompanied by Wild Stormhowls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449937,
@@ -1214,7 +1188,7 @@ NS.RegisterNamedMob(218658, {
 -- === END: 218658 ===
 
 -- === ENTRY: 217648 ===
--- generated: 62e7b23588b2
+-- generated: 2f3312f3a093
 NS.RegisterNamedMob(217648, {
     name = "Boskroot Lashbane",
     subtitle = "Lashroom · Elemental",
@@ -1230,7 +1204,6 @@ NS.RegisterNamedMob(217648, {
         { "Status", "Killable" },
     },
     summary = [=[Boskroot Lashbanes are lashrooms located in Boskroot Basin on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -1270,7 +1243,7 @@ NS.RegisterNamedMob(222182, {
 -- === END: 222182 ===
 
 -- === ENTRY: 215494 ===
--- generated: 6a83b5a2d59f
+-- generated: f7fbb4f270c5
 NS.RegisterNamedMob(215494, {
     name = "Burgeoning Seaborne Colossus",
     subtitle = "Algan · Pearlfin",
@@ -1285,7 +1258,6 @@ NS.RegisterNamedMob(215494, {
         { "Status", "Killable" },
     },
     summary = [=[Burgeoning Seaborne Colossi are algan located in Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378394,
@@ -1299,7 +1271,7 @@ NS.RegisterNamedMob(215494, {
 -- === END: 215494 ===
 
 -- === ENTRY: 216938 ===
--- generated: 00de341228cc
+-- generated: cb8f277e9e20
 NS.RegisterNamedMob(216938, {
     name = "Cinderbee Drone",
     subtitle = "Cinderbee",
@@ -1313,7 +1285,6 @@ NS.RegisterNamedMob(216938, {
         { "Status", "Killable" },
     },
     summary = [=[Cinderbee Drones are cinderbees located throughout Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445218,
@@ -1333,7 +1304,7 @@ NS.RegisterNamedMob(216938, {
 -- === END: 216938 ===
 
 -- === ENTRY: 222976 ===
--- generated: 2ad326d9f633
+-- generated: 72e6b8b51f1f
 NS.RegisterNamedMob(222976, {
     name = "Cinderbee Forager",
     subtitle = "Cinderbee",
@@ -1347,7 +1318,6 @@ NS.RegisterNamedMob(222976, {
         { "Status", "Killable" },
     },
     summary = [=[Cinderbee Foragers are cinderbees located throughout Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450885,
@@ -1365,7 +1335,7 @@ NS.RegisterNamedMob(222976, {
 -- === END: 222976 ===
 
 -- === ENTRY: 215023 ===
--- generated: f859c7057e22
+-- generated: f3fb1832b0f8
 NS.RegisterNamedMob(215023, {
     name = "Cinderbee Worker",
     subtitle = "Cinderbee",
@@ -1379,7 +1349,6 @@ NS.RegisterNamedMob(215023, {
         { "Status", "Killable" },
     },
     summary = [=[Cinderbee Workers are cinderbees located throughout Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445218,
@@ -1445,7 +1414,7 @@ NS.RegisterNamedMob(215093, {
 -- === END: 215093 ===
 
 -- === ENTRY: 222301 ===
--- generated: dcbf2e59df2b
+-- generated: 2f306daef63c
 NS.RegisterNamedMob(222301, {
     name = "Damp Sandcourser",
     subtitle = "Sandstorm elemental",
@@ -1459,7 +1428,6 @@ NS.RegisterNamedMob(222301, {
         { "Status", "Killable" },
     },
     summary = [=[Damp Sandcoursers are sandstorm elementals located on the southwestern coast on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443363,
@@ -1473,7 +1441,7 @@ NS.RegisterNamedMob(222301, {
 -- === END: 222301 ===
 
 -- === ENTRY: 227827 ===
--- generated: 63c20e9b7b2e
+-- generated: 8cb27dcd8559
 NS.RegisterNamedMob(227827, {
     name = "Deepwater Jellyfish",
     subtitle = "Jellyfish",
@@ -1487,7 +1455,6 @@ NS.RegisterNamedMob(227827, {
         { "Status", "Killable" },
     },
     summary = [=[Deepwater Jellyfish are jellyfish located off the coasts on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446222,
@@ -1506,7 +1473,7 @@ NS.RegisterNamedMob(227827, {
 -- === END: 227827 ===
 
 -- === ENTRY: 227944 ===
--- generated: 6a8775c29aa6
+-- generated: 91948c6d1416
 NS.RegisterNamedMob(227944, {
     name = "Deepglow Grouper",
     subtitle = "Grouper",
@@ -1520,7 +1487,6 @@ NS.RegisterNamedMob(227944, {
         { "Status", "Killable" },
     },
     summary = [=[Deepglow Groupers are groupers off the coasts on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446222,
@@ -1541,7 +1507,7 @@ NS.RegisterNamedMob(227944, {
 -- === END: 227944 ===
 
 -- === ENTRY: 217833 ===
--- generated: 4ed3f0c79665
+-- generated: 9fe929af1efa
 NS.RegisterNamedMob(217833, {
     name = "Coalesced Living Honey",
     subtitle = "Living honey",
@@ -1555,7 +1521,6 @@ NS.RegisterNamedMob(217833, {
         { "Status", "Killable" },
     },
     summary = [=[Coalesced Living Honey is a living honey fire elemental located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450766,
@@ -1587,7 +1552,7 @@ NS.RegisterNamedMob(217833, {
 -- === END: 217833 ===
 
 -- === ENTRY: 222023 ===
--- generated: 16346143de60
+-- generated: 52d39da6edec
 NS.RegisterNamedMob(222023, {
     name = "Coastal Water Elemental",
     subtitle = "Unbound water elemental",
@@ -1603,7 +1568,6 @@ NS.RegisterNamedMob(222023, {
     summary = [=[
         Coastal Water Elementals are unbound water elementals located on a coast south of Dornogal on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371584,
@@ -1637,7 +1601,7 @@ NS.RegisterNamedMob(222020, {
 -- === END: 222020 ===
 
 -- === ENTRY: 221684 ===
--- generated: a5372195d86c
+-- generated: 72251b7fb195
 NS.RegisterNamedMob(221684, {
     name = "Crested Shalehorn",
     subtitle = "Shalehorn",
@@ -1652,7 +1616,6 @@ NS.RegisterNamedMob(221684, {
         { "Status", "Killable" },
     },
     summary = [=[Crested Shalehorns is an shalehorns located in southern and western Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446519,
@@ -1735,7 +1698,7 @@ NS.RegisterNamedMob(220039, {
 -- === END: 220039 ===
 
 -- === ENTRY: 218201 ===
--- generated: 0db77fc08807
+-- generated: 67f06e0a7292
 NS.RegisterNamedMob(218201, {
     name = "Circling Sharpbeak",
     subtitle = "Hawk",
@@ -1749,7 +1712,6 @@ NS.RegisterNamedMob(218201, {
         { "Status", "Killable" },
     },
     summary = [=[Circling Sharpbeaks are hawks located near Freywold Village on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -1763,7 +1725,7 @@ NS.RegisterNamedMob(218201, {
 -- === END: 218201 ===
 
 -- === ENTRY: 224578 ===
--- generated: 27ff28275258
+-- generated: df5a31d4ff92
 NS.RegisterNamedMob(224578, {
     name = "Croaking Sandskipper",
     subtitle = "Skipper",
@@ -1779,7 +1741,6 @@ NS.RegisterNamedMob(224578, {
     summary = [=[
         Croaking Sandskipper are skippers found along the coast nearest to Boulder Springs on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440506,
@@ -1793,7 +1754,7 @@ NS.RegisterNamedMob(224578, {
 -- === END: 224578 ===
 
 -- === ENTRY: 222959 ===
--- generated: 3742106cd677
+-- generated: c6b2373d7536
 NS.RegisterNamedMob(222959, {
     name = "Cyclonecrier Alpha",
     subtitle = "Storm worg",
@@ -1807,7 +1768,6 @@ NS.RegisterNamedMob(222959, {
         { "Status", "Killable" },
     },
     summary = [=[Cyclonecrier Alphas are storm worgs located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452013,
@@ -1849,7 +1809,7 @@ NS.RegisterNamedMob(222959, {
 -- === END: 222959 ===
 
 -- === ENTRY: 226881 ===
--- generated: 381dc0e0926d
+-- generated: d576cdc41a37
 NS.RegisterNamedMob(226881, {
     name = "Cragstone Ramolith",
     subtitle = "Ramolith",
@@ -1863,7 +1823,6 @@ NS.RegisterNamedMob(226881, {
         { "Status", "Killable" },
     },
     summary = [=[Cragstone Ramoliths are ramoliths located throughout northern Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444683,
@@ -1877,7 +1836,7 @@ NS.RegisterNamedMob(226881, {
 -- === END: 226881 ===
 
 -- === ENTRY: 225271 ===
--- generated: 5fd42413c184
+-- generated: e41a4410213e
 NS.RegisterNamedMob(225271, {
     name = "Dazzling Peafowl",
     subtitle = "Peafowl",
@@ -1892,7 +1851,6 @@ NS.RegisterNamedMob(225271, {
         { "Status", "Killable" },
     },
     summary = [=[Dazzling Peafowl are peafowl located in Boskroot Basin on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446325,
@@ -1908,7 +1866,7 @@ NS.RegisterNamedMob(225271, {
 -- === END: 225271 ===
 
 -- === ENTRY: 224972 ===
--- generated: db142e447011
+-- generated: cf85cfe8aeb1
 NS.RegisterNamedMob(224972, {
     name = "Dire Stormhowl",
     subtitle = "Storm worg",
@@ -1922,7 +1880,6 @@ NS.RegisterNamedMob(224972, {
         { "Status", "Killable" },
     },
     summary = [=[Dire Stormhowls are storm worgs located in western Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448002,
@@ -1941,7 +1898,7 @@ NS.RegisterNamedMob(224972, {
 -- === END: 224972 ===
 
 -- === ENTRY: 213195 ===
--- generated: d06e093227bb
+-- generated: e186044afd2e
 NS.RegisterNamedMob(213195, {
     name = "Workmaster Earwax",
     subtitle = "Kobold",
@@ -1955,7 +1912,6 @@ NS.RegisterNamedMob(213195, {
         { "Status", "Killable" },
     },
     summary = [=[Workmaster Earwax is a kobold located in Mourning Rise on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456746,
@@ -1973,7 +1929,7 @@ NS.RegisterNamedMob(213195, {
 -- === END: 213195 ===
 
 -- === ENTRY: 220295 ===
--- generated: e00d6bcf8df3
+-- generated: 41b9b462df40
 NS.RegisterNamedMob(220295, {
     name = "Fallside Falcon",
     subtitle = "Falcon",
@@ -1987,7 +1943,6 @@ NS.RegisterNamedMob(220295, {
         { "Status", "Killable" },
     },
     summary = [=[Fallside Falcons are falcons located at and around Mourning Rise on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -2021,7 +1976,7 @@ NS.RegisterNamedMob(227122, {
 -- === END: 227122 ===
 
 -- === ENTRY: 224080 ===
--- generated: 2d3b5c418109
+-- generated: 6e39503adf01
 NS.RegisterNamedMob(224080, {
     name = "Drained Cinderbee",
     subtitle = "Cinderbee",
@@ -2036,7 +1991,6 @@ NS.RegisterNamedMob(224080, {
         { "Status", "Killable" },
     },
     summary = [=[Drained Cinderbees are cinderbees located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445205,
@@ -2052,7 +2006,7 @@ NS.RegisterNamedMob(224080, {
 -- === END: 224080 ===
 
 -- === ENTRY: 223073 ===
--- generated: a4acbb9b38df
+-- generated: 575295dcadb5
 NS.RegisterNamedMob(223073, {
     name = "Elusive Smoldering Cinderbee",
     subtitle = "Cinderbee",
@@ -2066,7 +2020,6 @@ NS.RegisterNamedMob(223073, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Smoldering Cinderbee is a cinderbee located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445205,
@@ -2089,7 +2042,7 @@ NS.RegisterNamedMob(223073, {
 -- === END: 223073 ===
 
 -- === ENTRY: 224515 ===
--- generated: 6992ba314ff5
+-- generated: 7f69181b2e3a
 NS.RegisterNamedMob(224515, {
     name = "Elusive Ironhide Maelstrom Wolf",
     subtitle = "Storm worg",
@@ -2106,7 +2059,6 @@ NS.RegisterNamedMob(224515, {
         Elusive Ironhide Maelstrom Wolf is a storm worg located in Ironwold on the Isle of Dorn. Its spawn is denoted by:
         "You hear a rustling nearby..."
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448002,
@@ -2162,7 +2114,7 @@ NS.RegisterNamedMob(226297, {
 -- === END: 226297 ===
 
 -- === ENTRY: 229638 ===
--- generated: c5a4f9208624
+-- generated: 0e74f7923799
 NS.RegisterNamedMob(229638, {
     name = "Docile Cloudrook",
     subtitle = "Cloudrook",
@@ -2177,7 +2129,6 @@ NS.RegisterNamedMob(229638, {
         { "Status", "Killable" },
     },
     summary = [=[Docile Cloudrooks are cloudrooks located throughout the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450590,
@@ -2191,7 +2142,7 @@ NS.RegisterNamedMob(229638, {
 -- === END: 229638 ===
 
 -- === ENTRY: 217963 ===
--- generated: 7a722383d5e5
+-- generated: 00c4e6dd82c5
 NS.RegisterNamedMob(217963, {
     name = "Festering Sporemass",
     subtitle = "Lashroom",
@@ -2205,7 +2156,6 @@ NS.RegisterNamedMob(217963, {
         { "Status", "Killable" },
     },
     summary = [=[Festering Sporemasses are lashrooms located in Gemvein Tunnels on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -2227,7 +2177,7 @@ NS.RegisterNamedMob(217963, {
 -- === END: 217963 ===
 
 -- === ENTRY: 219266 ===
--- generated: 41671585a780
+-- generated: 66c60ded5847
 NS.RegisterNamedMob(219266, {
     name = "Escaped Cutthroat",
     subtitle = "Forsaken",
@@ -2243,7 +2193,6 @@ NS.RegisterNamedMob(219266, {
     summary = [=[
         Escaped Cutthroat is a Forsaken located on the Isle of Dorn. A former inmate of the Violet Hold, she is sitting at a campfire on Oztan Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449768,
@@ -2280,7 +2229,7 @@ NS.RegisterNamedMob(219266, {
 -- === END: 219266 ===
 
 -- === ENTRY: 227121 ===
--- generated: 0a15b09a2f07
+-- generated: c953bfe1e7d2
 NS.RegisterNamedMob(227121, {
     name = "Displaced Stonestalker",
     subtitle = "Deepflayer",
@@ -2294,7 +2243,6 @@ NS.RegisterNamedMob(227121, {
         { "Status", "Killable" },
     },
     summary = [=[Displaced Stonestalker is a deepflayer located northeast of Thul Medran in Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374029,
@@ -2315,7 +2263,7 @@ NS.RegisterNamedMob(227121, {
 -- === END: 227121 ===
 
 -- === ENTRY: 212701 ===
--- generated: c078223249bb
+-- generated: 8ee15aeb844b
 NS.RegisterNamedMob(212701, {
     name = "Elder Shalehorn",
     subtitle = "Shalehorn",
@@ -2329,7 +2277,6 @@ NS.RegisterNamedMob(212701, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Shalehorns are shalehorns located in Boskroot Basin on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427172,
@@ -2364,7 +2311,7 @@ NS.RegisterNamedMob(212701, {
 -- === END: 212701 ===
 
 -- === ENTRY: 223077 ===
--- generated: ae6962e9bec3
+-- generated: 6680f52eb592
 NS.RegisterNamedMob(223077, {
     name = "Elusive Maelstrom Wolf",
     subtitle = "Storm worg",
@@ -2378,7 +2325,6 @@ NS.RegisterNamedMob(223077, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Maelstrom Wolves are storm worgs located on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448002,
@@ -2412,7 +2358,7 @@ NS.RegisterNamedMob(223077, {
 -- === END: 223077 ===
 
 -- === ENTRY: 223041 ===
--- generated: 2a2067ae7c9b
+-- generated: 5990ac83fe73
 NS.RegisterNamedMob(223041, {
     name = "Elusive Storm Wolf",
     subtitle = "Storm worg",
@@ -2426,7 +2372,6 @@ NS.RegisterNamedMob(223041, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Storm Wolves are storm worgs located on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448002,
@@ -2486,7 +2431,7 @@ NS.RegisterNamedMob("granite_ramolith", {
 -- === END: granite_ramolith ===
 
 -- === ENTRY: 226909 ===
--- generated: 45b1e1d8c788
+-- generated: bbd0a9b4b930
 NS.RegisterNamedMob(226909, {
     name = "Frostfire Elemental",
     subtitle = "Ice elemental",
@@ -2500,7 +2445,6 @@ NS.RegisterNamedMob(226909, {
         { "Status", "Killable" },
     },
     summary = [=[Frostfire Elemental is an ice elemental located in the Tranquil Strand on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 469890,
@@ -2564,7 +2508,7 @@ NS.RegisterNamedMob(221524, {
 -- === END: 221524 ===
 
 -- === ENTRY: 222347 ===
--- generated: eb8fd8a3d7a8
+-- generated: 291b25c763a6
 NS.RegisterNamedMob(222347, {
     name = "Gnashing Rockwing",
     subtitle = "Shalewing",
@@ -2578,7 +2522,6 @@ NS.RegisterNamedMob(222347, {
         { "Status", "Killable" },
     },
     summary = [=[Gnashing Rockwings are shalewings located in southwestern Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -2613,7 +2556,7 @@ NS.RegisterNamedMob(215035, {
 -- === END: 215035 ===
 
 -- === ENTRY: 220308 ===
--- generated: d70388d77146
+-- generated: 43503637eee3
 NS.RegisterNamedMob(220308, {
     name = "Gramwharl",
     subtitle = "Gorloc · Shimmerfin",
@@ -2628,7 +2571,6 @@ NS.RegisterNamedMob(220308, {
         { "Status", "Killable" },
     },
     summary = [=[Gramwharl is a gorloc located on the southeastern isle on the Three Shields on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456883,
@@ -2660,7 +2602,7 @@ NS.RegisterNamedMob(220308, {
 -- === END: 220308 ===
 
 -- === ENTRY: 219279 ===
--- generated: f9fdb19a078c
+-- generated: 394fee67f48a
 NS.RegisterNamedMob(219279, {
     name = "Flamekeeper Graz",
     subtitle = "Swolbold · Candlelit",
@@ -2675,7 +2617,6 @@ NS.RegisterNamedMob(219279, {
         { "Status", "Killable" },
     },
     summary = [=[Flamekeeper Graz is a dire swolbold located in Mourning Rise on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448384,
@@ -2712,7 +2653,7 @@ NS.RegisterNamedMob(219279, {
 -- === END: 219279 ===
 
 -- === ENTRY: 219268 ===
--- generated: 0aabbc4cd23c
+-- generated: 2c38a38121a4
 NS.RegisterNamedMob(219268, {
     name = "Gar'loc",
     subtitle = "Gorloc",
@@ -2726,7 +2667,6 @@ NS.RegisterNamedMob(219268, {
         { "Status", "Killable" },
     },
     summary = [=[Gar'loc is an gorloc located in the Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448441,
@@ -2768,7 +2708,7 @@ NS.RegisterNamedMob(219268, {
 -- === END: 219268 ===
 
 -- === ENTRY: 218187 ===
--- generated: 73a439268fd4
+-- generated: 22bb355014ca
 NS.RegisterNamedMob(218187, {
     name = "Grazing Stomper",
     subtitle = "Shalehorn",
@@ -2782,7 +2722,6 @@ NS.RegisterNamedMob(218187, {
         { "Status", "Killable" },
     },
     summary = [=[Grazing Stompers are shalehorns located north of Freywold Village on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446519,
@@ -2818,7 +2757,7 @@ NS.RegisterNamedMob(220298, {
 -- === END: 220298 ===
 
 -- === ENTRY: 213699 ===
--- generated: e15b63c34685
+-- generated: 435fe511eb6f
 NS.RegisterNamedMob(213699, {
     name = "Frenzied Tidecore",
     subtitle = "Algan",
@@ -2834,7 +2773,6 @@ NS.RegisterNamedMob(213699, {
     summary = [=[
         Frenzied Tidecores are algan fighting Scornful Sandshoals in the Restless Estuary on Isle of Dorn. Some may be seen infusing Inert Tidecores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378413,
@@ -2862,7 +2800,7 @@ NS.RegisterNamedMob(213699, {
 -- === END: 213699 ===
 
 -- === ENTRY: 222960 ===
--- generated: 16a53dacf3b2
+-- generated: f7d14a1df353
 NS.RegisterNamedMob(222960, {
     name = "Gargantuan Honeyslime",
     subtitle = "Living honey",
@@ -2876,7 +2814,6 @@ NS.RegisterNamedMob(222960, {
         { "Status", "Killable" },
     },
     summary = [=[Gargantuan Honeyslimes are living honey oozelings located in Cinderwold on Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451734,
@@ -2931,7 +2868,7 @@ NS.RegisterNamedMob(227127, {
 -- === END: 227127 ===
 
 -- === ENTRY: 218665 ===
--- generated: f68201021338
+-- generated: 8a721fa340f1
 NS.RegisterNamedMob(218665, {
     name = "Fungarian Creepcap",
     subtitle = "Fungarian",
@@ -2945,7 +2882,6 @@ NS.RegisterNamedMob(218665, {
         { "Status", "Killable" },
     },
     summary = [=[Fungarian Creepcaps are fungarians located in the Proscenium during the Theater Troupe event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -2961,7 +2897,7 @@ NS.RegisterNamedMob(218665, {
 -- === END: 218665 ===
 
 -- === ENTRY: 218667 ===
--- generated: 5802cde09813
+-- generated: 7733b385bead
 NS.RegisterNamedMob(218667, {
     name = "Fungarian Sporeflinger",
     subtitle = "Fungarian",
@@ -2975,7 +2911,6 @@ NS.RegisterNamedMob(218667, {
         { "Status", "Killable" },
     },
     summary = [=[Fungarian Sporeflingers are fungarians located in the Proscenium during the Theater Troupe event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414945,
@@ -2994,7 +2929,7 @@ NS.RegisterNamedMob(218667, {
 -- === END: 218667 ===
 
 -- === ENTRY: 221974 ===
--- generated: 51c6f9aa489f
+-- generated: d6fd7d4b7a62
 NS.RegisterNamedMob(221974, {
     name = "Gong'tze the Riverhewer",
     subtitle = "Mogu",
@@ -3010,7 +2945,6 @@ NS.RegisterNamedMob(221974, {
     summary = [=[
         Gong'tze the Riverhewer is the worldsoul memory of a mogu located in the Isle of Dorn during Worldsoul Memory: The Worldcarvers event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456513,
@@ -3042,7 +2976,7 @@ NS.RegisterNamedMob(221974, {
 -- === END: 221974 ===
 
 -- === ENTRY: 219269 ===
--- generated: e216c64a944c
+-- generated: e69763c5be09
 NS.RegisterNamedMob(219269, {
     name = "Tempest Lord Incarnus",
     subtitle = "Unbound air elemental",
@@ -3056,7 +2990,6 @@ NS.RegisterNamedMob(219269, {
         { "Status", "Killable" },
     },
     summary = [=[Tempest Lord Incarnus is an unbound air elemental located at Dhar Kazhad on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450118,
@@ -3084,7 +3017,7 @@ NS.RegisterNamedMob(219269, {
 -- === END: 219269 ===
 
 -- === ENTRY: 222322 ===
--- generated: 6c8e2806617e
+-- generated: f23a7a83890c
 NS.RegisterNamedMob(222322, {
     name = "Hungry Plainshawk",
     subtitle = "Hawk",
@@ -3099,7 +3032,6 @@ NS.RegisterNamedMob(222322, {
         { "Status", "Killable" },
     },
     summary = [=[Hungry Plainshawks are hawks located in western and central Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -3113,7 +3045,7 @@ NS.RegisterNamedMob(222322, {
 -- === END: 222322 ===
 
 -- === ENTRY: 222310 ===
--- generated: 5749e51a9ac6
+-- generated: 6ce318edb932
 NS.RegisterNamedMob(222310, {
     name = "Isle Gull",
     subtitle = "Seagull",
@@ -3128,7 +3060,6 @@ NS.RegisterNamedMob(222310, {
         { "Status", "Killable" },
     },
     summary = [=[Isle Gulls are seagulls located throughout the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -3142,7 +3073,7 @@ NS.RegisterNamedMob(222310, {
 -- === END: 222310 ===
 
 -- === ENTRY: 219801 ===
--- generated: 56418c897299
+-- generated: 1f2ec3b94beb
 NS.RegisterNamedMob(219801, {
     name = "Shipwright Isaebela",
     subtitle = "Arathi · Order of Night",
@@ -3162,7 +3093,6 @@ NS.RegisterNamedMob(219801, {
 
         Among her people, she was known as a technical genius and one of the best shipwrights in Hallowfall. When the Arathi stopped hearing from her, they feared she was involved with the Order of Night. She led a group of Arathi to the surface in order to search for raw materials to use in airship construction. In Dornogal, she spoke with citizens who directed her to a foreman, who sent her to Freywold Village. While she stopped by at the village, she and her entourage continued further, but soon the villagers began to disappear. Lamplighter Kaerter hastily came to Dornogal looking for her and was directed in her footsteps to Freywold. Kaerter, accompanied by Peacekeeper Leif and adventurers, discovered that she had loyal Arathi killed, used the missing earthen to run the lumber mill in Skolzgal Mill, and that she had indeed allied with the Order of the Night, serving the Harbinger. Kaerter, Leif, and the adventurer then worked on freeing the earthen lumberjacks and slaying the Shadowsilk nerubians allied with Isaebela. Kaerter went to spy on Isaebela, but was captured. He was soon found by the adventurer, whom she also managed to web with the help of Azarak in Nightshade Hideout. She left the cave and sent her bodyguards to deal with the adventurer and Kaerter, but the hero managed to kill them. With the Arathi rescued, they went to put an end to Isaebela by blowing up the nerubians' tunnel in the Silkwood Grotto and killing Isaebela.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457166,
@@ -3190,7 +3120,7 @@ NS.RegisterNamedMob(219801, {
 -- === END: 219801 ===
 
 -- === ENTRY: 213550 ===
--- generated: eacf4816a748
+-- generated: ba523fe469f6
 NS.RegisterNamedMob(213550, {
     name = "Hairless the Menace",
     subtitle = "Kobold",
@@ -3204,7 +3134,6 @@ NS.RegisterNamedMob(213550, {
         { "Status", "Killable" },
     },
     summary = [=[Hairless the Menace is a kobold located in Mourning Rise on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432036,
@@ -3224,7 +3153,7 @@ NS.RegisterNamedMob(213550, {
 -- === END: 213550 ===
 
 -- === ENTRY: 216017 ===
--- generated: dbcfb71843fd
+-- generated: da0991bbf28e
 NS.RegisterNamedMob(216017, {
     name = "Great Stormfang",
     subtitle = "Storm worg",
@@ -3238,7 +3167,6 @@ NS.RegisterNamedMob(216017, {
         { "Status", "Killable" },
     },
     summary = [=[Great Stormfangs are storm worgs located east of Dornogal on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448002,
@@ -3261,7 +3189,7 @@ NS.RegisterNamedMob(216017, {
 -- === END: 216017 ===
 
 -- === ENTRY: 225180 ===
--- generated: d3665abba263
+-- generated: ad8272202a08
 NS.RegisterNamedMob(225180, {
     name = "Ironhoof Shalehorn",
     subtitle = "Shalehorn",
@@ -3275,7 +3203,6 @@ NS.RegisterNamedMob(225180, {
         { "Status", "Killable" },
     },
     summary = [=[Ironhoof Shalehorns are shalehorns located north of Boulder Springs on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446519,
@@ -3291,7 +3218,7 @@ NS.RegisterNamedMob(225180, {
 -- === END: 225180 ===
 
 -- === ENTRY: 214970 ===
--- generated: 8a574b1e44a3
+-- generated: a774bbc1f683
 NS.RegisterNamedMob(214970, {
     name = "Ironwold Stormpaw",
     subtitle = "Worg",
@@ -3305,7 +3232,6 @@ NS.RegisterNamedMob(214970, {
         { "Status", "Killable" },
     },
     summary = [=[Ironwold Stormpaws are worgs located in Ironwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445251,
@@ -3321,7 +3247,7 @@ NS.RegisterNamedMob(214970, {
 -- === END: 214970 ===
 
 -- === ENTRY: 214971 ===
--- generated: a17b38dd7c76
+-- generated: 86473744ae46
 NS.RegisterNamedMob(214971, {
     name = "Ironwold Alpha",
     subtitle = "Storm worg",
@@ -3335,7 +3261,6 @@ NS.RegisterNamedMob(214971, {
         { "Status", "Killable" },
     },
     summary = [=[Ironwold Alphas are storm worgs located in Ironwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448002,
@@ -3354,7 +3279,7 @@ NS.RegisterNamedMob(214971, {
 -- === END: 214971 ===
 
 -- === ENTRY: 213697 ===
--- generated: a4279a4e6ae0
+-- generated: 53a891c38316
 NS.RegisterNamedMob(213697, {
     name = "Honey-fused Droplet",
     subtitle = "Living honey",
@@ -3368,7 +3293,6 @@ NS.RegisterNamedMob(213697, {
         { "Status", "Killable" },
     },
     summary = [=[Honey-fused Droplets are living honey oozes located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446424,
@@ -3384,7 +3308,7 @@ NS.RegisterNamedMob(213697, {
 -- === END: 213697 ===
 
 -- === ENTRY: 227198 ===
--- generated: 5a3ab1ca65f8
+-- generated: cd08c75b32cd
 NS.RegisterNamedMob(227198, {
     name = "Island Proudfeather",
     subtitle = "Peafowl",
@@ -3399,7 +3323,6 @@ NS.RegisterNamedMob(227198, {
         { "Status", "Killable" },
     },
     summary = [=[Island Proudfeathers are peafowl located on the Three Shields on Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446325,
@@ -3415,7 +3338,7 @@ NS.RegisterNamedMob(227198, {
 -- === END: 227198 ===
 
 -- === ENTRY: 227202 ===
--- generated: 6be210111a24
+-- generated: 2eae800900cd
 NS.RegisterNamedMob(227202, {
     name = "Jeweled Flutterwing",
     subtitle = "Butterfly",
@@ -3430,7 +3353,6 @@ NS.RegisterNamedMob(227202, {
         { "Status", "Killable" },
     },
     summary = [=[Jeweled Flutterwings are butterflies located on the Three Shields on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373526,
@@ -3444,7 +3366,7 @@ NS.RegisterNamedMob(227202, {
 -- === END: 227202 ===
 
 -- === ENTRY: 223657 ===
--- generated: 984b3d3a2201
+-- generated: 90acf72b182d
 NS.RegisterNamedMob(223657, {
     name = "Igneous Elemental",
     subtitle = "Unbound earth elemental",
@@ -3460,7 +3382,6 @@ NS.RegisterNamedMob(223657, {
     summary = [=[
         Igneous Elementals are unbound earth elementals located on the coast southwest of Freywold Village on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -3478,7 +3399,7 @@ NS.RegisterNamedMob(223657, {
 -- === END: 223657 ===
 
 -- === ENTRY: 220953 ===
--- generated: 99258cdc0542
+-- generated: ea71e3d83ece
 NS.RegisterNamedMob(220953, {
     name = "Wanderer Ida",
     subtitle = "Earthen",
@@ -3493,7 +3414,6 @@ NS.RegisterNamedMob(220953, {
     summary = [=[
         Wanderer Ida is an earthen character in "The Wanderer", a play performed by the theater troupe at the Proscenium on the Isle of Dorn. She was an adventurous and ambitious character who longed to explore lands beyond her homeland of Khaz Algar. In the play, she takes the initiative to build a ship and sail towards foreign lands. In her journey, she faced perilous storms and attacks from kelp elementals. Upon reaching a distant shore, Ida encountered hostile outlanders who attacked her without reason. This confrontation led her to see the wisdom in the directives and abandon her quest for exploration.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449388,
@@ -3509,7 +3429,7 @@ NS.RegisterNamedMob(220953, {
 -- === END: 220953 ===
 
 -- === ENTRY: 221128 ===
--- generated: d30c7a273cc9
+-- generated: a11ad80ac88a
 NS.RegisterNamedMob(221128, {
     name = "Clawbreaker K'zithix",
     subtitle = "Nerubian spiderlord",
@@ -3523,7 +3443,6 @@ NS.RegisterNamedMob(221128, {
         { "Status", "Killable" },
     },
     summary = [=[Clawbreaker K'zithix is a nerubian spiderlord located at Sunrise Shadow on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450671,
@@ -3567,7 +3486,7 @@ NS.RegisterNamedMob(221128, {
 -- === END: 221128 ===
 
 -- === ENTRY: 224789 ===
--- generated: 4216b33300eb
+-- generated: 102285330c72
 NS.RegisterNamedMob(224789, {
     name = "Juvenile Sandskipper",
     subtitle = "Skipper",
@@ -3583,7 +3502,6 @@ NS.RegisterNamedMob(224789, {
     summary = [=[
         Juvenile Sandskipper are skippers that can be found along the coast nearest to Boulder Springs on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440501,
@@ -3597,7 +3515,7 @@ NS.RegisterNamedMob(224789, {
 -- === END: 224789 ===
 
 -- === ENTRY: 212710 ===
--- generated: 9a5a26a19ac6
+-- generated: 762bb0544b6f
 NS.RegisterNamedMob(212710, {
     name = "Infected Peafowl",
     subtitle = "Peafowl",
@@ -3611,7 +3529,6 @@ NS.RegisterNamedMob(212710, {
         { "Status", "Killable" },
     },
     summary = [=[Infected Peafowl are peafowl located in Boskroot Basin on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427172,
@@ -3639,7 +3556,7 @@ NS.RegisterNamedMob(212710, {
 -- === END: 212710 ===
 
 -- === ENTRY: 222728 ===
--- generated: fb6f165facf4
+-- generated: 12f63480b7a3
 NS.RegisterNamedMob(222728, {
     name = "Wavecrasher Jurvak",
     subtitle = "Vrykul",
@@ -3655,7 +3572,6 @@ NS.RegisterNamedMob(222728, {
     summary = [=[
         Wavecrasher Jurvak is the worldsoul memory of a vrykul located in the Isle of Dorn during Worldsoul Memory: Ancient Explorers event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453551,
@@ -3689,7 +3605,7 @@ NS.RegisterNamedMob(222728, {
 -- === END: 222728 ===
 
 -- === ENTRY: 221970 ===
--- generated: e2d2f5f920ca
+-- generated: f941805151c8
 NS.RegisterNamedMob(221970, {
     name = "First Blade Grimskarn",
     subtitle = "Vrykul",
@@ -3705,7 +3621,6 @@ NS.RegisterNamedMob(221970, {
     summary = [=[
         First Blade Grimskarn is the worldsoul memory of a vrykul located in the Isle of Dorn during Worldsoul Memory: The Worldcarvers event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455869,
@@ -3766,7 +3681,7 @@ NS.RegisterNamedMob(229334, {
 -- === END: 229334 ===
 
 -- === ENTRY: 219270 ===
--- generated: 294a25738c2d
+-- generated: bc27b69eb2fd
 NS.RegisterNamedMob(219270, {
     name = "Kronolith, Might of the Mountain",
     subtitle = "Earth elemental",
@@ -3782,7 +3697,6 @@ NS.RegisterNamedMob(219270, {
     summary = [=[
         Kronolith, Might of the Mountain is a huge earth elemental located at the peak of Thul Medran on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450180,
@@ -3811,7 +3725,7 @@ NS.RegisterNamedMob(219270, {
 -- === END: 219270 ===
 
 -- === ENTRY: 220068 ===
--- generated: cad837ca7137
+-- generated: 58e628ee7b77
 NS.RegisterNamedMob(220068, {
     name = "Malfunctioning Spire",
     subtitle = "Crystal elemental",
@@ -3825,7 +3739,6 @@ NS.RegisterNamedMob(220068, {
         { "Status", "Killable" },
     },
     summary = [=[The Malfunctioning Spire is a crystal elemental located at the Tranquil Strand on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450037,
@@ -3846,7 +3759,7 @@ NS.RegisterNamedMob(220068, {
 -- === END: 220068 ===
 
 -- === ENTRY: 229087 ===
--- generated: fbb6f8bf20fc
+-- generated: 9a9e16529765
 NS.RegisterNamedMob(229087, {
     name = "Mana-Flecked Crawler",
     subtitle = "Crab",
@@ -3860,7 +3773,6 @@ NS.RegisterNamedMob(229087, {
         { "Status", "Killable" },
     },
     summary = [=[Mana-Flecked Crawlers are crabs located at and north of Tranquil Strand on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -3874,7 +3786,7 @@ NS.RegisterNamedMob(229087, {
 -- === END: 229087 ===
 
 -- === ENTRY: 223798 ===
--- generated: 35897636a935
+-- generated: 3eec68632c5d
 NS.RegisterNamedMob(223798, {
     name = "Mana Fragment",
     subtitle = "Arcane elemental",
@@ -3888,7 +3800,6 @@ NS.RegisterNamedMob(223798, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Fragments are arcane elementals located in the Tranquil Strand on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378850,
@@ -3922,7 +3833,7 @@ NS.RegisterNamedMob(223797, {
 -- === END: 223797 ===
 
 -- === ENTRY: 222946 ===
--- generated: 48cab863cf30
+-- generated: c8a493e078eb
 NS.RegisterNamedMob(222946, {
     name = "Manifested Protocol",
     subtitle = "Titan watcher",
@@ -3938,7 +3849,6 @@ NS.RegisterNamedMob(222946, {
     summary = [=[
         Manifested Protocol is a titan watcher projection of Galan located at the top of the mountain behind Dornogal on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457048,
@@ -3970,7 +3880,7 @@ NS.RegisterNamedMob(222946, {
 -- === END: 222946 ===
 
 -- === ENTRY: 224710 ===
--- generated: 48b816f25be1
+-- generated: 9cb379575e9c
 NS.RegisterNamedMob(224710, {
     name = "Kix'arak",
     subtitle = "Nerubian spiderlord",
@@ -3984,7 +3894,6 @@ NS.RegisterNamedMob(224710, {
         { "Status", "Killable" },
     },
     summary = [=[Kix'arak is a nerubian spiderlord located in the Opalcreg on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449896,
@@ -4011,7 +3920,7 @@ NS.RegisterNamedMob(224710, {
 -- === END: 224710 ===
 
 -- === ENTRY: 221978 ===
--- generated: 55356761ea45
+-- generated: 3efe2c30cb92
 NS.RegisterNamedMob(221978, {
     name = "Living Earth Elemental",
     subtitle = "Unbound earth elemental",
@@ -4025,7 +3934,6 @@ NS.RegisterNamedMob(221978, {
         { "Status", "Killable" },
     },
     summary = [=[Living Earth Elementals are unbound earth elementals located south of Dornogal on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -4039,7 +3947,7 @@ NS.RegisterNamedMob(221978, {
 -- === END: 221978 ===
 
 -- === ENTRY: 224581 ===
--- generated: 7b2964227fe6
+-- generated: ffe50fc576f9
 NS.RegisterNamedMob(224581, {
     name = "Luminescent Mollusc",
     subtitle = "Water snail",
@@ -4053,7 +3961,6 @@ NS.RegisterNamedMob(224581, {
         { "Status", "Killable" },
     },
     summary = [=[Luminescent Molluscs are water snails located on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387719,
@@ -4067,7 +3974,7 @@ NS.RegisterNamedMob(224581, {
 -- === END: 224581 ===
 
 -- === ENTRY: 213698 ===
--- generated: 11dcefc114cf
+-- generated: e30f4ff08071
 NS.RegisterNamedMob(213698, {
     name = "Living Water Fall",
     subtitle = "Unbound water elemental",
@@ -4083,7 +3990,6 @@ NS.RegisterNamedMob(213698, {
     summary = [=[
         Living Water Falls are unbound water elementals located in Ironwold on the Isle of Dorn. Two are channeling water into the Slumbering Mountain Giant.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371584,
@@ -4121,7 +4027,7 @@ NS.RegisterNamedMob(212371, {
 -- === END: 212371 ===
 
 -- === ENTRY: 222378 ===
--- generated: a60308a23d4b
+-- generated: 8f179a5746d3
 NS.RegisterNamedMob(222378, {
     name = "Kereke",
     subtitle = "Arakkoa",
@@ -4137,7 +4043,6 @@ NS.RegisterNamedMob(222378, {
     summary = [=[
         Kereke is an arakkoa located in Tranquil Strand on the Isle of Dorn but will not be in phase until completion of Secure the Beach from the Isle of Dorn storyline. Before Dalaran's destruction, Kereke was a prisoner of the Violet Hold alongside Rotfist and Zovex, who share the spawn location. When engaged in combat, the Sunreaver Battlemage and Kirin Tor Conjuror holding him die.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458963,
@@ -4223,7 +4128,7 @@ NS.RegisterNamedMob(227753, {
 -- === END: 227753 ===
 
 -- === ENTRY: 222733 ===
--- generated: 41270fbf4910
+-- generated: e55893201d12
 NS.RegisterNamedMob(222733, {
     name = "Stormlord Kao'dar",
     subtitle = "Mogu",
@@ -4239,7 +4144,6 @@ NS.RegisterNamedMob(222733, {
     summary = [=[
         Stormlord Kao'dar is the worldsoul memory of a mogu located in the Isle of Dorn during Worldsoul Memory: Ancient Explorers event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454202,
@@ -4271,7 +4175,7 @@ NS.RegisterNamedMob(222733, {
 -- === END: 222733 ===
 
 -- === ENTRY: nerubian_saboteur ===
--- generated: bdba7db71464
+-- generated: 9cb5fd85bfb1
 NS.RegisterNamedMob("nerubian_saboteur", {
     name = "Nerubian Saboteur",
     subtitle = "Nerubian · Azj-Kahet",
@@ -4286,7 +4190,6 @@ NS.RegisterNamedMob("nerubian_saboteur", {
         { "Status", "Killable" },
     },
     summary = [=[Nerubian Saboteurs are nerubians located at the Tranquil Strand on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431639,
@@ -4306,7 +4209,7 @@ NS.RegisterNamedMob("nerubian_saboteur", {
 -- === END: nerubian_saboteur ===
 
 -- === ENTRY: 212717 ===
--- generated: d7e0843422ac
+-- generated: e7c7f4403312
 NS.RegisterNamedMob(212717, {
     name = "Nerubian Webspinner",
     subtitle = "Azj-Kahet",
@@ -4322,7 +4225,6 @@ NS.RegisterNamedMob(212717, {
     summary = [=[
         Nerubian Webspinners are nerubian sages located in the Tranquil Strand and nerubians found in the Opalcreg on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431714,
@@ -4360,7 +4262,7 @@ NS.RegisterNamedMob(212717, {
 -- === END: 212717 ===
 
 -- === ENTRY: 229092 ===
--- generated: a3a132d551f3
+-- generated: 04eae8d4c087
 NS.RegisterNamedMob(229092, {
     name = "Mosswool Grazer",
     subtitle = "Mosswool",
@@ -4374,7 +4276,6 @@ NS.RegisterNamedMob(229092, {
         { "Status", "Killable" },
     },
     summary = [=[Mosswool Grazers are mosswools located in the Tranquil Strand on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450490,
@@ -4388,7 +4289,7 @@ NS.RegisterNamedMob(229092, {
 -- === END: 229092 ===
 
 -- === ENTRY: 222419 ===
--- generated: 985970b24e22
+-- generated: 486aa04958b9
 NS.RegisterNamedMob(222419, {
     name = "Mosspelt Sheep",
     subtitle = "Mosswool",
@@ -4402,7 +4303,6 @@ NS.RegisterNamedMob(222419, {
         { "Status", "Killable" },
     },
     summary = [=[Mosspelt Sheep are mosswools located on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450490,
@@ -4416,7 +4316,7 @@ NS.RegisterNamedMob(222419, {
 -- === END: 222419 ===
 
 -- === ENTRY: mosspelt_ramolith ===
--- generated: 8b2ae8b4a2c9
+-- generated: a5f326261568
 NS.RegisterNamedMob("mosspelt_ramolith", {
     name = "Mosspelt Ramolith",
     subtitle = "Ramolith",
@@ -4432,7 +4332,6 @@ NS.RegisterNamedMob("mosspelt_ramolith", {
     summary = [=[
         Mosspelt Ramoliths are ramoliths located throughout the Isle of Dorn, mostly in central and western area. Some are dead, being devoured by Dire Stormhowls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444683,
@@ -4469,7 +4368,7 @@ NS.RegisterNamedMob("mossy_snail", {
 -- === END: mossy_snail ===
 
 -- === ENTRY: moss_draped_ramolith ===
--- generated: 8d249023e583
+-- generated: d3a994d60813
 NS.RegisterNamedMob("moss_draped_ramolith", {
     name = "Moss-Draped Ramolith",
     subtitle = "Ramolith",
@@ -4483,7 +4382,6 @@ NS.RegisterNamedMob("moss_draped_ramolith", {
         { "Status", "Killable" },
     },
     summary = [=[Moss-Draped Ramoliths are ramoliths located around Freywold Village on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444683,
@@ -4497,7 +4395,7 @@ NS.RegisterNamedMob("moss_draped_ramolith", {
 -- === END: moss_draped_ramolith ===
 
 -- === ENTRY: 213200 ===
--- generated: 58ecd12b01a2
+-- generated: e0cefc9ca44b
 NS.RegisterNamedMob(213200, {
     name = "Workmaster Nast",
     subtitle = "Kobold",
@@ -4511,7 +4409,6 @@ NS.RegisterNamedMob(213200, {
         { "Status", "Killable" },
     },
     summary = [=[Workmaster Nast is a kobold located in Mourning Rise on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46551,
@@ -4541,7 +4438,7 @@ NS.RegisterNamedMob(213200, {
 -- === END: 213200 ===
 
 -- === ENTRY: 214546 ===
--- generated: 05e1548f1498
+-- generated: 9a56f8d72daa
 NS.RegisterNamedMob(214546, {
     name = "Murgle-whurgle",
     subtitle = "Gorloc · Pearlfin",
@@ -4556,7 +4453,6 @@ NS.RegisterNamedMob(214546, {
         { "Status", "Killable" },
     },
     summary = [=[Murgle-whurgle is a gorloc located in the Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451461,
@@ -4583,7 +4479,7 @@ NS.RegisterNamedMob(214546, {
 -- === END: 214546 ===
 
 -- === ENTRY: 222619 ===
--- generated: d515fceb1d17
+-- generated: 8446869b086a
 NS.RegisterNamedMob(222619, {
     name = "Meandering Shalehorn",
     subtitle = "Shalehorn",
@@ -4597,7 +4493,6 @@ NS.RegisterNamedMob(222619, {
         { "Status", "Killable" },
     },
     summary = [=[Meandering Shalehorns are shalehorns located in central Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446519,
@@ -4613,7 +4508,7 @@ NS.RegisterNamedMob(222619, {
 -- === END: 222619 ===
 
 -- === ENTRY: 226458 ===
--- generated: 103ade0a6a11
+-- generated: d9173fe903d7
 NS.RegisterNamedMob(226458, {
     name = "Nerubian Kinslayer",
     subtitle = "Nerubian · Azj-Kahet",
@@ -4630,7 +4525,6 @@ NS.RegisterNamedMob(226458, {
     summary = [=[
         Nerubian Kinslayers are a pair of nerubians who accompany Boroughbreaker Stik'kar on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431639,
@@ -4646,7 +4540,7 @@ NS.RegisterNamedMob(226458, {
 -- === END: 226458 ===
 
 -- === ENTRY: 224150 ===
--- generated: 8cdc1d1b04e1
+-- generated: 0a42df2a9931
 NS.RegisterNamedMob(224150, {
     name = "Nerubian Skirmisher",
     subtitle = "Nerubian · Azj-Kahet",
@@ -4662,7 +4556,6 @@ NS.RegisterNamedMob(224150, {
         { "Status", "Killable" },
     },
     summary = [=[Nerubian Skirmishers are nerubians located in the Opalcreg on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431639,
@@ -4748,7 +4641,7 @@ NS.RegisterNamedMob(224372, {
 -- === END: 224372 ===
 
 -- === ENTRY: 219019 ===
--- generated: b77aa08a704d
+-- generated: 5f1e8c380b66
 NS.RegisterNamedMob(219019, {
     name = "Mossbloom Hazewalker",
     subtitle = "Fungarian",
@@ -4762,7 +4655,6 @@ NS.RegisterNamedMob(219019, {
         { "Status", "Killable" },
     },
     summary = [=[Mossbloom Hazewalker is a fungarian located in the Orecreg on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -4782,7 +4674,7 @@ NS.RegisterNamedMob(219019, {
 -- === END: 219019 ===
 
 -- === ENTRY: 218188 ===
--- generated: e6178a4401fc
+-- generated: 74368294e2ef
 NS.RegisterNamedMob(218188, {
     name = "Meandering Gorger",
     subtitle = "Shalehorn",
@@ -4796,7 +4688,6 @@ NS.RegisterNamedMob(218188, {
         { "Status", "Killable" },
     },
     summary = [=[Meandering Gorgers are shalehorns located near Freywold Village on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446535,
@@ -4819,7 +4710,7 @@ NS.RegisterNamedMob(218188, {
 -- === END: 218188 ===
 
 -- === ENTRY: 216356 ===
--- generated: 0dee8a7e003c
+-- generated: 5522bb1a8973
 NS.RegisterNamedMob(216356, {
     name = "Nerubian Disruptor",
     subtitle = "Azj-Kahet",
@@ -4834,7 +4725,6 @@ NS.RegisterNamedMob(216356, {
     summary = [=[
         Nerubian Disruptors are nerubian flyers located in the Proscenium when the Theater Troupe is active in the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449522,
@@ -4854,7 +4744,7 @@ NS.RegisterNamedMob(216356, {
 -- === END: 216356 ===
 
 -- === ENTRY: 212702 ===
--- generated: c027037655f4
+-- generated: 28ceeed880d6
 NS.RegisterNamedMob(212702, {
     name = "Mycotic Shalehorn",
     subtitle = "Shalehorn",
@@ -4869,7 +4759,6 @@ NS.RegisterNamedMob(212702, {
         { "Status", "Killable" },
     },
     summary = [=[Mycotic Shalehorns are shalehorns located in Boskroot Basin on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446535,
@@ -4899,7 +4788,7 @@ NS.RegisterNamedMob(212702, {
 -- === END: 212702 ===
 
 -- === ENTRY: 219265 ===
--- generated: e938251f4872
+-- generated: 2c244511c3b1
 NS.RegisterNamedMob(219265, {
     name = "Emperor Pitfang",
     subtitle = "Rock cobra",
@@ -4913,7 +4802,6 @@ NS.RegisterNamedMob(219265, {
         { "Status", "Killable" },
     },
     summary = [=[Emperor Pitfang is a rock cobra located deep within the Opalcreg on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449942,
@@ -4943,7 +4831,7 @@ NS.RegisterNamedMob(219265, {
 -- === END: 219265 ===
 
 -- === ENTRY: 222040 ===
--- generated: 0863edf6fa64
+-- generated: 23a033efcf11
 NS.RegisterNamedMob(222040, {
     name = "Opalooze Mollusc",
     subtitle = "Rock snail",
@@ -4958,7 +4846,6 @@ NS.RegisterNamedMob(222040, {
         { "Status", "Killable" },
     },
     summary = [=[Opalooze Molluscs are rock snails located on a coast in central Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398643,
@@ -4986,7 +4873,7 @@ NS.RegisterNamedMob(222040, {
 -- === END: 222040 ===
 
 -- === ENTRY: 222157 ===
--- generated: d6aa30d738ab
+-- generated: e434200f7d34
 NS.RegisterNamedMob(222157, {
     name = "Opalshell Hermit",
     subtitle = "Hermit crab",
@@ -5000,7 +4887,6 @@ NS.RegisterNamedMob(222157, {
         { "Status", "Killable" },
     },
     summary = [=[Opalshell Hermits are hermit crabs located on a coast in central Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -5014,7 +4900,7 @@ NS.RegisterNamedMob(222157, {
 -- === END: 222157 ===
 
 -- === ENTRY: 226298 ===
--- generated: 5489f421a883
+-- generated: 08e601c53d85
 NS.RegisterNamedMob(226298, {
     name = "Mage Slayer Phytethil",
     subtitle = "Botani",
@@ -5030,7 +4916,6 @@ NS.RegisterNamedMob(226298, {
     summary = [=[
         Mage Slayer Phytethil is a botani located west of Rambleshire on the Isle of Dorn. He is accompanied by Fallen Mage Essences.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -5098,7 +4983,7 @@ NS.RegisterNamedMob(218769, {
 -- === END: 218769 ===
 
 -- === ENTRY: 222843 ===
--- generated: 6dc6d40af9b8
+-- generated: 6990cf3b1e6c
 NS.RegisterNamedMob(222843, {
     name = "Persistent Honeyslime",
     subtitle = "Living honey",
@@ -5112,7 +4997,6 @@ NS.RegisterNamedMob(222843, {
         { "Status", "Killable" },
     },
     summary = [=[Persistent Honeyslimes are living honey oozelings located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451734,
@@ -5155,7 +5039,7 @@ NS.RegisterNamedMob(221339, {
 -- === END: 221339 ===
 
 -- === ENTRY: 217404 ===
--- generated: 4548308bb91b
+-- generated: 09b0d8aa9b37
 NS.RegisterNamedMob(217404, {
     name = "Persistent Forager",
     subtitle = "Ramolith",
@@ -5169,7 +5053,6 @@ NS.RegisterNamedMob(217404, {
         { "Status", "Killable" },
     },
     summary = [=[Persistent Foragers are ramoliths located in the Orecreg on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444683,
@@ -5183,7 +5066,7 @@ NS.RegisterNamedMob(217404, {
 -- === END: 217404 ===
 
 -- === ENTRY: 219267 ===
--- generated: ef297cda4795
+-- generated: d4467ce7b1a3
 NS.RegisterNamedMob(219267, {
     name = "Plaguehart",
     subtitle = "Shalehorn",
@@ -5197,7 +5080,6 @@ NS.RegisterNamedMob(219267, {
         { "Status", "Killable" },
     },
     summary = [=[Plaguehart is a shalehorn located in Boskroot Basin on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446535,
@@ -5233,7 +5115,7 @@ NS.RegisterNamedMob(219267, {
 -- === END: 219267 ===
 
 -- === ENTRY: 224278 ===
--- generated: 3043e4852037
+-- generated: ef7f76a99256
 NS.RegisterNamedMob(224278, {
     name = "Nightshade Ambusher",
     subtitle = "Arathi · Order of Night",
@@ -5250,7 +5132,6 @@ NS.RegisterNamedMob(224278, {
     summary = [=[
         Nightshade Ambushers are a pair of Arathi located in Freywold Village on the Isle of Dorn during The Pillage of Freywold Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427896,
@@ -5329,7 +5210,7 @@ NS.RegisterNamedMob(214436, {
 -- === END: 214436 ===
 
 -- === ENTRY: 214433 ===
--- generated: d58e8e1abfc0
+-- generated: 192302010ddd
 NS.RegisterNamedMob(214433, {
     name = "Pearlfin Tiderunner",
     subtitle = "Gorloc · Pearlfin",
@@ -5345,7 +5226,6 @@ NS.RegisterNamedMob(214433, {
         { "Status", "Killable" },
     },
     summary = [=[Pearlfin Tiderunners are gorlocs located in the Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377502,
@@ -5366,7 +5246,7 @@ NS.RegisterNamedMob(214433, {
 -- === END: 214433 ===
 
 -- === ENTRY: 214434 ===
--- generated: 000b768fa778
+-- generated: 24c87f5d0a50
 NS.RegisterNamedMob(214434, {
     name = "Pearlfin Waterweaver",
     subtitle = "Gorloc · Pearlfin",
@@ -5382,7 +5262,6 @@ NS.RegisterNamedMob(214434, {
         { "Status", "Killable" },
     },
     summary = [=[Pearlfin Waterweavers are gorlocs located in the Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377270,
@@ -5403,7 +5282,7 @@ NS.RegisterNamedMob(214434, {
 -- === END: 214434 ===
 
 -- === ENTRY: 214432 ===
--- generated: e0a3f5caffae
+-- generated: f89ad8dd27f9
 NS.RegisterNamedMob(214432, {
     name = "Pearlfin Sparkleseeker",
     subtitle = "Gorloc · Pearlfin",
@@ -5419,7 +5298,6 @@ NS.RegisterNamedMob(214432, {
         { "Status", "Killable" },
     },
     summary = [=[Pearlfin Sparkleseekers are gorlocs located in the Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373034,
@@ -5442,7 +5320,7 @@ NS.RegisterNamedMob(214432, {
 -- === END: 214432 ===
 
 -- === ENTRY: 214435 ===
--- generated: 9831bc5f1838
+-- generated: 9886069973d6
 NS.RegisterNamedMob(214435, {
     name = "Pearlfin Sea-Shaman",
     subtitle = "Gorloc · Pearlfin",
@@ -5458,7 +5336,6 @@ NS.RegisterNamedMob(214435, {
         { "Status", "Killable" },
     },
     summary = [=[Pearlfin Sea-Shaman are gorlocs located in the Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383240,
@@ -5479,7 +5356,7 @@ NS.RegisterNamedMob(214435, {
 -- === END: 214435 ===
 
 -- === ENTRY: 222723 ===
--- generated: 57ca4bbff081
+-- generated: 69539abcbda9
 NS.RegisterNamedMob(222723, {
     name = "Conquerer Or'sosh",
     subtitle = "Dire troll",
@@ -5495,7 +5372,6 @@ NS.RegisterNamedMob(222723, {
     summary = [=[
         Conquerer Or'sosh is the worldsoul memory of a dire troll located in the Isle of Dorn during Worldsoul Memory: Ancient Explorers event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453784,
@@ -5529,7 +5405,7 @@ NS.RegisterNamedMob(222723, {
 -- === END: 222723 ===
 
 -- === ENTRY: 223896 ===
--- generated: 388bf4098577
+-- generated: c1001313755e
 NS.RegisterNamedMob(223896, {
     name = "Warmother Ogli",
     subtitle = "Dire troll",
@@ -5545,7 +5421,6 @@ NS.RegisterNamedMob(223896, {
     summary = [=[
         Warmother Ogli is the worldsoul memory of a dire troll located in the Isle of Dorn during Worldsoul Memory: Ancient Explorers event. She is riding a crawg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453972,
@@ -5586,7 +5461,7 @@ NS.RegisterNamedMob(223896, {
 -- === END: 223896 ===
 
 -- === ENTRY: 221527 ===
--- generated: c2bfc333d015
+-- generated: ba23a1ddd996
 NS.RegisterNamedMob(221527, {
     name = "Regal Plainshawk",
     subtitle = "Hawk",
@@ -5601,7 +5476,6 @@ NS.RegisterNamedMob(221527, {
         { "Status", "Killable" },
     },
     summary = [=[Regal Plainshawks are hawks located in western Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456147,
@@ -5617,7 +5491,7 @@ NS.RegisterNamedMob(221527, {
 -- === END: 221527 ===
 
 -- === ENTRY: 221672 ===
--- generated: 66c23f585625
+-- generated: 63fcf2a78079
 NS.RegisterNamedMob(221672, {
     name = "Ramolith Curlhorn",
     subtitle = "Ramolith",
@@ -5631,7 +5505,6 @@ NS.RegisterNamedMob(221672, {
         { "Status", "Killable" },
     },
     summary = [=[Ramolith Curlhorns are ramoliths located in western and central Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444692,
@@ -5672,7 +5545,7 @@ NS.RegisterNamedMob(222759, {
 -- === END: 222759 ===
 
 -- === ENTRY: 214544 ===
--- generated: d011e54a4869
+-- generated: 272a43c15439
 NS.RegisterNamedMob(214544, {
     name = "Purgle-lurgle",
     subtitle = "Gorloc · Pearlfin",
@@ -5687,7 +5560,6 @@ NS.RegisterNamedMob(214544, {
         { "Status", "Killable" },
     },
     summary = [=[Purgle-lurgle is a gorloc located in the Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451475,
@@ -5714,7 +5586,7 @@ NS.RegisterNamedMob(214544, {
 -- === END: 214544 ===
 
 -- === ENTRY: 225268 ===
--- generated: 2af2ba73f2fc
+-- generated: 486ba9cdca53
 NS.RegisterNamedMob(225268, {
     name = "Plainswalker Shalehorn",
     subtitle = "Shalehorn",
@@ -5729,7 +5601,6 @@ NS.RegisterNamedMob(225268, {
         { "Status", "Killable" },
     },
     summary = [=[Plainswalker Shalehorn is an shalehorn located in central Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446519,
@@ -5765,7 +5636,7 @@ NS.RegisterNamedMob(221520, {
 -- === END: 221520 ===
 
 -- === ENTRY: 221641 ===
--- generated: b0e3aa650591
+-- generated: e081cd649ef7
 NS.RegisterNamedMob(221641, {
     name = "Ramolith Stonecrusher",
     subtitle = "Ramolith",
@@ -5779,7 +5650,6 @@ NS.RegisterNamedMob(221641, {
         { "Status", "Killable" },
     },
     summary = [=[Ramolith Stonecrushers are ramoliths located in central Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444692,
@@ -5820,7 +5690,7 @@ NS.RegisterNamedMob(221984, {
 -- === END: 221984 ===
 
 -- === ENTRY: 220794 ===
--- generated: 12daa131dfd5
+-- generated: 4cfbfbffb8b3
 NS.RegisterNamedMob(220794, {
     name = "Raging Dunecore",
     subtitle = "Sandstorm elemental",
@@ -5835,7 +5705,6 @@ NS.RegisterNamedMob(220794, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Dunecores are sandstorm elementals located in Dhar Bandar on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443363,
@@ -5853,7 +5722,7 @@ NS.RegisterNamedMob(220794, {
 -- === END: 220794 ===
 
 -- === ENTRY: 225901 ===
--- generated: 11b0dd9bb092
+-- generated: a8b95d68eb38
 NS.RegisterNamedMob(225901, {
     name = "Riled Kelpcoil",
     subtitle = "Algan",
@@ -5869,7 +5738,6 @@ NS.RegisterNamedMob(225901, {
     summary = [=[
         Riled Kelpcoils are algan located on the Three Shields on the Isle of Dorn. They occasionally spew water globules and fighting Tidal Sandsnappers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378394,
@@ -5887,7 +5755,7 @@ NS.RegisterNamedMob(225901, {
 -- === END: 225901 ===
 
 -- === ENTRY: 225900 ===
--- generated: 637ded1fe3d7
+-- generated: 2505687b1883
 NS.RegisterNamedMob(225900, {
     name = "Riled Sandtwister",
     subtitle = "Sandstorm elemental",
@@ -5903,7 +5771,6 @@ NS.RegisterNamedMob(225900, {
     summary = [=[
         Riled Sandtwisters are sandstorm elementals located on the Three Shields on the Isle of Dorn. They occasionally summon sandstorms and fighting Tidal Sandsnappers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443363,
@@ -5946,7 +5813,7 @@ NS.RegisterNamedMob(227388, {
 -- === END: 227388 ===
 
 -- === ENTRY: 225904 ===
--- generated: 217b9e3c415a
+-- generated: 5d45535dbfb0
 NS.RegisterNamedMob(225904, {
     name = "Riled Rockwalker",
     subtitle = "Earth elemental",
@@ -5960,7 +5827,6 @@ NS.RegisterNamedMob(225904, {
         { "Status", "Killable" },
     },
     summary = [=[Riled Rockwalkers are earth elementals located in a cave on the Three Shields on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420125,
@@ -5983,7 +5849,7 @@ NS.RegisterNamedMob(225904, {
 -- === END: 225904 ===
 
 -- === ENTRY: 225905 ===
--- generated: 8d7ff5f7ebbb
+-- generated: 4234b58ed87b
 NS.RegisterNamedMob(225905, {
     name = "Riled Dirtdiver",
     subtitle = "Unbound earth elemental",
@@ -5997,7 +5863,6 @@ NS.RegisterNamedMob(225905, {
         { "Status", "Killable" },
     },
     summary = [=[Riled Dirtdivers are unbound earth elementals located on the Three Shields on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457434,
@@ -6020,7 +5885,7 @@ NS.RegisterNamedMob(225905, {
 -- === END: 225905 ===
 
 -- === ENTRY: 215036 ===
--- generated: 825628e316bb
+-- generated: 0893e958c9c1
 NS.RegisterNamedMob(215036, {
     name = "Redwing Falcon",
     subtitle = "Falcon",
@@ -6034,7 +5899,6 @@ NS.RegisterNamedMob(215036, {
         { "Status", "Killable" },
     },
     summary = [=[Redwing Falcons are falcons located near Freywold Village on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -6048,7 +5912,7 @@ NS.RegisterNamedMob(215036, {
 -- === END: 215036 ===
 
 -- === ENTRY: 222888 ===
--- generated: 2a47d22b584a
+-- generated: 72397ab4230e
 NS.RegisterNamedMob(222888, {
     name = "Rampant Thunder Elemental",
     subtitle = "Lightning elemental",
@@ -6063,7 +5927,6 @@ NS.RegisterNamedMob(222888, {
         { "Status", "Killable" },
     },
     summary = [=[Rampant Thunder Elementals are lightning elementals found on Dhar Oztan on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12550,
@@ -6083,7 +5946,7 @@ NS.RegisterNamedMob(222888, {
 -- === END: 222888 ===
 
 -- === ENTRY: 215048 ===
--- generated: d56b68d672e1
+-- generated: 629433941c24
 NS.RegisterNamedMob(215048, {
     name = "Rampant Air Elemental",
     subtitle = "Unbound air elemental",
@@ -6097,7 +5960,6 @@ NS.RegisterNamedMob(215048, {
         { "Status", "Killable" },
     },
     summary = [=[Rampant Air Elementals are unbound air elementals found on Dhar Oztan on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12550,
@@ -6117,7 +5979,7 @@ NS.RegisterNamedMob(215048, {
 -- === END: 215048 ===
 
 -- === ENTRY: 215120 ===
--- generated: 871088a52a4e
+-- generated: a0089bc0168f
 NS.RegisterNamedMob(215120, {
     name = "Rampant Lightning Elemental",
     subtitle = "Lightning elemental",
@@ -6131,7 +5993,6 @@ NS.RegisterNamedMob(215120, {
         { "Status", "Killable" },
     },
     summary = [=[Rampant Lightning Elementals are lightning elementals found on Dhar Oztan on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450729,
@@ -6154,7 +6015,7 @@ NS.RegisterNamedMob(215120, {
 -- === END: 215120 ===
 
 -- === ENTRY: 217523 ===
--- generated: be0719a49f37
+-- generated: ec728f710831
 NS.RegisterNamedMob(217523, {
     name = "Riplisk Hatchling",
     subtitle = "Basilisk",
@@ -6168,7 +6029,6 @@ NS.RegisterNamedMob(217523, {
         { "Status", "Killable" },
     },
     summary = [=[Riplisk Hatchling is a basilisk located in Golgrin's Reach on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374719,
@@ -6204,7 +6064,7 @@ NS.RegisterNamedMob(220067, {
 -- === END: 220067 ===
 
 -- === ENTRY: 222302 ===
--- generated: 76a14da47ccc
+-- generated: ad018daf4330
 NS.RegisterNamedMob(222302, {
     name = "Sandscale Riplisk",
     subtitle = "Basilisk",
@@ -6221,7 +6081,6 @@ NS.RegisterNamedMob(222302, {
     summary = [=[
         Sandscale Riplisks are basilisks located in western and southern Isle of Dorn. Some are found dead, being devoured by Dire Stormhowls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374719,
@@ -6278,7 +6137,7 @@ NS.RegisterNamedMob(227115, {
 -- === END: 227115 ===
 
 -- === ENTRY: 224357 ===
--- generated: d0f02cc824eb
+-- generated: adb17f76db1f
 NS.RegisterNamedMob(224357, {
     name = "Sandskin Sawtooth",
     subtitle = "Giant remora",
@@ -6292,7 +6151,6 @@ NS.RegisterNamedMob(224357, {
         { "Status", "Killable" },
     },
     summary = [=[Sandskin Sawtooth are giant remora located off the coasts on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450440,
@@ -6308,7 +6166,7 @@ NS.RegisterNamedMob(224357, {
 -- === END: 224357 ===
 
 -- === ENTRY: 214764 ===
--- generated: 820da0c29abd
+-- generated: 769a08950e13
 NS.RegisterNamedMob(214764, {
     name = "Rustmane Shalehorn",
     subtitle = "Shalehorn",
@@ -6323,7 +6181,6 @@ NS.RegisterNamedMob(214764, {
         { "Status", "Killable" },
     },
     summary = [=[Rustmane Shalehorns are shalehorns located east of Dornogal on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446519,
@@ -6339,7 +6196,7 @@ NS.RegisterNamedMob(214764, {
 -- === END: 214764 ===
 
 -- === ENTRY: 226300 ===
--- generated: 0d0d251ee294
+-- generated: f6aa05210042
 NS.RegisterNamedMob(226300, {
     name = "Roth the Earthwound",
     subtitle = "Earth elemental",
@@ -6353,7 +6210,6 @@ NS.RegisterNamedMob(226300, {
         { "Status", "Killable" },
     },
     summary = [=[Roth the Earthwound is an earth elemental located on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420125,
@@ -6394,7 +6250,7 @@ NS.RegisterNamedMob(226300, {
 -- === END: 226300 ===
 
 -- === ENTRY: 217670 ===
--- generated: d39ac13c7a63
+-- generated: 099d12607d48
 NS.RegisterNamedMob(217670, {
     name = "Rotbark the Unfelled",
     subtitle = "Corrupted ancient",
@@ -6408,7 +6264,6 @@ NS.RegisterNamedMob(217670, {
         { "Status", "Killable" },
     },
     summary = [=[Rotbark the Unfelled is a corrupted ancient located in Boskroot Basin on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442266,
@@ -6462,7 +6317,7 @@ NS.RegisterNamedMob(217670, {
 -- === END: 217670 ===
 
 -- === ENTRY: 212582 ===
--- generated: ecfe99fb097f
+-- generated: df3ebb0b1002
 NS.RegisterNamedMob(212582, {
     name = "Sargassum Guardian",
     subtitle = "Algan",
@@ -6476,7 +6331,6 @@ NS.RegisterNamedMob(212582, {
         { "Status", "Killable" },
     },
     summary = [=[Sargassum Guardian is an algan located in Golgrin's Reach on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 461781,
@@ -6500,7 +6354,7 @@ NS.RegisterNamedMob(212582, {
 -- === END: 212582 ===
 
 -- === ENTRY: 217534 ===
--- generated: 72175cf5990d
+-- generated: 1cc6ca03a766
 NS.RegisterNamedMob(217534, {
     name = "Sandres the Relicbearer",
     subtitle = "Sand elemental",
@@ -6514,7 +6368,6 @@ NS.RegisterNamedMob(217534, {
         { "Status", "Killable" },
     },
     summary = [=[Sandres the Relicbearer is a sand elemental located in Golgrin's Reach on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449815,
@@ -6566,7 +6419,7 @@ NS.RegisterNamedMob(217818, {
 -- === END: 217818 ===
 
 -- === ENTRY: 222796 ===
--- generated: 150a9c0e33e5
+-- generated: ce9f9b8faf3e
 NS.RegisterNamedMob(222796, {
     name = "Rustcloud Runt",
     subtitle = "Storm worg",
@@ -6580,7 +6433,6 @@ NS.RegisterNamedMob(222796, {
         { "Status", "Killable" },
     },
     summary = [=[Rustcloud Runts are storm worgs located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448002,
@@ -6641,7 +6493,7 @@ NS.RegisterNamedMob(221340, {
 -- === END: 221340 ===
 
 -- === ENTRY: 213115 ===
--- generated: 93e365f72148
+-- generated: ea580c8d433e
 NS.RegisterNamedMob(213115, {
     name = "Rustul Titancap",
     subtitle = "Fungarian",
@@ -6655,7 +6507,6 @@ NS.RegisterNamedMob(213115, {
         { "Status", "Killable" },
     },
     summary = [=[Rustul Titancap is a rare fungarian located in Orecreg in Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440187,
@@ -6713,7 +6564,7 @@ NS.RegisterNamedMob(215034, {
 -- === END: 215034 ===
 
 -- === ENTRY: 221071 ===
--- generated: 1ef287c7f7b5
+-- generated: fa9bbe628c93
 NS.RegisterNamedMob(221071, {
     name = "Overseer Roskarrag",
     subtitle = "Earthen",
@@ -6728,7 +6579,6 @@ NS.RegisterNamedMob(221071, {
     summary = [=[
         Overseer Roskarrag is an earthen character in "Forget Me Not", a play performed by the theater troupe at the Proscenium on the Isle of Dorn. She didn't approve of Brunelda and Clodgran's love as she believed it reduced their efficiency in their work and so attempted to erase Brunelda's memories to eliminate the "love virus" and maintain productivity. However ultimately Roskarrag was defeated by Clodgran when she attacked the couple after he successfully restored Brunelda's memories.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449447,
@@ -6770,7 +6620,7 @@ NS.RegisterNamedMob(221071, {
 -- === END: 221071 ===
 
 -- === ENTRY: 222380 ===
--- generated: 38e330a8ec31
+-- generated: c86bd2388ccc
 NS.RegisterNamedMob(222380, {
     name = "Rotfist",
     subtitle = "Mutated abomination",
@@ -6786,7 +6636,6 @@ NS.RegisterNamedMob(222380, {
     summary = [=[
         Rotfist is a mutated abomination sometimes located on the Tranquil Strand on the Isle of Dorn but will not be in phase until completion of Secure the Beach from the Isle of Dorn storyline. It escaped from Violet Hold after the crash of Dalaran alongside Kereke and Zovex, who share the spawn location.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 459016,
@@ -6824,7 +6673,7 @@ NS.RegisterNamedMob(222380, {
 -- === END: 222380 ===
 
 -- === ENTRY: 226648 ===
--- generated: db6a866a56a3
+-- generated: bb09b0076f81
 NS.RegisterNamedMob(226648, {
     name = "Rockwing Glider",
     subtitle = "Shalewing",
@@ -6838,7 +6687,6 @@ NS.RegisterNamedMob(226648, {
         { "Status", "Killable" },
     },
     summary = [=[Rockwing Gliders are shalewings flying near Thul Medran on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -6852,7 +6700,7 @@ NS.RegisterNamedMob(226648, {
 -- === END: 226648 ===
 
 -- === ENTRY: 221166 ===
--- generated: 661eba2de86e
+-- generated: 08589a0a47f6
 NS.RegisterNamedMob(221166, {
     name = "Sazh'kel",
     subtitle = "Nerubian",
@@ -6866,7 +6714,6 @@ NS.RegisterNamedMob(221166, {
         { "Status", "Killable" },
     },
     summary = [=[Sazh'kel is a nerubian located in a cave in Sunrise Shadow on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431612,
@@ -6893,7 +6740,7 @@ NS.RegisterNamedMob(221166, {
 -- === END: 221166 ===
 
 -- === ENTRY: 229088 ===
--- generated: 91340895c872
+-- generated: 7baea228d59a
 NS.RegisterNamedMob(229088, {
     name = "Scavenging Falcon",
     subtitle = "Falcon",
@@ -6907,7 +6754,6 @@ NS.RegisterNamedMob(229088, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Falcons are eagles located in the Tranquil Strand on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -6941,7 +6787,7 @@ NS.RegisterNamedMob(222757, {
 -- === END: 222757 ===
 
 -- === ENTRY: 222312 ===
--- generated: 935d0e7b174b
+-- generated: 452acc4ba982
 NS.RegisterNamedMob(222312, {
     name = "Scavenging Sandsnapper",
     subtitle = "Crab",
@@ -6958,7 +6804,6 @@ NS.RegisterNamedMob(222312, {
     summary = [=[
         Scavenging Sandsnappers are crabs located on the coasts on the Isle of Dorn. Some are found dead, their bodies being feasted upon by Soaring Plainshawk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -6999,7 +6844,7 @@ NS.RegisterNamedMob(222784, {
 -- === END: 222784 ===
 
 -- === ENTRY: 218401 ===
--- generated: 43e089603b51
+-- generated: 8a378f1cae40
 NS.RegisterNamedMob(218401, {
     name = "Scavenging Stormfang",
     subtitle = "Worg",
@@ -7013,7 +6858,6 @@ NS.RegisterNamedMob(218401, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Stormfangs are worgs located east of Dornogal on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445251,
@@ -7033,7 +6877,7 @@ NS.RegisterNamedMob(218401, {
 -- === END: 218401 ===
 
 -- === ENTRY: 216970 ===
--- generated: 3fc86bd81948
+-- generated: 06341d02fa96
 NS.RegisterNamedMob(216970, {
     name = "Shalehorn Impaler",
     subtitle = "Shalehorn",
@@ -7047,7 +6891,6 @@ NS.RegisterNamedMob(216970, {
         { "Status", "Killable" },
     },
     summary = [=[Shalehorn Impalers are shalehorns located northeast of Boulder Springs on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446519,
@@ -7067,7 +6910,7 @@ NS.RegisterNamedMob(216970, {
 -- === END: 216970 ===
 
 -- === ENTRY: 214662 ===
--- generated: 0d71524ea0b3
+-- generated: 705d9d6ed76a
 NS.RegisterNamedMob(214662, {
     name = "Scornful Sandshoal",
     subtitle = "Sandstorm elemental",
@@ -7083,7 +6926,6 @@ NS.RegisterNamedMob(214662, {
     summary = [=[
         Scornful Sandshoals are sandstorm elementals fighting Frenzied Tidecores in the Restless Estuary on the Isle of Dorn. Some are infusing Inert Sandshoal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -7126,7 +6968,7 @@ NS.RegisterNamedMob(214425, {
 -- === END: 214425 ===
 
 -- === ENTRY: 212436 ===
--- generated: e4760607f67a
+-- generated: d9a667793f89
 NS.RegisterNamedMob(212436, {
     name = "Shadow Vanguard Soldier",
     subtitle = "Nerubian · Shadow Vanguard",
@@ -7141,7 +6983,6 @@ NS.RegisterNamedMob(212436, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Vanguard Soldiers are nerubians located near Rambleshire on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431639,
@@ -7165,7 +7006,7 @@ NS.RegisterNamedMob(212436, {
 -- === END: 212436 ===
 
 -- === ENTRY: 212435 ===
--- generated: 77ab0a0c67ba
+-- generated: dbb566d1fdcb
 NS.RegisterNamedMob(212435, {
     name = "Shadow Vanguard Magus",
     subtitle = "Nerubian · Shadow Vanguard",
@@ -7180,7 +7021,6 @@ NS.RegisterNamedMob(212435, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Vanguard Magi are nerubians located near Rambleshire on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431552,
@@ -7204,7 +7044,7 @@ NS.RegisterNamedMob(212435, {
 -- === END: 212435 ===
 
 -- === ENTRY: 212425 ===
--- generated: 55d6b4793576
+-- generated: 9b35ce91769a
 NS.RegisterNamedMob(212425, {
     name = "Shadow Vanguard Scout",
     subtitle = "Nerubian flyer · Shadow Vanguard",
@@ -7219,7 +7059,6 @@ NS.RegisterNamedMob(212425, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Vanguard Scouts are nerubian flyers located near Rambleshire on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449522,
@@ -7235,7 +7074,7 @@ NS.RegisterNamedMob(212425, {
 -- === END: 212425 ===
 
 -- === ENTRY: 212579 ===
--- generated: 3cbe0791dfc7
+-- generated: ab9f119e94ef
 NS.RegisterNamedMob(212579, {
     name = "Scarlet Stinkcap",
     subtitle = "Fungarian",
@@ -7249,7 +7088,6 @@ NS.RegisterNamedMob(212579, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Stinkcaps are fungarians located in the Orecreg on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -7269,7 +7107,7 @@ NS.RegisterNamedMob(212579, {
 -- === END: 212579 ===
 
 -- === ENTRY: 219278 ===
--- generated: 521bb09836b0
+-- generated: 5b7e08239ae8
 NS.RegisterNamedMob(219278, {
     name = "Shallowshell the Clacker",
     subtitle = "Hermit crab",
@@ -7283,7 +7121,6 @@ NS.RegisterNamedMob(219278, {
         { "Status", "Killable" },
     },
     summary = [=[Shallowshell the Clacker is a hermit crab located at The Three Shields on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445412,
@@ -7323,7 +7160,7 @@ NS.RegisterNamedMob(219278, {
 -- === END: 219278 ===
 
 -- === ENTRY: 224619 ===
--- generated: 7c5f71cfa2ce
+-- generated: 7a36a22372e8
 NS.RegisterNamedMob(224619, {
     name = "Scouring Sandstone",
     subtitle = "Sand elemental",
@@ -7339,7 +7176,6 @@ NS.RegisterNamedMob(224619, {
     summary = [=[
         Scouring Sandstones are sand elementals found along the coast nearest to Boulder Springs on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443363,
@@ -7353,7 +7189,7 @@ NS.RegisterNamedMob(224619, {
 -- === END: 224619 ===
 
 -- === ENTRY: 214437 ===
--- generated: 59d6d7054178
+-- generated: 2472e4388db4
 NS.RegisterNamedMob(214437, {
     name = "Seaborne Colossus",
     subtitle = "Algan · Pearlfin",
@@ -7369,7 +7205,6 @@ NS.RegisterNamedMob(214437, {
         { "Status", "Killable" },
     },
     summary = [=[Seaborne Colossi are algan located in Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397095,
@@ -7389,7 +7224,7 @@ NS.RegisterNamedMob(214437, {
 -- === END: 214437 ===
 
 -- === ENTRY: 214549 ===
--- generated: dda8aaa17dd6
+-- generated: c5fc8e838b52
 NS.RegisterNamedMob(214549, {
     name = "Seaborne Elemental",
     subtitle = "Algan · Pearlfin",
@@ -7404,7 +7239,6 @@ NS.RegisterNamedMob(214549, {
         { "Status", "Killable" },
     },
     summary = [=[Seaborne Elementals are algan located in Glimmering Shore on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378394,
@@ -7482,7 +7316,7 @@ NS.RegisterNamedMob(217949, {
 -- === END: 217949 ===
 
 -- === ENTRY: 223799 ===
--- generated: d69ad8aabb32
+-- generated: 0bf5a5e7d429
 NS.RegisterNamedMob(223799, {
     name = "Shard of Dalaran",
     subtitle = "Crystal elemental",
@@ -7496,7 +7330,6 @@ NS.RegisterNamedMob(223799, {
         { "Status", "Killable" },
     },
     summary = [=[Shards of Dalaran are crystal elementals located in the Tranquil Strand on Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394037,
@@ -7540,7 +7373,7 @@ NS.RegisterNamedMob(215092, {
 -- === END: 215092 ===
 
 -- === ENTRY: soaring_plainshawk ===
--- generated: 02ee8204e87d
+-- generated: 568baedc605c
 NS.RegisterNamedMob("soaring_plainshawk", {
     name = "Soaring Plainshawk",
     subtitle = "Hawk",
@@ -7556,7 +7389,6 @@ NS.RegisterNamedMob("soaring_plainshawk", {
     summary = [=[
         Soaring Plainshawks are hawks located in central and western Isle of Dorn. Some are seen feasting on dead Scavenging Sandsnappers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -7632,7 +7464,7 @@ NS.RegisterNamedMob(222199, {
 -- === END: 222199 ===
 
 -- === ENTRY: 219262 ===
--- generated: fe2b5d215590
+-- generated: 15f8ce6949c0
 NS.RegisterNamedMob(219262, {
     name = "Springbubble",
     subtitle = "Unbound water elemental",
@@ -7646,7 +7478,6 @@ NS.RegisterNamedMob(219262, {
         { "Status", "Killable" },
     },
     summary = [=[Springbubble is an unbound water elemental located in Boulder Springs on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449834,
@@ -7689,7 +7520,7 @@ NS.RegisterNamedMob(219262, {
 -- === END: 219262 ===
 
 -- === ENTRY: 227828 ===
--- generated: 41f20fd7ad7e
+-- generated: 5bf1def4fe06
 NS.RegisterNamedMob(227828, {
     name = "Spiked Pufferfish",
     subtitle = "Puffer fish",
@@ -7703,7 +7534,6 @@ NS.RegisterNamedMob(227828, {
         { "Status", "Killable" },
     },
     summary = [=[Spiked Pufferfish are puffer fish located in the waters around the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449859,
@@ -7737,7 +7567,7 @@ NS.RegisterNamedMob(221681, {
 -- === END: 221681 ===
 
 -- === ENTRY: 224799 ===
--- generated: 2354be24b0ae
+-- generated: 6241aaae0ea2
 NS.RegisterNamedMob(224799, {
     name = "Shimmering Hermit",
     subtitle = "Hermit crab",
@@ -7753,7 +7583,6 @@ NS.RegisterNamedMob(224799, {
     summary = [=[
         Shimmering Hermits are hermit crabs located on the southern and northeastern coasts of the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -7787,7 +7616,7 @@ NS.RegisterNamedMob(217405, {
 -- === END: 217405 ===
 
 -- === ENTRY: 227638 ===
--- generated: 89ec5c6241e8
+-- generated: 7ef95fddc05c
 NS.RegisterNamedMob(227638, {
     name = "Sharptalon Kestral",
     subtitle = "Falcon",
@@ -7801,7 +7630,6 @@ NS.RegisterNamedMob(227638, {
         { "Status", "Killable" },
     },
     summary = [=[Sharptalon Kestrals are falcons located south of Freywold Village on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -7815,7 +7643,7 @@ NS.RegisterNamedMob(227638, {
 -- === END: 227638 ===
 
 -- === ENTRY: 218205 ===
--- generated: 093458266841
+-- generated: c8fb4d63cd75
 NS.RegisterNamedMob(218205, {
     name = "Sparking Sharptooth",
     subtitle = "Storm worg",
@@ -7829,7 +7657,6 @@ NS.RegisterNamedMob(218205, {
         { "Status", "Killable" },
     },
     summary = [=[Sparking Sharpteeth are storm worgs located around Freywold Village on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448002,
@@ -7848,7 +7675,7 @@ NS.RegisterNamedMob(218205, {
 -- === END: 218205 ===
 
 -- === ENTRY: 220304 ===
--- generated: 228aaef379b5
+-- generated: 1f9491a6d0af
 NS.RegisterNamedMob(220304, {
     name = "Spreading Sporbit",
     subtitle = "Spore",
@@ -7862,7 +7689,6 @@ NS.RegisterNamedMob(220304, {
         { "Status", "Killable" },
     },
     summary = [=[Spreading Sporbits are spores located in Gemvein Tunnels on Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444916,
@@ -7878,7 +7704,7 @@ NS.RegisterNamedMob(220304, {
 -- === END: 220304 ===
 
 -- === ENTRY: 226386 ===
--- generated: 6021fccb3a5f
+-- generated: 300d2e1cd806
 NS.RegisterNamedMob(226386, {
     name = "Shimmering Peafowl",
     subtitle = "Peafowl",
@@ -7892,7 +7718,6 @@ NS.RegisterNamedMob(226386, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmering Peafowl are peafowl located in Boulder Springs on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446325,
@@ -7908,7 +7733,7 @@ NS.RegisterNamedMob(226386, {
 -- === END: 226386 ===
 
 -- === ENTRY: 227794 ===
--- generated: c37383d7dc15
+-- generated: 32c40b93a193
 NS.RegisterNamedMob(227794, {
     name = "Slimy Mollusc",
     subtitle = "Rock snail",
@@ -7924,7 +7749,6 @@ NS.RegisterNamedMob(227794, {
     summary = [=[
         Slimy Molluscs are rock snails located in the mountain behind Cinderbrew Meadery on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398643,
@@ -7940,7 +7764,7 @@ NS.RegisterNamedMob(227794, {
 -- === END: 227794 ===
 
 -- === ENTRY: 225218 ===
--- generated: d3c2b41feabf
+-- generated: d1976ee46220
 NS.RegisterNamedMob(225218, {
     name = "Shipwright Bodyguard",
     subtitle = "Arathi · Order of Night",
@@ -7958,7 +7782,6 @@ NS.RegisterNamedMob(225218, {
     summary = [=[
         Shipwright Bodyguards are a pair of Arathi located in Nightshade Holdout on the Isle of Dorn. They are the guards of Shipwright Isaebela.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443482,
@@ -8006,7 +7829,7 @@ NS.RegisterNamedMob(224604, {
 -- === END: 224604 ===
 
 -- === ENTRY: 221126 ===
--- generated: 8b3dc2cecbee
+-- generated: f7fa62d85863
 NS.RegisterNamedMob(221126, {
     name = "Tephratennae",
     subtitle = "Cinderbee",
@@ -8020,7 +7843,6 @@ NS.RegisterNamedMob(221126, {
         { "Status", "Killable" },
     },
     summary = [=[Tephratennae is a large cinderbee located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453145,
@@ -8054,7 +7876,7 @@ NS.RegisterNamedMob(221126, {
 -- === END: 221126 ===
 
 -- === ENTRY: 220883 ===
--- generated: 89fc7bb6b61b
+-- generated: 7034cf75c7ae
 NS.RegisterNamedMob(220883, {
     name = "Sweetspark the Oozeful",
     subtitle = "Living honey",
@@ -8068,7 +7890,6 @@ NS.RegisterNamedMob(220883, {
         { "Status", "Killable" },
     },
     summary = [=[Sweetspark the Oozeful is a honey oozeling located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453084,
@@ -8125,7 +7946,7 @@ NS.RegisterNamedMob(217939, {
 -- === END: 217939 ===
 
 -- === ENTRY: 226295 ===
--- generated: 260714b45c75
+-- generated: 66ded5cd8694
 NS.RegisterNamedMob(226295, {
     name = "Stormscar",
     subtitle = "Storm worg",
@@ -8141,7 +7962,6 @@ NS.RegisterNamedMob(226295, {
     summary = [=[
         Stormscar is a storm worg located south of Rambleshire on the Isle of Dorn, accompanied by Adolescent Darkwolves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448002,
@@ -8164,7 +7984,7 @@ NS.RegisterNamedMob(226295, {
 -- === END: 226295 ===
 
 -- === ENTRY: 226294 ===
--- generated: 399e73fbc22c
+-- generated: f4cbc0cf8c04
 NS.RegisterNamedMob(226294, {
     name = "Boroughbreaker Stik'kar",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -8179,7 +7999,6 @@ NS.RegisterNamedMob(226294, {
         { "Status", "Killable" },
     },
     summary = [=[Boroughbreaker Stik'kar is a nerubian spiderlord located on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449896,
@@ -8206,7 +8025,7 @@ NS.RegisterNamedMob(226294, {
 -- === END: 226294 ===
 
 -- === ENTRY: 222797 ===
--- generated: b1d146dec7b5
+-- generated: 23872d56e872
 NS.RegisterNamedMob(222797, {
     name = "Tempest Wolf",
     subtitle = "Storm worg",
@@ -8221,7 +8040,6 @@ NS.RegisterNamedMob(222797, {
         { "Status", "Killable" },
     },
     summary = [=[Tempest Wolves are storm worgs located in Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452044,
@@ -8237,7 +8055,7 @@ NS.RegisterNamedMob(222797, {
 -- === END: 222797 ===
 
 -- === ENTRY: 213700 ===
--- generated: fd4d2fb14f7b
+-- generated: 29609504bd0a
 NS.RegisterNamedMob(213700, {
     name = "Stream Skipper",
     subtitle = "Skipper",
@@ -8251,7 +8069,6 @@ NS.RegisterNamedMob(213700, {
         { "Status", "Killable" },
     },
     summary = [=[Stream Skippers are skippers located in Ironwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440506,
@@ -8265,7 +8082,7 @@ NS.RegisterNamedMob(213700, {
 -- === END: 213700 ===
 
 -- === ENTRY: 220545 ===
--- generated: fecb0941a3da
+-- generated: f7d57119a159
 NS.RegisterNamedMob(220545, {
     name = "Tidal Hydrocore",
     subtitle = "Unbound water elemental · Elemental",
@@ -8280,7 +8097,6 @@ NS.RegisterNamedMob(220545, {
         { "Status", "Killable" },
     },
     summary = [=[Tidal Hydrocores are unbound water elementals located in Dhar Bandar on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371584,
@@ -8322,7 +8138,7 @@ NS.RegisterNamedMob(212368, {
 -- === END: 212368 ===
 
 -- === ENTRY: 212364 ===
--- generated: f00ff7c482cf
+-- generated: 121c72e315dd
 NS.RegisterNamedMob(212364, {
     name = "Stormtop Shalemaw",
     subtitle = "Shalewing",
@@ -8336,7 +8152,6 @@ NS.RegisterNamedMob(212364, {
         { "Status", "Killable" },
     },
     summary = [=[Stormtop Shalemaws are shalewings located in Rambleshire on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -8354,7 +8169,7 @@ NS.RegisterNamedMob(212364, {
 -- === END: 212364 ===
 
 -- === ENTRY: 214581 ===
--- generated: 29f1cb3fcc3f
+-- generated: 22e26287d12e
 NS.RegisterNamedMob(214581, {
     name = "Stormtop Terralisk",
     subtitle = "Saurolisk",
@@ -8368,7 +8183,6 @@ NS.RegisterNamedMob(214581, {
         { "Status", "Killable" },
     },
     summary = [=[Stormtop Terralisks are stone saurolisks located near Rambleshire on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444946,
@@ -8388,7 +8202,7 @@ NS.RegisterNamedMob(214581, {
 -- === END: 214581 ===
 
 -- === ENTRY: 224508 ===
--- generated: 766a6fc35234
+-- generated: 12d626dd47a7
 NS.RegisterNamedMob(224508, {
     name = "Tidal Sandsnapper",
     subtitle = "Crab",
@@ -8405,7 +8219,6 @@ NS.RegisterNamedMob(224508, {
     summary = [=[
         Tidal Sandsnappers are crabs located on the Three Shields on the Isle of Dorn. Some are being attacked by Riled Kelpcoils and Riled Sandtwisters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -8500,7 +8313,7 @@ NS.RegisterNamedMob(222022, {
 -- === END: 222022 ===
 
 -- === ENTRY: 224735 ===
--- generated: 8a4fb2f3974d
+-- generated: c20c8ab5f98b
 NS.RegisterNamedMob(224735, {
     name = "Tidehunter Gull",
     subtitle = "Seagull",
@@ -8514,7 +8327,6 @@ NS.RegisterNamedMob(224735, {
         { "Status", "Killable" },
     },
     summary = [=[Tidehunter Gulls are seagulls found along the coast nearest to Boulder Springs on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -8528,7 +8340,7 @@ NS.RegisterNamedMob(224735, {
 -- === END: 224735 ===
 
 -- === ENTRY: 221972 ===
--- generated: 34c3a6c3c687
+-- generated: 85e167cfac2b
 NS.RegisterNamedMob(221972, {
     name = "Talinhet",
     subtitle = "Tol'vir",
@@ -8544,7 +8356,6 @@ NS.RegisterNamedMob(221972, {
     summary = [=[
         Talinhet is the worldsoul memory of a tol'vir located in the Isle of Dorn during Worldsoul Memory: The Worldcarvers event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456027,
@@ -8576,7 +8387,7 @@ NS.RegisterNamedMob(221972, {
 -- === END: 221972 ===
 
 -- === ENTRY: 221973 ===
--- generated: 72c84b007528
+-- generated: cdd0e7fa7e6c
 NS.RegisterNamedMob(221973, {
     name = "Temaya",
     subtitle = "Titanic watcher",
@@ -8592,7 +8403,6 @@ NS.RegisterNamedMob(221973, {
     summary = [=[
         Temaya is the worldsoul memory of a titanic watcher located in the Isle of Dorn during Worldsoul Memory: The Worldcarvers event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456100,
@@ -8646,7 +8456,7 @@ NS.RegisterNamedMob(224460, {
 -- === END: 224460 ===
 
 -- === ENTRY: 222332 ===
--- generated: 144411e5aa5a
+-- generated: d681735efe43
 NS.RegisterNamedMob(222332, {
     name = "Wild Stormhowl",
     subtitle = "Worg",
@@ -8661,7 +8471,6 @@ NS.RegisterNamedMob(222332, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Stormhowls are worg located in western and southwestern Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445251,
@@ -8677,7 +8486,7 @@ NS.RegisterNamedMob(222332, {
 -- === END: 222332 ===
 
 -- === ENTRY: 222280 ===
--- generated: cfba75686000
+-- generated: c8785de4cc58
 NS.RegisterNamedMob(222280, {
     name = "Voltscale Borer",
     subtitle = "Tidal guardian",
@@ -8691,7 +8500,6 @@ NS.RegisterNamedMob(222280, {
         { "Status", "Killable" },
     },
     summary = [=[Voltscale Borers are tidal guardians located on the coasts of the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 447921,
@@ -8710,7 +8518,7 @@ NS.RegisterNamedMob(222280, {
 -- === END: 222280 ===
 
 -- === ENTRY: 219263 ===
--- generated: f7e14ed07b1f
+-- generated: f7ac8ba9c9db
 NS.RegisterNamedMob(219263, {
     name = "Warphorn",
     subtitle = "Shalehorn",
@@ -8724,7 +8532,6 @@ NS.RegisterNamedMob(219263, {
         { "Status", "Killable" },
     },
     summary = [=[Warphorn is a big shalehorn located between Rambleshire and Dornogal on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446535,
@@ -8780,7 +8587,7 @@ NS.RegisterNamedMob(220297, {
 -- === END: 220297 ===
 
 -- === ENTRY: 218211 ===
--- generated: 99b56bf5d890
+-- generated: c2c2b50bd016
 NS.RegisterNamedMob(218211, {
     name = "Wicktor",
     subtitle = "Mole",
@@ -8796,7 +8603,6 @@ NS.RegisterNamedMob(218211, {
     summary = [=[
         Wicktor is a mole located in Mourning Rise on the Isle of Dorn. He is Workmaster Earwax's companion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450205,
@@ -8812,7 +8618,7 @@ NS.RegisterNamedMob(218211, {
 -- === END: 218211 ===
 
 -- === ENTRY: 222223 ===
--- generated: 1727fc933b4e
+-- generated: 10732bb8e71e
 NS.RegisterNamedMob(222223, {
     name = "Watchful Falcon",
     subtitle = "Falcon",
@@ -8828,7 +8634,6 @@ NS.RegisterNamedMob(222223, {
     summary = [=[
         Watchful Falcons are falcons flying around the Crossroads Plaza on the Isle of Dorn and at the Proscenium.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -8862,7 +8667,7 @@ NS.RegisterNamedMob(219171, {
 -- === END: 219171 ===
 
 -- === ENTRY: 218194 ===
--- generated: f300d06942fa
+-- generated: 60c60cbcf88e
 NS.RegisterNamedMob(218194, {
     name = "Vinechewer Ramolith",
     subtitle = "Ramolith",
@@ -8877,7 +8682,6 @@ NS.RegisterNamedMob(218194, {
         { "Status", "Killable" },
     },
     summary = [=[Vinechewer Ramoliths are ramoliths located north of Freywold Village on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444692,
@@ -8898,7 +8702,7 @@ NS.RegisterNamedMob(218194, {
 -- === END: 218194 ===
 
 -- === ENTRY: 224081 ===
--- generated: 4efe4444d670
+-- generated: 95da88dec33d
 NS.RegisterNamedMob(224081, {
     name = "Wavering Drone",
     subtitle = "Cinderbee",
@@ -8913,7 +8717,6 @@ NS.RegisterNamedMob(224081, {
         { "Status", "Killable" },
     },
     summary = [=[Wavering Drones are cinderbees located in the Cinderwold on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445218,
@@ -8949,7 +8752,7 @@ NS.RegisterNamedMob(220070, {
 -- === END: 220070 ===
 
 -- === ENTRY: 227546 ===
--- generated: 68ef7237baf2
+-- generated: 71772268b9a7
 NS.RegisterNamedMob(227546, {
     name = "Yellowfin Grouper",
     subtitle = "Grouper",
@@ -8963,7 +8766,6 @@ NS.RegisterNamedMob(227546, {
         { "Status", "Killable" },
     },
     summary = [=[Yellowfin Groupers are groupers located in the water around the Three Shields on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446154,
@@ -8999,7 +8801,7 @@ NS.RegisterNamedMob(227205, {
 -- === END: 227205 ===
 
 -- === ENTRY: 226369 ===
--- generated: 92913543afcc
+-- generated: 738481c97cb7
 NS.RegisterNamedMob(226369, {
     name = "Warmslink Gator",
     subtitle = "Basilisk",
@@ -9013,7 +8815,6 @@ NS.RegisterNamedMob(226369, {
         { "Status", "Killable" },
     },
     summary = [=[Warmslink Gators are basilisks located in Boulder Springs on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374719,
@@ -9029,7 +8830,7 @@ NS.RegisterNamedMob(226369, {
 -- === END: 226369 ===
 
 -- === ENTRY: 219271 ===
--- generated: 8e5c822aa3bd
+-- generated: bf6c292f9e4f
 NS.RegisterNamedMob(219271, {
     name = "Twice-Stinger the Wretched",
     subtitle = "Nerubian flyer",
@@ -9043,7 +8844,6 @@ NS.RegisterNamedMob(219271, {
         { "Status", "Killable" },
     },
     summary = [=[Twice-Stinger the Wretched is a nerubian flyer located on Thunderhead Peak on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450501,
@@ -9093,7 +8893,7 @@ NS.RegisterNamedMob(219271, {
 -- === END: 219271 ===
 
 -- === ENTRY: 221975 ===
--- generated: b33ac5d5980d
+-- generated: c172f4dc2e49
 NS.RegisterNamedMob(221975, {
     name = "Zeeben",
     subtitle = "Mechagnome",
@@ -9110,7 +8910,6 @@ NS.RegisterNamedMob(221975, {
     summary = [=[
         Zeeben is a mechagnome located in Keeper's Breath on the Isle of Dorn during Worldsoul Memory: The Worldcarvers event. He spawns along with Zillix after providing the Clockwork Scrap Collector with scrap.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456607,
@@ -9140,7 +8939,7 @@ NS.RegisterNamedMob(221975, {
 -- === END: 221975 ===
 
 -- === ENTRY: 221023 ===
--- generated: 557b71e6f5ab
+-- generated: 59d0718c0ec4
 NS.RegisterNamedMob(221023, {
     name = "Wild Ramolith",
     subtitle = "Ramolith",
@@ -9157,7 +8956,6 @@ NS.RegisterNamedMob(221023, {
     summary = [=[
         Wild Ramoliths are ramoliths located in Dhar Kazhad and behind Cinderbrew Meadery on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444692,
@@ -9178,7 +8976,7 @@ NS.RegisterNamedMob(221023, {
 -- === END: 221023 ===
 
 -- === ENTRY: 222659 ===
--- generated: b6531e18d427
+-- generated: 1e5b6ec96fff
 NS.RegisterNamedMob(222659, {
     name = "Toaka the Explorer",
     subtitle = "Tortollan",
@@ -9194,7 +8992,6 @@ NS.RegisterNamedMob(222659, {
     summary = [=[
         Toaka the Explorer is the worldsoul memory of a tortollan located in the Isle of Dorn during Worldsoul Memory: Ancient Explorers event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454352,
@@ -9228,7 +9025,7 @@ NS.RegisterNamedMob(222659, {
 -- === END: 222659 ===
 
 -- === ENTRY: queensguard_zirix ===
--- generated: 627734e750a5
+-- generated: 5fba283104f2
 NS.RegisterNamedMob("queensguard_zirix", {
     name = "Queensguard Zirix",
     subtitle = "Nerubian spiderlord · Kingdom of Azj-Kahet",
@@ -9247,7 +9044,6 @@ NS.RegisterNamedMob("queensguard_zirix", {
 
         Not long thereafter, Zirix attacks the Proscenium used to hold wounded earthen. Alleria Windrunner and Aethas Sunreaver battle him and Alleria tries to get him to reveal Xal'atath's location, but Zirix simply tells her that she'll never reach Xal'atath with the Coreway destroyed, then escapes underground again. Knowing that Zirix's forces will attack the Coreway again even after its repair, Baelgrim and the Unbound prepare to lure the nerubian into a trap at the Cinderbrew Meadery and then kill him by exploding its cinderbrew kegs. Zirix's forces take the bait and invade the Meadyard but sabotage the plan by severing the kegs' fuses. Zirix himself appears shortly after, and Baelgrim sacrifices himself by leaping at the spiderlord and igniting the kegs himself, killing them both.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452169,
@@ -9295,7 +9091,7 @@ NS.RegisterNamedMob("queensguard_zirix", {
 -- === END: queensguard_zirix ===
 
 -- === ENTRY: 219284 ===
--- generated: 8f835c08fffc
+-- generated: 1d8cb67d3fdc
 NS.RegisterNamedMob(219284, {
     name = "Zovex",
     subtitle = "Ethereal",
@@ -9312,7 +9108,6 @@ NS.RegisterNamedMob(219284, {
     summary = [=[
         Zovex is an ethereal located in Tranquil Strand on the Isle of Dorn but will not be in phase until completion of Secure the Beach from the Isle of Dorn storyline. Before Dalaran's destruction, Zovex was a prisoner of the Violet Hold and shares a spawn location with Rotfist and Kereke.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452438,
@@ -9361,7 +9156,7 @@ NS.RegisterNamedMob(219284, {
 -- === END: 219284 ===
 
 -- === ENTRY: 221911 ===
--- generated: cfc1ebeca62a
+-- generated: b8e42d078d59
 NS.RegisterNamedMob(221911, {
     name = "Zirixi Swarmclaw",
     subtitle = "Nerubian · Azj-Kahet",
@@ -9376,7 +9171,6 @@ NS.RegisterNamedMob(221911, {
         { "Status", "Killable" },
     },
     summary = [=[Zirixi Swarmclaws are nerubians serving Queensguard Zirix on the Isle of Dorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432142,
@@ -9392,7 +9186,7 @@ NS.RegisterNamedMob(221911, {
 -- === END: 221911 ===
 
 -- === ENTRY: 221976 ===
--- generated: 75840a06895d
+-- generated: 14fd837abd8c
 NS.RegisterNamedMob(221976, {
     name = "Zillix",
     subtitle = "Mechagnome",
@@ -9408,7 +9202,6 @@ NS.RegisterNamedMob(221976, {
     summary = [=[
         Zillix is a mechagnome located on the Isle of Dorn during Worldsoul Memory: The Worldcarvers event. He spawns along with Zeeben after providing the Clockwork Scrap Collector with scrap.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456617,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: colossal_infernal ===
--- generated: 6fb88f0ca48e
+-- generated: 9fdcc8d437b0
 NS.RegisterNamedMob("colossal_infernal", {
     name = "Colossal Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob("colossal_infernal", {
     summary = [=[
         Colossal Infernals are giant infernals that appeared at Legion Invasion locations. They are also found in Mardum, the Shattered Abyss and Stormheim during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205258,
@@ -54,7 +53,7 @@ NS.RegisterNamedMob("colossal_infernal", {
 -- === END: colossal_infernal ===
 
 -- === ENTRY: 97057 ===
--- generated: 7152b0d0db9f
+-- generated: dc651bb18427
 NS.RegisterNamedMob(97057, {
     name = "Overseer Brutarg",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -69,7 +68,6 @@ NS.RegisterNamedMob(97057, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Brutarg is a rare mo'arg brute located at the Forge of Corruption on Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198497,
@@ -130,7 +128,7 @@ NS.RegisterNamedMob(97057, {
 -- === END: 97057 ===
 
 -- === ENTRY: 121002 ===
--- generated: 53eb6e29aef2
+-- generated: 0f12df7bbd99
 NS.RegisterNamedMob(121002, {
     name = "Acidmaw Felwing",
     subtitle = "Felbat · Burning Legion",
@@ -145,7 +143,6 @@ NS.RegisterNamedMob(121002, {
         { "Status", "Killable" },
     },
     summary = [=[Acidmaw Felwings are felbats located in Felwing Ledge in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241117,
@@ -161,7 +158,7 @@ NS.RegisterNamedMob(121002, {
 -- === END: 121002 ===
 
 -- === ENTRY: 94654 ===
--- generated: 2fef7f1c8dbd
+-- generated: a9744f0726fc
 NS.RegisterNamedMob(94654, {
     name = "Doomguard Eradicator",
     subtitle = "Doomguard · Burning Legion",
@@ -176,7 +173,6 @@ NS.RegisterNamedMob(94654, {
         { "Status", "Killable" },
     },
     summary = [=[Doomguard Eradicators are doomguard located in Mardum, the Shattered Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowflame",
@@ -254,7 +250,7 @@ NS.RegisterNamedMob(96441, {
 -- === END: 96441 ===
 
 -- === ENTRY: 93221 ===
--- generated: 7afa48e2d642
+-- generated: 5efc00aa9dfa
 NS.RegisterNamedMob(93221, {
     name = "Doom Commander Beliash",
     subtitle = "Ered'ruin · Burning Legion",
@@ -269,7 +265,6 @@ NS.RegisterNamedMob(93221, {
         { "Status", "Killable" },
     },
     summary = [=[Doom Commander Beliash is a doomguard located in the Seat of Command on Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195401,
@@ -301,7 +296,7 @@ NS.RegisterNamedMob(93221, {
 -- === END: 93221 ===
 
 -- === ENTRY: 95226 ===
--- generated: 3b32ce4a7444
+-- generated: a1d016308a34
 NS.RegisterNamedMob(95226, {
     name = "Anguish Jailer",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -316,7 +311,6 @@ NS.RegisterNamedMob(95226, {
         { "Status", "Killable" },
     },
     summary = [=[Anguish Jailers are found at the Molten Shore in Mardum, the Shattered Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Anguished Soul",
@@ -352,7 +346,7 @@ NS.RegisterNamedMob(95226, {
 -- === END: 95226 ===
 
 -- === ENTRY: 93105 ===
--- generated: 029de26b4d85
+-- generated: 1ff460f02614
 NS.RegisterNamedMob(93105, {
     name = "Inquisitor Baleful",
     subtitle = "Inquisitor · Burning Legion",
@@ -367,7 +361,6 @@ NS.RegisterNamedMob(93105, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Baleful is an inquisitor located at the Molten Shore on Mardum, the Shattered Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194529,
@@ -420,7 +413,7 @@ NS.RegisterNamedMob(101786, {
 -- === END: 101786 ===
 
 -- === ENTRY: 121020 ===
--- generated: d56ee978db0b
+-- generated: 6d6c51c1bd83
 NS.RegisterNamedMob(121020, {
     name = "Acidmaw Pup",
     subtitle = "Felbat · Burning Legion",
@@ -435,7 +428,6 @@ NS.RegisterNamedMob(121020, {
         { "Status", "Killable" },
     },
     summary = [=[Acidmaw Pups are felbats located in Felwing Ledge in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrosive Maw",
@@ -450,7 +442,7 @@ NS.RegisterNamedMob(121020, {
 -- === END: 121020 ===
 
 -- === ENTRY: 96278 ===
--- generated: 3d1e84aef54b
+-- generated: 8aa59ec338d8
 NS.RegisterNamedMob(96278, {
     name = "Burning Soulstalker",
     subtitle = "Felstalker · Burning Legion",
@@ -466,7 +458,6 @@ NS.RegisterNamedMob(96278, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Soulstalkers are felstalkers located in Mardum, the Shattered Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200498,
@@ -572,7 +563,7 @@ NS.RegisterNamedMob(93716, {
 -- === END: 93716 ===
 
 -- === ENTRY: 116648 ===
--- generated: e6d9b42a854a
+-- generated: 1375fdd82569
 NS.RegisterNamedMob(116648, {
     name = "Eredar Soulflayer (Mardum)",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -590,7 +581,6 @@ NS.RegisterNamedMob(116648, {
     summary = [=[
         Eredar Soulflayers are man'ari eredar found aboard the Fel Hammer in Mardum, the Shattered Abyss during Defense of the Fel Hammer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254256,
@@ -638,7 +628,7 @@ NS.RegisterNamedMob(116651, {
 -- === END: 116651 ===
 
 -- === ENTRY: 96473 ===
--- generated: c7360e606df3
+-- generated: 5b581bec101c
 NS.RegisterNamedMob(96473, {
     name = "Eredar Sorcerer (Mardum)",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -656,7 +646,6 @@ NS.RegisterNamedMob(96473, {
     summary = [=[
         Eredar Sorcerers are man'ari eredar found inside Cryptic Hollow in Mardum, the Shattered Abyss during the demon hunter starting experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200582,
@@ -684,7 +673,7 @@ NS.RegisterNamedMob(96473, {
 -- === END: 96473 ===
 
 -- === ENTRY: 94651 ===
--- generated: 066db087be21
+-- generated: 539111e7bac6
 NS.RegisterNamedMob(94651, {
     name = "Hellish Imp (Mardum)",
     subtitle = "Imp · Burning Legion",
@@ -699,7 +688,6 @@ NS.RegisterNamedMob(94651, {
         { "Location", "Despair Ridge, Mardum" },
     },
     summary = [=[Hellish Imp is an imp demon located at Despair Ridge on Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200372,
@@ -724,7 +712,7 @@ NS.RegisterNamedMob(94651, {
 -- === END: 94651 ===
 
 -- === ENTRY: 96279 ===
--- generated: 803bb7b3120e
+-- generated: 582d3a69225f
 NS.RegisterNamedMob(96279, {
     name = "Mardum Executioner",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -739,7 +727,6 @@ NS.RegisterNamedMob(96279, {
         { "Status", "Killable" },
     },
     summary = [=[Mardum Executioners are jailers located in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tortured Souls",
@@ -758,7 +745,7 @@ NS.RegisterNamedMob(96279, {
 -- === END: 96279 ===
 
 -- === ENTRY: 93115 ===
--- generated: 0525a0fd70e7
+-- generated: 9f12103e4d74
 NS.RegisterNamedMob(93115, {
     name = "Foul Felstalker",
     subtitle = "Felstalker · Burning Legion",
@@ -776,7 +763,6 @@ NS.RegisterNamedMob(93115, {
     summary = [=[
         Foul Felstalkers are felstalkers located in Mardum. Once the demon hunters take over the Despair Ridge, their corpses litter the area. They are also found at the Molten Shore and Seat of Command.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200417,
@@ -797,7 +783,7 @@ NS.RegisterNamedMob(93115, {
 -- === END: 93115 ===
 
 -- === ENTRY: 119916 ===
--- generated: 514b9aed7ba6
+-- generated: fc0eb57abea8
 NS.RegisterNamedMob(119916, {
     name = "Lixahl",
     subtitle = "Felbat",
@@ -814,7 +800,6 @@ NS.RegisterNamedMob(119916, {
     summary = [=[
         Lixahl is a felbat located at Felwing Ledge on Mardum. Initially being chained by Illidari Bat Handlers, the Slayer of the Illidari managed to subdue and tame it, becoming their mount.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241117,
@@ -856,7 +841,7 @@ NS.RegisterNamedMob(119916, {
 -- === END: 119916 ===
 
 -- === ENTRY: 93112 ===
--- generated: e9533526ee78
+-- generated: 3c7a422c2fa0
 NS.RegisterNamedMob(93112, {
     name = "Felguard Sentry (Mardum)",
     subtitle = "Felguard · Burning Legion",
@@ -872,7 +857,6 @@ NS.RegisterNamedMob(93112, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Sentries are felguard located in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Blade",
@@ -946,7 +930,7 @@ NS.RegisterNamedMob(98497, {
 -- === END: 98497 ===
 
 -- === ENTRY: 99759 ===
--- generated: 2526886bebd9
+-- generated: 12f72033e451
 NS.RegisterNamedMob(99759, {
     name = "Fiendish Creeper",
     subtitle = "Aranasi spiderling",
@@ -960,7 +944,6 @@ NS.RegisterNamedMob(99759, {
         { "Status", "Killable" },
     },
     summary = [=[Wicked Crawlers are aranasi spiderlings located in the Doom Fortress in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200783,
@@ -1005,7 +988,7 @@ NS.RegisterNamedMob(96402, {
 -- === END: 96402 ===
 
 -- === ENTRY: 98484 ===
--- generated: 87aa79f947ae
+-- generated: e33ac815251a
 NS.RegisterNamedMob(98484, {
     name = "Mo'arg Brute",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -1021,7 +1004,6 @@ NS.RegisterNamedMob(98484, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Brutes are mo'arg brutes located at Despair Ridge on Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brutal Slam",
@@ -1051,7 +1033,7 @@ NS.RegisterNamedMob(98484, {
 -- === END: 98484 ===
 
 -- === ENTRY: 121025 ===
--- generated: 42b0a2f6232f
+-- generated: cbf65e85aa6c
 NS.RegisterNamedMob(121025, {
     name = "Firetooth Pup",
     subtitle = "Felbat · Burning Legion",
@@ -1066,7 +1048,6 @@ NS.RegisterNamedMob(121025, {
         { "Status", "Killable" },
     },
     summary = [=[Firetooth Pups are felbats located in Felwing Ledge in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241294,
@@ -1080,7 +1061,7 @@ NS.RegisterNamedMob(121025, {
 -- === END: 121025 ===
 
 -- === ENTRY: 97706 ===
--- generated: d44fe6d02ba8
+-- generated: 8330e66104a7
 NS.RegisterNamedMob(97706, {
     name = "Fel Weaver",
     subtitle = "Aranasi · Burning Legion",
@@ -1095,7 +1076,6 @@ NS.RegisterNamedMob(97706, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Weavers are aranasi located on the the Doom Fortress in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Weaving",
@@ -1165,7 +1145,7 @@ NS.RegisterNamedMob(96731, {
 -- === END: 96731 ===
 
 -- === ENTRY: 97058 ===
--- generated: 03b987e4be44
+-- generated: 8ecd9c9f0834
 NS.RegisterNamedMob(97058, {
     name = "Count Nefarious",
     subtitle = "Nathrezim · Burning Legion",
@@ -1180,7 +1160,6 @@ NS.RegisterNamedMob(97058, {
         { "Status", "Killable" },
     },
     summary = [=[Count Nefarious is a nathrezim located at the Soul Engine on Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199035,
@@ -1230,7 +1209,7 @@ NS.RegisterNamedMob(97058, {
 -- === END: 97058 ===
 
 -- === ENTRY: 96493 ===
--- generated: a3775f3972dd
+-- generated: 1915e729e596
 NS.RegisterNamedMob(96493, {
     name = "Felguard Butcher",
     subtitle = "Felguard · Burning Legion",
@@ -1248,7 +1227,6 @@ NS.RegisterNamedMob(96493, {
     summary = [=[
         Felguard Butchers are felguard found inside Cryptic Hollow in Mardum, the Shattered Abyss during the demon hunter starting experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200632,
@@ -1282,7 +1260,7 @@ NS.RegisterNamedMob(96493, {
 -- === END: 96493 ===
 
 -- === ENTRY: 97034 ===
--- generated: e59651893323
+-- generated: a6015b04cd7c
 NS.RegisterNamedMob(97034, {
     name = "Fury Champion",
     subtitle = "Wrathguard · Burning Legion",
@@ -1298,7 +1276,6 @@ NS.RegisterNamedMob(97034, {
         { "Status", "Killable" },
     },
     summary = [=[Fury Champions are wrathguard found in Mardum, the Shattered Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200753,
@@ -1376,7 +1353,7 @@ NS.RegisterNamedMob(100723, {
 -- === END: 100723 ===
 
 -- === ENTRY: 100703 ===
--- generated: 405f2743592b
+-- generated: 26ebb5849b13
 NS.RegisterNamedMob(100703, {
     name = "Leeching Spider",
     subtitle = "Aranasi spiderling",
@@ -1392,7 +1369,6 @@ NS.RegisterNamedMob(100703, {
     summary = [=[
         Leeching Spiders are aranasi spiderlings summoned by King Voras at the Doom Fortress in Mardum, the Shattered Abyss during the demon hunter starting experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198204,
@@ -1408,7 +1384,7 @@ NS.RegisterNamedMob(100703, {
 -- === END: 100703 ===
 
 -- === ENTRY: 98986 ===
--- generated: 81976b080032
+-- generated: a6171005354d
 NS.RegisterNamedMob(98986, {
     name = "Prolifica",
     subtitle = "Imp mother · Burning Legion",
@@ -1423,7 +1399,6 @@ NS.RegisterNamedMob(98986, {
         { "Status", "Killable" },
     },
     summary = [=[Prolifica is an imp mother located at the Foul Creche on Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197240,
@@ -1460,7 +1435,7 @@ NS.RegisterNamedMob(98986, {
 -- === END: 98986 ===
 
 -- === ENTRY: brood_queen_tyranna ===
--- generated: 1f842703c4f3
+-- generated: d38422759358
 NS.RegisterNamedMob("brood_queen_tyranna", {
     name = "Brood Queen Tyranna",
     subtitle = "Aranasi · Burning Legion",
@@ -1481,7 +1456,6 @@ NS.RegisterNamedMob("brood_queen_tyranna", {
 
         The Illidari then suspended her corpse from the ceiling of the Fel Hammers central chamber.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197627,
@@ -1536,7 +1510,7 @@ NS.RegisterNamedMob(110784, {
 -- === END: 110784 ===
 
 -- === ENTRY: 97059 ===
--- generated: b927f3e36102
+-- generated: a3cc2011f735
 NS.RegisterNamedMob(97059, {
     name = "King Voras",
     subtitle = "Aranasi · Burning Legion",
@@ -1553,7 +1527,6 @@ NS.RegisterNamedMob(97059, {
     summary = [=[
         King Voras is an aranasi located in the Doom Fortress on Mardum. He is the consort of Brood Queen Tyranna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198163,
@@ -1600,7 +1573,7 @@ NS.RegisterNamedMob(97059, {
 -- === END: 97059 ===
 
 -- === ENTRY: 100243 ===
--- generated: 6ec83b0ab466
+-- generated: 820beaca489c
 NS.RegisterNamedMob(100243, {
     name = "Wicked Crawler",
     subtitle = "Aranasi spiderling",
@@ -1614,7 +1587,6 @@ NS.RegisterNamedMob(100243, {
         { "Status", "Killable" },
     },
     summary = [=[Wicked Crawlers are aranasi spiderlings located on the Fel Hammer in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200783,
@@ -1630,7 +1602,7 @@ NS.RegisterNamedMob(100243, {
 -- === END: 100243 ===
 
 -- === ENTRY: 103432 ===
--- generated: a794c9046505
+-- generated: 93a95065a3d4
 NS.RegisterNamedMob(103432, {
     name = "Queen's Centurion",
     subtitle = "Felguard · Burning Legion",
@@ -1646,7 +1618,6 @@ NS.RegisterNamedMob(103432, {
         { "Status", "Killable" },
     },
     summary = [=[Queen's Centurions are felguard located in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200805,
@@ -1705,7 +1676,7 @@ NS.RegisterNamedMob(98486, {
 -- === END: 98486 ===
 
 -- === ENTRY: 99540 ===
--- generated: 2a7d3cd84686
+-- generated: 8e17c90daa08
 NS.RegisterNamedMob(99540, {
     name = "Mother Volaz",
     subtitle = "Imp mother · Burning Legion",
@@ -1723,7 +1694,6 @@ NS.RegisterNamedMob(99540, {
     summary = [=[
         Mother Volaz is an imp mother located at the Fel Hammer on Mardum. When the Burning Legion attacked the Fel Hammer, Volaz was released, immediately attacking her Illidari jailers. She was killed by the combined efforts of the Slayer, Kor'vas Bloodthorn, Lady S'theno, and Seer Akalu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239859,
@@ -1749,7 +1719,7 @@ NS.RegisterNamedMob(99540, {
 -- === END: 99540 ===
 
 -- === ENTRY: 101753 ===
--- generated: efa42466e152
+-- generated: cfd02b4ede77
 NS.RegisterNamedMob(101753, {
     name = "Soul Fragment (Mardum)",
     subtitle = "Man'ari eredar",
@@ -1763,7 +1733,6 @@ NS.RegisterNamedMob(101753, {
         { "Location", "Mardum, the Shattered Abyss" },
     },
     summary = [=[Soul Fragments are man'ari eredar located in Mardum, the Shattered Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200720,
@@ -1800,7 +1769,7 @@ NS.RegisterNamedMob(99656, {
 -- === END: 99656 ===
 
 -- === ENTRY: 117682 ===
--- generated: fde2be44d98d
+-- generated: edeb8593253f
 NS.RegisterNamedMob(117682, {
     name = "Targuz",
     subtitle = "Doomguard · Burning Legion",
@@ -1815,7 +1784,6 @@ NS.RegisterNamedMob(117682, {
         { "Status", "Killable" },
     },
     summary = [=[Targuz is a doomguard located in Mardum, the Shattered Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Slash",
@@ -1838,7 +1806,7 @@ NS.RegisterNamedMob(117682, {
 -- === END: 117682 ===
 
 -- === ENTRY: 119901 ===
--- generated: a321aff47253
+-- generated: 37b20e9b2ada
 NS.RegisterNamedMob(119901, {
     name = "Savage Felwing",
     subtitle = "Felbat · Burning Legion",
@@ -1853,7 +1821,6 @@ NS.RegisterNamedMob(119901, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Felwings are felbats located in Felwing Ledge in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241212,
@@ -1867,7 +1834,7 @@ NS.RegisterNamedMob(119901, {
 -- === END: 119901 ===
 
 -- === ENTRY: 121015 ===
--- generated: 36f128370c2b
+-- generated: 401fcce2e2ec
 NS.RegisterNamedMob(121015, {
     name = "Shrieking Felwing",
     subtitle = "Felbat · Burning Legion",
@@ -1882,7 +1849,6 @@ NS.RegisterNamedMob(121015, {
         { "Status", "Killable" },
     },
     summary = [=[Shrieking Felwings are felbats located in Felwing Ledge in Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241293,
@@ -1896,7 +1862,7 @@ NS.RegisterNamedMob(121015, {
 -- === END: 121015 ===
 
 -- === ENTRY: 119867 ===
--- generated: 7454a7c7230f
+-- generated: dc0dbb86a855
 NS.RegisterNamedMob(119867, {
     name = "Savage Pup",
     subtitle = "Felbat · Burning Legion",
@@ -1911,7 +1877,6 @@ NS.RegisterNamedMob(119867, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Pups are felbats located in Felwing Ledge on Mardum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241212,
@@ -1979,7 +1944,7 @@ NS.RegisterNamedMob(97370, {
 -- === END: 97370 ===
 
 -- === ENTRY: 97014 ===
--- generated: 760469eb24b7
+-- generated: 307d46ee4aef
 NS.RegisterNamedMob(97014, {
     name = "Vile Soulmaster",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1997,7 +1962,6 @@ NS.RegisterNamedMob(97014, {
     summary = [=[
         Vile Soulmasters are man'ari eredar found in Mardum, the Shattered Abyss during the demon hunter starting experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200674,
@@ -2031,7 +1995,7 @@ NS.RegisterNamedMob(97014, {
 -- === END: 97014 ===
 
 -- === ENTRY: 96280 ===
--- generated: d81ff4fe56b4
+-- generated: 84901797821b
 NS.RegisterNamedMob(96280, {
     name = "Volatile Minion",
     subtitle = "Imp · Burning Legion",
@@ -2048,7 +2012,6 @@ NS.RegisterNamedMob(96280, {
     summary = [=[
         Volatile Minions are imps found in Mardum, the Shattered Abyss during the demon hunter starting experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200756,
@@ -2512,7 +2475,7 @@ NS.RegisterNamedMob("rekzelok", {
 -- === END: rekzelok ===
 
 -- === ENTRY: 112389 ===
--- generated: 8b7021a570e3
+-- generated: 9b5d52385823
 NS.RegisterNamedMob(112389, {
     name = "Ra'thuzek",
     subtitle = "Fel Lord",
@@ -2529,7 +2492,6 @@ NS.RegisterNamedMob(112389, {
     summary = [=[
         Ra'thuzek is a fel lord that can be summoned on the top floor of the Fel Hammer in Mardum if the demon hunter adventurer has the Twisting Nether Order Hall perk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223435,
@@ -2620,7 +2582,7 @@ NS.RegisterNamedMob(99552, {
 -- === END: 99552 ===
 
 -- === ENTRY: 106248 ===
--- generated: 142bee922044
+-- generated: da33014aa10a
 NS.RegisterNamedMob(106248, {
     name = "Ko'razz",
     subtitle = "Doomguard · Burning Legion",
@@ -2640,7 +2602,6 @@ NS.RegisterNamedMob(106248, {
 
         Ko'razz was later present in the Fel Hammer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221186,

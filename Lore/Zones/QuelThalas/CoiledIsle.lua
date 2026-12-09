@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 255088 ===
--- generated: e710cb936e8e
+-- generated: 06f9b3dc3222
 NS.RegisterNamedMob(255088, {
     name = "Looming Mutagenitor",
     subtitle = "Skyfiend",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(255088, {
         { "Status", "Killable" },
     },
     summary = [=[Looming Mutagenitor is a skyfiend found in the Forum on the Coiled Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1290534,
@@ -60,7 +59,7 @@ NS.RegisterNamedMob(255088, {
 -- === END: 255088 ===
 
 -- === ENTRY: 258928 ===
--- generated: ce1b8749d370
+-- generated: 7ff3eecd39e3
 NS.RegisterNamedMob(258928, {
     name = "Ral'kala",
     subtitle = "Forest troll",
@@ -74,7 +73,6 @@ NS.RegisterNamedMob(258928, {
         { "Status", "Killable" },
     },
     summary = [=[Ral'kala is a forest troll ghost ...]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1287866,

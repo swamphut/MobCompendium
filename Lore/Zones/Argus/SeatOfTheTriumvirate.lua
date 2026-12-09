@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 122571 ===
--- generated: ed1b94e1284e
+-- generated: f0e49a9d1176
 NS.RegisterNamedMob(122571, {
     name = "Rift Warden (voidcaller)",
     subtitle = "Voidcaller",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(122571, {
         { "Status", "Killable" },
     },
     summary = [=[Rift Wardens are voidcallers located in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Darkened Remnant",
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(122571, {
 -- === END: 122571 ===
 
 -- === ENTRY: 125340 ===
--- generated: 787cdad4bfaf
+-- generated: 79e5fab59ab4
 NS.RegisterNamedMob(125340, {
     name = "Shadewing",
     subtitle = "Mana ray",
@@ -56,7 +55,6 @@ NS.RegisterNamedMob(125340, {
     summary = [=[
         Shadewing is a mana ray located at the Shadowguard Incursion in the mythic version of Seat of the Triumvirate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Bond",
@@ -79,7 +77,7 @@ NS.RegisterNamedMob(125340, {
 -- === END: 125340 ===
 
 -- === ENTRY: viceroy_nezhar ===
--- generated: 11bdba44c60f
+-- generated: 98a2f801b05a
 NS.RegisterNamedMob("viceroy_nezhar", {
     name = "Viceroy Nezhar",
     subtitle = "Void ethereal · Shadowguard",
@@ -94,7 +92,6 @@ NS.RegisterNamedMob("viceroy_nezhar", {
         { "Status", "Killable" },
     },
     summary = [=[Viceroy Nezhar is the third boss in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Blast",
@@ -227,7 +224,7 @@ NS.RegisterNamedMob("viceroy_nezhar", {
 -- === END: viceroy_nezhar ===
 
 -- === ENTRY: 122319 ===
--- generated: ab244ba7b0cb
+-- generated: 72440bb74128
 NS.RegisterNamedMob(122319, {
     name = "Darkfang (panthara)",
     subtitle = "Panthara",
@@ -242,7 +239,6 @@ NS.RegisterNamedMob(122319, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfang is a panthara located at the Shadowguard Incursion in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246943,
@@ -268,7 +264,7 @@ NS.RegisterNamedMob(122319, {
 -- === END: 122319 ===
 
 -- === ENTRY: 125620 ===
--- generated: af46ac932831
+-- generated: 4c085e47db13
 NS.RegisterNamedMob(125620, {
     name = "Commander Atalaa",
     subtitle = "Draenei",
@@ -287,7 +283,6 @@ NS.RegisterNamedMob(125620, {
 
         She was Captain Fareeya's second in command around the time of Sargeras' arrival to Argus and the evacuation of the draenei.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blessed Hammer",
@@ -360,7 +355,7 @@ NS.RegisterNamedMob(125620, {
 -- === END: 125620 ===
 
 -- === ENTRY: 122322 ===
--- generated: e2f00ac09f19
+-- generated: 746773759be6
 NS.RegisterNamedMob(122322, {
     name = "Famished Broken",
     subtitle = "Voidscarred",
@@ -374,7 +369,6 @@ NS.RegisterNamedMob(122322, {
         { "Status", "Killable" },
     },
     summary = [=[Famished Broken are voidscarred Broken located in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consume Essence",
@@ -391,7 +385,7 @@ NS.RegisterNamedMob(122322, {
 -- === END: 122322 ===
 
 -- === ENTRY: 124171 ===
--- generated: 4a707171be5d
+-- generated: 8518475cedc8
 NS.RegisterNamedMob(124171, {
     name = "Merciless Subjugator",
     subtitle = "Void ethereal · Shadowguard",
@@ -408,7 +402,6 @@ NS.RegisterNamedMob(124171, {
     summary = [=[
         Merciless Subjugators are void ethereals located in the Seat of the Triumvirate. They can be seen corrupting Warp Stalkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246697,
@@ -429,7 +422,7 @@ NS.RegisterNamedMob(124171, {
 -- === END: 124171 ===
 
 -- === ENTRY: 125981 ===
--- generated: 31475f6887d1
+-- generated: 03da187da047
 NS.RegisterNamedMob(125981, {
     name = "Fragmented Voidling",
     subtitle = "Fleshbeast",
@@ -443,7 +436,6 @@ NS.RegisterNamedMob(125981, {
         { "Status", "Killable" },
     },
     summary = [=[Fragmented Voidlings are fleshbeasts located in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254727,
@@ -464,7 +456,7 @@ NS.RegisterNamedMob(125981, {
 -- === END: 125981 ===
 
 -- === ENTRY: 122457 ===
--- generated: 4b7a7884e5e7
+-- generated: 9d0f6691d7e3
 NS.RegisterNamedMob(122457, {
     name = "Darkcaller",
     subtitle = "Voidlord",
@@ -478,7 +470,6 @@ NS.RegisterNamedMob(122457, {
         { "Status", "Killable" },
     },
     summary = [=[Darkcaller is a voidlord located in the Shadowguard Incursion in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253932,
@@ -506,7 +497,7 @@ NS.RegisterNamedMob(122457, {
 -- === END: 122457 ===
 
 -- === ENTRY: 124967 ===
--- generated: 85143092ad95
+-- generated: 24ebee178b10
 NS.RegisterNamedMob(124967, {
     name = "Shadow-Weaver Essence",
     subtitle = "Projection · Shadowguard",
@@ -521,7 +512,6 @@ NS.RegisterNamedMob(124967, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow-Weaver Essences are copies of Grand Shadow-Weavers in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248249,
@@ -535,7 +525,7 @@ NS.RegisterNamedMob(124967, {
 -- === END: 124967 ===
 
 -- === ENTRY: 122316 ===
--- generated: c6b625d61ef4
+-- generated: 33a5d8811464
 NS.RegisterNamedMob(122316, {
     name = "Saprish",
     subtitle = "Void ethereal · Shadowguard, Ethereum",
@@ -553,7 +543,6 @@ NS.RegisterNamedMob(122316, {
     summary = [=[
         Saprish is the second boss in the Seat of the Triumvirate. He is located at the Shadowguard Incursion. After Saprish is killed, Locus-Walker takes his staff.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hunter's Rush",
@@ -685,7 +674,7 @@ NS.RegisterNamedMob(122316, {
 -- === END: 122316 ===
 
 -- === ENTRY: 122716 ===
--- generated: 76ff8c8c0ff8
+-- generated: 1741bc166910
 NS.RegisterNamedMob(122716, {
     name = "Coalesced Void",
     subtitle = "Named Creature",
@@ -699,7 +688,6 @@ NS.RegisterNamedMob(122716, {
     summary = [=[
         Coalesced Voids are void oozes that spawn during the Zuraal the Ascended encounter at the Triad's Conservatory in the Seat of the Triumvirate dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244599,
@@ -725,7 +713,7 @@ NS.RegisterNamedMob(122716, {
 -- === END: 122716 ===
 
 -- === ENTRY: 122482 ===
--- generated: a00ce4fb74e0
+-- generated: d20265af49fa
 NS.RegisterNamedMob(122482, {
     name = "Dark Aberration",
     subtitle = "Named Creature",
@@ -739,7 +727,6 @@ NS.RegisterNamedMob(122482, {
     summary = [=[
         Dark Aberrations are fleshbeasts found in the void realm during the Zuraal the Ascended encounter at the Triad's Conservatory in the Seat of the Triumvirate dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254732,
@@ -760,7 +747,7 @@ NS.RegisterNamedMob(122482, {
 -- === END: 122482 ===
 
 -- === ENTRY: 124745 ===
--- generated: 705ceef0fc49
+-- generated: a28f449d0144
 NS.RegisterNamedMob(124745, {
     name = "Greater Rift Warden",
     subtitle = "Named Creature",
@@ -774,7 +761,6 @@ NS.RegisterNamedMob(124745, {
     summary = [=[
         Greater Rift Wardens are voidcallers that spawn during the L'ura encounter in the Seat of the Triumvirate dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245164,
@@ -790,7 +776,7 @@ NS.RegisterNamedMob(124745, {
 -- === END: 124745 ===
 
 -- === ENTRY: 125857 ===
--- generated: d644427b1a6c
+-- generated: bd7f8b866ca8
 NS.RegisterNamedMob(125857, {
     name = "Lashing Voidling",
     subtitle = "Named Creature",
@@ -802,7 +788,6 @@ NS.RegisterNamedMob(125857, {
         { "Status", "Killable" },
     },
     summary = [=[Lashing Voidlings are fleshbeasts found in the Seat of the Triumvirate dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254727,
@@ -821,7 +806,7 @@ NS.RegisterNamedMob(125857, {
 -- === END: 125857 ===
 
 -- === ENTRY: 124729 ===
--- generated: ac428045f25f
+-- generated: a9406dd60642
 NS.RegisterNamedMob(124729, {
     name = "L'ura (tactics)",
     subtitle = "Naaru",
@@ -835,7 +820,6 @@ NS.RegisterNamedMob(124729, {
         { "Status", "Killable" },
     },
     summary = [=[L'ura is the last boss in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call to the Void",
@@ -1023,7 +1007,7 @@ NS.RegisterNamedMob(124729, {
 -- === END: 124729 ===
 
 -- === ENTRY: 126283 ===
--- generated: c5d867c3bfaa
+-- generated: aeaa97b8e1ef
 NS.RegisterNamedMob(126283, {
     name = "Urjad",
     subtitle = "Void revenant",
@@ -1037,7 +1021,6 @@ NS.RegisterNamedMob(126283, {
         { "Status", "Killable" },
     },
     summary = [=[Urjad is a void revenant located in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245368,
@@ -1064,7 +1047,7 @@ NS.RegisterNamedMob(126283, {
 -- === END: 126283 ===
 
 -- === ENTRY: 127911 ===
--- generated: a9f8924c9b25
+-- generated: d93e84c65f0b
 NS.RegisterNamedMob(127911, {
     name = "Void-Blade Zedaat",
     subtitle = "Void ethereal · Shadowguard",
@@ -1080,7 +1063,6 @@ NS.RegisterNamedMob(127911, {
         { "Status", "Killable" },
     },
     summary = [=[Void-Blade Zedaat is a void ethereal at the Shadowguard Incursion in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246317,
@@ -1136,7 +1118,7 @@ NS.RegisterNamedMob(127911, {
 -- === END: 127911 ===
 
 -- === ENTRY: 127882 ===
--- generated: ecb52c370d66
+-- generated: 9d15c5ef06ca
 NS.RegisterNamedMob(127882, {
     name = "Vixx the Collector",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -1153,7 +1135,6 @@ NS.RegisterNamedMob(127882, {
     summary = [=[
         Vixx the Collector is a wyrmtongue rare located in the Shadowguard Incursion in the Seat of the Triumvirate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253714,
@@ -1204,7 +1185,7 @@ NS.RegisterNamedMob(127882, {
 -- === END: 127882 ===
 
 -- === ENTRY: 124880 ===
--- generated: dd20fa09daa6
+-- generated: 087664adce9f
 NS.RegisterNamedMob(124880, {
     name = "War-Adept Essence",
     subtitle = "Projection",
@@ -1218,7 +1199,6 @@ NS.RegisterNamedMob(124880, {
         { "Status", "Killable" },
     },
     summary = [=[War-Adept Essences are copies of Umbral War-Adepts located in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248060,
@@ -1239,7 +1219,7 @@ NS.RegisterNamedMob(124880, {
 -- === END: 124880 ===
 
 -- === ENTRY: 127906 ===
--- generated: ec95c8532d67
+-- generated: 6d68bb4a013e
 NS.RegisterNamedMob(127906, {
     name = "Twilight-Harbinger Tharuul",
     subtitle = "Void revenant",
@@ -1255,7 +1235,6 @@ NS.RegisterNamedMob(127906, {
     summary = [=[
         Twilight-Harbinger Tharuul is a void revenant located near Viceroy Nezhar in the Seat of the Triumvirate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253891,
@@ -1294,7 +1273,7 @@ NS.RegisterNamedMob(127906, {
 -- === END: 127906 ===
 
 -- === ENTRY: 122407 ===
--- generated: 58e8030cc466
+-- generated: 82c8f10f9ffa
 NS.RegisterNamedMob(122407, {
     name = "Warp Stalker (Seat of the Triumvirate)",
     subtitle = "Voidstalker · Shadowguard",
@@ -1312,7 +1291,6 @@ NS.RegisterNamedMob(122407, {
     summary = [=[
         Warp Stalkers are voidstalkers accompanying Shadowguard forces in the Shadowguard Incursion in the Seat of the Triumvirate. Some can be seen being subjected to the magic of Shadowguard Subjugators.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248301,
@@ -1326,7 +1304,7 @@ NS.RegisterNamedMob(122407, {
 -- === END: 122407 ===
 
 -- === ENTRY: 125615 ===
--- generated: 05bee83a38a8
+-- generated: f16a73b43217
 NS.RegisterNamedMob(125615, {
     name = "Shadowguard Voidtender",
     subtitle = "Void ethereal · Shadowguard",
@@ -1341,7 +1319,6 @@ NS.RegisterNamedMob(125615, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Voidtenders are void ethereals located in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248804,
@@ -1360,7 +1337,7 @@ NS.RegisterNamedMob(125615, {
 -- === END: 125615 ===
 
 -- === ENTRY: 122401 ===
--- generated: 2dce8c2b973b
+-- generated: 9d2574e2e8f4
 NS.RegisterNamedMob(122401, {
     name = "Shadowguard Trickster",
     subtitle = "Void ethereal · Shadowguard",
@@ -1375,7 +1352,6 @@ NS.RegisterNamedMob(122401, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Tricksters are void ethereals located in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245655,
@@ -1401,7 +1377,7 @@ NS.RegisterNamedMob(122401, {
 -- === END: 122401 ===
 
 -- === ENTRY: 122313 ===
--- generated: 5421771d702c
+-- generated: c73963d317f9
 NS.RegisterNamedMob(122313, {
     name = "Zuraal the Ascended",
     subtitle = "Voidscarred · Shadowguard",
@@ -1418,7 +1394,6 @@ NS.RegisterNamedMob(122313, {
     summary = [=[
         Zuraal the Ascended is the first boss in the Seat of the Triumvirate. He has been mutated by the Void by the ethereals of the Shadowguard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Null Palm",
@@ -1560,7 +1535,7 @@ NS.RegisterNamedMob(122313, {
 -- === END: 122313 ===
 
 -- === ENTRY: 122456 ===
--- generated: 4b075f3f69b5
+-- generated: 7df750612071
 NS.RegisterNamedMob(122456, {
     name = "Voidmaw",
     subtitle = "Void hound",
@@ -1574,7 +1549,6 @@ NS.RegisterNamedMob(122456, {
         { "Status", "Killable" },
     },
     summary = [=[Voidmaw is a void hound found at the Shadowguard Incursion in the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253953,
@@ -1633,7 +1607,7 @@ NS.RegisterNamedMob(122410, {
 -- === END: 122410 ===
 
 -- === ENTRY: 123050 ===
--- generated: 57a5166df6ae
+-- generated: f514a71f461c
 NS.RegisterNamedMob(123050, {
     name = "Waning Void",
     subtitle = "Named Creature",
@@ -1647,7 +1621,6 @@ NS.RegisterNamedMob(123050, {
     summary = [=[
         Waning Voids are fleshbeasts that spawn during the L'ura encounter in the Seat of the Triumvirate dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254727,
@@ -1661,7 +1634,7 @@ NS.RegisterNamedMob(123050, {
 -- === END: 123050 ===
 
 -- === ENTRY: 122827 ===
--- generated: 5fb9183b9395
+-- generated: 7ad2ee9d6a52
 NS.RegisterNamedMob(122827, {
     name = "Umbral Tentacle",
     subtitle = "Named Creature",
@@ -1675,7 +1648,6 @@ NS.RegisterNamedMob(122827, {
     summary = [=[
         Umbral Tentacles are void tentacles that spawn during the Viceroy Nezhar encounter in the Seat of the Triumvirate dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1268733,

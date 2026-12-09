@@ -24,7 +24,7 @@ NS.RegisterNamedMob(191339, {
 -- === END: 191339 ===
 
 -- === ENTRY: 191337 ===
--- generated: 7e466bd83f89
+-- generated: 56e6040f5ada
 NS.RegisterNamedMob(191337, {
     name = "Stone Vanguard",
     subtitle = "Earth elemental",
@@ -38,7 +38,6 @@ NS.RegisterNamedMob(191337, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Vanguards are earth elementals found in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396069,
@@ -83,7 +82,7 @@ NS.RegisterNamedMob(187438, {
 -- === END: 187438 ===
 
 -- === ENTRY: 159219 ===
--- generated: d593e9b6872e
+-- generated: 8ada9c40e0af
 NS.RegisterNamedMob(159219, {
     name = "Umbral Seer",
     subtitle = "N'raqi",
@@ -100,7 +99,6 @@ NS.RegisterNamedMob(159219, {
     summary = [=[
         Umbral Seers are n'raqi located in the Annex of Prophecy and Ny'alotha in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311041,
@@ -139,7 +137,7 @@ NS.RegisterNamedMob(159219, {
 -- === END: 159219 ===
 
 -- === ENTRY: 159303 ===
--- generated: ccf81b44c8b4
+-- generated: fef86e474da0
 NS.RegisterNamedMob(159303, {
     name = "Monstrous Behemoth",
     subtitle = "N'raqi · Black Empire",
@@ -157,7 +155,6 @@ NS.RegisterNamedMob(159303, {
     summary = [=[
         Monstrous Behemoths are n'raqi located in the Annex of Prophecy and Ritual Chamber in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311023,
@@ -249,7 +246,7 @@ NS.RegisterNamedMob("aqir_harbinger", {
 -- === END: aqir_harbinger ===
 
 -- === ENTRY: 191318 ===
--- generated: 82353de4ea71
+-- generated: fc91910be59f
 NS.RegisterNamedMob(191318, {
     name = "Tidal Defender",
     subtitle = "Water elemental",
@@ -264,7 +261,6 @@ NS.RegisterNamedMob(191318, {
         { "Status", "Killable" },
     },
     summary = [=[Tidal Defenders are water elementals found in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371584,
@@ -278,7 +274,7 @@ NS.RegisterNamedMob(191318, {
 -- === END: 191318 ===
 
 -- === ENTRY: 191341 ===
--- generated: 837efdee5bfa
+-- generated: 54364553d010
 NS.RegisterNamedMob(191341, {
     name = "Kindled Fury",
     subtitle = "Fire elemental",
@@ -293,7 +289,6 @@ NS.RegisterNamedMob(191341, {
         { "Status", "Killable" },
     },
     summary = [=[Kindled Furies are fire elementals found in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -309,7 +304,7 @@ NS.RegisterNamedMob(191341, {
 -- === END: 191341 ===
 
 -- === ENTRY: 159309 ===
--- generated: 11570bf67efc
+-- generated: b3ad90121f48
 NS.RegisterNamedMob(159309, {
     name = "Leeching Parasite",
     subtitle = "Serpent of N'Zoth · Black Empire",
@@ -327,7 +322,6 @@ NS.RegisterNamedMob(159309, {
     summary = [=[
         Leeching Parasites are serpents of N'Zoth located in the Maw of Gor'ma in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314452,

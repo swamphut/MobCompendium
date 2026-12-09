@@ -194,7 +194,7 @@ NS.RegisterNamedMob(15726, {
 -- === END: 15726 ===
 
 -- === ENTRY: 15510 ===
--- generated: 1998192022c6
+-- generated: 210da5a93c47
 NS.RegisterNamedMob(15510, {
     name = "Fankriss the Unyielding",
     subtitle = "Sand reaver · C'Thun, Ahn'Qiraj",
@@ -209,7 +209,6 @@ NS.RegisterNamedMob(15510, {
         { "Status", "Killable" },
     },
     summary = [=[Fankriss the Unyielding is a sand reaver and the third boss of the Temple of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mortal Wound",
@@ -460,7 +459,7 @@ NS.RegisterNamedMob(15589, {
 -- === END: 15589 ===
 
 -- === ENTRY: 15511 ===
--- generated: 718dda10942e
+-- generated: 4b8356c888d8
 NS.RegisterNamedMob(15511, {
     name = "Lord Kri",
     subtitle = "Silithid colossus",
@@ -476,7 +475,6 @@ NS.RegisterNamedMob(15511, {
     summary = [=[
         Lord Kri is one of three bosses in the Silithid Royalty encounter in the Temple of Ahn'Qiraj raid instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -619,7 +617,7 @@ NS.RegisterNamedMob(15262, {
 -- === END: 15262 ===
 
 -- === ENTRY: 15250 ===
--- generated: 6ae6da5d2cce
+-- generated: 1d1bed0a3028
 NS.RegisterNamedMob(15250, {
     name = "Qiraji Slayer",
     subtitle = "Qiraji battleguard",
@@ -635,7 +633,6 @@ NS.RegisterNamedMob(15250, {
     summary = [=[
         Qiraji Slayers are found after the Twin Emperors. They can come in groups of one to four. There will also be a Qiraji Champion, and if there are less than four Slayers, there will be Qiraji Mindslayers instead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26043,
@@ -676,7 +673,7 @@ NS.RegisterNamedMob(15250, {
 -- === END: 15250 ===
 
 -- === ENTRY: 15252 ===
--- generated: 72cdfffdd975
+-- generated: 192f822cb12f
 NS.RegisterNamedMob(15252, {
     name = "Qiraji Champion",
     subtitle = "Qiraji",
@@ -692,7 +689,6 @@ NS.RegisterNamedMob(15252, {
     summary = [=[
         Qiraji Champions are found after the Twin Emperors. They can come in groups with 4 Qiraji Slayers or Qiraji Mindslayers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -743,7 +739,7 @@ NS.RegisterNamedMob(15718, {
 -- === END: 15718 ===
 
 -- === ENTRY: 15263 ===
--- generated: 5a1f16222597
+-- generated: 94ed439b6be2
 NS.RegisterNamedMob(15263, {
     name = "The Prophet Skeram",
     subtitle = "Qiraji · Ahn'Qiraj",
@@ -761,7 +757,6 @@ NS.RegisterNamedMob(15263, {
     summary = [=[
         The Prophet Skeram is an important religious leader in Ahn'Qiraj, and author of The Prophecy of C'Thun. He is the first boss found in the Temple of Ahn'Qiraj and must be defeated for access to the rest of the zone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26192,
@@ -895,7 +890,7 @@ NS.RegisterNamedMob(15263, {
 -- === END: 15263 ===
 
 -- === ENTRY: 15317 ===
--- generated: fd6d247db107
+-- generated: 962426432898
 NS.RegisterNamedMob(15317, {
     name = "Qiraji Scorpion",
     subtitle = "Scorpion",
@@ -909,7 +904,6 @@ NS.RegisterNamedMob(15317, {
         { "Status", "Killable" },
     },
     summary = [=[Qiraji Scorpions are scorpions located in the Temple of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26050,
@@ -988,7 +982,7 @@ NS.RegisterNamedMob(15246, {
 -- === END: 15246 ===
 
 -- === ENTRY: 15516 ===
--- generated: ae4c0f3c5831
+-- generated: 260ec479024c
 NS.RegisterNamedMob(15516, {
     name = "Battleguard Sartura",
     subtitle = "Qiraji · C'Thun, Ahn'Qiraj",
@@ -1005,7 +999,6 @@ NS.RegisterNamedMob(15516, {
     summary = [=[
         Battleguard Sartura is the apparent leader of the Qiraji battleguards, and the second boss in the Temple of Ahn'Qiraj. She comes with 3 adds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -1085,7 +1078,7 @@ NS.RegisterNamedMob(15247, {
 -- === END: 15247 ===
 
 -- === ENTRY: 15312 ===
--- generated: dac9d25bb2d3
+-- generated: 23e0386e2470
 NS.RegisterNamedMob(15312, {
     name = "Obsidian Nullifier",
     subtitle = "Obsidian destroyer",
@@ -1100,7 +1093,6 @@ NS.RegisterNamedMob(15312, {
     summary = [=[
         Two Obsidian Nullifiers come with 1 Anubisath Warder in a pack in pulls after Twin Emperors and before C'Thun. Like all other Obsidian mobs in AQ, they have an ability that is triggered when they reach full mana, and they reach full mana by draining it from the raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nullify",
@@ -1119,7 +1111,7 @@ NS.RegisterNamedMob(15312, {
 -- === END: 15312 ===
 
 -- === ENTRY: 15316 ===
--- generated: 8a5e14b2044c
+-- generated: bb912afe7abe
 NS.RegisterNamedMob(15316, {
     name = "Qiraji Scarab",
     subtitle = "Beetle",
@@ -1133,7 +1125,6 @@ NS.RegisterNamedMob(15316, {
         { "Status", "Killable" },
     },
     summary = [=[Qiraji Scarabs are beetles found in the Temple of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26050,
@@ -1174,7 +1165,7 @@ NS.RegisterNamedMob(15300, {
 -- === END: 15300 ===
 
 -- === ENTRY: 15276 ===
--- generated: 16caf9211a24
+-- generated: 9e5861ec1290
 NS.RegisterNamedMob(15276, {
     name = "Twin Emperors",
     subtitle = "Qiraji",
@@ -1195,7 +1186,6 @@ NS.RegisterNamedMob(15276, {
 
         The Twin Emperors were one of the Alliance's greatest challenges when they raided the temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heal Brother",
@@ -1364,7 +1354,7 @@ NS.RegisterNamedMob(15276, {
 -- === END: 15276 ===
 
 -- === ENTRY: 15621 ===
--- generated: 8e706ff6b119
+-- generated: 91d21f65f6f3
 NS.RegisterNamedMob(15621, {
     name = "Yauj Brood",
     subtitle = "Silithid scarab",
@@ -1380,7 +1370,6 @@ NS.RegisterNamedMob(15621, {
     summary = [=[
         The Yauj Brood are silithid scarabs that spawn after killing Princess Yauj in the Temple of Ahn'Qiraj.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25788,
@@ -1415,7 +1404,7 @@ NS.RegisterNamedMob(15630, {
 -- === END: 15630 ===
 
 -- === ENTRY: 15233 ===
--- generated: 58625b501055
+-- generated: f57b4aaeae43
 NS.RegisterNamedMob(15233, {
     name = "Vekniss Guardian",
     subtitle = "Silithid reaver",
@@ -1428,7 +1417,6 @@ NS.RegisterNamedMob(15233, {
         { "Location", "Temple of Ahn'Qiraj" },
     },
     summary = [=[Vekniss Guardian are elite silithid reavers found in Temple of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1530,7 +1518,7 @@ NS.RegisterNamedMob(15235, {
 -- === END: 15235 ===
 
 -- === ENTRY: 15236 ===
--- generated: 8d1c861fead1
+-- generated: 5c26d8a78dd2
 NS.RegisterNamedMob(15236, {
     name = "Vekniss Wasp",
     subtitle = "Silithid wasp",
@@ -1546,7 +1534,6 @@ NS.RegisterNamedMob(15236, {
     summary = [=[
         Vekniss Wasps are elite silithid wasps found before Huhuran in Temple of Ahn'Qiraj in packs with a and a
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26077,
@@ -1567,7 +1554,7 @@ NS.RegisterNamedMob(15236, {
 -- === END: 15236 ===
 
 -- === ENTRY: 15240 ===
--- generated: 599d2d042a9e
+-- generated: 46a462ceebc6
 NS.RegisterNamedMob(15240, {
     name = "Vekniss Hive Crawler",
     subtitle = "Scorpid",
@@ -1581,7 +1568,6 @@ NS.RegisterNamedMob(15240, {
         { "Status", "Killable" },
     },
     summary = [=[Vekniss Hive Crawlers are elite silithid found in the Temple of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25809,
@@ -1614,7 +1600,7 @@ NS.RegisterNamedMob(15240, {
 -- === END: 15240 ===
 
 -- === ENTRY: 15230 ===
--- generated: d7aadeaeb715
+-- generated: 62fe91a70704
 NS.RegisterNamedMob(15230, {
     name = "Vekniss Warrior",
     subtitle = "Silithid reaver",
@@ -1629,7 +1615,6 @@ NS.RegisterNamedMob(15230, {
     summary = [=[
         Vekniss Warriors are silithid reavers found in the Temple of Ahn'Qiraj. When killed, they spawn a large number of Vekniss Borers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6122,
@@ -1767,7 +1752,7 @@ NS.RegisterNamedMob(15299, {
 -- === END: 15299 ===
 
 -- === ENTRY: 15229 ===
--- generated: 2a14e1f9beb2
+-- generated: 5959c3caa6a1
 NS.RegisterNamedMob(15229, {
     name = "Vekniss Soldier",
     subtitle = "Silithid worker",
@@ -1782,7 +1767,6 @@ NS.RegisterNamedMob(15229, {
     summary = [=[
         Vekniss Soldier are elite silithid workers found in Temple of Ahn'Qiraj. Killing them rewards 20 reputation with Brood of Nozdormu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25152,

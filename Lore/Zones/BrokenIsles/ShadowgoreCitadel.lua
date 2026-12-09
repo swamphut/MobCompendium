@@ -118,7 +118,7 @@ NS.RegisterNamedMob(105539, {
 -- === END: 105539 ===
 
 -- === ENTRY: 105580 ===
--- generated: dda1f09baf21
+-- generated: dff867567336
 NS.RegisterNamedMob(105580, {
     name = "Soulkeeper",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -135,7 +135,6 @@ NS.RegisterNamedMob(105580, {
     summary = [=[
         The Soulkeeper is a jailer who appears to imprison the rogue player when they attempt to kill Akaari Shadowgore in the Shadowgore Citadel during Fangs of the Devourer (quest). The rogue is then taken to a holding cell, where they find themselves locked in a cage with the Soulkeeper floating nearby and undergoing a "Focused Trance", the ability description of which reads: "This unit is unaware of his surroundings." Using Pick Pocket, the rogue is able to obtain the Holding Cell Key, escape their cage, reclaim their weapons and break their way out of the holding cell. The rogue can choose to either kill the Soulkeeper or leave him to his trance, as his death is not required to progress through the quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182217,

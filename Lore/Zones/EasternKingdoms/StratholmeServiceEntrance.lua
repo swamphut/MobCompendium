@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 10416 ===
--- generated: 387dfe32fa4c
+-- generated: 110a8e5d4c19
 NS.RegisterNamedMob(10416, {
     name = "Bile Spewer",
     subtitle = "Abomination · Scourge",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(10416, {
         { "Status", "Killable" },
     },
     summary = [=[Bile Spewers are abominations found in Slaughter Square in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bile Slime",
@@ -53,7 +52,7 @@ NS.RegisterNamedMob(10416, {
 -- === END: 10416 ===
 
 -- === ENTRY: 10407 ===
--- generated: 30b771196406
+-- generated: 6943930d230a
 NS.RegisterNamedMob(10407, {
     name = "Fleshflayer Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -68,7 +67,6 @@ NS.RegisterNamedMob(10407, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshflayer Ghouls are found in the Gauntlet of Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13738,
@@ -82,7 +80,7 @@ NS.RegisterNamedMob(10407, {
 -- === END: 10407 ===
 
 -- === ENTRY: 10406 ===
--- generated: 58117384aa58
+-- generated: bc62f6183159
 NS.RegisterNamedMob(10406, {
     name = "Ghoul Ravener",
     subtitle = "Ghoul · Scourge",
@@ -97,7 +95,6 @@ NS.RegisterNamedMob(10406, {
         { "Status", "Killable" },
     },
     summary = [=[Ghoul Raveners are ghouls found in the Gauntlet in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16172,
@@ -120,7 +117,7 @@ NS.RegisterNamedMob(10406, {
 -- === END: 10406 ===
 
 -- === ENTRY: 10437 ===
--- generated: e5d08e9e657c
+-- generated: e2e8566e2a3d
 NS.RegisterNamedMob(10437, {
     name = "Nerub'enkan",
     subtitle = "Crypt fiend · Scourge",
@@ -137,7 +134,6 @@ NS.RegisterNamedMob(10437, {
     summary = [=[
         Nerub'enkan is a crypt fiend mini-boss found in the Gauntlet in Stratholme Service Entrance. She protects one of the three ziggurats that guard the entrance to the Slaughter House, where Baron Rivendare can be found.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17235,
@@ -190,7 +186,7 @@ NS.RegisterNamedMob(10437, {
 -- === END: 10437 ===
 
 -- === ENTRY: 10435 ===
--- generated: 4f15003115b0
+-- generated: e5f652b43e40
 NS.RegisterNamedMob(10435, {
     name = "Magistrate Barthilas",
     subtitle = "Scourge",
@@ -208,7 +204,6 @@ NS.RegisterNamedMob(10435, {
 
         Barthilas was later brought back from death as a wight, in order to guard the Scourge side of Stratholme in the name of the Lich King, until he was finally killed by adventurers years later.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10887,
@@ -306,7 +301,7 @@ NS.RegisterNamedMob(10435, {
 -- === END: 10435 ===
 
 -- === ENTRY: 10438 ===
--- generated: 1e8d8ab5f664
+-- generated: c3ddd7309064
 NS.RegisterNamedMob(10438, {
     name = "Maleki the Pallid",
     subtitle = "Human · Cult of the Damned",
@@ -323,7 +318,6 @@ NS.RegisterNamedMob(10438, {
     summary = [=[
         Maleki the Pallid is a boss in the Stratholme Service Entrance wing. Maleki is a mortal human adept at Frost and Shadow magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drain Life",
@@ -532,7 +526,7 @@ NS.RegisterNamedMob(11030, {
 -- === END: 11030 ===
 
 -- === ENTRY: 118198 ===
--- generated: 9bab7c66f9cf
+-- generated: 031a088e77b4
 NS.RegisterNamedMob(118198, {
     name = "Osseine",
     subtitle = "Bone wraith · Scourge",
@@ -549,7 +543,6 @@ NS.RegisterNamedMob(118198, {
     summary = [=[
         Osseine is a bone wraith located in the Gauntlet in Stratholme during the Stirring in the Shadows scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236686,
@@ -600,7 +593,7 @@ NS.RegisterNamedMob(10394, {
 -- === END: 10394 ===
 
 -- === ENTRY: 10413 ===
--- generated: 8b8650c2ac10
+-- generated: 82bafbd86830
 NS.RegisterNamedMob(10413, {
     name = "Crypt Beast",
     subtitle = "Crypt fiend · Scourge",
@@ -615,7 +608,6 @@ NS.RegisterNamedMob(10413, {
         { "Status", "Killable" },
     },
     summary = [=[Crypt Beasts are crypt fiends found in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 4962,
@@ -634,7 +626,7 @@ NS.RegisterNamedMob(10413, {
 -- === END: 10413 ===
 
 -- === ENTRY: 10412 ===
--- generated: a8877c2f64e0
+-- generated: 60f55c23a264
 NS.RegisterNamedMob(10412, {
     name = "Crypt Crawler (Stratholme)",
     subtitle = "Crypt fiend · Scourge",
@@ -649,7 +641,6 @@ NS.RegisterNamedMob(10412, {
         { "Status", "Killable" },
     },
     summary = [=[Crypt Crawlers are crypt fiends found in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15471,
@@ -665,7 +656,7 @@ NS.RegisterNamedMob(10412, {
 -- === END: 10412 ===
 
 -- === ENTRY: 118197 ===
--- generated: 2d772bd06e8e
+-- generated: edbe98abba8d
 NS.RegisterNamedMob(118197, {
     name = "Rotmouth",
     subtitle = "Geist · Scourge",
@@ -680,7 +671,6 @@ NS.RegisterNamedMob(118197, {
         { "Status", "Killable" },
     },
     summary = [=[Rotmouth is a geist located in Stratholme during the Stirring in the Shadows scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235942,
@@ -699,7 +689,7 @@ NS.RegisterNamedMob(118197, {
 -- === END: 118197 ===
 
 -- === ENTRY: 10439 ===
--- generated: dc3f99eb5632
+-- generated: 393da3315f5c
 NS.RegisterNamedMob(10439, {
     name = "Ramstein the Gorger",
     subtitle = "Abomination · Scourge",
@@ -718,7 +708,6 @@ NS.RegisterNamedMob(10439, {
 
         Like all abominations he is not particularly intelligent, and relying on his sense of tactics is an exceptionally poor idea. He is fearless, tenacious, and resilient, capable of pressing his advantage in combat for hours without growing weary or weak. He is responsible for the death of thousands, including ranger lord Nathanos Marris. Marris, now undead and working for the Forsaken under the name Nathanos Blightcaller, wants Ramstein killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Knockout",
@@ -775,7 +764,7 @@ NS.RegisterNamedMob(10439, {
 -- === END: 10439 ===
 
 -- === ENTRY: 10405 ===
--- generated: 3febd8bb0c13
+-- generated: 8f4b3138e7cd
 NS.RegisterNamedMob(10405, {
     name = "Plague Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -790,7 +779,6 @@ NS.RegisterNamedMob(10405, {
         { "Status", "Killable" },
     },
     summary = [=[Plague Ghouls are ghouls located in Stratholme Service Entrance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -816,7 +804,7 @@ NS.RegisterNamedMob(10405, {
 -- === END: 10405 ===
 
 -- === ENTRY: 10400 ===
--- generated: c330630b86f5
+-- generated: fd7320bb3040
 NS.RegisterNamedMob(10400, {
     name = "Thuzadin Necromancer",
     subtitle = "Human",
@@ -836,7 +824,6 @@ NS.RegisterNamedMob(10400, {
 
         A Thuzadin Necromancer wrote a series of books depicting the follies of the Scourge, including On Stratholme, depicting his time as a necromancer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80850,
@@ -915,7 +902,7 @@ NS.RegisterNamedMob(10399, {
 -- === END: 10399 ===
 
 -- === ENTRY: 45412 ===
--- generated: 74f5339d87d5
+-- generated: c9594d53adad
 NS.RegisterNamedMob(45412, {
     name = "Lord Aurius Rivendare",
     subtitle = "Human",
@@ -932,7 +919,6 @@ NS.RegisterNamedMob(45412, {
 
         He is perhaps most well known among the player base for dropping Deathcharger's Reins, an epic skeletal horse mount.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Raise Dead",
@@ -1048,7 +1034,7 @@ NS.RegisterNamedMob(118346, {
 -- === END: 118346 ===
 
 -- === ENTRY: 118224 ===
--- generated: bab3d1e35179
+-- generated: 9328365ceb4b
 NS.RegisterNamedMob(118224, {
     name = "Raemien the Soultaker",
     subtitle = "Human · Scourge",
@@ -1065,7 +1051,6 @@ NS.RegisterNamedMob(118224, {
     summary = [=[
         Raemien the Soultaker is a death knight who ambushed the paladins of the Silver Hand who had entered the Stratholme Service Entrance in order to get Aurius Rivendare's steed, Shadowmane, during the Burning Legion's third invasion. Raemien died under the might of those he ambushed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235952,
@@ -1145,7 +1130,7 @@ NS.RegisterNamedMob(155170, {
 -- === END: 155170 ===
 
 -- === ENTRY: 10398 ===
--- generated: e8bc136028ef
+-- generated: 84f0f9b3d0ce
 NS.RegisterNamedMob(10398, {
     name = "Thuzadin Shadowcaster",
     subtitle = "Human · Thuzadin",
@@ -1162,7 +1147,6 @@ NS.RegisterNamedMob(10398, {
     summary = [=[
         Thuzadin Shadowcasters can be found in Stratholme. Killing them will result in +1 reputation with the Argent Dawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -1198,7 +1182,7 @@ NS.RegisterNamedMob(10398, {
 -- === END: 10398 ===
 
 -- === ENTRY: 10409 ===
--- generated: e408887f3118
+-- generated: 01aa62bc1b9b
 NS.RegisterNamedMob(10409, {
     name = "Rockwing Screecher",
     subtitle = "Gargoyle · Scourge",
@@ -1213,7 +1197,6 @@ NS.RegisterNamedMob(10409, {
         { "Status", "Killable" },
     },
     summary = [=[Rockwing Screechers are gargoyles found in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80781,
@@ -1237,7 +1220,7 @@ NS.RegisterNamedMob(10409, {
 -- === END: 10409 ===
 
 -- === ENTRY: 10809 ===
--- generated: 074cee39a245
+-- generated: 3b386b96187b
 NS.RegisterNamedMob(10809, {
     name = "Stonespine",
     subtitle = "Gargoyle · Scourge",
@@ -1254,7 +1237,6 @@ NS.RegisterNamedMob(10809, {
     summary = [=[
         Stonespine is an elite rare gargoyle that occasionally spawns as a replacement to the Rockwing Gargoyles or Rockwing Screechers in Stratholme. This means Stonespine is patrolling the area that those gargoyles would be patrolling, as all gargoyles found in Stratholme are patrolling the same area. The clearest threat is the danger that Stonespine might aggro while already in combat with other mobs. Stonespine's main source of damage is stacking a bleed, which deals substantially more damage as it stacks. Stonespine can usually be identified as a larger and more gray-colored gargoyle when compared to the other gargoyles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14331,
@@ -1268,7 +1250,7 @@ NS.RegisterNamedMob(10809, {
 -- === END: 10809 ===
 
 -- === ENTRY: 10408 ===
--- generated: 597b545392f6
+-- generated: 305d829ac74f
 NS.RegisterNamedMob(10408, {
     name = "Rockwing Gargoyle",
     subtitle = "Gargoyle · Scourge",
@@ -1286,7 +1268,6 @@ NS.RegisterNamedMob(10408, {
     summary = [=[
         Rockwing Gargoyles are gargoyles found in Stratholme. They spawn when intruders are spotted by the Eye of Naxxramas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13444,
@@ -1302,7 +1283,7 @@ NS.RegisterNamedMob(10408, {
 -- === END: 10408 ===
 
 -- === ENTRY: 118199 ===
--- generated: fdf2b616f8ad
+-- generated: 705235299d3a
 NS.RegisterNamedMob(118199, {
     name = "Pestulon",
     subtitle = "Plague eruptor · Scourge",
@@ -1317,7 +1298,6 @@ NS.RegisterNamedMob(118199, {
         { "Status", "Killable" },
     },
     summary = [=[Pestulon is a plague eruptor located in Stratholme during the Stirring in the Shadows scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236761,
@@ -1377,7 +1357,7 @@ NS.RegisterNamedMob(10876, {
 -- === END: 10876 ===
 
 -- === ENTRY: 10417 ===
--- generated: 4ea11e251864
+-- generated: fd8cb0749152
 NS.RegisterNamedMob(10417, {
     name = "Venom Belcher",
     subtitle = "Abomination",
@@ -1391,7 +1371,6 @@ NS.RegisterNamedMob(10417, {
         { "Status", "Killable" },
     },
     summary = [=[Venom Belchers are abominations found at Slaughter Square in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7992,
@@ -1461,7 +1440,7 @@ NS.RegisterNamedMob(118304, {
 -- === END: 118304 ===
 
 -- === ENTRY: 10464 ===
--- generated: a3129ef1dd01
+-- generated: 09da50a60b74
 NS.RegisterNamedMob(10464, {
     name = "Wailing Banshee",
     subtitle = "Banshee · Scourge",
@@ -1480,7 +1459,6 @@ NS.RegisterNamedMob(10464, {
 
         Killing them will result in +1 reputation with Argent Dawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19645,

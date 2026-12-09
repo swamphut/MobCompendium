@@ -24,7 +24,7 @@ NS.RegisterNamedMob(69271, {
 -- === END: 69271 ===
 
 -- === ENTRY: 69401 ===
--- generated: 327d4e0283e8
+-- generated: 23a82c67ba59
 NS.RegisterNamedMob(69401, {
     name = "Akolik",
     subtitle = "Saurok · Skumblade tribe",
@@ -42,7 +42,6 @@ NS.RegisterNamedMob(69401, {
     summary = [=[
         Akolik is a Skumblade Saur-Priest of the Skumblade tribe on the Isle of Thunder. He refuses the idea that the mogu have created him and thinks Kroshik a god. At some point, the Kor'kron captured him and fellow saur-priests, then placed them into a cage in the The Menagerie below Orgrimmar. During the Siege of Orgrimmar, Thok the Bloodthirsty eats him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138490,
@@ -116,7 +115,7 @@ NS.RegisterNamedMob(67473, {
 -- === END: 67473 ===
 
 -- === ENTRY: 64356 ===
--- generated: 35763c644dae
+-- generated: 1ccef9c54eb4
 NS.RegisterNamedMob(64356, {
     name = "Bluewater Shark",
     subtitle = "Hammerhead shark",
@@ -132,7 +131,6 @@ NS.RegisterNamedMob(64356, {
     summary = [=[
         Bluewater Sharks are hammerheads and regular sharks found in the waters surrounding the Sri-La Village in the Jade Forest and the waters around the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126062,
@@ -173,7 +171,7 @@ NS.RegisterNamedMob(69266, {
 -- === END: 69266 ===
 
 -- === ENTRY: 70000 ===
--- generated: 845e953f74f6
+-- generated: 0359f99d1d55
 NS.RegisterNamedMob(70000, {
     name = "Al'tabim the All-Seeing",
     subtitle = "Zandalari troll · Zandalar Tribe",
@@ -191,7 +189,6 @@ NS.RegisterNamedMob(70000, {
     summary = [=[
         Al'tabim the All-Seeing is one of the original Zandalar Tribe envoys sent to Zul'Gurub. He later returned as a rare mob on the Isle of Thunder as part of Zul's forces.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Omen",
@@ -408,7 +405,7 @@ NS.RegisterNamedMob(69148, {
 -- === END: 69148 ===
 
 -- === ENTRY: 69755 ===
--- generated: 66395a936c7c
+-- generated: b759fb509c41
 NS.RegisterNamedMob(69755, {
     name = "War-God Al'chukla",
     subtitle = "Zandalari troll",
@@ -425,7 +422,6 @@ NS.RegisterNamedMob(69755, {
     summary = [=[
         War-God Al'chukla is an elite Zandalari troll. He appears during Tear Down This Wall!, being personally charged by Lei Shen to guard the Conqueror's Terrace from the forces of the Alliance and Horde after being blessed by his lightning powers. He is killed at the end of the scenario, exploding due to the lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139185,
@@ -528,7 +524,7 @@ NS.RegisterNamedMob(69303, {
 -- === END: 69303 ===
 
 -- === ENTRY: 70080 ===
--- generated: 855fd5e8e00e
+-- generated: 2d8c5b5575d5
 NS.RegisterNamedMob(70080, {
     name = "Windweaver Akil'amon",
     subtitle = "Zandalari troll",
@@ -542,7 +538,6 @@ NS.RegisterNamedMob(70080, {
         { "Status", "Killable" },
     },
     summary = [=[Windweaver Akil'amon is a Zandalari troll located in Stormsea Landing on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Impending Gust",
@@ -600,7 +595,7 @@ NS.RegisterNamedMob(70080, {
 -- === END: 70080 ===
 
 -- === ENTRY: 69396 ===
--- generated: 7ff5a73176da
+-- generated: 4cabf052ba21
 NS.RegisterNamedMob(69396, {
     name = "Cera",
     subtitle = "Direhorn",
@@ -616,7 +611,6 @@ NS.RegisterNamedMob(69396, {
     summary = [=[
         Cera is a direhorn located in Isle of Thunder. Cera is summoned from a Primal Ritual Stone, either in the Ihgaluk Crag secret cave or underneath the northernmost building in the Court of Bones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138660,
@@ -659,7 +653,7 @@ NS.RegisterNamedMob(69396, {
 -- === END: 69396 ===
 
 -- === ENTRY: 69531 ===
--- generated: 861e1d4e7154
+-- generated: bf898ba8acee
 NS.RegisterNamedMob(69531, {
     name = "Anki",
     subtitle = "Direhorn · Zandalari Invaders",
@@ -674,7 +668,6 @@ NS.RegisterNamedMob(69531, {
         { "Status", "Killable" },
     },
     summary = [=[Anki is a direhorn located in Shaol'mara on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Earth Shatter",
@@ -718,7 +711,7 @@ NS.RegisterNamedMob(67704, {
 -- === END: 67704 ===
 
 -- === ENTRY: 69767 ===
--- generated: d7b90c2a4d73
+-- generated: 92099b4329f2
 NS.RegisterNamedMob(69767, {
     name = "Ancient Mogu Guardian",
     subtitle = "Terracotta warrior",
@@ -732,7 +725,6 @@ NS.RegisterNamedMob(69767, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Mogu Guardian is a terracotta warrior located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mantle of the Thunder King",
@@ -878,7 +870,7 @@ NS.RegisterNamedMob(67772, {
 -- === END: 67772 ===
 
 -- === ENTRY: 69277 ===
--- generated: ef141053993c
+-- generated: 18360e8111d8
 NS.RegisterNamedMob(69277, {
     name = "Defiant Direhorn",
     subtitle = "Direhorn",
@@ -894,7 +886,6 @@ NS.RegisterNamedMob(69277, {
     summary = [=[
         The Defiant Direhorn is found surrounded by a handful of Master Callers and a Zandalari Fetish-Binder at the northwestern end of the Beast Pens on the Isle of Thunder. Should all of the direhorn's handlers mysteriously fall over dead, the direhorn will break free and wreak havoc on the rest of the bestiary.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136762,
@@ -908,7 +899,7 @@ NS.RegisterNamedMob(69277, {
 -- === END: 69277 ===
 
 -- === ENTRY: 69341 ===
--- generated: ede5beb7cf66
+-- generated: ff4781c5d48f
 NS.RegisterNamedMob(69341, {
     name = "Echo of Kros",
     subtitle = "Devilsaur",
@@ -922,7 +913,6 @@ NS.RegisterNamedMob(69341, {
         { "Status", "Killable" },
     },
     summary = [=[The Echo of Kros is a ghostly devilsaur that can be summoned on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ghastly Roar",
@@ -979,7 +969,7 @@ NS.RegisterNamedMob(69341, {
 -- === END: 69341 ===
 
 -- === ENTRY: 69376 ===
--- generated: 3aea47e032e7
+-- generated: 2d323456ee09
 NS.RegisterNamedMob(69376, {
     name = "Disciple of Jalak",
     subtitle = "Zandalari troll",
@@ -995,7 +985,6 @@ NS.RegisterNamedMob(69376, {
     summary = [=[
         The Disciple of Jalak is a Zandalari troll found in the Beast Pens on the Isle of Thunder. He is riding a Horned Battlebeast. He is a disciple of War-God Jalak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -1067,7 +1056,7 @@ NS.RegisterNamedMob(70462, {
 -- === END: 70462 ===
 
 -- === ENTRY: 70566 ===
--- generated: 6d88185aee4d
+-- generated: 4ae5f962ad2a
 NS.RegisterNamedMob(70566, {
     name = "Drunken Wingrider",
     subtitle = "Zandalari troll",
@@ -1083,7 +1072,6 @@ NS.RegisterNamedMob(70566, {
     summary = [=[
         Drunken Wingriders are Zandalari trolls found in Stormsea Landing on the Isle of Thunder. They are part of the Captain Halu'kal encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hangover",
@@ -1155,7 +1143,7 @@ NS.RegisterNamedMob(69466, {
 -- === END: 69466 ===
 
 -- === ENTRY: 69809 ===
--- generated: ca8979b5acd8
+-- generated: 438a8562f50d
 NS.RegisterNamedMob(69809, {
     name = "Forgemaster Deng",
     subtitle = "Mogu · Mogu empire",
@@ -1172,7 +1160,6 @@ NS.RegisterNamedMob(69809, {
     summary = [=[
         Forgemaster Deng is a tomb marker located at at the southeastern end of the Court of Bones on the Isle of Thunder. Using the Incantation of Deng, which is a rare drop off of any mob on the isle, Deng can be summoned from beyond the grave. This is a requirement of the Isle of Thunder quest achievements The Mogu Below-gu and These Mogu Have Gotta Go-gu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Forge Fire Wave",
@@ -1243,7 +1230,7 @@ NS.RegisterNamedMob(69809, {
 -- === END: 69809 ===
 
 -- === ENTRY: 67477 ===
--- generated: 462d1e3b17a1
+-- generated: bd3f2f8b10e4
 NS.RegisterNamedMob(67477, {
     name = "Defiant Devilsaur",
     subtitle = "Devilsaur",
@@ -1259,7 +1246,6 @@ NS.RegisterNamedMob(67477, {
     summary = [=[
         The Defiant Devilsaur is found surrounded by a handful of Master Callers and a Zandalari Fetish-Binder at the northeastern end of the Beast Pens on the Isle of Thunder. Should all of the devilsaur's handlers mysteriously fall over dead, the devilsaur will break free and wreak havoc on the rest of the bestiary.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136976,
@@ -1273,7 +1259,7 @@ NS.RegisterNamedMob(67477, {
 -- === END: 67477 ===
 
 -- === ENTRY: 69254 ===
--- generated: 0958a80f604b
+-- generated: 0c5e285c63aa
 NS.RegisterNamedMob(69254, {
     name = "Spiritbinder Cha'lat",
     subtitle = "Zandalari troll",
@@ -1287,7 +1273,6 @@ NS.RegisterNamedMob(69254, {
         { "Status", "Killable" },
     },
     summary = [=[Spiritbinder Cha'lat is a Zandalari troll located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -1320,7 +1305,7 @@ NS.RegisterNamedMob(69254, {
 -- === END: 69254 ===
 
 -- === ENTRY: 70263 ===
--- generated: 635fdfc71503
+-- generated: 0fb3f563c2ce
 NS.RegisterNamedMob(70263, {
     name = "Elder Pterrorwing",
     subtitle = "Skyscreamer",
@@ -1333,7 +1318,6 @@ NS.RegisterNamedMob(70263, {
         { "Location", "Isle of Thunder" },
     },
     summary = [=[Elder Pterrorwings are skyscreamers located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Skycall",
@@ -1346,7 +1330,7 @@ NS.RegisterNamedMob(70263, {
 -- === END: 70263 ===
 
 -- === ENTRY: 69200 ===
--- generated: 7e14539e07e4
+-- generated: 1b4cfbbe1461
 NS.RegisterNamedMob(69200, {
     name = "Drakkari God-Hulk",
     subtitle = "Dire troll · Drakkari tribe",
@@ -1364,7 +1348,6 @@ NS.RegisterNamedMob(69200, {
     summary = [=[
         Drakkari God-Hulks are Drakkari dire trolls found patrolling the Diremoor and Za'Tual on the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136844,
@@ -1467,7 +1450,7 @@ NS.RegisterNamedMob(70191, {
 -- === END: 70191 ===
 
 -- === ENTRY: 70493 ===
--- generated: f15e15025447
+-- generated: cbf6dfdd293d
 NS.RegisterNamedMob(70493, {
     name = "Direhorn (Isle of Thunder)",
     subtitle = "Direhorn",
@@ -1481,7 +1464,6 @@ NS.RegisterNamedMob(70493, {
         { "Status", "Killable" },
     },
     summary = [=[Direhorns are direhorns found at the Stormsea Landing on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136870,
@@ -1544,7 +1526,7 @@ NS.RegisterNamedMob(69246, {
 -- === END: 69246 ===
 
 -- === ENTRY: 69244 ===
--- generated: 3a8d9b94cb04
+-- generated: 99495997bec1
 NS.RegisterNamedMob(69244, {
     name = "Fierce Anklebiter",
     subtitle = "Saurid",
@@ -1558,7 +1540,6 @@ NS.RegisterNamedMob(69244, {
         { "Status", "Killable" },
     },
     summary = [=[Fierce Anklebiters are saurid located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124832,
@@ -1627,7 +1608,7 @@ NS.RegisterNamedMob(69400, {
 -- === END: 69400 ===
 
 -- === ENTRY: 69894 ===
--- generated: c98e46fa4063
+-- generated: 539dc7b97d5a
 NS.RegisterNamedMob(69894, {
     name = "Grave Guardian",
     subtitle = "Quilen",
@@ -1642,7 +1623,6 @@ NS.RegisterNamedMob(69894, {
         { "Status", "Killable" },
     },
     summary = [=[Grave Guardians are quilen located at the Court of Bones on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54185,
@@ -1669,7 +1649,7 @@ NS.RegisterNamedMob(69894, {
 -- === END: 69894 ===
 
 -- === ENTRY: 69482 ===
--- generated: b8edfb68586a
+-- generated: 53130697f04e
 NS.RegisterNamedMob(69482, {
     name = "Captain Halu'kal",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -1684,7 +1664,6 @@ NS.RegisterNamedMob(69482, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Halu'kal is a Zandalari troll located in Stormsea Landing on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Keg Toss",
@@ -1736,7 +1715,7 @@ NS.RegisterNamedMob(69482, {
 -- === END: 69482 ===
 
 -- === ENTRY: 50358 ===
--- generated: 00f4180fe417
+-- generated: 1125a5356ae5
 NS.RegisterNamedMob(50358, {
     name = "Haywire Sunreaver Construct",
     subtitle = "Arcane golem",
@@ -1752,7 +1731,6 @@ NS.RegisterNamedMob(50358, {
     summary = [=[
         The Haywire Sunreaver Construct can be found running along the beach of Ihgaluk Crag, on the southeastern side of the Isle of Thunder. It shares the same design as the Pyrestar Demolisher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Haywire",
@@ -1789,7 +1767,7 @@ NS.RegisterNamedMob(50358, {
 -- === END: 50358 ===
 
 -- === ENTRY: 69435 ===
--- generated: 0aab0fc3a178
+-- generated: ce0d92715fef
 NS.RegisterNamedMob(69435, {
     name = "Fleshcrafter Hoku",
     subtitle = "Mogu",
@@ -1803,7 +1781,6 @@ NS.RegisterNamedMob(69435, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshcrafter Hoku is a mogu user of blood magic.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Bolt",
@@ -1863,7 +1840,7 @@ NS.RegisterNamedMob(69435, {
 -- === END: 69435 ===
 
 -- === ENTRY: 69241 ===
--- generated: aac50baa7855
+-- generated: 81c4869e2fe4
 NS.RegisterNamedMob(69241, {
     name = "Gura the Reclaimed",
     subtitle = "Mogu",
@@ -1881,7 +1858,6 @@ NS.RegisterNamedMob(69241, {
 
         Using the Incantation of Gura, it is possible to summon Gura from beyond the grave, who is then subsequently re-killed for Into the Crypts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Lance",
@@ -1926,7 +1902,7 @@ NS.RegisterNamedMob(69241, {
 -- === END: 69241 ===
 
 -- === ENTRY: 69559 ===
--- generated: b87b6bb55dd5
+-- generated: 1f4a7f73295e
 NS.RegisterNamedMob(69559, {
     name = "Beastmaster Horaki",
     subtitle = "Zandalari troll",
@@ -1940,7 +1916,6 @@ NS.RegisterNamedMob(69559, {
         { "Status", "Killable" },
     },
     summary = [=[Beastmaster Horaki is a Zandalari troll and appears in Stage 3 of To the Skies!]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shoot",
@@ -1986,7 +1961,7 @@ NS.RegisterNamedMob(69559, {
 -- === END: 69559 ===
 
 -- === ENTRY: 69998 ===
--- generated: 78a6fbd82eda
+-- generated: 7a136efaa829
 NS.RegisterNamedMob(69998, {
     name = "Goda",
     subtitle = "Dragon turtle",
@@ -2000,7 +1975,6 @@ NS.RegisterNamedMob(69998, {
         { "Status", "Killable" },
     },
     summary = [=[Goda is a dragon turtle located in Diremoor on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139178,
@@ -2065,7 +2039,7 @@ NS.RegisterNamedMob(69247, {
 -- === END: 69247 ===
 
 -- === ENTRY: 69347 ===
--- generated: 9eaa4e24f083
+-- generated: 6b77643be4c6
 NS.RegisterNamedMob(69347, {
     name = "Incomplete Drakkari Colossus",
     subtitle = "Drakkari golem · Drakkari tribe",
@@ -2082,7 +2056,6 @@ NS.RegisterNamedMob(69347, {
     summary = [=[
         Incomplete Drakkari Colossus is a troll golem found in the Lightning Vein Mine on the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Death Stare",
@@ -2144,7 +2117,7 @@ NS.RegisterNamedMob(69347, {
 -- === END: 69347 ===
 
 -- === ENTRY: 69800 ===
--- generated: a12df449999f
+-- generated: 8f5bdafe49b3
 NS.RegisterNamedMob(69800, {
     name = "Haqin of the Hundred Spears",
     subtitle = "Mogu · Mogu empire",
@@ -2161,7 +2134,6 @@ NS.RegisterNamedMob(69800, {
     summary = [=[
         Haqin of the Hundred Spears is a mogu spirit whose tomb marker can be found at the southeastern end of the Court of Bones on the Isle of Thunder. Using the Incantation of Haqin, which is a rare drop off of any mob on the Isle of Thunder, Haqin can be summoned from beyond the grave. This is a requirement of the Isle of Thunder quest achievements The Mogu Below-gu and These Mogu Have Gotta Go-gu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brutal Strike",
@@ -2242,7 +2214,7 @@ NS.RegisterNamedMob(69234, {
 -- === END: 69234 ===
 
 -- === ENTRY: 69350 ===
--- generated: dd2312025011
+-- generated: 265738974e9a
 NS.RegisterNamedMob(69350, {
     name = "Ghost Devilsaur Stampede",
     subtitle = "Devilsaur",
@@ -2258,7 +2230,6 @@ NS.RegisterNamedMob(69350, {
     summary = [=[
         The Ghost Devilsaur Stampede is summoned as part of the Echo of Kros encounter at Ihgaluk Crag on the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ghost Devilsaur Stampede",
@@ -2301,7 +2272,7 @@ NS.RegisterNamedMob(69242, {
 -- === END: 69242 ===
 
 -- === ENTRY: 69483 ===
--- generated: aa38c414f903
+-- generated: 75502234a084
 NS.RegisterNamedMob(69483, {
     name = "Hu'seng the Gatekeeper",
     subtitle = "Terracotta warrior",
@@ -2317,7 +2288,6 @@ NS.RegisterNamedMob(69483, {
     summary = [=[
         Hu'seng the Gatekeeper is a terracotta warrior found at the Stormsea Landing on the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Empower Axe",
@@ -2373,7 +2343,7 @@ NS.RegisterNamedMob(69483, {
 -- === END: 69483 ===
 
 -- === ENTRY: 70176 ===
--- generated: bb8b80721c42
+-- generated: c6ad4085b663
 NS.RegisterNamedMob(70176, {
     name = "Horgak the Enslaver",
     subtitle = "Mogu",
@@ -2389,7 +2359,6 @@ NS.RegisterNamedMob(70176, {
     summary = [=[
         Horgak the Enslaver is a mogu leader found in the central tower in the Diremoor on the Isle of Thunder that plans to mount attacks against the Kirin Tor Offensive and the Sunreaver Onslaught.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Thermodynamics",
@@ -2468,7 +2437,7 @@ NS.RegisterNamedMob(69142, {
 -- === END: 69142 ===
 
 -- === ENTRY: 69384 ===
--- generated: b3c83a8aa6a3
+-- generated: 0b9be91621e7
 NS.RegisterNamedMob(69384, {
     name = "Luminescent Crawler",
     subtitle = "Deepsea crab",
@@ -2482,7 +2451,6 @@ NS.RegisterNamedMob(69384, {
         { "Status", "Killable" },
     },
     summary = [=[Luminescent Crawlers are deepsea crabs found on all of the beaches of the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50245,
@@ -2496,7 +2464,7 @@ NS.RegisterNamedMob(69384, {
 -- === END: 69384 ===
 
 -- === ENTRY: 69183 ===
--- generated: 727b9423e4aa
+-- generated: 0ffb25edf626
 NS.RegisterNamedMob(69183, {
     name = "Maturing Raptor",
     subtitle = "Raptor",
@@ -2510,7 +2478,6 @@ NS.RegisterNamedMob(69183, {
         { "Status", "Killable" },
     },
     summary = [=[Maturing Raptors are raptors found at the Beast Pens on Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140396,
@@ -2605,7 +2572,7 @@ NS.RegisterNamedMob(69633, {
 -- === END: 69633 ===
 
 -- === ENTRY: 69996 ===
--- generated: 68b215932e68
+-- generated: 8b4f3faa12f2
 NS.RegisterNamedMob(69996, {
     name = "Ku'lai the Skyclaw",
     subtitle = "Zandalari troll",
@@ -2619,7 +2586,6 @@ NS.RegisterNamedMob(69996, {
         { "Status", "Killable" },
     },
     summary = [=[Ku'lai the Skyclaw is a Zandalari troll located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spirit Bond",
@@ -2661,7 +2627,7 @@ NS.RegisterNamedMob(69996, {
 -- === END: 69996 ===
 
 -- === ENTRY: 69193 ===
--- generated: f9c0110f8c02
+-- generated: ac97abf62498
 NS.RegisterNamedMob(69193, {
     name = "Loa-Infused Bloodhorn",
     subtitle = "Direhorn",
@@ -2675,7 +2641,6 @@ NS.RegisterNamedMob(69193, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Infused Bloodhorns are direhorns located in the Beast Pens on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Loa of Constitution",
@@ -2708,7 +2673,7 @@ NS.RegisterNamedMob(69193, {
 -- === END: 69193 ===
 
 -- === ENTRY: 69306 ===
--- generated: c5b4fab7f205
+-- generated: 72a5c6c6b12e
 NS.RegisterNamedMob(69306, {
     name = "Loa-Infused Bladetalon",
     subtitle = "Raptor",
@@ -2722,7 +2687,6 @@ NS.RegisterNamedMob(69306, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Infused Bladetalons are level 90 raptors found at the Beast Pens on Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Loa of Ferocity",
@@ -2745,7 +2709,7 @@ NS.RegisterNamedMob(69306, {
 -- === END: 69306 ===
 
 -- === ENTRY: 69302 ===
--- generated: bea556c650e3
+-- generated: 2fc10115c248
 NS.RegisterNamedMob(69302, {
     name = "Loa Speaker (Isle of Thunder)",
     subtitle = "Zandalari troll",
@@ -2761,7 +2725,6 @@ NS.RegisterNamedMob(69302, {
     summary = [=[
         Loa Speakers are Zandalari trolls found in the Beast Pens on the Isle of Thunder. They are handling a Loa-Infused Bladetalon, a Loa-Infused Bloodhorn, or three Loa-Infused Compies. Some of them ride the bladetalons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Healing Touch",
@@ -2790,7 +2753,7 @@ NS.RegisterNamedMob(69302, {
 -- === END: 69302 ===
 
 -- === ENTRY: 69286 ===
--- generated: 3739abbc3a9f
+-- generated: 1b22e0d8b26c
 NS.RegisterNamedMob(69286, {
     name = "Master Caller",
     subtitle = "Zandalari troll",
@@ -2806,7 +2769,6 @@ NS.RegisterNamedMob(69286, {
     summary = [=[
         Master Callers are Zandalari trolls found surrounding the Defiant Devilsaur and the Defiant Direhorn at the Beast Pens on the Isle of Thunder. If no callers are alive, the defiant beast will break free and wreak havoc on the trolls in camp!
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140411,
@@ -2854,7 +2816,7 @@ NS.RegisterNamedMob(69286, {
 -- === END: 69286 ===
 
 -- === ENTRY: 69907 ===
--- generated: f0f52c56e1e3
+-- generated: d7be9f7cbab4
 NS.RegisterNamedMob(69907, {
     name = "Kroshik",
     subtitle = "Devilsaur · Skumblade tribe",
@@ -2874,7 +2836,6 @@ NS.RegisterNamedMob(69907, {
 
         By the time of the war in Draenor, Hemet Nesingwary had somehow tamed Kroshik, and he could be summoned with Nesingwary's Lost Horn on Ashran.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14099,
@@ -2888,7 +2849,7 @@ NS.RegisterNamedMob(69907, {
 -- === END: 69907 ===
 
 -- === ENTRY: 69274 ===
--- generated: f6ffaf673ae5
+-- generated: 8b191a66ca38
 NS.RegisterNamedMob(69274, {
     name = "Lu-Shero",
     subtitle = "Mogu",
@@ -2902,7 +2863,6 @@ NS.RegisterNamedMob(69274, {
         { "Status", "Killable" },
     },
     summary = [=[Lu-Shero is a mogu located in Swollen Vault at Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 112930,
@@ -2926,7 +2886,7 @@ NS.RegisterNamedMob(69274, {
 -- === END: 69274 ===
 
 -- === ENTRY: 69339 ===
--- generated: 3502d7c774cb
+-- generated: a8d2501a8834
 NS.RegisterNamedMob(69339, {
     name = "Electromancer Ju'le",
     subtitle = "Mogu",
@@ -2940,7 +2900,6 @@ NS.RegisterNamedMob(69339, {
         { "Status", "Killable" },
     },
     summary = [=[Electromancer Ju'le is a mogu located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Lightning",
@@ -2994,7 +2953,7 @@ NS.RegisterNamedMob(69339, {
 -- === END: 69339 ===
 
 -- === ENTRY: 69474 ===
--- generated: 1b3f65feb45b
+-- generated: 4a958b5415e0
 NS.RegisterNamedMob(69474, {
     name = "Kresh the Ripper",
     subtitle = "Dire troll",
@@ -3010,7 +2969,6 @@ NS.RegisterNamedMob(69474, {
     summary = [=[
         Kresh the Ripper is a Zandalari dire troll found in Zeb'tula. He is fought by a Horde adventurer and Scout Captain Elsia during the scenario to set up the Dawnseeker Promontory.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140079,
@@ -3024,7 +2982,7 @@ NS.RegisterNamedMob(69474, {
 -- === END: 69474 ===
 
 -- === ENTRY: 69461 ===
--- generated: f4979713e79e
+-- generated: 26a9c0959eb9
 NS.RegisterNamedMob(69461, {
     name = "Itoka",
     subtitle = "Mogu",
@@ -3038,7 +2996,6 @@ NS.RegisterNamedMob(69461, {
         { "Status", "Killable" },
     },
     summary = [=[Itoka is a mogu found at the Thunder Forges on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Surge",
@@ -3103,7 +3060,7 @@ NS.RegisterNamedMob(69461, {
 -- === END: 69461 ===
 
 -- === ENTRY: 69665 ===
--- generated: d8972e5b2ceb
+-- generated: bfa93ae561bd
 NS.RegisterNamedMob(69665, {
     name = "Arcweaver Jor'guva",
     subtitle = "Zandalari troll",
@@ -3117,7 +3074,6 @@ NS.RegisterNamedMob(69665, {
         { "Status", "Killable" },
     },
     summary = [=[Arcweaver Jor'guva is a Zandalari troll located in Diremoor on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139914,
@@ -3223,7 +3179,7 @@ NS.RegisterNamedMob(69354, {
 -- === END: 69354 ===
 
 -- === ENTRY: 69311 ===
--- generated: 75e5c537c873
+-- generated: 69783a0a1bfe
 NS.RegisterNamedMob(69311, {
     name = "Loa-Infused Saurid",
     subtitle = "Saurid",
@@ -3237,7 +3193,6 @@ NS.RegisterNamedMob(69311, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Infused Saurid are saurid located in the Beast Pens on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136988,
@@ -3267,7 +3222,7 @@ NS.RegisterNamedMob(69311, {
 -- === END: 69311 ===
 
 -- === ENTRY: 70002 ===
--- generated: 610459c7f317
+-- generated: d01f3e35b3ec
 NS.RegisterNamedMob(70002, {
     name = "Lu-Ban",
     subtitle = "Mogu",
@@ -3281,7 +3236,6 @@ NS.RegisterNamedMob(70002, {
         { "Status", "Killable" },
     },
     summary = [=[Lu-Ban is a mogu located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Storm Bolt",
@@ -3314,7 +3268,7 @@ NS.RegisterNamedMob(70002, {
 -- === END: 70002 ===
 
 -- === ENTRY: 69250 ===
--- generated: 153806b79bae
+-- generated: 50d4c22331b9
 NS.RegisterNamedMob(69250, {
     name = "Kaida the Bloodletter",
     subtitle = "Mogu",
@@ -3328,7 +3282,6 @@ NS.RegisterNamedMob(69250, {
         { "Status", "Killable" },
     },
     summary = [=[Kaida the Bloodletter is a mogu located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodstorm",
@@ -3372,7 +3325,7 @@ NS.RegisterNamedMob(69250, {
 -- === END: 69250 ===
 
 -- === ENTRY: 69538 ===
--- generated: 6b33f519f14a
+-- generated: 3438386c6202
 NS.RegisterNamedMob(69538, {
     name = "Arcanital Mara'kah",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -3389,7 +3342,6 @@ NS.RegisterNamedMob(69538, {
     summary = [=[
         Arcanital Mara'kah is the apparent leader of the Zandalari trolls at Shaol'mara. He is fought by an Alliance adventurer and Vereesa Windrunner during the scenario to set up the Violet Rise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcanital's Spark",
@@ -3456,7 +3408,7 @@ NS.RegisterNamedMob(69331, {
 -- === END: 69331 ===
 
 -- === ENTRY: 69326 ===
--- generated: cd81337c11cb
+-- generated: 4ca5439fba79
 NS.RegisterNamedMob(69326, {
     name = "Metal Lord Mono-Han",
     subtitle = "Mogu",
@@ -3470,7 +3422,6 @@ NS.RegisterNamedMob(69326, {
         { "Status", "Killable" },
     },
     summary = [=[Metal Lord Mono-Han is a mogu located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Toss Energized Metal",
@@ -3519,7 +3470,7 @@ NS.RegisterNamedMob(69326, {
 -- === END: 69326 ===
 
 -- === ENTRY: 69570 ===
--- generated: 4fc7fec27e7b
+-- generated: 4418b463748a
 NS.RegisterNamedMob(69570, {
     name = "Priest of the Hawk",
     subtitle = "Zandalari troll",
@@ -3537,7 +3488,6 @@ NS.RegisterNamedMob(69570, {
 
         He is channeling at Guardian Tak'u alongside a Priest of the Serpent, Priest of the Hydra, and a Priest of the Direhorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 137293,
@@ -3566,7 +3516,7 @@ NS.RegisterNamedMob(69570, {
 -- === END: 69570 ===
 
 -- === ENTRY: 69749 ===
--- generated: 5c0f7043ad0e
+-- generated: 50bd4a19378e
 NS.RegisterNamedMob(69749, {
     name = "Qi'nor",
     subtitle = "Mogu",
@@ -3580,7 +3530,6 @@ NS.RegisterNamedMob(69749, {
         { "Status", "Killable" },
     },
     summary = [=[Qi'nor is a mogu located in Lightning Vein Mine in Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Bolt",
@@ -3634,7 +3583,7 @@ NS.RegisterNamedMob(69749, {
 -- === END: 69749 ===
 
 -- === ENTRY: 69510 ===
--- generated: 1fbff79a376b
+-- generated: 123f15fccb92
 NS.RegisterNamedMob(69510, {
     name = "Palace Gatekeeper",
     subtitle = "Terracotta warrior",
@@ -3650,7 +3599,6 @@ NS.RegisterNamedMob(69510, {
     summary = [=[
         The Palace Gatekeepers are a pair of terracotta warriors located on the Isle of Thunder during the Fall of Shan Bu scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139280,
@@ -3678,7 +3626,7 @@ NS.RegisterNamedMob(69510, {
 -- === END: 69510 ===
 
 -- === ENTRY: 69099 ===
--- generated: 3dc0c8070b8b
+-- generated: 17b66d9ec187
 NS.RegisterNamedMob(69099, {
     name = "Nalak",
     subtitle = "Cloud serpent",
@@ -3696,7 +3644,6 @@ NS.RegisterNamedMob(69099, {
 
         Nalak initially needed to be unlocked per realm; once a realm's players completed the The Fall of Shan Bu portion of the Isle of Thunder storyline, he would appear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Nova",
@@ -3804,7 +3751,7 @@ NS.RegisterNamedMob(70494, {
 -- === END: 70494 ===
 
 -- === ENTRY: 69532 ===
--- generated: 584409d0e7f9
+-- generated: 93a9a535ca4e
 NS.RegisterNamedMob(69532, {
     name = "Beastcaller Pakutesh",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -3819,7 +3766,6 @@ NS.RegisterNamedMob(69532, {
         { "Status", "Killable" },
     },
     summary = [=[Beastcaller Pakutesh is a Zandalari troll found in Shaol'mara on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Axe",
@@ -3847,7 +3793,7 @@ NS.RegisterNamedMob(69532, {
 -- === END: 69532 ===
 
 -- === ENTRY: 69256 ===
--- generated: a164feaad137
+-- generated: 806dccbe2414
 NS.RegisterNamedMob(69256, {
     name = "Spiritbinder Pa'chek",
     subtitle = "Zandalari troll",
@@ -3861,7 +3807,6 @@ NS.RegisterNamedMob(69256, {
         { "Status", "Killable" },
     },
     summary = [=[Spiritbinder Pa'chek is a Zandalari troll located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Sear",
@@ -3895,7 +3840,7 @@ NS.RegisterNamedMob(69256, {
 -- === END: 69256 ===
 
 -- === ENTRY: 62448 ===
--- generated: 255e5f1701cb
+-- generated: f40262e9b0ad
 NS.RegisterNamedMob(62448, {
     name = "Onyx Stormclaw",
     subtitle = "Cloud serpent · Shan'ze clan",
@@ -3913,7 +3858,6 @@ NS.RegisterNamedMob(62448, {
     summary = [=[
         Onyx Stormclaws are cloud serpent companions of Shan'ze Serpentbinders at Shan'ze Dao in Townlong Steppes. They are also summoned by Shan Bu on the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122086,
@@ -3938,7 +3882,7 @@ NS.RegisterNamedMob(62448, {
 -- === END: 62448 ===
 
 -- === ENTRY: 69436 ===
--- generated: eed7de24091d
+-- generated: 8cb7f2896e09
 NS.RegisterNamedMob(69436, {
     name = "Possessed Blood",
     subtitle = "Ooze",
@@ -3954,7 +3898,6 @@ NS.RegisterNamedMob(69436, {
     summary = [=[
         Possessed Bloods are oozelings found at the Thunder Forges on the Isle of Thunder as part of the Fleshcrafter Hoku encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 137174,
@@ -3977,7 +3920,7 @@ NS.RegisterNamedMob(69436, {
 -- === END: 69436 ===
 
 -- === ENTRY: 69568 ===
--- generated: 0843b7c50c4e
+-- generated: 10a7d4147385
 NS.RegisterNamedMob(69568, {
     name = "Priest of the Hydra",
     subtitle = "Zandalari troll",
@@ -3993,7 +3936,6 @@ NS.RegisterNamedMob(69568, {
     summary = [=[
         The Priest of the Hydra is a Zandalari troll located at Conqueror's Terrace on the Isle of Thunder. He is channeling at Guardian Tak'u alongside a Priest of the Serpent, Priest of the Direhorn, and a Priest of the Hawk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 137292,
@@ -4022,7 +3964,7 @@ NS.RegisterNamedMob(69568, {
 -- === END: 69568 ===
 
 -- === ENTRY: 69569 ===
--- generated: 19bedf893efd
+-- generated: 60bdf003a504
 NS.RegisterNamedMob(69569, {
     name = "Priest of the Direhorn",
     subtitle = "Zandalari troll",
@@ -4038,7 +3980,6 @@ NS.RegisterNamedMob(69569, {
     summary = [=[
         The Priest of the Direhorn is a Zandalari troll found at Conqueror's Terrace on the Isle of Thunder. They are channeling at Guardian Tak'u alongside a Priest of the Serpent, Priest of the Hydra, and a Priest of the Hawk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 137291,
@@ -4067,7 +4008,7 @@ NS.RegisterNamedMob(69569, {
 -- === END: 69569 ===
 
 -- === ENTRY: 69406 ===
--- generated: 2c62af5783a5
+-- generated: a8889b9dd181
 NS.RegisterNamedMob(69406, {
     name = "Mighty Devilsaur",
     subtitle = "Devilsaur",
@@ -4084,7 +4025,6 @@ NS.RegisterNamedMob(69406, {
     summary = [=[
         The Mighty Devilsaur paths from to along the northern part of the loop road in the Diremoor of central Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Vile Spit",
@@ -4129,7 +4069,7 @@ NS.RegisterNamedMob(69406, {
 -- === END: 69406 ===
 
 -- === ENTRY: 69663 ===
--- generated: 00bc364f0188
+-- generated: c0576e467398
 NS.RegisterNamedMob(69663, {
     name = "Nurkala",
     subtitle = "Zandalari troll",
@@ -4145,7 +4085,6 @@ NS.RegisterNamedMob(69663, {
     summary = [=[
         Nurkala is the war leader of a war party consisting of Zandalari Firespear, Zandalari Frostspear, Zandalari Prophet, and Zandalari Fleshrender.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Thrust",
@@ -4184,7 +4123,7 @@ NS.RegisterNamedMob(69663, {
 -- === END: 69663 ===
 
 -- === ENTRY: 69997 ===
--- generated: 1f6eb95a3296
+-- generated: c7e1387d2f3f
 NS.RegisterNamedMob(69997, {
     name = "Progenitus",
     subtitle = "Saurok · Skumblade tribe",
@@ -4199,7 +4138,6 @@ NS.RegisterNamedMob(69997, {
         { "Status", "Killable" },
     },
     summary = [=[Progenitus is a rare elite saurok located in Ihgaluk Crag on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139144,
@@ -4237,7 +4175,7 @@ NS.RegisterNamedMob(69997, {
 -- === END: 69997 ===
 
 -- === ENTRY: 69567 ===
--- generated: 3aeef9c8a8d6
+-- generated: 08b9b83cccf0
 NS.RegisterNamedMob(69567, {
     name = "Priest of the Serpent",
     subtitle = "Zandalari troll",
@@ -4255,7 +4193,6 @@ NS.RegisterNamedMob(69567, {
 
         He is channeling at Guardian Tak'u alongside a Priest of the Hydra, Priest of the Direhorn, and Priest of the Hawk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 137290,
@@ -4284,7 +4221,7 @@ NS.RegisterNamedMob(69567, {
 -- === END: 69567 ===
 
 -- === ENTRY: 70003 ===
--- generated: 3980ed891aab
+-- generated: c3fb96d10e85
 NS.RegisterNamedMob(70003, {
     name = "Molthor",
     subtitle = "Zandalari troll · Zandalar Tribe",
@@ -4302,7 +4239,6 @@ NS.RegisterNamedMob(70003, {
     summary = [=[
         Molthor is a Zandalari troll found in the Swollen Vault on the Isle of Thunder. He becomes accessible after access to Stormsea Landing is gained.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138050,
@@ -4385,7 +4321,7 @@ NS.RegisterNamedMob(70003, {
 -- === END: 70003 ===
 
 -- === ENTRY: 69664 ===
--- generated: 1e5eaa30e603
+-- generated: f232c26ffd60
 NS.RegisterNamedMob(69664, {
     name = "Mumta",
     subtitle = "Mogu",
@@ -4401,7 +4337,6 @@ NS.RegisterNamedMob(69664, {
     summary = [=[
         Mumta, the thief of souls, can be found atop the Hall of the Grand Imperion, the southern building of the Court of Bones on the southwestern side of the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139010,
@@ -4485,7 +4420,7 @@ NS.RegisterNamedMob(70039, {
 -- === END: 70039 ===
 
 -- === ENTRY: 69235 ===
--- generated: e1dc673bfe02
+-- generated: 4f58ef6dbe3e
 NS.RegisterNamedMob(69235, {
     name = "Shan'ze Gravekeeper",
     subtitle = "Mogu · Shan'ze",
@@ -4502,7 +4437,6 @@ NS.RegisterNamedMob(69235, {
     summary = [=[
         Shan'ze Gravekeepers are mogu of the Shan'ze clan located in the Court of Bones on the Isle of Thunder. Grand Magister Rommath of the Horde and Narasi Snowdawn of the Alliance want them eliminated in order for their respective factions to gain foothold on the strategic position that the Mogu currently roam.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11971,
@@ -4541,7 +4475,7 @@ NS.RegisterNamedMob(69235, {
 -- === END: 69235 ===
 
 -- === ENTRY: 70048 ===
--- generated: 056dc1f60581
+-- generated: 69fbbb9f22b9
 NS.RegisterNamedMob(70048, {
     name = "Sha Beast",
     subtitle = "Sha",
@@ -4556,7 +4490,6 @@ NS.RegisterNamedMob(70048, {
         { "Status", "Killable" },
     },
     summary = [=[Sha Beasts are sha located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138956,
@@ -4570,7 +4503,7 @@ NS.RegisterNamedMob(70048, {
 -- === END: 70048 ===
 
 -- === ENTRY: 70069 ===
--- generated: aaa0315cd63c
+-- generated: 5d30aaf59f8f
 NS.RegisterNamedMob(70069, {
     name = "Shan'ze Animator",
     subtitle = "Mogu · Shan'ze",
@@ -4587,7 +4520,6 @@ NS.RegisterNamedMob(70069, {
     summary = [=[
         Shan'ze Animators are mogu located in Diremoor on the Isle of Thunder. They are seen animating Animated Warriors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140278,
@@ -4621,7 +4553,7 @@ NS.RegisterNamedMob(70069, {
 -- === END: 70069 ===
 
 -- === ENTRY: 69824 ===
--- generated: e3892151689a
+-- generated: 2312bfbe6963
 NS.RegisterNamedMob(69824, {
     name = "Shan'ze Pyromancer",
     subtitle = "Mogu · Shan'ze",
@@ -4636,7 +4568,6 @@ NS.RegisterNamedMob(69824, {
         { "Status", "Killable" },
     },
     summary = [=[Shan'ze Pyromancer are mogu located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -4716,7 +4647,7 @@ NS.RegisterNamedMob(69454, {
 -- === END: 69454 ===
 
 -- === ENTRY: 69237 ===
--- generated: 0e35325b5a90
+-- generated: 375663bef23f
 NS.RegisterNamedMob(69237, {
     name = "Risen Ancestor",
     subtitle = "Mogu",
@@ -4731,7 +4662,6 @@ NS.RegisterNamedMob(69237, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Ancestors are mogu ghosts located in the Court of Bones on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Lance",
@@ -4832,7 +4762,7 @@ NS.RegisterNamedMob(69431, {
 -- === END: 69431 ===
 
 -- === ENTRY: 69216 ===
--- generated: 552059be5f90
+-- generated: 50120fbc75d0
 NS.RegisterNamedMob(69216, {
     name = "Shan'ze Electrocutioner",
     subtitle = "Mogu · Shan'ze",
@@ -4848,7 +4778,6 @@ NS.RegisterNamedMob(69216, {
         { "Status", "Killable" },
     },
     summary = [=[Shan'ze Electrocutioner is a mogu located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Lightning",
@@ -4883,7 +4812,7 @@ NS.RegisterNamedMob(69216, {
 -- === END: 69216 ===
 
 -- === ENTRY: 70530 ===
--- generated: 3e38c473ccda
+-- generated: 9920576760dd
 NS.RegisterNamedMob(70530, {
     name = "Ra'sha",
     subtitle = "Zandalari troll",
@@ -4899,7 +4828,6 @@ NS.RegisterNamedMob(70530, {
     summary = [=[
         Ra'sha is a Zandalari troll located at Za'Tual boneyard on the Isle of Thunder. He is a user of blood magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloody Strike",
@@ -4958,7 +4886,7 @@ NS.RegisterNamedMob(69827, {
 -- === END: 69827 ===
 
 -- === ENTRY: 69300 ===
--- generated: d19cc562843f
+-- generated: 2b181456babb
 NS.RegisterNamedMob(69300, {
     name = "Arcanital Ra'kul",
     subtitle = "Zandalari troll",
@@ -4973,7 +4901,6 @@ NS.RegisterNamedMob(69300, {
         { "Status", "Killable" },
     },
     summary = [=[Arcanital Ra'kul is a Zandalari troll found at the Conqueror's Terrace on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Explosion",
@@ -5025,7 +4952,7 @@ NS.RegisterNamedMob(69300, {
 -- === END: 69300 ===
 
 -- === ENTRY: 69251 ===
--- generated: 69cb427da204
+-- generated: 24d00d04f6c3
 NS.RegisterNamedMob(69251, {
     name = "Quivering Filth",
     subtitle = "Ooze",
@@ -5042,7 +4969,6 @@ NS.RegisterNamedMob(69251, {
     summary = [=[
         Quivering Filths are oozes made of mud, water, and 'additional' materials found in the Ihgaluk Crag of Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Filthy",
@@ -5070,7 +4996,7 @@ NS.RegisterNamedMob(69251, {
 -- === END: 69251 ===
 
 -- === ENTRY: 69999 ===
--- generated: 54c5157a430e
+-- generated: a144a159147d
 NS.RegisterNamedMob(69999, {
     name = "God-Hulk Ramuk",
     subtitle = "Dire troll",
@@ -5084,7 +5010,6 @@ NS.RegisterNamedMob(69999, {
         { "Status", "Killable" },
     },
     summary = [=[God-Hulk Ramuk is a dire troll located at Conqueror's Terrace on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139015,
@@ -5128,7 +5053,7 @@ NS.RegisterNamedMob(69999, {
 -- === END: 69999 ===
 
 -- === ENTRY: 69140 ===
--- generated: 9b56516b3712
+-- generated: 9389c2706e50
 NS.RegisterNamedMob(69140, {
     name = "Saurok Slave",
     subtitle = "Saurok",
@@ -5144,7 +5069,6 @@ NS.RegisterNamedMob(69140, {
     summary = [=[
         Saurok Slaves are workers enslaved by the Shan'ze Slavers. Keep the slave alive when the slaver dies and it will enrage and go friendly to players, turning on any nearby mogu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136510,
@@ -5162,7 +5086,7 @@ NS.RegisterNamedMob(69140, {
 -- === END: 69140 ===
 
 -- === ENTRY: 69506 ===
--- generated: dd43ffb03e4d
+-- generated: 87c0daed81f3
 NS.RegisterNamedMob(69506, {
     name = "Quilen Guardian (Isle of Thunder)",
     subtitle = "Quilen",
@@ -5178,7 +5102,6 @@ NS.RegisterNamedMob(69506, {
     summary = [=[
         Quilen Guardians are quilen that spawn at the Foot of Lei Shen on the Isle of Thunder during The Fall of Shan Bu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124112,
@@ -5202,7 +5125,7 @@ NS.RegisterNamedMob(69506, {
 -- === END: 69506 ===
 
 -- === ENTRY: 70534 ===
--- generated: 638b1d956af4
+-- generated: baa832c60757
 NS.RegisterNamedMob(70534, {
     name = "Skeletal Lasher",
     subtitle = "Skeletal raptor",
@@ -5221,7 +5144,6 @@ NS.RegisterNamedMob(70534, {
 
         One is found caged in the Grand Menagerie in Tazavesh, the Veiled Market.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140276,
@@ -5307,7 +5229,7 @@ NS.RegisterNamedMob(69403, {
 -- === END: 69403 ===
 
 -- === ENTRY: 69338 ===
--- generated: 8758f27db359
+-- generated: b4f76400991e
 NS.RegisterNamedMob(69338, {
     name = "Skumblade Brute",
     subtitle = "Saurok · Skumblade tribe",
@@ -5322,7 +5244,6 @@ NS.RegisterNamedMob(69338, {
         { "Status", "Killable" },
     },
     summary = [=[Skumblade Brutes are saurok located in Ihgaluk Crag on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Confidence of Kros",
@@ -5367,7 +5288,7 @@ NS.RegisterNamedMob(69338, {
 -- === END: 69338 ===
 
 -- === ENTRY: 70289 ===
--- generated: 6808fb6ba59d
+-- generated: ab13cc08814d
 NS.RegisterNamedMob(70289, {
     name = "Shaol'mara Raptor",
     subtitle = "Raptor · Zandalari Invaders",
@@ -5384,7 +5305,6 @@ NS.RegisterNamedMob(70289, {
     summary = [=[
         Shaol'mara Raptors are located in Shaol'mara on the Isle of Thunder. They are the pets of Shaol'mara Beastcallers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dust Cloud",
@@ -5504,7 +5424,7 @@ NS.RegisterNamedMob(69229, {
 -- === END: 69229 ===
 
 -- === ENTRY: 70290 ===
--- generated: e26f4872272e
+-- generated: 0cdcdc91f1b0
 NS.RegisterNamedMob(70290, {
     name = "Shaol'mara Spearanger",
     subtitle = "Zandalari troll",
@@ -5520,7 +5440,6 @@ NS.RegisterNamedMob(70290, {
     summary = [=[
         Shaol'mara Spearangers are Zandalari trolls located in Shaol'mara on the Isle of Thunder during The Assault on Shaol'mara scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140106,
@@ -5584,7 +5503,7 @@ NS.RegisterNamedMob(69227, {
 -- === END: 69227 ===
 
 -- === ENTRY: 69923 ===
--- generated: 946028d03c9b
+-- generated: 5ec03decd2fc
 NS.RegisterNamedMob(69923, {
     name = "Slavemaster Shiaxu",
     subtitle = "Mogu",
@@ -5600,7 +5519,6 @@ NS.RegisterNamedMob(69923, {
     summary = [=[
         Slavemaster Shiaxu is the final boss of To the Skies! He is found at the southern end of the Lightning Vein Mine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Capture",
@@ -5737,7 +5655,7 @@ NS.RegisterNamedMob(69236, {
 -- === END: 69236 ===
 
 -- === ENTRY: 70533 ===
--- generated: fe8b215f1932
+-- generated: 511e3f56621e
 NS.RegisterNamedMob(70533, {
     name = "Skeletal Lashling",
     subtitle = "skeletal raptor",
@@ -5751,7 +5669,6 @@ NS.RegisterNamedMob(70533, {
         { "Status", "Killable" },
     },
     summary = [=[]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rend",
@@ -5764,7 +5681,7 @@ NS.RegisterNamedMob(70533, {
 -- === END: 70533 ===
 
 -- === ENTRY: 70285 ===
--- generated: def488dfaca2
+-- generated: 3b4a8bf3b7f0
 NS.RegisterNamedMob(70285, {
     name = "Shaol'mara Beastcaller",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -5782,7 +5699,6 @@ NS.RegisterNamedMob(70285, {
     summary = [=[
         Shaol'mara Beastcallers are Zandalari trolls located in Shaol'mara on the Isle of Thunder. They are accompanied by two Shaol'mara Raptors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140110,
@@ -5803,7 +5719,7 @@ NS.RegisterNamedMob(70285, {
 -- === END: 70285 ===
 
 -- === ENTRY: 69210 ===
--- generated: d4e8dd7349e8
+-- generated: 354d628def4f
 NS.RegisterNamedMob(69210, {
     name = "Skumblade Fleshripper",
     subtitle = "Saurok · Skumblade tribe",
@@ -5818,7 +5734,6 @@ NS.RegisterNamedMob(69210, {
         { "Status", "Killable" },
     },
     summary = [=[Skumblade Fleshrippers are saurok located in Ihgaluk Crag on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80514,
@@ -5928,7 +5843,7 @@ NS.RegisterNamedMob(69264, {
 -- === END: 69264 ===
 
 -- === ENTRY: 70287 ===
--- generated: 132aca0db840
+-- generated: 01dd6f8c3f7a
 NS.RegisterNamedMob(70287, {
     name = "Shaol'mara Alchemist",
     subtitle = "Zandalari troll",
@@ -5942,7 +5857,6 @@ NS.RegisterNamedMob(70287, {
         { "Status", "Killable" },
     },
     summary = [=[Shaol'mara Alchemists are Zandalari trolls located on Shaol'mara on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15501,
@@ -5989,7 +5903,7 @@ NS.RegisterNamedMob(69833, {
 -- === END: 69833 ===
 
 -- === ENTRY: 70291 ===
--- generated: bb6dc67d5e9f
+-- generated: 5eb3fc326cb1
 NS.RegisterNamedMob(70291, {
     name = "Shaol'mara Stoneshield",
     subtitle = "Zandalari troll",
@@ -6005,7 +5919,6 @@ NS.RegisterNamedMob(70291, {
     summary = [=[
         Shaol'mara Stoneshields are Zandalari trolls located in Shaol'mara on the Isle of Thunder during The Assault on Shaol'mara scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140117,
@@ -6279,7 +6192,7 @@ NS.RegisterNamedMob(69819, {
 -- === END: 69819 ===
 
 -- === ENTRY: 69471 ===
--- generated: fc994d0a1e9f
+-- generated: e80a4992fc74
 NS.RegisterNamedMob(69471, {
     name = "Spirit of Warlord Teng",
     subtitle = "Mogu · Mogu empire",
@@ -6296,7 +6209,6 @@ NS.RegisterNamedMob(69471, {
     summary = [=[
         Spirit of Warlord Teng is a mogu ghost located Beneath Hall of the Grand Imperion on the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spirit Slash",
@@ -6363,7 +6275,7 @@ NS.RegisterNamedMob(70347, {
 -- === END: 70347 ===
 
 -- === ENTRY: 69336 ===
--- generated: 31c6d1c4fd80
+-- generated: ce39ee236e10
 NS.RegisterNamedMob(69336, {
     name = "Guardian Tak'u",
     subtitle = "Zandalari golem",
@@ -6379,7 +6291,6 @@ NS.RegisterNamedMob(69336, {
     summary = [=[
         Channeled by a Priest of the Serpent, Priest of the Hydra, Priest of the Direhorn, and a Priest of the Hawk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Strike",
@@ -6457,7 +6368,7 @@ NS.RegisterNamedMob(69336, {
 -- === END: 69336 ===
 
 -- === ENTRY: 69255 ===
--- generated: 622f294247e3
+-- generated: 6904d2332a4f
 NS.RegisterNamedMob(69255, {
     name = "Spiritbinder Tec'uat",
     subtitle = "Zandalari troll",
@@ -6471,7 +6382,6 @@ NS.RegisterNamedMob(69255, {
         { "Status", "Killable" },
     },
     summary = [=[Spiritbinder Tec'uat is a Zandalari troll located at Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91997,
@@ -6601,7 +6511,7 @@ NS.RegisterNamedMob("thundertail_flapper", {
 -- === END: thundertail_flapper ===
 
 -- === ENTRY: 69180 ===
--- generated: 8e81cffe3d06
+-- generated: be7cdcfdf622
 NS.RegisterNamedMob(69180, {
     name = "Tamed Bladetalon",
     subtitle = "Raptor",
@@ -6618,7 +6528,6 @@ NS.RegisterNamedMob(69180, {
     summary = [=[
         Tamed Bladetalons are raptors ridden by a Zandalari Beastlords in the Beast Pens on the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133076,
@@ -6693,7 +6602,7 @@ NS.RegisterNamedMob(69348, {
 -- === END: 69348 ===
 
 -- === ENTRY: 69335 ===
--- generated: 270f24844864
+-- generated: a8479f27d548
 NS.RegisterNamedMob(69335, {
     name = "Spirit-Bound Sentry",
     subtitle = "Zandalari golem",
@@ -6707,7 +6616,6 @@ NS.RegisterNamedMob(69335, {
         { "Status", "Killable" },
     },
     summary = [=[Spirit-Bound Sentries are Zandalari golems found at Conqueror's Terrace on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Thunderclap",
@@ -6785,7 +6693,7 @@ NS.RegisterNamedMob(67768, {
 -- === END: 67768 ===
 
 -- === ENTRY: 69281 ===
--- generated: 6e12cc0298d8
+-- generated: cddebfebce60
 NS.RegisterNamedMob(69281, {
     name = "Zandalari Arcanital (Isle of Thunder)",
     subtitle = "Zandalari troll",
@@ -6799,7 +6707,6 @@ NS.RegisterNamedMob(69281, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Arcanitals are Zandalari trolls located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 111271,
@@ -6878,7 +6785,7 @@ NS.RegisterNamedMob(69516, {
 -- === END: 69516 ===
 
 -- === ENTRY: 70074 ===
--- generated: d7a2c31cf002
+-- generated: 61e49a3eb0d2
 NS.RegisterNamedMob(70074, {
     name = "Forgemaster Vul'kon",
     subtitle = "Mogu · Shan'ze clan",
@@ -6894,7 +6801,6 @@ NS.RegisterNamedMob(70074, {
     summary = [=[
         Forgemaster Vul'kon appears inside a quest scenario that takes place in the Thunder Forges for the quest The Thunder Forge (quest). He is the boss of Stage 3.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15801,
@@ -6922,7 +6828,7 @@ NS.RegisterNamedMob(70074, {
 -- === END: 70074 ===
 
 -- === ENTRY: 69475 ===
--- generated: c1f994730363
+-- generated: 6dfc9ea2a884
 NS.RegisterNamedMob(69475, {
     name = "Arcanital Tula'chek",
     subtitle = "Zandalari troll",
@@ -6938,7 +6844,6 @@ NS.RegisterNamedMob(69475, {
     summary = [=[
         Arcanital Tula'chek is the apparent leader of the Zandalari trolls at Zeb'tula. He is fought by a Horde adventurer and Scout Captain Elsia during the scenario to set up the Dawnseeker Promontory.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140324,
@@ -6991,7 +6896,7 @@ NS.RegisterNamedMob(69207, {
 -- === END: 69207 ===
 
 -- === ENTRY: 69201 ===
--- generated: 6ef94e79f50c
+-- generated: 2516ed0de6db
 NS.RegisterNamedMob(69201, {
     name = "Beastcaller Tuk'wa",
     subtitle = "Zandalari troll",
@@ -7007,7 +6912,6 @@ NS.RegisterNamedMob(69201, {
     summary = [=[
         Beastcaller Tuk'wa is a Zandalari troll found at Stormsea Landing on the Isle of Thunder. He is standing next to Arcweaver Uzan on deck of the ship.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136597,
@@ -7049,7 +6953,7 @@ NS.RegisterNamedMob(69795, {
 -- === END: 69795 ===
 
 -- === ENTRY: 69552 ===
--- generated: 767d63ca2d43
+-- generated: df8cff0d408c
 NS.RegisterNamedMob(69552, {
     name = "Veteran Wingrider",
     subtitle = "Zandalari troll",
@@ -7065,7 +6969,6 @@ NS.RegisterNamedMob(69552, {
     summary = [=[
         Veteran Wingriders are Zandalari trolls found on the deck of the moored ship in the Stormsea Landing during Stage 3 of the Stormsea Landing scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129111,
@@ -7093,7 +6996,7 @@ NS.RegisterNamedMob(69552, {
 -- === END: 69552 ===
 
 -- === ENTRY: 69272 ===
--- generated: 51a931414fac
+-- generated: ca43f98a012e
 NS.RegisterNamedMob(69272, {
     name = "Arcweaver Uzan",
     subtitle = "Zandalari troll",
@@ -7109,7 +7012,6 @@ NS.RegisterNamedMob(69272, {
     summary = [=[
         Arcweaver Uzan is a Zandalari troll found at Stormsea Landing on the Isle of Thunder. He is standing next to Beastcaller Tuk'wa and Ripi on the deck of the ship.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79085,
@@ -7131,7 +7033,7 @@ NS.RegisterNamedMob(69272, {
 -- === END: 69272 ===
 
 -- === ENTRY: 69295 ===
--- generated: ba3bae64d67b
+-- generated: fd8ad6da13a6
 NS.RegisterNamedMob(69295, {
     name = "Zandalari Acolyte",
     subtitle = "Zandalari troll",
@@ -7145,7 +7047,6 @@ NS.RegisterNamedMob(69295, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Acolytes are Zandalari trolls located in Conqueror's Terrace on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140497,
@@ -7201,7 +7102,7 @@ NS.RegisterNamedMob(70558, {
 -- === END: 70558 ===
 
 -- === ENTRY: 69224 ===
--- generated: e39f7a3ff965
+-- generated: 05a5dc98c9e0
 NS.RegisterNamedMob(69224, {
     name = "Zandalari Arcweaver",
     subtitle = "Zandalari troll",
@@ -7218,7 +7119,6 @@ NS.RegisterNamedMob(69224, {
     summary = [=[
         Four Zandalari Arcweavers are seen channeling magic into Tormented Skyscreamers in Za'Tual on the Isle of Thunder. They are also in the Troves of the Thunder King.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13748,
@@ -7265,7 +7165,7 @@ NS.RegisterNamedMob(69224, {
 -- === END: 69224 ===
 
 -- === ENTRY: 70001 ===
--- generated: 360e9a1be158
+-- generated: 9e6046204e8e
 NS.RegisterNamedMob(70001, {
     name = "Backbreaker Uru",
     subtitle = "Mogu",
@@ -7279,7 +7179,6 @@ NS.RegisterNamedMob(70001, {
         { "Status", "Killable" },
     },
     summary = [=[Backbreaker Uru is a mogu located in the Lightning Vein Mine on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Break Spine",
@@ -7308,7 +7207,7 @@ NS.RegisterNamedMob(70001, {
 -- === END: 70001 ===
 
 -- === ENTRY: 69301 ===
--- generated: da9418448302
+-- generated: 166b530423f8
 NS.RegisterNamedMob(69301, {
     name = "Spiritbinder Tu'chek",
     subtitle = "Zandalari troll",
@@ -7322,7 +7221,6 @@ NS.RegisterNamedMob(69301, {
         { "Status", "Killable" },
     },
     summary = [=[Spiritbinder Tu'chek is a Zandalari troll located at Conqueror's Terrace on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140481,
@@ -7354,7 +7252,7 @@ NS.RegisterNamedMob(69301, {
 -- === END: 69301 ===
 
 -- === ENTRY: 69312 ===
--- generated: 203a29052ece
+-- generated: f0bba15abab1
 NS.RegisterNamedMob(69312, {
     name = "Zandalari Beast Handler",
     subtitle = "Zandalari troll",
@@ -7369,7 +7267,6 @@ NS.RegisterNamedMob(69312, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Beast Handlers are Zandalari trolls found at Stormsea Landing on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140389,
@@ -7422,7 +7319,7 @@ NS.RegisterNamedMob(69428, {
 -- === END: 69428 ===
 
 -- === ENTRY: zandalari_beastcaller ===
--- generated: 3f21e5b22ef1
+-- generated: 59c2afa08bee
 NS.RegisterNamedMob("zandalari_beastcaller", {
     name = "Zandalari Beastcaller",
     subtitle = "Zandalari troll",
@@ -7438,7 +7335,6 @@ NS.RegisterNamedMob("zandalari_beastcaller", {
     summary = [=[
         Zandalari Beastcallers are Zandalari trolls found in Za'Tual on the Isle of Thunder. They also appear during To the Skies!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136838,
@@ -7483,7 +7379,7 @@ NS.RegisterNamedMob("zandalari_beastcaller", {
 -- === END: zandalari_beastcaller ===
 
 -- === ENTRY: 69429 ===
--- generated: b6d6a7004fba
+-- generated: 44afb76c297c
 NS.RegisterNamedMob(69429, {
     name = "Venom Skitterer",
     subtitle = "Spider",
@@ -7499,7 +7395,6 @@ NS.RegisterNamedMob(69429, {
     summary = [=[
         Venom Skitterers are spiders found in groups of four at the Conqueror's Terrace on the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140441,
@@ -7517,7 +7412,7 @@ NS.RegisterNamedMob(69429, {
 -- === END: 69429 ===
 
 -- === ENTRY: 58071 ===
--- generated: 2060eca48609
+-- generated: cdb5430d3072
 NS.RegisterNamedMob(58071, {
     name = "Trained Saurid",
     subtitle = "Saurid",
@@ -7533,7 +7428,6 @@ NS.RegisterNamedMob(58071, {
     summary = [=[
         Trained Saurid are saurid found at the Beast Pens on Isle of Thunder. They spawn in groups of three-four.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136923,
@@ -7575,7 +7469,7 @@ NS.RegisterNamedMob(58071, {
 -- === END: 58071 ===
 
 -- === ENTRY: 70521 ===
--- generated: 00598c4306a4
+-- generated: 4eaaacdc72d2
 NS.RegisterNamedMob(70521, {
     name = "Zandalari Boneworker",
     subtitle = "Zandalari troll",
@@ -7589,7 +7483,6 @@ NS.RegisterNamedMob(70521, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Boneworkers are Zandalari trolls located at Za'Tual boneyard on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82625,
@@ -7623,7 +7516,7 @@ NS.RegisterNamedMob("zandalari_skyscreamer", {
 -- === END: zandalari_skyscreamer ===
 
 -- === ENTRY: 70511 ===
--- generated: 0e3e37bc2108
+-- generated: 78e38f1d15a3
 NS.RegisterNamedMob(70511, {
     name = "Zandalari Golem",
     subtitle = "Zandalari golem · Zandalari Invaders",
@@ -7638,7 +7531,6 @@ NS.RegisterNamedMob(70511, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Golems are Zandalari golems located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55633,
@@ -7705,7 +7597,7 @@ NS.RegisterNamedMob(69144, {
 -- === END: 69144 ===
 
 -- === ENTRY: 70420 ===
--- generated: 0549abb1372a
+-- generated: 828964825077
 NS.RegisterNamedMob(70420, {
     name = "Zandalari Prophet (Isle of Thunder)",
     subtitle = "Zandalari troll",
@@ -7719,7 +7611,6 @@ NS.RegisterNamedMob(70420, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Prophets are Zandalari trolls located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140375,
@@ -7733,7 +7624,7 @@ NS.RegisterNamedMob(70420, {
 -- === END: 70420 ===
 
 -- === ENTRY: 70419 ===
--- generated: db2d374c4166
+-- generated: d57b91c2dfdb
 NS.RegisterNamedMob(70419, {
     name = "Zandalari Frostspear",
     subtitle = "Zandalari troll",
@@ -7749,7 +7640,6 @@ NS.RegisterNamedMob(70419, {
     summary = [=[
         Zandalari Frostspears are Zandalari trolls found in Shadewood Thicket on the Isle of Thunder. They are part of the Nurkala encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140377,
@@ -7787,7 +7677,7 @@ NS.RegisterNamedMob(70123, {
 -- === END: 70123 ===
 
 -- === ENTRY: 69297 ===
--- generated: 6f03f3a262dc
+-- generated: a9231164ed95
 NS.RegisterNamedMob(69297, {
     name = "Zandalari Haruspex",
     subtitle = "Zandalari troll",
@@ -7801,7 +7691,6 @@ NS.RegisterNamedMob(69297, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Haruspex are Zandalari trolls located at the Conqueror's Terrace of the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140496,
@@ -7828,7 +7717,7 @@ NS.RegisterNamedMob(69297, {
 -- === END: 69297 ===
 
 -- === ENTRY: 70421 ===
--- generated: dcf622b804f1
+-- generated: a22dbc24aaa2
 NS.RegisterNamedMob(70421, {
     name = "Zandalari Firespear",
     subtitle = "Zandalari troll",
@@ -7844,7 +7733,6 @@ NS.RegisterNamedMob(70421, {
     summary = [=[
         Zandalari Firespears are Zandalari trolls located in Shadewood Thicket on the Isle of Thunder. They are part of the Nurkala encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140378,
@@ -7858,7 +7746,7 @@ NS.RegisterNamedMob(70421, {
 -- === END: 70421 ===
 
 -- === ENTRY: 70529 ===
--- generated: 1967facb0d71
+-- generated: c259ebcdc12d
 NS.RegisterNamedMob(70529, {
     name = "Zandalari Execution Guard",
     subtitle = "Zandalari troll",
@@ -7872,7 +7760,6 @@ NS.RegisterNamedMob(70529, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Execution Guards are Zandalari trolls located at Za'Tual boneyard on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -7888,7 +7775,7 @@ NS.RegisterNamedMob(70529, {
 -- === END: 70529 ===
 
 -- === ENTRY: 69294 ===
--- generated: 2c3680728695
+-- generated: 04b4ffd2eaa6
 NS.RegisterNamedMob(69294, {
     name = "Zandalari Bloodguard",
     subtitle = "Zandalari troll",
@@ -7902,7 +7789,6 @@ NS.RegisterNamedMob(69294, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Bloodguards are Zandalari trolls located at Conqueror's Terrace on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -7934,7 +7820,7 @@ NS.RegisterNamedMob(69294, {
 -- === END: 69294 ===
 
 -- === ENTRY: 69269 ===
--- generated: 438bc7a5cc1e
+-- generated: 5c62d4f9d431
 NS.RegisterNamedMob(69269, {
     name = "Zandalari Prospect",
     subtitle = "Zandalari troll",
@@ -7948,7 +7834,6 @@ NS.RegisterNamedMob(69269, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Prospects are Zandalari trolls located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82615,
@@ -7975,7 +7860,7 @@ NS.RegisterNamedMob(69269, {
 -- === END: 69269 ===
 
 -- === ENTRY: 69155 ===
--- generated: 93565ed5bd21
+-- generated: 78f258760778
 NS.RegisterNamedMob(69155, {
     name = "Zandalari Fetish-Binder",
     subtitle = "Zandalari troll",
@@ -7989,7 +7874,6 @@ NS.RegisterNamedMob(69155, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Fetish-Binders are Zandalari trolls located in the Beast Pens on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Lightning",
@@ -8035,7 +7919,7 @@ NS.RegisterNamedMob(69155, {
 -- === END: 69155 ===
 
 -- === ENTRY: 70118 ===
--- generated: a7ce28dc6474
+-- generated: c803051e9840
 NS.RegisterNamedMob(70118, {
     name = "Zandalari Conscript",
     subtitle = "Zandalari troll",
@@ -8050,7 +7934,6 @@ NS.RegisterNamedMob(70118, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Conscripts are Zandalari trolls located at Stormsea Landing on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140146,
@@ -8071,7 +7954,7 @@ NS.RegisterNamedMob(70118, {
 -- === END: 70118 ===
 
 -- === ENTRY: 69171 ===
--- generated: 5c250e1dd5b6
+-- generated: 8bb266ecf046
 NS.RegisterNamedMob(69171, {
     name = "Zandalari Jaguar Warrior",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -8086,7 +7969,6 @@ NS.RegisterNamedMob(69171, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Jaguar Warriors are Zandalari trolls found in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Zandalari Potion",
@@ -8180,7 +8062,7 @@ NS.RegisterNamedMob(69464, {
 -- === END: 69464 ===
 
 -- === ENTRY: 69154 ===
--- generated: b8f4413a9185
+-- generated: 70859aa205a4
 NS.RegisterNamedMob(69154, {
     name = "Zandalari Saurcaller",
     subtitle = "Zandalari troll",
@@ -8194,7 +8076,6 @@ NS.RegisterNamedMob(69154, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Saurcallers are Zandalari trolls located in the Beast Pens on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136838,
@@ -8236,7 +8117,7 @@ NS.RegisterNamedMob(69154, {
 -- === END: 69154 ===
 
 -- === ENTRY: zandalari_fleshrender ===
--- generated: 10a87d5b1aa0
+-- generated: afe10b599d05
 NS.RegisterNamedMob("zandalari_fleshrender", {
     name = "Zandalari Fleshrender",
     subtitle = "Devilsaur",
@@ -8252,7 +8133,6 @@ NS.RegisterNamedMob("zandalari_fleshrender", {
     summary = [=[
         Zandalari Fleshrenders are found in Shadewood Thicket on the Isle of Thunder. They are part of the Nurkala encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140276,
@@ -8266,7 +8146,7 @@ NS.RegisterNamedMob("zandalari_fleshrender", {
 -- === END: zandalari_fleshrender ===
 
 -- === ENTRY: 69405 ===
--- generated: 9c99ccf9f469
+-- generated: bc71cca5b41c
 NS.RegisterNamedMob(69405, {
     name = "Zandalari Colossus",
     subtitle = "Zandalari golem",
@@ -8280,7 +8160,6 @@ NS.RegisterNamedMob(69405, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Colossus is a Zandalari golem located in Diremoor on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Crack",
@@ -8331,7 +8210,7 @@ NS.RegisterNamedMob(69405, {
 -- === END: 69405 ===
 
 -- === ENTRY: 69524 ===
--- generated: 762a69f06bc4
+-- generated: 4115720b5772
 NS.RegisterNamedMob(69524, {
     name = "Zeb'tula Alchemist",
     subtitle = "Zandalari troll",
@@ -8345,7 +8224,6 @@ NS.RegisterNamedMob(69524, {
         { "Status", "Killable" },
     },
     summary = [=[Zeb'tula Alchemists are Zandalari trolls found in Shaol'mara on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140142,
@@ -8371,7 +8249,7 @@ NS.RegisterNamedMob(69524, {
 -- === END: 69524 ===
 
 -- === ENTRY: 69540 ===
--- generated: 981fb2e4d5ac
+-- generated: 0b4ccd8fdca5
 NS.RegisterNamedMob(69540, {
     name = "Zeb'tula Raptor",
     subtitle = "Raptor",
@@ -8387,7 +8265,6 @@ NS.RegisterNamedMob(69540, {
     summary = [=[
         Zeb'tula Raptors are raptors located in Shaol'mara on the Isle of Thunder. They are the pets of Zeb'tula Beastcallers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140102,
@@ -8405,7 +8282,7 @@ NS.RegisterNamedMob(69540, {
 -- === END: 69540 ===
 
 -- === ENTRY: 69136 ===
--- generated: d830de7df1cd
+-- generated: 17ee7185da1b
 NS.RegisterNamedMob(69136, {
     name = "Zandalari Speaker",
     subtitle = "Zandalari troll",
@@ -8419,7 +8296,6 @@ NS.RegisterNamedMob(69136, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Speakers are Zandalari trolls located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136374,
@@ -8463,7 +8339,7 @@ NS.RegisterNamedMob(69136, {
 -- === END: 69136 ===
 
 -- === ENTRY: 69826 ===
--- generated: c9794b1d0283
+-- generated: 006a551ce341
 NS.RegisterNamedMob(69826, {
     name = "Zandalari Striker",
     subtitle = "Zandalari troll",
@@ -8477,7 +8353,6 @@ NS.RegisterNamedMob(69826, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Strikers are Zandalari trolls located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140438,
@@ -8501,7 +8376,7 @@ NS.RegisterNamedMob(69826, {
 -- === END: 69826 ===
 
 -- === ENTRY: 69285 ===
--- generated: 712b924f1d76
+-- generated: 832ab93099f6
 NS.RegisterNamedMob(69285, {
     name = "Zandalari Spiritweaver",
     subtitle = "Zandalari troll",
@@ -8515,7 +8390,6 @@ NS.RegisterNamedMob(69285, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Spiritweavers are Zandalari trolls located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139413,
@@ -8556,7 +8430,7 @@ NS.RegisterNamedMob(69285, {
 -- === END: 69285 ===
 
 -- === ENTRY: 69225 ===
--- generated: d46f180c61ae
+-- generated: b8fe9d30e38a
 NS.RegisterNamedMob(69225, {
     name = "Zandalari Spiritbinder",
     subtitle = "Zandalari troll",
@@ -8570,7 +8444,6 @@ NS.RegisterNamedMob(69225, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Spiritbinders are Zandalari trolls located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91997,
@@ -8605,7 +8478,7 @@ NS.RegisterNamedMob(69225, {
 -- === END: 69225 ===
 
 -- === ENTRY: 69507 ===
--- generated: dcaf87fccb6e
+-- generated: 1f97a5a3e111
 NS.RegisterNamedMob(69507, {
     name = "Zeb'tula Beastcaller",
     subtitle = "Zandalari troll",
@@ -8621,7 +8494,6 @@ NS.RegisterNamedMob(69507, {
     summary = [=[
         Zeb'tula Beastcallers are Zandalari trolls located in Shaol'mara on the Isle of Thunder. They are accompanied by two Zeb'tula Raptor pets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140110,
@@ -8646,7 +8518,7 @@ NS.RegisterNamedMob(69507, {
 -- === END: 69507 ===
 
 -- === ENTRY: 69296 ===
--- generated: 31b45a52d2be
+-- generated: e34b2c464af6
 NS.RegisterNamedMob(69296, {
     name = "Zandalari Soultwister",
     subtitle = "Zandalari troll",
@@ -8660,7 +8532,6 @@ NS.RegisterNamedMob(69296, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Soultwisters are Zandalari trolls found in Conqueror's Terrace on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140497,
@@ -8689,7 +8560,7 @@ NS.RegisterNamedMob(69296, {
 -- === END: 69296 ===
 
 -- === ENTRY: 69223 ===
--- generated: ab9d2b763fe4
+-- generated: 4fd5543eb1b8
 NS.RegisterNamedMob(69223, {
     name = "Zandalari Stoneshield",
     subtitle = "Zandalari troll",
@@ -8704,7 +8575,6 @@ NS.RegisterNamedMob(69223, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Stoneshields are Zandalari trolls located in Za'Tual on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87395,
@@ -8749,7 +8619,7 @@ NS.RegisterNamedMob(69223, {
 -- === END: 69223 ===
 
 -- === ENTRY: 69298 ===
--- generated: bf675e9dca3b
+-- generated: 90b146367555
 NS.RegisterNamedMob(69298, {
     name = "Zandalari Spearanger",
     subtitle = "Zandalari troll · Zandalari tribe",
@@ -8764,7 +8634,6 @@ NS.RegisterNamedMob(69298, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Spearangers are Zandalari trolls located on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140106,
@@ -8798,7 +8667,7 @@ NS.RegisterNamedMob(69463, {
 -- === END: 69463 ===
 
 -- === ENTRY: 69666 ===
--- generated: 4a020075ffd7
+-- generated: f6f03106acdb
 NS.RegisterNamedMob(69666, {
     name = "Zur'chaka the Bonecrafter",
     subtitle = "Zandalari troll",
@@ -8814,7 +8683,6 @@ NS.RegisterNamedMob(69666, {
     summary = [=[
         Zur'chaka the Bonecrafter is a Zandalari troll located at the Za'Tual boneyard on the Isle of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140288,
@@ -8882,7 +8750,7 @@ NS.RegisterNamedMob(69666, {
 -- === END: 69666 ===
 
 -- === ENTRY: 69195 ===
--- generated: 17bb10cee74d
+-- generated: a277f09ec7cf
 NS.RegisterNamedMob(69195, {
     name = "Zandalari Spirit-Twister",
     subtitle = "Zandalari troll",
@@ -8897,7 +8765,6 @@ NS.RegisterNamedMob(69195, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Spirit-Twisters are Zandalari trolls located in Stormsea Landing on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136509,
@@ -8926,7 +8793,7 @@ NS.RegisterNamedMob(69195, {
 -- === END: 69195 ===
 
 -- === ENTRY: 69518 ===
--- generated: 28890ed043d2
+-- generated: 826bb8a45ce5
 NS.RegisterNamedMob(69518, {
     name = "Zeb'tula Spearanger",
     subtitle = "Zandalari troll",
@@ -8942,7 +8809,6 @@ NS.RegisterNamedMob(69518, {
     summary = [=[
         Zeb'tula Spearangers are Zandalari trolls located in Shaol'mara on the Isle of Thunder. They patrol in a group of three.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140106,
@@ -8964,7 +8830,7 @@ NS.RegisterNamedMob(69518, {
 -- === END: 69518 ===
 
 -- === ENTRY: 69517 ===
--- generated: 43d3e3c34f26
+-- generated: f876d89dfab2
 NS.RegisterNamedMob(69517, {
     name = "Zeb'tula Stoneshield",
     subtitle = "Zandalari troll",
@@ -8978,7 +8844,6 @@ NS.RegisterNamedMob(69517, {
         { "Status", "Killable" },
     },
     summary = [=[Zeb'tula Stoneshields are Zandalari trolls located in Shaol'mara on the Isle of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140117,

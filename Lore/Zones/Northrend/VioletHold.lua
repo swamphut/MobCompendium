@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 30663 ===
--- generated: ed04d103cf1e
+-- generated: 3ebced68bb83
 NS.RegisterNamedMob(30663, {
     name = "Azure Binder",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(30663, {
         { "Location", "Violet Hold, Dalaran" },
     },
     summary = [=[Azure Binders can be found in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Barrage",
@@ -39,7 +38,7 @@ NS.RegisterNamedMob(30663, {
 -- === END: 30663 ===
 
 -- === ENTRY: 31009 ===
--- generated: 5a2e1cea8459
+-- generated: c58c325f79e4
 NS.RegisterNamedMob(31009, {
     name = "Azure Spellbreaker",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -54,7 +53,6 @@ NS.RegisterNamedMob(31009, {
         { "Location", "Violet Hold, Dalaran" },
     },
     summary = [=[Azure Spellbreaker can be found in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Blast",
@@ -73,7 +71,7 @@ NS.RegisterNamedMob(31009, {
 -- === END: 31009 ===
 
 -- === ENTRY: 29313 ===
--- generated: 244086f22c34
+-- generated: 834f116888a8
 NS.RegisterNamedMob(29313, {
     name = "Ichoron",
     subtitle = "Water revenant",
@@ -89,7 +87,6 @@ NS.RegisterNamedMob(29313, {
     summary = [=[
         Ichoron is a water revenant boss located in Violet Hold. If released, she is one of the first two bosses in the instance. The releases are random, so it is possible that you will not fight her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Protective Bubble",
@@ -208,7 +205,7 @@ NS.RegisterNamedMob(29313, {
 -- === END: 29313 ===
 
 -- === ENTRY: 31134 ===
--- generated: 222cb9c4633f
+-- generated: e93de3f0ca8b
 NS.RegisterNamedMob(31134, {
     name = "Cyanigosa",
     subtitle = "Blue dragon · Blue dragonflight",
@@ -227,7 +224,6 @@ NS.RegisterNamedMob(31134, {
 
         She was a zealous follower and lieutenant of Malygos, who sent her to Dalaran as the commander of his invading forces. She broke into the Violet Hold and got close to releasing the prisoners, then fought to the death when she was caught. During the Nexus War, she and her Staff of Trickery were perhaps the greatest threat to Dalaran outside of Malygos. Muradin Bronzebeard described her as a cunning one, since she snuck into the prison disguised as an elf mage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Uncontrollable Energy",
@@ -321,7 +317,7 @@ NS.RegisterNamedMob(31134, {
 -- === END: 31134 ===
 
 -- === ENTRY: 29271 ===
--- generated: e8ecd55f4d5a
+-- generated: b9a40f067edc
 NS.RegisterNamedMob(29271, {
     name = "Ethereal Sphere",
     subtitle = "Spark",
@@ -335,7 +331,6 @@ NS.RegisterNamedMob(29271, {
         { "Location", "Violet Hold" },
     },
     summary = [=[Ethereal Spheres are sparks located in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59474,
@@ -349,7 +344,7 @@ NS.RegisterNamedMob(29271, {
 -- === END: 29271 ===
 
 -- === ENTRY: 32226 ===
--- generated: 4d6d4722a8da
+-- generated: d966e3c4acde
 NS.RegisterNamedMob(32226, {
     name = "Arakkoa Windwalker",
     subtitle = "Arakkoa",
@@ -363,7 +358,6 @@ NS.RegisterNamedMob(32226, {
         { "Status", "Killable" },
     },
     summary = [=[Arakkoa Windwalker is an arakkoa located in the Violet Hold replacing Erekem after wipes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32226,
@@ -377,7 +371,7 @@ NS.RegisterNamedMob(32226, {
 -- === END: 32226 ===
 
 -- === ENTRY: 29321 ===
--- generated: 22f71b2a1312
+-- generated: f0729066a94c
 NS.RegisterNamedMob(29321, {
     name = "Ichor Globule",
     subtitle = "Water elemental",
@@ -396,7 +390,6 @@ NS.RegisterNamedMob(29321, {
 
         When killed, a Globule will burst with a Splash, damaging nearby players and knocking them back.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59516,
@@ -432,7 +425,7 @@ NS.RegisterNamedMob(32231, {
 -- === END: 32231 ===
 
 -- === ENTRY: 29315 ===
--- generated: 18d493f757cc
+-- generated: 508aced2f26c
 NS.RegisterNamedMob(29315, {
     name = "Erekem",
     subtitle = "Arakkoa",
@@ -446,7 +439,6 @@ NS.RegisterNamedMob(29315, {
         { "Status", "Killable" },
     },
     summary = [=[Erekem is an arakkoa mini-boss located in the Violet Hold. His escape comes with two adds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Earth Shield",
@@ -542,7 +534,7 @@ NS.RegisterNamedMob(29315, {
 -- === END: 29315 ===
 
 -- === ENTRY: 32235 ===
--- generated: 1434fdefa94e
+-- generated: a35f8b7967d4
 NS.RegisterNamedMob(32235, {
     name = "Chaos Watcher",
     subtitle = "Observer",
@@ -557,7 +549,6 @@ NS.RegisterNamedMob(32235, {
     summary = [=[
         The Chaos Watcher spawns in place of Moragg during subsequent attempts if you wipe in The Violet Hold in Dalaran.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrosive Saliva",
@@ -578,7 +569,7 @@ NS.RegisterNamedMob(32235, {
 -- === END: 32235 ===
 
 -- === ENTRY: 30666 ===
--- generated: 3d6913adb512
+-- generated: 95735d18256b
 NS.RegisterNamedMob(30666, {
     name = "Azure Captain",
     subtitle = "Blue drakonid · Blue dragonflight",
@@ -593,7 +584,6 @@ NS.RegisterNamedMob(30666, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Captains are blue drakonid found in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -631,7 +621,7 @@ NS.RegisterNamedMob(30666, {
 -- === END: 30666 ===
 
 -- === ENTRY: 30668 ===
--- generated: bbd18955eaf4
+-- generated: b102342629eb
 NS.RegisterNamedMob(30668, {
     name = "Azure Raider",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -648,7 +638,6 @@ NS.RegisterNamedMob(30668, {
     summary = [=[
         Azure Raider are blue dragonspawn that can be found in the Violet Hold. They serve as part of Cyanigosa's retinue sent to liberate the prisoners.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52719,
@@ -677,7 +666,7 @@ NS.RegisterNamedMob(30668, {
 -- === END: 30668 ===
 
 -- === ENTRY: 30961 ===
--- generated: d41c32bcfb07
+-- generated: 19ee3b1144de
 NS.RegisterNamedMob(30961, {
     name = "Azure Invader",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -691,7 +680,6 @@ NS.RegisterNamedMob(30961, {
         { "Location", "Violet Hold, Dalaran" },
     },
     summary = [=[Azure Invader can be found in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brutal Strike",
@@ -710,7 +698,7 @@ NS.RegisterNamedMob(30961, {
 -- === END: 30961 ===
 
 -- === ENTRY: 32191 ===
--- generated: 3b12a62acc87
+-- generated: 43cd9b40eefc
 NS.RegisterNamedMob(32191, {
     name = "Azure Stalker",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -725,7 +713,6 @@ NS.RegisterNamedMob(32191, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Stalkers are blue dragonspawn found in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58471,
@@ -777,7 +764,7 @@ NS.RegisterNamedMob(32191, {
 -- === END: 32191 ===
 
 -- === ENTRY: 30667 ===
--- generated: 42d3d9f05194
+-- generated: 859e01c41b9a
 NS.RegisterNamedMob(30667, {
     name = "Azure Sorcerer",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -792,7 +779,6 @@ NS.RegisterNamedMob(30667, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Sorcerers are blue dragonspawn located in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60204,
@@ -829,7 +815,7 @@ NS.RegisterNamedMob(30667, {
 -- === END: 30667 ===
 
 -- === ENTRY: 30664 ===
--- generated: ed855623b32f
+-- generated: 1fd5568c0aff
 NS.RegisterNamedMob(30664, {
     name = "Azure Mage Slayer",
     subtitle = "Darkhound",
@@ -843,7 +829,6 @@ NS.RegisterNamedMob(30664, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Mage Slayers are darkhounds located in the .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58469,
@@ -879,7 +864,7 @@ NS.RegisterNamedMob(31079, {
 -- === END: 31079 ===
 
 -- === ENTRY: 29395 ===
--- generated: 04587417fa60
+-- generated: ab8deadce2eb
 NS.RegisterNamedMob(29395, {
     name = "Erekem Guard",
     subtitle = "Arakkoa",
@@ -893,7 +878,6 @@ NS.RegisterNamedMob(29395, {
         { "Status", "Killable" },
     },
     summary = [=[Erekem Guards are arakkoa summoned by Erekem in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39215,
@@ -919,7 +903,7 @@ NS.RegisterNamedMob(29395, {
 -- === END: 29395 ===
 
 -- === ENTRY: 32228 ===
--- generated: bf23f12362d0
+-- generated: b168171d93e5
 NS.RegisterNamedMob(32228, {
     name = "Arakkoa Talon Guard",
     subtitle = "Arakkoa",
@@ -935,7 +919,6 @@ NS.RegisterNamedMob(32228, {
     summary = [=[
         Arakkoa Talon Guards are arakkoa found in the Violet Hold replacing Erekem Guards after wipes. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39215,
@@ -961,7 +944,7 @@ NS.RegisterNamedMob(32228, {
 -- === END: 32228 ===
 
 -- === ENTRY: 29266 ===
--- generated: ac2babe1c521
+-- generated: c1fa4b97744d
 NS.RegisterNamedMob(29266, {
     name = "Xevozz",
     subtitle = "Ethereal",
@@ -975,7 +958,6 @@ NS.RegisterNamedMob(29266, {
         { "Status", "Killable" },
     },
     summary = [=[Xevozz is an ethereal boss of Violet Hold, an instance in Dalaran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -1150,7 +1132,7 @@ NS.RegisterNamedMob(32230, {
 -- === END: 32230 ===
 
 -- === ENTRY: 30660 ===
--- generated: 242d443e96e1
+-- generated: 3d89514d08d3
 NS.RegisterNamedMob(30660, {
     name = "Portal Guardian",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -1164,7 +1146,6 @@ NS.RegisterNamedMob(30660, {
         { "Location", "The Violet Hold" },
     },
     summary = [=[Portal Guardian can be found in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58504,
@@ -1190,7 +1171,7 @@ NS.RegisterNamedMob(30660, {
 -- === END: 30660 ===
 
 -- === ENTRY: 30893 ===
--- generated: d67b16af51b7
+-- generated: 98a3b78236dd
 NS.RegisterNamedMob(30893, {
     name = "Portal Keeper",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -1206,7 +1187,6 @@ NS.RegisterNamedMob(30893, {
         { "Status", "Killable" },
     },
     summary = [=[Portal Keepers are blue dragonspawn found in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58536,
@@ -1261,7 +1241,7 @@ NS.RegisterNamedMob(30893, {
 -- === END: 30893 ===
 
 -- === ENTRY: 29314 ===
--- generated: 4f9bae5a37d7
+-- generated: a557a3c373f2
 NS.RegisterNamedMob(29314, {
     name = "Zuramat the Obliterator",
     subtitle = "Voidlord",
@@ -1275,7 +1255,6 @@ NS.RegisterNamedMob(29314, {
         { "Status", "Killable" },
     },
     summary = [=[Zuramat the Obliterator is a voidlord boss located in Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Summon Void Sentry",
@@ -1378,7 +1357,7 @@ NS.RegisterNamedMob(29314, {
 -- === END: 29314 ===
 
 -- === ENTRY: 32237 ===
--- generated: d0a7aecb2121
+-- generated: 737135d1e33a
 NS.RegisterNamedMob(32237, {
     name = "Lava Hound",
     subtitle = "Core hound",
@@ -1393,7 +1372,6 @@ NS.RegisterNamedMob(32237, {
     summary = [=[
         The Lava Hound is a replacement boss in Violet Hold that spawns if the party has wiped after Lavanthor. It does not drop any loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59470,
@@ -1447,7 +1425,7 @@ NS.RegisterNamedMob(29316, {
 -- === END: 29316 ===
 
 -- === ENTRY: 30665 ===
--- generated: 484f8d47ed63
+-- generated: 501d4c20cc3d
 NS.RegisterNamedMob(30665, {
     name = "Veteran Mage Hunter",
     subtitle = "Human · Mage hunters",
@@ -1462,7 +1440,6 @@ NS.RegisterNamedMob(30665, {
         { "Status", "Killable" },
     },
     summary = [=[Veteran Mage Hunters are humans found in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20829,
@@ -1491,7 +1468,7 @@ NS.RegisterNamedMob(30665, {
 -- === END: 30665 ===
 
 -- === ENTRY: 32234 ===
--- generated: 7f3fabdb22ed
+-- generated: 9f8da0cb101b
 NS.RegisterNamedMob(32234, {
     name = "Swirling Water Revenant",
     subtitle = "Water revenant",
@@ -1504,7 +1481,6 @@ NS.RegisterNamedMob(32234, {
         { "Location", "Violet Hold" },
     },
     summary = [=[Swirling Water Revenant is a water revenant located in the Violet Hold. He replaces Ichoron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frenzy",

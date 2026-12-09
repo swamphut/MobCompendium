@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 20911 ===
--- generated: c6de58faf90e
+-- generated: 35ed05ee9570
 NS.RegisterNamedMob(20911, {
     name = "Blackwing Drakonaar",
     subtitle = "Drakonid · Blackwing",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(20911, {
     summary = [=[
         The Blackwing Drakonaar is one of the two creatures that can be released during the fourth wave of the Harbinger Skyriss encounter in the Arcatraz. This fight is in many ways similar to the Broodlord Lashlayer fight in Blackwing Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39033,
@@ -58,7 +57,7 @@ NS.RegisterNamedMob(20911, {
 -- === END: 20911 ===
 
 -- === ENTRY: 121324 ===
--- generated: bf4d2eaa86fd
+-- generated: 690e63ee0b91
 NS.RegisterNamedMob(121324, {
     name = "Houndmaster",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -73,7 +72,6 @@ NS.RegisterNamedMob(121324, {
         { "Status", "Killable" },
     },
     summary = [=[Houndmasters are eredar located in the Arcatraz during Foiling the Legion's Jailbreak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254320,
@@ -97,7 +95,7 @@ NS.RegisterNamedMob(121324, {
 -- === END: 121324 ===
 
 -- === ENTRY: 20859 ===
--- generated: 8ccbca68db09
+-- generated: 336bdd736c2b
 NS.RegisterNamedMob(20859, {
     name = "Arcatraz Warder",
     subtitle = "Blood elf",
@@ -113,7 +111,6 @@ NS.RegisterNamedMob(20859, {
     summary = [=[
         Arcatraz Warders are blood elves found in the Arcatraz. Some of them died and were infested by Protean Spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38807,
@@ -171,7 +168,7 @@ NS.RegisterNamedMob(20897, {
 -- === END: 20897 ===
 
 -- === ENTRY: 20869 ===
--- generated: 8affacacd279
+-- generated: b0e0b2c4d1b6
 NS.RegisterNamedMob(20869, {
     name = "Arcatraz Sentinel",
     subtitle = "Arcane golem",
@@ -186,7 +183,6 @@ NS.RegisterNamedMob(20869, {
         { "Status", "Killable" },
     },
     summary = [=[Arcatraz Sentinels are malfunctioning arcane golems in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254206,
@@ -226,7 +222,7 @@ NS.RegisterNamedMob(20869, {
 -- === END: 20869 ===
 
 -- === ENTRY: 121319 ===
--- generated: 633f6b6db4a8
+-- generated: 414da2841e6f
 NS.RegisterNamedMob(121319, {
     name = "Felshadow Seeker",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -241,7 +237,6 @@ NS.RegisterNamedMob(121319, {
         { "Status", "Killable" },
     },
     summary = [=[Felshadow Seekers are eredar located in the Arcatraz during Foiling the Legion's Jailbreak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128658,
@@ -260,7 +255,7 @@ NS.RegisterNamedMob(121319, {
 -- === END: 121319 ===
 
 -- === ENTRY: 20879 ===
--- generated: fecea79551d9
+-- generated: 2fdb80269351
 NS.RegisterNamedMob(20879, {
     name = "Eredar Soul-Eater",
     subtitle = "Man'ari eredar",
@@ -274,7 +269,6 @@ NS.RegisterNamedMob(20879, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Soul-Eaters are eredar located in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36784,
@@ -308,7 +302,7 @@ NS.RegisterNamedMob(20879, {
 -- === END: 20879 ===
 
 -- === ENTRY: 121817 ===
--- generated: 64590ca2b012
+-- generated: 3d1e1d398236
 NS.RegisterNamedMob(121817, {
     name = "Eredar Enforcer (Arcatraz)",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -323,7 +317,6 @@ NS.RegisterNamedMob(121817, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Enforcers are demonic tyrants located in the Arcatraz during Foiling the Legion's Jailbreak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Claw",
@@ -375,7 +368,7 @@ NS.RegisterNamedMob(20867, {
 -- === END: 20867 ===
 
 -- === ENTRY: 20880 ===
--- generated: 72c978fa18aa
+-- generated: b58fd5134ed6
 NS.RegisterNamedMob(20880, {
     name = "Eredar Deathbringer",
     subtitle = "Man'ari eredar",
@@ -392,7 +385,6 @@ NS.RegisterNamedMob(20880, {
 
         Eredar Deathbringers are potentially troublesome trash mobs in the Arcatraz.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Diminish Soul",
@@ -421,7 +413,7 @@ NS.RegisterNamedMob(20880, {
 -- === END: 20880 ===
 
 -- === ENTRY: 20857 ===
--- generated: adc4566e8203
+-- generated: 87af999bebb6
 NS.RegisterNamedMob(20857, {
     name = "Arcatraz Defender",
     subtitle = "Blood elf · Sunfury",
@@ -438,7 +430,6 @@ NS.RegisterNamedMob(20857, {
     summary = [=[
         Arcatraz Defenders are Sunfury blood elves found in the Arcatraz of Tempest Keep. They use blood magic. Some of them died and were infested by Protean Spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36638,
@@ -462,7 +453,7 @@ NS.RegisterNamedMob(20857, {
 -- === END: 20857 ===
 
 -- === ENTRY: 20905 ===
--- generated: bb7ba1335922
+-- generated: 623d8896901e
 NS.RegisterNamedMob(20905, {
     name = "Blazing Trickster",
     subtitle = "Fel imp",
@@ -477,7 +468,6 @@ NS.RegisterNamedMob(20905, {
     summary = [=[
         The Blazing Trickster is one of the two creatures that can be released during the first wave of the Harbinger Skyriss encounter in the Arcatraz.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Firebolt",
@@ -506,7 +496,7 @@ NS.RegisterNamedMob(20905, {
 -- === END: 20905 ===
 
 -- === ENTRY: 20885 ===
--- generated: 20a59376595e
+-- generated: 6154955b0600
 NS.RegisterNamedMob(20885, {
     name = "Dalliah the Doomsayer",
     subtitle = "Shivarra",
@@ -522,7 +512,6 @@ NS.RegisterNamedMob(20885, {
     summary = [=[
         Dalliah the Doomsayer is a female shivarra demon, and the third boss of the Arcatraz in Tempest Keep. This can also be done as the second boss before Wrath-Scryer Soccothrates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Whirlwind",
@@ -626,7 +615,7 @@ NS.RegisterNamedMob(20885, {
 -- === END: 20885 ===
 
 -- === ENTRY: 20908 ===
--- generated: 75bc26a8a010
+-- generated: 6b0c5cd28700
 NS.RegisterNamedMob(20908, {
     name = "Akkiris Lightning-Waker",
     subtitle = "Air elemental",
@@ -641,7 +630,6 @@ NS.RegisterNamedMob(20908, {
     summary = [=[
         Akkiris Lightning-Waker is one of the two creatures that can be released during the third wave of the Harbinger Skyriss encounter in the Arcatraz.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Jump",
@@ -672,7 +660,7 @@ NS.RegisterNamedMob(20908, {
 -- === END: 20908 ===
 
 -- === ENTRY: 20896 ===
--- generated: 8097d9985c70
+-- generated: c5e538fd413d
 NS.RegisterNamedMob(20896, {
     name = "Ethereum Slayer",
     subtitle = "Ethereal · Ethereum",
@@ -687,7 +675,6 @@ NS.RegisterNamedMob(20896, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereum Slayers are ethereals found in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36839,
@@ -734,7 +721,7 @@ NS.RegisterNamedMob(20868, {
 -- === END: 20868 ===
 
 -- === ENTRY: 20898 ===
--- generated: 10c02795f9d5
+-- generated: e87d56a45881
 NS.RegisterNamedMob(20898, {
     name = "Gargantuan Abyssal",
     subtitle = "Abyssal",
@@ -747,7 +734,6 @@ NS.RegisterNamedMob(20898, {
         { "Location", "Arcatraz" },
     },
     summary = [=[Gargantuan Abyssals are abyssals in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36837,
@@ -784,7 +770,7 @@ NS.RegisterNamedMob(20898, {
 -- === END: 20898 ===
 
 -- === ENTRY: 21702 ===
--- generated: b35efdc4c4d2
+-- generated: 6d11d1b73c6d
 NS.RegisterNamedMob(21702, {
     name = "Ethereum Life-Binder",
     subtitle = "Ethereal · Ethereum",
@@ -799,7 +785,6 @@ NS.RegisterNamedMob(21702, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereum Life-Binders are ethereals found inside the Arcatraz instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38900,
@@ -851,7 +836,7 @@ NS.RegisterNamedMob(121544, {
 -- === END: 121544 ===
 
 -- === ENTRY: 21303 ===
--- generated: 0e2c167d44ef
+-- generated: dbef96e468be
 NS.RegisterNamedMob(21303, {
     name = "Defender Corpse",
     subtitle = "Blood elf · Sunfury",
@@ -868,7 +853,6 @@ NS.RegisterNamedMob(21303, {
     summary = [=[
         Defender Corpses are deceased blood elves found in the Arcatraz. Walking near them spawns Protean Spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36593,
@@ -882,7 +866,7 @@ NS.RegisterNamedMob(21303, {
 -- === END: 21303 ===
 
 -- === ENTRY: 20901 ===
--- generated: 334cfec9be2e
+-- generated: 3400ab581231
 NS.RegisterNamedMob(20901, {
     name = "Sargeron Archer",
     subtitle = "Satyr · Sargeron",
@@ -897,7 +881,6 @@ NS.RegisterNamedMob(20901, {
         { "Status", "Killable" },
     },
     summary = [=[Sargeron Archers are satyrs found in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Arrow",
@@ -970,7 +953,7 @@ NS.RegisterNamedMob(20883, {
 -- === END: 20883 ===
 
 -- === ENTRY: 20910 ===
--- generated: f0c90cfdb84a
+-- generated: 2f66863629a0
 NS.RegisterNamedMob(20910, {
     name = "Twilight Drakonaar",
     subtitle = "Drakonid · Black dragonflight",
@@ -987,7 +970,6 @@ NS.RegisterNamedMob(20910, {
     summary = [=[
         The Twilight Drakonaar is one of the two creatures that can be released during the fourth wave of the Harbinger Skyriss encounter in the Arcatraz. This fight is similar to the chromatic drakonid that can be found in Nefarian's encounter in Blackwing Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22561,
@@ -1029,7 +1011,7 @@ NS.RegisterNamedMob(20910, {
 -- === END: 20910 ===
 
 -- === ENTRY: 20866 ===
--- generated: 32dd5410a782
+-- generated: caf247aa1133
 NS.RegisterNamedMob(20866, {
     name = "Soul Devourer",
     subtitle = "Void hound",
@@ -1043,7 +1025,6 @@ NS.RegisterNamedMob(20866, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Devourers are void hounds located in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33958,
@@ -1074,7 +1055,7 @@ NS.RegisterNamedMob(20866, {
 -- === END: 20866 ===
 
 -- === ENTRY: 20882 ===
--- generated: 4449fde992b8
+-- generated: 1c563487677b
 NS.RegisterNamedMob(20882, {
     name = "Skulking Witch",
     subtitle = "Sayaad",
@@ -1088,7 +1069,6 @@ NS.RegisterNamedMob(20882, {
         { "Status", "Killable" },
     },
     summary = [=[Skulking Witches are sayaad located in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38851,
@@ -1119,7 +1099,7 @@ NS.RegisterNamedMob(20882, {
 -- === END: 20882 ===
 
 -- === ENTRY: 20875 ===
--- generated: b33b0fd1f146
+-- generated: 449c4ed580d3
 NS.RegisterNamedMob(20875, {
     name = "Negaton Screamer",
     subtitle = "Voidcaller",
@@ -1132,7 +1112,6 @@ NS.RegisterNamedMob(20875, {
         { "Location", "Arcatraz" },
     },
     summary = [=[Negaton Screamers are voidcallers that can be found in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Damage Reduction",
@@ -1328,7 +1307,7 @@ NS.RegisterNamedMob(20912, {
 -- === END: 20912 ===
 
 -- === ENTRY: 20864 ===
--- generated: 1fd698dae36d
+-- generated: 06df630d4a65
 NS.RegisterNamedMob(20864, {
     name = "Protean Nightmare",
     subtitle = "Fleshbeast",
@@ -1342,7 +1321,6 @@ NS.RegisterNamedMob(20864, {
         { "Status", "Killable" },
     },
     summary = [=[Protean Nightmares are fleshbeasts found in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36617,
@@ -1375,7 +1353,7 @@ NS.RegisterNamedMob(20864, {
 -- === END: 20864 ===
 
 -- === ENTRY: 20902 ===
--- generated: 358d99bd6281
+-- generated: 3c976d4e7477
 NS.RegisterNamedMob(20902, {
     name = "Sargeron Hellcaller",
     subtitle = "Satyr · Sargeron",
@@ -1390,7 +1368,6 @@ NS.RegisterNamedMob(20902, {
         { "Status", "Killable" },
     },
     summary = [=[Sargeron Hellcallers are satyrs found in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rain of Fire",
@@ -1463,7 +1440,7 @@ NS.RegisterNamedMob(20904, {
 -- === END: 20904 ===
 
 -- === ENTRY: 20865 ===
--- generated: ad6a57c6c7ad
+-- generated: 62f55da5b583
 NS.RegisterNamedMob(20865, {
     name = "Protean Horror",
     subtitle = "Fleshbeast",
@@ -1476,7 +1453,6 @@ NS.RegisterNamedMob(20865, {
         { "Location", "Arcatraz" },
     },
     summary = [=[Protean Horrors are fleshbeasts found in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36612,
@@ -1490,7 +1466,7 @@ NS.RegisterNamedMob(20865, {
 -- === END: 20865 ===
 
 -- === ENTRY: 21346 ===
--- generated: da0262872a2a
+-- generated: 4efcfe6eb31a
 NS.RegisterNamedMob(21346, {
     name = "Sightless Eye",
     subtitle = "Eye of Kilrogg",
@@ -1504,7 +1480,6 @@ NS.RegisterNamedMob(21346, {
         { "Status", "Killable" },
     },
     summary = [=[Sightless Eyes can be found in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38815,
@@ -1520,7 +1495,7 @@ NS.RegisterNamedMob(21346, {
 -- === END: 21346 ===
 
 -- === ENTRY: 121320 ===
--- generated: 001c3f857dd4
+-- generated: 7235ec48d010
 NS.RegisterNamedMob(121320, {
     name = "Lah'zaruun",
     subtitle = "Doommaiden · Burning Legion",
@@ -1537,7 +1512,6 @@ NS.RegisterNamedMob(121320, {
     summary = [=[
         Lah'zaruun is a doommaiden located in Stasis Block: Maximus in the Arcatraz during Foiling the Legion's Jailbreak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254243,
@@ -1611,7 +1585,7 @@ NS.RegisterNamedMob(121297, {
 -- === END: 121297 ===
 
 -- === ENTRY: 20886 ===
--- generated: 4713e331977b
+-- generated: fdf6a155b44e
 NS.RegisterNamedMob(20886, {
     name = "Wrath-Scryer Soccothrates",
     subtitle = "Wrathguard",
@@ -1627,7 +1601,6 @@ NS.RegisterNamedMob(20886, {
     summary = [=[
         Wrath-Scryer Soccothrates is a wrathguard, and the second boss of the Arcatraz in Tempest Keep. He is one of the few non-dual-wielding Wrathguards. A battle with him can also be done after Dalliah the Doomsayer, which is advisable because if you are very, very unlucky you might get kicked into her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Immolation",
@@ -1731,7 +1704,7 @@ NS.RegisterNamedMob(20886, {
 -- === END: 20886 ===
 
 -- === ENTRY: 21395 ===
--- generated: c1a4296fbc84
+-- generated: db93d550faf3
 NS.RegisterNamedMob(21395, {
     name = "Protean Spawn",
     subtitle = "Larva",
@@ -1746,7 +1719,6 @@ NS.RegisterNamedMob(21395, {
     summary = [=[
         Protean Spawn are larvae that spawn in pairs from Warder Corpses and Defender Corpses in Arcatraz. The spawn is triggered by either getting too close or attacking the corpse (ranged attacks included so it is possible to aggro these one pair at a time).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36796,
@@ -1760,7 +1732,7 @@ NS.RegisterNamedMob(21395, {
 -- === END: 21395 ===
 
 -- === ENTRY: 20909 ===
--- generated: 025adafbc915
+-- generated: 519b01dbd458
 NS.RegisterNamedMob(20909, {
     name = "Sulfuron Magma-Thrower",
     subtitle = "Flamewaker",
@@ -1776,7 +1748,6 @@ NS.RegisterNamedMob(20909, {
     summary = [=[
         Sulfuron Magma-Thrower is one of the two creatures that can be released during the third wave of the Harbinger Skyriss encounter in the Arcatraz. This is a fight nearly identical to Gehennas from Molten Core.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rain of Fire",
@@ -1801,7 +1772,7 @@ NS.RegisterNamedMob(20909, {
 -- === END: 20909 ===
 
 -- === ENTRY: 20906 ===
--- generated: 46ce7ed04188
+-- generated: cc33063699ee
 NS.RegisterNamedMob(20906, {
     name = "Phase-Hunter",
     subtitle = "Warp stalker",
@@ -1816,7 +1787,6 @@ NS.RegisterNamedMob(20906, {
     summary = [=[
         The Phase-Hunter is one of the two creatures that can be released during the first wave of the Harbinger Skyriss encounter in the Arcatraz. It is a warp stalker with a currently-unique skin (olive green with blue stripes and yellow eyes).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Warp",
@@ -1839,7 +1809,7 @@ NS.RegisterNamedMob(20906, {
 -- === END: 20906 ===
 
 -- === ENTRY: 20881 ===
--- generated: 92b7cc2fec90
+-- generated: 9239323c9c63
 NS.RegisterNamedMob(20881, {
     name = "Unbound Devastator",
     subtitle = "Felguard · Burning Legion",
@@ -1854,7 +1824,6 @@ NS.RegisterNamedMob(20881, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Devastator is a felguard in the Arcatraz. He is immune to enslave and banish.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38850,
@@ -1883,7 +1852,7 @@ NS.RegisterNamedMob(20881, {
 -- === END: 20881 ===
 
 -- === ENTRY: 20870 ===
--- generated: 435bb84864f1
+-- generated: 8086d31279e8
 NS.RegisterNamedMob(20870, {
     name = "Zereketh the Unbound",
     subtitle = "Voidwraith",
@@ -1897,7 +1866,6 @@ NS.RegisterNamedMob(20870, {
         { "Status", "Deceased (lore), Killable" },
     },
     summary = [=[Zereketh the Unbound is a powerful voidwraith and the first boss of the Arcatraz in Tempest Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Zone",
@@ -1966,7 +1934,7 @@ NS.RegisterNamedMob(20870, {
 -- === END: 20870 ===
 
 -- === ENTRY: 20900 ===
--- generated: a8e8a6fb9f5e
+-- generated: 19286eed9457
 NS.RegisterNamedMob(20900, {
     name = "Unchained Doombringer",
     subtitle = "Doomguard · Burning Legion",
@@ -1981,7 +1949,6 @@ NS.RegisterNamedMob(20900, {
         { "Status", "Killable" },
     },
     summary = [=[Unchained Doombringers are found in the Arcatraz.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "War Stomp",

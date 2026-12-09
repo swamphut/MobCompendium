@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 68259 ===
--- generated: 3b5d199abb25
+-- generated: eabff66d4dca
 NS.RegisterNamedMob(68259, {
     name = "Concentrated Sha",
     subtitle = "Sha",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(68259, {
     summary = [=[
         The Concentrated Sha is a sha that appears after interacting with the Intensifier Disc in Silvermoon City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134584,
@@ -177,7 +176,7 @@ NS.RegisterNamedMob(257542, {
 -- === END: 257542 ===
 
 -- === ENTRY: 241418 ===
--- generated: cfdcd71731c0
+-- generated: b0865d2991d2
 NS.RegisterNamedMob(241418, {
     name = "Conjured Defense",
     subtitle = "Arcane elemental",
@@ -193,7 +192,6 @@ NS.RegisterNamedMob(241418, {
     summary = [=[
         Conjured Defenses are arcane elementals that spawn upon sabotaging Warded Conduits in Silvermoon City during Unraveling Wards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227029,
@@ -249,7 +247,7 @@ NS.RegisterNamedMob(241902, {
 -- === END: 241902 ===
 
 -- === ENTRY: 241903 ===
--- generated: b988e52a7bc4
+-- generated: 0220bca8b0ff
 NS.RegisterNamedMob(241903, {
     name = "Sayaadi Guard",
     subtitle = "Named Creature",
@@ -263,7 +261,6 @@ NS.RegisterNamedMob(241903, {
     summary = [=[
         Sayaadi Guards are sayaad that spawn upon destroying Coalescing Soul Shards at Silvermoon Harbor in Silvermoon City during Break and Enter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1254730,
@@ -277,7 +274,7 @@ NS.RegisterNamedMob(241903, {
 -- === END: 241903 ===
 
 -- === ENTRY: 252889 ===
--- generated: 2e4b84d87127
+-- generated: 815f81056324
 NS.RegisterNamedMob(252889, {
     name = "Rowdy Spark",
     subtitle = "Named Creature",
@@ -289,7 +286,6 @@ NS.RegisterNamedMob(252889, {
         { "Status", "Killable" },
     },
     summary = [=[Rowdy Sparks are fire elementals found at Thalassian University in Silvermoon City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383866,
@@ -307,7 +303,7 @@ NS.RegisterNamedMob(252889, {
 -- === END: 252889 ===
 
 -- === ENTRY: 241417 ===
--- generated: 65349584443d
+-- generated: 98718a429f59
 NS.RegisterNamedMob(241417, {
     name = "Stationed Sentry",
     subtitle = "Named Creature",
@@ -321,7 +317,6 @@ NS.RegisterNamedMob(241417, {
     summary = [=[
         The Stationed Sentry is an arcane golem found atop a spire at the Gardens of Remembrance in Silvermoon City. Upon sabotaging the final Warded Conduit for Unraveling Wards, it will attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1250952,
@@ -342,7 +337,7 @@ NS.RegisterNamedMob(241417, {
 -- === END: 241417 ===
 
 -- === ENTRY: 238739 ===
--- generated: d4635849fcd1
+-- generated: 1c62265fe27f
 NS.RegisterNamedMob(238739, {
     name = "Squatter",
     subtitle = "Spider",
@@ -356,7 +351,6 @@ NS.RegisterNamedMob(238739, {
         { "Status", "Killable" },
     },
     summary = [=[Squatter is a spider located in a building just south of Falconwing Square in Silvermoon City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251368,

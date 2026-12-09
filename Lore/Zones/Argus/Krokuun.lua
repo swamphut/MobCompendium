@@ -390,7 +390,7 @@ NS.RegisterNamedMob(125114, {
 -- === END: 125114 ===
 
 -- === ENTRY: 125850 ===
--- generated: 82a8667b26bf
+-- generated: ddaab95e94c3
 NS.RegisterNamedMob(125850, {
     name = "Abyssal Annihilator",
     subtitle = "Infernal · Burning Legion",
@@ -406,7 +406,6 @@ NS.RegisterNamedMob(125850, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Annihilators are infernals located in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Emanations",
@@ -434,7 +433,7 @@ NS.RegisterNamedMob(125850, {
 -- === END: 125850 ===
 
 -- === ENTRY: 119397 ===
--- generated: 172e7473eddb
+-- generated: 56efc1b43cb4
 NS.RegisterNamedMob(119397, {
     name = "Aggonar",
     subtitle = "Annihilan · Burning Legion",
@@ -450,7 +449,6 @@ NS.RegisterNamedMob(119397, {
         { "Status", "Defeated" },
     },
     summary = [=[Aggonar was a pit lord who resided in Outland until he was killed. Later he appears in Argus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Felfire Ward",
@@ -537,7 +535,7 @@ NS.RegisterNamedMob(123130, {
 -- === END: 123130 ===
 
 -- === ENTRY: felsiege_champion ===
--- generated: b3ba778c6462
+-- generated: 96b461778d4f
 NS.RegisterNamedMob("felsiege_champion", {
     name = "Felsiege Champion",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -554,7 +552,6 @@ NS.RegisterNamedMob("felsiege_champion", {
     summary = [=[
         Felsiege Champions are eredar located in Darkfall Ridge in Krokuun. Some of them are accompanied by a Vilefiend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250925,
@@ -595,7 +592,7 @@ NS.RegisterNamedMob("felsiege_champion", {
 -- === END: felsiege_champion ===
 
 -- === ENTRY: 124278 ===
--- generated: 1b19d7d978e8
+-- generated: cdf7990e8d7d
 NS.RegisterNamedMob(124278, {
     name = "Felscarred Marsuul",
     subtitle = "Marsuul",
@@ -611,7 +608,6 @@ NS.RegisterNamedMob(124278, {
     summary = [=[
         Felscarred Marsuul are marsuuls located in the areas north and northwest of the Krokul Hovel in Krokuun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251738,
@@ -658,7 +654,7 @@ NS.RegisterNamedMob(122833, {
 -- === END: 122833 ===
 
 -- === ENTRY: 123509 ===
--- generated: ab83de833c07
+-- generated: 046d82c190c6
 NS.RegisterNamedMob(123509, {
     name = "Fel Secretion",
     subtitle = "Ooze",
@@ -672,7 +668,6 @@ NS.RegisterNamedMob(123509, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Secretion are oozelings located in the Shattered Fields in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251326,
@@ -734,7 +729,7 @@ NS.RegisterNamedMob(120638, {
 -- === END: 120638 ===
 
 -- === ENTRY: 127942 ===
--- generated: ae5577a0be28
+-- generated: eb571567dfcd
 NS.RegisterNamedMob(127942, {
     name = "Felforge Salvager",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -750,7 +745,6 @@ NS.RegisterNamedMob(127942, {
         { "Status", "Killable" },
     },
     summary = [=[Felforge Salvagers are wyrmtongues located in the Shattered Fields in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Unstable Concoctions",
@@ -772,7 +766,7 @@ NS.RegisterNamedMob(127942, {
 -- === END: 127942 ===
 
 -- === ENTRY: 122942 ===
--- generated: 6a48640093f9
+-- generated: a8175f954edc
 NS.RegisterNamedMob(122942, {
     name = "Felbound Scholar",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -787,7 +781,6 @@ NS.RegisterNamedMob(122942, {
         { "Status", "Killable" },
     },
     summary = [=[Felbound Scholars are man'ari eredar located in Annihilan Pits in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251047,
@@ -849,7 +842,7 @@ NS.RegisterNamedMob(124959, {
 -- === END: 124959 ===
 
 -- === ENTRY: 124670 ===
--- generated: be2def898908
+-- generated: e79acf2f1d2a
 NS.RegisterNamedMob(124670, {
     name = "Eredar Overseer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -864,7 +857,6 @@ NS.RegisterNamedMob(124670, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Overseers are eredar located in the Deceiver's Scar in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rending Clip",
@@ -942,7 +934,7 @@ NS.RegisterNamedMob(125265, {
 -- === END: 125265 ===
 
 -- === ENTRY: 120395 ===
--- generated: 9414256d9db9
+-- generated: bad8e9d7f543
 NS.RegisterNamedMob(120395, {
     name = "Eredar Conqueror",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -958,7 +950,6 @@ NS.RegisterNamedMob(120395, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Conquerors are demonic tyrants located in Darkfall Ridge in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223435,
@@ -1020,7 +1011,7 @@ NS.RegisterNamedMob(125439, {
 -- === END: 125439 ===
 
 -- === ENTRY: 121531 ===
--- generated: df0e3b91943f
+-- generated: ad363a847d34
 NS.RegisterNamedMob(121531, {
     name = "Felscarred Destroyer",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -1035,7 +1026,6 @@ NS.RegisterNamedMob(121531, {
         { "Status", "Killable" },
     },
     summary = [=[Felscarred Destroyer are demonic tyrants located in the Shattered Fields in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250962,
@@ -1109,7 +1099,7 @@ NS.RegisterNamedMob(122835, {
 -- === END: 122835 ===
 
 -- === ENTRY: 124775 ===
--- generated: 2c45de196848
+-- generated: 9d40db992efb
 NS.RegisterNamedMob(124775, {
     name = "Commander Endaxis",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -1124,7 +1114,6 @@ NS.RegisterNamedMob(124775, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Endaxis is a demonic tyrant located in the Shattered Fields in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251246,
@@ -1168,7 +1157,7 @@ NS.RegisterNamedMob(124775, {
 -- === END: 124775 ===
 
 -- === ENTRY: 123514 ===
--- generated: 49e383f33477
+-- generated: a128a931d3e9
 NS.RegisterNamedMob(123514, {
     name = "Gorrexus",
     subtitle = "Annihilan · Burning Legion",
@@ -1183,7 +1172,6 @@ NS.RegisterNamedMob(123514, {
         { "Status", "Killable" },
     },
     summary = [=[Gorrexus is a pit lord located in the Deceiver's Scar in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call of Flames",
@@ -1212,7 +1200,7 @@ NS.RegisterNamedMob(123514, {
 -- === END: 123514 ===
 
 -- === ENTRY: 125115 ===
--- generated: 9b4e034b9a74
+-- generated: 055876445b0b
 NS.RegisterNamedMob(125115, {
     name = "Lady Heretica",
     subtitle = "Shivarra · Burning Legion",
@@ -1229,7 +1217,6 @@ NS.RegisterNamedMob(125115, {
     summary = [=[
         Lady Heretica is a shivarra located in Nath'raxas Hold in Krokuun. She is surrounded by unfinished infernal golems.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185493,
@@ -1268,7 +1255,7 @@ NS.RegisterNamedMob(125115, {
 -- === END: 125115 ===
 
 -- === ENTRY: 120354 ===
--- generated: f4bfe24e65f3
+-- generated: e95ac2f617a2
 NS.RegisterNamedMob(120354, {
     name = "Garothi Obliterator",
     subtitle = "Fel reaver · Burning Legion",
@@ -1285,7 +1272,6 @@ NS.RegisterNamedMob(120354, {
     summary = [=[
         The Garothi Obliterator is a fel reaver on Krokuun. It patrols the crossroads outside of Krokul Hovel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251924,
@@ -1331,7 +1317,7 @@ NS.RegisterNamedMob(120601, {
 -- === END: 120601 ===
 
 -- === ENTRY: 123659 ===
--- generated: b9f87f7965dc
+-- generated: aa88e13549c2
 NS.RegisterNamedMob(123659, {
     name = "Highguard Watcher",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1348,7 +1334,6 @@ NS.RegisterNamedMob(123659, {
     summary = [=[
         Highguard Watchers are man'ari eredar located in Nath'raxas Hold and at the entrance of High Inquisitor's Lair in Krokuun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Hatchet",
@@ -1406,7 +1391,7 @@ NS.RegisterNamedMob(125146, {
 -- === END: 125146 ===
 
 -- === ENTRY: 125820 ===
--- generated: 860006949abd
+-- generated: 9144bed94f67
 NS.RegisterNamedMob(125820, {
     name = "Imp Mother Laglath",
     subtitle = "Imp mother · Burning Legion",
@@ -1422,7 +1407,6 @@ NS.RegisterNamedMob(125820, {
         { "Status", "Killable" },
     },
     summary = [=[Imp Mother Laglath is an imp mother located at the Shattered Fields in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Elder's Wrath",
@@ -1455,7 +1439,7 @@ NS.RegisterNamedMob(125820, {
 -- === END: 125820 ===
 
 -- === ENTRY: 124015 ===
--- generated: 45ee18bc4925
+-- generated: 6605a9d3ba24
 NS.RegisterNamedMob(124015, {
     name = "Quartermistress Kl'azz",
     subtitle = "Doommaiden · Burning Legion",
@@ -1470,7 +1454,6 @@ NS.RegisterNamedMob(124015, {
         { "Status", "Killable" },
     },
     summary = [=[Quartermistress Kl'azz is a doommaiden located in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Claw",
@@ -1508,7 +1491,7 @@ NS.RegisterNamedMob(124015, {
 -- === END: 124015 ===
 
 -- === ENTRY: 124687 ===
--- generated: 9d5356b7311f
+-- generated: 12e04cf493f9
 NS.RegisterNamedMob(124687, {
     name = "Mo'arg Pit Boss",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -1523,7 +1506,6 @@ NS.RegisterNamedMob(124687, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Pit Bosses are mo'arg brutes located in the Deceiver's Scar in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crush",
@@ -1566,7 +1548,7 @@ NS.RegisterNamedMob(125103, {
 -- === END: 125103 ===
 
 -- === ENTRY: 120602 ===
--- generated: 9769004e8f61
+-- generated: 5ad6fb1035b3
 NS.RegisterNamedMob(120602, {
     name = "Kar'aaz",
     subtitle = "Annihilan · Burning Legion",
@@ -1581,7 +1563,6 @@ NS.RegisterNamedMob(120602, {
         { "Status", "Killable" },
     },
     summary = [=[Kar'aaz is a pit lord located in the Annihilan Pits in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251100,
@@ -1655,7 +1636,7 @@ NS.RegisterNamedMob(121575, {
 -- === END: 121575 ===
 
 -- === ENTRY: 125824 ===
--- generated: 582c02dddb3f
+-- generated: 0e4e3d835eec
 NS.RegisterNamedMob(125824, {
     name = "Khazaduum",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -1672,7 +1653,6 @@ NS.RegisterNamedMob(125824, {
     summary = [=[
         Khazaduum is a demonic tyrant located beneath Nath'raxas Spire in Krokuun while the world quest Khazaduum (quest) is available. A time echo of him can be found at Triumvirate's End in Eredath, reliving the flight of the draenei. He was the first of his kind, willingly undergoing the experiment that would turn him into a demonic tyrant shortly after the eredar joined the Burning Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251473,
@@ -1707,7 +1687,7 @@ NS.RegisterNamedMob(125824, {
 -- === END: 125824 ===
 
 -- === ENTRY: 123565 ===
--- generated: 5f8ce051f7aa
+-- generated: 741ab182b779
 NS.RegisterNamedMob(123565, {
     name = "Legion Laborer",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -1722,7 +1702,6 @@ NS.RegisterNamedMob(123565, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Laborers are wyrmtongues located in the Deceiver's Scar in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Wreckage",
@@ -1746,7 +1725,7 @@ NS.RegisterNamedMob(123565, {
 -- === END: 123565 ===
 
 -- === ENTRY: 122039 ===
--- generated: f62a634e5202
+-- generated: fcccf509f16f
 NS.RegisterNamedMob(122039, {
     name = "Legion Cannoneer",
     subtitle = "Broken · Burning Legion",
@@ -1763,7 +1742,6 @@ NS.RegisterNamedMob(122039, {
     summary = [=[
         Legion Cannoneers are level 110 fel-corrupted Broken found at the High Inquisitor's Lair of Krokuun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cracking Blow",
@@ -1803,7 +1781,7 @@ NS.RegisterNamedMob(123658, {
 -- === END: 123658 ===
 
 -- === ENTRY: 208855 ===
--- generated: e6a859cdaca5
+-- generated: 20b9a76922d1
 NS.RegisterNamedMob(208855, {
     name = "Man'ari Acolyte",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1818,7 +1796,6 @@ NS.RegisterNamedMob(208855, {
         { "Status", "Killable" },
     },
     summary = [=[Man'ari Acolytes are man'ari eredar located at the Grove of Naroua in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423413,
@@ -1857,7 +1834,7 @@ NS.RegisterNamedMob(208855, {
 -- === END: 208855 ===
 
 -- === ENTRY: 208856 ===
--- generated: 04e16d73f288
+-- generated: 299120c457e4
 NS.RegisterNamedMob(208856, {
     name = "Man'ari Sycophant",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1872,7 +1849,6 @@ NS.RegisterNamedMob(208856, {
         { "Status", "Killable" },
     },
     summary = [=[Man'ari Sycophants are man'ari eredar located at the Grove of Naroua in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423423,
@@ -1906,7 +1882,7 @@ NS.RegisterNamedMob(208856, {
 -- === END: 208856 ===
 
 -- === ENTRY: 208862 ===
--- generated: aa2eca64190e
+-- generated: 0002771f9a80
 NS.RegisterNamedMob(208862, {
     name = "Speaker Nalridun",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1923,7 +1899,6 @@ NS.RegisterNamedMob(208862, {
     summary = [=[
         Speaker Nalridun is a man'ari eredar located in the Grove of Naroua in Krokuun. Nalridun started a cult and recruited a small army of cultists who believed he spoke for Sargeras through the Brilliant Star he had obtained when Kil'jaeden died. Arzal'kal, having learned of this and failed to reason with him, asked the Argussian Reach, and then Prophet Velen and the adventurers from Azeroth for help kill Nalridum. Once the Speaker was killed, the Brilliant Star was recovered and given to Velen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423576,
@@ -1950,7 +1925,7 @@ NS.RegisterNamedMob(208862, {
 -- === END: 208862 ===
 
 -- === ENTRY: 208880 ===
--- generated: 4d0cd5f0898b
+-- generated: 33486153d9a5
 NS.RegisterNamedMob(208880, {
     name = "Monstrous Blisterfiend",
     subtitle = "Vilefiend · Demon",
@@ -1965,7 +1940,6 @@ NS.RegisterNamedMob(208880, {
         { "Status", "Killable" },
     },
     summary = [=[Monstrous Blisterfiends are vilefiends located in the Grove of Naroua in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423470,
@@ -1984,7 +1958,7 @@ NS.RegisterNamedMob(208880, {
 -- === END: 208880 ===
 
 -- === ENTRY: 125139 ===
--- generated: 492d5122faed
+-- generated: 8188cfc852db
 NS.RegisterNamedMob(125139, {
     name = "Nathrezim Banelord",
     subtitle = "Nathrezim · Burning Legion",
@@ -1999,7 +1973,6 @@ NS.RegisterNamedMob(125139, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrezim Banelords are nathrezim located in Nath'raxas Hold in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dread Plague",
@@ -2096,7 +2069,7 @@ NS.RegisterNamedMob(125339, {
 -- === END: 125339 ===
 
 -- === ENTRY: nathraxxan_fleshcarver ===
--- generated: ac64d6bdfd83
+-- generated: 32da82a37796
 NS.RegisterNamedMob("nathraxxan_fleshcarver", {
     name = "Nath'raxxan Fleshcarver",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2111,7 +2084,6 @@ NS.RegisterNamedMob("nathraxxan_fleshcarver", {
         { "Status", "Killable" },
     },
     summary = [=[Nath'raxxan Fleshcarvers are man'ari eredar located in Nath'raxas Hold in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rend",
@@ -2147,7 +2119,7 @@ NS.RegisterNamedMob("nathraxxan_fleshcarver", {
 -- === END: nathraxxan_fleshcarver ===
 
 -- === ENTRY: 119398 ===
--- generated: 8343312bf1d7
+-- generated: 81f569455ee9
 NS.RegisterNamedMob(119398, {
     name = "Scorchwing Felspitter",
     subtitle = "Felbat · Burning Legion",
@@ -2162,7 +2134,6 @@ NS.RegisterNamedMob(119398, {
         { "Status", "Killable" },
     },
     summary = [=[Scorchwing Felspitters are felbats located in the Shattered Fields in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screech",
@@ -2184,7 +2155,7 @@ NS.RegisterNamedMob(119398, {
 -- === END: 119398 ===
 
 -- === ENTRY: 123109 ===
--- generated: 8e3e25760946
+-- generated: bdae5887b693
 NS.RegisterNamedMob(123109, {
     name = "Seething Harbinger",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2199,7 +2170,6 @@ NS.RegisterNamedMob(123109, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Overseers are eredar located in the Shattered Fields in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251160,
@@ -2294,7 +2264,7 @@ NS.RegisterNamedMob(126445, {
 -- === END: 126445 ===
 
 -- === ENTRY: 125129 ===
--- generated: dac5f0821f2e
+-- generated: 75f2b1b1416e
 NS.RegisterNamedMob(125129, {
     name = "Nath'raxxan Doomshot",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2310,7 +2280,6 @@ NS.RegisterNamedMob(125129, {
         { "Status", "Killable" },
     },
     summary = [=[Nath'raxxan Doomshots are man'ari eredar located in Nath'raxas Hold in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consecration",
@@ -2370,7 +2339,7 @@ NS.RegisterNamedMob(122041, {
 -- === END: 122041 ===
 
 -- === ENTRY: 125223 ===
--- generated: becf28c79db6
+-- generated: ca86cd6a0664
 NS.RegisterNamedMob(125223, {
     name = "Ravenous Soulhunter",
     subtitle = "Felhound · Burning Legion",
@@ -2385,7 +2354,6 @@ NS.RegisterNamedMob(125223, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Soulhunters are felhounds located in Nath'raxas Hold in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Vile Bite",
@@ -2446,7 +2414,7 @@ NS.RegisterNamedMob(125034, {
 -- === END: 125034 ===
 
 -- === ENTRY: 119604 ===
--- generated: 66cd02ed3e56
+-- generated: dc1a730f662a
 NS.RegisterNamedMob(119604, {
     name = "Scarwing Harrier",
     subtitle = "Felbat · Burning Legion",
@@ -2462,7 +2430,6 @@ NS.RegisterNamedMob(119604, {
         { "Status", "Killable" },
     },
     summary = [=[Scarwing Harriers are felbats located in Darkfall Ridge in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screech",
@@ -2572,7 +2539,7 @@ NS.RegisterNamedMob(123110, {
 -- === END: 123110 ===
 
 -- === ENTRY: 122912 ===
--- generated: 83594a0a4707
+-- generated: a72af2b6930f
 NS.RegisterNamedMob(122912, {
     name = "Commander Sathrenael",
     subtitle = "Fel lord · Burning Legion",
@@ -2587,7 +2554,6 @@ NS.RegisterNamedMob(122912, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Sathrenael is a fel lord located in the Shattered Fields in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251302,
@@ -2618,7 +2584,7 @@ NS.RegisterNamedMob(122912, {
 -- === END: 122912 ===
 
 -- === ENTRY: 126419 ===
--- generated: b372b7f2fd56
+-- generated: eb59253a3624
 NS.RegisterNamedMob(126419, {
     name = "Naroua",
     subtitle = "Panthara",
@@ -2632,7 +2598,6 @@ NS.RegisterNamedMob(126419, {
         { "Status", "Killable" },
     },
     summary = [=[Naroua is a panthara located in the Grove of Naroua in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252055,
@@ -2669,7 +2634,7 @@ NS.RegisterNamedMob(126419, {
 -- === END: 126419 ===
 
 -- === ENTRY: 126765 ===
--- generated: cfead06d9b75
+-- generated: 9faa40d2ae04
 NS.RegisterNamedMob(126765, {
     name = "Nath'raxxan Soulweaver",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2684,7 +2649,6 @@ NS.RegisterNamedMob(126765, {
         { "Status", "Killable" },
     },
     summary = [=[Nath'raxxan Soulweavers are man'ari eredar located in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251203,
@@ -2840,7 +2804,7 @@ NS.RegisterNamedMob(123689, {
 -- === END: 123689 ===
 
 -- === ENTRY: 124294 ===
--- generated: 11a9bbc3bfe9
+-- generated: 99b0a8e70be2
 NS.RegisterNamedMob(124294, {
     name = "Volatile Devastator Rounds",
     subtitle = "Ammunition · Burning Legion",
@@ -2857,7 +2821,6 @@ NS.RegisterNamedMob(124294, {
     summary = [=[
         Volatile Devastator Rounds are piles of ammunition located in Darkfall Ridge in Krokuun. They will explode when damaged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246895,
@@ -2873,7 +2836,7 @@ NS.RegisterNamedMob(124294, {
 -- === END: 124294 ===
 
 -- === ENTRY: 126587 ===
--- generated: 772d36d3a340
+-- generated: 4916d1af6a0c
 NS.RegisterNamedMob(126587, {
     name = "Subservient Imp",
     subtitle = "Imp · Burning Legion",
@@ -2888,7 +2851,6 @@ NS.RegisterNamedMob(126587, {
         { "Status", "Killable" },
     },
     summary = [=[Subservient Imps are imps. They will occasionally be summoned by Vanguard Portal-Masters.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 234497,
@@ -2902,7 +2864,7 @@ NS.RegisterNamedMob(126587, {
 -- === END: 126587 ===
 
 -- === ENTRY: 125479 ===
--- generated: 717bf71bb2fe
+-- generated: c8160a2468a3
 NS.RegisterNamedMob(125479, {
     name = "Tar Spitter",
     subtitle = "Mistlurker",
@@ -2916,7 +2878,6 @@ NS.RegisterNamedMob(125479, {
         { "Status", "Killable" },
     },
     summary = [=[Tar Spitter is a mistlurker located in the Petrified Forest on Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251718,
@@ -2981,7 +2942,7 @@ NS.RegisterNamedMob(125151, {
 -- === END: 125151 ===
 
 -- === ENTRY: 122911 ===
--- generated: e077e4922ff2
+-- generated: 6d7c8397a43b
 NS.RegisterNamedMob(122911, {
     name = "Commander Vecaya",
     subtitle = "Doommaiden · Burning Legion",
@@ -2996,7 +2957,6 @@ NS.RegisterNamedMob(122911, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Vecaya is a doommaiden located on the Xenedar in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Backdraft",
@@ -3029,7 +2989,7 @@ NS.RegisterNamedMob(122911, {
 -- === END: 122911 ===
 
 -- === ENTRY: 125468 ===
--- generated: 632eb7e556eb
+-- generated: 1ed1f9cd4d81
 NS.RegisterNamedMob(125468, {
     name = "Tar Eater",
     subtitle = "Bog beast",
@@ -3043,7 +3003,6 @@ NS.RegisterNamedMob(125468, {
         { "Status", "Killable" },
     },
     summary = [=[Tar Eaters are bog beasts located in the Petrified Forest in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251330,
@@ -3062,7 +3021,7 @@ NS.RegisterNamedMob(125468, {
 -- === END: 125468 ===
 
 -- === ENTRY: 124804 ===
--- generated: c8ba5c390253
+-- generated: 406ff428226a
 NS.RegisterNamedMob(124804, {
     name = "Tereck the Selector",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -3080,7 +3039,6 @@ NS.RegisterNamedMob(124804, {
     summary = [=[
         Tereck the Selector is a rare elite eredar located in a cave in the Petrified Forest in Krokuun. He was capturing Krokul Wranglers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251706,
@@ -3151,7 +3109,7 @@ NS.RegisterNamedMob(122834, {
 -- === END: 122834 ===
 
 -- === ENTRY: 125152 ===
--- generated: 7bdd52d40092
+-- generated: b8e7811fe2fc
 NS.RegisterNamedMob(125152, {
     name = "Vanguard Scout",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -3166,7 +3124,6 @@ NS.RegisterNamedMob(125152, {
         { "Status", "Killable" },
     },
     summary = [=[Vanguard Scouts are eredar located in Krokuun. They are often accompanied by Hunting Soulseekers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tear Down",
@@ -3189,7 +3146,7 @@ NS.RegisterNamedMob(125152, {
 -- === END: 125152 ===
 
 -- === ENTRY: 123464 ===
--- generated: 5f9f511b9452
+-- generated: 0a5cb2715a65
 NS.RegisterNamedMob(123464, {
     name = "Sister Subversia",
     subtitle = "Shivarra · Burning Legion, Coven of Shivarra",
@@ -3205,7 +3162,6 @@ NS.RegisterNamedMob(123464, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Subversia is a shivarra located at Nath'raxas Hold in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251283,
@@ -3262,7 +3218,7 @@ NS.RegisterNamedMob(123464, {
 -- === END: 123464 ===
 
 -- === ENTRY: 120393 ===
--- generated: 9f9c5ce7d2de
+-- generated: b255645fb36b
 NS.RegisterNamedMob(120393, {
     name = "Siegemaster Voraan",
     subtitle = "Fel lord · Burning Legion",
@@ -3279,7 +3235,6 @@ NS.RegisterNamedMob(120393, {
     summary = [=[
         Siegemaster Voraan is a fel lord in Darkfall Ridge in Krokuun. He is the leader of the demon army in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251096,
@@ -3346,7 +3301,7 @@ NS.RegisterNamedMob(208881, {
 -- === END: 208881 ===
 
 -- === ENTRY: 124452 ===
--- generated: 92e45cfdc7ca
+-- generated: 03efda7ed8ae
 NS.RegisterNamedMob(124452, {
     name = "Zul'cur the Ravenous",
     subtitle = "Ur'zul",
@@ -3360,7 +3315,6 @@ NS.RegisterNamedMob(124452, {
         { "Status", "Killable" },
     },
     summary = [=[Zul'cur the Ravenous is an ur'zul located in a cave in the Petrified Forest on Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251355,
@@ -3416,7 +3370,7 @@ NS.RegisterNamedMob(120598, {
 -- === END: 120598 ===
 
 -- === ENTRY: 125110 ===
--- generated: b1fa80420d36
+-- generated: 7a24956c8328
 NS.RegisterNamedMob(125110, {
     name = "Wrathful Ember",
     subtitle = "Entropic elemental",
@@ -3430,7 +3384,6 @@ NS.RegisterNamedMob(125110, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathful Embers are entropic elementals located in Nath'raxas Hold in Krokuun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Sear",

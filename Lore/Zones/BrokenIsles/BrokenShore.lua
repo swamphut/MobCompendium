@@ -29,7 +29,7 @@ NS.RegisterNamedMob(115648, {
 -- === END: 115648 ===
 
 -- === ENTRY: 117516 ===
--- generated: fb78d338e9b6
+-- generated: bc90d02e98f3
 NS.RegisterNamedMob(117516, {
     name = "Arachni Beast",
     subtitle = "Aranasi · Burning Legion",
@@ -44,7 +44,6 @@ NS.RegisterNamedMob(117516, {
         { "Status", "Killable" },
     },
     summary = [=[Arachni Beasts are aranasi located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cruel Slice",
@@ -57,7 +56,7 @@ NS.RegisterNamedMob(117516, {
 -- === END: 117516 ===
 
 -- === ENTRY: 102698 ===
--- generated: b7257651ce55
+-- generated: 5925a7dd71ef
 NS.RegisterNamedMob(102698, {
     name = "Anostronoth",
     subtitle = "Nathrezim · Burning Legion",
@@ -75,7 +74,6 @@ NS.RegisterNamedMob(102698, {
     summary = [=[
         Anostronoth is a nathrezim that first appeared in the Black City during The Battle for Broken Shore (quest). He remained on the isle until the Armies of Legionfall invaded it, after which his status and whereabouts became unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224981,
@@ -99,7 +97,7 @@ NS.RegisterNamedMob(102698, {
 -- === END: 102698 ===
 
 -- === ENTRY: 119171 ===
--- generated: 9d5aac0f1828
+-- generated: 75d6ac74089a
 NS.RegisterNamedMob(119171, {
     name = "Auditor Eye",
     subtitle = "Guardian eye · Burning Legion",
@@ -116,7 +114,6 @@ NS.RegisterNamedMob(119171, {
     summary = [=[
         Auditor Eyes are guardian eyes made by inquisitors, located on the Dreadex in the Broken Shore. They detect stealth and patrol around Dread Auditors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demonic Insight",
@@ -164,7 +161,7 @@ NS.RegisterNamedMob(120267, {
 -- === END: 120267 ===
 
 -- === ENTRY: 102697 ===
--- generated: 10f7ea9a0c6e
+-- generated: f1a4c5c5e064
 NS.RegisterNamedMob(102697, {
     name = "Baelinar",
     subtitle = "Nathrezim · Burning Legion",
@@ -182,7 +179,6 @@ NS.RegisterNamedMob(102697, {
     summary = [=[
         Baelinar is a nathrezim that first appeared in the Black City during The Battle for Broken Shore (quest). He remained on the isle until the Armies of Legionfall invaded it, after which his status and whereabouts became unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224981,
@@ -206,7 +202,7 @@ NS.RegisterNamedMob(102697, {
 -- === END: 102697 ===
 
 -- === ENTRY: 121092 ===
--- generated: 4d5aa785ff7e
+-- generated: cc17dfd65987
 NS.RegisterNamedMob(121092, {
     name = "Anomalous Observer",
     subtitle = "Beholder",
@@ -220,7 +216,6 @@ NS.RegisterNamedMob(121092, {
         { "Status", "Killable" },
     },
     summary = [=[Anomalous Observer is a beholder located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242475,
@@ -239,7 +234,7 @@ NS.RegisterNamedMob(121092, {
 -- === END: 121092 ===
 
 -- === ENTRY: 121046 ===
--- generated: e7517c7f063a
+-- generated: 6ada94a2a064
 NS.RegisterNamedMob(121046, {
     name = "Brother Badatin",
     subtitle = "Skeleton · Burning Legion",
@@ -254,7 +249,6 @@ NS.RegisterNamedMob(121046, {
         { "Status", "Killable" },
     },
     summary = [=[Brother Badatin is a skeleton located at Felfire Pass on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241994,
@@ -301,7 +295,7 @@ NS.RegisterNamedMob(121046, {
 -- === END: 121046 ===
 
 -- === ENTRY: 120570 ===
--- generated: 0f99a8173db9
+-- generated: cf5cfd77689d
 NS.RegisterNamedMob(120570, {
     name = "Agitated Fel Skitterer",
     subtitle = "Deepsea crab",
@@ -317,7 +311,6 @@ NS.RegisterNamedMob(120570, {
     summary = [=[
         Agitated Fel Skitterers are fel-corrupted deepsea crabs located at the Path of Suffering in the Broken Shore. They appear occasionally when digging through Disturbed Mud during Mud Mucking.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196111,
@@ -333,7 +326,7 @@ NS.RegisterNamedMob(120570, {
 -- === END: 120570 ===
 
 -- === ENTRY: 121124 ===
--- generated: 9d95291eafed
+-- generated: dbb1cde82c46
 NS.RegisterNamedMob(121124, {
     name = "Apocron",
     subtitle = "Fel reaver",
@@ -346,7 +339,6 @@ NS.RegisterNamedMob(121124, {
         { "Location", "Coast of Anguish, Broken Shore" },
     },
     summary = [=[Apocron can be found on the Coast of Anguish in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Felfire Missiles",
@@ -398,7 +390,7 @@ NS.RegisterNamedMob(121124, {
 -- === END: 121124 ===
 
 -- === ENTRY: 121049 ===
--- generated: d41e4e763fc1
+-- generated: e0cdb1be1df4
 NS.RegisterNamedMob(121049, {
     name = "Baleful Knight-Captain",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -413,7 +405,6 @@ NS.RegisterNamedMob(121049, {
         { "Status", "Killable" },
     },
     summary = [=[Baleful Knight-Captains are eredar located in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dreadful Charge",
@@ -458,7 +449,7 @@ NS.RegisterNamedMob(98975, {
 -- === END: 98975 ===
 
 -- === ENTRY: 105000 ===
--- generated: d18813d23b34
+-- generated: bbe6bf44e716
 NS.RegisterNamedMob(105000, {
     name = "Aldrachi Soulwraith",
     subtitle = "Fleshbeast",
@@ -474,7 +465,6 @@ NS.RegisterNamedMob(105000, {
     summary = [=[
         Aldrachi Soulwraiths are aldrachi fleshbeasts summoned by Caria Felsoul on the Broken Shore during Vengeance Will Be Ours.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216265,
@@ -520,7 +510,7 @@ NS.RegisterNamedMob(120675, {
 -- === END: 120675 ===
 
 -- === ENTRY: 120748 ===
--- generated: 11f46a4d8925
+-- generated: 8d81ad19cb10
 NS.RegisterNamedMob(120748, {
     name = "Abhorrent Felwing",
     subtitle = "Felbat · Burning Legion",
@@ -535,7 +525,6 @@ NS.RegisterNamedMob(120748, {
         { "Status", "Killable" },
     },
     summary = [=[Abhorrent Felwings are felbats located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -552,7 +541,7 @@ NS.RegisterNamedMob(120748, {
 -- === END: 120748 ===
 
 -- === ENTRY: 105151 ===
--- generated: d6f2176e3565
+-- generated: 63159495c3e6
 NS.RegisterNamedMob(105151, {
     name = "Aldrachi Revenant",
     subtitle = "Voidwraith",
@@ -568,7 +557,6 @@ NS.RegisterNamedMob(105151, {
     summary = [=[
         The Aldrachi Revenant is an aldrachi voidwraith created by Caria Felsoul from a Felsoul Legionnaire in the Lost Temple on the Broken Shore during Vengeance Will Be Ours.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208196,
@@ -587,7 +575,7 @@ NS.RegisterNamedMob(105151, {
 -- === END: 105151 ===
 
 -- === ENTRY: 112931 ===
--- generated: 603d6ee54e37
+-- generated: 4212e918e445
 NS.RegisterNamedMob(112931, {
     name = "Azoran",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -607,7 +595,6 @@ NS.RegisterNamedMob(112931, {
 
         An order leader worked with Lyana Darksorrow to undo Azoran's plans. They killed his most powerful lieutenants and retrieved the key shards that could open the only portal to the Lightbreaker. While Lyana guarded the portal to prevent Legion reinforcements from intervening, the order leader boarded the ship and killed Azoran.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demonic Grasp",
@@ -642,7 +629,7 @@ NS.RegisterNamedMob(112931, {
 -- === END: 112931 ===
 
 -- === ENTRY: 121016 ===
--- generated: 7becfd137516
+-- generated: 96c85b45c1a3
 NS.RegisterNamedMob(121016, {
     name = "Aqueux",
     subtitle = "Kraken",
@@ -656,7 +643,6 @@ NS.RegisterNamedMob(121016, {
         { "Status", "Killable" },
     },
     summary = [=[Aqueux is a kraken located in the Forlorn Depths in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Salty Barrage",
@@ -725,7 +711,7 @@ NS.RegisterNamedMob(120126, {
 -- === END: 120126 ===
 
 -- === ENTRY: 117420 ===
--- generated: 9bf226b06ead
+-- generated: f332a7827f70
 NS.RegisterNamedMob(117420, {
     name = "Barshagax",
     subtitle = "Fel lord · Burning Legion",
@@ -740,7 +726,6 @@ NS.RegisterNamedMob(117420, {
         { "Status", "Killable" },
     },
     summary = [=[Barshagax is a fel lord located in the Lost Temple on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223447,
@@ -768,7 +753,7 @@ NS.RegisterNamedMob(117420, {
 -- === END: 117420 ===
 
 -- === ENTRY: 109332 ===
--- generated: b0cd3ef86413
+-- generated: e6e2882cc005
 NS.RegisterNamedMob(109332, {
     name = "Bloodtotem Ancestor",
     subtitle = "Highmountain tauren · Bloodtotem tribe",
@@ -785,7 +770,6 @@ NS.RegisterNamedMob(109332, {
     summary = [=[
         Bloodtotem Ancestors are Highmountain tauren ghosts summoned in Highmountain by Novice Acolytes in Feltotem Caverns and Taurnash the Heretic in Feltotem, and by Feltotem Necromancers on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217581,
@@ -809,7 +793,7 @@ NS.RegisterNamedMob(109332, {
 -- === END: 109332 ===
 
 -- === ENTRY: 117425 ===
--- generated: a6d774b74a5f
+-- generated: a54d357f342c
 NS.RegisterNamedMob(117425, {
     name = "Brood Beast",
     subtitle = "Aranasi",
@@ -823,7 +807,6 @@ NS.RegisterNamedMob(117425, {
         { "Status", "Killable" },
     },
     summary = [=[Brood Beasts are aranasi located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213620,
@@ -873,7 +856,7 @@ NS.RegisterNamedMob(118660, {
 -- === END: 118660 ===
 
 -- === ENTRY: burning_sentry ===
--- generated: e333b1b9e000
+-- generated: 612c57e9ca0b
 NS.RegisterNamedMob("burning_sentry", {
     name = "Burning Sentry",
     subtitle = "Overfiend · Burning Legion",
@@ -892,7 +875,6 @@ NS.RegisterNamedMob("burning_sentry", {
 
         They can notably appear during the battle with Krosus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Eruption",
@@ -940,7 +922,7 @@ NS.RegisterNamedMob(116951, {
 -- === END: 116951 ===
 
 -- === ENTRY: 121176 ===
--- generated: 8d0d418daeac
+-- generated: 9ac2f4fd56d1
 NS.RegisterNamedMob(121176, {
     name = "Bone Crawler Juvenile",
     subtitle = "Bone worm",
@@ -954,7 +936,6 @@ NS.RegisterNamedMob(121176, {
         { "Status", "Killable" },
     },
     summary = [=[Bone Crawler Juveniles are bone worms located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170762,
@@ -991,7 +972,7 @@ NS.RegisterNamedMob(117352, {
 -- === END: 117352 ===
 
 -- === ENTRY: battlesworn_nether_mage ===
--- generated: a631977f1a52
+-- generated: 4733902f0934
 NS.RegisterNamedMob("battlesworn_nether_mage", {
     name = "Battlesworn Nether-Mage",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1008,7 +989,6 @@ NS.RegisterNamedMob("battlesworn_nether_mage", {
     summary = [=[
         Battlesworn Nether-Mages are man'ari eredar summoned from Sentinax portals throughout the Broken Shore, and found near Thunder Totem in Highmountain during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203108,
@@ -1038,7 +1018,7 @@ NS.RegisterNamedMob("battlesworn_nether_mage", {
 -- === END: battlesworn_nether_mage ===
 
 -- === ENTRY: 118281 ===
--- generated: d09cc59a0f95
+-- generated: 5a68d8109694
 NS.RegisterNamedMob(118281, {
     name = "Burning Felcinder",
     subtitle = "Unbound fire elemental",
@@ -1052,7 +1032,6 @@ NS.RegisterNamedMob(118281, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Felcinders are fel unbound fire elementals located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -1076,7 +1055,7 @@ NS.RegisterNamedMob(118281, {
 -- === END: 118281 ===
 
 -- === ENTRY: 119718 ===
--- generated: 50da9bacba02
+-- generated: 347fe09591e3
 NS.RegisterNamedMob(119718, {
     name = "Imp Mother Bruva",
     subtitle = "Imp mother · Burning Legion",
@@ -1091,7 +1070,6 @@ NS.RegisterNamedMob(119718, {
         { "Status", "Killable" },
     },
     summary = [=[Imp Mother Bruva is an imp mother located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200582,
@@ -1130,7 +1108,7 @@ NS.RegisterNamedMob(119718, {
 -- === END: 119718 ===
 
 -- === ENTRY: 120837 ===
--- generated: 54ebbbaa3871
+-- generated: 41d43f85858d
 NS.RegisterNamedMob(120837, {
     name = "Bladefury Enforcer",
     subtitle = "Wrathguard · Burning Legion",
@@ -1145,7 +1123,6 @@ NS.RegisterNamedMob(120837, {
         { "Status", "Killable" },
     },
     summary = [=[Bladefury Enforcers are wrathguard located in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dread Blades",
@@ -1178,7 +1155,7 @@ NS.RegisterNamedMob(120837, {
 -- === END: 120837 ===
 
 -- === ENTRY: 118634 ===
--- generated: ba48d8ef2b59
+-- generated: 3aed2c8f9836
 NS.RegisterNamedMob(118634, {
     name = "Bristleback Boar",
     subtitle = "Boar",
@@ -1193,7 +1170,6 @@ NS.RegisterNamedMob(118634, {
         { "Status", "Killable" },
     },
     summary = [=[Bristleback Boars are boars located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3385,
@@ -1231,7 +1207,7 @@ NS.RegisterNamedMob(120968, {
 -- === END: 120968 ===
 
 -- === ENTRY: 117239 ===
--- generated: 9d6bdb271ae8
+-- generated: 6a95f1e08086
 NS.RegisterNamedMob(117239, {
     name = "Brutallus (Broken Shore)",
     subtitle = "Annihilan · Burning Legion",
@@ -1247,7 +1223,6 @@ NS.RegisterNamedMob(117239, {
     summary = [=[
         Brutallus is a pit lord in the Broken Shore. He is one of four Broken Shore world bosses that have a chance to become available to players while the Nether Disruptor building is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Meteor Slash",
@@ -1329,7 +1304,7 @@ NS.RegisterNamedMob(117239, {
 -- === END: 117239 ===
 
 -- === ENTRY: 117778 ===
--- generated: c64218f75ea5
+-- generated: 41162b4a87df
 NS.RegisterNamedMob(117778, {
     name = "Cooling Slag Globule",
     subtitle = "Ooze",
@@ -1343,7 +1318,6 @@ NS.RegisterNamedMob(117778, {
         { "Status", "Killable" },
     },
     summary = [=[Cooling Slag Globules are oozes located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Glob",
@@ -1360,7 +1334,7 @@ NS.RegisterNamedMob(117778, {
 -- === END: 117778 ===
 
 -- === ENTRY: 118162 ===
--- generated: 782a927c2c45
+-- generated: 92003cb2a2bf
 NS.RegisterNamedMob(118162, {
     name = "Darkstone Trickster",
     subtitle = "Imp · Burning Legion",
@@ -1375,7 +1349,6 @@ NS.RegisterNamedMob(118162, {
         { "Status", "Killable" },
     },
     summary = [=[Darkstone Tricksters are imps located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -1393,7 +1366,7 @@ NS.RegisterNamedMob(118162, {
 -- === END: 118162 ===
 
 -- === ENTRY: 91697 ===
--- generated: 22c0ed069852
+-- generated: fc253c9f32a6
 NS.RegisterNamedMob(91697, {
     name = "Dark Inquisitor",
     subtitle = "Inquisitor · Burning Legion",
@@ -1411,7 +1384,6 @@ NS.RegisterNamedMob(91697, {
     summary = [=[
         Dark Inquisitors are inquisitors located on the Broken Shore. They were first encountered by the Silver Hand and later by the Armies of Legionfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Icy Grasp",
@@ -1477,7 +1449,7 @@ NS.RegisterNamedMob(119204, {
 -- === END: 119204 ===
 
 -- === ENTRY: 120896 ===
--- generated: e51d2c75f223
+-- generated: 392366d474ae
 NS.RegisterNamedMob(120896, {
     name = "Dark Tormentor",
     subtitle = "Inquisitor · Burning Legion",
@@ -1492,7 +1464,6 @@ NS.RegisterNamedMob(120896, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Tormentors are inquisitor located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowfrost Shard",
@@ -1567,7 +1538,7 @@ NS.RegisterNamedMob(99611, {
 -- === END: 99611 ===
 
 -- === ENTRY: 116276 ===
--- generated: 3b37808246d4
+-- generated: 33e5510148a8
 NS.RegisterNamedMob(116276, {
     name = "Chaosborn Champion",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1582,7 +1553,6 @@ NS.RegisterNamedMob(116276, {
         { "Status", "Killable" },
     },
     summary = [=[Chaosborn Champions are man'ari eredar located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Defiled Consecration",
@@ -1611,7 +1581,7 @@ NS.RegisterNamedMob(116276, {
 -- === END: 116276 ===
 
 -- === ENTRY: 119673 ===
--- generated: 5f6a9a3ae1ef
+-- generated: f34a7fa2e724
 NS.RegisterNamedMob(119673, {
     name = "Cursed Pillager",
     subtitle = "Wyrmtongue",
@@ -1628,7 +1598,6 @@ NS.RegisterNamedMob(119673, {
     summary = [=[
         Cursed Pillagers are wyrmtongues located on the Broken Shore and in Highmountain during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Worms",
@@ -1742,7 +1711,7 @@ NS.RegisterNamedMob(118323, {
 -- === END: 118323 ===
 
 -- === ENTRY: 118252 ===
--- generated: a8ba4ff983ea
+-- generated: 3a4a2e5567d6
 NS.RegisterNamedMob(118252, {
     name = "Darkstone Basilisk",
     subtitle = "Basilisk",
@@ -1756,7 +1725,6 @@ NS.RegisterNamedMob(118252, {
         { "Status", "Killable" },
     },
     summary = [=[Darkstone Basilisks are basilisks located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214388,
@@ -1796,7 +1764,7 @@ NS.RegisterNamedMob(117754, {
 -- === END: 117754 ===
 
 -- === ENTRY: 120669 ===
--- generated: d8d053bdbeda
+-- generated: 78da7c17d825
 NS.RegisterNamedMob(120669, {
     name = "Dark Felshrieker",
     subtitle = "Felbat · Burning Legion",
@@ -1811,7 +1779,6 @@ NS.RegisterNamedMob(120669, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Felshriekers are felbats located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Caustic Bite",
@@ -1861,7 +1828,7 @@ NS.RegisterNamedMob(118788, {
 -- === END: 118788 ===
 
 -- === ENTRY: 117089 ===
--- generated: de63d42558f3
+-- generated: bf0b946c19e9
 NS.RegisterNamedMob(117089, {
     name = "Inquisitor Chillbane",
     subtitle = "Inquisitor · Burning Legion",
@@ -1876,7 +1843,6 @@ NS.RegisterNamedMob(117089, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Chillbane is an inquisitor located at the Garrison of the Fel on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241943,
@@ -1900,7 +1866,7 @@ NS.RegisterNamedMob(117089, {
 -- === END: 117089 ===
 
 -- === ENTRY: 120969 ===
--- generated: 4a9fc5ff37ec
+-- generated: 1509e6d0a729
 NS.RegisterNamedMob(120969, {
     name = "Crazed Felblade",
     subtitle = "Felguard · Burning Legion",
@@ -1917,7 +1883,6 @@ NS.RegisterNamedMob(120969, {
     summary = [=[
         Crazed Felblades are felguard found at Vengeance Point on the Broken Shore during Vengeance Point (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204179,
@@ -1937,7 +1902,7 @@ NS.RegisterNamedMob(120969, {
 -- === END: 120969 ===
 
 -- === ENTRY: 120577 ===
--- generated: 992d14dfda5a
+-- generated: 1d66c05f4689
 NS.RegisterNamedMob(120577, {
     name = "Darkfiend Devourer",
     subtitle = "Felstalker · Burning Legion",
@@ -1952,7 +1917,6 @@ NS.RegisterNamedMob(120577, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfiend Devourers are felstalkers summoned from Sentinax portals on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232975,
@@ -1971,7 +1935,7 @@ NS.RegisterNamedMob(120577, {
 -- === END: 120577 ===
 
 -- === ENTRY: 120580 ===
--- generated: 4c33bf17463d
+-- generated: b703c817fc7a
 NS.RegisterNamedMob(120580, {
     name = "Dark Ritualist (Broken Shore)",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1986,7 +1950,6 @@ NS.RegisterNamedMob(120580, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Ritualists are man'ari eredar summoned from Sentinax portals on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183345,
@@ -2010,7 +1973,7 @@ NS.RegisterNamedMob(120580, {
 -- === END: 120580 ===
 
 -- === ENTRY: 120870 ===
--- generated: 90c3421c6363
+-- generated: 4932a6b03221
 NS.RegisterNamedMob(120870, {
     name = "Dread Interrogator",
     subtitle = "Inquisitor · Burning Legion",
@@ -2026,7 +1989,6 @@ NS.RegisterNamedMob(120870, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Interrogators can be found in the Assault on Broken Shore scenario and on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238584,
@@ -2105,7 +2067,7 @@ NS.RegisterNamedMob(119154, {
 -- === END: 119154 ===
 
 -- === ENTRY: 118683 ===
--- generated: 84c1d3183379
+-- generated: 6d19064a0107
 NS.RegisterNamedMob(118683, {
     name = "Deepsurge Defender",
     subtitle = "Naga · Deepsurge",
@@ -2124,7 +2086,6 @@ NS.RegisterNamedMob(118683, {
 
         They were later empowered with the fel by Harrowing Corruptors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Caustic Slice",
@@ -2302,7 +2263,7 @@ NS.RegisterNamedMob(118680, {
 -- === END: 118680 ===
 
 -- === ENTRY: 120662 ===
--- generated: d57052cda67f
+-- generated: e8e936187eb4
 NS.RegisterNamedMob(120662, {
     name = "Doombringer (Broken Isles)",
     subtitle = "Doomguard · Burning Legion",
@@ -2320,7 +2281,6 @@ NS.RegisterNamedMob(120662, {
     summary = [=[
         Doombringers are doomguard located on the Broken Shore. They also appear in Highmountain and Stormheim during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239513,
@@ -2370,7 +2330,7 @@ NS.RegisterNamedMob(117422, {
 -- === END: 117422 ===
 
 -- === ENTRY: 120226 ===
--- generated: ab397b849ef4
+-- generated: 328ece320392
 NS.RegisterNamedMob(120226, {
     name = "Deadwood Roc",
     subtitle = "Roc · Deadwood",
@@ -2385,7 +2345,6 @@ NS.RegisterNamedMob(120226, {
         { "Status", "Killable" },
     },
     summary = [=[Deadwood Rocs are rocs located in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Festering Beak",
@@ -2445,7 +2404,7 @@ NS.RegisterNamedMob(117294, {
 -- === END: 117294 ===
 
 -- === ENTRY: 120582 ===
--- generated: 0c88a9207bcb
+-- generated: c675a40a6b64
 NS.RegisterNamedMob(120582, {
     name = "Debilitating Eye (observer)",
     subtitle = "Observer",
@@ -2459,7 +2418,6 @@ NS.RegisterNamedMob(120582, {
         { "Status", "Killable" },
     },
     summary = [=[Debilitating Eyes are observers located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242069,
@@ -2513,7 +2471,7 @@ NS.RegisterNamedMob(120582, {
 -- === END: 120582 ===
 
 -- === ENTRY: 118315 ===
--- generated: f274aba24b9b
+-- generated: 2d2b69c8ea4d
 NS.RegisterNamedMob(118315, {
     name = "Earthtwisting Defiler",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2528,7 +2486,6 @@ NS.RegisterNamedMob(118315, {
         { "Status", "Killable" },
     },
     summary = [=[Earthtwisting Defilers are man'ari eredar located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239892,
@@ -2573,7 +2530,7 @@ NS.RegisterNamedMob(118315, {
 -- === END: 118315 ===
 
 -- === ENTRY: 116479 ===
--- generated: f0fb9d3268eb
+-- generated: 714e1a620e9a
 NS.RegisterNamedMob(116479, {
     name = "Eredar Overseer (Broken Shore)",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2589,7 +2546,6 @@ NS.RegisterNamedMob(116479, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Overseers are man'ari eredar located on the Broken Shore. Some of them summon Voidwalkers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Bargain",
@@ -2625,7 +2581,7 @@ NS.RegisterNamedMob(116479, {
 -- === END: 116479 ===
 
 -- === ENTRY: 117095 ===
--- generated: 7094af79bce0
+-- generated: 76073b2657ec
 NS.RegisterNamedMob(117095, {
     name = "Dreadblade Annihilator",
     subtitle = "Wrathguard · Burning Legion",
@@ -2640,7 +2596,6 @@ NS.RegisterNamedMob(117095, {
         { "Status", "Killable" },
     },
     summary = [=[The Dreadblade Annihilator is a wrathguard found patrolling Wrynnfall in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219654,
@@ -2666,7 +2621,7 @@ NS.RegisterNamedMob(117095, {
 -- === END: 117095 ===
 
 -- === ENTRY: 117201 ===
--- generated: 17f681781be2
+-- generated: a06142eabd05
 NS.RegisterNamedMob(117201, {
     name = "Fel Brew Spreader",
     subtitle = "Fel spreader · Burning Legion",
@@ -2682,7 +2637,6 @@ NS.RegisterNamedMob(117201, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Brew Spreaders are Fel spreaders located in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Brew",
@@ -2703,7 +2657,7 @@ NS.RegisterNamedMob(117201, {
 -- === END: 117201 ===
 
 -- === ENTRY: 118993 ===
--- generated: 4b28e0ebbf33
+-- generated: a1182818bd83
 NS.RegisterNamedMob(118993, {
     name = "Dreadeye",
     subtitle = "Basilisk",
@@ -2717,7 +2671,6 @@ NS.RegisterNamedMob(118993, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadeye is a basilisk located in the Jagged Cove on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Breath",
@@ -2742,7 +2695,7 @@ NS.RegisterNamedMob(118993, {
 -- === END: 118993 ===
 
 -- === ENTRY: 119692 ===
--- generated: 7bcf8301fbb2
+-- generated: e9172be447f7
 NS.RegisterNamedMob(119692, {
     name = "Fel Houndmaster",
     subtitle = "Wrathguard · Burning Legion",
@@ -2757,7 +2710,6 @@ NS.RegisterNamedMob(119692, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Houndmasters are wrathguard located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Smoke Bomb",
@@ -2770,7 +2722,7 @@ NS.RegisterNamedMob(119692, {
 -- === END: 119692 ===
 
 -- === ENTRY: 121107 ===
--- generated: daaf026cf238
+-- generated: 86482f6f6faf
 NS.RegisterNamedMob(121107, {
     name = "Lady Eldrathe",
     subtitle = "Fal'dorei · Burning Legion",
@@ -2785,7 +2737,6 @@ NS.RegisterNamedMob(121107, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Eldrathe is a fal'dorei located at the Weeping Terrace on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242033,
@@ -2937,7 +2888,7 @@ NS.RegisterNamedMob(121344, {
 -- === END: 121344 ===
 
 -- === ENTRY: 118851 ===
--- generated: 9fc495b450e7
+-- generated: c8ac6d069cc1
 NS.RegisterNamedMob(118851, {
     name = "Eredar Voidweaver",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2952,7 +2903,6 @@ NS.RegisterNamedMob(118851, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Voidweavers are man'ari eredar located in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237551,
@@ -2980,7 +2930,7 @@ NS.RegisterNamedMob(118851, {
 -- === END: 118851 ===
 
 -- === ENTRY: 116166 ===
--- generated: cba7fd1f5223
+-- generated: 479936337dc0
 NS.RegisterNamedMob(116166, {
     name = "Eye of Gurgh",
     subtitle = "Darkglare · Burning Legion",
@@ -2995,7 +2945,6 @@ NS.RegisterNamedMob(116166, {
         { "Status", "Killable" },
     },
     summary = [=[Eye of Gurgh is a darkglare located in the Felsworn Vault on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242069,
@@ -3050,7 +2999,7 @@ NS.RegisterNamedMob(116166, {
 -- === END: 116166 ===
 
 -- === ENTRY: 116996 ===
--- generated: dc81db0aa20a
+-- generated: 46298e1e3548
 NS.RegisterNamedMob(116996, {
     name = "Dreadwing Terror",
     subtitle = "Felbat · Burning Legion",
@@ -3066,7 +3015,6 @@ NS.RegisterNamedMob(116996, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadwing Terrors are felbats located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -3079,7 +3027,7 @@ NS.RegisterNamedMob(116996, {
 -- === END: 116996 ===
 
 -- === ENTRY: fel_beast ===
--- generated: efbfb2784b0e
+-- generated: 970e1176b17d
 NS.RegisterNamedMob("fel_beast", {
     name = "Fel Beast",
     subtitle = "Fel beast · Burning Legion",
@@ -3094,7 +3042,6 @@ NS.RegisterNamedMob("fel_beast", {
         { "Status", "Killable" },
     },
     summary = [=[Fel Beasts are fel beasts located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240965,
@@ -3115,7 +3062,7 @@ NS.RegisterNamedMob("fel_beast", {
 -- === END: fel_beast ===
 
 -- === ENTRY: 108646 ===
--- generated: 886c23c1877b
+-- generated: 9c148c76181b
 NS.RegisterNamedMob(108646, {
     name = "Eredar Shadow-Trapper",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -3130,7 +3077,6 @@ NS.RegisterNamedMob(108646, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Shadow-Trappers are man'ari eredar located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215724,
@@ -3144,7 +3090,7 @@ NS.RegisterNamedMob(108646, {
 -- === END: 108646 ===
 
 -- === ENTRY: 121070 ===
--- generated: 80f2e163ac14
+-- generated: 3b21204ed58b
 NS.RegisterNamedMob(121070, {
     name = "Erratic Imp",
     subtitle = "Imp · Burning Legion",
@@ -3161,7 +3107,6 @@ NS.RegisterNamedMob(121070, {
     summary = [=[
         Erratic Imps are imps that spawn alongside the Volatile Imp when it is summoned from an Unstable Nether Portal on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireblast",
@@ -3178,7 +3123,7 @@ NS.RegisterNamedMob(121070, {
 -- === END: 121070 ===
 
 -- === ENTRY: 108686 ===
--- generated: f925520d8eec
+-- generated: e6a500dc0ab7
 NS.RegisterNamedMob(108686, {
     name = "Fel Familiar",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -3195,7 +3140,6 @@ NS.RegisterNamedMob(108686, {
     summary = [=[
         Fel Familiars are man'ari eredar who spawn at Hope's End on the Broken Shore during Vengeance Will Be Ours.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215849,
@@ -3209,7 +3153,7 @@ NS.RegisterNamedMob(108686, {
 -- === END: 108686 ===
 
 -- === ENTRY: 97176 ===
--- generated: 0971ded98334
+-- generated: 453ab9e1313c
 NS.RegisterNamedMob(97176, {
     name = "Eredar Enslaver",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -3224,7 +3168,6 @@ NS.RegisterNamedMob(97176, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Enslavers are man'ari eredar found on the Broken Shore during Return to the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220926,
@@ -3243,7 +3186,7 @@ NS.RegisterNamedMob(97176, {
 -- === END: 97176 ===
 
 -- === ENTRY: 120197 ===
--- generated: 8dfcde7c3cc4
+-- generated: 9f90f21db71c
 NS.RegisterNamedMob(120197, {
     name = "Felborne Trapper",
     subtitle = "Nightborne · Felborne",
@@ -3259,7 +3202,6 @@ NS.RegisterNamedMob(120197, {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Trappers are felborne located in Suramar and on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239665,
@@ -3295,7 +3237,7 @@ NS.RegisterNamedMob(120197, {
 -- === END: 120197 ===
 
 -- === ENTRY: 117706 ===
--- generated: c800d82b4db6
+-- generated: 2299b826f75c
 NS.RegisterNamedMob(117706, {
     name = "Fel Stormdrake",
     subtitle = "Storm drake · Felskorn",
@@ -3312,7 +3254,6 @@ NS.RegisterNamedMob(117706, {
     summary = [=[
         Fel Stormdrakes are fel-corrupted storm drakes located in the Garrison of the Fel on the Broken Shore. They are the mounts of Felskorn Drakeriders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Feflame Breath",
@@ -3338,7 +3279,7 @@ NS.RegisterNamedMob(117706, {
 -- === END: 117706 ===
 
 -- === ENTRY: 118294 ===
--- generated: 691a3f397f51
+-- generated: 54f1aa121b39
 NS.RegisterNamedMob(118294, {
     name = "Felbound Spirit",
     subtitle = "Night elf",
@@ -3356,7 +3297,6 @@ NS.RegisterNamedMob(118294, {
 
         They are bound to the Burning Legion through an ancient pact.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -3422,7 +3362,7 @@ NS.RegisterNamedMob(118294, {
 -- === END: 118294 ===
 
 -- === ENTRY: 117430 ===
--- generated: 56ed58d2f3ad
+-- generated: 32469b19c2f7
 NS.RegisterNamedMob(117430, {
     name = "Felblade Guardian",
     subtitle = "Felguard · Burning Legion",
@@ -3437,7 +3377,6 @@ NS.RegisterNamedMob(117430, {
         { "Status", "Killable" },
     },
     summary = [=[Felblade Guardians are felguard located in the Lost Temple on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233048,
@@ -3498,7 +3437,7 @@ NS.RegisterNamedMob(117404, {
 -- === END: 117404 ===
 
 -- === ENTRY: 119603 ===
--- generated: 36e54bd6621b
+-- generated: dee92bb9c3a9
 NS.RegisterNamedMob(119603, {
     name = "Fel Soulwarden",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -3513,7 +3452,6 @@ NS.RegisterNamedMob(119603, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Soulwardens are jailers located in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Anguished Souls",
@@ -3542,7 +3480,7 @@ NS.RegisterNamedMob(119603, {
 -- === END: 119603 ===
 
 -- === ENTRY: 120698 ===
--- generated: 7129bb6e459b
+-- generated: 885a73b53818
 NS.RegisterNamedMob(120698, {
     name = "Felbound Pyromage",
     subtitle = "Man'ari eredar",
@@ -3559,7 +3497,6 @@ NS.RegisterNamedMob(120698, {
     summary = [=[
         Felbound Pyromagi are man'ari eredar located on the Broken Shore and in Highmountain during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -3665,7 +3602,7 @@ NS.RegisterNamedMob(116218, {
 -- === END: 116218 ===
 
 -- === ENTRY: 117325 ===
--- generated: 036cab638bb8
+-- generated: 96240796c7bb
 NS.RegisterNamedMob(117325, {
     name = "Felborne Abjurer",
     subtitle = "Nightborne · Felborne",
@@ -3681,7 +3618,6 @@ NS.RegisterNamedMob(117325, {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Abjurers are felborne located in the Weeping Terrace on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 234806,
@@ -3732,7 +3668,7 @@ NS.RegisterNamedMob(117325, {
 -- === END: 117325 ===
 
 -- === ENTRY: 116118 ===
--- generated: e2cce2e701c2
+-- generated: a3492e520d3c
 NS.RegisterNamedMob(116118, {
     name = "Felborne Magus",
     subtitle = "Nightborne · Felborne",
@@ -3750,7 +3686,6 @@ NS.RegisterNamedMob(116118, {
     summary = [=[
         Felborne Magi are felborne located in Suramar City and Felborne Outpost in Suramar and on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203761,
@@ -3789,7 +3724,7 @@ NS.RegisterNamedMob(116118, {
 -- === END: 116118 ===
 
 -- === ENTRY: fel_spreader ===
--- generated: 4bc1481d2028
+-- generated: 7f8377e1701c
 NS.RegisterNamedMob("fel_spreader", {
     name = "Fel Spreader",
     subtitle = "Fel spreader",
@@ -3804,7 +3739,6 @@ NS.RegisterNamedMob("fel_spreader", {
     summary = [=[
         Fel Spreaders are fel spreaders located in Mardum, Tian Monastery in the Jade Forest, the Broken Shore, Eredath, and Val'sharah during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning",
@@ -3872,7 +3806,7 @@ NS.RegisterNamedMob(112949, {
 -- === END: 112949 ===
 
 -- === ENTRY: 120681 ===
--- generated: 7b81a28bf548
+-- generated: 1953850eb9a8
 NS.RegisterNamedMob(120681, {
     name = "Fel Obliterator",
     subtitle = "Fel reaver · Burning Legion",
@@ -3889,7 +3823,6 @@ NS.RegisterNamedMob(120681, {
     summary = [=[
         Fel Obliterator is a fel reaver located in the Broken Shore. Automaton servants of the Burning Legion, they bear a resemblance to the Garothi Worldbreaker. They can be summoned from the Sentinax.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226214,
@@ -3925,7 +3858,7 @@ NS.RegisterNamedMob(120681, {
 -- === END: 120681 ===
 
 -- === ENTRY: 120318 ===
--- generated: 4dd23289c781
+-- generated: 54a95e65f360
 NS.RegisterNamedMob(120318, {
     name = "Fel-twisted Elemental",
     subtitle = "Entropic elemental",
@@ -3939,7 +3872,6 @@ NS.RegisterNamedMob(120318, {
         { "Status", "Killable" },
     },
     summary = [=[Fel-twisted Elementals are entropic elementals located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239500,
@@ -3973,7 +3905,7 @@ NS.RegisterNamedMob(118678, {
 -- === END: 118678 ===
 
 -- === ENTRY: 117549 ===
--- generated: 25d7a1ad4bac
+-- generated: 83d77714ad32
 NS.RegisterNamedMob(117549, {
     name = "Felblade Skirmisher",
     subtitle = "Felguard · Burning Legion",
@@ -3990,7 +3922,6 @@ NS.RegisterNamedMob(117549, {
     summary = [=[
         Felblade Skirmishers are two felguard that spawn alongside Felbringer Xar'thok at the Garrison of the Fel on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204092,
@@ -4004,7 +3935,7 @@ NS.RegisterNamedMob(117549, {
 -- === END: 117549 ===
 
 -- === ENTRY: 117188 ===
--- generated: 3be013aeab3b
+-- generated: 4d976d65f6f1
 NS.RegisterNamedMob(117188, {
     name = "Felfallen Combatant",
     subtitle = "Burning Legion",
@@ -4020,7 +3951,6 @@ NS.RegisterNamedMob(117188, {
     summary = [=[
         Felfallen Combatant are humanoids corrupted by fel energies located on Deadwood Landing on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240151,
@@ -4045,7 +3975,7 @@ NS.RegisterNamedMob(117188, {
 -- === END: 117188 ===
 
 -- === ENTRY: 119203 ===
--- generated: b8a3c077eb4c
+-- generated: e3668613b857
 NS.RegisterNamedMob(119203, {
     name = "Felrage Slaver",
     subtitle = "Naga · Felrage",
@@ -4060,7 +3990,6 @@ NS.RegisterNamedMob(119203, {
         { "Status", "Killable" },
     },
     summary = [=[Felrage Slavers are fel-corrupted naga located in Felrage Strand on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241197,
@@ -4100,7 +4029,7 @@ NS.RegisterNamedMob(119203, {
 -- === END: 119203 ===
 
 -- === ENTRY: 117091 ===
--- generated: afe6780c4ccc
+-- generated: ef3ed53b592a
 NS.RegisterNamedMob(117091, {
     name = "Felmaw Emberfiend",
     subtitle = "Fel beast · Burning Legion",
@@ -4115,7 +4044,6 @@ NS.RegisterNamedMob(117091, {
         { "Status", "Killable" },
     },
     summary = [=[Felmaw Emberfiend is a fel beast located at the Impsorrow Approach on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233163,
@@ -4140,7 +4068,7 @@ NS.RegisterNamedMob(117091, {
 -- === END: 117091 ===
 
 -- === ENTRY: 117403 ===
--- generated: 88efa528978f
+-- generated: 271e0ba5e7f1
 NS.RegisterNamedMob(117403, {
     name = "Felrage Skrog",
     subtitle = "Sea giant · Felrage",
@@ -4156,7 +4084,6 @@ NS.RegisterNamedMob(117403, {
         { "Status", "Killable" },
     },
     summary = [=[Felrage Skrogs are sea giants found at Felrage Strand on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241189,
@@ -4253,7 +4180,7 @@ NS.RegisterNamedMob(120103, {
 -- === END: 120103 ===
 
 -- === ENTRY: 117413 ===
--- generated: a8bb68cd856e
+-- generated: 7d04b403130a
 NS.RegisterNamedMob(117413, {
     name = "Felrage Marauder",
     subtitle = "Naga · Felrage",
@@ -4268,7 +4195,6 @@ NS.RegisterNamedMob(117413, {
         { "Status", "Killable" },
     },
     summary = [=[Felrage Marauders are fel-corrupted naga located in Felrage Strand on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Blade",
@@ -4300,7 +4226,7 @@ NS.RegisterNamedMob(117413, {
 -- === END: 117413 ===
 
 -- === ENTRY: 117718 ===
--- generated: 80a1a6b72ac3
+-- generated: e758325e17be
 NS.RegisterNamedMob(117718, {
     name = "Felforge Laborer",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -4315,7 +4241,6 @@ NS.RegisterNamedMob(117718, {
         { "Status", "Killable" },
     },
     summary = [=[Felforge Laborers are wyrmtongues located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Jar of Spiders",
@@ -4334,7 +4259,7 @@ NS.RegisterNamedMob(117718, {
 -- === END: 117718 ===
 
 -- === ENTRY: 117492 ===
--- generated: cb040dd1ac95
+-- generated: 92cd79557e73
 NS.RegisterNamedMob(117492, {
     name = "Felrage Enchantress",
     subtitle = "Naga · Felrage",
@@ -4349,7 +4274,6 @@ NS.RegisterNamedMob(117492, {
         { "Status", "Killable" },
     },
     summary = [=[Felrage Enchantresses are fel-corrupted naga located in Felrage Strand on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Chain Lightning",
@@ -4377,7 +4301,7 @@ NS.RegisterNamedMob(117492, {
 -- === END: 117492 ===
 
 -- === ENTRY: 120816 ===
--- generated: 17710c2dc660
+-- generated: b65182fa7bf2
 NS.RegisterNamedMob(120816, {
     name = "Felfin Cursecaller",
     subtitle = "Murloc · Felfin",
@@ -4392,7 +4316,6 @@ NS.RegisterNamedMob(120816, {
         { "Status", "Killable" },
     },
     summary = [=[Felfin Cursecallers are fel-corrupted murlocs located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231735,
@@ -4418,7 +4341,7 @@ NS.RegisterNamedMob(120816, {
 -- === END: 120816 ===
 
 -- === ENTRY: 119270 ===
--- generated: 33a2c8a56ea6
+-- generated: 8dcb844639e3
 NS.RegisterNamedMob(119270, {
     name = "Felrage Defender",
     subtitle = "Felguard · Burning Legion, Felrage",
@@ -4433,7 +4356,6 @@ NS.RegisterNamedMob(119270, {
         { "Status", "Killable" },
     },
     summary = [=[Felrage Defenders are felguard located in Felrage Strand on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Emblazoned Swipe",
@@ -4468,7 +4390,7 @@ NS.RegisterNamedMob(119270, {
 -- === END: 119270 ===
 
 -- === ENTRY: felfire_supplicant ===
--- generated: fa3c1eff0544
+-- generated: 3bddb2c70ba9
 NS.RegisterNamedMob("felfire_supplicant", {
     name = "Felfire Supplicant",
     subtitle = "Cult of the Green Flame",
@@ -4481,7 +4403,6 @@ NS.RegisterNamedMob("felfire_supplicant", {
         { "Status", "Killable" },
     },
     summary = [=[Felfire Supplicants are warlocks located in on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238984,
@@ -4528,7 +4449,7 @@ NS.RegisterNamedMob(115646, {
 -- === END: 115646 ===
 
 -- === ENTRY: 118971 ===
--- generated: 0c4e86b0897a
+-- generated: 6b4762768f37
 NS.RegisterNamedMob(118971, {
     name = "Felfin Terrorscale",
     subtitle = "Murloc · Felfin",
@@ -4543,7 +4464,6 @@ NS.RegisterNamedMob(118971, {
         { "Status", "Killable" },
     },
     summary = [=[Felfin Terrorscales are fel-corrupted murlocs located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241422,
@@ -4564,7 +4484,7 @@ NS.RegisterNamedMob(118971, {
 -- === END: 118971 ===
 
 -- === ENTRY: 117278 ===
--- generated: ad59690a5181
+-- generated: a0b1382f6431
 NS.RegisterNamedMob(117278, {
     name = "Felfire Incinerator",
     subtitle = "Entropic elemental",
@@ -4581,7 +4501,6 @@ NS.RegisterNamedMob(117278, {
     summary = [=[
         Felfire Incinerators are entropic elementals found at the Garrison of the Fel on the Broken Shore during certain quests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239500,
@@ -4610,7 +4529,7 @@ NS.RegisterNamedMob(117278, {
 -- === END: 117278 ===
 
 -- === ENTRY: 117719 ===
--- generated: 8f0cfd97b93a
+-- generated: 881a25e9a3e3
 NS.RegisterNamedMob(117719, {
     name = "Felforge Overseer",
     subtitle = "Felguard · Burning Legion",
@@ -4625,7 +4544,6 @@ NS.RegisterNamedMob(117719, {
         { "Status", "Killable" },
     },
     summary = [=[Felforge Overseers are felguard found at Felfire Pass on the Broken Shore when War Materiel is up.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238681,
@@ -4639,7 +4557,7 @@ NS.RegisterNamedMob(117719, {
 -- === END: 117719 ===
 
 -- === ENTRY: 118725 ===
--- generated: 248c755941fe
+-- generated: e9a427e44766
 NS.RegisterNamedMob(118725, {
     name = "Felshore Crab",
     subtitle = "Deepsea crab",
@@ -4653,7 +4571,6 @@ NS.RegisterNamedMob(118725, {
         { "Status", "Killable" },
     },
     summary = [=[Felshore Crabs are deepsea crabs found at Felfire Pass on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181386,
@@ -4669,7 +4586,7 @@ NS.RegisterNamedMob(118725, {
 -- === END: 118725 ===
 
 -- === ENTRY: 117597 ===
--- generated: 3bfdf27e95cd
+-- generated: 9ca92cd1c762
 NS.RegisterNamedMob(117597, {
     name = "Felskorn Runecaster",
     subtitle = "Vrykul · Felskorn",
@@ -4684,7 +4601,6 @@ NS.RegisterNamedMob(117597, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Runecasters are vrykul located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239821,
@@ -4717,7 +4633,7 @@ NS.RegisterNamedMob(117597, {
 -- === END: 117597 ===
 
 -- === ENTRY: 117554 ===
--- generated: 070233454669
+-- generated: 1da73e45abca
 NS.RegisterNamedMob(117554, {
     name = "Felsworn Magus",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -4733,7 +4649,6 @@ NS.RegisterNamedMob(117554, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Magi are man'ari eredar located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -4753,7 +4668,7 @@ NS.RegisterNamedMob(117554, {
 -- === END: 117554 ===
 
 -- === ENTRY: 117707 ===
--- generated: 472142916fc3
+-- generated: a1ce3eb352e9
 NS.RegisterNamedMob(117707, {
     name = "Felskorn Drakerider",
     subtitle = "Vrykul · Felskorn",
@@ -4770,7 +4685,6 @@ NS.RegisterNamedMob(117707, {
     summary = [=[
         Felskorn Drakeriders are vrykul located in the Garrison of the Fel on the Broken Shore. They ride on Fel Stormdrakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238637,
@@ -4791,7 +4705,7 @@ NS.RegisterNamedMob(117707, {
 -- === END: 117707 ===
 
 -- === ENTRY: 119837 ===
--- generated: ae06b9a6635f
+-- generated: 687d23134d7e
 NS.RegisterNamedMob(119837, {
     name = "Felskorn Infuser",
     subtitle = "Vrykul · Felskorn",
@@ -4807,7 +4721,6 @@ NS.RegisterNamedMob(119837, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Infusers are vrykul located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239821,
@@ -4836,7 +4749,7 @@ NS.RegisterNamedMob(119837, {
 -- === END: 119837 ===
 
 -- === ENTRY: 120739 ===
--- generated: ea2863711711
+-- generated: 5e96e7bf9828
 NS.RegisterNamedMob(120739, {
     name = "Felsorrow Pesterer",
     subtitle = "Imp · Burning Legion",
@@ -4851,7 +4764,6 @@ NS.RegisterNamedMob(120739, {
         { "Status", "Killable" },
     },
     summary = [=[Felsorrow Pesterers are imps located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -4869,7 +4781,7 @@ NS.RegisterNamedMob(120739, {
 -- === END: 120739 ===
 
 -- === ENTRY: 105138 ===
--- generated: 53bbbd927fc1
+-- generated: ce8e8b353b7d
 NS.RegisterNamedMob(105138, {
     name = "Felsoul Chaosweaver",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -4885,7 +4797,6 @@ NS.RegisterNamedMob(105138, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Chaosweavers are man'ari eredar located on the Broken Shore and in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183345,
@@ -4908,7 +4819,7 @@ NS.RegisterNamedMob(105138, {
 -- === END: 105138 ===
 
 -- === ENTRY: 120579 ===
--- generated: 3ac5b72a0942
+-- generated: 5cd624e7d6af
 NS.RegisterNamedMob(120579, {
     name = "Felsworn Chaos Mage",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -4923,7 +4834,6 @@ NS.RegisterNamedMob(120579, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Chaos Mages are man'ari eredar summoned from Sentinax portals on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -4949,7 +4859,7 @@ NS.RegisterNamedMob(120579, {
 -- === END: 120579 ===
 
 -- === ENTRY: 120962 ===
--- generated: 9a9a7543df6f
+-- generated: bccdb5d4a634
 NS.RegisterNamedMob(120962, {
     name = "Felsurge Tidesinger",
     subtitle = "Naga · Felsurge",
@@ -4968,7 +4878,6 @@ NS.RegisterNamedMob(120962, {
 
         They were originally Deepsurge Tidesingers, empowered with fel by Harrowing Corruptors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Lightning",
@@ -4995,7 +4904,7 @@ NS.RegisterNamedMob(120962, {
 -- === END: 120962 ===
 
 -- === ENTRY: 120376 ===
--- generated: 9267f6a3cdcc
+-- generated: 65074ea1b70f
 NS.RegisterNamedMob(120376, {
     name = "Felskorn Initiate",
     subtitle = "Vrykul · Felskorn",
@@ -5013,7 +4922,6 @@ NS.RegisterNamedMob(120376, {
     summary = [=[
         Felskorn Initiates are vrykul found at the Garrison of the Fel on the Broken Shore during certain quests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191192,
@@ -5037,7 +4945,7 @@ NS.RegisterNamedMob(120376, {
 -- === END: 120376 ===
 
 -- === ENTRY: 117255 ===
--- generated: 3721575007c7
+-- generated: f018d9d75bd7
 NS.RegisterNamedMob(117255, {
     name = "Felskorn Warbringer",
     subtitle = "Vrykul · Felskorn",
@@ -5055,7 +4963,6 @@ NS.RegisterNamedMob(117255, {
     summary = [=[
         Felskorn Warbringers are vrykul found at the Garrison of the Fel and Dark Stockades on the Broken Shore during certain quests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235926,
@@ -5091,7 +4998,7 @@ NS.RegisterNamedMob(117255, {
 -- === END: 117255 ===
 
 -- === ENTRY: 98891 ===
--- generated: de3d221a3140
+-- generated: 1792c4a26024
 NS.RegisterNamedMob(98891, {
     name = "Felsoul Bloodseeker",
     subtitle = "Felhound · Burning Legion",
@@ -5106,7 +5013,6 @@ NS.RegisterNamedMob(98891, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Bloodseekers are felhounds located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204885,
@@ -5131,7 +5037,7 @@ NS.RegisterNamedMob(98891, {
 -- === END: 98891 ===
 
 -- === ENTRY: 98894 ===
--- generated: 1b3119fcbd98
+-- generated: 7cc1d8aa8a94
 NS.RegisterNamedMob(98894, {
     name = "Felsoul Legionnaire",
     subtitle = "Felguard · Burning Legion",
@@ -5147,7 +5053,6 @@ NS.RegisterNamedMob(98894, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Legionnaires are felguard located on the Broken Shore during Vengeance Will Be Ours.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204092,
@@ -5161,7 +5066,7 @@ NS.RegisterNamedMob(98894, {
 -- === END: 98894 ===
 
 -- === ENTRY: 120952 ===
--- generated: 3ba4bdbf86c7
+-- generated: 579c30f5d17a
 NS.RegisterNamedMob(120952, {
     name = "Felsurge Defender",
     subtitle = "Naga · Felsurge",
@@ -5180,7 +5085,6 @@ NS.RegisterNamedMob(120952, {
 
         They were originally Deepsurge Defenders, empowered with fel by Harrowing Corruptors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Strike",
@@ -5205,7 +5109,7 @@ NS.RegisterNamedMob(120952, {
 -- === END: 120952 ===
 
 -- === ENTRY: 120734 ===
--- generated: 10e266c59ca0
+-- generated: 044fa046d6a4
 NS.RegisterNamedMob(120734, {
     name = "Felsorrow Bruiser",
     subtitle = "Felguard · Burning Legion",
@@ -5220,7 +5124,6 @@ NS.RegisterNamedMob(120734, {
         { "Status", "Killable" },
     },
     summary = [=[Felsorrow Bruiser is a felguard located at Impsorrow Approach on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Strike",
@@ -5237,7 +5140,7 @@ NS.RegisterNamedMob(120734, {
 -- === END: 120734 ===
 
 -- === ENTRY: felskorn_zealot ===
--- generated: 785297dca4a9
+-- generated: e8a8eb392cff
 NS.RegisterNamedMob("felskorn_zealot", {
     name = "Felskorn Zealot",
     subtitle = "Vrykul · Felskorn",
@@ -5254,7 +5157,6 @@ NS.RegisterNamedMob("felskorn_zealot", {
     summary = [=[
         Felskorn Zealots are fel-corrupted vrykul located at the Gates of Valor and Felskorn Warcamp in Stormheim and in the Garrison of the Fel on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brutal Slash",
@@ -5281,7 +5183,7 @@ NS.RegisterNamedMob("felskorn_zealot", {
 -- === END: felskorn_zealot ===
 
 -- === ENTRY: 91690 ===
--- generated: 62d02aab23a0
+-- generated: 81afef38f6af
 NS.RegisterNamedMob(91690, {
     name = "Felspark Imp",
     subtitle = "Imp · Burning Legion",
@@ -5299,7 +5201,6 @@ NS.RegisterNamedMob(91690, {
     summary = [=[
         Felspark Imps are imps located at the Legion Invasion Locations. They are also found at the Lost Temple on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -5313,7 +5214,7 @@ NS.RegisterNamedMob(91690, {
 -- === END: 91690 ===
 
 -- === ENTRY: 117096 ===
--- generated: 490ae43799e4
+-- generated: 6f7cb82ddc4f
 NS.RegisterNamedMob(117096, {
     name = "Potionmaster Gloop",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -5328,7 +5229,6 @@ NS.RegisterNamedMob(117096, {
         { "Status", "Killable" },
     },
     summary = [=[Potionmaster Gloop is a wyrmtongue located on the Darkspear's Might in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241919,
@@ -5363,7 +5263,7 @@ NS.RegisterNamedMob(117096, {
 -- === END: 117096 ===
 
 -- === ENTRY: 117304 ===
--- generated: 2c4e7a044bb1
+-- generated: b6cab514338a
 NS.RegisterNamedMob(117304, {
     name = "Pit Commander Galvinoth",
     subtitle = "Annihilan · Burning Legion",
@@ -5378,7 +5278,6 @@ NS.RegisterNamedMob(117304, {
         { "Status", "Killable" },
     },
     summary = [=[Pit Commander Galvinoth is an annihilan located on the Legion Command Ship in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240095,
@@ -5443,7 +5342,7 @@ NS.RegisterNamedMob(119635, {
 -- === END: 119635 ===
 
 -- === ENTRY: 115056 ===
--- generated: 2628928e0592
+-- generated: 6abf6d315cf2
 NS.RegisterNamedMob(115056, {
     name = "Felwing Devourer",
     subtitle = "Felbat · Burning Legion",
@@ -5459,7 +5358,6 @@ NS.RegisterNamedMob(115056, {
         { "Status", "Killable" },
     },
     summary = [=[Felwing Devourers are felbats located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Caustic Bite",
@@ -5476,7 +5374,7 @@ NS.RegisterNamedMob(115056, {
 -- === END: 115056 ===
 
 -- === ENTRY: 120678 ===
--- generated: f8ae66324c2b
+-- generated: eadea8627a39
 NS.RegisterNamedMob(120678, {
     name = "Gan'arg Engineer (Broken Shore)",
     subtitle = "Gan'arg · Burning Legion",
@@ -5491,7 +5389,6 @@ NS.RegisterNamedMob(120678, {
         { "Status", "Killable" },
     },
     summary = [=[Gan'arg Engineers are gan'arg located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7978,
@@ -5505,7 +5402,7 @@ NS.RegisterNamedMob(120678, {
 -- === END: 120678 ===
 
 -- === ENTRY: 118499 ===
--- generated: 7bef85a6c83c
+-- generated: 6ebbaaad7587
 NS.RegisterNamedMob(118499, {
     name = "Feltalon Roostmother",
     subtitle = "Felbat · Burning Legion",
@@ -5520,7 +5417,6 @@ NS.RegisterNamedMob(118499, {
         { "Status", "Killable" },
     },
     summary = [=[Feltalon Roostmothers are felbats located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Caustic Bite",
@@ -5557,7 +5453,7 @@ NS.RegisterNamedMob(119627, {
 -- === END: 119627 ===
 
 -- === ENTRY: 118336 ===
--- generated: 845b11a25c73
+-- generated: 2322befe1fe9
 NS.RegisterNamedMob(118336, {
     name = "Ghastly Wretch",
     subtitle = "Spectre",
@@ -5571,7 +5467,6 @@ NS.RegisterNamedMob(118336, {
         { "Status", "Killable" },
     },
     summary = [=[Ghastly Wretches are spectres located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240460,
@@ -5600,7 +5495,7 @@ NS.RegisterNamedMob(118336, {
 -- === END: 118336 ===
 
 -- === ENTRY: 120820 ===
--- generated: e3d7ba9db371
+-- generated: 4a265b30e022
 NS.RegisterNamedMob(120820, {
     name = "Fixated Corruptor",
     subtitle = "Inquisitor · Burning Legion",
@@ -5615,7 +5510,6 @@ NS.RegisterNamedMob(120820, {
         { "Status", "Killable" },
     },
     summary = [=[Fixated Corruptors are inquisitors located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mindwrack",
@@ -5637,7 +5531,7 @@ NS.RegisterNamedMob(120820, {
 -- === END: 120820 ===
 
 -- === ENTRY: 120998 ===
--- generated: fa2727247aa3
+-- generated: f0eb73fadf5d
 NS.RegisterNamedMob(120998, {
     name = "Flllurlokkr",
     subtitle = "Murloc",
@@ -5651,7 +5545,6 @@ NS.RegisterNamedMob(120998, {
         { "Status", "Killable" },
     },
     summary = [=[Flllurlokkr is a murloc located in a cave at Stonefin Shoals on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242046,
@@ -5727,7 +5620,7 @@ NS.RegisterNamedMob(121341, {
 -- === END: 121341 ===
 
 -- === ENTRY: 120276 ===
--- generated: b8a5b79dbe88
+-- generated: 76e053549216
 NS.RegisterNamedMob(120276, {
     name = "Flamecrashing Ravager",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -5742,7 +5635,6 @@ NS.RegisterNamedMob(120276, {
         { "Status", "Killable" },
     },
     summary = [=[Flamecrashing Ravagers are man'ari eredar located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36489,
@@ -5820,7 +5712,7 @@ NS.RegisterNamedMob(118720, {
 -- === END: 118720 ===
 
 -- === ENTRY: 118472 ===
--- generated: 67f5c6887aea
+-- generated: ab75c7a7c37c
 NS.RegisterNamedMob(118472, {
     name = "Feltotem Necromancer",
     subtitle = "Highmountain tauren · Feltotem tribe",
@@ -5835,7 +5727,6 @@ NS.RegisterNamedMob(118472, {
         { "Status", "Killable" },
     },
     summary = [=[Feltotem Necromancers are Highmountain tauren located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217439,
@@ -5892,7 +5783,7 @@ NS.RegisterNamedMob(117793, {
 -- === END: 117793 ===
 
 -- === ENTRY: 117423 ===
--- generated: ac2d51a397af
+-- generated: 0e47e3925dd7
 NS.RegisterNamedMob(117423, {
     name = "Gerax'rul",
     subtitle = "Doomguard",
@@ -5906,7 +5797,6 @@ NS.RegisterNamedMob(117423, {
         { "Status", "Killable" },
     },
     summary = [=[Gerax'rul is a doomguard located in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Doom Guard's Curse",
@@ -5919,7 +5809,7 @@ NS.RegisterNamedMob(117423, {
 -- === END: 117423 ===
 
 -- === ENTRY: 111390 ===
--- generated: cef8d9c1888d
+-- generated: 59fd5a007abb
 NS.RegisterNamedMob(111390, {
     name = "Isle Hammerhead",
     subtitle = "Hammerhead shark",
@@ -5936,7 +5826,6 @@ NS.RegisterNamedMob(111390, {
     summary = [=[
         Isle Hammerheads are hammerhead sharks found in the waters of the Gloaming Reef in Val'sharah and at the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -5950,7 +5839,7 @@ NS.RegisterNamedMob(111390, {
 -- === END: 111390 ===
 
 -- === ENTRY: 119721 ===
--- generated: 3150bec5fe2b
+-- generated: db2b3cb43e35
 NS.RegisterNamedMob(119721, {
     name = "Hatched Broodling",
     subtitle = "Aranasi spiderling",
@@ -5964,7 +5853,6 @@ NS.RegisterNamedMob(119721, {
         { "Status", "Killable" },
     },
     summary = [=[Hatched Broodlings are aranasi spiderlings located in the Creeping Grotto on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233672,
@@ -6024,7 +5912,7 @@ NS.RegisterNamedMob(120945, {
 -- === END: 120945 ===
 
 -- === ENTRY: 121037 ===
--- generated: a6359dd46adf
+-- generated: 4666b23a81ea
 NS.RegisterNamedMob(121037, {
     name = "Grossir",
     subtitle = "Sea giant",
@@ -6038,7 +5926,6 @@ NS.RegisterNamedMob(121037, {
         { "Status", "Killable" },
     },
     summary = [=[Grossir is a fel-corrupted sea giant located at the Felrage Strand on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242153,
@@ -6061,7 +5948,7 @@ NS.RegisterNamedMob(121037, {
 -- === END: 121037 ===
 
 -- === ENTRY: 117291 ===
--- generated: 6a68b0a8d01f
+-- generated: 0a471f3ef0dc
 NS.RegisterNamedMob(117291, {
     name = "Jadepyre Magus",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -6076,7 +5963,6 @@ NS.RegisterNamedMob(117291, {
         { "Status", "Killable" },
     },
     summary = [=[Jadepyre Magi are man'ari eredar located at the Moonlight Ascent on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -6122,7 +6008,7 @@ NS.RegisterNamedMob(120686, {
 -- === END: 120686 ===
 
 -- === ENTRY: 99046 ===
--- generated: 7dda3cf0c18a
+-- generated: 79a801e1b656
 NS.RegisterNamedMob(99046, {
     name = "Gorgonnash",
     subtitle = "Annihilan · Burning Legion",
@@ -6142,7 +6028,6 @@ NS.RegisterNamedMob(99046, {
 
         He remained on the Broken Shore until he was encountered by the Illidari.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215978,
@@ -6163,7 +6048,7 @@ NS.RegisterNamedMob(99046, {
 -- === END: 99046 ===
 
 -- === ENTRY: 120455 ===
--- generated: a78a7f665eb0
+-- generated: cf071837b9a9
 NS.RegisterNamedMob(120455, {
     name = "Infernal Destroyer",
     subtitle = "Infernal · Burning Legion",
@@ -6178,7 +6063,6 @@ NS.RegisterNamedMob(120455, {
         { "Status", "Killable" },
     },
     summary = [=[Infernal Destroyer is an infernal located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213780,
@@ -6197,7 +6081,7 @@ NS.RegisterNamedMob(120455, {
 -- === END: 120455 ===
 
 -- === ENTRY: 115601 ===
--- generated: d93e6c3a7afe
+-- generated: c1f9b0769d83
 NS.RegisterNamedMob(115601, {
     name = "Infernal Hound",
     subtitle = "Skeletal hound · Burning Legion",
@@ -6212,7 +6096,6 @@ NS.RegisterNamedMob(115601, {
         { "Status", "Killable" },
     },
     summary = [=[Infernal Hounds are skeletal hounds located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Bite",
@@ -6225,7 +6108,7 @@ NS.RegisterNamedMob(115601, {
 -- === END: 115601 ===
 
 -- === ENTRY: 120943 ===
--- generated: 391317361925
+-- generated: 868dbb4f2da3
 NS.RegisterNamedMob(120943, {
     name = "Imp Mother (Broken Shore)",
     subtitle = "Imp mother · Burning Legion",
@@ -6245,7 +6128,6 @@ NS.RegisterNamedMob(120943, {
 
         Another one appears during the Assault on Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Rain",
@@ -6262,7 +6144,7 @@ NS.RegisterNamedMob(120943, {
 -- === END: 120943 ===
 
 -- === ENTRY: 115620 ===
--- generated: fef824f25946
+-- generated: 62987e2df08a
 NS.RegisterNamedMob(115620, {
     name = "Hellish Imp (Broken Shore)",
     subtitle = "Imp · Burning Legion",
@@ -6278,7 +6160,6 @@ NS.RegisterNamedMob(115620, {
         { "Status", "Killable" },
     },
     summary = [=[Hellish Imps are imps found in the Pit of Agony and at the Path of Suffering on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239500,
@@ -6324,7 +6205,7 @@ NS.RegisterNamedMob(115620, {
 -- === END: 115620 ===
 
 -- === ENTRY: 120576 ===
--- generated: 9b40646f4e4f
+-- generated: ec4964d02fd1
 NS.RegisterNamedMob(120576, {
     name = "Infectious Stalker",
     subtitle = "Felstalker · Burning Legion",
@@ -6339,7 +6220,6 @@ NS.RegisterNamedMob(120576, {
         { "Status", "Killable" },
     },
     summary = [=[Infectious Stalkers are felstalkers summoned from Sentinax portals on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203401,
@@ -6358,7 +6238,7 @@ NS.RegisterNamedMob(120576, {
 -- === END: 120576 ===
 
 -- === ENTRY: 118275 ===
--- generated: 9bd5a18ad4bb
+-- generated: 5bb9cf3e51c1
 NS.RegisterNamedMob(118275, {
     name = "Isle Seagull",
     subtitle = "Seagull",
@@ -6372,7 +6252,6 @@ NS.RegisterNamedMob(118275, {
         { "Status", "Killable" },
     },
     summary = [=[Isle Seagulls are seagulls found on Darkstone Isle at the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -6386,7 +6265,7 @@ NS.RegisterNamedMob(118275, {
 -- === END: 118275 ===
 
 -- === ENTRY: 97177 ===
--- generated: f66b2de89605
+-- generated: ca70b9337a10
 NS.RegisterNamedMob(97177, {
     name = "Impling Pursuer",
     subtitle = "Imp · Burning Legion",
@@ -6401,7 +6280,6 @@ NS.RegisterNamedMob(97177, {
         { "Status", "Killable" },
     },
     summary = [=[Impling Pursuers are imps found on the Broken Shore during Return to the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197785,
@@ -6442,7 +6320,7 @@ NS.RegisterNamedMob(121283, {
 -- === END: 121283 ===
 
 -- === ENTRY: 120095 ===
--- generated: 791f372774eb
+-- generated: 7513ded204fa
 NS.RegisterNamedMob(120095, {
     name = "Commander Katith'rax",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -6459,7 +6337,6 @@ NS.RegisterNamedMob(120095, {
     summary = [=[
         Commander Katith'rax is an eredar located on Darkstone Isle in the Broken Shore. He is responsible for the Burning Legion's attacks on Aviana and Goldrinn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197670,
@@ -6484,7 +6361,7 @@ NS.RegisterNamedMob(120095, {
 -- === END: 120095 ===
 
 -- === ENTRY: 120143 ===
--- generated: 82cc75b630fc
+-- generated: d761c4243e38
 NS.RegisterNamedMob(120143, {
     name = "Warlord Kaz'jatar",
     subtitle = "Naga · Felrage",
@@ -6499,7 +6376,6 @@ NS.RegisterNamedMob(120143, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Kaz'jatar is a naga located at the Felrage Strand in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241197,
@@ -6527,7 +6403,7 @@ NS.RegisterNamedMob(120143, {
 -- === END: 120143 ===
 
 -- === ENTRY: 117277 ===
--- generated: 4a5246808ead
+-- generated: 21a4dffbd9a6
 NS.RegisterNamedMob(117277, {
     name = "Alchemist Korlya",
     subtitle = "Vrykul · Burning Legion, Felskorn",
@@ -6544,7 +6420,6 @@ NS.RegisterNamedMob(117277, {
     summary = [=[
         Alchemist Korlya is a vrykul located at the Garrison of the Fel on the Broken Shore. Korlya is the one responsible for poisoning the brew that was distributed during the Storm Brew celebration on the Wandering Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -6595,7 +6470,7 @@ NS.RegisterNamedMob(119175, {
 -- === END: 119175 ===
 
 -- === ENTRY: 120659 ===
--- generated: cdbdbc23bbb9
+-- generated: 020b68651419
 NS.RegisterNamedMob(120659, {
     name = "Legion Vanguard",
     subtitle = "Felguard · Burning Legion",
@@ -6610,7 +6485,6 @@ NS.RegisterNamedMob(120659, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Vanguards are felguard located in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spiked Shield",
@@ -6656,7 +6530,7 @@ NS.RegisterNamedMob("living_felblaze", {
 -- === END: living_felblaze ===
 
 -- === ENTRY: 117362 ===
--- generated: 2348ff930de9
+-- generated: 6ad16145099a
 NS.RegisterNamedMob(117362, {
     name = "Nighthuntress Lexera",
     subtitle = "Nightborne · Felborne",
@@ -6674,7 +6548,6 @@ NS.RegisterNamedMob(117362, {
     summary = [=[
         Nighthuntress Lexera is a felborne located in Shadow Fracture on the Broken Shore. She tames fel-corrupted beasts, and Torturer Relyn serves under her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -6804,7 +6677,7 @@ NS.RegisterNamedMob(120667, {
 -- === END: 120667 ===
 
 -- === ENTRY: 119674 ===
--- generated: 7a2fcca733e6
+-- generated: 8d0767017643
 NS.RegisterNamedMob(119674, {
     name = "Maddened Remnants",
     subtitle = "Skeleton",
@@ -6818,7 +6691,6 @@ NS.RegisterNamedMob(119674, {
         { "Status", "Killable" },
     },
     summary = [=[Maddened Remnants are skeletons found at Felfire Pass on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241867,
@@ -6837,7 +6709,7 @@ NS.RegisterNamedMob(119674, {
 -- === END: 119674 ===
 
 -- === ENTRY: raest_magespear ===
--- generated: 774cc80a3293
+-- generated: a1e0a56aac65
 NS.RegisterNamedMob("raest_magespear", {
     name = "Raest Magespear",
     subtitle = "Blood elf · Burning Legion, Cult of the Nethersworn",
@@ -6854,7 +6726,6 @@ NS.RegisterNamedMob("raest_magespear", {
     summary = [=[
         Raest Magespear is a blood elf located at the Felbreach Hollow in Broken Shore. He was later fought at an unknown location where he turned his own brother to fight his enemies, eventually resulting in the death of both siblings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26662,
@@ -6889,7 +6760,7 @@ NS.RegisterNamedMob("raest_magespear", {
 -- === END: raest_magespear ===
 
 -- === ENTRY: 121029 ===
--- generated: 11bd0f8cf739
+-- generated: e20d05abebd8
 NS.RegisterNamedMob(121029, {
     name = "Brood Mother Nix",
     subtitle = "Aranasi · Burning Legion",
@@ -6904,7 +6775,6 @@ NS.RegisterNamedMob(121029, {
         { "Status", "Killable" },
     },
     summary = [=[Brood Mother Nix is an aranasi located in the Blood Nest in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219364,
@@ -6925,7 +6795,7 @@ NS.RegisterNamedMob(121029, {
 -- === END: 121029 ===
 
 -- === ENTRY: 118062 ===
--- generated: eb90a07e5d30
+-- generated: 3e71cf6fc328
 NS.RegisterNamedMob(118062, {
     name = "Mo'arg Warden",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -6940,7 +6810,6 @@ NS.RegisterNamedMob(118062, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Wardens are mo'arg brutes located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hateful Smash",
@@ -6953,7 +6822,7 @@ NS.RegisterNamedMob(118062, {
 -- === END: 118062 ===
 
 -- === ENTRY: malificus ===
--- generated: cfcb2e96a318
+-- generated: c3a04930a6a7
 NS.RegisterNamedMob("malificus", {
     name = "Malificus",
     subtitle = "Nathrezim · Burning Legion",
@@ -6970,7 +6839,6 @@ NS.RegisterNamedMob("malificus", {
     summary = [=[
         Malificus is a nathrezim world boss at Wrynnfall on the Broken Shore, before the Tomb of Sargeras. During The Battle for Broken Shore (quest) he is seen mind controlling Argent Dawnbringers to his bidding in the Black City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Barrage",
@@ -7027,7 +6895,7 @@ NS.RegisterNamedMob("malificus", {
 -- === END: malificus ===
 
 -- === ENTRY: 118134 ===
--- generated: f709b9f2245f
+-- generated: cbf95a64a833
 NS.RegisterNamedMob(118134, {
     name = "Morzuun the Plaguebringer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -7042,7 +6910,6 @@ NS.RegisterNamedMob(118134, {
         { "Status", "Killable" },
     },
     summary = [=[Morzuun the Plaguebringer is an eredar located in the Maw of Corruption on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Word",
@@ -7059,7 +6926,7 @@ NS.RegisterNamedMob(118134, {
 -- === END: 118134 ===
 
 -- === ENTRY: 120425 ===
--- generated: 1e0acfcaf11f
+-- generated: 241d333939f5
 NS.RegisterNamedMob(120425, {
     name = "Mo'arg Taskmaster",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -7076,7 +6943,6 @@ NS.RegisterNamedMob(120425, {
     summary = [=[
         Mo'arg Taskmasters are mo'arg brutes located in the outer ring of the Tomb of Sargeras on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hateful Smash",
@@ -7089,7 +6955,7 @@ NS.RegisterNamedMob(120425, {
 -- === END: 120425 ===
 
 -- === ENTRY: 117094 ===
--- generated: 39013b4c32ce
+-- generated: 0b2581db1436
 NS.RegisterNamedMob(117094, {
     name = "Malorus the Soulkeeper",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -7104,7 +6970,6 @@ NS.RegisterNamedMob(117094, {
         { "Status", "Killable" },
     },
     summary = [=[Malorus the Soulkeeper is an jailer located in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236228,
@@ -7156,7 +7021,7 @@ NS.RegisterNamedMob(121056, {
 -- === END: 121056 ===
 
 -- === ENTRY: 120068 ===
--- generated: 7bf107a5ec84
+-- generated: 7c9fb3f4bcd9
 NS.RegisterNamedMob(120068, {
     name = "Witchmatron Magora",
     subtitle = "Harpy · Deadwood",
@@ -7173,7 +7038,6 @@ NS.RegisterNamedMob(120068, {
     summary = [=[
         Witchmatron Magora is a harpy located on Deadwood Landing in Broken Shore. She leads the Deadwood matriarchy of harpies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192287,
@@ -7196,7 +7060,7 @@ NS.RegisterNamedMob(120068, {
 -- === END: 120068 ===
 
 -- === ENTRY: 109956 ===
--- generated: 4b1daeb8ba10
+-- generated: b08c0560eb68
 NS.RegisterNamedMob(109956, {
     name = "Allaris Narassin",
     subtitle = "Nightborne",
@@ -7213,7 +7077,6 @@ NS.RegisterNamedMob(109956, {
     summary = [=[
         Allaris Narassin is a nightborne located at Baradin Hold in Tol Barad. A member of the Shadow Council, Allaris is the brother of the Highborne Athrikus Narassin who once led the Cult of the Dark Strand. Allaris was sent to find the Eye of Dalaran for alternate Gul'dan to use in conjunction with the Scepter of Sargeras and Book of Medivh, and after delivering it was killed by an adventurer who had pretended to join the Shadow Council in order to retrieve the Scepter of Sargeras for themselves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79930,
@@ -7263,7 +7126,7 @@ NS.RegisterNamedMob(109956, {
 -- === END: 109956 ===
 
 -- === ENTRY: 117141 ===
--- generated: 87050ab4ed4d
+-- generated: 7104e64269ba
 NS.RegisterNamedMob(117141, {
     name = "Malgrazoth",
     subtitle = "Annihilan · Burning Legion",
@@ -7278,7 +7141,6 @@ NS.RegisterNamedMob(117141, {
         { "Status", "Killable" },
     },
     summary = [=[Malgrazoth is an annihilan located in Felbreach Hollow in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241864,
@@ -7344,7 +7206,7 @@ NS.RegisterNamedMob(105641, {
 -- === END: 105641 ===
 
 -- === ENTRY: 119694 ===
--- generated: b18ec7c6dfd5
+-- generated: d5c926762c26
 NS.RegisterNamedMob(119694, {
     name = "Maddened Spirit",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -7359,7 +7221,6 @@ NS.RegisterNamedMob(119694, {
         { "Status", "Killable" },
     },
     summary = [=[Maddened Spirits are jungle troll ghosts located at the Screaming Cliffs on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Touch of the Occult",
@@ -7378,7 +7239,7 @@ NS.RegisterNamedMob(119694, {
 -- === END: 119694 ===
 
 -- === ENTRY: 116173 ===
--- generated: ccdddb9339f9
+-- generated: 79e47ea7721f
 NS.RegisterNamedMob(116173, {
     name = "Nethersworn Cultist",
     subtitle = "Blood elf · Nethersworn",
@@ -7398,7 +7259,6 @@ NS.RegisterNamedMob(116173, {
 
         One cultist is captured and interrogated by Jubilee Arcspark and Karina of the Tirisgarde in Deliverance Point. He is being polymorphed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -7429,7 +7289,7 @@ NS.RegisterNamedMob(116173, {
 -- === END: 116173 ===
 
 -- === ENTRY: 116961 ===
--- generated: bbabbfbf6e78
+-- generated: 5062a0e88b57
 NS.RegisterNamedMob(116961, {
     name = "Mature Bone Crawler",
     subtitle = "Bone worm",
@@ -7444,7 +7304,6 @@ NS.RegisterNamedMob(116961, {
     summary = [=[
         Mature Bone Crawlers are bone worms located in the center of the Broken Shore. Juvenile bone crawlers and even grub versions of the worms can be found here as well. It seems they have a negative effect on the ecosystem since Khadgar thanks the hero for killing them, saying that he hopes that the land's balance can be restored with their numbers cut down.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153485,
@@ -7458,7 +7317,7 @@ NS.RegisterNamedMob(116961, {
 -- === END: 116961 ===
 
 -- === ENTRY: 92608 ===
--- generated: eb534f37a59d
+-- generated: 7f41bbb39739
 NS.RegisterNamedMob(92608, {
     name = "Malgalor",
     subtitle = "Annihilan · Burning Legion",
@@ -7478,7 +7337,6 @@ NS.RegisterNamedMob(92608, {
 
         He then later shows up during the quest Return to the Broken Shore as the warrior adventurer proves their worth to the Valarjar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207942,
@@ -7509,7 +7367,7 @@ NS.RegisterNamedMob(92608, {
 -- === END: 92608 ===
 
 -- === ENTRY: 120680 ===
--- generated: e568f8059c45
+-- generated: fcc8f1e0fdc4
 NS.RegisterNamedMob(120680, {
     name = "Mo'arg Brute (Broken Shore)",
     subtitle = "Mo'arg · Burning Legion",
@@ -7524,7 +7382,6 @@ NS.RegisterNamedMob(120680, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Brutes are mo'arg summoned from Sentinax portals on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238586,
@@ -7572,7 +7429,7 @@ NS.RegisterNamedMob(110699, {
 -- === END: 110699 ===
 
 -- === ENTRY: 119015 ===
--- generated: 0051c70cef16
+-- generated: ae90ba41c315
 NS.RegisterNamedMob(119015, {
     name = "Prowling Shadowstalker",
     subtitle = "Felstalker · Burning Legion",
@@ -7587,7 +7444,6 @@ NS.RegisterNamedMob(119015, {
         { "Status", "Killable" },
     },
     summary = [=[Prowling Shadowstalkers are felstalkers located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pounce",
@@ -7655,7 +7511,7 @@ NS.RegisterNamedMob(120208, {
 -- === END: 120208 ===
 
 -- === ENTRY: 118455 ===
--- generated: 28507a76d524
+-- generated: 3f00282a710b
 NS.RegisterNamedMob(118455, {
     name = "Rattling Ragewalker",
     subtitle = "Skeletal orc · Burning Legion",
@@ -7670,7 +7526,6 @@ NS.RegisterNamedMob(118455, {
         { "Status", "Killable" },
     },
     summary = [=[Rattling Ragewalkers are skeletal orcs located at the Soul Ruin on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235311,
@@ -7698,7 +7553,7 @@ NS.RegisterNamedMob(118455, {
 -- === END: 118455 ===
 
 -- === ENTRY: 117820 ===
--- generated: 24a29a800f2b
+-- generated: 32f381f052ca
 NS.RegisterNamedMob(117820, {
     name = "Rakeeshi Sorcerer (Broken Shore)",
     subtitle = "Man'ari eredar · Burning Legion, Rakeeshi",
@@ -7713,7 +7568,6 @@ NS.RegisterNamedMob(117820, {
         { "Status", "Killable" },
     },
     summary = [=[Rakeeshi Sorcerers are man'ari eredar located on the Coast of Anguish on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180395,
@@ -7743,7 +7597,7 @@ NS.RegisterNamedMob(117820, {
 -- === END: 117820 ===
 
 -- === ENTRY: 117170 ===
--- generated: 3ee802ae33f9
+-- generated: 3c5164b2a39a
 NS.RegisterNamedMob(117170, {
     name = "Ozzuk the Corrupter",
     subtitle = "Inquisitor · Burning Legion",
@@ -7758,7 +7612,6 @@ NS.RegisterNamedMob(117170, {
         { "Status", "Killable" },
     },
     summary = [=[Ozzuk the Corrupter is an inquisitor located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -7816,7 +7669,7 @@ NS.RegisterNamedMob(117165, {
 -- === END: 117165 ===
 
 -- === ENTRY: ravenous_felstalker ===
--- generated: ecb59aacec2b
+-- generated: 1af31012c220
 NS.RegisterNamedMob("ravenous_felstalker", {
     name = "Ravenous Felstalker",
     subtitle = "Felstalker · Burning Legion",
@@ -7833,7 +7686,6 @@ NS.RegisterNamedMob("ravenous_felstalker", {
     summary = [=[
         Ravenous Felstalkers are felstalkers located in the Shattered Edge, Wrynnfall, and Path of Suffering on the Broken Shore. They come in black and red coloration.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182566,
@@ -7869,7 +7721,7 @@ NS.RegisterNamedMob("ravenous_felstalker", {
 -- === END: ravenous_felstalker ===
 
 -- === ENTRY: 117328 ===
--- generated: 4455db3b936d
+-- generated: f7ef1cda0c62
 NS.RegisterNamedMob(117328, {
     name = "Lady Remor'za",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -7884,7 +7736,6 @@ NS.RegisterNamedMob(117328, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Remor'za is an eredar located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -7982,7 +7833,7 @@ NS.RegisterNamedMob(118133, {
 -- === END: 118133 ===
 
 -- === ENTRY: 118135 ===
--- generated: 98e7180dab0b
+-- generated: 6d91c5aa90d8
 NS.RegisterNamedMob(118135, {
     name = "Rakeeshi Honor Guard (Broken Shore)",
     subtitle = "Man'ari eredar · Burning Legion, Rakeeshi",
@@ -7997,7 +7848,6 @@ NS.RegisterNamedMob(118135, {
         { "Status", "Killable" },
     },
     summary = [=[Rakeeshi Honor Guards are man'ari eredar found at the Coast of Anguish on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183345,
@@ -8046,7 +7896,7 @@ NS.RegisterNamedMob(118722, {
 -- === END: 118722 ===
 
 -- === ENTRY: 111187 ===
--- generated: 37af83f999af
+-- generated: 42c9d5221d8a
 NS.RegisterNamedMob(111187, {
     name = "Phantomflame Infernal",
     subtitle = "Infernal",
@@ -8062,7 +7912,6 @@ NS.RegisterNamedMob(111187, {
     summary = [=[
         Phantomflame Infernals are infernals summoned by Allaris Narassin near the entrance to the Tomb of Sargeras on the Broken Shore during Ritual Ruination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216141,
@@ -8076,7 +7925,7 @@ NS.RegisterNamedMob(111187, {
 -- === END: 111187 ===
 
 -- === ENTRY: 120635 ===
--- generated: 0a0c1d246363
+-- generated: 00aa681264d9
 NS.RegisterNamedMob(120635, {
     name = "Raging Felwater",
     subtitle = "Unbound water elemental",
@@ -8092,7 +7941,6 @@ NS.RegisterNamedMob(120635, {
     summary = [=[
         Raging Felwaters are unbound water elementals found at Soldier's Torment on the Broken Shore when Elemental Abuse is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240451,
@@ -8106,7 +7954,7 @@ NS.RegisterNamedMob(120635, {
 -- === END: 120635 ===
 
 -- === ENTRY: 119788 ===
--- generated: a95669657684
+-- generated: 65043945ca5d
 NS.RegisterNamedMob(119788, {
     name = "Ravenous Carrionstalker",
     subtitle = "Felstalker",
@@ -8122,7 +7970,6 @@ NS.RegisterNamedMob(119788, {
     summary = [=[
         Ravenous Carrionstalkers are felstalkers found at the Twisted Grounds on the Broken Shore. They are also found at Deadwood Landing when Contagion Containment is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239504,
@@ -8155,7 +8002,7 @@ NS.RegisterNamedMob(120386, {
 -- === END: 120386 ===
 
 -- === ENTRY: 118857 ===
--- generated: 74ab1667b315
+-- generated: d720661875ca
 NS.RegisterNamedMob(118857, {
     name = "Shackled Voidlord",
     subtitle = "Void god",
@@ -8169,7 +8016,6 @@ NS.RegisterNamedMob(118857, {
         { "Status", "Killable" },
     },
     summary = [=[Shackled Voidlords are void gods located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239740,
@@ -8191,7 +8037,7 @@ NS.RegisterNamedMob(118857, {
 -- === END: 118857 ===
 
 -- === ENTRY: 118223 ===
--- generated: 553508100586
+-- generated: 3c8a3828cfeb
 NS.RegisterNamedMob(118223, {
     name = "Sea Giant Pillager",
     subtitle = "Sea giant",
@@ -8205,7 +8051,6 @@ NS.RegisterNamedMob(118223, {
         { "Status", "Killable" },
     },
     summary = [=[Sea Giant Pillagers are sea giants located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waterlogged",
@@ -8224,7 +8069,7 @@ NS.RegisterNamedMob(118223, {
 -- === END: 118223 ===
 
 -- === ENTRY: 120684 ===
--- generated: e82d34d2b997
+-- generated: 6101b93d6afd
 NS.RegisterNamedMob(120684, {
     name = "Sentinax Observer",
     subtitle = "Inquisitor · Burning Legion",
@@ -8239,7 +8084,6 @@ NS.RegisterNamedMob(120684, {
         { "Status", "Killable" },
     },
     summary = [=[Sentinax Observers are inquisitors located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mindwrack",
@@ -8275,7 +8119,7 @@ NS.RegisterNamedMob(120684, {
 -- === END: 120684 ===
 
 -- === ENTRY: 117487 ===
--- generated: 458fc402fc96
+-- generated: 42247362ec33
 NS.RegisterNamedMob(117487, {
     name = "Si'vashi Honor Guard",
     subtitle = "Naga",
@@ -8289,7 +8133,6 @@ NS.RegisterNamedMob(117487, {
         { "Status", "Killable" },
     },
     summary = [=[Si'vashi Honor Guards are naga located Strand's End on the Broken Shore. They accompany Si'vash.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -8308,7 +8151,7 @@ NS.RegisterNamedMob(117487, {
 -- === END: 117487 ===
 
 -- === ENTRY: 117140 ===
--- generated: 70d93231d9e7
+-- generated: 6dc68fd3f68d
 NS.RegisterNamedMob(117140, {
     name = "Salethan the Broodwalker",
     subtitle = "Felbat · Burning Legion",
@@ -8323,7 +8166,6 @@ NS.RegisterNamedMob(117140, {
         { "Status", "Killable" },
     },
     summary = [=[Salethan the Broodwalker is a felbat located at Screaming Cliffs on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241876,
@@ -8422,7 +8264,7 @@ NS.RegisterNamedMob(117351, {
 -- === END: 117351 ===
 
 -- === ENTRY: 120674 ===
--- generated: 5d0b620fec7c
+-- generated: f8591c4bac25
 NS.RegisterNamedMob(120674, {
     name = "Rotwing Ripper",
     subtitle = "Felbat · Burning Legion",
@@ -8437,7 +8279,6 @@ NS.RegisterNamedMob(120674, {
         { "Status", "Killable" },
     },
     summary = [=[Rotwing Rippers are felbats located on the Broken Shore, and in the areas of the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -8478,7 +8319,7 @@ NS.RegisterNamedMob(119634, {
 -- === END: 119634 ===
 
 -- === ENTRY: 117470 ===
--- generated: 9cfc6b631a93
+-- generated: 29f775fed2ea
 NS.RegisterNamedMob(117470, {
     name = "Si'vash",
     subtitle = "Naga",
@@ -8493,7 +8334,6 @@ NS.RegisterNamedMob(117470, {
     summary = [=[
         Si'vash is a naga in Broken Shore. She is one of four Broken Shore world bosses that have a chance to become available to players while the Nether Disruptor building is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tidal Wave",
@@ -8560,7 +8400,7 @@ NS.RegisterNamedMob(117470, {
 -- === END: 117470 ===
 
 -- === ENTRY: 118255 ===
--- generated: 497ddcdcb66e
+-- generated: 8a86f4b9b65c
 NS.RegisterNamedMob(118255, {
     name = "Seascale Crocolisk",
     subtitle = "Crocolisk",
@@ -8574,7 +8414,6 @@ NS.RegisterNamedMob(118255, {
         { "Status", "Killable" },
     },
     summary = [=[Seascale Crocolisks are crocolisks located in Jagged Cove on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -8618,7 +8457,7 @@ NS.RegisterNamedMob(121108, {
 -- === END: 121108 ===
 
 -- === ENTRY: 120683 ===
--- generated: d0c96f62b2dc
+-- generated: 2ac826035f72
 NS.RegisterNamedMob(120683, {
     name = "Sentinax Interrogator",
     subtitle = "Inquisitor · Burning Legion",
@@ -8633,7 +8472,6 @@ NS.RegisterNamedMob(120683, {
         { "Status", "Killable" },
     },
     summary = [=[Sentinax Interrogators are inquisitors located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mindwrack",
@@ -8694,7 +8532,7 @@ NS.RegisterNamedMob(117561, {
 -- === END: 117561 ===
 
 -- === ENTRY: 120810 ===
--- generated: 40d59bf01c78
+-- generated: fca969d21789
 NS.RegisterNamedMob(120810, {
     name = "Stonefin Rainbringer",
     subtitle = "Murloc · Stonefin",
@@ -8710,7 +8548,6 @@ NS.RegisterNamedMob(120810, {
         { "Status", "Killable" },
     },
     summary = [=[Stonefin Rainbringers are murlocs located at Stonefin Shoals on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12550,
@@ -8756,7 +8593,7 @@ NS.RegisterNamedMob(112951, {
 -- === END: 112951 ===
 
 -- === ENTRY: 121112 ===
--- generated: 5db04015510f
+-- generated: 35b22a9bd0cb
 NS.RegisterNamedMob(121112, {
     name = "Somber Dawn",
     subtitle = "Unicorn · Burning Legion",
@@ -8773,7 +8610,6 @@ NS.RegisterNamedMob(121112, {
     summary = [=[
         Somber Dawn is a unicorn located at the Deadwood Landing in Broken Shore. He is known for circling a large portion of the woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241891,
@@ -8796,7 +8632,7 @@ NS.RegisterNamedMob(121112, {
 -- === END: 121112 ===
 
 -- === ENTRY: 118459 ===
--- generated: 77cf2ec777d7
+-- generated: bf0425c8ba37
 NS.RegisterNamedMob(118459, {
     name = "Soul Reaper",
     subtitle = "Bone wraith · Burning Legion",
@@ -8811,7 +8647,6 @@ NS.RegisterNamedMob(118459, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Reapers are bone wraiths located at the Soul Ruin in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213877,
@@ -8856,7 +8691,7 @@ NS.RegisterNamedMob(112950, {
 -- === END: 112950 ===
 
 -- === ENTRY: 108851 ===
--- generated: 2b7b21c98268
+-- generated: 938a52c3a32e
 NS.RegisterNamedMob(108851, {
     name = "Soul Fragment (Broken Shore)",
     subtitle = "Soul",
@@ -8871,7 +8706,6 @@ NS.RegisterNamedMob(108851, {
     summary = [=[
         Soul Fragments are aldrachi souls summoned by Caria Felsoul in the Lost Temple on the Broken Shore during Vengeance Will Be Ours.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216387,
@@ -8885,7 +8719,7 @@ NS.RegisterNamedMob(108851, {
 -- === END: 108851 ===
 
 -- === ENTRY: 117509 ===
--- generated: 17db8ebd7a8b
+-- generated: 3a1ba80cd390
 NS.RegisterNamedMob(117509, {
     name = "Skittering Demon",
     subtitle = "Aranasi spiderling · Burning Legion",
@@ -8900,7 +8734,6 @@ NS.RegisterNamedMob(117509, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Demons are aranasi spiderlings located at the Creeping Grotto on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213758,
@@ -8923,7 +8756,7 @@ NS.RegisterNamedMob(117509, {
 -- === END: 117509 ===
 
 -- === ENTRY: 118441 ===
--- generated: 59ec507d04ad
+-- generated: f1653905e46c
 NS.RegisterNamedMob(118441, {
     name = "Cazarian Skornbringer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -8938,7 +8771,6 @@ NS.RegisterNamedMob(118441, {
         { "Status", "Killable" },
     },
     summary = [=[Cazarian Skornbringer is an eredar located on the Dreadsoul above the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -8966,7 +8798,7 @@ NS.RegisterNamedMob(118441, {
 -- === END: 118441 ===
 
 -- === ENTRY: 121134 ===
--- generated: abb012371205
+-- generated: e2fb3ef02118
 NS.RegisterNamedMob(121134, {
     name = "Duke Sithizi",
     subtitle = "Naga · Felrage",
@@ -8981,7 +8813,6 @@ NS.RegisterNamedMob(121134, {
         { "Status", "Killable" },
     },
     summary = [=[Duke Sithizi is a naga located at the Felrage Strand on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241985,
@@ -9001,7 +8832,7 @@ NS.RegisterNamedMob(121134, {
 -- === END: 121134 ===
 
 -- === ENTRY: 120938 ===
--- generated: 01e8edee2132
+-- generated: 9304a6e43d16
 NS.RegisterNamedMob(120938, {
     name = "Lady Ssathara",
     subtitle = "Naga · Deepsurge / Felsurge",
@@ -9016,7 +8847,6 @@ NS.RegisterNamedMob(120938, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Ssathara is a naga located at the Felrage Strand on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222039,
@@ -9051,7 +8881,7 @@ NS.RegisterNamedMob(120938, {
 -- === END: 120938 ===
 
 -- === ENTRY: 120800 ===
--- generated: 7a0367e0a3c8
+-- generated: c54a38df1a73
 NS.RegisterNamedMob(120800, {
     name = "Stonefin Mudthrasher",
     subtitle = "Murloc · Stonefin",
@@ -9066,7 +8896,6 @@ NS.RegisterNamedMob(120800, {
         { "Status", "Killable" },
     },
     summary = [=[Stonefin Mudthrashers are murlocs located at Stonefin Shoals on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196289,
@@ -9085,7 +8914,7 @@ NS.RegisterNamedMob(120800, {
 -- === END: 120800 ===
 
 -- === ENTRY: 119139 ===
--- generated: a523d6f525d3
+-- generated: 9b9e6f118b01
 NS.RegisterNamedMob(119139, {
     name = "Stoneblood Basilisk",
     subtitle = "Basilisk",
@@ -9099,7 +8928,6 @@ NS.RegisterNamedMob(119139, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneblood Basilisks are basilisks located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -9145,7 +8973,7 @@ NS.RegisterNamedMob(112941, {
 -- === END: 112941 ===
 
 -- === ENTRY: 117551 ===
--- generated: 4822c8c7e6cd
+-- generated: c941008b0fac
 NS.RegisterNamedMob(117551, {
     name = "Slavering Dreadwing",
     subtitle = "Felbat · Burning Legion",
@@ -9160,7 +8988,6 @@ NS.RegisterNamedMob(117551, {
         { "Status", "Killable" },
     },
     summary = [=[Slavering Dreadwing are felbats located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -9194,7 +9021,7 @@ NS.RegisterNamedMob(120641, {
 -- === END: 120641 ===
 
 -- === ENTRY: 120236 ===
--- generated: ce03a51873d0
+-- generated: 0b68fc815f79
 NS.RegisterNamedMob(120236, {
     name = "Syarrix",
     subtitle = "Aranasi · Burning Legion",
@@ -9209,7 +9036,6 @@ NS.RegisterNamedMob(120236, {
         { "Status", "Killable" },
     },
     summary = [=[Syarrix is an aranasi located in a building in Shadow Fracture on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222225,
@@ -9252,7 +9078,7 @@ NS.RegisterNamedMob(120236, {
 -- === END: 120236 ===
 
 -- === ENTRY: 119605 ===
--- generated: ca7fe2c2c733
+-- generated: 514876363c0c
 NS.RegisterNamedMob(119605, {
     name = "Stockades Bonepicker",
     subtitle = "Felstalker",
@@ -9266,7 +9092,6 @@ NS.RegisterNamedMob(119605, {
         { "Status", "Killable" },
     },
     summary = [=[Stockades Bonepickers are felstalkers found at the Dark Stockades on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182604,
@@ -9280,7 +9105,7 @@ NS.RegisterNamedMob(119605, {
 -- === END: 119605 ===
 
 -- === ENTRY: 116523 ===
--- generated: dae9a1778d02
+-- generated: c99558d35c46
 NS.RegisterNamedMob(116523, {
     name = "Submissive Felstalker",
     subtitle = "Felhound",
@@ -9296,7 +9121,6 @@ NS.RegisterNamedMob(116523, {
     summary = [=[
         Submissive Felstalkers are felhounds found alongside Felsorrow Conquerors at Impsorrow Approach on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204885,
@@ -9315,7 +9139,7 @@ NS.RegisterNamedMob(116523, {
 -- === END: 116523 ===
 
 -- === ENTRY: 120392 ===
--- generated: f259c0bac897
+-- generated: 37c84bcc871c
 NS.RegisterNamedMob(120392, {
     name = "Swarmkeeper Overseer",
     subtitle = "Man'ari eredar",
@@ -9331,7 +9155,6 @@ NS.RegisterNamedMob(120392, {
     summary = [=[
         Swarmkeeper Overseers are man'ari eredar found at the Screaming Cliffs on the Broken Shore when I Fel Bat For You is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204669,
@@ -9371,7 +9194,7 @@ NS.RegisterNamedMob(120583, {
 -- === END: 120583 ===
 
 -- === ENTRY: 117593 ===
--- generated: 05a071af03b5
+-- generated: b5e89dc408f8
 NS.RegisterNamedMob(117593, {
     name = "Urthracx the Desecrator",
     subtitle = "Nathrezim · Burning Legion",
@@ -9386,7 +9209,6 @@ NS.RegisterNamedMob(117593, {
         { "Status", "Killable" },
     },
     summary = [=[Urthracx the Desecrator is a nathrezim located at Felfire Pass in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213653,
@@ -9450,7 +9272,7 @@ NS.RegisterNamedMob(118721, {
 -- === END: 118721 ===
 
 -- === ENTRY: 116393 ===
--- generated: 626f01c2b2e7
+-- generated: 3e06a5e7d368
 NS.RegisterNamedMob(116393, {
     name = "Thar'kith",
     subtitle = "Bone wraith · Burning Legion",
@@ -9467,7 +9289,6 @@ NS.RegisterNamedMob(116393, {
     summary = [=[
         Thar'kith is a bone wraith located in Felbreach Hollow in the Broken Shore. It is summoned by Raest Magespear during Runes of Rending.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171342,
@@ -9483,7 +9304,7 @@ NS.RegisterNamedMob(116393, {
 -- === END: 116393 ===
 
 -- === ENTRY: 121051 ===
--- generated: 82f09fb0f9a0
+-- generated: 2bdaeda30c60
 NS.RegisterNamedMob(121051, {
     name = "Unstable Abyssal",
     subtitle = "Abyssal · Burning Legion",
@@ -9498,7 +9319,6 @@ NS.RegisterNamedMob(121051, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Abyssal is an abyssal located in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238648,
@@ -9538,7 +9358,7 @@ NS.RegisterNamedMob(118657, {
 -- === END: 118657 ===
 
 -- === ENTRY: 102699 ===
--- generated: ed021ad12472
+-- generated: 0a948feb8a7a
 NS.RegisterNamedMob(102699, {
     name = "Varudis",
     subtitle = "Nathrezim · Burning Legion",
@@ -9556,7 +9376,6 @@ NS.RegisterNamedMob(102699, {
     summary = [=[
         Varudis is a nathrezim that first appeared in the Black City during The Battle for Broken Shore (quest). He remained on the isle until the Armies of Legionfall invaded it, after which his status and whereabouts became unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224981,
@@ -9580,7 +9399,7 @@ NS.RegisterNamedMob(102699, {
 -- === END: 102699 ===
 
 -- === ENTRY: 120749 ===
--- generated: b271e713b6b9
+-- generated: 019dc7492e00
 NS.RegisterNamedMob(120749, {
     name = "Vile Tormentor (inquisitor)",
     subtitle = "Inquisitor · Burning Legion",
@@ -9595,7 +9414,6 @@ NS.RegisterNamedMob(120749, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Tormentors are inquisitors located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mindwrack",
@@ -9630,7 +9448,7 @@ NS.RegisterNamedMob(120749, {
 -- === END: 120749 ===
 
 -- === ENTRY: 105887 ===
--- generated: a988d060730d
+-- generated: aad02c73bb67
 NS.RegisterNamedMob(105887, {
     name = "Subjugator Valith",
     subtitle = "Inquisitor · Burning Legion",
@@ -9647,7 +9465,6 @@ NS.RegisterNamedMob(105887, {
     summary = [=[
         Subjugator Valith is an inquisitor who appears on Darkstone Isle off the Broken Shore to attack Alora, Vindicator Boros and the priest adventurer during Salvation From On High. Valith's spell is interrupted by Jace Darkweaver, who appears in the last moment to attack the inquisitor with the help of Boros and the priest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203373,
@@ -9740,7 +9557,7 @@ NS.RegisterNamedMob(105094, {
 -- === END: 105094 ===
 
 -- === ENTRY: 118390 ===
--- generated: 5256a999bbed
+-- generated: 60fd85f307ec
 NS.RegisterNamedMob(118390, {
     name = "Toiling Collector",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -9756,7 +9573,6 @@ NS.RegisterNamedMob(118390, {
         { "Status", "Killable" },
     },
     summary = [=[Toiling Collectors are wyrmtongues located in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Retched Belch",
@@ -9812,7 +9628,7 @@ NS.RegisterNamedMob(120745, {
 -- === END: 120745 ===
 
 -- === ENTRY: 117354 ===
--- generated: a981a1f0daad
+-- generated: 3ee8b72623e4
 NS.RegisterNamedMob(117354, {
     name = "Vile Broodling",
     subtitle = "Aranasi spiderling",
@@ -9826,7 +9642,6 @@ NS.RegisterNamedMob(117354, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Broodlings are aranasi spiderlings located in the Creeping Grotto on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213758,
@@ -9852,7 +9667,7 @@ NS.RegisterNamedMob(117354, {
 -- === END: 117354 ===
 
 -- === ENTRY: 117101 ===
--- generated: 776aad7a28e8
+-- generated: 0731e0112bb6
 NS.RegisterNamedMob(117101, {
     name = "Vile Felspinner",
     subtitle = "Aranasi spiderling",
@@ -9868,7 +9683,6 @@ NS.RegisterNamedMob(117101, {
     summary = [=[
         Vile Felspinners are aranasi spiderlings located in Bybeen Lair, while on Behind Enemy Portals (2) on The Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213758,
@@ -9882,7 +9696,7 @@ NS.RegisterNamedMob(117101, {
 -- === END: 117101 ===
 
 -- === ENTRY: 118454 ===
--- generated: 50e7a6705abb
+-- generated: 3aa5f8ca8a6f
 NS.RegisterNamedMob(118454, {
     name = "Tainted Walker",
     subtitle = "Skeleton · Burning Legion",
@@ -9897,7 +9711,6 @@ NS.RegisterNamedMob(118454, {
         { "Status", "Killable" },
     },
     summary = [=[Tainted Walkers are skeletons located at the Soul Ruin on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13737,
@@ -9920,7 +9733,7 @@ NS.RegisterNamedMob(118454, {
 -- === END: 118454 ===
 
 -- === ENTRY: 120639 ===
--- generated: 89c76b5b5eaa
+-- generated: 6c3eca3eed56
 NS.RegisterNamedMob(120639, {
     name = "Twisted Felstriker",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -9935,7 +9748,6 @@ NS.RegisterNamedMob(120639, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Felstrikers are man'ari eredar located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36489,
@@ -9960,7 +9772,7 @@ NS.RegisterNamedMob(120639, {
 -- === END: 120639 ===
 
 -- === ENTRY: 120636 ===
--- generated: e768dd97b1ae
+-- generated: f5395aebec04
 NS.RegisterNamedMob(120636, {
     name = "Twisted Elementalist",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -9975,7 +9787,6 @@ NS.RegisterNamedMob(120636, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Elementalists are man'ari eredar located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239892,
@@ -10020,7 +9831,7 @@ NS.RegisterNamedMob(120636, {
 -- === END: 120636 ===
 
 -- === ENTRY: 117956 ===
--- generated: 6beffaa3793f
+-- generated: 6517293906e9
 NS.RegisterNamedMob(117956, {
     name = "Mistress Verdex",
     subtitle = "Man'ari eredar · Cult of the Green Flame, Burning Legion",
@@ -10035,7 +9846,6 @@ NS.RegisterNamedMob(117956, {
         { "Status", "Killable" },
     },
     summary = [=[Mistress Verdex is an eredar located in Felfire Pass on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238984,
@@ -10079,7 +9889,7 @@ NS.RegisterNamedMob(117958, {
 -- === END: 117958 ===
 
 -- === ENTRY: 118335 ===
--- generated: 99f4fee5a0bf
+-- generated: bc7375feed4d
 NS.RegisterNamedMob(118335, {
     name = "Wailing Fiend",
     subtitle = "Banshee",
@@ -10093,7 +9903,6 @@ NS.RegisterNamedMob(118335, {
         { "Status", "Killable" },
     },
     summary = [=[Wailing Fiends are banshees located on Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239500,
@@ -10121,7 +9930,7 @@ NS.RegisterNamedMob(118335, {
 -- === END: 118335 ===
 
 -- === ENTRY: 121068 ===
--- generated: ef9c75d8c211
+-- generated: 1898e20da43c
 NS.RegisterNamedMob(121068, {
     name = "Volatile Imp",
     subtitle = "Imp · Burning Legion",
@@ -10138,7 +9947,6 @@ NS.RegisterNamedMob(121068, {
     summary = [=[
         The Volatile Imp is an imp that has a chance to be summoned from an Unstable Nether Portal on the Broken Shore. Several Erratic Imps will spawn alongside it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242990,
@@ -10152,7 +9960,7 @@ NS.RegisterNamedMob(121068, {
 -- === END: 121068 ===
 
 -- === ENTRY: 118841 ===
--- generated: 0dba28dc42fb
+-- generated: 5f2eb51e0c76
 NS.RegisterNamedMob(118841, {
     name = "Void Slave",
     subtitle = "Voidwalker",
@@ -10166,7 +9974,6 @@ NS.RegisterNamedMob(118841, {
         { "Status", "Killable" },
     },
     summary = [=[Void Slaves are voidwalkers located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chaos Blast",
@@ -10235,7 +10042,7 @@ NS.RegisterNamedMob(120113, {
 -- === END: 120113 ===
 
 -- === ENTRY: 118846 ===
--- generated: c5378fbfd072
+-- generated: 8d5b27916b2f
 NS.RegisterNamedMob(118846, {
     name = "Void Expulsion",
     subtitle = "Fleshbeast · Void",
@@ -10250,7 +10057,6 @@ NS.RegisterNamedMob(118846, {
         { "Status", "Killable" },
     },
     summary = [=[Void Expulsions are fleshbeasts located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Vampiric Aura",
@@ -10267,7 +10073,7 @@ NS.RegisterNamedMob(118846, {
 -- === END: 118846 ===
 
 -- === ENTRY: virulent_imp ===
--- generated: b1a9e6c2b3dd
+-- generated: d8fff4cc9367
 NS.RegisterNamedMob("virulent_imp", {
     name = "Virulent Imp",
     subtitle = "Imp · Burning Legion",
@@ -10284,7 +10090,6 @@ NS.RegisterNamedMob("virulent_imp", {
     summary = [=[
         Virulent Imps are imps that originally appeared in Legion Invasions and are now found on the Broken Shore and the other areas of the Broken Isles during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182098,
@@ -10305,7 +10110,7 @@ NS.RegisterNamedMob("virulent_imp", {
 -- === END: virulent_imp ===
 
 -- === ENTRY: 118845 ===
--- generated: 4bbe08da2c25
+-- generated: b81383e9b12e
 NS.RegisterNamedMob(118845, {
     name = "Void Caller",
     subtitle = "Voidcaller",
@@ -10319,7 +10124,6 @@ NS.RegisterNamedMob(118845, {
         { "Status", "Killable" },
     },
     summary = [=[Void Callers are voidcallers located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -10363,7 +10167,7 @@ NS.RegisterNamedMob(112896, {
 -- === END: 112896 ===
 
 -- === ENTRY: 120750 ===
--- generated: 5db3150aa426
+-- generated: 7a1debf09d37
 NS.RegisterNamedMob(120750, {
     name = "Volatile Trickster",
     subtitle = "Imp",
@@ -10377,7 +10181,6 @@ NS.RegisterNamedMob(120750, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Tricksters are imps located in the Deadwood Landing in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -10408,7 +10211,7 @@ NS.RegisterNamedMob(120750, {
 -- === END: 120750 ===
 
 -- === ENTRY: 118422 ===
--- generated: f7d998acf1c5
+-- generated: 593e8e6451e8
 NS.RegisterNamedMob(118422, {
     name = "Wrathblade Honor Guard",
     subtitle = "Wrathguard · Burning Legion",
@@ -10423,7 +10226,6 @@ NS.RegisterNamedMob(118422, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathblade Honor Guards are wrathguard located in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dread Blades",
@@ -10466,7 +10268,7 @@ NS.RegisterNamedMob(118422, {
 -- === END: 118422 ===
 
 -- === ENTRY: 118163 ===
--- generated: 197c1f0442a5
+-- generated: 21c439aabfe0
 NS.RegisterNamedMob(118163, {
     name = "Volatile Darkstone Imp",
     subtitle = "Imp · Burning Legion",
@@ -10481,7 +10283,6 @@ NS.RegisterNamedMob(118163, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Darkstone Imps are imps located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -10577,7 +10378,7 @@ NS.RegisterNamedMob(117270, {
 -- === END: 117270 ===
 
 -- === ENTRY: 120323 ===
--- generated: 74ffc9b0bf79
+-- generated: e70b776d8f67
 NS.RegisterNamedMob(120323, {
     name = "Weary Lion Seal",
     subtitle = "Lion seal",
@@ -10591,7 +10392,6 @@ NS.RegisterNamedMob(120323, {
         { "Status", "Killable" },
     },
     summary = [=[Weary Lion Seals are lion seals found at the Jagged Cove on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185729,
@@ -10612,7 +10412,7 @@ NS.RegisterNamedMob(120323, {
 -- === END: 120323 ===
 
 -- === ENTRY: 120661 ===
--- generated: 3358aaf9762e
+-- generated: b86854a61e1b
 NS.RegisterNamedMob(120661, {
     name = "Wrathguard (Broken Shore)",
     subtitle = "Wrathguard · Burning Legion",
@@ -10627,7 +10427,6 @@ NS.RegisterNamedMob(120661, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard are wrathguard summoned from Sentinax portals on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238637,
@@ -10646,7 +10445,7 @@ NS.RegisterNamedMob(120661, {
 -- === END: 120661 ===
 
 -- === ENTRY: wrathguard_dreadblade ===
--- generated: 083bfbc9a4ef
+-- generated: 72c9a7035c16
 NS.RegisterNamedMob("wrathguard_dreadblade", {
     name = "Wrathguard Dreadblade",
     subtitle = "Wrathguard · Burning Legion",
@@ -10663,7 +10462,6 @@ NS.RegisterNamedMob("wrathguard_dreadblade", {
     summary = [=[
         Wrathguard Dreadblades are wrathguard that appear during the battle for the Broken Shore and during the assault on Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -10734,7 +10532,7 @@ NS.RegisterNamedMob(120944, {
 -- === END: 120944 ===
 
 -- === ENTRY: 117093 ===
--- generated: 50e1767d923b
+-- generated: 9af964df7457
 NS.RegisterNamedMob(117093, {
     name = "Felbringer Xar'thok",
     subtitle = "Fel Lord · Burning Legion",
@@ -10749,7 +10547,6 @@ NS.RegisterNamedMob(117093, {
         { "Status", "Killable" },
     },
     summary = [=[Felbringer Xar'thok is a fel lord located at the Garrison of the Fel on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223421,
@@ -10783,7 +10580,7 @@ NS.RegisterNamedMob(117093, {
 -- === END: 117093 ===
 
 -- === ENTRY: 117103 ===
--- generated: 59ac0615df00
+-- generated: dcc16e5ebe1d
 NS.RegisterNamedMob(117103, {
     name = "Felcaller Zelthae",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -10798,7 +10595,6 @@ NS.RegisterNamedMob(117103, {
         { "Status", "Killable" },
     },
     summary = [=[Felcaller Zelthae is an eredar located in Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Carving",
@@ -10844,7 +10640,7 @@ NS.RegisterNamedMob(118024, {
 -- === END: 118024 ===
 
 -- === ENTRY: wrathguard_soulflayer ===
--- generated: 4f9edd5486df
+-- generated: 1095ebe6f7a5
 NS.RegisterNamedMob("wrathguard_soulflayer", {
     name = "Wrathguard Soulflayer",
     subtitle = "Wrathguard",
@@ -10858,7 +10654,6 @@ NS.RegisterNamedMob("wrathguard_soulflayer", {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Soulflayers are wrathguard located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dread Blades",
@@ -10926,7 +10721,7 @@ NS.RegisterNamedMob(119053, {
 -- === END: 119053 ===
 
 -- === ENTRY: 117136 ===
--- generated: 9f21b959762f
+-- generated: e5d229e2afdc
 NS.RegisterNamedMob(117136, {
     name = "Doombringer Zar'thoz",
     subtitle = "Doomguard · Burning Legion",
@@ -10941,7 +10736,6 @@ NS.RegisterNamedMob(117136, {
         { "Status", "Killable" },
     },
     summary = [=[Doombringer Zar'thoz is a doomguard located on Soul Ruin in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169030,
@@ -11003,7 +10797,7 @@ NS.RegisterNamedMob(111887, {
 -- === END: 111887 ===
 
 -- === ENTRY: 117090 ===
--- generated: ae2b7d8bb524
+-- generated: 82ed1176c159
 NS.RegisterNamedMob(117090, {
     name = "Xorogun the Flamecarver",
     subtitle = "Overfiend · Burning Legion",
@@ -11018,7 +10812,6 @@ NS.RegisterNamedMob(117090, {
         { "Status", "Killable" },
     },
     summary = [=[Xorogun the Flamecarver is an overfiend located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Stomp / Leaping Stomp",
@@ -11039,7 +10832,7 @@ NS.RegisterNamedMob(117090, {
 -- === END: 117090 ===
 
 -- === ENTRY: 119173 ===
--- generated: f0e3f5f161c2
+-- generated: ff7750066105
 NS.RegisterNamedMob(119173, {
     name = "Zuriwa the Hexxer",
     subtitle = "Jungle troll · Burning Legion",
@@ -11054,7 +10847,6 @@ NS.RegisterNamedMob(119173, {
         { "Status", "Killable" },
     },
     summary = [=[Zuriwa the Hexxer is a jungle troll located in Dark Stockades in the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202277,
@@ -11166,7 +10958,7 @@ NS.RegisterNamedMob(119174, {
 -- === END: 119174 ===
 
 -- === ENTRY: 119187 ===
--- generated: 949c82d16376
+-- generated: 2ff9c1074802
 NS.RegisterNamedMob(119187, {
     name = "Xorothian Fel Knight",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -11184,7 +10976,6 @@ NS.RegisterNamedMob(119187, {
     summary = [=[
         Xorothian Fel Knights are man'ari eredar located in Broken Shore and in Dreadscar Rift (during the The Wrathsteed of Xoroth quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Emblazoned Swipe",
@@ -11207,7 +10998,7 @@ NS.RegisterNamedMob(119187, {
 -- === END: 119187 ===
 
 -- === ENTRY: wrathguard_soulbreaker ===
--- generated: 4389296133c8
+-- generated: f432d1cb4025
 NS.RegisterNamedMob("wrathguard_soulbreaker", {
     name = "Wrathguard Soulbreaker",
     subtitle = "Wrathguard · Burning Legion",
@@ -11224,7 +11015,6 @@ NS.RegisterNamedMob("wrathguard_soulbreaker", {
     summary = [=[
         Wrathguard Soulbreakers are wrathguard found in the Assault on Broken Shore scenario. They also appear regularly on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",

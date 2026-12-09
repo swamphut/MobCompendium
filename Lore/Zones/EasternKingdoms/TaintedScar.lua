@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 8718 ===
--- generated: b0f974437ff2
+-- generated: 3ba4a43c480e
 NS.RegisterNamedMob(8718, {
     name = "Manahound",
     subtitle = "Felhound · Burning Legion",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(8718, {
         { "Status", "Killable" },
     },
     summary = [=[Manahounds are felhounds found in the Tainted Scar of the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20817,

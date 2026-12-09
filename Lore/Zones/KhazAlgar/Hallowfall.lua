@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 219855 ===
--- generated: 8a75b83fcd29
+-- generated: 357ab921d4c9
 NS.RegisterNamedMob(219855, {
     name = "Anub'ata",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(219855, {
     summary = [=[
         Anub'ata is a nerubian spiderlord located in Sanguine Grasps in the Hallowfall. As a lieutenant, he was giving orders to his nerubian soldiers on the battlefield, so he was targeted by the defending forces. He was defeated by Danath Trollbane and adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431744,
@@ -46,7 +45,7 @@ NS.RegisterNamedMob(219855, {
 -- === END: 219855 ===
 
 -- === ENTRY: 214415 ===
--- generated: cc66d7aa9023
+-- generated: b7a695a55218
 NS.RegisterNamedMob(214415, {
     name = "Anguishing Nightmare",
     subtitle = "Shadow elemental",
@@ -62,7 +61,6 @@ NS.RegisterNamedMob(214415, {
     summary = [=[
         Anguishing Nightmare is a shadow elemental found in Gloomcrag Bower in Hallowfall. It attacks Faerin Lothar and Anduin Wrynn but is defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440205,
@@ -82,7 +80,7 @@ NS.RegisterNamedMob(214415, {
 -- === END: 214415 ===
 
 -- === ENTRY: 207802 ===
--- generated: 74cc22605a35
+-- generated: e263b7087213
 NS.RegisterNamedMob(207802, {
     name = "Beledar's Spawn",
     subtitle = "Shadow elemental",
@@ -98,7 +96,6 @@ NS.RegisterNamedMob(207802, {
     summary = [=[
         Beledar's Spawn is a rare shadow elemental that spawns throughout Hallowfall when Beledar darkens every three hours. Using Beledar's Attunement allows the player to see the spawn location of the shadow elemental, which is applied account-wide. Killing the elemental is one of the criteria of Adventurer of Hallowfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439523,
@@ -133,7 +130,7 @@ NS.RegisterNamedMob(207802, {
 -- === END: 207802 ===
 
 -- === ENTRY: 218458 ===
--- generated: b92dc6c88397
+-- generated: 88cc093b49a1
 NS.RegisterNamedMob(218458, {
     name = "Deepfiend Azellix",
     subtitle = "Nerubian spiderlord",
@@ -147,7 +144,6 @@ NS.RegisterNamedMob(218458, {
         { "Status", "Killable" },
     },
     summary = [=[Deepfiend Azellix is a nerubian spiderlord located at the Ragged Front in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457858,
@@ -188,7 +184,7 @@ NS.RegisterNamedMob(218458, {
 -- === END: 218458 ===
 
 -- === ENTRY: 224580 ===
--- generated: 9663e6590d01
+-- generated: b60ce497ad87
 NS.RegisterNamedMob(224580, {
     name = "Bloodcrust Behemoth",
     subtitle = "Jawcrawler",
@@ -202,7 +198,6 @@ NS.RegisterNamedMob(224580, {
         { "Status", "Killable" },
     },
     summary = [=[The Bloodcrust Behemoth is a jawcrawler located in the Sanguine Grasps in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449290,
@@ -237,7 +232,7 @@ NS.RegisterNamedMob(224580, {
 -- === END: 224580 ===
 
 -- === ENTRY: 229074 ===
--- generated: 60702ef385e2
+-- generated: b0826341e9f5
 NS.RegisterNamedMob(229074, {
     name = "Acidbreath Broodmother",
     subtitle = "Jawcrawler",
@@ -253,7 +248,6 @@ NS.RegisterNamedMob(229074, {
     summary = [=[
         Acidbreath Broodmothers are jawcrawlers located on the shore west of Veneration Grounds in Hallowfall. Some of them turn to Shadowed Broodmothers when Beledar shifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -279,7 +273,7 @@ NS.RegisterNamedMob(229074, {
 -- === END: 229074 ===
 
 -- === ENTRY: 229072 ===
--- generated: b6ba89979b7e
+-- generated: 042e4e4754f9
 NS.RegisterNamedMob(229072, {
     name = "Acidbreath Jawcrawler",
     subtitle = "Jawcrawler",
@@ -296,7 +290,6 @@ NS.RegisterNamedMob(229072, {
     summary = [=[
         Acidbreath Jawcrawlers are jawcrawlers located on the shore west of Veneration Grounds in Hallowfall. When Beledar shifts, they become Shadowed Jawcrawlers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -315,7 +308,7 @@ NS.RegisterNamedMob(229072, {
 -- === END: 229072 ===
 
 -- === ENTRY: 229073 ===
--- generated: 746251b1e367
+-- generated: cec6abc67175
 NS.RegisterNamedMob(229073, {
     name = "Acidbreath Hatchling",
     subtitle = "Jawcrawler",
@@ -331,7 +324,6 @@ NS.RegisterNamedMob(229073, {
     summary = [=[
         Acidbreath Hatchlings are jawcrawlers located on the shore west of Veneration Grounds in Hallowfall. When Beledar shifts, they become Shadowed Jawcrawlers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446549,
@@ -345,7 +337,7 @@ NS.RegisterNamedMob(229073, {
 -- === END: 229073 ===
 
 -- === ENTRY: 240969 ===
--- generated: 7798272be244
+-- generated: 4ad9c3695481
 NS.RegisterNamedMob(240969, {
     name = "Anub'Ranax",
     subtitle = "Nerubian spiderlord",
@@ -361,7 +353,6 @@ NS.RegisterNamedMob(240969, {
     summary = [=[
         Anub'Ranax is a nerubian spiderlord that serves as the boss of the Nightfall scenario in southwestern Hallowfall. Defeating the spiderlord or any boss for the first time awards the I'm Doing My Part achievement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470388,
@@ -387,7 +378,7 @@ NS.RegisterNamedMob(240969, {
 -- === END: 240969 ===
 
 -- === ENTRY: 240968 ===
--- generated: 8ebbbfc39581
+-- generated: 574338ce4b7d
 NS.RegisterNamedMob(240968, {
     name = "Ahn'tak",
     subtitle = "Skyrazor",
@@ -403,7 +394,6 @@ NS.RegisterNamedMob(240968, {
     summary = [=[
         Ahn'tak is a skyrazor that serves as one of the bosses of the Nightfall scenario in southwestern Hallowfall. Defeating the skyrazor or any boss for the first time awards the I'm Doing My Part achievement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470831,
@@ -431,7 +421,7 @@ NS.RegisterNamedMob(240968, {
 -- === END: 240968 ===
 
 -- === ENTRY: 234440 ===
--- generated: 8f64f04c1fd1
+-- generated: 910edc4d7873
 NS.RegisterNamedMob(234440, {
     name = "Azj-Tak the Behemoth",
     subtitle = "Nerubian hulk · Sureki",
@@ -448,7 +438,6 @@ NS.RegisterNamedMob(234440, {
     summary = [=[
         Azj-Tak the Behemoth is a nerubian hulk that serves as one of the bosses of the Nightfall scenario in southwestern Hallowfall. Defeating the hulk or any boss for the first time awards the I'm Doing My Part achievement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446646,
@@ -476,7 +465,7 @@ NS.RegisterNamedMob(234440, {
 -- === END: 234440 ===
 
 -- === ENTRY: 235801 ===
--- generated: 36b34036b751
+-- generated: 7aa0ada87eb1
 NS.RegisterNamedMob(235801, {
     name = "Alatear",
     subtitle = "Skyrazor",
@@ -490,7 +479,6 @@ NS.RegisterNamedMob(235801, {
         { "Status", "Killable" },
     },
     summary = [=[Alatear is a skyrazor fought in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Noxious Ooze",
@@ -515,7 +503,7 @@ NS.RegisterNamedMob(235801, {
 -- === END: 235801 ===
 
 -- === ENTRY: 235595 ===
--- generated: 15d76e1d277c
+-- generated: 6a4bbe34eae5
 NS.RegisterNamedMob(235595, {
     name = "Apot'kan the Claw",
     subtitle = "Ascended nerubian",
@@ -529,7 +517,6 @@ NS.RegisterNamedMob(235595, {
         { "Status", "Killable" },
     },
     summary = [=[Apot'kan the Claw is an ascended nerubian fought at Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443978,
@@ -566,7 +553,7 @@ NS.RegisterNamedMob(235595, {
 -- === END: 235595 ===
 
 -- === ENTRY: 241234 ===
--- generated: 48c9e859218a
+-- generated: a87494ce8fd9
 NS.RegisterNamedMob(241234, {
     name = "Whisperer Batalsworn",
     subtitle = "Arathi · Order of Night",
@@ -581,7 +568,6 @@ NS.RegisterNamedMob(241234, {
         { "Status", "Killable" },
     },
     summary = [=[Whisperer Batalsworn is an Arathi located in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1226948,
@@ -636,7 +622,7 @@ NS.RegisterNamedMob(241236, {
 -- === END: 241236 ===
 
 -- === ENTRY: 221383 ===
--- generated: 1c6f0fb94904
+-- generated: 3d7b548915e7
 NS.RegisterNamedMob(221383, {
     name = "Arathi Recruit (Priory of the Sacred Flame)",
     subtitle = "Arathi",
@@ -650,7 +636,6 @@ NS.RegisterNamedMob(221383, {
         { "Status", "Killable" },
     },
     summary = [=[Arathi Recruits are Arathi located in Priory of the Sacred Flame in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451896,
@@ -673,7 +658,7 @@ NS.RegisterNamedMob(221383, {
 -- === END: 221383 ===
 
 -- === ENTRY: 216065 ===
--- generated: 92debcaa0ff3
+-- generated: 570e10beec99
 NS.RegisterNamedMob(216065, {
     name = "Bloatrot Stinger",
     subtitle = "Wasp",
@@ -687,7 +672,6 @@ NS.RegisterNamedMob(216065, {
         { "Status", "Killable" },
     },
     summary = [=[Bloatrot Stingers are wasps located in Shadowmire in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444985,
@@ -710,7 +694,7 @@ NS.RegisterNamedMob(216065, {
 -- === END: 216065 ===
 
 -- === ENTRY: 222605 ===
--- generated: 169a95e73025
+-- generated: 6850fa4dc680
 NS.RegisterNamedMob(222605, {
     name = "Aqu'yinra",
     subtitle = "Water elemental",
@@ -726,7 +710,6 @@ NS.RegisterNamedMob(222605, {
     summary = [=[
         Aqu'yinra is the worldsoul memory of a water elemental located in Hallowfall during Worldsoul Memory: Reign of the Old Gods event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456262,
@@ -756,7 +739,7 @@ NS.RegisterNamedMob(222605, {
 -- === END: 222605 ===
 
 -- === ENTRY: 222611 ===
--- generated: 4d4cee3fa3d4
+-- generated: a12090ccf489
 NS.RegisterNamedMob(222611, {
     name = "Bor'zal the Lurking",
     subtitle = "N'raqi",
@@ -772,7 +755,6 @@ NS.RegisterNamedMob(222611, {
     summary = [=[
         Bor'zal the Lurking is the worldsoul memory of a n'raqi located in Whispering Pool in Hallowfall during Worldsoul Memory: Reign of the Old Gods event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456752,
@@ -799,7 +781,7 @@ NS.RegisterNamedMob(222611, {
 -- === END: 222611 ===
 
 -- === ENTRY: 216078 ===
--- generated: 6bf60c8e96a9
+-- generated: af25d6d62f93
 NS.RegisterNamedMob(216078, {
     name = "Fallowbarb",
     subtitle = "Wasp",
@@ -813,7 +795,6 @@ NS.RegisterNamedMob(216078, {
         { "Status", "Killable" },
     },
     summary = [=[Fallowbarb is a wasp located in Shadowmire in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444985,
@@ -836,7 +817,7 @@ NS.RegisterNamedMob(216078, {
 -- === END: 216078 ===
 
 -- === ENTRY: 213716 ===
--- generated: 2ace04d11810
+-- generated: 5ae4c42a0dfc
 NS.RegisterNamedMob(213716, {
     name = "Droopfin",
     subtitle = "Kobyss",
@@ -850,7 +831,6 @@ NS.RegisterNamedMob(213716, {
         { "Status", "Killable" },
     },
     summary = [=[Droopfin is a kobyss located in Velhan's Claim in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431659,
@@ -896,7 +876,7 @@ NS.RegisterNamedMob(213716, {
 -- === END: 213716 ===
 
 -- === ENTRY: 213717 ===
--- generated: af86767f8dd7
+-- generated: b6131ab7e75b
 NS.RegisterNamedMob(213717, {
     name = "Bristlespine (kobyss)",
     subtitle = "Kobyss",
@@ -910,7 +890,6 @@ NS.RegisterNamedMob(213717, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlespine is a kobyss located in Velhan's Claim in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449960,
@@ -953,7 +932,7 @@ NS.RegisterNamedMob(213717, {
 -- === END: 213717 ===
 
 -- === ENTRY: 220302 ===
--- generated: da18c113afa8
+-- generated: ae789f8de314
 NS.RegisterNamedMob(220302, {
     name = "Dreadfang the Merciless",
     subtitle = "Kobyss · Darkwater",
@@ -970,7 +949,6 @@ NS.RegisterNamedMob(220302, {
     summary = [=[
         Dreadfang the Merciless is a kobyss located in Morgaen's Tears in Hallowfall. He is the leader of the Darkwater.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449585,
@@ -1015,7 +993,7 @@ NS.RegisterNamedMob(214395, {
 -- === END: 214395 ===
 
 -- === ENTRY: 216955 ===
--- generated: 400700aaa446
+-- generated: 431082e5a82a
 NS.RegisterNamedMob(216955, {
     name = "Caller of the Gloom",
     subtitle = "Arathi · Order of Night",
@@ -1030,7 +1008,6 @@ NS.RegisterNamedMob(216955, {
         { "Status", "Killable" },
     },
     summary = [=[Callers of the Gloom are Arathi found in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 436360,
@@ -1072,7 +1049,7 @@ NS.RegisterNamedMob(216955, {
 -- === END: 216955 ===
 
 -- === ENTRY: 206514 ===
--- generated: 591ffb6b9d02
+-- generated: f0a399121e5f
 NS.RegisterNamedMob(206514, {
     name = "Crazed Cabbage Smacker",
     subtitle = "Harvest golem",
@@ -1086,7 +1063,6 @@ NS.RegisterNamedMob(206514, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Cabbage Smacker is a harvest golem located at the Whirring Field in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455815,
@@ -1144,7 +1120,7 @@ NS.RegisterNamedMob(206514, {
 -- === END: 206514 ===
 
 -- === ENTRY: 214757 ===
--- generated: aa58686685e0
+-- generated: ebc3dbeea244
 NS.RegisterNamedMob(214757, {
     name = "Croakit",
     subtitle = "Frog",
@@ -1160,7 +1136,6 @@ NS.RegisterNamedMob(214757, {
     summary = [=[
         Croakit is a frog located in a cave at Stillstone Pond in Hallowfall. While inside the cave, he cannot be attacked. Feeding him 10 Shadowblind Groupers will make him leave the cave and turn hostile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458080,
@@ -1210,7 +1185,7 @@ NS.RegisterNamedMob(214757, {
 -- === END: 214757 ===
 
 -- === ENTRY: 206184 ===
--- generated: 27c100acb2c7
+-- generated: 32fd21979fd0
 NS.RegisterNamedMob(206184, {
     name = "Deathpetal",
     subtitle = "Orchid",
@@ -1224,7 +1199,6 @@ NS.RegisterNamedMob(206184, {
         { "Status", "Killable" },
     },
     summary = [=[Deathpetal is an orchid located at the Fungal Fields in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441513,
@@ -1267,7 +1241,7 @@ NS.RegisterNamedMob(206184, {
 -- === END: 206184 ===
 
 -- === ENTRY: 221179 ===
--- generated: 02dfa3f5ad53
+-- generated: 7ee6977dc621
 NS.RegisterNamedMob(221179, {
     name = "Duskshadow",
     subtitle = "Mistlurker",
@@ -1281,7 +1255,6 @@ NS.RegisterNamedMob(221179, {
         { "Status", "Killable" },
     },
     summary = [=[Duskshadow is a mistlurker located at Torchlight Mine in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446261,
@@ -1324,7 +1297,7 @@ NS.RegisterNamedMob(221179, {
 -- === END: 221179 ===
 
 -- === ENTRY: 216536 ===
--- generated: 510fd79695b1
+-- generated: 8a1d84462658
 NS.RegisterNamedMob(216536, {
     name = "Deepsludger",
     subtitle = "Slime giant",
@@ -1338,7 +1311,6 @@ NS.RegisterNamedMob(216536, {
         { "Status", "Killable" },
     },
     summary = [=[Deepsludger is a slime giant located at Sina's Yearning in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446475,
@@ -1358,7 +1330,7 @@ NS.RegisterNamedMob(216536, {
 -- === END: 216536 ===
 
 -- === ENTRY: 221753 ===
--- generated: f7f83157d953
+-- generated: 6ae6fe0642a5
 NS.RegisterNamedMob(221753, {
     name = "Deathtide",
     subtitle = "Water elemental",
@@ -1374,7 +1346,6 @@ NS.RegisterNamedMob(221753, {
     summary = [=[
         Deathtide is a water elemental that can be summoned using Ominous Offering at the Ominous Altar located on the coast north of Mereldar in Hallowfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458181,
@@ -1433,7 +1404,7 @@ NS.RegisterNamedMob(221366, {
 -- === END: 221366 ===
 
 -- === ENTRY: 235799 ===
--- generated: a702ab9218d8
+-- generated: e3c504f6e2c4
 NS.RegisterNamedMob(235799, {
     name = "Bul'kan the Gorger",
     subtitle = "Nerubian spiderlord",
@@ -1447,7 +1418,6 @@ NS.RegisterNamedMob(235799, {
         { "Status", "Killable" },
     },
     summary = [=[Bul'kan the Gorger is a nerubian spiderlord that can be fought in southwestern Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470388,
@@ -1473,7 +1443,7 @@ NS.RegisterNamedMob(235799, {
 -- === END: 235799 ===
 
 -- === ENTRY: 206067 ===
--- generated: 674847d68395
+-- generated: b625ed57aee7
 NS.RegisterNamedMob(206067, {
     name = "Dark-Crazed Harvester",
     subtitle = "Harvest golem",
@@ -1487,7 +1457,6 @@ NS.RegisterNamedMob(206067, {
         { "Status", "Destroyable" },
     },
     summary = [=[Dark-Crazed Harvesters are harvest golems found in the Whirring Field in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440231,
@@ -1587,7 +1556,7 @@ NS.RegisterNamedMob(222878, {
 -- === END: 222878 ===
 
 -- === ENTRY: 219633 ===
--- generated: 8aa3a625ef8f
+-- generated: 3c084c18684f
 NS.RegisterNamedMob(219633, {
     name = "Chieftain Gillcarver",
     subtitle = "Kobyss · Sunless tribe",
@@ -1602,7 +1571,6 @@ NS.RegisterNamedMob(219633, {
         { "Status", "Killable" },
     },
     summary = [=[Chieftain Gillcarver is a kobyss located in Hallowfall. He is the leader of the Sunless kobyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451758,
@@ -1630,7 +1598,7 @@ NS.RegisterNamedMob(219633, {
 -- === END: 219633 ===
 
 -- === ENTRY: 215064 ===
--- generated: 8c7408df5fb7
+-- generated: d94f9686b781
 NS.RegisterNamedMob(215064, {
     name = "The Grasping Darkness",
     subtitle = "Mistlurker",
@@ -1644,7 +1612,6 @@ NS.RegisterNamedMob(215064, {
         { "Status", "Killable" },
     },
     summary = [=[The Grasping Darkness is a mistlurker located in Isaec's Folly in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446261,
@@ -1669,7 +1636,7 @@ NS.RegisterNamedMob(215064, {
 -- === END: 215064 ===
 
 -- === ENTRY: 215501 ===
--- generated: 627d967be510
+-- generated: b13d24bd4f24
 NS.RegisterNamedMob(215501, {
     name = "Gloomsprout",
     subtitle = "Lashroom",
@@ -1683,7 +1650,6 @@ NS.RegisterNamedMob(215501, {
         { "Status", "Killable" },
     },
     summary = [=[Gloomsprout is a lashroom located in Stillstone Pond in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458425,
@@ -1703,7 +1669,7 @@ NS.RegisterNamedMob(215501, {
 -- === END: 215501 ===
 
 -- === ENTRY: 207780 ===
--- generated: 610f7329dfce
+-- generated: 41f6ee97adfc
 NS.RegisterNamedMob(207780, {
     name = "Finclaw Bloodtide",
     subtitle = "Kobyss",
@@ -1717,7 +1683,6 @@ NS.RegisterNamedMob(207780, {
         { "Status", "Killable" },
     },
     summary = [=[Finclaw Bloodtide is a kobyss located at the Faded Shore in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455866,
@@ -1755,7 +1720,7 @@ NS.RegisterNamedMob(207780, {
 -- === END: 207780 ===
 
 -- === ENTRY: 220492 ===
--- generated: 50295647d840
+-- generated: c0b709db3c6f
 NS.RegisterNamedMob(220492, {
     name = "Finclaw Bloodtide (crab)",
     subtitle = "Crab",
@@ -1771,7 +1736,6 @@ NS.RegisterNamedMob(220492, {
     summary = [=[
         Finclaw Bloodtide is a crab located at the Faded Shore in Hallowfall. It shares its name with its master, Finclaw Bloodtide.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455851,
@@ -1785,7 +1749,7 @@ NS.RegisterNamedMob(220492, {
 -- === END: 220492 ===
 
 -- === ENTRY: 221767 ===
--- generated: 4264fc2a89fb
+-- generated: 1647568c77ba
 NS.RegisterNamedMob(221767, {
     name = "Funglour",
     subtitle = "Fungarian",
@@ -1799,7 +1763,6 @@ NS.RegisterNamedMob(221767, {
         { "Status", "Killable" },
     },
     summary = [=[Funglour is a fungarian located on a cliff southwest of Light's Redoubt in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456143,
@@ -1817,7 +1780,7 @@ NS.RegisterNamedMob(221767, {
 -- === END: 221767 ===
 
 -- === ENTRY: 216077 ===
--- generated: b91ae98d7266
+-- generated: 9b9824b3286b
 NS.RegisterNamedMob(216077, {
     name = "Fungal Infestor",
     subtitle = "Lashroom",
@@ -1831,7 +1794,6 @@ NS.RegisterNamedMob(216077, {
         { "Status", "Killable" },
     },
     summary = [=[Fungal Infestors are lashrooms located in the Shadowmire in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -1877,7 +1839,7 @@ NS.RegisterNamedMob(220939, {
 -- === END: 220939 ===
 
 -- === ENTRY: 216868 ===
--- generated: 6caf4e58596f
+-- generated: 0311b6dcb8cc
 NS.RegisterNamedMob(216868, {
     name = "Glooming Darkweaver",
     subtitle = "Arathi · Order of Night",
@@ -1892,7 +1854,6 @@ NS.RegisterNamedMob(216868, {
         { "Status", "Killable" },
     },
     summary = [=[Glooming Darkweavers are Arathi located in Gloomcrag Bower in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 436360,
@@ -1963,7 +1924,7 @@ NS.RegisterNamedMob(216865, {
 -- === END: 216865 ===
 
 -- === ENTRY: 216867 ===
--- generated: 9c7e06b3fc6e
+-- generated: dc1d2e3f068c
 NS.RegisterNamedMob(216867, {
     name = "Glooming Disciple",
     subtitle = "Arathi · Order of Night",
@@ -1978,7 +1939,6 @@ NS.RegisterNamedMob(216867, {
         { "Status", "Killable" },
     },
     summary = [=[Glooming Disciples are Arathi located in Gloomcrag Bower in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443111,
@@ -2019,7 +1979,7 @@ NS.RegisterNamedMob(216867, {
 -- === END: 216867 ===
 
 -- === ENTRY: 223931 ===
--- generated: 1d3e27103703
+-- generated: c6d85897892a
 NS.RegisterNamedMob(223931, {
     name = "Gluttonous Jawcrawler",
     subtitle = "Jawcrawler",
@@ -2033,7 +1993,6 @@ NS.RegisterNamedMob(223931, {
         { "Status", "Killable" },
     },
     summary = [=[Gluttonous Jawcrawlers are jawcrawlers located in Beledar's Bounty in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -2072,7 +2031,7 @@ NS.RegisterNamedMob(241227, {
 -- === END: 241227 ===
 
 -- === ENTRY: 241229 ===
--- generated: 637a50650dee
+-- generated: 22fef0450e4b
 NS.RegisterNamedMob(241229, {
     name = "Dissenter Fervormyt",
     subtitle = "Arathi · Order of Night",
@@ -2087,7 +2046,6 @@ NS.RegisterNamedMob(241229, {
         { "Status", "Killable" },
     },
     summary = [=[Dissenter Fervormyt is an Arathi located in The Dawnbreaker in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1226946,
@@ -2111,7 +2069,7 @@ NS.RegisterNamedMob(241229, {
 -- === END: 241229 ===
 
 -- === ENTRY: 241231 ===
--- generated: 98f3bae97cac
+-- generated: 32ee0d741a7a
 NS.RegisterNamedMob(241231, {
     name = "Dissenter Fortfervor",
     subtitle = "Arathi · Order of Night",
@@ -2126,7 +2084,6 @@ NS.RegisterNamedMob(241231, {
         { "Status", "Killable" },
     },
     summary = [=[Dissenter Fortfervor is an Arathi located in The Dawnbreaker in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 436360,
@@ -2197,7 +2154,7 @@ NS.RegisterNamedMob("flutterlight_moth", {
 -- === END: flutterlight_moth ===
 
 -- === ENTRY: 218426 ===
--- generated: 07648e4caba1
+-- generated: 58b5fc77e39d
 NS.RegisterNamedMob(218426, {
     name = "Ixlorb the Spinner",
     subtitle = "Nerubian sage",
@@ -2211,7 +2168,6 @@ NS.RegisterNamedMob(218426, {
         { "Status", "Killable" },
     },
     summary = [=[Ixlorb the Spinner is a rare nerubian sage located at Tenir's Ascent in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457460,
@@ -2239,7 +2195,7 @@ NS.RegisterNamedMob(218426, {
 -- === END: 218426 ===
 
 -- === ENTRY: 213805 ===
--- generated: 62dd22efdb17
+-- generated: ade41e24cc1f
 NS.RegisterNamedMob(213805, {
     name = "Boneseer Hookjaw",
     subtitle = "Kobyss · Murkfin tribe",
@@ -2254,7 +2210,6 @@ NS.RegisterNamedMob(213805, {
         { "Status", "Killable" },
     },
     summary = [=[Boneseer Hookjaw is a kobyss located in Velhan's Claim in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456362,
@@ -2292,7 +2247,7 @@ NS.RegisterNamedMob(213805, {
 -- === END: 213805 ===
 
 -- === ENTRY: 219751 ===
--- generated: 281af0eb02e2
+-- generated: 8c713897420a
 NS.RegisterNamedMob(219751, {
     name = "Kaz'vik",
     subtitle = "Nerubian hulk · Azj-Kahet",
@@ -2309,7 +2264,6 @@ NS.RegisterNamedMob(219751, {
     summary = [=[
         Kaz'vik is a nerubian hulk located in Sanguine Grasps in Hallowfall. As a lieutenant, he was giving orders to his nerubian soldiers on the battlefield, so he was targeted by the defending forces. He is fought by Lady Liadrin and Salandria.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446646,
@@ -2336,7 +2290,7 @@ NS.RegisterNamedMob(219751, {
 -- === END: 219751 ===
 
 -- === ENTRY: 221551 ===
--- generated: 7e9a4c0930f0
+-- generated: a4ed8f4bde03
 NS.RegisterNamedMob(221551, {
     name = "Grimslice",
     subtitle = "Kobyss · Ragefin tribe",
@@ -2351,7 +2305,6 @@ NS.RegisterNamedMob(221551, {
         { "Status", "Killable" },
     },
     summary = [=[Grimslice is a kobyss that walks around the Veneration Grounds in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456140,
@@ -2386,7 +2339,7 @@ NS.RegisterNamedMob(221551, {
 -- === END: 221551 ===
 
 -- === ENTRY: 216035 ===
--- generated: 6c2dda1dcc4d
+-- generated: 4ab4c5cb3e13
 NS.RegisterNamedMob(216035, {
     name = "Heartfang",
     subtitle = "Kobyss · Ragefin tribe",
@@ -2401,7 +2354,6 @@ NS.RegisterNamedMob(216035, {
         { "Status", "Killable" },
     },
     summary = [=[Heartfang is a kobyss located at the Veneration Grounds in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455932,
@@ -2443,7 +2395,7 @@ NS.RegisterNamedMob(216035, {
 -- === END: 216035 ===
 
 -- === ENTRY: 213403 ===
--- generated: 17b79e989893
+-- generated: 6c247462e026
 NS.RegisterNamedMob(213403, {
     name = "Old Grim",
     subtitle = "Kobyss · Ragefin tribe",
@@ -2458,7 +2410,6 @@ NS.RegisterNamedMob(213403, {
         { "Status", "Killable" },
     },
     summary = [=[Old Grim is a kobyss located at the Veneration Grounds in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455932,
@@ -2500,7 +2451,7 @@ NS.RegisterNamedMob(213403, {
 -- === END: 213403 ===
 
 -- === ENTRY: 221668 ===
--- generated: 892ed8fe30b3
+-- generated: 711999f48ac5
 NS.RegisterNamedMob(221668, {
     name = "Horror of the Shallows",
     subtitle = "Shark",
@@ -2516,7 +2467,6 @@ NS.RegisterNamedMob(221668, {
     summary = [=[
         Horror of the Shallows is a shark located in the Undersea in Hallowfall. It swims back and forth between the southwest corner of the zone and Velhan's Claim near the surface of the water.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456265,
@@ -2570,7 +2520,7 @@ NS.RegisterNamedMob(224752, {
 -- === END: 224752 ===
 
 -- === ENTRY: 224742 ===
--- generated: 223e25e67155
+-- generated: f0df53f6bcaf
 NS.RegisterNamedMob(224742, {
     name = "Hollow Steelstem",
     subtitle = "Fungarian",
@@ -2584,7 +2534,6 @@ NS.RegisterNamedMob(224742, {
         { "Status", "Killable" },
     },
     summary = [=[Hollow Steelstems are fungarians located in the Growling Hollow in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -2600,7 +2549,7 @@ NS.RegisterNamedMob(224742, {
 -- === END: 224742 ===
 
 -- === ENTRY: 226065 ===
--- generated: 6509d1a5d733
+-- generated: 4f2f5737706c
 NS.RegisterNamedMob(226065, {
     name = "Hollow Gigantobella",
     subtitle = "Fungarian",
@@ -2614,7 +2563,6 @@ NS.RegisterNamedMob(226065, {
         { "Status", "Killable" },
     },
     summary = [=[Hollow Gigantobellas are fungarians located in the Growling Hollow in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -2634,7 +2582,7 @@ NS.RegisterNamedMob(226065, {
 -- === END: 226065 ===
 
 -- === ENTRY: 224744 ===
--- generated: be1906a14e89
+-- generated: 878db6fc2180
 NS.RegisterNamedMob(224744, {
     name = "Hollow Sporesinger",
     subtitle = "Fungarian",
@@ -2648,7 +2596,6 @@ NS.RegisterNamedMob(224744, {
         { "Status", "Killable" },
     },
     summary = [=[Hollow Sporesingers are fungarians located in the Growling Hollow in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440187,
@@ -2664,7 +2611,7 @@ NS.RegisterNamedMob(224744, {
 -- === END: 224744 ===
 
 -- === ENTRY: 206194 ===
--- generated: 0580220dc432
+-- generated: 2942a93b7252
 NS.RegisterNamedMob(206194, {
     name = "Invasive Lashroom",
     subtitle = "Lashroom",
@@ -2678,7 +2625,6 @@ NS.RegisterNamedMob(206194, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Lashrooms are lashrooms located in the Fungal Fields in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -2698,7 +2644,7 @@ NS.RegisterNamedMob(206194, {
 -- === END: 206194 ===
 
 -- === ENTRY: 228045 ===
--- generated: c6429096fb6a
+-- generated: 4ab6e31883dd
 NS.RegisterNamedMob(228045, {
     name = "Hilltop Broodmother",
     subtitle = "Jawcrawler",
@@ -2712,7 +2658,6 @@ NS.RegisterNamedMob(228045, {
         { "Status", "Killable" },
     },
     summary = [=[Hilltop Broodmothers are jawcrawlers located in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -2805,7 +2750,7 @@ NS.RegisterNamedMob(222746, {
 -- === END: 222746 ===
 
 -- === ENTRY: 222621 ===
--- generated: c811497f7af0
+-- generated: fc37328698e7
 NS.RegisterNamedMob(222621, {
     name = "Hand of Azshara (Worldsoul Memory)",
     subtitle = "Arcanamental",
@@ -2821,7 +2766,6 @@ NS.RegisterNamedMob(222621, {
     summary = [=[
         Hand of Azshara is the worldsoul memory of an arcanamental located in Hallowfall during Worldsoul Memory: Descendant of Distant Waters event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457567,
@@ -2851,7 +2795,7 @@ NS.RegisterNamedMob(222621, {
 -- === END: 222621 ===
 
 -- === ENTRY: 222655 ===
--- generated: 99c9c89d632a
+-- generated: 46be9dfdb1c6
 NS.RegisterNamedMob(222655, {
     name = "Gurl the Feaster",
     subtitle = "Kobyss",
@@ -2867,7 +2811,6 @@ NS.RegisterNamedMob(222655, {
     summary = [=[
         Gurl the Feaster is the worldsoul memory of a kobyss located in Hallowfall during Worldsoul Memory: Descendant of Distant Waters event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456722,
@@ -2899,7 +2842,7 @@ NS.RegisterNamedMob(222655, {
 -- === END: 222655 ===
 
 -- === ENTRY: aelric_leid ===
--- generated: f523423d6408
+-- generated: 1027f2e14ab9
 NS.RegisterNamedMob("aelric_leid", {
     name = "Aelric Leid",
     subtitle = "Arathi · Order of Night",
@@ -2916,7 +2859,6 @@ NS.RegisterNamedMob("aelric_leid", {
     summary = [=[
         Aelric Leid is the founder and leader of the Order of Night, a cult of the Hallowfall Arathi that serves the Void and has allied with Xal'atath. He is the main antagonist of the Hallowfall storyline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456319,
@@ -2969,7 +2911,7 @@ NS.RegisterNamedMob("aelric_leid", {
 -- === END: aelric_leid ===
 
 -- === ENTRY: 219749 ===
--- generated: 28d9efe8eeb8
+-- generated: d69454bbed40
 NS.RegisterNamedMob(219749, {
     name = "Nix'k the Wicked",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -2986,7 +2928,6 @@ NS.RegisterNamedMob(219749, {
     summary = [=[
         Nix'k the Wicked is an ascended nerubian located in Sanguine Grasps in Hallowfall. As a lieutenant, she was giving orders to his nerubian soldiers on the battlefield, so he was targeted by the defending forces. She is fought by Kurdran Wildhammer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442998,
@@ -3036,7 +2977,7 @@ NS.RegisterNamedMob(217310, {
 -- === END: 217310 ===
 
 -- === ENTRY: 216036 ===
--- generated: 5a72996c2419
+-- generated: 1c3017ffbfb7
 NS.RegisterNamedMob(216036, {
     name = "Lighteater",
     subtitle = "Kobyss · Ragefin tribe",
@@ -3051,7 +2992,6 @@ NS.RegisterNamedMob(216036, {
         { "Status", "Killable" },
     },
     summary = [=[Lighteater is a kobyss that walks around the Veneration Grounds in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455932,
@@ -3093,7 +3033,7 @@ NS.RegisterNamedMob(216036, {
 -- === END: 216036 ===
 
 -- === ENTRY: 221534 ===
--- generated: ce66dddab3a5
+-- generated: 9d8957461d46
 NS.RegisterNamedMob(221534, {
     name = "Lytfang the Lost",
     subtitle = "Imperial lynx",
@@ -3109,7 +3049,6 @@ NS.RegisterNamedMob(221534, {
     summary = [=[
         Lytfang the Lost is an imperial lynx located in the southwest corner of Hallowfall, west of the Veneration Grounds, where she can be found sleeping surrounded by a few small Feral Cubs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456146,
@@ -3146,7 +3085,7 @@ NS.RegisterNamedMob(221534, {
 -- === END: 221534 ===
 
 -- === ENTRY: 221786 ===
--- generated: 1d6e8af98414
+-- generated: ef3f6339db04
 NS.RegisterNamedMob(221786, {
     name = "Pride of Beledar",
     subtitle = "Shalehorn",
@@ -3160,7 +3099,6 @@ NS.RegisterNamedMob(221786, {
         { "Status", "Killable" },
     },
     summary = [=[Pride of Beledar is a shalehorn located atop a cliff at the Fangs in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458409,
@@ -3198,7 +3136,7 @@ NS.RegisterNamedMob(221786, {
 -- === END: 221786 ===
 
 -- === ENTRY: 221708 ===
--- generated: 264734693cb6
+-- generated: 0fd8457b16e3
 NS.RegisterNamedMob(221708, {
     name = "Sir Alastair Purefire",
     subtitle = "Arathi · Church of the Sacred Flame",
@@ -3213,7 +3151,6 @@ NS.RegisterNamedMob(221708, {
         { "Status", "Killable" },
     },
     summary = [=[Sir Alastair Purefire is an Arathi located outside of the Priory of the Sacred Flame in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456275,
@@ -3251,7 +3188,7 @@ NS.RegisterNamedMob(221708, {
 -- === END: 221708 ===
 
 -- === ENTRY: 218452 ===
--- generated: 6ea45f195f0f
+-- generated: b3f401f0481c
 NS.RegisterNamedMob(218452, {
     name = "Murkshade",
     subtitle = "Wolf eel",
@@ -3267,7 +3204,6 @@ NS.RegisterNamedMob(218452, {
     summary = [=[
         Murkshade is a wolf eel located in the water just off of the Sunless Strand in Hallowfall. It is initially in stealth and using its lure to create an illusion of a "Lost Cache" in front of it. When a player character tries to loot the cache, the illusion breaks, and Murkshade attacks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456135,
@@ -3290,7 +3226,7 @@ NS.RegisterNamedMob(218452, {
 -- === END: 218452 ===
 
 -- === ENTRY: 206203 ===
--- generated: 3003171b3517
+-- generated: db548838d7b4
 NS.RegisterNamedMob(206203, {
     name = "Moth'ethk",
     subtitle = "Nerubian spiderlord",
@@ -3304,7 +3240,6 @@ NS.RegisterNamedMob(206203, {
         { "Status", "Killable" },
     },
     summary = [=[Moth'ethk is a nerubian spiderlord located at Light's Blooming in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458271,
@@ -3360,7 +3295,7 @@ NS.RegisterNamedMob(206203, {
 -- === END: 206203 ===
 
 -- === ENTRY: 220771 ===
--- generated: 30ce8e6ee5ef
+-- generated: 748dbd88baaf
 NS.RegisterNamedMob(220771, {
     name = "Murkspike",
     subtitle = "Makrura",
@@ -3374,7 +3309,6 @@ NS.RegisterNamedMob(220771, {
         { "Status", "Killable" },
     },
     summary = [=[Murkspike is a makrura located at Bleak Sand in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445746,
@@ -3412,7 +3346,7 @@ NS.RegisterNamedMob(220771, {
 -- === END: 220771 ===
 
 -- === ENTRY: 206977 ===
--- generated: 63ee59ac5c54
+-- generated: 5045c4cff4b5
 NS.RegisterNamedMob(206977, {
     name = "Parasidious",
     subtitle = "Lashroom",
@@ -3426,7 +3360,6 @@ NS.RegisterNamedMob(206977, {
         { "Status", "Killable" },
     },
     summary = [=[Parasidious is a lashroom located at Duskrise Acreage in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458512,
@@ -3468,7 +3401,7 @@ NS.RegisterNamedMob(206977, {
 -- === END: 206977 ===
 
 -- === ENTRY: 221363 ===
--- generated: 381d61955f25
+-- generated: 1382c78b6fde
 NS.RegisterNamedMob(221363, {
     name = "Mirehat Sporedancer",
     subtitle = "Fungarian · Mirehat",
@@ -3483,7 +3416,6 @@ NS.RegisterNamedMob(221363, {
         { "Status", "Killable" },
     },
     summary = [=[Mirehat Sporedancers are fungarians located in the Stagnant Mire in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -3499,7 +3431,7 @@ NS.RegisterNamedMob(221363, {
 -- === END: 221363 ===
 
 -- === ENTRY: 221362 ===
--- generated: f1f895e238a4
+-- generated: 4121e1448a63
 NS.RegisterNamedMob(221362, {
     name = "Mirehat Fungalmancer",
     subtitle = "Fungarian · Mirehat",
@@ -3514,7 +3446,6 @@ NS.RegisterNamedMob(221362, {
         { "Status", "Killable" },
     },
     summary = [=[Mirehat Fungalmancers are fungarians located in the Stagnant Mire in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440181,
@@ -3572,7 +3503,7 @@ NS.RegisterNamedMob(229216, {
 -- === END: 229216 ===
 
 -- === ENTRY: 226682 ===
--- generated: 794334c4abc0
+-- generated: 6453a9df50f4
 NS.RegisterNamedMob(226682, {
     name = "Murkshades",
     subtitle = "Wolf eel",
@@ -3586,7 +3517,6 @@ NS.RegisterNamedMob(226682, {
         { "Status", "Killable" },
     },
     summary = [=[Murkshades are wolf eels summoned by Murkshade in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456135,
@@ -3625,7 +3555,7 @@ NS.RegisterNamedMob(216066, {
 -- === END: 216066 ===
 
 -- === ENTRY: 235075 ===
--- generated: 8e572b58bb13
+-- generated: 5bf7a7e0a725
 NS.RegisterNamedMob(235075, {
     name = "Prototype Shredder Unit",
     subtitle = "Shredder",
@@ -3640,7 +3570,6 @@ NS.RegisterNamedMob(235075, {
     summary = [=[
         The Prototype Shredder Unit is the worldsoul memory of a shredder located in the Demolition Dome in Undermine during Worldsoul Memory: Early Cartel Wars event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472896,
@@ -3670,7 +3599,7 @@ NS.RegisterNamedMob(235075, {
 -- === END: 235075 ===
 
 -- === ENTRY: 221224 ===
--- generated: 38c7ef9a6f77
+-- generated: 09ae9f716181
 NS.RegisterNamedMob(221224, {
     name = "Shurrai",
     subtitle = "Named Creature",
@@ -3682,7 +3611,6 @@ NS.RegisterNamedMob(221224, {
         { "Status", "Killable" },
     },
     summary = [=[Shurrai is a world boss located at Velhan's Claim in northern Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453614,
@@ -3743,7 +3671,7 @@ NS.RegisterNamedMob(221224, {
 -- === END: 221224 ===
 
 -- === ENTRY: 213718 ===
--- generated: 299e5e5586e5
+-- generated: 24bacb37f96b
 NS.RegisterNamedMob(213718, {
     name = "Sharpfang (kobyss)",
     subtitle = "Kobyss",
@@ -3757,7 +3685,6 @@ NS.RegisterNamedMob(213718, {
         { "Status", "Killable" },
     },
     summary = [=[Sharpfang is a kobyss located in Velhan's Claim in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451758,
@@ -3800,7 +3727,7 @@ NS.RegisterNamedMob(213718, {
 -- === END: 213718 ===
 
 -- === ENTRY: 215252 ===
--- generated: e8eba9542fb1
+-- generated: 9413b8182a25
 NS.RegisterNamedMob(215252, {
     name = "Sharpscale the Devourer",
     subtitle = "Kobyss · Hungering tribe",
@@ -3815,7 +3742,6 @@ NS.RegisterNamedMob(215252, {
         { "Status", "Killable" },
     },
     summary = [=[Sharpscale the Devourer is a kobyss located in Hungering Pools in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455901,
@@ -3845,7 +3771,7 @@ NS.RegisterNamedMob(215252, {
 -- === END: 215252 ===
 
 -- === ENTRY: 221037 ===
--- generated: 75845f083583
+-- generated: d26a2244a6bd
 NS.RegisterNamedMob(221037, {
     name = "Ragefin Carver",
     subtitle = "Kobyss · Order of Night, Ragefin tribe",
@@ -3861,7 +3787,6 @@ NS.RegisterNamedMob(221037, {
         { "Status", "Killable" },
     },
     summary = [=[Ragefin Carvers are kobyss found in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449960,
@@ -3884,7 +3809,7 @@ NS.RegisterNamedMob(221037, {
 -- === END: 221037 ===
 
 -- === ENTRY: 215841 ===
--- generated: 17c498e2f6dd
+-- generated: dc991d0ece1b
 NS.RegisterNamedMob(215841, {
     name = "Sakret'na",
     subtitle = "Nerubian spiderlord",
@@ -3898,7 +3823,6 @@ NS.RegisterNamedMob(215841, {
         { "Status", "Killable" },
     },
     summary = [=[Sakret'na is a nerubian spiderlord located in Torchlight Mine in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458271,
@@ -3928,7 +3852,7 @@ NS.RegisterNamedMob(215841, {
 -- === END: 215841 ===
 
 -- === ENTRY: 207826 ===
--- generated: 682024b02561
+-- generated: 19f208aefd9c
 NS.RegisterNamedMob(207826, {
     name = "Ravageant",
     subtitle = "Beetle",
@@ -3942,7 +3866,6 @@ NS.RegisterNamedMob(207826, {
         { "Status", "Killable" },
     },
     summary = [=[Ravageant is a beetle located at Duskrise Acreage in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458771,
@@ -4030,7 +3953,7 @@ NS.RegisterNamedMob(224539, {
 -- === END: 224539 ===
 
 -- === ENTRY: 224573 ===
--- generated: 6261b398f520
+-- generated: 49d4b853bbcf
 NS.RegisterNamedMob(224573, {
     name = "Seeping Crustbreaker",
     subtitle = "Jawcrawler",
@@ -4045,7 +3968,6 @@ NS.RegisterNamedMob(224573, {
         { "Status", "Killable" },
     },
     summary = [=[Seeping Crustbreakers are jawcrawlers located in the Sanguine Grasps in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449290,
@@ -4077,7 +3999,7 @@ NS.RegisterNamedMob(224573, {
 -- === END: 224573 ===
 
 -- === ENTRY: 224536 ===
--- generated: 3c7e815e3d56
+-- generated: 0d42ed5ef04e
 NS.RegisterNamedMob(224536, {
     name = "Seeping Jawcrawler",
     subtitle = "Jawcrawler",
@@ -4091,7 +4013,6 @@ NS.RegisterNamedMob(224536, {
         { "Status", "Killable" },
     },
     summary = [=[Seeping Jawcrawlers are jawcrawlers located in the Sanguine Grasps in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -4157,7 +4078,7 @@ NS.RegisterNamedMob(214001, {
 -- === END: 214001 ===
 
 -- === ENTRY: 224819 ===
--- generated: 140784394cc3
+-- generated: 857b48b7e56e
 NS.RegisterNamedMob(224819, {
     name = "Queen's Enforcer",
     subtitle = "Naga centaur",
@@ -4173,7 +4094,6 @@ NS.RegisterNamedMob(224819, {
     summary = [=[
         Queen's Enforcers are worldsoul memories of naga centaurs that appear during the Worldsoul Memory: Descendant of Distant Waters event in Hallowfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455102,
@@ -4243,7 +4163,7 @@ NS.RegisterNamedMob(217477, {
 -- === END: 217477 ===
 
 -- === ENTRY: 220838 ===
--- generated: f8f4ea69451b
+-- generated: 9747d98dfece
 NS.RegisterNamedMob(220838, {
     name = "Shadowtide Corruptor",
     subtitle = "Shadow elemental · Order of Night",
@@ -4258,7 +4178,6 @@ NS.RegisterNamedMob(220838, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowtide Corruptors are shadow elementals located in the Bleak Shore in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440205,
@@ -4278,7 +4197,7 @@ NS.RegisterNamedMob(220838, {
 -- === END: 220838 ===
 
 -- === ENTRY: 220886 ===
--- generated: c6201f43c11b
+-- generated: 85e34d75a0fb
 NS.RegisterNamedMob(220886, {
     name = "Shadowtide Bulwark",
     subtitle = "Arathi · Order of Night",
@@ -4293,7 +4212,6 @@ NS.RegisterNamedMob(220886, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowtide Bulwarks are Arathi located in the Bleak Shore in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443482,
@@ -4311,7 +4229,7 @@ NS.RegisterNamedMob(220886, {
 -- === END: 220886 ===
 
 -- === ENTRY: 220844 ===
--- generated: eaec17b610b2
+-- generated: c6ae818b7bb8
 NS.RegisterNamedMob(220844, {
     name = "Shadowtide Disciple",
     subtitle = "Arathi · Order of Night",
@@ -4326,7 +4244,6 @@ NS.RegisterNamedMob(220844, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowtide Disciples are Arathi located in the Bleak Shore in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443111,
@@ -4364,7 +4281,7 @@ NS.RegisterNamedMob(221871, {
 -- === END: 221871 ===
 
 -- === ENTRY: 222629 ===
--- generated: 35bd5952544c
+-- generated: d1a195c54015
 NS.RegisterNamedMob(222629, {
     name = "S'toth the Insatiable",
     subtitle = "Void hound",
@@ -4380,7 +4297,6 @@ NS.RegisterNamedMob(222629, {
     summary = [=[
         S'toth the Insatiable is the worldsoul memory of a void hound located in Whispering Pool in Hallowfall during Worldsoul Memory: Reign of the Old Gods event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455860,
@@ -4423,7 +4339,7 @@ NS.RegisterNamedMob(222237, {
 -- === END: 222237 ===
 
 -- === ENTRY: 221310 ===
--- generated: 37da85aba1f0
+-- generated: b101b0e75e9b
 NS.RegisterNamedMob(221310, {
     name = "Skulldunk",
     subtitle = "Slime giant",
@@ -4437,7 +4353,6 @@ NS.RegisterNamedMob(221310, {
         { "Status", "Killable" },
     },
     summary = [=[Skulldunk is an slime giant located at the Sunless Strand in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452133,
@@ -4460,7 +4375,7 @@ NS.RegisterNamedMob(221310, {
 -- === END: 221310 ===
 
 -- === ENTRY: 221690 ===
--- generated: dfb240b200d8
+-- generated: 02a3c95d450c
 NS.RegisterNamedMob(221690, {
     name = "Strength of Beledar",
     subtitle = "Bear",
@@ -4474,7 +4389,6 @@ NS.RegisterNamedMob(221690, {
         { "Status", "Killable" },
     },
     summary = [=[Strength of Beledar is a bear located south of Velhan's Claim in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458096,
@@ -4534,7 +4448,7 @@ NS.RegisterNamedMob(221690, {
 -- === END: 221690 ===
 
 -- === ENTRY: 215805 ===
--- generated: 7cfcce3128c3
+-- generated: f1969d276869
 NS.RegisterNamedMob(215805, {
     name = "Sloshmuck",
     subtitle = "Bog beast",
@@ -4548,7 +4462,6 @@ NS.RegisterNamedMob(215805, {
         { "Status", "Killable" },
     },
     summary = [=[Sloshmuck is a bog beast located in the Shadowmire in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455892,
@@ -4584,7 +4497,7 @@ NS.RegisterNamedMob(215805, {
 -- === END: 215805 ===
 
 -- === ENTRY: 220734 ===
--- generated: f35462c807ea
+-- generated: dd48e3f57867
 NS.RegisterNamedMob(220734, {
     name = "Sludgeborn Shambler",
     subtitle = "Bog beast",
@@ -4598,7 +4511,6 @@ NS.RegisterNamedMob(220734, {
         { "Status", "Killable" },
     },
     summary = [=[Sludgeborn Shamblers are bog beasts located in the Stagnant Mire in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450177,
@@ -4619,7 +4531,7 @@ NS.RegisterNamedMob(220734, {
 -- === END: 220734 ===
 
 -- === ENTRY: 229215 ===
--- generated: c85070a1228f
+-- generated: d5d88d35682b
 NS.RegisterNamedMob(229215, {
     name = "Sporescatter Lashroom",
     subtitle = "Lashroom",
@@ -4633,7 +4545,6 @@ NS.RegisterNamedMob(229215, {
         { "Status", "Killable" },
     },
     summary = [=[Sporescatter Lashrooms are lashrooms located in Rumshackle in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -4649,7 +4560,7 @@ NS.RegisterNamedMob(229215, {
 -- === END: 229215 ===
 
 -- === ENTRY: 232094 ===
--- generated: 77634d4e7dd5
+-- generated: cee1990ac86d
 NS.RegisterNamedMob(232094, {
     name = "Sureki Acolyte",
     subtitle = "Nerubian sage · Sureki, Azj-Kahet",
@@ -4667,7 +4578,6 @@ NS.RegisterNamedMob(232094, {
     summary = [=[
         Sureki Acolytes are nerubian sages located in Mereldar and near Morgaen's Tears and Lothar's Landing in Hallowfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470308,
@@ -4741,7 +4651,7 @@ NS.RegisterNamedMob("sureki_burrower", {
 -- === END: sureki_burrower ===
 
 -- === ENTRY: 242088 ===
--- generated: 0b15133f9722
+-- generated: 0523100e121b
 NS.RegisterNamedMob(242088, {
     name = "Sureki Commander",
     subtitle = "Nerubian spiderlord · Sureki, Azj-Kahet",
@@ -4756,7 +4666,6 @@ NS.RegisterNamedMob(242088, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Commanders are nerubian spiderlords located near Lothar's Landing in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470388,
@@ -4794,7 +4703,7 @@ NS.RegisterNamedMob(242088, {
 -- === END: 242088 ===
 
 -- === ENTRY: 233327 ===
--- generated: ae816e61e970
+-- generated: 4c77b3a661ca
 NS.RegisterNamedMob(233327, {
     name = "Sureki Drone",
     subtitle = "Sureki, Azj-Kahet",
@@ -4810,7 +4719,6 @@ NS.RegisterNamedMob(233327, {
     summary = [=[
         Sureki Drones are skitterlings and stagshells located in Mereldar and near Morgaen's Tears and Lothar's Landing in Hallowfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470303,
@@ -4925,7 +4833,7 @@ NS.RegisterNamedMob(237766, {
 -- === END: 237766 ===
 
 -- === ENTRY: 227470 ===
--- generated: 6dd6d44982e4
+-- generated: 3d3155002fcc
 NS.RegisterNamedMob(227470, {
     name = "Siltbrood Jawcrawler",
     subtitle = "Jawcrawler",
@@ -4939,7 +4847,6 @@ NS.RegisterNamedMob(227470, {
         { "Status", "Killable" },
     },
     summary = [=[Siltbrood Jawcrawlers are jawcrawlers located in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -4965,7 +4872,7 @@ NS.RegisterNamedMob(227470, {
 -- === END: 227470 ===
 
 -- === ENTRY: 241238 ===
--- generated: 3e7b1f6729f6
+-- generated: 7a6c072cad81
 NS.RegisterNamedMob(241238, {
     name = "Whisperer Siegesage",
     subtitle = "Arathi · Order of Night",
@@ -4982,7 +4889,6 @@ NS.RegisterNamedMob(241238, {
     summary = [=[
         Whisperer Siegesage is an Arathi located in Hallowfall. He's summoned by interacting with a Suspicious Document lying on the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1226941,
@@ -5016,7 +4922,7 @@ NS.RegisterNamedMob(241238, {
 -- === END: 241238 ===
 
 -- === ENTRY: 219365 ===
--- generated: 750bc7eddf20
+-- generated: da291b052ba9
 NS.RegisterNamedMob(219365, {
     name = "Strange Shore Crawler",
     subtitle = "Deepsea crab",
@@ -5034,7 +4940,6 @@ NS.RegisterNamedMob(219365, {
 
         Their Arcane-Suffused Organs were desired by Wenren Althal, the final mage of the Hallowfall Expedition, who sought to use the magics that had affected them to return the lost expedition to their homeland and summon reinforcements. Although adventurers slew several of these crabs to assist Althal's efforts, the mage was slain shortly thereafter before he could help his people in returning home.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445311,
@@ -5076,7 +4981,7 @@ NS.RegisterNamedMob(222241, {
 -- === END: 222241 ===
 
 -- === ENTRY: 218444 ===
--- generated: b6662f6707e9
+-- generated: 191dbc5029a0
 NS.RegisterNamedMob(218444, {
     name = "The Taskmaker",
     subtitle = "Nerubian",
@@ -5090,7 +4995,6 @@ NS.RegisterNamedMob(218444, {
         { "Status", "Killable" },
     },
     summary = [=[The Taskmaker is a rare nerubian located at Tenir's Ascent in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457853,
@@ -5117,7 +5021,7 @@ NS.RegisterNamedMob(218444, {
 -- === END: 218444 ===
 
 -- === ENTRY: 216527 ===
--- generated: acbc6e67bdba
+-- generated: a19ba892043b
 NS.RegisterNamedMob(216527, {
     name = "Tidelord Teethwretch",
     subtitle = "Kobyss",
@@ -5131,7 +5035,6 @@ NS.RegisterNamedMob(216527, {
         { "Status", "Killable" },
     },
     summary = [=[Tidelord Teethwretch is a kobyss located at the Sina's Yearning in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455281,
@@ -5154,7 +5057,7 @@ NS.RegisterNamedMob(216527, {
 -- === END: 216527 ===
 
 -- === ENTRY: 216526 ===
--- generated: 69f2f47fa1aa
+-- generated: e35f77e6da92
 NS.RegisterNamedMob(216526, {
     name = "The Abominable Wavecrasher",
     subtitle = "Unknown",
@@ -5167,7 +5070,6 @@ NS.RegisterNamedMob(216526, {
         { "Status", "Killable" },
     },
     summary = [=[The Abominable Wavecrasher is located at Sina's Yearning in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455273,
@@ -5192,7 +5094,7 @@ NS.RegisterNamedMob(216526, {
 -- === END: 216526 ===
 
 -- === ENTRY: 221648 ===
--- generated: 295d09428d04
+-- generated: dd2fb9a18393
 NS.RegisterNamedMob(221648, {
     name = "The Perchfather",
     subtitle = "Hawk",
@@ -5206,7 +5108,6 @@ NS.RegisterNamedMob(221648, {
         { "Status", "Killable" },
     },
     summary = [=[The Perchfather is a hawk located on a rock above Velhan's Claim in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456147,
@@ -5245,7 +5146,7 @@ NS.RegisterNamedMob(221648, {
 -- === END: 221648 ===
 
 -- === ENTRY: 226285 ===
--- generated: eefa4f71db0c
+-- generated: bef172d6b5a8
 NS.RegisterNamedMob(226285, {
     name = "Darkcap Tain",
     subtitle = "Fungarian · Mirehat",
@@ -5262,7 +5163,6 @@ NS.RegisterNamedMob(226285, {
     summary = [=[
         Darkcap Tain is a fungarian located in the Stagnant Mire in Hallowfall. They are the leader of the Mirehat colony of fungarians found in that area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440181,
@@ -5316,7 +5216,7 @@ NS.RegisterNamedMob(238772, {
 -- === END: 238772 ===
 
 -- === ENTRY: 239197 ===
--- generated: 35809369ebab
+-- generated: 2339cfb236e0
 NS.RegisterNamedMob(239197, {
     name = "Sureki Needler",
     subtitle = "Skitterling · Sureki, Azj-Kahet",
@@ -5332,7 +5232,6 @@ NS.RegisterNamedMob(239197, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Needlers are skitterlings located near Morgaen's Tears and Lothar's Landing in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442627,
@@ -5352,7 +5251,7 @@ NS.RegisterNamedMob(239197, {
 -- === END: 239197 ===
 
 -- === ENTRY: 239199 ===
--- generated: 0cd5d9d74fc0
+-- generated: 6687fe8ee750
 NS.RegisterNamedMob(239199, {
     name = "Sureki Overseer",
     subtitle = "Ascended nerubian · Sureki, Azj-Kahet",
@@ -5367,7 +5266,6 @@ NS.RegisterNamedMob(239199, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Overseers are ascended nerubians located near Lothar's Landing in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443027,
@@ -5387,7 +5285,7 @@ NS.RegisterNamedMob(239199, {
 -- === END: 239199 ===
 
 -- === ENTRY: 239198 ===
--- generated: 10f49858d8c2
+-- generated: eee8b933aeb5
 NS.RegisterNamedMob(239198, {
     name = "Sureki Sentryblade",
     subtitle = "Ascended nerubian · Sureki, Azj-Kahet",
@@ -5402,7 +5300,6 @@ NS.RegisterNamedMob(239198, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Sentryblades are ascended nerubians located near Lothar's Landing in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443981,
@@ -5534,7 +5431,7 @@ NS.RegisterNamedMob("sureki_swarmer", {
 -- === END: sureki_swarmer ===
 
 -- === ENTRY: 238972 ===
--- generated: 6e9876d53998
+-- generated: 0ae8ecbefaad
 NS.RegisterNamedMob(238972, {
     name = "Sureki Swarmherder",
     subtitle = "Nerubian · Sureki, Azj-Kahet",
@@ -5549,7 +5446,6 @@ NS.RegisterNamedMob(238972, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Swarmherders are nerubians located in Mereldar in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431552,
@@ -5671,7 +5567,7 @@ NS.RegisterNamedMob(238932, {
 -- === END: 238932 ===
 
 -- === ENTRY: 239200 ===
--- generated: 8958efd558cb
+-- generated: a3f9e6ecb677
 NS.RegisterNamedMob(239200, {
     name = "Sureki Skyrazor (Hallowfall)",
     subtitle = "Skyrazor · Sureki",
@@ -5686,7 +5582,6 @@ NS.RegisterNamedMob(239200, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Skyrazor is a skyrazor located in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470831,
@@ -5723,7 +5618,7 @@ NS.RegisterNamedMob(239200, {
 -- === END: 239200 ===
 
 -- === ENTRY: 219189 ===
--- generated: caa3d65147d2
+-- generated: a852c101ff82
 NS.RegisterNamedMob(219189, {
     name = "Tefferty Ulreth",
     subtitle = "Arathi · Order of Night",
@@ -5741,7 +5636,6 @@ NS.RegisterNamedMob(219189, {
     summary = [=[
         Tefferty Ulreth is an Arathi located at Beledar's Bounty in Hallowfall. He once assisted Wenren Althal in his research in hopes of being reunited with his wife, who stayed back in their homeland, until he secretly joined the Order of Night and was ordered to kill Wenren. He then destroyed the mage's research to prevent reinforcements from the Arathi Empire, and was later tracked down and killed by an adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455907,
@@ -5764,7 +5658,7 @@ NS.RegisterNamedMob(219189, {
 -- === END: 219189 ===
 
 -- === ENTRY: 224311 ===
--- generated: 66a7dfef1101
+-- generated: dd1a51ab6755
 NS.RegisterNamedMob(224311, {
     name = "Siegelord Xerosh",
     subtitle = "Nerubian spiderlord",
@@ -5780,7 +5674,6 @@ NS.RegisterNamedMob(224311, {
     summary = [=[
         Siegelord Xerosh is a nerubian spiderlord leading the nerubian attack on Tenir's Ascent in Hallowfall. She has been responsible for countless Arathi deaths over the years. Alleria Windrunner and an adventurer kill her in order to repel the attack on the docks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457458,
@@ -5822,7 +5715,7 @@ NS.RegisterNamedMob(224311, {
 -- === END: 224311 ===
 
 -- === ENTRY: 207803 ===
--- generated: aaaacbdaa99d
+-- generated: d1a53484df24
 NS.RegisterNamedMob(207803, {
     name = "Toadstomper",
     subtitle = "Slime giant",
@@ -5836,7 +5729,6 @@ NS.RegisterNamedMob(207803, {
         { "Status", "Killable" },
     },
     summary = [=[Toadstomper is a slime giant located at Stillstone Pond in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446475,
@@ -5872,7 +5764,7 @@ NS.RegisterNamedMob(207803, {
 -- === END: 207803 ===
 
 -- === ENTRY: 229213 ===
--- generated: 5377fd0a17dd
+-- generated: c8c19e733486
 NS.RegisterNamedMob(229213, {
     name = "Thorned Lashroom",
     subtitle = "Lashroom",
@@ -5886,7 +5778,6 @@ NS.RegisterNamedMob(229213, {
         { "Status", "Killable" },
     },
     summary = [=[Thorned Lashrooms are lashrooms located in Rumshackle in Hallowfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -5902,7 +5793,7 @@ NS.RegisterNamedMob(229213, {
 -- === END: 229213 ===
 
 -- === ENTRY: 222627 ===
--- generated: b55171adcd3b
+-- generated: 512a3b805ece
 NS.RegisterNamedMob(222627, {
     name = "Utmoth the Tidetwister",
     subtitle = "Naga lord",
@@ -5917,7 +5808,6 @@ NS.RegisterNamedMob(222627, {
     summary = [=[
         Utmoth the Tidetwister is the worldsoul memory of a naga lord located in Velhan's Claim in Hallowfall during Worldsoul Memory: Descendant of Distant Waters event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456721,
@@ -5949,7 +5839,7 @@ NS.RegisterNamedMob(222627, {
 -- === END: 222627 ===
 
 -- === ENTRY: 223108 ===
--- generated: 360980491b2e
+-- generated: 472bbd6597af
 NS.RegisterNamedMob(223108, {
     name = "Zin'ghas the Brute",
     subtitle = "Naga brute · Zanj'ir",
@@ -5966,7 +5856,6 @@ NS.RegisterNamedMob(223108, {
     summary = [=[
         Zin'ghas the Brute is a naga brute located at Velhan's Claim in Hallowfall as part of the Worldsoul Memory.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455307,
@@ -6037,7 +5926,7 @@ NS.RegisterNamedMob(217842, {
 -- === END: 217842 ===
 
 -- === ENTRY: 222640 ===
--- generated: 234c66a9d864
+-- generated: 3f10f51d5f35
 NS.RegisterNamedMob(222640, {
     name = "Venox",
     subtitle = "Eye stalk",
@@ -6053,7 +5942,6 @@ NS.RegisterNamedMob(222640, {
     summary = [=[
         Venox is the worldsoul memory of an eye stalk located in Whispering Pool in Hallowfall during Worldsoul Memory: Reign of the Old Gods event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456938,
@@ -6076,7 +5964,7 @@ NS.RegisterNamedMob(222640, {
 -- === END: 222640 ===
 
 -- === ENTRY: 222632 ===
--- generated: 9a3c2b6dae8c
+-- generated: d1976d335c88
 NS.RegisterNamedMob(222632, {
     name = "Yor'sith",
     subtitle = "N'raqi",
@@ -6091,7 +5979,6 @@ NS.RegisterNamedMob(222632, {
     summary = [=[
         Yor'sith is the worldsoul memory of a n'raqi located in Whispering Pool in Hallowfall during Worldsoul Memory: Reign of the Old Gods event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456895,
@@ -6111,7 +5998,7 @@ NS.RegisterNamedMob(222632, {
 -- === END: 222632 ===
 
 -- === ENTRY: 222639 ===
--- generated: acb43d9a8f33
+-- generated: 1081ba565ee2
 NS.RegisterNamedMob(222639, {
     name = "Zaniga the Tracker",
     subtitle = "Naga",
@@ -6126,7 +6013,6 @@ NS.RegisterNamedMob(222639, {
     summary = [=[
         Zaniga the Tracker is the worldsoul memory of a naga located in Velhan's Claim in Hallowfall during Worldsoul Memory: Descendant of Distant Waters event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456320,
@@ -6158,7 +6044,7 @@ NS.RegisterNamedMob(222639, {
 -- === END: 222639 ===
 
 -- === ENTRY: 222637 ===
--- generated: e38396156d28
+-- generated: 6ed11392afb2
 NS.RegisterNamedMob(222637, {
     name = "Ankoan Champion Utaari",
     subtitle = "Ankoan",
@@ -6173,7 +6059,6 @@ NS.RegisterNamedMob(222637, {
     summary = [=[
         Ankoan Champion Utaari is the worldsoul memory of an ankoan located in Velhan's Claim in Hallowfall during Worldsoul Memory: Descendant of Distant Waters event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449584,

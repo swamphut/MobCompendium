@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 111422 ===
--- generated: a70bec36f533
+-- generated: af43ed373577
 NS.RegisterNamedMob(111422, {
     name = "Felhound (Netherlight Temple)",
     subtitle = "Felhound · Burning Legion",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(111422, {
         { "Status", "Killable" },
     },
     summary = [=[Felhounds are felhounds located in the Netherlight Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Hunger",
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(111422, {
 -- === END: 111422 ===
 
 -- === ENTRY: 111244 ===
--- generated: 7d3ac3571b25
+-- generated: 18f5f474c542
 NS.RegisterNamedMob(111244, {
     name = "Ogoroth",
     subtitle = "Beholder · Burning Legion",
@@ -49,7 +48,6 @@ NS.RegisterNamedMob(111244, {
     summary = [=[
         Ogoroth is a beholder demon located in the Sanctuary of the Light at Netherlight Temple during The Defense of Netherlight Temple scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213146,
@@ -120,7 +118,7 @@ NS.RegisterNamedMob(107556, {
 -- === END: 107556 ===
 
 -- === ENTRY: balnazzar ===
--- generated: 34e7713d2564
+-- generated: 349ae157f6dc
 NS.RegisterNamedMob("balnazzar", {
     name = "Balnazzar",
     subtitle = "Nathrezim · Burning Legion, Risen",
@@ -139,7 +137,6 @@ NS.RegisterNamedMob("balnazzar", {
 
         Following the war against the Lich King, Balnazzar and his undead Risen were killed by adventurers. Forced back to the Twisting Nether, he returned years later during the third invasion of the Burning Legion. Deciding to dismantle the newly reformed Knights of the Silver Hand, he serves as the main antagonist of the paladin class order campaign. Balnazzar was finally killed in the Netherlight Temple located in the Twisting Nether, ending the dreadlord permanently.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196977,
@@ -325,7 +322,7 @@ NS.RegisterNamedMob(102587, {
 -- === END: 102587 ===
 
 -- === ENTRY: 111245 ===
--- generated: 2603414a108f
+-- generated: c5dd46b6ecbf
 NS.RegisterNamedMob(111245, {
     name = "Torenai the Souleater",
     subtitle = "Voidlord · Burning Legion",
@@ -342,7 +339,6 @@ NS.RegisterNamedMob(111245, {
     summary = [=[
         Torenai the Souleater is a voidlord located in the Sanctuary of the Void at Netherlight Temple during The Defense of Netherlight Temple scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224053,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 27508 ===
--- generated: b6564cff8cae
+-- generated: 101b650101dc
 NS.RegisterNamedMob(27508, {
     name = "Necrolord Amarion",
     subtitle = "Human · Scourge",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(27508, {
     summary = [=[
         Necrolord Amarion is a human necromancer located at the bottom of the Wintergarde Crypt in the Dragonblight, communing with the Shadow of Thel'zan the Duskbringer. The Flesh-bound Tome is lying next to him. Amarion is raising the nobles buried in the crypt as Scourge, and Cavalier Durkon asks Alliance adventurers to kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51339,
@@ -69,7 +68,7 @@ NS.RegisterNamedMob(26370, {
 -- === END: 26370 ===
 
 -- === ENTRY: 26319 ===
--- generated: 2d1a74f59fa3
+-- generated: ce4e691f1955
 NS.RegisterNamedMob(26319, {
     name = "Anub'ar Cultist",
     subtitle = "Anub'ar",
@@ -82,7 +81,6 @@ NS.RegisterNamedMob(26319, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Cultists are found in Icemist Village in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47257,
@@ -120,7 +118,7 @@ NS.RegisterNamedMob(26319, {
 -- === END: 26319 ===
 
 -- === ENTRY: 27631 ===
--- generated: 5976f70d2bb5
+-- generated: 6ef29e9f8062
 NS.RegisterNamedMob(27631, {
     name = "Angrathar Aberration",
     subtitle = "Ghoul · Scourge",
@@ -135,7 +133,6 @@ NS.RegisterNamedMob(27631, {
         { "Status", "Killable" },
     },
     summary = [=[Angrathar Aberrations are ghouls located in the Court of Skulls in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31540,
@@ -261,7 +258,7 @@ NS.RegisterNamedMob(26482, {
 -- === END: 26482 ===
 
 -- === ENTRY: 26322 ===
--- generated: 5e146559f236
+-- generated: 806e78dd7d07
 NS.RegisterNamedMob(26322, {
     name = "Arcane Wyrm (Dragonblight)",
     subtitle = "Mana wyrm",
@@ -275,7 +272,6 @@ NS.RegisterNamedMob(26322, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Wyrms are found in Lothalor Woodlands in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51732,
@@ -291,7 +287,7 @@ NS.RegisterNamedMob(26322, {
 -- === END: 26322 ===
 
 -- === ENTRY: 28006 ===
--- generated: 87c9cbde8fbd
+-- generated: a3f892bd598e
 NS.RegisterNamedMob(28006, {
     name = "Grand Necrolord Antiok",
     subtitle = "Undead",
@@ -307,7 +303,6 @@ NS.RegisterNamedMob(28006, {
     summary = [=[
         Grand Necrolord Antiok rides upon the shoulder of Thiassi the Lightning Bringer, found on top of the Wicked Coil in Dragonblight. He is in charge of the effort to raise Galakrond to undeath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50501,
@@ -385,7 +380,7 @@ NS.RegisterNamedMob(27957, {
 -- === END: 27957 ===
 
 -- === ENTRY: 27603 ===
--- generated: bcb206d1a3e7
+-- generated: 770e517b2d1e
 NS.RegisterNamedMob(27603, {
     name = "Angrathar Necrolord",
     subtitle = "Human · Cult of the Damned",
@@ -400,7 +395,6 @@ NS.RegisterNamedMob(27603, {
         { "Status", "Killable" },
     },
     summary = [=[Angrathar Necrolords are humans located in the Court of Skulls in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -414,7 +408,7 @@ NS.RegisterNamedMob(27603, {
 -- === END: 27603 ===
 
 -- === ENTRY: 26769 ===
--- generated: 4f760d0e1698
+-- generated: 38149fde24ac
 NS.RegisterNamedMob(26769, {
     name = "Anok'ra the Manipulator",
     subtitle = "Nerubian sage · Scourge",
@@ -429,7 +423,6 @@ NS.RegisterNamedMob(26769, {
         { "Status", "Killable" },
     },
     summary = [=[Anok'ra the Manipulator is a nerubian sage found in Icemist Village in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13860,
@@ -475,7 +468,7 @@ NS.RegisterNamedMob(26769, {
 -- === END: 26769 ===
 
 -- === ENTRY: 28554 ===
--- generated: c36d03135bd3
+-- generated: 637cf43dbd7b
 NS.RegisterNamedMob(28554, {
     name = "Torturer Alphonse",
     subtitle = "Human · Scarlet Onslaught",
@@ -495,7 +488,6 @@ NS.RegisterNamedMob(28554, {
 
         High General Abbendis writes in her diary that he is a good friend of Bishop Street. However, it also mentions she thinks Alphonse is a twisted man and dislikes his relations with Street.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30478,
@@ -546,7 +538,7 @@ NS.RegisterNamedMob(28554, {
 -- === END: 28554 ===
 
 -- === ENTRY: 26413 ===
--- generated: 299c5e1a0883
+-- generated: 91e0074088b3
 NS.RegisterNamedMob(26413, {
     name = "Anub'ar Dreadweaver",
     subtitle = "Crypt fiend · Anub'ar",
@@ -561,7 +553,6 @@ NS.RegisterNamedMob(26413, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Dreadweavers are crypt fiends located near the Westwind Refugee Camp in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -580,7 +571,7 @@ NS.RegisterNamedMob(26413, {
 -- === END: 26413 ===
 
 -- === ENTRY: 26606 ===
--- generated: aa457a825301
+-- generated: 331e564d90f7
 NS.RegisterNamedMob(26606, {
     name = "Anub'ar Slayer",
     subtitle = "Crypt fiend · Anub'ar",
@@ -595,7 +586,6 @@ NS.RegisterNamedMob(26606, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Slayers are crypt fiends found in Icemist Village in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32739,
@@ -613,7 +603,7 @@ NS.RegisterNamedMob(26606, {
 -- === END: 26606 ===
 
 -- === ENTRY: 26605 ===
--- generated: 292308ca9f3b
+-- generated: 3db7fd72dfbc
 NS.RegisterNamedMob(26605, {
     name = "Anub'ar Underlord",
     subtitle = "Crypt lord · Scourge",
@@ -628,7 +618,6 @@ NS.RegisterNamedMob(26605, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Underlords are crypt lords located in the Pit of Narjun in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rearing Stomp",
@@ -647,7 +636,7 @@ NS.RegisterNamedMob(26605, {
 -- === END: 26605 ===
 
 -- === ENTRY: 26402 ===
--- generated: 30ca687272af
+-- generated: 0a4c3429b489
 NS.RegisterNamedMob(26402, {
     name = "Anub'ar Ambusher",
     subtitle = "Threadling · Anub'ar",
@@ -664,7 +653,6 @@ NS.RegisterNamedMob(26402, {
     summary = [=[
         Anub'ar Ambushers are threadlings found in Icemist Village in Dragonblight. Blood Guard Roh'kill sends Horde adventurers to thin out their numbers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50347,
@@ -682,7 +670,7 @@ NS.RegisterNamedMob(26402, {
 -- === END: 26402 ===
 
 -- === ENTRY: 27249 ===
--- generated: 9643b9f30845
+-- generated: a2074e856bf2
 NS.RegisterNamedMob(27249, {
     name = "Alystros the Verdant Keeper",
     subtitle = "Skytalon",
@@ -698,7 +686,6 @@ NS.RegisterNamedMob(27249, {
     summary = [=[
         Alystros the Verdant Keeper is an immense skytalon who is in charge of the Emerald Dragonshrine's aerial defenses. It is implied by Nishera the Garden Keeper that he will be reborn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51922,
@@ -726,7 +713,7 @@ NS.RegisterNamedMob(27249, {
 -- === END: 27249 ===
 
 -- === ENTRY: 27008 ===
--- generated: fa71dc7a54b6
+-- generated: 348d001a460b
 NS.RegisterNamedMob(27008, {
     name = "Bloodfeast",
     subtitle = "Magnataur",
@@ -747,7 +734,6 @@ NS.RegisterNamedMob(27008, {
 
         Upon death drops Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247186,
@@ -779,7 +765,7 @@ NS.RegisterNamedMob(27008, {
 -- === END: 27008 ===
 
 -- === ENTRY: 27762 ===
--- generated: 90f76ea5245b
+-- generated: 827b96115d94
 NS.RegisterNamedMob(27762, {
     name = "High Shaman Bloodpaw",
     subtitle = "Wolvar",
@@ -796,7 +782,6 @@ NS.RegisterNamedMob(27762, {
 
         After the Bloodpaw tribe forced Drolfy and his cousins, Skrotee and Brote (whom Drolfy believes may have been captured or killed by the Bloodpaw) to flee from the heights, Drolfy put a bounty on his life to draw Alliance adventurers to venture to the heights and kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28902,
@@ -855,7 +840,7 @@ NS.RegisterNamedMob(27171, {
 -- === END: 27171 ===
 
 -- === ENTRY: 26616 ===
--- generated: 15595c87abdc
+-- generated: fcd82148d794
 NS.RegisterNamedMob(26616, {
     name = "Blighted Elk",
     subtitle = "Elk",
@@ -869,7 +854,6 @@ NS.RegisterNamedMob(26616, {
         { "Status", "Killable" },
     },
     summary = [=[The Blighted Elks are plagued Snowfall Elk found in western and eastern Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43506,
@@ -892,7 +876,7 @@ NS.RegisterNamedMob(26616, {
 -- === END: 26616 ===
 
 -- === ENTRY: 27356 ===
--- generated: 8dcfe86c9061
+-- generated: dbdc10222cea
 NS.RegisterNamedMob(27356, {
     name = "Burning Depths Necrolyte",
     subtitle = "Human · Cult of the Damned",
@@ -909,7 +893,6 @@ NS.RegisterNamedMob(27356, {
     summary = [=[
         Burning Depths Necrolytes are humans found within the Obsidian Dragonshrine in the Dragonblight. They are tasked in helping to resurrect the Wyrms there by Rothin the Decaying. Despite having the appearance of a Necromancer, they have no caster abilities.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Destructive Strike",
@@ -994,7 +977,7 @@ NS.RegisterNamedMob(28630, {
 -- === END: 28630 ===
 
 -- === ENTRY: 27006 ===
--- generated: 0174b52a38a5
+-- generated: 37f909b653c9
 NS.RegisterNamedMob(27006, {
     name = "Bonesunder",
     subtitle = "Magnataur",
@@ -1015,7 +998,6 @@ NS.RegisterNamedMob(27006, {
 
         Upon death drops Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52080,
@@ -1043,7 +1025,7 @@ NS.RegisterNamedMob(27006, {
 -- === END: 27006 ===
 
 -- === ENTRY: 26426 ===
--- generated: d5f2b6dff006
+-- generated: 876c60f3f6b5
 NS.RegisterNamedMob(26426, {
     name = "Arctic Ram",
     subtitle = "Ram",
@@ -1059,7 +1041,6 @@ NS.RegisterNamedMob(26426, {
     summary = [=[
         Arctic Rams are rams located in several mountainous areas in the Dragonblight. They can be found along the southern rim of the Obsidian Dragonshrine, in the Coldwind Heights, and in the mountains north of Scarlet Point and Wintergarde Keep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -1073,7 +1054,7 @@ NS.RegisterNamedMob(26426, {
 -- === END: 26426 ===
 
 -- === ENTRY: 27005 ===
--- generated: 87dcddf09a18
+-- generated: 9cc450d312a9
 NS.RegisterNamedMob(27005, {
     name = "Chilltusk",
     subtitle = "Magnataur · Snowplain",
@@ -1088,7 +1069,6 @@ NS.RegisterNamedMob(27005, {
         { "Status", "Killable" },
     },
     summary = [=[Chilltusk is a magnataur located in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51878,
@@ -1122,7 +1102,7 @@ NS.RegisterNamedMob(27005, {
 -- === END: 27005 ===
 
 -- === ENTRY: 27358 ===
--- generated: 55768b301cfe
+-- generated: 866eada7e87e
 NS.RegisterNamedMob(27358, {
     name = "Burning Depths Necromancer",
     subtitle = "Human · Cult of the Damned",
@@ -1137,7 +1117,6 @@ NS.RegisterNamedMob(27358, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Depths Necromancers are humans located in the Maw of Neltharion in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51431,
@@ -1157,7 +1136,7 @@ NS.RegisterNamedMob(27358, {
 -- === END: 27358 ===
 
 -- === ENTRY: 27682 ===
--- generated: d23e2372f07c
+-- generated: e16502e82cfe
 NS.RegisterNamedMob(27682, {
     name = "Azure Drake",
     subtitle = "Blue drake · Blue dragonflight",
@@ -1172,7 +1151,6 @@ NS.RegisterNamedMob(27682, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Drakes are blue drakes located at Wyrmrest Temple in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49317,
@@ -1190,7 +1168,7 @@ NS.RegisterNamedMob(27682, {
 -- === END: 27682 ===
 
 -- === ENTRY: 26575 ===
--- generated: 6afb6af354ce
+-- generated: 72200621748c
 NS.RegisterNamedMob(26575, {
     name = "Coldwind Waste Huntress",
     subtitle = "Harpy · Coldwind",
@@ -1205,7 +1183,6 @@ NS.RegisterNamedMob(26575, {
         { "Status", "Killable" },
     },
     summary = [=[Coldwind Waste Huntresses are harpies located in Coldwind Heights in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -1227,7 +1204,7 @@ NS.RegisterNamedMob(26575, {
 -- === END: 26575 ===
 
 -- === ENTRY: 26943 ===
--- generated: cb7e8279afbd
+-- generated: 708d13c29b2f
 NS.RegisterNamedMob(26943, {
     name = "Battered Drakkari Berserker",
     subtitle = "Dire troll · Drakkari tribe",
@@ -1242,7 +1219,6 @@ NS.RegisterNamedMob(26943, {
         { "Status", "Killable" },
     },
     summary = [=[Battered Drakkari Berserkers are dire trolls located at Jintha'kalar in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50420,
@@ -1265,7 +1241,7 @@ NS.RegisterNamedMob(26943, {
 -- === END: 26943 ===
 
 -- === ENTRY: 27608 ===
--- generated: 52c2af7bdc66
+-- generated: 69733aa89aaf
 NS.RegisterNamedMob(27608, {
     name = "Azure Dragon",
     subtitle = "Blue dragon · Blue dragonflight",
@@ -1280,7 +1256,6 @@ NS.RegisterNamedMob(27608, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Dragons are blue dragons flying around Wyrmrest Temple in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Breath",
@@ -1318,7 +1293,7 @@ NS.RegisterNamedMob(27340, {
 -- === END: 27340 ===
 
 -- === ENTRY: 27343 ===
--- generated: f605c4c00cee
+-- generated: ad3114f35a9d
 NS.RegisterNamedMob(27343, {
     name = "Bloodpaw Shaman",
     subtitle = "Wolvar · Bloodpaw tribe",
@@ -1335,7 +1310,6 @@ NS.RegisterNamedMob(27343, {
     summary = [=[
         Bloodpaw Shaman are wolvar who can be found at the Eldritch Heights in the Dragonblight. They occasionally give Bloodlust to nearby Bloodpaw Warriors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -1363,7 +1337,7 @@ NS.RegisterNamedMob(27343, {
 -- === END: 27343 ===
 
 -- === ENTRY: 27342 ===
--- generated: 77cc8622e1f2
+-- generated: e3b17654d8f5
 NS.RegisterNamedMob(27342, {
     name = "Bloodpaw Warrior",
     subtitle = "Wolvar · Bloodpaw tribe",
@@ -1380,7 +1354,6 @@ NS.RegisterNamedMob(27342, {
     summary = [=[
         Bloodpaw Warriors are wolvar who can be found at the Eldritch Heights in the Dragonblight. They occasionally get buffed with Bloodlust by Bloodpaw Shaman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51875,
@@ -1394,7 +1367,7 @@ NS.RegisterNamedMob(27342, {
 -- === END: 27342 ===
 
 -- === ENTRY: 26316 ===
--- generated: 5f610ac8a514
+-- generated: effdf7fc48a5
 NS.RegisterNamedMob(26316, {
     name = "Crystalline Ice Elemental",
     subtitle = "Ice elemental",
@@ -1408,7 +1381,6 @@ NS.RegisterNamedMob(26316, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Ice Elementals are ice elementals located in the Coldwind Heights in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51878,
@@ -1447,7 +1419,7 @@ NS.RegisterNamedMob(27605, {
 -- === END: 27605 ===
 
 -- === ENTRY: 26942 ===
--- generated: 186faf278e5a
+-- generated: 0ec1e8859e06
 NS.RegisterNamedMob(26942, {
     name = "Decrepit Necromancer",
     subtitle = "Human · Cult of the Damned",
@@ -1462,7 +1434,6 @@ NS.RegisterNamedMob(26942, {
         { "Status", "Killable" },
     },
     summary = [=[Decrepit Necromancers are human necromancers located at Jintha'kalar in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50659,
@@ -1490,7 +1461,7 @@ NS.RegisterNamedMob(26942, {
 -- === END: 26942 ===
 
 -- === ENTRY: 26411 ===
--- generated: 07ecc64172a1
+-- generated: 3b46c2d431e5
 NS.RegisterNamedMob(26411, {
     name = "Deranged Indu'le Villager",
     subtitle = "Tuskarr",
@@ -1504,7 +1475,6 @@ NS.RegisterNamedMob(26411, {
         { "Status", "Killable" },
     },
     summary = [=[Deranged Indu'le Villagers are tuskarr located at Indu'le Village in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51781,
@@ -1527,7 +1497,7 @@ NS.RegisterNamedMob(26411, {
 -- === END: 26411 ===
 
 -- === ENTRY: 26291 ===
--- generated: 19f401ca5806
+-- generated: 01642647cda9
 NS.RegisterNamedMob(26291, {
     name = "Crystalline Ice Giant",
     subtitle = "Ice giant",
@@ -1543,7 +1513,6 @@ NS.RegisterNamedMob(26291, {
     summary = [=[
         Crystalline Ice Giants are ice giants found in the Crystal Vice by the mountains bordering the Dragonblight and Crystalsong Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50588,
@@ -1564,7 +1533,7 @@ NS.RegisterNamedMob(26291, {
 -- === END: 26291 ===
 
 -- === ENTRY: 26333 ===
--- generated: 6c6d09d6828b
+-- generated: 66e9c7b7ebcd
 NS.RegisterNamedMob(26333, {
     name = "Corrupted Lothalor Ancient",
     subtitle = "Ancient of War",
@@ -1580,7 +1549,6 @@ NS.RegisterNamedMob(26333, {
     summary = [=[
         Corrupted Lothalor Ancients are corrupted Ancients of War found in the Lothalor Woodlands of Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Discharge",
@@ -1597,7 +1565,7 @@ NS.RegisterNamedMob(26333, {
 -- === END: 26333 ===
 
 -- === ENTRY: 145507 ===
--- generated: 37a63e7ea68b
+-- generated: c7e511c88612
 NS.RegisterNamedMob(145507, {
     name = "Shade of Delormi",
     subtitle = "Nightborne",
@@ -1613,7 +1581,6 @@ NS.RegisterNamedMob(145507, {
     summary = [=[
         The Shade of Delormi is a nightborne located in Suramar and Dragonblight. During the fight, she transforms into the Infinite Shade of Delormi.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292871,
@@ -1657,7 +1624,7 @@ NS.RegisterNamedMob(145507, {
 -- === END: 145507 ===
 
 -- === ENTRY: 27122 ===
--- generated: 779556f2f65e
+-- generated: d936be234869
 NS.RegisterNamedMob(27122, {
     name = "Overseer Deathgaze",
     subtitle = "Human · Cult of the Damned",
@@ -1672,7 +1639,6 @@ NS.RegisterNamedMob(27122, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Deathgaze is a human necromancer found at Jintha'kalar in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50659,
@@ -1721,7 +1687,7 @@ NS.RegisterNamedMob(26477, {
 -- === END: 26477 ===
 
 -- === ENTRY: 26280 ===
--- generated: 7480a54c8908
+-- generated: ab0cc55b431d
 NS.RegisterNamedMob(26280, {
     name = "Dragonblight Mage Hunter",
     subtitle = "Blue dragonflight",
@@ -1739,7 +1705,6 @@ NS.RegisterNamedMob(26280, {
 
         Their corpses were eventually discovered by adventurers looking for Aluneth and Light's Wrath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51766,
@@ -1772,7 +1737,7 @@ NS.RegisterNamedMob(26280, {
 -- === END: 26280 ===
 
 -- === ENTRY: 27247 ===
--- generated: f10447b6d475
+-- generated: f8f8abaaf76a
 NS.RegisterNamedMob(27247, {
     name = "Devout Bodyguard",
     subtitle = "Human · Scarlet Onslaught",
@@ -1789,7 +1754,6 @@ NS.RegisterNamedMob(27247, {
     summary = [=[
         The Devout Bodyguards are two humans protecting High Abbot Landgren in New Hearthglen's Hall of Arms in the Dragonblight. During A Fall From Grace, the player needs to ring the Abbey Bell Rope to lure the Bodyguards to the top of the bell tower and allow the player to speak to Landgren. The Bodyguards appear while the player is disguised by the Scarlet Raven Priest Image during this quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38256,
@@ -1807,7 +1771,7 @@ NS.RegisterNamedMob(27247, {
 -- === END: 27247 ===
 
 -- === ENTRY: 27288 ===
--- generated: 084e1ddcf2ae
+-- generated: 6cccae505728
 NS.RegisterNamedMob(27288, {
     name = "Death Knight Champion",
     subtitle = "Human · Scourge",
@@ -1824,7 +1788,6 @@ NS.RegisterNamedMob(27288, {
     summary = [=[
         Death Knight Champions are Scourge human death knights roaming the Carrion Fields in the Dragonblight atop skeletal horses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50689,
@@ -1847,7 +1810,7 @@ NS.RegisterNamedMob(27288, {
 -- === END: 27288 ===
 
 -- === ENTRY: 27382 ===
--- generated: e4ad0cfe0a44
+-- generated: 1d034983e6c3
 NS.RegisterNamedMob(27382, {
     name = "Deathbringer Revenant",
     subtitle = "Death revenant",
@@ -1861,7 +1824,6 @@ NS.RegisterNamedMob(27382, {
         { "Status", "Killable" },
     },
     summary = [=[Deathbringer Revenants are death revenants located in Frostmourne Cavern in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51131,
@@ -1906,7 +1868,7 @@ NS.RegisterNamedMob(27513, {
 -- === END: 27513 ===
 
 -- === ENTRY: 21223 ===
--- generated: bbd9555f6e3e
+-- generated: 3016045e2c87
 NS.RegisterNamedMob(21223, {
     name = "Corrupted Rager",
     subtitle = "Water elemental",
@@ -1920,7 +1882,6 @@ NS.RegisterNamedMob(21223, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Ragers are water elementals located at Lake Indu'le in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51613,
@@ -1938,7 +1899,7 @@ NS.RegisterNamedMob(21223, {
 -- === END: 21223 ===
 
 -- === ENTRY: 32417 ===
--- generated: 9b57cd3f0608
+-- generated: 9df2c9e55cbf
 NS.RegisterNamedMob(32417, {
     name = "Scarlet Highlord Daion",
     subtitle = "Human",
@@ -1954,7 +1915,6 @@ NS.RegisterNamedMob(32417, {
     summary = [=[
         Scarlet Highlord Daion is a rare elite human of the Scarlet Onslaught found in Dragonblight. She can spawn in any of the three Onslaught territories in the zone: New Hearthglen, the Onslaught Base Camp, or Scarlet Point. She is initially mounted on a horse, but dismounts when aggroed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35948,
@@ -2010,7 +1970,7 @@ NS.RegisterNamedMob(32417, {
 -- === END: 32417 ===
 
 -- === ENTRY: 32409 ===
--- generated: 3781efc43d31
+-- generated: eea65979a6fb
 NS.RegisterNamedMob(32409, {
     name = "Crazed Indu'le Survivor",
     subtitle = "Tuskarr",
@@ -2024,7 +1984,6 @@ NS.RegisterNamedMob(32409, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Indu'le Survivor is a rare elite tuskarr found in the western area of the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58460,
@@ -2087,7 +2046,7 @@ NS.RegisterNamedMob(26483, {
 -- === END: 26483 ===
 
 -- === ENTRY: 214754 ===
--- generated: cb568de10b11
+-- generated: 43b2515c9da9
 NS.RegisterNamedMob(214754, {
     name = "Cosmic Ooze",
     subtitle = "Ooze",
@@ -2104,7 +2063,6 @@ NS.RegisterNamedMob(214754, {
     summary = [=[
         Cosmic Oozes are oozes located in Galakrond's Rest in the Dragonblight, in front of Ulduar in the Storm Peaks, and Telogrus Rift. At Galakrond's Rest they spawn while uncovering the Riftwalker Tracks during Walk a Mile in Her Shadows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427896,
@@ -2143,7 +2101,7 @@ NS.RegisterNamedMob(27165, {
 -- === END: 27165 ===
 
 -- === ENTRY: 26816 ===
--- generated: 421b4f34eef7
+-- generated: 75f3ac1179f8
 NS.RegisterNamedMob(26816, {
     name = "Focus Wizard",
     subtitle = "Mage hunters",
@@ -2160,7 +2118,6 @@ NS.RegisterNamedMob(26816, {
 
         During the third invasion of the Burning Legion, they were killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51777,
@@ -2190,7 +2147,7 @@ NS.RegisterNamedMob(26816, {
 -- === END: 26816 ===
 
 -- === ENTRY: 27229 ===
--- generated: 2535934eac10
+-- generated: 30bb6bdacb68
 NS.RegisterNamedMob(27229, {
     name = "Forgotten Footman",
     subtitle = "Human",
@@ -2205,7 +2162,6 @@ NS.RegisterNamedMob(27229, {
     summary = [=[
         Forgotten Footmen are human ghosts found on the Forgotten Shore in the Dragonblight. These footmen are former members of the 1st Legion. Along with the Forgotten Knights, they are some of the rare military units to wear a Lordaeron tabard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32587,
@@ -2252,7 +2208,7 @@ NS.RegisterNamedMob("dragonbone_hatchling", {
 -- === END: dragonbone_hatchling ===
 
 -- === ENTRY: 27225 ===
--- generated: 70bfe7d24e3b
+-- generated: 3496d0aa99d2
 NS.RegisterNamedMob(27225, {
     name = "Forgotten Rifleman",
     subtitle = "Dwarf",
@@ -2266,7 +2222,6 @@ NS.RegisterNamedMob(27225, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Riflemen are dwarf ghosts of the 1st Legion located in Forgotten Shore in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17174,
@@ -2341,7 +2296,7 @@ NS.RegisterNamedMob(27604, {
 -- === END: 27604 ===
 
 -- === ENTRY: 27220 ===
--- generated: 07fb95100f3d
+-- generated: 788456c0a84d
 NS.RegisterNamedMob(27220, {
     name = "Forgotten Captain",
     subtitle = "Dwarf",
@@ -2356,7 +2311,6 @@ NS.RegisterNamedMob(27220, {
     summary = [=[
         Forgotten Captains are dwarf ghosts found at the Forgotten Shore in Dragonblight. They are gryphon riders and former members of the 1st Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51591,
@@ -2440,7 +2394,7 @@ NS.RegisterNamedMob(26273, {
 -- === END: 26273 ===
 
 -- === ENTRY: 27286 ===
--- generated: 20baee04c0a2
+-- generated: 6a3e7a7e8185
 NS.RegisterNamedMob(27286, {
     name = "Dreadbone Invader",
     subtitle = "Skeletal warrior · Scourge",
@@ -2455,7 +2409,6 @@ NS.RegisterNamedMob(27286, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadbone Invaders are skeletal warriors located in the Carrion Fields in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51290,
@@ -2495,7 +2448,7 @@ NS.RegisterNamedMob(26286, {
 -- === END: 26286 ===
 
 -- === ENTRY: 27224 ===
--- generated: 99035d382d99
+-- generated: 635aed9916ac
 NS.RegisterNamedMob(27224, {
     name = "Forgotten Knight",
     subtitle = "Human",
@@ -2511,7 +2464,6 @@ NS.RegisterNamedMob(27224, {
     summary = [=[
         Forgotten Knights can be found on the Forgotten Shore in the Dragonblight. These knights are former members of the 1st Legion. Along with the Forgotten Footmen, they are some of the rare military units to wear a Lordaeron tabard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38556,
@@ -2558,7 +2510,7 @@ NS.RegisterNamedMob(26838, {
 -- === END: 26838 ===
 
 -- === ENTRY: 27254 ===
--- generated: 587d6b171dc2
+-- generated: 2b42a4c7eae3
 NS.RegisterNamedMob(27254, {
     name = "Emerald Lasher",
     subtitle = "Orchid · Emerald Nightmare",
@@ -2578,7 +2530,6 @@ NS.RegisterNamedMob(27254, {
 
         They also appear during The Deaths of Chromie scenario dropping Twisted Fiber and Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51901,
@@ -2596,7 +2547,7 @@ NS.RegisterNamedMob(27254, {
 -- === END: 27254 ===
 
 -- === ENTRY: 27226 ===
--- generated: 7f55107c65fb
+-- generated: 3bcbff48fadf
 NS.RegisterNamedMob(27226, {
     name = "Forgotten Peasant",
     subtitle = "Human",
@@ -2610,7 +2561,6 @@ NS.RegisterNamedMob(27226, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Peasants are human ghosts of the 1st Legion located in Forgotten Shore, Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51601,
@@ -2634,7 +2584,7 @@ NS.RegisterNamedMob(27226, {
 -- === END: 27226 ===
 
 -- === ENTRY: 27551 ===
--- generated: 2e2a60b4eaad
+-- generated: ec23b705ab20
 NS.RegisterNamedMob(27551, {
     name = "Enraged Apparition",
     subtitle = "Shade · Scourge",
@@ -2649,7 +2599,6 @@ NS.RegisterNamedMob(27551, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Apparitions are shades roaming inside the Wintergarde Crypt in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50420,
@@ -2688,7 +2637,7 @@ NS.RegisterNamedMob(27686, {
 -- === END: 27686 ===
 
 -- === ENTRY: 26948 ===
--- generated: 927ce487a5ad
+-- generated: 6bc5bcdbf424
 NS.RegisterNamedMob(26948, {
     name = "Hulking Atrocity",
     subtitle = "Plague eruptor · Scourge",
@@ -2703,7 +2652,6 @@ NS.RegisterNamedMob(26948, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Atrocities are plague eruptors located at Jintha'kalar in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49861,
@@ -2744,7 +2692,7 @@ NS.RegisterNamedMob(27533, {
 -- === END: 27533 ===
 
 -- === ENTRY: 27805 ===
--- generated: d9e3d7041e7b
+-- generated: 31305638c447
 NS.RegisterNamedMob(27805, {
     name = "Necrolord Horus",
     subtitle = "Human · Scourge",
@@ -2759,7 +2707,6 @@ NS.RegisterNamedMob(27805, {
         { "Status", "Killable" },
     },
     summary = [=[Necrolord Horus is a human necromancer located in the Wintergarde Mausoleum in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51340,
@@ -2782,7 +2729,7 @@ NS.RegisterNamedMob(27805, {
 -- === END: 27805 ===
 
 -- === ENTRY: 25712 ===
--- generated: 3baf2982ab32
+-- generated: dfbcb45830dc
 NS.RegisterNamedMob(25712, {
     name = "Warbringer Goredrak",
     subtitle = "Drakonid · Blue dragonflight",
@@ -2797,7 +2744,6 @@ NS.RegisterNamedMob(25712, {
         { "Status", "Killable" },
     },
     summary = [=[Warbringer Goredrak is a blue drakonid located in Coldarra in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50545,
@@ -2850,7 +2796,7 @@ NS.RegisterNamedMob(27687, {
 -- === END: 27687 ===
 
 -- === ENTRY: 27691 ===
--- generated: 23aa344962a8
+-- generated: 02f8de9d776b
 NS.RegisterNamedMob(27691, {
     name = "Frenzied Gargoyle",
     subtitle = "Gargoyle · Scourge",
@@ -2865,7 +2811,6 @@ NS.RegisterNamedMob(27691, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Gargoyles are gargoyles located at the Court of Skulls in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31664,
@@ -2879,7 +2824,7 @@ NS.RegisterNamedMob(27691, {
 -- === END: 27691 ===
 
 -- === ENTRY: 26349 ===
--- generated: af4a808df796
+-- generated: 350f99dfda16
 NS.RegisterNamedMob(26349, {
     name = "Goramosh",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -2896,7 +2841,6 @@ NS.RegisterNamedMob(26349, {
     summary = [=[
         Goramosh is a blue dragonspawn found in the Moonrest Gardens in the Dragonblight. He has been tasked with seeing to the negotiations between the blue dragonflight and the Ethereum. This involves meeting with Wind Trader Mu'fah. However, Goramosh is busy tending to a ritual upon his arrival, and orders one of his mage hunters to delay their meeting. He does not seem to care about Mu'fah's irritation at being made to wait for the audience, despite the constant complaints and even threats of calling off the meeting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20828,
@@ -2931,7 +2875,7 @@ NS.RegisterNamedMob(26349, {
 -- === END: 26349 ===
 
 -- === ENTRY: 27685 ===
--- generated: a66fec4d7610
+-- generated: c901f77cf118
 NS.RegisterNamedMob(27685, {
     name = "Frigid Ghoul Attacker",
     subtitle = "Ghoul · Scourge",
@@ -2946,7 +2890,6 @@ NS.RegisterNamedMob(27685, {
         { "Status", "Killable" },
     },
     summary = [=[Frigid Ghoul Attackers are ghouls located in the Ruby Dragonshrine in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50361,
@@ -2964,7 +2907,7 @@ NS.RegisterNamedMob(27685, {
 -- === END: 27685 ===
 
 -- === ENTRY: 26836 ===
--- generated: fd8779033983
+-- generated: efe910f7acd5
 NS.RegisterNamedMob(26836, {
     name = "Gigantaur",
     subtitle = "Magnataur",
@@ -2978,7 +2921,6 @@ NS.RegisterNamedMob(26836, {
         { "Status", "Killable" },
     },
     summary = [=[Gigantaur is a the magnataur lord found in the Snowfall Glade in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52139,
@@ -3001,7 +2943,7 @@ NS.RegisterNamedMob(26836, {
 -- === END: 26836 ===
 
 -- === ENTRY: 27534 ===
--- generated: c5ca6f5809e8
+-- generated: 60d0a9b718de
 NS.RegisterNamedMob(27534, {
     name = "Frigid Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -3016,7 +2958,6 @@ NS.RegisterNamedMob(27534, {
         { "Status", "Killable" },
     },
     summary = [=[Frigid Ghouls are ghouls located at the Ruby Dragonshrine in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50361,
@@ -3030,7 +2971,7 @@ NS.RegisterNamedMob(27534, {
 -- === END: 27534 ===
 
 -- === ENTRY: 26359 ===
--- generated: cb0a3467141c
+-- generated: 62dbce41f003
 NS.RegisterNamedMob(26359, {
     name = "Ice Heart Jormungar Spawn",
     subtitle = "Jormungar",
@@ -3044,7 +2985,6 @@ NS.RegisterNamedMob(26359, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Heart Jormungar Spawn are jormungar located in the Ice Heart Cavern in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43358,
@@ -3062,7 +3002,7 @@ NS.RegisterNamedMob(26359, {
 -- === END: 26359 ===
 
 -- === ENTRY: 27002 ===
--- generated: 6f92ba98409a
+-- generated: a7f0f053a423
 NS.RegisterNamedMob(27002, {
     name = "Grom'thar the Thunderbringer",
     subtitle = "Magnataur",
@@ -3078,7 +3018,6 @@ NS.RegisterNamedMob(27002, {
     summary = [=[
         Grom'thar the Thunderbringer is a powerful magnataur found near the Path of the Titans in the Dragonblight. He commands many magnataur clans. Aurastrasza is interested in killing him and taking his head.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52167,
@@ -3146,7 +3085,7 @@ NS.RegisterNamedMob(27290, {
 -- === END: 27290 ===
 
 -- === ENTRY: 26358 ===
--- generated: a3204601d2b9
+-- generated: 88e88559afd4
 NS.RegisterNamedMob(26358, {
     name = "Ice Heart Jormungar Feeder",
     subtitle = "Jormungar",
@@ -3160,7 +3099,6 @@ NS.RegisterNamedMob(26358, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Heart Jormungar Feeders are jormungar located in the Crystal Vice in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47447,
@@ -3178,7 +3116,7 @@ NS.RegisterNamedMob(26358, {
 -- === END: 26358 ===
 
 -- === ENTRY: 27531 ===
--- generated: 02befeaea0ac
+-- generated: 073f2ae703e8
 NS.RegisterNamedMob(27531, {
     name = "Frigid Abomination Attacker",
     subtitle = "Abomination · Scourge",
@@ -3193,7 +3131,6 @@ NS.RegisterNamedMob(27531, {
         { "Status", "Killable" },
     },
     summary = [=[Frigid Abomination Attackers are abominations found at the Ruby Dragonshrine in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -3211,7 +3148,7 @@ NS.RegisterNamedMob(27531, {
 -- === END: 27531 ===
 
 -- === ENTRY: 28551 ===
--- generated: ad0c90f031d1
+-- generated: 334e0008a871
 NS.RegisterNamedMob(28551, {
     name = "Blacksmith Goodman",
     subtitle = "Human · Scarlet Onslaught",
@@ -3229,7 +3166,6 @@ NS.RegisterNamedMob(28551, {
     summary = [=[
         Blacksmith Goodman is one of the leaders of the Scarlet Onslaught forces in New Hearthglen in the Dragonblight. In The Denouncement you focus the Rod of Compulsion on them to make him denounce the Onslaught and then kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -3252,7 +3188,7 @@ NS.RegisterNamedMob(28551, {
 -- === END: 28551 ===
 
 -- === ENTRY: 27539 ===
--- generated: 06135cd95a1c
+-- generated: f867eef4c4b2
 NS.RegisterNamedMob(27539, {
     name = "Frigid Necromancer",
     subtitle = "Human · Cult of the Damned",
@@ -3269,7 +3205,6 @@ NS.RegisterNamedMob(27539, {
     summary = [=[
         Frigid Necromancers are humans found in the Ruby Dragonshine in Dragonblight. Sometimes they drop An Unopened Tome of Advice.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50324,
@@ -3292,7 +3227,7 @@ NS.RegisterNamedMob(27539, {
 -- === END: 27539 ===
 
 -- === ENTRY: 33704 ===
--- generated: f01432798163
+-- generated: 3abf2b0d67b2
 NS.RegisterNamedMob(33704, {
     name = "Frigid Abomination",
     subtitle = "Abomination · Scourge",
@@ -3309,7 +3244,6 @@ NS.RegisterNamedMob(33704, {
     summary = [=[
         Frigid Abominations are abominations that can be found at the Ruby Dragonshrine in the Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -3323,7 +3257,7 @@ NS.RegisterNamedMob(33704, {
 -- === END: 33704 ===
 
 -- === ENTRY: 25448 ===
--- generated: a24901360fd3
+-- generated: f672d4b1915c
 NS.RegisterNamedMob(25448, {
     name = "Curator Insivius",
     subtitle = "Drakonid · Blue dragonflight",
@@ -3340,7 +3274,6 @@ NS.RegisterNamedMob(25448, {
     summary = [=[
         Curator Insivius is a blue drakonid located in Coldrock Quarry in the Borean Tundra. He leads the mage hunters in digging up sacred tuskarr artifacts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58460,
@@ -3368,7 +3301,7 @@ NS.RegisterNamedMob(25448, {
 -- === END: 25448 ===
 
 -- === ENTRY: 26336 ===
--- generated: 279d80c3bd8e
+-- generated: 76890551066b
 NS.RegisterNamedMob(26336, {
     name = "Indu'le Mystic",
     subtitle = "Tuskarr",
@@ -3386,7 +3319,6 @@ NS.RegisterNamedMob(26336, {
 
         Elder Mana'loa hires mercenary adventurers to put their souls to rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51787,
@@ -3406,7 +3338,7 @@ NS.RegisterNamedMob(26336, {
 -- === END: 26336 ===
 
 -- === ENTRY: 27007 ===
--- generated: 0a8efde02ec5
+-- generated: 04654d7506f2
 NS.RegisterNamedMob(27007, {
     name = "Iceshatter",
     subtitle = "Magnataur",
@@ -3427,7 +3359,6 @@ NS.RegisterNamedMob(27007, {
 
         Upon death drops Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52088,
@@ -3472,7 +3403,7 @@ NS.RegisterNamedMob(27007, {
 -- === END: 27007 ===
 
 -- === ENTRY: 26283 ===
--- generated: a281fba65941
+-- generated: d47e668719df
 NS.RegisterNamedMob(26283, {
     name = "Ice Revenant",
     subtitle = "Ice revenant",
@@ -3487,7 +3418,6 @@ NS.RegisterNamedMob(26283, {
     summary = [=[
         Ice Revenants are ice revenants found to the east of Wyrmrest Temple at the Mirror of Dawn in Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51584,
@@ -3530,7 +3460,7 @@ NS.RegisterNamedMob(27896, {
 -- === END: 27896 ===
 
 -- === ENTRY: 26343 ===
--- generated: ac9a077f6a67
+-- generated: 695b1786a612
 NS.RegisterNamedMob(26343, {
     name = "Indu'le Fisherman",
     subtitle = "Ghost",
@@ -3546,7 +3476,6 @@ NS.RegisterNamedMob(26343, {
     summary = [=[
         Indu'le Fishermen are tuskarr ghosts found at Lake Indu'le in the Dragonblight. Like other tuskarr spirits in the village, they can drop the rare Formula: Enchant Gloves - Angler.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11820,
@@ -3564,7 +3493,7 @@ NS.RegisterNamedMob(26343, {
 -- === END: 26343 ===
 
 -- === ENTRY: 27004 ===
--- generated: 0a7c918b0343
+-- generated: 3f70ce4f8771
 NS.RegisterNamedMob(27004, {
     name = "Icefist",
     subtitle = "Magnataur",
@@ -3583,7 +3512,6 @@ NS.RegisterNamedMob(27004, {
 
         As a level 47 Rare Elite, Icefist patrols near the Obsidian Dragonshrine in the Deaths of Chromie.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51878,
@@ -3678,7 +3606,7 @@ NS.RegisterNamedMob(27334, {
 -- === END: 27334 ===
 
 -- === ENTRY: 28556 ===
--- generated: 3641236e6ec6
+-- generated: a007b8d98aab
 NS.RegisterNamedMob(28556, {
     name = "Commander Jordan",
     subtitle = "Human · Scarlet Onslaught",
@@ -3696,7 +3624,6 @@ NS.RegisterNamedMob(28556, {
     summary = [=[
         Commander Jordan is one of the leaders of the Scarlet Onslaught forces in New Hearthglen in the Dragonblight. In The Denouncement the player focuses the Rod of Compulsion on them to make him denounce the Onslaught and then kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50837,
@@ -3718,7 +3645,7 @@ NS.RegisterNamedMob(28556, {
 -- === END: 28556 ===
 
 -- === ENTRY: 26344 ===
--- generated: 4fdb2bcf6db2
+-- generated: 1e950f56c33c
 NS.RegisterNamedMob(26344, {
     name = "Indu'le Warrior",
     subtitle = "Ghost",
@@ -3734,7 +3661,6 @@ NS.RegisterNamedMob(26344, {
     summary = [=[
         Indu'le Warriors are tuskarr ghosts located at the Indu'le Village in the Dragonblight. Like other tuskarr spirits in the village, they can drop the rare Formula: Enchant Gloves - Angler.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51786,
@@ -3752,7 +3678,7 @@ NS.RegisterNamedMob(26344, {
 -- === END: 26344 ===
 
 -- === ENTRY: 27898 ===
--- generated: cda60b0fe903
+-- generated: 2b15500eca64
 NS.RegisterNamedMob(27898, {
     name = "Infinite Chrono-Magus",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -3768,7 +3694,6 @@ NS.RegisterNamedMob(27898, {
     summary = [=[
         Infinite Chrono-Magus is an infinite dragonspawn that appears during Mystery of the Infinite in the Bronze Dragonshrine to prevent the adventurer from learning the true identity of the leader of the infinite dragonflight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38085,
@@ -3815,7 +3740,7 @@ NS.RegisterNamedMob(26467, {
 -- === END: 26467 ===
 
 -- === ENTRY: 26711 ===
--- generated: ad5828c519a6
+-- generated: e569f8965533
 NS.RegisterNamedMob(26711, {
     name = "Injured Mammoth",
     subtitle = "Mammoth",
@@ -3831,7 +3756,6 @@ NS.RegisterNamedMob(26711, {
     summary = [=[
         Injured Mammoths are mammoths located in the Dragon Wastes in the Dragonblight. They are often seen fighting with Magnataur Alphas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51944,
@@ -3845,7 +3769,7 @@ NS.RegisterNamedMob(26711, {
 -- === END: 26711 ===
 
 -- === ENTRY: 26287 ===
--- generated: 3f9b908243da
+-- generated: 3fb36d66c6d7
 NS.RegisterNamedMob(26287, {
     name = "Icestorm",
     subtitle = "Frost wyrm · Scourge",
@@ -3860,7 +3784,6 @@ NS.RegisterNamedMob(26287, {
         { "Status", "Killable" },
     },
     summary = [=[Icestorm is a frost wyrm located at the 7th Legion Front in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47425,
@@ -3900,7 +3823,7 @@ NS.RegisterNamedMob(27900, {
 -- === END: 27900 ===
 
 -- === ENTRY: 28552 ===
--- generated: 8ec6404aa5d0
+-- generated: 18baba3db5fe
 NS.RegisterNamedMob(28552, {
     name = "Foreman Kaleiki",
     subtitle = "Human · Scarlet Onslaught",
@@ -3918,7 +3841,6 @@ NS.RegisterNamedMob(28552, {
     summary = [=[
         Foreman Kaleiki a human located at King's Harbor in the Scarlet Enclave. Later, he is found in New Hearthglen in the Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -3975,7 +3897,7 @@ NS.RegisterNamedMob(27123, {
 -- === END: 27123 ===
 
 -- === ENTRY: 27712 ===
--- generated: dd30d861b34a
+-- generated: f9e30d10e3ed
 NS.RegisterNamedMob(27712, {
     name = "Mindless Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -3995,7 +3917,6 @@ NS.RegisterNamedMob(27712, {
 
         Mindless Ghouls will also periodically spawn in the Wintergarde Crypt while the player is afflicted by "Call of the Duskbringer" during Secrets of the Scourge. These ghouls appear next to the player and immediately attack, but die automatically after a short time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50196,
@@ -4049,7 +3970,7 @@ NS.RegisterNamedMob(26196, {
 -- === END: 26196 ===
 
 -- === ENTRY: 26455 ===
--- generated: eb2cb26e7703
+-- generated: 73ffffd4a9ce
 NS.RegisterNamedMob(26455, {
     name = "Moonrest Highborne",
     subtitle = "Wraith · Highborne",
@@ -4064,7 +3985,6 @@ NS.RegisterNamedMob(26455, {
         { "Status", "Killable" },
     },
     summary = [=[Moonrest Highborne is a wraith located in the Moonrest Gardens in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51818,
@@ -4078,7 +3998,7 @@ NS.RegisterNamedMob(26455, {
 -- === END: 26455 ===
 
 -- === ENTRY: 28555 ===
--- generated: 527dcce3f5ff
+-- generated: d4d714b6db0b
 NS.RegisterNamedMob(28555, {
     name = "Stable Master Mercer",
     subtitle = "Human · Scarlet Onslaught",
@@ -4096,7 +4016,6 @@ NS.RegisterNamedMob(28555, {
     summary = [=[
         Stable Master Mercer is one of the leaders of the Scarlet Onslaught forces in New Hearthglen in the Dragonblight. In The Denouncement you focus the Rod of Compulsion on them to make him denounce the Onslaught and then kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50829,
@@ -4146,7 +4065,7 @@ NS.RegisterNamedMob(26578, {
 -- === END: 26578 ===
 
 -- === ENTRY: 27287 ===
--- generated: cfca20076391
+-- generated: 1c662a436dc8
 NS.RegisterNamedMob(27287, {
     name = "Mindless Wight",
     subtitle = "Wight · Scourge",
@@ -4161,7 +4080,6 @@ NS.RegisterNamedMob(27287, {
         { "Status", "Killable" },
     },
     summary = [=[Mindless Wights are wights located in the Carrion Fields in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51334,
@@ -4175,7 +4093,7 @@ NS.RegisterNamedMob(27287, {
 -- === END: 27287 ===
 
 -- === ENTRY: 26762 ===
--- generated: f7d5dd567ace
+-- generated: 2533be65ba71
 NS.RegisterNamedMob(26762, {
     name = "Captain Emmy Malin",
     subtitle = "Human · Blue dragonflight (forced)",
@@ -4196,7 +4114,6 @@ NS.RegisterNamedMob(26762, {
 
         It is unknown how she came to be in Northrend, or the circumstances surrounding her capture.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -4236,7 +4153,7 @@ NS.RegisterNamedMob(26762, {
 -- === END: 26762 ===
 
 -- === ENTRY: 26496 ===
--- generated: 856ab2798c6f
+-- generated: 779dd402f532
 NS.RegisterNamedMob(26496, {
     name = "Wind Trader Mu'fah",
     subtitle = "Ethereal · Ethereum",
@@ -4255,7 +4172,6 @@ NS.RegisterNamedMob(26496, {
 
         The details of Mu'fah's accord with the blue dragons would not be known for many years, until it was discovered during the third invasion of the Burning Legion that Malygos had promised them access to the vaults of the Nexus in exchange for aid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51817,
@@ -4321,7 +4237,7 @@ NS.RegisterNamedMob(26511, {
 -- === END: 26511 ===
 
 -- === ENTRY: 26281 ===
--- generated: f09dff61e3f2
+-- generated: 07378bc05a08
 NS.RegisterNamedMob(26281, {
     name = "Moonrest Stalker",
     subtitle = "Darkhound · Mage hunters",
@@ -4336,7 +4252,6 @@ NS.RegisterNamedMob(26281, {
         { "Status", "Killable" },
     },
     summary = [=[Moonrest Stalkers are darkhounds found in Moonrest Gardens in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13321,
@@ -4380,7 +4295,7 @@ NS.RegisterNamedMob(26480, {
 -- === END: 26480 ===
 
 -- === ENTRY: 26828 ===
--- generated: 86a2262fa795
+-- generated: 1ae8d073b6de
 NS.RegisterNamedMob(26828, {
     name = "Magister Keldonus",
     subtitle = "Blood elf · Blue dragonflight",
@@ -4397,7 +4312,6 @@ NS.RegisterNamedMob(26828, {
     summary = [=[
         Magister Keldonus is found at Moonrest Gardens in Dragonblight. He is a traitor to the Horde and now affiliates himself with the blue dragonflight. Overlord Agmar wants Keldonus killed for committing treason.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51808,
@@ -4450,7 +4364,7 @@ NS.RegisterNamedMob(26828, {
 -- === END: 26828 ===
 
 -- === ENTRY: 26521 ===
--- generated: aec87637eabe
+-- generated: 9f01813d8e10
 NS.RegisterNamedMob(26521, {
     name = "Kili'ua",
     subtitle = "Crab",
@@ -4466,7 +4380,6 @@ NS.RegisterNamedMob(26521, {
     summary = [=[
         Kili'ua, also known as "the Mother of all Crabs" and "Two Huge Pincers", is a huge crab found on Kili'ua's Atoll near Moa'ki Harbor in the Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 53442,
@@ -4484,7 +4397,7 @@ NS.RegisterNamedMob(26521, {
 -- === END: 26521 ===
 
 -- === ENTRY: 27800 ===
--- generated: 960432119dd6
+-- generated: 21789f8d7175
 NS.RegisterNamedMob(27800, {
     name = "Leprous Servant",
     subtitle = "Undead gnome · Scourge",
@@ -4499,7 +4412,6 @@ NS.RegisterNamedMob(27800, {
         { "Status", "Killable" },
     },
     summary = [=[Leprous Servants are undead gnomes located in the Wintergarde Mausoleum in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51315,
@@ -4564,7 +4476,7 @@ NS.RegisterNamedMob(26475, {
 -- === END: 26475 ===
 
 -- === ENTRY: 107329 ===
--- generated: 190d37e59663
+-- generated: 007ea2a132c3
 NS.RegisterNamedMob(107329, {
     name = "Lurking Void Wraith",
     subtitle = "Voidwraith",
@@ -4580,7 +4492,6 @@ NS.RegisterNamedMob(107329, {
     summary = [=[
         Lurking Void Wraiths are voidwraiths that spawn at Galakrond's Rest in Dragonblight during The Brother's Trail.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170889,
@@ -4630,7 +4541,7 @@ NS.RegisterNamedMob(27233, {
 -- === END: 27233 ===
 
 -- === ENTRY: 27824 ===
--- generated: d9d406c5e447
+-- generated: 75a1df9286e9
 NS.RegisterNamedMob(27824, {
     name = "Naxxramas Shade",
     subtitle = "Shade · Scourge",
@@ -4645,7 +4556,6 @@ NS.RegisterNamedMob(27824, {
         { "Status", "Killable" },
     },
     summary = [=[Naxxramas Shades are shades located in the Wintergarde Mausoleum in eastern Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49961,
@@ -4670,7 +4580,7 @@ NS.RegisterNamedMob(27824, {
 -- === END: 27824 ===
 
 -- === ENTRY: 27202 ===
--- generated: 11e89b8a908e
+-- generated: e435b81f6f3a
 NS.RegisterNamedMob(27202, {
     name = "Onslaught Raven Priest",
     subtitle = "Human · Raven priests (Scarlet Onslaught)",
@@ -4690,7 +4600,6 @@ NS.RegisterNamedMob(27202, {
 
         During The Perfect Dissemblance, Horde players use the Banshee's Magic Mirror to copy the appearance of one of the Raven Priests and create a temporary disguise, which is subsequently used to speak to High Abbot Landgren in A Fall From Grace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50740,
@@ -4761,7 +4670,7 @@ NS.RegisterNamedMob(26276, {
 -- === END: 26276 ===
 
 -- === ENTRY: 27332 ===
--- generated: b2ee9df4acfa
+-- generated: 818a100c677c
 NS.RegisterNamedMob(27332, {
     name = "Onslaught Scout",
     subtitle = "Human · Scarlet Onslaught",
@@ -4776,7 +4685,6 @@ NS.RegisterNamedMob(27332, {
         { "Status", "Killable" },
     },
     summary = [=[Onslaught Scouts are humans located at the Onslaught Base Camp in eastern Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48594,
@@ -4798,7 +4706,7 @@ NS.RegisterNamedMob(27332, {
 -- === END: 27332 ===
 
 -- === ENTRY: 27611 ===
--- generated: e9bed14052d1
+-- generated: b4d8ba7763ce
 NS.RegisterNamedMob(27611, {
     name = "Plague Eruptor",
     subtitle = "Plague eruptor · Scourge",
@@ -4813,7 +4721,6 @@ NS.RegisterNamedMob(27611, {
         { "Status", "Killable" },
     },
     summary = [=[Plague Eruptors are plague eruptors located in the Court of Skulls in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49350,
@@ -4827,7 +4734,7 @@ NS.RegisterNamedMob(27611, {
 -- === END: 27611 ===
 
 -- === ENTRY: 27367 ===
--- generated: fb8c76be4b15
+-- generated: 426853131235
 NS.RegisterNamedMob(27367, {
     name = "Onslaught Death Knight",
     subtitle = "Human · Scarlet Onslaught",
@@ -4844,7 +4751,6 @@ NS.RegisterNamedMob(27367, {
     summary = [=[
         Onslaught Death Knights are human death knights of the Scarlet Onslaught riding around Scarlet Point in Dragonblight. Like the raven priests, they are probably corrupted by Admiral Barean Westwind and his shadowy teachings, considering the usual stance of the Scarlet Crusade on necromancy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50689,
@@ -4867,7 +4773,7 @@ NS.RegisterNamedMob(27367, {
 -- === END: 27367 ===
 
 -- === ENTRY: 27207 ===
--- generated: 88376aab0ad3
+-- generated: 8e11fb85e8a1
 NS.RegisterNamedMob(27207, {
     name = "Onslaught Workman",
     subtitle = "Human · Scarlet Onslaught",
@@ -4883,7 +4789,6 @@ NS.RegisterNamedMob(27207, {
         { "Status", "Killable" },
     },
     summary = [=[Onslaught Workmen are humans located at New Hearthglen in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43410,
@@ -4906,7 +4811,7 @@ NS.RegisterNamedMob(27207, {
 -- === END: 27207 ===
 
 -- === ENTRY: 27357 ===
--- generated: e0c984bfdb6e
+-- generated: 51ead725d945
 NS.RegisterNamedMob(27357, {
     name = "Onslaught Raven Archon",
     subtitle = "Human · Raven priests (Scarlet Onslaught)",
@@ -4923,7 +4828,6 @@ NS.RegisterNamedMob(27357, {
     summary = [=[
         Onslaught Raven Archons are raven priests of the Scarlet Onslaught located in Scarlet Point in the Dragonblight. When near death, they transform into Unholy Archons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50740,
@@ -4937,7 +4841,7 @@ NS.RegisterNamedMob(27357, {
 -- === END: 27357 ===
 
 -- === ENTRY: 27211 ===
--- generated: ff3bca89d8bd
+-- generated: fb82942b587d
 NS.RegisterNamedMob(27211, {
     name = "Onslaught Executioner",
     subtitle = "Human · Scarlet Onslaught",
@@ -4953,7 +4857,6 @@ NS.RegisterNamedMob(27211, {
         { "Status", "Killable" },
     },
     summary = [=[Onslaught Executioners are humans found at New Hearthglen in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -4997,7 +4900,7 @@ NS.RegisterNamedMob(27211, {
 -- === END: 27211 ===
 
 -- === ENTRY: 27289 ===
--- generated: 445e37f2d04c
+-- generated: d557f4b6189d
 NS.RegisterNamedMob(27289, {
     name = "Naxxramas Necrolord",
     subtitle = "Human · Scourge",
@@ -5014,7 +4917,6 @@ NS.RegisterNamedMob(27289, {
     summary = [=[
         Naxxramas Necrolords are human necromancers overseeing plague cauldrons throughout the Carrion Fields in the Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51287,
@@ -5030,7 +4932,7 @@ NS.RegisterNamedMob(27289, {
 -- === END: 27289 ===
 
 -- === ENTRY: 27206 ===
--- generated: e98eb6a465b4
+-- generated: b821bfe27262
 NS.RegisterNamedMob(27206, {
     name = "Onslaught Knight",
     subtitle = "Human · Scarlet Onslaught",
@@ -5046,7 +4948,6 @@ NS.RegisterNamedMob(27206, {
         { "Status", "Killable" },
     },
     summary = [=[Onslaught Knights are humans located at New Hearthglen in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31403,
@@ -5101,7 +5002,7 @@ NS.RegisterNamedMob(27333, {
 -- === END: 27333 ===
 
 -- === ENTRY: onslaught_footman ===
--- generated: 858ca12eb359
+-- generated: 07c35b6b48a7
 NS.RegisterNamedMob("onslaught_footman", {
     name = "Onslaught Footman",
     subtitle = "Human · Scarlet Onslaught",
@@ -5120,7 +5021,6 @@ NS.RegisterNamedMob("onslaught_footman", {
 
         Onslaught Raven Priests sometimes stop to speak to them, and one periodically spawns inside the chapel to be blessed by Bishop Street.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50713,
@@ -5183,7 +5083,7 @@ NS.RegisterNamedMob(27213, {
 -- === END: 27213 ===
 
 -- === ENTRY: 27330 ===
--- generated: c97e3ab659e8
+-- generated: 9a02866535ae
 NS.RegisterNamedMob(27330, {
     name = "Onslaught Infantry",
     subtitle = "Human · Scarlet Onslaught",
@@ -5200,7 +5100,6 @@ NS.RegisterNamedMob(27330, {
     summary = [=[
         Onslaught Infantries are humans located at the Onslaught Base Camp and the Scarlet Point in the Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50713,
@@ -5220,7 +5119,7 @@ NS.RegisterNamedMob(27330, {
 -- === END: 27330 ===
 
 -- === ENTRY: 27329 ===
--- generated: 5027dd9bc796
+-- generated: 52eab6c08d62
 NS.RegisterNamedMob(27329, {
     name = "Onslaught Bloodhound",
     subtitle = "Mastiff · Scarlet Onslaught",
@@ -5234,7 +5133,6 @@ NS.RegisterNamedMob(27329, {
         { "Location", "Onslaught Base Camp, Dragonblight" },
     },
     summary = [=[Onslaught Bloodhounds are mastiffs found at the Onslaught Base Camp in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51875,
@@ -5248,7 +5146,7 @@ NS.RegisterNamedMob(27329, {
 -- === END: 27329 ===
 
 -- === ENTRY: 27105 ===
--- generated: 2325d2d69720
+-- generated: f95a40691a86
 NS.RegisterNamedMob(27105, {
     name = "Kreug Oathbreaker",
     subtitle = "Flesh giant · Ymirjar",
@@ -5265,7 +5163,6 @@ NS.RegisterNamedMob(27105, {
     summary = [=[
         Kreug Oathbreaker is an Ymirjar flesh giant roaming near the lumber mill in the southeastern Carrion Fields in the Dragonblight. He was responsible for the death of Illusia Lune's husband, children and friends (the "Whisperveils"); later, she posted a wanted poster to have him killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56310,
@@ -5371,7 +5268,7 @@ NS.RegisterNamedMob(27241, {
 -- === END: 27241 ===
 
 -- === ENTRY: 27552 ===
--- generated: ee0cd2bc9ca2
+-- generated: c6ae727e6c09
 NS.RegisterNamedMob(27552, {
     name = "Reanimated Noble",
     subtitle = "Zombie · Scourge",
@@ -5388,7 +5285,6 @@ NS.RegisterNamedMob(27552, {
     summary = [=[
         Reanimated Nobles are zombie located in Wintergarde Crypt in Dragonblight. They were raised by Necrolord Amarion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51285,
@@ -5402,7 +5298,7 @@ NS.RegisterNamedMob(27552, {
 -- === END: 27552 ===
 
 -- === ENTRY: 27693 ===
--- generated: 66687a1a50d3
+-- generated: 6538ca1b4cf1
 NS.RegisterNamedMob(27693, {
     name = "Reconstructed Wyrm",
     subtitle = "Frost wyrm · Scourge",
@@ -5417,7 +5313,6 @@ NS.RegisterNamedMob(27693, {
         { "Status", "Killable" },
     },
     summary = [=[Reconstructed Wyrms are frost wyrms located in the Court of Skulls in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49342,
@@ -5457,7 +5352,7 @@ NS.RegisterNamedMob(26643, {
 -- === END: 26643 ===
 
 -- === ENTRY: 27283 ===
--- generated: 26a119821eed
+-- generated: ca6e92c56435
 NS.RegisterNamedMob(27283, {
     name = "Risen Wintergarde Mage",
     subtitle = "Skeletal mage · Scourge",
@@ -5472,7 +5367,6 @@ NS.RegisterNamedMob(27283, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Wintergarde Mages are skeletal mages located in the Carrion Fields in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13339,
@@ -5491,7 +5385,7 @@ NS.RegisterNamedMob(27283, {
 -- === END: 27283 ===
 
 -- === ENTRY: 26946 ===
--- generated: c3e2c3fdfd66
+-- generated: 708bc5c7086f
 NS.RegisterNamedMob(26946, {
     name = "Reanimated Drakkari Tribesman",
     subtitle = "Scourge troll · Scourge",
@@ -5506,7 +5400,6 @@ NS.RegisterNamedMob(26946, {
         { "Status", "Killable" },
     },
     summary = [=[Reanimated Drakkari Tribesmen are tainted Scourge trolls located at Jintha'kalar in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cannibalize",
@@ -5527,7 +5420,7 @@ NS.RegisterNamedMob(26946, {
 -- === END: 26946 ===
 
 -- === ENTRY: 26858 ===
--- generated: ac28e6ed5945
+-- generated: 6f8c805c3830
 NS.RegisterNamedMob(26858, {
     name = "Sarathstra",
     subtitle = "Frost wyrm · Scourge",
@@ -5544,7 +5437,6 @@ NS.RegisterNamedMob(26858, {
     summary = [=[
         Sarathstra is a mighty frost wyrm patrolling the skies above the Dragonblight. While most of these frostwyrms raised by the Scourge in this region are easily dealt with by Rokhan and his dragon hunters, Sarathstra has proved to be a bit problematic. Rokhan is out of hunters and has been recruiting adventurers to bring down the mighty wyrm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 105486,
@@ -5612,7 +5504,7 @@ NS.RegisterNamedMob(28187, {
 -- === END: 28187 ===
 
 -- === ENTRY: 26841 ===
--- generated: c4d74c543e9e
+-- generated: 0286822f2fec
 NS.RegisterNamedMob(26841, {
     name = "Reanimated Frost Wyrm",
     subtitle = "Frost wyrm · Scourge",
@@ -5629,7 +5521,6 @@ NS.RegisterNamedMob(26841, {
     summary = [=[
         Reanimated Frost Wyrms are frost wyrms seen flying over central Dragonblight. They become Weakened Reanimated Frost Wyrms when Seeds of Nature's Wrath are thrown at them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47425,
@@ -5668,7 +5559,7 @@ NS.RegisterNamedMob(27284, {
 -- === END: 27284 ===
 
 -- === ENTRY: 27410 ===
--- generated: 8320e02a31a4
+-- generated: bc4944a473e3
 NS.RegisterNamedMob(27410, {
     name = "Scourge Siegesmith",
     subtitle = "Skeleton · Scourge",
@@ -5685,7 +5576,6 @@ NS.RegisterNamedMob(27410, {
     summary = [=[
         Scourge Siegesmiths are skeletons located in the Carrion Fields in the Dragonblight, where they work near meat wagons and other machinery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22334,
@@ -5703,7 +5593,7 @@ NS.RegisterNamedMob(27410, {
 -- === END: 27410 ===
 
 -- === ENTRY: 27003 ===
--- generated: f95133d1823e
+-- generated: 7c774fa7a4e3
 NS.RegisterNamedMob(27003, {
     name = "Dregmar Runebrand",
     subtitle = "Magnataur",
@@ -5724,7 +5614,6 @@ NS.RegisterNamedMob(27003, {
 
         Upon death drops Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48325,
@@ -5769,7 +5658,7 @@ NS.RegisterNamedMob(26809, {
 -- === END: 26809 ===
 
 -- === ENTRY: 27270 ===
--- generated: f279b4e30f60
+-- generated: dc00802e6134
 NS.RegisterNamedMob(27270, {
     name = "Rotting Storm Giant",
     subtitle = "Flesh giant",
@@ -5785,7 +5674,6 @@ NS.RegisterNamedMob(27270, {
     summary = [=[
         Rotting Storm Giants are flesh giants found at Galakrond's Rest in the Dragonblight trying to raise Galakrond to undeath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50405,
@@ -5822,7 +5710,7 @@ NS.RegisterNamedMob(27268, {
 -- === END: 27268 ===
 
 -- === ENTRY: 27401 ===
--- generated: 0b824308849d
+-- generated: 7ab9c788488b
 NS.RegisterNamedMob(27401, {
     name = "Risen Wintergarde Miner",
     subtitle = "Undead · Scourge",
@@ -5837,7 +5725,6 @@ NS.RegisterNamedMob(27401, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Wintergarde Miners are undead found in Wintergarde Mine in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43104,
@@ -5886,7 +5773,7 @@ NS.RegisterNamedMob(27285, {
 -- === END: 27285 ===
 
 -- === ENTRY: 27355 ===
--- generated: 89ecea7a83f6
+-- generated: 825fecaa52c1
 NS.RegisterNamedMob(27355, {
     name = "Rothin the Decaying",
     subtitle = "Human · Cult of the Damned",
@@ -5903,7 +5790,6 @@ NS.RegisterNamedMob(27355, {
     summary = [=[
         Rothin the Decaying is a member of the Cult of the Damned found in the Maw of Neltharion in the Dragonblight. He can be seen raising the skeletons of black dragons into Magmawyrms. Serinar wants him dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51512,
@@ -5940,7 +5826,7 @@ NS.RegisterNamedMob(27355, {
 -- === END: 27355 ===
 
 -- === ENTRY: 26360 ===
--- generated: 4672ae5fccea
+-- generated: 84cba895fae4
 NS.RegisterNamedMob(26360, {
     name = "Rattlebore",
     subtitle = "Jormungar",
@@ -5956,7 +5842,6 @@ NS.RegisterNamedMob(26360, {
     summary = [=[
         Rattlebore is a Jormungar brood mother found in the Ice Heart Cavern in the Dragonblight. She was named by an adventurer from the Plaguelands, most likely after Rattlegore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51203,
@@ -6013,7 +5898,7 @@ NS.RegisterNamedMob("smoldering_skeleton", {
 -- === END: smoldering_skeleton ===
 
 -- === ENTRY: 26615 ===
--- generated: e66e40fc710c
+-- generated: 5bd267360e11
 NS.RegisterNamedMob(26615, {
     name = "Snowfall Elk",
     subtitle = "Elk",
@@ -6029,7 +5914,6 @@ NS.RegisterNamedMob(26615, {
     summary = [=[
         Snowfall Elks are elks located around Agmar's Hammer and the Obsidian Dragonshrine in the Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15976,
@@ -6048,7 +5932,7 @@ NS.RegisterNamedMob(26615, {
 -- === END: 26615 ===
 
 -- === ENTRY: 27799 ===
--- generated: 263acdd4d6b3
+-- generated: 5579b900737c
 NS.RegisterNamedMob(27799, {
     name = "Scourge Technician",
     subtitle = "Undead · Scourge",
@@ -6063,7 +5947,6 @@ NS.RegisterNamedMob(27799, {
         { "Status", "Killable" },
     },
     summary = [=[Scourge Technicians are undead located in the Wintergarde Mausoleum in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51316,
@@ -6083,7 +5966,7 @@ NS.RegisterNamedMob(27799, {
 -- === END: 27799 ===
 
 -- === ENTRY: smoldering_construct ===
--- generated: 92348256fa58
+-- generated: e58f3a64d9dc
 NS.RegisterNamedMob("smoldering_construct", {
     name = "Smoldering Construct",
     subtitle = "Bone golem · Scourge",
@@ -6102,7 +5985,6 @@ NS.RegisterNamedMob("smoldering_construct", {
 
         They also appear during The Deaths of Chromie dropping Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Backlash",
@@ -6119,7 +6001,7 @@ NS.RegisterNamedMob("smoldering_construct", {
 -- === END: smoldering_construct ===
 
 -- === ENTRY: 27279 ===
--- generated: 85da494ad210
+-- generated: 3cc4e124e969
 NS.RegisterNamedMob(27279, {
     name = "Snowplain Shaman",
     subtitle = "Snobold · Snowplain",
@@ -6134,7 +6016,6 @@ NS.RegisterNamedMob(27279, {
         { "Status", "Killable" },
     },
     summary = [=[Snowplain Shaman are snobolds located in the Dragon Wastes in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39591,
@@ -6204,7 +6085,7 @@ NS.RegisterNamedMob(26200, {
 -- === END: 26200 ===
 
 -- === ENTRY: 28550 ===
--- generated: 7858e4ca69e4
+-- generated: 20a875119b36
 NS.RegisterNamedMob(28550, {
     name = "Bishop Street",
     subtitle = "Human · Raven priests (Scarlet Onslaught)",
@@ -6224,7 +6105,6 @@ NS.RegisterNamedMob(28550, {
 
         Street is first seen in King's Harbor in Plaguelands: The Scarlet Enclave, at the end of the death knight starting experience. He subsequently accompanies the rest of the Onslaught to New Hearthglen in the Dragonblight. Out of the Onslaught's men, Street and High Abbot Landgren were the ones who took to the newly-arrived Grand Admiral Westwind with the most zeal. After Westwind passed on a "new blessing" to Landgren to create the raven priests, the abbot added the blessing to the end of Street's prayer book. Street can be found in New Hearthglen's chapel, providing blessings for Onslaught Footmen that occasionally spawn in the chapel. Interestingly, when blessing a Footman, shadow magic is seen around his hands followed by holy magic around the target of his blessing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20820,
@@ -6267,7 +6147,7 @@ NS.RegisterNamedMob(28550, {
 -- === END: 28550 ===
 
 -- === ENTRY: 27680 ===
--- generated: cf9e84fde2e0
+-- generated: bbe780c3832f
 NS.RegisterNamedMob(27680, {
     name = "Dahlia Suntouch",
     subtitle = "Banshee · Scourge",
@@ -6284,7 +6164,6 @@ NS.RegisterNamedMob(27680, {
     summary = [=[
         Dahlia Suntouch was the high elf keeper of the Ruby Dragonshrine until she was killed by death knight Orbaz Bloodbane and raised in undeath as a banshee. In service to the Scourge, she became a source of corruption for the shrine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51899,
@@ -6308,7 +6187,7 @@ NS.RegisterNamedMob(27680, {
 -- === END: 27680 ===
 
 -- === ENTRY: 27363 ===
--- generated: 369caa596b5b
+-- generated: e7acf6d45f92
 NS.RegisterNamedMob(27363, {
     name = "Smoldering Geist",
     subtitle = "Geist · Scourge",
@@ -6328,7 +6207,6 @@ NS.RegisterNamedMob(27363, {
 
         They appear in The Deaths of Chromie dropping Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51500,
@@ -6351,7 +6229,7 @@ NS.RegisterNamedMob(27363, {
 -- === END: 27363 ===
 
 -- === ENTRY: 26771 ===
--- generated: 26a3e16fbac1
+-- generated: 85097f8380b2
 NS.RegisterNamedMob(26771, {
     name = "Sinok the Shadowrager",
     subtitle = "Nerubian sage · Scourge",
@@ -6366,7 +6244,6 @@ NS.RegisterNamedMob(26771, {
         { "Status", "Killable" },
     },
     summary = [=[Sinok the Shadowrager is a nerubian sage found in Icemist Village in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49961,
@@ -6405,7 +6282,7 @@ NS.RegisterNamedMob(26771, {
 -- === END: 26771 ===
 
 -- === ENTRY: 28549 ===
--- generated: affbc848ac89
+-- generated: 076fa143c934
 NS.RegisterNamedMob(28549, {
     name = "Captain Shely",
     subtitle = "Human · Scarlet Onslaught",
@@ -6423,7 +6300,6 @@ NS.RegisterNamedMob(28549, {
     summary = [=[
         Captain Shely is the captain of the Sinner's Folly. Horde adventurers are tasked with killing him and stealing his rutters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50853,
@@ -6567,7 +6443,7 @@ NS.RegisterNamedMob(26201, {
 -- === END: 26201 ===
 
 -- === ENTRY: 26770 ===
--- generated: 3c79a17d49d4
+-- generated: a0f6ee275681
 NS.RegisterNamedMob(26770, {
     name = "Tivax the Breaker",
     subtitle = "Nerubian sage · Scourge",
@@ -6582,7 +6458,6 @@ NS.RegisterNamedMob(26770, {
         { "Status", "Killable" },
     },
     summary = [=[Sinok the Shadowrager is nerubian sage found in Icemist Village in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20795,
@@ -6621,7 +6496,7 @@ NS.RegisterNamedMob(26770, {
 -- === END: 26770 ===
 
 -- === ENTRY: 26815 ===
--- generated: 02bc7d11d2e0
+-- generated: 64e435d9e168
 NS.RegisterNamedMob(26815, {
     name = "Lieutenant Ta'zinni",
     subtitle = "Jungle troll · Blue dragonflight (forced); Darkspear tribe, Horde",
@@ -6642,7 +6517,6 @@ NS.RegisterNamedMob(26815, {
 
         He is the brother of the mage trainer Deino, who formerly resided in Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51779,
@@ -6682,7 +6556,7 @@ NS.RegisterNamedMob(26815, {
 -- === END: 26815 ===
 
 -- === ENTRY: 111159 ===
--- generated: 4908c6fbaf33
+-- generated: 118cc9afaa25
 NS.RegisterNamedMob(111159, {
     name = "Inquisitor Ward",
     subtitle = "Human · Scarlet Onslaught",
@@ -6697,7 +6571,6 @@ NS.RegisterNamedMob(111159, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Ward is a human located inside the cathedral at New Hearthglen in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223956,
@@ -6774,7 +6647,7 @@ NS.RegisterNamedMob(37893, {
 -- === END: 37893 ===
 
 -- === ENTRY: 26965 ===
--- generated: e4491ff538ef
+-- generated: 835f5cbc03b4
 NS.RegisterNamedMob(26965, {
     name = "Tormented Drakkari",
     subtitle = "Ice troll · Drakkari tribe",
@@ -6791,7 +6664,6 @@ NS.RegisterNamedMob(26965, {
     summary = [=[
         Tormented Drakkari are ice trolls which were captured and tormented at Jintha'kalar in Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cannibalize",
@@ -6820,7 +6692,7 @@ NS.RegisterNamedMob(26965, {
 -- === END: 26965 ===
 
 -- === ENTRY: 26257 ===
--- generated: 34909b2edccd
+-- generated: a85d1212d49e
 NS.RegisterNamedMob(26257, {
     name = "Surge Needle Sorcerer",
     subtitle = "Mage hunters",
@@ -6835,7 +6707,6 @@ NS.RegisterNamedMob(26257, {
     summary = [=[
         Surge Needle Sorcerers are humans, blood elves, and gnomes located at the Moonrest Gardens in the Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51797,
@@ -6883,7 +6754,7 @@ NS.RegisterNamedMob(26510, {
 -- === END: 26510 ===
 
 -- === ENTRY: 27383 ===
--- generated: 622ec0c3919c
+-- generated: 6cfab2133a68
 NS.RegisterNamedMob(27383, {
     name = "Thel'zan the Duskbringer",
     subtitle = "Lich · The Scourge",
@@ -6902,7 +6773,6 @@ NS.RegisterNamedMob(27383, {
 
         It is revealed that Thel'zan was formerly Father Inigo Montoy of the Brotherhood of the Light. The treacherous priest who was given The Phylactery of Kel'Thuzad which — as it was not destroyed — allowed the Archlich to regain corporeal form. It appears that Montoy becoming a lich was some kind of reward from the Lich King.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39268,
@@ -6972,7 +6842,7 @@ NS.RegisterNamedMob(27370, {
 -- === END: 27370 ===
 
 -- === ENTRY: 26492 ===
--- generated: 0a644afb58cd
+-- generated: 0a4b68e06f3d
 NS.RegisterNamedMob(26492, {
     name = "Wastes Digger",
     subtitle = "Ghoul · Scourge",
@@ -6987,7 +6857,6 @@ NS.RegisterNamedMob(26492, {
         { "Status", "Killable" },
     },
     summary = [=[Wastes Diggers are ghouls located at Galakrond's Rest in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carnivorous Bite",
@@ -7004,7 +6873,7 @@ NS.RegisterNamedMob(26492, {
 -- === END: 26492 ===
 
 -- === ENTRY: 32400 ===
--- generated: 119cfb775b47
+-- generated: 380deda30ef7
 NS.RegisterNamedMob(32400, {
     name = "Tukemuth",
     subtitle = "Mammoth",
@@ -7019,7 +6888,6 @@ NS.RegisterNamedMob(32400, {
     summary = [=[
         Tukemuth is a rare elite Mammoth in the Dragonblight, wandering the area around Wyrmrest Temple with the other mammoths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57066,
@@ -7053,7 +6921,7 @@ NS.RegisterNamedMob(32400, {
 -- === END: 32400 ===
 
 -- === ENTRY: 27374 ===
--- generated: 3ba1acf2002a
+-- generated: 97cddef9295c
 NS.RegisterNamedMob(27374, {
     name = "Unholy Archon",
     subtitle = "Human · Scarlet Onslaught",
@@ -7070,7 +6938,6 @@ NS.RegisterNamedMob(27374, {
     summary = [=[
         Unholy Archons are Onslaught Raven Archons, in Scarlet Point in the Dragonblight, who have transformed when near death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50743,
@@ -7084,7 +6951,7 @@ NS.RegisterNamedMob(27374, {
 -- === END: 27374 ===
 
 -- === ENTRY: 27808 ===
--- generated: 5d944b009caf
+-- generated: 53d1708b7e2b
 NS.RegisterNamedMob(27808, {
     name = "Turgid the Vile",
     subtitle = "Abomination",
@@ -7098,7 +6965,6 @@ NS.RegisterNamedMob(27808, {
         { "Status", "Killable" },
     },
     summary = [=[Turgid the Vile is an abomination located at the Carrion Fields in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50335,
@@ -7121,7 +6987,7 @@ NS.RegisterNamedMob(27808, {
 -- === END: 27808 ===
 
 -- === ENTRY: 27797 ===
--- generated: 80aa0835b5d4
+-- generated: be687ec6c1cf
 NS.RegisterNamedMob(27797, {
     name = "Tattered Abomination",
     subtitle = "Abomination · Scourge",
@@ -7136,7 +7002,6 @@ NS.RegisterNamedMob(27797, {
         { "Status", "Killable" },
     },
     summary = [=[Tattered Abominations are abominations located in the Wintergarde Mausoleum in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50335,
@@ -7154,7 +7019,7 @@ NS.RegisterNamedMob(27797, {
 -- === END: 27797 ===
 
 -- === ENTRY: 27294 ===
--- generated: cd1670b4c5cf
+-- generated: dadfb9e8353a
 NS.RegisterNamedMob(27294, {
     name = "Tundra Scavenger",
     subtitle = "Hyena",
@@ -7168,7 +7033,6 @@ NS.RegisterNamedMob(27294, {
         { "Status", "Killable" },
     },
     summary = [=[Tundra Scavengers are hyenas found in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51875,
@@ -7182,7 +7046,7 @@ NS.RegisterNamedMob(27294, {
 -- === END: 27294 ===
 
 -- === ENTRY: 26926 ===
--- generated: e7219142889d
+-- generated: eeb57a0e889b
 NS.RegisterNamedMob(26926, {
     name = "Duke Vallenhal",
     subtitle = "Human · Scourge",
@@ -7199,7 +7063,6 @@ NS.RegisterNamedMob(26926, {
     summary = [=[
         Duke Vallenhal is a human death knight roaming the Ruby Dragonshrine in the Dragonblight. He is accompanied by Worn Bloodworms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50689,
@@ -7226,7 +7089,7 @@ NS.RegisterNamedMob(26926, {
 -- === END: 26926 ===
 
 -- === ENTRY: 28018 ===
--- generated: 631c723165f1
+-- generated: 827b03438018
 NS.RegisterNamedMob(28018, {
     name = "Thiassi the Lightning Bringer",
     subtitle = "Flesh giant · Scourge",
@@ -7245,7 +7108,6 @@ NS.RegisterNamedMob(28018, {
 
         Antiok, grand necrolord of the Scourge, rides upon his shoulder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50456,
@@ -7264,7 +7126,7 @@ NS.RegisterNamedMob(28018, {
 -- === END: 28018 ===
 
 -- === ENTRY: 27951 ===
--- generated: 36cbdc4a44ab
+-- generated: 94e11fbd80ce
 NS.RegisterNamedMob(27951, {
     name = "Barean Westwind",
     subtitle = "Human · Scarlet Crusade, Kul Tiras, Scarlet Onslaught",
@@ -7281,7 +7143,6 @@ NS.RegisterNamedMob(27951, {
     summary = [=[
         Barean Westwind of Kul Tiras was a prominent member of the Scarlet Crusade and the Grand Admiral of the Scarlet Fleet. He disappeared off the Frozen Coast of Northrend, and a statue was erected in his honor in the Scarlet Monastery's Hall of Champions. During the war against the Lich King, Westwind seemingly returned to lead the Scarlet Onslaught. In reality, however, he was dead, his corpse being used as a disguise for the dreadlord Mal'Ganis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50161,
@@ -7336,7 +7197,7 @@ NS.RegisterNamedMob(27821, {
 -- === END: 27821 ===
 
 -- === ENTRY: 26655 ===
--- generated: ec6941f9a9df
+-- generated: 42f688b5cad2
 NS.RegisterNamedMob(26655, {
     name = "High Cultist Zangus",
     subtitle = "Orc · Cult of the Damned",
@@ -7353,7 +7214,6 @@ NS.RegisterNamedMob(26655, {
     summary = [=[
         Zangus is an orc member of the Cult of the Damned. He leads the Anub'ar in the Pit of Narjun in the Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -7379,7 +7239,7 @@ NS.RegisterNamedMob(26655, {
 -- === END: 26655 ===
 
 -- === ENTRY: 28524 ===
--- generated: 9b881630fd5a
+-- generated: d59aa16174a4
 NS.RegisterNamedMob(28524, {
     name = "Worn Bloodworm",
     subtitle = "Bloodworm · Scourge",
@@ -7394,7 +7254,6 @@ NS.RegisterNamedMob(28524, {
         { "Status", "Killable" },
     },
     summary = [=[Worn Bloodworms are bloodworms summoned by Duke Vallenhal in the Ruby Dragonshrine in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81277,
@@ -7410,7 +7269,7 @@ NS.RegisterNamedMob(28524, {
 -- === END: 28524 ===
 
 -- === ENTRY: 28553 ===
--- generated: 3549c03d9cc6
+-- generated: 835a42fbb5d5
 NS.RegisterNamedMob(28553, {
     name = "Lead Cannoneer Zierhut",
     subtitle = "Human · Scarlet Onslaught",
@@ -7428,7 +7287,6 @@ NS.RegisterNamedMob(28553, {
     summary = [=[
         Lead Cannoneer Zierhut is one of the leaders of the Scarlet Onslaught forces in New Hearthglen. In The Denouncement, the player character focuses the Rod of Compulsion on him to make him denounce the Onslaught and then kills him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50832,
@@ -7452,7 +7310,7 @@ NS.RegisterNamedMob(28553, {
 -- === END: 28553 ===
 
 -- === ENTRY: 28005 ===
--- generated: f030e56ea523
+-- generated: 1367ac5c688a
 NS.RegisterNamedMob(28005, {
     name = "Wastes Scavenger",
     subtitle = "Ghoul · Scourge",
@@ -7472,7 +7330,6 @@ NS.RegisterNamedMob(28005, {
 
         During the third invasion of the Burning Legion, they attacked Galford at Wicked Coil and Dragon Wastes, but the paladin killed them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50403,
@@ -7490,7 +7347,7 @@ NS.RegisterNamedMob(28005, {
 -- === END: 28005 ===
 
 -- === ENTRY: 27826 ===
--- generated: b1bbb6455d45
+-- generated: f742695dd7b6
 NS.RegisterNamedMob(27826, {
     name = "Necrolord X'avius",
     subtitle = "Human · Scourge",
@@ -7505,7 +7362,6 @@ NS.RegisterNamedMob(27826, {
         { "Status", "Killable" },
     },
     summary = [=[Necrolord X'avius is a human located at the Wintergarde Mausoleum in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20298,
@@ -7537,7 +7393,7 @@ NS.RegisterNamedMob(27826, {
 -- === END: 27826 ===
 
 -- === ENTRY: 37881 ===
--- generated: fea93d9540aa
+-- generated: bcd7f46d1387
 NS.RegisterNamedMob(37881, {
     name = "Wretched Ghoul (Dragonblight)",
     subtitle = "Ghoul · Scourge",
@@ -7554,7 +7410,6 @@ NS.RegisterNamedMob(37881, {
     summary = [=[
         Wretched Ghouls are ghouls summoned by the Lich King inside Frostmourne Cavern in Dragonblight during The Sacred and the Corrupt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70782,

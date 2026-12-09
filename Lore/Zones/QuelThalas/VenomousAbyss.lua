@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 268956 ===
--- generated: 156ff65c671e
+-- generated: 2c9e69a84372
 NS.RegisterNamedMob(268956, {
     name = "Ula'tek",
     subtitle = "Loa · Children of Ula'tek",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(268956, {
     summary = [=[
         Ula'tek ( ) is a snake goddess, loa to the Soulcoiler Cult led by Nek'zali the Soulcoiler, a nightmare born from the Rift of Aln. During the Aqir and Troll War, the Amani summoned her into Zul'Aman to fight Kith'ix.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1295360,
@@ -359,7 +358,7 @@ NS.RegisterNamedMob(268956, {
 -- === END: 268956 ===
 
 -- === ENTRY: 267077 ===
--- generated: 266bae7eedcd
+-- generated: b0af85438e8d
 NS.RegisterNamedMob(267077, {
     name = "The Lost Explorers",
     subtitle = "Tortollan",
@@ -372,7 +371,6 @@ NS.RegisterNamedMob(267077, {
         { "Location", "Venomous Abyss" },
     },
     summary = [=[The Lost Explorers is a boss in the Venomous Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1295451,
@@ -653,7 +651,7 @@ NS.RegisterNamedMob(267077, {
 -- === END: 267077 ===
 
 -- === ENTRY: 257361 ===
--- generated: 585db48ea472
+-- generated: 78dd92be829b
 NS.RegisterNamedMob(257361, {
     name = "The Twin Fangs",
     subtitle = "Children of Ula'tek",
@@ -667,7 +665,6 @@ NS.RegisterNamedMob(257361, {
         { "Status", "Killable" },
     },
     summary = [=[The Twin Fangs is a boss in the Venomous Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1290336,
@@ -923,7 +920,7 @@ NS.RegisterNamedMob(257361, {
 -- === END: 257361 ===
 
 -- === ENTRY: 257347 ===
--- generated: 5b6a551fe2cd
+-- generated: bdb98de2224c
 NS.RegisterNamedMob(257347, {
     name = "Sszorak",
     subtitle = "Snakeoid · Children of Ula'tek",
@@ -937,7 +934,6 @@ NS.RegisterNamedMob(257347, {
         { "Status", "Killable" },
     },
     summary = [=[Sszorak is a boss in the Venomous Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1285732,
@@ -1345,7 +1341,7 @@ NS.RegisterNamedMob("nekzali_the_soulcoiler", {
 -- === END: nekzali_the_soulcoiler ===
 
 -- === ENTRY: vashnik_the_malignant ===
--- generated: 61e41792c0b2
+-- generated: acd6d1ac97cd
 NS.RegisterNamedMob("vashnik_the_malignant", {
     name = "Vashnik the Malignant",
     subtitle = "Snakeoid · Children of Ula'tek",
@@ -1357,7 +1353,6 @@ NS.RegisterNamedMob("vashnik_the_malignant", {
         { "Location", "Venomous Abyss" },
     },
     summary = [=[Vashnik the Malignant is a boss in the Venomous Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1283164,
@@ -1480,7 +1475,7 @@ NS.RegisterNamedMob("vashnik_the_malignant", {
 -- === END: vashnik_the_malignant ===
 
 -- === ENTRY: 258558 ===
--- generated: 403ef66a6728
+-- generated: 0fb81abb89ae
 NS.RegisterNamedMob(258558, {
     name = "Entombed Sentinels",
     subtitle = "Named Creature",
@@ -1491,7 +1486,6 @@ NS.RegisterNamedMob(258558, {
         { "Location", "Venomous Abyss" },
     },
     summary = [=[Entombed Sentinels is a boss in the Venomous Abyss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1296878,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 17281 ===
--- generated: 87a559f8d09e
+-- generated: 8926b7562590
 NS.RegisterNamedMob(17281, {
     name = "Bonechewer Ripper",
     subtitle = "Fel orc · Bonechewer clan",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(17281, {
     summary = [=[
         Bonechewer Ripper can be found in Hellfire Ramparts. They are the lowest form of class inside the Ramparts. They are frequently targeted by the Bleeding Hollow Scryer for Fel Infusion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -39,7 +38,7 @@ NS.RegisterNamedMob(17281, {
 -- === END: 17281 ===
 
 -- === ENTRY: 17306 ===
--- generated: befce01126ca
+-- generated: c259bf77b1bc
 NS.RegisterNamedMob(17306, {
     name = "Watchkeeper Gargolmar",
     subtitle = "Fel orc · Shattered Hand clan, Illidari",
@@ -56,7 +55,6 @@ NS.RegisterNamedMob(17306, {
     summary = [=[
         Watchkeeper Gargolmar is the first boss of the Hellfire Ramparts instance in Hellfire Citadel. He appears to be captain of the Ramparts defenses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Overpower",
@@ -151,7 +149,7 @@ NS.RegisterNamedMob(17306, {
 -- === END: 17306 ===
 
 -- === ENTRY: 17264 ===
--- generated: cfb569fcb0fe
+-- generated: 2f3062c8153b
 NS.RegisterNamedMob(17264, {
     name = "Bonechewer Ravener",
     subtitle = "Fel orc · Bonechewer clan",
@@ -167,7 +165,6 @@ NS.RegisterNamedMob(17264, {
     summary = [=[
         Bonechewer Raveners are fel orcs found in Hellfire Ramparts. They are rogue members of the Bonechewer Clan and are extremely dangerous to non-tank party members.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Kidney Shot",
@@ -180,7 +177,7 @@ NS.RegisterNamedMob(17264, {
 -- === END: 17264 ===
 
 -- === ENTRY: 17455 ===
--- generated: eddd3c414aa1
+-- generated: bd46d03b7e69
 NS.RegisterNamedMob(17455, {
     name = "Bonechewer Beastmaster",
     subtitle = "Fel orc · Bonechewer clan, Fel Horde",
@@ -197,7 +194,6 @@ NS.RegisterNamedMob(17455, {
     summary = [=[
         Bonechewer Beastmaster are fel orcs found in Hellfire Ramparts. The Beastmaster is a special mob who will summon a pack of worgs if he isn't killed fast enough.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Shout",
@@ -226,7 +222,7 @@ NS.RegisterNamedMob(17455, {
 -- === END: 17455 ===
 
 -- === ENTRY: 17259 ===
--- generated: c869e825908f
+-- generated: 020f82d08279
 NS.RegisterNamedMob(17259, {
     name = "Bonechewer Hungerer",
     subtitle = "Fel orc · Bonechewer clan, Fel Horde",
@@ -245,7 +241,6 @@ NS.RegisterNamedMob(17259, {
 
         They are worth 5 reputation with Thrallmar or Honor Hold, or 15 reputation on Heroic Mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14516,
@@ -483,7 +478,7 @@ NS.RegisterNamedMob(17540, {
 -- === END: 17540 ===
 
 -- === ENTRY: 17269 ===
--- generated: 012b9b16fc68
+-- generated: 3e7394a17065
 NS.RegisterNamedMob(17269, {
     name = "Bleeding Hollow Darkcaster",
     subtitle = "Fel orc · Bleeding Hollow, Fel Horde",
@@ -502,7 +497,6 @@ NS.RegisterNamedMob(17269, {
 
         They are worth 5 reputation with Thrallmar or Honor Hold, or 15 reputation on Heroic Mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31598,
@@ -535,7 +529,7 @@ NS.RegisterNamedMob(17269, {
 -- === END: 17269 ===
 
 -- === ENTRY: 17308 ===
--- generated: 257ec05c09f0
+-- generated: 87a393a10aa0
 NS.RegisterNamedMob(17308, {
     name = "Omor the Unscarred",
     subtitle = "Terrorguard · Illidari",
@@ -552,7 +546,6 @@ NS.RegisterNamedMob(17308, {
     summary = [=[
         Omor the Unscarred is the second or third boss of the Hellfire Ramparts wing of the Hellfire Citadel instance in Hellfire Peninsula. You can choose whether you wish to fight him before or after Vazruden and Nazan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Orbital Strike",
@@ -739,7 +732,7 @@ NS.RegisterNamedMob(17536, {
 -- === END: 17536 ===
 
 -- === ENTRY: 17270 ===
--- generated: 60f0bf4b118d
+-- generated: 85942914ada9
 NS.RegisterNamedMob(17270, {
     name = "Bleeding Hollow Archer",
     subtitle = "Fel orc · Bleeding Hollow clan",
@@ -754,7 +747,6 @@ NS.RegisterNamedMob(17270, {
         { "Status", "Killable" },
     },
     summary = [=[Bleeding Hollow Archers are Bleeding Hollow fel orcs found in Hellfire Ramparts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aimed Shot",
@@ -803,7 +795,7 @@ NS.RegisterNamedMob(17280, {
 -- === END: 17280 ===
 
 -- === ENTRY: 17517 ===
--- generated: 1eacbd7d5dd4
+-- generated: 6cd6ab16c40a
 NS.RegisterNamedMob(17517, {
     name = "Hellfire Sentry",
     subtitle = "Fel orc · Fel Horde",
@@ -819,7 +811,6 @@ NS.RegisterNamedMob(17517, {
     summary = [=[
         Hellfire Sentry can be found in Hellfire Ramparts. They are sentinels for the commanding leader Vazruden. When they are killed he will fly down to the platform.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Kidney Shot",
@@ -861,7 +852,7 @@ NS.RegisterNamedMob(17309, {
 -- === END: 17309 ===
 
 -- === ENTRY: 17271 ===
--- generated: f1f80d4f0e5f
+-- generated: cd4ea6dd5dd3
 NS.RegisterNamedMob(17271, {
     name = "Bonechewer Destroyer",
     subtitle = "Fel orc · Bonechewer clan, Fel Horde",
@@ -880,7 +871,6 @@ NS.RegisterNamedMob(17271, {
 
         They are worth 5 reputation with Thrallmar or Honor Hold, or 15 reputation on Heroic Mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16856,
@@ -920,7 +910,7 @@ NS.RegisterNamedMob(17271, {
 -- === END: 17271 ===
 
 -- === ENTRY: 17478 ===
--- generated: e895a896435b
+-- generated: dddb3d0571eb
 NS.RegisterNamedMob(17478, {
     name = "Bleeding Hollow Scryer",
     subtitle = "Fel orc",
@@ -935,7 +925,6 @@ NS.RegisterNamedMob(17478, {
     summary = [=[
         Bleeding Hollow Scryers are fel orcs found in Hellfire Ramparts. They are another type of warlock similar to the Bleeding Hollow Darkcaster.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fear",

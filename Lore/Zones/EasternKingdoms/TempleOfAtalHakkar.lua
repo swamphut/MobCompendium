@@ -25,7 +25,7 @@ NS.RegisterNamedMob(8317, {
 -- === END: 8317 ===
 
 -- === ENTRY: 5271 ===
--- generated: 6a72c6aafa82
+-- generated: 705ded9bcc3a
 NS.RegisterNamedMob(5271, {
     name = "Atal'ai Deathwalker",
     subtitle = "Jungle troll · Atal'ai tribe",
@@ -40,7 +40,6 @@ NS.RegisterNamedMob(5271, {
         { "Status", "Killable" },
     },
     summary = [=[Atal'ai Deathwalkers are jungle trolls found in the Temple of Atal'Hakkar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34259,
@@ -87,7 +86,7 @@ NS.RegisterNamedMob(5270, {
 -- === END: 5270 ===
 
 -- === ENTRY: 5273 ===
--- generated: 0e6a666855b8
+-- generated: 24bde38738ce
 NS.RegisterNamedMob(5273, {
     name = "Atal'ai High Priest",
     subtitle = "Jungle troll · Atal'ai",
@@ -102,7 +101,6 @@ NS.RegisterNamedMob(5273, {
         { "Status", "Killable" },
     },
     summary = [=[Atal'ai High Priests are jungle trolls found in the Temple of Atal'Hakkar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22883,
@@ -138,7 +136,7 @@ NS.RegisterNamedMob(5273, {
 -- === END: 5273 ===
 
 -- === ENTRY: 5261 ===
--- generated: 9012dca9fc6d
+-- generated: f82a2bf78418
 NS.RegisterNamedMob(5261, {
     name = "Enthralled Atal'ai",
     subtitle = "Jungle troll · Atal'ai tribe",
@@ -153,7 +151,6 @@ NS.RegisterNamedMob(5261, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Atal'ai are jungle trolls found in the Temple of Atal'Hakkar outside the instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12021,
@@ -191,7 +188,7 @@ NS.RegisterNamedMob(8324, {
 -- === END: 8324 ===
 
 -- === ENTRY: 5721 ===
--- generated: 32ab42fb76f5
+-- generated: 531cf773856d
 NS.RegisterNamedMob(5721, {
     name = "Dreamscythe",
     subtitle = "Green drake · Emerald Nightmare",
@@ -210,7 +207,6 @@ NS.RegisterNamedMob(5721, {
 
         Eranikus has four young but fit and eager drakes under his direct command: Dreamscythe, Weaver, Hazzas, and Morphaz - who commands a huge army of Nightmare dragonspawn and whelps. They had been sent by Ysera to watch over the ruined temple. While they were initially successful in keeping the Atal'ai in check, they soon fell prey to the corruption of the Emerald Nightmare, allowing for the green dragons' eventual capture by their troll enemies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12533,
@@ -252,7 +248,7 @@ NS.RegisterNamedMob(5721, {
 -- === END: 5721 ===
 
 -- === ENTRY: 46068 ===
--- generated: f5bb105b9825
+-- generated: df454288ac4f
 NS.RegisterNamedMob(46068, {
     name = "Corrupted Guardian",
     subtitle = "Green dragonspawn · Emerald Nightmare",
@@ -266,7 +262,6 @@ NS.RegisterNamedMob(46068, {
         { "Location", "Temple of Atal'Hakkar" },
     },
     summary = [=[Corrupted Guardians are green dragonspawn found in the Temple of Atal'Hakkar outside the instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poison Bolt",
@@ -283,7 +278,7 @@ NS.RegisterNamedMob(46068, {
 -- === END: 46068 ===
 
 -- === ENTRY: 5269 ===
--- generated: 9180b603dcf4
+-- generated: 4e448f245206
 NS.RegisterNamedMob(5269, {
     name = "Atal'ai Priest",
     subtitle = "Jungle troll · Atal'ai tribe",
@@ -298,7 +293,6 @@ NS.RegisterNamedMob(5269, {
         { "Status", "Killable" },
     },
     summary = [=[Atal'ai Priests are jungle trolls found in the Temple of Atal'Hakkar outside the instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11642,
@@ -317,7 +311,7 @@ NS.RegisterNamedMob(5269, {
 -- === END: 5269 ===
 
 -- === ENTRY: 5243 ===
--- generated: f060ed1d6545
+-- generated: aded5e383c2d
 NS.RegisterNamedMob(5243, {
     name = "Cursed Atal'ai",
     subtitle = "Jungle troll · Atal'ai",
@@ -332,7 +326,6 @@ NS.RegisterNamedMob(5243, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Atal'ai are jungle trolls found in the Temple of Atal'Hakkar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12020,
@@ -356,7 +349,7 @@ NS.RegisterNamedMob(5243, {
 -- === END: 5243 ===
 
 -- === ENTRY: 5277 ===
--- generated: 74f5b893fa46
+-- generated: 59e064aa3672
 NS.RegisterNamedMob(5277, {
     name = "Nightmare Scalebane",
     subtitle = "Green dragonspawn · Emerald Nightmare",
@@ -371,7 +364,6 @@ NS.RegisterNamedMob(5277, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Scalebanes are green dragonspawn found in Temple of Atal'Hakkar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3248,
@@ -385,7 +377,7 @@ NS.RegisterNamedMob(5277, {
 -- === END: 5277 ===
 
 -- === ENTRY: 5263 ===
--- generated: 46af21605fc0
+-- generated: 77b72a6aa5f8
 NS.RegisterNamedMob(5263, {
     name = "Mummified Atal'ai",
     subtitle = "Jungle troll · Atal'ai tribe",
@@ -400,7 +392,6 @@ NS.RegisterNamedMob(5263, {
         { "Status", "Killable" },
     },
     summary = [=[Mummified Atal'ai are jungle trolls found in the Temple of Atal'Hakkar outside the instance portal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16186,
@@ -414,7 +405,7 @@ NS.RegisterNamedMob(5263, {
 -- === END: 5263 ===
 
 -- === ENTRY: 5283 ===
--- generated: 62a2827bb3e3
+-- generated: bcbbd1dd2fb4
 NS.RegisterNamedMob(5283, {
     name = "Nightmare Wanderer",
     subtitle = "Dragonspawn · Emerald Nightmare",
@@ -429,7 +420,6 @@ NS.RegisterNamedMob(5283, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Wanderers are elite green dragonspawn found in the Temple of Atal'Hakkar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pierce Armor",
@@ -446,7 +436,7 @@ NS.RegisterNamedMob(5283, {
 -- === END: 5283 ===
 
 -- === ENTRY: 5291 ===
--- generated: f1a138afa3ba
+-- generated: 06d2f556ecb5
 NS.RegisterNamedMob(5291, {
     name = "Hakkari Frostwing",
     subtitle = "Wind serpent",
@@ -460,7 +450,6 @@ NS.RegisterNamedMob(5291, {
         { "Status", "Killable" },
     },
     summary = [=[Hakkari Frostwings are wind serpents found in the Temple of Atal'Hakkar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -484,7 +473,7 @@ NS.RegisterNamedMob(5291, {
 -- === END: 5291 ===
 
 -- === ENTRY: 5710 ===
--- generated: 1b25b63a6528
+-- generated: b2f3d324112d
 NS.RegisterNamedMob(5710, {
     name = "Jammal'an the Prophet",
     subtitle = "Jungle troll · Atal'ai, Hakkari",
@@ -506,7 +495,6 @@ NS.RegisterNamedMob(5710, {
 
         Both the Atal'ai Exile and Itharius have asked for his head.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Healing Wave",
@@ -613,7 +601,7 @@ NS.RegisterNamedMob(5710, {
 -- === END: 5710 ===
 
 -- === ENTRY: 8336 ===
--- generated: e372909683ab
+-- generated: 15600e52fcfb
 NS.RegisterNamedMob(8336, {
     name = "Hakkari Sapper",
     subtitle = "Wind serpent",
@@ -627,7 +615,6 @@ NS.RegisterNamedMob(8336, {
         { "Status", "Killable" },
     },
     summary = [=[Hakkari Sappers are wind serpents found in the Temple of Atal'Hakkar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11981,
@@ -668,7 +655,7 @@ NS.RegisterNamedMob(8319, {
 -- === END: 8319 ===
 
 -- === ENTRY: 5711 ===
--- generated: 07558964dd18
+-- generated: 32b9d4b19978
 NS.RegisterNamedMob(5711, {
     name = "Ogom the Wretched",
     subtitle = "Jungle troll",
@@ -686,7 +673,6 @@ NS.RegisterNamedMob(5711, {
 
         Ogom assists Jammal'an the Prophet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Weakness",
@@ -709,7 +695,7 @@ NS.RegisterNamedMob(5711, {
 -- === END: 5711 ===
 
 -- === ENTRY: 5709 ===
--- generated: 647775ca7e00
+-- generated: 5ffe17976c73
 NS.RegisterNamedMob(5709, {
     name = "Shade of Eranikus",
     subtitle = "Shade",
@@ -727,7 +713,6 @@ NS.RegisterNamedMob(5709, {
 
         According to Archmage Khadgar's book written after the reawakening of the Dragon Isles, the shade created by Eranikus remains within the sunken Temple of Atal'Hakkar to this day and is best avoided by those unprepared to face the might of a green dragon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Deep Slumber",
@@ -790,7 +775,7 @@ NS.RegisterNamedMob(5709, {
 -- === END: 5709 ===
 
 -- === ENTRY: 8443 ===
--- generated: 3478fc3da2b3
+-- generated: 9d86883fd664
 NS.RegisterNamedMob(8443, {
     name = "Avatar of Hakkar",
     subtitle = "Skeletal wind serpent",
@@ -810,7 +795,6 @@ NS.RegisterNamedMob(8443, {
 
         Legend state that there is an egg that is the only item that can contain the essence of Hakkar and prevent him from rising again. The stories say that the location of the egg is somewhere near the Hinterlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12888,
@@ -893,7 +877,7 @@ NS.RegisterNamedMob(8443, {
 -- === END: 8443 ===
 
 -- === ENTRY: 5722 ===
--- generated: ff8c1a36b6c1
+-- generated: a86a39bbc989
 NS.RegisterNamedMob(5722, {
     name = "Hazzas",
     subtitle = "Green drake · Emerald Nightmare",
@@ -910,7 +894,6 @@ NS.RegisterNamedMob(5722, {
     summary = [=[
         Hazzas is a young green drake and member of the Wardens of the Dream found in the Temple of Atal'Hakkar. He appears in the central chamber when Jammal'an the Prophet is defeated. Eranikus has 4 young, but fit and eager drakes under his direct command: Dreamscythe, Weaver, Hazzas, and Morphaz - who themselves command a huge army of Nightmare dragonspawn and whelps. They had been sent by Ysera to watch over the ruined temple. While they were initially successful in keeping the Atal'ai in check, they soon fell prey to the corruption of the Emerald Nightmare, allowing for the green dragons' eventual capture by their troll enemies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acid Breath",
@@ -933,7 +916,7 @@ NS.RegisterNamedMob(5722, {
 -- === END: 5722 ===
 
 -- === ENTRY: 5280 ===
--- generated: 4a0197ff7f51
+-- generated: 2eaf3e06886b
 NS.RegisterNamedMob(5280, {
     name = "Nightmare Wyrmkin",
     subtitle = "Green dragonspawn · Emerald Nightmare",
@@ -948,7 +931,6 @@ NS.RegisterNamedMob(5280, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Wyrmkin are green dragonspawn found in the Temple of Atal'Hakkar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15653,
@@ -969,7 +951,7 @@ NS.RegisterNamedMob(5280, {
 -- === END: 5280 ===
 
 -- === ENTRY: 5719 ===
--- generated: 1295274142c8
+-- generated: 8b2071b96322
 NS.RegisterNamedMob(5719, {
     name = "Morphaz",
     subtitle = "Green drake · Emerald Nightmare",
@@ -988,7 +970,6 @@ NS.RegisterNamedMob(5719, {
 
         Years ago, Morphaz overwhelmed Archmage Xylem in a bold ambush and consumed a whole apprentice. While Xylem was not overly concerned with the loss of the apprentice, this particular one was carrying an arcane shard of unsurpassed size and quality that he wishes retrieved.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12533,
@@ -1038,7 +1019,7 @@ NS.RegisterNamedMob(5719, {
 -- === END: 5719 ===
 
 -- === ENTRY: 5720 ===
--- generated: 7d688446e2a6
+-- generated: a5ecc9741de4
 NS.RegisterNamedMob(5720, {
     name = "Weaver",
     subtitle = "Green drake · Emerald Nightmare",
@@ -1055,7 +1036,6 @@ NS.RegisterNamedMob(5720, {
     summary = [=[
         Weaver is a young green drake and member of the Wardens of the Dream found in the Temple of Atal'Hakkar. He appears in the central chamber when Jammal'an the Prophet is defeated. Eranikus has four young but fit and eager drakes under his direct command: Dreamscythe, Weaver, Hazzas, and Morphaz - who command a huge army of Nightmare dragonspawn and whelps. They had been sent by Ysera to watch over the ruined temple. While they were initially successful in keeping the Atal'ai in check, they soon fell prey to the corruption of the Emerald Nightmare, allowing for the green dragons' eventual capture by their troll enemies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acid Breath",

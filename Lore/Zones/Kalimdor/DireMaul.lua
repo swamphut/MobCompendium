@@ -135,7 +135,7 @@ NS.RegisterNamedMob(14324, {
 -- === END: 14324 ===
 
 -- === ENTRY: 11492 ===
--- generated: d2ce115699e9
+-- generated: aedccd4ef8fa
 NS.RegisterNamedMob(11492, {
     name = "Alzzin the Wildshaper",
     subtitle = "Satyr · Wildspawn, Burning Legion",
@@ -154,7 +154,6 @@ NS.RegisterNamedMob(11492, {
 
         The Felvine Shard is located behind him. It is not required to have the quest Shards of the Felvine to pick up the shards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Come Minions!",
@@ -233,7 +232,7 @@ NS.RegisterNamedMob(11492, {
 -- === END: 11492 ===
 
 -- === ENTRY: 16098 ===
--- generated: f9f5529006cc
+-- generated: 1a597b4a6a77
 NS.RegisterNamedMob(16098, {
     name = "Empyrean",
     subtitle = "Hippogryph",
@@ -249,7 +248,6 @@ NS.RegisterNamedMob(16098, {
     summary = [=[
         Empyrean was the hippogryph of Isalien, a member of the mercenary-company Veiled Blade. When fighting her, she will eventually summon Empyrean to assist her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -274,7 +272,7 @@ NS.RegisterNamedMob(16098, {
 -- === END: 16098 ===
 
 -- === ENTRY: 11480 ===
--- generated: 3fe167461eb3
+-- generated: 7c2cd41c4843
 NS.RegisterNamedMob(11480, {
     name = "Arcane Aberration",
     subtitle = "Arcane elemental",
@@ -288,7 +286,6 @@ NS.RegisterNamedMob(11480, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Aberrations are arcane elementals in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15979,
@@ -336,7 +333,7 @@ NS.RegisterNamedMob(11472, {
 -- === END: 11472 ===
 
 -- === ENTRY: 13160 ===
--- generated: 7b1633564265
+-- generated: 01a5e3072542
 NS.RegisterNamedMob(13160, {
     name = "Carrion Swarmer",
     subtitle = "Named Creature",
@@ -348,7 +345,6 @@ NS.RegisterNamedMob(13160, {
         { "Status", "Killable" },
     },
     summary = [=[Carrion Swarmers are beetles, scorpids, and spiders found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13160,
@@ -364,7 +360,7 @@ NS.RegisterNamedMob(13160, {
 -- === END: 13160 ===
 
 -- === ENTRY: 11471 ===
--- generated: 3c7856b7f7bd
+-- generated: bd7790b7581e
 NS.RegisterNamedMob(11471, {
     name = "Eldreth Apparition",
     subtitle = "Wraith · Shen'dralar",
@@ -381,7 +377,6 @@ NS.RegisterNamedMob(11471, {
     summary = [=[
         Eldreth Apparitions are some of the former Shen'dralar population that now are undead wraiths floating inside the Dire Maul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22744,
@@ -420,7 +415,7 @@ NS.RegisterNamedMob(11471, {
 -- === END: 11471 ===
 
 -- === ENTRY: 14399 ===
--- generated: 5db0c7ac84d8
+-- generated: f472b36decfb
 NS.RegisterNamedMob(14399, {
     name = "Arcane Torrent",
     subtitle = "Air elemental",
@@ -433,7 +428,6 @@ NS.RegisterNamedMob(14399, {
         { "Location", "Prison of Immol'thar, Dire Maul" },
     },
     summary = [=[Arcane Torrent are found in the Prison of Immol'thar accompanied by Arcane Feedbacks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22945,
@@ -484,7 +478,7 @@ NS.RegisterNamedMob(11460, {
 -- === END: 11460 ===
 
 -- === ENTRY: 14398 ===
--- generated: 554252bfc34e
+-- generated: 74cb7e309bb0
 NS.RegisterNamedMob(14398, {
     name = "Eldreth Darter",
     subtitle = "Faerie Dragon",
@@ -499,7 +493,6 @@ NS.RegisterNamedMob(14398, {
     summary = [=[
         Eldreth Darters are faerie dragons located in Dire Maul. They are a fairly reliable source for Small Flame Sac.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14033,
@@ -598,7 +591,7 @@ NS.RegisterNamedMob(13285, {
 -- === END: 13285 ===
 
 -- === ENTRY: 14396 ===
--- generated: 3937f025d530
+-- generated: 7ad2ab3e79fe
 NS.RegisterNamedMob(14396, {
     name = "Eye of Immol'thar",
     subtitle = "Eye of Kilrogg",
@@ -611,7 +604,6 @@ NS.RegisterNamedMob(14396, {
         { "Location", "Dire Maul" },
     },
     summary = [=[Eye of Immol'thar can be found in the Prison of Immol'thar in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gaze of Immol'thar",
@@ -663,7 +655,7 @@ NS.RegisterNamedMob(11470, {
 -- === END: 11470 ===
 
 -- === ENTRY: 11473 ===
--- generated: a3fb7d3b742d
+-- generated: 12cf44e86c66
 NS.RegisterNamedMob(11473, {
     name = "Eldreth Spectre",
     subtitle = "Wraith · Shen'dralar",
@@ -680,7 +672,6 @@ NS.RegisterNamedMob(11473, {
     summary = [=[
         Eldreth Spectres are some of the former Shen'dralar population that now are undead wraiths floating inside the instance Dire Maul. In the past, they would stealth. Warlocks could cast a Detect Invisibility buff on party members, removing the element of surprise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7154,
@@ -711,7 +702,7 @@ NS.RegisterNamedMob(11473, {
 -- === END: 11473 ===
 
 -- === ENTRY: 11448 ===
--- generated: 55e75629ae80
+-- generated: 1e26860ab443
 NS.RegisterNamedMob(11448, {
     name = "Gordok Warlock",
     subtitle = "Ogre mage · Gordok",
@@ -726,7 +717,6 @@ NS.RegisterNamedMob(11448, {
         { "Status", "Killable" },
     },
     summary = [=[Gordok Warlocks are ogre mages residing in Dire Maul north.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8994,
@@ -771,7 +761,7 @@ NS.RegisterNamedMob(11448, {
 -- === END: 11448 ===
 
 -- === ENTRY: 13280 ===
--- generated: 7999f0099194
+-- generated: 5d7c29cd1152
 NS.RegisterNamedMob(13280, {
     name = "Hydrospawn",
     subtitle = "Water elemental",
@@ -787,7 +777,6 @@ NS.RegisterNamedMob(13280, {
     summary = [=[
         Hydrospawn is an elite water elemental mini-boss in the Shrine of Eldretharr within the Warpwood Quarter of Dire Maul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22419,
@@ -837,7 +826,7 @@ NS.RegisterNamedMob(13280, {
 -- === END: 13280 ===
 
 -- === ENTRY: 13036 ===
--- generated: b1490e1f0f07
+-- generated: 81c6f7886efe
 NS.RegisterNamedMob(13036, {
     name = "Gordok Hound",
     subtitle = "Hyena · Gordok",
@@ -852,7 +841,6 @@ NS.RegisterNamedMob(13036, {
         { "Status", "Killable" },
     },
     summary = [=[Gordok Hounds are hyenas found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -871,7 +859,7 @@ NS.RegisterNamedMob(13036, {
 -- === END: 13036 ===
 
 -- === ENTRY: 13197 ===
--- generated: a178f99c58c7
+-- generated: d51354c15065
 NS.RegisterNamedMob(13197, {
     name = "Fel Lash",
     subtitle = "Lasher",
@@ -889,7 +877,6 @@ NS.RegisterNamedMob(13197, {
 
         They patrol around Dire Maul in a group with the smaller Whip Lashers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15230,
@@ -949,7 +936,7 @@ NS.RegisterNamedMob(11446, {
 -- === END: 11446 ===
 
 -- === ENTRY: 11466 ===
--- generated: 0dd7e2aeb51f
+-- generated: 2634ada0e851
 NS.RegisterNamedMob(11466, {
     name = "Highborne Summoner",
     subtitle = "Night elf · Shen'dralar",
@@ -965,7 +952,6 @@ NS.RegisterNamedMob(11466, {
     summary = [=[
         Highborne Summoners are Shen'dralar night elves maintaining the prison of Immol'thar which allow the Shen'dralar to siphon its energies. This prison is upheld via five pylons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13341,
@@ -993,7 +979,7 @@ NS.RegisterNamedMob(11466, {
 -- === END: 11466 ===
 
 -- === ENTRY: 14321 ===
--- generated: a48536dd32d1
+-- generated: 00b2ee12d96d
 NS.RegisterNamedMob(14321, {
     name = "Guard Fengus",
     subtitle = "Ogre · Gordunni clan",
@@ -1012,7 +998,6 @@ NS.RegisterNamedMob(14321, {
 
         He patrols around Fengus's Chest which contains the Gordok Courtyard Key. If you gain the King of the Gordok buff from completing the Tribute Run, he will become friendly and offer the buff Fengus' Ferocity "Attack power increased by 200." for 2 hours. This buff does not function above level 30.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shield Bash",
@@ -1051,7 +1036,7 @@ NS.RegisterNamedMob(14321, {
 -- === END: 14321 ===
 
 -- === ENTRY: 14351 ===
--- generated: 3e081ff44acf
+-- generated: dd9cb31c28b9
 NS.RegisterNamedMob(14351, {
     name = "Gordok Bushwacker",
     subtitle = "Ogre · Gordok",
@@ -1067,7 +1052,6 @@ NS.RegisterNamedMob(14351, {
     summary = [=[
         The Gordok Bushwacker is an ogre that appears after the Ogre Tannin Basket in the Halls of Destruction in Dire Maul is opened. He runs down the ramp to the basket and if not immediately aggro'd, he will run over the platform a few times erratically before assuming a calm pacing near the ramp up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1110,7 +1094,7 @@ NS.RegisterNamedMob(14351, {
 -- === END: 14351 ===
 
 -- === ENTRY: 11496 ===
--- generated: 6730c184026d
+-- generated: e0ea1e5ff1b2
 NS.RegisterNamedMob(11496, {
     name = "Immol'thar",
     subtitle = "Void terror",
@@ -1126,7 +1110,6 @@ NS.RegisterNamedMob(11496, {
     summary = [=[
         Immol'thar is an elite void terror found in the Capital Gardens of Dire Maul. All five of the pylons in Dire Maul West must be cleared before Immol'thar can be fought.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eye of Immol'thar",
@@ -1240,7 +1223,7 @@ NS.RegisterNamedMob(11496, {
 -- === END: 11496 ===
 
 -- === ENTRY: 16097 ===
--- generated: bcb460856cfa
+-- generated: 4b4c8971a59d
 NS.RegisterNamedMob(16097, {
     name = "Isalien",
     subtitle = "Night elf",
@@ -1260,7 +1243,6 @@ NS.RegisterNamedMob(16097, {
 
         She was a good friend of Falrin Treeshaper.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14443,
@@ -1352,7 +1334,7 @@ NS.RegisterNamedMob(16097, {
 -- === END: 16097 ===
 
 -- === ENTRY: 11441 ===
--- generated: 78afcc0208dd
+-- generated: 544a80282519
 NS.RegisterNamedMob(11441, {
     name = "Gordok Brute",
     subtitle = "Ogre · Gordok",
@@ -1369,7 +1351,6 @@ NS.RegisterNamedMob(11441, {
     summary = [=[
         Gordok Brutes are ogres residing in Dire Maul north. They are often found with packs of Gordok Hounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -1418,7 +1399,7 @@ NS.RegisterNamedMob(11441, {
 -- === END: 11441 ===
 
 -- === ENTRY: 14308 ===
--- generated: 5b4c6874fbc1
+-- generated: 80c3b20330c5
 NS.RegisterNamedMob(14308, {
     name = "Ferra",
     subtitle = "Plagued bear",
@@ -1432,7 +1413,6 @@ NS.RegisterNamedMob(14308, {
         { "Status", "Killable" },
     },
     summary = [=[Ferra is a brown plagued bear, faithful pet of Illyanna Ravenoak, in Dire Maul West.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge",
@@ -1456,7 +1436,7 @@ NS.RegisterNamedMob(14308, {
 -- === END: 14308 ===
 
 -- === ENTRY: 11501 ===
--- generated: 111487a911bf
+-- generated: 61ed5c4ae5e3
 NS.RegisterNamedMob(11501, {
     name = "King Gordok",
     subtitle = "Ogre · Gordunni clan (Gordok)",
@@ -1475,7 +1455,6 @@ NS.RegisterNamedMob(11501, {
 
         The title of the king of the Gordunni ogres, residing inside Dire Maul. To become king, you'll have to kill the king that's ruling over the ogres at that point, whoever it is. The Gordoks will respect you through that, and will shower you with gifts. The only disadvantage of being King Gordok is that you can never leave Dire Maul — the ogres will appoint another when you stroll away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22886,
@@ -1567,7 +1546,7 @@ NS.RegisterNamedMob(11501, {
 -- === END: 11501 ===
 
 -- === ENTRY: 11444 ===
--- generated: 090cf56fa42e
+-- generated: f22014dcf2a5
 NS.RegisterNamedMob(11444, {
     name = "Gordok Mage-Lord",
     subtitle = "Ogre mage · Gordok",
@@ -1582,7 +1561,6 @@ NS.RegisterNamedMob(11444, {
         { "Status", "Killable" },
     },
     summary = [=[Gordok Mage-Lords are ogre mages residing in Dire Maul north.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16170,
@@ -1626,7 +1604,7 @@ NS.RegisterNamedMob(11444, {
 -- === END: 11444 ===
 
 -- === ENTRY: 11445 ===
--- generated: 013d3eb9a207
+-- generated: 0877aa1f1eb5
 NS.RegisterNamedMob(11445, {
     name = "Gordok Captain",
     subtitle = "Ogre · Gordok (Gordunni clan)",
@@ -1641,7 +1619,6 @@ NS.RegisterNamedMob(11445, {
         { "Status", "Killable" },
     },
     summary = [=[Gordok Captains are ogre captains of the Gordunni clan residing in northern Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22574,
@@ -1686,7 +1663,7 @@ NS.RegisterNamedMob(11445, {
 -- === END: 11445 ===
 
 -- === ENTRY: 52761 ===
--- generated: 95908b397821
+-- generated: a8784f1d9f19
 NS.RegisterNamedMob(52761, {
     name = "Gordok Reaver",
     subtitle = "Ogre · Gordok",
@@ -1701,7 +1678,6 @@ NS.RegisterNamedMob(52761, {
         { "Location", "Dire Maul" },
     },
     summary = [=[Gordok Reavers are ogres located in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1735,7 +1711,7 @@ NS.RegisterNamedMob(52761, {
 -- === END: 52761 ===
 
 -- === ENTRY: 14506 ===
--- generated: 8484ebb7decf
+-- generated: aa49ff664996
 NS.RegisterNamedMob(14506, {
     name = "Lord Hel'nurath (tactics)",
     subtitle = "Nathrezim · Burning Legion",
@@ -1752,7 +1728,6 @@ NS.RegisterNamedMob(14506, {
     summary = [=[
         Lord Hel'nurath is a rare elite demon who appears in the Prison of Immol'thar in the Capital Gardens of Dire Maul. He can only be summoned by warlocks with the ritual implements obtained in the Dreadsteed of Xoroth (quest) quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18670,
@@ -1795,7 +1770,7 @@ NS.RegisterNamedMob(14506, {
 -- === END: 14506 ===
 
 -- === ENTRY: 11458 ===
--- generated: fd314f7d7174
+-- generated: e72a42435ea4
 NS.RegisterNamedMob(11458, {
     name = "Petrified Treant",
     subtitle = "Treant",
@@ -1809,7 +1784,6 @@ NS.RegisterNamedMob(11458, {
         { "Status", "Killable" },
     },
     summary = [=[Petrified Treants are treants found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78530,
@@ -1827,7 +1801,7 @@ NS.RegisterNamedMob(11458, {
 -- === END: 11458 ===
 
 -- === ENTRY: 11488 ===
--- generated: a18f69099b57
+-- generated: 2dd5c4b8f776
 NS.RegisterNamedMob(11488, {
     name = "Illyanna Ravenoak",
     subtitle = "Night elf · Shen'dralar",
@@ -1846,7 +1820,6 @@ NS.RegisterNamedMob(11488, {
 
         She is accompanied by her loyal companion, her pet bear Ferra. Either of them are a fierce opponent on their own.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ferra",
@@ -1892,7 +1865,7 @@ NS.RegisterNamedMob(11488, {
 -- === END: 11488 ===
 
 -- === ENTRY: 14327 ===
--- generated: 9c4a8011a1cd
+-- generated: d7891741cfc5
 NS.RegisterNamedMob(14327, {
     name = "Lethtendris",
     subtitle = "Blood elf",
@@ -1910,7 +1883,6 @@ NS.RegisterNamedMob(14327, {
 
         She has created Lethtendris' Web, a device that slowly absorbs the corrupted energies of the dungeon for her own purposes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22709,
@@ -2034,7 +2006,7 @@ NS.RegisterNamedMob(11476, {
 -- === END: 11476 ===
 
 -- === ENTRY: 14322 ===
--- generated: 1e668d8cd6d0
+-- generated: 60f44c43327d
 NS.RegisterNamedMob(14322, {
     name = "Stomper Kreeg",
     subtitle = "Ogre · Gordunni clan",
@@ -2053,7 +2025,6 @@ NS.RegisterNamedMob(14322, {
 
         If he is still alive when King Gordok dies, he will sell drinks and offer a quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Booze Spit",
@@ -2117,7 +2088,7 @@ NS.RegisterNamedMob(14322, {
 -- === END: 14322 ===
 
 -- === ENTRY: 14326 ===
--- generated: bbc44427c79a
+-- generated: eedc0f93f853
 NS.RegisterNamedMob(14326, {
     name = "Guard Mol'dar",
     subtitle = "Ogre · Gordunni clan",
@@ -2136,7 +2107,6 @@ NS.RegisterNamedMob(14326, {
 
         If you gain the King of the Gordok buff from completing the Tribute Run, he will become friendly and offer the buff Mol'dar's Moxie: "Overall Stamina increased by 15%." for 2 hours. The buff does not function above level 30.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -2182,7 +2152,7 @@ NS.RegisterNamedMob(14326, {
 -- === END: 14326 ===
 
 -- === ENTRY: 14303 ===
--- generated: 272cd238b3b2
+-- generated: fe67300762bd
 NS.RegisterNamedMob(14303, {
     name = "Petrified Guardian",
     subtitle = "Treant",
@@ -2196,7 +2166,6 @@ NS.RegisterNamedMob(14303, {
         { "Status", "Killable" },
     },
     summary = [=[Petrified Guardians are treants found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22695,
@@ -2215,7 +2184,7 @@ NS.RegisterNamedMob(14303, {
 -- === END: 14303 ===
 
 -- === ENTRY: 14325 ===
--- generated: 6607ea29f1e1
+-- generated: 6d375a53a304
 NS.RegisterNamedMob(14325, {
     name = "Captain Kromcrush",
     subtitle = "Ogre · Gordunni clan",
@@ -2234,7 +2203,6 @@ NS.RegisterNamedMob(14325, {
 
         He is captain of King Gordok's elite forces of ogres and commands the fearsome guards that roam the ruins. He can be tricked by a party member wearing the Gordok Ogre Suit and talking to him; this will cause him to leave his post and allow the party to bypass him on their way to King Gordok.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frightening Shout",
@@ -2333,7 +2301,7 @@ NS.RegisterNamedMob(14325, {
 -- === END: 14325 ===
 
 -- === ENTRY: 11487 ===
--- generated: 2e7357da801c
+-- generated: 1190c38cc576
 NS.RegisterNamedMob(11487, {
     name = "Magister Kalendris",
     subtitle = "Night elf · Shen'dralar",
@@ -2348,7 +2316,6 @@ NS.RegisterNamedMob(11487, {
         { "Status", "Killable" },
     },
     summary = [=[Magister Kalendris is an elite night elf ghost mini-boss found in the Capital Gardens of Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowform",
@@ -2395,7 +2362,7 @@ NS.RegisterNamedMob(11487, {
 -- === END: 11487 ===
 
 -- === ENTRY: 14389 ===
--- generated: b54b5b01964d
+-- generated: 36fa082f8bbc
 NS.RegisterNamedMob(14389, {
     name = "Netherwalker",
     subtitle = "Voidwalker",
@@ -2410,7 +2377,6 @@ NS.RegisterNamedMob(14389, {
     summary = [=[
         Netherwalker are voidwalkers residing in Dire Maul north. They are summoned by Wandering Eye of Kilrogg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22878,
@@ -2444,7 +2410,7 @@ NS.RegisterNamedMob(14361, {
 -- === END: 14361 ===
 
 -- === ENTRY: 14354 ===
--- generated: 3e77800d8ba8
+-- generated: 865791d532c7
 NS.RegisterNamedMob(14354, {
     name = "Pusillin",
     subtitle = "Imp",
@@ -2461,7 +2427,6 @@ NS.RegisterNamedMob(14354, {
 
         His initial location is near the main entrance to the instance. Talk to him, and he skips away. When he stops, talk to him again. After repeating this process three more times he becomes hostile and summons four non-elites, who do fire damage. Note: You'll see Pusillin at this moment growing immense and gain a buff called "Spirit of Runn Tum". Casters trying to solo him for the key, beware, it will reflect most of your spells back at you. It is advised to kill him with either a wand or AoE effects.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17145,
@@ -2529,7 +2494,7 @@ NS.RegisterNamedMob(14354, {
 -- === END: 14354 ===
 
 -- === ENTRY: 14349 ===
--- generated: 28b78e68525d
+-- generated: 5eb2dba89d01
 NS.RegisterNamedMob(14349, {
     name = "Pimgib",
     subtitle = "Imp",
@@ -2547,7 +2512,6 @@ NS.RegisterNamedMob(14349, {
 
         Note that the name Pimgib is an anagram of Bigimp, a reasonable description of Pimgib.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15744,
@@ -2635,7 +2599,7 @@ NS.RegisterNamedMob(11484, {
 -- === END: 11484 ===
 
 -- === ENTRY: 14397 ===
--- generated: 607b07a4e8cd
+-- generated: f8b66999de1f
 NS.RegisterNamedMob(14397, {
     name = "Mana Burst",
     subtitle = "Arcane elemental",
@@ -2648,7 +2612,6 @@ NS.RegisterNamedMob(14397, {
         { "Location", "Dire Maul" },
     },
     summary = [=[Mana Bursts are arcane elementals found in Dire Maul. They are summoned by Residual Monstrosity.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22938,
@@ -2662,7 +2625,7 @@ NS.RegisterNamedMob(14397, {
 -- === END: 14397 ===
 
 -- === ENTRY: 11483 ===
--- generated: f9f4e1e9634a
+-- generated: 579d06e15e56
 NS.RegisterNamedMob(11483, {
     name = "Mana Remnant",
     subtitle = "Arcane elemental",
@@ -2675,7 +2638,6 @@ NS.RegisterNamedMob(11483, {
         { "Location", "Prison of Immol'thar, Dire Maul" },
     },
     summary = [=[Mana Remnants are arcane elementals found near the Prison of Immol'thar in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14514,
@@ -2702,7 +2664,7 @@ NS.RegisterNamedMob(11483, {
 -- === END: 11483 ===
 
 -- === ENTRY: 11457 ===
--- generated: 7b10616390fe
+-- generated: b37f2911659f
 NS.RegisterNamedMob(11457, {
     name = "Wildspawn Hellcaller",
     subtitle = "Satyr · Wildspawn",
@@ -2717,7 +2679,6 @@ NS.RegisterNamedMob(11457, {
         { "Status", "Killable" },
     },
     summary = [=[Wildspawn Hellcallers are satyrs found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15228,
@@ -2745,7 +2706,7 @@ NS.RegisterNamedMob(11457, {
 -- === END: 11457 ===
 
 -- === ENTRY: 11462 ===
--- generated: 056081e3e7ca
+-- generated: 4b16efabd4df
 NS.RegisterNamedMob(11462, {
     name = "Warpwood Treant",
     subtitle = "Treant",
@@ -2759,7 +2720,6 @@ NS.RegisterNamedMob(11462, {
         { "Status", "Killable" },
     },
     summary = [=[Warpwood Treants are treants found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11428,
@@ -2791,7 +2751,7 @@ NS.RegisterNamedMob(11462, {
 -- === END: 11462 ===
 
 -- === ENTRY: 14323 ===
--- generated: ab63e48599e0
+-- generated: 531f35041e86
 NS.RegisterNamedMob(14323, {
     name = "Guard Slip'kik",
     subtitle = "Ogre · Gordunni clan",
@@ -2812,7 +2772,6 @@ NS.RegisterNamedMob(14323, {
 
         Slip'kik is still inside the ice block after you become King — amusingly, this does not prevent him from talking to you or buffing you.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -2854,7 +2813,7 @@ NS.RegisterNamedMob(14323, {
 -- === END: 14323 ===
 
 -- === ENTRY: 11490 ===
--- generated: fac5afc46a6c
+-- generated: 5c90e78e34e9
 NS.RegisterNamedMob(11490, {
     name = "Zevrim Thornhoof",
     subtitle = "Satyr · Wildspawn",
@@ -2872,7 +2831,6 @@ NS.RegisterNamedMob(11490, {
 
         He sacrifices people on the altar next to him. He has Old Ironbark in his grasp, and Ironbark can't do a thing while Zevrim is still alive. When players kill Thornhoof, Ironbark is able to open the door to Alzzin the Wildshaper. Over the years he used his victims' energies (gained from his sacrificial rituals) to whip the water elemental, Hydrospawn, into unbridled fury, little by little bending its will to his command.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22478,
@@ -2930,7 +2888,7 @@ NS.RegisterNamedMob(13022, {
 -- === END: 13022 ===
 
 -- === ENTRY: 13276 ===
--- generated: 07a04939364d
+-- generated: 7c7ce3ed1725
 NS.RegisterNamedMob(13276, {
     name = "Wildspawn Imp",
     subtitle = "Imp",
@@ -2943,7 +2901,6 @@ NS.RegisterNamedMob(13276, {
         { "Location", "Dire Maul East" },
     },
     summary = [=[Wildspawn Imp are imps residing in Dire Maul East.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13340,
@@ -2957,7 +2914,7 @@ NS.RegisterNamedMob(13276, {
 -- === END: 13276 ===
 
 -- === ENTRY: 11467 ===
--- generated: 0d1d037f686d
+-- generated: 10598c295a1d
 NS.RegisterNamedMob(11467, {
     name = "Tsu'zee",
     subtitle = "Night elf · Shen'dralar",
@@ -2972,7 +2929,6 @@ NS.RegisterNamedMob(11467, {
         { "Status", "Killable" },
     },
     summary = [=[Tsu'zee is an elite rare mob ghost found in Dire Maul West.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15657,
@@ -3028,7 +2984,7 @@ NS.RegisterNamedMob(14386, {
 -- === END: 14386 ===
 
 -- === ENTRY: 13021 ===
--- generated: 178432683232
+-- generated: 641c9d8efd70
 NS.RegisterNamedMob(13021, {
     name = "Warpwood Crusher",
     subtitle = "Corrupted ancient",
@@ -3042,7 +2998,6 @@ NS.RegisterNamedMob(13021, {
         { "Status", "Killable" },
     },
     summary = [=[Warpwood Crusher is an ancient protector found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22426,
@@ -3067,7 +3022,7 @@ NS.RegisterNamedMob(13021, {
 -- === END: 13021 ===
 
 -- === ENTRY: 11489 ===
--- generated: 1154364bd08d
+-- generated: d1a638640e52
 NS.RegisterNamedMob(11489, {
     name = "Tendris Warpwood",
     subtitle = "Corrupted ancient",
@@ -3083,7 +3038,6 @@ NS.RegisterNamedMob(11489, {
     summary = [=[
         Tendris Warpwood is an elite corrupted ancient that resides in the Capital Gardens of Dire Maul. He is holding prisoner an Ancient Equine Spirit that can only be released with his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Intruder Alert!",
@@ -3136,7 +3090,7 @@ NS.RegisterNamedMob(11489, {
 -- === END: 11489 ===
 
 -- === ENTRY: 11461 ===
--- generated: 7b1d1723f3b5
+-- generated: c39e14de99f8
 NS.RegisterNamedMob(11461, {
     name = "Warpwood Guardian",
     subtitle = "Treant",
@@ -3150,7 +3104,6 @@ NS.RegisterNamedMob(11461, {
         { "Status", "Killable" },
     },
     summary = [=[Warpwood Guardians are treants found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16172,
@@ -3178,7 +3131,7 @@ NS.RegisterNamedMob(11461, {
 -- === END: 11461 ===
 
 -- === ENTRY: 11451 ===
--- generated: cecfb71f3c43
+-- generated: bfc65f835d25
 NS.RegisterNamedMob(11451, {
     name = "Wildspawn Satyr",
     subtitle = "Satyr · Wildspawn",
@@ -3195,7 +3148,6 @@ NS.RegisterNamedMob(11451, {
     summary = [=[
         Wildspawn Satyr are satyrs located in Dire Maul. Their attacks are standard warrior abilities. They drop nothing of note, except Satyr Blood which is a quest objective for The Prison's Bindings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Shout",
@@ -3220,7 +3172,7 @@ NS.RegisterNamedMob(11451, {
 -- === END: 11451 ===
 
 -- === ENTRY: 11486 ===
--- generated: b67d23518994
+-- generated: 858b77744f8a
 NS.RegisterNamedMob(11486, {
     name = "Prince Tortheldrin",
     subtitle = "Night elf · Shen'dralar",
@@ -3237,7 +3189,6 @@ NS.RegisterNamedMob(11486, {
     summary = [=[
         Prince Tortheldrin ( ) is an elite night elf found in the Capital Gardens of Dire Maul. He is initially friendly, but turns hostile upon the death of Immol'thar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dual Wield",
@@ -3319,7 +3270,7 @@ NS.RegisterNamedMob(11486, {
 -- === END: 11486 ===
 
 -- === ENTRY: 11454 ===
--- generated: ed0c86bc8e3e
+-- generated: e67a92f3862b
 NS.RegisterNamedMob(11454, {
     name = "Wildspawn Betrayer",
     subtitle = "Satyr · Wildspawn",
@@ -3334,7 +3285,6 @@ NS.RegisterNamedMob(11454, {
         { "Status", "Killable" },
     },
     summary = [=[Wildspawn Betrayers are satyrs located in the eastern part of Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7896,
@@ -3365,7 +3315,7 @@ NS.RegisterNamedMob(11454, {
 -- === END: 11454 ===
 
 -- === ENTRY: 11452 ===
--- generated: 3a657b880ee5
+-- generated: 080bff26796b
 NS.RegisterNamedMob(11452, {
     name = "Wildspawn Rogue",
     subtitle = "Satyr · Wildspawn",
@@ -3380,7 +3330,6 @@ NS.RegisterNamedMob(11452, {
         { "Status", "Killable" },
     },
     summary = [=[Wildspawn Rogues are satyrs located in the eastern part of Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13298,
@@ -3404,7 +3353,7 @@ NS.RegisterNamedMob(11452, {
 -- === END: 11452 ===
 
 -- === ENTRY: 11464 ===
--- generated: d94d197f2da6
+-- generated: 33a9fe28c56d
 NS.RegisterNamedMob(11464, {
     name = "Warpwood Tangler",
     subtitle = "Treant",
@@ -3418,7 +3367,6 @@ NS.RegisterNamedMob(11464, {
         { "Status", "Killable" },
     },
     summary = [=[Warpwood Tanglers are treants found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22415,
@@ -3443,7 +3391,7 @@ NS.RegisterNamedMob(11464, {
 -- === END: 11464 ===
 
 -- === ENTRY: 11465 ===
--- generated: 8568da2f82d9
+-- generated: 9f56beb60f99
 NS.RegisterNamedMob(11465, {
     name = "Warpwood Stomper",
     subtitle = "Treant",
@@ -3457,7 +3405,6 @@ NS.RegisterNamedMob(11465, {
         { "Status", "Killable" },
     },
     summary = [=[Warpwood Stompers are treants found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16727,
@@ -3475,7 +3422,7 @@ NS.RegisterNamedMob(11465, {
 -- === END: 11465 ===
 
 -- === ENTRY: 11456 ===
--- generated: f58872d96e39
+-- generated: aa3e342dfa5f
 NS.RegisterNamedMob(11456, {
     name = "Wildspawn Shadowstalker",
     subtitle = "Satyr · Wildspawn",
@@ -3490,7 +3437,6 @@ NS.RegisterNamedMob(11456, {
         { "Status", "Killable" },
     },
     summary = [=[Wildspawn Shadowstalkers are satyrs located in the eastern part of Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15582,
@@ -3514,7 +3460,7 @@ NS.RegisterNamedMob(11456, {
 -- === END: 11456 ===
 
 -- === ENTRY: 11455 ===
--- generated: d2f365706430
+-- generated: 7ba36b58bb54
 NS.RegisterNamedMob(11455, {
     name = "Wildspawn Felsworn",
     subtitle = "Satyr · Wildspawn",
@@ -3529,7 +3475,6 @@ NS.RegisterNamedMob(11455, {
         { "Status", "Killable" },
     },
     summary = [=[Wildspawn Felsworns are satyrs located in the eastern part of Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22418,
@@ -3567,7 +3512,7 @@ NS.RegisterNamedMob(11455, {
 -- === END: 11455 ===
 
 -- === ENTRY: 11453 ===
--- generated: 15a4a9c1bef8
+-- generated: d9f93ccb278f
 NS.RegisterNamedMob(11453, {
     name = "Wildspawn Trickster",
     subtitle = "Satyr · Wildspawn",
@@ -3582,7 +3527,6 @@ NS.RegisterNamedMob(11453, {
         { "Status", "Killable" },
     },
     summary = [=[Wildspawn Tricksters are satyrs found in Dire Maul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Impotence",

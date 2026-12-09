@@ -24,7 +24,7 @@ NS.RegisterNamedMob(98384, {
 -- === END: 98384 ===
 
 -- === ENTRY: 90998 ===
--- generated: be202e169727
+-- generated: d3e9a25d156f
 NS.RegisterNamedMob(90998, {
     name = "Blightshard Shaper",
     subtitle = "Drogbar",
@@ -38,7 +38,6 @@ NS.RegisterNamedMob(90998, {
         { "Status", "Killable" },
     },
     summary = [=[Blightshard Shapers are drogbar located in Neltharion's Lair. They summoned Naraxas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Petrifying Totem",
@@ -57,7 +56,7 @@ NS.RegisterNamedMob(90998, {
 -- === END: 90998 ===
 
 -- === ENTRY: 103199 ===
--- generated: 878c8416d426
+-- generated: 87fdc8f39539
 NS.RegisterNamedMob(103199, {
     name = "Ragoul",
     subtitle = "Bat",
@@ -71,7 +70,6 @@ NS.RegisterNamedMob(103199, {
         { "Status", "Killable" },
     },
     summary = [=[Ragoul is a bat located at the Broken Teeth in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eye Gouge",
@@ -94,7 +92,7 @@ NS.RegisterNamedMob(103199, {
 -- === END: 103199 ===
 
 -- === ENTRY: 101476 ===
--- generated: 4c7766907b13
+-- generated: 1811bdafd809
 NS.RegisterNamedMob(101476, {
     name = "Molten Charskin",
     subtitle = "Molten giant",
@@ -108,7 +106,6 @@ NS.RegisterNamedMob(101476, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Charskins are molten giants located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Hatred",
@@ -125,7 +122,7 @@ NS.RegisterNamedMob(101476, {
 -- === END: 101476 ===
 
 -- === ENTRY: 91004 ===
--- generated: 37b456dec9a0
+-- generated: 6b7147b6ded6
 NS.RegisterNamedMob(91004, {
     name = "Ularogg Cragshaper",
     subtitle = "Drogbar",
@@ -144,7 +141,6 @@ NS.RegisterNamedMob(91004, {
 
         He was confronted by Navarrogg at the Lost Road. Refusing to see Navarrogg's reasoning, Ularogg sent Rokmora against the adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stance of the Mountain",
@@ -262,7 +258,7 @@ NS.RegisterNamedMob(92387, {
 -- === END: 92387 ===
 
 -- === ENTRY: 151639 ===
--- generated: c0f586e8a1ea
+-- generated: 31916e6cb173
 NS.RegisterNamedMob(151639, {
     name = "Crazed Gyreworm",
     subtitle = "Gyreworm",
@@ -276,7 +272,6 @@ NS.RegisterNamedMob(151639, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Gyreworms are gyreworms located in the Dragon's Spine in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302799,
@@ -295,7 +290,7 @@ NS.RegisterNamedMob(151639, {
 -- === END: 151639 ===
 
 -- === ENTRY: 103271 ===
--- generated: 75a73ae0eb4d
+-- generated: d03fbbb2f46c
 NS.RegisterNamedMob(103271, {
     name = "Kraxa",
     subtitle = "Basilisk",
@@ -311,7 +306,6 @@ NS.RegisterNamedMob(103271, {
     summary = [=[
         Kraxa is a basilisk located in a cave at Scaleback Run in Neltharion's Lair. Dargrul trapped her and wanted to use her to breed an army of basilisks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204892,
@@ -334,7 +328,7 @@ NS.RegisterNamedMob(103271, {
 -- === END: 103271 ===
 
 -- === ENTRY: 151638 ===
--- generated: d998b30e7eef
+-- generated: 5e95e0261b90
 NS.RegisterNamedMob(151638, {
     name = "Crazed Earth Rager",
     subtitle = "Earth elemental",
@@ -348,7 +342,6 @@ NS.RegisterNamedMob(151638, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Earth Ragers are earth elementals located in the Dragon's Spine in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302816,
@@ -367,7 +360,7 @@ NS.RegisterNamedMob(151638, {
 -- === END: 151638 ===
 
 -- === ENTRY: 91007 ===
--- generated: 6e1711be0e0d
+-- generated: c31e10ba58fb
 NS.RegisterNamedMob(91007, {
     name = "Dargrul (tactics)",
     subtitle = "Drogbar",
@@ -381,7 +374,6 @@ NS.RegisterNamedMob(91007, {
         { "Status", "Killable" },
     },
     summary = [=[Dargrul is a drogbar located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Landslide",
@@ -548,7 +540,7 @@ NS.RegisterNamedMob(91007, {
 -- === END: 91007 ===
 
 -- === ENTRY: emberhusk_dominator ===
--- generated: 273588fc300a
+-- generated: 7c1b97b4354b
 NS.RegisterNamedMob("emberhusk_dominator", {
     name = "Emberhusk Dominator",
     subtitle = "Named Creature",
@@ -560,7 +552,6 @@ NS.RegisterNamedMob("emberhusk_dominator", {
         { "Status", "Killable" },
     },
     summary = [=[Emberhusk Dominators are drogbar riding amber scorpions located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201959,
@@ -616,7 +607,7 @@ NS.RegisterNamedMob(105744, {
 -- === END: 105744 ===
 
 -- === ENTRY: mightstone_breaker ===
--- generated: c39fbcbc22c2
+-- generated: 2c7dadae6fc5
 NS.RegisterNamedMob("mightstone_breaker", {
     name = "Mightstone Breaker",
     subtitle = "Drogbar · Mightstone tribe",
@@ -633,7 +624,6 @@ NS.RegisterNamedMob("mightstone_breaker", {
     summary = [=[
         Mightstone Breakers are drogbar located at the Dragon's Spine, Stone Market, and Broken Teeth in Neltharion's Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Avalanche",
@@ -655,7 +645,7 @@ NS.RegisterNamedMob("mightstone_breaker", {
 -- === END: mightstone_breaker ===
 
 -- === ENTRY: 91005 ===
--- generated: caa66b93708f
+-- generated: fc3471324a62
 NS.RegisterNamedMob(91005, {
     name = "Naraxas",
     subtitle = "Worm",
@@ -669,7 +659,6 @@ NS.RegisterNamedMob(91005, {
         { "Status", "Killable" },
     },
     summary = [=[Naraxas is a worm located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Putrid Skies",
@@ -782,7 +771,7 @@ NS.RegisterNamedMob(91005, {
 -- === END: 91005 ===
 
 -- === ENTRY: 97720 ===
--- generated: ae232e281806
+-- generated: 553be3a56281
 NS.RegisterNamedMob(97720, {
     name = "Blightshard Skitter",
     subtitle = "Shale spider",
@@ -795,7 +784,6 @@ NS.RegisterNamedMob(97720, {
         { "Location", "Neltharion's Lair" },
     },
     summary = [=[Blightshard Skitters are shale spiders located in Neltharion's Lair. They are summoned by Rokmora.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192799,
@@ -811,7 +799,7 @@ NS.RegisterNamedMob(97720, {
 -- === END: 97720 ===
 
 -- === ENTRY: 98406 ===
--- generated: 9de083db541b
+-- generated: 1effcf8872ee
 NS.RegisterNamedMob(98406, {
     name = "Embershard Scorpion",
     subtitle = "Amber scorpion",
@@ -825,7 +813,6 @@ NS.RegisterNamedMob(98406, {
         { "Status", "Killable" },
     },
     summary = [=[Embershard Scorpions are amber scorpions found in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193941,
@@ -841,7 +828,7 @@ NS.RegisterNamedMob(98406, {
 -- === END: 98406 ===
 
 -- === ENTRY: 101437 ===
--- generated: 486b0bfaa18b
+-- generated: 7dd764886815
 NS.RegisterNamedMob(101437, {
     name = "Burning Geode",
     subtitle = "Geode",
@@ -857,7 +844,6 @@ NS.RegisterNamedMob(101437, {
     summary = [=[
         Burning Geodes are geodes found alongside some Blightshard Shapers at the Stone Market and Path of the Worm in Neltharion's Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202075,
@@ -873,7 +859,7 @@ NS.RegisterNamedMob(101437, {
 -- === END: 101437 ===
 
 -- === ENTRY: 94224 ===
--- generated: 32ae076b7a52
+-- generated: c54076ca29fa
 NS.RegisterNamedMob(94224, {
     name = "Petrifying Totem",
     subtitle = "Totem",
@@ -889,7 +875,6 @@ NS.RegisterNamedMob(94224, {
     summary = [=[
         Petrifying Totems are totems summoned by Blightshard Shapers at the Stone Market and Path of the Worm in Neltharion's Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186576,
@@ -905,7 +890,7 @@ NS.RegisterNamedMob(94224, {
 -- === END: 94224 ===
 
 -- === ENTRY: 98081 ===
--- generated: 18ad8f3afa90
+-- generated: b40531b1220b
 NS.RegisterNamedMob(98081, {
     name = "Bellowing Idol",
     subtitle = "Totem",
@@ -920,7 +905,6 @@ NS.RegisterNamedMob(98081, {
         { "Status", "Destroyable" },
     },
     summary = [=[Bellowing Idols are totems summoned by Ularogg Cragshaper at the Stone Market in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193273,
@@ -936,7 +920,7 @@ NS.RegisterNamedMob(98081, {
 -- === END: 98081 ===
 
 -- === ENTRY: 91332 ===
--- generated: 355b5f99495c
+-- generated: b4cff9cb9c7a
 NS.RegisterNamedMob(91332, {
     name = "Stoneclaw Hunter",
     subtitle = "Drogbar · Stoneclaw tribe",
@@ -951,7 +935,6 @@ NS.RegisterNamedMob(91332, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneclaw Hunters are drogbar located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Kill Command",
@@ -976,7 +959,7 @@ NS.RegisterNamedMob(91332, {
 -- === END: 91332 ===
 
 -- === ENTRY: 103247 ===
--- generated: ff7f31230dc9
+-- generated: 0836dbef36a2
 NS.RegisterNamedMob(103247, {
     name = "Ultanok",
     subtitle = "Dragon turtle",
@@ -992,7 +975,6 @@ NS.RegisterNamedMob(103247, {
     summary = [=[
         Ultanok is a dragon turtle located in a secret cave beneath the waterfall at Broken Teeth, in Neltharion's Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204592,
@@ -1019,7 +1001,7 @@ NS.RegisterNamedMob(103247, {
 -- === END: 103247 ===
 
 -- === ENTRY: 102232 ===
--- generated: a4e24e01589b
+-- generated: 1a85d1c4ee85
 NS.RegisterNamedMob(102232, {
     name = "Rockbound Trapper",
     subtitle = "Drogbar",
@@ -1032,7 +1014,6 @@ NS.RegisterNamedMob(102232, {
         { "Location", "Neltharion's Lair" },
     },
     summary = [=[Rockbound Trappers are drogbar located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bound",
@@ -1122,7 +1103,7 @@ NS.RegisterNamedMob(111882, {
 -- === END: 111882 ===
 
 -- === ENTRY: 91008 ===
--- generated: 027fbd36e8ac
+-- generated: 25953a4e70fb
 NS.RegisterNamedMob(91008, {
     name = "Rockbound Pelter",
     subtitle = "Drogbar",
@@ -1136,7 +1117,6 @@ NS.RegisterNamedMob(91008, {
         { "Status", "Killable" },
     },
     summary = [=[Rockbound Pelters are drogbar located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183633,
@@ -1155,7 +1135,7 @@ NS.RegisterNamedMob(91008, {
 -- === END: 91008 ===
 
 -- === ENTRY: 91006 ===
--- generated: 0518f620a4f9
+-- generated: 6be1e45b06c8
 NS.RegisterNamedMob(91006, {
     name = "Rockback Gnasher",
     subtitle = "Basilisk",
@@ -1169,7 +1149,6 @@ NS.RegisterNamedMob(91006, {
         { "Status", "Killable" },
     },
     summary = [=[Rockback Gnashers are basilisks located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bone Chomp",
@@ -1210,7 +1189,7 @@ NS.RegisterNamedMob(111864, {
 -- === END: 111864 ===
 
 -- === ENTRY: 102404 ===
--- generated: 684ad6716033
+-- generated: f8b0139f04f0
 NS.RegisterNamedMob(102404, {
     name = "Stoneclaw Grubmaster",
     subtitle = "Drogbar · Stoneclaw tribe",
@@ -1225,7 +1204,6 @@ NS.RegisterNamedMob(102404, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneclaw Grubmasters are drogbar located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Leech",
@@ -1340,7 +1318,7 @@ NS.RegisterNamedMob(103459, {
 -- === END: 103459 ===
 
 -- === ENTRY: 91003 ===
--- generated: edd884da11d3
+-- generated: ea85861059f6
 NS.RegisterNamedMob(91003, {
     name = "Rokmora",
     subtitle = "Earth fury",
@@ -1354,7 +1332,6 @@ NS.RegisterNamedMob(91003, {
         { "Status", "Killable" },
     },
     summary = [=[Rokmora is an earth fury located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brittle",
@@ -1468,7 +1445,7 @@ NS.RegisterNamedMob(91003, {
 -- === END: 91003 ===
 
 -- === ENTRY: 91001 ===
--- generated: 2957c35ff503
+-- generated: 812ffbc53643
 NS.RegisterNamedMob(91001, {
     name = "Tarspitter Lurker",
     subtitle = "Jormungar",
@@ -1482,7 +1459,6 @@ NS.RegisterNamedMob(91001, {
         { "Status", "Killable" },
     },
     summary = [=[Tarspitter Lurkers are jormungar found in Neltharion's Lair. They drop no loot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226385,
@@ -1530,7 +1506,7 @@ NS.RegisterNamedMob(102430, {
 -- === END: 102430 ===
 
 -- === ENTRY: 92538 ===
--- generated: 4c27d78c7b38
+-- generated: 5352a0a11efd
 NS.RegisterNamedMob(92538, {
     name = "Tarspitter Grub",
     subtitle = "Larva",
@@ -1546,7 +1522,6 @@ NS.RegisterNamedMob(92538, {
     summary = [=[
         Tarspitter Grubs are larvae summoned by Stoneclaw Grubmasters at the Path of the Worm in Neltharion's Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193803,
@@ -1560,7 +1535,7 @@ NS.RegisterNamedMob(92538, {
 -- === END: 92538 ===
 
 -- === ENTRY: 91002 ===
--- generated: 3577a21fa4e7
+-- generated: 55688b40a156
 NS.RegisterNamedMob(91002, {
     name = "Rotdrool Grabber",
     subtitle = "Carrion worm",
@@ -1576,7 +1551,6 @@ NS.RegisterNamedMob(91002, {
     summary = [=[
         Rotdrool Grabbers are carrion worms that spawn when a Tarspitter Grub completes its metamorphosis at the Path of the Worm in Neltharion's Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183539,
@@ -1595,7 +1569,7 @@ NS.RegisterNamedMob(91002, {
 -- === END: 91002 ===
 
 -- === ENTRY: 113771 ===
--- generated: c24c5a7739e1
+-- generated: 7c77487aa350
 NS.RegisterNamedMob(113771, {
     name = "Stone Warden",
     subtitle = "Molten giant",
@@ -1611,7 +1585,6 @@ NS.RegisterNamedMob(113771, {
     summary = [=[
         The Stone Warden is a molten giant found guarding Neltharion's Treasure if it is located at Broken Teeth in Neltharion's Lair when Neltharion's Lair: Neltharion's Treasure is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226426,
@@ -1684,7 +1657,7 @@ NS.RegisterNamedMob(101075, {
 -- === END: 101075 ===
 
 -- === ENTRY: 101438 ===
--- generated: 22420d8d39c4
+-- generated: 140c56ec0f16
 NS.RegisterNamedMob(101438, {
     name = "Vileshard Chunk",
     subtitle = "Crystal fury",
@@ -1698,7 +1671,6 @@ NS.RegisterNamedMob(101438, {
         { "Status", "Killable" },
     },
     summary = [=[Vileshard Chunk is a crystal fury located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226287,
@@ -1712,7 +1684,7 @@ NS.RegisterNamedMob(101438, {
 -- === END: 101438 ===
 
 -- === ENTRY: 102253 ===
--- generated: 1c935fbe4b11
+-- generated: c2fe4761e259
 NS.RegisterNamedMob(102253, {
     name = "Understone Demolisher",
     subtitle = "Drogbar · Understone tribe",
@@ -1729,7 +1701,6 @@ NS.RegisterNamedMob(102253, {
     summary = [=[
         Understone Demolishers are drogbar located in the Dragon's Spine in Neltharion's Lair. They transform into Colossal Charskins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200154,
@@ -1748,7 +1719,7 @@ NS.RegisterNamedMob(102253, {
 -- === END: 102253 ===
 
 -- === ENTRY: understone_drudge ===
--- generated: f64ea57e3c5b
+-- generated: bfcc249f7094
 NS.RegisterNamedMob("understone_drudge", {
     name = "Understone Drudge",
     subtitle = "Drogbar · Understone tribe",
@@ -1763,7 +1734,6 @@ NS.RegisterNamedMob("understone_drudge", {
         { "Status", "KillableP" },
     },
     summary = [=[Understone Drudges are drogbar located on the Lost Road in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385005,
@@ -1811,7 +1781,7 @@ NS.RegisterNamedMob(105743, {
 -- === END: 105743 ===
 
 -- === ENTRY: 92610 ===
--- generated: ccc2fe1e680a
+-- generated: 9d63cef71a57
 NS.RegisterNamedMob(92610, {
     name = "Understone Drummer",
     subtitle = "Drogbar · Understone tribe",
@@ -1827,7 +1797,6 @@ NS.RegisterNamedMob(92610, {
         { "Status", "Killable" },
     },
     summary = [=[Understone Drummers are drogbar located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "War Drums",
@@ -1840,7 +1809,7 @@ NS.RegisterNamedMob(92610, {
 -- === END: 92610 ===
 
 -- === ENTRY: 91000 ===
--- generated: 2055c5996e56
+-- generated: d61d895f086c
 NS.RegisterNamedMob(91000, {
     name = "Vileshard Hulk",
     subtitle = "Crystal fury",
@@ -1854,7 +1823,6 @@ NS.RegisterNamedMob(91000, {
         { "Status", "Killable" },
     },
     summary = [=[Vileshard Hulks are crystal furies located in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193505,
@@ -1877,7 +1845,7 @@ NS.RegisterNamedMob(91000, {
 -- === END: 91000 ===
 
 -- === ENTRY: 96247 ===
--- generated: 815dc5ac1f21
+-- generated: e6da3beae4ab
 NS.RegisterNamedMob(96247, {
     name = "Vileshard Crawler",
     subtitle = "Shale spider",
@@ -1891,7 +1859,6 @@ NS.RegisterNamedMob(96247, {
         { "Status", "Killable" },
     },
     summary = [=[Vileshard Crawlers are shale spiders found in Neltharion's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183401,

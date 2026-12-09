@@ -216,7 +216,7 @@ NS.RegisterNamedMob(76874, {
 -- === END: 76874 ===
 
 -- === ENTRY: 76794 ===
--- generated: a8749095acbf
+-- generated: 0e52a54ff2d1
 NS.RegisterNamedMob(76794, {
     name = "Cinder Wolf",
     subtitle = "Cinder wolf",
@@ -233,7 +233,6 @@ NS.RegisterNamedMob(76794, {
     summary = [=[
         Cinder Wolves are fiery wolves located in the Blackrock Foundry as a part of the Flamebender Ka'graz encounter. During the fight, they become overheated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155074,
@@ -276,7 +275,7 @@ NS.RegisterNamedMob(76794, {
 -- === END: 76794 ===
 
 -- === ENTRY: 79208 ===
--- generated: b1271b54eb03
+-- generated: 83e8c757abf9
 NS.RegisterNamedMob(79208, {
     name = "Blackrock Enforcer",
     subtitle = "Orc · alternate Blackrock clan Iron Horde",
@@ -290,7 +289,6 @@ NS.RegisterNamedMob(79208, {
         { "Location", "The Black Forge, Blackrock Foundry" },
     },
     summary = [=[Blackrock Enforcers are orcs in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160102,
@@ -317,7 +315,7 @@ NS.RegisterNamedMob(79208, {
 -- === END: 79208 ===
 
 -- === ENTRY: 80646 ===
--- generated: df1993f5d850
+-- generated: 15374d2f847b
 NS.RegisterNamedMob(80646, {
     name = "Fiery Siegemaker",
     subtitle = "Siegemaker",
@@ -330,7 +328,6 @@ NS.RegisterNamedMob(80646, {
         { "Location", "Blackrock Foundry" },
     },
     summary = [=[Fiery Siegemakers are siegemakers located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blackiron Plating",
@@ -357,7 +354,7 @@ NS.RegisterNamedMob(80646, {
 -- === END: 80646 ===
 
 -- === ENTRY: 87520 ===
--- generated: 261e47a4fa2b
+-- generated: 58d39a4a09b9
 NS.RegisterNamedMob(87520, {
     name = "Animated Slag",
     subtitle = "Slag elemental",
@@ -371,7 +368,6 @@ NS.RegisterNamedMob(87520, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Slags are slag elemental oozes located in the Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Defense",
@@ -384,7 +380,7 @@ NS.RegisterNamedMob(87520, {
 -- === END: 87520 ===
 
 -- === ENTRY: 80660 ===
--- generated: 1527fe5adaad
+-- generated: 2ff863b95c0a
 NS.RegisterNamedMob(80660, {
     name = "Explosive Siegemaker",
     subtitle = "Siegemaker",
@@ -397,7 +393,6 @@ NS.RegisterNamedMob(80660, {
         { "Location", "Blackrock Foundry" },
     },
     summary = [=[Explosive Siegemakers are siegemakers located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blackiron Plating",
@@ -428,7 +423,7 @@ NS.RegisterNamedMob(80660, {
 -- === END: 80660 ===
 
 -- === ENTRY: 80409 ===
--- generated: 6e5fcb44f3fb
+-- generated: c82e786c8d80
 NS.RegisterNamedMob(80409, {
     name = "Markog Aba'dir",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -443,7 +438,6 @@ NS.RegisterNamedMob(80409, {
         { "Status", "Killable" },
     },
     summary = [=[Markog Aba'dir is an orc in Workshop in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162772,
@@ -949,7 +943,7 @@ NS.RegisterNamedMob(76809, {
 -- === END: 76809 ===
 
 -- === ENTRY: 79200 ===
--- generated: f94476eec487
+-- generated: 7083a64b9b29
 NS.RegisterNamedMob(79200, {
     name = "Blackrock Forge Specialist",
     subtitle = "Orc · alternate Blackrock clan Iron Horde",
@@ -963,7 +957,6 @@ NS.RegisterNamedMob(79200, {
         { "Location", "The Black Forge, Blackrock Foundry" },
     },
     summary = [=[Blackrock Forge Specialists are orcs in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160092,
@@ -1003,7 +996,7 @@ NS.RegisterNamedMob(76884, {
 -- === END: 76884 ===
 
 -- === ENTRY: 78233 ===
--- generated: f9796cf9b2db
+-- generated: b6916fe3e097
 NS.RegisterNamedMob(78233, {
     name = "Darkshard Crystalback",
     subtitle = "Goren",
@@ -1017,7 +1010,6 @@ NS.RegisterNamedMob(78233, {
         { "Status", "Killable" },
     },
     summary = [=[Darkshard Crystalbacks are goren located in the Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159939,
@@ -1036,7 +1028,7 @@ NS.RegisterNamedMob(78233, {
 -- === END: 78233 ===
 
 -- === ENTRY: 76821 ===
--- generated: 8a0b47720d1f
+-- generated: 846ba561bf39
 NS.RegisterNamedMob(76821, {
     name = "Firecaller",
     subtitle = "Orc · alternate Blackrock clan",
@@ -1051,7 +1043,6 @@ NS.RegisterNamedMob(76821, {
         { "Status", "Killable" },
     },
     summary = [=[Firecaller is an orc located in Blackrock Foundry. He participates in the Blast Furnace encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cauterize Wounds",
@@ -1084,7 +1075,7 @@ NS.RegisterNamedMob(76821, {
 -- === END: 76821 ===
 
 -- === ENTRY: 76811 ===
--- generated: 0744716ad22b
+-- generated: 70fea9fcaf96
 NS.RegisterNamedMob(76811, {
     name = "Bellows Operator",
     subtitle = "Ogron · Iron Horde",
@@ -1100,7 +1091,6 @@ NS.RegisterNamedMob(76811, {
         { "Status", "Killable" },
     },
     summary = [=[Bellows Operators are ogron located in the Blast Furnace in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177756,
@@ -1126,7 +1116,7 @@ NS.RegisterNamedMob(76811, {
 -- === END: 76811 ===
 
 -- === ENTRY: 78801 ===
--- generated: 0a77ac3e157a
+-- generated: 43d15155bec2
 NS.RegisterNamedMob(78801, {
     name = "Darkshard Acidback",
     subtitle = "Named Creature",
@@ -1138,7 +1128,6 @@ NS.RegisterNamedMob(78801, {
         { "Status", "Killable" },
     },
     summary = [=[Darkshard Acidbacks are goren found at the Blackrock Depository in the Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159118,
@@ -1152,7 +1141,7 @@ NS.RegisterNamedMob(78801, {
 -- === END: 78801 ===
 
 -- === ENTRY: 78978 ===
--- generated: 72b72cf496ba
+-- generated: 216f1beae303
 NS.RegisterNamedMob(78978, {
     name = "Darkshard Gnasher",
     subtitle = "Named Creature",
@@ -1164,7 +1153,6 @@ NS.RegisterNamedMob(78978, {
         { "Status", "Killable" },
     },
     summary = [=[Darkshard Gnashers are goren found at the Blackrock Depository in the Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159632,
@@ -1188,7 +1176,7 @@ NS.RegisterNamedMob(78978, {
 -- === END: 78978 ===
 
 -- === ENTRY: 84859 ===
--- generated: e67e81d371ad
+-- generated: e6040fa86fa4
 NS.RegisterNamedMob(84859, {
     name = "Iron Cleaver",
     subtitle = "Orc · Iron Horde, alternate Shattered Hand clan",
@@ -1203,7 +1191,6 @@ NS.RegisterNamedMob(84859, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Cleavers are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171537,
@@ -1217,7 +1204,7 @@ NS.RegisterNamedMob(84859, {
 -- === END: 84859 ===
 
 -- === ENTRY: 76974 ===
--- generated: dc23fe5a512c
+-- generated: 98afd759a376
 NS.RegisterNamedMob(76974, {
     name = "Franzok",
     subtitle = "Dire orc",
@@ -1231,7 +1218,6 @@ NS.RegisterNamedMob(76974, {
         { "Status", "Killable" },
     },
     summary = [=[Franzok is one of the two orc brawlers in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Body Slam",
@@ -1323,7 +1309,7 @@ NS.RegisterNamedMob(78343, {
 -- === END: 78343 ===
 
 -- === ENTRY: 84841 ===
--- generated: 7c4c033b6024
+-- generated: 2d6994ed6525
 NS.RegisterNamedMob(84841, {
     name = "Iron Dockworker",
     subtitle = "Orc · Iron Horde",
@@ -1338,7 +1324,6 @@ NS.RegisterNamedMob(84841, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Dockworkers are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171570,
@@ -1352,7 +1337,7 @@ NS.RegisterNamedMob(84841, {
 -- === END: 84841 ===
 
 -- === ENTRY: 76973 ===
--- generated: 1fce3994a455
+-- generated: 5eee52f904b5
 NS.RegisterNamedMob(76973, {
     name = "Hans'gar",
     subtitle = "Dire orc",
@@ -1366,7 +1351,6 @@ NS.RegisterNamedMob(76973, {
         { "Status", "Killable" },
     },
     summary = [=[Hans'gar is one of the two orc brawlers in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Body Slam",
@@ -1407,7 +1391,7 @@ NS.RegisterNamedMob(76973, {
 -- === END: 76973 ===
 
 -- === ENTRY: 78832 ===
--- generated: 782886d41c70
+-- generated: 1319a33793cf
 NS.RegisterNamedMob(78832, {
     name = "Grom'kar Man-at-Arms",
     subtitle = "Orc · Grom'kar",
@@ -1422,7 +1406,6 @@ NS.RegisterNamedMob(78832, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Man-at-Arms are orcs located in Foundry Terminus in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163753,
@@ -1441,7 +1424,7 @@ NS.RegisterNamedMob(78832, {
 -- === END: 78832 ===
 
 -- === ENTRY: 76877 ===
--- generated: 5dbc0c78afa3
+-- generated: c4791b4d181c
 NS.RegisterNamedMob(76877, {
     name = "Gruul (alternate universe)",
     subtitle = "Gronn",
@@ -1460,7 +1443,6 @@ NS.RegisterNamedMob(76877, {
 
         When the Iron Horde formed, the alternate Thunderlord clan subjugated the gronn including Gruul himself.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155080,
@@ -1594,7 +1576,7 @@ NS.RegisterNamedMob(76877, {
 -- === END: 76877 ===
 
 -- === ENTRY: 78347 ===
--- generated: 6f07efcdbf8f
+-- generated: 9698a8e6a189
 NS.RegisterNamedMob(78347, {
     name = "Iron Eviscerator",
     subtitle = "Orc · Iron Horde",
@@ -1609,7 +1591,6 @@ NS.RegisterNamedMob(78347, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Eviscerators are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158686,
@@ -1632,7 +1613,7 @@ NS.RegisterNamedMob(78347, {
 -- === END: 78347 ===
 
 -- === ENTRY: 81315 ===
--- generated: 87aa52c21f89
+-- generated: ee1a6adfce19
 NS.RegisterNamedMob(81315, {
     name = "Iron Crack-Shot",
     subtitle = "Orc · Iron Horde",
@@ -1648,7 +1629,6 @@ NS.RegisterNamedMob(81315, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Crack-Shots are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 156270,
@@ -1687,7 +1667,7 @@ NS.RegisterNamedMob(76808, {
 -- === END: 76808 ===
 
 -- === ENTRY: 81114 ===
--- generated: c0dbbbf0061d
+-- generated: b5803278c10b
 NS.RegisterNamedMob(81114, {
     name = "Gronnling Laborer",
     subtitle = "Gronnling · Iron Horde",
@@ -1702,7 +1682,6 @@ NS.RegisterNamedMob(81114, {
         { "Status", "Killable" },
     },
     summary = [=[Gronnling Laborers are gronnlings located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -1721,7 +1700,7 @@ NS.RegisterNamedMob(81114, {
 -- === END: 81114 ===
 
 -- === ENTRY: 84860 ===
--- generated: 2f52ef320749
+-- generated: a59671e6e6f3
 NS.RegisterNamedMob(84860, {
     name = "Iron Earthbinder",
     subtitle = "Orc · Iron Horde",
@@ -1736,7 +1715,6 @@ NS.RegisterNamedMob(84860, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Earthbinders are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171647,
@@ -1755,7 +1733,7 @@ NS.RegisterNamedMob(84860, {
 -- === END: 84860 ===
 
 -- === ENTRY: 77557 ===
--- generated: 8cda6149efe4
+-- generated: 1659c5088835
 NS.RegisterNamedMob(77557, {
     name = "Admiral Gar'an",
     subtitle = "Orc · alternate Blackrock clan, Iron Horde",
@@ -1772,7 +1750,6 @@ NS.RegisterNamedMob(77557, {
     summary = [=[
         Admiral Gar'an is the orcish Admiral of the Iron Horde fleet. With her lieutenants, Enforcer Sorka and Marak the Blooded, she makes up the Iron Maidens. She has a deckhand named Uktar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Iron Shot",
@@ -1809,7 +1786,7 @@ NS.RegisterNamedMob(77557, {
 -- === END: 77557 ===
 
 -- === ENTRY: 77487 ===
--- generated: 629de771188b
+-- generated: 00d3fc1bce59
 NS.RegisterNamedMob(77487, {
     name = "Grom'kar Firemender",
     subtitle = "Orc · Grom'kar",
@@ -1825,7 +1802,6 @@ NS.RegisterNamedMob(77487, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Firemenders are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cauterizing Bolt",
@@ -1852,7 +1828,7 @@ NS.RegisterNamedMob(77487, {
 -- === END: 77487 ===
 
 -- === ENTRY: 87515 ===
--- generated: 58e2385843ad
+-- generated: ea174b5de5f5
 NS.RegisterNamedMob(87515, {
     name = "Iron Flame Binder",
     subtitle = "Orc · Iron Horde",
@@ -1867,7 +1843,6 @@ NS.RegisterNamedMob(87515, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Flame Binders are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175620,
@@ -1891,7 +1866,7 @@ NS.RegisterNamedMob(87515, {
 -- === END: 87515 ===
 
 -- === ENTRY: 87989 ===
--- generated: fff3a0964457
+-- generated: 75984996a7bd
 NS.RegisterNamedMob(87989, {
     name = "Forgemistress Flamehand",
     subtitle = "Orc · Iron Horde, alternate Burning Blade clan",
@@ -1906,7 +1881,6 @@ NS.RegisterNamedMob(87989, {
         { "Status", "Killable" },
     },
     summary = [=[Forgemistress Flamehand is an orc located at the Crucible in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175594,
@@ -1930,7 +1904,7 @@ NS.RegisterNamedMob(87989, {
 -- === END: 87989 ===
 
 -- === ENTRY: 80400 ===
--- generated: e999224e363f
+-- generated: e86772381f56
 NS.RegisterNamedMob(80400, {
     name = "Iron Assembly Warden",
     subtitle = "Orc · Iron Horde",
@@ -1945,7 +1919,6 @@ NS.RegisterNamedMob(80400, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Assembly Wardens are orcs found in the Workshop of Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162547,
@@ -1977,7 +1950,7 @@ NS.RegisterNamedMob(80400, {
 -- === END: 80400 ===
 
 -- === ENTRY: 80677 ===
--- generated: f645886dc511
+-- generated: 176fe4f0afde
 NS.RegisterNamedMob(80677, {
     name = "Iron Journeyman",
     subtitle = "Orc · Iron Horde",
@@ -1992,7 +1965,6 @@ NS.RegisterNamedMob(80677, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Journeymen are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164102,
@@ -2006,7 +1978,7 @@ NS.RegisterNamedMob(80677, {
 -- === END: 80677 ===
 
 -- === ENTRY: 87448 ===
--- generated: 08a1cc1dd1de
+-- generated: 2c0fd036a7eb
 NS.RegisterNamedMob(87448, {
     name = "Ironworker",
     subtitle = "Orc · Iron Horde",
@@ -2022,7 +1994,6 @@ NS.RegisterNamedMob(87448, {
         { "Status", "Killable" },
     },
     summary = [=[Ironworkers are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175671,
@@ -2079,7 +2050,7 @@ NS.RegisterNamedMob(76945, {
 -- === END: 76945 ===
 
 -- === ENTRY: 80676 ===
--- generated: bd227fd05e3e
+-- generated: 948b76436ba4
 NS.RegisterNamedMob(80676, {
     name = "Iron Flametwister",
     subtitle = "Orc · Iron Horde",
@@ -2094,7 +2065,6 @@ NS.RegisterNamedMob(80676, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Flametwisters are orcs found at the Burning Font in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163194,
@@ -2122,7 +2092,7 @@ NS.RegisterNamedMob(80676, {
 -- === END: 80676 ===
 
 -- === ENTRY: iron_marksman ===
--- generated: 603e3b7d52b5
+-- generated: fd9d43ebf602
 NS.RegisterNamedMob("iron_marksman", {
     name = "Iron Marksman",
     subtitle = "Orc · Iron Horde",
@@ -2137,7 +2107,6 @@ NS.RegisterNamedMob("iron_marksman", {
         { "Status", "Killable" },
     },
     summary = [=[Iron Marksmen are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162902,
@@ -2166,7 +2135,7 @@ NS.RegisterNamedMob("iron_marksman", {
 -- === END: iron_marksman ===
 
 -- === ENTRY: 77477 ===
--- generated: 5750054d7bfb
+-- generated: f31394aa046d
 NS.RegisterNamedMob(77477, {
     name = "Marak the Blooded",
     subtitle = "Orc · Iron Horde, alternate Bleeding Hollow clan",
@@ -2183,7 +2152,6 @@ NS.RegisterNamedMob(77477, {
     summary = [=[
         Marak the Blooded is the orcish lieutenant of the Admiral of the Iron Horde fleet, Admiral Gar'an. Together with Enforcer Sorka, they make up the Iron Maidens. She has a deckhand named Uk'urogg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Ritual",
@@ -2230,7 +2198,7 @@ NS.RegisterNamedMob(77477, {
 -- === END: 77477 ===
 
 -- === ENTRY: 80708 ===
--- generated: b724c536d9ca
+-- generated: 3ed755e90377
 NS.RegisterNamedMob(80708, {
     name = "Iron Taskmaster",
     subtitle = "Orc · Iron Horde",
@@ -2245,7 +2213,6 @@ NS.RegisterNamedMob(80708, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Taskmaster is an orc located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163126,
@@ -2271,7 +2238,7 @@ NS.RegisterNamedMob(80708, {
 -- === END: 80708 ===
 
 -- === ENTRY: 81117 ===
--- generated: cb8311f1dc6a
+-- generated: 2a7e7b1c4f89
 NS.RegisterNamedMob(81117, {
     name = "Karnor the Cruel",
     subtitle = "Orc · Iron Horde, alternate Shattered Hand clan",
@@ -2286,7 +2253,6 @@ NS.RegisterNamedMob(81117, {
         { "Status", "Killable" },
     },
     summary = [=[Karnor the Cruel is an orc located just outside Gruul's Lair in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170679,
@@ -2310,7 +2276,7 @@ NS.RegisterNamedMob(81117, {
 -- === END: 81117 ===
 
 -- === ENTRY: 87719 ===
--- generated: 76cd1091d685
+-- generated: 83aa2fc92959
 NS.RegisterNamedMob(87719, {
     name = "Ogron Hauler",
     subtitle = "Ogron · Iron Horde",
@@ -2326,7 +2292,6 @@ NS.RegisterNamedMob(87719, {
         { "Status", "Killable" },
     },
     summary = [=[Ogron Haulers are ogron located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175762,
@@ -2352,7 +2317,7 @@ NS.RegisterNamedMob(87719, {
 -- === END: 87719 ===
 
 -- === ENTRY: 85748 ===
--- generated: 400f179f2ffe
+-- generated: e33274278409
 NS.RegisterNamedMob(85748, {
     name = "Iron Mauler",
     subtitle = "Dire orc · Iron Horde",
@@ -2367,7 +2332,6 @@ NS.RegisterNamedMob(85748, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Maulers are dire orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171193,
@@ -2386,7 +2350,7 @@ NS.RegisterNamedMob(85748, {
 -- === END: 85748 ===
 
 -- === ENTRY: 80719 ===
--- generated: 749d4ffad685
+-- generated: 14fcacc9abe8
 NS.RegisterNamedMob(80719, {
     name = "Iron Smith",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -2401,7 +2365,6 @@ NS.RegisterNamedMob(80719, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Smiths are orcs in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163182,
@@ -2415,7 +2378,7 @@ NS.RegisterNamedMob(80719, {
 -- === END: 80719 ===
 
 -- === ENTRY: 81197 ===
--- generated: 92f1ae6ccab6
+-- generated: d91a4afbea0d
 NS.RegisterNamedMob(81197, {
     name = "Iron Raider",
     subtitle = "Orc · Iron Horde",
@@ -2431,7 +2394,6 @@ NS.RegisterNamedMob(81197, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Raiders are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155701,
@@ -2454,7 +2416,7 @@ NS.RegisterNamedMob(81197, {
 -- === END: 81197 ===
 
 -- === ENTRY: 78981 ===
--- generated: 1d275323a510
+-- generated: 6a10bb87374d
 NS.RegisterNamedMob(78981, {
     name = "Iron Gunnery Sergeant",
     subtitle = "Orc · Iron Horde",
@@ -2470,7 +2432,6 @@ NS.RegisterNamedMob(78981, {
         { "Status", "Killable" },
     },
     summary = [=[The Iron Gunnery Sergeant is an orc located in Blackrock Foundry. He is mounted on a siegemaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Delayed Siege Bomb",
@@ -2485,7 +2446,7 @@ NS.RegisterNamedMob(78981, {
 -- === END: 78981 ===
 
 -- === ENTRY: 77692 ===
--- generated: 7242b10c8a76
+-- generated: 4198ba903b91
 NS.RegisterNamedMob(77692, {
     name = "Kromog",
     subtitle = "Magnaron",
@@ -2501,7 +2462,6 @@ NS.RegisterNamedMob(77692, {
     summary = [=[
         Kromog is a massive magnaron found inside the Blackrock Foundry. He serves as one of the raid's many bosses, and the final boss of the Black Forge wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Warped Armor",
@@ -2663,7 +2623,7 @@ NS.RegisterNamedMob(77692, {
 -- === END: 77692 ===
 
 -- === ENTRY: 76814 ===
--- generated: deb8a6185a8c
+-- generated: 97d17199e6a9
 NS.RegisterNamedMob(76814, {
     name = "Flamebender Ka'graz",
     subtitle = "Orc",
@@ -2679,7 +2639,6 @@ NS.RegisterNamedMob(76814, {
     summary = [=[
         Flamebender Ka'graz is a boss in Blackrock Foundry, and the second boss in the Black Forge wing. Ka'graz uses her shamanistic abilities to enhance countless weapons to be used by the Iron Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Molten Energy",
@@ -2870,7 +2829,7 @@ NS.RegisterNamedMob(76814, {
 -- === END: 76814 ===
 
 -- === ENTRY: 77665 ===
--- generated: 8092a85c70a6
+-- generated: 08e6cf52bc9c
 NS.RegisterNamedMob(77665, {
     name = "Iron Soldier",
     subtitle = "Orc · Iron Horde",
@@ -2885,7 +2844,6 @@ NS.RegisterNamedMob(77665, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Soldiers are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163079,
@@ -2909,7 +2867,7 @@ NS.RegisterNamedMob(77665, {
 -- === END: 77665 ===
 
 -- === ENTRY: 87993 ===
--- generated: e546634078d8
+-- generated: 62997b5c6f67
 NS.RegisterNamedMob(87993, {
     name = "Living Flames",
     subtitle = "Fire elemental · Iron Horde",
@@ -2924,7 +2882,6 @@ NS.RegisterNamedMob(87993, {
         { "Status", "Killable" },
     },
     summary = [=[Living Flames are fire elementals summoned by Iron Flame Binders in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175613,
@@ -2938,7 +2895,7 @@ NS.RegisterNamedMob(87993, {
 -- === END: 87993 ===
 
 -- === ENTRY: 87521 ===
--- generated: f4df3c34613c
+-- generated: 5f296dfacfed
 NS.RegisterNamedMob(87521, {
     name = "Iron Slag-Shaper",
     subtitle = "Orc · Iron Horde",
@@ -2953,7 +2910,6 @@ NS.RegisterNamedMob(87521, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Slag-Shapers are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175941,
@@ -3280,7 +3236,7 @@ NS.RegisterNamedMob(76906, {
 -- === END: 76906 ===
 
 -- === ENTRY: 87780 ===
--- generated: df45c2d3973c
+-- generated: 0ec17694c70c
 NS.RegisterNamedMob(87780, {
     name = "Slagshop Brute",
     subtitle = "Dire orc · Iron Horde",
@@ -3295,7 +3251,6 @@ NS.RegisterNamedMob(87780, {
         { "Status", "Killable" },
     },
     summary = [=[Slagshop Brutes are dire orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175992,
@@ -3314,7 +3269,7 @@ NS.RegisterNamedMob(87780, {
 -- === END: 87780 ===
 
 -- === ENTRY: 77231 ===
--- generated: 471c82a52f21
+-- generated: 81344b6cf967
 NS.RegisterNamedMob(77231, {
     name = "Enforcer Sorka",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -3331,7 +3286,6 @@ NS.RegisterNamedMob(77231, {
     summary = [=[
         Enforcer Sorka is the orcish lieutenant of the Admiral of the Iron Horde fleet, Admiral Gar'an. Together with Marak the Blooded, they make up the Iron Maidens. She has a deckhand named Gorak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade Dash",
@@ -3372,7 +3326,7 @@ NS.RegisterNamedMob(77231, {
 -- === END: 77231 ===
 
 -- === ENTRY: 88902 ===
--- generated: 4d78c1883af0
+-- generated: 01d4e8f79493
 NS.RegisterNamedMob(88902, {
     name = "Mol'dana Two-Blade",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -3387,7 +3341,6 @@ NS.RegisterNamedMob(88902, {
         { "Status", "Killable" },
     },
     summary = [=[Mol'dana Two-Blade is an orc found at the Burning Font in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177855,
@@ -3408,7 +3361,7 @@ NS.RegisterNamedMob(88902, {
 -- === END: 88902 ===
 
 -- === ENTRY: 80534 ===
--- generated: 00b418a01430
+-- generated: 8f4e9263f995
 NS.RegisterNamedMob(80534, {
     name = "Ornery Ironhoof",
     subtitle = "Clefthoof",
@@ -3422,7 +3375,6 @@ NS.RegisterNamedMob(80534, {
         { "Status", "Killable" },
     },
     summary = [=[Ornery Ironhooves are clefthooves found in the Workshop of Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -3453,7 +3405,7 @@ NS.RegisterNamedMob(80534, {
 -- === END: 80534 ===
 
 -- === ENTRY: 77504 ===
--- generated: a4382414bd2b
+-- generated: 051b072d6859
 NS.RegisterNamedMob(77504, {
     name = "Slag Behemoth",
     subtitle = "Magma giant",
@@ -3466,7 +3418,6 @@ NS.RegisterNamedMob(77504, {
         { "Location", "Blast Furnace, Blackrock Foundry" },
     },
     summary = [=[Slag Behemoth is a magma giant located at the Blast Furnace in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 156345,
@@ -3549,7 +3500,7 @@ NS.RegisterNamedMob(78351, {
 -- === END: 78351 ===
 
 -- === ENTRY: 77128 ===
--- generated: 83a7d8dd8565
+-- generated: 56c007083d8b
 NS.RegisterNamedMob(77128, {
     name = "Pack Beast (Blackrock Foundry)",
     subtitle = "Named Creature",
@@ -3561,7 +3512,6 @@ NS.RegisterNamedMob(77128, {
         { "Status", "Killable" },
     },
     summary = [=[Pack Beasts are beasts located in Breaking Grounds in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155208,
@@ -3602,7 +3552,7 @@ NS.RegisterNamedMob(76815, {
 -- === END: 76815 ===
 
 -- === ENTRY: 80659 ===
--- generated: 1fee7e743222
+-- generated: 371301031607
 NS.RegisterNamedMob(80659, {
     name = "Supercharged Siegemaker",
     subtitle = "Siegemaker",
@@ -3615,7 +3565,6 @@ NS.RegisterNamedMob(80659, {
         { "Location", "Blackrock Foundry" },
     },
     summary = [=[Supercharged Siegemakers are siegemakers located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blackiron Plating",
@@ -3663,7 +3612,7 @@ NS.RegisterNamedMob(78352, {
 -- === END: 78352 ===
 
 -- === ENTRY: 87771 ===
--- generated: bb7a0771cce8
+-- generated: 096fcd1da4ec
 NS.RegisterNamedMob(87771, {
     name = "Slagshop Worker",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan, alternate Bleeding Hollow clan",
@@ -3678,7 +3627,6 @@ NS.RegisterNamedMob(87771, {
         { "Status", "Killable" },
     },
     summary = [=[Slagshop Workers are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175987,
@@ -3702,7 +3650,7 @@ NS.RegisterNamedMob(87771, {
 -- === END: 87771 ===
 
 -- === ENTRY: 80526 ===
--- generated: caf99187ce3f
+-- generated: 3c7b9e6df18b
 NS.RegisterNamedMob(80526, {
     name = "Stubborn Ironhoof",
     subtitle = "Clefthoof",
@@ -3716,7 +3664,6 @@ NS.RegisterNamedMob(80526, {
         { "Status", "Killable" },
     },
     summary = [=[Stubborn Ironhooves are clefthooves found in the Workshop of Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -3747,7 +3694,7 @@ NS.RegisterNamedMob(80526, {
 -- === END: 80526 ===
 
 -- === ENTRY: 77342 ===
--- generated: 3cb8bd287615
+-- generated: d92b43e3cbda
 NS.RegisterNamedMob(77342, {
     name = "Siegemaker",
     subtitle = "Siegemaker · alternate Blackrock clan",
@@ -3761,7 +3708,6 @@ NS.RegisterNamedMob(77342, {
         { "Location", "Blackrock Foundry" },
     },
     summary = [=[Siegemakers are siegemakers located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blackiron Plating",
@@ -3788,7 +3734,7 @@ NS.RegisterNamedMob(77342, {
 -- === END: 77342 ===
 
 -- === ENTRY: 80654 ===
--- generated: c2b14a861792
+-- generated: a1b817e14947
 NS.RegisterNamedMob(80654, {
     name = "Reinforced Siegemaker",
     subtitle = "Siegemaker",
@@ -3801,7 +3747,6 @@ NS.RegisterNamedMob(80654, {
         { "Location", "Blackrock Foundry" },
     },
     summary = [=[Reinforced Siegemakers are siegemakers located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blackiron Plating",
@@ -3828,7 +3773,7 @@ NS.RegisterNamedMob(80654, {
 -- === END: 80654 ===
 
 -- === ENTRY: 80423 ===
--- generated: 847e393c3017
+-- generated: c5c6f3ee6c55
 NS.RegisterNamedMob(80423, {
     name = "Thunderlord Beast-Tender",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -3843,7 +3788,6 @@ NS.RegisterNamedMob(80423, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Beast-Tenders are orcs found in the Workshop of Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162602,
@@ -3869,7 +3813,7 @@ NS.RegisterNamedMob(80423, {
 -- === END: 80423 ===
 
 -- === ENTRY: aknor_steelbringer ===
--- generated: bab0bc10651a
+-- generated: 85175d215418
 NS.RegisterNamedMob("aknor_steelbringer", {
     name = "Aknor Steelbringer",
     subtitle = "Orc · Adventurers",
@@ -3888,7 +3832,6 @@ NS.RegisterNamedMob("aknor_steelbringer", {
 
         He can also be seen watching fights between garrison commanders in the Coliseum of Highmaul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 156018,
@@ -3969,7 +3912,7 @@ NS.RegisterNamedMob("aknor_steelbringer", {
 -- === END: aknor_steelbringer ===
 
 -- === ENTRY: 87411 ===
--- generated: 01f9e687407a
+-- generated: 7ad107a7dab3
 NS.RegisterNamedMob(87411, {
     name = "Workshop Guardian",
     subtitle = "Orc · Iron Horde",
@@ -3984,7 +3927,6 @@ NS.RegisterNamedMob(87411, {
         { "Status", "Killable" },
     },
     summary = [=[Workshop Guardians are orcs located in Blackrock Foundry.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175624,

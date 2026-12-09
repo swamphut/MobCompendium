@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 46145 ===
--- generated: dd1c6903e255
+-- generated: f9cece5a5f39
 NS.RegisterNamedMob(46145, {
     name = "Bloodgorged Ettin",
     subtitle = "Ettin · Bloodeye clan, Twilight's Hammer",
@@ -23,7 +23,6 @@ NS.RegisterNamedMob(46145, {
 
         During the Twilight Ascension, they were members of the Twilight's Blade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88421,
@@ -46,7 +45,7 @@ NS.RegisterNamedMob(46145, {
 -- === END: 46145 ===
 
 -- === ENTRY: 47769 ===
--- generated: 43ba2797f9e5
+-- generated: 6dd770b1c690
 NS.RegisterNamedMob(47769, {
     name = "Barkmutt",
     subtitle = "Worg",
@@ -60,7 +59,6 @@ NS.RegisterNamedMob(47769, {
         { "Status", "Killable" },
     },
     summary = [=[Barkmutt is a worg located at Glopgut's Hollow in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32919,
@@ -74,7 +72,7 @@ NS.RegisterNamedMob(47769, {
 -- === END: 47769 ===
 
 -- === ENTRY: 46259 ===
--- generated: fdf8ac5c0b44
+-- generated: 07e1b0d18d56
 NS.RegisterNamedMob(46259, {
     name = "Aetharon",
     subtitle = "Elemental ascendant · Twilight's Hammer",
@@ -91,7 +89,6 @@ NS.RegisterNamedMob(46259, {
     summary = [=[
         Aetharon is an elemental ascendant located on a floating platform above the Twilight Citadel in the Twilight Highlands. Using the Air Portal Controller shrinks him, becoming Debilitated Aetharon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57780,
@@ -124,7 +121,7 @@ NS.RegisterNamedMob(46259, {
 -- === END: 46259 ===
 
 -- === ENTRY: 45358 ===
--- generated: 53776f5347af
+-- generated: 94e5fc1d6eac
 NS.RegisterNamedMob(45358, {
     name = "Bound Fleshburner",
     subtitle = "Bound fire elemental · Twilight's Hammer",
@@ -141,7 +138,6 @@ NS.RegisterNamedMob(45358, {
     summary = [=[
         Bound Fleshburners are bound fire elementals located in the Ruins of Drakgor in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13729,
@@ -169,7 +165,7 @@ NS.RegisterNamedMob(45358, {
 -- === END: 45358 ===
 
 -- === ENTRY: 49234 ===
--- generated: 349e7616bb15
+-- generated: cfde786e025a
 NS.RegisterNamedMob(49234, {
     name = "The Beast Unleashed",
     subtitle = "N'raqi",
@@ -185,7 +181,6 @@ NS.RegisterNamedMob(49234, {
     summary = [=[
         The Beast Unleashed is a faceless one, a corrupted, twisted monster that Grundy MacGraff transforms into during the wedding of Fanny Thundermar and Keegan Firebeard within Kirthaven in the Twilight Highlands. Grundy heard the whisperings from the Maw of Madness before the wedding, though no one took note, and it appears that this caused his fall into darkness.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93717,
@@ -220,7 +215,7 @@ NS.RegisterNamedMob(49234, {
 -- === END: 49234 ===
 
 -- === ENTRY: blood_of_isorath ===
--- generated: e138033a0311
+-- generated: 77615ac71351
 NS.RegisterNamedMob("blood_of_isorath", {
     name = "Blood of Iso'rath",
     subtitle = "Ooze",
@@ -234,7 +229,6 @@ NS.RegisterNamedMob("blood_of_isorath", {
         { "Status", "Killable" },
     },
     summary = [=[Blood of Iso'rath are oozes located in Iso'rath in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89226,
@@ -258,7 +252,7 @@ NS.RegisterNamedMob("blood_of_isorath", {
 -- === END: blood_of_isorath ===
 
 -- === ENTRY: 46258 ===
--- generated: 8d6fe3a1061b
+-- generated: 865fe3247a57
 NS.RegisterNamedMob(46258, {
     name = "Apexar",
     subtitle = "Elemental ascendant · Twilight's Hammer",
@@ -276,7 +270,6 @@ NS.RegisterNamedMob(46258, {
     summary = [=[
         Apexar is an elemental ascendant located at the Twilight Citadel in the Twilight Highlands. Using the Earth Portal Controller shrinks him, becoming Debilitated Apexar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82839,
@@ -311,7 +304,7 @@ NS.RegisterNamedMob(46258, {
 -- === END: 46258 ===
 
 -- === ENTRY: 47410 ===
--- generated: 5d655d440e96
+-- generated: ebcb851911d0
 NS.RegisterNamedMob(47410, {
     name = "Bound Groundshaker",
     subtitle = "Bound earth elemental · Twilight's Hammer",
@@ -326,7 +319,6 @@ NS.RegisterNamedMob(47410, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Groundshakers are bound earth elementals located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86725,
@@ -344,7 +336,7 @@ NS.RegisterNamedMob(47410, {
 -- === END: 47410 ===
 
 -- === ENTRY: 45795 ===
--- generated: 27038390cc49
+-- generated: 52129d75156e
 NS.RegisterNamedMob(45795, {
     name = "Bloodeye Magelord",
     subtitle = "Ogre mage · Bloodeye clan, Twilight's Hammer",
@@ -359,7 +351,6 @@ NS.RegisterNamedMob(45795, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodeye Magelords are ogre mages found at the Twilight Gate in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44332,
@@ -384,7 +375,7 @@ NS.RegisterNamedMob(45795, {
 -- === END: 45795 ===
 
 -- === ENTRY: 45182 ===
--- generated: 1c589a811f60
+-- generated: a79454793cbd
 NS.RegisterNamedMob(45182, {
     name = "Blackscale Seacaller",
     subtitle = "Naga · Blackscale",
@@ -401,7 +392,6 @@ NS.RegisterNamedMob(45182, {
     summary = [=[
         Blackscale Seacallers are naga found in the Obsidian Breakers off the shores of the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -433,7 +423,7 @@ NS.RegisterNamedMob(45182, {
 -- === END: 45182 ===
 
 -- === ENTRY: 46018 ===
--- generated: 570bb1a3fa2c
+-- generated: cd06278b8e71
 NS.RegisterNamedMob(46018, {
     name = "Beeble'phod",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -450,7 +440,6 @@ NS.RegisterNamedMob(46018, {
     summary = [=[
         Beeble'phod is an ogre located at the Den of the Disciples in the Twilight Highlands. He is one of Cho'gall's disciples.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -478,7 +467,7 @@ NS.RegisterNamedMob(46018, {
 -- === END: 46018 ===
 
 -- === ENTRY: 47422 ===
--- generated: 29ba9ef5b098
+-- generated: 9d109693aea9
 NS.RegisterNamedMob(47422, {
     name = "Baited Black Drake",
     subtitle = "Black drake · Black dragonflight",
@@ -493,7 +482,6 @@ NS.RegisterNamedMob(47422, {
         { "Location", "Twilight Highlands" },
     },
     summary = [=[Baited Black Drakes are black drakes located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8873,
@@ -507,7 +495,7 @@ NS.RegisterNamedMob(47422, {
 -- === END: 47422 ===
 
 -- === ENTRY: 46399 ===
--- generated: b04eebc1bf5f
+-- generated: 920303066461
 NS.RegisterNamedMob(46399, {
     name = "Blindeye the Guardian",
     subtitle = "Ettin",
@@ -521,7 +509,6 @@ NS.RegisterNamedMob(46399, {
         { "Status", "Killable" },
     },
     summary = [=[Blindeye the Guardian is an ettin found in the Altar of Ascension in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79877,
@@ -558,7 +545,7 @@ NS.RegisterNamedMob(46399, {
 -- === END: 46399 ===
 
 -- === ENTRY: 45787 ===
--- generated: f96799bc75bf
+-- generated: cd66a38a9a7b
 NS.RegisterNamedMob(45787, {
     name = "Bloodeye Brute",
     subtitle = "Ogre · Bloodeye clan, Twilight's Hammer",
@@ -573,7 +560,6 @@ NS.RegisterNamedMob(45787, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodeye Brutes are ogres found at the Twilight Gate in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63227,
@@ -601,7 +587,7 @@ NS.RegisterNamedMob(45787, {
 -- === END: 45787 ===
 
 -- === ENTRY: 45984 ===
--- generated: cbaeb6200ba5
+-- generated: 3146620e83f9
 NS.RegisterNamedMob(45984, {
     name = "Blackscale Raider",
     subtitle = "Naga · Blackscale",
@@ -616,7 +602,6 @@ NS.RegisterNamedMob(45984, {
         { "Status", "Killable" },
     },
     summary = [=[Blackscale Raiders are naga located at the Slithering Cove in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81020,
@@ -635,7 +620,7 @@ NS.RegisterNamedMob(45984, {
 -- === END: 45984 ===
 
 -- === ENTRY: 45179 ===
--- generated: 1df77a059a2b
+-- generated: 0b9605b6169f
 NS.RegisterNamedMob(45179, {
     name = "Blackscale Myrmidon",
     subtitle = "Naga · Blackscale",
@@ -650,7 +635,6 @@ NS.RegisterNamedMob(45179, {
         { "Status", "Killable" },
     },
     summary = [=[Blackscale Myrmidons are naga located at Obsidian Breakers in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -673,7 +657,7 @@ NS.RegisterNamedMob(45179, {
 -- === END: 45179 ===
 
 -- === ENTRY: 47960 ===
--- generated: ca1a71099973
+-- generated: e2eae7156512
 NS.RegisterNamedMob(47960, {
     name = "Brain of Iso'rath",
     subtitle = "Named Creature",
@@ -684,7 +668,6 @@ NS.RegisterNamedMob(47960, {
         { "Location", "Twilight Highlands" },
     },
     summary = [=[The Brain of Iso'rath is the final boss of the Iso'rath quest chain in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91100,
@@ -718,7 +701,7 @@ NS.RegisterNamedMob(47960, {
 -- === END: 47960 ===
 
 -- === ENTRY: 46947 ===
--- generated: 5f2e7ac153f3
+-- generated: df0f6abdb083
 NS.RegisterNamedMob(46947, {
     name = "Cadaver Collage",
     subtitle = "Mutated abomination",
@@ -734,7 +717,6 @@ NS.RegisterNamedMob(46947, {
     summary = [=[
         Cadaver Collage is the creation of the insane Forsaken, Calder Gray. It is one of the matches in the Crucible of Carnage in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88607,
@@ -772,7 +754,7 @@ NS.RegisterNamedMob(46947, {
 -- === END: 46947 ===
 
 -- === ENTRY: 45985 ===
--- generated: de40d6954bbc
+-- generated: bc044aac8196
 NS.RegisterNamedMob(45985, {
     name = "Blackscale Mistress",
     subtitle = "Naga · Blackscale",
@@ -787,7 +769,6 @@ NS.RegisterNamedMob(45985, {
         { "Status", "Killable" },
     },
     summary = [=[Blackscale Mistresses are naga located in Slithering Cove in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -833,7 +814,7 @@ NS.RegisterNamedMob(47115, {
 -- === END: 47115 ===
 
 -- === ENTRY: 43390 ===
--- generated: 5be37b060fdc
+-- generated: 1784e121510b
 NS.RegisterNamedMob(43390, {
     name = "Dragonmaw Enforcer",
     subtitle = "Orc",
@@ -850,7 +831,6 @@ NS.RegisterNamedMob(43390, {
     summary = [=[
         Dragonmaw Enforcers are orcs located in Dragonmaw Port in Twilight Highlands. When first encountered, they are hostile. Upon Mor'ghor's death, they are friendly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82836,
@@ -879,7 +859,7 @@ NS.RegisterNamedMob(43390, {
 -- === END: 43390 ===
 
 -- === ENTRY: 46949 ===
--- generated: 3f420bb0dfdc
+-- generated: 35754a28c9e0
 NS.RegisterNamedMob(46949, {
     name = "Emberscar the Devourer",
     subtitle = "Elemental ascendant · Twilight's Hammer",
@@ -897,7 +877,6 @@ NS.RegisterNamedMob(46949, {
     summary = [=[
         Emberscar the Devourer is an elemental ascendant. He is one of the matches in the Crucible of Carnage in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90446,
@@ -920,7 +899,7 @@ NS.RegisterNamedMob(46949, {
 -- === END: 46949 ===
 
 -- === ENTRY: 46328 ===
--- generated: 5beb242d3df9
+-- generated: e9e114864f50
 NS.RegisterNamedMob(46328, {
     name = "Enslaved Tempest",
     subtitle = "Bound air elemental · Twilight's Hammer",
@@ -937,7 +916,6 @@ NS.RegisterNamedMob(46328, {
     summary = [=[
         Enslaved Tempests are bound air elementals located at the Twilight Citadel in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57780,
@@ -960,7 +938,7 @@ NS.RegisterNamedMob(46328, {
 -- === END: 46328 ===
 
 -- === ENTRY: 46256 ===
--- generated: fbf8bc730f7e
+-- generated: 3144871c5f51
 NS.RegisterNamedMob(46256, {
     name = "Edemantus",
     subtitle = "Elemental ascendant · Twilight's Hammer",
@@ -977,7 +955,6 @@ NS.RegisterNamedMob(46256, {
     summary = [=[
         Edemantus is an elemental ascendant located at the Twilight Citadel in the Twilight Highlands. Using the Water Portal Controller shrinks him, becoming Debilitated Edemantus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -1010,7 +987,7 @@ NS.RegisterNamedMob(46256, {
 -- === END: 46256 ===
 
 -- === ENTRY: 54968 ===
--- generated: 99626dca5f8a
+-- generated: 3bc9fba37dd0
 NS.RegisterNamedMob(54968, {
     name = "Asira Dawnslayer",
     subtitle = "Blood elf · Twilight's Hammer",
@@ -1026,7 +1003,6 @@ NS.RegisterNamedMob(54968, {
         { "Status", "Killable" },
     },
     summary = [=[Asira Dawnslayer is the second boss to appear in the Hour of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mark of Silence",
@@ -1136,7 +1112,7 @@ NS.RegisterNamedMob(54968, {
 -- === END: 54968 ===
 
 -- === ENTRY: 46327 ===
--- generated: 9a310beb1859
+-- generated: 8b8147b57df4
 NS.RegisterNamedMob(46327, {
     name = "Enslaved Inferno",
     subtitle = "Bound fire elemental",
@@ -1152,7 +1128,6 @@ NS.RegisterNamedMob(46327, {
     summary = [=[
         Enslaved Infernos are bound fire elementals located at the Twilight Citadel in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -1175,7 +1150,7 @@ NS.RegisterNamedMob(46327, {
 -- === END: 46327 ===
 
 -- === ENTRY: 46329 ===
--- generated: 3eb6084c04ca
+-- generated: 0bdb7cffd827
 NS.RegisterNamedMob(46329, {
     name = "Enslaved Waterspout",
     subtitle = "Bound water elemental",
@@ -1189,7 +1164,6 @@ NS.RegisterNamedMob(46329, {
         { "Status", "Killable" },
     },
     summary = [=[Enslaved Waterspouts are bound water elementals located in Loch Verrall in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -1214,7 +1188,7 @@ NS.RegisterNamedMob(46329, {
 -- === END: 46329 ===
 
 -- === ENTRY: 46202 ===
--- generated: 17169f9f7528
+-- generated: 9c545fed26a6
 NS.RegisterNamedMob(46202, {
     name = "Dark Assassin",
     subtitle = "Shade · Twilight's Hammer",
@@ -1229,7 +1203,6 @@ NS.RegisterNamedMob(46202, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Assassins are shades located throught the Twilight Citadel in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -1259,7 +1232,7 @@ NS.RegisterNamedMob(46202, {
 -- === END: 46202 ===
 
 -- === ENTRY: 46785 ===
--- generated: 24bfeffbda71
+-- generated: 0f25852b15db
 NS.RegisterNamedMob(46785, {
     name = "Lord Cannon",
     subtitle = "Fire revenant",
@@ -1275,7 +1248,6 @@ NS.RegisterNamedMob(46785, {
     summary = [=[
         Lord Cannon is a fire revenant located at Cannon's Inferno within the Twilight Highlands. After a shaky truce with Countess Verrall, he is now against her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -1323,7 +1295,7 @@ NS.RegisterNamedMob(46785, {
 -- === END: 46785 ===
 
 -- === ENTRY: 46341 ===
--- generated: 9fd68015d0af
+-- generated: 9bb600c3a2b4
 NS.RegisterNamedMob(46341, {
     name = "Dame Alys Finnsson",
     subtitle = "Worgen · Twilight's Hammer",
@@ -1340,7 +1312,6 @@ NS.RegisterNamedMob(46341, {
     summary = [=[
         Dame Alys Finnsson is a worgen, affiliated with the Twilight's Hammer, found at the Twilight Citadel in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25602,
@@ -1370,7 +1341,7 @@ NS.RegisterNamedMob(46341, {
 -- === END: 46341 ===
 
 -- === ENTRY: 46205 ===
--- generated: a4fb7e0f837b
+-- generated: c17df3dcaa39
 NS.RegisterNamedMob(46205, {
     name = "Citadel Veteran",
     subtitle = "Twilight's Hammer",
@@ -1385,7 +1356,6 @@ NS.RegisterNamedMob(46205, {
     summary = [=[
         Citadel Veterans are humans, orcs, jungle trolls, and Dark Iron dwarves located at the Twilight Citadel in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -1415,7 +1385,7 @@ NS.RegisterNamedMob(46205, {
 -- === END: 46205 ===
 
 -- === ENTRY: 45395 ===
--- generated: 2079a73829ca
+-- generated: 78963e31dbcd
 NS.RegisterNamedMob(45395, {
     name = "Faceless Soulclaimer",
     subtitle = "N'raqi",
@@ -1429,7 +1399,6 @@ NS.RegisterNamedMob(45395, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Soulclaimers are n'raqi located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32712,
@@ -1443,7 +1412,7 @@ NS.RegisterNamedMob(45395, {
 -- === END: 45395 ===
 
 -- === ENTRY: 46204 ===
--- generated: 5a8a41267642
+-- generated: e59c656cc352
 NS.RegisterNamedMob(46204, {
     name = "Corrupted Elementalist",
     subtitle = "Twilight's Hammer",
@@ -1457,7 +1426,6 @@ NS.RegisterNamedMob(46204, {
     summary = [=[
         Corrupted Elementalists are corrupted twilight dragonspawn, elven, gnome, and Forsaken elementalists in the service of Twilight's Hammer. They are located at Twilight Citadel in Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32734,
@@ -1509,7 +1477,7 @@ NS.RegisterNamedMob(46204, {
 -- === END: 46204 ===
 
 -- === ENTRY: 46580 ===
--- generated: 6ee5523720d1
+-- generated: e32ba6891541
 NS.RegisterNamedMob(46580, {
     name = "Elementium Spinner",
     subtitle = "Shale spider",
@@ -1523,7 +1491,6 @@ NS.RegisterNamedMob(46580, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Shale Spiders are shale spiders located in the Elementium Depths in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1546,7 +1513,7 @@ NS.RegisterNamedMob(46580, {
 -- === END: 46580 ===
 
 -- === ENTRY: 46579 ===
--- generated: baa34556f3ec
+-- generated: 1c3e9fde6c5d
 NS.RegisterNamedMob(46579, {
     name = "Depths Overseer",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -1561,7 +1528,6 @@ NS.RegisterNamedMob(46579, {
         { "Status", "Killable" },
     },
     summary = [=[Depths Overseers are ogre mages located in the Elementium Depths in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80117,
@@ -1630,7 +1596,7 @@ NS.RegisterNamedMob(43394, {
 -- === END: 43394 ===
 
 -- === ENTRY: 48015 ===
--- generated: 0b993a41bc45
+-- generated: 923dc9f208fe
 NS.RegisterNamedMob(48015, {
     name = "Magmalord Falthazar",
     subtitle = "Elemental ascendant",
@@ -1648,7 +1614,6 @@ NS.RegisterNamedMob(48015, {
 
         Colin Thundermar wants him killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87487,
@@ -1685,7 +1650,7 @@ NS.RegisterNamedMob(48015, {
 -- === END: 48015 ===
 
 -- === ENTRY: 46624 ===
--- generated: a50042db1ee6
+-- generated: a740fb0df58d
 NS.RegisterNamedMob(46624, {
     name = "Darunga",
     subtitle = "Ettin · Twilight's Hammer",
@@ -1702,7 +1667,6 @@ NS.RegisterNamedMob(46624, {
     summary = [=[
         Darunga is an ettin, a giant humanoid loyal to the Twilight's Hammer. He is responsible for the attack on the Dunwald clan's town in the Twilight Highlands, leading the Twilight forces that brought it to ruin, settling buildings ablaze and slaughtered the inhabitants. Flynn Dunwald and his brothers fight the monstrosity during the below quest, aided by players at the Dunwald Town Square.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93738,
@@ -1744,7 +1708,7 @@ NS.RegisterNamedMob(47976, {
 -- === END: 47976 ===
 
 -- === ENTRY: 46009 ===
--- generated: 8337b1d004d7
+-- generated: d7ac1ec17fd6
 NS.RegisterNamedMob(46009, {
     name = "Fathom-Lord Heth'Jatar",
     subtitle = "Naga · Blackscale, Twilight's Hammer",
@@ -1761,7 +1725,6 @@ NS.RegisterNamedMob(46009, {
     summary = [=[
         Fathom-Lord Heth'Jatar is a naga located in the Twilight Highlands north-west of the Dragonmaw Port. He is leading the attack against the Horde and is the leader of the Blackscale naga. He can only be summoned by blowing the Heth'Jatari Conch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -1797,7 +1760,7 @@ NS.RegisterNamedMob(46009, {
 -- === END: 46009 ===
 
 -- === ENTRY: 49582 ===
--- generated: 0e36d2131092
+-- generated: 147f827027c0
 NS.RegisterNamedMob(49582, {
     name = "Frenzied Thresher (Twilight Highlands)",
     subtitle = "Thresher shark",
@@ -1810,7 +1773,6 @@ NS.RegisterNamedMob(49582, {
         { "Location", "Twilight Highlands" },
     },
     summary = [=[Frenzied Threshers are thresher sharks found in Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -1873,7 +1835,7 @@ NS.RegisterNamedMob(48000, {
 -- === END: 48000 ===
 
 -- === ENTRY: 47768 ===
--- generated: 19cc74d49d89
+-- generated: e8370700921f
 NS.RegisterNamedMob(47768, {
     name = "Glopgut Hurler",
     subtitle = "Ogre · Glopgut",
@@ -1889,7 +1851,6 @@ NS.RegisterNamedMob(47768, {
         { "Status", "Killable" },
     },
     summary = [=[Glopgut Hurlers are ogres located in Glopgut's Hollow in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85257,
@@ -1918,7 +1879,7 @@ NS.RegisterNamedMob(47768, {
 -- === END: 47768 ===
 
 -- === ENTRY: 47765 ===
--- generated: 7468cb4f436f
+-- generated: aa28d9bf057d
 NS.RegisterNamedMob(47765, {
     name = "Glopgut Pounder",
     subtitle = "Ogre · Glopgut",
@@ -1934,7 +1895,6 @@ NS.RegisterNamedMob(47765, {
         { "Status", "Killable" },
     },
     summary = [=[Glopgut Pounders are ogres located in Glopgut's Hollow in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80182,
@@ -1965,7 +1925,7 @@ NS.RegisterNamedMob(47765, {
 -- === END: 47765 ===
 
 -- === ENTRY: 46970 ===
--- generated: 696ea03b5119
+-- generated: 7ded74d8a593
 NS.RegisterNamedMob(46970, {
     name = "Highland Elk",
     subtitle = "Stag",
@@ -1979,7 +1939,6 @@ NS.RegisterNamedMob(46970, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Elks are elks found in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -2002,7 +1961,7 @@ NS.RegisterNamedMob(46970, {
 -- === END: 46970 ===
 
 -- === ENTRY: 46944 ===
--- generated: 8beee936633a
+-- generated: 39fc997f0739
 NS.RegisterNamedMob(46944, {
     name = "Hurp'derp",
     subtitle = "Ogre lord · Twilight's Hammer",
@@ -2017,7 +1976,6 @@ NS.RegisterNamedMob(46944, {
         { "Status", "Killable" },
     },
     summary = [=[Hurp'derp is an ogre lord located at the Crucible of Carnage in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91933,
@@ -2080,7 +2038,7 @@ NS.RegisterNamedMob(46971, {
 -- === END: 46971 ===
 
 -- === ENTRY: 48498 ===
--- generated: 60d3a3e3d1df
+-- generated: 57e4d2ac4e29
 NS.RegisterNamedMob(48498, {
     name = "Glopgut Basher",
     subtitle = "Ogre · Glopgut",
@@ -2095,7 +2053,6 @@ NS.RegisterNamedMob(48498, {
         { "Status", "Killable" },
     },
     summary = [=[Glopgut Bashers are ogres located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80182,
@@ -2123,7 +2080,7 @@ NS.RegisterNamedMob(48498, {
 -- === END: 48498 ===
 
 -- === ENTRY: 46153 ===
--- generated: 93804c9c1acd
+-- generated: da46391816c3
 NS.RegisterNamedMob(46153, {
     name = "Highland Worg",
     subtitle = "Worg",
@@ -2138,7 +2095,6 @@ NS.RegisterNamedMob(46153, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Worgs are worgs found in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -2159,7 +2115,7 @@ NS.RegisterNamedMob(46153, {
 -- === END: 46153 ===
 
 -- === ENTRY: 47372 ===
--- generated: 329ad49a6a6c
+-- generated: 0b8ae428619d
 NS.RegisterNamedMob(47372, {
     name = "Gloomwing",
     subtitle = "Black drake · Black dragonflight",
@@ -2177,7 +2133,6 @@ NS.RegisterNamedMob(47372, {
     summary = [=[
         Gloomwings are black drakes found consuming Keeland Doyle and his group at the Obsidian Forest in the Twilight Highlands. One is a companion of Torg Drakeflayer at the Boneyard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88515,
@@ -2217,7 +2172,7 @@ NS.RegisterNamedMob(48688, {
 -- === END: 48688 ===
 
 -- === ENTRY: 48786 ===
--- generated: db5f17cce474
+-- generated: 13088e93b93a
 NS.RegisterNamedMob(48786, {
     name = "Highlands Clucker",
     subtitle = "Bush chicken",
@@ -2232,7 +2187,6 @@ NS.RegisterNamedMob(48786, {
         { "Status", "Killable" },
     },
     summary = [=[Highlands Cluckers are bush chickens found in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307391,
@@ -2260,7 +2214,7 @@ NS.RegisterNamedMob(48786, {
 -- === END: 48786 ===
 
 -- === ENTRY: 47391 ===
--- generated: 9b1c06ac170e
+-- generated: cc0322c286a9
 NS.RegisterNamedMob(47391, {
     name = "Highland Black Drake",
     subtitle = "Black drake · Black dragonflight",
@@ -2277,7 +2231,6 @@ NS.RegisterNamedMob(47391, {
     summary = [=[
         Highland Black Drakes are black drakes located at Dunwald Hovel, Black Drake Roost, and Dunwald Ruins in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8873,
@@ -2291,7 +2244,7 @@ NS.RegisterNamedMob(47391, {
 -- === END: 47391 ===
 
 -- === ENTRY: 48480 ===
--- generated: 8c40a2717c37
+-- generated: 3734a3fb6fa3
 NS.RegisterNamedMob(48480, {
     name = "Brogg Glopgut",
     subtitle = "Ogre lord · Glopgut, Twilight's Hammer",
@@ -2306,7 +2259,6 @@ NS.RegisterNamedMob(48480, {
         { "Status", "Killable" },
     },
     summary = [=[Brogg Glopgut is an ogre lord located in Glopgut's Hollow in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8374,
@@ -2339,7 +2291,7 @@ NS.RegisterNamedMob(48480, {
 -- === END: 48480 ===
 
 -- === ENTRY: 48479 ===
--- generated: c854fdaf7141
+-- generated: 96665aac4952
 NS.RegisterNamedMob(48479, {
     name = "Glopgut Warhound",
     subtitle = "Worg · Glopgut",
@@ -2354,7 +2306,6 @@ NS.RegisterNamedMob(48479, {
         { "Status", "Killable" },
     },
     summary = [=[Glopgut Warhounds are worgs located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32919,
@@ -2368,7 +2319,7 @@ NS.RegisterNamedMob(48479, {
 -- === END: 48479 ===
 
 -- === ENTRY: 44011 ===
--- generated: 90a0c3e709cf
+-- generated: 3b52b6d165a0
 NS.RegisterNamedMob(44011, {
     name = "Muddied Water Elemental",
     subtitle = "Water elemental",
@@ -2384,7 +2335,6 @@ NS.RegisterNamedMob(44011, {
     summary = [=[
         Muddied Water Elementals are found along the Verrall River in the Twilight Highlands. Activities of the Twilight's Hammer further upstream have stirred up the water elementals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -2413,7 +2363,7 @@ NS.RegisterNamedMob(44011, {
 -- === END: 44011 ===
 
 -- === ENTRY: 47171 ===
--- generated: 16b3a5f25a48
+-- generated: 51b2b4d9d8e6
 NS.RegisterNamedMob(47171, {
     name = "Korthalon",
     subtitle = "Blood elf · Twilight's Hammer",
@@ -2429,7 +2379,6 @@ NS.RegisterNamedMob(47171, {
     summary = [=[
         Korthalon is a blood elf located at Thundermar Ruins in the Twilight Highlands. He is performing a ritual on Wildhammer dwarves in a basement of a hut.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31516,
@@ -2465,7 +2414,7 @@ NS.RegisterNamedMob(47171, {
 -- === END: 47171 ===
 
 -- === ENTRY: 45183 ===
--- generated: a468006609bd
+-- generated: 4261798fa83b
 NS.RegisterNamedMob(45183, {
     name = "Ophelia",
     subtitle = "Naga · Blackscale",
@@ -2483,7 +2432,6 @@ NS.RegisterNamedMob(45183, {
     summary = [=[
         Ophelia is a naga sea witch responsible for the destruction of several Alliance ships and the deaths of untold crew within the Obsidian Breakers in the Twilight Highlands. Her sweet music, coupled with her night elf illusion, proves too much for many to resist. Ephram Hardstone asks adventurers to help kill her for the quest Siren's Song (quest). She first appears as a night elf rising from the sea only. When she reveals her true form, she kills the entranced Stranded Crewmen gathered around her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32139,
@@ -2518,7 +2466,7 @@ NS.RegisterNamedMob(45183, {
 -- === END: 45183 ===
 
 -- === ENTRY: 46342 ===
--- generated: b48091b30d52
+-- generated: aa29574e353c
 NS.RegisterNamedMob(46342, {
     name = "Master Klem",
     subtitle = "Human · Twilight's Hammer",
@@ -2533,7 +2481,6 @@ NS.RegisterNamedMob(46342, {
         { "Status", "Killable" },
     },
     summary = [=[Master Klem is a human found in the Twilight Citadel in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61041,
@@ -2578,7 +2525,7 @@ NS.RegisterNamedMob(46342, {
 -- === END: 46342 ===
 
 -- === ENTRY: 45099 ===
--- generated: 489007dde695
+-- generated: 404deebc3080
 NS.RegisterNamedMob(45099, {
     name = "Magmatooth",
     subtitle = "Fire elemental",
@@ -2597,7 +2544,6 @@ NS.RegisterNamedMob(45099, {
 
         During the events of the Undermine revolution, Magmatooth was summoned during the heist at Blackwater Marina. The elemental revealed he hated the Undermine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13729,
@@ -2635,7 +2581,7 @@ NS.RegisterNamedMob(45099, {
 -- === END: 45099 ===
 
 -- === ENTRY: 50138 ===
--- generated: 5f7d68efc4db
+-- generated: 226e316cec22
 NS.RegisterNamedMob(50138, {
     name = "Karoma",
     subtitle = "Wolf",
@@ -2653,7 +2599,6 @@ NS.RegisterNamedMob(50138, {
 
         Interestingly, Karoma is also one of the 2 rare tamable mobs that roam the Twilight Highlands, the other being the lion Sambas, who is found in the northern part of the highlands, while Karoma is found around the Devouring Breach (east of Bloodgulch, northeast of the Crucible of Carnage, south and southeast of Firebeard's Patrol) and south and southeast of the Dunwald Ruins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3149,
@@ -2676,7 +2621,7 @@ NS.RegisterNamedMob(50138, {
 -- === END: 50138 ===
 
 -- === ENTRY: 46141 ===
--- generated: de5a41d2d59a
+-- generated: a5fc901e857a
 NS.RegisterNamedMob(46141, {
     name = "Obsidian Pyrewing",
     subtitle = "Black drake · Black dragonflight",
@@ -2691,7 +2636,6 @@ NS.RegisterNamedMob(46141, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Pyrewings are black drakes located in the Obsidian Forest in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88986,
@@ -2709,7 +2653,7 @@ NS.RegisterNamedMob(46141, {
 -- === END: 46141 ===
 
 -- === ENTRY: 47797 ===
--- generated: 1d413873457e
+-- generated: cc150e98fff3
 NS.RegisterNamedMob(47797, {
     name = "Obsidian Charscale",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -2724,7 +2668,6 @@ NS.RegisterNamedMob(47797, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Charscales are black dragonspawn located at the Obsidian Forest in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -2747,7 +2690,7 @@ NS.RegisterNamedMob(47797, {
 -- === END: 47797 ===
 
 -- === ENTRY: 47796 ===
--- generated: 3d0beb9d6dbc
+-- generated: 3bcf0fbdf365
 NS.RegisterNamedMob(47796, {
     name = "Obsidian Viletongue",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -2764,7 +2707,6 @@ NS.RegisterNamedMob(47796, {
     summary = [=[
         Obsidian Viletongues are black dragonspawn located in the Obsidian Forest in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10452,
@@ -2782,7 +2724,7 @@ NS.RegisterNamedMob(47796, {
 -- === END: 47796 ===
 
 -- === ENTRY: 50089 ===
--- generated: 877d342f5497
+-- generated: f5192df0e5b3
 NS.RegisterNamedMob(50089, {
     name = "Julak-Doom",
     subtitle = "Merciless one",
@@ -2797,7 +2739,6 @@ NS.RegisterNamedMob(50089, {
     summary = [=[
         Julak-Doom is a rare elite mob in the Twilight Highlands. It is a merciless one controlling a flesh giant of the same name.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93611,
@@ -2829,7 +2770,7 @@ NS.RegisterNamedMob(50089, {
 -- === END: 50089 ===
 
 -- === ENTRY: 23139 ===
--- generated: 30008f58f94a
+-- generated: e06f8d2969b6
 NS.RegisterNamedMob(23139, {
     name = "Mor'ghor",
     subtitle = "Fel orc · Dragonmaw clan",
@@ -2847,7 +2788,6 @@ NS.RegisterNamedMob(23139, {
     summary = [=[
         Mor'ghor was a high-ranking fel orc of the Dragonmaw clan. In Outland, he appeared as Overlord Mor'ghor, leading the Illidari-loyal Dragonmaw operations at Netherwing Ledge in Shadowmoon Valley, as well as having ties to Sinestra, Deathwing and the black dragonflight. Following the Cataclysm, he traveled back to Azeroth to seize control of the Azerothian Dragonmaws, becoming known as Warchief Mor'ghor. After refusing to cooperate with the Horde in the Twilight Highlands, he was killed by the adventurer and Zaela who succeeded him as the new leader of the clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82033,
@@ -2997,7 +2937,7 @@ NS.RegisterNamedMob(47853, {
 -- === END: 47853 ===
 
 -- === ENTRY: 101625 ===
--- generated: a6745d3fdfbd
+-- generated: 556e48c3f63c
 NS.RegisterNamedMob(101625, {
     name = "Lost Netherwhelp",
     subtitle = "Nether whelp · Netherwing dragonflight",
@@ -3012,7 +2952,6 @@ NS.RegisterNamedMob(101625, {
         { "Status", "Killable" },
     },
     summary = [=[The Lost Netherwhelp is a dragon whelp located at the Twilight Citadel in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16250,
@@ -3040,7 +2979,7 @@ NS.RegisterNamedMob(101625, {
 -- === END: 101625 ===
 
 -- === ENTRY: 45360 ===
--- generated: e61a8e707794
+-- generated: 2a8a848c2a12
 NS.RegisterNamedMob(45360, {
     name = "Omak'Tul",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -3056,7 +2995,6 @@ NS.RegisterNamedMob(45360, {
     summary = [=[
         Omak'Tul is the leader of the Twilight's Hammer clan that are stationed at the Ruins of Drakgor in the Twilight Highlands. He and his subordinates attacked and razed the Dragonmaw encampment and later on captured the Earthen Ring shaman, Earthcaller Yevaa, when she attempted to infiltrate their camp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15091,
@@ -3081,7 +3019,7 @@ NS.RegisterNamedMob(45360, {
 -- === END: 45360 ===
 
 -- === ENTRY: 46343 ===
--- generated: 64fbcb674a9b
+-- generated: 74979b7d99db
 NS.RegisterNamedMob(46343, {
     name = "Mia the Rose",
     subtitle = "Night elf · Twilight's Hammer",
@@ -3096,7 +3034,6 @@ NS.RegisterNamedMob(46343, {
         { "Status", "Killable" },
     },
     summary = [=[Mia the Rose is a night elf found in the Twilight Citadel in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79862,
@@ -3148,7 +3085,7 @@ NS.RegisterNamedMob(46343, {
 -- === END: 46343 ===
 
 -- === ENTRY: 48394 ===
--- generated: 3480b556a1b4
+-- generated: b983d40d890f
 NS.RegisterNamedMob(48394, {
     name = "Obsidian Whelp (Twilight Highlands)",
     subtitle = "Black whelp · Black dragonflight",
@@ -3163,7 +3100,6 @@ NS.RegisterNamedMob(48394, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Whelps are black dragon whelps located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51218,
@@ -3177,7 +3113,7 @@ NS.RegisterNamedMob(48394, {
 -- === END: 48394 ===
 
 -- === ENTRY: 50159 ===
--- generated: 06f0a4d1edaf
+-- generated: e42aa3685cc4
 NS.RegisterNamedMob(50159, {
     name = "Sambas",
     subtitle = "Lion",
@@ -3191,7 +3127,6 @@ NS.RegisterNamedMob(50159, {
         { "Status", "Killable" },
     },
     summary = [=[Sambas is a huge lion who prowls about northern part of the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3149,
@@ -3214,7 +3149,7 @@ NS.RegisterNamedMob(50159, {
 -- === END: 50159 ===
 
 -- === ENTRY: 47226 ===
--- generated: 1fab030aed38
+-- generated: 5cc4746809c5
 NS.RegisterNamedMob(47226, {
     name = "Obsidian Stoneslave",
     subtitle = "Bound earth elemental",
@@ -3230,7 +3165,6 @@ NS.RegisterNamedMob(47226, {
     summary = [=[
         Obsidian Stoneslaves are bound earth elementals located at the Black Breach in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89932,
@@ -3292,7 +3226,7 @@ NS.RegisterNamedMob(47525, {
 -- === END: 47525 ===
 
 -- === ENTRY: 47770 ===
--- generated: 33cd6bfb610e
+-- generated: 0e8712767406
 NS.RegisterNamedMob(47770, {
     name = "Thog",
     subtitle = "Ogre lord · Glopgut, Twilight's Hammer",
@@ -3307,7 +3241,6 @@ NS.RegisterNamedMob(47770, {
         { "Status", "Killable" },
     },
     summary = [=[Thog is an ogre lord found at Glopgut's Hollow in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79884,
@@ -3347,7 +3280,7 @@ NS.RegisterNamedMob(47770, {
 -- === END: 47770 ===
 
 -- === ENTRY: 47407 ===
--- generated: 16179e5cbf4e
+-- generated: 985da289e47d
 NS.RegisterNamedMob(47407, {
     name = "Twilight Earthbinder",
     subtitle = "Orc · Twilight's Hammer",
@@ -3362,7 +3295,6 @@ NS.RegisterNamedMob(47407, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Earthbinders are orcs located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79928,
@@ -3387,7 +3319,7 @@ NS.RegisterNamedMob(47407, {
 -- === END: 47407 ===
 
 -- === ENTRY: 47835 ===
--- generated: 1235dd7dc3b8
+-- generated: fe51ffebc748
 NS.RegisterNamedMob(47835, {
     name = "Scarderis",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -3404,7 +3336,6 @@ NS.RegisterNamedMob(47835, {
     summary = [=[
         Scarderis is a black dragonspawn located at the Obsidian Lair in the Twilight Highlands. He guards the cave leading to Obsidia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -3423,7 +3354,7 @@ NS.RegisterNamedMob(47835, {
 -- === END: 47835 ===
 
 -- === ENTRY: 50085 ===
--- generated: 90c537d37213
+-- generated: 85f9bd3eac38
 NS.RegisterNamedMob(50085, {
     name = "Overlord Sunderfury",
     subtitle = "Elemental ascendant · Twilight's Hammer",
@@ -3440,7 +3371,6 @@ NS.RegisterNamedMob(50085, {
     summary = [=[
         Overlord Sunderfury is an elemental ascendant located at the Black Breach in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80819,
@@ -3470,7 +3400,7 @@ NS.RegisterNamedMob(50085, {
 -- === END: 50085 ===
 
 -- === ENTRY: 42577 ===
--- generated: 4ed4e2d77a6f
+-- generated: c2c19cdae552
 NS.RegisterNamedMob(42577, {
     name = "Twilight Drake Swarmer",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -3487,7 +3417,6 @@ NS.RegisterNamedMob(42577, {
     summary = [=[
         Twilight Drake Swarmers are twilight drakes flying above the Dragonmaw Port in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78143,
@@ -3501,7 +3430,7 @@ NS.RegisterNamedMob(42577, {
 -- === END: 42577 ===
 
 -- === ENTRY: 46838 ===
--- generated: d87ccc19c490
+-- generated: 2c9b468f3efd
 NS.RegisterNamedMob(46838, {
     name = "Subjugated Firestarter",
     subtitle = "Bound fire elemental · Twilight's Hammer",
@@ -3518,7 +3447,6 @@ NS.RegisterNamedMob(46838, {
     summary = [=[
         Subjugated Firestarters are bound fire elementals located at Firebeard's Patrol in the Twilight Highlands. They are only available during the initial quests in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -3541,7 +3469,7 @@ NS.RegisterNamedMob(46838, {
 -- === END: 46838 ===
 
 -- === ENTRY: twilight_abductor ===
--- generated: e3954ad73146
+-- generated: edc0e32f1cf4
 NS.RegisterNamedMob("twilight_abductor", {
     name = "Twilight Abductor",
     subtitle = "Twilight's Hammer",
@@ -3556,7 +3484,6 @@ NS.RegisterNamedMob("twilight_abductor", {
     summary = [=[
         Twilight Abductors are members of the Twilight's Hammer located in Vermillion Redoubt in the Twilight Highlands, who are carrying off Vermillion Eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80182,
@@ -3605,7 +3532,7 @@ NS.RegisterNamedMob("twilight_abductor", {
 -- === END: twilight_abductor ===
 
 -- === ENTRY: 45838 ===
--- generated: a917b44d5fc8
+-- generated: dd2fbe664752
 NS.RegisterNamedMob(45838, {
     name = "Twilight Ettin",
     subtitle = "Ettin · Bloodeye clan, Twilight's Hammer",
@@ -3620,7 +3547,6 @@ NS.RegisterNamedMob(45838, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Ettins are ettins found at the Twilight Gate in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90063,
@@ -3645,7 +3571,7 @@ NS.RegisterNamedMob(45838, {
 -- === END: 45838 ===
 
 -- === ENTRY: 50086 ===
--- generated: 0fa24651c23f
+-- generated: 93d4dc98e488
 NS.RegisterNamedMob(50086, {
     name = "Tarvus the Vile",
     subtitle = "Dragonman",
@@ -3659,7 +3585,6 @@ NS.RegisterNamedMob(50086, {
         { "Status", "Killable" },
     },
     summary = [=[Tarvus the Vile is a rare dragonman found inside the Obsidian Lair in southern Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79857,
@@ -3691,7 +3616,7 @@ NS.RegisterNamedMob(50086, {
 -- === END: 50086 ===
 
 -- === ENTRY: 45359 ===
--- generated: 3fe80ebb4ce0
+-- generated: 89be11b9b564
 NS.RegisterNamedMob(45359, {
     name = "Twilight Captivator",
     subtitle = "Twilight's Hammer",
@@ -3706,7 +3631,6 @@ NS.RegisterNamedMob(45359, {
     summary = [=[
         Twilight Captivators are dwarves, humans, orcs, and Forsaken located in the Ruins of Drakgor in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -3749,7 +3673,7 @@ NS.RegisterNamedMob(45359, {
 -- === END: 45359 ===
 
 -- === ENTRY: 47728 ===
--- generated: 3ce07ddac73c
+-- generated: 3b9cc66c8718
 NS.RegisterNamedMob(47728, {
     name = "Storm Vortex",
     subtitle = "Bound air elemental",
@@ -3763,7 +3687,6 @@ NS.RegisterNamedMob(47728, {
         { "Status", "Killable" },
     },
     summary = [=[Storm Vortexes are bound air elementals located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90046,
@@ -3781,7 +3704,7 @@ NS.RegisterNamedMob(47728, {
 -- === END: 47728 ===
 
 -- === ENTRY: 47409 ===
--- generated: f55a8be96dfc
+-- generated: f2967eaff3d7
 NS.RegisterNamedMob(47409, {
     name = "Twilight Cryomagus",
     subtitle = "Twilight's Hammer",
@@ -3794,7 +3717,6 @@ NS.RegisterNamedMob(47409, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Cryomagi are humans and Forsaken located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79860,
@@ -3836,7 +3758,7 @@ NS.RegisterNamedMob(47409, {
 -- === END: 47409 ===
 
 -- === ENTRY: 46527 ===
--- generated: 2ed8fafcf52c
+-- generated: 57e705277dde
 NS.RegisterNamedMob(46527, {
     name = "Twilight Ambusher",
     subtitle = "Twilight's Hammer",
@@ -3849,7 +3771,6 @@ NS.RegisterNamedMob(46527, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Ambushers are orcs, jungle trolls, and Forsaken located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84836,
@@ -3879,7 +3800,7 @@ NS.RegisterNamedMob(46527, {
 -- === END: 46527 ===
 
 -- === ENTRY: 46162 ===
--- generated: 432a66bf943c
+-- generated: 44144ac56008
 NS.RegisterNamedMob(46162, {
     name = "Tawny Owl",
     subtitle = "Owl",
@@ -3893,7 +3814,6 @@ NS.RegisterNamedMob(46162, {
         { "Status", "Killable" },
     },
     summary = [=[Tawny Owls are owls found in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81119,
@@ -3918,7 +3838,7 @@ NS.RegisterNamedMob(46162, {
 -- === END: 46162 ===
 
 -- === ENTRY: tentacle_of_isorath ===
--- generated: 2a17a0e05f1f
+-- generated: 40d78b5a1ef0
 NS.RegisterNamedMob("tentacle_of_isorath", {
     name = "Tentacle of Iso'rath",
     subtitle = "Tentacle",
@@ -3934,7 +3854,6 @@ NS.RegisterNamedMob("tentacle_of_isorath", {
     summary = [=[
         Tentacles of Iso'rath are tentacles found erupting from the hard ground around the Ring of the Elements in the Twilight Highlands, as well as the Maw of Madness and within Iso'rath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89918,
@@ -3952,7 +3871,7 @@ NS.RegisterNamedMob("tentacle_of_isorath", {
 -- === END: tentacle_of_isorath ===
 
 -- === ENTRY: skullcrusher_the_mountain ===
--- generated: ea96790d764b
+-- generated: 6a5888ffdeee
 NS.RegisterNamedMob("skullcrusher_the_mountain", {
     name = "Skullcrusher the Mountain",
     subtitle = "Gronn · Twilight's Hammer",
@@ -3969,7 +3888,6 @@ NS.RegisterNamedMob("skullcrusher_the_mountain", {
     summary = [=[
         Skullcrusher the Mountain is a named gronn appearing in the Twilight Highlands. He was personally chosen by Cho'gall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93822,
@@ -4018,7 +3936,7 @@ NS.RegisterNamedMob("skullcrusher_the_mountain", {
 -- === END: skullcrusher_the_mountain ===
 
 -- === ENTRY: 45334 ===
--- generated: c35021f1a5cd
+-- generated: da0e1a62cffa
 NS.RegisterNamedMob(45334, {
     name = "Twilight Bonebreaker",
     subtitle = "Twilight's Hammer",
@@ -4033,7 +3951,6 @@ NS.RegisterNamedMob(45334, {
     summary = [=[
         Twilight Bonebreakers are orcs and humans located at the Ruins of Drakgor in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63227,
@@ -4071,7 +3988,7 @@ NS.RegisterNamedMob(45334, {
 -- === END: 45334 ===
 
 -- === ENTRY: 46322 ===
--- generated: 4301d79da76c
+-- generated: d53e9755ce56
 NS.RegisterNamedMob(46322, {
     name = "Shaman of the Black",
     subtitle = "Twilight's Hammer",
@@ -4086,7 +4003,6 @@ NS.RegisterNamedMob(46322, {
     summary = [=[
         Shaman of the Black are humans, orcs, and dwarves located at the Black Breach and Thundermar Ruins in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -4147,7 +4063,7 @@ NS.RegisterNamedMob("twilight_fiendling", {
 -- === END: twilight_fiendling ===
 
 -- === ENTRY: 145736 ===
--- generated: 02fdfaea8e7e
+-- generated: df91d3de79e9
 NS.RegisterNamedMob(145736, {
     name = "Twilight Prowler",
     subtitle = "Nightsaber",
@@ -4163,7 +4079,6 @@ NS.RegisterNamedMob(145736, {
     summary = [=[
         Twilight Prowlers are nightsabers that roam the Dunwald Ruins in the Twilight Highlands during the vulpera recruitment questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307391,
@@ -4196,7 +4111,7 @@ NS.RegisterNamedMob(145736, {
 -- === END: 145736 ===
 
 -- === ENTRY: 45618 ===
--- generated: 2a43fb847629
+-- generated: b703da928b75
 NS.RegisterNamedMob(45618, {
     name = "Twilight Flamequencher",
     subtitle = "Twilight's Hammer",
@@ -4211,7 +4126,6 @@ NS.RegisterNamedMob(45618, {
     summary = [=[
         Twilight Flamequenchers are members of the Twilight's Hammer located in Vermillion Redoubt in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -4256,7 +4170,7 @@ NS.RegisterNamedMob(42516, {
 -- === END: 42516 ===
 
 -- === ENTRY: 50593 ===
--- generated: 099cd6c45eaf
+-- generated: 8678b44b58ac
 NS.RegisterNamedMob(50593, {
     name = "Twilight Shadowshifter",
     subtitle = "Twilight's Hammer",
@@ -4269,7 +4183,6 @@ NS.RegisterNamedMob(50593, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Shadowshifters are Forsaken, humans, orcs, and dwarves located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69900,
@@ -4283,7 +4196,7 @@ NS.RegisterNamedMob(50593, {
 -- === END: 50593 ===
 
 -- === ENTRY: 47199 ===
--- generated: 37c1a9eb69d4
+-- generated: 61a9cb3e3edc
 NS.RegisterNamedMob(47199, {
     name = "Twilight Stormbender",
     subtitle = "Named Creature",
@@ -4297,7 +4210,6 @@ NS.RegisterNamedMob(47199, {
     summary = [=[
         Twilight Stormbenders are orcs, tauren, dwarves, and gnomes located at the Devouring Breach in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88050,
@@ -4345,7 +4257,7 @@ NS.RegisterNamedMob(47199, {
 -- === END: 47199 ===
 
 -- === ENTRY: 46818 ===
--- generated: 18f6c8920e78
+-- generated: f3e1979ae2dc
 NS.RegisterNamedMob(46818, {
     name = "Twilight Rogue",
     subtitle = "Orc · Twilight's Hammer",
@@ -4360,7 +4272,6 @@ NS.RegisterNamedMob(46818, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Rogues are orcs located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60842,
@@ -4374,7 +4285,7 @@ NS.RegisterNamedMob(46818, {
 -- === END: 46818 ===
 
 -- === ENTRY: 46183 ===
--- generated: 652df92aae4e
+-- generated: 1993c411cccd
 NS.RegisterNamedMob(46183, {
     name = "Twilight Scavenger",
     subtitle = "Twilight's Hammer",
@@ -4391,7 +4302,6 @@ NS.RegisterNamedMob(46183, {
 
         During the Twilight Ascension, they were members of the Twilight's Blade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -4412,7 +4322,7 @@ NS.RegisterNamedMob(46183, {
 -- === END: 46183 ===
 
 -- === ENTRY: 47394 ===
--- generated: 8deda3eb474a
+-- generated: 76be97cc5351
 NS.RegisterNamedMob(47394, {
     name = "Twilight Guardsman",
     subtitle = "Twilight's Hammer",
@@ -4427,7 +4337,6 @@ NS.RegisterNamedMob(47394, {
     summary = [=[
         Twilight Guardsmen are orcs, humans, and Dark Iron dwarves located at Wyrms' Bend in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -4452,7 +4361,7 @@ NS.RegisterNamedMob(47394, {
 -- === END: 47394 ===
 
 -- === ENTRY: 46984 ===
--- generated: 4d8ff382c65a
+-- generated: 53783a2d09f5
 NS.RegisterNamedMob(46984, {
     name = "Twilight Trapper (Twilight Highlands)",
     subtitle = "Jungle troll · Twilight's Hammer",
@@ -4467,7 +4376,6 @@ NS.RegisterNamedMob(46984, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Trappers are jungle trolls located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80012,
@@ -4510,7 +4418,7 @@ NS.RegisterNamedMob(46984, {
 -- === END: 46984 ===
 
 -- === ENTRY: 47406 ===
--- generated: 0893ff03d34f
+-- generated: 48d3f273b6e4
 NS.RegisterNamedMob(47406, {
     name = "Twilight Sentinel",
     subtitle = "Jungle troll · Twilight's Hammer",
@@ -4525,7 +4433,6 @@ NS.RegisterNamedMob(47406, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Sentinels are jungle trolls located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88679,
@@ -4622,7 +4529,7 @@ NS.RegisterNamedMob(46975, {
 -- === END: 46975 ===
 
 -- === ENTRY: 46610 ===
--- generated: b721169cd28d
+-- generated: f46ccb58dc9f
 NS.RegisterNamedMob(46610, {
     name = "Twilight Miner",
     subtitle = "Dark Iron dwarf · Twilight's Hammer",
@@ -4638,7 +4545,6 @@ NS.RegisterNamedMob(46610, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Miners are Dark Iron dwarves located in the Elementium Depths in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38557,
@@ -4665,7 +4571,7 @@ NS.RegisterNamedMob(46610, {
 -- === END: 46610 ===
 
 -- === ENTRY: 46144 ===
--- generated: ac74d2826c71
+-- generated: 97c6ee821867
 NS.RegisterNamedMob(46144, {
     name = "Twilight Pillager",
     subtitle = "Twilight's Hammer",
@@ -4682,7 +4588,6 @@ NS.RegisterNamedMob(46144, {
 
         During the Twilight Ascension, they were members of the Twilight's Blade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -4708,7 +4613,7 @@ NS.RegisterNamedMob(46144, {
 -- === END: 46144 ===
 
 -- === ENTRY: 47490 ===
--- generated: 51d369118ea8
+-- generated: fdbf6a4bc155
 NS.RegisterNamedMob(47490, {
     name = "Twilight Spearwarder",
     subtitle = "Orc · Twilight's Hammer",
@@ -4726,7 +4631,6 @@ NS.RegisterNamedMob(47490, {
     summary = [=[
         Twilight Spearwarders make up the group of Twilight's Hammer cultists that were ambushed by the Alliance/Horde within Dragonmaw Pass in the Twilight Highlands on their way to Grim Batol. They have in their possession keys that will unlock the gates further up the road. Some of them are mounted on horses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -4752,7 +4656,7 @@ NS.RegisterNamedMob(47490, {
 -- === END: 47490 ===
 
 -- === ENTRY: 46526 ===
--- generated: d797dc2c16d2
+-- generated: f12b32b768f4
 NS.RegisterNamedMob(46526, {
     name = "Twilight Shadeprowler",
     subtitle = "Twilight's Hammer",
@@ -4765,7 +4669,6 @@ NS.RegisterNamedMob(46526, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Shadeprowlers are humans, orcs, and jungle trolls located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -4792,7 +4695,7 @@ NS.RegisterNamedMob(46526, {
 -- === END: 46526 ===
 
 -- === ENTRY: 47401 ===
--- generated: ec4df3b9445f
+-- generated: 3dd931b4822d
 NS.RegisterNamedMob(47401, {
     name = "Twilight Stalker",
     subtitle = "Twilight's Hammer",
@@ -4805,7 +4708,6 @@ NS.RegisterNamedMob(47401, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Stalkers are orcs and undead located in Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79862,
@@ -4840,7 +4742,7 @@ NS.RegisterNamedMob(47401, {
 -- === END: 47401 ===
 
 -- === ENTRY: 47724 ===
--- generated: ceb32813cb1f
+-- generated: ce0d4b16b3de
 NS.RegisterNamedMob(47724, {
     name = "Twilight Windwarper",
     subtitle = "Twilight's Hammer",
@@ -4855,7 +4757,6 @@ NS.RegisterNamedMob(47724, {
     summary = [=[
         Twilight Windwarpers are humans, orcs, and jungle trolls located in the Twilight Breach in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57780,
@@ -4893,7 +4794,7 @@ NS.RegisterNamedMob(47724, {
 -- === END: 47724 ===
 
 -- === ENTRY: 152162 ===
--- generated: 89d7c65a6685
+-- generated: 6718dce83f97
 NS.RegisterNamedMob(152162, {
     name = "Void-Twisted Skystriker",
     subtitle = "Twilight drakonid · Twilight dragonflight",
@@ -4910,7 +4811,6 @@ NS.RegisterNamedMob(152162, {
     summary = [=[
         Void-Twisted Skystrikers are twilight drakonid located in and around Vermillion Redoubt in the Twilight Highlands during In the Shadow of Crimson Wings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38621,
@@ -4978,7 +4878,7 @@ NS.RegisterNamedMob(45748, {
 -- === END: 45748 ===
 
 -- === ENTRY: 152135 ===
--- generated: 1d4a7a6d4540
+-- generated: 6553404b2d3f
 NS.RegisterNamedMob(152135, {
     name = "Void-Twisted Spellweaver",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -4995,7 +4895,6 @@ NS.RegisterNamedMob(152135, {
     summary = [=[
         Void-Twisted Spellweavers are twilight dragonspawn located in and around Vermillion Redoubt in the Twilight Highlands during In the Shadow of Crimson Wings. Each is accompanied by two Void-Twisted Invaders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302364,
@@ -5031,7 +4930,7 @@ NS.RegisterNamedMob(152135, {
 -- === END: 152135 ===
 
 -- === ENTRY: 154347 ===
--- generated: fa0c236d59e1
+-- generated: ebc031a46ec6
 NS.RegisterNamedMob(154347, {
     name = "Void-Twisted Corruptor",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -5048,7 +4947,6 @@ NS.RegisterNamedMob(154347, {
     summary = [=[
         Void-Twisted Corruptors are twilight dragonspawn located at Vermillion Redoubt in the Twilight Highlands during In the Shadow of Crimson Wings. They're attempting to corrupt the Vermillion Sentinels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302299,
@@ -5072,7 +4970,7 @@ NS.RegisterNamedMob(154347, {
 -- === END: 154347 ===
 
 -- === ENTRY: 46839 ===
--- generated: ac099e963b2a
+-- generated: f271c76a4dd6
 NS.RegisterNamedMob(46839, {
     name = "Servias Windterror",
     subtitle = "Elemental ascendant · Twilight's Hammer",
@@ -5089,7 +4987,6 @@ NS.RegisterNamedMob(46839, {
     summary = [=[
         Servias Windterror is an elite elemental ascendant found in the Devouring Breach in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88247,
@@ -5147,7 +5044,7 @@ NS.RegisterNamedMob(152479, {
 -- === END: 152479 ===
 
 -- === ENTRY: 49628 ===
--- generated: ff3db1f719ca
+-- generated: c9a3e83f23fe
 NS.RegisterNamedMob(49628, {
     name = "Wildhammer Raider (Twilight Highlands)",
     subtitle = "Wildhammer dwarf · Wildhammer clan",
@@ -5162,7 +5059,6 @@ NS.RegisterNamedMob(49628, {
         { "Location", "Krazzworks, Twilight Highlands" },
     },
     summary = [=[Wildhammer Raiders are Wildhammer dwarves found at the Krazzworks of the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -5185,7 +5081,7 @@ NS.RegisterNamedMob(49628, {
 -- === END: 49628 ===
 
 -- === ENTRY: 49259 ===
--- generated: 4127006c5ba8
+-- generated: 03548e309a94
 NS.RegisterNamedMob(49259, {
     name = "Uninvited Tentacle",
     subtitle = "Tentacle",
@@ -5198,7 +5094,6 @@ NS.RegisterNamedMob(49259, {
         { "Location", "Twilight Highlands" },
     },
     summary = [=[Uninvited Tentacles are tentacles located in the Twilight Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91978,
@@ -5217,7 +5112,7 @@ NS.RegisterNamedMob(49259, {
 -- === END: 49259 ===
 
 -- === ENTRY: 151785 ===
--- generated: 17d05d1ff250
+-- generated: 24f95d46ad9e
 NS.RegisterNamedMob(151785, {
     name = "Void-Twisted Wyrmkiller",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -5237,7 +5132,6 @@ NS.RegisterNamedMob(151785, {
 
         Several of them have surrounded Alexstrasza the Life-Binder, while a few others can be seen battling Vermillion Sentinels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294222,
@@ -5303,7 +5197,7 @@ NS.RegisterNamedMob(154803, {
 -- === END: 154803 ===
 
 -- === ENTRY: 151798 ===
--- generated: 10f898c0f334
+-- generated: 14f55b1f7bea
 NS.RegisterNamedMob(151798, {
     name = "Vexiona",
     subtitle = "Void dragon · Twilight dragonflight, Cult of the Void",
@@ -5325,7 +5219,6 @@ NS.RegisterNamedMob(151798, {
 
         Vexiona was ultimately confronted and killed atop the Twilight Landing within Ny'alotha, the Waking City by the champions of Azeroth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302456,
@@ -5365,7 +5258,7 @@ NS.RegisterNamedMob(151798, {
 -- === END: 151798 ===
 
 -- === ENTRY: 46203 ===
--- generated: 7e98a6f823bb
+-- generated: 575c79741ad9
 NS.RegisterNamedMob(46203, {
     name = "Twilight Vindicator",
     subtitle = "Twilight's Hammer",
@@ -5380,7 +5273,6 @@ NS.RegisterNamedMob(46203, {
     summary = [=[
         Twilight's Vindicators are paladins working for the Twilight's Hammer. They are stationed at the Twilight Citadel of Twilight Highlands, area surrounding Bastion of Twilight's spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79970,
@@ -5451,7 +5343,7 @@ NS.RegisterNamedMob(47457, {
 -- === END: 47457 ===
 
 -- === ENTRY: 48016 ===
--- generated: ae1a45522b20
+-- generated: def05b5a4c70
 NS.RegisterNamedMob(48016, {
     name = "Unbound Emberfiend",
     subtitle = "Unbound fire elemental",
@@ -5467,7 +5359,6 @@ NS.RegisterNamedMob(48016, {
     summary = [=[
         Unbound Emberfiends are unbound fire elementals located in Humboldt Conflagration in the Twilight Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -5485,7 +5376,7 @@ NS.RegisterNamedMob(48016, {
 -- === END: 48016 ===
 
 -- === ENTRY: 151742 ===
--- generated: a57c298e503a
+-- generated: 5546ea26ba6c
 NS.RegisterNamedMob(151742, {
     name = "Void-Twisted Invader",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -5502,7 +5393,6 @@ NS.RegisterNamedMob(151742, {
     summary = [=[
         Void-Twisted Invaders are twilight dragonspawn located in and around Vermillion Redoubt in the Twilight Highlands during In the Shadow of Crimson Wings. Several of them are attacking the Vermillion Flamelashes and Vermillion Sentinels in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -5547,7 +5437,7 @@ NS.RegisterNamedMob(48683, {
 -- === END: 48683 ===
 
 -- === ENTRY: 46017 ===
--- generated: c251dd9e4767
+-- generated: 2c3a4e968003
 NS.RegisterNamedMob(46017, {
     name = "Za'brox",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -5564,7 +5454,6 @@ NS.RegisterNamedMob(46017, {
     summary = [=[
         Za'brox is an ogre located at the Den of the Disciples in the Twilight Highlands. He is one of Cho'gall's disciples.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,

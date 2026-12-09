@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 190368 ===
--- generated: 97944193ba03
+-- generated: 054e89e69aff
 NS.RegisterNamedMob(190368, {
     name = "Flamecaller Aymi",
     subtitle = "Dwarf · Primalists",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(190368, {
         { "Status", "Killable" },
     },
     summary = [=[Flamecaller Aymi is a dwarf located in the Intake Reservoirs in Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374699,
@@ -48,7 +47,7 @@ NS.RegisterNamedMob(190368, {
 -- === END: 190368 ===
 
 -- === ENTRY: 190345 ===
--- generated: 80bd99e5d2f7
+-- generated: b43a1209610a
 NS.RegisterNamedMob(190345, {
     name = "Primalist Geomancer",
     subtitle = "Orc · Primalists",
@@ -63,7 +62,6 @@ NS.RegisterNamedMob(190345, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Geomancers are orcs located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374066,
@@ -90,7 +88,7 @@ NS.RegisterNamedMob(190345, {
 -- === END: 190345 ===
 
 -- === ENTRY: 190371 ===
--- generated: d9f6bb850c88
+-- generated: 6c769cd62057
 NS.RegisterNamedMob(190371, {
     name = "Primalist Earthshaker (Halls of Infusion)",
     subtitle = "Tauren · Primalists",
@@ -105,7 +103,6 @@ NS.RegisterNamedMob(190371, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Earthshakers are tauren located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376575,
@@ -128,7 +125,7 @@ NS.RegisterNamedMob(190371, {
 -- === END: 190371 ===
 
 -- === ENTRY: 190370 ===
--- generated: 3da43a91369f
+-- generated: e7ef77847780
 NS.RegisterNamedMob(190370, {
     name = "Squallbringer Cyraz",
     subtitle = "Nightborne · Primalists",
@@ -143,7 +140,6 @@ NS.RegisterNamedMob(190370, {
         { "Status", "Killable" },
     },
     summary = [=[Squallbringer Cyraz is a nightborne located in the Intake Reservoirs in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374863,
@@ -174,7 +170,7 @@ NS.RegisterNamedMob(190370, {
 -- === END: 190370 ===
 
 -- === ENTRY: 190373 ===
--- generated: 55ccce470ad6
+-- generated: 7eb885d3d9b8
 NS.RegisterNamedMob(190373, {
     name = "Primalist Galesinger",
     subtitle = "Vulpera · Primalists",
@@ -189,7 +185,6 @@ NS.RegisterNamedMob(190373, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Galesingers are vulpera located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376187,
@@ -215,7 +210,7 @@ NS.RegisterNamedMob(190373, {
 -- === END: 190373 ===
 
 -- === ENTRY: 190377 ===
--- generated: 96f7bd9cf4a2
+-- generated: 3731842e2ae7
 NS.RegisterNamedMob(190377, {
     name = "Primalist Icecaller",
     subtitle = "Night elf · Primalists",
@@ -230,7 +225,6 @@ NS.RegisterNamedMob(190377, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Icecallers are night elves located in Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375950,
@@ -256,7 +250,7 @@ NS.RegisterNamedMob(190377, {
 -- === END: 190377 ===
 
 -- === ENTRY: 190401 ===
--- generated: ce32e966a04b
+-- generated: 4082297fb041
 NS.RegisterNamedMob(190401, {
     name = "Gusting Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -270,7 +264,6 @@ NS.RegisterNamedMob(190401, {
         { "Status", "Killable" },
     },
     summary = [=[Gusting Proto-Dragons are proto-dragons located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391610,
@@ -291,7 +284,7 @@ NS.RegisterNamedMob(190401, {
 -- === END: 190401 ===
 
 -- === ENTRY: 190348 ===
--- generated: cf358e5dc312
+-- generated: 80b138686916
 NS.RegisterNamedMob(190348, {
     name = "Primalist Ravager",
     subtitle = "Jungle troll · Primalists",
@@ -306,7 +299,6 @@ NS.RegisterNamedMob(190348, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Ravagers are jungle trolls located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374080,
@@ -327,7 +319,7 @@ NS.RegisterNamedMob(190348, {
 -- === END: 190348 ===
 
 -- === ENTRY: 190342 ===
--- generated: 8a259e240b5a
+-- generated: 484a213f2ccc
 NS.RegisterNamedMob(190342, {
     name = "Containment Apparatus",
     subtitle = "Titan orb",
@@ -341,7 +333,6 @@ NS.RegisterNamedMob(190342, {
         { "Status", "Destroyable" },
     },
     summary = [=[Containment Apparati are titan orbs located in Infuser's Rotunda in Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374020,
@@ -362,7 +353,7 @@ NS.RegisterNamedMob(190342, {
 -- === END: 190342 ===
 
 -- === ENTRY: 190403 ===
--- generated: 6ade105a8304
+-- generated: 5fa4a07ca1f6
 NS.RegisterNamedMob(190403, {
     name = "Glacial Proto-Dragon",
     subtitle = "Proto-dragon · Primalists",
@@ -379,7 +370,6 @@ NS.RegisterNamedMob(190403, {
     summary = [=[
         Glacial Proto-Dragons are proto-dragons located in the Rough-Hewn Descent and Infusion Chamber in the Halls of Infusion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391634,
@@ -400,7 +390,7 @@ NS.RegisterNamedMob(190403, {
 -- === END: 190403 ===
 
 -- === ENTRY: 198994 ===
--- generated: 52f0672c0793
+-- generated: 05a65aa92779
 NS.RegisterNamedMob(198994, {
     name = "Primalist Infuser (Halls of Infusion)",
     subtitle = "Primalists",
@@ -416,7 +406,6 @@ NS.RegisterNamedMob(198994, {
     summary = [=[
         Primalist Infusers are dwarves and night elves located in Infusion Chamber in the Halls of Infusion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387618,
@@ -521,7 +510,7 @@ NS.RegisterNamedMob(189719, {
 -- === END: 189719 ===
 
 -- === ENTRY: 189722 ===
--- generated: 16262685fae5
+-- generated: fb27b8e9633e
 NS.RegisterNamedMob(189722, {
     name = "Gulping Goliath",
     subtitle = "Hornswog",
@@ -535,7 +524,6 @@ NS.RegisterNamedMob(189722, {
         { "Status", "Killable" },
     },
     summary = [=[Gulping Goliath is a boss in Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385555,
@@ -641,7 +629,7 @@ NS.RegisterNamedMob(189722, {
 -- === END: 189722 ===
 
 -- === ENTRY: 189727 ===
--- generated: 6776c814680b
+-- generated: c8a7382b3d40
 NS.RegisterNamedMob(189727, {
     name = "Khajin the Unyielding",
     subtitle = "Jungle troll · Primalists",
@@ -656,7 +644,6 @@ NS.RegisterNamedMob(189727, {
         { "Status", "Killable" },
     },
     summary = [=[Khajin the Unyielding is a boss in Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386757,
@@ -839,7 +826,7 @@ NS.RegisterNamedMob(189729, {
 -- === END: 189729 ===
 
 -- === ENTRY: 190362 ===
--- generated: b29af898a7b8
+-- generated: 711d32a5ef78
 NS.RegisterNamedMob(190362, {
     name = "Dazzling Dragonfly",
     subtitle = "Skitterfly",
@@ -853,7 +840,6 @@ NS.RegisterNamedMob(190362, {
         { "Status", "Killable" },
     },
     summary = [=[Dazzling Dragonflies are skitterflies located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374563,
@@ -872,7 +858,7 @@ NS.RegisterNamedMob(190362, {
 -- === END: 190362 ===
 
 -- === ENTRY: 190366 ===
--- generated: 34969b5e12d3
+-- generated: e4398fa6103d
 NS.RegisterNamedMob(190366, {
     name = "Curious Swoglet",
     subtitle = "Hornswog",
@@ -887,7 +873,6 @@ NS.RegisterNamedMob(190366, {
         { "Status", "Killable" },
     },
     summary = [=[Curious Swoglets are hornswogs located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374389,
@@ -903,7 +888,7 @@ NS.RegisterNamedMob(190366, {
 -- === END: 190366 ===
 
 -- === ENTRY: 190407 ===
--- generated: a5bb962f4c27
+-- generated: 11cef1b00e46
 NS.RegisterNamedMob(190407, {
     name = "Aqua Rager",
     subtitle = "Water elemental",
@@ -917,7 +902,6 @@ NS.RegisterNamedMob(190407, {
         { "Status", "Killable" },
     },
     summary = [=[Aqua Ragers are water elementals located in the Infusion Chamber in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377341,
@@ -931,7 +915,7 @@ NS.RegisterNamedMob(190407, {
 -- === END: 190407 ===
 
 -- === ENTRY: 190406 ===
--- generated: aff997ded32e
+-- generated: 1d4e5ce5e2d5
 NS.RegisterNamedMob(190406, {
     name = "Aqualing (Halls of Infusion)",
     subtitle = "Water elemental",
@@ -945,7 +929,6 @@ NS.RegisterNamedMob(190406, {
         { "Status", "Killable" },
     },
     summary = [=[Aqualings are water elementals created by Aqua Ragers in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377338,
@@ -959,7 +942,7 @@ NS.RegisterNamedMob(190406, {
 -- === END: 190406 ===
 
 -- === ENTRY: 196712 ===
--- generated: a2c03c3d104b
+-- generated: 54b0175fa3e5
 NS.RegisterNamedMob(196712, {
     name = "Nullification Device",
     subtitle = "Titan orb",
@@ -973,7 +956,6 @@ NS.RegisterNamedMob(196712, {
         { "Status", "Killable" },
     },
     summary = [=[Nullification Devices are titan orbs summoned by Watcher Irideus in Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389446,
@@ -996,7 +978,7 @@ NS.RegisterNamedMob(196712, {
 -- === END: 196712 ===
 
 -- === ENTRY: 190359 ===
--- generated: 0c44cb53781c
+-- generated: d7ad3700ba4c
 NS.RegisterNamedMob(190359, {
     name = "Skulking Zealot",
     subtitle = "Night elf · Primalists",
@@ -1011,7 +993,6 @@ NS.RegisterNamedMob(190359, {
         { "Status", "Killable" },
     },
     summary = [=[Skulking Zealots are night elves located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374615,
@@ -1035,7 +1016,7 @@ NS.RegisterNamedMob(190359, {
 -- === END: 190359 ===
 
 -- === ENTRY: 199037 ===
--- generated: 0163b31d074f
+-- generated: 1e7e65cddbe0
 NS.RegisterNamedMob(199037, {
     name = "Primalist Shocktrooper",
     subtitle = "Jungle troll · Primalists",
@@ -1050,7 +1031,6 @@ NS.RegisterNamedMob(199037, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Shocktroopers are jungle trolls located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395694,
@@ -1076,7 +1056,7 @@ NS.RegisterNamedMob(199037, {
 -- === END: 199037 ===
 
 -- === ENTRY: 190405 ===
--- generated: cc38bf2f9ca1
+-- generated: 951ad4ef2887
 NS.RegisterNamedMob(190405, {
     name = "Infuser Sariya",
     subtitle = "Draenei · Primalists",
@@ -1091,7 +1071,6 @@ NS.RegisterNamedMob(190405, {
         { "Status", "Killable" },
     },
     summary = [=[Infuser Sariya is a draenei located in the Infusion Chamber in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377402,
@@ -1127,7 +1106,7 @@ NS.RegisterNamedMob(190405, {
 -- === END: 190405 ===
 
 -- === ENTRY: 190404 ===
--- generated: c0c33f398181
+-- generated: 1e959b4c04c7
 NS.RegisterNamedMob(190404, {
     name = "Subterranean Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -1141,7 +1120,6 @@ NS.RegisterNamedMob(190404, {
         { "Status", "Killable" },
     },
     summary = [=[Subterranean Proto-Dragons are proto-dragons located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391613,
@@ -1164,7 +1142,7 @@ NS.RegisterNamedMob(190404, {
 -- === END: 190404 ===
 
 -- === ENTRY: 190340 ===
--- generated: d38e92b012ff
+-- generated: 9101f9468d43
 NS.RegisterNamedMob(190340, {
     name = "Refti Defender",
     subtitle = "Refti",
@@ -1178,7 +1156,6 @@ NS.RegisterNamedMob(190340, {
         { "Status", "Killable" },
     },
     summary = [=[Refti Defenders are refti located in the Halls of Infusion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393432,

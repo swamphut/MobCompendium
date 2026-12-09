@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 151059 ===
--- generated: 7995ff70a909
+-- generated: f392c55969cd
 NS.RegisterNamedMob(151059, {
     name = "Eternal Guardian (Crucible of Storms)",
     subtitle = "N'raqi",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(151059, {
         { "Status", "Killable" },
     },
     summary = [=[Eternal Guardians are n'raqi located in the Tendril of Corruption in the Crucible of Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293957,
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(151059, {
 -- === END: 151059 ===
 
 -- === ENTRY: 145053 ===
--- generated: a7d6a864a7e3
+-- generated: c5b48dd0dbf3
 NS.RegisterNamedMob(145053, {
     name = "Eldritch Abomination",
     subtitle = "N'raqi",
@@ -48,7 +47,6 @@ NS.RegisterNamedMob(145053, {
     summary = [=[
         Eldritch Abominations are n'raqi summoned by Fa'thuul the Feared when a relic is activated in the Shrine of Shadows in the Crucible of Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 282750,
@@ -76,7 +74,7 @@ NS.RegisterNamedMob(145053, {
 -- === END: 145053 ===
 
 -- === ENTRY: 151068 ===
--- generated: 7a5242a010d8
+-- generated: d011d47ef32f
 NS.RegisterNamedMob(151068, {
     name = "Tentacled Voidpriest",
     subtitle = "K'thir",
@@ -90,7 +88,6 @@ NS.RegisterNamedMob(151068, {
         { "Status", "Killable" },
     },
     summary = [=[Tentacled Voidpriests are k'thir located in the Tendril of Corruption in the Crucible of Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295312,
@@ -109,7 +106,7 @@ NS.RegisterNamedMob(151068, {
 -- === END: 151068 ===
 
 -- === ENTRY: 146829 ===
--- generated: d151e4f53c07
+-- generated: e18b243070b8
 NS.RegisterNamedMob(146829, {
     name = "Undying Guardian",
     subtitle = "N'raqi",
@@ -123,7 +120,6 @@ NS.RegisterNamedMob(146829, {
         { "Status", "Killable" },
     },
     summary = [=[Undying Guardians are n'raqi located in the Crucible of Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 285307,
@@ -153,7 +149,7 @@ NS.RegisterNamedMob(146829, {
 -- === END: 146829 ===
 
 -- === ENTRY: 146497 ===
--- generated: 8f6111a4147c
+-- generated: 9629bac20bd9
 NS.RegisterNamedMob(146497, {
     name = "Zaxasj the Speaker",
     subtitle = "K'thir · Old Gods' forces",
@@ -171,7 +167,6 @@ NS.RegisterNamedMob(146497, {
     summary = [=[
         Zaxasj the Speaker is a k'thir located in the Shrine of Shadows in the Crucible of Storms raid. He is a member of the Restless Cabal together with Fa'thuul the Feared.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 282386,
@@ -227,7 +222,7 @@ NS.RegisterNamedMob(146497, {
 -- === END: 146497 ===
 
 -- === ENTRY: 151058 ===
--- generated: e3226c28bf46
+-- generated: 919e41632dcb
 NS.RegisterNamedMob(151058, {
     name = "Bubbling Blood (Crucible of Storms)",
     subtitle = "Ooze",
@@ -242,7 +237,6 @@ NS.RegisterNamedMob(151058, {
         { "Status", "Killable" },
     },
     summary = [=[Bubbling Bloods are oozes located in the Tendril of Corruption in the Crucible of Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293923,
@@ -256,7 +250,7 @@ NS.RegisterNamedMob(151058, {
 -- === END: 151058 ===
 
 -- === ENTRY: 146495 ===
--- generated: cba4a00a7c7b
+-- generated: 51bf6ed87bff
 NS.RegisterNamedMob(146495, {
     name = "Fa'thuul the Feared",
     subtitle = "N'raqi · Old Gods' forces",
@@ -273,7 +267,6 @@ NS.RegisterNamedMob(146495, {
     summary = [=[
         Fa'thuul the Feared is a n'raqi located inside the Crucible of Storms raid. He is a member of the Restless Cabal together with Zaxasj the Speaker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 282384,
@@ -330,7 +323,7 @@ NS.RegisterNamedMob(146495, {
 -- === END: 146495 ===
 
 -- === ENTRY: 146940 ===
--- generated: 41bbcfb28763
+-- generated: ce6055e6547a
 NS.RegisterNamedMob(146940, {
     name = "Primordial Mindbender",
     subtitle = "Merciless one",
@@ -344,7 +337,6 @@ NS.RegisterNamedMob(146940, {
         { "Status", "Killable" },
     },
     summary = [=[Primordial Mindbenders are merciless ones located in the Crucible of Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 285427,
@@ -360,7 +352,7 @@ NS.RegisterNamedMob(146940, {
 -- === END: 146940 ===
 
 -- === ENTRY: 146945 ===
--- generated: b8177142616d
+-- generated: e5ad2a602a70
 NS.RegisterNamedMob(146945, {
     name = "Swarming Voidspawn",
     subtitle = "Haunt",
@@ -374,7 +366,6 @@ NS.RegisterNamedMob(146945, {
         { "Status", "Killable" },
     },
     summary = [=[Swarming Voidspawn are haunts located in the Tendril of Corruption in the Crucible of Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 285431,
@@ -393,7 +384,7 @@ NS.RegisterNamedMob(146945, {
 -- === END: 146945 ===
 
 -- === ENTRY: 151630 ===
--- generated: 7a8b283d0c40
+-- generated: a17ada52b8d7
 NS.RegisterNamedMob(151630, {
     name = "Void Ichor",
     subtitle = "Ooze",
@@ -408,7 +399,6 @@ NS.RegisterNamedMob(151630, {
         { "Status", "Killable" },
     },
     summary = [=[Void Ichors are oozelings located in the Tendril of Corruption in the Crucible of Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293924,
@@ -424,7 +414,7 @@ NS.RegisterNamedMob(151630, {
 -- === END: 151630 ===
 
 -- === ENTRY: 151041 ===
--- generated: ab0e1a8f2bb9
+-- generated: 5cbd9e7f283e
 NS.RegisterNamedMob(151041, {
     name = "Etruvis the Vassal",
     subtitle = "Human · Tidesages",
@@ -441,7 +431,6 @@ NS.RegisterNamedMob(151041, {
     summary = [=[
         Etruvis the Vassal is a human located in the Crucible of Storms. He is being controlled by a merciless one.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292828,
@@ -467,7 +456,7 @@ NS.RegisterNamedMob(151041, {
 -- === END: 151041 ===
 
 -- === ENTRY: 151098 ===
--- generated: eb186123d7e9
+-- generated: 82269917952d
 NS.RegisterNamedMob(151098, {
     name = "Shadowy Appendage",
     subtitle = "Eye stalk",
@@ -482,7 +471,6 @@ NS.RegisterNamedMob(151098, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowy Appendages are eye stalks located in the Tendril of Corruption in the Crucible of Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294009,
@@ -498,7 +486,7 @@ NS.RegisterNamedMob(151098, {
 -- === END: 151098 ===
 
 -- === ENTRY: 144996 ===
--- generated: b9bee1aa6396
+-- generated: 4fc12999021a
 NS.RegisterNamedMob(144996, {
     name = "Visage from Beyond",
     subtitle = "K'thir",
@@ -512,7 +500,6 @@ NS.RegisterNamedMob(144996, {
         { "Status", "Killable" },
     },
     summary = [=[The Visage from Beyond is a k'thir located in the Crucible of Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 282524,
@@ -777,7 +764,7 @@ NS.RegisterNamedMob(145371, {
 -- === END: 145371 ===
 
 -- === ENTRY: 151056 ===
--- generated: 158981aba54a
+-- generated: 0774b86a6fef
 NS.RegisterNamedMob(151056, {
     name = "Varanq'ul the Mighty",
     subtitle = "C'Thrax",
@@ -791,7 +778,6 @@ NS.RegisterNamedMob(151056, {
         { "Status", "Killable" },
     },
     summary = [=[Varanq'ul the Mighty is a C'Thrax located in the Tendril of Corruption in the Crucible of Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294141,

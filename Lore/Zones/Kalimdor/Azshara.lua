@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 35558 ===
--- generated: 31bc5f443f1b
+-- generated: d0916d1ee216
 NS.RegisterNamedMob(35558, {
     name = "Ectoplasmic Exhaust",
     subtitle = "Ooze",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(35558, {
     summary = [=[
         The Ectoplasmic Exhaust is an ectoplasmic ooze that spawns from Clubnik's Dozer in Azshara during Gunk in the Trunk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3335,
@@ -82,7 +81,7 @@ NS.RegisterNamedMob(6352, {
 -- === END: 6352 ===
 
 -- === ENTRY: 36015 ===
--- generated: 1d0a3c7bcec3
+-- generated: be2aaf16f650
 NS.RegisterNamedMob(36015, {
     name = "Blackmaw Pathfinder",
     subtitle = "Furbolg · Blackmaw tribe",
@@ -97,7 +96,6 @@ NS.RegisterNamedMob(36015, {
         { "Status", "Killable" },
     },
     summary = [=[Blackmaw Pathfinders are furbolgs found in north-western Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74613,
@@ -115,7 +113,7 @@ NS.RegisterNamedMob(36015, {
 -- === END: 36015 ===
 
 -- === ENTRY: 35759 ===
--- generated: b656653ca779
+-- generated: 795e26823aa3
 NS.RegisterNamedMob(35759, {
     name = "Balboa",
     subtitle = "Mountain giant",
@@ -129,7 +127,6 @@ NS.RegisterNamedMob(35759, {
         { "Status", "Killable" },
     },
     summary = [=[Balboa is a mountain giant located in the northern reaches of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80835,
@@ -174,7 +171,7 @@ NS.RegisterNamedMob(8660, {
 -- === END: 8660 ===
 
 -- === ENTRY: 37002 ===
--- generated: d48864fab5ef
+-- generated: 2d7e58e74591
 NS.RegisterNamedMob(37002, {
     name = "Cliff Crasher",
     subtitle = "Mountain giant",
@@ -188,7 +185,6 @@ NS.RegisterNamedMob(37002, {
         { "Status", "Killable" },
     },
     summary = [=[Cliff Crashers are mountain giants located in southern and western Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80835,
@@ -206,7 +202,7 @@ NS.RegisterNamedMob(37002, {
 -- === END: 37002 ===
 
 -- === ENTRY: 121820 ===
--- generated: 7227f7706d80
+-- generated: 34e6ef23d434
 NS.RegisterNamedMob(121820, {
     name = "Azuregos (Anniversary)",
     subtitle = "Blue dragon",
@@ -220,7 +216,6 @@ NS.RegisterNamedMob(121820, {
         { "Status", "Killable" },
     },
     summary = [=[Azuregos is a blue dragon that is a part of the WoW Anniversary event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23182,
@@ -295,7 +290,7 @@ NS.RegisterNamedMob(37741, {
 -- === END: 37741 ===
 
 -- === ENTRY: 6648 ===
--- generated: facb6f16973d
+-- generated: 67e552afbc6b
 NS.RegisterNamedMob(6648, {
     name = "Antilos",
     subtitle = "Hippogryph",
@@ -311,7 +306,6 @@ NS.RegisterNamedMob(6648, {
     summary = [=[
         Antilos is a rare mob hippogryph found in northern Azshara. Only hunters with the knowledge of taming feathermanes can acquire this huge white hippogryph.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -339,7 +333,7 @@ NS.RegisterNamedMob(6648, {
 -- === END: 6648 ===
 
 -- === ENTRY: 6650 ===
--- generated: 6105d5d6a819
+-- generated: 149facf23f25
 NS.RegisterNamedMob(6650, {
     name = "General Fangferror",
     subtitle = "Naga · Spitelash (presumed)",
@@ -354,7 +348,6 @@ NS.RegisterNamedMob(6650, {
         { "Status", "Killable" },
     },
     summary = [=[General Fangferror is a rare naga found at the Ravencrest Monument in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -401,7 +394,7 @@ NS.RegisterNamedMob(36604, {
 -- === END: 36604 ===
 
 -- === ENTRY: 36012 ===
--- generated: a06a686484ab
+-- generated: 03b27118cca8
 NS.RegisterNamedMob(36012, {
     name = "Blackmaw Shaman",
     subtitle = "Furbolg · Blackmaw tribe",
@@ -416,7 +409,6 @@ NS.RegisterNamedMob(36012, {
         { "Status", "Killable" },
     },
     summary = [=[Blackmaw Shaman are furbolgs found in north-western Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15039,
@@ -442,7 +434,7 @@ NS.RegisterNamedMob(36012, {
 -- === END: 36012 ===
 
 -- === ENTRY: 36013 ===
--- generated: c0072d82f637
+-- generated: 623834183c17
 NS.RegisterNamedMob(36013, {
     name = "Blackmaw Warrior",
     subtitle = "Furbolg · Blackmaw tribe",
@@ -457,7 +449,6 @@ NS.RegisterNamedMob(36013, {
         { "Status", "Killable" },
     },
     summary = [=[Blackmaw Warriors are furbolgs found in north-western Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -483,7 +474,7 @@ NS.RegisterNamedMob(36013, {
 -- === END: 36013 ===
 
 -- === ENTRY: 115849 ===
--- generated: b186445b0ee9
+-- generated: b47b47efa8de
 NS.RegisterNamedMob(115849, {
     name = "Corrupted Arcane Assistant",
     subtitle = "Arcane elemental",
@@ -499,7 +490,6 @@ NS.RegisterNamedMob(115849, {
     summary = [=[
         Corrupted Arcane Assistants are arcane elementals located in the Xylem's Tower in Azshara during The Archmage Accosted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231438,
@@ -538,7 +528,7 @@ NS.RegisterNamedMob(35296, {
 -- === END: 35296 ===
 
 -- === ENTRY: 6370 ===
--- generated: 579b1e948578
+-- generated: 370bb107a42a
 NS.RegisterNamedMob(6370, {
     name = "Makrinni Scrabbler",
     subtitle = "Makrura · Makrinni",
@@ -552,7 +542,6 @@ NS.RegisterNamedMob(6370, {
         { "Location", "Azshara" },
     },
     summary = [=[Makrinni Scrabblers are makrura found near the coastline of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20822,
@@ -592,7 +581,7 @@ NS.RegisterNamedMob(35583, {
 -- === END: 35583 ===
 
 -- === ENTRY: 6350 ===
--- generated: 69ee0dcffd2f
+-- generated: 4cfbc97c827c
 NS.RegisterNamedMob(6350, {
     name = "Makrinni Razorclaw",
     subtitle = "Makrura · Makrinni",
@@ -606,7 +595,6 @@ NS.RegisterNamedMob(6350, {
         { "Location", "Azshara" },
     },
     summary = [=[Makrinni Razorclaws are makrura found near the coastline of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13444,
@@ -622,7 +610,7 @@ NS.RegisterNamedMob(6350, {
 -- === END: 6350 ===
 
 -- === ENTRY: 8408 ===
--- generated: 00bd3bf83d69
+-- generated: 9d2a7f9756b2
 NS.RegisterNamedMob(8408, {
     name = "Warlord Krellian",
     subtitle = "Naga · Spitelash",
@@ -641,7 +629,6 @@ NS.RegisterNamedMob(8408, {
 
         Before the Cataclysm, Archmage Xylem wanted the prismatic shell that Krellian possessed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -677,7 +664,7 @@ NS.RegisterNamedMob(8408, {
 -- === END: 8408 ===
 
 -- === ENTRY: 36638 ===
--- generated: d562f8c428d1
+-- generated: 44405ab5ea23
 NS.RegisterNamedMob(36638, {
     name = "Twilight Lord Katrana",
     subtitle = "Orc · Twilight's Hammer",
@@ -692,7 +679,6 @@ NS.RegisterNamedMob(36638, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Lord Katrana is an orc member of the Twilight's Hammer found at Sable Ridge in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69135,
@@ -719,7 +705,7 @@ NS.RegisterNamedMob(36638, {
 -- === END: 36638 ===
 
 -- === ENTRY: 35245 ===
--- generated: 01d18d7a0433
+-- generated: f0bcc004b454
 NS.RegisterNamedMob(35245, {
     name = "Greystone Basilisk",
     subtitle = "Basilisk",
@@ -735,7 +721,6 @@ NS.RegisterNamedMob(35245, {
     summary = [=[
         Greystone Basilisks are basilisks found at Mountainfoot Strip Mine in Azshara. They have turned goblin miners into stone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3636,
@@ -779,7 +764,7 @@ NS.RegisterNamedMob(36649, {
 -- === END: 36649 ===
 
 -- === ENTRY: 35584 ===
--- generated: 346651eb0885
+-- generated: 7494d6d155b1
 NS.RegisterNamedMob(35584, {
     name = "Imp Desecrator",
     subtitle = "Imp",
@@ -792,7 +777,6 @@ NS.RegisterNamedMob(35584, {
         { "Location", "Azshara" },
     },
     summary = [=[Imp Desecrators are imps located in Azshara during Memories of the Dead.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20801,
@@ -806,7 +790,7 @@ NS.RegisterNamedMob(35584, {
 -- === END: 35584 ===
 
 -- === ENTRY: 6201 ===
--- generated: 0e9dd0300aab
+-- generated: e3a023a7f627
 NS.RegisterNamedMob(6201, {
     name = "Legashi Rogue",
     subtitle = "Satyr · Legashi",
@@ -821,7 +805,6 @@ NS.RegisterNamedMob(6201, {
         { "Status", "Killable" },
     },
     summary = [=[Legashi Rogues are satyrs found in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14873,
@@ -929,7 +912,7 @@ NS.RegisterNamedMob("felguard_legionnaire_legion", {
 -- === END: felguard_legionnaire_legion ===
 
 -- === ENTRY: 6200 ===
--- generated: 656aca5865b9
+-- generated: 7bc73ce27e46
 NS.RegisterNamedMob(6200, {
     name = "Legashi Satyr",
     subtitle = "Satyr · Legashi",
@@ -944,7 +927,6 @@ NS.RegisterNamedMob(6200, {
         { "Status", "Killable" },
     },
     summary = [=[Legashi Satyr are satyrs found in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of the Legashi",
@@ -996,7 +978,7 @@ NS.RegisterNamedMob("infernal_siegebreaker_legion", {
 -- === END: infernal_siegebreaker_legion ===
 
 -- === ENTRY: 140910 ===
--- generated: e512a2f73a39
+-- generated: 2a7c8cb15503
 NS.RegisterNamedMob(140910, {
     name = "Gallywix Impersonator",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -1013,7 +995,6 @@ NS.RegisterNamedMob(140910, {
     summary = [=[
         The Gallywix Impersonator is a goblin in the Gallywix Pleasure Palace. He was placed in a high tech, very expensive suit that made him look exactly like Jastor Gallywix himself. Upon Magister Umbric and a adventurer fighting the impostor, believing it to be the real Trade Prince, the suit began to malfunction, causing the suit to explode and killing the poor soul paid below minimum wage to be in there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274680,
@@ -1041,7 +1022,7 @@ NS.RegisterNamedMob(140910, {
 -- === END: 140910 ===
 
 -- === ENTRY: 36822 ===
--- generated: 56879e61d735
+-- generated: ffda64dcae9a
 NS.RegisterNamedMob(36822, {
     name = "Lord Kassarus",
     subtitle = "Naga lord · Spitelash",
@@ -1057,7 +1038,6 @@ NS.RegisterNamedMob(36822, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Kassarus is a naga lord located in the Temple of Zin-Malor in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69463,
@@ -1080,7 +1060,7 @@ NS.RegisterNamedMob(36822, {
 -- === END: 36822 ===
 
 -- === ENTRY: 6202 ===
--- generated: c25043936477
+-- generated: 41f8fbcc3a9b
 NS.RegisterNamedMob(6202, {
     name = "Legashi Hellcaller",
     subtitle = "Satyr · Legashi",
@@ -1095,7 +1075,6 @@ NS.RegisterNamedMob(6202, {
         { "Status", "Killable" },
     },
     summary = [=[Legashi Hellcallers are satyrs found in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hellfire",
@@ -1124,7 +1103,7 @@ NS.RegisterNamedMob(6202, {
 -- === END: 6202 ===
 
 -- === ENTRY: 6372 ===
--- generated: 72897c06c4ee
+-- generated: 061ffca5bce6
 NS.RegisterNamedMob(6372, {
     name = "Makrinni Snapclaw",
     subtitle = "Makrura · Makrinni",
@@ -1138,7 +1117,6 @@ NS.RegisterNamedMob(6372, {
         { "Location", "Azshara" },
     },
     summary = [=[Makrinni Snapclaws are makrura found near the coastline of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -1152,7 +1130,7 @@ NS.RegisterNamedMob(6372, {
 -- === END: 6372 ===
 
 -- === ENTRY: 140809 ===
--- generated: 9392ed9b25ee
+-- generated: 45dbf49986a2
 NS.RegisterNamedMob(140809, {
     name = "Pleasure Palace VIP",
     subtitle = "Named Creature",
@@ -1166,7 +1144,6 @@ NS.RegisterNamedMob(140809, {
     summary = [=[
         Pleasure Palace VIPs are orcs, blood elves, nightborne, and Forsaken located in Gallywix Pleasure Palace in Azshara during the Alliance War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -1208,7 +1185,7 @@ NS.RegisterNamedMob(140809, {
 -- === END: 140809 ===
 
 -- === ENTRY: 140833 ===
--- generated: 954e53604fb2
+-- generated: 6a4aeff6bc42
 NS.RegisterNamedMob(140833, {
     name = "Pleasure Palace Waiter",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -1225,7 +1202,6 @@ NS.RegisterNamedMob(140833, {
     summary = [=[
         Pleasure Palace Waiters are goblins located in Gallywix Pleasure Palace in Azshara during the Alliance War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271291,
@@ -1261,7 +1237,7 @@ NS.RegisterNamedMob(140833, {
 -- === END: 140833 ===
 
 -- === ENTRY: 140784 ===
--- generated: 57de52b19b2e
+-- generated: afbc8f9bf46b
 NS.RegisterNamedMob(140784, {
     name = "Pleasure Palace Golfer",
     subtitle = "Named Creature",
@@ -1275,7 +1251,6 @@ NS.RegisterNamedMob(140784, {
     summary = [=[
         Pleasure Palace Golfers are goblins, orcs, nightborne, pandaren, and Highmountain tauren located in Gallywix Pleasure Palace in Azshara during I Take No Pleasure In This.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81574,
@@ -1321,7 +1296,7 @@ NS.RegisterNamedMob(140784, {
 -- === END: 140784 ===
 
 -- === ENTRY: 50045 ===
--- generated: 2f40ca97ee94
+-- generated: 1d164c656559
 NS.RegisterNamedMob(50045, {
     name = "Pleasure Palace Waitress",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -1343,7 +1318,6 @@ NS.RegisterNamedMob(50045, {
 
         They were also present when Magister Umbric and an Alliance champion infiltrated it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271291,
@@ -1379,7 +1353,7 @@ NS.RegisterNamedMob(50045, {
 -- === END: 50045 ===
 
 -- === ENTRY: 140805 ===
--- generated: b5c121478a46
+-- generated: 9ae2d5d28dcb
 NS.RegisterNamedMob(140805, {
     name = "Pleasure Palace Caddie",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -1396,7 +1370,6 @@ NS.RegisterNamedMob(140805, {
     summary = [=[
         Pleasure Palace Caddies are goblins located at Gallywix Pleasure Palace in Azshara during I Take No Pleasure In This. They follow Pleasure Palace Golfers around.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271291,
@@ -1518,7 +1491,7 @@ NS.RegisterNamedMob(8764, {
 -- === END: 8764 ===
 
 -- === ENTRY: 36304 ===
--- generated: b120ee638db2
+-- generated: b950b557a367
 NS.RegisterNamedMob(36304, {
     name = "Mistwing Cliffdweller",
     subtitle = "Chimaera",
@@ -1532,7 +1505,6 @@ NS.RegisterNamedMob(36304, {
         { "Status", "Killable" },
     },
     summary = [=[Mistwing Cliffdwellers are chimaeras found in southeastern Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15797,
@@ -1573,7 +1545,7 @@ NS.RegisterNamedMob(36157, {
 -- === END: 36157 ===
 
 -- === ENTRY: 113384 ===
--- generated: 27b2db4ed91c
+-- generated: a52164d166f8
 NS.RegisterNamedMob(113384, {
     name = "Palace Security Guard",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -1589,7 +1561,6 @@ NS.RegisterNamedMob(113384, {
     summary = [=[
         Palace Security Guards are goblins located in the Gallywix Pleasure Palace in Azshara during A Particularly Potent Potion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -1608,7 +1579,7 @@ NS.RegisterNamedMob(113384, {
 -- === END: 113384 ===
 
 -- === ENTRY: 98757 ===
--- generated: de35e0805b56
+-- generated: f7b127f1f59d
 NS.RegisterNamedMob(98757, {
     name = "Pit Lord (Azshara)",
     subtitle = "Annihilan · Burning Legion",
@@ -1623,7 +1594,6 @@ NS.RegisterNamedMob(98757, {
         { "Status", "Killable" },
     },
     summary = [=[Pit Lord is an annihilan located in Azshara's past.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217728,
@@ -1650,7 +1620,7 @@ NS.RegisterNamedMob(98757, {
 -- === END: 98757 ===
 
 -- === ENTRY: 140848 ===
--- generated: ef79b4a661e7
+-- generated: 254b3e7a1e20
 NS.RegisterNamedMob(140848, {
     name = "Pleasure Palace Sunbather",
     subtitle = "Named Creature",
@@ -1665,7 +1635,6 @@ NS.RegisterNamedMob(140848, {
     summary = [=[
         Pleasure Palace Sunbathers are goblins, blood elves, jungle trolls, nightborne, and pandaren located in Gallywix Pleasure Palace in Azshara during the Alliance War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279173,
@@ -1740,7 +1709,7 @@ NS.RegisterNamedMob(97803, {
 -- === END: 97803 ===
 
 -- === ENTRY: 6651 ===
--- generated: 392dd83c54e9
+-- generated: 568086e0d3e2
 NS.RegisterNamedMob(6651, {
     name = "Gatekeeper Rageroar",
     subtitle = "Furbolg · Blackmaw tribe",
@@ -1759,7 +1728,6 @@ NS.RegisterNamedMob(6651, {
 
         Before the Cataclysm, Gatekeeper Rageroar was a member of Timbermaw Hold in Azshara, and one of the few rare mobs in the game that would result in a reputation loss when killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12747,
@@ -1834,7 +1802,7 @@ NS.RegisterNamedMob(52018, {
 -- === END: 52018 ===
 
 -- === ENTRY: 8761 ===
--- generated: 9a019e004bc0
+-- generated: a3a0db35fbf1
 NS.RegisterNamedMob(8761, {
     name = "Mosshoof Courser",
     subtitle = "Stag",
@@ -1850,7 +1818,6 @@ NS.RegisterNamedMob(8761, {
     summary = [=[
         Mosshoof Coursers are stags found in Azshara on the north-eastern landmass and south-eastern landmass. Originally hailing from Felwood, they chose to leave that place when it was corrupted. They are naturally resistant to disease and poison. They wear the mightiest antlers in the known lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -1883,7 +1850,7 @@ NS.RegisterNamedMob(8761, {
 -- === END: 8761 ===
 
 -- === ENTRY: 36130 ===
--- generated: 1cbcfb6dd5b3
+-- generated: edd1b56e3e8a
 NS.RegisterNamedMob(36130, {
     name = "Scalding Water Lord",
     subtitle = "Water revenant",
@@ -1901,7 +1868,6 @@ NS.RegisterNamedMob(36130, {
 
         Under his picture in the quest frame, it says, "Alternative recreational uses for scalding water elementals have proven too dangerous to pursue on a commercial level." Additionally, one of his abilities called Boiling Burn increases fire damage taken by 25%, with the flavor text, "Danger: Elementals may be scalding hot!"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81049,
@@ -1928,7 +1894,7 @@ NS.RegisterNamedMob(36130, {
 -- === END: 36130 ===
 
 -- === ENTRY: 36639 ===
--- generated: 935f2bf00b1e
+-- generated: fe70574f237b
 NS.RegisterNamedMob(36639, {
     name = "Sable Drakonid",
     subtitle = "Black drakonid · Black dragonflight",
@@ -1943,7 +1909,6 @@ NS.RegisterNamedMob(36639, {
         { "Status", "Killable" },
     },
     summary = [=[Sable Drakonid are black drakonid located in Sable Ridge in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80996,
@@ -1961,7 +1926,7 @@ NS.RegisterNamedMob(36639, {
 -- === END: 36639 ===
 
 -- === ENTRY: 36873 ===
--- generated: 58825bc5dfa7
+-- generated: f81162266c02
 NS.RegisterNamedMob(36873, {
     name = "High Priestess Silthera",
     subtitle = "Naga · Spitelash",
@@ -1978,7 +1943,6 @@ NS.RegisterNamedMob(36873, {
     summary = [=[
         High Priestess Silthera is a naga located in Azshara. She holds Arkkoroc's heart to controls his sons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9734,
@@ -2020,7 +1984,7 @@ NS.RegisterNamedMob(35835, {
 -- === END: 35835 ===
 
 -- === ENTRY: 6196 ===
--- generated: 354185a6aa75
+-- generated: 2be506b6906b
 NS.RegisterNamedMob(6196, {
     name = "Spitelash Myrmidon",
     subtitle = "Naga · Spitelash",
@@ -2035,7 +1999,6 @@ NS.RegisterNamedMob(6196, {
         { "Status", "Killable" },
     },
     summary = [=[Spitelash Myrmidons are naga found in the Ruins of Eldarath in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81020,
@@ -2061,7 +2024,7 @@ NS.RegisterNamedMob(6196, {
 -- === END: 6196 ===
 
 -- === ENTRY: 35466 ===
--- generated: 96cea2c0d80a
+-- generated: a8172cbb062c
 NS.RegisterNamedMob(35466, {
     name = "Restless Spirit (Azshara)",
     subtitle = "Wraith",
@@ -2075,7 +2038,6 @@ NS.RegisterNamedMob(35466, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Spirits are wraiths located around Lake Mennar in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31376,
@@ -2117,7 +2079,7 @@ NS.RegisterNamedMob(35503, {
 -- === END: 35503 ===
 
 -- === ENTRY: 35111 ===
--- generated: c421df147f4f
+-- generated: 9e7aa8e919c5
 NS.RegisterNamedMob(35111, {
     name = "Runaway Shredder",
     subtitle = "Shredder",
@@ -2130,7 +2092,6 @@ NS.RegisterNamedMob(35111, {
         { "Location", "Azshara" },
     },
     summary = [=[Runaway Shredders are goblin shredders located in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Saw Blade",
@@ -2151,7 +2112,7 @@ NS.RegisterNamedMob(35111, {
 -- === END: 35111 ===
 
 -- === ENTRY: 6649 ===
--- generated: ec4a079ebace
+-- generated: c3bf088161a1
 NS.RegisterNamedMob(6649, {
     name = "Lady Sesspira",
     subtitle = "Naga · Spitelash",
@@ -2166,7 +2127,6 @@ NS.RegisterNamedMob(6649, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Sesspira is a rare naga found in a shrine at the Shattered Strand in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20299,
@@ -2185,7 +2145,7 @@ NS.RegisterNamedMob(6649, {
 -- === END: 6649 ===
 
 -- === ENTRY: 36640 ===
--- generated: 17626924f49e
+-- generated: 9b763038fc65
 NS.RegisterNamedMob(36640, {
     name = "Sable Drake",
     subtitle = "Black drake · Black dragonflight",
@@ -2200,7 +2160,6 @@ NS.RegisterNamedMob(36640, {
         { "Status", "Killable" },
     },
     summary = [=[Sable Drakes are black drakes located in Sable Ridge in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16101,
@@ -2218,7 +2177,7 @@ NS.RegisterNamedMob(36640, {
 -- === END: 36640 ===
 
 -- === ENTRY: 7885 ===
--- generated: 72c9ef737948
+-- generated: d11b79523367
 NS.RegisterNamedMob(7885, {
     name = "Spitelash Battlemaster",
     subtitle = "Naga · Spitelash",
@@ -2237,7 +2196,6 @@ NS.RegisterNamedMob(7885, {
 
         They were seen during the Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -2268,7 +2226,7 @@ NS.RegisterNamedMob(7885, {
 -- === END: 7885 ===
 
 -- === ENTRY: 7886 ===
--- generated: b26755176ee6
+-- generated: 0ba7c8bf7b90
 NS.RegisterNamedMob(7886, {
     name = "Spitelash Enchantress",
     subtitle = "Naga · Spitelash",
@@ -2288,7 +2246,6 @@ NS.RegisterNamedMob(7886, {
 
         They were seen during the Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38663,
@@ -2340,7 +2297,7 @@ NS.RegisterNamedMob(49773, {
 -- === END: 49773 ===
 
 -- === ENTRY: 36989 ===
--- generated: 1a534db7b54f
+-- generated: 69677f98ce3d
 NS.RegisterNamedMob(36989, {
     name = "Spitelash Invader",
     subtitle = "Naga · Spitelash",
@@ -2355,7 +2312,6 @@ NS.RegisterNamedMob(36989, {
         { "Status", "Killable" },
     },
     summary = [=[Spitelash Invaders are naga located in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31290,
@@ -2374,7 +2330,7 @@ NS.RegisterNamedMob(36989, {
 -- === END: 36989 ===
 
 -- === ENTRY: 35880 ===
--- generated: 513b6d0f051d
+-- generated: d7fe18cc5701
 NS.RegisterNamedMob(35880, {
     name = "Lady Silisthra",
     subtitle = "Naga · Spitelash",
@@ -2392,7 +2348,6 @@ NS.RegisterNamedMob(35880, {
     summary = [=[
         Lady Silisthra is one of the two naga witches masterminding the assault on the Southern Rocketway Terminus. She is located near Silisthra's Power Stone at the Ravencrest Monument in Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20299,
@@ -2490,7 +2445,7 @@ NS.RegisterNamedMob("turquoise_turtle", {
 -- === END: turquoise_turtle ===
 
 -- === ENTRY: 35832 ===
--- generated: 54739e243b9b
+-- generated: 4e8446878f4f
 NS.RegisterNamedMob(35832, {
     name = "Spitelash Seacaller",
     subtitle = "Naga · Spitelash",
@@ -2505,7 +2460,6 @@ NS.RegisterNamedMob(35832, {
         { "Status", "Killable" },
     },
     summary = [=[Spitelash Seacallers are naga found in Ravencrest Monument in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -2533,7 +2487,7 @@ NS.RegisterNamedMob(35832, {
 -- === END: 35832 ===
 
 -- === ENTRY: 35881 ===
--- generated: 45ada33f20b3
+-- generated: 7c281af6438d
 NS.RegisterNamedMob(35881, {
     name = "Lady Vesthra",
     subtitle = "Naga · Spitelash",
@@ -2551,7 +2505,6 @@ NS.RegisterNamedMob(35881, {
     summary = [=[
         Lady Vesthra is one of the two naga witches masterminding the assault on the Southern Rocketway Terminus. She is located at the Ravencrest Monument in Azshara where she is being empowered by a power stone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -2598,7 +2551,7 @@ NS.RegisterNamedMob(35881, {
 -- === END: 35881 ===
 
 -- === ENTRY: 6194 ===
--- generated: 06850892e880
+-- generated: 326c2b836d35
 NS.RegisterNamedMob(6194, {
     name = "Spitelash Serpent Guard",
     subtitle = "Naga · Spitelash",
@@ -2612,7 +2565,6 @@ NS.RegisterNamedMob(6194, {
         { "Location", "Ruins of Eldarath, Azshara" },
     },
     summary = [=[Spitelash Serpent Guards are naga found in the Ruins of Eldarath, in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34783,
@@ -2630,7 +2582,7 @@ NS.RegisterNamedMob(6194, {
 -- === END: 6194 ===
 
 -- === ENTRY: 6375 ===
--- generated: 7d9cab0bd3c5
+-- generated: 0b033f82929b
 NS.RegisterNamedMob(6375, {
     name = "Thunderhead Hippogryph",
     subtitle = "Hippogryph",
@@ -2647,7 +2599,6 @@ NS.RegisterNamedMob(6375, {
         The Black Flame were among the first to gain the aid of the mighty hippogryphs in battle.
         Thunderhead Hippogryphs are hippogryphs found in the northern part of Azshara. They will sometimes prey on night elves that enter their territory.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80957,
@@ -2670,7 +2621,7 @@ NS.RegisterNamedMob(6375, {
 -- === END: 6375 ===
 
 -- === ENTRY: 35833 ===
--- generated: 7b183387156b
+-- generated: e72a534162ff
 NS.RegisterNamedMob(35833, {
     name = "Spitelash Priestess",
     subtitle = "Naga · Spitelash",
@@ -2685,7 +2636,6 @@ NS.RegisterNamedMob(35833, {
         { "Status", "Killable" },
     },
     summary = [=[Spitelash Priestesses are naga found in Ravencrest Monument in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9734,
@@ -2704,7 +2654,7 @@ NS.RegisterNamedMob(35833, {
 -- === END: 35833 ===
 
 -- === ENTRY: 6195 ===
--- generated: 8bff727e0bfa
+-- generated: 0ec7c4b018d8
 NS.RegisterNamedMob(6195, {
     name = "Spitelash Siren",
     subtitle = "Naga · Spitelash",
@@ -2719,7 +2669,6 @@ NS.RegisterNamedMob(6195, {
         { "Status", "Killable" },
     },
     summary = [=[Spitelash Sirens are naga found in the Ruins of Eldarath in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -2755,7 +2704,7 @@ NS.RegisterNamedMob(6195, {
 -- === END: 6195 ===
 
 -- === ENTRY: 6190 ===
--- generated: 104a269940cf
+-- generated: e005bfbb394c
 NS.RegisterNamedMob(6190, {
     name = "Spitelash Warrior",
     subtitle = "Naga · Spitelash",
@@ -2770,7 +2719,6 @@ NS.RegisterNamedMob(6190, {
         { "Status", "Killable" },
     },
     summary = [=[Spitelash Warriors are naga found in the Ruins of Eldarath in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63227,
@@ -2793,7 +2741,7 @@ NS.RegisterNamedMob(6190, {
 -- === END: 6190 ===
 
 -- === ENTRY: 6193 ===
--- generated: 7b744856385f
+-- generated: 8c2d93bf0c89
 NS.RegisterNamedMob(6193, {
     name = "Spitelash Screamer",
     subtitle = "Naga · Spitelash",
@@ -2807,7 +2755,6 @@ NS.RegisterNamedMob(6193, {
         { "Location", "Ruins of Eldarath, Azshara" },
     },
     summary = [=[Spitelash Screamers are naga found in the Ruins of Eldarath, in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -2834,7 +2781,7 @@ NS.RegisterNamedMob(6193, {
 -- === END: 6193 ===
 
 -- === ENTRY: 36541 ===
--- generated: c72381d36ddc
+-- generated: 10306ca78155
 NS.RegisterNamedMob(36541, {
     name = "Subject Four",
     subtitle = "Raptor",
@@ -2853,7 +2800,6 @@ NS.RegisterNamedMob(36541, {
 
         He cannot be tamed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80869,
@@ -2879,7 +2825,7 @@ NS.RegisterNamedMob(36541, {
 -- === END: 36541 ===
 
 -- === ENTRY: 36637 ===
--- generated: ecec505c39e3
+-- generated: f50ebf73f403
 NS.RegisterNamedMob(36637, {
     name = "Twilight Desecrator",
     subtitle = "Twilight's Hammer",
@@ -2892,7 +2838,6 @@ NS.RegisterNamedMob(36637, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Desecrators are dwarves and orcs located in Sable Ridge in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -2959,7 +2904,7 @@ NS.RegisterNamedMob(36618, {
 -- === END: 36618 ===
 
 -- === ENTRY: 36147 ===
--- generated: 291e634df8e9
+-- generated: 830293fda13d
 NS.RegisterNamedMob(36147, {
     name = "Static-Charged Hippogryph",
     subtitle = "Hippogryph",
@@ -2973,7 +2918,6 @@ NS.RegisterNamedMob(36147, {
         { "Status", "Killable" },
     },
     summary = [=[Static-Charged Hippogryphs are hippogryphs located in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -3003,7 +2947,7 @@ NS.RegisterNamedMob(36147, {
 -- === END: 36147 ===
 
 -- === ENTRY: 6118 ===
--- generated: 608fca523c6f
+-- generated: c2b176e9a963
 NS.RegisterNamedMob(6118, {
     name = "Varo'then's Ghost",
     subtitle = "Wraith",
@@ -3019,7 +2963,6 @@ NS.RegisterNamedMob(6118, {
     summary = [=[
         Varo'then's Ghost is a rare mob wraith found in Lake Mennar in Azshara. This is what is left of Captain Varo'then, the former leader of Queen Azshara's personal guard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21007,
@@ -3039,7 +2982,7 @@ NS.RegisterNamedMob(6118, {
 -- === END: 6118 ===
 
 -- === ENTRY: 36636 ===
--- generated: f0c8a0710192
+-- generated: 6bf1fddc62a0
 NS.RegisterNamedMob(36636, {
     name = "Twilight Dragon Hunter",
     subtitle = "Twilight's Hammer",
@@ -3052,7 +2995,6 @@ NS.RegisterNamedMob(36636, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Dragon Hunters are humans and Forsaken located in Sable Ridge in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78578,
@@ -3077,7 +3019,7 @@ NS.RegisterNamedMob(36636, {
 -- === END: 36636 ===
 
 -- === ENTRY: 6377 ===
--- generated: 05a299b625c9
+-- generated: bf131aee7842
 NS.RegisterNamedMob(6377, {
     name = "Thunderhead Stagwing",
     subtitle = "Hippogryph",
@@ -3091,7 +3033,6 @@ NS.RegisterNamedMob(6377, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderhead Stagwings are hippogryphs found near the Darnassian Base Camp in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12553,
@@ -3114,7 +3055,7 @@ NS.RegisterNamedMob(6377, {
 -- === END: 6377 ===
 
 -- === ENTRY: 35831 ===
--- generated: 0878a788fdd1
+-- generated: 7e41c98d5199
 NS.RegisterNamedMob(35831, {
     name = "Spitelash Stormfury",
     subtitle = "Naga · Spitelash",
@@ -3128,7 +3069,6 @@ NS.RegisterNamedMob(35831, {
         { "Location", "Ravencrest Monument, Azshara" },
     },
     summary = [=[Spitelash Stormfuries are naga found in Ravencrest Monument in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81038,
@@ -3165,7 +3105,7 @@ NS.RegisterNamedMob(37740, {
 -- === END: 37740 ===
 
 -- === ENTRY: 35096 ===
--- generated: 76b1edca76c7
+-- generated: bcf255354fe9
 NS.RegisterNamedMob(35096, {
     name = "Weakened Mosshoof Stag",
     subtitle = "Stag",
@@ -3179,7 +3119,6 @@ NS.RegisterNamedMob(35096, {
         { "Status", "Killable" },
     },
     summary = [=[Weakened Mosshoof Stag are stags found in Azshara near Orgrimmar Rear Gate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -3229,7 +3168,7 @@ NS.RegisterNamedMob(35913, {
 -- === END: 35913 ===
 
 -- === ENTRY: 36131 ===
--- generated: 41c90e96a5dd
+-- generated: 69a4e858a6b6
 NS.RegisterNamedMob(36131, {
     name = "Vile Splash",
     subtitle = "Water elemental",
@@ -3243,7 +3182,6 @@ NS.RegisterNamedMob(36131, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Splashes are water elementals located on the Bitter Reaches in Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: augh ===
--- generated: f5e7bd5d5cd5
+-- generated: a719244f77f3
 NS.RegisterNamedMob("augh", {
     name = "Augh",
     subtitle = "Pygmy",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob("augh", {
         { "Status", "Killable" },
     },
     summary = [=[Augh and Lockmaw compose the second boss encounter in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Paralytic Blow Dart",
@@ -59,7 +58,7 @@ NS.RegisterNamedMob("augh", {
 -- === END: augh ===
 
 -- === ENTRY: 43658 ===
--- generated: fb534a5ac5ad
+-- generated: 3a86ca4983ac
 NS.RegisterNamedMob(43658, {
     name = "Frenzied Crocolisk",
     subtitle = "Crocolisk",
@@ -72,7 +71,6 @@ NS.RegisterNamedMob(43658, {
         { "Location", "Lost City of the Tol'vir" },
     },
     summary = [=[Frenzied Crocolisks are crocolisks found in Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81677,
@@ -181,7 +179,7 @@ NS.RegisterNamedMob(43612, {
 -- === END: 43612 ===
 
 -- === ENTRY: 44982 ===
--- generated: 3360b56e2cd9
+-- generated: cb6d5877e052
 NS.RegisterNamedMob(44982, {
     name = "Neferset Darkcaster",
     subtitle = "Tol'vir · Neferset tribe",
@@ -196,7 +194,6 @@ NS.RegisterNamedMob(44982, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Darkcasters are tol'vir found in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82760,
@@ -224,7 +221,7 @@ NS.RegisterNamedMob(44982, {
 -- === END: 44982 ===
 
 -- === ENTRY: 44577 ===
--- generated: 6358e3af2e22
+-- generated: 232786573256
 NS.RegisterNamedMob(44577, {
     name = "General Husam",
     subtitle = "Tol'vir",
@@ -238,7 +235,6 @@ NS.RegisterNamedMob(44577, {
         { "Status", "Killable" },
     },
     summary = [=[General Husam is a boss of the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shockwave",
@@ -318,7 +314,7 @@ NS.RegisterNamedMob(44577, {
 -- === END: 44577 ===
 
 -- === ENTRY: 44977 ===
--- generated: 4c5dfc4b7aee
+-- generated: 89990f0c343b
 NS.RegisterNamedMob(44977, {
     name = "Neferset Torturer",
     subtitle = "Tol'vir · Neferset tribe",
@@ -332,7 +328,6 @@ NS.RegisterNamedMob(44977, {
         { "Location", "Lost City of the Tol'vir" },
     },
     summary = [=[Neferset Torturers are tol'vir found in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82744,
@@ -373,7 +368,7 @@ NS.RegisterNamedMob(45007, {
 -- === END: 45007 ===
 
 -- === ENTRY: 44976 ===
--- generated: 6bef904b0127
+-- generated: dbf6a8164d49
 NS.RegisterNamedMob(44976, {
     name = "Neferset Plaguebringer",
     subtitle = "Tol'vir · Neferset tribe",
@@ -387,7 +382,6 @@ NS.RegisterNamedMob(44976, {
         { "Location", "Lost City of the Tol'vir" },
     },
     summary = [=[Neferset Plaguebringers are elite tol'vir found in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 73976,
@@ -413,7 +407,7 @@ NS.RegisterNamedMob(44976, {
 -- === END: 44976 ===
 
 -- === ENTRY: 44922 ===
--- generated: e6c2f5fc73a3
+-- generated: a51a047a9e5e
 NS.RegisterNamedMob(44922, {
     name = "Oathsworn Axemaster",
     subtitle = "Tol'vir",
@@ -426,7 +420,6 @@ NS.RegisterNamedMob(44922, {
         { "Location", "Lost City of the Tol'vir" },
     },
     summary = [=[Oathsworn Axemasters are tol'vir located in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84256,
@@ -447,7 +440,7 @@ NS.RegisterNamedMob(44922, {
 -- === END: 44922 ===
 
 -- === ENTRY: 45063 ===
--- generated: b9282e87191e
+-- generated: 66fb4da33e7e
 NS.RegisterNamedMob(45063, {
     name = "Bonesnapper Scorpid",
     subtitle = "Scorpid",
@@ -462,7 +455,6 @@ NS.RegisterNamedMob(45063, {
     summary = [=[
         Bonesnapper Scorpids are elite scorpids summoned by Oathsworn Scorpid Keeper in Lost City of the Tol'vir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84125,
@@ -478,7 +470,7 @@ NS.RegisterNamedMob(45063, {
 -- === END: 45063 ===
 
 -- === ENTRY: 44980 ===
--- generated: 9b488d51bafb
+-- generated: d6fa9c950e42
 NS.RegisterNamedMob(44980, {
     name = "Neferset Theurgist",
     subtitle = "Tol'vir · Neferset tribe",
@@ -494,7 +486,6 @@ NS.RegisterNamedMob(44980, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Theurgists are elite tol'vir found in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82759,
@@ -520,7 +511,7 @@ NS.RegisterNamedMob(44980, {
 -- === END: 44980 ===
 
 -- === ENTRY: 48906 ===
--- generated: a72dffe1773e
+-- generated: 3e6f997c7517
 NS.RegisterNamedMob(48906, {
     name = "Blaze of the Heavens",
     subtitle = "Phoenix",
@@ -535,7 +526,6 @@ NS.RegisterNamedMob(48906, {
     summary = [=[
         High Prophet Barim summons the fiery phoenix Blaze of the Heavens to join the fight on Heroic. If the Blaze of the Heavens reaches 1% remaining health, it transforms into a phoenix egg and begins to heal. After approximately 20 seconds, the egg will hatch into a new Blaze of the Heavens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 95248,
@@ -551,7 +541,7 @@ NS.RegisterNamedMob(48906, {
 -- === END: 48906 ===
 
 -- === ENTRY: 43927 ===
--- generated: d5b8a885ae7c
+-- generated: 0750b59b11ec
 NS.RegisterNamedMob(43927, {
     name = "Harbinger of Darkness",
     subtitle = "Dark phoenix",
@@ -566,7 +556,6 @@ NS.RegisterNamedMob(43927, {
     summary = [=[
         The Harbinger of Darkness is summoned during the High Prophet Barim boss fight. After High Prophet Barim casts Repentance, he becomes immune to damage and players find themselves in a realm of darkness. Players must defeat the Harbinger of Darkness to end stage two, return to their normal bodies, and continue the fight against Barim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wail of Darkness",
@@ -591,7 +580,7 @@ NS.RegisterNamedMob(43927, {
 -- === END: 43927 ===
 
 -- === ENTRY: 44704 ===
--- generated: 34c0c701bc79
+-- generated: cd5470ed3b8f
 NS.RegisterNamedMob(44704, {
     name = "Minion of Siamat",
     subtitle = "Bound air elemental",
@@ -606,7 +595,6 @@ NS.RegisterNamedMob(44704, {
     summary = [=[
         Minions of Siamat are elite air elementals that appear during the fight with Siamat in the Lost City of the Tol'vir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Lightning",
@@ -633,7 +621,7 @@ NS.RegisterNamedMob(44704, {
 -- === END: 44704 ===
 
 -- === ENTRY: 43614 ===
--- generated: db0f01eb2335
+-- generated: 93842ba386a3
 NS.RegisterNamedMob(43614, {
     name = "Lockmaw",
     subtitle = "Crocolisk",
@@ -647,7 +635,6 @@ NS.RegisterNamedMob(43614, {
         { "Status", "Killable" },
     },
     summary = [=[Lockmaw and Augh compose the second boss encounter in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Viscous Poison",
@@ -805,7 +792,7 @@ NS.RegisterNamedMob(44260, {
 -- === END: 44260 ===
 
 -- === ENTRY: 44897 ===
--- generated: 8e329d2ac693
+-- generated: 94b424381bbf
 NS.RegisterNamedMob(44897, {
     name = "Pygmy Scout",
     subtitle = "Pygmy",
@@ -819,7 +806,6 @@ NS.RegisterNamedMob(44897, {
         { "Status", "Killable" },
     },
     summary = [=[Pygmy Scouts are pygmies found in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83780,
@@ -833,7 +819,7 @@ NS.RegisterNamedMob(44897, {
 -- === END: 44897 ===
 
 -- === ENTRY: 45269 ===
--- generated: 9df9ab1fd39d
+-- generated: 8610d33e1843
 NS.RegisterNamedMob(45269, {
     name = "Servant of Siamat",
     subtitle = "Bound air elemental",
@@ -848,7 +834,6 @@ NS.RegisterNamedMob(45269, {
     summary = [=[
         Servants of Siamat are elite air elementals that appear during the fight with Siamat in the Lost City of the Tol'vir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Nova",
@@ -875,7 +860,7 @@ NS.RegisterNamedMob(45269, {
 -- === END: 45269 ===
 
 -- === ENTRY: 45097 ===
--- generated: 1574edbd6d67
+-- generated: d13e45e17967
 NS.RegisterNamedMob(45097, {
     name = "Oathsworn Tamer",
     subtitle = "Tol'vir",
@@ -888,7 +873,6 @@ NS.RegisterNamedMob(45097, {
         { "Location", "Lost City of the Tol'vir" },
     },
     summary = [=[Oathworn Tamer are tol'vir found in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84230,
@@ -952,7 +936,7 @@ NS.RegisterNamedMob(45122, {
 -- === END: 45122 ===
 
 -- === ENTRY: 44898 ===
--- generated: b1c8905a53c3
+-- generated: 4105b7031556
 NS.RegisterNamedMob(44898, {
     name = "Pygmy Firebreather",
     subtitle = "Pygmy",
@@ -965,7 +949,6 @@ NS.RegisterNamedMob(44898, {
         { "Location", "Lost City of the Tol'vir" },
     },
     summary = [=[Pygmy Firebreathers are level 85 pygmies found in Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83776,
@@ -986,7 +969,7 @@ NS.RegisterNamedMob(44898, {
 -- === END: 44898 ===
 
 -- === ENTRY: 44932 ===
--- generated: bcfb4f65fa5f
+-- generated: 4b54cf88776f
 NS.RegisterNamedMob(44932, {
     name = "Oathsworn Pathfinder",
     subtitle = "Tol'vir",
@@ -1000,7 +983,6 @@ NS.RegisterNamedMob(44932, {
         { "Status", "Killable" },
     },
     summary = [=[Oathsworn Pathfinders are tol'vir located in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82792,
@@ -1024,7 +1006,7 @@ NS.RegisterNamedMob(44932, {
 -- === END: 44932 ===
 
 -- === ENTRY: 43934 ===
--- generated: 36d8f19872bf
+-- generated: 628bac9895d8
 NS.RegisterNamedMob(43934, {
     name = "Soul Fragment (Lost City of the Tol'vir)",
     subtitle = "Soul",
@@ -1039,7 +1021,6 @@ NS.RegisterNamedMob(43934, {
     summary = [=[
         Soul Fragments are souls located in the Lost City of the Tol'vir as part of the High Prophet Barim encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82263,
@@ -1097,7 +1078,7 @@ NS.RegisterNamedMob(44896, {
 -- === END: 44896 ===
 
 -- === ENTRY: 44924 ===
--- generated: 5c85679c0fe3
+-- generated: 8587ddc69f3f
 NS.RegisterNamedMob(44924, {
     name = "Oathsworn Myrmidon",
     subtitle = "Tol'vir",
@@ -1110,7 +1091,6 @@ NS.RegisterNamedMob(44924, {
         { "Location", "Lost City of the Tol'vir" },
     },
     summary = [=[Oathsworn Myrmidons are tol'vir located in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82671,
@@ -1129,7 +1109,7 @@ NS.RegisterNamedMob(44924, {
 -- === END: 44924 ===
 
 -- === ENTRY: 44261 ===
--- generated: 418a7ca39d26
+-- generated: f5dd21f5c8bf
 NS.RegisterNamedMob(44261, {
     name = "Sharptalon Eagle",
     subtitle = "Eagle",
@@ -1142,7 +1122,6 @@ NS.RegisterNamedMob(44261, {
         { "Location", "Lost City of the Tol'vir" },
     },
     summary = [=[Sharptalon Eagles are eagles found in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89988,
@@ -1156,7 +1135,7 @@ NS.RegisterNamedMob(44261, {
 -- === END: 44261 ===
 
 -- === ENTRY: 44926 ===
--- generated: 3aa43dabd9e8
+-- generated: 59bc223f9373
 NS.RegisterNamedMob(44926, {
     name = "Oathsworn Wanderer",
     subtitle = "Tol'vir",
@@ -1169,7 +1148,6 @@ NS.RegisterNamedMob(44926, {
         { "Location", "Lost City of the Tol'vir" },
     },
     summary = [=[Oathsworn Wanderers are level 85 tol'vir found in the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82791,
@@ -1195,7 +1173,7 @@ NS.RegisterNamedMob(44926, {
 -- === END: 44926 ===
 
 -- === ENTRY: 45062 ===
--- generated: 6403dd830711
+-- generated: 0f39ddee2a21
 NS.RegisterNamedMob(45062, {
     name = "Oathsworn Scorpid Keeper",
     subtitle = "Tol'vir",
@@ -1208,7 +1186,6 @@ NS.RegisterNamedMob(45062, {
         { "Location", "Lost City of the Tol'vir" },
     },
     summary = [=[Oathsworn Scorpid Keepers are level 85 elite tol'vir found in Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84126,

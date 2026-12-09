@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 10882 ===
--- generated: 777943411c4e
+-- generated: 3138bd7c1a24
 NS.RegisterNamedMob(10882, {
     name = "Arikara",
     subtitle = "Wind serpent",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(10882, {
 
         According to Magatha Grimtotem, death doesn't matter to Arikara. She was killed in Classic only to come back again in Cataclysm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79085,
@@ -87,7 +86,7 @@ NS.RegisterNamedMob(10882, {
 -- === END: 10882 ===
 
 -- === ENTRY: 47583 ===
--- generated: 224260923dc6
+-- generated: 43a729db1193
 NS.RegisterNamedMob(47583, {
     name = "Bulwark Defender",
     subtitle = "Twilight's Hammer",
@@ -102,7 +101,6 @@ NS.RegisterNamedMob(47583, {
     summary = [=[
         Bulwark Defenders are orcs, Forsaken, dwarves, and humans located in the Twilight Bulwark in Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -130,7 +128,7 @@ NS.RegisterNamedMob(47583, {
 -- === END: 47583 ===
 
 -- === ENTRY: 5933 ===
--- generated: a8a8b55bdadd
+-- generated: c54317831677
 NS.RegisterNamedMob(5933, {
     name = "Achellios the Banished",
     subtitle = "Centaur",
@@ -148,7 +146,6 @@ NS.RegisterNamedMob(5933, {
 
         Prior to , he roamed southwestern Thousand Needles, near Whitereach Post.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81574,
@@ -233,7 +230,7 @@ NS.RegisterNamedMob(48138, {
 -- === END: 48138 ===
 
 -- === ENTRY: 47777 ===
--- generated: 2887554c2157
+-- generated: 2f51d704215a
 NS.RegisterNamedMob(47777, {
     name = "Animus",
     subtitle = "Primal elemental · Twilight's Hammer",
@@ -249,7 +246,6 @@ NS.RegisterNamedMob(47777, {
     summary = [=[
         Animus is a combination of the four elements infused by the Twilight's Hammer with the power of Elementium. It is located at Twilight Withering in Thousand Needles. They are using the bound Fury and Vortex to further infuse Animus with power. When Animus has absorbed enough of their power he will explode, obliterating the Thousand Needles and much of the surrounding land.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32018,
@@ -311,7 +307,7 @@ NS.RegisterNamedMob(47777, {
 -- === END: 47777 ===
 
 -- === ENTRY: 11858 ===
--- generated: 29b3708471ac
+-- generated: ac57455c9ec6
 NS.RegisterNamedMob(11858, {
     name = "Grundig Darkcloud",
     subtitle = "Tauren · Grimtotem tribe",
@@ -329,7 +325,6 @@ NS.RegisterNamedMob(11858, {
     summary = [=[
         Grundig Darkcloud is an elite tauren found in Grimtotem Post in the Stonetalon Mountains. He led an attack on Camp Aparaje.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8078,
@@ -423,7 +418,7 @@ NS.RegisterNamedMob(50892, {
 -- === END: 50892 ===
 
 -- === ENTRY: 47528 ===
--- generated: 11efb2650cd1
+-- generated: c4d1a5e02fb5
 NS.RegisterNamedMob(47528, {
     name = "Aerie Ace",
     subtitle = "Twilight's Hammer",
@@ -438,7 +433,6 @@ NS.RegisterNamedMob(47528, {
     summary = [=[
         Aerie Aces are wyvern riders of the Twilight's Hammer located in Twilight Aerie in Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83014,
@@ -506,7 +500,7 @@ NS.RegisterNamedMob(41078, {
 -- === END: 41078 ===
 
 -- === ENTRY: 4117 ===
--- generated: 597a49acbc54
+-- generated: 63c5ae6b93d3
 NS.RegisterNamedMob(4117, {
     name = "Cloud Serpent (Thousand Needles)",
     subtitle = "Wind serpent",
@@ -520,7 +514,6 @@ NS.RegisterNamedMob(4117, {
         { "Status", "Killable" },
     },
     summary = [=[Cloud Serpents are wind serpents found in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57780,
@@ -534,7 +527,7 @@ NS.RegisterNamedMob(4117, {
 -- === END: 4117 ===
 
 -- === ENTRY: 47766 ===
--- generated: 92c3684b87e1
+-- generated: 8b102ab6b27d
 NS.RegisterNamedMob(47766, {
     name = "Bound Vortex",
     subtitle = "Bound air elemental · Twilight's Hammer",
@@ -550,7 +543,6 @@ NS.RegisterNamedMob(47766, {
     summary = [=[
         Bound Vortex is a bound air elemental located at the Twilight Withering in Thousand Needles. It and Bound Fury are two powerful elementals that infuse Animus with a great deal of power.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57780,
@@ -573,7 +565,7 @@ NS.RegisterNamedMob(47766, {
 -- === END: 47766 ===
 
 -- === ENTRY: 47763 ===
--- generated: 4d9588bfef75
+-- generated: 7f94b8427a44
 NS.RegisterNamedMob(47763, {
     name = "Bound Fury",
     subtitle = "Fire elemental · Twilight's Hammer",
@@ -589,7 +581,6 @@ NS.RegisterNamedMob(47763, {
     summary = [=[
         Bound Fury is a fire elemental located at the Twilight Withering in Thousand Needles. It and Bound Vortex are two powerful elementals that infuse Animus with a great deal of power.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -612,7 +603,7 @@ NS.RegisterNamedMob(47763, {
 -- === END: 47763 ===
 
 -- === ENTRY: 117562 ===
--- generated: 18824e4249e3
+-- generated: 4eee4794a091
 NS.RegisterNamedMob(117562, {
     name = "Doomsayer Baelresh",
     subtitle = "Inquisitor · Burning Legion",
@@ -627,7 +618,6 @@ NS.RegisterNamedMob(117562, {
         { "Status", "Killable" },
     },
     summary = [=[Doomsayer Baelresh is an inquisitor located in Darkcloud Pinnacle in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -674,7 +664,7 @@ NS.RegisterNamedMob(47527, {
 -- === END: 47527 ===
 
 -- === ENTRY: 41081 ===
--- generated: a98ea69d1ce7
+-- generated: b5f4b03550df
 NS.RegisterNamedMob(41081, {
     name = "Seadog Fajardo",
     subtitle = "Human · Southsea Freebooters",
@@ -691,7 +681,6 @@ NS.RegisterNamedMob(41081, {
     summary = [=[
         Seadog Fajardo is a human located at the Southsea Holdfast in Thousand Needles. He is a Southsea pirate and the captain of one of the three ships located there. Years of smoking ruined his lungs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3551,
@@ -718,7 +707,7 @@ NS.RegisterNamedMob(41081, {
 -- === END: 41081 ===
 
 -- === ENTRY: 39947 ===
--- generated: 84b0e32cfa9a
+-- generated: 631e176a32b7
 NS.RegisterNamedMob(39947, {
     name = "Grimtotem Pillager",
     subtitle = "Tauren",
@@ -732,7 +721,6 @@ NS.RegisterNamedMob(39947, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Pillagers are tauren located in Westreach Summit in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7165,
@@ -793,7 +781,7 @@ NS.RegisterNamedMob(41431, {
 -- === END: 41431 ===
 
 -- === ENTRY: 45381 ===
--- generated: b52d92539cc3
+-- generated: 8c782c726e66
 NS.RegisterNamedMob(45381, {
     name = "Grimtotem Geomancer",
     subtitle = "Tauren · Grimtotem tribe",
@@ -809,7 +797,6 @@ NS.RegisterNamedMob(45381, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Geomancers are tauren found in Darkcloud Pinnacle in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79886,
@@ -848,7 +835,7 @@ NS.RegisterNamedMob(45381, {
 -- === END: 45381 ===
 
 -- === ENTRY: 41305 ===
--- generated: b81e7f51fd40
+-- generated: 0736d4881904
 NS.RegisterNamedMob(41305, {
     name = "Galak Stormer",
     subtitle = "Centaur · Galak tribe",
@@ -864,7 +851,6 @@ NS.RegisterNamedMob(41305, {
         { "Status", "Killable" },
     },
     summary = [=[Galak Stormers are centaur located in Splithoof Heights in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -908,7 +894,7 @@ NS.RegisterNamedMob(41305, {
 -- === END: 41305 ===
 
 -- === ENTRY: 45385 ===
--- generated: ea8ef3f808f8
+-- generated: 887bb3323329
 NS.RegisterNamedMob(45385, {
     name = "Grimtotem Reaver",
     subtitle = "Tauren · Grimtotem tribe",
@@ -924,7 +910,6 @@ NS.RegisterNamedMob(45385, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Reavers are tauren found in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78827,
@@ -951,7 +936,7 @@ NS.RegisterNamedMob(45385, {
 -- === END: 45385 ===
 
 -- === ENTRY: 41076 ===
--- generated: 3141b68ec977
+-- generated: 9d1368b7ef54
 NS.RegisterNamedMob(41076, {
     name = "Evil Dolly",
     subtitle = "Draenei · Southsea Freebooters",
@@ -968,7 +953,6 @@ NS.RegisterNamedMob(41076, {
     summary = [=[
         Evil Dolly is a draenei located at the Southsea Holdfast in Thousand Needles. She is a Southsea pirate and the captain of one of the three ships located there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33914,
@@ -986,7 +970,7 @@ NS.RegisterNamedMob(41076, {
 -- === END: 41076 ===
 
 -- === ENTRY: 47602 ===
--- generated: 0d4e1850afe9
+-- generated: 175c3e355d96
 NS.RegisterNamedMob(47602, {
     name = "Codemaster Deethuk",
     subtitle = "Dark Iron dwarf · Twilight's Hammer",
@@ -1003,7 +987,6 @@ NS.RegisterNamedMob(47602, {
     summary = [=[
         Codemaster Deethuk is a Dark Iron dwarf located at the Twilight Bulwark in Thousand Needles. He is one of the three leaders in the area. Lakota Windsong seeks his end.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79862,
@@ -1044,7 +1027,7 @@ NS.RegisterNamedMob(47602, {
 -- === END: 47602 ===
 
 -- === ENTRY: 47620 ===
--- generated: d61bf0752989
+-- generated: 75ad735873fc
 NS.RegisterNamedMob(47620, {
     name = "Commander Fastfuse",
     subtitle = "Goblin",
@@ -1060,7 +1043,6 @@ NS.RegisterNamedMob(47620, {
     summary = [=[
         Commander Fastfuse is a goblin located at the Twilight Bulwark in Thousand Needles. He is one of the three leaders in the area. Lakota Windsong seeks his end.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -1111,7 +1093,7 @@ NS.RegisterNamedMob(47620, {
 -- === END: 47620 ===
 
 -- === ENTRY: 40063 ===
--- generated: 50df35f64233
+-- generated: 24827a4e5760
 NS.RegisterNamedMob(40063, {
     name = "Galak Wrangler",
     subtitle = "Centaur · Galak tribe",
@@ -1127,7 +1109,6 @@ NS.RegisterNamedMob(40063, {
         { "Status", "Killable" },
     },
     summary = [=[Galak Wranglers are centaur found in Splithoof Heights in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -1170,7 +1151,7 @@ NS.RegisterNamedMob(40063, {
 -- === END: 40063 ===
 
 -- === ENTRY: 45387 ===
--- generated: 5bc44fb26982
+-- generated: 771cbbc714c8
 NS.RegisterNamedMob(45387, {
     name = "Isha Gloomaxe",
     subtitle = "Tauren · Grimtotem Clan",
@@ -1187,7 +1168,6 @@ NS.RegisterNamedMob(45387, {
     summary = [=[
         Isha Gloomaxe is one of the Grimtotem tauren chiefs located to the north of Freewind Post and east of Darkcloud Pinnacle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78943,
@@ -1231,7 +1211,7 @@ NS.RegisterNamedMob(45387, {
 -- === END: 45387 ===
 
 -- === ENTRY: 40062 ===
--- generated: f6975382364d
+-- generated: 86615c373c98
 NS.RegisterNamedMob(40062, {
     name = "Galak Mauler",
     subtitle = "Centaur · Galak tribe",
@@ -1247,7 +1227,6 @@ NS.RegisterNamedMob(40062, {
         { "Status", "Killable" },
     },
     summary = [=[Galak Maulers are centaur located in Splithoof Heights in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -1290,7 +1269,7 @@ NS.RegisterNamedMob(40062, {
 -- === END: 40062 ===
 
 -- === ENTRY: 45438 ===
--- generated: 5429024813c1
+-- generated: 843500674658
 NS.RegisterNamedMob(45438, {
     name = "Arnak Grimtotem",
     subtitle = "Tauren · Grimtotem tribe",
@@ -1310,7 +1289,6 @@ NS.RegisterNamedMob(45438, {
 
         To reach him, take the rope bridge on Darkcloud Pinnacle north toward the cliff wall near Razorfen Downs. Lakota Windsong is found in the nearby cave. He killed her brother and is forcing her to be his bride. When he is attacked, he summons Grimtotem Stompers, Grimtotem Reavers, and Grimtotem Geomancers to aid him in battle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83639,
@@ -1352,7 +1330,7 @@ NS.RegisterNamedMob(45438, {
 -- === END: 45438 ===
 
 -- === ENTRY: 40959 ===
--- generated: f13d94374a55
+-- generated: 6e8984397729
 NS.RegisterNamedMob(40959, {
     name = "Den Whomper",
     subtitle = "Ogre · Southsea Pirates",
@@ -1367,7 +1345,6 @@ NS.RegisterNamedMob(40959, {
         { "Status", "Killable" },
     },
     summary = [=[Den Whompers are ogres located in the Admiral's Den in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21049,
@@ -1406,7 +1383,7 @@ NS.RegisterNamedMob(40959, {
 -- === END: 40959 ===
 
 -- === ENTRY: 117544 ===
--- generated: 913f749244e4
+-- generated: e8c9bad227bf
 NS.RegisterNamedMob(117544, {
     name = "Felguard Houndmaster",
     subtitle = "Felguard · Burning Legion",
@@ -1422,7 +1399,6 @@ NS.RegisterNamedMob(117544, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Houndmasters are felguard located in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204179,
@@ -1442,7 +1418,7 @@ NS.RegisterNamedMob(117544, {
 -- === END: 117544 ===
 
 -- === ENTRY: 14427 ===
--- generated: 2d1216b79a05
+-- generated: d7d850517999
 NS.RegisterNamedMob(14427, {
     name = "Gibblesnik",
     subtitle = "Kobold",
@@ -1458,7 +1434,6 @@ NS.RegisterNamedMob(14427, {
     summary = [=[
         Gibblesnik is a rare kobold found near several spawn points in the vicinity of Windbreak Canyon in the Thousand Needles. He is on a 10.5-16 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11971,
@@ -1482,7 +1457,7 @@ NS.RegisterNamedMob(14427, {
 -- === END: 14427 ===
 
 -- === ENTRY: 47485 ===
--- generated: 9fcc0bcb63c0
+-- generated: fa0cd1f0c09d
 NS.RegisterNamedMob(47485, {
     name = "Highperch Wind Rider",
     subtitle = "Wyvern",
@@ -1496,7 +1471,6 @@ NS.RegisterNamedMob(47485, {
         { "Status", "Killable" },
     },
     summary = [=[Highperch Wind Riders are wyverns located in Highperch in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81376,
@@ -1510,7 +1484,7 @@ NS.RegisterNamedMob(47485, {
 -- === END: 47485 ===
 
 -- === ENTRY: 14426 ===
--- generated: 4529e10e609a
+-- generated: e3750ac14033
 NS.RegisterNamedMob(14426, {
     name = "Harb Foulmountain",
     subtitle = "Tauren · Grimtotem tribe",
@@ -1527,7 +1501,6 @@ NS.RegisterNamedMob(14426, {
     summary = [=[
         Harb Foulmountain is a rare tauren found patrolling across three small plateaus in the northern part of Darkcloud Pinnacle in Thousand Needles. He was on a 5-8 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1555,7 +1528,7 @@ NS.RegisterNamedMob(14426, {
 -- === END: 14426 ===
 
 -- === ENTRY: 45383 ===
--- generated: 42de514ab736
+-- generated: 258cf88dae62
 NS.RegisterNamedMob(45383, {
     name = "Grimtotem Stomper",
     subtitle = "Tauren · Grimtotem tribe",
@@ -1571,7 +1544,6 @@ NS.RegisterNamedMob(45383, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Stompers are tauren found in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -1629,7 +1601,7 @@ NS.RegisterNamedMob(4250, {
 -- === END: 4250 ===
 
 -- === ENTRY: 47510 ===
--- generated: e5384800bd7f
+-- generated: f79d3338faaf
 NS.RegisterNamedMob(47510, {
     name = "Twilight Skymaster Richtofen",
     subtitle = "Human",
@@ -1645,7 +1617,6 @@ NS.RegisterNamedMob(47510, {
     summary = [=[
         Twilight Skymaster Richtofen is a human located in Twilight Aerie in Thousand Needles. He's a member of the Twilight's Hammer and is in charge of capturing all wyverns at Highperch, commanding the twilight forces from his base camp known as the Twilight Aerie.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80003,
@@ -1710,7 +1681,7 @@ NS.RegisterNamedMob(47510, {
 -- === END: 47510 ===
 
 -- === ENTRY: 47389 ===
--- generated: 5f6ed840ebff
+-- generated: a03cce9125d8
 NS.RegisterNamedMob(47389, {
     name = "Hive Controller",
     subtitle = "Silithid colossus",
@@ -1725,7 +1696,6 @@ NS.RegisterNamedMob(47389, {
     summary = [=[
         Hive Controller is a silithid colossus with an open brain that is in charge of all of the silithid in the sunken ruins of Rustmaul Dig Site. Brivelthwerp wants it defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19469,
@@ -1748,7 +1718,7 @@ NS.RegisterNamedMob(47389, {
 -- === END: 47389 ===
 
 -- === ENTRY: 50329 ===
--- generated: 98c1a1170fda
+-- generated: 841259cfb355
 NS.RegisterNamedMob(50329, {
     name = "Rrakk",
     subtitle = "Bat",
@@ -1763,7 +1733,6 @@ NS.RegisterNamedMob(50329, {
     summary = [=[
         Rrakk is a rare elite bat that can be found near the hills to the north of Splithoof Heights in Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8281,
@@ -1777,7 +1746,7 @@ NS.RegisterNamedMob(50329, {
 -- === END: 50329 ===
 
 -- === ENTRY: 7874 ===
--- generated: 0bbee6c32cc0
+-- generated: d1e6ff6988a3
 NS.RegisterNamedMob(7874, {
     name = "Razorfen Thornweaver",
     subtitle = "Quilboar · Razorfen tribe",
@@ -1792,7 +1761,6 @@ NS.RegisterNamedMob(7874, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfen Thornweavers are quilboar located outside the Razorfen Downs in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11431,
@@ -1839,7 +1807,7 @@ NS.RegisterNamedMob(40431, {
 -- === END: 40431 ===
 
 -- === ENTRY: 50741 ===
--- generated: cda685a29473
+-- generated: 0c9126be88d0
 NS.RegisterNamedMob(50741, {
     name = "Kaxx",
     subtitle = "Silithid reaver",
@@ -1855,7 +1823,6 @@ NS.RegisterNamedMob(50741, {
     summary = [=[
         Kaxx is a rare silithid reaver that can be found underwater to the northeast of the Twilight Bulwark in Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1915,7 +1882,7 @@ NS.RegisterNamedMob(48137, {
 -- === END: 48137 ===
 
 -- === ENTRY: 50748 ===
--- generated: 4b0bcd7ec6cb
+-- generated: d4ebf3c33f76
 NS.RegisterNamedMob(50748, {
     name = "Nyaj",
     subtitle = "Silithid reaver",
@@ -1929,7 +1896,6 @@ NS.RegisterNamedMob(50748, {
         { "Status", "Killable" },
     },
     summary = [=[Nyaj is a rare silithid reaver that can be found underwater at Splithoof Crag in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66954,
@@ -1971,7 +1937,7 @@ NS.RegisterNamedMob(5935, {
 -- === END: 5935 ===
 
 -- === ENTRY: 48131 ===
--- generated: ee706b114eef
+-- generated: 73026da4f47c
 NS.RegisterNamedMob(48131, {
     name = "Needlespine Cobra",
     subtitle = "Snake",
@@ -1985,7 +1951,6 @@ NS.RegisterNamedMob(48131, {
         { "Status", "Killable" },
     },
     summary = [=[Needlespine Cobras are snakes located around Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6917,
@@ -1999,7 +1964,7 @@ NS.RegisterNamedMob(48131, {
 -- === END: 48131 ===
 
 -- === ENTRY: 41458 ===
--- generated: 0fea2b89dcb8
+-- generated: 8375fc0d62e4
 NS.RegisterNamedMob(41458, {
     name = "Cliffwatcher Longhorn",
     subtitle = "Tauren · Grimtotem tribe",
@@ -2019,7 +1984,6 @@ NS.RegisterNamedMob(41458, {
 
         Cliffwatcher Longhorn was originally a level 55 Horde quest giver. Judging by his name, nonstandard headgear and armor, and quests, he appeared to be in charge of Freewind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -2081,7 +2045,7 @@ NS.RegisterNamedMob(41458, {
 -- === END: 41458 ===
 
 -- === ENTRY: 41082 ===
--- generated: 44d92dd8da3f
+-- generated: 5e626756507b
 NS.RegisterNamedMob(41082, {
     name = "Lilly Landlubber",
     subtitle = "Blood elf · Southsea Freebooters",
@@ -2098,7 +2062,6 @@ NS.RegisterNamedMob(41082, {
     summary = [=[
         Lilly Landlubber is a blood elf located at the Southsea Holdfast in Thousand Needles. She is a Southsea pirate and the captain of one of the three ships located there. She's a raging alcoholic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -2147,7 +2110,7 @@ NS.RegisterNamedMob(48155, {
 -- === END: 48155 ===
 
 -- === ENTRY: 4132 ===
--- generated: 7cd3a9d5a57a
+-- generated: 60ea0f7ef44c
 NS.RegisterNamedMob(4132, {
     name = "Krkk'kx",
     subtitle = "Silithid reaver",
@@ -2161,7 +2124,6 @@ NS.RegisterNamedMob(4132, {
         { "Status", "Killable" },
     },
     summary = [=[Krkk'kx is a rare mob silithid reaver found at Sunken Dig Site in the Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8255,
@@ -2181,7 +2143,7 @@ NS.RegisterNamedMob(4132, {
 -- === END: 4132 ===
 
 -- === ENTRY: 7873 ===
--- generated: 009a713b3316
+-- generated: e1f8fca4913e
 NS.RegisterNamedMob(7873, {
     name = "Razorfen Battleguard",
     subtitle = "Quilboar · Razorfen tribe",
@@ -2196,7 +2158,6 @@ NS.RegisterNamedMob(7873, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfen Battleguards are quilboar found outside the Razorfen Downs in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11430,
@@ -2214,7 +2175,7 @@ NS.RegisterNamedMob(7873, {
 -- === END: 7873 ===
 
 -- === ENTRY: 48132 ===
--- generated: 0729b8930c12
+-- generated: 39d386b9d71c
 NS.RegisterNamedMob(48132, {
     name = "Needlespine Shimmerback",
     subtitle = "Snake",
@@ -2228,7 +2189,6 @@ NS.RegisterNamedMob(48132, {
         { "Status", "Killable" },
     },
     summary = [=[Needlespine Shimmerbacks are snakes located around Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36594,
@@ -2242,7 +2202,7 @@ NS.RegisterNamedMob(48132, {
 -- === END: 48132 ===
 
 -- === ENTRY: 46151 ===
--- generated: c900e36acdaf
+-- generated: 8f437466ae31
 NS.RegisterNamedMob(46151, {
     name = "Southsea Engineer",
     subtitle = "Human · Southsea Freebooters",
@@ -2259,7 +2219,6 @@ NS.RegisterNamedMob(46151, {
     summary = [=[
         Southsea Engineers are humans located in the Admiral's Den in Thousand Needles. They are within the chests when Tony Two-Tusk is engaged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86090,
@@ -2280,7 +2239,7 @@ NS.RegisterNamedMob(46151, {
 -- === END: 46151 ===
 
 -- === ENTRY: 40449 ===
--- generated: 56f105a15ab6
+-- generated: 32384b32ded7
 NS.RegisterNamedMob(40449, {
     name = "Southsea Treasure Hunter",
     subtitle = "Southsea Freebooters",
@@ -2295,7 +2254,6 @@ NS.RegisterNamedMob(40449, {
     summary = [=[
         Southsea Treasure Hunters are humans, goblins, and jungle trolls located in the Raceway Ruins in the Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79444,
@@ -2332,7 +2290,7 @@ NS.RegisterNamedMob(47390, {
 -- === END: 47390 ===
 
 -- === ENTRY: 48179 ===
--- generated: 123b1b83f474
+-- generated: d7f1dc5e2ee3
 NS.RegisterNamedMob(48179, {
     name = "Silithid Wasp",
     subtitle = "Silithid wasp",
@@ -2346,7 +2304,6 @@ NS.RegisterNamedMob(48179, {
         { "Status", "Killable" },
     },
     summary = [=[Silithid Wasps are silithid wasps found above the Sunken Dig Site in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8255,
@@ -2362,7 +2319,7 @@ NS.RegisterNamedMob(48179, {
 -- === END: 48179 ===
 
 -- === ENTRY: 50785 ===
--- generated: 954e457e1556
+-- generated: 582eee2992d5
 NS.RegisterNamedMob(50785, {
     name = "Skyshadow",
     subtitle = "Wind serpent",
@@ -2378,7 +2335,6 @@ NS.RegisterNamedMob(50785, {
     summary = [=[
         Skyshadow is a rare wind serpent that can be found just to the southeast of Splithoof Heights in Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36594,
@@ -2392,7 +2348,7 @@ NS.RegisterNamedMob(50785, {
 -- === END: 50785 ===
 
 -- === ENTRY: 48130 ===
--- generated: f1168c5ac92e
+-- generated: 628d2fec9f81
 NS.RegisterNamedMob(48130, {
     name = "Scorpid Cliffcrawler",
     subtitle = "Scorpid",
@@ -2406,7 +2362,6 @@ NS.RegisterNamedMob(48130, {
         { "Status", "Killable" },
     },
     summary = [=[Scorpid Cliffcrawlers are scorpids found around the edges of Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7399,
@@ -2427,7 +2382,7 @@ NS.RegisterNamedMob(48130, {
 -- === END: 48130 ===
 
 -- === ENTRY: 47619 ===
--- generated: 87a951270ebb
+-- generated: efbb77236be9
 NS.RegisterNamedMob(47619, {
     name = "Elementalist Starion",
     subtitle = "Blood elf",
@@ -2443,7 +2398,6 @@ NS.RegisterNamedMob(47619, {
     summary = [=[
         Elementalist Starion is a blood elf located at the Twilight Bulwark in Thousand Needles. He is one of the three leaders in the area. Lakota Windsong seeks his end.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80117,
@@ -2480,7 +2434,7 @@ NS.RegisterNamedMob(47619, {
 -- === END: 47619 ===
 
 -- === ENTRY: 46149 ===
--- generated: 716965dba281
+-- generated: de06ac64e74c
 NS.RegisterNamedMob(46149, {
     name = "Southsea Grenadier",
     subtitle = "Goblin · Southsea Freebooters",
@@ -2497,7 +2451,6 @@ NS.RegisterNamedMob(46149, {
     summary = [=[
         Southsea Grenadiers are goblins located in the The Admiral's Den in Thousand Needles. They are within the chests when Tony Two-Tusk is engaged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86087,
@@ -2547,7 +2500,7 @@ NS.RegisterNamedMob(46148, {
 -- === END: 46148 ===
 
 -- === ENTRY: 40432 ===
--- generated: 717c8d14f71b
+-- generated: 6a80b8484b05
 NS.RegisterNamedMob(40432, {
     name = "Southsea Parrot Handler",
     subtitle = "Southsea Freebooters",
@@ -2562,7 +2515,6 @@ NS.RegisterNamedMob(40432, {
     summary = [=[
         Southsea Parrot Handlers are humans, Dark Iron dwarves, and goblins located in the Southsea Holdfast in Thousand Needles. They are accompanied by Savage Parrot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2585,7 +2537,7 @@ NS.RegisterNamedMob(40432, {
 -- === END: 40432 ===
 
 -- === ENTRY: 40092 ===
--- generated: 97baf48d71a8
+-- generated: b06612e03119
 NS.RegisterNamedMob(40092, {
     name = "Southsea Sailor",
     subtitle = "Southsea Freebooters",
@@ -2601,7 +2553,6 @@ NS.RegisterNamedMob(40092, {
     summary = [=[
         Southsea Sailors are humans, goblins, and gnolls located in the Southsea Holdfast in Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74759,
@@ -2629,7 +2580,7 @@ NS.RegisterNamedMob(40092, {
 -- === END: 40092 ===
 
 -- === ENTRY: 48178 ===
--- generated: feb85af46fd2
+-- generated: b1533a7592c7
 NS.RegisterNamedMob(48178, {
     name = "Silithid Ravager",
     subtitle = "Silithid reaver",
@@ -2644,7 +2595,6 @@ NS.RegisterNamedMob(48178, {
         { "Status", "Killable" },
     },
     summary = [=[Silithid Ravagers are silithid reaver found at Sunken Dig Site in the Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8255,
@@ -2684,7 +2634,7 @@ NS.RegisterNamedMob(48188, {
 -- === END: 48188 ===
 
 -- === ENTRY: 46154 ===
--- generated: c3248d34c185
+-- generated: 4422d7f8b4fb
 NS.RegisterNamedMob(46154, {
     name = "Southsea Burnmaster",
     subtitle = "Human · Southsea Freebooters",
@@ -2701,7 +2651,6 @@ NS.RegisterNamedMob(46154, {
     summary = [=[
         Southsea Burnmasters are humans located in the Admiral's Den in Thousand Needles. They are within the chests when Tony Two-Tusk is engaged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86073,
@@ -2722,7 +2671,7 @@ NS.RegisterNamedMob(46154, {
 -- === END: 46154 ===
 
 -- === ENTRY: 47816 ===
--- generated: 79b8e211a67f
+-- generated: 925e94fd456f
 NS.RegisterNamedMob(47816, {
     name = "Shackled Earth",
     subtitle = "Unbound earth elemental",
@@ -2738,7 +2687,6 @@ NS.RegisterNamedMob(47816, {
     summary = [=[
         Shackled Earths are unbound earth elementals that can be found at the Twilight Withering in Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79872,
@@ -2779,7 +2727,7 @@ NS.RegisterNamedMob(48128, {
 -- === END: 48128 ===
 
 -- === ENTRY: 45410 ===
--- generated: f20b01d90f65
+-- generated: bd98dd688d02
 NS.RegisterNamedMob(45410, {
     name = "Elder Stormhoof",
     subtitle = "Tauren · Grimtotem Clan",
@@ -2796,7 +2744,6 @@ NS.RegisterNamedMob(45410, {
     summary = [=[
         Elder Stormhoof is one of the Grimtotem tauren chiefs located to the north of Freewind Post and east of Darkcloud Pinnacle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85711,
@@ -2880,7 +2827,7 @@ NS.RegisterNamedMob(45410, {
 -- === END: 45410 ===
 
 -- === ENTRY: 117548 ===
--- generated: fd69a1c8d4b4
+-- generated: 7ba2520d3a45
 NS.RegisterNamedMob(117548, {
     name = "Wrathguard Hellreaver",
     subtitle = "Wrathguard · Burning Legion",
@@ -2895,7 +2842,6 @@ NS.RegisterNamedMob(117548, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Hellreavers are wrathguard located in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238637,
@@ -2913,7 +2859,7 @@ NS.RegisterNamedMob(117548, {
 -- === END: 117548 ===
 
 -- === ENTRY: 47585 ===
--- generated: 359ad1429bc6
+-- generated: defa5ed41767
 NS.RegisterNamedMob(47585, {
     name = "Twilight Magus",
     subtitle = "Twilight's Hammer",
@@ -2928,7 +2874,6 @@ NS.RegisterNamedMob(47585, {
     summary = [=[
         Twilight Magi are Forsaken, blood elves, humans, and gnomes located in the Twilight Bulwark in Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38033,
@@ -2952,7 +2897,7 @@ NS.RegisterNamedMob(47585, {
 -- === END: 47585 ===
 
 -- === ENTRY: 41131 ===
--- generated: 9c73014a93e6
+-- generated: ad87c405c7de
 NS.RegisterNamedMob(41131, {
     name = "Mad Magus Tirth",
     subtitle = "Human",
@@ -2973,7 +2918,6 @@ NS.RegisterNamedMob(41131, {
 
         His inability to stop the Cataclysm from flooding the Thousand Needles has caused him to go insane and become Mad Magus Tirth. He has recaptured "Plucky" Johnson, and placed the blame of the Cataclysm on his former apprentice. They are both located in Tirth's Haunt. Adventurers of the Horde and Alliance killed him and extracted his soul which was used to bring back Tony Two-Tusk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -3037,7 +2981,7 @@ NS.RegisterNamedMob(41131, {
 -- === END: 41131 ===
 
 -- === ENTRY: 5937 ===
--- generated: 24e8cce7517f
+-- generated: 7f8cc3688ceb
 NS.RegisterNamedMob(5937, {
     name = "Vile Sting",
     subtitle = "Scorpid",
@@ -3053,7 +2997,6 @@ NS.RegisterNamedMob(5937, {
     summary = [=[
         Vile Sting is a rare scorpid in Thousand Needles, located above Highperch. Prior to the Cataclysm, it could be found roaming the Shimmering Flats.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8257,
@@ -3091,7 +3034,7 @@ NS.RegisterNamedMob(50727, {
 -- === END: 50727 ===
 
 -- === ENTRY: 51008 ===
--- generated: 2f765d2e8f07
+-- generated: 29a83526a726
 NS.RegisterNamedMob(51008, {
     name = "The Barbed Horror",
     subtitle = "Scorpid",
@@ -3106,7 +3049,6 @@ NS.RegisterNamedMob(51008, {
     summary = [=[
         The Barbed Horror is a rare scorpid that can be found on the plateau to the southwest of the Shimmering Deep in Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79607,
@@ -3120,7 +3062,7 @@ NS.RegisterNamedMob(51008, {
 -- === END: 51008 ===
 
 -- === ENTRY: 4118 ===
--- generated: 06f11ad252c9
+-- generated: 503648211088
 NS.RegisterNamedMob(4118, {
     name = "Venomous Cloud Serpent",
     subtitle = "Wind Serpent",
@@ -3134,7 +3076,6 @@ NS.RegisterNamedMob(4118, {
         { "Status", "Killable" },
     },
     summary = [=[Venomous Cloud Serpents are wind serpents native to Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -3148,7 +3089,7 @@ NS.RegisterNamedMob(4118, {
 -- === END: 4118 ===
 
 -- === ENTRY: 47630 ===
--- generated: 160b12c3d8c0
+-- generated: f6fdaf2f7fc8
 NS.RegisterNamedMob(47630, {
     name = "Twilight Jailer",
     subtitle = "Twilight's Hammer",
@@ -3161,7 +3102,6 @@ NS.RegisterNamedMob(47630, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Jailers are orcs, Dark Iron dwarves, and humans located in Thousand Needles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57846,
@@ -3186,7 +3126,7 @@ NS.RegisterNamedMob(47630, {
 -- === END: 47630 ===
 
 -- === ENTRY: 47487 ===
--- generated: 46f44fb0cb46
+-- generated: 5393cdc28062
 NS.RegisterNamedMob(47487, {
     name = "Twilight Subduer",
     subtitle = "Twilight's Hammer",
@@ -3201,7 +3141,6 @@ NS.RegisterNamedMob(47487, {
     summary = [=[
         Twilight Subduers are humans, orcs, and blood elves located in Highperch in Thousand Needles. Some of them are keeping Heartrazor chained.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -3295,7 +3234,7 @@ NS.RegisterNamedMob(51001, {
 -- === END: 51001 ===
 
 -- === ENTRY: 47479 ===
--- generated: e9a613ca6a16
+-- generated: ae415065552f
 NS.RegisterNamedMob(47479, {
     name = "Twilight Trapper",
     subtitle = "Twilight's Hammer",
@@ -3310,7 +3249,6 @@ NS.RegisterNamedMob(47479, {
     summary = [=[
         Twilight Trappers are jungle trolls, orcs, Dark Iron dwarves, and humans located in Highperch in the Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80012,
@@ -3347,7 +3285,7 @@ NS.RegisterNamedMob(47479, {
 -- === END: 47479 ===
 
 -- === ENTRY: 47804 ===
--- generated: 973018304208
+-- generated: 624a01c0e8ab
 NS.RegisterNamedMob(47804, {
     name = "Twilight Shaper",
     subtitle = "Twilight's Hammer",
@@ -3362,7 +3300,6 @@ NS.RegisterNamedMob(47804, {
     summary = [=[
         Twilight Shapers are blood elves, Forsaken, gnomes, and humans located in Twilight Withering in Thousand Needles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80117,

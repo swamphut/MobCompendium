@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: felwing_swarmer ===
--- generated: 3543b1ec8e7e
+-- generated: c0a15d1995ec
 NS.RegisterNamedMob("felwing_swarmer", {
     name = "Felwing Swarmer",
     subtitle = "Felbat · Burning Legion",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob("felwing_swarmer", {
     summary = [=[
         Felwing Swarmers are felbats located in the Ruined Sanctum in Azsuna during Legion Assaults, and in Stormstout Brewery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -81,7 +80,7 @@ NS.RegisterNamedMob(117800, {
 -- === END: 117800 ===
 
 -- === ENTRY: 56849 ===
--- generated: b58e9610936d
+-- generated: d2eee0b9f264
 NS.RegisterNamedMob(56849, {
     name = "Hozen Bouncer",
     subtitle = "Hozen",
@@ -96,7 +95,6 @@ NS.RegisterNamedMob(56849, {
     summary = [=[
         Hozen Bouncers are two large hozen in the downstairs of the Stormstout Brewhall in the Stormstout Brewery. They prevent players from going on the next area before defeating Ook-Ook. After Ook-Ook is defeated, the bouncers go into the center of the hall, declare the player the "new Ook", and proceed to dance on the "stage" with spotlights shining around.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107019,
@@ -120,7 +118,7 @@ NS.RegisterNamedMob(56849, {
 -- === END: 56849 ===
 
 -- === ENTRY: 59518 ===
--- generated: 4ab7522b8103
+-- generated: c488fb7bccd2
 NS.RegisterNamedMob(59518, {
     name = "Bloated Brew Alemental",
     subtitle = "Alemental",
@@ -133,7 +131,6 @@ NS.RegisterNamedMob(59518, {
         { "Location", "Stormstout Brewery" },
     },
     summary = [=[The Bloated Brew Alemental is the alemental that protects the entrance The Great Wheel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloat",
@@ -223,7 +220,7 @@ NS.RegisterNamedMob(59824, {
 -- === END: 59824 ===
 
 -- === ENTRY: 59521 ===
--- generated: c167815b15fa
+-- generated: e960512fbda4
 NS.RegisterNamedMob(59521, {
     name = "Bubbling Brew Alemental",
     subtitle = "Alemental",
@@ -236,7 +233,6 @@ NS.RegisterNamedMob(59521, {
         { "Location", "Stormstout Brewery" },
     },
     summary = [=[Bubbling Brew Alementals are alementals located in Stormstout Brewery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bubble Shield",
@@ -253,7 +249,7 @@ NS.RegisterNamedMob(59521, {
 -- === END: 59521 ===
 
 -- === ENTRY: 59520 ===
--- generated: f7a6ab7a1878
+-- generated: 56d9a1376440
 NS.RegisterNamedMob(59520, {
     name = "Fizzy Brew Alemental",
     subtitle = "Alemental",
@@ -270,7 +266,6 @@ NS.RegisterNamedMob(59520, {
     summary = [=[
         Fizzy Brew Alementals are alementals located in the Great Wheel and Tasting Room in Stormstout Brewery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115650,
@@ -315,7 +310,7 @@ NS.RegisterNamedMob(56924, {
 -- === END: 56924 ===
 
 -- === ENTRY: 56717 ===
--- generated: 97790a28d8dc
+-- generated: 62f31f7d319d
 NS.RegisterNamedMob(56717, {
     name = "Hoptallus",
     subtitle = "Virmen",
@@ -330,7 +325,6 @@ NS.RegisterNamedMob(56717, {
         { "Status", "Killable" },
     },
     summary = [=[Hoptallus is the second boss of Stormstout Brewery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carrot Breath",
@@ -458,7 +452,7 @@ NS.RegisterNamedMob(56783, {
 -- === END: 56783 ===
 
 -- === ENTRY: 56867 ===
--- generated: c6086dba9c90
+-- generated: c40fea817f4e
 NS.RegisterNamedMob(56867, {
     name = "Fiery Trickster (Stormstout Brewery)",
     subtitle = "Fire spirit",
@@ -473,7 +467,6 @@ NS.RegisterNamedMob(56867, {
     summary = [=[
         Fiery Tricksters are fire spirits found in the Grain Cellar in the Stormstout Brewery. They are apparently mind controlling the Inflamed Hozen Brawlers. They are also seen burning the grains in the cellar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107175,
@@ -487,7 +480,7 @@ NS.RegisterNamedMob(56867, {
 -- === END: 56867 ===
 
 -- === ENTRY: 56731 ===
--- generated: 07183755d484
+-- generated: ee26deb7018b
 NS.RegisterNamedMob(56731, {
     name = "Habanero Brew",
     subtitle = "Barrel",
@@ -502,7 +495,6 @@ NS.RegisterNamedMob(56731, {
     summary = [=[
         The Habanero Brew are barrels with habaneros in them found in the Mama's Pantry in the Stormstout Brewery. They create explosions when damaged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106787,
@@ -523,7 +515,7 @@ NS.RegisterNamedMob(56731, {
 -- === END: 56731 ===
 
 -- === ENTRY: 56718 ===
--- generated: a140c7db9589
+-- generated: 3ac7518d409f
 NS.RegisterNamedMob(56718, {
     name = "Hopper (virmen)",
     subtitle = "Virmen",
@@ -540,7 +532,6 @@ NS.RegisterNamedMob(56718, {
     summary = [=[
         Hoppers are virmen located in the outside of the Stormstout Brewery. They carry the Habanero Brew that will use on enemies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114291,
@@ -554,7 +545,7 @@ NS.RegisterNamedMob(56718, {
 -- === END: 56718 ===
 
 -- === ENTRY: 56862 ===
--- generated: 91b9b6f9314b
+-- generated: 1d19fc0c197d
 NS.RegisterNamedMob(56862, {
     name = "Drunken Hozen Brawler",
     subtitle = "Hozen",
@@ -570,7 +561,6 @@ NS.RegisterNamedMob(56862, {
     summary = [=[
         Drunken Hozen Brawlers are two hozen located in the Stormstout Brewhall in the Stormstout Brewery. They are found fighting each other which brought them under 5% health while Hozen Party Animals are cheering on the fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80182,
@@ -606,7 +596,7 @@ NS.RegisterNamedMob(58253, {
 -- === END: 58253 ===
 
 -- === ENTRY: 56865 ===
--- generated: 58647181a9c7
+-- generated: 55a8ec8a4c1c
 NS.RegisterNamedMob(56865, {
     name = "Aqua Dancer",
     subtitle = "Water spirit",
@@ -621,7 +611,6 @@ NS.RegisterNamedMob(56865, {
     summary = [=[
         Aqua Dancers are water spirits that are found in the Trickling Passage in the Stormstout Brewery. They are apparently mind controlling the Sodden Hozen Brawler.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107044,
@@ -656,7 +645,7 @@ NS.RegisterNamedMob(117158, {
 -- === END: 117158 ===
 
 -- === ENTRY: 59522 ===
--- generated: fb44254104a5
+-- generated: 065cd15d05ac
 NS.RegisterNamedMob(59522, {
     name = "Sudsy Brew Alemental",
     subtitle = "Alemental",
@@ -670,7 +659,6 @@ NS.RegisterNamedMob(59522, {
         { "Status", "Killable" },
     },
     summary = [=[Sudsy Brew Alementals are alementals located in the Stormstout Brewery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brew Bolt",
@@ -687,7 +675,7 @@ NS.RegisterNamedMob(59522, {
 -- === END: 59522 ===
 
 -- === ENTRY: wyrmtongue_scavenger ===
--- generated: f6c770798044
+-- generated: 5b4ad75cc2d5
 NS.RegisterNamedMob("wyrmtongue_scavenger", {
     name = "Wyrmtongue Scavenger",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -706,7 +694,6 @@ NS.RegisterNamedMob("wyrmtongue_scavenger", {
 
         They also appear in the Stormstout Brewery, Arcway, Broken Shore, and Cathedral of Eternal Night.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "\"Drink\" Ancient Potion",
@@ -782,7 +769,7 @@ NS.RegisterNamedMob("wyrmtongue_scavenger", {
 -- === END: wyrmtongue_scavenger ===
 
 -- === ENTRY: 59519 ===
--- generated: 2081f0a844d0
+-- generated: 42165cf9a2d7
 NS.RegisterNamedMob(59519, {
     name = "Stout Brew Alemental",
     subtitle = "Alemental",
@@ -795,7 +782,6 @@ NS.RegisterNamedMob(59519, {
         { "Location", "Stormstout Brewery" },
     },
     summary = [=[Stout Brew Alementals are alementals located in Stormstout Brewery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blackout Brew",
@@ -812,7 +798,7 @@ NS.RegisterNamedMob(59519, {
 -- === END: 59519 ===
 
 -- === ENTRY: 59494 ===
--- generated: c14a8b7453b1
+-- generated: b0bdb61f085e
 NS.RegisterNamedMob(59494, {
     name = "Yeasty Brew Alemental",
     subtitle = "Alemental",
@@ -825,7 +811,6 @@ NS.RegisterNamedMob(59494, {
         { "Location", "Stormstout Brewery" },
     },
     summary = [=[Yeasty Brew Alementals are alementals located in Stormstout Brewery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ferment",
@@ -847,7 +832,7 @@ NS.RegisterNamedMob(59494, {
 -- === END: 59494 ===
 
 -- === ENTRY: 56863 ===
--- generated: 777d61b82b32
+-- generated: 03e528dcbbda
 NS.RegisterNamedMob(56863, {
     name = "Sleepy Hozen Brawler",
     subtitle = "Hozen",
@@ -862,7 +847,6 @@ NS.RegisterNamedMob(56863, {
     summary = [=[
         Sleepy Hozen Brawlers are hozen found in the Mama's Pantry in the Stormstout Brewery who sleeps. They act aggressively to those who wakes them up and dies instantly from Habanero Brews explosions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80182,
@@ -876,7 +860,7 @@ NS.RegisterNamedMob(56863, {
 -- === END: 56863 ===
 
 -- === ENTRY: 59479 ===
--- generated: 54aca4d0f816
+-- generated: 0d6bdb0935be
 NS.RegisterNamedMob(59479, {
     name = "Yan-Zhu the Uncasked",
     subtitle = "Alemental",
@@ -890,7 +874,6 @@ NS.RegisterNamedMob(59479, {
         { "Status", "Killable" },
     },
     summary = [=[Yan-Zhu the Uncasked is the last boss of Stormstout Brewery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brew Bolt",
@@ -1036,7 +1019,7 @@ NS.RegisterNamedMob(59479, {
 -- === END: 59479 ===
 
 -- === ENTRY: 59605 ===
--- generated: 51f4db60e2db
+-- generated: a7843c0ecf3c
 NS.RegisterNamedMob(59605, {
     name = "Sodden Hozen Brawler",
     subtitle = "Hozen",
@@ -1051,7 +1034,6 @@ NS.RegisterNamedMob(59605, {
     summary = [=[
         Sodden Hozen Brawlers are hozen in Trickling Passage in Stormstout Brewery that are apparently controlled by Aqua Dancers by casting Aquatic Illusion on them. Removing the Aqua Dancers removes the ability and makes them damage less.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107046,
@@ -1067,7 +1049,7 @@ NS.RegisterNamedMob(59605, {
 -- === END: 59605 ===
 
 -- === ENTRY: 117125 ===
--- generated: 9c686d8f32cd
+-- generated: cca806269b00
 NS.RegisterNamedMob(117125, {
     name = "Zolith",
     subtitle = "Doomguard · Burning Legion",
@@ -1082,7 +1064,6 @@ NS.RegisterNamedMob(117125, {
         { "Status", "Killable" },
     },
     summary = [=[Zolith is a doomguard located in Stormstout Brewery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204736,
@@ -1141,7 +1122,7 @@ NS.RegisterNamedMob(117161, {
 -- === END: 117161 ===
 
 -- === ENTRY: 117005 ===
--- generated: 76da2981b14e
+-- generated: 10c5181e994b
 NS.RegisterNamedMob(117005, {
     name = "Wrathguard Bladeweaver (Stormstout Brewery)",
     subtitle = "Wrathguard · Burning Legion",
@@ -1156,7 +1137,6 @@ NS.RegisterNamedMob(117005, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Bladeweavers are wrathguard found in the Stormstout Brewery during Panic at the Brewery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238637,
@@ -1170,7 +1150,7 @@ NS.RegisterNamedMob(117005, {
 -- === END: 117005 ===
 
 -- === ENTRY: 117021 ===
--- generated: fc35dd6f9071
+-- generated: 9806f42bc65c
 NS.RegisterNamedMob(117021, {
     name = "Wyrmtongue Extractor",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -1185,7 +1165,6 @@ NS.RegisterNamedMob(117021, {
         { "Status", "Killable" },
     },
     summary = [=[Wyrmtongue Extractors are wyrmtongues found in the Stormstout Brewery during Panic at the Brewery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197926,

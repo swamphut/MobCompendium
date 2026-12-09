@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 168318 ===
--- generated: 55e5fb7080c7
+-- generated: 05e69ac50a34
 NS.RegisterNamedMob(168318, {
     name = "Forsworn Goliath (Spires of Ascension)",
     subtitle = "Centurion · Forsworn",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(168318, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Goliath is a centurion located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324392,
@@ -85,7 +84,7 @@ NS.RegisterNamedMob(162059, {
 -- === END: 162059 ===
 
 -- === ENTRY: 163077 ===
--- generated: a6330b9a2303
+-- generated: cd194e7598d0
 NS.RegisterNamedMob(163077, {
     name = "Azules",
     subtitle = "Etherwyrm",
@@ -99,7 +98,6 @@ NS.RegisterNamedMob(163077, {
         { "Status", "Killable" },
     },
     summary = [=[Azules is an etherwyrm located in the Spires of Ascension. It is a pet of Kin-Tara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324368,
@@ -127,7 +125,7 @@ NS.RegisterNamedMob(163077, {
 -- === END: 163077 ===
 
 -- === ENTRY: 163501 ===
--- generated: 93ac18e056e9
+-- generated: efb82bafe85f
 NS.RegisterNamedMob(163501, {
     name = "Forsworn Skirmisher",
     subtitle = "Kyrian · Forsworn",
@@ -142,7 +140,6 @@ NS.RegisterNamedMob(163501, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Skirmishers are kyrian located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323682,
@@ -161,7 +158,7 @@ NS.RegisterNamedMob(163501, {
 -- === END: 163501 ===
 
 -- === ENTRY: 163458 ===
--- generated: c54f2f553c65
+-- generated: d797c03c3527
 NS.RegisterNamedMob(163458, {
     name = "Forsworn Castigator",
     subtitle = "Kyrian",
@@ -175,7 +172,6 @@ NS.RegisterNamedMob(163458, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Castigators are kyrian located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317963,
@@ -201,7 +197,7 @@ NS.RegisterNamedMob(163458, {
 -- === END: 163458 ===
 
 -- === ENTRY: 163457 ===
--- generated: 5fbb875db2ae
+-- generated: f50e4ccaa5e7
 NS.RegisterNamedMob(163457, {
     name = "Forsworn Vanguard (Spires of Ascension)",
     subtitle = "Kyrian · Forsworn",
@@ -216,7 +212,6 @@ NS.RegisterNamedMob(163457, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Vanguards are kyrian located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317943,
@@ -230,7 +225,7 @@ NS.RegisterNamedMob(163457, {
 -- === END: 163457 ===
 
 -- === ENTRY: 163506 ===
--- generated: 85b58f63f155
+-- generated: 4e27f9681881
 NS.RegisterNamedMob(163506, {
     name = "Forsworn Stealthclaw",
     subtitle = "Larion · Forsworn",
@@ -245,7 +240,6 @@ NS.RegisterNamedMob(163506, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Stealthclaws are larions located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323744,
@@ -264,7 +258,7 @@ NS.RegisterNamedMob(163506, {
 -- === END: 163506 ===
 
 -- === ENTRY: 168718 ===
--- generated: 2d25fd4005c5
+-- generated: 70ffbe5ac93a
 NS.RegisterNamedMob(168718, {
     name = "Forsworn Warden",
     subtitle = "Kyrian · Forsworn",
@@ -279,7 +273,6 @@ NS.RegisterNamedMob(168718, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Wardens are Forsworn kyrian located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324392,
@@ -307,7 +300,7 @@ NS.RegisterNamedMob(168718, {
 -- === END: 168718 ===
 
 -- === ENTRY: 168717 ===
--- generated: bfa896261f37
+-- generated: a0480d7ad277
 NS.RegisterNamedMob(168717, {
     name = "Forsworn Justicar",
     subtitle = "Kyrian · Forsworn",
@@ -322,7 +315,6 @@ NS.RegisterNamedMob(168717, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Justicars are kyrian located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324392,
@@ -370,7 +362,7 @@ NS.RegisterNamedMob(168845, {
 -- === END: 168845 ===
 
 -- === ENTRY: 163520 ===
--- generated: 01e3f647e84a
+-- generated: d05c0058481f
 NS.RegisterNamedMob(163520, {
     name = "Forsworn Squad-Leader",
     subtitle = "Kyrian · Forsworn",
@@ -385,7 +377,6 @@ NS.RegisterNamedMob(163520, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Squad-Leaders are kyrian located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317985,
@@ -416,7 +407,7 @@ NS.RegisterNamedMob(163520, {
 -- === END: 163520 ===
 
 -- === ENTRY: 168681 ===
--- generated: b582e147df18
+-- generated: 72767da2b2d9
 NS.RegisterNamedMob(168681, {
     name = "Forsworn Helion",
     subtitle = "Kyrian · Forsworn",
@@ -431,7 +422,6 @@ NS.RegisterNamedMob(168681, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Helions are kyrian located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324392,
@@ -469,7 +459,7 @@ NS.RegisterNamedMob(168681, {
 -- === END: 168681 ===
 
 -- === ENTRY: 163503 ===
--- generated: 671cf02f5d20
+-- generated: 845068f5cb7c
 NS.RegisterNamedMob(163503, {
     name = "Etherdiver",
     subtitle = "Etherwyrm",
@@ -483,7 +473,6 @@ NS.RegisterNamedMob(163503, {
         { "Status", "Killable" },
     },
     summary = [=[Etherdivers are etherwyrms located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317661,
@@ -509,7 +498,7 @@ NS.RegisterNamedMob(163503, {
 -- === END: 163503 ===
 
 -- === ENTRY: 168418 ===
--- generated: bff9dfc46ed3
+-- generated: 6cd4578f109e
 NS.RegisterNamedMob(168418, {
     name = "Forsworn Inquisitor",
     subtitle = "Kyrian · Forsworn",
@@ -524,7 +513,6 @@ NS.RegisterNamedMob(168418, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Inquisitors are kyrian located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317959,
@@ -572,7 +560,7 @@ NS.RegisterNamedMob(167410, {
 -- === END: 167410 ===
 
 -- === ENTRY: 163459 ===
--- generated: 37d3fff2e129
+-- generated: 41cb28992d64
 NS.RegisterNamedMob(163459, {
     name = "Forsworn Mender",
     subtitle = "Kyrian · Forsworn",
@@ -587,7 +575,6 @@ NS.RegisterNamedMob(163459, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Menders are Forsworn kyrian located at Honor's Ascent in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317936,
@@ -613,7 +600,7 @@ NS.RegisterNamedMob(163459, {
 -- === END: 163459 ===
 
 -- === ENTRY: 168420 ===
--- generated: 6827c4f1dfd5
+-- generated: 8428ad37d146
 NS.RegisterNamedMob(168420, {
     name = "Forsworn Champion",
     subtitle = "Kyrian · Forsworn",
@@ -628,7 +615,6 @@ NS.RegisterNamedMob(168420, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Champion are kyrian located in the Gardens of Repose in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317936,
@@ -649,7 +635,7 @@ NS.RegisterNamedMob(168420, {
 -- === END: 168420 ===
 
 -- === ENTRY: 166411 ===
--- generated: bb07eb38c35a
+-- generated: 6198187cb839
 NS.RegisterNamedMob(166411, {
     name = "Forsworn Usurper",
     subtitle = "Kyrian · Forsworn",
@@ -664,7 +650,6 @@ NS.RegisterNamedMob(166411, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Usurpers are kyrian found at the Font of Fealty in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323682,
@@ -735,7 +720,7 @@ NS.RegisterNamedMob(168844, {
 -- === END: 168844 ===
 
 -- === ENTRY: 168843 ===
--- generated: bd9e46e80615
+-- generated: 056eaf7ceeae
 NS.RegisterNamedMob(168843, {
     name = "Klotos",
     subtitle = "Kyrian · Forsworn",
@@ -750,7 +735,6 @@ NS.RegisterNamedMob(168843, {
         { "Status", "Killable" },
     },
     summary = [=[Klotos is a kyrian located in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328462,
@@ -828,7 +812,7 @@ NS.RegisterNamedMob(162058, {
 -- === END: 162058 ===
 
 -- === ENTRY: 163524 ===
--- generated: 81e507df5442
+-- generated: 959f03777198
 NS.RegisterNamedMob(163524, {
     name = "Kyrian Dark-Praetor",
     subtitle = "Centurion · Forsworn",
@@ -843,7 +827,6 @@ NS.RegisterNamedMob(163524, {
         { "Status", "Killable" },
     },
     summary = [=[Kyrian Dark-Praetors are centurions located in the Gardens of Repose in the Spires of Ascension.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323804,
@@ -862,7 +845,7 @@ NS.RegisterNamedMob(163524, {
 -- === END: 163524 ===
 
 -- === ENTRY: 171456 ===
--- generated: 205b74d439d9
+-- generated: 4ea5d41b1043
 NS.RegisterNamedMob(171456, {
     name = "Shattered Devastator",
     subtitle = "Centurion · Forsworn",
@@ -879,7 +862,6 @@ NS.RegisterNamedMob(171456, {
     summary = [=[
         Shattered Devastators are centurions found at the Font of Fealty in the Spires of Ascension during the Oryphrion encounter on Mythic difficulty. They are inactive and unattackable at first. During the encounter, players need to drop Empyreal Ordnance on them to leave behind Anima Fields underneath them. When Oryphrion recharges its anima, any Shattered Devastators that have an Anima Field underneath them will become active and attackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334721,

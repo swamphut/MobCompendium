@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 47150 ===
--- generated: 1eab3b7e37ac
+-- generated: d283b620e1b6
 NS.RegisterNamedMob(47150, {
     name = "Earth Ravager",
     subtitle = "Bound earth elemental · Twilight's Hammer",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(47150, {
     summary = [=[
         Earth Ravagers are bound earth elementals located in the Twilight Enclave in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87917,
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(47150, {
 -- === END: 47150 ===
 
 -- === ENTRY: 44045 ===
--- generated: 011605ff5c4b
+-- generated: 57b239a23838
 NS.RegisterNamedMob(44045, {
     name = "Darkened Creation",
     subtitle = "Eye stalk",
@@ -54,7 +53,6 @@ NS.RegisterNamedMob(44045, {
         { "Location", "Throne of the Apocalypse, Bastion of Twilight" },
     },
     summary = [=[Darkened Creations are eye stalks located in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93133,
@@ -70,7 +68,7 @@ NS.RegisterNamedMob(44045, {
 -- === END: 44045 ===
 
 -- === ENTRY: 43324 ===
--- generated: d73d1a18502e
+-- generated: 85712f8a264f
 NS.RegisterNamedMob(43324, {
     name = "Cho'gall (tactics)",
     subtitle = "Ogre mage",
@@ -86,7 +84,6 @@ NS.RegisterNamedMob(43324, {
     summary = [=[
         Cho'gall resides in the Throne of the Apocalypse in the Bastion of Twilight in the Twilight Highlands. He is the final boss on normal mode and the penultimate on heroic, with the final, optional boss being Lady Sinestra. He is surrounded by minions who must be dealt with before engaging the actual boss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47008,
@@ -280,7 +277,7 @@ NS.RegisterNamedMob(43324, {
 -- === END: 43324 ===
 
 -- === ENTRY: 49817 ===
--- generated: b1ef05849efc
+-- generated: 2ee63b68d14c
 NS.RegisterNamedMob(49817, {
     name = "Bound Inferno",
     subtitle = "Bound fire elemental",
@@ -296,7 +293,6 @@ NS.RegisterNamedMob(49817, {
     summary = [=[
         Bound Infernos are bound fire elementals located at the Throne of the Apocalypse in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93362,
@@ -319,7 +315,7 @@ NS.RegisterNamedMob(49817, {
 -- === END: 49817 ===
 
 -- === ENTRY: 49821 ===
--- generated: ac7aaac49905
+-- generated: 8b95a3ac50c1
 NS.RegisterNamedMob(49821, {
     name = "Bound Zephyr",
     subtitle = "Bound air elemental",
@@ -334,7 +330,6 @@ NS.RegisterNamedMob(49821, {
     summary = [=[
         Bound Zephyrs are bound air elementals located at the Throne of the Apocalypse in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93387,
@@ -381,7 +376,7 @@ NS.RegisterNamedMob(49821, {
 -- === END: 49821 ===
 
 -- === ENTRY: 46952 ===
--- generated: 5d1e8e63e4cc
+-- generated: 32703d03568b
 NS.RegisterNamedMob(46952, {
     name = "Chosen Seer",
     subtitle = "Human · Twilight's Hammer",
@@ -396,7 +391,6 @@ NS.RegisterNamedMob(46952, {
         { "Status", "Killable" },
     },
     summary = [=[Chosen Seers are humans located in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87707,
@@ -455,7 +449,7 @@ NS.RegisterNamedMob(47017, {
 -- === END: 47017 ===
 
 -- === ENTRY: 47081 ===
--- generated: 0e1ba8603615
+-- generated: 3ee2dfa479d5
 NS.RegisterNamedMob(47081, {
     name = "Elemental Firelord",
     subtitle = "Bound fire elemental · Twilight's Hammer",
@@ -472,7 +466,6 @@ NS.RegisterNamedMob(47081, {
     summary = [=[
         Elemental Firelords are bound fire elementals located in the Twilight Enclave in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87898,
@@ -491,7 +484,7 @@ NS.RegisterNamedMob(47081, {
 -- === END: 47081 ===
 
 -- === ENTRY: 46951 ===
--- generated: b101b23751d0
+-- generated: 0f536439058e
 NS.RegisterNamedMob(46951, {
     name = "Chosen Warrior",
     subtitle = "Twilight's Hammer",
@@ -503,7 +496,6 @@ NS.RegisterNamedMob(46951, {
         { "Location", "Bastion of Twilight" },
     },
     summary = [=[Chosen Warriors are Forsaken and tauren located in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87704,
@@ -539,7 +531,7 @@ NS.RegisterNamedMob(45703, {
 -- === END: 45703 ===
 
 -- === ENTRY: 45676 ===
--- generated: 132217cc412e
+-- generated: ce3173f8aeee
 NS.RegisterNamedMob(45676, {
     name = "Faceless Guardian",
     subtitle = "N'raqi",
@@ -553,7 +545,6 @@ NS.RegisterNamedMob(45676, {
         { "Status", "Killable" },
     },
     summary = [=[Two Faceless Guardians stand guard in the Throne of the Apocalypse in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85412,
@@ -579,7 +570,7 @@ NS.RegisterNamedMob(45676, {
 -- === END: 45676 ===
 
 -- === ENTRY: 49825 ===
--- generated: f95a85f0ec86
+-- generated: 70753832e324
 NS.RegisterNamedMob(49825, {
     name = "Bound Deluge",
     subtitle = "Bound water elemental",
@@ -594,7 +585,6 @@ NS.RegisterNamedMob(49825, {
     summary = [=[
         Bound Deluges are bound water elementals located at the Throne of the Apocalypse in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93381,
@@ -622,7 +612,7 @@ NS.RegisterNamedMob(49825, {
 -- === END: 49825 ===
 
 -- === ENTRY: 43622 ===
--- generated: bf8f9ccf38e5
+-- generated: 20ffb7a57de6
 NS.RegisterNamedMob(43622, {
     name = "Corrupting Adherent",
     subtitle = "N'raqi",
@@ -635,7 +625,6 @@ NS.RegisterNamedMob(43622, {
         { "Location", "Throne of the Apocalypse, Bastion of Twilight" },
     },
     summary = [=[Corrupting Adherent is a n'raqi located in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93176,
@@ -914,7 +903,7 @@ NS.RegisterNamedMob(43735, {
 -- === END: 43735 ===
 
 -- === ENTRY: 49813 ===
--- generated: 419b6fefa625
+-- generated: ed6d6a454b59
 NS.RegisterNamedMob(49813, {
     name = "Evolved Drakonaar",
     subtitle = "Drakonid · Twilight's Hammer",
@@ -929,7 +918,6 @@ NS.RegisterNamedMob(49813, {
         { "Status", "Killable" },
     },
     summary = [=[Evolved Drakonaar are drakonid located in the Throne of the Apocalypse in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93373,
@@ -960,7 +948,7 @@ NS.RegisterNamedMob(49813, {
 -- === END: 49813 ===
 
 -- === ENTRY: 49826 ===
--- generated: 0d1c05eab774
+-- generated: 473158be5b6f
 NS.RegisterNamedMob(49826, {
     name = "Bound Rumbler",
     subtitle = "Bound earth elemental · Twilight's Hammer",
@@ -977,7 +965,6 @@ NS.RegisterNamedMob(49826, {
     summary = [=[
         Bound Rumblers are bound earth elementals located at the Throne of the Apocalypse in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93327,
@@ -1000,7 +987,7 @@ NS.RegisterNamedMob(49826, {
 -- === END: 49826 ===
 
 -- === ENTRY: 47087 ===
--- generated: d455d6539610
+-- generated: 02d20a5cd726
 NS.RegisterNamedMob(47087, {
     name = "Azureborne Destroyer",
     subtitle = "Twilight dragonspawn · Twilight's Hammer",
@@ -1017,7 +1004,6 @@ NS.RegisterNamedMob(47087, {
     summary = [=[
         Azureborne Destroyers are twilight dragonspawn located in the Twilight Enclave in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88204,
@@ -1040,7 +1026,7 @@ NS.RegisterNamedMob(47087, {
 -- === END: 47087 ===
 
 -- === ENTRY: 47086 ===
--- generated: 834d9815ecf2
+-- generated: 5abdc3d26952
 NS.RegisterNamedMob(47086, {
     name = "Crimsonborne Firestarter",
     subtitle = "Twilight dragonspawn",
@@ -1056,7 +1042,6 @@ NS.RegisterNamedMob(47086, {
     summary = [=[
         Crimsonborne Firestarters are twilight dragonspawn located in the Twilight Enclave in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88219,
@@ -1099,7 +1084,7 @@ NS.RegisterNamedMob(45858, {
 -- === END: 45858 ===
 
 -- === ENTRY: 44687 ===
--- generated: 72cd4930ee5e
+-- generated: 1282a79b09cd
 NS.RegisterNamedMob(44687, {
     name = "Proto-Behemoth",
     subtitle = "Proto-dragon · Twilight's Hammer",
@@ -1114,7 +1099,6 @@ NS.RegisterNamedMob(44687, {
         { "Status", "Killable" },
     },
     summary = [=[The Proto-Behemoth is a proto-dragon that serves as Halfus Wyrmbreaker's guardian.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84106,
@@ -1185,7 +1169,7 @@ NS.RegisterNamedMob(49864, {
 -- === END: 49864 ===
 
 -- === ENTRY: 45267 ===
--- generated: cca7302c8ce9
+-- generated: ae02575987e8
 NS.RegisterNamedMob(45267, {
     name = "Twilight Phase-Twister",
     subtitle = "Twilight's Hammer",
@@ -1200,7 +1184,6 @@ NS.RegisterNamedMob(45267, {
     summary = [=[
         Twilight Phase-Twisters are the first trash mobs encountered in the Bastion Antechamber in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 95440,
@@ -1221,7 +1204,7 @@ NS.RegisterNamedMob(45267, {
 -- === END: 45267 ===
 
 -- === ENTRY: 45264 ===
--- generated: 3557334d4993
+-- generated: 256f01874580
 NS.RegisterNamedMob(45264, {
     name = "Twilight Crossfire",
     subtitle = "Dwarf · Twilight's Hammer",
@@ -1238,7 +1221,6 @@ NS.RegisterNamedMob(45264, {
     summary = [=[
         Twilight Crossfires are the first mobs encountered in the Bastion Antechamber in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84836,
@@ -1297,7 +1279,7 @@ NS.RegisterNamedMob(50264, {
 -- === END: 50264 ===
 
 -- === ENTRY: 45699 ===
--- generated: 7be25ed1d705
+-- generated: 5b2afb3b3fd8
 NS.RegisterNamedMob(45699, {
     name = "Twilight Shadow Mender",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -1311,7 +1293,6 @@ NS.RegisterNamedMob(45699, {
         { "Location", "Bastion of Twilight" },
     },
     summary = [=[Twilight Shadow Menders are ogre mages located in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85643,
@@ -1356,7 +1337,7 @@ NS.RegisterNamedMob(47079, {
 -- === END: 47079 ===
 
 -- === ENTRY: 47152 ===
--- generated: 8285c5c6a12c
+-- generated: b03bf9a4af40
 NS.RegisterNamedMob(47152, {
     name = "Twilight Elementalist",
     subtitle = "Twilight's Hammer",
@@ -1371,7 +1352,6 @@ NS.RegisterNamedMob(47152, {
     summary = [=[
         Twilight Elementalists are orcs and blood elves located in The Twilight Enclave in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88065,
@@ -1390,7 +1370,7 @@ NS.RegisterNamedMob(47152, {
 -- === END: 47152 ===
 
 -- === ENTRY: 45700 ===
--- generated: d75b6d5d35b7
+-- generated: cbea4fb48768
 NS.RegisterNamedMob(45700, {
     name = "Twilight Portal Shaper",
     subtitle = "Human",
@@ -1404,7 +1384,6 @@ NS.RegisterNamedMob(45700, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Portal Shapers are humans found inside the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85544,
@@ -1423,7 +1402,7 @@ NS.RegisterNamedMob(45700, {
 -- === END: 45700 ===
 
 -- === ENTRY: 48415 ===
--- generated: c3d81fec2b96
+-- generated: fb35e3bc22e5
 NS.RegisterNamedMob(48415, {
     name = "Twilight Spitecaller",
     subtitle = "Twilight dragonspawn",
@@ -1438,7 +1417,6 @@ NS.RegisterNamedMob(48415, {
     summary = [=[
         Twilight Spitecallers are twilight dragonspawn located in the Twilight Caverns in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90028,
@@ -1461,7 +1439,7 @@ NS.RegisterNamedMob(48415, {
 -- === END: 48415 ===
 
 -- === ENTRY: 47161 ===
--- generated: 60a6b5305f67
+-- generated: ce0f94e36d80
 NS.RegisterNamedMob(47161, {
     name = "Twilight Brute (Bastion of Twilight)",
     subtitle = "Ogre · Twilight's Hammer",
@@ -1476,7 +1454,6 @@ NS.RegisterNamedMob(47161, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Brutes are ogres located in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88133,
@@ -1490,7 +1467,7 @@ NS.RegisterNamedMob(47161, {
 -- === END: 47161 ===
 
 -- === ENTRY: 45265 ===
--- generated: 6b7dbe3c5c93
+-- generated: 00f417e1ebcd
 NS.RegisterNamedMob(45265, {
     name = "Twilight Soul Blade",
     subtitle = "Orc · Twilight's Hammer",
@@ -1505,7 +1482,6 @@ NS.RegisterNamedMob(45265, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Soul Blades are orcs found in the Bastion Antechamber in Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84567,
@@ -1540,7 +1516,7 @@ NS.RegisterNamedMob(45265, {
 -- === END: 45265 ===
 
 -- === ENTRY: 48436 ===
--- generated: 71a0cd7df6b7
+-- generated: 47cf4781766f
 NS.RegisterNamedMob(48436, {
     name = "Twilight Drake (Bastion of Twilight)",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -1557,7 +1533,6 @@ NS.RegisterNamedMob(48436, {
     summary = [=[
         Twilight Drakes are twilight drakes that appear in the Twilight Caverns in the Bastion of Twilight during the Sinestra fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76817,
@@ -1580,7 +1555,7 @@ NS.RegisterNamedMob(48436, {
 -- === END: 48436 ===
 
 -- === ENTRY: 45261 ===
--- generated: b17f2a9c3e27
+-- generated: 0013c99386ff
 NS.RegisterNamedMob(45261, {
     name = "Twilight Shadow Knight",
     subtitle = "Tauren · Twilight's Hammer",
@@ -1597,7 +1572,6 @@ NS.RegisterNamedMob(45261, {
     summary = [=[
         Twilight Shadow Knights are the first mobs encountered in the Bastion of Twilight. Found in the Bastion Antechamber.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78660,
@@ -1630,7 +1604,7 @@ NS.RegisterNamedMob(45261, {
 -- === END: 45261 ===
 
 -- === ENTRY: 50008 ===
--- generated: bdbb865b6a51
+-- generated: 6975d46f50d6
 NS.RegisterNamedMob(50008, {
     name = "Twilight Sentry",
     subtitle = "Twilight dragonspawn",
@@ -1645,7 +1619,6 @@ NS.RegisterNamedMob(50008, {
     summary = [=[
         Twilight Sentries are twilight dragonspawn located in the Twilight Enclave in the Bastion of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93019,
@@ -1808,7 +1781,7 @@ NS.RegisterNamedMob(44600, {
 -- === END: 44600 ===
 
 -- === ENTRY: 47016 ===
--- generated: 7b27a1bd9ef7
+-- generated: 765394a4761d
 NS.RegisterNamedMob(47016, {
     name = "Shadow Lord",
     subtitle = "Voidwraith",
@@ -1821,7 +1794,6 @@ NS.RegisterNamedMob(47016, {
         { "Location", "The Twilight Enclave, Bastion of Twilight" },
     },
     summary = [=[Shadow Lords spawn during the Cho'gall encounter in Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87629,
@@ -2011,7 +1983,7 @@ NS.RegisterNamedMob(45213, {
 -- === END: 45213 ===
 
 -- === ENTRY: 46842 ===
--- generated: fa5a83c0722f
+-- generated: 44f470680c8b
 NS.RegisterNamedMob(46842, {
     name = "Pulsing Twilight Egg",
     subtitle = "Egg",
@@ -2024,7 +1996,6 @@ NS.RegisterNamedMob(46842, {
         { "Location", "Bastion of Twilight" },
     },
     summary = [=[Pulsing Twilight Eggs are eggs located at the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87654,
@@ -2040,7 +2011,7 @@ NS.RegisterNamedMob(46842, {
 -- === END: 46842 ===
 
 -- === ENTRY: twilight_whelp_bastion_of_twilight ===
--- generated: 05d5a9809328
+-- generated: 7e58969aa57f
 NS.RegisterNamedMob("twilight_whelp_bastion_of_twilight", {
     name = "Twilight Whelp (Bastion of Twilight)",
     subtitle = "Dragon whelp",
@@ -2053,7 +2024,6 @@ NS.RegisterNamedMob("twilight_whelp_bastion_of_twilight", {
         { "Location", "Bastion of Twilight" },
     },
     summary = [=[Twilight Whelps are dragon whelps found in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89299,
@@ -2076,7 +2046,7 @@ NS.RegisterNamedMob("twilight_whelp_bastion_of_twilight", {
 -- === END: twilight_whelp_bastion_of_twilight ===
 
 -- === ENTRY: 47151 ===
--- generated: 5502ef165fb1
+-- generated: 0bb6a3c7e00a
 NS.RegisterNamedMob(47151, {
     name = "Wind Breaker",
     subtitle = "Bound air elemental · Twilight's Hammer",
@@ -2091,7 +2061,6 @@ NS.RegisterNamedMob(47151, {
         { "Status", "Killable" },
     },
     summary = [=[Wind Breakers are bound air elementals found in the Twilight Enclave in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87870,
@@ -2110,7 +2079,7 @@ NS.RegisterNamedMob(47151, {
 -- === END: 47151 ===
 
 -- === ENTRY: 45687 ===
--- generated: a29661ed0849
+-- generated: 464f851dbd9a
 NS.RegisterNamedMob(45687, {
     name = "Twilight-Shifter",
     subtitle = "Twilight's Hammer",
@@ -2123,7 +2092,6 @@ NS.RegisterNamedMob(45687, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight-Shifters are located in the Bastion of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85564,

@@ -33,7 +33,7 @@ NS.RegisterNamedMob(20988, {
 -- === END: 20988 ===
 
 -- === ENTRY: 19713 ===
--- generated: 03941739e38c
+-- generated: 92f2ea150da9
 NS.RegisterNamedMob(19713, {
     name = "Mechanar Wrecker",
     subtitle = "Mo'arg",
@@ -46,7 +46,6 @@ NS.RegisterNamedMob(19713, {
         { "Location", "Mechanar" },
     },
     summary = [=[Mechanar Wreckers are mo'arg found in the Mechanar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35049,
@@ -77,7 +76,7 @@ NS.RegisterNamedMob(19713, {
 -- === END: 19713 ===
 
 -- === ENTRY: 21062 ===
--- generated: 26b9eb940ef7
+-- generated: a777ce2bcafe
 NS.RegisterNamedMob(21062, {
     name = "Nether Wraith",
     subtitle = "Arcane wraith",
@@ -94,7 +93,6 @@ NS.RegisterNamedMob(21062, {
 
         They will all despawn when Pathaleon is down to 20% health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20720,
@@ -108,7 +106,7 @@ NS.RegisterNamedMob(21062, {
 -- === END: 21062 ===
 
 -- === ENTRY: 19218 ===
--- generated: 1d43fd1551cd
+-- generated: 80ebeac5fbd2
 NS.RegisterNamedMob(19218, {
     name = "Gatewatcher Gyro-Kill",
     subtitle = "Mo'arg",
@@ -126,7 +124,6 @@ NS.RegisterNamedMob(19218, {
 
         To open the elevator door (leading to layer two), you need to defeat him and Gatewatcher Iron-Hand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Power",
@@ -178,7 +175,7 @@ NS.RegisterNamedMob(19218, {
 -- === END: 19218 ===
 
 -- === ENTRY: 19231 ===
--- generated: 63fc67397f5a
+-- generated: 950c9248b79b
 NS.RegisterNamedMob(19231, {
     name = "Mechanar Crusher",
     subtitle = "Mo'arg",
@@ -191,7 +188,6 @@ NS.RegisterNamedMob(19231, {
         { "Location", "Mechanar" },
     },
     summary = [=[Mechanar Crushers are mo'arg found in the Mechanar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35055,
@@ -222,7 +218,7 @@ NS.RegisterNamedMob(19231, {
 -- === END: 19231 ===
 
 -- === ENTRY: 20478 ===
--- generated: a6c8d93865ad
+-- generated: 166d70b0222a
 NS.RegisterNamedMob(20478, {
     name = "Arcane Servant",
     subtitle = "Arcane elemental",
@@ -237,7 +233,6 @@ NS.RegisterNamedMob(20478, {
     summary = [=[
         Arcane Servant are arcane elementals found in the Mechanar. Two of these are summoned by a Sunseeker Netherbinder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22271,
@@ -294,7 +289,7 @@ NS.RegisterNamedMob(20059, {
 -- === END: 20059 ===
 
 -- === ENTRY: 19168 ===
--- generated: 1d9335da5cec
+-- generated: 6d34bafab205
 NS.RegisterNamedMob(19168, {
     name = "Sunseeker Astromage",
     subtitle = "Blood elf · Sunseekers",
@@ -309,7 +304,6 @@ NS.RegisterNamedMob(19168, {
         { "Status", "Killable" },
     },
     summary = [=[Sunseeker Astromages are blood elves found in the Mechanar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38933,
@@ -342,7 +336,7 @@ NS.RegisterNamedMob(19168, {
 -- === END: 19168 ===
 
 -- === ENTRY: 19221 ===
--- generated: 93c6f2aa6802
+-- generated: db0afcadff33
 NS.RegisterNamedMob(19221, {
     name = "Nethermancer Sepethrea",
     subtitle = "Blood elf · Sunfury",
@@ -359,7 +353,6 @@ NS.RegisterNamedMob(19221, {
     summary = [=[
         Nethermancer Sepethrea is an optional boss in the Mechanar wing of the Tempest Keep. She is an apprentice to Pathaleon the Calculator and she may be in charge of the production of manacells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dragon's Breath",
@@ -460,7 +453,7 @@ NS.RegisterNamedMob(19221, {
 -- === END: 19221 ===
 
 -- === ENTRY: 19220 ===
--- generated: 1698288a3fdf
+-- generated: ba0ae9477956
 NS.RegisterNamedMob(19220, {
     name = "Pathaleon the Calculator",
     subtitle = "Blood elf · Sunfury, Burning Legion",
@@ -477,7 +470,6 @@ NS.RegisterNamedMob(19220, {
     summary = [=[
         Pathaleon the Calculator is the last boss of the Mechanar, which is one of the satellite structures of Tempest Keep. He is the mouthpiece of his demon-crazed master, Kael'thas Sunstrider. He is the head of all the blood elves' devious schemes and has been connected thus far with the massive red crystal at Fallen Sky Ridge in the west of Hellfire Peninsula and a mysterious scheme dubbed "Project at Firewing Point". He is also Kael'thas' personal envoy between the Manaforges in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Domination",
@@ -640,7 +632,7 @@ NS.RegisterNamedMob(19220, {
 -- === END: 19220 ===
 
 -- === ENTRY: 19716 ===
--- generated: 78b6d2950292
+-- generated: 438e773fd023
 NS.RegisterNamedMob(19716, {
     name = "Mechanar Tinkerer",
     subtitle = "Gan'arg",
@@ -653,7 +645,6 @@ NS.RegisterNamedMob(19716, {
         { "Location", "Mechanar" },
     },
     summary = [=[Mechanar Tinkerer can be found in the Mechanar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35062,
@@ -687,7 +678,7 @@ NS.RegisterNamedMob(19716, {
 -- === END: 19716 ===
 
 -- === ENTRY: 19710 ===
--- generated: 63d6313c0f59
+-- generated: 0af2015c4fef
 NS.RegisterNamedMob(19710, {
     name = "Gatewatcher Iron-Hand",
     subtitle = "Mo'arg",
@@ -705,7 +696,6 @@ NS.RegisterNamedMob(19710, {
 
         To open the elevator door (leading to layer two), you need to defeat him and Gatewatcher Gyro-Kill.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Jack Hammer",
@@ -752,7 +742,7 @@ NS.RegisterNamedMob(19710, {
 -- === END: 19710 ===
 
 -- === ENTRY: 20990 ===
--- generated: 720051f0fac6
+-- generated: 84ba5ce9407e
 NS.RegisterNamedMob(20990, {
     name = "Bloodwarder Physician",
     subtitle = "Blood elf · Bloodwarders, Thalassian priesthood, Sunfury",
@@ -767,7 +757,6 @@ NS.RegisterNamedMob(20990, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwarder Physicians are blood elves found in the Mechanar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36333,
@@ -803,7 +792,7 @@ NS.RegisterNamedMob(20990, {
 -- === END: 20990 ===
 
 -- === ENTRY: 19712 ===
--- generated: c6e48f00ee0a
+-- generated: 3dd4f5c7174f
 NS.RegisterNamedMob(19712, {
     name = "Mechanar Driller",
     subtitle = "Mo'arg",
@@ -816,7 +805,6 @@ NS.RegisterNamedMob(19712, {
         { "Location", "Mechanar" },
     },
     summary = [=[Mechanar Driller can be found in the Mechanar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35047,
@@ -849,7 +837,7 @@ NS.RegisterNamedMob(19712, {
 -- === END: 19712 ===
 
 -- === ENTRY: 19219 ===
--- generated: eed001931045
+-- generated: 084c4bb5aa07
 NS.RegisterNamedMob(19219, {
     name = "Mechano-Lord Capacitus",
     subtitle = "Arcane titan",
@@ -865,7 +853,6 @@ NS.RegisterNamedMob(19219, {
     summary = [=[
         Mechano-Lord Capacitus is an optional arcane titan boss in the Mechanar of Tempest Keep. He is likely involved in the process of creating the manacells in the Mechanar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Head Crack",
@@ -1000,7 +987,7 @@ NS.RegisterNamedMob(19219, {
 -- === END: 19219 ===
 
 -- === ENTRY: 20481 ===
--- generated: 749961259956
+-- generated: b0c9267bab00
 NS.RegisterNamedMob(20481, {
     name = "Raging Flames",
     subtitle = "Fire elemental",
@@ -1015,7 +1002,6 @@ NS.RegisterNamedMob(20481, {
     summary = [=[
         Raging Flames can be found in the Mechanar. Two of these are summoned by Nethermancer Sepethrea at the beginning of the fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35268,
@@ -1031,7 +1017,7 @@ NS.RegisterNamedMob(20481, {
 -- === END: 20481 ===
 
 -- === ENTRY: 19510 ===
--- generated: 816eb01f46d9
+-- generated: c09365ad964b
 NS.RegisterNamedMob(19510, {
     name = "Bloodwarder Centurion",
     subtitle = "Blood elf · Bloodwarders",
@@ -1046,7 +1032,6 @@ NS.RegisterNamedMob(19510, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwarder Centurions are blood elves found in the Mechanar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12531,
@@ -1074,7 +1059,7 @@ NS.RegisterNamedMob(19510, {
 -- === END: 19510 ===
 
 -- === ENTRY: 19167 ===
--- generated: 84e8f6080162
+-- generated: 626a26479aca
 NS.RegisterNamedMob(19167, {
     name = "Bloodwarder Slayer",
     subtitle = "Blood elf · Bloodwarders",
@@ -1089,7 +1074,6 @@ NS.RegisterNamedMob(19167, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwarder Slayers are blood elves found in the Mechanar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12531,
@@ -1134,7 +1118,7 @@ NS.RegisterNamedMob(19167, {
 -- === END: 19167 ===
 
 -- === ENTRY: 19735 ===
--- generated: b39b90cb9c45
+-- generated: 25fb535148b5
 NS.RegisterNamedMob(19735, {
     name = "Tempest-Forge Destroyer",
     subtitle = "Arcane guardian",
@@ -1147,7 +1131,6 @@ NS.RegisterNamedMob(19735, {
         { "Location", "Mechanar" },
     },
     summary = [=[Tempest-Forge Destroyers can be found in the Mechanar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36582,
@@ -1182,7 +1165,7 @@ NS.RegisterNamedMob(19735, {
 -- === END: 19735 ===
 
 -- === ENTRY: 19166 ===
--- generated: 30093f7b775d
+-- generated: bd231d8b69be
 NS.RegisterNamedMob(19166, {
     name = "Tempest-Forge Patroller",
     subtitle = "Arcane guardian",
@@ -1195,7 +1178,6 @@ NS.RegisterNamedMob(19166, {
         { "Location", "Mechanar" },
     },
     summary = [=[Tempest-Forge Patroller can be found in the Mechanar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35012,

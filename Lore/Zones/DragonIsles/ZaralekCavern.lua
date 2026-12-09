@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 205203 ===
--- generated: 5ed7f67da4cf
+-- generated: 6db293d7ac27
 NS.RegisterNamedMob(205203, {
     name = "Azured Dawdler",
     subtitle = "Rock snail",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(205203, {
         { "Status", "Killable" },
     },
     summary = [=[Azured Dawdlers are rock snails located at the Shimmering Towers in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398643,
@@ -34,7 +33,7 @@ NS.RegisterNamedMob(205203, {
 -- === END: 205203 ===
 
 -- === ENTRY: 205840 ===
--- generated: e4cf09fa4eb8
+-- generated: 9b73116c3a73
 NS.RegisterNamedMob(205840, {
     name = "Blistering Shalewing",
     subtitle = "Shalewing",
@@ -51,7 +50,6 @@ NS.RegisterNamedMob(205840, {
     summary = [=[
         Blistering Shalewings are shalewings located in Acidbite Ravine and Sulfur Wastes in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -65,7 +63,7 @@ NS.RegisterNamedMob(205840, {
 -- === END: 205840 ===
 
 -- === ENTRY: 205131 ===
--- generated: 8d66b5abc8e5
+-- generated: b7392934a31c
 NS.RegisterNamedMob(205131, {
     name = "Bloodthirsty Adventurer",
     subtitle = "Dragonscale Expedition",
@@ -78,7 +76,6 @@ NS.RegisterNamedMob(205131, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodthirsty Adventurer is located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389247,
@@ -96,7 +93,7 @@ NS.RegisterNamedMob(205131, {
 -- === END: 205131 ===
 
 -- === ENTRY: 202623 ===
--- generated: ae7ca87e9a19
+-- generated: 0e1301d5025e
 NS.RegisterNamedMob(202623, {
     name = "Alkaline Rager",
     subtitle = "Water elemental",
@@ -110,7 +107,6 @@ NS.RegisterNamedMob(202623, {
         { "Status", "Killable" },
     },
     summary = [=[Alkaline Ragers are water elementals located in Acidbite Ravine in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372495,
@@ -167,7 +163,7 @@ NS.RegisterNamedMob(205239, {
 -- === END: 205239 ===
 
 -- === ENTRY: 201804 ===
--- generated: a5355ea95741
+-- generated: f0d14314b7f8
 NS.RegisterNamedMob(201804, {
     name = "Blazing Hound",
     subtitle = "Core hound · Zaqali tribe",
@@ -184,7 +180,6 @@ NS.RegisterNamedMob(201804, {
     summary = [=[
         Blazing Hounds are two core hounds located beside High Seer Jhatal in the Zaqali Caldera in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407061,
@@ -200,7 +195,7 @@ NS.RegisterNamedMob(201804, {
 -- === END: 201804 ===
 
 -- === ENTRY: 204378 ===
--- generated: 854d778a3422
+-- generated: a5c643a19e1a
 NS.RegisterNamedMob(204378, {
     name = "Blaze Hound Matron",
     subtitle = "Core hound",
@@ -215,7 +210,6 @@ NS.RegisterNamedMob(204378, {
         { "Status", "Killable" },
     },
     summary = [=[Blaze Hound Matrons are core hounds located at the Molten Overflow in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398385,
@@ -234,7 +228,7 @@ NS.RegisterNamedMob(204378, {
 -- === END: 204378 ===
 
 -- === ENTRY: 203468 ===
--- generated: ffb2a64a3eeb
+-- generated: e9d8a9152863
 NS.RegisterNamedMob(203468, {
     name = "Aquifon",
     subtitle = "Water elemental",
@@ -250,7 +244,6 @@ NS.RegisterNamedMob(203468, {
     summary = [=[
         Aquifon is a rare elite water elemental that spawns in the Cascades Column in southern Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396084,
@@ -297,7 +290,7 @@ NS.RegisterNamedMob(203468, {
 -- === END: 203468 ===
 
 -- === ENTRY: 203515 ===
--- generated: 235cf4b03419
+-- generated: 763f0d5e2f57
 NS.RegisterNamedMob(203515, {
     name = "Alcanon",
     subtitle = "Golem",
@@ -311,7 +304,6 @@ NS.RegisterNamedMob(203515, {
         { "Status", "Killable" },
     },
     summary = [=[Alcanon is a rare elite golem that spawns in a cave south of Nal ks'kol in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412455,
@@ -374,7 +366,7 @@ NS.RegisterNamedMob(203515, {
 -- === END: 203515 ===
 
 -- === ENTRY: 204023 ===
--- generated: 310715689131
+-- generated: db706774fafc
 NS.RegisterNamedMob(204023, {
     name = "Bitter Shallowfin",
     subtitle = "Grouper",
@@ -388,7 +380,6 @@ NS.RegisterNamedMob(204023, {
         { "Status", "Killable" },
     },
     summary = [=[Bitter Shallowfins are groupers located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388952,
@@ -418,7 +409,7 @@ NS.RegisterNamedMob(204023, {
 -- === END: 204023 ===
 
 -- === ENTRY: 202783 ===
--- generated: 2a91f72b91cc
+-- generated: b1ea50712f9f
 NS.RegisterNamedMob(202783, {
     name = "Awakened Obsidian",
     subtitle = "Earth elemental",
@@ -432,7 +423,6 @@ NS.RegisterNamedMob(202783, {
         { "Status", "Killable" },
     },
     summary = [=[Awakened Obsidians are earth elementals located in Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398614,
@@ -476,7 +466,7 @@ NS.RegisterNamedMob(203343, {
 -- === END: 203343 ===
 
 -- === ENTRY: 202288 ===
--- generated: c5da24fbaf1b
+-- generated: 17ba9ed3250c
 NS.RegisterNamedMob(202288, {
     name = "Agitated Magmaclaw",
     subtitle = "Magmaclaw",
@@ -491,7 +481,6 @@ NS.RegisterNamedMob(202288, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Magmaclaws are magmaclaws located in Molten Overflow in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406792,
@@ -505,7 +494,7 @@ NS.RegisterNamedMob(202288, {
 -- === END: 202288 ===
 
 -- === ENTRY: 204099 ===
--- generated: 678d4e4db113
+-- generated: f995ccf2397b
 NS.RegisterNamedMob(204099, {
     name = "Agitated Crystalline",
     subtitle = "Crystal elemental",
@@ -519,7 +508,6 @@ NS.RegisterNamedMob(204099, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Crystallines are crystal elementals located at Shimmering Towers in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375605,
@@ -537,7 +525,7 @@ NS.RegisterNamedMob(204099, {
 -- === END: 204099 ===
 
 -- === ENTRY: 204579 ===
--- generated: 97d2948d7f47
+-- generated: bef63b6c7c95
 NS.RegisterNamedMob(204579, {
     name = "Automated Defense Orb",
     subtitle = "Titan orb",
@@ -552,7 +540,6 @@ NS.RegisterNamedMob(204579, {
         { "Status", "Killable" },
     },
     summary = [=[Automated Defense Orbs are titan orbs located in Sulfur Wastes in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385959,
@@ -566,7 +553,7 @@ NS.RegisterNamedMob(204579, {
 -- === END: 204579 ===
 
 -- === ENTRY: 205061 ===
--- generated: a50e177b0e68
+-- generated: ec8c027c4737
 NS.RegisterNamedMob(205061, {
     name = "Awaken Crystal",
     subtitle = "Crystal elemental",
@@ -580,7 +567,6 @@ NS.RegisterNamedMob(205061, {
         { "Status", "Killable" },
     },
     summary = [=[Awaken Crystals are crystal elementals located in Throughway in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375605,
@@ -594,7 +580,7 @@ NS.RegisterNamedMob(205061, {
 -- === END: 205061 ===
 
 -- === ENTRY: 202316 ===
--- generated: fdf25e97305b
+-- generated: c9d68fbf219f
 NS.RegisterNamedMob(202316, {
     name = "Agitated Dustmoth",
     subtitle = "Underlight moth",
@@ -608,7 +594,6 @@ NS.RegisterNamedMob(202316, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Dustmoths are underlight moths located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407331,
@@ -622,7 +607,7 @@ NS.RegisterNamedMob(202316, {
 -- === END: 202316 ===
 
 -- === ENTRY: 200135 ===
--- generated: b83ae2fa1628
+-- generated: b4f06135f5b6
 NS.RegisterNamedMob(200135, {
     name = "Brimstone Battler",
     subtitle = "Black dragonspawn · Neltharion",
@@ -638,7 +623,6 @@ NS.RegisterNamedMob(200135, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Battlers are black dragonspawn located in Brimstone Garrison in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377609,
@@ -669,7 +653,7 @@ NS.RegisterNamedMob(200135, {
 -- === END: 200135 ===
 
 -- === ENTRY: 201093 ===
--- generated: c53db3f9c47b
+-- generated: 797703e2abf8
 NS.RegisterNamedMob(201093, {
     name = "Chittering Acidclaw",
     subtitle = "Magmaclaw",
@@ -683,7 +667,6 @@ NS.RegisterNamedMob(201093, {
         { "Status", "Killable" },
     },
     summary = [=[Chittering Acidclaws are magmaclaws located in Acidbite Ravine and Sulfur Wastes in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398399,
@@ -699,7 +682,7 @@ NS.RegisterNamedMob(201093, {
 -- === END: 201093 ===
 
 -- === ENTRY: 205236 ===
--- generated: 75ed58107e51
+-- generated: 4d016425ab89
 NS.RegisterNamedMob(205236, {
     name = "Cavern Magma Serpent",
     subtitle = "Magma serpent",
@@ -714,7 +697,6 @@ NS.RegisterNamedMob(205236, {
         { "Status", "Killable" },
     },
     summary = [=[Cavern Magma Serpents are magma serpents located at the Molten Overflow in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396180,
@@ -733,7 +715,7 @@ NS.RegisterNamedMob(205236, {
 -- === END: 205236 ===
 
 -- === ENTRY: 202828 ===
--- generated: 78c384e7305c
+-- generated: 930eefeff611
 NS.RegisterNamedMob(202828, {
     name = "Churning Blaze",
     subtitle = "Fire elemental",
@@ -748,7 +730,6 @@ NS.RegisterNamedMob(202828, {
         { "Status", "Killable" },
     },
     summary = [=[Churning Blazes are fire elementals located in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -764,7 +745,7 @@ NS.RegisterNamedMob(202828, {
 -- === END: 202828 ===
 
 -- === ENTRY: 202613 ===
--- generated: 38d0a4509d31
+-- generated: aa699ded07c6
 NS.RegisterNamedMob(202613, {
     name = "Portalkeeper Cimbra",
     subtitle = "Night elf · Primalists",
@@ -781,7 +762,6 @@ NS.RegisterNamedMob(202613, {
     summary = [=[
         Portalkeeper Cimbra is a night elf of the Primalists located in the Throughway in Zaralek Cavern. Before coming to the cavern, he trained in the Firelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -804,7 +784,7 @@ NS.RegisterNamedMob(202613, {
 -- === END: 202613 ===
 
 -- === ENTRY: 202612 ===
--- generated: 63931c90c4aa
+-- generated: 932e34571026
 NS.RegisterNamedMob(202612, {
     name = "Cliffkeeper Bouldani",
     subtitle = "Jungle troll · Primalists",
@@ -819,7 +799,6 @@ NS.RegisterNamedMob(202612, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffkeeper Bouldani is a jungle troll located at the Throughway in the Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400342,
@@ -850,7 +829,7 @@ NS.RegisterNamedMob(202612, {
 -- === END: 202612 ===
 
 -- === ENTRY: 202836 ===
--- generated: 5c3539610d7c
+-- generated: 842089dff7fb
 NS.RegisterNamedMob(202836, {
     name = "Carcaxas",
     subtitle = "Worm",
@@ -866,7 +845,6 @@ NS.RegisterNamedMob(202836, {
     summary = [=[
         Carcaxas is a worm located in a cave south of Glimmerogg in Zaralek Cavern. Storul Heavystone asks the adventurer to get her blessing by killing her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398464,
@@ -901,7 +879,7 @@ NS.RegisterNamedMob(202836, {
 -- === END: 202836 ===
 
 -- === ENTRY: 204242 ===
--- generated: 970499479ef3
+-- generated: 759f41bbeb63
 NS.RegisterNamedMob(204242, {
     name = "Brimstone Assistant",
     subtitle = "Black dragonspawn · Neltharion",
@@ -916,7 +894,6 @@ NS.RegisterNamedMob(204242, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Assistants are black dragonspawn located in Brimstone Garrison in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377609,
@@ -948,7 +925,7 @@ NS.RegisterNamedMob(204242, {
 -- === END: 204242 ===
 
 -- === ENTRY: 200132 ===
--- generated: 550c32e5cdb6
+-- generated: 7c1741c8a696
 NS.RegisterNamedMob(200132, {
     name = "Brimstone Scavenger",
     subtitle = "Tarasek · Neltharion",
@@ -963,7 +940,6 @@ NS.RegisterNamedMob(200132, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Scavengers are tarasek located in Brimstone Garrison in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369157,
@@ -979,7 +955,7 @@ NS.RegisterNamedMob(200132, {
 -- === END: 200132 ===
 
 -- === ENTRY: 205809 ===
--- generated: 5836c3830743
+-- generated: d0ed2f393b28
 NS.RegisterNamedMob(205809, {
     name = "Clacking Magmaclaw",
     subtitle = "Magmaclaw",
@@ -996,7 +972,6 @@ NS.RegisterNamedMob(205809, {
     summary = [=[
         Clacking Magmaclaws are magmaclaws found along the lava river between the Molten Overflow and the Sulfur Wastes in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398397,
@@ -1010,7 +985,7 @@ NS.RegisterNamedMob(205809, {
 -- === END: 205809 ===
 
 -- === ENTRY: 203948 ===
--- generated: 3b36cd65f339
+-- generated: 5804b300da67
 NS.RegisterNamedMob(203948, {
     name = "Brimstone Bulwark",
     subtitle = "Black drakonid · Neltharion",
@@ -1026,7 +1001,6 @@ NS.RegisterNamedMob(203948, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Bulwarks are black drakonid located in Brimstone Garrison in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387398,
@@ -1054,7 +1028,7 @@ NS.RegisterNamedMob(203948, {
 -- === END: 203948 ===
 
 -- === ENTRY: 202884 ===
--- generated: eb6c45f831fe
+-- generated: 3296a731cec0
 NS.RegisterNamedMob(202884, {
     name = "Brimstone Conspirator",
     subtitle = "Tarasek · Neltharion",
@@ -1070,7 +1044,6 @@ NS.RegisterNamedMob(202884, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Conspirators are tarasek located in Brimstone Garrison in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369157,
@@ -1093,7 +1066,7 @@ NS.RegisterNamedMob(202884, {
 -- === END: 202884 ===
 
 -- === ENTRY: 202309 ===
--- generated: aeef8d3a0319
+-- generated: 37a17ee19421
 NS.RegisterNamedMob(202309, {
     name = "Cavern Flayer Matriarch",
     subtitle = "Deepflayer",
@@ -1107,7 +1080,6 @@ NS.RegisterNamedMob(202309, {
         { "Status", "Killable" },
     },
     summary = [=[Cavern Flayer Matriarch is a deepflayer located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406556,
@@ -1187,7 +1159,7 @@ NS.RegisterNamedMob(201003, {
 -- === END: 201003 ===
 
 -- === ENTRY: 203215 ===
--- generated: a8d16e49cf27
+-- generated: a2e65a712029
 NS.RegisterNamedMob(203215, {
     name = "Brimstone Champion",
     subtitle = "Black drakonid · Black dragonflight",
@@ -1202,7 +1174,6 @@ NS.RegisterNamedMob(203215, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Champions are black drakonid located in Brimstone Garrison in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387410,
@@ -1245,7 +1216,7 @@ NS.RegisterNamedMob(204255, {
 -- === END: 204255 ===
 
 -- === ENTRY: 203342 ===
--- generated: 87a0187317a8
+-- generated: fd8fda34cc88
 NS.RegisterNamedMob(203342, {
     name = "Calcifying Crawler",
     subtitle = "Bone spider",
@@ -1259,7 +1230,6 @@ NS.RegisterNamedMob(203342, {
         { "Status", "Killable" },
     },
     summary = [=[Calcifying Crawlers are bone spiders located in the Crystal Fields in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398370,
@@ -1280,7 +1250,7 @@ NS.RegisterNamedMob(203342, {
 -- === END: 203342 ===
 
 -- === ENTRY: 203606 ===
--- generated: c5e5d28b53bc
+-- generated: 864d7a9d09b5
 NS.RegisterNamedMob(203606, {
     name = "Calibrating Scent Matrix",
     subtitle = "Titan orb",
@@ -1293,7 +1263,6 @@ NS.RegisterNamedMob(203606, {
         { "Location", "Mysterious Cave, Zaralek Cavern" },
     },
     summary = [=[Calibrating Scent Matrix is a titan orb located in a Mysterious Cave in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411473,
@@ -1328,7 +1297,7 @@ NS.RegisterNamedMob(203606, {
 -- === END: 203606 ===
 
 -- === ENTRY: 205079 ===
--- generated: 37ada7ef590f
+-- generated: d8da0aa92c99
 NS.RegisterNamedMob(205079, {
     name = "Crystal Snapper",
     subtitle = "Salamanther",
@@ -1342,7 +1311,6 @@ NS.RegisterNamedMob(205079, {
         { "Status", "Killable" },
     },
     summary = [=[Crystal Snappers are salamanthers located at the Throughway in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -1381,7 +1349,7 @@ NS.RegisterNamedMob(202770, {
 -- === END: 202770 ===
 
 -- === ENTRY: 203328 ===
--- generated: 832eb59b49de
+-- generated: 8411bfc21cd5
 NS.RegisterNamedMob(203328, {
     name = "Conflagrated Rock Cobra",
     subtitle = "Rock cobra",
@@ -1395,7 +1363,6 @@ NS.RegisterNamedMob(203328, {
         { "Status", "Killable" },
     },
     summary = [=[Conflagrated Rock Cobras are rock cobras located at the Burning Oasis in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398500,
@@ -1409,7 +1376,7 @@ NS.RegisterNamedMob(203328, {
 -- === END: 203328 ===
 
 -- === ENTRY: 200489 ===
--- generated: c181d304c5b7
+-- generated: 1a2662f0a7af
 NS.RegisterNamedMob(200489, {
     name = "Crystal Terror",
     subtitle = "Crystal elemental",
@@ -1423,7 +1390,6 @@ NS.RegisterNamedMob(200489, {
         { "Status", "Killable" },
     },
     summary = [=[Crystal Terrors are elite crystal elementals located at the Throughway in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396861,
@@ -1447,7 +1413,7 @@ NS.RegisterNamedMob(200489, {
 -- === END: 200489 ===
 
 -- === ENTRY: 205243 ===
--- generated: 87db06ade9b0
+-- generated: 3cda73f99c42
 NS.RegisterNamedMob(205243, {
     name = "Containment Enforcer",
     subtitle = "Golem",
@@ -1462,7 +1428,6 @@ NS.RegisterNamedMob(205243, {
         { "Status", "Killable" },
     },
     summary = [=[Containment Enforcers are golems located in the Sulfur Wastes in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388310,
@@ -1482,7 +1447,7 @@ NS.RegisterNamedMob(205243, {
 -- === END: 205243 ===
 
 -- === ENTRY: 205078 ===
--- generated: 54da25f47410
+-- generated: 7db28a436fd8
 NS.RegisterNamedMob(205078, {
     name = "Crystal Snapper Matriarch",
     subtitle = "Salamanther",
@@ -1496,7 +1461,6 @@ NS.RegisterNamedMob(205078, {
         { "Status", "Killable" },
     },
     summary = [=[Crystal Snapper Matriarchs are salamanthers located at the Throughway in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -1512,7 +1476,7 @@ NS.RegisterNamedMob(205078, {
 -- === END: 205078 ===
 
 -- === ENTRY: 204163 ===
--- generated: 502c967d602c
+-- generated: a49d6a48db08
 NS.RegisterNamedMob(204163, {
     name = "Deepbed Dawdler",
     subtitle = "Rock snail",
@@ -1529,7 +1493,6 @@ NS.RegisterNamedMob(204163, {
     summary = [=[
         Deepbed Dawdlers are rock snails located in the Cascades Column and Fanged Pasture in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398643,
@@ -1545,7 +1508,7 @@ NS.RegisterNamedMob(204163, {
 -- === END: 204163 ===
 
 -- === ENTRY: deep_krolusk ===
--- generated: b5b2db17a495
+-- generated: ff9bcfcac9bc
 NS.RegisterNamedMob("deep_krolusk", {
     name = "Deep Krolusk",
     subtitle = "Krolusk",
@@ -1559,7 +1522,6 @@ NS.RegisterNamedMob("deep_krolusk", {
         { "Status", "Killable" },
     },
     summary = [=[Deep Krolusks are krolusks located in central and southwestern Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398394,
@@ -1587,7 +1549,7 @@ NS.RegisterNamedMob("deep_krolusk", {
 -- === END: deep_krolusk ===
 
 -- === ENTRY: 203834 ===
--- generated: 3d2bba656ec9
+-- generated: 9498056c175f
 NS.RegisterNamedMob(203834, {
     name = "Contaminated Titan Watcher",
     subtitle = "Titan watcher",
@@ -1601,7 +1563,6 @@ NS.RegisterNamedMob(203834, {
         { "Status", "Killable" },
     },
     summary = [=[Contaminated Titan Watcher is a titan watcher located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412075,
@@ -1626,7 +1587,7 @@ NS.RegisterNamedMob(203834, {
 -- === END: 203834 ===
 
 -- === ENTRY: 204093 ===
--- generated: 2e9a550c9474
+-- generated: 0cd52053b2c4
 NS.RegisterNamedMob(204093, {
     name = "Colossian",
     subtitle = "Stone golem",
@@ -1640,7 +1601,6 @@ NS.RegisterNamedMob(204093, {
         { "Status", "Killable" },
     },
     summary = [=[Colossian is a stone golem located at Brimstone Garrison in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401361,
@@ -1680,7 +1640,7 @@ NS.RegisterNamedMob(204093, {
 -- === END: 204093 ===
 
 -- === ENTRY: 203917 ===
--- generated: 98f08c151286
+-- generated: e478e55e37f4
 NS.RegisterNamedMob(203917, {
     name = "Deepbed Longwalker",
     subtitle = "Rock snail",
@@ -1694,7 +1654,6 @@ NS.RegisterNamedMob(203917, {
         { "Status", "Killable" },
     },
     summary = [=[Deepbed Longwalkers are rock snails located in the Cascades Column in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401209,
@@ -1715,7 +1674,7 @@ NS.RegisterNamedMob(203917, {
 -- === END: 203917 ===
 
 -- === ENTRY: 205245 ===
--- generated: 1fdf64b85e94
+-- generated: e705b03b53c2
 NS.RegisterNamedMob(205245, {
     name = "Contamination Investigator",
     subtitle = "Refti",
@@ -1730,7 +1689,6 @@ NS.RegisterNamedMob(205245, {
         { "Status", "Killable" },
     },
     summary = [=[Contamination Investigators are refti located in the Sulfur Wastes in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404807,
@@ -1773,7 +1731,7 @@ NS.RegisterNamedMob(205082, {
 -- === END: 205082 ===
 
 -- === ENTRY: 203237 ===
--- generated: 519c2cf71194
+-- generated: 1d967bd4b6ff
 NS.RegisterNamedMob(203237, {
     name = "Crimson Infused Rock Snail",
     subtitle = "Rock snail",
@@ -1787,7 +1745,6 @@ NS.RegisterNamedMob(203237, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Infused Rock Snails are rock snails located at Glitterspore Lake in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401212,
@@ -1810,7 +1767,7 @@ NS.RegisterNamedMob(203237, {
 -- === END: 203237 ===
 
 -- === ENTRY: 199837 ===
--- generated: 0898fdfad6ce
+-- generated: 904bc8ab0dc8
 NS.RegisterNamedMob(199837, {
     name = "Crumbling Scoria",
     subtitle = "Earth elemental",
@@ -1824,7 +1781,6 @@ NS.RegisterNamedMob(199837, {
         { "Status", "Killable" },
     },
     summary = [=[Crumbling Scoria are earth elementals located in Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398614,
@@ -1847,7 +1803,7 @@ NS.RegisterNamedMob(199837, {
 -- === END: 199837 ===
 
 -- === ENTRY: 203785 ===
--- generated: 48f071688ae3
+-- generated: 3bdcf29967cd
 NS.RegisterNamedMob(203785, {
     name = "Crag Shalewing",
     subtitle = "Shalewing",
@@ -1862,7 +1818,6 @@ NS.RegisterNamedMob(203785, {
         { "Status", "Killable" },
     },
     summary = [=[Crag Shalewings are shalewings located in Fanged Pasture in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -1876,7 +1831,7 @@ NS.RegisterNamedMob(203785, {
 -- === END: 203785 ===
 
 -- === ENTRY: 201067 ===
--- generated: 68fe47f87993
+-- generated: b03bd68dfb58
 NS.RegisterNamedMob(201067, {
     name = "Crystalline Dustmoth",
     subtitle = "Underlight moth",
@@ -1890,7 +1845,6 @@ NS.RegisterNamedMob(201067, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Dustmoths are underlight moths located in the Crystal Fields in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400460,
@@ -1909,7 +1863,7 @@ NS.RegisterNamedMob(201067, {
 -- === END: 201067 ===
 
 -- === ENTRY: 201063 ===
--- generated: 3fea738d4d27
+-- generated: 771357c50b23
 NS.RegisterNamedMob(201063, {
     name = "Crystalline Walker",
     subtitle = "Crystal elemental",
@@ -1923,7 +1877,6 @@ NS.RegisterNamedMob(201063, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Walkers are crystal elementals located in the Crystal Fields in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394037,
@@ -1954,7 +1907,7 @@ NS.RegisterNamedMob(201063, {
 -- === END: 201063 ===
 
 -- === ENTRY: 202319 ===
--- generated: 5b1d89654a64
+-- generated: 280ba4c499c3
 NS.RegisterNamedMob(202319, {
     name = "Contamination Guard",
     subtitle = "Refti",
@@ -1969,7 +1922,6 @@ NS.RegisterNamedMob(202319, {
         { "Status", "Killable" },
     },
     summary = [=[Contamination Guards are refti located in Sulfur Wastes in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406977,
@@ -1985,7 +1937,7 @@ NS.RegisterNamedMob(202319, {
 -- === END: 202319 ===
 
 -- === ENTRY: 205613 ===
--- generated: fd44b3a7b9a6
+-- generated: 1d14f0f625cf
 NS.RegisterNamedMob(205613, {
     name = "Crystal Wormling",
     subtitle = "Gyreworm",
@@ -1999,7 +1951,6 @@ NS.RegisterNamedMob(205613, {
         { "Status", "Killable" },
     },
     summary = [=[Crystal Wormlings are gyreworms located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398464,
@@ -2038,7 +1989,7 @@ NS.RegisterNamedMob(205613, {
 -- === END: 205613 ===
 
 -- === ENTRY: 199835 ===
--- generated: e15eafe2d987
+-- generated: 62e27d0072de
 NS.RegisterNamedMob(199835, {
     name = "Disturbed Magma",
     subtitle = "Fire elemental",
@@ -2052,7 +2003,6 @@ NS.RegisterNamedMob(199835, {
         { "Status", "Killable" },
     },
     summary = [=[Disturbed Magma are fire elementals located in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400859,
@@ -2068,7 +2018,7 @@ NS.RegisterNamedMob(199835, {
 -- === END: 199835 ===
 
 -- === ENTRY: 200173 ===
--- generated: d0b08814df20
+-- generated: 5d76b8ea891e
 NS.RegisterNamedMob(200173, {
     name = "Drakonid Poacher",
     subtitle = "Black dragonspawn · Neltharion",
@@ -2086,7 +2036,6 @@ NS.RegisterNamedMob(200173, {
     summary = [=[
         Drakonid Poachers are, despite being called drakonid, black dragonspawn located at the Slitherdrake Roost in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377609,
@@ -2124,7 +2073,7 @@ NS.RegisterNamedMob(200173, {
 -- === END: 200173 ===
 
 -- === ENTRY: 205231 ===
--- generated: f02127c0d7d0
+-- generated: 9638182f77c1
 NS.RegisterNamedMob(205231, {
     name = "Deepstrider Alpha",
     subtitle = "Deepstrider",
@@ -2141,7 +2090,6 @@ NS.RegisterNamedMob(205231, {
     summary = [=[
         Deepstrider Alphas are deepstriders that patrol the Molten Overflow alongside a Deepstrider Matriarch and a Deepstrider Calf in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 402775,
@@ -2162,7 +2110,7 @@ NS.RegisterNamedMob(205231, {
 -- === END: 205231 ===
 
 -- === ENTRY: 204642 ===
--- generated: c789258ebe10
+-- generated: b51b121bd9fb
 NS.RegisterNamedMob(204642, {
     name = "Echohoof Deepstrider",
     subtitle = "Deepstrider",
@@ -2176,7 +2124,6 @@ NS.RegisterNamedMob(204642, {
         { "Status", "Killable" },
     },
     summary = [=[Echohoof Deepstriders are deepstriders located at Warder's Teeth in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401361,
@@ -2197,7 +2144,7 @@ NS.RegisterNamedMob(204642, {
 -- === END: 204642 ===
 
 -- === ENTRY: 203646 ===
--- generated: 64b0c2a30eec
+-- generated: 17d1c85b676a
 NS.RegisterNamedMob(203646, {
     name = "Dinn",
     subtitle = "Djaradin · Zaqali tribe",
@@ -2212,7 +2159,6 @@ NS.RegisterNamedMob(203646, {
         { "Status", "Killable" },
     },
     summary = [=[Dinn is a rare elite djaradin that spawns in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412775,
@@ -2259,7 +2205,7 @@ NS.RegisterNamedMob(203646, {
 -- === END: 203646 ===
 
 -- === ENTRY: 200115 ===
--- generated: 00d5602130ab
+-- generated: e0c90370b47b
 NS.RegisterNamedMob(200115, {
     name = "Deepflayer Broodmatron",
     subtitle = "Deepflayer",
@@ -2276,7 +2222,6 @@ NS.RegisterNamedMob(200115, {
     summary = [=[
         Deepflayer Broodmatron is a deepflayer located in Deepflayer Nest in Zaralek Cavern. Elder Honeypelt, Wrathion, and an adventurer lure it and kill it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400055,
@@ -2313,7 +2258,7 @@ NS.RegisterNamedMob(200115, {
 -- === END: 200115 ===
 
 -- === ENTRY: 204013 ===
--- generated: cd3cb56661e2
+-- generated: e31841d187ab
 NS.RegisterNamedMob(204013, {
     name = "Deeplung Glowsplasher",
     subtitle = "Deep sea murloc · Deeplung",
@@ -2328,7 +2273,6 @@ NS.RegisterNamedMob(204013, {
         { "Status", "Killable" },
     },
     summary = [=[Deeplung Glowsplashers are deep sea murlocs located in the Cascades Column in Zaralek Cavern]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400077,
@@ -2374,7 +2318,7 @@ NS.RegisterNamedMob(202930, {
 -- === END: 202930 ===
 
 -- === ENTRY: 205233 ===
--- generated: 736572f8fc08
+-- generated: ac5c25ca2141
 NS.RegisterNamedMob(205233, {
     name = "Deepstrider Calf",
     subtitle = "Deepstrider",
@@ -2391,7 +2335,6 @@ NS.RegisterNamedMob(205233, {
     summary = [=[
         Deepstrider Calves are deepstriders that patrol the Molten Overflow alongside an elite Deepstrider Alpha and a Deepstrider Matriarch in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398392,
@@ -2407,7 +2350,7 @@ NS.RegisterNamedMob(205233, {
 -- === END: 205233 ===
 
 -- === ENTRY: 203846 ===
--- generated: c775b8b728d9
+-- generated: 85d08630ce72
 NS.RegisterNamedMob(203846, {
     name = "Elder Magma Serpent",
     subtitle = "Magma serpent",
@@ -2421,7 +2364,6 @@ NS.RegisterNamedMob(203846, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Magma Serpent is a magma serpent located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 408495,
@@ -2479,7 +2421,7 @@ NS.RegisterNamedMob(204646, {
 -- === END: 204646 ===
 
 -- === ENTRY: 203727 ===
--- generated: f8b929978a4b
+-- generated: 3079c16b1fca
 NS.RegisterNamedMob(203727, {
     name = "Deepstrider Matriarch",
     subtitle = "Deepstrider",
@@ -2496,7 +2438,6 @@ NS.RegisterNamedMob(203727, {
     summary = [=[
         Deepstrider Matriarchs are deepstriders that patrol the Molten Overflow alongside an elite Deepstrider Alpha and a Deepstrider Calf in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400057,
@@ -2517,7 +2458,7 @@ NS.RegisterNamedMob(203727, {
 -- === END: 203727 ===
 
 -- === ENTRY: 204014 ===
--- generated: a17107b6897a
+-- generated: 1d951f722858
 NS.RegisterNamedMob(204014, {
     name = "Deeplung Pebblefist",
     subtitle = "Deep sea murloc · Deeplung",
@@ -2532,7 +2473,6 @@ NS.RegisterNamedMob(204014, {
         { "Status", "Killable" },
     },
     summary = [=[Deeplung Pebblefists are deep sea murlocs located in Cascades Column in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390245,
@@ -2548,7 +2488,7 @@ NS.RegisterNamedMob(204014, {
 -- === END: 204014 ===
 
 -- === ENTRY: 204015 ===
--- generated: 11d1f1bf26a5
+-- generated: f90fe3b2bd53
 NS.RegisterNamedMob(204015, {
     name = "Deeplung Anglerspear",
     subtitle = "Deep sea murloc · Deeplung",
@@ -2563,7 +2503,6 @@ NS.RegisterNamedMob(204015, {
         { "Status", "Killable" },
     },
     summary = [=[Deeplung Anglerspears are deep sea murlocs located in Cascades Column in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370139,
@@ -2582,7 +2521,7 @@ NS.RegisterNamedMob(204015, {
 -- === END: 204015 ===
 
 -- === ENTRY: 205169 ===
--- generated: d2ac620c464e
+-- generated: 2cee98377639
 NS.RegisterNamedMob(205169, {
     name = "Dirt Shell Snail",
     subtitle = "Rock snail",
@@ -2596,7 +2535,6 @@ NS.RegisterNamedMob(205169, {
         { "Status", "Killable" },
     },
     summary = [=[Dirt Shell Snails are rock snails located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401212,
@@ -2615,7 +2553,7 @@ NS.RegisterNamedMob(205169, {
 -- === END: 205169 ===
 
 -- === ENTRY: 204434 ===
--- generated: d5c61fa84386
+-- generated: 901b1c9d9313
 NS.RegisterNamedMob(204434, {
     name = "Diganthor",
     subtitle = "Gyreworm",
@@ -2629,7 +2567,6 @@ NS.RegisterNamedMob(204434, {
         { "Status", "Killable" },
     },
     summary = [=[Diganthor is a gyreworm located in Snifenseek digs in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411923,
@@ -2661,7 +2598,7 @@ NS.RegisterNamedMob(204434, {
 -- === END: 204434 ===
 
 -- === ENTRY: 204834 ===
--- generated: 4066479cbf5b
+-- generated: 41b3dfff5527
 NS.RegisterNamedMob(204834, {
     name = "Elusive Colossal Deepstrider",
     subtitle = "Deepstrider",
@@ -2675,7 +2612,6 @@ NS.RegisterNamedMob(204834, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Colossal Deepstrider is a deepstrider located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401361,
@@ -2717,7 +2653,7 @@ NS.RegisterNamedMob(204834, {
 -- === END: 204834 ===
 
 -- === ENTRY: 204841 ===
--- generated: d05e27e02b38
+-- generated: 59af4d0a439d
 NS.RegisterNamedMob(204841, {
     name = "Elusive Colossal Sulfurstrider",
     subtitle = "Deepstrider",
@@ -2731,7 +2667,6 @@ NS.RegisterNamedMob(204841, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Colossal Sulfurstrider are deepstriders located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401362,
@@ -2787,7 +2722,7 @@ NS.RegisterNamedMob(204081, {
 -- === END: 204081 ===
 
 -- === ENTRY: 201471 ===
--- generated: 4528f83d0b39
+-- generated: ee3d6a825ce8
 NS.RegisterNamedMob(201471, {
     name = "Earthborne Charger",
     subtitle = "Furbolg · Primalists",
@@ -2802,7 +2737,6 @@ NS.RegisterNamedMob(201471, {
         { "Status", "Killable" },
     },
     summary = [=[Earthborne Charger are furbolgs located in the Throughway in the Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387657,
@@ -2820,7 +2754,7 @@ NS.RegisterNamedMob(201471, {
 -- === END: 201471 ===
 
 -- === ENTRY: 203664 ===
--- generated: 89348aee18db
+-- generated: 6380833d3452
 NS.RegisterNamedMob(203664, {
     name = "Emberdusk",
     subtitle = "Molten phoenix",
@@ -2836,7 +2770,6 @@ NS.RegisterNamedMob(203664, {
     summary = [=[
         Emberdusk is a rare elite molten phoenix that spawns on a cliff overlooking the center of the Zaqali Caldera in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395097,
@@ -2881,7 +2814,7 @@ NS.RegisterNamedMob(203664, {
 -- === END: 203664 ===
 
 -- === ENTRY: 199838 ===
--- generated: 150edce2d095
+-- generated: d6defce27eb1
 NS.RegisterNamedMob(199838, {
     name = "Erupting Shadowflame",
     subtitle = "Shadowflame elemental",
@@ -2897,7 +2830,6 @@ NS.RegisterNamedMob(199838, {
     summary = [=[
         Erupting Shadowflame is a shadowflame elemental located in Zaqali Caldera in Zaralek Cavern. It is spawned by Fyrakk at Sabellian and Ebyssian.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407296,
@@ -2924,7 +2856,7 @@ NS.RegisterNamedMob(199838, {
 -- === END: 199838 ===
 
 -- === ENTRY: 204381 ===
--- generated: 79c2a207e763
+-- generated: f29052dbe8b6
 NS.RegisterNamedMob(204381, {
     name = "Ember Shalewing",
     subtitle = "Shalewing",
@@ -2938,7 +2870,6 @@ NS.RegisterNamedMob(204381, {
         { "Status", "Killable" },
     },
     summary = [=[Ember Shalewings are shalewings located at the Molten Overflow in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398494,
@@ -2952,7 +2883,7 @@ NS.RegisterNamedMob(204381, {
 -- === END: 204381 ===
 
 -- === ENTRY: 203222 ===
--- generated: e1fcf2f25703
+-- generated: b5c805dff72a
 NS.RegisterNamedMob(203222, {
     name = "Emerald Infused Rock Snail",
     subtitle = "Rock snail",
@@ -2966,7 +2897,6 @@ NS.RegisterNamedMob(203222, {
         { "Status", "Killable" },
     },
     summary = [=[Emerald Infused Rock Snails are rock snails located at Glitterspore Lake in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401212,
@@ -2989,7 +2919,7 @@ NS.RegisterNamedMob(203222, {
 -- === END: 203222 ===
 
 -- === ENTRY: 205238 ===
--- generated: cbade422cc37
+-- generated: b7ef53d758c9
 NS.RegisterNamedMob(205238, {
     name = "Embertail Rock Cobra",
     subtitle = "Rock cobra",
@@ -3004,7 +2934,6 @@ NS.RegisterNamedMob(205238, {
         { "Status", "Killable" },
     },
     summary = [=[Embertail Rock Cobras are rock cobras located at the Molten Overflow in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406908,
@@ -3047,7 +2976,7 @@ NS.RegisterNamedMob(201000, {
 -- === END: 201000 ===
 
 -- === ENTRY: 200407 ===
--- generated: ee74f7031456
+-- generated: e25729f1476e
 NS.RegisterNamedMob(200407, {
     name = "Enraged Watcher",
     subtitle = "Titan watcher",
@@ -3062,7 +2991,6 @@ NS.RegisterNamedMob(200407, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Watchers are titan watchers located in Buried Vault in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387740,
@@ -3117,7 +3045,7 @@ NS.RegisterNamedMob(200407, {
 -- === END: 200407 ===
 
 -- === ENTRY: 204840 ===
--- generated: 479980115eea
+-- generated: 915d6a16eee6
 NS.RegisterNamedMob(204840, {
     name = "Elusive Sulfurstrider",
     subtitle = "Deepstrider",
@@ -3131,7 +3059,6 @@ NS.RegisterNamedMob(204840, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Sulfurstrider is a deepstrider located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401362,
@@ -3171,7 +3098,7 @@ NS.RegisterNamedMob(204840, {
 -- === END: 204840 ===
 
 -- === ENTRY: 204833 ===
--- generated: 7a1f948e24ce
+-- generated: f12a69f5da88
 NS.RegisterNamedMob(204833, {
     name = "Elusive Deepstrider",
     subtitle = "Deepstrider",
@@ -3185,7 +3112,6 @@ NS.RegisterNamedMob(204833, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Deepstrider is a deepstrider located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401361,
@@ -3227,7 +3153,7 @@ NS.RegisterNamedMob(204833, {
 -- === END: 204833 ===
 
 -- === ENTRY: 204819 ===
--- generated: aadc9a06bb48
+-- generated: a034c39b5b4c
 NS.RegisterNamedMob(204819, {
     name = "Elusive Deepflayer",
     subtitle = "Deepflayer",
@@ -3243,7 +3169,6 @@ NS.RegisterNamedMob(204819, {
     summary = [=[
         Elusive Deepflayers are deepflayers that have a chance to spawn when using Elusive Creature Bait in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385001,
@@ -3269,7 +3194,7 @@ NS.RegisterNamedMob(204819, {
 -- === END: 204819 ===
 
 -- === ENTRY: 204820 ===
--- generated: 63c75fb9eb4f
+-- generated: b52eb46a5d43
 NS.RegisterNamedMob(204820, {
     name = "Elusive Stoneclaw",
     subtitle = "Deepflayer",
@@ -3285,7 +3210,6 @@ NS.RegisterNamedMob(204820, {
     summary = [=[
         Elusive Stoneclaws are deepflayers that have a chance to spawn when using Elusive Creature Bait in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374029,
@@ -3299,7 +3223,7 @@ NS.RegisterNamedMob(204820, {
 -- === END: 204820 ===
 
 -- === ENTRY: 204828 ===
--- generated: bae6286097dc
+-- generated: 4b8c57d3fb0b
 NS.RegisterNamedMob(204828, {
     name = "Elusive Lavafang",
     subtitle = "Rock cobra",
@@ -3315,7 +3239,6 @@ NS.RegisterNamedMob(204828, {
     summary = [=[
         Elusive Lavafangs are rock cobras that have a chance to spawn when using Elusive Creature Bait in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401338,
@@ -3331,7 +3254,7 @@ NS.RegisterNamedMob(204828, {
 -- === END: 204828 ===
 
 -- === ENTRY: 204839 ===
--- generated: a11f61aa89bc
+-- generated: a19918d9de48
 NS.RegisterNamedMob(204839, {
     name = "Elusive Shalefang",
     subtitle = "Rock cobra",
@@ -3347,7 +3270,6 @@ NS.RegisterNamedMob(204839, {
     summary = [=[
         Elusive Shalefangs are rock cobras that have a chance to spawn when using Elusive Creature Bait in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401341,
@@ -3368,7 +3290,7 @@ NS.RegisterNamedMob(204839, {
 -- === END: 204839 ===
 
 -- === ENTRY: 204825 ===
--- generated: 9fde1d426369
+-- generated: f468c2d2d53f
 NS.RegisterNamedMob(204825, {
     name = "Elusive Viper",
     subtitle = "Rock cobra",
@@ -3385,7 +3307,6 @@ NS.RegisterNamedMob(204825, {
     summary = [=[
         Elusive Vipers are rock cobras that have a chance to spawn when using Elusive Creature Bait in Zaralek Cavern. They come in lava and rock variants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385004,
@@ -3426,7 +3347,7 @@ NS.RegisterNamedMob(204825, {
 -- === END: 204825 ===
 
 -- === ENTRY: 204821 ===
--- generated: ef1ab020634d
+-- generated: 52c61485dc6b
 NS.RegisterNamedMob(204821, {
     name = "Elusive Crystalscale Stonecleaver",
     subtitle = "Deepflayer",
@@ -3442,7 +3363,6 @@ NS.RegisterNamedMob(204821, {
     summary = [=[
         The Elusive Crystalscale Stonecleaver is a deepflayer spawned when using Elusive Creature Bait at the Deepflayer Nest in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385004,
@@ -3478,7 +3398,7 @@ NS.RegisterNamedMob(204821, {
 -- === END: 204821 ===
 
 -- === ENTRY: 204831 ===
--- generated: ed8fa5a33b92
+-- generated: a79988996562
 NS.RegisterNamedMob(204831, {
     name = "Elusive Magma Cobra",
     subtitle = "Rock cobra",
@@ -3494,7 +3414,6 @@ NS.RegisterNamedMob(204831, {
     summary = [=[
         The Elusive Magma Cobra is a rock cobra spawned when using Elusive Creature Bait at the Burning Oasis in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -3561,7 +3480,7 @@ NS.RegisterNamedMob(199853, {
 -- === END: 199853 ===
 
 -- === ENTRY: 203660 ===
--- generated: 3d9a9130ce0e
+-- generated: 5ac9ed4ae338
 NS.RegisterNamedMob(203660, {
     name = "Flowfy",
     subtitle = "Core hound",
@@ -3575,7 +3494,6 @@ NS.RegisterNamedMob(203660, {
         { "Status", "Killable" },
     },
     summary = [=[Flowfy is a core hound located in a cave in Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400877,
@@ -3613,7 +3531,7 @@ NS.RegisterNamedMob(203660, {
 -- === END: 203660 ===
 
 -- === ENTRY: 203477 ===
--- generated: c4bc0e7fb0eb
+-- generated: 6c41cf75737b
 NS.RegisterNamedMob(203477, {
     name = "Goopal",
     subtitle = "Rock snail",
@@ -3627,7 +3545,6 @@ NS.RegisterNamedMob(203477, {
         { "Status", "Killable" },
     },
     summary = [=[Goopal is a rare elite rock snail that spawns at the Throughway in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412454,
@@ -3672,7 +3589,7 @@ NS.RegisterNamedMob(203477, {
 -- === END: 203477 ===
 
 -- === ENTRY: 204078 ===
--- generated: 2b5ad057ea50
+-- generated: 72badb2487c2
 NS.RegisterNamedMob(204078, {
     name = "Fearsome Artisan",
     subtitle = "Black drakonid · Neltharion",
@@ -3687,7 +3604,6 @@ NS.RegisterNamedMob(204078, {
         { "Status", "Killable" },
     },
     summary = [=[Fearsome Artisans are black drakonid located in Brimstone Garrison in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387410,
@@ -3730,7 +3646,7 @@ NS.RegisterNamedMob(204689, {
 -- === END: 204689 ===
 
 -- === ENTRY: 200477 ===
--- generated: 0ac318ca01d5
+-- generated: 0f0ba9f818ff
 NS.RegisterNamedMob(200477, {
     name = "Frilled Gemtooth",
     subtitle = "Salamanther",
@@ -3744,7 +3660,6 @@ NS.RegisterNamedMob(200477, {
         { "Status", "Killable" },
     },
     summary = [=[Frilled Gemtooth are salamanthers located at the Throughway in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -3760,7 +3675,7 @@ NS.RegisterNamedMob(200477, {
 -- === END: 200477 ===
 
 -- === ENTRY: 204425 ===
--- generated: 5d18bd406abc
+-- generated: 7a7136fc9324
 NS.RegisterNamedMob(204425, {
     name = "Frigidus",
     subtitle = "Water elemental",
@@ -3774,7 +3689,6 @@ NS.RegisterNamedMob(204425, {
         { "Status", "Killable" },
     },
     summary = [=[Frigidus is a water elemental located in Cascades Column in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275937,
@@ -3792,7 +3706,7 @@ NS.RegisterNamedMob(204425, {
 -- === END: 204425 ===
 
 -- === ENTRY: 203783 ===
--- generated: f41c3c65d834
+-- generated: 9450e8e0cb6c
 NS.RegisterNamedMob(203783, {
     name = "Hunting Rock Viper",
     subtitle = "Rock cobra",
@@ -3807,7 +3721,6 @@ NS.RegisterNamedMob(203783, {
         { "Status", "Killable" },
     },
     summary = [=[Hunting Rock Vipers are rock cobras located in Fanged Pasture in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398501,
@@ -3823,7 +3736,7 @@ NS.RegisterNamedMob(203783, {
 -- === END: 203783 ===
 
 -- === ENTRY: 203521 ===
--- generated: e71d06d0a3a9
+-- generated: 5a0fa09ad4d1
 NS.RegisterNamedMob(203521, {
     name = "Professor Gastrinax",
     subtitle = "Black drakonid · Black dragonflight",
@@ -3840,7 +3753,6 @@ NS.RegisterNamedMob(203521, {
     summary = [=[
         Professor Gastrinax is a rare elite black drakonid located in a small building east of the Brimstone Garrison in northeast Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412414,
@@ -3904,7 +3816,7 @@ NS.RegisterNamedMob(203521, {
 -- === END: 203521 ===
 
 -- === ENTRY: 205241 ===
--- generated: 4fc071ffc9bf
+-- generated: be040a9bf2d7
 NS.RegisterNamedMob(205241, {
     name = "Glittering Shard Construct",
     subtitle = "Crystal elemental",
@@ -3919,7 +3831,6 @@ NS.RegisterNamedMob(205241, {
         { "Status", "Killable" },
     },
     summary = [=[Glittering Shard Constructs are crystal elementals located in the Sulfur Wastes in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 402798,
@@ -3940,7 +3851,7 @@ NS.RegisterNamedMob(205241, {
 -- === END: 205241 ===
 
 -- === ENTRY: 201096 ===
--- generated: 908f740ef865
+-- generated: af28bd4f7f48
 NS.RegisterNamedMob(201096, {
     name = "Fireborn Salamanther",
     subtitle = "Salamanther",
@@ -3954,7 +3865,6 @@ NS.RegisterNamedMob(201096, {
         { "Status", "Killable" },
     },
     summary = [=[Fireborn Salamanthers are salamanthers located at Acidbite Ravine in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -3970,7 +3880,7 @@ NS.RegisterNamedMob(201096, {
 -- === END: 201096 ===
 
 -- === ENTRY: 203007 ===
--- generated: 05f9e56441ed
+-- generated: b9902c466908
 NS.RegisterNamedMob(203007, {
     name = "Failed Experiment (Zaralek Cavern)",
     subtitle = "Slime giant",
@@ -3984,7 +3894,6 @@ NS.RegisterNamedMob(203007, {
         { "Status", "Killable" },
     },
     summary = [=[Failed Experiment are slime giants located at Acidbite Ravine in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405905,
@@ -4025,7 +3934,7 @@ NS.RegisterNamedMob(200498, {
 -- === END: 200498 ===
 
 -- === ENTRY: 203013 ===
--- generated: c9db2ac468e8
+-- generated: 4aebf3cc95e2
 NS.RegisterNamedMob(203013, {
     name = "Ghostly Researcher",
     subtitle = "Named Creature",
@@ -4039,7 +3948,6 @@ NS.RegisterNamedMob(203013, {
     summary = [=[
         Ghostly Researchers are black drakonid and dragonspawn located at Acidbite Ravine in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388741,
@@ -4060,7 +3968,7 @@ NS.RegisterNamedMob(203013, {
 -- === END: 203013 ===
 
 -- === ENTRY: 204108 ===
--- generated: dd7cc3abd027
+-- generated: 3476cb4be2a9
 NS.RegisterNamedMob(204108, {
     name = "Fury of the Caldera",
     subtitle = "Unbound fire elemental",
@@ -4076,7 +3984,6 @@ NS.RegisterNamedMob(204108, {
     summary = [=[
         Fury of the Caldera is an unbound fire elemental in the Zaqali Caldera in Zaralek Cavern. It is being summoned by a Primalist Summoner and a Zaqali Summoner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400859,
@@ -4121,7 +4028,7 @@ NS.RegisterNamedMob(201005, {
 -- === END: 201005 ===
 
 -- === ENTRY: 204398 ===
--- generated: 2862c1d0d3f6
+-- generated: 8312a964ae09
 NS.RegisterNamedMob(204398, {
     name = "Glitterscale Flutterer",
     subtitle = "Underlight moth",
@@ -4135,7 +4042,6 @@ NS.RegisterNamedMob(204398, {
         { "Status", "Killable" },
     },
     summary = [=[Glitterscale Flutterers are underlight moths located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400063,
@@ -4149,7 +4055,7 @@ NS.RegisterNamedMob(204398, {
 -- === END: 204398 ===
 
 -- === ENTRY: 204742 ===
--- generated: f74cc6b7a138
+-- generated: 82b78c4ac714
 NS.RegisterNamedMob(204742, {
     name = "Hibernating Worm",
     subtitle = "Magma serpent",
@@ -4163,7 +4069,6 @@ NS.RegisterNamedMob(204742, {
         { "Status", "Killable" },
     },
     summary = [=[Hibernating Worms are magma serpents located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403593,
@@ -4204,7 +4109,7 @@ NS.RegisterNamedMob(205177, {
 -- === END: 205177 ===
 
 -- === ENTRY: 199842 ===
--- generated: 1f3d8f21ebc5
+-- generated: 3f575e5a7eae
 NS.RegisterNamedMob(199842, {
     name = "High Seer Jhatal",
     subtitle = "Djaradin · Zaqali tribe",
@@ -4221,7 +4126,6 @@ NS.RegisterNamedMob(199842, {
     summary = [=[
         High Seer Jhatal is a djaradin located at the Zaqali Caldera in Zaralek Cavern. She is accompanied by two Blazing Hounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407040,
@@ -4266,7 +4170,7 @@ NS.RegisterNamedMob(199842, {
 -- === END: 199842 ===
 
 -- === ENTRY: 203462 ===
--- generated: bbc03f33bf0f
+-- generated: 69583f5f2ccd
 NS.RegisterNamedMob(203462, {
     name = "Kob'rok",
     subtitle = "Rock cobra",
@@ -4282,7 +4186,6 @@ NS.RegisterNamedMob(203462, {
     summary = [=[
         Kob'rok is a rare elite rock cobra that spawns in a cave southeast of Deephollow Lake in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401341,
@@ -4328,7 +4231,7 @@ NS.RegisterNamedMob(203462, {
 -- === END: 203462 ===
 
 -- === ENTRY: 199840 ===
--- generated: 47d81844882e
+-- generated: 34be16b4a81b
 NS.RegisterNamedMob(199840, {
     name = "Earthrender Ku'siva",
     subtitle = "Jungle troll",
@@ -4344,7 +4247,6 @@ NS.RegisterNamedMob(199840, {
     summary = [=[
         Earthrender Ku'siva is a jungle troll located in Zaqali Caldera in Zaralek Cavern. She is guarding the area with Shrinekeeper Qanosh, but is attacked by Sabellian, Ebyssian, and an adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407097,
@@ -4378,7 +4280,7 @@ NS.RegisterNamedMob(199840, {
 -- === END: 199840 ===
 
 -- === ENTRY: 200806 ===
--- generated: 1b292ecfa038
+-- generated: 327fa5d1d9a2
 NS.RegisterNamedMob(200806, {
     name = "Igneous Mollusc",
     subtitle = "Magma snail",
@@ -4392,7 +4294,6 @@ NS.RegisterNamedMob(200806, {
         { "Status", "Killable" },
     },
     summary = [=[Igneous Molluscs are magma snails located in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377512,
@@ -4408,7 +4309,7 @@ NS.RegisterNamedMob(200806, {
 -- === END: 200806 ===
 
 -- === ENTRY: 203627 ===
--- generated: 9d6357938df3
+-- generated: 0be02d20206f
 NS.RegisterNamedMob(203627, {
     name = "Invoq",
     subtitle = "Djaradin · Zaqali tribe",
@@ -4423,7 +4324,6 @@ NS.RegisterNamedMob(203627, {
         { "Status", "Killable" },
     },
     summary = [=[Invoq is a rare elite djaradin that spawns at the Battlefield Ruins in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405868,
@@ -4472,7 +4372,7 @@ NS.RegisterNamedMob(203627, {
 -- === END: 203627 ===
 
 -- === ENTRY: 204419 ===
--- generated: 61e4da82a39c
+-- generated: 79e0177e14f7
 NS.RegisterNamedMob(204419, {
     name = "Empowered Protector Lynaera",
     subtitle = "Titan watcher",
@@ -4486,7 +4386,6 @@ NS.RegisterNamedMob(204419, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Protector Lynaera is a titan watcher located in Zaralek Cavern during Sniffenseek digs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411378,
@@ -4538,7 +4437,7 @@ NS.RegisterNamedMob(204685, {
 -- === END: 204685 ===
 
 -- === ENTRY: 203625 ===
--- generated: 06dfb037bf73
+-- generated: 11d1b8c53c67
 NS.RegisterNamedMob(203625, {
     name = "Karokta",
     subtitle = "Shalewing",
@@ -4554,7 +4453,6 @@ NS.RegisterNamedMob(203625, {
     summary = [=[
         Karokta is a rare elite shalewing that spawns just northeast of the Dragonscale Camp in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -4586,7 +4484,7 @@ NS.RegisterNamedMob(203625, {
 -- === END: 203625 ===
 
 -- === ENTRY: 201522 ===
--- generated: ce9910701e29
+-- generated: 8d5138b143d8
 NS.RegisterNamedMob(201522, {
     name = "Summitshaper Lorac",
     subtitle = "Tauren · Primalists",
@@ -4601,7 +4499,6 @@ NS.RegisterNamedMob(201522, {
         { "Location", "Zaralek Cavern" },
     },
     summary = [=[Summitshaper Lorac is a tauren located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409009,
@@ -4624,7 +4521,7 @@ NS.RegisterNamedMob(201522, {
 -- === END: 201522 ===
 
 -- === ENTRY: 200801 ===
--- generated: 61e7c5db49c5
+-- generated: 287492b06668
 NS.RegisterNamedMob(200801, {
     name = "Magma Burster",
     subtitle = "Magma serpent",
@@ -4638,7 +4535,6 @@ NS.RegisterNamedMob(200801, {
         { "Status", "Killable" },
     },
     summary = [=[Magma Bursters are magma serpents located in Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403593,
@@ -4659,7 +4555,7 @@ NS.RegisterNamedMob(200801, {
 -- === END: 200801 ===
 
 -- === ENTRY: 203618 ===
--- generated: 5d414f62e54f
+-- generated: 98ad1215b7ea
 NS.RegisterNamedMob(203618, {
     name = "Klakatak",
     subtitle = "Magmaclaw",
@@ -4676,7 +4572,6 @@ NS.RegisterNamedMob(203618, {
         Klakatak is a rare elite magmaclaw that spawns in Glitterspore Lake in eastern Zaralek Cavern, announced with a zone-wide emote:
         "The snapping of great claws can be heard from the waters."
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412678,
@@ -4747,7 +4642,7 @@ NS.RegisterNamedMob(201906, {
 -- === END: 201906 ===
 
 -- === ENTRY: 203466 ===
--- generated: 771cd8287a92
+-- generated: 0d73a3b7a51e
 NS.RegisterNamedMob(203466, {
     name = "Kapraku",
     subtitle = "Deepflayer",
@@ -4761,7 +4656,6 @@ NS.RegisterNamedMob(203466, {
         { "Status", "Killable" },
     },
     summary = [=[Kapraku is a rare elite winged deepflayer that spawns at the Deepflayer Nest in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -4811,7 +4705,7 @@ NS.RegisterNamedMob(203466, {
 -- === END: 203466 ===
 
 -- === ENTRY: 202977 ===
--- generated: 9aa4e6f8dcd1
+-- generated: 11e7196eaeeb
 NS.RegisterNamedMob(202977, {
     name = "Kartoros",
     subtitle = "Black dragonspawn",
@@ -4825,7 +4719,6 @@ NS.RegisterNamedMob(202977, {
         { "Status", "Killable" },
     },
     summary = [=[Kartoros is a black dragonspawn ghost located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405922,
@@ -4859,7 +4752,7 @@ NS.RegisterNamedMob(202977, {
 -- === END: 202977 ===
 
 -- === ENTRY: 202841 ===
--- generated: cfb393d2364b
+-- generated: 99d0aaf02d37
 NS.RegisterNamedMob(202841, {
     name = "Lightbound Swarmer",
     subtitle = "Moth",
@@ -4875,7 +4768,6 @@ NS.RegisterNamedMob(202841, {
     summary = [=[
         Lightbound Swarmers are moths drawn, in large amounts, to the flame atop Gaze of Neltharion in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400066,
@@ -4893,7 +4785,7 @@ NS.RegisterNamedMob(202841, {
 -- === END: 202841 ===
 
 -- === ENTRY: 202826 ===
--- generated: 8fe8b322adbd
+-- generated: 2cc8d44f87a8
 NS.RegisterNamedMob(202826, {
     name = "Lingering Sediment",
     subtitle = "Earth elemental",
@@ -4907,7 +4799,6 @@ NS.RegisterNamedMob(202826, {
         { "Status", "Killable" },
     },
     summary = [=[Lingering Sediments are earth elementals located in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398614,
@@ -4948,7 +4839,7 @@ NS.RegisterNamedMob(203359, {
 -- === END: 203359 ===
 
 -- === ENTRY: 203594 ===
--- generated: 20f82f02ad16
+-- generated: b197bf52cf1f
 NS.RegisterNamedMob(203594, {
     name = "Lumbering Boulder",
     subtitle = "Earth elemental · Primalists",
@@ -4963,7 +4854,6 @@ NS.RegisterNamedMob(203594, {
         { "Status", "Killable" },
     },
     summary = [=[Lumbering Boulders are earth elementals located in the Throughway in the Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378454,
@@ -4983,7 +4873,7 @@ NS.RegisterNamedMob(203594, {
 -- === END: 203594 ===
 
 -- === ENTRY: 203957 ===
--- generated: 7b4369b80d22
+-- generated: b50c55cafd70
 NS.RegisterNamedMob(203957, {
     name = "Molten Deepstrider",
     subtitle = "Deepstrider",
@@ -4999,7 +4889,6 @@ NS.RegisterNamedMob(203957, {
     summary = [=[
         Molten Deepstriders are deepstriders located between Acidbite Ravine and Brimstone Garrison in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400057,
@@ -5020,7 +4909,7 @@ NS.RegisterNamedMob(203957, {
 -- === END: 203957 ===
 
 -- === ENTRY: 199980 ===
--- generated: 956fcadbe6a5
+-- generated: 9bd430ccc959
 NS.RegisterNamedMob(199980, {
     name = "Primalist Crustbreaker",
     subtitle = "Primalists",
@@ -5035,7 +4924,6 @@ NS.RegisterNamedMob(199980, {
     summary = [=[
         Primalist Crustbreakers are tauren and jungle trolls located in the Zaqali Caldera in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400481,
@@ -5064,7 +4952,7 @@ NS.RegisterNamedMob(199980, {
 -- === END: 199980 ===
 
 -- === ENTRY: 203041 ===
--- generated: b88f567be773
+-- generated: 5827efcccdeb
 NS.RegisterNamedMob(203041, {
     name = "Nevroll's Drogbar",
     subtitle = "Drogbar",
@@ -5078,7 +4966,6 @@ NS.RegisterNamedMob(203041, {
         { "Status", "Killable" },
     },
     summary = [=[Nevroll's Drogbar are a pair of drogbar located near Nevroll in Loamm in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401192,
@@ -5099,7 +4986,7 @@ NS.RegisterNamedMob(203041, {
 -- === END: 203041 ===
 
 -- === ENTRY: 201724 ===
--- generated: 8c20b53da0db
+-- generated: 35b105ae34b6
 NS.RegisterNamedMob(201724, {
     name = "Primal Squallcaller",
     subtitle = "Primalists",
@@ -5112,7 +4999,6 @@ NS.RegisterNamedMob(201724, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Squallcallers are night elves and vulpera located in the Crystal Fields in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377765,
@@ -5140,7 +5026,7 @@ NS.RegisterNamedMob(201724, {
 -- === END: 201724 ===
 
 -- === ENTRY: 200111 ===
--- generated: c00db6ea8873
+-- generated: 60590d23a401
 NS.RegisterNamedMob(200111, {
     name = "Magtembo",
     subtitle = "Magmammoth",
@@ -5154,7 +5040,6 @@ NS.RegisterNamedMob(200111, {
         { "Status", "Killable" },
     },
     summary = [=[Magtembo is a rare elite magmammoth that spawns at Elders' Gift in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412700,
@@ -5210,7 +5095,7 @@ NS.RegisterNamedMob(203984, {
 -- === END: 203984 ===
 
 -- === ENTRY: 203039 ===
--- generated: 88989acf5b7b
+-- generated: 06e3beedd1de
 NS.RegisterNamedMob(203039, {
     name = "Nevroll",
     subtitle = "Niffen",
@@ -5226,7 +5111,6 @@ NS.RegisterNamedMob(203039, {
     summary = [=[
         Nevroll is a niffen located in Loamm in Zaralek Cavern. The objective of Suss Out the Imposter, he is guarded by two Nevroll's Drogbar, but will aggro once they are dealt with. Effervesta is located behind them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401216,
@@ -5257,7 +5141,7 @@ NS.RegisterNamedMob(203039, {
 -- === END: 203039 ===
 
 -- === ENTRY: 203126 ===
--- generated: 67f1ef1759a6
+-- generated: b80d02f4c647
 NS.RegisterNamedMob(203126, {
     name = "Mudslick Snail",
     subtitle = "Rock snail",
@@ -5271,7 +5155,6 @@ NS.RegisterNamedMob(203126, {
         { "Status", "Killable" },
     },
     summary = [=[Mudslick Snails are rock snails located at Glitterspore Lake in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398643,
@@ -5287,7 +5170,7 @@ NS.RegisterNamedMob(203126, {
 -- === END: 203126 ===
 
 -- === ENTRY: 204214 ===
--- generated: f40817ecca97
+-- generated: d39cae4cae60
 NS.RegisterNamedMob(204214, {
     name = "Magmaclaw Snapper",
     subtitle = "Magmaclaw",
@@ -5302,7 +5185,6 @@ NS.RegisterNamedMob(204214, {
         { "Status", "Killable" },
     },
     summary = [=[Magmaclaw Snappers are magmaclaws located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404207,
@@ -5336,7 +5218,7 @@ NS.RegisterNamedMob(204214, {
 -- === END: 204214 ===
 
 -- === ENTRY: 205065 ===
--- generated: bdb86e3414f7
+-- generated: 373f3de829fa
 NS.RegisterNamedMob(205065, {
     name = "Praying Stingray",
     subtitle = "Shalewing",
@@ -5350,7 +5232,6 @@ NS.RegisterNamedMob(205065, {
         { "Status", "Killable" },
     },
     summary = [=[Praying Stingrays are shalewings located at the Throughway in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -5364,7 +5245,7 @@ NS.RegisterNamedMob(205065, {
 -- === END: 205065 ===
 
 -- === ENTRY: 200804 ===
--- generated: 3fd122a289dd
+-- generated: 61ae50389f8d
 NS.RegisterNamedMob(200804, {
     name = "Molten Droplet",
     subtitle = "Ooze",
@@ -5378,7 +5259,6 @@ NS.RegisterNamedMob(200804, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Droplets are oozes located in Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370049,
@@ -5405,7 +5285,7 @@ NS.RegisterNamedMob(200804, {
 -- === END: 200804 ===
 
 -- === ENTRY: molten_crusher ===
--- generated: bdf828d16dd7
+-- generated: 0b801a8b1119
 NS.RegisterNamedMob("molten_crusher", {
     name = "Molten Crusher",
     subtitle = "Fire fury",
@@ -5419,7 +5299,6 @@ NS.RegisterNamedMob("molten_crusher", {
         { "Status", "Killable" },
     },
     summary = [=[Molten Crushers are fire furies located at the Molten Overflow in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 402748,
@@ -5438,7 +5317,7 @@ NS.RegisterNamedMob("molten_crusher", {
 -- === END: molten_crusher ===
 
 -- === ENTRY: 204387 ===
--- generated: 3ab6bb78b525
+-- generated: 773103c035c9
 NS.RegisterNamedMob(204387, {
     name = "Overflow Magma Serpent",
     subtitle = "Magma serpent",
@@ -5452,7 +5331,6 @@ NS.RegisterNamedMob(204387, {
         { "Status", "Killable" },
     },
     summary = [=[Overflow Magma Serpents are magma serpents located at the Molten Overflow in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403593,
@@ -5473,7 +5351,7 @@ NS.RegisterNamedMob(204387, {
 -- === END: 204387 ===
 
 -- === ENTRY: 200168 ===
--- generated: 2a97cd103744
+-- generated: f78c7db5b514
 NS.RegisterNamedMob(200168, {
     name = "Obsidian Soldier",
     subtitle = "Black dragonflight, Valdrakken Accord",
@@ -5487,7 +5365,6 @@ NS.RegisterNamedMob(200168, {
         { "Status", "Alive" },
     },
     summary = [=[Obsidian Soldiers are black drakonid located at the Battlefield Ruins in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -5519,7 +5396,7 @@ NS.RegisterNamedMob(200168, {
 -- === END: 200168 ===
 
 -- === ENTRY: 202606 ===
--- generated: cd77434c93ab
+-- generated: fd811fab89d7
 NS.RegisterNamedMob(202606, {
     name = "Malrogg",
     subtitle = "Drogbar",
@@ -5535,7 +5412,6 @@ NS.RegisterNamedMob(202606, {
     summary = [=[
         Malrogg is a drogbar located in a cave in Cascades Column in Zaralek Cavern. He is the former boss of Agrul. He stole Persii.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401192,
@@ -5575,7 +5451,7 @@ NS.RegisterNamedMob(202606, {
 -- === END: 202606 ===
 
 -- === ENTRY: 202785 ===
--- generated: 6f4de1d8770f
+-- generated: 5c3b6f853b3c
 NS.RegisterNamedMob(202785, {
     name = "Nesting Shalewing",
     subtitle = "Shalewing",
@@ -5589,7 +5465,6 @@ NS.RegisterNamedMob(202785, {
         { "Status", "Killable" },
     },
     summary = [=[Nesting Shalewings are shalewings located in Acidbite Ravine in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -5607,7 +5482,7 @@ NS.RegisterNamedMob(202785, {
 -- === END: 202785 ===
 
 -- === ENTRY: 201068 ===
--- generated: 3ec00001c8f6
+-- generated: b787bd0bbdac
 NS.RegisterNamedMob(201068, {
     name = "Preying Dustmoth",
     subtitle = "Underlight moth",
@@ -5621,7 +5496,6 @@ NS.RegisterNamedMob(201068, {
         { "Status", "Killable" },
     },
     summary = [=[Preying Dustmoths are underlight moths located in the Crystal Fields in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400066,
@@ -5635,7 +5509,7 @@ NS.RegisterNamedMob(201068, {
 -- === END: 201068 ===
 
 -- === ENTRY: 203819 ===
--- generated: 4449ca684fd7
+-- generated: 9fad69056f1c
 NS.RegisterNamedMob(203819, {
     name = "Nal ks'kol Defense Orb",
     subtitle = "Titan orb",
@@ -5649,7 +5523,6 @@ NS.RegisterNamedMob(203819, {
         { "Status", "Killable" },
     },
     summary = [=[Nal ks'kol Defense Orbs are titan orbs located in Nal ks'kol in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385959,
@@ -5667,7 +5540,7 @@ NS.RegisterNamedMob(203819, {
 -- === END: 203819 ===
 
 -- === ENTRY: 202244 ===
--- generated: d692ff453df5
+-- generated: 5a2a76cb551a
 NS.RegisterNamedMob(202244, {
     name = "Lieutenant Narlena",
     subtitle = "Dracthyr · Sundered Flame",
@@ -5682,7 +5555,6 @@ NS.RegisterNamedMob(202244, {
         { "Status", "Killable" },
     },
     summary = [=[Lieutenant Narlena is a dracthyr located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404220,
@@ -5727,7 +5599,7 @@ NS.RegisterNamedMob(202244, {
 -- === END: 202244 ===
 
 -- === ENTRY: 204829 ===
--- generated: 0fd8b5a3875e
+-- generated: e3b307520fbe
 NS.RegisterNamedMob(204829, {
     name = "Primalist Summoner (Zaralek Cavern)",
     subtitle = "Primalists",
@@ -5742,7 +5614,6 @@ NS.RegisterNamedMob(204829, {
     summary = [=[
         Primalist Summoners are tauren and jungle troll Primalists located in the Zaqali Caldera in Zaralek Cavern. They are attempting to summon the Fury of the Caldera.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400333,
@@ -5765,7 +5636,7 @@ NS.RegisterNamedMob(204829, {
 -- === END: 204829 ===
 
 -- === ENTRY: 203239 ===
--- generated: 59b5479cd462
+-- generated: 8ae9c465cba6
 NS.RegisterNamedMob(203239, {
     name = "Primordial Infused Rock Snail",
     subtitle = "Rock snail",
@@ -5779,7 +5650,6 @@ NS.RegisterNamedMob(203239, {
         { "Status", "Killable" },
     },
     summary = [=[Primordial Infused Rock Snails are rock snails located at Glitterspore Lake in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401212,
@@ -5802,7 +5672,7 @@ NS.RegisterNamedMob(203239, {
 -- === END: 203239 ===
 
 -- === ENTRY: 204423 ===
--- generated: 1d65d17d414b
+-- generated: 8a8d1c177352
 NS.RegisterNamedMob(204423, {
     name = "Rimecaller Raava",
     subtitle = "Draenei · Primalists",
@@ -5817,7 +5687,6 @@ NS.RegisterNamedMob(204423, {
         { "Status", "Killable" },
     },
     summary = [=[Rimecaller Raava is a draenei located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377608,
@@ -5847,7 +5716,7 @@ NS.RegisterNamedMob(204423, {
 -- === END: 204423 ===
 
 -- === ENTRY: 204056 ===
--- generated: 7c1fb4b3ad82
+-- generated: af5b61a3eded
 NS.RegisterNamedMob(204056, {
     name = "Rampaging Mammoth",
     subtitle = "Magmammoth · Zaqali tribe",
@@ -5862,7 +5731,6 @@ NS.RegisterNamedMob(204056, {
         { "Status", "Killable" },
     },
     summary = [=[Rampaging Mammoths are magmammoths located at the Battlefield Ruins in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -5883,7 +5751,7 @@ NS.RegisterNamedMob(204056, {
 -- === END: 204056 ===
 
 -- === ENTRY: 200128 ===
--- generated: 63de3cd25acf
+-- generated: 4f4358c2c06b
 NS.RegisterNamedMob(200128, {
     name = "Warchanter Ronvath",
     subtitle = "Djaradin · Zaqali",
@@ -5900,7 +5768,6 @@ NS.RegisterNamedMob(200128, {
     summary = [=[
         Warchanter Ronvath is a djaradin located in Elders' Gift in Zaralek Cavern. Fueled by hatred, Ronvath leads the djaradin effort to liberate the elders from Aberrus. Field Commander Ignax wants him killed and obtain his battle plans.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369751,
@@ -5942,7 +5809,7 @@ NS.RegisterNamedMob(200128, {
 -- === END: 200128 ===
 
 -- === ENTRY: 203240 ===
--- generated: 40dbcca3c2eb
+-- generated: 24a72a001928
 NS.RegisterNamedMob(203240, {
     name = "Prismatic Infused Rock Snail",
     subtitle = "Rock snail",
@@ -5956,7 +5823,6 @@ NS.RegisterNamedMob(203240, {
         { "Status", "Killable" },
     },
     summary = [=[Prismatic Infused Rock Snails are rock snails located at Glitterspore Lake in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401212,
@@ -5979,7 +5845,7 @@ NS.RegisterNamedMob(203240, {
 -- === END: 203240 ===
 
 -- === ENTRY: 202318 ===
--- generated: 28eb42e80560
+-- generated: cb16a9cff8f3
 NS.RegisterNamedMob(202318, {
     name = "Response Team Watcher",
     subtitle = "Titan watcher",
@@ -5993,7 +5859,6 @@ NS.RegisterNamedMob(202318, {
         { "Status", "Killable" },
     },
     summary = [=[Response Team Watcher is a titan watcher located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406671,
@@ -6028,7 +5893,7 @@ NS.RegisterNamedMob(202318, {
 -- === END: 202318 ===
 
 -- === ENTRY: 200898 ===
--- generated: 57a253e2a66d
+-- generated: 91b75f2a6ec0
 NS.RegisterNamedMob(200898, {
     name = "Redolent Whelk",
     subtitle = "Rock snail",
@@ -6044,7 +5909,6 @@ NS.RegisterNamedMob(200898, {
     summary = [=[
         Redolent Whelks are rock snails located in the Crystal Fields, Nal ks'kol, and Deephollow Lake in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398391,
@@ -6068,7 +5932,7 @@ NS.RegisterNamedMob(200898, {
 -- === END: 200898 ===
 
 -- === ENTRY: 199982 ===
--- generated: 5095fe006481
+-- generated: b4b14bdd12c1
 NS.RegisterNamedMob(199982, {
     name = "Primalist Stonegrinder",
     subtitle = "Primalists",
@@ -6084,7 +5948,6 @@ NS.RegisterNamedMob(199982, {
     summary = [=[
         Primalist Stonegrinders are night elf and jungle troll Primalists located in the Zaqali Caldera in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400333,
@@ -6110,7 +5973,7 @@ NS.RegisterNamedMob(199982, {
 -- === END: 199982 ===
 
 -- === ENTRY: 199839 ===
--- generated: 4f1829b6c9a0
+-- generated: 112dea1c0a4f
 NS.RegisterNamedMob(199839, {
     name = "Shrinekeeper Qanosh",
     subtitle = "Djaradin · Zaqali clan",
@@ -6128,7 +5991,6 @@ NS.RegisterNamedMob(199839, {
     summary = [=[
         Shrinekeeper Qanosh is a djaradin priest located in Zaqali Caldera in Zaralek Cavern. He is guarding the area with Earthrender Ku'siva, but is attacked by Sabellian, Ebyssian, and an adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407236,
@@ -6155,7 +6017,7 @@ NS.RegisterNamedMob(199839, {
 -- === END: 199839 ===
 
 -- === ENTRY: 203355 ===
--- generated: bde979935a37
+-- generated: c26f9bdb7404
 NS.RegisterNamedMob(203355, {
     name = "Captain Reykal",
     subtitle = "Black drakonid",
@@ -6171,7 +6033,6 @@ NS.RegisterNamedMob(203355, {
     summary = [=[
         Captain Reykal is a black drakonid located in Sulfur Wastes in Zaralek Cavern. He is a commander of Sundered Flame. He leads the attack on Researchers Under Fire, and wishes to kill Rannan Korren and to stop the research.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412275,
@@ -6306,7 +6167,7 @@ NS.RegisterNamedMob(200121, {
 -- === END: 200121 ===
 
 -- === ENTRY: 199832 ===
--- generated: d3dbe8abc59d
+-- generated: e7b8479d6ca9
 NS.RegisterNamedMob(199832, {
     name = "Rousing Flame",
     subtitle = "Fire elemental",
@@ -6320,7 +6181,6 @@ NS.RegisterNamedMob(199832, {
         { "Status", "Killable" },
     },
     summary = [=[Rousing Flames are fire elementals located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383866,
@@ -6338,7 +6198,7 @@ NS.RegisterNamedMob(199832, {
 -- === END: 199832 ===
 
 -- === ENTRY: 201306 ===
--- generated: ba189d6e1443
+-- generated: 6618afd36571
 NS.RegisterNamedMob(201306, {
     name = "Quartzite Sporebat",
     subtitle = "Shalewing",
@@ -6352,7 +6212,6 @@ NS.RegisterNamedMob(201306, {
         { "Status", "Killable" },
     },
     summary = [=[Quartzite Sporebats are shalewings located in the Crystal Fields in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -6393,7 +6252,7 @@ NS.RegisterNamedMob(201469, {
 -- === END: 201469 ===
 
 -- === ENTRY: 204351 ===
--- generated: 42d044a8d22b
+-- generated: 3eaf66d9fa73
 NS.RegisterNamedMob(204351, {
     name = "Reconstituted Magmental",
     subtitle = "Fire elemental",
@@ -6408,7 +6267,6 @@ NS.RegisterNamedMob(204351, {
         { "Status", "Killable" },
     },
     summary = [=[Reconstituted Magmentals are fire elementals located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400859,
@@ -6447,7 +6305,7 @@ NS.RegisterNamedMob(201825, {
 -- === END: 201825 ===
 
 -- === ENTRY: 203384 ===
--- generated: 9f7cc12b6aa5
+-- generated: 13423aab3f2b
 NS.RegisterNamedMob(203384, {
     name = "Scavenging Slicer",
     subtitle = "Deepflayer",
@@ -6462,7 +6320,6 @@ NS.RegisterNamedMob(203384, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Slicers are deepflayers located in Deepflayer Nest in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400055,
@@ -6524,7 +6381,7 @@ NS.RegisterNamedMob(203182, {
 -- === END: 203182 ===
 
 -- === ENTRY: 203643 ===
--- generated: 66eec2566460
+-- generated: 6b7a22631396
 NS.RegisterNamedMob(203643, {
     name = "Skornak",
     subtitle = "Fire elemental",
@@ -6538,7 +6395,6 @@ NS.RegisterNamedMob(203643, {
         { "Status", "Killable" },
     },
     summary = [=[Skornak is a rare elite fire elemental that spawns in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400859,
@@ -6573,7 +6429,7 @@ NS.RegisterNamedMob(203643, {
 -- === END: 203643 ===
 
 -- === ENTRY: 200113 ===
--- generated: c56581fbdf71
+-- generated: 33b58460c0b1
 NS.RegisterNamedMob(200113, {
     name = "Scavenging Flayer",
     subtitle = "Deepflayer",
@@ -6590,7 +6446,6 @@ NS.RegisterNamedMob(200113, {
     summary = [=[
         Scavenging Flayers are wingless deepflayers located in eastern Zaralek Cavern from the Deepflayer Nest to Deephollow Lake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400055,
@@ -6616,7 +6471,7 @@ NS.RegisterNamedMob(200113, {
 -- === END: 200113 ===
 
 -- === ENTRY: 204022 ===
--- generated: 447f6a749452
+-- generated: 146a9d6c2602
 NS.RegisterNamedMob(204022, {
     name = "Slick Shalewing",
     subtitle = "Shalewing",
@@ -6630,7 +6485,6 @@ NS.RegisterNamedMob(204022, {
         { "Status", "Killable" },
     },
     summary = [=[Slick Shalewings are shalewings located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -6644,7 +6498,7 @@ NS.RegisterNamedMob(204022, {
 -- === END: 204022 ===
 
 -- === ENTRY: 203480 ===
--- generated: 8a3ea6df70a1
+-- generated: fdf8b4baabcc
 NS.RegisterNamedMob(203480, {
     name = "Spinmarrow",
     subtitle = "Bone spider",
@@ -6658,7 +6512,6 @@ NS.RegisterNamedMob(203480, {
         { "Status", "Killable" },
     },
     summary = [=[Spinmarrow is a bone spider located in a cave near the Crystal Fields in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412360,
@@ -6705,7 +6558,7 @@ NS.RegisterNamedMob(204011, {
 -- === END: 204011 ===
 
 -- === ENTRY: 203327 ===
--- generated: 4e12eead8f51
+-- generated: f18a68dbebce
 NS.RegisterNamedMob(203327, {
     name = "Sizzle Fang",
     subtitle = "Rock cobra",
@@ -6719,7 +6572,6 @@ NS.RegisterNamedMob(203327, {
         { "Status", "Killable" },
     },
     summary = [=[Sizzle Fang is a rock cobra located in a cave at Burning Oasis in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401342,
@@ -6740,7 +6592,7 @@ NS.RegisterNamedMob(203327, {
 -- === END: 203327 ===
 
 -- === ENTRY: 203953 ===
--- generated: 6b9441d2e930
+-- generated: 9178553ae782
 NS.RegisterNamedMob(203953, {
     name = "Scavenging Magmaclaw",
     subtitle = "Magmaclaw",
@@ -6756,7 +6608,6 @@ NS.RegisterNamedMob(203953, {
     summary = [=[
         Scavenging Magmaclaws are magmaclaws located between Acidbite Ravine and Brimstone Garrison in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398397,
@@ -6770,7 +6621,7 @@ NS.RegisterNamedMob(203953, {
 -- === END: 203953 ===
 
 -- === ENTRY: 199823 ===
--- generated: e52466d1cfcb
+-- generated: 0652fab844a5
 NS.RegisterNamedMob(199823, {
     name = "Smoldering Hound",
     subtitle = "Core hound",
@@ -6787,7 +6638,6 @@ NS.RegisterNamedMob(199823, {
     summary = [=[
         Smoldering Hounds are core hounds located in Zaqali Caldera in Zaralek Cavern. Some are found watching over Igniting Pups.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400877,
@@ -6834,7 +6684,7 @@ NS.RegisterNamedMob(201002, {
 -- === END: 201002 ===
 
 -- === ENTRY: 201081 ===
--- generated: 1fcd50544d49
+-- generated: 42efc51542d0
 NS.RegisterNamedMob(201081, {
     name = "Slimy Whelk",
     subtitle = "Rock snail",
@@ -6848,7 +6698,6 @@ NS.RegisterNamedMob(201081, {
         { "Status", "Killable" },
     },
     summary = [=[Slimy Whelks are rock snails located at Deephollow Lake in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -6901,7 +6750,7 @@ NS.RegisterNamedMob(203903, {
 -- === END: 203903 ===
 
 -- === ENTRY: 203105 ===
--- generated: c34d549ea931
+-- generated: f4c15675d7c1
 NS.RegisterNamedMob(203105, {
     name = "Sharpspine Pincher",
     subtitle = "Chitterspine",
@@ -6915,7 +6764,6 @@ NS.RegisterNamedMob(203105, {
         { "Status", "Killable" },
     },
     summary = [=[Sharpspine Pinchers are chitterspines located in Glitterspore Lake in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388745,
@@ -6952,7 +6800,7 @@ NS.RegisterNamedMob(203104, {
 -- === END: 203104 ===
 
 -- === ENTRY: 202303 ===
--- generated: 574ef6f2d7b3
+-- generated: d6a8af5ea2db
 NS.RegisterNamedMob(202303, {
     name = "Slaghide Shalewing",
     subtitle = "Shalewing",
@@ -6967,7 +6815,6 @@ NS.RegisterNamedMob(202303, {
         { "Status", "Killable" },
     },
     summary = [=[Slaghide Shalewings are shalewings located in Molten Overflow in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407354,
@@ -7008,7 +6855,7 @@ NS.RegisterNamedMob(203668, {
 -- === END: 203668 ===
 
 -- === ENTRY: 204430 ===
--- generated: 0e76630080b3
+-- generated: f3e965015e00
 NS.RegisterNamedMob(204430, {
     name = "Shade of Skytalon",
     subtitle = "Tauren",
@@ -7021,7 +6868,6 @@ NS.RegisterNamedMob(204430, {
         { "Location", "Mysterious Cave, Zaralek Cavern" },
     },
     summary = [=[Shade of Skytalon is a tauren ghost located in a Mysterious Cave in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411408,
@@ -7039,7 +6885,7 @@ NS.RegisterNamedMob(204430, {
 -- === END: 204430 ===
 
 -- === ENTRY: 202274 ===
--- generated: 50ae0fc810e3
+-- generated: 3969165c0376
 NS.RegisterNamedMob(202274, {
     name = "Ritualmaster Skarna",
     subtitle = "Djaradin · Zaqali tribe",
@@ -7056,7 +6902,6 @@ NS.RegisterNamedMob(202274, {
     summary = [=[
         Ritualmaster Skarna is a djaradin located in the Molten Overflow in Zaralek Cavern during Researchers Under Fire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 410837,
@@ -7090,7 +6935,7 @@ NS.RegisterNamedMob(202274, {
 -- === END: 202274 ===
 
 -- === ENTRY: 204741 ===
--- generated: 6fea77e57521
+-- generated: d3368a1733ea
 NS.RegisterNamedMob(204741, {
     name = "Skulking Lasher",
     subtitle = "Lasher",
@@ -7106,7 +6951,6 @@ NS.RegisterNamedMob(204741, {
     summary = [=[
         Skulking Lashers are lashers located in the Mysterious Cave in Zaralek Cavern during the Scratch and Sniff Sniffenseek dig adventure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389251,
@@ -7120,7 +6964,7 @@ NS.RegisterNamedMob(204741, {
 -- === END: 204741 ===
 
 -- === ENTRY: 203900 ===
--- generated: e63364553a8c
+-- generated: 779632fe3ba5
 NS.RegisterNamedMob(203900, {
     name = "Sulfurous Viper",
     subtitle = "Rock cobra",
@@ -7135,7 +6979,6 @@ NS.RegisterNamedMob(203900, {
         { "Status", "Killable" },
     },
     summary = [=[Sulfurous Vipers are rock cobras located in the Sulfur Wastes in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398504,
@@ -7149,7 +6992,7 @@ NS.RegisterNamedMob(203900, {
 -- === END: 203900 ===
 
 -- === ENTRY: 202622 ===
--- generated: 809763a48206
+-- generated: ac7b9c26f426
 NS.RegisterNamedMob(202622, {
     name = "Sulfuric Rager (Zaralek Cavern)",
     subtitle = "Fire elemental",
@@ -7163,7 +7006,6 @@ NS.RegisterNamedMob(202622, {
         { "Status", "Killable" },
     },
     summary = [=[Sulfuric Ragers are fire elementals located in Acidbite Ravine in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400971,
@@ -7177,7 +7019,7 @@ NS.RegisterNamedMob(202622, {
 -- === END: 202622 ===
 
 -- === ENTRY: 203241 ===
--- generated: 2d40ab34cf6a
+-- generated: 7b16ba3939b3
 NS.RegisterNamedMob(203241, {
     name = "Stone Infused Rock Snail",
     subtitle = "Rock snail",
@@ -7191,7 +7033,6 @@ NS.RegisterNamedMob(203241, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Infused Rock Snails are rock snails located at Glitterspore Lake in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401212,
@@ -7214,7 +7055,7 @@ NS.RegisterNamedMob(203241, {
 -- === END: 203241 ===
 
 -- === ENTRY: sundered_flame_flamespinner ===
--- generated: 2cf3ead3afe9
+-- generated: f4a46f29b6e9
 NS.RegisterNamedMob("sundered_flame_flamespinner", {
     name = "Sundered Flame Flamespinner",
     subtitle = "Dracthyr · Sundered Flame",
@@ -7231,7 +7072,6 @@ NS.RegisterNamedMob("sundered_flame_flamespinner", {
     summary = [=[
         Sundered Flame Flamespinners are dracthyr who patrol the Sulfur Wastes alongside Sundered Flame Brawlers, Sundered Flame Cleavers, and Sundered Flame Manaweavers in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404756,
@@ -7271,7 +7111,7 @@ NS.RegisterNamedMob(204649, {
 -- === END: 204649 ===
 
 -- === ENTRY: 202246 ===
--- generated: 1f96d4277e0e
+-- generated: ba64c8fb90a2
 NS.RegisterNamedMob(202246, {
     name = "Sundered Flame Manaweaver",
     subtitle = "Blue dragonspawn · Sundered Flame",
@@ -7289,7 +7129,6 @@ NS.RegisterNamedMob(202246, {
     summary = [=[
         Sundered Flame Manaweavers are blue dragonspawn who patrol the Sulfur Wastes alongside Sundered Flame Brawlers, Sundered Flame Cleavers, and Sundered Flame Flamespinners, in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404757,
@@ -7303,7 +7142,7 @@ NS.RegisterNamedMob(202246, {
 -- === END: 202246 ===
 
 -- === ENTRY: 203662 ===
--- generated: e0d6d757f76b
+-- generated: 97a9c4d49d99
 NS.RegisterNamedMob(203662, {
     name = "Subterrax",
     subtitle = "Black drakonid · Primalists",
@@ -7318,7 +7157,6 @@ NS.RegisterNamedMob(203662, {
         { "Status", "Killable" },
     },
     summary = [=[Subterrax is a rare elite black drakonid that spawns in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396775,
@@ -7371,7 +7209,7 @@ NS.RegisterNamedMob(203662, {
 -- === END: 203662 ===
 
 -- === ENTRY: 201078 ===
--- generated: 5c1178fd9fd1
+-- generated: 41c9f872fc27
 NS.RegisterNamedMob(201078, {
     name = "Sulfira Wanderling",
     subtitle = "Deepstrider",
@@ -7388,7 +7226,6 @@ NS.RegisterNamedMob(201078, {
     summary = [=[
         Sulfira Wanderlings are deepstriders located in Acidbite Ravine as well as between Acidbite Ravine and the Sulfur Wastes in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398392,
@@ -7404,7 +7241,7 @@ NS.RegisterNamedMob(201078, {
 -- === END: 201078 ===
 
 -- === ENTRY: 205228 ===
--- generated: 2f304b744ea7
+-- generated: 141492ade1a8
 NS.RegisterNamedMob(205228, {
     name = "Sundered Flame Brawler",
     subtitle = "Blue drakonid · Sundered Flame",
@@ -7422,7 +7259,6 @@ NS.RegisterNamedMob(205228, {
     summary = [=[
         Sundered Flame Brawlers are blue drakonid who patrol the Sulfur Wastes alongside Sundered Flame Cleavers, Sundered Flame Flamespinners, and Sundered Flame Manaweavers in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381580,
@@ -7438,7 +7274,7 @@ NS.RegisterNamedMob(205228, {
 -- === END: 205228 ===
 
 -- === ENTRY: 201076 ===
--- generated: 453dea44d3c0
+-- generated: 6fcaab5727b3
 NS.RegisterNamedMob(201076, {
     name = "Sulfira Deepstrider",
     subtitle = "Deepstrider",
@@ -7454,7 +7290,6 @@ NS.RegisterNamedMob(201076, {
     summary = [=[
         Sulfira Deepstriders are deepstriders located in Acidbite Ravine as well as between Acidbite Ravine and the Sulfur Wastes in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401362,
@@ -7475,7 +7310,7 @@ NS.RegisterNamedMob(201076, {
 -- === END: 201076 ===
 
 -- === ENTRY: sundered_flame_cleaver ===
--- generated: 56aacd28fabc
+-- generated: cb74e29261e0
 NS.RegisterNamedMob("sundered_flame_cleaver", {
     name = "Sundered Flame Cleaver",
     subtitle = "Black dragonspawn · Sundered Flame",
@@ -7492,7 +7327,6 @@ NS.RegisterNamedMob("sundered_flame_cleaver", {
     summary = [=[
         Sundered Flame Cleavers are black dragonspawn who patrol the Sulfur Wastes alongside Sundered Flame Brawlers, Sundered Flame Flamespinners, and Sundered Flame Manaweavers in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396675,
@@ -7535,7 +7369,7 @@ NS.RegisterNamedMob(201050, {
 -- === END: 201050 ===
 
 -- === ENTRY: 199941 ===
--- generated: d5531f174bc6
+-- generated: a5f272737956
 NS.RegisterNamedMob(199941, {
     name = "Sundered Defender",
     subtitle = "Dracthyr · Sundered Flame",
@@ -7551,7 +7385,6 @@ NS.RegisterNamedMob(199941, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Defenders are dracthyr located in Nal ks'kol and Sundered Flame Camp in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393458,
@@ -7574,7 +7407,7 @@ NS.RegisterNamedMob(199941, {
 -- === END: 199941 ===
 
 -- === ENTRY: 203616 ===
--- generated: 737ad386065a
+-- generated: 8a2092b0c23c
 NS.RegisterNamedMob(203616, {
     name = "Sundered Flame Sentinel",
     subtitle = "Red drakonid · Sundered Flame",
@@ -7590,7 +7423,6 @@ NS.RegisterNamedMob(203616, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Flame Sentinels are red drakonid located in Sulfur Wastes in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 402766,
@@ -7617,7 +7449,7 @@ NS.RegisterNamedMob(203616, {
 -- === END: 203616 ===
 
 -- === ENTRY: 199942 ===
--- generated: d37b6e1c8f0c
+-- generated: b1b613a0862d
 NS.RegisterNamedMob(199942, {
     name = "Sundered Mender",
     subtitle = "Dracthyr · Sundered Flame",
@@ -7632,7 +7464,6 @@ NS.RegisterNamedMob(199942, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Menders are dracthyr located in Sundered Flame Camp in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -7655,7 +7486,7 @@ NS.RegisterNamedMob(199942, {
 -- === END: 199942 ===
 
 -- === ENTRY: 204426 ===
--- generated: 7fa87965035f
+-- generated: 36c202c4bb7e
 NS.RegisterNamedMob(204426, {
     name = "Jalgon Stoutburn",
     subtitle = "Dark Iron dwarf",
@@ -7669,7 +7500,6 @@ NS.RegisterNamedMob(204426, {
         { "Status", "Killable" },
     },
     summary = [=[Jalgon Stoutburn is a Dark Iron dwarf located in a Mysterious Cave in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411585,
@@ -7696,7 +7526,7 @@ NS.RegisterNamedMob(204426, {
 -- === END: 204426 ===
 
 -- === ENTRY: 201467 ===
--- generated: 4ac078d14b48
+-- generated: e0e24f71ee64
 NS.RegisterNamedMob(201467, {
     name = "Stonebreath Summoner",
     subtitle = "Primalists",
@@ -7709,7 +7539,6 @@ NS.RegisterNamedMob(201467, {
         { "Status", "Killable" },
     },
     summary = [=[Alerted Stormsmiths are tauren and jungle trolls located in the Throughway in the Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379134,
@@ -7742,7 +7571,7 @@ NS.RegisterNamedMob(201467, {
 -- === END: 201467 ===
 
 -- === ENTRY: 201468 ===
--- generated: ceee143e391d
+-- generated: e717b665e359
 NS.RegisterNamedMob(201468, {
     name = "Stonebreath Landslider",
     subtitle = "Primalists",
@@ -7757,7 +7586,6 @@ NS.RegisterNamedMob(201468, {
     summary = [=[
         Stonebreath Landsliders are dwarves, orcs, and night elves located in the Throughway in the Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -7792,7 +7620,7 @@ NS.RegisterNamedMob(201468, {
 -- === END: 201468 ===
 
 -- === ENTRY: 203067 ===
--- generated: 3c596a6cdc27
+-- generated: d06b56b51833
 NS.RegisterNamedMob(203067, {
     name = "Lead Researcher Sytorian",
     subtitle = "Black dragon · Black dragonflight",
@@ -7808,7 +7636,6 @@ NS.RegisterNamedMob(203067, {
         { "Status", "Killable" },
     },
     summary = [=[Lead Researcher Sytorian is a black dragon located in the Suphur Wastes in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412104,
@@ -7846,7 +7673,7 @@ NS.RegisterNamedMob(203067, {
 -- === END: 203067 ===
 
 -- === ENTRY: 205090 ===
--- generated: 9c09a7f6dff3
+-- generated: 5b5a2097d5de
 NS.RegisterNamedMob(205090, {
     name = "Thickhide Shalewing",
     subtitle = "Shalewing",
@@ -7860,7 +7687,6 @@ NS.RegisterNamedMob(205090, {
         { "Status", "Killable" },
     },
     summary = [=[Thickhide Shalewings are shalewings located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398497,
@@ -7874,7 +7700,7 @@ NS.RegisterNamedMob(205090, {
 -- === END: 205090 ===
 
 -- === ENTRY: 203593 ===
--- generated: 6381fba1b2ed
+-- generated: ab30b693f6c1
 NS.RegisterNamedMob(203593, {
     name = "Underlight Queen",
     subtitle = "Underlight moth",
@@ -7890,7 +7716,6 @@ NS.RegisterNamedMob(203593, {
     summary = [=[
         Underlight Queen is a rare elite underlight moth that spawns in the Crystal Fields in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412368,
@@ -7944,7 +7769,7 @@ NS.RegisterNamedMob(203593, {
 -- === END: 203593 ===
 
 -- === ENTRY: 203238 ===
--- generated: bce7e2be7938
+-- generated: 82ff7e1b6755
 NS.RegisterNamedMob(203238, {
     name = "Temporal Infused Rock Snail",
     subtitle = "Rock snail",
@@ -7958,7 +7783,6 @@ NS.RegisterNamedMob(203238, {
         { "Status", "Killable" },
     },
     summary = [=[Temporal Infused Rock Snails are rock snails located at Glitterspore Lake in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401212,
@@ -7981,7 +7805,7 @@ NS.RegisterNamedMob(203238, {
 -- === END: 203238 ===
 
 -- === ENTRY: 201029 ===
--- generated: cae1419524c1
+-- generated: fdd0b9d7842c
 NS.RegisterNamedMob(201029, {
     name = "Viridian King",
     subtitle = "Crystal elemental",
@@ -7997,7 +7821,6 @@ NS.RegisterNamedMob(201029, {
     summary = [=[
         Viridian King is a rare elite crystal elemental that spawns at the Viridian Throne in southern Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396861,
@@ -8048,7 +7871,7 @@ NS.RegisterNamedMob(201029, {
 -- === END: 201029 ===
 
 -- === ENTRY: 199809 ===
--- generated: 8ee82c2ef9a0
+-- generated: ef61173b1aec
 NS.RegisterNamedMob(199809, {
     name = "Swooping Flayer",
     subtitle = "Deepflayer",
@@ -8064,7 +7887,6 @@ NS.RegisterNamedMob(199809, {
     summary = [=[
         Swooping Flayers are winged deepflayers located in eastern Zaralek Cavern from the Deepflayer Nest to Deephollow Lake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400052,
@@ -8090,7 +7912,7 @@ NS.RegisterNamedMob(199809, {
 -- === END: 199809 ===
 
 -- === ENTRY: 205124 ===
--- generated: a92504efbb6c
+-- generated: 931711a0963b
 NS.RegisterNamedMob(205124, {
     name = "Towering Deepstrider",
     subtitle = "Deepstrider",
@@ -8104,7 +7926,6 @@ NS.RegisterNamedMob(205124, {
         { "Status", "Killable" },
     },
     summary = [=[Towering Deepstriders are deepstriders located in southwestern Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401361,
@@ -8125,7 +7946,7 @@ NS.RegisterNamedMob(205124, {
 -- === END: 205124 ===
 
 -- === ENTRY: underlight_moth ===
--- generated: 0b5f4e7d7117
+-- generated: bdb3dabf4a19
 NS.RegisterNamedMob("underlight_moth", {
     name = "Underlight Moth",
     subtitle = "Underlight moth",
@@ -8139,7 +7960,6 @@ NS.RegisterNamedMob("underlight_moth", {
         { "Status", "Killable" },
     },
     summary = [=[Underlight Moths are underlight moths located in the eastern parts of Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400066,
@@ -8203,7 +8023,7 @@ NS.RegisterNamedMob(203373, {
 -- === END: 203373 ===
 
 -- === ENTRY: 200570 ===
--- generated: 7e53c746d7f8
+-- generated: 86f11455dc0e
 NS.RegisterNamedMob(200570, {
     name = "Underlight Flutterer",
     subtitle = "Underlight moth",
@@ -8217,7 +8037,6 @@ NS.RegisterNamedMob(200570, {
         { "Status", "Killable" },
     },
     summary = [=[Underlight Flutterers are underlight moths located in Deepflayer Nest in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398627,
@@ -8231,7 +8050,7 @@ NS.RegisterNamedMob(200570, {
 -- === END: 200570 ===
 
 -- === ENTRY: 201066 ===
--- generated: 881cdfa3f55a
+-- generated: d4d6a413516f
 NS.RegisterNamedMob(201066, {
     name = "Trudging Devourer",
     subtitle = "Rock snail",
@@ -8245,7 +8064,6 @@ NS.RegisterNamedMob(201066, {
         { "Status", "Killable" },
     },
     summary = [=[Trudging Devourers are rock snails located in the Crystal Fields in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401212,
@@ -8293,7 +8111,7 @@ NS.RegisterNamedMob("tarasek_fighter", {
 -- === END: tarasek_fighter ===
 
 -- === ENTRY: 199946 ===
--- generated: a21c4060c85c
+-- generated: 57eb968edf99
 NS.RegisterNamedMob(199946, {
     name = "Sundered Researcher",
     subtitle = "Dracthyr · Sundered Flame",
@@ -8308,7 +8126,6 @@ NS.RegisterNamedMob(199946, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Researchers are dracthyr located in Sundered Flame Camp in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387189,
@@ -8338,7 +8155,7 @@ NS.RegisterNamedMob(199946, {
 -- === END: 199946 ===
 
 -- === ENTRY: 200319 ===
--- generated: ccc6d8e7385b
+-- generated: ccb4a0e250a8
 NS.RegisterNamedMob(200319, {
     name = "Viridian Colossus",
     subtitle = "Crystal elemental",
@@ -8352,7 +8169,6 @@ NS.RegisterNamedMob(200319, {
         { "Status", "Killable" },
     },
     summary = [=[Viridian Colossi are crystal elementals located in Viridian Throne in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394037,
@@ -8383,7 +8199,7 @@ NS.RegisterNamedMob(200319, {
 -- === END: 200319 ===
 
 -- === ENTRY: 203850 ===
--- generated: a2a9f04a8790
+-- generated: e90d0c4d7e81
 NS.RegisterNamedMob(203850, {
     name = "Thieving Worm",
     subtitle = "Magma serpent",
@@ -8397,7 +8213,6 @@ NS.RegisterNamedMob(203850, {
         { "Status", "Killable" },
     },
     summary = [=[Thieving Worms are magma serpents located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398464,
@@ -8436,7 +8251,7 @@ NS.RegisterNamedMob(203850, {
 -- === END: 203850 ===
 
 -- === ENTRY: 204652 ===
--- generated: 711439d79e71
+-- generated: 36b4c9f10859
 NS.RegisterNamedMob(204652, {
     name = "Territorial Rockborer",
     subtitle = "Magma serpent",
@@ -8450,7 +8265,6 @@ NS.RegisterNamedMob(204652, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Rockborers are magma serpents located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398464,
@@ -8475,7 +8289,7 @@ NS.RegisterNamedMob(204652, {
 -- === END: 204652 ===
 
 -- === ENTRY: 204566 ===
--- generated: bd31e20c946f
+-- generated: b48d52d56034
 NS.RegisterNamedMob(204566, {
     name = "Tunneling Rockborer",
     subtitle = "Magma serpent",
@@ -8489,7 +8303,6 @@ NS.RegisterNamedMob(204566, {
         { "Status", "Killable" },
     },
     summary = [=[Tunneling Rockborers are magma serpents located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398464,
@@ -8558,7 +8371,7 @@ NS.RegisterNamedMob(205217, {
 -- === END: 205217 ===
 
 -- === ENTRY: 199824 ===
--- generated: 5b7abeedb8ed
+-- generated: 3889535d670f
 NS.RegisterNamedMob(199824, {
     name = "Zaqali Cindershaper",
     subtitle = "Djaradin · Zaqali tribe",
@@ -8573,7 +8386,6 @@ NS.RegisterNamedMob(199824, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Cindershapers are djaradin located in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400492,
@@ -8629,7 +8441,7 @@ NS.RegisterNamedMob(204384, {
 -- === END: 204384 ===
 
 -- === ENTRY: 205234 ===
--- generated: 1134f3b22e84
+-- generated: 3bf7043a2a4b
 NS.RegisterNamedMob(205234, {
     name = "Wild Blaze Hound",
     subtitle = "Core hound",
@@ -8644,7 +8456,6 @@ NS.RegisterNamedMob(205234, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Blaze Hounds are core hounds located at the Molten Overflow in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406778,
@@ -8658,7 +8469,7 @@ NS.RegisterNamedMob(205234, {
 -- === END: 205234 ===
 
 -- === ENTRY: 200066 ===
--- generated: a6c7eb9672d5
+-- generated: 4bdd8f4fc347
 NS.RegisterNamedMob(200066, {
     name = "Zaqali Flametongue",
     subtitle = "Djaradin · Zaqali tribe",
@@ -8673,7 +8484,6 @@ NS.RegisterNamedMob(200066, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Flametongues are djaradin located at the Battlefield Ruins in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368984,
@@ -8721,7 +8531,7 @@ NS.RegisterNamedMob(200066, {
 -- === END: 200066 ===
 
 -- === ENTRY: 199866 ===
--- generated: 72a62a4342a2
+-- generated: e60d53ee3bda
 NS.RegisterNamedMob(199866, {
     name = "Zaqali Cragrunner",
     subtitle = "Djaradin · Zaqali tribe",
@@ -8738,7 +8548,6 @@ NS.RegisterNamedMob(199866, {
     summary = [=[
         Zaqali Cragrunners are djaradin who patrol Igira's Watch alongside Crackling Hounds in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -8767,7 +8576,7 @@ NS.RegisterNamedMob(199866, {
 -- === END: 199866 ===
 
 -- === ENTRY: 204274 ===
--- generated: 5f8f3b6beb9d
+-- generated: 70c082328b7d
 NS.RegisterNamedMob(204274, {
     name = "Zaqali Arbalist",
     subtitle = "Djaradin · Zaqali tribe",
@@ -8782,7 +8591,6 @@ NS.RegisterNamedMob(204274, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Arbalist are djaradin located at the Battlefield Ruins in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -8831,7 +8639,7 @@ NS.RegisterNamedMob(204274, {
 -- === END: 204274 ===
 
 -- === ENTRY: zaqali_berserker ===
--- generated: 598295702a74
+-- generated: 7ee86b8c87b7
 NS.RegisterNamedMob("zaqali_berserker", {
     name = "Zaqali Berserker",
     subtitle = "Djaradin · Zaqali tribe",
@@ -8846,7 +8654,6 @@ NS.RegisterNamedMob("zaqali_berserker", {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Berserkers are djaradin located at the Battlefield Ruins in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369241,
@@ -8900,7 +8707,7 @@ NS.RegisterNamedMob("zaqali_berserker", {
 -- === END: zaqali_berserker ===
 
 -- === ENTRY: 201117 ===
--- generated: 3599c76b16b4
+-- generated: 8cbbfde0d69b
 NS.RegisterNamedMob(201117, {
     name = "Zaqali Farseer",
     subtitle = "Djaradin · Zaqali tribe",
@@ -8915,7 +8722,6 @@ NS.RegisterNamedMob(201117, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Farseers are djaradin located at Igira's Watch in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399786,
@@ -8941,7 +8747,7 @@ NS.RegisterNamedMob(201117, {
 -- === END: 201117 ===
 
 -- === ENTRY: 199828 ===
--- generated: e1c1c83c7896
+-- generated: 526b9c305bae
 NS.RegisterNamedMob(199828, {
     name = "Zaqali Blazestalker",
     subtitle = "Djaradin · Zaqali tribe",
@@ -8958,7 +8764,6 @@ NS.RegisterNamedMob(199828, {
     summary = [=[
         Zaqali Blazestalkers are djaradin located in the Zaqali Caldera in Zaralek Cavern. They are accompanied by Smoldering Hounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400356,
@@ -8994,7 +8799,7 @@ NS.RegisterNamedMob(199828, {
 -- === END: 199828 ===
 
 -- === ENTRY: 201725 ===
--- generated: 6fe1691b377c
+-- generated: b077b96bd148
 NS.RegisterNamedMob(201725, {
     name = "Windbound Striker",
     subtitle = "Primalists",
@@ -9007,7 +8812,6 @@ NS.RegisterNamedMob(201725, {
         { "Status", "Killable" },
     },
     summary = [=[Windbound Strikers are tauren and jungle trolls located in the Crystal Fields in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400460,
@@ -9037,7 +8841,7 @@ NS.RegisterNamedMob(201725, {
 -- === END: 201725 ===
 
 -- === ENTRY: 200186 ===
--- generated: c50a02328c8a
+-- generated: 7a96d56f4bce
 NS.RegisterNamedMob(200186, {
     name = "Overseer Xymra",
     subtitle = "Black dragonspawn · Neltharion",
@@ -9054,7 +8858,6 @@ NS.RegisterNamedMob(200186, {
     summary = [=[
         Overseer Xymra is a black dragonspawn who is the leader of the poachers capturing the slitherdrakes at their roost in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404415,
@@ -9094,7 +8897,7 @@ NS.RegisterNamedMob(200186, {
 -- === END: 200186 ===
 
 -- === ENTRY: 200808 ===
--- generated: 84ab0b8e5392
+-- generated: e5ddd2f1c1af
 NS.RegisterNamedMob(200808, {
     name = "Volcanic Deepstrider",
     subtitle = "Deepstrider",
@@ -9109,7 +8912,6 @@ NS.RegisterNamedMob(200808, {
         { "Status", "Killable" },
     },
     summary = [=[Volcanic Deepstriders are deepstriders located in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400057,
@@ -9130,7 +8932,7 @@ NS.RegisterNamedMob(200808, {
 -- === END: 200808 ===
 
 -- === ENTRY: 202981 ===
--- generated: 180ea4c537c8
+-- generated: c1aa74ea958f
 NS.RegisterNamedMob(202981, {
     name = "High Summoner Wahuna",
     subtitle = "Tauren · Primalists",
@@ -9145,7 +8947,6 @@ NS.RegisterNamedMob(202981, {
         { "Status", "Killable" },
     },
     summary = [=[High Summoner Wahuna is a tauren located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404615,
@@ -9208,7 +9009,7 @@ NS.RegisterNamedMob(200999, {
 -- === END: 200999 ===
 
 -- === ENTRY: 202454 ===
--- generated: bd88a726176a
+-- generated: e34af15d0700
 NS.RegisterNamedMob(202454, {
     name = "Zaqali Doomsayer",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9223,7 +9024,6 @@ NS.RegisterNamedMob(202454, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Doomsayer is a djaradin located in Battlefield Ruins in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369193,
@@ -9254,7 +9054,7 @@ NS.RegisterNamedMob(202454, {
 -- === END: 202454 ===
 
 -- === ENTRY: 200321 ===
--- generated: 44ca8ac733a8
+-- generated: b8dfcc29f7ef
 NS.RegisterNamedMob(200321, {
     name = "Viridian Rager",
     subtitle = "Crystal elemental",
@@ -9268,7 +9068,6 @@ NS.RegisterNamedMob(200321, {
         { "Status", "Killable" },
     },
     summary = [=[Viridian Ragers are crystal elementals located in Viridian Throne in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388185,
@@ -9318,7 +9117,7 @@ NS.RegisterNamedMob(200320, {
 -- === END: 200320 ===
 
 -- === ENTRY: 202275 ===
--- generated: a0ab6e1fc9a0
+-- generated: 0ee1371cb7e5
 NS.RegisterNamedMob(202275, {
     name = "Zaqali Earthshaker",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9334,7 +9133,6 @@ NS.RegisterNamedMob(202275, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Earthshakers are djaradin located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 402787,
@@ -9357,7 +9155,7 @@ NS.RegisterNamedMob(202275, {
 -- === END: 202275 ===
 
 -- === ENTRY: 202675 ===
--- generated: 72bcd43447c6
+-- generated: a3d643c9581b
 NS.RegisterNamedMob(202675, {
     name = "Zaqali Spiritbreaker",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9373,7 +9171,6 @@ NS.RegisterNamedMob(202675, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Spiritbreakers are djaradin located in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400492,
@@ -9409,7 +9206,7 @@ NS.RegisterNamedMob(202675, {
 -- === END: 202675 ===
 
 -- === ENTRY: 203592 ===
--- generated: 8502ecd1c29b
+-- generated: 7627fe28b858
 NS.RegisterNamedMob(203592, {
     name = "General Zskorro",
     subtitle = "Black dragonspawn · Neltharion",
@@ -9426,7 +9223,6 @@ NS.RegisterNamedMob(203592, {
     summary = [=[
         General Zskorro is a rare black dragonspawn located in a buidling on the west side of Brimstone Garrison in Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -9488,7 +9284,7 @@ NS.RegisterNamedMob(203592, {
 -- === END: 203592 ===
 
 -- === ENTRY: 199971 ===
--- generated: caee5616cfd0
+-- generated: 6b58557a4085
 NS.RegisterNamedMob(199971, {
     name = "Zaqali Ritualist",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9503,7 +9299,6 @@ NS.RegisterNamedMob(199971, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Ritualists are djaradin located in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400279,
@@ -9528,7 +9323,7 @@ NS.RegisterNamedMob(199971, {
 -- === END: 199971 ===
 
 -- === ENTRY: 199826 ===
--- generated: b5876f022c19
+-- generated: bbb8a6935b21
 NS.RegisterNamedMob(199826, {
     name = "Zaqali Flamewalker",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9543,7 +9338,6 @@ NS.RegisterNamedMob(199826, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Flamewalkers are djaradin located in the Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400279,
@@ -9567,7 +9361,7 @@ NS.RegisterNamedMob(199826, {
 -- === END: 199826 ===
 
 -- === ENTRY: 199865 ===
--- generated: fa30f3f72bd4
+-- generated: 2bf2c6c0f95e
 NS.RegisterNamedMob(199865, {
     name = "Zaqali Infernoblade",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9582,7 +9376,6 @@ NS.RegisterNamedMob(199865, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Infernoblades are djaradin located at Igira's Watch in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -9604,7 +9397,7 @@ NS.RegisterNamedMob(199865, {
 -- === END: 199865 ===
 
 -- === ENTRY: 204826 ===
--- generated: 95cc7f6ea4d8
+-- generated: d0682585c4d5
 NS.RegisterNamedMob(204826, {
     name = "Zaqali Summoner",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9621,7 +9414,6 @@ NS.RegisterNamedMob(204826, {
     summary = [=[
         Zaqali Summoners are djaradin located in the Zaqali Caldera in Zaralek Cavern. They are attempting to summon the Fury of the Caldera.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400279,
@@ -9648,7 +9440,7 @@ NS.RegisterNamedMob(204826, {
 -- === END: 204826 ===
 
 -- === ENTRY: 200057 ===
--- generated: 8626c080a710
+-- generated: 294a61af0fc9
 NS.RegisterNamedMob(200057, {
     name = "Zaqali Ironfist",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9664,7 +9456,6 @@ NS.RegisterNamedMob(200057, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Ironfists are djaradin located at the Battlefield Ruins in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370104,
@@ -9708,7 +9499,7 @@ NS.RegisterNamedMob(200057, {
 -- === END: 200057 ===
 
 -- === ENTRY: 199827 ===
--- generated: d874e7e9907c
+-- generated: cf00ca722001
 NS.RegisterNamedMob(199827, {
     name = "Zaqali Heatbinder",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9724,7 +9515,6 @@ NS.RegisterNamedMob(199827, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Heatbinders are djaradin located in Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400283,
@@ -9761,7 +9551,7 @@ NS.RegisterNamedMob(199827, {
 -- === END: 199827 ===
 
 -- === ENTRY: 202803 ===
--- generated: 6ddfbcd92552
+-- generated: 5459b4079591
 NS.RegisterNamedMob(202803, {
     name = "Zaqali Shrineguard",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9776,7 +9566,6 @@ NS.RegisterNamedMob(202803, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Shrineguards are djaradin located in Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400492,
@@ -9824,7 +9613,7 @@ NS.RegisterNamedMob(202803, {
 -- === END: 202803 ===
 
 -- === ENTRY: 199972 ===
--- generated: 741dd6b1e04f
+-- generated: 449d17a0d608
 NS.RegisterNamedMob(199972, {
     name = "Zaqali Preserver",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9839,7 +9628,6 @@ NS.RegisterNamedMob(199972, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Preservers are djaradin located in Zaqali Caldera in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400296,
@@ -9862,7 +9650,7 @@ NS.RegisterNamedMob(199972, {
 -- === END: 199972 ===
 
 -- === ENTRY: 202924 ===
--- generated: 4bb7279cfed1
+-- generated: b1b353c94f7e
 NS.RegisterNamedMob(202924, {
     name = "Zaqali Quartermaster",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9877,7 +9665,6 @@ NS.RegisterNamedMob(202924, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Quartermaster is a djaradin located in Battlefield Ruins in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369193,
@@ -9908,7 +9695,7 @@ NS.RegisterNamedMob(202924, {
 -- === END: 202924 ===
 
 -- === ENTRY: 204738 ===
--- generated: d8d3342889a4
+-- generated: 5841cdcccf0a
 NS.RegisterNamedMob(204738, {
     name = "Zaqali Scaleseeker",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9923,7 +9710,6 @@ NS.RegisterNamedMob(204738, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Scaleseekers are djaradin located in Igira's Watch in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -9937,7 +9723,7 @@ NS.RegisterNamedMob(204738, {
 -- === END: 204738 ===
 
 -- === ENTRY: 202934 ===
--- generated: a7dabc579813
+-- generated: 9e8a0045d067
 NS.RegisterNamedMob(202934, {
     name = "Zaqali Forge Virtuoso",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9952,7 +9738,6 @@ NS.RegisterNamedMob(202934, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Forge Virtuoso are djaradin located in Elders' Gift in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370104,
@@ -9983,7 +9768,7 @@ NS.RegisterNamedMob(202934, {
 -- === END: 202934 ===
 
 -- === ENTRY: 202276 ===
--- generated: 3acc5e12776c
+-- generated: c483d9b69f87
 NS.RegisterNamedMob(202276, {
     name = "Zaqali Magma Sculpter",
     subtitle = "Djaradin · Zaqali tribe",
@@ -9998,7 +9783,6 @@ NS.RegisterNamedMob(202276, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Magma Sculpters are djaradin located in Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395756,

@@ -25,7 +25,7 @@ NS.RegisterNamedMob(102169, {
 -- === END: 102169 ===
 
 -- === ENTRY: 108695 ===
--- generated: 3c26b3429227
+-- generated: 876c1f501f20
 NS.RegisterNamedMob(108695, {
     name = "Czaadym",
     subtitle = "Felhound · Burning Legion",
@@ -40,7 +40,6 @@ NS.RegisterNamedMob(108695, {
         { "Status", "Killable" },
     },
     summary = [=[Czaadym is a felhound located in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217246,
@@ -54,7 +53,7 @@ NS.RegisterNamedMob(108695, {
 -- === END: 108695 ===
 
 -- === ENTRY: 112738 ===
--- generated: a51d13a8ee6e
+-- generated: 4016b38b39e5
 NS.RegisterNamedMob(112738, {
     name = "Acolyte of Sael'orn",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -69,7 +68,6 @@ NS.RegisterNamedMob(112738, {
         { "Status", "Killable" },
     },
     summary = [=[Acolytes of Sael'orn are man'ari eredar located in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224453,
@@ -104,7 +102,7 @@ NS.RegisterNamedMob(112738, {
 -- === END: 112738 ===
 
 -- === ENTRY: 112732 ===
--- generated: c3086037858c
+-- generated: cb1ba0293019
 NS.RegisterNamedMob(112732, {
     name = "Brood of Sael'orn",
     subtitle = "Aranasi spiderling · Burning Legion",
@@ -119,7 +117,6 @@ NS.RegisterNamedMob(112732, {
         { "Status", "Killable" },
     },
     summary = [=[The Brood of Sael'orn are aranasi spiderlings located in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202708,
@@ -167,7 +164,7 @@ NS.RegisterNamedMob(108704, {
 -- === END: 108704 ===
 
 -- === ENTRY: 102400 ===
--- generated: da79b8efc771
+-- generated: 93108909a27c
 NS.RegisterNamedMob(102400, {
     name = "Eredar Shadow Mender",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -182,7 +179,6 @@ NS.RegisterNamedMob(102400, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Shadow Menders are man'ari eredar located in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202708,
@@ -224,7 +220,7 @@ NS.RegisterNamedMob(102400, {
 -- === END: 102400 ===
 
 -- === ENTRY: 102246 ===
--- generated: 8ad01b1f1668
+-- generated: 73adee9bde2a
 NS.RegisterNamedMob(102246, {
     name = "Anub'esset",
     subtitle = "Crypt lord · Scourge",
@@ -239,7 +235,6 @@ NS.RegisterNamedMob(102246, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'esset is a nerubian crypt lord boss in Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mandible Strike",
@@ -376,7 +371,7 @@ NS.RegisterNamedMob(102273, {
 -- === END: 102273 ===
 
 -- === ENTRY: 102540 ===
--- generated: 1a0e16811d76
+-- generated: 76fba45205d4
 NS.RegisterNamedMob(102540, {
     name = "Blistering Beetle",
     subtitle = "Beetle",
@@ -392,7 +387,6 @@ NS.RegisterNamedMob(102540, {
     summary = [=[
         Blistering Beetles are beetles summoned by Anub'esset in the Assault on Violet Hold on Heroic and Mythic difficulties.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202487,
@@ -413,7 +407,7 @@ NS.RegisterNamedMob(102540, {
 -- === END: 102540 ===
 
 -- === ENTRY: 102158 ===
--- generated: a66f88ca1b93
+-- generated: 5346a902e867
 NS.RegisterNamedMob(102158, {
     name = "Congealed Goo",
     subtitle = "Ooze",
@@ -427,7 +421,6 @@ NS.RegisterNamedMob(102158, {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Goos are oozes summoned by Festerface in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201476,
@@ -450,7 +443,7 @@ NS.RegisterNamedMob(102158, {
 -- === END: 102158 ===
 
 -- === ENTRY: 102941 ===
--- generated: bd5e0e744734
+-- generated: 201439185392
 NS.RegisterNamedMob(102941, {
     name = "Congealed Blood (Violet Hold)",
     subtitle = "Ooze",
@@ -466,7 +459,6 @@ NS.RegisterNamedMob(102941, {
     summary = [=[
         Congealed Bloods are oozes summoned by Blood-Princess Thal'ena in the Assault on Violet Hold on Heroic and Mythic difficulties.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203462,
@@ -482,7 +474,7 @@ NS.RegisterNamedMob(102941, {
 -- === END: 102941 ===
 
 -- === ENTRY: 102270 ===
--- generated: e8f265b149f2
+-- generated: 4c36304e6360
 NS.RegisterNamedMob(102270, {
     name = "Eredar Invader",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -498,7 +490,6 @@ NS.RegisterNamedMob(102270, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Invaders are man'ari eredar who spawn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205513,
@@ -512,7 +503,7 @@ NS.RegisterNamedMob(102270, {
 -- === END: 102270 ===
 
 -- === ENTRY: 102377 ===
--- generated: f039b138f78a
+-- generated: 2a7dd51da63a
 NS.RegisterNamedMob(102377, {
     name = "Fel Inciter",
     subtitle = "Fel orc · Burning Legion, Shadow Council",
@@ -527,7 +518,6 @@ NS.RegisterNamedMob(102377, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Inciters are fel orcs who spawn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205118,
@@ -541,7 +531,7 @@ NS.RegisterNamedMob(102377, {
 -- === END: 102377 ===
 
 -- === ENTRY: 101994 ===
--- generated: 5358d6288d6c
+-- generated: 09f10fcfae2c
 NS.RegisterNamedMob(101994, {
     name = "Faceless Tendril (Violet Hold)",
     subtitle = "Tentacle",
@@ -555,7 +545,6 @@ NS.RegisterNamedMob(101994, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Tendrils are tentacles summoned by Mindflayer Kaahrj in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201172,
@@ -571,7 +560,7 @@ NS.RegisterNamedMob(101994, {
 -- === END: 101994 ===
 
 -- === ENTRY: 102373 ===
--- generated: f6a4fb3fb726
+-- generated: 3d12b34abe06
 NS.RegisterNamedMob(102373, {
     name = "Corrosive Felhound",
     subtitle = "Felhound · Burning Legion",
@@ -586,7 +575,6 @@ NS.RegisterNamedMob(102373, {
         { "Status", "Killable" },
     },
     summary = [=[Corrosive Felhounds are felhounds that spawn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205113,
@@ -600,7 +588,7 @@ NS.RegisterNamedMob(102373, {
 -- === END: 102373 ===
 
 -- === ENTRY: 102372 ===
--- generated: 4c27bbc5b6fa
+-- generated: 9fbf8941e56c
 NS.RegisterNamedMob(102372, {
     name = "Felhound Mage Slayer",
     subtitle = "Felhound · Burning Legion",
@@ -615,7 +603,6 @@ NS.RegisterNamedMob(102372, {
         { "Status", "Killable" },
     },
     summary = [=[Felhound Mage Slayers are felhounds that spawn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205111,
@@ -636,7 +623,7 @@ NS.RegisterNamedMob(102372, {
 -- === END: 102372 ===
 
 -- === ENTRY: 112742 ===
--- generated: a5a4b59a732e
+-- generated: 5e5e7d853f34
 NS.RegisterNamedMob(112742, {
     name = "Broodling",
     subtitle = "Aranasi spiderling · Burning Legion",
@@ -651,7 +638,6 @@ NS.RegisterNamedMob(112742, {
         { "Status", "Killable" },
     },
     summary = [=[Broodlings are aranasi spiderlings summoned by Broods of Sael'orn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224447,
@@ -665,7 +651,7 @@ NS.RegisterNamedMob(112742, {
 -- === END: 112742 ===
 
 -- === ENTRY: 108862 ===
--- generated: fddcd271fcc2
+-- generated: 3065d78086d0
 NS.RegisterNamedMob(108862, {
     name = "Shivermaw",
     subtitle = "Frost wyrm",
@@ -679,7 +665,6 @@ NS.RegisterNamedMob(108862, {
         { "Status", "Killable" },
     },
     summary = [=[Shivermaw is a frost wyrm boss in Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Breath",
@@ -789,7 +774,7 @@ NS.RegisterNamedMob(108694, {
 -- === END: 108694 ===
 
 -- === ENTRY: 108865 ===
--- generated: 65a736286767
+-- generated: 1bec31c4264e
 NS.RegisterNamedMob(108865, {
     name = "Festerface",
     subtitle = "Mutated abomination · Scourge",
@@ -807,7 +792,6 @@ NS.RegisterNamedMob(108865, {
     summary = [=[
         Festerface is a mutated abomination boss in Assault on Violet Hold. He is one of Professor Putricide's creations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Congealing Vomit",
@@ -917,7 +901,7 @@ NS.RegisterNamedMob(108865, {
 -- === END: 108865 ===
 
 -- === ENTRY: 102434 ===
--- generated: 082bca7536da
+-- generated: 7d2d816c7951
 NS.RegisterNamedMob(102434, {
     name = "Phase Spider (Violet Hold)",
     subtitle = "Aranasi spiderling · Burning Legion",
@@ -932,7 +916,6 @@ NS.RegisterNamedMob(102434, {
         { "Status", "Killable" },
     },
     summary = [=[Phase Spiders are aranasi spiderlings summoned by Sael'orn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202306,
@@ -948,7 +931,7 @@ NS.RegisterNamedMob(102434, {
 -- === END: 102434 ===
 
 -- === ENTRY: 102282 ===
--- generated: 73df799475c1
+-- generated: 163ee182879e
 NS.RegisterNamedMob(102282, {
     name = "Lord Malgath",
     subtitle = "Fel orc · Shadow Council",
@@ -966,7 +949,6 @@ NS.RegisterNamedMob(102282, {
     summary = [=[
         Lord Malgath is a fel orc encountered in the Assault on Violet Hold. During the first two stages of the dungeon, he periodically appears—floating above the ground and protected by a fel barrier—to open portals for Burning Legion forces. At the end of the first two stages, he opens a random prison cell containing one of the dungeon's bosses while also introducing the boss with a short description. At the end of the third stage, he lands in the center of the hold to personally attack the players. Upon his death, the final boss of the instance—either Fel Lord Betrug or Sael'orn—spawns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202312,
@@ -1033,7 +1015,7 @@ NS.RegisterNamedMob(102282, {
 -- === END: 102282 ===
 
 -- === ENTRY: 102387 ===
--- generated: 1e4933416203
+-- generated: a2eaec58742a
 NS.RegisterNamedMob(102387, {
     name = "Sael'orn",
     subtitle = "Aranasi · Burning Legion",
@@ -1048,7 +1030,6 @@ NS.RegisterNamedMob(102387, {
         { "Status", "Killable" },
     },
     summary = [=[Sael'orn is an aranasi and one of the possible end bosses of the Assault on Violet Hold dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Venom Spray",
@@ -1213,7 +1194,7 @@ NS.RegisterNamedMob("lyndras", {
 -- === END: lyndras ===
 
 -- === ENTRY: 102787 ===
--- generated: 2d07eadf4eab
+-- generated: eb4c54d8b810
 NS.RegisterNamedMob(102787, {
     name = "Siphoning Rift",
     subtitle = "Named Creature",
@@ -1224,7 +1205,6 @@ NS.RegisterNamedMob(102787, {
         { "Location", "Violet Hold" },
     },
     summary = [=[Siphoning Rifts are rifts located in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211666,
@@ -1242,7 +1222,7 @@ NS.RegisterNamedMob(102787, {
 -- === END: 102787 ===
 
 -- === ENTRY: 102337 ===
--- generated: 0aede8a11cbd
+-- generated: f2358ae44629
 NS.RegisterNamedMob(102337, {
     name = "Portal Guardian (Legion)",
     subtitle = "Burning Legion",
@@ -1256,7 +1236,6 @@ NS.RegisterNamedMob(102337, {
         { "Status", "Killable" },
     },
     summary = [=[Portal Guardians are inquisitors and jailers located in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eyebomb",
@@ -1298,7 +1277,7 @@ NS.RegisterNamedMob(102337, {
 -- === END: 102337 ===
 
 -- === ENTRY: 102336 ===
--- generated: 45e377e1ce21
+-- generated: 0f5064f14650
 NS.RegisterNamedMob(102336, {
     name = "Portal Keeper (Legion)",
     subtitle = "Burning Legion",
@@ -1312,7 +1291,6 @@ NS.RegisterNamedMob(102336, {
         { "Status", "Killable" },
     },
     summary = [=[Portal Keepers are dreadlords and felguard located in Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carrion Swarm",
@@ -1368,7 +1346,7 @@ NS.RegisterNamedMob(102336, {
 -- === END: 102336 ===
 
 -- === ENTRY: 102395 ===
--- generated: dc03c15af325
+-- generated: 2473ea7c0646
 NS.RegisterNamedMob(102395, {
     name = "Infiltrator Assassin",
     subtitle = "Orc · Shadow Council",
@@ -1383,7 +1361,6 @@ NS.RegisterNamedMob(102395, {
         { "Status", "Killable" },
     },
     summary = [=[Infiltrator Assassins are orcs located in Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205093,
@@ -1418,7 +1395,7 @@ NS.RegisterNamedMob(102395, {
 -- === END: 102395 ===
 
 -- === ENTRY: 102616 ===
--- generated: e40058bff1cd
+-- generated: 5415141a718d
 NS.RegisterNamedMob(102616, {
     name = "Millificent Manastorm",
     subtitle = "Gnome",
@@ -1435,7 +1412,6 @@ NS.RegisterNamedMob(102616, {
     summary = [=[
         Millificent Manastorm is a gnomish engineer boss in Assault on Violet Hold. She is the wife of Millhouse Manastorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Delta Finger Laser X-treme",
@@ -1609,7 +1585,7 @@ NS.RegisterNamedMob(102380, {
 -- === END: 102380 ===
 
 -- === ENTRY: 103561 ===
--- generated: 1776d7c6d010
+-- generated: 89ba9484dae7
 NS.RegisterNamedMob(103561, {
     name = "Shadow Beast",
     subtitle = "Haunt",
@@ -1623,7 +1599,6 @@ NS.RegisterNamedMob(103561, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Beasts are haunts located in the Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Seeping Shadows",
@@ -1636,7 +1611,7 @@ NS.RegisterNamedMob(103561, {
 -- === END: 103561 ===
 
 -- === ENTRY: 102271 ===
--- generated: a30984b8f6a5
+-- generated: 8841dd8ef0d9
 NS.RegisterNamedMob(102271, {
     name = "Spitting Scarab (Violet Hold)",
     subtitle = "Beetle",
@@ -1650,7 +1625,6 @@ NS.RegisterNamedMob(102271, {
         { "Status", "Killable" },
     },
     summary = [=[Spitting Scarabs are beetles summoned by Anub'esset in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202304,
@@ -1671,7 +1645,7 @@ NS.RegisterNamedMob(102271, {
 -- === END: 102271 ===
 
 -- === ENTRY: 102139 ===
--- generated: 5f4d1abdffaa
+-- generated: d0510cf31ac3
 NS.RegisterNamedMob(102139, {
     name = "Reinforced Thorium Rocket Chicken",
     subtitle = "Mechanical chicken",
@@ -1687,7 +1661,6 @@ NS.RegisterNamedMob(102139, {
     summary = [=[
         Reinforced Thorium Rocket Chickens are mechanical chickens summoned by Millificent Manastorm in the Assault on Violet Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201369,
@@ -1715,7 +1688,7 @@ NS.RegisterNamedMob(102139, {
 -- === END: 102139 ===
 
 -- === ENTRY: 112739 ===
--- generated: 77c5098defcf
+-- generated: d84f8db47470
 NS.RegisterNamedMob(112739, {
     name = "Shadowy Overfiend",
     subtitle = "Overfiend · Burning Legion",
@@ -1730,7 +1703,6 @@ NS.RegisterNamedMob(112739, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowy Overfiends are overfiends that spawn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224613,
@@ -1758,7 +1730,7 @@ NS.RegisterNamedMob(112739, {
 -- === END: 112739 ===
 
 -- === ENTRY: 102269 ===
--- generated: 70076f76b1ce
+-- generated: 8af5e4bd5a98
 NS.RegisterNamedMob(102269, {
     name = "Felstalker Ravener",
     subtitle = "Felstalker · Burning Legion",
@@ -1774,7 +1746,6 @@ NS.RegisterNamedMob(102269, {
         { "Status", "Killable" },
     },
     summary = [=[Felstalker Raveners are felstalkers that spawn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58469,
@@ -1795,7 +1766,7 @@ NS.RegisterNamedMob(102269, {
 -- === END: 102269 ===
 
 -- === ENTRY: taldath_the_destroyer ===
--- generated: 3c84e7cd676b
+-- generated: bc2032f58e32
 NS.RegisterNamedMob("taldath_the_destroyer", {
     name = "Taldath the Destroyer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1812,7 +1783,6 @@ NS.RegisterNamedMob("taldath_the_destroyer", {
     summary = [=[
         Taldath the Destroyer is a man'ari eredar who had been imprisoned within the Violet Hold in Dalaran, only appearing during the quest By Any Means. He was confronted by the demon hunter who later went on to become the Slayer along with Altruis the Sufferer/Kayn Sunfury, when seeking information of Varedis Felsoul's whereabouts in order to find and claim the Twinblades of the Deceiver. Eventually, the demon spilled out the information about Varedis residing in Felsoul Hold with the artifact, but Altruis/Kayn told the demon hunter to finish him off before they left.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202583,
@@ -1840,7 +1810,7 @@ NS.RegisterNamedMob("taldath_the_destroyer", {
 -- === END: taldath_the_destroyer ===
 
 -- === ENTRY: 102431 ===
--- generated: 6e52565c618a
+-- generated: 13d44a51005c
 NS.RegisterNamedMob(102431, {
     name = "Blood-Princess Thal'ena",
     subtitle = "San'layn, Scourge",
@@ -1856,7 +1826,6 @@ NS.RegisterNamedMob(102431, {
     summary = [=[
         Blood-Princess Thal'ena is a Darkfallen of the San'layn and a boss in Assault on Violet Hold. She is the daughter of Blood-Queen Lana'thel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Vampyr's Kiss",
@@ -1968,7 +1937,7 @@ NS.RegisterNamedMob(102431, {
 -- === END: 102431 ===
 
 -- === ENTRY: 102103 ===
--- generated: 01e4dda761ef
+-- generated: 8e20326c20cb
 NS.RegisterNamedMob(102103, {
     name = "Thorium Rocket Chicken",
     subtitle = "Mechanical chicken",
@@ -1984,7 +1953,6 @@ NS.RegisterNamedMob(102103, {
     summary = [=[
         Thorium Rocket Chickens are mechanical chickens summoned by Millificent Manastorm in the Assault on Violet Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201369,
@@ -2007,7 +1975,7 @@ NS.RegisterNamedMob(102103, {
 -- === END: 102103 ===
 
 -- === ENTRY: 102397 ===
--- generated: 6a8f3c85c94f
+-- generated: 10d074efcdd8
 NS.RegisterNamedMob(102397, {
     name = "Wrathlord Bulwark",
     subtitle = "Wrathguard · Burning Legion",
@@ -2022,7 +1990,6 @@ NS.RegisterNamedMob(102397, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathlord Bulwarks are wrathguard that spawn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205081,
@@ -2071,7 +2038,7 @@ NS.RegisterNamedMob(102376, {
 -- === END: 102376 ===
 
 -- === ENTRY: 112741 ===
--- generated: 6f2e62b5070c
+-- generated: fa4ae890b6e5
 NS.RegisterNamedMob(112741, {
     name = "Wrathguard Decimator",
     subtitle = "Wrathguard · Burning Legion",
@@ -2086,7 +2053,6 @@ NS.RegisterNamedMob(112741, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Decimators are wrathguard that spawn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224603,
@@ -2119,7 +2085,7 @@ NS.RegisterNamedMob(112741, {
 -- === END: 112741 ===
 
 -- === ENTRY: 112733 ===
--- generated: f670ebf6eeb9
+-- generated: c0ab7675b774
 NS.RegisterNamedMob(112733, {
     name = "Venomhide Shadowspinner",
     subtitle = "Aranasi · Burning Legion",
@@ -2134,7 +2100,6 @@ NS.RegisterNamedMob(112733, {
         { "Status", "Killable" },
     },
     summary = [=[Venomhide Shadowspinners are aranasi that spawn in the Assault on Violet Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224465,

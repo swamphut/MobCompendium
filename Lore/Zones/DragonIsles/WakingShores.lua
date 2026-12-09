@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 187111 ===
--- generated: 28c949ca7729
+-- generated: ca4d49d87d82
 NS.RegisterNamedMob(187111, {
     name = "Ancient Hornswog",
     subtitle = "Hornswog",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(187111, {
         { "Status", "Killable" },
     },
     summary = [=[The Ancient Hornswog is a hornswog found in a cave at the Wild Coast in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -63,7 +62,7 @@ NS.RegisterNamedMob(187111, {
 -- === END: 187111 ===
 
 -- === ENTRY: 193132 ===
--- generated: 2753bda15882
+-- generated: 6e3a093b3db2
 NS.RegisterNamedMob(193132, {
     name = "Amethyzar the Glittering",
     subtitle = "Earth elemental",
@@ -77,7 +76,6 @@ NS.RegisterNamedMob(193132, {
         { "Status", "Killable" },
     },
     summary = [=[Amethyzar the Glittering is an earth elemental located in a cave in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384065,
@@ -130,7 +128,7 @@ NS.RegisterNamedMob(193132, {
 -- === END: 193132 ===
 
 -- === ENTRY: apex_proto_dragon ===
--- generated: e183d8c48f7b
+-- generated: cb6c6a15e8d9
 NS.RegisterNamedMob("apex_proto_dragon", {
     name = "Apex Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -146,7 +144,6 @@ NS.RegisterNamedMob("apex_proto_dragon", {
     summary = [=[
         Apex Proto-Dragons are proto-dragons located in the Wild Preserve in the Waking Shores. They can be found sleeping on perches, feeding on dead threshadons, or flying around the area, and individuals may cycle between these behaviors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -173,7 +170,7 @@ NS.RegisterNamedMob("apex_proto_dragon", {
 -- === END: apex_proto_dragon ===
 
 -- === ENTRY: 192126 ===
--- generated: 00d8aaeb6b37
+-- generated: 96e433dd6f17
 NS.RegisterNamedMob(192126, {
     name = "Ancient Hydra (Waking Shores)",
     subtitle = "Hydra",
@@ -187,7 +184,6 @@ NS.RegisterNamedMob(192126, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Hydras are hydras located along the south-eastern shores of the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388696,
@@ -210,7 +206,7 @@ NS.RegisterNamedMob(192126, {
 -- === END: 192126 ===
 
 -- === ENTRY: 189811 ===
--- generated: 05e32fccb574
+-- generated: 8fa8a89da9ff
 NS.RegisterNamedMob(189811, {
     name = "Agitated Keystone",
     subtitle = "Earth elemental",
@@ -224,7 +220,6 @@ NS.RegisterNamedMob(189811, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Keystones are earth elementals located at the Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381570,
@@ -238,7 +233,7 @@ NS.RegisterNamedMob(189811, {
 -- === END: 189811 ===
 
 -- === ENTRY: 189875 ===
--- generated: 7dc61864372f
+-- generated: 377b58ce7569
 NS.RegisterNamedMob(189875, {
     name = "Animated Cindershards",
     subtitle = "Earth elemental",
@@ -252,7 +247,6 @@ NS.RegisterNamedMob(189875, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Cindershards are earth elementals located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -270,7 +264,7 @@ NS.RegisterNamedMob(189875, {
 -- === END: 189875 ===
 
 -- === ENTRY: 187617 ===
--- generated: 453b1e213367
+-- generated: 5ca30df1e023
 NS.RegisterNamedMob(187617, {
     name = "Acequian",
     subtitle = "Water elemental",
@@ -285,7 +279,6 @@ NS.RegisterNamedMob(187617, {
         { "Status", "Killable" },
     },
     summary = [=[Acequian is a water elemental located in a cave east of the Life Vault Ruins in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394530,
@@ -320,7 +313,7 @@ NS.RegisterNamedMob(187617, {
 -- === END: 187617 ===
 
 -- === ENTRY: ancient_proto_dragon ===
--- generated: f37300980f90
+-- generated: 8134cdff6430
 NS.RegisterNamedMob("ancient_proto_dragon", {
     name = "Ancient Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -336,7 +329,6 @@ NS.RegisterNamedMob("ancient_proto_dragon", {
     summary = [=[
         Ancient Proto-Dragons are proto-dragons located in the Waking Shores. One is also found at the Steelcliff Passage in Thaldraszus during Cataloging Thaldraszus (Algeth'era Court).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396423,
@@ -375,7 +367,7 @@ NS.RegisterNamedMob("ancient_proto_dragon", {
 -- === END: ancient_proto_dragon ===
 
 -- === ENTRY: 191304 ===
--- generated: 90f4b4621635
+-- generated: 18fbdd0f0fa7
 NS.RegisterNamedMob(191304, {
     name = "Aizir the Inflamed",
     subtitle = "Black drakonid · Worldbreakers",
@@ -393,7 +385,6 @@ NS.RegisterNamedMob(191304, {
     summary = [=[
         Aizir the Inflamed is a black drakonid located at the Slagmire in the Waking Shores. He can be seen carrying a bomb.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393886,
@@ -422,7 +413,7 @@ NS.RegisterNamedMob(191304, {
 -- === END: 191304 ===
 
 -- === ENTRY: 190694 ===
--- generated: 979723daded9
+-- generated: 8b6a28cb4dd8
 NS.RegisterNamedMob(190694, {
     name = "Angered Steam",
     subtitle = "Steam elemental",
@@ -436,7 +427,6 @@ NS.RegisterNamedMob(190694, {
         { "Status", "Killable" },
     },
     summary = [=[Angered Steams are steam elementals located at the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381438,
@@ -450,7 +440,7 @@ NS.RegisterNamedMob(190694, {
 -- === END: 190694 ===
 
 -- === ENTRY: 197582 ===
--- generated: a78c84999da9
+-- generated: 3f10eef0a8db
 NS.RegisterNamedMob(197582, {
     name = "Adventurous Argali",
     subtitle = "Argali",
@@ -466,7 +456,6 @@ NS.RegisterNamedMob(197582, {
     summary = [=[
         Adventurous Argali are argali that can be found on the cliffs just below the Skytop Observatory as well as around the Obsidian Observatory in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -480,7 +469,7 @@ NS.RegisterNamedMob(197582, {
 -- === END: 197582 ===
 
 -- === ENTRY: 187945 ===
--- generated: 80036c0030c8
+-- generated: 0f3d9a78f6ae
 NS.RegisterNamedMob(187945, {
     name = "Anhydros the Tidetaker",
     subtitle = "Bound water elemental",
@@ -496,7 +485,6 @@ NS.RegisterNamedMob(187945, {
     summary = [=[
         Anhydros the Tidetaker is a bound water elemental located in a pool on a cliff southwest of Scalecracker Keep in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393115,
@@ -564,7 +552,7 @@ NS.RegisterNamedMob(188334, {
 -- === END: 188334 ===
 
 -- === ENTRY: 186859 ===
--- generated: 22f82739970c
+-- generated: d6843fff75f0
 NS.RegisterNamedMob(186859, {
     name = "Worldcarver A'tir",
     subtitle = "Lava worm",
@@ -578,7 +566,6 @@ NS.RegisterNamedMob(186859, {
         { "Status", "Killable" },
     },
     summary = [=[Worldcarver A'tir is a lava worm located in Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359996,
@@ -618,7 +605,7 @@ NS.RegisterNamedMob(186859, {
 -- === END: 186859 ===
 
 -- === ENTRY: 187949 ===
--- generated: a2a13a4641f9
+-- generated: d1f2fb089bb0
 NS.RegisterNamedMob(187949, {
     name = "Ancient Dreadsquall",
     subtitle = "Dread raven · Qalashi tribe",
@@ -636,7 +623,6 @@ NS.RegisterNamedMob(187949, {
     summary = [=[
         Ancient Dreadsqualls are dread ravens that can be seen flying above Scalecracker Keep in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369942,
@@ -655,7 +641,7 @@ NS.RegisterNamedMob(187949, {
 -- === END: 187949 ===
 
 -- === ENTRY: 208141 ===
--- generated: 7a06c7de47f5
+-- generated: 4135975c892d
 NS.RegisterNamedMob(208141, {
     name = "Agitated Dreadsquall",
     subtitle = "Dread raven",
@@ -671,7 +657,6 @@ NS.RegisterNamedMob(208141, {
     summary = [=[
         Agitated Dreadsqualls are dread ravens that spawn when Dreadsquall Nests are searched at the Concord Observatory in the Waking Shores during A Window into the Future.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388374,
@@ -721,7 +706,7 @@ NS.RegisterNamedMob(193994, {
 -- === END: 193994 ===
 
 -- === ENTRY: 191697 ===
--- generated: 8517c7205280
+-- generated: 456d1a8b1ee0
 NS.RegisterNamedMob(191697, {
     name = "Ancient Basilisk",
     subtitle = "Basilisk",
@@ -735,7 +720,6 @@ NS.RegisterNamedMob(191697, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Basilisks are basilisks found at various locations in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374719,
@@ -758,7 +742,7 @@ NS.RegisterNamedMob(191697, {
 -- === END: 191697 ===
 
 -- === ENTRY: 190719 ===
--- generated: 5187852a1115
+-- generated: 1a3266cb61f9
 NS.RegisterNamedMob(190719, {
     name = "Primalist Arlin",
     subtitle = "Draenei · Primalists",
@@ -773,7 +757,6 @@ NS.RegisterNamedMob(190719, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Arlin is a draenei located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391821,
@@ -803,7 +786,7 @@ NS.RegisterNamedMob(190719, {
 -- === END: 190719 ===
 
 -- === ENTRY: 186622 ===
--- generated: c9b0cf8cc2a7
+-- generated: 01e05f2448b0
 NS.RegisterNamedMob(186622, {
     name = "Basalt Shell",
     subtitle = "Magma snail",
@@ -818,7 +801,6 @@ NS.RegisterNamedMob(186622, {
         { "Status", "Killable" },
     },
     summary = [=[Basalt Shells are magma snails located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377512,
@@ -855,7 +837,7 @@ NS.RegisterNamedMob(191554, {
 -- === END: 191554 ===
 
 -- === ENTRY: 192274 ===
--- generated: 583a47b83e3d
+-- generated: 8ea698b70f12
 NS.RegisterNamedMob(192274, {
     name = "Baron Ashflow",
     subtitle = "Fire elemental",
@@ -871,7 +853,6 @@ NS.RegisterNamedMob(192274, {
     summary = [=[
         Baron Ashflow is a fire elemental located in the mountains in the eastern part of Wingrest Embassy in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394645,
@@ -983,7 +964,7 @@ NS.RegisterNamedMob(190528, {
 -- === END: 190528 ===
 
 -- === ENTRY: 193135 ===
--- generated: b2121919b7a9
+-- generated: e669080bde5b
 NS.RegisterNamedMob(193135, {
     name = "Azra's Prized Peony",
     subtitle = "Lasher",
@@ -997,7 +978,6 @@ NS.RegisterNamedMob(193135, {
         { "Status", "Killable" },
     },
     summary = [=[Azra's Prized Peony is a lasher located in the Ruby Life Pools in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394798,
@@ -1036,7 +1016,7 @@ NS.RegisterNamedMob(193135, {
 -- === END: 193135 ===
 
 -- === ENTRY: 196772 ===
--- generated: 5ff8fa00c3d5
+-- generated: 87d3512ab472
 NS.RegisterNamedMob(196772, {
     name = "Battleseared Magmatusk",
     subtitle = "Magmammoth",
@@ -1050,7 +1030,6 @@ NS.RegisterNamedMob(196772, {
         { "Status", "Killable" },
     },
     summary = [=[Battleseared Magmatusks are magmammoths located at Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370054,
@@ -1078,7 +1057,7 @@ NS.RegisterNamedMob(196772, {
 -- === END: 196772 ===
 
 -- === ENTRY: 193177 ===
--- generated: dd7a552e9b61
+-- generated: 3a8d638211f3
 NS.RegisterNamedMob(193177, {
     name = "Beakers",
     subtitle = "Hornstrider",
@@ -1092,7 +1071,6 @@ NS.RegisterNamedMob(193177, {
         { "Status", "Killable" },
     },
     summary = [=[Beakers is a hornstrider located in Apex Canopy in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396675,
@@ -1120,7 +1098,7 @@ NS.RegisterNamedMob(193177, {
 -- === END: 193177 ===
 
 -- === ENTRY: 192457 ===
--- generated: cfbfcd33b9c2
+-- generated: 9275579e25b8
 NS.RegisterNamedMob(192457, {
     name = "Augmented Flood",
     subtitle = "Water elemental",
@@ -1134,7 +1112,6 @@ NS.RegisterNamedMob(192457, {
         { "Status", "Killable" },
     },
     summary = [=[Augmented Floods are water elementals found at the Overflowing Spring in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396075,
@@ -1159,7 +1136,7 @@ NS.RegisterNamedMob(192457, {
 -- === END: 192457 ===
 
 -- === ENTRY: 195243 ===
--- generated: 84b4b20827b7
+-- generated: 237a6e600114
 NS.RegisterNamedMob(195243, {
     name = "Awakened Crag",
     subtitle = "Earth elemental",
@@ -1175,7 +1152,6 @@ NS.RegisterNamedMob(195243, {
     summary = [=[
         Awakened Crags are earth elementals summoned by Basrikron at the Flashfrost Enclave in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385652,
@@ -1209,7 +1185,7 @@ NS.RegisterNamedMob(192153, {
 -- === END: 192153 ===
 
 -- === ENTRY: 186628 ===
--- generated: a5f310134d44
+-- generated: 9aa233c02dbb
 NS.RegisterNamedMob(186628, {
     name = "Bound Pebbles",
     subtitle = "Earth elemental",
@@ -1223,7 +1199,6 @@ NS.RegisterNamedMob(186628, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Pebbles are earth elementals located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -1241,7 +1216,7 @@ NS.RegisterNamedMob(186628, {
 -- === END: 186628 ===
 
 -- === ENTRY: 186783 ===
--- generated: 608d56cb477e
+-- generated: f9fc088a7f20
 NS.RegisterNamedMob(186783, {
     name = "Cauldronbearer Blakor",
     subtitle = "Djaradin",
@@ -1255,7 +1230,6 @@ NS.RegisterNamedMob(186783, {
         { "Status", "Killable" },
     },
     summary = [=[Cauldronbearer Blakor is a djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368980,
@@ -1279,7 +1253,7 @@ NS.RegisterNamedMob(186783, {
 -- === END: 186783 ===
 
 -- === ENTRY: 186627 ===
--- generated: b5be8a73da51
+-- generated: 4a6a4ded2e11
 NS.RegisterNamedMob(186627, {
     name = "Bound Inferno (Waking Shores)",
     subtitle = "Fire elemental",
@@ -1293,7 +1267,6 @@ NS.RegisterNamedMob(186627, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Infernos are fire elementals located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390987,
@@ -1319,7 +1292,7 @@ NS.RegisterNamedMob(186627, {
 -- === END: 186627 ===
 
 -- === ENTRY: 197086 ===
--- generated: eb9a544773a1
+-- generated: 40c516332f70
 NS.RegisterNamedMob(197086, {
     name = "Berserk Proto-Drake",
     subtitle = "Proto-dragon",
@@ -1335,7 +1308,6 @@ NS.RegisterNamedMob(197086, {
     summary = [=[
         Berserk Proto-Drakes are proto-dragons that spawn at the Apex Canopy on the Waking Shores during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386991,
@@ -1349,7 +1321,7 @@ NS.RegisterNamedMob(197086, {
 -- === END: 197086 ===
 
 -- === ENTRY: 195448 ===
--- generated: 6cbc5d19f5e6
+-- generated: c186ca26a5ad
 NS.RegisterNamedMob(195448, {
     name = "Blazing Firesquall",
     subtitle = "Molten phoenix",
@@ -1363,7 +1335,6 @@ NS.RegisterNamedMob(195448, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Firesqualls are molten phoenixes located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369921,
@@ -1381,7 +1352,7 @@ NS.RegisterNamedMob(195448, {
 -- === END: 195448 ===
 
 -- === ENTRY: 190998 ===
--- generated: b5e9368702ac
+-- generated: aeeef0121f68
 NS.RegisterNamedMob(190998, {
     name = "Bossy Hornswog",
     subtitle = "Hornswog",
@@ -1397,7 +1368,6 @@ NS.RegisterNamedMob(190998, {
     summary = [=[
         Bossy Hornswogs are hornswogs located at Hornswog Hollow in the Waking Shores. They are found chasing Bullied Frogs. Defeating them will humble them into a Cowardly Hornswog who will quickly leave and despawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -1424,7 +1394,7 @@ NS.RegisterNamedMob(190998, {
 -- === END: 190998 ===
 
 -- === ENTRY: 193896 ===
--- generated: 4434dfb749e5
+-- generated: 404edeca8b96
 NS.RegisterNamedMob(193896, {
     name = "Borzgas",
     subtitle = "Algan",
@@ -1438,7 +1408,6 @@ NS.RegisterNamedMob(193896, {
         { "Status", "Killable" },
     },
     summary = [=[Borzgas is an algan located in the Waking Shores during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391414,
@@ -1459,7 +1428,7 @@ NS.RegisterNamedMob(193896, {
 -- === END: 193896 ===
 
 -- === ENTRY: 190543 ===
--- generated: a7aaa58c5be2
+-- generated: 29038238330b
 NS.RegisterNamedMob(190543, {
     name = "Bothersome Bee",
     subtitle = "Bee",
@@ -1473,7 +1442,6 @@ NS.RegisterNamedMob(190543, {
         { "Status", "Killable" },
     },
     summary = [=[Bothersome Bees are bees located at the Ruby Life Pools in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267545,
@@ -1487,7 +1455,7 @@ NS.RegisterNamedMob(190543, {
 -- === END: 190543 ===
 
 -- === ENTRY: 186336 ===
--- generated: d228e0fa5d2b
+-- generated: 59a0ec4b6c87
 NS.RegisterNamedMob(186336, {
     name = "Blazing Manifestation",
     subtitle = "Fire elemental",
@@ -1502,7 +1470,6 @@ NS.RegisterNamedMob(186336, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Manifestations are fire elementals located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -1526,7 +1493,7 @@ NS.RegisterNamedMob(186336, {
 -- === END: 186336 ===
 
 -- === ENTRY: 191509 ===
--- generated: 9bc5420af79f
+-- generated: 77d618442e3a
 NS.RegisterNamedMob(191509, {
     name = "Blazing Dreadsquall",
     subtitle = "Dread raven · Qalashi tribe",
@@ -1544,7 +1511,6 @@ NS.RegisterNamedMob(191509, {
     summary = [=[
         Blazing Dreadsqualls are dread ravens that can be seen flying above Scalecracker Keep in the Waking Shores. They were Captured Ravens before being transformed by the Qalashi Flamemasters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369942,
@@ -1583,7 +1549,7 @@ NS.RegisterNamedMob(189688, {
 -- === END: 189688 ===
 
 -- === ENTRY: 196398 ===
--- generated: ca4321a5cb33
+-- generated: dc39ebee54f9
 NS.RegisterNamedMob(196398, {
     name = "Blind Hornspike",
     subtitle = "Hornswog",
@@ -1597,7 +1563,6 @@ NS.RegisterNamedMob(196398, {
         { "Status", "Killable" },
     },
     summary = [=[Blind Hornspikes are hornswogs found just southwest of Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -1638,7 +1603,7 @@ NS.RegisterNamedMob(188043, {
 -- === END: 188043 ===
 
 -- === ENTRY: 186626 ===
--- generated: 74ed548ea5b3
+-- generated: 9a0db75a154f
 NS.RegisterNamedMob(186626, {
     name = "Bound Flame",
     subtitle = "Fire elemental",
@@ -1652,7 +1617,6 @@ NS.RegisterNamedMob(186626, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Flames are fire elementals found at Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370013,
@@ -1678,7 +1642,7 @@ NS.RegisterNamedMob(186626, {
 -- === END: 186626 ===
 
 -- === ENTRY: 190991 ===
--- generated: 7d4323eb80ae
+-- generated: 823e8c91ffe4
 NS.RegisterNamedMob(190991, {
     name = "Char",
     subtitle = "Earth elemental",
@@ -1692,7 +1656,6 @@ NS.RegisterNamedMob(190991, {
         { "Status", "Killable" },
     },
     summary = [=[Char is a large earth elemental located at the Slagmire in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378397,
@@ -1710,7 +1673,7 @@ NS.RegisterNamedMob(190991, {
 -- === END: 190991 ===
 
 -- === ENTRY: 196767 ===
--- generated: 206ea7a887b8
+-- generated: 21f8edd7efa3
 NS.RegisterNamedMob(196767, {
     name = "Chadenoth",
     subtitle = "Black drakonid · Black dragonflight; Worldbreakers",
@@ -1727,7 +1690,6 @@ NS.RegisterNamedMob(196767, {
     summary = [=[
         Chadenoth is a black drakonid located in a cave at the Smoldering Perch in the Waking Shores. Using Worldbreaker Membership will turn him neutral to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387398,
@@ -1768,7 +1730,7 @@ NS.RegisterNamedMob(196767, {
 -- === END: 196767 ===
 
 -- === ENTRY: 188044 ===
--- generated: 5140345740a2
+-- generated: daf51d3cc7f2
 NS.RegisterNamedMob(188044, {
     name = "Cindershard Hulk",
     subtitle = "Earth elemental",
@@ -1782,7 +1744,6 @@ NS.RegisterNamedMob(188044, {
         { "Status", "Killable" },
     },
     summary = [=[Cindershard Hulks are earth elementals located in the Cindershard Seam in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378397,
@@ -1800,7 +1761,7 @@ NS.RegisterNamedMob(188044, {
 -- === END: 188044 ===
 
 -- === ENTRY: 187140 ===
--- generated: 09d699bab886
+-- generated: 3726cbeb3fe7
 NS.RegisterNamedMob(187140, {
     name = "Cantankerous Hornswog",
     subtitle = "Hornswog",
@@ -1816,7 +1777,6 @@ NS.RegisterNamedMob(187140, {
     summary = [=[
         Cantankerous Hornswogs are large hornswogs found at the Wild Coast in the Waking Shores. They are often found near Fussy Swoglets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -1843,7 +1803,7 @@ NS.RegisterNamedMob(187140, {
 -- === END: 187140 ===
 
 -- === ENTRY: 189812 ===
--- generated: d543cf7979e8
+-- generated: 91e7fb954b50
 NS.RegisterNamedMob(189812, {
     name = "Cliffdrip Snapstrider",
     subtitle = "Gorloc · Cliffdrip",
@@ -1858,7 +1818,6 @@ NS.RegisterNamedMob(189812, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffdrip Snapstriders are gorlocs located in Cliffdrip Camp in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387054,
@@ -1886,7 +1845,7 @@ NS.RegisterNamedMob(189812, {
 -- === END: 189812 ===
 
 -- === ENTRY: 186630 ===
--- generated: 0fc411140710
+-- generated: dadd8842daf2
 NS.RegisterNamedMob(186630, {
     name = "Bound Stones",
     subtitle = "Earth elemental",
@@ -1900,7 +1859,6 @@ NS.RegisterNamedMob(186630, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Stones are earth elementals located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381570,
@@ -1924,7 +1882,7 @@ NS.RegisterNamedMob(186630, {
 -- === END: 186630 ===
 
 -- === ENTRY: 186624 ===
--- generated: b658d4aacdc6
+-- generated: ebae4578c992
 NS.RegisterNamedMob(186624, {
     name = "Bound Spark",
     subtitle = "Fire elemental",
@@ -1938,7 +1896,6 @@ NS.RegisterNamedMob(186624, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Sparks are fire elementals located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390983,
@@ -1966,7 +1923,7 @@ NS.RegisterNamedMob(186624, {
 -- === END: 186624 ===
 
 -- === ENTRY: 191479 ===
--- generated: a70bf4bc9b89
+-- generated: 6fef5146ef64
 NS.RegisterNamedMob(191479, {
     name = "Charred Hornspike",
     subtitle = "Hornswog",
@@ -1980,7 +1937,6 @@ NS.RegisterNamedMob(191479, {
         { "Status", "Killable" },
     },
     summary = [=[Charred Hornspikes are hornswogs located at Hornspike Nest and Burning Ascent in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -2010,7 +1966,7 @@ NS.RegisterNamedMob(191479, {
 -- === END: 191479 ===
 
 -- === ENTRY: 189815 ===
--- generated: 3e08df4db112
+-- generated: 243be6613705
 NS.RegisterNamedMob(189815, {
     name = "Cliffdrip Fallstriker",
     subtitle = "Gorloc · Cliffdrip",
@@ -2025,7 +1981,6 @@ NS.RegisterNamedMob(189815, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffdrip Fallstrikers are gorlocs located in Cliffdrip Camp in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377502,
@@ -2046,7 +2001,7 @@ NS.RegisterNamedMob(189815, {
 -- === END: 189815 ===
 
 -- === ENTRY: 189814 ===
--- generated: 37350b2ac4c4
+-- generated: 42faf16a6935
 NS.RegisterNamedMob(189814, {
     name = "Cliffdrip Wavemender",
     subtitle = "Gorloc · Cliffdrip",
@@ -2061,7 +2016,6 @@ NS.RegisterNamedMob(189814, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffdrip Wavemenders are gorlocs located in Cliffdrip Camp in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377270,
@@ -2103,7 +2057,7 @@ NS.RegisterNamedMob(190660, {
 -- === END: 190660 ===
 
 -- === ENTRY: carrion_phoenix ===
--- generated: f24825e70c0c
+-- generated: a515190490ad
 NS.RegisterNamedMob("carrion_phoenix", {
     name = "Carrion Phoenix",
     subtitle = "Molten phoenix",
@@ -2119,7 +2073,6 @@ NS.RegisterNamedMob("carrion_phoenix", {
     summary = [=[
         Carrion Phoenixes are molten phoenixes located north of Uktulut Backwater in the Waking Shores. Some pick on Mutilated Ottuks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373111,
@@ -2135,7 +2088,7 @@ NS.RegisterNamedMob("carrion_phoenix", {
 -- === END: carrion_phoenix ===
 
 -- === ENTRY: 186592 ===
--- generated: 7da43393fd68
+-- generated: 0f1f1468611c
 NS.RegisterNamedMob(186592, {
     name = "Champion Choruk",
     subtitle = "Djaradin",
@@ -2149,7 +2102,6 @@ NS.RegisterNamedMob(186592, {
         { "Status", "Killable" },
     },
     summary = [=[Champion Choruk is a djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393546,
@@ -2184,7 +2136,7 @@ NS.RegisterNamedMob(186592, {
 -- === END: 186592 ===
 
 -- === ENTRY: 187919 ===
--- generated: fdb39c9cb9e5
+-- generated: ea162e40c5c2
 NS.RegisterNamedMob(187919, {
     name = "Caldera Stomper",
     subtitle = "Molten giant",
@@ -2198,7 +2150,6 @@ NS.RegisterNamedMob(187919, {
         { "Status", "Killable" },
     },
     summary = [=[Caldera Stompers are molten giants located at the Slagmire in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387960,
@@ -2226,7 +2177,7 @@ NS.RegisterNamedMob(187919, {
 -- === END: 187919 ===
 
 -- === ENTRY: 190193 ===
--- generated: 4b8c17b0f25c
+-- generated: 0efc16d02701
 NS.RegisterNamedMob(190193, {
     name = "Bound Shoresnapper",
     subtitle = "Snapdragon · Windyfin",
@@ -2241,7 +2192,6 @@ NS.RegisterNamedMob(190193, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Shoresnappers are snapdragons located at the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373477,
@@ -2257,7 +2207,7 @@ NS.RegisterNamedMob(190193, {
 -- === END: 190193 ===
 
 -- === ENTRY: 191508 ===
--- generated: e24cdef3fa2e
+-- generated: 3a783b16e7b8
 NS.RegisterNamedMob(191508, {
     name = "Captured Raven",
     subtitle = "Dread raven",
@@ -2274,7 +2224,6 @@ NS.RegisterNamedMob(191508, {
     summary = [=[
         Captured Ravens are dread ravens located at Scalecracker Keep in the Waking Shores. They are being held captive by the Qalashi djaradin. One is chained and being beaten by two Qalashi Ragetamers while three other ravens stand nearby. Every so often, another Ragetamer comes and takes one, bringing it over to a nearby Qalashi Flamemaster who then transforms it into a Blazing Dreadsquall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388374,
@@ -2295,7 +2244,7 @@ NS.RegisterNamedMob(191508, {
 -- === END: 191508 ===
 
 -- === ENTRY: 192738 ===
--- generated: a9478da311c4
+-- generated: 3dc1d7d80724
 NS.RegisterNamedMob(192738, {
     name = "Brundin the Dragonbane",
     subtitle = "Djaradin · Qalashi",
@@ -2312,7 +2261,6 @@ NS.RegisterNamedMob(192738, {
     summary = [=[
         Brundin the Dragonbane is a djaradin located in the Waking Shores. He is part of a Qalashi war party seemingly heading for the Ruby Life Pools. Also part of this party are: Flamebreaker Grella, Scalemelter Dorbane, Stonefist Rejara, and a Qalashi War Mammoth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -2362,7 +2310,7 @@ NS.RegisterNamedMob(198484, {
 -- === END: 198484 ===
 
 -- === ENTRY: 198382 ===
--- generated: d45357e79d7a
+-- generated: 371a7c545d8c
 NS.RegisterNamedMob(198382, {
     name = "Cindershard Igniter",
     subtitle = "Fire elemental",
@@ -2378,7 +2326,6 @@ NS.RegisterNamedMob(198382, {
     summary = [=[
         Cindershard Igniters are fire elementals summoned by Char at the Cindershard Seam in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393582,
@@ -2418,7 +2365,7 @@ NS.RegisterNamedMob(191812, {
 -- === END: 191812 ===
 
 -- === ENTRY: 194517 ===
--- generated: d202dfd8d69e
+-- generated: b344f441eb65
 NS.RegisterNamedMob(194517, {
     name = "Crushing Elemental",
     subtitle = "Earth elemental",
@@ -2432,7 +2379,6 @@ NS.RegisterNamedMob(194517, {
         { "Status", "Killable" },
     },
     summary = [=[Crushing Elementals are earth elementals found at the Crumbling Cliffs in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -2453,7 +2399,7 @@ NS.RegisterNamedMob(194517, {
 -- === END: 194517 ===
 
 -- === ENTRY: 187079 ===
--- generated: a46b27b6d557
+-- generated: 75061b0ef3a5
 NS.RegisterNamedMob(187079, {
     name = "Convoked Tremor",
     subtitle = "Earth elemental · Primalists",
@@ -2468,7 +2414,6 @@ NS.RegisterNamedMob(187079, {
         { "Status", "Killable" },
     },
     summary = [=[Convoked Tremors are earth elementals located in Flashfrost Assault in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375850,
@@ -2495,7 +2440,7 @@ NS.RegisterNamedMob(187079, {
 -- === END: 187079 ===
 
 -- === ENTRY: 190985 ===
--- generated: cfcff54a859c
+-- generated: afdd3eae6b2c
 NS.RegisterNamedMob(190985, {
     name = "Death's Shadow",
     subtitle = "Proto-dragon",
@@ -2511,7 +2456,6 @@ NS.RegisterNamedMob(190985, {
     summary = [=[
         Death's Shadow is a flame imbued Primalist proto-dragon that is summoned when Sabellian receives 20 Restored Obsidian Keys. It flies around the Obsidian Citadel and Slagmire until it is pulled down and killed. Killing it rewards 250 reputation with Sabellian's faction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394344,
@@ -2547,7 +2491,7 @@ NS.RegisterNamedMob(190985, {
 -- === END: 190985 ===
 
 -- === ENTRY: 185660 ===
--- generated: 66aa0d90df52
+-- generated: 926e982cfc47
 NS.RegisterNamedMob(185660, {
     name = "Cygenoth",
     subtitle = "Ogre · Twilight's Hammer, Worldbreakers",
@@ -2565,7 +2509,6 @@ NS.RegisterNamedMob(185660, {
     summary = [=[
         Cygenoth is an ogre disguised as a black dragonspawn, found in the Smoldering Perch in the Waking Shores. A member of the Twilight's Hammer, Cygenoth corrupted the Worldbreakers. Ayasanth worked with dissidents and adventurers to end him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394275,
@@ -2597,7 +2540,7 @@ NS.RegisterNamedMob(185660, {
 -- === END: 185660 ===
 
 -- === ENTRY: 192266 ===
--- generated: a63f3672c9a0
+-- generated: fd39d365721c
 NS.RegisterNamedMob(192266, {
     name = "Baron Crustcore",
     subtitle = "Earth elemental",
@@ -2611,7 +2554,6 @@ NS.RegisterNamedMob(192266, {
         { "Status", "Killable" },
     },
     summary = [=[Baron Crustcore is an earth elemental located in the Quaking Cavern in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370259,
@@ -2641,7 +2583,7 @@ NS.RegisterNamedMob(192266, {
 -- === END: 192266 ===
 
 -- === ENTRY: 191653 ===
--- generated: bcb1ed09e63a
+-- generated: ddce7f2dd983
 NS.RegisterNamedMob(191653, {
     name = "Coastal Salamanther",
     subtitle = "Salamanther",
@@ -2655,7 +2597,6 @@ NS.RegisterNamedMob(191653, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Salamanther are salamanthers located around the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -2712,7 +2653,7 @@ NS.RegisterNamedMob(189313, {
 -- === END: 189313 ===
 
 -- === ENTRY: 188672 ===
--- generated: 4b07a6d89d8f
+-- generated: 684089c2fa4b
 NS.RegisterNamedMob(188672, {
     name = "Consuming Upswell",
     subtitle = "Fire elemental",
@@ -2728,7 +2669,6 @@ NS.RegisterNamedMob(188672, {
     summary = [=[
         Consuming Upswells are fire elementals found at the Melting Knoll in the Waking Shores during Wash Over Them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396078,
@@ -2775,7 +2715,7 @@ NS.RegisterNamedMob(198350, {
 -- === END: 198350 ===
 
 -- === ENTRY: 199207 ===
--- generated: ccfc68ebbe12
+-- generated: d0f14834cde1
 NS.RegisterNamedMob(199207, {
     name = "Crust Gorger",
     subtitle = "Lava worm",
@@ -2791,7 +2731,6 @@ NS.RegisterNamedMob(199207, {
     summary = [=[
         Crust Gorgers are lava worms that appear when using Gulchak's Pointer on small black dust clouds on the ground at the Emberflow in the Waking Shores during Wyrm Food.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396180,
@@ -2814,7 +2753,7 @@ NS.RegisterNamedMob(199207, {
 -- === END: 199207 ===
 
 -- === ENTRY: 192626 ===
--- generated: 614eda0945ce
+-- generated: 669f271d731d
 NS.RegisterNamedMob(192626, {
     name = "Crust Lurker",
     subtitle = "Lava worm",
@@ -2830,7 +2769,6 @@ NS.RegisterNamedMob(192626, {
     summary = [=[
         Crust Lurkers are lava worms that appear when using Gulchak's Pointer on small black dust clouds on the ground at the Emberflow in the Waking Shores during Wyrm Food.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403593,
@@ -2853,7 +2791,7 @@ NS.RegisterNamedMob(192626, {
 -- === END: 192626 ===
 
 -- === ENTRY: 188048 ===
--- generated: 2e75e4559da5
+-- generated: 32b2a58203ac
 NS.RegisterNamedMob(188048, {
     name = "Crystalized Steelshard",
     subtitle = "Earth elemental",
@@ -2869,7 +2807,6 @@ NS.RegisterNamedMob(188048, {
     summary = [=[
         The Crystalized Steelshard is an earth elemental found at the Cindershard Seam in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381570,
@@ -2924,7 +2861,7 @@ NS.RegisterNamedMob(189637, {
 -- === END: 189637 ===
 
 -- === ENTRY: 187948 ===
--- generated: 910fc6055454
+-- generated: fa5ef3484411
 NS.RegisterNamedMob(187948, {
     name = "Diverted Stream",
     subtitle = "Water elemental",
@@ -2939,7 +2876,6 @@ NS.RegisterNamedMob(187948, {
         { "Status", "Killable" },
     },
     summary = [=[Diverted Streams are water elementals located just north of Hornswog Hollow in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372862,
@@ -2953,7 +2889,7 @@ NS.RegisterNamedMob(187948, {
 -- === END: 187948 ===
 
 -- === ENTRY: 187745 ===
--- generated: d4e2d78ceb1d
+-- generated: 30a65930d685
 NS.RegisterNamedMob(187745, {
     name = "Disoriented Watcher",
     subtitle = "Titanic watcher",
@@ -2968,7 +2904,6 @@ NS.RegisterNamedMob(187745, {
         { "Status", "Killable" },
     },
     summary = [=[Disoriented Watchers are titanic watchers located at the Life Vault Ruins in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387740,
@@ -3012,7 +2947,7 @@ NS.RegisterNamedMob(187745, {
 -- === END: 187745 ===
 
 -- === ENTRY: djaradin_crustshaper ===
--- generated: a2803f799eea
+-- generated: a2985074c79a
 NS.RegisterNamedMob("djaradin_crustshaper", {
     name = "Djaradin Crustshaper",
     subtitle = "Djaradin",
@@ -3026,7 +2961,6 @@ NS.RegisterNamedMob("djaradin_crustshaper", {
         { "Status", "Killable" },
     },
     summary = [=[Djaradin Crustshapers are djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369193,
@@ -3047,7 +2981,7 @@ NS.RegisterNamedMob("djaradin_crustshaper", {
 -- === END: djaradin_crustshaper ===
 
 -- === ENTRY: 187393 ===
--- generated: 8fb659f92ec8
+-- generated: db14bb797d00
 NS.RegisterNamedMob(187393, {
     name = "Displaced Earth",
     subtitle = "Earth elemental",
@@ -3062,7 +2996,6 @@ NS.RegisterNamedMob(187393, {
         { "Status", "Killable" },
     },
     summary = [=[Displaced Earths are earth elementals located at the Life Vault Ruins in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378420,
@@ -3088,7 +3021,7 @@ NS.RegisterNamedMob(187393, {
 -- === END: 187393 ===
 
 -- === ENTRY: 194251 ===
--- generated: 0489b0bf2931
+-- generated: b72431d65860
 NS.RegisterNamedMob(194251, {
     name = "Degmakh",
     subtitle = "Riverbeast",
@@ -3104,7 +3037,6 @@ NS.RegisterNamedMob(194251, {
     summary = [=[
         Degmakh is a riverbeast that spawns at the Wild Preserve on the Waking Shores during Grand Hunts. It spawns by landing on top of the Overcharged Proto-Drake, which will explode under the weight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392841,
@@ -3127,7 +3059,7 @@ NS.RegisterNamedMob(194251, {
 -- === END: 194251 ===
 
 -- === ENTRY: 189149 ===
--- generated: 3f0ac9685b40
+-- generated: dce74b55f180
 NS.RegisterNamedMob(189149, {
     name = "Discordant Watcher",
     subtitle = "Titanic watcher",
@@ -3141,7 +3073,6 @@ NS.RegisterNamedMob(189149, {
         { "Status", "Alive" },
     },
     summary = [=[The Discordant Watcher is a titanic watcher located at the Life Vault Ruins in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393998,
@@ -3173,7 +3104,7 @@ NS.RegisterNamedMob(189149, {
 -- === END: 189149 ===
 
 -- === ENTRY: 186606 ===
--- generated: a1ad64ee9a71
+-- generated: 4435fcbc101b
 NS.RegisterNamedMob(186606, {
     name = "Dragonbane Cauldron Keeper",
     subtitle = "Djaradin",
@@ -3187,7 +3118,6 @@ NS.RegisterNamedMob(186606, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonbane Cauldron Keepers are djaradin located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395756,
@@ -3236,7 +3166,7 @@ NS.RegisterNamedMob(186606, {
 -- === END: 186606 ===
 
 -- === ENTRY: 192132 ===
--- generated: 4a3a8b2febe5
+-- generated: 7df5f2c19f03
 NS.RegisterNamedMob(192132, {
     name = "Depths Eel",
     subtitle = "Eel",
@@ -3251,7 +3181,6 @@ NS.RegisterNamedMob(192132, {
         { "Status", "Killable" },
     },
     summary = [=[Depths Eels are eels located off the southeast coast of the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388349,
@@ -3270,7 +3199,7 @@ NS.RegisterNamedMob(192132, {
 -- === END: 192132 ===
 
 -- === ENTRY: 195187 ===
--- generated: 53341bbd94a3
+-- generated: 669b2222f1ed
 NS.RegisterNamedMob(195187, {
     name = "Djaradin Flametamer",
     subtitle = "Djaradin",
@@ -3284,7 +3213,6 @@ NS.RegisterNamedMob(195187, {
         { "Status", "Killable" },
     },
     summary = [=[Djaradin Flametamers are djaradin located in Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368980,
@@ -3321,7 +3249,7 @@ NS.RegisterNamedMob(195187, {
 -- === END: 195187 ===
 
 -- === ENTRY: 186163 ===
--- generated: d98954bba85b
+-- generated: 544b77f1efc6
 NS.RegisterNamedMob(186163, {
     name = "Doventhal the Chosen",
     subtitle = "Ogre · Worldbreakers, Twilight's Hammer",
@@ -3339,7 +3267,6 @@ NS.RegisterNamedMob(186163, {
     summary = [=[
         Doventhal the Chosen is a an ogre in disguise of a black drake located in a cave at the Smoldering Perch in the Waking Shores. He is one of the rotating 'leaders' for the Worldbreakers, alongside Aizir the Inflamed and Vyzos the Prophet, who are slain rotationally weekly as they have failed to bring the Hour of Twilight as the Worldbreakers desired.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392279,
@@ -3381,7 +3308,7 @@ NS.RegisterNamedMob(186163, {
 -- === END: 186163 ===
 
 -- === ENTRY: 186608 ===
--- generated: 89aa5795052c
+-- generated: e981ad1640c4
 NS.RegisterNamedMob(186608, {
     name = "Dragonbane Earth Warden",
     subtitle = "Djaradin",
@@ -3395,7 +3322,6 @@ NS.RegisterNamedMob(186608, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonbane Earth Wardens are djaradin located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395871,
@@ -3424,7 +3350,7 @@ NS.RegisterNamedMob(186608, {
 -- === END: 186608 ===
 
 -- === ENTRY: 192168 ===
--- generated: 106218f862a0
+-- generated: aa69b63d8175
 NS.RegisterNamedMob(192168, {
     name = "Docile Slyvern",
     subtitle = "Slyvern",
@@ -3438,7 +3364,6 @@ NS.RegisterNamedMob(192168, {
         { "Status", "Killable" },
     },
     summary = [=[Docile Slyverns are slyverns located at the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375988,
@@ -3452,7 +3377,7 @@ NS.RegisterNamedMob(192168, {
 -- === END: 192168 ===
 
 -- === ENTRY: 188174 ===
--- generated: c2aa86aabbcc
+-- generated: e8983c1b619b
 NS.RegisterNamedMob(188174, {
     name = "Destructive Flames",
     subtitle = "Fire elemental · Primalists",
@@ -3467,7 +3392,6 @@ NS.RegisterNamedMob(188174, {
         { "Status", "Killable" },
     },
     summary = [=[Destructive Flames are fire elementals located at Hornswog Hollow in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -3491,7 +3415,7 @@ NS.RegisterNamedMob(188174, {
 -- === END: 188174 ===
 
 -- === ENTRY: 193550 ===
--- generated: 3ac163879f34
+-- generated: 560c96ab9706
 NS.RegisterNamedMob(193550, {
     name = "Dograc The Burning",
     subtitle = "Magmammoth · Qalashi tribe",
@@ -3506,7 +3430,6 @@ NS.RegisterNamedMob(193550, {
         { "Status", "Killable" },
     },
     summary = [=[Dograc The Burning is a magmammoth located at Emberflow in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370054,
@@ -3536,7 +3459,7 @@ NS.RegisterNamedMob(193550, {
 -- === END: 193550 ===
 
 -- === ENTRY: 192744 ===
--- generated: ba783db67778
+-- generated: d96980d225bb
 NS.RegisterNamedMob(192744, {
     name = "Scalemelter Dorbane",
     subtitle = "Djaradin · Qalashi",
@@ -3553,7 +3476,6 @@ NS.RegisterNamedMob(192744, {
     summary = [=[
         Scalemelter Dorbane is a djaradin located in the Waking Shores. He is part of a Qalashi war party seemingly heading for the Ruby Life Pools. Also part of this party are: Flamebreaker Grella, Brundin the Dragonbane, Stonefist Rejara and a Qalashi War Mammoth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395756,
@@ -3580,7 +3502,7 @@ NS.RegisterNamedMob(192744, {
 -- === END: 192744 ===
 
 -- === ENTRY: djaradin_magmathrower ===
--- generated: a2ccc8cdeb5d
+-- generated: 54719c7f42a3
 NS.RegisterNamedMob("djaradin_magmathrower", {
     name = "Djaradin Magmathrower",
     subtitle = "Djaradin",
@@ -3594,7 +3516,6 @@ NS.RegisterNamedMob("djaradin_magmathrower", {
         { "Status", "Killable" },
     },
     summary = [=[Djaradin Magmathrowers are djaradin located in Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395756,
@@ -3634,7 +3555,7 @@ NS.RegisterNamedMob(193756, {
 -- === END: 193756 ===
 
 -- === ENTRY: 194179 ===
--- generated: 5ffde78bcb0f
+-- generated: 97381e9fc313
 NS.RegisterNamedMob(194179, {
     name = "Destructive Fire Elemental",
     subtitle = "Fire elemental",
@@ -3650,7 +3571,6 @@ NS.RegisterNamedMob(194179, {
     summary = [=[
         Destructive Fire Elementals are fire elementals that spawn at on the Waking Shores during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372093,
@@ -3671,7 +3591,7 @@ NS.RegisterNamedMob(194179, {
 -- === END: 194179 ===
 
 -- === ENTRY: 194178 ===
--- generated: bab205fce5e5
+-- generated: ab558110cae1
 NS.RegisterNamedMob(194178, {
     name = "Destructive Lava",
     subtitle = "Ooze",
@@ -3685,7 +3605,6 @@ NS.RegisterNamedMob(194178, {
         { "Status", "Killable" },
     },
     summary = [=[Destructive Lavas are oozes that spawn at on the Waking Shores during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370042,
@@ -3701,7 +3620,7 @@ NS.RegisterNamedMob(194178, {
 -- === END: 194178 ===
 
 -- === ENTRY: 186602 ===
--- generated: 02adbb9e0277
+-- generated: 6b0d9c4908bf
 NS.RegisterNamedMob(186602, {
     name = "Dragonbane Mender",
     subtitle = "Djaradin",
@@ -3716,7 +3635,6 @@ NS.RegisterNamedMob(186602, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonbane Menders are djaradin located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369193,
@@ -3750,7 +3668,7 @@ NS.RegisterNamedMob(186602, {
 -- === END: 186602 ===
 
 -- === ENTRY: 193967 ===
--- generated: 0ae488931b2c
+-- generated: 89014c1348f9
 NS.RegisterNamedMob(193967, {
     name = "Dragonbane Wingshredder",
     subtitle = "Djaradin",
@@ -3764,7 +3682,6 @@ NS.RegisterNamedMob(193967, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonbane Wingshredders are djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377963,
@@ -3793,7 +3710,7 @@ NS.RegisterNamedMob(193967, {
 -- === END: 193967 ===
 
 -- === ENTRY: 187173 ===
--- generated: add7bd547563
+-- generated: 53adc9157262
 NS.RegisterNamedMob(187173, {
     name = "Earthshatter Primalist",
     subtitle = "Primalists",
@@ -3808,7 +3725,6 @@ NS.RegisterNamedMob(187173, {
     summary = [=[
         Earthshatter Primalists are dwarves, orcs, and night elves located in the Flashfrost Enclave in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -3846,7 +3762,7 @@ NS.RegisterNamedMob(187173, {
 -- === END: 187173 ===
 
 -- === ENTRY: 193217 ===
--- generated: d106b5209b2a
+-- generated: f9649689e4d2
 NS.RegisterNamedMob(193217, {
     name = "Drakewing",
     subtitle = "Duck",
@@ -3860,7 +3776,6 @@ NS.RegisterNamedMob(193217, {
         { "Status", "Killable" },
     },
     summary = [=[Drakewing is a duck flying in the central river of the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -3911,7 +3826,7 @@ NS.RegisterNamedMob(198034, {
 -- === END: 198034 ===
 
 -- === ENTRY: 186594 ===
--- generated: b1d2bab66330
+-- generated: e59f8e366030
 NS.RegisterNamedMob(186594, {
     name = "Dragonbane Protector",
     subtitle = "Djaradin",
@@ -3926,7 +3841,6 @@ NS.RegisterNamedMob(186594, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonbane Protectors are djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370104,
@@ -3976,7 +3890,7 @@ NS.RegisterNamedMob(186594, {
 -- === END: 186594 ===
 
 -- === ENTRY: 192567 ===
--- generated: 00806afdbd22
+-- generated: 127b47d9f4d3
 NS.RegisterNamedMob(192567, {
     name = "Earth Elemental (Waking Shores)",
     subtitle = "Earth elemental",
@@ -3990,7 +3904,6 @@ NS.RegisterNamedMob(192567, {
         { "Status", "Killable" },
     },
     summary = [=[Earth Elementals are earth elementals located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -4004,7 +3917,7 @@ NS.RegisterNamedMob(192567, {
 -- === END: 192567 ===
 
 -- === ENTRY: dragonbane_soldier ===
--- generated: a7900a34021f
+-- generated: 0ef17dac8580
 NS.RegisterNamedMob("dragonbane_soldier", {
     name = "Dragonbane Soldier",
     subtitle = "Djaradin · Qalashi tribe",
@@ -4019,7 +3932,6 @@ NS.RegisterNamedMob("dragonbane_soldier", {
         { "Status", "Killable" },
     },
     summary = [=[Dragonbane Soldiers are djaradin located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -4076,7 +3988,7 @@ NS.RegisterNamedMob("dragonbane_soldier", {
 -- === END: dragonbane_soldier ===
 
 -- === ENTRY: 186605 ===
--- generated: c534f27b644b
+-- generated: ffeaf3b8b73c
 NS.RegisterNamedMob(186605, {
     name = "Dragonbane Firebinder",
     subtitle = "Djaradin",
@@ -4091,7 +4003,6 @@ NS.RegisterNamedMob(186605, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonbane Firebinders are djaradin located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368980,
@@ -4138,7 +4049,7 @@ NS.RegisterNamedMob(186605, {
 -- === END: 186605 ===
 
 -- === ENTRY: 186609 ===
--- generated: 8ff4c29176bc
+-- generated: 2c21f81febdc
 NS.RegisterNamedMob(186609, {
     name = "Dragonbane Shieldcracker",
     subtitle = "Djaradin",
@@ -4152,7 +4063,6 @@ NS.RegisterNamedMob(186609, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonbane Shieldcrackers are djaradin located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377963,
@@ -4197,7 +4107,7 @@ NS.RegisterNamedMob(186609, {
 -- === END: 186609 ===
 
 -- === ENTRY: 196109 ===
--- generated: afe51a99899a
+-- generated: 955b3fb40350
 NS.RegisterNamedMob(196109, {
     name = "Elder Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -4211,7 +4121,6 @@ NS.RegisterNamedMob(196109, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Proto-Dragons are proto-dragons located throughout Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -4237,7 +4146,7 @@ NS.RegisterNamedMob(196109, {
 -- === END: 196109 ===
 
 -- === ENTRY: 193795 ===
--- generated: 26805b8b5095
+-- generated: 3148c1f56bab
 NS.RegisterNamedMob(193795, {
     name = "Earthbound Primalist",
     subtitle = "Furbolg · Primalists",
@@ -4254,7 +4163,6 @@ NS.RegisterNamedMob(193795, {
     summary = [=[
         Earthbound Primalists are earth-infused furbolgs located the Wild Preserve in the Waking Shores. They can be seen attempting to corrupt Captured Proto-Whelps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387657,
@@ -4272,7 +4180,7 @@ NS.RegisterNamedMob(193795, {
 -- === END: 193795 ===
 
 -- === ENTRY: 193926 ===
--- generated: 33fab3946a84
+-- generated: 966949337022
 NS.RegisterNamedMob(193926, {
     name = "Elder Obsidian Hornswog",
     subtitle = "Hornswog",
@@ -4286,7 +4194,6 @@ NS.RegisterNamedMob(193926, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Obsidian Hornswogs are hornswogs located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396739,
@@ -4318,7 +4225,7 @@ NS.RegisterNamedMob(193926, {
 -- === END: 193926 ===
 
 -- === ENTRY: 185489 ===
--- generated: d51f2bb78223
+-- generated: ddc7c5fc3589
 NS.RegisterNamedMob(185489, {
     name = "King Drippy",
     subtitle = "Gorloc",
@@ -4334,7 +4241,6 @@ NS.RegisterNamedMob(185489, {
     summary = [=[
         King Drippy is a gorloc located in the Crumbling Life Archway in the Waking Shores. He is floating inside an Entranced Water Elemental.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396084,
@@ -4402,7 +4308,7 @@ NS.RegisterNamedMob(188698, {
 -- === END: 188698 ===
 
 -- === ENTRY: 191621 ===
--- generated: d15e064a4559
+-- generated: 3ab6947779d7
 NS.RegisterNamedMob(191621, {
     name = "Elder Hornswog",
     subtitle = "Hornswog",
@@ -4418,7 +4324,6 @@ NS.RegisterNamedMob(191621, {
     summary = [=[
         Elder Hornswogs are hornswogs found at the Overflowing Rapids and inside a cave with entrance at in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396739,
@@ -4449,7 +4354,7 @@ NS.RegisterNamedMob(191621, {
 -- === END: 191621 ===
 
 -- === ENTRY: 193860 ===
--- generated: 227e2c62c810
+-- generated: f95b65a701d6
 NS.RegisterNamedMob(193860, {
     name = "Elusive Lava Phoenix",
     subtitle = "Molten phoenix",
@@ -4463,7 +4368,6 @@ NS.RegisterNamedMob(193860, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Lava Phoenix is a molten phoenix summoned by Elusive Creature Bait in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -4492,7 +4396,7 @@ NS.RegisterNamedMob(193860, {
 -- === END: 193860 ===
 
 -- === ENTRY: 193752 ===
--- generated: a9e151ac5599
+-- generated: 244027b589c9
 NS.RegisterNamedMob(193752, {
     name = "Elegant Vorquin",
     subtitle = "Vorquin",
@@ -4506,7 +4410,6 @@ NS.RegisterNamedMob(193752, {
         { "Status", "Killable" },
     },
     summary = [=[Elegant Vorquin are vorquin located at the Ruby Life Pools in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -4574,7 +4477,7 @@ NS.RegisterNamedMob(193195, {
 -- === END: 193195 ===
 
 -- === ENTRY: 194060 ===
--- generated: 19979622c793
+-- generated: 33f2a22a395a
 NS.RegisterNamedMob(194060, {
     name = "Elusive Magmammoth Bull",
     subtitle = "Magmammoth",
@@ -4590,7 +4493,6 @@ NS.RegisterNamedMob(194060, {
     summary = [=[
         Elusive Magmammoth Bulls are magmammoths summoned by Elusive Creature Bait in the Waking Shores and Zaralek Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -4635,7 +4537,7 @@ NS.RegisterNamedMob(194060, {
 -- === END: 194060 ===
 
 -- === ENTRY: 193861 ===
--- generated: 6c0d9143a331
+-- generated: 3d96cf94d4db
 NS.RegisterNamedMob(193861, {
     name = "Elusive Magmammoth",
     subtitle = "Magmammoth",
@@ -4649,7 +4551,6 @@ NS.RegisterNamedMob(193861, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Magmammoths are magmammoths located in the Waking Shores and Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -4689,7 +4590,7 @@ NS.RegisterNamedMob(193861, {
 -- === END: 193861 ===
 
 -- === ENTRY: 195492 ===
--- generated: cccfe170aed4
+-- generated: a31140e5e0ee
 NS.RegisterNamedMob(195492, {
     name = "Elusive Deepwater Salamanther",
     subtitle = "Saurolisk",
@@ -4705,7 +4606,6 @@ NS.RegisterNamedMob(195492, {
     summary = [=[
         Elusive Deepwater Salamanthers are salamanthers summoned by Elusive Creature Bait in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388974,
@@ -4777,7 +4677,7 @@ NS.RegisterNamedMob(193753, {
 -- === END: 193753 ===
 
 -- === ENTRY: 193862 ===
--- generated: 57f992fe502b
+-- generated: ad290db36a99
 NS.RegisterNamedMob(193862, {
     name = "Elusive Fiery Dreadsquall",
     subtitle = "Dread raven",
@@ -4793,7 +4693,6 @@ NS.RegisterNamedMob(193862, {
     summary = [=[
         Elusive Fiery Dreadsqualls are dread ravens that have a chance to spawn when using Elusive Creature Bait in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369925,
@@ -4812,7 +4711,7 @@ NS.RegisterNamedMob(193862, {
 -- === END: 193862 ===
 
 -- === ENTRY: 195509 ===
--- generated: dad5db29c0bb
+-- generated: 0d111ba2ab27
 NS.RegisterNamedMob(195509, {
     name = "Elusive Proto Skyterror",
     subtitle = "Proto-dragon",
@@ -4828,7 +4727,6 @@ NS.RegisterNamedMob(195509, {
     summary = [=[
         The Elusive Proto Skyterror is a proto-dragon spawned when using Elusive Creature Bait just north of the Dragonscale Basecamp in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385049,
@@ -4852,7 +4750,7 @@ NS.RegisterNamedMob(195509, {
 -- === END: 195509 ===
 
 -- === ENTRY: 188691 ===
--- generated: 8ec6dc07b586
+-- generated: 4e9de8a8490b
 NS.RegisterNamedMob(188691, {
     name = "Empowered Water Fury",
     subtitle = "Water fury",
@@ -4866,7 +4764,6 @@ NS.RegisterNamedMob(188691, {
         { "Status", "Killable" },
     },
     summary = [=[The Empowered Water Fury is a water fury found at the Genesis Falls on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378413,
@@ -4944,7 +4841,7 @@ NS.RegisterNamedMob(187078, {
 -- === END: 187078 ===
 
 -- === ENTRY: 187326 ===
--- generated: 814eb9119444
+-- generated: 0c05413699ed
 NS.RegisterNamedMob(187326, {
     name = "Encroaching Lava",
     subtitle = "Ooze",
@@ -4959,7 +4856,6 @@ NS.RegisterNamedMob(187326, {
         { "Status", "Killable" },
     },
     summary = [=[Encroaching Lava are fire oozes located near Wingrest Embassy in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370042,
@@ -4979,7 +4875,7 @@ NS.RegisterNamedMob(187326, {
 -- === END: 187326 ===
 
 -- === ENTRY: 187090 ===
--- generated: 9f2eeef921f8
+-- generated: 379a6c5e3e19
 NS.RegisterNamedMob(187090, {
     name = "Enraged Cliff",
     subtitle = "Earth elemental · Primalists",
@@ -4996,7 +4892,6 @@ NS.RegisterNamedMob(187090, {
     summary = [=[
         Enraged Cliffs are earth elementals located in Flashfrost Assault in the Waking Shores. Upon reaching 50% health, it turns into 2 Enraged Shards
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396069,
@@ -5028,7 +4923,7 @@ NS.RegisterNamedMob(187090, {
 -- === END: 187090 ===
 
 -- === ENTRY: 193949 ===
--- generated: 41a9a70da4e8
+-- generated: c126f20957ec
 NS.RegisterNamedMob(193949, {
     name = "Expelled Earth Elemental",
     subtitle = "Earth elemental",
@@ -5044,7 +4939,6 @@ NS.RegisterNamedMob(193949, {
     summary = [=[
         Expelled Earth Elementals are earth elementals that spawn at around on the Waking Shores during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420125,
@@ -5070,7 +4964,7 @@ NS.RegisterNamedMob(193949, {
 -- === END: 193949 ===
 
 -- === ENTRY: 195915 ===
--- generated: 27dfda2dffac
+-- generated: 275cb6c8f066
 NS.RegisterNamedMob(195915, {
     name = "Firava the Rekindler",
     subtitle = "Fire revenant",
@@ -5084,7 +4978,6 @@ NS.RegisterNamedMob(195915, {
         { "Status", "Killable" },
     },
     summary = [=[Firava the Rekindler is a fire revenant located in Life-Binder Conservatory in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396856,
@@ -5120,7 +5013,7 @@ NS.RegisterNamedMob(195915, {
 -- === END: 195915 ===
 
 -- === ENTRY: 192356 ===
--- generated: 30dd9921ab01
+-- generated: 815191d3cd53
 NS.RegisterNamedMob(192356, {
     name = "Enraged Embers",
     subtitle = "Earth elemental",
@@ -5134,7 +5027,6 @@ NS.RegisterNamedMob(192356, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Embers are earth elementals located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -5148,7 +5040,7 @@ NS.RegisterNamedMob(192356, {
 -- === END: 192356 ===
 
 -- === ENTRY: 191328 ===
--- generated: e508ff25c472
+-- generated: 1422706a284a
 NS.RegisterNamedMob(191328, {
     name = "Ensnaring Current",
     subtitle = "Water elemental",
@@ -5164,7 +5056,6 @@ NS.RegisterNamedMob(191328, {
     summary = [=[
         Ensnaring Currents are water elementals located at the Overflowing Rapids in the Waking Shores. They are killing Injured Hornstriders and Vengeful Hornstriders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372495,
@@ -5182,7 +5073,7 @@ NS.RegisterNamedMob(191328, {
 -- === END: 191328 ===
 
 -- === ENTRY: 191324 ===
--- generated: 4dbd74ae38fe
+-- generated: d93f584b460e
 NS.RegisterNamedMob(191324, {
     name = "Encroaching Downpour",
     subtitle = "Water revenant",
@@ -5198,7 +5089,6 @@ NS.RegisterNamedMob(191324, {
     summary = [=[
         Encroaching Downpours are water revenants located at the Overflowing Rapids in the Waking Shores. They are killing Injured Hornstriders and Vengeful Hornstriders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381649,
@@ -5221,7 +5111,7 @@ NS.RegisterNamedMob(191324, {
 -- === END: 191324 ===
 
 -- === ENTRY: 191917 ===
--- generated: 99bbb42bfec8
+-- generated: df0c9af8094c
 NS.RegisterNamedMob(191917, {
     name = "Erupting Magma",
     subtitle = "Lava elemental",
@@ -5235,7 +5125,6 @@ NS.RegisterNamedMob(191917, {
         { "Status", "Killable" },
     },
     summary = [=[Erupting Magmas are lava elementals located at the Erupting Cavern in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371618,
@@ -5258,7 +5147,7 @@ NS.RegisterNamedMob(191917, {
 -- === END: 191917 ===
 
 -- === ENTRY: 191983 ===
--- generated: fcbf8cd0ee34
+-- generated: bf92f8094ea1
 NS.RegisterNamedMob(191983, {
     name = "Erupting Droplet",
     subtitle = "Lava elemental",
@@ -5273,7 +5162,6 @@ NS.RegisterNamedMob(191983, {
         { "Status", "Killable" },
     },
     summary = [=[Erupting Droplets are lava elementals located at the Erupting Cavern in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376754,
@@ -5298,7 +5186,7 @@ NS.RegisterNamedMob(191983, {
 -- === END: 191983 ===
 
 -- === ENTRY: 193134 ===
--- generated: 6b82ebc78d73
+-- generated: 152023352293
 NS.RegisterNamedMob(193134, {
     name = "Enkine the Voracious",
     subtitle = "Lava worm",
@@ -5314,7 +5202,6 @@ NS.RegisterNamedMob(193134, {
     summary = [=[
         Enkine the Voracious is a lava worm located in Waking Shores. It is summoned using Lava Spices, dropped from Lavaslurpers and Restless Lava, and fishing it from lava near an Obsidian Angler.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395240,
@@ -5363,7 +5250,7 @@ NS.RegisterNamedMob(194164, {
 -- === END: 194164 ===
 
 -- === ENTRY: 185490 ===
--- generated: fe5d9b7bf498
+-- generated: 30a7c35af305
 NS.RegisterNamedMob(185490, {
     name = "Entranced Water Elemental",
     subtitle = "Water elemental",
@@ -5379,7 +5266,6 @@ NS.RegisterNamedMob(185490, {
     summary = [=[
         The Entranced Water Elemental is a water elemental found at the Crumbling Life Archway on the Waking Shores. King Drippy is floating inside it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396084,
@@ -5402,7 +5288,7 @@ NS.RegisterNamedMob(185490, {
 -- === END: 185490 ===
 
 -- === ENTRY: 191944 ===
--- generated: 794cd0d0bc4a
+-- generated: 2fdef38beca1
 NS.RegisterNamedMob(191944, {
     name = "Erupting Lasher",
     subtitle = "Fire elemental",
@@ -5416,7 +5302,6 @@ NS.RegisterNamedMob(191944, {
         { "Status", "Killable" },
     },
     summary = [=[Erupting Lashers are fire elementals found in the Erupting Cavern on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383237,
@@ -5456,7 +5341,7 @@ NS.RegisterNamedMob(188280, {
 -- === END: 188280 ===
 
 -- === ENTRY: 187203 ===
--- generated: 0b7541a40cdd
+-- generated: 41add2a11aad
 NS.RegisterNamedMob(187203, {
     name = "Frozen Revenant",
     subtitle = "Ice revenant · Primalists",
@@ -5471,7 +5356,6 @@ NS.RegisterNamedMob(187203, {
         { "Status", "Killable" },
     },
     summary = [=[Frozen Revenants are ice revenants located in the Flashfrost Enclave in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387655,
@@ -5499,7 +5383,7 @@ NS.RegisterNamedMob(187203, {
 -- === END: 187203 ===
 
 -- === ENTRY: 196380 ===
--- generated: fdf7aa33cc64
+-- generated: 271db03e84a2
 NS.RegisterNamedMob(196380, {
     name = "Frizkon the Ancient",
     subtitle = "Proto-dragon",
@@ -5513,7 +5397,6 @@ NS.RegisterNamedMob(196380, {
         { "Status", "Killable" },
     },
     summary = [=[Frizkon the Ancient is a proto-dragon located at the Wild Preserve in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -5540,7 +5423,7 @@ NS.RegisterNamedMob(196380, {
 -- === END: 196380 ===
 
 -- === ENTRY: 186509 ===
--- generated: 89a35af92a74
+-- generated: 9036c8c12429
 NS.RegisterNamedMob(186509, {
     name = "Modak Flamespit",
     subtitle = "Djaradin · Qalashi tribe",
@@ -5555,7 +5438,6 @@ NS.RegisterNamedMob(186509, {
         { "Status", "Killable" },
     },
     summary = [=[Modak Flamespit is a djaradin located at the Burning Ascent in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368980,
@@ -5597,7 +5479,7 @@ NS.RegisterNamedMob(186509, {
 -- === END: 186509 ===
 
 -- === ENTRY: 187598 ===
--- generated: 01b0fafce67d
+-- generated: af7d54b42dff
 NS.RegisterNamedMob(187598, {
     name = "Rohzor Forgesmash",
     subtitle = "Djaradin · Qalashi",
@@ -5612,7 +5494,6 @@ NS.RegisterNamedMob(187598, {
         { "Status", "Killable" },
     },
     summary = [=[Rohzor Forgesmash is a djaradin located in the Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394423,
@@ -5645,7 +5526,7 @@ NS.RegisterNamedMob(187598, {
 -- === END: 187598 ===
 
 -- === ENTRY: 187089 ===
--- generated: 43d1a46183c4
+-- generated: 36af1b72d0e0
 NS.RegisterNamedMob(187089, {
     name = "Flashfrost Tarasek",
     subtitle = "Tarasek · Primalists",
@@ -5660,7 +5541,6 @@ NS.RegisterNamedMob(187089, {
         { "Status", "Killable" },
     },
     summary = [=[Flashfrost Tarasek are tarasek located in Flashfrost Assault in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390223,
@@ -5682,7 +5562,7 @@ NS.RegisterNamedMob(187089, {
 -- === END: 187089 ===
 
 -- === ENTRY: 193154 ===
--- generated: bea3933fb9f4
+-- generated: f540d864fb59
 NS.RegisterNamedMob(193154, {
     name = "Forgotten Gryphon",
     subtitle = "Gryphon",
@@ -5698,7 +5578,6 @@ NS.RegisterNamedMob(193154, {
     summary = [=[
         Forgotten Gryphon is a gryphon ghost located on a rise southwest of the Dragonscale Basecamp in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387205,
@@ -5735,7 +5614,7 @@ NS.RegisterNamedMob(193154, {
 -- === END: 193154 ===
 
 -- === ENTRY: 191364 ===
--- generated: a4948f7f8597
+-- generated: 2eaca86cb161
 NS.RegisterNamedMob(191364, {
     name = "Frenzied Ripple",
     subtitle = "Water elemental",
@@ -5749,7 +5628,6 @@ NS.RegisterNamedMob(191364, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Ripples are water elementals located at the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376426,
@@ -5767,7 +5645,7 @@ NS.RegisterNamedMob(191364, {
 -- === END: 191364 ===
 
 -- === ENTRY: 190144 ===
--- generated: 512d0412adef
+-- generated: 605541757c6e
 NS.RegisterNamedMob(190144, {
     name = "Fretful Riverbeast Elder",
     subtitle = "Riverbeast",
@@ -5781,7 +5659,6 @@ NS.RegisterNamedMob(190144, {
         { "Status", "Killable" },
     },
     summary = [=[Fretful Riverbeast Elder is a riverbeast located at the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395936,
@@ -5840,7 +5717,7 @@ NS.RegisterNamedMob(192136, {
 -- === END: 192136 ===
 
 -- === ENTRY: 186736 ===
--- generated: 4596d8abc806
+-- generated: fbb265009c6c
 NS.RegisterNamedMob(186736, {
     name = "Flame Sentry",
     subtitle = "Fire fury",
@@ -5856,7 +5733,6 @@ NS.RegisterNamedMob(186736, {
     summary = [=[
         The Flame Sentry is a fire fury found alongside the Grand Flame during stage 4 of the Siege on Dragonbane Keep on the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377923,
@@ -5877,7 +5753,7 @@ NS.RegisterNamedMob(186736, {
 -- === END: 186736 ===
 
 -- === ENTRY: 196826 ===
--- generated: 6d8c29195cff
+-- generated: 7aa3050d90dd
 NS.RegisterNamedMob(196826, {
     name = "Fragment of Cruelty",
     subtitle = "Black drakonid",
@@ -5893,7 +5769,6 @@ NS.RegisterNamedMob(196826, {
     summary = [=[
         The Fragment of Cruelty is a black drakonid that spawns at the Obsidian Observatory on the Waking Shores during Runs in the Family.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391470,
@@ -5945,7 +5820,7 @@ NS.RegisterNamedMob(196447, {
 -- === END: 196447 ===
 
 -- === ENTRY: 196825 ===
--- generated: a6e0d0407468
+-- generated: aca017f89306
 NS.RegisterNamedMob(196825, {
     name = "Fragment of Disloyalty",
     subtitle = "Black dragonspawn",
@@ -5961,7 +5836,6 @@ NS.RegisterNamedMob(196825, {
     summary = [=[
         The Fragment of Disloyalty is a black dragonspawn that spawns at the Obsidian Observatory on the Waking Shores during Runs in the Family.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377609,
@@ -5981,7 +5855,7 @@ NS.RegisterNamedMob(196825, {
 -- === END: 196825 ===
 
 -- === ENTRY: 196829 ===
--- generated: 10bd958ae43f
+-- generated: 2e4ddc348bc7
 NS.RegisterNamedMob(196829, {
     name = "Fragment of Insanity",
     subtitle = "Black dragonspawn",
@@ -5997,7 +5871,6 @@ NS.RegisterNamedMob(196829, {
     summary = [=[
         The Fragment of Insanity is a black dragonspawn that spawns at the Obsidian Observatory on the Waking Shores during Runs in the Family.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369193,
@@ -6015,7 +5888,7 @@ NS.RegisterNamedMob(196829, {
 -- === END: 196829 ===
 
 -- === ENTRY: 196442 ===
--- generated: 194f0d0e1f0e
+-- generated: 11a78b6c55fc
 NS.RegisterNamedMob(196442, {
     name = "Fragment of Jealousy",
     subtitle = "Black dragonspawn",
@@ -6031,7 +5904,6 @@ NS.RegisterNamedMob(196442, {
     summary = [=[
         The Fragment of Jealousy is a black dragonspawn that spawns at the Obsidian Observatory on the Waking Shores during Runs in the Family.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387388,
@@ -6049,7 +5921,7 @@ NS.RegisterNamedMob(196442, {
 -- === END: 196442 ===
 
 -- === ENTRY: 194240 ===
--- generated: 84795b880ccb
+-- generated: 250f1de52f34
 NS.RegisterNamedMob(194240, {
     name = "Gamgus",
     subtitle = "Magma snail",
@@ -6065,7 +5937,6 @@ NS.RegisterNamedMob(194240, {
     summary = [=[
         Gamgus is a magma snail that spawns at on the Waking Shores during Grand Hunts. Initially it is not attackable and surrounded by Dancing Lavas. Approaching it will cause it to emerge from its shell, knocking away the Dancing Lavas, and becoming attackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392230,
@@ -6081,7 +5952,7 @@ NS.RegisterNamedMob(194240, {
 -- === END: 194240 ===
 
 -- === ENTRY: galestrike_primalist ===
--- generated: 732c9d4c18e1
+-- generated: a0c0a58a6ad9
 NS.RegisterNamedMob("galestrike_primalist", {
     name = "Galestrike Primalist",
     subtitle = "Primalists",
@@ -6096,7 +5967,6 @@ NS.RegisterNamedMob("galestrike_primalist", {
     summary = [=[
         Galestrike Primalists are tauren night elves, jungle trolls, and vulpera located in the Flashfrost Enclave and Flashfrost Assault in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377765,
@@ -6139,7 +6009,7 @@ NS.RegisterNamedMob("galestrike_primalist", {
 -- === END: galestrike_primalist ===
 
 -- === ENTRY: 188009 ===
--- generated: d174f12deb93
+-- generated: d7564d156486
 NS.RegisterNamedMob(188009, {
     name = "Grand Flame",
     subtitle = "Djaradin",
@@ -6157,7 +6027,6 @@ NS.RegisterNamedMob(188009, {
 
         Grand Flame kept a journal where they wrote about binding a molten giant to the fort, though it was difficult to control. The giants' attempts to assault its captors with molten rocks, only served to amuse Grand Flame who then used those rocks to bind a large lava elemental, which was more manageable. They hoped that with practice they would eventually be able to control the giants as easily as the smaller elementals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368984,
@@ -6187,7 +6056,7 @@ NS.RegisterNamedMob(188009, {
 -- === END: 188009 ===
 
 -- === ENTRY: 187211 ===
--- generated: f4c943829045
+-- generated: dda21af5cc52
 NS.RegisterNamedMob(187211, {
     name = "Galestrike Proto-Dragon",
     subtitle = "Proto-dragon · Primalists",
@@ -6203,7 +6072,6 @@ NS.RegisterNamedMob(187211, {
         { "Status", "Killable" },
     },
     summary = [=[Galestrike Proto-Dragons are proto-dragons located in the Flashfrost Enclave in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396423,
@@ -6233,7 +6101,7 @@ NS.RegisterNamedMob(187211, {
 -- === END: 187211 ===
 
 -- === ENTRY: 193853 ===
--- generated: f974241f23c5
+-- generated: 95f34506df4c
 NS.RegisterNamedMob(193853, {
     name = "Galnmor",
     subtitle = "Lava worm",
@@ -6247,7 +6115,6 @@ NS.RegisterNamedMob(193853, {
         { "Status", "Killable" },
     },
     summary = [=[Galnmor is a lava worm that spawns at the Hornswog Hollow on the Waking Shores during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392472,
@@ -6302,7 +6169,7 @@ NS.RegisterNamedMob(184867, {
 -- === END: 184867 ===
 
 -- === ENTRY: 186511 ===
--- generated: ffdf87b638ef
+-- generated: ebaae9be364c
 NS.RegisterNamedMob(186511, {
     name = "Piercer Gigra",
     subtitle = "Djaradin",
@@ -6316,7 +6183,6 @@ NS.RegisterNamedMob(186511, {
         { "Status", "Killable" },
     },
     summary = [=[Piercer Gigra is a djaradin located at the Burning Ascent in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370104,
@@ -6358,7 +6224,7 @@ NS.RegisterNamedMob(186511, {
 -- === END: 186511 ===
 
 -- === ENTRY: 192178 ===
--- generated: 286e283e7023
+-- generated: 2c31500cda55
 NS.RegisterNamedMob(192178, {
     name = "Grazing Hornstrider",
     subtitle = "Hornstrider",
@@ -6372,7 +6238,6 @@ NS.RegisterNamedMob(192178, {
         { "Status", "Killable" },
     },
     summary = [=[Grazing Hornstrider are hornstriders located at the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375094,
@@ -6386,7 +6251,7 @@ NS.RegisterNamedMob(192178, {
 -- === END: 192178 ===
 
 -- === ENTRY: 191507 ===
--- generated: 07d4bc004eff
+-- generated: 454f62218c3d
 NS.RegisterNamedMob(191507, {
     name = "Gragza the Dragon-Breaker",
     subtitle = "Djaradin · Qalashi",
@@ -6401,7 +6266,6 @@ NS.RegisterNamedMob(191507, {
         { "Status", "Killable" },
     },
     summary = [=[Gragza the Dragon-Breaker is a djaradin located in Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393876,
@@ -6435,7 +6299,7 @@ NS.RegisterNamedMob(191507, {
 -- === END: 191507 ===
 
 -- === ENTRY: 193226 ===
--- generated: fb99261f2787
+-- generated: b83ba94bf217
 NS.RegisterNamedMob(193226, {
     name = "Gorjo the Crab Shackler",
     subtitle = "Gorloc · Soggymaw",
@@ -6450,7 +6314,6 @@ NS.RegisterNamedMob(193226, {
         { "Status", "Killable" },
     },
     summary = [=[Gorjo the Crab Shackler is a gorloc located in the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388869,
@@ -6504,7 +6367,7 @@ NS.RegisterNamedMob(193226, {
 -- === END: 193226 ===
 
 -- === ENTRY: 192741 ===
--- generated: 2f03e17ccd5a
+-- generated: 4519cda84d49
 NS.RegisterNamedMob(192741, {
     name = "Flamebreaker Grella",
     subtitle = "Djaradin · Qalashi",
@@ -6521,7 +6384,6 @@ NS.RegisterNamedMob(192741, {
     summary = [=[
         Flamebreaker Grella is a djaradin located in the Waking Shores. She was part of a Qalashi war party seemingly heading for the Ruby Life Pools. Also part of this party were: Brundin the Dragonbane, Scalemelter Dorbane, Stonefist Rejara and a Qalashi War Mammoth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370212,
@@ -6544,7 +6406,7 @@ NS.RegisterNamedMob(192741, {
 -- === END: 192741 ===
 
 -- === ENTRY: 197534 ===
--- generated: c88265e34700
+-- generated: bc150ba4e04a
 NS.RegisterNamedMob(197534, {
     name = "Gigantic Lava Thresher",
     subtitle = "Shark",
@@ -6558,7 +6420,6 @@ NS.RegisterNamedMob(197534, {
         { "Status", "Killable" },
     },
     summary = [=[Gigantic Lava Thresher is a shark located in Burning Ascent in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377971,
@@ -6636,7 +6497,7 @@ NS.RegisterNamedMob(189984, {
 -- === END: 189984 ===
 
 -- === ENTRY: 197211 ===
--- generated: d7c54a3a5713
+-- generated: 2d7432e73cf1
 NS.RegisterNamedMob(197211, {
     name = "Gurblbrblr the Invader",
     subtitle = "Gorloc · Cliffdrip",
@@ -6653,7 +6514,6 @@ NS.RegisterNamedMob(197211, {
     summary = [=[
         Gurblbrblr the Invader is a gorloc located in Cliffdrip Cave in the Waking Shores. He is standing on the back of a crab named Dripclaw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394291,
@@ -6684,7 +6544,7 @@ NS.RegisterNamedMob(197211, {
 -- === END: 197211 ===
 
 -- === ENTRY: 196770 ===
--- generated: 08f6d7ecc714
+-- generated: 6cdc42cde447
 NS.RegisterNamedMob(196770, {
     name = "Hotenoth",
     subtitle = "Black dragonspawn · Black dragonflight; Worldbreakers",
@@ -6701,7 +6561,6 @@ NS.RegisterNamedMob(196770, {
     summary = [=[
         Hotenoth is a black dragonspawn located in a cave at the Smoldering Perch in the Waking Shores. Using Worldbreaker Membership will turn her neutral to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387398,
@@ -6742,7 +6601,7 @@ NS.RegisterNamedMob(196770, {
 -- === END: 196770 ===
 
 -- === ENTRY: 186201 ===
--- generated: ab0c9f45024e
+-- generated: cd948b6ec54b
 NS.RegisterNamedMob(186201, {
     name = "Groth",
     subtitle = "Orc · Grymstone's bounty-hunter team",
@@ -6759,7 +6618,6 @@ NS.RegisterNamedMob(186201, {
     summary = [=[
         Groth is the only orc in Harkyn Grymstone's bounty-hunter team. Although not skilled with guns (unlike his two troll companions and his boss) he is an excellent tracker and a powerful warrior. His two-handed axe saved the group countless of times whilst fighting the Scourge. He and Harkyn are shown to be partners and the group's planners. It is believed this orc is Harkyn's second in command.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369454,
@@ -6788,7 +6646,7 @@ NS.RegisterNamedMob(186201, {
 -- === END: 186201 ===
 
 -- === ENTRY: 194994 ===
--- generated: 956c4b6fa5f2
+-- generated: b9d074594344
 NS.RegisterNamedMob(194994, {
     name = "Ol' Hestorath",
     subtitle = "Proto-dragon",
@@ -6802,7 +6660,6 @@ NS.RegisterNamedMob(194994, {
         { "Status", "Killable" },
     },
     summary = [=[Ol' Hestorath is a proto-dragon located at the top of a tower in Apex Canopy in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -6821,7 +6678,7 @@ NS.RegisterNamedMob(194994, {
 -- === END: 194994 ===
 
 -- === ENTRY: 193704 ===
--- generated: 7c1412a57a66
+-- generated: 9aba4af0447c
 NS.RegisterNamedMob(193704, {
     name = "Honmor",
     subtitle = "Mountain giant",
@@ -6835,7 +6692,6 @@ NS.RegisterNamedMob(193704, {
         { "Status", "Killable" },
     },
     summary = [=[Honmor is a mountain giant that spawns inside a cave at on the Waking Shores during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391326,
@@ -6894,7 +6750,7 @@ NS.RegisterNamedMob(192402, {
 -- === END: 192402 ===
 
 -- === ENTRY: 187204 ===
--- generated: 72e115d30179
+-- generated: 374b43268d19
 NS.RegisterNamedMob(187204, {
     name = "Grounded Primalist",
     subtitle = "Furbolg",
@@ -6908,7 +6764,6 @@ NS.RegisterNamedMob(187204, {
         { "Status", "Killable" },
     },
     summary = [=[Grounded Primalists are furbolgs located in the Flashfrost Enclave in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391915,
@@ -6949,7 +6804,7 @@ NS.RegisterNamedMob(187204, {
 -- === END: 187204 ===
 
 -- === ENTRY: 186200 ===
--- generated: d7a98db63f47
+-- generated: 46a18b58b27f
 NS.RegisterNamedMob(186200, {
     name = "Harkyn Grymstone",
     subtitle = "Dwarf · Grymstone's bounty-hunter team",
@@ -6966,7 +6821,6 @@ NS.RegisterNamedMob(186200, {
     summary = [=[
         Harkyn Grymstone is a determined dwarven dragon hunter. He's sought revenge against all dragons, regardless of their nature. Harkyn Grymstone has three odd companions in his team of fellow bounty hunters, Groth, Voll, and Snee.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369454,
@@ -7042,7 +6896,7 @@ NS.RegisterNamedMob(186200, {
 -- === END: 186200 ===
 
 -- === ENTRY: 191315 ===
--- generated: dfa2722a977b
+-- generated: c2fe3abfe4a1
 NS.RegisterNamedMob(191315, {
     name = "Herald of Frost",
     subtitle = "Ice elemental · Primalists",
@@ -7057,7 +6911,6 @@ NS.RegisterNamedMob(191315, {
         { "Status", "Killable" },
     },
     summary = [=[Herald of Frost are ice elementals located in Flashfrost Assault in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375617,
@@ -7083,7 +6936,7 @@ NS.RegisterNamedMob(191315, {
 -- === END: 191315 ===
 
 -- === ENTRY: 196385 ===
--- generated: a03b1517d1a2
+-- generated: 3284c1b8d19d
 NS.RegisterNamedMob(196385, {
     name = "Grod the Ancient",
     subtitle = "Proto-dragon",
@@ -7097,7 +6950,6 @@ NS.RegisterNamedMob(196385, {
         { "Status", "Killable" },
     },
     summary = [=[Grod the Ancient is a proto-dragon located at the Wild Preserve in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -7144,7 +6996,7 @@ NS.RegisterNamedMob(192176, {
 -- === END: 192176 ===
 
 -- === ENTRY: 191005 ===
--- generated: 95e7f5e7de87
+-- generated: 1b32500d8b43
 NS.RegisterNamedMob(191005, {
     name = "Hornswog Matriarch",
     subtitle = "Hornswog",
@@ -7158,7 +7010,6 @@ NS.RegisterNamedMob(191005, {
         { "Status", "Killable" },
     },
     summary = [=[Hornswog Matriarch is a hornswog located at the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -7181,7 +7032,7 @@ NS.RegisterNamedMob(191005, {
 -- === END: 191005 ===
 
 -- === ENTRY: 191476 ===
--- generated: 429633daf5a5
+-- generated: a5ccc5863d5c
 NS.RegisterNamedMob(191476, {
     name = "Searing Flame Harchek",
     subtitle = "Djaradin · Qalashi tribe",
@@ -7196,7 +7047,6 @@ NS.RegisterNamedMob(191476, {
         { "Status", "Killable" },
     },
     summary = [=[Searing Flame Harchek is a djaradin located at Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -7243,7 +7093,7 @@ NS.RegisterNamedMob(191476, {
 -- === END: 191476 ===
 
 -- === ENTRY: 196056 ===
--- generated: b2a8de04a79a
+-- generated: 9fb9b30a03f7
 NS.RegisterNamedMob(196056, {
     name = "Gushgut the Beaksinker",
     subtitle = "Water elemental",
@@ -7257,7 +7107,6 @@ NS.RegisterNamedMob(196056, {
         { "Status", "Killable" },
     },
     summary = [=[Gushgut the Beaksinker is a water elemental located in the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396084,
@@ -7356,7 +7205,7 @@ NS.RegisterNamedMob(186828, {
 -- === END: 186828 ===
 
 -- === ENTRY: 194878 ===
--- generated: 13eda609670f
+-- generated: 6a0979475081
 NS.RegisterNamedMob(194878, {
     name = "Hungry Hungry Lava",
     subtitle = "Ooze",
@@ -7372,7 +7221,6 @@ NS.RegisterNamedMob(194878, {
     summary = [=[
         The Hungry Hungry Lava is an ooze that spawns after a blacksmith throws three Appetizing Ingots into the lava at the Burning Ascent on the Waking Shores. After killing it, a Singed Chest will spawn containing a Molten Ingot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396107,
@@ -7418,7 +7266,7 @@ NS.RegisterNamedMob(186822, {
 -- === END: 186822 ===
 
 -- === ENTRY: 195160 ===
--- generated: ad248eafa5da
+-- generated: d1c15fe85254
 NS.RegisterNamedMob(195160, {
     name = "Igneous Wanderer",
     subtitle = "Stone giant",
@@ -7432,7 +7280,6 @@ NS.RegisterNamedMob(195160, {
         { "Status", "Killable" },
     },
     summary = [=[Igneous Wanderers are stone giants located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387950,
@@ -7457,7 +7304,7 @@ NS.RegisterNamedMob(195160, {
 -- === END: 195160 ===
 
 -- === ENTRY: 188447 ===
--- generated: d052f260ceb5
+-- generated: 41f8ec3cff56
 NS.RegisterNamedMob(188447, {
     name = "Jadzigeth",
     subtitle = "Proto-dragon · Primalists",
@@ -7473,7 +7320,6 @@ NS.RegisterNamedMob(188447, {
         { "Status", "Killable" },
     },
     summary = [=[Jadzigeth is a proto-dragon located in the Flashfrost Enclave in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392724,
@@ -7513,7 +7359,7 @@ NS.RegisterNamedMob(188447, {
 -- === END: 188447 ===
 
 -- === ENTRY: hungry_proto_drake ===
--- generated: af1de2a7c3d3
+-- generated: 4e4f47855ff3
 NS.RegisterNamedMob("hungry_proto_drake", {
     name = "Hungry Proto-Drake",
     subtitle = "Proto-dragon",
@@ -7527,7 +7373,6 @@ NS.RegisterNamedMob("hungry_proto_drake", {
         { "Status", "Killable" },
     },
     summary = [=[Hungry Proto-Drakes are proto-dragons located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387049,
@@ -7546,7 +7391,7 @@ NS.RegisterNamedMob("hungry_proto_drake", {
 -- === END: hungry_proto_drake ===
 
 -- === ENTRY: 189515 ===
--- generated: 9a4a38e9c119
+-- generated: 2f9781f56322
 NS.RegisterNamedMob(189515, {
     name = "Infused Proto-Drake",
     subtitle = "Proto-dragon",
@@ -7563,7 +7408,6 @@ NS.RegisterNamedMob(189515, {
     summary = [=[
         Infused Proto-Drakes are air-infused proto-dragons located at the Wild Preserve in the Waking Shores. They also spawn there during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369506,
@@ -7591,7 +7435,7 @@ NS.RegisterNamedMob(189515, {
 -- === END: 189515 ===
 
 -- === ENTRY: 188226 ===
--- generated: 7f5d911984d6
+-- generated: 3fc7d120fad0
 NS.RegisterNamedMob(188226, {
     name = "Melter Igneous",
     subtitle = "Lava worm",
@@ -7606,7 +7450,6 @@ NS.RegisterNamedMob(188226, {
         { "Status", "Killable" },
     },
     summary = [=[Melter Igneous is a lava worm located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385277,
@@ -7629,7 +7472,7 @@ NS.RegisterNamedMob(188226, {
 -- === END: 188226 ===
 
 -- === ENTRY: 191611 ===
--- generated: 4f99eed1d596
+-- generated: 2d4fa3b63a42
 NS.RegisterNamedMob(191611, {
     name = "Dragonhunter Igordan",
     subtitle = "Djaradin · Qalashi",
@@ -7644,7 +7487,6 @@ NS.RegisterNamedMob(191611, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonhunter Igordan is a djaradin located in Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369946,
@@ -7708,7 +7550,7 @@ NS.RegisterNamedMob(191731, {
 -- === END: 191731 ===
 
 -- === ENTRY: 186735 ===
--- generated: 4913537fadf5
+-- generated: ba16a996e923
 NS.RegisterNamedMob(186735, {
     name = "Inferna the Bound",
     subtitle = "Molten giant",
@@ -7724,7 +7566,6 @@ NS.RegisterNamedMob(186735, {
     summary = [=[
         Inferna the Bound is a molten giant located in Dragonbane Keep in the Waking Shores. It was bound to the fort by the djaradin there and attempted to kill its captors with molten rocks which did not faze the djaradin. Some of those molten rocks were then used by Grand Flame to bind a large lava elemental to their will who was more manageable though they hoped that with practice they would able to control the giant as well. Inferna was later defeated by the Obsidian Outcasts and their allies when Dragonbane Keep was besieged by them in order retake it from the djaradin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378453,
@@ -7772,7 +7613,7 @@ NS.RegisterNamedMob(194142, {
 -- === END: 194142 ===
 
 -- === ENTRY: 193747 ===
--- generated: 4466d1ea8362
+-- generated: d8182837e8b1
 NS.RegisterNamedMob(193747, {
     name = "Intrusive Swoglet",
     subtitle = "Hornswog",
@@ -7789,7 +7630,6 @@ NS.RegisterNamedMob(193747, {
     summary = [=[
         Intrusive Swoglets are hornswogs that spawn at the Apex Canopy on the Waking Shores during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378113,
@@ -7805,7 +7645,7 @@ NS.RegisterNamedMob(193747, {
 -- === END: 193747 ===
 
 -- === ENTRY: 193764 ===
--- generated: d04a515acede
+-- generated: 93b2dbad3bd3
 NS.RegisterNamedMob(193764, {
     name = "Intrusive Hornswog",
     subtitle = "Hornswog",
@@ -7821,7 +7661,6 @@ NS.RegisterNamedMob(193764, {
     summary = [=[
         Intrusive Hornswogs are hornswogs that spawn at the Apex Canopy on the Waking Shores during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -7864,7 +7703,7 @@ NS.RegisterNamedMob(196014, {
 -- === END: 196014 ===
 
 -- === ENTRY: 197501 ===
--- generated: 29d2c1217e56
+-- generated: 81dcc10922e6
 NS.RegisterNamedMob(197501, {
     name = "Krolkoth the Mountain",
     subtitle = "Proto-dragon",
@@ -7880,7 +7719,6 @@ NS.RegisterNamedMob(197501, {
     summary = [=[
         Krolkoth the Mountain is a proto-dragon found at the Flayscale Camp on the Waking Shores during Overcoming A Mountain: Krolkoth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393411,
@@ -7944,7 +7782,7 @@ NS.RegisterNamedMob(187923, {
 -- === END: 187923 ===
 
 -- === ENTRY: 188693 ===
--- generated: 8da3020b4835
+-- generated: bec6471bc9f2
 NS.RegisterNamedMob(188693, {
     name = "Boneshaper Jardak",
     subtitle = "Djaradin",
@@ -7958,7 +7796,6 @@ NS.RegisterNamedMob(188693, {
         { "Status", "Killable" },
     },
     summary = [=[Boneshaper Jardak is a djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394869,
@@ -8015,7 +7852,7 @@ NS.RegisterNamedMob(193001, {
 -- === END: 193001 ===
 
 -- === ENTRY: 197873 ===
--- generated: 75a53e27f3b9
+-- generated: 96363f4c1e60
 NS.RegisterNamedMob(197873, {
     name = "Lava Fury (Waking Shores)",
     subtitle = "Fire elemental",
@@ -8030,7 +7867,6 @@ NS.RegisterNamedMob(197873, {
         { "Status", "Killable" },
     },
     summary = [=[Lava Furies are fire elementals located at the Flayscale Camp in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370013,
@@ -8056,7 +7892,7 @@ NS.RegisterNamedMob(197873, {
 -- === END: 197873 ===
 
 -- === ENTRY: 191663 ===
--- generated: e27e7faf1dde
+-- generated: 5345cd01cc16
 NS.RegisterNamedMob(191663, {
     name = "Lava Burster (Waking Shores)",
     subtitle = "Lava worm",
@@ -8073,7 +7909,6 @@ NS.RegisterNamedMob(191663, {
     summary = [=[
         Lava Bursters are lava worms found in the Waking Shores. Elite versions are present in the Life-Binder Conservatory, while the non-elite version can be found south of Scalecracker Keep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403593,
@@ -8111,7 +7946,7 @@ NS.RegisterNamedMob(191663, {
 -- === END: 191663 ===
 
 -- === ENTRY: 196379 ===
--- generated: 6cfa039bc233
+-- generated: 0fcc79c0a076
 NS.RegisterNamedMob(196379, {
     name = "Khakad the Ancient",
     subtitle = "Proto-dragon",
@@ -8125,7 +7960,6 @@ NS.RegisterNamedMob(196379, {
         { "Status", "Killable" },
     },
     summary = [=[Khakad the Ancient is a proto-dragon located at the Wild Preserve in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396423,
@@ -8149,7 +7983,7 @@ NS.RegisterNamedMob(196379, {
 -- === END: 196379 ===
 
 -- === ENTRY: 186620 ===
--- generated: a0711ef7d0ff
+-- generated: b705ea4d1ddd
 NS.RegisterNamedMob(186620, {
     name = "Lava Crawler",
     subtitle = "Lava worm",
@@ -8163,7 +7997,6 @@ NS.RegisterNamedMob(186620, {
         { "Status", "Killable" },
     },
     summary = [=[Lava Crawlers are lava worms located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396159,
@@ -8191,7 +8024,7 @@ NS.RegisterNamedMob(186620, {
 -- === END: 186620 ===
 
 -- === ENTRY: 187209 ===
--- generated: 0a4c9675dc00
+-- generated: 659bfa6562e3
 NS.RegisterNamedMob(187209, {
     name = "Klozicc the Ascended",
     subtitle = "Furbolg · Primalists",
@@ -8206,7 +8039,6 @@ NS.RegisterNamedMob(187209, {
         { "Status", "Killable" },
     },
     summary = [=[Klozicc the Ascended is a furbolg located in the Flashfrost Enclave in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396775,
@@ -8264,7 +8096,7 @@ NS.RegisterNamedMob(182789, {
 -- === END: 182789 ===
 
 -- === ENTRY: 189210 ===
--- generated: 176b76d32d5f
+-- generated: 418341cf6fbd
 NS.RegisterNamedMob(189210, {
     name = "Juvenile Proto-Drake",
     subtitle = "Proto-dragon",
@@ -8281,7 +8113,6 @@ NS.RegisterNamedMob(189210, {
     summary = [=[
         Juvenile Proto-Drakes are proto-dragons located at the Wild Preserve in the Waking Shores. They are also found at the Steelcliff Passage in Thaldraszus during Cataloging Thaldraszus (Algeth'era Court).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386991,
@@ -8341,7 +8172,7 @@ NS.RegisterNamedMob(192185, {
 -- === END: 192185 ===
 
 -- === ENTRY: 193198 ===
--- generated: 1ab8b75a1382
+-- generated: 149790350221
 NS.RegisterNamedMob(193198, {
     name = "Captain Lancer",
     subtitle = "Djaradin",
@@ -8357,7 +8188,6 @@ NS.RegisterNamedMob(193198, {
     summary = [=[
         Captain Lancer is a djaradin located on the southern tip of the Dragonbane Keep just near Apex Canopy in the Waking Shores. She always spawns immediately after the conclusion of the Siege on Dragonbane Keep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394623,
@@ -8438,7 +8268,7 @@ NS.RegisterNamedMob(207567, {
 -- === END: 207567 ===
 
 -- === ENTRY: 193025 ===
--- generated: b3aef90c7dfe
+-- generated: df33bba68e71
 NS.RegisterNamedMob(193025, {
     name = "Lago the Drowned",
     subtitle = "Skeletal orc",
@@ -8454,7 +8284,6 @@ NS.RegisterNamedMob(193025, {
     summary = [=[
         Lago the Drowned is a skeletal orc guarding Riptide Brew in a cave south of Ruby Life Pools in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258162,
@@ -8488,7 +8317,7 @@ NS.RegisterNamedMob(189737, {
 -- === END: 189737 ===
 
 -- === ENTRY: 186570 ===
--- generated: d457252d07e2
+-- generated: f3afb7d71789
 NS.RegisterNamedMob(186570, {
     name = "Lava Elemental (Waking Shores)",
     subtitle = "Fire fury",
@@ -8503,7 +8332,6 @@ NS.RegisterNamedMob(186570, {
         { "Status", "Killable" },
     },
     summary = [=[Lava Elementals are fire furies found at Scalecracker Keep on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377923,
@@ -8576,7 +8404,7 @@ NS.RegisterNamedMob(193138, {
 -- === END: 193138 ===
 
 -- === ENTRY: 186823 ===
--- generated: ec4706ef4225
+-- generated: eaee41ddd4e4
 NS.RegisterNamedMob(186823, {
     name = "Lavacaller Primalist",
     subtitle = "Primalists",
@@ -8589,7 +8417,6 @@ NS.RegisterNamedMob(186823, {
         { "Status", "Killable" },
     },
     summary = [=[Lavacaller Primalists are found at the Life-Binder Conservatory in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378012,
@@ -8634,7 +8461,7 @@ NS.RegisterNamedMob(186823, {
 -- === END: 186823 ===
 
 -- === ENTRY: 196680 ===
--- generated: f49474157dd3
+-- generated: b623701b0b4c
 NS.RegisterNamedMob(196680, {
     name = "Liftenoth",
     subtitle = "Black dragonspawn · Black dragonflight; Worldbreakers",
@@ -8651,7 +8478,6 @@ NS.RegisterNamedMob(196680, {
     summary = [=[
         Liftenoth is a black dragonspawn located in a cave at the Smoldering Perch in the Waking Shores. Using Worldbreaker Membership will turn her neutral to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387398,
@@ -8692,7 +8518,7 @@ NS.RegisterNamedMob(196680, {
 -- === END: 196680 ===
 
 -- === ENTRY: 197260 ===
--- generated: 1205248086cf
+-- generated: ee61a4fcd941
 NS.RegisterNamedMob(197260, {
     name = "Flameshaper Lorak",
     subtitle = "Djaradin",
@@ -8708,7 +8534,6 @@ NS.RegisterNamedMob(197260, {
     summary = [=[
         Flameshaper Lorak is a djaradin located in Scalecracker Keep in the Waking Shores. He leads an attack on the Uktulut tuskarr, and Guard Hakota asks adventurers to kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368980,
@@ -8726,7 +8551,7 @@ NS.RegisterNamedMob(197260, {
 -- === END: 197260 ===
 
 -- === ENTRY: lava_phoenix ===
--- generated: 7828f0a995ae
+-- generated: d1bf28bf76c4
 NS.RegisterNamedMob("lava_phoenix", {
     name = "Lava Phoenix",
     subtitle = "Molten phoenix",
@@ -8740,7 +8565,6 @@ NS.RegisterNamedMob("lava_phoenix", {
         { "Status", "Killable" },
     },
     summary = [=[Lava Phoenixes are molten phoenixes located in the Waking Shores and Zaralek Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369921,
@@ -8758,7 +8582,7 @@ NS.RegisterNamedMob("lava_phoenix", {
 -- === END: lava_phoenix ===
 
 -- === ENTRY: 192930 ===
--- generated: 34499480a285
+-- generated: 67d15c3e76ad
 NS.RegisterNamedMob(192930, {
     name = "Lava Thresher",
     subtitle = "Thresher shark",
@@ -8772,7 +8596,6 @@ NS.RegisterNamedMob(192930, {
         { "Status", "Killable" },
     },
     summary = [=[Lava Threshers are thresher sharks located in the lava at the Burning Ascent in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377971,
@@ -8835,7 +8658,7 @@ NS.RegisterNamedMob(189756, {
 -- === END: 189756 ===
 
 -- === ENTRY: 191672 ===
--- generated: 150f07de02b3
+-- generated: d66315fa2e6e
 NS.RegisterNamedMob(191672, {
     name = "Lava Tarantula",
     subtitle = "Tarantula",
@@ -8850,7 +8673,6 @@ NS.RegisterNamedMob(191672, {
         { "Status", "Killable" },
     },
     summary = [=[Lava Tarantulas are tarantulas located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384471,
@@ -8870,7 +8692,7 @@ NS.RegisterNamedMob(191672, {
 -- === END: 191672 ===
 
 -- === ENTRY: 191880 ===
--- generated: 5b1da14b410e
+-- generated: 52d9c25fea1c
 NS.RegisterNamedMob(191880, {
     name = "Lounging Hornswog",
     subtitle = "Hornswog",
@@ -8884,7 +8706,6 @@ NS.RegisterNamedMob(191880, {
         { "Status", "Killable" },
     },
     summary = [=[Lounging Hornswogs are hornswogs located south of Hornswog Hollow in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377140,
@@ -8904,7 +8725,7 @@ NS.RegisterNamedMob(191880, {
 -- === END: 191880 ===
 
 -- === ENTRY: 193266 ===
--- generated: d0d6d2734c0b
+-- generated: c271f30b36cb
 NS.RegisterNamedMob(193266, {
     name = "Lepidoralia the Resplendent",
     subtitle = "Butterfly",
@@ -8920,7 +8741,6 @@ NS.RegisterNamedMob(193266, {
     summary = [=[
         Lepidoralia the Resplendent is a butterflies located in the Fluttering Cavern in the Waking Shores. It is spawned by assisting Collector Zik catch Reveling Shimmerwings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173608,
@@ -8953,7 +8773,7 @@ NS.RegisterNamedMob(193266, {
 -- === END: 193266 ===
 
 -- === ENTRY: 193378 ===
--- generated: 31e67232f594
+-- generated: 17ba818329c8
 NS.RegisterNamedMob(193378, {
     name = "Leapmaize Ambusher",
     subtitle = "Hornswog",
@@ -8969,7 +8789,6 @@ NS.RegisterNamedMob(193378, {
     summary = [=[
         Leapmaize Ambushers are hornswogs that sometimes spawn upon interacting with a Wild Leapmaize at the Hornswog Hollow on the Waking Shores during Navigating the Leapmaize.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -8990,7 +8809,7 @@ NS.RegisterNamedMob(193378, {
 -- === END: 193378 ===
 
 -- === ENTRY: 192175 ===
--- generated: cb2119909670
+-- generated: 77649e889ae1
 NS.RegisterNamedMob(192175, {
     name = "Lively Marmoni",
     subtitle = "Marmoni",
@@ -9006,7 +8825,6 @@ NS.RegisterNamedMob(192175, {
     summary = [=[
         Lively Marmoni are marmoni found at several locations in south and southwestern Waking Shores. They will throw fruit at nearby players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377443,
@@ -9047,7 +8865,7 @@ NS.RegisterNamedMob(198483, {
 -- === END: 198483 ===
 
 -- === ENTRY: 188294 ===
--- generated: 2a023a73e46a
+-- generated: f53096d8abbf
 NS.RegisterNamedMob(188294, {
     name = "Lushmeadow Grazer",
     subtitle = "Vorquin",
@@ -9062,7 +8880,6 @@ NS.RegisterNamedMob(188294, {
         { "Status", "Killable" },
     },
     summary = [=[Lushmeadow Grazers are vorquin found at the Apex Canopy and Genesis Falls on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -9076,7 +8893,7 @@ NS.RegisterNamedMob(188294, {
 -- === END: 188294 ===
 
 -- === ENTRY: 188524 ===
--- generated: ab1be183eb06
+-- generated: 7fa9a9c0a174
 NS.RegisterNamedMob(188524, {
     name = "Lushmeadow Stag",
     subtitle = "Vorquin",
@@ -9091,7 +8908,6 @@ NS.RegisterNamedMob(188524, {
         { "Status", "Killable" },
     },
     summary = [=[Lushmeadow Stags are vorquin found at the Apex Canopy and Genesis Falls on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -9105,7 +8921,7 @@ NS.RegisterNamedMob(188524, {
 -- === END: 188524 ===
 
 -- === ENTRY: 193152 ===
--- generated: b6e10fcf5ec2
+-- generated: 0b7f2dff37ca
 NS.RegisterNamedMob(193152, {
     name = "Massive Magmashell",
     subtitle = "Chitterspine",
@@ -9121,7 +8937,6 @@ NS.RegisterNamedMob(193152, {
     summary = [=[
         Massive Magmashell is a rare elite chitterspine located south of Dragonbane Keep in the Waking Shores. This rare is on the 14-hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395177,
@@ -9163,7 +8978,7 @@ NS.RegisterNamedMob(193152, {
 -- === END: 193152 ===
 
 -- === ENTRY: 191678 ===
--- generated: a7b6a61da4c6
+-- generated: f983b48d054e
 NS.RegisterNamedMob(191678, {
     name = "Magmammoth Crusher",
     subtitle = "Magmammoth",
@@ -9179,7 +8994,6 @@ NS.RegisterNamedMob(191678, {
     summary = [=[
         Magmammoth Crushers are magmammoths located in Scalecracker Keep, Emberflow, and Burning Ascent in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370054,
@@ -9198,7 +9012,7 @@ NS.RegisterNamedMob(191678, {
 -- === END: 191678 ===
 
 -- === ENTRY: 193290 ===
--- generated: 5577d87d4b3a
+-- generated: 555eb593550e
 NS.RegisterNamedMob(193290, {
     name = "Magma Bubble",
     subtitle = "Ooze",
@@ -9212,7 +9026,6 @@ NS.RegisterNamedMob(193290, {
         { "Status", "Killable" },
     },
     summary = [=[Magma Bubbles are oozes located in Dragonbane Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370042,
@@ -9228,7 +9041,7 @@ NS.RegisterNamedMob(193290, {
 -- === END: 193290 ===
 
 -- === ENTRY: 196758 ===
--- generated: 9a7755536a0a
+-- generated: 5bc50b646da6
 NS.RegisterNamedMob(196758, {
     name = "Magma Skitter",
     subtitle = "Tarantula",
@@ -9242,7 +9055,6 @@ NS.RegisterNamedMob(196758, {
         { "Status", "Killable" },
     },
     summary = [=[Magma Skitters are lava tarantulas located at the Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384471,
@@ -9262,7 +9074,7 @@ NS.RegisterNamedMob(196758, {
 -- === END: 196758 ===
 
 -- === ENTRY: 191820 ===
--- generated: 13d6ee1dfd58
+-- generated: bdd0e67e868f
 NS.RegisterNamedMob(191820, {
     name = "Massive Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -9276,7 +9088,6 @@ NS.RegisterNamedMob(191820, {
         { "Status", "Killable" },
     },
     summary = [=[Massive Proto-Dragons are proto-dragons located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396432,
@@ -9290,7 +9101,7 @@ NS.RegisterNamedMob(191820, {
 -- === END: 191820 ===
 
 -- === ENTRY: 191696 ===
--- generated: 364c8176f644
+-- generated: a94e072cde7f
 NS.RegisterNamedMob(191696, {
     name = "Mature Basilisk",
     subtitle = "Basilisk",
@@ -9304,7 +9115,6 @@ NS.RegisterNamedMob(191696, {
         { "Status", "Killable" },
     },
     summary = [=[Mature Basilisks are basilisks located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374192,
@@ -9324,7 +9134,7 @@ NS.RegisterNamedMob(191696, {
 -- === END: 191696 ===
 
 -- === ENTRY: 194912 ===
--- generated: 56c0ef8ca5fc
+-- generated: 3ed1f55eaa8f
 NS.RegisterNamedMob(194912, {
     name = "Magmammoth Breaker",
     subtitle = "Magmammoth",
@@ -9340,7 +9150,6 @@ NS.RegisterNamedMob(194912, {
     summary = [=[
         Magmammoth Breaker is a magmammoth located in Dragonbane Keep in the Waking Shores. It is ridden by a djaradin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370054,
@@ -9359,7 +9168,7 @@ NS.RegisterNamedMob(194912, {
 -- === END: 194912 ===
 
 -- === ENTRY: magmammoth_bull ===
--- generated: c2a2ed9b9184
+-- generated: 46f485cc08b6
 NS.RegisterNamedMob("magmammoth_bull", {
     name = "Magmammoth Bull",
     subtitle = "Magmammoth · Qalashi tribe",
@@ -9376,7 +9185,6 @@ NS.RegisterNamedMob("magmammoth_bull", {
     summary = [=[
         Magmammoth Bulls are magmammoths located in the Waking Shores. They can be found at Scalecracker Keep, Emberflow, and the Burning Ascent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370054,
@@ -9405,7 +9213,7 @@ NS.RegisterNamedMob("magmammoth_bull", {
 -- === END: magmammoth_bull ===
 
 -- === ENTRY: magmammoth_calf ===
--- generated: 0e0774838701
+-- generated: 761fbb52d382
 NS.RegisterNamedMob("magmammoth_calf", {
     name = "Magmammoth Calf",
     subtitle = "Magmammoth · Qalashi tribe",
@@ -9420,7 +9228,6 @@ NS.RegisterNamedMob("magmammoth_calf", {
         { "Status", "Killable" },
     },
     summary = [=[Magmammoth Calves are magmammoths located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -9442,7 +9249,7 @@ NS.RegisterNamedMob("magmammoth_calf", {
 -- === END: magmammoth_calf ===
 
 -- === ENTRY: 193923 ===
--- generated: 4a9553de691e
+-- generated: 0f20e52cbfc3
 NS.RegisterNamedMob(193923, {
     name = "Mature Obsidian Hornswog",
     subtitle = "Hornswog",
@@ -9456,7 +9263,6 @@ NS.RegisterNamedMob(193923, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Obsidian Hornswogs are hornswogs located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -9476,7 +9282,7 @@ NS.RegisterNamedMob(193923, {
 -- === END: 193923 ===
 
 -- === ENTRY: mature_riverbeast ===
--- generated: 809b0ee798d4
+-- generated: 4dbe1b20d357
 NS.RegisterNamedMob("mature_riverbeast", {
     name = "Mature Riverbeast",
     subtitle = "Riverbeast",
@@ -9490,7 +9296,6 @@ NS.RegisterNamedMob("mature_riverbeast", {
         { "Status", "Killable" },
     },
     summary = [=[Mature Riverbeasts are riverbeasts located at the Wild Feeding Pits in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -9513,7 +9318,7 @@ NS.RegisterNamedMob("mature_riverbeast", {
 -- === END: mature_riverbeast ===
 
 -- === ENTRY: 186827 ===
--- generated: 0f3164c7e630
+-- generated: 9c0f25f49bed
 NS.RegisterNamedMob(186827, {
     name = "Magmaton",
     subtitle = "Molten giant",
@@ -9527,7 +9332,6 @@ NS.RegisterNamedMob(186827, {
         { "Status", "Killable" },
     },
     summary = [=[Magmaton is a molten giant located at the Burning Ascent in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394494,
@@ -9566,7 +9370,7 @@ NS.RegisterNamedMob(186827, {
 -- === END: 186827 ===
 
 -- === ENTRY: 191619 ===
--- generated: 13d882aac9ae
+-- generated: 65841ccd8f8e
 NS.RegisterNamedMob(191619, {
     name = "Mature Hornswog",
     subtitle = "Hornswog",
@@ -9580,7 +9384,6 @@ NS.RegisterNamedMob(191619, {
         { "Status", "Killable" },
     },
     summary = [=[Mature Hornswogs are hornswogs located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -9600,7 +9403,7 @@ NS.RegisterNamedMob(191619, {
 -- === END: 191619 ===
 
 -- === ENTRY: 191826 ===
--- generated: c386bc3bde4a
+-- generated: 133c258f6aee
 NS.RegisterNamedMob(191826, {
     name = "Mature Thunder Lizard",
     subtitle = "Thunder lizard",
@@ -9614,7 +9417,6 @@ NS.RegisterNamedMob(191826, {
         { "Status", "Killable" },
     },
     summary = [=[Mature Thunder Lizards are thunder lizards located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392665,
@@ -9635,7 +9437,7 @@ NS.RegisterNamedMob(191826, {
 -- === END: 191826 ===
 
 -- === ENTRY: 192169 ===
--- generated: a36a31cd7155
+-- generated: 6e4d0d1effc9
 NS.RegisterNamedMob(192169, {
     name = "Mature Slyvern",
     subtitle = "Slyvern",
@@ -9649,7 +9451,6 @@ NS.RegisterNamedMob(192169, {
         { "Status", "Killable" },
     },
     summary = [=[Mature Slyverns are slyverns found in central and southwestern Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377421,
@@ -9668,7 +9469,7 @@ NS.RegisterNamedMob(192169, {
 -- === END: 192169 ===
 
 -- === ENTRY: 181875 ===
--- generated: f8d400f47d0b
+-- generated: 80c4b1637a27
 NS.RegisterNamedMob(181875, {
     name = "Olphis the Molten",
     subtitle = "Magmammoth",
@@ -9682,7 +9483,6 @@ NS.RegisterNamedMob(181875, {
         { "Status", "Killable" },
     },
     summary = [=[Olphis the Molten is a magmammoth located in the Burning Ascent in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412700,
@@ -9717,7 +9517,7 @@ NS.RegisterNamedMob(181875, {
 -- === END: 181875 ===
 
 -- === ENTRY: 186777 ===
--- generated: e3ab773cc652
+-- generated: bba1f12f7e15
 NS.RegisterNamedMob(186777, {
     name = "Meatgrinder Sotok",
     subtitle = "Djaradin",
@@ -9731,7 +9531,6 @@ NS.RegisterNamedMob(186777, {
         { "Status", "Killable" },
     },
     summary = [=[Meatgrinder Sotok is a djaradin located in Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392594,
@@ -9776,7 +9575,7 @@ NS.RegisterNamedMob(186777, {
 -- === END: 186777 ===
 
 -- === ENTRY: 196381 ===
--- generated: eea5d4af8b6d
+-- generated: 31deae1e0509
 NS.RegisterNamedMob(196381, {
     name = "Mellg the Ancient",
     subtitle = "Proto-dragon",
@@ -9790,7 +9589,6 @@ NS.RegisterNamedMob(196381, {
         { "Status", "Killable" },
     },
     summary = [=[Mellg the Ancient is a proto-dragon located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396475,
@@ -9837,7 +9635,7 @@ NS.RegisterNamedMob(198864, {
 -- === END: 198864 ===
 
 -- === ENTRY: 193256 ===
--- generated: 6e2f953a09bf
+-- generated: 4e525a0917c9
 NS.RegisterNamedMob(193256, {
     name = "Nulltheria the Void Gazer",
     subtitle = "Dragon",
@@ -9851,7 +9649,6 @@ NS.RegisterNamedMob(193256, {
         { "Status", "Killable" },
     },
     summary = [=[Nulltheria the Void Gazer is a dragon located at the Concord Observatory in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383851,
@@ -9887,7 +9684,7 @@ NS.RegisterNamedMob(193256, {
 -- === END: 193256 ===
 
 -- === ENTRY: 193443 ===
--- generated: 0e2b40383359
+-- generated: ed04bc9d3d4d
 NS.RegisterNamedMob(193443, {
     name = "Molka The Grinder",
     subtitle = "Djaradin",
@@ -9901,7 +9698,6 @@ NS.RegisterNamedMob(193443, {
         { "Status", "Killable" },
     },
     summary = [=[Molka The Grinder is a djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395061,
@@ -9936,7 +9732,7 @@ NS.RegisterNamedMob(193443, {
 -- === END: 193443 ===
 
 -- === ENTRY: 194225 ===
--- generated: c0947eb94e00
+-- generated: 99b12e81ecce
 NS.RegisterNamedMob(194225, {
     name = "Muugurv",
     subtitle = "Salamanther",
@@ -9952,7 +9748,6 @@ NS.RegisterNamedMob(194225, {
     summary = [=[
         Muugurv is a salamanther that spawns at on the Waking Shores during Grand Hunts. It will spawn after petting the Tired Riverbeast Calf, becoming attackable after it kills the calf.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392132,
@@ -9975,7 +9770,7 @@ NS.RegisterNamedMob(194225, {
 -- === END: 194225 ===
 
 -- === ENTRY: molten_primalist ===
--- generated: 52c937909eae
+-- generated: 4df4bab54990
 NS.RegisterNamedMob("molten_primalist", {
     name = "Molten Primalist",
     subtitle = "Primalists",
@@ -9988,7 +9783,6 @@ NS.RegisterNamedMob("molten_primalist", {
         { "Status", "Killable" },
     },
     summary = [=[Molten Primalists are found at the Life-Binder Conservatory in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378150,
@@ -10035,7 +9829,7 @@ NS.RegisterNamedMob("molten_primalist", {
 -- === END: molten_primalist ===
 
 -- === ENTRY: 187868 ===
--- generated: 1d472f3a7280
+-- generated: a178f8aa7e06
 NS.RegisterNamedMob(187868, {
     name = "Molten Uprising",
     subtitle = "Fire elemental",
@@ -10049,7 +9843,6 @@ NS.RegisterNamedMob(187868, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Uprisings are fire elementals located at the Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391849,
@@ -10063,7 +9856,7 @@ NS.RegisterNamedMob(187868, {
 -- === END: 187868 ===
 
 -- === ENTRY: 193687 ===
--- generated: b3de03cb1375
+-- generated: c78a20ebe6dd
 NS.RegisterNamedMob(193687, {
     name = "Mawgor",
     subtitle = "Proto-dragon",
@@ -10077,7 +9870,6 @@ NS.RegisterNamedMob(193687, {
         { "Status", "Killable" },
     },
     summary = [=[Mawgor is a proto-dragon located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -10120,7 +9912,7 @@ NS.RegisterNamedMob(193925, {
 -- === END: 193925 ===
 
 -- === ENTRY: 193263 ===
--- generated: 856e1bb431c3
+-- generated: 560da71ae449
 NS.RegisterNamedMob(193263, {
     name = "Helmet Missingway",
     subtitle = "Monkey",
@@ -10136,7 +9928,6 @@ NS.RegisterNamedMob(193263, {
     summary = [=[
         Helmet Missingway is a monkey located north of Dragonscale Basecamp in the Waking Shores. After being defeated, he turns , runs away, and leaves behind a chest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386325,
@@ -10166,7 +9957,7 @@ NS.RegisterNamedMob(193263, {
 -- === END: 193263 ===
 
 -- === ENTRY: 190718 ===
--- generated: 5bdc76597c1c
+-- generated: af8273c35710
 NS.RegisterNamedMob(190718, {
     name = "Monsoo, The Boiling Rage",
     subtitle = "Water revenant",
@@ -10182,7 +9973,6 @@ NS.RegisterNamedMob(190718, {
     summary = [=[
         Monsoo, The Boiling Rage is a water revenant found at the Overflowing Rapids on the Waking Shores. Initially frozen and unattackable, Primalist Arlin has to be killed in order to unfreeze and attack it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375385,
@@ -10236,7 +10026,7 @@ NS.RegisterNamedMob(190698, {
 -- === END: 190698 ===
 
 -- === ENTRY: 188039 ===
--- generated: 5bed53f0a53b
+-- generated: fcd4fc6d6a8b
 NS.RegisterNamedMob(188039, {
     name = "Muckjaw Basilisk",
     subtitle = "Basilisk",
@@ -10251,7 +10041,6 @@ NS.RegisterNamedMob(188039, {
         { "Status", "Killable" },
     },
     summary = [=[Muckjaw Basilisks are basilisks found at the Apex Canopy on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374719,
@@ -10267,7 +10056,7 @@ NS.RegisterNamedMob(188039, {
 -- === END: 188039 ===
 
 -- === ENTRY: 185496 ===
--- generated: 439bd595133b
+-- generated: 3dfb88abfe8f
 NS.RegisterNamedMob(185496, {
     name = "Primal Dropling",
     subtitle = "Water elemental",
@@ -10281,7 +10070,6 @@ NS.RegisterNamedMob(185496, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Droplings are water elementals located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376426,
@@ -10295,7 +10083,7 @@ NS.RegisterNamedMob(185496, {
 -- === END: 185496 ===
 
 -- === ENTRY: 189289 ===
--- generated: 19e45ac0f5df
+-- generated: 4c197946c70b
 NS.RegisterNamedMob(189289, {
     name = "Penumbrus",
     subtitle = "Earth fury",
@@ -10311,7 +10099,6 @@ NS.RegisterNamedMob(189289, {
     summary = [=[
         Penumbrus is a earth fury located in the halls below the Obsidian Throne in the Waking Shores. An Ancient Stone is found nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393478,
@@ -10351,7 +10138,7 @@ NS.RegisterNamedMob(189289, {
 -- === END: 189289 ===
 
 -- === ENTRY: 188014 ===
--- generated: 9975cfde1262
+-- generated: 609e5b33a123
 NS.RegisterNamedMob(188014, {
     name = "Pitchstone Rumbler",
     subtitle = "Earth elemental",
@@ -10365,7 +10152,6 @@ NS.RegisterNamedMob(188014, {
         { "Status", "Killable" },
     },
     summary = [=[Pitchstone Rumblers are earth elementals located in the Cindershard Seam in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381570,
@@ -10383,7 +10169,7 @@ NS.RegisterNamedMob(188014, {
 -- === END: 188014 ===
 
 -- === ENTRY: 187321 ===
--- generated: 0ebf893491c2
+-- generated: f24d7bc97758
 NS.RegisterNamedMob(187321, {
     name = "Primal Lava Elemental",
     subtitle = "Lava elemental",
@@ -10397,7 +10183,6 @@ NS.RegisterNamedMob(187321, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Lava Elementals are lava elementals located near Wingrest Embassy in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383237,
@@ -10443,7 +10228,7 @@ NS.RegisterNamedMob(190741, {
 -- === END: 190741 ===
 
 -- === ENTRY: 186512 ===
--- generated: 001f606f3cee
+-- generated: 49d82d1d4cac
 NS.RegisterNamedMob(186512, {
     name = "Pirdan The Blinder",
     subtitle = "Djaradin",
@@ -10457,7 +10242,6 @@ NS.RegisterNamedMob(186512, {
         { "Status", "Killable" },
     },
     summary = [=[Pirdan The Blinder is a djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368980,
@@ -10531,7 +10315,7 @@ NS.RegisterNamedMob(188041, {
 -- === END: 188041 ===
 
 -- === ENTRY: primal_earth_elemental_waking_shores ===
--- generated: c9bb66a14e92
+-- generated: 4a31362bad2c
 NS.RegisterNamedMob("primal_earth_elemental_waking_shores", {
     name = "Primal Earth Elemental (Waking Shores)",
     subtitle = "Earth elemental",
@@ -10545,7 +10329,6 @@ NS.RegisterNamedMob("primal_earth_elemental_waking_shores", {
         { "Status", "Killable" },
     },
     summary = [=[Primal Earth Elementals are earth elementals located in the Quaking Cavern in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378397,
@@ -10563,7 +10346,7 @@ NS.RegisterNamedMob("primal_earth_elemental_waking_shores", {
 -- === END: primal_earth_elemental_waking_shores ===
 
 -- === ENTRY: primal_avalanche ===
--- generated: f283075d0aa4
+-- generated: 836fa243ea46
 NS.RegisterNamedMob("primal_avalanche", {
     name = "Primal Avalanche",
     subtitle = "Earth elemental · Primalists",
@@ -10578,7 +10361,6 @@ NS.RegisterNamedMob("primal_avalanche", {
         { "Status", "Killable" },
     },
     summary = [=[Primal Avalanches are earth elementals located in Flashfrost Assault in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375820,
@@ -10617,7 +10399,7 @@ NS.RegisterNamedMob("primal_avalanche", {
 -- === END: primal_avalanche ===
 
 -- === ENTRY: 196495 ===
--- generated: 0d1ed245802d
+-- generated: 4be02e7e9b60
 NS.RegisterNamedMob(196495, {
     name = "Over-Pollinated Lasher",
     subtitle = "Lasher",
@@ -10633,7 +10415,6 @@ NS.RegisterNamedMob(196495, {
     summary = [=[
         Over-Pollinated Lashers are lashers that spawn after pruning Overgrown Shrubs at the Ruby Life Pools on the Waking Shores during Just a Trim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389251,
@@ -10647,7 +10428,7 @@ NS.RegisterNamedMob(196495, {
 -- === END: 196495 ===
 
 -- === ENTRY: 191099 ===
--- generated: a723088d76a0
+-- generated: b046edfc366d
 NS.RegisterNamedMob(191099, {
     name = "Overzealous Bloom",
     subtitle = "Lasher",
@@ -10663,7 +10444,6 @@ NS.RegisterNamedMob(191099, {
     summary = [=[
         Overzealous Blooms are lashers that spawn when interacting with Fragrant Dragonflowers at the Ruby Life Pools on the Waking Shores during Helpful Harvest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389251,
@@ -10681,7 +10461,7 @@ NS.RegisterNamedMob(191099, {
 -- === END: 191099 ===
 
 -- === ENTRY: 188372 ===
--- generated: 6cbef4cc53fd
+-- generated: ec2b3e717046
 NS.RegisterNamedMob(188372, {
     name = "Primal Tarasek",
     subtitle = "Tarasek · Primalists",
@@ -10697,7 +10477,6 @@ NS.RegisterNamedMob(188372, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Tarasek are tarasek located in the Life-Binder Conservatory in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369157,
@@ -10741,7 +10520,7 @@ NS.RegisterNamedMob(188372, {
 -- === END: 188372 ===
 
 -- === ENTRY: 191104 ===
--- generated: eb60bfb97b56
+-- generated: 0fbdffb5e48d
 NS.RegisterNamedMob(191104, {
     name = "Primal Scythid",
     subtitle = "Scythid",
@@ -10756,7 +10535,6 @@ NS.RegisterNamedMob(191104, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Scythid are scythid located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375919,
@@ -10774,7 +10552,7 @@ NS.RegisterNamedMob(191104, {
 -- === END: 191104 ===
 
 -- === ENTRY: 190840 ===
--- generated: 52b8c18659f3
+-- generated: 40d63031c07e
 NS.RegisterNamedMob(190840, {
     name = "Primalist Overseer",
     subtitle = "Tauren · Primalists",
@@ -10789,7 +10567,6 @@ NS.RegisterNamedMob(190840, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Overseers are tauren located at the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391825,
@@ -10820,7 +10597,7 @@ NS.RegisterNamedMob(190840, {
 -- === END: 190840 ===
 
 -- === ENTRY: 191373 ===
--- generated: b70e62e2b659
+-- generated: 6103931c4b91
 NS.RegisterNamedMob(191373, {
     name = "Primal Rumbler",
     subtitle = "Earth elemental",
@@ -10834,7 +10611,6 @@ NS.RegisterNamedMob(191373, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Rumblers are earth elementals located west of Flashfrost Enclave in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378428,
@@ -10855,7 +10631,7 @@ NS.RegisterNamedMob(191373, {
 -- === END: 191373 ===
 
 -- === ENTRY: 184853 ===
--- generated: a5f9eb401550
+-- generated: 70fece188758
 NS.RegisterNamedMob(184853, {
     name = "Primal Scythid Queen",
     subtitle = "Scythid",
@@ -10869,7 +10645,6 @@ NS.RegisterNamedMob(184853, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Scythid Queen is a scythid located in a cave in the Wild Coast in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392854,
@@ -10917,7 +10692,7 @@ NS.RegisterNamedMob(184853, {
 -- === END: 184853 ===
 
 -- === ENTRY: 195917 ===
--- generated: 58505e19498d
+-- generated: 07814b98dc65
 NS.RegisterNamedMob(195917, {
     name = "Primal Revenant",
     subtitle = "Fire revenant · Primalists",
@@ -10932,7 +10707,6 @@ NS.RegisterNamedMob(195917, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Revenants are fire revenants located in the Life-Binder Conservatory in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387037,
@@ -10958,7 +10732,7 @@ NS.RegisterNamedMob(195917, {
 -- === END: 195917 ===
 
 -- === ENTRY: 190716 ===
--- generated: 46a73be64a14
+-- generated: 8bb7dfab168d
 NS.RegisterNamedMob(190716, {
     name = "Primalist Acolyte",
     subtitle = "Primalists",
@@ -10971,7 +10745,6 @@ NS.RegisterNamedMob(190716, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Acolytes are night elves and jungle trolls located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375579,
@@ -10997,7 +10770,7 @@ NS.RegisterNamedMob(190716, {
 -- === END: 190716 ===
 
 -- === ENTRY: primal_proto_drake ===
--- generated: c32da07102e7
+-- generated: e19d610c9e61
 NS.RegisterNamedMob("primal_proto_drake", {
     name = "Primal Proto-Drake",
     subtitle = "Proto-drake",
@@ -11011,7 +10784,6 @@ NS.RegisterNamedMob("primal_proto_drake", {
         { "Status", "Killable" },
     },
     summary = [=[Primal Proto-Drakes are proto-drakes located at the Wild Coast in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386991,
@@ -11037,7 +10809,7 @@ NS.RegisterNamedMob("primal_proto_drake", {
 -- === END: primal_proto_drake ===
 
 -- === ENTRY: 192456 ===
--- generated: f305d6ca3581
+-- generated: 6194aa856439
 NS.RegisterNamedMob(192456, {
     name = "Primalist Springfeeder",
     subtitle = "Primalists",
@@ -11050,7 +10822,6 @@ NS.RegisterNamedMob(192456, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Springfeeders are jungle trolls and night elves located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383084,
@@ -11068,7 +10839,7 @@ NS.RegisterNamedMob(192456, {
 -- === END: 192456 ===
 
 -- === ENTRY: 190186 ===
--- generated: 0d1bf872d14a
+-- generated: df109c41de2f
 NS.RegisterNamedMob(190186, {
     name = "Primalist Magmashaper",
     subtitle = "Primalists",
@@ -11083,7 +10854,6 @@ NS.RegisterNamedMob(190186, {
     summary = [=[
         Primalist Magmashapers are Dark Iron dwarves, jungle trolls, and tauren located at Hornswog Hollow in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364041,
@@ -11137,7 +10907,7 @@ NS.RegisterNamedMob("primal_proto_whelp", {
 -- === END: primal_proto_whelp ===
 
 -- === ENTRY: 190986 ===
--- generated: 07cf0742d853
+-- generated: 31a11fa54f77
 NS.RegisterNamedMob(190986, {
     name = "Battlehorn Pyrhus",
     subtitle = "Magmammoth",
@@ -11151,7 +10921,6 @@ NS.RegisterNamedMob(190986, {
         { "Status", "Killable" },
     },
     summary = [=[Battlehorn Pyrhus is a magmammoth located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393454,
@@ -11177,7 +10946,7 @@ NS.RegisterNamedMob(190986, {
 -- === END: 190986 ===
 
 -- === ENTRY: 192371 ===
--- generated: 354ce1db81f5
+-- generated: 5e6ffb404297
 NS.RegisterNamedMob(192371, {
     name = "Qalashi Dusttwister",
     subtitle = "Djaradin",
@@ -11191,7 +10960,6 @@ NS.RegisterNamedMob(192371, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Dusttwisters are djaradin located in the Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364694,
@@ -11221,7 +10989,7 @@ NS.RegisterNamedMob(192371, {
 -- === END: 192371 ===
 
 -- === ENTRY: 189768 ===
--- generated: 86a082d85a7e
+-- generated: 47a77f876d7e
 NS.RegisterNamedMob(189768, {
     name = "Qalashi Flamelobber",
     subtitle = "Djaradin · Qalashi",
@@ -11236,7 +11004,6 @@ NS.RegisterNamedMob(189768, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Flamelobbers are djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368980,
@@ -11271,7 +11038,7 @@ NS.RegisterNamedMob(189768, {
 -- === END: 189768 ===
 
 -- === ENTRY: 197788 ===
--- generated: 648dc530c735
+-- generated: 1633d15e624b
 NS.RegisterNamedMob(197788, {
     name = "Qalashi Drakehunter",
     subtitle = "Djaradin · Qalashi",
@@ -11286,7 +11053,6 @@ NS.RegisterNamedMob(197788, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Drakehunters are djaradin located in Flayscale Camp in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -11315,7 +11081,7 @@ NS.RegisterNamedMob(197788, {
 -- === END: 197788 ===
 
 -- === ENTRY: 192341 ===
--- generated: 9a3a987dce4f
+-- generated: 4ef250755d6f
 NS.RegisterNamedMob(192341, {
     name = "Qalashi Drakeflayer",
     subtitle = "Djaradin · Qalashi",
@@ -11330,7 +11096,6 @@ NS.RegisterNamedMob(192341, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Drakeflayers are djaradin located in Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376472,
@@ -11353,7 +11118,7 @@ NS.RegisterNamedMob(192341, {
 -- === END: 192341 ===
 
 -- === ENTRY: proud_dragonhunter ===
--- generated: 6389a2539211
+-- generated: 72298fd1c561
 NS.RegisterNamedMob("proud_dragonhunter", {
     name = "Proud Dragonhunter",
     subtitle = "Djaradin",
@@ -11374,7 +11139,6 @@ NS.RegisterNamedMob("proud_dragonhunter", {
         - Crumbling Cliffs, sitting around a campfire near the river.
         They are initially non-hostile, viewing the adventurer as beneath them and inferior to the dragons and proto-dragons they hunt, but will retaliate if attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -11486,7 +11250,7 @@ NS.RegisterNamedMob("proud_dragonhunter", {
 -- === END: proud_dragonhunter ===
 
 -- === ENTRY: qalashi_djaradin ===
--- generated: 27749a3eabde
+-- generated: 22e5607dc9cc
 NS.RegisterNamedMob("qalashi_djaradin", {
     name = "Qalashi Djaradin",
     subtitle = "Djaradin · Qalashi",
@@ -11501,7 +11265,6 @@ NS.RegisterNamedMob("qalashi_djaradin", {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Djaradin are djaradin located at Dragonheart Outpost in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376472,
@@ -11550,7 +11313,7 @@ NS.RegisterNamedMob("qalashi_djaradin", {
 -- === END: qalashi_djaradin ===
 
 -- === ENTRY: 199150 ===
--- generated: 58e8043aa281
+-- generated: 553399384f97
 NS.RegisterNamedMob(199150, {
     name = "Protective Proto-Drake",
     subtitle = "Proto-dragon",
@@ -11564,7 +11327,6 @@ NS.RegisterNamedMob(199150, {
         { "Status", "Killable" },
     },
     summary = [=[Protective Proto-Drakes are proto-dragons located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376399,
@@ -11582,7 +11344,7 @@ NS.RegisterNamedMob(199150, {
 -- === END: 199150 ===
 
 -- === ENTRY: 196336 ===
--- generated: 34bb5df0641e
+-- generated: bafd5efdc3d8
 NS.RegisterNamedMob(196336, {
     name = "Qalashi Flameslinger",
     subtitle = "Djaradin · Qalashi",
@@ -11599,7 +11361,6 @@ NS.RegisterNamedMob(196336, {
     summary = [=[
         Qalashi Flameslingers are djaradin located at the Obsidian Citadel and Slagmire in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395760,
@@ -11642,7 +11403,7 @@ NS.RegisterNamedMob(196336, {
 -- === END: 196336 ===
 
 -- === ENTRY: 191659 ===
--- generated: 4f6d1db5f4a5
+-- generated: 61bc5a307743
 NS.RegisterNamedMob(191659, {
     name = "Prime Salamanther",
     subtitle = "Salamanther",
@@ -11656,7 +11417,6 @@ NS.RegisterNamedMob(191659, {
         { "Status", "Killable" },
     },
     summary = [=[Prime Salamanthers are salamanthers located at Hornswog Hollow in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388963,
@@ -11672,7 +11432,7 @@ NS.RegisterNamedMob(191659, {
 -- === END: 191659 ===
 
 -- === ENTRY: 189734 ===
--- generated: fc0ccb7a90d5
+-- generated: b3ebadbd9529
 NS.RegisterNamedMob(189734, {
     name = "Qalashi Boltthrower",
     subtitle = "Djaradin · Qalashi",
@@ -11690,7 +11450,6 @@ NS.RegisterNamedMob(189734, {
     summary = [=[
         Qalashi Boltthrowers are djaradin located at the Burning Ascent, Obsidian Citadel, and Slagmire in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -11731,7 +11490,7 @@ NS.RegisterNamedMob(189734, {
 -- === END: 189734 ===
 
 -- === ENTRY: qalashi_bonebreaker ===
--- generated: 847e849ba0e9
+-- generated: 526d941acab5
 NS.RegisterNamedMob("qalashi_bonebreaker", {
     name = "Qalashi Bonebreaker",
     subtitle = "Djaradin · Qalashi tribe",
@@ -11748,7 +11507,6 @@ NS.RegisterNamedMob("qalashi_bonebreaker", {
     summary = [=[
         Qalashi Bonebreakers are djaradin located in the Obsidian Citadel and Slagmire in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -11813,7 +11571,7 @@ NS.RegisterNamedMob("qalashi_bonebreaker", {
 -- === END: qalashi_bonebreaker ===
 
 -- === ENTRY: qalashi_crustshaper ===
--- generated: 3b4148f1ec39
+-- generated: e0fc10710791
 NS.RegisterNamedMob("qalashi_crustshaper", {
     name = "Qalashi Crustshaper",
     subtitle = "Djaradin · Qalashi",
@@ -11830,7 +11588,6 @@ NS.RegisterNamedMob("qalashi_crustshaper", {
     summary = [=[
         Qalashi Crustshapers are djaradin located at the Burning Ascent, Obsidian Citadel, and Slagmire in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369193,
@@ -11881,7 +11638,7 @@ NS.RegisterNamedMob("qalashi_crustshaper", {
 -- === END: qalashi_crustshaper ===
 
 -- === ENTRY: 186724 ===
--- generated: af4db99f18e2
+-- generated: f2418f1d72a6
 NS.RegisterNamedMob(186724, {
     name = "Qalashi Flamemaster",
     subtitle = "Djaradin · Qalashi",
@@ -11898,7 +11655,6 @@ NS.RegisterNamedMob(186724, {
     summary = [=[
         Qalashi Flamemasters are djaradin located at Scalecracker Keep in the Waking Shores. When a Captured Raven is brought before them by a Qalashi Ragetamer, they will transform it into a Blazing Dreadsquall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395756,
@@ -11933,7 +11689,7 @@ NS.RegisterNamedMob(186724, {
 -- === END: 186724 ===
 
 -- === ENTRY: 194222 ===
--- generated: fbc48ef533da
+-- generated: 9136f94f9adc
 NS.RegisterNamedMob(194222, {
     name = "Qalashi Flamemuzzler",
     subtitle = "Djaradin · Qalashi",
@@ -11948,7 +11704,6 @@ NS.RegisterNamedMob(194222, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Flamemuzzlers are djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395756,
@@ -11975,7 +11730,7 @@ NS.RegisterNamedMob(194222, {
 -- === END: 194222 ===
 
 -- === ENTRY: 191136 ===
--- generated: c438b670b58c
+-- generated: 6f09c4504afb
 NS.RegisterNamedMob(191136, {
     name = "Qalashi Flameshatter",
     subtitle = "Djaradin · Qalashi",
@@ -11990,7 +11745,6 @@ NS.RegisterNamedMob(191136, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Flameshatters are djaradin located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368984,
@@ -12029,7 +11783,7 @@ NS.RegisterNamedMob(191136, {
 -- === END: 191136 ===
 
 -- === ENTRY: 186915 ===
--- generated: 2c3a2ef51312
+-- generated: ef481d4edddb
 NS.RegisterNamedMob(186915, {
     name = "Qalashi Gatecrasher",
     subtitle = "Djaradin · Qalashi",
@@ -12044,7 +11798,6 @@ NS.RegisterNamedMob(186915, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Gatecrashers are djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370208,
@@ -12091,7 +11844,7 @@ NS.RegisterNamedMob(186915, {
 -- === END: 186915 ===
 
 -- === ENTRY: 196017 ===
--- generated: b54f3a2b60ae
+-- generated: 0f8d8b245e47
 NS.RegisterNamedMob(196017, {
     name = "Pudgy Riverbeast",
     subtitle = "Riverbeast",
@@ -12107,7 +11860,6 @@ NS.RegisterNamedMob(196017, {
     summary = [=[
         Pudgy Riverbeasts are riverbeasts located along the river near the Wild Hatchery in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -12128,7 +11880,7 @@ NS.RegisterNamedMob(196017, {
 -- === END: 196017 ===
 
 -- === ENTRY: 188697 ===
--- generated: 560bf62ca047
+-- generated: 776f82b6842a
 NS.RegisterNamedMob(188697, {
     name = "Provoking Flame",
     subtitle = "Fire elemental",
@@ -12142,7 +11894,6 @@ NS.RegisterNamedMob(188697, {
         { "Status", "Killable" },
     },
     summary = [=[Provoking Flames are fire elementals located at the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383237,
@@ -12182,7 +11933,7 @@ NS.RegisterNamedMob(191824, {
 -- === END: 191824 ===
 
 -- === ENTRY: 190116 ===
--- generated: 89b990e26639
+-- generated: 52025d9f56c9
 NS.RegisterNamedMob(190116, {
     name = "Qalashi Skullhauler",
     subtitle = "Djaradin · Qalashi",
@@ -12200,7 +11951,6 @@ NS.RegisterNamedMob(190116, {
     summary = [=[
         Qalashi Skullhaulers are djaradin located in the Obsidian Citadel and Slagmire in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -12241,7 +11991,7 @@ NS.RegisterNamedMob(190116, {
 -- === END: 190116 ===
 
 -- === ENTRY: 187867 ===
--- generated: 5cea007c4a7e
+-- generated: 8920e266f61f
 NS.RegisterNamedMob(187867, {
     name = "Qalashi Magmacrafter",
     subtitle = "Djaradin · Qalashi tribe",
@@ -12258,7 +12008,6 @@ NS.RegisterNamedMob(187867, {
     summary = [=[
         Qalashi Magmacrafters are djaradin located in the Obsidian Citadel and Slagmire in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395760,
@@ -12318,7 +12067,7 @@ NS.RegisterNamedMob(187867, {
 -- === END: 187867 ===
 
 -- === ENTRY: 186483 ===
--- generated: e4885d4b77fd
+-- generated: ed5c7ebcaacd
 NS.RegisterNamedMob(186483, {
     name = "Qalashi Steelcrafter",
     subtitle = "Djaradin · Qalashi",
@@ -12333,7 +12082,6 @@ NS.RegisterNamedMob(186483, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Steelcrafters are djaradin located at the Burning Ascent in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -12358,7 +12106,7 @@ NS.RegisterNamedMob(186483, {
 -- === END: 186483 ===
 
 -- === ENTRY: 187600 ===
--- generated: a35f920fe4ad
+-- generated: 61c986ea6ebe
 NS.RegisterNamedMob(187600, {
     name = "Qalashi Stonemender",
     subtitle = "Djaradin · Qalashi tribe",
@@ -12375,7 +12123,6 @@ NS.RegisterNamedMob(187600, {
     summary = [=[
         Qalashi Stonemenders are djaradin located in the Obsidian Citadel and Slagmire in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395871,
@@ -12424,7 +12171,7 @@ NS.RegisterNamedMob(187600, {
 -- === END: 187600 ===
 
 -- === ENTRY: 190983 ===
--- generated: fee747dab356
+-- generated: a9d271773401
 NS.RegisterNamedMob(190983, {
     name = "Qalashi Pillager",
     subtitle = "Djaradin · Qalashi tribe",
@@ -12440,7 +12187,6 @@ NS.RegisterNamedMob(190983, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Pillagers are djaradin located in Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395810,
@@ -12485,7 +12231,7 @@ NS.RegisterNamedMob(190983, {
 -- === END: 190983 ===
 
 -- === ENTRY: 186109 ===
--- generated: 3f6c59dbe93f
+-- generated: 7b37c5841012
 NS.RegisterNamedMob(186109, {
     name = "Qalashi Necksnapper",
     subtitle = "Djaradin · Qalashi tribe",
@@ -12503,7 +12249,6 @@ NS.RegisterNamedMob(186109, {
     summary = [=[
         Qalashi Necksnappers are djaradin located at Burning Ascent, Emberflow, and the Obsidian Citadel in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -12555,7 +12300,7 @@ NS.RegisterNamedMob(186109, {
 -- === END: 186109 ===
 
 -- === ENTRY: 187602 ===
--- generated: 73bacf8d310d
+-- generated: 8a0429a0bf43
 NS.RegisterNamedMob(187602, {
     name = "Qalashi Scaleripper",
     subtitle = "Djaradin · Qalashi",
@@ -12571,7 +12316,6 @@ NS.RegisterNamedMob(187602, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Scalerippers are djaradin located in the Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369232,
@@ -12617,7 +12361,7 @@ NS.RegisterNamedMob(187602, {
 -- === END: 187602 ===
 
 -- === ENTRY: 191524 ===
--- generated: 537a94a71d53
+-- generated: fffde98e7bc6
 NS.RegisterNamedMob(191524, {
     name = "Qalashi Ironskin",
     subtitle = "Djaradin · Qalashi",
@@ -12632,7 +12376,6 @@ NS.RegisterNamedMob(191524, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Ironskins are djaradin located at the Burning Ascent and Slagmire in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377963,
@@ -12680,7 +12423,7 @@ NS.RegisterNamedMob(191524, {
 -- === END: 191524 ===
 
 -- === ENTRY: 187813 ===
--- generated: bddb082351a4
+-- generated: de0184b16b60
 NS.RegisterNamedMob(187813, {
     name = "Qalashi Wallcrasher",
     subtitle = "Djaradin · Qalashi tribe",
@@ -12698,7 +12441,6 @@ NS.RegisterNamedMob(187813, {
     summary = [=[
         Qalashi Wallcrashers are djaradin located in the Obsidian Citadel and the Slagmire in the Waking Shores. Some are mounted on Djaradin Magmammoths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370212,
@@ -12761,7 +12503,7 @@ NS.RegisterNamedMob(187813, {
 -- === END: 187813 ===
 
 -- === ENTRY: 187860 ===
--- generated: 68a3b2f9f4f9
+-- generated: ee614aa1f30a
 NS.RegisterNamedMob(187860, {
     name = "Qalashi Magmammoth",
     subtitle = "Magmammoth · Qalashi",
@@ -12777,7 +12519,6 @@ NS.RegisterNamedMob(187860, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Magmammoths are magmammoths located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370208,
@@ -12801,7 +12542,7 @@ NS.RegisterNamedMob(187860, {
 -- === END: 187860 ===
 
 -- === ENTRY: 191833 ===
--- generated: e4374eb90d13
+-- generated: a5322c6540e2
 NS.RegisterNamedMob(191833, {
     name = "Qalashi Scavenger",
     subtitle = "Djaradin · Qalashi tribe",
@@ -12816,7 +12557,6 @@ NS.RegisterNamedMob(191833, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Scavengers are djaradin located at Dragonheart Outpost in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -12839,7 +12579,7 @@ NS.RegisterNamedMob(191833, {
 -- === END: 191833 ===
 
 -- === ENTRY: 195853 ===
--- generated: 53a49507b963
+-- generated: 7d697cb8cacf
 NS.RegisterNamedMob(195853, {
     name = "Qalashi Trainee",
     subtitle = "Djaradin · Qalashi tribe",
@@ -12854,7 +12594,6 @@ NS.RegisterNamedMob(195853, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Trainees are djaradin located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -12884,7 +12623,7 @@ NS.RegisterNamedMob(195853, {
 -- === END: 195853 ===
 
 -- === ENTRY: 190766 ===
--- generated: 5b40ed95c415
+-- generated: d68d7f0f12bb
 NS.RegisterNamedMob(190766, {
     name = "Qalashi Ragetamer",
     subtitle = "Djaradin · Qalashi tribe",
@@ -12900,7 +12639,6 @@ NS.RegisterNamedMob(190766, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Ragetamers are djaradin located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376472,
@@ -12946,7 +12684,7 @@ NS.RegisterNamedMob(190766, {
 -- === END: 190766 ===
 
 -- === ENTRY: 191446 ===
--- generated: e1e121acdb91
+-- generated: 3359b0cbbde5
 NS.RegisterNamedMob(191446, {
     name = "Qalashi Scoundrel",
     subtitle = "Djaradin · Qalashi tribe",
@@ -12962,7 +12700,6 @@ NS.RegisterNamedMob(191446, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Scoundrels are djaradin located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376472,
@@ -13010,7 +12747,7 @@ NS.RegisterNamedMob(191446, {
 -- === END: 191446 ===
 
 -- === ENTRY: 190767 ===
--- generated: f5ad0267f9c3
+-- generated: 2bdd7ef29b3b
 NS.RegisterNamedMob(190767, {
     name = "Qalashi Metalshaper",
     subtitle = "Djaradin · Qalashi tribe",
@@ -13026,7 +12763,6 @@ NS.RegisterNamedMob(190767, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Metalshapers are djaradin located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370104,
@@ -13072,7 +12808,7 @@ NS.RegisterNamedMob(190767, {
 -- === END: 190767 ===
 
 -- === ENTRY: 186792 ===
--- generated: 4d508409d825
+-- generated: de83d207958d
 NS.RegisterNamedMob(186792, {
     name = "Qalashi Skirmisher",
     subtitle = "Djaradin · Qalashi tribe",
@@ -13087,7 +12823,6 @@ NS.RegisterNamedMob(186792, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Skirmishers are djaradin located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376472,
@@ -13134,7 +12869,7 @@ NS.RegisterNamedMob(186792, {
 -- === END: 186792 ===
 
 -- === ENTRY: 186727 ===
--- generated: f64660a1106c
+-- generated: 0fa61bb9aa8a
 NS.RegisterNamedMob(186727, {
     name = "Qalashi Rampager",
     subtitle = "Djaradin · Qalashi tribe",
@@ -13150,7 +12885,6 @@ NS.RegisterNamedMob(186727, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Rampagers are djaradin located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -13179,7 +12913,7 @@ NS.RegisterNamedMob(186727, {
 -- === END: 186727 ===
 
 -- === ENTRY: 191902 ===
--- generated: eb93ebb187e2
+-- generated: b07cd12fd4d8
 NS.RegisterNamedMob(191902, {
     name = "Qalashi Magmatamer",
     subtitle = "Djaradin · Qalashi",
@@ -13194,7 +12928,6 @@ NS.RegisterNamedMob(191902, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Magmatamers are djaradin located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368984,
@@ -13218,7 +12951,7 @@ NS.RegisterNamedMob(191902, {
 -- === END: 191902 ===
 
 -- === ENTRY: 195678 ===
--- generated: 843de338a513
+-- generated: c72efdcdd0e5
 NS.RegisterNamedMob(195678, {
     name = "Qalashi Marauder",
     subtitle = "Djaradin · Qalashi tribe",
@@ -13234,7 +12967,6 @@ NS.RegisterNamedMob(195678, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Marauders are djaradin located at Scalecracker Keep in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376472,
@@ -13258,7 +12990,7 @@ NS.RegisterNamedMob(195678, {
 -- === END: 195678 ===
 
 -- === ENTRY: 189834 ===
--- generated: 78d51b59461d
+-- generated: 2fa0ad2dec2b
 NS.RegisterNamedMob(189834, {
     name = "Qalashi Stonebinder",
     subtitle = "Djaradin · Qalashi tribe",
@@ -13273,7 +13005,6 @@ NS.RegisterNamedMob(189834, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Stonebinders are djaradin located at the Obsidian Citadel in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364694,
@@ -13307,7 +13038,7 @@ NS.RegisterNamedMob(189834, {
 -- === END: 189834 ===
 
 -- === ENTRY: restless_lava ===
--- generated: af8963a68f46
+-- generated: 7ed84710bb00
 NS.RegisterNamedMob("restless_lava", {
     name = "Restless Lava",
     subtitle = "Fire elemental",
@@ -13321,7 +13052,6 @@ NS.RegisterNamedMob("restless_lava", {
         { "Status", "Killable" },
     },
     summary = [=[Restless Lava are fire elementals located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370042,
@@ -13337,7 +13067,7 @@ NS.RegisterNamedMob("restless_lava", {
 -- === END: restless_lava ===
 
 -- === ENTRY: 193232 ===
--- generated: 214c5a7d0f79
+-- generated: 06ba5934c5ed
 NS.RegisterNamedMob(193232, {
     name = "Rasnar the War Ender",
     subtitle = "Djaradin",
@@ -13353,7 +13083,6 @@ NS.RegisterNamedMob(193232, {
     summary = [=[
         Rasnar the War Ender is a djaradin located in the underground portion of the Obsidian Throne at the Obsidian Citadel in Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377923,
@@ -13381,7 +13110,7 @@ NS.RegisterNamedMob(193232, {
 -- === END: 193232 ===
 
 -- === ENTRY: 192568 ===
--- generated: 41c44b8b3111
+-- generated: 7e23066dac7b
 NS.RegisterNamedMob(192568, {
     name = "Raging Elemental",
     subtitle = "Earth elemental",
@@ -13396,7 +13125,6 @@ NS.RegisterNamedMob(192568, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Elementals are earth elementals found at the Crumbling Cliffs in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381570,
@@ -13417,7 +13145,7 @@ NS.RegisterNamedMob(192568, {
 -- === END: 192568 ===
 
 -- === ENTRY: 187493 ===
--- generated: 22532bbebd76
+-- generated: 8440ac17146c
 NS.RegisterNamedMob(187493, {
     name = "Rampaging Water",
     subtitle = "Water elemental",
@@ -13433,7 +13161,6 @@ NS.RegisterNamedMob(187493, {
     summary = [=[
         Rampaging Waters are water elementals located in the Waking Shores. They can be seen torturing Helpless Waterfowl.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372495,
@@ -13454,7 +13181,7 @@ NS.RegisterNamedMob(187493, {
 -- === END: 187493 ===
 
 -- === ENTRY: 186261 ===
--- generated: aa49ea324261
+-- generated: 0fecf1a654bd
 NS.RegisterNamedMob(186261, {
     name = "Restless Lava (ooze)",
     subtitle = "Ooze",
@@ -13469,7 +13196,6 @@ NS.RegisterNamedMob(186261, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Lava are oozes located at the Burning Ascent and Slagmire in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370042,
@@ -13508,7 +13234,7 @@ NS.RegisterNamedMob(189825, {
 -- === END: 189825 ===
 
 -- === ENTRY: 186682 ===
--- generated: 7bbebb28f39b
+-- generated: ce167f030bf5
 NS.RegisterNamedMob(186682, {
     name = "Raging Tremors",
     subtitle = "Earth elemental",
@@ -13522,7 +13248,6 @@ NS.RegisterNamedMob(186682, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Tremors are earth elementals located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -13536,7 +13261,7 @@ NS.RegisterNamedMob(186682, {
 -- === END: 186682 ===
 
 -- === ENTRY: 196386 ===
--- generated: 59a51eefdd6f
+-- generated: 6443a9afa985
 NS.RegisterNamedMob(196386, {
     name = "Quilmo the Ancient",
     subtitle = "Proto-dragon",
@@ -13550,7 +13275,6 @@ NS.RegisterNamedMob(196386, {
         { "Status", "Killable" },
     },
     summary = [=[Quilmo the Ancient is a proto-dragon located at the Wild Feeding Pits in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -13572,7 +13296,7 @@ NS.RegisterNamedMob(196386, {
 -- === END: 196386 ===
 
 -- === ENTRY: 187494 ===
--- generated: 8dd88cb1120b
+-- generated: 3d434a426b54
 NS.RegisterNamedMob(187494, {
     name = "Rampaging Wind",
     subtitle = "Air elemental",
@@ -13588,7 +13312,6 @@ NS.RegisterNamedMob(187494, {
     summary = [=[
         Rampaging Winds are air elementals located at the Restless Wetlands in the Waking Shores. They can be seen torturing Distressed Riverbeasts, Distressed Riverbeast Calves, and Frazzled Basilisks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388706,
@@ -13631,7 +13354,7 @@ NS.RegisterNamedMob(184857, {
 -- === END: 184857 ===
 
 -- === ENTRY: 197798 ===
--- generated: 9de2fbc32cd5
+-- generated: 731e21b86de3
 NS.RegisterNamedMob(197798, {
     name = "Qalashi Wingscorcher",
     subtitle = "Djaradin · Qalashi",
@@ -13646,7 +13369,6 @@ NS.RegisterNamedMob(197798, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Wingscorchers are djaradin located at Flayscale Camp in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395756,
@@ -13724,7 +13446,7 @@ NS.RegisterNamedMob(183186, {
 -- === END: 183186 ===
 
 -- === ENTRY: 192737 ===
--- generated: cc763a1d5ded
+-- generated: 929075eb7d7e
 NS.RegisterNamedMob(192737, {
     name = "Qalashi War Mammoth",
     subtitle = "Magmammoth · Qalashi",
@@ -13741,7 +13463,6 @@ NS.RegisterNamedMob(192737, {
     summary = [=[
         Qalashi War Mammoth is a magmammoth located in the Waking Shores. The beast is part of a Qalashi war party seemingly heading for the Ruby Life Pools. Part of this party are: Brundin the Dragonbane, Flamebreaker Grella, Scalemelter Dorbane and Stonefist Rejara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370054,
@@ -13800,7 +13521,7 @@ NS.RegisterNamedMob(192743, {
 -- === END: 192743 ===
 
 -- === ENTRY: 194159 ===
--- generated: bdeafdfa59da
+-- generated: 164d76c9ef2d
 NS.RegisterNamedMob(194159, {
     name = "Relentless Gust",
     subtitle = "Air elemental",
@@ -13814,7 +13535,6 @@ NS.RegisterNamedMob(194159, {
         { "Status", "Killable" },
     },
     summary = [=[Relentless Gusts are air elementals located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383975,
@@ -13840,7 +13560,7 @@ NS.RegisterNamedMob(194159, {
 -- === END: 194159 ===
 
 -- === ENTRY: 191831 ===
--- generated: f72c030a942a
+-- generated: 1766688fb5d0
 NS.RegisterNamedMob(191831, {
     name = "Ravenous Dreadsquall",
     subtitle = "Dread raven",
@@ -13857,7 +13577,6 @@ NS.RegisterNamedMob(191831, {
     summary = [=[
         Ravenous Dreadsqualls are dread ravens found at the Concord Observatory and Crumbling Life Archway in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388374,
@@ -13878,7 +13597,7 @@ NS.RegisterNamedMob(191831, {
 -- === END: 191831 ===
 
 -- === ENTRY: 193609 ===
--- generated: 99bb3fa7bcd7
+-- generated: 2472fdebf24a
 NS.RegisterNamedMob(193609, {
     name = "Ruby Peafowl",
     subtitle = "Peafowl",
@@ -13892,7 +13611,6 @@ NS.RegisterNamedMob(193609, {
         { "Status", "Killable" },
     },
     summary = [=[Ruby Peafowl are peafowl located at the Ruby Life Pools in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -13975,7 +13693,7 @@ NS.RegisterNamedMob("restless_rocks", {
 -- === END: restless_rocks ===
 
 -- === ENTRY: 192149 ===
--- generated: 0665152a874a
+-- generated: 82ada3e82eda
 NS.RegisterNamedMob(192149, {
     name = "River Frillfish",
     subtitle = "Frillfish",
@@ -13991,7 +13709,6 @@ NS.RegisterNamedMob(192149, {
     summary = [=[
         River Frillfish are frillfish located in the waters of the Restless Wetlands and Bubble Bath in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385145,
@@ -14025,7 +13742,7 @@ NS.RegisterNamedMob(191088, {
 -- === END: 191088 ===
 
 -- === ENTRY: 190208 ===
--- generated: 583df85c5ca8
+-- generated: bb45d47f90aa
 NS.RegisterNamedMob(190208, {
     name = "Rockslide Rider",
     subtitle = "Primalists",
@@ -14040,7 +13757,6 @@ NS.RegisterNamedMob(190208, {
     summary = [=[
         Rockslide Riders are dwarves, orcs, and night elves located in the Flashfrost Enclave in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -14078,7 +13794,7 @@ NS.RegisterNamedMob(190208, {
 -- === END: 190208 ===
 
 -- === ENTRY: rumbling_primalist ===
--- generated: cf1b9b85b56d
+-- generated: f701d74abd50
 NS.RegisterNamedMob("rumbling_primalist", {
     name = "Rumbling Primalist",
     subtitle = "Primalists",
@@ -14093,7 +13809,6 @@ NS.RegisterNamedMob("rumbling_primalist", {
     summary = [=[
         Rumbling Primalists are tauren and jungle trolls located in Flashfrost Enclave in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379134,
@@ -14149,7 +13864,7 @@ NS.RegisterNamedMob(191620, {
 -- === END: 191620 ===
 
 -- === ENTRY: 191618 ===
--- generated: b32c24f24875
+-- generated: bab0e3bc1276
 NS.RegisterNamedMob(191618, {
     name = "River Hornswog",
     subtitle = "Hornswog",
@@ -14163,7 +13878,6 @@ NS.RegisterNamedMob(191618, {
         { "Status", "Killable" },
     },
     summary = [=[River Hornswogs are hornswogs located at the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377140,
@@ -14203,7 +13917,7 @@ NS.RegisterNamedMob(189992, {
 -- === END: 189992 ===
 
 -- === ENTRY: riverbeast_elder ===
--- generated: 392f62e93bbe
+-- generated: 786a99b2d91c
 NS.RegisterNamedMob("riverbeast_elder", {
     name = "Riverbeast Elder",
     subtitle = "Riverbeast",
@@ -14217,7 +13931,6 @@ NS.RegisterNamedMob("riverbeast_elder", {
         { "Status", "Killable" },
     },
     summary = [=[Riverbeast Elders are riverbeasts located at the Wild Feeding Pits in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -14245,7 +13958,7 @@ NS.RegisterNamedMob("riverbeast_elder", {
 -- === END: riverbeast_elder ===
 
 -- === ENTRY: 193819 ===
--- generated: ac5b8c9652e8
+-- generated: f2f1e79ca892
 NS.RegisterNamedMob(193819, {
     name = "Ruffian Hornswog",
     subtitle = "Hornswog",
@@ -14262,7 +13975,6 @@ NS.RegisterNamedMob(193819, {
     summary = [=[
         Ruffian Hornswogs are hornswogs that spawn at the Hornswog Hollow on the Waking Shores during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -14305,7 +14017,7 @@ NS.RegisterNamedMob(193819, {
 -- === END: 193819 ===
 
 -- === ENTRY: 192182 ===
--- generated: 5ff73b13684b
+-- generated: 5e2d017c414c
 NS.RegisterNamedMob(192182, {
     name = "Rockfang Hunter",
     subtitle = "Rockfang",
@@ -14321,7 +14033,6 @@ NS.RegisterNamedMob(192182, {
     summary = [=[
         Rockfang Hunters are rockfangs found at various locations in northern, central, and southern Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374029,
@@ -14367,7 +14078,7 @@ NS.RegisterNamedMob(193441, {
 -- === END: 193441 ===
 
 -- === ENTRY: 193522 ===
--- generated: 75e4c3123c1e
+-- generated: 8d096aab4de6
 NS.RegisterNamedMob(193522, {
     name = "Ruinous",
     subtitle = "Bound fire elemental",
@@ -14383,7 +14094,6 @@ NS.RegisterNamedMob(193522, {
     summary = [=[
         Ruinous is a bound fire elemental found just southeast of Dragonbane Keep on the Waking Shores during Becca Black and the Seven Gnomes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394509,
@@ -14410,7 +14120,7 @@ NS.RegisterNamedMob(193522, {
 -- === END: 193522 ===
 
 -- === ENTRY: 198197 ===
--- generated: 35cb6ecb0c91
+-- generated: 34e5ec48affa
 NS.RegisterNamedMob(198197, {
     name = "Searskin Proto-Dragon",
     subtitle = "Proto-dragon · Primalists",
@@ -14427,7 +14137,6 @@ NS.RegisterNamedMob(198197, {
     summary = [=[
         Searskin Proto-Dragons are fire-infused proto-dragons located at Flayscale Camp in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -14453,7 +14162,7 @@ NS.RegisterNamedMob(198197, {
 -- === END: 198197 ===
 
 -- === ENTRY: 193885 ===
--- generated: 51f922312323
+-- generated: 1d9e34a55cab
 NS.RegisterNamedMob(193885, {
     name = "Salkii",
     subtitle = "Hornswog",
@@ -14469,7 +14178,6 @@ NS.RegisterNamedMob(193885, {
     summary = [=[
         Salkii is a hornswog that spawns in the Hornswog Hollow on the Waking Shores during Grand Hunts. It will fly around until it gets attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390934,
@@ -14501,7 +14209,7 @@ NS.RegisterNamedMob(193885, {
 -- === END: 193885 ===
 
 -- === ENTRY: 187212 ===
--- generated: cdf6fc3c2262
+-- generated: 4ea81d92a342
 NS.RegisterNamedMob(187212, {
     name = "Rumbling Proto-Dragon",
     subtitle = "Proto-dragon · Primalists",
@@ -14517,7 +14225,6 @@ NS.RegisterNamedMob(187212, {
         { "Status", "Killable" },
     },
     summary = [=[Rumbling Proto-Dragons are proto-dragons located in the Flashfrost Enclave in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396520,
@@ -14545,7 +14252,7 @@ NS.RegisterNamedMob(187212, {
 -- === END: 187212 ===
 
 -- === ENTRY: 189822 ===
--- generated: 5ec2ef72bcde
+-- generated: 0676e0eafd2f
 NS.RegisterNamedMob(189822, {
     name = "Shas'ith",
     subtitle = "Bone spider",
@@ -14560,7 +14267,6 @@ NS.RegisterNamedMob(189822, {
     summary = [=[
         Shas'ith is a bone spider located in the halls below the Obsidian Throne in the Waking Shores. The enormous spider is trapped with several smaller Ravenous Nestlings behind a magical barrier.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394459,
@@ -14587,7 +14293,7 @@ NS.RegisterNamedMob(189822, {
 -- === END: 189822 ===
 
 -- === ENTRY: 188027 ===
--- generated: ef46597acbf6
+-- generated: f202cccd365f
 NS.RegisterNamedMob(188027, {
     name = "Salty Salamander",
     subtitle = "Salamanther",
@@ -14602,7 +14308,6 @@ NS.RegisterNamedMob(188027, {
         { "Status", "Killable" },
     },
     summary = [=[Salty Salamanders are salamanthers located at the Wild Coast in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -14618,7 +14323,7 @@ NS.RegisterNamedMob(188027, {
 -- === END: 188027 ===
 
 -- === ENTRY: 193552 ===
--- generated: 0b382bcd57b8
+-- generated: c707a22b4194
 NS.RegisterNamedMob(193552, {
     name = "Shadeslash Bandit",
     subtitle = "Tarasek",
@@ -14632,7 +14337,6 @@ NS.RegisterNamedMob(193552, {
         { "Status", "Killable" },
     },
     summary = [=[Flashfrost Tarasek are tarasek located in a cave west of Flashfrost Enclave in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390223,
@@ -14652,7 +14356,7 @@ NS.RegisterNamedMob(193552, {
 -- === END: 193552 ===
 
 -- === ENTRY: 192928 ===
--- generated: 22caf14b64ab
+-- generated: 6b22fc8a5dca
 NS.RegisterNamedMob(192928, {
     name = "Seabreaker Brute",
     subtitle = "Sea giant",
@@ -14666,7 +14370,6 @@ NS.RegisterNamedMob(192928, {
         { "Status", "Killable" },
     },
     summary = [=[Seabreaker Brutes are sea giants located in a cave near Hornswog Hollow in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388542,
@@ -14689,7 +14392,7 @@ NS.RegisterNamedMob(192928, {
 -- === END: 192928 ===
 
 -- === ENTRY: 192931 ===
--- generated: 61302c472cd7
+-- generated: 0ea932a0add8
 NS.RegisterNamedMob(192931, {
     name = "Seabreaker Skrog",
     subtitle = "Sea giant",
@@ -14705,7 +14408,6 @@ NS.RegisterNamedMob(192931, {
     summary = [=[
         Seabreaker Skrogs are sea giants located on the coast south of Hornswog Hollow in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388532,
@@ -14726,7 +14428,7 @@ NS.RegisterNamedMob(192931, {
 -- === END: 192931 ===
 
 -- === ENTRY: 193605 ===
--- generated: e53dc80ec41d
+-- generated: 13ef19718539
 NS.RegisterNamedMob(193605, {
     name = "Scavenging Hardshell",
     subtitle = "Hermit crab",
@@ -14742,7 +14444,6 @@ NS.RegisterNamedMob(193605, {
     summary = [=[
         Scavenging Hardshells are hermit crabs located on the coast of the Smoldering Perch in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -14756,7 +14457,7 @@ NS.RegisterNamedMob(193605, {
 -- === END: 193605 ===
 
 -- === ENTRY: 193596 ===
--- generated: 4d8988eeb475
+-- generated: 643f0db37afe
 NS.RegisterNamedMob(193596, {
     name = "Scavenging Hullripper",
     subtitle = "Hermit crab",
@@ -14772,7 +14473,6 @@ NS.RegisterNamedMob(193596, {
     summary = [=[
         Scavenging Hullripper is a hermit crab located on the northwest coast of the Waking Shores near the Smoldering Perch. It fights with the anchor that it holds in its claw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260651,
@@ -14814,7 +14514,7 @@ NS.RegisterNamedMob(193604, {
 -- === END: 193604 ===
 
 -- === ENTRY: 193710 ===
--- generated: ba764979baa6
+-- generated: a9e6a9eac478
 NS.RegisterNamedMob(193710, {
     name = "Seereel, the Spring",
     subtitle = "Water elemental",
@@ -14828,7 +14528,6 @@ NS.RegisterNamedMob(193710, {
         { "Status", "Killable" },
     },
     summary = [=[Seereel, the Spring is a water elemental located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381701,
@@ -14863,7 +14562,7 @@ NS.RegisterNamedMob(193710, {
 -- === END: 193710 ===
 
 -- === ENTRY: 186632 ===
--- generated: 49994a099f7e
+-- generated: b2089c554b66
 NS.RegisterNamedMob(186632, {
     name = "Scalepiercer",
     subtitle = "Djaradin",
@@ -14880,7 +14579,6 @@ NS.RegisterNamedMob(186632, {
 
         A complaint against Scalepiercer was found in their tent accusing them of promising fine quality copper but delivering poor quality ingots instead and saying to the messenger, "If you want them, take them--if you don't, then leave!" The tablet containing this complaint was found smashed, leaving the message unfinished.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370104,
@@ -14978,7 +14676,7 @@ NS.RegisterNamedMob(184856, {
 -- === END: 184856 ===
 
 -- === ENTRY: 184855 ===
--- generated: 7a5d0d9666fb
+-- generated: 9e29f140777a
 NS.RegisterNamedMob(184855, {
     name = "Salty Skitterfly",
     subtitle = "Skitterfly",
@@ -14992,7 +14690,6 @@ NS.RegisterNamedMob(184855, {
         { "Status", "Killable" },
     },
     summary = [=[Salty Skitterflies are skitterflies found at the Wild Coast on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373549,
@@ -15034,7 +14731,7 @@ NS.RegisterNamedMob(196552, {
 -- === END: 196552 ===
 
 -- === ENTRY: 187889 ===
--- generated: 4547f167bbd2
+-- generated: cb2d2836330e
 NS.RegisterNamedMob(187889, {
     name = "Shattered Fragment",
     subtitle = "Earth elemental",
@@ -15049,7 +14746,6 @@ NS.RegisterNamedMob(187889, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Fragments are earth elementals summoned by Turboris at the Slagmire on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -15063,7 +14759,7 @@ NS.RegisterNamedMob(187889, {
 -- === END: 187889 ===
 
 -- === ENTRY: 193181 ===
--- generated: 5200c4d88554
+-- generated: 38c47839b6a5
 NS.RegisterNamedMob(193181, {
     name = "Skewersnout",
     subtitle = "Mantacorn",
@@ -15077,7 +14773,6 @@ NS.RegisterNamedMob(193181, {
         { "Status", "Killable" },
     },
     summary = [=[Skewersnout is a mantacorn located off the northern coast of the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384474,
@@ -15122,7 +14817,7 @@ NS.RegisterNamedMob(192129, {
 -- === END: 192129 ===
 
 -- === ENTRY: 186203 ===
--- generated: f09030bb1e5e
+-- generated: 37c9df790bd2
 NS.RegisterNamedMob(186203, {
     name = "Snee",
     subtitle = "Jungle troll · Grymstone's Bounty-Hunter Team",
@@ -15139,7 +14834,6 @@ NS.RegisterNamedMob(186203, {
     summary = [=[
         Snee is one of the two jungle troll companions of Harkyn Grymstone. Facts about his early origins are unknown, but he is said to be particularly violent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369454,
@@ -15201,7 +14895,7 @@ NS.RegisterNamedMob(192101, {
 -- === END: 192101 ===
 
 -- === ENTRY: 193120 ===
--- generated: 2717f630b5ad
+-- generated: e12342c88d01
 NS.RegisterNamedMob(193120, {
     name = "Smogswog the Firebreather",
     subtitle = "Hornswog",
@@ -15215,7 +14909,6 @@ NS.RegisterNamedMob(193120, {
         { "Status", "Killable" },
     },
     summary = [=[Smogswog the Firebreather is a hornswog located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -15242,7 +14935,7 @@ NS.RegisterNamedMob(193120, {
 -- === END: 193120 ===
 
 -- === ENTRY: 193539 ===
--- generated: a3c09ce9ce97
+-- generated: 191d53089c24
 NS.RegisterNamedMob(193539, {
     name = "Shy Croaker",
     subtitle = "Hornswog",
@@ -15258,7 +14951,6 @@ NS.RegisterNamedMob(193539, {
     summary = [=[
         Shy Croakers are hornswogs located at the Wild Preserve in the Waking Shores. Using a Captivating Cap on them during the quest Famous Frogs will cause them to turn friendly on take on the name 'Cool Croaker'.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377140,
@@ -15310,7 +15002,7 @@ NS.RegisterNamedMob(193521, {
 -- === END: 193521 ===
 
 -- === ENTRY: 193708 ===
--- generated: ba27faeed9ad
+-- generated: 103c7de1a89c
 NS.RegisterNamedMob(193708, {
     name = "Skald the Impaler",
     subtitle = "Hornswog",
@@ -15324,7 +15016,6 @@ NS.RegisterNamedMob(193708, {
         { "Status", "Killable" },
     },
     summary = [=[Skald the Impaler is a hornswog located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392660,
@@ -15351,7 +15042,7 @@ NS.RegisterNamedMob(193708, {
 -- === END: 193708 ===
 
 -- === ENTRY: 193175 ===
--- generated: c00494b0f472
+-- generated: d7ae597bea44
 NS.RegisterNamedMob(193175, {
     name = "Slurpo, the Incredible Snail",
     subtitle = "Water snail",
@@ -15365,7 +15056,6 @@ NS.RegisterNamedMob(193175, {
         { "Status", "Killable" },
     },
     summary = [=[Slurpo, the Incredible Snail is a water snail located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394762,
@@ -15398,7 +15088,7 @@ NS.RegisterNamedMob(193175, {
 -- === END: 193175 ===
 
 -- === ENTRY: 193118 ===
--- generated: 7d83a29b82d0
+-- generated: 9bb810ee005e
 NS.RegisterNamedMob(193118, {
     name = "O'nank Shorescour",
     subtitle = "Sea giant",
@@ -15412,7 +15102,6 @@ NS.RegisterNamedMob(193118, {
         { "Status", "Killable" },
     },
     summary = [=[O'nank Shorescour is a sea giant located in the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395167,
@@ -15447,7 +15136,7 @@ NS.RegisterNamedMob(193118, {
 -- === END: 193118 ===
 
 -- === ENTRY: 193228 ===
--- generated: 37746bdd9bc7
+-- generated: ea195bf4e20b
 NS.RegisterNamedMob(193228, {
     name = "Snappy (Waking Shores)",
     subtitle = "Crab",
@@ -15463,7 +15152,6 @@ NS.RegisterNamedMob(193228, {
     summary = [=[
         Snappy is a crab accompanying Gorjo the Crab Shackler in the Restless Wetlands in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388585,
@@ -15524,7 +15212,7 @@ NS.RegisterNamedMob(191817, {
 -- === END: 191817 ===
 
 -- === ENTRY: 188203 ===
--- generated: 5bfb664f92fd
+-- generated: 404df8997e78
 NS.RegisterNamedMob(188203, {
     name = "Slyvern Hunter",
     subtitle = "Slyvern",
@@ -15541,7 +15229,6 @@ NS.RegisterNamedMob(188203, {
     summary = [=[
         Slyvern Hunters are slyverns found at the Apex Canopy on the Waking Shores. One also spawns at during Grand Hunts; this one will kill a Swoglet and then move up a nearby hill, at the top of which Tomnu will spawn and kill it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375988,
@@ -15555,7 +15242,7 @@ NS.RegisterNamedMob(188203, {
 -- === END: 188203 ===
 
 -- === ENTRY: 188202 ===
--- generated: 30097df73fee
+-- generated: fe026dd1c84b
 NS.RegisterNamedMob(188202, {
     name = "Slyvern Matriarch",
     subtitle = "Slyvern",
@@ -15569,7 +15256,6 @@ NS.RegisterNamedMob(188202, {
         { "Status", "Killable" },
     },
     summary = [=[Slyvern Matriarchs are slyverns found at the Apex Canopy on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375988,
@@ -15583,7 +15269,7 @@ NS.RegisterNamedMob(188202, {
 -- === END: 188202 ===
 
 -- === ENTRY: 193766 ===
--- generated: f01297e5582f
+-- generated: 52d63127e820
 NS.RegisterNamedMob(193766, {
     name = "Starving Proto-Drake",
     subtitle = "Proto-dragon",
@@ -15599,7 +15285,6 @@ NS.RegisterNamedMob(193766, {
     summary = [=[
         Starving Proto-Drakes are proto-dragons that spawn at the Apex Canopy on the Waking Shores during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386991,
@@ -15613,7 +15298,7 @@ NS.RegisterNamedMob(193766, {
 -- === END: 193766 ===
 
 -- === ENTRY: 191876 ===
--- generated: 7076607070bb
+-- generated: c2a4c1e17dcc
 NS.RegisterNamedMob(191876, {
     name = "Goruk Steelwall",
     subtitle = "Djaradin · Qalashi tribe",
@@ -15628,7 +15313,6 @@ NS.RegisterNamedMob(191876, {
         { "Status", "Killable" },
     },
     summary = [=[Goruk Steelwall is a sleeping djaradin located at the Burning Ascent in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -15670,7 +15354,7 @@ NS.RegisterNamedMob(191876, {
 -- === END: 191876 ===
 
 -- === ENTRY: 191695 ===
--- generated: ca7c31c76230
+-- generated: 82caae1538c9
 NS.RegisterNamedMob(191695, {
     name = "Stalking Basilisk",
     subtitle = "Basilisk",
@@ -15684,7 +15368,6 @@ NS.RegisterNamedMob(191695, {
         { "Status", "Killable" },
     },
     summary = [=[Stalking Basilisks are basilisks located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374719,
@@ -15704,7 +15387,7 @@ NS.RegisterNamedMob(191695, {
 -- === END: 191695 ===
 
 -- === ENTRY: 188859 ===
--- generated: d94a61fdf80e
+-- generated: 9a95f9ddc0a5
 NS.RegisterNamedMob(188859, {
     name = "Sogglmoggl",
     subtitle = "Gorloc · Soggymaw",
@@ -15719,7 +15402,6 @@ NS.RegisterNamedMob(188859, {
         { "Status", "Killable" },
     },
     summary = [=[Sogglmoggl is a gorloc located in the Waking Shores. He is floating inside of a Summoned Tsunami.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393836,
@@ -15743,7 +15425,7 @@ NS.RegisterNamedMob(188859, {
 -- === END: 188859 ===
 
 -- === ENTRY: 187263 ===
--- generated: 60bf6090d52e
+-- generated: e6dee5800341
 NS.RegisterNamedMob(187263, {
     name = "Soggymaw Wavebringer",
     subtitle = "Gorloc · Soggymaw",
@@ -15758,7 +15440,6 @@ NS.RegisterNamedMob(187263, {
         { "Status", "Killable" },
     },
     summary = [=[Soggymaw Wavebringers are gorlocs located at the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373483,
@@ -15780,7 +15461,7 @@ NS.RegisterNamedMob(187263, {
 -- === END: 187263 ===
 
 -- === ENTRY: 187971 ===
--- generated: d3f8f5d4bf2d
+-- generated: 9760a0b1a81c
 NS.RegisterNamedMob(187971, {
     name = "Soggymaw Crabtrapper",
     subtitle = "Gorloc · Soggymaw",
@@ -15795,7 +15476,6 @@ NS.RegisterNamedMob(187971, {
         { "Status", "Killable" },
     },
     summary = [=[Soggymaw Crabtrappers are gorlocs located at the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387054,
@@ -15824,7 +15504,7 @@ NS.RegisterNamedMob(187971, {
 -- === END: 187971 ===
 
 -- === ENTRY: 187320 ===
--- generated: 53b744788e6f
+-- generated: 8cde53281be2
 NS.RegisterNamedMob(187320, {
     name = "Soggymaw Seabasher",
     subtitle = "Gorloc · Soggymaw",
@@ -15839,7 +15519,6 @@ NS.RegisterNamedMob(187320, {
         { "Status", "Killable" },
     },
     summary = [=[Soggymaw Seabasher are gorlocs located at the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377502,
@@ -15861,7 +15540,7 @@ NS.RegisterNamedMob(187320, {
 -- === END: 187320 ===
 
 -- === ENTRY: 190700 ===
--- generated: e107d0c19a8c
+-- generated: f4194b0aadad
 NS.RegisterNamedMob(190700, {
     name = "Steam Reaver",
     subtitle = "Water revenant",
@@ -15875,7 +15554,6 @@ NS.RegisterNamedMob(190700, {
         { "Status", "Killable" },
     },
     summary = [=[Steam Reavers are water revenants located at the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375719,
@@ -15889,7 +15567,7 @@ NS.RegisterNamedMob(190700, {
 -- === END: 190700 ===
 
 -- === ENTRY: 189757 ===
--- generated: 7e3f085f1c8c
+-- generated: 6117691154f2
 NS.RegisterNamedMob(189757, {
     name = "Snoozing Basilisk Bull",
     subtitle = "Basilisk",
@@ -15903,7 +15581,6 @@ NS.RegisterNamedMob(189757, {
         { "Status", "Killable" },
     },
     summary = [=[Snoozing Basilisk Bull is a basilisk located at the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374192,
@@ -15923,7 +15600,7 @@ NS.RegisterNamedMob(189757, {
 -- === END: 189757 ===
 
 -- === ENTRY: 194342 ===
--- generated: b87d3ea4b6d6
+-- generated: 4ef07d98cd5e
 NS.RegisterNamedMob(194342, {
     name = "Spawning Thresher",
     subtitle = "Shark",
@@ -15940,7 +15617,6 @@ NS.RegisterNamedMob(194342, {
     summary = [=[
         Spawning Threshers are sharks located on the southeast coast of the Waking Shores below the Ruby Lifeshrine and at Tyrhold in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377971,
@@ -15958,7 +15634,7 @@ NS.RegisterNamedMob(194342, {
 -- === END: 194342 ===
 
 -- === ENTRY: 194168 ===
--- generated: 3126d01be471
+-- generated: f4696e0690ff
 NS.RegisterNamedMob(194168, {
     name = "Sovereign Thunder Lizard",
     subtitle = "Thunder lizard",
@@ -15974,7 +15650,6 @@ NS.RegisterNamedMob(194168, {
     summary = [=[
         The Sovereign Thunder Lizard is a thunder lizard that spawns at on the Waking Shores during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384291,
@@ -16048,7 +15723,7 @@ NS.RegisterNamedMob(192393, {
 -- === END: 192393 ===
 
 -- === ENTRY: 198192 ===
--- generated: fa1c88281127
+-- generated: 0b4ff54cc104
 NS.RegisterNamedMob(198192, {
     name = "Spawn of the Mountain",
     subtitle = "Earth elemental",
@@ -16064,7 +15739,6 @@ NS.RegisterNamedMob(198192, {
     summary = [=[
         Spawns of the Mountain are earth elementals summoned by Krolkoth the Mountain at the Flayscale Camp on the Waking Shores during Overcoming A Mountain: Krolkoth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392896,
@@ -16080,7 +15754,7 @@ NS.RegisterNamedMob(198192, {
 -- === END: 198192 ===
 
 -- === ENTRY: 192430 ===
--- generated: 29c17a5dfbf1
+-- generated: e93a482c185d
 NS.RegisterNamedMob(192430, {
     name = "Spiked Matriarch",
     subtitle = "Hornswog",
@@ -16094,7 +15768,6 @@ NS.RegisterNamedMob(192430, {
         { "Status", "Killable" },
     },
     summary = [=[The Spiked Matriarch is a hornswog found at the back of the Hornspike Nest on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396739,
@@ -16148,7 +15821,7 @@ NS.RegisterNamedMob(186829, {
 -- === END: 186829 ===
 
 -- === ENTRY: 186833 ===
--- generated: c3c599ca7061
+-- generated: 022a17534940
 NS.RegisterNamedMob(186833, {
     name = "Spiteful Snail",
     subtitle = "Magma snail",
@@ -16165,7 +15838,6 @@ NS.RegisterNamedMob(186833, {
     summary = [=[
         Spiteful Snails are magma snails found at the Life-Binder Conservatory on the Waking Shores. Both normal and elite versions also spawn at the Hornswog Hollow during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377512,
@@ -16239,7 +15911,7 @@ NS.RegisterNamedMob(191797, {
 -- === END: 191797 ===
 
 -- === ENTRY: 187785 ===
--- generated: 82bce16ff558
+-- generated: 4df951723557
 NS.RegisterNamedMob(187785, {
     name = "Surging Magma",
     subtitle = "Ooze",
@@ -16254,7 +15926,6 @@ NS.RegisterNamedMob(187785, {
         { "Status", "Killable" },
     },
     summary = [=[Surging Magma are oozes located at the Slagmire in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370042,
@@ -16274,7 +15945,7 @@ NS.RegisterNamedMob(187785, {
 -- === END: 187785 ===
 
 -- === ENTRY: 188667 ===
--- generated: c80957713798
+-- generated: 5725ef0c795d
 NS.RegisterNamedMob(188667, {
     name = "Swelling Fire Elemental",
     subtitle = "Fire elemental · Primalists",
@@ -16291,7 +15962,6 @@ NS.RegisterNamedMob(188667, {
     summary = [=[
         Swelling Fire Elementals are fire elementals found at the Life-Binder Conservatory in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383872,
@@ -16319,7 +15989,7 @@ NS.RegisterNamedMob(188667, {
 -- === END: 188667 ===
 
 -- === ENTRY: 186834 ===
--- generated: f00bb02547c2
+-- generated: 3f456169774a
 NS.RegisterNamedMob(186834, {
     name = "Stubborn Hornswog",
     subtitle = "Hornswog",
@@ -16333,7 +16003,6 @@ NS.RegisterNamedMob(186834, {
         { "Status", "Killable" },
     },
     summary = [=[Stubborn Hornswogs are hornswogs found at the Life-Binder Conservatory in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -16353,7 +16022,7 @@ NS.RegisterNamedMob(186834, {
 -- === END: 186834 ===
 
 -- === ENTRY: 195330 ===
--- generated: 15b855d52b9c
+-- generated: 13daa926f0ea
 NS.RegisterNamedMob(195330, {
     name = "Surging Magma (fire elemental)",
     subtitle = "Fire elemental",
@@ -16367,7 +16036,6 @@ NS.RegisterNamedMob(195330, {
         { "Status", "Killable" },
     },
     summary = [=[Surging Magma is a fire elemental located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391849,
@@ -16381,7 +16049,7 @@ NS.RegisterNamedMob(195330, {
 -- === END: 195330 ===
 
 -- === ENTRY: 182815 ===
--- generated: 950f97cd3ca2
+-- generated: a12f737213ca
 NS.RegisterNamedMob(182815, {
     name = "Summoned Lava Elemental",
     subtitle = "Lava elemental",
@@ -16398,7 +16066,6 @@ NS.RegisterNamedMob(182815, {
     summary = [=[
         Summoned Lava Elementals are lava elementals located in Obsidian Citadel and Dragonbane Keep in the Waking Shores, summoned by Djaradin Flametamers, Dragonbane Firebinders, and Pirdan The Blinder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383298,
@@ -16421,7 +16088,7 @@ NS.RegisterNamedMob(182815, {
 -- === END: 182815 ===
 
 -- === ENTRY: 198200 ===
--- generated: e5e8776c548a
+-- generated: 0810e0d7f097
 NS.RegisterNamedMob(198200, {
     name = "Stonescale Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -16437,7 +16104,6 @@ NS.RegisterNamedMob(198200, {
     summary = [=[
         Stonescale Proto-Dragons are earth-infused proto-dragons located above Flayscale Camp in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -16507,7 +16173,7 @@ NS.RegisterNamedMob(187414, {
 -- === END: 187414 ===
 
 -- === ENTRY: 192462 ===
--- generated: 7bf8634117b7
+-- generated: e8710074ba18
 NS.RegisterNamedMob(192462, {
     name = "Summoned Downpour",
     subtitle = "Water revenant",
@@ -16521,7 +16187,6 @@ NS.RegisterNamedMob(192462, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Downpours are water revenants found at the Overflowing Spring in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381649,
@@ -16544,7 +16209,7 @@ NS.RegisterNamedMob(192462, {
 -- === END: 192462 ===
 
 -- === ENTRY: 187542 ===
--- generated: b72c258af11d
+-- generated: 3a593c093637
 NS.RegisterNamedMob(187542, {
     name = "Summoned Ripple",
     subtitle = "Water elemental",
@@ -16561,7 +16226,6 @@ NS.RegisterNamedMob(187542, {
     summary = [=[
         Summoned Ripples are water elementals found at the Overflowing Spring and Restless Wetlands in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376426,
@@ -16621,7 +16285,7 @@ NS.RegisterNamedMob(189703, {
 -- === END: 189703 ===
 
 -- === ENTRY: 193791 ===
--- generated: c5c9cf7aa9cf
+-- generated: 0c8de566acd3
 NS.RegisterNamedMob(193791, {
     name = "Sundered Mercenary",
     subtitle = "Dracthyr · Sundered Flame",
@@ -16636,7 +16300,6 @@ NS.RegisterNamedMob(193791, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Mercenaries are dracthyr found at the Life-Binder Observatory on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393434,
@@ -16655,7 +16318,7 @@ NS.RegisterNamedMob(193791, {
 -- === END: 193791 ===
 
 -- === ENTRY: 193790 ===
--- generated: 8e7d67c71b4e
+-- generated: 62b59221b4e3
 NS.RegisterNamedMob(193790, {
     name = "Sundered Supplyhand",
     subtitle = "Dracthyr · Sundered Flame",
@@ -16670,7 +16333,6 @@ NS.RegisterNamedMob(193790, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Supplyhands are dracthyr found at the Life-Binder Observatory on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393434,
@@ -16689,7 +16351,7 @@ NS.RegisterNamedMob(193790, {
 -- === END: 193790 ===
 
 -- === ENTRY: 191867 ===
--- generated: 9d5821a8eaec
+-- generated: faa3919a61e1
 NS.RegisterNamedMob(191867, {
     name = "Summoned Icestorm",
     subtitle = "Named Creature",
@@ -16701,7 +16363,6 @@ NS.RegisterNamedMob(191867, {
         { "Status", "Destroyable" },
     },
     summary = [=[Summoned Icestorms are found at the Flashfrost Enclave on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376659,
@@ -16715,7 +16376,7 @@ NS.RegisterNamedMob(191867, {
 -- === END: 191867 ===
 
 -- === ENTRY: 196382 ===
--- generated: e1b6fb4079ba
+-- generated: d4bc2a01d0bd
 NS.RegisterNamedMob(196382, {
     name = "Thornmu the Ancient",
     subtitle = "Proto-dragon",
@@ -16731,7 +16392,6 @@ NS.RegisterNamedMob(196382, {
     summary = [=[
         Thornmu the Ancient is a proto-dragon located on the western cliffs in the Wild Preserve in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -16758,7 +16418,7 @@ NS.RegisterNamedMob(196382, {
 -- === END: 196382 ===
 
 -- === ENTRY: 191052 ===
--- generated: 367a51b58b9c
+-- generated: 2730372c3121
 NS.RegisterNamedMob(191052, {
     name = "Thaladrax",
     subtitle = "Proto-dragon",
@@ -16771,7 +16431,6 @@ NS.RegisterNamedMob(191052, {
         { "Location", "Waking Shores" },
     },
     summary = [=[Thaladrax is a proto-dragon located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375613,
@@ -16811,7 +16470,7 @@ NS.RegisterNamedMob(192186, {
 -- === END: 192186 ===
 
 -- === ENTRY: 190080 ===
--- generated: 485a3c0b396b
+-- generated: e8c24f75ca26
 NS.RegisterNamedMob(190080, {
     name = "Tarasek Elementalist",
     subtitle = "Tarasek · Primalists",
@@ -16826,7 +16485,6 @@ NS.RegisterNamedMob(190080, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Elementalists are tarasek located in the Life-Binder Conservatory in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378012,
@@ -16891,7 +16549,7 @@ NS.RegisterNamedMob(185592, {
 -- === END: 185592 ===
 
 -- === ENTRY: 197224 ===
--- generated: cbbfa87af39b
+-- generated: c504d883a4ec
 NS.RegisterNamedMob(197224, {
     name = "Tamed Magmammoth Calf",
     subtitle = "Magmammoth",
@@ -16908,7 +16566,6 @@ NS.RegisterNamedMob(197224, {
     summary = [=[
         Tamed Magmammoth Calves are magmammoths summoned by Dragonbane Protectors in Dragonbane Keep in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -16922,7 +16579,7 @@ NS.RegisterNamedMob(197224, {
 -- === END: 197224 ===
 
 -- === ENTRY: 193171 ===
--- generated: 74add99090c0
+-- generated: 4ee7584accd9
 NS.RegisterNamedMob(193171, {
     name = "Terillod the Devout",
     subtitle = "Night elf · Primalists",
@@ -16937,7 +16594,6 @@ NS.RegisterNamedMob(193171, {
         { "Status", "Killable" },
     },
     summary = [=[Terillod the Devout is a night elf located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389505,
@@ -16955,7 +16611,7 @@ NS.RegisterNamedMob(193171, {
 -- === END: 193171 ===
 
 -- === ENTRY: 190204 ===
--- generated: c7762956649b
+-- generated: 36fd7e7cbc59
 NS.RegisterNamedMob(190204, {
     name = "Tempest Veteran",
     subtitle = "Primalists",
@@ -16968,7 +16624,6 @@ NS.RegisterNamedMob(190204, {
         { "Status", "Killable" },
     },
     summary = [=[Tempest Veterans are tauren and jungle trolls located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386722,
@@ -17019,7 +16674,7 @@ NS.RegisterNamedMob(192068, {
 -- === END: 192068 ===
 
 -- === ENTRY: 198163 ===
--- generated: 9f4044a20718
+-- generated: 64cdbadfff5d
 NS.RegisterNamedMob(198163, {
     name = "Mammoth-Tamer Tavok",
     subtitle = "Djaradin · Qalashi tribe",
@@ -17034,7 +16689,6 @@ NS.RegisterNamedMob(198163, {
         { "Status", "Killable" },
     },
     summary = [=[Mammoth-Tamer Tavok is a djaradin located at Emberflow in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395871,
@@ -17064,7 +16718,7 @@ NS.RegisterNamedMob(198163, {
 -- === END: 198163 ===
 
 -- === ENTRY: 191827 ===
--- generated: 41b33a348049
+-- generated: 2c1fa3211880
 NS.RegisterNamedMob(191827, {
     name = "Thunder Lizard (Waking Shores)",
     subtitle = "Thunder lizard",
@@ -17078,7 +16732,6 @@ NS.RegisterNamedMob(191827, {
         { "Status", "Killable" },
     },
     summary = [=[Thunder Lizards are thunder lizards located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375459,
@@ -17092,7 +16745,7 @@ NS.RegisterNamedMob(191827, {
 -- === END: 191827 ===
 
 -- === ENTRY: 193148 ===
--- generated: ff17a4ffedba
+-- generated: 8fb77a6f16ee
 NS.RegisterNamedMob(193148, {
     name = "Thunderous Matriarch",
     subtitle = "Thunder lizard",
@@ -17106,7 +16759,6 @@ NS.RegisterNamedMob(193148, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderous Matriarch is a thunder lizard located at the Crumbling Cliffs in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384566,
@@ -17171,7 +16823,7 @@ NS.RegisterNamedMob(191828, {
 -- === END: 191828 ===
 
 -- === ENTRY: 194162 ===
--- generated: 6891951d6c3f
+-- generated: 06a3d9080577
 NS.RegisterNamedMob(194162, {
     name = "Territorial Thunder Lizard",
     subtitle = "Thunder lizard",
@@ -17187,7 +16839,6 @@ NS.RegisterNamedMob(194162, {
     summary = [=[
         Territorial Thunder Lizards are thunder lizards that spawn at on the Waking Shores during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375459,
@@ -17201,7 +16852,7 @@ NS.RegisterNamedMob(194162, {
 -- === END: 194162 ===
 
 -- === ENTRY: 191047 ===
--- generated: 3224cd2e7970
+-- generated: 1f86e6e033dc
 NS.RegisterNamedMob(191047, {
     name = "Tarasek Raider",
     subtitle = "Tarasek",
@@ -17215,7 +16866,6 @@ NS.RegisterNamedMob(191047, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Raiders are tarasek that spawn at around on the Waking Shores during Black Wagon Flight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381519,
@@ -17253,7 +16903,7 @@ NS.RegisterNamedMob(191049, {
 -- === END: 191049 ===
 
 -- === ENTRY: 191048 ===
--- generated: bfe908587f8a
+-- generated: 0ca6cbbb74ce
 NS.RegisterNamedMob(191048, {
     name = "Tarasek Watcher",
     subtitle = "Tarasek",
@@ -17267,7 +16917,6 @@ NS.RegisterNamedMob(191048, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Watchers are tarasek that spawn at around on the Waking Shores during Black Wagon Flight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378012,
@@ -17285,7 +16934,7 @@ NS.RegisterNamedMob(191048, {
 -- === END: 191048 ===
 
 -- === ENTRY: 191825 ===
--- generated: 15631622bcce
+-- generated: 85eb0aa460fd
 NS.RegisterNamedMob(191825, {
     name = "Thunder Lizard Alpha",
     subtitle = "Thunder lizard",
@@ -17301,7 +16950,6 @@ NS.RegisterNamedMob(191825, {
     summary = [=[
         Thunder Lizard Alphas are thunder lizards found just northeast of the Apex Canopy and at on the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384291,
@@ -17329,7 +16977,7 @@ NS.RegisterNamedMob(191825, {
 -- === END: 191825 ===
 
 -- === ENTRY: 193724 ===
--- generated: b17fe466964e
+-- generated: f6b5d68b0dbe
 NS.RegisterNamedMob(193724, {
     name = "Uurtus",
     subtitle = "Water elemental",
@@ -17343,7 +16991,6 @@ NS.RegisterNamedMob(193724, {
         { "Status", "Killable" },
     },
     summary = [=[Uurtus is a water elemental that spawns at the Apex Canopy on the Waking Shores during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391051,
@@ -17398,7 +17045,7 @@ NS.RegisterNamedMob(189795, {
 -- === END: 189795 ===
 
 -- === ENTRY: 192344 ===
--- generated: 04102f9a2abb
+-- generated: 7fe65a927b08
 NS.RegisterNamedMob(192344, {
     name = "Ashbinder Tornecha",
     subtitle = "Djaradin",
@@ -17412,7 +17059,6 @@ NS.RegisterNamedMob(192344, {
         { "Status", "Killable" },
     },
     summary = [=[Ashbinder Tornecha is a djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364694,
@@ -17461,7 +17107,7 @@ NS.RegisterNamedMob(192344, {
 -- === END: 192344 ===
 
 -- === ENTRY: 187886 ===
--- generated: d830314e29fe
+-- generated: 64312485c7d8
 NS.RegisterNamedMob(187886, {
     name = "Turboris",
     subtitle = "Earth elemental",
@@ -17477,7 +17123,6 @@ NS.RegisterNamedMob(187886, {
     summary = [=[
         Turboris is an earth elemental located in a cave in the Slagmire in the Waking Shores. The elemental is sending waves of Shattered Fragments out to fight a pair of Qalashi Bonebreakers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378420,
@@ -17507,7 +17152,7 @@ NS.RegisterNamedMob(187886, {
 -- === END: 187886 ===
 
 -- === ENTRY: 193442 ===
--- generated: 7bd9988aab1a
+-- generated: c425cc915f6b
 NS.RegisterNamedMob(193442, {
     name = "Stonewrecker Tokara",
     subtitle = "Djaradin",
@@ -17521,7 +17166,6 @@ NS.RegisterNamedMob(193442, {
         { "Status", "Killable" },
     },
     summary = [=[Stonewrecker Tokara is a djaradin located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369055,
@@ -17541,7 +17185,7 @@ NS.RegisterNamedMob(193442, {
 -- === END: 193442 ===
 
 -- === ENTRY: 192148 ===
--- generated: bdb8f9b547f8
+-- generated: e0fe8e54be81
 NS.RegisterNamedMob(192148, {
     name = "Tranquil Tideskipper",
     subtitle = "Dolphin",
@@ -17555,7 +17199,6 @@ NS.RegisterNamedMob(192148, {
         { "Status", "Killable" },
     },
     summary = [=[Tranquil Tideskippers are dolphins located off the southeast coast of the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373545,
@@ -17571,7 +17214,7 @@ NS.RegisterNamedMob(192148, {
 -- === END: 192148 ===
 
 -- === ENTRY: 188666 ===
--- generated: 2d5eafcf82d4
+-- generated: 6399aeceab9e
 NS.RegisterNamedMob(188666, {
     name = "Unleashed Lavaburst",
     subtitle = "Lava elemental · Primalists",
@@ -17588,7 +17231,6 @@ NS.RegisterNamedMob(188666, {
     summary = [=[
         Unleashed Lavabursts are lava elementals located in the Life-Binder Conservatory in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383237,
@@ -17609,7 +17251,7 @@ NS.RegisterNamedMob(188666, {
 -- === END: 188666 ===
 
 -- === ENTRY: transformed_dreadsquall ===
--- generated: 85d8acde7d19
+-- generated: 29afb7d37a46
 NS.RegisterNamedMob("transformed_dreadsquall", {
     name = "Transformed Dreadsquall",
     subtitle = "Dread raven",
@@ -17625,7 +17267,6 @@ NS.RegisterNamedMob("transformed_dreadsquall", {
     summary = [=[
         Transformed Dreadsqualls are fire dread ravens summoned by Dragonbane Soldiers in Dragonbane Keep in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369925,
@@ -17646,7 +17287,7 @@ NS.RegisterNamedMob("transformed_dreadsquall", {
 -- === END: transformed_dreadsquall ===
 
 -- === ENTRY: 193722 ===
--- generated: c965e68c15d4
+-- generated: f9971c4ca0e9
 NS.RegisterNamedMob(193722, {
     name = "Tomnu",
     subtitle = "Proto-dragon",
@@ -17662,7 +17303,6 @@ NS.RegisterNamedMob(193722, {
     summary = [=[
         Tomnu is a proto-dragon that spawns at the Apex Canopy on the Waking Shores during Grand Hunts. In order to spawn it, a player needs to interact with a Barrel at to spawn a Swoglet. A Slyvern Hunter will then spawn and kill the Swoglet, and will then move up the nearby hill. When the Slyvern Hunter reaches the top of the hill at , Tomnu will spawn and kill it. Tomnu will then enter the nearby cave, where it will become attackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391182,
@@ -17689,7 +17329,7 @@ NS.RegisterNamedMob(193722, {
 -- === END: 193722 ===
 
 -- === ENTRY: 193783 ===
--- generated: 9269e0060441
+-- generated: 53ea81a4d26b
 NS.RegisterNamedMob(193783, {
     name = "Trakhan",
     subtitle = "Tauren · Primalists",
@@ -17706,7 +17346,6 @@ NS.RegisterNamedMob(193783, {
     summary = [=[
         Trakhan is a tauren located in the Wild Preserve in the Waking Shores. He is corrupting proto dragons with elemental power, and likely caused the injuries of the Injured Proto-Whelpling. He is killed during Identifying the Source.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393803,
@@ -17746,7 +17385,7 @@ NS.RegisterNamedMob(193783, {
 -- === END: 193783 ===
 
 -- === ENTRY: 188696 ===
--- generated: 735141e812f6
+-- generated: feacb5cc16e2
 NS.RegisterNamedMob(188696, {
     name = "Tormented Steam",
     subtitle = "Steam elemental",
@@ -17760,7 +17399,6 @@ NS.RegisterNamedMob(188696, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Steams are steam elementals located at the Overflowing Rapids in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381438,
@@ -17778,7 +17416,7 @@ NS.RegisterNamedMob(188696, {
 -- === END: 188696 ===
 
 -- === ENTRY: 193271 ===
--- generated: b56b5da12228
+-- generated: 1eb159641e76
 NS.RegisterNamedMob(193271, {
     name = "Shadeslash Trakken",
     subtitle = "Tarasek",
@@ -17792,7 +17430,6 @@ NS.RegisterNamedMob(193271, {
         { "Status", "Killable" },
     },
     summary = [=[Shadeslash Trakken is a tarasek located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396107,
@@ -17833,7 +17470,7 @@ NS.RegisterNamedMob(193623, {
 -- === END: 193623 ===
 
 -- === ENTRY: 186917 ===
--- generated: 1b8bb6f17852
+-- generated: cdbf58d8b6ce
 NS.RegisterNamedMob(186917, {
     name = "Turbulent Gust",
     subtitle = "Air elemental",
@@ -17850,7 +17487,6 @@ NS.RegisterNamedMob(186917, {
     summary = [=[
         Turbulent Gusts are air elementals found at around on the Waking Shores during Climb Every Mountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388706,
@@ -17926,7 +17562,7 @@ NS.RegisterNamedMob(188267, {
 -- === END: 188267 ===
 
 -- === ENTRY: 191307 ===
--- generated: 474b41cb702d
+-- generated: 6106d51d1796
 NS.RegisterNamedMob(191307, {
     name = "Vyzos the Prophet",
     subtitle = "Ogre · Worldbreakers, Twilight's Hammer",
@@ -17944,7 +17580,6 @@ NS.RegisterNamedMob(191307, {
     summary = [=[
         Vyzos the Prophet is an ogre disguised as a black dragonspawn located in a cave at the Smoldering Perch in the Waking Shores. While still disguised as a dragonspawn, using Worldbreaker Membership will turn him neutral to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372276,
@@ -17979,7 +17614,7 @@ NS.RegisterNamedMob(191307, {
 -- === END: 191307 ===
 
 -- === ENTRY: 191639 ===
--- generated: 3bfb29971ce6
+-- generated: 33d07911302c
 NS.RegisterNamedMob(191639, {
     name = "Vibrant Butterfly",
     subtitle = "Butterfly",
@@ -17995,7 +17630,6 @@ NS.RegisterNamedMob(191639, {
     summary = [=[
         Vibrant Butterflies are butterflies located in the Wild Preserve, near the Dragonscale Basecamp, and south of Scalecracker Keep in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373526,
@@ -18009,7 +17643,7 @@ NS.RegisterNamedMob(191639, {
 -- === END: 191639 ===
 
 -- === ENTRY: 191823 ===
--- generated: 87bfd3ecae2a
+-- generated: 253f7b1d3a3c
 NS.RegisterNamedMob(191823, {
     name = "Vicious Proto-Drake",
     subtitle = "Proto-dragon",
@@ -18025,7 +17659,6 @@ NS.RegisterNamedMob(191823, {
     summary = [=[
         Vicious Proto-Drakes are proto-dragons located in the Crumbling Cliffs, within the Waking Shores. Some can be found circling over the area, but others are found guarding their nests or eating prey alongside their whelps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386991,
@@ -18039,7 +17672,7 @@ NS.RegisterNamedMob(191823, {
 -- === END: 191823 ===
 
 -- === ENTRY: 188860 ===
--- generated: ef59e5852e8c
+-- generated: 635771297451
 NS.RegisterNamedMob(188860, {
     name = "Whirglgurgl",
     subtitle = "Gorloc · Windyfin",
@@ -18056,7 +17689,6 @@ NS.RegisterNamedMob(188860, {
     summary = [=[
         Whirglgurgl is a gorloc located in the Waking Shores. He is riding on the back of a Summoned Typhoon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393804,
@@ -18080,7 +17712,7 @@ NS.RegisterNamedMob(188860, {
 -- === END: 188860 ===
 
 -- === ENTRY: wild_proto_dragon ===
--- generated: c7e9e204bde7
+-- generated: 58da88d13a2a
 NS.RegisterNamedMob("wild_proto_dragon", {
     name = "Wild Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -18096,7 +17728,6 @@ NS.RegisterNamedMob("wild_proto_dragon", {
     summary = [=[
         Wild Proto-Dragons are proto-dragons found guarding nests throughout the Wild Preserve in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387049,
@@ -18117,7 +17748,7 @@ NS.RegisterNamedMob("wild_proto_dragon", {
 -- === END: wild_proto_dragon ===
 
 -- === ENTRY: 190066 ===
--- generated: cd272e05b25c
+-- generated: 42ede80cb90b
 NS.RegisterNamedMob(190066, {
     name = "Water Primalist",
     subtitle = "Primalists",
@@ -18132,7 +17763,6 @@ NS.RegisterNamedMob(190066, {
     summary = [=[
         Water Primalists are jungle trolls and night elves located in the Flashfrost Enclave in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383084,
@@ -18168,7 +17798,7 @@ NS.RegisterNamedMob(190066, {
 -- === END: 190066 ===
 
 -- === ENTRY: 186219 ===
--- generated: a40bfe79a1d6
+-- generated: 511f95e61cc5
 NS.RegisterNamedMob(186219, {
     name = "Weaponmaster Vordak",
     subtitle = "Black drakonid · Worldbreakers",
@@ -18185,7 +17815,6 @@ NS.RegisterNamedMob(186219, {
     summary = [=[
         Weaponmaster Vordak is a black drakonid located in a cave at the Smoldering Perch in the Waking Shores. Unlike the other Worldbreakers, using Worldbreaker Membership will not make him neutral to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387410,
@@ -18203,7 +17832,7 @@ NS.RegisterNamedMob(186219, {
 -- === END: 186219 ===
 
 -- === ENTRY: 186202 ===
--- generated: 10f69dc1ce80
+-- generated: f988f6abab8f
 NS.RegisterNamedMob(186202, {
     name = "Voll",
     subtitle = "Jungle troll · Grimstone's Bounty-Hunter Team",
@@ -18220,7 +17849,6 @@ NS.RegisterNamedMob(186202, {
     summary = [=[
         Voll is one of the jungle troll companions (along with Snee) of Harkyn Grymstone. Voll is known to be "always starving" and he can be recognized by his long tongue, flapping around outside his mouth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369454,
@@ -18290,7 +17918,7 @@ NS.RegisterNamedMob(187683, {
 -- === END: 187683 ===
 
 -- === ENTRY: water_snail ===
--- generated: 7f72984db951
+-- generated: df76ee0f885d
 NS.RegisterNamedMob("water_snail", {
     name = "Water Snail",
     subtitle = "Water snail",
@@ -18306,7 +17934,6 @@ NS.RegisterNamedMob("water_snail", {
     summary = [=[
         Water Snails are water snails located on the west coast of the Waking Shores near Dragonbane Keep. They can be seen battling their enemies, the Lava Snails.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387719,
@@ -18320,7 +17947,7 @@ NS.RegisterNamedMob("water_snail", {
 -- === END: water_snail ===
 
 -- === ENTRY: 188338 ===
--- generated: e7ca65fee53e
+-- generated: 12f381917b4f
 NS.RegisterNamedMob(188338, {
     name = "Wild Ottuk",
     subtitle = "Ottuk",
@@ -18335,7 +17962,6 @@ NS.RegisterNamedMob(188338, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Ottuks are ottuks found at the Overflowing Rapids and Uktulut Backwater on the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -18349,7 +17975,7 @@ NS.RegisterNamedMob(188338, {
 -- === END: 188338 ===
 
 -- === ENTRY: 192181 ===
--- generated: 08095e97371d
+-- generated: 48ef75585d3a
 NS.RegisterNamedMob(192181, {
     name = "Wild Rockfang",
     subtitle = "Rockfang",
@@ -18363,7 +17989,6 @@ NS.RegisterNamedMob(192181, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Rockfangs are rockfangs found in northern and central Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -18377,7 +18002,7 @@ NS.RegisterNamedMob(192181, {
 -- === END: 192181 ===
 
 -- === ENTRY: 185596 ===
--- generated: b1a4817a27a3
+-- generated: b347ce2b4ee5
 NS.RegisterNamedMob(185596, {
     name = "Worldbreaker Bulwark",
     subtitle = "Black drakonid · Worldbreakers",
@@ -18392,7 +18017,6 @@ NS.RegisterNamedMob(185596, {
         { "Status", "Killable" },
     },
     summary = [=[Worldbreaker Bulwarks are black drakonid located in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387410,
@@ -18410,7 +18034,7 @@ NS.RegisterNamedMob(185596, {
 -- === END: 185596 ===
 
 -- === ENTRY: 185591 ===
--- generated: 7d04b73e6c31
+-- generated: 0b577d94f6fb
 NS.RegisterNamedMob(185591, {
     name = "Worldbreaker Smith",
     subtitle = "Black drakonid · Worldbreakers",
@@ -18428,7 +18052,6 @@ NS.RegisterNamedMob(185591, {
     summary = [=[
         Worldbreaker Smiths are black drakonid found at the Smoldering Perch in the Waking Shores. They are part of the Worldbreakers. Using Worldbreaker Membership will turn them neutral to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367975,
@@ -18466,7 +18089,7 @@ NS.RegisterNamedMob(185591, {
 -- === END: 185591 ===
 
 -- === ENTRY: 191645 ===
--- generated: 8348ebabe9e1
+-- generated: 659fd41b1fa9
 NS.RegisterNamedMob(191645, {
     name = "Wind Serpent (Waking Shores)",
     subtitle = "Wind serpent",
@@ -18482,7 +18105,6 @@ NS.RegisterNamedMob(191645, {
     summary = [=[
         Wind Serpents are wind serpents located near Scalecracker Keep and above Life Vault Ruins and Hornswog Hollow in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385172,
@@ -18498,7 +18120,7 @@ NS.RegisterNamedMob(191645, {
 -- === END: 191645 ===
 
 -- === ENTRY: 185595 ===
--- generated: 96b69c82334a
+-- generated: c9ab7c06cff3
 NS.RegisterNamedMob(185595, {
     name = "Worldbreaker Cultist",
     subtitle = "Black dragonspawn · Worldbreakers",
@@ -18516,7 +18138,6 @@ NS.RegisterNamedMob(185595, {
     summary = [=[
         Worldbreaker Cultists are black dragonspawn found at the Smoldering Perch in the Waking Shores. They are part of the Worldbreakers. Using Worldbreaker Membership will turn them neutral to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387388,
@@ -18559,7 +18180,7 @@ NS.RegisterNamedMob(185595, {
 -- === END: 185595 ===
 
 -- === ENTRY: 187366 ===
--- generated: 01f6369a23cf
+-- generated: 86c2e1d3e389
 NS.RegisterNamedMob(187366, {
     name = "Worldcarver Wurmling",
     subtitle = "Lava worm",
@@ -18573,7 +18194,6 @@ NS.RegisterNamedMob(187366, {
         { "Status", "Killable" },
     },
     summary = [=[Worldcarver Wurmlings are lava worms located at the Slagmire in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359996,
@@ -18608,7 +18228,7 @@ NS.RegisterNamedMob(187366, {
 -- === END: 187366 ===
 
 -- === ENTRY: 189485 ===
--- generated: b09b4607f53b
+-- generated: 71a92957aa31
 NS.RegisterNamedMob(189485, {
     name = "Windborne Primalist",
     subtitle = "Primalists",
@@ -18623,7 +18243,6 @@ NS.RegisterNamedMob(189485, {
     summary = [=[
         Windborne Primalists are night elves and vulpera located in the Wild Preserve in the Waking Shores. They can be seen attempting to corrupt Captured Proto-Drakes
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377765,
@@ -18644,7 +18263,7 @@ NS.RegisterNamedMob(189485, {
 -- === END: 189485 ===
 
 -- === ENTRY: 185594 ===
--- generated: 320d31f87329
+-- generated: 64cbd267c8ba
 NS.RegisterNamedMob(185594, {
     name = "Worldbreaker Guard",
     subtitle = "Black dragonspawn · Worldbreakers",
@@ -18661,7 +18280,6 @@ NS.RegisterNamedMob(185594, {
     summary = [=[
         Worldbreaker Guards are black dragonspawn found at the Smoldering Perch in the Waking Shores. They are part of the Worldbreakers. Using Worldbreaker Membership will turn them neutral to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377609,
@@ -18707,7 +18325,7 @@ NS.RegisterNamedMob(185594, {
 -- === END: 185594 ===
 
 -- === ENTRY: 190129 ===
--- generated: 89c215729c07
+-- generated: da6c0b42d577
 NS.RegisterNamedMob(190129, {
     name = "Winter Conqueror",
     subtitle = "Primalists",
@@ -18720,7 +18338,6 @@ NS.RegisterNamedMob(190129, {
         { "Status", "Killable" },
     },
     summary = [=[Winter Conquerors are draenei and tauren located in the Flashfrost Enclave in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386700,
@@ -18740,7 +18357,7 @@ NS.RegisterNamedMob(190129, {
 -- === END: 190129 ===
 
 -- === ENTRY: 185593 ===
--- generated: c93b057d1a38
+-- generated: ff5f2d2c04b9
 NS.RegisterNamedMob(185593, {
     name = "Worldbreaker Shapist",
     subtitle = "Black dragonspawn · Worldbreakers",
@@ -18758,7 +18375,6 @@ NS.RegisterNamedMob(185593, {
     summary = [=[
         Worldbreaker Shapists are black dragonspawn found at the Smoldering Perch in the Waking Shores. They are part of the Worldbreakers. Using Worldbreaker Membership will turn them neutral to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369193,
@@ -18789,7 +18405,7 @@ NS.RegisterNamedMob(185593, {
 -- === END: 185593 ===
 
 -- === ENTRY: 185589 ===
--- generated: bd74649fea17
+-- generated: c48a951bb89a
 NS.RegisterNamedMob(185589, {
     name = "Worldbreaker Brute",
     subtitle = "Black drakonid · Worldbreakers",
@@ -18807,7 +18423,6 @@ NS.RegisterNamedMob(185589, {
     summary = [=[
         Worldbreaker Brutes are black drakonid found at the Smoldering Perch in the Waking Shores. They are part of the Worldbreakers. Using Worldbreaker Membership will turn them neutral to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387398,
@@ -18888,7 +18503,7 @@ NS.RegisterNamedMob(196417, {
 -- === END: 196417 ===
 
 -- === ENTRY: 190130 ===
--- generated: cb29ec6fc1ab
+-- generated: 4d307a19a112
 NS.RegisterNamedMob(190130, {
     name = "Winter Caller",
     subtitle = "Primalists",
@@ -18903,7 +18518,6 @@ NS.RegisterNamedMob(190130, {
     summary = [=[
         Winter Callers are jungle trolls and night elves located in the Flashfrost Enclave in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -18934,7 +18548,7 @@ NS.RegisterNamedMob(190130, {
 -- === END: 190130 ===
 
 -- === ENTRY: 187433 ===
--- generated: d27e60bff2f5
+-- generated: 2ed2a5c5adc0
 NS.RegisterNamedMob(187433, {
     name = "Windyfin Squallstalker",
     subtitle = "Gorloc · Windyfin",
@@ -18949,7 +18563,6 @@ NS.RegisterNamedMob(187433, {
         { "Status", "Killable" },
     },
     summary = [=[Windyfin Squallstalkers are gorlocs located at the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373034,
@@ -18973,7 +18586,7 @@ NS.RegisterNamedMob(187433, {
 -- === END: 187433 ===
 
 -- === ENTRY: 187432 ===
--- generated: d1b1724505dd
+-- generated: e6b323df5156
 NS.RegisterNamedMob(187432, {
     name = "Windyfin Windbringer",
     subtitle = "Gorloc · Windyfin",
@@ -18988,7 +18601,6 @@ NS.RegisterNamedMob(187432, {
         { "Status", "Killable" },
     },
     summary = [=[Windyfin Windbringers are gorlocs located at the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371565,
@@ -19010,7 +18622,7 @@ NS.RegisterNamedMob(187432, {
 -- === END: 187432 ===
 
 -- === ENTRY: 187431 ===
--- generated: e7a513cc7356
+-- generated: 624c35e04467
 NS.RegisterNamedMob(187431, {
     name = "Windyfin Skybasher",
     subtitle = "Gorloc · Windyfin",
@@ -19025,7 +18637,6 @@ NS.RegisterNamedMob(187431, {
         { "Status", "Killable" },
     },
     summary = [=[Windyfin Skybashers are gorlocs located at the Restless Wetlands in the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373201,
@@ -19047,7 +18658,7 @@ NS.RegisterNamedMob(187431, {
 -- === END: 187431 ===
 
 -- === ENTRY: 193590 ===
--- generated: f09ff76c35d7
+-- generated: da0e5651a811
 NS.RegisterNamedMob(193590, {
     name = "Windswept Albatross",
     subtitle = "Albatross",
@@ -19061,7 +18672,6 @@ NS.RegisterNamedMob(193590, {
         { "Status", "Killable" },
     },
     summary = [=[Windswept Albatrosses are albatrosses located on the northwest coast of the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -19139,7 +18749,7 @@ NS.RegisterNamedMob(191647, {
 -- === END: 191647 ===
 
 -- === ENTRY: 188687 ===
--- generated: 86915bb62125
+-- generated: c7d2abc97a77
 NS.RegisterNamedMob(188687, {
     name = "Zhurtan the Riverboiler",
     subtitle = "Djaradin · Qalashi",
@@ -19156,7 +18766,6 @@ NS.RegisterNamedMob(188687, {
     summary = [=[
         Zhurtan the Riverboiler is a djaradin located at the Overflowing Rapids in the Waking Shores. He is a Qalashi flamecaster who has been at war with the Uktulut. Tutaqan, along with Qipi and an adventurer, attacks him in order to stop his ritual.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393562,
@@ -19246,7 +18855,7 @@ NS.RegisterNamedMob(191694, {
 -- === END: 191694 ===
 
 -- === ENTRY: 186612 ===
--- generated: 1c6f8181a195
+-- generated: 524184896c51
 NS.RegisterNamedMob(186612, {
     name = "Wyrmeater",
     subtitle = "Djaradin",
@@ -19261,7 +18870,6 @@ NS.RegisterNamedMob(186612, {
     summary = [=[
         Wyrmeater was a djaradin located in Dragonbane Keep in the Waking Shores. Serving as a lieutenant, she was killed during the Siege on Dragonbane Keep in order to destabilize the other djaradin. Wyrmeater was also a cook and a recipe for "good soup" was found in her tent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368984,

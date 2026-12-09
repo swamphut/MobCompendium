@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 61010 ===
--- generated: 5abee1e93312
+-- generated: f464c1551ce5
 NS.RegisterNamedMob(61010, {
     name = "The Blade",
     subtitle = "Mogu",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(61010, {
     summary = [=[
         The Blade is a mogu assassin known for slathering his blade in a powerful ointment that plays with the mind to slay his enemies. He apparently collects the armor of his enemies as trophies, as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Precision Cleave",
@@ -83,7 +82,7 @@ NS.RegisterNamedMob(61302, {
 -- === END: 61302 ===
 
 -- === ENTRY: 60932 ===
--- generated: 44ddf13cfebc
+-- generated: 962e67a5a657
 NS.RegisterNamedMob(60932, {
     name = "Ashfang Hyena",
     subtitle = "Hyena",
@@ -99,7 +98,6 @@ NS.RegisterNamedMob(60932, {
     summary = [=[
         Ashfang Hyenas are hyenas found at Hatred's Vice in Townlong Steppes. They have been attracted to the Vice by the rotting corpses, and due to their deceases and hostility Ban Bearheart tasks adventurers with eradicating the beasts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124309,
@@ -146,7 +144,7 @@ NS.RegisterNamedMob(62266, {
 -- === END: 62266 ===
 
 -- === ENTRY: 62677 ===
--- generated: af81747420fa
+-- generated: 0d6340105548
 NS.RegisterNamedMob(62677, {
     name = "Deadtalker Corpsedefiler",
     subtitle = "Yaungol · Deadtalkers",
@@ -161,7 +159,6 @@ NS.RegisterNamedMob(62677, {
         { "Status", "Killable" },
     },
     summary = [=[Deadtalker Corpsedefilers are yaungol located at the Deadtalker's Plateau in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122753,
@@ -189,7 +186,7 @@ NS.RegisterNamedMob(62677, {
 -- === END: 62677 ===
 
 -- === ENTRY: 66309 ===
--- generated: 32f3feeda64a
+-- generated: a1995c3a5ccb
 NS.RegisterNamedMob(66309, {
     name = "Bladescale Eviscerator",
     subtitle = "Saurok · Bladescale tribe",
@@ -206,7 +203,6 @@ NS.RegisterNamedMob(66309, {
     summary = [=[
         Bladescale Eviscerators are saurok of the Bladescale tribe found in The Widening Deep in Townlong Steppes. They are not related to any quests and have no notable loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Shout",
@@ -294,7 +290,7 @@ NS.RegisterNamedMob(62457, {
 -- === END: 62457 ===
 
 -- === ENTRY: 62844 ===
--- generated: b7b1636beb75
+-- generated: cecb4c7523a7
 NS.RegisterNamedMob(62844, {
     name = "Deadtalker Crusher",
     subtitle = "Yaungol · Deadtalkers",
@@ -309,7 +305,6 @@ NS.RegisterNamedMob(62844, {
         { "Status", "Killable" },
     },
     summary = [=[Deadtalker Crushers are yaungol located at the Deadtalker's Plateau in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124019,
@@ -364,7 +359,7 @@ NS.RegisterNamedMob(62554, {
 -- === END: 62554 ===
 
 -- === ENTRY: 66368 ===
--- generated: 2dcca6fa71fe
+-- generated: 44957c32edab
 NS.RegisterNamedMob(66368, {
     name = "Carrion Vulture (Townlong Steppes)",
     subtitle = "Condor",
@@ -378,7 +373,6 @@ NS.RegisterNamedMob(66368, {
         { "Status", "Killable" },
     },
     summary = [=[Carrion Vultures are condors located in Hatred's Vice in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117516,
@@ -420,7 +414,7 @@ NS.RegisterNamedMob(61811, {
 -- === END: 61811 ===
 
 -- === ENTRY: 62522 ===
--- generated: e23ee90fbd08
+-- generated: b7b4320a9e25
 NS.RegisterNamedMob(62522, {
     name = "Darkwoods Faerie",
     subtitle = "Sprite · Darkwoods",
@@ -435,7 +429,6 @@ NS.RegisterNamedMob(62522, {
         { "Status", "Killable" },
     },
     summary = [=[The Darkwoods Faerie is a sprite located in Shan'ze Dao in the Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Starsurge",
@@ -489,7 +482,7 @@ NS.RegisterNamedMob(62679, {
 -- === END: 62679 ===
 
 -- === ENTRY: 62307 ===
--- generated: b60e695cd1e8
+-- generated: f0727ce05947
 NS.RegisterNamedMob(62307, {
     name = "Dread Shadow",
     subtitle = "Sha",
@@ -503,7 +496,6 @@ NS.RegisterNamedMob(62307, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Shadow is a sha located in Niuzao Catacombs in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122034,
@@ -539,7 +531,7 @@ NS.RegisterNamedMob(62307, {
 -- === END: 62307 ===
 
 -- === ENTRY: 60728 ===
--- generated: c29375afa8c1
+-- generated: fe39ce72f12f
 NS.RegisterNamedMob(60728, {
     name = "Battat",
     subtitle = "Yaungol · Osul tribe",
@@ -554,7 +546,6 @@ NS.RegisterNamedMob(60728, {
         { "Status", "Killable" },
     },
     summary = [=[Battat is a yaungol located at Fire Camp Osul in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123851,
@@ -603,7 +594,7 @@ NS.RegisterNamedMob(66593, {
 -- === END: 66593 ===
 
 -- === ENTRY: 60801 ===
--- generated: 5fab3ad5b800
+-- generated: 2decb7c50b03
 NS.RegisterNamedMob(60801, {
     name = "Jung Duk",
     subtitle = "Yaungol · Osul tribe",
@@ -619,7 +610,6 @@ NS.RegisterNamedMob(60801, {
         { "Status", "Killable" },
     },
     summary = [=[Jung Duk is a yaungol located in Fire Camp Osul in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123851,
@@ -654,7 +644,7 @@ NS.RegisterNamedMob(60801, {
 -- === END: 60801 ===
 
 -- === ENTRY: 62553 ===
--- generated: 74e18a4f721a
+-- generated: 96a89155d650
 NS.RegisterNamedMob(62553, {
     name = "Gai-Cho Earthtalker",
     subtitle = "Yaungol · Gai-Cho tribe",
@@ -669,7 +659,6 @@ NS.RegisterNamedMob(62553, {
         { "Status", "Killable" },
     },
     summary = [=[Gai-Cho Earthtalkers are yaungol located at Fire Camp Gai-Cho in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122801,
@@ -701,7 +690,7 @@ NS.RegisterNamedMob(62553, {
 -- === END: 62553 ===
 
 -- === ENTRY: 62577 ===
--- generated: b513b2d53abc
+-- generated: d6a922d16859
 NS.RegisterNamedMob(62577, {
     name = "Gai-Cho Cauterizer",
     subtitle = "Yaungol · Gai-Cho tribe",
@@ -716,7 +705,6 @@ NS.RegisterNamedMob(62577, {
         { "Status", "Killable" },
     },
     summary = [=[Gai-Cho Cauterizers are yaungol located at the Gai-Cho Battlefield in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99618,
@@ -746,7 +734,7 @@ NS.RegisterNamedMob(62577, {
 -- === END: 62577 ===
 
 -- === ENTRY: 62552 ===
--- generated: d7dc8769120a
+-- generated: 765228cb80c3
 NS.RegisterNamedMob(62552, {
     name = "Gai-Cho Yaungol",
     subtitle = "Yaungol · Gai-Cho tribe",
@@ -761,7 +749,6 @@ NS.RegisterNamedMob(62552, {
         { "Status", "Killable" },
     },
     summary = [=[Gai-Cho Yaungol are yaungol located at Fire Camp Gai-Cho in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49758,
@@ -779,7 +766,7 @@ NS.RegisterNamedMob(62552, {
 -- === END: 62552 ===
 
 -- === ENTRY: 62608 ===
--- generated: 7a2fcba9fc48
+-- generated: 477f1977ddb8
 NS.RegisterNamedMob(62608, {
     name = "Gai-Cho Pitchthrower",
     subtitle = "Yaungol · Gai-Cho tribe",
@@ -794,7 +781,6 @@ NS.RegisterNamedMob(62608, {
         { "Status", "Killable" },
     },
     summary = [=[Gai-Cho Pitchthrowers are yaungol located at Fire Camp Gai-Cho in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114890,
@@ -812,7 +798,7 @@ NS.RegisterNamedMob(62608, {
 -- === END: 62608 ===
 
 -- === ENTRY: 66467 ===
--- generated: daaea2a51bf6
+-- generated: 02f7fc62cbb6
 NS.RegisterNamedMob(66467, {
     name = "G'nathus",
     subtitle = "Eel",
@@ -830,7 +816,6 @@ NS.RegisterNamedMob(66467, {
 
         Some pandaren believe G'nathus to be an ancient Zandalari loa left behind to guard the waters south of Lei Shen's island citadel, while others suggest that the mogu formed the great beast in their Halls of Flesh-Shaping. A very small group thinks that G'nathus was once Lei Shen's pet fish, empowered by years of proximity to the Thunder King and flushed down into the contaminated sewers beneath the palace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149180,
@@ -861,7 +846,7 @@ NS.RegisterNamedMob(66467, {
 -- === END: 66467 ===
 
 -- === ENTRY: 62309 ===
--- generated: 523e5dc98ffe
+-- generated: de69f286c8b3
 NS.RegisterNamedMob(62309, {
     name = "Hei Feng",
     subtitle = "Cloud serpent",
@@ -878,7 +863,6 @@ NS.RegisterNamedMob(62309, {
     summary = [=[
         Hei Feng was a giant black corrupted cloud serpent in service of Shan Bu. It can be found at Shan'ze Dao with its master absorbing power from a lightning storm in preparation for an attack on Niuzao Temple. During Surprise Attack!, Shan Bu brings the cloud serpent along with his Shan'ze clan to kill Niuzao. The August Celestial receives help from adventurers and the Shado-Pan forces led by Ban Bearheart. Despite the beast's powerful shadow and lightning magic, it was felled by Niuzao's protectors, forcing Shan Bu to retreat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Detonation",
@@ -1001,7 +985,7 @@ NS.RegisterNamedMob(61540, {
 -- === END: 61540 ===
 
 -- === ENTRY: 66319 ===
--- generated: 7002f15d3e9a
+-- generated: 434d77dc77e6
 NS.RegisterNamedMob(66319, {
     name = "Fear-Touched Moth",
     subtitle = "Moth",
@@ -1015,7 +999,6 @@ NS.RegisterNamedMob(66319, {
         { "Status", "Killable" },
     },
     summary = [=[Fear-Touched Moths are moths located at Gao-Ran Battlefront in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45610,
@@ -1060,7 +1043,7 @@ NS.RegisterNamedMob(62306, {
 -- === END: 62306 ===
 
 -- === ENTRY: 62589 ===
--- generated: a60e5117caf5
+-- generated: bdaa80c9879a
 NS.RegisterNamedMob(62589, {
     name = "Gai-Cho Boltshooter",
     subtitle = "Yaungol · Gai-Cho tribe",
@@ -1075,7 +1058,6 @@ NS.RegisterNamedMob(62589, {
         { "Status", "Killable" },
     },
     summary = [=[Gai-Cho Boltshooters are yaungol located at the Gai-Cho Battlefield in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14443,
@@ -1175,7 +1157,7 @@ NS.RegisterNamedMob(66900, {
 -- === END: 66900 ===
 
 -- === ENTRY: 66940 ===
--- generated: 09beef359e70
+-- generated: 435b8a821194
 NS.RegisterNamedMob(66940, {
     name = "Icy Orb (Townlong Steppes)",
     subtitle = "Named Creature",
@@ -1186,7 +1168,6 @@ NS.RegisterNamedMob(66940, {
         { "Location", "Townlong Steppes" },
     },
     summary = [=[Icy Orb is an orb located in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131545,
@@ -1200,7 +1181,7 @@ NS.RegisterNamedMob(66940, {
 -- === END: 66940 ===
 
 -- === ENTRY: 66514 ===
--- generated: 3e5025aa8f11
+-- generated: 2a692c370655
 NS.RegisterNamedMob(66514, {
     name = "Fluttering Moth",
     subtitle = "Moth",
@@ -1214,7 +1195,6 @@ NS.RegisterNamedMob(66514, {
         { "Status", "Killable" },
     },
     summary = [=[Fluttering Moths are moths found in the Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130928,
@@ -1274,7 +1254,7 @@ NS.RegisterNamedMob(62572, {
 -- === END: 62572 ===
 
 -- === ENTRY: 64357 ===
--- generated: 8d4ba05b807c
+-- generated: 4a8238f3275c
 NS.RegisterNamedMob(64357, {
     name = "Kor'thik Swarmer",
     subtitle = "Mantid · Kor'thik",
@@ -1292,7 +1272,6 @@ NS.RegisterNamedMob(64357, {
     summary = [=[
         Kor'thik Swarmers are mantid found at Farwatch Overlook in Townlong Steppes. They are also in the Heart of Fear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125728,
@@ -1336,7 +1315,7 @@ NS.RegisterNamedMob("kuitan_mongoose", {
 -- === END: kuitan_mongoose ===
 
 -- === ENTRY: 60802 ===
--- generated: b88b828d4edb
+-- generated: abdbf9322cd1
 NS.RegisterNamedMob(60802, {
     name = "Jahesh of Osul",
     subtitle = "Yaungol · Osul tribe",
@@ -1353,7 +1332,6 @@ NS.RegisterNamedMob(60802, {
     summary = [=[
         Jahesh of Osul is the leader of the yaungol mist-shaman of the Osul tribe. Since discovering the power that draining mistlurkers can give, Jahesh led the Osul Mist-Shamans to the Upper and Lower Sumprushes to drain the tribe of mistlurkers, led by Orbiss, who dwelt there. With the help of adventurers, Orbiss, Golgoss and Arconiss assaulted and killed Jahesh at the cost of the lives of the three proud mistlurkers, ensuring the future of the Townlong Steppes mistlurkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Shield",
@@ -1384,7 +1362,7 @@ NS.RegisterNamedMob(60802, {
 -- === END: 60802 ===
 
 -- === ENTRY: 62128 ===
--- generated: f8f73ba579a7
+-- generated: 76cf935c5eed
 NS.RegisterNamedMob(62128, {
     name = "Kor'thik Fleetwing",
     subtitle = "Mantid · Kor'thik",
@@ -1399,7 +1377,6 @@ NS.RegisterNamedMob(62128, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Fleetwings are mantid located in the Farwatch Overlook in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125326,
@@ -1473,7 +1450,7 @@ NS.RegisterNamedMob(65636, {
 -- === END: 65636 ===
 
 -- === ENTRY: 61377 ===
--- generated: 9c859fcfbb3e
+-- generated: 97ac88ef3e47
 NS.RegisterNamedMob(61377, {
     name = "Kri'thik Screamer",
     subtitle = "Mantid · Kri'thik",
@@ -1488,7 +1465,6 @@ NS.RegisterNamedMob(61377, {
         { "Status", "Killable" },
     },
     summary = [=[Kri'thik Screamers are mantid located at Kri'vess in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sonic Scream",
@@ -1530,7 +1506,7 @@ NS.RegisterNamedMob(61376, {
 -- === END: 61376 ===
 
 -- === ENTRY: 61355 ===
--- generated: 8b8bace93034
+-- generated: 6ce3aadeb394
 NS.RegisterNamedMob(61355, {
     name = "Kor'thik Timberhusk",
     subtitle = "Mantid · Kor'thik",
@@ -1545,7 +1521,6 @@ NS.RegisterNamedMob(61355, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Timberhusks are mantid located at the Dusklight Bridge in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125286,
@@ -1647,7 +1622,7 @@ NS.RegisterNamedMob(62826, {
 -- === END: 62826 ===
 
 -- === ENTRY: 60726 ===
--- generated: f511a32df411
+-- generated: d313f9e4bb58
 NS.RegisterNamedMob(60726, {
     name = "Ku-Tong",
     subtitle = "Yaungol · Osul tribe",
@@ -1662,7 +1637,6 @@ NS.RegisterNamedMob(60726, {
         { "Status", "Killable" },
     },
     summary = [=[Ku-Tong is a yaungol located at Fire Camp Osul in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130388,
@@ -1748,7 +1722,7 @@ NS.RegisterNamedMob(50734, {
 -- === END: 50734 ===
 
 -- === ENTRY: 62579 ===
--- generated: 03840931274d
+-- generated: 85ff528a8c9d
 NS.RegisterNamedMob(62579, {
     name = "Korvexxis",
     subtitle = "Mantid · Sik'thik",
@@ -1765,7 +1739,6 @@ NS.RegisterNamedMob(62579, {
     summary = [=[
         Korvexxis is a mantid located in Sik'vess in Townlong Steppes. He gets ambushed by Taoshi to retrieve a crystal to open a door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126739,
@@ -1838,7 +1811,7 @@ NS.RegisterNamedMob(61373, {
 -- === END: 61373 ===
 
 -- === ENTRY: 60692 ===
--- generated: e95be050a9d4
+-- generated: 808301f4f5c1
 NS.RegisterNamedMob(60692, {
     name = "Osul Marauder",
     subtitle = "Yaungol · Osul tribe",
@@ -1853,7 +1826,6 @@ NS.RegisterNamedMob(60692, {
         { "Status", "Killable" },
     },
     summary = [=[Osul Marauders are yaungol located at Fire Camp Osul in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130388,
@@ -1879,7 +1851,7 @@ NS.RegisterNamedMob(60692, {
 -- === END: 60692 ===
 
 -- === ENTRY: 66938 ===
--- generated: c0b7d6caffa7
+-- generated: d38de0c3def3
 NS.RegisterNamedMob(66938, {
     name = "Odd'nirok",
     subtitle = "Makrura",
@@ -1895,7 +1867,6 @@ NS.RegisterNamedMob(66938, {
     summary = [=[
         Odd'nirok is an elite makrura located on the shore south and slightly west of Sik'vess in Townlong Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37054,
@@ -1954,7 +1925,7 @@ NS.RegisterNamedMob(50344, {
 -- === END: 50344 ===
 
 -- === ENTRY: 60647 ===
--- generated: 93f0b2b164d2
+-- generated: 3ee41fda66c8
 NS.RegisterNamedMob(60647, {
     name = "Osul Sharphorn",
     subtitle = "Yaungol · Osul tribe",
@@ -1969,7 +1940,6 @@ NS.RegisterNamedMob(60647, {
         { "Status", "Killable" },
     },
     summary = [=[Osul Sharphorns are yaungol located at Fire Camp Osul in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124019,
@@ -2004,7 +1974,7 @@ NS.RegisterNamedMob(60647, {
 -- === END: 60647 ===
 
 -- === ENTRY: 62324 ===
--- generated: f6f879d0c032
+-- generated: ee15a67f17a7
 NS.RegisterNamedMob(62324, {
     name = "Norvakess",
     subtitle = "Kyparite worm",
@@ -2022,7 +1992,6 @@ NS.RegisterNamedMob(62324, {
 
         The mantid had uncovered the worm deep within their home of tunnels. Rather than destroy it, the mantid had decided to unleash it in combat. Just as the Shado-Pan began to settle their blockades along the southern border of the Townlong Steppes, Norvakess took to the field. The pandaren's roughshod blockade bent and buckled against the weight of the worm, but the barrier did not break. Heroes from the Horde and Alliance redoubled their efforts on the beast, drawing its attention away from the border. After a long and grueling fight, these champions managed to slay Norvakess along with Taoshi.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121503,
@@ -2045,7 +2014,7 @@ NS.RegisterNamedMob(62324, {
 -- === END: 62324 ===
 
 -- === ENTRY: 61618 ===
--- generated: 5ffb7467c64a
+-- generated: 15ca83305a2e
 NS.RegisterNamedMob(61618, {
     name = "Longshadow Mushan",
     subtitle = "Mushan",
@@ -2059,7 +2028,6 @@ NS.RegisterNamedMob(61618, {
         { "Status", "Killable" },
     },
     summary = [=[Longshadow Mushan are mushan located in Underbough in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125384,
@@ -2091,7 +2059,7 @@ NS.RegisterNamedMob(61618, {
 -- === END: 61618 ===
 
 -- === ENTRY: 60756 ===
--- generated: 9f8b2a25736a
+-- generated: e64f1b527cf4
 NS.RegisterNamedMob(60756, {
     name = "Osul Mistbreaker",
     subtitle = "Yaungol · Osul tribe",
@@ -2106,7 +2074,6 @@ NS.RegisterNamedMob(60756, {
         { "Status", "Killable" },
     },
     summary = [=[Osul Mistbreakers are yaungol located in the Upper Sumprushes in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79913,
@@ -2162,7 +2129,7 @@ NS.RegisterNamedMob(65191, {
 -- === END: 65191 ===
 
 -- === ENTRY: 60697 ===
--- generated: 67029147fc75
+-- generated: 204083b14f75
 NS.RegisterNamedMob(60697, {
     name = "Osul Mist-Shaman",
     subtitle = "Yaungol · Osul tribe",
@@ -2179,7 +2146,6 @@ NS.RegisterNamedMob(60697, {
     summary = [=[
         The Osul Mist-Shaman are yaungol located in the Lower Sumprushes in Townlong Steppes. As mist-shaman, they drain power from the mists of Pandaria to gain strength using magical torches.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125720,
@@ -2204,7 +2170,7 @@ NS.RegisterNamedMob(60697, {
 -- === END: 60697 ===
 
 -- === ENTRY: 66463 ===
--- generated: 25bbda56af93
+-- generated: ed02142d558a
 NS.RegisterNamedMob(66463, {
     name = "Longshadow Bull",
     subtitle = "Mushan",
@@ -2218,7 +2184,6 @@ NS.RegisterNamedMob(66463, {
         { "Status", "Killable" },
     },
     summary = [=[Longshadow Bulls are mushan located at and around the Underbough in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125384,
@@ -2250,7 +2215,7 @@ NS.RegisterNamedMob(66463, {
 -- === END: 66463 ===
 
 -- === ENTRY: 60713 ===
--- generated: b73894119460
+-- generated: 7f7e0fe418aa
 NS.RegisterNamedMob(60713, {
     name = "Osul Charger",
     subtitle = "Yaungol · Osul tribe",
@@ -2265,7 +2230,6 @@ NS.RegisterNamedMob(60713, {
         { "Status", "Killable" },
     },
     summary = [=[Osul Chargers are yaungol located at Fire Camp Osul in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123851,
@@ -2293,7 +2257,7 @@ NS.RegisterNamedMob(60713, {
 -- === END: 60713 ===
 
 -- === ENTRY: 63697 ===
--- generated: f4f98143f31b
+-- generated: 0af809b5ec80
 NS.RegisterNamedMob(63697, {
     name = "Nascent Kunchong",
     subtitle = "Kunchong",
@@ -2307,7 +2271,6 @@ NS.RegisterNamedMob(63697, {
         { "Status", "Killable" },
     },
     summary = [=[Nascent Kunchong are kunchong located in the Feeding Pits in the Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3242,
@@ -2433,7 +2396,7 @@ NS.RegisterNamedMob(50333, {
 -- === END: 50333 ===
 
 -- === ENTRY: 62571 ===
--- generated: db36f8cd10ce
+-- generated: cb2b2c3c427d
 NS.RegisterNamedMob(62571, {
     name = "Osul Farstalker",
     subtitle = "Yaungol · Osul tribe",
@@ -2448,7 +2411,6 @@ NS.RegisterNamedMob(62571, {
         { "Status", "Killable" },
     },
     summary = [=[Osul Farstalkers are yaungol found at Fields of Niuzao of Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124048,
@@ -2507,7 +2469,7 @@ NS.RegisterNamedMob(60683, {
 -- === END: 60683 ===
 
 -- === ENTRY: 63696 ===
--- generated: 80a25e96ecf7
+-- generated: 7e42a392d350
 NS.RegisterNamedMob(63696, {
     name = "Ravenous Kunchong",
     subtitle = "Kunchong",
@@ -2521,7 +2483,6 @@ NS.RegisterNamedMob(63696, {
         { "Status", "Killable" },
     },
     summary = [=[The Ravenous Kunchong is a kunchong located in the Feeding Pits in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Kunchong Charge",
@@ -2543,7 +2504,7 @@ NS.RegisterNamedMob(63696, {
 -- === END: 63696 ===
 
 -- === ENTRY: 62580 ===
--- generated: ffa1faec16ca
+-- generated: 622830f2e3c6
 NS.RegisterNamedMob(62580, {
     name = "Serevex",
     subtitle = "Mantid · Sik'thik",
@@ -2558,7 +2519,6 @@ NS.RegisterNamedMob(62580, {
         { "Status", "Killable" },
     },
     summary = [=[Serevex is a mantid located at Sik'vess in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126856,
@@ -2588,7 +2548,7 @@ NS.RegisterNamedMob(62580, {
 -- === END: 62580 ===
 
 -- === ENTRY: 66421 ===
--- generated: 8837da8ca399
+-- generated: 2032d52cd014
 NS.RegisterNamedMob(66421, {
     name = "Painted Stag",
     subtitle = "Stag",
@@ -2602,7 +2562,6 @@ NS.RegisterNamedMob(66421, {
         { "Status", "Killable" },
     },
     summary = [=[Painted Stags are stags located throughout Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -2664,7 +2623,7 @@ NS.RegisterNamedMob(61299, {
 -- === END: 61299 ===
 
 -- === ENTRY: 61138 ===
--- generated: fcd8dc8615bb
+-- generated: 8e83f359daf6
 NS.RegisterNamedMob(61138, {
     name = "Sha of Hatred",
     subtitle = "Sha",
@@ -2679,7 +2638,6 @@ NS.RegisterNamedMob(61138, {
         { "Status", "Deceased (lore), Killable (WoW)" },
     },
     summary = [=[Sha of Hatred is the primary antagonist of the Shado-Pan quest chain in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127338,
@@ -2753,7 +2711,7 @@ NS.RegisterNamedMob(51013, {
 -- === END: 51013 ===
 
 -- === ENTRY: 62285 ===
--- generated: a68209eff8c0
+-- generated: 9d8a2321a7b8
 NS.RegisterNamedMob(62285, {
     name = "Shan'ze Ancestor",
     subtitle = "Mogu · Shan'ze",
@@ -2768,7 +2726,6 @@ NS.RegisterNamedMob(62285, {
         { "Status", "Killable" },
     },
     summary = [=[Shan'ze Ancestors are mogu ghosts located on Shan'ze Dao in Townlong Steppes. They corrupt souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85790,
@@ -2799,7 +2756,7 @@ NS.RegisterNamedMob(62285, {
 -- === END: 62285 ===
 
 -- === ENTRY: 62581 ===
--- generated: 5c8dac873bf3
+-- generated: cd2a6a3e5f7a
 NS.RegisterNamedMob(62581, {
     name = "Rothek",
     subtitle = "Mantid · Sik'thik",
@@ -2814,7 +2771,6 @@ NS.RegisterNamedMob(62581, {
         { "Status", "Killable" },
     },
     summary = [=[Rothek is a mantid located at Sik'vess in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129963,
@@ -2846,7 +2802,7 @@ NS.RegisterNamedMob(62581, {
 -- === END: 62581 ===
 
 -- === ENTRY: 61054 ===
--- generated: 79c6196e38b2
+-- generated: b56162b2ae13
 NS.RegisterNamedMob(61054, {
     name = "Seething Hatred",
     subtitle = "Sha",
@@ -2860,7 +2816,6 @@ NS.RegisterNamedMob(61054, {
         { "Status", "Killable" },
     },
     summary = [=[Seething Hatred is found in Hatred's Vice in the Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124683,
@@ -2888,7 +2843,7 @@ NS.RegisterNamedMob(61054, {
 -- === END: 61054 ===
 
 -- === ENTRY: 66479 ===
--- generated: 099bc45ecf48
+-- generated: 8c3cde55299e
 NS.RegisterNamedMob(66479, {
     name = "Reef Thresher",
     subtitle = "Shark",
@@ -2902,7 +2857,6 @@ NS.RegisterNamedMob(66479, {
         { "Status", "Killable" },
     },
     summary = [=[Reef Threshers are sharks located in Westersea in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -2916,7 +2870,7 @@ NS.RegisterNamedMob(66479, {
 -- === END: 66479 ===
 
 -- === ENTRY: 66289 ===
--- generated: c67442b507c9
+-- generated: f1377f926cd7
 NS.RegisterNamedMob(66289, {
     name = "Osul Spitfire",
     subtitle = "Yaungol · Osul tribe",
@@ -2931,7 +2885,6 @@ NS.RegisterNamedMob(66289, {
         { "Status", "Killable" },
     },
     summary = [=[Osul Spitfires are yaungol located at Fire Camp Osul in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130317,
@@ -2959,7 +2912,7 @@ NS.RegisterNamedMob(66289, {
 -- === END: 66289 ===
 
 -- === ENTRY: 66162 ===
--- generated: 784dc0d608e8
+-- generated: 0ec5a1c6c8f3
 NS.RegisterNamedMob(66162, {
     name = "Scotty",
     subtitle = "Sprite",
@@ -2973,7 +2926,6 @@ NS.RegisterNamedMob(66162, {
         { "Status", "Killable" },
     },
     summary = [=[Scotty is a forest sprite located at Sra'vess in the Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115358,
@@ -3005,7 +2957,7 @@ NS.RegisterNamedMob(66162, {
 -- === END: 66162 ===
 
 -- === ENTRY: 61619 ===
--- generated: ef880706deb9
+-- generated: fd0e8abc3c89
 NS.RegisterNamedMob(61619, {
     name = "Rankbite Tortoise",
     subtitle = "Dragon turtle",
@@ -3019,7 +2971,6 @@ NS.RegisterNamedMob(61619, {
         { "Status", "Killable" },
     },
     summary = [=[Rankbite Tortoises are dragon turtles located in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125353,
@@ -3039,7 +2990,7 @@ NS.RegisterNamedMob(61619, {
 -- === END: 61619 ===
 
 -- === ENTRY: 66462 ===
--- generated: 025bae43771a
+-- generated: 1fe1439b2d32
 NS.RegisterNamedMob(66462, {
     name = "Rankbite Ancient",
     subtitle = "Dragon turtle",
@@ -3053,7 +3004,6 @@ NS.RegisterNamedMob(66462, {
         { "Status", "Killable" },
     },
     summary = [=[Rankbite Ancients are dragon turtles located at and around the Underbough in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130728,
@@ -3100,7 +3050,7 @@ NS.RegisterNamedMob(66882, {
 -- === END: 66882 ===
 
 -- === ENTRY: 73476 ===
--- generated: d20a1f8fc35b
+-- generated: 78e464adf063
 NS.RegisterNamedMob(73476, {
     name = "Saltbite Crocolisk",
     subtitle = "Named Creature",
@@ -3114,7 +3064,6 @@ NS.RegisterNamedMob(73476, {
     summary = [=[
         Saltbite Crocolisks are crocolisks found in the waters just off the northwestern coast of mainland Townlong Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -3185,7 +3134,7 @@ NS.RegisterNamedMob(60758, {
 -- === END: 60758 ===
 
 -- === ENTRY: 62440 ===
--- generated: cb39290b75eb
+-- generated: b508f2b77b63
 NS.RegisterNamedMob(62440, {
     name = "Shan'ze Illusionist",
     subtitle = "Mogu · Shan'ze",
@@ -3200,7 +3149,6 @@ NS.RegisterNamedMob(62440, {
         { "Status", "Killable" },
     },
     summary = [=[Shan'ze Illusionists are mogu found at Shan'ze Dao in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125645,
@@ -3250,7 +3198,7 @@ NS.RegisterNamedMob(63875, {
 -- === END: 63875 ===
 
 -- === ENTRY: 62578 ===
--- generated: 057471b618a7
+-- generated: 1d09d8902b9d
 NS.RegisterNamedMob(62578, {
     name = "Sik'thik Hiveling",
     subtitle = "Mantid · Sik'thik",
@@ -3264,7 +3212,6 @@ NS.RegisterNamedMob(62578, {
         { "Location", "Townlong Steppes" },
     },
     summary = [=[Sik'thik Hivelings are mantid summoned by the Sha of Hatred in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131726,
@@ -3278,7 +3225,7 @@ NS.RegisterNamedMob(62578, {
 -- === END: 62578 ===
 
 -- === ENTRY: 66315 ===
--- generated: 2aa858ee27e0
+-- generated: e6e11d7891ef
 NS.RegisterNamedMob(66315, {
     name = "Shan'ze Stonebender",
     subtitle = "Mogu · Shan'ze",
@@ -3293,7 +3240,6 @@ NS.RegisterNamedMob(66315, {
         { "Status", "Killable" },
     },
     summary = [=[Shan'ze Stonebenders are mogu located in the Underbough in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12739,
@@ -3355,7 +3301,7 @@ NS.RegisterNamedMob(63895, {
 -- === END: 63895 ===
 
 -- === ENTRY: 61971 ===
--- generated: adc613febe9b
+-- generated: 3c080fb44a9b
 NS.RegisterNamedMob(61971, {
     name = "Sharpshell Wader",
     subtitle = "Dragon turtle",
@@ -3369,7 +3315,6 @@ NS.RegisterNamedMob(61971, {
         { "Status", "Killable" },
     },
     summary = [=[Sharpshell Waders are dragon turtles found at Ambermarsh of Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125350,
@@ -3395,7 +3340,7 @@ NS.RegisterNamedMob(61971, {
 -- === END: 61971 ===
 
 -- === ENTRY: 66310 ===
--- generated: 3aa598c69983
+-- generated: ebbf1f7b9f39
 NS.RegisterNamedMob(66310, {
     name = "Shan'ze Obliterator",
     subtitle = "Mogu · Shan'ze",
@@ -3412,7 +3357,6 @@ NS.RegisterNamedMob(66310, {
     summary = [=[
         Shan'ze Obliterators are mogu located in a camp by the northern tip of the Serpent's Spine in Townlong Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126209,
@@ -3510,7 +3454,7 @@ NS.RegisterNamedMob(63844, {
 -- === END: 63844 ===
 
 -- === ENTRY: 66471 ===
--- generated: 927d0f5857ae
+-- generated: e7dbd7443175
 NS.RegisterNamedMob(66471, {
     name = "Spawn of G'nathus",
     subtitle = "Eel",
@@ -3526,7 +3470,6 @@ NS.RegisterNamedMob(66471, {
     summary = [=[
         Spawn of G'nathus are eels found in the waters surrounding Shan'ze Dao in northwest Townlong Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38058,
@@ -3540,7 +3483,7 @@ NS.RegisterNamedMob(66471, {
 -- === END: 66471 ===
 
 -- === ENTRY: 63888 ===
--- generated: 75c776cbdc04
+-- generated: 764f8bc6425c
 NS.RegisterNamedMob(63888, {
     name = "Shan'ze Spymaster",
     subtitle = "Mogu · Shan'ze",
@@ -3555,7 +3498,6 @@ NS.RegisterNamedMob(63888, {
         { "Status", "Killable" },
     },
     summary = [=[Shan'ze Spymaster is a mogu located in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowstep",
@@ -3631,7 +3573,7 @@ NS.RegisterNamedMob(62293, {
 -- === END: 62293 ===
 
 -- === ENTRY: 63688 ===
--- generated: 26d563078849
+-- generated: 01dd9f581f87
 NS.RegisterNamedMob(63688, {
     name = "Sra'thik Deathmixer",
     subtitle = "Mantid · Sra'thik",
@@ -3648,7 +3590,6 @@ NS.RegisterNamedMob(63688, {
     summary = [=[
         Sra'thik Deathmixers are mantid found at Sra'vess in Townlong Steppes. They are accompanied by guards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126737,
@@ -3739,7 +3680,7 @@ NS.RegisterNamedMob(61508, {
 -- === END: 61508 ===
 
 -- === ENTRY: 63693 ===
--- generated: e0231c6089f3
+-- generated: f53ee0e02480
 NS.RegisterNamedMob(63693, {
     name = "Sra'thik Swarmlord",
     subtitle = "Mantid · Sra'thik",
@@ -3754,7 +3695,6 @@ NS.RegisterNamedMob(63693, {
         { "Status", "Killable" },
     },
     summary = [=[The Sra'thik Swarmlord is a mantid located at Ikz'ka Ridge in the Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blinding Speed",
@@ -3891,7 +3831,7 @@ NS.RegisterNamedMob(61510, {
 -- === END: 61510 ===
 
 -- === ENTRY: 61502 ===
--- generated: b945b0204e77
+-- generated: e229060ddfea
 NS.RegisterNamedMob(61502, {
     name = "Sra'thik Warcaller",
     subtitle = "Mantid · Sra'thik",
@@ -3906,7 +3846,6 @@ NS.RegisterNamedMob(61502, {
         { "Status", "Killable" },
     },
     summary = [=[Sra'thik Warcallers are mantid located at Niuzao Temple in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124800,
@@ -3952,7 +3891,7 @@ NS.RegisterNamedMob(63694, {
 -- === END: 63694 ===
 
 -- === ENTRY: 61509 ===
--- generated: 362a1a3d202c
+-- generated: 28465b3e0353
 NS.RegisterNamedMob(61509, {
     name = "Sra'thik Kunchong",
     subtitle = "Kunchong · Sra'thik",
@@ -3967,7 +3906,6 @@ NS.RegisterNamedMob(61509, {
         { "Status", "Killable" },
     },
     summary = [=[Sra'thik Kunchong are kunchong located at Niuzao Temple in the Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ravage",
@@ -4031,7 +3969,7 @@ NS.RegisterNamedMob(63683, {
 -- === END: 63683 ===
 
 -- === ENTRY: 63677 ===
--- generated: 17706c70b087
+-- generated: 55e9ac33d441
 NS.RegisterNamedMob(63677, {
     name = "Sra'thik Drone",
     subtitle = "Mantid · Sra'thik",
@@ -4046,7 +3984,6 @@ NS.RegisterNamedMob(63677, {
         { "Status", "Killable" },
     },
     summary = [=[Sra'thik Drones are mantid found at Sra'vess in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125825,
@@ -4099,7 +4036,7 @@ NS.RegisterNamedMob(61514, {
 -- === END: 61514 ===
 
 -- === ENTRY: spiteful_spirit ===
--- generated: 777fb5628027
+-- generated: 72fe055a71e5
 NS.RegisterNamedMob("spiteful_spirit", {
     name = "Spiteful Spirit",
     subtitle = "Yaungol · Palewind tribe",
@@ -4114,7 +4051,6 @@ NS.RegisterNamedMob("spiteful_spirit", {
         { "Status", "Killable" },
     },
     summary = [=[Spiteful Spirits are yaungol ghosts located at Hatred's Vice in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124156,
@@ -4157,7 +4093,7 @@ NS.RegisterNamedMob(61518, {
 -- === END: 61518 ===
 
 -- === ENTRY: 64277 ===
--- generated: d727abfee68a
+-- generated: 93d79774b5a9
 NS.RegisterNamedMob(64277, {
     name = "Spirit Fragment",
     subtitle = "Mogu",
@@ -4173,7 +4109,6 @@ NS.RegisterNamedMob(64277, {
     summary = [=[
         Spirit Fragments are mogu clones summoned by Shan'ze Illusionists at Shan'ze Dao in the Townlong Steppes when they use their Spirit Split ability.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125621,
@@ -4218,7 +4153,7 @@ NS.RegisterNamedMob(50832, {
 -- === END: 50832 ===
 
 -- === ENTRY: 61517 ===
--- generated: fc46d57d3d03
+-- generated: 7cafd160d435
 NS.RegisterNamedMob(61517, {
     name = "Sra'thik Wound-Mender",
     subtitle = "Mantid · Sra'thik",
@@ -4233,7 +4168,6 @@ NS.RegisterNamedMob(61517, {
         { "Status", "Killable" },
     },
     summary = [=[Sra'thik Wound-Menders are mantid located at the Sra'thik Incursion in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126842,
@@ -4258,7 +4192,7 @@ NS.RegisterNamedMob(61517, {
 -- === END: 61517 ===
 
 -- === ENTRY: 62270 ===
--- generated: ca17ab759bc5
+-- generated: 1815ebbb3677
 NS.RegisterNamedMob(62270, {
     name = "Voress'thalik",
     subtitle = "Kunchong",
@@ -4272,7 +4206,6 @@ NS.RegisterNamedMob(62270, {
         { "Status", "Killable" },
     },
     summary = [=[Voress'thalik is a kunchong located at Farwatch Overlook in the Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127479,
@@ -4333,7 +4266,7 @@ NS.RegisterNamedMob(50820, {
 -- === END: 50820 ===
 
 -- === ENTRY: 60733 ===
--- generated: 65ccd66606fc
+-- generated: a2b851672634
 NS.RegisterNamedMob(60733, {
     name = "Swamp Rodent",
     subtitle = "Beaver",
@@ -4347,7 +4280,6 @@ NS.RegisterNamedMob(60733, {
         { "Status", "Killable" },
     },
     summary = [=[Swamp Rodents are beavers located in the Lower Sumprushes and Upper Sumprushes in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125733,
@@ -4375,7 +4307,7 @@ NS.RegisterNamedMob(60733, {
 -- === END: 60733 ===
 
 -- === ENTRY: 62613 ===
--- generated: a14d82f4d01e
+-- generated: 8c5772f51741
 NS.RegisterNamedMob(62613, {
     name = "Uruk",
     subtitle = "Yaungol · Deadtalkers",
@@ -4390,7 +4322,6 @@ NS.RegisterNamedMob(62613, {
         { "Status", "Killable" },
     },
     summary = [=[Uruk is a yaungol located at the Deadtalker's Plateau in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122747,
@@ -4430,7 +4361,7 @@ NS.RegisterNamedMob(62613, {
 -- === END: 62613 ===
 
 -- === ENTRY: 66448 ===
--- generated: aab9b505bc9c
+-- generated: 5485984dbf3e
 NS.RegisterNamedMob(66448, {
     name = "Veiled Basilisk",
     subtitle = "Basilisk",
@@ -4446,7 +4377,6 @@ NS.RegisterNamedMob(66448, {
     summary = [=[
         Veiled Basilisks are basilisks located in Townlong Steppes. They will occasionally turn translucent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -4460,7 +4390,7 @@ NS.RegisterNamedMob(66448, {
 -- === END: 66448 ===
 
 -- === ENTRY: 60725 ===
--- generated: 2012a1090744
+-- generated: 01b9dbc51033
 NS.RegisterNamedMob(60725, {
     name = "Urang",
     subtitle = "Yaungol · Osul tribe",
@@ -4475,7 +4405,6 @@ NS.RegisterNamedMob(60725, {
         { "Status", "Killable" },
     },
     summary = [=[Urang is a yaungol located at Fire Camp Osul in Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130388,
@@ -4527,7 +4456,7 @@ NS.RegisterNamedMob(66830, {
 -- === END: 66830 ===
 
 -- === ENTRY: 66597 ===
--- generated: 7d8731b830df
+-- generated: e2bbe28950de
 NS.RegisterNamedMob(66597, {
     name = "Terrorling",
     subtitle = "Sha",
@@ -4541,7 +4470,6 @@ NS.RegisterNamedMob(66597, {
         { "Status", "Killable" },
     },
     summary = [=[Terrorlings are sha found inside the Niuzao Catacombs in the Townlong Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130914,

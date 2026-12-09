@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 111179 ===
--- generated: 94bfd754c755
+-- generated: aacdff200364
 NS.RegisterNamedMob(111179, {
     name = "Conscripted Sea Giant",
     subtitle = "Sea giant · Zithreenai, Murkwater",
@@ -23,7 +23,6 @@ NS.RegisterNamedMob(111179, {
 
         The Silver Hand champions eliminated one in southern Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209904,
@@ -63,7 +62,7 @@ NS.RegisterNamedMob(42341, {
 -- === END: 42341 ===
 
 -- === ENTRY: 50052 ===
--- generated: e4e85dfe941d
+-- generated: 37c95d575f22
 NS.RegisterNamedMob(50052, {
     name = "Burgy Blackheart",
     subtitle = "Gnome",
@@ -77,7 +76,6 @@ NS.RegisterNamedMob(50052, {
         { "Status", "Killable" },
     },
     summary = [=[Burgy Blackheart is a rare ghost found at the Diane's Fancy in the Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79414,
@@ -135,7 +133,7 @@ NS.RegisterNamedMob(40174, {
 -- === END: 40174 ===
 
 -- === ENTRY: 39638 ===
--- generated: b2db204e80c7
+-- generated: 3c23592676bf
 NS.RegisterNamedMob(39638, {
     name = "Azsh'ir Patroller",
     subtitle = "Naga · Azsh'ir",
@@ -152,7 +150,6 @@ NS.RegisterNamedMob(39638, {
     summary = [=[
         Azsh'ir Patrollers are naga found in a phased part of the southwestern Shimmering Expanse. They are required to be slained for Caught Off-Guard to lower the risk of the refugees' cave to be found out.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31553,
@@ -176,7 +173,7 @@ NS.RegisterNamedMob(39638, {
 -- === END: 39638 ===
 
 -- === ENTRY: 40239 ===
--- generated: e3d9c39a3131
+-- generated: bb8cfab6f199
 NS.RegisterNamedMob(40239, {
     name = "Enormous Sand Crab",
     subtitle = "Deepsea crab",
@@ -192,7 +189,6 @@ NS.RegisterNamedMob(40239, {
     summary = [=[
         Enormous Sand Crabs are deepsea crabs that spawn during the quest Totem Modification in Shimmering Expanse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79174,
@@ -213,7 +209,7 @@ NS.RegisterNamedMob(40239, {
 -- === END: 40239 ===
 
 -- === ENTRY: 41249 ===
--- generated: 52962947dba4
+-- generated: fa5f1664291f
 NS.RegisterNamedMob(41249, {
     name = "Azsh'ir Soldier",
     subtitle = "Naga · Azsh'ir",
@@ -231,7 +227,6 @@ NS.RegisterNamedMob(41249, {
     summary = [=[
         Azsh'ir Soldiers are naga located at the Nar'shola Terrace in the Shimmering Expanse during the visions of the Battlemaiden. They are commanded by the Naz'jar Serpent Guards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61168,
@@ -275,7 +270,7 @@ NS.RegisterNamedMob(40877, {
 -- === END: 40877 ===
 
 -- === ENTRY: 40878 ===
--- generated: f60f30edef36
+-- generated: fcacf9a9b2e3
 NS.RegisterNamedMob(40878, {
     name = "Azsh'ir Sentry",
     subtitle = "Naga · Azsh'ir",
@@ -293,7 +288,6 @@ NS.RegisterNamedMob(40878, {
     summary = [=[
         Azsh'ir Sentries are naga located at the Ruins of Vashj'ir in Shimmering Expanse. They appear during Swift Approach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -312,7 +306,7 @@ NS.RegisterNamedMob(40878, {
 -- === END: 40878 ===
 
 -- === ENTRY: 41250 ===
--- generated: 976e18b5f414
+-- generated: a4a821c5a80a
 NS.RegisterNamedMob(41250, {
     name = "Azsh'ir Wave Screamer",
     subtitle = "Naga · Azsh'ir",
@@ -329,7 +323,6 @@ NS.RegisterNamedMob(41250, {
     summary = [=[
         Azsh'ir Wave Screamers are naga located in Shimmering Expanse. They also appear during Gauging Success.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -373,7 +366,7 @@ NS.RegisterNamedMob(41250, {
 -- === END: 41250 ===
 
 -- === ENTRY: 42453 ===
--- generated: fc9a81287752
+-- generated: 8093defa19bb
 NS.RegisterNamedMob(42453, {
     name = "Azsh'ir Abyss Priestess",
     subtitle = "Naga · Azsh'ir",
@@ -390,7 +383,6 @@ NS.RegisterNamedMob(42453, {
     summary = [=[
         Azsh'ir Abyss Priestesses are naga priests located at the Ruins of Vashj'ir in the Shimmering Expanse. They are fighting invaders such as the Alliance Lookouts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9734,
@@ -434,7 +426,7 @@ NS.RegisterNamedMob(41760, {
 -- === END: 41760 ===
 
 -- === ENTRY: 41227 ===
--- generated: e3fc4e29d140
+-- generated: 6095c14972c5
 NS.RegisterNamedMob(41227, {
     name = "Azsh'ir Infantry",
     subtitle = "Naga · Azsh'ir",
@@ -454,7 +446,6 @@ NS.RegisterNamedMob(41227, {
 
         They are also seen during The Looming Threat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79449,
@@ -500,7 +491,7 @@ NS.RegisterNamedMob(44211, {
 -- === END: 44211 ===
 
 -- === ENTRY: 41520 ===
--- generated: aebebf61cf8e
+-- generated: 37b67f9e8ae4
 NS.RegisterNamedMob(41520, {
     name = "Deepseeker Crab",
     subtitle = "Deepsea crab · Idra'kess",
@@ -515,7 +506,6 @@ NS.RegisterNamedMob(41520, {
         { "Status", "Killable" },
     },
     summary = [=[Deepseeker Crabs are deepsea crabs found inside Nespirah in the Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79175,
@@ -533,7 +523,7 @@ NS.RegisterNamedMob(41520, {
 -- === END: 41520 ===
 
 -- === ENTRY: 39796 ===
--- generated: 412b185b0b40
+-- generated: 2bd4161b2a88
 NS.RegisterNamedMob(39796, {
     name = "Anemone Frenzy",
     subtitle = "Frenzy",
@@ -550,7 +540,6 @@ NS.RegisterNamedMob(39796, {
     summary = [=[
         Anemone Frenzies are frenzies located in Glimmerdeep Gorge in the Shimmering Expanse. They are attracted to the anemone odor, going as far as guarding the Glimmerdeep Divers if they are sprayed with the Anemone Chemical Application Device.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79420,
@@ -564,7 +553,7 @@ NS.RegisterNamedMob(39796, {
 -- === END: 39796 ===
 
 -- === ENTRY: 42549 ===
--- generated: 1d139734eaa4
+-- generated: 74ef799682b7
 NS.RegisterNamedMob(42549, {
     name = "Azsh'ir Archaean",
     subtitle = "Naga lord · Azsh'ir",
@@ -579,7 +568,6 @@ NS.RegisterNamedMob(42549, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ir Archaeans are naga lords located in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Conch Launch",
@@ -596,7 +584,7 @@ NS.RegisterNamedMob(42549, {
 -- === END: 42549 ===
 
 -- === ENTRY: 40238 ===
--- generated: ac8b2cd0b835
+-- generated: aabd3c56d6f4
 NS.RegisterNamedMob(40238, {
     name = "Agitated Green Sand Crab",
     subtitle = "Deepsea crab",
@@ -612,7 +600,6 @@ NS.RegisterNamedMob(40238, {
     summary = [=[
         Agitated Green Sand Crab is a deepsea crab fighting off Felice in Silver Tide Trench in Shimmering Expanse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79175,
@@ -635,7 +622,7 @@ NS.RegisterNamedMob(40238, {
 -- === END: 40238 ===
 
 -- === ENTRY: 41466 ===
--- generated: dd19d347fb18
+-- generated: 9242b5eb7a02
 NS.RegisterNamedMob(41466, {
     name = "Idra'kess Sentinel",
     subtitle = "Naga · Idra'kess",
@@ -650,7 +637,6 @@ NS.RegisterNamedMob(41466, {
         { "Status", "Killable" },
     },
     summary = [=[Idra'kess Sentinels are naga located inside Nespirah in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -694,7 +680,7 @@ NS.RegisterNamedMob(42063, {
 -- === END: 42063 ===
 
 -- === ENTRY: 41731 ===
--- generated: ab37484408a5
+-- generated: 0a1e8342bf97
 NS.RegisterNamedMob(41731, {
     name = "Overseer Idra'kess",
     subtitle = "Naga lord · Idra'kess, Nazjatar Empire",
@@ -714,7 +700,6 @@ NS.RegisterNamedMob(41731, {
 
         In the vision of the past, he can be seen in Nar'shola Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6507,
@@ -780,7 +765,7 @@ NS.RegisterNamedMob(41579, {
 -- === END: 41579 ===
 
 -- === ENTRY: 41467 ===
--- generated: 11182d5ed7e0
+-- generated: b087f6681613
 NS.RegisterNamedMob(41467, {
     name = "Idra'kess Enchantress",
     subtitle = "Naga · Idra'kess",
@@ -795,7 +780,6 @@ NS.RegisterNamedMob(41467, {
         { "Status", "Killable" },
     },
     summary = [=[Idra'kess Enchantresses are naga found inside Nespirah in the Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34812,
@@ -828,7 +812,7 @@ NS.RegisterNamedMob(41467, {
 -- === END: 41467 ===
 
 -- === ENTRY: 111180 ===
--- generated: b66aca7c027f
+-- generated: 23ab8cecf5e7
 NS.RegisterNamedMob(111180, {
     name = "The Goroboros",
     subtitle = "Hydra",
@@ -842,7 +826,6 @@ NS.RegisterNamedMob(111180, {
         { "Status", "Killable" },
     },
     summary = [=[The Goroboros is a hydra located in the Ruins of Vashj'ir in the Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163991,
@@ -865,7 +848,7 @@ NS.RegisterNamedMob(111180, {
 -- === END: 111180 ===
 
 -- === ENTRY: 41608 ===
--- generated: 49b3d1b1cf44
+-- generated: 267723c51180
 NS.RegisterNamedMob(41608, {
     name = "Idra'kess Prophet",
     subtitle = "Naga · Idra'kess",
@@ -880,7 +863,6 @@ NS.RegisterNamedMob(41608, {
         { "Status", "Killable" },
     },
     summary = [=[Idra'kess Prophets are naga located inside Nespirah in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35096,
@@ -908,7 +890,7 @@ NS.RegisterNamedMob(41608, {
 -- === END: 41608 ===
 
 -- === ENTRY: 39664 ===
--- generated: 47d2b930d38c
+-- generated: 45ca6b01425d
 NS.RegisterNamedMob(39664, {
     name = "Glimmerdeep Tidehunter",
     subtitle = "Deep sea murloc · Glimmerdeep",
@@ -923,7 +905,6 @@ NS.RegisterNamedMob(39664, {
         { "Status", "Killable" },
     },
     summary = [=[Glimmerdeep Tidehunters are deep sea murlocs located in Glimmerdeep Gorge in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61168,
@@ -941,7 +922,7 @@ NS.RegisterNamedMob(39664, {
 -- === END: 39664 ===
 
 -- === ENTRY: 42062 ===
--- generated: d80bcfce2dea
+-- generated: cc8d63a05358
 NS.RegisterNamedMob(42062, {
     name = "Kvaldir Fearweaver",
     subtitle = "Kvaldir",
@@ -954,7 +935,6 @@ NS.RegisterNamedMob(42062, {
         { "Location", "Shimmering Expanse" },
     },
     summary = [=[Kvaldir Fearweavers are kvaldir located in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83175,
@@ -973,7 +953,7 @@ NS.RegisterNamedMob(42062, {
 -- === END: 42062 ===
 
 -- === ENTRY: 41607 ===
--- generated: 1c468bd7d000
+-- generated: 1c5092bf5816
 NS.RegisterNamedMob(41607, {
     name = "Idra'kess Warlord",
     subtitle = "Naga · Idra'kess",
@@ -988,7 +968,6 @@ NS.RegisterNamedMob(41607, {
         { "Status", "Killable" },
     },
     summary = [=[Idra'kess Warlords are naga located inside Nespirah in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6507,
@@ -1035,7 +1014,7 @@ NS.RegisterNamedMob(48877, {
 -- === END: 48877 ===
 
 -- === ENTRY: 39418 ===
--- generated: 3dfb35aca648
+-- generated: b9ab6030897b
 NS.RegisterNamedMob(39418, {
     name = "Green Sand Crab",
     subtitle = "Deepsea crab",
@@ -1051,7 +1030,6 @@ NS.RegisterNamedMob(39418, {
     summary = [=[
         Green Sand Crabs are deepsea crabs that scurries around on the floor on the Silver Tide Trench in Shimmering Expanse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79174,
@@ -1081,7 +1059,7 @@ NS.RegisterNamedMob(39418, {
 -- === END: 39418 ===
 
 -- === ENTRY: 41569 ===
--- generated: be73d68263b1
+-- generated: 7068db361749
 NS.RegisterNamedMob(41569, {
     name = "Kvaldir Fleshcarver",
     subtitle = "Kvaldir",
@@ -1096,7 +1074,6 @@ NS.RegisterNamedMob(41569, {
     summary = [=[
         Kvaldir Fleshcarvers are kvaldir found patrolling the ruins within Biel'aran Ridge in the Shimmering Expanse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79479,
@@ -1119,7 +1096,7 @@ NS.RegisterNamedMob(41569, {
 -- === END: 41569 ===
 
 -- === ENTRY: 41537 ===
--- generated: bdfb97a4bb74
+-- generated: 6ec25781625d
 NS.RegisterNamedMob(41537, {
     name = "Kvaldir High-Shaman",
     subtitle = "Kvaldir",
@@ -1133,7 +1110,6 @@ NS.RegisterNamedMob(41537, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir High-Shaman are kvaldir located at Biel'aran Ridge in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15039,
@@ -1166,7 +1142,7 @@ NS.RegisterNamedMob(41537, {
 -- === END: 41537 ===
 
 -- === ENTRY: 41795 ===
--- generated: b6b62b2b0791
+-- generated: 075689856128
 NS.RegisterNamedMob(41795, {
     name = "Idra'kess Mistress",
     subtitle = "Naga · Idra'kess",
@@ -1183,7 +1159,6 @@ NS.RegisterNamedMob(41795, {
     summary = [=[
         Idra'kess Mistresses are naga located in Shimmering Expanse. They are fought during Overseer Idra'kess (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frostbolt",
@@ -1212,7 +1187,7 @@ NS.RegisterNamedMob(41795, {
 -- === END: 41795 ===
 
 -- === ENTRY: 41517 ===
--- generated: e9aeb7795f6f
+-- generated: ac9b989530da
 NS.RegisterNamedMob(41517, {
     name = "Idra'kess Harpooner",
     subtitle = "Naga · Idra'kess",
@@ -1227,7 +1202,6 @@ NS.RegisterNamedMob(41517, {
         { "Status", "Killable" },
     },
     summary = [=[Idra'kess Harpooners are naga located inside Nespirah in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31290,
@@ -1246,7 +1220,7 @@ NS.RegisterNamedMob(41517, {
 -- === END: 41517 ===
 
 -- === ENTRY: 42061 ===
--- generated: 7adc5e91d939
+-- generated: c971bc493751
 NS.RegisterNamedMob(42061, {
     name = "Kvaldir Dreadbringer",
     subtitle = "Kvaldir",
@@ -1259,7 +1233,6 @@ NS.RegisterNamedMob(42061, {
         { "Location", "Shimmering Expanse" },
     },
     summary = [=[Kvaldir Dreadbringers are kvaldir located in the Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83229,
@@ -1275,7 +1248,7 @@ NS.RegisterNamedMob(42061, {
 -- === END: 42061 ===
 
 -- === ENTRY: 41105 ===
--- generated: 56064c60463f
+-- generated: 4ead7e1bc251
 NS.RegisterNamedMob(41105, {
     name = "Kvaldir Limbripper",
     subtitle = "Kvaldir",
@@ -1289,7 +1262,6 @@ NS.RegisterNamedMob(41105, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Limbrippers are kvaldir located at Biel'aran Ridge in the Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -1365,7 +1337,7 @@ NS.RegisterNamedMob(42057, {
 -- === END: 42057 ===
 
 -- === ENTRY: 39602 ===
--- generated: c7b8fb1355b5
+-- generated: 080e1865a8b3
 NS.RegisterNamedMob(39602, {
     name = "Kvaldir Marauder",
     subtitle = "Kvaldir",
@@ -1381,7 +1353,6 @@ NS.RegisterNamedMob(39602, {
     summary = [=[
         Kvaldir Marauders are kvaldir found at the Ruins of Vashj'ir in the Shimmering Expanse during a past vision of a Naz'jar Battlemaiden.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -1426,7 +1397,7 @@ NS.RegisterNamedMob(39602, {
 -- === END: 39602 ===
 
 -- === ENTRY: 41228 ===
--- generated: 546353c96da9
+-- generated: eccdfb705729
 NS.RegisterNamedMob(41228, {
     name = "Naz'jar Serpent Guard",
     subtitle = "Naga · Naz'jar",
@@ -1444,7 +1415,6 @@ NS.RegisterNamedMob(41228, {
     summary = [=[
         Naz'jar Serpent Guards are naga who guard the Ruins of Vashj'ir. In the visions of the Battlemaiden, they are at the Nar'shola Terrace probably commanding the Azsh'ir Soldiers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79226,
@@ -1477,7 +1447,7 @@ NS.RegisterNamedMob(41228, {
 -- === END: 41228 ===
 
 -- === ENTRY: 41606 ===
--- generated: e4fcd5d200d7
+-- generated: 869a740c7a7d
 NS.RegisterNamedMob(41606, {
     name = "Kvaldir Seahorror",
     subtitle = "Kvaldir",
@@ -1493,7 +1463,6 @@ NS.RegisterNamedMob(41606, {
     summary = [=[
         Kvaldir Seahorrors are kvaldir found walking the ruins of Biel'aran Ridge in the Shimmering Expanse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -1516,7 +1485,7 @@ NS.RegisterNamedMob(41606, {
 -- === END: 41606 ===
 
 -- === ENTRY: 40911 ===
--- generated: 96dd55c22bed
+-- generated: 52d43cf21349
 NS.RegisterNamedMob(40911, {
     name = "Redgill Scavenger",
     subtitle = "Deep sea murloc",
@@ -1532,7 +1501,6 @@ NS.RegisterNamedMob(40911, {
     summary = [=[
         Redgill Scavengers are deep sea murlocs located in the waters south of Nespirah in the Shimmering Expanse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38556,
@@ -1550,7 +1518,7 @@ NS.RegisterNamedMob(40911, {
 -- === END: 40911 ===
 
 -- === ENTRY: 111181 ===
--- generated: 8bd7800ed926
+-- generated: 6fd733fe9b3f
 NS.RegisterNamedMob(111181, {
     name = "Rangalag",
     subtitle = "Sea giant · Zithreenai",
@@ -1567,7 +1535,6 @@ NS.RegisterNamedMob(111181, {
     summary = [=[
         Rangalag is a sea giant located in the Ruins of Vashj'ir in Shimmering Expanse, being conscripted by the Zithreenai naga. He is kept in chains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224717,
@@ -1591,7 +1558,7 @@ NS.RegisterNamedMob(111181, {
 -- === END: 111181 ===
 
 -- === ENTRY: 42060 ===
--- generated: 161160d4afcd
+-- generated: 2cfaafe062d7
 NS.RegisterNamedMob(42060, {
     name = "Kvaldir Skinflayer",
     subtitle = "Kvaldir",
@@ -1605,7 +1572,6 @@ NS.RegisterNamedMob(42060, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Skinflayers are kvaldir located in the Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30478,
@@ -1677,7 +1643,7 @@ NS.RegisterNamedMob(39419, {
 -- === END: 39419 ===
 
 -- === ENTRY: 41573 ===
--- generated: 38088a1aa493
+-- generated: 831208816b25
 NS.RegisterNamedMob(41573, {
     name = "Nespirah Fluid",
     subtitle = "Ooze",
@@ -1692,7 +1658,6 @@ NS.RegisterNamedMob(41573, {
         { "Status", "Killable" },
     },
     summary = [=[Nespirah Fluids are oozes located inside Nespirah in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88431,
@@ -1711,7 +1676,7 @@ NS.RegisterNamedMob(41573, {
 -- === END: 41573 ===
 
 -- === ENTRY: 41102 ===
--- generated: b6ca42763153
+-- generated: c5ec5a5e5442
 NS.RegisterNamedMob(41102, {
     name = "Kvaldir Pillager",
     subtitle = "Kvaldir",
@@ -1727,7 +1692,6 @@ NS.RegisterNamedMob(41102, {
     summary = [=[
         Kvaldir Pillagers are kvaldir patrolling the Nar'shola Terrace and at the highest level of Quel'Dormir Terrace while also visible in Naz'jar Battlemaiden's vision quests in the Shimmering Expanse. They can be found all over the Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -1760,7 +1724,7 @@ NS.RegisterNamedMob(41102, {
 -- === END: 41102 ===
 
 -- === ENTRY: 41566 ===
--- generated: a12a066655b3
+-- generated: f44e24c9d90e
 NS.RegisterNamedMob(41566, {
     name = "Muckskin Scrounger",
     subtitle = "Gilgoblin",
@@ -1774,7 +1738,6 @@ NS.RegisterNamedMob(41566, {
         { "Status", "Killable" },
     },
     summary = [=[Muckskin Scroungers are gilgoblins found in southern Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79487,
@@ -1792,7 +1755,7 @@ NS.RegisterNamedMob(41566, {
 -- === END: 41566 ===
 
 -- === ENTRY: 50005 ===
--- generated: e5d743d322f5
+-- generated: 1ceeb65875d9
 NS.RegisterNamedMob(50005, {
     name = "Poseidus",
     subtitle = "Seahorse",
@@ -1807,7 +1770,6 @@ NS.RegisterNamedMob(50005, {
     summary = [=[
         Poseidus is a purplish-blue rare seahorse which appears throughout Shimmering Expanse and the Abyssal Depths. His guarantee drop is the aquatic mount Reins of Poseidus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93497,
@@ -1852,7 +1814,7 @@ NS.RegisterNamedMob(40795, {
 -- === END: 40795 ===
 
 -- === ENTRY: 41451 ===
--- generated: 37ce53645683
+-- generated: e7f968e6468b
 NS.RegisterNamedMob(41451, {
     name = "Kvaldir Sandterror",
     subtitle = "Kvaldir",
@@ -1866,7 +1828,6 @@ NS.RegisterNamedMob(41451, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Sandterrors are kvaldir located at Biel'aran Ridge in the Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -1907,7 +1868,7 @@ NS.RegisterNamedMob(41451, {
 -- === END: 41451 ===
 
 -- === ENTRY: 41994 ===
--- generated: 485623037bf2
+-- generated: d8a5ddd07bb4
 NS.RegisterNamedMob(41994, {
     name = "Kvaldir Painreaver",
     subtitle = "Kvaldir",
@@ -1923,7 +1884,6 @@ NS.RegisterNamedMob(41994, {
     summary = [=[
         Kvaldir Painreavers are kvaldir found attacking the naga at the Ruins of Vashj'ir in the Shimmering Expanse during a past vision of a Naz'jar Battlemaiden.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43410,
@@ -1962,7 +1922,7 @@ NS.RegisterNamedMob(41994, {
 -- === END: 41994 ===
 
 -- === ENTRY: 41108 ===
--- generated: 6673ba85c8d5
+-- generated: 0492914b0d97
 NS.RegisterNamedMob(41108, {
     name = "Kvaldir Plunderer",
     subtitle = "Kvaldir",
@@ -1978,7 +1938,6 @@ NS.RegisterNamedMob(41108, {
     summary = [=[
         Kvaldir Plunderers are kvaldir found at the Ruins of Vashj'ir in the Shimmering Expanse during a past vision of a Naz'jar Battlemaiden.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -2024,7 +1983,7 @@ NS.RegisterNamedMob(41108, {
 -- === END: 41108 ===
 
 -- === ENTRY: 41995 ===
--- generated: 554df7ce1575
+-- generated: 0098211007c4
 NS.RegisterNamedMob(41995, {
     name = "Kvaldir Reckoner",
     subtitle = "Kvaldir",
@@ -2040,7 +1999,6 @@ NS.RegisterNamedMob(41995, {
     summary = [=[
         Kvaldir Reckoners are kvaldir found at the Ruins of Vashj'ir in the Shimmering Expanse during a past vision of a Naz'jar Battlemaiden.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -2077,7 +2035,7 @@ NS.RegisterNamedMob(41995, {
 -- === END: 41995 ===
 
 -- === ENTRY: 42058 ===
--- generated: a5de85ab6e9e
+-- generated: 7c73f6f7a014
 NS.RegisterNamedMob(42058, {
     name = "Kvaldir Sandreaper",
     subtitle = "Kvaldir",
@@ -2093,7 +2051,6 @@ NS.RegisterNamedMob(42058, {
     summary = [=[
         Kvaldir Sandreapers are kvaldir found attacking the naga at the Ruins of Vashj'ir in the Shimmering Expanse during a past vision of a Naz'jar Battlemaiden.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79510,
@@ -2129,7 +2086,7 @@ NS.RegisterNamedMob(42058, {
 -- === END: 42058 ===
 
 -- === ENTRY: 41106 ===
--- generated: f2e3bb848c7d
+-- generated: 4a7559763fdf
 NS.RegisterNamedMob(41106, {
     name = "Kvaldir Wasteroamer",
     subtitle = "Kvaldir",
@@ -2145,7 +2102,6 @@ NS.RegisterNamedMob(41106, {
     summary = [=[
         Kvaldir Wasteroamers are kvaldir found at the Ruins of Vashj'ir in the Shimmering Expanse during a past vision of a Naz'jar Battlemaiden.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79503,
@@ -2176,7 +2132,7 @@ NS.RegisterNamedMob(41106, {
 -- === END: 41106 ===
 
 -- === ENTRY: 42181 ===
--- generated: e56e210bda68
+-- generated: 788ee4fe6e72
 NS.RegisterNamedMob(42181, {
     name = "Velskar",
     subtitle = "Sea serpent",
@@ -2190,7 +2146,6 @@ NS.RegisterNamedMob(42181, {
         { "Status", "Killable" },
     },
     summary = [=[Velskar is a sea serpent that swims in a circle around Silver Tide Trench in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35201,
@@ -2221,7 +2176,7 @@ NS.RegisterNamedMob(42181, {
 -- === END: 42181 ===
 
 -- === ENTRY: 40798 ===
--- generated: a4a6a4a82664
+-- generated: e551c3324143
 NS.RegisterNamedMob(40798, {
     name = "Spineshell Pincer",
     subtitle = "Deepsea crab",
@@ -2235,7 +2190,6 @@ NS.RegisterNamedMob(40798, {
         { "Status", "Killable" },
     },
     summary = [=[Spineshell Pincers are deepsea crabs found into the Glimmerdeep Gorge in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79175,
@@ -2313,7 +2267,7 @@ NS.RegisterNamedMob(44210, {
 -- === END: 44210 ===
 
 -- === ENTRY: zinjatar_fathom_stalker ===
--- generated: 8fc775f78ed2
+-- generated: daae12c58e2c
 NS.RegisterNamedMob("zinjatar_fathom_stalker", {
     name = "Zin'jatar Fathom-Stalker",
     subtitle = "Naga · Zin'jatar",
@@ -2332,7 +2286,6 @@ NS.RegisterNamedMob("zinjatar_fathom_stalker", {
 
         They also appear as friendly NPCs during a vision of past quest at Biel'aran Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Opalescent Prison",
@@ -2349,7 +2302,7 @@ NS.RegisterNamedMob("zinjatar_fathom_stalker", {
 -- === END: zinjatar_fathom_stalker ===
 
 -- === ENTRY: 111182 ===
--- generated: 56ee1e6fa845
+-- generated: f0341692184a
 NS.RegisterNamedMob(111182, {
     name = "Zithreenai Battle-Maiden",
     subtitle = "Naga · Zithreenai",
@@ -2364,7 +2317,6 @@ NS.RegisterNamedMob(111182, {
         { "Status", "Killable" },
     },
     summary = [=[Zithreenai Battle-Maidens are naga located in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Darting Slash",
@@ -2383,7 +2335,7 @@ NS.RegisterNamedMob(111182, {
 -- === END: 111182 ===
 
 -- === ENTRY: 41609 ===
--- generated: e08b8befbed5
+-- generated: fd8f0e69dbf6
 NS.RegisterNamedMob(41609, {
     name = "Silversand Burrower",
     subtitle = "Deepsea crab",
@@ -2399,7 +2351,6 @@ NS.RegisterNamedMob(41609, {
     summary = [=[
         Silversand Burrowers are deepsea crabs found under the sand of Beth'mora Ridge in the Shimmering Expanse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79515,
@@ -2426,7 +2377,7 @@ NS.RegisterNamedMob(41609, {
 -- === END: 41609 ===
 
 -- === ENTRY: 40912 ===
--- generated: 1e394fb1dd3c
+-- generated: 25ec2c904f78
 NS.RegisterNamedMob(40912, {
     name = "Snapjaw Grouper",
     subtitle = "Grouper",
@@ -2440,7 +2391,6 @@ NS.RegisterNamedMob(40912, {
         { "Status", "Killable" },
     },
     summary = [=[Snapjaw Groupers are groupers found in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79442,
@@ -2458,7 +2408,7 @@ NS.RegisterNamedMob(40912, {
 -- === END: 40912 ===
 
 -- === ENTRY: fathom_lord_zinjatar ===
--- generated: 8005857b7366
+-- generated: 5d1ccbd855e6
 NS.RegisterNamedMob("fathom_lord_zinjatar", {
     name = "Fathom-Lord Zin'jatar",
     subtitle = "Naga · Zin'jatar",
@@ -2473,7 +2423,6 @@ NS.RegisterNamedMob("fathom_lord_zinjatar", {
         { "Status", "Deceased (Lore), Killable (WoW)" },
     },
     summary = [=[Fathom-Lord Zin'jatar is a naga in Vashj'ir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Shout",
@@ -2571,7 +2520,7 @@ NS.RegisterNamedMob(40649, {
 -- === END: 40649 ===
 
 -- === ENTRY: 40200 ===
--- generated: e84ea0efe9c0
+-- generated: 9e73dae2f5a9
 NS.RegisterNamedMob(40200, {
     name = "Spiketooth Eel",
     subtitle = "Eel",
@@ -2586,7 +2535,6 @@ NS.RegisterNamedMob(40200, {
         { "Status", "Killable" },
     },
     summary = [=[Spiketooth Eels are eels that swims on the floor fn the Silver Tide Trench in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79417,
@@ -2604,7 +2552,7 @@ NS.RegisterNamedMob(40200, {
 -- === END: 40200 ===
 
 -- === ENTRY: 40280 ===
--- generated: f40257ed6d03
+-- generated: 1d179f093012
 NS.RegisterNamedMob(40280, {
     name = "Swarming Serpent",
     subtitle = "Snake",
@@ -2619,7 +2567,6 @@ NS.RegisterNamedMob(40280, {
     summary = [=[
         Swarming Serpents are snakes located in the Ruins of Thelserai Temple during Vortex (Vashj'ir). They can be trapped in a water vortex created by the Globes of Tumultuous Water. If attacked they will run away and aggro wipe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2633,7 +2580,7 @@ NS.RegisterNamedMob(40280, {
 -- === END: 40280 ===
 
 -- === ENTRY: 40889 ===
--- generated: 0fea301f9d43
+-- generated: 278477fd81b6
 NS.RegisterNamedMob(40889, {
     name = "Sandskin Pincer",
     subtitle = "Deepsea crab",
@@ -2647,7 +2594,6 @@ NS.RegisterNamedMob(40889, {
         { "Status", "Killable" },
     },
     summary = [=[Sandskin Pincers are deepsea crabs found outside Legion's Rest in Shimmering Expanse.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79443,
@@ -2665,7 +2611,7 @@ NS.RegisterNamedMob(40889, {
 -- === END: 40889 ===
 
 -- === ENTRY: 40275 ===
--- generated: 1b6fcd388800
+-- generated: 7463d575ce94
 NS.RegisterNamedMob(40275, {
     name = "Zin'jatar Ravager",
     subtitle = "Naga · Zin'jatar",
@@ -2682,7 +2628,6 @@ NS.RegisterNamedMob(40275, {
     summary = [=[
         Zin'jatar Ravagers are naga located in Shimmering Expanse. They are also responsible for capturing the humans that shipwrecked from The Briny Cutter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79585,
@@ -2700,7 +2645,7 @@ NS.RegisterNamedMob(40275, {
 -- === END: 40275 ===
 
 -- === ENTRY: 41115 ===
--- generated: 44e5f2edbb78
+-- generated: 5862b40c2fdb
 NS.RegisterNamedMob(41115, {
     name = "Varkul the Unrelenting",
     subtitle = "Kvaldir",
@@ -2718,7 +2663,6 @@ NS.RegisterNamedMob(41115, {
 
         Leader of the Kvaldir forces in Vashj'ir, Varkul is known for being prideful and fearless.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Colossal Crash",
@@ -2749,7 +2693,7 @@ NS.RegisterNamedMob(41115, {
 -- === END: 41115 ===
 
 -- === ENTRY: 111177 ===
--- generated: d079b895617b
+-- generated: ff93ed8c5ca1
 NS.RegisterNamedMob(111177, {
     name = "Zithreenai Myrmidon",
     subtitle = "Naga · Zithreenai",
@@ -2766,7 +2710,6 @@ NS.RegisterNamedMob(111177, {
     summary = [=[
         Zithreenai Myrmidons are naga located around the Ruins of Vashj'ir and Quel'Dormir Gardens in Shimmering Expanse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201574,
@@ -2785,7 +2728,7 @@ NS.RegisterNamedMob(111177, {
 -- === END: 111177 ===
 
 -- === ENTRY: 111176 ===
--- generated: f50294ef7204
+-- generated: 7526db5791ad
 NS.RegisterNamedMob(111176, {
     name = "Zithreenai Wavecaster",
     subtitle = "Naga · Zithreenai",
@@ -2802,7 +2745,6 @@ NS.RegisterNamedMob(111176, {
     summary = [=[
         Zithreenai Wavecasters are naga located around the Ruins of Vashj'ir and Quel'Dormir Gardens in Shimmering Expanse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195064,

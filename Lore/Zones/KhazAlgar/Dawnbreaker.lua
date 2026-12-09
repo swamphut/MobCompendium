@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 211087 ===
--- generated: 426e8c765638
+-- generated: 60056f7f9296
 NS.RegisterNamedMob(211087, {
     name = "Speaker Shadowcrown",
     subtitle = "Arathi · Order of Night",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(211087, {
         { "Status", "Killable" },
     },
     summary = [=[Speaker Shadowcrown is a boss in the Dawnbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451026,
@@ -145,7 +144,7 @@ NS.RegisterNamedMob(211087, {
 -- === END: 211087 ===
 
 -- === ENTRY: 211089 ===
--- generated: 7f61b1286565
+-- generated: e8dd76013745
 NS.RegisterNamedMob(211089, {
     name = "Anub'ikkaj",
     subtitle = "Nerubian sage · Azj-Kahet",
@@ -160,7 +159,6 @@ NS.RegisterNamedMob(211089, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ikkaj is a boss in the Dawnbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427192,
@@ -396,7 +394,7 @@ NS.RegisterNamedMob(224552, {
 -- === END: 224552 ===
 
 -- === ENTRY: 211261 ===
--- generated: c26a96fcbe96
+-- generated: bdfbf792a8b8
 NS.RegisterNamedMob(211261, {
     name = "Ascendant Vis'coxria",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -411,7 +409,6 @@ NS.RegisterNamedMob(211261, {
         { "Status", "Killable" },
     },
     summary = [=[Ascendant Vis'coxria is an ascended nerubian located in Mereldar during the Dawnbreaker dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451119,
@@ -439,7 +436,7 @@ NS.RegisterNamedMob(211261, {
 -- === END: 211261 ===
 
 -- === ENTRY: 211262 ===
--- generated: b532bcfe9413
+-- generated: 60b433d0b201
 NS.RegisterNamedMob(211262, {
     name = "Ixkreten the Unbreakable",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -456,7 +453,6 @@ NS.RegisterNamedMob(211262, {
     summary = [=[
         Ixkreten the Unbreakable is an ascended nerubian located in Mereldar during the Dawnbreaker dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451119,
@@ -486,7 +482,7 @@ NS.RegisterNamedMob(211262, {
 -- === END: 211262 ===
 
 -- === ENTRY: 211263 ===
--- generated: b4429bec091a
+-- generated: 1a4634c97837
 NS.RegisterNamedMob(211263, {
     name = "Deathscreamer Iken'tak",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -501,7 +497,6 @@ NS.RegisterNamedMob(211263, {
         { "Status", "Killable" },
     },
     summary = [=[Deathscreamer Iken'tak is an ascended nerubian located in Mereldar during the Dawnbreaker dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451119,
@@ -536,7 +531,7 @@ NS.RegisterNamedMob(211263, {
 -- === END: 211263 ===
 
 -- === ENTRY: nightfall_darkcaster ===
--- generated: 4b560517a339
+-- generated: faa8f983fdbe
 NS.RegisterNamedMob("nightfall_darkcaster", {
     name = "Nightfall Darkcaster",
     subtitle = "Arathi · Order of Night",
@@ -551,7 +546,6 @@ NS.RegisterNamedMob("nightfall_darkcaster", {
         { "Status", "Killable" },
     },
     summary = [=[Nightfall Darkcasters are Arathi found in the Dawnbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452450,
@@ -577,7 +571,7 @@ NS.RegisterNamedMob("nightfall_darkcaster", {
 -- === END: nightfall_darkcaster ===
 
 -- === ENTRY: 213892 ===
--- generated: 999cc8721060
+-- generated: 769fd8f0e498
 NS.RegisterNamedMob(213892, {
     name = "Nightfall Shadowmage",
     subtitle = "Arathi · Order of Night",
@@ -593,7 +587,6 @@ NS.RegisterNamedMob(213892, {
         { "Status", "Killable" },
     },
     summary = [=[Nightfall Shadowmages are Arathi located in The Dawnbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431309,
@@ -619,7 +612,7 @@ NS.RegisterNamedMob(213892, {
 -- === END: 213892 ===
 
 -- === ENTRY: 213894 ===
--- generated: 9a5a8f445a6c
+-- generated: 184fc87c736f
 NS.RegisterNamedMob(213894, {
     name = "Nightfall Curseblade",
     subtitle = "Arathi · Order of Night",
@@ -635,7 +628,6 @@ NS.RegisterNamedMob(213894, {
         { "Status", "Killable" },
     },
     summary = [=[Nightfall Curseblades are Arathi located in The Dawnbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431493,
@@ -656,7 +648,7 @@ NS.RegisterNamedMob(213894, {
 -- === END: 213894 ===
 
 -- === ENTRY: 214761 ===
--- generated: 46648cc0d1d3
+-- generated: b18eca04d174
 NS.RegisterNamedMob(214761, {
     name = "Nightfall Ritualist",
     subtitle = "Arathi · Order of Night",
@@ -672,7 +664,6 @@ NS.RegisterNamedMob(214761, {
         { "Status", "Killable" },
     },
     summary = [=[Nightfall Ritualists are Arathi located in The Dawnbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432448,
@@ -693,7 +684,7 @@ NS.RegisterNamedMob(214761, {
 -- === END: 214761 ===
 
 -- === ENTRY: 214762 ===
--- generated: 9cdef57e149f
+-- generated: 51cdb3e7e25f
 NS.RegisterNamedMob(214762, {
     name = "Nightfall Commander",
     subtitle = "Arathi · Order of Night",
@@ -708,7 +699,6 @@ NS.RegisterNamedMob(214762, {
         { "Status", "Killable" },
     },
     summary = [=[Nightfall Commanders are Arathi located in The Dawnbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450756,
@@ -731,7 +721,7 @@ NS.RegisterNamedMob(214762, {
 -- === END: 214762 ===
 
 -- === ENTRY: 210966 ===
--- generated: 9e5288938dea
+-- generated: 05039edae988
 NS.RegisterNamedMob(210966, {
     name = "Sureki Webmage",
     subtitle = "Nerubian · Sureki, Azj-Kahet, Order of Night",
@@ -747,7 +737,6 @@ NS.RegisterNamedMob(210966, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Webmages are nerubians located in The Dawnbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451107,
@@ -768,7 +757,7 @@ NS.RegisterNamedMob(210966, {
 -- === END: 210966 ===
 
 -- === ENTRY: 213932 ===
--- generated: b6c092b388d4
+-- generated: f21786ee5140
 NS.RegisterNamedMob(213932, {
     name = "Sureki Militant",
     subtitle = "Nerubian · Sureki, Azj-Kahet, Order of Night",
@@ -783,7 +772,6 @@ NS.RegisterNamedMob(213932, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Militants are nerubians located in Mereldar during The Dawnbreaker dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451099,
@@ -807,7 +795,7 @@ NS.RegisterNamedMob(213932, {
 -- === END: 213932 ===
 
 -- === ENTRY: 213895 ===
--- generated: 1c199ca22ea4
+-- generated: bf873f47bf9f
 NS.RegisterNamedMob(213895, {
     name = "Nightfall Shadowalker",
     subtitle = "Arathi · Order of Night",
@@ -823,7 +811,6 @@ NS.RegisterNamedMob(213895, {
         { "Status", "Killable" },
     },
     summary = [=[Nightfall Shadowalkers are Arathi located in Mereldar during The Dawnbreaker dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431637,
@@ -842,7 +829,7 @@ NS.RegisterNamedMob(213895, {
 -- === END: 213895 ===
 
 -- === ENTRY: 213934 ===
--- generated: a2bd60a19fa1
+-- generated: 3b9d441dabf8
 NS.RegisterNamedMob(213934, {
     name = "Nightfall Tactician",
     subtitle = "Arathi · Order of Night",
@@ -857,7 +844,6 @@ NS.RegisterNamedMob(213934, {
         { "Status", "Killable" },
     },
     summary = [=[Nightfall Tacticians are Arathi located in Mereldar during The Dawnbreaker dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431494,
@@ -873,7 +859,7 @@ NS.RegisterNamedMob(213934, {
 -- === END: 213934 ===
 
 -- === ENTRY: 211341 ===
--- generated: b3f3378f7e70
+-- generated: f40b8cb9819a
 NS.RegisterNamedMob(211341, {
     name = "Manifested Shadow",
     subtitle = "Shadow elemental",
@@ -887,7 +873,6 @@ NS.RegisterNamedMob(211341, {
         { "Status", "Killable" },
     },
     summary = [=[Manifested Shadows are shadow elementals located in Mereldar during The Dawnbreaker dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453345,
@@ -917,7 +902,7 @@ NS.RegisterNamedMob(211341, {
 -- === END: 211341 ===
 
 -- === ENTRY: 213905 ===
--- generated: f69796499522
+-- generated: 735b4e2ceda0
 NS.RegisterNamedMob(213905, {
     name = "Animated Darkness",
     subtitle = "Ooze",
@@ -931,7 +916,6 @@ NS.RegisterNamedMob(213905, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Darknesses are oozes located in Mereldar during The Dawnbreaker dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451114,
@@ -945,7 +929,7 @@ NS.RegisterNamedMob(213905, {
 -- === END: 213905 ===
 
 -- === ENTRY: 213885 ===
--- generated: fe0402564f26
+-- generated: 99600b495fb5
 NS.RegisterNamedMob(213885, {
     name = "Nightfall Dark Architect",
     subtitle = "Arathi · Order of Night",
@@ -960,7 +944,6 @@ NS.RegisterNamedMob(213885, {
         { "Status", "Killable" },
     },
     summary = [=[Nightfall Dark Architect is an Arathi located in The Dawnbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452502,
@@ -998,7 +981,7 @@ NS.RegisterNamedMob(213885, {
 -- === END: 213885 ===
 
 -- === ENTRY: 224616 ===
--- generated: eb4042809879
+-- generated: b05358073eef
 NS.RegisterNamedMob(224616, {
     name = "Animated Shadow",
     subtitle = "Oozeling",
@@ -1012,7 +995,6 @@ NS.RegisterNamedMob(224616, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Shadows are oozelings located in the Dawnbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452099,

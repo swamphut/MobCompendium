@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 3236 ===
--- generated: f2ea461f1995
+-- generated: e91b722a793e
 NS.RegisterNamedMob(3236, {
     name = "Barrens Kodo",
     subtitle = "Kodo",
@@ -25,7 +25,6 @@ NS.RegisterNamedMob(3236, {
 
         Several deceased Barrens Kodo can be seen in Razorfen Kraul. Some of them are hung and used as target practice.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6266,
@@ -135,7 +134,7 @@ NS.RegisterNamedMob(52385, {
 -- === END: 52385 ===
 
 -- === ENTRY: 3380 ===
--- generated: df08c5113746
+-- generated: 0a7dcfe29668
 NS.RegisterNamedMob(3380, {
     name = "Burning Blade Acolyte",
     subtitle = "Orc · Burning Blade clan",
@@ -152,7 +151,6 @@ NS.RegisterNamedMob(3380, {
     summary = [=[
         Burning Blade Acolytes are orcish warlocks of the Burning Blade located at Dreadmist Peak and at the ruined farms north of it in the Northern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14868,
@@ -189,7 +187,7 @@ NS.RegisterNamedMob(34640, {
 -- === END: 34640 ===
 
 -- === ENTRY: 5838 ===
--- generated: 31fa04a7f94c
+-- generated: 21b512557207
 NS.RegisterNamedMob(5838, {
     name = "Brokespear",
     subtitle = "Centaur · Kolkar clan",
@@ -206,7 +204,6 @@ NS.RegisterNamedMob(5838, {
     summary = [=[
         Brokespear is a rare centaur who is found at the Stagnant Oasis in the Northern Barrens. He is on a 2-3 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7992,
@@ -252,7 +249,7 @@ NS.RegisterNamedMob(52338, {
 -- === END: 52338 ===
 
 -- === ENTRY: 3379 ===
--- generated: d34484b931fb
+-- generated: 21ea24cb45b1
 NS.RegisterNamedMob(3379, {
     name = "Burning Blade Bruiser",
     subtitle = "Orc · Burning Blade clan",
@@ -270,7 +267,6 @@ NS.RegisterNamedMob(3379, {
     summary = [=[
         Burning Blade Bruisers are orcs of the Burning Blade located at Dreadmist Peak and at the ruined farms north of it in the Northern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 4134,
@@ -334,7 +330,7 @@ NS.RegisterNamedMob(34594, {
 -- === END: 34594 ===
 
 -- === ENTRY: 3672 ===
--- generated: 99a0281d35f3
+-- generated: 16b02ff373e2
 NS.RegisterNamedMob(3672, {
     name = "Boahn",
     subtitle = "Night elf · Druids of the Fang",
@@ -351,7 +347,6 @@ NS.RegisterNamedMob(3672, {
     summary = [=[
         Boahn a rare night elf who spawns right in front of the entrance portal of the Wailing Caverns near the pond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8040,
@@ -410,7 +405,7 @@ NS.RegisterNamedMob(62129, {
 -- === END: 62129 ===
 
 -- === ENTRY: 3396 ===
--- generated: 69f5c37f2695
+-- generated: ea80ab440618
 NS.RegisterNamedMob(3396, {
     name = "Hezrul Bloodmark",
     subtitle = "Centaur · Kolkar clan",
@@ -427,7 +422,6 @@ NS.RegisterNamedMob(3396, {
     summary = [=[
         Hezrul Bloodmark is a centaur who patrols the Lushwater Oasis in the Northern Barrens with two Bloodguards. He is the leader of the Kolkar forces in the Barrens, and Regthar Deathgate wants his head.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6958,
@@ -484,7 +478,7 @@ NS.RegisterNamedMob(3246, {
 -- === END: 3246 ===
 
 -- === ENTRY: 3632 ===
--- generated: 837df7fb6453
+-- generated: 7ef2a5305fb2
 NS.RegisterNamedMob(3632, {
     name = "Deviate Creeper",
     subtitle = "Raptor · Deviate",
@@ -500,7 +494,6 @@ NS.RegisterNamedMob(3632, {
     summary = [=[
         Deviate Creepers are level 15-16 raptors that can be found outside the instanced portion of the Wailing Caverns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -543,7 +536,7 @@ NS.RegisterNamedMob(20797, {
 -- === END: 20797 ===
 
 -- === ENTRY: 3631 ===
--- generated: 253c1f39797a
+-- generated: e8924af648d6
 NS.RegisterNamedMob(3631, {
     name = "Deviate Stinglash",
     subtitle = "Wind serpent · Deviate",
@@ -559,7 +552,6 @@ NS.RegisterNamedMob(3631, {
     summary = [=[
         Deviate Stinglash are wind serpents that can be found outside the instanced portion of the Wailing Caverns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33126,
@@ -613,7 +605,7 @@ NS.RegisterNamedMob(3630, {
 -- === END: 3630 ===
 
 -- === ENTRY: 3638 ===
--- generated: fd24d8b71a9e
+-- generated: edd62fba44cb
 NS.RegisterNamedMob(3638, {
     name = "Devouring Ectoplasm",
     subtitle = "Ooze",
@@ -629,7 +621,6 @@ NS.RegisterNamedMob(3638, {
     summary = [=[
         Devouring Ectoplasms are ectoplasmic oozes found outside the entrance to the Wailing Caverns in the Northern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7952,
@@ -647,7 +638,7 @@ NS.RegisterNamedMob(3638, {
 -- === END: 3638 ===
 
 -- === ENTRY: echeyakee ===
--- generated: 61d0d9dff92d
+-- generated: 117594b510e3
 NS.RegisterNamedMob("echeyakee", {
     name = "Echeyakee",
     subtitle = "Lion",
@@ -667,7 +658,6 @@ NS.RegisterNamedMob("echeyakee", {
 
         During the Legion Invasion of Northern Barrens, Echeyakee was subdued by a dreadstalker, but was saved and bandaged. The beast then joined the adventurers and fought against the invading demons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66060,
@@ -774,7 +764,7 @@ NS.RegisterNamedMob(7288, {
 -- === END: 7288 ===
 
 -- === ENTRY: 9336 ===
--- generated: 38209e9c0323
+-- generated: e43af72f4bc4
 NS.RegisterNamedMob(9336, {
     name = "Boss Copperplug",
     subtitle = "Goblin · Venture Company",
@@ -791,7 +781,6 @@ NS.RegisterNamedMob(9336, {
     summary = [=[
         Boss Copperplug is a goblin located inside the Boulder Lode Mine in Northern Barrens. He was once the best engineer of the Tinkers' Union before he defected to the Venture Company and took his greatest techniques with him. He is the inventor of the samophlange, the secrets of which he doles out in pieces to his trusted inner circle. Rilli Greasygob was a rival of Copperplug's when he was in the Venture Co.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9143,
@@ -818,7 +807,7 @@ NS.RegisterNamedMob(9336, {
 -- === END: 9336 ===
 
 -- === ENTRY: 5865 ===
--- generated: d0087045846e
+-- generated: f4754b76ddf0
 NS.RegisterNamedMob(5865, {
     name = "Dishu",
     subtitle = "Cheetah",
@@ -834,7 +823,6 @@ NS.RegisterNamedMob(5865, {
     summary = [=[
         Dishu is a rare cheetah found roaming near the Crossroads in the Northern Barrens. Be aware that three Savannah Cubs will spawn upon Dishu's death and attack you. The cheetah is on a 1.5-2.5 hour respawn timer, spawning under a tree north of the crossroads, basking with lions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8210,
@@ -1060,7 +1048,7 @@ NS.RegisterNamedMob(4316, {
 -- === END: 4316 ===
 
 -- === ENTRY: 70997 ===
--- generated: ba65c7dc56f8
+-- generated: f937a38562ba
 NS.RegisterNamedMob(70997, {
     name = "Hellscream Laborer",
     subtitle = "Orc",
@@ -1074,7 +1062,6 @@ NS.RegisterNamedMob(70997, {
         { "Status", "Killable" },
     },
     summary = [=[Hellscream Laborers are orcs found in Kor'kron lumber yard in the Northern Barrens]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131738,
@@ -1137,7 +1124,7 @@ NS.RegisterNamedMob(3476, {
 -- === END: 3476 ===
 
 -- === ENTRY: 3273 ===
--- generated: 264b4bdb4835
+-- generated: 3b2143eebdf2
 NS.RegisterNamedMob(3273, {
     name = "Kolkar Stormer",
     subtitle = "Centaur · Kolkar clan",
@@ -1152,7 +1139,6 @@ NS.RegisterNamedMob(3273, {
         { "Status", "Killable" },
     },
     summary = [=[Kolkar Stormers are centaurs found in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6535,
@@ -1207,7 +1193,7 @@ NS.RegisterNamedMob(3244, {
 -- === END: 3244 ===
 
 -- === ENTRY: 9523 ===
--- generated: 2f795a7d65c1
+-- generated: b85a2d222dd3
 NS.RegisterNamedMob(9523, {
     name = "Kolkar Stormseer",
     subtitle = "Centaur · Kolkar clan",
@@ -1221,7 +1207,6 @@ NS.RegisterNamedMob(9523, {
         { "Location", "Northern Barrens" },
     },
     summary = [=[Kolkar Stormseers are centaur found in the Northern Barrens during the Counterattack! event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14292,
@@ -1251,7 +1236,7 @@ NS.RegisterNamedMob(9523, {
 -- === END: 9523 ===
 
 -- === ENTRY: 3398 ===
--- generated: fbe9491f22f8
+-- generated: 374021e1ec0c
 NS.RegisterNamedMob(3398, {
     name = "Gesharahan",
     subtitle = "Hydra",
@@ -1267,7 +1252,6 @@ NS.RegisterNamedMob(3398, {
     summary = [=[
         Gesharahan is a rare hydra found swimming in the Lushwater Oasis in the Northern Barrens. It is on an 8.5-12.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -1281,7 +1265,7 @@ NS.RegisterNamedMob(3398, {
 -- === END: 3398 ===
 
 -- === ENTRY: 5828 ===
--- generated: 808e4c8a09c5
+-- generated: 4d3c34db6923
 NS.RegisterNamedMob(5828, {
     name = "Humar the Pridelord",
     subtitle = "Lion",
@@ -1297,7 +1281,6 @@ NS.RegisterNamedMob(5828, {
     summary = [=[
         Humar the Pridelord is a rare lion found just outside of Ratchet in the Northern Barrens. Low-level characters trying to kill (rather than tame) him should pull him away from the other lions under the tree, as he emits a "Thundering Roar" when low on health that will aggro all nearby lions, often resulting in a swift death for the careless.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3247,
@@ -1338,7 +1321,7 @@ NS.RegisterNamedMob(5828, {
 -- === END: 5828 ===
 
 -- === ENTRY: 5835 ===
--- generated: a63449349804
+-- generated: 184eb9797172
 NS.RegisterNamedMob(5835, {
     name = "Foreman Grills",
     subtitle = "Human · Venture Company",
@@ -1355,7 +1338,6 @@ NS.RegisterNamedMob(5835, {
     summary = [=[
         Foreman Grills is a rare human found patrolling the oil platform in the Sludge Fen in the Northern Barrens. He is on a 4-6 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7165,
@@ -1412,7 +1394,7 @@ NS.RegisterNamedMob(44170, {
 -- === END: 44170 ===
 
 -- === ENTRY: 3397 ===
--- generated: 90cfa5a069dc
+-- generated: 585b6f4dd9d2
 NS.RegisterNamedMob(3397, {
     name = "Kolkar Bloodcharger",
     subtitle = "Centaur · Kolkar clan",
@@ -1426,7 +1408,6 @@ NS.RegisterNamedMob(3397, {
         { "Location", "Northern Barrens" },
     },
     summary = [=[Kolkar Bloodchargers are centaur located in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -1470,7 +1451,7 @@ NS.RegisterNamedMob(18739, {
 -- === END: 18739 ===
 
 -- === ENTRY: 34747 ===
--- generated: 99e3780f7684
+-- generated: 34b406b84f81
 NS.RegisterNamedMob(34747, {
     name = "Glomp",
     subtitle = "Ogre · Southsea Freebooters",
@@ -1489,7 +1470,6 @@ NS.RegisterNamedMob(34747, {
 
         After the Attack on Theramore Isle, Jaina Proudmoore traveled to Fray Island, from where she wanted to launch her assault on Orgrimmar. To avoid being distracted, she killed all the pirates of the island, including Glomp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5164,
@@ -1507,7 +1487,7 @@ NS.RegisterNamedMob(34747, {
 -- === END: 34747 ===
 
 -- === ENTRY: 6606 ===
--- generated: eab52e2e0d5d
+-- generated: db8bebe1595f
 NS.RegisterNamedMob(6606, {
     name = "Overseer Glibby",
     subtitle = "Goblin · Venture Company",
@@ -1522,7 +1502,6 @@ NS.RegisterNamedMob(6606, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Glibby is a Venture Company goblin found at the Sludge Fen in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75775,
@@ -1540,7 +1519,7 @@ NS.RegisterNamedMob(6606, {
 -- === END: 6606 ===
 
 -- === ENTRY: 3274 ===
--- generated: 57fe7245e096
+-- generated: 01de7770881d
 NS.RegisterNamedMob(3274, {
     name = "Kolkar Pack Runner",
     subtitle = "Centaur · Kolkar clan",
@@ -1557,7 +1536,6 @@ NS.RegisterNamedMob(3274, {
     summary = [=[
         Kolkar Pack Runners are centaurs found in the Northern Barrens. They have Kolkar Packhounds as pets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9128,
@@ -1598,7 +1576,7 @@ NS.RegisterNamedMob(4127, {
 -- === END: 4127 ===
 
 -- === ENTRY: 3275 ===
--- generated: f34adf71a264
+-- generated: 28be86a22075
 NS.RegisterNamedMob(3275, {
     name = "Kolkar Marauder",
     subtitle = "Centaur · Kolkar clan",
@@ -1614,7 +1592,6 @@ NS.RegisterNamedMob(3275, {
     summary = [=[
         Kolkar Marauders are centaur found in Northern Barrens. They are the trusted, disciplined warriors that keep others in line for their leaders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -1644,7 +1621,7 @@ NS.RegisterNamedMob(3275, {
 -- === END: 3275 ===
 
 -- === ENTRY: 9524 ===
--- generated: c1b2bf27810f
+-- generated: f853450c5805
 NS.RegisterNamedMob(9524, {
     name = "Kolkar Invader",
     subtitle = "Centaur · Kolkar clan",
@@ -1659,7 +1636,6 @@ NS.RegisterNamedMob(9524, {
         { "Status", "Killable" },
     },
     summary = [=[Kolkar Invaders can be found in the Northern Barrens during the Counterattack! event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14292,
@@ -1698,7 +1674,7 @@ NS.RegisterNamedMob(9524, {
 -- === END: 9524 ===
 
 -- === ENTRY: 71007 ===
--- generated: 4f1e6a7754d6
+-- generated: e51517c483f7
 NS.RegisterNamedMob(71007, {
     name = "Kor'kron Immolator",
     subtitle = "Orc · Kor'kron",
@@ -1715,7 +1691,6 @@ NS.RegisterNamedMob(71007, {
     summary = [=[
         Kor'kron Immolators are orcs of Kor'kron located at Kor'kron elemental camp of Northern Barrens. They are accompanied by Kor'kron Flameworgs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79890,
@@ -1757,7 +1732,7 @@ NS.RegisterNamedMob(71001, {
 -- === END: 71001 ===
 
 -- === ENTRY: 71188 ===
--- generated: bfda97d364d9
+-- generated: e32824273e7a
 NS.RegisterNamedMob(71188, {
     name = "Kor'kron Earthshaker",
     subtitle = "Orc · Kor'kron",
@@ -1774,7 +1749,6 @@ NS.RegisterNamedMob(71188, {
     summary = [=[
         Kor'kron Earthshakers are orcs of Kor'kron located at the Kor'kron elemental camp of Northern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122801,
@@ -1864,7 +1838,7 @@ NS.RegisterNamedMob(3950, {
 -- === END: 3950 ===
 
 -- === ENTRY: 71009 ===
--- generated: 29a0fbb61aee
+-- generated: 86d542598c5b
 NS.RegisterNamedMob(71009, {
     name = "Kor'kron Flameworg",
     subtitle = "Hell hound · Kor'kron",
@@ -1879,7 +1853,6 @@ NS.RegisterNamedMob(71009, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'kron Flameworgs are hell hounds located in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87356,
@@ -1924,7 +1897,7 @@ NS.RegisterNamedMob(73590, {
 -- === END: 73590 ===
 
 -- === ENTRY: 71012 ===
--- generated: 32b104cf8863
+-- generated: 1884cc69345b
 NS.RegisterNamedMob(71012, {
     name = "Kor'kron Butcher",
     subtitle = "Orc",
@@ -1938,7 +1911,6 @@ NS.RegisterNamedMob(71012, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'kron Butchers are orcs found at Kor'kron meat camp in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 142634,
@@ -1981,7 +1953,7 @@ NS.RegisterNamedMob(71011, {
 -- === END: 71011 ===
 
 -- === ENTRY: 3272 ===
--- generated: 3efc54e059e5
+-- generated: 132d44cb3bff
 NS.RegisterNamedMob(3272, {
     name = "Kolkar Wrangler",
     subtitle = "Centaur · Kolkar clan",
@@ -1995,7 +1967,6 @@ NS.RegisterNamedMob(3272, {
         { "Location", "Northern Barrens" },
     },
     summary = [=[Kolkar Wrangler are centaur found in Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -2022,7 +1993,7 @@ NS.RegisterNamedMob(3272, {
 -- === END: 3272 ===
 
 -- === ENTRY: 71000 ===
--- generated: dbcdbbd03ebd
+-- generated: 0f51b3f9974f
 NS.RegisterNamedMob(71000, {
     name = "Mercenary Engineer",
     subtitle = "Goblin · Kor'kron",
@@ -2039,7 +2010,6 @@ NS.RegisterNamedMob(71000, {
     summary = [=[
         Mercenary Engineers are goblins located at the Kor'kron refinery in the Northern Barrens. They are not hostile to low-level Horde adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128100,
@@ -2085,7 +2055,7 @@ NS.RegisterNamedMob(71005, {
 -- === END: 71005 ===
 
 -- === ENTRY: 3234 ===
--- generated: 44b55ad21855
+-- generated: 465dc80f9d36
 NS.RegisterNamedMob(3234, {
     name = "Lost Barrens Kodo",
     subtitle = "Kodo",
@@ -2099,7 +2069,6 @@ NS.RegisterNamedMob(3234, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Barrens Kodo are kodo found around the four oases in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6266,
@@ -2120,7 +2089,7 @@ NS.RegisterNamedMob(3234, {
 -- === END: 3234 ===
 
 -- === ENTRY: 9456 ===
--- generated: 7af98c23796f
+-- generated: b7794c1a7eb7
 NS.RegisterNamedMob(9456, {
     name = "Warlord Krom'zar",
     subtitle = "Centaur · Kolkar clan",
@@ -2137,7 +2106,6 @@ NS.RegisterNamedMob(9456, {
     summary = [=[
         Warlord Krom'zar is an elite Kolkar centaur who leads the attack on Regthar Deathgate's burrow in the Northern Barrens during Counterattack!. Regthar wants Piece of Krom'zar's Banner, which can be looted from Krom'zar's Banner once the warlord is killed. Krom'zar's death will also cause the Kolkar invasion to cease.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -2176,7 +2144,7 @@ NS.RegisterNamedMob(9456, {
 -- === END: 9456 ===
 
 -- === ENTRY: 3655 ===
--- generated: c78c30aa2ae2
+-- generated: d8dfbce898fa
 NS.RegisterNamedMob(3655, {
     name = "Mad Magglish",
     subtitle = "Goblin",
@@ -2192,7 +2160,6 @@ NS.RegisterNamedMob(3655, {
     summary = [=[
         Mad Magglish is a goblin who stole some 99-Year-Old Port from Ratchet when Crane Operator Bigglefuzz misplaced a shipment. He fled to the Wailing Caverns. He is found outside the instance portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7964,
@@ -2242,7 +2209,7 @@ NS.RegisterNamedMob(34635, {
 -- === END: 34635 ===
 
 -- === ENTRY: 70998 ===
--- generated: b779a5114a8d
+-- generated: 735327b6901e
 NS.RegisterNamedMob(70998, {
     name = "Kor'kron Assassin (Northern Barrens)",
     subtitle = "Orc · Kor'kron",
@@ -2261,7 +2228,6 @@ NS.RegisterNamedMob(70998, {
 
         Considering their skin color, they might have originally been Blackrock clan operatives.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79851,
@@ -2376,7 +2342,7 @@ NS.RegisterNamedMob(70999, {
 -- === END: 70999 ===
 
 -- === ENTRY: 71006 ===
--- generated: 323e13ebbaa9
+-- generated: 052e3a54949c
 NS.RegisterNamedMob(71006, {
     name = "Kor'kron Overseer (Northern Barrens)",
     subtitle = "Orc · Kor'kron",
@@ -2391,7 +2357,6 @@ NS.RegisterNamedMob(71006, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'kron Overseers are orcs of Kor'kron located at Kor'kron refinery in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -2425,7 +2390,7 @@ NS.RegisterNamedMob(71006, {
 -- === END: 71006 ===
 
 -- === ENTRY: 3266 ===
--- generated: f32465a14375
+-- generated: 4e0ba1c0a10b
 NS.RegisterNamedMob(3266, {
     name = "Razormane Defender",
     subtitle = "Quilboar · Razormane tribe",
@@ -2440,7 +2405,6 @@ NS.RegisterNamedMob(3266, {
         { "Status", "Killable" },
     },
     summary = [=[Razormane Defenders are quilboar found in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7165,
@@ -2474,7 +2438,7 @@ NS.RegisterNamedMob(3266, {
 -- === END: 3266 ===
 
 -- === ENTRY: 34545 ===
--- generated: 973030d9fdb5
+-- generated: 9c5403c0019c
 NS.RegisterNamedMob(34545, {
     name = "Razormane Frenzy",
     subtitle = "Quilboar · Razormane tribe",
@@ -2489,7 +2453,6 @@ NS.RegisterNamedMob(34545, {
         { "Status", "Killable" },
     },
     summary = [=[Razormane Frenzies are quilboar found at Thorn Hill in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3019,
@@ -2575,7 +2538,7 @@ NS.RegisterNamedMob(34487, {
 -- === END: 34487 ===
 
 -- === ENTRY: 3267 ===
--- generated: 085fc8733830
+-- generated: 028825aa5a8e
 NS.RegisterNamedMob(3267, {
     name = "Razormane Plunderer",
     subtitle = "Quilboar · Razormane tribe",
@@ -2590,7 +2553,6 @@ NS.RegisterNamedMob(3267, {
         { "Status", "Killable" },
     },
     summary = [=[Razormane Plunderers are quilboar found to the south of Far Watch Post in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6278,
@@ -2611,7 +2573,7 @@ NS.RegisterNamedMob(3267, {
 -- === END: 3267 ===
 
 -- === ENTRY: 3265 ===
--- generated: 8ec0716a1971
+-- generated: 92b5a213f377
 NS.RegisterNamedMob(3265, {
     name = "Razormane Hunter",
     subtitle = "Quilboar · Razormane tribe",
@@ -2628,7 +2590,6 @@ NS.RegisterNamedMob(3265, {
     summary = [=[
         Razormane Hunters are quilboar located in the Northern Barrens. They are accompanied by Razormane Wolves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6479,
@@ -2708,7 +2669,7 @@ NS.RegisterNamedMob(3271, {
 -- === END: 3271 ===
 
 -- === ENTRY: 71141 ===
--- generated: 9d07630c1a05
+-- generated: 11d8e709815e
 NS.RegisterNamedMob(71141, {
     name = "Overburdened Laborer",
     subtitle = "Orc · True Horde",
@@ -2723,7 +2684,6 @@ NS.RegisterNamedMob(71141, {
         { "Status", "Killable" },
     },
     summary = [=[Overburdened Laborers are orcs located in the Kor'kron lumber yard in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Punch",
@@ -2769,7 +2729,7 @@ NS.RegisterNamedMob(34503, {
 -- === END: 34503 ===
 
 -- === ENTRY: 3470 ===
--- generated: a33a3bd010da
+-- generated: 4cf0d0fb9da5
 NS.RegisterNamedMob(3470, {
     name = "Rathorian",
     subtitle = "Felguard · Burning Blade clan",
@@ -2788,7 +2748,6 @@ NS.RegisterNamedMob(3470, {
 
         He is on a 1.5-2.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13737,
@@ -2804,7 +2763,7 @@ NS.RegisterNamedMob(3470, {
 -- === END: 3470 ===
 
 -- === ENTRY: 3269 ===
--- generated: 8051b92eaf92
+-- generated: 4d61193e74a6
 NS.RegisterNamedMob(3269, {
     name = "Razormane Geomancer",
     subtitle = "Quilboar · Razormane tribe",
@@ -2819,7 +2778,6 @@ NS.RegisterNamedMob(3269, {
         { "Status", "Killable" },
     },
     summary = [=[Razormane Geomancers are quilboar found at Thorn Hill in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -2856,7 +2814,7 @@ NS.RegisterNamedMob(3269, {
 -- === END: 3269 ===
 
 -- === ENTRY: 3270 ===
--- generated: a5a91656690d
+-- generated: c1a1844f3103
 NS.RegisterNamedMob(3270, {
     name = "Elder Mystic Razorsnout",
     subtitle = "Quilboar · Razormane tribe",
@@ -2873,7 +2831,6 @@ NS.RegisterNamedMob(3270, {
     summary = [=[
         Elder Mystic Razorsnout is a rare quilboar found in the eastern Razormane camp at Thorn Hill in Northern Barrens. She is on a 1.5-2.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75068,
@@ -2954,7 +2911,7 @@ NS.RegisterNamedMob(34829, {
 -- === END: 34829 ===
 
 -- === ENTRY: 5830 ===
--- generated: 417576732fd4
+-- generated: 8c3a1f8c8a15
 NS.RegisterNamedMob(5830, {
     name = "Sister Rathtalon",
     subtitle = "Harpy · Witchwing",
@@ -2969,7 +2926,6 @@ NS.RegisterNamedMob(5830, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Rathtalon is a rare harpy found at the Dry Hills in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6728,
@@ -3004,7 +2960,7 @@ NS.RegisterNamedMob(5830, {
 -- === END: 5830 ===
 
 -- === ENTRY: 3268 ===
--- generated: 5eda10db0816
+-- generated: 37961ae5f35a
 NS.RegisterNamedMob(3268, {
     name = "Razormane Thornweaver",
     subtitle = "Quilboar · Razormane tribe",
@@ -3021,7 +2977,6 @@ NS.RegisterNamedMob(3268, {
     summary = [=[
         Razormane Thornweavers are quilboar of the Razormane tribe located at Thorn Hill in the Northern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6950,
@@ -3049,7 +3004,7 @@ NS.RegisterNamedMob(3268, {
 -- === END: 3268 ===
 
 -- === ENTRY: 62131 ===
--- generated: 5736a7524014
+-- generated: 5f92918dfd3c
 NS.RegisterNamedMob(62131, {
     name = "Plainsland Cheetah",
     subtitle = "Cheetah",
@@ -3065,7 +3020,6 @@ NS.RegisterNamedMob(62131, {
     summary = [=[
         Plainsland Cheetahs are cheetahs found across Northern Barrens and in north-west Southern Barrens. They spawn underneath trees, and Cheetah Cub have a chance to appear alongside them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75008,
@@ -3102,7 +3056,7 @@ NS.RegisterNamedMob(44168, {
 -- === END: 44168 ===
 
 -- === ENTRY: 3382 ===
--- generated: a58ff19a08f1
+-- generated: d817f2b6d9d1
 NS.RegisterNamedMob(3382, {
     name = "Southsea Cannoneer",
     subtitle = "Southsea Freebooters",
@@ -3119,7 +3073,6 @@ NS.RegisterNamedMob(3382, {
 
         Following the Cataclysm, one is found imprisoned at the Merchant Coast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -3165,7 +3118,7 @@ NS.RegisterNamedMob(3241, {
 -- === END: 3241 ===
 
 -- === ENTRY: 5841 ===
--- generated: 2555d08d8923
+-- generated: a8faef6037af
 NS.RegisterNamedMob(5841, {
     name = "Rocklance",
     subtitle = "Centaur · Kolkar clan",
@@ -3184,7 +3137,6 @@ NS.RegisterNamedMob(5841, {
 
         He has two other centaur that defend him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -3214,7 +3166,7 @@ NS.RegisterNamedMob(5841, {
 -- === END: 5841 ===
 
 -- === ENTRY: 3416 ===
--- generated: c32932f44b71
+-- generated: a57bc37c07ee
 NS.RegisterNamedMob(3416, {
     name = "Savannah Matriarch",
     subtitle = "Lion",
@@ -3233,7 +3185,6 @@ NS.RegisterNamedMob(3416, {
 
         Several deceased Savannah Matriarchs can be seen in Razorfen Kraul. Some of them are lying in blood pools.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6598,
@@ -3247,7 +3198,7 @@ NS.RegisterNamedMob(3416, {
 -- === END: 3416 ===
 
 -- === ENTRY: 3295 ===
--- generated: 5dc3df548e6f
+-- generated: 2e520667e313
 NS.RegisterNamedMob(3295, {
     name = "Sludge Anomaly",
     subtitle = "Sludge beast",
@@ -3265,7 +3216,6 @@ NS.RegisterNamedMob(3295, {
 
         Unlike most rare mobs, the Sludge Beast is known to drop 2-3 random green items per kill.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7279,
@@ -3337,7 +3287,7 @@ NS.RegisterNamedMob(3438, {
 -- === END: 3438 ===
 
 -- === ENTRY: 3471 ===
--- generated: 0f9b3cfa7574
+-- generated: 5818202d679d
 NS.RegisterNamedMob(3471, {
     name = "Tinkerer Sniggles",
     subtitle = "Goblin · Venture Company",
@@ -3357,7 +3307,6 @@ NS.RegisterNamedMob(3471, {
 
         During the Burning Legion's invasion, Sniggles was injured but rescued by the adventurers. He then provided a shredder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82619,
@@ -3482,7 +3431,7 @@ NS.RegisterNamedMob(7287, {
 -- === END: 7287 ===
 
 -- === ENTRY: 3415 ===
--- generated: 5c8dce9cd477
+-- generated: 2597e28ec84d
 NS.RegisterNamedMob(3415, {
     name = "Savannah Huntress",
     subtitle = "Lion",
@@ -3499,7 +3448,6 @@ NS.RegisterNamedMob(3415, {
     summary = [=[
         Savannah Huntresses are lionesses found in the Northern Barrens. They were present during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44531,
@@ -3531,7 +3479,7 @@ NS.RegisterNamedMob(3415, {
 -- === END: 3415 ===
 
 -- === ENTRY: 3383 ===
--- generated: cbd04bfb3fa0
+-- generated: edbbd57b2f33
 NS.RegisterNamedMob(3383, {
     name = "Southsea Cutthroat",
     subtitle = "Southsea Freebooters",
@@ -3546,7 +3494,6 @@ NS.RegisterNamedMob(3383, {
     summary = [=[
         Southsea Cutthroats are humans, jungle trolls, and Dark Iron dwarves found on Fray Island in the Northern Barrens. Two are imprisoned at the Merchant Coast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -3676,7 +3623,7 @@ NS.RegisterNamedMob(3285, {
 -- === END: 3285 ===
 
 -- === ENTRY: 3282 ===
--- generated: 70c4357fda08
+-- generated: 6cb0a7d91071
 NS.RegisterNamedMob(3282, {
     name = "Venture Co. Mercenary",
     subtitle = "Venture Company",
@@ -3692,7 +3639,6 @@ NS.RegisterNamedMob(3282, {
     summary = [=[
         Venture Co. Mercenaries are members of the Venture Company found at the Sludge Fen in the Northern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -3714,7 +3660,7 @@ NS.RegisterNamedMob(3282, {
 -- === END: 3282 ===
 
 -- === ENTRY: sunscale_lashtail ===
--- generated: 1adcefc6b31c
+-- generated: 5b511e7f7fb7
 NS.RegisterNamedMob("sunscale_lashtail", {
     name = "Sunscale Lashtail",
     subtitle = "Raptor",
@@ -3734,7 +3680,6 @@ NS.RegisterNamedMob("sunscale_lashtail", {
 
         They were also seen during the Legion Invasions of the Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33126,
@@ -3783,7 +3728,7 @@ NS.RegisterNamedMob(7067, {
 -- === END: 7067 ===
 
 -- === ENTRY: 5842 ===
--- generated: 772427ae25e6
+-- generated: 2876c043a93f
 NS.RegisterNamedMob(5842, {
     name = "Takk the Leaper",
     subtitle = "Raptor",
@@ -3799,7 +3744,6 @@ NS.RegisterNamedMob(5842, {
     summary = [=[
         Takk the Leaper is an elite rare raptor found roaming the ridge southeast of the Sludge Fen in the Barrens. The raptor is on a 4-6 hour respawn timer and was once popular for its supersonic chase speed. Takk's speed was eventually reduced, however, a new incentive for players to hunt for Takk was given in the form of a unique companion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -3817,7 +3761,7 @@ NS.RegisterNamedMob(5842, {
 -- === END: 5842 ===
 
 -- === ENTRY: 5831 ===
--- generated: 3eb9574f71c9
+-- generated: 9e9f2a9056ab
 NS.RegisterNamedMob(5831, {
     name = "Swiftmane",
     subtitle = "Zhevra",
@@ -3837,7 +3781,6 @@ NS.RegisterNamedMob(5831, {
 
         It's rumored that the reason Swiftmane runs around Northern Barrens like a rabid chicken is because of something horrible the zhevra witnessed Zonya the Sadist doing to the other animals in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -3924,7 +3867,7 @@ NS.RegisterNamedMob(3652, {
 -- === END: 3652 ===
 
 -- === ENTRY: 3255 ===
--- generated: aee917e07311
+-- generated: 5ddcf7ee562e
 NS.RegisterNamedMob(3255, {
     name = "Sunscale Screecher",
     subtitle = "Raptor",
@@ -3941,7 +3884,6 @@ NS.RegisterNamedMob(3255, {
     summary = [=[
         Sunscale Screechers are raptors native to the Northern Barrens. When at low health, it screeches for help, attracting others of its kind to assist in bringing down its attacker. Gazrog was interested in their heads.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82608,
@@ -3976,7 +3918,7 @@ NS.RegisterNamedMob(3255, {
 -- === END: 3255 ===
 
 -- === ENTRY: 44164 ===
--- generated: e0cdbb1eeab2
+-- generated: 5e28c3066ee0
 NS.RegisterNamedMob(44164, {
     name = "Sunscale Ravager",
     subtitle = "Raptor",
@@ -3990,7 +3932,6 @@ NS.RegisterNamedMob(44164, {
         { "Status", "Killable" },
     },
     summary = [=[Sunscale Ravagers are raptors found in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82608,
@@ -4037,7 +3978,7 @@ NS.RegisterNamedMob(3256, {
 -- === END: 3256 ===
 
 -- === ENTRY: 3284 ===
--- generated: 935058e2d46b
+-- generated: 76b400196abb
 NS.RegisterNamedMob(3284, {
     name = "Venture Co. Drudger",
     subtitle = "Venture Company",
@@ -4053,7 +3994,6 @@ NS.RegisterNamedMob(3284, {
     summary = [=[
         Venture Co. Drudgers are members of the Venture Co. found in the area southwest of the Sludge Fen in the Northern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82617,
@@ -4071,7 +4011,7 @@ NS.RegisterNamedMob(3284, {
 -- === END: 3284 ===
 
 -- === ENTRY: 3395 ===
--- generated: f6396f8871bc
+-- generated: 7533f6ed7b6d
 NS.RegisterNamedMob(3395, {
     name = "Verog the Dervish",
     subtitle = "Centaur · Kolkar clan",
@@ -4090,7 +4030,6 @@ NS.RegisterNamedMob(3395, {
 
         Shoe wants Verog's head.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -4108,7 +4047,7 @@ NS.RegisterNamedMob(3395, {
 -- === END: 3395 ===
 
 -- === ENTRY: 3283 ===
--- generated: 8f64b47e5980
+-- generated: 23723108f33b
 NS.RegisterNamedMob(3283, {
     name = "Venture Co. Enforcer",
     subtitle = "Venture Company",
@@ -4121,7 +4060,6 @@ NS.RegisterNamedMob(3283, {
         { "Status", "Killabe" },
     },
     summary = [=[Venture Co. Enforcers can be found in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9128,
@@ -4147,7 +4085,7 @@ NS.RegisterNamedMob(3283, {
 -- === END: 3283 ===
 
 -- === ENTRY: 3286 ===
--- generated: e0da8da02682
+-- generated: dda1dd60b188
 NS.RegisterNamedMob(3286, {
     name = "Venture Co. Overseer",
     subtitle = "Venture Company",
@@ -4160,7 +4098,6 @@ NS.RegisterNamedMob(3286, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Overseers can be found in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6531,
@@ -4211,7 +4148,7 @@ NS.RegisterNamedMob(34804, {
 -- === END: 34804 ===
 
 -- === ENTRY: 34544 ===
--- generated: e4f86738072f
+-- generated: 89081ca772ec
 NS.RegisterNamedMob(34544, {
     name = "Tortusk",
     subtitle = "Quilboar · Razormane tribe",
@@ -4230,7 +4167,6 @@ NS.RegisterNamedMob(34544, {
 
         Following the Cataclysm, many members of the Razormane tribe were separated from their leadership in the Southern Barrens. In the wake of the chaos, Tortusk rallied the quilboar refugees under his leadership, turning them into little more than brigands. He directed them from Thorn Hill and ordered attacks on nearby Horde settlements, such as Grol'dom Farm. Togrik later ordered Horde adventurers to kill Tortusk and, in the aftermath, wondered if without his influence they could start a dialogue with the survivors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82610,
@@ -4281,7 +4217,7 @@ NS.RegisterNamedMob(7308, {
 -- === END: 7308 ===
 
 -- === ENTRY: 3278 ===
--- generated: 06846e058be4
+-- generated: 9ec7cdd55349
 NS.RegisterNamedMob(3278, {
     name = "Witchwing Slayer",
     subtitle = "Harpy · Witchwing",
@@ -4296,7 +4232,6 @@ NS.RegisterNamedMob(3278, {
         { "Status", "Killable" },
     },
     summary = [=[Witchwing Slayers are harpies found in the Dry Hills in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -4367,7 +4302,7 @@ NS.RegisterNamedMob(3242, {
 -- === END: 3242 ===
 
 -- === ENTRY: 3280 ===
--- generated: 7b6b8813d4bd
+-- generated: b2f2dbc0a817
 NS.RegisterNamedMob(3280, {
     name = "Witchwing Windcaller",
     subtitle = "Harpy · Witchwing",
@@ -4382,7 +4317,6 @@ NS.RegisterNamedMob(3280, {
         { "Status", "Killable" },
     },
     summary = [=[Witchwing Windcallers are harpies found in the Dry Hills in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6728,
@@ -4421,7 +4355,7 @@ NS.RegisterNamedMob(3280, {
 -- === END: 3280 ===
 
 -- === ENTRY: 3277 ===
--- generated: 9ea2c0e2f267
+-- generated: 2d5b4b34da1d
 NS.RegisterNamedMob(3277, {
     name = "Witchwing Roguefeather",
     subtitle = "Harpy · Witchwing",
@@ -4436,7 +4370,6 @@ NS.RegisterNamedMob(3277, {
         { "Status", "Killable" },
     },
     summary = [=[Witchwing Roguefeathers are harpies found in the Dry Hills in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6595,
@@ -4494,7 +4427,7 @@ NS.RegisterNamedMob(71187, {
 -- === END: 71187 ===
 
 -- === ENTRY: 34846 ===
--- generated: 01cd1e31a8a2
+-- generated: e1d9485cb893
 NS.RegisterNamedMob(34846, {
     name = "Wyneth",
     subtitle = "Centaur",
@@ -4509,7 +4442,6 @@ NS.RegisterNamedMob(34846, {
     summary = [=[
         Wyneth is a centaur found near the Stagnant Oasis in the Barrens, who needs to be killed in Verog the Dervish (quest) to lure out her mate Verog.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -4530,7 +4462,7 @@ NS.RegisterNamedMob(34846, {
 -- === END: 34846 ===
 
 -- === ENTRY: 3279 ===
--- generated: 3da4c4ddecaf
+-- generated: a56c8c0887d6
 NS.RegisterNamedMob(3279, {
     name = "Witchwing Ambusher",
     subtitle = "Harpy · Witchwing",
@@ -4544,7 +4476,6 @@ NS.RegisterNamedMob(3279, {
         { "Location", "Dry Hills, Northern Barrens" },
     },
     summary = [=[Witchwing Ambushers can be found the Dry Hills of the Northern Barrens. They roam around sneaking.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6595,
@@ -4573,7 +4504,7 @@ NS.RegisterNamedMob(3279, {
 -- === END: 3279 ===
 
 -- === ENTRY: 5836 ===
--- generated: 17e02ca17bb7
+-- generated: 624e7743b5b5
 NS.RegisterNamedMob(5836, {
     name = "Engineer Whirleygig",
     subtitle = "Goblin · Venture Company",
@@ -4589,7 +4520,6 @@ NS.RegisterNamedMob(5836, {
     summary = [=[
         Engineer Whirleygig is a rare Venture Company goblin found in the control room in the Sludge Fen in the Northern Barrens. He is on a 2-3 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7979,
@@ -4616,7 +4546,7 @@ NS.RegisterNamedMob(5836, {
 -- === END: 5836 ===
 
 -- === ENTRY: zealous_neophyte ===
--- generated: 6988e9df88a4
+-- generated: 8d7e697e5423
 NS.RegisterNamedMob("zealous_neophyte", {
     name = "Zealous Neophyte",
     subtitle = "Human · Cult of the Damned",
@@ -4635,7 +4565,6 @@ NS.RegisterNamedMob("zealous_neophyte", {
 
         The ones at Mord'rethar: The Death Gate become friendly when the Collaborator's Robes are worn during Secrets in Shadows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323720,
@@ -4705,7 +4634,7 @@ NS.RegisterNamedMob(3426, {
 -- === END: 3426 ===
 
 -- === ENTRY: 3276 ===
--- generated: d9fd609b8d28
+-- generated: 4a85225d521b
 NS.RegisterNamedMob(3276, {
     name = "Witchwing Harpy",
     subtitle = "Harpy · Witchwing",
@@ -4720,7 +4649,6 @@ NS.RegisterNamedMob(3276, {
         { "Status", "Killable" },
     },
     summary = [=[Witchwing Harpies are harpies found in the Dry Hills in the Northern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7098,

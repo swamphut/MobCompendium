@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 196897 ===
--- generated: 517d634586c7
+-- generated: 2a0a1d09af24
 NS.RegisterNamedMob(196897, {
     name = "Old Arbhog",
     subtitle = "Musken",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(196897, {
     summary = [=[
         Old Arbhog is a large musken roaming just southwest of the Nokhud encampment in Maruukai in the Ohn'ahran Plains. It was once the mightiest musken on the plains, and adventurers collect its horns to serve as Windsage Dawa's proposal gift to Hunter Narman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -43,7 +42,7 @@ NS.RegisterNamedMob(196897, {
 -- === END: 196897 ===
 
 -- === ENTRY: 190047 ===
--- generated: 10851fbbe386
+-- generated: 3776e3e59806
 NS.RegisterNamedMob(190047, {
     name = "Tombcaller Arban",
     subtitle = "Centaur · Clan Ukhel",
@@ -60,7 +59,6 @@ NS.RegisterNamedMob(190047, {
     summary = [=[
         Tombcaller Arban is a centaur of Clan Ukhel located inside the main kurgan in the southwestern part of the Eternal Kurgans in the Ohn'ahran Plains. He walks between the mound's different chambers, repeatedly casting "Bind Spirit" to summon Bound Spirits. He removed Sarantuya and Batubar, the weapons of Teera and Maruuk, from their resting places in order to raise their spirits (a plot later continued by Gravelord Monkh in the Nokhud Offensive), and Initiate Zorig wants him dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393265,
@@ -93,7 +91,7 @@ NS.RegisterNamedMob(190047, {
 -- === END: 190047 ===
 
 -- === ENTRY: 195906 ===
--- generated: 34fc8cca2438
+-- generated: f5cc8f915cdc
 NS.RegisterNamedMob(195906, {
     name = "Amberpelt Hunter",
     subtitle = "Rockfang",
@@ -109,7 +107,6 @@ NS.RegisterNamedMob(195906, {
     summary = [=[
         Amberpelt Hunters are rockfangs located east and south of Cloverwood Hollow in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -125,7 +122,7 @@ NS.RegisterNamedMob(195906, {
 -- === END: 195906 ===
 
 -- === ENTRY: 189780 ===
--- generated: 31c92e484e69
+-- generated: 566b2e443267
 NS.RegisterNamedMob(189780, {
     name = "Aggressive Hornstrider",
     subtitle = "Hornstrider",
@@ -139,7 +136,6 @@ NS.RegisterNamedMob(189780, {
         { "Status", "Killable" },
     },
     summary = [=[Aggressive Hornstriders are hornstriders located in the Shikaar Highlands in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375094,
@@ -157,7 +153,7 @@ NS.RegisterNamedMob(189780, {
 -- === END: 189780 ===
 
 -- === ENTRY: 193348 ===
--- generated: e524a55eb81a
+-- generated: dc421b42b3db
 NS.RegisterNamedMob(193348, {
     name = "Ancient Plainstomper",
     subtitle = "Rhino",
@@ -173,7 +169,6 @@ NS.RegisterNamedMob(193348, {
     summary = [=[
         Ancient Plainstompers are rhinos located in the Ohn'ahran Plains. They are often followed by Horned Plainstompers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375445,
@@ -197,7 +192,7 @@ NS.RegisterNamedMob(193348, {
 -- === END: 193348 ===
 
 -- === ENTRY: 192238 ===
--- generated: 72553c70c5b4
+-- generated: dd7d37c4de68
 NS.RegisterNamedMob(192238, {
     name = "Agitated Essence",
     subtitle = "Lightning elemental",
@@ -211,7 +206,6 @@ NS.RegisterNamedMob(192238, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Essence are lightning elementals found in Windsong Rise in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387021,
@@ -229,7 +223,7 @@ NS.RegisterNamedMob(192238, {
 -- === END: 192238 ===
 
 -- === ENTRY: 195674 ===
--- generated: 1305a5f33c95
+-- generated: d4aaef09108c
 NS.RegisterNamedMob(195674, {
     name = "Agitated Initiate",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -244,7 +238,6 @@ NS.RegisterNamedMob(195674, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Initiates are centaur located in Windsong Rise in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369050,
@@ -272,7 +265,7 @@ NS.RegisterNamedMob(195674, {
 -- === END: 195674 ===
 
 -- === ENTRY: 192237 ===
--- generated: bdadc926e73f
+-- generated: bcef67a2d62b
 NS.RegisterNamedMob(192237, {
     name = "Alerted Goliath",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -288,7 +281,6 @@ NS.RegisterNamedMob(192237, {
         { "Status", "Killable" },
     },
     summary = [=[Alerted Goliaths are centaur located in Windsong Rise in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -321,7 +313,7 @@ NS.RegisterNamedMob(192237, {
 -- === END: 192237 ===
 
 -- === ENTRY: 192236 ===
--- generated: 71be5111ca72
+-- generated: d26d7130b740
 NS.RegisterNamedMob(192236, {
     name = "Alerted Stormsmith",
     subtitle = "Primalists",
@@ -334,7 +326,6 @@ NS.RegisterNamedMob(192236, {
         { "Status", "Killable" },
     },
     summary = [=[Alerted Stormsmiths are tauren and jungle trolls located in Windsong Rise in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386722,
@@ -362,7 +353,7 @@ NS.RegisterNamedMob(192236, {
 -- === END: 192236 ===
 
 -- === ENTRY: 197078 ===
--- generated: 3a0f2bb8f8b2
+-- generated: 9c3dd3ac36e6
 NS.RegisterNamedMob(197078, {
     name = "Agitated Slyvern",
     subtitle = "Slyvern",
@@ -376,7 +367,6 @@ NS.RegisterNamedMob(197078, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Slyverns are slyverns that spawn at around on the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375988,
@@ -390,7 +380,7 @@ NS.RegisterNamedMob(197078, {
 -- === END: 197078 ===
 
 -- === ENTRY: 204549 ===
--- generated: 0da8ffc4caec
+-- generated: 10302d6ff85a
 NS.RegisterNamedMob(204549, {
     name = "Aggravated Silt",
     subtitle = "Algan",
@@ -406,7 +396,6 @@ NS.RegisterNamedMob(204549, {
     summary = [=[
         Aggravated Silts are algan that are spawned at around on the Ohn'ahran Plains during Azerothian Archives excavation quests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372495,
@@ -420,7 +409,7 @@ NS.RegisterNamedMob(204549, {
 -- === END: 204549 ===
 
 -- === ENTRY: 196322 ===
--- generated: 03556621c62c
+-- generated: 9d931e85d1f4
 NS.RegisterNamedMob(196322, {
     name = "Agitated Bull",
     subtitle = "Mammoth",
@@ -436,7 +425,6 @@ NS.RegisterNamedMob(196322, {
     summary = [=[
         Agitated Bulls are mammoths that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -457,7 +445,7 @@ NS.RegisterNamedMob(196322, {
 -- === END: 196322 ===
 
 -- === ENTRY: 187455 ===
--- generated: bd0ba654f0a3
+-- generated: 02275c0c52e7
 NS.RegisterNamedMob(187455, {
     name = "Amberfur Prowler",
     subtitle = "Slyvern",
@@ -471,7 +459,6 @@ NS.RegisterNamedMob(187455, {
         { "Status", "Killable" },
     },
     summary = [=[Amberfur Prowlers are slyverns found at the Sundapple Copse on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377421,
@@ -512,7 +499,7 @@ NS.RegisterNamedMob(196184, {
 -- === END: 196184 ===
 
 -- === ENTRY: 193231 ===
--- generated: 9faad8fcec41
+-- generated: 95ac6b422b0b
 NS.RegisterNamedMob(193231, {
     name = "Ancient Tundrafur",
     subtitle = "Mammoth",
@@ -528,7 +515,6 @@ NS.RegisterNamedMob(193231, {
     summary = [=[
         The Ancient Tundrafur is a ghostly mammoth summoned by Blightpaw the Depraved at on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -549,7 +535,7 @@ NS.RegisterNamedMob(193231, {
 -- === END: 193231 ===
 
 -- === ENTRY: 191355 ===
--- generated: 4cb0e0b56a93
+-- generated: 232252cde7f3
 NS.RegisterNamedMob(191355, {
     name = "Angry Wind Eagle",
     subtitle = "Ohuna",
@@ -563,7 +549,6 @@ NS.RegisterNamedMob(191355, {
         { "Status", "Killable" },
     },
     summary = [=[Angry Wind Eagles are ohuna that spawn at around on the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -649,7 +634,7 @@ NS.RegisterNamedMob(193701, {
 -- === END: 193701 ===
 
 -- === ENTRY: 192961 ===
--- generated: c218159536b0
+-- generated: 7be268defd88
 NS.RegisterNamedMob(192961, {
     name = "Ayanga",
     subtitle = "Thunder lizard",
@@ -663,7 +648,6 @@ NS.RegisterNamedMob(192961, {
         { "Status", "Killable" },
     },
     summary = [=[Ayanga is a thunder lizard located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384296,
@@ -703,7 +687,7 @@ NS.RegisterNamedMob(187536, {
 -- === END: 187536 ===
 
 -- === ENTRY: 186940 ===
--- generated: 9c6af7d6ff1d
+-- generated: bbed8278d847
 NS.RegisterNamedMob(186940, {
     name = "Guard Bahir",
     subtitle = "Centaur · Clan Nokhud",
@@ -723,7 +707,6 @@ NS.RegisterNamedMob(186940, {
 
         When the Nokhud reveal their alliance with the Primalists and betray the other clans, Balakar Khan leaves Bahir in charge to cover his escape from the city, and she moves to Maruukai's western entrance. Tomul sends the adventurers to kill her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389949,
@@ -749,7 +732,7 @@ NS.RegisterNamedMob(186940, {
 -- === END: 186940 ===
 
 -- === ENTRY: 192951 ===
--- generated: 9b5b0eead245
+-- generated: 1b664bb8389f
 NS.RegisterNamedMob(192951, {
     name = "Bankai",
     subtitle = "Bakar",
@@ -763,7 +746,6 @@ NS.RegisterNamedMob(192951, {
         { "Status", "Killable" },
     },
     summary = [=[Bankai is a bakar located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -800,7 +782,7 @@ NS.RegisterNamedMob(187818, {
 -- === END: 187818 ===
 
 -- === ENTRY: 195984 ===
--- generated: 87dab85c52ec
+-- generated: c2f1f9913208
 NS.RegisterNamedMob(195984, {
     name = "Auburntusk Bull",
     subtitle = "Mammoth",
@@ -816,7 +798,6 @@ NS.RegisterNamedMob(195984, {
     summary = [=[
         Auburntusk Bulls are mammoths located west of Maruukai in the Ohn'ahran Plains. Some are followed by Auburntusk Adolescents.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394833,
@@ -843,7 +824,7 @@ NS.RegisterNamedMob(195984, {
 -- === END: 195984 ===
 
 -- === ENTRY: 194815 ===
--- generated: 934139d156ca
+-- generated: 6e732ae7f776
 NS.RegisterNamedMob(194815, {
     name = "Auburntusk Adolescent",
     subtitle = "Mammoth",
@@ -859,7 +840,6 @@ NS.RegisterNamedMob(194815, {
     summary = [=[
         Auburntusk Adolescents are mammoths located in the Ohn'ahran Plains. Some can be seen following Auburntusk Bulls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -877,7 +857,7 @@ NS.RegisterNamedMob(194815, {
 -- === END: 194815 ===
 
 -- === ENTRY: 188098 ===
--- generated: 49b3bd96745b
+-- generated: 17e6efba2d81
 NS.RegisterNamedMob(188098, {
     name = "Auburntusk Mammoth",
     subtitle = "Mammoth",
@@ -893,7 +873,6 @@ NS.RegisterNamedMob(188098, {
     summary = [=[
         Auburntusk Mammoth are mammoths located in the Ohn'ahran Plains. Some are followed by Auburntusk Adolescents.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -918,7 +897,7 @@ NS.RegisterNamedMob(188098, {
 -- === END: 188098 ===
 
 -- === ENTRY: 192045 ===
--- generated: c038409faa16
+-- generated: d24c9c51475a
 NS.RegisterNamedMob(192045, {
     name = "Windseeker Avash",
     subtitle = "Centaur · Clan Nokhud",
@@ -933,7 +912,6 @@ NS.RegisterNamedMob(192045, {
         { "Status", "Killable" },
     },
     summary = [=[Windseeker Avash is a centaur located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389947,
@@ -978,7 +956,7 @@ NS.RegisterNamedMob(192045, {
 -- === END: 192045 ===
 
 -- === ENTRY: 187612 ===
--- generated: d3cd648aca21
+-- generated: 133279e7259a
 NS.RegisterNamedMob(187612, {
     name = "Balak the Breaker",
     subtitle = "Centaur · Clan Nokhud",
@@ -995,7 +973,6 @@ NS.RegisterNamedMob(187612, {
     summary = [=[
         Balak the Breaker is a centaur that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -1019,7 +996,7 @@ NS.RegisterNamedMob(187612, {
 -- === END: 187612 ===
 
 -- === ENTRY: 187872 ===
--- generated: 2c3499fc51e7
+-- generated: c34f52eafdbf
 NS.RegisterNamedMob(187872, {
     name = "Ashen Groveripper",
     subtitle = "Scythid",
@@ -1033,7 +1010,6 @@ NS.RegisterNamedMob(187872, {
         { "Status", "Killable" },
     },
     summary = [=[Ashen Groverippers are scythid found at the Lilac Ramble on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375919,
@@ -1074,7 +1050,7 @@ NS.RegisterNamedMob(187984, {
 -- === END: 187984 ===
 
 -- === ENTRY: 197883 ===
--- generated: 657181ef4e54
+-- generated: 846d6fff2df4
 NS.RegisterNamedMob(197883, {
     name = "Baby Thresher",
     subtitle = "Thresher shark",
@@ -1090,7 +1066,6 @@ NS.RegisterNamedMob(197883, {
     summary = [=[
         Baby Threshers are thresher sharks found at the Roaring Dragonsprings on the Ohn'ahran Plains during Fishing Frenzy! (Ohn'ahran Plains).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377971,
@@ -1128,7 +1103,7 @@ NS.RegisterNamedMob(183524, {
 -- === END: 183524 ===
 
 -- === ENTRY: 105895 ===
--- generated: 4826565bebc7
+-- generated: 95ce8d741050
 NS.RegisterNamedMob(105895, {
     name = "Broll Bearmantle",
     subtitle = "Night elf · Cenarion Circle, Alliance, Varian Wrynn",
@@ -1147,7 +1122,6 @@ NS.RegisterNamedMob(105895, {
 
         He is one of few night elves to have a pair of antlers, a sign of his great abilities as a druid. Unlike others, whose antlers grew in response to their growing power, Broll was born with them. Malfurion personally respects Broll as an equal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218605,
@@ -1380,7 +1354,7 @@ NS.RegisterNamedMob(105895, {
 -- === END: 105895 ===
 
 -- === ENTRY: 193168 ===
--- generated: 4a3fc0925f23
+-- generated: 0fca890ad951
 NS.RegisterNamedMob(193168, {
     name = "Biryuk",
     subtitle = "Bakar",
@@ -1396,7 +1370,6 @@ NS.RegisterNamedMob(193168, {
     summary = [=[
         Biryuk is a bakar rare mob occasionally found sleeping in the outside of Toghusuq Village in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395284,
@@ -1420,7 +1393,7 @@ NS.RegisterNamedMob(193168, {
 -- === END: 193168 ===
 
 -- === ENTRY: 185883 ===
--- generated: a9a69fdc74a2
+-- generated: 3b48c87fb3e3
 NS.RegisterNamedMob(185883, {
     name = "Blazing Proto-Dragon",
     subtitle = "Proto-dragon · Primalists",
@@ -1437,7 +1410,6 @@ NS.RegisterNamedMob(185883, {
     summary = [=[
         The Blazing Proto-Dragon is a fire-infused Primalist proto-dragon located in a scorched clearing in the northeastern part of the Ohn'ahran Plains. It was brought to the ground by a Shikaar raiding party, and adventurers need to help them kill it in order to prove themselves to the clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395184,
@@ -1475,7 +1447,7 @@ NS.RegisterNamedMob(185883, {
 -- === END: 185883 ===
 
 -- === ENTRY: 190907 ===
--- generated: cdc0bd3f1466
+-- generated: 9c8b34b3b12a
 NS.RegisterNamedMob(190907, {
     name = "Blitztusk",
     subtitle = "Mammoth",
@@ -1489,7 +1461,6 @@ NS.RegisterNamedMob(190907, {
         { "Status", "Killable" },
     },
     summary = [=[Blitztusk is a mammoth located in the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390778,
@@ -1534,7 +1505,7 @@ NS.RegisterNamedMob(190907, {
 -- === END: 190907 ===
 
 -- === ENTRY: 191535 ===
--- generated: 0c3640274fee
+-- generated: d755d53b0f04
 NS.RegisterNamedMob(191535, {
     name = "Blackpaw Bear",
     subtitle = "Bear",
@@ -1548,7 +1519,6 @@ NS.RegisterNamedMob(191535, {
         { "Status", "Killable" },
     },
     summary = [=[Blackpaw Bears are bears located in the Shikaar Highlands in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -1562,7 +1532,7 @@ NS.RegisterNamedMob(191535, {
 -- === END: 191535 ===
 
 -- === ENTRY: blazing_overseer ===
--- generated: bc8819c6265b
+-- generated: fe030093b489
 NS.RegisterNamedMob("blazing_overseer", {
     name = "Blazing Overseer",
     subtitle = "Night elf · Druids of the Flame",
@@ -1579,7 +1549,6 @@ NS.RegisterNamedMob("blazing_overseer", {
     summary = [=[
         Blazing Overseers are night elves located at Lunedane in the Ohn'ahran Plains. They are accompanied by a pair of Kindled Screechers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -1643,7 +1612,7 @@ NS.RegisterNamedMob(192657, {
 -- === END: 192657 ===
 
 -- === ENTRY: 193128 ===
--- generated: 353ad2e3db64
+-- generated: 0b807dce4c0c
 NS.RegisterNamedMob(193128, {
     name = "Blightpaw the Depraved",
     subtitle = "Gnoll",
@@ -1659,7 +1628,6 @@ NS.RegisterNamedMob(193128, {
     summary = [=[
         Blightpaw the Depraved is a gnoll located in the Cascades Canyon in the Ohn'ahran Plains. He is seen performing a ritual with decay magic. The encounter is started by speaking with Archaeologist Koranir, upon which he summons an Ancient Tundrafur.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383143,
@@ -1750,7 +1718,7 @@ NS.RegisterNamedMob(193159, {
 -- === END: 193159 ===
 
 -- === ENTRY: 195960 ===
--- generated: 8ba07336d4ca
+-- generated: 485539c452f0
 NS.RegisterNamedMob(195960, {
     name = "Beguiled Aquamancer",
     subtitle = "Gorloc",
@@ -1764,7 +1732,6 @@ NS.RegisterNamedMob(195960, {
         { "Status", "Killable" },
     },
     summary = [=[Beguiled Aquamancers are gorlocs found at Szar Skeleth on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383236,
@@ -1829,7 +1796,7 @@ NS.RegisterNamedMob(196776, {
 -- === END: 196776 ===
 
 -- === ENTRY: 191532 ===
--- generated: f56c00bee738
+-- generated: 2c664853b53e
 NS.RegisterNamedMob(191532, {
     name = "Black-Footed Gull",
     subtitle = "Seagull",
@@ -1843,7 +1810,6 @@ NS.RegisterNamedMob(191532, {
         { "Status", "Killable" },
     },
     summary = [=[Black-Footed Gulls are seagulls found at the Roaring Dragonsprings on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -1857,7 +1823,7 @@ NS.RegisterNamedMob(191532, {
 -- === END: 191532 ===
 
 -- === ENTRY: 190756 ===
--- generated: 0a222b2a7d5d
+-- generated: 07e98150c26e
 NS.RegisterNamedMob(190756, {
     name = "Blade of the Tempest",
     subtitle = "Air revenant",
@@ -1873,7 +1839,6 @@ NS.RegisterNamedMob(190756, {
     summary = [=[
         The Blade of the Tempest is an air revenant that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396315,
@@ -1924,7 +1889,7 @@ NS.RegisterNamedMob(194349, {
 -- === END: 194349 ===
 
 -- === ENTRY: 195753 ===
--- generated: 91e8f917455f
+-- generated: 227b6692598c
 NS.RegisterNamedMob(195753, {
     name = "Bloodcrazed Warhound",
     subtitle = "Bakar · Clan Nokhud",
@@ -1941,7 +1906,6 @@ NS.RegisterNamedMob(195753, {
     summary = [=[
         Bloodcrazed Warhounds are bakar located at the Nokhud Approach in the Ohn'ahran Plains. Some follow Nokhud Harriers around.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -1959,7 +1923,7 @@ NS.RegisterNamedMob(195753, {
 -- === END: 195753 ===
 
 -- === ENTRY: 191450 ===
--- generated: c84d5691daa3
+-- generated: 335cc153aba1
 NS.RegisterNamedMob(191450, {
     name = "Boolk",
     subtitle = "Vulture",
@@ -1975,7 +1939,6 @@ NS.RegisterNamedMob(191450, {
     summary = [=[
         Boolk is a vulture that spawns just south of the Rockfang Ravine on the Ohn'ahran Plains during Grand Hunts. Upon landing, it kills the Lost Lamb, after which it can be attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391308,
@@ -2015,7 +1978,7 @@ NS.RegisterNamedMob(189397, {
 -- === END: 189397 ===
 
 -- === ENTRY: broadhoof_bull ===
--- generated: 5a2848a34a4e
+-- generated: 604a9ad3cc8b
 NS.RegisterNamedMob("broadhoof_bull", {
     name = "Broadhoof Bull",
     subtitle = "Bruffalon",
@@ -2029,7 +1992,6 @@ NS.RegisterNamedMob("broadhoof_bull", {
         { "Status", "Killable" },
     },
     summary = [=[Broadhoof Bulls are bruffalon located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392257,
@@ -2074,7 +2036,7 @@ NS.RegisterNamedMob(191604, {
 -- === END: 191604 ===
 
 -- === ENTRY: burning_flamespeaker ===
--- generated: 1fce1ba72f93
+-- generated: 2fdd99312fb5
 NS.RegisterNamedMob("burning_flamespeaker", {
     name = "Burning Flamespeaker",
     subtitle = "Night elf · Druids of the Flame",
@@ -2089,7 +2051,6 @@ NS.RegisterNamedMob("burning_flamespeaker", {
         { "Status", "Killable" },
     },
     summary = [=[Burning Flamespeakers are night elves located at Lunedane in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -2142,7 +2103,7 @@ NS.RegisterNamedMob(207711, {
 -- === END: 207711 ===
 
 -- === ENTRY: 195552 ===
--- generated: 47530ff39a2d
+-- generated: 4708b5281069
 NS.RegisterNamedMob(195552, {
     name = "Bruffalon Bull",
     subtitle = "Bruffalon",
@@ -2158,7 +2119,6 @@ NS.RegisterNamedMob(195552, {
     summary = [=[
         Bruffalon Bulls are bruffalon located around Daruukhan as well as just south of Maruukai in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -2183,7 +2143,7 @@ NS.RegisterNamedMob(195552, {
 -- === END: 195552 ===
 
 -- === ENTRY: 195525 ===
--- generated: c89f53ecb3cf
+-- generated: 5d427103f330
 NS.RegisterNamedMob(195525, {
     name = "Bruffalon Calf",
     subtitle = "Bruffalon",
@@ -2199,7 +2159,6 @@ NS.RegisterNamedMob(195525, {
     summary = [=[
         Bruffalon Calves are bruffalon located around Daruukhan as well as just south of Maruukai in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -2217,7 +2176,7 @@ NS.RegisterNamedMob(195525, {
 -- === END: 195525 ===
 
 -- === ENTRY: 201535 ===
--- generated: 632afbc4fba1
+-- generated: 2ac0f9d4d884
 NS.RegisterNamedMob(201535, {
     name = "Bloodbeak the Ravenous",
     subtitle = "Vulture",
@@ -2231,7 +2190,6 @@ NS.RegisterNamedMob(201535, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodbeak the Ravenous is a vulture located at Nokhudon Hold in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -2275,7 +2233,7 @@ NS.RegisterNamedMob(186574, {
 -- === END: 186574 ===
 
 -- === ENTRY: 193254 ===
--- generated: 07a805b3a074
+-- generated: 87deaeac755f
 NS.RegisterNamedMob(193254, {
     name = "Bloodgullet",
     subtitle = "Armoredon",
@@ -2291,7 +2249,6 @@ NS.RegisterNamedMob(193254, {
     summary = [=[
         Bloodgullet is a ghostly armoredon located in the Ohn'ahran Plains. It is visible while under the effect of the Essence of Awakening.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395234,
@@ -2307,7 +2264,7 @@ NS.RegisterNamedMob(193254, {
 -- === END: 193254 ===
 
 -- === ENTRY: 192947 ===
--- generated: cad8b52aa56a
+-- generated: 7c244d686c8a
 NS.RegisterNamedMob(192947, {
     name = "Bluebill Waddler",
     subtitle = "Duck",
@@ -2324,7 +2281,6 @@ NS.RegisterNamedMob(192947, {
     summary = [=[
         Bluebill Waddlers are ducks located by the river near Teerakai and Primordial Vale in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -2342,7 +2298,7 @@ NS.RegisterNamedMob(192947, {
 -- === END: 192947 ===
 
 -- === ENTRY: 196968 ===
--- generated: ddd0f7876abf
+-- generated: da3a4c761b85
 NS.RegisterNamedMob(196968, {
     name = "Bound Salamander",
     subtitle = "Salamanther",
@@ -2358,7 +2314,6 @@ NS.RegisterNamedMob(196968, {
     summary = [=[
         Bound Salamanders are salamanthers summoned by Enraptured Hunters at Szar Skeleth on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -2418,7 +2373,7 @@ NS.RegisterNamedMob(194696, {
 -- === END: 194696 ===
 
 -- === ENTRY: 196093 ===
--- generated: 3137a0bb7909
+-- generated: 2ea4baa22c1f
 NS.RegisterNamedMob(196093, {
     name = "Briskwater Ottuk",
     subtitle = "Ottuk",
@@ -2432,7 +2387,6 @@ NS.RegisterNamedMob(196093, {
         { "Status", "Killable" },
     },
     summary = [=[Briskwater Ottuks are ottuks found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -2446,7 +2400,7 @@ NS.RegisterNamedMob(196093, {
 -- === END: 196093 ===
 
 -- === ENTRY: 193847 ===
--- generated: 6f357437fb4b
+-- generated: 812dcd4e7ea9
 NS.RegisterNamedMob(193847, {
     name = "Chalsec of the Earth",
     subtitle = "Proto-dragon",
@@ -2460,7 +2414,6 @@ NS.RegisterNamedMob(193847, {
         { "Status", "Killable" },
     },
     summary = [=[Chalsec of the Earth is a proto-dragon located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393411,
@@ -2487,7 +2440,7 @@ NS.RegisterNamedMob(193847, {
 -- === END: 193847 ===
 
 -- === ENTRY: 192224 ===
--- generated: d7024348c647
+-- generated: 1d0dc7ff8f85
 NS.RegisterNamedMob(192224, {
     name = "Cathan the Determined",
     subtitle = "Centaur · Clan Ukhel",
@@ -2509,7 +2462,6 @@ NS.RegisterNamedMob(192224, {
 
         After adventurers put Teera and Maruuk's spirits to rest by placing their weapons in the Teerakai kurgan, Zorig places Cathan's spear in the mound as well, causing her spirit to reappear. Zorig begins to apologize for being unable to save her in life, but she tells him that he has nothing to be sorry for and expresses her pride in him again before fading away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389949,
@@ -2552,7 +2504,7 @@ NS.RegisterNamedMob(192224, {
 -- === END: 192224 ===
 
 -- === ENTRY: 192678 ===
--- generated: 3dd5c4687627
+-- generated: e6db69602776
 NS.RegisterNamedMob(192678, {
     name = "Clearwater Snapper",
     subtitle = "Turtle",
@@ -2566,7 +2518,6 @@ NS.RegisterNamedMob(192678, {
         { "Status", "Killable" },
     },
     summary = [=[Clearwater Snappers are turtles located in Clearwater Basin in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389271,
@@ -2585,7 +2536,7 @@ NS.RegisterNamedMob(192678, {
 -- === END: 192678 ===
 
 -- === ENTRY: 188708 ===
--- generated: e4170252f1bf
+-- generated: 0277f83c4649
 NS.RegisterNamedMob(188708, {
     name = "Ceeqa the Peacetaker",
     subtitle = "Djaradin",
@@ -2599,7 +2550,6 @@ NS.RegisterNamedMob(188708, {
         { "Status", "Killable" },
     },
     summary = [=[Ceeqa the Peacetaker is a djaradin located at the Field of Ferocity in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369750,
@@ -2704,7 +2654,7 @@ NS.RegisterNamedMob(192856, {
 -- === END: 192856 ===
 
 -- === ENTRY: 192854 ===
--- generated: cc9199e29a72
+-- generated: 88a2271e1059
 NS.RegisterNamedMob(192854, {
     name = "Clearwater Ottuk",
     subtitle = "Ottuk",
@@ -2718,7 +2668,6 @@ NS.RegisterNamedMob(192854, {
         { "Status", "Killable" },
     },
     summary = [=[Clearwater Ottuks are ottuks located in Reedwhistle Bay in Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -2738,7 +2687,7 @@ NS.RegisterNamedMob(192854, {
 -- === END: 192854 ===
 
 -- === ENTRY: 192651 ===
--- generated: 30c80913adb2
+-- generated: 0429a5132d8e
 NS.RegisterNamedMob(192651, {
     name = "Clearwater Riverbeast",
     subtitle = "Riverbeast",
@@ -2752,7 +2701,6 @@ NS.RegisterNamedMob(192651, {
         { "Status", "Killable" },
     },
     summary = [=[Clearwater Riverbeasts are riverbeasts located in Reedwhistle Bay in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385157,
@@ -2770,7 +2718,7 @@ NS.RegisterNamedMob(192651, {
 -- === END: 192651 ===
 
 -- === ENTRY: 192652 ===
--- generated: 469a61e15747
+-- generated: db7d73c1a78f
 NS.RegisterNamedMob(192652, {
     name = "Clearwater Bull",
     subtitle = "Riverbeast",
@@ -2784,7 +2732,6 @@ NS.RegisterNamedMob(192652, {
         { "Status", "Killable" },
     },
     summary = [=[Clearwater Bulls are riverbeasts located in Clearwater Basin in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -2808,7 +2755,7 @@ NS.RegisterNamedMob(192652, {
 -- === END: 192652 ===
 
 -- === ENTRY: 195186 ===
--- generated: ad28e2741700
+-- generated: a248577bba1d
 NS.RegisterNamedMob(195186, {
     name = "Cinta the Forgotten",
     subtitle = "Skeletal hound",
@@ -2824,7 +2771,6 @@ NS.RegisterNamedMob(195186, {
     summary = [=[
         Cinta the Forgotten is a ghostly skeletal hound located in the Ohn'ahran Plains. It spawns when Aylaag Camp is at the Eaglewatch Outpost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395109,
@@ -2849,7 +2795,7 @@ NS.RegisterNamedMob(195186, {
 -- === END: 195186 ===
 
 -- === ENTRY: 190695 ===
--- generated: 9c4d34b8437b
+-- generated: 235b69d99d1f
 NS.RegisterNamedMob(190695, {
     name = "Chilling Frostfiend",
     subtitle = "Ice elemental · Primalists",
@@ -2866,7 +2812,6 @@ NS.RegisterNamedMob(190695, {
     summary = [=[
         Chilling Frostfiends are ice elementals that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381765,
@@ -2887,7 +2832,7 @@ NS.RegisterNamedMob(190695, {
 -- === END: 190695 ===
 
 -- === ENTRY: 195962 ===
--- generated: d1c25c4a4512
+-- generated: 2f2659a3bad6
 NS.RegisterNamedMob(195962, {
     name = "Captivated Shellwarden",
     subtitle = "Gorloc",
@@ -2901,7 +2846,6 @@ NS.RegisterNamedMob(195962, {
         { "Status", "Killable" },
     },
     summary = [=[Captivated Shellwardens are gorlocs found at Szar Skeleth on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387243,
@@ -2954,7 +2898,7 @@ NS.RegisterNamedMob(194690, {
 -- === END: 194690 ===
 
 -- === ENTRY: 194950 ===
--- generated: 6cfe8726ae42
+-- generated: 3ead18577688
 NS.RegisterNamedMob(194950, {
     name = "Centaur Fighter",
     subtitle = "Centaur",
@@ -2970,7 +2914,6 @@ NS.RegisterNamedMob(194950, {
     summary = [=[
         Centaur Fighters are centaur projections that spawn at the Sylvan Glade on the Ohn'ahran Plains during the Second Challenge of Tyr: Might.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -2984,7 +2927,7 @@ NS.RegisterNamedMob(194950, {
 -- === END: 194950 ===
 
 -- === ENTRY: 195456 ===
--- generated: 27427006a1e1
+-- generated: f54ff0f566ae
 NS.RegisterNamedMob(195456, {
     name = "Clawfisher Eagle",
     subtitle = "Ohuna",
@@ -2998,7 +2941,6 @@ NS.RegisterNamedMob(195456, {
         { "Status", "Killable" },
     },
     summary = [=[Clawfisher Eagles are ohuna found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -3018,7 +2960,7 @@ NS.RegisterNamedMob(195456, {
 -- === END: 195456 ===
 
 -- === ENTRY: 194849 ===
--- generated: 14a62d07f36e
+-- generated: 5003be7c6cbb
 NS.RegisterNamedMob(194849, {
     name = "Clawfisher Ohuna",
     subtitle = "Ohuna",
@@ -3034,7 +2976,6 @@ NS.RegisterNamedMob(194849, {
     summary = [=[
         Clawfisher Ohuna are ohuna found at the Mirror of the Sky and just east of Maruukai on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -3070,7 +3011,7 @@ NS.RegisterNamedMob(192792, {
 -- === END: 192792 ===
 
 -- === ENTRY: 192637 ===
--- generated: b0453f3cb59c
+-- generated: 9aa08370da6b
 NS.RegisterNamedMob(192637, {
     name = "Clearwater Turtle",
     subtitle = "Turtle",
@@ -3084,7 +3025,6 @@ NS.RegisterNamedMob(192637, {
         { "Status", "Killable" },
     },
     summary = [=[Clearwater Turtles are turtles located at Clearwater Basin in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -3098,7 +3038,7 @@ NS.RegisterNamedMob(192637, {
 -- === END: 192637 ===
 
 -- === ENTRY: 197074 ===
--- generated: 055835f5ff15
+-- generated: 9150ba6b0f44
 NS.RegisterNamedMob(197074, {
     name = "Cracked Concretion",
     subtitle = "Earth elemental",
@@ -3114,7 +3054,6 @@ NS.RegisterNamedMob(197074, {
     summary = [=[
         Cracked Concretions are earth elementals that spawn inside a cave with entrance at on the Ohn'ahran Plains during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396041,
@@ -3160,7 +3099,7 @@ NS.RegisterNamedMob(194374, {
 -- === END: 194374 ===
 
 -- === ENTRY: 195716 ===
--- generated: 833feadbc395
+-- generated: e9d5290cfdbe
 NS.RegisterNamedMob(195716, {
     name = "Cragstrike Stomper",
     subtitle = "Thunder lizard",
@@ -3174,7 +3113,6 @@ NS.RegisterNamedMob(195716, {
         { "Status", "Killable" },
     },
     summary = [=[Cragstrike Stompers are thunder lizards located north of Maruukai in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375459,
@@ -3188,7 +3126,7 @@ NS.RegisterNamedMob(195716, {
 -- === END: 195716 ===
 
 -- === ENTRY: 195717 ===
--- generated: 095f747ab695
+-- generated: d4d641f40978
 NS.RegisterNamedMob(195717, {
     name = "Cragstrike Thunderer",
     subtitle = "Thunder lizard",
@@ -3202,7 +3140,6 @@ NS.RegisterNamedMob(195717, {
         { "Status", "Killable" },
     },
     summary = [=[Cragstrike Thunderers are thunder lizards located north of Maruukai in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392665,
@@ -3243,7 +3180,7 @@ NS.RegisterNamedMob(195714, {
 -- === END: 195714 ===
 
 -- === ENTRY: 196057 ===
--- generated: 6d335df780b2
+-- generated: a6c036ec8b47
 NS.RegisterNamedMob(196057, {
     name = "Coastal Slyvern",
     subtitle = "Slyvern",
@@ -3257,7 +3194,6 @@ NS.RegisterNamedMob(196057, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Slyverns are slyverns located at the Storm Scar in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377421,
@@ -3276,7 +3212,7 @@ NS.RegisterNamedMob(196057, {
 -- === END: 196057 ===
 
 -- === ENTRY: 196082 ===
--- generated: 154a19196bfa
+-- generated: 2e2d6bcb493b
 NS.RegisterNamedMob(196082, {
     name = "Coastal Bakar",
     subtitle = "Bakar",
@@ -3290,7 +3226,6 @@ NS.RegisterNamedMob(196082, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Bakar are bakar located on the northwest coast of the Ohn'ahran Plains near the Storm Scar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -3304,7 +3239,7 @@ NS.RegisterNamedMob(196082, {
 -- === END: 196082 ===
 
 -- === ENTRY: 191541 ===
--- generated: 982fe07628e6
+-- generated: 896d5b1b758a
 NS.RegisterNamedMob(191541, {
     name = "Craggy Stag",
     subtitle = "Deer",
@@ -3318,7 +3253,6 @@ NS.RegisterNamedMob(191541, {
         { "Status", "Killable" },
     },
     summary = [=[Craggy Stags are deer located in Sagecrest Pines in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -3340,7 +3274,7 @@ NS.RegisterNamedMob(191541, {
 -- === END: 191541 ===
 
 -- === ENTRY: 194750 ===
--- generated: 39484c7f51aa
+-- generated: 70ff89450cf4
 NS.RegisterNamedMob(194750, {
     name = "Cliffside Kite",
     subtitle = "Ohuna",
@@ -3355,7 +3289,6 @@ NS.RegisterNamedMob(194750, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffside Kites are ohuna located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -3371,7 +3304,7 @@ NS.RegisterNamedMob(194750, {
 -- === END: 194750 ===
 
 -- === ENTRY: 190654 ===
--- generated: caf8c12af4f3
+-- generated: c77d79ca9345
 NS.RegisterNamedMob(190654, {
     name = "Crackling Ashlord",
     subtitle = "Fire fury",
@@ -3387,7 +3320,6 @@ NS.RegisterNamedMob(190654, {
     summary = [=[
         Crackling Ashlords are fire furies that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368983,
@@ -3410,7 +3342,7 @@ NS.RegisterNamedMob(190654, {
 -- === END: 190654 ===
 
 -- === ENTRY: 194809 ===
--- generated: 96fde5972ce7
+-- generated: a807e2e00bfb
 NS.RegisterNamedMob(194809, {
     name = "Cliffside Argali",
     subtitle = "Argali",
@@ -3424,7 +3356,6 @@ NS.RegisterNamedMob(194809, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffside Argali are argali found just north of Teerakai on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -3438,7 +3369,7 @@ NS.RegisterNamedMob(194809, {
 -- === END: 194809 ===
 
 -- === ENTRY: 194786 ===
--- generated: 9d64a11f1675
+-- generated: 7c5e1d51f9f7
 NS.RegisterNamedMob(194786, {
     name = "Cliffside Bakar",
     subtitle = "Bakar",
@@ -3452,7 +3383,6 @@ NS.RegisterNamedMob(194786, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffside Bakar are bakar found just north of Teerakai on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -3488,7 +3418,7 @@ NS.RegisterNamedMob(194767, {
 -- === END: 194767 ===
 
 -- === ENTRY: 196083 ===
--- generated: 64445ef3cc91
+-- generated: 704ad529439b
 NS.RegisterNamedMob(196083, {
     name = "Coastal Packleader",
     subtitle = "Bakar",
@@ -3502,7 +3432,6 @@ NS.RegisterNamedMob(196083, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Packleaders are bakar found at the coast in northwestern Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383452,
@@ -3611,7 +3540,7 @@ NS.RegisterNamedMob(193355, {
 -- === END: 193355 ===
 
 -- === ENTRY: 189373 ===
--- generated: 2e6345aecbf9
+-- generated: bf6920878b91
 NS.RegisterNamedMob(189373, {
     name = "Divebeak Ohuna",
     subtitle = "Ohuna",
@@ -3625,7 +3554,6 @@ NS.RegisterNamedMob(189373, {
         { "Status", "Killable" },
     },
     summary = [=[Divebeak Ohuna are ohuna located in eastern Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -3672,7 +3600,7 @@ NS.RegisterNamedMob(187515, {
 -- === END: 187515 ===
 
 -- === ENTRY: 195175 ===
--- generated: 50a970f692d1
+-- generated: 60cc527570ce
 NS.RegisterNamedMob(195175, {
     name = "Djaradin Warrior",
     subtitle = "Djaradin",
@@ -3686,7 +3614,6 @@ NS.RegisterNamedMob(195175, {
         { "Status", "Killable" },
     },
     summary = [=[Djaradin Warriors are djaradin located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376472,
@@ -3700,7 +3627,7 @@ NS.RegisterNamedMob(195175, {
 -- === END: 195175 ===
 
 -- === ENTRY: 192225 ===
--- generated: caa2d91708b4
+-- generated: d65204c132cd
 NS.RegisterNamedMob(192225, {
     name = "Dihar the Unyielding",
     subtitle = "Centaur · Clan Ukhel, Clan Teerai",
@@ -3722,7 +3649,6 @@ NS.RegisterNamedMob(192225, {
 
         A separate, friendly version of Dihar is located in roughly the same area, running back and forth in a wide half-circle in front of the kurgan. This version of her is normally invisible and can only be seen while the player character is under the effect of Essence of Awakening. Gifting her 5 Writhebark is required for Honor Our Ancestors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394440,
@@ -3768,7 +3694,7 @@ NS.RegisterNamedMob(192225, {
 -- === END: 192225 ===
 
 -- === ENTRY: 195715 ===
--- generated: 42a34146c5f9
+-- generated: 7ee5d5349bbb
 NS.RegisterNamedMob(195715, {
     name = "Cragstrike Windhoof",
     subtitle = "Thunder lizard",
@@ -3782,7 +3708,6 @@ NS.RegisterNamedMob(195715, {
         { "Status", "Killable" },
     },
     summary = [=[Cragstrike Windhooves are thunder lizards located north of Maruukai in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384296,
@@ -3803,7 +3728,7 @@ NS.RegisterNamedMob(195715, {
 -- === END: 195715 ===
 
 -- === ENTRY: 187548 ===
--- generated: a2357537a752
+-- generated: 5d50519c0219
 NS.RegisterNamedMob(187548, {
     name = "Deepwood Ohuna",
     subtitle = "Ohuna",
@@ -3817,7 +3742,6 @@ NS.RegisterNamedMob(187548, {
         { "Status", "Killable" },
     },
     summary = [=[Deepwood Ohuna are ohuna that fly above the Emerald Gardens in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -3833,7 +3757,7 @@ NS.RegisterNamedMob(187548, {
 -- === END: 187548 ===
 
 -- === ENTRY: 190282 ===
--- generated: 44ebf08a3a26
+-- generated: 886607e46d10
 NS.RegisterNamedMob(190282, {
     name = "Deepwood Riverbeast",
     subtitle = "Riverbeast",
@@ -3847,7 +3771,6 @@ NS.RegisterNamedMob(190282, {
         { "Status", "Killable" },
     },
     summary = [=[Deepwood Riverbeasts are riverbeasts located in the Emerald Gardens in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -3865,7 +3788,7 @@ NS.RegisterNamedMob(190282, {
 -- === END: 190282 ===
 
 -- === ENTRY: 193549 ===
--- generated: bb2ca5cb05fa
+-- generated: f443cbe05649
 NS.RegisterNamedMob(193549, {
     name = "Crazed Lost Argali",
     subtitle = "Argali",
@@ -3881,7 +3804,6 @@ NS.RegisterNamedMob(193549, {
     summary = [=[
         Crazed Lost Argali is an argali located in Sagecrest Pines in the Ohn'ahran Plains. It is surrounded by dead stags that it presumably killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -3899,7 +3821,7 @@ NS.RegisterNamedMob(193549, {
 -- === END: 193549 ===
 
 -- === ENTRY: 197914 ===
--- generated: 02149b5d1fc8
+-- generated: 14e53e496a17
 NS.RegisterNamedMob(197914, {
     name = "Dammed Beaver",
     subtitle = "Timbertooth",
@@ -3915,7 +3837,6 @@ NS.RegisterNamedMob(197914, {
     summary = [=[
         Dammed Beavers are timbertooths summoned by Norbett at around on the Ohn'ahran Plains during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375420,
@@ -3951,7 +3872,7 @@ NS.RegisterNamedMob(190275, {
 -- === END: 190275 ===
 
 -- === ENTRY: 196967 ===
--- generated: 65d242e7b9a3
+-- generated: 5ac8ae9b9ba6
 NS.RegisterNamedMob(196967, {
     name = "Dew Drops",
     subtitle = "Water elemental",
@@ -3965,7 +3886,6 @@ NS.RegisterNamedMob(196967, {
         { "Status", "Killable" },
     },
     summary = [=[Dew Drops are water elementals found at the Ohn'iri Springs on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376426,
@@ -3979,7 +3899,7 @@ NS.RegisterNamedMob(196967, {
 -- === END: 196967 ===
 
 -- === ENTRY: 194545 ===
--- generated: a3f9878525a9
+-- generated: 9f485b8ab9ad
 NS.RegisterNamedMob(194545, {
     name = "Disruptive Corpsewing",
     subtitle = "Vulture",
@@ -3995,7 +3915,6 @@ NS.RegisterNamedMob(194545, {
     summary = [=[
         Disruptive Corpsewings are vultures that spawn at around on the Ohn'ahran Plains during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -4009,7 +3928,7 @@ NS.RegisterNamedMob(194545, {
 -- === END: 194545 ===
 
 -- === ENTRY: 197077 ===
--- generated: 78d69a52db83
+-- generated: 62a6f4043a76
 NS.RegisterNamedMob(197077, {
     name = "Demented Corpsewing",
     subtitle = "Vulture",
@@ -4023,7 +3942,6 @@ NS.RegisterNamedMob(197077, {
         { "Status", "Killable" },
     },
     summary = [=[Demented Corpsewings are vultures that spawn at around on the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -4059,7 +3977,7 @@ NS.RegisterNamedMob(182843, {
 -- === END: 182843 ===
 
 -- === ENTRY: 189937 ===
--- generated: dfec4d88ed14
+-- generated: 9d6c0c2b83bc
 NS.RegisterNamedMob(189937, {
     name = "Domestic Blackhoof",
     subtitle = "Goat",
@@ -4073,7 +3991,6 @@ NS.RegisterNamedMob(189937, {
         { "Status", "Killable" },
     },
     summary = [=[Domestic Blackhooves are goats found at the Kaighan Camp on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -4112,7 +4029,7 @@ NS.RegisterNamedMob(191113, {
 -- === END: 191113 ===
 
 -- === ENTRY: 190173 ===
--- generated: f75122a4465d
+-- generated: 96178928d284
 NS.RegisterNamedMob(190173, {
     name = "Earth Elemental (Ohn'ahran Plains)",
     subtitle = "Earth elemental",
@@ -4127,7 +4044,6 @@ NS.RegisterNamedMob(190173, {
     summary = [=[
         An Earth Elemental spawns on Thunderspine Ridge in the Ohn'ahran Plains as the third and last enemy wave during Himia, the Blessed (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392449,
@@ -4154,7 +4070,7 @@ NS.RegisterNamedMob(190173, {
 -- === END: 190173 ===
 
 -- === ENTRY: 192952 ===
--- generated: fb6db17e4698
+-- generated: a35aa5d7edb6
 NS.RegisterNamedMob(192952, {
     name = "Edai",
     subtitle = "Bakar",
@@ -4168,7 +4084,6 @@ NS.RegisterNamedMob(192952, {
         { "Status", "Killable" },
     },
     summary = [=[Edai is a bakar located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -4209,7 +4124,7 @@ NS.RegisterNamedMob(192042, {
 -- === END: 192042 ===
 
 -- === ENTRY: 193884 ===
--- generated: 6d13bece4407
+-- generated: e054249ec6ac
 NS.RegisterNamedMob(193884, {
     name = "Elusive Hornstrider",
     subtitle = "Hornstrider",
@@ -4223,7 +4138,6 @@ NS.RegisterNamedMob(193884, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Hornstriders are hornstriders summoned by Elusive Creature Bait in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -4257,7 +4171,7 @@ NS.RegisterNamedMob(193884, {
 -- === END: 193884 ===
 
 -- === ENTRY: 194722 ===
--- generated: 4541e0db839e
+-- generated: d1a625b7cd84
 NS.RegisterNamedMob(194722, {
     name = "Dubious Duck",
     subtitle = "Duck",
@@ -4271,7 +4185,6 @@ NS.RegisterNamedMob(194722, {
         { "Status", "Killable" },
     },
     summary = [=[Dubious Ducks are ducks located in Stonefray Falls in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -4289,7 +4202,7 @@ NS.RegisterNamedMob(194722, {
 -- === END: 194722 ===
 
 -- === ENTRY: 193893 ===
--- generated: 19041a891148
+-- generated: fb4bf8e14db1
 NS.RegisterNamedMob(193893, {
     name = "Elusive Stonegazer",
     subtitle = "Basilisk",
@@ -4305,7 +4218,6 @@ NS.RegisterNamedMob(193893, {
     summary = [=[
         Elusive Stonegazers are basilisks that have a chance to spawn when using Elusive Creature Bait in the Ohn'ahran Plains and Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385049,
@@ -4326,7 +4238,7 @@ NS.RegisterNamedMob(193893, {
 -- === END: 193893 ===
 
 -- === ENTRY: 193881 ===
--- generated: 4c0b1fae9a79
+-- generated: 4a254ce23739
 NS.RegisterNamedMob(193881, {
     name = "Elusive Rockfang",
     subtitle = "Rockfang",
@@ -4342,7 +4254,6 @@ NS.RegisterNamedMob(193881, {
     summary = [=[
         Elusive Rockfangs are rockfangs that have a chance to spawn when using Elusive Creature Bait in the Ohn'ahran Plains and Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385001,
@@ -4366,7 +4277,7 @@ NS.RegisterNamedMob(193881, {
 -- === END: 193881 ===
 
 -- === ENTRY: 194085 ===
--- generated: 27dc9e34c41e
+-- generated: 57e1d0eac003
 NS.RegisterNamedMob(194085, {
     name = "Elusive Elder Rockfang",
     subtitle = "Rockfang",
@@ -4382,7 +4293,6 @@ NS.RegisterNamedMob(194085, {
     summary = [=[
         Elusive Elder Rockfangs are rockfangs that have a chance to spawn when using Elusive Creature Bait in the Ohn'ahran Plains and Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396639,
@@ -4425,7 +4335,7 @@ NS.RegisterNamedMob(194085, {
 -- === END: 194085 ===
 
 -- === ENTRY: 195541 ===
--- generated: 032254ecc3b8
+-- generated: 6c99b39723f6
 NS.RegisterNamedMob(195541, {
     name = "Elusive Flourishing Quillbloom",
     subtitle = "Crystalspine",
@@ -4441,7 +4351,6 @@ NS.RegisterNamedMob(195541, {
     summary = [=[
         The Elusive Flourishing Quillbloom is a crystalspine spawned when using Elusive Creature Bait at the Lilac Ramble in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385001,
@@ -4460,7 +4369,7 @@ NS.RegisterNamedMob(195541, {
 -- === END: 195541 ===
 
 -- === ENTRY: 190662 ===
--- generated: 8baae222c82d
+-- generated: f92ef03936b1
 NS.RegisterNamedMob(190662, {
     name = "Earthen Rager",
     subtitle = "Earth elemental",
@@ -4476,7 +4385,6 @@ NS.RegisterNamedMob(190662, {
     summary = [=[
         Earthen Ragers are earth elementals that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420125,
@@ -4500,7 +4408,7 @@ NS.RegisterNamedMob(190662, {
 -- === END: 190662 ===
 
 -- === ENTRY: 190659 ===
--- generated: 16cabc7ed637
+-- generated: 8580277976d7
 NS.RegisterNamedMob(190659, {
     name = "Earthbreaker Scrapper",
     subtitle = "Primalists",
@@ -4515,7 +4423,6 @@ NS.RegisterNamedMob(190659, {
     summary = [=[
         Earthbreaker Scrappers are dwarves and orcs who spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -4529,7 +4436,7 @@ NS.RegisterNamedMob(190659, {
 -- === END: 190659 ===
 
 -- === ENTRY: 190752 ===
--- generated: 27a2eeb5ee24
+-- generated: 84fbfb4c7449
 NS.RegisterNamedMob(190752, {
     name = "The Drowned One",
     subtitle = "Water revenant",
@@ -4545,7 +4452,6 @@ NS.RegisterNamedMob(190752, {
     summary = [=[
         The Drowned One is a water revenant that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381649,
@@ -4571,7 +4477,7 @@ NS.RegisterNamedMob(190752, {
 -- === END: 190752 ===
 
 -- === ENTRY: 190960 ===
--- generated: d0ef643a2923
+-- generated: 63505e66eebb
 NS.RegisterNamedMob(190960, {
     name = "Feasting Buzzard",
     subtitle = "Vulture",
@@ -4585,7 +4491,6 @@ NS.RegisterNamedMob(190960, {
         { "Status", "Killable" },
     },
     summary = [=[Feasting Buzzards are vultures located at the Horn of Drusahl in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -4605,7 +4510,7 @@ NS.RegisterNamedMob(190960, {
 -- === END: 190960 ===
 
 -- === ENTRY: 194409 ===
--- generated: a30a04de9021
+-- generated: 855edab5b906
 NS.RegisterNamedMob(194409, {
     name = "Ergburk",
     subtitle = "Turtle",
@@ -4621,7 +4526,6 @@ NS.RegisterNamedMob(194409, {
     summary = [=[
         Ergburk is a turtle that spawns at on the Ohn'ahran Plains during Grand Hunts. It spawns after interacting with a Sunscale Snapper that carries a Greenbelt Turtle and Greenbelt Hatchling on its shell. This will cause them to spin around, and then get killed by Ergburk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392273,
@@ -4641,7 +4545,7 @@ NS.RegisterNamedMob(194409, {
 -- === END: 194409 ===
 
 -- === ENTRY: 194570 ===
--- generated: fdb01fff11c0
+-- generated: 6cbcb18f034d
 NS.RegisterNamedMob(194570, {
     name = "Famished Proto-Drake",
     subtitle = "Proto-dragon",
@@ -4657,7 +4561,6 @@ NS.RegisterNamedMob(194570, {
     summary = [=[
         Famished Proto-Drakes are proto-dragons that spawn at around on the Ohn'ahran Plains during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392284,
@@ -4676,7 +4579,7 @@ NS.RegisterNamedMob(194570, {
 -- === END: 194570 ===
 
 -- === ENTRY: 188755 ===
--- generated: 8ad5624aebb7
+-- generated: c9413a9b9910
 NS.RegisterNamedMob(188755, {
     name = "Ezralor",
     subtitle = "Night elf · Primalists",
@@ -4693,7 +4596,6 @@ NS.RegisterNamedMob(188755, {
     summary = [=[
         Ezralor is a night elf located in Ancient Bough in the Ohn'ahran Plains. He guards the path to Rymek.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391821,
@@ -4733,7 +4635,7 @@ NS.RegisterNamedMob(188755, {
 -- === END: 188755 ===
 
 -- === ENTRY: 193142 ===
--- generated: 524a5e608b8f
+-- generated: 6ec823feb9d6
 NS.RegisterNamedMob(193142, {
     name = "Enraged Sapphire",
     subtitle = "Earth elemental",
@@ -4747,7 +4649,6 @@ NS.RegisterNamedMob(193142, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Sapphires are earth elementals located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378420,
@@ -4776,7 +4677,7 @@ NS.RegisterNamedMob(193142, {
 -- === END: 193142 ===
 
 -- === ENTRY: 196334 ===
--- generated: 4998aea1adbd
+-- generated: eb2fc3d75ced
 NS.RegisterNamedMob(196334, {
     name = "The Great Enla",
     subtitle = "Duck",
@@ -4792,7 +4693,6 @@ NS.RegisterNamedMob(196334, {
     summary = [=[
         The Great Enla is a duck that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -4825,7 +4725,7 @@ NS.RegisterNamedMob(196334, {
 -- === END: 196334 ===
 
 -- === ENTRY: 194909 ===
--- generated: 1220d1c129bd
+-- generated: 51580c540171
 NS.RegisterNamedMob(194909, {
     name = "Feather-Ruffling Duck",
     subtitle = "Duck",
@@ -4839,7 +4739,6 @@ NS.RegisterNamedMob(194909, {
         { "Status", "Killable" },
     },
     summary = [=[Feather-Ruffling Ducks are ducks located in Stonefray Falls in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -4857,7 +4756,7 @@ NS.RegisterNamedMob(194909, {
 -- === END: 194909 ===
 
 -- === ENTRY: 193859 ===
--- generated: b218cf512b8d
+-- generated: 360260485bec
 NS.RegisterNamedMob(193859, {
     name = "Elusive Thunder Lizard",
     subtitle = "Thunder lizard",
@@ -4873,7 +4772,6 @@ NS.RegisterNamedMob(193859, {
     summary = [=[
         Elusive Thunder Lizards are thunder lizards that have a chance to spawn when using Elusive Creature Bait in the Ohn'ahran Plains and Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -4902,7 +4800,7 @@ NS.RegisterNamedMob(193859, {
 -- === END: 193859 ===
 
 -- === ENTRY: 194082 ===
--- generated: 87acc46c3b07
+-- generated: fcb8ea5d7711
 NS.RegisterNamedMob(194082, {
     name = "Elusive Storm Lizard",
     subtitle = "Thunder lizard",
@@ -4918,7 +4816,6 @@ NS.RegisterNamedMob(194082, {
     summary = [=[
         Elusive Storm Lizards are thunder lizards that have a chance to spawn when using Elusive Creature Bait in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384291,
@@ -4951,7 +4848,7 @@ NS.RegisterNamedMob(194082, {
 -- === END: 194082 ===
 
 -- === ENTRY: 195465 ===
--- generated: 4d7962af016a
+-- generated: 2b76869c34a5
 NS.RegisterNamedMob(195465, {
     name = "Elusive Tempest Lizard",
     subtitle = "Thunder lizard",
@@ -4967,7 +4864,6 @@ NS.RegisterNamedMob(195465, {
     summary = [=[
         The Elusive Tempest Lizard is a thunder lizard spawned when using Elusive Creature Bait at the Thunderspine Thicket in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384291,
@@ -5005,7 +4901,7 @@ NS.RegisterNamedMob(195465, {
 -- === END: 195465 ===
 
 -- === ENTRY: 194357 ===
--- generated: 455cf0bcedcb
+-- generated: 86751b14ff86
 NS.RegisterNamedMob(194357, {
     name = "Encroaching Riverbeast",
     subtitle = "Riverbeast",
@@ -5021,7 +4917,6 @@ NS.RegisterNamedMob(194357, {
     summary = [=[
         Encroaching Riverbeasts are riverbeasts that spawn at around on the Ohn'ahran Plains during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385157,
@@ -5035,7 +4930,7 @@ NS.RegisterNamedMob(194357, {
 -- === END: 194357 ===
 
 -- === ENTRY: 197073 ===
--- generated: f7e625864963
+-- generated: cb858ad13046
 NS.RegisterNamedMob(197073, {
     name = "Enraged Riverbeast",
     subtitle = "Riverbeast",
@@ -5051,7 +4946,6 @@ NS.RegisterNamedMob(197073, {
     summary = [=[
         Enraged Riverbeasts are riverbeasts that spawn at around on the Ohn'ahran Plains during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -5070,7 +4964,7 @@ NS.RegisterNamedMob(197073, {
 -- === END: 197073 ===
 
 -- === ENTRY: 196326 ===
--- generated: 16be93a8b4ae
+-- generated: 79c1a0c34eb1
 NS.RegisterNamedMob(196326, {
     name = "Packleader Fenka",
     subtitle = "Bakar",
@@ -5086,7 +4980,6 @@ NS.RegisterNamedMob(196326, {
     summary = [=[
         Packleader Fenka is a bakar that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396709,
@@ -5112,7 +5005,7 @@ NS.RegisterNamedMob(196326, {
 -- === END: 196326 ===
 
 -- === ENTRY: 195918 ===
--- generated: 32d4d680271b
+-- generated: a65fedf4e336
 NS.RegisterNamedMob(195918, {
     name = "Enthralled Shellcracker",
     subtitle = "Gorloc",
@@ -5126,7 +5019,6 @@ NS.RegisterNamedMob(195918, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Shellcrackers are gorlocs found at Szar Skeleth on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377502,
@@ -5156,7 +5048,7 @@ NS.RegisterNamedMob(195918, {
 -- === END: 195918 ===
 
 -- === ENTRY: 196048 ===
--- generated: 0e8364ecddc7
+-- generated: af616c00aaee
 NS.RegisterNamedMob(196048, {
     name = "Enraptured Hunter",
     subtitle = "Gorloc",
@@ -5170,7 +5062,6 @@ NS.RegisterNamedMob(196048, {
         { "Status", "Killable" },
     },
     summary = [=[Enraptured Hunters are gorlocs found at Szar Skeleth on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389552,
@@ -5217,7 +5108,7 @@ NS.RegisterNamedMob(189251, {
 -- === END: 189251 ===
 
 -- === ENTRY: 197218 ===
--- generated: 4fb7a820a266
+-- generated: c878023854da
 NS.RegisterNamedMob(197218, {
     name = "Enraged Drip",
     subtitle = "Water elemental",
@@ -5233,7 +5124,6 @@ NS.RegisterNamedMob(197218, {
     summary = [=[
         Enraged Drips are water elementals that spawn during the Trial of the Flood event after interacting with the Water-Bound Chest at the Ohn'iri Springs on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390294,
@@ -5252,7 +5142,7 @@ NS.RegisterNamedMob(197218, {
 -- === END: 197218 ===
 
 -- === ENTRY: 187975 ===
--- generated: 1757dd514573
+-- generated: 38aa6d46a367
 NS.RegisterNamedMob(187975, {
     name = "Fleecepelt Argali",
     subtitle = "Argali",
@@ -5266,7 +5156,6 @@ NS.RegisterNamedMob(187975, {
         { "Status", "Killable" },
     },
     summary = [=[Fleecepelt Argali are argali located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -5287,7 +5176,7 @@ NS.RegisterNamedMob(187975, {
 -- === END: 187975 ===
 
 -- === ENTRY: 195130 ===
--- generated: ce730f44f2e0
+-- generated: bbc458a89394
 NS.RegisterNamedMob(195130, {
     name = "Fire Primalist",
     subtitle = "Projection · Primalists",
@@ -5302,7 +5191,6 @@ NS.RegisterNamedMob(195130, {
         { "Status", "Killable" },
     },
     summary = [=[Fire Primalists are projections located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378150,
@@ -5316,7 +5204,7 @@ NS.RegisterNamedMob(195130, {
 -- === END: 195130 ===
 
 -- === ENTRY: 193738 ===
--- generated: 12a72d4acb55
+-- generated: 9f51ae2bfbb2
 NS.RegisterNamedMob(193738, {
     name = "Forkriver Bull",
     subtitle = "Bruffalon",
@@ -5330,7 +5218,6 @@ NS.RegisterNamedMob(193738, {
         { "Status", "Killable" },
     },
     summary = [=[Forkriver Bulls are bruffalon located near Forkriver Crossing in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -5344,7 +5231,7 @@ NS.RegisterNamedMob(193738, {
 -- === END: 193738 ===
 
 -- === ENTRY: 193730 ===
--- generated: f0f0299c1451
+-- generated: e09a6fb61290
 NS.RegisterNamedMob(193730, {
     name = "Forkriver Goat",
     subtitle = "Ram",
@@ -5358,7 +5245,6 @@ NS.RegisterNamedMob(193730, {
         { "Status", "Killable" },
     },
     summary = [=[Forkriver Goats are goats located near Forkriver Crossing in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -5426,7 +5312,7 @@ NS.RegisterNamedMob(193996, {
 -- === END: 193996 ===
 
 -- === ENTRY: 190757 ===
--- generated: 77f13f8ca65a
+-- generated: 6985d58fd0f5
 NS.RegisterNamedMob(190757, {
     name = "General Flarescale",
     subtitle = "Red dragonspawn",
@@ -5442,7 +5328,6 @@ NS.RegisterNamedMob(190757, {
     summary = [=[
         General Flarescale is a red dragonspawn that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396180,
@@ -5468,7 +5353,7 @@ NS.RegisterNamedMob(190757, {
 -- === END: 190757 ===
 
 -- === ENTRY: 197008 ===
--- generated: 7c44143b8fd9
+-- generated: 45248dd0fb1f
 NS.RegisterNamedMob(197008, {
     name = "Force of the Springs",
     subtitle = "Water elemental",
@@ -5482,7 +5367,6 @@ NS.RegisterNamedMob(197008, {
         { "Status", "Killable" },
     },
     summary = [=[The Force of the Springs is a water elemental found at the Ohn'iri Springs on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396084,
@@ -5505,7 +5389,7 @@ NS.RegisterNamedMob(197008, {
 -- === END: 197008 ===
 
 -- === ENTRY: 195704 ===
--- generated: d6a5b9a94d87
+-- generated: bf5fa1b6e64b
 NS.RegisterNamedMob(195704, {
     name = "Forest Giant",
     subtitle = "Stone giant",
@@ -5519,7 +5403,6 @@ NS.RegisterNamedMob(195704, {
         { "Status", "Killable" },
     },
     summary = [=[The Forest Giant is a stone giant found at the Sylvan Glade on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388182,
@@ -5542,7 +5425,7 @@ NS.RegisterNamedMob(195704, {
 -- === END: 195704 ===
 
 -- === ENTRY: 197003 ===
--- generated: 1f4dea7f7112
+-- generated: daea40dc808d
 NS.RegisterNamedMob(197003, {
     name = "Fierce Wind Eagle",
     subtitle = "Ohuna",
@@ -5556,7 +5439,6 @@ NS.RegisterNamedMob(197003, {
         { "Status", "Killable" },
     },
     summary = [=[Fierce Wind Eagles are ohuna that spawn at around on the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -5579,7 +5461,7 @@ NS.RegisterNamedMob(197003, {
 -- === END: 197003 ===
 
 -- === ENTRY: 193170 ===
--- generated: 8429e1856c81
+-- generated: 8684ddefa04f
 NS.RegisterNamedMob(193170, {
     name = "Fulgurb",
     subtitle = "Argali",
@@ -5593,7 +5475,6 @@ NS.RegisterNamedMob(193170, {
         { "Status", "Killable" },
     },
     summary = [=[Fulgurb is an argali located at the Watering Hole in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396599,
@@ -5632,7 +5513,7 @@ NS.RegisterNamedMob(193170, {
 -- === END: 193170 ===
 
 -- === ENTRY: frost_shackler ===
--- generated: e987960bf8aa
+-- generated: 63de5e2e4ab7
 NS.RegisterNamedMob("frost_shackler", {
     name = "Frost Shackler",
     subtitle = "Primalists",
@@ -5645,7 +5526,6 @@ NS.RegisterNamedMob("frost_shackler", {
         { "Status", "Killable" },
     },
     summary = [=[Frost Shacklers are jungle trolls and night elves located in Ancient Bough in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -5683,7 +5563,7 @@ NS.RegisterNamedMob("frost_shackler", {
 -- === END: frost_shackler ===
 
 -- === ENTRY: 188509 ===
--- generated: d14ac8ae3dc1
+-- generated: a78d496ea5c2
 NS.RegisterNamedMob(188509, {
     name = "Tombcaller Ganzaya",
     subtitle = "Centaur · Clan Ukhel",
@@ -5700,7 +5580,6 @@ NS.RegisterNamedMob(188509, {
     summary = [=[
         Tombcaller Ganzaya is a centaur of Clan Ukhel pacing in front of the easternmost kurgan in the Eternal Kurgans in the Ohn'ahran Plains. While out of combat, he repeatedly casts "Bind Spirit" on the Exhumed Spear in an attempt to raise the spirit of its owner, Cathan the Determined. Upon aggro, Ganzaya succeeds in summoning and subjugating Cathan, who runs off while Ganzaya attacks the player character.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393265,
@@ -5738,7 +5617,7 @@ NS.RegisterNamedMob(188509, {
 -- === END: 188509 ===
 
 -- === ENTRY: 191606 ===
--- generated: 043a834c4e0f
+-- generated: 3f994d159f8d
 NS.RegisterNamedMob(191606, {
     name = "Gargantuan Hornswog",
     subtitle = "Hornswog",
@@ -5755,7 +5634,6 @@ NS.RegisterNamedMob(191606, {
     summary = [=[
         Gargantuan Hornswogs are hornswogs located at the Roaring Dragonsprings in the Ohn'ahran Plains. They are also found in the Ohn'ahran Plains, Thaldraszus, and the Waking Shores during Cataloging world quests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395855,
@@ -5798,7 +5676,7 @@ NS.RegisterNamedMob(195807, {
 -- === END: 195807 ===
 
 -- === ENTRY: 192226 ===
--- generated: 78dbbfef2dfb
+-- generated: e655fed36738
 NS.RegisterNamedMob(192226, {
     name = "Ganmat the Wise",
     subtitle = "Centaur · Clan Ukhel",
@@ -5817,7 +5695,6 @@ NS.RegisterNamedMob(192226, {
 
         Clan Ukhel exhumed Ganmat's staff in order to raise and enslave his spirit, and he now roams the northeastern side of the main kurgan in the Eternal Kurgans. Initiate Zorig asks adventurers to help him defeat Ganmat and use the Totem of Respite to release his soul and help him find his way back to his own kurgan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391959,
@@ -5894,7 +5771,7 @@ NS.RegisterNamedMob(190611, {
 -- === END: 190611 ===
 
 -- === ENTRY: 187507 ===
--- generated: a331f44020fb
+-- generated: fa7daec20cc4
 NS.RegisterNamedMob(187507, {
     name = "Frenzied Grovetalon",
     subtitle = "Ohuna",
@@ -5908,7 +5785,6 @@ NS.RegisterNamedMob(187507, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Grovetalon is an ohuna located in the Emerald Gardens in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -5935,7 +5811,7 @@ NS.RegisterNamedMob(187507, {
 -- === END: 187507 ===
 
 -- === ENTRY: 193739 ===
--- generated: 7e1cee77f3bf
+-- generated: 56a6391cd55e
 NS.RegisterNamedMob(193739, {
     name = "Forkriver Pinehoof",
     subtitle = "Bruffalon",
@@ -5951,7 +5827,6 @@ NS.RegisterNamedMob(193739, {
     summary = [=[
         Forkriver Pinehooves are bruffalon located in the areas around Forkriver Crossing the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -5969,7 +5844,7 @@ NS.RegisterNamedMob(193739, {
 -- === END: 193739 ===
 
 -- === ENTRY: 198297 ===
--- generated: 7fe52e84165b
+-- generated: 7b3f7248cc4c
 NS.RegisterNamedMob(198297, {
     name = "Foul Fowl",
     subtitle = "Duck",
@@ -5985,7 +5860,6 @@ NS.RegisterNamedMob(198297, {
     summary = [=[
         Foul Fowls are ghostly ducks summoned by Soulspeaker Han when he attacks Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375250,
@@ -5999,7 +5873,7 @@ NS.RegisterNamedMob(198297, {
 -- === END: 198297 ===
 
 -- === ENTRY: 197220 ===
--- generated: 102efe00ddfb
+-- generated: be2c096494e8
 NS.RegisterNamedMob(197220, {
     name = "Furious Deluge",
     subtitle = "Water fury",
@@ -6015,7 +5889,6 @@ NS.RegisterNamedMob(197220, {
     summary = [=[
         Furious Deluges are water furies that spawn during the Trial of the Flood event after interacting with the Water-Bound Chest at the Ohn'iri Springs on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378413,
@@ -6041,7 +5914,7 @@ NS.RegisterNamedMob(197220, {
 -- === END: 197220 ===
 
 -- === ENTRY: 185786 ===
--- generated: 4f48d173d0b3
+-- generated: 5f1b3a21e03d
 NS.RegisterNamedMob(185786, {
     name = "Frilled Coastling",
     subtitle = "Salamanther",
@@ -6057,7 +5930,6 @@ NS.RegisterNamedMob(185786, {
     summary = [=[
         Frilled Coastlings are salamanthers found along the coast at the Lilac Ramble on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385024,
@@ -6095,7 +5967,7 @@ NS.RegisterNamedMob(186306, {
 -- === END: 186306 ===
 
 -- === ENTRY: 188804 ===
--- generated: 253f52a12290
+-- generated: 8ffbe15a3a5e
 NS.RegisterNamedMob(188804, {
     name = "Frostdrake",
     subtitle = "Proto-dragon",
@@ -6111,7 +5983,6 @@ NS.RegisterNamedMob(188804, {
     summary = [=[
         The Frostdrake is a proto-dragon found in Lunedane on the Ohn'ahran Plains during We'll Cross that Bridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392281,
@@ -6174,7 +6045,7 @@ NS.RegisterNamedMob(186578, {
 -- === END: 186578 ===
 
 -- === ENTRY: 193848 ===
--- generated: e7f50abf1095
+-- generated: 56ee9879a612
 NS.RegisterNamedMob(193848, {
     name = "Gethrel the South Wind",
     subtitle = "Proto-dragon",
@@ -6188,7 +6059,6 @@ NS.RegisterNamedMob(193848, {
         { "Status", "Killable" },
     },
     summary = [=[Gethrel the South Wind is a proto-dragon located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393411,
@@ -6241,7 +6111,7 @@ NS.RegisterNamedMob(188360, {
 -- === END: 188360 ===
 
 -- === ENTRY: 192334 ===
--- generated: c2993ef8f467
+-- generated: d26af5a1bb68
 NS.RegisterNamedMob(192334, {
     name = "Graath",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -6256,7 +6126,6 @@ NS.RegisterNamedMob(192334, {
         { "Status", "Killable" },
     },
     summary = [=[Graath is a centaur located at Nokhudon Hold in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396330,
@@ -6287,7 +6156,7 @@ NS.RegisterNamedMob(192334, {
 -- === END: 192334 ===
 
 -- === ENTRY: 187496 ===
--- generated: 79f227424fc1
+-- generated: 0842993fd832
 NS.RegisterNamedMob(187496, {
     name = "Glade Ohuna",
     subtitle = "Ohuna",
@@ -6301,7 +6170,6 @@ NS.RegisterNamedMob(187496, {
         { "Status", "Killable" },
     },
     summary = [=[Glade Ohuna are ohuna located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -6317,7 +6185,7 @@ NS.RegisterNamedMob(187496, {
 -- === END: 187496 ===
 
 -- === ENTRY: 189652 ===
--- generated: 9bf0e15d3b42
+-- generated: 1b61edd72506
 NS.RegisterNamedMob(189652, {
     name = "Deadwaker Ghendish",
     subtitle = "Centaur · Clan Nokhud",
@@ -6332,7 +6200,6 @@ NS.RegisterNamedMob(189652, {
         { "Status", "Killable" },
     },
     summary = [=[Deadwaker Ghendish is a centaur located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392524,
@@ -6362,7 +6229,7 @@ NS.RegisterNamedMob(189652, {
 -- === END: 189652 ===
 
 -- === ENTRY: 194588 ===
--- generated: 5f821ad2efd6
+-- generated: e6c10fe315a5
 NS.RegisterNamedMob(194588, {
     name = "Giant Lasher",
     subtitle = "Lasher",
@@ -6376,7 +6243,6 @@ NS.RegisterNamedMob(194588, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Lashers are lashers located in the Emerald Gardens in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387290,
@@ -6404,7 +6270,7 @@ NS.RegisterNamedMob(194588, {
 -- === END: 194588 ===
 
 -- === ENTRY: 189490 ===
--- generated: 90377180efce
+-- generated: ffff2ed4f27d
 NS.RegisterNamedMob(189490, {
     name = "Giant Ottuk Whomper",
     subtitle = "Ottuk",
@@ -6420,7 +6286,6 @@ NS.RegisterNamedMob(189490, {
     summary = [=[
         Giant Ottuk Whompers are ottuks located along the banks of the easternmost river in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -6483,7 +6348,7 @@ NS.RegisterNamedMob(190696, {
 -- === END: 190696 ===
 
 -- === ENTRY: 190634 ===
--- generated: 00993830905e
+-- generated: 5836db12262b
 NS.RegisterNamedMob(190634, {
     name = "Glacierstomp",
     subtitle = "Ice giant",
@@ -6499,7 +6364,6 @@ NS.RegisterNamedMob(190634, {
     summary = [=[
         Glacierstomp is an ice giant that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388305,
@@ -6520,7 +6384,7 @@ NS.RegisterNamedMob(190634, {
 -- === END: 190634 ===
 
 -- === ENTRY: 186705 ===
--- generated: ca8a3866a039
+-- generated: 4fd82652cc9a
 NS.RegisterNamedMob(186705, {
     name = "Geyser Salamanther",
     subtitle = "Salamanther",
@@ -6534,7 +6398,6 @@ NS.RegisterNamedMob(186705, {
         { "Status", "Killable" },
     },
     summary = [=[Geyser Salamanthers are salamanthers found at the Ohn'ir Geysers on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385024,
@@ -6596,7 +6459,7 @@ NS.RegisterNamedMob(187492, {
 -- === END: 187492 ===
 
 -- === ENTRY: 196555 ===
--- generated: 93bb262a4658
+-- generated: 4ccae5295b87
 NS.RegisterNamedMob(196555, {
     name = "Gladehorn Armoredon",
     subtitle = "Armoredon",
@@ -6610,7 +6473,6 @@ NS.RegisterNamedMob(196555, {
         { "Status", "Killable" },
     },
     summary = [=[Gladehorn Armoredons are armoredons found at the Roaring Dragonsprings on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393584,
@@ -6624,7 +6486,7 @@ NS.RegisterNamedMob(196555, {
 -- === END: 196555 ===
 
 -- === ENTRY: 195709 ===
--- generated: 645907774b73
+-- generated: 970fb2ca4654
 NS.RegisterNamedMob(195709, {
     name = "Gorging Stagbeetle",
     subtitle = "Beetle",
@@ -6640,7 +6502,6 @@ NS.RegisterNamedMob(195709, {
     summary = [=[
         Gorging Stagbeetles are beetles found at the Sylvan Glade on the Ohn'ahran Plains during Low Hanging Fruit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386458,
@@ -6683,7 +6544,7 @@ NS.RegisterNamedMob(192345, {
 -- === END: 192345 ===
 
 -- === ENTRY: 195221 ===
--- generated: 940c88868178
+-- generated: fabbd1aa4a37
 NS.RegisterNamedMob(195221, {
     name = "Grasslands Bakar",
     subtitle = "Bakar",
@@ -6697,7 +6558,6 @@ NS.RegisterNamedMob(195221, {
         { "Status", "Killable" },
     },
     summary = [=[Grasslands Bakar are bakar found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -6752,7 +6612,7 @@ NS.RegisterNamedMob(192576, {
 -- === END: 192576 ===
 
 -- === ENTRY: 192775 ===
--- generated: c46cf8dea04d
+-- generated: f85477a0ca31
 NS.RegisterNamedMob(192775, {
     name = "Greenbelt Turtle",
     subtitle = "Turtle",
@@ -6771,7 +6631,6 @@ NS.RegisterNamedMob(192775, {
 
         A friendly one also spawns at during Grand Hunts, this one is found on top of a Sunscale Snapper and carries a Greenbelt Hatchling on its shell. Interacting with the Sunscale Snapper will cause them to spin around, and then Ergburk to spawn, killing them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -6785,7 +6644,7 @@ NS.RegisterNamedMob(192775, {
 -- === END: 192775 ===
 
 -- === ENTRY: 186678 ===
--- generated: 08776b08efa8
+-- generated: 87b414ef599a
 NS.RegisterNamedMob(186678, {
     name = "Chief Grrlgllmesh",
     subtitle = "Gorloc · Mudfin tribe",
@@ -6802,7 +6661,6 @@ NS.RegisterNamedMob(186678, {
     summary = [=[
         Chief Grrlgllmesh is the chieftain of the Mudfin gorlocs, located in Mudfin Village in the Ohn'ahran Plains. He led the formerly simple Mudfin away from their nature to become more aggressive and pose a threat to the neighboring Shikaar centaur. He has a pet beetle named Trrsha.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390788,
@@ -6834,7 +6692,7 @@ NS.RegisterNamedMob(186678, {
 -- === END: 186678 ===
 
 -- === ENTRY: 193386 ===
--- generated: 8031489342bc
+-- generated: 4c585ad65aab
 NS.RegisterNamedMob(193386, {
     name = "Grazing Broadhoof",
     subtitle = "Bruffalon",
@@ -6848,7 +6706,6 @@ NS.RegisterNamedMob(193386, {
         { "Status", "Killable" },
     },
     summary = [=[Grazing Broadhoofs are bruffalon located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -6889,7 +6746,7 @@ NS.RegisterNamedMob(192577, {
 -- === END: 192577 ===
 
 -- === ENTRY: 195499 ===
--- generated: cf8ade5b6f65
+-- generated: 38a54cad4b8a
 NS.RegisterNamedMob(195499, {
     name = "Grazing Bruffalon",
     subtitle = "Bruffalon",
@@ -6905,7 +6762,6 @@ NS.RegisterNamedMob(195499, {
     summary = [=[
         Grazing Bruffalon are bruffalon located around Daruukhan as well as just south of Maruukai in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -6923,7 +6779,7 @@ NS.RegisterNamedMob(195499, {
 -- === END: 195499 ===
 
 -- === ENTRY: 195172 ===
--- generated: cf54a5eab102
+-- generated: e0216278416d
 NS.RegisterNamedMob(195172, {
     name = "Grasslands Musken",
     subtitle = "Musken",
@@ -6937,7 +6793,6 @@ NS.RegisterNamedMob(195172, {
         { "Status", "Killable" },
     },
     summary = [=[Grasslands Musken are musken located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -6951,7 +6806,7 @@ NS.RegisterNamedMob(195172, {
 -- === END: 195172 ===
 
 -- === ENTRY: 201537 ===
--- generated: 318918207c31
+-- generated: f3d58e69ec72
 NS.RegisterNamedMob(201537, {
     name = "Groffnar",
     subtitle = "Bakar",
@@ -6965,7 +6820,6 @@ NS.RegisterNamedMob(201537, {
         { "Status", "Killable" },
     },
     summary = [=[Groffnar is a bakar located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395284,
@@ -7037,7 +6891,7 @@ NS.RegisterNamedMob(195096, {
 -- === END: 195096 ===
 
 -- === ENTRY: 195208 ===
--- generated: 1408d32aa428
+-- generated: 243dc809705f
 NS.RegisterNamedMob(195208, {
     name = "Grasslands Raptor",
     subtitle = "Ohuna",
@@ -7051,7 +6905,6 @@ NS.RegisterNamedMob(195208, {
         { "Status", "Killable" },
     },
     summary = [=[Grasslands Raptors are ohuna found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -7067,7 +6920,7 @@ NS.RegisterNamedMob(195208, {
 -- === END: 195208 ===
 
 -- === ENTRY: 195219 ===
--- generated: 60d3cc6c5858
+-- generated: 3780881a8d18
 NS.RegisterNamedMob(195219, {
     name = "Grasslands Stomper",
     subtitle = "Musken",
@@ -7081,7 +6934,6 @@ NS.RegisterNamedMob(195219, {
         { "Status", "Killable" },
     },
     summary = [=[Grasslands Stompers are musken found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -7120,7 +6972,7 @@ NS.RegisterNamedMob(192833, {
 -- === END: 192833 ===
 
 -- === ENTRY: 192853 ===
--- generated: 96464d3727b0
+-- generated: 2c78a0807422
 NS.RegisterNamedMob(192853, {
     name = "Greenbelt Ottuk",
     subtitle = "Ottuk",
@@ -7134,7 +6986,6 @@ NS.RegisterNamedMob(192853, {
         { "Status", "Killable" },
     },
     summary = [=[Greenbelt Ottuks are ottuks found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -7168,7 +7019,7 @@ NS.RegisterNamedMob(192858, {
 -- === END: 192858 ===
 
 -- === ENTRY: 192834 ===
--- generated: 8951a7e2b39a
+-- generated: 8283b34f120b
 NS.RegisterNamedMob(192834, {
     name = "Greenbelt Riverbeast",
     subtitle = "Riverbeast",
@@ -7182,7 +7033,6 @@ NS.RegisterNamedMob(192834, {
         { "Status", "Killable" },
     },
     summary = [=[Greenbelt Riverbeasts are riverbeasts found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385157,
@@ -7196,7 +7046,7 @@ NS.RegisterNamedMob(192834, {
 -- === END: 192834 ===
 
 -- === ENTRY: 186380 ===
--- generated: b3558ca66a4a
+-- generated: 438750bf1b07
 NS.RegisterNamedMob(186380, {
     name = "Grove Forager",
     subtitle = "Bear",
@@ -7211,7 +7061,6 @@ NS.RegisterNamedMob(186380, {
         { "Status", "Killable" },
     },
     summary = [=[Grove Foragers are bears found at the Lilac Ramble on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -7230,7 +7079,7 @@ NS.RegisterNamedMob(186380, {
 -- === END: 186380 ===
 
 -- === ENTRY: 188450 ===
--- generated: 50199d1ee12d
+-- generated: c8de53ab8abc
 NS.RegisterNamedMob(188450, {
     name = "Hydro Pugilist",
     subtitle = "Primalists",
@@ -7244,7 +7093,6 @@ NS.RegisterNamedMob(188450, {
         { "Status", "Killable" },
     },
     summary = [=[Hydro Pugilists are draenei and tauren located in Ancient Bough in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378129,
@@ -7283,7 +7131,7 @@ NS.RegisterNamedMob(188450, {
 -- === END: 188450 ===
 
 -- === ENTRY: 186334 ===
--- generated: f832aeada923
+-- generated: 20e6199538d2
 NS.RegisterNamedMob(186334, {
     name = "Hypoxicron",
     subtitle = "Proto-dragon",
@@ -7297,7 +7145,6 @@ NS.RegisterNamedMob(186334, {
         { "Status", "Killable" },
     },
     summary = [=[Hypoxicron is a proto-dragon located at the Nelthazan Ruins in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387049,
@@ -7325,7 +7172,7 @@ NS.RegisterNamedMob(186334, {
 -- === END: 186334 ===
 
 -- === ENTRY: 189606 ===
--- generated: 1289ab3766cf
+-- generated: 852b73e7e778
 NS.RegisterNamedMob(189606, {
     name = "Highcrest Recluse",
     subtitle = "Proto-dragon",
@@ -7339,7 +7186,6 @@ NS.RegisterNamedMob(189606, {
         { "Status", "Killable" },
     },
     summary = [=[Highcrest Recluse is a proto-dragon located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387049,
@@ -7358,7 +7204,7 @@ NS.RegisterNamedMob(189606, {
 -- === END: 189606 ===
 
 -- === ENTRY: 195019 ===
--- generated: e095b5ce4576
+-- generated: ccffb3adae38
 NS.RegisterNamedMob(195019, {
     name = "Icebound Tarasek",
     subtitle = "Tarasek · Primalists",
@@ -7374,7 +7220,6 @@ NS.RegisterNamedMob(195019, {
         { "Status", "Killable" },
     },
     summary = [=[Icebound Tarasek are tarasek located in Ancient Bough in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369157,
@@ -7394,7 +7239,7 @@ NS.RegisterNamedMob(195019, {
 -- === END: 195019 ===
 
 -- === ENTRY: 193407 ===
--- generated: d5ef4da87c44
+-- generated: 950f4da92713
 NS.RegisterNamedMob(193407, {
     name = "Horned Plainstomper",
     subtitle = "Rhino",
@@ -7411,7 +7256,6 @@ NS.RegisterNamedMob(193407, {
     summary = [=[
         Horned Plainstompers are rhinos located in the Ohn'ahran Plains. Some can be seen following Ancient Plainstompers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375445,
@@ -7442,7 +7286,7 @@ NS.RegisterNamedMob(193407, {
 -- === END: 193407 ===
 
 -- === ENTRY: 191712 ===
--- generated: 508be677f195
+-- generated: 0238fa56e5f8
 NS.RegisterNamedMob(191712, {
     name = "Hissing Springsoul",
     subtitle = "Water elemental",
@@ -7458,7 +7302,6 @@ NS.RegisterNamedMob(191712, {
     summary = [=[
         Hissing Springsouls are water elementals located at the Roaring Dragonsprings in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381438,
@@ -7484,7 +7327,7 @@ NS.RegisterNamedMob(191712, {
 -- === END: 191712 ===
 
 -- === ENTRY: 190650 ===
--- generated: c6199a313f28
+-- generated: 52804e9bec95
 NS.RegisterNamedMob(190650, {
     name = "Howling Windlord",
     subtitle = "Air elemental",
@@ -7500,7 +7343,6 @@ NS.RegisterNamedMob(190650, {
     summary = [=[
         Howling Windlords are air elementals that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383975,
@@ -7519,7 +7361,7 @@ NS.RegisterNamedMob(190650, {
 -- === END: 190650 ===
 
 -- === ENTRY: 195905 ===
--- generated: 914f446688ec
+-- generated: 7dd3b13506ae
 NS.RegisterNamedMob(195905, {
     name = "Hornstrider Runner",
     subtitle = "Hornstrider",
@@ -7533,7 +7375,6 @@ NS.RegisterNamedMob(195905, {
         { "Status", "Killable" },
     },
     summary = [=[Hornstrider Runners are hornstrider located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375094,
@@ -7568,7 +7409,7 @@ NS.RegisterNamedMob(196550, {
 -- === END: 196550 ===
 
 -- === ENTRY: 188095 ===
--- generated: 59446299ec23
+-- generated: 7b30fa5fe261
 NS.RegisterNamedMob(188095, {
     name = "Hunter of the Deep",
     subtitle = "Salamanther",
@@ -7584,7 +7425,6 @@ NS.RegisterNamedMob(188095, {
     summary = [=[
         Hunter of the Deep is a salamanther located in Ohn'ahran Plains. It is summoned by using spears at some fish.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388974,
@@ -7626,7 +7466,7 @@ NS.RegisterNamedMob(188095, {
 -- === END: 188095 ===
 
 -- === ENTRY: 187781 ===
--- generated: b4cabce2ba6e
+-- generated: 7d78793eac0e
 NS.RegisterNamedMob(187781, {
     name = "Hamett",
     subtitle = "Rockfang",
@@ -7640,7 +7480,6 @@ NS.RegisterNamedMob(187781, {
         { "Status", "Killable" },
     },
     summary = [=[Hamett is a rockfang located in Rockfang Ravine in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396637,
@@ -7682,7 +7521,7 @@ NS.RegisterNamedMob(187781, {
 -- === END: 187781 ===
 
 -- === ENTRY: 196246 ===
--- generated: a86371fa28ae
+-- generated: 1520f6794e07
 NS.RegisterNamedMob(196246, {
     name = "Harat the Ancient",
     subtitle = "Rockfang",
@@ -7698,7 +7537,6 @@ NS.RegisterNamedMob(196246, {
     summary = [=[
         Harat the Ancient is a rockfang that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396639,
@@ -7731,7 +7569,7 @@ NS.RegisterNamedMob(196246, {
 -- === END: 196246 ===
 
 -- === ENTRY: 189861 ===
--- generated: f9cdef928796
+-- generated: 2bd736fc9a9e
 NS.RegisterNamedMob(189861, {
     name = "Soulspeaker Han",
     subtitle = "Centaur · Clan Nokhud",
@@ -7748,7 +7586,6 @@ NS.RegisterNamedMob(189861, {
     summary = [=[
         Soulspeaker Han is a centaur that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393265,
@@ -7767,7 +7604,7 @@ NS.RegisterNamedMob(189861, {
 -- === END: 189861 ===
 
 -- === ENTRY: 189871 ===
--- generated: 50e6c2b1fef6
+-- generated: a9ad87a59c1d
 NS.RegisterNamedMob(189871, {
     name = "Weaponmaster Hasi",
     subtitle = "Centaur · Clan Nokhud",
@@ -7784,7 +7621,6 @@ NS.RegisterNamedMob(189871, {
     summary = [=[
         Weaponmaster Hasi is a centaur that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -7808,7 +7644,7 @@ NS.RegisterNamedMob(189871, {
 -- === END: 189871 ===
 
 -- === ENTRY: 190574 ===
--- generated: ee8f369900e9
+-- generated: 40a0bf30e41c
 NS.RegisterNamedMob(190574, {
     name = "Rimecaller Hazek",
     subtitle = "Zandalari troll · Primalists",
@@ -7825,7 +7661,6 @@ NS.RegisterNamedMob(190574, {
     summary = [=[
         Rimecaller Hazek is a Zandalari troll who spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388944,
@@ -7839,7 +7674,7 @@ NS.RegisterNamedMob(190574, {
 -- === END: 190574 ===
 
 -- === ENTRY: 187614 ===
--- generated: f37eac218fbf
+-- generated: 5bef15f6dc7b
 NS.RegisterNamedMob(187614, {
     name = "Hamiir of the Winds",
     subtitle = "Centaur · Clan Nokhud",
@@ -7856,7 +7691,6 @@ NS.RegisterNamedMob(187614, {
     summary = [=[
         Hamiir of the Winds is a centaur that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -7880,7 +7714,7 @@ NS.RegisterNamedMob(187614, {
 -- === END: 187614 ===
 
 -- === ENTRY: 195722 ===
--- generated: ecc6c2503e69
+-- generated: d1dc5f2b4163
 NS.RegisterNamedMob(195722, {
     name = "Harried Plainsfeaster",
     subtitle = "Vulture",
@@ -7894,7 +7728,6 @@ NS.RegisterNamedMob(195722, {
         { "Status", "Killable" },
     },
     summary = [=[Harried Plainsfeasters are vultures found just north of Maruukai on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -7908,7 +7741,7 @@ NS.RegisterNamedMob(195722, {
 -- === END: 195722 ===
 
 -- === ENTRY: 193776 ===
--- generated: 1bd15ef6fe73
+-- generated: 53540ac16eee
 NS.RegisterNamedMob(193776, {
     name = "Highlands Goat",
     subtitle = "Goat",
@@ -7922,7 +7755,6 @@ NS.RegisterNamedMob(193776, {
         { "Status", "Killable" },
     },
     summary = [=[Highlands Goats are goats found in western and southern Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -7936,7 +7768,7 @@ NS.RegisterNamedMob(193776, {
 -- === END: 193776 ===
 
 -- === ENTRY: 194868 ===
--- generated: 658b05c83b42
+-- generated: b7f03ccf639e
 NS.RegisterNamedMob(194868, {
     name = "Hungry Plainstomper",
     subtitle = "Rhino",
@@ -7950,7 +7782,6 @@ NS.RegisterNamedMob(194868, {
         { "Status", "Killable" },
     },
     summary = [=[Hungry Plainstompers are rhinos found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375445,
@@ -7974,7 +7805,7 @@ NS.RegisterNamedMob(194868, {
 -- === END: 194868 ===
 
 -- === ENTRY: 198824 ===
--- generated: b28af68504c6
+-- generated: a423d64cb095
 NS.RegisterNamedMob(198824, {
     name = "Hunting Redbeak",
     subtitle = "Kaliri · Clan Kaighan",
@@ -7989,7 +7820,6 @@ NS.RegisterNamedMob(198824, {
         { "Status", "Killable" },
     },
     summary = [=[Hunting Redbeaks are kaliri found at the Kaighan Camp on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -8003,7 +7833,7 @@ NS.RegisterNamedMob(198824, {
 -- === END: 198824 ===
 
 -- === ENTRY: 195506 ===
--- generated: b4e96948ad1d
+-- generated: f17a3cac348f
 NS.RegisterNamedMob(195506, {
     name = "Invasive Clearwater Snapper",
     subtitle = "Turtle",
@@ -8018,7 +7848,6 @@ NS.RegisterNamedMob(195506, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Clearwater Snappers are turtles located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389271,
@@ -8041,7 +7870,7 @@ NS.RegisterNamedMob(195506, {
 -- === END: 195506 ===
 
 -- === ENTRY: 199914 ===
--- generated: 87e25f3eebb5
+-- generated: d9eed26c51f9
 NS.RegisterNamedMob(199914, {
     name = "Jamoku",
     subtitle = "Centaur · Clan Nokhud",
@@ -8059,7 +7888,6 @@ NS.RegisterNamedMob(199914, {
     summary = [=[
         Jamoku is a centaur located at Nokhudon Hold in the Ohn'ahran Plains. He is part of Clan Nokhud and an ally of the Primalists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404652,
@@ -8089,7 +7917,7 @@ NS.RegisterNamedMob(199914, {
 -- === END: 199914 ===
 
 -- === ENTRY: 188124 ===
--- generated: dab34db934a1
+-- generated: 3ac40784ff87
 NS.RegisterNamedMob(188124, {
     name = "Irontree",
     subtitle = "Mountain giant",
@@ -8103,7 +7931,6 @@ NS.RegisterNamedMob(188124, {
         { "Status", "Killable" },
     },
     summary = [=[Irontree is a mountain giant located in a cave beneath Rusza'thar Reach in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388182,
@@ -8128,7 +7955,7 @@ NS.RegisterNamedMob(188124, {
 -- === END: 188124 ===
 
 -- === ENTRY: 190438 ===
--- generated: f7e848c329d7
+-- generated: 387de68bd9ce
 NS.RegisterNamedMob(190438, {
     name = "Jadeshell Tortoise",
     subtitle = "Turtle",
@@ -8142,7 +7969,6 @@ NS.RegisterNamedMob(190438, {
         { "Status", "Killable" },
     },
     summary = [=[Jadeshell Tortoises are turtles located on the coasts of the Ancient Bough in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -8156,7 +7982,7 @@ NS.RegisterNamedMob(190438, {
 -- === END: 190438 ===
 
 -- === ENTRY: 190708 ===
--- generated: 6d605de36a24
+-- generated: 408915a60e8b
 NS.RegisterNamedMob(190708, {
     name = "Jadethroat Mallard",
     subtitle = "Duck",
@@ -8173,7 +7999,6 @@ NS.RegisterNamedMob(190708, {
     summary = [=[
         Jadethroat Mallards are ducks located at the river east of Maruukai and around Emerald Gardens in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -8191,7 +8016,7 @@ NS.RegisterNamedMob(190708, {
 -- === END: 190708 ===
 
 -- === ENTRY: 191235 ===
--- generated: 60643fed3b44
+-- generated: 6aad4183c95d
 NS.RegisterNamedMob(191235, {
     name = "Invading Storm Elemental",
     subtitle = "Air elemental · Primalists",
@@ -8208,7 +8033,6 @@ NS.RegisterNamedMob(191235, {
     summary = [=[
         Invading Storm Elementals are air elementals located at the Storm Scar in the Ohn'ahran Plains. Some are followed by Invading Stormlings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388706,
@@ -8281,7 +8105,7 @@ NS.RegisterNamedMob(196085, {
 -- === END: 196085 ===
 
 -- === ENTRY: 191545 ===
--- generated: 4d0d25f22dce
+-- generated: fa56fcdebfad
 NS.RegisterNamedMob(191545, {
     name = "Insatiable Vulture",
     subtitle = "Vulture",
@@ -8296,7 +8120,6 @@ NS.RegisterNamedMob(191545, {
         { "Status", "Killable" },
     },
     summary = [=[Insatiable Vultures are vultures located in Sagecrest Pines in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -8318,7 +8141,7 @@ NS.RegisterNamedMob(191545, {
 -- === END: 191545 ===
 
 -- === ENTRY: 190680 ===
--- generated: 57fe9070b8fd
+-- generated: c3eac780ece9
 NS.RegisterNamedMob(190680, {
     name = "Kaighan Keeper",
     subtitle = "Centaur · Clan Kaighan",
@@ -8333,7 +8156,6 @@ NS.RegisterNamedMob(190680, {
         { "Status", "Killable" },
     },
     summary = [=[The Kaighan Keeper is a centaur found at the Kaighan Camp on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390256,
@@ -8349,7 +8171,7 @@ NS.RegisterNamedMob(190680, {
 -- === END: 190680 ===
 
 -- === ENTRY: 189925 ===
--- generated: af19fdd09f19
+-- generated: 2fd20f520960
 NS.RegisterNamedMob(189925, {
     name = "Kaighan Marauder",
     subtitle = "Centaur · Clan Kaighan",
@@ -8364,7 +8186,6 @@ NS.RegisterNamedMob(189925, {
         { "Status", "Killable" },
     },
     summary = [=[Kaighan Marauders are centaur found at the Kaighan Camp on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -8407,7 +8228,7 @@ NS.RegisterNamedMob(205410, {
 -- === END: 205410 ===
 
 -- === ENTRY: 205407 ===
--- generated: d3c9b1db6003
+-- generated: 944f12def48c
 NS.RegisterNamedMob(205407, {
     name = "Incarnated Wick",
     subtitle = "Fire elemental",
@@ -8421,7 +8242,6 @@ NS.RegisterNamedMob(205407, {
         { "Status", "Killable" },
     },
     summary = [=[Incarnated Wicks are fire elementals found at the Cascades Canyon on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383866,
@@ -8455,7 +8275,7 @@ NS.RegisterNamedMob(194718, {
 -- === END: 194718 ===
 
 -- === ENTRY: 190932 ===
--- generated: 6c327846c209
+-- generated: 845d68456642
 NS.RegisterNamedMob(190932, {
     name = "Warmonger Kharad",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -8472,7 +8292,6 @@ NS.RegisterNamedMob(190932, {
     summary = [=[
         Warmonger Kharad is an elite centaur of Clan Nokhud guarding the path leading up to the Horn of Drusahl in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389947,
@@ -8508,7 +8327,7 @@ NS.RegisterNamedMob(190932, {
 -- === END: 190932 ===
 
 -- === ENTRY: koroleth ===
--- generated: 2928fd948cb3
+-- generated: f35bcac15e1c
 NS.RegisterNamedMob("koroleth", {
     name = "Koroleth",
     subtitle = "Night elf · Primalists",
@@ -8525,7 +8344,6 @@ NS.RegisterNamedMob("koroleth", {
     summary = [=[
         Koroleth is a night elf leader of the Primalists and one of the two main antagonists in the Ohn'ahran Plains storyline (the other being Balakar Khan). A servant of Raszageth the Storm-Eater, she led a Primalist army to attack the Emerald Gardens and struck an alliance with Clan Nokhud in an attempt to lay claim to the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385793,
@@ -8611,7 +8429,7 @@ NS.RegisterNamedMob("koroleth", {
 -- === END: koroleth ===
 
 -- === ENTRY: 194608 ===
--- generated: f71b55d8f55e
+-- generated: bf21208b544c
 NS.RegisterNamedMob(194608, {
     name = "Kholdeg",
     subtitle = "Argali",
@@ -8627,7 +8445,6 @@ NS.RegisterNamedMob(194608, {
     summary = [=[
         Kholdeg is an argali that spawns at on the Ohn'ahran Plains during Grand Hunts. It will spawn after a player comes close to the Mangled Shikaar Hunter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392766,
@@ -8654,7 +8471,7 @@ NS.RegisterNamedMob(194608, {
 -- === END: 194608 ===
 
 -- === ENTRY: 194438 ===
--- generated: d3a6bd4f932e
+-- generated: a10a8a47b1b9
 NS.RegisterNamedMob(194438, {
     name = "Khomuur",
     subtitle = "Ottuk",
@@ -8668,7 +8485,6 @@ NS.RegisterNamedMob(194438, {
         { "Status", "Killable" },
     },
     summary = [=[Khomuur is an ottuk located in the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392317,
@@ -8698,7 +8514,7 @@ NS.RegisterNamedMob(194438, {
 -- === END: 194438 ===
 
 -- === ENTRY: 194544 ===
--- generated: 913113b5a058
+-- generated: dc191f4b0d07
 NS.RegisterNamedMob(194544, {
     name = "Konkhular",
     subtitle = "Rockfang",
@@ -8714,7 +8530,6 @@ NS.RegisterNamedMob(194544, {
     summary = [=[
         Konkhular is a rockfang located in a small cave by a river just south of the Wanderer's Steppe in the Ohn'ahran Plains. He has evaded Clan Shikaar's hunters for months thanks to his pelt, which camouflages him among his rocky surroundings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374029,
@@ -8760,7 +8575,7 @@ NS.RegisterNamedMob(205154, {
 -- === END: 205154 ===
 
 -- === ENTRY: 190032 ===
--- generated: b56d02a16af1
+-- generated: ac458a6e6efb
 NS.RegisterNamedMob(190032, {
     name = "Maddened Proto-Drake",
     subtitle = "Proto-dragon · Primalists",
@@ -8777,7 +8592,6 @@ NS.RegisterNamedMob(190032, {
     summary = [=[
         Maddened Proto-Drake is an air-infused proto-dragon located at Sagecrest Pines in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369506,
@@ -8798,7 +8612,7 @@ NS.RegisterNamedMob(190032, {
 -- === END: 190032 ===
 
 -- === ENTRY: 197009 ===
--- generated: 6da3d09d603b
+-- generated: a12110c485d4
 NS.RegisterNamedMob(197009, {
     name = "Liskheszaera",
     subtitle = "Vorquin",
@@ -8812,7 +8626,6 @@ NS.RegisterNamedMob(197009, {
         { "Status", "Killable" },
     },
     summary = [=[Liskheszaera is a vorquin located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384629,
@@ -8856,7 +8669,7 @@ NS.RegisterNamedMob(197009, {
 -- === END: 197009 ===
 
 -- === ENTRY: 201540 ===
--- generated: ed2afc017479
+-- generated: e1a09694e4d1
 NS.RegisterNamedMob(201540, {
     name = "Lurgan",
     subtitle = "Centaur · Clan Nokhud",
@@ -8871,7 +8684,6 @@ NS.RegisterNamedMob(201540, {
         { "Status", "Killable" },
     },
     summary = [=[Lurgan is a centaur located in Nokhudon Hold in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -8933,7 +8745,7 @@ NS.RegisterNamedMob(201540, {
 -- === END: 201540 ===
 
 -- === ENTRY: 201625 ===
--- generated: c6da1863ba84
+-- generated: 809ade2437f8
 NS.RegisterNamedMob(201625, {
     name = "Forgemaster Kraglin",
     subtitle = "Djaradin",
@@ -8951,7 +8763,6 @@ NS.RegisterNamedMob(201625, {
 
         Kraglin is eventually slain by adventurers as part of their efforts, and Igira swears their deaths to avenge her apprentice.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413134,
@@ -8976,7 +8787,7 @@ NS.RegisterNamedMob(201625, {
 -- === END: 201625 ===
 
 -- === ENTRY: 196835 ===
--- generated: cdb2d999e1cf
+-- generated: 9eddd0d69e30
 NS.RegisterNamedMob(196835, {
     name = "Huntmaster Kroshk",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -8991,7 +8802,6 @@ NS.RegisterNamedMob(196835, {
         { "Status", "Killable" },
     },
     summary = [=[Huntmaster Kroshk is a centaur in Nokhudon Hold in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396316,
@@ -9026,7 +8836,7 @@ NS.RegisterNamedMob(196835, {
 -- === END: 196835 ===
 
 -- === ENTRY: 193725 ===
--- generated: a6f8deb1a9ba
+-- generated: 7a7c0921aaba
 NS.RegisterNamedMob(193725, {
     name = "Karkidan",
     subtitle = "Armoredon",
@@ -9040,7 +8850,6 @@ NS.RegisterNamedMob(193725, {
         { "Status", "Killable" },
     },
     summary = [=[Karkidan is an armoredon located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396807,
@@ -9060,7 +8869,7 @@ NS.RegisterNamedMob(193725, {
 -- === END: 193725 ===
 
 -- === ENTRY: 190751 ===
--- generated: 3a25431b7785
+-- generated: c5865ea96198
 NS.RegisterNamedMob(190751, {
     name = "Earthrender Kasrak",
     subtitle = "Tarasek",
@@ -9076,7 +8885,6 @@ NS.RegisterNamedMob(190751, {
     summary = [=[
         Earthrender Kasrak is a tarasek that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396775,
@@ -9097,7 +8905,7 @@ NS.RegisterNamedMob(190751, {
 -- === END: 190751 ===
 
 -- === ENTRY: 189926 ===
--- generated: 1d93e783dff2
+-- generated: 29d50e9041c1
 NS.RegisterNamedMob(189926, {
     name = "Kaighan Scout",
     subtitle = "Centaur · Clan Kaighan",
@@ -9113,7 +8921,6 @@ NS.RegisterNamedMob(189926, {
         { "Status", "Killable" },
     },
     summary = [=[Kaighan Scouts are centaur found at and just southeast of the Kaighan Camp on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372839,
@@ -9141,7 +8948,7 @@ NS.RegisterNamedMob(189926, {
 -- === END: 189926 ===
 
 -- === ENTRY: 196272 ===
--- generated: 0ca22692c005
+-- generated: be583931dd13
 NS.RegisterNamedMob(196272, {
     name = "Lost Armoredon",
     subtitle = "Armoredon",
@@ -9157,7 +8964,6 @@ NS.RegisterNamedMob(196272, {
     summary = [=[
         The Lost Armoredon is an armoredon found inside a small cave with entrance at at the Sylvan Glade on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396805,
@@ -9183,7 +8989,7 @@ NS.RegisterNamedMob(196272, {
 -- === END: 196272 ===
 
 -- === ENTRY: 192594 ===
--- generated: 5793ce7a4c5e
+-- generated: f7d22e417aad
 NS.RegisterNamedMob(192594, {
     name = "Lounging Mudstomper",
     subtitle = "Riverbeast",
@@ -9199,7 +9005,6 @@ NS.RegisterNamedMob(192594, {
     summary = [=[
         Lounging Mudstompers are riverbeasts found at the eastern part of the Mirror of the Sky on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -9218,7 +9023,7 @@ NS.RegisterNamedMob(192594, {
 -- === END: 192594 ===
 
 -- === ENTRY: 193173 ===
--- generated: 0cd9cfc4ce38
+-- generated: 49c2275e81b0
 NS.RegisterNamedMob(193173, {
     name = "Mikrin of the Raging Winds",
     subtitle = "Vulpera · Primalists",
@@ -9233,7 +9038,6 @@ NS.RegisterNamedMob(193173, {
         { "Status", "Killable" },
     },
     summary = [=[Mikrin of the Raging Winds is a vulpera located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395148,
@@ -9275,7 +9079,7 @@ NS.RegisterNamedMob(193173, {
 -- === END: 193173 ===
 
 -- === ENTRY: 191536 ===
--- generated: ea2357270852
+-- generated: cafb7d8bb05b
 NS.RegisterNamedMob(191536, {
     name = "Reclaimer Makko",
     subtitle = "Dracthyr · Sundered Flame",
@@ -9290,7 +9094,6 @@ NS.RegisterNamedMob(191536, {
         { "Status", "Killable" },
     },
     summary = [=[Reclaimer Makko is a dracthyr located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394680,
@@ -9324,7 +9127,7 @@ NS.RegisterNamedMob(191536, {
 -- === END: 191536 ===
 
 -- === ENTRY: 196913 ===
--- generated: 010ccda0d477
+-- generated: d47c4fb5c31f
 NS.RegisterNamedMob(196913, {
     name = "Mara'nar the Thunderous",
     subtitle = "Thunder lizard",
@@ -9338,7 +9141,6 @@ NS.RegisterNamedMob(196913, {
         { "Status", "Killable" },
     },
     summary = [=[Mara'nar the Thunderous is a thunder lizard located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395833,
@@ -9358,7 +9160,7 @@ NS.RegisterNamedMob(196913, {
 -- === END: 196913 ===
 
 -- === ENTRY: 195409 ===
--- generated: 4872d4150afa
+-- generated: 6479e7f162bd
 NS.RegisterNamedMob(195409, {
     name = "Makhra the Ashtouched",
     subtitle = "Phoenix",
@@ -9374,7 +9176,6 @@ NS.RegisterNamedMob(195409, {
     summary = [=[
         Makhra the Ashtouched is an ohuna-turned-phoenix rare elite mob occasionally found perched on top of the furnace at the top of Nokhudon Hold in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395097,
@@ -9400,7 +9201,7 @@ NS.RegisterNamedMob(195409, {
 -- === END: 195409 ===
 
 -- === ENTRY: 193215 ===
--- generated: 6b5ae57dc132
+-- generated: 3f1929631fa4
 NS.RegisterNamedMob(193215, {
     name = "Scaleseeker Mezeri",
     subtitle = "Dracthyr",
@@ -9416,7 +9217,6 @@ NS.RegisterNamedMob(193215, {
     summary = [=[
         Scaleseeker Mezeri is a corrupted dracthyr located in the Ancient Bough in the Ohn'ahran Plains. He is revealed by Dawnbell.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394139,
@@ -9457,7 +9257,7 @@ NS.RegisterNamedMob(193215, {
 -- === END: 193215 ===
 
 -- === ENTRY: 190905 ===
--- generated: 020afb2726a9
+-- generated: d295c8d4c883
 NS.RegisterNamedMob(190905, {
     name = "Meadowhoof Musken",
     subtitle = "Musken",
@@ -9472,7 +9272,6 @@ NS.RegisterNamedMob(190905, {
         { "Status", "Killable" },
     },
     summary = [=[Meadowhoof Musken are musken located west of Timberstep Outpost in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -9486,7 +9285,7 @@ NS.RegisterNamedMob(190905, {
 -- === END: 190905 ===
 
 -- === ENTRY: 188704 ===
--- generated: 3e0ac0cb713e
+-- generated: 1ed097841027
 NS.RegisterNamedMob(188704, {
     name = "Maneet",
     subtitle = "Riverbeast",
@@ -9500,7 +9299,6 @@ NS.RegisterNamedMob(188704, {
         { "Status", "Killable" },
     },
     summary = [=[Maneet is a riverbeast located at the Field of Ferocity in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -9534,7 +9332,7 @@ NS.RegisterNamedMob(188704, {
 -- === END: 188704 ===
 
 -- === ENTRY: 193212 ===
--- generated: 0b1e2c544a31
+-- generated: d0fd95f9af4f
 NS.RegisterNamedMob(193212, {
     name = "Malsegan",
     subtitle = "Armoredon",
@@ -9548,7 +9346,6 @@ NS.RegisterNamedMob(193212, {
         { "Status", "Killable" },
     },
     summary = [=[Malsegan is an armoredon located at the Watering Hole in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397092,
@@ -9587,7 +9384,7 @@ NS.RegisterNamedMob(193212, {
 -- === END: 193212 ===
 
 -- === ENTRY: 196324 ===
--- generated: 8b3f2a8b26bd
+-- generated: ea905d29523c
 NS.RegisterNamedMob(196324, {
     name = "Milah the Galedancer",
     subtitle = "Slyvern",
@@ -9603,7 +9400,6 @@ NS.RegisterNamedMob(196324, {
     summary = [=[
         Milah the Galedancer is a slyvern that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377421,
@@ -9665,7 +9461,7 @@ NS.RegisterNamedMob(191478, {
 -- === END: 191478 ===
 
 -- === ENTRY: 196212 ===
--- generated: d14855058a72
+-- generated: fca2057a9053
 NS.RegisterNamedMob(196212, {
     name = "Meddlesome Goat",
     subtitle = "Goat",
@@ -9679,7 +9475,6 @@ NS.RegisterNamedMob(196212, {
         { "Status", "Killable" },
     },
     summary = [=[Meddlesome Goats are goats found near the Forkriver Crossing on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -9699,7 +9494,7 @@ NS.RegisterNamedMob(196212, {
 -- === END: 196212 ===
 
 -- === ENTRY: 195961 ===
--- generated: 9d1c75a18d09
+-- generated: 08f5d1909c45
 NS.RegisterNamedMob(195961, {
     name = "Mesmerized Healer",
     subtitle = "Gorloc",
@@ -9713,7 +9508,6 @@ NS.RegisterNamedMob(195961, {
         { "Status", "Killable" },
     },
     summary = [=[Mesmerized Healers are gorlocs found at Szar Skeleth on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377270,
@@ -9743,7 +9537,7 @@ NS.RegisterNamedMob(195961, {
 -- === END: 195961 ===
 
 -- === ENTRY: 194663 ===
--- generated: 46401ed07d45
+-- generated: 43f201ecaf6f
 NS.RegisterNamedMob(194663, {
     name = "Mirror Lurker",
     subtitle = "Riverbeast",
@@ -9757,7 +9551,6 @@ NS.RegisterNamedMob(194663, {
         { "Status", "Killable" },
     },
     summary = [=[Mirror Lurkers are riverbeasts found at the Mirror of the Sky on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -9796,7 +9589,7 @@ NS.RegisterNamedMob(194665, {
 -- === END: 194665 ===
 
 -- === ENTRY: 194666 ===
--- generated: b9e37f44ecde
+-- generated: 94940232b500
 NS.RegisterNamedMob(194666, {
     name = "Mirror Lurker Elder",
     subtitle = "Riverbeast",
@@ -9810,7 +9603,6 @@ NS.RegisterNamedMob(194666, {
         { "Status", "Killable" },
     },
     summary = [=[Mirror Lurker Elders are riverbeasts found at the Mirror of the Sky on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -9834,7 +9626,7 @@ NS.RegisterNamedMob(194666, {
 -- === END: 194666 ===
 
 -- === ENTRY: 193395 ===
--- generated: 1fbe8fc86a1b
+-- generated: c152bab7472e
 NS.RegisterNamedMob(193395, {
     name = "Mosshair Mammoth",
     subtitle = "Mammoth",
@@ -9848,7 +9640,6 @@ NS.RegisterNamedMob(193395, {
         { "Status", "Killable" },
     },
     summary = [=[Mosshair Mammoths are mammoths located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392239,
@@ -9889,7 +9680,7 @@ NS.RegisterNamedMob(195712, {
 -- === END: 195712 ===
 
 -- === ENTRY: 193394 ===
--- generated: baddd856a127
+-- generated: eda690ac568a
 NS.RegisterNamedMob(193394, {
     name = "Mosshair Bull",
     subtitle = "Mammoth",
@@ -9903,7 +9694,6 @@ NS.RegisterNamedMob(193394, {
         { "Status", "Killable" },
     },
     summary = [=[Mosshair Bulls are mammoths located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394833,
@@ -9929,7 +9719,7 @@ NS.RegisterNamedMob(193394, {
 -- === END: 193394 ===
 
 -- === ENTRY: 195762 ===
--- generated: 16bb2f634419
+-- generated: 015d48d4e58d
 NS.RegisterNamedMob(195762, {
     name = "Mossy Gulper",
     subtitle = "Hornswog",
@@ -9943,7 +9733,6 @@ NS.RegisterNamedMob(195762, {
         { "Status", "Killable" },
     },
     summary = [=[Mossy Gulpers are hornswogs located in the Shikaar Highlands in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396739,
@@ -9969,7 +9758,7 @@ NS.RegisterNamedMob(195762, {
 -- === END: 195762 ===
 
 -- === ENTRY: 186308 ===
--- generated: 38d8ebe9a9a9
+-- generated: 53f6da7c0853
 NS.RegisterNamedMob(186308, {
     name = "Mud Snapper",
     subtitle = "Turtle",
@@ -9983,7 +9772,6 @@ NS.RegisterNamedMob(186308, {
         { "Status", "Killable" },
     },
     summary = [=[Mud Snappers are turtles located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -10001,7 +9789,7 @@ NS.RegisterNamedMob(186308, {
 -- === END: 186308 ===
 
 -- === ENTRY: 193723 ===
--- generated: df5fbdf686b0
+-- generated: 142fad23041e
 NS.RegisterNamedMob(193723, {
     name = "Mossy Armoredon",
     subtitle = "Armoredon",
@@ -10017,7 +9805,6 @@ NS.RegisterNamedMob(193723, {
     summary = [=[
         Mossy Armoredons are armoredons located in a cave southeast of Ohn'iri Springs in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -10051,7 +9838,7 @@ NS.RegisterNamedMob(187802, {
 -- === END: 187802 ===
 
 -- === ENTRY: 186679 ===
--- generated: 1559302cb579
+-- generated: 41766baeedac
 NS.RegisterNamedMob(186679, {
     name = "Mudfin Shaman",
     subtitle = "Gorloc · Mudfin tribe",
@@ -10067,7 +9854,6 @@ NS.RegisterNamedMob(186679, {
         { "Status", "Killable" },
     },
     summary = [=[Mudfin Shamans are gorlocs located in Mudfin Village in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217260,
@@ -10101,7 +9887,7 @@ NS.RegisterNamedMob(186679, {
 -- === END: 186679 ===
 
 -- === ENTRY: 186690 ===
--- generated: 07837b2c4810
+-- generated: a496eb0f29e4
 NS.RegisterNamedMob(186690, {
     name = "Mudfin Mudrunner",
     subtitle = "Gorloc · Mudfin tribe",
@@ -10116,7 +9902,6 @@ NS.RegisterNamedMob(186690, {
         { "Status", "Killable" },
     },
     summary = [=[Mudfin Mudrunners are gorlocs located in Mudfin Village in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373034,
@@ -10141,7 +9926,7 @@ NS.RegisterNamedMob(186690, {
 -- === END: 186690 ===
 
 -- === ENTRY: 186669 ===
--- generated: 3c62af802542
+-- generated: 85743eefa4af
 NS.RegisterNamedMob(186669, {
     name = "Mudfin Salamancer",
     subtitle = "Gorloc · Mudfin tribe",
@@ -10156,7 +9941,6 @@ NS.RegisterNamedMob(186669, {
         { "Status", "Killable" },
     },
     summary = [=[Mudfin Salamancers are gorlocs located in Mudfin Village in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373051,
@@ -10179,7 +9963,7 @@ NS.RegisterNamedMob(186669, {
 -- === END: 186669 ===
 
 -- === ENTRY: 195892 ===
--- generated: 9be5b415e8d1
+-- generated: 6972a1cd1b0b
 NS.RegisterNamedMob(195892, {
     name = "Mother Duck",
     subtitle = "Duck",
@@ -10193,7 +9977,6 @@ NS.RegisterNamedMob(195892, {
         { "Status", "Killable" },
     },
     summary = [=[Mother Ducks are ducks located in Stonefray Falls in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -10216,7 +9999,7 @@ NS.RegisterNamedMob(195892, {
 -- === END: 195892 ===
 
 -- === ENTRY: 189872 ===
--- generated: b62b203cd3f1
+-- generated: 77558b0aca1e
 NS.RegisterNamedMob(189872, {
     name = "Nakiin the Shatterer",
     subtitle = "Centaur · Clan Nokhud",
@@ -10233,7 +10016,6 @@ NS.RegisterNamedMob(189872, {
     summary = [=[
         Nakiin the Shatterer is a centaur that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -10257,7 +10039,7 @@ NS.RegisterNamedMob(189872, {
 -- === END: 189872 ===
 
 -- === ENTRY: 187747 ===
--- generated: 8e62f7b2ce3a
+-- generated: c441d1df8d02
 NS.RegisterNamedMob(187747, {
     name = "Mossy Boulderfoot",
     subtitle = "Mountain giant",
@@ -10271,7 +10053,6 @@ NS.RegisterNamedMob(187747, {
         { "Status", "Killable" },
     },
     summary = [=[The Mossy Boulderfoot is a mountain giant found at the Sundapple Copse on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388211,
@@ -10327,7 +10108,7 @@ NS.RegisterNamedMob(196523, {
 -- === END: 196523 ===
 
 -- === ENTRY: 196524 ===
--- generated: 75a604096a8c
+-- generated: dae0f21c7035
 NS.RegisterNamedMob(196524, {
     name = "Mudpaw Pup",
     subtitle = "Ottuk",
@@ -10343,7 +10124,6 @@ NS.RegisterNamedMob(196524, {
     summary = [=[
         Mudpaw Pups are ottuks found at Teerakai on the Ohn'ahran Plains. A friendly one is also found at Gelikyr Post in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -10357,7 +10137,7 @@ NS.RegisterNamedMob(196524, {
 -- === END: 196524 ===
 
 -- === ENTRY: 192597 ===
--- generated: 3b25f8abceec
+-- generated: 66d942b2f371
 NS.RegisterNamedMob(192597, {
     name = "Mudstomper Bull",
     subtitle = "Riverbeast",
@@ -10373,7 +10153,6 @@ NS.RegisterNamedMob(192597, {
     summary = [=[
         Mudstomper Bulls are riverbeasts found at the eastern part of the Mirror of the Sky on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -10419,7 +10198,7 @@ NS.RegisterNamedMob(192596, {
 -- === END: 192596 ===
 
 -- === ENTRY: 190961 ===
--- generated: 09c33dee43aa
+-- generated: 90750ff14b37
 NS.RegisterNamedMob(190961, {
     name = "Mudwalker Salamanther",
     subtitle = "Salamanther",
@@ -10433,7 +10212,6 @@ NS.RegisterNamedMob(190961, {
         { "Status", "Killable" },
     },
     summary = [=[Mudwalker Salamanthers are salamanthers found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385024,
@@ -10453,7 +10231,7 @@ NS.RegisterNamedMob(190961, {
 -- === END: 190961 ===
 
 -- === ENTRY: 195895 ===
--- generated: 69fb4f780780
+-- generated: fc1000d61351
 NS.RegisterNamedMob(195895, {
     name = "Nergazurai",
     subtitle = "Hornstrider",
@@ -10471,7 +10249,6 @@ NS.RegisterNamedMob(195895, {
 
         Muqur Rain-Touched was warned by his uncle of Nergazurai's sharp talons and venomous bite. However, while Muqur was out hunting, Nergazurai struck before he could react, leaving him with a nasty bite in his shoulder. He asks an adventurer for help gathering reagents to clean the wound, and tells them to be wary of Nergazurai, whose thirst for blood is unyielding.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396675,
@@ -10496,7 +10273,7 @@ NS.RegisterNamedMob(195895, {
 -- === END: 195895 ===
 
 -- === ENTRY: 195761 ===
--- generated: 093cd4107017
+-- generated: 86a769078ee3
 NS.RegisterNamedMob(195761, {
     name = "Nokhud Commander",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -10511,7 +10288,6 @@ NS.RegisterNamedMob(195761, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Commanders are centaur located at the Nokhud Approach in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -10548,7 +10324,7 @@ NS.RegisterNamedMob(195761, {
 -- === END: 195761 ===
 
 -- === ENTRY: 185353 ===
--- generated: b6fad13cab93
+-- generated: 944f0c7e981c
 NS.RegisterNamedMob(185353, {
     name = "Nokhud Huntmaster",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -10566,7 +10342,6 @@ NS.RegisterNamedMob(185353, {
     summary = [=[
         Nokhud Huntmasters are centaur located at Nokhudon Hold in the Ohn'ahran Plains and in the Nokhud Offensive. Some are followed around by Nokhud Wardogs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396316,
@@ -10622,7 +10397,7 @@ NS.RegisterNamedMob(185353, {
 -- === END: 185353 ===
 
 -- === ENTRY: 188707 ===
--- generated: f9f827fc38a0
+-- generated: 1cc54db17ccd
 NS.RegisterNamedMob(188707, {
     name = "Nightrot",
     subtitle = "Corrupted ancient",
@@ -10636,7 +10411,6 @@ NS.RegisterNamedMob(188707, {
         { "Status", "Killable" },
     },
     summary = [=[Nightrot is a corrupted ancient located in the Field of Ferocity in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394620,
@@ -10665,7 +10439,7 @@ NS.RegisterNamedMob(188707, {
 -- === END: 188707 ===
 
 -- === ENTRY: 193839 ===
--- generated: 5696af7dfa0d
+-- generated: 45fe8aa0e966
 NS.RegisterNamedMob(193839, {
     name = "Nokhud Dominator",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -10680,7 +10454,6 @@ NS.RegisterNamedMob(193839, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Dominators are centaur located in the Shikaar Highlands in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389947,
@@ -10728,7 +10501,7 @@ NS.RegisterNamedMob(193839, {
 -- === END: 193839 ===
 
 -- === ENTRY: 195758 ===
--- generated: 1bf1f3c3de74
+-- generated: 8e6fb4342018
 NS.RegisterNamedMob(195758, {
     name = "Nokhud Harrier",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -10745,7 +10518,6 @@ NS.RegisterNamedMob(195758, {
     summary = [=[
         Nokhud Harriers are centaur located at the Nokhud Approach in the Ohn'ahran Plains. Some are followed around by Bloodcrazed Warhounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372839,
@@ -10793,7 +10565,7 @@ NS.RegisterNamedMob(195758, {
 -- === END: 195758 ===
 
 -- === ENTRY: 192367 ===
--- generated: 49123b1ab113
+-- generated: e15c97182053
 NS.RegisterNamedMob(192367, {
     name = "Nokhud Galebringer",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -10811,7 +10583,6 @@ NS.RegisterNamedMob(192367, {
     summary = [=[
         Nokhud Galebringers are centaur located in the Shikaar Highlands in the Ohn'ahran Plains. They are found enveloping Children of Ohn'ahra in winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369050,
@@ -10872,7 +10643,7 @@ NS.RegisterNamedMob(189248, {
 -- === END: 189248 ===
 
 -- === ENTRY: nokhud_brute ===
--- generated: e22beccd3b62
+-- generated: 2bf82655ea5c
 NS.RegisterNamedMob("nokhud_brute", {
     name = "Nokhud Brute",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -10889,7 +10660,6 @@ NS.RegisterNamedMob("nokhud_brute", {
     summary = [=[
         Nokhud Huntmasters are centaur located at Nokhudon Hold and Maruukai in the Ohn'ahran Plains and in the Nokhud Offensive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -10955,7 +10725,7 @@ NS.RegisterNamedMob("nokhud_brute", {
 -- === END: nokhud_brute ===
 
 -- === ENTRY: 192340 ===
--- generated: 9fa31e1bf673
+-- generated: 4ec852290d49
 NS.RegisterNamedMob(192340, {
     name = "Nokhud Apprentice",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -10973,7 +10743,6 @@ NS.RegisterNamedMob(192340, {
     summary = [=[
         Nokhud Apprentices are centaur located at Nokhudon Hold in the Ohn'ahran Plains and in the Nokhud Offensive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396313,
@@ -11021,7 +10790,7 @@ NS.RegisterNamedMob(192340, {
 -- === END: 192340 ===
 
 -- === ENTRY: 201539 ===
--- generated: 1f8a0e686520
+-- generated: ee0255835f60
 NS.RegisterNamedMob(201539, {
     name = "Stormcaller Narkena",
     subtitle = "Centaur · Clan Nokhud",
@@ -11036,7 +10805,6 @@ NS.RegisterNamedMob(201539, {
         { "Status", "Killable" },
     },
     summary = [=[Stormcaller Narkena is a centaur located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396313,
@@ -11092,7 +10860,7 @@ NS.RegisterNamedMob(201539, {
 -- === END: 201539 ===
 
 -- === ENTRY: 192020 ===
--- generated: 87be73705e64
+-- generated: 16aeff49da81
 NS.RegisterNamedMob(192020, {
     name = "Eaglemaster Niraak",
     subtitle = "Centaur · Clan Nokhud",
@@ -11107,7 +10875,6 @@ NS.RegisterNamedMob(192020, {
         { "Status", "Killable" },
     },
     summary = [=[Eaglemaster Niraak is a centaur located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394440,
@@ -11150,7 +10917,7 @@ NS.RegisterNamedMob(192020, {
 -- === END: 192020 ===
 
 -- === ENTRY: 187842 ===
--- generated: 0dc438bda5ae
+-- generated: e584aa39ca9d
 NS.RegisterNamedMob(187842, {
     name = "Nokhud Goliath",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -11165,7 +10932,6 @@ NS.RegisterNamedMob(187842, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Goliaths are centaurs located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -11200,7 +10966,7 @@ NS.RegisterNamedMob(187842, {
 -- === END: 187842 ===
 
 -- === ENTRY: 187150 ===
--- generated: 64c27f163bc7
+-- generated: 917e4f8ce7d9
 NS.RegisterNamedMob(187150, {
     name = "Nokhud Betrayer",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -11215,7 +10981,6 @@ NS.RegisterNamedMob(187150, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Betrayers are centaur located in Maruukai in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -11256,7 +11021,7 @@ NS.RegisterNamedMob(186117, {
 -- === END: 186117 ===
 
 -- === ENTRY: 191051 ===
--- generated: ef9dfe8d04fa
+-- generated: cecb6cc4bcdd
 NS.RegisterNamedMob(191051, {
     name = "Nimblewing Slyvern",
     subtitle = "Slyvern",
@@ -11272,7 +11037,6 @@ NS.RegisterNamedMob(191051, {
     summary = [=[
         Nimblewing Slyverns are slyverns found at the Primordial Vale and Storm Scar on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375988,
@@ -11290,7 +11054,7 @@ NS.RegisterNamedMob(191051, {
 -- === END: 191051 ===
 
 -- === ENTRY: 192938 ===
--- generated: 475afb673151
+-- generated: 8be079215a26
 NS.RegisterNamedMob(192938, {
     name = "Nimblewing Striker",
     subtitle = "Slyvern",
@@ -11304,7 +11068,6 @@ NS.RegisterNamedMob(192938, {
         { "Status", "Killable" },
     },
     summary = [=[Nimblewing Strikers are slyverns found at the Primordial Vale on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377421,
@@ -11327,7 +11090,7 @@ NS.RegisterNamedMob(192938, {
 -- === END: 192938 ===
 
 -- === ENTRY: 188511 ===
--- generated: 0021a55a7d90
+-- generated: 58f17c51c83e
 NS.RegisterNamedMob(188511, {
     name = "Nokhud Desecrator",
     subtitle = "Centaur · Clan Nokhud",
@@ -11342,7 +11105,6 @@ NS.RegisterNamedMob(188511, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Desecrators are centaur found at the Eternal Kurgans on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -11374,7 +11136,7 @@ NS.RegisterNamedMob(188511, {
 -- === END: 188511 ===
 
 -- === ENTRY: nokhud_marauder ===
--- generated: d98a33a86fd7
+-- generated: 4aa564486eb3
 NS.RegisterNamedMob("nokhud_marauder", {
     name = "Nokhud Marauder",
     subtitle = "Centaur · Clan Nokhud",
@@ -11391,7 +11153,6 @@ NS.RegisterNamedMob("nokhud_marauder", {
     summary = [=[
         Nokhud Marauders are centaur found at the Mirror of the Sky on the Ohn'ahran Plains. They also spawn along the road at during Mystic Mystery after the player interacts with the Unidentified Centaur.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -11440,7 +11201,7 @@ NS.RegisterNamedMob("nokhud_marauder", {
 -- === END: nokhud_marauder ===
 
 -- === ENTRY: 186295 ===
--- generated: fe3209bd8763
+-- generated: 680a734db041
 NS.RegisterNamedMob(186295, {
     name = "Nokhud Mystic-Hunter",
     subtitle = "Centaur · Clan Nokhud",
@@ -11456,7 +11217,6 @@ NS.RegisterNamedMob(186295, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Mystic-Hunters are centaur found at the Mirror of the Sky on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372839,
@@ -11497,7 +11257,7 @@ NS.RegisterNamedMob(186295, {
 -- === END: 186295 ===
 
 -- === ENTRY: nokhud_wardog ===
--- generated: 54fa6c8ff464
+-- generated: 28e36d301e38
 NS.RegisterNamedMob("nokhud_wardog", {
     name = "Nokhud Wardog",
     subtitle = "Bakar · Clan Nokhud",
@@ -11514,7 +11274,6 @@ NS.RegisterNamedMob("nokhud_wardog", {
     summary = [=[
         Nokhud Wardogs are bakar located at Nokhudon Hold in the Ohn'ahran Plains and in the Nokhud Offensive. Some follow Nokhud Huntmasters around. They also spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -11539,7 +11298,7 @@ NS.RegisterNamedMob("nokhud_wardog", {
 -- === END: nokhud_wardog ===
 
 -- === ENTRY: nokhud_raider ===
--- generated: f1f67c4f604c
+-- generated: a46d51c35201
 NS.RegisterNamedMob("nokhud_raider", {
     name = "Nokhud Raider",
     subtitle = "Centaur · Clan Nokhud",
@@ -11556,7 +11315,6 @@ NS.RegisterNamedMob("nokhud_raider", {
     summary = [=[
         Nokhud Raiders are centaur located in various areas including the Horn of Drusahl in the Ohn'ahran Plains. They also spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -11623,7 +11381,7 @@ NS.RegisterNamedMob("nokhud_raider", {
 -- === END: nokhud_raider ===
 
 -- === ENTRY: 190968 ===
--- generated: 5ac037c95bd1
+-- generated: 3b110e92c877
 NS.RegisterNamedMob(190968, {
     name = "Norbett",
     subtitle = "Timbertooth",
@@ -11639,7 +11397,6 @@ NS.RegisterNamedMob(190968, {
     summary = [=[
         Norbett is a timbertooth located at the river near the Rockfang Ravine in the Ohn'ahran Plains during Grand Hunts. It spawns after kicking a part of the nearby Beaver Dam.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392159,
@@ -11667,7 +11424,7 @@ NS.RegisterNamedMob(190968, {
 -- === END: 190968 ===
 
 -- === ENTRY: 188231 ===
--- generated: a56107522dcc
+-- generated: 925f6333cadb
 NS.RegisterNamedMob(188231, {
     name = "Nokhud Stormlasher",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -11682,7 +11439,6 @@ NS.RegisterNamedMob(188231, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Stormlashers are centaur located at the Horn of Drusahl in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369050,
@@ -11719,7 +11475,7 @@ NS.RegisterNamedMob(188231, {
 -- === END: 188231 ===
 
 -- === ENTRY: nokhud_warhound ===
--- generated: 6b6a986988d0
+-- generated: 62ed9dd07afe
 NS.RegisterNamedMob("nokhud_warhound", {
     name = "Nokhud Warhound",
     subtitle = "Bakar · Clan Nokhud",
@@ -11734,7 +11490,6 @@ NS.RegisterNamedMob("nokhud_warhound", {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Warhounds are bakar located in the Ohn'ahran Plains and Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -11752,7 +11507,7 @@ NS.RegisterNamedMob("nokhud_warhound", {
 -- === END: nokhud_warhound ===
 
 -- === ENTRY: 185445 ===
--- generated: 7cdf3308f0fb
+-- generated: c6bda11b6626
 NS.RegisterNamedMob(185445, {
     name = "Nokhud Scavenger",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -11767,7 +11522,6 @@ NS.RegisterNamedMob(185445, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Scavengers are centaur located at the Horn of Drusahl in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391999,
@@ -11814,7 +11568,7 @@ NS.RegisterNamedMob(185445, {
 -- === END: 185445 ===
 
 -- === ENTRY: 193235 ===
--- generated: 2275ccf23e04
+-- generated: ffcc1ff393fa
 NS.RegisterNamedMob(193235, {
     name = "Oshigol",
     subtitle = "Mountain giant",
@@ -11830,7 +11584,6 @@ NS.RegisterNamedMob(193235, {
     summary = [=[
         Oshigol is a rare elite mountain giant that patrols outside of Maruukai to the north in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394843,
@@ -11857,7 +11610,7 @@ NS.RegisterNamedMob(193235, {
 -- === END: 193235 ===
 
 -- === ENTRY: 185357 ===
--- generated: a7b2de9bf89a
+-- generated: 4e11614c7901
 NS.RegisterNamedMob(185357, {
     name = "Nokhud Sentry",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -11873,7 +11626,6 @@ NS.RegisterNamedMob(185357, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Sentries are centaur located at Nokhudon Hold in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396330,
@@ -11924,7 +11676,7 @@ NS.RegisterNamedMob(185357, {
 -- === END: 185357 ===
 
 -- === ENTRY: nokhud_stormcaller ===
--- generated: caa455d702e2
+-- generated: 8fdc5bcb292c
 NS.RegisterNamedMob("nokhud_stormcaller", {
     name = "Nokhud Stormcaller",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -11941,7 +11693,6 @@ NS.RegisterNamedMob("nokhud_stormcaller", {
     summary = [=[
         Nokhud Stormcallers are centaur located at Nokhudon Hold in the Ohn'ahran Plains and in the Nokhud Offensive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396313,
@@ -12043,7 +11794,7 @@ NS.RegisterNamedMob(188341, {
 -- === END: 188341 ===
 
 -- === ENTRY: 191221 ===
--- generated: c1fd1579a732
+-- generated: ff7a80f59d50
 NS.RegisterNamedMob(191221, {
     name = "Nokhud Skirmisher",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -12058,7 +11809,6 @@ NS.RegisterNamedMob(191221, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Skirmishers are centaur located at the Storm Scar in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -12096,7 +11846,7 @@ NS.RegisterNamedMob(191221, {
 -- === END: 191221 ===
 
 -- === ENTRY: 191227 ===
--- generated: 6f79e35929e0
+-- generated: 658c56db6a50
 NS.RegisterNamedMob(191227, {
     name = "Nokhud Spearman",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -12112,7 +11862,6 @@ NS.RegisterNamedMob(191227, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Spearmen are centaur located at the Storm Scar in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372839,
@@ -12157,7 +11906,7 @@ NS.RegisterNamedMob(191227, {
 -- === END: 191227 ===
 
 -- === ENTRY: 193136 ===
--- generated: b7333149aefc
+-- generated: e2e288b8fbfd
 NS.RegisterNamedMob(193136, {
     name = "Scav Notail",
     subtitle = "Gnoll",
@@ -12171,7 +11920,6 @@ NS.RegisterNamedMob(193136, {
         { "Status", "Killable" },
     },
     summary = [=[Scav Notail is a gnoll located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372529,
@@ -12214,7 +11962,7 @@ NS.RegisterNamedMob(193136, {
 -- === END: 193136 ===
 
 -- === ENTRY: 187201 ===
--- generated: 62c30a04fbfe
+-- generated: bc0a65294abd
 NS.RegisterNamedMob(187201, {
     name = "Nokhud Reaver",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -12230,7 +11978,6 @@ NS.RegisterNamedMob(187201, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Reavers are centaur located in Maruukai in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -12248,7 +11995,7 @@ NS.RegisterNamedMob(187201, {
 -- === END: 187201 ===
 
 -- === ENTRY: 187149 ===
--- generated: 002f1f2b011e
+-- generated: 085054d3c007
 NS.RegisterNamedMob(187149, {
     name = "Nokhud Storm Adept",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -12264,7 +12011,6 @@ NS.RegisterNamedMob(187149, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Reavers are centaur located in Maruukai in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369050,
@@ -12309,7 +12055,7 @@ NS.RegisterNamedMob(187219, {
 -- === END: 187219 ===
 
 -- === ENTRY: 195514 ===
--- generated: b9b9ebf2fa00
+-- generated: b4a9134a4cc1
 NS.RegisterNamedMob(195514, {
     name = "Nubagh",
     subtitle = "Duck",
@@ -12323,7 +12069,6 @@ NS.RegisterNamedMob(195514, {
         { "Status", "Killable" },
     },
     summary = [=[Nubagh is a duck located east of Maruukai in the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -12407,7 +12152,7 @@ NS.RegisterNamedMob(186356, {
 -- === END: 186356 ===
 
 -- === ENTRY: 187937 ===
--- generated: 8b38314128fe
+-- generated: 62169ab4f6d0
 NS.RegisterNamedMob(187937, {
     name = "Plainswalker Bull",
     subtitle = "Mammoth",
@@ -12421,7 +12166,6 @@ NS.RegisterNamedMob(187937, {
         { "Status", "Killable" },
     },
     summary = [=[Plainswalker Bulls are mammoths located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394833,
@@ -12444,7 +12188,7 @@ NS.RegisterNamedMob(187937, {
 -- === END: 187937 ===
 
 -- === ENTRY: 196413 ===
--- generated: bd21d6d02726
+-- generated: cddb00bc7047
 NS.RegisterNamedMob(196413, {
     name = "Pinehoof Stag",
     subtitle = "Stag",
@@ -12458,7 +12202,6 @@ NS.RegisterNamedMob(196413, {
         { "Status", "Killable" },
     },
     summary = [=[Pinehoof Stags are stags located in the Shikaar Highlands in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -12472,7 +12215,7 @@ NS.RegisterNamedMob(196413, {
 -- === END: 196413 ===
 
 -- === ENTRY: 193384 ===
--- generated: 1100e8cd0d95
+-- generated: 290f6850b632
 NS.RegisterNamedMob(193384, {
     name = "Plains Rockfang",
     subtitle = "Rockfang",
@@ -12487,7 +12230,6 @@ NS.RegisterNamedMob(193384, {
         { "Status", "Killable" },
     },
     summary = [=[Plains Rockfangs are rockfangs located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -12510,7 +12252,7 @@ NS.RegisterNamedMob(193384, {
 -- === END: 193384 ===
 
 -- === ENTRY: 191496 ===
--- generated: 9162d01a1887
+-- generated: 7fc1eb1aef78
 NS.RegisterNamedMob(191496, {
     name = "Pinehoof Doe",
     subtitle = "Deer",
@@ -12525,7 +12267,6 @@ NS.RegisterNamedMob(191496, {
         { "Status", "Killable" },
     },
     summary = [=[Pinehoof Does are deer located in the Shikaar Highlands in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -12567,7 +12308,7 @@ NS.RegisterNamedMob(198887, {
 -- === END: 198887 ===
 
 -- === ENTRY: 187939 ===
--- generated: 2ca4ced966bd
+-- generated: ed1a75521481
 NS.RegisterNamedMob(187939, {
     name = "Plainswalker Calf",
     subtitle = "Mammoth",
@@ -12582,7 +12323,6 @@ NS.RegisterNamedMob(187939, {
         { "Status", "Killable" },
     },
     summary = [=[Plainswalker Calves are mammoths located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -12603,7 +12343,7 @@ NS.RegisterNamedMob(187939, {
 -- === END: 187939 ===
 
 -- === ENTRY: 193595 ===
--- generated: cdd3b328af0d
+-- generated: 9db746bb0d3e
 NS.RegisterNamedMob(193595, {
     name = "Pinehoof Bull",
     subtitle = "Bruffalon",
@@ -12617,7 +12357,6 @@ NS.RegisterNamedMob(193595, {
         { "Status", "Killable" },
     },
     summary = [=[Pinehoof Bulls are bruffalon located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -12635,7 +12374,7 @@ NS.RegisterNamedMob(193595, {
 -- === END: 193595 ===
 
 -- === ENTRY: 193719 ===
--- generated: 52287818f621
+-- generated: f631b7760314
 NS.RegisterNamedMob(193719, {
     name = "Pinehoof Cow",
     subtitle = "Bruffalon",
@@ -12649,7 +12388,6 @@ NS.RegisterNamedMob(193719, {
         { "Status", "Killable" },
     },
     summary = [=[Pinehoof Cows are bruffalon located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -12663,7 +12401,7 @@ NS.RegisterNamedMob(193719, {
 -- === END: 193719 ===
 
 -- === ENTRY: 193353 ===
--- generated: 34f9d2696f8d
+-- generated: c4cf018989fd
 NS.RegisterNamedMob(193353, {
     name = "Plainsbound Slyvern",
     subtitle = "Slyvern",
@@ -12677,7 +12415,6 @@ NS.RegisterNamedMob(193353, {
         { "Status", "Killable" },
     },
     summary = [=[Plainsbound Slyverns are slyverns located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375988,
@@ -12691,7 +12428,7 @@ NS.RegisterNamedMob(193353, {
 -- === END: 193353 ===
 
 -- === ENTRY: 194351 ===
--- generated: 9e4b2c96f3c5
+-- generated: 9266bcf1e403
 NS.RegisterNamedMob(194351, {
     name = "Parched Broadhoof",
     subtitle = "Bruffalon",
@@ -12705,7 +12442,6 @@ NS.RegisterNamedMob(194351, {
         { "Status", "Killable" },
     },
     summary = [=[Parched Broadhooves are bruffalon that spawn at around on the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -12724,7 +12460,7 @@ NS.RegisterNamedMob(194351, {
 -- === END: 194351 ===
 
 -- === ENTRY: 194352 ===
--- generated: 5334d2220587
+-- generated: 7c6b53863c50
 NS.RegisterNamedMob(194352, {
     name = "Parched Broadhoof Bull",
     subtitle = "Bruffalon",
@@ -12740,7 +12476,6 @@ NS.RegisterNamedMob(194352, {
     summary = [=[
         Parched Broadhoof Bulls are bruffalon that spawn at around on the Ohn'ahran Plains during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374137,
@@ -12786,7 +12521,7 @@ NS.RegisterNamedMob(196274, {
 -- === END: 196274 ===
 
 -- === ENTRY: 189935 ===
--- generated: a7f0d2f8e5d4
+-- generated: 241cc991b040
 NS.RegisterNamedMob(189935, {
     name = "Pack Beast (Ohn'ahran Plains)",
     subtitle = "Musken",
@@ -12800,7 +12535,6 @@ NS.RegisterNamedMob(189935, {
         { "Status", "Killable" },
     },
     summary = [=[Pack Beasts are musken found at the Kaighan Camp on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -12834,7 +12568,7 @@ NS.RegisterNamedMob(193636, {
 -- === END: 193636 ===
 
 -- === ENTRY: 195261 ===
--- generated: ccebf82647ca
+-- generated: bf227d1d399a
 NS.RegisterNamedMob(195261, {
     name = "Plains Bull",
     subtitle = "Bruffalon",
@@ -12848,7 +12582,6 @@ NS.RegisterNamedMob(195261, {
         { "Status", "Killable" },
     },
     summary = [=[Plains Bulls are bruffalon found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -12867,7 +12600,7 @@ NS.RegisterNamedMob(195261, {
 -- === END: 195261 ===
 
 -- === ENTRY: 195256 ===
--- generated: dbeb624362ee
+-- generated: 88684519c842
 NS.RegisterNamedMob(195256, {
     name = "Plains Moose",
     subtitle = "Bruffalon",
@@ -12881,7 +12614,6 @@ NS.RegisterNamedMob(195256, {
         { "Status", "Killable" },
     },
     summary = [=[Plains Moose are bruffalon found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -12895,7 +12627,7 @@ NS.RegisterNamedMob(195256, {
 -- === END: 195256 ===
 
 -- === ENTRY: 193403 ===
--- generated: 9beae98ee383
+-- generated: c24fc68bf3ef
 NS.RegisterNamedMob(193403, {
     name = "Plains Musken",
     subtitle = "Musken",
@@ -12909,7 +12641,6 @@ NS.RegisterNamedMob(193403, {
         { "Status", "Killable" },
     },
     summary = [=[Plains Musken are musken found at around on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -12952,7 +12683,7 @@ NS.RegisterNamedMob(200513, {
 -- === END: 200513 ===
 
 -- === ENTRY: 191203 ===
--- generated: 411abdd6d3dc
+-- generated: 723b1dbf1cf1
 NS.RegisterNamedMob(191203, {
     name = "Pleasant Hart",
     subtitle = "Vorquin",
@@ -12969,7 +12700,6 @@ NS.RegisterNamedMob(191203, {
     summary = [=[
         Pleasant Harts are vorquin located at Pleasant Hill and South Hold Gate in Thaldraszus and the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -12988,7 +12718,7 @@ NS.RegisterNamedMob(191203, {
 -- === END: 191203 ===
 
 -- === ENTRY: 190906 ===
--- generated: 14876992ca0e
+-- generated: a7b5a19c47a2
 NS.RegisterNamedMob(190906, {
     name = "Plainswalker Mammoth",
     subtitle = "Mammoth",
@@ -13003,7 +12733,6 @@ NS.RegisterNamedMob(190906, {
         { "Status", "Killable" },
     },
     summary = [=[Plainswalker Mammoths are mammoths located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392239,
@@ -13029,7 +12758,7 @@ NS.RegisterNamedMob(190906, {
 -- === END: 190906 ===
 
 -- === ENTRY: 182211 ===
--- generated: fe9ce1f075f1
+-- generated: 450b0cb1ea97
 NS.RegisterNamedMob(182211, {
     name = "Primal Fire Elemental (Ohn'ahran Plains)",
     subtitle = "Fire elemental",
@@ -13046,7 +12775,6 @@ NS.RegisterNamedMob(182211, {
     summary = [=[
         Three Primal Fire Elementals spawn on Thunderspine Ridge in the Ohn'ahran Plains as the first wave of enemies during Himia, the Blessed (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -13071,7 +12799,7 @@ NS.RegisterNamedMob(182211, {
 -- === END: 182211 ===
 
 -- === ENTRY: 190653 ===
--- generated: 96c77b550f06
+-- generated: 0e8c74ba9c7c
 NS.RegisterNamedMob(190653, {
     name = "Primalist Flamecaller",
     subtitle = "Primalists",
@@ -13086,7 +12814,6 @@ NS.RegisterNamedMob(190653, {
     summary = [=[
         Primalist Flamecallers are night elves and blood elves who spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378012,
@@ -13141,7 +12868,7 @@ NS.RegisterNamedMob(192347, {
 -- === END: 192347 ===
 
 -- === ENTRY: 191950 ===
--- generated: 672349418d46
+-- generated: 4950461041ae
 NS.RegisterNamedMob(191950, {
     name = "Porta the Overgrown",
     subtitle = "Corrupted ancient",
@@ -13157,7 +12884,6 @@ NS.RegisterNamedMob(191950, {
     summary = [=[
         Porta the Overgrown is a secret rare that can be summoned in the cave at under Windsong Rise by using 5x Enriched Soil on the Odd Mushroom in the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394620,
@@ -13175,7 +12901,7 @@ NS.RegisterNamedMob(191950, {
 -- === END: 191950 ===
 
 -- === ENTRY: 195117 ===
--- generated: 2a36bf5d7171
+-- generated: 5454f14b0ed9
 NS.RegisterNamedMob(195117, {
     name = "Pond Duck",
     subtitle = "Duck",
@@ -13192,7 +12918,6 @@ NS.RegisterNamedMob(195117, {
     summary = [=[
         Pond Ducks are ducks located with Pond Ducklings in Sylvan Glade and northeast of Teerakai in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -13229,7 +12954,7 @@ NS.RegisterNamedMob(195263, {
 -- === END: 195263 ===
 
 -- === ENTRY: 193482 ===
--- generated: 684378c4fb97
+-- generated: ba8d0987b735
 NS.RegisterNamedMob(193482, {
     name = "Primalist Stormsage",
     subtitle = "Primalists",
@@ -13245,7 +12970,6 @@ NS.RegisterNamedMob(193482, {
     summary = [=[
         Primalist Stormsages are night elves and vulpera located in the Shikaar Highlands in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369050,
@@ -13267,7 +12991,7 @@ NS.RegisterNamedMob(193482, {
 -- === END: 193482 ===
 
 -- === ENTRY: 190946 ===
--- generated: ea5e74e2bcb4
+-- generated: f686205f9e57
 NS.RegisterNamedMob(190946, {
     name = "Primalist Tempest",
     subtitle = "Primalists",
@@ -13282,7 +13006,6 @@ NS.RegisterNamedMob(190946, {
     summary = [=[
         Primalist Tempests are night elves and vulpera located at the Horn of Drusahl in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377765,
@@ -13319,7 +13042,7 @@ NS.RegisterNamedMob(190946, {
 -- === END: 190946 ===
 
 -- === ENTRY: 190644 ===
--- generated: 56abc28c7639
+-- generated: 56b2fa6ac812
 NS.RegisterNamedMob(190644, {
     name = "Primalist Stormrager",
     subtitle = "Primalists",
@@ -13334,7 +13057,6 @@ NS.RegisterNamedMob(190644, {
     summary = [=[
         Primalist Stormragers are jungle trolls and tauren who spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386722,
@@ -13348,7 +13070,7 @@ NS.RegisterNamedMob(190644, {
 -- === END: 190644 ===
 
 -- === ENTRY: 191259 ===
--- generated: 0d80fd602c3d
+-- generated: c748fac036d6
 NS.RegisterNamedMob(191259, {
     name = "Primalist Storm-Summoner",
     subtitle = "Primalists",
@@ -13363,7 +13085,6 @@ NS.RegisterNamedMob(191259, {
     summary = [=[
         Primalist Storm-Summoners are night elves and vulpera located in a cave at the Storm Scar in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369050,
@@ -13400,7 +13121,7 @@ NS.RegisterNamedMob(191259, {
 -- === END: 191259 ===
 
 -- === ENTRY: 193486 ===
--- generated: 5c9a15a01005
+-- generated: 3a7a19531516
 NS.RegisterNamedMob(193486, {
     name = "Primalist Stormreaver",
     subtitle = "Jungle troll · Primalists",
@@ -13417,7 +13138,6 @@ NS.RegisterNamedMob(193486, {
     summary = [=[
         Primalist Stormreavers are jungle trolls located in Sagecrest Pines in the Ohn'ahran Plains. Some are followed by Stormfang Bakar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377771,
@@ -13433,7 +13153,7 @@ NS.RegisterNamedMob(193486, {
 -- === END: 193486 ===
 
 -- === ENTRY: 190945 ===
--- generated: d135cc0814db
+-- generated: ca2669614386
 NS.RegisterNamedMob(190945, {
     name = "Primalist Stormfury",
     subtitle = "Primalists",
@@ -13449,7 +13169,6 @@ NS.RegisterNamedMob(190945, {
     summary = [=[
         Primalist Stormfuries are tauren and jungle trolls located at the Horn of Drusahl and the Storm Scar in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377771,
@@ -13522,7 +13241,7 @@ NS.RegisterNamedMob(195361, {
 -- === END: 195361 ===
 
 -- === ENTRY: 192557 ===
--- generated: f2a4043cfd4e
+-- generated: 407ada60cbd5
 NS.RegisterNamedMob(192557, {
     name = "Quackers the Terrible",
     subtitle = "Duck",
@@ -13536,7 +13255,6 @@ NS.RegisterNamedMob(192557, {
         { "Status", "Killable" },
     },
     summary = [=[Quackers the Terrible is a duck located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -13572,7 +13290,7 @@ NS.RegisterNamedMob(192557, {
 -- === END: 192557 ===
 
 -- === ENTRY: 194003 ===
--- generated: 8954fb3c04f5
+-- generated: fc28dad52641
 NS.RegisterNamedMob(194003, {
     name = "Queasy Hornswog",
     subtitle = "Hornswog",
@@ -13586,7 +13304,6 @@ NS.RegisterNamedMob(194003, {
         { "Status", "Killable" },
     },
     summary = [=[Queasy Hornswog is a hornswog located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382749,
@@ -13609,7 +13326,7 @@ NS.RegisterNamedMob(194003, {
 -- === END: 194003 ===
 
 -- === ENTRY: 193338 ===
--- generated: b82a01123614
+-- generated: d619ac42bcfa
 NS.RegisterNamedMob(193338, {
     name = "Protective Breezehunter",
     subtitle = "Falcon",
@@ -13625,7 +13342,6 @@ NS.RegisterNamedMob(193338, {
     summary = [=[
         Protective Breezehunter is a falcon that appears after approaching the nest in Rusza'thar Reach in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -13652,7 +13368,7 @@ NS.RegisterNamedMob(193338, {
 -- === END: 193338 ===
 
 -- === ENTRY: 195742 ===
--- generated: 047e366bca2e
+-- generated: cc74ce44026a
 NS.RegisterNamedMob(195742, {
     name = "Primalist Instructor",
     subtitle = "Primalists",
@@ -13665,7 +13381,6 @@ NS.RegisterNamedMob(195742, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Instructors are night elves and vulpera located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369050,
@@ -13698,7 +13413,7 @@ NS.RegisterNamedMob(195742, {
 -- === END: 195742 ===
 
 -- === ENTRY: 187916 ===
--- generated: 3bc029aec3b0
+-- generated: b1b4baa37410
 NS.RegisterNamedMob(187916, {
     name = "Primalist Stormsmith",
     subtitle = "Primalists",
@@ -13711,7 +13426,6 @@ NS.RegisterNamedMob(187916, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Stormsmiths are tauren and jungle trolls located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377771,
@@ -13746,7 +13460,7 @@ NS.RegisterNamedMob(187916, {
 -- === END: 187916 ===
 
 -- === ENTRY: 186873 ===
--- generated: a0f4b843cb1f
+-- generated: e3a5cf4ceb0a
 NS.RegisterNamedMob(186873, {
     name = "Primalist Raider",
     subtitle = "Tauren · Primalists",
@@ -13763,7 +13477,6 @@ NS.RegisterNamedMob(186873, {
     summary = [=[
         Primalist Raiders are tauren that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369796,
@@ -13777,7 +13490,7 @@ NS.RegisterNamedMob(186873, {
 -- === END: 186873 ===
 
 -- === ENTRY: 194803 ===
--- generated: a3526e89f05b
+-- generated: f049a8e92412
 NS.RegisterNamedMob(194803, {
     name = "Quiescent Threshadon",
     subtitle = "Threshadon",
@@ -13791,7 +13504,6 @@ NS.RegisterNamedMob(194803, {
         { "Status", "Killable" },
     },
     summary = [=[Quiescent Threshadon is a threshadon located in Clearwater Basin in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388473,
@@ -13805,7 +13517,7 @@ NS.RegisterNamedMob(194803, {
 -- === END: 194803 ===
 
 -- === ENTRY: 195177 ===
--- generated: e49f23fb0f37
+-- generated: 0d8f995bfffc
 NS.RegisterNamedMob(195177, {
     name = "Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -13821,7 +13533,6 @@ NS.RegisterNamedMob(195177, {
     summary = [=[
         The Proto-Dragon is a projection of a proto-dragon that spawns at the Sylvan Glade on the Ohn'ahran Plains during the Second Challenge of Tyr: Might.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392285,
@@ -13844,7 +13555,7 @@ NS.RegisterNamedMob(195177, {
 -- === END: 195177 ===
 
 -- === ENTRY: 190692 ===
--- generated: a94e00b30e7f
+-- generated: a008aa7b2f49
 NS.RegisterNamedMob(190692, {
     name = "Rimecaller Acolyte",
     subtitle = "Primalists",
@@ -13859,7 +13570,6 @@ NS.RegisterNamedMob(190692, {
     summary = [=[
         Rimecaller Acolytes are jungle trolls and night elves who spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -13899,7 +13609,7 @@ NS.RegisterNamedMob(193320, {
 -- === END: 193320 ===
 
 -- === ENTRY: 189087 ===
--- generated: 49ce7a37c7a3
+-- generated: ace5de584f1b
 NS.RegisterNamedMob(189087, {
     name = "Risen Ohuna",
     subtitle = "Ohuna · Clan Ukhel",
@@ -13915,7 +13625,6 @@ NS.RegisterNamedMob(189087, {
     summary = [=[
         Risen Ohuna are skeletal ohuna raised by Clan Ukhel in the Eternal Kurgans in the Ohn'ahran Plains. Some circle above the kurgans, while others accompany Ukhel Gravestirrers and fly close to the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -13935,7 +13644,7 @@ NS.RegisterNamedMob(189087, {
 -- === END: 189087 ===
 
 -- === ENTRY: 192986 ===
--- generated: 2857f1f9b896
+-- generated: e524c4b52b64
 NS.RegisterNamedMob(192986, {
     name = "Range Goat",
     subtitle = "Goat",
@@ -13952,7 +13661,6 @@ NS.RegisterNamedMob(192986, {
     summary = [=[
         Range Goats are goats located just northeast of Maruukai and east of the Rusza'thar Reach in the Ohn'ahran Plains. They are also found in the Ohn'ahran Plains and Thaldraszus during Cataloging world quests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -13966,7 +13674,7 @@ NS.RegisterNamedMob(192986, {
 -- === END: 192986 ===
 
 -- === ENTRY: 200235 ===
--- generated: 24c6c8c933de
+-- generated: 3be226e420f6
 NS.RegisterNamedMob(200235, {
     name = "Ridiculously Large Bakar",
     subtitle = "Bakar",
@@ -13980,7 +13688,6 @@ NS.RegisterNamedMob(200235, {
         { "Status", "Killable" },
     },
     summary = [=[The Ridiculously Large Bakar is an enormous bakar located in the southern Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -13998,7 +13705,7 @@ NS.RegisterNamedMob(200235, {
 -- === END: 200235 ===
 
 -- === ENTRY: 193849 ===
--- generated: a5d72cd8c167
+-- generated: af034d839210
 NS.RegisterNamedMob(193849, {
     name = "Rakkesh of the Flow",
     subtitle = "Proto-dragon · Primalists",
@@ -14015,7 +13722,6 @@ NS.RegisterNamedMob(193849, {
     summary = [=[
         Rakkesh of the Flow is a fire-imbued proto-dragon located at the Field of Ferocity in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393411,
@@ -14051,7 +13757,7 @@ NS.RegisterNamedMob(193849, {
 -- === END: 193849 ===
 
 -- === ENTRY: 193153 ===
--- generated: 391676176b4c
+-- generated: d49bfafd40b6
 NS.RegisterNamedMob(193153, {
     name = "Ripsaw the Stalker",
     subtitle = "Scythid",
@@ -14065,7 +13771,6 @@ NS.RegisterNamedMob(193153, {
         { "Status", "Killable" },
     },
     summary = [=[Ripsaw the Stalker is a scythid located in a cave in Lilac Ramble in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377154,
@@ -14132,7 +13837,7 @@ NS.RegisterNamedMob(196834, {
 -- === END: 196834 ===
 
 -- === ENTRY: 186840 ===
--- generated: 8edb70f02ec0
+-- generated: efb5368e7a54
 NS.RegisterNamedMob(186840, {
     name = "Ravenous Proto-Drake",
     subtitle = "Proto-dragon",
@@ -14149,7 +13854,6 @@ NS.RegisterNamedMob(186840, {
     summary = [=[
         Ravenous Proto-Drakes are proto-dragons found in the Ohn'ahran Plains. One is elite and found at the Watering Hole. Non-elite versions also spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392284,
@@ -14172,7 +13876,7 @@ NS.RegisterNamedMob(186840, {
 -- === END: 186840 ===
 
 -- === ENTRY: 188510 ===
--- generated: 5c648d7316d1
+-- generated: 4e536a6238e6
 NS.RegisterNamedMob(188510, {
     name = "Risen Bakar",
     subtitle = "Bakar · Clan Ukhel",
@@ -14189,7 +13893,6 @@ NS.RegisterNamedMob(188510, {
     summary = [=[
         Risen Bakar are bakar raised as skeletal hounds by Clan Ukhel in the Eternal Kurgans in the Ohn'ahran Plains. Some are seen chasing each other around the kurgans, while others fight nearby Swift Hornstriders or tear at Slain Hornstriders. Tombcaller Ganzaya and Tombcaller Arban can summon Risen Bakar to aid them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388743,
@@ -14227,7 +13930,7 @@ NS.RegisterNamedMob(187799, {
 -- === END: 187799 ===
 
 -- === ENTRY: 185903 ===
--- generated: 2d00b9f717c2
+-- generated: 7dd2c0f749ad
 NS.RegisterNamedMob(185903, {
     name = "Ravenous Rockfang",
     subtitle = "Rockfang",
@@ -14241,7 +13944,6 @@ NS.RegisterNamedMob(185903, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Rockfangs are rockfangs located at Rockfang Ravine in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -14263,7 +13965,7 @@ NS.RegisterNamedMob(185903, {
 -- === END: 185903 ===
 
 -- === ENTRY: 190943 ===
--- generated: 55b2a77689b6
+-- generated: c61e6cc6c970
 NS.RegisterNamedMob(190943, {
     name = "Ravine Vulture",
     subtitle = "Vulture",
@@ -14277,7 +13979,6 @@ NS.RegisterNamedMob(190943, {
         { "Status", "Killable" },
     },
     summary = [=[Ravine Vultures are vultures located at Rockfang Ravine in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -14295,7 +13996,7 @@ NS.RegisterNamedMob(190943, {
 -- === END: 190943 ===
 
 -- === ENTRY: 185350 ===
--- generated: dd4888aa65c8
+-- generated: 1618957b5e01
 NS.RegisterNamedMob(185350, {
     name = "Ravenous Bloodbeak",
     subtitle = "Vulture",
@@ -14310,7 +14011,6 @@ NS.RegisterNamedMob(185350, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Bloodbeaks are vultures that circle above Nokhudon Hold in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -14335,7 +14035,7 @@ NS.RegisterNamedMob(185350, {
 -- === END: 185350 ===
 
 -- === ENTRY: 192978 ===
--- generated: 46a0a4909002
+-- generated: fd4b4f48f203
 NS.RegisterNamedMob(192978, {
     name = "Range Ohuna",
     subtitle = "Ohuna",
@@ -14349,7 +14049,6 @@ NS.RegisterNamedMob(192978, {
         { "Status", "Killable" },
     },
     summary = [=[Range Ohuna are ohuna located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -14363,7 +14062,7 @@ NS.RegisterNamedMob(192978, {
 -- === END: 192978 ===
 
 -- === ENTRY: 194568 ===
--- generated: 8f210ba3b4de
+-- generated: 5eeac6620e16
 NS.RegisterNamedMob(194568, {
     name = "Restless Slyvern",
     subtitle = "Slyvern",
@@ -14377,7 +14076,6 @@ NS.RegisterNamedMob(194568, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Slyverns are slyverns that spawn at around on the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377421,
@@ -14418,7 +14116,7 @@ NS.RegisterNamedMob(190655, {
 -- === END: 190655 ===
 
 -- === ENTRY: 197221 ===
--- generated: 226bcb148a21
+-- generated: c72d2e0b4f2b
 NS.RegisterNamedMob(197221, {
     name = "Raging Torrent",
     subtitle = "Water revenant",
@@ -14434,7 +14132,6 @@ NS.RegisterNamedMob(197221, {
     summary = [=[
         The Raging Torrent is a water revenant that spawns at the end of the Trial of the Flood event after interacting with the Water-Bound Chest at the Ohn'iri Springs on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390298,
@@ -14460,7 +14157,7 @@ NS.RegisterNamedMob(197221, {
 -- === END: 197221 ===
 
 -- === ENTRY: 189337 ===
--- generated: c413fed91f92
+-- generated: 829c13eb93af
 NS.RegisterNamedMob(189337, {
     name = "Riverbend Gnasher",
     subtitle = "Timbertooth",
@@ -14475,7 +14172,6 @@ NS.RegisterNamedMob(189337, {
         { "Status", "Killable" },
     },
     summary = [=[Riverbend Gnashers are timbertooths located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375422,
@@ -14496,7 +14192,7 @@ NS.RegisterNamedMob(189337, {
 -- === END: 189337 ===
 
 -- === ENTRY: 189338 ===
--- generated: dd922a8ad793
+-- generated: f328d408b3e8
 NS.RegisterNamedMob(189338, {
     name = "Riverbend Chomper",
     subtitle = "Timbertooth",
@@ -14511,7 +14207,6 @@ NS.RegisterNamedMob(189338, {
         { "Status", "Killable" },
     },
     summary = [=[Riverbend Chompers are timbertooths located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375420,
@@ -14568,7 +14263,7 @@ NS.RegisterNamedMob(195118, {
 -- === END: 195118 ===
 
 -- === ENTRY: 194458 ===
--- generated: d1e0f1c344cb
+-- generated: 31d7e7c4537a
 NS.RegisterNamedMob(194458, {
     name = "Rokzul",
     subtitle = "Earth elemental",
@@ -14582,7 +14277,6 @@ NS.RegisterNamedMob(194458, {
         { "Status", "Killable" },
     },
     summary = [=[Rokzul is an earth elemental located in the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392017,
@@ -14664,7 +14358,7 @@ NS.RegisterNamedMob(191684, {
 -- === END: 191684 ===
 
 -- === ENTRY: 189465 ===
--- generated: f43e7393684f
+-- generated: 36c8ad992e22
 NS.RegisterNamedMob(189465, {
     name = "Riverback Stomper",
     subtitle = "Riverbeast",
@@ -14678,7 +14372,6 @@ NS.RegisterNamedMob(189465, {
         { "Status", "Killable" },
     },
     summary = [=[Riverback Stompers are riverbeasts located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -14696,7 +14389,7 @@ NS.RegisterNamedMob(189465, {
 -- === END: 189465 ===
 
 -- === ENTRY: 189463 ===
--- generated: 330452494fbb
+-- generated: 9ab04310ee64
 NS.RegisterNamedMob(189463, {
     name = "Riverback Rambler",
     subtitle = "Riverbeast",
@@ -14710,7 +14403,6 @@ NS.RegisterNamedMob(189463, {
         { "Status", "Killable" },
     },
     summary = [=[Riverback Ramblers are riverbeasts located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385157,
@@ -14748,7 +14440,7 @@ NS.RegisterNamedMob(189469, {
 -- === END: 189469 ===
 
 -- === ENTRY: 189468 ===
--- generated: 1dabb8fcb73f
+-- generated: 67209b6eb07c
 NS.RegisterNamedMob(189468, {
     name = "Riverback Savage",
     subtitle = "Riverbeast",
@@ -14762,7 +14454,6 @@ NS.RegisterNamedMob(189468, {
         { "Status", "Killable" },
     },
     summary = [=[Riverback Savages are large riverbeasts located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -14790,7 +14481,7 @@ NS.RegisterNamedMob(189468, {
 -- === END: 189468 ===
 
 -- === ENTRY: 191665 ===
--- generated: 30a0216ffdda
+-- generated: 7fdc6db6e72d
 NS.RegisterNamedMob(191665, {
     name = "Rumbling Blackpaw",
     subtitle = "Bear",
@@ -14804,7 +14495,6 @@ NS.RegisterNamedMob(191665, {
         { "Status", "Killable" },
     },
     summary = [=[Rumbling Blackpaws are bears located in Sagecrest Pines in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -14831,7 +14521,7 @@ NS.RegisterNamedMob(191665, {
 -- === END: 191665 ===
 
 -- === ENTRY: 193227 ===
--- generated: 71390209544b
+-- generated: f88afe671007
 NS.RegisterNamedMob(193227, {
     name = "Ronsak the Decimator",
     subtitle = "Centaur · Clan Nokhud",
@@ -14846,7 +14536,6 @@ NS.RegisterNamedMob(193227, {
         { "Status", "Killable" },
     },
     summary = [=[Ronsak the Decimator is a centaur located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389947,
@@ -14879,7 +14568,7 @@ NS.RegisterNamedMob(193227, {
 -- === END: 193227 ===
 
 -- === ENTRY: 201563 ===
--- generated: 408b3eb0feb0
+-- generated: 14d4fc7621fe
 NS.RegisterNamedMob(201563, {
     name = "Rugren",
     subtitle = "Bakar · Clan Nokhud",
@@ -14894,7 +14583,6 @@ NS.RegisterNamedMob(201563, {
         { "Status", "Killable" },
     },
     summary = [=[Rugren is a bakar located in Nokhudon Hold in Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395284,
@@ -14918,7 +14606,7 @@ NS.RegisterNamedMob(201563, {
 -- === END: 201563 ===
 
 -- === ENTRY: 196276 ===
--- generated: e54248bdcb5a
+-- generated: d2c4cb463dde
 NS.RegisterNamedMob(196276, {
     name = "Rockfang Alpha",
     subtitle = "Rockfang",
@@ -14934,7 +14622,6 @@ NS.RegisterNamedMob(196276, {
     summary = [=[
         Rockfang Alphas are rockfangs that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374029,
@@ -14955,7 +14642,7 @@ NS.RegisterNamedMob(196276, {
 -- === END: 196276 ===
 
 -- === ENTRY: 196251 ===
--- generated: dd7cefe51da2
+-- generated: afda4e3b2f79
 NS.RegisterNamedMob(196251, {
     name = "Rockfang Scavenger",
     subtitle = "Rockfang",
@@ -14971,7 +14658,6 @@ NS.RegisterNamedMob(196251, {
     summary = [=[
         Rockfang Scavengers are rockfangs that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -14985,7 +14671,7 @@ NS.RegisterNamedMob(196251, {
 -- === END: 196251 ===
 
 -- === ENTRY: 196355 ===
--- generated: 9f2babbde9dd
+-- generated: ebf9896d1113
 NS.RegisterNamedMob(196355, {
     name = "Riverfeather Drake",
     subtitle = "Duck",
@@ -15001,7 +14687,6 @@ NS.RegisterNamedMob(196355, {
     summary = [=[
         Riverfeather Drakes are ducks that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -15037,7 +14722,7 @@ NS.RegisterNamedMob(189268, {
 -- === END: 189268 ===
 
 -- === ENTRY: rymek ===
--- generated: ce6b0fe59377
+-- generated: e792a852304f
 NS.RegisterNamedMob("rymek", {
     name = "Rymek",
     subtitle = "Blue drakonid · Primalists",
@@ -15058,7 +14743,6 @@ NS.RegisterNamedMob("rymek", {
 
         Rymek and his followers cut the dragons off from entering Ancient Bough from outside, but Merithra devised a plan not only to enter the area from the Dream, but also finish Gerithus' plan to bring back Ysera. Rymek then moved to Lunedane in search of The Sisters' Tear. Ysera was indeed brought back, and she entered the bough from the Dream. With the aid of the adventurer, the entrance was made available and the dragon and druid forces entered and retook it. Gerithus had seen where Rymek had gone and he quickly told his mother and grandmother. Then, they moved after Rymek to Lunedane, with Somnikus being the first to go. As they entered it, they found Rymek and his forces assaulting the area. Somnikus managed to get to him and stopped him from reaching the World Tree, but was defeated and left wounded on the bridge, with a Frostdrake, leading to Rymek. His two Azure Dragonspawn guards maintained two Frost Cores. Right after Somnikus' fall, the green flight arrived. When the adventurer killed the dragonspawn, destroyed the cores, and killed the Frostdrake, Somnikus sent the adventurer to finish off Rymek. With the aid of Ysera's Ardenweald magic, the adventurer killed Rymek, his last words being about the mistrust of the dragons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392709,
@@ -15116,7 +14800,7 @@ NS.RegisterNamedMob("rymek", {
 -- === END: rymek ===
 
 -- === ENTRY: 187559 ===
--- generated: bb0307ffb8ee
+-- generated: d6adea6a0a41
 NS.RegisterNamedMob(187559, {
     name = "Shade of Grief",
     subtitle = "Green dragon",
@@ -15132,7 +14816,6 @@ NS.RegisterNamedMob(187559, {
     summary = [=[
         The Shade of Grief is a ghostly rare green dragon that spawns upon interacting with Solethus's Gravestone, which is occasionally available inside a cave in the northern cliffs of the Emerald Gardens in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394598,
@@ -15182,7 +14865,7 @@ NS.RegisterNamedMob(187559, {
 -- === END: 187559 ===
 
 -- === ENTRY: 193208 ===
--- generated: 590419db299a
+-- generated: 1610ebc24803
 NS.RegisterNamedMob(193208, {
     name = "Scavenging Bakar",
     subtitle = "Bakar",
@@ -15197,7 +14880,6 @@ NS.RegisterNamedMob(193208, {
     summary = [=[
         Scavenging Bakar are bakar located in Toghusuq Village in the Ohn'ahran Plains. Many can be seen digging through the rubble of the village ruins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -15211,7 +14893,7 @@ NS.RegisterNamedMob(193208, {
 -- === END: 193208 ===
 
 -- === ENTRY: 196063 ===
--- generated: e88c79362a12
+-- generated: a9db0a20e7dd
 NS.RegisterNamedMob(196063, {
     name = "Sandshell Snapper",
     subtitle = "Turtle",
@@ -15225,7 +14907,6 @@ NS.RegisterNamedMob(196063, {
         { "Status", "Killable" },
     },
     summary = [=[Sandshell Snappers are turtles located along the northwest coast of the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389271,
@@ -15244,7 +14925,7 @@ NS.RegisterNamedMob(196063, {
 -- === END: 196063 ===
 
 -- === ENTRY: 190161 ===
--- generated: a867c22611c8
+-- generated: 16561646008a
 NS.RegisterNamedMob(190161, {
     name = "Sarana",
     subtitle = "Rockfang",
@@ -15260,7 +14941,6 @@ NS.RegisterNamedMob(190161, {
     summary = [=[
         Sarana is a rockfang that spawns at the Rockfang Ravine on the Ohn'ahran Plains during Grand Hunts. It is initally stealthed, and has to be located by tracking paw prints that it leaves behind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390821,
@@ -15296,7 +14976,7 @@ NS.RegisterNamedMob(190161, {
 -- === END: 190161 ===
 
 -- === ENTRY: 187672 ===
--- generated: 4f0018b55811
+-- generated: 62da9bfb28e1
 NS.RegisterNamedMob(187672, {
     name = "Rustfang Creeper",
     subtitle = "Tarantula",
@@ -15310,7 +14990,6 @@ NS.RegisterNamedMob(187672, {
         { "Status", "Killable" },
     },
     summary = [=[Rustfang Creepers are tarantulas located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378768,
@@ -15330,7 +15009,7 @@ NS.RegisterNamedMob(187672, {
 -- === END: 187672 ===
 
 -- === ENTRY: 194284 ===
--- generated: b6e65dd65afc
+-- generated: e0668159558a
 NS.RegisterNamedMob(194284, {
     name = "Sedentary Sediment",
     subtitle = "Earth elemental",
@@ -15344,7 +15023,6 @@ NS.RegisterNamedMob(194284, {
         { "Status", "Killable" },
     },
     summary = [=[Sedentary Sediments are earth elementals located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381570,
@@ -15358,7 +15036,7 @@ NS.RegisterNamedMob(194284, {
 -- === END: 194284 ===
 
 -- === ENTRY: 207699 ===
--- generated: 6eca81de4dd8
+-- generated: 652349c6097d
 NS.RegisterNamedMob(207699, {
     name = "Rupturing Firevine",
     subtitle = "Tentacle · Druids of the Flame",
@@ -15375,7 +15053,6 @@ NS.RegisterNamedMob(207699, {
     summary = [=[
         Burnt Seed Husks are tentacles located at Lunedane in the Ohn'ahran Plains. They are summoned by Larodar during Inflammatory Information.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415409,
@@ -15389,7 +15066,7 @@ NS.RegisterNamedMob(207699, {
 -- === END: 207699 ===
 
 -- === ENTRY: 189841 ===
--- generated: a1a30e3d6833
+-- generated: b395ca44b563
 NS.RegisterNamedMob(189841, {
     name = "Russet Mudwalker",
     subtitle = "Salamanther",
@@ -15403,7 +15080,6 @@ NS.RegisterNamedMob(189841, {
         { "Status", "Killable" },
     },
     summary = [=[Russet Mudwalkers are salamanthers located in Mirewood Fen in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -15419,7 +15095,7 @@ NS.RegisterNamedMob(189841, {
 -- === END: 189841 ===
 
 -- === ENTRY: 189852 ===
--- generated: b4c701b7b8a3
+-- generated: 246535ed5a58
 NS.RegisterNamedMob(189852, {
     name = "Shadepelt Prowler",
     subtitle = "Slyvern",
@@ -15433,7 +15109,6 @@ NS.RegisterNamedMob(189852, {
         { "Status", "Killable" },
     },
     summary = [=[Shadepelt Prowlers are slyverns located Emerald Gardens in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377421,
@@ -15447,7 +15122,7 @@ NS.RegisterNamedMob(189852, {
 -- === END: 189852 ===
 
 -- === ENTRY: 196096 ===
--- generated: 606e1acc8dfc
+-- generated: 5a295e0022ef
 NS.RegisterNamedMob(196096, {
     name = "Sandhoof Bull",
     subtitle = "Bruffalon",
@@ -15461,7 +15136,6 @@ NS.RegisterNamedMob(196096, {
         { "Status", "Killable" },
     },
     summary = [=[Sandhoof Bulls are bruffalon located at the Storm Scar in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374126,
@@ -15479,7 +15153,7 @@ NS.RegisterNamedMob(196096, {
 -- === END: 196096 ===
 
 -- === ENTRY: 196097 ===
--- generated: 9de7d183b170
+-- generated: 5735b92bcc84
 NS.RegisterNamedMob(196097, {
     name = "Sandhoof Bruffalon",
     subtitle = "Bruffalon",
@@ -15493,7 +15167,6 @@ NS.RegisterNamedMob(196097, {
         { "Status", "Killable" },
     },
     summary = [=[Sandhoof Bruffalon are bruffalon located at the Storm Scar in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -15514,7 +15187,7 @@ NS.RegisterNamedMob(196097, {
 -- === END: 196097 ===
 
 -- === ENTRY: 188122 ===
--- generated: 586e771f0428
+-- generated: d450b4a56ff2
 NS.RegisterNamedMob(188122, {
     name = "Shale Giant",
     subtitle = "Mountain giant",
@@ -15530,7 +15203,6 @@ NS.RegisterNamedMob(188122, {
     summary = [=[
         Shale Giants are mountain giants located in a cave west of Rusza'thar Reach in the Ohn'ahran Plains. Some can be seen fighting with Stonejaw Basilisks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388182,
@@ -15557,7 +15229,7 @@ NS.RegisterNamedMob(188122, {
 -- === END: 188122 ===
 
 -- === ENTRY: 195223 ===
--- generated: 878105a0e029
+-- generated: c2ae804cf545
 NS.RegisterNamedMob(195223, {
     name = "Rustlily",
     subtitle = "Slyvern",
@@ -15573,7 +15245,6 @@ NS.RegisterNamedMob(195223, {
     summary = [=[
         Rustlily is a slyvern located in the Primordial Vale in the Ohn'ahran Plains. It only appears when Aylaag Camp is in Eaglewatch Outpost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378063,
@@ -15632,7 +15303,7 @@ NS.RegisterNamedMob(190521, {
 -- === END: 190521 ===
 
 -- === ENTRY: 196367 ===
--- generated: 51f43d5934da
+-- generated: c93b53f713aa
 NS.RegisterNamedMob(196367, {
     name = "Shadepaw Bakar",
     subtitle = "Bakar",
@@ -15648,7 +15319,6 @@ NS.RegisterNamedMob(196367, {
     summary = [=[
         Shadepaw Bakar are bakar that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -15662,7 +15332,7 @@ NS.RegisterNamedMob(196367, {
 -- === END: 196367 ===
 
 -- === ENTRY: 196368 ===
--- generated: 389ac01b2f2f
+-- generated: d7dcdf667d18
 NS.RegisterNamedMob(196368, {
     name = "Shadepaw Elder",
     subtitle = "Bakar",
@@ -15678,7 +15348,6 @@ NS.RegisterNamedMob(196368, {
     summary = [=[
         Shadepaw Elders are bakar that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383452,
@@ -15697,7 +15366,7 @@ NS.RegisterNamedMob(196368, {
 -- === END: 196368 ===
 
 -- === ENTRY: 194884 ===
--- generated: 62a7d95da0e3
+-- generated: 03c466ee1a2c
 NS.RegisterNamedMob(194884, {
     name = "Shela the Windbinder",
     subtitle = "Tauren · Primalists",
@@ -15714,7 +15383,6 @@ NS.RegisterNamedMob(194884, {
     summary = [=[
         Shela the Windbinder is a tauren Primalist located on an islet just south of Ridgewater Retreat in the Ohn'ahran Plains. A servant of Koroleth, she used her storm magic to help Clan Nokhud slaughter the Ohn'ir mystics at the retreat in order to capture their totems and their ohuna. Tigari Khan sent her ohuna Altan to investigate the reports of an outsider working with the Nokhud, allowing Shela to capture the bird.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386745,
@@ -15756,7 +15424,7 @@ NS.RegisterNamedMob(194884, {
 -- === END: 194884 ===
 
 -- === ENTRY: 196010 ===
--- generated: 3ee1185c41bf
+-- generated: e8eb61a08663
 NS.RegisterNamedMob(196010, {
     name = "Researcher Sneakwing",
     subtitle = "Dracthyr",
@@ -15772,7 +15440,6 @@ NS.RegisterNamedMob(196010, {
     summary = [=[
         Researcher Sneakwing is a dracthyr located in a cave in Emerald Gardens in the Ohn'ahran Plains. He is seen observing an animal leg bone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388316,
@@ -15803,7 +15470,7 @@ NS.RegisterNamedMob(196010, {
 -- === END: 196010 ===
 
 -- === ENTRY: 185907 ===
--- generated: 5bdf19c2a5b7
+-- generated: 103d2e903042
 NS.RegisterNamedMob(185907, {
     name = "Sirena the Fangbreaker",
     subtitle = "Centaur · Clan Nokhud",
@@ -15818,7 +15485,6 @@ NS.RegisterNamedMob(185907, {
         { "Status", "Killable" },
     },
     summary = [=[Sirena the Fangbreaker is a centaur located at the Horn of Drusahl in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389947,
@@ -15861,7 +15527,7 @@ NS.RegisterNamedMob(191084, {
 -- === END: 191084 ===
 
 -- === ENTRY: 188710 ===
--- generated: 537261e13de0
+-- generated: 87aaeda1e64a
 NS.RegisterNamedMob(188710, {
     name = "Sherath",
     subtitle = "Green drakonid · Green dragonflight",
@@ -15878,7 +15544,6 @@ NS.RegisterNamedMob(188710, {
     summary = [=[
         Sherath is a green drakonid located in the Field of Ferocity in the Ohn'ahran Plains. She and Taresh are known as Twin Dreamers champions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391833,
@@ -15906,7 +15571,7 @@ NS.RegisterNamedMob(188710, {
 -- === END: 188710 ===
 
 -- === ENTRY: 190307 ===
--- generated: 8eecfca5a58d
+-- generated: 3d2454c00be4
 NS.RegisterNamedMob(190307, {
     name = "Sootscale the Indomitable",
     subtitle = "Black drakonid · Sundered Flame",
@@ -15921,7 +15586,6 @@ NS.RegisterNamedMob(190307, {
         { "Status", "Killable" },
     },
     summary = [=[Sootscale the Indomitable is a black drakonid located at Nelthazan Ruins in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375359,
@@ -15965,7 +15629,7 @@ NS.RegisterNamedMob(190307, {
 -- === END: 190307 ===
 
 -- === ENTRY: 193165 ===
--- generated: 350b9e255a82
+-- generated: bad158ba6868
 NS.RegisterNamedMob(193165, {
     name = "Sparkspitter Vrak",
     subtitle = "Tarasek",
@@ -15979,7 +15643,6 @@ NS.RegisterNamedMob(193165, {
         { "Status", "Killable" },
     },
     summary = [=[Sparkspitter Vrak is a tarasek located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392298,
@@ -16008,7 +15671,7 @@ NS.RegisterNamedMob(193165, {
 -- === END: 193165 ===
 
 -- === ENTRY: 192949 ===
--- generated: 34a80d3270b8
+-- generated: 4b88a3f8f2df
 NS.RegisterNamedMob(192949, {
     name = "Skaara",
     subtitle = "Rockfang",
@@ -16022,7 +15685,6 @@ NS.RegisterNamedMob(192949, {
         { "Status", "Killable" },
     },
     summary = [=[Skaara is a rockfang located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373947,
@@ -16046,7 +15708,7 @@ NS.RegisterNamedMob(192949, {
 -- === END: 192949 ===
 
 -- === ENTRY: 192950 ===
--- generated: 89c1716fdaf5
+-- generated: 0ff553512907
 NS.RegisterNamedMob(192950, {
     name = "Shenzai",
     subtitle = "Bakar",
@@ -16060,7 +15722,6 @@ NS.RegisterNamedMob(192950, {
         { "Status", "Killable" },
     },
     summary = [=[Shenzai is a bakar located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -16094,7 +15755,7 @@ NS.RegisterNamedMob(190242, {
 -- === END: 190242 ===
 
 -- === ENTRY: 195461 ===
--- generated: 6067ac64fdfe
+-- generated: 0c027bd66947
 NS.RegisterNamedMob(195461, {
     name = "Shifty Salamanther",
     subtitle = "Salamanther",
@@ -16109,7 +15770,6 @@ NS.RegisterNamedMob(195461, {
         { "Status", "Killable" },
     },
     summary = [=[Shifty Salamanthers are salamanthers located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -16215,7 +15875,7 @@ NS.RegisterNamedMob(187453, {
 -- === END: 187453 ===
 
 -- === ENTRY: 190625 ===
--- generated: 956721f2327a
+-- generated: 60934423a006
 NS.RegisterNamedMob(190625, {
     name = "Smokescale",
     subtitle = "Black drakonid",
@@ -16231,7 +15891,6 @@ NS.RegisterNamedMob(190625, {
     summary = [=[
         Smokescale is a black drakonid that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -16277,7 +15936,7 @@ NS.RegisterNamedMob(190520, {
 -- === END: 190520 ===
 
 -- === ENTRY: 195094 ===
--- generated: 51feb94164d2
+-- generated: 53404c234337
 NS.RegisterNamedMob(195094, {
     name = "Stormbound Proto-Drake",
     subtitle = "Proto-dragon · Primalists",
@@ -16294,7 +15953,6 @@ NS.RegisterNamedMob(195094, {
     summary = [=[
         The Stormbound Proto-Drake is a proto-dragon serving as Koroleth's mount at the Storm Scar in the Ohn'ahran Plains, where she is trying to wear down one of the pillars protecting the Ancient Bough. Upon aggro, the proto-drake lands on the ground. At 50% health, it becomes stunned and Koroleth dismounts before draining the power from the drake, killing it after a few seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392757,
@@ -16312,7 +15970,7 @@ NS.RegisterNamedMob(195094, {
 -- === END: 195094 ===
 
 -- === ENTRY: 195848 ===
--- generated: 703cb4099919
+-- generated: 8ae06f0ec5d0
 NS.RegisterNamedMob(195848, {
     name = "Springwater Salamanther",
     subtitle = "Salamanther",
@@ -16326,7 +15984,6 @@ NS.RegisterNamedMob(195848, {
         { "Status", "Killable" },
     },
     summary = [=[Springwater Salamanthers are salamanthers located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -16342,7 +15999,7 @@ NS.RegisterNamedMob(195848, {
 -- === END: 195848 ===
 
 -- === ENTRY: 191682 ===
--- generated: b93f75be9452
+-- generated: 9fc873a05fb5
 NS.RegisterNamedMob(191682, {
     name = "Sulfuric Rager",
     subtitle = "Air elemental",
@@ -16356,7 +16013,6 @@ NS.RegisterNamedMob(191682, {
         { "Status", "Killable" },
     },
     summary = [=[Sulfuric Ragers are air elementals located at the Roaring Dragonsprings in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391948,
@@ -16382,7 +16038,7 @@ NS.RegisterNamedMob(191682, {
 -- === END: 191682 ===
 
 -- === ENTRY: 196619 ===
--- generated: a3d3d0a31047
+-- generated: 54b4ce8a20cc
 NS.RegisterNamedMob(196619, {
     name = "Springshell Snapper",
     subtitle = "Turtle",
@@ -16396,7 +16052,6 @@ NS.RegisterNamedMob(196619, {
         { "Status", "Killable" },
     },
     summary = [=[Springshell Snappers are turtles located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -16523,7 +16178,7 @@ NS.RegisterNamedMob(192255, {
 -- === END: 192255 ===
 
 -- === ENTRY: 191481 ===
--- generated: 271c8f1606c0
+-- generated: f1cc2597920b
 NS.RegisterNamedMob(191481, {
     name = "Stomphoof Calf",
     subtitle = "Rhino",
@@ -16539,7 +16194,6 @@ NS.RegisterNamedMob(191481, {
     summary = [=[
         Stomphoof Calves are rhinos located near Rockfang Ravine in the Ohn'ahran Plains. They can be seen near Sunhide Stomphoofs
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392239,
@@ -16581,7 +16235,7 @@ NS.RegisterNamedMob(187546, {
 -- === END: 187546 ===
 
 -- === ENTRY: 187843 ===
--- generated: 3fbc0395db52
+-- generated: be5dc36e8a28
 NS.RegisterNamedMob(187843, {
     name = "Stormbound Colossus",
     subtitle = "Air revenant · Primalists",
@@ -16596,7 +16250,6 @@ NS.RegisterNamedMob(187843, {
         { "Status", "Killable" },
     },
     summary = [=[Stormbound Colossi are air revenants located at the Storm Scar in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397110,
@@ -16619,7 +16272,7 @@ NS.RegisterNamedMob(187843, {
 -- === END: 187843 ===
 
 -- === ENTRY: 194020 ===
--- generated: bece8902fd56
+-- generated: 9e5cfa003d92
 NS.RegisterNamedMob(194020, {
     name = "Stormfang Bakar",
     subtitle = "Bakar · Primalists",
@@ -16636,7 +16289,6 @@ NS.RegisterNamedMob(194020, {
     summary = [=[
         Stormfang Bakar are bakar located in Sagecrest Pines in the Ohn'ahran Plains. Some can be seen following Primalist Stormreavers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -16650,7 +16302,7 @@ NS.RegisterNamedMob(194020, {
 -- === END: 194020 ===
 
 -- === ENTRY: 191842 ===
--- generated: 877210ed8863
+-- generated: 9b85016c44c8
 NS.RegisterNamedMob(191842, {
     name = "Sulfurion",
     subtitle = "Water elemental",
@@ -16666,7 +16318,6 @@ NS.RegisterNamedMob(191842, {
     summary = [=[
         Sulfurion is a rare water elemental located in a cave at the Roaring Dragonsprings in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375579,
@@ -16694,7 +16345,7 @@ NS.RegisterNamedMob(191842, {
 -- === END: 191842 ===
 
 -- === ENTRY: 187817 ===
--- generated: 85e65e571724
+-- generated: b073615d313d
 NS.RegisterNamedMob(187817, {
     name = "Stormcaller Initiate",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -16709,7 +16360,6 @@ NS.RegisterNamedMob(187817, {
         { "Status", "Killable" },
     },
     summary = [=[Stormcaller Initiates are centaurs located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369050,
@@ -16749,7 +16399,7 @@ NS.RegisterNamedMob(187817, {
 -- === END: 187817 ===
 
 -- === ENTRY: 196626 ===
--- generated: 54537e977a38
+-- generated: b75999c55435
 NS.RegisterNamedMob(196626, {
     name = "Springshell Hatchling",
     subtitle = "Turtle",
@@ -16765,7 +16415,6 @@ NS.RegisterNamedMob(196626, {
     summary = [=[
         Springshell Hatchlings are turtles located at Dragonsprings Summit in southeastern Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -16804,7 +16453,7 @@ NS.RegisterNamedMob(195458, {
 -- === END: 195458 ===
 
 -- === ENTRY: 196350 ===
--- generated: 16c6b2798709
+-- generated: 8c53c10859c6
 NS.RegisterNamedMob(196350, {
     name = "Old Stormhide",
     subtitle = "Thunder lizard",
@@ -16820,7 +16469,6 @@ NS.RegisterNamedMob(196350, {
     summary = [=[
         Old Stormhide is a thunder lizard that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384291,
@@ -16852,7 +16500,7 @@ NS.RegisterNamedMob(196350, {
 -- === END: 196350 ===
 
 -- === ENTRY: 193123 ===
--- generated: afd57fd0201d
+-- generated: 6db5c2bba25d
 NS.RegisterNamedMob(193123, {
     name = "Steamgill",
     subtitle = "Salamanther",
@@ -16866,7 +16514,6 @@ NS.RegisterNamedMob(193123, {
         { "Status", "Killable" },
     },
     summary = [=[Steamgill is a salamanther located in Ohn'ir Geysers in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389564,
@@ -16913,7 +16560,7 @@ NS.RegisterNamedMob(190665, {
 -- === END: 190665 ===
 
 -- === ENTRY: 196988 ===
--- generated: f519657fb141
+-- generated: f076a382584e
 NS.RegisterNamedMob(196988, {
     name = "Springs Splasher",
     subtitle = "Water elemental",
@@ -16927,7 +16574,6 @@ NS.RegisterNamedMob(196988, {
         { "Status", "Killable" },
     },
     summary = [=[Springs Splashers are water elementals found at the Ohn'iri Springs on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372495,
@@ -16941,7 +16587,7 @@ NS.RegisterNamedMob(196988, {
 -- === END: 196988 ===
 
 -- === ENTRY: 196963 ===
--- generated: 161323f7c476
+-- generated: b8a91013417b
 NS.RegisterNamedMob(196963, {
     name = "Steam Whirl",
     subtitle = "Steam elemental",
@@ -16955,7 +16601,6 @@ NS.RegisterNamedMob(196963, {
         { "Status", "Killable" },
     },
     summary = [=[Steam Whirls are steam elemental found at the Ohn'iri Springs on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381438,
@@ -16969,7 +16614,7 @@ NS.RegisterNamedMob(196963, {
 -- === END: 196963 ===
 
 -- === ENTRY: 197041 ===
--- generated: d4746f1184b2
+-- generated: c7aab8c8bd3f
 NS.RegisterNamedMob(197041, {
     name = "Sunshell Turtle",
     subtitle = "Turtle",
@@ -16983,7 +16628,6 @@ NS.RegisterNamedMob(197041, {
         { "Status", "Killable" },
     },
     summary = [=[Sunshell Turtles are turtles located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -16997,7 +16641,7 @@ NS.RegisterNamedMob(197041, {
 -- === END: 197041 ===
 
 -- === ENTRY: 190931 ===
--- generated: ab658ddf43de
+-- generated: c7657b96ac9d
 NS.RegisterNamedMob(190931, {
     name = "Tamed Vulture",
     subtitle = "Vulture · Clan Nokhud",
@@ -17014,7 +16658,6 @@ NS.RegisterNamedMob(190931, {
     summary = [=[
         Tamed Vultures are vultures accompnaying Nokhud Scavengers at the Horn of Drusahl in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -17028,7 +16671,7 @@ NS.RegisterNamedMob(190931, {
 -- === END: 190931 ===
 
 -- === ENTRY: 186319 ===
--- generated: a96f5e67d4ae
+-- generated: bc18d6fefc54
 NS.RegisterNamedMob(186319, {
     name = "Tarasek Laborer",
     subtitle = "Tarasek · Sundered Flame",
@@ -17044,7 +16687,6 @@ NS.RegisterNamedMob(186319, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Laborers are tarasek located in Nelthazan Ruins in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375359,
@@ -17081,7 +16723,7 @@ NS.RegisterNamedMob(186319, {
 -- === END: 186319 ===
 
 -- === ENTRY: 186354 ===
--- generated: 62792ad77172
+-- generated: a786ceaff748
 NS.RegisterNamedMob(186354, {
     name = "Sundered Runebinder",
     subtitle = "Dracthyr · Sundered Flame",
@@ -17097,7 +16739,6 @@ NS.RegisterNamedMob(186354, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Runebinders are dracthyr located in the Nelthazan Ruins in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387297,
@@ -17139,7 +16780,7 @@ NS.RegisterNamedMob(186354, {
 -- === END: 186354 ===
 
 -- === ENTRY: 192776 ===
--- generated: 184a46e267dd
+-- generated: 599edf608b86
 NS.RegisterNamedMob(192776, {
     name = "Sunscale Snapper",
     subtitle = "Turtle",
@@ -17158,7 +16799,6 @@ NS.RegisterNamedMob(192776, {
 
         A friendly one also spawns at during Grand Hunts, this one carries a Greenbelt Turtle and Greenbelt Hatchling on its shell. Interacting with it will cause them to spin around, and then Ergburk to spawn, killing them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389271,
@@ -17177,7 +16817,7 @@ NS.RegisterNamedMob(192776, {
 -- === END: 192776 ===
 
 -- === ENTRY: 186323 ===
--- generated: 5019832f7bb7
+-- generated: 8d883917a0fa
 NS.RegisterNamedMob(186323, {
     name = "Sundered Enforcer",
     subtitle = "Drakonid · Sundered Flame",
@@ -17192,7 +16832,6 @@ NS.RegisterNamedMob(186323, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Enforcers are drakonid located in Nelthazan Ruins in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375359,
@@ -17237,7 +16876,7 @@ NS.RegisterNamedMob(186323, {
 -- === END: 186323 ===
 
 -- === ENTRY: 193133 ===
--- generated: 0fe402711dd2
+-- generated: 4dcc6d58f657
 NS.RegisterNamedMob(193133, {
     name = "Sunscale Behemoth",
     subtitle = "Turtle",
@@ -17251,7 +16890,6 @@ NS.RegisterNamedMob(193133, {
         { "Status", "Killable" },
     },
     summary = [=[Sunscale Behemoth is a turtle located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396613,
@@ -17273,7 +16911,7 @@ NS.RegisterNamedMob(193133, {
 -- === END: 193133 ===
 
 -- === ENTRY: 187960 ===
--- generated: 468ce1226847
+-- generated: 07784b350123
 NS.RegisterNamedMob(187960, {
     name = "Sunhide Stomphoof",
     subtitle = "Rhino",
@@ -17290,7 +16928,6 @@ NS.RegisterNamedMob(187960, {
     summary = [=[
         Sunhide Stomphoofs are rhinos located on the Wanderer's Steppe and the area around Rockfang Ravine in the Ohn'ahran Plains. Some can be seen fighting with each other. Others are accompanied by Stomphoof Calves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375445,
@@ -17318,7 +16955,7 @@ NS.RegisterNamedMob(187960, {
 -- === END: 187960 ===
 
 -- === ENTRY: 195033 ===
--- generated: 8456472cb106
+-- generated: 888dbaf92976
 NS.RegisterNamedMob(195033, {
     name = "Summoned Revenant",
     subtitle = "Ice revenant · Primalists",
@@ -17334,7 +16971,6 @@ NS.RegisterNamedMob(195033, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Revenants are ice revenants located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387655,
@@ -17359,7 +16995,7 @@ NS.RegisterNamedMob(195033, {
 -- === END: 195033 ===
 
 -- === ENTRY: 191527 ===
--- generated: b860c2f54212
+-- generated: 1dd6f21c42d0
 NS.RegisterNamedMob(191527, {
     name = "Sunscale Turtle",
     subtitle = "Turtle",
@@ -17373,7 +17009,6 @@ NS.RegisterNamedMob(191527, {
         { "Status", "Killable" },
     },
     summary = [=[Sunscale Turtles are turtles located in the Roaring Dragonsprings the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -17387,7 +17022,7 @@ NS.RegisterNamedMob(191527, {
 -- === END: 191527 ===
 
 -- === ENTRY: swift_hornstrider ===
--- generated: c4d7beecb84b
+-- generated: c4b46baa29e6
 NS.RegisterNamedMob("swift_hornstrider", {
     name = "Swift Hornstrider",
     subtitle = "Hornstrider",
@@ -17401,7 +17036,6 @@ NS.RegisterNamedMob("swift_hornstrider", {
         { "Status", "Killable" },
     },
     summary = [=[Swift Hornstriders are hornstriders located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375094,
@@ -17419,7 +17053,7 @@ NS.RegisterNamedMob("swift_hornstrider", {
 -- === END: swift_hornstrider ===
 
 -- === ENTRY: 188274 ===
--- generated: b4cd6f47eb10
+-- generated: 93ca52ce44e8
 NS.RegisterNamedMob(188274, {
     name = "Sutaan",
     subtitle = "Rockfang",
@@ -17433,7 +17067,6 @@ NS.RegisterNamedMob(188274, {
         { "Status", "Killable" },
     },
     summary = [=[Sutaan is a rockfang located at Rockfang Ravine in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -17459,7 +17092,7 @@ NS.RegisterNamedMob(188274, {
 -- === END: 188274 ===
 
 -- === ENTRY: 195457 ===
--- generated: 0fcb2b0d9e73
+-- generated: b7b0e0016b17
 NS.RegisterNamedMob(195457, {
     name = "Sunwing Ohuna",
     subtitle = "Ohuna",
@@ -17474,7 +17107,6 @@ NS.RegisterNamedMob(195457, {
         { "Status", "Killable" },
     },
     summary = [=[Sunwing Ohuna are ohuna located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -17494,7 +17126,7 @@ NS.RegisterNamedMob(195457, {
 -- === END: 195457 ===
 
 -- === ENTRY: 194802 ===
--- generated: 534a7c3debaa
+-- generated: eeb83768bd97
 NS.RegisterNamedMob(194802, {
     name = "Suntuft Bakar",
     subtitle = "Bakar",
@@ -17508,7 +17140,6 @@ NS.RegisterNamedMob(194802, {
         { "Status", "Killable" },
     },
     summary = [=[Suntuft Bakar are bakar located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -17542,7 +17173,7 @@ NS.RegisterNamedMob(194807, {
 -- === END: 194807 ===
 
 -- === ENTRY: 196054 ===
--- generated: 7e63e5603812
+-- generated: d30518797c90
 NS.RegisterNamedMob(196054, {
     name = "Sunbelt Musken",
     subtitle = "Musken",
@@ -17558,7 +17189,6 @@ NS.RegisterNamedMob(196054, {
     summary = [=[
         Sunbelt Musken are musken located in the Ohn'ahran Plains. They can mainly be found between Maruukai and Nokhudon Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -17595,7 +17225,7 @@ NS.RegisterNamedMob(186701, {
 -- === END: 186701 ===
 
 -- === ENTRY: 196250 ===
--- generated: 082433b982c4
+-- generated: 84e47b0cbed8
 NS.RegisterNamedMob(196250, {
     name = "Thunder Talek",
     subtitle = "Armoredon",
@@ -17611,7 +17241,6 @@ NS.RegisterNamedMob(196250, {
     summary = [=[
         Thunder Talek is an armoredon that spawns to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396805,
@@ -17637,7 +17266,7 @@ NS.RegisterNamedMob(196250, {
 -- === END: 196250 ===
 
 -- === ENTRY: 193163 ===
--- generated: 86aa16e4203a
+-- generated: 86ab847f6783
 NS.RegisterNamedMob(193163, {
     name = "Territorial Coastling",
     subtitle = "Salamanther",
@@ -17651,7 +17280,6 @@ NS.RegisterNamedMob(193163, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Coastling is a salamanther located in the Hopper Hills in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388974,
@@ -17693,7 +17321,7 @@ NS.RegisterNamedMob(193163, {
 -- === END: 193163 ===
 
 -- === ENTRY: 188711 ===
--- generated: 64fecc3daf2e
+-- generated: ad3220f9a4c1
 NS.RegisterNamedMob(188711, {
     name = "Taresh",
     subtitle = "Green dragonspawn · Green dragonflight",
@@ -17711,7 +17339,6 @@ NS.RegisterNamedMob(188711, {
     summary = [=[
         Taresh is a green dragonspawn located at the Field of Ferocity in the Ohn'ahran Plains. Together with Sherath, they are known as Twin Dreamers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387232,
@@ -17770,7 +17397,7 @@ NS.RegisterNamedMob(187671, {
 -- === END: 187671 ===
 
 -- === ENTRY: 197650 ===
--- generated: d28c73bdd152
+-- generated: 53e4fc012def
 NS.RegisterNamedMob(197650, {
     name = "Tarolekk the Stomper",
     subtitle = "Centaur · Clan Nokhud",
@@ -17785,7 +17412,6 @@ NS.RegisterNamedMob(197650, {
         { "Status", "Killable" },
     },
     summary = [=[Tarolekk, the Stomper is a centaur located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384365,
@@ -17822,7 +17448,7 @@ NS.RegisterNamedMob(197650, {
 -- === END: 197650 ===
 
 -- === ENTRY: 186725 ===
--- generated: 435961c12116
+-- generated: c391fe46f9da
 NS.RegisterNamedMob(186725, {
     name = "Trrsha",
     subtitle = "Beetle · Mudfin tribe",
@@ -17837,7 +17463,6 @@ NS.RegisterNamedMob(186725, {
         { "Status", "Killable" },
     },
     summary = [=[Trrsha is the pet beetle of Chief Grrlgllmesh, located in Mudfin Village in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390840,
@@ -17851,7 +17476,7 @@ NS.RegisterNamedMob(186725, {
 -- === END: 186725 ===
 
 -- === ENTRY: 191778 ===
--- generated: a9516b73c38b
+-- generated: 480b10de0098
 NS.RegisterNamedMob(191778, {
     name = "Territorial Proto Drake",
     subtitle = "Proto-dragon",
@@ -17866,7 +17491,6 @@ NS.RegisterNamedMob(191778, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Proto Drakes are proto-dragons located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387049,
@@ -17887,7 +17511,7 @@ NS.RegisterNamedMob(191778, {
 -- === END: 191778 ===
 
 -- === ENTRY: 193188 ===
--- generated: 7d1775e2d629
+-- generated: e57c158048ec
 NS.RegisterNamedMob(193188, {
     name = "Seeker Teryx",
     subtitle = "Red drakonid · Sundered Flame",
@@ -17902,7 +17526,6 @@ NS.RegisterNamedMob(193188, {
         { "Status", "Killable" },
     },
     summary = [=[Seeker Teryx is a red drakonid located at the Nelthazan Ruins in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394811,
@@ -17963,7 +17586,7 @@ NS.RegisterNamedMob(186714, {
 -- === END: 186714 ===
 
 -- === ENTRY: 193676 ===
--- generated: 8d865ebfb346
+-- generated: 09ea00dffd03
 NS.RegisterNamedMob(193676, {
     name = "Thousandmile",
     subtitle = "Bruffalon",
@@ -17979,7 +17602,6 @@ NS.RegisterNamedMob(193676, {
     summary = [=[
         Thousandmile is a large bruffalon that runs around between Maruukai and Broadhoof Outpost. He has escaped hunt from the centaur of the Ohn'ahran Plains for generations, and adventurers must slay him in order to prove themselves to Khadin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -18004,7 +17626,7 @@ NS.RegisterNamedMob(193676, {
 -- === END: 193676 ===
 
 -- === ENTRY: 195204 ===
--- generated: 48d4c067adc2
+-- generated: 91dfef0d5d6f
 NS.RegisterNamedMob(195204, {
     name = "The Jolly Giant",
     subtitle = "Hornswog",
@@ -18018,7 +17640,6 @@ NS.RegisterNamedMob(195204, {
         { "Status", "Killable" },
     },
     summary = [=[The Jolly Giant is a hornswog located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396739,
@@ -18048,7 +17669,7 @@ NS.RegisterNamedMob(195204, {
 -- === END: 195204 ===
 
 -- === ENTRY: 192953 ===
--- generated: e6e2e53aacf2
+-- generated: 52b49ebf408c
 NS.RegisterNamedMob(192953, {
     name = "Thicket Mallard",
     subtitle = "Duck",
@@ -18062,7 +17683,6 @@ NS.RegisterNamedMob(192953, {
         { "Status", "Killable" },
     },
     summary = [=[Thicket Mallards are ducks located in Thunderspine Thicket in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -18076,7 +17696,7 @@ NS.RegisterNamedMob(192953, {
 -- === END: 192953 ===
 
 -- === ENTRY: 187451 ===
--- generated: 12ad9438b199
+-- generated: 75316adccf80
 NS.RegisterNamedMob(187451, {
     name = "Territorial Woodwing",
     subtitle = "Duck",
@@ -18090,7 +17710,6 @@ NS.RegisterNamedMob(187451, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Woodwings are ducks located in Sundapple Copse in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -18104,7 +17723,7 @@ NS.RegisterNamedMob(187451, {
 -- === END: 187451 ===
 
 -- === ENTRY: 190717 ===
--- generated: 24de91735211
+-- generated: 9749d78a9e87
 NS.RegisterNamedMob(190717, {
     name = "Tarasek Thief",
     subtitle = "Tarasek",
@@ -18120,7 +17739,6 @@ NS.RegisterNamedMob(190717, {
     summary = [=[
         Tarasek Thieves are tarasek that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369796,
@@ -18134,7 +17752,7 @@ NS.RegisterNamedMob(190717, {
 -- === END: 190717 ===
 
 -- === ENTRY: 196311 ===
--- generated: 2d2a75e6cfa2
+-- generated: 5a27b5f36f1b
 NS.RegisterNamedMob(196311, {
     name = "Territorial Shalehorn",
     subtitle = "Rhino",
@@ -18150,7 +17768,6 @@ NS.RegisterNamedMob(196311, {
     summary = [=[
         Territorial Shalehorns are rhinos that spawn to attack Clan Aylaag's caravan when the Aylaag Camp moves to a new location on the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375445,
@@ -18213,7 +17830,7 @@ NS.RegisterNamedMob(190514, {
 -- === END: 190514 ===
 
 -- === ENTRY: 195854 ===
--- generated: 2bca98f6ef67
+-- generated: dbaaf5cf884d
 NS.RegisterNamedMob(195854, {
     name = "Unbound Windscourge",
     subtitle = "Air elemental",
@@ -18228,7 +17845,6 @@ NS.RegisterNamedMob(195854, {
     summary = [=[
         Unbound Windscourges are air elementals located in the Carving Winds in the Ohn'ahran Plains while the world quest Wind Breaker (quest) is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371565,
@@ -18246,7 +17862,7 @@ NS.RegisterNamedMob(195854, {
 -- === END: 195854 ===
 
 -- === ENTRY: wild_argali ===
--- generated: d1a7b72d2d97
+-- generated: a9b43663981f
 NS.RegisterNamedMob("wild_argali", {
     name = "Wild Argali",
     subtitle = "Argali",
@@ -18260,7 +17876,6 @@ NS.RegisterNamedMob("wild_argali", {
         { "Status", "Killable" },
     },
     summary = [=[Wild Argali are argali located in the Waking Shores and Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -18274,7 +17889,7 @@ NS.RegisterNamedMob("wild_argali", {
 -- === END: wild_argali ===
 
 -- === ENTRY: 195846 ===
--- generated: bb85968d1463
+-- generated: ae80f9d16169
 NS.RegisterNamedMob(195846, {
     name = "Unleashed Storm",
     subtitle = "Air revenant",
@@ -18289,7 +17904,6 @@ NS.RegisterNamedMob(195846, {
     summary = [=[
         Unleashed Storms are air revenants located in the Carving Winds in the Ohn'ahran Plains while the world quest Wind Breaker (quest) is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389430,
@@ -18309,7 +17923,7 @@ NS.RegisterNamedMob(195846, {
 -- === END: 195846 ===
 
 -- === ENTRY: 188713 ===
--- generated: c81f160318d1
+-- generated: 274b770127c1
 NS.RegisterNamedMob(188713, {
     name = "Veshrak of the North",
     subtitle = "Proto-dragon",
@@ -18323,7 +17937,6 @@ NS.RegisterNamedMob(188713, {
         { "Status", "Killable" },
     },
     summary = [=[Veshrak of the North is a proto-dragon located at the Field of Ferocity in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393411,
@@ -18357,7 +17970,7 @@ NS.RegisterNamedMob(188713, {
 -- === END: 188713 ===
 
 -- === ENTRY: 190598 ===
--- generated: 8ba3a13e06f3
+-- generated: 0ea78a135f06
 NS.RegisterNamedMob(190598, {
     name = "Tserasor the Preserver",
     subtitle = "Green drakonid · Sundered Flame",
@@ -18372,7 +17985,6 @@ NS.RegisterNamedMob(190598, {
         { "Status", "Killable" },
     },
     summary = [=[Tserasor the Preserver is a green drakonid located in Nelthazan Ruins in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375359,
@@ -18451,7 +18063,7 @@ NS.RegisterNamedMob(186375, {
 -- === END: 186375 ===
 
 -- === ENTRY: 191103 ===
--- generated: 1789fa3a5a76
+-- generated: be98b8291837
 NS.RegisterNamedMob(191103, {
     name = "Uranto the Swift",
     subtitle = "Hornstrider",
@@ -18467,7 +18079,6 @@ NS.RegisterNamedMob(191103, {
     summary = [=[
         Uranto the Swift is a hornstrider found running around rapidly at around on the Ohn'ahran Plains during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376393,
@@ -18498,7 +18109,7 @@ NS.RegisterNamedMob(191103, {
 -- === END: 191103 ===
 
 -- === ENTRY: 188413 ===
--- generated: 1d1f0438c4fb
+-- generated: 75bdbaf1f037
 NS.RegisterNamedMob(188413, {
     name = "Water Fury",
     subtitle = "Water fury",
@@ -18515,7 +18126,6 @@ NS.RegisterNamedMob(188413, {
     summary = [=[
         Water Furies are water furies found at the Apex Canopy on the Waking Shores. One also spawns at on Thunderspine Ridge in the Ohn'ahran Plains alongside six Elementary Drops as part of the second wave of enemies during Himia, the Blessed (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378413,
@@ -18542,7 +18152,7 @@ NS.RegisterNamedMob(188413, {
 -- === END: 188413 ===
 
 -- === ENTRY: 191354 ===
--- generated: 17c2c9094aa2
+-- generated: fb854892ae87
 NS.RegisterNamedMob(191354, {
     name = "Ty'foon the Ascended",
     subtitle = "Jungle troll · Primalists",
@@ -18557,7 +18167,6 @@ NS.RegisterNamedMob(191354, {
         { "Status", "Killable" },
     },
     summary = [=[Ty'foon the Ascended is a jungle troll located in a cave at the Storm Scar in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389274,
@@ -18612,7 +18221,7 @@ NS.RegisterNamedMob(187460, {
 -- === END: 187460 ===
 
 -- === ENTRY: 197169 ===
--- generated: 8b6e9e356770
+-- generated: 81d6eeae69b4
 NS.RegisterNamedMob(197169, {
     name = "Urglan",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -18627,7 +18236,6 @@ NS.RegisterNamedMob(197169, {
         { "Status", "Killable" },
     },
     summary = [=[Urglan is a centaur located in Nokhudon Hold in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197169,
@@ -18652,7 +18260,7 @@ NS.RegisterNamedMob(197169, {
 -- === END: 197169 ===
 
 -- === ENTRY: 190198 ===
--- generated: 0aca5ee7c7cc
+-- generated: 781e872378ce
 NS.RegisterNamedMob(190198, {
     name = "Vigorous Lasher",
     subtitle = "Lasher",
@@ -18667,7 +18275,6 @@ NS.RegisterNamedMob(190198, {
         { "Status", "Killable" },
     },
     summary = [=[Vigorous Lashers are lashers located in the Emerald Gardens in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389251,
@@ -18690,7 +18297,7 @@ NS.RegisterNamedMob(190198, {
 -- === END: 190198 ===
 
 -- === ENTRY: 192453 ===
--- generated: a13eb90f31a2
+-- generated: ce4f2ebd964b
 NS.RegisterNamedMob(192453, {
     name = "Vaniik the Stormtouched",
     subtitle = "Ohuna",
@@ -18704,7 +18311,6 @@ NS.RegisterNamedMob(192453, {
         { "Status", "Killable" },
     },
     summary = [=[Vaniik the Stormtouched is a rare ohuna located in Sagecrest Pines in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395206,
@@ -18729,7 +18335,7 @@ NS.RegisterNamedMob(192453, {
 -- === END: 192453 ===
 
 -- === ENTRY: 191588 ===
--- generated: 937ce188a46c
+-- generated: 2118cd1f5a58
 NS.RegisterNamedMob(191588, {
     name = "Untamed Stormwing",
     subtitle = "Ohuna",
@@ -18743,7 +18349,6 @@ NS.RegisterNamedMob(191588, {
         { "Status", "Killable" },
     },
     summary = [=[Untamed Stormwings are ohuna located in the Roaring Dragonsprings in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -18759,7 +18364,7 @@ NS.RegisterNamedMob(191588, {
 -- === END: 191588 ===
 
 -- === ENTRY: 193313 ===
--- generated: 9dca8a1862c8
+-- generated: 195bf3908435
 NS.RegisterNamedMob(193313, {
     name = "Watching Corpsewing",
     subtitle = "Vulture",
@@ -18773,7 +18378,6 @@ NS.RegisterNamedMob(193313, {
         { "Status", "Killable" },
     },
     summary = [=[Watching Corpsewings are vultures located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -18791,7 +18395,7 @@ NS.RegisterNamedMob(193313, {
 -- === END: 193313 ===
 
 -- === ENTRY: 203747 ===
--- generated: a0c8a671d925
+-- generated: 9eb06d54b33f
 NS.RegisterNamedMob(203747, {
     name = "Water Elemental (Ohn'ahran Plains)",
     subtitle = "Water elemental",
@@ -18805,7 +18409,6 @@ NS.RegisterNamedMob(203747, {
         { "Status", "Killable" },
     },
     summary = [=[Water Elementals are water elementals located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 429766,
@@ -18819,7 +18422,7 @@ NS.RegisterNamedMob(203747, {
 -- === END: 203747 ===
 
 -- === ENTRY: 196240 ===
--- generated: a2612ff67c51
+-- generated: 68edcac3c182
 NS.RegisterNamedMob(196240, {
     name = "Whitecrested Waddler",
     subtitle = "Duck",
@@ -18835,7 +18438,6 @@ NS.RegisterNamedMob(196240, {
     summary = [=[
         Whitecrested Waddlers are ducks located in Dragonsprings Summit and at the river around Teerakai in the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -18849,7 +18451,7 @@ NS.RegisterNamedMob(196240, {
 -- === END: 196240 ===
 
 -- === ENTRY: 192364 ===
--- generated: 364efe422354
+-- generated: 34484c7cbc8a
 NS.RegisterNamedMob(192364, {
     name = "Windscale the Stormborn",
     subtitle = "Proto-dragon",
@@ -18865,7 +18467,6 @@ NS.RegisterNamedMob(192364, {
     summary = [=[
         Windscale the Stormborn is a proto-dragon located in the Shikaar Highlands in the Ohn'ahran Plains. It hatches from the Storm-touched Egg after the surrounding Nokhud Galebringers have been killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369442,
@@ -18918,7 +18519,7 @@ NS.RegisterNamedMob(195844, {
 -- === END: 195844 ===
 
 -- === ENTRY: 188088 ===
--- generated: 17407ff141e2
+-- generated: 3e7136802bbd
 NS.RegisterNamedMob(188088, {
     name = "Windblessed Ohuna",
     subtitle = "Ohuna",
@@ -18934,7 +18535,6 @@ NS.RegisterNamedMob(188088, {
     summary = [=[
         Windblessed Ohuna are ohuna located in the northeastern part of the Ohn'ahran Plains, north and west of the Mirewood Fen and just south of the border with the Waking Shores. Most are seen perched on cliffs, while others fly around the area. One of them periodically lands on top of the singing stone outside Timberstep Outpost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -18957,7 +18557,7 @@ NS.RegisterNamedMob(188088, {
 -- === END: 188088 ===
 
 -- === ENTRY: 191145 ===
--- generated: 9b551db2c96b
+-- generated: 899ed2115069
 NS.RegisterNamedMob(191145, {
     name = "Overseer Zambul",
     subtitle = "Centaur · Clan Nokhud",
@@ -18974,7 +18574,6 @@ NS.RegisterNamedMob(191145, {
     summary = [=[
         Overseer Zambul is a centaur of Clan Nokhud roaming the Eternal Kurgans in the Ohn'ahran Plains. He oversees the Nokhud's efforts to defile the burial ground alongside Clan Ukhel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389948,
@@ -19011,7 +18610,7 @@ NS.RegisterNamedMob(191145, {
 -- === END: 191145 ===
 
 -- === ENTRY: 192223 ===
--- generated: 5eea920bac89
+-- generated: 10592a27935e
 NS.RegisterNamedMob(192223, {
     name = "Zaphil the Defiant",
     subtitle = "Centaur · Clan Ukhel",
@@ -19030,7 +18629,6 @@ NS.RegisterNamedMob(192223, {
 
         Clan Ukhel exhumed Zaphil's halberd in order to raise and enslave his spirit, and he now roams atop the main kurgan in the Eternal Kurgans. Initiate Zorig asks adventurers to help him defeat Zaphil and use the Totem of Respite to release his soul and help him find his way back to his own kurgan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389948,
@@ -19065,7 +18663,7 @@ NS.RegisterNamedMob(192223, {
 -- === END: 192223 ===
 
 -- === ENTRY: 194601 ===
--- generated: 9866a1b55273
+-- generated: 6a759be3476b
 NS.RegisterNamedMob(194601, {
     name = "Zagdech",
     subtitle = "Ottuk",
@@ -19079,7 +18677,6 @@ NS.RegisterNamedMob(194601, {
         { "Status", "Killable" },
     },
     summary = [=[Zagdech is an ottuk located in the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392317,
@@ -19133,7 +18730,7 @@ NS.RegisterNamedMob(193396, {
 -- === END: 193396 ===
 
 -- === ENTRY: 189835 ===
--- generated: 165e2f0fd6a2
+-- generated: 92d5fe7259ad
 NS.RegisterNamedMob(189835, {
     name = "Woodwing Quacker",
     subtitle = "Duck",
@@ -19147,7 +18744,6 @@ NS.RegisterNamedMob(189835, {
         { "Status", "Killable" },
     },
     summary = [=[Woodwing Quackers are ducks located in Mirewood Fen in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -19161,7 +18757,7 @@ NS.RegisterNamedMob(189835, {
 -- === END: 189835 ===
 
 -- === ENTRY: 201538 ===
--- generated: 8d5988b0590f
+-- generated: 302732e1b3d5
 NS.RegisterNamedMob(201538, {
     name = "Huntmaster Yrgena",
     subtitle = "Centaur · Clan Nokhud",
@@ -19176,7 +18772,6 @@ NS.RegisterNamedMob(201538, {
         { "Status", "Killable" },
     },
     summary = [=[Huntmaster Yrgena is a centaur located in Nokhudon Hold in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394440,
@@ -19206,7 +18801,7 @@ NS.RegisterNamedMob(201538, {
 -- === END: 201538 ===
 
 -- === ENTRY: 186321 ===
--- generated: aa797c4da760
+-- generated: cac8fb435d48
 NS.RegisterNamedMob(186321, {
     name = "Wrathful Orchid",
     subtitle = "Lasher",
@@ -19220,7 +18815,6 @@ NS.RegisterNamedMob(186321, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathful Orchids are lashers found at the Lilac Ramble on the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358447,
@@ -19253,7 +18847,7 @@ NS.RegisterNamedMob(186321, {
 -- === END: 186321 ===
 
 -- === ENTRY: 193209 ===
--- generated: e778e2fbb242
+-- generated: 51cbb7af36e2
 NS.RegisterNamedMob(193209, {
     name = "Zenet Avis",
     subtitle = "Ohuna",
@@ -19267,7 +18861,6 @@ NS.RegisterNamedMob(193209, {
         { "Status", "Killable" },
     },
     summary = [=[Zenet Avis is an ohuna located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384993,
@@ -19287,7 +18880,7 @@ NS.RegisterNamedMob(193209, {
 -- === END: 193209 ===
 
 -- === ENTRY: 188451 ===
--- generated: fbf13ef92058
+-- generated: 0f3b027a458f
 NS.RegisterNamedMob(188451, {
     name = "Zerimek",
     subtitle = "Proto-dragon",
@@ -19301,7 +18894,6 @@ NS.RegisterNamedMob(188451, {
         { "Status", "Killable" },
     },
     summary = [=[Zerimek is a proto-dragon located in Mirewood Fen in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369442,
@@ -19324,7 +18916,7 @@ NS.RegisterNamedMob(188451, {
 -- === END: 188451 ===
 
 -- === ENTRY: 194624 ===
--- generated: 6209cfdae42b
+-- generated: d6c327e1483e
 NS.RegisterNamedMob(194624, {
     name = "Zumakh",
     subtitle = "Rhino",
@@ -19338,7 +18930,6 @@ NS.RegisterNamedMob(194624, {
         { "Status", "Killable" },
     },
     summary = [=[Zumakh is a rhino found at around on the Ohn'ahran Plains during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392236,
@@ -19361,7 +18952,7 @@ NS.RegisterNamedMob(194624, {
 -- === END: 194624 ===
 
 -- === ENTRY: 193140 ===
--- generated: 29130e4f0965
+-- generated: c2d6e2eaf16b
 NS.RegisterNamedMob(193140, {
     name = "Zarizz",
     subtitle = "Wind serpent",
@@ -19375,7 +18966,6 @@ NS.RegisterNamedMob(193140, {
         { "Status", "Killable" },
     },
     summary = [=[Zarizz is a wind serpent located in the Ohn'ahran Plains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385172,

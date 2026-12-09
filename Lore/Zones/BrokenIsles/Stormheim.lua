@@ -27,7 +27,7 @@ NS.RegisterNamedMob(92962, {
 -- === END: 92962 ===
 
 -- === ENTRY: 105440 ===
--- generated: 2e6b5d934da5
+-- generated: cbbeb58caddf
 NS.RegisterNamedMob(105440, {
     name = "Agnol",
     subtitle = "Vrykul",
@@ -41,7 +41,6 @@ NS.RegisterNamedMob(105440, {
         { "Status", "Killable" },
     },
     summary = [=[Agnol is a vrykul ghost located the Field of Fallen Kings in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186191,
@@ -110,7 +109,7 @@ NS.RegisterNamedMob(105424, {
 -- === END: 105424 ===
 
 -- === ENTRY: 107758 ===
--- generated: 4a3a4ed5c5d1
+-- generated: 29808a9b9125
 NS.RegisterNamedMob(107758, {
     name = "Amberfall Greatstag",
     subtitle = "Stag",
@@ -125,7 +124,6 @@ NS.RegisterNamedMob(107758, {
         { "Status", "Killable" },
     },
     summary = [=[Amberfall Greatstags are stags located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214593,
@@ -144,7 +142,7 @@ NS.RegisterNamedMob(107758, {
 -- === END: 107758 ===
 
 -- === ENTRY: 90903 ===
--- generated: f3c86677888d
+-- generated: 7646d9fd31f6
 NS.RegisterNamedMob(90903, {
     name = "Adolescent Storm Drake",
     subtitle = "Storm drake",
@@ -161,7 +159,6 @@ NS.RegisterNamedMob(90903, {
     summary = [=[
         Adolescent Storm Drakes can be found inside the Stormscale Cavern and the cave at Gull Rock in Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220121,
@@ -192,7 +189,7 @@ NS.RegisterNamedMob(90903, {
 -- === END: 90903 ===
 
 -- === ENTRY: 120452 ===
--- generated: f14776361df0
+-- generated: db07393272da
 NS.RegisterNamedMob(120452, {
     name = "Ancient Vrykul Spirit",
     subtitle = "Vrykul",
@@ -207,7 +204,6 @@ NS.RegisterNamedMob(120452, {
     summary = [=[
         Ancient Vrykul Spirits are vrykul ghosts located at the easternmost point of Shield's Rest in Stormheim. They will only appear when summoned by a White Sparkly Bauble. Defeating them will yield, for a brief time, a higher chance for Shiny Bauble (currency) to be fished.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217582,
@@ -228,7 +224,7 @@ NS.RegisterNamedMob(120452, {
 -- === END: 120452 ===
 
 -- === ENTRY: 97843 ===
--- generated: 048b46d8c760
+-- generated: 4fb7257c13f3
 NS.RegisterNamedMob(97843, {
     name = "Arkuthaz",
     subtitle = "Doomguard · Burning Legion",
@@ -248,7 +244,6 @@ NS.RegisterNamedMob(97843, {
 
         He previously appeared during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239667,
@@ -278,7 +273,7 @@ NS.RegisterNamedMob(97843, {
 -- === END: 97843 ===
 
 -- === ENTRY: 94822 ===
--- generated: 539e753c90ed
+-- generated: 595a0bf5088e
 NS.RegisterNamedMob(94822, {
     name = "Abigail the Huntress",
     subtitle = "Worgen · Gilneas Brigade, Gilnean military, Kingdom of Gilneas",
@@ -295,7 +290,6 @@ NS.RegisterNamedMob(94822, {
     summary = [=[
         Abigail the Huntress is a worgen hunter of the Gilneas Brigade participating in the battle against the Horde in the Cove of Nashal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190110,
@@ -321,7 +315,7 @@ NS.RegisterNamedMob(94822, {
 -- === END: 94822 ===
 
 -- === ENTRY: 112559 ===
--- generated: 2071fc815e55
+-- generated: 47a28b12fe9a
 NS.RegisterNamedMob(112559, {
     name = "Adrew the Free Man",
     subtitle = "Vrykul",
@@ -335,7 +329,6 @@ NS.RegisterNamedMob(112559, {
         { "Status", "Alive" },
     },
     summary = [=[Adrew the Free Man is a vrykul located on the cliffs in southern Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Rage",
@@ -356,7 +349,7 @@ NS.RegisterNamedMob(112559, {
 -- === END: 112559 ===
 
 -- === ENTRY: 108940 ===
--- generated: 8be02d8051c3
+-- generated: 947a30c41684
 NS.RegisterNamedMob(108940, {
     name = "Ancient Boneservant",
     subtitle = "Skeleton · Bonespeakers",
@@ -371,7 +364,6 @@ NS.RegisterNamedMob(108940, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Boneservants are skeletons located in Haustvald in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209370,
@@ -394,7 +386,7 @@ NS.RegisterNamedMob(108940, {
 -- === END: 108940 ===
 
 -- === ENTRY: 99223 ===
--- generated: ec3f5c4e20cc
+-- generated: 96821fd7eb6b
 NS.RegisterNamedMob(99223, {
     name = "Adult Squallhunter",
     subtitle = "Storm drake · Brood of Nithogg",
@@ -409,7 +401,6 @@ NS.RegisterNamedMob(99223, {
         { "Status", "Killable" },
     },
     summary = [=[Adult Squallhunters are storm drakes located in Nastrondir in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214481,
@@ -438,7 +429,7 @@ NS.RegisterNamedMob(99223, {
 -- === END: 99223 ===
 
 -- === ENTRY: 106352 ===
--- generated: c459699b4ee6
+-- generated: b18c8d657d69
 NS.RegisterNamedMob(106352, {
     name = "Ancient Mechano-Tank",
     subtitle = "Mechano-tank",
@@ -452,7 +443,6 @@ NS.RegisterNamedMob(106352, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Mechano-Tanks are mechano-tanks located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Spray",
@@ -471,7 +461,7 @@ NS.RegisterNamedMob(106352, {
 -- === END: 106352 ===
 
 -- === ENTRY: 97649 ===
--- generated: b4be2e9fa4f1
+-- generated: 1ac1de1ffb01
 NS.RegisterNamedMob(97649, {
     name = "Aspiring Helarjar",
     subtitle = "Kvaldir · Helarjar, Bladewind Raiders",
@@ -486,7 +476,6 @@ NS.RegisterNamedMob(97649, {
         { "Status", "Killable" },
     },
     summary = [=[Aspiring Helarjars are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Cleave",
@@ -514,7 +503,7 @@ NS.RegisterNamedMob(97649, {
 -- === END: 97649 ===
 
 -- === ENTRY: 106354 ===
--- generated: 2746f19dd88b
+-- generated: acbd86f9a27d
 NS.RegisterNamedMob(106354, {
     name = "Automated Crusher",
     subtitle = "Crowd pummeler",
@@ -528,7 +517,6 @@ NS.RegisterNamedMob(106354, {
         { "Status", "Killable" },
     },
     summary = [=[Automated Crushers are crowd pummelers located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Saw Blade",
@@ -541,7 +529,7 @@ NS.RegisterNamedMob(106354, {
 -- === END: 106354 ===
 
 -- === ENTRY: 108856 ===
--- generated: 5229a10e9b0e
+-- generated: ee9f79bfed07
 NS.RegisterNamedMob(108856, {
     name = "Agitated Stonewarden",
     subtitle = "Unbound earth elemental",
@@ -555,7 +543,6 @@ NS.RegisterNamedMob(108856, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Stonewardens are unbound earth elementals located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218019,
@@ -581,7 +568,7 @@ NS.RegisterNamedMob(108856, {
 -- === END: 108856 ===
 
 -- === ENTRY: 118840 ===
--- generated: c94187796ecd
+-- generated: 60d355dc585b
 NS.RegisterNamedMob(118840, {
     name = "Lord Commander Alexius",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -601,7 +588,6 @@ NS.RegisterNamedMob(118840, {
 
         Lord Commander Alexius is among the demons killed, and his ship is later destroyed by Odyn in order to liberate Stormheim from the Legion's Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242717,
@@ -669,7 +655,7 @@ NS.RegisterNamedMob(118840, {
 -- === END: 118840 ===
 
 -- === ENTRY: 119123 ===
--- generated: 403f9d18946f
+-- generated: 3e33d1a8c7cf
 NS.RegisterNamedMob(119123, {
     name = "Amorphius",
     subtitle = "Ooze",
@@ -686,7 +672,6 @@ NS.RegisterNamedMob(119123, {
     summary = [=[
         Amorphius is an ooze found at Blackbeak Overlook in Stormheim during Legion Assaults when Congealed Corruption (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236359,
@@ -706,7 +691,7 @@ NS.RegisterNamedMob(119123, {
 -- === END: 119123 ===
 
 -- === ENTRY: 107755 ===
--- generated: cf69f4246be0
+-- generated: 300e9b14723a
 NS.RegisterNamedMob(107755, {
     name = "Amberfall Doe",
     subtitle = "Deer",
@@ -721,7 +706,6 @@ NS.RegisterNamedMob(107755, {
         { "Status", "Killable" },
     },
     summary = [=[Amberfall Does are deer located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214593,
@@ -763,7 +747,7 @@ NS.RegisterNamedMob(110258, {
 -- === END: 110258 ===
 
 -- === ENTRY: 105901 ===
--- generated: 29f9ed074b84
+-- generated: af792fd9fa0a
 NS.RegisterNamedMob(105901, {
     name = "Balnazoth",
     subtitle = "Doomguard · Burning Legion",
@@ -781,7 +765,6 @@ NS.RegisterNamedMob(105901, {
     summary = [=[
         Balnazoth is a doomguard who first appeared during Legion Invasions. He then reappeared at the Stormtorn Foothills in Stormheim during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239667,
@@ -823,7 +806,7 @@ NS.RegisterNamedMob(105901, {
 -- === END: 105901 ===
 
 -- === ENTRY: 108030 ===
--- generated: 68287905e4b3
+-- generated: 5a90b1d9b41b
 NS.RegisterNamedMob(108030, {
     name = "Blood-Crazed Swashbuckler",
     subtitle = "Human · Red Blade",
@@ -842,7 +825,6 @@ NS.RegisterNamedMob(108030, {
 
         Their unaffected crewmates, Plundering Corsairs, are located to the east further up the shoreline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214458,
@@ -880,7 +862,7 @@ NS.RegisterNamedMob(108030, {
 -- === END: 108030 ===
 
 -- === ENTRY: 109171 ===
--- generated: 38c44c151b25
+-- generated: 7a1f1f1587bc
 NS.RegisterNamedMob(109171, {
     name = "Bilgefin Defender",
     subtitle = "Murloc · Bilgefin",
@@ -897,7 +879,6 @@ NS.RegisterNamedMob(109171, {
     summary = [=[
         Bilgefin Defenders are three murlocs found guarding the Fjarnskaggl Cluster at the Bilgefin Shore in Stormheim when Fjarnskaggl Cluster (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54431,
@@ -918,7 +899,7 @@ NS.RegisterNamedMob(109171, {
 -- === END: 109171 ===
 
 -- === ENTRY: 91824 ===
--- generated: c1146e1aff69
+-- generated: 7ce711042e0f
 NS.RegisterNamedMob(91824, {
     name = "Bluffwalker Goat",
     subtitle = "Goat",
@@ -935,7 +916,6 @@ NS.RegisterNamedMob(91824, {
     summary = [=[
         Bluffwalker Goats are goats located all over Stormheim, including Hrydshal where they can be petted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185409,
@@ -958,7 +938,7 @@ NS.RegisterNamedMob(91824, {
 -- === END: 91824 ===
 
 -- === ENTRY: 98602 ===
--- generated: 7b543eacdde7
+-- generated: 297706bddcea
 NS.RegisterNamedMob(98602, {
     name = "Vigfus Bladewind",
     subtitle = "Kvaldir · Helarjar, Bladewind Raiders",
@@ -978,7 +958,6 @@ NS.RegisterNamedMob(98602, {
 
         Vigfus Bladewind caught Helya's attention after distinguishing himself in battle against vrykul. Helya gifted him with the Warswords of the Valarjar and committed some of her own power into the blades, increasing their lethality and making it easier for her to claim their victims' souls. Vigfus went on to serve as Helya's champion for millennia and used the swords to kill countless vrykul heroes. He has returned to Tideskorn Harbor with a full cargo of stolen souls to take to Helheim. Odyn sent an warrior adventurer to kill him and the Helarjar serving him, and to take the swords. In the moments before Bladewind's destruction, he asked Helya for aid. She granted it to him, pouring even more of her spirit into these weapons
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205424,
@@ -1018,7 +997,7 @@ NS.RegisterNamedMob(98602, {
 -- === END: 98602 ===
 
 -- === ENTRY: 91825 ===
--- generated: 4674a1444234
+-- generated: 980bf30c88e9
 NS.RegisterNamedMob(91825, {
     name = "Bay Hunter",
     subtitle = "Shark",
@@ -1032,7 +1011,6 @@ NS.RegisterNamedMob(91825, {
         { "Status", "Killable" },
     },
     summary = [=[Bay Hunters are sharks located in the Cove of Nashal in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126062,
@@ -1092,7 +1070,7 @@ NS.RegisterNamedMob(108289, {
 -- === END: 108289 ===
 
 -- === ENTRY: 92599 ===
--- generated: ebd1e886b1b1
+-- generated: 9d7a5450ecde
 NS.RegisterNamedMob(92599, {
     name = "Bloodstalker Alpha",
     subtitle = "Worg",
@@ -1108,7 +1086,6 @@ NS.RegisterNamedMob(92599, {
     summary = [=[
         Bloodstalker Alpha is a worg located in Stony Highlands in Stormheim. It is accompanied by Bloodstalkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211845,
@@ -1133,7 +1110,7 @@ NS.RegisterNamedMob(92599, {
 -- === END: 92599 ===
 
 -- === ENTRY: 91874 ===
--- generated: cf8f239b55ac
+-- generated: 631641cc73a3
 NS.RegisterNamedMob(91874, {
     name = "Bladesquall",
     subtitle = "Bound air elemental",
@@ -1147,7 +1124,6 @@ NS.RegisterNamedMob(91874, {
         { "Status", "Killable" },
     },
     summary = [=[Bladesquall is a bound air elemental located in Galebroken Path in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187144,
@@ -1224,7 +1200,7 @@ NS.RegisterNamedMob(108309, {
 -- === END: 108309 ===
 
 -- === ENTRY: 99450 ===
--- generated: 4b22c9390581
+-- generated: f25dc7f912b7
 NS.RegisterNamedMob(99450, {
     name = "Blazesight Oculus",
     subtitle = "Guardian eye · Burning Legion",
@@ -1239,7 +1215,6 @@ NS.RegisterNamedMob(99450, {
         { "Status", "Killable" },
     },
     summary = [=[Blazesight Oculi are guardian eyes located in Stormheim. They are summoned by Felskorn Torturers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Glare",
@@ -1331,7 +1306,7 @@ NS.RegisterNamedMob(106565, {
 -- === END: 106565 ===
 
 -- === ENTRY: 92600 ===
--- generated: a41ad3dd0b4d
+-- generated: 4640026fa26e
 NS.RegisterNamedMob(92600, {
     name = "Bloodstalker",
     subtitle = "Worg",
@@ -1350,7 +1325,6 @@ NS.RegisterNamedMob(92600, {
 
         They are also summoned by Alpha's Paw to accompany the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211845,
@@ -1425,7 +1399,7 @@ NS.RegisterNamedMob(98500, {
 -- === END: 98500 ===
 
 -- === ENTRY: 93070 ===
--- generated: f7fef4abc96e
+-- generated: 2590fd734812
 NS.RegisterNamedMob(93070, {
     name = "Bonespeaker Carver",
     subtitle = "Vrykul · Tideskorn, Bonespeakers",
@@ -1440,7 +1414,6 @@ NS.RegisterNamedMob(93070, {
         { "Status", "Killable" },
     },
     summary = [=[Bonespeaker Carvers are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carve",
@@ -1486,7 +1459,7 @@ NS.RegisterNamedMob(109522, {
 -- === END: 109522 ===
 
 -- === ENTRY: 108032 ===
--- generated: af23b7ccbd09
+-- generated: aff44c04c5b9
 NS.RegisterNamedMob(108032, {
     name = "Captain Broketooth",
     subtitle = "Human · Red Blade",
@@ -1503,7 +1476,6 @@ NS.RegisterNamedMob(108032, {
     summary = [=[
         Captain Broketooth is the leader of the Red Blade pirate crew, located aboard the middlemost of three ships in the Citrine Bay in Stormheim. He wears a ruby amulet which makes him immune to the madness-inducing mist of nearby Dreyrgrot, but this hasn't stopped him from being turned into a vampyr.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214976,
@@ -1565,7 +1537,7 @@ NS.RegisterNamedMob(111463, {
 -- === END: 111463 ===
 
 -- === ENTRY: 110645 ===
--- generated: 107f05082d85
+-- generated: 0929e6d7683e
 NS.RegisterNamedMob(110645, {
     name = "Brood of Stonefang",
     subtitle = "Basilisk",
@@ -1579,7 +1551,6 @@ NS.RegisterNamedMob(110645, {
         { "Status", "Killable" },
     },
     summary = [=[Brood of Stonefang is a basilisk located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chomp",
@@ -1598,7 +1569,7 @@ NS.RegisterNamedMob(110645, {
 -- === END: 110645 ===
 
 -- === ENTRY: 92685 ===
--- generated: c2c6c140673f
+-- generated: 8d4364e38d86
 NS.RegisterNamedMob(92685, {
     name = "Captain Brvet",
     subtitle = "Kvaldir · Helarjar, Helmouth (presumed)",
@@ -1615,7 +1586,6 @@ NS.RegisterNamedMob(92685, {
     summary = [=[
         Captain Brvet is a kvaldir captain of the Helarjar summoned by the Horn of the Helmouth at Tideskorn Harbor in Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186480,
@@ -1641,7 +1611,7 @@ NS.RegisterNamedMob(92685, {
 -- === END: 92685 ===
 
 -- === ENTRY: 106587 ===
--- generated: 0af1b1af72fd
+-- generated: 8d77ace59021
 NS.RegisterNamedMob(106587, {
     name = "Queen Bretta",
     subtitle = "Vrykul · Tideskorn vrykul",
@@ -1656,7 +1626,6 @@ NS.RegisterNamedMob(106587, {
         { "Status", "Killable" },
     },
     summary = [=[Queen Bretta was the vrykul queen of Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222057,
@@ -1698,7 +1667,7 @@ NS.RegisterNamedMob(106587, {
 -- === END: 106587 ===
 
 -- === ENTRY: 93066 ===
--- generated: 920bb70a84d7
+-- generated: 7049c859dc95
 NS.RegisterNamedMob(93066, {
     name = "Bonespeaker Runeaxe",
     subtitle = "Vrykul · Tideskorn, Bonespeakers",
@@ -1713,7 +1682,6 @@ NS.RegisterNamedMob(93066, {
         { "Status", "Killable" },
     },
     summary = [=[Bonespeaker Runeaxes are vrykul located in Inkbinders Rise and Akstad in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197880,
@@ -1759,7 +1727,7 @@ NS.RegisterNamedMob(93066, {
 -- === END: 93066 ===
 
 -- === ENTRY: 98411 ===
--- generated: 0125af858152
+-- generated: 0c6e44791466
 NS.RegisterNamedMob(98411, {
     name = "Bonespeaker Inkbinder",
     subtitle = "Vrykul · Tideskorn, Bonespeakers",
@@ -1774,7 +1742,6 @@ NS.RegisterNamedMob(98411, {
         { "Status", "Killable" },
     },
     summary = [=[Bonespeaker Inkbinders are vrykul located in Inkbinders Rise in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ritual of the Berserker",
@@ -1817,7 +1784,7 @@ NS.RegisterNamedMob(98411, {
 -- === END: 98411 ===
 
 -- === ENTRY: 118915 ===
--- generated: 623cf62409bf
+-- generated: c5f499cdd80d
 NS.RegisterNamedMob(118915, {
     name = "Brutish Destroyer",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -1832,7 +1799,6 @@ NS.RegisterNamedMob(118915, {
         { "Status", "Killable" },
     },
     summary = [=[Brutish Destroyers are mo'arg brutes located in Stormheim during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Intimidate",
@@ -1853,7 +1819,7 @@ NS.RegisterNamedMob(118915, {
 -- === END: 118915 ===
 
 -- === ENTRY: 109113 ===
--- generated: 2fd84502b409
+-- generated: 6ed2077d86b7
 NS.RegisterNamedMob(109113, {
     name = "Boulderfall, the Eroded",
     subtitle = "Unbound earth elemental",
@@ -1867,7 +1833,6 @@ NS.RegisterNamedMob(109113, {
         { "Status", "Killable" },
     },
     summary = [=[Boulderfall, the Eroded is an unbound earth elemental located in Blackbeak Overlook in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216981,
@@ -1902,7 +1867,7 @@ NS.RegisterNamedMob(109113, {
 -- === END: 109113 ===
 
 -- === ENTRY: 109521 ===
--- generated: 1d9a06c03b39
+-- generated: 73918c1ca0b1
 NS.RegisterNamedMob(109521, {
     name = "Bronzeleaf Grizzly",
     subtitle = "Bear",
@@ -1916,7 +1881,6 @@ NS.RegisterNamedMob(109521, {
         { "Status", "Killable" },
     },
     summary = [=[Bronzeleaf Grizzlies are bears located in Bronzeleaf Thicket in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Claw",
@@ -1935,7 +1899,7 @@ NS.RegisterNamedMob(109521, {
 -- === END: 109521 ===
 
 -- === ENTRY: 109317 ===
--- generated: 46f2cb106b5b
+-- generated: 9fd5ebb245be
 NS.RegisterNamedMob(109317, {
     name = "Rulf Bonesnapper",
     subtitle = "Kvaldir",
@@ -1951,7 +1915,6 @@ NS.RegisterNamedMob(109317, {
     summary = [=[
         Rulf Bonesnapper is a kvaldir located in the Tomb of the Icebreaker in Tomb of the Old Kings at Shield's Rest, Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217516,
@@ -1981,7 +1944,7 @@ NS.RegisterNamedMob(109317, {
 -- === END: 109317 ===
 
 -- === ENTRY: 108939 ===
--- generated: b13c72dd6ed6
+-- generated: c7094df8e938
 NS.RegisterNamedMob(108939, {
     name = "Bonespeaker Cleaver",
     subtitle = "Tideskorn, Bonespeakers",
@@ -1994,7 +1957,6 @@ NS.RegisterNamedMob(108939, {
         { "Status", "Killable" },
     },
     summary = [=[Bonespeaker Cleavers are vrykul found at Haustvald in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218006,
@@ -2035,7 +1997,7 @@ NS.RegisterNamedMob(108939, {
 -- === END: 108939 ===
 
 -- === ENTRY: 93071 ===
--- generated: 471ff61cc989
+-- generated: e187871bdb5b
 NS.RegisterNamedMob(93071, {
     name = "Bonespeaker Mystic",
     subtitle = "Tideskorn, Bonespeakers",
@@ -2049,7 +2011,6 @@ NS.RegisterNamedMob(93071, {
         { "Status", "Killable" },
     },
     summary = [=[Bonespeaker Mystics are vrykul found at Haustvald in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197892,
@@ -2095,7 +2056,7 @@ NS.RegisterNamedMob(93071, {
 -- === END: 93071 ===
 
 -- === ENTRY: 105680 ===
--- generated: 17837a756928
+-- generated: f80a15433d73
 NS.RegisterNamedMob(105680, {
     name = "Bonespeaker Drudge",
     subtitle = "Bonespeakers",
@@ -2110,7 +2071,6 @@ NS.RegisterNamedMob(105680, {
     summary = [=[
         Bonespeaker Drudges are skeletal vrykul summoned by Runeseer Faljar at Haustvald in Stormheim during The Final Judgment.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209370,
@@ -2144,7 +2104,7 @@ NS.RegisterNamedMob(94833, {
 -- === END: 94833 ===
 
 -- === ENTRY: 116600 ===
--- generated: 010ad211bb43
+-- generated: 45409c5a8cae
 NS.RegisterNamedMob(116600, {
     name = "Cursed Sea Dog (Stormheim)",
     subtitle = "Kvaldir · Helarjar",
@@ -2159,7 +2119,6 @@ NS.RegisterNamedMob(116600, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Sea Dogs are kvaldir located in Vrekt in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Foul Slash",
@@ -2262,7 +2221,7 @@ NS.RegisterNamedMob(97809, {
 -- === END: 97809 ===
 
 -- === ENTRY: 110846 ===
--- generated: 4c9ccee19dc9
+-- generated: 603673259bc6
 NS.RegisterNamedMob(110846, {
     name = "Cove Raven",
     subtitle = "Raven",
@@ -2276,7 +2235,6 @@ NS.RegisterNamedMob(110846, {
         { "Status", "Killable" },
     },
     summary = [=[Cove Ravens are ravens located in and around Ravenperch Cove in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218087,
@@ -2295,7 +2253,7 @@ NS.RegisterNamedMob(110846, {
 -- === END: 110846 ===
 
 -- === ENTRY: 107928 ===
--- generated: 8e65c9295a83
+-- generated: a010fb1b5c42
 NS.RegisterNamedMob(107928, {
     name = "Cliffdiver Eagle",
     subtitle = "Eagle",
@@ -2312,7 +2270,6 @@ NS.RegisterNamedMob(107928, {
     summary = [=[
         Cliffdiver Eagles are eagles located in Dreadwake's Landing, Greymane's Offensive, and Skold-Ashil in Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158506,
@@ -2331,7 +2288,7 @@ NS.RegisterNamedMob(107928, {
 -- === END: 107928 ===
 
 -- === ENTRY: 116039 ===
--- generated: d685869adb3b
+-- generated: 3522b376c6bb
 NS.RegisterNamedMob(116039, {
     name = "Clawspishus",
     subtitle = "Makrura · Rockclaw",
@@ -2346,7 +2303,6 @@ NS.RegisterNamedMob(116039, {
         { "Status", "Killable" },
     },
     summary = [=[Clawspishus is a makrura located in Ravenperch Cove in Stormheim during Now That's Just Clawful!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231200,
@@ -2364,7 +2320,7 @@ NS.RegisterNamedMob(116039, {
 -- === END: 116039 ===
 
 -- === ENTRY: 105710 ===
--- generated: 17a0f15f3635
+-- generated: 9e75f91e9da9
 NS.RegisterNamedMob(105710, {
     name = "Cursebound Captain",
     subtitle = "Kvaldir",
@@ -2378,7 +2334,6 @@ NS.RegisterNamedMob(105710, {
         { "Status", "Killable" },
     },
     summary = [=[Cursebound Captain is a kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bold Strike",
@@ -2414,7 +2369,7 @@ NS.RegisterNamedMob(105710, {
 -- === END: 105710 ===
 
 -- === ENTRY: chosen_of_eyir ===
--- generated: 68026830b9ac
+-- generated: 4bf4ed51fb26
 NS.RegisterNamedMob("chosen_of_eyir", {
     name = "Chosen of Eyir",
     subtitle = "Val'kyr",
@@ -2431,7 +2386,6 @@ NS.RegisterNamedMob("chosen_of_eyir", {
 
         During the The Shadow Hunter questline, they are present in Skold-Ashil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236846,
@@ -2471,7 +2425,7 @@ NS.RegisterNamedMob("chosen_of_eyir", {
 -- === END: chosen_of_eyir ===
 
 -- === ENTRY: 93560 ===
--- generated: 6804c43675dc
+-- generated: 2f4b395cfe83
 NS.RegisterNamedMob(93560, {
     name = "Deathweaver Cassandra",
     subtitle = "Banshee · Forsaken navy, Forsaken kingdom",
@@ -2488,7 +2442,6 @@ NS.RegisterNamedMob(93560, {
     summary = [=[
         Deathweaver Cassandra was the banshee captain of the Banshee's Wail in Stormheim. She was killed by Alliance adventurers on Sky Admiral Rogers's orders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188858,
@@ -2507,7 +2460,7 @@ NS.RegisterNamedMob(93560, {
 -- === END: 93560 ===
 
 -- === ENTRY: 107965 ===
--- generated: c0a482ad74e5
+-- generated: 9cf036d071dd
 NS.RegisterNamedMob(107965, {
     name = "Canyon Rockeater",
     subtitle = "Basilisk",
@@ -2521,7 +2474,6 @@ NS.RegisterNamedMob(107965, {
         { "Status", "Killable" },
     },
     summary = [=[Canyon Rockeaters are basilisks located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acidic Bite",
@@ -2560,7 +2512,7 @@ NS.RegisterNamedMob(257026, {
 -- === END: 257026 ===
 
 -- === ENTRY: 108062 ===
--- generated: 6e387be32692
+-- generated: 0314d473bf33
 NS.RegisterNamedMob(108062, {
     name = "Citrine Thresher",
     subtitle = "Thresher shark",
@@ -2576,7 +2528,6 @@ NS.RegisterNamedMob(108062, {
     summary = [=[
         Citrine Threshers are thresher sharks located in the Citrine Bay in Stormheim. They roam under the Red Blade ships and can pose an obstacle while collecting Crates of Ancient Relics for The Value of Knowledge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -2595,7 +2546,7 @@ NS.RegisterNamedMob(108062, {
 -- === END: 108062 ===
 
 -- === ENTRY: 119070 ===
--- generated: 0b7ca1ae32ba
+-- generated: 52a860614e39
 NS.RegisterNamedMob(119070, {
     name = "Congealed Felblight",
     subtitle = "Named Creature",
@@ -2609,7 +2560,6 @@ NS.RegisterNamedMob(119070, {
     summary = [=[
         Congealed Felblights are oozes found at Blackbeak Overlook in Stormheim during Legion Assaults when Congealed Corruption (quest) is up. They spawn Fragmented Felblights.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236359,
@@ -2653,7 +2603,7 @@ NS.RegisterNamedMob(90970, {
 -- === END: 90970 ===
 
 -- === ENTRY: 117018 ===
--- generated: 4e1621e429bd
+-- generated: 122a1c4f46a9
 NS.RegisterNamedMob(117018, {
     name = "Demonic Instructor",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2670,7 +2620,6 @@ NS.RegisterNamedMob(117018, {
     summary = [=[
         Demonic Instructors are man'ari eredar found at Morheim in Stormheim during Legion Assaults when An Invasion of... Murlocs? is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238591,
@@ -2730,7 +2679,7 @@ NS.RegisterNamedMob(106568, {
 -- === END: 106568 ===
 
 -- === ENTRY: 106341 ===
--- generated: 0d980e3589fc
+-- generated: 45ddb4f1fb4a
 NS.RegisterNamedMob(106341, {
     name = "Disturbed Tracker",
     subtitle = "Vrykul",
@@ -2745,7 +2694,6 @@ NS.RegisterNamedMob(106341, {
         { "Status", "Killable" },
     },
     summary = [=[Disturbed Trackers are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194584,
@@ -2769,7 +2717,7 @@ NS.RegisterNamedMob(106341, {
 -- === END: 106341 ===
 
 -- === ENTRY: daumyr ===
--- generated: b707b7e4626d
+-- generated: 51ff75bc6fff
 NS.RegisterNamedMob("daumyr", {
     name = "Daumyr",
     subtitle = "Storm drake · Knights of the Ebon Blade",
@@ -2786,7 +2734,6 @@ NS.RegisterNamedMob("daumyr", {
     summary = [=[
         Daumyr is a storm drake summoned by lighting Thorim's Beacon at Thorim's Peak in Stormheim. After being killed by Minerva Ravensorrow and the Deathlord of the Knights of the Ebon Blade, Daumyr was raised as an undead drake in their service. From Acherus: The Ebon Hold, she accompanied the Ebon Blade to Vengeance Point on the Broken Shore and rained death upon the demons at the Twisted Grounds and Wrynnfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220127,
@@ -2818,7 +2765,7 @@ NS.RegisterNamedMob("daumyr", {
 -- === END: daumyr ===
 
 -- === ENTRY: 93215 ===
--- generated: f75c8d50e8a5
+-- generated: ebd177c9ea7b
 NS.RegisterNamedMob(93215, {
     name = "Oktel Dragonblood",
     subtitle = "Vrykul · Drekirjar",
@@ -2834,7 +2781,6 @@ NS.RegisterNamedMob(93215, {
         { "Status", "Killable" },
     },
     summary = [=[Oktel Dragonblood is a vrykul warrior.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Roar of the Drake",
@@ -2881,7 +2827,7 @@ NS.RegisterNamedMob(93215, {
 -- === END: 93215 ===
 
 -- === ENTRY: 111393 ===
--- generated: 6dc2924d22e1
+-- generated: f5345a384f33
 NS.RegisterNamedMob(111393, {
     name = "Deathcaller Mystic",
     subtitle = "Vrykul · Bonespeakers",
@@ -2896,7 +2842,6 @@ NS.RegisterNamedMob(111393, {
         { "Status", "Killable" },
     },
     summary = [=[Deathcaller Mystics are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carve",
@@ -2965,7 +2910,7 @@ NS.RegisterNamedMob(99480, {
 -- === END: 99480 ===
 
 -- === ENTRY: 99224 ===
--- generated: 0ee5217f9d36
+-- generated: 42416efe1523
 NS.RegisterNamedMob(99224, {
     name = "Drakol'nir",
     subtitle = "Storm drake · Brood of Nithogg",
@@ -2980,7 +2925,6 @@ NS.RegisterNamedMob(99224, {
         { "Status", "Killable" },
     },
     summary = [=[Drakol'nir is a storm drake located inside a small cave in Nastrondir of Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187482,
@@ -3026,7 +2970,7 @@ NS.RegisterNamedMob(108150, {
 -- === END: 108150 ===
 
 -- === ENTRY: 118415 ===
--- generated: 95e39114547b
+-- generated: cf03537701d8
 NS.RegisterNamedMob(118415, {
     name = "Doomflame Cabalist",
     subtitle = "Burning Legion",
@@ -3041,7 +2985,6 @@ NS.RegisterNamedMob(118415, {
     summary = [=[
         Doomflame Cabalists are man'ari eredar found inside Felscale Cavern in Stormheim during Legion Assaults when Feast of the Hounds is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -3079,7 +3022,7 @@ NS.RegisterNamedMob(118415, {
 -- === END: 118415 ===
 
 -- === ENTRY: 115671 ===
--- generated: f5f2531d1325
+-- generated: 9c1647f372d6
 NS.RegisterNamedMob(115671, {
     name = "Direbeak Matriarch",
     subtitle = "Named Creature",
@@ -3091,7 +3034,6 @@ NS.RegisterNamedMob(115671, {
         { "Status", "Killable" },
     },
     summary = [=[The Direbeak Matriarch is a falcosaur found at Gull Rock in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229904,
@@ -3119,7 +3061,7 @@ NS.RegisterNamedMob(115671, {
 -- === END: 115671 ===
 
 -- === ENTRY: 115663 ===
--- generated: bc915ff933a9
+-- generated: 13e0ef6bfb37
 NS.RegisterNamedMob(115663, {
     name = "Direbeak Nest-Keeper",
     subtitle = "Named Creature",
@@ -3131,7 +3073,6 @@ NS.RegisterNamedMob(115663, {
         { "Status", "Killable" },
     },
     summary = [=[Direbeak Nest-Keepers are falcosaurs found at Gull Rock in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229904,
@@ -3154,7 +3095,7 @@ NS.RegisterNamedMob(115663, {
 -- === END: 115663 ===
 
 -- === ENTRY: 115667 ===
--- generated: bbc0e050f681
+-- generated: 57d35012d635
 NS.RegisterNamedMob(115667, {
     name = "Direbeak Patriarch",
     subtitle = "Named Creature",
@@ -3166,7 +3107,6 @@ NS.RegisterNamedMob(115667, {
         { "Status", "Killable" },
     },
     summary = [=[Direbeak Patriarchs are falcosaurs found at Gull Rock in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229888,
@@ -3202,7 +3142,7 @@ NS.RegisterNamedMob(107663, {
 -- === END: 107663 ===
 
 -- === ENTRY: 106344 ===
--- generated: c4451801c1d9
+-- generated: 0d453ed8b981
 NS.RegisterNamedMob(106344, {
     name = "Disturbed Worg",
     subtitle = "Worg",
@@ -3218,7 +3158,6 @@ NS.RegisterNamedMob(106344, {
     summary = [=[
         Disturbed Worgs are worgs found inside the Tomb of the Old Kings in Stormheim during Stolen Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214431,
@@ -3237,7 +3176,7 @@ NS.RegisterNamedMob(106344, {
 -- === END: 106344 ===
 
 -- === ENTRY: 105531 ===
--- generated: e7f9f9410ff8
+-- generated: e3eacabe0b1e
 NS.RegisterNamedMob(105531, {
     name = "Dread Falke",
     subtitle = "Falcon · Helarjar",
@@ -3253,7 +3192,6 @@ NS.RegisterNamedMob(105531, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Falke are undead falcons located at Tideskorn Harbor in Stormheim and in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -3271,7 +3209,7 @@ NS.RegisterNamedMob(105531, {
 -- === END: 105531 ===
 
 -- === ENTRY: 105750 ===
--- generated: 25c97a4d1d54
+-- generated: da67d3fa0c20
 NS.RegisterNamedMob(105750, {
     name = "Drowned Priest",
     subtitle = "Kvaldir",
@@ -3285,7 +3223,6 @@ NS.RegisterNamedMob(105750, {
         { "Status", "Killable" },
     },
     summary = [=[Drowned Priests are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brackish Bolt",
@@ -3326,7 +3263,7 @@ NS.RegisterNamedMob(105750, {
 -- === END: 105750 ===
 
 -- === ENTRY: 97994 ===
--- generated: beb8b99d371d
+-- generated: d9858ec600cd
 NS.RegisterNamedMob(97994, {
     name = "Elder Runecarver",
     subtitle = "Vrykul · Bladewind Raiders",
@@ -3341,7 +3278,6 @@ NS.RegisterNamedMob(97994, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Runecarvers are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187235,
@@ -3431,7 +3367,7 @@ NS.RegisterNamedMob(105751, {
 -- === END: 105751 ===
 
 -- === ENTRY: 111761 ===
--- generated: ff17f881599f
+-- generated: 01e99e971583
 NS.RegisterNamedMob(111761, {
     name = "Dreadwake Cannoneer",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -3446,7 +3382,6 @@ NS.RegisterNamedMob(111761, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadwake Cannoneers are Forsaken located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Volatile Concoction",
@@ -3501,7 +3436,7 @@ NS.RegisterNamedMob(94338, {
 -- === END: 94338 ===
 
 -- === ENTRY: 97091 ===
--- generated: 8f8f8d8102ee
+-- generated: 754b0f20bc53
 NS.RegisterNamedMob(97091, {
     name = "Duskpelt Snarler",
     subtitle = "Worg",
@@ -3515,7 +3450,6 @@ NS.RegisterNamedMob(97091, {
         { "Status", "Killable" },
     },
     summary = [=[Duskpelt Snarlers are worgs located around Talonrest in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131944,
@@ -3538,7 +3472,7 @@ NS.RegisterNamedMob(97091, {
 -- === END: 97091 ===
 
 -- === ENTRY: 98188 ===
--- generated: 42f53254dc64
+-- generated: 1cb27b4748df
 NS.RegisterNamedMob(98188, {
     name = "Egyl the Enduring",
     subtitle = "Vrykul",
@@ -3552,7 +3486,6 @@ NS.RegisterNamedMob(98188, {
         { "Status", "Killable" },
     },
     summary = [=[Egyl the Enduring is a vrykul ghost located in the Cave of the Undying in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212166,
@@ -3597,7 +3530,7 @@ NS.RegisterNamedMob(98188, {
 -- === END: 98188 ===
 
 -- === ENTRY: 107753 ===
--- generated: f49bc5dd85fc
+-- generated: 36d911a3b09d
 NS.RegisterNamedMob(107753, {
     name = "Duskpelt Alpha",
     subtitle = "Worg",
@@ -3611,7 +3544,6 @@ NS.RegisterNamedMob(107753, {
         { "Status", "Killable" },
     },
     summary = [=[Duskpelt Alphas are worgs located in Amberfall Mesa in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131944,
@@ -3665,7 +3597,7 @@ NS.RegisterNamedMob(92381, {
 -- === END: 92381 ===
 
 -- === ENTRY: drekirjar_galeborn ===
--- generated: 9bd14ab2f4f4
+-- generated: 6ebbe334a980
 NS.RegisterNamedMob("drekirjar_galeborn", {
     name = "Drekirjar Galeborn",
     subtitle = "Vrykul · Drekirjar",
@@ -3682,7 +3614,6 @@ NS.RegisterNamedMob("drekirjar_galeborn", {
     summary = [=[
         Drekirjar Galeborns are vrykul located in Hrydshal in Stormheim. In the past, they were led by Hakkap One-leg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186476,
@@ -3718,7 +3649,7 @@ NS.RegisterNamedMob("drekirjar_galeborn", {
 -- === END: drekirjar_galeborn ===
 
 -- === ENTRY: 92951 ===
--- generated: 9d85562795d9
+-- generated: 4957654af60a
 NS.RegisterNamedMob(92951, {
     name = "Houndmaster Ely",
     subtitle = "Worgen · Gilneas",
@@ -3735,7 +3666,6 @@ NS.RegisterNamedMob(92951, {
     summary = [=[
         Houndmaster Ely is a rare worgen located in Amberfall Mesa in Stormheim. He caught Saboteur Aronson. He is accompanied by several Attack Mastiffs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176718,
@@ -3785,7 +3715,7 @@ NS.RegisterNamedMob(92951, {
 -- === END: 92951 ===
 
 -- === ENTRY: dread_rider_plaguebringer ===
--- generated: 4557218aacb0
+-- generated: 2cd2930e810a
 NS.RegisterNamedMob("dread_rider_plaguebringer", {
     name = "Dread-Rider Plaguebringer",
     subtitle = "Forsaken · Undercity",
@@ -3800,7 +3730,6 @@ NS.RegisterNamedMob("dread_rider_plaguebringer", {
         { "Status", "Killable" },
     },
     summary = [=[Dread-Rider Plaguebringers are Forsaken located in Stormheim. They use the plague.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Plague Blast",
@@ -3836,7 +3765,7 @@ NS.RegisterNamedMob("dread_rider_plaguebringer", {
 -- === END: dread_rider_plaguebringer ===
 
 -- === ENTRY: 97890 ===
--- generated: 16c2200e0273
+-- generated: 98d944703298
 NS.RegisterNamedMob(97890, {
     name = "Dravax",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -3851,7 +3780,6 @@ NS.RegisterNamedMob(97890, {
         { "Status", "Killable" },
     },
     summary = [=[Dravax is a jailer located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Anguished Soul",
@@ -3908,7 +3836,7 @@ NS.RegisterNamedMob(98417, {
 -- === END: 98417 ===
 
 -- === ENTRY: 116885 ===
--- generated: 1138dce114c7
+-- generated: 868245003c60
 NS.RegisterNamedMob(116885, {
     name = "Dread Captain",
     subtitle = "Burning Legion",
@@ -3921,7 +3849,6 @@ NS.RegisterNamedMob(116885, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Captains are fel lords found at Shield's Rest in Stormheim during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204114,
@@ -3977,7 +3904,7 @@ NS.RegisterNamedMob(96090, {
 -- === END: 96090 ===
 
 -- === ENTRY: 116981 ===
--- generated: 7add7605ee24
+-- generated: c9dfb4f69fe8
 NS.RegisterNamedMob(116981, {
     name = "Felbound Tidehunter",
     subtitle = "Murloc · Burning Legion",
@@ -3994,7 +3921,6 @@ NS.RegisterNamedMob(116981, {
     summary = [=[
         Felbound Tidehunters are murlocs found at Morheim in Stormheim during Legion Assaults when An Invasion of... Murlocs? is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196289,
@@ -4022,7 +3948,7 @@ NS.RegisterNamedMob(116981, {
 -- === END: 116981 ===
 
 -- === ENTRY: 90140 ===
--- generated: 38a212c42fdf
+-- generated: c7527c24c05f
 NS.RegisterNamedMob(90140, {
     name = "Eye of Ernstenbok",
     subtitle = "Guardian eye · Burning Legion",
@@ -4039,7 +3965,6 @@ NS.RegisterNamedMob(90140, {
     summary = [=[
         Eyes of Ernstenbok are guardian eyes located in Stormheim. They accompany Inquisitor Ernstenbok in a cave in southernmost Skold-Ashil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188513,
@@ -4053,7 +3978,7 @@ NS.RegisterNamedMob(90140, {
 -- === END: 90140 ===
 
 -- === ENTRY: 118838 ===
--- generated: 0d08e957cd66
+-- generated: 76e9a4a30c1d
 NS.RegisterNamedMob(118838, {
     name = "Eredar Soul-Summoner",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -4068,7 +3993,6 @@ NS.RegisterNamedMob(118838, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Soul-Summoners are man'ari eredar located in Stormheim during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chaos Bolt",
@@ -4089,7 +4013,7 @@ NS.RegisterNamedMob(118838, {
 -- === END: 118838 ===
 
 -- === ENTRY: runeseer_faljar ===
--- generated: 2e2d52ef313d
+-- generated: 1ad033e9382d
 NS.RegisterNamedMob("runeseer_faljar", {
     name = "Runeseer Faljar",
     subtitle = "Vrykul · Bonespeakers",
@@ -4106,7 +4030,6 @@ NS.RegisterNamedMob("runeseer_faljar", {
     summary = [=[
         Runeseer Faljar is a vrykul located in Stormheim who leads the Bonespeakers. Along with Jarl Velbrand and Torvald, he could challenge Sigryn's claim to the throne of the Tideskorn. Sigryn fought him to prove herself worth of the Tideskorn throne. After being defeated, Faljar yielded and said he and the Bonespeakers would not interfere with Sigryn's claim to the throne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Forbidden Rune",
@@ -4161,7 +4084,7 @@ NS.RegisterNamedMob("runeseer_faljar", {
 -- === END: runeseer_faljar ===
 
 -- === ENTRY: 91803 ===
--- generated: d214e44f3b69
+-- generated: 7175f6472797
 NS.RegisterNamedMob(91803, {
     name = "Fathnyr",
     subtitle = "Storm drake",
@@ -4176,7 +4099,6 @@ NS.RegisterNamedMob(91803, {
         { "Status", "Killable" },
     },
     summary = [=[Fathnyr is a storm drake located in Thorim's Peak in Stormheim. He has been harassing the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -4253,7 +4175,7 @@ NS.RegisterNamedMob(91803, {
 -- === END: 91803 ===
 
 -- === ENTRY: 90139 ===
--- generated: eb2f62d825b3
+-- generated: 85b310eb6b86
 NS.RegisterNamedMob(90139, {
     name = "Inquisitor Ernstenbok",
     subtitle = "Inquisitor · Burning Legion",
@@ -4272,7 +4194,6 @@ NS.RegisterNamedMob(90139, {
 
         He interrogates Marius Felbane and Tehd Shoemaker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219306,
@@ -4314,7 +4235,7 @@ NS.RegisterNamedMob(90139, {
 -- === END: 90139 ===
 
 -- === ENTRY: 120345 ===
--- generated: 281aebc73757
+-- generated: b280d6428530
 NS.RegisterNamedMob(120345, {
     name = "Felbound Shocktrooper",
     subtitle = "Felguard · Burning Legion",
@@ -4329,7 +4250,6 @@ NS.RegisterNamedMob(120345, {
         { "Status", "Killable" },
     },
     summary = [=[Felbound Shocktroopers are felguard located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rapid Reinforcement",
@@ -4342,7 +4262,7 @@ NS.RegisterNamedMob(120345, {
 -- === END: 120345 ===
 
 -- === ENTRY: 119155 ===
--- generated: 00f338f4c23a
+-- generated: 7c153a91a861
 NS.RegisterNamedMob(119155, {
     name = "Felbound Guardian",
     subtitle = "Felguard · Burning Legion",
@@ -4359,7 +4279,6 @@ NS.RegisterNamedMob(119155, {
     summary = [=[
         Felbound Guardians are felguard found at Blackbeak Overlook in Stormheim during Legion Assaults when Congealed Corruption (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238681,
@@ -4377,7 +4296,7 @@ NS.RegisterNamedMob(119155, {
 -- === END: 119155 ===
 
 -- === ENTRY: 116980 ===
--- generated: e7532c19a325
+-- generated: fcf92b18e17e
 NS.RegisterNamedMob(116980, {
     name = "Felbound Neophyte",
     subtitle = "Murloc · Burning Legion",
@@ -4394,7 +4313,6 @@ NS.RegisterNamedMob(116980, {
     summary = [=[
         Felbound Neophytes are murlocs found at Morheim in Stormheim during Legion Assaults when An Invasion of... Murlocs? is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231735,
@@ -4417,7 +4335,7 @@ NS.RegisterNamedMob(116980, {
 -- === END: 116980 ===
 
 -- === ENTRY: 110327 ===
--- generated: 90b3bcc5e5a6
+-- generated: b3ebf96559e8
 NS.RegisterNamedMob(110327, {
     name = "Eyestenbok",
     subtitle = "Guardian eye · Burning Legion",
@@ -4432,7 +4350,6 @@ NS.RegisterNamedMob(110327, {
         { "Status", "Killable" },
     },
     summary = [=[Eyestenbok is a guardian eye summoned by Inquisitor Ernstenbok in a cave in southern Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209278,
@@ -4446,7 +4363,7 @@ NS.RegisterNamedMob(110327, {
 -- === END: 110327 ===
 
 -- === ENTRY: 108822 ===
--- generated: 55dbc5c90964
+-- generated: ff2e595a6acb
 NS.RegisterNamedMob(108822, {
     name = "Huntress Estrid",
     subtitle = "Vrykul · Tideskorn",
@@ -4463,7 +4380,6 @@ NS.RegisterNamedMob(108822, {
     summary = [=[
         Huntress Estrid is a vrykul located in a camp in Hrydshal in Stormheim. She has a bear pet named Halfdan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Barrage",
@@ -4501,7 +4417,7 @@ NS.RegisterNamedMob(108822, {
 -- === END: 108822 ===
 
 -- === ENTRY: 115379 ===
--- generated: d56ca0e3be46
+-- generated: a8e52ec2c1e1
 NS.RegisterNamedMob(115379, {
     name = "Felclaw Fiend",
     subtitle = "Imp · Burning Legion",
@@ -4518,7 +4434,6 @@ NS.RegisterNamedMob(115379, {
     summary = [=[
         Felclaw Fiends are imps found in Stormheim and Val'sharah during the Legion Assaults when Souls of the Vrykul and The Vale of Dread are up respectively.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182096,
@@ -4546,7 +4461,7 @@ NS.RegisterNamedMob(115379, {
 -- === END: 115379 ===
 
 -- === ENTRY: 119032 ===
--- generated: 986f871b3b39
+-- generated: 864a7cac381c
 NS.RegisterNamedMob(119032, {
     name = "Felbound Sorceress",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -4561,7 +4476,6 @@ NS.RegisterNamedMob(119032, {
         { "Status", "Killable" },
     },
     summary = [=[Felbound Sorceresses are man'ari eredar located in Stormheim during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -4612,7 +4526,7 @@ NS.RegisterNamedMob(108986, {
 -- === END: 108986 ===
 
 -- === ENTRY: 98862 ===
--- generated: 2f84540b5903
+-- generated: 8332c9e537af
 NS.RegisterNamedMob(98862, {
     name = "Fel Cannon (Legion)",
     subtitle = "Devastator",
@@ -4626,7 +4540,6 @@ NS.RegisterNamedMob(98862, {
         { "Location", "Suramar; Stormheim; Val'sharah" },
     },
     summary = [=[Fel Cannons are devastators located in Suramar, Stormheim, and Val'sharah during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Barrage",
@@ -4646,7 +4559,7 @@ NS.RegisterNamedMob(98862, {
 -- === END: 98862 ===
 
 -- === ENTRY: 91893 ===
--- generated: 2f72728dad44
+-- generated: 0f20635953b3
 NS.RegisterNamedMob(91893, {
     name = "Erling the Lightningborn",
     subtitle = "Vrykul",
@@ -4660,7 +4573,6 @@ NS.RegisterNamedMob(91893, {
         { "Status", "Killable" },
     },
     summary = [=[Erling the Lightningborn is a vrykul located on the cliffs in southern Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187985,
@@ -4688,7 +4600,7 @@ NS.RegisterNamedMob(91893, {
 -- === END: 91893 ===
 
 -- === ENTRY: 118483 ===
--- generated: e57558bd3e75
+-- generated: dc68e584e56d
 NS.RegisterNamedMob(118483, {
     name = "Ensorceled Ancestor",
     subtitle = "Named Creature",
@@ -4702,7 +4614,6 @@ NS.RegisterNamedMob(118483, {
     summary = [=[
         Ensorceled Ancestors are skeletal vrykul found at the Field of Fallen Kings in Stormheim during Legion Assaults when Thel'draz (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232759,
@@ -4721,7 +4632,7 @@ NS.RegisterNamedMob(118483, {
 -- === END: 118483 ===
 
 -- === ENTRY: 116909 ===
--- generated: d061af5d05d1
+-- generated: b20e64eacec2
 NS.RegisterNamedMob(116909, {
     name = "Eredar Felbinder",
     subtitle = "Burning Legion",
@@ -4735,7 +4646,6 @@ NS.RegisterNamedMob(116909, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Felbinders are man'ari eredar found at Shield's Rest in Stormheim during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202277,
@@ -4783,7 +4693,7 @@ NS.RegisterNamedMob(116909, {
 -- === END: 116909 ===
 
 -- === ENTRY: 96489 ===
--- generated: e30032da7e53
+-- generated: 28c4e43e48e0
 NS.RegisterNamedMob(96489, {
     name = "Felskorn Channeler",
     subtitle = "Vrykul · Felskorn",
@@ -4798,7 +4708,6 @@ NS.RegisterNamedMob(96489, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Channelers are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191170,
@@ -4819,7 +4728,7 @@ NS.RegisterNamedMob(96489, {
 -- === END: 96489 ===
 
 -- === ENTRY: 112479 ===
--- generated: 296edf6066da
+-- generated: a338f7510379
 NS.RegisterNamedMob(112479, {
     name = "Felskorn Oathbinder",
     subtitle = "Vrykul · Felskorn",
@@ -4835,7 +4744,6 @@ NS.RegisterNamedMob(112479, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Oathbinders are vrykul located in the Felskorn Warcamp in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191192,
@@ -4859,7 +4767,7 @@ NS.RegisterNamedMob(112479, {
 -- === END: 112479 ===
 
 -- === ENTRY: 97851 ===
--- generated: 31f4cd280678
+-- generated: e54d0eace698
 NS.RegisterNamedMob(97851, {
     name = "Felskorn Chosen",
     subtitle = "Vrykul · Felskorn",
@@ -4874,7 +4782,6 @@ NS.RegisterNamedMob(97851, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Chosen are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Felblaze Cleave",
@@ -4900,7 +4807,7 @@ NS.RegisterNamedMob(97851, {
 -- === END: 97851 ===
 
 -- === ENTRY: 92128 ===
--- generated: 32466b5351a0
+-- generated: db32fd7ff325
 NS.RegisterNamedMob(92128, {
     name = "Felskorn Pilferer",
     subtitle = "Imp · Felskorn",
@@ -4915,7 +4822,6 @@ NS.RegisterNamedMob(92128, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Pilferers are imps located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -4936,7 +4842,7 @@ NS.RegisterNamedMob(92128, {
 -- === END: 92128 ===
 
 -- === ENTRY: 116580 ===
--- generated: cf7b63c27fda
+-- generated: 85ea2302f6c5
 NS.RegisterNamedMob(116580, {
     name = "Felguard Sentry (Stormheim)",
     subtitle = "Felguard · Burning Legion",
@@ -4951,7 +4857,6 @@ NS.RegisterNamedMob(116580, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Sentries are felguard located at Gloomshore in Stormheim during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233048,
@@ -4988,7 +4893,7 @@ NS.RegisterNamedMob(116580, {
 -- === END: 116580 ===
 
 -- === ENTRY: 92206 ===
--- generated: 86c502e294f4
+-- generated: 043d45f7eef3
 NS.RegisterNamedMob(92206, {
     name = "Felscale Pilferer",
     subtitle = "Imp",
@@ -5003,7 +4908,6 @@ NS.RegisterNamedMob(92206, {
         { "Status", "Killable" },
     },
     summary = [=[Felscale Pilferers are imps located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -5025,7 +4929,7 @@ NS.RegisterNamedMob(92206, {
 -- === END: 92206 ===
 
 -- === ENTRY: 118807 ===
--- generated: 2cd6afb0d25e
+-- generated: 2421b7efa3ab
 NS.RegisterNamedMob(118807, {
     name = "Felskorn Footsoldier",
     subtitle = "Vrykul · Felskorn",
@@ -5040,7 +4944,6 @@ NS.RegisterNamedMob(118807, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Footsoldiers are vrykul located in Stormheim during Faction Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235908,
@@ -5064,7 +4967,7 @@ NS.RegisterNamedMob(118807, {
 -- === END: 118807 ===
 
 -- === ENTRY: 97825 ===
--- generated: e3ad44126e3e
+-- generated: 824398855d3f
 NS.RegisterNamedMob(97825, {
     name = "Felskorn Cleaver",
     subtitle = "Mo'arg brute · Felskorn, Burning Legion",
@@ -5080,7 +4983,6 @@ NS.RegisterNamedMob(97825, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Cleavers are mo'arg brutes located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Intimidate",
@@ -5109,7 +5011,7 @@ NS.RegisterNamedMob(97825, {
 -- === END: 97825 ===
 
 -- === ENTRY: 96215 ===
--- generated: 02214e4dd919
+-- generated: 02683eaec15f
 NS.RegisterNamedMob(96215, {
     name = "Felskorn Runetwister",
     subtitle = "Vrykul · Felskorn",
@@ -5124,7 +5026,6 @@ NS.RegisterNamedMob(96215, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Runetwisters are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191192,
@@ -5201,7 +5102,7 @@ NS.RegisterNamedMob(92361, {
 -- === END: 92361 ===
 
 -- === ENTRY: 96129 ===
--- generated: 4c58398e7a77
+-- generated: 05f627fc8d17
 NS.RegisterNamedMob(96129, {
     name = "Felskorn Raider",
     subtitle = "Vrykul · Felskorn",
@@ -5217,7 +5118,6 @@ NS.RegisterNamedMob(96129, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Raiders are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Razorsharp Axe",
@@ -5255,7 +5155,7 @@ NS.RegisterNamedMob(96129, {
 -- === END: 96129 ===
 
 -- === ENTRY: 91566 ===
--- generated: 54d060290c35
+-- generated: 4964429b4548
 NS.RegisterNamedMob(91566, {
     name = "Felskorn Executioner",
     subtitle = "Vrykul · Felskorn",
@@ -5270,7 +5170,6 @@ NS.RegisterNamedMob(91566, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Executioners are fel corrupted vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Felblaze Cleave",
@@ -5302,7 +5201,7 @@ NS.RegisterNamedMob(91566, {
 -- === END: 91566 ===
 
 -- === ENTRY: 118800 ===
--- generated: c45a14c893f3
+-- generated: 59a7ab73188d
 NS.RegisterNamedMob(118800, {
     name = "Felskorn Gladiator",
     subtitle = "Vrykul · Felskorn",
@@ -5317,7 +5216,6 @@ NS.RegisterNamedMob(118800, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Gladiators are vrykul located in Stormheim during Faction Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235926,
@@ -5350,7 +5248,7 @@ NS.RegisterNamedMob(118800, {
 -- === END: 118800 ===
 
 -- === ENTRY: 118410 ===
--- generated: 43dae60a8077
+-- generated: 78582e40edeb
 NS.RegisterNamedMob(118410, {
     name = "Felguard Defender",
     subtitle = "Burning Legion",
@@ -5365,7 +5263,6 @@ NS.RegisterNamedMob(118410, {
     summary = [=[
         Felguard Defenders are felguard found inside Felscale Cavern in Stormheim during Legion Assaults when Feast of the Hounds is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204092,
@@ -5383,7 +5280,7 @@ NS.RegisterNamedMob(118410, {
 -- === END: 118410 ===
 
 -- === ENTRY: 107254 ===
--- generated: 2dfc3fcfd8e6
+-- generated: 69f975056bcf
 NS.RegisterNamedMob(107254, {
     name = "Felscale Imp",
     subtitle = "Burning Legion",
@@ -5396,7 +5293,6 @@ NS.RegisterNamedMob(107254, {
         { "Status", "Killable" },
     },
     summary = [=[Felscale Imps are imps found inside Felscale Cavern in Stormheim. They drop no loot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -5410,7 +5306,7 @@ NS.RegisterNamedMob(107254, {
 -- === END: 107254 ===
 
 -- === ENTRY: 121600 ===
--- generated: f932e9ac60c4
+-- generated: db1eff16e765
 NS.RegisterNamedMob(121600, {
     name = "Felskorn Thane",
     subtitle = "Vrykul · Felskorn",
@@ -5425,7 +5321,6 @@ NS.RegisterNamedMob(121600, {
         { "Status", "Killable" },
     },
     summary = [=[The Felskorn Thane is a vrykul found in Stormheim during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238637,
@@ -5446,7 +5341,7 @@ NS.RegisterNamedMob(121600, {
 -- === END: 121600 ===
 
 -- === ENTRY: 108827 ===
--- generated: ea0fad5bf0a1
+-- generated: 1e019a7600b5
 NS.RegisterNamedMob(108827, {
     name = "Fjorlag, the Grave's Chill",
     subtitle = "Bone wraith",
@@ -5460,7 +5355,6 @@ NS.RegisterNamedMob(108827, {
         { "Status", "Killable" },
     },
     summary = [=[Fjorlag, the Grave's Chill is a bone wraith that roams The Runewood in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chill to the Bone",
@@ -5488,7 +5382,7 @@ NS.RegisterNamedMob(108827, {
 -- === END: 108827 ===
 
 -- === ENTRY: 91759 ===
--- generated: 6a80e318e34f
+-- generated: 2fdb09fc7bda
 NS.RegisterNamedMob(91759, {
     name = "Felskorn Subduer",
     subtitle = "Jailer (demon) · Felskorn, Burning Legion",
@@ -5503,7 +5397,6 @@ NS.RegisterNamedMob(91759, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Subduers are jailers located at Thorim's Peak in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188818,
@@ -5542,7 +5435,7 @@ NS.RegisterNamedMob(91759, {
 -- === END: 91759 ===
 
 -- === ENTRY: 108985 ===
--- generated: cc47140c48f4
+-- generated: 7f9a97aa060f
 NS.RegisterNamedMob(108985, {
     name = "Felsoul Jailer",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -5556,7 +5449,6 @@ NS.RegisterNamedMob(108985, {
         { "Location", "Stormheim" },
     },
     summary = [=[Felsoul Jailer is a jailer located in Stormheim. He was a servent for Caria and Varedis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182217,
@@ -5577,7 +5469,7 @@ NS.RegisterNamedMob(108985, {
 -- === END: 108985 ===
 
 -- === ENTRY: 108580 ===
--- generated: 87f6b62d7548
+-- generated: 237ec7c6527e
 NS.RegisterNamedMob(108580, {
     name = "Runesage Floki",
     subtitle = "Vrykul",
@@ -5595,7 +5487,6 @@ NS.RegisterNamedMob(108580, {
 
         Floki is one of three rune bearers which is used to imprison Malace Shade, the others being the Runelord Ragnar and the Runeskeld Rollo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Shock",
@@ -5630,7 +5521,7 @@ NS.RegisterNamedMob(108580, {
 -- === END: 108580 ===
 
 -- === ENTRY: 110981 ===
--- generated: cdc7ef6b7e2f
+-- generated: 39ab2e9565f4
 NS.RegisterNamedMob(110981, {
     name = "Fleshripper Helsquid",
     subtitle = "Helsquid",
@@ -5646,7 +5537,6 @@ NS.RegisterNamedMob(110981, {
     summary = [=[
         Fleshripper Helsquids are helsquids located in Stormheim, most of them being around Tideskorn Harbor and Ashil's Bay.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186468,
@@ -5666,7 +5556,7 @@ NS.RegisterNamedMob(110981, {
 -- === END: 110981 ===
 
 -- === ENTRY: 108263 ===
--- generated: 7e28d0db2822
+-- generated: 311eb30571d0
 NS.RegisterNamedMob(108263, {
     name = "Felskorn Warmonger",
     subtitle = "Vrykul · Felskorn",
@@ -5682,7 +5572,6 @@ NS.RegisterNamedMob(108263, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Warmongers are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187653,
@@ -5712,7 +5601,7 @@ NS.RegisterNamedMob(108263, {
 -- === END: 108263 ===
 
 -- === ENTRY: 118808 ===
--- generated: 30160fdf6830
+-- generated: 3b46d10b13bf
 NS.RegisterNamedMob(118808, {
     name = "Felskorn Runeworker",
     subtitle = "Vrykul · Felskorn",
@@ -5727,7 +5616,6 @@ NS.RegisterNamedMob(118808, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Runeworkers are vrykul located in Stormheim during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235908,
@@ -5751,7 +5639,7 @@ NS.RegisterNamedMob(118808, {
 -- === END: 118808 ===
 
 -- === ENTRY: 97516 ===
--- generated: d7df96d47006
+-- generated: 5f3e4a4726a7
 NS.RegisterNamedMob(97516, {
     name = "Foothills Greatstag",
     subtitle = "Stag",
@@ -5765,7 +5653,6 @@ NS.RegisterNamedMob(97516, {
         { "Status", "Killable" },
     },
     summary = [=[Foothills Greatstags are stags located in Stormtorn Foothills in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47399,
@@ -5791,7 +5678,7 @@ NS.RegisterNamedMob(97516, {
 -- === END: 97516 ===
 
 -- === ENTRY: 108313 ===
--- generated: dbffb232a4b1
+-- generated: be8e510731eb
 NS.RegisterNamedMob(108313, {
     name = "Ferngrazer Doe",
     subtitle = "Deer",
@@ -5806,7 +5693,6 @@ NS.RegisterNamedMob(108313, {
         { "Status", "Killable" },
     },
     summary = [=[Ferngrazer Does are deer located in the Valley of the Sword in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47399,
@@ -5825,7 +5711,7 @@ NS.RegisterNamedMob(108313, {
 -- === END: 108313 ===
 
 -- === ENTRY: 91244 ===
--- generated: 24b8a96c5bf3
+-- generated: fcbdb0636ce5
 NS.RegisterNamedMob(91244, {
     name = "Felskorn Trapper",
     subtitle = "Vrykul · Felskorn",
@@ -5840,7 +5726,6 @@ NS.RegisterNamedMob(91244, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Trappers are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187194,
@@ -5874,7 +5759,7 @@ NS.RegisterNamedMob(91244, {
 -- === END: 91244 ===
 
 -- === ENTRY: 96121 ===
--- generated: 18deff19b7e1
+-- generated: 39e52187bf4b
 NS.RegisterNamedMob(96121, {
     name = "Felskorn Torturer",
     subtitle = "Inquisitor · Burning Legion, Felskorn",
@@ -5889,7 +5774,6 @@ NS.RegisterNamedMob(96121, {
         { "Status", "Killable" },
     },
     summary = [=[Felskorn Torturer is an inquisitor located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fiery Blink",
@@ -5908,7 +5792,7 @@ NS.RegisterNamedMob(96121, {
 -- === END: 96121 ===
 
 -- === ENTRY: 108322 ===
--- generated: 835e58af70f2
+-- generated: fb3a805d19eb
 NS.RegisterNamedMob(108322, {
     name = "Ferngrazer Stag",
     subtitle = "Stag",
@@ -5922,7 +5806,6 @@ NS.RegisterNamedMob(108322, {
         { "Status", "Killable" },
     },
     summary = [=[Ferngrazer Stags are stags located in the Valley of the Sword in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47399,
@@ -5941,7 +5824,7 @@ NS.RegisterNamedMob(108322, {
 -- === END: 108322 ===
 
 -- === ENTRY: 109867 ===
--- generated: 2de3660c3728
+-- generated: b58838f166e9
 NS.RegisterNamedMob(109867, {
     name = "Fjara Rockjaw",
     subtitle = "Basilisk",
@@ -5956,7 +5839,6 @@ NS.RegisterNamedMob(109867, {
         { "Status", "Killable" },
     },
     summary = [=[Fjara Rockjaws are basilisks located along the northern coast of Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214388,
@@ -5977,7 +5859,7 @@ NS.RegisterNamedMob(109867, {
 -- === END: 109867 ===
 
 -- === ENTRY: 119143 ===
--- generated: 7b511b69f7ff
+-- generated: bcdaf0975cc5
 NS.RegisterNamedMob(119143, {
     name = "Filthy Scavenger",
     subtitle = "Burning Legion",
@@ -5992,7 +5874,6 @@ NS.RegisterNamedMob(119143, {
     summary = [=[
         Filthy Scavengers are wyrmtongues found at Blackbeak Overlook in Stormheim during Legion Assaults when Congealed Corruption (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197735,
@@ -6042,7 +5923,7 @@ NS.RegisterNamedMob(119066, {
 -- === END: 119066 ===
 
 -- === ENTRY: 109195 ===
--- generated: b60549f72425
+-- generated: 9bb1a81b7507
 NS.RegisterNamedMob(109195, {
     name = "Soulbinder Halldora",
     subtitle = "Kvaldir",
@@ -6056,7 +5937,6 @@ NS.RegisterNamedMob(109195, {
         { "Status", "Killable" },
     },
     summary = [=[Soulbinder Halldora is a kvaldir located in the Tomb of the Old Kings in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217208,
@@ -6092,7 +5972,7 @@ NS.RegisterNamedMob(109195, {
 -- === END: 109195 ===
 
 -- === ENTRY: 98503 ===
--- generated: 6c2247a8356a
+-- generated: 7b8e16ebf375
 NS.RegisterNamedMob(98503, {
     name = "Grrvrgull the Conqueror",
     subtitle = "Murloc · Bilgefin",
@@ -6107,7 +5987,6 @@ NS.RegisterNamedMob(98503, {
         { "Status", "Killable" },
     },
     summary = [=[Grrvrgull the Conqueror is a murloc located in Morheim in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196289,
@@ -6145,7 +6024,7 @@ NS.RegisterNamedMob(98503, {
 -- === END: 98503 ===
 
 -- === ENTRY: 111760 ===
--- generated: a995647fdee9
+-- generated: 19870510a9e5
 NS.RegisterNamedMob(111760, {
     name = "Dread-Captain Graham",
     subtitle = "Forsaken · Windrunner Fleet, Forsaken navy, Undercity",
@@ -6162,7 +6041,6 @@ NS.RegisterNamedMob(111760, {
     summary = [=[
         Dread-Captain Graham is a Forsaken Dread-Captain of the Deathbringer in the Windrunner Fleet, located in Ashil's Bay in Stormheim on the Broken Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222789,
@@ -6243,7 +6121,7 @@ NS.RegisterNamedMob(97722, {
 -- === END: 97722 ===
 
 -- === ENTRY: 108378 ===
--- generated: 1f332bf54faa
+-- generated: 68c025d9ee81
 NS.RegisterNamedMob(108378, {
     name = "Gelthrog",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -6261,7 +6139,6 @@ NS.RegisterNamedMob(108378, {
     summary = [=[
         Gelthrog is a mo'arg brute who first appeared at Legion Invasion locations with Marrowgore Collectors. He then appeared in Nastrondir in Stormheim during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238586,
@@ -6283,7 +6160,7 @@ NS.RegisterNamedMob(108378, {
 -- === END: 108378 ===
 
 -- === ENTRY: 108927 ===
--- generated: 9fd0dc9118b5
+-- generated: c61e6b3c7185
 NS.RegisterNamedMob(108927, {
     name = "Gluttonous Raven",
     subtitle = "Raven",
@@ -6296,7 +6173,6 @@ NS.RegisterNamedMob(108927, {
         { "Location", "Runewood & Bronzeleaf Thicket, Stormheim" },
     },
     summary = [=[Gluttonous Ravens are ravens located in Runewood, Bronzeleaf Thicket, and Haustvald in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218087,
@@ -6315,7 +6191,7 @@ NS.RegisterNamedMob(108927, {
 -- === END: 108927 ===
 
 -- === ENTRY: 97755 ===
--- generated: 81d1bc5a3050
+-- generated: 656d79d46bcc
 NS.RegisterNamedMob(97755, {
     name = "Galecrested Eagle",
     subtitle = "Eagle",
@@ -6329,7 +6205,6 @@ NS.RegisterNamedMob(97755, {
         { "Status", "Killable" },
     },
     summary = [=[Galecrested Eagle are eagles located in various areas of Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Talon Rake",
@@ -6346,7 +6221,7 @@ NS.RegisterNamedMob(97755, {
 -- === END: 97755 ===
 
 -- === ENTRY: 90747 ===
--- generated: 70a328a0f36a
+-- generated: a5ab2c1b5073
 NS.RegisterNamedMob(90747, {
     name = "Slash Gutspill",
     subtitle = "Drogbar",
@@ -6360,7 +6235,6 @@ NS.RegisterNamedMob(90747, {
         { "Status", "Killable" },
     },
     summary = [=[Slash Gutspill is a drogbar located in the Valley of the Sword in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195350,
@@ -6420,7 +6294,7 @@ NS.RegisterNamedMob(111402, {
 -- === END: 111402 ===
 
 -- === ENTRY: 108823 ===
--- generated: 63a2661ec492
+-- generated: dec12c047b0d
 NS.RegisterNamedMob(108823, {
     name = "Halfdan",
     subtitle = "Bear · Tideskorn",
@@ -6435,7 +6309,6 @@ NS.RegisterNamedMob(108823, {
         { "Status", "Killable" },
     },
     summary = [=[Halfdan is a bear located in a camp in Hrydshal in Stormheim. It is Huntress Estrid's pet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Command",
@@ -6481,7 +6354,7 @@ NS.RegisterNamedMob(98018, {
 -- === END: 98018 ===
 
 -- === ENTRY: 106172 ===
--- generated: 458ba48285a7
+-- generated: 803e81ea43f6
 NS.RegisterNamedMob(106172, {
     name = "Runeshaper Griselda",
     subtitle = "Vrykul",
@@ -6497,7 +6370,6 @@ NS.RegisterNamedMob(106172, {
     summary = [=[
         Runeshaper Griselda is a vrykul and companion to Yrgrim the Truthseeker, she will assist him in the final trial by attacking the paladin looking to claim his shield.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 227314,
@@ -6551,7 +6423,7 @@ NS.RegisterNamedMob(111388, {
 -- === END: 111388 ===
 
 -- === ENTRY: 110663 ===
--- generated: 70526466833c
+-- generated: 4595d3461a39
 NS.RegisterNamedMob(110663, {
     name = "Giant Crimson Rockshell",
     subtitle = "Deepsea crab",
@@ -6567,7 +6439,6 @@ NS.RegisterNamedMob(110663, {
     summary = [=[
         Giant Crimson Rockshells are deepsea crabs located by a Huge Fever of Stormrays in a canal east of Deadwake's Landing in Stormheim during Huge Stormrays.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214053,
@@ -6625,7 +6496,7 @@ NS.RegisterNamedMob(94718, {
 -- === END: 94718 ===
 
 -- === ENTRY: 107926 ===
--- generated: 5eeaf23c4365
+-- generated: 6472f8a4702d
 NS.RegisterNamedMob(107926, {
     name = "Hannval the Butcher",
     subtitle = "Vrykul",
@@ -6639,7 +6510,6 @@ NS.RegisterNamedMob(107926, {
         { "Status", "Killable" },
     },
     summary = [=[Hannval the Butcher is a vrykul located in the Jotunnwood in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carve Off",
@@ -6709,7 +6579,7 @@ NS.RegisterNamedMob(107926, {
 -- === END: 107926 ===
 
 -- === ENTRY: 111326 ===
--- generated: c847408eb029
+-- generated: 0bdf2da4a605
 NS.RegisterNamedMob(111326, {
     name = "Helarjar Priest",
     subtitle = "Kvaldir · Helarjar",
@@ -6724,7 +6594,6 @@ NS.RegisterNamedMob(111326, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Priests are kvaldir located at Shield's Rest in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186327,
@@ -6752,7 +6621,7 @@ NS.RegisterNamedMob(111326, {
 -- === END: 111326 ===
 
 -- === ENTRY: 120611 ===
--- generated: 998d56abc640
+-- generated: 90e5aafb6fc0
 NS.RegisterNamedMob(120611, {
     name = "Hidden Assassin",
     subtitle = "Vrykul",
@@ -6768,7 +6637,6 @@ NS.RegisterNamedMob(120611, {
     summary = [=[
         Hidden Assassins are vrykul found south of Valdisdall in Stormheim. They only spawn during The Reluctant Queen, where they are sent by Odyn to assassinate Sigryn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79862,
@@ -6804,7 +6672,7 @@ NS.RegisterNamedMob(120611, {
 -- === END: 120611 ===
 
 -- === ENTRY: helarjar_berserker ===
--- generated: 70a02f3a3239
+-- generated: 13680d113ca0
 NS.RegisterNamedMob("helarjar_berserker", {
     name = "Helarjar Berserker",
     subtitle = "Kvaldir · Helarjar",
@@ -6819,7 +6687,6 @@ NS.RegisterNamedMob("helarjar_berserker", {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Berserkers are kvaldir located at Shield's Rest and Helmouth Shallows in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186480,
@@ -6865,7 +6732,7 @@ NS.RegisterNamedMob("helarjar_berserker", {
 -- === END: helarjar_berserker ===
 
 -- === ENTRY: 110653 ===
--- generated: e46317266668
+-- generated: 69b2fbf4e6ba
 NS.RegisterNamedMob(110653, {
     name = "Helmouth Fishcaller",
     subtitle = "Kvaldir · Helmouth",
@@ -6880,7 +6747,6 @@ NS.RegisterNamedMob(110653, {
         { "Status", "Killable" },
     },
     summary = [=[Helmouth Fishcaller is a kvaldir located in Stormheim. It only spawns during Huge Stormrays.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brackish Bolt",
@@ -6897,7 +6763,7 @@ NS.RegisterNamedMob(110653, {
 -- === END: 110653 ===
 
 -- === ENTRY: 111328 ===
--- generated: 60b9bf4ebce5
+-- generated: 7759ac44c822
 NS.RegisterNamedMob(111328, {
     name = "Helarjar Soulhunter",
     subtitle = "Kvaldir · Helarjar",
@@ -6912,7 +6778,6 @@ NS.RegisterNamedMob(111328, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Soulhunters are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222484,
@@ -6944,7 +6809,7 @@ NS.RegisterNamedMob(111328, {
 -- === END: 111328 ===
 
 -- === ENTRY: 111325 ===
--- generated: 1726c1a538fb
+-- generated: 445571361bbe
 NS.RegisterNamedMob(111325, {
     name = "Helarjar Mystcaller",
     subtitle = "Kvaldir · Helarjar",
@@ -6960,7 +6825,6 @@ NS.RegisterNamedMob(111325, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Mystcallers are kvaldir located at Shield's Rest in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186327,
@@ -6993,7 +6857,7 @@ NS.RegisterNamedMob(111325, {
 -- === END: 111325 ===
 
 -- === ENTRY: 105502 ===
--- generated: ae1a345ff9ef
+-- generated: 0e3a0178f208
 NS.RegisterNamedMob(105502, {
     name = "Helmouth Mistcaller",
     subtitle = "Kvaldir · Helmouth",
@@ -7008,7 +6872,6 @@ NS.RegisterNamedMob(105502, {
         { "Status", "Killable" },
     },
     summary = [=[Helmouth Mistcallers are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brackish Bolt",
@@ -7048,7 +6911,7 @@ NS.RegisterNamedMob(105502, {
 -- === END: 105502 ===
 
 -- === ENTRY: 93211 ===
--- generated: 518bf5244062
+-- generated: 1e00b57736f0
 NS.RegisterNamedMob(93211, {
     name = "Heimir of the Black Fist",
     subtitle = "Vrykul · Tideskorn",
@@ -7066,7 +6929,6 @@ NS.RegisterNamedMob(93211, {
     summary = [=[
         Heimir of the Black Fist was a former King of the Tideskorn vrykul, located in Stormheim. According to a legend, he would spar with mortal races.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186480,
@@ -7128,7 +6990,7 @@ NS.RegisterNamedMob(105216, {
 -- === END: 105216 ===
 
 -- === ENTRY: 105749 ===
--- generated: 1cf0d0fde71a
+-- generated: e17f5608eeff
 NS.RegisterNamedMob(105749, {
     name = "Helmouth Soulhunter",
     subtitle = "Kvaldir · Helmouth",
@@ -7144,7 +7006,6 @@ NS.RegisterNamedMob(105749, {
         { "Status", "Killable" },
     },
     summary = [=[Helmouth Soulhunters are kvaldir located in Helmouth Shallows in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222484,
@@ -7191,7 +7052,7 @@ NS.RegisterNamedMob(105749, {
 -- === END: 105749 ===
 
 -- === ENTRY: 115291 ===
--- generated: 2b671489315b
+-- generated: 6fcfeae991de
 NS.RegisterNamedMob(115291, {
     name = "Helarjar Soulthief",
     subtitle = "Vrykul · Helarjar",
@@ -7206,7 +7067,6 @@ NS.RegisterNamedMob(115291, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Soulthieves are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186327,
@@ -7233,7 +7093,7 @@ NS.RegisterNamedMob(115291, {
 -- === END: 115291 ===
 
 -- === ENTRY: 107673 ===
--- generated: a565c3747f28
+-- generated: 2cc6b6310ce8
 NS.RegisterNamedMob(107673, {
     name = "Helarjar Soulkeeper",
     subtitle = "Kvaldir · Helarjar",
@@ -7250,7 +7110,6 @@ NS.RegisterNamedMob(107673, {
     summary = [=[
         Helarjar Soulkeepers are kvaldir located in the Tomb of the Old Kings in Shield's Rest in Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223079,
@@ -7273,7 +7132,7 @@ NS.RegisterNamedMob(107673, {
 -- === END: 107673 ===
 
 -- === ENTRY: 105525 ===
--- generated: 988e183a46ba
+-- generated: e1bee4992ceb
 NS.RegisterNamedMob(105525, {
     name = "Helmouth Cursewalker",
     subtitle = "Kvaldir · Helmouth",
@@ -7289,7 +7148,6 @@ NS.RegisterNamedMob(105525, {
         { "Status", "Killable" },
     },
     summary = [=[Helmouth Cursewalkers are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222499,
@@ -7314,7 +7172,7 @@ NS.RegisterNamedMob(105525, {
 -- === END: 105525 ===
 
 -- === ENTRY: 116601 ===
--- generated: 609b0c8d93c6
+-- generated: b0c745e9ef00
 NS.RegisterNamedMob(116601, {
     name = "Helarjar Marauder",
     subtitle = "Kvaldir · Helarjar",
@@ -7329,7 +7187,6 @@ NS.RegisterNamedMob(116601, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Marauders are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186480,
@@ -7355,7 +7212,7 @@ NS.RegisterNamedMob(116601, {
 -- === END: 116601 ===
 
 -- === ENTRY: 92703 ===
--- generated: 9c4adb7177a6
+-- generated: b86f1254ef9c
 NS.RegisterNamedMob(92703, {
     name = "Helmouth Raider",
     subtitle = "Kvaldir · Helmouth",
@@ -7371,7 +7228,6 @@ NS.RegisterNamedMob(92703, {
         { "Status", "Killable" },
     },
     summary = [=[Helmouth Raiders are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186191,
@@ -7409,7 +7265,7 @@ NS.RegisterNamedMob(92703, {
 -- === END: 92703 ===
 
 -- === ENTRY: 105748 ===
--- generated: 9a546a50cb28
+-- generated: e84f18ed8df5
 NS.RegisterNamedMob(105748, {
     name = "Helarjar Mistcaller",
     subtitle = "Kvaldir · Helarjar",
@@ -7425,7 +7281,6 @@ NS.RegisterNamedMob(105748, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Mistcallers are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186327,
@@ -7464,7 +7319,7 @@ NS.RegisterNamedMob(105748, {
 -- === END: 105748 ===
 
 -- === ENTRY: 105718 ===
--- generated: cabec51a17aa
+-- generated: 5094fcbee627
 NS.RegisterNamedMob(105718, {
     name = "Helmouth Soulraider",
     subtitle = "Kvaldir · Helmouth",
@@ -7479,7 +7334,6 @@ NS.RegisterNamedMob(105718, {
         { "Status", "Killable" },
     },
     summary = [=[Helmouth Soulraiders are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209476,
@@ -7519,7 +7373,7 @@ NS.RegisterNamedMob(98795, {
 -- === END: 98795 ===
 
 -- === ENTRY: 108935 ===
--- generated: d05a3f113a38
+-- generated: 6033a10394db
 NS.RegisterNamedMob(108935, {
     name = "Highlands Runehorn Calf",
     subtitle = "Musken",
@@ -7536,7 +7390,6 @@ NS.RegisterNamedMob(108935, {
     summary = [=[
         Highlands Runehorn Calves are musken located in Stony Highlands, near Lorna's Watch, and south of Nashal's Watch in Stormheim. They are almost always accompanied by Highlands Runehorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214461,
@@ -7599,7 +7452,7 @@ NS.RegisterNamedMob(94707, {
 -- === END: 94707 ===
 
 -- === ENTRY: 109210 ===
--- generated: 798b0e66bfd0
+-- generated: c623360ff730
 NS.RegisterNamedMob(109210, {
     name = "Image of Halldora",
     subtitle = "Projection",
@@ -7614,7 +7467,6 @@ NS.RegisterNamedMob(109210, {
     summary = [=[
         The Image of Halldora is a kvaldir projection summoned by Soulbinder Halldora in the Tomb of the Old Kings in Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217169,
@@ -7628,7 +7480,7 @@ NS.RegisterNamedMob(109210, {
 -- === END: 109210 ===
 
 -- === ENTRY: 116884 ===
--- generated: 925cb75e1885
+-- generated: 5e08e3b58fed
 NS.RegisterNamedMob(116884, {
     name = "Imp Mother (Stormheim)",
     subtitle = "Imp mother · Burning Legion",
@@ -7643,7 +7495,6 @@ NS.RegisterNamedMob(116884, {
         { "Status", "Killable" },
     },
     summary = [=[Imp Mothers are imp mothers located in Stormheim during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Rain",
@@ -7660,7 +7511,7 @@ NS.RegisterNamedMob(116884, {
 -- === END: 116884 ===
 
 -- === ENTRY: 108538 ===
--- generated: 6e07278c365f
+-- generated: c024c6937dd2
 NS.RegisterNamedMob(108538, {
     name = "Highlands Runehorn",
     subtitle = "Musken",
@@ -7677,7 +7528,6 @@ NS.RegisterNamedMob(108538, {
     summary = [=[
         Highlands Runehorn are musken found in the western slopes of Stormheim. They are sometimes accompanied by Highlands Runehorn Calf.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214448,
@@ -7719,7 +7569,7 @@ NS.RegisterNamedMob(106981, {
 -- === END: 106981 ===
 
 -- === ENTRY: 91423 ===
--- generated: c7cb51444fa6
+-- generated: 0a0b0e8d9d1f
 NS.RegisterNamedMob(91423, {
     name = "Hillstalker Worg",
     subtitle = "Worg",
@@ -7734,7 +7584,6 @@ NS.RegisterNamedMob(91423, {
         { "Status", "Killable" },
     },
     summary = [=[Hillstalker Worgs are worgs located in Hrydshal in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196255,
@@ -7773,7 +7622,7 @@ NS.RegisterNamedMob(105399, {
 -- === END: 105399 ===
 
 -- === ENTRY: 93173 ===
--- generated: 3c1f2fc51fc6
+-- generated: 3e8598269d75
 NS.RegisterNamedMob(93173, {
     name = "Icebound Dreadnought",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -7790,7 +7639,6 @@ NS.RegisterNamedMob(93173, {
     summary = [=[
         The Icebound Dreadnought is a Forsaken located at the Cove of Nashal fighting against the Alliance. He uses his Frost powers to disable some of the Skyfire deck guns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Strike",
@@ -7836,7 +7684,7 @@ NS.RegisterNamedMob(92253, {
 -- === END: 92253 ===
 
 -- === ENTRY: magnar_icebreaker ===
--- generated: 3b341864a090
+-- generated: fe282f97a1d8
 NS.RegisterNamedMob("magnar_icebreaker", {
     name = "Magnar Icebreaker",
     subtitle = "Vrykul · Valarjar",
@@ -7853,7 +7701,6 @@ NS.RegisterNamedMob("magnar_icebreaker", {
     summary = [=[
         Magnar Icebreaker was a legendary vrykul king who wielded the Blackwyrm Armaments, crafted from a scale of Neltharion himself, and led his people to countless victories. During the Battle of Suramar Pass, he and his son Hruthnir were betrayed and murdered by servants of Helya, and while Hruthnir was taken into the Halls of Valor by Odyn, Magnar's spirit languished alongside his body where it was buried in the Tomb of the Old Kings on Shield's Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128749,
@@ -7947,7 +7794,7 @@ NS.RegisterNamedMob(120612, {
 -- === END: 120612 ===
 
 -- === ENTRY: 89829 ===
--- generated: 2d775b8b8e27
+-- generated: 5793c79d3bbc
 NS.RegisterNamedMob(89829, {
     name = "Highcrag Eagle",
     subtitle = "Eagle",
@@ -7961,7 +7808,6 @@ NS.RegisterNamedMob(89829, {
         { "Status", "Killable" },
     },
     summary = [=[Highcrag Eagles are eagles located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -7975,7 +7821,7 @@ NS.RegisterNamedMob(89829, {
 -- === END: 89829 ===
 
 -- === ENTRY: 118280 ===
--- generated: d317bfb773f9
+-- generated: 8a5130578d29
 NS.RegisterNamedMob(118280, {
     name = "Hound of the Legion",
     subtitle = "Burning Legion",
@@ -7990,7 +7836,6 @@ NS.RegisterNamedMob(118280, {
     summary = [=[
         Hounds of the Legion are felhounds found inside Felscale Cavern in Stormheim during Legion Assaults when Feast of the Hounds is up. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204885,
@@ -8015,7 +7860,7 @@ NS.RegisterNamedMob(118280, {
 -- === END: 118280 ===
 
 -- === ENTRY: 107850 ===
--- generated: 1f8291e53bad
+-- generated: 2bb8b29be69d
 NS.RegisterNamedMob(107850, {
     name = "Highlands Ettin",
     subtitle = "Named Creature",
@@ -8027,7 +7872,6 @@ NS.RegisterNamedMob(107850, {
         { "Status", "Killable" },
     },
     summary = [=[Highlands Ettins are ettins found at Jotunnwood in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214541,
@@ -8067,7 +7911,7 @@ NS.RegisterNamedMob(107850, {
 -- === END: 107850 ===
 
 -- === ENTRY: 100259 ===
--- generated: 062ab7330a15
+-- generated: cd8406f10f97
 NS.RegisterNamedMob(100259, {
     name = "Illusory Stalker",
     subtitle = "Mountain lion",
@@ -8083,7 +7927,6 @@ NS.RegisterNamedMob(100259, {
     summary = [=[
         Illusory Stalkers are mountain lion illusions summoned by Dakarr at the Helmouth Shallows in Stormheim during The Spear in the Shadow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200244,
@@ -8102,7 +7945,7 @@ NS.RegisterNamedMob(100259, {
 -- === END: 100259 ===
 
 -- === ENTRY: 106245 ===
--- generated: f9d467e02e7f
+-- generated: 0b7f400131c8
 NS.RegisterNamedMob(106245, {
     name = "Inna the Cryptstalker",
     subtitle = "Vrykul",
@@ -8118,7 +7961,6 @@ NS.RegisterNamedMob(106245, {
     summary = [=[
         Inna the Cryptstalker is a vrykul found in Shield's Rest in Stormheim during Shrine of the Truthguard (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210395,
@@ -8156,7 +7998,7 @@ NS.RegisterNamedMob(111409, {
 -- === END: 111409 ===
 
 -- === ENTRY: 98016 ===
--- generated: 5abafae23ef7
+-- generated: b199110375e0
 NS.RegisterNamedMob(98016, {
     name = "Kjell",
     subtitle = "Kvaldir · Helarjar",
@@ -8171,7 +8013,6 @@ NS.RegisterNamedMob(98016, {
         { "Status", "Killable" },
     },
     summary = [=[Kjell is a kvaldir located at Helmouth Shallows in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220570,
@@ -8203,7 +8044,7 @@ NS.RegisterNamedMob(98016, {
 -- === END: 98016 ===
 
 -- === ENTRY: 94413 ===
--- generated: 13ee04df940a
+-- generated: ec6dbebe1732
 NS.RegisterNamedMob(94413, {
     name = "Isel the Hammer",
     subtitle = "Vrykul · Tideskorn, Valkyra",
@@ -8219,7 +8060,6 @@ NS.RegisterNamedMob(94413, {
         { "Status", "Killable" },
     },
     summary = [=[Isel the Hammer is a vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210635,
@@ -8316,7 +8156,7 @@ NS.RegisterNamedMob(117673, {
 -- === END: 117673 ===
 
 -- === ENTRY: 105122 ===
--- generated: c132400b791a
+-- generated: f331b4cfb989
 NS.RegisterNamedMob(105122, {
     name = "Stormweaver Ingrida",
     subtitle = "Vrykul",
@@ -8332,7 +8172,6 @@ NS.RegisterNamedMob(105122, {
     summary = [=[
         Stormweaver Ingrida is a vrykul located at the Tomb of the Old Kings in Stormheim. Hunters encounter her on their quest to wield Titanstrike.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191213,
@@ -8346,7 +8185,7 @@ NS.RegisterNamedMob(105122, {
 -- === END: 105122 ===
 
 -- === ENTRY: 92751 ===
--- generated: ac7f938001c5
+-- generated: 03ae4259e2ad
 NS.RegisterNamedMob(92751, {
     name = "Ivory Sentinel",
     subtitle = "Titanic watcher · Valkyra",
@@ -8361,7 +8200,6 @@ NS.RegisterNamedMob(92751, {
         { "Status", "Killable" },
     },
     summary = [=[Ivory Sentinel is a titanic watcher located in Skold-Ashil, before the Vault of Eyir, in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210569,
@@ -8401,7 +8239,7 @@ NS.RegisterNamedMob(92751, {
 -- === END: 92751 ===
 
 -- === ENTRY: 111507 ===
--- generated: 2104ef84fc0d
+-- generated: c49417d726fb
 NS.RegisterNamedMob(111507, {
     name = "Kangaxx",
     subtitle = "Spectre",
@@ -8417,7 +8255,6 @@ NS.RegisterNamedMob(111507, {
     summary = [=[
         Kangaxx is a spectre located in a well hidden cave in Kingsfall Pass in southwestern Stormheim. A Hungering Orb is located in the far end of the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218871,
@@ -8433,7 +8270,7 @@ NS.RegisterNamedMob(111507, {
 -- === END: 111507 ===
 
 -- === ENTRY: 95748 ===
--- generated: 8c82b271f5c5
+-- generated: b9a9461ca64f
 NS.RegisterNamedMob(95748, {
     name = "Katterin the Blistered",
     subtitle = "Vrykul",
@@ -8447,7 +8284,6 @@ NS.RegisterNamedMob(95748, {
         { "Status", "Killable" },
     },
     summary = [=[Katterin the Blistered is a vrykul located in Katterin's Hideaway in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222764,
@@ -8479,7 +8315,7 @@ NS.RegisterNamedMob(95748, {
 -- === END: 95748 ===
 
 -- === ENTRY: 107258 ===
--- generated: 46d95d0446e9
+-- generated: 2c549fdef582
 NS.RegisterNamedMob(107258, {
     name = "Juvenile Squallhunter",
     subtitle = "Storm drake · Brood of Nithogg",
@@ -8494,7 +8330,6 @@ NS.RegisterNamedMob(107258, {
         { "Status", "Killable" },
     },
     summary = [=[Juvenile Squallhunters are storm drakes located in Nastrondir in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187482,
@@ -8629,7 +8464,7 @@ NS.RegisterNamedMob(91529, {
 -- === END: 91529 ===
 
 -- === ENTRY: 91799 ===
--- generated: 147e9784f80f
+-- generated: 31f321bf3906
 NS.RegisterNamedMob(91799, {
     name = "Juvenile Stormwing",
     subtitle = "Storm drake",
@@ -8643,7 +8478,6 @@ NS.RegisterNamedMob(91799, {
         { "Status", "Killable" },
     },
     summary = [=[Juvenile Stormwings are storm drakes located at the Stormwing Rookery in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187482,
@@ -8707,7 +8541,7 @@ NS.RegisterNamedMob(91892, {
 -- === END: 91892 ===
 
 -- === ENTRY: 104929 ===
--- generated: e14bc3c61813
+-- generated: 84ba85f88a30
 NS.RegisterNamedMob(104929, {
     name = "Bonecrusher Korgolath",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -8727,7 +8561,6 @@ NS.RegisterNamedMob(104929, {
 
         He previously appeared during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238586,
@@ -8848,7 +8681,7 @@ NS.RegisterNamedMob(105432, {
 -- === END: 105432 ===
 
 -- === ENTRY: 109015 ===
--- generated: 3257b0debf78
+-- generated: 8ebfda73fd3a
 NS.RegisterNamedMob(109015, {
     name = "Lagertha",
     subtitle = "Vrykul · Tideskorn, Valkyra",
@@ -8865,7 +8698,6 @@ NS.RegisterNamedMob(109015, {
     summary = [=[
         Lagertha is a vrykul located up a small hill near a tower in Skold-Ashil in Stormheim. She is a fallen shieldmaiden who plotted to forcefully take her place among the Valkyra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Horrific Visage",
@@ -8904,7 +8736,7 @@ NS.RegisterNamedMob(109015, {
 -- === END: 109015 ===
 
 -- === ENTRY: 107588 ===
--- generated: cf67173ae093
+-- generated: af5d0c531b34
 NS.RegisterNamedMob(107588, {
     name = "Blood-Thane Lucard",
     subtitle = "Vrykul",
@@ -8922,7 +8754,6 @@ NS.RegisterNamedMob(107588, {
 
         Surrounding Lucard in his tomb are the bodies of a couple Plundering Corsair victims, and several more captive Drained Corsairs which he attempts to feed on to heal himself during combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215075,
@@ -8969,7 +8800,7 @@ NS.RegisterNamedMob(107588, {
 -- === END: 107588 ===
 
 -- === ENTRY: 100433 ===
--- generated: 88cc4a25c7d9
+-- generated: bcdaf2758ec2
 NS.RegisterNamedMob(100433, {
     name = "Mightstone Rockcaller",
     subtitle = "Drogbar · Mightstone tribe",
@@ -8984,7 +8815,6 @@ NS.RegisterNamedMob(100433, {
         { "Status", "Killable" },
     },
     summary = [=[Mightstone Rockcallers are drogbar located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Boulder Barrage",
@@ -9027,7 +8857,7 @@ NS.RegisterNamedMob(100433, {
 -- === END: 100433 ===
 
 -- === ENTRY: 110466 ===
--- generated: 68f8632f9f43
+-- generated: 45f2404da71c
 NS.RegisterNamedMob(110466, {
     name = "Leyspeaker Carver",
     subtitle = "Vrykul",
@@ -9043,7 +8873,6 @@ NS.RegisterNamedMob(110466, {
     summary = [=[
         Leyspeaker Carver is a vrykul located at Haustvald in Stormheim. He is only found during Primal Leystone Outcropping (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carve",
@@ -9060,7 +8889,7 @@ NS.RegisterNamedMob(110466, {
 -- === END: 110466 ===
 
 -- === ENTRY: 104865 ===
--- generated: 66b50717c38f
+-- generated: eac190a66064
 NS.RegisterNamedMob(104865, {
     name = "Galius Miremoore",
     subtitle = "Gnome",
@@ -9079,7 +8908,6 @@ NS.RegisterNamedMob(104865, {
 
         When the the Legion assaults Stormheim, he is mind-controlled by the succubus Simone the Seductress.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 234268,
@@ -9144,7 +8972,7 @@ NS.RegisterNamedMob(104865, {
 -- === END: 104865 ===
 
 -- === ENTRY: 108663 ===
--- generated: c1e2ea6ae4db
+-- generated: 3ad232b275ff
 NS.RegisterNamedMob(108663, {
     name = "Lochaber",
     subtitle = "Fel lord · Burning Legion",
@@ -9164,7 +8992,6 @@ NS.RegisterNamedMob(108663, {
 
         He later appeared in Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217325,
@@ -9196,7 +9023,7 @@ NS.RegisterNamedMob(108663, {
 -- === END: 108663 ===
 
 -- === ENTRY: 108283 ===
--- generated: 836f1812cbba
+-- generated: 0517155fa560
 NS.RegisterNamedMob(108283, {
     name = "Mightstone Savage",
     subtitle = "Drogbar · Mightstone tribe",
@@ -9212,7 +9039,6 @@ NS.RegisterNamedMob(108283, {
         { "Status", "Killable" },
     },
     summary = [=[Mightstone Savages are drogbar located in the Valley of the Sword in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195350,
@@ -9273,7 +9099,7 @@ NS.RegisterNamedMob(94529, {
 -- === END: 94529 ===
 
 -- === ENTRY: 116883 ===
--- generated: f6f32360053b
+-- generated: 4600247b7aac
 NS.RegisterNamedMob(116883, {
     name = "Malicious Fiend",
     subtitle = "Burning Legion",
@@ -9286,7 +9112,6 @@ NS.RegisterNamedMob(116883, {
         { "Status", "Killable" },
     },
     summary = [=[Malicious Fiends are imps found at Shield's Rest in Stormheim during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181947,
@@ -9327,7 +9152,7 @@ NS.RegisterNamedMob(116883, {
 -- === END: 116883 ===
 
 -- === ENTRY: 92349 ===
--- generated: 39d79d13dfcd
+-- generated: 85fa4bce9b6f
 NS.RegisterNamedMob(92349, {
     name = "Marauding Mistclaw",
     subtitle = "Mistclaw",
@@ -9342,7 +9167,6 @@ NS.RegisterNamedMob(92349, {
     summary = [=[
         Marauding Mistclaws are makrura that spawn after a Horde player speaks to Captain Tomas onboard The Blightcaller at the Cove of Nashal in Stormheim. They will spawn in waves of two. After two waves, Mother Clacker will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186055,
@@ -9356,7 +9180,7 @@ NS.RegisterNamedMob(92349, {
 -- === END: 92349 ===
 
 -- === ENTRY: 93371 ===
--- generated: 0247c3918c88
+-- generated: c88d315e8536
 NS.RegisterNamedMob(93371, {
     name = "Mordvigbjorn",
     subtitle = "Unknown",
@@ -9371,7 +9195,6 @@ NS.RegisterNamedMob(93371, {
     summary = [=[
         Mordvigbjorn is a druid in Bear Form located in Stormheim. His race is unknown, as when he dies, he retains his Bear Form. Given his name, it is likely a vrykul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199167,
@@ -9406,7 +9229,7 @@ NS.RegisterNamedMob(93371, {
 -- === END: 93371 ===
 
 -- === ENTRY: 98069 ===
--- generated: 617eec44ef47
+-- generated: 3cda6ca5850d
 NS.RegisterNamedMob(98069, {
     name = "Mist Watchhound",
     subtitle = "Skeletal hound · Bladewind Raiders",
@@ -9421,7 +9244,6 @@ NS.RegisterNamedMob(98069, {
         { "Status", "Killable" },
     },
     summary = [=[Mist Watchhounds are skeletal hounds located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195582,
@@ -9440,7 +9262,7 @@ NS.RegisterNamedMob(98069, {
 -- === END: 98069 ===
 
 -- === ENTRY: 116180 ===
--- generated: 162431462241
+-- generated: 46170ae42454
 NS.RegisterNamedMob(116180, {
     name = "Mist Seer",
     subtitle = "Vrykul · Helarjar",
@@ -9455,7 +9277,6 @@ NS.RegisterNamedMob(116180, {
         { "Status", "Killable" },
     },
     summary = [=[Mist Seers are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brackish Bolt",
@@ -9492,7 +9313,7 @@ NS.RegisterNamedMob(116180, {
 -- === END: 116180 ===
 
 -- === ENTRY: 102852 ===
--- generated: 20526d34016b
+-- generated: 0cd5428afcfd
 NS.RegisterNamedMob(102852, {
     name = "Morjirn",
     subtitle = "Vrykul",
@@ -9508,7 +9329,6 @@ NS.RegisterNamedMob(102852, {
     summary = [=[
         Morjirn is a vrykul located on the cliffs in southern Stormheim. He is the head brewer of the Tideskorn, and harboring jealousy of Melba's skill, sent a band of raiders to kill her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Conjure Murky Brew",
@@ -9536,7 +9356,7 @@ NS.RegisterNamedMob(102852, {
 -- === END: 102852 ===
 
 -- === ENTRY: 98892 ===
--- generated: 5fa120b2f1a3
+-- generated: d61409a8beb1
 NS.RegisterNamedMob(98892, {
     name = "Necromantic Mystic",
     subtitle = "Vrykul",
@@ -9550,7 +9370,6 @@ NS.RegisterNamedMob(98892, {
         { "Status", "Killable" },
     },
     summary = [=[Necromantic Mystics are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195585,
@@ -9599,7 +9418,7 @@ NS.RegisterNamedMob(107403, {
 -- === END: 107403 ===
 
 -- === ENTRY: 119003 ===
--- generated: c517e3efd5b2
+-- generated: ed86eb934852
 NS.RegisterNamedMob(119003, {
     name = "Mo'arg Destroyer",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -9614,7 +9433,6 @@ NS.RegisterNamedMob(119003, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Destroyers are mo'arg brutes located in Stormheim during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hateful Smash",
@@ -9670,7 +9488,7 @@ NS.RegisterNamedMob(97944, {
 -- === END: 97944 ===
 
 -- === ENTRY: 109795 ===
--- generated: 6c70387d6e59
+-- generated: 5dad4a640cc4
 NS.RegisterNamedMob(109795, {
     name = "Neglected Bones",
     subtitle = "Skeletal vrykul",
@@ -9684,7 +9502,6 @@ NS.RegisterNamedMob(109795, {
         { "Status", "Killable" },
     },
     summary = [=[Neglected Bones are skeletal vrykul located in the Field of Fallen Kings in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209370,
@@ -9702,7 +9519,7 @@ NS.RegisterNamedMob(109795, {
 -- === END: 109795 ===
 
 -- === ENTRY: 91780 ===
--- generated: b739730ca729
+-- generated: 0812536c93b4
 NS.RegisterNamedMob(91780, {
     name = "Mother Clacker",
     subtitle = "Makrura · Mistclaw",
@@ -9719,7 +9536,6 @@ NS.RegisterNamedMob(91780, {
     summary = [=[
         Mother Clacker is a makrura that assaults the The Blightcaller in Stormheim during its repairs following the battle of the Cove of Nashal. Her arrival can only be triggered by Horde players by speaking to Captain Tomas onboard The Blightcaller. She will spawn after two waves of two Marauding Mistclaws each have been defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186055,
@@ -9749,7 +9565,7 @@ NS.RegisterNamedMob(91780, {
 -- === END: 91780 ===
 
 -- === ENTRY: 94006 ===
--- generated: b65eec54b849
+-- generated: e5b782852a6b
 NS.RegisterNamedMob(94006, {
     name = "Nashal Bonepicker",
     subtitle = "Grouper",
@@ -9766,7 +9582,6 @@ NS.RegisterNamedMob(94006, {
     summary = [=[
         Nashal Bonepickers are grouper located in the waters between Skold-Ashil and Greymane's Offensive in Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126922,
@@ -9780,7 +9595,7 @@ NS.RegisterNamedMob(94006, {
 -- === END: 94006 ===
 
 -- === ENTRY: 100207 ===
--- generated: b0ad38d15bb4
+-- generated: 1990f1c36c29
 NS.RegisterNamedMob(100207, {
     name = "Mist Warder",
     subtitle = "Vrykul · Bladewind Raiders",
@@ -9796,7 +9611,6 @@ NS.RegisterNamedMob(100207, {
         { "Status", "Killable" },
     },
     summary = [=[Mist Warders are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199869,
@@ -9834,7 +9648,7 @@ NS.RegisterNamedMob(100207, {
 -- === END: 100207 ===
 
 -- === ENTRY: 91551 ===
--- generated: 7f3c35ce6d8a
+-- generated: 9cf585378c4a
 NS.RegisterNamedMob(91551, {
     name = "Mistclaw Makrura",
     subtitle = "Makrura · Mistclaw",
@@ -9849,7 +9663,6 @@ NS.RegisterNamedMob(91551, {
         { "Status", "Killable" },
     },
     summary = [=[Mistclaw Makrura are makrura located in the Cove of Nashal in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186054,
@@ -9870,7 +9683,7 @@ NS.RegisterNamedMob(91551, {
 -- === END: 91551 ===
 
 -- === ENTRY: 116850 ===
--- generated: 70bab8860a25
+-- generated: 1cfbecdd1dae
 NS.RegisterNamedMob(116850, {
     name = "Netherflare Infernal",
     subtitle = "Burning Legion",
@@ -9883,7 +9696,6 @@ NS.RegisterNamedMob(116850, {
         { "Status", "Killable" },
     },
     summary = [=[Netherflare Infernals are infernals found at Shield's Rest in Stormheim during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205259,
@@ -9906,7 +9718,7 @@ NS.RegisterNamedMob(116850, {
 -- === END: 116850 ===
 
 -- === ENTRY: 97991 ===
--- generated: de3aeabd1906
+-- generated: 27191888bf5e
 NS.RegisterNamedMob(97991, {
     name = "Misthunter Basilisk",
     subtitle = "Basilisk",
@@ -9922,7 +9734,6 @@ NS.RegisterNamedMob(97991, {
     summary = [=[
         Misthunter Basilisks are basilisks found at the Helmouth Shallows in Stormheim during The Spear in the Shadow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200506,
@@ -9941,7 +9752,7 @@ NS.RegisterNamedMob(97991, {
 -- === END: 97991 ===
 
 -- === ENTRY: 108029 ===
--- generated: cf7fce430e1b
+-- generated: a92c81e3729f
 NS.RegisterNamedMob(108029, {
     name = "Plundering Corsair",
     subtitle = "Human · Red Blade",
@@ -9958,7 +9769,6 @@ NS.RegisterNamedMob(108029, {
     summary = [=[
         Plundering Corsairs are human pirates of the Red Blade crew located in Stormheim, mainly on the eastern end of the shore of Dreyrgrot and aboard the three ships in the Citrine Bay. Unlike their crewmates, the Blood-Crazed Swashbucklers closer to the tomb, they have not been turned into vampyr and are still alive. A couple of dead Plundering Corsairs are lying inside Blood-Thane Lucard's tomb in Dreyrgrot proper, where the vampyr also keeps a few captive Drained Corsairs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190133,
@@ -9989,7 +9799,7 @@ NS.RegisterNamedMob(108029, {
 -- === END: 108029 ===
 
 -- === ENTRY: 111338 ===
--- generated: 4302d7c6ba1b
+-- generated: a5d4c58995ad
 NS.RegisterNamedMob(111338, {
     name = "Restless Warlord",
     subtitle = "Vrykul · Bonespeakers",
@@ -10004,7 +9814,6 @@ NS.RegisterNamedMob(111338, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Warlords are vrykul ghosts located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Incorporeal",
@@ -10027,7 +9836,7 @@ NS.RegisterNamedMob(111338, {
 -- === END: 111338 ===
 
 -- === ENTRY: restless_tombguard ===
--- generated: 03dedbe2404e
+-- generated: 04030be27ca9
 NS.RegisterNamedMob("restless_tombguard", {
     name = "Restless Tombguard",
     subtitle = "Named Creature",
@@ -10039,7 +9848,6 @@ NS.RegisterNamedMob("restless_tombguard", {
         { "Status", "Killable" },
     },
     summary = [=[Restless Tombguards are vrykul ghosts located in the Tomb of the Old Kings in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186480,
@@ -10113,7 +9921,7 @@ NS.RegisterNamedMob(97942, {
 -- === END: 97942 ===
 
 -- === ENTRY: 107808 ===
--- generated: d06c81f055e0
+-- generated: 21da70c82bc0
 NS.RegisterNamedMob(107808, {
     name = "Plains Runehorn Calf",
     subtitle = "Musken",
@@ -10128,7 +9936,6 @@ NS.RegisterNamedMob(107808, {
         { "Status", "Killable" },
     },
     summary = [=[Plains Runehorn Calves are musken located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heartbreaking Bleat",
@@ -10145,7 +9952,7 @@ NS.RegisterNamedMob(107808, {
 -- === END: 107808 ===
 
 -- === ENTRY: 107805 ===
--- generated: ba809f817f5a
+-- generated: 5146230e486b
 NS.RegisterNamedMob(107805, {
     name = "Plains Runehorn Bull",
     subtitle = "Musken",
@@ -10160,7 +9967,6 @@ NS.RegisterNamedMob(107805, {
         { "Status", "Killable" },
     },
     summary = [=[Plains Runehorn Bulls are musken located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Thrashing Horns",
@@ -10181,7 +9987,7 @@ NS.RegisterNamedMob(107805, {
 -- === END: 107805 ===
 
 -- === ENTRY: 91565 ===
--- generated: 33947f4cb8f3
+-- generated: d8410b4b19fc
 NS.RegisterNamedMob(91565, {
     name = "Raging Tempest (Stormheim)",
     subtitle = "Unbound air elemental",
@@ -10196,7 +10002,6 @@ NS.RegisterNamedMob(91565, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Tempests are unbound air elementals located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187510,
@@ -10216,7 +10021,7 @@ NS.RegisterNamedMob(91565, {
 -- === END: 91565 ===
 
 -- === ENTRY: priestess_of_eyir ===
--- generated: bdd332965412
+-- generated: e2e161224714
 NS.RegisterNamedMob("priestess_of_eyir", {
     name = "Priestess of Eyir",
     subtitle = "Vrykul · Valarjar (friendly)",
@@ -10231,7 +10036,6 @@ NS.RegisterNamedMob("priestess_of_eyir", {
         { "Status", "Killable" },
     },
     summary = [=[Priestesses of Eyir are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194445,
@@ -10305,7 +10109,7 @@ NS.RegisterNamedMob(96571, {
 -- === END: 96571 ===
 
 -- === ENTRY: 93094 ===
--- generated: 95a0b5ca623d
+-- generated: 14502add3390
 NS.RegisterNamedMob(93094, {
     name = "Restless Ancestor (Stormheim)",
     subtitle = "Vrykul",
@@ -10322,7 +10126,6 @@ NS.RegisterNamedMob(93094, {
     summary = [=[
         Restless Ancestors are vrykul ghosts located in the Field of Fallen Kings and Haustvald in Stormheim. They are also present in the Trial of Valor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198427,
@@ -10345,7 +10148,7 @@ NS.RegisterNamedMob(93094, {
 -- === END: 93094 ===
 
 -- === ENTRY: 107469 ===
--- generated: 70d3d26173b2
+-- generated: a23f8fd93d3a
 NS.RegisterNamedMob(107469, {
     name = "Rampaging Squallhunter",
     subtitle = "Storm drake · Brood of Nithogg",
@@ -10360,7 +10163,6 @@ NS.RegisterNamedMob(107469, {
         { "Status", "Killable" },
     },
     summary = [=[Rampaging Squallhunters are storm drakes located at Nastrondir in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214481,
@@ -10392,7 +10194,7 @@ NS.RegisterNamedMob(107469, {
 -- === END: 107469 ===
 
 -- === ENTRY: 116527 ===
--- generated: 5f5062455c37
+-- generated: 947ccfdbf050
 NS.RegisterNamedMob(116527, {
     name = "Pit Hound",
     subtitle = "Skeletal hound",
@@ -10406,7 +10208,6 @@ NS.RegisterNamedMob(116527, {
         { "Status", "Killable" },
     },
     summary = [=[Pit Hounds are skeletal hounds located at Gloomshore in Stormheim during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239523,
@@ -10428,7 +10229,7 @@ NS.RegisterNamedMob(116527, {
 -- === END: 116527 ===
 
 -- === ENTRY: 111455 ===
--- generated: 917606683b5e
+-- generated: 742dc3585cda
 NS.RegisterNamedMob(111455, {
     name = "Captain Nuthals",
     subtitle = "Worgen · Gilneas Brigade, Gilnean navy, Kingdom of Gilneas",
@@ -10445,7 +10246,6 @@ NS.RegisterNamedMob(111455, {
     summary = [=[
         Captain Nuthals is the worgen captain of the King's Fang located just outside the Cove of Nashal in Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222509,
@@ -10475,7 +10275,7 @@ NS.RegisterNamedMob(111455, {
 -- === END: 111455 ===
 
 -- === ENTRY: 111157 ===
--- generated: 369a0128da33
+-- generated: f680fb4d48ff
 NS.RegisterNamedMob(111157, {
     name = "Pillik",
     subtitle = "Imp · Burning Legion",
@@ -10493,7 +10293,6 @@ NS.RegisterNamedMob(111157, {
     summary = [=[
         Pillik is an imp scoutleader of the Burning Legion. He is among the demons summoned by alternate Gul'dan in front of the Tomb of Sargeras during the Battle for the Broken Shore, and later leads an incursion of Lesser Imps at the entrance to the Tomb of the Old Kings on Shield's Rest in Stormheim during Legacy of the Icebreaker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191434,
@@ -10511,7 +10310,7 @@ NS.RegisterNamedMob(111157, {
 -- === END: 111157 ===
 
 -- === ENTRY: 91517 ===
--- generated: cd578a63aff4
+-- generated: b768d05ba26c
 NS.RegisterNamedMob(91517, {
     name = "Stormbreaker Reykir",
     subtitle = "Vrykul",
@@ -10525,7 +10324,6 @@ NS.RegisterNamedMob(91517, {
         { "Status", "Killable" },
     },
     summary = [=[Stormbreaker Reykir is a vrykul located at Hrydshal in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187235,
@@ -10562,7 +10360,7 @@ NS.RegisterNamedMob(91517, {
 -- === END: 91517 ===
 
 -- === ENTRY: 108579 ===
--- generated: 054c339206c6
+-- generated: 9051858f5965
 NS.RegisterNamedMob(108579, {
     name = "Runelord Ragnar",
     subtitle = "Vrykul",
@@ -10580,7 +10378,6 @@ NS.RegisterNamedMob(108579, {
 
         Ragnar is one of three rune bearers which is used to imprison Malace Shade, the others being the Runesage Floki and the Runeskeld Rollo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187406,
@@ -10639,7 +10436,7 @@ NS.RegisterNamedMob(108892, {
 -- === END: 108892 ===
 
 -- === ENTRY: 116038 ===
--- generated: 80f72677a79d
+-- generated: b3395ea5e8dd
 NS.RegisterNamedMob(116038, {
     name = "Rockclaw Clamcrusher",
     subtitle = "Makrura · Rockclaw",
@@ -10656,7 +10453,6 @@ NS.RegisterNamedMob(116038, {
     summary = [=[
         Rockclaw Clamcrushers are makrura located in Ravenperch Cove in Stormheim during Now That's Just Clawful!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226052,
@@ -10674,7 +10470,7 @@ NS.RegisterNamedMob(116038, {
 -- === END: 116038 ===
 
 -- === ENTRY: 108890 ===
--- generated: f28f38d9151e
+-- generated: 297cdb95c1e1
 NS.RegisterNamedMob(108890, {
     name = "Runewood Greatstag",
     subtitle = "Stag",
@@ -10690,7 +10486,6 @@ NS.RegisterNamedMob(108890, {
     summary = [=[
         Runewood Greatstags are stags found in the Runewood in Stormheim. They are fierce combatants if provoked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214593,
@@ -10709,7 +10504,7 @@ NS.RegisterNamedMob(108890, {
 -- === END: 108890 ===
 
 -- === ENTRY: 110363 ===
--- generated: 6d45e2f0235d
+-- generated: 0045de489b01
 NS.RegisterNamedMob(110363, {
     name = "Roteye",
     subtitle = "Mistlurker",
@@ -10723,7 +10518,6 @@ NS.RegisterNamedMob(110363, {
         { "Status", "Killable" },
     },
     summary = [=[Roteye is a mistlurker located in Helmouth Shallows in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220097,
@@ -10748,7 +10542,7 @@ NS.RegisterNamedMob(110363, {
 -- === END: 110363 ===
 
 -- === ENTRY: 98412 ===
--- generated: b6449a37fec4
+-- generated: f8d9777d4e55
 NS.RegisterNamedMob(98412, {
     name = "Runeaxe Initiate",
     subtitle = "Vrykul · Tideskorn, Bonespeakers",
@@ -10763,7 +10557,6 @@ NS.RegisterNamedMob(98412, {
         { "Status", "Killable" },
     },
     summary = [=[Runeaxe Initiates are vrykul located in Inkbinders Rise in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rune Axe",
@@ -10787,7 +10580,7 @@ NS.RegisterNamedMob(98412, {
 -- === END: 98412 ===
 
 -- === ENTRY: 108891 ===
--- generated: ffb092af6fff
+-- generated: 243b8784d1e7
 NS.RegisterNamedMob(108891, {
     name = "Runewood Doe",
     subtitle = "Deer",
@@ -10802,7 +10595,6 @@ NS.RegisterNamedMob(108891, {
         { "Status", "Killable" },
     },
     summary = [=[Runewood Does are deer located in Runewood in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214593,
@@ -10840,7 +10632,7 @@ NS.RegisterNamedMob(97839, {
 -- === END: 97839 ===
 
 -- === ENTRY: 96433 ===
--- generated: 8e5b93ffdab3
+-- generated: a8f1ad9229e3
 NS.RegisterNamedMob(96433, {
     name = "Reylar the Stormcaller",
     subtitle = "Vrykul",
@@ -10856,7 +10648,6 @@ NS.RegisterNamedMob(96433, {
     summary = [=[
         Reylar the Stormcaller is a ghostly vrykul mystic found near the entrance of the Tomb of the Old Kings in Stormheim during Legacy of the Icebreaker. He is maintaining the group of Swirling Storms found near the entrance and which become permanently dormant upon his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191213,
@@ -10870,7 +10661,7 @@ NS.RegisterNamedMob(96433, {
 -- === END: 96433 ===
 
 -- === ENTRY: 111336 ===
--- generated: da20c3e5936f
+-- generated: 8b3bd2770b6b
 NS.RegisterNamedMob(111336, {
     name = "Risen Bones",
     subtitle = "Skeletal vrykul",
@@ -10884,7 +10675,6 @@ NS.RegisterNamedMob(111336, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Bones are skeletal vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222471,
@@ -10939,7 +10729,7 @@ NS.RegisterNamedMob(108578, {
 -- === END: 108578 ===
 
 -- === ENTRY: 97906 ===
--- generated: 01ed4ae04354
+-- generated: a9774bc7f607
 NS.RegisterNamedMob(97906, {
     name = "Runebound Wretch",
     subtitle = "Imp · Burning Legion",
@@ -10954,7 +10744,6 @@ NS.RegisterNamedMob(97906, {
         { "Status", "Killable" },
     },
     summary = [=[Runebound Wretches are imps located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -10976,7 +10765,7 @@ NS.RegisterNamedMob(97906, {
 -- === END: 97906 ===
 
 -- === ENTRY: 106801 ===
--- generated: c21eedc46f9a
+-- generated: 86ac081139fd
 NS.RegisterNamedMob(106801, {
     name = "Rimescale Harpooner",
     subtitle = "Naga · Rimescale",
@@ -10991,7 +10780,6 @@ NS.RegisterNamedMob(106801, {
         { "Status", "Killable" },
     },
     summary = [=[Rimescale Harpooners are naga located in Vrekt in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sashj'tar Blast",
@@ -11010,7 +10798,7 @@ NS.RegisterNamedMob(106801, {
 -- === END: 106801 ===
 
 -- === ENTRY: 93344 ===
--- generated: 1bc227767a92
+-- generated: 5747bf7f15b1
 NS.RegisterNamedMob(93344, {
     name = "Runebound Stonewarden",
     subtitle = "Bound earth elemental",
@@ -11024,7 +10812,6 @@ NS.RegisterNamedMob(93344, {
         { "Status", "Killable" },
     },
     summary = [=[Runebound Stonewardens are bound earth elementals located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bash",
@@ -11044,7 +10831,7 @@ NS.RegisterNamedMob(93344, {
 -- === END: 93344 ===
 
 -- === ENTRY: 90734 ===
--- generated: 0b5d454e0ab2
+-- generated: d51d7480e645
 NS.RegisterNamedMob(90734, {
     name = "Gro Rumblehoof",
     subtitle = "Highmountain tauren · Bloodtotem tribe",
@@ -11059,7 +10846,6 @@ NS.RegisterNamedMob(90734, {
         { "Status", "Killable" },
     },
     summary = [=[Gro Rumblehoof is a Highmountain tauren located at Valley of the Sword in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195546,
@@ -11101,7 +10887,7 @@ NS.RegisterNamedMob(90734, {
 -- === END: 90734 ===
 
 -- === ENTRY: 112480 ===
--- generated: 0391e98b4a98
+-- generated: 4d055061bec0
 NS.RegisterNamedMob(112480, {
     name = "Servant of Skovald",
     subtitle = "Vrykul · Felskorn",
@@ -11117,7 +10903,6 @@ NS.RegisterNamedMob(112480, {
         { "Status", "Killable" },
     },
     summary = [=[Servants of Skovald are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Infernal Power",
@@ -11143,7 +10928,7 @@ NS.RegisterNamedMob(112480, {
 -- === END: 112480 ===
 
 -- === ENTRY: 116823 ===
--- generated: 9f0c55e61fe3
+-- generated: d0d2ff8d3bac
 NS.RegisterNamedMob(116823, {
     name = "Shadowdirge Soul Reaper",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -11160,7 +10945,6 @@ NS.RegisterNamedMob(116823, {
     summary = [=[
         Shadowdirge Soul Reapers are jailers found at Storm's Reach in Stormheim during the Legion Assaults when Souls of the Vrykul is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188818,
@@ -11225,7 +11009,7 @@ NS.RegisterNamedMob(109318, {
 -- === END: 109318 ===
 
 -- === ENTRY: 111206 ===
--- generated: 805be24b7005
+-- generated: 599e230ff5fa
 NS.RegisterNamedMob(111206, {
     name = "Saberfang Worg",
     subtitle = "Worg",
@@ -11240,7 +11024,6 @@ NS.RegisterNamedMob(111206, {
         { "Status", "Killable" },
     },
     summary = [=[Saberfang Worgs are worgs located in northern Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131944,
@@ -11254,7 +11037,7 @@ NS.RegisterNamedMob(111206, {
 -- === END: 111206 ===
 
 -- === ENTRY: 108423 ===
--- generated: 7a654dceefb2
+-- generated: 61fc38b3ff72
 NS.RegisterNamedMob(108423, {
     name = "Salthide Seal",
     subtitle = "Lion seal",
@@ -11269,7 +11052,6 @@ NS.RegisterNamedMob(108423, {
         { "Status", "Killable" },
     },
     summary = [=[Salthide Seals are lion seals found at Gull Rock in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185729,
@@ -11392,7 +11174,7 @@ NS.RegisterNamedMob(91240, {
 -- === END: 91240 ===
 
 -- === ENTRY: 106246 ===
--- generated: 43985eb088ff
+-- generated: f66b8c20125e
 NS.RegisterNamedMob(106246, {
     name = "Shae",
     subtitle = "Storm drake",
@@ -11408,7 +11190,6 @@ NS.RegisterNamedMob(106246, {
     summary = [=[
         Shae is a storm drake located in Shield's Rest in Stormheim during Shrine of the Truthguard (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210711,
@@ -11446,7 +11227,7 @@ NS.RegisterNamedMob(98015, {
 -- === END: 98015 ===
 
 -- === ENTRY: 116825 ===
--- generated: 9c50d3217dcc
+-- generated: 316ee99714d0
 NS.RegisterNamedMob(116825, {
     name = "Shadowdirge Soul Flayer",
     subtitle = "Inquisitor · Burning Legion",
@@ -11461,7 +11242,6 @@ NS.RegisterNamedMob(116825, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowdirge Soul Flayers are inquisitors located in Stormheim during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mindwrack",
@@ -11493,7 +11273,7 @@ NS.RegisterNamedMob(116825, {
 -- === END: 116825 ===
 
 -- === ENTRY: 117080 ===
--- generated: f4c0ef6bedad
+-- generated: 0fa1d47a1b30
 NS.RegisterNamedMob(117080, {
     name = "Shadowdirge Champion",
     subtitle = "Burning Legion",
@@ -11508,7 +11288,6 @@ NS.RegisterNamedMob(117080, {
     summary = [=[
         Shadowdirge Champions are wrathguard found at Storm's Reach in Stormheim during Legion Assaults when Souls of the Vrykul is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204087,
@@ -11544,7 +11323,7 @@ NS.RegisterNamedMob(117080, {
 -- === END: 117080 ===
 
 -- === ENTRY: 97124 ===
--- generated: 48bc864f60f1
+-- generated: d160a18c58eb
 NS.RegisterNamedMob(97124, {
     name = "Spitefeather",
     subtitle = "Eagle",
@@ -11558,7 +11337,6 @@ NS.RegisterNamedMob(97124, {
         { "Status", "Killable" },
     },
     summary = [=[Spitefeather is an eagle found at Nastrondir in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196319,
@@ -11585,7 +11363,7 @@ NS.RegisterNamedMob(97124, {
 -- === END: 97124 ===
 
 -- === ENTRY: 107353 ===
--- generated: b659030cbb51
+-- generated: 998c796021d5
 NS.RegisterNamedMob(107353, {
     name = "Static Orb",
     subtitle = "Uncategorized",
@@ -11597,7 +11375,6 @@ NS.RegisterNamedMob(107353, {
         { "Location", "Stormheim" },
     },
     summary = [=[Static Orbs are summoned by Nithogg in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Rod",
@@ -11618,7 +11395,7 @@ NS.RegisterNamedMob(107353, {
 -- === END: 107353 ===
 
 -- === ENTRY: 105129 ===
--- generated: e217c7b482da
+-- generated: 6206195f136f
 NS.RegisterNamedMob(105129, {
     name = "Soulgazer",
     subtitle = "Observer · Burning Legion",
@@ -11633,7 +11410,6 @@ NS.RegisterNamedMob(105129, {
         { "Status", "Killable" },
     },
     summary = [=[Soulgazer is an observer located at the [[]] in the Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Gaze",
@@ -11671,7 +11447,7 @@ NS.RegisterNamedMob(105129, {
 -- === END: 105129 ===
 
 -- === ENTRY: 94813 ===
--- generated: 34d94f519a3c
+-- generated: 8efb8c8d7512
 NS.RegisterNamedMob(94813, {
     name = "Spectral Windshaper",
     subtitle = "Vrykul",
@@ -11688,7 +11464,6 @@ NS.RegisterNamedMob(94813, {
     summary = [=[
         Spectral Windshapers are ghostly vrykul casters found in the Tomb of the Old Kings in Stormheim during Legacy of the Icebreaker. One group of them are found near the entrance, channeling Spirit Winds that push enemies back towards the direction of the tomb's entrance. Another pair are found in the Tomb of the Icebreaker, where they come to life to channel a similar wind spell to prevent enemies from ascending the stairs to Magnar Icebreaker's platform.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191038,
@@ -11707,7 +11482,7 @@ NS.RegisterNamedMob(94813, {
 -- === END: 94813 ===
 
 -- === ENTRY: snaggle_sixtrigger ===
--- generated: 8623a9e2b671
+-- generated: a33f9a6ab894
 NS.RegisterNamedMob("snaggle_sixtrigger", {
     name = "Snaggle Sixtrigger",
     subtitle = "Goblin",
@@ -11721,7 +11496,6 @@ NS.RegisterNamedMob("snaggle_sixtrigger", {
         { "Status", "Killable" },
     },
     summary = [=[Snaggle Sixtrigger is a goblin located at Talonrest in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explosive Blast",
@@ -11793,7 +11567,7 @@ NS.RegisterNamedMob(105433, {
 -- === END: 105433 ===
 
 -- === ENTRY: 107914 ===
--- generated: 4e21d63e4050
+-- generated: 7eb70b55c1db
 NS.RegisterNamedMob(107914, {
     name = "Stonefang",
     subtitle = "Basilisk",
@@ -11809,7 +11583,6 @@ NS.RegisterNamedMob(107914, {
     summary = [=[
         Stonefang is a basilisk located in Stonescar Gorge in Stormheim. He is found sleeping, having kept busy petrifying the locals, now seen as Stoned Vrykul and Stoned Birds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214388,
@@ -11834,7 +11607,7 @@ NS.RegisterNamedMob(107914, {
 -- === END: 107914 ===
 
 -- === ENTRY: 107675 ===
--- generated: bd9217b4eba1
+-- generated: 6e33886177a4
 NS.RegisterNamedMob(107675, {
     name = "Rax Sixtrigger",
     subtitle = "Goblin",
@@ -11851,7 +11624,6 @@ NS.RegisterNamedMob(107675, {
     summary = [=[
         Rax Sixtrigger is a goblin located at Talonrest in Stormheim. Along with his brother they killed friendly Highmountain tauren.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219595,
@@ -11927,7 +11699,7 @@ NS.RegisterNamedMob(107455, {
 -- === END: 107455 ===
 
 -- === ENTRY: 117850 ===
--- generated: 20a64036a7cb
+-- generated: ccfc752170b6
 NS.RegisterNamedMob(117850, {
     name = "Simone the Seductress",
     subtitle = "Sayaad · Burning Legion",
@@ -11945,7 +11717,6 @@ NS.RegisterNamedMob(117850, {
     summary = [=[
         Simone the Seductress is a succubus that appears in Felscale Cavern in Stormheim during the Legion Assaults on Stormheim. She was previously involved in an epic quest for hunters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176185,
@@ -12079,7 +11850,7 @@ NS.RegisterNamedMob(117850, {
 -- === END: 117850 ===
 
 -- === ENTRY: 106347 ===
--- generated: 672dd44d538d
+-- generated: 2c46352e9ec3
 NS.RegisterNamedMob(106347, {
     name = "Spectral Champion",
     subtitle = "Named Creature",
@@ -12093,7 +11864,6 @@ NS.RegisterNamedMob(106347, {
     summary = [=[
         Spectral Champions are vrykul ghosts located in the Tomb of the Old Kings in Stormheim during Shrine of the Truthguard (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186480,
@@ -12112,7 +11882,7 @@ NS.RegisterNamedMob(106347, {
 -- === END: 106347 ===
 
 -- === ENTRY: 97828 ===
--- generated: 07aa5f7dcae9
+-- generated: 5d34dd3463bf
 NS.RegisterNamedMob(97828, {
     name = "Silvertail Mountain Goat",
     subtitle = "Goat",
@@ -12126,7 +11896,6 @@ NS.RegisterNamedMob(97828, {
         { "Status", "Killable" },
     },
     summary = [=[Silvertail Mountain Goats are goats located in Nastrondir in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185409,
@@ -12156,7 +11925,7 @@ NS.RegisterNamedMob(97828, {
 -- === END: 97828 ===
 
 -- === ENTRY: 109220 ===
--- generated: 6b0580031d07
+-- generated: c33bf4bfbe4f
 NS.RegisterNamedMob(109220, {
     name = "Soul Fragment (Stormheim)",
     subtitle = "Human",
@@ -12169,7 +11938,6 @@ NS.RegisterNamedMob(109220, {
         { "Location", "Stormheim" },
     },
     summary = [=[Soul Fragments are human ghosts summoned by Soulbinder Halldora in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217283,
@@ -12210,7 +11978,7 @@ NS.RegisterNamedMob(98014, {
 -- === END: 98014 ===
 
 -- === ENTRY: 107917 ===
--- generated: e205221b1fc4
+-- generated: 47288799db75
 NS.RegisterNamedMob(107917, {
     name = "Steelscale",
     subtitle = "Shark",
@@ -12224,7 +11992,6 @@ NS.RegisterNamedMob(107917, {
         { "Status", "Killable" },
     },
     summary = [=[Steelscale is a shark located in Citrine Bay in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -12254,7 +12021,7 @@ NS.RegisterNamedMob(107917, {
 -- === END: 107917 ===
 
 -- === ENTRY: 107487 ===
--- generated: c0c4e71f3964
+-- generated: 63bea87ceb48
 NS.RegisterNamedMob(107487, {
     name = "Starbuck",
     subtitle = "Stag",
@@ -12268,7 +12035,6 @@ NS.RegisterNamedMob(107487, {
         { "Status", "Killable" },
     },
     summary = [=[Starbuck is a stag located in Stormtorn Foothills in Stormheim. It slaughters squallhunter dragons.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214593,
@@ -12321,7 +12087,7 @@ NS.RegisterNamedMob(97104, {
 -- === END: 97104 ===
 
 -- === ENTRY: 99609 ===
--- generated: 695cc4a1045b
+-- generated: 5b37ebd234f4
 NS.RegisterNamedMob(99609, {
     name = "Spectre Rush",
     subtitle = "Kvaldir",
@@ -12337,7 +12103,6 @@ NS.RegisterNamedMob(99609, {
     summary = [=[
         Spectre Rushes are kvaldir projections summoned by Vigfus Bladewind at the Helmouth Shallows and Tideskorn Harbor in Stormheim during The Hunter of Heroes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197853,
@@ -12351,7 +12116,7 @@ NS.RegisterNamedMob(99609, {
 -- === END: 99609 ===
 
 -- === ENTRY: 92841 ===
--- generated: e4a72cadb7c1
+-- generated: 86367db9953a
 NS.RegisterNamedMob(92841, {
     name = "Stormwing Hatchling",
     subtitle = "Storm drake",
@@ -12365,7 +12130,6 @@ NS.RegisterNamedMob(92841, {
         { "Status", "Killable" },
     },
     summary = [=[Stormwing Hatchlings are storm drake whelps located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Matriarch's Blind Rage",
@@ -12378,7 +12142,7 @@ NS.RegisterNamedMob(92841, {
 -- === END: 92841 ===
 
 -- === ENTRY: 94710 ===
--- generated: e7c03c130e55
+-- generated: e9432cf17290
 NS.RegisterNamedMob(94710, {
     name = "Storm Drake Hunter",
     subtitle = "Storm drake",
@@ -12392,7 +12156,6 @@ NS.RegisterNamedMob(94710, {
         { "Status", "Killable" },
     },
     summary = [=[Storm Drake Hunters are storm drakes located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ball Lightning",
@@ -12409,7 +12172,7 @@ NS.RegisterNamedMob(94710, {
 -- === END: 94710 ===
 
 -- === ENTRY: 109967 ===
--- generated: 65fd9c90cfe0
+-- generated: 3f686384f3c7
 NS.RegisterNamedMob(109967, {
     name = "Storm's Reach Warbear",
     subtitle = "Bear",
@@ -12422,7 +12185,6 @@ NS.RegisterNamedMob(109967, {
         { "Location", "Storm's Reach; Stormheim" },
     },
     summary = [=[Storm's Reach Warbears are bears found at Storm's Reach in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lacerating Swipe",
@@ -12445,7 +12207,7 @@ NS.RegisterNamedMob(109967, {
 -- === END: 109967 ===
 
 -- === ENTRY: 109994 ===
--- generated: 189335ee0b8e
+-- generated: 246d2e68c42f
 NS.RegisterNamedMob(109994, {
     name = "Stormtalon",
     subtitle = "Storm drake",
@@ -12459,7 +12221,6 @@ NS.RegisterNamedMob(109994, {
         { "Status", "Killable" },
     },
     summary = [=[Stormtalon is a storm drake located at Storm's Reach in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214481,
@@ -12485,7 +12246,7 @@ NS.RegisterNamedMob(109994, {
 -- === END: 109994 ===
 
 -- === ENTRY: 107020 ===
--- generated: 7dd1c2db1856
+-- generated: 523cb82cbfca
 NS.RegisterNamedMob(107020, {
     name = "Storm's Reach Cliffwalker",
     subtitle = "Goat",
@@ -12498,7 +12259,6 @@ NS.RegisterNamedMob(107020, {
         { "Location", "Storm's Reach; Stormheim" },
     },
     summary = [=[Storm's Reach Cliffwalkers are goats found at Storm's Reach in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Clobber",
@@ -12583,7 +12343,7 @@ NS.RegisterNamedMob(92763, {
 -- === END: 92763 ===
 
 -- === ENTRY: 115285 ===
--- generated: f75f4ab36273
+-- generated: e749c859253b
 NS.RegisterNamedMob(115285, {
     name = "Storming Fury",
     subtitle = "Air elemental",
@@ -12597,7 +12357,6 @@ NS.RegisterNamedMob(115285, {
         { "Status", "Killable" },
     },
     summary = [=[Storming Furies are air elemental furies located in Stormheim during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charged Arc",
@@ -12612,7 +12371,7 @@ NS.RegisterNamedMob(115285, {
 -- === END: 115285 ===
 
 -- === ENTRY: 109942 ===
--- generated: 9bdc5f16343b
+-- generated: 6420887d66e3
 NS.RegisterNamedMob(109942, {
     name = "Storm's Reach Greatstag",
     subtitle = "Stag",
@@ -12625,7 +12384,6 @@ NS.RegisterNamedMob(109942, {
         { "Location", "Storm's Reach; Stormheim" },
     },
     summary = [=[Storm's Reach Greatstags are stags found at Storm's Reach in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hoof Stomp",
@@ -12646,7 +12404,7 @@ NS.RegisterNamedMob(109942, {
 -- === END: 109942 ===
 
 -- === ENTRY: 111291 ===
--- generated: b2d287bc1052
+-- generated: dff60728e5b0
 NS.RegisterNamedMob(111291, {
     name = "Stonescar River-Thresher",
     subtitle = "Thresher shark",
@@ -12662,7 +12420,6 @@ NS.RegisterNamedMob(111291, {
     summary = [=[
         Stonescar River-Threshers are thresher sharks located in Stonescar Gorge and Ashil's Bay in Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -12705,7 +12462,7 @@ NS.RegisterNamedMob(91800, {
 -- === END: 91800 ===
 
 -- === ENTRY: 107852 ===
--- generated: 2c171c4a923a
+-- generated: adb360dc5155
 NS.RegisterNamedMob(107852, {
     name = "Stout Highlands Runehorn",
     subtitle = "Musken",
@@ -12719,7 +12476,6 @@ NS.RegisterNamedMob(107852, {
         { "Status", "Killable" },
     },
     summary = [=[Stout Highlands Runehorns are musken located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Riled Up!",
@@ -12787,7 +12543,7 @@ NS.RegisterNamedMob(92415, {
 -- === END: 92415 ===
 
 -- === ENTRY: 107463 ===
--- generated: eda98a773c40
+-- generated: b98af6a01a02
 NS.RegisterNamedMob(107463, {
     name = "Storm's Reach Worg",
     subtitle = "Worg",
@@ -12800,7 +12556,6 @@ NS.RegisterNamedMob(107463, {
         { "Location", "Storm's Reach; Stormheim" },
     },
     summary = [=[Storm's Reach Worgs are worgs found at Storm's Reach in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bite",
@@ -12842,7 +12597,7 @@ NS.RegisterNamedMob(96455, {
 -- === END: 96455 ===
 
 -- === ENTRY: 91795 ===
--- generated: ed469dfe55b6
+-- generated: e4e2b96b0569
 NS.RegisterNamedMob(91795, {
     name = "Stormwing Matriarch",
     subtitle = "Storm drake",
@@ -12856,7 +12611,6 @@ NS.RegisterNamedMob(91795, {
         { "Status", "Killable" },
     },
     summary = [=[Stormwing Matriarch is a storm drake located at the Stormwing Rookery in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212513,
@@ -12890,7 +12644,7 @@ NS.RegisterNamedMob(91795, {
 -- === END: 91795 ===
 
 -- === ENTRY: 98268 ===
--- generated: dfd9124e23f3
+-- generated: 03d54447551f
 NS.RegisterNamedMob(98268, {
     name = "Tarben",
     subtitle = "Kvaldir · Helarjar",
@@ -12905,7 +12659,6 @@ NS.RegisterNamedMob(98268, {
         { "Status", "Killable" },
     },
     summary = [=[Tarben is a kvaldir located at Tideskorn Harbor in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195575,
@@ -12933,7 +12686,7 @@ NS.RegisterNamedMob(98268, {
 -- === END: 98268 ===
 
 -- === ENTRY: 116991 ===
--- generated: 6dfc41f7b8cb
+-- generated: 8892207b5101
 NS.RegisterNamedMob(116991, {
     name = "Strange Murloc",
     subtitle = "Murloc",
@@ -12947,7 +12700,6 @@ NS.RegisterNamedMob(116991, {
         { "Status", "Killable" },
     },
     summary = [=[Strange Murloc is a murloc located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32615,
@@ -12986,7 +12738,7 @@ NS.RegisterNamedMob(91429, {
 -- === END: 91429 ===
 
 -- === ENTRY: tideskorn_shieldmaiden ===
--- generated: 27313f9d8045
+-- generated: 9a4fff919bdc
 NS.RegisterNamedMob("tideskorn_shieldmaiden", {
     name = "Tideskorn Shieldmaiden",
     subtitle = "Vrykul · Tideskorn, Valkyra",
@@ -13001,7 +12753,6 @@ NS.RegisterNamedMob("tideskorn_shieldmaiden", {
         { "Status", "Killable" },
     },
     summary = [=[Tideskorn Shieldmaidens are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hew",
@@ -13040,7 +12791,7 @@ NS.RegisterNamedMob("tideskorn_shieldmaiden", {
 -- === END: tideskorn_shieldmaiden ===
 
 -- === ENTRY: 116497 ===
--- generated: 5b2108fc1976
+-- generated: b0dadcf4b822
 NS.RegisterNamedMob(116497, {
     name = "Torvald",
     subtitle = "Vrykul · Felskorn",
@@ -13057,7 +12808,6 @@ NS.RegisterNamedMob(116497, {
     summary = [=[
         Torvald is a vrykul located in the Outcast's Hovel in Vrekt in Stormheim. He is the son of God-King Skovald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186480,
@@ -13138,7 +12888,7 @@ NS.RegisterNamedMob(97953, {
 -- === END: 97953 ===
 
 -- === ENTRY: 98955 ===
--- generated: 93747090a5a4
+-- generated: 977556dc1dcc
 NS.RegisterNamedMob(98955, {
     name = "Tideskorn Warbear",
     subtitle = "Bear · Tideskorn",
@@ -13154,7 +12904,6 @@ NS.RegisterNamedMob(98955, {
         { "Status", "Killable" },
     },
     summary = [=[Tideskorn Warbears are bears located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181346,
@@ -13227,7 +12976,7 @@ NS.RegisterNamedMob(93166, {
 -- === END: 93166 ===
 
 -- === ENTRY: 99379 ===
--- generated: e6d5351c5888
+-- generated: b3fe24f02f1a
 NS.RegisterNamedMob(99379, {
     name = "Stormcaster Throm",
     subtitle = "Vrykul",
@@ -13241,7 +12990,6 @@ NS.RegisterNamedMob(99379, {
         { "Status", "Killable" },
     },
     summary = [=[Stormcaster Throm is a vrykul located in Hrydshal in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187235,
@@ -13270,7 +13018,7 @@ NS.RegisterNamedMob(99379, {
 -- === END: 99379 ===
 
 -- === ENTRY: 108526 ===
--- generated: b9e70c904fee
+-- generated: e9d66d93b4f7
 NS.RegisterNamedMob(108526, {
     name = "Tideskorn Worker",
     subtitle = "Vrykul · Tideskorn",
@@ -13285,7 +13033,6 @@ NS.RegisterNamedMob(108526, {
         { "Status", "Killable" },
     },
     summary = [=[Tideskorn Workers are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198577,
@@ -13309,7 +13056,7 @@ NS.RegisterNamedMob(108526, {
 -- === END: 108526 ===
 
 -- === ENTRY: 91204 ===
--- generated: 0a81f7774db3
+-- generated: c873984e096f
 NS.RegisterNamedMob(91204, {
     name = "Tideskorn Longaxe",
     subtitle = "Vrykul · Tideskorn",
@@ -13325,7 +13072,6 @@ NS.RegisterNamedMob(91204, {
         { "Status", "Killable" },
     },
     summary = [=[Tideskorn Longaxes are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186480,
@@ -13362,7 +13108,7 @@ NS.RegisterNamedMob(91204, {
 -- === END: 91204 ===
 
 -- === ENTRY: 107883 ===
--- generated: faf1e17f360b
+-- generated: 98d4b12a245c
 NS.RegisterNamedMob(107883, {
     name = "Tideskorn Beastbreaker",
     subtitle = "Vrykul · Tideskorn",
@@ -13378,7 +13124,6 @@ NS.RegisterNamedMob(107883, {
         { "Status", "Killable" },
     },
     summary = [=[Tideskorn Beastbreakers are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214590,
@@ -13401,7 +13146,7 @@ NS.RegisterNamedMob(107883, {
 -- === END: 107883 ===
 
 -- === ENTRY: 111397 ===
--- generated: 3f312b115147
+-- generated: 4d8503e77f9a
 NS.RegisterNamedMob(111397, {
     name = "Tormented Skysunder",
     subtitle = "Storm drake",
@@ -13415,7 +13160,6 @@ NS.RegisterNamedMob(111397, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Skysunders are storm drakes located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Electrified Scales",
@@ -13436,7 +13180,7 @@ NS.RegisterNamedMob(111397, {
 -- === END: 111397 ===
 
 -- === ENTRY: 105608 ===
--- generated: b1d941035abd
+-- generated: 44e3d8a1670d
 NS.RegisterNamedMob(105608, {
     name = "Tideskorn Soul",
     subtitle = "Vrykul · Tideskorn",
@@ -13450,7 +13194,6 @@ NS.RegisterNamedMob(105608, {
         { "Location", "Stormheim" },
     },
     summary = [=[Tideskorn Souls are vrykul ghosts located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209236,
@@ -13464,7 +13207,7 @@ NS.RegisterNamedMob(105608, {
 -- === END: 105608 ===
 
 -- === ENTRY: 100838 ===
--- generated: 1b012f065d82
+-- generated: 11c849b30a1b
 NS.RegisterNamedMob(100838, {
     name = "Thunderhorn",
     subtitle = "Musken",
@@ -13478,7 +13221,6 @@ NS.RegisterNamedMob(100838, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderhorn is a musken located in the Valley of the Sword in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222022,
@@ -13508,7 +13250,7 @@ NS.RegisterNamedMob(100838, {
 -- === END: 100838 ===
 
 -- === ENTRY: 100446 ===
--- generated: aee6e365ab36
+-- generated: 6c355996db85
 NS.RegisterNamedMob(100446, {
     name = "Tideskorn Huntress",
     subtitle = "Vrykul · Tideskorn",
@@ -13524,7 +13266,6 @@ NS.RegisterNamedMob(100446, {
         { "Status", "Killable" },
     },
     summary = [=[Tideskorn Huntresses are vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194584,
@@ -13551,7 +13292,7 @@ NS.RegisterNamedMob(100446, {
 -- === END: 100446 ===
 
 -- === ENTRY: 109991 ===
--- generated: 973c70d7bef0
+-- generated: 5ce71f18e8a2
 NS.RegisterNamedMob(109991, {
     name = "Thel'draz",
     subtitle = "Nathrezim · Burning Legion",
@@ -13571,7 +13312,6 @@ NS.RegisterNamedMob(109991, {
 
         He previously appeared during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224044,
@@ -13618,7 +13358,7 @@ NS.RegisterNamedMob(109991, {
 -- === END: 109991 ===
 
 -- === ENTRY: 98910 ===
--- generated: 19cc36da07b9
+-- generated: af4152f2a077
 NS.RegisterNamedMob(98910, {
     name = "Trained Hawk",
     subtitle = "Hawk",
@@ -13635,7 +13375,6 @@ NS.RegisterNamedMob(98910, {
     summary = [=[
         Trained Hawks are hawks found at the Stony Highlands in Stormheim, and summoned by Valarjar Falconers at the Fields of the Eternal Hunt in the Halls of Valor dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203800,
@@ -13654,7 +13393,7 @@ NS.RegisterNamedMob(98910, {
 -- === END: 98910 ===
 
 -- === ENTRY: 105954 ===
--- generated: f724cf2b5b67
+-- generated: ed29dfbb3c57
 NS.RegisterNamedMob(105954, {
     name = "Fel Commander Urgoz",
     subtitle = "Annihilan · Burning Legion",
@@ -13674,7 +13413,6 @@ NS.RegisterNamedMob(105954, {
 
         He previously appeared during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240095,
@@ -13773,7 +13511,7 @@ NS.RegisterNamedMob(92764, {
 -- === END: 92764 ===
 
 -- === ENTRY: jarl_velbrand ===
--- generated: d26ed64ccf53
+-- generated: 6d90c462743b
 NS.RegisterNamedMob("jarl_velbrand", {
     name = "Jarl Velbrand",
     subtitle = "Vrykul · Drekirjar",
@@ -13792,7 +13530,6 @@ NS.RegisterNamedMob("jarl_velbrand", {
 
         Sigryn fought him to prove herself worth of the Tideskorn throne. After being defeated, Velbrand yielded and said he and the Drekirjar would back Sigryn's claim to the throne. Unfortunately, the Jarl also reveals the survival of Sigryn's brother, Torvald. The Jarl later stands alongside Sigryn when she switches sides to the Legion after finding her brother and discovering Odyn had declared the death of their family himself. This outraged the vrykul, leading to the Jarl standing alongside her and the Runeseer as they stormed the Halls of Valor -- aiding her in defeating Hymdall and ultimately being stopped by one of the champions of Azeroth. The three of them ultimately survive the battle -- with Sigryn repenting after having the rage lifted from her eyes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191768,
@@ -13840,7 +13577,7 @@ NS.RegisterNamedMob("jarl_velbrand", {
 -- === END: jarl_velbrand ===
 
 -- === ENTRY: 97992 ===
--- generated: 8c3f6c8ca326
+-- generated: 0f7a0b3a768f
 NS.RegisterNamedMob(97992, {
     name = "Veteran Harpooner",
     subtitle = "Kvaldir · Bladewind Raiders",
@@ -13855,7 +13592,6 @@ NS.RegisterNamedMob(97992, {
         { "Status", "Killable" },
     },
     summary = [=[Veteran Harpooners are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195579,
@@ -13912,7 +13648,7 @@ NS.RegisterNamedMob(91458, {
 -- === END: 91458 ===
 
 -- === ENTRY: 93110 ===
--- generated: b47f6757f6f6
+-- generated: 1937341d6dab
 NS.RegisterNamedMob(93110, {
     name = "Vault Keeper",
     subtitle = "Titanic watcher",
@@ -13925,7 +13661,6 @@ NS.RegisterNamedMob(93110, {
         { "Location", "Stormheim" },
     },
     summary = [=[Vault Keeper is a titanic watcher located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gaze of Judgment",
@@ -13946,7 +13681,7 @@ NS.RegisterNamedMob(93110, {
 -- === END: 93110 ===
 
 -- === ENTRY: 98189 ===
--- generated: 1b4c89cf06fd
+-- generated: 044e60ceefa0
 NS.RegisterNamedMob(98189, {
     name = "Unseeing Watcher",
     subtitle = "Vrykul",
@@ -13962,7 +13697,6 @@ NS.RegisterNamedMob(98189, {
     summary = [=[
         Unseeing Watchers are vrykul ghosts located in the Cave of the Undying in Stormheim, guarding Egyl the Enduring.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212755,
@@ -13991,7 +13725,7 @@ NS.RegisterNamedMob(98189, {
 -- === END: 98189 ===
 
 -- === ENTRY: 115846 ===
--- generated: 3cc7d4135881
+-- generated: b06d9f0d2517
 NS.RegisterNamedMob(115846, {
     name = "Vaettfang",
     subtitle = "Kvaldir · Helarjar",
@@ -14006,7 +13740,6 @@ NS.RegisterNamedMob(115846, {
         { "Status", "Killable" },
     },
     summary = [=[Vaettfang is a kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Rage",
@@ -14050,7 +13783,7 @@ NS.RegisterNamedMob(115846, {
 -- === END: 115846 ===
 
 -- === ENTRY: 114957 ===
--- generated: 8ce4576ec492
+-- generated: 6fc0af9e8a66
 NS.RegisterNamedMob(114957, {
     name = "Vagnhild",
     subtitle = "Vrykul",
@@ -14064,7 +13797,6 @@ NS.RegisterNamedMob(114957, {
         { "Status", "Killable" },
     },
     summary = [=[Vagnhild is a vrykul located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195585,
@@ -14108,7 +13840,7 @@ NS.RegisterNamedMob(114957, {
 -- === END: 114957 ===
 
 -- === ENTRY: 97993 ===
--- generated: e6b42de6e8d1
+-- generated: 429df7d644ed
 NS.RegisterNamedMob(97993, {
     name = "Veteran Enforcer",
     subtitle = "Kvaldir · Bladewind Raiders",
@@ -14123,7 +13855,6 @@ NS.RegisterNamedMob(97993, {
         { "Status", "Killable" },
     },
     summary = [=[Veteran Enforcers are kvaldir located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195575,
@@ -14213,7 +13944,7 @@ NS.RegisterNamedMob(93401, {
 -- === END: 93401 ===
 
 -- === ENTRY: 105443 ===
--- generated: 94bb43109d53
+-- generated: ab8bd5a870c1
 NS.RegisterNamedMob(105443, {
     name = "Uldgar",
     subtitle = "Vrykul",
@@ -14227,7 +13958,6 @@ NS.RegisterNamedMob(105443, {
         { "Status", "Killable" },
     },
     summary = [=[Uldgar is a vrykul ghost located in the Field of Fallen Kings in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197924,
@@ -14259,7 +13989,7 @@ NS.RegisterNamedMob(105443, {
 -- === END: 105443 ===
 
 -- === ENTRY: 91563 ===
--- generated: f8019baddef2
+-- generated: 477593b58d9e
 NS.RegisterNamedMob(91563, {
     name = "Volatile Sailor",
     subtitle = "Plague eruptor",
@@ -14275,7 +14005,6 @@ NS.RegisterNamedMob(91563, {
     summary = [=[
         Volatile Sailors are plague eruptors located in Cove of Nashal in Stormheim. They were originally Forsaken.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185450,
@@ -14303,7 +14032,7 @@ NS.RegisterNamedMob(91563, {
 -- === END: 91563 ===
 
 -- === ENTRY: 91569 ===
--- generated: c36e304c2ff9
+-- generated: 26828e870f31
 NS.RegisterNamedMob(91569, {
     name = "Volatile Bear",
     subtitle = "Bear",
@@ -14317,7 +14046,6 @@ NS.RegisterNamedMob(91569, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Bears are plagued bears located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212207,
@@ -14342,7 +14070,7 @@ NS.RegisterNamedMob(91569, {
 -- === END: 91569 ===
 
 -- === ENTRY: 118056 ===
--- generated: 8fc59de0b082
+-- generated: 7aa608439862
 NS.RegisterNamedMob(118056, {
     name = "Tricky Hellion",
     subtitle = "Burning Legion",
@@ -14355,7 +14083,6 @@ NS.RegisterNamedMob(118056, {
         { "Status", "Killable" },
     },
     summary = [=[Tricky Hellions are imps found in Stormheim and Val'sharah during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239759,
@@ -14376,7 +14103,7 @@ NS.RegisterNamedMob(118056, {
 -- === END: 118056 ===
 
 -- === ENTRY: 109553 ===
--- generated: ff29580b72db
+-- generated: 1ea1f6da4660
 NS.RegisterNamedMob(109553, {
     name = "Unruly Imp",
     subtitle = "Named Creature",
@@ -14390,7 +14117,6 @@ NS.RegisterNamedMob(109553, {
     summary = [=[
         Unruly Imps are imps summoned by Galius Miremoore inside Felscale Cavern in Stormheim during Coercing a Confession.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -14459,7 +14185,7 @@ NS.RegisterNamedMob(98421, {
 -- === END: 98421 ===
 
 -- === ENTRY: 93095 ===
--- generated: 8d9dbedef90d
+-- generated: 9e0f779fbbb2
 NS.RegisterNamedMob(93095, {
     name = "Voracious Bear",
     subtitle = "Bear",
@@ -14472,7 +14198,6 @@ NS.RegisterNamedMob(93095, {
         { "Location", "Runewood & Inkbinders Rise, Stormheim" },
     },
     summary = [=[Voracious Bears are bears located in the Runewood and Inkbinders Rise in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Claw",
@@ -14498,7 +14223,7 @@ NS.RegisterNamedMob(93095, {
 -- === END: 93095 ===
 
 -- === ENTRY: 108790 ===
--- generated: 2b6f231999ac
+-- generated: a52ca943c9d8
 NS.RegisterNamedMob(108790, {
     name = "Den Mother Ylva",
     subtitle = "Worg",
@@ -14512,7 +14237,6 @@ NS.RegisterNamedMob(108790, {
         { "Status", "Killable" },
     },
     summary = [=[Den Mother Ylva is a large worg located in a cave near Hrydshal in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bite",
@@ -14537,7 +14261,7 @@ NS.RegisterNamedMob(108790, {
 -- === END: 108790 ===
 
 -- === ENTRY: 116897 ===
--- generated: 2be2741cda73
+-- generated: a9d0717e0fbf
 NS.RegisterNamedMob(116897, {
     name = "Wyrmtongue Cannoneer",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -14555,7 +14279,6 @@ NS.RegisterNamedMob(116897, {
     summary = [=[
         Wyrmtongue Cannoneers are wyrmtongues located in Stormheim and in Val'sharah during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Retched Belch",
@@ -14577,7 +14300,7 @@ NS.RegisterNamedMob(116897, {
 -- === END: 116897 ===
 
 -- === ENTRY: 107803 ===
--- generated: 83b5f7cac367
+-- generated: a53765110231
 NS.RegisterNamedMob(107803, {
     name = "Wild Plains Runehorn",
     subtitle = "Musken",
@@ -14592,7 +14315,6 @@ NS.RegisterNamedMob(107803, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Plains Runehorns are musken located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Trashing Horns",
@@ -14626,7 +14348,7 @@ NS.RegisterNamedMob(90748, {
 -- === END: 90748 ===
 
 -- === ENTRY: 119016 ===
--- generated: 11a8ea4a1ee8
+-- generated: 494b08fd4785
 NS.RegisterNamedMob(119016, {
     name = "Wyrmtongue Tinkerer",
     subtitle = "Wyrmtongue",
@@ -14640,7 +14362,6 @@ NS.RegisterNamedMob(119016, {
         { "Status", "Killable" },
     },
     summary = [=[Wyrmtongue Tinkerers are wyrmtongues located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blisterbomb",
@@ -14659,7 +14380,7 @@ NS.RegisterNamedMob(119016, {
 -- === END: 119016 ===
 
 -- === ENTRY: 103786 ===
--- generated: 204678934108
+-- generated: 5927ad0d2bbe
 NS.RegisterNamedMob(103786, {
     name = "Well-Fed Musken",
     subtitle = "Musken",
@@ -14673,7 +14394,6 @@ NS.RegisterNamedMob(103786, {
         { "Status", "Killable" },
     },
     summary = [=[Well-Fed Musken are musken found in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222467,
@@ -14698,7 +14418,7 @@ NS.RegisterNamedMob(103786, {
 -- === END: 103786 ===
 
 -- === ENTRY: 92152 ===
--- generated: 073c686ebc88
+-- generated: d4b6671bb290
 NS.RegisterNamedMob(92152, {
     name = "Whitewater Typhoon",
     subtitle = "Unbound water elemental",
@@ -14711,7 +14431,6 @@ NS.RegisterNamedMob(92152, {
         { "Location", "Weeping Bluffs, Stormheim" },
     },
     summary = [=[The Whitewater Typhoon can be found in the Weeping Bluffs in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183274,
@@ -14742,7 +14461,7 @@ NS.RegisterNamedMob(92152, {
 -- === END: 92152 ===
 
 -- === ENTRY: 105436 ===
--- generated: 40ec1095aca8
+-- generated: 01009a011fbc
 NS.RegisterNamedMob(105436, {
     name = "Voldgar",
     subtitle = "Vrykul",
@@ -14756,7 +14475,6 @@ NS.RegisterNamedMob(105436, {
         { "Status", "Killable" },
     },
     summary = [=[Voldgar is a vrykul ghost located in the Field of Fallen Kings in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187406,
@@ -14790,7 +14508,7 @@ NS.RegisterNamedMob(105436, {
 -- === END: 105436 ===
 
 -- === ENTRY: 108885 ===
--- generated: 14c49fc0465f
+-- generated: f1123b60ba59
 NS.RegisterNamedMob(108885, {
     name = "Aegir Wavecrusher",
     subtitle = "Sea giant",
@@ -14804,7 +14522,6 @@ NS.RegisterNamedMob(108885, {
         { "Status", "Killable" },
     },
     summary = [=[Aegir Wavecrusher is a sea giant located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Briny Bubble",
@@ -14875,7 +14592,7 @@ NS.RegisterNamedMob(115678, {
 -- === END: 115678 ===
 
 -- === ENTRY: 107643 ===
--- generated: 2e00e94f5416
+-- generated: 0b5d94797e44
 NS.RegisterNamedMob(107643, {
     name = "Vrykul Mariner",
     subtitle = "Named Creature",
@@ -14887,7 +14604,6 @@ NS.RegisterNamedMob(107643, {
         { "Status", "Killable" },
     },
     summary = [=[The Vrykul Mariner is a vrykul found at Vrekt in Stormheim. He drops no loot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214064,
@@ -14922,7 +14638,7 @@ NS.RegisterNamedMob(107643, {
 -- === END: 107643 ===
 
 -- === ENTRY: 107919 ===
--- generated: 399818e21a26
+-- generated: 380912fa32c8
 NS.RegisterNamedMob(107919, {
     name = "Vrykul Salvager",
     subtitle = "Named Creature",
@@ -14934,7 +14650,6 @@ NS.RegisterNamedMob(107919, {
         { "Status", "Killable" },
     },
     summary = [=[Vrykul Salvagers are vrykul found at Vrekt in Stormheim. They drop no loot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214290,
@@ -14968,7 +14683,7 @@ NS.RegisterNamedMob(107822, {
 -- === END: 107822 ===
 
 -- === ENTRY: 108473 ===
--- generated: e54549b9c0bd
+-- generated: 6c9f95aab7b4
 NS.RegisterNamedMob(108473, {
     name = "Withering Bones",
     subtitle = "Named Creature",
@@ -14982,7 +14697,6 @@ NS.RegisterNamedMob(108473, {
     summary = [=[
         Withering Bones are skeletal vrykul that are dug up by Baron just southeast of Morheim in Stormheim during Awakening the Senses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217894,
@@ -15025,7 +14739,7 @@ NS.RegisterNamedMob(107441, {
 -- === END: 107441 ===
 
 -- === ENTRY: 107830 ===
--- generated: cf7673267923
+-- generated: 5235f452fea7
 NS.RegisterNamedMob(107830, {
     name = "Young Storm Drake",
     subtitle = "Storm drake",
@@ -15039,7 +14753,6 @@ NS.RegisterNamedMob(107830, {
         { "Location", "Stormheim" },
     },
     summary = [=[Young Storm Drakes are storm drakes located in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Storm Jolt",
@@ -15052,7 +14765,7 @@ NS.RegisterNamedMob(107830, {
 -- === END: 107830 ===
 
 -- === ENTRY: 105695 ===
--- generated: b12289ea7ca1
+-- generated: e88e0db6b78a
 NS.RegisterNamedMob(105695, {
     name = "Yrgrim the Truthseeker",
     subtitle = "Iron vrykul · Winterskorn clan",
@@ -15070,7 +14783,6 @@ NS.RegisterNamedMob(105695, {
     summary = [=[
         Yrgrim the Truthseeker is an iron vrykul located at the Tomb of the Old Kings in Stormheim. He guards the paladin artifact Truthguard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128750,
@@ -15168,7 +14880,7 @@ NS.RegisterNamedMob(105695, {
 -- === END: 105695 ===
 
 -- === ENTRY: 92040 ===
--- generated: b5ae92543112
+-- generated: a061a80dfef1
 NS.RegisterNamedMob(92040, {
     name = "Fenri",
     subtitle = "Helhound",
@@ -15183,7 +14895,6 @@ NS.RegisterNamedMob(92040, {
         { "Status", "Killable" },
     },
     summary = [=[Fenri is a three-headed helhound located in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216756,
@@ -15219,7 +14930,7 @@ NS.RegisterNamedMob(92040, {
 -- === END: 92040 ===
 
 -- === ENTRY: 91537 ===
--- generated: 253f86c5aad7
+-- generated: b6f7e0051c24
 NS.RegisterNamedMob(91537, {
     name = "Bleakwater Helsquid",
     subtitle = "Helsquid",
@@ -15233,7 +14944,6 @@ NS.RegisterNamedMob(91537, {
         { "Status", "Killable" },
     },
     summary = [=[Bleakwater Helsquids are helsquids located in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186468,
@@ -15261,7 +14971,7 @@ NS.RegisterNamedMob(91537, {
 -- === END: 91537 ===
 
 -- === ENTRY: 97630 ===
--- generated: e0ab35d1bc30
+-- generated: b27ba0c7c62b
 NS.RegisterNamedMob(97630, {
     name = "Soulthirster",
     subtitle = "Helsquid",
@@ -15277,7 +14987,6 @@ NS.RegisterNamedMob(97630, {
     summary = [=[
         Soulthirster is a helsquid located in southwestern Helheim, in the waters near the Eternal Battlefield.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193603,
@@ -15311,7 +15020,7 @@ NS.RegisterNamedMob(97630, {
 -- === END: 97630 ===
 
 -- === ENTRY: 115753 ===
--- generated: 7938e3bcb879
+-- generated: 6e719e0213da
 NS.RegisterNamedMob(115753, {
     name = "Helarjar Guardian",
     subtitle = "Kvaldir · Helarjar",
@@ -15326,7 +15035,6 @@ NS.RegisterNamedMob(115753, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Guardians are kvaldir located in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195576,
@@ -15374,7 +15082,7 @@ NS.RegisterNamedMob(115753, {
 -- === END: 115753 ===
 
 -- === ENTRY: guarm ===
--- generated: 84577606bff2
+-- generated: 1826f57b6c44
 NS.RegisterNamedMob("guarm", {
     name = "Guarm",
     subtitle = "Helhound",
@@ -15388,7 +15096,6 @@ NS.RegisterNamedMob("guarm", {
         { "Status", "Killable" },
     },
     summary = [=[Guarm is a mob located in Helheim. It later appears as the second boss in Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Guardian's Breath",
@@ -15543,7 +15250,7 @@ NS.RegisterNamedMob("guarm", {
 -- === END: guarm ===
 
 -- === ENTRY: 118177 ===
--- generated: e2860510b7de
+-- generated: 6b329241a98a
 NS.RegisterNamedMob(118177, {
     name = "Helarjar Aspirant",
     subtitle = "Kvaldir · Helarjar",
@@ -15558,7 +15265,6 @@ NS.RegisterNamedMob(118177, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Aspirants are kvaldir located in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186327,
@@ -15595,7 +15301,7 @@ NS.RegisterNamedMob(118177, {
 -- === END: 118177 ===
 
 -- === ENTRY: 93377 ===
--- generated: b807c365ce6c
+-- generated: d3ceaa62eba8
 NS.RegisterNamedMob(93377, {
     name = "Kvaldir Mistcaller",
     subtitle = "Kvaldir · Helarjar",
@@ -15610,7 +15316,6 @@ NS.RegisterNamedMob(93377, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Mistcallers are kvaldir located in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186327,
@@ -15659,7 +15364,7 @@ NS.RegisterNamedMob(93377, {
 -- === END: 93377 ===
 
 -- === ENTRY: 97433 ===
--- generated: 11a067df56d8
+-- generated: 7cd9261988db
 NS.RegisterNamedMob(97433, {
     name = "Unworthy Combatant",
     subtitle = "Helarjar",
@@ -15673,7 +15378,6 @@ NS.RegisterNamedMob(97433, {
         { "Status", "Killable" },
     },
     summary = [=[Unworthy Combatants are vargul and skeletons located on the Eternal Battlefield in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186480,
@@ -15700,7 +15404,7 @@ NS.RegisterNamedMob(97433, {
 -- === END: 97433 ===
 
 -- === ENTRY: 93005 ===
--- generated: d447676a1bae
+-- generated: 4f0767f44215
 NS.RegisterNamedMob(93005, {
     name = "Rotting Jailer",
     subtitle = "Mistlurker · Helarjar",
@@ -15715,7 +15419,6 @@ NS.RegisterNamedMob(93005, {
         { "Status", "Killable" },
     },
     summary = [=[Rotting Jailers are mistlurkers located on the Eternal Battlefield in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186446,
@@ -15744,7 +15447,7 @@ NS.RegisterNamedMob(93005, {
 -- === END: 93005 ===
 
 -- === ENTRY: 91657 ===
--- generated: 77792a668d6b
+-- generated: 9a7130b37e16
 NS.RegisterNamedMob(91657, {
     name = "Bloodbeard",
     subtitle = "Kvaldir · Helarjar",
@@ -15759,7 +15462,6 @@ NS.RegisterNamedMob(91657, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodbeard is a kvaldir located in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Briny Swell",
@@ -15802,7 +15504,7 @@ NS.RegisterNamedMob(91657, {
 -- === END: 91657 ===
 
 -- === ENTRY: 115732 ===
--- generated: 8f845aacfb3a
+-- generated: d7fabb6ac9bf
 NS.RegisterNamedMob(115732, {
     name = "Jorvild the Trusted",
     subtitle = "Kvaldir · Helarjar",
@@ -15817,7 +15519,6 @@ NS.RegisterNamedMob(115732, {
         { "Status", "Killable" },
     },
     summary = [=[Jorvild the Trusted is a kvaldir located in the Damp Cave in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220409,
@@ -15856,7 +15557,7 @@ NS.RegisterNamedMob(115732, {
 -- === END: 115732 ===
 
 -- === ENTRY: 97445 ===
--- generated: 7405c7367816
+-- generated: 87983c708a39
 NS.RegisterNamedMob(97445, {
     name = "Deepbrine Horror",
     subtitle = "Unbound water elemental · Helarjar",
@@ -15873,7 +15574,6 @@ NS.RegisterNamedMob(97445, {
     summary = [=[
         Deepbrine Horrors are unbound water elementals located throughout the Eternal Battlefield in Helheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193584,
@@ -15895,7 +15595,7 @@ NS.RegisterNamedMob(97445, {
 -- === END: 97445 ===
 
 -- === ENTRY: 89759 ===
--- generated: 83e1df64a70d
+-- generated: acb2acf60973
 NS.RegisterNamedMob(89759, {
     name = "Kvaldir Cursewalker",
     subtitle = "Kvaldir · Helarjar",
@@ -15910,7 +15610,6 @@ NS.RegisterNamedMob(89759, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Cursewalkers are kvaldir located in the western part of Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222499,
@@ -15939,7 +15638,7 @@ NS.RegisterNamedMob(89759, {
 -- === END: 89759 ===
 
 -- === ENTRY: 91948 ===
--- generated: ec09e5d479f3
+-- generated: 160d76260b89
 NS.RegisterNamedMob(91948, {
     name = "Geir",
     subtitle = "Flesh giant · Helarjar",
@@ -15956,7 +15655,6 @@ NS.RegisterNamedMob(91948, {
     summary = [=[
         Geir is a flesh giant located on the Eternal Battlefield in Helheim. He is often found locked in combat with whoever else happened to get in the way.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182866,
@@ -15985,7 +15683,7 @@ NS.RegisterNamedMob(91948, {
 -- === END: 91948 ===
 
 -- === ENTRY: 91575 ===
--- generated: 1d95a05ab169
+-- generated: 3435dd51172b
 NS.RegisterNamedMob(91575, {
     name = "Kvaldir Soulflayer",
     subtitle = "Kvaldir · Helarjar",
@@ -16000,7 +15698,6 @@ NS.RegisterNamedMob(91575, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Soulflayers are kvaldir located in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222491,
@@ -16050,7 +15747,7 @@ NS.RegisterNamedMob(91575, {
 -- === END: 91575 ===
 
 -- === ENTRY: 109163 ===
--- generated: f3f72e997e55
+-- generated: 025912788980
 NS.RegisterNamedMob(109163, {
     name = "Captain Dargun",
     subtitle = "Kvaldir",
@@ -16064,7 +15761,6 @@ NS.RegisterNamedMob(109163, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Dargun is a rare elite kvaldir located in Helheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bold Strike",

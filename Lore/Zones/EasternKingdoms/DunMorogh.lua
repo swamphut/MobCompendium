@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 1260 ===
--- generated: 7ed14849d9e7
+-- generated: da64796dadbc
 NS.RegisterNamedMob(1260, {
     name = "Great Father Arctikus",
     subtitle = "Ice troll · Frostmane tribe",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(1260, {
     summary = [=[
         Great Father Arctikus is a rare ice troll found inside the Frostmane Hold cave and at Shimmer Ridge in Dun Morogh. He was once the leader of the Frostmane trolls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77808,
@@ -56,7 +55,7 @@ NS.RegisterNamedMob(1260, {
 -- === END: 1260 ===
 
 -- === ENTRY: 6209 ===
--- generated: 196faa809a9c
+-- generated: 51a0bb49674e
 NS.RegisterNamedMob(6209, {
     name = "Caverndeep Looter",
     subtitle = "Trogg · Caverndeep",
@@ -74,7 +73,6 @@ NS.RegisterNamedMob(6209, {
 
         Prior to Cataclysm, higher-level Caverndeep Looters could be found in the non-instanced area of Gnomeregan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10851,
@@ -143,7 +141,7 @@ NS.RegisterNamedMob(42294, {
 -- === END: 42294 ===
 
 -- === ENTRY: 43230 ===
--- generated: 2ec12749b933
+-- generated: 893b08c5bac8
 NS.RegisterNamedMob(43230, {
     name = "Crushcog Technician",
     subtitle = "Leper gnome",
@@ -158,7 +156,6 @@ NS.RegisterNamedMob(43230, {
     summary = [=[
         Crushcog Technicians are leper gnomes found on the isle in the center of Iceflow Lake in Chill Breeze Valley. They assist Razlo Crushcog in battle when High Tinker Mekkatorque confronts him during Down with Crushcog!, notably by piloting the nearby Crushcog's Guardians.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84148,
@@ -172,7 +169,7 @@ NS.RegisterNamedMob(43230, {
 -- === END: 43230 ===
 
 -- === ENTRY: 6124 ===
--- generated: 9c2b683f1959
+-- generated: b80c67d76d7e
 NS.RegisterNamedMob(6124, {
     name = "Captain Beld",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -189,7 +186,6 @@ NS.RegisterNamedMob(6124, {
     summary = [=[
         Captain Beld is a Dark Iron dwarf found in the basement of Ironband's Compound in Dun Morogh. He leads the Dark Iron forces there in preparation for an attack on Ironforge. He is presumably serving under General Grimaxe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84159,
@@ -232,7 +228,7 @@ NS.RegisterNamedMob(6124, {
 -- === END: 6124 ===
 
 -- === ENTRY: 41284 ===
--- generated: cdad4ba7e94c
+-- generated: c996c64970ed
 NS.RegisterNamedMob(41284, {
     name = "Battok the Berserker",
     subtitle = "Ice troll · Frostmane tribe",
@@ -251,7 +247,6 @@ NS.RegisterNamedMob(41284, {
 
         Once he reaches 50% health, Battok will transform into a dire troll.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38557,
@@ -311,7 +306,7 @@ NS.RegisterNamedMob(71004, {
 -- === END: 71004 ===
 
 -- === ENTRY: 1130 ===
--- generated: e33c52242143
+-- generated: 13f68fadb5de
 NS.RegisterNamedMob(1130, {
     name = "Bjarn",
     subtitle = "Polar bear",
@@ -329,7 +324,6 @@ NS.RegisterNamedMob(1130, {
 
         Bjarn is the only white bear in the area, since Ice Claw Bears are always gray.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3130,
@@ -354,7 +348,7 @@ NS.RegisterNamedMob(1130, {
 -- === END: 1130 ===
 
 -- === ENTRY: 1125 ===
--- generated: 30f865a53129
+-- generated: 77d173fcb88c
 NS.RegisterNamedMob(1125, {
     name = "Crag Boar",
     subtitle = "Boar",
@@ -367,7 +361,6 @@ NS.RegisterNamedMob(1125, {
         { "Location", "Dun Morogh" },
     },
     summary = [=[Crag Boars are boars found in the Grizzled Den and all around Kharanos in Dun Morogh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -385,7 +378,7 @@ NS.RegisterNamedMob(1125, {
 -- === END: 1125 ===
 
 -- === ENTRY: razlo_crushcog ===
--- generated: 454a8fc06685
+-- generated: 5a6ba230208b
 NS.RegisterNamedMob("razlo_crushcog", {
     name = "Razlo Crushcog",
     subtitle = "Leper gnome · Sicco Thermaplugg",
@@ -406,7 +399,6 @@ NS.RegisterNamedMob("razlo_crushcog", {
 
         Ultimately Crushcog is confronted by Mekkatorque, and the combined forces of Gnomeregan and the Ironforge dwarves are able to defeat him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74438,
@@ -461,7 +453,7 @@ NS.RegisterNamedMob(48935, {
 -- === END: 48935 ===
 
 -- === ENTRY: 1129 ===
--- generated: bb9797a2ac32
+-- generated: 9e3e99271824
 NS.RegisterNamedMob(1129, {
     name = "Black Bear",
     subtitle = "Black bear",
@@ -479,7 +471,6 @@ NS.RegisterNamedMob(1129, {
 
         Prior to , a single Black Bear accompanied by two Young Black Bears lived on one of the difficult-to-access northern slopes of Ironforge Mountain, northwest of the Ironforge Airfield and just above the Wetlands farm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3130,
@@ -495,7 +486,7 @@ NS.RegisterNamedMob(1129, {
 -- === END: 1129 ===
 
 -- === ENTRY: 42226 ===
--- generated: 7626e91f8828
+-- generated: 2f39c1b7a933
 NS.RegisterNamedMob(42226, {
     name = "Crushcog Battle Suit",
     subtitle = "Crowd pummeler",
@@ -510,7 +501,6 @@ NS.RegisterNamedMob(42226, {
     summary = [=[
         Crushcog Battle Suits are crowd pummeler mobs that can be found patrolling Crushcog's Arsenal in Chill Breeze Valley, Dun Morogh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84146,
@@ -533,7 +523,7 @@ NS.RegisterNamedMob(42226, {
 -- === END: 42226 ===
 
 -- === ENTRY: 42773 ===
--- generated: 2192a83b3c6b
+-- generated: 9af4e42da02e
 NS.RegisterNamedMob(42773, {
     name = "Boss Bruggor",
     subtitle = "Trogg · Rockjaw tribe",
@@ -550,7 +540,6 @@ NS.RegisterNamedMob(42773, {
     summary = [=[
         Boss Bruggor is a trogg found inside the Frostmane Hold cave in Dun Morogh. He is the leader of the Rockjaw tribe, which has successfully driven the Frostmane trolls from their settlement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69851,
@@ -604,7 +593,7 @@ NS.RegisterNamedMob(42291, {
 -- === END: 42291 ===
 
 -- === ENTRY: 242616 ===
--- generated: 2071eeafb9ff
+-- generated: 43e0e6aeed7c
 NS.RegisterNamedMob(242616, {
     name = "Brew Thief",
     subtitle = "Hozen",
@@ -618,7 +607,6 @@ NS.RegisterNamedMob(242616, {
         { "Status", "Killable" },
     },
     summary = [=[Brew Thieves are hozen that can be found near the Brewfest areas in Dun Morogh and Durotar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238359,
@@ -636,7 +624,7 @@ NS.RegisterNamedMob(242616, {
 -- === END: 242616 ===
 
 -- === ENTRY: 245510 ===
--- generated: 3ddad0103d14
+-- generated: 9287217a2c0a
 NS.RegisterNamedMob(245510, {
     name = "Barrel Bandit",
     subtitle = "Hozen",
@@ -650,7 +638,6 @@ NS.RegisterNamedMob(245510, {
         { "Status", "Killable" },
     },
     summary = [=[Barrel Bandits are hozen that can be found near the Brewfest areas in Dun Morogh and Durotar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238362,
@@ -673,7 +660,7 @@ NS.RegisterNamedMob(245510, {
 -- === END: 245510 ===
 
 -- === ENTRY: 946 ===
--- generated: 38583f4a45b8
+-- generated: 9791a6833548
 NS.RegisterNamedMob(946, {
     name = "Frostmane Novice",
     subtitle = "Ice troll · Frostmane tribe",
@@ -689,7 +676,6 @@ NS.RegisterNamedMob(946, {
     summary = [=[
         Frostmane Novices are ice trolls found inside the Frostmane Hovel at the southern end of Coldridge Valley in Dun Morogh. They serve Grik'nir the Cold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6949,
@@ -719,7 +705,7 @@ NS.RegisterNamedMob(946, {
 -- === END: 946 ===
 
 -- === ENTRY: 41121 ===
--- generated: b8e0a5c4b703
+-- generated: 5f819971f4fb
 NS.RegisterNamedMob(41121, {
     name = "Frostmane Seer",
     subtitle = "Ice troll · Frostmane tribe",
@@ -735,7 +721,6 @@ NS.RegisterNamedMob(41121, {
         { "Status", "Killable" },
     },
     summary = [=[Frostmane Seers are ice troll mobs that can be found at Shimmer Ridge in Dun Morogh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -779,7 +764,7 @@ NS.RegisterNamedMob(41121, {
 -- === END: 41121 ===
 
 -- === ENTRY: 41924 ===
--- generated: 1f49cc5332e2
+-- generated: de23d91e9e6b
 NS.RegisterNamedMob(41924, {
     name = "Dark Iron Invader",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -803,7 +788,6 @@ NS.RegisterNamedMob(41924, {
 
         Neither version drops any loot or awards any experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63227,
@@ -863,7 +847,7 @@ NS.RegisterNamedMob("fluxfire_feline", {
 -- === END: fluxfire_feline ===
 
 -- === ENTRY: 41902 ===
--- generated: b6882b62457e
+-- generated: 027a20a8c593
 NS.RegisterNamedMob(41902, {
     name = "Dark Iron Pyromancer",
     subtitle = "Dark Iron dwarf",
@@ -881,7 +865,6 @@ NS.RegisterNamedMob(41902, {
 
         They drop no loot and award no experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11969,
@@ -919,7 +902,7 @@ NS.RegisterNamedMob(41902, {
 -- === END: 41902 ===
 
 -- === ENTRY: 41146 ===
--- generated: f2cbb4539eea
+-- generated: e8bb85f99753
 NS.RegisterNamedMob(41146, {
     name = "Frostmane Scavenger",
     subtitle = "Ice troll · Frostmane tribe",
@@ -936,7 +919,6 @@ NS.RegisterNamedMob(41146, {
     summary = [=[
         Frostmane Scavengers are ice troll mobs that can be found at Frostmane Front in Dun Morogh. They are searching the area for gears, which Razzle Sprysprocket needs to repair two steam tanks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75775,
@@ -954,7 +936,7 @@ NS.RegisterNamedMob(41146, {
 -- === END: 41146 ===
 
 -- === ENTRY: 42003 ===
--- generated: b4bfa9935de2
+-- generated: f64d7b77d0d8
 NS.RegisterNamedMob(42003, {
     name = "Dark Iron Golem",
     subtitle = "Dwarven golem",
@@ -969,7 +951,6 @@ NS.RegisterNamedMob(42003, {
     summary = [=[
         Dark Iron Golems are dwarven golems found at the southern end of the Ironforge Airfield in Dun Morogh. They drop no loot and award no experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13339,
@@ -987,7 +968,7 @@ NS.RegisterNamedMob(42003, {
 -- === END: 42003 ===
 
 -- === ENTRY: 41122 ===
--- generated: 66c78af93732
+-- generated: d05eaa015836
 NS.RegisterNamedMob(41122, {
     name = "Frostmane Snowstrider",
     subtitle = "Ice troll · Frostmane tribe",
@@ -1003,7 +984,6 @@ NS.RegisterNamedMob(41122, {
         { "Status", "Killable" },
     },
     summary = [=[Frostmane Snowstriders are ice trolls found at Shimmer Ridge in Dun Morogh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84118,
@@ -1050,7 +1030,7 @@ NS.RegisterNamedMob(41122, {
 -- === END: 41122 ===
 
 -- === ENTRY: 6123 ===
--- generated: 5477bf2f071d
+-- generated: 53fadaf243fa
 NS.RegisterNamedMob(6123, {
     name = "Dark Iron Spy",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -1067,7 +1047,6 @@ NS.RegisterNamedMob(6123, {
     summary = [=[
         Dark Iron Spies are Dark Iron dwarf mobs that can be found at Ironband's Compound in Dun Morogh. They are spies for a sect of the Dark Iron clan that refuses to accept Moira as their queen. These Dark Irons have taken advantage of chaos in Dun Morogh after the Cataclysm, infiltrating the area in preparation for an attack on Ironforge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -1108,7 +1087,7 @@ NS.RegisterNamedMob(6123, {
 -- === END: 6123 ===
 
 -- === ENTRY: 42008 ===
--- generated: 564109e169b8
+-- generated: 14f02c6ec7a3
 NS.RegisterNamedMob(42008, {
     name = "Dark Iron Golem (General Grimaxe)",
     subtitle = "Dwarven golem · Dark Iron clan",
@@ -1127,7 +1106,6 @@ NS.RegisterNamedMob(42008, {
 
         It drops no loot and awards no experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84165,
@@ -1149,7 +1127,7 @@ NS.RegisterNamedMob(42008, {
 -- === END: 42008 ===
 
 -- === ENTRY: 41544 ===
--- generated: 4d734869f54e
+-- generated: ed68d72466f1
 NS.RegisterNamedMob(41544, {
     name = "Frostmane Raider",
     subtitle = "Ice troll · Frostmane tribe",
@@ -1167,7 +1145,6 @@ NS.RegisterNamedMob(41544, {
     summary = [=[
         Frostmane Raiders are ice troll mobs found riding Stolen Rams in the Tundrid Hills in Dun Morogh. They also appear at Amberstill Ranch during It's Raid Night Every Night. The ones at Amberstill do not drop anything.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77780,
@@ -1195,7 +1172,7 @@ NS.RegisterNamedMob(41544, {
 -- === END: 41544 ===
 
 -- === ENTRY: 1137 ===
--- generated: 81332bba6499
+-- generated: 17833da089ca
 NS.RegisterNamedMob(1137, {
     name = "Edan the Howler",
     subtitle = "Wendigo",
@@ -1211,7 +1188,6 @@ NS.RegisterNamedMob(1137, {
     summary = [=[
         Edan the Howler is a rare wendigo found in the large room at the back of the Grizzled Den cave in Dun Morogh. Edan has a respawn timer of 1–2 hours.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3129,
@@ -1236,7 +1212,7 @@ NS.RegisterNamedMob(1137, {
 -- === END: 1137 ===
 
 -- === ENTRY: 41175 ===
--- generated: 145ea84c1e5c
+-- generated: dad04a5776d9
 NS.RegisterNamedMob(41175, {
     name = "Frostmane Scout",
     subtitle = "Ice troll · Frostmane tribe",
@@ -1255,7 +1231,6 @@ NS.RegisterNamedMob(41175, {
 
         During the Legion Invasions, some of them were killed by the demons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38557,
@@ -1278,7 +1253,7 @@ NS.RegisterNamedMob(41175, {
 -- === END: 41175 ===
 
 -- === ENTRY: 41251 ===
--- generated: 2b00ac48f805
+-- generated: 2fc77d8fb808
 NS.RegisterNamedMob(41251, {
     name = "Frostmane Builder",
     subtitle = "Ice troll · Frostmane tribe",
@@ -1295,7 +1270,6 @@ NS.RegisterNamedMob(41251, {
     summary = [=[
         Frostmane Builders are ice troll mobs that can be found at Frostmane Retreat in Dun Morogh. They appear to serve the role of peons, chopping wood and working on buildings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58461,
@@ -1331,7 +1305,7 @@ NS.RegisterNamedMob(41251, {
 -- === END: 41251 ===
 
 -- === ENTRY: 37507 ===
--- generated: 1489cf7438a7
+-- generated: 2295e62f0119
 NS.RegisterNamedMob(37507, {
     name = "Frostmane Blade",
     subtitle = "Ice troll · Frostmane tribe",
@@ -1348,7 +1322,6 @@ NS.RegisterNamedMob(37507, {
     summary = [=[
         Frostmane Blades are ice troll mobs found inside the Frostmane Hovel at the southern end of Coldridge Valley in Dun Morogh. They serve Grik'nir the Cold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70133,
@@ -1383,7 +1356,7 @@ NS.RegisterNamedMob(37507, {
 -- === END: 37507 ===
 
 -- === ENTRY: 154632 ===
--- generated: ed215055cec2
+-- generated: dedc2e2169b1
 NS.RegisterNamedMob(154632, {
     name = "Direbrew Invader",
     subtitle = "Dark iron dwarf",
@@ -1398,7 +1371,6 @@ NS.RegisterNamedMob(154632, {
     summary = [=[
         Direbrew Invaders are Dark Iron dwarves found at the Brewfest Grounds during Brewfest in Dun Morogh and Durotar. They appear during the Dark Iron attack event, serving Coren Direbrew.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303467,
@@ -1462,7 +1434,7 @@ NS.RegisterNamedMob(706, {
 -- === END: 706 ===
 
 -- === ENTRY: 1271 ===
--- generated: d8b5254a2ebf
+-- generated: 98bf3be0809a
 NS.RegisterNamedMob(1271, {
     name = "Old Icebeard",
     subtitle = "Wendigo",
@@ -1478,7 +1450,6 @@ NS.RegisterNamedMob(1271, {
     summary = [=[
         Old Icebeard is an elite wendigo found at the end of an upper side path within the Grizzled Den in Dun Morogh. Previously he was found in a cave Chill Breeze Valley in Dun Morogh. With him was a meat locker he had stolen from Tundra MacGrann. However, Old Icebeard would periodically walk outside, leaving the cave—and the stolen meats—unguarded for a short time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3146,
@@ -1508,7 +1479,7 @@ NS.RegisterNamedMob(1271, {
 -- === END: 1271 ===
 
 -- === ENTRY: 41258 ===
--- generated: e63137d97251
+-- generated: f450b6e5c72e
 NS.RegisterNamedMob(41258, {
     name = "Frostmane Warrior",
     subtitle = "Ice troll · Frostmane tribe",
@@ -1525,7 +1496,6 @@ NS.RegisterNamedMob(41258, {
     summary = [=[
         Frostmane Warriors are ice troll mobs that can be found at Frostmane Retreat in Dun Morogh. They are protecting their leader, Battok the Berserker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77808,
@@ -1543,7 +1513,7 @@ NS.RegisterNamedMob(41258, {
 -- === END: 41258 ===
 
 -- === ENTRY: 808 ===
--- generated: bb1e1771c4bc
+-- generated: 354e5731121e
 NS.RegisterNamedMob(808, {
     name = "Grik'nir the Cold",
     subtitle = "Ice troll · Frostmane tribe",
@@ -1561,7 +1531,6 @@ NS.RegisterNamedMob(808, {
 
         In the past, he stole Grelin Whitebeard's Journal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79895,
@@ -1627,7 +1596,7 @@ NS.RegisterNamedMob(48956, {
 -- === END: 48956 ===
 
 -- === ENTRY: 1196 ===
--- generated: 1b4713ab6668
+-- generated: ed1ce12a504a
 NS.RegisterNamedMob(1196, {
     name = "Ice Claw Bear",
     subtitle = "Gray bear",
@@ -1641,7 +1610,6 @@ NS.RegisterNamedMob(1196, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Claw Bears are bear mobs found in the Tundrid Hills in Dun Morogh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3130,
@@ -1669,7 +1637,7 @@ NS.RegisterNamedMob(1196, {
 -- === END: 1196 ===
 
 -- === ENTRY: 1119 ===
--- generated: 1b72538f210a
+-- generated: 43267820dead
 NS.RegisterNamedMob(1119, {
     name = "Hammerspine",
     subtitle = "Trogg · Rockjaw tribe",
@@ -1688,7 +1656,6 @@ NS.RegisterNamedMob(1119, {
 
         This mob has a respawn timer of about 20–30 minutes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -1716,7 +1683,7 @@ NS.RegisterNamedMob(1119, {
 -- === END: 1119 ===
 
 -- === ENTRY: 8503 ===
--- generated: 6c013c7ea16b
+-- generated: e0e043392a00
 NS.RegisterNamedMob(8503, {
     name = "Gibblewilt",
     subtitle = "Leper gnome",
@@ -1731,7 +1698,6 @@ NS.RegisterNamedMob(8503, {
     summary = [=[
         Gibblewilt is rare leper gnome who can be found at the Toxic Airfield in New Tinkertown in Dun Morogh. He has a respawn timer of 55–75 minutes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20793,
@@ -1766,7 +1732,7 @@ NS.RegisterNamedMob(8503, {
 -- === END: 8503 ===
 
 -- === ENTRY: 42010 ===
--- generated: 1c3ead3c6476
+-- generated: 6c010e002ec2
 NS.RegisterNamedMob(42010, {
     name = "General Grimaxe",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -1787,7 +1753,6 @@ NS.RegisterNamedMob(42010, {
 
         He drops no loot and awards no experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 53824,
@@ -1836,7 +1801,7 @@ NS.RegisterNamedMob(42010, {
 -- === END: 42010 ===
 
 -- === ENTRY: 42185 ===
--- generated: 99550212a443
+-- generated: 85aae4eafd7e
 NS.RegisterNamedMob(42185, {
     name = "Living Contamination",
     subtitle = "Water elemental",
@@ -1852,7 +1817,6 @@ NS.RegisterNamedMob(42185, {
     summary = [=[
         Living Contaminations are elemental mobs that can be found at the Toxic Airfield in New Tinkertown, Dun Morogh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63227,
@@ -1877,7 +1841,7 @@ NS.RegisterNamedMob(42185, {
 -- === END: 42185 ===
 
 -- === ENTRY: 42223 ===
--- generated: fbeeca3ee602
+-- generated: 257a206dd1f4
 NS.RegisterNamedMob(42223, {
     name = "Irradiated Technician",
     subtitle = "Leper gnome",
@@ -1892,7 +1856,6 @@ NS.RegisterNamedMob(42223, {
     summary = [=[
         Irradiated Technicians are leper gnome mobs found at Crushcog's Arsenal in Chill Breeze Valley in Dun Morogh. They work for Razlo Crushcog, repairing mechano-tanks as part of his efforts to stop Gnomeregan from being reclaimed by High Tinker Mekkatorque's forces.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84148,
@@ -1910,7 +1873,7 @@ NS.RegisterNamedMob(42223, {
 -- === END: 42223 ===
 
 -- === ENTRY: 41762 ===
--- generated: 2aae7c1b3bcd
+-- generated: 16ccbbc4306b
 NS.RegisterNamedMob(41762, {
     name = "Helm's Bed Surger",
     subtitle = "Water elemental",
@@ -1924,7 +1887,6 @@ NS.RegisterNamedMob(41762, {
         { "Status", "Killable" },
     },
     summary = [=[Helm's Bed Surgers are water elementals located at Helm's Bed Lake in eastern Dun Morogh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33970,
@@ -1964,7 +1926,7 @@ NS.RegisterNamedMob(39799, {
 -- === END: 39799 ===
 
 -- === ENTRY: 244777 ===
--- generated: 84d880285f26
+-- generated: bf64dfac9ffa
 NS.RegisterNamedMob(244777, {
     name = "Keggor the Fermented",
     subtitle = "Hozen",
@@ -1981,7 +1943,6 @@ NS.RegisterNamedMob(244777, {
     summary = [=[
         Keggor the Fermented is the hozen boss encounter of the Brewfest Banquet public scenario that takes place at the top of each hour at the Brewfest camps outside of Ironforge in Dun Morogh and Orgrimmar in Durotar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1240350,
@@ -2011,7 +1972,7 @@ NS.RegisterNamedMob(244777, {
 -- === END: 244777 ===
 
 -- === ENTRY: 146994 ===
--- generated: 02bb96817b41
+-- generated: 9e893224c010
 NS.RegisterNamedMob(146994, {
     name = "Maw'roc the Thief",
     subtitle = "Trogg · Rockjaw tribe",
@@ -2028,7 +1989,6 @@ NS.RegisterNamedMob(146994, {
     summary = [=[
         Maw'roc the Thief is a trogg located in Gol'Bolar Quarry Mine in Dun Morogh. He is guarding the Ancient Tablet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -2057,7 +2017,7 @@ NS.RegisterNamedMob(146994, {
 -- === END: 146994 ===
 
 -- === ENTRY: 1689 ===
--- generated: 3b3269433548
+-- generated: 0b310fbec0dd
 NS.RegisterNamedMob(1689, {
     name = "Scarred Crag Boar",
     subtitle = "Boar",
@@ -2073,7 +2033,6 @@ NS.RegisterNamedMob(1689, {
     summary = [=[
         Scarred Crag Boars are boars found around Helm's Bed Lake, along the North Gate Pass, and at North Gate Outpost in Dun Morogh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -2114,7 +2073,7 @@ NS.RegisterNamedMob(705, {
 -- === END: 705 ===
 
 -- === ENTRY: 37073 ===
--- generated: fbf95dc99b73
+-- generated: d1f382f57b23
 NS.RegisterNamedMob(37073, {
     name = "Rockjaw Goon",
     subtitle = "Trogg · Rockjaw tribe",
@@ -2131,7 +2090,6 @@ NS.RegisterNamedMob(37073, {
     summary = [=[
         Rockjaw Goons are large trogg mobs found in Coldridge Valley in Dun Morogh. Being the biggest and strongest troggs in the valley, they're the closest thing the Rockjaws have to leaders. They have made the assumption that the dwarves are responsible for the Shattering and, as a result, the destruction of much of their habitat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69851,
@@ -2161,7 +2119,7 @@ NS.RegisterNamedMob(37073, {
 -- === END: 37073 ===
 
 -- === ENTRY: 1117 ===
--- generated: 749910f5fa66
+-- generated: 24bf28089d29
 NS.RegisterNamedMob(1117, {
     name = "Rockjaw Bonesnapper",
     subtitle = "Trogg · Rockjaw tribe",
@@ -2178,7 +2136,6 @@ NS.RegisterNamedMob(1117, {
     summary = [=[
         Rockjaw Bonesnappers are trogg mobs that can be found inside the Gol'Bolar Quarry Mine in eastern Dun Morogh. When the dwarves dug too deep, these troggs swarmed the mine, destroying equipment and trapping a number of dwarven miners inside.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5164,
@@ -2208,7 +2165,7 @@ NS.RegisterNamedMob(1117, {
 -- === END: 1117 ===
 
 -- === ENTRY: 1115 ===
--- generated: 9b2d80c92190
+-- generated: 1bc82eb2eb55
 NS.RegisterNamedMob(1115, {
     name = "Rockjaw Skullthumper",
     subtitle = "Trogg · Rockjaw tribe",
@@ -2227,7 +2184,6 @@ NS.RegisterNamedMob(1115, {
 
         During the Legion Invasions, they were killed by the demons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69851,
@@ -2292,7 +2248,7 @@ NS.RegisterNamedMob(37070, {
 -- === END: 37070 ===
 
 -- === ENTRY: 43325 ===
--- generated: c2da69a3635b
+-- generated: b343463bef7b
 NS.RegisterNamedMob(43325, {
     name = "Rockjaw Fungus-Flinger",
     subtitle = "Trogg · Rockjaw tribe",
@@ -2308,7 +2264,6 @@ NS.RegisterNamedMob(43325, {
     summary = [=[
         Rockjaw Fungus-Flingers are trogg mobs that can be found inside the Frostmane Hold cave in Dun Morogh. They are members of the Rockjaw tribe, led by Boss Bruggor. Glowing poisonous mushrooms grow out of their backs and heads.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80944,
@@ -2357,7 +2312,7 @@ NS.RegisterNamedMob(1718, {
 -- === END: 1718 ===
 
 -- === ENTRY: 42221 ===
--- generated: 8bcdfcadc647
+-- generated: 5814058fcf30
 NS.RegisterNamedMob(42221, {
     name = "Rockjaw Bonepicker",
     subtitle = "Trogg · Rockjaw tribe",
@@ -2373,7 +2328,6 @@ NS.RegisterNamedMob(42221, {
     summary = [=[
         Rockjaw Bonepickers are trogg mobs that can be found in the former Frostmane Hold of Dun Morogh. They are members of the Rockjaw tribe who have stolen Kharmarn Palegrip's powder kegs. Their leader is Boss Bruggor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82625,
@@ -2391,7 +2345,7 @@ NS.RegisterNamedMob(42221, {
 -- === END: 42221 ===
 
 -- === ENTRY: 42222 ===
--- generated: bac505380561
+-- generated: 890f9e60d8c7
 NS.RegisterNamedMob(42222, {
     name = "Rockjaw Marauder",
     subtitle = "Trogg · Rockjaw tribe",
@@ -2407,7 +2361,6 @@ NS.RegisterNamedMob(42222, {
     summary = [=[
         Rockjaw Marauders are trogg mobs that can be found in the former Frostmane Hold of Dun Morogh. They are members of the Rockjaw tribe who have stolen Kharmarn Palegrip's powder kegs. Their leader is Boss Bruggor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69851,
@@ -2451,7 +2404,7 @@ NS.RegisterNamedMob(704, {
 -- === END: 704 ===
 
 -- === ENTRY: 1961 ===
--- generated: 9b1a58b77e14
+-- generated: c041450d6468
 NS.RegisterNamedMob(1961, {
     name = "Mangeclaw",
     subtitle = "Polar bear",
@@ -2469,7 +2422,6 @@ NS.RegisterNamedMob(1961, {
 
         Hildelve can be avenged by killing Mangeclaw and bringing its mangy claw to his friend, Pilot Hammerfoot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -2492,7 +2444,7 @@ NS.RegisterNamedMob(1961, {
 -- === END: 1961 ===
 
 -- === ENTRY: 37105 ===
--- generated: d82061d49c49
+-- generated: 1816b87b4ae1
 NS.RegisterNamedMob(37105, {
     name = "Rockjaw Scavenger",
     subtitle = "Trogg · Rockjaw tribe",
@@ -2509,7 +2461,6 @@ NS.RegisterNamedMob(37105, {
     summary = [=[
         Rockjaw Scavengers are trogg mobs that can be found at the overrun camp between Anvilmar and Whitebeard's Encampment in Dun Morogh. They're searching the area for artifacts that have been brought to the surface by recent earthquakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69897,
@@ -2534,7 +2485,7 @@ NS.RegisterNamedMob(37105, {
 -- === END: 37105 ===
 
 -- === ENTRY: 708 ===
--- generated: f9df717249af
+-- generated: 4b70efcddccd
 NS.RegisterNamedMob(708, {
     name = "Small Crag Boar",
     subtitle = "Boar",
@@ -2547,7 +2498,6 @@ NS.RegisterNamedMob(708, {
         { "Location", "Coldridge Valley, Dun Morogh" },
     },
     summary = [=[Small Crag Boars are boars found all over Coldridge Valley in Dun Morogh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44530,
@@ -2598,7 +2548,7 @@ NS.RegisterNamedMob(107431, {
 -- === END: 107431 ===
 
 -- === ENTRY: 1132 ===
--- generated: 526b71d33b40
+-- generated: 35c93e413cb9
 NS.RegisterNamedMob(1132, {
     name = "Timber",
     subtitle = "Frost wolf",
@@ -2611,7 +2561,6 @@ NS.RegisterNamedMob(1132, {
         { "Location", "Iceflow Lake, Dun Morogh" },
     },
     summary = [=[Timber is a rare frost wolf that can be found near the eastern side of Iceflow Lake in Dun Morogh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3150,
@@ -2634,7 +2583,7 @@ NS.RegisterNamedMob(1132, {
 -- === END: 1132 ===
 
 -- === ENTRY: 42286 ===
--- generated: 921c02c36258
+-- generated: 954436d32e32
 NS.RegisterNamedMob(42286, {
     name = "Young Snow Leopard",
     subtitle = "Snow leopard",
@@ -2649,7 +2598,6 @@ NS.RegisterNamedMob(42286, {
     summary = [=[
         Young Snow Leopards are snow leopard mobs found near New Tinkertown in Dun Morogh. They mainly wander the strip of land between the Toxic Airfield and Iceflow Lake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32720,
@@ -2663,7 +2611,7 @@ NS.RegisterNamedMob(42286, {
 -- === END: 42286 ===
 
 -- === ENTRY: 37112 ===
--- generated: ed648194db33
+-- generated: ef584e272dd9
 NS.RegisterNamedMob(37112, {
     name = "Wayward Fire Elemental",
     subtitle = "Fire elemental",
@@ -2679,7 +2627,6 @@ NS.RegisterNamedMob(37112, {
     summary = [=[
         The Wayward Fire Elemental is a hostile fire elemental found inside the Frostmane Hovel at the southern end of Coldridge Valley in Dun Morogh. Apprentice Soren suspects it snuck into the valley from Searing Gorge after the cataclysm, though he jokes nervously about a crack to the Elemental Plane being opened - a long shot theory seemingly confirmed by the elemental's own yelling. While several Frostmane Soothsayers seem to believe Grik'nir the Cold will be able to talk it into forming an alliance with the Frostmane tribe, the situation in the cave itself is less clear: Two dead trolls lie at its feet, and it hovers around restlessly on the frozen pond encircled by Grik'nir and his servants, weapons at the ready.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -2706,7 +2653,7 @@ NS.RegisterNamedMob(37112, {
 -- === END: 37112 ===
 
 -- === ENTRY: 1388 ===
--- generated: 8b8c8f3177ec
+-- generated: 8c30b4f2c413
 NS.RegisterNamedMob(1388, {
     name = "Vagash",
     subtitle = "Wendigo",
@@ -2723,7 +2670,6 @@ NS.RegisterNamedMob(1388, {
 
         Rudra Amberstill wants you to slay the beast and bring her one of his fangs as proof.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3143,
@@ -2745,7 +2691,7 @@ NS.RegisterNamedMob(1388, {
 -- === END: 1388 ===
 
 -- === ENTRY: snow_leopard_dun_morogh ===
--- generated: 07cb4f88f62f
+-- generated: f44943c585fa
 NS.RegisterNamedMob("snow_leopard_dun_morogh", {
     name = "Snow Leopard (Dun Morogh)",
     subtitle = "Snow leopard",
@@ -2762,7 +2708,6 @@ NS.RegisterNamedMob("snow_leopard_dun_morogh", {
 
         Some of the Snow Leopards at Helm's Bed Lake are accompanied by Snow Leopard Cubs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -2783,7 +2728,7 @@ NS.RegisterNamedMob("snow_leopard_dun_morogh", {
 -- === END: snow_leopard_dun_morogh ===
 
 -- === ENTRY: 1135 ===
--- generated: 69966c5c589e
+-- generated: e95e9d88f607
 NS.RegisterNamedMob(1135, {
     name = "Wendigo",
     subtitle = "Wendigo",
@@ -2797,7 +2742,6 @@ NS.RegisterNamedMob(1135, {
         { "Location", "Grizzled Den, Dun Morogh" },
     },
     summary = [=[Wendigos are wendigo mobs that can be found inside the Grizzled Den in Dun Morogh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3131,
@@ -2819,7 +2763,7 @@ NS.RegisterNamedMob(1135, {
 -- === END: 1135 ===
 
 -- === ENTRY: 42290 ===
--- generated: 2b17775d7aad
+-- generated: 5ffae7ebf525
 NS.RegisterNamedMob(42290, {
     name = "Winter Wolf",
     subtitle = "Frost wolf",
@@ -2836,7 +2780,6 @@ NS.RegisterNamedMob(42290, {
     summary = [=[
         Winter Wolves are frost wolf mobs that can be found on the eastern side of Chill Breeze Valley in Dun Morogh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32919,
@@ -2923,7 +2866,7 @@ NS.RegisterNamedMob(61689, {
 -- === END: 61689 ===
 
 -- === ENTRY: 41478 ===
--- generated: fc0726c2b649
+-- generated: 7f345023e8c1
 NS.RegisterNamedMob(41478, {
     name = "Snow Tracker Wolf",
     subtitle = "Wolf",
@@ -2937,7 +2880,6 @@ NS.RegisterNamedMob(41478, {
         { "Location", "Dun Morogh" },
     },
     summary = [=[Snow Tracker Wolves are wolves found in the Grizzled Den and all around Kharanos in Dun Morogh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32918,
@@ -2951,7 +2893,7 @@ NS.RegisterNamedMob(41478, {
 -- === END: 41478 ===
 
 -- === ENTRY: 42184 ===
--- generated: d4ff71d58377
+-- generated: 5795c686f152
 NS.RegisterNamedMob(42184, {
     name = "Toxic Sludge",
     subtitle = "Ooze",
@@ -2966,7 +2908,6 @@ NS.RegisterNamedMob(42184, {
     summary = [=[
         Toxic Sludges are ooze mobs that can be found wandering around the Toxic Airfield in New Tinkertown, Dun Morogh. According to Tock Sprysprocket, they are a result of gnomes being subjected to radiation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84150,
@@ -2984,7 +2925,7 @@ NS.RegisterNamedMob(42184, {
 -- === END: 42184 ===
 
 -- === ENTRY: 1134 ===
--- generated: 6d8ba2aea129
+-- generated: 288af19116a7
 NS.RegisterNamedMob(1134, {
     name = "Young Wendigo",
     subtitle = "Wendigo",
@@ -3000,7 +2941,6 @@ NS.RegisterNamedMob(1134, {
     summary = [=[
         Young Wendigos are wendigo mobs that can be found at the Grizzled Den in Dun Morogh. They primarily wander outside the cave, as the inside is occupied by adult wendigo. They sometimes stop to eat from the boar corpses on the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3131,

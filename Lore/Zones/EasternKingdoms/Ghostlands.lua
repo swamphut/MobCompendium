@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 16317 ===
--- generated: 78c380050759
+-- generated: 34701c757b93
 NS.RegisterNamedMob(16317, {
     name = "Deatholme Necromancer",
     subtitle = "Human · Deatholme cult",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(16317, {
     summary = [=[
         Deatholme Necromancers are humans located at the Scourge citadel of Deatholme in southern Ghostlands. They are always accompanied by at least one summoned Dreadbone Skeleton.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -45,7 +44,7 @@ NS.RegisterNamedMob(16317, {
 -- === END: 16317 ===
 
 -- === ENTRY: 16292 ===
--- generated: 04341de0576c
+-- generated: dd898e1fdb72
 NS.RegisterNamedMob(16292, {
     name = "Aquantion",
     subtitle = "Water elemental",
@@ -60,7 +59,6 @@ NS.RegisterNamedMob(16292, {
     summary = [=[
         Aquantion is a water elemental who was summoned and enslaved as a symbol of the dominion over water by the citizens of Suncrown Village. However, he somehow had a murloc aid him, and sabotaged the ritual which enabled him to break free, and consequently attack the villagers. Geranis Whitemorn, a citizen of Suncrown Village who died in Aquantion's attack, returned to life as a ghost, rather than a wraith. He has members of the Horde who are willing to listen to him to complete the ritual and destroy Aquantion. He has a high frost resistance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -78,7 +76,7 @@ NS.RegisterNamedMob(16292, {
 -- === END: 16292 ===
 
 -- === ENTRY: 16335 ===
--- generated: 50ff738056ff
+-- generated: bc0f2a33e60f
 NS.RegisterNamedMob(16335, {
     name = "Blackpaw Scavenger",
     subtitle = "Gnoll · Blackpaw clan",
@@ -95,7 +93,6 @@ NS.RegisterNamedMob(16335, {
     summary = [=[
         Blackpaw Scavengers are members of the Blackpaw clan of Gnoll which are currently inhabiting the Underlight Mines in the Ghostlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -116,7 +113,7 @@ NS.RegisterNamedMob(16335, {
 -- === END: 16335 ===
 
 -- === ENTRY: 16303 ===
--- generated: bf2e72375052
+-- generated: d74e979f3105
 NS.RegisterNamedMob(16303, {
     name = "Dreadbone Skeleton",
     subtitle = "Skeletal warrior · Scourge",
@@ -134,7 +131,6 @@ NS.RegisterNamedMob(16303, {
     summary = [=[
         Dreadbone Skeletons are skeletal warriors who roam the northern Dead Scar in the Ghostlands. They can also be found as summoned creatures to the Deatholme Necromancers within Deatholme.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -152,7 +148,7 @@ NS.RegisterNamedMob(16303, {
 -- === END: 16303 ===
 
 -- === ENTRY: 16314 ===
--- generated: a1527a87977f
+-- generated: 2a61e08bf871
 NS.RegisterNamedMob(16314, {
     name = "Fallen Ranger",
     subtitle = "Banshee",
@@ -173,7 +169,6 @@ NS.RegisterNamedMob(16314, {
 
         After Sylvanas killed Varok Saurfang and retreated to the spire, the banshees were seen kneeling to her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28993,
@@ -195,7 +190,7 @@ NS.RegisterNamedMob(16314, {
 -- === END: 16314 ===
 
 -- === ENTRY: 16320 ===
--- generated: c39e40472743
+-- generated: a1f9750f6a6b
 NS.RegisterNamedMob(16320, {
     name = "Eye of Dar'Khan",
     subtitle = "Shade · Scourge",
@@ -212,7 +207,6 @@ NS.RegisterNamedMob(16320, {
     summary = [=[
         Eyes of Dar'Khan are Dar'Khan Drathir's shade guardians of the fortress of Deatholme in the Ghostlands. They guard the majority of buildings within the walls of Deatholme, including the ziggurats and the Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8140,
@@ -269,7 +263,7 @@ NS.RegisterNamedMob(16334, {
 -- === END: 16334 ===
 
 -- === ENTRY: 16318 ===
--- generated: 9db2afc2f47a
+-- generated: a12687533cec
 NS.RegisterNamedMob(16318, {
     name = "Deatholme Darkmage",
     subtitle = "Human · Deatholme cult",
@@ -286,7 +280,6 @@ NS.RegisterNamedMob(16318, {
     summary = [=[
         Deatholme Darkmages are members of Dar'Khan Drathir's army who have been set with the task of guarding both the Howling Ziggurat and the Bleeding Ziggurat in the Ghostlands. They use a number of shadow-based spells to fill their arsenal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18267,
@@ -331,7 +324,7 @@ NS.RegisterNamedMob(176793, {
 -- === END: 176793 ===
 
 -- === ENTRY: 16247 ===
--- generated: 6d3e358288b9
+-- generated: c02bb3f4624b
 NS.RegisterNamedMob(16247, {
     name = "Borgoth the Bloodletter",
     subtitle = "Abomination · Scourge",
@@ -348,7 +341,6 @@ NS.RegisterNamedMob(16247, {
     summary = [=[
         Borgoth the Bloodletter is one of the four lieutenants of Dar'Khan Drathir, the master of Deatholme. Borgoth is an abomination, and can be found in one of the two slaughterhouses; one in eastern Deatholme on a hill overlooking the main gate, and one in southern Deatholme near the Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3148,
@@ -371,7 +363,7 @@ NS.RegisterNamedMob(16247, {
 -- === END: 16247 ===
 
 -- === ENTRY: 16307 ===
--- generated: 280b1f0a758f
+-- generated: cd6adeea9813
 NS.RegisterNamedMob(16307, {
     name = "Deathcage Scryer",
     subtitle = "Skeletal mage · Scourge",
@@ -389,7 +381,6 @@ NS.RegisterNamedMob(16307, {
     summary = [=[
         Deathcage Scryers are skeletal mages located in the northern part of the Dead Scar in the Ghostlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20793,
@@ -438,7 +429,7 @@ NS.RegisterNamedMob(176794, {
 -- === END: 176794 ===
 
 -- === ENTRY: 16308 ===
--- generated: a42f9fdb0e8d
+-- generated: a5995047c19e
 NS.RegisterNamedMob(16308, {
     name = "Deathcage Sorcerer",
     subtitle = "Skeletal mage · Scourge",
@@ -455,7 +446,6 @@ NS.RegisterNamedMob(16308, {
     summary = [=[
         Deathcage Sorcerers are level 16-18 skeletal mage casters who roam the southern section of the Dead Scar in the Ghostlands. They use a variety of frost spells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12748,
@@ -478,7 +468,7 @@ NS.RegisterNamedMob(16308, {
 -- === END: 16308 ===
 
 -- === ENTRY: 16339 ===
--- generated: 5401b2c9c960
+-- generated: f1c19be41970
 NS.RegisterNamedMob(16339, {
     name = "Arcane Reaver",
     subtitle = "Arcane guardian",
@@ -492,7 +482,6 @@ NS.RegisterNamedMob(16339, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Reavers are arcane guardians roaming around and throughout Dawnstar Spire in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31390,
@@ -514,7 +503,7 @@ NS.RegisterNamedMob(16339, {
 -- === END: 16339 ===
 
 -- === ENTRY: 16357 ===
--- generated: 344f1178ee8f
+-- generated: eb7b0d671620
 NS.RegisterNamedMob(16357, {
     name = "Anok'suten",
     subtitle = "Crypt fiend · Scourge, Nerubis",
@@ -531,7 +520,6 @@ NS.RegisterNamedMob(16357, {
     summary = [=[
         Anok'suten is an elite crypt fiend found patrolling the main road of Suncrown Village. She is larger than the Nerubis Guards and purple in color. When she is low on health, she will call for help which aggros all nearby Nerubis Guards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -566,7 +554,7 @@ NS.RegisterNamedMob(16357, {
 -- === END: 16357 ===
 
 -- === ENTRY: 16337 ===
--- generated: aad6dda9e5e5
+-- generated: e6001a63f1f4
 NS.RegisterNamedMob(16337, {
     name = "Blackpaw Shaman",
     subtitle = "Gnoll · Blackpaw clan",
@@ -583,7 +571,6 @@ NS.RegisterNamedMob(16337, {
     summary = [=[
         Blackpaw Shaman are members of the Blackpaw clan of Gnoll which are currently inhabiting the Underlight Mines in the Ghostlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28902,
@@ -609,7 +596,7 @@ NS.RegisterNamedMob(16337, {
 -- === END: 16337 ===
 
 -- === ENTRY: 16305 ===
--- generated: 7e9d09c0d645
+-- generated: eaa20e6c302e
 NS.RegisterNamedMob(16305, {
     name = "Dreadbone Sentinel",
     subtitle = "Skeletal warrior · Scourge",
@@ -626,7 +613,6 @@ NS.RegisterNamedMob(16305, {
     summary = [=[
         Dreadbone Sentinels are the strongest melee skeletons who patrol in the southern section of the Ghostlands' Dead Scar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -653,7 +639,7 @@ NS.RegisterNamedMob(16305, {
 -- === END: 16305 ===
 
 -- === ENTRY: 16315 ===
--- generated: fb9e186741e2
+-- generated: c1270919d4a5
 NS.RegisterNamedMob(16315, {
     name = "Deatholme Acolyte",
     subtitle = "Human · Deatholme cult",
@@ -669,7 +655,6 @@ NS.RegisterNamedMob(16315, {
         { "Status", "Killable" },
     },
     summary = [=[Deatholme Acolytes can be found in Windrunner Spire in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20798,
@@ -696,7 +681,7 @@ NS.RegisterNamedMob(16315, {
 -- === END: 16315 ===
 
 -- === ENTRY: 16304 ===
--- generated: 176074e2c4f8
+-- generated: 6d36c496ab8e
 NS.RegisterNamedMob(16304, {
     name = "Arcane Devourer",
     subtitle = "Arcane elemental",
@@ -712,7 +697,6 @@ NS.RegisterNamedMob(16304, {
     summary = [=[
         Arcane Devourers are arcane elementals located near the Sanctum of the Moon in the Ghostlands. They are described as bizarre creatures and fabrications of uncontrolled energies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16304,
@@ -730,7 +714,7 @@ NS.RegisterNamedMob(16304, {
 -- === END: 16304 ===
 
 -- === ENTRY: 16246 ===
--- generated: 3a80fc3599d1
+-- generated: cdaf0a0cb0a1
 NS.RegisterNamedMob(16246, {
     name = "Knucklerot",
     subtitle = "Abomination · Scourge",
@@ -749,7 +733,6 @@ NS.RegisterNamedMob(16246, {
 
         Knucklerot and Luzran were created by Dar'Khan Drathir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3396,
@@ -772,7 +755,7 @@ NS.RegisterNamedMob(16246, {
 -- === END: 16246 ===
 
 -- === ENTRY: 16249 ===
--- generated: c5bf97c4be52
+-- generated: 1d094c5b05b2
 NS.RegisterNamedMob(16249, {
     name = "Masophet the Black",
     subtitle = "Skeletal mage · Scourge",
@@ -789,7 +772,6 @@ NS.RegisterNamedMob(16249, {
     summary = [=[
         Masophet the Black is a skeletal mage and one of the four lieutenants of Dar'Khan Drathir, the master of Deatholme. He resides in one of two ziggurats - one near the slaughterhouse in eastern Deatholme, and the other near the slaughterhouse in southern Deatholme (usually near Borgoth the Bloodletter, in other words).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20792,
@@ -812,7 +794,7 @@ NS.RegisterNamedMob(16249, {
 -- === END: 16249 ===
 
 -- === ENTRY: 16250 ===
--- generated: 239c1662778e
+-- generated: 4a3b49576d84
 NS.RegisterNamedMob(16250, {
     name = "Mirdoran the Fallen",
     subtitle = "Skeleton · Scourge",
@@ -829,7 +811,6 @@ NS.RegisterNamedMob(16250, {
     summary = [=[
         Mirdoran the Fallen is a skeleton and one of the four undead lieutenants of Dar'Khan Drathir, the master of Deatholme. He resides in a gazebo just to the left of the main gate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -856,7 +837,7 @@ NS.RegisterNamedMob(16250, {
 -- === END: 16250 ===
 
 -- === ENTRY: 16358 ===
--- generated: 185ee0182e48
+-- generated: c02ea4c5e70f
 NS.RegisterNamedMob(16358, {
     name = "Kel'gash the Wicked",
     subtitle = "Forest troll · Shadowpine tribe",
@@ -871,7 +852,6 @@ NS.RegisterNamedMob(16358, {
         { "Status", "Killable" },
     },
     summary = [=[Kel'gash the Wicked can be found in Ghostlands. He is the chieftain of the Shadowpine trolls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28900,
@@ -908,7 +888,7 @@ NS.RegisterNamedMob(16358, {
 -- === END: 16358 ===
 
 -- === ENTRY: 16319 ===
--- generated: 8488e4dcc374
+-- generated: f486529ef44c
 NS.RegisterNamedMob(16319, {
     name = "Nerubis Centurion",
     subtitle = "Crypt fiend · Nerubis",
@@ -923,7 +903,6 @@ NS.RegisterNamedMob(16319, {
         { "Status", "Killable" },
     },
     summary = [=[Nerubis Centurions are crypt fiends found in Deatholme in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -941,7 +920,7 @@ NS.RegisterNamedMob(16319, {
 -- === END: 16319 ===
 
 -- === ENTRY: 176795 ===
--- generated: 3a21efb62e01
+-- generated: f5e97737406d
 NS.RegisterNamedMob(176795, {
     name = "Fetid Ghoul (Ghostlands)",
     subtitle = "Ghoul · Scourge",
@@ -959,7 +938,6 @@ NS.RegisterNamedMob(176795, {
     summary = [=[
         Fetid Ghouls are ghouls located in Tranquillien and the Dead Scar in the Ghostlands during the Tranquillien Besieged questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -1006,7 +984,7 @@ NS.RegisterNamedMob(16348, {
 -- === END: 16348 ===
 
 -- === ENTRY: 16342 ===
--- generated: d69907d820cc
+-- generated: d15f1b6d6076
 NS.RegisterNamedMob(16342, {
     name = "Mummified Headhunter",
     subtitle = "Forest troll",
@@ -1020,7 +998,6 @@ NS.RegisterNamedMob(16342, {
         { "Status", "Killable" },
     },
     summary = [=[Mummified Headhunters are forest troll mummies found in Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29047,
@@ -1038,7 +1015,7 @@ NS.RegisterNamedMob(16342, {
 -- === END: 16342 ===
 
 -- === ENTRY: 16322 ===
--- generated: 282192a69de9
+-- generated: 6a4b5d5c761b
 NS.RegisterNamedMob(16322, {
     name = "Gangled Flesheater",
     subtitle = "Ghoul · Scourge",
@@ -1055,7 +1032,6 @@ NS.RegisterNamedMob(16322, {
     summary = [=[
         Gangled Flesheaters are ghouls who guard the lost caravan of Rathis Tomber for the quest Tomber's Supplies in the Ghostlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8016,
@@ -1069,7 +1045,7 @@ NS.RegisterNamedMob(16322, {
 -- === END: 16322 ===
 
 -- === ENTRY: 16349 ===
--- generated: c2c4d05255c5
+-- generated: 138f5a6f351d
 NS.RegisterNamedMob(16349, {
     name = "Ghostclaw Ravager",
     subtitle = "Lynx",
@@ -1085,7 +1061,6 @@ NS.RegisterNamedMob(16349, {
     summary = [=[
         Ghostclaw Ravagers are lynxes found in the Ghostlands. When tamed by a hunter, they possess the skills Bite 3 and Claw 3.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6595,
@@ -1103,7 +1078,7 @@ NS.RegisterNamedMob(16349, {
 -- === END: 16349 ===
 
 -- === ENTRY: 16309 ===
--- generated: 71de5a798594
+-- generated: e132bb111053
 NS.RegisterNamedMob(16309, {
     name = "Gangled Cannibal",
     subtitle = "Ghoul · Scourge",
@@ -1118,7 +1093,6 @@ NS.RegisterNamedMob(16309, {
         { "Status", "Killable" },
     },
     summary = [=[Gangled Cannibals are ghouls found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1136,7 +1110,7 @@ NS.RegisterNamedMob(16309, {
 -- === END: 16309 ===
 
 -- === ENTRY: 16355 ===
--- generated: 6b18398e4630
+-- generated: 07e2b5ed3140
 NS.RegisterNamedMob(16355, {
     name = "Lesser Scourgebat",
     subtitle = "Bat",
@@ -1150,7 +1124,6 @@ NS.RegisterNamedMob(16355, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Scourgebats are bats found in the Ghostlands. It can be tamed by a hunter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3234,
@@ -1172,7 +1145,7 @@ NS.RegisterNamedMob(16355, {
 -- === END: 16355 ===
 
 -- === ENTRY: 16245 ===
--- generated: 547caf5d907b
+-- generated: 5fe9625983a2
 NS.RegisterNamedMob(16245, {
     name = "Luzran",
     subtitle = "Abomination · Scourge",
@@ -1191,7 +1164,6 @@ NS.RegisterNamedMob(16245, {
 
         Luzran and Knucklerot were created by Dar'Khan Drathir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1221,7 +1193,7 @@ NS.RegisterNamedMob(16245, {
 -- === END: 16245 ===
 
 -- === ENTRY: 16248 ===
--- generated: 002763b52c49
+-- generated: e93cd3d7599e
 NS.RegisterNamedMob(16248, {
     name = "Jurion the Deceiver",
     subtitle = "Shade · Scourge",
@@ -1238,7 +1210,6 @@ NS.RegisterNamedMob(16248, {
     summary = [=[
         Jurion the Deceiver is one of the four lieutenants of Dar'Khan Drathir, the master of Deatholme. Jurion is a shade and resides in the crypt located just to the right (when entering) of the main gate of Deatholme.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11639,
@@ -1256,7 +1227,7 @@ NS.RegisterNamedMob(16248, {
 -- === END: 16248 ===
 
 -- === ENTRY: 16352 ===
--- generated: db0bbdf874f0
+-- generated: 48488a1e506f
 NS.RegisterNamedMob(16352, {
     name = "Greater Spindleweb",
     subtitle = "Spider",
@@ -1270,7 +1241,6 @@ NS.RegisterNamedMob(16352, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Spindlewebs are spiders found in the southern areas of the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -1291,7 +1261,7 @@ NS.RegisterNamedMob(16352, {
 -- === END: 16352 ===
 
 -- === ENTRY: 145121 ===
--- generated: 6ad604d23c9e
+-- generated: 5c40a8e4a698
 NS.RegisterNamedMob(145121, {
     name = "Necrotic Echo",
     subtitle = "Human · Cult of the Damned",
@@ -1305,7 +1275,6 @@ NS.RegisterNamedMob(145121, {
         { "Location", "Ghostlands" },
     },
     summary = [=[Necrotic Echoes are human cultists located at the Dead Scar of Ghostlands during The First to Fall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257231,
@@ -1352,7 +1321,7 @@ NS.RegisterNamedMob(16353, {
 -- === END: 16353 ===
 
 -- === ENTRY: 16313 ===
--- generated: 36bf04414e9e
+-- generated: 262418026977
 NS.RegisterNamedMob(16313, {
     name = "Nerubis Guard",
     subtitle = "Crypt fiend · Nerubis",
@@ -1369,7 +1338,6 @@ NS.RegisterNamedMob(16313, {
     summary = [=[
         Nerubis Guards are crypt fiends found at Suncrown Village in the Ghostlands. Arcanist Vandril tasked blood elf adventurers to kill them, in order to contain the Scourge threat in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1397,7 +1365,7 @@ NS.RegisterNamedMob(16313, {
 -- === END: 16313 ===
 
 -- === ENTRY: 16310 ===
--- generated: 1e81af0edfe7
+-- generated: 642d6d3ec019
 NS.RegisterNamedMob(16310, {
     name = "Mana Shifter",
     subtitle = "Mana wyrm",
@@ -1411,7 +1379,6 @@ NS.RegisterNamedMob(16310, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Shifters are mana wyrms found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29058,
@@ -1429,7 +1396,7 @@ NS.RegisterNamedMob(16310, {
 -- === END: 16310 ===
 
 -- === ENTRY: 16346 ===
--- generated: f97f541ff492
+-- generated: c1af82d13fd0
 NS.RegisterNamedMob(16346, {
     name = "Shadowpine Hexxer",
     subtitle = "Forest troll · Shadowpine tribe",
@@ -1444,7 +1411,6 @@ NS.RegisterNamedMob(16346, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowpine Hexxers are forest trolls found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17201,
@@ -1470,7 +1436,7 @@ NS.RegisterNamedMob(16346, {
 -- === END: 16346 ===
 
 -- === ENTRY: 16302 ===
--- generated: 7e1925439d28
+-- generated: 9be06000ba0f
 NS.RegisterNamedMob(16302, {
     name = "Risen Stalker",
     subtitle = "Zombie · Scourge",
@@ -1485,7 +1451,6 @@ NS.RegisterNamedMob(16302, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Stalkers are zombies found at the southern part of the Dead Scar in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8282,
@@ -1503,7 +1468,7 @@ NS.RegisterNamedMob(16302, {
 -- === END: 16302 ===
 
 -- === ENTRY: 16345 ===
--- generated: 16cb66ef29df
+-- generated: 4862b8e93fad
 NS.RegisterNamedMob(16345, {
     name = "Shadowpine Catlord",
     subtitle = "Forest troll · Shadowpine tribe",
@@ -1520,7 +1485,6 @@ NS.RegisterNamedMob(16345, {
     summary = [=[
         Shadowpine Catlords are forest trolls found in Zeb'Nowa in the Ghostlands. Several Catlord Corpses can be found at Budd Nedreck's camp in Hatchet Hills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28902,
@@ -1568,7 +1532,7 @@ NS.RegisterNamedMob(33711, {
 -- === END: 33711 ===
 
 -- === ENTRY: 16327 ===
--- generated: 827196fb40bf
+-- generated: 43aef84b63a4
 NS.RegisterNamedMob(16327, {
     name = "Ravening Apparition",
     subtitle = "Wraith · Scourge",
@@ -1583,7 +1547,6 @@ NS.RegisterNamedMob(16327, {
         { "Status", "Killable" },
     },
     summary = [=[Ravening Apparition are wraiths found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7140,
@@ -1601,7 +1564,7 @@ NS.RegisterNamedMob(16327, {
 -- === END: 16327 ===
 
 -- === ENTRY: 16343 ===
--- generated: 0196187ec54d
+-- generated: b348bca13f52
 NS.RegisterNamedMob(16343, {
     name = "Shadowpine Oracle",
     subtitle = "Forest troll · Shadowpine tribe",
@@ -1616,7 +1579,6 @@ NS.RegisterNamedMob(16343, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowpine Oracles are forest trolls found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7154,
@@ -1654,7 +1616,7 @@ NS.RegisterNamedMob(33713, {
 -- === END: 33713 ===
 
 -- === ENTRY: 16344 ===
--- generated: 5510e41a32dd
+-- generated: 3260c4e8a3c2
 NS.RegisterNamedMob(16344, {
     name = "Shadowpine Headhunter",
     subtitle = "Forest troll · Shadowpine tribe",
@@ -1669,7 +1631,6 @@ NS.RegisterNamedMob(16344, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowpine Headhunters are forest trolls found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10277,
@@ -1690,7 +1651,7 @@ NS.RegisterNamedMob(16344, {
 -- === END: 16344 ===
 
 -- === ENTRY: 176792 ===
--- generated: d019deceb106
+-- generated: cf5ed019f7b9
 NS.RegisterNamedMob(176792, {
     name = "Rotting Shambler",
     subtitle = "Zombie · Scourge",
@@ -1708,7 +1669,6 @@ NS.RegisterNamedMob(176792, {
     summary = [=[
         Rotting Shamblers are zombies located in Tranquillien and the Dead Scar in the Ghostlands during the Tranquillien Besieged questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319266,
@@ -1734,7 +1694,7 @@ NS.RegisterNamedMob(176792, {
 -- === END: 176792 ===
 
 -- === ENTRY: 16323 ===
--- generated: b4d6edcaa498
+-- generated: 350800b5aac8
 NS.RegisterNamedMob(16323, {
     name = "Phantasmal Seeker",
     subtitle = "Shade",
@@ -1747,7 +1707,6 @@ NS.RegisterNamedMob(16323, {
         { "Location", "Windrunner Village, Ghostlands" },
     },
     summary = [=[Phantasmal Seekers are shades located in Windrunner Village in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30900,
@@ -1765,7 +1724,7 @@ NS.RegisterNamedMob(16323, {
 -- === END: 16323 ===
 
 -- === ENTRY: 16325 ===
--- generated: 05192ba65c6f
+-- generated: eea524ed3549
 NS.RegisterNamedMob(16325, {
     name = "Quel'dorei Ghost",
     subtitle = "High elf · Scourge",
@@ -1780,7 +1739,6 @@ NS.RegisterNamedMob(16325, {
         { "Status", "Killable" },
     },
     summary = [=[Quel'dorei Ghosts are high elf ghosts found at Goldenmist Village in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31379,
@@ -1848,7 +1806,7 @@ NS.RegisterNamedMob(16238, {
 -- === END: 16238 ===
 
 -- === ENTRY: 16326 ===
--- generated: ec64b79df4fb
+-- generated: 266bb2cd34a8
 NS.RegisterNamedMob(16326, {
     name = "Quel'dorei Wraith",
     subtitle = "High elf · Scourge",
@@ -1863,7 +1821,6 @@ NS.RegisterNamedMob(16326, {
         { "Status", "Killable" },
     },
     summary = [=[Quel'dorei Wraiths are high elf ghosts found at Goldenmist Village in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31379,
@@ -1921,7 +1878,7 @@ NS.RegisterNamedMob(16301, {
 -- === END: 16301 ===
 
 -- === ENTRY: 16311 ===
--- generated: 6c0dff31e854
+-- generated: 6a9be8606bab
 NS.RegisterNamedMob(16311, {
     name = "Phantasmal Watcher",
     subtitle = "Shade · Scourge",
@@ -1936,7 +1893,6 @@ NS.RegisterNamedMob(16311, {
         { "Status", "Killable" },
     },
     summary = [=[Phantasmal Watchers are shades located at the Dead Scar in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -1950,7 +1906,7 @@ NS.RegisterNamedMob(16311, {
 -- === END: 16311 ===
 
 -- === ENTRY: 22062 ===
--- generated: 29d6f3858963
+-- generated: 0e729bbeff27
 NS.RegisterNamedMob(22062, {
     name = "Dr. Whitherlimb",
     subtitle = "Undead · Scourge",
@@ -1967,7 +1923,6 @@ NS.RegisterNamedMob(22062, {
     summary = [=[
         Dr. Whitherlimb is a rare mob Scourge mad scientist found in the Ghostlands. He spawns in one of four locations: the Howling or Bleeding Ziggurats along the Dead Scar, as well as the two ziggurats inside Deatholme.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38871,
@@ -2009,7 +1964,7 @@ NS.RegisterNamedMob(22062, {
 -- === END: 22062 ===
 
 -- === ENTRY: 16354 ===
--- generated: d2201953a315
+-- generated: ed6bf69f7378
 NS.RegisterNamedMob(16354, {
     name = "Vampiric Mistbat",
     subtitle = "Bat",
@@ -2023,7 +1978,6 @@ NS.RegisterNamedMob(16354, {
         { "Status", "Killable" },
     },
     summary = [=[Vampiric Mistbats are vampire bats found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29363,
@@ -2045,7 +1999,7 @@ NS.RegisterNamedMob(16354, {
 -- === END: 16354 ===
 
 -- === ENTRY: 16321 ===
--- generated: e14710fe781b
+-- generated: 82d044179f7c
 NS.RegisterNamedMob(16321, {
     name = "Wailer",
     subtitle = "Banshee · Scourge",
@@ -2060,7 +2014,6 @@ NS.RegisterNamedMob(16321, {
         { "Status", "Killable" },
     },
     summary = [=[Wailer are Dar'Khan Drathir's banshee forces in Deatholme in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7713,
@@ -2101,7 +2054,7 @@ NS.RegisterNamedMob("spirit_crab", {
 -- === END: spirit_crab ===
 
 -- === ENTRY: 189143 ===
--- generated: fea9fe517252
+-- generated: 6d6c568d93af
 NS.RegisterNamedMob(189143, {
     name = "Shard of Entropy",
     subtitle = "Crystal",
@@ -2117,7 +2070,6 @@ NS.RegisterNamedMob(189143, {
     summary = [=[
         Shards of Entropy are crystals summoned by Vorath in Deatholme in the Ghostlands during Justice Long Overdue.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371834,
@@ -2133,7 +2085,7 @@ NS.RegisterNamedMob(189143, {
 -- === END: 189143 ===
 
 -- === ENTRY: 16351 ===
--- generated: 491823d2b9f2
+-- generated: 01d3d7c695e9
 NS.RegisterNamedMob(16351, {
     name = "Spindleweb Lurker",
     subtitle = "Spider",
@@ -2147,7 +2099,6 @@ NS.RegisterNamedMob(16351, {
         { "Status", "Killable" },
     },
     summary = [=[Spindleweb Lurkers are spiders found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -2165,7 +2116,7 @@ NS.RegisterNamedMob(16351, {
 -- === END: 16351 ===
 
 -- === ENTRY: 16328 ===
--- generated: ebdc157ed1e7
+-- generated: 6b34334eb8ad
 NS.RegisterNamedMob(16328, {
     name = "Vengeful Apparition",
     subtitle = "Wraith",
@@ -2179,7 +2130,6 @@ NS.RegisterNamedMob(16328, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Apparition are wraiths found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2197,7 +2147,7 @@ NS.RegisterNamedMob(16328, {
 -- === END: 16328 ===
 
 -- === ENTRY: 16350 ===
--- generated: 89cce3adb0fb
+-- generated: 8a8fe93abaa4
 NS.RegisterNamedMob(16350, {
     name = "Spindleweb Spider",
     subtitle = "Spider",
@@ -2211,7 +2161,6 @@ NS.RegisterNamedMob(16350, {
         { "Status", "Killable" },
     },
     summary = [=[Spindleweb Spiders are spiders found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -2249,7 +2198,7 @@ NS.RegisterNamedMob(16347, {
 -- === END: 16347 ===
 
 -- === ENTRY: 189212 ===
--- generated: f36bfba56b7b
+-- generated: f97bf01144fa
 NS.RegisterNamedMob(189212, {
     name = "Void Raven",
     subtitle = "Raven",
@@ -2265,7 +2214,6 @@ NS.RegisterNamedMob(189212, {
     summary = [=[
         Void Ravens are ravens summoned by Vorath in Deatholme in the Ghostlands during Justice Long Overdue.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371923,
@@ -2281,7 +2229,7 @@ NS.RegisterNamedMob(189212, {
 -- === END: 189212 ===
 
 -- === ENTRY: 16341 ===
--- generated: 3ae13789b0d7
+-- generated: 69cb6cb00904
 NS.RegisterNamedMob(16341, {
     name = "Shadowpine Witch",
     subtitle = "Forest troll · Shadowpine tribe",
@@ -2296,7 +2244,6 @@ NS.RegisterNamedMob(16341, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowpine Witches are forest trolls found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12550,
@@ -2344,7 +2291,7 @@ NS.RegisterNamedMob(148014, {
 -- === END: 148014 ===
 
 -- === ENTRY: 16316 ===
--- generated: 2123447b284e
+-- generated: 23707c7623a3
 NS.RegisterNamedMob(16316, {
     name = "Stonewing Tracker",
     subtitle = "Gargoyle · Scourge",
@@ -2359,7 +2306,6 @@ NS.RegisterNamedMob(16316, {
         { "Status", "Killable" },
     },
     summary = [=[Stonewing Trackers are gargoyles found around the ziggurats in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5810,
@@ -2373,7 +2319,7 @@ NS.RegisterNamedMob(16316, {
 -- === END: 16316 ===
 
 -- === ENTRY: 16324 ===
--- generated: 2c2be72b6457
+-- generated: f724dbf09771
 NS.RegisterNamedMob(16324, {
     name = "Stonewing Slayer",
     subtitle = "Gargoyle · Scourge",
@@ -2390,7 +2336,6 @@ NS.RegisterNamedMob(16324, {
     summary = [=[
         Stonewing Slayers are gargoyles found between Windrunner Village and Windrunner Spire in the Ghostlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3147,
@@ -2408,7 +2353,7 @@ NS.RegisterNamedMob(16324, {
 -- === END: 16324 ===
 
 -- === ENTRY: 16469 ===
--- generated: e28f4145146d
+-- generated: 71166063d97b
 NS.RegisterNamedMob(16469, {
     name = "Shadowpine Shadowcaster",
     subtitle = "Forest troll · Shadowpine",
@@ -2423,7 +2368,6 @@ NS.RegisterNamedMob(16469, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowpine Shadowcasters are forest trolls found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31394,
@@ -2469,7 +2413,7 @@ NS.RegisterNamedMob(16405, {
 -- === END: 16405 ===
 
 -- === ENTRY: vorath ===
--- generated: aa1ea82e75ee
+-- generated: fe79f7dbac09
 NS.RegisterNamedMob("vorath", {
     name = "Vorath",
     subtitle = "San'layn, Scourge",
@@ -2482,7 +2426,6 @@ NS.RegisterNamedMob("vorath", {
         { "Status", "Killable" },
     },
     summary = [=[Vorath is a Darkfallen of the San'layn located in Deatholme in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15587,
@@ -2565,7 +2508,7 @@ NS.RegisterNamedMob("vorath", {
 -- === END: vorath ===
 
 -- === ENTRY: 16402 ===
--- generated: 9057b3e087f1
+-- generated: 8a02cb5735d7
 NS.RegisterNamedMob(16402, {
     name = "Zombified Grimscale",
     subtitle = "Murloc · Grimscale tribe",
@@ -2580,7 +2523,6 @@ NS.RegisterNamedMob(16402, {
         { "Status", "Killable" },
     },
     summary = [=[Zombified Grimscales are murlocs found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31381,
@@ -2618,7 +2560,7 @@ NS.RegisterNamedMob(16404, {
 -- === END: 16404 ===
 
 -- === ENTRY: 16403 ===
--- generated: ad09bb3f6a66
+-- generated: 83c6e127144b
 NS.RegisterNamedMob(16403, {
     name = "Withered Grimscale",
     subtitle = "Murloc · Grimscale tribe",
@@ -2633,7 +2575,6 @@ NS.RegisterNamedMob(16403, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Grimscales are murlocs found in the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7901,

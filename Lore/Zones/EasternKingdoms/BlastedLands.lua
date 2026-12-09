@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 9516 ===
--- generated: 71558ad9e4d0
+-- generated: d0798706cfa5
 NS.RegisterNamedMob(9516, {
     name = "Lord Banehollow",
     subtitle = "Nathrezim · Burning Legion, Shadow Council",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(9516, {
     summary = [=[
         Lord Banehollow is a dreadlord of the Burning Legion and the former leader of Jaedenar, the seat of the Shadow Council on Azeroth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37624,
@@ -206,7 +205,7 @@ NS.RegisterNamedMob(9516, {
 -- === END: 9516 ===
 
 -- === ENTRY: 41387 ===
--- generated: 3f97c3ae122d
+-- generated: 364a98494b76
 NS.RegisterNamedMob(41387, {
     name = "Bloodwash Enchantress",
     subtitle = "Naga · Bloodwash",
@@ -221,7 +220,6 @@ NS.RegisterNamedMob(41387, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwash Enchantresses are naga found in the Blasted Lands. They use blood magic.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31281,
@@ -244,7 +242,7 @@ NS.RegisterNamedMob(41387, {
 -- === END: 41387 ===
 
 -- === ENTRY: 45119 ===
--- generated: 079a1e78f248
+-- generated: a4e1f6a55854
 NS.RegisterNamedMob(45119, {
     name = "Corrupted Darkwood Treant",
     subtitle = "Treant",
@@ -257,7 +255,6 @@ NS.RegisterNamedMob(45119, {
         { "Location", "Tainted Forest, Blasted Lands" },
     },
     summary = [=[Corrupted Darkwood Treants are treants found in the Tainted Forest of the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36247,
@@ -283,7 +280,7 @@ NS.RegisterNamedMob(45119, {
 -- === END: 45119 ===
 
 -- === ENTRY: 5992 ===
--- generated: 13af5edf2a0e
+-- generated: f9ba4c380ba8
 NS.RegisterNamedMob(5992, {
     name = "Ashmane Boar",
     subtitle = "Boar",
@@ -298,7 +295,6 @@ NS.RegisterNamedMob(5992, {
     summary = [=[
         Ashmane Boars are boars found southwest of Nethergarde Keep in the Blasted Lands. They have a peculiar ashy aura surrounding them, but the effect is lost if one is tamed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84331,
@@ -328,7 +324,7 @@ NS.RegisterNamedMob(5992, {
 -- === END: 5992 ===
 
 -- === ENTRY: 41422 ===
--- generated: 964f03ce2f42
+-- generated: 8fa753e55965
 NS.RegisterNamedMob(41422, {
     name = "Bloodwash Zealot",
     subtitle = "Naga · Bloodwash",
@@ -343,7 +339,6 @@ NS.RegisterNamedMob(41422, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwash Zealots are level 57 naga found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84454,
@@ -371,7 +366,7 @@ NS.RegisterNamedMob(41422, {
 -- === END: 41422 ===
 
 -- === ENTRY: 41404 ===
--- generated: 4c33a1db2d41
+-- generated: 0f9269aec6ba
 NS.RegisterNamedMob(41404, {
     name = "Bloodwash Gambler",
     subtitle = "Naga · Bloodwash",
@@ -386,7 +381,6 @@ NS.RegisterNamedMob(41404, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwash Gamblers are level 56 - 57 naga found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84454,
@@ -414,7 +408,7 @@ NS.RegisterNamedMob(41404, {
 -- === END: 41404 ===
 
 -- === ENTRY: 41386 ===
--- generated: e2b0b17f2148
+-- generated: ea7898e578b1
 NS.RegisterNamedMob(41386, {
     name = "Bloodwash Barbarian",
     subtitle = "Naga · Bloodwash",
@@ -429,7 +423,6 @@ NS.RegisterNamedMob(41386, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwash Barbarians are naga found in the Red Reaches and Bloodwash Cavern in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84454,
@@ -452,7 +445,7 @@ NS.RegisterNamedMob(41386, {
 -- === END: 41386 ===
 
 -- === ENTRY: 8298 ===
--- generated: 0b1f3ae62695
+-- generated: dab4494dd518
 NS.RegisterNamedMob(8298, {
     name = "Akubar the Seer",
     subtitle = "Lost one",
@@ -465,7 +458,6 @@ NS.RegisterNamedMob(8298, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Akubar the Seer is a rare mob lost one found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79890,
@@ -512,7 +504,7 @@ NS.RegisterNamedMob(8298, {
 -- === END: 8298 ===
 
 -- === ENTRY: 45260 ===
--- generated: 0012a5ab9556
+-- generated: 56004186f886
 NS.RegisterNamedMob(45260, {
     name = "Blackleaf",
     subtitle = "Corrupted ancient",
@@ -525,7 +517,6 @@ NS.RegisterNamedMob(45260, {
         { "Location", "Tainted Forest, Blasted Lands" },
     },
     summary = [=[Blackleaf is a rare corrupted ancient found in the Tainted Forest of the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36247,
@@ -551,7 +542,7 @@ NS.RegisterNamedMob(45260, {
 -- === END: 45260 ===
 
 -- === ENTRY: 5983 ===
--- generated: ee06bbab2919
+-- generated: 3577eeeebde8
 NS.RegisterNamedMob(5983, {
     name = "Bonepicker Felfeeder",
     subtitle = "Vulture",
@@ -564,7 +555,6 @@ NS.RegisterNamedMob(5983, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Bonepicker Felfeeders are two-headed vultures found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37945,
@@ -578,7 +568,7 @@ NS.RegisterNamedMob(5983, {
 -- === END: 5983 ===
 
 -- === ENTRY: 73459 ===
--- generated: 08d909ee1162
+-- generated: 40b4021b859c
 NS.RegisterNamedMob(73459, {
     name = "Mokrik Blackfingers",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -596,7 +586,6 @@ NS.RegisterNamedMob(73459, {
     summary = [=[
         Mokrik Blackfingers is one of Gar'mak Bladetwist's orcish lieutenants, located in Nethergarde Keep in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bombs Away",
@@ -637,7 +626,7 @@ NS.RegisterNamedMob(73459, {
 -- === END: 73459 ===
 
 -- === ENTRY: 45258 ===
--- generated: 2668125966b1
+-- generated: 0ac35a410e67
 NS.RegisterNamedMob(45258, {
     name = "Cassia the Slitherqueen",
     subtitle = "Naga · Bloodwash",
@@ -652,7 +641,6 @@ NS.RegisterNamedMob(45258, {
         { "Status", "Killable" },
     },
     summary = [=[Cassia the Slitherqueen is a rare naga found at the Bloodwash Shrine in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17140,
@@ -687,7 +675,7 @@ NS.RegisterNamedMob(45258, {
 -- === END: 45258 ===
 
 -- === ENTRY: 8301 ===
--- generated: 6704be67379d
+-- generated: 507ea7bfd088
 NS.RegisterNamedMob(8301, {
     name = "Clack the Reaver",
     subtitle = "Scorpid",
@@ -702,7 +690,6 @@ NS.RegisterNamedMob(8301, {
     summary = [=[
         Clack the Reaver is a rare mob scorpid that can spawn in the Blasted Lands. He can be tamed by a hunter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79840,
@@ -728,7 +715,7 @@ NS.RegisterNamedMob(8301, {
 -- === END: 8301 ===
 
 -- === ENTRY: 41405 ===
--- generated: 9d08489940f5
+-- generated: 11bfa0ae6918
 NS.RegisterNamedMob(41405, {
     name = "Bloodwash Idolater",
     subtitle = "Naga · Bloodwash",
@@ -743,7 +730,6 @@ NS.RegisterNamedMob(41405, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwash Idolaters are level 56 - 57 naga found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84454,
@@ -771,7 +757,7 @@ NS.RegisterNamedMob(41405, {
 -- === END: 41405 ===
 
 -- === ENTRY: 42235 ===
--- generated: 48db36b8c339
+-- generated: 426975d4bea4
 NS.RegisterNamedMob(42235, {
     name = "Darktail Bonepicker",
     subtitle = "Vulture",
@@ -784,7 +770,6 @@ NS.RegisterNamedMob(42235, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Darktail Bonepickers are vultures found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8139,
@@ -807,7 +792,7 @@ NS.RegisterNamedMob(42235, {
 -- === END: 42235 ===
 
 -- === ENTRY: 82458 ===
--- generated: 4e650ee651ff
+-- generated: 468660ca6d76
 NS.RegisterNamedMob(82458, {
     name = "Gar'mak Bladetwist",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -824,7 +809,6 @@ NS.RegisterNamedMob(82458, {
     summary = [=[
         Gar'mak Bladetwist is an orc found at the Dreadmaul Hold in the Blasted Lands. He is the leader of the Ironmarch there. Adventurers of the combined Alliance and Horde forces in the Blasted Lands defeat him with the aid of either Vindicator Maraad or Thrall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78827,
@@ -851,7 +835,7 @@ NS.RegisterNamedMob(82458, {
 -- === END: 82458 ===
 
 -- === ENTRY: 41423 ===
--- generated: ddd820d46a59
+-- generated: e9cbf90e7188
 NS.RegisterNamedMob(41423, {
     name = "Bloodwash Acolyte",
     subtitle = "Naga · Bloodwash",
@@ -866,7 +850,6 @@ NS.RegisterNamedMob(41423, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwash Acolytes are naga found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84454,
@@ -896,7 +879,7 @@ NS.RegisterNamedMob(41423, {
 -- === END: 41423 ===
 
 -- === ENTRY: 5974 ===
--- generated: c02e22fb87c7
+-- generated: 7f1ed8fc547f
 NS.RegisterNamedMob(5974, {
     name = "Dreadmaul Ogre",
     subtitle = "Ogre · Dreadmaul tribe",
@@ -910,7 +893,6 @@ NS.RegisterNamedMob(5974, {
         { "Location", "Dreadmaul Hold, Blasted Lands" },
     },
     summary = [=[Dreadmaul Ogres are ogres found at Dreadmaul Hold in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11960,
@@ -942,7 +924,7 @@ NS.RegisterNamedMob(5974, {
 -- === END: 5974 ===
 
 -- === ENTRY: 42244 ===
--- generated: b10542acd5f7
+-- generated: e84bf62236bf
 NS.RegisterNamedMob(42244, {
     name = "Drowned Gilnean Merchant",
     subtitle = "Worgen",
@@ -955,7 +937,6 @@ NS.RegisterNamedMob(42244, {
         { "Location", "Shattershore, Blasted Lands" },
     },
     summary = [=[Drowned Gilnean Merchants are Gilnean worgen found on the Shattershore of the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84309,
@@ -987,7 +968,7 @@ NS.RegisterNamedMob(42244, {
 -- === END: 42244 ===
 
 -- === ENTRY: 8304 ===
--- generated: 911e4f6dad1e
+-- generated: 5fb630134ca7
 NS.RegisterNamedMob(8304, {
     name = "Dreadscorn",
     subtitle = "Orc · Shadowsworn",
@@ -1003,7 +984,6 @@ NS.RegisterNamedMob(8304, {
     summary = [=[
         Dreadscorn is a rare mob orc found at the Altar of Storms in the Blasted Lands. Dreadscorn patrols up and down the hill, starting from the bottom and working his way up to the base of the Altar of Storms. Ever since The Burning Crusade was released, few people bother questing in the Blasted Lands, and even fewer bother with the Shadowsworn mobs located at the Altar of Storms. Because of that, it is not uncommon to see Dreadscorn alive, from time to time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -1036,7 +1016,7 @@ NS.RegisterNamedMob(8304, {
 -- === END: 8304 ===
 
 -- === ENTRY: 5977 ===
--- generated: 8dcca77ee054
+-- generated: d54f1491a752
 NS.RegisterNamedMob(5977, {
     name = "Dreadmaul Mauler",
     subtitle = "Ogre · Dreadmaul tribe",
@@ -1050,7 +1030,6 @@ NS.RegisterNamedMob(5977, {
         { "Location", "Dreadmaul Post, Blasted Lands" },
     },
     summary = [=[Dreadmaul Maulers are ogres found at Dreadmaul Post in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11960,
@@ -1098,7 +1077,7 @@ NS.RegisterNamedMob(5977, {
 -- === END: 5977 ===
 
 -- === ENTRY: 45118 ===
--- generated: 61f09a4f2fa8
+-- generated: 89751cf37f5c
 NS.RegisterNamedMob(45118, {
     name = "Darkwood Treant",
     subtitle = "Treant",
@@ -1111,7 +1090,6 @@ NS.RegisterNamedMob(45118, {
         { "Location", "Tainted Forest, Blasted Lands" },
     },
     summary = [=[Darkwood Treants are treants found in the Tainted Forest of the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33844,
@@ -1127,7 +1105,7 @@ NS.RegisterNamedMob(45118, {
 -- === END: 45118 ===
 
 -- === ENTRY: 42249 ===
--- generated: 4124a4853d07
+-- generated: 61908e7071b1
 NS.RegisterNamedMob(42249, {
     name = "Drowned Gilnean Settler",
     subtitle = "Worgen",
@@ -1140,7 +1118,6 @@ NS.RegisterNamedMob(42249, {
         { "Location", "Shattershore, Blasted Lands" },
     },
     summary = [=[Drowned Gilnean Settlers are Gilnean worgen found on the Shattershore of the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84308,
@@ -1177,7 +1154,7 @@ NS.RegisterNamedMob(42249, {
 -- === END: 42249 ===
 
 -- === ENTRY: 41470 ===
--- generated: be48cb9abd0c
+-- generated: a9f8f702f6b9
 NS.RegisterNamedMob(41470, {
     name = "Doomguard Destroyer",
     subtitle = "Doomguard",
@@ -1190,7 +1167,6 @@ NS.RegisterNamedMob(41470, {
         { "Location", "Tainted Forest, Blasted Lands" },
     },
     summary = [=[Doomguard Destroyers are doomguard found in the Tainted Forest of the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38742,
@@ -1223,7 +1199,7 @@ NS.RegisterNamedMob(41470, {
 -- === END: 41470 ===
 
 -- === ENTRY: 41471 ===
--- generated: b65a9c97cb38
+-- generated: 15ff46834228
 NS.RegisterNamedMob(41471, {
     name = "Dreadlord Defiler",
     subtitle = "Nathrezim",
@@ -1236,7 +1212,6 @@ NS.RegisterNamedMob(41471, {
         { "Location", "Tainted Forest, Blasted Lands" },
     },
     summary = [=[Dreadlord Defilers are nathrezim found in the Tainted Forest of the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37624,
@@ -1264,7 +1239,7 @@ NS.RegisterNamedMob(41471, {
 -- === END: 41471 ===
 
 -- === ENTRY: 78348 ===
--- generated: 39aa2687e12f
+-- generated: 066e03c6cb5c
 NS.RegisterNamedMob(78348, {
     name = "Dreadmaul Flamebelcher",
     subtitle = "Ogre mage · Dreadmaul tribe, Iron Horde",
@@ -1278,7 +1253,6 @@ NS.RegisterNamedMob(78348, {
         { "Location", "Dreadmaul Post, Blasted Lands" },
     },
     summary = [=[Dreadmaul Flamebelchers are ogres found at Dreadmaul Post in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164492,
@@ -1307,7 +1281,7 @@ NS.RegisterNamedMob(78348, {
 -- === END: 78348 ===
 
 -- === ENTRY: 5975 ===
--- generated: fe1778482d64
+-- generated: e7ea3d69122d
 NS.RegisterNamedMob(5975, {
     name = "Dreadmaul Ogre Mage",
     subtitle = "Ogre mage · Dreadmaul tribe",
@@ -1321,7 +1295,6 @@ NS.RegisterNamedMob(5975, {
         { "Location", "Dreadmaul Hold, Blasted Lands" },
     },
     summary = [=[Dreadmaul Ogre Magi are ogres found at Dreadmaul Hold in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79850,
@@ -1358,7 +1331,7 @@ NS.RegisterNamedMob(5975, {
 -- === END: 5975 ===
 
 -- === ENTRY: 41136 ===
--- generated: 78a304f1ff04
+-- generated: d48fe6592562
 NS.RegisterNamedMob(41136, {
     name = "Dreadmaul Ambusher",
     subtitle = "Ogre · Dreadmaul tribe",
@@ -1372,7 +1345,6 @@ NS.RegisterNamedMob(41136, {
         { "Location", "Dreadmaul Hold, Blasted Lands" },
     },
     summary = [=[Dreadmaul Ambushers are ogres found at Dreadmaul Hold in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11960,
@@ -1407,7 +1379,7 @@ NS.RegisterNamedMob(41136, {
 -- === END: 41136 ===
 
 -- === ENTRY: 5976 ===
--- generated: 6120231282c7
+-- generated: 24ce92940e67
 NS.RegisterNamedMob(5976, {
     name = "Dreadmaul Brute",
     subtitle = "Ogre · Dreadmaul tribe",
@@ -1421,7 +1393,6 @@ NS.RegisterNamedMob(5976, {
         { "Location", "Dreadmaul Hold, Blasted Lands" },
     },
     summary = [=[Dreadmaul Brutes are ogres found at Dreadmaul Hold in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11960,
@@ -1467,7 +1438,7 @@ NS.RegisterNamedMob(5976, {
 -- === END: 5976 ===
 
 -- === ENTRY: 5978 ===
--- generated: 0c7b44cc83d2
+-- generated: 05ef0cee5f49
 NS.RegisterNamedMob(5978, {
     name = "Dreadmaul Warlock",
     subtitle = "Ogre mage · Dreadmaul tribe",
@@ -1482,7 +1453,6 @@ NS.RegisterNamedMob(5978, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadmaul Warlocks are ogres found at Dreadmaul Post in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44977,
@@ -1525,7 +1495,7 @@ NS.RegisterNamedMob(5978, {
 -- === END: 5978 ===
 
 -- === ENTRY: 8302 ===
--- generated: 96a0283aaf5f
+-- generated: 686f75672863
 NS.RegisterNamedMob(8302, {
     name = "Deatheye",
     subtitle = "Basilisk",
@@ -1539,7 +1509,6 @@ NS.RegisterNamedMob(8302, {
         { "Status", "Killable" },
     },
     summary = [=[Deatheye is a rare mob basilisk found in northwestern Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54663,
@@ -1572,7 +1541,7 @@ NS.RegisterNamedMob(8302, {
 -- === END: 8302 ===
 
 -- === ENTRY: 42248 ===
--- generated: 62949650646f
+-- generated: 787a049b781d
 NS.RegisterNamedMob(42248, {
     name = "Drowned Gilnean Sailor",
     subtitle = "Worgen",
@@ -1586,7 +1555,6 @@ NS.RegisterNamedMob(42248, {
         { "Status", "Killable" },
     },
     summary = [=[Drowned Gilnean Sailors are Gilnean worgen found on the Shattershore of the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84308,
@@ -1623,7 +1591,7 @@ NS.RegisterNamedMob(42248, {
 -- === END: 42248 ===
 
 -- === ENTRY: 41290 ===
--- generated: 06e72eb7f6ec
+-- generated: 1da512fffe87
 NS.RegisterNamedMob(41290, {
     name = "Defiled Felhound",
     subtitle = "Felhound",
@@ -1636,7 +1604,6 @@ NS.RegisterNamedMob(41290, {
         { "Location", "Dreadmaul Furnace, Blasted Lands" },
     },
     summary = [=[Defiled Felhounds are felhounds found in the Dreadmaul Furnace of the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7741,
@@ -1650,7 +1617,7 @@ NS.RegisterNamedMob(41290, {
 -- === END: 41290 ===
 
 -- === ENTRY: 143505 ===
--- generated: 67bbb2cdc195
+-- generated: 154895f81368
 NS.RegisterNamedMob(143505, {
     name = "Echo of Gul'dan",
     subtitle = "Orc",
@@ -1666,7 +1633,6 @@ NS.RegisterNamedMob(143505, {
     summary = [=[
         Echo of Gul'dan is a projection of alternate Gul'dan located at the Dark Portal crater in the Blasted Lands appearing during Echo of Gul'dan (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280280,
@@ -1706,7 +1672,7 @@ NS.RegisterNamedMob(143505, {
 -- === END: 143505 ===
 
 -- === ENTRY: 77771 ===
--- generated: 955fe56f8d51
+-- generated: 8443672d550d
 NS.RegisterNamedMob(77771, {
     name = "Dreadmaul Destroyer",
     subtitle = "Ogre · Dreadmaul tribe, Iron Horde",
@@ -1720,7 +1686,6 @@ NS.RegisterNamedMob(77771, {
         { "Location", "Dreadmaul Post, Blasted Lands" },
     },
     summary = [=[Dreadmaul Destroyers are ogres found at Dreadmaul Post in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164527,
@@ -1749,7 +1714,7 @@ NS.RegisterNamedMob(77771, {
 -- === END: 77771 ===
 
 -- === ENTRY: 78488 ===
--- generated: c201fa3308d5
+-- generated: 0c12dc1df3ca
 NS.RegisterNamedMob(78488, {
     name = "Dreadmaul Packmaster",
     subtitle = "Ogre · Dreadmaul tribe, Iron Horde",
@@ -1766,7 +1731,6 @@ NS.RegisterNamedMob(78488, {
     summary = [=[
         Dreadmaul Packmasters are ogres found at Dreadmaul Post in the Blasted Lands. Each is followed by two Snickerfang Pups.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164502,
@@ -1788,7 +1752,7 @@ NS.RegisterNamedMob(78488, {
 -- === END: 78488 ===
 
 -- === ENTRY: 78345 ===
--- generated: 978f5e1f2849
+-- generated: 72a7b98d225d
 NS.RegisterNamedMob(78345, {
     name = "Dreadmaul Crusher",
     subtitle = "Ogre · Dreadmaul tribe, Iron Horde",
@@ -1802,7 +1766,6 @@ NS.RegisterNamedMob(78345, {
         { "Location", "Dreadmaul Post, Blasted Lands" },
     },
     summary = [=[Dreadmaul Crushers are ogres found at Dreadmaul Post in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164489,
@@ -1824,7 +1787,7 @@ NS.RegisterNamedMob(78345, {
 -- === END: 78345 ===
 
 -- === ENTRY: 76673 ===
--- generated: 657a57809e4e
+-- generated: 8b9036152bb4
 NS.RegisterNamedMob(76673, {
     name = "Ironmarch Firebrand",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -1839,7 +1802,6 @@ NS.RegisterNamedMob(76673, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Firebrands are orcs found at the Nethergarde Keep in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160012,
@@ -1862,7 +1824,7 @@ NS.RegisterNamedMob(76673, {
 -- === END: 76673 ===
 
 -- === ENTRY: 107545 ===
--- generated: 2312b8b92fbb
+-- generated: 9285bb069d36
 NS.RegisterNamedMob(107545, {
     name = "Fiendish Trickster",
     subtitle = "Imp",
@@ -1879,7 +1841,6 @@ NS.RegisterNamedMob(107545, {
     summary = [=[
         Fiendish Tricksters are imps mainly found on Faronaar in Azsuna. During Daio the Decrepit (quest), Daio the Decrepit at the Tainted Scar in the Blasted Lands summons a pack of them as the first part of his challenge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203368,
@@ -1898,7 +1859,7 @@ NS.RegisterNamedMob(107545, {
 -- === END: 107545 ===
 
 -- === ENTRY: 8303 ===
--- generated: 5e29470ddf10
+-- generated: 2ee4e8b2d8e6
 NS.RegisterNamedMob(8303, {
     name = "Grunter",
     subtitle = "Helboar",
@@ -1911,7 +1872,6 @@ NS.RegisterNamedMob(8303, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Grunter is a rare helboar found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79581,
@@ -1940,7 +1900,7 @@ NS.RegisterNamedMob(8303, {
 -- === END: 8303 ===
 
 -- === ENTRY: 41163 ===
--- generated: 9dd9db2c3fed
+-- generated: 73ce78d519fe
 NS.RegisterNamedMob(41163, {
     name = "Illycor",
     subtitle = "Observer",
@@ -1958,7 +1918,6 @@ NS.RegisterNamedMob(41163, {
 
         Terrified Nethergarde Miners are found around the observer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84297,
@@ -2008,7 +1967,7 @@ NS.RegisterNamedMob(82273, {
 -- === END: 82273 ===
 
 -- === ENTRY: 107800 ===
--- generated: e15aa336d9f3
+-- generated: 516ec2305add
 NS.RegisterNamedMob(107800, {
     name = "Eredar Mage",
     subtitle = "Man'ari eredar",
@@ -2024,7 +1983,6 @@ NS.RegisterNamedMob(107800, {
     summary = [=[
         The Eredar Mage is an eredar summoned by Daio the Decrepit at the Tainted Scar in the Blasted Lands during Daio the Decrepit (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -2045,7 +2003,7 @@ NS.RegisterNamedMob(107800, {
 -- === END: 107800 ===
 
 -- === ENTRY: 45087 ===
--- generated: 9093d790615e
+-- generated: 155d636d5a4a
 NS.RegisterNamedMob(45087, {
     name = "Felscale Crawler",
     subtitle = "Deepsea crab",
@@ -2058,7 +2016,6 @@ NS.RegisterNamedMob(45087, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Felscale Crawlers are deepsea crabs found at the Red Reaches in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84466,
@@ -2084,7 +2041,7 @@ NS.RegisterNamedMob(45087, {
 -- === END: 45087 ===
 
 -- === ENTRY: 107799 ===
--- generated: f650f6411c1a
+-- generated: c21af17712e8
 NS.RegisterNamedMob(107799, {
     name = "Empowered Wrathguard",
     subtitle = "Wrathguard",
@@ -2100,7 +2057,6 @@ NS.RegisterNamedMob(107799, {
     summary = [=[
         The Empowered Wrathguard is a wrathguard summoned by Daio the Decrepit at the Tainted Scar in the Blasted Lands during Daio the Decrepit (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,
@@ -2116,7 +2072,7 @@ NS.RegisterNamedMob(107799, {
 -- === END: 107799 ===
 
 -- === ENTRY: 6010 ===
--- generated: f3d3fc0ee7cf
+-- generated: fc12ecee52a5
 NS.RegisterNamedMob(6010, {
     name = "Felhound (Blasted Lands)",
     subtitle = "Felhound",
@@ -2131,7 +2087,6 @@ NS.RegisterNamedMob(6010, {
     summary = [=[
         Felhounds are level 56-57 felhounds found north of the Dark Portal in the Blasted Lands. They are commanded by Felguard Sentries.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79619,
@@ -2150,7 +2105,7 @@ NS.RegisterNamedMob(6010, {
 -- === END: 6010 ===
 
 -- === ENTRY: 78694 ===
--- generated: 6949e1879496
+-- generated: bf5045212be6
 NS.RegisterNamedMob(78694, {
     name = "Ironmarch Earth Spirit",
     subtitle = "Unbound earth elemental · Iron Horde, Ironmarch",
@@ -2166,7 +2121,6 @@ NS.RegisterNamedMob(78694, {
     summary = [=[
         Ironmarch Earth Spirits are unbound earth elementals found at the Forge Grounds and the Nethergarde Mines in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166977,
@@ -2180,7 +2134,7 @@ NS.RegisterNamedMob(78694, {
 -- === END: 78694 ===
 
 -- === ENTRY: 41166 ===
--- generated: 9808d69f51a5
+-- generated: 144949fee1df
 NS.RegisterNamedMob(41166, {
     name = "Gomegaz",
     subtitle = "Fel beast",
@@ -2194,7 +2148,6 @@ NS.RegisterNamedMob(41166, {
         { "Status", "Killable" },
     },
     summary = [=[Gomegaz is an enormous fel beast that patrols a path northwest of Blasted Lands' Dark Portal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2227,7 +2180,7 @@ NS.RegisterNamedMob(41166, {
 -- === END: 41166 ===
 
 -- === ENTRY: 76672 ===
--- generated: 83e2c2bcd5e8
+-- generated: 45deda077c7b
 NS.RegisterNamedMob(76672, {
     name = "Ironmarch Earth-Caller",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2244,7 +2197,6 @@ NS.RegisterNamedMob(76672, {
     summary = [=[
         Ironmarch Earth-Callers are orcs found in the Forge Grounds and the Nethergarde Mines in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160165,
@@ -2269,7 +2221,7 @@ NS.RegisterNamedMob(76672, {
 -- === END: 76672 ===
 
 -- === ENTRY: 41254 ===
--- generated: 875f22994449
+-- generated: 5aea6f2b7057
 NS.RegisterNamedMob(41254, {
     name = "Enthralled Cultist",
     subtitle = "Shadowsworn",
@@ -2284,7 +2236,6 @@ NS.RegisterNamedMob(41254, {
     summary = [=[
         Enthralled Cultists are humans, jungle trolls, and goblins found north of the Dark Portal in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84325,
@@ -2300,7 +2251,7 @@ NS.RegisterNamedMob(41254, {
 -- === END: 41254 ===
 
 -- === ENTRY: 6011 ===
--- generated: bfc880733ae4
+-- generated: 5f9298746862
 NS.RegisterNamedMob(6011, {
     name = "Felguard Sentry",
     subtitle = "Felguard",
@@ -2315,7 +2266,6 @@ NS.RegisterNamedMob(6011, {
     summary = [=[
         Felguard Sentries are felguard found north of the Dark Portal in the Blasted Lands. They use felhounds as their pets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -2342,7 +2292,7 @@ NS.RegisterNamedMob(6011, {
 -- === END: 6011 ===
 
 -- === ENTRY: 78696 ===
--- generated: a76cc56841a5
+-- generated: eb7d3814b920
 NS.RegisterNamedMob(78696, {
     name = "Ironmarch Champion",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2357,7 +2307,6 @@ NS.RegisterNamedMob(78696, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Champions are orcs found west of the Dark Portal in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97933,
@@ -2397,7 +2346,7 @@ NS.RegisterNamedMob(78696, {
 -- === END: 78696 ===
 
 -- === ENTRY: 45125 ===
--- generated: 948de0f71894
+-- generated: bb469ce82b9d
 NS.RegisterNamedMob(45125, {
     name = "Felspore Bog Lord",
     subtitle = "Fungal giant",
@@ -2410,7 +2359,6 @@ NS.RegisterNamedMob(45125, {
         { "Location", "Tainted Forest, Blasted Lands" },
     },
     summary = [=[Felspore Bog Lords are fungal giants found in the Tainted Forest in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84472,
@@ -2436,7 +2384,7 @@ NS.RegisterNamedMob(45125, {
 -- === END: 45125 ===
 
 -- === ENTRY: 82774 ===
--- generated: 982d8b7da0e0
+-- generated: a5ddc9126950
 NS.RegisterNamedMob(82774, {
     name = "Ironmarch Executioner",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2453,7 +2401,6 @@ NS.RegisterNamedMob(82774, {
     summary = [=[
         Ironmarch Executioners are orcs found west of the Shattershore in the Blasted Lands. They are in charge of executing Nethergarde Prisoners.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159949,
@@ -2480,7 +2427,7 @@ NS.RegisterNamedMob(82774, {
 -- === END: 82774 ===
 
 -- === ENTRY: 78695 ===
--- generated: 7d77c96bb234
+-- generated: 7a1598c82bb5
 NS.RegisterNamedMob(78695, {
     name = "Ironmarch Miner",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2495,7 +2442,6 @@ NS.RegisterNamedMob(78695, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Miners are orcs found in the Nethergarde Mines in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173849,
@@ -2513,7 +2459,7 @@ NS.RegisterNamedMob(78695, {
 -- === END: 78695 ===
 
 -- === ENTRY: 77925 ===
--- generated: ac4500491013
+-- generated: cdae65b74fe8
 NS.RegisterNamedMob(77925, {
     name = "Ironmarch Forge Spirit",
     subtitle = "Bound fire elemental · Iron Horde, Ironmarch",
@@ -2527,7 +2473,6 @@ NS.RegisterNamedMob(77925, {
         { "Location", "Forge Grounds, Blasted Lands" },
     },
     summary = [=[Ironmarch Forge Spirits are bound fire elementals found at the Forge Grounds in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160120,
@@ -2541,7 +2486,7 @@ NS.RegisterNamedMob(77925, {
 -- === END: 77925 ===
 
 -- === ENTRY: 77767 ===
--- generated: 7ee327c390da
+-- generated: 20e54944adcf
 NS.RegisterNamedMob(77767, {
     name = "Ironmarch Shaman",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2556,7 +2501,6 @@ NS.RegisterNamedMob(77767, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Shaman are orcs found at the Okril'lon Hold in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164471,
@@ -2585,7 +2529,7 @@ NS.RegisterNamedMob(77767, {
 -- === END: 77767 ===
 
 -- === ENTRY: 77090 ===
--- generated: 8138e975679f
+-- generated: 6443669314ee
 NS.RegisterNamedMob(77090, {
     name = "Ironmarch Forager",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2600,7 +2544,6 @@ NS.RegisterNamedMob(77090, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Foragers are orcs found at the Nethergarde Keep in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173849,
@@ -2618,7 +2561,7 @@ NS.RegisterNamedMob(77090, {
 -- === END: 77090 ===
 
 -- === ENTRY: 78193 ===
--- generated: 00d72ea0c36f
+-- generated: b90d231e84cd
 NS.RegisterNamedMob(78193, {
     name = "Ironmarch Gundriver",
     subtitle = "Ogre · Iron Horde, Ironmarch",
@@ -2633,7 +2576,6 @@ NS.RegisterNamedMob(78193, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Gundrivers are ogres found north of the Dark Portal in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160095,
@@ -2651,7 +2593,7 @@ NS.RegisterNamedMob(78193, {
 -- === END: 78193 ===
 
 -- === ENTRY: 77723 ===
--- generated: b3b76e52ceef
+-- generated: 272002ba0c06
 NS.RegisterNamedMob(77723, {
     name = "Ironmarch Pillager",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2666,7 +2608,6 @@ NS.RegisterNamedMob(77723, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Pillagers are orcs found at the Okril'lon Hold in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164458,
@@ -2691,7 +2632,7 @@ NS.RegisterNamedMob(77723, {
 -- === END: 77723 ===
 
 -- === ENTRY: 78674 ===
--- generated: 8f9faab3d7ce
+-- generated: 18b0935f027d
 NS.RegisterNamedMob(78674, {
     name = "Ironmarch Scorcher",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2706,7 +2647,6 @@ NS.RegisterNamedMob(78674, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Scorchers are orcs found all around the Dark Portal in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159944,
@@ -2738,7 +2678,7 @@ NS.RegisterNamedMob(78674, {
 -- === END: 78674 ===
 
 -- === ENTRY: 77724 ===
--- generated: cb1202db9968
+-- generated: 94e2e4ca845c
 NS.RegisterNamedMob(77724, {
     name = "Ironmarch Sentinel",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2753,7 +2693,6 @@ NS.RegisterNamedMob(77724, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Sentinels are orcs found at the Okril'lon Hold in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164463,
@@ -2791,7 +2730,7 @@ NS.RegisterNamedMob(77724, {
 -- === END: 77724 ===
 
 -- === ENTRY: 76651 ===
--- generated: 392ee8540be5
+-- generated: 1de1a3994b8b
 NS.RegisterNamedMob(76651, {
     name = "Ironmarch Leadspitter",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2806,7 +2745,6 @@ NS.RegisterNamedMob(76651, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Leadspitters are orcs found west of the Shattershore in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159949,
@@ -2829,7 +2767,7 @@ NS.RegisterNamedMob(76651, {
 -- === END: 76651 ===
 
 -- === ENTRY: 76886 ===
--- generated: 00cb7b37ba32
+-- generated: 25ef6a812ff8
 NS.RegisterNamedMob(76886, {
     name = "Ironmarch Scout",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2846,7 +2784,6 @@ NS.RegisterNamedMob(76886, {
     summary = [=[
         Ironmarch Scouts are orcs found at the Shattered Beachhead and Shattered Landing in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159796,
@@ -2878,7 +2815,7 @@ NS.RegisterNamedMob(76886, {
 -- === END: 76886 ===
 
 -- === ENTRY: 79220 ===
--- generated: 2b842e3616e4
+-- generated: d8d898a887e3
 NS.RegisterNamedMob(79220, {
     name = "Ironmarch Land Mine",
     subtitle = "Land mine · Iron Horde, Ironmarch",
@@ -2894,7 +2831,6 @@ NS.RegisterNamedMob(79220, {
     summary = [=[
         Ironmarch Land Mines are land mines found in the Forge Grounds and the Dark Portal of the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160078,
@@ -2908,7 +2844,7 @@ NS.RegisterNamedMob(79220, {
 -- === END: 79220 ===
 
 -- === ENTRY: 77721 ===
--- generated: b51eb5634ed1
+-- generated: c37beddcda8d
 NS.RegisterNamedMob(77721, {
     name = "Ironmarch Grenadier",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2925,7 +2861,6 @@ NS.RegisterNamedMob(77721, {
     summary = [=[
         Ironmarch Grenadiers are orcs found at the Forge Grounds and the Nethergarde Mines in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159944,
@@ -2953,7 +2888,7 @@ NS.RegisterNamedMob(77721, {
 -- === END: 77721 ===
 
 -- === ENTRY: 78667 ===
--- generated: 556780cfd2ce
+-- generated: c8ae287ed203
 NS.RegisterNamedMob(78667, {
     name = "Ironmarch Legionnaire",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -2968,7 +2903,6 @@ NS.RegisterNamedMob(78667, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Legionnaires are orcs found near the Dark Portal in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159944,
@@ -3003,7 +2937,7 @@ NS.RegisterNamedMob(78667, {
 -- === END: 78667 ===
 
 -- === ENTRY: 77101 ===
--- generated: 3ac775d0cd6f
+-- generated: fa3babdcc660
 NS.RegisterNamedMob(77101, {
     name = "Ironmarch Frostbrand",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -3018,7 +2952,6 @@ NS.RegisterNamedMob(77101, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Frostbrands are orcs found at the Okril'lon Hold in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164428,
@@ -3048,7 +2981,7 @@ NS.RegisterNamedMob(77101, {
 -- === END: 77101 ===
 
 -- === ENTRY: 78142 ===
--- generated: 7da1706a1dbd
+-- generated: abf2a34778b7
 NS.RegisterNamedMob(78142, {
     name = "Ironmarch Raider",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -3064,7 +2997,6 @@ NS.RegisterNamedMob(78142, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Raiders are orcs found at the Nethergarde Keep in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160055,
@@ -3092,7 +3024,7 @@ NS.RegisterNamedMob(78142, {
 -- === END: 78142 ===
 
 -- === ENTRY: 77644 ===
--- generated: 504c06f9afde
+-- generated: d36c8741c4cf
 NS.RegisterNamedMob(77644, {
     name = "Ironmarch Forge-Singer",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -3106,7 +3038,6 @@ NS.RegisterNamedMob(77644, {
         { "Location", "Forge Grounds, Blasted Lands" },
     },
     summary = [=[Ironmarch Forge-Singers are orcs found at the Forge Grounds in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160101,
@@ -3133,7 +3064,7 @@ NS.RegisterNamedMob(77644, {
 -- === END: 77644 ===
 
 -- === ENTRY: 76648 ===
--- generated: 33aa3d8cade8
+-- generated: 82e5e1aa5cde
 NS.RegisterNamedMob(76648, {
     name = "Ironmarch Scarhide",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -3148,7 +3079,6 @@ NS.RegisterNamedMob(76648, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Scarhides are orcs found at the Dark Portal in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159944,
@@ -3179,7 +3109,7 @@ NS.RegisterNamedMob(76648, {
 -- === END: 76648 ===
 
 -- === ENTRY: 77643 ===
--- generated: bc4529db2f00
+-- generated: f947cad95d75
 NS.RegisterNamedMob(77643, {
     name = "Ironmarch Flame-Touched",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -3196,7 +3126,6 @@ NS.RegisterNamedMob(77643, {
     summary = [=[
         Ironmarch Flame-Toucheds are orcs found west of the Shattered Beachhead and in the Serpent's Coil in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168654,
@@ -3214,7 +3143,7 @@ NS.RegisterNamedMob(77643, {
 -- === END: 77643 ===
 
 -- === ENTRY: 76189 ===
--- generated: 54da75402720
+-- generated: 74a345c04dbb
 NS.RegisterNamedMob(76189, {
     name = "Ironmarch Grunt",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -3230,7 +3159,6 @@ NS.RegisterNamedMob(76189, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Grunts are orcs found west of the Shattershore in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159782,
@@ -3277,7 +3205,7 @@ NS.RegisterNamedMob(76189, {
 -- === END: 76189 ===
 
 -- === ENTRY: 78921 ===
--- generated: 7e8017ca33e7
+-- generated: c3181730719b
 NS.RegisterNamedMob(78921, {
     name = "Ironmarch Foreman",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -3292,7 +3220,6 @@ NS.RegisterNamedMob(78921, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Foremen are orcs found in the Nethergarde Mines in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169279,
@@ -3306,7 +3233,7 @@ NS.RegisterNamedMob(78921, {
 -- === END: 78921 ===
 
 -- === ENTRY: 41164 ===
--- generated: 61a240c948ff
+-- generated: fbf80e967b7b
 NS.RegisterNamedMob(41164, {
     name = "Jarroc Torn-Wing",
     subtitle = "Terrorguard · Burning Legion",
@@ -3323,7 +3250,6 @@ NS.RegisterNamedMob(41164, {
     summary = [=[
         Jarroc Torn-Wing is a terrorguard found on a hill west of the Blasted Lands' Dark Portal. He is speaking to a group of Oath-Chained Infernals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36247,
@@ -3366,7 +3292,7 @@ NS.RegisterNamedMob(41164, {
 -- === END: 41164 ===
 
 -- === ENTRY: 78670 ===
--- generated: ee4ba8b20f25
+-- generated: 20f4faee6556
 NS.RegisterNamedMob(78670, {
     name = "Ironmarch Warcaster",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -3381,7 +3307,6 @@ NS.RegisterNamedMob(78670, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Warcasters are orcs found all around the Dark Portal in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169414,
@@ -3409,7 +3334,7 @@ NS.RegisterNamedMob(78670, {
 -- === END: 78670 ===
 
 -- === ENTRY: 121818 ===
--- generated: 86b277c4ec0c
+-- generated: 3081978210ee
 NS.RegisterNamedMob(121818, {
     name = "Lord Kazzak (Anniversary)",
     subtitle = "Ered'ruin",
@@ -3423,7 +3348,6 @@ NS.RegisterNamedMob(121818, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Kazzak is a doomguard that is a part of the WoW's Anniversary event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243723,
@@ -3496,7 +3420,7 @@ NS.RegisterNamedMob(84228, {
 -- === END: 84228 ===
 
 -- === ENTRY: 45031 ===
--- generated: 68141104b48e
+-- generated: 9eae76545bac
 NS.RegisterNamedMob(45031, {
     name = "Nethergarde Footman",
     subtitle = "Nethergarde, Stormwind",
@@ -3511,7 +3435,6 @@ NS.RegisterNamedMob(45031, {
     summary = [=[
         Nethergarde Footmen are soldiers from Nethergarde Keep located at the Nethergarde Supply Camps in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57846,
@@ -3537,7 +3460,7 @@ NS.RegisterNamedMob(45031, {
 -- === END: 45031 ===
 
 -- === ENTRY: 41280 ===
--- generated: 1aa00d4d3c07
+-- generated: 181fcac94193
 NS.RegisterNamedMob(41280, {
     name = "Razelikh the Defiler",
     subtitle = "Nathrezim · Burning Legion",
@@ -3555,7 +3478,6 @@ NS.RegisterNamedMob(41280, {
     summary = [=[
         Razelikh the Defiler (whose true name is Rakh'likh) is a dreadlord who served as Lord Kazzak's most fearsome lieutenant during the Third War. After the demons retreated to the Blasted Lands, he was instructed to secure the land and ultimately succeeded when he united the Shadow Council.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13459,
@@ -3672,7 +3594,7 @@ NS.RegisterNamedMob(79150, {
 -- === END: 79150 ===
 
 -- === ENTRY: 8300 ===
--- generated: 3860efdb6744
+-- generated: 03cc7d0a0d55
 NS.RegisterNamedMob(8300, {
     name = "Ravage (hyena)",
     subtitle = "Hyena",
@@ -3690,7 +3612,6 @@ NS.RegisterNamedMob(8300, {
 
         Prior to pet attack speed normalization, Ravage was popular among hunters for his 1.3 second attack speed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3149,
@@ -3747,7 +3668,7 @@ NS.RegisterNamedMob(210886, {
 -- === END: 210886 ===
 
 -- === ENTRY: 77653 ===
--- generated: 7191f636d23e
+-- generated: c65fc58fdf44
 NS.RegisterNamedMob(77653, {
     name = "Ironmarch Warsmith",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -3762,7 +3683,6 @@ NS.RegisterNamedMob(77653, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Warsmiths are orcs found at the Nethergarde Keep in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82707,
@@ -3792,7 +3712,7 @@ NS.RegisterNamedMob(77653, {
 -- === END: 77653 ===
 
 -- === ENTRY: 41253 ===
--- generated: 6f10c77116a4
+-- generated: 8a10bbe53130
 NS.RegisterNamedMob(41253, {
     name = "Oath-Chained Infernal",
     subtitle = "Infernal",
@@ -3805,7 +3725,6 @@ NS.RegisterNamedMob(41253, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Oath-Chained Infernals are level 56-57 infernals found in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84392,
@@ -3829,7 +3748,7 @@ NS.RegisterNamedMob(41253, {
 -- === END: 41253 ===
 
 -- === ENTRY: 77845 ===
--- generated: cbe936c97326
+-- generated: 440e9fa2ee74
 NS.RegisterNamedMob(77845, {
     name = "Ironmarch War Wolf",
     subtitle = "Wolf · Iron Horde, Ironmarch",
@@ -3846,7 +3765,6 @@ NS.RegisterNamedMob(77845, {
     summary = [=[
         Ironmarch War Wolves are wolves found at the Nethergarde Keep in the Blasted Lands. They are ridden by Ironmarch Raiders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144531,
@@ -3871,7 +3789,7 @@ NS.RegisterNamedMob(77845, {
 -- === END: 77845 ===
 
 -- === ENTRY: 45262 ===
--- generated: d465da4e1d3c
+-- generated: faad6b55aa2c
 NS.RegisterNamedMob(45262, {
     name = "Narixxus the Doombringer",
     subtitle = "Man'ari eredar",
@@ -3886,7 +3804,6 @@ NS.RegisterNamedMob(45262, {
     summary = [=[
         Narixxus the Doombringer is a rare eredar in the Blasted Lands. He can be found in the farthest reaches of the Tainted Scar, standing behind an altar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36255,
@@ -3900,7 +3817,7 @@ NS.RegisterNamedMob(45262, {
 -- === END: 45262 ===
 
 -- === ENTRY: 76206 ===
--- generated: 09a7c0d78080
+-- generated: 2acc490aba70
 NS.RegisterNamedMob(76206, {
     name = "Pulsing Battery",
     subtitle = "Technology · Ironmarch",
@@ -3917,7 +3834,6 @@ NS.RegisterNamedMob(76206, {
     summary = [=[
         Pulsing Battery is summoned by Rukah the Machinist in front of Nethergarde Keep in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153750,
@@ -3931,7 +3847,7 @@ NS.RegisterNamedMob(76206, {
 -- === END: 76206 ===
 
 -- === ENTRY: 8297 ===
--- generated: 248bdbda651e
+-- generated: 5f0e1db174f1
 NS.RegisterNamedMob(8297, {
     name = "Magronos the Unyielding",
     subtitle = "Ogre · Dreadmaul",
@@ -3945,7 +3861,6 @@ NS.RegisterNamedMob(8297, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Magronos the Unyielding is a rare mob ogre in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78827,
@@ -3993,7 +3908,7 @@ NS.RegisterNamedMob(8297, {
 -- === END: 8297 ===
 
 -- === ENTRY: 8296 ===
--- generated: c31851a44151
+-- generated: a31b69f7d6ce
 NS.RegisterNamedMob(8296, {
     name = "Mojo the Twisted",
     subtitle = "Ogre mage · Dreadmaul",
@@ -4014,7 +3929,6 @@ NS.RegisterNamedMob(8296, {
 
         Drops Imperfect Draenethyst Fragment
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79954,
@@ -4052,7 +3966,7 @@ NS.RegisterNamedMob(8296, {
 -- === END: 8296 ===
 
 -- === ENTRY: 45257 ===
--- generated: 4e6a4b6bb6a6
+-- generated: 5920c687df2a
 NS.RegisterNamedMob(45257, {
     name = "Mordak Nightbender",
     subtitle = "Orc · Shadowsworn",
@@ -4069,7 +3983,6 @@ NS.RegisterNamedMob(45257, {
     summary = [=[
         Mordak Nightbender is an orc rare mob found south of Nethergarde Keep, right outside the Serpent's Coil in the Blasted Lands. She seems to be brewing something.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79930,
@@ -4100,7 +4013,7 @@ NS.RegisterNamedMob(45257, {
 -- === END: 45257 ===
 
 -- === ENTRY: 77640 ===
--- generated: 1a22fc8051f7
+-- generated: 9e941ec868c7
 NS.RegisterNamedMob(77640, {
     name = "Ironmarch Stone-Singer",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -4115,7 +4028,6 @@ NS.RegisterNamedMob(77640, {
         { "Status", "Killable" },
     },
     summary = [=[Ironmarch Stone-Singers are orcs found at the Nethergarde Keep in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159982,
@@ -4140,7 +4052,7 @@ NS.RegisterNamedMob(77640, {
 -- === END: 77640 ===
 
 -- === ENTRY: 78974 ===
--- generated: 1e6b077835af
+-- generated: b3151d3fdd3c
 NS.RegisterNamedMob(78974, {
     name = "Murdered Miner",
     subtitle = "Named Creature",
@@ -4154,7 +4066,6 @@ NS.RegisterNamedMob(78974, {
     summary = [=[
         Murdered Miners are ghostly dwarves and humans found inside the Nethergarde Mines in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169284,
@@ -4168,7 +4079,7 @@ NS.RegisterNamedMob(78974, {
 -- === END: 78974 ===
 
 -- === ENTRY: 6008 ===
--- generated: 8d3b14856d53
+-- generated: eeb578d8e7b4
 NS.RegisterNamedMob(6008, {
     name = "Shadowsworn Warlock",
     subtitle = "Named Creature",
@@ -4182,7 +4093,6 @@ NS.RegisterNamedMob(6008, {
     summary = [=[
         Shadowsworn Warlocks are human and undead warlocks of found at the Altar of Storms in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79939,
@@ -4205,7 +4115,7 @@ NS.RegisterNamedMob(6008, {
 -- === END: 6008 ===
 
 -- === ENTRY: 107683 ===
--- generated: 8e8f8a352723
+-- generated: 6b96ebadf868
 NS.RegisterNamedMob(107683, {
     name = "Caden Shadowgaze",
     subtitle = "Human · Veiled Hand, Burning Legion",
@@ -4222,7 +4132,6 @@ NS.RegisterNamedMob(107683, {
     summary = [=[
         Caden Shadowgaze is a human located at the Altar of Storms in Blasted Lands. He is controlling a Blood Orb.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218274,
@@ -4245,7 +4154,7 @@ NS.RegisterNamedMob(107683, {
 -- === END: 107683 ===
 
 -- === ENTRY: 6007 ===
--- generated: 59c0eea9390e
+-- generated: a704e1655204
 NS.RegisterNamedMob(6007, {
     name = "Shadowsworn Enforcer",
     subtitle = "Named Creature",
@@ -4259,7 +4168,6 @@ NS.RegisterNamedMob(6007, {
     summary = [=[
         Shadowsworn Enforcers are high elf, orc, and goblin members of the Shadowsworn found at the Altar of Storms in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32916,
@@ -4278,7 +4186,7 @@ NS.RegisterNamedMob(6007, {
 -- === END: 6007 ===
 
 -- === ENTRY: 6009 ===
--- generated: d5af2bc83287
+-- generated: 85ef1106ac4f
 NS.RegisterNamedMob(6009, {
     name = "Shadowsworn Dreadweaver",
     subtitle = "Named Creature",
@@ -4292,7 +4200,6 @@ NS.RegisterNamedMob(6009, {
     summary = [=[
         Shadowsworn Dreadweavers are orc and undead members of the Shadowsworn found at the Altar of Storms in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79930,
@@ -4318,7 +4225,7 @@ NS.RegisterNamedMob(6009, {
 -- === END: 6009 ===
 
 -- === ENTRY: 5990 ===
--- generated: f0388f26fac2
+-- generated: e024c2bc88ad
 NS.RegisterNamedMob(5990, {
     name = "Redstone Basilisk",
     subtitle = "Basilisk",
@@ -4331,7 +4238,6 @@ NS.RegisterNamedMob(5990, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Redstone Basilisks are basilisks found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83657,
@@ -4385,7 +4291,7 @@ NS.RegisterNamedMob("scorpling", {
 -- === END: scorpling ===
 
 -- === ENTRY: 8299 ===
--- generated: 1c3a1b0d313d
+-- generated: 962123fd4e44
 NS.RegisterNamedMob(8299, {
     name = "Spiteflayer",
     subtitle = "Vulture",
@@ -4398,7 +4304,6 @@ NS.RegisterNamedMob(8299, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Spiteflayer is a rare two-headed vulture found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37945,
@@ -4431,7 +4336,7 @@ NS.RegisterNamedMob(8299, {
 -- === END: 8299 ===
 
 -- === ENTRY: 73458 ===
--- generated: a6a2bd286c79
+-- generated: 34a35105ebd4
 NS.RegisterNamedMob(73458, {
     name = "Rukah the Machinist",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -4449,7 +4354,6 @@ NS.RegisterNamedMob(73458, {
     summary = [=[
         Rukah the Machinist is one of Gar'mak Bladetwist's orcish lieutenants, located outside of Nethergarde Keep in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pain Wrencher",
@@ -4485,7 +4389,7 @@ NS.RegisterNamedMob(73458, {
 -- === END: 73458 ===
 
 -- === ENTRY: 6005 ===
--- generated: 9554cfb9d54b
+-- generated: 110f39b88eb4
 NS.RegisterNamedMob(6005, {
     name = "Shadowsworn Thug",
     subtitle = "Shadowsworn",
@@ -4498,7 +4402,6 @@ NS.RegisterNamedMob(6005, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowsworn Thugs are orcs and jungle trolls found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3148,
@@ -4525,7 +4428,7 @@ NS.RegisterNamedMob(6005, {
 -- === END: 6005 ===
 
 -- === ENTRY: 73446 ===
--- generated: 0cef535a7410
+-- generated: db2a30213794
 NS.RegisterNamedMob(73446, {
     name = "Gar Steelcrush",
     subtitle = "Orc · Iron Horde, Ironmarch",
@@ -4543,7 +4446,6 @@ NS.RegisterNamedMob(73446, {
     summary = [=[
         Gar Steelcrush is an orc found at the Nethergarde Keep in the Blasted Lands. He is the leader of the newly taken Nethergarde Keep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153599,
@@ -4567,7 +4469,7 @@ NS.RegisterNamedMob(73446, {
 -- === END: 73446 ===
 
 -- === ENTRY: 78489 ===
--- generated: 5c987de5e396
+-- generated: fe7461a0d18e
 NS.RegisterNamedMob(78489, {
     name = "Snickerfang Pup",
     subtitle = "Hyena · Dreadmaul tribe, Iron Horde",
@@ -4584,7 +4486,6 @@ NS.RegisterNamedMob(78489, {
     summary = [=[
         Snickerfang Pups are hyenas found at Dreadmaul Post in the Blasted Lands. They serve as battle pets to Dreadmaul ogres, two pups are following each Dreadmaul Packmaster.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164479,
@@ -4598,7 +4499,7 @@ NS.RegisterNamedMob(78489, {
 -- === END: 78489 ===
 
 -- === ENTRY: 6006 ===
--- generated: 98f8201722ed
+-- generated: da394c11de7b
 NS.RegisterNamedMob(6006, {
     name = "Shadowsworn Adept",
     subtitle = "Shadowsworn",
@@ -4611,7 +4512,6 @@ NS.RegisterNamedMob(6006, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowsworn Adepts are human and undead members of the Shadowsworn found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75073,
@@ -4639,7 +4539,7 @@ NS.RegisterNamedMob(6006, {
 -- === END: 6006 ===
 
 -- === ENTRY: 41165 ===
--- generated: bd22e5e27231
+-- generated: 51b77a510be1
 NS.RegisterNamedMob(41165, {
     name = "Shahandana",
     subtitle = "Shivarra · Burning Legion",
@@ -4656,7 +4556,6 @@ NS.RegisterNamedMob(41165, {
     summary = [=[
         Shahandana is a shivarra that stands on a hill northeast of the Dark Portal in the Blasted Lands. She is speaking to a crowd of Enthralled Cultists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36040,
@@ -4703,7 +4602,7 @@ NS.RegisterNamedMob(41165, {
 -- === END: 41165 ===
 
 -- === ENTRY: 41191 ===
--- generated: 22202e2f5e97
+-- generated: 8096af87f160
 NS.RegisterNamedMob(41191, {
     name = "Shadowsworn Obstructor",
     subtitle = "Voidwalker · Shadowsworn",
@@ -4718,7 +4617,6 @@ NS.RegisterNamedMob(41191, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowsworn Obstructors are voidwalkers located in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Disrupt Ritual",
@@ -4731,7 +4629,7 @@ NS.RegisterNamedMob(41191, {
 -- === END: 41191 ===
 
 -- === ENTRY: 41267 ===
--- generated: 6822f8c32745
+-- generated: db92208e3816
 NS.RegisterNamedMob(41267, {
     name = "Spirit of Grol",
     subtitle = "Named Creature",
@@ -4744,7 +4642,6 @@ NS.RegisterNamedMob(41267, {
     summary = [=[
         Spirit of Grol is the spirit of the ogre Grol the Destroyer. He is awakened when his head on a pike is touched aboard one of the wrecks off shore of Shattershore in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84310,
@@ -4772,7 +4669,7 @@ NS.RegisterNamedMob(41267, {
 -- === END: 41267 ===
 
 -- === ENTRY: 42296 ===
--- generated: 5cae55646991
+-- generated: ea226ee0a345
 NS.RegisterNamedMob(42296, {
     name = "Shadowsworn Spellblade",
     subtitle = "Shadowsworn",
@@ -4785,7 +4682,6 @@ NS.RegisterNamedMob(42296, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowsworn Spellblades are orcs and jungle trolls located in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blast Wave",
@@ -4830,7 +4726,7 @@ NS.RegisterNamedMob(42296, {
 -- === END: 42296 ===
 
 -- === ENTRY: 6004 ===
--- generated: ebc460d0db3b
+-- generated: 55ee42246f96
 NS.RegisterNamedMob(6004, {
     name = "Shadowsworn Ritualist",
     subtitle = "Named Creature",
@@ -4844,7 +4740,6 @@ NS.RegisterNamedMob(6004, {
     summary = [=[
         Shadowsworn Ritualists are goblin, high elf, and jungle troll members of the Shadowsworn found in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84325,
@@ -4868,7 +4763,7 @@ NS.RegisterNamedMob(6004, {
 -- === END: 6004 ===
 
 -- === ENTRY: 5985 ===
--- generated: 737904a135a5
+-- generated: 7f7e1970b196
 NS.RegisterNamedMob(5985, {
     name = "Snickerfang Hyena",
     subtitle = "Hyena",
@@ -4882,7 +4777,6 @@ NS.RegisterNamedMob(5985, {
         { "Status", "Killable" },
     },
     summary = [=[Snickerfang Hyenas are hyenas found in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3149,
@@ -4918,7 +4812,7 @@ NS.RegisterNamedMob(5985, {
 -- === END: 5985 ===
 
 -- === ENTRY: 42297 ===
--- generated: ae1ed733f65a
+-- generated: 6cac2f5c09e4
 NS.RegisterNamedMob(42297, {
     name = "Shadowsworn Occultist",
     subtitle = "Shadowsworn",
@@ -4931,7 +4825,6 @@ NS.RegisterNamedMob(42297, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowsworn Occultists are undead and humans located in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Scorched Earth",
@@ -4948,7 +4841,7 @@ NS.RegisterNamedMob(42297, {
 -- === END: 42297 ===
 
 -- === ENTRY: 7846 ===
--- generated: 0462bea68142
+-- generated: 6e77cfcc3afd
 NS.RegisterNamedMob(7846, {
     name = "Teremus the Devourer",
     subtitle = "Black drake",
@@ -4964,7 +4857,6 @@ NS.RegisterNamedMob(7846, {
     summary = [=[
         Teremus the Devourer is a massive rare black drake that can be found flying around the Dark Portal in the Blasted Lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -5019,7 +4911,7 @@ NS.RegisterNamedMob(7846, {
 -- === END: 7846 ===
 
 -- === ENTRY: 42337 ===
--- generated: fc261ae18b67
+-- generated: 7e19f4b370b1
 NS.RegisterNamedMob(42337, {
     name = "Tainted Nightstalker",
     subtitle = "Bone spider",
@@ -5033,7 +4925,6 @@ NS.RegisterNamedMob(42337, {
         { "Status", "Killable" },
     },
     summary = [=[Tainted Nightstalkers are bone spiders found in the Tainted Forest in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84497,
@@ -5076,7 +4967,7 @@ NS.RegisterNamedMob(42337, {
 -- === END: 42337 ===
 
 -- === ENTRY: 42835 ===
--- generated: ad9b5fff7d6e
+-- generated: 1e8c5bcb7416
 NS.RegisterNamedMob(42835, {
     name = "Unstable Shroom",
     subtitle = "Mushroom",
@@ -5091,7 +4982,6 @@ NS.RegisterNamedMob(42835, {
     summary = [=[
         Unstable Shrooms are mushrooms summoned in Deepholm, Wetlands, Blasted Lands, Tol Barad, and Malorne's Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79826,
@@ -5105,7 +4995,7 @@ NS.RegisterNamedMob(42835, {
 -- === END: 42835 ===
 
 -- === ENTRY: 42336 ===
--- generated: 2e2ab6fc989a
+-- generated: c32b012e261c
 NS.RegisterNamedMob(42336, {
     name = "Tainted Black Bear",
     subtitle = "Plagued bear",
@@ -5118,7 +5008,6 @@ NS.RegisterNamedMob(42336, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Tainted Black Bears are black plagued bears found in Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84497,
@@ -5150,7 +5039,7 @@ NS.RegisterNamedMob(42336, {
 -- === END: 42336 ===
 
 -- === ENTRY: 82451 ===
--- generated: 906d4c303c83
+-- generated: eca12dbdae04
 NS.RegisterNamedMob(82451, {
     name = "Toothsmash the Annihilator",
     subtitle = "Ogre · Iron Horde, Ironmarch, Dreadmaul tribe",
@@ -5167,7 +5056,6 @@ NS.RegisterNamedMob(82451, {
     summary = [=[
         Toothsmash the Annihilator is an ogre located at the Dreadmaul Post in Blasted Lands. He leads the Dreadmaul tribe and was the one who contacted the Iron Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164531,
@@ -5185,7 +5073,7 @@ NS.RegisterNamedMob(82451, {
 -- === END: 82451 ===
 
 -- === ENTRY: 42334 ===
--- generated: 584d0c331fa3
+-- generated: cea426d9d21c
 NS.RegisterNamedMob(42334, {
     name = "Marl Wormthorn",
     subtitle = "Worgen · Burning Legion (unwillingly)",
@@ -5202,7 +5090,6 @@ NS.RegisterNamedMob(42334, {
     summary = [=[
         Marl Wormthorn is a worgen druid found at the Tainted Forest of Blasted Lands, and an old friend of Mayor Charlton Connisport.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33844,
@@ -5269,7 +5156,7 @@ NS.RegisterNamedMob(42334, {
 -- === END: 42334 ===
 
 -- === ENTRY: 107659 ===
--- generated: be5857988cde
+-- generated: 1c27ab59ddd0
 NS.RegisterNamedMob(107659, {
     name = "Veiled Fanatic",
     subtitle = "Human · Veiled Hand",
@@ -5287,7 +5174,6 @@ NS.RegisterNamedMob(107659, {
     summary = [=[
         Veiled Witnesses are humans briefly appearing at Altar of Storms in Blasted Lands, in Raven Hill in Duskwood, and in Stormwind City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183934,
@@ -5320,7 +5206,7 @@ NS.RegisterNamedMob(107659, {
 -- === END: 107659 ===
 
 -- === ENTRY: 107701 ===
--- generated: cb24815fdf48
+-- generated: 6336cb291b3a
 NS.RegisterNamedMob(107701, {
     name = "Veiled Witness",
     subtitle = "Human · Veiled Hand",
@@ -5338,7 +5224,6 @@ NS.RegisterNamedMob(107701, {
     summary = [=[
         Veiled Witnesses are humans briefly appearing at Altar of Storms in the Blasted Lands and in Stormwind Keep in Stormwind City. Some are found dead, and their blood is being drained by Caden Shadowgaze into a Blood Orb.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189992,
@@ -5400,7 +5285,7 @@ NS.RegisterNamedMob(41292, {
 -- === END: 41292 ===
 
 -- === ENTRY: 42338 ===
--- generated: c84a4073c41b
+-- generated: 5cc9cd037645
 NS.RegisterNamedMob(42338, {
     name = "Tainted Screecher",
     subtitle = "Vampire bat",
@@ -5413,7 +5298,6 @@ NS.RegisterNamedMob(42338, {
         { "Location", "Blasted Lands" },
     },
     summary = [=[Tainted Screechers are vampire bats located in the Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fatal Bite",
@@ -5434,7 +5318,7 @@ NS.RegisterNamedMob(42338, {
 -- === END: 42338 ===
 
 -- === ENTRY: 42359 ===
--- generated: edf69e00d4da
+-- generated: e1af1e71fc83
 NS.RegisterNamedMob(42359, {
     name = "Okril'lon Infantry",
     subtitle = "Orc · Orgrimmar, Okril'lon",
@@ -5448,7 +5332,6 @@ NS.RegisterNamedMob(42359, {
         { "Location", "Nethergarde Supply Camp, Blasted Lands" },
     },
     summary = [=[Okril'lon Infantries are orcs located in the Nethergarde Supply Camps of Blasted Lands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,

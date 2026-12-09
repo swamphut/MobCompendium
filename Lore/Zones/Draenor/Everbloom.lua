@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 86372 ===
--- generated: 6ee672459905
+-- generated: e00e7c110d13
 NS.RegisterNamedMob(86372, {
     name = "Melded Berserker",
     subtitle = "Infested",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(86372, {
         { "Status", "Killable" },
     },
     summary = [=[Melded Berserkers are botani-infested orcs found in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172578,
@@ -44,7 +43,7 @@ NS.RegisterNamedMob(86372, {
 -- === END: 86372 ===
 
 -- === ENTRY: 81864 ===
--- generated: 074806ced3fc
+-- generated: 10e025a82fd0
 NS.RegisterNamedMob(81864, {
     name = "Dreadpetal",
     subtitle = "Lasher",
@@ -58,7 +57,6 @@ NS.RegisterNamedMob(81864, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadpetals are lashers found in The Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164886,
@@ -72,7 +70,7 @@ NS.RegisterNamedMob(81864, {
 -- === END: 81864 ===
 
 -- === ENTRY: 81984 ===
--- generated: 49bbf7f6bd99
+-- generated: a61777a39e82
 NS.RegisterNamedMob(81984, {
     name = "Gnarlroot (Everbloom)",
     subtitle = "Draenor ancient",
@@ -86,7 +84,6 @@ NS.RegisterNamedMob(81984, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlroot is a Draenor ancient wandering the road leading to the Pools of Life in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169714,
@@ -102,7 +99,7 @@ NS.RegisterNamedMob(81984, {
 -- === END: 81984 ===
 
 -- === ENTRY: 83894 ===
--- generated: 3b630e0f796a
+-- generated: 8ed12c6cd709
 NS.RegisterNamedMob(83894, {
     name = "Dulhu",
     subtitle = "Infested",
@@ -119,7 +116,6 @@ NS.RegisterNamedMob(83894, {
     summary = [=[
         Dulhu is one of three bosses in the second encounter in the Everbloom dungeon. He used to be a alternate Blackrock clan orc.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Noxious Eruption",
@@ -158,7 +154,7 @@ NS.RegisterNamedMob(83894, {
 -- === END: 83894 ===
 
 -- === ENTRY: 81819 ===
--- generated: 06e5e2c65fdd
+-- generated: 58594383823b
 NS.RegisterNamedMob(81819, {
     name = "Everbloom Naturalist",
     subtitle = "Botani",
@@ -172,7 +168,6 @@ NS.RegisterNamedMob(81819, {
         { "Status", "Killable" },
     },
     summary = [=[Everbloom Naturalists are botani found in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164834,
@@ -186,7 +181,7 @@ NS.RegisterNamedMob(81819, {
 -- === END: 81819 ===
 
 -- === ENTRY: 81820 ===
--- generated: 09aa18183473
+-- generated: 191a8803dd23
 NS.RegisterNamedMob(81820, {
     name = "Everbloom Mender",
     subtitle = "Botani",
@@ -200,7 +195,6 @@ NS.RegisterNamedMob(81820, {
         { "Status", "Killable" },
     },
     summary = [=[Everbloom Menders are botani found in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164965,
@@ -229,7 +223,7 @@ NS.RegisterNamedMob(81820, {
 -- === END: 81820 ===
 
 -- === ENTRY: 84989 ===
--- generated: bceddb2aa613
+-- generated: 96495c9227ab
 NS.RegisterNamedMob(84989, {
     name = "Infested Icecaller",
     subtitle = "Human",
@@ -243,7 +237,6 @@ NS.RegisterNamedMob(84989, {
         { "Status", "Killable" },
     },
     summary = [=[Infested Icecallers are human frost mages found at the Violet Bluff in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169840,
@@ -266,7 +259,7 @@ NS.RegisterNamedMob(84989, {
 -- === END: 84989 ===
 
 -- === ENTRY: 81985 ===
--- generated: 162781f466d9
+-- generated: 2760cd2e5bf3
 NS.RegisterNamedMob(81985, {
     name = "Everbloom Cultivator",
     subtitle = "Botani",
@@ -280,7 +273,6 @@ NS.RegisterNamedMob(81985, {
         { "Status", "Killable" },
     },
     summary = [=[Everbloom Cultivators are botani found in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164973,
@@ -301,7 +293,7 @@ NS.RegisterNamedMob(81985, {
 -- === END: 81985 ===
 
 -- === ENTRY: 86552 ===
--- generated: f39fc4ebc499
+-- generated: 7e6f17a95a79
 NS.RegisterNamedMob(86552, {
     name = "Gorged Burster",
     subtitle = "Spider",
@@ -315,7 +307,6 @@ NS.RegisterNamedMob(86552, {
         { "Status", "Killable" },
     },
     summary = [=[Gorged Bursters are spiders located in Xeri'tac's Burrow in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173081,
@@ -348,7 +339,7 @@ NS.RegisterNamedMob(86552, {
 -- === END: 86552 ===
 
 -- === ENTRY: 84990 ===
--- generated: 0ff846c6b41d
+-- generated: c9fa554dc98c
 NS.RegisterNamedMob(84990, {
     name = "Addled Arcanomancer",
     subtitle = "Gnome",
@@ -362,7 +353,6 @@ NS.RegisterNamedMob(84990, {
         { "Status", "Killable" },
     },
     summary = [=[Addled Arcanomancers are gnome arcane mages found at the Violet Bluff in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169825,
@@ -383,7 +373,7 @@ NS.RegisterNamedMob(84990, {
 -- === END: 84990 ===
 
 -- === ENTRY: 86684 ===
--- generated: 9bdd433f9300
+-- generated: 43fb6bebd71b
 NS.RegisterNamedMob(86684, {
     name = "Feral Lasher",
     subtitle = "Lasher",
@@ -397,7 +387,6 @@ NS.RegisterNamedMob(86684, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Lashers are lashers summoned by Yalnu in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173563,
@@ -411,7 +400,7 @@ NS.RegisterNamedMob(86684, {
 -- === END: 86684 ===
 
 -- === ENTRY: 84957 ===
--- generated: 1526aedadfd9
+-- generated: c61a3fb8166e
 NS.RegisterNamedMob(84957, {
     name = "Putrid Pyromancer",
     subtitle = "Human",
@@ -425,7 +414,6 @@ NS.RegisterNamedMob(84957, {
         { "Status", "Killable" },
     },
     summary = [=[Putrid Pyromancers are human pyromancers found at the Violet Bluff in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169843,
@@ -448,7 +436,7 @@ NS.RegisterNamedMob(84957, {
 -- === END: 84957 ===
 
 -- === ENTRY: 85232 ===
--- generated: d2ab8a42f32c
+-- generated: 91040c57c1d7
 NS.RegisterNamedMob(85232, {
     name = "Infested Venomfang",
     subtitle = "Spider",
@@ -462,7 +450,6 @@ NS.RegisterNamedMob(85232, {
         { "Status", "Killable" },
     },
     summary = [=[Infested Venomfang is a spider wandering the road towards Xeri'tac's Burrow in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170411,
@@ -478,7 +465,7 @@ NS.RegisterNamedMob(85232, {
 -- === END: 85232 ===
 
 -- === ENTRY: 83892 ===
--- generated: 71d7b5106cb1
+-- generated: a2de2ec98381
 NS.RegisterNamedMob(83892, {
     name = "Life Warden Gola",
     subtitle = "Botani",
@@ -493,7 +480,6 @@ NS.RegisterNamedMob(83892, {
         { "Status", "Killable" },
     },
     summary = [=[Life Warden Gola is one of three bosses in the second encounter in the Everbloom dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Water Bolt",
@@ -518,7 +504,7 @@ NS.RegisterNamedMob(83892, {
 -- === END: 83892 ===
 
 -- === ENTRY: 84400 ===
--- generated: 0c9f2f324509
+-- generated: 86241f0bd476
 NS.RegisterNamedMob(84400, {
     name = "Flourishing Ancient",
     subtitle = "Draenor ancient",
@@ -532,7 +518,6 @@ NS.RegisterNamedMob(84400, {
         { "Status", "Killable" },
     },
     summary = [=[Flourishing Ancients are Draenor ancients summoned by Yalnu in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169929,
@@ -546,7 +531,7 @@ NS.RegisterNamedMob(84400, {
 -- === END: 84400 ===
 
 -- === ENTRY: 81638 ===
--- generated: ebe8af0015a7
+-- generated: 722ec51dff9e
 NS.RegisterNamedMob(81638, {
     name = "Aqueous Globule",
     subtitle = "Elemental",
@@ -563,7 +548,6 @@ NS.RegisterNamedMob(81638, {
     summary = [=[
         Aqueous Globules are spheres of water that spawn while Witherbark is out of Aqueous Energy. They will move towards him, and upon reaching him, 25 Aqueous Energy will be restored. When he reaches 100 Aqueous Energy, the phase ends and these stop spawning. If these come into contact with an Unchecked Growth, the growth will turn into a lasher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164538,
@@ -610,7 +594,7 @@ NS.RegisterNamedMob(84499, {
 -- === END: 84499 ===
 
 -- === ENTRY: 82039 ===
--- generated: 4528e16793b8
+-- generated: 31bcee88ddab
 NS.RegisterNamedMob(82039, {
     name = "Rockspine Stinger",
     subtitle = "Ravager wasp",
@@ -624,7 +608,6 @@ NS.RegisterNamedMob(82039, {
         { "Status", "Killable" },
     },
     summary = [=[Rockspine Stingers are ravager wasps found in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165123,
@@ -640,7 +623,7 @@ NS.RegisterNamedMob(82039, {
 -- === END: 82039 ===
 
 -- === ENTRY: 212981 ===
--- generated: 8d084442e5dd
+-- generated: 10bfb94f2f5f
 NS.RegisterNamedMob(212981, {
     name = "Hapless Assistant",
     subtitle = "Human · Dalaran",
@@ -657,7 +640,6 @@ NS.RegisterNamedMob(212981, {
     summary = [=[
         Hapless Assistants are humans who are infested by vines found at the Violet Bluff in the Everbloom. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427245,
@@ -671,7 +653,7 @@ NS.RegisterNamedMob(212981, {
 -- === END: 212981 ===
 
 -- === ENTRY: 83893 ===
--- generated: 00efea9d69a6
+-- generated: 3468dc7ba4ee
 NS.RegisterNamedMob(83893, {
     name = "Earthshaper Telu",
     subtitle = "Botani",
@@ -685,7 +667,6 @@ NS.RegisterNamedMob(83893, {
         { "Status", "Killable" },
     },
     summary = [=[Earthshaper Telu is one of three bosses in the second encounter in the Everbloom dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nature's Wrath",
@@ -714,7 +695,7 @@ NS.RegisterNamedMob(83893, {
 -- === END: 83893 ===
 
 -- === ENTRY: 81522 ===
--- generated: ab2af99c3ce3
+-- generated: 087c09ab6504
 NS.RegisterNamedMob(81522, {
     name = "Witherbark",
     subtitle = "Draenor ancient",
@@ -728,7 +709,6 @@ NS.RegisterNamedMob(81522, {
         { "Status", "Killable" },
     },
     summary = [=[Witherbark is the first boss of the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brittle Bark",
@@ -855,7 +835,7 @@ NS.RegisterNamedMob(81522, {
 -- === END: 81522 ===
 
 -- === ENTRY: 84554 ===
--- generated: 00a345d6b2bd
+-- generated: 657066c46f72
 NS.RegisterNamedMob(84554, {
     name = "Venom-Crazed Pale One",
     subtitle = "Pale orc",
@@ -869,7 +849,6 @@ NS.RegisterNamedMob(84554, {
         { "Status", "Killable" },
     },
     summary = [=[Venom-Crazed Pale Ones are pale orcs located in Xeri'tac's Burrow in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Inhale",
@@ -902,7 +881,7 @@ NS.RegisterNamedMob(84554, {
 -- === END: 84554 ===
 
 -- === ENTRY: 84767 ===
--- generated: 0e52ec8cbe53
+-- generated: cc9ce283c70c
 NS.RegisterNamedMob(84767, {
     name = "Twisted Abomination",
     subtitle = "Infested",
@@ -916,7 +895,6 @@ NS.RegisterNamedMob(84767, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Abominations are botani-infested orc brutes found in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169658,
@@ -945,7 +923,7 @@ NS.RegisterNamedMob(84767, {
 -- === END: 84767 ===
 
 -- === ENTRY: 82682 ===
--- generated: 0c7c7bc0dd61
+-- generated: 4ead437649d7
 NS.RegisterNamedMob(82682, {
     name = "Archmage Sol",
     subtitle = "Human",
@@ -960,7 +938,6 @@ NS.RegisterNamedMob(82682, {
         { "Status", "Killable" },
     },
     summary = [=[Archmage Sol is the penultimate boss of the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Parasitic Growth",
@@ -1103,7 +1080,7 @@ NS.RegisterNamedMob(82682, {
 -- === END: 82682 ===
 
 -- === ENTRY: 81983 ===
--- generated: 988cb894ae89
+-- generated: 6553a0a7dc40
 NS.RegisterNamedMob(81983, {
     name = "Verdant Mandragora",
     subtitle = "Mandragora",
@@ -1117,7 +1094,6 @@ NS.RegisterNamedMob(81983, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Mandragora is a mandragora found in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165093,
@@ -1237,7 +1213,7 @@ NS.RegisterNamedMob(84550, {
 -- === END: 84550 ===
 
 -- === ENTRY: 86547 ===
--- generated: 3cb153e0dea0
+-- generated: 572b6c7d47c5
 NS.RegisterNamedMob(86547, {
     name = "Venom Sprayer",
     subtitle = "Spider",
@@ -1251,7 +1227,6 @@ NS.RegisterNamedMob(86547, {
         { "Status", "Killable" },
     },
     summary = [=[Venom Sprayers are spiders located in Xeri'tac's Burrow in Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169218,
@@ -1279,7 +1254,7 @@ NS.RegisterNamedMob(86547, {
 -- === END: 86547 ===
 
 -- === ENTRY: yalnu ===
--- generated: 1f1c5a1aa050
+-- generated: fe10f9641a5e
 NS.RegisterNamedMob("yalnu", {
     name = "Yalnu",
     subtitle = "Genesaur",
@@ -1295,7 +1270,6 @@ NS.RegisterNamedMob("yalnu", {
     summary = [=[
         Yalnu is the final boss of the Everbloom dungeon, fought at the Kirin Tor camp situated at the outskirts of Stormwind City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Colossal Blow",
@@ -1468,7 +1442,7 @@ NS.RegisterNamedMob("yalnu", {
 -- === END: yalnu ===
 
 -- === ENTRY: 84552 ===
--- generated: 3a1769070077
+-- generated: 24c40451ec43
 NS.RegisterNamedMob(84552, {
     name = "Toxic Spiderling",
     subtitle = "Spider",
@@ -1482,7 +1456,6 @@ NS.RegisterNamedMob(84552, {
         { "Status", "Killable" },
     },
     summary = [=[Toxic Spiderlings are spiders located in Xeri'tac's Burrow in the Everbloom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169218,
@@ -1505,7 +1478,7 @@ NS.RegisterNamedMob(84552, {
 -- === END: 84552 ===
 
 -- === ENTRY: 81564 ===
--- generated: e6873c4acb04
+-- generated: e60fb1f8a111
 NS.RegisterNamedMob(81564, {
     name = "Unchecked Growth",
     subtitle = "Lasher",
@@ -1522,7 +1495,6 @@ NS.RegisterNamedMob(81564, {
     summary = [=[
         Unchecked Growths are viney growths that are summoned by Witherbark at the Pools of Life in the Everbloom. When an Aqueous Globule comes into contact with one, the growth turns into a lasher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164294,

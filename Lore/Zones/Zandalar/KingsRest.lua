@@ -23,7 +23,7 @@ NS.RegisterNamedMob(137591, {
 -- === END: 137591 ===
 
 -- === ENTRY: 133935 ===
--- generated: 2eb2530ca671
+-- generated: b154568296d0
 NS.RegisterNamedMob(133935, {
     name = "Animated Guardian",
     subtitle = "Zandalari golem",
@@ -37,7 +37,6 @@ NS.RegisterNamedMob(133935, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Guardian is a Zandalari golem located in the Hall of Honored Dead in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270016,
@@ -66,7 +65,7 @@ NS.RegisterNamedMob(133935, {
 -- === END: 133935 ===
 
 -- === ENTRY: 135406 ===
--- generated: dfa3a3c665c1
+-- generated: 83990a6a4297
 NS.RegisterNamedMob(135406, {
     name = "Animated Gold",
     subtitle = "Ooze",
@@ -80,7 +79,6 @@ NS.RegisterNamedMob(135406, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Golds are oozes located in Lustrous Apse in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265991,
@@ -129,7 +127,7 @@ NS.RegisterNamedMob(135470, {
 -- === END: 135470 ===
 
 -- === ENTRY: 140123 ===
--- generated: 58926cf9a541
+-- generated: 31bc55733649
 NS.RegisterNamedMob(140123, {
     name = "Weaponmaster Halu",
     subtitle = "Zandalari troll",
@@ -145,7 +143,6 @@ NS.RegisterNamedMob(140123, {
     summary = [=[
         Weaponmaster Halu is a Zandalari troll mummy located in the Hall of Honored Dead in Kings' Rest. In life, he was a weaponmaster that taught Rastakhan's father and Rastakhan himself.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275023,
@@ -263,7 +260,7 @@ NS.RegisterNamedMob(136160, {
 -- === END: 136160 ===
 
 -- === ENTRY: 141890 ===
--- generated: dd2dd6037188
+-- generated: 10816a6038de
 NS.RegisterNamedMob(141890, {
     name = "Lord Azi",
     subtitle = "Zandalari troll · Kingsguard",
@@ -278,7 +275,6 @@ NS.RegisterNamedMob(141890, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Azi is a Zandalari troll located in the Crypt of the First King in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277485,
@@ -301,7 +297,7 @@ NS.RegisterNamedMob(141890, {
 -- === END: 141890 ===
 
 -- === ENTRY: 270502 ===
--- generated: aeb14b82a0c4
+-- generated: f7f6ff30103a
 NS.RegisterNamedMob(270502, {
     name = "Half-Finished Mummy",
     subtitle = "Named Creature",
@@ -316,7 +312,6 @@ NS.RegisterNamedMob(270502, {
     summary = [=[
         Half-Finished Mummies are Zandalari troll mummies located in the Chamber of Eternal Preservation in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267763,
@@ -330,7 +325,7 @@ NS.RegisterNamedMob(270502, {
 -- === END: 270502 ===
 
 -- === ENTRY: 137484 ===
--- generated: 6145953477e0
+-- generated: 939391e255d4
 NS.RegisterNamedMob(137484, {
     name = "King A'akul",
     subtitle = "Zandalari troll · Zandalari Empire",
@@ -351,7 +346,6 @@ NS.RegisterNamedMob(137484, {
 
         The time of his rule is unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270865,
@@ -371,7 +365,7 @@ NS.RegisterNamedMob(137484, {
 -- === END: 137484 ===
 
 -- === ENTRY: 141896 ===
--- generated: 987fdda41bf0
+-- generated: a65fe0c6b5d6
 NS.RegisterNamedMob(141896, {
     name = "Lady Ha'ti",
     subtitle = "Zandalari troll · Kingsguard",
@@ -386,7 +380,6 @@ NS.RegisterNamedMob(141896, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Ha'ti is a Zandalari troll located in the Crypt of the First King in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277485,
@@ -414,7 +407,7 @@ NS.RegisterNamedMob(141896, {
 -- === END: 141896 ===
 
 -- === ENTRY: 135192 ===
--- generated: c733c1ffa406
+-- generated: 2545583fc8d7
 NS.RegisterNamedMob(135192, {
     name = "Honored Raptor",
     subtitle = "Undead raptor",
@@ -430,7 +423,6 @@ NS.RegisterNamedMob(135192, {
     summary = [=[
         Honored Raptors are undead raptors located in the Hall of Honored Dead and Halls of Ash in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270500,
@@ -479,7 +471,7 @@ NS.RegisterNamedMob(135475, {
 -- === END: 135475 ===
 
 -- === ENTRY: 137473 ===
--- generated: 61ce60cf24dd
+-- generated: ddcd86f8e5b1
 NS.RegisterNamedMob(137473, {
     name = "Guard Captain Atu",
     subtitle = "Skeletal troll",
@@ -495,7 +487,6 @@ NS.RegisterNamedMob(137473, {
     summary = [=[
         Guard Captain Atu is a skeletal troll guard captain located in the Sepulcher of the Dahazi in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270084,
@@ -509,7 +500,7 @@ NS.RegisterNamedMob(137473, {
 -- === END: 137473 ===
 
 -- === ENTRY: 137989 ===
--- generated: b3da0b626782
+-- generated: 42263c740230
 NS.RegisterNamedMob(137989, {
     name = "Embalming Fluid (Kings' Rest)",
     subtitle = "Ooze",
@@ -523,7 +514,6 @@ NS.RegisterNamedMob(137989, {
         { "Status", "Killable" },
     },
     summary = [=[Embalming Fluids are oozes located in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271563,
@@ -544,7 +534,7 @@ NS.RegisterNamedMob(137989, {
 -- === END: 137989 ===
 
 -- === ENTRY: 137969 ===
--- generated: 8f277b6b7980
+-- generated: 64f9a7328a99
 NS.RegisterNamedMob(137969, {
     name = "Interment Construct",
     subtitle = "Zandalari golem",
@@ -560,7 +550,6 @@ NS.RegisterNamedMob(137969, {
     summary = [=[
         Interment Constructs are Zandalari golems located in the Chamber of Eternal Preservation in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271555,
@@ -583,7 +572,7 @@ NS.RegisterNamedMob(137969, {
 -- === END: 137969 ===
 
 -- === ENTRY: 135231 ===
--- generated: d803f3ad62f1
+-- generated: 4242b0360953
 NS.RegisterNamedMob(135231, {
     name = "Ghostly Brute",
     subtitle = "Dire troll",
@@ -597,7 +586,6 @@ NS.RegisterNamedMob(135231, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostly Brutes are Zandalari dire troll ghosts located in the Halls of Ash in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270514,
@@ -611,7 +599,7 @@ NS.RegisterNamedMob(135231, {
 -- === END: 135231 ===
 
 -- === ENTRY: 137485 ===
--- generated: 6f282159cd9a
+-- generated: a60a7903930e
 NS.RegisterNamedMob(137485, {
     name = "Bloodsworn Assassin",
     subtitle = "Skeletal troll",
@@ -627,7 +615,6 @@ NS.RegisterNamedMob(137485, {
     summary = [=[
         Bloodsworn Assassins are skeletal trolls summoned by King A'akul in the Sepulcher of the Dahazi in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270872,
@@ -648,7 +635,7 @@ NS.RegisterNamedMob(137485, {
 -- === END: 137485 ===
 
 -- === ENTRY: 136264 ===
--- generated: dfd685a31617
+-- generated: a9eba2ea0bd3
 NS.RegisterNamedMob(136264, {
     name = "Finished Mummy",
     subtitle = "Named Creature",
@@ -662,7 +649,6 @@ NS.RegisterNamedMob(136264, {
     summary = [=[
         Finished Mummies are Zandalari troll mummies located in the Chamber of Eternal Preservation in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267763,
@@ -676,7 +662,7 @@ NS.RegisterNamedMob(136264, {
 -- === END: 136264 ===
 
 -- === ENTRY: 137020 ===
--- generated: edeafc88a86d
+-- generated: befc2914705b
 NS.RegisterNamedMob(137020, {
     name = "Shadow of Zul",
     subtitle = "Projection",
@@ -693,7 +679,6 @@ NS.RegisterNamedMob(137020, {
     summary = [=[
         Shadow of Zul is a projection of Prophet Zul located throughout Kings' Rest. He is fought at the Crypt of the First King, before encountering King Dazar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271640,
@@ -714,7 +699,7 @@ NS.RegisterNamedMob(137020, {
 -- === END: 137020 ===
 
 -- === ENTRY: 134331 ===
--- generated: 4f400bb09be0
+-- generated: 80191bae4df7
 NS.RegisterNamedMob(134331, {
     name = "King Rahu'ai",
     subtitle = "Zandalari troll · Zandalari Empire",
@@ -735,7 +720,6 @@ NS.RegisterNamedMob(134331, {
 
         The time of his rule is unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270889,
@@ -758,7 +742,7 @@ NS.RegisterNamedMob(134331, {
 -- === END: 134331 ===
 
 -- === ENTRY: 135167 ===
--- generated: a5906abdc438
+-- generated: 6c2c24a6abe1
 NS.RegisterNamedMob(135167, {
     name = "Spectral Berserker",
     subtitle = "Zandalari troll",
@@ -772,7 +756,6 @@ NS.RegisterNamedMob(135167, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Berserkers are Zandalari troll ghosts located in the Halls of Ash in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270482,
@@ -793,7 +776,7 @@ NS.RegisterNamedMob(135167, {
 -- === END: 135167 ===
 
 -- === ENTRY: 134157 ===
--- generated: 733ffaea2634
+-- generated: dca3747fa87c
 NS.RegisterNamedMob(134157, {
     name = "Shadow-Borne Warrior",
     subtitle = "Troll spectre",
@@ -807,7 +790,6 @@ NS.RegisterNamedMob(134157, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow-Borne Warriors are troll spectres located in the Lustrous Apse in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269931,
@@ -823,7 +805,7 @@ NS.RegisterNamedMob(134157, {
 -- === END: 134157 ===
 
 -- === ENTRY: 135204 ===
--- generated: d0e00f6507a9
+-- generated: e7553c7454d4
 NS.RegisterNamedMob(135204, {
     name = "Phantom Hex Priest",
     subtitle = "Zandalari troll",
@@ -838,7 +820,6 @@ NS.RegisterNamedMob(135204, {
         { "Status", "Killable" },
     },
     summary = [=[Phantom Hex Priests are Zandalari troll ghosts located in the Hall of Honored Dead in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270492,
@@ -859,7 +840,7 @@ NS.RegisterNamedMob(135204, {
 -- === END: 135204 ===
 
 -- === ENTRY: 134739 ===
--- generated: d47f39562e50
+-- generated: ab3feeae8074
 NS.RegisterNamedMob(134739, {
     name = "Purification Construct",
     subtitle = "Zandalari golem",
@@ -873,7 +854,6 @@ NS.RegisterNamedMob(134739, {
         { "Status", "Killable" },
     },
     summary = [=[Purification Constructs are Zandalari golems located in the Hall of Honored Dead in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270284,
@@ -914,7 +894,7 @@ NS.RegisterNamedMob(134994, {
 -- === END: 134994 ===
 
 -- === ENTRY: 134174 ===
--- generated: 5a9a467f0978
+-- generated: 9258470bb866
 NS.RegisterNamedMob(134174, {
     name = "Risen Hexer",
     subtitle = "Troll lich",
@@ -928,7 +908,6 @@ NS.RegisterNamedMob(134174, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Hexers are troll liches located in the Lustrous Apse in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269973,
@@ -952,7 +931,7 @@ NS.RegisterNamedMob(134174, {
 -- === END: 134174 ===
 
 -- === ENTRY: 141806 ===
--- generated: f7f210fbfc3b
+-- generated: c4709b2938f3
 NS.RegisterNamedMob(141806, {
     name = "Malfunctioning Construct (Kings' Rest)",
     subtitle = "Zandalari golem",
@@ -968,7 +947,6 @@ NS.RegisterNamedMob(141806, {
     summary = [=[
         Malfunctioning Constructs are Zandalari golems located in the Chamber of Eternal Preservation in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277206,
@@ -1044,7 +1022,7 @@ NS.RegisterNamedMob(134993, {
 -- === END: 134993 ===
 
 -- === ENTRY: 136984 ===
--- generated: ef67ed337cd6
+-- generated: 90f712a9fbf9
 NS.RegisterNamedMob(136984, {
     name = "Reban",
     subtitle = "Ravasaur",
@@ -1060,7 +1038,6 @@ NS.RegisterNamedMob(136984, {
     summary = [=[
         Reban is an undead ravasaur and one of King Dazar's dear pets, the other being T'zala, found in the Crypt of the First King in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269231,
@@ -1076,7 +1053,7 @@ NS.RegisterNamedMob(136984, {
 -- === END: 136984 ===
 
 -- === ENTRY: 134251 ===
--- generated: bcee5f7a49f5
+-- generated: 907e651210c8
 NS.RegisterNamedMob(134251, {
     name = "Seneschal M'bara",
     subtitle = "Skeletal troll",
@@ -1090,7 +1067,6 @@ NS.RegisterNamedMob(134251, {
         { "Status", "Killable" },
     },
     summary = [=[Seneschal M'bara is a skeletal troll located in the Sepulcher of the Dahazi in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270901,
@@ -1106,7 +1082,7 @@ NS.RegisterNamedMob(134251, {
 -- === END: 134251 ===
 
 -- === ENTRY: 134158 ===
--- generated: e76c6d592313
+-- generated: ba552a1d7adb
 NS.RegisterNamedMob(134158, {
     name = "Shadow-Borne Champion",
     subtitle = "Troll spectre",
@@ -1120,7 +1096,6 @@ NS.RegisterNamedMob(134158, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow-Borne Champions are troll spectres located in the Lustrous Apse in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269976,
@@ -1141,7 +1116,7 @@ NS.RegisterNamedMob(134158, {
 -- === END: 134158 ===
 
 -- === ENTRY: 137487 ===
--- generated: 34784ed7d529
+-- generated: 753fcb2ca44b
 NS.RegisterNamedMob(137487, {
     name = "Skeletal Hunting Raptor",
     subtitle = "Skeletal raptor",
@@ -1157,7 +1132,6 @@ NS.RegisterNamedMob(137487, {
     summary = [=[
         Skeletal Hunting Raptors are skeletal raptors located at the Sepulcher of the Dahazi in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270500,
@@ -1173,7 +1147,7 @@ NS.RegisterNamedMob(137487, {
 -- === END: 137487 ===
 
 -- === ENTRY: 133943 ===
--- generated: 9e0c5c3199e2
+-- generated: 1f7233f5c395
 NS.RegisterNamedMob(133943, {
     name = "Minion of Zul",
     subtitle = "Fleshbeast",
@@ -1189,7 +1163,6 @@ NS.RegisterNamedMob(133943, {
     summary = [=[
         Minions of Zul are fleshbeasts located in the Hall of Honored Dead and Lustrous Apse in Kings' Rest, and in Uldir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269935,
@@ -1208,7 +1181,7 @@ NS.RegisterNamedMob(133943, {
 -- === END: 133943 ===
 
 -- === ENTRY: 137486 ===
--- generated: 7aa84f4e9d24
+-- generated: 3cbb82ae1bf1
 NS.RegisterNamedMob(137486, {
     name = "Queen Patlaa",
     subtitle = "Zandalari troll · Zandalari Empire",
@@ -1229,7 +1202,6 @@ NS.RegisterNamedMob(137486, {
 
         The time of her rule is unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270930,
@@ -1254,7 +1226,7 @@ NS.RegisterNamedMob(137486, {
 -- === END: 137486 ===
 
 -- === ENTRY: 135235 ===
--- generated: 5e4ba2a7356a
+-- generated: 675f4b04fa37
 NS.RegisterNamedMob(135235, {
     name = "Spectral Beastmaster",
     subtitle = "Named Creature",
@@ -1268,7 +1240,6 @@ NS.RegisterNamedMob(135235, {
     summary = [=[
         Spectral Beastmasters are Zandalari troll ghosts located in the Hall of Honored Dead in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270506,
@@ -1292,7 +1263,7 @@ NS.RegisterNamedMob(135235, {
 -- === END: 135235 ===
 
 -- === ENTRY: 137474 ===
--- generated: 02a42d973342
+-- generated: ae97eeb3e04c
 NS.RegisterNamedMob(137474, {
     name = "King Timalji",
     subtitle = "Zandalari troll · Zandalari Empire",
@@ -1313,7 +1284,6 @@ NS.RegisterNamedMob(137474, {
 
         The time of his rule is unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270927,
@@ -1333,7 +1303,7 @@ NS.RegisterNamedMob(137474, {
 -- === END: 137474 ===
 
 -- === ENTRY: 137478 ===
--- generated: 17f333a52221
+-- generated: 985ee11e6ef3
 NS.RegisterNamedMob(137478, {
     name = "Queen Wasi",
     subtitle = "Zandalari troll · Zandalari Empire",
@@ -1354,7 +1324,6 @@ NS.RegisterNamedMob(137478, {
 
         The time of her rule is unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270920,
@@ -1405,7 +1374,7 @@ NS.RegisterNamedMob(135322, {
 -- === END: 135322 ===
 
 -- === ENTRY: 135239 ===
--- generated: 7c460587556e
+-- generated: 49cccaba50ab
 NS.RegisterNamedMob(135239, {
     name = "Spectral Witch Doctor",
     subtitle = "Zandalari troll",
@@ -1421,7 +1390,6 @@ NS.RegisterNamedMob(135239, {
     summary = [=[
         Spectral Witch Doctors are Zandalari troll ghosts located in the Hall of Honored Dead in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270499,
@@ -1475,7 +1443,7 @@ NS.RegisterNamedMob(135472, {
 -- === END: 135472 ===
 
 -- === ENTRY: 136976 ===
--- generated: 11e4b5cf9146
+-- generated: 90f52209ca15
 NS.RegisterNamedMob(136976, {
     name = "T'zala",
     subtitle = "Ravasaur",
@@ -1491,7 +1459,6 @@ NS.RegisterNamedMob(136976, {
     summary = [=[
         T'zala is an undead ravasaur companion of King Dazar found in Kings' Rest, the other being Reban, found in the Crypt of the First King in Kings' Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269369,
@@ -1510,7 +1477,7 @@ NS.RegisterNamedMob(136976, {
 -- === END: 136976 ===
 
 -- === ENTRY: 141929 ===
--- generated: 6e228c439e43
+-- generated: 787c53a5fd86
 NS.RegisterNamedMob(141929, {
     name = "Wise Tu'aka",
     subtitle = "Zandalari troll · Kingsguard",
@@ -1525,7 +1492,6 @@ NS.RegisterNamedMob(141929, {
         { "Status", "Killable" },
     },
     summary = [=[Wise Tu'aka is a Zandalari troll located in the Crypt of the First King in Kings' Rest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277485,

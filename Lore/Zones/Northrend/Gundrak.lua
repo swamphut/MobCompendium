@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 29830 ===
--- generated: 3429e14b7061
+-- generated: c6dc333f9a51
 NS.RegisterNamedMob(29830, {
     name = "Living Mojo",
     subtitle = "Water elemental",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(29830, {
         { "Location", "Gundrak" },
     },
     summary = [=[Living Mojo is a water elemental mob that can be found in the snake pit of Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55627,
@@ -38,7 +37,7 @@ NS.RegisterNamedMob(29830, {
 -- === END: 29830 ===
 
 -- === ENTRY: 29874 ===
--- generated: 2a308754e035
+-- generated: 1623318b7711
 NS.RegisterNamedMob(29874, {
     name = "Drakkari Inciter",
     subtitle = "Ice troll · Drakkari tribe",
@@ -53,7 +52,6 @@ NS.RegisterNamedMob(29874, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Inciters are ice trolls found in Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15580,
@@ -87,7 +85,7 @@ NS.RegisterNamedMob(29637, {
 -- === END: 29637 ===
 
 -- === ENTRY: 29836 ===
--- generated: 406a67177bd0
+-- generated: 71fa99110fa7
 NS.RegisterNamedMob(29836, {
     name = "Drakkari Battle Rider",
     subtitle = "Ice troll · Drakkari tribe",
@@ -102,7 +100,6 @@ NS.RegisterNamedMob(29836, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Battle Riders are ice trolls found in Gundrak, riding on top of a Drakkari Rhino.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58967,
@@ -198,7 +195,7 @@ NS.RegisterNamedMob(29307, {
 -- === END: 29307 ===
 
 -- === ENTRY: 29826 ===
--- generated: 474a5aa88381
+-- generated: dce5e909d96a
 NS.RegisterNamedMob(29826, {
     name = "Drakkari Medicine Man",
     subtitle = "Ice troll · Drakkari tribe",
@@ -213,7 +210,6 @@ NS.RegisterNamedMob(29826, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Medicine Men are ice trolls found in Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55598,
@@ -266,7 +262,7 @@ NS.RegisterNamedMob(29630, {
 -- === END: 29630 ===
 
 -- === ENTRY: 29829 ===
--- generated: ae1e5086054e
+-- generated: 1456c99a3dbe
 NS.RegisterNamedMob(29829, {
     name = "Drakkari Earthshaker",
     subtitle = "Dire troll · Drakkari tribe",
@@ -281,7 +277,6 @@ NS.RegisterNamedMob(29829, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Earthshakers are dire trolls located in Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58969,
@@ -305,7 +300,7 @@ NS.RegisterNamedMob(29829, {
 -- === END: 29829 ===
 
 -- === ENTRY: 29982 ===
--- generated: 88bd8b0d2636
+-- generated: 75bc86b9b012
 NS.RegisterNamedMob(29982, {
     name = "Drakkari Raider",
     subtitle = "Ice troll · Drakkari tribe",
@@ -320,7 +315,6 @@ NS.RegisterNamedMob(29982, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Raiders are ice trolls found in Gundrak, riding on top of a Drakkari Rhino.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -334,7 +328,7 @@ NS.RegisterNamedMob(29982, {
 -- === END: 29982 ===
 
 -- === ENTRY: 29304 ===
--- generated: 59aff6cbe077
+-- generated: 87b07a7de6dc
 NS.RegisterNamedMob(29304, {
     name = "Slad'ran",
     subtitle = "Ice troll · Drakkari tribe",
@@ -355,7 +349,6 @@ NS.RegisterNamedMob(29304, {
 
         For a time, he, Moorabi and Gal'darah held Gundrak. He stood guard over the Den of Sseratus within the subterranean chambers of Gundrak, where he was killed by the adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59839,
@@ -454,7 +447,7 @@ NS.RegisterNamedMob(29304, {
 -- === END: 29304 ===
 
 -- === ENTRY: 29820 ===
--- generated: d7e6c470129c
+-- generated: 622accbc6fd2
 NS.RegisterNamedMob(29820, {
     name = "Drakkari God Hunter",
     subtitle = "Ice troll · Drakkari tribe",
@@ -469,7 +462,6 @@ NS.RegisterNamedMob(29820, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari God Hunters are ice trolls found in Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58973,
@@ -503,7 +495,7 @@ NS.RegisterNamedMob(29820, {
 -- === END: 29820 ===
 
 -- === ENTRY: 29832 ===
--- generated: a082642948d2
+-- generated: 343059befad0
 NS.RegisterNamedMob(29832, {
     name = "Drakkari Golem",
     subtitle = "Drakkari golem · Drakkari tribe",
@@ -520,7 +512,6 @@ NS.RegisterNamedMob(29832, {
     summary = [=[
         Drakkari Golems are golems built by the Drakkari ice trolls. They can be found in the same room as Drakkari Colossus in Gundrak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55633,
@@ -550,7 +541,7 @@ NS.RegisterNamedMob(29832, {
 -- === END: 29832 ===
 
 -- === ENTRY: 29819 ===
--- generated: 0dc73018fdc1
+-- generated: 14b14dc33d39
 NS.RegisterNamedMob(29819, {
     name = "Drakkari Lancer",
     subtitle = "Ice troll · Drakkari tribe",
@@ -565,7 +556,6 @@ NS.RegisterNamedMob(29819, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Lancers are ice trolls located inside Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -593,7 +583,7 @@ NS.RegisterNamedMob(29819, {
 -- === END: 29819 ===
 
 -- === ENTRY: 29931 ===
--- generated: 36a4178253be
+-- generated: a4c98f7360e2
 NS.RegisterNamedMob(29931, {
     name = "Drakkari Rhino",
     subtitle = "Rhino · Drakkari tribe",
@@ -610,7 +600,6 @@ NS.RegisterNamedMob(29931, {
     summary = [=[
         Drakkari Rhinos are rhinos located in Gundrak. They carry Drakkari Raiders and Drakkari Battle Riders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58991,
@@ -776,7 +765,7 @@ NS.RegisterNamedMob(29306, {
 -- === END: 29306 ===
 
 -- === ENTRY: 29932 ===
--- generated: 65b38622163f
+-- generated: 7b8ba31c2a3c
 NS.RegisterNamedMob(29932, {
     name = "Eck the Ferocious",
     subtitle = "Gorloc",
@@ -792,7 +781,6 @@ NS.RegisterNamedMob(29932, {
     summary = [=[
         Eck the Ferocious is a gorloc boss found in Gundrak, an instance in Zul'Drak. He is only found on heroic difficulty. Follow the passage in the wall opposite the altar in Moorabi's room to reach him. (Moorabi must be killed for this door to open.)
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55813,
@@ -864,7 +852,7 @@ NS.RegisterNamedMob(29834, {
 -- === END: 29834 ===
 
 -- === ENTRY: 29920 ===
--- generated: 65fe232973d5
+-- generated: c706af7b47dd
 NS.RegisterNamedMob(29920, {
     name = "Ruins Dweller",
     subtitle = "Gorloc",
@@ -878,7 +866,6 @@ NS.RegisterNamedMob(29920, {
         { "Status", "Killable" },
     },
     summary = [=[Ruins Dwellers are gorlocs located in the Shrine of Eck in Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55643,
@@ -897,7 +884,7 @@ NS.RegisterNamedMob(29920, {
 -- === END: 29920 ===
 
 -- === ENTRY: 29822 ===
--- generated: 9b35d5b48755
+-- generated: c140696f39dc
 NS.RegisterNamedMob(29822, {
     name = "Drakkari Fire Weaver",
     subtitle = "Ice troll · Drakkari tribe",
@@ -912,7 +899,6 @@ NS.RegisterNamedMob(29822, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Fire Weavers are ice trolls found in Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61362,
@@ -940,7 +926,7 @@ NS.RegisterNamedMob(29822, {
 -- === END: 29822 ===
 
 -- === ENTRY: 29713 ===
--- generated: 5811de4ebc92
+-- generated: 896acaff2df9
 NS.RegisterNamedMob(29713, {
     name = "Slad'ran Constrictor",
     subtitle = "Snake",
@@ -953,7 +939,6 @@ NS.RegisterNamedMob(29713, {
         { "Location", "Den of Sseratus, Gundrak" },
     },
     summary = [=[Slad'ran Constrictors are snakes summoned by Slad'ran in the Den of Sseratus in Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55093,
@@ -995,7 +980,7 @@ NS.RegisterNamedMob(29768, {
 -- === END: 29768 ===
 
 -- === ENTRY: 29680 ===
--- generated: 6c3bdc1c5539
+-- generated: f63ae7bbd43a
 NS.RegisterNamedMob(29680, {
     name = "Slad'ran Viper",
     subtitle = "Viper",
@@ -1009,7 +994,6 @@ NS.RegisterNamedMob(29680, {
         { "Status", "Killable" },
     },
     summary = [=[Slad'ran Vipers are snakes summoned by Slad'ran in the Den of Sseratus in Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54987,
@@ -1025,7 +1009,7 @@ NS.RegisterNamedMob(29680, {
 -- === END: 29680 ===
 
 -- === ENTRY: 29774 ===
--- generated: 448d6eab60d0
+-- generated: 8a0d4c367d2c
 NS.RegisterNamedMob(29774, {
     name = "Spitting Cobra",
     subtitle = "Snake",
@@ -1038,7 +1022,6 @@ NS.RegisterNamedMob(29774, {
         { "Location", "Gundrak" },
     },
     summary = [=[Spitting Cobras are snakes found in Gundrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55703,

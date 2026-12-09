@@ -261,7 +261,7 @@ NS.RegisterNamedMob(244761, {
 -- === END: 244761 ===
 
 -- === ENTRY: 240435 ===
--- generated: 0ca3a6f7d5b1
+-- generated: 8c6725ec90be
 NS.RegisterNamedMob(240435, {
     name = "Imperator Averzian",
     subtitle = "Domanaar · Devouring Host",
@@ -275,7 +275,6 @@ NS.RegisterNamedMob(240435, {
         { "Location", "The Approach, Voidspire" },
     },
     summary = [=[Imperator Averzian is a boss in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251361,
@@ -558,7 +557,7 @@ NS.RegisterNamedMob(240435, {
 -- === END: 240435 ===
 
 -- === ENTRY: 250589 ===
--- generated: 328fd8b3ca4f
+-- generated: 1592057dfa4b
 NS.RegisterNamedMob(250589, {
     name = "Lightblinded Vanguard",
     subtitle = "Named Creature",
@@ -572,7 +571,6 @@ NS.RegisterNamedMob(250589, {
     summary = [=[
         Lightblinded Vanguard is a boss encounter in the Voidspire. It consists of Commander Venel Lightblood, General Amias Bellamy, and War Chaplain Senn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1276243,
@@ -1138,7 +1136,7 @@ NS.RegisterNamedMob(254173, {
 -- === END: 254173 ===
 
 -- === ENTRY: 240548 ===
--- generated: 9fc95c6b9b3a
+-- generated: 5104ffbb15f2
 NS.RegisterNamedMob(240548, {
     name = "Abyssal Caller",
     subtitle = "Voidcaller",
@@ -1153,7 +1151,6 @@ NS.RegisterNamedMob(240548, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Callers are voidcallers located in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1228325,
@@ -1179,7 +1176,7 @@ NS.RegisterNamedMob(240548, {
 -- === END: 240548 ===
 
 -- === ENTRY: 245746 ===
--- generated: 412d743c77ff
+-- generated: a612c29c5d35
 NS.RegisterNamedMob(245746, {
     name = "Abyssal Reaver",
     subtitle = "Void ethereal · Shadowguard",
@@ -1194,7 +1191,6 @@ NS.RegisterNamedMob(245746, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Reavers are void ethereals located in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239414,
@@ -1232,7 +1228,7 @@ NS.RegisterNamedMob(241685, {
 -- === END: 241685 ===
 
 -- === ENTRY: 259918 ===
--- generated: fe4121025361
+-- generated: fe831c5fa513
 NS.RegisterNamedMob(259918, {
     name = "Devouring Darkcaller (Voidspire)",
     subtitle = "Voidlord",
@@ -1246,7 +1242,6 @@ NS.RegisterNamedMob(259918, {
         { "Status", "Killable" },
     },
     summary = [=[Devouring Darkcallers are voidlords located in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1282013,
@@ -1270,7 +1265,7 @@ NS.RegisterNamedMob(259918, {
 -- === END: 259918 ===
 
 -- === ENTRY: 257849 ===
--- generated: b1da49f2becf
+-- generated: 37f0a36eed2f
 NS.RegisterNamedMob(257849, {
     name = "Entropy Wielder (Voidspire)",
     subtitle = "Voidcaller",
@@ -1284,7 +1279,6 @@ NS.RegisterNamedMob(257849, {
         { "Status", "Killable" },
     },
     summary = [=[Entropy Wielders are voidcallers located in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1228330,
@@ -1303,7 +1297,7 @@ NS.RegisterNamedMob(257849, {
 -- === END: 257849 ===
 
 -- === ENTRY: 240854 ===
--- generated: 78884f68eb0d
+-- generated: 6c30535ed84c
 NS.RegisterNamedMob(240854, {
     name = "Ethereal Artificer",
     subtitle = "Void ethereal · Shadowguard",
@@ -1318,7 +1312,6 @@ NS.RegisterNamedMob(240854, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Artificers are void ethereals located in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238932,
@@ -1332,7 +1325,7 @@ NS.RegisterNamedMob(240854, {
 -- === END: 240854 ===
 
 -- === ENTRY: 240432 ===
--- generated: ff1051ef6948
+-- generated: 37a2f0ab1960
 NS.RegisterNamedMob(240432, {
     name = "Fallen-King Salhadaar",
     subtitle = "Ethereal · Shadowguard",
@@ -1347,7 +1340,6 @@ NS.RegisterNamedMob(240432, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen-King Salhadaar is a boss in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1247738,
@@ -1871,7 +1863,7 @@ NS.RegisterNamedMob(245113, {
 -- === END: 245113 ===
 
 -- === ENTRY: 241245 ===
--- generated: 259ed4c2c4cf
+-- generated: f774202cf308
 NS.RegisterNamedMob(241245, {
     name = "Oblivion Engine",
     subtitle = "K'areshi automaton · Shadowguard",
@@ -1886,7 +1878,6 @@ NS.RegisterNamedMob(241245, {
         { "Status", "Killable" },
     },
     summary = [=[Oblivion Engines are K'areshi automatons located in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239516,
@@ -1902,7 +1893,7 @@ NS.RegisterNamedMob(241245, {
 -- === END: 241245 ===
 
 -- === ENTRY: 240856 ===
--- generated: b98c01387645
+-- generated: 004048970021
 NS.RegisterNamedMob(240856, {
     name = "Phasing Flickerblade",
     subtitle = "Void ethereal · Shadowguard",
@@ -1917,7 +1908,6 @@ NS.RegisterNamedMob(240856, {
         { "Status", "Killable" },
     },
     summary = [=[Phasing Flickerblades are void ethereals located in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238684,
@@ -1990,7 +1980,7 @@ NS.RegisterNamedMob(245324, {
 -- === END: 245324 ===
 
 -- === ENTRY: 240554 ===
--- generated: 85687647dea5
+-- generated: ae30b1af45b9
 NS.RegisterNamedMob(240554, {
     name = "Voidstalker (Voidspire)",
     subtitle = "Voidstalker",
@@ -2004,7 +1994,6 @@ NS.RegisterNamedMob(240554, {
         { "Status", "Killable" },
     },
     summary = [=[Voidstalkers can be found in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1226598,
@@ -2025,7 +2014,7 @@ NS.RegisterNamedMob(240554, {
 -- === END: 240554 ===
 
 -- === ENTRY: 240738 ===
--- generated: 606551524413
+-- generated: adfb51fec98b
 NS.RegisterNamedMob(240738, {
     name = "Voltaic Voidtamer",
     subtitle = "Void ethereal · Shadowguard",
@@ -2040,7 +2029,6 @@ NS.RegisterNamedMob(240738, {
         { "Status", "Killable" },
     },
     summary = [=[Voltaic Voidtamers are void ethereals located in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1228167,
@@ -2061,7 +2049,7 @@ NS.RegisterNamedMob(240738, {
 -- === END: 240738 ===
 
 -- === ENTRY: 240545 ===
--- generated: a449e0ea0aa1
+-- generated: 2d77cff7eb6a
 NS.RegisterNamedMob(240545, {
     name = "Unbound Wraith",
     subtitle = "Voidwraith",
@@ -2075,7 +2063,6 @@ NS.RegisterNamedMob(240545, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Wraiths are voidwraiths located in the Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1228345,
@@ -2099,7 +2086,7 @@ NS.RegisterNamedMob(240545, {
 -- === END: 240545 ===
 
 -- === ENTRY: 240434 ===
--- generated: aad8cfc41840
+-- generated: ba5c55812c44
 NS.RegisterNamedMob(240434, {
     name = "Vorasius",
     subtitle = "Ultradon · Devouring Host",
@@ -2116,7 +2103,6 @@ NS.RegisterNamedMob(240434, {
     summary = [=[
         Vorasius is a boss in Voidspire. It was originally brought by Xal'atath to lay siege to Quel'Danas as Voidwake Behemoth, but was driven back by the Vanguard of the Light. Later, Voidlight Everdawn summoned it within the Voidspire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1256855,

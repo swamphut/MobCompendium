@@ -95,7 +95,7 @@ NS.RegisterNamedMob(257526, {
 -- === END: 257526 ===
 
 -- === ENTRY: 244424 ===
--- generated: fe1f5f3f2d7f
+-- generated: c1934cb42816
 NS.RegisterNamedMob(244424, {
     name = "Cragpine",
     subtitle = "Stone giant",
@@ -109,7 +109,6 @@ NS.RegisterNamedMob(244424, {
         { "Status", "Killable" },
     },
     summary = [=[Cragpine is a world boss located at the Stump in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1235131,
@@ -236,7 +235,7 @@ NS.RegisterNamedMob("foraging_pango", {
 -- === END: foraging_pango ===
 
 -- === ENTRY: 242027 ===
--- generated: 5d1b16c6cad9
+-- generated: 28b8d6a95b52
 NS.RegisterNamedMob(242027, {
     name = "Depthborn Eelamental",
     subtitle = "Water Elemental",
@@ -252,7 +251,6 @@ NS.RegisterNamedMob(242027, {
     summary = [=[
         Depthborn Eelemental is a water elemental full of eels on the beach of Zul'Aman. When slain, sometimes Relieved Eels appear and swim into the ocean.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2027958,
@@ -316,7 +314,7 @@ NS.RegisterNamedMob(256213, {
 -- === END: 256213 ===
 
 -- === ENTRY: 241422 ===
--- generated: cc854ead224f
+-- generated: 81c8af03b883
 NS.RegisterNamedMob(241422, {
     name = "Brulagh the Crusher",
     subtitle = "Gnarldin",
@@ -330,7 +328,6 @@ NS.RegisterNamedMob(241422, {
         { "Status", "Killable" },
     },
     summary = [=[Brulagh the Crusher is a gnarldin located at Akil'zon's Reach in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1270646,
@@ -360,7 +357,7 @@ NS.RegisterNamedMob(241422, {
 -- === END: 241422 ===
 
 -- === ENTRY: 241423 ===
--- generated: e5882b713528
+-- generated: f371c467fb84
 NS.RegisterNamedMob(241423, {
     name = "Cragward Gaahl",
     subtitle = "Gnarldin",
@@ -374,7 +371,6 @@ NS.RegisterNamedMob(241423, {
         { "Status", "Killable" },
     },
     summary = [=[Cragward Gaahl is a gnarldin located at Akil'zon's Reach in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1265481,
@@ -407,7 +403,7 @@ NS.RegisterNamedMob(241423, {
 -- === END: 241423 ===
 
 -- === ENTRY: 241424 ===
--- generated: 83a1d4cb8c4a
+-- generated: 14d4b47268f2
 NS.RegisterNamedMob(241424, {
     name = "Pulverizer Helthra",
     subtitle = "Gnarldin",
@@ -421,7 +417,6 @@ NS.RegisterNamedMob(241424, {
         { "Status", "Killable" },
     },
     summary = [=[Pulverizer Helthra is a gnarldin located at Akil'zon's Reach in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1265481,
@@ -456,7 +451,7 @@ NS.RegisterNamedMob(241424, {
 -- === END: 241424 ===
 
 -- === ENTRY: 248349 ===
--- generated: dd7ecfbac70a
+-- generated: fa837a77f15c
 NS.RegisterNamedMob(248349, {
     name = "Groffa the Guzzler",
     subtitle = "Furbolg · Spiritpaw tribe",
@@ -471,7 +466,6 @@ NS.RegisterNamedMob(248349, {
         { "Status", "Killable" },
     },
     summary = [=[Groffa the Guzzler is a furbolg located at Spiritpaw Borough in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389275,
@@ -551,7 +545,7 @@ NS.RegisterNamedMob(242168, {
 -- === END: 242168 ===
 
 -- === ENTRY: 242397 ===
--- generated: f63a779ca673
+-- generated: a75228a26a9b
 NS.RegisterNamedMob(242397, {
     name = "Hidegorger the Everburning",
     subtitle = "Dragonhawk",
@@ -565,7 +559,6 @@ NS.RegisterNamedMob(242397, {
         { "Status", "Killable" },
     },
     summary = [=[Hidegorger the Everburning is a dragonhawk located near Camp Stonewash in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1265578,
@@ -590,7 +583,7 @@ NS.RegisterNamedMob(242397, {
 -- === END: 242397 ===
 
 -- === ENTRY: 248796 ===
--- generated: eb7fa605e24a
+-- generated: 97b517497963
 NS.RegisterNamedMob(248796, {
     name = "Knife Priestess Hezzia",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -605,7 +598,6 @@ NS.RegisterNamedMob(248796, {
         { "Status", "Killable" },
     },
     summary = [=[Knife Priestess Hezzia is a forest troll located in the Maisara Deeps in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1271610,
@@ -640,7 +632,7 @@ NS.RegisterNamedMob(248796, {
 -- === END: 248796 ===
 
 -- === ENTRY: 247382 ===
--- generated: 358dd271b0ae
+-- generated: eb1aaf982072
 NS.RegisterNamedMob(247382, {
     name = "Venomhexxer Iki",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -655,7 +647,6 @@ NS.RegisterNamedMob(247382, {
         { "Status", "Killable" },
     },
     summary = [=[Venomhexxer Iki is a forest troll located in the Wit'Kalar Crypt in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1279202,
@@ -682,7 +673,7 @@ NS.RegisterNamedMob(247382, {
 -- === END: 247382 ===
 
 -- === ENTRY: 256576 ===
--- generated: 6f1cfc5941aa
+-- generated: 6b8d9b8cf021
 NS.RegisterNamedMob(256576, {
     name = "Hex Master Jintagga",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -698,7 +689,6 @@ NS.RegisterNamedMob(256576, {
         { "Status", "Killable" },
     },
     summary = [=[Hex Master Jintagga is a forest troll located in the Maisara Deeps in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325386,
@@ -728,7 +718,7 @@ NS.RegisterNamedMob(256576, {
 -- === END: 256576 ===
 
 -- === ENTRY: 250204 ===
--- generated: 41467e0bb1fe
+-- generated: 083fdf7b914d
 NS.RegisterNamedMob(250204, {
     name = "Lightwalker",
     subtitle = "Kobyss",
@@ -744,7 +734,6 @@ NS.RegisterNamedMob(250204, {
     summary = [=[
         Lightwalker is a kobyss located in the Strait of Hexx'alor in Zul'Aman during the quest There Can Be Only One.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440622,
@@ -771,7 +760,7 @@ NS.RegisterNamedMob(250204, {
 -- === END: 250204 ===
 
 -- === ENTRY: 242028 ===
--- generated: 1faa9d722e45
+-- generated: eb63322a8557
 NS.RegisterNamedMob(242028, {
     name = "Lightwood Borer",
     subtitle = "Wasp",
@@ -785,7 +774,6 @@ NS.RegisterNamedMob(242028, {
         { "Status", "Killable" },
     },
     summary = [=[Lightwood Borer is a wasp located near the Zeb'Alar Lumberyard in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1248667,
@@ -817,7 +805,7 @@ NS.RegisterNamedMob(242028, {
 -- === END: 242028 ===
 
 -- === ENTRY: 251698 ===
--- generated: 8e96cd30b30a
+-- generated: 62a46c86105b
 NS.RegisterNamedMob(251698, {
     name = "Deathchanter Mish'mosh",
     subtitle = "Ogre · Twilight's Blade",
@@ -832,7 +820,6 @@ NS.RegisterNamedMob(251698, {
         { "Status", "Killable" },
     },
     summary = [=[Deathchanter Mish'mosh is an ogre located near in Revantusk Sedge in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257774,
@@ -860,7 +847,7 @@ NS.RegisterNamedMob(251698, {
 -- === END: 251698 ===
 
 -- === ENTRY: 254805 ===
--- generated: 98711b0d867b
+-- generated: c5ccacae23c0
 NS.RegisterNamedMob(254805, {
     name = "Mania-Crab",
     subtitle = "Crab",
@@ -874,7 +861,6 @@ NS.RegisterNamedMob(254805, {
         { "Status", "Killable" },
     },
     summary = [=[Mania-Crab is a crab located in a cave in the Spiritpaw Backwoods in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1270430,
@@ -897,7 +883,7 @@ NS.RegisterNamedMob(254805, {
 -- === END: 254805 ===
 
 -- === ENTRY: 23559 ===
--- generated: 7bcca3dc8cdf
+-- generated: 4c5d2908b3f7
 NS.RegisterNamedMob(23559, {
     name = "Budd Nedreck",
     subtitle = "Human · Budd's crew",
@@ -915,7 +901,6 @@ NS.RegisterNamedMob(23559, {
     summary = [=[
         Budd Nedreck is an adventurer who wanders Azeroth with his group. As such, he appears in several zones and his storyline is often entwined with other recurring characters such as Adarrah and Harrison Jones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86249,
@@ -1020,7 +1005,7 @@ NS.RegisterNamedMob(23559, {
 -- === END: 23559 ===
 
 -- === ENTRY: 23761 ===
--- generated: ed234186efcb
+-- generated: a4ca589af0f1
 NS.RegisterNamedMob(23761, {
     name = "Prigmon",
     subtitle = "Jungle troll · Budd's crew",
@@ -1038,7 +1023,6 @@ NS.RegisterNamedMob(23761, {
     summary = [=[
         Prigmon is a jungle troll skinner and a part of Budd's crew. Zungam is his cousin whom he holds in low regard. He considers Harkor a friend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404415,
@@ -1110,7 +1094,7 @@ NS.RegisterNamedMob(23761, {
 -- === END: 23761 ===
 
 -- === ENTRY: 245975 ===
--- generated: ab09134e8955
+-- generated: cc4de6ed8633
 NS.RegisterNamedMob(245975, {
     name = "Mrrlokk",
     subtitle = "Murloc",
@@ -1124,7 +1108,6 @@ NS.RegisterNamedMob(245975, {
         { "Status", "Killable" },
     },
     summary = [=[Mrrlokk is a murloc found at Atal'Abasi in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377502,
@@ -1157,7 +1140,7 @@ NS.RegisterNamedMob(245975, {
 -- === END: 245975 ===
 
 -- === ENTRY: 249048 ===
--- generated: 30acfdb170e4
+-- generated: bf06eb6ad6ff
 NS.RegisterNamedMob(249048, {
     name = "Mordrag the Tainted",
     subtitle = "Ogre · Twilight's Blade",
@@ -1174,7 +1157,6 @@ NS.RegisterNamedMob(249048, {
     summary = [=[
         Mordrag the Tainted is an ogre located in Speaker's Rest in Zul'Aman. He was in charge of the Twilight's Blade cultists in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1283402,
@@ -1240,7 +1222,7 @@ NS.RegisterNamedMob(242026, {
 -- === END: 242026 ===
 
 -- === ENTRY: morduun ===
--- generated: 961863a89430
+-- generated: 8ead83ebc8bb
 NS.RegisterNamedMob("morduun", {
     name = "Mor'duun",
     subtitle = "Ogre mage · Twilight's Blade",
@@ -1255,7 +1237,6 @@ NS.RegisterNamedMob("morduun", {
         { "Status", "Deceased (lore),, Killable" },
     },
     summary = [=[Mor'duun was the leader of the Twilight's Blade and an ally of Xal'atath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Null Seekers",
@@ -1294,7 +1275,7 @@ NS.RegisterNamedMob("morduun", {
 -- === END: morduun ===
 
 -- === ENTRY: 242167 ===
--- generated: b6b7b785f7c4
+-- generated: eac7db0f09ac
 NS.RegisterNamedMob(242167, {
     name = "Moody Mammoth",
     subtitle = "Mammoth",
@@ -1308,7 +1289,6 @@ NS.RegisterNamedMob(242167, {
         { "Status", "Killable" },
     },
     summary = [=[Moody Mammoths are mammoths located in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -1329,7 +1309,7 @@ NS.RegisterNamedMob(242167, {
 -- === END: 242167 ===
 
 -- === ENTRY: 256465 ===
--- generated: 46afa59f4f82
+-- generated: aac9eff32b51
 NS.RegisterNamedMob(256465, {
     name = "Nutek the Abductor",
     subtitle = "Snakeoid · Children of Ula'tek",
@@ -1347,7 +1327,6 @@ NS.RegisterNamedMob(256465, {
 
         Alongside others of his kind, Nutek invaded the Witherbark Bluffs and swiftly met defending Amani warriors in battle. Despite the best efforts of Zul'jarra, who referred to Nutek as a "monster brute," and her allies, many villagers were stolen away to the Coiled Isle across the Strait of Hexx'alor. Nutek, however, was slain shortly before the conclusion of the skirmish.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1307153,
@@ -1377,7 +1356,7 @@ NS.RegisterNamedMob(256465, {
 -- === END: 256465 ===
 
 -- === ENTRY: 245676 ===
--- generated: 422f415870a7
+-- generated: 9414ac34fb6d
 NS.RegisterNamedMob(245676, {
     name = "Mrruk the Musclefin",
     subtitle = "Murhulk",
@@ -1391,7 +1370,6 @@ NS.RegisterNamedMob(245676, {
         { "Status", "Killable" },
     },
     summary = [=[Mrruk the Musclefin is a murhulk located in Atal'Abasi in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257926,
@@ -1414,7 +1392,7 @@ NS.RegisterNamedMob(245676, {
 -- === END: 245676 ===
 
 -- === ENTRY: 242032 ===
--- generated: 93705fabf531
+-- generated: 8c1c2542c13c
 NS.RegisterNamedMob(242032, {
     name = "Oophaga",
     subtitle = "Frog",
@@ -1428,7 +1406,6 @@ NS.RegisterNamedMob(242032, {
         { "Status", "Killable" },
     },
     summary = [=[Oophaga is a frog located in a cave below the Stump near the Leech Bog in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388747,
@@ -1465,7 +1442,7 @@ NS.RegisterNamedMob(242032, {
 -- === END: 242032 ===
 
 -- === ENTRY: 242035 ===
--- generated: 0217f4e7e683
+-- generated: 5762e7c9cba2
 NS.RegisterNamedMob(242035, {
     name = "The Devouring Invader",
     subtitle = "Nether ray",
@@ -1481,7 +1458,6 @@ NS.RegisterNamedMob(242035, {
     summary = [=[
         The Devouring Invader is a nether ray being summoned to Azeroth by Summoner Ravinia in a coastal cav in in Zul'Aman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227902,
@@ -1509,7 +1485,7 @@ NS.RegisterNamedMob(242035, {
 -- === END: 242035 ===
 
 -- === ENTRY: 245691 ===
--- generated: 8933bb986511
+-- generated: f1744ff1b47c
 NS.RegisterNamedMob(245691, {
     name = "The Decaying Diamondback",
     subtitle = "Tidal Guardian",
@@ -1525,7 +1501,6 @@ NS.RegisterNamedMob(245691, {
     summary = [=[
         The Decaying Diamondback is a tidal guardian being empowered by Vilebranch worm wranglers in a pool within the Maisara Deeps in Zul'Aman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1237258,
@@ -1580,7 +1555,7 @@ NS.RegisterNamedMob(242023, {
 -- === END: 242023 ===
 
 -- === ENTRY: 247976 ===
--- generated: 38f0e3818d09
+-- generated: a4b5b87eac4b
 NS.RegisterNamedMob(247976, {
     name = "Poacher Rav'ik",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1595,7 +1570,6 @@ NS.RegisterNamedMob(247976, {
         { "Status", "Killable" },
     },
     summary = [=[Poacher Rav'ik is a forest troll located in Zul'Aman surrounded by wooden cages and poached pangos.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1236871,
@@ -1658,7 +1632,7 @@ NS.RegisterNamedMob(240679, {
 -- === END: 240679 ===
 
 -- === ENTRY: 242031 ===
--- generated: 9fdfcc02c6ef
+-- generated: a67f59fe7301
 NS.RegisterNamedMob(242031, {
     name = "Spinefrill",
     subtitle = "Frillfish",
@@ -1672,7 +1646,6 @@ NS.RegisterNamedMob(242031, {
         { "Status", "Killable" },
     },
     summary = [=[Spinefrill is a frillfish located in a small lake north of Atal'Aman in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1270885,
@@ -1700,7 +1673,7 @@ NS.RegisterNamedMob(242031, {
 -- === END: 242031 ===
 
 -- === ENTRY: 256207 ===
--- generated: 1cbac44c7fd3
+-- generated: c4c984923b71
 NS.RegisterNamedMob(256207, {
     name = "Screeching Skyfiend",
     subtitle = "Skyfiend · Children of Ula'tek",
@@ -1717,7 +1690,6 @@ NS.RegisterNamedMob(256207, {
     summary = [=[
         Screeching Skyfiends are skyfiend members of the Children of Ula'tek, serpents in the service of Malacrass and Ula'tek during the War of Light and Shadow. Many of them kidnapped citizens of Witherbark Bluffs under the direction of Nutek the Abductor shortly after the fog lifted from the Coiled Isle. Others launched an ambush against Zul'jarra's Forces as they moved to counter-attack and invade the Isle, though they were slain by Zul'jarra's troops and allies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1286056,
@@ -1744,7 +1716,7 @@ NS.RegisterNamedMob(256207, {
 -- === END: 256207 ===
 
 -- === ENTRY: 256582 ===
--- generated: 9c8b7e786ef8
+-- generated: 27f13dd3540b
 NS.RegisterNamedMob(256582, {
     name = "Hex Master Soye'mal",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1760,7 +1732,6 @@ NS.RegisterNamedMob(256582, {
         { "Status", "Killable" },
     },
     summary = [=[Hex Master Soye'mal is a forest troll located in the Maisara Deeps in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325386,
@@ -1790,7 +1761,7 @@ NS.RegisterNamedMob(256582, {
 -- === END: 256582 ===
 
 -- === ENTRY: 254902 ===
--- generated: f396a7a6d01a
+-- generated: e849df98978a
 NS.RegisterNamedMob(254902, {
     name = "Raid Leader",
     subtitle = "Blood elf",
@@ -1804,7 +1775,6 @@ NS.RegisterNamedMob(254902, {
         { "Status", "Killable" },
     },
     summary = [=[Raid Leader is a projection of a blood elf located near in Atal'Aman in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173312,
@@ -1835,7 +1805,7 @@ NS.RegisterNamedMob(254902, {
 -- === END: 254902 ===
 
 -- === ENTRY: 250372 ===
--- generated: 592705057a06
+-- generated: d378348c49d9
 NS.RegisterNamedMob(250372, {
     name = "Summoner Ravinia",
     subtitle = "Blood elf · Twilight's Blade",
@@ -1852,7 +1822,6 @@ NS.RegisterNamedMob(250372, {
     summary = [=[
         Summoner Ravinia is a blood elf located in a cave under the Witherbark Bluffs in Zul'Aman. She summons The Devouring Invader.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251202,
@@ -1885,7 +1854,7 @@ NS.RegisterNamedMob(250372, {
 -- === END: 250372 ===
 
 -- === ENTRY: 236561 ===
--- generated: de3fbb30d5a6
+-- generated: 297e93dfd56c
 NS.RegisterNamedMob(236561, {
     name = "Venomhexxer Raxxis",
     subtitle = "Forest troll · Vilebranch Tribe",
@@ -1900,7 +1869,6 @@ NS.RegisterNamedMob(236561, {
         { "Status", "Killable" },
     },
     summary = [=[Venomhexxer Raxxis is a forest troll located northeast of Shadebasin Watch in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1272125,
@@ -1927,7 +1895,7 @@ NS.RegisterNamedMob(236561, {
 -- === END: 236561 ===
 
 -- === ENTRY: 261259 ===
--- generated: 03f72bc03b00
+-- generated: 3ea208309905
 NS.RegisterNamedMob(261259, {
     name = "Sanscar the Dauntless",
     subtitle = "Snakeoid · Children of Ula'tek",
@@ -1943,7 +1911,6 @@ NS.RegisterNamedMob(261259, {
     summary = [=[
         Sanscar the Dauntless is a snakeoid located in the Witherbark Bluffs in Zul'Aman during the quest All Bark, All Bite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1302865,
@@ -1975,7 +1942,7 @@ NS.RegisterNamedMob(261259, {
 -- === END: 261259 ===
 
 -- === ENTRY: 242024 ===
--- generated: 825eef59ea22
+-- generated: 5a75d3d06f25
 NS.RegisterNamedMob(242024, {
     name = "The Snapping Scourge",
     subtitle = "Amazard",
@@ -1989,7 +1956,6 @@ NS.RegisterNamedMob(242024, {
         { "Status", "Killable" },
     },
     summary = [=[The Snapping Scourge is an amazard near the Temple of Jan'alai in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1271755,
@@ -2021,7 +1987,7 @@ NS.RegisterNamedMob(242024, {
 -- === END: 242024 ===
 
 -- === ENTRY: 23897 ===
--- generated: 1586209a3a6a
+-- generated: fcaee51e5fbe
 NS.RegisterNamedMob(23897, {
     name = "Zungam",
     subtitle = "Jungle troll · Budd's crew",
@@ -2043,7 +2009,6 @@ NS.RegisterNamedMob(23897, {
 
         An echo of Zungam appears in Atal'Aman as a result of the city attempting to cleanse itself of past memories. He can be seen hammering on an anvil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -2131,7 +2096,7 @@ NS.RegisterNamedMob(239569, {
 -- === END: 239569 ===
 
 -- === ENTRY: 248350 ===
--- generated: 51f3864fb310
+-- generated: b60a2a4aec88
 NS.RegisterNamedMob(248350, {
     name = "Voice of Nalorakk",
     subtitle = "Voidwraith · Twilight's Blade",
@@ -2148,7 +2113,6 @@ NS.RegisterNamedMob(248350, {
     summary = [=[
         The Voice of Nalorakk is located in a cave in Spiritpaw Borough in Zul'Aman. It first looks like a diseased bear before taking its true form while fighting, a voidwraith.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252095,
@@ -2193,7 +2157,7 @@ NS.RegisterNamedMob(248350, {
 -- === END: 248350 ===
 
 -- === ENTRY: 256583 ===
--- generated: 16fb411a11e6
+-- generated: e1c55d45dd56
 NS.RegisterNamedMob(256583, {
     name = "Hex Master Uy'okan",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -2209,7 +2173,6 @@ NS.RegisterNamedMob(256583, {
         { "Status", "Killable" },
     },
     summary = [=[Hex Master Uy'okan is a forest troll located in the Maisara Deeps in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325386,
@@ -2239,7 +2202,7 @@ NS.RegisterNamedMob(256583, {
 -- === END: 256583 ===
 
 -- === ENTRY: 240530 ===
--- generated: 51e38c1b2aad
+-- generated: 1c62bdce89f3
 NS.RegisterNamedMob(240530, {
     name = "Covert Commander Tofir",
     subtitle = "Orc · Twilight's Blade",
@@ -2254,7 +2217,6 @@ NS.RegisterNamedMob(240530, {
         { "Status", "Killable" },
     },
     summary = [=[Covert Commander Tofir is an orc located near the Zeb'Alar Lumberyard in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257054,
@@ -2291,7 +2253,7 @@ NS.RegisterNamedMob(240530, {
 -- === END: 240530 ===
 
 -- === ENTRY: 254253 ===
--- generated: 895c78063970
+-- generated: ef5dae892104
 NS.RegisterNamedMob(254253, {
     name = "Tusk Taker",
     subtitle = "Gnarldin",
@@ -2307,7 +2269,6 @@ NS.RegisterNamedMob(254253, {
     summary = [=[
         Tusk Taker is a gnarldin that can be summoned during the quest Bitter Fury in Bitterbark in Zul'Aman. Tusk Taker is not about to let Tusk Taker's Taken Tusk Trophy get taken, and will take on anyone who tries to take it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1265481,
@@ -2340,7 +2301,7 @@ NS.RegisterNamedMob(254253, {
 -- === END: 254253 ===
 
 -- === ENTRY: 245442 ===
--- generated: ba4863a0eb4d
+-- generated: 71ae0066770d
 NS.RegisterNamedMob(245442, {
     name = "Ritualist Zongha",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -2355,7 +2316,6 @@ NS.RegisterNamedMob(245442, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Zongha is a forest troll located in the Numazon Crypts in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325386,

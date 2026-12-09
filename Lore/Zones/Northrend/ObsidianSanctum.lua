@@ -24,7 +24,7 @@ NS.RegisterNamedMob(31218, {
 -- === END: 31218 ===
 
 -- === ENTRY: 30682 ===
--- generated: e22e65cdd547
+-- generated: c6b8d8e4bc38
 NS.RegisterNamedMob(30682, {
     name = "Onyx Flight Captain",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -41,7 +41,6 @@ NS.RegisterNamedMob(30682, {
     summary = [=[
         Onyx Flight Captains are black dragonspawn captains of the black dragonflight, located in the Obsidian Sanctum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57759,
@@ -62,7 +61,7 @@ NS.RegisterNamedMob(30682, {
 -- === END: 30682 ===
 
 -- === ENTRY: 31214 ===
--- generated: 0bf5dd406309
+-- generated: 03225a73cf38
 NS.RegisterNamedMob(31214, {
     name = "Sartharion Twilight Whelp",
     subtitle = "Twilight whelp · Twilight dragonflight",
@@ -79,7 +78,6 @@ NS.RegisterNamedMob(31214, {
     summary = [=[
         Sartharion Twilight Whelps can be found in the Obsidian Sanctum. They spawn during the fight against Sartharion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60708,
@@ -334,7 +332,7 @@ NS.RegisterNamedMob(28860, {
 -- === END: 28860 ===
 
 -- === ENTRY: 30452 ===
--- generated: f9b60f1d6329
+-- generated: 6321e6e034ac
 NS.RegisterNamedMob(30452, {
     name = "Tenebron",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -351,7 +349,6 @@ NS.RegisterNamedMob(30452, {
     summary = [=[
         Tenebron is a summoned twilight drake in the Obsidian Sanctum, appearing in the fight with Sartharion. Charged with the protection of the twilight eggs in the Sanctum, Vesperon died when a mercenary group recruited by Archmage Lan'dalock on the behest of the Council of Six to breach the Sanctum and destroy the Void-twisted brood fought them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58793,
@@ -513,7 +510,7 @@ NS.RegisterNamedMob(31219, {
 -- === END: 31219 ===
 
 -- === ENTRY: 30449 ===
--- generated: 8f95335b7bb3
+-- generated: 5910f60e4351
 NS.RegisterNamedMob(30449, {
     name = "Vesperon",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -530,7 +527,6 @@ NS.RegisterNamedMob(30449, {
     summary = [=[
         Vesperon is a summoned twilight drake in the Obsidian Sanctum, appearing in the fight with Sartharion. Charged with the protection of the twilight eggs in the Sanctum, Vesperon died when a mercenary group recruited by Archmage Lan'dalock on the behest of the Council of Six to breach the Sanctum and destroy the Void-twisted brood fought them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61251,
@@ -686,7 +682,7 @@ NS.RegisterNamedMob(30643, {
 -- === END: 30643 ===
 
 -- === ENTRY: 30451 ===
--- generated: 379c6a7658d7
+-- generated: 7e80a1ba35be
 NS.RegisterNamedMob(30451, {
     name = "Shadron",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -703,7 +699,6 @@ NS.RegisterNamedMob(30451, {
     summary = [=[
         Shadron is a summoned twilight drake in the Obsidian Sanctum, appearing in the fight with Sartharion the Onyx Guardian. Charged with the protection of the twilight eggs in the Sanctum, Vesperon died when a mercenary group recruited by Archmage Lan'dalock on the behest of the Council of Six to breach the Sanctum and destroy the Void-twisted brood fought them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58105,
@@ -773,7 +768,7 @@ NS.RegisterNamedMob(30451, {
 -- === END: 30451 ===
 
 -- === ENTRY: 30681 ===
--- generated: f690c30be02c
+-- generated: cca62ac724b9
 NS.RegisterNamedMob(30681, {
     name = "Onyx Blaze Mistress",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -788,7 +783,6 @@ NS.RegisterNamedMob(30681, {
         { "Status", "Killable" },
     },
     summary = [=[Onyx Blaze Mistresses are black dragonspawn located in the Obsidian Sanctum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57753,

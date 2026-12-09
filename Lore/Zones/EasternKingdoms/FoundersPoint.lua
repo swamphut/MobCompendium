@@ -148,7 +148,7 @@ NS.RegisterNamedMob(235451, {
 -- === END: 235451 ===
 
 -- === ENTRY: 255914 ===
--- generated: 64222f7a5925
+-- generated: a4e77eb4b76c
 NS.RegisterNamedMob(255914, {
     name = "Deep Eel",
     subtitle = "Eel",
@@ -162,7 +162,6 @@ NS.RegisterNamedMob(255914, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Eels are eels found in Founder's Point and Razorwind Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388349,
@@ -182,7 +181,7 @@ NS.RegisterNamedMob(255914, {
 -- === END: 255914 ===
 
 -- === ENTRY: 255918 ===
--- generated: 55f3a66020e3
+-- generated: 8bb848eea992
 NS.RegisterNamedMob(255918, {
     name = "Fathom Ray (neighborhoods)",
     subtitle = "Fathom ray",
@@ -196,7 +195,6 @@ NS.RegisterNamedMob(255918, {
         { "Status", "Killable" },
     },
     summary = [=[Fathom Rays are fathom rays found in Founder's Point and Razorwind Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445764,
@@ -419,7 +417,7 @@ NS.RegisterNamedMob(235452, {
 -- === END: 235452 ===
 
 -- === ENTRY: 254065 ===
--- generated: 25166b9b9f75
+-- generated: fc577eec7971
 NS.RegisterNamedMob(254065, {
     name = "Shade of Seabreaker Skoloth",
     subtitle = "Sea giant",
@@ -435,7 +433,6 @@ NS.RegisterNamedMob(254065, {
     summary = [=[
         Shade of Seabreaker Skoloth is a ghostly sea giant found in Founder's Point and Razorwind Shores during Hallow's End.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266989,

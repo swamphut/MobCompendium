@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 45872 ===
--- generated: bf6a29fccc44
+-- generated: aec432ca1c53
 NS.RegisterNamedMob(45872, {
     name = "Rohash",
     subtitle = "Djinn · Thunderaan",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(45872, {
     summary = [=[
         Rohash is one of the djinn lords making up the Conclave of Wind in the Throne of the Four Winds. He is the Lord of the East Wind, whose tempests can "grind the mightiest mountains to dust".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93057,
@@ -97,7 +96,7 @@ NS.RegisterNamedMob(45872, {
 -- === END: 45872 ===
 
 -- === ENTRY: 45870 ===
--- generated: 478cde27f11c
+-- generated: a5c42ad287e9
 NS.RegisterNamedMob(45870, {
     name = "Anshal",
     subtitle = "Djinn · Thunderaan",
@@ -117,7 +116,6 @@ NS.RegisterNamedMob(45870, {
 
         Anshal and the rest of the Conclave survived their defeat during the Cataclysm. They initially supported Prince Sarsarun to succeed Al'Akir, but were ultimately convinced of Thunderaan's power.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86206,
@@ -176,7 +174,7 @@ NS.RegisterNamedMob(45870, {
 -- === END: 45870 ===
 
 -- === ENTRY: 47175 ===
--- generated: 1df8ac1a2b51
+-- generated: e327f09bd0bf
 NS.RegisterNamedMob(47175, {
     name = "Stormling",
     subtitle = "Unbound air elemental",
@@ -189,7 +187,6 @@ NS.RegisterNamedMob(47175, {
         { "Location", "Vortex Pinnacle" },
     },
     summary = [=[Stormlings are unbound air elementals located in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87904,
@@ -205,7 +202,7 @@ NS.RegisterNamedMob(47175, {
 -- === END: 47175 ===
 
 -- === ENTRY: 45871 ===
--- generated: e5a37e069921
+-- generated: a89c9afa6108
 NS.RegisterNamedMob(45871, {
     name = "Nezir",
     subtitle = "Djinn · Thunderaan",
@@ -225,7 +222,6 @@ NS.RegisterNamedMob(45871, {
 
         Nezir and the rest of the Conclave survived their defeat during the Cataclysm. They initially supported Prince Sarsarun to succeed Al'Akir, but were ultimately convinced of Thunderaan's power.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93123,
@@ -286,7 +282,7 @@ NS.RegisterNamedMob(45871, {
 -- === END: 45871 ===
 
 -- === ENTRY: 45812 ===
--- generated: 302e80a431ee
+-- generated: 816f6a5f960f
 NS.RegisterNamedMob(45812, {
     name = "Ravenous Creeper",
     subtitle = "Orchid",
@@ -301,7 +297,6 @@ NS.RegisterNamedMob(45812, {
     summary = [=[
         Ravenous Creepers are orchids fought duruing the Conclave of Wind encounter in the Throne of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93121,
@@ -446,7 +441,7 @@ NS.RegisterNamedMob(46753, {
 -- === END: 46753 ===
 
 -- === ENTRY: 120250 ===
--- generated: 06074804902c
+-- generated: 26ca8d642d56
 NS.RegisterNamedMob(120250, {
     name = "Zephyr of Rejuvenation",
     subtitle = "Unbound air elemental",
@@ -462,7 +457,6 @@ NS.RegisterNamedMob(120250, {
     summary = [=[
         Zephyrs of Rejuvenation are unbound air elementals summoned by Anshal in the Throne of the Four Winds during Gathering of the Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239694,

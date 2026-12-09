@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18829 ===
--- generated: 53dc4ac7fb02
+-- generated: 085c442f97f5
 NS.RegisterNamedMob(18829, {
     name = "Hellfire Warder",
     subtitle = "Orc · Fel Horde",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(18829, {
         { "Status", "Killable" },
     },
     summary = [=[Hellfire Warders are orcs found in Magtheridon's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Basic Melee",
@@ -74,7 +73,7 @@ NS.RegisterNamedMob(18829, {
 -- === END: 18829 ===
 
 -- === ENTRY: 17257 ===
--- generated: ed5c0cdc1bbc
+-- generated: bcacecd4a616
 NS.RegisterNamedMob(17257, {
     name = "Magtheridon (tactics)",
     subtitle = "Annihilan · Burning Legion",
@@ -91,7 +90,6 @@ NS.RegisterNamedMob(17257, {
     summary = [=[
         Magtheridon is a quick raid encounter, similar to that of Onyxia's Lair, it's the raid wing of the Hellfire Citadel dungeons. The first phase of the fight is a relatively simple gear check/DPS race, the second phase an interesting battle for survival.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Level",
@@ -278,7 +276,7 @@ NS.RegisterNamedMob(17257, {
 -- === END: 17257 ===
 
 -- === ENTRY: 17256 ===
--- generated: c87b1f8b395d
+-- generated: 9f0cbaad6a98
 NS.RegisterNamedMob(17256, {
     name = "Hellfire Channeler",
     subtitle = "Orc · Illidari, Fel Horde",
@@ -297,7 +295,6 @@ NS.RegisterNamedMob(17256, {
 
         Once one is engaged, the rest will aggro and begin the fight. When all the channelers die, Magtheridon will break free and enter combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30510,

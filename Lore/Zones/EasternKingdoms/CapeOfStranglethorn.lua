@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 5434 ===
--- generated: a68acd94268d
+-- generated: c8b38a54130e
 NS.RegisterNamedMob(5434, {
     name = "Coral Shark",
     subtitle = "Shark",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(5434, {
 
         Before the Cataclysm, they were found off the coasts of Dustwallow Marsh, Stranglethorn Vale, and the Swamp of Sorrows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -65,7 +64,7 @@ NS.RegisterNamedMob(1564, {
 -- === END: 1564 ===
 
 -- === ENTRY: 4506 ===
--- generated: 504bdd24618a
+-- generated: f9808388cccf
 NS.RegisterNamedMob(4506, {
     name = "Bloodsail Swabby",
     subtitle = "Human · Bloodsail Buccaneers",
@@ -80,7 +79,6 @@ NS.RegisterNamedMob(4506, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodsail Swabbies are humans found in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -111,7 +109,7 @@ NS.RegisterNamedMob(4506, {
 -- === END: 4506 ===
 
 -- === ENTRY: 43364 ===
--- generated: 3493f0037d72
+-- generated: 457e12d3983b
 NS.RegisterNamedMob(43364, {
     name = "Bloodsail Hooch-Hound",
     subtitle = "Human",
@@ -127,7 +125,6 @@ NS.RegisterNamedMob(43364, {
     summary = [=[
         Bloodsail Hooch-Hounds are humans located near the Gurubashi Arena, south of Hardwrench Hideaway, and Southern Savage Coast in the Cape of Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83933,
@@ -141,7 +138,7 @@ NS.RegisterNamedMob(43364, {
 -- === END: 43364 ===
 
 -- === ENTRY: 4505 ===
--- generated: fd6ebe33ab11
+-- generated: b9cce09ce4c0
 NS.RegisterNamedMob(4505, {
     name = "Bloodsail Deckhand",
     subtitle = "Human · Bloodsail Buccaneers",
@@ -158,7 +155,6 @@ NS.RegisterNamedMob(4505, {
     summary = [=[
         Bloodsail Deckhand can be found aboard the following Bloodsail Buccaneer ships and having a beach party during Pirate's Day in the Cape of Stranglethorn
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37998,
@@ -271,7 +267,7 @@ NS.RegisterNamedMob(1563, {
 -- === END: 1563 ===
 
 -- === ENTRY: 1653 ===
--- generated: 462c8be6538c
+-- generated: e674ff46e479
 NS.RegisterNamedMob(1653, {
     name = "Bloodsail Elder Magus",
     subtitle = "Human · Bloodsail Buccaneers",
@@ -286,7 +282,6 @@ NS.RegisterNamedMob(1653, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodsail Elder Magus are humans found in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -311,7 +306,7 @@ NS.RegisterNamedMob(1653, {
 -- === END: 1653 ===
 
 -- === ENTRY: 2551 ===
--- generated: a3edcdec1df7
+-- generated: 22589c858ef9
 NS.RegisterNamedMob(2551, {
     name = "Brutus",
     subtitle = "Golem · Bloodsail Buccaneers",
@@ -327,7 +322,6 @@ NS.RegisterNamedMob(2551, {
     summary = [=[
         Brutus is a golem found off the southeast coast of Cape of Stranglethorn. He pilots the easternmost ship of the Bloodsail Buccaneers fleet, the Damsel's Luck, for Captain Stillwater.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -353,7 +347,7 @@ NS.RegisterNamedMob(2551, {
 -- === END: 2551 ===
 
 -- === ENTRY: 43454 ===
--- generated: 89993542281d
+-- generated: 66c2dfd5a807
 NS.RegisterNamedMob(43454, {
     name = "\"Good-Boy\" Bruce",
     subtitle = "Worgen · Bloodsail Buccaneers, Brashtide Crew",
@@ -374,7 +368,6 @@ NS.RegisterNamedMob(43454, {
 
         Upon his death, his coin was brought to Fleet Master Seahorn, who knew him before Gilneas closed its borders. Seahorn then tossed the coin into the harbor of the bay, before saluting the fallen lieutenant.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -411,7 +404,7 @@ NS.RegisterNamedMob(43454, {
 -- === END: 43454 ===
 
 -- === ENTRY: 1565 ===
--- generated: 75b83096939d
+-- generated: 6a7f7a1dd9dd
 NS.RegisterNamedMob(1565, {
     name = "Bloodsail Sea Dog",
     subtitle = "Human · Bloodsail Buccaneers",
@@ -426,7 +419,6 @@ NS.RegisterNamedMob(1565, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodsail Sea Dogs are humans found in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -554,7 +546,7 @@ NS.RegisterNamedMob(1562, {
 -- === END: 1562 ===
 
 -- === ENTRY: 690 ===
--- generated: ed9fca937720
+-- generated: 553ba57a9aa9
 NS.RegisterNamedMob(690, {
     name = "Cold Eye Basilisk",
     subtitle = "Basilisk",
@@ -568,7 +560,6 @@ NS.RegisterNamedMob(690, {
         { "Status", "Killable" },
     },
     summary = [=[Cold Eye Basilisks are basilisks found in the northern parts of Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3636,
@@ -600,7 +591,7 @@ NS.RegisterNamedMob(690, {
 -- === END: 690 ===
 
 -- === ENTRY: 43716 ===
--- generated: c12356988fcd
+-- generated: 5077a8365e57
 NS.RegisterNamedMob(43716, {
     name = "Brashtide Raider",
     subtitle = "Worgen · Bloodsail Buccaneers, The Brashtide Crew",
@@ -617,7 +608,6 @@ NS.RegisterNamedMob(43716, {
     summary = [=[
         Brashtide Raiders are worgen pirates that attack Booty Bay during the Bloodsail Buccaneers storyline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80515,
@@ -828,7 +818,7 @@ NS.RegisterNamedMob(44178, {
 -- === END: 44178 ===
 
 -- === ENTRY: 2547 ===
--- generated: 14b9b51ab59f
+-- generated: bd8b6f8e721f
 NS.RegisterNamedMob(2547, {
     name = "Ironpatch",
     subtitle = "Orc",
@@ -844,7 +834,6 @@ NS.RegisterNamedMob(2547, {
     summary = [=[
         Ironpatch is an orc member of the Bloodsail Buccaneers found in Cape of Stranglethorn on board The Crimson Veil. He is in charge of the guns and cannons. When the adventurer infiltrated the Bloodsail Buccaneers, Ironpatch tasked them with using the cannons to decimate the Venture Company goblin drilling for oil to the north.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7164,
@@ -894,7 +883,7 @@ NS.RegisterNamedMob(2547, {
 -- === END: 2547 ===
 
 -- === ENTRY: 2546 ===
--- generated: a3da53676b22
+-- generated: 44498f6ca262
 NS.RegisterNamedMob(2546, {
     name = "Fleet Master Firallon",
     subtitle = "Human · Bloodsail Buccaneers",
@@ -911,7 +900,6 @@ NS.RegisterNamedMob(2546, {
     summary = [=[
         Fleet Master Firallon is a leader of the Bloodsail Buccaneers found around Booty Bay. He is located on the Crimson Veil in the southernmost part of the Cape of Stranglethorn. He has a pet parrot, Squawky Jr..
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -965,7 +953,7 @@ NS.RegisterNamedMob(2546, {
 -- === END: 2546 ===
 
 -- === ENTRY: 1713 ===
--- generated: b38472351250
+-- generated: 49de0bf2fcba
 NS.RegisterNamedMob(1713, {
     name = "Elder Shadowmaw Panther",
     subtitle = "Panther",
@@ -979,7 +967,6 @@ NS.RegisterNamedMob(1713, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Shadowmaw Panthers are panthers found in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,
@@ -1016,7 +1003,7 @@ NS.RegisterNamedMob(1713, {
 -- === END: 1713 ===
 
 -- === ENTRY: 199349 ===
--- generated: efc6fc249cd6
+-- generated: a541d7377013
 NS.RegisterNamedMob(199349, {
     name = "Dreadcut Corsair",
     subtitle = "Kul Tiran human",
@@ -1032,7 +1019,6 @@ NS.RegisterNamedMob(199349, {
     summary = [=[
         Dreadcut Corsairs are Kul Tiran humans located on a ship in the Southern Savage Coast in the Cape of Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398677,
@@ -1063,7 +1049,7 @@ NS.RegisterNamedMob(199349, {
 -- === END: 199349 ===
 
 -- === ENTRY: 44113 ===
--- generated: fca7f7c28d48
+-- generated: 8b5ecb02ba21
 NS.RegisterNamedMob(44113, {
     name = "Ironjaw Behemoth",
     subtitle = "Basilisk",
@@ -1077,7 +1063,6 @@ NS.RegisterNamedMob(44113, {
         { "Status", "Killable" },
     },
     summary = [=[Ironjaw Behemoths are basilisks located in Crystalvein Mine in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82529,
@@ -1164,7 +1149,7 @@ NS.RegisterNamedMob(53011, {
 -- === END: 53011 ===
 
 -- === ENTRY: 43376 ===
--- generated: 8b659814b4ee
+-- generated: 78747060fc9e
 NS.RegisterNamedMob(43376, {
     name = "Freewheelin' Juntz Fitztittle",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -1181,7 +1166,6 @@ NS.RegisterNamedMob(43376, {
     summary = [=[
         Freewheelin' Juntz Fitztittle is a goblin located at the Crystal Shore in the Cape of Stranglethorn. He is hiding from "Sea Wolf" MacKinley who he owes money to.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54962,
@@ -1212,7 +1196,7 @@ NS.RegisterNamedMob(43376, {
 -- === END: 43376 ===
 
 -- === ENTRY: 1557 ===
--- generated: 4beb513148c4
+-- generated: 005b8eb62d05
 NS.RegisterNamedMob(1557, {
     name = "Elder Mistvale Gorilla",
     subtitle = "Gorilla",
@@ -1226,7 +1210,6 @@ NS.RegisterNamedMob(1557, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Mistvale Gorillas are gorillas found in Mistvale Valley in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -1254,7 +1237,7 @@ NS.RegisterNamedMob(1557, {
 -- === END: 1557 ===
 
 -- === ENTRY: 108699 ===
--- generated: 49753c39faa1
+-- generated: 3084c98f0828
 NS.RegisterNamedMob(108699, {
     name = "Hungry Shark",
     subtitle = "Great white shark",
@@ -1269,7 +1252,6 @@ NS.RegisterNamedMob(108699, {
     summary = [=[
         Hungry Sharks are great white sharks that patrol the waters of Booty Bay in the Cape of Stranglethorn during Pirates' Day.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216263,
@@ -1287,7 +1269,7 @@ NS.RegisterNamedMob(108699, {
 -- === END: 108699 ===
 
 -- === ENTRY: 210398 ===
--- generated: 39193b40d72d
+-- generated: eb572cbcf749
 NS.RegisterNamedMob(210398, {
     name = "Enigma Ward",
     subtitle = "Stone golem",
@@ -1305,7 +1287,6 @@ NS.RegisterNamedMob(210398, {
 
         It drops the First Booster Part for Mimiron's Jumpjets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412455,
@@ -1338,7 +1319,7 @@ NS.RegisterNamedMob(210398, {
 -- === END: 210398 ===
 
 -- === ENTRY: 2545 ===
--- generated: 7099edbb237e
+-- generated: 2d777356959a
 NS.RegisterNamedMob(2545, {
     name = "\"Pretty Boy\" Duncan",
     subtitle = "Human",
@@ -1354,7 +1335,6 @@ NS.RegisterNamedMob(2545, {
     summary = [=[
         "Pretty Boy" Duncan is a human of the Bloodsail Buccaneers located on The Riptide in the Cape of Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14873,
@@ -1407,7 +1387,7 @@ NS.RegisterNamedMob(2545, {
 -- === END: 2545 ===
 
 -- === ENTRY: 1492 ===
--- generated: 9f717c1235a5
+-- generated: 7b690f24470e
 NS.RegisterNamedMob(1492, {
     name = "Gorlash",
     subtitle = "Sea giant",
@@ -1425,7 +1405,6 @@ NS.RegisterNamedMob(1492, {
 
         The giants of Stranglethorn Vale sank Captain Hecklebury Smotts' ship. Gorlash has been using Smotts' chest as a snuff box.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5568,
@@ -1443,7 +1422,7 @@ NS.RegisterNamedMob(1492, {
 -- === END: 1492 ===
 
 -- === ENTRY: 1511 ===
--- generated: 4e9d5cb245c1
+-- generated: b75d9a8fcf7a
 NS.RegisterNamedMob(1511, {
     name = "Enraged Silverback Gorilla",
     subtitle = "Gorilla",
@@ -1459,7 +1438,6 @@ NS.RegisterNamedMob(1511, {
     summary = [=[
         An Enraged Silverback Gorilla spawns at the Spirit Den in the Cape of Stranglethorn after turning in the repeatable The Heart of Mokk. It constitutes the first of three waves of gorillas that try to attack Witch Doctor Unbagwa, and is followed by Konda and Mokk the Savage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1478,7 +1456,7 @@ NS.RegisterNamedMob(1511, {
 -- === END: 1511 ===
 
 -- === ENTRY: 1494 ===
--- generated: 3afb86baa260
+-- generated: 43ce5b2f0c35
 NS.RegisterNamedMob(1494, {
     name = "Negolash",
     subtitle = "Sea giant",
@@ -1496,7 +1474,6 @@ NS.RegisterNamedMob(1494, {
 
         The giants of Stranglethorn Vale sank Captain Hecklebury Smotts' ships.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5164,
@@ -1522,7 +1499,7 @@ NS.RegisterNamedMob(1494, {
 -- === END: 1494 ===
 
 -- === ENTRY: 1493 ===
--- generated: d33e46f4522e
+-- generated: 25798108f0e5
 NS.RegisterNamedMob(1493, {
     name = "Mok'rash the Cleaver",
     subtitle = "Sea giant",
@@ -1539,7 +1516,6 @@ NS.RegisterNamedMob(1493, {
 
         The giants of Stranglethorn Vale sank Captain Hecklebury Smotts' ships. Mok'rash has Smott's monogrammed sash.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81026,
@@ -1574,7 +1550,7 @@ NS.RegisterNamedMob(1493, {
 -- === END: 1493 ===
 
 -- === ENTRY: 1516 ===
--- generated: 1d8b06d0ff52
+-- generated: 22bccf99a221
 NS.RegisterNamedMob(1516, {
     name = "Konda",
     subtitle = "Gorilla",
@@ -1590,7 +1566,6 @@ NS.RegisterNamedMob(1516, {
     summary = [=[
         Konda is a gorilla who spawns at the Spirit Den in the Cape of Stranglethorn after turning in the repeatable The Heart of Mokk. They constitute the second of three waves of gorillas that try to attack Witch Doctor Unbagwa, and is followed by Mokk the Savage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1609,7 +1584,7 @@ NS.RegisterNamedMob(1516, {
 -- === END: 1516 ===
 
 -- === ENTRY: 43553 ===
--- generated: d90c014b3362
+-- generated: dd5a3fff556c
 NS.RegisterNamedMob(43553, {
     name = "Ninja",
     subtitle = "Human",
@@ -1625,7 +1600,6 @@ NS.RegisterNamedMob(43553, {
     summary = [=[
         Ninjas can be found in Jaguero Isle. According to "Dead-Eye" Drederick McGumm they are a part of a gang of "Masked hooligans" that follow the Bloodsail around in an "Eternal Battle". In-game you are not normally able to view these creatures, even with normal methods of invisibility detection or hunter tracking; only with the use of Dead-Eye's Flare Gun is it possible to see and interact with them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82615,
@@ -1793,7 +1767,7 @@ NS.RegisterNamedMob(43556, {
 -- === END: 43556 ===
 
 -- === ENTRY: 1907 ===
--- generated: 32de4da7db7c
+-- generated: 5f9a4df54f81
 NS.RegisterNamedMob(1907, {
     name = "Naga Explorer",
     subtitle = "Naga · Naga explorers",
@@ -1808,7 +1782,6 @@ NS.RegisterNamedMob(1907, {
         { "Status", "Killable" },
     },
     summary = [=[Naga Explorers are naga found in Nek'mani Wellspring in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Stance",
@@ -1843,7 +1816,7 @@ NS.RegisterNamedMob(1907, {
 -- === END: 1907 ===
 
 -- === ENTRY: 2522 ===
--- generated: e8fcfd29995f
+-- generated: ca4792b07a7c
 NS.RegisterNamedMob(2522, {
     name = "Jaguero Stalker",
     subtitle = "Panther",
@@ -1859,7 +1832,6 @@ NS.RegisterNamedMob(2522, {
     summary = [=[
         Jaguero Stalkers are panthers found on Jaguero Isle in Stranglethorn Vale. In the wild, they are typically stealthed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,
@@ -1892,7 +1864,7 @@ NS.RegisterNamedMob(2522, {
 -- === END: 2522 ===
 
 -- === ENTRY: 14491 ===
--- generated: b8456415dd05
+-- generated: 1c4ac5730247
 NS.RegisterNamedMob(14491, {
     name = "Kurmokk",
     subtitle = "Gorilla",
@@ -1906,7 +1878,6 @@ NS.RegisterNamedMob(14491, {
         { "Status", "Killable" },
     },
     summary = [=[Kurmokk is a rare mob gorilla found in Mistvale Valley in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1929,7 +1900,7 @@ NS.RegisterNamedMob(14491, {
 -- === END: 14491 ===
 
 -- === ENTRY: 199351 ===
--- generated: d1bb4281ed7c
+-- generated: b2d926ebe3b4
 NS.RegisterNamedMob(199351, {
     name = "Captain Grub Redcut",
     subtitle = "Human",
@@ -1945,7 +1916,6 @@ NS.RegisterNamedMob(199351, {
     summary = [=[
         Captain Grub Redcut is a human pirate located on a ship in the Southern Savage Coast in the Cape of Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278443,
@@ -1992,7 +1962,7 @@ NS.RegisterNamedMob(199351, {
 -- === END: 199351 ===
 
 -- === ENTRY: 43542 ===
--- generated: b244cab126db
+-- generated: c5eec82208f0
 NS.RegisterNamedMob(43542, {
     name = "Lime Thief",
     subtitle = "Human · Bloodsail Buccaneers",
@@ -2007,7 +1977,6 @@ NS.RegisterNamedMob(43542, {
         { "Status", "Killable" },
     },
     summary = [=[Lime Thieves are humans located in the Cape of Stranglethorn during The Bane of Many A Pirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -2077,7 +2046,7 @@ NS.RegisterNamedMob(44179, {
 -- === END: 44179 ===
 
 -- === ENTRY: 1514 ===
--- generated: 3358f935eead
+-- generated: 09c20c57e3fe
 NS.RegisterNamedMob(1514, {
     name = "Mokk the Savage",
     subtitle = "Gorilla",
@@ -2093,7 +2062,6 @@ NS.RegisterNamedMob(1514, {
     summary = [=[
         Mokk the Savage is a gorilla who spawns at the Spirit Den in the Cape of Stranglethorn after turning in the repeatable The Heart of Mokk. He constitutes the last of three waves of gorillas that try to attack Witch Doctor Unbagwa, after the Enraged Silverback Gorilla and Konda. The elusive Mokk's heart is the only cure for the disease called Stranglethorn Fever that's afflicting Fin Fizracket in Booty Bay.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -2167,7 +2135,7 @@ NS.RegisterNamedMob(44943, {
 -- === END: 44943 ===
 
 -- === ENTRY: 772 ===
--- generated: 9e88c3038add
+-- generated: c2fa66c39112
 NS.RegisterNamedMob(772, {
     name = "Stranglethorn Tigress",
     subtitle = "Tiger",
@@ -2181,7 +2149,6 @@ NS.RegisterNamedMob(772, {
         { "Status", "Killable" },
     },
     summary = [=[Stranglethorn Tigresses are tigers found in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,
@@ -2325,7 +2292,7 @@ NS.RegisterNamedMob(43660, {
 -- === END: 43660 ===
 
 -- === ENTRY: 2521 ===
--- generated: af6209ec0ff1
+-- generated: 7a02b616696b
 NS.RegisterNamedMob(2521, {
     name = "Skymane Gorilla",
     subtitle = "Gorilla",
@@ -2340,7 +2307,6 @@ NS.RegisterNamedMob(2521, {
     summary = [=[
         Skymane Gorillas are gorillas native to Jaguero Island in the Cape of Stranglethorn. They are led by King Mukla.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -2359,7 +2325,7 @@ NS.RegisterNamedMob(2521, {
 -- === END: 2521 ===
 
 -- === ENTRY: 2541 ===
--- generated: 6a42e943aab8
+-- generated: f156bf3f9b50
 NS.RegisterNamedMob(2541, {
     name = "Lord Sakrasis",
     subtitle = "Naga · Naga explorers",
@@ -2376,7 +2342,6 @@ NS.RegisterNamedMob(2541, {
     summary = [=[
         Lord Sakrasis is a rare naga found in the Cape of Stranglethorn standing in front of the Holy Spring at Nek'mani Wellspring.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2402,7 +2367,7 @@ NS.RegisterNamedMob(2541, {
 -- === END: 2541 ===
 
 -- === ENTRY: 43417 ===
--- generated: 1c275a1c41bb
+-- generated: e8a4757b7a9a
 NS.RegisterNamedMob(43417, {
     name = "Skymane Bonobo",
     subtitle = "Monkey",
@@ -2416,7 +2381,6 @@ NS.RegisterNamedMob(43417, {
         { "Status", "Killable" },
     },
     summary = [=[Skymane Bonobos are monkeys located on Jaguero Isle in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83920,
@@ -2436,7 +2400,7 @@ NS.RegisterNamedMob(43417, {
 -- === END: 43417 ===
 
 -- === ENTRY: 199196 ===
--- generated: cd9d906419b6
+-- generated: db1479975f48
 NS.RegisterNamedMob(199196, {
     name = "Sandy Crocolisk",
     subtitle = "Crocolisk",
@@ -2450,7 +2414,6 @@ NS.RegisterNamedMob(199196, {
         { "Status", "Killable" },
     },
     summary = [=[Sandy Crocolisks are crocolisks located at Janeiro's Point in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406215,
@@ -2514,7 +2477,7 @@ NS.RegisterNamedMob(43536, {
 -- === END: 43536 ===
 
 -- === ENTRY: 199350 ===
--- generated: 7dfa36026fe1
+-- generated: 5e87c4e998c6
 NS.RegisterNamedMob(199350, {
     name = "Seaspray Blaster",
     subtitle = "Kul Tiran human",
@@ -2530,7 +2493,6 @@ NS.RegisterNamedMob(199350, {
     summary = [=[
         Seaspray Blasters are Kul Tiran humans located on a ship in the Southern Savage Coast in the Cape of Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391793,
@@ -2575,7 +2537,7 @@ NS.RegisterNamedMob(199350, {
 -- === END: 199350 ===
 
 -- === ENTRY: 1552 ===
--- generated: 2ab8d4aeb974
+-- generated: faf371eee485
 NS.RegisterNamedMob(1552, {
     name = "Scale Belly",
     subtitle = "Basilisk",
@@ -2589,7 +2551,6 @@ NS.RegisterNamedMob(1552, {
         { "Status", "Killable" },
     },
     summary = [=[Scale Belly is a rare basilisk found in Crystalvein Mine in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5106,
@@ -2612,7 +2573,7 @@ NS.RegisterNamedMob(1552, {
 -- === END: 1552 ===
 
 -- === ENTRY: 43661 ===
--- generated: 3a62b4f447fb
+-- generated: 55ac7ea21ac5
 NS.RegisterNamedMob(43661, {
     name = "Wailing Mary Smitts",
     subtitle = "Worgen · Bloodsail Buccaneers, Brashtide Crew, Uncrowned",
@@ -2632,7 +2593,6 @@ NS.RegisterNamedMob(43661, {
 
         Mary Smitts is seen within the sewers of Dalaran in the secret Hall of Shadows. She is found at the bar talking with Deathstalker Commander Belmont.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -2732,7 +2692,7 @@ NS.RegisterNamedMob(43596, {
 -- === END: 43596 ===
 
 -- === ENTRY: 1488 ===
--- generated: f775292c2046
+-- generated: 7810f831942d
 NS.RegisterNamedMob(1488, {
     name = "Zanzil Zombie",
     subtitle = "Ghoul · Zanzil",
@@ -2751,7 +2711,6 @@ NS.RegisterNamedMob(1488, {
 
         These zombies were created by Zanzil the Outcast using a special mixture made from jungle plants. The mixture gives them augmented strength and durability at the expense of their mental faculties. The zombies now live in the ruins around Zanzil and protect him, attacking travelers on sight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7102,
@@ -2776,7 +2735,7 @@ NS.RegisterNamedMob(1488, {
 -- === END: 1488 ===
 
 -- === ENTRY: 43223 ===
--- generated: 4fa4b4d01c0d
+-- generated: 7c6dc689452c
 NS.RegisterNamedMob(43223, {
     name = "Zanzil Mindslave",
     subtitle = "Jungle troll · Zanzil",
@@ -2791,7 +2750,6 @@ NS.RegisterNamedMob(43223, {
         { "Status", "Killable" },
     },
     summary = [=[Zanzil Mindslaves are jungle trolls who can be found in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -2814,7 +2772,7 @@ NS.RegisterNamedMob(43223, {
 -- === END: 43223 ===
 
 -- === ENTRY: 14492 ===
--- generated: 0c4cba10162b
+-- generated: 0369eb6cd929
 NS.RegisterNamedMob(14492, {
     name = "Verifonix",
     subtitle = "Goblin · Venture Company",
@@ -2831,7 +2789,6 @@ NS.RegisterNamedMob(14492, {
     summary = [=[
         Verifonix is a rare Venture Company goblin found sitting by the road leading east from Gurubashi Arena in the Cape of Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12097,
@@ -2849,7 +2806,7 @@ NS.RegisterNamedMob(14492, {
 -- === END: 14492 ===
 
 -- === ENTRY: 1490 ===
--- generated: 9ea41b6b7d07
+-- generated: a9a90f15be7a
 NS.RegisterNamedMob(1490, {
     name = "Zanzil Witch Doctor",
     subtitle = "Jungle troll · Zanzil",
@@ -2864,7 +2821,6 @@ NS.RegisterNamedMob(1490, {
         { "Status", "Killable" },
     },
     summary = [=[Zanzil Witch Doctors are jungle trolls found in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15038,
@@ -2885,7 +2841,7 @@ NS.RegisterNamedMob(1490, {
 -- === END: 1490 ===
 
 -- === ENTRY: 1491 ===
--- generated: 27e36a4f8887
+-- generated: 1a31a7b1dd92
 NS.RegisterNamedMob(1491, {
     name = "Zanzil Naga",
     subtitle = "Naga · Zanzil",
@@ -2900,7 +2856,6 @@ NS.RegisterNamedMob(1491, {
         { "Status", "Killable" },
     },
     summary = [=[Zanzil Naga can be found in the Cape of Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hamstring",
@@ -2921,7 +2876,7 @@ NS.RegisterNamedMob(1491, {
 -- === END: 1491 ===
 
 -- === ENTRY: 43255 ===
--- generated: f2626fcb6102
+-- generated: 875268a41093
 NS.RegisterNamedMob(43255, {
     name = "Zanzil the Outcast",
     subtitle = "Jungle troll · Gurubashi tribe, Zanzil",
@@ -2941,7 +2896,6 @@ NS.RegisterNamedMob(43255, {
 
         In Stranglethorn Vale, he is a jungle troll found in the Ruins of Aboraz, serving as a minor villain during the Cape of Stranglethorn storyline, and a major antagonist during the Rise of the Zandalari quest chain. He is also a 5 man boss in the newer Zul'Gurub.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -3035,7 +2989,7 @@ NS.RegisterNamedMob(1489, {
 -- === END: 1489 ===
 
 -- === ENTRY: 2535 ===
--- generated: 4e0adab87f26
+-- generated: 55225a80626d
 NS.RegisterNamedMob(2535, {
     name = "Maury \"Club Foot\" Wilkins",
     subtitle = "Ghoul",
@@ -3051,7 +3005,6 @@ NS.RegisterNamedMob(2535, {
     summary = [=[
         Maury "Club Foot" Wilkins is a ghoul found on the Crystal Shore of the Cape of Stranglethorn. He liked to gamble and often gambled with the ogres of Mosh'Ogg Ogre Mound, but was chased away after winning too much. He also owes a debt to "Sea Wolf" MacKinley, even in undeath, and "Sea Wolf" wants his money.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83009,

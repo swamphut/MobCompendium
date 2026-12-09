@@ -27,7 +27,7 @@ NS.RegisterNamedMob(7897, {
 -- === END: 7897 ===
 
 -- === ENTRY: 6235 ===
--- generated: 6e212582af76
+-- generated: 4b704017a9ba
 NS.RegisterNamedMob(6235, {
     name = "Electrocutioner 6000",
     subtitle = "Mechano-tank",
@@ -45,7 +45,6 @@ NS.RegisterNamedMob(6235, {
 
         After its destruction, some parts of the tank have been recovered and returned to a safe place in Tinker Town, in Ironforge. The Electrocutioner Leg was among them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11085,
@@ -88,7 +87,7 @@ NS.RegisterNamedMob(6235, {
 -- === END: 6235 ===
 
 -- === ENTRY: 6206 ===
--- generated: 8a9d25213cec
+-- generated: 4d40c7c66c31
 NS.RegisterNamedMob(6206, {
     name = "Caverndeep Burrower",
     subtitle = "Trogg · Caverndeep",
@@ -102,7 +101,6 @@ NS.RegisterNamedMob(6206, {
         { "Location", "Gnomeregan" },
     },
     summary = [=[Caverndeep Burrowers are troggs that can be found in the Gnomeregan instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87081,
@@ -136,7 +134,7 @@ NS.RegisterNamedMob(7266, {
 -- === END: 7266 ===
 
 -- === ENTRY: 148680 ===
--- generated: 9bb52ab83ad6
+-- generated: d9f3fb2d29fd
 NS.RegisterNamedMob(148680, {
     name = "Dust Crawler",
     subtitle = "Spider",
@@ -150,7 +148,6 @@ NS.RegisterNamedMob(148680, {
         { "Status", "Killable" },
     },
     summary = [=[Dust Crawlers are large spiders located in Gnomeregan during Shadowed Halls and Dusty Cogs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265722,
@@ -164,7 +161,7 @@ NS.RegisterNamedMob(148680, {
 -- === END: 148680 ===
 
 -- === ENTRY: 6212 ===
--- generated: 036411224093
+-- generated: 73010ceee207
 NS.RegisterNamedMob(6212, {
     name = "Dark Iron Agent",
     subtitle = "Dark Iron dwarf",
@@ -179,7 +176,6 @@ NS.RegisterNamedMob(6212, {
     summary = [=[
         Dark Iron Agents are elite Dark Iron dwarves that can be found in the Gnomeregan instance, in the hallway up to The Final Chamber, Tinker's Court (where Mekgineer Thermaplugg hangs out).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11802,
@@ -195,7 +191,7 @@ NS.RegisterNamedMob(6212, {
 -- === END: 6212 ===
 
 -- === ENTRY: 6228 ===
--- generated: 8ccbec0ad3d0
+-- generated: de462653efe3
 NS.RegisterNamedMob(6228, {
     name = "Dark Iron Ambassador",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -214,7 +210,6 @@ NS.RegisterNamedMob(6228, {
 
         The ambassador was very likely the envoy between the gnomish traitor Sicco Thermaplugg and the foul Dark Iron clan, led by the Emperor Dagran Thaurissan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -248,7 +243,7 @@ NS.RegisterNamedMob(6228, {
 -- === END: 6228 ===
 
 -- === ENTRY: 7738 ===
--- generated: c4e3efb9b43b
+-- generated: 1cb850f5ce17
 NS.RegisterNamedMob(7738, {
     name = "Burning Servant",
     subtitle = "Fire elemental",
@@ -262,7 +257,6 @@ NS.RegisterNamedMob(7738, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Servants are fire elementals summoned by Dark Iron Ambassador in Gnomeregan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10869,
@@ -276,7 +270,7 @@ NS.RegisterNamedMob(7738, {
 -- === END: 7738 ===
 
 -- === ENTRY: 6229 ===
--- generated: dcfe59c51cf9
+-- generated: ed8ef922d307
 NS.RegisterNamedMob(6229, {
     name = "Crowd Pummeler 9-60",
     subtitle = "Crowd pummeler",
@@ -292,7 +286,6 @@ NS.RegisterNamedMob(6229, {
     summary = [=[
         Crowd Pummeler 9-60 is an elite gnomish mech mini-boss found in the south side of the upper level of the Engineering Labs in Gnomeregan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8374,
@@ -322,7 +315,7 @@ NS.RegisterNamedMob(6229, {
 -- === END: 6229 ===
 
 -- === ENTRY: 6211 ===
--- generated: 2142af531f75
+-- generated: c933f6541673
 NS.RegisterNamedMob(6211, {
     name = "Caverndeep Reaver",
     subtitle = "Trogg · Caverndeep",
@@ -336,7 +329,6 @@ NS.RegisterNamedMob(6211, {
         { "Location", "Gnomeregan" },
     },
     summary = [=[Caverndeep Reavers are troggs that can be found in the Gnomeregan instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -350,7 +342,7 @@ NS.RegisterNamedMob(6211, {
 -- === END: 6211 ===
 
 -- === ENTRY: 6219 ===
--- generated: be7572b08da7
+-- generated: 60d248e99644
 NS.RegisterNamedMob(6219, {
     name = "Corrosive Lurker",
     subtitle = "Ooze",
@@ -364,7 +356,6 @@ NS.RegisterNamedMob(6219, {
         { "Status", "Killable" },
     },
     summary = [=[Corrosive Lurkers are oozelings that can be found in the Gnomeregan instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9459,
@@ -452,7 +443,7 @@ NS.RegisterNamedMob(6207, {
 -- === END: 6207 ===
 
 -- === ENTRY: 6227 ===
--- generated: 5e098a9b4acb
+-- generated: 2bcf2066303f
 NS.RegisterNamedMob(6227, {
     name = "Mechano-Frostwalker",
     subtitle = "Mechano-tank",
@@ -465,7 +456,6 @@ NS.RegisterNamedMob(6227, {
         { "Location", "Gnomeregan" },
     },
     summary = [=[Mechano-Frostwalkers are elite mechano-tanks that can be found in the Gnomeregan instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10734,
@@ -488,7 +478,7 @@ NS.RegisterNamedMob(6227, {
 -- === END: 6227 ===
 
 -- === ENTRY: 6329 ===
--- generated: f44682bf7115
+-- generated: 2ead9a3e3b70
 NS.RegisterNamedMob(6329, {
     name = "Irradiated Pillager",
     subtitle = "Trogg · Caverndeep",
@@ -502,7 +492,6 @@ NS.RegisterNamedMob(6329, {
         { "Location", "Gnomeregan" },
     },
     summary = [=[Irradiated Pillagers are elite troggs that can be found in the instanced portion of Gnomeregan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -533,7 +522,7 @@ NS.RegisterNamedMob(6329, {
 -- === END: 6329 ===
 
 -- === ENTRY: 6224 ===
--- generated: 4ed7ce15cc17
+-- generated: 88e0af9bc7dc
 NS.RegisterNamedMob(6224, {
     name = "Leprous Machinesmith",
     subtitle = "Leper gnome",
@@ -547,7 +536,6 @@ NS.RegisterNamedMob(6224, {
         { "Status", "Killable" },
     },
     summary = [=[Leprous Machinesmiths are leper gnomes found in the Gnomeregan instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10732,
@@ -614,7 +602,7 @@ NS.RegisterNamedMob(7603, {
 -- === END: 7603 ===
 
 -- === ENTRY: 6234 ===
--- generated: 66447ded1117
+-- generated: d18bba7aaff4
 NS.RegisterNamedMob(6234, {
     name = "Mechanized Guardian",
     subtitle = "Mechanostrider",
@@ -631,7 +619,6 @@ NS.RegisterNamedMob(6234, {
 
         These are both standard mobs, and mobs summoned by a Mobile Alert System that is not suppressed (destroyed) in time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11820,
@@ -645,7 +632,7 @@ NS.RegisterNamedMob(6234, {
 -- === END: 6234 ===
 
 -- === ENTRY: 6226 ===
--- generated: e08e18e4fcb2
+-- generated: e4febea62522
 NS.RegisterNamedMob(6226, {
     name = "Mechano-Flamewalker",
     subtitle = "Mechano-tank",
@@ -658,7 +645,6 @@ NS.RegisterNamedMob(6226, {
         { "Location", "Gnomeregan" },
     },
     summary = [=[Mechano-Flamewalkers are elite mechano-tanks that can be found in the Gnomeregan instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -677,7 +663,7 @@ NS.RegisterNamedMob(6226, {
 -- === END: 6226 ===
 
 -- === ENTRY: 148669 ===
--- generated: bafb46692608
+-- generated: 3869694325c0
 NS.RegisterNamedMob(148669, {
     name = "Leperous Rat",
     subtitle = "Rat",
@@ -693,7 +679,6 @@ NS.RegisterNamedMob(148669, {
     summary = [=[
         Leperous Rats are rats that fall down from the ceiling in various locations in Gnomeregan during Shadowed Halls and Dusty Cogs. They appear in packs, each consisting of 4-5 rats.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16448,
@@ -707,7 +692,7 @@ NS.RegisterNamedMob(148669, {
 -- === END: 148669 ===
 
 -- === ENTRY: 6218 ===
--- generated: 30a1294a1c35
+-- generated: 3173347631a8
 NS.RegisterNamedMob(6218, {
     name = "Irradiated Slime",
     subtitle = "Ooze",
@@ -721,7 +706,6 @@ NS.RegisterNamedMob(6218, {
         { "Status", "Killable" },
     },
     summary = [=[Irradiated Slimes are oozes found in the Hall of Gears in Gnomeregan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10341,
@@ -744,7 +728,7 @@ NS.RegisterNamedMob(6218, {
 -- === END: 6218 ===
 
 -- === ENTRY: 148677 ===
--- generated: bc6335e59411
+-- generated: 987653214a66
 NS.RegisterNamedMob(148677, {
     name = "LASS-E x12",
     subtitle = "Mechanical wolf",
@@ -760,7 +744,6 @@ NS.RegisterNamedMob(148677, {
     summary = [=[
         LASS-E x12 is a mechanical wolf guarding the Prototype Arcane Engine in Fizzi Tinkerbow's workshop in Gnomeregan's Engineering Labs during Shadowed Halls and Dusty Cogs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303181,
@@ -789,7 +772,7 @@ NS.RegisterNamedMob(148677, {
 -- === END: 148677 ===
 
 -- === ENTRY: 6223 ===
--- generated: 3e597d731d07
+-- generated: 92d0792c724f
 NS.RegisterNamedMob(6223, {
     name = "Leprous Defender",
     subtitle = "Leper gnome",
@@ -802,7 +785,6 @@ NS.RegisterNamedMob(6223, {
         { "Location", "Gnomeregan" },
     },
     summary = [=[Leprous Defenders are leper gnomes that can be found in the Gnomeregan instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14443,
@@ -823,7 +805,7 @@ NS.RegisterNamedMob(6223, {
 -- === END: 6223 ===
 
 -- === ENTRY: 6222 ===
--- generated: 0f922f643846
+-- generated: 8cf2213fa268
 NS.RegisterNamedMob(6222, {
     name = "Leprous Technician",
     subtitle = "Leper gnome",
@@ -837,7 +819,6 @@ NS.RegisterNamedMob(6222, {
         { "Status", "Killable" },
     },
     summary = [=[Leprous Technicians are leper gnomes found in the Gnomeregan instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10732,
@@ -872,7 +853,7 @@ NS.RegisterNamedMob(6222, {
 -- === END: 6222 ===
 
 -- === ENTRY: 7361 ===
--- generated: 13eff3f986b4
+-- generated: d76066f418ac
 NS.RegisterNamedMob(7361, {
     name = "Grubbis",
     subtitle = "Trogg · Caverndeep",
@@ -889,7 +870,6 @@ NS.RegisterNamedMob(7361, {
     summary = [=[
         Grubbis is an elite trogg found in Gnomeregan. He is accompanied by his pet basilisk, Chomper. Grubbis and Chomper spawn near the end of Blastmaster Emi Shortfuse's event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12057,
@@ -934,7 +914,7 @@ NS.RegisterNamedMob(6233, {
 -- === END: 6233 ===
 
 -- === ENTRY: 6220 ===
--- generated: 9f074993b3e6
+-- generated: dc76ade80f44
 NS.RegisterNamedMob(6220, {
     name = "Irradiated Horror",
     subtitle = "Water elemental",
@@ -948,7 +928,6 @@ NS.RegisterNamedMob(6220, {
         { "Status", "Killable" },
     },
     summary = [=[Irradiated Horrors are tainted water elementals found in the Hall of Gears in Gnomeregan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -962,7 +941,7 @@ NS.RegisterNamedMob(6220, {
 -- === END: 6220 ===
 
 -- === ENTRY: 7079 ===
--- generated: 838224cd4aa5
+-- generated: f6e86cc4f3f7
 NS.RegisterNamedMob(7079, {
     name = "Viscous Fallout",
     subtitle = "Water elemental",
@@ -980,7 +959,6 @@ NS.RegisterNamedMob(7079, {
 
         After his defeat, the Hydrocane have been recovered and returned to a safe place in Tinker Town, in Ironforge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21687,
@@ -1006,7 +984,7 @@ NS.RegisterNamedMob(7079, {
 -- === END: 7079 ===
 
 -- === ENTRY: 113621 ===
--- generated: 723e5b9334f4
+-- generated: f8dbd5b45cff
 NS.RegisterNamedMob(113621, {
     name = "Endgineer Omegaplugg",
     subtitle = "Leper gnome",
@@ -1024,7 +1002,6 @@ NS.RegisterNamedMob(113621, {
 
         Endgineer Omegaplugg is designed for a party of max-level players and should not be attempted by parties clearing the instance normally. Omegaplugg scales up with each expansion, and thus cannot be soloed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226159,
@@ -1137,7 +1114,7 @@ NS.RegisterNamedMob(7915, {
 -- === END: 7915 ===
 
 -- === ENTRY: 6225 ===
--- generated: 43b1b393f606
+-- generated: 730bc784cf5b
 NS.RegisterNamedMob(6225, {
     name = "Mechano-Tank",
     subtitle = "Mechano-tank",
@@ -1150,7 +1127,6 @@ NS.RegisterNamedMob(6225, {
         { "Location", "Gnomeregan" },
     },
     summary = [=[Mechano-Tanks are elite mechano-tanks that can be found in the Gnomeregan instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10346,
@@ -1194,7 +1170,7 @@ NS.RegisterNamedMob(108106, {
 -- === END: 108106 ===
 
 -- === ENTRY: 7800 ===
--- generated: 352e416c6e09
+-- generated: b564b106d401
 NS.RegisterNamedMob(7800, {
     name = "Mekgineer Thermaplugg (tactics)",
     subtitle = "Leper gnome",
@@ -1208,7 +1184,6 @@ NS.RegisterNamedMob(7800, {
         { "Status", "Killable" },
     },
     summary = [=[Mekgineer Thermaplugg is the final boss of Gnomeregan, fought in the Tinkers' Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93655,
@@ -1288,7 +1263,7 @@ NS.RegisterNamedMob(7800, {
 -- === END: 7800 ===
 
 -- === ENTRY: 7849 ===
--- generated: 970b9d5c192f
+-- generated: 551390ac10fe
 NS.RegisterNamedMob(7849, {
     name = "Mobile Alert System",
     subtitle = "Alarm-o-bot",
@@ -1305,7 +1280,6 @@ NS.RegisterNamedMob(7849, {
 
         They react on intruders, and if not killed quickly, they call in reinforcement Mechanized Guardians. The mobs called by the alarm bots are almost guaranteed to cause a wipe; they are all Elites, and too many of them come for any party to deal with (unless you have some VERY high-level players in the group with you).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1543,
@@ -1326,7 +1300,7 @@ NS.RegisterNamedMob(7849, {
 -- === END: 7849 ===
 
 -- === ENTRY: 6230 ===
--- generated: e4fcafe94f56
+-- generated: 263a2ce57e53
 NS.RegisterNamedMob(6230, {
     name = "Peacekeeper Security Suit",
     subtitle = "Crowd pummeler",
@@ -1339,7 +1313,6 @@ NS.RegisterNamedMob(6230, {
         { "Location", "Gnomeregan" },
     },
     summary = [=[Peacekeeper Security Units are crowd pummelers that can be found in the Gnomeregan instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,

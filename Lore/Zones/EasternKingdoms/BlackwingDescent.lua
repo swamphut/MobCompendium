@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 157709 ===
--- generated: 1bb75c54be87
+-- generated: cbd0b8644872
 NS.RegisterNamedMob(157709, {
     name = "Dreliana",
     subtitle = "Twilight dragon · Twilight dragonflight",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(157709, {
     summary = [=[
         Dreliana is a twilight dragon found in the Athenaeum in Blackwing Descent during the quest Beginning the Descent. She accompanied Vexiona and Velinaria during the assault on Blackwing Descent. After being experimented on by a Darkwhisper Cultist, she is attacked by an adventurer accompanying Wrathion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316588,
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(157709, {
 -- === END: 157709 ===
 
 -- === ENTRY: 43119 ===
--- generated: 6792ab85326a
+-- generated: 6936a7a181c2
 NS.RegisterNamedMob(43119, {
     name = "Spirit of Angerforge",
     subtitle = "Dark Iron dwarf · Angerforge family",
@@ -66,7 +65,6 @@ NS.RegisterNamedMob(43119, {
 
         He is the spirit of Thane Angerforge. The Angerforge family has a long lineage in Dark Iron history, and General Angerforge is one of the thane's descendants. The Fury of Angerforge is named after the thane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80655,
@@ -80,7 +78,7 @@ NS.RegisterNamedMob(43119, {
 -- === END: 43119 ===
 
 -- === ENTRY: 42179 ===
--- generated: 09bbb8089754
+-- generated: 4125ab2e5ec9
 NS.RegisterNamedMob(42179, {
     name = "Electron",
     subtitle = "Golem",
@@ -94,7 +92,6 @@ NS.RegisterNamedMob(42179, {
         { "Status", "Killable" },
     },
     summary = [=[Electron is one of four bosses in the second encounter in the Blackwing Descent raid instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79888,
@@ -138,7 +135,7 @@ NS.RegisterNamedMob(42179, {
 -- === END: 42179 ===
 
 -- === ENTRY: 42649 ===
--- generated: fb58d3d75fb1
+-- generated: 43ed27c3a684
 NS.RegisterNamedMob(42649, {
     name = "Drakonid Chainwielder",
     subtitle = "Black drakonid",
@@ -152,7 +149,6 @@ NS.RegisterNamedMob(42649, {
         { "Status", "Killable" },
     },
     summary = [=[Drakonid Chainwielder is a black drakonid located in Magmaw's Fissure in Blackwing Descent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79580,
@@ -211,7 +207,7 @@ NS.RegisterNamedMob(157275, {
 -- === END: 157275 ===
 
 -- === ENTRY: 42803 ===
--- generated: ee0f8de69d28
+-- generated: 0d56c231f0df
 NS.RegisterNamedMob(42803, {
     name = "Drakeadon Mongrel",
     subtitle = "Drakeadon · Black dragonflight",
@@ -228,7 +224,6 @@ NS.RegisterNamedMob(42803, {
     summary = [=[
         Drakeadon Mongrels are drakeadons in Blackwing Descent. Like those of their race/species, they use more power from several Dragonflights. There are two different types of mobs with the same name, but they are extremely similar. Patrolling at the northwest and northeast pathways, there are two groups consisting of a Drakonid Slayer and two Drakeadon Mongrels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brood power",
@@ -301,7 +296,7 @@ NS.RegisterNamedMob(42803, {
 -- === END: 42803 ===
 
 -- === ENTRY: 162030 ===
--- generated: 6a8e788228d8
+-- generated: e6e18c0ff90e
 NS.RegisterNamedMob(162030, {
     name = "Darkwhisper Ritualist",
     subtitle = "Human · Darkwhisper",
@@ -318,7 +313,6 @@ NS.RegisterNamedMob(162030, {
     summary = [=[
         Darkwhisper Ritualists are humans located in the Vault of the Shadowflame in Blackwing Descent. They are performing a ritual on the captive Wrathion, in the hopes of draining his essence.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298025,
@@ -336,7 +330,7 @@ NS.RegisterNamedMob(162030, {
 -- === END: 162030 ===
 
 -- === ENTRY: 41948 ===
--- generated: 4ec11f3a4d4a
+-- generated: 17b2ccc89588
 NS.RegisterNamedMob(41948, {
     name = "Chromatic Prototype",
     subtitle = "Dragonman · Chromatic dragonflight, Black dragonflight, Old Gods' forces",
@@ -352,7 +346,6 @@ NS.RegisterNamedMob(41948, {
     summary = [=[
         Chromatic Prototype is one of the adds on the Nefarian fight in Blackwing Descent. It will stand in place and constantly try to cast Blast Nova, which can be interrupted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80734,
@@ -366,7 +359,7 @@ NS.RegisterNamedMob(41948, {
 -- === END: 41948 ===
 
 -- === ENTRY: 43130 ===
--- generated: 2349ac756c5a
+-- generated: eee24a3b68c7
 NS.RegisterNamedMob(43130, {
     name = "Spirit of Burningeye",
     subtitle = "Dark Iron dwarf",
@@ -384,7 +377,6 @@ NS.RegisterNamedMob(43130, {
 
         He is the spirit of Iron Thane Burningeye, who delighted in battle and was known to wield a pair of great warhammers. The Bracers of the Burningeye are named after the thane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80652,
@@ -400,7 +392,7 @@ NS.RegisterNamedMob(43130, {
 -- === END: 43130 ===
 
 -- === ENTRY: 157333 ===
--- generated: e3049dc44d7c
+-- generated: ec5a634037ba
 NS.RegisterNamedMob(157333, {
     name = "Darkwhisper Cultist",
     subtitle = "Human · Darkwhisper",
@@ -418,7 +410,6 @@ NS.RegisterNamedMob(157333, {
     summary = [=[
         Darkwhisper Cultists are humans located in Blackwing Descent during Beginning the Descent. They can be seen holding a barrier to the side chambers in the Vault of the Shadowflame or are conducting alchemical experiments in Fleshrender's Workshop.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298025,
@@ -436,7 +427,7 @@ NS.RegisterNamedMob(157333, {
 -- === END: 157333 ===
 
 -- === ENTRY: 42166 ===
--- generated: e9e3e32475fd
+-- generated: 621db11cc9d2
 NS.RegisterNamedMob(42166, {
     name = "Arcanotron",
     subtitle = "Golem",
@@ -450,7 +441,6 @@ NS.RegisterNamedMob(42166, {
         { "Status", "Killable" },
     },
     summary = [=[Arcanotron is one of four bosses in the second encounter in the Blackwing Descent raid instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79629,
@@ -501,7 +491,7 @@ NS.RegisterNamedMob(42166, {
 -- === END: 42166 ===
 
 -- === ENTRY: 42362 ===
--- generated: 8d4d8b8e1a2b
+-- generated: 4ec0ccca501d
 NS.RegisterNamedMob(42362, {
     name = "Drakonid Drudge",
     subtitle = "Black drakonid",
@@ -516,7 +506,6 @@ NS.RegisterNamedMob(42362, {
     summary = [=[
         Drakonid Drudges are two black drakonid trying to hold Magmaw with chains in Magmaw's Fissure in Blackwing Descent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79604,
@@ -547,7 +536,7 @@ NS.RegisterNamedMob(42362, {
 -- === END: 42362 ===
 
 -- === ENTRY: 41918 ===
--- generated: 2b18d0d84872
+-- generated: 4f8756ff9922
 NS.RegisterNamedMob(41918, {
     name = "Animated Bone Warrior",
     subtitle = "Bone golem · Black dragonflight",
@@ -564,7 +553,6 @@ NS.RegisterNamedMob(41918, {
     summary = [=[
         Animated Bone Warriors are bone golems that appear during the first and third phases of the Nefarian fight in Blackwing Descent. They have an energy bar that slowly depletes over time. It will be reset to full if they are touched by shadowflame effects. They will 'lie down' if they run out of energy - they have far too much HP to be killed. Their damage increases steadily while melee-ing, so they should be kited. They can also be feared and crowd controlled.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78122,
@@ -585,7 +573,7 @@ NS.RegisterNamedMob(41918, {
 -- === END: 41918 ===
 
 -- === ENTRY: 41442 ===
--- generated: f0c96a1f0a1b
+-- generated: ef28c2e5da3b
 NS.RegisterNamedMob(41442, {
     name = "Atramedes",
     subtitle = "Black dragon",
@@ -602,7 +590,6 @@ NS.RegisterNamedMob(41442, {
     summary = [=[
         Atramedes is a blind black dragon boss in the Blackwing Descent raid. He is fought in the Athenaeum and is summoned using the Ancient Bell after the defeat of the Dark Iron Thanes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sound",
@@ -765,7 +752,7 @@ NS.RegisterNamedMob(41442, {
 -- === END: 41442 ===
 
 -- === ENTRY: 49416 ===
--- generated: 8520708fe33f
+-- generated: 6149971e4cb4
 NS.RegisterNamedMob(49416, {
     name = "Blazing Bone Construct",
     subtitle = "Bone golem",
@@ -778,7 +765,6 @@ NS.RegisterNamedMob(49416, {
         { "Location", "Broken Hall, Blackwing Descent" },
     },
     summary = [=[Blazing Bone Constructs are bone golems located in the Broken Hall in Blackwing Descent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 92134,
@@ -808,7 +794,7 @@ NS.RegisterNamedMob(49416, {
 -- === END: 49416 ===
 
 -- === ENTRY: 42802 ===
--- generated: 586be0ff3d06
+-- generated: ed29c2c0d717
 NS.RegisterNamedMob(42802, {
     name = "Drakonid Slayer",
     subtitle = "Black drakonid",
@@ -822,7 +808,6 @@ NS.RegisterNamedMob(42802, {
         { "Status", "Killable" },
     },
     summary = [=[Drakonid Slayers are black drakonid found in Vault of the Shadowflame in Blackwing Descent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80391,
@@ -850,7 +835,7 @@ NS.RegisterNamedMob(42802, {
 -- === END: 42802 ===
 
 -- === ENTRY: 43296 ===
--- generated: 736df1cbc931
+-- generated: 67748ab24b9e
 NS.RegisterNamedMob(43296, {
     name = "Chimaeron",
     subtitle = "Uncategorized",
@@ -865,7 +850,6 @@ NS.RegisterNamedMob(43296, {
     summary = [=[
         Chimaeron is a boss of Blackwing Descent raid instance. Chimaeron was altered and remade by Nefarian, a gruesome nightmare twisted from its original form.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pip Quickwit",
@@ -1021,7 +1005,7 @@ NS.RegisterNamedMob(43296, {
 -- === END: 43296 ===
 
 -- === ENTRY: 43128 ===
--- generated: 9c87c996378d
+-- generated: 35177751a120
 NS.RegisterNamedMob(43128, {
     name = "Spirit of Anvilrage",
     subtitle = "Dark Iron dwarf",
@@ -1039,7 +1023,6 @@ NS.RegisterNamedMob(43128, {
 
         In life, he was one of the most powerful generals in the Blackrock Depths. While he no longer lives to command the Dark Iron army, his insignia—a flaming anvil—is visible on tabards and shields beneath Blackrock Mountain to this day, and many soldiers still bear the name Anvilrage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80648,
@@ -1055,7 +1038,7 @@ NS.RegisterNamedMob(43128, {
 -- === END: 43128 ===
 
 -- === ENTRY: 43122 ===
--- generated: 88fab597ef11
+-- generated: f16319e43e9c
 NS.RegisterNamedMob(43122, {
     name = "Spirit of Corehammer",
     subtitle = "Dark Iron dwarf",
@@ -1073,7 +1056,6 @@ NS.RegisterNamedMob(43122, {
 
         He is the spirit of Thane Corehammer. In life, he wore a winged helm whose large size indicates that he was either enormous or just enormously fat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80718,
@@ -1089,7 +1071,7 @@ NS.RegisterNamedMob(43122, {
 -- === END: 43122 ===
 
 -- === ENTRY: 41440 ===
--- generated: 65a1d772d575
+-- generated: 96c9ca2ac6dc
 NS.RegisterNamedMob(41440, {
     name = "Aberration",
     subtitle = "Dragonman",
@@ -1104,7 +1086,6 @@ NS.RegisterNamedMob(41440, {
     summary = [=[
         Aberrations are mutated dragonmen summoned during the encounter with Maloriak in the Fleshrender's Workshop of Blackwing Descent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77987,
@@ -1124,7 +1105,7 @@ NS.RegisterNamedMob(41440, {
 -- === END: 41440 ===
 
 -- === ENTRY: 42764 ===
--- generated: e4dd6f9534db
+-- generated: 821b161c0cc8
 NS.RegisterNamedMob(42764, {
     name = "Pyrecraw",
     subtitle = "Black drake · Black dragonflight",
@@ -1141,7 +1122,6 @@ NS.RegisterNamedMob(42764, {
     summary = [=[
         Pyrecraw is the one of the three drakes patrolling the Vault of the Shadowflame in Blackwing Descent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80127,
@@ -1155,7 +1135,7 @@ NS.RegisterNamedMob(42764, {
 -- === END: 42764 ===
 
 -- === ENTRY: 157337 ===
--- generated: 0500835d2aa0
+-- generated: 0e23194777c0
 NS.RegisterNamedMob(157337, {
     name = "Spawn of Shad'har",
     subtitle = "Void hound",
@@ -1171,7 +1151,6 @@ NS.RegisterNamedMob(157337, {
     summary = [=[
         Spawn of Shad'har is a void hound located in the Den of the Devourer in Blackwing Descent. While encountered, it is initially subdued by three Darkwhisper Cultists who are feeding the beast with the remains of dead Failed Experiments.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316533,
@@ -1196,7 +1175,7 @@ NS.RegisterNamedMob(157337, {
 -- === END: 157337 ===
 
 -- === ENTRY: 42800 ===
--- generated: 2b852dfd7e4e
+-- generated: c918b2fddd78
 NS.RegisterNamedMob(42800, {
     name = "Golem Sentry",
     subtitle = "Dark iron golem",
@@ -1209,7 +1188,6 @@ NS.RegisterNamedMob(42800, {
         { "Location", "Broken Hall, Blackwing Descent" },
     },
     summary = [=[Golem Sentries are dark iron golems found in the Broken Hall in Blackwing Descent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81055,
@@ -1241,7 +1219,7 @@ NS.RegisterNamedMob(42800, {
 -- === END: 42800 ===
 
 -- === ENTRY: 41270 ===
--- generated: f31da1a01e67
+-- generated: 88f84be309aa
 NS.RegisterNamedMob(41270, {
     name = "Onyxia (Blackwing Descent tactics)",
     subtitle = "Black wyrm",
@@ -1258,7 +1236,6 @@ NS.RegisterNamedMob(41270, {
 
         When players engage Nefarian, as Lord Victor Nefarius, he will reveal that he has found a way to raise Onyxia from the dead. A platform then rises from the lava in the middle of the vault with Onyxia's stitched-together form lying on it, and she is restored to a semblance of life via bolts of electricity. The first phase of the Nefarian fight consists of trying to kill Onyxia while also managing Nefarian, who will attack the raid after a brief respite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 94107,
@@ -1302,7 +1279,7 @@ NS.RegisterNamedMob(41270, {
 -- === END: 41270 ===
 
 -- === ENTRY: 41806 ===
--- generated: d7bf86103fd3
+-- generated: 5c230379fc13
 NS.RegisterNamedMob(41806, {
     name = "Lava Parasite",
     subtitle = "Lava worm",
@@ -1315,7 +1292,6 @@ NS.RegisterNamedMob(41806, {
         { "Location", "Magmaw's Fissure, Blackwing Descent" },
     },
     summary = [=[Lava Parasites are lava worms found in Magmaw's Fissure in Blackwing Descent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91913,
@@ -1331,7 +1307,7 @@ NS.RegisterNamedMob(41806, {
 -- === END: 41806 ===
 
 -- === ENTRY: 42178 ===
--- generated: 7e37c779d179
+-- generated: 1b1a564e1c2d
 NS.RegisterNamedMob(42178, {
     name = "Magmatron",
     subtitle = "Dark iron golem",
@@ -1345,7 +1321,6 @@ NS.RegisterNamedMob(42178, {
         { "Status", "Killable" },
     },
     summary = [=[Magmatron is one of four bosses in the second encounter in the Blackwing Descent raid instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79023,
@@ -1385,7 +1360,7 @@ NS.RegisterNamedMob(42178, {
 -- === END: 42178 ===
 
 -- === ENTRY: 43126 ===
--- generated: 8a5ddf52c548
+-- generated: b45008e7f1a5
 NS.RegisterNamedMob(43126, {
     name = "Spirit of Thaurissan",
     subtitle = "Dark Iron dwarf",
@@ -1401,7 +1376,6 @@ NS.RegisterNamedMob(43126, {
     summary = [=[
         The Spirit of Thaurissan is one of the Dark Iron Thanes located in the Athenaeum in Blackwing Descent. He is the spirit of the infamous Sorcerer-Thane Thaurissan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80645,
@@ -1417,7 +1391,7 @@ NS.RegisterNamedMob(43126, {
 -- === END: 43126 ===
 
 -- === ENTRY: 43125 ===
--- generated: dcb72ad7827c
+-- generated: afd6259c4def
 NS.RegisterNamedMob(43125, {
     name = "Spirit of Moltenfist",
     subtitle = "Dark Iron dwarf",
@@ -1435,7 +1409,6 @@ NS.RegisterNamedMob(43125, {
 
         In life, Moltenfist's avarice was legendary, even among Dark Iron kings. He owned a jeweled goblet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80649,
@@ -1626,7 +1599,7 @@ NS.RegisterNamedMob(41378, {
 -- === END: 41378 ===
 
 -- === ENTRY: 43129 ===
--- generated: aa8a2449a6a0
+-- generated: d2dc7828914e
 NS.RegisterNamedMob(43129, {
     name = "Spirit of Shadowforge",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1647,7 +1620,6 @@ NS.RegisterNamedMob(43129, {
 
         Shadowforge's family has left a long stain on Dark Iron history. They share their name with Shadowforge City, the Dark Iron capital. Shadowforge's Lightbound Smock is named after the thane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80646,
@@ -1663,7 +1635,7 @@ NS.RegisterNamedMob(43129, {
 -- === END: 43129 ===
 
 -- === ENTRY: 157356 ===
--- generated: 8085daa0d734
+-- generated: 88ffdab684a4
 NS.RegisterNamedMob(157356, {
     name = "Extractor Thelsara",
     subtitle = "Human · Black Empire",
@@ -1680,7 +1652,6 @@ NS.RegisterNamedMob(157356, {
     summary = [=[
         Extractor Thelsara is a human located in the Fleshrender's Workshop in Blackwing Descent. She and her fellow cultists are using the workshop to experiment on dragon whelps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298025,
@@ -1709,7 +1680,7 @@ NS.RegisterNamedMob(157356, {
 -- === END: 157356 ===
 
 -- === ENTRY: 42768 ===
--- generated: 883208f200cd
+-- generated: 8296ef8e29b2
 NS.RegisterNamedMob(42768, {
     name = "Maimgor",
     subtitle = "Black drake · Black dragonflight",
@@ -1726,7 +1697,6 @@ NS.RegisterNamedMob(42768, {
     summary = [=[
         Maimgor is the one of the three drakes patrolling the Vault of the Shadowflame in Blackwing Descent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80084,
@@ -1757,7 +1727,7 @@ NS.RegisterNamedMob(42768, {
 -- === END: 42768 ===
 
 -- === ENTRY: 42180 ===
--- generated: 64e700ad6c76
+-- generated: a59d7ef6f469
 NS.RegisterNamedMob(42180, {
     name = "Omnotron Defense System",
     subtitle = "Named Creature",
@@ -1773,7 +1743,6 @@ NS.RegisterNamedMob(42180, {
 
         The bosses' starting positions are (from left to right if you are facing them from the entrance of the room) Magmatron, Arcanotron, Toxitron, and Electron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79629,
@@ -2031,7 +2000,7 @@ NS.RegisterNamedMob(42180, {
 -- === END: 42180 ===
 
 -- === ENTRY: 41376 ===
--- generated: c747bb66c603
+-- generated: 796a669c9aae
 NS.RegisterNamedMob(41376, {
     name = "Nefarian's End",
     subtitle = "Black wyrm",
@@ -2048,7 +2017,6 @@ NS.RegisterNamedMob(41376, {
     summary = [=[
         Nefarian is the last boss of Blackwing Descent, a raid shipped with World of Warcraft: Cataclysm. He can be found in the Vault of the Shadowflame, where he resurrects his sister Onyxia, who makes up the first phase of the fight. Throughout the fight, Nefarian has several other undead adds as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 94090,
@@ -2224,7 +2192,7 @@ NS.RegisterNamedMob(41376, {
 -- === END: 41376 ===
 
 -- === ENTRY: 42897 ===
--- generated: d2750176c111
+-- generated: 6cfb3676bde5
 NS.RegisterNamedMob(42897, {
     name = "Poison Bomb",
     subtitle = "Ooze",
@@ -2237,7 +2205,6 @@ NS.RegisterNamedMob(42897, {
         { "Location", "Broken Hall, Blackwing Descent" },
     },
     summary = [=[Poison Bombs are oozelings found in the Broken Hall in Blackwing Descent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91488,
@@ -2260,7 +2227,7 @@ NS.RegisterNamedMob(42897, {
 -- === END: 42897 ===
 
 -- === ENTRY: 42767 ===
--- generated: dd2dbcaf3685
+-- generated: ed87aca131b4
 NS.RegisterNamedMob(42767, {
     name = "Ivoroc",
     subtitle = "Black drake · Black dragonflight",
@@ -2275,7 +2242,6 @@ NS.RegisterNamedMob(42767, {
         { "Status", "Killable" },
     },
     summary = [=[Ivoroc is the one of the three drakes patrolling the Vault of the Shadowflame in Blackwing Descent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80295,
@@ -2294,7 +2260,7 @@ NS.RegisterNamedMob(42767, {
 -- === END: 42767 ===
 
 -- === ENTRY: 41841 ===
--- generated: f84ac183a552
+-- generated: d56ca2b73138
 NS.RegisterNamedMob(41841, {
     name = "Prime Subject",
     subtitle = "Twilight drakonid · Twilight dragonflight",
@@ -2308,7 +2274,6 @@ NS.RegisterNamedMob(41841, {
         { "Location", "Blackwing Descent" },
     },
     summary = [=[Prime Subject is a twilight drakonid located in Blackwing Descent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78034,
@@ -2329,7 +2294,7 @@ NS.RegisterNamedMob(41841, {
 -- === END: 41841 ===
 
 -- === ENTRY: 43127 ===
--- generated: e5936f784546
+-- generated: 3a0b851175ec
 NS.RegisterNamedMob(43127, {
     name = "Spirit of Ironstar",
     subtitle = "Dark Iron dwarf",
@@ -2347,7 +2312,6 @@ NS.RegisterNamedMob(43127, {
 
         He is the spirit of Thane Ironstar. According to legend, the thane carved his shield from a sacred high elven tree and then enchanted it to turn it hard as stone. The Ironstar Amulet and Ironstar's Impenetrable Cover are named after the thane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80727,
@@ -2366,7 +2330,7 @@ NS.RegisterNamedMob(43127, {
 -- === END: 43127 ===
 
 -- === ENTRY: 49740 ===
--- generated: 5319f7e5af74
+-- generated: b0c13919c9fb
 NS.RegisterNamedMob(49740, {
     name = "Obnoxious Fiend",
     subtitle = "Fel imp",
@@ -2379,7 +2343,6 @@ NS.RegisterNamedMob(49740, {
         { "Location", "Vault of the Shadowflame, Blackwing Descent" },
     },
     summary = [=[Obnoxious Fiends are fel imps located in Blackwing Descent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78115,
@@ -2424,7 +2387,7 @@ NS.RegisterNamedMob(157419, {
 -- === END: 157419 ===
 
 -- === ENTRY: 157368 ===
--- generated: dea3a0ff8e67
+-- generated: 3f7c115fa9d2
 NS.RegisterNamedMob(157368, {
     name = "Velinaria",
     subtitle = "Twilight dragon · Twilight dragonflight",
@@ -2441,7 +2404,6 @@ NS.RegisterNamedMob(157368, {
     summary = [=[
         Velinaria is a twilight dragon found in the Athenaeum in Blackwing Descent during the quest Beginning the Descent. She accompanied Vexiona and Dreliana during the assault on Blackwing Descent. After being experimented on by a Darkwhisper Cultist, she is attacked by an adventurer accompanying Wrathion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250505,
@@ -2495,7 +2457,7 @@ NS.RegisterNamedMob(157441, {
 -- === END: 157441 ===
 
 -- === ENTRY: 49811 ===
--- generated: 7e21c582787f
+-- generated: a27b16a157c0
 NS.RegisterNamedMob(49811, {
     name = "Vile Swill",
     subtitle = "Ooze",
@@ -2509,7 +2471,6 @@ NS.RegisterNamedMob(49811, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Swills are oozelings found in the Vault of the Shadowflame in Blackwing Descent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 92988,

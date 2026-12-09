@@ -30,7 +30,7 @@ NS.RegisterNamedMob(38933, {
 -- === END: 38933 ===
 
 -- === ENTRY: 101897 ===
--- generated: 3016ff98b312
+-- generated: f4f993ac8343
 NS.RegisterNamedMob(101897, {
     name = "Borgoth the Master Reaver",
     subtitle = "Human · Twilight's Hammer",
@@ -50,7 +50,6 @@ NS.RegisterNamedMob(101897, {
         Shadowlord Slaghammer has the following to say about him:
         "Shadowlord Slaghammer"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203119,
@@ -100,7 +99,7 @@ NS.RegisterNamedMob("blighted_soldier", {
 -- === END: blighted_soldier ===
 
 -- === ENTRY: 1655 ===
--- generated: 06510d1ff132
+-- generated: 3432b4ceb021
 NS.RegisterNamedMob(1655, {
     name = "Nissa Agamand",
     subtitle = "Banshee · Scourge",
@@ -115,7 +114,6 @@ NS.RegisterNamedMob(1655, {
         { "Status", "Killable" },
     },
     summary = [=[Nissa Agamand is a banshee located at the Agamand Mills in the Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51897,
@@ -138,7 +136,7 @@ NS.RegisterNamedMob(1655, {
 -- === END: 1655 ===
 
 -- === ENTRY: 50803 ===
--- generated: 84a8c451062c
+-- generated: 67321e024e03
 NS.RegisterNamedMob(50803, {
     name = "Bonechewer (carrion bird)",
     subtitle = "Vulture",
@@ -152,7 +150,6 @@ NS.RegisterNamedMob(50803, {
         { "Status", "Killable" },
     },
     summary = [=[Bonechewer is a rare ghostly vulture flying above the tower at Scarlet Palisade in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -166,7 +163,7 @@ NS.RegisterNamedMob(50803, {
 -- === END: 50803 ===
 
 -- === ENTRY: 185841 ===
--- generated: 017a8100ac9e
+-- generated: 8ca09e0ba65c
 NS.RegisterNamedMob(185841, {
     name = "Amalgam",
     subtitle = "Slime giant",
@@ -182,7 +179,6 @@ NS.RegisterNamedMob(185841, {
     summary = [=[
         Amalgam is a colossal slime giant that appears in the Ruins of Lordaeron, formed from the merging of all the plague eaters deployed to consume the blight above the Undercity. It was quickly slain, and in the aftermath of its death the Forsaken were able to reclaim the Ruins of Lordaeron for their own.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369158,
@@ -284,7 +280,7 @@ NS.RegisterNamedMob(1529, {
 -- === END: 1529 ===
 
 -- === ENTRY: 102693 ===
--- generated: c43f6964eb7c
+-- generated: d8a25bd2570b
 NS.RegisterNamedMob(102693, {
     name = "Amassing Darkness",
     subtitle = "Voidwraith",
@@ -302,7 +298,6 @@ NS.RegisterNamedMob(102693, {
 
         When the Amassing Darkness appears it begins channeling "Armageddon", which, once finished, kills the darkness in addition to knocking the player and Shadowlord Slaghammer back while dealing a moderate amount of damage to them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202995,
@@ -345,7 +340,7 @@ NS.RegisterNamedMob(1654, {
 -- === END: 1654 ===
 
 -- === ENTRY: 1657 ===
--- generated: b1533d02ed88
+-- generated: bbf62dcb6e2c
 NS.RegisterNamedMob(1657, {
     name = "Devlin Agamand",
     subtitle = "Skeletal mage · Scourge",
@@ -362,7 +357,6 @@ NS.RegisterNamedMob(1657, {
     summary = [=[
         Devlin Agamand is a skeletal mage roaming the Agamand Mills in Tirisfal Glades. He is a minion of the Scourge who betrayed his family.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -420,7 +414,7 @@ NS.RegisterNamedMob(1657, {
 -- === END: 1657 ===
 
 -- === ENTRY: 185916 ===
--- generated: af53e898c1e7
+-- generated: e347d878e509
 NS.RegisterNamedMob(185916, {
     name = "Blighted Shadowmage",
     subtitle = "Skeletal mage",
@@ -434,7 +428,6 @@ NS.RegisterNamedMob(185916, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Shadowmages are skeletal mages located around Brill in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323720,
@@ -452,7 +445,7 @@ NS.RegisterNamedMob(185916, {
 -- === END: 185916 ===
 
 -- === ENTRY: 10356 ===
--- generated: 9fbb5bcba832
+-- generated: fdd0b1cdb244
 NS.RegisterNamedMob(10356, {
     name = "Bayne",
     subtitle = "Darkhound",
@@ -468,7 +461,6 @@ NS.RegisterNamedMob(10356, {
     summary = [=[
         Bayne is a rare mob darkhound found roaming a small area to the north of Calston Estate in Tirisfal Glades. It is on a 1-2.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -518,7 +510,7 @@ NS.RegisterNamedMob(1656, {
 -- === END: 1656 ===
 
 -- === ENTRY: faceless_illusionist ===
--- generated: 18fa44714ee3
+-- generated: d8c3283991ef
 NS.RegisterNamedMob("faceless_illusionist", {
     name = "Faceless Illusionist",
     subtitle = "N'raqi",
@@ -532,7 +524,6 @@ NS.RegisterNamedMob("faceless_illusionist", {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Illusionists are n'raqi located in the Tomb of Tyr in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215705,
@@ -583,7 +574,7 @@ NS.RegisterNamedMob(102015, {
 -- === END: 102015 ===
 
 -- === ENTRY: 1547 ===
--- generated: 2d2acd2db2ad
+-- generated: b94274373cb8
 NS.RegisterNamedMob(1547, {
     name = "Decrepit Darkhound",
     subtitle = "Darkhound",
@@ -597,7 +588,6 @@ NS.RegisterNamedMob(1547, {
         { "Status", "Killable" },
     },
     summary = [=[Decrepit Darkhounds are darkhounds found in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82797,
@@ -647,7 +637,7 @@ NS.RegisterNamedMob(106371, {
 -- === END: 106371 ===
 
 -- === ENTRY: 50328 ===
--- generated: 10944ed95185
+-- generated: 80b492a40150
 NS.RegisterNamedMob(50328, {
     name = "Fangor",
     subtitle = "Bat",
@@ -661,7 +651,6 @@ NS.RegisterNamedMob(50328, {
         { "Status", "Killable" },
     },
     summary = [=[Fangor is a rare bat located in the hills southeast of Deathknell in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8281,
@@ -675,7 +664,7 @@ NS.RegisterNamedMob(50328, {
 -- === END: 50328 ===
 
 -- === ENTRY: 1523 ===
--- generated: fb346c9ac299
+-- generated: 72d3a310c5e0
 NS.RegisterNamedMob(1523, {
     name = "Cracked Skull Soldier",
     subtitle = "Skeletal warrior · Scourge",
@@ -690,7 +679,6 @@ NS.RegisterNamedMob(1523, {
         { "Status", "Killable" },
     },
     summary = [=[Cracked Skull Soldiers are skeletal warriors found at the Agamand Mills in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84282,
@@ -768,7 +756,7 @@ NS.RegisterNamedMob(1658, {
 -- === END: 1658 ===
 
 -- === ENTRY: 1911 ===
--- generated: eb1c01e756d9
+-- generated: 7c9ec3ef57a9
 NS.RegisterNamedMob(1911, {
     name = "Deeb",
     subtitle = "Murloc · Vile Fin tribe",
@@ -785,7 +773,6 @@ NS.RegisterNamedMob(1911, {
     summary = [=[
         Deeb is a rare murloc found standing idle on the North Coast in the Tirisfal Glades. It is on a 1.5-2.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -811,7 +798,7 @@ NS.RegisterNamedMob(1911, {
 -- === END: 1911 ===
 
 -- === ENTRY: 1522 ===
--- generated: 837638123634
+-- generated: a9de1e7e45ab
 NS.RegisterNamedMob(1522, {
     name = "Darkeye Bonecaster",
     subtitle = "Skeleton · Scourge",
@@ -826,7 +813,6 @@ NS.RegisterNamedMob(1522, {
         { "Status", "Killable" },
     },
     summary = [=[Darkeye Bonecasters are skeletons found at the Agamand Mills in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13322,
@@ -848,7 +834,7 @@ NS.RegisterNamedMob(1522, {
 -- === END: 1522 ===
 
 -- === ENTRY: 1548 ===
--- generated: 9a7a7a17ffa0
+-- generated: d764c7e22b35
 NS.RegisterNamedMob(1548, {
     name = "Cursed Darkhound",
     subtitle = "Darkhound",
@@ -864,7 +850,6 @@ NS.RegisterNamedMob(1548, {
     summary = [=[
         Cursed Darkhounds are darkhounds found in Tirisfal Glades. They often drop Stringy Wolf Meat, and their Darkhound Blood is sought after by Apothecary Johaan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82797,
@@ -886,7 +871,7 @@ NS.RegisterNamedMob(1548, {
 -- === END: 1548 ===
 
 -- === ENTRY: 101118 ===
--- generated: 2159d602c9bc
+-- generated: fcf41f184089
 NS.RegisterNamedMob(101118, {
     name = "Faceless Corrupter",
     subtitle = "N'raqi",
@@ -902,7 +887,6 @@ NS.RegisterNamedMob(101118, {
     summary = [=[
         The Faceless Corrupter is a n'raqi that spawns in the Grave-Prison of Zakajz in the Tirisfal Glades alongside the Faceless Guardian during the eighth stage of Blade in Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201872,
@@ -916,7 +900,7 @@ NS.RegisterNamedMob(101118, {
 -- === END: 101118 ===
 
 -- === ENTRY: 101114 ===
--- generated: e7ea5d9506fb
+-- generated: 5a3182f34d00
 NS.RegisterNamedMob(101114, {
     name = "Faceless Oppressor",
     subtitle = "N'raqi",
@@ -932,7 +916,6 @@ NS.RegisterNamedMob(101114, {
     summary = [=[
         Faceless Oppressors are n'raqi located in the Tomb of Tyr in the Tirisfal Glades. They are encountered in the Vestibule of the Silver Hand and the Darkwalk during The Sword of Kings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206899,
@@ -951,7 +934,7 @@ NS.RegisterNamedMob(101114, {
 -- === END: 101114 ===
 
 -- === ENTRY: 199050 ===
--- generated: 1d249447e5ef
+-- generated: d152d7891ad1
 NS.RegisterNamedMob(199050, {
     name = "Faceless Devourer (Tyr's Fall)",
     subtitle = "N'raqi",
@@ -966,7 +949,6 @@ NS.RegisterNamedMob(199050, {
     summary = [=[
         Faceless Devourers are n'raqi located in the Eastern Glades during the flashback scenario in Tyr's Fall (quest), mostly fighting the Iron Vrykul alongside the Flesh Spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drain Soul",
@@ -988,7 +970,7 @@ NS.RegisterNamedMob(199050, {
 -- === END: 199050 ===
 
 -- === ENTRY: 203337 ===
--- generated: be81112486bc
+-- generated: 3f264f207c68
 NS.RegisterNamedMob(203337, {
     name = "Faceless Subjugator (Tyr's Fall)",
     subtitle = "N'raqi",
@@ -1003,7 +985,6 @@ NS.RegisterNamedMob(203337, {
     summary = [=[
         Faceless Subjugators are n'raqi located in the Eastern Glades during the flashback scenario in Tyr's Fall (quest), mostly standing in groups and keeping Iron Vrykul stunned with Mind Flay spells alongside Corruptor Tentacles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406083,
@@ -1028,7 +1009,7 @@ NS.RegisterNamedMob(203337, {
 -- === END: 203337 ===
 
 -- === ENTRY: 203338 ===
--- generated: 5a02fa6647d9
+-- generated: c25a8e2690e4
 NS.RegisterNamedMob(203338, {
     name = "Corruptor Tentacle (Tyr's Fall)",
     subtitle = "Tentacle",
@@ -1043,7 +1024,6 @@ NS.RegisterNamedMob(203338, {
     summary = [=[
         Corruptor Tentacles are located in the Eastern Glades during the flashback scenario in Tyr's Fall (quest), keeping Iron Vrykul stunned with Mind Flay spells alongside Faceless Subjugators.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406083,
@@ -1070,7 +1050,7 @@ NS.RegisterNamedMob(203338, {
 -- === END: 203338 ===
 
 -- === ENTRY: 1531 ===
--- generated: 2fe04f297046
+-- generated: 11e6c0008d49
 NS.RegisterNamedMob(1531, {
     name = "Lost Soul",
     subtitle = "Banshee",
@@ -1086,7 +1066,6 @@ NS.RegisterNamedMob(1531, {
     summary = [=[
         The Lost Soul is a rare banshee found roaming a small area by Agamand Mills, and just northeast of Stillwater Pond in Tirisfal Glades. She is one of the many banshees of the Scourge that are still loyal to the Lich King and remains under his control. She is on a 1-2 hour respawn timer, however, it is possible for several to be out at the same time. Her and Tormented Spirits' appearance may be connected.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7713,
@@ -1104,7 +1083,7 @@ NS.RegisterNamedMob(1531, {
 -- === END: 1531 ===
 
 -- === ENTRY: 1212 ===
--- generated: cfc3edd0d10d
+-- generated: 3536dd91aff6
 NS.RegisterNamedMob(1212, {
     name = "Farthing",
     subtitle = "Human · Twilight's Hammer",
@@ -1124,7 +1103,6 @@ NS.RegisterNamedMob(1212, {
 
         He is confronted and slain in the Grave-Prison of Zakajz below Tirisfal Glades by shadow priests seeking to claim Xal'atath for themselves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216511,
@@ -1220,7 +1198,7 @@ NS.RegisterNamedMob(1919, {
 -- === END: 1919 ===
 
 -- === ENTRY: 106669 ===
--- generated: 615577590beb
+-- generated: 8732a35ccdca
 NS.RegisterNamedMob(106669, {
     name = "Horrific Aberration",
     subtitle = "Voidwalker",
@@ -1236,7 +1214,6 @@ NS.RegisterNamedMob(106669, {
     summary = [=[
         Horrific Aberration is a voidwalker located in the Grave-Prison of Zakajz in Tirisfal Glades during The Silver Hand (quest). It controls Efrina and Duvall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215690,
@@ -1303,7 +1280,7 @@ NS.RegisterNamedMob(1918, {
 -- === END: 1918 ===
 
 -- === ENTRY: 1553 ===
--- generated: 8b107e888b35
+-- generated: 0d24ac1aa720
 NS.RegisterNamedMob(1553, {
     name = "Greater Duskbat",
     subtitle = "Bat",
@@ -1317,7 +1294,6 @@ NS.RegisterNamedMob(1553, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Duskbats are bats found in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3242,
@@ -1335,7 +1311,7 @@ NS.RegisterNamedMob(1553, {
 -- === END: 1553 ===
 
 -- === ENTRY: 50930 ===
--- generated: e5d5075df357
+-- generated: 5153a3cb1505
 NS.RegisterNamedMob(50930, {
     name = "Hibernus the Sleeper",
     subtitle = "Plagued bear",
@@ -1351,7 +1327,6 @@ NS.RegisterNamedMob(50930, {
     summary = [=[
         Hibernus the Sleeper is a rare plagued bear found sleeping in the hills to the southwest of the Scarlet Watchtower in Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87187,
@@ -1370,7 +1345,7 @@ NS.RegisterNamedMob(50930, {
 -- === END: 50930 ===
 
 -- === ENTRY: 10358 ===
--- generated: 04e7fb4516cf
+-- generated: 56b01b74311a
 NS.RegisterNamedMob(10358, {
     name = "Fellicent's Shade",
     subtitle = "Wraith",
@@ -1388,7 +1363,6 @@ NS.RegisterNamedMob(10358, {
 
         In Classic up to wotlkc, it patrols the farm area outside of the barn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -1416,7 +1390,7 @@ NS.RegisterNamedMob(10358, {
 -- === END: 10358 ===
 
 -- === ENTRY: 103692 ===
--- generated: ac98b8f5f43d
+-- generated: a412e2959897
 NS.RegisterNamedMob(103692, {
     name = "Greater Void Ravener",
     subtitle = "Voidcaller",
@@ -1432,7 +1406,6 @@ NS.RegisterNamedMob(103692, {
     summary = [=[
         The Greater Void Ravener is a voidcaller found in the center of the Twilight's Hammer camp in the Whispering Forest of the Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209323,
@@ -1451,7 +1424,7 @@ NS.RegisterNamedMob(103692, {
 -- === END: 103692 ===
 
 -- === ENTRY: 1753 ===
--- generated: 11603db0f22f
+-- generated: f86b5876b512
 NS.RegisterNamedMob(1753, {
     name = "Maggot Eye",
     subtitle = "Gnoll · Rot Hide",
@@ -1466,7 +1439,6 @@ NS.RegisterNamedMob(1753, {
         { "Status", "Killable" },
     },
     summary = [=[Maggot Eye is a Rot Hide gnoll found in a house at Garren's Haunt in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3237,
@@ -1502,7 +1474,7 @@ NS.RegisterNamedMob(1753, {
 -- === END: 1753 ===
 
 -- === ENTRY: kithix ===
--- generated: 9eb1074be952
+-- generated: 3aea1a63af5d
 NS.RegisterNamedMob("kithix", {
     name = "Kith'ix",
     subtitle = "C'Thrax · Kith'ixi, Xal'atath, Empire of Azj'Aqir",
@@ -1519,7 +1491,6 @@ NS.RegisterNamedMob("kithix", {
     summary = [=[
         Kith'ix was a powerful C'Thraxxi general of the Old Gods. Alongside Zakajz the Corruptor, it was freed from its titan-forged prison by Keeper Loken and sent to battle Keeper Tyr after the latter stole the Discs of Norgannon from Ulduar. Zakajz was killed in the battle, but Kith'ix survived and came to rest near the Zandalar Mountains. It was reawakened thousands of years later and rallied the insectoid aqir into founding the empire of Azj'Aqir and waging war on the trolls, until it was killed by the Amani tribe with the aid of Ula'tek in the spot where the city of Zul'Aman was later built. Eventually, Ula'tek was slain, giving rise to Kith'ix once more. The blood elves and Amani banded together to strike at the C'thraxxi general, with Lady Liadrin giving up her life to defeat it once and for all.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412777,
@@ -1563,7 +1534,7 @@ NS.RegisterNamedMob("kithix", {
 -- === END: kithix ===
 
 -- === ENTRY: 1527 ===
--- generated: c4f5768c8d06
+-- generated: f50d47aaee75
 NS.RegisterNamedMob(1527, {
     name = "Hungering Dead (Tirisfal Glades)",
     subtitle = "Zombie · Gunther Arcanus",
@@ -1580,7 +1551,6 @@ NS.RegisterNamedMob(1527, {
     summary = [=[
         Hungering Dead are zombie minions of Gunther Arcanus located at Gunther's Retreat in the Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3234,
@@ -1599,7 +1569,7 @@ NS.RegisterNamedMob(1527, {
 -- === END: 1527 ===
 
 -- === ENTRY: 106624 ===
--- generated: db1c4fa1f33f
+-- generated: 7131a74d3a73
 NS.RegisterNamedMob(106624, {
     name = "G'norz the Crazed",
     subtitle = "N'raqi · Old Gods' forces",
@@ -1616,7 +1586,6 @@ NS.RegisterNamedMob(106624, {
     summary = [=[
         G'norz the Crazed is a n'raqi located in the Tomb of Tyr in Tirisfal Glades during The Silver Hand (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215705,
@@ -1660,7 +1629,7 @@ NS.RegisterNamedMob(199049, {
 -- === END: 199049 ===
 
 -- === ENTRY: 198965 ===
--- generated: 72abd23c04fc
+-- generated: 9d1d12b75891
 NS.RegisterNamedMob(198965, {
     name = "Horrific Aberration (Tyr's Fall)",
     subtitle = "Voidwraith",
@@ -1675,7 +1644,6 @@ NS.RegisterNamedMob(198965, {
     summary = [=[
         The Horrific Aberration is a voidwraith located in the northwestern part of the Eastern Glades during the flashback scenario in Tyr's Fall (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401447,
@@ -1698,7 +1666,7 @@ NS.RegisterNamedMob(198965, {
 -- === END: 198965 ===
 
 -- === ENTRY: 1505 ===
--- generated: 3ec54a61c031
+-- generated: 8ee3714348a6
 NS.RegisterNamedMob(1505, {
     name = "Night Web Spider",
     subtitle = "Spider",
@@ -1714,7 +1682,6 @@ NS.RegisterNamedMob(1505, {
     summary = [=[
         Night Web Spiders are spiders that have overrun the gold mine at Night Web's Hollow. Executor Arren recruits newly risen Forsaken to help clear the mine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6751,
@@ -1736,7 +1703,7 @@ NS.RegisterNamedMob(1505, {
 -- === END: 1505 ===
 
 -- === ENTRY: 50908 ===
--- generated: 1cb266e317cd
+-- generated: 45491cf8160a
 NS.RegisterNamedMob(50908, {
     name = "Nighthowl",
     subtitle = "Worg",
@@ -1751,7 +1718,6 @@ NS.RegisterNamedMob(50908, {
     summary = [=[
         Nighthowl is a rare ghostly worg located in the northeastern part of the Agamand Mills in Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -1770,7 +1736,7 @@ NS.RegisterNamedMob(50908, {
 -- === END: 50908 ===
 
 -- === ENTRY: 1520 ===
--- generated: 1cee906e085f
+-- generated: cf65c081b8a9
 NS.RegisterNamedMob(1520, {
     name = "Rattlecage Soldier",
     subtitle = "Skeletal warrior · Scourge",
@@ -1787,7 +1753,6 @@ NS.RegisterNamedMob(1520, {
     summary = [=[
         Rattlecage Soldiers are skeletal warriors found at the Agamand Mills in Tirisfal Glades. They are members of the Scourge engaged in a constant battle with the Forsaken near their capital, as a result of the secession of that large number of undead from the Scourge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84282,
@@ -1809,7 +1774,7 @@ NS.RegisterNamedMob(1520, {
 -- === END: 1520 ===
 
 -- === ENTRY: 1688 ===
--- generated: 08a83338e84b
+-- generated: 80359b2c0b41
 NS.RegisterNamedMob(1688, {
     name = "Night Web Matriarch",
     subtitle = "Spider",
@@ -1825,7 +1790,6 @@ NS.RegisterNamedMob(1688, {
     summary = [=[
         The Night Web Matriarch is a small spider dwelling deep in Night Web's Hollow, west of Deathknell in Tirisfal Glades. She is the smallest of the Night Web Spiders, and the hardest to get to.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -1843,7 +1807,7 @@ NS.RegisterNamedMob(1688, {
 -- === END: 1688 ===
 
 -- === ENTRY: 106719 ===
--- generated: 064c2b6ab1a6
+-- generated: 74c766bed71f
 NS.RegisterNamedMob(106719, {
     name = "Mordoth the Hunter",
     subtitle = "Unknown · Old Gods' forces",
@@ -1862,7 +1826,6 @@ NS.RegisterNamedMob(106719, {
 
         Later, an adventurer, Watcher Koranos, and Travard of the Tyr's Guard used a titan console within the Tomb of Tyr to access Keeper Tyr's last memories, where they saw that Mordoth had been present at Tyr's battle with Zakajz. They realized that during the Void attack leading up to the tomb's collapse, Mordoth must have been after Tyr, not the Silver Hand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215690,
@@ -1876,7 +1839,7 @@ NS.RegisterNamedMob(106719, {
 -- === END: 106719 ===
 
 -- === ENTRY: 51044 ===
--- generated: 16dcde2f8fbb
+-- generated: f3ac5ab03ae3
 NS.RegisterNamedMob(51044, {
     name = "Plague (darkhound)",
     subtitle = "Darkhound",
@@ -1890,7 +1853,6 @@ NS.RegisterNamedMob(51044, {
         { "Status", "Killable" },
     },
     summary = [=[Plague is a rare darkhound sleeping in the barn at Garren's Haunt in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3149,
@@ -1909,7 +1871,7 @@ NS.RegisterNamedMob(51044, {
 -- === END: 51044 ===
 
 -- === ENTRY: 1665 ===
--- generated: f98257ed5f22
+-- generated: 492f46da7a20
 NS.RegisterNamedMob(1665, {
     name = "Captain Melrache",
     subtitle = "Human · Scarlet Crusade",
@@ -1928,7 +1890,6 @@ NS.RegisterNamedMob(1665, {
 
         He is a part of Tirisfal Regional Command.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8258,
@@ -1958,7 +1919,7 @@ NS.RegisterNamedMob(1665, {
 -- === END: 1665 ===
 
 -- === ENTRY: 1526 ===
--- generated: 1b73e59a211d
+-- generated: a05d171aecd7
 NS.RegisterNamedMob(1526, {
     name = "Ravaged Corpse",
     subtitle = "Zombie",
@@ -1974,7 +1935,6 @@ NS.RegisterNamedMob(1526, {
     summary = [=[
         Ravaged Corpses are common zombies found west of Brill, in central Tirisfal Glades. They have infested the area near the old bridge by Cold Hearth Manor, and are becoming a nuisance to Forsaken activities in the area. Deathguard Dillinger is looking for adventurers to beat them back.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3234,
@@ -1997,7 +1957,7 @@ NS.RegisterNamedMob(1526, {
 -- === END: 1526 ===
 
 -- === ENTRY: 39049 ===
--- generated: 6961488b8a61
+-- generated: a4fd442d3045
 NS.RegisterNamedMob(39049, {
     name = "Plagued Bruin",
     subtitle = "Plagued bear",
@@ -2011,7 +1971,6 @@ NS.RegisterNamedMob(39049, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Bruins are brown plagued bears found in eastern Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3242,
@@ -2055,7 +2014,7 @@ NS.RegisterNamedMob(1513, {
 -- === END: 1513 ===
 
 -- === ENTRY: 1662 ===
--- generated: d6a51854e98e
+-- generated: 255f0b8711e6
 NS.RegisterNamedMob(1662, {
     name = "Captain Perrine",
     subtitle = "Human · Scarlet Crusade",
@@ -2074,7 +2033,6 @@ NS.RegisterNamedMob(1662, {
 
         He is a part of Tirisfal Regional Command.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3019,
@@ -2135,7 +2093,7 @@ NS.RegisterNamedMob(1509, {
 -- === END: 1509 ===
 
 -- === ENTRY: 1910 ===
--- generated: 1e3be1823bc1
+-- generated: 7783d8632293
 NS.RegisterNamedMob(1910, {
     name = "Muad",
     subtitle = "Murloc · Vile Fin tribe",
@@ -2152,7 +2110,6 @@ NS.RegisterNamedMob(1910, {
     summary = [=[
         Muad is a rare murloc found in the vicinity of the Whispering Shore in the Tirisfal Glades. It is on a 1-2.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11824,
@@ -2170,7 +2127,7 @@ NS.RegisterNamedMob(1910, {
 -- === END: 1910 ===
 
 -- === ENTRY: 1890 ===
--- generated: e49e32ef4a5e
+-- generated: db43bdd68501
 NS.RegisterNamedMob(1890, {
     name = "Rattlecage Skeleton",
     subtitle = "Skeleton · Scourge",
@@ -2187,7 +2144,6 @@ NS.RegisterNamedMob(1890, {
     summary = [=[
         Rattlecage Skeletons are weak, mindless minions of the Scourge. They are a nuisance to the inhabitants of Deathknell, which, along with Wretched Ghouls and Mindless Zombies, they have overrun. Shadow Priest Sarvis sends newly recruited Forsaken to cull their numbers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -2249,7 +2205,7 @@ NS.RegisterNamedMob(1501, {
 -- === END: 1501 ===
 
 -- === ENTRY: 106580 ===
--- generated: 4048dd28885a
+-- generated: 29b836dce182
 NS.RegisterNamedMob(106580, {
     name = "Masterless Faceless Corrupter",
     subtitle = "N'raqi",
@@ -2265,7 +2221,6 @@ NS.RegisterNamedMob(106580, {
     summary = [=[
         Masterless Faceless Corrupters are n'raqi found inside the Tomb of Tyr in Tirisfal Glades during The Silver Hand (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215680,
@@ -2279,7 +2234,7 @@ NS.RegisterNamedMob(106580, {
 -- === END: 106580 ===
 
 -- === ENTRY: 106579 ===
--- generated: 89fd52b5b93f
+-- generated: b29058c37c8b
 NS.RegisterNamedMob(106579, {
     name = "Masterless Faceless One",
     subtitle = "N'raqi",
@@ -2295,7 +2250,6 @@ NS.RegisterNamedMob(106579, {
     summary = [=[
         Masterless Faceless Ones are n'raqi found inside the Tomb of Tyr in Tirisfal Glades during The Silver Hand (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215680,
@@ -2309,7 +2263,7 @@ NS.RegisterNamedMob(106579, {
 -- === END: 106579 ===
 
 -- === ENTRY: 1525 ===
--- generated: ed490d7f9df9
+-- generated: 9bbb9c141bdd
 NS.RegisterNamedMob(1525, {
     name = "Rotting Dead",
     subtitle = "Zombie",
@@ -2325,7 +2279,6 @@ NS.RegisterNamedMob(1525, {
     summary = [=[
         Rotting Dead are common zombies found west of Brill in central Tirisfal Glades. They have infested the area near the old bridge, and are becoming a nuisance to Forsaken activities in the area. Deathguard Dillinger is looking for adventurers to beat them back.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3234,
@@ -2348,7 +2301,7 @@ NS.RegisterNamedMob(1525, {
 -- === END: 1525 ===
 
 -- === ENTRY: 4280 ===
--- generated: 7fc8027eabd2
+-- generated: 6af86ded2d16
 NS.RegisterNamedMob(4280, {
     name = "Scarlet Preserver",
     subtitle = "Human · Scarlet Crusade",
@@ -2365,7 +2318,6 @@ NS.RegisterNamedMob(4280, {
     summary = [=[
         Scarlet Preservers are humans of the Scarlet Crusade who can be found at the Whispering Gardens in Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13952,
@@ -2395,7 +2347,7 @@ NS.RegisterNamedMob(4280, {
 -- === END: 4280 ===
 
 -- === ENTRY: 1539 ===
--- generated: 62ca4e8caa09
+-- generated: 6239dc7e668e
 NS.RegisterNamedMob(1539, {
     name = "Scarlet Neophyte",
     subtitle = "Human · Scarlet Crusade",
@@ -2410,7 +2362,6 @@ NS.RegisterNamedMob(1539, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Neophytes are humans located at the Scarlet Watch Post in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -2455,7 +2406,7 @@ NS.RegisterNamedMob(1539, {
 -- === END: 1539 ===
 
 -- === ENTRY: 49422 ===
--- generated: 8ad920f677c3
+-- generated: abc54a177b16
 NS.RegisterNamedMob(49422, {
     name = "Rotbrain Berserker",
     subtitle = "Undead · Rotbrain undead",
@@ -2470,7 +2421,6 @@ NS.RegisterNamedMob(49422, {
         { "Status", "Killable" },
     },
     summary = [=[Rotbrain Berserkers are Rotbrain undead preparing to attack Deathknell in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63227,
@@ -2505,7 +2455,7 @@ NS.RegisterNamedMob(49422, {
 -- === END: 49422 ===
 
 -- === ENTRY: 4282 ===
--- generated: ade063ee173e
+-- generated: ff9ee68cfa7c
 NS.RegisterNamedMob(4282, {
     name = "Scarlet Magician",
     subtitle = "Human · Scarlet Crusade",
@@ -2522,7 +2472,6 @@ NS.RegisterNamedMob(4282, {
     summary = [=[
         Scarlet Magicians are human mages of the Scarlet Crusade who can be found at the Whispering Gardens in the Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -2545,7 +2494,7 @@ NS.RegisterNamedMob(4282, {
 -- === END: 4282 ===
 
 -- === ENTRY: 49423 ===
--- generated: 458772267983
+-- generated: 6ad8c7436f8c
 NS.RegisterNamedMob(49423, {
     name = "Rotbrain Magus",
     subtitle = "Undead · Rotbrain undead",
@@ -2560,7 +2509,6 @@ NS.RegisterNamedMob(49423, {
         { "Status", "Killable" },
     },
     summary = [=[Rotbrain Magus are Rotbrain undead preparing to attack Deathknell in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -2583,7 +2531,7 @@ NS.RegisterNamedMob(49423, {
 -- === END: 49423 ===
 
 -- === ENTRY: 1536 ===
--- generated: 656a0892d03d
+-- generated: d00806e6f4da
 NS.RegisterNamedMob(1536, {
     name = "Scarlet Missionary",
     subtitle = "Human · Scarlet Crusade",
@@ -2600,7 +2548,6 @@ NS.RegisterNamedMob(1536, {
     summary = [=[
         Scarlet Missionaries are humans of the Scarlet Crusade found at the Scarlet Watchtower in Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -2632,7 +2579,7 @@ NS.RegisterNamedMob(1536, {
 -- === END: 1536 ===
 
 -- === ENTRY: 10357 ===
--- generated: e156ebc73b4b
+-- generated: edb00e844754
 NS.RegisterNamedMob(10357, {
     name = "Ressan the Needler",
     subtitle = "Bat",
@@ -2648,7 +2595,6 @@ NS.RegisterNamedMob(10357, {
     summary = [=[
         Ressan the Needler is a rare bat found roaming the field near Cold Hearth Manor in Tirisfal Glades. It is white with pink wings and is popular because of these unusual colors. Ressan is on a 1.5-2.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8281,
@@ -2693,7 +2639,7 @@ NS.RegisterNamedMob(1530, {
 -- === END: 1530 ===
 
 -- === ENTRY: 1674 ===
--- generated: 8d0f9a8b5dcd
+-- generated: eda00fad78c6
 NS.RegisterNamedMob(1674, {
     name = "Rot Hide Gnoll",
     subtitle = "Gnoll · Rot Hide",
@@ -2708,7 +2654,6 @@ NS.RegisterNamedMob(1674, {
         { "Status", "Killable" },
     },
     summary = [=[Rot Hide Gnolls are gnolls found at Garren's Haunt in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3237,
@@ -2738,7 +2683,7 @@ NS.RegisterNamedMob(1674, {
 -- === END: 1674 ===
 
 -- === ENTRY: 1549 ===
--- generated: 3535887ba243
+-- generated: 4917714e7ad9
 NS.RegisterNamedMob(1549, {
     name = "Ravenous Darkhound",
     subtitle = "Darkhound",
@@ -2754,7 +2699,6 @@ NS.RegisterNamedMob(1549, {
     summary = [=[
         Ravenous Darkhounds are darkhounds found at Venomweb Vale in Tirisfal Glades. They often drop Stringy Wolf Meat, and their Darkhound Blood is sought after by Junior Apothecary Holland.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82797,
@@ -2818,7 +2762,7 @@ NS.RegisterNamedMob(1944, {
 -- === END: 1944 ===
 
 -- === ENTRY: 4284 ===
--- generated: 9c29c3a369e2
+-- generated: c8e2a812a4bb
 NS.RegisterNamedMob(4284, {
     name = "Scarlet Augur",
     subtitle = "Human · Scarlet Crusade",
@@ -2835,7 +2779,6 @@ NS.RegisterNamedMob(4284, {
     summary = [=[
         Scarlet Augurs are humans of the Scarlet Crusade who can be found outside the instanced part of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -2858,7 +2801,7 @@ NS.RegisterNamedMob(4284, {
 -- === END: 4284 ===
 
 -- === ENTRY: 1675 ===
--- generated: b195ddfe05c4
+-- generated: e3f27d300965
 NS.RegisterNamedMob(1675, {
     name = "Rot Hide Mongrel",
     subtitle = "Gnoll · Rot Hide",
@@ -2873,7 +2816,6 @@ NS.RegisterNamedMob(1675, {
         { "Status", "Killable" },
     },
     summary = [=[Rot Hide Mongrels are Rot Hide gnolls of the Scourge found near Garren's Haunt in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3237,
@@ -2903,7 +2845,7 @@ NS.RegisterNamedMob(1675, {
 -- === END: 1675 ===
 
 -- === ENTRY: 1538 ===
--- generated: 9844228d2a84
+-- generated: 811fb63cb960
 NS.RegisterNamedMob(1538, {
     name = "Scarlet Friar",
     subtitle = "Human · Scarlet Crusade",
@@ -2920,7 +2862,6 @@ NS.RegisterNamedMob(1538, {
     summary = [=[
         Scarlet Friars are humans found at the Crusader Outpost and Scarlet Watch Post in Tirisfal Glades. As soldiers of the Scarlet Crusade, these troops do constant battle with the forces of the Forsaken and the effects of the Scourge invasion. Some are found slain at the Scarlet Encampment and the Crusader Outpost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75967,
@@ -2960,7 +2901,7 @@ NS.RegisterNamedMob(1538, {
 -- === END: 1538 ===
 
 -- === ENTRY: 1660 ===
--- generated: a9957441355a
+-- generated: 44806e727f97
 NS.RegisterNamedMob(1660, {
     name = "Scarlet Bodyguard",
     subtitle = "Human · Scarlet Crusade",
@@ -2977,7 +2918,6 @@ NS.RegisterNamedMob(1660, {
     summary = [=[
         The Scarlet Bodyguard is Captain Melrache's henchman. He/she is found guarding him at the Scarlet Watch Post in the Tirisfal Glades. Prior to the , there were two of them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12169,
@@ -3011,7 +2951,7 @@ NS.RegisterNamedMob(1660, {
 -- === END: 1660 ===
 
 -- === ENTRY: 4285 ===
--- generated: be9f28e8accc
+-- generated: e4511646c7c0
 NS.RegisterNamedMob(4285, {
     name = "Scarlet Disciple",
     subtitle = "Human · Scarlet Crusade",
@@ -3028,7 +2968,6 @@ NS.RegisterNamedMob(4285, {
     summary = [=[
         Scarlet Disciples are humans of the Scarlet Crusade who can be found outside the instanced part of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11642,
@@ -3061,7 +3000,7 @@ NS.RegisterNamedMob(4285, {
 -- === END: 4285 ===
 
 -- === ENTRY: 1941 ===
--- generated: 0e29ca235bd8
+-- generated: 649ce57e5e1f
 NS.RegisterNamedMob(1941, {
     name = "Rot Hide Graverobber",
     subtitle = "Gnoll · Rot Hide",
@@ -3078,7 +3017,6 @@ NS.RegisterNamedMob(1941, {
     summary = [=[
         Rot Hide Graverobbers are undead gnolls of the Scourge found near Garren's Haunt in Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3237,
@@ -3108,7 +3046,7 @@ NS.RegisterNamedMob(1941, {
 -- === END: 1941 ===
 
 -- === ENTRY: 1537 ===
--- generated: f49619c176a5
+-- generated: 24272096682c
 NS.RegisterNamedMob(1537, {
     name = "Scarlet Zealot",
     subtitle = "Human · Scarlet Crusade",
@@ -3125,7 +3063,6 @@ NS.RegisterNamedMob(1537, {
     summary = [=[
         Scarlet Zealots are humans found at the Crusader Outpost and Scarlet Watchtower in Tirisfal Glades. They are grunt-level soldiers of the Scarlet Crusade and engage in constant battle with the forces of the Forsaken. Some are found slain at the Scarlet Encampment and the Crusader Outpost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84535,
@@ -3215,7 +3152,7 @@ NS.RegisterNamedMob(4283, {
 -- === END: 4283 ===
 
 -- === ENTRY: 1540 ===
--- generated: be0adeb50b25
+-- generated: e0d74e6903b2
 NS.RegisterNamedMob(1540, {
     name = "Scarlet Vanguard",
     subtitle = "Human · Scarlet Crusade",
@@ -3232,7 +3169,6 @@ NS.RegisterNamedMob(1540, {
     summary = [=[
         Scarlet Vanguards are humans of the Scarlet Crusade found at the Scarlet Watch Post in Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7164,
@@ -3270,7 +3206,7 @@ NS.RegisterNamedMob(1540, {
 -- === END: 1540 ===
 
 -- === ENTRY: 103226 ===
--- generated: 3825f5566a16
+-- generated: 0695ba1d087f
 NS.RegisterNamedMob(103226, {
     name = "Soth'ozz the Guardian",
     subtitle = "N'raqi · Old Gods' forces",
@@ -3288,7 +3224,6 @@ NS.RegisterNamedMob(103226, {
     summary = [=[
         Soth'ozz the Guardian is a n'raqi minion of Zakajz who appears inside the Tomb of Tyr during The Sword of Kings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206904,
@@ -3318,7 +3253,7 @@ NS.RegisterNamedMob(103226, {
 -- === END: 103226 ===
 
 -- === ENTRY: 10359 ===
--- generated: 71558247f559
+-- generated: df806563367c
 NS.RegisterNamedMob(10359, {
     name = "Sri'skulk",
     subtitle = "Spider",
@@ -3334,7 +3269,6 @@ NS.RegisterNamedMob(10359, {
     summary = [=[
         Sri'skulk is a rare spider found in the Venomweb Vale in Tirisfal Glades. She is on 1.5-2.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -3352,7 +3286,7 @@ NS.RegisterNamedMob(10359, {
 -- === END: 10359 ===
 
 -- === ENTRY: 1936 ===
--- generated: d8ccee8ba20a
+-- generated: a323c0a1d19a
 NS.RegisterNamedMob(1936, {
     name = "Farmer Solliden",
     subtitle = "Human",
@@ -3370,7 +3304,6 @@ NS.RegisterNamedMob(1936, {
 
         He is the owner of Solliden Farmstead and is hostile to both the Horde and the Alliance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -3395,7 +3328,7 @@ NS.RegisterNamedMob(1936, {
 -- === END: 1936 ===
 
 -- === ENTRY: 50763 ===
--- generated: 6517aa756483
+-- generated: c9b42b13a8ef
 NS.RegisterNamedMob(50763, {
     name = "Shadowstalker (spider)",
     subtitle = "Spider",
@@ -3411,7 +3344,6 @@ NS.RegisterNamedMob(50763, {
     summary = [=[
         Shadowstalker is a rare spider found in the fireplace of the small house at Solliden Farmstead in Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -3430,7 +3362,7 @@ NS.RegisterNamedMob(50763, {
 -- === END: 50763 ===
 
 -- === ENTRY: 1934 ===
--- generated: ce221f21d39b
+-- generated: d8750a3a26c8
 NS.RegisterNamedMob(1934, {
     name = "Tirisfal Farmer",
     subtitle = "Human",
@@ -3448,7 +3380,6 @@ NS.RegisterNamedMob(1934, {
 
         After the Forsaken started rebuilding Brill, the farmers took control of Cold Hearth Manor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80382,
@@ -3483,7 +3414,7 @@ NS.RegisterNamedMob(1934, {
 -- === END: 1934 ===
 
 -- === ENTRY: 1528 ===
--- generated: 14f81ffd88d6
+-- generated: c7a856db39ed
 NS.RegisterNamedMob(1528, {
     name = "Shambling Horror (Tirisfal Glades)",
     subtitle = "Zombie · Gunther Arcanus",
@@ -3500,7 +3431,6 @@ NS.RegisterNamedMob(1528, {
     summary = [=[
         Shambling Horrors are zombie minions of Gunther Arcanus located at Gunther's Retreat in the Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3234,
@@ -3519,7 +3449,7 @@ NS.RegisterNamedMob(1528, {
 -- === END: 1528 ===
 
 -- === ENTRY: 4281 ===
--- generated: 663bb47a2283
+-- generated: fba9d94854ce
 NS.RegisterNamedMob(4281, {
     name = "Scarlet Scout",
     subtitle = "Human",
@@ -3535,7 +3465,6 @@ NS.RegisterNamedMob(4281, {
     summary = [=[
         Scarlet Scouts are humans of the Scarlet Crusade who can be found at the Whispering Gardens in Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6979,
@@ -3592,7 +3521,7 @@ NS.RegisterNamedMob(51964, {
 -- === END: 51964 ===
 
 -- === ENTRY: 1535 ===
--- generated: 9ac90bb3454b
+-- generated: ac2b6041c875
 NS.RegisterNamedMob(1535, {
     name = "Scarlet Warrior",
     subtitle = "Human · Scarlet Crusade",
@@ -3611,7 +3540,6 @@ NS.RegisterNamedMob(1535, {
 
         By the time the Forsaken started rebuilding Brill, the warriors patrolled the road at Cold Hearth Manor and around Stillwater Pond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57846,
@@ -3654,7 +3582,7 @@ NS.RegisterNamedMob(1535, {
 -- === END: 1535 ===
 
 -- === ENTRY: silver_golem ===
--- generated: 0998728c2e8e
+-- generated: 00de6e895891
 NS.RegisterNamedMob("silver_golem", {
     name = "Silver Golem",
     subtitle = "Golem",
@@ -3671,7 +3599,6 @@ NS.RegisterNamedMob("silver_golem", {
 
         According to Koranos, the golems were forged by Tyr and likely arrived to the tomb when Tyr's body was reforged to safeguard the keeper's lingering memory and keep the tomb from collapsing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398267,
@@ -3711,7 +3638,7 @@ NS.RegisterNamedMob("silver_golem", {
 -- === END: silver_golem ===
 
 -- === ENTRY: 38981 ===
--- generated: 3bacbc5e36b3
+-- generated: c8e25e62dc87
 NS.RegisterNamedMob(38981, {
     name = "Shadow of Agamand",
     subtitle = "Wraith · Scourge",
@@ -3729,7 +3656,6 @@ NS.RegisterNamedMob(38981, {
     summary = [=[
         The Shadow of Agamand is a wraith, the hostile soul of Devlin Agamand, which appears on the second floor of a building in Brill in Tirisfal Glades during The Grasp Weakens. Shadow Priestess Malia summons the Spirit of Devlin Agamand to try to break the Lich King's control over him, but after a few seconds the Spirit turns into the Shadow of Agamand and attacks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31516,
@@ -3776,7 +3702,7 @@ NS.RegisterNamedMob(1917, {
 -- === END: 1917 ===
 
 -- === ENTRY: 101127 ===
--- generated: 1f214c0188fe
+-- generated: 6ec87e17761e
 NS.RegisterNamedMob(101127, {
     name = "Twilight Bladetwister",
     subtitle = "Human · Twilight's Hammer",
@@ -3794,7 +3720,6 @@ NS.RegisterNamedMob(101127, {
     summary = [=[
         Twilight Bladetwisters are human members of the Twilight's Hammer found in the Whispering Forest, the Vestibule of the Silver Hand and the Darkwalk in Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203112,
@@ -3834,7 +3759,7 @@ NS.RegisterNamedMob(51965, {
 -- === END: 51965 ===
 
 -- === ENTRY: 101122 ===
--- generated: 1d736d9b2207
+-- generated: 4c7273b494b2
 NS.RegisterNamedMob(101122, {
     name = "Twilight Shadowcaster",
     subtitle = "Twilight's Hammer",
@@ -3850,7 +3775,6 @@ NS.RegisterNamedMob(101122, {
     summary = [=[
         Twilight Shadowcasters are members of the Twilight's Hammer found in the Whispering Forest and the Vestibule of the Silver Hand in the Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210015,
@@ -3876,7 +3800,7 @@ NS.RegisterNamedMob(101122, {
 -- === END: 101122 ===
 
 -- === ENTRY: 1664 ===
--- generated: e2689f5c46b7
+-- generated: 56db5fa0c554
 NS.RegisterNamedMob(1664, {
     name = "Captain Vachon",
     subtitle = "Human",
@@ -3894,7 +3818,6 @@ NS.RegisterNamedMob(1664, {
 
         He is a part of Tirisfal Regional Command.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79732,
@@ -3973,7 +3896,7 @@ NS.RegisterNamedMob(1935, {
 -- === END: 1935 ===
 
 -- === ENTRY: 1544 ===
--- generated: 5c2046748768
+-- generated: aa264c6f4ab6
 NS.RegisterNamedMob(1544, {
     name = "Vile Fin Minor Oracle",
     subtitle = "Murloc · Vile Fin",
@@ -3990,7 +3913,6 @@ NS.RegisterNamedMob(1544, {
     summary = [=[
         Vile Fin Minor Oracles are murlocs found along the Whispering Shore and the North Coast of Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -4028,7 +3950,7 @@ NS.RegisterNamedMob(1544, {
 -- === END: 1544 ===
 
 -- === ENTRY: 1555 ===
--- generated: d7355bddd25d
+-- generated: aa492d23a4d5
 NS.RegisterNamedMob(1555, {
     name = "Vicious Night Web Spider",
     subtitle = "Spider",
@@ -4042,7 +3964,6 @@ NS.RegisterNamedMob(1555, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Night Web Spiders are spiders found at Venomweb Vale in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -4071,7 +3992,7 @@ NS.RegisterNamedMob(1555, {
 -- === END: 1555 ===
 
 -- === ENTRY: 1554 ===
--- generated: 5bfd8e866e26
+-- generated: d6279b2083d3
 NS.RegisterNamedMob(1554, {
     name = "Vampiric Duskbat",
     subtitle = "Bat",
@@ -4085,7 +4006,6 @@ NS.RegisterNamedMob(1554, {
         { "Status", "Killable" },
     },
     summary = [=[Vampiric Duskbats are bats found in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29363,
@@ -4155,7 +4075,7 @@ NS.RegisterNamedMob(51961, {
 -- === END: 51961 ===
 
 -- === ENTRY: 1545 ===
--- generated: 8847f5f33784
+-- generated: d6440d764f84
 NS.RegisterNamedMob(1545, {
     name = "Vile Fin Muckdweller",
     subtitle = "Murloc · Vile Fin",
@@ -4172,7 +4092,6 @@ NS.RegisterNamedMob(1545, {
     summary = [=[
         Vile Fin Muckdwellers are murlocs found at the North Coast in Tirisfal Glades. Prior to the , they were also found at the Whispering Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -4204,7 +4123,7 @@ NS.RegisterNamedMob(1545, {
 -- === END: 1545 ===
 
 -- === ENTRY: 1543 ===
--- generated: 03d24afe9687
+-- generated: 369e64c4dbbb
 NS.RegisterNamedMob(1543, {
     name = "Vile Fin Puddlejumper",
     subtitle = "Murloc · Vile Fin",
@@ -4221,7 +4140,6 @@ NS.RegisterNamedMob(1543, {
     summary = [=[
         Vile Fin Puddlejumpers are murlocs found at the Whispering Shore in Tirisfal Glades. Prior to the , they were also found at the North Coast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -4243,7 +4161,7 @@ NS.RegisterNamedMob(1543, {
 -- === END: 1543 ===
 
 -- === ENTRY: 114355 ===
--- generated: 65662b7fad34
+-- generated: 0c7a44183cac
 NS.RegisterNamedMob(114355, {
     name = "Twilight Researcher",
     subtitle = "Twilight's Hammer",
@@ -4256,7 +4174,6 @@ NS.RegisterNamedMob(114355, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Researchers are dwarves and humans located in the Whispering Forest in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195584,
@@ -4270,7 +4187,7 @@ NS.RegisterNamedMob(114355, {
 -- === END: 114355 ===
 
 -- === ENTRY: 101875 ===
--- generated: 97c853eb3c26
+-- generated: cc89ce3476b8
 NS.RegisterNamedMob(101875, {
     name = "Twilight Ritualist (Tirisfal Glades)",
     subtitle = "Twilight's Hammer",
@@ -4286,7 +4203,6 @@ NS.RegisterNamedMob(101875, {
     summary = [=[
         Twilight Ritualists are members of the Twilight's Hammer found in the Tirisfal Glades. During the fifth stage of Blade in Twilight, they are channeling void energy to dampen the wards in the Tomb of Tyr. During The Sword of Kings, they are imprisoning Thoradin's ghost at the Twilight's Hammer camp in the Whispering Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210015,
@@ -4312,7 +4228,7 @@ NS.RegisterNamedMob(101875, {
 -- === END: 101875 ===
 
 -- === ENTRY: 1533 ===
--- generated: 69dda18f33ee
+-- generated: e06a9e2ae95b
 NS.RegisterNamedMob(1533, {
     name = "Tormented Spirit",
     subtitle = "Banshee",
@@ -4330,7 +4246,6 @@ NS.RegisterNamedMob(1533, {
 
         She is on a 1 to 2 hour respawn timer. Her and Lost Souls' appearance may be connected.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7713,
@@ -4348,7 +4263,7 @@ NS.RegisterNamedMob(1533, {
 -- === END: 1533 ===
 
 -- === ENTRY: 1504 ===
--- generated: 07bf7481868d
+-- generated: 66629d6f667b
 NS.RegisterNamedMob(1504, {
     name = "Young Night Web Spider",
     subtitle = "Spider",
@@ -4364,7 +4279,6 @@ NS.RegisterNamedMob(1504, {
     summary = [=[
         Young Night Web Spiders are the young of the spiders that have overrun the gold mine at Night Web's Hollow in Tirisfal Glades. They are smaller and less aggressive than their parents and lack the distinct black widow coloring. Executor Arren recruits newly risen Forsaken to help clear the mine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6751,
@@ -4382,7 +4296,7 @@ NS.RegisterNamedMob(1504, {
 -- === END: 1504 ===
 
 -- === ENTRY: 1534 ===
--- generated: d701e5ec6f41
+-- generated: a5bcb7d7d7f6
 NS.RegisterNamedMob(1534, {
     name = "Wailing Ancestor",
     subtitle = "Banshee · Scourge",
@@ -4397,7 +4311,6 @@ NS.RegisterNamedMob(1534, {
         { "Status", "Killable" },
     },
     summary = [=[Wailing Ancestors are banshees found at the Agamand Mills in Tirisfal Glades.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7713,
@@ -4492,7 +4405,7 @@ NS.RegisterNamedMob(39097, {
 -- === END: 39097 ===
 
 -- === ENTRY: zakajz_the_corruptor ===
--- generated: 4fcff9e832ad
+-- generated: 4724bf26963e
 NS.RegisterNamedMob("zakajz_the_corruptor", {
     name = "Zakajz the Corruptor",
     subtitle = "C'Thrax · Old Gods' forces",
@@ -4509,7 +4422,6 @@ NS.RegisterNamedMob("zakajz_the_corruptor", {
     summary = [=[
         Zakajz the Corruptor (also spelled Zakazj) was a powerful C'Thraxxi general of the Old Gods. Alongside Kith'ix, it was freed from its titan-forged prison by Keeper Loken and sent to battle Keeper Tyr after the latter stole the Discs of Norgannon from Ulduar. Tyr sacrificed himself to kill the C'Thrax, and the keeper's followers buried the two of them alongside each other in the Tomb of Tyr beneath the Whispering Forest in Tirisfal Glades. Millennia later, the human king Thoradin accidentally reawakened Zakajz and gave his life to keep it from escaping. Ultimately, during the third invasion of the Burning Legion, a warrior adventurer killed Zakajz for good, after which the C'Thrax's essence was consumed by Xal'atath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207175,
@@ -4590,7 +4502,7 @@ NS.RegisterNamedMob("zakajz_the_corruptor", {
 -- === END: zakajz_the_corruptor ===
 
 -- === ENTRY: 104583 ===
--- generated: 9c798922021b
+-- generated: e1a718358195
 NS.RegisterNamedMob(104583, {
     name = "Void Tendril (Tirisfal Glades)",
     subtitle = "Tentacle",
@@ -4607,7 +4519,6 @@ NS.RegisterNamedMob(104583, {
     summary = [=[
         Void Tendrils are tentacles located in the Vestibule of the Silver Hand and Darkwalk in Tirisfal Glades during Blade in Twilight and The Sword of Kings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206895,
@@ -4665,7 +4576,7 @@ NS.RegisterNamedMob(1502, {
 -- === END: 1502 ===
 
 -- === ENTRY: 1532 ===
--- generated: f032fc46ef65
+-- generated: 1a12a42214c5
 NS.RegisterNamedMob(1532, {
     name = "Wandering Spirit",
     subtitle = "Human",
@@ -4681,7 +4592,6 @@ NS.RegisterNamedMob(1532, {
     summary = [=[
         Wandering Spirits are human ghosts found at Balnir Farmstead in the Tirisfal Glades. Deathguard Linnea wanted them destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7713,

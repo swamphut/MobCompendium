@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 14456 ===
--- generated: eb9f2888ff39
+-- generated: d254a838be77
 NS.RegisterNamedMob(14456, {
     name = "Blackwing Guardsman",
     subtitle = "Orc · Blackwing, Dragonmaw clan",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(14456, {
     summary = [=[
         Blackwing Guardsmen are orcs in the Dragonmaw Garrison inside Blackwing Lair. They guard Grethok the Controller prior to the Razorgore the Untamed encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -61,7 +60,7 @@ NS.RegisterNamedMob(14605, {
 -- === END: 14605 ===
 
 -- === ENTRY: 12467 ===
--- generated: 917ac030ab31
+-- generated: 9ce3f3b789f9
 NS.RegisterNamedMob(12467, {
     name = "Death Talon Captain",
     subtitle = "Black dragonspawn · Death Talon",
@@ -76,7 +75,6 @@ NS.RegisterNamedMob(12467, {
         { "Status", "Killable" },
     },
     summary = [=[Death Talon Captains are black dragonspawn found in the Halls of Strife in Blackwing Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22436,
@@ -117,7 +115,7 @@ NS.RegisterNamedMob(12467, {
 -- === END: 12467 ===
 
 -- === ENTRY: 14265 ===
--- generated: f3630f1f809d
+-- generated: 5fef070b8d63
 NS.RegisterNamedMob(14265, {
     name = "Black Drakonid",
     subtitle = "Drakonid · Black dragonflight",
@@ -134,7 +132,6 @@ NS.RegisterNamedMob(14265, {
     summary = [=[
         Black Drakonid can be found in Nefarian's Lair inside Blackwing Lair. Drakonids from two random dragonflights (red, blue, green, bronze, or black), as well as Chromatic Drakonids, will spawn during phase one of the Nefarian encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22560,
@@ -148,7 +145,7 @@ NS.RegisterNamedMob(14265, {
 -- === END: 14265 ===
 
 -- === ENTRY: 12416 ===
--- generated: de8b218ef119
+-- generated: 3b1b8ec7e186
 NS.RegisterNamedMob(12416, {
     name = "Blackwing Legionnaire",
     subtitle = "Orc · Blackwing, Dragonmaw clan",
@@ -165,7 +162,6 @@ NS.RegisterNamedMob(12416, {
     summary = [=[
         Blackwing Legionnaires are orcs that spawn in the Dragonmaw Garrison in Blackwing Lair during the Razorgore the Untamed encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -285,7 +281,7 @@ NS.RegisterNamedMob(12458, {
 -- === END: 12458 ===
 
 -- === ENTRY: 12457 ===
--- generated: d1919b0b83f3
+-- generated: 1e7e12a976c3
 NS.RegisterNamedMob(12457, {
     name = "Blackwing Spellbinder",
     subtitle = "Black dragonspawn · Blackwing",
@@ -302,7 +298,6 @@ NS.RegisterNamedMob(12457, {
     summary = [=[
         Blackwing Spellbinders are mages located in the Crimson Laboratories of Blackwing Lair, after defeating Broodlord Lashlayer. They initially appear humanoid, but reveal their true dragonspawn forms when attacked. They are also completely immune to magic attacks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22275,
@@ -378,7 +373,7 @@ NS.RegisterNamedMob(14302, {
 -- === END: 14302 ===
 
 -- === ENTRY: 12420 ===
--- generated: bc51f9134173
+-- generated: 865a16f6dd0a
 NS.RegisterNamedMob(12420, {
     name = "Blackwing Mage",
     subtitle = "Orc · Blackwing, Dragonmaw clan",
@@ -395,7 +390,6 @@ NS.RegisterNamedMob(12420, {
     summary = [=[
         Blackwing Mages are orcs found in the Dragonmaw Garrison inside Blackwing Lair. They spawn during the Razorgore the Untamed encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22271,
@@ -414,7 +408,7 @@ NS.RegisterNamedMob(12420, {
 -- === END: 12420 ===
 
 -- === ENTRY: 12459 ===
--- generated: f58b3c899276
+-- generated: 760c9784d14d
 NS.RegisterNamedMob(12459, {
     name = "Blackwing Warlock",
     subtitle = "Orc · Blackwing",
@@ -431,7 +425,6 @@ NS.RegisterNamedMob(12459, {
     summary = [=[
         Blackwing Warlocks are orcs found in the Crimson Laboratories of Blackwing Lair after defeating Broodlord Lashlayer. If left alive for too long, they will summon Enraged Felguards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22372,
@@ -488,7 +481,7 @@ NS.RegisterNamedMob(14263, {
 -- === END: 14263 ===
 
 -- === ENTRY: 14668 ===
--- generated: fc6b6ae20ef0
+-- generated: 82d86383637c
 NS.RegisterNamedMob(14668, {
     name = "Corrupted Infernal",
     subtitle = "Infernal",
@@ -505,7 +498,6 @@ NS.RegisterNamedMob(14668, {
 
         The infernals scale to the warlock character's level, and can therefore present a danger even for high-level players soloing the instance. Subjugate Demon is useful for dealing with them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12743,
@@ -541,7 +533,7 @@ NS.RegisterNamedMob(14024, {
 -- === END: 14024 ===
 
 -- === ENTRY: 12465 ===
--- generated: 905fc778e83d
+-- generated: 637d1af5a243
 NS.RegisterNamedMob(12465, {
     name = "Death Talon Wyrmkin",
     subtitle = "Black dragonspawn · Death Talon",
@@ -556,7 +548,6 @@ NS.RegisterNamedMob(12465, {
         { "Status", "Killable" },
     },
     summary = [=[Death Talon Wyrmkin are elite black dragonspawn found in Blackwing Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22424,
@@ -607,7 +598,7 @@ NS.RegisterNamedMob(12468, {
 -- === END: 12468 ===
 
 -- === ENTRY: 12017 ===
--- generated: 55b37973a71c
+-- generated: 1fd6a94f54e4
 NS.RegisterNamedMob(12017, {
     name = "Broodlord Lashlayer",
     subtitle = "Drakonid · Black dragonflight",
@@ -624,7 +615,6 @@ NS.RegisterNamedMob(12017, {
     summary = [=[
         Broodlord Lashlayer is a black drakonid in Nefarian's service who guards the Halls of Strife in Blackwing Lair, blocking the way into Nefarian's inner sanctum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blast Wave",
@@ -697,7 +687,7 @@ NS.RegisterNamedMob(12017, {
 -- === END: 12017 ===
 
 -- === ENTRY: 11981 ===
--- generated: 1973fe893b7d
+-- generated: 417e8e1cefe4
 NS.RegisterNamedMob(11981, {
     name = "Flamegor",
     subtitle = "Black drake · Black dragonflight",
@@ -714,7 +704,6 @@ NS.RegisterNamedMob(11981, {
     summary = [=[
         Flamegor is the third of the three drakes in the Crimson Laboratories of Blackwing Lair after Ebonroc and before Chromaggus. In common with Firemaw and Ebonroc he can drop the Tier 2 gloves along with other epic items. Commonly referred to by players as the "Loot Pinata" due to the ease of this fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23342,
@@ -775,7 +764,7 @@ NS.RegisterNamedMob(11981, {
 -- === END: 11981 ===
 
 -- === ENTRY: 14601 ===
--- generated: 4084a0db0362
+-- generated: 96e5586aca94
 NS.RegisterNamedMob(14601, {
     name = "Ebonroc",
     subtitle = "Black drake · Black dragonflight",
@@ -792,7 +781,6 @@ NS.RegisterNamedMob(14601, {
     summary = [=[
         Ebonroc is the fifth boss in Blackwing Lair, found patrolling the upper room of the Crimson Laboratories after Firemaw and before Flamegor. He is the 2nd drake and drops the Tier 2 epic set gloves for all classes. He is one of three powerful black drakes who guard the way to their master, Nefarian.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23340,
@@ -859,7 +847,7 @@ NS.RegisterNamedMob(14601, {
 -- === END: 14601 ===
 
 -- === ENTRY: 12422 ===
--- generated: 05d602cea61f
+-- generated: fcce153b4c11
 NS.RegisterNamedMob(12422, {
     name = "Death Talon Dragonspawn",
     subtitle = "Black dragonspawn · Death Talon",
@@ -875,7 +863,6 @@ NS.RegisterNamedMob(12422, {
     summary = [=[
         Death Talon Dragonspawn are black dragonspawn found in the Dragonmaw Garrison of Blackwing Lair during the Razorgore the Untamed encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -977,7 +964,7 @@ NS.RegisterNamedMob(12464, {
 -- === END: 12464 ===
 
 -- === ENTRY: 14101 ===
--- generated: 6efb2fcc83ad
+-- generated: 88cdbf8fb1db
 NS.RegisterNamedMob(14101, {
     name = "Enraged Felguard",
     subtitle = "Felguard",
@@ -992,7 +979,6 @@ NS.RegisterNamedMob(14101, {
     summary = [=[
         Enraged Felguard are felguard summoned by Blackwing Warlocks in the Crimson Laboratories of Blackwing Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16046,
@@ -1025,7 +1011,7 @@ NS.RegisterNamedMob(14101, {
 -- === END: 14101 ===
 
 -- === ENTRY: 12557 ===
--- generated: cc2a274e222c
+-- generated: fdd542fc3ab7
 NS.RegisterNamedMob(12557, {
     name = "Grethok the Controller",
     subtitle = "Orc · Blackwing, Dragonmaw clan",
@@ -1042,7 +1028,6 @@ NS.RegisterNamedMob(12557, {
     summary = [=[
         Grethok the Controller is part of the Razorgore the Untamed encounter in Blackwing Lair. Aggroing him or his guards, the Blackwing Guardsmen will begin the encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22273,
@@ -1130,7 +1115,7 @@ NS.RegisterNamedMob(14401, {
 -- === END: 14401 ===
 
 -- === ENTRY: 12461 ===
--- generated: 30eaf5b8c4ec
+-- generated: 874e5db851c9
 NS.RegisterNamedMob(12461, {
     name = "Death Talon Overseer",
     subtitle = "Black drakonid · Death Talon",
@@ -1147,7 +1132,6 @@ NS.RegisterNamedMob(12461, {
     summary = [=[
         Death Talon Overseers are black drakonid found in the Crimson Laboratories of Blackwing Lair after defeating Broodlord Lashlayer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -1185,7 +1169,7 @@ NS.RegisterNamedMob(12461, {
 -- === END: 12461 ===
 
 -- === ENTRY: 11983 ===
--- generated: 7ba278cf4628
+-- generated: 1e44eb405760
 NS.RegisterNamedMob(11983, {
     name = "Firemaw",
     subtitle = "Black drake · Black dragonflight",
@@ -1202,7 +1186,6 @@ NS.RegisterNamedMob(11983, {
     summary = [=[
         Firemaw is the fourth boss in Blackwing Lair, found patrolling the Crimson Laboratories after Broodlord Lashlayer and before Ebonroc. He may drop Tier 2 gloves for all classes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23341,
@@ -1309,7 +1292,7 @@ NS.RegisterNamedMob(12460, {
 -- === END: 12460 ===
 
 -- === ENTRY: 13020 ===
--- generated: 6fdf776db548
+-- generated: 320da2df4d87
 NS.RegisterNamedMob(13020, {
     name = "Vaelastrasz the Corrupt",
     subtitle = "Red dragon",
@@ -1325,7 +1308,6 @@ NS.RegisterNamedMob(13020, {
     summary = [=[
         Vaelastrasz the Corrupt is the second boss of Blackwing Lair. He was corrupted by Nefarian and now serves him unwillingly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23513,
@@ -1480,7 +1462,7 @@ NS.RegisterNamedMob(13020, {
 -- === END: 13020 ===
 
 -- === ENTRY: 11583 ===
--- generated: 4ebe2d1b3cb7
+-- generated: 81b00580bf43
 NS.RegisterNamedMob(11583, {
     name = "Nefarian (tactics)",
     subtitle = "Black dragon · Black dragonflight",
@@ -1497,7 +1479,6 @@ NS.RegisterNamedMob(11583, {
     summary = [=[
         Nefarian is located atop Blackwing Lair after Chromaggus. He has two forms: his Human form, Lord Victor Nefarius, and his dragon form, Nefarian proper. Nefarian is an extremely difficult encounter as it requires a full 40-man raid to win along with strong coordination and leadership. On average, the full encounter consists of 3 stages and takes about 20–30 minutes to finish.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22686,
@@ -1759,7 +1740,7 @@ NS.RegisterNamedMob(14264, {
 -- === END: 14264 ===
 
 -- === ENTRY: 12435 ===
--- generated: 67b7c2d11436
+-- generated: f811781d4c44
 NS.RegisterNamedMob(12435, {
     name = "Razorgore the Untamed",
     subtitle = "Dragonspawn · Black dragonflight",
@@ -1776,7 +1757,6 @@ NS.RegisterNamedMob(12435, {
     summary = [=[
         Razorgore the Untamed is a dragonspawn of the black dragonflight and the first boss of Blackwing Lair. He has been tasked by the lord of Blackwing Lair, Nefarian, with guarding the numerous and precious black dragon eggs located in the first room of the instance. To this end, Razorgore has been given command of a cohort of orcs and other forces, and will stop at nothing to ensure that no harm comes to his grave charges.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19873,

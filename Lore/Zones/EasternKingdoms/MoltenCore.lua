@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 11662 ===
--- generated: bfb7ccced190
+-- generated: 9afac27ac78d
 NS.RegisterNamedMob(11662, {
     name = "Flamewaker Priest",
     subtitle = "Flamewaker",
@@ -23,7 +23,6 @@ NS.RegisterNamedMob(11662, {
 
         Killing Flamewaker Priests will give +20 reputation with the Hydraxian Waterlords.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19775,
@@ -56,7 +55,7 @@ NS.RegisterNamedMob(11662, {
 -- === END: 11662 ===
 
 -- === ENTRY: 11663 ===
--- generated: d503976d66c2
+-- generated: 8f59f3205ed5
 NS.RegisterNamedMob(11663, {
     name = "Flamewaker Healer",
     subtitle = "Flamewaker",
@@ -75,7 +74,6 @@ NS.RegisterNamedMob(11663, {
 
         Killing Flamewaker Healers will give +4 reputation with the Hydraxian Waterlords.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21077,
@@ -104,7 +102,7 @@ NS.RegisterNamedMob(11663, {
 -- === END: 11663 ===
 
 -- === ENTRY: 11673 ===
--- generated: 89f4570302fe
+-- generated: 6136abc101d7
 NS.RegisterNamedMob(11673, {
     name = "Ancient Core Hound (Molten Core)",
     subtitle = "Core hound",
@@ -118,7 +116,6 @@ NS.RegisterNamedMob(11673, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Core Hounds are found in Molten Core.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Normally hits a tank for 200",
@@ -183,7 +180,7 @@ NS.RegisterNamedMob(11673, {
 -- === END: 11673 ===
 
 -- === ENTRY: 12119 ===
--- generated: e7be8a0fe3a1
+-- generated: 1549e63f5250
 NS.RegisterNamedMob(12119, {
     name = "Flamewaker Protector",
     subtitle = "Flamewaker",
@@ -202,7 +199,6 @@ NS.RegisterNamedMob(12119, {
 
         Killing Flamewaker Protectors will give +20 reputation with the Hydraxian Waterlords.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20605,
@@ -221,7 +217,7 @@ NS.RegisterNamedMob(12119, {
 -- === END: 12119 ===
 
 -- === ENTRY: 143416 ===
--- generated: c9db46d5daa4
+-- generated: 82880ecf68ec
 NS.RegisterNamedMob(143416, {
     name = "Ancient Core Hound (Battle for Azeroth)",
     subtitle = "Core hound",
@@ -237,7 +233,6 @@ NS.RegisterNamedMob(143416, {
     summary = [=[
         Ancient Core Hounds are core hounds located in the Molten Core and the Firelands during the Dark Iron dwarf unlock scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lava Breath",
@@ -260,7 +255,7 @@ NS.RegisterNamedMob(143416, {
 -- === END: 143416 ===
 
 -- === ENTRY: 11667 ===
--- generated: 78eacc943b85
+-- generated: 2406f982e17c
 NS.RegisterNamedMob(11667, {
     name = "Flameguard",
     subtitle = "Fire elemental",
@@ -275,7 +270,6 @@ NS.RegisterNamedMob(11667, {
     summary = [=[
         Flameguards are fire elementals found in Baron Geddon and Shazzrah's room in Molten Core. They spawn linked with one Firewalker and either two Lava Elementals or a Lava Reaver as part of a Lava Pack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19630,
@@ -303,7 +297,7 @@ NS.RegisterNamedMob(11667, {
 -- === END: 11667 ===
 
 -- === ENTRY: 11671 ===
--- generated: 7a04197662ee
+-- generated: 910d095e2cd7
 NS.RegisterNamedMob(11671, {
     name = "Core Hound (Molten Core)",
     subtitle = "Core hound",
@@ -319,7 +313,6 @@ NS.RegisterNamedMob(11671, {
     summary = [=[
         Core Hounds are only found inside the Magmadar Cavern in the Molten Core. They are much different than the core hounds found elsewhere in the Molten Core. There are five packs throughout the cavern, and each hound in a pack must be defeated within ten seconds of each other or their corpse will be reignited by the living hounds and come back to life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19771,
@@ -341,7 +334,7 @@ NS.RegisterNamedMob(11671, {
 -- === END: 11671 ===
 
 -- === ENTRY: 143405 ===
--- generated: 918d75b99265
+-- generated: 96d067ced738
 NS.RegisterNamedMob(143405, {
     name = "Blazing Elemental (Battle for Azeroth)",
     subtitle = "Fire elemental",
@@ -357,7 +350,6 @@ NS.RegisterNamedMob(143405, {
     summary = [=[
         Blazing Elementals are fire elementals located in Ragnaros' Lair in the Molten Core during Molten Core (quest) and the Firelands during Firelands (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -376,7 +368,7 @@ NS.RegisterNamedMob(143405, {
 -- === END: 143405 ===
 
 -- === ENTRY: 12099 ===
--- generated: f14404f7f1d8
+-- generated: 7fbb2022321c
 NS.RegisterNamedMob(12099, {
     name = "Firesworn",
     subtitle = "Lava elemental",
@@ -392,7 +384,6 @@ NS.RegisterNamedMob(12099, {
     summary = [=[
         Firesworn are the minions of Garr in Molten Core; a total of eight surround him and must be disposed of.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19497,
@@ -451,7 +442,7 @@ NS.RegisterNamedMob(11666, {
 -- === END: 11666 ===
 
 -- === ENTRY: 11664 ===
--- generated: dba7b24476be
+-- generated: a004cbc9cab9
 NS.RegisterNamedMob(11664, {
     name = "Flamewaker Elite",
     subtitle = "Flamewaker",
@@ -466,7 +457,6 @@ NS.RegisterNamedMob(11664, {
         { "Status", "Killable" },
     },
     summary = [=[Four Flamewaker Elites are flamewakers found guarding Majordomo Executus in Molten Core.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20229,
@@ -498,7 +488,7 @@ NS.RegisterNamedMob(11664, {
 -- === END: 11664 ===
 
 -- === ENTRY: 11668 ===
--- generated: fcf460b46ed2
+-- generated: 9812393437eb
 NS.RegisterNamedMob(11668, {
     name = "Firelord",
     subtitle = "Fire elemental · Ragnaros",
@@ -517,7 +507,6 @@ NS.RegisterNamedMob(11668, {
 
         Firelords are fire elementals found in Molten Core.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19393,
@@ -548,7 +537,7 @@ NS.RegisterNamedMob(11668, {
 -- === END: 11668 ===
 
 -- === ENTRY: 143415 ===
--- generated: e95553690301
+-- generated: 46130fb7a2e2
 NS.RegisterNamedMob(143415, {
     name = "Flamewalker Sentinel",
     subtitle = "Flamewaker",
@@ -563,7 +552,6 @@ NS.RegisterNamedMob(143415, {
     summary = [=[
         Flamewalker Sentinels can be found in Ragnaros' Lair in the Molten Core during the quest Molten Core (quest). They can also be found in the Firelands during the quest Firelands (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19780,
@@ -655,7 +643,7 @@ NS.RegisterNamedMob(12057, {
 -- === END: 12057 ===
 
 -- === ENTRY: 11665 ===
--- generated: 2210ca1a9350
+-- generated: 8def5d867e0a
 NS.RegisterNamedMob(11665, {
     name = "Lava Annihilator",
     subtitle = "Lava elemental",
@@ -672,7 +660,6 @@ NS.RegisterNamedMob(11665, {
     summary = [=[
         Lava Annihilators are a type of lava elemental. These are by far the easiest of Ragnaros' minions. They have no special attack and they lack AoE, they change their target frequently and there should be no problems for the healers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "A way to tank these (although note",
@@ -768,7 +755,7 @@ NS.RegisterNamedMob(12118, {
 -- === END: 12118 ===
 
 -- === ENTRY: 11982 ===
--- generated: 328b858d6a7f
+-- generated: 6b60cbd19cd6
 NS.RegisterNamedMob(11982, {
     name = "Magmadar",
     subtitle = "Core hound",
@@ -788,7 +775,6 @@ NS.RegisterNamedMob(11982, {
 
         When Azeroth's heroes, recruited by the Hydraxian Waterlords, stormed the Molten Core, they had to overcome vicious corehounds and their monstrous father, Magmadar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19450,
@@ -842,7 +828,7 @@ NS.RegisterNamedMob(11982, {
 -- === END: 11982 ===
 
 -- === ENTRY: 12100 ===
--- generated: 75af860cd465
+-- generated: 3df64da42801
 NS.RegisterNamedMob(12100, {
     name = "Lava Reaver",
     subtitle = "Lava elemental",
@@ -857,7 +843,6 @@ NS.RegisterNamedMob(12100, {
     summary = [=[
         Lava Reavers are lava elementals found in Molten Core. They are members of a Lava Pack, a group of mobs commonly found in Molten Core.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19642,
@@ -937,7 +922,7 @@ NS.RegisterNamedMob(11988, {
 -- === END: 11988 ===
 
 -- === ENTRY: 12101 ===
--- generated: d4610405a57c
+-- generated: 936922bdce14
 NS.RegisterNamedMob(12101, {
     name = "Lava Surger",
     subtitle = "Lava elemental",
@@ -956,7 +941,6 @@ NS.RegisterNamedMob(12101, {
 
         Lava Surgers are lava elementals found in Molten Core.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19196,
@@ -982,7 +966,7 @@ NS.RegisterNamedMob(12101, {
 -- === END: 12101 ===
 
 -- === ENTRY: 12076 ===
--- generated: 07d183934bb9
+-- generated: cf0a519a2174
 NS.RegisterNamedMob(12076, {
     name = "Lava Elemental",
     subtitle = "Lava elemental",
@@ -997,7 +981,6 @@ NS.RegisterNamedMob(12076, {
     summary = [=[
         Lava Elementals are found inside Baron Geddon and Shazzrah's room of Molten Core. Two Lava Elementals spawn linked with a Firewalker and a Flameguard as a Lava Pack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pyroclast Barrage",
@@ -1080,7 +1063,7 @@ NS.RegisterNamedMob(12259, {
 -- === END: 12259 ===
 
 -- === ENTRY: 12265 ===
--- generated: bd41c2093e58
+-- generated: d674d80da75a
 NS.RegisterNamedMob(12265, {
     name = "Lava Spawn",
     subtitle = "Fire elemental",
@@ -1096,7 +1079,6 @@ NS.RegisterNamedMob(12265, {
     summary = [=[
         Lava Spawns are fire elementals that appear in Molten Core. If not killed quickly enough, they will split into two Lava Spawns. If they split enough times, they can easily overwhelm the raid with sheer numbers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19391,
@@ -1115,7 +1097,7 @@ NS.RegisterNamedMob(12265, {
 -- === END: 12265 ===
 
 -- === ENTRY: 143542 ===
--- generated: e8fa8d0f4887
+-- generated: 07f3c5bd60b4
 NS.RegisterNamedMob(143542, {
     name = "Gezzrok the Keeper",
     subtitle = "Flamewaker",
@@ -1131,7 +1113,6 @@ NS.RegisterNamedMob(143542, {
     summary = [=[
         Gezzrok the Keeper is a flamewaker found in Ragnaros' Lair in the Molten Core during the quest Molten Core (quest). Thaelin Darkanvil asked him for a Fragment o' the Molten Core for the Black Anvil, and Gezzrok gave it to him after the Alliance adventurer proved their strength in a duel with Gezzrok.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280570,
@@ -1262,7 +1243,7 @@ NS.RegisterNamedMob(12143, {
 -- === END: 12143 ===
 
 -- === ENTRY: 12264 ===
--- generated: 86534924e331
+-- generated: 96c18e17e753
 NS.RegisterNamedMob(12264, {
     name = "Shazzrah",
     subtitle = "Flamewaker",
@@ -1280,7 +1261,6 @@ NS.RegisterNamedMob(12264, {
 
         Shazzrah is an Arcane-based Flamewaker that shares a spawn area with Baron Geddon, guarding the Rune of Mazj.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19712,
@@ -1350,7 +1330,7 @@ NS.RegisterNamedMob(12264, {
 -- === END: 12264 ===
 
 -- === ENTRY: 11658 ===
--- generated: 422f6b8bc46f
+-- generated: 802d39ee42fe
 NS.RegisterNamedMob(11658, {
     name = "Molten Giant",
     subtitle = "Molten giant",
@@ -1366,7 +1346,6 @@ NS.RegisterNamedMob(11658, {
     summary = [=[
         Molten Giants are molten giants found in the Molten Core. First two mobs in the instance; these always come in pairs, and are impossible to pull alone. As you progress through the Molten Core, Molten Giants will gradually be replaced with Molten Destroyers, starting with one Destroyer and one Giant, and eventually two Destroyers. The easiest way to deal with them is to put a tank on each and separate them so their stomps do not hurt the same group. Finish one then the other.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18945,
@@ -1393,7 +1372,7 @@ NS.RegisterNamedMob(11658, {
 -- === END: 11658 ===
 
 -- === ENTRY: 11502 ===
--- generated: 2c552d2eec1e
+-- generated: 2778dd65c1dc
 NS.RegisterNamedMob(11502, {
     name = "Ragnaros (tactics)",
     subtitle = "Fire elemental",
@@ -1407,7 +1386,6 @@ NS.RegisterNamedMob(11502, {
         { "Status", "Defeatable" },
     },
     summary = [=[Ragnaros is a boss found in Ragnaros' Lair of the Molten Core.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20566,
@@ -1574,7 +1552,7 @@ NS.RegisterNamedMob(11502, {
 -- === END: 11502 ===
 
 -- === ENTRY: 11659 ===
--- generated: 7d27715d4113
+-- generated: 9cb541317f49
 NS.RegisterNamedMob(11659, {
     name = "Molten Destroyer",
     subtitle = "Molten giant",
@@ -1591,7 +1569,6 @@ NS.RegisterNamedMob(11659, {
 
         Molten Destroyers are a much bigger and harder version of Molten Giant. They start to show up in pairs before Gehennas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20276,

@@ -44,7 +44,7 @@ NS.RegisterNamedMob(189632, {
 -- === END: 189632 ===
 
 -- === ENTRY: 186050 ===
--- generated: 44386d50b3b3
+-- generated: 06bc10079410
 NS.RegisterNamedMob(186050, {
     name = "Orchid Stagbeetle",
     subtitle = "Beetle",
@@ -58,7 +58,6 @@ NS.RegisterNamedMob(186050, {
         { "Status", "Killable" },
     },
     summary = [=[Orchid Stagbeetles are beetles located in the back of the Seat of the Aspects in Valdrakken.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -92,7 +91,7 @@ NS.RegisterNamedMob(189617, {
 -- === END: 189617 ===
 
 -- === ENTRY: primalist_infiltrator ===
--- generated: c7065d4bf037
+-- generated: 88476d6492de
 NS.RegisterNamedMob("primalist_infiltrator", {
     name = "Primalist Infiltrator",
     subtitle = "Primalists",
@@ -109,7 +108,6 @@ NS.RegisterNamedMob("primalist_infiltrator", {
 
         The goblin Infiltrators are not alone, but actually three goblins mounted up together as a single drakonid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -134,7 +132,7 @@ NS.RegisterNamedMob("primalist_infiltrator", {
 -- === END: primalist_infiltrator ===
 
 -- === ENTRY: 200751 ===
--- generated: 297f3c4009ba
+-- generated: 52901598c9cd
 NS.RegisterNamedMob(200751, {
     name = "Ducks Devil",
     subtitle = "Air elemental",
@@ -150,7 +148,6 @@ NS.RegisterNamedMob(200751, {
     summary = [=[
         The Ducks Devil is an air elemental found in the Little Scales Daycare sandbox while the daily quest Fowl Runic Scribblings is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413704,
@@ -182,7 +179,7 @@ NS.RegisterNamedMob(200751, {
 -- === END: 200751 ===
 
 -- === ENTRY: 200965 ===
--- generated: 2aa84c08e6e2
+-- generated: d14fefed14fc
 NS.RegisterNamedMob(200965, {
     name = "Nixke Voltscroll",
     subtitle = "Goblin",
@@ -196,7 +193,6 @@ NS.RegisterNamedMob(200965, {
         { "Status", "Killable" },
     },
     summary = [=[Nixke Voltscroll is a goblin located in Valdrakken.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415045,
@@ -226,7 +222,7 @@ NS.RegisterNamedMob(200965, {
 -- === END: 200965 ===
 
 -- === ENTRY: 200731 ===
--- generated: 4d3519100265
+-- generated: 8f751efb3b99
 NS.RegisterNamedMob(200731, {
     name = "The Stickiness",
     subtitle = "Ooze",
@@ -240,7 +236,6 @@ NS.RegisterNamedMob(200731, {
         { "Status", "Killable" },
     },
     summary = [=[The Stickiness is an ooze located in Little Scales Daycare in Valdrakken.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413585,
@@ -270,7 +265,7 @@ NS.RegisterNamedMob(200731, {
 -- === END: 200731 ===
 
 -- === ENTRY: 198246 ===
--- generated: 8b055c1a2342
+-- generated: f096b4eabf27
 NS.RegisterNamedMob(198246, {
     name = "Restful Mallard",
     subtitle = "Duck",
@@ -284,7 +279,6 @@ NS.RegisterNamedMob(198246, {
         { "Status", "Killable" },
     },
     summary = [=[Restful Mallards are ducks located in the water around the Seat of the Aspects in Valdrakken.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,

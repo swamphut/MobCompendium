@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18423 ===
--- generated: 9ac15531abfd
+-- generated: b2f56742e5d2
 NS.RegisterNamedMob(18423, {
     name = "Cho'war the Pillager",
     subtitle = "Ogre lord · Warmaul",
@@ -23,7 +23,6 @@ NS.RegisterNamedMob(18423, {
 
         Rumor has it that Cho'war was the ogre responsible for forcing the gronn out of the cave. Cho'war then declared himself king and dissolved the ogre clans that served under the gronn. Thus, the Warmaul was born.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31403,
@@ -64,7 +63,7 @@ NS.RegisterNamedMob(18423, {
 -- === END: 18423 ===
 
 -- === ENTRY: 18398 ===
--- generated: 365fc668875f
+-- generated: 08203e2ffb37
 NS.RegisterNamedMob(18398, {
     name = "Brokentoe",
     subtitle = "Clefthoof",
@@ -79,7 +78,6 @@ NS.RegisterNamedMob(18398, {
     summary = [=[
         Brokentoe is a clefthoof encountered during the Ring of Blood quest chain. He is immune to stuns and has a poison attack, the power to disorients players, and has a war stomp attack as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32023,
@@ -97,7 +95,7 @@ NS.RegisterNamedMob(18398, {
 -- === END: 18398 ===
 
 -- === ENTRY: 19183 ===
--- generated: a662ecf1eeb5
+-- generated: fb00df9c6b51
 NS.RegisterNamedMob(19183, {
     name = "Clefthoof Calf",
     subtitle = "Clefthoof",
@@ -111,7 +109,6 @@ NS.RegisterNamedMob(19183, {
         { "Status", "Killable" },
     },
     summary = [=[Clefthoof Calves are clefthooves found in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32023,
@@ -157,7 +154,7 @@ NS.RegisterNamedMob(18043, {
 -- === END: 18043 ===
 
 -- === ENTRY: 18684 ===
--- generated: d2b833ae6349
+-- generated: 451651aa5732
 NS.RegisterNamedMob(18684, {
     name = "Bro'Gaz the Clanless",
     subtitle = "Ogre mage",
@@ -174,7 +171,6 @@ NS.RegisterNamedMob(18684, {
 
         Bro'Gaz the Clanless will not count towards the Medium Rare achievement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12468,
@@ -199,7 +195,7 @@ NS.RegisterNamedMob(18684, {
 -- === END: 18684 ===
 
 -- === ENTRY: 17134 ===
--- generated: 6255083a3f45
+-- generated: f4063d0b4b68
 NS.RegisterNamedMob(17134, {
     name = "Boulderfist Crusher",
     subtitle = "Ogre · Boulderfist clan",
@@ -218,7 +214,6 @@ NS.RegisterNamedMob(17134, {
 
         Killing these will earn you +10 to Kurenai/Mag'har faction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2676,
@@ -240,7 +235,7 @@ NS.RegisterNamedMob(17134, {
 -- === END: 17134 ===
 
 -- === ENTRY: 18205 ===
--- generated: 8417760f3aba
+-- generated: e6609d91478f
 NS.RegisterNamedMob(18205, {
     name = "Clefthoof",
     subtitle = "Clefthoof",
@@ -254,7 +249,6 @@ NS.RegisterNamedMob(18205, {
         { "Status", "Killable" },
     },
     summary = [=[Clefthooves are clefthooves found in eastern Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32023,
@@ -272,7 +266,7 @@ NS.RegisterNamedMob(18205, {
 -- === END: 18205 ===
 
 -- === ENTRY: 18289 ===
--- generated: 30089a7623a3
+-- generated: 9485107032de
 NS.RegisterNamedMob(18289, {
     name = "Bull Elekk",
     subtitle = "Elekk",
@@ -286,7 +280,6 @@ NS.RegisterNamedMob(18289, {
         { "Status", "Killable" },
     },
     summary = [=[Bull Elekks are elekks located east of Oshu'gun in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15550,
@@ -300,7 +293,7 @@ NS.RegisterNamedMob(18289, {
 -- === END: 18289 ===
 
 -- === ENTRY: 17133 ===
--- generated: 54d939dbd381
+-- generated: 44fa2261c731
 NS.RegisterNamedMob(17133, {
     name = "Aged Clefthoof",
     subtitle = "Clefthoof",
@@ -314,7 +307,6 @@ NS.RegisterNamedMob(17133, {
         { "Status", "Killable" },
     },
     summary = [=[Aged Clefthooves are clefthooves that walk the plains of western Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32021,
@@ -332,7 +324,7 @@ NS.RegisterNamedMob(17133, {
 -- === END: 17133 ===
 
 -- === ENTRY: 17132 ===
--- generated: 905e9b8c71c1
+-- generated: 6d3477cf00a5
 NS.RegisterNamedMob(17132, {
     name = "Clefthoof Bull",
     subtitle = "Clefthoof",
@@ -346,7 +338,6 @@ NS.RegisterNamedMob(17132, {
         { "Status", "Killable" },
     },
     summary = [=[Clefthoof Bulls are clefthooves located throughout central Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32023,
@@ -371,7 +362,7 @@ NS.RegisterNamedMob(17132, {
 -- === END: 17132 ===
 
 -- === ENTRY: 18440 ===
--- generated: 258666742e6e
+-- generated: c961f63a5f16
 NS.RegisterNamedMob(18440, {
     name = "Warmaul Chef Bufferlo",
     subtitle = "Ogre · Warmaul",
@@ -386,7 +377,6 @@ NS.RegisterNamedMob(18440, {
         { "Status", "Killable" },
     },
     summary = [=[Warmaul Chef Bufferlo is an ogre located at the Warmaul Hill in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32378,
@@ -513,7 +503,7 @@ NS.RegisterNamedMob(17137, {
 -- === END: 17137 ===
 
 -- === ENTRY: 17136 ===
--- generated: 8557fe686685
+-- generated: 2960794bf89f
 NS.RegisterNamedMob(17136, {
     name = "Boulderfist Warrior",
     subtitle = "Ogre · Boulderfist clan",
@@ -532,7 +522,6 @@ NS.RegisterNamedMob(17136, {
 
         Killing these will earn you +10 to Kurenai/Mag'har faction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31994,
@@ -558,7 +547,7 @@ NS.RegisterNamedMob(17136, {
 -- === END: 17136 ===
 
 -- === ENTRY: 18259 ===
--- generated: 0c1feef0bd52
+-- generated: d9a3591b1902
 NS.RegisterNamedMob(18259, {
     name = "Banthar",
     subtitle = "Clefthoof",
@@ -576,7 +565,6 @@ NS.RegisterNamedMob(18259, {
 
         She is immune to Rooting and Chill effects.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32023,
@@ -594,7 +582,7 @@ NS.RegisterNamedMob(18259, {
 -- === END: 18259 ===
 
 -- === ENTRY: 18258 ===
--- generated: 04e5a1fdc0d9
+-- generated: 77bb599ba6c4
 NS.RegisterNamedMob(18258, {
     name = "Bach'lor",
     subtitle = "Talbuk",
@@ -608,7 +596,6 @@ NS.RegisterNamedMob(18258, {
         { "Status", "Killable" },
     },
     summary = [=[Bach'lor is a talbuk found roaming western Nagrand with a pack of talbuks following.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -631,7 +618,7 @@ NS.RegisterNamedMob(18258, {
 -- === END: 18258 ===
 
 -- === ENTRY: 17135 ===
--- generated: 33af72f3357e
+-- generated: 7a83f8bc0e50
 NS.RegisterNamedMob(17135, {
     name = "Boulderfist Mystic",
     subtitle = "Ogre mage · Boulderfist clan",
@@ -648,7 +635,6 @@ NS.RegisterNamedMob(17135, {
     summary = [=[
         Boulderfist Mystics are ogres found in Burning Blade Ruins in Nagrand. Killing them will earn you ten reputation points with either the Kurenai or Mag'har.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13281,
@@ -698,7 +684,7 @@ NS.RegisterNamedMob(17135, {
 -- === END: 17135 ===
 
 -- === ENTRY: 213154 ===
--- generated: d42c64dcf2dd
+-- generated: f88d661a6d6f
 NS.RegisterNamedMob(213154, {
     name = "Big Game Hunter",
     subtitle = "Named Creature",
@@ -712,7 +698,6 @@ NS.RegisterNamedMob(213154, {
     summary = [=[
         Big Game Hunters are located east of Halaa in Nagrand during Love is in the Air. They are trying to take down Toothy the clefthoof.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80012,
@@ -769,7 +754,7 @@ NS.RegisterNamedMob(19210, {
 -- === END: 19210 ===
 
 -- === ENTRY: 18062 ===
--- generated: 252c3f933242
+-- generated: 8e18738f61dc
 NS.RegisterNamedMob(18062, {
     name = "Enraged Crusher",
     subtitle = "Earth elemental",
@@ -783,7 +768,6 @@ NS.RegisterNamedMob(18062, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Crushers are earth elementals found throughout Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -811,7 +795,7 @@ NS.RegisterNamedMob(18062, {
 -- === END: 18062 ===
 
 -- === ENTRY: 19480 ===
--- generated: 77d548dd2e63
+-- generated: 076303bc4a39
 NS.RegisterNamedMob(19480, {
     name = "Darkened Spirit",
     subtitle = "Voidwraith",
@@ -827,7 +811,6 @@ NS.RegisterNamedMob(19480, {
     summary = [=[
         Darkened Spirits are voidwraiths located at Oshu'gun in Nagrand. They are summoned by killing Voidwraiths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31293,
@@ -852,7 +835,7 @@ NS.RegisterNamedMob(19480, {
 -- === END: 19480 ===
 
 -- === ENTRY: 18298 ===
--- generated: 4ec31cfd9bea
+-- generated: c9050b05c9a2
 NS.RegisterNamedMob(18298, {
     name = "Gava'xi",
     subtitle = "Ethereal · Vir'aani",
@@ -869,7 +852,6 @@ NS.RegisterNamedMob(18298, {
     summary = [=[
         Gava'xi is an ethereal and the leader of the Vir'aani in Nagrand. He was later targeted by adventurers on the orders of Zerid, ending the threat he and his band posed in the region.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15691,
@@ -899,7 +881,7 @@ NS.RegisterNamedMob(18298, {
 -- === END: 18298 ===
 
 -- === ENTRY: 17151 ===
--- generated: f84ee30e007f
+-- generated: a95a83767dd2
 NS.RegisterNamedMob(17151, {
     name = "Gan'arg Tinkerer",
     subtitle = "Gan'arg · Burning Legion",
@@ -914,7 +896,6 @@ NS.RegisterNamedMob(17151, {
         { "Status", "Killable" },
     },
     summary = [=[Gan'arg Tinkerers are gan'args located in Forge Camp: Fear and Forge Camp: Hate in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32003,
@@ -934,7 +915,7 @@ NS.RegisterNamedMob(17151, {
 -- === END: 17151 ===
 
 -- === ENTRY: 22363 ===
--- generated: da001d7090e3
+-- generated: 134dee4eba5f
 NS.RegisterNamedMob(22363, {
     name = "Deathshadow Warlock",
     subtitle = "Orc · Deathshadow",
@@ -949,7 +930,6 @@ NS.RegisterNamedMob(22363, {
         { "Status", "Killable" },
     },
     summary = [=[Deathshadow Warlocks are orcs located in the Twilight Ridge of Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13787,
@@ -984,7 +964,7 @@ NS.RegisterNamedMob(22363, {
 -- === END: 22363 ===
 
 -- === ENTRY: 22393 ===
--- generated: 26c3983bb392
+-- generated: 096878d0d5a3
 NS.RegisterNamedMob(22393, {
     name = "Deathshadow Overlord",
     subtitle = "Ogre mage · Deathshadow",
@@ -999,7 +979,6 @@ NS.RegisterNamedMob(22393, {
         { "Status", "Killable" },
     },
     summary = [=[Deathshadow Overlords are ogre magi found at the Twilight Ridge in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15228,
@@ -1052,7 +1031,7 @@ NS.RegisterNamedMob(19067, {
 -- === END: 19067 ===
 
 -- === ENTRY: 22343 ===
--- generated: 4fffe95c4110
+-- generated: 537b6d7bda6b
 NS.RegisterNamedMob(22343, {
     name = "Deathshadow Archon",
     subtitle = "Orc · Deathshadow",
@@ -1067,7 +1046,6 @@ NS.RegisterNamedMob(22343, {
         { "Status", "Killable" },
     },
     summary = [=[Deathshadow Archons are orcs located in Twilight Ridge in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31996,
@@ -1097,7 +1075,7 @@ NS.RegisterNamedMob(22343, {
 -- === END: 22343 ===
 
 -- === ENTRY: 18411 ===
--- generated: dc7b9a8fc053
+-- generated: 1f8e58a4b2b8
 NS.RegisterNamedMob(18411, {
     name = "Durn the Hungerer",
     subtitle = "Gronn",
@@ -1113,7 +1091,6 @@ NS.RegisterNamedMob(18411, {
     summary = [=[
         The gronn Durn the Hungerer is one of the seven sons of Gruul the Dragonkiller, the gronn overlord of Outland's ogres.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28168,
@@ -1185,7 +1162,7 @@ NS.RegisterNamedMob(23393, {
 -- === END: 23393 ===
 
 -- === ENTRY: 18033 ===
--- generated: 33adbb69d3bb
+-- generated: 68a127e862f7
 NS.RegisterNamedMob(18033, {
     name = "Dark Worg",
     subtitle = "Worg",
@@ -1199,7 +1176,6 @@ NS.RegisterNamedMob(18033, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Worgs are worgs found at Kil'sorrow Fortress in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30639,
@@ -1234,7 +1210,7 @@ NS.RegisterNamedMob(22362, {
 -- === END: 22362 ===
 
 -- === ENTRY: 22342 ===
--- generated: 9871f363f32e
+-- generated: 2fa380cd4946
 NS.RegisterNamedMob(22342, {
     name = "Deathshadow Spellbinder",
     subtitle = "Orc · Deathshadow",
@@ -1249,7 +1225,6 @@ NS.RegisterNamedMob(22342, {
         { "Status", "Killable" },
     },
     summary = [=[Deathshadow Spellbinders are orcs located in the Twilight Ridge of Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -1279,7 +1254,7 @@ NS.RegisterNamedMob(22342, {
 -- === END: 22342 ===
 
 -- === ENTRY: 22394 ===
--- generated: ce961c258699
+-- generated: cc35d4679982
 NS.RegisterNamedMob(22394, {
     name = "Deathshadow Hound",
     subtitle = "Darkhound · Deathshadow",
@@ -1296,7 +1271,6 @@ NS.RegisterNamedMob(22394, {
     summary = [=[
         Deathshadow Hounds are darkhounds located at the Twilight Ridge in Nagrand. They follow Deathshadow Archons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30639,
@@ -1314,7 +1288,7 @@ NS.RegisterNamedMob(22394, {
 -- === END: 22394 ===
 
 -- === ENTRY: 17152 ===
--- generated: 536ccc9b01cd
+-- generated: 297551d59241
 NS.RegisterNamedMob(17152, {
     name = "Felguard Legionnaire",
     subtitle = "Felguard · Burning Legion",
@@ -1329,7 +1303,6 @@ NS.RegisterNamedMob(17152, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Legionnaires are felguard found at Forge Camp Fear and Forge Camp Hate in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1352,7 +1325,7 @@ NS.RegisterNamedMob(17152, {
 -- === END: 17152 ===
 
 -- === ENTRY: 22341 ===
--- generated: a31ea659f201
+-- generated: a12d2bb4444d
 NS.RegisterNamedMob(22341, {
     name = "Deathshadow Acolyte",
     subtitle = "Orc",
@@ -1366,7 +1339,6 @@ NS.RegisterNamedMob(22341, {
         { "Status", "Killable" },
     },
     summary = [=[Deathshadow Acolytes are orcs located in the Twilight Ridge in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32000,
@@ -1413,7 +1385,7 @@ NS.RegisterNamedMob(18535, {
 -- === END: 18535 ===
 
 -- === ENTRY: 17158 ===
--- generated: 425cc66dead0
+-- generated: 62019d998f59
 NS.RegisterNamedMob(17158, {
     name = "Dust Howler",
     subtitle = "Air elemental",
@@ -1427,7 +1399,6 @@ NS.RegisterNamedMob(17158, {
         { "Status", "Killable" },
     },
     summary = [=[Dust Howlers are air elementals located in eastern Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32017,
@@ -1452,7 +1423,7 @@ NS.RegisterNamedMob(17158, {
 -- === END: 17158 ===
 
 -- === ENTRY: 22309 ===
--- generated: 2e5634f3508b
+-- generated: c69106dbbcbe
 NS.RegisterNamedMob(22309, {
     name = "Crashing Wave-Spirit",
     subtitle = "Water elemental",
@@ -1468,7 +1439,6 @@ NS.RegisterNamedMob(22309, {
     summary = [=[
         Crashing Wave-Spirits are water elementals found at the Elemental Plateau in Nagrand. These mobs are a good source for farming Mote of Water.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34425,
@@ -1507,7 +1477,7 @@ NS.RegisterNamedMob(18181, {
 -- === END: 18181 ===
 
 -- === ENTRY: 18391 ===
--- generated: 417c43a027f3
+-- generated: 37847ae489e3
 NS.RegisterNamedMob(18391, {
     name = "Giselda the Crone",
     subtitle = "Orc · Kil'sorrow, Burning Legion",
@@ -1524,7 +1494,6 @@ NS.RegisterNamedMob(18391, {
     summary = [=[
         Giselda the Crone can be found in Nagrand. She is an orc who transforms into a shivarra when low on health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32000,
@@ -1593,7 +1562,7 @@ NS.RegisterNamedMob(18964, {
 -- === END: 18964 ===
 
 -- === ENTRY: 18182 ===
--- generated: 254a35e3f01d
+-- generated: 0fb5633e7c1c
 NS.RegisterNamedMob(18182, {
     name = "Gurok the Usurper",
     subtitle = "Colossus",
@@ -1607,7 +1576,6 @@ NS.RegisterNamedMob(18182, {
         { "Status", "Killable" },
     },
     summary = [=[Gurok the Usurper betrayed the elements in Nagrand by corrupting various earth elementals.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23114,
@@ -1639,7 +1607,7 @@ NS.RegisterNamedMob(18182, {
 -- === END: 18182 ===
 
 -- === ENTRY: 17153 ===
--- generated: 7e9868d8cf51
+-- generated: 6de0204c1d72
 NS.RegisterNamedMob(17153, {
     name = "Lake Spirit",
     subtitle = "Water elemental",
@@ -1653,7 +1621,6 @@ NS.RegisterNamedMob(17153, {
         { "Status", "Killable" },
     },
     summary = [=[Lake Spirits are water elementals found in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34425,
@@ -1671,7 +1638,7 @@ NS.RegisterNamedMob(17153, {
 -- === END: 17153 ===
 
 -- === ENTRY: 18351 ===
--- generated: 595c7e6a3dbb
+-- generated: 3d3dee052cda
 NS.RegisterNamedMob(18351, {
     name = "Lump",
     subtitle = "Ogre · Boulderfist clan",
@@ -1688,7 +1655,6 @@ NS.RegisterNamedMob(18351, {
     summary = [=[
         Lump is a sleepy ogre found in the small camp of Boulderfist Hunters east of Telaar in Nagrand. Lump seems to be the camp's leader, who enjoys feasting on the inhabitants of Telaar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31994,
@@ -1724,7 +1690,7 @@ NS.RegisterNamedMob(18351, {
 -- === END: 18351 ===
 
 -- === ENTRY: 17148 ===
--- generated: cb8f9ebe950c
+-- generated: cf557a524b54
 NS.RegisterNamedMob(17148, {
     name = "Kil'sorrow Deathsworn",
     subtitle = "Orc · Kil'sorrow",
@@ -1741,7 +1707,6 @@ NS.RegisterNamedMob(17148, {
     summary = [=[
         Kil'sorrow Deathsworn are orcs found at Kil'sorrow Fortress in Nagrand. They give 10 reputation point per kill towards Kurenai or Mag'har through Exalted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31996,
@@ -1766,7 +1731,7 @@ NS.RegisterNamedMob(17148, {
 -- === END: 17148 ===
 
 -- === ENTRY: 17146 ===
--- generated: a0665fdcfed9
+-- generated: 18f2765a1442
 NS.RegisterNamedMob(17146, {
     name = "Kil'sorrow Spellbinder",
     subtitle = "Orc · Kil'sorrow",
@@ -1783,7 +1748,6 @@ NS.RegisterNamedMob(17146, {
     summary = [=[
         Kil'sorrow Spellbinders are orcs found at Kil'sorrow Fortress in Nagrand. They give 10 reputation point per kill towards Kurenai or Mag'har through Exalted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -1815,7 +1779,7 @@ NS.RegisterNamedMob(17146, {
 -- === END: 17146 ===
 
 -- === ENTRY: 17160 ===
--- generated: fa7ca60dc9da
+-- generated: 2643006fdb71
 NS.RegisterNamedMob(17160, {
     name = "Living Cyclone",
     subtitle = "Air elemental",
@@ -1829,7 +1793,6 @@ NS.RegisterNamedMob(17160, {
         { "Status", "Killable" },
     },
     summary = [=[Living Cyclones are air elementals located in the western part of Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12550,
@@ -1857,7 +1820,7 @@ NS.RegisterNamedMob(17160, {
 -- === END: 17160 ===
 
 -- === ENTRY: 18567 ===
--- generated: aa3e984cc340
+-- generated: c3be728de981
 NS.RegisterNamedMob(18567, {
     name = "Mo'arg Master Planner",
     subtitle = "Mo'arg · Burning Legion",
@@ -1872,7 +1835,6 @@ NS.RegisterNamedMob(18567, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Master Planner is a mo'arg located in Forge Camp: Hate in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31705,
@@ -1890,7 +1852,7 @@ NS.RegisterNamedMob(18567, {
 -- === END: 18567 ===
 
 -- === ENTRY: 17147 ===
--- generated: 18f8aaed58c7
+-- generated: a49be06d1994
 NS.RegisterNamedMob(17147, {
     name = "Kil'sorrow Cultist",
     subtitle = "Orc · Kil'sorrow",
@@ -1907,7 +1869,6 @@ NS.RegisterNamedMob(17147, {
     summary = [=[
         Kil'sorrow Cultists are orcs found at Kil'sorrow Fortress in Nagrand. They give 10 reputation point per kill towards Kurenai or Mag'har through Exalted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32000,
@@ -1932,7 +1893,7 @@ NS.RegisterNamedMob(17147, {
 -- === END: 17147 ===
 
 -- === ENTRY: 16945 ===
--- generated: b67775105ca5
+-- generated: 333b67dfa59d
 NS.RegisterNamedMob(16945, {
     name = "Mo'arg Engineer",
     subtitle = "Mo'arg · Burning Legion",
@@ -1947,7 +1908,6 @@ NS.RegisterNamedMob(16945, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Engineers are mo'arg located in Forge Camp: Hate and Forge Camp: Fear in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31705,
@@ -1975,7 +1935,7 @@ NS.RegisterNamedMob(16945, {
 -- === END: 16945 ===
 
 -- === ENTRY: 18658 ===
--- generated: 10f41c1ff50c
+-- generated: aae071dbfe36
 NS.RegisterNamedMob(18658, {
     name = "Kil'sorrow Ritualist",
     subtitle = "Orc · Kil'sorrow",
@@ -1990,7 +1950,6 @@ NS.RegisterNamedMob(18658, {
         { "Status", "Killable" },
     },
     summary = [=[Kil'sorrow Ritualists are orcs located in Oshu'gun in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -2013,7 +1972,7 @@ NS.RegisterNamedMob(18658, {
 -- === END: 18658 ===
 
 -- === ENTRY: 17155 ===
--- generated: a2fb85e4b29c
+-- generated: 373a7f447a2b
 NS.RegisterNamedMob(17155, {
     name = "Lake Surger",
     subtitle = "Water elemental",
@@ -2027,7 +1986,6 @@ NS.RegisterNamedMob(17155, {
         { "Status", "Killable" },
     },
     summary = [=[Lake Surgers are water elementals found in and around Lake Sunspring in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32012,
@@ -2045,7 +2003,7 @@ NS.RegisterNamedMob(17155, {
 -- === END: 17155 ===
 
 -- === ENTRY: 17144 ===
--- generated: 35a58bcf87d5
+-- generated: 526779bf92f0
 NS.RegisterNamedMob(17144, {
     name = "Goretooth",
     subtitle = "Crocolisk",
@@ -2059,7 +2017,6 @@ NS.RegisterNamedMob(17144, {
         { "Status", "Killable" },
     },
     summary = [=[Goretooth is a rare crocolisk found in the lakes in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38887,
@@ -2100,7 +2057,7 @@ NS.RegisterNamedMob(17144, {
 -- === END: 17144 ===
 
 -- === ENTRY: 18257 ===
--- generated: ed983b65aa67
+-- generated: 1f5836744a49
 NS.RegisterNamedMob(18257, {
     name = "Gutripper",
     subtitle = "Windroc",
@@ -2116,7 +2073,6 @@ NS.RegisterNamedMob(18257, {
     summary = [=[
         Gutripper is a windroc found in northeastern Nagrand. Shado 'Fitz' Farstrider wants her dead. She's faster than an epic mount, so you are unable to kite her. Immune to roots and snares.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32022,
@@ -2134,7 +2090,7 @@ NS.RegisterNamedMob(18257, {
 -- === END: 18257 ===
 
 -- === ENTRY: 213149 ===
--- generated: 130cbfdfe27c
+-- generated: bf2a0c0723b5
 NS.RegisterNamedMob(213149, {
     name = "Great White Elekk",
     subtitle = "Elekk",
@@ -2150,7 +2106,6 @@ NS.RegisterNamedMob(213149, {
     summary = [=[
         The Great White Elekk is an elekk located directly northwest of Tusker's hill in Nagrand during Love is in the Air. A pair of Amateur Photographers are carefully trying to get a good shot of the beast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gore",
@@ -2167,7 +2122,7 @@ NS.RegisterNamedMob(213149, {
 -- === END: 213149 ===
 
 -- === ENTRY: 22357 ===
--- generated: 7a09fef06b1f
+-- generated: 6a3d267743aa
 NS.RegisterNamedMob(22357, {
     name = "Reth'hedron the Subduer",
     subtitle = "Man'ari eredar",
@@ -2183,7 +2138,6 @@ NS.RegisterNamedMob(22357, {
     summary = [=[
         Reth'hedron the Subduer is an eredar found in Twilight Ridge in Nagrand. He is the leader of the Burning Legion's forces in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41281,
@@ -2221,7 +2175,7 @@ NS.RegisterNamedMob(22357, {
 -- === END: 22357 ===
 
 -- === ENTRY: 17154 ===
--- generated: 82443bbce098
+-- generated: d1165630841d
 NS.RegisterNamedMob(17154, {
     name = "Muck Spawn",
     subtitle = "Water elemental",
@@ -2235,7 +2189,6 @@ NS.RegisterNamedMob(17154, {
         { "Status", "Killable" },
     },
     summary = [=[Muck Spawn are water elementals located in Halaani Basin in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32013,
@@ -2262,7 +2215,7 @@ NS.RegisterNamedMob(17154, {
 -- === END: 17154 ===
 
 -- === ENTRY: 18238 ===
--- generated: 7f64182c5e90
+-- generated: e74140655aca
 NS.RegisterNamedMob(18238, {
     name = "Murkblood Invader",
     subtitle = "Broken · Murkblood tribe",
@@ -2279,7 +2232,6 @@ NS.RegisterNamedMob(18238, {
     summary = [=[
         Murkblood Invaders are Broken found patrolling some of the roads in Nagrand atop their elekk mounts along the east-west roads in both northern and southern Nagrand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2304,7 +2256,7 @@ NS.RegisterNamedMob(18238, {
 -- === END: 18238 ===
 
 -- === ENTRY: 18399 ===
--- generated: 45b1fb811b17
+-- generated: c1df1142f3e8
 NS.RegisterNamedMob(18399, {
     name = "Murkblood Twin",
     subtitle = "Broken · Murkblood tribe",
@@ -2319,7 +2271,6 @@ NS.RegisterNamedMob(18399, {
         { "Status", "Killable" },
     },
     summary = [=[The Murkblood Twins are Broken encountered in the Ring of Blood in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15692,
@@ -2426,7 +2377,7 @@ NS.RegisterNamedMob(18662, {
 -- === END: 18662 ===
 
 -- === ENTRY: 18204 ===
--- generated: 886497b6fda0
+-- generated: 9a24df85c888
 NS.RegisterNamedMob(18204, {
     name = "Ortor of Murkblood",
     subtitle = "Broken · Murkblood tribe",
@@ -2445,7 +2396,6 @@ NS.RegisterNamedMob(18204, {
 
         As a result, both Farseer Margadesh of the Mag'har and Arechron of the Kurenai want Ortor's head.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32137,
@@ -2488,7 +2438,7 @@ NS.RegisterNamedMob(18204, {
 -- === END: 18204 ===
 
 -- === ENTRY: 18400 ===
--- generated: 15b7b6cf5c54
+-- generated: a070bb6511ba
 NS.RegisterNamedMob(18400, {
     name = "Rokdar the Sundered Lord",
     subtitle = "Colossus",
@@ -2506,7 +2456,6 @@ NS.RegisterNamedMob(18400, {
 
         He is the third boss in the Ring of Blood quest chain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31389,
@@ -2534,7 +2483,7 @@ NS.RegisterNamedMob(18400, {
 -- === END: 18400 ===
 
 -- === ENTRY: 18203 ===
--- generated: 69ac0f8a7767
+-- generated: 40277fdf0e3a
 NS.RegisterNamedMob(18203, {
     name = "Murkblood Raider",
     subtitle = "Broken · Murkblood tribe",
@@ -2549,7 +2498,6 @@ NS.RegisterNamedMob(18203, {
         { "Status", "Killable" },
     },
     summary = [=[Murkblood Raiders are Broken found at Sunspring Post in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2582,7 +2530,7 @@ NS.RegisterNamedMob(18203, {
 -- === END: 18203 ===
 
 -- === ENTRY: 18220 ===
--- generated: 5fa2f0d15c25
+-- generated: fb3110c4fb30
 NS.RegisterNamedMob(18220, {
     name = "Ravenous Windroc",
     subtitle = "Windroc",
@@ -2596,7 +2544,6 @@ NS.RegisterNamedMob(18220, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Windrocs are windrocs found in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30285,
@@ -2669,7 +2616,7 @@ NS.RegisterNamedMob(22311, {
 -- === END: 22311 ===
 
 -- === ENTRY: 18297 ===
--- generated: 7914f13174fb
+-- generated: 077c6f96af48
 NS.RegisterNamedMob(18297, {
     name = "Gankly Rottenfist",
     subtitle = "Forsaken",
@@ -2685,7 +2632,6 @@ NS.RegisterNamedMob(18297, {
     summary = [=[
         Gankly Rottenfist is a Forsaken located at Nesingwary Safari in Nagrand. He attacks Kristen Dipswitch while she delivers a bundle of skins to the camp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30981,
@@ -2708,7 +2654,7 @@ NS.RegisterNamedMob(18297, {
 -- === END: 18297 ===
 
 -- === ENTRY: 18202 ===
--- generated: 5a6b600131e7
+-- generated: 462595596d4e
 NS.RegisterNamedMob(18202, {
     name = "Murkblood Putrifier",
     subtitle = "Broken · Murkblood tribe",
@@ -2726,7 +2672,6 @@ NS.RegisterNamedMob(18202, {
 
         Killing these will earn you +10 to the Kurenai/Mag'har faction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tainted Chain Lightning",
@@ -2759,7 +2704,7 @@ NS.RegisterNamedMob(18202, {
 -- === END: 18202 ===
 
 -- === ENTRY: 115655 ===
--- generated: 34f179b2ada2
+-- generated: 903c108b8a1d
 NS.RegisterNamedMob(115655, {
     name = "Ohme",
     subtitle = "Air elemental",
@@ -2773,7 +2718,6 @@ NS.RegisterNamedMob(115655, {
         { "Status", "Killable" },
     },
     summary = [=[Ohme is an air elemental located above Oshu'gun in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Bolt",
@@ -2829,7 +2773,7 @@ NS.RegisterNamedMob(18211, {
 -- === END: 18211 ===
 
 -- === ENTRY: 18661 ===
--- generated: c207f5c9377f
+-- generated: 81cc5184a7cf
 NS.RegisterNamedMob(18661, {
     name = "Terrorguard",
     subtitle = "Terrorguard · Burning Legion",
@@ -2848,7 +2792,6 @@ NS.RegisterNamedMob(18661, {
 
         Killing a Terrorguard will grant 10 reputation with the Mag'har.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -2869,7 +2812,7 @@ NS.RegisterNamedMob(18661, {
 -- === END: 18661 ===
 
 -- === ENTRY: 17131 ===
--- generated: 6914bfcff32c
+-- generated: 4990d1441dd2
 NS.RegisterNamedMob(17131, {
     name = "Talbuk Thorngrazer",
     subtitle = "Talbuk",
@@ -2883,7 +2826,6 @@ NS.RegisterNamedMob(17131, {
         { "Status", "Killable" },
     },
     summary = [=[Talbuk Thorngrazers are talbuks found most commonly in central Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -2913,7 +2855,7 @@ NS.RegisterNamedMob(17131, {
 -- === END: 17131 ===
 
 -- === ENTRY: 17159 ===
--- generated: 5f63bac3b5cc
+-- generated: 09e4512a9fcb
 NS.RegisterNamedMob(17159, {
     name = "Storm Rager",
     subtitle = "Air elemental",
@@ -2927,7 +2869,6 @@ NS.RegisterNamedMob(17159, {
         { "Status", "Killable" },
     },
     summary = [=[Storm Ragers are air elementals located in central Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32018,
@@ -2948,7 +2889,7 @@ NS.RegisterNamedMob(17159, {
 -- === END: 17159 ===
 
 -- === ENTRY: 18176 ===
--- generated: 6246ff7eb7a0
+-- generated: 9e250c6a9aec
 NS.RegisterNamedMob(18176, {
     name = "Tainted Earthgrab Totem",
     subtitle = "Totem",
@@ -2964,7 +2905,6 @@ NS.RegisterNamedMob(18176, {
     summary = [=[
         Tainted Earthgrab Totems are totems summoned by Ortor of Murkblood in Nagrand and Mennu the Betrayer in the Slave Pens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31983,
@@ -2997,7 +2937,7 @@ NS.RegisterNamedMob(23026, {
 -- === END: 23026 ===
 
 -- === ENTRY: 18290 ===
--- generated: 0166f9d97fba
+-- generated: a275708e1f0e
 NS.RegisterNamedMob(18290, {
     name = "Tusker",
     subtitle = "Elekk",
@@ -3012,7 +2952,6 @@ NS.RegisterNamedMob(18290, {
     summary = [=[
         Tusker is a large elekk located in Nagrand, west of Telaar, and northeast of Oshu'gun. She is the final requirement of Hills Like White Elekk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -3040,7 +2979,7 @@ NS.RegisterNamedMob(18290, {
 -- === END: 18290 ===
 
 -- === ENTRY: 18401 ===
--- generated: e8763dca3385
+-- generated: 4e0ad4f8d891
 NS.RegisterNamedMob(18401, {
     name = "Skra'gath",
     subtitle = "Voidcaller",
@@ -3058,7 +2997,6 @@ NS.RegisterNamedMob(18401, {
 
         Skra'gath does an AoE knockback spell-interrupt and has a chance to gain health when damaging enemies in melee. Resistant to the first school of magic used against him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Damage Reduction",
@@ -3108,7 +3046,7 @@ NS.RegisterNamedMob(18401, {
 -- === END: 18401 ===
 
 -- === ENTRY: 115647 ===
--- generated: 11ce1d40bec1
+-- generated: 88e664affa68
 NS.RegisterNamedMob(115647, {
     name = "Terra'gul",
     subtitle = "Sand elemental",
@@ -3122,7 +3060,6 @@ NS.RegisterNamedMob(115647, {
         { "Status", "Killable" },
     },
     summary = [=[Terra'gul is a sand elemental located south of Telaar, at the edge of Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181167,
@@ -3142,7 +3079,7 @@ NS.RegisterNamedMob(115647, {
 -- === END: 115647 ===
 
 -- === ENTRY: 17156 ===
--- generated: c37e33fd0b83
+-- generated: bb5b78ae822b
 NS.RegisterNamedMob(17156, {
     name = "Tortured Earth Spirit",
     subtitle = "Elemental spirit",
@@ -3163,7 +3100,6 @@ NS.RegisterNamedMob(17156, {
 
         They are visible in the Nagrand Arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13728,
@@ -3193,7 +3129,7 @@ NS.RegisterNamedMob(17156, {
 -- === END: 17156 ===
 
 -- === ENTRY: 17130 ===
--- generated: adf9235475a2
+-- generated: 321111aeaab6
 NS.RegisterNamedMob(17130, {
     name = "Talbuk Stag",
     subtitle = "Talbuk",
@@ -3209,7 +3145,6 @@ NS.RegisterNamedMob(17130, {
     summary = [=[
         Talbuk Stags are talbuks found in eastern areas of Nagrand. Several hostile stags spawn northeast of Nesingwary Safari, next to a tree, during a random event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -3231,7 +3166,7 @@ NS.RegisterNamedMob(17130, {
 -- === END: 17130 ===
 
 -- === ENTRY: 17150 ===
--- generated: d93cecc094a4
+-- generated: c4ff7e121e69
 NS.RegisterNamedMob(17150, {
     name = "Vir'aani Arcanist",
     subtitle = "Ethereal · Vir'aani",
@@ -3246,7 +3181,6 @@ NS.RegisterNamedMob(17150, {
         { "Status", "Killable" },
     },
     summary = [=[Vir'aani Arcanists are ethereals found in the Spirit Fields in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -3299,7 +3233,7 @@ NS.RegisterNamedMob(18660, {
 -- === END: 18660 ===
 
 -- === ENTRY: 17149 ===
--- generated: 00f84615ac87
+-- generated: d83bdf34692c
 NS.RegisterNamedMob(17149, {
     name = "Vir'aani Raider",
     subtitle = "Ethereal · Vir'aani",
@@ -3314,7 +3248,6 @@ NS.RegisterNamedMob(17149, {
         { "Status", "Killable" },
     },
     summary = [=[Vir'aani Raiders are ethereals found in the Spirit Fields in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15691,
@@ -3344,7 +3277,7 @@ NS.RegisterNamedMob(17149, {
 -- === END: 17149 ===
 
 -- === ENTRY: 22313 ===
--- generated: 4a8d1daba9c8
+-- generated: 3c54427c8963
 NS.RegisterNamedMob(22313, {
     name = "Rumbling Earth-Heart",
     subtitle = "Earth elemental",
@@ -3358,7 +3291,6 @@ NS.RegisterNamedMob(22313, {
         { "Status", "Killable" },
     },
     summary = [=[Rumbling Earth-Hearts are earth elementals found at the Elemental Plateau in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33840,
@@ -3377,7 +3309,7 @@ NS.RegisterNamedMob(22313, {
 -- === END: 22313 ===
 
 -- === ENTRY: 22310 ===
--- generated: 64e505f3b608
+-- generated: c6cd65a34f84
 NS.RegisterNamedMob(22310, {
     name = "Storming Wind-Ripper",
     subtitle = "Air elemental",
@@ -3393,7 +3325,6 @@ NS.RegisterNamedMob(22310, {
     summary = [=[
         Storming Wind-Rippers are air elementals found at the Elemental Plateau in Nagrand. These mobs are a good source for farming Mote of Air.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20295,
@@ -3414,7 +3345,7 @@ NS.RegisterNamedMob(22310, {
 -- === END: 22310 ===
 
 -- === ENTRY: 18334 ===
--- generated: ec4fc8234812
+-- generated: 6d1e9ff4c1cf
 NS.RegisterNamedMob(18334, {
     name = "Wild Elekk",
     subtitle = "Elekk",
@@ -3428,7 +3359,6 @@ NS.RegisterNamedMob(18334, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Elekks are elekks located throughout Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -3457,7 +3387,7 @@ NS.RegisterNamedMob(18334, {
 -- === END: 18334 ===
 
 -- === ENTRY: 18037 ===
--- generated: 6253a8ff6ae0
+-- generated: b2bdb074324c
 NS.RegisterNamedMob(18037, {
     name = "Warmaul Warlock",
     subtitle = "Ogre mage · Warmaul",
@@ -3476,7 +3406,6 @@ NS.RegisterNamedMob(18037, {
 
         Killing them will result in +10 reputation with The Mag'har.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -3503,7 +3432,7 @@ NS.RegisterNamedMob(18037, {
 -- === END: 18037 ===
 
 -- === ENTRY: 17138 ===
--- generated: 4959dbdc95f0
+-- generated: 1aaba077f706
 NS.RegisterNamedMob(17138, {
     name = "Warmaul Reaver",
     subtitle = "Ogre · Warmaul",
@@ -3522,7 +3451,6 @@ NS.RegisterNamedMob(17138, {
 
         Killing them will result in +10 reputation with The Mag'har.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -3544,7 +3472,7 @@ NS.RegisterNamedMob(17138, {
 -- === END: 17138 ===
 
 -- === ENTRY: 18413 ===
--- generated: f2f0cab94fcc
+-- generated: f2c5fec16c7a
 NS.RegisterNamedMob(18413, {
     name = "Zorbo the Advisor",
     subtitle = "Ogre mage · Warmaul",
@@ -3561,7 +3489,6 @@ NS.RegisterNamedMob(18413, {
     summary = [=[
         Zorbo the Advisor is an ogre mage residing in a cave at the Laughing Skull Ruins in the northern mountains of Nagrand. Along with his Warmaul Reavers and shaman, Zorbo has slain countless orcs and planned numerous attacks on Garadar. Warden Bullrok of Garadar considered the ogre armed, dangerous, and merciless, and thus issued a price on his head on the Garadar Bulletin Board.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12548,
@@ -3623,7 +3550,7 @@ NS.RegisterNamedMob(18536, {
 -- === END: 18536 ===
 
 -- === ENTRY: 17981 ===
--- generated: b3156f002d1b
+-- generated: d4b5e9b0426a
 NS.RegisterNamedMob(17981, {
     name = "Voidspawn",
     subtitle = "Voidwalker",
@@ -3637,7 +3564,6 @@ NS.RegisterNamedMob(17981, {
         { "Status", "Killable" },
     },
     summary = [=[Voidspawn are voidwalkers found in the Spirit Fields near the Oshu'gun in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32026,
@@ -3662,7 +3588,7 @@ NS.RegisterNamedMob(17981, {
 -- === END: 17981 ===
 
 -- === ENTRY: 18064 ===
--- generated: 9344bd669546
+-- generated: 13ff9610ab61
 NS.RegisterNamedMob(18064, {
     name = "Warmaul Shaman",
     subtitle = "Ogre mage · Warmaul",
@@ -3681,7 +3607,6 @@ NS.RegisterNamedMob(18064, {
 
         Killing them will result in +10 reputation with The Mag'har.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12548,
@@ -3715,7 +3640,7 @@ NS.RegisterNamedMob(18064, {
 -- === END: 18064 ===
 
 -- === ENTRY: 19055 ===
--- generated: d2564ea56e92
+-- generated: bb5b7fe98c31
 NS.RegisterNamedMob(19055, {
     name = "Windroc Matriarch",
     subtitle = "Windroc",
@@ -3729,7 +3654,6 @@ NS.RegisterNamedMob(19055, {
         { "Status", "Killable" },
     },
     summary = [=[Windroc Matriarch is a windroc that appears when the Mysterious Egg is messed with in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30285,
@@ -3752,7 +3676,7 @@ NS.RegisterNamedMob(19055, {
 -- === END: 19055 ===
 
 -- === ENTRY: 17139 ===
--- generated: 031269ddff28
+-- generated: ca6b51027f37
 NS.RegisterNamedMob(17139, {
     name = "Windyreed Scavenger",
     subtitle = "Lost One · Windyreed",
@@ -3767,7 +3691,6 @@ NS.RegisterNamedMob(17139, {
         { "Status", "Alive" },
     },
     summary = [=[Windyreed Scavengers are Lost Ones located in Windyreed Village in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12024,
@@ -3786,7 +3709,7 @@ NS.RegisterNamedMob(17139, {
 -- === END: 17139 ===
 
 -- === ENTRY: 17141 ===
--- generated: 07cbd6704b57
+-- generated: 218aa42b7586
 NS.RegisterNamedMob(17141, {
     name = "Windyreed Wretch",
     subtitle = "Lost One · Windyreed",
@@ -3801,7 +3724,6 @@ NS.RegisterNamedMob(17141, {
         { "Status", "Killable" },
     },
     summary = [=[Windyreed Wretches are Lost Ones located in Windyreed Village in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6278,
@@ -3820,7 +3742,7 @@ NS.RegisterNamedMob(17141, {
 -- === END: 17141 ===
 
 -- === ENTRY: 17128 ===
--- generated: bd0e0b24a759
+-- generated: 3f19301c7f29
 NS.RegisterNamedMob(17128, {
     name = "Windroc (Outland)",
     subtitle = "Windroc",
@@ -3834,7 +3756,6 @@ NS.RegisterNamedMob(17128, {
         { "Status", "Killable" },
     },
     summary = [=[Windrocs are windrocs found in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30285,
@@ -3852,7 +3773,7 @@ NS.RegisterNamedMob(17128, {
 -- === END: 17128 ===
 
 -- === ENTRY: 18065 ===
--- generated: 7b889fa52ea2
+-- generated: 9055e0458a2b
 NS.RegisterNamedMob(18065, {
     name = "Warmaul Brute",
     subtitle = "Ogre · Warmaul",
@@ -3871,7 +3792,6 @@ NS.RegisterNamedMob(18065, {
 
         Killing them will result in +10 reputation with The Mag'har
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10966,
@@ -3897,7 +3817,7 @@ NS.RegisterNamedMob(18065, {
 -- === END: 18065 ===
 
 -- === ENTRY: 18683 ===
--- generated: cb5c1e3e5a5b
+-- generated: 42168a148cd5
 NS.RegisterNamedMob(18683, {
     name = "Voidhunter Yar",
     subtitle = "Voidlord",
@@ -3911,7 +3831,6 @@ NS.RegisterNamedMob(18683, {
         { "Status", "Killable" },
     },
     summary = [=[Voidhunter Yar is a rare voidlord demon that has been spotted around Oshu'gun in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12471,
@@ -3950,7 +3869,7 @@ NS.RegisterNamedMob(18683, {
 -- === END: 18683 ===
 
 -- === ENTRY: 18402 ===
--- generated: c7e8c105ffd6
+-- generated: c1ec83860a38
 NS.RegisterNamedMob(18402, {
     name = "Warmaul Champion",
     subtitle = "Warmaul",
@@ -3963,7 +3882,6 @@ NS.RegisterNamedMob(18402, {
         { "Status", "Killable" },
     },
     summary = [=[The Warmaul Champion is a warrior that appears during the Ring of Blood event in Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31403,

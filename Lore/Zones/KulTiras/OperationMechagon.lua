@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 151812 ===
--- generated: adc0d59266e7
+-- generated: f7ebf1dc2103
 NS.RegisterNamedMob(151812, {
     name = "Detect-o-Bot",
     subtitle = "Alarm-o-bot",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(151812, {
         { "Status", "Destroyable" },
     },
     summary = [=[Detect-o-Bots are alarm-o-bots located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295130,
@@ -58,7 +57,7 @@ NS.RegisterNamedMob(153377, {
 -- === END: 153377 ===
 
 -- === ENTRY: 151657 ===
--- generated: caf4cda50b5f
+-- generated: 8e7fd68113b0
 NS.RegisterNamedMob(151657, {
     name = "Bomb Tonk",
     subtitle = "Bombling",
@@ -73,7 +72,6 @@ NS.RegisterNamedMob(151657, {
         { "Status", "Destroyable" },
     },
     summary = [=[Bomb Tonks are bomblings located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301088,
@@ -113,7 +111,7 @@ NS.RegisterNamedMob(145185, {
 -- === END: 145185 ===
 
 -- === ENTRY: 144303 ===
--- generated: 05b70d804dfa
+-- generated: acd62719b01c
 NS.RegisterNamedMob(144303, {
     name = "G.U.A.R.D.",
     subtitle = "Mechanical wolf",
@@ -127,7 +125,6 @@ NS.RegisterNamedMob(144303, {
         { "Status", "Destroyable" },
     },
     summary = [=[G.U.A.R.D. is a mechanical wolf located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294107,
@@ -145,7 +142,7 @@ NS.RegisterNamedMob(144303, {
 -- === END: 144303 ===
 
 -- === ENTRY: 151613 ===
--- generated: 4e76f24161eb
+-- generated: 62cfce043663
 NS.RegisterNamedMob(151613, {
     name = "Anti-Personnel Squirrel",
     subtitle = "Mechanical squirrel",
@@ -161,7 +158,6 @@ NS.RegisterNamedMob(151613, {
     summary = [=[
         Anti-Personnel Squirrels are mechanical squirrels summoned by Mechagon Tinkerer in Operation: Mechagon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293861,
@@ -247,7 +243,7 @@ NS.RegisterNamedMob(154797, {
 -- === END: 154797 ===
 
 -- === ENTRY: 150159 ===
--- generated: d2eacebdcdaa
+-- generated: 42d582acee1d
 NS.RegisterNamedMob(150159, {
     name = "King Gobbamak",
     subtitle = "Trogg · Scrapbone",
@@ -262,7 +258,6 @@ NS.RegisterNamedMob(150159, {
         { "Status", "Killable" },
     },
     summary = [=[King Gobbamak is a trogg found at the Scrapbone Den during Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297254,
@@ -408,7 +403,7 @@ NS.RegisterNamedMob(154782, {
 -- === END: 154782 ===
 
 -- === ENTRY: 150396 ===
--- generated: f3ee334c08c6
+-- generated: b3e9848c8377
 NS.RegisterNamedMob(150396, {
     name = "Aerial Unit R-21/X",
     subtitle = "Aerial unit · Arcforged",
@@ -423,7 +418,6 @@ NS.RegisterNamedMob(150396, {
         { "Status", "Destroyable" },
     },
     summary = [=[Aerial Unit R-21/X is an aerial unit located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291626,
@@ -463,7 +457,7 @@ NS.RegisterNamedMob(150396, {
 -- === END: 150396 ===
 
 -- === ENTRY: 151476 ===
--- generated: 771133656452
+-- generated: 361207c1a025
 NS.RegisterNamedMob(151476, {
     name = "Blastatron X-80",
     subtitle = "Mechano-tank",
@@ -477,7 +471,6 @@ NS.RegisterNamedMob(151476, {
         { "Status", "Destroyable" },
     },
     summary = [=[Blastatron X-80 is a mechano-tank located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295169,
@@ -533,7 +526,7 @@ NS.RegisterNamedMob(154790, {
 -- === END: 154790 ===
 
 -- === ENTRY: 144298 ===
--- generated: 10416302755f
+-- generated: 7b04c151fa6e
 NS.RegisterNamedMob(144298, {
     name = "Defense Bot Mk III",
     subtitle = "Gnomebot",
@@ -548,7 +541,6 @@ NS.RegisterNamedMob(144298, {
         { "Status", "Destroyable" },
     },
     summary = [=[Defense Bot Mk III are gnomebots located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294195,
@@ -576,7 +568,7 @@ NS.RegisterNamedMob(144298, {
 -- === END: 144298 ===
 
 -- === ENTRY: 150195 ===
--- generated: 3998738eda19
+-- generated: b1d6d42e6f1a
 NS.RegisterNamedMob(150195, {
     name = "Gnome-Eating Slime",
     subtitle = "Ooze",
@@ -592,7 +584,6 @@ NS.RegisterNamedMob(150195, {
     summary = [=[
         Gnome-Eating Slimes are oozelings located at the Outflow in Operation: Mechagon. Upon death, they burst into a group of Gnome-Eating Droplets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300818,
@@ -606,7 +597,7 @@ NS.RegisterNamedMob(150195, {
 -- === END: 150195 ===
 
 -- === ENTRY: 154663 ===
--- generated: 9eaa5120eef9
+-- generated: 37aeba6cd75b
 NS.RegisterNamedMob(154663, {
     name = "Gnome-Eating Droplet",
     subtitle = "Ooze",
@@ -622,7 +613,6 @@ NS.RegisterNamedMob(154663, {
     summary = [=[
         Gnome-Eating Droplets are oozelings located at the Outflow in Operation: Mechagon. A group of them will spawn upon the death of a Gnome-Eating Slime.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300818,
@@ -797,7 +787,7 @@ NS.RegisterNamedMob(144248, {
 -- === END: 144248 ===
 
 -- === ENTRY: 150297 ===
--- generated: 50b9e1da4880
+-- generated: 18a6640314de
 NS.RegisterNamedMob(150297, {
     name = "Mechagon Renormalizer",
     subtitle = "Mechagon mechagnome",
@@ -811,7 +801,6 @@ NS.RegisterNamedMob(150297, {
         { "Status", "Killable" },
     },
     summary = [=[Mechagon Renormalizers are Mechagon mechagnomes located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301629,
@@ -832,7 +821,7 @@ NS.RegisterNamedMob(150297, {
 -- === END: 150297 ===
 
 -- === ENTRY: 144294 ===
--- generated: 292b5d6fcaaf
+-- generated: 50171b02dd54
 NS.RegisterNamedMob(144294, {
     name = "Mechagon Tinkerer",
     subtitle = "Mechagon mechagnome",
@@ -846,7 +835,6 @@ NS.RegisterNamedMob(144294, {
         { "Status", "Killable" },
     },
     summary = [=[Mechagon Tinkerer is a Mechagon mechagnomes located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293854,
@@ -869,7 +857,7 @@ NS.RegisterNamedMob(144294, {
 -- === END: 144294 ===
 
 -- === ENTRY: 155157 ===
--- generated: 7614ca9ef040
+-- generated: 77734fd18e13
 NS.RegisterNamedMob(155157, {
     name = "HK-8 Aerial Oppression Unit (tactics)",
     subtitle = "Aerial unit · Arcforged",
@@ -885,7 +873,6 @@ NS.RegisterNamedMob(155157, {
         { "Status", "Destroyable" },
     },
     summary = [=[The HK-8 Aerial Oppression Unit can be found at the Junkwatt Depot during Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Annihilation Blast",
@@ -983,7 +970,7 @@ NS.RegisterNamedMob(155157, {
 -- === END: 155157 ===
 
 -- === ENTRY: 150293 ===
--- generated: a16e67e0df3b
+-- generated: 8c6b1431a773
 NS.RegisterNamedMob(150293, {
     name = "Mechagon Prowler",
     subtitle = "Mechanocat",
@@ -997,7 +984,6 @@ NS.RegisterNamedMob(150293, {
         { "Status", "Killable" },
     },
     summary = [=[Mechagon Prowlers are mechanocats located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301712,
@@ -1017,7 +1003,7 @@ NS.RegisterNamedMob(150293, {
 -- === END: 150293 ===
 
 -- === ENTRY: 154817 ===
--- generated: 09985b11b353
+-- generated: d415ce8bbc8a
 NS.RegisterNamedMob(154817, {
     name = "King Mechagon (tactics)",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -1035,7 +1021,6 @@ NS.RegisterNamedMob(154817, {
     summary = [=[
         King Mechagon is the ruler of the ancient lost city of Mechagon. He has a vision to return anyone of flesh into more pure robotic parts and it will be up to champions to put a stop on his plans. Piloting a giant death robot, Mechagon serves as the final boss of Operation: Mechagon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291974,
@@ -1091,7 +1076,7 @@ NS.RegisterNamedMob(154817, {
 -- === END: 154817 ===
 
 -- === ENTRY: 150276 ===
--- generated: e983d54a829b
+-- generated: bb599cfe608d
 NS.RegisterNamedMob(150276, {
     name = "Heavy Scrapbot",
     subtitle = "Gnomebot",
@@ -1105,7 +1090,6 @@ NS.RegisterNamedMob(150276, {
         { "Status", "Destroyable" },
     },
     summary = [=[Heavy Scrapbots are gnomebots located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300177,
@@ -1160,7 +1144,7 @@ NS.RegisterNamedMob("naeno_megacrash", {
 -- === END: naeno_megacrash ===
 
 -- === ENTRY: 150292 ===
--- generated: 27f6c97b7410
+-- generated: 0ea350019918
 NS.RegisterNamedMob(150292, {
     name = "Mechagon Cavalry",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -1175,7 +1159,6 @@ NS.RegisterNamedMob(150292, {
         { "Status", "Killable" },
     },
     summary = [=[Mechagon Cavalry are Mechagon mechagnomes located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301681,
@@ -1198,7 +1181,7 @@ NS.RegisterNamedMob(150292, {
 -- === END: 150292 ===
 
 -- === ENTRY: 152033 ===
--- generated: 07b58587642d
+-- generated: 18c12ded37d2
 NS.RegisterNamedMob(152033, {
     name = "Inconspicuous Plant",
     subtitle = "Named Creature",
@@ -1210,7 +1193,6 @@ NS.RegisterNamedMob(152033, {
         { "Status", "Killable" },
     },
     summary = [=[Inconspicuous Plant is located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294855,
@@ -1231,7 +1213,7 @@ NS.RegisterNamedMob(152033, {
 -- === END: 152033 ===
 
 -- === ENTRY: 151773 ===
--- generated: 4fad4fa02f71
+-- generated: 2284c3935365
 NS.RegisterNamedMob(151773, {
     name = "Junkyard D.0.G.",
     subtitle = "Mechanical wolf",
@@ -1245,7 +1227,6 @@ NS.RegisterNamedMob(151773, {
         { "Status", "Killable" },
     },
     summary = [=[Junkyard D.0.G. are mechanical wolves located in the Under Junk in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294180,
@@ -1264,7 +1245,7 @@ NS.RegisterNamedMob(151773, {
 -- === END: 151773 ===
 
 -- === ENTRY: 144295 ===
--- generated: d39f3d2b3fa5
+-- generated: 9c747e7c0cc2
 NS.RegisterNamedMob(144295, {
     name = "Mechagon Mechanic",
     subtitle = "Mechagon mechagnome",
@@ -1278,7 +1259,6 @@ NS.RegisterNamedMob(144295, {
         { "Status", "Killable" },
     },
     summary = [=[Mechagon Mechanics are Mechagon mechagnomes located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293930,
@@ -1297,7 +1277,7 @@ NS.RegisterNamedMob(144295, {
 -- === END: 144295 ===
 
 -- === ENTRY: 144301 ===
--- generated: b7f4ec220ac0
+-- generated: 1117bc24a8b0
 NS.RegisterNamedMob(144301, {
     name = "Living Waste",
     subtitle = "Ooze",
@@ -1311,7 +1291,6 @@ NS.RegisterNamedMob(144301, {
         { "Status", "Killable" },
     },
     summary = [=[Living Wastes are oozes located in the Under Junk in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294349,
@@ -1325,7 +1304,7 @@ NS.RegisterNamedMob(144301, {
 -- === END: 144301 ===
 
 -- === ENTRY: 150250 ===
--- generated: 0382b4ebff87
+-- generated: 733ee95322f4
 NS.RegisterNamedMob(150250, {
     name = "Pistonhead Blaster",
     subtitle = "Mechagon mechagnome · Pistonheads",
@@ -1340,7 +1319,6 @@ NS.RegisterNamedMob(150250, {
         { "Status", "Killable" },
     },
     summary = [=[Pistonhead Blaster is a Mechagon mechagnome located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299496,
@@ -1409,7 +1387,7 @@ NS.RegisterNamedMob(144244, {
 -- === END: 144244 ===
 
 -- === ENTRY: 150160 ===
--- generated: 785104108871
+-- generated: c93ee5e2cbed
 NS.RegisterNamedMob(150160, {
     name = "Scrapbone Bully",
     subtitle = "Trogg · Scrapbone",
@@ -1424,7 +1402,6 @@ NS.RegisterNamedMob(150160, {
         { "Status", "Killable" },
     },
     summary = [=[Scrapbone Bullies are troggs located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300414,
@@ -1450,7 +1427,7 @@ NS.RegisterNamedMob(150160, {
 -- === END: 150160 ===
 
 -- === ENTRY: 151659 ===
--- generated: fb68ade46336
+-- generated: a397a5c8917e
 NS.RegisterNamedMob(151659, {
     name = "Rocket Tonk",
     subtitle = "Clockwork robot · Arcforged",
@@ -1465,7 +1442,6 @@ NS.RegisterNamedMob(151659, {
         { "Status", "Destroyable" },
     },
     summary = [=[Rocket Tonks are clockwork robots located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294103,
@@ -1483,7 +1459,7 @@ NS.RegisterNamedMob(151659, {
 -- === END: 151659 ===
 
 -- === ENTRY: 151658 ===
--- generated: 8bf9cec79c0e
+-- generated: 06f307fd7206
 NS.RegisterNamedMob(151658, {
     name = "Strider Tonk",
     subtitle = "Mechanostrider · Arcforged",
@@ -1499,7 +1475,6 @@ NS.RegisterNamedMob(151658, {
         { "Status", "Destroyable" },
     },
     summary = [=[Strider Tonks are mechanostriders located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294061,
@@ -1519,7 +1494,7 @@ NS.RegisterNamedMob(151658, {
 -- === END: 151658 ===
 
 -- === ENTRY: 151579 ===
--- generated: 9929acaa11c5
+-- generated: 06ba4d118290
 NS.RegisterNamedMob(151579, {
     name = "Shield Generator",
     subtitle = "Named Creature",
@@ -1530,7 +1505,6 @@ NS.RegisterNamedMob(151579, {
         { "Location", "Operation: Mechagon" },
     },
     summary = [=[Shield Generators are located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293724,
@@ -1546,7 +1520,7 @@ NS.RegisterNamedMob(151579, {
 -- === END: 151579 ===
 
 -- === ENTRY: 144296 ===
--- generated: 65ba89b09bf5
+-- generated: 067a2ea8478b
 NS.RegisterNamedMob(144296, {
     name = "Spider Tank",
     subtitle = "Mechano-tank · Arcforged",
@@ -1561,7 +1535,6 @@ NS.RegisterNamedMob(144296, {
         { "Status", "Killable" },
     },
     summary = [=[Spider Tanks are mechano-tanks located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294015,
@@ -1584,7 +1557,7 @@ NS.RegisterNamedMob(144296, {
 -- === END: 144296 ===
 
 -- === ENTRY: 150254 ===
--- generated: c725fa339cae
+-- generated: 8730a7ef1070
 NS.RegisterNamedMob(150254, {
     name = "Scraphound",
     subtitle = "Mechanical wolf · Arcforged",
@@ -1600,7 +1573,6 @@ NS.RegisterNamedMob(150254, {
         { "Status", "Destroyable" },
     },
     summary = [=[Scraphounds are mechanical wolves located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299475,
@@ -1688,7 +1660,7 @@ NS.RegisterNamedMob("pistonhead_recycler", {
 -- === END: pistonhead_recycler ===
 
 -- === ENTRY: 144249 ===
--- generated: 90faf3a65fb8
+-- generated: e78e30dacac7
 NS.RegisterNamedMob(144249, {
     name = "Omega Buster",
     subtitle = "Robot · Arcforged",
@@ -1705,7 +1677,6 @@ NS.RegisterNamedMob(144249, {
     summary = [=[
         Omega Buster is a Mechagon Reaver used by King Mechagon in the fight at the end of Operation: Mechagon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292264,
@@ -1735,7 +1706,7 @@ NS.RegisterNamedMob(144249, {
 -- === END: 144249 ===
 
 -- === ENTRY: 150146 ===
--- generated: 231a427b50e0
+-- generated: 5bb701f141be
 NS.RegisterNamedMob(150146, {
     name = "Scrapbone Shaman",
     subtitle = "Trogg · Scrapbone",
@@ -1750,7 +1721,6 @@ NS.RegisterNamedMob(150146, {
         { "Status", "Killable" },
     },
     summary = [=[Scrapbone Shaman are troggs located at the Scrapbone Den in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300436,
@@ -1769,7 +1739,7 @@ NS.RegisterNamedMob(150146, {
 -- === END: 150146 ===
 
 -- === ENTRY: 236033 ===
--- generated: 011f3fa76f2a
+-- generated: 9901f827f07c
 NS.RegisterNamedMob(236033, {
     name = "Metal Gunk",
     subtitle = "Ooze",
@@ -1783,7 +1753,6 @@ NS.RegisterNamedMob(236033, {
         { "Status", "Killable" },
     },
     summary = [=[Metal Gunks are oozes found at the Under Junk in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1215412,
@@ -1799,7 +1768,7 @@ NS.RegisterNamedMob(236033, {
 -- === END: 236033 ===
 
 -- === ENTRY: 155645 ===
--- generated: 8bd364bb0adc
+-- generated: 9843b0b5d51f
 NS.RegisterNamedMob(155645, {
     name = "Walkie Shockie X2",
     subtitle = "Microbot · Arcforged",
@@ -1814,7 +1783,6 @@ NS.RegisterNamedMob(155645, {
         { "Status", "Killable" },
     },
     summary = [=[Walkie Shockie X2 is a microbot located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302384,
@@ -1837,7 +1805,7 @@ NS.RegisterNamedMob(155645, {
 -- === END: 155645 ===
 
 -- === ENTRY: 155760 ===
--- generated: 458c5256a04c
+-- generated: 13e48aa875d6
 NS.RegisterNamedMob(155760, {
     name = "Tank Buster MK2",
     subtitle = "Gnomebot · Arcforged",
@@ -1852,7 +1820,6 @@ NS.RegisterNamedMob(155760, {
         { "Status", "Destroyable" },
     },
     summary = [=[Tank Buster MK2 is a gnomebot located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303885,
@@ -1875,7 +1842,7 @@ NS.RegisterNamedMob(155760, {
 -- === END: 155760 ===
 
 -- === ENTRY: 152703 ===
--- generated: f5f965a5a180
+-- generated: 45d975a6935f
 NS.RegisterNamedMob(152703, {
     name = "Walkie Shockie X1",
     subtitle = "Microbot · Arcforged",
@@ -1891,7 +1858,6 @@ NS.RegisterNamedMob(152703, {
         { "Status", "Killable" },
     },
     summary = [=[Walkie Shockie X1 is a microbot located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302384,
@@ -1916,7 +1882,7 @@ NS.RegisterNamedMob(152703, {
 -- === END: 152703 ===
 
 -- === ENTRY: 154758 ===
--- generated: 55ade3df3f06
+-- generated: 8a6ffc857533
 NS.RegisterNamedMob(154758, {
     name = "Toxic Monstrosity",
     subtitle = "Ooze",
@@ -1931,7 +1897,6 @@ NS.RegisterNamedMob(154758, {
         { "Status", "Killable" },
     },
     summary = [=[Toxic Monstrosity are sludge oozes located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300687,
@@ -1955,7 +1920,7 @@ NS.RegisterNamedMob(154758, {
 -- === END: 154758 ===
 
 -- === ENTRY: 150295 ===
--- generated: e8db69f64283
+-- generated: ace430c0a7d9
 NS.RegisterNamedMob(150295, {
     name = "Tank Buster MK1",
     subtitle = "Gnomebot · Arcforged",
@@ -1970,7 +1935,6 @@ NS.RegisterNamedMob(150295, {
         { "Status", "Destroyable" },
     },
     summary = [=[Tank Buster MK1 is a gnomebot located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302274,
@@ -1991,7 +1955,7 @@ NS.RegisterNamedMob(150295, {
 -- === END: 150295 ===
 
 -- === ENTRY: 144299 ===
--- generated: b9516335cd2a
+-- generated: 3771bf181253
 NS.RegisterNamedMob(144299, {
     name = "Workshop Defender",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -2006,7 +1970,6 @@ NS.RegisterNamedMob(144299, {
         { "Status", "Killable" },
     },
     summary = [=[Workshop Defenders are Mechagon mechagnomes located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293670,
@@ -2057,7 +2020,7 @@ NS.RegisterNamedMob(155407, {
 -- === END: 155407 ===
 
 -- === ENTRY: 150253 ===
--- generated: c897683fb7bf
+-- generated: 546946700d80
 NS.RegisterNamedMob(150253, {
     name = "Weaponized Crawler",
     subtitle = "Mechano-tank · Arcforged",
@@ -2072,7 +2035,6 @@ NS.RegisterNamedMob(150253, {
         { "Status", "Killable" },
     },
     summary = [=[Weaponized Crawlers are mechano-tanks located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300188,
@@ -2095,7 +2057,7 @@ NS.RegisterNamedMob(150253, {
 -- === END: 150253 ===
 
 -- === ENTRY: 144293 ===
--- generated: 3dcf37c6e8e2
+-- generated: cdd8c6a407ea
 NS.RegisterNamedMob(144293, {
     name = "Waste Processing Unit",
     subtitle = "Extractor",
@@ -2109,7 +2071,6 @@ NS.RegisterNamedMob(144293, {
         { "Status", "Killable" },
     },
     summary = [=[Waste Processing Units are extractors located in the Under Junk in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294324,
@@ -2140,7 +2101,7 @@ NS.RegisterNamedMob(144293, {
 -- === END: 144293 ===
 
 -- === ENTRY: 150169 ===
--- generated: 6eded4e4cd7a
+-- generated: b8427e153c1a
 NS.RegisterNamedMob(150169, {
     name = "Toxic Lurker (Operation: Mechagon)",
     subtitle = "Mistlurker",
@@ -2154,7 +2115,6 @@ NS.RegisterNamedMob(150169, {
         { "Status", "Killable" },
     },
     summary = [=[Toxic Lurkers are mistlurkers located at the Outflow in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300650,

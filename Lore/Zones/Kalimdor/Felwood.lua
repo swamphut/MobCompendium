@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 7154 ===
--- generated: b4bd2e96f5de
+-- generated: 6834fb59802a
 NS.RegisterNamedMob(7154, {
     name = "Deadwood Gardener",
     subtitle = "Furbolg · Deadwood tribe",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(7154, {
         { "Status", "Killable" },
     },
     summary = [=[Deadwood Gardeners are furbolgs found in Deadwood Village in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13583,
@@ -60,7 +59,7 @@ NS.RegisterNamedMob(7154, {
 -- === END: 7154 ===
 
 -- === ENTRY: 7153 ===
--- generated: 22b680a0bfe8
+-- generated: fd11c6155946
 NS.RegisterNamedMob(7153, {
     name = "Deadwood Warrior",
     subtitle = "Furbolg · Deadwood tribe",
@@ -75,7 +74,6 @@ NS.RegisterNamedMob(7153, {
         { "Status", "Killable" },
     },
     summary = [=[Deadwood Warriors are furbolgs found in Deadwood Village in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13583,
@@ -111,7 +109,7 @@ NS.RegisterNamedMob(7153, {
 -- === END: 7153 ===
 
 -- === ENTRY: 50905 ===
--- generated: c58b70c488cb
+-- generated: 328327d84fa6
 NS.RegisterNamedMob(50905, {
     name = "Cida",
     subtitle = "Wasp",
@@ -124,7 +122,6 @@ NS.RegisterNamedMob(50905, {
         { "Location", "Whisperwind Grove, Felwood" },
     },
     summary = [=[Cida is a rare wasp that can be found near Whisperwind Grove in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32330,
@@ -140,7 +137,7 @@ NS.RegisterNamedMob(50905, {
 -- === END: 50905 ===
 
 -- === ENTRY: 7155 ===
--- generated: 5a8a8c21e567
+-- generated: 60c4cf724087
 NS.RegisterNamedMob(7155, {
     name = "Deadwood Pathfinder",
     subtitle = "Furbolg · Deadwood tribe",
@@ -155,7 +152,6 @@ NS.RegisterNamedMob(7155, {
         { "Status", "Killable" },
     },
     summary = [=[Deadwood Pathfinders are furbolgs found in Deadwood Village in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13583,
@@ -198,7 +194,7 @@ NS.RegisterNamedMob(7155, {
 -- === END: 7155 ===
 
 -- === ENTRY: 50362 ===
--- generated: 906b8d33a850
+-- generated: 4e724bda4d8f
 NS.RegisterNamedMob(50362, {
     name = "Blackbog the Fang",
     subtitle = "Nether Ray",
@@ -212,7 +208,6 @@ NS.RegisterNamedMob(50362, {
         { "Status", "Killable" },
     },
     summary = [=[Blackbog the Fang is a rare nether ray found at Jaedenar in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17008,
@@ -238,7 +233,7 @@ NS.RegisterNamedMob(50362, {
 -- === END: 50362 ===
 
 -- === ENTRY: 14340 ===
--- generated: a3a986bf05b3
+-- generated: e7e46e5e4074
 NS.RegisterNamedMob(14340, {
     name = "Alshirr Banebreath",
     subtitle = "Satyr · Jadefire",
@@ -253,7 +248,6 @@ NS.RegisterNamedMob(14340, {
         { "Status", "Killable" },
     },
     summary = [=[Alshirr Banebreath is a rare mob satyr at Jadefire Glen in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -304,7 +298,7 @@ NS.RegisterNamedMob(8956, {
 -- === END: 8956 ===
 
 -- === ENTRY: 14339 ===
--- generated: bbbd1868243b
+-- generated: 1d69f32db28f
 NS.RegisterNamedMob(14339, {
     name = "Death Howl",
     subtitle = "Worg",
@@ -318,7 +312,6 @@ NS.RegisterNamedMob(14339, {
         { "Status", "Killable" },
     },
     summary = [=[Death Howl is a rare mob worg in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75355,
@@ -346,7 +339,7 @@ NS.RegisterNamedMob(14339, {
 -- === END: 14339 ===
 
 -- === ENTRY: 47675 ===
--- generated: d9912e486d61
+-- generated: b521cce125db
 NS.RegisterNamedMob(47675, {
     name = "Bloodvenom Slimeslave",
     subtitle = "Tauren",
@@ -362,7 +355,6 @@ NS.RegisterNamedMob(47675, {
     summary = [=[
         Bloodvenom Slimeslaves can be found at Bloodvenom Post in Felwood. They were the former inhabitants and guards of the Post, mutated by the experiments of Winna Hazzard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9459,
@@ -385,7 +377,7 @@ NS.RegisterNamedMob(47675, {
 -- === END: 47675 ===
 
 -- === ENTRY: 7158 ===
--- generated: 3adf4cf86ab0
+-- generated: 7700a98b3651
 NS.RegisterNamedMob(7158, {
     name = "Deadwood Shaman",
     subtitle = "Furbolg · Deadwood tribe",
@@ -400,7 +392,6 @@ NS.RegisterNamedMob(7158, {
         { "Status", "Killable" },
     },
     summary = [=[Deadwood Shaman are furbolgs found in Felpaw Village in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -447,7 +438,7 @@ NS.RegisterNamedMob(7158, {
 -- === END: 7158 ===
 
 -- === ENTRY: 7157 ===
--- generated: 3dc45eee433c
+-- generated: 6f0a89e77647
 NS.RegisterNamedMob(7157, {
     name = "Deadwood Avenger",
     subtitle = "Furbolg · Deadwood tribe",
@@ -462,7 +453,6 @@ NS.RegisterNamedMob(7157, {
         { "Status", "Killable" },
     },
     summary = [=[Deadwood Avengers are furbolgs found in Felpaw Village in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13583,
@@ -522,7 +512,7 @@ NS.RegisterNamedMob(7086, {
 -- === END: 7086 ===
 
 -- === ENTRY: 8958 ===
--- generated: 433eca3d2079
+-- generated: bc41a1ee9667
 NS.RegisterNamedMob(8958, {
     name = "Angerclaw Mauler",
     subtitle = "Bear",
@@ -536,7 +526,6 @@ NS.RegisterNamedMob(8958, {
         { "Status", "Killable" },
     },
     summary = [=[Angerclaw Maulers are brown plagued bears found in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -555,7 +544,7 @@ NS.RegisterNamedMob(8958, {
 -- === END: 8958 ===
 
 -- === ENTRY: 9462 ===
--- generated: 05e119f96c04
+-- generated: df9fcbd0d4a4
 NS.RegisterNamedMob(9462, {
     name = "Chieftain Bloodmaw",
     subtitle = "Furbolg · Deadwood tribe",
@@ -574,7 +563,6 @@ NS.RegisterNamedMob(9462, {
 
         Slaying him rewards 60 reputation points with Timbermaw Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15117,
@@ -607,7 +595,7 @@ NS.RegisterNamedMob(9462, {
 -- === END: 9462 ===
 
 -- === ENTRY: 7156 ===
--- generated: c9aa69c467d4
+-- generated: 75c38e8e9011
 NS.RegisterNamedMob(7156, {
     name = "Deadwood Den Watcher",
     subtitle = "Furbolg · Deadwood tribe",
@@ -626,7 +614,6 @@ NS.RegisterNamedMob(7156, {
 
         When at half health, the Watcher will call for help amongst its Deadwood brethren.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13583,
@@ -652,7 +639,7 @@ NS.RegisterNamedMob(7156, {
 -- === END: 7156 ===
 
 -- === ENTRY: 210611 ===
--- generated: 715cf6a85b5d
+-- generated: 910adc06bba8
 NS.RegisterNamedMob(210611, {
     name = "Darnassian Sentinel (Felwood)",
     subtitle = "Night elf · Sentinels, Darnassus",
@@ -670,7 +657,6 @@ NS.RegisterNamedMob(210611, {
     summary = [=[
         Darnassian Sentinels are night elves located in Shadow Hold in Felwood during the Heritage of the Kaldorei. They are being tormented by Cultist Nethus and transform into Twisted Satyrs on attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183678,
@@ -690,7 +676,7 @@ NS.RegisterNamedMob(210611, {
 -- === END: 210611 ===
 
 -- === ENTRY: 48352 ===
--- generated: 2c3c0364cfe4
+-- generated: 6ad129b6f55f
 NS.RegisterNamedMob(48352, {
     name = "Grolvitar the Everburning",
     subtitle = "Unbound fire elemental",
@@ -705,7 +691,6 @@ NS.RegisterNamedMob(48352, {
     summary = [=[
         Grolvitar the Everburning is a fire elemental on fire located at the Irontree Clearing in the Felwood. He was created from the explosives of Irontree Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13729,
@@ -770,7 +755,7 @@ NS.RegisterNamedMob(8960, {
 -- === END: 8960 ===
 
 -- === ENTRY: 7104 ===
--- generated: aad9795211e1
+-- generated: ba4ffcbddcea
 NS.RegisterNamedMob(7104, {
     name = "Dessecus",
     subtitle = "Bog beast",
@@ -784,7 +769,6 @@ NS.RegisterNamedMob(7104, {
         { "Status", "Killable" },
     },
     summary = [=[Dessecus is a rare bog beast found in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -879,7 +863,7 @@ NS.RegisterNamedMob(8961, {
 -- === END: 8961 ===
 
 -- === ENTRY: 107595 ===
--- generated: 1f01a4e742ba
+-- generated: 3dbeedf127c8
 NS.RegisterNamedMob(107595, {
     name = "Grimrot",
     subtitle = "Bear",
@@ -894,7 +878,6 @@ NS.RegisterNamedMob(107595, {
         { "Status", "Killable" },
     },
     summary = [=[Grimrot is a bear located at the Bloodvenom Post in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87187,
@@ -962,7 +945,7 @@ NS.RegisterNamedMob(8959, {
 -- === END: 8959 ===
 
 -- === ENTRY: 48455 ===
--- generated: 21bf035d5bd0
+-- generated: 07b3c1fce5cf
 NS.RegisterNamedMob(48455, {
     name = "Felrot Courser",
     subtitle = "Deer",
@@ -976,7 +959,6 @@ NS.RegisterNamedMob(48455, {
         { "Status", "Killable" },
     },
     summary = [=[Felrot Courser are deer located south of Whisperwind Grove in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -994,7 +976,7 @@ NS.RegisterNamedMob(48455, {
 -- === END: 48455 ===
 
 -- === ENTRY: 51046 ===
--- generated: e9728c5425cb
+-- generated: 2f2f87c8e7c7
 NS.RegisterNamedMob(51046, {
     name = "Fidonis",
     subtitle = "Darkhound",
@@ -1008,7 +990,6 @@ NS.RegisterNamedMob(51046, {
         { "Status", "Killable" },
     },
     summary = [=[Fidonis is a rare darkhound that can be found to the east of Bloodvenom Post in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5781,
@@ -1043,7 +1024,7 @@ NS.RegisterNamedMob(47800, {
 -- === END: 47800 ===
 
 -- === ENTRY: 210694 ===
--- generated: 3851e04e4334
+-- generated: 3394b707b771
 NS.RegisterNamedMob(210694, {
     name = "Feltouched Ancient",
     subtitle = "Corrupted ancient · Lord Hel'nurath",
@@ -1058,7 +1039,6 @@ NS.RegisterNamedMob(210694, {
         { "Status", "Killable" },
     },
     summary = [=[Feltouched Ancients are fel-corrupted ancients located in Jaedenar in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401361,
@@ -1105,7 +1085,7 @@ NS.RegisterNamedMob(51017, {
 -- === END: 51017 ===
 
 -- === ENTRY: 9878 ===
--- generated: 8ac3c660a889
+-- generated: 949fa0a5d2a5
 NS.RegisterNamedMob(9878, {
     name = "Entropic Beast",
     subtitle = "Entropic elemental",
@@ -1119,7 +1099,6 @@ NS.RegisterNamedMob(9878, {
         { "Status", "Killable" },
     },
     summary = [=[Entropic Beasts are entropic elementals found in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15661,
@@ -1141,7 +1120,7 @@ NS.RegisterNamedMob(9878, {
 -- === END: 9878 ===
 
 -- === ENTRY: 50925 ===
--- generated: 719c5c2e508e
+-- generated: 3e5dd5bf1826
 NS.RegisterNamedMob(50925, {
     name = "Grovepaw",
     subtitle = "Worg",
@@ -1154,7 +1133,6 @@ NS.RegisterNamedMob(50925, {
         { "Location", "Ruins of Constellas, Felwood" },
     },
     summary = [=[Grovepaw is a rare worg that can be found near the Ruins of Constellas in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5781,
@@ -1168,7 +1146,7 @@ NS.RegisterNamedMob(50925, {
 -- === END: 50925 ===
 
 -- === ENTRY: 50833 ===
--- generated: 1b81ed476574
+-- generated: e0e15a302825
 NS.RegisterNamedMob(50833, {
     name = "Duskcoat",
     subtitle = "Nightsaber",
@@ -1182,7 +1160,6 @@ NS.RegisterNamedMob(50833, {
         { "Status", "Killable" },
     },
     summary = [=[Duskcoat is a rare nightsaber found just to the west of Whisperwind Grove in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -1196,7 +1173,7 @@ NS.RegisterNamedMob(50833, {
 -- === END: 50833 ===
 
 -- === ENTRY: 9517 ===
--- generated: efa985653ea8
+-- generated: d6d78dcfe9e9
 NS.RegisterNamedMob(9517, {
     name = "Shadow Lord Fel'dan",
     subtitle = "Fel orc · Shadow Council",
@@ -1213,7 +1190,6 @@ NS.RegisterNamedMob(9517, {
     summary = [=[
         Shadow Lord Fel'dan is an orc found in Shadow Hold in Felwood. He uses his succubi to brainwash mortals into serving him or to lure them in so that he can sacrifice them to his demonic masters with whom he made pacts. He eventually became a fel orc, and was said to be "more demon than orc".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38401,
@@ -1246,7 +1222,7 @@ NS.RegisterNamedMob(9517, {
 -- === END: 9517 ===
 
 -- === ENTRY: 205919 ===
--- generated: 5a0f54f42506
+-- generated: 5dc983bc5923
 NS.RegisterNamedMob(205919, {
     name = "Feltouched Conjurer",
     subtitle = "Satyr · Lord Hel'nurath",
@@ -1263,7 +1239,6 @@ NS.RegisterNamedMob(205919, {
     summary = [=[
         Feltouched Conjurers are satyrs located in Jaedenar in Felwood. Using Incanter's Tome on their corpses frees Spectral Sentinels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419370,
@@ -1291,7 +1266,7 @@ NS.RegisterNamedMob(205919, {
 -- === END: 205919 ===
 
 -- === ENTRY: 205918 ===
--- generated: 475fc8a214f6
+-- generated: 9cd1930f2a7b
 NS.RegisterNamedMob(205918, {
     name = "Feltouched Trickster",
     subtitle = "Satyr · Lord Hel'nurath",
@@ -1308,7 +1283,6 @@ NS.RegisterNamedMob(205918, {
     summary = [=[
         Feltouched Tricksters are satyrs located in Jaedenar in Felwood. Using Incanter's Tome on their corpses frees Spectral Sentinels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183678,
@@ -1336,7 +1310,7 @@ NS.RegisterNamedMob(205918, {
 -- === END: 205918 ===
 
 -- === ENTRY: 210700 ===
--- generated: a3f08f87318e
+-- generated: e3d7a0b58626
 NS.RegisterNamedMob(210700, {
     name = "Felborn Imp",
     subtitle = "Imp · Lord Hel'nurath",
@@ -1351,7 +1325,6 @@ NS.RegisterNamedMob(210700, {
         { "Status", "Killable" },
     },
     summary = [=[Felborn Imps are imps located in Jaedenar in Felwood during the Heritage of the Kaldorei.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418436,
@@ -1372,7 +1345,7 @@ NS.RegisterNamedMob(210700, {
 -- === END: 210700 ===
 
 -- === ENTRY: 7108 ===
--- generated: d3ae80716ae6
+-- generated: 97e239597140
 NS.RegisterNamedMob(7108, {
     name = "Jadefire Betrayer",
     subtitle = "Satyr · Jadefire",
@@ -1386,7 +1359,6 @@ NS.RegisterNamedMob(7108, {
         { "Location", "Felwood" },
     },
     summary = [=[Jadefire Betrayers are satyrs found in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13578,
@@ -1457,7 +1429,7 @@ NS.RegisterNamedMob(7099, {
 -- === END: 7099 ===
 
 -- === ENTRY: 47802 ===
--- generated: 18e377d4e983
+-- generated: ae48805241fc
 NS.RegisterNamedMob(47802, {
     name = "Infernal (Felwood)",
     subtitle = "Infernal",
@@ -1470,7 +1442,6 @@ NS.RegisterNamedMob(47802, {
         { "Location", "Felwood" },
     },
     summary = [=[Infernal is a projection of an infernal located in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Immolation",
@@ -1518,7 +1489,7 @@ NS.RegisterNamedMob(7136, {
 -- === END: 7136 ===
 
 -- === ENTRY: 7137 ===
--- generated: 49aee709a2e4
+-- generated: dc8892f08ffc
 NS.RegisterNamedMob(7137, {
     name = "Immolatus",
     subtitle = "Infernal",
@@ -1531,7 +1502,6 @@ NS.RegisterNamedMob(7137, {
         { "Location", "Shatter Scar Vale, Felwood" },
     },
     summary = [=[Immolatus is a rare infernal found in Shatter Scar Vale in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10101,
@@ -1545,7 +1515,7 @@ NS.RegisterNamedMob(7137, {
 -- === END: 7137 ===
 
 -- === ENTRY: 47679 ===
--- generated: 995b7bca9567
+-- generated: afe4a5aa8313
 NS.RegisterNamedMob(47679, {
     name = "Winna Hazzard",
     subtitle = "Forsaken",
@@ -1564,7 +1534,6 @@ NS.RegisterNamedMob(47679, {
 
         With her experiments on the slimes, she transformed all the inhabitants of Bloodvenom Post into Bloodvenom Slimeslaves, except for Altsoba Ragetotem. Kelnir Leafsong sent adventurers to kill her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81109,
@@ -1601,7 +1570,7 @@ NS.RegisterNamedMob(47679, {
 -- === END: 47679 ===
 
 -- === ENTRY: 7139 ===
--- generated: ee2d78e12119
+-- generated: 8f1e533d971a
 NS.RegisterNamedMob(7139, {
     name = "Irontree Stomper",
     subtitle = "Treant",
@@ -1617,7 +1586,6 @@ NS.RegisterNamedMob(7139, {
     summary = [=[
         Irontree Stompers are treant found in at Irontree Woods Felwood. They're sick with demon-stuff and the spirits inside of them can't get out.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89399,
@@ -1648,7 +1616,7 @@ NS.RegisterNamedMob(7139, {
 -- === END: 7139 ===
 
 -- === ENTRY: lord_helnurath ===
--- generated: cefbe9f2ea73
+-- generated: b27770c2fedd
 NS.RegisterNamedMob("lord_helnurath", {
     name = "Lord Hel'nurath",
     subtitle = "Nathrezim · Burning Legion",
@@ -1665,7 +1633,6 @@ NS.RegisterNamedMob("lord_helnurath", {
     summary = [=[
         Lord Hel'nurath (also spelled Lord Hel'Nurath) is a ruler of Xoroth. He appears as a rare elite demon at the Dark Stockades on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242055,
@@ -1777,7 +1744,7 @@ NS.RegisterNamedMob(48038, {
 -- === END: 48038 ===
 
 -- === ENTRY: 205936 ===
--- generated: 4bb17aff1a2b
+-- generated: 934517f19e40
 NS.RegisterNamedMob(205936, {
     name = "Hel'nurathian Hellion",
     subtitle = "Lord Hel'nurath",
@@ -1792,7 +1759,6 @@ NS.RegisterNamedMob(205936, {
     summary = [=[
         Hel'nurathian Hellions are gnomes and goblins located in Shadow Hold in Felwood during the Heritage of the Kaldorei.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419169,
@@ -1833,7 +1799,7 @@ NS.RegisterNamedMob(205936, {
 -- === END: 205936 ===
 
 -- === ENTRY: 205934 ===
--- generated: ecfac34e7954
+-- generated: 7361e5da3350
 NS.RegisterNamedMob(205934, {
     name = "Hel'nurathian Conjuror",
     subtitle = "Satyr · Lord Hel'nurath",
@@ -1851,7 +1817,6 @@ NS.RegisterNamedMob(205934, {
     summary = [=[
         Hel'nurathian Conjurors are satyrs located in Shadow Hold in Felwood during the Heritage of the Kaldorei.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419370,
@@ -1876,7 +1841,7 @@ NS.RegisterNamedMob(205934, {
 -- === END: 205934 ===
 
 -- === ENTRY: 205938 ===
--- generated: ba3d4949d51e
+-- generated: 0c3481dfb765
 NS.RegisterNamedMob(205938, {
     name = "Hel'nurathian Cultist",
     subtitle = "Lord Hel'nurath",
@@ -1892,7 +1857,6 @@ NS.RegisterNamedMob(205938, {
     summary = [=[
         Hel'nurathian Cultists are humans and orcs located in Shadow Hold in Felwood during the Heritage of the Kaldorei.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419097,
@@ -1937,7 +1901,7 @@ NS.RegisterNamedMob(205938, {
 -- === END: 205938 ===
 
 -- === ENTRY: 205961 ===
--- generated: 5b9089983765
+-- generated: b6245b21023d
 NS.RegisterNamedMob(205961, {
     name = "Hel'nurathian Felmaw",
     subtitle = "Felhound · Lord Hel'nurath",
@@ -1955,7 +1919,6 @@ NS.RegisterNamedMob(205961, {
     summary = [=[
         Hel'nurathian Felmaws are felhounds located in Shadow Hold in Felwood during the Heritage of the Kaldorei.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420613,
@@ -1975,7 +1938,7 @@ NS.RegisterNamedMob(205961, {
 -- === END: 205961 ===
 
 -- === ENTRY: 210609 ===
--- generated: 6db4bad967b6
+-- generated: 398e9419c55b
 NS.RegisterNamedMob(210609, {
     name = "Hel'nurathian Trickster",
     subtitle = "Satyr · Lord Hel'nurath",
@@ -1993,7 +1956,6 @@ NS.RegisterNamedMob(210609, {
     summary = [=[
         Hel'nurathian Tricksters are satyrs located in Shadow Hold in Felwood during the Heritage of the Kaldorei.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183678,
@@ -2018,7 +1980,7 @@ NS.RegisterNamedMob(210609, {
 -- === END: 210609 ===
 
 -- === ENTRY: 205937 ===
--- generated: 7e085be8e4ca
+-- generated: 5f0bdbd7047a
 NS.RegisterNamedMob(205937, {
     name = "Hel'nurathian Defender",
     subtitle = "Lord Hel'nurath",
@@ -2033,7 +1995,6 @@ NS.RegisterNamedMob(205937, {
     summary = [=[
         Hel'nurathian Defenders are Mag'har orcs and humans located in Shadow Hold in Felwood during the Heritage of the Kaldorei.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -2099,7 +2060,7 @@ NS.RegisterNamedMob(205960, {
 -- === END: 205960 ===
 
 -- === ENTRY: 207677 ===
--- generated: 5e127da54ab6
+-- generated: 018e283abd01
 NS.RegisterNamedMob(207677, {
     name = "Hel'nurathian Felguard",
     subtitle = "Felguard · Lord Hel'nurath",
@@ -2117,7 +2078,6 @@ NS.RegisterNamedMob(207677, {
     summary = [=[
         Hel'nurathian Felguard are felguard located in Shadow Hold in Felwood during the Heritage of the Kaldorei.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420630,
@@ -2137,7 +2097,7 @@ NS.RegisterNamedMob(207677, {
 -- === END: 207677 ===
 
 -- === ENTRY: 7114 ===
--- generated: 7145b5dcb932
+-- generated: 93a01b46400f
 NS.RegisterNamedMob(7114, {
     name = "Jaedenar Enforcer",
     subtitle = "Shadow Council",
@@ -2150,7 +2110,6 @@ NS.RegisterNamedMob(7114, {
         { "Status", "Killable" },
     },
     summary = [=[Jaedenar Enforcers are orcs and tauren located in Jaedenar in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11977,
@@ -2172,7 +2131,7 @@ NS.RegisterNamedMob(7114, {
 -- === END: 7114 ===
 
 -- === ENTRY: 7106 ===
--- generated: 4e50398c878b
+-- generated: aa290c400404
 NS.RegisterNamedMob(7106, {
     name = "Jadefire Rogue",
     subtitle = "Satyr · Jadefire",
@@ -2187,7 +2146,6 @@ NS.RegisterNamedMob(7106, {
         { "Status", "Killable" },
     },
     summary = [=[Jadefire Rogues are satyrs found in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -2230,7 +2188,7 @@ NS.RegisterNamedMob(7106, {
 -- === END: 7106 ===
 
 -- === ENTRY: 7105 ===
--- generated: eaebef1b8c0d
+-- generated: cac5191fb926
 NS.RegisterNamedMob(7105, {
     name = "Jadefire Satyr",
     subtitle = "Satyr · Jadefire",
@@ -2245,7 +2203,6 @@ NS.RegisterNamedMob(7105, {
         { "Status", "Killable" },
     },
     summary = [=[Jadefire Satyrs are satyrs found in Jadefire Glen in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13578,
@@ -2270,7 +2227,7 @@ NS.RegisterNamedMob(7105, {
 -- === END: 7105 ===
 
 -- === ENTRY: 7125 ===
--- generated: c009eb4ba2f6
+-- generated: ba11a1b3dac3
 NS.RegisterNamedMob(7125, {
     name = "Jaedenar Hound",
     subtitle = "Felhound · Shadow Council",
@@ -2285,7 +2242,6 @@ NS.RegisterNamedMob(7125, {
         { "Status", "Killable" },
     },
     summary = [=[Jaedenar Hounds are felhounds located near Jaedenar in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13321,
@@ -2305,7 +2261,7 @@ NS.RegisterNamedMob(7125, {
 -- === END: 7125 ===
 
 -- === ENTRY: 7126 ===
--- generated: d2aa438597f3
+-- generated: cdf8809debde
 NS.RegisterNamedMob(7126, {
     name = "Jaedenar Hunter",
     subtitle = "Felhound · Shadow Council",
@@ -2320,7 +2276,6 @@ NS.RegisterNamedMob(7126, {
         { "Status", "Killable" },
     },
     summary = [=[Jaedenar Hunters are felhounds located in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81082,
@@ -2338,7 +2293,7 @@ NS.RegisterNamedMob(7126, {
 -- === END: 7126 ===
 
 -- === ENTRY: 7109 ===
--- generated: a5e7c4b6cd0c
+-- generated: a034d6ab1cef
 NS.RegisterNamedMob(7109, {
     name = "Jadefire Felsworn",
     subtitle = "Satyr · Jadefire",
@@ -2357,7 +2312,6 @@ NS.RegisterNamedMob(7109, {
 
         Jadefire Felsworns are satyr found in Jadefire Glen in Felwood. Before the Cataclysm, they were also in the Ruins of Constellas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cripple",
@@ -2392,7 +2346,7 @@ NS.RegisterNamedMob(7109, {
 -- === END: 7109 ===
 
 -- === ENTRY: 7115 ===
--- generated: 66b094c87bee
+-- generated: 1ecf1c8711b0
 NS.RegisterNamedMob(7115, {
     name = "Jaedenar Adept",
     subtitle = "Shadow Council",
@@ -2405,7 +2359,6 @@ NS.RegisterNamedMob(7115, {
         { "Status", "Killable" },
     },
     summary = [=[Jaedenar Adepts are gnomes, Forsaken, and orcs located near Jaedenar in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14514,
@@ -2439,7 +2392,7 @@ NS.RegisterNamedMob(7115, {
 -- === END: 7115 ===
 
 -- === ENTRY: 7118 ===
--- generated: 053807d2c449
+-- generated: 81cdae0958cc
 NS.RegisterNamedMob(7118, {
     name = "Jaedenar Darkweaver",
     subtitle = "Shadow Council",
@@ -2452,7 +2405,6 @@ NS.RegisterNamedMob(7118, {
         { "Status", "Killable" },
     },
     summary = [=[Jaedenar Darkweavers are orcs, Forsaken, and gnomes located in Jaedenar in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11962,
@@ -2479,7 +2431,7 @@ NS.RegisterNamedMob(7118, {
 -- === END: 7118 ===
 
 -- === ENTRY: 9862 ===
--- generated: c94e10ab2e75
+-- generated: ef320e9a8b02
 NS.RegisterNamedMob(9862, {
     name = "Jaedenar Legionnaire",
     subtitle = "Felguard · Shadow Council",
@@ -2496,7 +2448,6 @@ NS.RegisterNamedMob(9862, {
     summary = [=[
         Jaedenar Legionnaires are felguard found inside Shadow Hold at Jaedenar in Felwood. This mob was notable for dropping Flawless Fel Essence (Jaedenar), needed by the Warlock quest Flawless Fel Essence, part of the quest chain to obtain the Warlock's Infernal minion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10966,
@@ -2530,7 +2481,7 @@ NS.RegisterNamedMob(9862, {
 -- === END: 9862 ===
 
 -- === ENTRY: 7112 ===
--- generated: e7eaebb6f08a
+-- generated: 330388d3cb04
 NS.RegisterNamedMob(7112, {
     name = "Jaedenar Cultist",
     subtitle = "Shadow Council",
@@ -2543,7 +2494,6 @@ NS.RegisterNamedMob(7112, {
         { "Status", "Killable" },
     },
     summary = [=[Jaedenar Cultists are orc, human, and Forsaken cultists located near Jaedenar in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -2571,7 +2521,7 @@ NS.RegisterNamedMob(7112, {
 -- === END: 7112 ===
 
 -- === ENTRY: 7113 ===
--- generated: 8ff93a19f2b2
+-- generated: ad4bc45d664b
 NS.RegisterNamedMob(7113, {
     name = "Jaedenar Guardian",
     subtitle = "Shadow Council",
@@ -2584,7 +2534,6 @@ NS.RegisterNamedMob(7113, {
         { "Status", "Killable" },
     },
     summary = [=[Jaedenar Guardians are orcs, humans, and Forsaken located near Jaedenar in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3248,
@@ -2609,7 +2558,7 @@ NS.RegisterNamedMob(7113, {
 -- === END: 7113 ===
 
 -- === ENTRY: 205907 ===
--- generated: 700ff7b36847
+-- generated: 104101a11243
 NS.RegisterNamedMob(205907, {
     name = "Jaedenar Warrior",
     subtitle = "Lord Hel'nurath",
@@ -2625,7 +2574,6 @@ NS.RegisterNamedMob(205907, {
     summary = [=[
         Jaedenar Warriors are Mag'har orcs and Kul Tiran humans located in Jaedenar and Shadow Hold in Felwood during the Heritage of the Kaldorei.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419153,
@@ -2658,7 +2606,7 @@ NS.RegisterNamedMob(205907, {
 -- === END: 205907 ===
 
 -- === ENTRY: 205910 ===
--- generated: 6458cef422fe
+-- generated: 45f55ffa5825
 NS.RegisterNamedMob(205910, {
     name = "Jaedenar Scoundrel",
     subtitle = "Lord Hel'nurath",
@@ -2671,7 +2619,6 @@ NS.RegisterNamedMob(205910, {
         { "Status", "Killable" },
     },
     summary = [=[Jaedenar Scoundrels are goblins and gnomes located in Jaedenar in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419169,
@@ -2707,7 +2654,7 @@ NS.RegisterNamedMob(205910, {
 -- === END: 205910 ===
 
 -- === ENTRY: 7120 ===
--- generated: 107fd43c970a
+-- generated: 46a296bd5813
 NS.RegisterNamedMob(7120, {
     name = "Jaedenar Warlock",
     subtitle = "Shadow Council",
@@ -2720,7 +2667,6 @@ NS.RegisterNamedMob(7120, {
         { "Status", "Killable" },
     },
     summary = [=[Jaedenar Warlocks are orcs, Forsaken, and gnomes located in Jaedenar in Felwood. They summon imps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -2752,7 +2698,7 @@ NS.RegisterNamedMob(7120, {
 -- === END: 7120 ===
 
 -- === ENTRY: 48154 ===
--- generated: 81aa2cff729f
+-- generated: be823db9d760
 NS.RegisterNamedMob(48154, {
     name = "Jadefire Shifter",
     subtitle = "Shade",
@@ -2767,7 +2713,6 @@ NS.RegisterNamedMob(48154, {
         { "Status", "Killable" },
     },
     summary = [=[Jadefire Shifters are shades located in Jadefire Run in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16583,
@@ -2794,7 +2739,7 @@ NS.RegisterNamedMob(48154, {
 -- === END: 48154 ===
 
 -- === ENTRY: 7110 ===
--- generated: afe1d8925990
+-- generated: 556a3f3ef794
 NS.RegisterNamedMob(7110, {
     name = "Jadefire Shadowstalker",
     subtitle = "Satyr · Jadefire",
@@ -2809,7 +2754,6 @@ NS.RegisterNamedMob(7110, {
         { "Status", "Killable" },
     },
     summary = [=[Jadefire Shadowstalkers are satyrs found in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball",
@@ -2840,7 +2784,7 @@ NS.RegisterNamedMob(7110, {
 -- === END: 7110 ===
 
 -- === ENTRY: 205905 ===
--- generated: a98e2739c66d
+-- generated: 90561ad1a055
 NS.RegisterNamedMob(205905, {
     name = "Jaedenar Adherent",
     subtitle = "Lord Hel'nurath",
@@ -2854,7 +2798,6 @@ NS.RegisterNamedMob(205905, {
         { "Status", "Killable" },
     },
     summary = [=[Jaedenar Adherents are orcs and humans located in Jaedenar and Shadow Hold in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419106,
@@ -2897,7 +2840,7 @@ NS.RegisterNamedMob(205905, {
 -- === END: 205905 ===
 
 -- === ENTRY: 47601 ===
--- generated: 9d5169c6f495
+-- generated: 6ad5e6b434c0
 NS.RegisterNamedMob(47601, {
     name = "Jadefire Defender",
     subtitle = "Satyr · Jadefire",
@@ -2914,7 +2857,6 @@ NS.RegisterNamedMob(47601, {
     summary = [=[
         Jadefire Defenders are satyrs that can be found just west of the Ruins of Constellas in Felwood. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13578,
@@ -2973,7 +2915,7 @@ NS.RegisterNamedMob(47369, {
 -- === END: 47369 ===
 
 -- === ENTRY: 9861 ===
--- generated: 4b1f561ffdf5
+-- generated: 8df72fb9fcb7
 NS.RegisterNamedMob(9861, {
     name = "Moora",
     subtitle = "Sayaad · Shadow Council",
@@ -2992,7 +2934,6 @@ NS.RegisterNamedMob(9861, {
 
         Andalar Shadevale wants them all killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38048,
@@ -3022,7 +2963,7 @@ NS.RegisterNamedMob(9861, {
 -- === END: 9861 ===
 
 -- === ENTRY: 9860 ===
--- generated: a0c6a7b4e1de
+-- generated: 8d83d65495d3
 NS.RegisterNamedMob(9860, {
     name = "Salia",
     subtitle = "Sayaad · Shadow Council",
@@ -3041,7 +2982,6 @@ NS.RegisterNamedMob(9860, {
 
         Andalar Shadevale wants them all killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12888,
@@ -3073,7 +3013,7 @@ NS.RegisterNamedMob(9860, {
 -- === END: 9860 ===
 
 -- === ENTRY: 48315 ===
--- generated: a5e5911c2d58
+-- generated: 68d8a01c3682
 NS.RegisterNamedMob(48315, {
     name = "Oily Sludge",
     subtitle = "Ooze",
@@ -3087,7 +3027,6 @@ NS.RegisterNamedMob(48315, {
         { "Status", "Killable" },
     },
     summary = [=[Oily Sludges are oozes located in the Irontree Clearing in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7279,
@@ -3107,7 +3046,7 @@ NS.RegisterNamedMob(48315, {
 -- === END: 48315 ===
 
 -- === ENTRY: 14344 ===
--- generated: 461329863a2e
+-- generated: 2617149db368
 NS.RegisterNamedMob(14344, {
     name = "Mongress",
     subtitle = "Brown bear",
@@ -3121,7 +3060,6 @@ NS.RegisterNamedMob(14344, {
         { "Status", "Killable" },
     },
     summary = [=[Mongress is a rare brown bear found in southern Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -3282,7 +3220,7 @@ NS.RegisterNamedMob(10017, {
 -- === END: 10017 ===
 
 -- === ENTRY: 50777 ===
--- generated: 0f12f1e765d0
+-- generated: 33582077099b
 NS.RegisterNamedMob(50777, {
     name = "Needle",
     subtitle = "Spider",
@@ -3296,7 +3234,6 @@ NS.RegisterNamedMob(50777, {
         { "Status", "Killable" },
     },
     summary = [=[Needle is a rare spider found near the hills in the southern part of the Irontree Woods in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -3315,7 +3252,7 @@ NS.RegisterNamedMob(50777, {
 -- === END: 50777 ===
 
 -- === ENTRY: 47439 ===
--- generated: a6d87e8176d4
+-- generated: 28f5ce8f4024
 NS.RegisterNamedMob(47439, {
     name = "Shadowsworn Netherguard",
     subtitle = "Orc · Shadowsworn",
@@ -3330,7 +3267,6 @@ NS.RegisterNamedMob(47439, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowsworn Netherguards are orcs located in Felwood. They are connected to Phaseleashed Imps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -3349,7 +3285,7 @@ NS.RegisterNamedMob(47439, {
 -- === END: 47439 ===
 
 -- === ENTRY: 14342 ===
--- generated: 5addee50deb3
+-- generated: 426ec985f390
 NS.RegisterNamedMob(14342, {
     name = "Ragepaw",
     subtitle = "Furbolg · Deadwood tribe",
@@ -3368,7 +3304,6 @@ NS.RegisterNamedMob(14342, {
 
         Slaying him is worth 100 Reputation with Timbermaw Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13583,
@@ -3438,7 +3373,7 @@ NS.RegisterNamedMob(47923, {
 -- === END: 47923 ===
 
 -- === ENTRY: 14345 ===
--- generated: cc03492268d7
+-- generated: 77158af755c5
 NS.RegisterNamedMob(14345, {
     name = "The Ongar",
     subtitle = "Ooze",
@@ -3451,7 +3386,6 @@ NS.RegisterNamedMob(14345, {
         { "Location", "Bloodvenom Falls, Felwood" },
     },
     summary = [=[The Ongar is a rare ooze found at Bloodvenom Falls in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3335,
@@ -3522,7 +3456,7 @@ NS.RegisterNamedMob(48344, {
 -- === END: 48344 ===
 
 -- === ENTRY: 48456 ===
--- generated: 0034fcff3ffd
+-- generated: 89f896bfcc23
 NS.RegisterNamedMob(48456, {
     name = "Rabid Screecher",
     subtitle = "Vampire bat",
@@ -3535,7 +3469,6 @@ NS.RegisterNamedMob(48456, {
         { "Location", "Felwood" },
     },
     summary = [=[Rabid Screechers are vampire bats located in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54663,
@@ -3549,7 +3482,7 @@ NS.RegisterNamedMob(48456, {
 -- === END: 48456 ===
 
 -- === ENTRY: 47842 ===
--- generated: ec6832cfe5db
+-- generated: 3c6e7e2bedb9
 NS.RegisterNamedMob(47842, {
     name = "Xaravan",
     subtitle = "Satyr",
@@ -3566,7 +3499,6 @@ NS.RegisterNamedMob(47842, {
     summary = [=[
         Archdruid Navarax was the leader of the Emerald Circle, situated in Whisperwind Grove. In reality, however, he was the satyr Xaravan who had infiltrated the organization. He was ultimately revealed and slain by the demon hunter Feronas Sindweller and the adventurer that accompanied him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36205,
@@ -3601,7 +3533,7 @@ NS.RegisterNamedMob(47842, {
 -- === END: 47842 ===
 
 -- === ENTRY: 205940 ===
--- generated: 86a404f5f8f5
+-- generated: 0cd5e7ea17b8
 NS.RegisterNamedMob(205940, {
     name = "Cultist Nethus",
     subtitle = "Orc · Lord Hel'nurath",
@@ -3616,7 +3548,6 @@ NS.RegisterNamedMob(205940, {
         { "Status", "Killable" },
     },
     summary = [=[Cultist Nethus is an orc located in Shadow Hold in Felwood during the Heritage of the Kaldorei.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420486,
@@ -3665,7 +3596,7 @@ NS.RegisterNamedMob(48019, {
 -- === END: 48019 ===
 
 -- === ENTRY: 7092 ===
--- generated: 00898fb6c2d3
+-- generated: bf5fd555154e
 NS.RegisterNamedMob(7092, {
     name = "Tainted Ooze",
     subtitle = "Ooze",
@@ -3679,7 +3610,6 @@ NS.RegisterNamedMob(7092, {
         { "Status", "Killable" },
     },
     summary = [=[Tainted Oozes are oozes found in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3335,
@@ -3707,7 +3637,7 @@ NS.RegisterNamedMob(7092, {
 -- === END: 7092 ===
 
 -- === ENTRY: 7093 ===
--- generated: 6424bfba7a74
+-- generated: 759a11f6fccf
 NS.RegisterNamedMob(7093, {
     name = "Vile Ooze",
     subtitle = "Ooze",
@@ -3720,7 +3650,6 @@ NS.RegisterNamedMob(7093, {
         { "Location", "Shadow Hold, Felwood" },
     },
     summary = [=[Vile Oozes are oozes found in Shadow Hold in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -3850,7 +3779,7 @@ NS.RegisterNamedMob(50864, {
 -- === END: 50864 ===
 
 -- === ENTRY: 9877 ===
--- generated: fb9a9456230e
+-- generated: 4bf6dafd92ab
 NS.RegisterNamedMob(9877, {
     name = "Prince Xavalis",
     subtitle = "Satyr · Burning Legion, Shadow Council, Jadefire",
@@ -3867,7 +3796,6 @@ NS.RegisterNamedMob(9877, {
     summary = [=[
         Prince Xavalis is a satyr found in Shadow Hold in Felwood. He is an ancient and powerful satyr that some believe to be a son of Xavius. Andalar Shadevale tasks adventurers with killing him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11962,
@@ -3977,7 +3905,7 @@ NS.RegisterNamedMob("tichondrius", {
 -- === END: tichondrius ===
 
 -- === ENTRY: 9454 ===
--- generated: 69fe17bb315e
+-- generated: 650a3f2c4199
 NS.RegisterNamedMob(9454, {
     name = "Xavathras",
     subtitle = "Satyr · Jadefire",
@@ -3994,7 +3922,6 @@ NS.RegisterNamedMob(9454, {
     summary = [=[
         Xavathras is a named satyr located at the Ruins of Constellas in Felwood. He is the cruel leader of a group of Jadefire satyrs, who have made their home in tents amongst the Ruins of Constellas. Xavathras seeks to cultivate a corrupted moonwell on behalf of another cruel satyr, Xavaric. Arcanist Delaris at the Ruins of Constellas wants Xavathras killed, in defense of Felwood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -4019,7 +3946,7 @@ NS.RegisterNamedMob(9454, {
 -- === END: 9454 ===
 
 -- === ENTRY: 48311 ===
--- generated: 74da771ed898
+-- generated: bf5acb46886f
 NS.RegisterNamedMob(48311, {
     name = "Talonbranch Prowler",
     subtitle = "Worgen · Talonbranch pack",
@@ -4036,7 +3963,6 @@ NS.RegisterNamedMob(48311, {
     summary = [=[
         Talonbranch Prowlers are worgen that invisibly roam Irontree Clearing in Felwood. During A Flare Fight, they can be revealed using Darla's Box of Megaflares.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89812,
@@ -4063,7 +3989,7 @@ NS.RegisterNamedMob(48311, {
 -- === END: 48311 ===
 
 -- === ENTRY: 7149 ===
--- generated: f04a58412ec8
+-- generated: 4e3c23ab81b5
 NS.RegisterNamedMob(7149, {
     name = "Withered Protector",
     subtitle = "Ancient protector",
@@ -4077,7 +4003,6 @@ NS.RegisterNamedMob(7149, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Protectors are found at Irontree Woods in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wither Strike",
@@ -4098,7 +4023,7 @@ NS.RegisterNamedMob(7149, {
 -- === END: 7149 ===
 
 -- === ENTRY: 7100 ===
--- generated: 021cc6e81e67
+-- generated: b8f7b4fe7b4c
 NS.RegisterNamedMob(7100, {
     name = "Warpwood Moss Flayer",
     subtitle = "Bog beast",
@@ -4112,7 +4037,6 @@ NS.RegisterNamedMob(7100, {
         { "Status", "Killable" },
     },
     summary = [=[Warpwood Moss Flayers are bog beasts found in Irontree Cavern in Felwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11922,
@@ -4149,7 +4073,7 @@ NS.RegisterNamedMob(48007, {
 -- === END: 48007 ===
 
 -- === ENTRY: 47687 ===
--- generated: 15c491226711
+-- generated: bf9ed0f75b49
 NS.RegisterNamedMob(47687, {
     name = "Winna's Kitten",
     subtitle = "Saber cat",
@@ -4166,7 +4090,6 @@ NS.RegisterNamedMob(47687, {
     summary = [=[
         Winna's Kitten was a little house cat found alongside Winna Hazzard in Felwood. Winna had her kitten used as a test subject of the effects of water from a corrupted moonwell during Well of Corruption. The corrupted moonwell transformed the kitten into the Corrupted Cat, which was later seen as the Corrupted Saber.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,
@@ -4191,7 +4114,7 @@ NS.RegisterNamedMob(47687, {
 -- === END: 47687 ===
 
 -- === ENTRY: 47398 ===
--- generated: 470345734b59
+-- generated: dbabcf81e236
 NS.RegisterNamedMob(47398, {
     name = "Vorlus",
     subtitle = "Voidwalker · Jadefire",
@@ -4206,7 +4129,6 @@ NS.RegisterNamedMob(47398, {
         { "Status", "Killable" },
     },
     summary = [=[Vorlus is a voidwalker located at Jadefire Glen in Felwood, guarding the satyr's treasure.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33914,

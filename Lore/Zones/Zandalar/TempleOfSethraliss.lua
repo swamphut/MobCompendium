@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 134599 ===
--- generated: 396eda9963a1
+-- generated: 8c7e9d22e938
 NS.RegisterNamedMob(134599, {
     name = "Imbued Stormcaller",
     subtitle = "Sethrak · Faithless",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(134599, {
         { "Status", "Killable" },
     },
     summary = [=[Imbued Stormcallers are sethrak located in the Galvanized Grotto in the Temple of Sethraliss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269129,
@@ -70,7 +69,7 @@ NS.RegisterNamedMob(133379, {
 -- === END: 133379 ===
 
 -- === ENTRY: 135641 ===
--- generated: 6b13f01fc184
+-- generated: 23ba3f54db3e
 NS.RegisterNamedMob(135641, {
     name = "Heart of Sethraliss",
     subtitle = "Sea serpent",
@@ -83,7 +82,6 @@ NS.RegisterNamedMob(135641, {
         { "Location", "Temple of Sethraliss" },
     },
     summary = [=[The Heart of Sethraliss is a sea serpent located in the Temple of Sethraliss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268024,
@@ -99,7 +97,7 @@ NS.RegisterNamedMob(135641, {
 -- === END: 135641 ===
 
 -- === ENTRY: 136076 ===
--- generated: b570a31c7de8
+-- generated: cfcd308585ce
 NS.RegisterNamedMob(136076, {
     name = "Agitated Nimbus",
     subtitle = "Air elemental",
@@ -113,7 +111,6 @@ NS.RegisterNamedMob(136076, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Nimbuses are air elementals located in the Galvanized Grotto in the Temple of Sethraliss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265912,
@@ -139,7 +136,7 @@ NS.RegisterNamedMob(136076, {
 -- === END: 136076 ===
 
 -- === ENTRY: 139946 ===
--- generated: a0873511f20b
+-- generated: 4ef847e0afbb
 NS.RegisterNamedMob(139946, {
     name = "Heart Guardian",
     subtitle = "Sethrak · Faithless",
@@ -157,7 +154,6 @@ NS.RegisterNamedMob(139946, {
     summary = [=[
         Heart Guardians are sethrak located in the Atrium of Sethraliss in the Temple of Sethraliss. Upon their death, Energy Fragments appear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268007,
@@ -173,7 +169,7 @@ NS.RegisterNamedMob(139946, {
 -- === END: 139946 ===
 
 -- === ENTRY: 139425 ===
--- generated: aee9e1897bf5
+-- generated: 3a61f5908c77
 NS.RegisterNamedMob(139425, {
     name = "Crazed Incubator",
     subtitle = "Sethrak · Faithless",
@@ -190,7 +186,6 @@ NS.RegisterNamedMob(139425, {
     summary = [=[
         Crazed Incubators are sethrak located in the Clutch of the Great Mother in the Temple of Sethraliss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260792,
@@ -223,7 +218,7 @@ NS.RegisterNamedMob(139425, {
 -- === END: 139425 ===
 
 -- === ENTRY: 134388 ===
--- generated: 5b55d246c446
+-- generated: ac0092a2d353
 NS.RegisterNamedMob(134388, {
     name = "A Knot of Snakes",
     subtitle = "Snake",
@@ -237,7 +232,6 @@ NS.RegisterNamedMob(134388, {
         { "Status", "Killable" },
     },
     summary = [=[A Knot of Snakes is located in the Temple of Sethraliss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263958,
@@ -281,7 +275,7 @@ NS.RegisterNamedMob(135971, {
 -- === END: 135971 ===
 
 -- === ENTRY: 134686 ===
--- generated: d3b874f7fad1
+-- generated: dc713f15f9cf
 NS.RegisterNamedMob(134686, {
     name = "Mature Krolusk",
     subtitle = "Krolusk",
@@ -298,7 +292,6 @@ NS.RegisterNamedMob(134686, {
     summary = [=[
         Mature Krolusks are krolusks located in the Clutch of the Great Mother in the Temple of Sethraliss. Others are found in the lower level of the Echoing Warrens and Galvanized Grotto.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260792,
@@ -324,7 +317,7 @@ NS.RegisterNamedMob(134686, {
 -- === END: 134686 ===
 
 -- === ENTRY: 136250 ===
--- generated: 02b0e0646140
+-- generated: f60d11b92389
 NS.RegisterNamedMob(136250, {
     name = "Hoodoo Hexer",
     subtitle = "Zandalari troll",
@@ -339,7 +332,6 @@ NS.RegisterNamedMob(136250, {
         { "Status", "Killable" },
     },
     summary = [=[Hoodoo Hexers are Zandalari trolls located in the Atrium of Sethraliss in the Temple of Sethraliss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268013,
@@ -363,7 +355,7 @@ NS.RegisterNamedMob(136250, {
 -- === END: 136250 ===
 
 -- === ENTRY: 135846 ===
--- generated: 437fab62466a
+-- generated: 99fc218a9005
 NS.RegisterNamedMob(135846, {
     name = "Lightning Serpent",
     subtitle = "Snake",
@@ -380,7 +372,6 @@ NS.RegisterNamedMob(135846, {
     summary = [=[
         Lightning Serpents are snakes located in the Clutch of the Great Mother in the Temple of Sethraliss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260792,
@@ -430,7 +421,7 @@ NS.RegisterNamedMob(133389, {
 -- === END: 133389 ===
 
 -- === ENTRY: 134990 ===
--- generated: 10a440754d8f
+-- generated: 242d25128884
 NS.RegisterNamedMob(134990, {
     name = "Charged Dust Devil",
     subtitle = "Sand troll · Sandfury tribe",
@@ -447,7 +438,6 @@ NS.RegisterNamedMob(134990, {
     summary = [=[
         Charged Dust Devils are sand trolls located in the Vestibule of the Faithless in the Temple of Sethraliss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265968,
@@ -489,7 +479,7 @@ NS.RegisterNamedMob(133944, {
 -- === END: 133944 ===
 
 -- === ENTRY: 134364 ===
--- generated: 9f0cafd1dbaa
+-- generated: aa55dcd70291
 NS.RegisterNamedMob(134364, {
     name = "Faithless Subjugator",
     subtitle = "Sethrak · Faithless",
@@ -506,7 +496,6 @@ NS.RegisterNamedMob(134364, {
     summary = [=[
         Faithless Subjugators are sethrak located in the Clutch of the Great Mother in the Temple of Sethraliss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273956,
@@ -553,7 +542,7 @@ NS.RegisterNamedMob(134364, {
 -- === END: 134364 ===
 
 -- === ENTRY: 134616 ===
--- generated: c108bd03e789
+-- generated: 73ec867cf4a8
 NS.RegisterNamedMob(134616, {
     name = "Krolusk Pup",
     subtitle = "Krolusk",
@@ -569,7 +558,6 @@ NS.RegisterNamedMob(134616, {
     summary = [=[
         Krolusk Pups are krolusks located in the Vestibule of the Faithless and Clutch of the Great Mother in the Temple of Sethraliss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260792,
@@ -590,7 +578,7 @@ NS.RegisterNamedMob(134616, {
 -- === END: 134616 ===
 
 -- === ENTRY: 134691 ===
--- generated: 7f06a06c37f8
+-- generated: 66b1d38a2a04
 NS.RegisterNamedMob(134691, {
     name = "Static Anomaly",
     subtitle = "Sandstorm elemental",
@@ -606,7 +594,6 @@ NS.RegisterNamedMob(134691, {
     summary = [=[
         Static Anomalies are sandstorm elementals located in the Temple of Sethraliss. They leave behind Static Charges.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267278,
@@ -627,7 +614,7 @@ NS.RegisterNamedMob(134691, {
 -- === END: 134691 ===
 
 -- === ENTRY: 134629 ===
--- generated: dca51ccbe8b5
+-- generated: 142aa8f1bdb6
 NS.RegisterNamedMob(134629, {
     name = "Scaled Krolusk Rider",
     subtitle = "Sethrak · Faithless",
@@ -645,7 +632,6 @@ NS.RegisterNamedMob(134629, {
     summary = [=[
         Scaled Krolusk Riders are sethrak located in the Clutch of the Great Mother in the Temple of Sethraliss. Others are found on the lower level of the Echoing Warrens and Galvanized Grotto.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -702,7 +688,7 @@ NS.RegisterNamedMob(139304, {
 -- === END: 139304 ===
 
 -- === ENTRY: avatar_of_sethraliss ===
--- generated: 359d433ac95b
+-- generated: b72bba4fe0aa
 NS.RegisterNamedMob("avatar_of_sethraliss", {
     name = "Avatar of Sethraliss",
     subtitle = "Loa",
@@ -720,7 +706,6 @@ NS.RegisterNamedMob("avatar_of_sethraliss", {
 
         After the Avatar is restored during Temple of Sethraliss: Avatar of the Loa, it appears in the topmost chamber of the Sanctuary of the Devoted in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Taint",
@@ -872,7 +857,7 @@ NS.RegisterNamedMob("avatar_of_sethraliss", {
 -- === END: avatar_of_sethraliss ===
 
 -- === ENTRY: 135007 ===
--- generated: 20812253d577
+-- generated: 307b27ff5bc4
 NS.RegisterNamedMob(135007, {
     name = "Orb Guardian",
     subtitle = "Sethrak · Faithless",
@@ -888,7 +873,6 @@ NS.RegisterNamedMob(135007, {
         { "Status", "Killable" },
     },
     summary = [=[Orb Guardians are sethrak located in the Bazaar of Watchful Eyes in the Temple of Sethraliss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275566,
@@ -919,7 +903,7 @@ NS.RegisterNamedMob(135007, {
 -- === END: 135007 ===
 
 -- === ENTRY: merektha ===
--- generated: 3ebbba6bdff1
+-- generated: 2f2f46e6c0f3
 NS.RegisterNamedMob("merektha", {
     name = "Merektha",
     subtitle = "Cobra",
@@ -933,7 +917,6 @@ NS.RegisterNamedMob("merektha", {
         { "Status", "Killable" },
     },
     summary = [=[Merektha is the second boss of the Temple of Sethraliss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hadotoxin",
@@ -1036,7 +1019,7 @@ NS.RegisterNamedMob("merektha", {
 -- === END: merektha ===
 
 -- === ENTRY: 139110 ===
--- generated: f6f595818234
+-- generated: d32c478461ec
 NS.RegisterNamedMob(139110, {
     name = "Spark Channeler",
     subtitle = "Sethrak · Faithless",
@@ -1051,7 +1034,6 @@ NS.RegisterNamedMob(139110, {
         { "Status", "Killable" },
     },
     summary = [=[Spark Channelers are sethrak located in the Galvanized Grotto in the Temple of Sethraliss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1225638,
@@ -1072,7 +1054,7 @@ NS.RegisterNamedMob(139110, {
 -- === END: 139110 ===
 
 -- === ENTRY: 139422 ===
--- generated: 9fd48f421853
+-- generated: 043445f04769
 NS.RegisterNamedMob(139422, {
     name = "Scaled Krolusk Tamer",
     subtitle = "Sethrak · Faithless",
@@ -1089,7 +1071,6 @@ NS.RegisterNamedMob(139422, {
     summary = [=[
         Scaled Krolusk Tamers are sethrak located in the Clutch of the Great Mother in the Temple of Sethraliss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -1159,7 +1140,7 @@ NS.RegisterNamedMob(139300, {
 -- === END: 139300 ===
 
 -- === ENTRY: 134600 ===
--- generated: 6c7a2ba7e255
+-- generated: 248151221925
 NS.RegisterNamedMob(134600, {
     name = "Sandswept Marksman",
     subtitle = "Sethrak · Faithless",
@@ -1177,7 +1158,6 @@ NS.RegisterNamedMob(134600, {
     summary = [=[
         Sandswept Marksmen are sethrak located in the Vestibule of the Faithless, Echoing Warrens, and Clutch of the Great Mother in the Temple of Sethraliss. Others are stationed in small alcoves, raining arrows at the bridge past the vestibule.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260792,
@@ -1217,7 +1197,7 @@ NS.RegisterNamedMob(134600, {
 -- === END: 134600 ===
 
 -- === ENTRY: 134991 ===
--- generated: 063ebfd7a633
+-- generated: 900748b7806f
 NS.RegisterNamedMob(134991, {
     name = "Sandfury Stonefist",
     subtitle = "Dire troll · Sandfury tribe",
@@ -1234,7 +1214,6 @@ NS.RegisterNamedMob(134991, {
     summary = [=[
         Sandfury Stonefists are sand dire trolls located in the Bazaar of Watchful Eyes in the Temple of Sethraliss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265966,
@@ -1250,7 +1229,7 @@ NS.RegisterNamedMob(134991, {
 -- === END: 134991 ===
 
 -- === ENTRY: 134602 ===
--- generated: e18646405f17
+-- generated: 1a51a71dfcee
 NS.RegisterNamedMob(134602, {
     name = "Shrouded Fang",
     subtitle = "Sethrak · Faithless",
@@ -1265,7 +1244,6 @@ NS.RegisterNamedMob(134602, {
         { "Status", "Killable" },
     },
     summary = [=[Shrouded Fangs are sethrak located in the Vestibule of the Faithless in the Temple of Sethraliss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -1286,7 +1264,7 @@ NS.RegisterNamedMob(134602, {
 -- === END: 134602 ===
 
 -- === ENTRY: 139949 ===
--- generated: 71cdf1a721b5
+-- generated: 1a71ce2431a1
 NS.RegisterNamedMob(139949, {
     name = "Plague Doctor",
     subtitle = "Zandalari troll",
@@ -1303,7 +1281,6 @@ NS.RegisterNamedMob(139949, {
     summary = [=[
         Plague Doctors are Zandalari trolls located in the Atrium of Sethraliss in the Temple of Sethraliss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268061,
@@ -1326,7 +1303,7 @@ NS.RegisterNamedMob(139949, {
 -- === END: 139949 ===
 
 -- === ENTRY: 139314 ===
--- generated: 41a6e005050b
+-- generated: dc7ad8d80023
 NS.RegisterNamedMob(139314, {
     name = "Prince (goblin)",
     subtitle = "Goblin",
@@ -1342,7 +1319,6 @@ NS.RegisterNamedMob(139314, {
     summary = [=[
         The Prince is a goblin who is spawned after using the /kiss emote on enough Plague Toads during the Avatar of Sethraliss encounter in the Temple of Sethraliss on Mythic difficulty. He will then move in circles around the room while whirlwinding.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273782,
@@ -1360,7 +1336,7 @@ NS.RegisterNamedMob(139314, {
 -- === END: 139314 ===
 
 -- === ENTRY: 264785 ===
--- generated: bd9e1a93ea0c
+-- generated: 4c20bfc8652e
 NS.RegisterNamedMob(264785, {
     name = "Swarming Krolusk",
     subtitle = "Krolusk",
@@ -1376,7 +1352,6 @@ NS.RegisterNamedMob(264785, {
     summary = [=[
         Swarming Krolusks are krolusks located in the Clutch of the Great Mother in the Temple of Sethraliss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1291399,
@@ -1412,7 +1387,7 @@ NS.RegisterNamedMob(134617, {
 -- === END: 134617 ===
 
 -- === ENTRY: 134389 ===
--- generated: 1ec164cc0eac
+-- generated: be7e389c201e
 NS.RegisterNamedMob(134389, {
     name = "Venomous Ophidian",
     subtitle = "Snake",
@@ -1429,7 +1404,6 @@ NS.RegisterNamedMob(134389, {
     summary = [=[
         Venomous Ophidians are snakes located in the Clutch of the Great Mother in the Temple of Sethraliss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267027,

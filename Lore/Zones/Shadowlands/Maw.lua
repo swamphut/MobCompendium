@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 177918 ===
--- generated: d1392b9e44b9
+-- generated: 3e30080ce8a1
 NS.RegisterNamedMob(177918, {
     name = "Ascendant of Flame",
     subtitle = "Maw caster · Mawsworn",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(177918, {
         { "Status", "Killable" },
     },
     summary = [=[Ascendants of Flame are Maw casters located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329425,
@@ -65,7 +64,7 @@ NS.RegisterNamedMob(177918, {
 -- === END: 177918 ===
 
 -- === ENTRY: 175849 ===
--- generated: 91f50fc4da6b
+-- generated: 088a4a67bb3c
 NS.RegisterNamedMob(175849, {
     name = "Anima Devourer",
     subtitle = "Soul eater · Mawsworn",
@@ -80,7 +79,6 @@ NS.RegisterNamedMob(175849, {
         { "Status", "Killable" },
     },
     summary = [=[Anima Devourers are soul eaters located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336838,
@@ -142,7 +140,7 @@ NS.RegisterNamedMob(175849, {
 -- === END: 175849 ===
 
 -- === ENTRY: 175851 ===
--- generated: 0d10f8de521d
+-- generated: 77f6ece82a47
 NS.RegisterNamedMob(175851, {
     name = "Alpha Anima Devourer",
     subtitle = "Soul eater · Mawsworn",
@@ -157,7 +155,6 @@ NS.RegisterNamedMob(175851, {
         { "Status", "Killable" },
     },
     summary = [=[Alpha Anima Devourers are soul eaters located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336838,
@@ -268,7 +265,7 @@ NS.RegisterNamedMob(174186, {
 -- === END: 174186 ===
 
 -- === ENTRY: 178897 ===
--- generated: fbd4d5908ef8
+-- generated: f84882a84c7c
 NS.RegisterNamedMob(178897, {
     name = "Algel the Haunter",
     subtitle = "Wraith",
@@ -281,7 +278,6 @@ NS.RegisterNamedMob(178897, {
         { "Location", "Maw" },
     },
     summary = [=[Algel the Haunter is a wraith located in the Maw as a boss of a Tormentors of Torghast event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357967,
@@ -340,7 +336,7 @@ NS.RegisterNamedMob(178897, {
 -- === END: 178897 ===
 
 -- === ENTRY: 161856 ===
--- generated: c1d9f19201f0
+-- generated: 2e441bb93175
 NS.RegisterNamedMob(161856, {
     name = "Assassin (Maw)",
     subtitle = "Mawsworn",
@@ -357,7 +353,6 @@ NS.RegisterNamedMob(161856, {
 
         Killing 100 awards the achievement Who Sent You?
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346875,
@@ -461,7 +456,7 @@ NS.RegisterNamedMob(170787, {
 -- === END: 170787 ===
 
 -- === ENTRY: 169102 ===
--- generated: 158ce72c3add
+-- generated: 5a769a00b2b4
 NS.RegisterNamedMob(169102, {
     name = "Agonix",
     subtitle = "Death elemental · Mawsworn",
@@ -478,7 +473,6 @@ NS.RegisterNamedMob(169102, {
     summary = [=[
         Agonix is a death elemental located in Detrithos in the Maw. It is created by two Mawsworn Thaumaturges from an Unworthy Soul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343916,
@@ -536,7 +530,7 @@ NS.RegisterNamedMob(175246, {
 -- === END: 175246 ===
 
 -- === ENTRY: 179854 ===
--- generated: 3f87408c318b
+-- generated: ef020a247356
 NS.RegisterNamedMob(179854, {
     name = "Agitated Unrest",
     subtitle = "Sinstone golem",
@@ -552,7 +546,6 @@ NS.RegisterNamedMob(179854, {
     summary = [=[
         Agitated Unrests are sinstone golems located in The Rift of the Maw, where the Beastwarrens would be normally.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358230,
@@ -582,7 +575,7 @@ NS.RegisterNamedMob(179854, {
 -- === END: 179854 ===
 
 -- === ENTRY: 175876 ===
--- generated: d979fbb52801
+-- generated: c59fe067b55d
 NS.RegisterNamedMob(175876, {
     name = "Arlyn",
     subtitle = "Soul eater · Mawsworn",
@@ -597,7 +590,6 @@ NS.RegisterNamedMob(175876, {
         { "Status", "Killable" },
     },
     summary = [=[Arlyn is a soul eater located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347242,
@@ -663,7 +655,7 @@ NS.RegisterNamedMob(177573, {
 -- === END: 177573 ===
 
 -- === ENTRY: 170301 ===
--- generated: b8263bce28db
+-- generated: bb30f5f47be6
 NS.RegisterNamedMob(170301, {
     name = "Apholeias, Herald of Loss",
     subtitle = "Maw caster · Mawsworn",
@@ -679,7 +671,6 @@ NS.RegisterNamedMob(170301, {
     summary = [=[
         Apholeias, Herald of Loss is a Maw caster located in the Crucible of the Damned in the Maw. To start the encounter, four players must stand in the four platforms of the arena and use their bonus ability within a few seconds of each other.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337071,
@@ -743,7 +734,7 @@ NS.RegisterNamedMob(176172, {
 -- === END: 176172 ===
 
 -- === ENTRY: 180251 ===
--- generated: 697a2a344527
+-- generated: aa7ee696d747
 NS.RegisterNamedMob(180251, {
     name = "Anima-Crazed Stygia",
     subtitle = "Death elemental",
@@ -759,7 +750,6 @@ NS.RegisterNamedMob(180251, {
     summary = [=[
         Anima-Crazed Stygia are death elementals that attack the Assault Supply Carriage when it stops at at Desmotaeron in the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -778,7 +768,7 @@ NS.RegisterNamedMob(180251, {
 -- === END: 180251 ===
 
 -- === ENTRY: 180252 ===
--- generated: ea2686fd2229
+-- generated: 7cb8926da6b9
 NS.RegisterNamedMob(180252, {
     name = "Anima-Starved Soulfeaster",
     subtitle = "Raven",
@@ -794,7 +784,6 @@ NS.RegisterNamedMob(180252, {
     summary = [=[
         Anima-Starved Soulfeasters are ravens that attack the Assault Supply Carriage when it stops at at Desmotaeron in the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346157,
@@ -808,7 +797,7 @@ NS.RegisterNamedMob(180252, {
 -- === END: 180252 ===
 
 -- === ENTRY: 180217 ===
--- generated: 348cac4ed6be
+-- generated: fc28a93e76c5
 NS.RegisterNamedMob(180217, {
     name = "Anima-Starved Defector",
     subtitle = "Maldraxxi gladiator",
@@ -824,7 +813,6 @@ NS.RegisterNamedMob(180217, {
     summary = [=[
         Anima-Starved Defectors are Maldraxxi gladiators who attack the Assault Supply Carriage when it stops at at Desmotaeron in the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -843,7 +831,7 @@ NS.RegisterNamedMob(180217, {
 -- === END: 180217 ===
 
 -- === ENTRY: 180220 ===
--- generated: 7385db8d3c5a
+-- generated: 6dcf6f5decd2
 NS.RegisterNamedMob(180220, {
     name = "Anima-Starved Corpsehound",
     subtitle = "Darkhound",
@@ -859,7 +847,6 @@ NS.RegisterNamedMob(180220, {
     summary = [=[
         Anima-Starved Corpsehounds are darkhounds that attack the Assault Supply Carriage when it stops at at Desmotaeron in the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331412,
@@ -873,7 +860,7 @@ NS.RegisterNamedMob(180220, {
 -- === END: 180220 ===
 
 -- === ENTRY: 166279 ===
--- generated: cbb4d5116677
+-- generated: 470c33c62c7a
 NS.RegisterNamedMob(166279, {
     name = "Brynkros",
     subtitle = "Kyrian · Mawsworn",
@@ -888,7 +875,6 @@ NS.RegisterNamedMob(166279, {
         { "Status", "Killable" },
     },
     summary = [=[Brynkros is a Mawsworn kyrian located in the Face of Oblivion in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345552,
@@ -917,7 +903,7 @@ NS.RegisterNamedMob(166279, {
 -- === END: 166279 ===
 
 -- === ENTRY: 166670 ===
--- generated: a5506478ee57
+-- generated: ca1ee17c7bb7
 NS.RegisterNamedMob(166670, {
     name = "Brethlun the Brand",
     subtitle = "Maw guard · Mawsworn",
@@ -936,7 +922,6 @@ NS.RegisterNamedMob(166670, {
 
         He wields one of Darion Mograine's swords.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -1023,7 +1008,7 @@ NS.RegisterNamedMob(179378, {
 -- === END: 179378 ===
 
 -- === ENTRY: 171487 ===
--- generated: 52c56f4188b8
+-- generated: ac8e4749ba7c
 NS.RegisterNamedMob(171487, {
     name = "Blazing Stygia",
     subtitle = "Unbound fire elemental",
@@ -1042,7 +1027,6 @@ NS.RegisterNamedMob(171487, {
 
         They spawn multiple Stygic Embers when they die.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13729,
@@ -1080,7 +1064,7 @@ NS.RegisterNamedMob(171487, {
 -- === END: 171487 ===
 
 -- === ENTRY: 175347 ===
--- generated: e27775712c1a
+-- generated: f5da217a93d6
 NS.RegisterNamedMob(175347, {
     name = "Calcification",
     subtitle = "Unknown · Mawsworn",
@@ -1094,7 +1078,6 @@ NS.RegisterNamedMob(175347, {
         { "Status", "Killable" },
     },
     summary = [=[Calcifications are located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345004,
@@ -1108,7 +1091,7 @@ NS.RegisterNamedMob(175347, {
 -- === END: 175347 ===
 
 -- === ENTRY: 179853 ===
--- generated: 63f450c294bb
+-- generated: 2cdb45adcea5
 NS.RegisterNamedMob(179853, {
     name = "Blinding Shadow",
     subtitle = "Arcane elemental",
@@ -1127,7 +1110,6 @@ NS.RegisterNamedMob(179853, {
 
         To help make the fight more tolerable, destroy 20 Ancient Phylacteries in the area before engaging. Each phylactery destroyed grants a stacking -3% magic damage taken buff for 5 minutes, up to 20 stacks (or -60%).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323735,
@@ -1165,7 +1147,7 @@ NS.RegisterNamedMob(179853, {
 -- === END: 179853 ===
 
 -- === ENTRY: 177120 ===
--- generated: d02ec78fbb71
+-- generated: 556232e10f25
 NS.RegisterNamedMob(177120, {
     name = "Chain-Bound Shade",
     subtitle = "Shade",
@@ -1179,7 +1161,6 @@ NS.RegisterNamedMob(177120, {
         { "Status", "Killable" },
     },
     summary = [=[Chain-Bound Shades are shades located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356033,
@@ -1203,7 +1184,7 @@ NS.RegisterNamedMob(177120, {
 -- === END: 177120 ===
 
 -- === ENTRY: 177413 ===
--- generated: 93a8ff7f5cb7
+-- generated: d6ce045f18f3
 NS.RegisterNamedMob(177413, {
     name = "Avowed Soulbreaker",
     subtitle = "Kyrian · Helsworn",
@@ -1218,7 +1199,6 @@ NS.RegisterNamedMob(177413, {
         { "Status", "Killable" },
     },
     summary = [=[Avowed Soulbreakers are kyrian located in Helgarde Keep in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354256,
@@ -1245,7 +1225,7 @@ NS.RegisterNamedMob(177413, {
 -- === END: 177413 ===
 
 -- === ENTRY: 180246 ===
--- generated: e03482955177
+-- generated: cc31524f95c0
 NS.RegisterNamedMob(180246, {
     name = "Carriage Crusher",
     subtitle = "Mawsworn construct",
@@ -1263,7 +1243,6 @@ NS.RegisterNamedMob(180246, {
 
          The crusher also drops ~50x Relic Fragment and is also worth 5% progress towards Shaping Fate and may drop the Carriage Crusher's Padded Slippers and Maw Construct's Shoulderguards
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 352215,
@@ -1366,7 +1345,7 @@ NS.RegisterNamedMob(180246, {
 -- === END: 180246 ===
 
 -- === ENTRY: 179805 ===
--- generated: 1d0e87c90448
+-- generated: 02d40761f90e
 NS.RegisterNamedMob(179805, {
     name = "Traitor Balthier",
     subtitle = "Maldraxxi gladiator",
@@ -1383,7 +1362,6 @@ NS.RegisterNamedMob(179805, {
 
          He also drops Maldraxxi Traitor's Blade and Balthier's Waistcord. Balthier is also worth 5% progress toward Shaping Fate and some progress toward Containing the Helsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358496,
@@ -1425,7 +1403,7 @@ NS.RegisterNamedMob(179805, {
 -- === END: 179805 ===
 
 -- === ENTRY: 179342 ===
--- generated: a83133dd04df
+-- generated: eb67eda10532
 NS.RegisterNamedMob(179342, {
     name = "Chosenseeker Eye",
     subtitle = "Soul seeker · Mawsworn",
@@ -1441,7 +1419,6 @@ NS.RegisterNamedMob(179342, {
     summary = [=[
         Chosenseeker Eyes are soul seekers located at the Terminus Platform in Gorgoa: River of Souls during the Focusing the Eye encounter. Normally unattackable, players must use a Valorous Harpoon on each eye to make it attackable. Once all eyes have been defeated, the Eye of the Jailer can be permanently fended off.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358526,
@@ -1455,7 +1432,7 @@ NS.RegisterNamedMob(179342, {
 -- === END: 179342 ===
 
 -- === ENTRY: 176254 ===
--- generated: 745433f332b5
+-- generated: 37a9d181f28b
 NS.RegisterNamedMob(176254, {
     name = "Bound Excavator",
     subtitle = "Husk · Mawsworn",
@@ -1470,7 +1447,6 @@ NS.RegisterNamedMob(176254, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Excavators are husks located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347073,
@@ -1488,7 +1464,7 @@ NS.RegisterNamedMob(176254, {
 -- === END: 176254 ===
 
 -- === ENTRY: 157833 ===
--- generated: 2499a51fc4c5
+-- generated: e5d88cea91ee
 NS.RegisterNamedMob(157833, {
     name = "Borr-Geth",
     subtitle = "Charred behemoth · Mawsworn",
@@ -1509,7 +1485,6 @@ NS.RegisterNamedMob(157833, {
 
         Its name resembles Borr-Gahn, a behemoth found in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345457,
@@ -1539,7 +1514,7 @@ NS.RegisterNamedMob(157833, {
 -- === END: 157833 ===
 
 -- === ENTRY: cauldron_enforcer ===
--- generated: d0cf321195a4
+-- generated: 83731e92bd29
 NS.RegisterNamedMob("cauldron_enforcer", {
     name = "Cauldron Enforcer",
     subtitle = "Maw guard · Mawsworn",
@@ -1554,7 +1529,6 @@ NS.RegisterNamedMob("cauldron_enforcer", {
         { "Status", "Killable" },
     },
     summary = [=[Cauldron Enforcers are Maw guards located in Zovaal's Cauldron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329425,
@@ -1572,7 +1546,7 @@ NS.RegisterNamedMob("cauldron_enforcer", {
 -- === END: cauldron_enforcer ===
 
 -- === ENTRY: 171581 ===
--- generated: 6d0bce1d1828
+-- generated: 4cb003e797c1
 NS.RegisterNamedMob(171581, {
     name = "Charred Behemoth",
     subtitle = "Charred behemoth · Mawsworn",
@@ -1588,7 +1562,6 @@ NS.RegisterNamedMob(171581, {
         { "Status", "Killable" },
     },
     summary = [=[Charred Behemoths are charred behemoths located in Zovaal's Cauldron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346513,
@@ -1623,7 +1596,7 @@ NS.RegisterNamedMob(171581, {
 -- === END: 171581 ===
 
 -- === ENTRY: 177418 ===
--- generated: f0c9425855c2
+-- generated: 2b9540e5b963
 NS.RegisterNamedMob(177418, {
     name = "Chained Bonesculpter",
     subtitle = "Lich · Helsworn",
@@ -1638,7 +1611,6 @@ NS.RegisterNamedMob(177418, {
         { "Status", "Killable" },
     },
     summary = [=[Chained Bonesculpters are liches located at Helgarde Keep in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -1673,7 +1645,7 @@ NS.RegisterNamedMob(177418, {
 -- === END: 177418 ===
 
 -- === ENTRY: 177137 ===
--- generated: 4df9fd669e74
+-- generated: e0dc60aca3d4
 NS.RegisterNamedMob(177137, {
     name = "Chained Dusksavage",
     subtitle = "Soul eater · Helsworn",
@@ -1688,7 +1660,6 @@ NS.RegisterNamedMob(177137, {
         { "Status", "Killable" },
     },
     summary = [=[Chained Dusksavages are soul eaters located in Desmotaeron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357516,
@@ -1757,7 +1728,7 @@ NS.RegisterNamedMob(180624, {
 -- === END: 180624 ===
 
 -- === ENTRY: 175857 ===
--- generated: d8656c07eee2
+-- generated: 46244cc61d37
 NS.RegisterNamedMob(175857, {
     name = "Crystalline Paingolem",
     subtitle = "Death elemental",
@@ -1771,7 +1742,6 @@ NS.RegisterNamedMob(175857, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Paingolems are death elementals located in Calcis in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346607,
@@ -1794,7 +1764,7 @@ NS.RegisterNamedMob(175857, {
 -- === END: 175857 ===
 
 -- === ENTRY: 168975 ===
--- generated: f06745479bac
+-- generated: 226762d17e37
 NS.RegisterNamedMob(168975, {
     name = "Coalesced Agony",
     subtitle = "Death elemental · Mawsworn",
@@ -1810,7 +1780,6 @@ NS.RegisterNamedMob(168975, {
         { "Status", "Killable" },
     },
     summary = [=[Coalesced Agonies are death elementals located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 344936,
@@ -1835,7 +1804,7 @@ NS.RegisterNamedMob(168975, {
 -- === END: 168975 ===
 
 -- === ENTRY: 168693 ===
--- generated: 336f8f4811e3
+-- generated: e14626cb2371
 NS.RegisterNamedMob(168693, {
     name = "Cyrixia",
     subtitle = "Kyrian · Mawsworn",
@@ -1850,7 +1819,6 @@ NS.RegisterNamedMob(168693, {
         { "Status", "Killable" },
     },
     summary = [=[Cyrixia is a Mawsworn kyrian located in Ruin's Cradle in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337107,
@@ -1887,7 +1855,7 @@ NS.RegisterNamedMob(168693, {
 -- === END: 168693 ===
 
 -- === ENTRY: crucible_guard ===
--- generated: 94d8a9ee6fca
+-- generated: c6ff545644a2
 NS.RegisterNamedMob("crucible_guard", {
     name = "Crucible Guard",
     subtitle = "Maw guard · Mawsworn",
@@ -1902,7 +1870,6 @@ NS.RegisterNamedMob("crucible_guard", {
         { "Status", "Killable" },
     },
     summary = [=[Crucible Guards are Maw guards located at the Crucible of the Damned in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164363,
@@ -1925,7 +1892,7 @@ NS.RegisterNamedMob("crucible_guard", {
 -- === END: crucible_guard ===
 
 -- === ENTRY: crystalline_behemoth_maw ===
--- generated: e7909cb3b549
+-- generated: f141056266b3
 NS.RegisterNamedMob("crystalline_behemoth_maw", {
     name = "Crystalline Behemoth (Maw)",
     subtitle = "Death elemental",
@@ -1939,7 +1906,6 @@ NS.RegisterNamedMob("crystalline_behemoth_maw", {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Behemoth is a death elemental located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341844,
@@ -1975,7 +1941,7 @@ NS.RegisterNamedMob("crystalline_behemoth_maw", {
 -- === END: crystalline_behemoth_maw ===
 
 -- === ENTRY: 160770 ===
--- generated: f1fa6431fc40
+-- generated: 3586bca55ac5
 NS.RegisterNamedMob(160770, {
     name = "Darithis the Bleak",
     subtitle = "Maw caster · Mawsworn",
@@ -1992,7 +1958,6 @@ NS.RegisterNamedMob(160770, {
     summary = [=[
         Darithis the Bleak is a rare elite Maw caster located in the northern end of Echoing Caverns in the Beastwarrens of the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335713,
@@ -2058,7 +2023,7 @@ NS.RegisterNamedMob("condemned_essence", {
 -- === END: condemned_essence ===
 
 -- === ENTRY: 173125 ===
--- generated: e1882f60f266
+-- generated: 5748e08814ae
 NS.RegisterNamedMob(173125, {
     name = "Cruel Claw",
     subtitle = "Crawling hand · Mawsworn",
@@ -2073,7 +2038,6 @@ NS.RegisterNamedMob(173125, {
         { "Status", "Killable" },
     },
     summary = [=[Cruel Claws are crawling hands located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13446,
@@ -2091,7 +2055,7 @@ NS.RegisterNamedMob(173125, {
 -- === END: 173125 ===
 
 -- === ENTRY: 178878 ===
--- generated: f60963512c5d
+-- generated: d960c660a6dd
 NS.RegisterNamedMob(178878, {
     name = "Crystalline Guardian",
     subtitle = "Death elemental · Mawsworn",
@@ -2106,7 +2070,6 @@ NS.RegisterNamedMob(178878, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Guardian is a death elemental located in Calcis in the Maw during Night Fae Assault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357665,
@@ -2127,7 +2090,7 @@ NS.RegisterNamedMob(178878, {
 -- === END: 178878 ===
 
 -- === ENTRY: 176252 ===
--- generated: 657139f7cee2
+-- generated: a2e8e2e2e5ee
 NS.RegisterNamedMob(176252, {
     name = "Crucible Overseer",
     subtitle = "Maw guard · Mawsworn",
@@ -2142,7 +2105,6 @@ NS.RegisterNamedMob(176252, {
         { "Status", "Killable" },
     },
     summary = [=[Crucible Overseers are maw guards located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298844,
@@ -2169,7 +2131,7 @@ NS.RegisterNamedMob(176252, {
 -- === END: 176252 ===
 
 -- === ENTRY: 172960 ===
--- generated: 8f750a4fe171
+-- generated: 3d77e714341d
 NS.RegisterNamedMob(172960, {
     name = "Congealed Stygia",
     subtitle = "Death elemental · Mawsworn",
@@ -2184,7 +2146,6 @@ NS.RegisterNamedMob(172960, {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Stygia are death elementals located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330479,
@@ -2233,7 +2194,7 @@ NS.RegisterNamedMob(172960, {
 -- === END: 172960 ===
 
 -- === ENTRY: 176131 ===
--- generated: 6ca851a8a618
+-- generated: ce993ba28ea0
 NS.RegisterNamedMob(176131, {
     name = "Crucible Magus",
     subtitle = "Maw caster · Mawsworn",
@@ -2248,7 +2209,6 @@ NS.RegisterNamedMob(176131, {
         { "Location", "Crucible of the Damned, Maw" },
     },
     summary = [=[Crucible Magi are Maw casters located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Blast",
@@ -2294,7 +2254,7 @@ NS.RegisterNamedMob(165640, {
 -- === END: 165640 ===
 
 -- === ENTRY: 171179 ===
--- generated: 29445b349d2c
+-- generated: 91a7f7750efd
 NS.RegisterNamedMob(171179, {
     name = "Crucible Soulseeker",
     subtitle = "Soul seeker · Mawsworn",
@@ -2310,7 +2270,6 @@ NS.RegisterNamedMob(171179, {
         { "Status", "Killable" },
     },
     summary = [=[Crucible Soulseekers are soul seekers located in Cocyrus in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332431,
@@ -2333,7 +2292,7 @@ NS.RegisterNamedMob(171179, {
 -- === END: 171179 ===
 
 -- === ENTRY: 180662 ===
--- generated: b8d901bc0cd2
+-- generated: 9ebb495cf152
 NS.RegisterNamedMob(180662, {
     name = "Contagious Droplet (Maw)",
     subtitle = "Ooze",
@@ -2347,7 +2306,6 @@ NS.RegisterNamedMob(180662, {
         { "Status", "Killable" },
     },
     summary = [=[Contagious Droplets are oozelings located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331871,
@@ -2361,7 +2319,7 @@ NS.RegisterNamedMob(180662, {
 -- === END: 180662 ===
 
 -- === ENTRY: 171317 ===
--- generated: f07f278306ff
+-- generated: d2ad79cdca9e
 NS.RegisterNamedMob(171317, {
     name = "Conjured Death",
     subtitle = "Death elemental · Mawsworn",
@@ -2376,7 +2334,6 @@ NS.RegisterNamedMob(171317, {
         { "Status", "Killable" },
     },
     summary = [=[Conjured Death is a death elemental located in the Tremaculum in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 344875,
@@ -2460,7 +2417,7 @@ NS.RegisterNamedMob(175830, {
 -- === END: 175830 ===
 
 -- === ENTRY: crystalline_stygia ===
--- generated: 86bd0751dd06
+-- generated: ea838754d8d6
 NS.RegisterNamedMob("crystalline_stygia", {
     name = "Crystalline Stygia",
     subtitle = "Geode",
@@ -2474,7 +2431,6 @@ NS.RegisterNamedMob("crystalline_stygia", {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Stygia are geodes located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336614,
@@ -2515,7 +2471,7 @@ NS.RegisterNamedMob("crystalline_stygia", {
 -- === END: crystalline_stygia ===
 
 -- === ENTRY: 178207 ===
--- generated: 838a4bed67db
+-- generated: dff584d3f0d2
 NS.RegisterNamedMob(178207, {
     name = "Construct Commander",
     subtitle = "Maw caster · Mawsworn",
@@ -2532,7 +2488,6 @@ NS.RegisterNamedMob(178207, {
     summary = [=[
         Construct Commanders are Maw casters found at Cocyrus and Zovaal's Cauldron in the Maw during a Kyrian Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346513,
@@ -2679,7 +2634,7 @@ NS.RegisterNamedMob(162452, {
 -- === END: 162452 ===
 
 -- === ENTRY: 179791 ===
--- generated: fdf71afcfd22
+-- generated: cb03e7ccfa60
 NS.RegisterNamedMob(179791, {
     name = "Deomen the Vortex",
     subtitle = "Death elemental",
@@ -2697,7 +2652,6 @@ NS.RegisterNamedMob(179791, {
 
         Open the portcullis by heading into the building at immediately to the northwest. Inside are two gate lock controls guarded by Maldraxxi Bulwarks and Chained Bonesculpters. Flip both levers to unlock the cage, then interact with the gate to free Deomen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358510,
@@ -2811,7 +2765,7 @@ NS.RegisterNamedMob(162844, {
 -- === END: 162844 ===
 
 -- === ENTRY: 166987 ===
--- generated: b33422c8748f
+-- generated: 2022a6967c29
 NS.RegisterNamedMob(166987, {
     name = "Deslan the Torturer",
     subtitle = "Kyrian · Mawsworn",
@@ -2828,7 +2782,6 @@ NS.RegisterNamedMob(166987, {
     summary = [=[
         Deslan the Torturer is a Mawsworn kyrian who appears in the lower courtyard of Perdition Hold in the Maw during A Bond Beyond Death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304948,
@@ -2858,7 +2811,7 @@ NS.RegisterNamedMob(166987, {
 -- === END: 166987 ===
 
 -- === ENTRY: 175846 ===
--- generated: b0d7657c8bf5
+-- generated: d94d53716571
 NS.RegisterNamedMob(175846, {
     name = "Dathlane the Herald",
     subtitle = "Kyrian · Mawsworn",
@@ -2875,7 +2828,6 @@ NS.RegisterNamedMob(175846, {
     summary = [=[
         Dathlane the Herald is a Mawsworn kyrian located in the Maw. He spawns as part of the Wrath of the Jailer event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347112,
@@ -2910,7 +2862,7 @@ NS.RegisterNamedMob(175846, {
 -- === END: 175846 ===
 
 -- === ENTRY: deadsoul_scavenger ===
--- generated: a7f928085900
+-- generated: c451b645f29e
 NS.RegisterNamedMob("deadsoul_scavenger", {
     name = "Deadsoul Scavenger",
     subtitle = "Soul eater · Mawsworn",
@@ -2927,7 +2879,6 @@ NS.RegisterNamedMob("deadsoul_scavenger", {
     summary = [=[
         Deadsoul Scavengers are soul eaters found in Torghast, Tower of the Damned. They were originally only found in the Mort'regar wing. They are also found in the Maw during Fangcrack's Fan Club and the Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294517,
@@ -2984,7 +2935,7 @@ NS.RegisterNamedMob(153879, {
 -- === END: 153879 ===
 
 -- === ENTRY: 153882 ===
--- generated: 0a205b04d083
+-- generated: f71316646865
 NS.RegisterNamedMob(153882, {
     name = "Deadsoul Spirit",
     subtitle = "Shade · Mawsworn",
@@ -3002,7 +2953,6 @@ NS.RegisterNamedMob(153882, {
     summary = [=[
         Deadsoul Spirits are shades found in Torghast, Tower of the Damned. They were originally only found in the Mort'regar wing. They are also found in the Maw during the Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329383,
@@ -3090,7 +3040,7 @@ NS.RegisterNamedMob(231209, {
 -- === END: 231209 ===
 
 -- === ENTRY: 231210 ===
--- generated: 4bbc9b8ff549
+-- generated: 02bbae52d40e
 NS.RegisterNamedMob(231210, {
     name = "Devouring Ooze (Maw)",
     subtitle = "Ooze",
@@ -3104,7 +3054,6 @@ NS.RegisterNamedMob(231210, {
         { "Status", "Killable" },
     },
     summary = [=[Devouring Oozes are oozes found at the Planes of Torment in the Maw during Excising the Incursion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260215,
@@ -3178,7 +3127,7 @@ NS.RegisterNamedMob(231216, {
 -- === END: 231216 ===
 
 -- === ENTRY: 178575 ===
--- generated: cddbdfe72d3c
+-- generated: f06fa94d2979
 NS.RegisterNamedMob(178575, {
     name = "Deadeye Champion",
     subtitle = "Maw guard · Mawsworn",
@@ -3193,7 +3142,6 @@ NS.RegisterNamedMob(178575, {
         { "Status", "Killable" },
     },
     summary = [=[The Deadeye Champion is a Maw guard found at the Tremaculum in the Maw during a Venthyr Assault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357172,
@@ -3225,7 +3173,7 @@ NS.RegisterNamedMob(178575, {
 -- === END: 178575 ===
 
 -- === ENTRY: 177790 ===
--- generated: 95f8a82b11b1
+-- generated: 479ade9faeba
 NS.RegisterNamedMob(177790, {
     name = "Desperate Shade",
     subtitle = "Skeletal hound",
@@ -3241,7 +3189,6 @@ NS.RegisterNamedMob(177790, {
     summary = [=[
         Desperate Shades are skeletal hounds that spawn at the Face of Oblivion in the Maw during An Embarrassment of Corpses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346737,
@@ -3257,7 +3204,7 @@ NS.RegisterNamedMob(177790, {
 -- === END: 177790 ===
 
 -- === ENTRY: 169827 ===
--- generated: d5d43baaf636
+-- generated: 352c6f0a7142
 NS.RegisterNamedMob(169827, {
     name = "Ekphoras, Herald of Grief",
     subtitle = "Maw caster · Mawsworn",
@@ -3271,7 +3218,6 @@ NS.RegisterNamedMob(169827, {
         { "Location", "Maw" },
     },
     summary = [=[Ekphoras, Herald of Grief is a Maw caster located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345932,
@@ -3304,7 +3250,7 @@ NS.RegisterNamedMob(169827, {
 -- === END: 169827 ===
 
 -- === ENTRY: 178055 ===
--- generated: 3a425dc19838
+-- generated: 3bf8bfee0133
 NS.RegisterNamedMob(178055, {
     name = "Enraged Forgeshard",
     subtitle = "Death elemental",
@@ -3318,7 +3264,6 @@ NS.RegisterNamedMob(178055, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Forgeshards are death elementals located in Zovaal's Cauldron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357387,
@@ -3348,7 +3293,7 @@ NS.RegisterNamedMob(178055, {
 -- === END: 178055 ===
 
 -- === ENTRY: 166467 ===
--- generated: 95310f528554
+-- generated: 2f962b6eb9ec
 NS.RegisterNamedMob(166467, {
     name = "Exhaurbius",
     subtitle = "Maw caster",
@@ -3362,7 +3307,6 @@ NS.RegisterNamedMob(166467, {
         { "Status", "Killable" },
     },
     summary = [=[Exhaurbius is a Maw caster torturing Rezan in Death's Roar in the Maw during Rezan, Loa of Kings.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340588,
@@ -3397,7 +3341,7 @@ NS.RegisterNamedMob(166467, {
 -- === END: 166467 ===
 
 -- === ENTRY: 170711 ===
--- generated: 1dbad15cf762
+-- generated: 7e91dde12ddb
 NS.RegisterNamedMob(170711, {
     name = "Dolos",
     subtitle = "Maw caster · Mawsworn",
@@ -3417,7 +3361,6 @@ NS.RegisterNamedMob(170711, {
 
         He has marshalled Winged Automatons and was tormenting innocents in the depths of the Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337238,
@@ -3444,7 +3387,7 @@ NS.RegisterNamedMob(170711, {
 -- === END: 170711 ===
 
 -- === ENTRY: 170303 ===
--- generated: 66aaaa27affe
+-- generated: 3626b7e60341
 NS.RegisterNamedMob(170303, {
     name = "Exos, Herald of Domination",
     subtitle = "Maw caster · Mawsworn",
@@ -3462,7 +3405,6 @@ NS.RegisterNamedMob(170303, {
 
         Exos drops the Vorpal Amulet, and has a chance at dropping Korrath's Grimoire: Aleketh, Korrath's Grimoire: Gyadrek, and Korrath's Grimoire: Belidir. In patch 9.1, Exos also drops Nilganihmaht's Signet Ring, one of five required to acquire the Nilganihmaht Control Ring in The Rift.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Echoes of Misery",
@@ -3522,7 +3464,7 @@ NS.RegisterNamedMob(160897, {
 -- === END: 160897 ===
 
 -- === ENTRY: 179254 ===
--- generated: 1bbc3472067b
+-- generated: 7ddec70ffb29
 NS.RegisterNamedMob(179254, {
     name = "Lord Dretnal",
     subtitle = "Maw caster · Mawsworn",
@@ -3539,7 +3481,6 @@ NS.RegisterNamedMob(179254, {
     summary = [=[
         Lord Dretnal is a Mawsworn construct located at the Crucible of the Damned in the Maw during the Night Fae Assault. An objective of Double Dromans, Droman Tashmur is fighting off the construct.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358057,
@@ -3557,7 +3498,7 @@ NS.RegisterNamedMob(179254, {
 -- === END: 179254 ===
 
 -- === ENTRY: 179030 ===
--- generated: ed3a47371d98
+-- generated: 1016eb332bbe
 NS.RegisterNamedMob(179030, {
     name = "Elusive Keybinder",
     subtitle = "Maw caster · Mawsworn",
@@ -3576,7 +3517,6 @@ NS.RegisterNamedMob(179030, {
 
         The keybinder drops the Etherwyrm Cage Key for the Etherwyrm Cage in the Desolate Hollow during the Night Fae Assault on the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346251,
@@ -3595,7 +3535,7 @@ NS.RegisterNamedMob(179030, {
 -- === END: 179030 ===
 
 -- === ENTRY: 179411 ===
--- generated: d345cdedae98
+-- generated: d5c720636313
 NS.RegisterNamedMob(179411, {
     name = "Duarri",
     subtitle = "Maw caster · Mawsworn",
@@ -3612,7 +3552,6 @@ NS.RegisterNamedMob(179411, {
     summary = [=[
         Duarri is a Maw caster located in Detrithos of the Maw during the Night Fae Assault. Normally unattackable, use the Angry Needler Nest to pop the immunity shield and defeat the herald for That's Going to Sting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354148,
@@ -3702,7 +3641,7 @@ NS.RegisterNamedMob(170774, {
 -- === END: 170774 ===
 
 -- === ENTRY: 178369 ===
--- generated: 56a3a3b07ffb
+-- generated: 89d305137737
 NS.RegisterNamedMob(178369, {
     name = "Domonous",
     subtitle = "Maw caster · Mawsworn",
@@ -3719,7 +3658,6 @@ NS.RegisterNamedMob(178369, {
     summary = [=[
         Domonous is a Maw caster patrolling the western portion of Zovaal's Cauldron in the Maw with two Ascendants of Flame. Pelodis wants the Maw Walker to defeat Domonous during the Kyrian Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357183,
@@ -3765,7 +3703,7 @@ NS.RegisterNamedMob(178369, {
 -- === END: 178369 ===
 
 -- === ENTRY: 177529 ===
--- generated: 441e5af4bf72
+-- generated: a0bf9afb1f3e
 NS.RegisterNamedMob(177529, {
     name = "Evelana The Dread",
     subtitle = "Maw caster · Mawsworn",
@@ -3782,7 +3720,6 @@ NS.RegisterNamedMob(177529, {
     summary = [=[
         Evelana The Dread is a Maw caster located inside the Altar of Domination in the Maw astride a winged soul eater summoned by Ritualist Grimgee. During the Necrolord Assault, the Maw Walker is tasked with defeating Evelana to complete the assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356981,
@@ -3821,7 +3758,7 @@ NS.RegisterNamedMob(177529, {
 -- === END: 177529 ===
 
 -- === ENTRY: 158314 ===
--- generated: 1b98b09d43fa
+-- generated: 263ebbfca9da
 NS.RegisterNamedMob(158314, {
     name = "Drifting Sorrow",
     subtitle = "Shade · Mawsworn",
@@ -3836,7 +3773,6 @@ NS.RegisterNamedMob(158314, {
         { "Status", "Killable" },
     },
     summary = [=[Drifting Sorrow is a shade located in the Planes of Torment in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240009,
@@ -3871,7 +3807,7 @@ NS.RegisterNamedMob(158314, {
 -- === END: 158314 ===
 
 -- === ENTRY: 158029 ===
--- generated: 5ccbf3512a6b
+-- generated: 090ac276fbdb
 NS.RegisterNamedMob(158029, {
     name = "Drifting Spirit",
     subtitle = "Shade",
@@ -3885,7 +3821,6 @@ NS.RegisterNamedMob(158029, {
         { "Status", "Killable" },
     },
     summary = [=[Drifting Spirits are located in Cocyrus in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329383,
@@ -3899,7 +3834,7 @@ NS.RegisterNamedMob(158029, {
 -- === END: 158029 ===
 
 -- === ENTRY: 154330 ===
--- generated: c44a46d666c9
+-- generated: 40d43f7de0d6
 NS.RegisterNamedMob(154330, {
     name = "Eternas the Tormentor",
     subtitle = "Maw caster · Mawsworn",
@@ -3914,7 +3849,6 @@ NS.RegisterNamedMob(154330, {
         { "Status", "Killable" },
     },
     summary = [=[Eternas the Tormentor is a Maw caster located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 344411,
@@ -3954,7 +3888,7 @@ NS.RegisterNamedMob(154330, {
 -- === END: 154330 ===
 
 -- === ENTRY: 231809 ===
--- generated: 9a8f32a7f515
+-- generated: 2d0eb704184c
 NS.RegisterNamedMob(231809, {
     name = "Emboldened Mawrat",
     subtitle = "Mawrat",
@@ -3970,7 +3904,6 @@ NS.RegisterNamedMob(231809, {
     summary = [=[
         Emboldened Mawrats are mawrats found at the Planes of Torment in the Maw during Preludes and Preparations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -3988,7 +3921,7 @@ NS.RegisterNamedMob(231809, {
 -- === END: 231809 ===
 
 -- === ENTRY: 180499 ===
--- generated: 5e7072d973d9
+-- generated: c0f9bb8e112e
 NS.RegisterNamedMob(180499, {
     name = "Doomed Gormling",
     subtitle = "Gormling",
@@ -4004,7 +3937,6 @@ NS.RegisterNamedMob(180499, {
     summary = [=[
         Doomed Gormlings are gormlings summoned by Gralebboih in the Maw during the Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357551,
@@ -4023,7 +3955,7 @@ NS.RegisterNamedMob(180499, {
 -- === END: 180499 ===
 
 -- === ENTRY: 178077 ===
--- generated: 676a32695671
+-- generated: 1b1e4be70bfa
 NS.RegisterNamedMob(178077, {
     name = "Everlasting Flame",
     subtitle = "Unbound fire elemental",
@@ -4039,7 +3971,6 @@ NS.RegisterNamedMob(178077, {
     summary = [=[
         Everlasting Flames are unbound fire elementals summoned by Infernus the Infinite at Zovaal's Cauldron in the Maw during a Kyrian Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351385,
@@ -4074,7 +4005,7 @@ NS.RegisterNamedMob(178443, {
 -- === END: 178443 ===
 
 -- === ENTRY: 157584 ===
--- generated: 72c4d2abd35a
+-- generated: cc7480a3f8e9
 NS.RegisterNamedMob(157584, {
     name = "Flameforge Master",
     subtitle = "Maw caster · Mawsworn",
@@ -4090,7 +4021,6 @@ NS.RegisterNamedMob(157584, {
         { "Status", "Killable" },
     },
     summary = [=[Flameforge Masters are Maw casters located in Torghast, Tower of the Damned and the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -4145,7 +4075,7 @@ NS.RegisterNamedMob("fog_dweller", {
 -- === END: fog_dweller ===
 
 -- === ENTRY: 178860 ===
--- generated: 18a2fe2e58f6
+-- generated: 18052434fc78
 NS.RegisterNamedMob(178860, {
     name = "Eye of Gorgoa",
     subtitle = "Soul seeker · Mawsworn",
@@ -4162,7 +4092,6 @@ NS.RegisterNamedMob(178860, {
     summary = [=[
         Eye of Gorgoa is a soul seeker located on the Apholeias, Herald of Loss platform in the Crucible of the Damned of the Maw during The Soul Blade, part of the Night Fae Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330793,
@@ -4188,7 +4117,7 @@ NS.RegisterNamedMob(178860, {
 -- === END: 178860 ===
 
 -- === ENTRY: 179460 ===
--- generated: 31524a0b57ae
+-- generated: ef2742d7e70b
 NS.RegisterNamedMob(179460, {
     name = "Fallen Charger",
     subtitle = "Mawhorse",
@@ -4203,7 +4132,6 @@ NS.RegisterNamedMob(179460, {
     summary = [=[
         Fallen Charger is a Mawhorse that spawns near the active Covenant Assault in the Maw every one-to-six hours. Defeat the charger for a chance at the Fallen Charger's Reins and 5% progress toward Shaping Fate. The charger also drops Splintered Horseshoe and Charger's Armor Spikes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358396,
@@ -4288,7 +4216,7 @@ NS.RegisterNamedMob(177309, {
 -- === END: 177309 ===
 
 -- === ENTRY: 177310 ===
--- generated: 5a44c6444786
+-- generated: 407def6c13ee
 NS.RegisterNamedMob(177310, {
     name = "Flamewrath Soulshatterer",
     subtitle = "Maw guard · Mawsworn",
@@ -4303,7 +4231,6 @@ NS.RegisterNamedMob(177310, {
         { "Status", "Killable" },
     },
     summary = [=[Flamewrath Soulshatterers are Maw guards located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 352325,
@@ -4371,7 +4298,7 @@ NS.RegisterNamedMob(166195, {
 -- === END: 166195 ===
 
 -- === ENTRY: 177983 ===
--- generated: c6ca5a3d7221
+-- generated: cc7af2a713f6
 NS.RegisterNamedMob(177983, {
     name = "Frostsoul Winged Automaton",
     subtitle = "Centurion",
@@ -4385,7 +4312,6 @@ NS.RegisterNamedMob(177983, {
         { "Status", "Killable" },
     },
     summary = [=[Frostsoul Winged Automatons are centurions located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357653,
@@ -4404,7 +4330,7 @@ NS.RegisterNamedMob(177983, {
 -- === END: 177983 ===
 
 -- === ENTRY: 175725 ===
--- generated: 236aea1e066d
+-- generated: 37c5ac8207ce
 NS.RegisterNamedMob(175725, {
     name = "Eye of the Jailer",
     subtitle = "Soul seeker · Mawsworn",
@@ -4422,7 +4348,6 @@ NS.RegisterNamedMob(175725, {
     summary = [=[
         The Eye of the Jailer (or Jailer's Eye) is an enormous soul seeker used by the Jailer to observe his realm, the Maw. It is encountered during the Chains of Domination campaign, and ultimately serves as a boss in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grapple!",
@@ -4628,7 +4553,7 @@ NS.RegisterNamedMob(175811, {
 -- === END: 175811 ===
 
 -- === ENTRY: 177441 ===
--- generated: c5a6c10c9923
+-- generated: b17910931cde
 NS.RegisterNamedMob(177441, {
     name = "Frekki",
     subtitle = "Helhound",
@@ -4642,7 +4567,6 @@ NS.RegisterNamedMob(177441, {
         { "Status", "Killable" },
     },
     summary = [=[Frekki is a helhound located at Helgarde Keep in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333929,
@@ -4685,7 +4609,7 @@ NS.RegisterNamedMob(177441, {
 -- === END: 177441 ===
 
 -- === ENTRY: 180709 ===
--- generated: 079afe67dee9
+-- generated: da39b4653394
 NS.RegisterNamedMob(180709, {
     name = "Fallen Rider",
     subtitle = "Named Creature",
@@ -4697,7 +4621,6 @@ NS.RegisterNamedMob(180709, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Riders are summoned by the Fallen Charger in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358467,
@@ -4718,7 +4641,7 @@ NS.RegisterNamedMob(180709, {
 -- === END: 180709 ===
 
 -- === ENTRY: 177982 ===
--- generated: 949fa5bf2753
+-- generated: e3abc3953a82
 NS.RegisterNamedMob(177982, {
     name = "Frostsoul Automaton",
     subtitle = "Centurion",
@@ -4732,7 +4655,6 @@ NS.RegisterNamedMob(177982, {
         { "Status", "Killable" },
     },
     summary = [=[Frostsoul Automatons are centurions that spawn during the Tormentors of Torghast event in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357631,
@@ -4758,7 +4680,7 @@ NS.RegisterNamedMob(177982, {
 -- === END: 177982 ===
 
 -- === ENTRY: 177974 ===
--- generated: 8e8281eebd65
+-- generated: 24d476e888d5
 NS.RegisterNamedMob(177974, {
     name = "Flamewrath Pyromancer",
     subtitle = "Maw caster",
@@ -4774,7 +4696,6 @@ NS.RegisterNamedMob(177974, {
     summary = [=[
         Flamewrath Pyromancers are Maw casters that spawn during the Tormentors of Torghast event in the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357143,
@@ -4800,7 +4721,7 @@ NS.RegisterNamedMob(177974, {
 -- === END: 177974 ===
 
 -- === ENTRY: 177984 ===
--- generated: d60d5a59c278
+-- generated: 9305e066be69
 NS.RegisterNamedMob(177984, {
     name = "Frostsoul Guardian",
     subtitle = "Kyrian · Mawsworn",
@@ -4817,7 +4738,6 @@ NS.RegisterNamedMob(177984, {
     summary = [=[
         Frostsoul Guardians are Mawsworn kyrian who spawn during the Tormentors of Torghast event in the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357591,
@@ -4843,7 +4763,7 @@ NS.RegisterNamedMob(177984, {
 -- === END: 177984 ===
 
 -- === ENTRY: 178193 ===
--- generated: ea2e59aa4b0f
+-- generated: f8be6faa076e
 NS.RegisterNamedMob(178193, {
     name = "Flameforged Destroyer",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -4860,7 +4780,6 @@ NS.RegisterNamedMob(178193, {
     summary = [=[
         Flameforged Destroyers are Mawsworn constructs found at Cocyrus and Zovaal's Cauldron in the Maw during a Kyrian Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346513,
@@ -4888,7 +4807,7 @@ NS.RegisterNamedMob(178193, {
 -- === END: 178193 ===
 
 -- === ENTRY: 178646 ===
--- generated: ee660878e391
+-- generated: a561da4657f3
 NS.RegisterNamedMob(178646, {
     name = "Flameforged Summoner",
     subtitle = "Maw caster · Mawsworn",
@@ -4905,7 +4824,6 @@ NS.RegisterNamedMob(178646, {
     summary = [=[
         Flameforged Summoners are Maw casters found at Zovaal's Cauldron in the Maw during a Kyrian Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357143,
@@ -4980,7 +4898,7 @@ NS.RegisterNamedMob(178261, {
 -- === END: 178261 ===
 
 -- === ENTRY: 179380 ===
--- generated: 7a755c98182b
+-- generated: 15f67dfc4a3d
 NS.RegisterNamedMob(179380, {
     name = "Gkeca",
     subtitle = "Maw caster · Mawsworn",
@@ -4997,7 +4915,6 @@ NS.RegisterNamedMob(179380, {
     summary = [=[
         Gkeca is a Maw caster located in Gorgoa: River of Souls in the Maw during the Night Fae Assault. Normally unattackable, use the Angry Needler Nest to pop the immunity shield and defeat the herald for That's Going to Sting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346484,
@@ -5040,7 +4957,7 @@ NS.RegisterNamedMob(179380, {
 -- === END: 179380 ===
 
 -- === ENTRY: 177979 ===
--- generated: 08f4f576809e
+-- generated: 0a17a5289e9c
 NS.RegisterNamedMob(177979, {
     name = "Gralebboih",
     subtitle = "Gorm",
@@ -5056,7 +4973,6 @@ NS.RegisterNamedMob(177979, {
     summary = [=[
         Gralebboih is a gorm located at various locations in the Maw during a Tormentors of Torghast event. Gralebboih uniquely drops the Amaranthine Stinger, a flying gorm battle pet, and Gormhide Pauldrons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357278,
@@ -5094,7 +5010,7 @@ NS.RegisterNamedMob(177979, {
 -- === END: 177979 ===
 
 -- === ENTRY: 168233 ===
--- generated: 83614b5f5261
+-- generated: 1261423e6b16
 NS.RegisterNamedMob(168233, {
     name = "Ghastly Willbreaker",
     subtitle = "Tormenter · Mawsworn",
@@ -5109,7 +5025,6 @@ NS.RegisterNamedMob(168233, {
         { "Status", "Killable" },
     },
     summary = [=[Ghastly Willbreakers are tormenters located in the Tremaculum in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346251,
@@ -5137,7 +5052,7 @@ NS.RegisterNamedMob(168233, {
 -- === END: 168233 ===
 
 -- === ENTRY: 178898 ===
--- generated: 5776abeb998b
+-- generated: 835ee50ba4f7
 NS.RegisterNamedMob(178898, {
     name = "Golmak The Monstrosity",
     subtitle = "Magma giant",
@@ -5153,7 +5068,6 @@ NS.RegisterNamedMob(178898, {
     summary = [=[
         Golmak The Monstrosity is an elite magma giant giant serving as a boss of a Tormentors of Torghast event in the Maw. Defeat the monstrosity for 75 Soul Ash.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358486,
@@ -5240,7 +5154,7 @@ NS.RegisterNamedMob(161172, {
 -- === END: 161172 ===
 
 -- === ENTRY: 158665 ===
--- generated: d6484353ab87
+-- generated: 2044e0892442
 NS.RegisterNamedMob(158665, {
     name = "Ghelak the Incarcerator",
     subtitle = "Maw guard · Mawsworn",
@@ -5256,7 +5170,6 @@ NS.RegisterNamedMob(158665, {
         { "Status", "Killable" },
     },
     summary = [=[Ghelak the Incarcerator is a Maw guard located in the Planes of Torment in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166766,
@@ -5287,7 +5200,7 @@ NS.RegisterNamedMob(158665, {
 -- === END: 158665 ===
 
 -- === ENTRY: 172961 ===
--- generated: 9dec48dd5463
+-- generated: 10ca74593483
 NS.RegisterNamedMob(172961, {
     name = "Fused Stygia",
     subtitle = "Death elemental · Mawsworn",
@@ -5304,7 +5217,6 @@ NS.RegisterNamedMob(172961, {
     summary = [=[
         Fused Stygia are death elementals located in the Marrow's Coppice of the Beastwarrens in the Maw. Defeating them are an objective of Hunt: Death Elementals
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304093,
@@ -5349,7 +5261,7 @@ NS.RegisterNamedMob(172961, {
 -- === END: 172961 ===
 
 -- === ENTRY: 177422 ===
--- generated: 4764fa35f2c8
+-- generated: faf76c299930
 NS.RegisterNamedMob(177422, {
     name = "Girs",
     subtitle = "Helhound",
@@ -5363,7 +5275,6 @@ NS.RegisterNamedMob(177422, {
         { "Status", "Killable" },
     },
     summary = [=[Girs is a helhound located at Helgarde Keep in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333929,
@@ -5406,7 +5317,7 @@ NS.RegisterNamedMob(177422, {
 -- === END: 177422 ===
 
 -- === ENTRY: 178859 ===
--- generated: 699b7151f6ed
+-- generated: 4aa4f0e8c0a1
 NS.RegisterNamedMob(178859, {
     name = "Glassmaker",
     subtitle = "Death elemental",
@@ -5420,7 +5331,6 @@ NS.RegisterNamedMob(178859, {
         { "Status", "Killable" },
     },
     summary = [=[Glassmaker is a death elemental located in Calcis in the Maw during Night Fae Assault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356088,
@@ -5463,7 +5373,7 @@ NS.RegisterNamedMob(178859, {
 -- === END: 178859 ===
 
 -- === ENTRY: 174861 ===
--- generated: 1b7af1fb9350
+-- generated: 4edafd8a792a
 NS.RegisterNamedMob(174861, {
     name = "Gorged Shadehound",
     subtitle = "Shadehound",
@@ -5483,7 +5393,6 @@ NS.RegisterNamedMob(174861, {
 
         Like all Hunt bosses, the Shadehound can only be looted once per week.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341711,
@@ -5598,7 +5507,7 @@ NS.RegisterNamedMob(179377, {
 -- === END: 179377 ===
 
 -- === ENTRY: 171307 ===
--- generated: 56a8d0fb8a33
+-- generated: b2846ab59b97
 NS.RegisterNamedMob(171307, {
     name = "Grathalax",
     subtitle = "Maw caster · Mawsworn",
@@ -5613,7 +5522,6 @@ NS.RegisterNamedMob(171307, {
         { "Status", "Killable" },
     },
     summary = [=[Grathalax is a Maw caster located in the Extractor's Sanatorium in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -5641,7 +5549,7 @@ NS.RegisterNamedMob(171307, {
 -- === END: 171307 ===
 
 -- === ENTRY: 178368 ===
--- generated: 7a7a9186fc82
+-- generated: 3d129f464eec
 NS.RegisterNamedMob(178368, {
     name = "Furous",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -5658,7 +5566,6 @@ NS.RegisterNamedMob(178368, {
     summary = [=[
         Furous is a Mawsworn construct that spawns where Soulforger Rhovus normally would at Zovaal's Cauldron in the Maw. Pelodis wants the Maw Walker to defeat the construct during the Kyrian Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357370,
@@ -5708,7 +5615,7 @@ NS.RegisterNamedMob(178368, {
 -- === END: 178368 ===
 
 -- === ENTRY: 157958 ===
--- generated: b01221fb2419
+-- generated: f0a7eb403c22
 NS.RegisterNamedMob(157958, {
     name = "Grand Automaton",
     subtitle = "Centurion · Mawsworn",
@@ -5724,7 +5631,6 @@ NS.RegisterNamedMob(157958, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Automatons are centurions located in Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276754,
@@ -5744,7 +5650,7 @@ NS.RegisterNamedMob(157958, {
 -- === END: 157958 ===
 
 -- === ENTRY: 177370 ===
--- generated: 051b73e3403d
+-- generated: d775031803a3
 NS.RegisterNamedMob(177370, {
     name = "Grievous Soul Crusher",
     subtitle = "Charred behemoth",
@@ -5758,7 +5664,6 @@ NS.RegisterNamedMob(177370, {
         { "Status", "Killable" },
     },
     summary = [=[Grievous Soul Crusher is a charred behemoth located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297166,
@@ -5801,7 +5706,7 @@ NS.RegisterNamedMob(177575, {
 -- === END: 177575 ===
 
 -- === ENTRY: 178572 ===
--- generated: 70bbbd73b23a
+-- generated: f1bb136c1be7
 NS.RegisterNamedMob(178572, {
     name = "Furious Shade",
     subtitle = "Shade",
@@ -5815,7 +5720,6 @@ NS.RegisterNamedMob(178572, {
         { "Status", "Killable" },
     },
     summary = [=[Furious Shades are shades located in the River of Souls in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358265,
@@ -5858,7 +5762,7 @@ NS.RegisterNamedMob(231677, {
 -- === END: 231677 ===
 
 -- === ENTRY: 177442 ===
--- generated: c15cdf3b9b76
+-- generated: 958dc4ea4ef3
 NS.RegisterNamedMob(177442, {
     name = "Hrodvetni",
     subtitle = "Helhound",
@@ -5872,7 +5776,6 @@ NS.RegisterNamedMob(177442, {
         { "Status", "Killable" },
     },
     summary = [=[Hrodvetni is a helhound located at Helgarde Keep in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333929,
@@ -5915,7 +5818,7 @@ NS.RegisterNamedMob(177442, {
 -- === END: 177442 ===
 
 -- === ENTRY: 168978 ===
--- generated: 6446eb72f5c4
+-- generated: b36b52d9d95f
 NS.RegisterNamedMob(168978, {
     name = "Hulking Enforcer",
     subtitle = "Charred behemoth · Mawsworn",
@@ -5930,7 +5833,6 @@ NS.RegisterNamedMob(168978, {
         { "Status", "Killable" },
     },
     summary = [=[The Hulking Enforcers are charred behemoths located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335485,
@@ -5978,7 +5880,7 @@ NS.RegisterNamedMob(178270, {
 -- === END: 178270 ===
 
 -- === ENTRY: 178882 ===
--- generated: 001f212f64cd
+-- generated: 6d9ba6933f90
 NS.RegisterNamedMob(178882, {
     name = "Kazj The Sentinel",
     subtitle = "Mawsworn construct",
@@ -5993,7 +5895,6 @@ NS.RegisterNamedMob(178882, {
     summary = [=[
         Kazj The Sentinel is a Mawsworn construct located in the Maw as a boss of a Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357183,
@@ -6046,7 +5947,7 @@ NS.RegisterNamedMob(178882, {
 -- === END: 178882 ===
 
 -- === ENTRY: 177118 ===
--- generated: faebdd13c478
+-- generated: ce73cdc758f9
 NS.RegisterNamedMob(177118, {
     name = "Keeper of Chains",
     subtitle = "Maw caster · Mawsworn",
@@ -6060,7 +5961,6 @@ NS.RegisterNamedMob(177118, {
         { "Location", "Maw" },
     },
     summary = [=[The Keeper of Chains is a Maw caster located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355947,
@@ -6096,7 +5996,7 @@ NS.RegisterNamedMob(177118, {
 -- === END: 177118 ===
 
 -- === ENTRY: 177129 ===
--- generated: 61dd97c4bed3
+-- generated: 04325a3b200d
 NS.RegisterNamedMob(177129, {
     name = "Weaponmaster Hyrev",
     subtitle = "Maw guard · Mawsworn",
@@ -6113,7 +6013,6 @@ NS.RegisterNamedMob(177129, {
     summary = [=[
         Weaponmaster Hyrev is a Mawsworn located at Desmotaeron in the Maw. He wields and drops Dra'gora (item) for Weapon in Hand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329319,
@@ -6163,7 +6062,7 @@ NS.RegisterNamedMob(180331, {
 -- === END: 180331 ===
 
 -- === ENTRY: 177135 ===
--- generated: 7d2bb7a08d6b
+-- generated: dc44c42c70ce
 NS.RegisterNamedMob(177135, {
     name = "Helsworn Beastlord",
     subtitle = "Kyrian · Helsworn",
@@ -6179,7 +6078,6 @@ NS.RegisterNamedMob(177135, {
         { "Status", "Killable" },
     },
     summary = [=[Helsworn Beastlords are kyrian located in Desmotaeron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304948,
@@ -6214,7 +6112,7 @@ NS.RegisterNamedMob(177135, {
 -- === END: 177135 ===
 
 -- === ENTRY: 178070 ===
--- generated: 2df8f6fc67d0
+-- generated: 474c235f1ec5
 NS.RegisterNamedMob(178070, {
     name = "Infernus the Infinite",
     subtitle = "Bound fire elemental",
@@ -6230,7 +6128,6 @@ NS.RegisterNamedMob(178070, {
     summary = [=[
         Infernus the Infinite is a bound fire elemental located at Zovaal's Cauldron in the Maw during a Kyrian Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357183,
@@ -6323,7 +6220,7 @@ NS.RegisterNamedMob(175012, {
 -- === END: 175012 ===
 
 -- === ENTRY: 178311 ===
--- generated: d49d8c740905
+-- generated: f4d335816af4
 NS.RegisterNamedMob(178311, {
     name = "Kjellrun",
     subtitle = "Kyrian · Mawsworn",
@@ -6340,7 +6237,6 @@ NS.RegisterNamedMob(178311, {
     summary = [=[
         Kjellrun, the Harrower, is a Mawsworn kyrian located in Desmotaeron of the Maw. She drops the Helwrought Seal for The Caged Bird.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -6387,7 +6283,7 @@ NS.RegisterNamedMob(175826, {
 -- === END: 175826 ===
 
 -- === ENTRY: 177301 ===
--- generated: efef6394a8ee
+-- generated: 96ea704365be
 NS.RegisterNamedMob(177301, {
     name = "Helsworn Dominator",
     subtitle = "Kyrian · Helsworn",
@@ -6404,7 +6300,6 @@ NS.RegisterNamedMob(177301, {
     summary = [=[
         Helsworn Dominators are Helsworn kyrian located in the Helgarde Keep of Desmotaeron in the Maw. The dominators are working on Forsworn Prisoners and must be defeated while on What Maldraxxus Does Best.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345552,
@@ -6423,7 +6318,7 @@ NS.RegisterNamedMob(177301, {
 -- === END: 177301 ===
 
 -- === ENTRY: 177980 ===
--- generated: c79b3cd23f5f
+-- generated: a269ecc77f02
 NS.RegisterNamedMob(177980, {
     name = "Gruukuuek the Elder",
     subtitle = "Tirnenn",
@@ -6437,7 +6332,6 @@ NS.RegisterNamedMob(177980, {
         { "Status", "Killable" },
     },
     summary = [=[Gruukuuek the Elder is a tirnenn located in the Maw as a boss of a Tormentors of Torghast event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357499,
@@ -6485,7 +6379,7 @@ NS.RegisterNamedMob(177980, {
 -- === END: 177980 ===
 
 -- === ENTRY: 170692 ===
--- generated: 3602fbd3fb39
+-- generated: a8251883a7c5
 NS.RegisterNamedMob(170692, {
     name = "Krala",
     subtitle = "Kyrian · Mawsworn",
@@ -6501,7 +6395,6 @@ NS.RegisterNamedMob(170692, {
         { "Status", "Killable" },
     },
     summary = [=[Krala is a Mawsworn kyrian located in Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345552,
@@ -6539,7 +6432,7 @@ NS.RegisterNamedMob(170692, {
 -- === END: 170692 ===
 
 -- === ENTRY: 177168 ===
--- generated: f245dc0b8910
+-- generated: 63b6db618f2c
 NS.RegisterNamedMob(177168, {
     name = "Helsworn Soulbreaker",
     subtitle = "Kyrian · Helsworn",
@@ -6556,7 +6449,6 @@ NS.RegisterNamedMob(177168, {
     summary = [=[
         Helsworn Soulbreakers are Helsworn kyrian located in the Maw. Normally unattackable, they can be pulled out of the sky with Mawsworn Chains for Clip Their Wings during the Chains of Domination campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345552,
@@ -6582,7 +6474,7 @@ NS.RegisterNamedMob(177168, {
 -- === END: 177168 ===
 
 -- === ENTRY: 177132 ===
--- generated: 57d65ff6cc03
+-- generated: eb05bad86108
 NS.RegisterNamedMob(177132, {
     name = "Helsworn Soulseeker",
     subtitle = "Soul seeker · Helsworn",
@@ -6599,7 +6491,6 @@ NS.RegisterNamedMob(177132, {
     summary = [=[
         Helsworn Soulseekers are soul seekers located in Desmotaeron in the Maw. They rarely drop the Golden Eye battle pet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332431,
@@ -6626,7 +6517,7 @@ NS.RegisterNamedMob(177132, {
 -- === END: 177132 ===
 
 -- === ENTRY: 177131 ===
--- generated: ee5d052ad8df
+-- generated: 4b707e026771
 NS.RegisterNamedMob(177131, {
     name = "Helsworn Inquisitor",
     subtitle = "Kyrian · Helsworn",
@@ -6642,7 +6533,6 @@ NS.RegisterNamedMob(177131, {
         { "Status", "Killable" },
     },
     summary = [=[Helsworn Inquisitors are kyrian located in Desmotaeron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259220,
@@ -6668,7 +6558,7 @@ NS.RegisterNamedMob(177131, {
 -- === END: 177131 ===
 
 -- === ENTRY: 179234 ===
--- generated: 4ce6377afda5
+-- generated: 53580ded147e
 NS.RegisterNamedMob(179234, {
     name = "Loose Souls",
     subtitle = "Soul",
@@ -6684,7 +6574,6 @@ NS.RegisterNamedMob(179234, {
     summary = [=[
         Loose Souls are souls located in Helgarde Keep of Desmotaeron in the Maw as part of the Mor'geth encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354117,
@@ -6729,7 +6618,7 @@ NS.RegisterNamedMob(175331, {
 -- === END: 175331 ===
 
 -- === ENTRY: 165909 ===
--- generated: 8d6ff345948c
+-- generated: ba0a14d0253b
 NS.RegisterNamedMob(165909, {
     name = "Malice Shadow",
     subtitle = "Shade",
@@ -6746,7 +6635,6 @@ NS.RegisterNamedMob(165909, {
     summary = [=[
         Malice Shadows are located in the Planes of Torment during the Escape from the Maw. They are souls who have been in the Maw for untold ages, and as such they manifest as malevolent shades that wander the darkness. There is nothing left of these souls to save.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320610,
@@ -6781,7 +6669,7 @@ NS.RegisterNamedMob(165909, {
 -- === END: 165909 ===
 
 -- === ENTRY: 157820 ===
--- generated: 8a38ff8e4703
+-- generated: 7d3bfc46fa68
 NS.RegisterNamedMob(157820, {
     name = "Magmic Flamebinder",
     subtitle = "Maw caster · Mawsworn",
@@ -6796,7 +6684,6 @@ NS.RegisterNamedMob(157820, {
         { "Location", "Zovaal's Cauldron, Maw" },
     },
     summary = [=[Magmic Flamebinders are Maw casters located in Zovaal's Cauldron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275983,
@@ -6830,7 +6717,7 @@ NS.RegisterNamedMob(157820, {
 -- === END: 157820 ===
 
 -- === ENTRY: 178367 ===
--- generated: 3c2bde95e14f
+-- generated: 083a292b46b2
 NS.RegisterNamedMob(178367, {
     name = "Malfestus",
     subtitle = "Maw caster · Mawsworn",
@@ -6847,7 +6734,6 @@ NS.RegisterNamedMob(178367, {
     summary = [=[
         Malfestus is a Maw caster at Calcis in the Maw. Pelodis wants the Maw Walker to defeat the maw caster during the Kyrian Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355947,
@@ -6913,7 +6799,7 @@ NS.RegisterNamedMob(179376, {
 -- === END: 179376 ===
 
 -- === ENTRY: 177134 ===
--- generated: b64e038f4404
+-- generated: cf84b264f79f
 NS.RegisterNamedMob(177134, {
     name = "Maldraxxi Defector (Maw)",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -6931,7 +6817,6 @@ NS.RegisterNamedMob(177134, {
     summary = [=[
         Maldraxxi Defectors are elite gladiators in service to Baron Vyraz located in Desmotaeron in the Maw. A few of them patrol around the area, but most are stationed in pairs and can be overheard having conversations about Vyraz.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -6991,7 +6876,7 @@ NS.RegisterNamedMob(177134, {
 -- === END: 177134 ===
 
 -- === ENTRY: lumbering_creation ===
--- generated: 18ab6909d9e1
+-- generated: a080c48b86f9
 NS.RegisterNamedMob("lumbering_creation", {
     name = "Lumbering Creation",
     subtitle = "Husk · Mawsworn",
@@ -7006,7 +6891,6 @@ NS.RegisterNamedMob("lumbering_creation", {
         { "Status", "Killable" },
     },
     summary = [=[Lumbering Creations are husks located in Torghast and the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -7044,7 +6928,7 @@ NS.RegisterNamedMob("lumbering_creation", {
 -- === END: lumbering_creation ===
 
 -- === ENTRY: 169551 ===
--- generated: 0f1ba4d057e7
+-- generated: 0557559e7221
 NS.RegisterNamedMob(169551, {
     name = "Leerok the Scryer",
     subtitle = "Soul seeker · Mawsworn",
@@ -7058,7 +6942,6 @@ NS.RegisterNamedMob(169551, {
         { "Location", "Forlorn Respite, Maw" },
     },
     summary = [=[Leerok the Scryer is a soul seeker located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329991,
@@ -7119,7 +7002,7 @@ NS.RegisterNamedMob(175801, {
 -- === END: 175801 ===
 
 -- === ENTRY: 177144 ===
--- generated: 6bd2c896fa8e
+-- generated: 00518c409ca5
 NS.RegisterNamedMob(177144, {
     name = "Commander Mallamort",
     subtitle = "Maw guard · Mawsworn",
@@ -7134,7 +7017,6 @@ NS.RegisterNamedMob(177144, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Mallamort is a Maw guard located in the Face of Oblivion in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357107,
@@ -7243,7 +7125,7 @@ NS.RegisterNamedMob(171783, {
 -- === END: 171783 ===
 
 -- === ENTRY: 171316 ===
--- generated: 0a70e1fae12a
+-- generated: addbaff0a42e
 NS.RegisterNamedMob(171316, {
     name = "Malevolent Stygia",
     subtitle = "Death elemental · Mawsworn",
@@ -7257,7 +7139,6 @@ NS.RegisterNamedMob(171316, {
         { "Location", "Tremaculum, Maw" },
     },
     summary = [=[Malevolent Stygia is a death elemental located in the Tremaculum in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330569,
@@ -7284,7 +7165,7 @@ NS.RegisterNamedMob(171316, {
 -- === END: 171316 ===
 
 -- === ENTRY: 178856 ===
--- generated: 878727a8def6
+-- generated: 65b9769b6d17
 NS.RegisterNamedMob(178856, {
     name = "Maldraxxi Harvester",
     subtitle = "Undead",
@@ -7298,7 +7179,6 @@ NS.RegisterNamedMob(178856, {
         { "Status", "Killable" },
     },
     summary = [=[Maldraxxi Harvesters are undead located in Desmotaeron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358236,
@@ -7350,7 +7230,7 @@ NS.RegisterNamedMob(175976, {
 -- === END: 175976 ===
 
 -- === ENTRY: 231722 ===
--- generated: 76ce9d086b29
+-- generated: af416194c863
 NS.RegisterNamedMob(231722, {
     name = "Lamenting Visage",
     subtitle = "Wraith",
@@ -7366,7 +7246,6 @@ NS.RegisterNamedMob(231722, {
     summary = [=[
         Lamenting Visages are wraiths found at the Planes of Torment in the Maw during Preludes and Preparations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -7516,7 +7395,7 @@ NS.RegisterNamedMob(171525, {
 -- === END: 171525 ===
 
 -- === ENTRY: 177623 ===
--- generated: e1fc207f45b6
+-- generated: c9cd0c7b62a6
 NS.RegisterNamedMob(177623, {
     name = "Mawsworn Challenger",
     subtitle = "Maw guard · Mawsworn",
@@ -7531,7 +7410,6 @@ NS.RegisterNamedMob(177623, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Challengers are Maw guards located at Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346811,
@@ -7555,7 +7433,7 @@ NS.RegisterNamedMob(177623, {
 -- === END: 177623 ===
 
 -- === ENTRY: 183173 ===
--- generated: 2d049864f3de
+-- generated: 3b5a7be2aa12
 NS.RegisterNamedMob(183173, {
     name = "Mawsworn Blackguard",
     subtitle = "Maw necromancer · Mawsworn",
@@ -7574,7 +7452,6 @@ NS.RegisterNamedMob(183173, {
 
         These units serve as targets for Who Sent You?, which was made difficult after the removal of the Eye of the Jailer (mechanic) mechanic when completing Focusing the Eye in the Chains of Domination campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347225,
@@ -7620,7 +7497,7 @@ NS.RegisterNamedMob(183173, {
 -- === END: 183173 ===
 
 -- === ENTRY: mawrat_mob ===
--- generated: 5ec46d0847ed
+-- generated: d90385ad6edd
 NS.RegisterNamedMob("mawrat_mob", {
     name = "Mawrat",
     subtitle = "Mawrat",
@@ -7635,7 +7512,6 @@ NS.RegisterNamedMob("mawrat_mob", {
     summary = [=[
         Mawrats are mawrats located in Torghast, Tower of the Damned. Use the anima power Bloating Fodder to defeat 100 of them to earn the achievement Explosive Extermination. They are also found in the Maw and the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -7657,7 +7533,7 @@ NS.RegisterNamedMob("mawrat_mob", {
 -- === END: mawrat_mob ===
 
 -- === ENTRY: 178899 ===
--- generated: 9385bd07a393
+-- generated: 4cb88bd46736
 NS.RegisterNamedMob(178899, {
     name = "Manifestation of Pain",
     subtitle = "Manifestation",
@@ -7672,7 +7548,6 @@ NS.RegisterNamedMob(178899, {
     summary = [=[
         Manifestation of Pain is a manifestation located in the Maw as a boss of a Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357422,
@@ -7744,7 +7619,7 @@ NS.RegisterNamedMob(169550, {
 -- === END: 169550 ===
 
 -- === ENTRY: 165075 ===
--- generated: 3d6676fba476
+-- generated: f80eab46b463
 NS.RegisterNamedMob(165075, {
     name = "Mawsworn Avenger",
     subtitle = "Kyrian · Mawsworn",
@@ -7760,7 +7635,6 @@ NS.RegisterNamedMob(165075, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Avenger is a Mawsworn kyrian guarding Watcher Havros in Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345552,
@@ -7779,7 +7653,7 @@ NS.RegisterNamedMob(165075, {
 -- === END: 165075 ===
 
 -- === ENTRY: 170740 ===
--- generated: 9ab8e76e3ba3
+-- generated: 0c5b87565e3f
 NS.RegisterNamedMob(170740, {
     name = "Master Shadeweaver",
     subtitle = "Maw caster · Mawsworn",
@@ -7794,7 +7668,6 @@ NS.RegisterNamedMob(170740, {
         { "Status", "Killable" },
     },
     summary = [=[Master Shadeweavers are Maw casters located at the Altar of Domination in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329432,
@@ -7821,7 +7694,7 @@ NS.RegisterNamedMob(170740, {
 -- === END: 170740 ===
 
 -- === ENTRY: 177938 ===
--- generated: 18181b09df7e
+-- generated: cfe83db8fd51
 NS.RegisterNamedMob(177938, {
     name = "Mawforged Construct",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -7837,7 +7710,6 @@ NS.RegisterNamedMob(177938, {
         { "Status", "Killable" },
     },
     summary = [=[Mawforged Constructs are Mawsworn construct located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357183,
@@ -7950,7 +7822,7 @@ NS.RegisterNamedMob(169747, {
 -- === END: 169747 ===
 
 -- === ENTRY: maw_roach ===
--- generated: 67026aa9a379
+-- generated: a61e820b8705
 NS.RegisterNamedMob("maw_roach", {
     name = "Maw Roach",
     subtitle = "Maw roach",
@@ -7964,7 +7836,6 @@ NS.RegisterNamedMob("maw_roach", {
         { "Status", "Killable" },
     },
     summary = [=[Maw Roaches are maw roaches located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346722,
@@ -7978,7 +7849,7 @@ NS.RegisterNamedMob("maw_roach", {
 -- === END: maw_roach ===
 
 -- === ENTRY: 175705 ===
--- generated: 74a237e05592
+-- generated: 372680dfbf44
 NS.RegisterNamedMob(175705, {
     name = "Runemaster Mavrok",
     subtitle = "Maw caster · Mawsworn",
@@ -7995,7 +7866,6 @@ NS.RegisterNamedMob(175705, {
     summary = [=[
         Runemaster Mavrok is a Maw caster found in the depths of the Echoing Caverns of the Beastwarrens in the Maw. He is occupied with draining the anima of fallen brokers sent by Cartel Ve. Ve'brax claims he is next to be drained.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -8027,7 +7897,7 @@ NS.RegisterNamedMob(175705, {
 -- === END: 175705 ===
 
 -- === ENTRY: 177972 ===
--- generated: 7d4626eac96c
+-- generated: 3e4bbc6d31e7
 NS.RegisterNamedMob(177972, {
     name = "Malleus Grakizz",
     subtitle = "Charred behemoth",
@@ -8043,7 +7913,6 @@ NS.RegisterNamedMob(177972, {
     summary = [=[
         Malleus Grakizz is a charred behemoth located in the Maw as a boss of a Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357422,
@@ -8094,7 +7963,7 @@ NS.RegisterNamedMob(177972, {
 -- === END: 177972 ===
 
 -- === ENTRY: 177128 ===
--- generated: 88fd40ce65bb
+-- generated: c6cad1be38ea
 NS.RegisterNamedMob(177128, {
     name = "Mawsworn Champion",
     subtitle = "Maw guard · Mawsworn",
@@ -8111,7 +7980,6 @@ NS.RegisterNamedMob(177128, {
     summary = [=[
         Mawsworn Champions are Maw guards found at the Altar of Domination and Face of Oblivion in the Maw during a Necrolord Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356928,
@@ -8137,7 +8005,7 @@ NS.RegisterNamedMob(177128, {
 -- === END: 177128 ===
 
 -- === ENTRY: 177813 ===
--- generated: d55f88827256
+-- generated: dba4e6952157
 NS.RegisterNamedMob(177813, {
     name = "Mawchained Demolisher",
     subtitle = "Charred behemoth · Mawsworn",
@@ -8154,7 +8022,6 @@ NS.RegisterNamedMob(177813, {
     summary = [=[
         Mawchained Demolishers are charred behemoths found at the Face of Oblivion in the Maw during a Necrolord Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356088,
@@ -8193,7 +8060,7 @@ NS.RegisterNamedMob(177813, {
 -- === END: 177813 ===
 
 -- === ENTRY: 177833 ===
--- generated: 29d16e8c909f
+-- generated: c871fc55da7e
 NS.RegisterNamedMob(177833, {
     name = "Mawchained Rampager",
     subtitle = "Charred behemoth · Mawsworn",
@@ -8210,7 +8077,6 @@ NS.RegisterNamedMob(177833, {
     summary = [=[
         Mawchained Rampagers are charred behemoths found at the Face of Oblivion in the Maw during a Necrolord Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356088,
@@ -8250,7 +8116,7 @@ NS.RegisterNamedMob(177833, {
 -- === END: 177833 ===
 
 -- === ENTRY: 177831 ===
--- generated: 513bd84fcf19
+-- generated: 61d7caf04b20
 NS.RegisterNamedMob(177831, {
     name = "Mawchained Deadeye",
     subtitle = "Maw guard · Mawsworn",
@@ -8267,7 +8133,6 @@ NS.RegisterNamedMob(177831, {
     summary = [=[
         Mawchained Deadeyes are Maw guards found at the Face of Oblivion in the Maw during a Necrolord Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346208,
@@ -8310,7 +8175,7 @@ NS.RegisterNamedMob(168921, {
 -- === END: 168921 ===
 
 -- === ENTRY: 175707 ===
--- generated: 3c197de9e793
+-- generated: 8e24f04b1d5a
 NS.RegisterNamedMob(175707, {
     name = "Mawsworn Instructor",
     subtitle = "Tormenter · Mawsworn",
@@ -8325,7 +8190,6 @@ NS.RegisterNamedMob(175707, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Instructors are tormenters located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329432,
@@ -8438,7 +8302,7 @@ NS.RegisterNamedMob(175974, {
 -- === END: 175974 ===
 
 -- === ENTRY: 170728 ===
--- generated: 79b976fba5d2
+-- generated: a45065f6ac0b
 NS.RegisterNamedMob(170728, {
     name = "Mawsworn Conqueror",
     subtitle = "Kyrian · Mawsworn",
@@ -8458,7 +8322,6 @@ NS.RegisterNamedMob(170728, {
 
         Maw guard versions are encountered by adventure companions in the Altar of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316227,
@@ -8507,7 +8370,7 @@ NS.RegisterNamedMob(176331, {
 -- === END: 176331 ===
 
 -- === ENTRY: 177323 ===
--- generated: ec270db5a380
+-- generated: dc390c6002b1
 NS.RegisterNamedMob(177323, {
     name = "Mawsworn Guard (Maw)",
     subtitle = "Maw guard · Mawsworn",
@@ -8522,7 +8385,6 @@ NS.RegisterNamedMob(177323, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Guards are Maw guards located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329319,
@@ -8599,7 +8461,7 @@ NS.RegisterNamedMob(172406, {
 -- === END: 172406 ===
 
 -- === ENTRY: 177133 ===
--- generated: 3cf60a5bb54d
+-- generated: 2b50b21b1e26
 NS.RegisterNamedMob(177133, {
     name = "Mawsworn Deathsinger",
     subtitle = "Lich · Mawsworn",
@@ -8617,7 +8479,6 @@ NS.RegisterNamedMob(177133, {
     summary = [=[
         Mawsworn Deathsingers are liches located at Desmotaeron in the Maw. One is found draining the anima from the soul of High Priest Benedictus Voss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356680,
@@ -8653,7 +8514,7 @@ NS.RegisterNamedMob(177133, {
 -- === END: 177133 ===
 
 -- === ENTRY: 177735 ===
--- generated: bd075b347394
+-- generated: 4d8a46334ec0
 NS.RegisterNamedMob(177735, {
     name = "Mawsworn Disrupter",
     subtitle = "Maw guard · Mawsworn",
@@ -8667,7 +8528,6 @@ NS.RegisterNamedMob(177735, {
         { "Location", "Perdition Hold, Maw" },
     },
     summary = [=[Mawsworn Disrupters are Maw guards located at Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346811,
@@ -8709,7 +8569,7 @@ NS.RegisterNamedMob(177735, {
 -- === END: 177735 ===
 
 -- === ENTRY: mawsworn_flametender ===
--- generated: e6cff560535c
+-- generated: 5d3f3dbe36ce
 NS.RegisterNamedMob("mawsworn_flametender", {
     name = "Mawsworn Flametender",
     subtitle = "Maw caster · Mawsworn",
@@ -8726,7 +8586,6 @@ NS.RegisterNamedMob("mawsworn_flametender", {
     summary = [=[
         Mawsworn Flametenders are Maw casters located in Torghast, Tower of the Damned. They also appear in the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275983,
@@ -8780,7 +8639,7 @@ NS.RegisterNamedMob(175425, {
 -- === END: 175425 ===
 
 -- === ENTRY: 169605 ===
--- generated: 771cb2572be7
+-- generated: cad124edc265
 NS.RegisterNamedMob(169605, {
     name = "Mawsworn Collector",
     subtitle = "Maw caster · Mawsworn",
@@ -8798,7 +8657,6 @@ NS.RegisterNamedMob(169605, {
     summary = [=[
         Mawsworn Collectors are Maw casters located all throughout Gorgoa: River of Souls in the Maw. They will try to trap any Helpless Soul that gets too close.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330436,
@@ -8862,7 +8720,7 @@ NS.RegisterNamedMob(170518, {
 -- === END: 170518 ===
 
 -- === ENTRY: 167323 ===
--- generated: ec553c1e8afb
+-- generated: 053cfb91f051
 NS.RegisterNamedMob(167323, {
     name = "Mawsworn Deadeye",
     subtitle = "Maw guard · Mawsworn",
@@ -8878,7 +8736,6 @@ NS.RegisterNamedMob(167323, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Deadeyes are Maw guards located in the Tremaculum in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346208,
@@ -8928,7 +8785,7 @@ NS.RegisterNamedMob(168534, {
 -- === END: 168534 ===
 
 -- === ENTRY: 157810 ===
--- generated: 7fd736f689cd
+-- generated: af900b670c0a
 NS.RegisterNamedMob(157810, {
     name = "Mawsworn Endbringer",
     subtitle = "Maw caster · Mawsworn",
@@ -8946,7 +8803,6 @@ NS.RegisterNamedMob(157810, {
     summary = [=[
         Mawsworn Endbringers are Maw casters found in Torghast, Tower of the Damned. They were originally only found in the Upper Reaches wing. They are also found in the Maw during the Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -8970,7 +8826,7 @@ NS.RegisterNamedMob(157810, {
 -- === END: 157810 ===
 
 -- === ENTRY: 178107 ===
--- generated: bd17b4d55eb4
+-- generated: 0b33e773be87
 NS.RegisterNamedMob(178107, {
     name = "Mawsworn Crusher",
     subtitle = "Maw guard · Mawsworn",
@@ -8987,7 +8843,6 @@ NS.RegisterNamedMob(178107, {
     summary = [=[
         Mawsworn Crushers are Maw guards found fighting Nadjia the Mistblade at the Tremaculum in the Maw during a Venthyr Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166766,
@@ -9017,7 +8872,7 @@ NS.RegisterNamedMob(178107, {
 -- === END: 178107 ===
 
 -- === ENTRY: mawsworn_seeker ===
--- generated: 58a6f5d12b28
+-- generated: 1823dbaacc64
 NS.RegisterNamedMob("mawsworn_seeker", {
     name = "Mawsworn Seeker",
     subtitle = "Shadehound · Mawsworn",
@@ -9032,7 +8887,6 @@ NS.RegisterNamedMob("mawsworn_seeker", {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Seekers are shadehounds located in the Maw, Torghast, and the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336803,
@@ -9065,7 +8919,7 @@ NS.RegisterNamedMob("mawsworn_seeker", {
 -- === END: mawsworn_seeker ===
 
 -- === ENTRY: mawsworn_sentry ===
--- generated: f9909de4e53a
+-- generated: c7ba684586e5
 NS.RegisterNamedMob("mawsworn_sentry", {
     name = "Mawsworn Sentry",
     subtitle = "Maw guard · Mawsworn",
@@ -9082,7 +8936,6 @@ NS.RegisterNamedMob("mawsworn_sentry", {
     summary = [=[
         Mawsworn Sentries are Maw guards located in the Maw and Torghast, Tower of the Damned. One is also seen by the road to Korthia during Mysteries of the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329319,
@@ -9124,7 +8977,7 @@ NS.RegisterNamedMob("mawsworn_sentry", {
 -- === END: mawsworn_sentry ===
 
 -- === ENTRY: mawsworn_shackler_maw ===
--- generated: d2940bbe6872
+-- generated: ded5fc263251
 NS.RegisterNamedMob("mawsworn_shackler_maw", {
     name = "Mawsworn Shackler (Maw)",
     subtitle = "Maw guard · Mawsworn",
@@ -9138,7 +8991,6 @@ NS.RegisterNamedMob("mawsworn_shackler_maw", {
         { "Location", "Beastwarrens, Maw" },
     },
     summary = [=[Mawsworn Shacklers are Maw guards located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166766,
@@ -9189,7 +9041,7 @@ NS.RegisterNamedMob("mawsworn_shackler_maw", {
 -- === END: mawsworn_shackler_maw ===
 
 -- === ENTRY: 175930 ===
--- generated: 48e0ebbff620
+-- generated: 34a7c7c00a9f
 NS.RegisterNamedMob(175930, {
     name = "Mawsworn Necrobinder",
     subtitle = "Maw necromancer · Mawsworn",
@@ -9204,7 +9056,6 @@ NS.RegisterNamedMob(175930, {
         { "Location", "Perdition Hold, Maw" },
     },
     summary = [=[Mawsworn Necrobinders are maw necromancers located in Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Necrotic Shield",
@@ -9232,7 +9083,7 @@ NS.RegisterNamedMob(175930, {
 -- === END: 175930 ===
 
 -- === ENTRY: mawsworn_ritualist ===
--- generated: 213a32cf6d4a
+-- generated: 8d3489688979
 NS.RegisterNamedMob("mawsworn_ritualist", {
     name = "Mawsworn Ritualist",
     subtitle = "Maw caster · Mawsworn",
@@ -9249,7 +9100,6 @@ NS.RegisterNamedMob("mawsworn_ritualist", {
     summary = [=[
         The Mawsworn Ritualists are Maw casters located in the Beastwarrens in the Maw, Torghast, and Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339519,
@@ -9339,7 +9189,7 @@ NS.RegisterNamedMob(168980, {
 -- === END: 168980 ===
 
 -- === ENTRY: 177404 ===
--- generated: 2ec8dc295f28
+-- generated: 1ea13298adb3
 NS.RegisterNamedMob(177404, {
     name = "Mawsworn Obliterator",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -9354,7 +9204,6 @@ NS.RegisterNamedMob(177404, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Obliterators are Mawsworn constructs located at Helgarde Keep in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356088,
@@ -9375,7 +9224,7 @@ NS.RegisterNamedMob(177404, {
 -- === END: 177404 ===
 
 -- === ENTRY: mawsworn_kyrian ===
--- generated: b7f1886ca720
+-- generated: 2dfe7f3441bc
 NS.RegisterNamedMob("mawsworn_kyrian", {
     name = "Mawsworn Kyrian",
     subtitle = "Kyrian · Mawsworn",
@@ -9390,7 +9239,6 @@ NS.RegisterNamedMob("mawsworn_kyrian", {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Kyrian are Mawsworn kyrian located in Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304946,
@@ -9487,7 +9335,7 @@ NS.RegisterNamedMob(176262, {
 -- === END: 176262 ===
 
 -- === ENTRY: 175724 ===
--- generated: d8bbd6d44831
+-- generated: 249dd7372781
 NS.RegisterNamedMob(175724, {
     name = "Mawsworn Runemaster",
     subtitle = "Mawsworn",
@@ -9505,7 +9353,6 @@ NS.RegisterNamedMob(175724, {
 
         Other, shade-like runemasters appear at the Altar of Domination during the puzzle to obtain Crumbling Stele.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 349906,
@@ -9540,7 +9387,7 @@ NS.RegisterNamedMob(175724, {
 -- === END: 175724 ===
 
 -- === ENTRY: 179217 ===
--- generated: 38639a023d01
+-- generated: 63ca107f08a8
 NS.RegisterNamedMob(179217, {
     name = "Mawsworn Regulator",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -9556,7 +9403,6 @@ NS.RegisterNamedMob(179217, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Regulators are Mawsworn constructs located in the Crucible of the Damned in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355872,
@@ -9604,7 +9450,7 @@ NS.RegisterNamedMob(168680, {
 -- === END: 168680 ===
 
 -- === ENTRY: mawsworn_myrmidon ===
--- generated: 87d6ef8f25e3
+-- generated: 432ac7daee30
 NS.RegisterNamedMob("mawsworn_myrmidon", {
     name = "Mawsworn Myrmidon",
     subtitle = "Kyrian · Mawsworn",
@@ -9621,7 +9467,6 @@ NS.RegisterNamedMob("mawsworn_myrmidon", {
     summary = [=[
         Mawsworn Myrmidon are Mawsworn kyrian located in Cocyrus in the Maw. They are also seen swarming the airspace just before Korthia during Mysteries of the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305378,
@@ -9681,7 +9526,7 @@ NS.RegisterNamedMob("mawsworn_myrmidon", {
 -- === END: mawsworn_myrmidon ===
 
 -- === ENTRY: mawsworn_interceptor ===
--- generated: e3f693427092
+-- generated: df647384e906
 NS.RegisterNamedMob("mawsworn_interceptor", {
     name = "Mawsworn Interceptor",
     subtitle = "Maw guard · Mawsworn",
@@ -9700,7 +9545,6 @@ NS.RegisterNamedMob("mawsworn_interceptor", {
 
         Mawsworn kyrian versions are encountered by adventure companions in the Planes of Torment.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315802,
@@ -9792,7 +9636,7 @@ NS.RegisterNamedMob("mawsworn_interceptor", {
 -- === END: mawsworn_interceptor ===
 
 -- === ENTRY: mawsworn_outrider ===
--- generated: f4ff35c45a2d
+-- generated: 278d969812d4
 NS.RegisterNamedMob("mawsworn_outrider", {
     name = "Mawsworn Outrider",
     subtitle = "Maw guard · Mawsworn",
@@ -9809,7 +9653,6 @@ NS.RegisterNamedMob("mawsworn_outrider", {
     summary = [=[
         Mawsworn Outriders are Maw guards found patrolling the roads all throughout the Maw. When defeated, they will leave behind their Bridled Shadehounds which can be ridden for around a minute.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346208,
@@ -9837,7 +9680,7 @@ NS.RegisterNamedMob("mawsworn_outrider", {
 -- === END: mawsworn_outrider ===
 
 -- === ENTRY: 177915 ===
--- generated: 4a8389ff7a0a
+-- generated: c36daa9e3b95
 NS.RegisterNamedMob(177915, {
     name = "Mawsworn Rager",
     subtitle = "Maw guard · Mawsworn",
@@ -9852,7 +9695,6 @@ NS.RegisterNamedMob(177915, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Ragers are Maw guards found at Cocyrus in the Maw during a Kyrian Assault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357115,
@@ -9875,7 +9717,7 @@ NS.RegisterNamedMob(177915, {
 -- === END: 177915 ===
 
 -- === ENTRY: 175697 ===
--- generated: 2c347106120f
+-- generated: a99cc64f4fcc
 NS.RegisterNamedMob(175697, {
     name = "Mawsworn Veteran",
     subtitle = "Maw guard · Mawsworn",
@@ -9891,7 +9733,6 @@ NS.RegisterNamedMob(175697, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Veterans are Maw guards located in Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346811,
@@ -9925,7 +9766,7 @@ NS.RegisterNamedMob(175697, {
 -- === END: 175697 ===
 
 -- === ENTRY: mawsworn_vanquisher ===
--- generated: b14baf8b0eab
+-- generated: 7d69467cd24c
 NS.RegisterNamedMob("mawsworn_vanquisher", {
     name = "Mawsworn Vanquisher",
     subtitle = "Kyrian · Mawsworn",
@@ -9942,7 +9783,6 @@ NS.RegisterNamedMob("mawsworn_vanquisher", {
     summary = [=[
         Mawsworn Vanquishers are Mawsworn kyrian located in the Maw as well as at the Endless Sands in Zereth Mortis during Knocking On Death's Door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304946,
@@ -9982,7 +9822,7 @@ NS.RegisterNamedMob("mawsworn_vanquisher", {
 -- === END: mawsworn_vanquisher ===
 
 -- === ENTRY: 178958 ===
--- generated: 5b8f6744f38f
+-- generated: c4abafb07811
 NS.RegisterNamedMob(178958, {
     name = "Mor'geth",
     subtitle = "Maw caster · Mawsworn",
@@ -9999,7 +9839,6 @@ NS.RegisterNamedMob(178958, {
     summary = [=[
         Mor'geth is a Maw caster world boss located in Helgarde Keep of Desmotaeron in the Maw. While the world boss is active, the world quest Mor'geth (quest) is active and calls for the maw caster's death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stygian Fog",
@@ -10117,7 +9956,7 @@ NS.RegisterNamedMob(178958, {
 -- === END: 178958 ===
 
 -- === ENTRY: mawsworn_tormentor ===
--- generated: 1ae086362820
+-- generated: d7a035fbf1dd
 NS.RegisterNamedMob("mawsworn_tormentor", {
     name = "Mawsworn Tormentor",
     subtitle = "Mawsworn",
@@ -10130,7 +9969,6 @@ NS.RegisterNamedMob("mawsworn_tormentor", {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Tormentors are Maw casters and kyrian located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329325,
@@ -10187,7 +10025,7 @@ NS.RegisterNamedMob(172972, {
 -- === END: 172972 ===
 
 -- === ENTRY: 174107 ===
--- generated: 307d8a27987b
+-- generated: c15ced7b82c7
 NS.RegisterNamedMob(174107, {
     name = "Mawsworn Taskmaster",
     subtitle = "Maw guard · Mawsworn",
@@ -10203,7 +10041,6 @@ NS.RegisterNamedMob(174107, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Taskmasters are Maw guards located in the Beastwarrens and Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -10270,7 +10107,7 @@ NS.RegisterNamedMob(168977, {
 -- === END: 168977 ===
 
 -- === ENTRY: 170513 ===
--- generated: cbdf2645d7d5
+-- generated: 266a37cbffee
 NS.RegisterNamedMob(170513, {
     name = "Mawsworn Soulseeker",
     subtitle = "Soul seeker · Mawsworn",
@@ -10286,7 +10123,6 @@ NS.RegisterNamedMob(170513, {
     summary = [=[
         Mawsworn Soulseekers are normally soul seekers located in the Maw. At level one of Eye of the Jailer, they turn instead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332431,
@@ -10324,7 +10160,7 @@ NS.RegisterNamedMob(170513, {
 -- === END: 170513 ===
 
 -- === ENTRY: 175863 ===
--- generated: 59c6839fe7ee
+-- generated: 974773d1dc6d
 NS.RegisterNamedMob(175863, {
     name = "Inquisitor Moorlac",
     subtitle = "Tormenter · Mawsworn",
@@ -10339,7 +10175,6 @@ NS.RegisterNamedMob(175863, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Moorlac is a tormenter located at the Altar of Domination in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304093,
@@ -10376,7 +10211,7 @@ NS.RegisterNamedMob(175863, {
 -- === END: 175863 ===
 
 -- === ENTRY: 161084 ===
--- generated: 07692a332e44
+-- generated: 6a3565beec2e
 NS.RegisterNamedMob(161084, {
     name = "Mawsworn Soulweaver",
     subtitle = "Maw caster · Mawsworn",
@@ -10394,7 +10229,6 @@ NS.RegisterNamedMob(161084, {
     summary = [=[
         Mawsworn Soulweavers are Maw casters located at the Tremaculum in the Maw and in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -10464,7 +10298,7 @@ NS.RegisterNamedMob(162849, {
 -- === END: 162849 ===
 
 -- === ENTRY: 178002 ===
--- generated: 840aeb478fa5
+-- generated: 79c2e5bf41d6
 NS.RegisterNamedMob(178002, {
     name = "Mugrem the Soul Devourer",
     subtitle = "Ooze",
@@ -10478,7 +10312,6 @@ NS.RegisterNamedMob(178002, {
         { "Status", "Killable" },
     },
     summary = [=[Mugrem the Soul Devourer is an ooze that serves as a boss of a Tormentors of Torghast event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358058,
@@ -10522,7 +10355,7 @@ NS.RegisterNamedMob(178002, {
 -- === END: 178002 ===
 
 -- === ENTRY: 175881 ===
--- generated: b182e9c37d20
+-- generated: 788972284c6b
 NS.RegisterNamedMob(175881, {
     name = "Naelcrotix",
     subtitle = "Death elemental · Mawsworn",
@@ -10538,7 +10371,6 @@ NS.RegisterNamedMob(175881, {
     summary = [=[
         Naelcrotix is a death elemental located in the Maw. It spawns as part of the Wrath of the Jailer event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -10599,7 +10431,7 @@ NS.RegisterNamedMob(175708, {
 -- === END: 175708 ===
 
 -- === ENTRY: 178786 ===
--- generated: c78bba69f1c4
+-- generated: be58c45d228f
 NS.RegisterNamedMob(178786, {
     name = "Mawsworn Soulbreaker",
     subtitle = "Maw caster · Mawsworn",
@@ -10614,7 +10446,6 @@ NS.RegisterNamedMob(178786, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Soulbreakers are Maw casters located in Calcis in the Maw during Night Fae Assault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356928,
@@ -10663,7 +10494,7 @@ NS.RegisterNamedMob(178786, {
 -- === END: 178786 ===
 
 -- === ENTRY: mawsworn_ward ===
--- generated: 1408f8b8a220
+-- generated: 2be9a143fc96
 NS.RegisterNamedMob("mawsworn_ward", {
     name = "Mawsworn Ward",
     subtitle = "Crawling hand · Mawsworn",
@@ -10678,7 +10509,6 @@ NS.RegisterNamedMob("mawsworn_ward", {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Wards are crawling hands located in Skoldus Hall in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13584,
@@ -10696,7 +10526,7 @@ NS.RegisterNamedMob("mawsworn_ward", {
 -- === END: mawsworn_ward ===
 
 -- === ENTRY: 178855 ===
--- generated: 2a2af5865306
+-- generated: 356a5aeb1725
 NS.RegisterNamedMob(178855, {
     name = "Lady Nalis",
     subtitle = "Maw caster · Mawsworn",
@@ -10711,7 +10541,6 @@ NS.RegisterNamedMob(178855, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Nalis is a Maw caster located in Calcis in the Maw during Night Fae Assault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355805,
@@ -10768,7 +10597,7 @@ NS.RegisterNamedMob(171486, {
 -- === END: 171486 ===
 
 -- === ENTRY: 176013 ===
--- generated: f6a589aa5f38
+-- generated: 008a2789f404
 NS.RegisterNamedMob(176013, {
     name = "Mawsworn Warden",
     subtitle = "Kyrian · Mawsworn",
@@ -10784,7 +10613,6 @@ NS.RegisterNamedMob(176013, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Wardens are Mawsworn kyrian located in Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304946,
@@ -10805,7 +10633,7 @@ NS.RegisterNamedMob(176013, {
 -- === END: 176013 ===
 
 -- === ENTRY: 178349 ===
--- generated: b948d7b26069
+-- generated: 7481cf08c1ce
 NS.RegisterNamedMob(178349, {
     name = "Mawsworn Skylurker",
     subtitle = "Kyrian · Mawsworn",
@@ -10822,7 +10650,6 @@ NS.RegisterNamedMob(178349, {
     summary = [=[
         Mawsworn Skylurkers are Mawsworn kyrian found flying above the bridge just southwest of the Tremaculum in the Maw during a Venthyr Assault. They are getting attacked by Vorkai Trappers. Players need to use Korayn's Spear to bring them to the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304948,
@@ -10853,7 +10680,7 @@ NS.RegisterNamedMob(178349, {
 -- === END: 178349 ===
 
 -- === ENTRY: 154030 ===
--- generated: a62d60b4b1d7
+-- generated: 9c326e2c50fd
 NS.RegisterNamedMob(154030, {
     name = "Oddly Large Mawrat",
     subtitle = "Mawrat",
@@ -10870,7 +10697,6 @@ NS.RegisterNamedMob(154030, {
     summary = [=[
         Oddly Large Mawrats are mawrats located in Skoldus Hall in Torghast, Tower of the Damned. They are also found at the Tremaculum in the Maw during a Venthyr Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295929,
@@ -10893,7 +10719,7 @@ NS.RegisterNamedMob(154030, {
 -- === END: 154030 ===
 
 -- === ENTRY: 179284 ===
--- generated: 3856201aa9f4
+-- generated: c48edfc4a749
 NS.RegisterNamedMob(179284, {
     name = "Provoked Regulator",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -10907,7 +10733,6 @@ NS.RegisterNamedMob(179284, {
         { "Location", "Crucible of the Damned, Maw" },
     },
     summary = [=[Provoked Regulators are Mawsworn constructs located at the Crucible of the Damned in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355872,
@@ -10981,7 +10806,7 @@ NS.RegisterNamedMob(157824, {
 -- === END: 157824 ===
 
 -- === ENTRY: 167331 ===
--- generated: fcd04eeba1d4
+-- generated: 818475f84d52
 NS.RegisterNamedMob(167331, {
     name = "Nascent Shade",
     subtitle = "Shade · Mawsworn",
@@ -10996,7 +10821,6 @@ NS.RegisterNamedMob(167331, {
         { "Location", "Tremaculum, Maw" },
     },
     summary = [=[Nascent Shades are shades located at the Tremaculum in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329383,
@@ -11010,7 +10834,7 @@ NS.RegisterNamedMob(167331, {
 -- === END: 167331 ===
 
 -- === ENTRY: 162845 ===
--- generated: e488aff59eda
+-- generated: 9a94b269044b
 NS.RegisterNamedMob(162845, {
     name = "Orrholyn",
     subtitle = "Maw guard · Mawsworn",
@@ -11029,7 +10853,6 @@ NS.RegisterNamedMob(162845, {
 
          He also drops Bloodwicking Bands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 344941,
@@ -11065,7 +10888,7 @@ NS.RegisterNamedMob(162845, {
 -- === END: 162845 ===
 
 -- === ENTRY: 164064 ===
--- generated: 9879cdf82ff9
+-- generated: aa51797846c7
 NS.RegisterNamedMob(164064, {
     name = "Obolos",
     subtitle = "Maw caster · Mawsworn",
@@ -11080,7 +10903,6 @@ NS.RegisterNamedMob(164064, {
         { "Status", "Killable" },
     },
     summary = [=[Obolos is a Maw caster located in Gorgoa: River of Souls of the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345066,
@@ -11120,7 +10942,7 @@ NS.RegisterNamedMob(164064, {
 -- === END: 164064 ===
 
 -- === ENTRY: 179851 ===
--- generated: 12412efcf596
+-- generated: dd49c3e9df3c
 NS.RegisterNamedMob(179851, {
     name = "Guard Orguluus",
     subtitle = "Charred behemoth · Mawsworn",
@@ -11139,7 +10961,6 @@ NS.RegisterNamedMob(179851, {
 
         Orguluus patrols with two Soulless Vengeance shades in tow in a clockwise loop around the Soulstained Fields of the Beastwarrens, pathing along the road through the points , , , and .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358342,
@@ -11182,7 +11003,7 @@ NS.RegisterNamedMob(179851, {
 -- === END: 179851 ===
 
 -- === ENTRY: 158278 ===
--- generated: 7ee8979fe024
+-- generated: dc1d06ee09d6
 NS.RegisterNamedMob(158278, {
     name = "Nascent Devourer",
     subtitle = "Soul eater · Mawsworn",
@@ -11197,7 +11018,6 @@ NS.RegisterNamedMob(158278, {
         { "Status", "Killable" },
     },
     summary = [=[The Nascent Devourer is a rare soul eater located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336838,
@@ -11241,7 +11061,7 @@ NS.RegisterNamedMob(158278, {
 -- === END: 158278 ===
 
 -- === ENTRY: 179280 ===
--- generated: f1096bad6b75
+-- generated: 78a74b0707c0
 NS.RegisterNamedMob(179280, {
     name = "Provoked Watcher",
     subtitle = "Kyrian · Mawsworn",
@@ -11256,7 +11076,6 @@ NS.RegisterNamedMob(179280, {
         { "Status", "Killable" },
     },
     summary = [=[Provoked Watchers are Mawsworn kyrian located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304946,
@@ -11285,7 +11104,7 @@ NS.RegisterNamedMob(179280, {
 -- === END: 179280 ===
 
 -- === ENTRY: 169410 ===
--- generated: 000ccc8a9635
+-- generated: aa9ebb3a382d
 NS.RegisterNamedMob(169410, {
     name = "Pride of Lysonia",
     subtitle = "Death elemental",
@@ -11299,7 +11118,6 @@ NS.RegisterNamedMob(169410, {
         { "Status", "Killable" },
     },
     summary = [=[Pride of Lysonia is a death elemental located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342939,
@@ -11327,7 +11145,7 @@ NS.RegisterNamedMob(169410, {
 -- === END: 169410 ===
 
 -- === ENTRY: 177330 ===
--- generated: 5b4dc036362c
+-- generated: f625996e0b9f
 NS.RegisterNamedMob(177330, {
     name = "Promathiz",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -11343,7 +11161,6 @@ NS.RegisterNamedMob(177330, {
     summary = [=[
         Promathiz is a Mawsworn construct located at various locations in the Maw during the Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358260,
@@ -11419,7 +11236,7 @@ NS.RegisterNamedMob(173640, {
 -- === END: 173640 ===
 
 -- === ENTRY: 172207 ===
--- generated: 7935eb5f939d
+-- generated: 88e380784d02
 NS.RegisterNamedMob(172207, {
     name = "Odalrik",
     subtitle = "Maw caster · Mawsworn",
@@ -11434,7 +11251,6 @@ NS.RegisterNamedMob(172207, {
         { "Status", "Killable" },
     },
     summary = [=[Odalrik is a Maw caster located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304093,
@@ -11483,7 +11299,7 @@ NS.RegisterNamedMob(172639, {
 -- === END: 172639 ===
 
 -- === ENTRY: 172577 ===
--- generated: 862a68727239
+-- generated: 17baccdca846
 NS.RegisterNamedMob(172577, {
     name = "Orophea",
     subtitle = "Soul",
@@ -11506,7 +11322,6 @@ NS.RegisterNamedMob(172577, {
 
          Orophea may also drop Orophea's Lyre, Pantaloons of the Condemned Bard, and Fallen Adventurer's Cache.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343716,
@@ -11537,7 +11352,7 @@ NS.RegisterNamedMob(172577, {
 -- === END: 172577 ===
 
 -- === ENTRY: 231808 ===
--- generated: 6ad031199d3f
+-- generated: a2853464b9ac
 NS.RegisterNamedMob(231808, {
     name = "Pilfering Mawrat",
     subtitle = "Mawrat",
@@ -11553,7 +11368,6 @@ NS.RegisterNamedMob(231808, {
     summary = [=[
         Pilfering Mawrats are mawrats found at the Planes of Torment in the Maw during Preludes and Preparations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -11571,7 +11385,7 @@ NS.RegisterNamedMob(231808, {
 -- === END: 231808 ===
 
 -- === ENTRY: 160780 ===
--- generated: 828bbf800dbd
+-- generated: 765606e23d4b
 NS.RegisterNamedMob(160780, {
     name = "Prowling Soul-Eater",
     subtitle = "Soul eater",
@@ -11587,7 +11401,6 @@ NS.RegisterNamedMob(160780, {
     summary = [=[
         Prowling Soul-Eaters are soul eaters found at Ruin's Cradle in the Maw during Preludes and Preparations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336838,
@@ -11605,7 +11418,7 @@ NS.RegisterNamedMob(160780, {
 -- === END: 160780 ===
 
 -- === ENTRY: 178578 ===
--- generated: f6364822f1ff
+-- generated: f320ba170c81
 NS.RegisterNamedMob(178578, {
     name = "Overseer Champion",
     subtitle = "Kyrian · Mawsworn",
@@ -11622,7 +11435,6 @@ NS.RegisterNamedMob(178578, {
     summary = [=[
         The Overseer Champion is a Mawsworn kyrian found at the Tremaculum in the Maw during a Venthyr Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355881,
@@ -11656,7 +11468,7 @@ NS.RegisterNamedMob(178578, {
 -- === END: 178578 ===
 
 -- === ENTRY: 179283 ===
--- generated: 0435d51935b9
+-- generated: a85426c3e000
 NS.RegisterNamedMob(179283, {
     name = "Provoked Collector",
     subtitle = "Maw caster · Mawsworn",
@@ -11673,7 +11485,6 @@ NS.RegisterNamedMob(179283, {
     summary = [=[
         Provoked Collectors are Maw casters that spawn at the Crucible of the Damned in the Maw during a Night Fae Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -11704,7 +11515,7 @@ NS.RegisterNamedMob(179283, {
 -- === END: 179283 ===
 
 -- === ENTRY: 179285 ===
--- generated: 2ba15dabfe44
+-- generated: d77a72bc2176
 NS.RegisterNamedMob(179285, {
     name = "Provoked Magus",
     subtitle = "Maw caster · Mawsworn",
@@ -11721,7 +11532,6 @@ NS.RegisterNamedMob(179285, {
     summary = [=[
         Provoked Magi are Maw casters that spawn at the Crucible of the Damned in the Maw during a Night Fae Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335720,
@@ -11749,7 +11559,7 @@ NS.RegisterNamedMob(179285, {
 -- === END: 179285 ===
 
 -- === ENTRY: 162829 ===
--- generated: 8047d19c1f40
+-- generated: c25fb99641e0
 NS.RegisterNamedMob(162829, {
     name = "Razkazzar",
     subtitle = "Maw guard · Mawsworn",
@@ -11767,7 +11577,6 @@ NS.RegisterNamedMob(162829, {
 
          He also drops Razkazzar's Axe Grippers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343893,
@@ -11799,7 +11608,7 @@ NS.RegisterNamedMob(162829, {
 -- === END: 162829 ===
 
 -- === ENTRY: 177331 ===
--- generated: 7c8fb69f7a01
+-- generated: 461cdd45bdc9
 NS.RegisterNamedMob(177331, {
     name = "Sentinel Pyrophus",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -11816,7 +11625,6 @@ NS.RegisterNamedMob(177331, {
     summary = [=[
         Sentinel Pyrophus is a Mawsworn construct located in the Maw as a boss of a Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357278,
@@ -11869,7 +11677,7 @@ NS.RegisterNamedMob(177331, {
 -- === END: 177331 ===
 
 -- === ENTRY: 166263 ===
--- generated: 7d16077bedef
+-- generated: 5ca876dbfacd
 NS.RegisterNamedMob(166263, {
     name = "Rulkros",
     subtitle = "Kyrian · Cocyrus, Mawsworn",
@@ -11884,7 +11692,6 @@ NS.RegisterNamedMob(166263, {
         { "Status", "Killable" },
     },
     summary = [=[Rulkros is a Mawsworn kyrian located in Cocyrus in the Maw during Tracking a Wild God.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345552,
@@ -11933,7 +11740,7 @@ NS.RegisterNamedMob(175860, {
 -- === END: 175860 ===
 
 -- === ENTRY: 173197 ===
--- generated: d0e6905a38f5
+-- generated: 6a29c5fadc32
 NS.RegisterNamedMob(173197, {
     name = "Ravenous Soul Eater",
     subtitle = "Soul eater · Mawsworn",
@@ -11949,7 +11756,6 @@ NS.RegisterNamedMob(173197, {
     summary = [=[
         Ravenous Soul Eaters are soul eaters summoned by Undying Soulbinder in the Soulstained Fields of the Beastwarrens in the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336838,
@@ -11963,7 +11769,7 @@ NS.RegisterNamedMob(173197, {
 -- === END: 173197 ===
 
 -- === ENTRY: 178004 ===
--- generated: 953c7280f690
+-- generated: b0b993849bcf
 NS.RegisterNamedMob(178004, {
     name = "Intercessor Razzra",
     subtitle = "Maw caster · Mawsworn",
@@ -11978,7 +11784,6 @@ NS.RegisterNamedMob(178004, {
         { "Status", "Killable" },
     },
     summary = [=[Intercessor Razzra is a Maw caster located in the Maw as a boss of a Tormentors of Torghast event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357422,
@@ -12060,7 +11865,7 @@ NS.RegisterNamedMob(178877, {
 -- === END: 178877 ===
 
 -- === ENTRY: 175720 ===
--- generated: 9befee680b4f
+-- generated: aace96b27629
 NS.RegisterNamedMob(175720, {
     name = "Rune Hunter",
     subtitle = "Shadehound · Mawsworn",
@@ -12074,7 +11879,6 @@ NS.RegisterNamedMob(175720, {
         { "Location", "Maw" },
     },
     summary = [=[Rune Hunters are shadehounds located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336803,
@@ -12142,7 +11946,7 @@ NS.RegisterNamedMob(176071, {
 -- === END: 176071 ===
 
 -- === ENTRY: 175721 ===
--- generated: c10a7e22b83f
+-- generated: 9758bff85558
 NS.RegisterNamedMob(175721, {
     name = "Rune Inscriber",
     subtitle = "Maw necromancer · Mawsworn",
@@ -12157,7 +11961,6 @@ NS.RegisterNamedMob(175721, {
         { "Status", "Killable" },
     },
     summary = [=[Rune Inscribers are Maw necromancers located in Echoing Caverns in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346539,
@@ -12202,7 +12005,7 @@ NS.RegisterNamedMob(172970, {
 -- === END: 172970 ===
 
 -- === ENTRY: 166398 ===
--- generated: c9241f2d843b
+-- generated: 7d199499d5e0
 NS.RegisterNamedMob(166398, {
     name = "Soulforger Rhovus",
     subtitle = "Maw guard · Mawsworn",
@@ -12217,7 +12020,6 @@ NS.RegisterNamedMob(166398, {
         { "Status", "Killable" },
     },
     summary = [=[Soulforger Rhovus is a rare Maw guard located in Zovaal's Cauldron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345236,
@@ -12244,7 +12046,7 @@ NS.RegisterNamedMob(166398, {
 -- === END: 166398 ===
 
 -- === ENTRY: 172958 ===
--- generated: 3ef5412660d7
+-- generated: 2c84e2dce33e
 NS.RegisterNamedMob(172958, {
     name = "Roiling Stygia",
     subtitle = "Death elemental · Mawsworn",
@@ -12260,7 +12062,6 @@ NS.RegisterNamedMob(172958, {
     summary = [=[
         Roiling Stygia are death elementals located in the Beastwarrens in the Maw. Defeating them is an objective of Hunt: Death Elementals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341760,
@@ -12306,7 +12107,7 @@ NS.RegisterNamedMob(172958, {
 -- === END: 172958 ===
 
 -- === ENTRY: 175821 ===
--- generated: 9d17b54ab874
+-- generated: cfcebbae2c89
 NS.RegisterNamedMob(175821, {
     name = "Ratgusher",
     subtitle = "Charred behemoth",
@@ -12324,7 +12125,6 @@ NS.RegisterNamedMob(175821, {
 
          He also drops Belt of Ten Thousand Tails.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346349,
@@ -12360,7 +12160,7 @@ NS.RegisterNamedMob(175821, {
 -- === END: 175821 ===
 
 -- === ENTRY: 169780 ===
--- generated: 461758bded68
+-- generated: a8cf155a5ccb
 NS.RegisterNamedMob(169780, {
     name = "Resonant Misery",
     subtitle = "Manifestation",
@@ -12375,7 +12175,6 @@ NS.RegisterNamedMob(169780, {
         { "Status", "Killable" },
     },
     summary = [=[Resonant Miseries are manifestations located in Gorgoa: River of Souls in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336763,
@@ -12440,7 +12239,7 @@ NS.RegisterNamedMob(173717, {
 -- === END: 173717 ===
 
 -- === ENTRY: 231625 ===
--- generated: 34bdfcad5f8f
+-- generated: 3a615254ce42
 NS.RegisterNamedMob(231625, {
     name = "Ravenous Void",
     subtitle = "Shadow elemental",
@@ -12454,7 +12253,6 @@ NS.RegisterNamedMob(231625, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Voids are shadow elementals found at the Tremaculum in the Maw during Chaos Control.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439523,
@@ -12486,7 +12284,7 @@ NS.RegisterNamedMob(231625, {
 -- === END: 231625 ===
 
 -- === ENTRY: 177878 ===
--- generated: 04c505684470
+-- generated: 26afd4dbc190
 NS.RegisterNamedMob(177878, {
     name = "Rune-hardened Champion",
     subtitle = "Maw guard · Mawsworn",
@@ -12503,7 +12301,6 @@ NS.RegisterNamedMob(177878, {
     summary = [=[
         Rune-hardened Champions are Maw guards found at Perdition Hold in the Maw during a Necrolord Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356873,
@@ -12567,7 +12364,7 @@ NS.RegisterNamedMob(160781, {
 -- === END: 160781 ===
 
 -- === ENTRY: 172524 ===
--- generated: a46eb072cb02
+-- generated: 95865af91cef
 NS.RegisterNamedMob(172524, {
     name = "Skittering Broodmother",
     subtitle = "Mawrat",
@@ -12582,7 +12379,6 @@ NS.RegisterNamedMob(172524, {
     summary = [=[
         Skittering Broodmother is a mawrat located originally in the Mother's Den , then in the Pit of Anguish, of the Beastwarrens in the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345461,
@@ -12624,7 +12420,7 @@ NS.RegisterNamedMob(172524, {
 -- === END: 172524 ===
 
 -- === ENTRY: 177244 ===
--- generated: 138d610b6068
+-- generated: 03d1d35fd556
 NS.RegisterNamedMob(177244, {
     name = "Rune-hardened Retaliator",
     subtitle = "Maw guard · Mawsworn",
@@ -12639,7 +12435,6 @@ NS.RegisterNamedMob(177244, {
         { "Status", "Killable" },
     },
     summary = [=[Rune-hardened Retaliators are Maw guards located at Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356873,
@@ -12665,7 +12460,7 @@ NS.RegisterNamedMob(177244, {
 -- === END: 177244 ===
 
 -- === ENTRY: 177271 ===
--- generated: 9f262fc32810
+-- generated: 93d1bf7dfcf3
 NS.RegisterNamedMob(177271, {
     name = "Ironkeeper Salryx",
     subtitle = "Maw caster · Mawsworn",
@@ -12680,7 +12475,6 @@ NS.RegisterNamedMob(177271, {
         { "Status", "Killable" },
     },
     summary = [=[Ironkeeper Salryx is a Maw caster located at Helgarde Keep in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356865,
@@ -12753,7 +12547,7 @@ NS.RegisterNamedMob(176329, {
 -- === END: 176329 ===
 
 -- === ENTRY: 177861 ===
--- generated: 81018227878e
+-- generated: f2120927e7ee
 NS.RegisterNamedMob(177861, {
     name = "Rune-hardened Instructor",
     subtitle = "Maw caster · Mawsworn",
@@ -12768,7 +12562,6 @@ NS.RegisterNamedMob(177861, {
         { "Status", "Killable" },
     },
     summary = [=[Rune-hardened Instructors are Maw casters located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329432,
@@ -12809,7 +12602,7 @@ NS.RegisterNamedMob(177861, {
 -- === END: 177861 ===
 
 -- === ENTRY: 165978 ===
--- generated: 5156c8900a06
+-- generated: 58f7d90ef73d
 NS.RegisterNamedMob(165978, {
     name = "Scavenging Mawrat",
     subtitle = "Mawrat",
@@ -12824,7 +12617,6 @@ NS.RegisterNamedMob(165978, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Mawrats are mawrats located in the Planes of Torment during the Escape from the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -12838,7 +12630,7 @@ NS.RegisterNamedMob(165978, {
 -- === END: 165978 ===
 
 -- === ENTRY: 160785 ===
--- generated: dbddfb9f6fa9
+-- generated: 7587b2b72b86
 NS.RegisterNamedMob(160785, {
     name = "Shadehound Spirithunter",
     subtitle = "Shadehound · Mawsworn",
@@ -12853,7 +12645,6 @@ NS.RegisterNamedMob(160785, {
         { "Status", "Killable" },
     },
     summary = [=[Shadehound Spirithunters are shadehounds located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336803,
@@ -12874,7 +12665,7 @@ NS.RegisterNamedMob(160785, {
 -- === END: 160785 ===
 
 -- === ENTRY: 178883 ===
--- generated: 6f9cba58a334
+-- generated: 9fc0ee870488
 NS.RegisterNamedMob(178883, {
     name = "Sentinel Shakorzeth",
     subtitle = "Mawsworn construct",
@@ -12890,7 +12681,6 @@ NS.RegisterNamedMob(178883, {
     summary = [=[
         Sentinel Shakorzeth is a Mawsworn construct located at various locations in the Maw during the Tormentors of Torghast event. Defeat it for 10% progress toward Shaping Fate, progress on Minions of the Cold Dark, 75 Soul Ash, and a chance at Shakorzeth's Gorget.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357146,
@@ -12989,7 +12779,7 @@ NS.RegisterNamedMob(170211, {
 -- === END: 170211 ===
 
 -- === ENTRY: scurrying_mawrat ===
--- generated: a29bd491a28a
+-- generated: 531ecbc45429
 NS.RegisterNamedMob("scurrying_mawrat", {
     name = "Scurrying Mawrat",
     subtitle = "Mawrat",
@@ -13005,7 +12795,6 @@ NS.RegisterNamedMob("scurrying_mawrat", {
     summary = [=[
         Scurrying Mawrats are mawrats located in the Hungering Wastes in the Maw. The critter variant can be captured in a pet battle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -13027,7 +12816,7 @@ NS.RegisterNamedMob("scurrying_mawrat", {
 -- === END: scurrying_mawrat ===
 
 -- === ENTRY: 172521 ===
--- generated: 90ab49b44c44
+-- generated: 5c1a15168424
 NS.RegisterNamedMob(172521, {
     name = "Sanngror the Torturer",
     subtitle = "Kyrian · Mawsworn",
@@ -13046,7 +12835,6 @@ NS.RegisterNamedMob(172521, {
 
          Sanngror also has a slim chance to drop Sanngor's Spiked Band and Sharpclaw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304946,
@@ -13084,7 +12872,7 @@ NS.RegisterNamedMob(172521, {
 -- === END: 172521 ===
 
 -- === ENTRY: 178576 ===
--- generated: a91588703a70
+-- generated: 10f0be008067
 NS.RegisterNamedMob(178576, {
     name = "Shackler Champion",
     subtitle = "Maw guard · Mawsworn",
@@ -13099,7 +12887,6 @@ NS.RegisterNamedMob(178576, {
         { "Status", "Killable" },
     },
     summary = [=[The Shackler Champion is a Maw guard found at the Tremaculum in the Maw during a Venthyr Assault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166766,
@@ -13142,7 +12929,7 @@ NS.RegisterNamedMob(178576, {
 -- === END: 178576 ===
 
 -- === ENTRY: 177857 ===
--- generated: 8d09f38115f6
+-- generated: 46b3707c8db2
 NS.RegisterNamedMob(177857, {
     name = "Rune-hardened Demolisher",
     subtitle = "Charred behemoth · Mawsworn",
@@ -13159,7 +12946,6 @@ NS.RegisterNamedMob(177857, {
     summary = [=[
         Rune-hardened Demolishers are charred behemoths found at Perdition Hold in the Maw during a Necrolord Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335485,
@@ -13196,7 +12982,7 @@ NS.RegisterNamedMob(177857, {
 -- === END: 177857 ===
 
 -- === ENTRY: 177873 ===
--- generated: 8ea177012ba9
+-- generated: 116427f2a8b5
 NS.RegisterNamedMob(177873, {
     name = "Rune-hardened Eviscerator",
     subtitle = "Charred behemoth · Mawsworn",
@@ -13213,7 +12999,6 @@ NS.RegisterNamedMob(177873, {
     summary = [=[
         Rune-hardened Eviscerators are charred behemoths found at Perdition Hold in the Maw during a Necrolord Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356873,
@@ -13253,7 +13038,7 @@ NS.RegisterNamedMob(177873, {
 -- === END: 177873 ===
 
 -- === ENTRY: 177862 ===
--- generated: 7947f7dc9a17
+-- generated: eaa135d25a13
 NS.RegisterNamedMob(177862, {
     name = "Rune-hardened Myrmidon",
     subtitle = "Kyrian · Mawsworn",
@@ -13271,7 +13056,6 @@ NS.RegisterNamedMob(177862, {
     summary = [=[
         Rune-hardened Myrmidons are Mawsworn kyrian found at Perdition Hold in the Maw during a Necrolord Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356873,
@@ -13335,7 +13119,7 @@ NS.RegisterNamedMob(172814, {
 -- === END: 172814 ===
 
 -- === ENTRY: 169286 ===
--- generated: 5d0d621cae88
+-- generated: 20bac04366a0
 NS.RegisterNamedMob(169286, {
     name = "Soulsteel Colossus",
     subtitle = "Centurion",
@@ -13349,7 +13133,6 @@ NS.RegisterNamedMob(169286, {
         { "Status", "Destroyable" },
     },
     summary = [=[The Soulsteel Colossus is a centurion located at the Altar of Domination located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337021,
@@ -13446,7 +13229,7 @@ NS.RegisterNamedMob(176145, {
 -- === END: 176145 ===
 
 -- === ENTRY: 168673 ===
--- generated: fa0aaca6ca4e
+-- generated: eb92fb067802
 NS.RegisterNamedMob(168673, {
     name = "Starving Shadehound",
     subtitle = "Shadehound · Mawsworn",
@@ -13461,7 +13244,6 @@ NS.RegisterNamedMob(168673, {
         { "Status", "Killable" },
     },
     summary = [=[Starving Shadehounds are shadehounds located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336803,
@@ -13479,7 +13261,7 @@ NS.RegisterNamedMob(168673, {
 -- === END: 168673 ===
 
 -- === ENTRY: 170694 ===
--- generated: 4c6c8151770f
+-- generated: 85101f03cdd7
 NS.RegisterNamedMob(170694, {
     name = "Spectral Assassin (Maw)",
     subtitle = "Wraith · Mawsworn",
@@ -13495,7 +13277,6 @@ NS.RegisterNamedMob(170694, {
     summary = [=[
         Spectral Assassins are wraiths located in Perdition Hold in the Maw. They are generally only visible to players during the Words of Warding weekly quest. The also appear in The Rift.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336228,
@@ -13541,7 +13322,7 @@ NS.RegisterNamedMob(172928, {
 -- === END: 172928 ===
 
 -- === ENTRY: 175699 ===
--- generated: 79f51de0e19f
+-- generated: bf24a7a9355c
 NS.RegisterNamedMob(175699, {
     name = "Soul Feaster",
     subtitle = "Raven",
@@ -13554,7 +13335,6 @@ NS.RegisterNamedMob(175699, {
         { "Location", "Beastwarrens, Maw" },
     },
     summary = [=[Soul Feasters are ravens located throughout the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337754,
@@ -13606,7 +13386,7 @@ NS.RegisterNamedMob(178959, {
 -- === END: 178959 ===
 
 -- === ENTRY: 158304 ===
--- generated: 7dc374873e5d
+-- generated: 69905af86615
 NS.RegisterNamedMob(158304, {
     name = "Soul Eater",
     subtitle = "Soul eater · Mawsworn",
@@ -13624,7 +13404,6 @@ NS.RegisterNamedMob(158304, {
     summary = [=[
         Soul Eaters are soul eaters located near the entrance to the Beastwarrens in the Maw. One of them also spawns at the Face of Oblivion during Tracking a Wild God.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336838,
@@ -13645,7 +13424,7 @@ NS.RegisterNamedMob(158304, {
 -- === END: 158304 ===
 
 -- === ENTRY: 179537 ===
--- generated: b03ae232ed29
+-- generated: e29eb1f700e9
 NS.RegisterNamedMob(179537, {
     name = "Soulforge Ember",
     subtitle = "Unbound fire elemental",
@@ -13660,7 +13439,6 @@ NS.RegisterNamedMob(179537, {
         { "Status", "Killable" },
     },
     summary = [=[Soulforge Embers are unbound fire elementals located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358538,
@@ -13713,7 +13491,7 @@ NS.RegisterNamedMob(175940, {
 -- === END: 175940 ===
 
 -- === ENTRY: 177527 ===
--- generated: b75abe8f35a8
+-- generated: 237893522be1
 NS.RegisterNamedMob(177527, {
     name = "Soulrot Apparition",
     subtitle = "Shade",
@@ -13727,7 +13505,6 @@ NS.RegisterNamedMob(177527, {
         { "Status", "Killable" },
     },
     summary = [=[Soulrot Apparitions are shades that spawn during the Tormentors of Torghast event in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356032,
@@ -13755,7 +13532,7 @@ NS.RegisterNamedMob(177527, {
 -- === END: 177527 ===
 
 -- === ENTRY: 177425 ===
--- generated: a1b532f4cf17
+-- generated: b085670b21a7
 NS.RegisterNamedMob(177425, {
     name = "Soulrot Chorus",
     subtitle = "Shade",
@@ -13769,7 +13546,6 @@ NS.RegisterNamedMob(177425, {
         { "Status", "Killable" },
     },
     summary = [=[Soulrot Choruses are shades that spawn during the Tormentors of Torghast event in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296839,
@@ -13826,7 +13602,7 @@ NS.RegisterNamedMob(177184, {
 -- === END: 177184 ===
 
 -- === ENTRY: 177130 ===
--- generated: 8a2571aa505a
+-- generated: 029460d66c30
 NS.RegisterNamedMob(177130, {
     name = "Starving Corpsehound",
     subtitle = "Darkhound",
@@ -13840,7 +13616,6 @@ NS.RegisterNamedMob(177130, {
         { "Status", "Killable" },
     },
     summary = [=[Starving Corpsehounds are darkhounds found at Desmotaeron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331412,
@@ -13918,7 +13693,7 @@ NS.RegisterNamedMob("stygic_ember", {
 -- === END: stygic_ember ===
 
 -- === ENTRY: 172635 ===
--- generated: 34452bc8206f
+-- generated: a8d42df9572e
 NS.RegisterNamedMob(172635, {
     name = "Stygian Shardworm",
     subtitle = "Gyreworm · Mawsworn",
@@ -13932,7 +13707,6 @@ NS.RegisterNamedMob(172635, {
         { "Location", "Beastwarrens, Maw" },
     },
     summary = [=[Stygian Shardworms are gyreworms located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346770,
@@ -13994,7 +13768,7 @@ NS.RegisterNamedMob(176002, {
 -- === END: 176002 ===
 
 -- === ENTRY: stygian_giant ===
--- generated: 837ab0338792
+-- generated: 0dbb3a9eff3e
 NS.RegisterNamedMob("stygian_giant", {
     name = "Stygian Giant",
     subtitle = "Charred behemoth · Mawsworn",
@@ -14009,7 +13783,6 @@ NS.RegisterNamedMob("stygian_giant", {
         { "Status", "Killable" },
     },
     summary = [=[Stygian Giants are enormous charred behemoths located throughout the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335485,
@@ -14035,7 +13808,7 @@ NS.RegisterNamedMob("stygian_giant", {
 -- === END: stygian_giant ===
 
 -- === ENTRY: 156203 ===
--- generated: 5f6b894caaba
+-- generated: ac6acbaffc9e
 NS.RegisterNamedMob(156203, {
     name = "Stygian Incinerator",
     subtitle = "Bound fire elemental",
@@ -14053,7 +13826,6 @@ NS.RegisterNamedMob(156203, {
 
          It also drops Emberfused Band.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345523,
@@ -14084,7 +13856,7 @@ NS.RegisterNamedMob(156203, {
 -- === END: 156203 ===
 
 -- === ENTRY: 175972 ===
--- generated: 10f4469923d4
+-- generated: 045055efaac6
 NS.RegisterNamedMob(175972, {
     name = "Stygian Monolith",
     subtitle = "Death elemental · Mawsworn",
@@ -14099,7 +13871,6 @@ NS.RegisterNamedMob(175972, {
         { "Status", "Killable" },
     },
     summary = [=[Stygian Monoliths are death elementals located in Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347090,
@@ -14118,7 +13889,7 @@ NS.RegisterNamedMob(175972, {
 -- === END: 175972 ===
 
 -- === ENTRY: 176010 ===
--- generated: fa8dc90b09bc
+-- generated: 2b2ec685c5e8
 NS.RegisterNamedMob(176010, {
     name = "Stygian Abductor",
     subtitle = "Kyrian · Mawsworn",
@@ -14134,7 +13905,6 @@ NS.RegisterNamedMob(176010, {
     summary = [=[
         Stygian Abductors are Mawsworn kyrian located in the Maw. Players who have reached rank four of Eye of the Jailer will have these units spawn randomly, without warning. Without the Soul-Stabilizing Talisman from Ve'nari, they will prove rather difficult to fight off.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346835,
@@ -14163,7 +13933,7 @@ NS.RegisterNamedMob(176010, {
 -- === END: 176010 ===
 
 -- === ENTRY: 158025 ===
--- generated: cd247aa675da
+-- generated: 900b5dd611ed
 NS.RegisterNamedMob(158025, {
     name = "Darklord Taraxis",
     subtitle = "Bone wraith",
@@ -14181,7 +13951,6 @@ NS.RegisterNamedMob(158025, {
 
          In patch 9.1.0, he can also drop the Bonestorm Top toy and Taraxis' Treads.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329366,
@@ -14215,7 +13984,7 @@ NS.RegisterNamedMob(158025, {
 -- === END: 158025 ===
 
 -- === ENTRY: 170157 ===
--- generated: 30df8b1dd4ad
+-- generated: 91ddd9bf4157
 NS.RegisterNamedMob(170157, {
     name = "Stygian Runesmith",
     subtitle = "Maw guard · Mawsworn",
@@ -14230,7 +13999,6 @@ NS.RegisterNamedMob(170157, {
         { "Location", "Zovaal's Cauldron, Maw" },
     },
     summary = [=[Stygian Runesmiths are Maw guards located in Zovaal's Cauldron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345236,
@@ -14260,7 +14028,7 @@ NS.RegisterNamedMob(170157, {
 -- === END: 170157 ===
 
 -- === ENTRY: 170302 ===
--- generated: d8a23197839c
+-- generated: c392bf11bb29
 NS.RegisterNamedMob(170302, {
     name = "Talaporas, Herald of Pain",
     subtitle = "Maw caster · Mawsworn",
@@ -14282,7 +14050,6 @@ NS.RegisterNamedMob(170302, {
 
         Additionally, Talaporas drops the Borogove Cloak and Dominion Etching: Pain. The Dominion Etching, when combined with Dominion Etching: Loss from Apholeias, Herald of Loss, and Dominion Etching: Grief from Ekphoras, Herald of Grief will create Domination's Calling, and is used to summon Exos, Herald of Domination in the Altar of Domination in Perdition Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 344925,
@@ -14306,7 +14073,7 @@ NS.RegisterNamedMob(170302, {
 -- === END: 170302 ===
 
 -- === ENTRY: 178263 ===
--- generated: 009efe7b71fe
+-- generated: b117afe934a5
 NS.RegisterNamedMob(178263, {
     name = "Stygian Punisher",
     subtitle = "Death elemental",
@@ -14323,7 +14090,6 @@ NS.RegisterNamedMob(178263, {
     summary = [=[
         Stygian Punishers are death elementals located at Desmotaeron in the Maw. One is found guarding the Helsworn Chest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347090,
@@ -14366,7 +14132,7 @@ NS.RegisterNamedMob(172834, {
 -- === END: 172834 ===
 
 -- === ENTRY: 177427 ===
--- generated: 61dbaadc3049
+-- generated: 83a0547192f7
 NS.RegisterNamedMob(177427, {
     name = "The Mass of Souls",
     subtitle = "Shade",
@@ -14381,7 +14147,6 @@ NS.RegisterNamedMob(177427, {
     summary = [=[
         The Mass of Souls is a shade located at various locations in the Maw during a Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329862,
@@ -14441,7 +14206,7 @@ NS.RegisterNamedMob(177427, {
 -- === END: 177427 ===
 
 -- === ENTRY: 172962 ===
--- generated: 92407836e24c
+-- generated: fd0ad58602eb
 NS.RegisterNamedMob(172962, {
     name = "Tempered Stygia",
     subtitle = "Death elemental · Mawsworn",
@@ -14458,7 +14223,6 @@ NS.RegisterNamedMob(172962, {
     summary = [=[
         Tempered Stygia is a death elemental located in Marrow's Coppice of the Maw. Defeating it is the objective of Hunt: Death Elementals
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341761,
@@ -14506,7 +14270,7 @@ NS.RegisterNamedMob(172962, {
 -- === END: 172962 ===
 
 -- === ENTRY: 174700 ===
--- generated: 77cf03ca4517
+-- generated: bebea6b8f732
 NS.RegisterNamedMob(174700, {
     name = "Stygian Remnant",
     subtitle = "Shade · Mawsworn",
@@ -14521,7 +14285,6 @@ NS.RegisterNamedMob(174700, {
         { "Status", "Killable" },
     },
     summary = [=[Stygian Remnants are shades located throughout the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338563,
@@ -14540,7 +14303,7 @@ NS.RegisterNamedMob(174700, {
 -- === END: 174700 ===
 
 -- === ENTRY: 179409 ===
--- generated: 43f247fb3ce1
+-- generated: df11bd1390fd
 NS.RegisterNamedMob(179409, {
     name = "Throgtu",
     subtitle = "Maw caster · Mawsworn",
@@ -14557,7 +14320,6 @@ NS.RegisterNamedMob(179409, {
     summary = [=[
         Throgtu is a Maw caster located in Gorgoa: River of Souls in the Maw during the Night Fae Assault. Normally unattackable, use the Angry Needler Nest to pop the immunity shield and defeat the herald for That's Going to Sting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354148,
@@ -14603,7 +14365,7 @@ NS.RegisterNamedMob(179409, {
 -- === END: 179409 ===
 
 -- === ENTRY: 172637 ===
--- generated: 7b885ae4f321
+-- generated: 110fb582e976
 NS.RegisterNamedMob(172637, {
     name = "Stygian Shardling",
     subtitle = "Unbound earth elemental",
@@ -14617,7 +14379,6 @@ NS.RegisterNamedMob(172637, {
         { "Status", "Killable" },
     },
     summary = [=[Stygian Shardlings are unbound earth elementals located in the Beastwarrens in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343604,
@@ -14673,7 +14434,7 @@ NS.RegisterNamedMob(231920, {
 -- === END: 231920 ===
 
 -- === ENTRY: 178028 ===
--- generated: 0f08b181081e
+-- generated: 608b8d1a95b6
 NS.RegisterNamedMob(178028, {
     name = "Torghast Harrower",
     subtitle = "Maw caster · Mawsworn",
@@ -14690,7 +14451,6 @@ NS.RegisterNamedMob(178028, {
     summary = [=[
         Torghast Harrowers are Maw casters that spawn at Ruin's Cradle and the Tremaculum in the Maw during the Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355947,
@@ -14745,7 +14505,7 @@ NS.RegisterNamedMob(171626, {
 -- === END: 171626 ===
 
 -- === ENTRY: 158027 ===
--- generated: 98323a133ee9
+-- generated: faf73cd86f0f
 NS.RegisterNamedMob(158027, {
     name = "Undulating Anomaly",
     subtitle = "Haunt",
@@ -14759,7 +14519,6 @@ NS.RegisterNamedMob(158027, {
         { "Status", "Killable" },
     },
     summary = [=[Undulating Anomalies are haunts located in Cocyrus in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329430,
@@ -14775,7 +14534,7 @@ NS.RegisterNamedMob(158027, {
 -- === END: 158027 ===
 
 -- === ENTRY: 177445 ===
--- generated: 99d7d205ca86
+-- generated: c37498ee5926
 NS.RegisterNamedMob(177445, {
     name = "Vanargun",
     subtitle = "Helhound",
@@ -14788,7 +14547,6 @@ NS.RegisterNamedMob(177445, {
         { "Location", "Helgarde Keep, Maw" },
     },
     summary = [=[Vanargun is a helhound located at Helgarde Keep in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333929,
@@ -14881,7 +14639,7 @@ NS.RegisterNamedMob(177551, {
 -- === END: 177551 ===
 
 -- === ENTRY: 173195 ===
--- generated: 19b459fa1c96
+-- generated: 9b1cf2e1abdf
 NS.RegisterNamedMob(173195, {
     name = "Undying Soulbinder",
     subtitle = "Kyrian · Mawsworn",
@@ -14896,7 +14654,6 @@ NS.RegisterNamedMob(173195, {
         { "Status", "Killable" },
     },
     summary = [=[The Undying Soulbinder is a Mawsworn kyrian located in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338751,
@@ -14958,7 +14715,7 @@ NS.RegisterNamedMob(173195, {
 -- === END: 173195 ===
 
 -- === ENTRY: 179735 ===
--- generated: 5a99a63f500d
+-- generated: 5a6e7f4592cf
 NS.RegisterNamedMob(179735, {
     name = "Torglluun",
     subtitle = "Shade",
@@ -14975,7 +14732,6 @@ NS.RegisterNamedMob(179735, {
 
          The shade is also required for Conquering Korthia, and grants 5% progress toward Shaping Fate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358481,
@@ -15090,7 +14846,7 @@ NS.RegisterNamedMob(173578, {
 -- === END: 173578 ===
 
 -- === ENTRY: 173086 ===
--- generated: 02637e35c60f
+-- generated: a2af70a17181
 NS.RegisterNamedMob(173086, {
     name = "Valis the Cruel",
     subtitle = "Maw caster · Mawsworn",
@@ -15108,7 +14864,6 @@ NS.RegisterNamedMob(173086, {
 
          He also drops Rune Covered Bindings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343638,
@@ -15149,7 +14904,7 @@ NS.RegisterNamedMob(173086, {
 -- === END: 173086 ===
 
 -- === ENTRY: 177981 ===
--- generated: 99e9b6654da9
+-- generated: 4dfc0ae01734
 NS.RegisterNamedMob(177981, {
     name = "Versya the Damned",
     subtitle = "Kyrian · Forsworn",
@@ -15166,7 +14921,6 @@ NS.RegisterNamedMob(177981, {
     summary = [=[
         Versya the Damned is a Forsworn kyrian serving as a boss of a Tormentors of Torghast event in the Maw. She can drop Versya's Stygian Longbow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357192,
@@ -15242,7 +14996,7 @@ NS.RegisterNamedMob(170527, {
 -- === END: 170527 ===
 
 -- === ENTRY: 177443 ===
--- generated: 6221ba36b5fd
+-- generated: 699ab16b9441
 NS.RegisterNamedMob(177443, {
     name = "Vargir",
     subtitle = "Helhound",
@@ -15256,7 +15010,6 @@ NS.RegisterNamedMob(177443, {
         { "Status", "Killable" },
     },
     summary = [=[Vargir is a helhound located at Helgarde Keep in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333929,
@@ -15299,7 +15052,7 @@ NS.RegisterNamedMob(177443, {
 -- === END: 177443 ===
 
 -- === ENTRY: 172523 ===
--- generated: cda9a2a71e6b
+-- generated: 89983922fd4f
 NS.RegisterNamedMob(172523, {
     name = "Houndmaster Vasanok",
     subtitle = "Maw guard · Mawsworn",
@@ -15314,7 +15067,6 @@ NS.RegisterNamedMob(172523, {
         { "Status", "Killable" },
     },
     summary = [=[Houndmaster Vasanok is a Maw guard located outside Desmotaeron in the Beastwarrens of the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340031,
@@ -15405,7 +15157,7 @@ NS.RegisterNamedMob(172846, {
 -- === END: 172846 ===
 
 -- === ENTRY: 177361 ===
--- generated: 05d995e38de7
+-- generated: 1237774cb355
 NS.RegisterNamedMob(177361, {
     name = "Torghast Shambler",
     subtitle = "Husk",
@@ -15421,7 +15173,6 @@ NS.RegisterNamedMob(177361, {
     summary = [=[
         Torghast Shamblers are husks that spawn at Ruin's Cradle and the Tremaculum in the Maw during the Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358635,
@@ -15440,7 +15191,7 @@ NS.RegisterNamedMob(177361, {
 -- === END: 177361 ===
 
 -- === ENTRY: 178026 ===
--- generated: 216f87d1a9ad
+-- generated: 02f176bd03d0
 NS.RegisterNamedMob(178026, {
     name = "Torghast Sentinel",
     subtitle = "Maw guard · Mawsworn",
@@ -15457,7 +15208,6 @@ NS.RegisterNamedMob(178026, {
     summary = [=[
         Torghast Sentinels are Maw guards that spawn at Ruin's Cradle and the Tremaculum in the Maw during the Tormentors of Torghast event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356088,
@@ -15526,7 +15276,7 @@ NS.RegisterNamedMob(175831, {
 -- === END: 175831 ===
 
 -- === ENTRY: 170634 ===
--- generated: c50d4b1e2a31
+-- generated: 784e133c2e1c
 NS.RegisterNamedMob(170634, {
     name = "Shadeweaver Zeris",
     subtitle = "Maw caster · Mawsworn",
@@ -15541,7 +15291,6 @@ NS.RegisterNamedMob(170634, {
         { "Status", "Killable" },
     },
     summary = [=[Shadeweaver Zeris is a rare elite maw caster located in Perdition Hold in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304093,
@@ -15615,7 +15364,7 @@ NS.RegisterNamedMob(173637, {
 -- === END: 173637 ===
 
 -- === ENTRY: 178886 ===
--- generated: 84187f1b7494
+-- generated: 6504b9c79cea
 NS.RegisterNamedMob(178886, {
     name = "Zul'gath the Flayer",
     subtitle = "Charred behemoth",
@@ -15631,7 +15380,6 @@ NS.RegisterNamedMob(178886, {
     summary = [=[
         Zul'gath the Flayer is a charred behemoth located at various locations in the Maw. A boss of a Tormentors of Torghast event, the behemoth drops a Tormentor's Cache, Zul'gath's Chain Coif, and Shadow-Wreathed Vambraces.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358073,
@@ -15677,7 +15425,7 @@ NS.RegisterNamedMob(178886, {
 -- === END: 178886 ===
 
 -- === ENTRY: 172862 ===
--- generated: 6fd6f84e2333
+-- generated: 0bc0f165df90
 NS.RegisterNamedMob(172862, {
     name = "Yero the Skittish",
     subtitle = "Shade",
@@ -15694,7 +15442,6 @@ NS.RegisterNamedMob(172862, {
     summary = [=[
         Yero the Skittish is a rare soul located on the Face of Oblivion in the Maw. He asks the Maw Walker to help him save his son that was taken into a cave. His son seems to have become a sort of Mawsworn shade and then twists his father into the same.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336601,
@@ -15742,7 +15489,7 @@ NS.RegisterNamedMob(160791, {
 -- === END: 160791 ===
 
 -- === ENTRY: 177444 ===
--- generated: f97766108788
+-- generated: 8b4a7d83f31f
 NS.RegisterNamedMob(177444, {
     name = "Ylva",
     subtitle = "Helhound",
@@ -15764,7 +15511,6 @@ NS.RegisterNamedMob(177444, {
 
         Bring a group. And a healer. She already hits hard and the debuff makes her hit even harder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333929,
@@ -15823,7 +15569,7 @@ NS.RegisterNamedMob(177444, {
 -- === END: 177444 ===
 
 -- === ENTRY: 178486 ===
--- generated: 71c80f236a86
+-- generated: a8eafd0a5da2
 NS.RegisterNamedMob(178486, {
     name = "Volatile Emberspark",
     subtitle = "Unbound fire elemental",
@@ -15839,7 +15585,6 @@ NS.RegisterNamedMob(178486, {
     summary = [=[
         Volatile Embersparks are unbound fire elementals located in Zovaal's Cauldron of the Maw during the Kyrian Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357222,
@@ -15959,7 +15704,7 @@ NS.RegisterNamedMob(176014, {
 -- === END: 176014 ===
 
 -- === ENTRY: 178577 ===
--- generated: accea86561f8
+-- generated: 68fc3e2e8801
 NS.RegisterNamedMob(178577, {
     name = "Willbreaker Champion",
     subtitle = "Maw caster · Mawsworn",
@@ -15976,7 +15721,6 @@ NS.RegisterNamedMob(178577, {
     summary = [=[
         The Willbreaker Champion is a Maw caster found at the Tremaculum in the Maw during a Venthyr Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357157,
@@ -16038,7 +15782,7 @@ NS.RegisterNamedMob(166287, {
 -- === END: 166287 ===
 
 -- === ENTRY: 166612 ===
--- generated: c0b96fc8675d
+-- generated: cd7bff6ce70a
 NS.RegisterNamedMob(166612, {
     name = "Mawsworn Ruiner (Escape from the Maw)",
     subtitle = "Maw guard · Mawsworn",
@@ -16055,7 +15799,6 @@ NS.RegisterNamedMob(166612, {
     summary = [=[
         Mawsworn Ruiners are Maw guards located in the Crucible of the Damned during the Escape from the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -16103,7 +15846,7 @@ NS.RegisterNamedMob(169832, {
 -- === END: 169832 ===
 
 -- === ENTRY: crucible_seeker ===
--- generated: 42a84b3f6f8b
+-- generated: 5afe0659d2f0
 NS.RegisterNamedMob("crucible_seeker", {
     name = "Crucible Seeker",
     subtitle = "Shadehound · Mawsworn",
@@ -16120,7 +15863,6 @@ NS.RegisterNamedMob("crucible_seeker", {
     summary = [=[
         Crucible Seekers are shadehounds located at the Crucible of the Damned in the Maw during the Escape from the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336803,
@@ -16142,7 +15884,7 @@ NS.RegisterNamedMob("crucible_seeker", {
 -- === END: crucible_seeker ===
 
 -- === ENTRY: 165992 ===
--- generated: 94de6dbee281
+-- generated: cce74c38c436
 NS.RegisterNamedMob(165992, {
     name = "Mawsworn Soulrender",
     subtitle = "Maw caster · Mawsworn",
@@ -16158,7 +15900,6 @@ NS.RegisterNamedMob(165992, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Soulrenders are Maw casters located in the Maw during the Escape from the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -16184,7 +15925,7 @@ NS.RegisterNamedMob(165992, {
 -- === END: 165992 ===
 
 -- === ENTRY: 169857 ===
--- generated: 802983c9c383
+-- generated: 40a89263a8d5
 NS.RegisterNamedMob(169857, {
     name = "Monstrous Mawrat",
     subtitle = "Mawrat",
@@ -16198,7 +15939,6 @@ NS.RegisterNamedMob(169857, {
         { "Status", "Killable" },
     },
     summary = [=[Monstrous Mawrats are mawrats located in Zovaal's Cauldron in the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -16212,7 +15952,7 @@ NS.RegisterNamedMob(169857, {
 -- === END: 169857 ===
 
 -- === ENTRY: mawsworn_harbinger_escape_from_the_maw ===
--- generated: f7512a74480b
+-- generated: 4e0f2c873fc9
 NS.RegisterNamedMob("mawsworn_harbinger_escape_from_the_maw", {
     name = "Mawsworn Harbinger (Escape from the Maw)",
     subtitle = "Kyrian · Mawsworn",
@@ -16227,7 +15967,6 @@ NS.RegisterNamedMob("mawsworn_harbinger_escape_from_the_maw", {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Harbingers are located throughout the Maw during the Escape from the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345552,
@@ -16271,7 +16010,7 @@ NS.RegisterNamedMob("mawsworn_harbinger_escape_from_the_maw", {
 -- === END: mawsworn_harbinger_escape_from_the_maw ===
 
 -- === ENTRY: 168136 ===
--- generated: 1fc41d0b1fd9
+-- generated: e8f0e37d6d97
 NS.RegisterNamedMob(168136, {
     name = "Hungering Death",
     subtitle = "Death elemental",
@@ -16286,7 +16025,6 @@ NS.RegisterNamedMob(168136, {
         { "Status", "Killable" },
     },
     summary = [=[Hungering Deaths are death elementals located in Calcis during the Escape from the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330569,
@@ -16300,7 +16038,7 @@ NS.RegisterNamedMob(168136, {
 -- === END: 168136 ===
 
 -- === ENTRY: 167834 ===
--- generated: 3e5b406f8866
+-- generated: fc589a7209b3
 NS.RegisterNamedMob(167834, {
     name = "Phael the Afflictor",
     subtitle = "Wraith",
@@ -16316,7 +16054,6 @@ NS.RegisterNamedMob(167834, {
     summary = [=[
         Phael the Afflictor is a wraith located in the Tremaculum during the Escape from the Maw. It is tasked with breaking down the most powerful souls in the Tremaculum to serve the Jailer. He oversaw the imprisonment of Anduin Wrynn in the Tremaculum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328362,
@@ -16341,7 +16078,7 @@ NS.RegisterNamedMob(167834, {
 -- === END: 167834 ===
 
 -- === ENTRY: 167942 ===
--- generated: 8ec671fa3e79
+-- generated: 12b8b4904d2a
 NS.RegisterNamedMob(167942, {
     name = "Mawsworn Willbreaker",
     subtitle = "Maw caster · Mawsworn",
@@ -16356,7 +16093,6 @@ NS.RegisterNamedMob(167942, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Willbreakers are Maw casters located in the Tremaculum during the Escape from the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -16404,7 +16140,7 @@ NS.RegisterNamedMob(167943, {
 -- === END: 167943 ===
 
 -- === ENTRY: mawsworn_guard_escape_from_the_maw ===
--- generated: 860b5bbb7421
+-- generated: a8a8cce57f6c
 NS.RegisterNamedMob("mawsworn_guard_escape_from_the_maw", {
     name = "Mawsworn Guard (Escape from the Maw)",
     subtitle = "Maw guard · Mawsworn",
@@ -16420,7 +16156,6 @@ NS.RegisterNamedMob("mawsworn_guard_escape_from_the_maw", {
     summary = [=[
         Mawsworn Guards are Maw guards located in the Crucible of the Damned in the Maw during the Escape from the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -16438,7 +16173,7 @@ NS.RegisterNamedMob("mawsworn_guard_escape_from_the_maw", {
 -- === END: mawsworn_guard_escape_from_the_maw ===
 
 -- === ENTRY: 166714 ===
--- generated: e85d7d79e3c9
+-- generated: a0c79723c322
 NS.RegisterNamedMob(166714, {
     name = "Ruiner Maroth",
     subtitle = "Unknown · Mawsworn",
@@ -16454,7 +16189,6 @@ NS.RegisterNamedMob(166714, {
     summary = [=[
         Ruiner Maroth is a Mawsworn member located at the Crucible of the Damned in the Maw during the Escape from the Maw. He threatens to overwhelm a group of Ebon Blade death knights until reinforcements, led by an adventurer and Darion Mograine, arrive, he is then promptly defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -16494,7 +16228,7 @@ NS.RegisterNamedMob(166714, {
 -- === END: 166714 ===
 
 -- === ENTRY: 168134 ===
--- generated: c182ccbc02ef
+-- generated: 246f3403236a
 NS.RegisterNamedMob(168134, {
     name = "Ambivalent Stygia Coalescence",
     subtitle = "Death elemental",
@@ -16510,7 +16244,6 @@ NS.RegisterNamedMob(168134, {
     summary = [=[
         The Ambivalent Stygia Coalescence is a massive death elemental located in Calcis during the Escape from the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347858,
@@ -16529,7 +16262,7 @@ NS.RegisterNamedMob(168134, {
 -- === END: 168134 ===
 
 -- === ENTRY: 168535 ===
--- generated: 8ee3f3ae9ec4
+-- generated: 36b8d448e80a
 NS.RegisterNamedMob(168535, {
     name = "Mawsworn Sorcerer",
     subtitle = "Maw caster · Mawsworn",
@@ -16545,7 +16278,6 @@ NS.RegisterNamedMob(168535, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Sorcerers are Maw casters found at Cocyrus in the Maw during the Escape from the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -16569,7 +16301,7 @@ NS.RegisterNamedMob(168535, {
 -- === END: 168535 ===
 
 -- === ENTRY: 169759 ===
--- generated: ebf71e5a0355
+-- generated: 32956f1e085f
 NS.RegisterNamedMob(169759, {
     name = "Withering Presence",
     subtitle = "Death elemental",
@@ -16585,7 +16317,6 @@ NS.RegisterNamedMob(169759, {
     summary = [=[
         The Withering Presence is a death elemental located in Detrithos during the Escape from the Maw. It is summoned as Thrall breaks the Wither Blade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339046,
@@ -16610,7 +16341,7 @@ NS.RegisterNamedMob(169759, {
 -- === END: 169759 ===
 
 -- === ENTRY: 167704 ===
--- generated: 33af4235e60c
+-- generated: b085e8ffadf2
 NS.RegisterNamedMob(167704, {
     name = "Tremaculum Sentinel",
     subtitle = "Maw guard · Mawsworn",
@@ -16625,7 +16356,6 @@ NS.RegisterNamedMob(167704, {
         { "Status", "Killable" },
     },
     summary = [=[Tremaculum Sentinels are Maw guards located in the Tremaculum during the Escape from the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336048,
@@ -16680,7 +16410,7 @@ NS.RegisterNamedMob(168044, {
 -- === END: 168044 ===
 
 -- === ENTRY: 168130 ===
--- generated: 4d8f6d8f2cb1
+-- generated: aa4f889ce7d3
 NS.RegisterNamedMob(168130, {
     name = "Thelonia the Cruel",
     subtitle = "Kyrian · Mawsworn",
@@ -16697,7 +16427,6 @@ NS.RegisterNamedMob(168130, {
     summary = [=[
         Thelonia the Cruel is a Mawsworn kyrian located in Calcis in the Maw during the Escape from the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259220,
@@ -16716,7 +16445,7 @@ NS.RegisterNamedMob(168130, {
 -- === END: 168130 ===
 
 -- === ENTRY: 167947 ===
--- generated: 97fd6e50aba0
+-- generated: fbea6e69109b
 NS.RegisterNamedMob(167947, {
     name = "Tremaculum Soulhunter",
     subtitle = "Shadehound · Mawsworn",
@@ -16731,7 +16460,6 @@ NS.RegisterNamedMob(167947, {
         { "Status", "Killable" },
     },
     summary = [=[Tremaculum Soulhunters are shadehounds located at the Tremaculum during the Escape from the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336803,
@@ -16752,7 +16480,7 @@ NS.RegisterNamedMob(167947, {
 -- === END: 167947 ===
 
 -- === ENTRY: 167263 ===
--- generated: 2676f7c4e291
+-- generated: 91d5ac52f20f
 NS.RegisterNamedMob(167263, {
     name = "Tariesh",
     subtitle = "Kyrian · Mawsworn",
@@ -16770,7 +16498,6 @@ NS.RegisterNamedMob(167263, {
     summary = [=[
         Tariesh is a Mawsworn kyrian located in Calcis during the Escape from the Maw. When Jaina Proudmoore and Thrall are found in Calcis by an adventurer and the Knights of the Ebon Blade, he led a squad of Mawsworn harbingers into ambushing them. He is defeated soon after near the entrance to Forlorn Respite where the group was going to hide from the Mawsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316227,
@@ -16802,7 +16529,7 @@ NS.RegisterNamedMob(167263, {
 -- === END: 167263 ===
 
 -- === ENTRY: 175269 ===
--- generated: d1c363ccbdd8
+-- generated: 47c4c7303eb6
 NS.RegisterNamedMob(175269, {
     name = "Tremaculum Warden",
     subtitle = "Maw guard · Mawsworn",
@@ -16817,7 +16544,6 @@ NS.RegisterNamedMob(175269, {
         { "Status", "Killable" },
     },
     summary = [=[Tremaculum Wardens are Maw guards located in the Tremaculum during the Escape from the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -16835,7 +16561,7 @@ NS.RegisterNamedMob(175269, {
 -- === END: 175269 ===
 
 -- === ENTRY: 165976 ===
--- generated: 2c1c2c8d0e2c
+-- generated: 5b889780f761
 NS.RegisterNamedMob(165976, {
     name = "Tormented Amalgamation",
     subtitle = "Shade",
@@ -16852,7 +16578,6 @@ NS.RegisterNamedMob(165976, {
     summary = [=[
         The Tormented Amalgamation is located in the Planes of Torment during the Escape from the Maw. It is a malevolent collection of ancient, hostile souls. The dark magic that binds these souls together also keeps them more or less coherent. Darion Mograine used a fragment of the Helm of Domination to coerce the amalgamation into giving him information on a way to get out of the Maw. The amalgamation tells him about the waystone found at Zovaal's Cauldron, after which it dies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336567,

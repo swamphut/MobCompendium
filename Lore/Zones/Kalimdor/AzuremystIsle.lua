@@ -97,7 +97,7 @@ NS.RegisterNamedMob(17447, {
 -- === END: 17447 ===
 
 -- === ENTRY: 16522 ===
--- generated: aff6bd85f784
+-- generated: 2abae85a4b21
 NS.RegisterNamedMob(16522, {
     name = "Surveyor Candress",
     subtitle = "Blood elf · Sunhawk",
@@ -114,7 +114,6 @@ NS.RegisterNamedMob(16522, {
     summary = [=[
         Surveyor Candress is a blood elf located at the top of Shadow Ridge on Azuremyst Isle. She is the leader of a sect of scouts who followed the draenei from Outland. Her orders from a mysterious "S." are to spy on the draenei and gather information about their new surroundings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -165,7 +164,7 @@ NS.RegisterNamedMob(17374, {
 -- === END: 17374 ===
 
 -- === ENTRY: 17217 ===
--- generated: caab41cad2fc
+-- generated: 403f75c475c9
 NS.RegisterNamedMob(17217, {
     name = "Barbed Crawler",
     subtitle = "Crab",
@@ -180,7 +179,6 @@ NS.RegisterNamedMob(17217, {
     summary = [=[
         Barbed Crawlers are crab mobs that can be found on the beaches and in the waters near Silvermyst Isle, as well as between Silvermyst and Azuremyst Isle. They may be hunted by the Siltfin murlocs living on Silvermyst Isle, since none appear near the murlocs' settlement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31271,
@@ -301,7 +299,7 @@ NS.RegisterNamedMob(17186, {
 -- === END: 17186 ===
 
 -- === ENTRY: 17187 ===
--- generated: 2a0704207e66
+-- generated: 2c9946087ae5
 NS.RegisterNamedMob(17187, {
     name = "Aberrant Owlbeast",
     subtitle = "Owlbeast",
@@ -317,7 +315,6 @@ NS.RegisterNamedMob(17187, {
     summary = [=[
         Aberrant Owlbeasts are corrupt owlkin mobs that can be found all over Silvermyst Isle, at the southwest corner of Azuremyst Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31270,
@@ -343,7 +340,7 @@ NS.RegisterNamedMob(17187, {
 -- === END: 17187 ===
 
 -- === ENTRY: 16521 ===
--- generated: 2956fea2d4e8
+-- generated: a71ba8f736d6
 NS.RegisterNamedMob(16521, {
     name = "Blood Elf Scout",
     subtitle = "Blood elf · Sunhawk",
@@ -359,7 +356,6 @@ NS.RegisterNamedMob(16521, {
     summary = [=[
         Blood Elf Scouts are blood elf mobs that can be found at Shadow Ridge on Azuremyst Isle. They're loyal to Kael'thas Sunstrider and, led by Surveyor Candress, have followed the draenei from Outland to Azeroth. Now they're gathering information about the area and spying on the group of draenei that crash landed in Ammen Vale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25602,
@@ -408,7 +404,7 @@ NS.RegisterNamedMob(17102, {
 -- === END: 17102 ===
 
 -- === ENTRY: 17591 ===
--- generated: a250c0aa50d5
+-- generated: 2d1df5232669
 NS.RegisterNamedMob(17591, {
     name = "Blood Elf Bandit",
     subtitle = "Blood elf · Sunhawk",
@@ -427,7 +423,6 @@ NS.RegisterNamedMob(17591, {
 
         He can spawn at a number of locations on the island, and will stay at a location until he is killed. Though only one bandit can be alive at a time, he often respawns in under a minute—sometimes even at the same location where he was killed. This mob is usually stealthed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -485,7 +480,7 @@ NS.RegisterNamedMob(17591, {
 -- === END: 17591 ===
 
 -- === ENTRY: 17556 ===
--- generated: cee0dd3108cc
+-- generated: bf885a34afcc
 NS.RegisterNamedMob(17556, {
     name = "Death Ravager",
     subtitle = "Ravager",
@@ -503,7 +498,6 @@ NS.RegisterNamedMob(17556, {
 
         Though it's contained in a cage, Ruada at Azure Watch worries that it may escape and cause even more harm to the local ecosystem than has already been done. She entrusts a young warrior with a key to the cage, and the task of putting the Death Ravager out of its misery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30736,
@@ -553,7 +547,7 @@ NS.RegisterNamedMob("grey_moth", {
 -- === END: grey_moth ===
 
 -- === ENTRY: 17184 ===
--- generated: 27ee5a7ca3af
+-- generated: 89f4a0ea7471
 NS.RegisterNamedMob(17184, {
     name = "Bristlelimb Windcaller",
     subtitle = "Furbolg · Bristlelimb tribe",
@@ -570,7 +564,6 @@ NS.RegisterNamedMob(17184, {
     summary = [=[
         Bristlelimb Windcallers are furbolg mobs that can be found at Bristlelimb Village near the western shore of Azuremyst Isle. They are at war with the Stillpine tribe and have kidnapped a number of Stillpine furbolgs, holding them captive in Bristlelimb Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32131,
@@ -595,7 +588,7 @@ NS.RegisterNamedMob(17184, {
 -- === END: 17184 ===
 
 -- === ENTRY: 17201 ===
--- generated: 4f637df05665
+-- generated: f3cd5c929d09
 NS.RegisterNamedMob(17201, {
     name = "Moongraze Buck",
     subtitle = "Deer",
@@ -613,7 +606,6 @@ NS.RegisterNamedMob(17201, {
 
         The Moongraze seem unaffected by the crashed ship and its dangerous power crystals, unlike much of the natural wildlife of Azuremyst.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31274,
@@ -662,7 +654,7 @@ NS.RegisterNamedMob(17185, {
 -- === END: 17185 ===
 
 -- === ENTRY: 17206 ===
--- generated: 9b87b74ee077
+-- generated: ff1ed7db2202
 NS.RegisterNamedMob(17206, {
     name = "Hauteur",
     subtitle = "Fire elemental",
@@ -679,7 +671,6 @@ NS.RegisterNamedMob(17206, {
 
         Previously, the fire elemental Temper tasked young shaman with saving Hauteur—by killing him. Thus, the fallen elemental could be born from his ashes anew. Temper would also allow the shaman to keep some of Hauteur's ashes for use in creating a Fire Totem.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134,
@@ -760,7 +751,7 @@ NS.RegisterNamedMob(17196, {
 -- === END: 17196 ===
 
 -- === ENTRY: 17199 ===
--- generated: 65f66e3603a3
+-- generated: 9b58320d301e
 NS.RegisterNamedMob(17199, {
     name = "Ravager Specimen",
     subtitle = "Ravager",
@@ -774,7 +765,6 @@ NS.RegisterNamedMob(17199, {
         { "Status", "Killable" },
     },
     summary = [=[Ravager Specimens are ravagers found at the Menagerie Wreckage in Azuremyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -817,7 +807,7 @@ NS.RegisterNamedMob(17197, {
 -- === END: 17197 ===
 
 -- === ENTRY: 17448 ===
--- generated: a2ddeae08adc
+-- generated: 3a6c5b9fced2
 NS.RegisterNamedMob(17448, {
     name = "Chieftain Oomooroo",
     subtitle = "Wildkin",
@@ -833,7 +823,6 @@ NS.RegisterNamedMob(17448, {
     summary = [=[
         Chieftain Oomooroo is a moonkin found within Stillpine Hold on Azuremyst Isle . Chieftain Oomooroo is the leader of the crazed wildkin who are currently at war with the Stillpine furbolgs. Both sides are in a stalemate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -856,7 +845,7 @@ NS.RegisterNamedMob(17448, {
 -- === END: 17448 ===
 
 -- === ENTRY: 17188 ===
--- generated: 247900eb8f24
+-- generated: 7dde52e3d901
 NS.RegisterNamedMob(17188, {
     name = "Raving Owlbeast",
     subtitle = "Owlkin",
@@ -871,7 +860,6 @@ NS.RegisterNamedMob(17188, {
     summary = [=[
         Raving Owlbeasts are corrupt owlkin mobs that can be found all over Silvermyst Isle, at the southwest corner of Azuremyst Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1017,7 +1005,7 @@ NS.RegisterNamedMob(16517, {
 -- === END: 16517 ===
 
 -- === ENTRY: 17192 ===
--- generated: e2bc75c37803
+-- generated: be1d3ef21c25
 NS.RegisterNamedMob(17192, {
     name = "Siltfin Hunter",
     subtitle = "Murloc · Siltfin tribe",
@@ -1032,7 +1020,6 @@ NS.RegisterNamedMob(17192, {
         { "Status", "Killable" },
     },
     summary = [=[Siltfin Hunters are murlocs found in Azuremyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10277,
@@ -1125,7 +1112,7 @@ NS.RegisterNamedMob(17216, {
 -- === END: 17216 ===
 
 -- === ENTRY: 17191 ===
--- generated: 2895f7a4c7e5
+-- generated: a4e0c98574b9
 NS.RegisterNamedMob(17191, {
     name = "Siltfin Oracle",
     subtitle = "Murloc · Siltfin tribe",
@@ -1140,7 +1127,6 @@ NS.RegisterNamedMob(17191, {
         { "Status", "Killable" },
     },
     summary = [=[Siltfin Oracles are murlocs found in Azuremyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12550,
@@ -1190,7 +1176,7 @@ NS.RegisterNamedMob(17190, {
 -- === END: 17190 ===
 
 -- === ENTRY: 17298 ===
--- generated: b96e677a34de
+-- generated: 9639c426d1e5
 NS.RegisterNamedMob(17298, {
     name = "Warlord Sriss'tiz",
     subtitle = "Naga · Wrathscale",
@@ -1207,7 +1193,6 @@ NS.RegisterNamedMob(17298, {
     summary = [=[
         Warlord Sriss'tiz is a naga located in Tides' Hollow on Azuremyst Isle. He is in command of the Wrathscale naga.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31275,
@@ -1284,7 +1269,7 @@ NS.RegisterNamedMob(17279, {
 -- === END: 17279 ===
 
 -- === ENTRY: 17193 ===
--- generated: b3248fc7509c
+-- generated: 5e674609c84a
 NS.RegisterNamedMob(17193, {
     name = "Wrathscale Naga",
     subtitle = "Naga · Wrathscale",
@@ -1299,7 +1284,6 @@ NS.RegisterNamedMob(17193, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathscale Naga can be found in Azuremyst Isle on a hill and all along the western coast.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -1367,7 +1351,7 @@ NS.RegisterNamedMob(16520, {
 -- === END: 16520 ===
 
 -- === ENTRY: 17195 ===
--- generated: ed8bfce2ed19
+-- generated: e67cd7b3b852
 NS.RegisterNamedMob(17195, {
     name = "Wrathscale Siren",
     subtitle = "Naga · Wrathscale",
@@ -1382,7 +1366,6 @@ NS.RegisterNamedMob(17195, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathscale Sirens are naga found in Azuremyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screech",
@@ -1403,7 +1386,7 @@ NS.RegisterNamedMob(17195, {
 -- === END: 17195 ===
 
 -- === ENTRY: 17194 ===
--- generated: c7d2b09b36d7
+-- generated: b8c3fc97f7e0
 NS.RegisterNamedMob(17194, {
     name = "Wrathscale Myrmidon",
     subtitle = "Naga · Wrathscale",
@@ -1418,7 +1401,6 @@ NS.RegisterNamedMob(17194, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathscale Myrmidons are naga found in Azuremyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,

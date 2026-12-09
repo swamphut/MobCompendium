@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 134191 ===
--- generated: 6afc1f9d23b6
+-- generated: 8adf1ac21b3d
 NS.RegisterNamedMob(134191, {
     name = "Gilnean Mauler (Stormwind City)",
     subtitle = "Worgen · Gilneas",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(134191, {
     summary = [=[
         Gilnean Maulers are worgen located at the Cathedral Square in Stormwind City attacking the Horde infiltrators during The Stormwind Extraction scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194639,
@@ -42,7 +41,7 @@ NS.RegisterNamedMob(134191, {
 -- === END: 134191 ===
 
 -- === ENTRY: 108333 ===
--- generated: b0502e18c541
+-- generated: 6e0a8790e380
 NS.RegisterNamedMob(108333, {
     name = "Fatigued Ritualist",
     subtitle = "Human · Veiled Hand",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob(108333, {
     summary = [=[
         Fatigued Ritualist is a human briefly appearing in Stormwind Keep in Stormwind City protecting the traitor Melris Malagan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215142,
@@ -118,7 +116,7 @@ NS.RegisterNamedMob(109730, {
 -- === END: 109730 ===
 
 -- === ENTRY: felblade_assassin ===
--- generated: 7c636d49b1d5
+-- generated: 14cc8264008b
 NS.RegisterNamedMob("felblade_assassin", {
     name = "Felblade Assassin",
     subtitle = "Wrathguard · Burning Legion",
@@ -135,7 +133,6 @@ NS.RegisterNamedMob("felblade_assassin", {
     summary = [=[
         Felblade Assassins are wrathguard appearing during Varian Wrynn and Vol'jin's funerals after the battle for the Broken Shore. They were disguised as Stormwind Royal Guards and Orgrimmar Grunts before being revealed by demon hunters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Unwavering Assault",
@@ -156,7 +153,7 @@ NS.RegisterNamedMob("felblade_assassin", {
 -- === END: felblade_assassin ===
 
 -- === ENTRY: 111307 ===
--- generated: 4b42d76c4d73
+-- generated: c6c75785f295
 NS.RegisterNamedMob(111307, {
     name = "Detheroc",
     subtitle = "Nathrezim · Sire Denathrius",
@@ -174,7 +171,6 @@ NS.RegisterNamedMob(111307, {
     summary = [=[
         The dreadlord Detheroc, and his two brothers, Balnazzar and Varimathras, were left to watch over the Legion's holdings in Lordaeron when Archimonde and the main force of the Legion left for Kalimdor to deal with the fleeing orcs and humans, as well as the night elves who had defeated them in ages past. While Detheroc was the leader of the three Dreadlord Insurgents, he was not necessarily the most powerful. He had a large belly that looked soft and tiny eyes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219616,
@@ -242,7 +238,7 @@ NS.RegisterNamedMob(111307, {
 -- === END: 111307 ===
 
 -- === ENTRY: 12480 ===
--- generated: 155a0f891c0b
+-- generated: 063746d38c14
 NS.RegisterNamedMob(12480, {
     name = "Melris Malagan",
     subtitle = "Human · Veiled Hand, Burning Legion",
@@ -260,7 +256,6 @@ NS.RegisterNamedMob(12480, {
     summary = [=[
         Melris Malagan is a human located in the Trade District in Stormwind City. He is in charge of the guards in the city and can be found in the central square of the Trade District, beside the Hero's Call Board. Every now and then Stormwind Gryphon Riders come and report to him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218360,
@@ -355,7 +350,7 @@ NS.RegisterNamedMob(51938, {
 -- === END: 51938 ===
 
 -- === ENTRY: 108324 ===
--- generated: 2a3a6aeb2f0d
+-- generated: 0e25f0c87af8
 NS.RegisterNamedMob(108324, {
     name = "Felspawn Imp",
     subtitle = "Imp · Burning Legion",
@@ -373,7 +368,6 @@ NS.RegisterNamedMob(108324, {
     summary = [=[
         Felspawn Imps are imps that briefly appeared in Stormwind's keep. Then they reappeared in Antoran Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -725,7 +719,7 @@ NS.RegisterNamedMob(205490, {
 -- === END: 205490 ===
 
 -- === ENTRY: 3581 ===
--- generated: ac15645c193d
+-- generated: e71ab4419835
 NS.RegisterNamedMob(3581, {
     name = "Sewer Beast",
     subtitle = "Crocolisk",
@@ -739,7 +733,6 @@ NS.RegisterNamedMob(3581, {
         { "Status", "Killable" },
     },
     summary = [=[Sewer Beast is a rare mob albino crocolisk found in Stormwind City's Canals.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37587,
@@ -805,7 +798,7 @@ NS.RegisterNamedMob(134783, {
 -- === END: 134783 ===
 
 -- === ENTRY: 108134 ===
--- generated: 68e6e2e982f5
+-- generated: 2831aa1b6286
 NS.RegisterNamedMob(108134, {
     name = "Stormwind City Lookout",
     subtitle = "Human · Stormwind City Guard, Stormwind Army",
@@ -821,7 +814,6 @@ NS.RegisterNamedMob(108134, {
     summary = [=[
         Stormwind City Lookouts are humans located in Stormwind City. They were briefly seen when the Veiled Hand and the Uncrowned infiltrated to city.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spyglass",
@@ -922,7 +914,7 @@ NS.RegisterNamedMob(134195, {
 -- === END: 134195 ===
 
 -- === ENTRY: 109966 ===
--- generated: edc41717555c
+-- generated: 2c7adc60b1c6
 NS.RegisterNamedMob(109966, {
     name = "Suspicious City Guard",
     subtitle = "Human · Stormwind City Guard, Veiled Hand",
@@ -939,7 +931,6 @@ NS.RegisterNamedMob(109966, {
     summary = [=[
         Suspicious City Guards are humans located in Stormwind City only during The Unseen Blade. Some of them are Veiled Hand cultists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218104,
@@ -1025,7 +1016,7 @@ NS.RegisterNamedMob(6492, {
 -- === END: 6492 ===
 
 -- === ENTRY: 54114 ===
--- generated: e76b9099f4e9
+-- generated: 5b1513bf9b4c
 NS.RegisterNamedMob(54114, {
     name = "Unleashed Void",
     subtitle = "Voidwalker",
@@ -1041,7 +1032,6 @@ NS.RegisterNamedMob(54114, {
     summary = [=[
         Unleashed Void is a voidwalker located in the catacombs beneath the Cathedral of Light in Stormwind City and at the Ruins of Lordaeron in Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33914,

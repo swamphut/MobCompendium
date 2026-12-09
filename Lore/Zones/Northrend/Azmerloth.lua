@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 187342 ===
--- generated: 4e57ecbb9c23
+-- generated: 1e638f1ddbba
 NS.RegisterNamedMob(187342, {
     name = "Deathling",
     subtitle = "Murloc",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(187342, {
         { "Location", "Azmerloth" },
     },
     summary = [=[Deathlings are murlocs found in Azmerloth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377502,
@@ -36,7 +35,7 @@ NS.RegisterNamedMob(187342, {
 -- === END: 187342 ===
 
 -- === ENTRY: 183849 ===
--- generated: 9b7a9fdad4de
+-- generated: 32bdd62f936d
 NS.RegisterNamedMob(183849, {
     name = "Deathwingurlugull",
     subtitle = "Murloc",
@@ -51,7 +50,6 @@ NS.RegisterNamedMob(183849, {
         { "Status", "Killable" },
     },
     summary = [=[Deathwingurlugull is a murloc found in Azmerloth. He is an alternate version of Deathwing.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385950,
@@ -69,7 +67,7 @@ NS.RegisterNamedMob(183849, {
 -- === END: 183849 ===
 
 -- === ENTRY: 190214 ===
--- generated: 6f775d4bd744
+-- generated: 770ca3522c56
 NS.RegisterNamedMob(190214, {
     name = "Deathling Destroyer",
     subtitle = "Murloc",
@@ -83,7 +81,6 @@ NS.RegisterNamedMob(190214, {
         { "Location", "Azmerloth" },
     },
     summary = [=[Deathling Destroyers are murlocs found in Azmerloth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387677,

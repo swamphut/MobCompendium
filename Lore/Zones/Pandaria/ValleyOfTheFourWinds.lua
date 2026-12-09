@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 57672 ===
--- generated: d11e22167417
+-- generated: f9fbf2741030
 NS.RegisterNamedMob(57672, {
     name = "Ale-Addled Hozen",
     subtitle = "Hozen",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(57672, {
         { "Status", "Killable" },
     },
     summary = [=[Ale-Addled Hozen are hozen located around the Thirsty Alley in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116886,
@@ -41,7 +40,7 @@ NS.RegisterNamedMob(57672, {
 -- === END: 57672 ===
 
 -- === ENTRY: 56537 ===
--- generated: ddbd52977ab2
+-- generated: 5328e17cf29c
 NS.RegisterNamedMob(56537, {
     name = "Chufa",
     subtitle = "Virmen · Twitchheel",
@@ -58,7 +57,6 @@ NS.RegisterNamedMob(56537, {
     summary = [=[
         Chufa is a virmen found inside the Twisted Warren north of Mudmug's Place in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106356,
@@ -83,7 +81,7 @@ NS.RegisterNamedMob(56537, {
 -- === END: 56537 ===
 
 -- === ENTRY: 57213 ===
--- generated: 482b4119cdcb
+-- generated: 231991515f43
 NS.RegisterNamedMob(57213, {
     name = "Cornan",
     subtitle = "Sprite",
@@ -99,7 +97,6 @@ NS.RegisterNamedMob(57213, {
     summary = [=[
         Cornan, the Barky Barbarian, is the leader of the sprites attacking the Imperial Granary in the Valley of the Four Winds. He can be found upstairs in the big building.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107918,
@@ -122,7 +119,7 @@ NS.RegisterNamedMob(57213, {
 -- === END: 57213 ===
 
 -- === ENTRY: 56520 ===
--- generated: 49f48461e0ae
+-- generated: 0732ab9c8c1d
 NS.RegisterNamedMob(56520, {
     name = "Aiyu the Skillet",
     subtitle = "Virmen",
@@ -136,7 +133,6 @@ NS.RegisterNamedMob(56520, {
         { "Status", "Killable" },
     },
     summary = [=[Aiyu the Skillet is a virmen found in Sunsoaked Meadow in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118781,
@@ -158,7 +154,7 @@ NS.RegisterNamedMob(56520, {
 -- === END: 56520 ===
 
 -- === ENTRY: 56239 ===
--- generated: 3dfeef5466b3
+-- generated: 945868f1f6ae
 NS.RegisterNamedMob(56239, {
     name = "Adolescent Mushan",
     subtitle = "Mushan",
@@ -172,7 +168,6 @@ NS.RegisterNamedMob(56239, {
         { "Status", "Killable" },
     },
     summary = [=[Adolescent Mushan are found in Grassy Cline in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125384,
@@ -192,7 +187,7 @@ NS.RegisterNamedMob(56239, {
 -- === END: 56239 ===
 
 -- === ENTRY: 57257 ===
--- generated: aa88a193d0ea
+-- generated: 8a2fa2822eff
 NS.RegisterNamedMob(57257, {
     name = "Cave Horror",
     subtitle = "Mistlurker",
@@ -208,7 +203,6 @@ NS.RegisterNamedMob(57257, {
     summary = [=[
         The Cave Horror spawns when players loot Malted Cave Barley during The Quest for Better Barley in the Dark Hollow inside the Winds' Edge, located on the southern border of the Valley of the Four Winds with the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118223,
@@ -257,7 +251,7 @@ NS.RegisterNamedMob(51059, {
 -- === END: 51059 ===
 
 -- === ENTRY: 59135 ===
--- generated: 9b8e55e85d70
+-- generated: 8f6506ebca45
 NS.RegisterNamedMob(59135, {
     name = "Bimba",
     subtitle = "Hozen · Kunzen tribe",
@@ -272,7 +266,6 @@ NS.RegisterNamedMob(59135, {
         { "Status", "Killable" },
     },
     summary = [=[Bimba is a hozen located at the Skyrange in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128517,
@@ -326,7 +319,7 @@ NS.RegisterNamedMob(58431, {
 -- === END: 58431 ===
 
 -- === ENTRY: 57673 ===
--- generated: eed91e29f235
+-- generated: 9954bf9b9b1f
 NS.RegisterNamedMob(57673, {
     name = "Curious Water Sprite",
     subtitle = "Water spirit",
@@ -340,7 +333,6 @@ NS.RegisterNamedMob(57673, {
         { "Status", "Killable" },
     },
     summary = [=[Curious Water Sprites are water spirits located in Thirsty Alley in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118081,
@@ -358,7 +350,7 @@ NS.RegisterNamedMob(57673, {
 -- === END: 57673 ===
 
 -- === ENTRY: 109021 ===
--- generated: b5f34c4d5330
+-- generated: ee96429809b9
 NS.RegisterNamedMob(109021, {
     name = "Blazing Fiend",
     subtitle = "Imp · Burning Legion",
@@ -375,7 +367,6 @@ NS.RegisterNamedMob(109021, {
     summary = [=[
         Blazing Fiends are imps located in the Imperial Granary in the Valley of the Four Winds during The Riddle of the Land.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -434,7 +425,7 @@ NS.RegisterNamedMob(50828, {
 -- === END: 50828 ===
 
 -- === ENTRY: 59133 ===
--- generated: 3684cd313b2c
+-- generated: 2eafb1f23b73
 NS.RegisterNamedMob(59133, {
     name = "Buk-Buk",
     subtitle = "Hozen · Kunzen tribe",
@@ -449,7 +440,6 @@ NS.RegisterNamedMob(59133, {
         { "Status", "Killable" },
     },
     summary = [=[Buk-Buk is a hozen located at the Skyrange in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128517,
@@ -523,7 +513,7 @@ NS.RegisterNamedMob(64783, {
 -- === END: 64783 ===
 
 -- === ENTRY: 59528 ===
--- generated: d6b8d4770a76
+-- generated: aa54aa25399d
 NS.RegisterNamedMob(59528, {
     name = "Cliff Kite",
     subtitle = "Hawk",
@@ -537,7 +527,6 @@ NS.RegisterNamedMob(59528, {
         { "Status", "Killable" },
     },
     summary = [=[Cliff Kites are hawks found flying above the mountains in the northern Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117516,
@@ -633,7 +622,7 @@ NS.RegisterNamedMob(66686, {
 -- === END: 66686 ===
 
 -- === ENTRY: 58014 ===
--- generated: dbfa1ebd7bb6
+-- generated: 83f1eec6db11
 NS.RegisterNamedMob(58014, {
     name = "Eddy",
     subtitle = "Water spirit",
@@ -649,7 +638,6 @@ NS.RegisterNamedMob(58014, {
     summary = [=[
         Eddy is a mini-boss water spirit found in the room with during Cleaning House (Valley of the Four Winds).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -713,7 +701,7 @@ NS.RegisterNamedMob(62346, {
 -- === END: 62346 ===
 
 -- === ENTRY: 64389 ===
--- generated: 0987486ecc29
+-- generated: 165619c10cdb
 NS.RegisterNamedMob(64389, {
     name = "Krungko Fingerlicker",
     subtitle = "Hozen · Kunzen tribe",
@@ -729,7 +717,6 @@ NS.RegisterNamedMob(64389, {
     summary = [=[
         Krungko Fingerlicker is a Kunzen hozen found on the Skyrange. Krungko is the one responsible for Sheepie's death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115006,
@@ -759,7 +746,7 @@ NS.RegisterNamedMob(64389, {
 -- === END: 64389 ===
 
 -- === ENTRY: 58017 ===
--- generated: 104c02311f71
+-- generated: 7488cfe1f4ed
 NS.RegisterNamedMob(58017, {
     name = "Fizzy Yellow Alemental",
     subtitle = "Alemental",
@@ -775,7 +762,6 @@ NS.RegisterNamedMob(58017, {
     summary = [=[
         The Fizzy Yellow Alemental is found in the room with during Cleaning House (Valley of the Four Winds).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78799,
@@ -810,7 +796,7 @@ NS.RegisterNamedMob(58017, {
 -- === END: 58017 ===
 
 -- === ENTRY: 58435 ===
--- generated: 5c820a94f815
+-- generated: 003244e4dabb
 NS.RegisterNamedMob(58435, {
     name = "Darkhide",
     subtitle = "Mushan",
@@ -824,7 +810,6 @@ NS.RegisterNamedMob(58435, {
         { "Status", "Killable" },
     },
     summary = [=[Darkhide is a mushan located in Wild Plains in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117586,
@@ -854,7 +839,7 @@ NS.RegisterNamedMob(58435, {
 -- === END: 58435 ===
 
 -- === ENTRY: 56514 ===
--- generated: bdd1bc23dadd
+-- generated: 9fed6c2da81f
 NS.RegisterNamedMob(56514, {
     name = "Frenzyhop",
     subtitle = "Virmen",
@@ -868,7 +853,6 @@ NS.RegisterNamedMob(56514, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzyhop is a virmen located in the Sunsoaked Meadow in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Basic melee",
@@ -889,7 +873,7 @@ NS.RegisterNamedMob(56514, {
 -- === END: 56514 ===
 
 -- === ENTRY: 108848 ===
--- generated: a18fdb3927bb
+-- generated: 254b34508db5
 NS.RegisterNamedMob(108848, {
     name = "Desecrated Water Spirit",
     subtitle = "Water spirit",
@@ -906,7 +890,6 @@ NS.RegisterNamedMob(108848, {
     summary = [=[
         Water Spirit is a water spirit corrupted by Desecrator Ma'veth into a Desecrated Water Spirit in the Pools of Purity in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171394,
@@ -946,7 +929,7 @@ NS.RegisterNamedMob(56751, {
 -- === END: 56751 ===
 
 -- === ENTRY: 109140 ===
--- generated: 2821fc52cfd0
+-- generated: adc9a04c4e39
 NS.RegisterNamedMob(109140, {
     name = "Felguard Fleshcleaver",
     subtitle = "Felguard · Burning Legion",
@@ -963,7 +946,6 @@ NS.RegisterNamedMob(109140, {
     summary = [=[
         Felguard Fleshcleavers are felguard located in the Imperial Granary in the Valley of the Four Winds during The Riddle of the Land.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204227,
@@ -996,7 +978,7 @@ NS.RegisterNamedMob(109140, {
 -- === END: 109140 ===
 
 -- === ENTRY: 109131 ===
--- generated: 6aabddb2c980
+-- generated: c52513700152
 NS.RegisterNamedMob(109131, {
     name = "Flaring Fel Crystal",
     subtitle = "Fel crystal",
@@ -1012,7 +994,6 @@ NS.RegisterNamedMob(109131, {
     summary = [=[
         Flaring Fel Crystal is a fel crystal located in the Imperial Granary in the Valley of the Four Winds during.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183273,
@@ -1045,7 +1026,7 @@ NS.RegisterNamedMob(66695, {
 -- === END: 66695 ===
 
 -- === ENTRY: 59639 ===
--- generated: 58f6abbbc160
+-- generated: aede2117cdef
 NS.RegisterNamedMob(59639, {
     name = "Enormous Cattail Grouper",
     subtitle = "Grouper",
@@ -1059,7 +1040,6 @@ NS.RegisterNamedMob(59639, {
         { "Status", "Killable" },
     },
     summary = [=[Enormous Cattail Grouper is a giant grouper found in the Cattail Lake of Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117892,
@@ -1086,7 +1066,7 @@ NS.RegisterNamedMob(59639, {
 -- === END: 59639 ===
 
 -- === ENTRY: 69947 ===
--- generated: 1d22c0e48ee6
+-- generated: e252fbc6275b
 NS.RegisterNamedMob(69947, {
     name = "Degu",
     subtitle = "Spirit beast",
@@ -1101,7 +1081,6 @@ NS.RegisterNamedMob(69947, {
     summary = [=[
         Degu is one of three porcupine spirit beasts, added in patch 5.2.0, with Degu being red. They are the first spirit beasts added in Mists of Pandaria, and the first ones to not be rare spawns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138472,
@@ -1128,7 +1107,7 @@ NS.RegisterNamedMob(69947, {
 -- === END: 69947 ===
 
 -- === ENTRY: 58424 ===
--- generated: 136cb6aa3c93
+-- generated: 31b8fca77ae0
 NS.RegisterNamedMob(58424, {
     name = "Dustback Mushan",
     subtitle = "Mushan",
@@ -1145,7 +1124,6 @@ NS.RegisterNamedMob(58424, {
     summary = [=[
         Dustback Mushan are mushan located in Dustback Gorge in the Valley of the Four Winds. Some of them are found dead in the Deepwild and Riverblade Den in Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117586,
@@ -1206,7 +1184,7 @@ NS.RegisterNamedMob(64321, {
 -- === END: 64321 ===
 
 -- === ENTRY: 65627 ===
--- generated: 263c62b4b1ee
+-- generated: cac61cfd239d
 NS.RegisterNamedMob(65627, {
     name = "Dustback Warder",
     subtitle = "Mushan",
@@ -1220,7 +1198,6 @@ NS.RegisterNamedMob(65627, {
         { "Status", "Killable" },
     },
     summary = [=[Dustback Warders are mushan found at the Wild Plains in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117586,
@@ -1256,7 +1233,7 @@ NS.RegisterNamedMob(59243, {
 -- === END: 59243 ===
 
 -- === ENTRY: 57299 ===
--- generated: 40caaf3c97aa
+-- generated: 3c81b1482516
 NS.RegisterNamedMob(57299, {
     name = "Glade Hunter",
     subtitle = "Crane",
@@ -1272,7 +1249,6 @@ NS.RegisterNamedMob(57299, {
     summary = [=[
         Glade Hunters are cranes located in the Gilded Fan in the Valley of the Four Winds. Several of them were killed by Manglemaw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128852,
@@ -1295,7 +1271,7 @@ NS.RegisterNamedMob(57299, {
 -- === END: 57299 ===
 
 -- === ENTRY: 57215 ===
--- generated: bc55a3bde6d8
+-- generated: 7bad31dde14d
 NS.RegisterNamedMob(57215, {
     name = "Grainhunter Hawk",
     subtitle = "Hawk",
@@ -1309,7 +1285,6 @@ NS.RegisterNamedMob(57215, {
         { "Status", "Killable" },
     },
     summary = [=[Grainhunter Hawks are hawks located in the Plain of Thieves in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115132,
@@ -1424,7 +1399,7 @@ NS.RegisterNamedMob(65683, {
 -- === END: 65683 ===
 
 -- === ENTRY: 58809 ===
--- generated: ec607f22c061
+-- generated: 3ab66c9b51a2
 NS.RegisterNamedMob(58809, {
     name = "Glade Pincher",
     subtitle = "Deepsea crab",
@@ -1440,7 +1415,6 @@ NS.RegisterNamedMob(58809, {
     summary = [=[
         The Glade Pincher is a deepsea crab that spawns in the Gilded Fan in the Valley of the Four Winds during The Great Water Hunt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118140,
@@ -1463,7 +1437,7 @@ NS.RegisterNamedMob(58809, {
 -- === END: 58809 ===
 
 -- === ENTRY: 58741 ===
--- generated: 752d52c2795d
+-- generated: 94b905890785
 NS.RegisterNamedMob(58741, {
     name = "Glade Sprinter",
     subtitle = "Crane",
@@ -1477,7 +1451,6 @@ NS.RegisterNamedMob(58741, {
         { "Status", "Killable" },
     },
     summary = [=[Glade Sprinters are cranes located in the Gilded Fan in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117457,
@@ -1500,7 +1473,7 @@ NS.RegisterNamedMob(58741, {
 -- === END: 58741 ===
 
 -- === ENTRY: 56171 ===
--- generated: dbd0bb64132e
+-- generated: bfcca345fc23
 NS.RegisterNamedMob(56171, {
     name = "Great White Plainshawk",
     subtitle = "Hawk",
@@ -1514,7 +1487,6 @@ NS.RegisterNamedMob(56171, {
         { "Status", "Killable" },
     },
     summary = [=[Great White Plainshawks are flying high above Thunderfoot Fields in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 105374,
@@ -1537,7 +1509,7 @@ NS.RegisterNamedMob(56171, {
 -- === END: 56171 ===
 
 -- === ENTRY: 66205 ===
--- generated: 309d281e6d76
+-- generated: bdb442cb352d
 NS.RegisterNamedMob(66205, {
     name = "Granary Vandal",
     subtitle = "Sprite",
@@ -1551,7 +1523,6 @@ NS.RegisterNamedMob(66205, {
         { "Status", "Killable" },
     },
     summary = [=[Granary Vandals are sprites located in the Imperial Granary in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130181,
@@ -1571,7 +1542,7 @@ NS.RegisterNamedMob(66205, {
 -- === END: 66205 ===
 
 -- === ENTRY: 56753 ===
--- generated: d960851a50f2
+-- generated: 29c8c12f144c
 NS.RegisterNamedMob(56753, {
     name = "Hornbill Strider",
     subtitle = "Tallstrider",
@@ -1588,7 +1559,6 @@ NS.RegisterNamedMob(56753, {
     summary = [=[
         Hornbill Strider only spawns when looting the Hornbill Strider Egg inside the cave at the Singing Marshes in the Valley of the Four Winds during A Taste For Eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36589,
@@ -1607,7 +1577,7 @@ NS.RegisterNamedMob(56753, {
 -- === END: 56753 ===
 
 -- === ENTRY: 58766 ===
--- generated: 2f59333343fe
+-- generated: 0f446a4001f6
 NS.RegisterNamedMob(58766, {
     name = "Glade Singer",
     subtitle = "Crane",
@@ -1623,7 +1593,6 @@ NS.RegisterNamedMob(58766, {
     summary = [=[
         Glade Singers are cranes located at the Gilded Fan in the Valley of the Four Winds, known for singing their songs, putting their enemies to sleep for 3 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129656,
@@ -1717,7 +1686,7 @@ NS.RegisterNamedMob(59832, {
 -- === END: 59832 ===
 
 -- === ENTRY: 65684 ===
--- generated: c14a02281fc5
+-- generated: e7c6ff509177
 NS.RegisterNamedMob(65684, {
     name = "Ik'thik Invader",
     subtitle = "Mantid · Ik'thik",
@@ -1732,7 +1701,6 @@ NS.RegisterNamedMob(65684, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Invaders are mantid located in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -1758,7 +1726,7 @@ NS.RegisterNamedMob(65684, {
 -- === END: 65684 ===
 
 -- === ENTRY: 57134 ===
--- generated: 3ad692a383af
+-- generated: 4676d744c8fb
 NS.RegisterNamedMob(57134, {
     name = "Ik'thik Ambusher",
     subtitle = "Mantid · Ik'thik",
@@ -1773,7 +1741,6 @@ NS.RegisterNamedMob(57134, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Ambushers are mantid located in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118370,
@@ -1889,7 +1856,7 @@ NS.RegisterNamedMob(59888, {
 -- === END: 59888 ===
 
 -- === ENTRY: 56513 ===
--- generated: b335bf9c06bb
+-- generated: 19f98ddd2904
 NS.RegisterNamedMob(56513, {
     name = "Jinanya the Clawblade",
     subtitle = "Virmen",
@@ -1903,7 +1870,6 @@ NS.RegisterNamedMob(56513, {
         { "Status", "Killable" },
     },
     summary = [=[Jinanya the Clawblade is a virmen located in Sunsoaked Meadow in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118715,
@@ -1981,7 +1947,7 @@ NS.RegisterNamedMob(56723, {
 -- === END: 56723 ===
 
 -- === ENTRY: 58015 ===
--- generated: a995d43fe5d6
+-- generated: 9dd1878568a3
 NS.RegisterNamedMob(58015, {
     name = "Jooga",
     subtitle = "Hozen",
@@ -1997,7 +1963,6 @@ NS.RegisterNamedMob(58015, {
     summary = [=[
         Jooga is a hozen mini-boss that can be found in the room with during Cleaning House (Valley of the Four Winds). When entering the room, he starts chasing Li Li.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 110182,
@@ -2069,7 +2034,7 @@ NS.RegisterNamedMob(56722, {
 -- === END: 56722 ===
 
 -- === ENTRY: 59127 ===
--- generated: 2a4c3eb4f026
+-- generated: 8de377ac6567
 NS.RegisterNamedMob(59127, {
     name = "Kon-Kon",
     subtitle = "Hozen · Kunzen tribe",
@@ -2084,7 +2049,6 @@ NS.RegisterNamedMob(59127, {
         { "Status", "Killable" },
     },
     summary = [=[Kon-Kon is a hozen located at the Skyrange in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115028,
@@ -2118,7 +2082,7 @@ NS.RegisterNamedMob(59127, {
 -- === END: 59127 ===
 
 -- === ENTRY: 66944 ===
--- generated: 431cc46df5a8
+-- generated: 0bfc9f776000
 NS.RegisterNamedMob(66944, {
     name = "Kunzen Farm-Raider",
     subtitle = "Hozen · Kunzen tribe",
@@ -2134,7 +2098,6 @@ NS.RegisterNamedMob(66944, {
     summary = [=[
         Kunzen Farm-Raider is hozen of the Kunzen tribe that appears in the Heartland of the Valley of the Four Winds after the last footprint is investigated during Haohan's Vote II: The Real Culprits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130775,
@@ -2152,7 +2115,7 @@ NS.RegisterNamedMob(66944, {
 -- === END: 66944 ===
 
 -- === ENTRY: 59124 ===
--- generated: 3bc83ae58913
+-- generated: 7aa7765423f9
 NS.RegisterNamedMob(59124, {
     name = "Kunzen Collector",
     subtitle = "Hozen · Kunzen tribe",
@@ -2167,7 +2130,6 @@ NS.RegisterNamedMob(59124, {
         { "Status", "Killable" },
     },
     summary = [=[Kunzen Collectors are hozen of the Kunzen tribe at Kunzen Village of Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130788,
@@ -2196,7 +2158,7 @@ NS.RegisterNamedMob(59124, {
 -- === END: 59124 ===
 
 -- === ENTRY: 59126 ===
--- generated: 82d48cb9b43c
+-- generated: 7a8d9624fb26
 NS.RegisterNamedMob(59126, {
     name = "Jokka-Jokka",
     subtitle = "Hozen · Kunzen tribe",
@@ -2211,7 +2173,6 @@ NS.RegisterNamedMob(59126, {
         { "Status", "Killable" },
     },
     summary = [=[Jokka-Jokka is a hozen located in the Skyrange in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115028,
@@ -2245,7 +2206,7 @@ NS.RegisterNamedMob(59126, {
 -- === END: 59126 ===
 
 -- === ENTRY: 57195 ===
--- generated: d1bdfced6ee6
+-- generated: 4274266853c6
 NS.RegisterNamedMob(57195, {
     name = "Ik'thik Swiftclaw",
     subtitle = "Mantid · Ik'thik",
@@ -2260,7 +2221,6 @@ NS.RegisterNamedMob(57195, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Swiftclaws are mantid that attack Stoneplow in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118383,
@@ -2285,7 +2245,7 @@ NS.RegisterNamedMob(57195, {
 -- === END: 57195 ===
 
 -- === ENTRY: 56833 ===
--- generated: d6644125305d
+-- generated: f541c78f3a5a
 NS.RegisterNamedMob(56833, {
     name = "Krosh",
     subtitle = "Dragon turtle",
@@ -2299,7 +2259,6 @@ NS.RegisterNamedMob(56833, {
         { "Status", "Killable" },
     },
     summary = [=[Krosh is a dragon turtle located in the Pools of Purity in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125350,
@@ -2354,7 +2313,7 @@ NS.RegisterNamedMob(57196, {
 -- === END: 57196 ===
 
 -- === ENTRY: 59128 ===
--- generated: 4b1ba70d4a17
+-- generated: d31dd0a9f3c1
 NS.RegisterNamedMob(59128, {
     name = "Jim-Jim",
     subtitle = "Hozen · Kunzen tribe",
@@ -2369,7 +2328,6 @@ NS.RegisterNamedMob(59128, {
         { "Status", "Killable" },
     },
     summary = [=[Jim-Jim is a hozen found in the Skyrange in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115028,
@@ -2465,7 +2423,7 @@ NS.RegisterNamedMob(59121, {
 -- === END: 59121 ===
 
 -- === ENTRY: 67128 ===
--- generated: 0ce2bb32952c
+-- generated: cf4bd8cbd9ac
 NS.RegisterNamedMob(67128, {
     name = "Kracor",
     subtitle = "Crane",
@@ -2479,7 +2437,6 @@ NS.RegisterNamedMob(67128, {
         { "Status", "Killable" },
     },
     summary = [=[Kracor is a crane located at the Gilded Fan in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129656,
@@ -2507,7 +2464,7 @@ NS.RegisterNamedMob(67128, {
 -- === END: 67128 ===
 
 -- === ENTRY: 66196 ===
--- generated: 212d82608fcc
+-- generated: 81300b0e2b63
 NS.RegisterNamedMob(66196, {
     name = "Kernel Sprite",
     subtitle = "Sprite",
@@ -2523,7 +2480,6 @@ NS.RegisterNamedMob(66196, {
     summary = [=[
         Kernel Sprites are small sprites found in groups of 5 at the Imperial Granary in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130181,
@@ -2616,7 +2572,7 @@ NS.RegisterNamedMob(60783, {
 -- === END: 60783 ===
 
 -- === ENTRY: 58889 ===
--- generated: 759492b99783
+-- generated: b70da7d3802f
 NS.RegisterNamedMob(58889, {
     name = "Longfang Patriarch",
     subtitle = "Wolf",
@@ -2632,7 +2588,6 @@ NS.RegisterNamedMob(58889, {
     summary = [=[
         Longfang Patriarchs are wolves found traveling with a Den-Mother and some cubs in the surrounding areas of Halfhill, Silken Fields, and Winds' Edge in the Valley of the Four Winds. The longfangs attack other wildlife and can be seen devouring Dustback Mushan, Sungraze Mushan or Shaghorns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117738,
@@ -2646,7 +2601,7 @@ NS.RegisterNamedMob(58889, {
 -- === END: 58889 ===
 
 -- === ENTRY: 59125 ===
--- generated: 9710c368920e
+-- generated: b451da4d99c0
 NS.RegisterNamedMob(59125, {
     name = "Kunzen Soupmaster",
     subtitle = "Hozen · Kunzen tribe",
@@ -2661,7 +2616,6 @@ NS.RegisterNamedMob(59125, {
         { "Status", "Killable" },
     },
     summary = [=[Kunzen Soupmasters are hozen of the Kunzen tribe at Kunzen Village of Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119681,
@@ -2722,7 +2676,7 @@ NS.RegisterNamedMob(68549, {
 -- === END: 68549 ===
 
 -- === ENTRY: 59131 ===
--- generated: 532d864cb4bd
+-- generated: cac407eb0e7b
 NS.RegisterNamedMob(59131, {
     name = "Lor-Lor",
     subtitle = "Hozen · Kunzen tribe",
@@ -2737,7 +2691,6 @@ NS.RegisterNamedMob(59131, {
         { "Status", "Killable" },
     },
     summary = [=[Lor-Lor is a hozen located at the Skyrange in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128517,
@@ -2767,7 +2720,7 @@ NS.RegisterNamedMob(59131, {
 -- === END: 59131 ===
 
 -- === ENTRY: 59119 ===
--- generated: d46186878e92
+-- generated: 6fe23b6e6014
 NS.RegisterNamedMob(59119, {
     name = "Kunzen Ravager",
     subtitle = "Hozen · Kunzen tribe",
@@ -2782,7 +2735,6 @@ NS.RegisterNamedMob(59119, {
         { "Status", "Killable" },
     },
     summary = [=[Kunzen Ravagers are hozen of the Kunzen tribe at Kunzen Village of the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130785,
@@ -2813,7 +2765,7 @@ NS.RegisterNamedMob(59119, {
 -- === END: 59119 ===
 
 -- === ENTRY: 59129 ===
--- generated: de4fa8742443
+-- generated: 1b13c9a6f6ed
 NS.RegisterNamedMob(59129, {
     name = "Maaka (hozen)",
     subtitle = "Hozen",
@@ -2827,7 +2779,6 @@ NS.RegisterNamedMob(59129, {
         { "Status", "Killable" },
     },
     summary = [=[Maaka is a hozen located at the Skyrange in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115028,
@@ -2861,7 +2812,7 @@ NS.RegisterNamedMob(59129, {
 -- === END: 59129 ===
 
 -- === ENTRY: 56357 ===
--- generated: 6109f6687f7b
+-- generated: 5205dd228824
 NS.RegisterNamedMob(56357, {
     name = "Lupello",
     subtitle = "Wolf",
@@ -2877,7 +2828,6 @@ NS.RegisterNamedMob(56357, {
     summary = [=[
         Lupello is a wolf located on the bank of Yan-Zhe River in the Valley of the Four Winds. He seemingly devoured Dead Woolly Sheep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129502,
@@ -2936,7 +2886,7 @@ NS.RegisterNamedMob(58891, {
 -- === END: 58891 ===
 
 -- === ENTRY: 59120 ===
--- generated: f904895d181a
+-- generated: 1f39930e7d7d
 NS.RegisterNamedMob(59120, {
     name = "Kunzen Rockflinger",
     subtitle = "Hozen · Kunzen tribe",
@@ -2953,7 +2903,6 @@ NS.RegisterNamedMob(59120, {
     summary = [=[
         Kunzen Rockflingers are hozen of the Kunzen tribe at Kunzen Village of Valley of the Four Winds. They are in groups of three-five.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130775,
@@ -2977,7 +2926,7 @@ NS.RegisterNamedMob(59120, {
 -- === END: 59120 ===
 
 -- === ENTRY: 108932 ===
--- generated: da84dea8d2fe
+-- generated: 0402375b0109
 NS.RegisterNamedMob(108932, {
     name = "Desecrator Ma'veth",
     subtitle = "Shivarra · Burning Legion",
@@ -2994,7 +2943,6 @@ NS.RegisterNamedMob(108932, {
     summary = [=[
         Desecrator Ma'veth is a shivarra located in the Pools of Purity in the Valley of the Four Winds. She corrupted a Water Spirit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demonic Blast",
@@ -3021,7 +2969,7 @@ NS.RegisterNamedMob(108932, {
 -- === END: 108932 ===
 
 -- === ENTRY: 58890 ===
--- generated: 0b17bcbd068b
+-- generated: ff184781b19b
 NS.RegisterNamedMob(58890, {
     name = "Longfang Den-Mother",
     subtitle = "Wolf",
@@ -3037,7 +2985,6 @@ NS.RegisterNamedMob(58890, {
     summary = [=[
         Longfang Den-Mothers are wolves found traveling with Cubs and Patriarchs in Winds' Edge and the surrounding areas of Halfhill, Silken Fields, and Stormstout Brewery in the Valley of the Four Winds. The longfangs attack other wildlife and can be seen devouring Dustback Mushan, Sungraze Mushan or Shaghorns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -3051,7 +2998,7 @@ NS.RegisterNamedMob(58890, {
 -- === END: 58890 ===
 
 -- === ENTRY: 57267 ===
--- generated: b113e580db6e
+-- generated: d8464291f21c
 NS.RegisterNamedMob(57267, {
     name = "Maizerly Thief",
     subtitle = "Sprite",
@@ -3067,7 +3014,6 @@ NS.RegisterNamedMob(57267, {
     summary = [=[
         Maizerly Thieves are sprites located in the Imperial Granary and Plain of Thieves in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130197,
@@ -3145,7 +3091,7 @@ NS.RegisterNamedMob(64785, {
 -- === END: 64785 ===
 
 -- === ENTRY: 58754 ===
--- generated: 656c671ae8ae
+-- generated: 9e95a1bf6acd
 NS.RegisterNamedMob(58754, {
     name = "Manglemaw",
     subtitle = "Crocolisk",
@@ -3159,7 +3105,6 @@ NS.RegisterNamedMob(58754, {
         { "Status", "Killable" },
     },
     summary = [=[Manglemaw is a crocolisk located at the Gilded Fan in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52538,
@@ -3182,7 +3127,7 @@ NS.RegisterNamedMob(58754, {
 -- === END: 58754 ===
 
 -- === ENTRY: 56524 ===
--- generated: beed2be1ce68
+-- generated: 0be44a68e76d
 NS.RegisterNamedMob(56524, {
     name = "Longfang Howler",
     subtitle = "Wolf",
@@ -3198,7 +3143,6 @@ NS.RegisterNamedMob(56524, {
     summary = [=[
         Longfang Howlers are worgs located in the Sunsoaked Meadow, near Silken Fields, and Winds' Edge in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117780,
@@ -3216,7 +3160,7 @@ NS.RegisterNamedMob(56524, {
 -- === END: 56524 ===
 
 -- === ENTRY: 58755 ===
--- generated: d6dd51821f02
+-- generated: 7a41c673df53
 NS.RegisterNamedMob(58755, {
     name = "Manglemaw's Mother",
     subtitle = "Crocolisk",
@@ -3232,7 +3176,6 @@ NS.RegisterNamedMob(58755, {
     summary = [=[
         Manglemaw's Mother is a crocolisk that charges from the nearby waters when she hears the death of her baby Manglemaw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50433,
@@ -3260,7 +3203,7 @@ NS.RegisterNamedMob(58755, {
 -- === END: 58755 ===
 
 -- === ENTRY: 109100 ===
--- generated: 1933ec2c5033
+-- generated: ccfe352c38eb
 NS.RegisterNamedMob(109100, {
     name = "Mischevious Looter",
     subtitle = "Wyrmtongue",
@@ -3276,7 +3219,6 @@ NS.RegisterNamedMob(109100, {
     summary = [=[
         Mischevious Looters are wyrmtongues located in the Imperial Granary in the Valley of the Four Winds during The Riddle of the Land.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197926,
@@ -3358,7 +3300,7 @@ NS.RegisterNamedMob(50885, {
 -- === END: 50885 ===
 
 -- === ENTRY: 56637 ===
--- generated: 72c7458a6970
+-- generated: aaf5d2dbd5ef
 NS.RegisterNamedMob(56637, {
     name = "Ook-Ook",
     subtitle = "Hozen",
@@ -3373,7 +3315,6 @@ NS.RegisterNamedMob(56637, {
         { "Status", "Killable" },
     },
     summary = [=[Ook-Ook is the first boss of Stormstout Brewery. He appears to be a rather large hozen.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ground Pound",
@@ -3443,7 +3384,7 @@ NS.RegisterNamedMob(56637, {
 -- === END: 56637 ===
 
 -- === ENTRY: 56523 ===
--- generated: 7014c5c6fa32
+-- generated: 0a055cbe070b
 NS.RegisterNamedMob(56523, {
     name = "Mushan Nomad",
     subtitle = "Mushan",
@@ -3459,7 +3400,6 @@ NS.RegisterNamedMob(56523, {
     summary = [=[
         Mushan Nomads are mushan located at Sunsoaked Meadow and south of Mudmug's Place in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117913,
@@ -3477,7 +3417,7 @@ NS.RegisterNamedMob(56523, {
 -- === END: 56523 ===
 
 -- === ENTRY: 66206 ===
--- generated: a8ae37ed6fb2
+-- generated: 4ee58790b610
 NS.RegisterNamedMob(66206, {
     name = "Mogu Infiltrator",
     subtitle = "Mogu",
@@ -3491,7 +3431,6 @@ NS.RegisterNamedMob(66206, {
         { "Status", "Killable" },
     },
     summary = [=[Mogu Infiltrators are mogu located in the Heartland in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79894,
@@ -3507,7 +3446,7 @@ NS.RegisterNamedMob(66206, {
 -- === END: 66206 ===
 
 -- === ENTRY: 59874 ===
--- generated: 3875a16dc515
+-- generated: 4d764236e38e
 NS.RegisterNamedMob(59874, {
     name = "Manifestation of Fear (sha)",
     subtitle = "Sha",
@@ -3521,7 +3460,6 @@ NS.RegisterNamedMob(59874, {
         { "Status", "Killable" },
     },
     summary = [=[Manifestations of Fear are sha located at the Stoneplow Fields in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129499,
@@ -3650,7 +3588,7 @@ NS.RegisterNamedMob(59641, {
 -- === END: 59641 ===
 
 -- === ENTRY: 57422 ===
--- generated: 413bfa928068
+-- generated: 9d61fee4ff2c
 NS.RegisterNamedMob(57422, {
     name = "Mutated Silkmoth",
     subtitle = "Moth",
@@ -3664,7 +3602,6 @@ NS.RegisterNamedMob(57422, {
         { "Status", "Killable" },
     },
     summary = [=[Mutated Silkmoths are moths located at the Silken Fields in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118519,
@@ -3689,7 +3626,7 @@ NS.RegisterNamedMob(57422, {
 -- === END: 57422 ===
 
 -- === ENTRY: 57671 ===
--- generated: 7751aa22872d
+-- generated: 61360a39e437
 NS.RegisterNamedMob(57671, {
     name = "Mischievous Virmen",
     subtitle = "Virmen",
@@ -3703,7 +3640,6 @@ NS.RegisterNamedMob(57671, {
         { "Status", "Killable" },
     },
     summary = [=[Mischievous Virmen are virmen located in Thirsty Alley in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118090,
@@ -3744,7 +3680,7 @@ NS.RegisterNamedMob(65520, {
 -- === END: 65520 ===
 
 -- === ENTRY: 59002 ===
--- generated: 0a38bd76b6e1
+-- generated: 6e8da84dbc6f
 NS.RegisterNamedMob(59002, {
     name = "Mutated Silkworm",
     subtitle = "Caterpillar",
@@ -3758,7 +3694,6 @@ NS.RegisterNamedMob(59002, {
         { "Status", "Killable" },
     },
     summary = [=[Mutated Silkworms are caterpillars located at the Silken Fields in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118518,
@@ -3777,7 +3712,7 @@ NS.RegisterNamedMob(59002, {
 -- === END: 59002 ===
 
 -- === ENTRY: 57421 ===
--- generated: 2d776ad0e7dd
+-- generated: 1cb9b3a47be9
 NS.RegisterNamedMob(57421, {
     name = "Mothallus",
     subtitle = "Moth",
@@ -3791,7 +3726,6 @@ NS.RegisterNamedMob(57421, {
         { "Status", "Killable" },
     },
     summary = [=[Mothallus is a moth located at the Silken Fields in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 109019,
@@ -3851,7 +3785,7 @@ NS.RegisterNamedMob(57308, {
 -- === END: 57308 ===
 
 -- === ENTRY: 56740 ===
--- generated: dfb3efa8c9c9
+-- generated: 6d39f1de34e4
 NS.RegisterNamedMob(56740, {
     name = "Mist Incarnation",
     subtitle = "Mistlurker",
@@ -3865,7 +3799,6 @@ NS.RegisterNamedMob(56740, {
         { "Status", "Killable" },
     },
     summary = [=[Mist Incarnations are mistlurkers found in Paoquan Hollow in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118510,
@@ -3922,7 +3855,7 @@ NS.RegisterNamedMob(50766, {
 -- === END: 50766 ===
 
 -- === ENTRY: 58910 ===
--- generated: 7aae820e4cd8
+-- generated: b3eedb8be985
 NS.RegisterNamedMob(58910, {
     name = "Plainshawk",
     subtitle = "Hawk",
@@ -3936,7 +3869,6 @@ NS.RegisterNamedMob(58910, {
         { "Status", "Killable" },
     },
     summary = [=[Plainshawks are hawks found throughout the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117516,
@@ -4128,7 +4060,7 @@ NS.RegisterNamedMob("shy_bandicoon", {
 -- === END: shy_bandicoon ===
 
 -- === ENTRY: 59132 ===
--- generated: a63af05a593b
+-- generated: 672074a2f44a
 NS.RegisterNamedMob(59132, {
     name = "Rit-Rit",
     subtitle = "Hozen · Kunzen tribe",
@@ -4143,7 +4075,6 @@ NS.RegisterNamedMob(59132, {
         { "Status", "Killable" },
     },
     summary = [=[Rit-Rit is a hozen Legend-Chief of the Kunzen tribe at Kunzen Village of Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -4195,7 +4126,7 @@ NS.RegisterNamedMob(56203, {
 -- === END: 56203 ===
 
 -- === ENTRY: 68547 ===
--- generated: ad2bf7f3ed4d
+-- generated: ca93f68da36d
 NS.RegisterNamedMob(68547, {
     name = "Skiggit",
     subtitle = "Virmen",
@@ -4209,7 +4140,6 @@ NS.RegisterNamedMob(68547, {
         { "Status", "Killable" },
     },
     summary = [=[Skiggit is a virmen located in the Lair of Skiggit in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118663,
@@ -4313,7 +4243,7 @@ NS.RegisterNamedMob(66895, {
 -- === END: 66895 ===
 
 -- === ENTRY: 66602 ===
--- generated: 85d1ee91bd63
+-- generated: e8ecf01e3ed1
 NS.RegisterNamedMob(66602, {
     name = "Petulant Pumpkin",
     subtitle = "Squashling",
@@ -4329,7 +4259,6 @@ NS.RegisterNamedMob(66602, {
     summary = [=[
         Petulant Pumpkins are squashlings found at the Heartland in the Valley of the Four Winds. Only their head sticks out above the ground until attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130939,
@@ -4394,7 +4323,7 @@ NS.RegisterNamedMob(58549, {
 -- === END: 58549 ===
 
 -- === ENTRY: 57216 ===
--- generated: 0a5cebbde5ae
+-- generated: 3381e3a6e636
 NS.RegisterNamedMob(57216, {
     name = "Soaring Hunter",
     subtitle = "Hawk",
@@ -4408,7 +4337,6 @@ NS.RegisterNamedMob(57216, {
         { "Status", "Killable" },
     },
     summary = [=[Soaring Hunters are hawks located in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115132,
@@ -4456,7 +4384,7 @@ NS.RegisterNamedMob(56185, {
 -- === END: 56185 ===
 
 -- === ENTRY: 66264 ===
--- generated: 3e548b0cb310
+-- generated: 493a8aec38eb
 NS.RegisterNamedMob(66264, {
     name = "Springtail Digger",
     subtitle = "Virmen · Springtail",
@@ -4471,7 +4399,6 @@ NS.RegisterNamedMob(66264, {
         { "Status", "Killable" },
     },
     summary = [=[Springtail Diggers are virmen located in the Heartland in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130310,
@@ -4509,7 +4436,7 @@ NS.RegisterNamedMob(66264, {
 -- === END: 66264 ===
 
 -- === ENTRY: 57415 ===
--- generated: da7e7b07cd4c
+-- generated: da2e4fb7fea4
 NS.RegisterNamedMob(57415, {
     name = "Springtail Leaper",
     subtitle = "Virmen · Springtail",
@@ -4525,7 +4452,6 @@ NS.RegisterNamedMob(57415, {
         { "Status", "Killable" },
     },
     summary = [=[Springtail Leapers are virmen located in the Springtail Warren in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130830,
@@ -4548,7 +4474,7 @@ NS.RegisterNamedMob(57415, {
 -- === END: 57415 ===
 
 -- === ENTRY: 58548 ===
--- generated: 06db7f367bbe
+-- generated: 146e01400caa
 NS.RegisterNamedMob(58548, {
     name = "Sly Fox",
     subtitle = "Fox",
@@ -4562,7 +4488,6 @@ NS.RegisterNamedMob(58548, {
         { "Status", "Killable" },
     },
     summary = [=[Sly Foxes are foxes located in the Wild Plains in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -4664,7 +4589,7 @@ NS.RegisterNamedMob(56462, {
 -- === END: 56462 ===
 
 -- === ENTRY: 59515 ===
--- generated: 59366e0bbc08
+-- generated: c4797c86ec23
 NS.RegisterNamedMob(59515, {
     name = "Springtail Littlewhisker",
     subtitle = "Virmen · Springtail",
@@ -4681,7 +4606,6 @@ NS.RegisterNamedMob(59515, {
     summary = [=[
         Springtail Littlewhiskers are virmen found in groups of three at Springtail Crag in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118555,
@@ -4750,7 +4674,7 @@ NS.RegisterNamedMob(64789, {
 -- === END: 64789 ===
 
 -- === ENTRY: 57413 ===
--- generated: f39e027b97aa
+-- generated: 2231e8c8d9f6
 NS.RegisterNamedMob(57413, {
     name = "Springtail Gnasher",
     subtitle = "Virmen · Springtail",
@@ -4765,7 +4689,6 @@ NS.RegisterNamedMob(57413, {
         { "Status", "Killable" },
     },
     summary = [=[Springtail Gnashers are virmen located at the Springtail Warren in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130306,
@@ -4896,7 +4819,7 @@ NS.RegisterNamedMob(65504, {
 -- === END: 65504 ===
 
 -- === ENTRY: 64309 ===
--- generated: 1e32ce2f88fd
+-- generated: 3f16022c6b93
 NS.RegisterNamedMob(64309, {
     name = "Skyrange Mushan",
     subtitle = "Mushan",
@@ -4910,7 +4833,6 @@ NS.RegisterNamedMob(64309, {
         { "Status", "Killable" },
     },
     summary = [=[Skyrange Mushan are mushan located in Skyrange in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125384,
@@ -4930,7 +4852,7 @@ NS.RegisterNamedMob(64309, {
 -- === END: 64309 ===
 
 -- === ENTRY: 66229 ===
--- generated: 57e4a2beb060
+-- generated: e224553ade1b
 NS.RegisterNamedMob(66229, {
     name = "Springtail Thumper",
     subtitle = "Virmen · Springtail",
@@ -4945,7 +4867,6 @@ NS.RegisterNamedMob(66229, {
         { "Status", "Killable" },
     },
     summary = [=[Springtail Thumpers are virmen located in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130299,
@@ -4973,7 +4894,7 @@ NS.RegisterNamedMob(66229, {
 -- === END: 66229 ===
 
 -- === ENTRY: 59488 ===
--- generated: 95e7f5f38bd4
+-- generated: fa437ca539c5
 NS.RegisterNamedMob(59488, {
     name = "Spider Mite",
     subtitle = "Spider",
@@ -4987,7 +4908,6 @@ NS.RegisterNamedMob(59488, {
         { "Status", "Killable" },
     },
     summary = [=[Spider Mites are spiders located in the Heartland in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -5029,7 +4949,7 @@ NS.RegisterNamedMob(55873, {
 -- === END: 55873 ===
 
 -- === ENTRY: 56532 ===
--- generated: cf586982ef24
+-- generated: 20c1a04789f0
 NS.RegisterNamedMob(56532, {
     name = "Tawnyhide Stag",
     subtitle = "Stag",
@@ -5045,7 +4965,6 @@ NS.RegisterNamedMob(56532, {
     summary = [=[
         Tawnyhide Stags are stags found in the Sunsoaked Meadow, Winds' Edge, and around Silken Fields in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117459,
@@ -5063,7 +4982,7 @@ NS.RegisterNamedMob(56532, {
 -- === END: 56532 ===
 
 -- === ENTRY: 58893 ===
--- generated: da9adee738d3
+-- generated: 2e93123669f8
 NS.RegisterNamedMob(58893, {
     name = "Sungraze Mushan",
     subtitle = "Mushan",
@@ -5079,7 +4998,6 @@ NS.RegisterNamedMob(58893, {
     summary = [=[
         Sungraze Mushan are mushan patroling at the Rumbling Terrace and Winds' Edge, around Silken Fields, and north of Stormstout Brewery in the Valley of the Four Winds. Some are found dead, being devoured by the longfang wolves as well as Wildscale Hunters and Poachers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117586,
@@ -5093,7 +5011,7 @@ NS.RegisterNamedMob(58893, {
 -- === END: 58893 ===
 
 -- === ENTRY: 59516 ===
--- generated: ac9eb6258f93
+-- generated: e4667da8f28a
 NS.RegisterNamedMob(59516, {
     name = "Springtail Warren-Mother",
     subtitle = "Virmen · Springtail",
@@ -5110,7 +5028,6 @@ NS.RegisterNamedMob(59516, {
     summary = [=[
         The Springtail Warren-Mother is a virmen located in Springtail Crag in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tail Spring",
@@ -5158,7 +5075,7 @@ NS.RegisterNamedMob(59516, {
 -- === END: 59516 ===
 
 -- === ENTRY: 56106 ===
--- generated: 53c8efa32e98
+-- generated: cce2784289cf
 NS.RegisterNamedMob(56106, {
     name = "Thieving Wolf",
     subtitle = "Wolf",
@@ -5174,7 +5091,6 @@ NS.RegisterNamedMob(56106, {
     summary = [=[
         Thieving Wolves are wolves found in the Valley of the Four Winds that resemble worgs. They are found in and around Thunderfoot Fields stealing and eating Francis the Shepherd Boy's sheep flock.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117844,
@@ -5192,7 +5108,7 @@ NS.RegisterNamedMob(56106, {
 -- === END: 56106 ===
 
 -- === ENTRY: 67125 ===
--- generated: cc70f8d95507
+-- generated: c5e6a57d928e
 NS.RegisterNamedMob(67125, {
     name = "Thundergill",
     subtitle = "Carp",
@@ -5206,7 +5122,6 @@ NS.RegisterNamedMob(67125, {
         { "Status", "Killable" },
     },
     summary = [=[Thundergill is a carp located in Gilded Fan in Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78742,
@@ -5297,7 +5212,7 @@ NS.RegisterNamedMob(60174, {
 -- === END: 60174 ===
 
 -- === ENTRY: 67099 ===
--- generated: 6df6a8502834
+-- generated: 4f09249fbfb2
 NS.RegisterNamedMob(67099, {
     name = "Succula",
     subtitle = "Spider",
@@ -5311,7 +5226,6 @@ NS.RegisterNamedMob(67099, {
         { "Status", "Killable" },
     },
     summary = [=[Succula is a spider located at the Gilded Fan in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69964,
@@ -5348,7 +5262,7 @@ NS.RegisterNamedMob(67099, {
 -- === END: 67099 ===
 
 -- === ENTRY: 59139 ===
--- generated: 7e3809be1db1
+-- generated: 5ef816b318fb
 NS.RegisterNamedMob(59139, {
     name = "Stout Shaghorn",
     subtitle = "Goat",
@@ -5362,7 +5276,6 @@ NS.RegisterNamedMob(59139, {
         { "Status", "Killable" },
     },
     summary = [=[Stout Shaghorns are goats located in Skyrange in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130769,
@@ -5452,7 +5365,7 @@ NS.RegisterNamedMob(56526, {
 -- === END: 56526 ===
 
 -- === ENTRY: 59130 ===
--- generated: 5215f98272fe
+-- generated: 8ba634004963
 NS.RegisterNamedMob(59130, {
     name = "Teeku",
     subtitle = "Hozen · Kunzen tribe",
@@ -5467,7 +5380,6 @@ NS.RegisterNamedMob(59130, {
         { "Status", "Killable" },
     },
     summary = [=[Teeku is a hozen Hunter-Chief located at Skyrange of Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115028,
@@ -5501,7 +5413,7 @@ NS.RegisterNamedMob(59130, {
 -- === END: 59130 ===
 
 -- === ENTRY: 56531 ===
--- generated: 2777af13159f
+-- generated: 771eceb8adc3
 NS.RegisterNamedMob(56531, {
     name = "Tawnyhide Doe",
     subtitle = "Deer",
@@ -5517,7 +5429,6 @@ NS.RegisterNamedMob(56531, {
     summary = [=[
         Tawnyhide Does are deer located in the Sunsoaked Meadow, Winds' Edge, and around Silken Fields in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117468,
@@ -5561,7 +5472,7 @@ NS.RegisterNamedMob(66850, {
 -- === END: 66850 ===
 
 -- === ENTRY: 59513 ===
--- generated: 352cfcbb33d6
+-- generated: be9cef8e2b12
 NS.RegisterNamedMob(59513, {
     name = "Springtail Trapper",
     subtitle = "Virmen · Springtail",
@@ -5576,7 +5487,6 @@ NS.RegisterNamedMob(59513, {
         { "Status", "Killable" },
     },
     summary = [=[Springtail Trappers are virmen dwelling in Springtail Crag in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118560,
@@ -5665,7 +5575,7 @@ NS.RegisterNamedMob(58892, {
 -- === END: 58892 ===
 
 -- === ENTRY: 109106 ===
--- generated: f3a27cc41986
+-- generated: 7a36b2a9aef7
 NS.RegisterNamedMob(109106, {
     name = "Vadis",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -5682,7 +5592,6 @@ NS.RegisterNamedMob(109106, {
     summary = [=[
         Vadis is a wyrmtongue located in the Imperial Granary in the Valley of the Four Winds during The Riddle of the Barrel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188039,
@@ -5751,7 +5660,7 @@ NS.RegisterNamedMob(58439, {
 -- === END: 58439 ===
 
 -- === ENTRY: 58808 ===
--- generated: 47215580233d
+-- generated: bd075e8c024d
 NS.RegisterNamedMob(58808, {
     name = "Waterbite Creeper",
     subtitle = "Spider",
@@ -5767,7 +5676,6 @@ NS.RegisterNamedMob(58808, {
     summary = [=[
         The Waterbite Creeper is a spider that spawns in the Gilded Fan in the Valley of the Four Winds during The Great Water Hunt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69964,
@@ -5812,7 +5720,7 @@ NS.RegisterNamedMob(59187, {
 -- === END: 59187 ===
 
 -- === ENTRY: 57223 ===
--- generated: 0c130b8adb4b
+-- generated: f9b8d8a29b72
 NS.RegisterNamedMob(57223, {
     name = "Tricky Maizer",
     subtitle = "Sprite",
@@ -5826,7 +5734,6 @@ NS.RegisterNamedMob(57223, {
         { "Status", "Killable" },
     },
     summary = [=[Tricky Maizer are sprites located in the Imperial Granary in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107933,
@@ -5883,7 +5790,7 @@ NS.RegisterNamedMob(58490, {
 -- === END: 58490 ===
 
 -- === ENTRY: 56256 ===
--- generated: 9a795f1e354c
+-- generated: 451c6feb98af
 NS.RegisterNamedMob(56256, {
     name = "Wyrmhorn Turtle",
     subtitle = "Dragon Turtle",
@@ -5897,7 +5804,6 @@ NS.RegisterNamedMob(56256, {
         { "Status", "Killable" },
     },
     summary = [=[Wyrmhorn Turtle are dragon turtles located in Grassy Cline in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114965,
@@ -5915,7 +5821,7 @@ NS.RegisterNamedMob(56256, {
 -- === END: 56256 ===
 
 -- === ENTRY: 58900 ===
--- generated: af5eb90f8a9a
+-- generated: 4eca09523c06
 NS.RegisterNamedMob(58900, {
     name = "Wildscale Hunter",
     subtitle = "Saurok · Wildscale tribe",
@@ -5932,7 +5838,6 @@ NS.RegisterNamedMob(58900, {
     summary = [=[
         Wildscale Hunters are saurok located in the Rumbling Terrace and Winds' Edge in the Valley of the Four Winds. Occasionally, they can be seen tearing flesh off of Sungraze Mushan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118228,
@@ -5953,7 +5858,7 @@ NS.RegisterNamedMob(58900, {
 -- === END: 58900 ===
 
 -- === ENTRY: 58489 ===
--- generated: bac3506136d7
+-- generated: 4285770fb8ca
 NS.RegisterNamedMob(58489, {
     name = "Wilderland Stag",
     subtitle = "Stag",
@@ -5967,7 +5872,6 @@ NS.RegisterNamedMob(58489, {
         { "Status", "Killable" },
     },
     summary = [=[Wilderland Stags are stags found in the Wild Plains in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -6023,7 +5927,7 @@ NS.RegisterNamedMob(66655, {
 -- === END: 66655 ===
 
 -- === ENTRY: 56684 ===
--- generated: d3f01480174a
+-- generated: ca32499fe6e1
 NS.RegisterNamedMob(56684, {
     name = "Unruly Alemental",
     subtitle = "Alemental",
@@ -6039,7 +5943,6 @@ NS.RegisterNamedMob(56684, {
     summary = [=[
         An Unruly Alemental accosts on his first visit to the (uninstanced) Stormstout Brewery, which Chen retells in Broken Dreams.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118104,
@@ -6058,7 +5961,7 @@ NS.RegisterNamedMob(56684, {
 -- === END: 56684 ===
 
 -- === ENTRY: 58899 ===
--- generated: f47f5e375ed5
+-- generated: cb1bdfc7d317
 NS.RegisterNamedMob(58899, {
     name = "Wildscale Poacher",
     subtitle = "Saurok · Wildscale tribe",
@@ -6075,7 +5978,6 @@ NS.RegisterNamedMob(58899, {
     summary = [=[
         Wildscale Poachers are saurok found roaming at the Rumbling Terrace and Winds' Edge in the Valley of the Four Winds. Occasionally, they are seen tearing the flesh off of Sungraze Mushan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13608,
@@ -6089,7 +5991,7 @@ NS.RegisterNamedMob(58899, {
 -- === END: 58899 ===
 
 -- === ENTRY: 58804 ===
--- generated: d93941db1cfd
+-- generated: 384593ed94b4
 NS.RegisterNamedMob(58804, {
     name = "Toothrow Skulker",
     subtitle = "Crocolisk",
@@ -6105,7 +6007,6 @@ NS.RegisterNamedMob(58804, {
     summary = [=[
         The Toothrow Skulker is a crocolisk that spawns in the Gilded Fan in the Valley of the Four Winds during The Great Water Hunt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36589,
@@ -6126,7 +6027,7 @@ NS.RegisterNamedMob(58804, {
 -- === END: 58804 ===
 
 -- === ENTRY: 56538 ===
--- generated: e40666220e1d
+-- generated: bbcac8ab3148
 NS.RegisterNamedMob(56538, {
     name = "Twitchheel Hoarder",
     subtitle = "Virmen · Twitchheel",
@@ -6141,7 +6042,6 @@ NS.RegisterNamedMob(56538, {
         { "Status", "Killable" },
     },
     summary = [=[Twitchheel Hoarders are virmen located in the Twisted Warren in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118667,
@@ -6209,7 +6109,7 @@ NS.RegisterNamedMob(56538, {
 -- === END: 56538 ===
 
 -- === ENTRY: 56691 ===
--- generated: 335d14e34758
+-- generated: b62d7950b0f0
 NS.RegisterNamedMob(56691, {
     name = "Wuk-Wuk",
     subtitle = "Hozen",
@@ -6225,7 +6125,6 @@ NS.RegisterNamedMob(56691, {
     summary = [=[
         Wuk-Wuk is the second enemy to accost on his first visit to the (uninstanced) Stormstout Brewery. Chen retells the story in Broken Dreams.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115006,
@@ -6244,7 +6143,7 @@ NS.RegisterNamedMob(56691, {
 -- === END: 56691 ===
 
 -- === ENTRY: 66208 ===
--- generated: 046e0f9a8961
+-- generated: 24903f59031d
 NS.RegisterNamedMob(66208, {
     name = "Wild Shaghorn Calf",
     subtitle = "Goat",
@@ -6260,7 +6159,6 @@ NS.RegisterNamedMob(66208, {
     summary = [=[
         Wild Shaghorn Calves are goats found just east of the Stormstout Brewery in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117478,
@@ -6274,7 +6172,7 @@ NS.RegisterNamedMob(66208, {
 -- === END: 66208 ===
 
 -- === ENTRY: 59567 ===
--- generated: 7712346078e2
+-- generated: fba320608aa2
 NS.RegisterNamedMob(59567, {
     name = "Chief Yip-Yip",
     subtitle = "Hozen · Kunzen tribe",
@@ -6291,7 +6189,6 @@ NS.RegisterNamedMob(59567, {
     summary = [=[
         Chief Yip-Yip is a hozen chief of the Kunzen tribe located in Kunzen Cave in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114578,
@@ -6347,7 +6244,7 @@ NS.RegisterNamedMob(65847, {
 -- === END: 65847 ===
 
 -- === ENTRY: 59134 ===
--- generated: 770ed99372e9
+-- generated: 21db3924ac2d
 NS.RegisterNamedMob(59134, {
     name = "Yammo",
     subtitle = "Hozen",
@@ -6361,7 +6258,6 @@ NS.RegisterNamedMob(59134, {
         { "Status", "Killable" },
     },
     summary = [=[Yammo is a hozen located at the Skyrange in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128517,
@@ -6419,7 +6315,7 @@ NS.RegisterNamedMob(58427, {
 -- === END: 58427 ===
 
 -- === ENTRY: 65617 ===
--- generated: ce5c67eb0110
+-- generated: d444fbba8217
 NS.RegisterNamedMob(65617, {
     name = "Zijin Hollowfly",
     subtitle = "Firefly",
@@ -6435,7 +6331,6 @@ NS.RegisterNamedMob(65617, {
     summary = [=[
         Zijin Hollowflies are fireflies found in groups of 10 at Paoquan Hollow in the Valley of the Four Winds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129007,

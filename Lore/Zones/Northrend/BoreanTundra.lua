@@ -31,7 +31,7 @@ NS.RegisterNamedMob(25713, {
 -- === END: 25713 ===
 
 -- === ENTRY: 25467 ===
--- generated: 3ab24aa9eedc
+-- generated: e8214a93d278
 NS.RegisterNamedMob(25467, {
     name = "Bloodspore Harvester",
     subtitle = "Snobold · Bloodspore",
@@ -45,7 +45,6 @@ NS.RegisterNamedMob(25467, {
         { "Location", "Borean Tundra" },
     },
     summary = [=[Bloodspore Harvesters are snobolds located in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50380,
@@ -73,7 +72,7 @@ NS.RegisterNamedMob(25467, {
 -- === END: 25467 ===
 
 -- === ENTRY: 25721 ===
--- generated: 78bba397f4f3
+-- generated: 7b61fedc8d24
 NS.RegisterNamedMob(25721, {
     name = "Arcane Serpent",
     subtitle = "Mana wyrm",
@@ -87,7 +86,6 @@ NS.RegisterNamedMob(25721, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Serpents are mana wyrms found around the Nexus in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50504,
@@ -130,7 +128,7 @@ NS.RegisterNamedMob(25449, {
 -- === END: 25449 ===
 
 -- === ENTRY: 25498 ===
--- generated: 22f00d99d1f1
+-- generated: 0767c23b40d8
 NS.RegisterNamedMob(25498, {
     name = "Aspatha the Broodmother",
     subtitle = "Moth",
@@ -144,7 +142,6 @@ NS.RegisterNamedMob(25498, {
         { "Status", "Killable" },
     },
     summary = [=[Aspatha the Broodmother is moth located on the Bloodspore Plains in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45610,
@@ -169,7 +166,7 @@ NS.RegisterNamedMob(25498, {
 -- === END: 25498 ===
 
 -- === ENTRY: 115041 ===
--- generated: d214bf1d09be
+-- generated: 118d8464939f
 NS.RegisterNamedMob(115041, {
     name = "Arcane Aberrant",
     subtitle = "Arcane elemental",
@@ -186,7 +183,6 @@ NS.RegisterNamedMob(115041, {
     summary = [=[
         Arcane Aberrants are arcane elementals found in Coldarra in the Borean Tundra and the Beyond during the Aluneth questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215999,
@@ -241,7 +237,7 @@ NS.RegisterNamedMob("arctic_hare", {
 -- === END: arctic_hare ===
 
 -- === ENTRY: 25793 ===
--- generated: dc2b9c2b4b11
+-- generated: 49c3321e47d5
 NS.RegisterNamedMob(25793, {
     name = "55-D Collect-A-Tron",
     subtitle = "Pounder robot",
@@ -255,7 +251,6 @@ NS.RegisterNamedMob(25793, {
         { "Status", "Killable" },
     },
     summary = [=[55-D Collect-A-Trons are pounder robots located in Scalding Pools in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50269,
@@ -278,7 +273,7 @@ NS.RegisterNamedMob(25793, {
 -- === END: 25793 ===
 
 -- === ENTRY: 25655 ===
--- generated: 19e40318dff1
+-- generated: a8d3240259be
 NS.RegisterNamedMob(25655, {
     name = "Bane (plague eruptor)",
     subtitle = "Plague eruptor",
@@ -294,7 +289,6 @@ NS.RegisterNamedMob(25655, {
     summary = [=[
         Bane is a plague eruptor found in Warsong Slaughterhouse in the Borean Tundra. He can sometimes be found dragging the bodies of dead Warsong Offensive soldiers. He is a minion of Varidus the Flenser.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45788,
@@ -350,7 +344,7 @@ NS.RegisterNamedMob(25392, {
 -- === END: 25392 ===
 
 -- === ENTRY: 25464 ===
--- generated: 75aab4dcb959
+-- generated: 2c546ef56d24
 NS.RegisterNamedMob(25464, {
     name = "Bloodspore Moth",
     subtitle = "Moth",
@@ -364,7 +358,6 @@ NS.RegisterNamedMob(25464, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodspore Moths are moths found on the Bloodspore Plains in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45610,
@@ -389,7 +382,7 @@ NS.RegisterNamedMob(25464, {
 -- === END: 25464 ===
 
 -- === ENTRY: 25470 ===
--- generated: a090f36526bd
+-- generated: 8506ee0b469b
 NS.RegisterNamedMob(25470, {
     name = "Bloodspore Firestarter",
     subtitle = "Snobold · Bloodspore",
@@ -404,7 +397,6 @@ NS.RegisterNamedMob(25470, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodspore Firestarters are snobolds located in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20793,
@@ -443,7 +435,7 @@ NS.RegisterNamedMob(25470, {
 -- === END: 25470 ===
 
 -- === ENTRY: 25353 ===
--- generated: 584d90fb80fb
+-- generated: 879c4aee9647
 NS.RegisterNamedMob(25353, {
     name = "Beryl Treasure Hunter",
     subtitle = "Human · Mage hunters",
@@ -458,7 +450,6 @@ NS.RegisterNamedMob(25353, {
         { "Status", "Killable" },
     },
     summary = [=[Beryl Treasure Hunters are humans located in Coldrock Quarry in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50658,
@@ -556,7 +547,7 @@ NS.RegisterNamedMob(53242, {
 -- === END: 53242 ===
 
 -- === ENTRY: 25585 ===
--- generated: 74c2b035ea0c
+-- generated: 5520bd4c0ded
 NS.RegisterNamedMob(25585, {
     name = "Beryl Mage Hunter",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -571,7 +562,6 @@ NS.RegisterNamedMob(25585, {
         { "Status", "Killable" },
     },
     summary = [=[Beryl Mage Hunters are blue dragonspawn found at Beryl Point in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50655,
@@ -591,7 +581,7 @@ NS.RegisterNamedMob(25585, {
 -- === END: 25585 ===
 
 -- === ENTRY: 25419 ===
--- generated: 671f79bb3796
+-- generated: 16cdb3b457f6
 NS.RegisterNamedMob(25419, {
     name = "Boiling Spirit",
     subtitle = "Water elemental",
@@ -605,7 +595,6 @@ NS.RegisterNamedMob(25419, {
         { "Status", "Killable" },
     },
     summary = [=[Boiling Spirits are water elementals found in the Blistering Pool in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50206,
@@ -625,7 +614,7 @@ NS.RegisterNamedMob(25419, {
 -- === END: 25419 ===
 
 -- === ENTRY: 25316 ===
--- generated: 712a115e099b
+-- generated: 27e7a0e37254
 NS.RegisterNamedMob(25316, {
     name = "Beryl Sorcerer",
     subtitle = "Human · Mage hunters",
@@ -642,7 +631,6 @@ NS.RegisterNamedMob(25316, {
     summary = [=[
         Beryl Sorcerers are human sorcerers that serve Inquisitor Salrand at Beryl Point in the Borean Tundra. Once they are weakened (the emote will signal this), they can be captured using the Arcane Binder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50648,
@@ -671,7 +659,7 @@ NS.RegisterNamedMob(25316, {
 -- === END: 25316 ===
 
 -- === ENTRY: 25468 ===
--- generated: 294a24b6146b
+-- generated: 1f00a2ae1623
 NS.RegisterNamedMob(25468, {
     name = "Bloodspore Roaster",
     subtitle = "Snobold · Bloodspore",
@@ -686,7 +674,6 @@ NS.RegisterNamedMob(25468, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodspore Roasters are snobolds located in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50402,
@@ -713,7 +700,7 @@ NS.RegisterNamedMob(25468, {
 -- === END: 25468 ===
 
 -- === ENTRY: 25720 ===
--- generated: 91e19e08ec73
+-- generated: 7f2d12ed992b
 NS.RegisterNamedMob(25720, {
     name = "Inquisitor Caleras",
     subtitle = "Human · Mage hunters",
@@ -730,7 +717,6 @@ NS.RegisterNamedMob(25720, {
     summary = [=[
         Inquisitor Caleras is a member of the blue dragonflight, leading a group of beryl mage hunters in Coldarra in the Borean Tundra named Coldarra Spellbinders. He is a traitor of the Kirin Tor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32192,
@@ -778,7 +764,7 @@ NS.RegisterNamedMob(25677, {
 -- === END: 25677 ===
 
 -- === ENTRY: 25719 ===
--- generated: 78cdca616b2a
+-- generated: 1e49060a8ce0
 NS.RegisterNamedMob(25719, {
     name = "Coldarra Spellbinder",
     subtitle = "Human · Mage hunters",
@@ -795,7 +781,6 @@ NS.RegisterNamedMob(25719, {
     summary = [=[
         Coldarra Spellbinders are human mages found in Coldarra in the Borean Tundra. They have pledged themselves to Malygos in the Nexus War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -843,7 +828,7 @@ NS.RegisterNamedMob(25377, {
 -- === END: 25377 ===
 
 -- === ENTRY: 25418 ===
--- generated: f7d2ebc2f6d9
+-- generated: 00ec08b05879
 NS.RegisterNamedMob(25418, {
     name = "Churn",
     subtitle = "Water elemental",
@@ -859,7 +844,6 @@ NS.RegisterNamedMob(25418, {
     summary = [=[
         Churn is a water elemental and the leader of the water elementals in the Blistering Pool in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50206,
@@ -918,7 +902,7 @@ NS.RegisterNamedMob(25605, {
 -- === END: 25605 ===
 
 -- === ENTRY: 25716 ===
--- generated: 03ac996c47ec
+-- generated: 5aae89dba378
 NS.RegisterNamedMob(25716, {
     name = "General Cerulean",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -933,7 +917,6 @@ NS.RegisterNamedMob(25716, {
         { "Status", "Killable" },
     },
     summary = [=[General Cerulean is a blue dragonspawn located in Coldarra in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15499,
@@ -971,7 +954,7 @@ NS.RegisterNamedMob(25718, {
 -- === END: 25718 ===
 
 -- === ENTRY: 25227 ===
--- generated: c511a92a778e
+-- generated: a78f140d69ac
 NS.RegisterNamedMob(25227, {
     name = "Crypt Crawler",
     subtitle = "Crypt fiend · Scourge",
@@ -986,7 +969,6 @@ NS.RegisterNamedMob(25227, {
         { "Status", "Killable" },
     },
     summary = [=[Crypt Crawlers are found in crypt fiends located in the Sands of Nasam in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31600,
@@ -1004,7 +986,7 @@ NS.RegisterNamedMob(25227, {
 -- === END: 25227 ===
 
 -- === ENTRY: 24957 ===
--- generated: 8be624a987a0
+-- generated: 47d79f3256d2
 NS.RegisterNamedMob(24957, {
     name = "Cult Plaguebringer",
     subtitle = "Human · Cult of the Damned",
@@ -1019,7 +1001,6 @@ NS.RegisterNamedMob(24957, {
         { "Status", "Killable" },
     },
     summary = [=[Cult Plaguebringers are humans located in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Inject Plague",
@@ -1069,7 +1050,7 @@ NS.RegisterNamedMob(31685, {
 -- === END: 31685 ===
 
 -- === ENTRY: 25728 ===
--- generated: c3bf0b08d99d
+-- generated: 49110cc4d72b
 NS.RegisterNamedMob(25728, {
     name = "Coldarra Wyrmkin",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -1084,7 +1065,6 @@ NS.RegisterNamedMob(25728, {
         { "Status", "Killable" },
     },
     summary = [=[Coldarra Wyrmkin are blue dragonspawn found on Coldarra in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50416,
@@ -1128,7 +1108,7 @@ NS.RegisterNamedMob(25726, {
 -- === END: 25726 ===
 
 -- === ENTRY: 26174 ===
--- generated: 40aa54c070fb
+-- generated: e0d9d20ea246
 NS.RegisterNamedMob(26174, {
     name = "Carrion Condor",
     subtitle = "Condor",
@@ -1142,7 +1122,6 @@ NS.RegisterNamedMob(26174, {
         { "Status", "Killable" },
     },
     summary = [=[Carrion Condors are condors found in the Transborea in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5708,
@@ -1198,7 +1177,7 @@ NS.RegisterNamedMob(25682, {
 -- === END: 25682 ===
 
 -- === ENTRY: 26126 ===
--- generated: f0b0ec0b9cb7
+-- generated: 0d15cbcf4a56
 NS.RegisterNamedMob(26126, {
     name = "Bone Warrior",
     subtitle = "Skeletal warrior · Scourge",
@@ -1213,7 +1192,6 @@ NS.RegisterNamedMob(26126, {
         { "Status", "Killable" },
     },
     summary = [=[Bone Warriors are skeletal warriors located in Talramas in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50370,
@@ -1236,7 +1214,7 @@ NS.RegisterNamedMob(26126, {
 -- === END: 26126 ===
 
 -- === ENTRY: 25209 ===
--- generated: 99c148b7ea47
+-- generated: 50f8d50b8ca6
 NS.RegisterNamedMob(25209, {
     name = "Claximus",
     subtitle = "Makrura",
@@ -1252,7 +1230,6 @@ NS.RegisterNamedMob(25209, {
     summary = [=[
         Claximus is a makrura that controls the Winterfin murlocs in the Winterfin Caverns within the Borean Tundra. He drew members of the tribe in by kidnapping their tadpoles, and then used magic that seeped in from Coldarra, to seize control of their minds. He was slain by adventurers sent by King Mrgl-Mrgl, who disguised themselves as murlocs ready to surrender, then ended him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Barrage",
@@ -1285,7 +1262,7 @@ NS.RegisterNamedMob(25209, {
 -- === END: 25209 ===
 
 -- === ENTRY: 25722 ===
--- generated: abc359113a1c
+-- generated: 5fac7f3e5c23
 NS.RegisterNamedMob(25722, {
     name = "Coldarra Spellweaver",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -1300,7 +1277,6 @@ NS.RegisterNamedMob(25722, {
         { "Status", "Killable" },
     },
     summary = [=[Coldarra Spellweaver are blue dragonspawn found on Coldarra in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -1318,7 +1294,7 @@ NS.RegisterNamedMob(25722, {
 -- === END: 25722 ===
 
 -- === ENTRY: 208182 ===
--- generated: 899afae5c218
+-- generated: 41d0cd403bba
 NS.RegisterNamedMob(208182, {
     name = "Crazed Looter",
     subtitle = "Named Creature",
@@ -1329,7 +1305,6 @@ NS.RegisterNamedMob(208182, {
         { "Location", "Coast of Echoes, Borean Tundra" },
     },
     summary = [=[Crazed Looters are located near Shomko's Remembrance at the Coast of Echoes in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389245,
@@ -1369,7 +1344,7 @@ NS.RegisterNamedMob(208182, {
 -- === END: 208182 ===
 
 -- === ENTRY: 25717 ===
--- generated: 4390cfb3a55f
+-- generated: 6dbe3bc9f7f4
 NS.RegisterNamedMob(25717, {
     name = "Coldarra Scalesworn",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -1384,7 +1359,6 @@ NS.RegisterNamedMob(25717, {
         { "Status", "Killable" },
     },
     summary = [=[Coldarra Scalesworn are blue dragonspawn found on Coldarra in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12748,
@@ -1403,7 +1377,7 @@ NS.RegisterNamedMob(25717, {
 -- === END: 25717 ===
 
 -- === ENTRY: 25386 ===
--- generated: 3ae598a34b8d
+-- generated: 014d62b3c816
 NS.RegisterNamedMob(25386, {
     name = "En'kilah Crypt Fiend",
     subtitle = "Crypt fiend · Scourge",
@@ -1418,7 +1392,6 @@ NS.RegisterNamedMob(25386, {
         { "Status", "Killable" },
     },
     summary = [=[En'kilah Crypt Fiends are crypt fiends located in the Temple City of En'kilah in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31600,
@@ -1436,7 +1409,7 @@ NS.RegisterNamedMob(25386, {
 -- === END: 25386 ===
 
 -- === ENTRY: 25387 ===
--- generated: f01289cfb2f8
+-- generated: 0d973cd51b23
 NS.RegisterNamedMob(25387, {
     name = "En'kilah Gargoyle",
     subtitle = "Gargoyle · Scourge",
@@ -1451,7 +1424,6 @@ NS.RegisterNamedMob(25387, {
         { "Status", "Killable" },
     },
     summary = [=[En'kilah Gargoyles are gargoyles found in the Temple City of En'kilah in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16564,
@@ -1469,7 +1441,7 @@ NS.RegisterNamedMob(25387, {
 -- === END: 25387 ===
 
 -- === ENTRY: 26451 ===
--- generated: c36feb4dedf7
+-- generated: 0f09650422b8
 NS.RegisterNamedMob(26451, {
     name = "Ragnar Drakkarlund",
     subtitle = "Kvaldir · Skadir",
@@ -1486,7 +1458,6 @@ NS.RegisterNamedMob(26451, {
     summary = [=[
         Ragnar Drakkarlund is a kvaldir located at the top of Riplash Ruins to the northeast in the Borean Tundra. Ragnar is one of the leaders of the Skadir. He possesses the Trident of Naz'jan and plans to wake Leviroth from its watery slumber.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41056,
@@ -1527,7 +1498,7 @@ NS.RegisterNamedMob(25534, {
 -- === END: 25534 ===
 
 -- === ENTRY: 25660 ===
--- generated: 5f435e94b646
+-- generated: a434b4e12ee2
 NS.RegisterNamedMob(25660, {
     name = "Festering Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -1542,7 +1513,6 @@ NS.RegisterNamedMob(25660, {
         { "Status", "Killable" },
     },
     summary = [=[Festering Ghouls are ghouls located at Talramas in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50361,
@@ -1563,7 +1533,7 @@ NS.RegisterNamedMob(25660, {
 -- === END: 25660 ===
 
 -- === ENTRY: 25651 ===
--- generated: 9f6163ef7a3a
+-- generated: 52271f686acb
 NS.RegisterNamedMob(25651, {
     name = "Cultist Necrolyte",
     subtitle = "Human · Cult of the Damned",
@@ -1580,7 +1550,6 @@ NS.RegisterNamedMob(25651, {
     summary = [=[
         Cultist Necrolytes are humans aligned with the Cult of the Damned found in Farshire in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -1603,7 +1572,7 @@ NS.RegisterNamedMob(25651, {
 -- === END: 25651 ===
 
 -- === ENTRY: 25393 ===
--- generated: af1a92c344a0
+-- generated: 488bd80dc3ad
 NS.RegisterNamedMob(25393, {
     name = "En'kilah Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -1618,7 +1587,6 @@ NS.RegisterNamedMob(25393, {
         { "Status", "Killable" },
     },
     summary = [=[En'kilah Ghouls are ghouls located in the Temple City of En'kilah in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38056,
@@ -1639,7 +1607,7 @@ NS.RegisterNamedMob(25393, {
 -- === END: 25393 ===
 
 -- === ENTRY: 24567 ===
--- generated: 823ec911b025
+-- generated: ab8f1fbb74cf
 NS.RegisterNamedMob(24567, {
     name = "Den Vermin",
     subtitle = "Snobold",
@@ -1653,7 +1621,6 @@ NS.RegisterNamedMob(24567, {
         { "Status", "Killable" },
     },
     summary = [=[Den Vermin are snobolds located in Gammoth in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -1719,7 +1686,7 @@ NS.RegisterNamedMob(26224, {
 -- === END: 26224 ===
 
 -- === ENTRY: 25383 ===
--- generated: e88e43ff0e3e
+-- generated: 43a37ce775bb
 NS.RegisterNamedMob(25383, {
     name = "En'kilah Abomination",
     subtitle = "Abomination · Scourge",
@@ -1734,7 +1701,6 @@ NS.RegisterNamedMob(25383, {
         { "Status", "Killable" },
     },
     summary = [=[En'kilah Abominations are abominations located in the Temple City of En'kilah in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1757,7 +1723,7 @@ NS.RegisterNamedMob(25383, {
 -- === END: 25383 ===
 
 -- === ENTRY: 26103 ===
--- generated: 2ed7de84fde3
+-- generated: 5fd3d632fd1d
 NS.RegisterNamedMob(26103, {
     name = "Darkfallen Deathblade",
     subtitle = "Darkfallen · San'layn, Scourge",
@@ -1774,7 +1740,6 @@ NS.RegisterNamedMob(26103, {
     summary = [=[
         Darkfallen Deathblades are Darkfallen of the San'layn who wander around the Temple City of En'kilah in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50668,
@@ -1795,7 +1760,7 @@ NS.RegisterNamedMob(26103, {
 -- === END: 26103 ===
 
 -- === ENTRY: 25378 ===
--- generated: fd86542148c3
+-- generated: fa33c906b8b0
 NS.RegisterNamedMob(25378, {
     name = "En'kilah Necromancer",
     subtitle = "Human · Cult of the Damned",
@@ -1810,7 +1775,6 @@ NS.RegisterNamedMob(25378, {
         { "Status", "Killable" },
     },
     summary = [=[En'kilah Necromancers are necromancers found in the Temple City of En'kilah of the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -1882,7 +1846,7 @@ NS.RegisterNamedMob(25814, {
 -- === END: 25814 ===
 
 -- === ENTRY: 25758 ===
--- generated: 66ea90a92a75
+-- generated: bbb208e13bf9
 NS.RegisterNamedMob(25758, {
     name = "Defendo-tank 66D",
     subtitle = "Mechano-tank",
@@ -1898,7 +1862,6 @@ NS.RegisterNamedMob(25758, {
     summary = [=[
         Defendo-tank 66Ds are mechano-tanks found in the Geyser Fields in the Borean Tundra. They can become Reprogrammed Defendo-tank 66D.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49981,
@@ -2017,7 +1980,7 @@ NS.RegisterNamedMob(25415, {
 -- === END: 25415 ===
 
 -- === ENTRY: 26115 ===
--- generated: f224172f94fb
+-- generated: b37b6e13098a
 NS.RegisterNamedMob(26115, {
     name = "Darkfallen Bloodbearer",
     subtitle = "Darkfallen · San'layn, Scourge",
@@ -2034,7 +1997,6 @@ NS.RegisterNamedMob(26115, {
     summary = [=[
         Darkfallen Bloodbearers are Darkfallen of the San'layn stationed in the Temple City of En'kilah in the Borean Tundra. They constantly wander up and down the stairs in the center of the temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50668,
@@ -2059,7 +2021,7 @@ NS.RegisterNamedMob(26115, {
 -- === END: 26115 ===
 
 -- === ENTRY: 25609 ===
--- generated: 4a46683c110e
+-- generated: 6126ebc96373
 NS.RegisterNamedMob(25609, {
     name = "En'kilah Necrolord",
     subtitle = "Human · Cult of the Damned",
@@ -2079,7 +2041,6 @@ NS.RegisterNamedMob(25609, {
 
         Varok Saurfang disguised as one.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50324,
@@ -2160,7 +2121,7 @@ NS.RegisterNamedMob(25609, {
 -- === END: 25609 ===
 
 -- === ENTRY: 26449 ===
--- generated: a2e21c31939f
+-- generated: 92c55789d23e
 NS.RegisterNamedMob(26449, {
     name = "Gamel the Cruel",
     subtitle = "Kvaldir · Skadir",
@@ -2177,7 +2138,6 @@ NS.RegisterNamedMob(26449, {
     summary = [=[
         Gamel the Cruel is a kvaldir who makes his camp at a cave in the Riplash Strand in the Borean Tundra, guarded by two of his raiders. He is the main leader of the vicious Skadir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19643,
@@ -2197,7 +2157,7 @@ NS.RegisterNamedMob(26449, {
 -- === END: 26449 ===
 
 -- === ENTRY: 25700 ===
--- generated: 04e3a57f9c43
+-- generated: a549c3ae37f1
 NS.RegisterNamedMob(25700, {
     name = "Gorloc Hunter",
     subtitle = "Gorloc",
@@ -2213,7 +2173,6 @@ NS.RegisterNamedMob(25700, {
     summary = [=[
         Gorloc Hunters are gorlocs found patrolling the eastern edge of the Flood Plains in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50523,
@@ -2236,7 +2195,7 @@ NS.RegisterNamedMob(25700, {
 -- === END: 25700 ===
 
 -- === ENTRY: 25789 ===
--- generated: c5cb9ff1927a
+-- generated: 856b887b98eb
 NS.RegisterNamedMob(25789, {
     name = "Gammothra the Tormentor",
     subtitle = "Magnataur · Bloodspore",
@@ -2255,7 +2214,6 @@ NS.RegisterNamedMob(25789, {
 
         Using Pouch of Crushed Bloodspore on him will weaken him, turning him into Weakened Gammothra, making him significantly easier to kill.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50413,
@@ -2280,7 +2238,7 @@ NS.RegisterNamedMob(25789, {
 -- === END: 25789 ===
 
 -- === ENTRY: 25623 ===
--- generated: a6e6589a0024
+-- generated: 3e2bab7419b6
 NS.RegisterNamedMob(25623, {
     name = "Harvest Collector",
     subtitle = "Harvest golem",
@@ -2294,7 +2252,6 @@ NS.RegisterNamedMob(25623, {
         { "Status", "Destroyable" },
     },
     summary = [=[Harvest Collectors are harvest golems located in the fields of Farshire in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54185,
@@ -2312,7 +2269,7 @@ NS.RegisterNamedMob(25623, {
 -- === END: 25623 ===
 
 -- === ENTRY: 25701 ===
--- generated: 03e1ef7eb762
+-- generated: 376f8ba0b58f
 NS.RegisterNamedMob(25701, {
     name = "Gorloc Dredger",
     subtitle = "Gorloc",
@@ -2328,7 +2285,6 @@ NS.RegisterNamedMob(25701, {
     summary = [=[
         Gorloc Dredgers are gorlocs located along the eastern edge of the Flood Plains in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50520,
@@ -2351,7 +2307,7 @@ NS.RegisterNamedMob(25701, {
 -- === END: 25701 ===
 
 -- === ENTRY: 25351 ===
--- generated: 60aeadee408c
+-- generated: b0b6d737ebee
 NS.RegisterNamedMob(25351, {
     name = "Ghostly Sage",
     subtitle = "Taunka",
@@ -2365,7 +2321,6 @@ NS.RegisterNamedMob(25351, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostly Sages are taunka ghosts found at Steeljaw's Caravan in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15798,
@@ -2388,7 +2343,7 @@ NS.RegisterNamedMob(25351, {
 -- === END: 25351 ===
 
 -- === ENTRY: 25203 ===
--- generated: bd854a0c472d
+-- generated: 2079a4da0725
 NS.RegisterNamedMob(25203, {
     name = "Glrggl",
     subtitle = "Orca",
@@ -2404,7 +2359,6 @@ NS.RegisterNamedMob(25203, {
     summary = [=[
         Glrggl is an orca found in the waters northwest of Winterfin Retreat in Glimmer Bay within the Borean Tundra. He is the king of the Glimmer Bay Orcas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50169,
@@ -2433,7 +2387,7 @@ NS.RegisterNamedMob(25203, {
 -- === END: 25203 ===
 
 -- === ENTRY: 25715 ===
--- generated: 840d5a21fcda
+-- generated: 0797c7e289aa
 NS.RegisterNamedMob(25715, {
     name = "Frozen Elemental",
     subtitle = "Ice elemental",
@@ -2447,7 +2401,6 @@ NS.RegisterNamedMob(25715, {
         { "Status", "Killable" },
     },
     summary = [=[Frozen Elementals are ice elementals found on the coast of the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50094,
@@ -2527,7 +2480,7 @@ NS.RegisterNamedMob(24637, {
 -- === END: 24637 ===
 
 -- === ENTRY: 25725 ===
--- generated: c0dd29d1e462
+-- generated: 883f9085ee9a
 NS.RegisterNamedMob(25725, {
     name = "Chieftain Gurgleboggle",
     subtitle = "Gorloc",
@@ -2543,7 +2496,6 @@ NS.RegisterNamedMob(25725, {
     summary = [=[
         Chieftain Gurgleboggle is a gorloc located in the Flood Plains in the Borean Tundra. He is the leader of one of the two gorloc tribes in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50533,
@@ -2561,7 +2513,7 @@ NS.RegisterNamedMob(25725, {
 -- === END: 25725 ===
 
 -- === ENTRY: 25685 ===
--- generated: 673216312d93
+-- generated: f7093267fc98
 NS.RegisterNamedMob(25685, {
     name = "Gorloc Waddler",
     subtitle = "Gorloc",
@@ -2577,7 +2529,6 @@ NS.RegisterNamedMob(25685, {
     summary = [=[
         Gorloc Waddlers are gorlocs located in the parts of the Flood Plains that suround Kaskala in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50522,
@@ -2597,7 +2548,7 @@ NS.RegisterNamedMob(25685, {
 -- === END: 25685 ===
 
 -- === ENTRY: 25687 ===
--- generated: fd31119ab4b0
+-- generated: 8b844dc67237
 NS.RegisterNamedMob(25687, {
     name = "Gorloc Steam Belcher",
     subtitle = "Gorloc",
@@ -2613,7 +2564,6 @@ NS.RegisterNamedMob(25687, {
     summary = [=[
         Gorloc Steam Belchers are gorlocs located in the central section of the Flood Plains between Kaskala and Taunka'le Village in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50538,
@@ -2631,7 +2581,7 @@ NS.RegisterNamedMob(25687, {
 -- === END: 25687 ===
 
 -- === ENTRY: 32358 ===
--- generated: d17bd4813138
+-- generated: 5f7368f9cc64
 NS.RegisterNamedMob(32358, {
     name = "Fumblub Gearwind",
     subtitle = "Mechagnome",
@@ -2651,7 +2601,6 @@ NS.RegisterNamedMob(32358, {
 
         Also, players lucky enough to slay him while questing in Borean Tundra can use his body for credit towards the completion of the quest Re-Cursive or Souls of the Decursed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60906,
@@ -2680,7 +2629,7 @@ NS.RegisterNamedMob(32358, {
 -- === END: 32358 ===
 
 -- === ENTRY: 28066 ===
--- generated: cb45f67db0de
+-- generated: 39227c35d33a
 NS.RegisterNamedMob(28066, {
     name = "Frozen Sphere",
     subtitle = "Magic",
@@ -2694,7 +2643,6 @@ NS.RegisterNamedMob(28066, {
         { "Status", "Destroyable" },
     },
     summary = [=[Frozen Spheres are summoned by Coldarra Spellbinders in Coldarra in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50578,
@@ -2708,7 +2656,7 @@ NS.RegisterNamedMob(28066, {
 -- === END: 28066 ===
 
 -- === ENTRY: 25709 ===
--- generated: b4d12e784a0b
+-- generated: 88252b7537aa
 NS.RegisterNamedMob(25709, {
     name = "Glacial Ancient",
     subtitle = "Ancient of war",
@@ -2722,7 +2670,6 @@ NS.RegisterNamedMob(25709, {
         { "Status", "Killable" },
     },
     summary = [=[Glacial Ancients are Ancients of War found in Coldarra caldera in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50505,
@@ -2742,7 +2689,7 @@ NS.RegisterNamedMob(25709, {
 -- === END: 25709 ===
 
 -- === ENTRY: 25699 ===
--- generated: 9e771949c770
+-- generated: 0c9618364963
 NS.RegisterNamedMob(25699, {
     name = "Gorloc Mud Splasher",
     subtitle = "Gorloc",
@@ -2758,7 +2705,6 @@ NS.RegisterNamedMob(25699, {
     summary = [=[
         Gorloc Mud Splashers are gorlocs located along the eastern edge of the Flood Plains in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50522,
@@ -2778,7 +2724,7 @@ NS.RegisterNamedMob(25699, {
 -- === END: 25699 ===
 
 -- === ENTRY: 25686 ===
--- generated: 143f06cb5f2f
+-- generated: a5021894429c
 NS.RegisterNamedMob(25686, {
     name = "Gorloc Gibberer",
     subtitle = "Gorloc",
@@ -2792,7 +2738,6 @@ NS.RegisterNamedMob(25686, {
         { "Status", "Killable" },
     },
     summary = [=[Gorloc Gibberers are gorlocs located throughout the Flood Plains in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50520,
@@ -2815,7 +2760,7 @@ NS.RegisterNamedMob(25686, {
 -- === END: 25686 ===
 
 -- === ENTRY: 25204 ===
--- generated: fa684ba6812b
+-- generated: 7d37454f74f9
 NS.RegisterNamedMob(25204, {
     name = "Glimmer Bay Orca",
     subtitle = "Orca",
@@ -2829,7 +2774,6 @@ NS.RegisterNamedMob(25204, {
         { "Status", "Killable" },
     },
     summary = [=[Glimmer Bay Orcas are orcas found in the seas near the Westrift of the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50169,
@@ -2879,7 +2823,7 @@ NS.RegisterNamedMob(25501, {
 -- === END: 25501 ===
 
 -- === ENTRY: 25479 ===
--- generated: d19cb365d451
+-- generated: 2e41898e8583
 NS.RegisterNamedMob(25479, {
     name = "Kvaldir Mistweaver",
     subtitle = "Kvaldir",
@@ -2894,7 +2838,6 @@ NS.RegisterNamedMob(25479, {
     summary = [=[
         Kvaldir Mistweavers are kvaldir that create and spread mist for their brethren to inhabit at Garrosh's Landing in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mist of Strangulation",
@@ -2914,7 +2857,7 @@ NS.RegisterNamedMob(25479, {
 -- === END: 25479 ===
 
 -- === ENTRY: 25453 ===
--- generated: 76d056c023d1
+-- generated: 1617217b05e9
 NS.RegisterNamedMob(25453, {
     name = "Ith'rix the Harvester",
     subtitle = "Nerubian flyer",
@@ -2930,7 +2873,6 @@ NS.RegisterNamedMob(25453, {
     summary = [=[
         Ith'rix the Harvester is a nerubian flyer that appears right outside Warsong Hold in the Borean Tundra every 30 minutes. Upon death, his Ith'rix's Hardened Carapace will appear on the ground nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25748,
@@ -2966,7 +2908,7 @@ NS.RegisterNamedMob(25453, {
 -- === END: 25453 ===
 
 -- === ENTRY: 18218 ===
--- generated: ec6e74dabe91
+-- generated: 3b215247c800
 NS.RegisterNamedMob(18218, {
     name = "Harold Lane",
     subtitle = "Human · Nesingwary Safari",
@@ -2984,7 +2926,6 @@ NS.RegisterNamedMob(18218, {
     summary = [=[
         Harold Lane is a human part of Hemet Nesingwary's group of hunters. He can be found at the Nesingwary Safari in Nagrand and later in the Borean Tundra near Lake Kum'uya.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 53432,
@@ -3107,7 +3048,7 @@ NS.RegisterNamedMob(25768, {
 -- === END: 25768 ===
 
 -- === ENTRY: 26266 ===
--- generated: bb0ff4814ee9
+-- generated: 2c19b8ed97e9
 NS.RegisterNamedMob(26266, {
     name = "Heigarr the Horrible",
     subtitle = "Kvaldir",
@@ -3123,7 +3064,6 @@ NS.RegisterNamedMob(26266, {
     summary = [=[
         Heigarr the Horrible is a kvaldir located on the southern end of the island in the middle of Njord's Breath Bay in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -3153,7 +3093,7 @@ NS.RegisterNamedMob(26266, {
 -- === END: 26266 ===
 
 -- === ENTRY: 148028 ===
--- generated: 661376bbae1c
+-- generated: b6a60b21ca34
 NS.RegisterNamedMob(148028, {
     name = "Krugg the Smart",
     subtitle = "Trogg · Ironbound",
@@ -3171,7 +3111,6 @@ NS.RegisterNamedMob(148028, {
     summary = [=[
         Krugg the Smart is a leader of the Ironbound troggs located atop the Fizzcrank Pumping Station in the Borean Tundra during the Heritage of Gnomeregan questline. He is riding one of the station's Defendo-Tanks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303213,
@@ -3206,7 +3145,7 @@ NS.RegisterNamedMob(148028, {
 -- === END: 148028 ===
 
 -- === ENTRY: 26252 ===
--- generated: 450b93b04fb8
+-- generated: e05002026618
 NS.RegisterNamedMob(26252, {
     name = "Captain Jacobs",
     subtitle = "Undead · Scourge",
@@ -3223,7 +3162,6 @@ NS.RegisterNamedMob(26252, {
     summary = [=[
         Captain Jacobs is a former captain of the military guarding Farshire Mine in the Borean Tundra. He fell victim, along with his troops, to Plagued Grain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33735,
@@ -3276,7 +3214,7 @@ NS.RegisterNamedMob(24765, {
 -- === END: 24765 ===
 
 -- === ENTRY: 25427 ===
--- generated: 8cde3fc9901f
+-- generated: d831da3ad708
 NS.RegisterNamedMob(25427, {
     name = "Kaganishu",
     subtitle = "Snobold · Magmoth herd",
@@ -3292,7 +3230,6 @@ NS.RegisterNamedMob(25427, {
     summary = [=[
         Kaganishu is a powerful snobold shaman of the Magmoth herd found in Magmoth in the Borean Tundra. He killed Farseer Grimwalker and bound his spirit to a totem. Kaganishu's spells hit hard and he should not be taken lightly as an opponent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15744,
@@ -3328,7 +3265,7 @@ NS.RegisterNamedMob(25427, {
 -- === END: 25427 ===
 
 -- === ENTRY: 148087 ===
--- generated: 2604ed3da3c2
+-- generated: b7c21f82197b
 NS.RegisterNamedMob(148087, {
     name = "Ironbound Brute",
     subtitle = "Trogg · Ironbound",
@@ -3346,7 +3283,6 @@ NS.RegisterNamedMob(148087, {
     summary = [=[
         Ironbound Brutes are troggs encountered throughout the Heritage of Gnomeregan questline. Initially, during A Tundra Conundrum and onwards, several are seen in the Geyser Fields and atop the Fizzcrank Pumping Station in the Borean Tundra, with some banging on pipes or roaming the area in the company of the smaller Ironbound Scrapthrowers. At the end of Gnomercy! and onwards, other Ironbound Brutes are seen on the Terrace of the Makers in the Storm Peaks, trying to rush G.E.A.R.'s position but finding little luck due to the rangers' electrical fence, which transforms all brutes who run into it into turkeys that die instantly or Ironbound Fowl that keep running mindlessly forward to their deaths. Finally, during For Gnomeregan!, waves of Ironbound Brutes appear from the sides of the Forge of Wills in the Halls of Stone to battle Emaedi Autoblast and Fizzi Tinkerbow while the troggs' master Telzo Sparkspanner fights Cog Captain Winklespring and the player character.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -3392,7 +3328,7 @@ NS.RegisterNamedMob(149613, {
 -- === END: 149613 ===
 
 -- === ENTRY: 25803 ===
--- generated: 90da847cfcef
+-- generated: 86a9cb9dd801
 NS.RegisterNamedMob(25803, {
     name = "Karen \"I Don't Caribou\" the Culler",
     subtitle = "Forsaken · Nesingwary Safari",
@@ -3409,7 +3345,6 @@ NS.RegisterNamedMob(25803, {
     summary = [=[
         Karen "I Don't Caribou" the Culler is a Forsaken found on the bluff above the Farshire Mine just to the north of Farshire in southern Borean Tundra with two stealthed Loot Crazed Poachers as guards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42724,
@@ -3446,7 +3381,7 @@ NS.RegisterNamedMob(25803, {
 -- === END: 25803 ===
 
 -- === ENTRY: 32361 ===
--- generated: 642bdd61021f
+-- generated: 9d4b5c3a0327
 NS.RegisterNamedMob(32361, {
     name = "Icehorn",
     subtitle = "Rhino",
@@ -3460,7 +3395,6 @@ NS.RegisterNamedMob(32361, {
         { "Status", "Killable" },
     },
     summary = [=[Icehorn is a rare elite rhino found in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57468,
@@ -3489,7 +3423,7 @@ NS.RegisterNamedMob(32361, {
 -- === END: 32361 ===
 
 -- === ENTRY: 25496 ===
--- generated: e9e6755f219d
+-- generated: 657cdd4831a9
 NS.RegisterNamedMob(25496, {
     name = "Kvaldir Mist Lord",
     subtitle = "Kvaldir",
@@ -3502,7 +3436,6 @@ NS.RegisterNamedMob(25496, {
         { "Location", "Garrosh's Landing, Borean Tundra" },
     },
     summary = [=[Kvaldir Mist Lords are kvaldir found at Garrosh's Landing in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wave Crash",
@@ -3548,7 +3481,7 @@ NS.RegisterNamedMob(32580, {
 -- === END: 32580 ===
 
 -- === ENTRY: 25800 ===
--- generated: 6d294072b286
+-- generated: 55c7aacaa52b
 NS.RegisterNamedMob(25800, {
     name = "Clam Master K",
     subtitle = "Gnome · Nesingwary Safari",
@@ -3565,7 +3498,6 @@ NS.RegisterNamedMob(25800, {
     summary = [=[
         Clam Master K is a gnome found just off shore of the Abandoned Reach in the Borean Tundra swimming around the shipwrecked ship from Kul Tiras. D.E.H.T.A. wants him dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49711,
@@ -3592,7 +3524,7 @@ NS.RegisterNamedMob(25800, {
 -- === END: 25800 ===
 
 -- === ENTRY: 25481 ===
--- generated: b7765913f887
+-- generated: 1e0debddaa4d
 NS.RegisterNamedMob(25481, {
     name = "Landing Crawler",
     subtitle = "Crab",
@@ -3606,7 +3538,6 @@ NS.RegisterNamedMob(25481, {
         { "Status", "Killable" },
     },
     summary = [=[Landing Crawlers are crabs found in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49978,
@@ -3620,7 +3551,7 @@ NS.RegisterNamedMob(25481, {
 -- === END: 25481 ===
 
 -- === ENTRY: 148173 ===
--- generated: e14fc9204b39
+-- generated: 65239f5fbf03
 NS.RegisterNamedMob(148173, {
     name = "Ironbound Scrapthrower",
     subtitle = "Trogg · Ironbound",
@@ -3637,7 +3568,6 @@ NS.RegisterNamedMob(148173, {
     summary = [=[
         Ironbound Scrapthrowers are troggs located in the Geyser Fields and Festering Pools in the Borean Tundra during the Heritage of Gnomeregan questline. Some are in the company of the larger Ironbound Brutes, while others roam the area on their own.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244891,
@@ -3686,7 +3616,7 @@ NS.RegisterNamedMob(25802, {
 -- === END: 25802 ===
 
 -- === ENTRY: 25430 ===
--- generated: 827a2882728a
+-- generated: c984c7ab9a9f
 NS.RegisterNamedMob(25430, {
     name = "Magmothregar",
     subtitle = "Magnataur · Magmoth herd",
@@ -3703,7 +3633,6 @@ NS.RegisterNamedMob(25430, {
     summary = [=[
         Magmothregar is a magnataur and the lord of Magmoth in the Borean Tundra. He lives in a cave with his harem of mates and his offspring.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48703,
@@ -3764,7 +3693,7 @@ NS.RegisterNamedMob(25428, {
 -- === END: 25428 ===
 
 -- === ENTRY: 148172 ===
--- generated: e4c5382644aa
+-- generated: 416889e1f8a9
 NS.RegisterNamedMob(148172, {
     name = "Malfunctioning Scavenge-bot",
     subtitle = "Crowd pummeler",
@@ -3780,7 +3709,6 @@ NS.RegisterNamedMob(148172, {
     summary = [=[
         Malfunctioning Scavenge-bots are alarm-o-bots located in the Geyser Fields and Festering Pools in the Borean Tundra during the Heritage of Gnomeregan questline. Some are in the company of the larger Ironbound Brutes, while others roam the area on their own.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303194,
@@ -3839,7 +3767,7 @@ NS.RegisterNamedMob(25834, {
 -- === END: 25834 ===
 
 -- === ENTRY: 27860 ===
--- generated: ccf1d31a5c33
+-- generated: 6fdcca092e8c
 NS.RegisterNamedMob(27860, {
     name = "Luthion the Vile",
     subtitle = "San'layn, Scourge",
@@ -3854,7 +3782,6 @@ NS.RegisterNamedMob(27860, {
     summary = [=[
         Luthion the Vile is a Darkfallen of the San'layn. He's one of Prince Valanar's personal retainers in Naxxanar in the Borean Tundra, along with Vanthryn the Merciless.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50689,
@@ -3954,7 +3881,7 @@ NS.RegisterNamedMob(25968, {
 -- === END: 25968 ===
 
 -- === ENTRY: 26452 ===
--- generated: 3d0f8e384c80
+-- generated: 4395ce36b0f4
 NS.RegisterNamedMob(26452, {
     name = "Leviroth",
     subtitle = "Kraken",
@@ -3972,7 +3899,6 @@ NS.RegisterNamedMob(26452, {
 
         Leviroth was originally imprisoned by Azshara 500 years prior. It was freed by invading Kvaldir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19643,
@@ -3992,7 +3918,7 @@ NS.RegisterNamedMob(26452, {
 -- === END: 26452 ===
 
 -- === ENTRY: 25836 ===
--- generated: 3b8927776b9c
+-- generated: 278ff49d6e0e
 NS.RegisterNamedMob(25836, {
     name = "Loot Crazed Diver",
     subtitle = "Human · Nesingwary Safari",
@@ -4007,7 +3933,6 @@ NS.RegisterNamedMob(25836, {
         { "Status", "Killable" },
     },
     summary = [=[Loot Crazed Divers are humans found in Lake Kum'uya in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5915,
@@ -4038,7 +3963,7 @@ NS.RegisterNamedMob(25836, {
 -- === END: 25836 ===
 
 -- === ENTRY: 25806 ===
--- generated: bc00443b8954
+-- generated: 74142e23628e
 NS.RegisterNamedMob(25806, {
     name = "Loot Crazed Poacher",
     subtitle = "Nesingwary Safari",
@@ -4053,7 +3978,6 @@ NS.RegisterNamedMob(25806, {
     summary = [=[
         Loot Crazed Poachers can be found in central Borean Tundra near the wandering caribou. As part of Nesingwary's expedition, they have earned the ire of the D.E.H.T.A..
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34189,
@@ -4084,7 +4008,7 @@ NS.RegisterNamedMob(25806, {
 -- === END: 25806 ===
 
 -- === ENTRY: 24469 ===
--- generated: dc516c5ae2a7
+-- generated: a7addbd12241
 NS.RegisterNamedMob(24469, {
     name = "Magnataur Huntress",
     subtitle = "Magnataur",
@@ -4102,7 +4026,6 @@ NS.RegisterNamedMob(24469, {
 
         Using Pouch of Crushed Bloodspore on them will make them weaker, turning them into Weakened Magnataur Huntress.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50410,
@@ -4155,7 +4078,7 @@ NS.RegisterNamedMob(25429, {
 -- === END: 25429 ===
 
 -- === ENTRY: 25707 ===
--- generated: 9f2f1f394c43
+-- generated: e857227e73d0
 NS.RegisterNamedMob(25707, {
     name = "Magic-bound Ancient",
     subtitle = "Ancient protector",
@@ -4169,7 +4092,6 @@ NS.RegisterNamedMob(25707, {
         { "Status", "Killable" },
     },
     summary = [=[Magic-bound Ancients are ancient protectors found in Coldarra in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50506,
@@ -4189,7 +4111,7 @@ NS.RegisterNamedMob(25707, {
 -- === END: 25707 ===
 
 -- === ENTRY: 24613 ===
--- generated: a810d8318f57
+-- generated: dd4827aa8532
 NS.RegisterNamedMob(24613, {
     name = "Mammoth Calf",
     subtitle = "Mammoth",
@@ -4203,7 +4125,6 @@ NS.RegisterNamedMob(24613, {
         { "Status", "Killable" },
     },
     summary = [=[Mammoth Calves are younger mammoths found in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15550,
@@ -4217,7 +4138,7 @@ NS.RegisterNamedMob(24613, {
 -- === END: 24613 ===
 
 -- === ENTRY: 202938 ===
--- generated: d0f5b8c7c913
+-- generated: 712f9b644acb
 NS.RegisterNamedMob(202938, {
     name = "Memory of a Caster",
     subtitle = "Projection",
@@ -4233,7 +4154,6 @@ NS.RegisterNamedMob(202938, {
     summary = [=[
         Memories of a Caster are projections located in the Veiled Ossuary in Thaldraszus and in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406302,
@@ -4281,7 +4201,7 @@ NS.RegisterNamedMob(202938, {
 -- === END: 202938 ===
 
 -- === ENTRY: 25432 ===
--- generated: 688842da603d
+-- generated: 985fe989aec6
 NS.RegisterNamedMob(25432, {
     name = "Mate of Magmothregar",
     subtitle = "Magnataur",
@@ -4297,7 +4217,6 @@ NS.RegisterNamedMob(25432, {
     summary = [=[
         The Mates of Magmothregar form the harem of Magmothregar and live with him and their offspring in the cave in Magmoth in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50420,
@@ -4340,7 +4259,7 @@ NS.RegisterNamedMob(148171, {
 -- === END: 148171 ===
 
 -- === ENTRY: 25434 ===
--- generated: 59d951a47a21
+-- generated: cf3bc696429b
 NS.RegisterNamedMob(25434, {
     name = "Magmoth Crusher",
     subtitle = "Magnataur · Magmoth herd",
@@ -4355,7 +4274,6 @@ NS.RegisterNamedMob(25434, {
         { "Status", "Killable" },
     },
     summary = [=[Magmoth Crushers are magnataur that patrol the access ways to Magmothregar in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50413,
@@ -4383,7 +4301,7 @@ NS.RegisterNamedMob(25434, {
 -- === END: 25434 ===
 
 -- === ENTRY: 25680 ===
--- generated: 1f38657ebeeb
+-- generated: adffe0050760
 NS.RegisterNamedMob(25680, {
     name = "Marsh Caribou",
     subtitle = "Caribou",
@@ -4399,7 +4317,6 @@ NS.RegisterNamedMob(25680, {
     summary = [=[
         Marsh Caribou are caribou located around Kaskala and Taunka'le Village in the Borean Tundra. Some are accompanied by Marsh Fawns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -4417,7 +4334,7 @@ NS.RegisterNamedMob(25680, {
 -- === END: 25680 ===
 
 -- === ENTRY: 25829 ===
--- generated: c804162dc4e9
+-- generated: 578ed2e03fc8
 NS.RegisterNamedMob(25829, {
     name = "Marsh Fawn",
     subtitle = "Caribou",
@@ -4433,7 +4350,6 @@ NS.RegisterNamedMob(25829, {
     summary = [=[
         Marsh Fawns are caribou located on the stretch of land bewteen Farshire Mine and the D.E.H.T.A. Encampment in the Borean Tundra. They are typically accompanied by Marsh Caribou.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -4447,7 +4363,7 @@ NS.RegisterNamedMob(25829, {
 -- === END: 25829 ===
 
 -- === ENTRY: 24566 ===
--- generated: 18191a2f1ef2
+-- generated: 4e0dabc1f65d
 NS.RegisterNamedMob(24566, {
     name = "Nerub'ar Skitterer",
     subtitle = "Threadling · Nerub'ar",
@@ -4464,7 +4380,6 @@ NS.RegisterNamedMob(24566, {
     summary = [=[
         Nerub'ar Skitterers are threadlings located in the Borean Tundra. They are invading Warsong Hold through the quarry within the stronghold. Unwilling to let them take down Warsong Hold's defenses Overlord Razgor sends Horde forces in going on the offensive against them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49749,
@@ -4482,7 +4397,7 @@ NS.RegisterNamedMob(24566, {
 -- === END: 24566 ===
 
 -- === ENTRY: 24563 ===
--- generated: e7205220da33
+-- generated: 2af2a739e8dd
 NS.RegisterNamedMob(24563, {
     name = "Nerub'ar Venomspitter",
     subtitle = "Nerubian flyer · Nerub'ar",
@@ -4497,7 +4412,6 @@ NS.RegisterNamedMob(24563, {
         { "Status", "Killable" },
     },
     summary = [=[Nerub'ar Venomspitters are nerubian flyers located in the Geyser Fields in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6917,
@@ -4511,7 +4425,7 @@ NS.RegisterNamedMob(24563, {
 -- === END: 24563 ===
 
 -- === ENTRY: 25622 ===
--- generated: 3e2a1520d101
+-- generated: 8ee541dd81c1
 NS.RegisterNamedMob(25622, {
     name = "Nerub'ar Tunneler",
     subtitle = "Threadling · Nerub'ar",
@@ -4526,7 +4440,6 @@ NS.RegisterNamedMob(25622, {
         { "Status", "Killable" },
     },
     summary = [=[Nerub'ar Tunnelers are threadlings located in the Geyser Fields in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50364,
@@ -4600,7 +4513,7 @@ NS.RegisterNamedMob(24562, {
 -- === END: 24562 ===
 
 -- === ENTRY: 203719 ===
--- generated: ad330e3897c9
+-- generated: e33e19cb3fce
 NS.RegisterNamedMob(203719, {
     name = "Memory of a Fiend",
     subtitle = "Projection",
@@ -4616,7 +4529,6 @@ NS.RegisterNamedMob(203719, {
     summary = [=[
         Memories of a Fiend are projections of ghouls located in the Veiled Ossuary in Thaldraszus and in the Borean Tundra. The Memory of a Master also summons them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398978,
@@ -4634,7 +4546,7 @@ NS.RegisterNamedMob(203719, {
 -- === END: 203719 ===
 
 -- === ENTRY: 25619 ===
--- generated: 39ddcef34fcc
+-- generated: 8c6fbeca3075
 NS.RegisterNamedMob(25619, {
     name = "Nerub'ar Warrior",
     subtitle = "Crypt fiend · Nerub'ar",
@@ -4649,7 +4561,6 @@ NS.RegisterNamedMob(25619, {
         { "Status", "Killable" },
     },
     summary = [=[Nerub'ar Warriors are crypt fiends located in the Geyser Fields in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50347,
@@ -4667,7 +4578,7 @@ NS.RegisterNamedMob(25619, {
 -- === END: 25619 ===
 
 -- === ENTRY: 25801 ===
--- generated: 530d3ca3a4a9
+-- generated: fc51172155c7
 NS.RegisterNamedMob(25801, {
     name = "Nedar, Lord of Rhinos",
     subtitle = "Human · Nesingwary Safari",
@@ -4684,7 +4595,6 @@ NS.RegisterNamedMob(25801, {
     summary = [=[
         Nedar, Lord of Rhinos is a human found riding "Lunchbox" on the bluffs west of Lake Kum'uya in the Borean Tundra. Nedar hunts the wastes for the injured or young rhinos. The D.E.H.T.A members would like to see him killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41440,
@@ -4711,7 +4621,7 @@ NS.RegisterNamedMob(25801, {
 -- === END: 25801 ===
 
 -- === ENTRY: 25451 ===
--- generated: 3b23dc245877
+-- generated: 1e29a29995be
 NS.RegisterNamedMob(25451, {
     name = "Nerub'ar Sky Darkener",
     subtitle = "Nerubian flyer · Nerub'ar",
@@ -4728,7 +4638,6 @@ NS.RegisterNamedMob(25451, {
     summary = [=[
         Nerub'ar Sky Darkeners are nerubian flyers located in the Borean Tundra. They are invading Warsong Hold through the quarry within the stronghold. Unwilling to let them take down Warsong Hold's defenses Overlord Razgor sends Horde forces in going on the offensive against them. They spawn in massive waves to prelude the coming of Ith'rix the Harvester.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45577,
@@ -4753,7 +4662,7 @@ NS.RegisterNamedMob(25451, {
 -- === END: 25451 ===
 
 -- === ENTRY: 25880 ===
--- generated: 2db626b3d9dc
+-- generated: 200e87b8d199
 NS.RegisterNamedMob(25880, {
     name = "Minion of Kaw",
     subtitle = "Nesingwary Safari",
@@ -4766,7 +4675,6 @@ NS.RegisterNamedMob(25880, {
         { "Status", "Killable" },
     },
     summary = [=[Minions of Kaw can be found at Kaw's Roost in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51430,
@@ -4813,7 +4721,7 @@ NS.RegisterNamedMob(25469, {
 -- === END: 25469 ===
 
 -- === ENTRY: 25396 ===
--- generated: 758724527cdf
+-- generated: bcfe005a3652
 NS.RegisterNamedMob(25396, {
     name = "Naxxanar Skeletal Mage",
     subtitle = "Skeletal mage · Scourge",
@@ -4828,7 +4736,6 @@ NS.RegisterNamedMob(25396, {
         { "Status", "Killable" },
     },
     summary = [=[Naxxanar Skeletal Mages are skeletal mages found in Naxxanar in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -4854,7 +4761,7 @@ NS.RegisterNamedMob(25396, {
 -- === END: 25396 ===
 
 -- === ENTRY: memory_of_an_attacker ===
--- generated: 6bb06b79b4c4
+-- generated: 1a5f6babcb5f
 NS.RegisterNamedMob("memory_of_an_attacker", {
     name = "Memory of an Attacker",
     subtitle = "Projection",
@@ -4869,7 +4776,6 @@ NS.RegisterNamedMob("memory_of_an_attacker", {
     summary = [=[
         Memories of an Attacker are projections located in the Veiled Ossuary in Thaldraszus and in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398978,
@@ -4917,7 +4823,7 @@ NS.RegisterNamedMob("memory_of_an_attacker", {
 -- === END: memory_of_an_attacker ===
 
 -- === ENTRY: 26076 ===
--- generated: 0c9095dc8920
+-- generated: 51cdfb6e998a
 NS.RegisterNamedMob(26076, {
     name = "High Priest Naferset",
     subtitle = "Crypt lord · Scourge",
@@ -4938,7 +4844,6 @@ NS.RegisterNamedMob(26076, {
 
         Following the war against the Jailer, the brothers Bronzebeard reported that the Scourge in the temple are leaderless, meaning that Naferset was slain by the adventurers either sent by Thassarian for the Alliance or by Chieftain Wintergale for the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15587,
@@ -4988,7 +4893,7 @@ NS.RegisterNamedMob(25295, {
 -- === END: 25295 ===
 
 -- === ENTRY: memory_of_a_torturer ===
--- generated: 66f8928898f0
+-- generated: b76858af687c
 NS.RegisterNamedMob("memory_of_a_torturer", {
     name = "Memory of a Torturer",
     subtitle = "Projection",
@@ -5004,7 +4909,6 @@ NS.RegisterNamedMob("memory_of_a_torturer", {
     summary = [=[
         Memories of a Torturer are projections of abominations located in the Veiled Ossuary in Thaldraszus and in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59395,
@@ -5066,7 +4970,7 @@ NS.RegisterNamedMob("memory_of_a_torturer", {
 -- === END: memory_of_a_torturer ===
 
 -- === ENTRY: 25445 ===
--- generated: e0b285016cd7
+-- generated: 56ad486dff65
 NS.RegisterNamedMob(25445, {
     name = "Nerub'ar Corpse Harvester",
     subtitle = "Nerubian flyer · Nerub'ar",
@@ -5083,7 +4987,6 @@ NS.RegisterNamedMob(25445, {
     summary = [=[
         Nerub'ar Corpse Harvesters are nerubian flyers located in the Borean Tundra. They are invading Warsong Hold through the quarry within the stronghold. Unwilling to let them take down Warsong Hold's defenses Overlord Razgor sends Horde forces in going on the offensive against them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6917,
@@ -5203,7 +5106,7 @@ NS.RegisterNamedMob(26658, {
 -- === END: 26658 ===
 
 -- === ENTRY: 25843 ===
--- generated: 1d97b60b5f38
+-- generated: 0adb8e0736d9
 NS.RegisterNamedMob(25843, {
     name = "Northsea Thug",
     subtitle = "Human · Northsea Freebooters",
@@ -5219,7 +5122,6 @@ NS.RegisterNamedMob(25843, {
         { "Status", "Killable" },
     },
     summary = [=[Northsea Thugs are humans located in the Abandoned Reach in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5915,
@@ -5237,7 +5139,7 @@ NS.RegisterNamedMob(25843, {
 -- === END: 25843 ===
 
 -- === ENTRY: 25748 ===
--- generated: 2712724a1da4
+-- generated: 5288485e3124
 NS.RegisterNamedMob(25748, {
     name = "Oil-covered Hawk",
     subtitle = "Hawk",
@@ -5251,7 +5153,6 @@ NS.RegisterNamedMob(25748, {
         { "Status", "Killable" },
     },
     summary = [=[Oil-Covered Hawks are hawks found in the Scalding Pools in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50280,
@@ -5267,7 +5168,7 @@ NS.RegisterNamedMob(25748, {
 -- === END: 25748 ===
 
 -- === ENTRY: 25839 ===
--- generated: ab456599429d
+-- generated: 5cd0a2a7a3b8
 NS.RegisterNamedMob(25839, {
     name = "Northsea Mercenary",
     subtitle = "Human · Northsea Freebooters",
@@ -5282,7 +5183,6 @@ NS.RegisterNamedMob(25839, {
         { "Status", "Killable" },
     },
     summary = [=[Northsea Mercenaries are humans located in the Abandoned Reach in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5915,
@@ -5330,7 +5230,7 @@ NS.RegisterNamedMob(25835, {
 -- === END: 25835 ===
 
 -- === ENTRY: 25417 ===
--- generated: 6cd40120a2d4
+-- generated: b3b4bbff7ea9
 NS.RegisterNamedMob(25417, {
     name = "Raging Boiler",
     subtitle = "Fire elemental",
@@ -5344,7 +5244,6 @@ NS.RegisterNamedMob(25417, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Boilers are fire elementals found at the Charred Rise in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50207,
@@ -5366,7 +5265,7 @@ NS.RegisterNamedMob(25417, {
 -- === END: 25417 ===
 
 -- === ENTRY: 24770 ===
--- generated: 671868e8b6a4
+-- generated: 4ce9749a156d
 NS.RegisterNamedMob(24770, {
     name = "Nexus Watcher",
     subtitle = "Blue dragon · Blue dragonflight",
@@ -5382,7 +5281,6 @@ NS.RegisterNamedMob(24770, {
     summary = [=[
         Nexus Watchers are blue dragons that patrol the skies over the Nexus on the island of Coldarra in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36513,
@@ -5401,7 +5299,7 @@ NS.RegisterNamedMob(24770, {
 -- === END: 24770 ===
 
 -- === ENTRY: 32357 ===
--- generated: 0dc6c9ab5479
+-- generated: 3eaa0136c6e5
 NS.RegisterNamedMob(32357, {
     name = "Old Crystalbark",
     subtitle = "Ancient of the Arcane",
@@ -5415,7 +5313,6 @@ NS.RegisterNamedMob(32357, {
         { "Status", "Killable" },
     },
     summary = [=[Old Crystalbark is a rare elite mob located in Coldarra in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60903,
@@ -5502,7 +5399,7 @@ NS.RegisterNamedMob("oily_slimeling", {
 -- === END: oily_slimeling ===
 
 -- === ENTRY: 25791 ===
--- generated: c193fab31fdd
+-- generated: b720404852b2
 NS.RegisterNamedMob(25791, {
     name = "Oil-stained Wolf",
     subtitle = "Saber worg",
@@ -5516,7 +5413,6 @@ NS.RegisterNamedMob(25791, {
         { "Status", "Killable" },
     },
     summary = [=[Oil-stained Wolves are saber worgs located in the Scalding Pools in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50280,
@@ -5595,7 +5491,7 @@ NS.RegisterNamedMob(26127, {
 -- === END: 26127 ===
 
 -- === ENTRY: 25294 ===
--- generated: e9fe28fe84da
+-- generated: d9eb1c001ff2
 NS.RegisterNamedMob(25294, {
     name = "Nerub'ar Web Lord",
     subtitle = "Crypt lord · Nerub'ar",
@@ -5610,7 +5506,6 @@ NS.RegisterNamedMob(25294, {
         { "Status", "Killable" },
     },
     summary = [=[Nerub'ar Web Lords are crypt lords found outside Warsong Hold in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50283,
@@ -5630,7 +5525,7 @@ NS.RegisterNamedMob(25294, {
 -- === END: 25294 ===
 
 -- === ENTRY: 25650 ===
--- generated: 427ae218575d
+-- generated: 4ea4ed4dd091
 NS.RegisterNamedMob(25650, {
     name = "Plagued Scavenger",
     subtitle = "Ghoul · Scourge",
@@ -5645,7 +5540,6 @@ NS.RegisterNamedMob(25650, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Scavengers are ghouls located at Farshire in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49861,
@@ -5734,7 +5628,7 @@ NS.RegisterNamedMob(32576, {
 -- === END: 32576 ===
 
 -- === ENTRY: 25615 ===
--- generated: bcc203ce1403
+-- generated: 711d27c449f7
 NS.RegisterNamedMob(25615, {
     name = "Plagued Magnataur",
     subtitle = "Magnataur",
@@ -5750,7 +5644,6 @@ NS.RegisterNamedMob(25615, {
     summary = [=[
         Plagued Magnataur are magnataur located in the Dens of Dying in the Borean Tundra. Some of them start out as Aged Magnataur.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50366,
@@ -5771,7 +5664,7 @@ NS.RegisterNamedMob(25615, {
 -- === END: 25615 ===
 
 -- === ENTRY: 25750 ===
--- generated: d4193af4d122
+-- generated: 210dd59bf3ef
 NS.RegisterNamedMob(25750, {
     name = "Oil-soaked Caribou",
     subtitle = "Caribou",
@@ -5785,7 +5678,6 @@ NS.RegisterNamedMob(25750, {
         { "Status", "Killable" },
     },
     summary = [=[Oil-soaked Caribou are caribou located in the Scalding Pools in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45948,
@@ -5803,7 +5695,7 @@ NS.RegisterNamedMob(25750, {
 -- === END: 25750 ===
 
 -- === ENTRY: 104496 ===
--- generated: c381f0899c7b
+-- generated: e1352d226ad8
 NS.RegisterNamedMob(104496, {
     name = "Seething Void",
     subtitle = "Voidwraith · Ethereum",
@@ -5820,7 +5712,6 @@ NS.RegisterNamedMob(104496, {
     summary = [=[
         Seething Voids are voidwraiths found in the Azure Dragonshrine in Dragonblight and on Coldarra in the Borean Tundra during the Aluneth and Light's Wrath questlines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170889,
@@ -5977,7 +5868,7 @@ NS.RegisterNamedMob(25482, {
 -- === END: 25482 ===
 
 -- === ENTRY: 25514 ===
--- generated: 38dd3e4723d7
+-- generated: bf0c71c4cbfc
 NS.RegisterNamedMob(25514, {
     name = "Rocknar",
     subtitle = "Ice elemental",
@@ -5993,7 +5884,6 @@ NS.RegisterNamedMob(25514, {
     summary = [=[
         Rocknar is an ice elemental who can be found at Frozen Reach in the Borean Tundra, between the Wailing Ziggurat and Unu'pe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22693,
@@ -6083,7 +5973,7 @@ NS.RegisterNamedMob(26250, {
 -- === END: 26250 ===
 
 -- === ENTRY: 32534 ===
--- generated: 7bc1e78eeb36
+-- generated: 78d035ba42f7
 NS.RegisterNamedMob(32534, {
     name = "Scalesworn Elite",
     subtitle = "Blue drake · Blue dragonflight",
@@ -6100,7 +5990,6 @@ NS.RegisterNamedMob(32534, {
     summary = [=[
         Scalesworn Elites are blue drakes who fly in circles around the top ring of the Nexus on the island of Coldarra in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61272,
@@ -6126,7 +6015,7 @@ NS.RegisterNamedMob(32534, {
 -- === END: 32534 ===
 
 -- === ENTRY: 25582 ===
--- generated: 1b00475c33df
+-- generated: 06e261a409c2
 NS.RegisterNamedMob(25582, {
     name = "Scourged Flamespitter",
     subtitle = "Nerubian flyer · Scourge",
@@ -6143,7 +6032,6 @@ NS.RegisterNamedMob(25582, {
     summary = [=[
         Scourged Flamespitters are nerubian flyers located outside of Valiance Keep in the Borean Tundra, flying and throwing fire towards the castle in an attempt to destroy it. Some of them are attacked during Death From Above (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32707,
@@ -6157,7 +6045,7 @@ NS.RegisterNamedMob(25582, {
 -- === END: 25582 ===
 
 -- === ENTRY: 25753 ===
--- generated: 17c853e4521d
+-- generated: 308a97753f53
 NS.RegisterNamedMob(25753, {
     name = "Sentry-bot 57-K",
     subtitle = "Alarm-o-bot",
@@ -6176,7 +6064,6 @@ NS.RegisterNamedMob(25753, {
 
         They are also present during the Heritage of Gnomeregan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6668,
@@ -6209,7 +6096,7 @@ NS.RegisterNamedMob(25753, {
 -- === END: 25753 ===
 
 -- === ENTRY: 25226 ===
--- generated: b3ca5fa94ebc
+-- generated: beebc5ef01c6
 NS.RegisterNamedMob(25226, {
     name = "Scalder",
     subtitle = "Water elemental",
@@ -6223,7 +6110,6 @@ NS.RegisterNamedMob(25226, {
         { "Status", "Killable" },
     },
     summary = [=[Scalder is a water elemental located at Winterfin Village in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50257,
@@ -6246,7 +6132,7 @@ NS.RegisterNamedMob(25226, {
 -- === END: 25226 ===
 
 -- === ENTRY: 25350 ===
--- generated: 4866cfc6a7e4
+-- generated: eb7cd170daef
 NS.RegisterNamedMob(25350, {
     name = "Risen Longrunner",
     subtitle = "Taunka",
@@ -6260,7 +6146,6 @@ NS.RegisterNamedMob(25350, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Longrunners are taunka ghosts found at Steeljaw's Caravan in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36093,
@@ -6282,7 +6167,7 @@ NS.RegisterNamedMob(25350, {
 -- === END: 25350 ===
 
 -- === ENTRY: 25774 ===
--- generated: 665229b38e3d
+-- generated: da6299fc9ae3
 NS.RegisterNamedMob(25774, {
     name = "Rockfang (worg)",
     subtitle = "Worg",
@@ -6298,7 +6183,6 @@ NS.RegisterNamedMob(25774, {
     summary = [=[
         Rockfang is a worg found in the southwestern corner of the Bloodspore Plains in the Borean Tundra. She leads the Tundra Wolves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32918,
@@ -6312,7 +6196,7 @@ NS.RegisterNamedMob(25774, {
 -- === END: 25774 ===
 
 -- === ENTRY: 25752 ===
--- generated: 44b05ed91cf5
+-- generated: bd83f43cbe2f
 NS.RegisterNamedMob(25752, {
     name = "Scavenge-bot 004-A8",
     subtitle = "Crowd pummeler · Gnomeregan",
@@ -6329,7 +6213,6 @@ NS.RegisterNamedMob(25752, {
     summary = [=[
         Scavenge-bot 004-A8 are crowd pummelers located in the Borean Tundra that seem to belong to Gearmaster Mechazod. They are made to scavenge the remains used for robots around the Geyser Fields.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49945,
@@ -6348,7 +6231,7 @@ NS.RegisterNamedMob(25752, {
 -- === END: 25752 ===
 
 -- === ENTRY: 25452 ===
--- generated: a9f67b7130b3
+-- generated: d1b578d5a6d8
 NS.RegisterNamedMob(25452, {
     name = "Scourged Mammoth",
     subtitle = "Mammoth",
@@ -6364,7 +6247,6 @@ NS.RegisterNamedMob(25452, {
     summary = [=[
         Scourged Mammoths are undead mammoths that roam the northeastern rim of the Borean Tundra, from the Dens of Dying in the north to Transborea in the south. Since they are undead, D.E.H.T.A. won't come after you for killing them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15550,
@@ -6382,7 +6264,7 @@ NS.RegisterNamedMob(25452, {
 -- === END: 25452 ===
 
 -- === ENTRY: 26232 ===
--- generated: 886dce307ee5
+-- generated: d2d6de1e30b6
 NS.RegisterNamedMob(26232, {
     name = "Saragosa",
     subtitle = "Blue dragonflight",
@@ -6400,7 +6282,6 @@ NS.RegisterNamedMob(26232, {
 
         At the time of the Nexus War, if any serious threats arose, she alerted her master of the danger. Saragosa met her death in Saragosa's End, being killed by Keristrasza. In vengeance, Malygos forced Keristrasza to be his new consort and subjected her to extensive torture.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15063,
@@ -6421,7 +6302,7 @@ NS.RegisterNamedMob(26232, {
 -- === END: 26232 ===
 
 -- === ENTRY: 25792 ===
--- generated: ce2027a2626c
+-- generated: c72e7a393fc1
 NS.RegisterNamedMob(25792, {
     name = "Scavenge-bot 005-B6",
     subtitle = "Crowd pummeler",
@@ -6437,7 +6318,6 @@ NS.RegisterNamedMob(25792, {
     summary = [=[
         Scavenge-bots 005-B6 are crowd pummelers that can be found at the Scalding Pools in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49945,
@@ -6464,7 +6344,7 @@ NS.RegisterNamedMob(25792, {
 -- === END: 25792 ===
 
 -- === ENTRY: 24601 ===
--- generated: 260bf157eca9
+-- generated: ad1ae334e344
 NS.RegisterNamedMob(24601, {
     name = "Steam Rager",
     subtitle = "Steam elemental",
@@ -6478,7 +6358,6 @@ NS.RegisterNamedMob(24601, {
         { "Status", "Killable" },
     },
     summary = [=[Steam Ragers are steam elementals found in the Steam Springs area of the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50375,
@@ -6530,7 +6409,7 @@ NS.RegisterNamedMob(25679, {
 -- === END: 25679 ===
 
 -- === ENTRY: 25675 ===
--- generated: 5e59ba9b2e3e
+-- generated: 6cefb7dc38c1
 NS.RegisterNamedMob(25675, {
     name = "Tundra Wolf",
     subtitle = "Worg",
@@ -6546,7 +6425,6 @@ NS.RegisterNamedMob(25675, {
     summary = [=[
         Tundra Wolves are worgs located in the Borean Tundra. Their main hunting grounds are at the southwestern corner of the Bloodspore Plains where they are led by Rockfang. Some can also be found northeast of Warsong Hold. They hunt Wooly Rhino Matriarchs and Wooly Rhino Calves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7367,
@@ -6562,7 +6440,7 @@ NS.RegisterNamedMob(25675, {
 -- === END: 25675 ===
 
 -- === ENTRY: 25684 ===
--- generated: 421a34c09329
+-- generated: 4dec4e4425e8
 NS.RegisterNamedMob(25684, {
     name = "Talramas Abomination",
     subtitle = "Abomination · Scourge",
@@ -6577,7 +6455,6 @@ NS.RegisterNamedMob(25684, {
         { "Status", "Killable" },
     },
     summary = [=[Talramas Abominations are abominations located in Talramas in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50366,
@@ -6598,7 +6475,7 @@ NS.RegisterNamedMob(25684, {
 -- === END: 25684 ===
 
 -- === ENTRY: 25523 ===
--- generated: 805115aef89b
+-- generated: a324ae24755e
 NS.RegisterNamedMob(25523, {
     name = "Skadir Mariner",
     subtitle = "Kvaldir · Skadir",
@@ -6613,7 +6490,6 @@ NS.RegisterNamedMob(25523, {
         { "Status", "Killable" },
     },
     summary = [=[Skadir Mariners are kvaldir located in the Riplash Ruins in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -6657,7 +6533,7 @@ NS.RegisterNamedMob(25523, {
 -- === END: 25523 ===
 
 -- === ENTRY: 26073 ===
--- generated: 37fb74e3c71e
+-- generated: 943249fe3235
 NS.RegisterNamedMob(26073, {
     name = "High Priest Talet-Kha",
     subtitle = "Crypt fiend · Scourge",
@@ -6678,7 +6554,6 @@ NS.RegisterNamedMob(26073, {
 
         Following the war against the Jailer, the brothers Bronzebeard reported that the Scourge in the temple are leaderless, meaning that Talet-Kha was slain by the adventurers either sent by Thassarian for the Alliance or by Chieftain Wintergale for the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15587,
@@ -6736,7 +6611,7 @@ NS.RegisterNamedMob(25850, {
 -- === END: 25850 ===
 
 -- === ENTRY: 25522 ===
--- generated: 686bc5766ba1
+-- generated: 30657a56a389
 NS.RegisterNamedMob(25522, {
     name = "Skadir Raider",
     subtitle = "Kvaldir · Skadir",
@@ -6751,7 +6626,6 @@ NS.RegisterNamedMob(25522, {
         { "Status", "Killable" },
     },
     summary = [=[Skadir Raiders are kvaldir located at Riplash Strand in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43414,
@@ -6811,7 +6685,7 @@ NS.RegisterNamedMob("unborn_valkyr", {
 -- === END: unborn_valkyr ===
 
 -- === ENTRY: 25613 ===
--- generated: 47b5d335b2aa
+-- generated: 906f54ab0223
 NS.RegisterNamedMob(25613, {
     name = "Skadir Mistweaver",
     subtitle = "Kvaldir · Skadir",
@@ -6826,7 +6700,6 @@ NS.RegisterNamedMob(25613, {
         { "Status", "Killable" },
     },
     summary = [=[Skadir Mistweavers are kvaldir found in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45658,
@@ -6861,7 +6734,7 @@ NS.RegisterNamedMob(25613, {
 -- === END: 25613 ===
 
 -- === ENTRY: 25520 ===
--- generated: eafbe64c6720
+-- generated: 4cf37f0ec987
 NS.RegisterNamedMob(25520, {
     name = "Skadir Runecaster",
     subtitle = "Kvaldir · Skadir",
@@ -6876,7 +6749,6 @@ NS.RegisterNamedMob(25520, {
         { "Status", "Killable" },
     },
     summary = [=[Skadir Runecasters are kvaldir found in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -6980,7 +6852,7 @@ NS.RegisterNamedMob(25332, {
 -- === END: 25332 ===
 
 -- === ENTRY: 26045 ===
--- generated: 018881990cfb
+-- generated: 98aeb6dcf7dd
 NS.RegisterNamedMob(26045, {
     name = "Storm Tempest",
     subtitle = "Air elemental",
@@ -6995,7 +6867,6 @@ NS.RegisterNamedMob(26045, {
     summary = [=[
         The Storm Tempest is an air elemental summoned through the use of the Storm Totem in Taunka'le Village in the Borean Tundra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15659,
@@ -7055,7 +6926,7 @@ NS.RegisterNamedMob(25830, {
 -- === END: 25830 ===
 
 -- === ENTRY: 25454 ===
--- generated: bf2f8fe68c9a
+-- generated: d01a6aed3096
 NS.RegisterNamedMob(25454, {
     name = "Tundra Crawler",
     subtitle = "Jormungar",
@@ -7069,7 +6940,6 @@ NS.RegisterNamedMob(25454, {
         { "Status", "Killable" },
     },
     summary = [=[Tundra Crawlers are jormungar found in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50293,
@@ -7083,7 +6953,7 @@ NS.RegisterNamedMob(25454, {
 -- === END: 25454 ===
 
 -- === ENTRY: 25359 ===
--- generated: 27bd2204171c
+-- generated: d918cc52ca7a
 NS.RegisterNamedMob(25359, {
     name = "Force-Commander Steeljaw",
     subtitle = "Orc",
@@ -7099,7 +6969,6 @@ NS.RegisterNamedMob(25359, {
     summary = [=[
         Force-Commander Steeljaw is an orc ghost located at the Steeljaw's Caravan in the Borean Tundra. He appears when you take the Warsong Banner which is found next to his body.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -7168,7 +7037,7 @@ NS.RegisterNamedMob(25521, {
 -- === END: 25521 ===
 
 -- === ENTRY: 25489 ===
--- generated: dec499ea62cf
+-- generated: 29c5f27389c3
 NS.RegisterNamedMob(25489, {
     name = "Wooly Rhino Bull",
     subtitle = "Rhino",
@@ -7182,7 +7051,6 @@ NS.RegisterNamedMob(25489, {
         { "Status", "Killable" },
     },
     summary = [=[Wooly Rhino Bulls are rhinos in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50500,
@@ -7201,7 +7069,7 @@ NS.RegisterNamedMob(25489, {
 -- === END: 25489 ===
 
 -- === ENTRY: 25217 ===
--- generated: f2cffa107763
+-- generated: 94fb5215ef81
 NS.RegisterNamedMob(25217, {
     name = "Winterfin Warrior",
     subtitle = "Murloc · Winterfin tribe",
@@ -7218,7 +7086,6 @@ NS.RegisterNamedMob(25217, {
     summary = [=[
         Winterfin Warriors are murlocs located at Winterfin Village in the Borean Tundra. They are aggressive due to being controlled by Claximus by using the seeping magic from Coldarra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50267,
@@ -7263,7 +7130,7 @@ NS.RegisterNamedMob(27859, {
 -- === END: 27859 ===
 
 -- === ENTRY: 25600 ===
--- generated: 124267aab58b
+-- generated: ece14b872365
 NS.RegisterNamedMob(25600, {
     name = "Unliving Swine",
     subtitle = "Boar",
@@ -7277,7 +7144,6 @@ NS.RegisterNamedMob(25600, {
         { "Status", "Killable" },
     },
     summary = [=[Unliving Swine are undead boars that wander outside Warsong Hold in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50303,
@@ -7302,7 +7168,7 @@ NS.RegisterNamedMob(25600, {
 -- === END: 25600 ===
 
 -- === ENTRY: 24614 ===
--- generated: 89e5f1130f9b
+-- generated: 8deb35a22819
 NS.RegisterNamedMob(24614, {
     name = "Wooly Mammoth",
     subtitle = "Mammoth",
@@ -7316,7 +7182,6 @@ NS.RegisterNamedMob(24614, {
         { "Status", "Killable" },
     },
     summary = [=[Wooly Mammoths are mammoths located south of Scalding Pools in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15550,
@@ -7334,7 +7199,7 @@ NS.RegisterNamedMob(24614, {
 -- === END: 24614 ===
 
 -- === ENTRY: 104403 ===
--- generated: 929b06b2f4c1
+-- generated: 9a13eafe7dbb
 NS.RegisterNamedMob(104403, {
     name = "Voidtouched Nexus-Stalker",
     subtitle = "Ethereal · Ethereum",
@@ -7352,7 +7217,6 @@ NS.RegisterNamedMob(104403, {
     summary = [=[
         Voidtouched Nexus-Stalkers are ethereal nexus-stalkers of the Ethereum found in Coldarra in the Borean Tundra and the Beyond during the Aluneth and Light's Wrath questlines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209308,
@@ -7371,7 +7235,7 @@ NS.RegisterNamedMob(104403, {
 -- === END: 104403 ===
 
 -- === ENTRY: 25618 ===
--- generated: ee1b5b634f60
+-- generated: 72c6b25717ad
 NS.RegisterNamedMob(25618, {
     name = "Varidus the Flenser",
     subtitle = "Human",
@@ -7387,7 +7251,6 @@ NS.RegisterNamedMob(25618, {
     summary = [=[
         Varidus the Flenser is a necromancer of the Scourge and the master of Bane. He can be found west of the Warsong Slaughterhouse in the Borean Tundra. Bane will occasionally bring Scourge Prisoners to Varidus, who raises them as Warsong Aberrations. After the player and Shadowstalker Getry confront him, he captured them. However before Varidus can reanimate them as agents of the Scourge, High Overlord Saurfang appears on the scene and kills Varidus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50329,
@@ -7429,7 +7292,7 @@ NS.RegisterNamedMob(25618, {
 -- === END: 25618 ===
 
 -- === ENTRY: 25487 ===
--- generated: 98df853592b4
+-- generated: f9fc0ccbc675
 NS.RegisterNamedMob(25487, {
     name = "Wooly Rhino Matriarch",
     subtitle = "Rhino",
@@ -7443,7 +7306,6 @@ NS.RegisterNamedMob(25487, {
         { "Status", "Killable" },
     },
     summary = [=[Wooly Rhino Matriarchs are rhinos found in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50502,
@@ -7457,7 +7319,7 @@ NS.RegisterNamedMob(25487, {
 -- === END: 25487 ===
 
 -- === ENTRY: voidtouched_channeler ===
--- generated: 6549ee91e66c
+-- generated: 96932167ced6
 NS.RegisterNamedMob("voidtouched_channeler", {
     name = "Voidtouched Channeler",
     subtitle = "Ethereal · Ethereum",
@@ -7474,7 +7336,6 @@ NS.RegisterNamedMob("voidtouched_channeler", {
     summary = [=[
         Voidtouched Channelers are ethereals of the Ethereum found in Coldarra in the Borean Tundra and the Beyond during the Aluneth and Light's Wrath questlines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209329,
@@ -7541,7 +7402,7 @@ NS.RegisterNamedMob(25743, {
 -- === END: 25743 ===
 
 -- === ENTRY: 25215 ===
--- generated: 6d029b389159
+-- generated: 8fd624d0b192
 NS.RegisterNamedMob(25215, {
     name = "Winterfin Shorestriker",
     subtitle = "Murloc · Winterfin tribe",
@@ -7556,7 +7417,6 @@ NS.RegisterNamedMob(25215, {
         { "Status", "Killable" },
     },
     summary = [=[Winterfin Shorestrikers are murlocs located in the Westrift in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50262,
@@ -7576,7 +7436,7 @@ NS.RegisterNamedMob(25215, {
 -- === END: 25215 ===
 
 -- === ENTRY: 25611 ===
--- generated: 82d7e08c3e09
+-- generated: 96fd9daf4c96
 NS.RegisterNamedMob(25611, {
     name = "Warsong Aberration",
     subtitle = "Plague eruptor · Scourge",
@@ -7594,7 +7454,6 @@ NS.RegisterNamedMob(25611, {
     summary = [=[
         Warsong Aberrations are plague eruptors located in Torp's Farm and Warsong Slaughterhouse in the Borean Tundra. Some of them are raised by Varidus the Flenser from Scourge Prisoners brought by Bane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50306,
@@ -7655,7 +7514,7 @@ NS.RegisterNamedMob(25488, {
 -- === END: 25488 ===
 
 -- === ENTRY: wrath_ember ===
--- generated: c4d358148fd2
+-- generated: 7326dc15dbff
 NS.RegisterNamedMob("wrath_ember", {
     name = "Wrath Ember",
     subtitle = "Lightspawn",
@@ -7671,7 +7530,6 @@ NS.RegisterNamedMob("wrath_ember", {
     summary = [=[
         Wrath Embers are physical embodiments of the chaotic holy energies unleashed by Light's Wrath, found in Coldarra in the Borean Tundra and the Beyond during the Light's Wrath questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209293,
@@ -7694,7 +7552,7 @@ NS.RegisterNamedMob("wrath_ember", {
 -- === END: wrath_ember ===
 
 -- === ENTRY: 25216 ===
--- generated: 0504963e8610
+-- generated: 14c2b86f83cd
 NS.RegisterNamedMob(25216, {
     name = "Winterfin Oracle",
     subtitle = "Murloc · Winterfin tribe",
@@ -7709,7 +7567,6 @@ NS.RegisterNamedMob(25216, {
         { "Status", "Killable" },
     },
     summary = [=[Winterfin Oracles are murlocs located in Winterfin Village in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -7793,7 +7650,7 @@ NS.RegisterNamedMob(25333, {
 -- === END: 25333 ===
 
 -- === ENTRY: 26202 ===
--- generated: f2bead4148ae
+-- generated: 6d298534c60a
 NS.RegisterNamedMob(26202, {
     name = "Ziggurat Defender",
     subtitle = "Plague eruptor · Scourge",
@@ -7808,7 +7665,6 @@ NS.RegisterNamedMob(26202, {
         { "Status", "Killable" },
     },
     summary = [=[Ziggurat Defenders are plague eruptors located at the Wailing Ziggurat in the Borean Tundra.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50306,

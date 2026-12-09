@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 120235 ===
--- generated: bce08d96c51b
+-- generated: f24bcb20a03b
 NS.RegisterNamedMob(120235, {
     name = "Vyrastrasza",
     subtitle = "Red dragon · Red dragonflight",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(120235, {
     summary = [=[
         Vyrastrasza is a red dragon resting inside the Ruby Sanctum. She can be encountered by the Deathlord and can also be killed, but it is not the objective.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241180,
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(120235, {
 -- === END: 120235 ===
 
 -- === ENTRY: 40421 ===
--- generated: d6ce5d2cb53a
+-- generated: 35641a5ecfdd
 NS.RegisterNamedMob(40421, {
     name = "Charscale Elite",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -50,7 +49,6 @@ NS.RegisterNamedMob(40421, {
         { "Status", "Killable" },
     },
     summary = [=[Charscale Elites are dragonspawn mobs part of the invading war party assaulting the Ruby Sanctum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Skull Crack",
@@ -88,7 +86,7 @@ NS.RegisterNamedMob(120231, {
 -- === END: 120231 ===
 
 -- === ENTRY: 120233 ===
--- generated: acafa6036af5
+-- generated: 4ffaa1e72ac1
 NS.RegisterNamedMob(120233, {
     name = "Ruby Flamescale",
     subtitle = "Red dragonspawn · Red dragonflight",
@@ -103,7 +101,6 @@ NS.RegisterNamedMob(120233, {
         { "Status", "Killable" },
     },
     summary = [=[Ruby Flamescales are red dragonspawn located in the Ruby Sanctum during Draconic Secrets.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183109,
@@ -146,7 +143,7 @@ NS.RegisterNamedMob(120227, {
 -- === END: 120227 ===
 
 -- === ENTRY: 40419 ===
--- generated: 678255a836e6
+-- generated: b230ffc177aa
 NS.RegisterNamedMob(40419, {
     name = "Charscale Assaulter",
     subtitle = "Black drakonid · Black dragonflight",
@@ -163,7 +160,6 @@ NS.RegisterNamedMob(40419, {
     summary = [=[
         Charscale Assaulters are black drakonid mobs part of the invading war party assaulting the Ruby Sanctum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -398,7 +394,7 @@ NS.RegisterNamedMob(39863, {
 -- === END: 39863 ===
 
 -- === ENTRY: 39751 ===
--- generated: 5aefddf7a5ff
+-- generated: bc185acaa646
 NS.RegisterNamedMob(39751, {
     name = "Baltharus the Warborn",
     subtitle = "Drakonid · Black dragonflight",
@@ -417,7 +413,6 @@ NS.RegisterNamedMob(39751, {
 
         In order to shatter the Wyrmrest Accord and to crush those that would stand in the way of their master's reemergence into Azeroth, a powerful war party of the Black dragonflight, led by the fearsome twilight dragon Halion and his lieutenants Saviana Ragefire, Baltharus the Warborn and General Zarithrian, has launched an assault upon the Ruby Sanctum beneath Wyrmrest Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75125,
@@ -489,7 +484,7 @@ NS.RegisterNamedMob(39751, {
 -- === END: 39751 ===
 
 -- === ENTRY: 39746 ===
--- generated: 5d41e427b9f5
+-- generated: 07737a51bb90
 NS.RegisterNamedMob(39746, {
     name = "General Zarithrian",
     subtitle = "Black dragonspawn",
@@ -505,7 +500,6 @@ NS.RegisterNamedMob(39746, {
     summary = [=[
         General Zarithrian is a member of the Black dragonflight. He has lead an assault on the Ruby Sanctum in order to weaken the Red dragonflight in preparation for his master's return. He is surrounded by a wall of fire and cannot be reached until Saviana Ragefire and Baltharus the Warborn are dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74367,
@@ -589,7 +583,7 @@ NS.RegisterNamedMob(120234, {
 -- === END: 120234 ===
 
 -- === ENTRY: 39814 ===
--- generated: 416bb91dfac6
+-- generated: cd0480427e6d
 NS.RegisterNamedMob(39814, {
     name = "Onyx Flamecaller",
     subtitle = "Black dragonspawn",
@@ -605,7 +599,6 @@ NS.RegisterNamedMob(39814, {
     summary = [=[
         Onyx Flamecallers are black dragonspawn located in the Ruby Sanctum. They are summoned by General Zarithrian.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74392,
@@ -624,7 +617,7 @@ NS.RegisterNamedMob(39814, {
 -- === END: 39814 ===
 
 -- === ENTRY: 40423 ===
--- generated: 6a4090046b11
+-- generated: 5f891d3aaa15
 NS.RegisterNamedMob(40423, {
     name = "Charscale Commander",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -641,7 +634,6 @@ NS.RegisterNamedMob(40423, {
     summary = [=[
         Charscale Commanders are dragonspawn mobs part of the invading war party assaulting the Ruby Sanctum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13737,
@@ -749,7 +741,7 @@ NS.RegisterNamedMob(120229, {
 -- === END: 120229 ===
 
 -- === ENTRY: 120220 ===
--- generated: 5e770b51137a
+-- generated: 7a2b7a9d5e41
 NS.RegisterNamedMob(120220, {
     name = "Ruby Keeper (Ruby Sanctum)",
     subtitle = "Red dragon · Red dragonflight",
@@ -764,7 +756,6 @@ NS.RegisterNamedMob(120220, {
         { "Status", "Killable" },
     },
     summary = [=[Ruby Keepers are red dragons located in the Ruby Sanctum during Draconic Secrets.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241180,
@@ -782,7 +773,7 @@ NS.RegisterNamedMob(120220, {
 -- === END: 120220 ===
 
 -- === ENTRY: 120522 ===
--- generated: c84f0a3bff13
+-- generated: 98e027bfde72
 NS.RegisterNamedMob(120522, {
     name = "Ruby Lorekeeper",
     subtitle = "Red dragonspawn · Red dragonflight",
@@ -797,7 +788,6 @@ NS.RegisterNamedMob(120522, {
         { "Status", "Killable" },
     },
     summary = [=[Ruby Lorekeeper is a red dragonspawn located in the Ruby Sanctum during Draconic Secrets.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183109,
@@ -815,7 +805,7 @@ NS.RegisterNamedMob(120522, {
 -- === END: 120522 ===
 
 -- === ENTRY: 39747 ===
--- generated: ec4f7628a8a6
+-- generated: bcbc56c4b7b3
 NS.RegisterNamedMob(39747, {
     name = "Saviana Ragefire",
     subtitle = "Black drake",
@@ -833,7 +823,6 @@ NS.RegisterNamedMob(39747, {
 
         In order to shatter the Wyrmrest Accord and to crush those that would stand in the way of their master's reemergence into Azeroth, a powerful war party of the Black dragonflight; led by the fearsome twilight dragon Halion and his lieutenants Saviana Ragefire, Baltharus the Warborn and General Zarithrian; has launched an assault upon the Ruby Sanctum beneath Wyrmrest Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74403,
@@ -890,7 +879,7 @@ NS.RegisterNamedMob(39747, {
 -- === END: 39747 ===
 
 -- === ENTRY: 40417 ===
--- generated: 98b78c0dd80e
+-- generated: 0e3dde6a6ee1
 NS.RegisterNamedMob(40417, {
     name = "Charscale Invoker",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -905,7 +894,6 @@ NS.RegisterNamedMob(40417, {
         { "Status", "Killable" },
     },
     summary = [=[Charscale Invokers are dragonspawn mobs part of the invading war party assaulting the Ruby Sanctum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Wave",
@@ -924,7 +912,7 @@ NS.RegisterNamedMob(40417, {
 -- === END: 40417 ===
 
 -- === ENTRY: 40683 ===
--- generated: e1c4b52916e5
+-- generated: 9bc07c1a74a5
 NS.RegisterNamedMob(40683, {
     name = "Living Ember (Ruby Sanctum)",
     subtitle = "Fire elemental",
@@ -940,7 +928,6 @@ NS.RegisterNamedMob(40683, {
     summary = [=[
         Living Embers are fire elementals summoned during the Halion encounter in the Ruby Sanctum on 25-player heroic mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75888,
@@ -956,7 +943,7 @@ NS.RegisterNamedMob(40683, {
 -- === END: 40683 ===
 
 -- === ENTRY: 40681 ===
--- generated: dd3921fdd258
+-- generated: c0ad2c34ce71
 NS.RegisterNamedMob(40681, {
     name = "Living Inferno",
     subtitle = "Fire elemental",
@@ -972,7 +959,6 @@ NS.RegisterNamedMob(40681, {
     summary = [=[
         Living Infernos are fire elementals summoned during the Halion encounter in the Ruby Sanctum on 25-player heroic mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26662,

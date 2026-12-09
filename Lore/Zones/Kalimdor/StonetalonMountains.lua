@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 4008 ===
--- generated: ded861c0dbf7
+-- generated: 8b42ea6e93a1
 NS.RegisterNamedMob(4008, {
     name = "Cliff Stormer",
     subtitle = "Thunder lizard",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(4008, {
         { "Status", "Killable" },
     },
     summary = [=[Cliff Stormers are thunder lizards found throughout the southeastern Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5401,
@@ -36,7 +35,7 @@ NS.RegisterNamedMob(4008, {
 -- === END: 4008 ===
 
 -- === ENTRY: 34898 ===
--- generated: 5109a2e80279
+-- generated: 7b5729f1f551
 NS.RegisterNamedMob(34898, {
     name = "Black Dragon Whelp",
     subtitle = "Black whelp · Black dragonflight",
@@ -51,7 +50,6 @@ NS.RegisterNamedMob(34898, {
         { "Status", "Killable" },
     },
     summary = [=[Black Dragon Whelps are black whelps found in western Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81521,
@@ -69,7 +67,7 @@ NS.RegisterNamedMob(34898, {
 -- === END: 34898 ===
 
 -- === ENTRY: 4018 ===
--- generated: f9cc15edb7e0
+-- generated: d4996235e17d
 NS.RegisterNamedMob(4018, {
     name = "Antlered Courser",
     subtitle = "Deer",
@@ -87,7 +85,6 @@ NS.RegisterNamedMob(4018, {
 
         Witch Doctor Jin'Zil wants their Courser Eyes to use in his "forest magic".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -105,7 +102,7 @@ NS.RegisterNamedMob(4018, {
 -- === END: 4018 ===
 
 -- === ENTRY: 11915 ===
--- generated: 67d2477db0cf
+-- generated: 42d59d6fabd9
 NS.RegisterNamedMob(11915, {
     name = "Boulderslide Rock Keeper",
     subtitle = "Kobold · Boulderslide",
@@ -122,7 +119,6 @@ NS.RegisterNamedMob(11915, {
     summary = [=[
         Boulderslide Rock Keepers are kobolds found at Boulderslide Ravine and Boulderslide Cavern in the Stonetalon Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13281,
@@ -218,7 +214,7 @@ NS.RegisterNamedMob(2676, {
 -- === END: 2676 ===
 
 -- === ENTRY: 4021 ===
--- generated: 87dfb811086d
+-- generated: a7f854c00310
 NS.RegisterNamedMob(4021, {
     name = "Corrosive Sap Beast",
     subtitle = "Ooze",
@@ -232,7 +228,6 @@ NS.RegisterNamedMob(4021, {
         { "Status", "Killable" },
     },
     summary = [=[Corrosive Sap Beast are oozes found in Stonetalon Peak in Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3396,
@@ -246,7 +241,7 @@ NS.RegisterNamedMob(4021, {
 -- === END: 4021 ===
 
 -- === ENTRY: 34933 ===
--- generated: 5d79ec29cb50
+-- generated: 7a04f00e7371
 NS.RegisterNamedMob(34933, {
     name = "Lady Benel'derath",
     subtitle = "Night elf · Highborne",
@@ -263,7 +258,6 @@ NS.RegisterNamedMob(34933, {
     summary = [=[
         The ghost of Lady Benel'derath stands in the Ruins of Eldre'thar in the Stonetalon Mountains. She and the other ghosts in the ruins seem to relive moments in their lives. Benel'derath is seen talking to Lord Ro'minate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -318,7 +312,7 @@ NS.RegisterNamedMob(50812, {
 -- === END: 50812 ===
 
 -- === ENTRY: 4007 ===
--- generated: 3718021a17ed
+-- generated: 5eaee371052a
 NS.RegisterNamedMob(4007, {
     name = "Deepmoss Venomspitter",
     subtitle = "Tarantula",
@@ -332,7 +326,6 @@ NS.RegisterNamedMob(4007, {
         { "Status", "Killable" },
     },
     summary = [=[Deepmoss Venomspitters are tarantulas found in Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7951,
@@ -353,7 +346,7 @@ NS.RegisterNamedMob(4007, {
 -- === END: 4007 ===
 
 -- === ENTRY: 34939 ===
--- generated: 55995a8a9b0e
+-- generated: c51ea8d907ea
 NS.RegisterNamedMob(34939, {
     name = "Guardsman Belothiel",
     subtitle = "Night elf · Highborne",
@@ -370,7 +363,6 @@ NS.RegisterNamedMob(34939, {
     summary = [=[
         The ghost of Guardsman Belothiel stands in the Ruins of Eldre'thar in Stonetalon Mountains. He and the other ghosts in the ruins seem to relive moments in their lives. Belothiel are seen inspecting a line of Highborne Citizens before they are permitted entry into Eldre'thar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -402,7 +394,7 @@ NS.RegisterNamedMob(34939, {
 -- === END: 34939 ===
 
 -- === ENTRY: 4006 ===
--- generated: 85d26ea5af56
+-- generated: c9a3df89f354
 NS.RegisterNamedMob(4006, {
     name = "Deepmoss Webspinner",
     subtitle = "Tarantula",
@@ -416,7 +408,6 @@ NS.RegisterNamedMob(4006, {
         { "Status", "Killable" },
     },
     summary = [=[Deepmoss Webspinners are tarantulas found in Webwinder Hollow in the Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 745,
@@ -437,7 +428,7 @@ NS.RegisterNamedMob(4006, {
 -- === END: 4006 ===
 
 -- === ENTRY: 4005 ===
--- generated: 7dfa629bae99
+-- generated: 9bd812cc1c65
 NS.RegisterNamedMob(4005, {
     name = "Deepmoss Creeper",
     subtitle = "Tarantula",
@@ -453,7 +444,6 @@ NS.RegisterNamedMob(4005, {
     summary = [=[
         Deepmoss Creepers are tarantulas found in Webwinder Hollow and Webwinder Path in the Stonetalon Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -474,7 +464,7 @@ NS.RegisterNamedMob(4005, {
 -- === END: 4005 ===
 
 -- === ENTRY: 11917 ===
--- generated: ee8015a7b3c7
+-- generated: 77c4e4b5bbeb
 NS.RegisterNamedMob(11917, {
     name = "Boulderslide Geomancer",
     subtitle = "Kobold · Boulderslide",
@@ -488,7 +478,6 @@ NS.RegisterNamedMob(11917, {
         { "Location", "Boulderslide Cavern Stonetalon Mountains" },
     },
     summary = [=[Boulderslide Geomancers are kobolds found at Boulderslide Cavern in Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81309,
@@ -544,7 +533,7 @@ NS.RegisterNamedMob(41064, {
 -- === END: 41064 ===
 
 -- === ENTRY: 34923 ===
--- generated: 85400220234a
+-- generated: 8ed260258295
 NS.RegisterNamedMob(34923, {
     name = "Harbinger Aph'lass",
     subtitle = "N'raqi",
@@ -557,7 +546,6 @@ NS.RegisterNamedMob(34923, {
         { "Location", "Stonetalon Peak, Stonetalon Mountains" },
     },
     summary = [=[Harbinger Aph'lass is a n'raqi that resides inside the Stonetalon Peak in Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75903,
@@ -585,7 +573,7 @@ NS.RegisterNamedMob(34923, {
 -- === END: 34923 ===
 
 -- === ENTRY: 34969 ===
--- generated: 1003468b04b2
+-- generated: 2ec0bc30dfb3
 NS.RegisterNamedMob(34969, {
     name = "Corrupted Sentinel",
     subtitle = "Night elf",
@@ -599,7 +587,6 @@ NS.RegisterNamedMob(34969, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Sentinels are night elves located in Stonetalon Peak in Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36500,
@@ -617,7 +604,7 @@ NS.RegisterNamedMob(34969, {
 -- === END: 34969 ===
 
 -- === ENTRY: 34897 ===
--- generated: 950efb4597c3
+-- generated: dd89c1e93fbf
 NS.RegisterNamedMob(34897, {
     name = "Black Drake",
     subtitle = "Black drake · Black dragonflight",
@@ -636,7 +623,6 @@ NS.RegisterNamedMob(34897, {
 
         At some point, they surrounded Aramar Thorne and his friends passing through the vale. One of them took hold of Makasa Flintwill, however, it was defeated by Sentinels from Thal'darah Overlook while other drakes escaped.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8873,
@@ -711,7 +697,7 @@ NS.RegisterNamedMob(50986, {
 -- === END: 50986 ===
 
 -- === ENTRY: 34946 ===
--- generated: 0c93f66c195b
+-- generated: c5d290d1417a
 NS.RegisterNamedMob(34946, {
     name = "Merchant Kendra",
     subtitle = "Night elf · Highborne",
@@ -727,7 +713,6 @@ NS.RegisterNamedMob(34946, {
     summary = [=[
         The ghost of Merchant Kendra stands in the Ruins of Eldre'thar in Stonetalon Mountains. She and the other Highborne ghosts in the ruins appear to be constantly reliving certain moments from their lives. Kendra was a merchant seen trying to sell her wares to a couple of Highborne Citizens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74613,
@@ -752,7 +737,7 @@ NS.RegisterNamedMob(34946, {
 -- === END: 34946 ===
 
 -- === ENTRY: 50825 ===
--- generated: 88e07f9ec7bc
+-- generated: ae48716eaaac
 NS.RegisterNamedMob(50825, {
     name = "Feras",
     subtitle = "Cheetah",
@@ -766,7 +751,6 @@ NS.RegisterNamedMob(50825, {
         { "Status", "Killable" },
     },
     summary = [=[Feras is a rare cheetah located just to the east of Malaka'Jin in Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -780,7 +764,7 @@ NS.RegisterNamedMob(50825, {
 -- === END: 50825 ===
 
 -- === ENTRY: 50759 ===
--- generated: bc4611004bfd
+-- generated: fe9954f708b0
 NS.RegisterNamedMob(50759, {
     name = "Iriss the Widow",
     subtitle = "Bone spider",
@@ -794,7 +778,6 @@ NS.RegisterNamedMob(50759, {
         { "Status", "Killable" },
     },
     summary = [=[Iriss the Widow is a rare bone spider located at Webwinder Hollow in the Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -840,7 +823,7 @@ NS.RegisterNamedMob(34932, {
 -- === END: 34932 ===
 
 -- === ENTRY: 34961 ===
--- generated: 9ea7ff5383b1
+-- generated: 9a572eadc19e
 NS.RegisterNamedMob(34961, {
     name = "Invading Crusher",
     subtitle = "Tentacle",
@@ -854,7 +837,6 @@ NS.RegisterNamedMob(34961, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Crushers are tentacles located in the Stonetalon Peak in the Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62975,
@@ -872,7 +854,7 @@ NS.RegisterNamedMob(34961, {
 -- === END: 34961 ===
 
 -- === ENTRY: 34917 ===
--- generated: 57852c03bc30
+-- generated: 183a1bbd701b
 NS.RegisterNamedMob(34917, {
     name = "Invading Tendril",
     subtitle = "Tentacle",
@@ -886,7 +868,6 @@ NS.RegisterNamedMob(34917, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Tendrils are tentacles located in Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62975,
@@ -904,7 +885,7 @@ NS.RegisterNamedMob(34917, {
 -- === END: 34917 ===
 
 -- === ENTRY: 11914 ===
--- generated: 97fa9f6177ca
+-- generated: 6c71e53adfe2
 NS.RegisterNamedMob(11914, {
     name = "Gorehoof the Black",
     subtitle = "Tauren · Grimtotem tribe",
@@ -918,7 +899,6 @@ NS.RegisterNamedMob(11914, {
         { "Location", "Stonetalon Mountains" },
     },
     summary = [=[Gorehoof the Black is a Grimtotem tauren found in Grimtotem Village in the Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45,
@@ -1055,7 +1035,7 @@ NS.RegisterNamedMob(50884, {
 -- === END: 50884 ===
 
 -- === ENTRY: 34941 ===
--- generated: af29c913be41
+-- generated: 8fe00d9eced4
 NS.RegisterNamedMob(34941, {
     name = "Allendril Fallcreek",
     subtitle = "Night elf · Highborne",
@@ -1072,7 +1052,6 @@ NS.RegisterNamedMob(34941, {
     summary = [=[
         The ghost of Allendril Fallcreek wanders the Ruins of Eldre'thar in Stonetalon Mountains. He and the other ghosts are reliving their past lives. He seems to relive Illyanna Stonewood's rejection of his proposals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -1110,7 +1089,7 @@ NS.RegisterNamedMob(34941, {
 -- === END: 34941 ===
 
 -- === ENTRY: 34937 ===
--- generated: 69fc364151c4
+-- generated: f8dd158ec680
 NS.RegisterNamedMob(34937, {
     name = "Councilman Stark I'ylar",
     subtitle = "Night elf · Highborne",
@@ -1127,7 +1106,6 @@ NS.RegisterNamedMob(34937, {
     summary = [=[
         The ghost of Councilman Stark I'ylar stands in the Ruins of Eldre'thar in Stonetalon Mountains. He and the other ghosts in the ruins seem to relive moments in their lives. I'ylar are seen talking to a crowd of Highborne Citizens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -1164,7 +1142,7 @@ NS.RegisterNamedMob(34937, {
 -- === END: 34937 ===
 
 -- === ENTRY: 34886 ===
--- generated: 114bd0b199d7
+-- generated: f44fa06a0545
 NS.RegisterNamedMob(34886, {
     name = "Kalimdor Eagle",
     subtitle = "Eagle",
@@ -1177,7 +1155,6 @@ NS.RegisterNamedMob(34886, {
         { "Location", "Stonetalon Mountains" },
     },
     summary = [=[Kalimdor Eagles are eagles found in Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55079,
@@ -1191,7 +1168,7 @@ NS.RegisterNamedMob(34886, {
 -- === END: 34886 ===
 
 -- === ENTRY: 34911 ===
--- generated: 8ba81f845fcc
+-- generated: 637b102db212
 NS.RegisterNamedMob(34911, {
     name = "Fissure-born Fire Elemental",
     subtitle = "Fire elemental",
@@ -1207,7 +1184,6 @@ NS.RegisterNamedMob(34911, {
     summary = [=[
         Fissure-born Fire Elemental is a fire elemental located in the Charred Vale in the Stonetalon Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80549,
@@ -1225,7 +1201,7 @@ NS.RegisterNamedMob(34911, {
 -- === END: 34911 ===
 
 -- === ENTRY: 41231 ===
--- generated: 89b9d7a9901f
+-- generated: aa1221b0eeeb
 NS.RegisterNamedMob(41231, {
     name = "Enraged Highborne Spirit",
     subtitle = "Wraith · Highborne",
@@ -1242,7 +1218,6 @@ NS.RegisterNamedMob(41231, {
     summary = [=[
         Enraged Highborne Spirits are wraiths located in the Ruins of Eldre'thar in the Stonetalon Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43512,
@@ -1297,7 +1272,7 @@ NS.RegisterNamedMob(48687, {
 -- === END: 48687 ===
 
 -- === ENTRY: 34934 ===
--- generated: 4717271fd86d
+-- generated: 1235d453033c
 NS.RegisterNamedMob(34934, {
     name = "Lord Ro'minate",
     subtitle = "Night elf · Highborne",
@@ -1314,7 +1289,6 @@ NS.RegisterNamedMob(34934, {
     summary = [=[
         The ghost of Lord Ro'minate stands in the Ruins of Eldre'thar in Stonetalon Mountains. He and the others ghosts in the ruins seem to relive moments in their lives. Ro'minate is seen talking to Lady Benel'derath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -1368,7 +1342,7 @@ NS.RegisterNamedMob(50343, {
 -- === END: 50343 ===
 
 -- === ENTRY: 4015 ===
--- generated: 28beed7fcbe8
+-- generated: 5c434e38eeca
 NS.RegisterNamedMob(4015, {
     name = "Pridewing Patriarch",
     subtitle = "Wyvern",
@@ -1386,7 +1360,6 @@ NS.RegisterNamedMob(4015, {
 
         He has since returned from hiding and his level scales with that of players. Only this time, he is forest green instead of gold. To obtain him, hunters with the secrets of taming Feathermanes must defeat a set number of pridewings in Windshear Heights.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1411,7 +1384,7 @@ NS.RegisterNamedMob(4015, {
 -- === END: 4015 ===
 
 -- === ENTRY: 5915 ===
--- generated: 801e137ad480
+-- generated: d086654ca98a
 NS.RegisterNamedMob(5915, {
     name = "Brother Ravenoak",
     subtitle = "Night elf",
@@ -1429,7 +1402,6 @@ NS.RegisterNamedMob(5915, {
 
         After the Cataclysm, he has woken up and is now found in front of the Stonetalon Peak moonwell. He has become hostile to both factions alike, most probably due to the corrupting influence of the tendrils that have emerged in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7090,
@@ -1469,7 +1441,7 @@ NS.RegisterNamedMob(5915, {
 -- === END: 5915 ===
 
 -- === ENTRY: 5930 ===
--- generated: 1da2d3c03b0c
+-- generated: 940e198905b1
 NS.RegisterNamedMob(5930, {
     name = "Sister Riven",
     subtitle = "Harpy · Bloodfury",
@@ -1484,7 +1456,6 @@ NS.RegisterNamedMob(5930, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Riven is a rare harpy found in east of the Charred Vale in Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184,
@@ -1516,7 +1487,7 @@ NS.RegisterNamedMob(5930, {
 -- === END: 5930 ===
 
 -- === ENTRY: 4066 ===
--- generated: f61775cc2038
+-- generated: 5de4a249f6eb
 NS.RegisterNamedMob(4066, {
     name = "Nal'taszar",
     subtitle = "Faerie dragon",
@@ -1532,7 +1503,6 @@ NS.RegisterNamedMob(4066, {
     summary = [=[
         Nal'taszar is a rare faerie dragon found flying over the lake at the Ruins of Eldre'thar in Stonetalon Mountains. It was formerly found in the innermost room of Talon Den atop Stonetalon Peak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8211,
@@ -1559,7 +1529,7 @@ NS.RegisterNamedMob(4066, {
 -- === END: 4066 ===
 
 -- === ENTRY: 41063 ===
--- generated: 0b6e5b4bc477
+-- generated: d0bba32b729a
 NS.RegisterNamedMob(41063, {
     name = "Warlord Roktrog",
     subtitle = "Orc",
@@ -1574,7 +1544,6 @@ NS.RegisterNamedMob(41063, {
     summary = [=[
         Warlord Roktrog appears on accepting Rumble in the Lumber... Mill. He doesn't re-spawn unless you drop the quest and get it again.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -1654,7 +1623,7 @@ NS.RegisterNamedMob(4014, {
 -- === END: 4014 ===
 
 -- === ENTRY: 4012 ===
--- generated: 667cc5ad2c5b
+-- generated: 3cb0bc18141d
 NS.RegisterNamedMob(4012, {
     name = "Pridewing Wyvern",
     subtitle = "Wyvern",
@@ -1672,7 +1641,6 @@ NS.RegisterNamedMob(4012, {
 
         There are rumors that orc assassins supposedly collect and use these wyvern's deadly poisons, and the night elf Shindrell Swiftfire used to task Alliance adventurers to collect their Pridewing Venom Sacs, to preventing the orcs from gathering them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81376,
@@ -1712,7 +1680,7 @@ NS.RegisterNamedMob(43569, {
 -- === END: 43569 ===
 
 -- === ENTRY: 41993 ===
--- generated: 7cfb86241cd7
+-- generated: 42ab70db0b0f
 NS.RegisterNamedMob(41993, {
     name = "Raging Earth Elemental",
     subtitle = "Earth elemental",
@@ -1728,7 +1696,6 @@ NS.RegisterNamedMob(41993, {
     summary = [=[
         Raging Earth Elementals are earth elementals inhabiting the Deep Reaches in Stonetalon Mountains. They are located near the Horde entrance of the mine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36645,
@@ -1746,7 +1713,7 @@ NS.RegisterNamedMob(41993, {
 -- === END: 41993 ===
 
 -- === ENTRY: 34894 ===
--- generated: cdffa3b19a7e
+-- generated: de7e4407cec7
 NS.RegisterNamedMob(34894, {
     name = "Stonetalon Ram",
     subtitle = "Ram",
@@ -1761,7 +1728,6 @@ NS.RegisterNamedMob(34894, {
     summary = [=[
         Stonetalon Rams are rams found alongside the southern parts of the Webwinder Path in Stonetalon Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81363,
@@ -1781,7 +1747,7 @@ NS.RegisterNamedMob(34894, {
 -- === END: 34894 ===
 
 -- === ENTRY: 5932 ===
--- generated: c691781409ce
+-- generated: 81f0ee7be991
 NS.RegisterNamedMob(5932, {
     name = "Taskmaster Whipfang",
     subtitle = "Gnoll · Venture Company",
@@ -1796,7 +1762,6 @@ NS.RegisterNamedMob(5932, {
         { "Status", "Killable" },
     },
     summary = [=[Taskmaster Whipfang is a rare gnoll found in Windshear Crag in the Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16508,
@@ -1816,7 +1781,7 @@ NS.RegisterNamedMob(5932, {
 -- === END: 5932 ===
 
 -- === ENTRY: 3992 ===
--- generated: 7d28e000c470
+-- generated: 12ffe61939d9
 NS.RegisterNamedMob(3992, {
     name = "Venture Co. Holdout",
     subtitle = "Venture Company",
@@ -1829,7 +1794,6 @@ NS.RegisterNamedMob(3992, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Holdouts are humans, goblins, and jungle trolls located in the Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7978,
@@ -1870,7 +1834,7 @@ NS.RegisterNamedMob(4067, {
 -- === END: 4067 ===
 
 -- === ENTRY: 50895 ===
--- generated: 11a4eb961c6d
+-- generated: aad0733f853b
 NS.RegisterNamedMob(50895, {
     name = "Volux",
     subtitle = "Wasp",
@@ -1884,7 +1848,6 @@ NS.RegisterNamedMob(50895, {
         { "Status", "Killable" },
     },
     summary = [=[Volux is a rare mob wasp located at Thal'darah Grove in the Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1898,7 +1861,7 @@ NS.RegisterNamedMob(50895, {
 -- === END: 50895 ===
 
 -- === ENTRY: 34896 ===
--- generated: 1653fc81ee2a
+-- generated: 7111e48e327a
 NS.RegisterNamedMob(34896, {
     name = "Seldarria",
     subtitle = "Black dragon · Black dragonflight",
@@ -1915,7 +1878,6 @@ NS.RegisterNamedMob(34896, {
     summary = [=[
         Seldarria is a black dragon located near the volcano's peak in The Charred Vale, Stonetalon Mountains. She is currently being protected by circling Black Drakes. Like Onyxia, she is a brood mother bearing many young Black Dragon Whelps. Some of her children have become food for the pets of Houndmaster Jonathan and a number of her eggs have been destroyed. Her own fate, however, is unconfirmed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1967,7 +1929,7 @@ NS.RegisterNamedMob(3680, {
 -- === END: 3680 ===
 
 -- === ENTRY: 41185 ===
--- generated: 5067ef3927f6
+-- generated: c88b26517969
 NS.RegisterNamedMob(41185, {
     name = "Queen Silith",
     subtitle = "Spider",
@@ -1981,7 +1943,6 @@ NS.RegisterNamedMob(41185, {
         { "Status", "Killable" },
     },
     summary = [=[Queen Silith is a giant spider located in Webwinder Hollow in the Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2007,7 +1968,7 @@ NS.RegisterNamedMob(41185, {
 -- === END: 41185 ===
 
 -- === ENTRY: 5928 ===
--- generated: 39b61c531772
+-- generated: b893ff91641f
 NS.RegisterNamedMob(5928, {
     name = "Sorrow Wing",
     subtitle = "Wyvern",
@@ -2023,7 +1984,6 @@ NS.RegisterNamedMob(5928, {
     summary = [=[
         Sorrow Wing is a blue rare mob wyvern found at the north end of Mirkfallon Lake in Stonetalon Mountains. Only hunters with the secrets to taming feathermanes can capture him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81376,
@@ -2051,7 +2011,7 @@ NS.RegisterNamedMob(5928, {
 -- === END: 5928 ===
 
 -- === ENTRY: 34940 ===
--- generated: d905e1c792a5
+-- generated: 46352b0f3969
 NS.RegisterNamedMob(34940, {
     name = "Illyanna Stonewood",
     subtitle = "Night elf · Highborne",
@@ -2068,7 +2028,6 @@ NS.RegisterNamedMob(34940, {
     summary = [=[
         The ghost of Illyanna Stonewood wanders the Ruins of Eldre'thar in Stonetalon Mountains. She and the other ghosts are reliving their past lives. She seems to relive Allendril Fallcreek's proposals and her rejecting him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81430,
@@ -2120,7 +2079,7 @@ NS.RegisterNamedMob(43500, {
 -- === END: 43500 ===
 
 -- === ENTRY: 4057 ===
--- generated: 27afe1cb1bc8
+-- generated: 82e502cc88a5
 NS.RegisterNamedMob(4057, {
     name = "Son of Cenarius",
     subtitle = "Keeper of the Grove · Darnassus",
@@ -2136,7 +2095,6 @@ NS.RegisterNamedMob(4057, {
     summary = [=[
         Sons of Cenarius are Keepers of the Grove found at Stonetalon Peak in Stonetalon Mountains. They are in the company of daughters of Cenarius and treants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7993,
@@ -2154,7 +2112,7 @@ NS.RegisterNamedMob(4057, {
 -- === END: 4057 ===
 
 -- === ENTRY: 3993 ===
--- generated: d6160e117a51
+-- generated: 33c3cc146555
 NS.RegisterNamedMob(3993, {
     name = "Venture Co. Machine Smith",
     subtitle = "Venture Company",
@@ -2169,7 +2127,6 @@ NS.RegisterNamedMob(3993, {
     summary = [=[
         Venture Co. Machine Smiths are goblins and humans located in the Stonetalon Mountains. They summon Compact Harvest Reapers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7979,
@@ -2185,7 +2142,7 @@ NS.RegisterNamedMob(3993, {
 -- === END: 3993 ===
 
 -- === ENTRY: 4020 ===
--- generated: b0e2b0ca826f
+-- generated: e8da2ad1d8b6
 NS.RegisterNamedMob(4020, {
     name = "Sap Beast",
     subtitle = "Ooze",
@@ -2203,7 +2160,6 @@ NS.RegisterNamedMob(4020, {
 
         Witch Doctor Jin'Zil wants their sap.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7997,
@@ -2221,7 +2177,7 @@ NS.RegisterNamedMob(4020, {
 -- === END: 4020 ===
 
 -- === ENTRY: 50786 ===
--- generated: a2f2cff8c785
+-- generated: 1881ed27701b
 NS.RegisterNamedMob(50786, {
     name = "Sparkwing",
     subtitle = "Wind serpent",
@@ -2235,7 +2191,6 @@ NS.RegisterNamedMob(50786, {
         { "Status", "Killable" },
     },
     summary = [=[Sparkwing is a rare wind serpent located inside Boulderslide Cavern in Stonetalon Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36594,
@@ -2249,7 +2204,7 @@ NS.RegisterNamedMob(50786, {
 -- === END: 50786 ===
 
 -- === ENTRY: 4070 ===
--- generated: 69c4e487af02
+-- generated: 6e09f5cd33c8
 NS.RegisterNamedMob(4070, {
     name = "Venture Co. Builder",
     subtitle = "Venture Company",
@@ -2264,7 +2219,6 @@ NS.RegisterNamedMob(4070, {
     summary = [=[
         Venture Co. Builders are goblins, humans, gnolls, and Dark Iron dwarves located in the Stonetalon Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81296,
@@ -2303,7 +2257,7 @@ NS.RegisterNamedMob(50874, {
 -- === END: 50874 ===
 
 -- === ENTRY: 4202 ===
--- generated: 0fafb60853d3
+-- generated: 95f1a4b2f45e
 NS.RegisterNamedMob(4202, {
     name = "Gerenzo Wrenchwhistle",
     subtitle = "Leper gnome · Venture Company",
@@ -2320,7 +2274,6 @@ NS.RegisterNamedMob(4202, {
     summary = [=[
         Gerenzo Wrenchwhistle is a Venture Company leper gnome who was in charge of the company's logging outfit in Windshear Crag. He is described as "not easy on the eyes". His flesh looks like it's rotting away, and he's grafted metal and gears onto his body, replacing some of his limbs with mechanical ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38558,

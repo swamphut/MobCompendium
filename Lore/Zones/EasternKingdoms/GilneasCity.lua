@@ -46,7 +46,7 @@ NS.RegisterNamedMob(50471, {
 -- === END: 50471 ===
 
 -- === ENTRY: 35118 ===
--- generated: 54790ca4e035
+-- generated: 876c81514632
 NS.RegisterNamedMob(35118, {
     name = "Bloodfang Worgen",
     subtitle = "Worgen · Bloodfang Pack",
@@ -62,7 +62,6 @@ NS.RegisterNamedMob(35118, {
     summary = [=[
         Bloodfang Worgen are worgen found around Stoneward Prison inside Gilneas City during the worgen invasion phase.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -85,7 +84,7 @@ NS.RegisterNamedMob(35118, {
 -- === END: 35118 ===
 
 -- === ENTRY: 35627 ===
--- generated: 4dcea30cea52
+-- generated: 19770ca4db95
 NS.RegisterNamedMob(35627, {
     name = "Frenzied Stalker",
     subtitle = "Worgen · Bloodfang Pack",
@@ -102,7 +101,6 @@ NS.RegisterNamedMob(35627, {
     summary = [=[
         Frenzied Stalkers are worgen found in the Light's Dawn Cathedral in Gilneas City during the quest Last Stand (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -120,7 +118,7 @@ NS.RegisterNamedMob(35627, {
 -- === END: 35627 ===
 
 -- === ENTRY: 34884 ===
--- generated: 5526d1e72ab1
+-- generated: 69b19b02f187
 NS.RegisterNamedMob(34884, {
     name = "Rampaging Worgen",
     subtitle = "Worgen",
@@ -137,7 +135,6 @@ NS.RegisterNamedMob(34884, {
     summary = [=[
         Rampaging Worgen are worgen rampaging the Merchant Square in Gilneas City, chasing Frightened Citizens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -184,7 +181,7 @@ NS.RegisterNamedMob(38210, {
 -- === END: 38210 ===
 
 -- === ENTRY: 35505 ===
--- generated: e369832038a3
+-- generated: c47bdbc307db
 NS.RegisterNamedMob(35505, {
     name = "Bloodfang Ripper",
     subtitle = "Worgen · Bloodfang pack",
@@ -201,7 +198,6 @@ NS.RegisterNamedMob(35505, {
     summary = [=[
         Bloodfang Rippers are worgen that show up in the second phase of the Military District of Gilneas City, after players complete the quest The Rebel Lord's Arsenal. They will chase you during the quest Save Krennan Aranas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -215,7 +211,7 @@ NS.RegisterNamedMob(35505, {
 -- === END: 35505 ===
 
 -- === ENTRY: 35463 ===
--- generated: 6f0cc7c9be56
+-- generated: 3a97c270c531
 NS.RegisterNamedMob(35463, {
     name = "Bloodfang Lurker",
     subtitle = "Worgen · Bloodfang pack",
@@ -231,7 +227,6 @@ NS.RegisterNamedMob(35463, {
     summary = [=[
         Bloodfang Lurkers are stealthed worgen that appear in the streets of the Military District in Gilneas City after the quest The Rebel Lord's Arsenal. They tend to be difficult to see, but thankfully players are given a mastiff for the quest below that aids them in locating these mobs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -264,7 +259,7 @@ NS.RegisterNamedMob(35463, {
 -- === END: 35463 ===
 
 -- === ENTRY: 38331 ===
--- generated: bc075f683680
+-- generated: b5b113526d8e
 NS.RegisterNamedMob(38331, {
     name = "Gorerot",
     subtitle = "Mutated abomination · Forsaken kingdom",
@@ -279,7 +274,6 @@ NS.RegisterNamedMob(38331, {
         { "Status", "Killable" },
     },
     summary = [=[Gorerot is a mutated abomination serving the Forsaken in the Battle for Gilneas City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71774,
@@ -329,7 +323,7 @@ NS.RegisterNamedMob(38618, {
 -- === END: 38618 ===
 
 -- === ENTRY: 38464 ===
--- generated: 4cfacebbba3e
+-- generated: e3266613fe50
 NS.RegisterNamedMob(38464, {
     name = "Dark Ranger Elite",
     subtitle = "Darkfallen · Forsaken kingdom",
@@ -344,7 +338,6 @@ NS.RegisterNamedMob(38464, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Ranger Elites are Darkfallen dark rangers located in Gilneas City in Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68683,
@@ -363,7 +356,7 @@ NS.RegisterNamedMob(38464, {
 -- === END: 38464 ===
 
 -- === ENTRY: 35229 ===
--- generated: 04f781a25daa
+-- generated: 150a56dd73d7
 NS.RegisterNamedMob(35229, {
     name = "Bloodfang Stalker (Gilneas)",
     subtitle = "Worgen · Bloodfang pack",
@@ -381,7 +374,6 @@ NS.RegisterNamedMob(35229, {
     summary = [=[
         Bloodfang Stalkers are worgen that can be found at the Cathedral Quarter and Greymane Court in Gilneas City during the starting questline for worgen players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -425,7 +417,7 @@ NS.RegisterNamedMob(38473, {
 -- === END: 38473 ===
 
 -- === ENTRY: 35167 ===
--- generated: ed7193262920
+-- generated: f301ef5f25ce
 NS.RegisterNamedMob(35167, {
     name = "Worgen Alpha",
     subtitle = "Worgen · Bloodfang Pack",
@@ -442,7 +434,6 @@ NS.RegisterNamedMob(35167, {
     summary = [=[
         Worgen Alpha are worgen that attacked Lord Darius Crowley and his companions on Stoneward Prison in Gilneas City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -461,7 +452,7 @@ NS.RegisterNamedMob(35167, {
 -- === END: 35167 ===
 
 -- === ENTRY: 35456 ===
--- generated: c9f1627c13fa
+-- generated: d7ef077e04af
 NS.RegisterNamedMob(35456, {
     name = "Worgen Runt",
     subtitle = "Worgen · Bloodfang Pack",
@@ -478,7 +469,6 @@ NS.RegisterNamedMob(35456, {
     summary = [=[
         Worgen Runts are worgen that attacked Lord Darius Crowley and his companions on Stoneward Prison in Gilneas City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,

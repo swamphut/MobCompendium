@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 99802 ===
--- generated: 80af00328d38
+-- generated: aac218b90257
 NS.RegisterNamedMob(99802, {
     name = "Arthfael",
     subtitle = "Bear",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(99802, {
     summary = [=[
         Arthfael is a bear located in the Fields of the Eternal Hunt in the Halls of Valor. When he is not up, his body can be seen in a cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199382,
@@ -65,7 +64,7 @@ NS.RegisterNamedMob(119793, {
 -- === END: 119793 ===
 
 -- === ENTRY: 99922 ===
--- generated: 3d1fe0984439
+-- generated: 1bcfc1280dcd
 NS.RegisterNamedMob(99922, {
     name = "Ebonclaw Packmate",
     subtitle = "Worg",
@@ -79,7 +78,6 @@ NS.RegisterNamedMob(99922, {
         { "Status", "Killable" },
     },
     summary = [=[Ebonclaw Packmates are worgs located in the Fields of the Eternal Hunt in Halls of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207707,
@@ -97,7 +95,7 @@ NS.RegisterNamedMob(99922, {
 -- === END: 99922 ===
 
 -- === ENTRY: 118772 ===
--- generated: bc6ca7834b2a
+-- generated: 5e9f0f5406b3
 NS.RegisterNamedMob(118772, {
     name = "Asrea Moonblade",
     subtitle = "Nightborne",
@@ -111,7 +109,6 @@ NS.RegisterNamedMob(118772, {
         { "Status", "Killable" },
     },
     summary = [=[Asrea Moonblade is a nightborne located in Halls of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238332,
@@ -147,7 +144,7 @@ NS.RegisterNamedMob(118772, {
 -- === END: 118772 ===
 
 -- === ENTRY: 94960 ===
--- generated: be2615f7dff2
+-- generated: 9322454b76ff
 NS.RegisterNamedMob(94960, {
     name = "Hymdall (tactics)",
     subtitle = "Iron vrykul · Valarjar",
@@ -162,7 +159,6 @@ NS.RegisterNamedMob(94960, {
         { "Status", "Defeatable" },
     },
     summary = [=[Hymdall is the first boss of the Halls of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting Sweep",
@@ -290,7 +286,7 @@ NS.RegisterNamedMob(94960, {
 -- === END: 94960 ===
 
 -- === ENTRY: 96647 ===
--- generated: 5d95728bfd39
+-- generated: f7cfe91be763
 NS.RegisterNamedMob(96647, {
     name = "Earlnoc the Beastbreaker",
     subtitle = "Ettin",
@@ -306,7 +302,6 @@ NS.RegisterNamedMob(96647, {
     summary = [=[
         Earlnoc the Beastbreaker is an ettin located in the Fields of the Eternal Hunt in the Halls of Valor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199394,
@@ -330,7 +325,7 @@ NS.RegisterNamedMob(96647, {
 -- === END: 96647 ===
 
 -- === ENTRY: 118775 ===
--- generated: fdf89e0a8355
+-- generated: a5ce871f4f11
 NS.RegisterNamedMob(118775, {
     name = "Omanawkwa Steelhoof",
     subtitle = "Highmountain tauren",
@@ -344,7 +339,6 @@ NS.RegisterNamedMob(118775, {
         { "Status", "Alive" },
     },
     summary = [=[Omanawkwa Steelhoof is a Highmountain tauren located in Halls of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238245,
@@ -386,7 +380,7 @@ NS.RegisterNamedMob(118775, {
 -- === END: 118775 ===
 
 -- === ENTRY: sigryn ===
--- generated: 15c426f5a91a
+-- generated: 06a7994b2f4f
 NS.RegisterNamedMob("sigryn", {
     name = "Sigryn",
     subtitle = "Vrykul · Tideskorn clan",
@@ -403,7 +397,6 @@ NS.RegisterNamedMob("sigryn", {
     summary = [=[
         Sigryn is the God-Queen of the Tideskorn vrykul. She is the daughter of late God-King Skovald and the sister of Torvald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Advance",
@@ -515,7 +508,7 @@ NS.RegisterNamedMob("sigryn", {
 -- === END: sigryn ===
 
 -- === ENTRY: 95675 ===
--- generated: dd7567d87fd4
+-- generated: 9caac4bf185f
 NS.RegisterNamedMob(95675, {
     name = "God-King Skovald (tactics)",
     subtitle = "Vrykul · Vrykul, Burning Legion",
@@ -532,7 +525,6 @@ NS.RegisterNamedMob(95675, {
     summary = [=[
         God-King Skovald is the king of the vrykul on the Broken Isles. He rules the lands of Stormheim and has recently allied himself with the Burning Legion during their third invasion of Azeroth. He has been tasked by his demonic masters to retrieve one of the ancient titan relics known as the Pillars of Creation - the Aegis of Aggramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aegis of Aggramar",
@@ -727,7 +719,7 @@ NS.RegisterNamedMob(95807, {
 -- === END: 95807 ===
 
 -- === ENTRY: 96609 ===
--- generated: 1a45428d5f9f
+-- generated: 52aa8f0da01c
 NS.RegisterNamedMob(96609, {
     name = "Gildedfur Stag",
     subtitle = "Stag",
@@ -741,7 +733,6 @@ NS.RegisterNamedMob(96609, {
         { "Status", "Killable" },
     },
     summary = [=[Gildedfur Stags are stags located in the Halls of Valor. Storm Drakes sometimes eat them.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bucking Charge",
@@ -795,7 +786,7 @@ NS.RegisterNamedMob(95672, {
 -- === END: 95672 ===
 
 -- === ENTRY: fenryr ===
--- generated: a11244c5711d
+-- generated: b9fe0f4e026a
 NS.RegisterNamedMob("fenryr", {
     name = "Fenryr",
     subtitle = "Worg",
@@ -811,7 +802,6 @@ NS.RegisterNamedMob("fenryr", {
     summary = [=[
         Fenryr is a worg located at the Fields of the Eternal Hunt in the Halls of Valor. He is first found either in the vrykul camp, already captured, or in small cave, surrounded by bears. He retreats to his lair when wounded.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Claw Frenzy",
@@ -898,7 +888,7 @@ NS.RegisterNamedMob("fenryr", {
 -- === END: fenryr ===
 
 -- === ENTRY: 96608 ===
--- generated: 375206e44ae7
+-- generated: c77ec32a7dd8
 NS.RegisterNamedMob(96608, {
     name = "Ebonclaw Worg",
     subtitle = "Worg",
@@ -912,7 +902,6 @@ NS.RegisterNamedMob(96608, {
         { "Status", "Killable" },
     },
     summary = [=[Ebonclaw Worgs are worgs located in the Fields of the Eternal Hunt in the Halls of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199177,
@@ -931,7 +920,7 @@ NS.RegisterNamedMob(96608, {
 -- === END: 96608 ===
 
 -- === ENTRY: 96611 ===
--- generated: ea10c9d91abc
+-- generated: 6698be6c1a58
 NS.RegisterNamedMob(96611, {
     name = "Angerhoof Bull",
     subtitle = "Musken",
@@ -945,7 +934,6 @@ NS.RegisterNamedMob(96611, {
         { "Status", "Killable" },
     },
     summary = [=[Angerhoof Bulls are musken found in the Fields of the Eternal Hunt in the Halls of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190225,
@@ -971,7 +959,7 @@ NS.RegisterNamedMob(96611, {
 -- === END: 96611 ===
 
 -- === ENTRY: 95833 ===
--- generated: ca95161f049c
+-- generated: e62039732f81
 NS.RegisterNamedMob(95833, {
     name = "Hyrja",
     subtitle = "Val'kyr · Valkyra",
@@ -989,7 +977,6 @@ NS.RegisterNamedMob(95833, {
     summary = [=[
         Hyrja is a val'kyr located in the Halls of Valor. Her transformation into a val'kyr was witnessed by the class orders after they finished fighting Olmyr and Solsten. She was later seen during the Trial of Valor, where she stood alongside Hymdall as a bodyguard to Odyn, and she was present in Helheim when Helya was killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shield of Light",
@@ -1164,7 +1151,7 @@ NS.RegisterNamedMob(95833, {
 -- === END: 95833 ===
 
 -- === ENTRY: 95676 ===
--- generated: 5dc3dbc73f82
+-- generated: ef4b7512d743
 NS.RegisterNamedMob(95676, {
     name = "Odyn (tactics)",
     subtitle = "Titanic watcher",
@@ -1180,7 +1167,6 @@ NS.RegisterNamedMob(95676, {
     summary = [=[
         Odyn is a titanic watcher located at the Hall of Glory in Halls of Valor, and the last boss of the instance. As he is too strong for a 5-man group to kill, the fight ends at about 80%, similar to Helya.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Unworthy",
@@ -1384,7 +1370,7 @@ NS.RegisterNamedMob(101326, {
 -- === END: 101326 ===
 
 -- === ENTRY: 104822 ===
--- generated: 9729da5b1cb1
+-- generated: 5c3cea382e05
 NS.RegisterNamedMob(104822, {
     name = "Flame of Woe",
     subtitle = "Entropic elemental",
@@ -1400,7 +1386,6 @@ NS.RegisterNamedMob(104822, {
     summary = [=[
         Flames of Woe are entropic elementals summoned by God-King Skovald in the Hall of Glory in the Halls of Valor dungeon on Heroic and Mythic difficulties.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221093,
@@ -1421,7 +1406,7 @@ NS.RegisterNamedMob(104822, {
 -- === END: 104822 ===
 
 -- === ENTRY: 96664 ===
--- generated: b41f1d8f4209
+-- generated: 55fd7290c402
 NS.RegisterNamedMob(96664, {
     name = "Valarjar Runecarver",
     subtitle = "Vrykul",
@@ -1438,7 +1423,6 @@ NS.RegisterNamedMob(96664, {
     summary = [=[
         Valarjar Runecarvers are vrykul found at various locations in the Broken Isles including Halls of Valor, Trial of Valor, and the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Etch",
@@ -1455,7 +1439,7 @@ NS.RegisterNamedMob(96664, {
 -- === END: 96664 ===
 
 -- === ENTRY: 101637 ===
--- generated: ff7737a12370
+-- generated: 941d2034cb8c
 NS.RegisterNamedMob(101637, {
     name = "Valarjar Aspirant",
     subtitle = "Vrykul · Valkyra, Valarjar",
@@ -1471,7 +1455,6 @@ NS.RegisterNamedMob(101637, {
         { "Status", "Killable / Alive" },
     },
     summary = [=[Valarjar Aspirants are vrykul located in the Halls of Valor and in Skyhold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blast of Light",
@@ -1514,7 +1497,7 @@ NS.RegisterNamedMob(118855, {
 -- === END: 118855 ===
 
 -- === ENTRY: 95842 ===
--- generated: 5fb3101a3daa
+-- generated: 7ed5de5678af
 NS.RegisterNamedMob(95842, {
     name = "Valarjar Thundercaller",
     subtitle = "Vrykul · Valarjar",
@@ -1529,7 +1512,6 @@ NS.RegisterNamedMob(95842, {
         { "Status", "Killable" },
     },
     summary = [=[Valarjar Thundercallers are vrykul located in the Halls of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Thunderous Bolt",
@@ -1564,7 +1546,7 @@ NS.RegisterNamedMob(95842, {
 -- === END: 95842 ===
 
 -- === ENTRY: 97068 ===
--- generated: 8eac53221ca2
+-- generated: 4d585c32ef67
 NS.RegisterNamedMob(97068, {
     name = "Storm Drake",
     subtitle = "Storm drake",
@@ -1581,7 +1563,6 @@ NS.RegisterNamedMob(97068, {
     summary = [=[
         Storm Drakes are storm drakes located in the Fields of the Eternal Hunt and out of bounds in the Halls of Valor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crackling Storm",
@@ -1606,7 +1587,7 @@ NS.RegisterNamedMob(97068, {
 -- === END: 97068 ===
 
 -- === ENTRY: 96677 ===
--- generated: bff0219e02f3
+-- generated: a10cb3e84a78
 NS.RegisterNamedMob(96677, {
     name = "Steeljaw Grizzly",
     subtitle = "Bear",
@@ -1620,7 +1601,6 @@ NS.RegisterNamedMob(96677, {
         { "Status", "Killable" },
     },
     summary = [=[Steeljaw Grizzlies are bears located in the Fields of the Eternal Hunt in the Halls of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185425,
@@ -1634,7 +1614,7 @@ NS.RegisterNamedMob(96677, {
 -- === END: 96677 ===
 
 -- === ENTRY: valarjar_shieldmaiden ===
--- generated: 865bb22d33ef
+-- generated: bbf54b099fec
 NS.RegisterNamedMob("valarjar_shieldmaiden", {
     name = "Valarjar Shieldmaiden",
     subtitle = "Vrykul · Valarjar",
@@ -1651,7 +1631,6 @@ NS.RegisterNamedMob("valarjar_shieldmaiden", {
     summary = [=[
         Valarjar Shieldmaidens are vrykul located in the Halls of Valor, as well as in Niskara, the Fields of the Eternal Hunt scenario, and on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Breach Armor",
@@ -1682,7 +1661,7 @@ NS.RegisterNamedMob("valarjar_shieldmaiden", {
 -- === END: valarjar_shieldmaiden ===
 
 -- === ENTRY: valarjar_champion ===
--- generated: cac78da61635
+-- generated: 0c009ffd8eb1
 NS.RegisterNamedMob("valarjar_champion", {
     name = "Valarjar Champion",
     subtitle = "Vrykul · Valarjar",
@@ -1699,7 +1678,6 @@ NS.RegisterNamedMob("valarjar_champion", {
     summary = [=[
         Valarjar Champions are vrykul found at various locations in the Broken Isles including Halls of Valor, Trial of Valor and the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Power Attack",
@@ -1738,7 +1716,7 @@ NS.RegisterNamedMob(99804, {
 -- === END: 99804 ===
 
 -- === ENTRY: 106320 ===
--- generated: 149c8b6d6bcd
+-- generated: 22899cb71f5a
 NS.RegisterNamedMob(106320, {
     name = "Volynd Stormbringer",
     subtitle = "Iron vrykul · Valarjar",
@@ -1753,7 +1731,6 @@ NS.RegisterNamedMob(106320, {
         { "Status", "Killable" },
     },
     summary = [=[Volynd Stormbringer is a valarjar iron vrykul located in the Halls of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charged Pulse",
@@ -1788,7 +1765,7 @@ NS.RegisterNamedMob(106320, {
 -- === END: 106320 ===
 
 -- === ENTRY: 102019 ===
--- generated: fd471e2b6af4
+-- generated: 195bfdcc6631
 NS.RegisterNamedMob(102019, {
     name = "Stormforged Obliterator",
     subtitle = "Iron vrykul · Valarjar",
@@ -1804,7 +1781,6 @@ NS.RegisterNamedMob(102019, {
     summary = [=[
         Stormforged Obliterators are iron vrykul that assist Odyn during his encounter in the Halls of Valor on Heroic and Mythic difficulties.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199787,
@@ -1834,7 +1810,7 @@ NS.RegisterNamedMob(102019, {
 -- === END: 102019 ===
 
 -- === ENTRY: valarjar_mystic ===
--- generated: a0e2bfbe41e7
+-- generated: 2c9ed7d8e162
 NS.RegisterNamedMob("valarjar_mystic", {
     name = "Valarjar Mystic",
     subtitle = "Vrykul · Valarjar",
@@ -1851,7 +1827,6 @@ NS.RegisterNamedMob("valarjar_mystic", {
     summary = [=[
         Valarjar Mystics are vrykul found in the Halls of Valor dungeon. Friendly versions appear during the Trial of Valor and the Fields of the Eternal Hunt scenario. They also appear in the halls when Vyranoth came to free the storm dragons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198931,
@@ -1881,7 +1856,7 @@ NS.RegisterNamedMob("valarjar_mystic", {
 -- === END: valarjar_mystic ===
 
 -- === ENTRY: 97197 ===
--- generated: 958d3bced7c8
+-- generated: c13046b89512
 NS.RegisterNamedMob(97197, {
     name = "Valarjar Purifier",
     subtitle = "Vrykul · Valarjar",
@@ -1899,7 +1874,6 @@ NS.RegisterNamedMob(97197, {
     summary = [=[
         Valarjar Purifiers are vrykul found in the Halls of Valor dungeon. Friendly versions appear during the Fields of the Eternal Hunt scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192563,
@@ -1913,7 +1887,7 @@ NS.RegisterNamedMob(97197, {
 -- === END: 97197 ===
 
 -- === ENTRY: 96640 ===
--- generated: 9e93a53d88ab
+-- generated: f3682c1e0274
 NS.RegisterNamedMob(96640, {
     name = "Valarjar Marksman",
     subtitle = "Vrykul · Valarjar",
@@ -1931,7 +1905,6 @@ NS.RegisterNamedMob(96640, {
     summary = [=[
         Valarjar Marksmen are vrykul found at the Fields of the Eternal Hunt in the Halls of Valor dungeon. Friendly versions appear during the Trial of Valor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199247,
@@ -1963,7 +1936,7 @@ NS.RegisterNamedMob(96640, {
 -- === END: 96640 ===
 
 -- === ENTRY: 96934 ===
--- generated: dfe3280ebbc0
+-- generated: ada69a721c1b
 NS.RegisterNamedMob(96934, {
     name = "Valarjar Trapper",
     subtitle = "Vrykul · Valarjar",
@@ -1981,7 +1954,6 @@ NS.RegisterNamedMob(96934, {
     summary = [=[
         Valarjar Trappers are vrykul found at the Fields of the Eternal Hunt in the Halls of Valor dungeon. Friendly versions appear during the Fields of the Eternal Hunt scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199341,
@@ -2002,7 +1974,7 @@ NS.RegisterNamedMob(96934, {
 -- === END: 96934 ===
 
 -- === ENTRY: stormforged_sentinel ===
--- generated: 66438344784f
+-- generated: 17b246ead3d5
 NS.RegisterNamedMob("stormforged_sentinel", {
     name = "Stormforged Sentinel",
     subtitle = "Iron vrykul · Valarjar",
@@ -2019,7 +1991,6 @@ NS.RegisterNamedMob("stormforged_sentinel", {
     summary = [=[
         Stormforged Sentinels are iron vrykul found in the Halls of Valor dungeon. Friendly versions appear during the Trial of Valor, the Fields of the Eternal Hunt scenario, and at the Gates of Valor in Stormheim. They also appear in the halls when Vyranoth came to free the storm dragons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210875,

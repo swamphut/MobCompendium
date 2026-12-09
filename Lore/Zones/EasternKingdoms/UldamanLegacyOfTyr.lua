@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 186465 ===
--- generated: 2e3494b11c58
+-- generated: 8c4877ed7b71
 NS.RegisterNamedMob(186465, {
     name = "Skittering Crawler (Uldaman)",
     subtitle = "Tarantula",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(186465, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Crawlers are tarantulas located in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369417,
@@ -58,7 +57,7 @@ NS.RegisterNamedMob(193529, {
 -- === END: 193529 ===
 
 -- === ENTRY: 184134 ===
--- generated: 2b9dbcee0caa
+-- generated: 8162ffd2d351
 NS.RegisterNamedMob(184134, {
     name = "Scavenging Leaper",
     subtitle = "Trogg · Stonevault",
@@ -73,7 +72,6 @@ NS.RegisterNamedMob(184134, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Leapers are troggs located in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369696,
@@ -92,7 +90,7 @@ NS.RegisterNamedMob(184134, {
 -- === END: 184134 ===
 
 -- === ENTRY: 184018 ===
--- generated: 760dd15d7beb
+-- generated: b677f8cd2fb5
 NS.RegisterNamedMob(184018, {
     name = "Bromach",
     subtitle = "Trogg · Stonevault",
@@ -107,7 +105,6 @@ NS.RegisterNamedMob(184018, {
         { "Status", "Killable" },
     },
     summary = [=[Bromach is a trogg boss encounter located in the Map Chamber in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369605,
@@ -222,7 +219,7 @@ NS.RegisterNamedMob(184018, {
 -- === END: 184018 ===
 
 -- === ENTRY: 184019 ===
--- generated: 56c4bb3e9acf
+-- generated: b8dd59d308ab
 NS.RegisterNamedMob(184019, {
     name = "Burly Rock-Thrower",
     subtitle = "Trogg · Stonevault",
@@ -237,7 +234,6 @@ NS.RegisterNamedMob(184019, {
         { "Status", "Killable" },
     },
     summary = [=[Burly Rock-Throwers are troggs located in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369853,
@@ -251,7 +247,7 @@ NS.RegisterNamedMob(184019, {
 -- === END: 184019 ===
 
 -- === ENTRY: 186420 ===
--- generated: 10f14dc32100
+-- generated: 57f554d948a9
 NS.RegisterNamedMob(186420, {
     name = "Earthen Weaver",
     subtitle = "Earthen",
@@ -265,7 +261,6 @@ NS.RegisterNamedMob(186420, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Weavers are earthen located in the Earthworks in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373662,
@@ -291,7 +286,7 @@ NS.RegisterNamedMob(186420, {
 -- === END: 186420 ===
 
 -- === ENTRY: 184125 ===
--- generated: a7683457d5c1
+-- generated: 1bcf20715c9c
 NS.RegisterNamedMob(184125, {
     name = "Chrono-Lord Deios (Uldaman: Legacy of Tyr)",
     subtitle = "Infinite dragon",
@@ -307,7 +302,6 @@ NS.RegisterNamedMob(184125, {
     summary = [=[
         Chrono-Lord Deios is an infinite dragon and the final boss of Uldaman: Legacy of Tyr. He is fought in the Vault of Tyr after he successfully snatches away the Discs of Tyr.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376319,
@@ -459,7 +453,7 @@ NS.RegisterNamedMob(184125, {
 -- === END: 184125 ===
 
 -- === ENTRY: 184020 ===
--- generated: e81b363c9cae
+-- generated: 6de666e51af1
 NS.RegisterNamedMob(184020, {
     name = "Hulking Berserker (trogg)",
     subtitle = "Trogg · Stonevault",
@@ -474,7 +468,6 @@ NS.RegisterNamedMob(184020, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Berserkers are troggs located in Uldaman: Legacy of Tyr. Some have Vicious Basilisk pets.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369811,
@@ -502,7 +495,7 @@ NS.RegisterNamedMob(184020, {
 -- === END: 184020 ===
 
 -- === ENTRY: 184422 ===
--- generated: 28c398e35244
+-- generated: b1319fcae3b3
 NS.RegisterNamedMob(184422, {
     name = "Emberon",
     subtitle = "Stone golem",
@@ -518,7 +511,6 @@ NS.RegisterNamedMob(184422, {
     summary = [=[
         Emberon is a stone golem boss encounter located in the Hall of the Keepers in Uldaman: Legacy of Tyr.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368990,
@@ -637,7 +629,7 @@ NS.RegisterNamedMob(184422, {
 -- === END: 184422 ===
 
 -- === ENTRY: 184331 ===
--- generated: 6caf6b9df83f
+-- generated: 29505ffe62ac
 NS.RegisterNamedMob(184331, {
     name = "Infinite Timereaver (Legacy of Tyr)",
     subtitle = "Infinite drakonid · Infinite dragonflight",
@@ -652,7 +644,6 @@ NS.RegisterNamedMob(184331, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Timereavers are infinite drakonid located in the Vault of Tyr in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stolen Time",
@@ -677,7 +668,7 @@ NS.RegisterNamedMob(184331, {
 -- === END: 184331 ===
 
 -- === ENTRY: 184130 ===
--- generated: 86c985a8e529
+-- generated: bf72398fd0a1
 NS.RegisterNamedMob(184130, {
     name = "Earthen Custodian (Uldaman: Legacy of Tyr)",
     subtitle = "Earthen",
@@ -692,7 +683,6 @@ NS.RegisterNamedMob(184130, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Custodians are earthen located in the Hall of the Keepers in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369409,
@@ -706,7 +696,7 @@ NS.RegisterNamedMob(184130, {
 -- === END: 184130 ===
 
 -- === ENTRY: 184319 ===
--- generated: 14d83e3ae88b
+-- generated: 18160b349995
 NS.RegisterNamedMob(184319, {
     name = "Refti Custodian",
     subtitle = "Refti",
@@ -721,7 +711,6 @@ NS.RegisterNamedMob(184319, {
         { "Status", "Killable" },
     },
     summary = [=[Refti Custodians are refti located in the Hall of the Keepers in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377723,
@@ -735,7 +724,7 @@ NS.RegisterNamedMob(184319, {
 -- === END: 184319 ===
 
 -- === ENTRY: 184107 ===
--- generated: 5d156fab748c
+-- generated: 06e8609c9131
 NS.RegisterNamedMob(184107, {
     name = "Runic Protector",
     subtitle = "Stone golem",
@@ -752,7 +741,6 @@ NS.RegisterNamedMob(184107, {
     summary = [=[
         Runic Protectors are stone golems located in the Hall of the Keepers in Uldaman: Legacy of Tyr. A few dead ones can be found near Bromach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369328,
@@ -780,7 +768,7 @@ NS.RegisterNamedMob(184107, {
 -- === END: 184107 ===
 
 -- === ENTRY: 184132 ===
--- generated: 6f5a5a4e8d55
+-- generated: c78d4bd72635
 NS.RegisterNamedMob(184132, {
     name = "Earthen Warder (Uldaman: Legacy of Tyr)",
     subtitle = "Earthen",
@@ -794,7 +782,6 @@ NS.RegisterNamedMob(184132, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Warders are earthen located in the Hall of the Keepers in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373662,
@@ -808,7 +795,7 @@ NS.RegisterNamedMob(184132, {
 -- === END: 184132 ===
 
 -- === ENTRY: 184301 ===
--- generated: 3daacb27bdb8
+-- generated: 5a744cfd62ef
 NS.RegisterNamedMob(184301, {
     name = "Cavern Seeker",
     subtitle = "Bat",
@@ -822,7 +809,6 @@ NS.RegisterNamedMob(184301, {
         { "Status", "Killable" },
     },
     summary = [=[Cavern Seeker are bats located in the Hall of the Keepers in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369411,
@@ -836,7 +822,7 @@ NS.RegisterNamedMob(184301, {
 -- === END: 184301 ===
 
 -- === ENTRY: 184300 ===
--- generated: c8588e059b76
+-- generated: fdaf3524da79
 NS.RegisterNamedMob(184300, {
     name = "Ebonstone Golem",
     subtitle = "Stone golem",
@@ -850,7 +836,6 @@ NS.RegisterNamedMob(184300, {
         { "Status", "Killable" },
     },
     summary = [=[Ebonstone Golems are stone golems located in the Hall of the Keepers in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381593,
@@ -866,7 +851,7 @@ NS.RegisterNamedMob(184300, {
 -- === END: 184300 ===
 
 -- === ENTRY: 184131 ===
--- generated: a0c0ea7558f4
+-- generated: 8a8fbf82c08a
 NS.RegisterNamedMob(184131, {
     name = "Earthen Guardian (Uldaman: Legacy of Tyr)",
     subtitle = "Earthen",
@@ -880,7 +865,6 @@ NS.RegisterNamedMob(184131, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Guardians are earthen located in the Earthworks in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382578,
@@ -906,7 +890,7 @@ NS.RegisterNamedMob(184131, {
 -- === END: 184131 ===
 
 -- === ENTRY: 184335 ===
--- generated: f4a882a953d0
+-- generated: 562571343b4e
 NS.RegisterNamedMob(184335, {
     name = "Infinite Agent (Uldaman)",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -921,7 +905,6 @@ NS.RegisterNamedMob(184335, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Agents are infinite dragonspawn located in the Vault of Tyr in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377500,
@@ -963,7 +946,7 @@ NS.RegisterNamedMob(191311, {
 -- === END: 191311 ===
 
 -- === ENTRY: 184581 ===
--- generated: bbb38cdfe1ae
+-- generated: 9116f730e374
 NS.RegisterNamedMob(184581, {
     name = "The Lost Dwarves (Legacy of Tyr)",
     subtitle = "Dwarf",
@@ -979,7 +962,6 @@ NS.RegisterNamedMob(184581, {
     summary = [=[
         The Lost Dwarves, comprising Olaf, Eric "The Swift" and Baelog, is a boss encounter in Uldaman: Legacy of Tyr. Upon being defeated, they turn friendly and subsequently reappear to aid the players at various points in the rest of the dungeon. Both they and Bromach need to be defeated so that the dwarves can open the way from the Map Chamber into the Hall of the Keepers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375924,
@@ -1104,7 +1086,7 @@ NS.RegisterNamedMob(184581, {
 -- === END: 184581 ===
 
 -- === ENTRY: 184124 ===
--- generated: 2b4430e9fd81
+-- generated: 45a5f6e79513
 NS.RegisterNamedMob(184124, {
     name = "Sentinel Talondras",
     subtitle = "Refti",
@@ -1120,7 +1102,6 @@ NS.RegisterNamedMob(184124, {
     summary = [=[
         Sentinel Talondras is a refti boss encounter located in the Hall of the Keepers in Uldaman: Legacy of Tyr.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372716,
@@ -1230,7 +1211,7 @@ NS.RegisterNamedMob(184124, {
 -- === END: 184124 ===
 
 -- === ENTRY: 184023 ===
--- generated: 624c10401bd1
+-- generated: 3257fdd253da
 NS.RegisterNamedMob(184023, {
     name = "Vicious Basilisk",
     subtitle = "Basilisk · Stonevault",
@@ -1247,7 +1228,6 @@ NS.RegisterNamedMob(184023, {
     summary = [=[
         Vicious Basilisks are basilisks located in Uldaman: Legacy of Tyr. Some are the pets of Hulking Berserkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369828,
@@ -1266,7 +1246,7 @@ NS.RegisterNamedMob(184023, {
 -- === END: 184023 ===
 
 -- === ENTRY: 186658 ===
--- generated: 6293cf190e9e
+-- generated: 239f604b8e75
 NS.RegisterNamedMob(186658, {
     name = "Stonevault Geomancer (Uldaman: Legacy of Tyr)",
     subtitle = "Trogg · Stonevault",
@@ -1282,7 +1262,6 @@ NS.RegisterNamedMob(186658, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevault Geomancers are troggs located in the Dig in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369675,
@@ -1303,7 +1282,7 @@ NS.RegisterNamedMob(186658, {
 -- === END: 186658 ===
 
 -- === ENTRY: 186664 ===
--- generated: fff43be764a9
+-- generated: 9c735a99247b
 NS.RegisterNamedMob(186664, {
     name = "Stonevault Ambusher (Uldaman: Legacy of Tyr)",
     subtitle = "Trogg",
@@ -1317,7 +1296,6 @@ NS.RegisterNamedMob(186664, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevault Ambushers are troggs summoned by Bromach in the Map Chamber in Uldaman: Legacy of Tyr.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369696,

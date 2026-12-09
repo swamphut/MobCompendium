@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 101091 ===
--- generated: bc94dab92b99
+-- generated: ed5db3fe5305
 NS.RegisterNamedMob(101091, {
     name = "Echo of Nightmare",
     subtitle = "Haunt · Emerald Nightmare",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(101091, {
         { "Status", "Killable" },
     },
     summary = [=[The Echoes of Nightmare are haunts found in packs of three in the Emerald Dreamway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nightmare Wounds",
@@ -168,7 +167,7 @@ NS.RegisterNamedMob(112690, {
 -- === END: 112690 ===
 
 -- === ENTRY: image_of_xavius ===
--- generated: 2b6a3e51655b
+-- generated: 483dc587697c
 NS.RegisterNamedMob("image_of_xavius", {
     name = "Image of Xavius",
     subtitle = "Projection",
@@ -182,7 +181,6 @@ NS.RegisterNamedMob("image_of_xavius", {
         { "Status", "Killable" },
     },
     summary = [=[Image of Xavius is a satyr projection of Xavius located in Val'sharah and in the Emerald Dreamway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200238,
@@ -299,7 +297,7 @@ NS.RegisterNamedMob(194945, {
 -- === END: 194945 ===
 
 -- === ENTRY: 188540 ===
--- generated: 58f958d58815
+-- generated: ead8479d0544
 NS.RegisterNamedMob(188540, {
     name = "Drenched Rager",
     subtitle = "Air elemental · Primalists",
@@ -315,7 +313,6 @@ NS.RegisterNamedMob(188540, {
         { "Status", "Killable" },
     },
     summary = [=[Drenched Ragers are air elementals located in the Emerald Dreamway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391948,
@@ -357,7 +354,7 @@ NS.RegisterNamedMob(112692, {
 -- === END: 112692 ===
 
 -- === ENTRY: 188357 ===
--- generated: fca5494c44f2
+-- generated: 477649e7154c
 NS.RegisterNamedMob(188357, {
     name = "Freezing Front",
     subtitle = "Ice elemental · Primalists",
@@ -373,7 +370,6 @@ NS.RegisterNamedMob(188357, {
         { "Status", "Killable" },
     },
     summary = [=[Freezing Fronts are ice elementals located in the Emerald Dreamway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375671,
@@ -434,7 +430,7 @@ NS.RegisterNamedMob(107479, {
 -- === END: 107479 ===
 
 -- === ENTRY: 194917 ===
--- generated: 461c921741b6
+-- generated: 6b3c742e31f2
 NS.RegisterNamedMob(194917, {
     name = "Arctic Summoner",
     subtitle = "Primalists",
@@ -447,7 +443,6 @@ NS.RegisterNamedMob(194917, {
         { "Status", "Killable" },
     },
     summary = [=[Arctic Summoners are jungle trolls and night elves located in the Emerald Dreamway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -485,7 +480,7 @@ NS.RegisterNamedMob(194917, {
 -- === END: 194917 ===
 
 -- === ENTRY: 151754 ===
--- generated: e9360cd37c01
+-- generated: 647280f89da2
 NS.RegisterNamedMob(151754, {
     name = "Void Haunt",
     subtitle = "Voidwraith",
@@ -501,7 +496,6 @@ NS.RegisterNamedMob(151754, {
     summary = [=[
         Void Haunts are voidwraiths located in the Emerald Dreamway. They're attacking the sleeping emerald dragons in the area, filling them with Void dreams they may never wake up from. Several drakes have already succumbed to their dreams.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302477,
@@ -526,7 +520,7 @@ NS.RegisterNamedMob(151754, {
 -- === END: 151754 ===
 
 -- === ENTRY: 106222 ===
--- generated: 77f6d708b6e7
+-- generated: b15bed07cef6
 NS.RegisterNamedMob(106222, {
     name = "Witherheart",
     subtitle = "Ancient · Emerald Nightmare",
@@ -541,7 +535,6 @@ NS.RegisterNamedMob(106222, {
         { "Status", "Killable" },
     },
     summary = [=[Witherheart is a Nightmare-corrupted ancient located in Emerald Dreamway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194500,
@@ -596,7 +589,7 @@ NS.RegisterNamedMob(106214, {
 -- === END: 106214 ===
 
 -- === ENTRY: 151755 ===
--- generated: a427c0521b55
+-- generated: 1d8466661760
 NS.RegisterNamedMob(151755, {
     name = "Shadehound (skeletal hound)",
     subtitle = "Skeletal hound",
@@ -610,7 +603,6 @@ NS.RegisterNamedMob(151755, {
         { "Status", "Killable" },
     },
     summary = [=[Shadehounds are void skeletal hounds located in the Emerald Dreamway. They roam in pairs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302475,
@@ -633,7 +625,7 @@ NS.RegisterNamedMob(151755, {
 -- === END: 151755 ===
 
 -- === ENTRY: 151752 ===
--- generated: d61b4b8ee0d1
+-- generated: 231c03582603
 NS.RegisterNamedMob(151752, {
     name = "Voidswarm",
     subtitle = "Fleshbeast",
@@ -647,7 +639,6 @@ NS.RegisterNamedMob(151752, {
         { "Status", "Killable" },
     },
     summary = [=[Voidswarms are void fleshbeasts located in the Emerald Dreamway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302395,
@@ -688,7 +679,7 @@ NS.RegisterNamedMob(106213, {
 -- === END: 106213 ===
 
 -- === ENTRY: 111981 ===
--- generated: 309ae2d1fdd4
+-- generated: 8822348e2853
 NS.RegisterNamedMob(111981, {
     name = "Shadowy Nightmare",
     subtitle = "Mistlurker · Emerald Nightmare",
@@ -706,7 +697,6 @@ NS.RegisterNamedMob(111981, {
     summary = [=[
         Shadowy Nightmares are mistlurkers located in Shala'nir and Wildwood in Val'sharah. They also appear in the Emerald Dreamway.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220242,

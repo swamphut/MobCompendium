@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 157328 ===
--- generated: 51a6bf377ee9
+-- generated: d98a3929ad23
 NS.RegisterNamedMob(157328, {
     name = "Darkmaul Channeler",
     subtitle = "Ogre · Darkmaul",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(157328, {
         { "Status", "Killable" },
     },
     summary = [=[Darkmaul Channelers are ogres located at the Darkmaul Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306458,
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(157328, {
 -- === END: 157328 ===
 
 -- === ENTRY: 153580 ===
--- generated: 57124a041dce
+-- generated: c42db7339554
 NS.RegisterNamedMob(153580, {
     name = "Gor'groth",
     subtitle = "Ogre · Darkmaul",
@@ -55,7 +54,6 @@ NS.RegisterNamedMob(153580, {
 
         Gor'groth and Ravnyr are the final encounter in the Darkmaul Citadel dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305913,
@@ -211,7 +209,7 @@ NS.RegisterNamedMob(153580, {
 -- === END: 153580 ===
 
 -- === ENTRY: 156825 ===
--- generated: ffd30f2443bd
+-- generated: e49ad01e1212
 NS.RegisterNamedMob(156825, {
     name = "Darkmaul Centurion",
     subtitle = "Ogre · Darkmaul",
@@ -226,7 +224,6 @@ NS.RegisterNamedMob(156825, {
         { "Status", "Killable" },
     },
     summary = [=[Darkmaul Centurions are ogres located in the Font of Shadows at the Darkmaul Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306389,
@@ -245,7 +242,7 @@ NS.RegisterNamedMob(156825, {
 -- === END: 156825 ===
 
 -- === ENTRY: 157300 ===
--- generated: 18b03965a522
+-- generated: e79d8bd69f8c
 NS.RegisterNamedMob(157300, {
     name = "Tunk",
     subtitle = "Ogron · Darkmaul",
@@ -264,7 +261,6 @@ NS.RegisterNamedMob(157300, {
 
         As one of Gor'groth top lieutenants, Tunk will stop at nothing to ensure his master's success.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297746,
@@ -329,7 +325,7 @@ NS.RegisterNamedMob(157300, {
 -- === END: 157300 ===
 
 -- === ENTRY: 156821 ===
--- generated: 631a005cd7e3
+-- generated: ffc70fa3138c
 NS.RegisterNamedMob(156821, {
     name = "Darkmaul Shadowcaller",
     subtitle = "Ogre · Darkmaul",
@@ -344,7 +340,6 @@ NS.RegisterNamedMob(156821, {
         { "Status", "Killable" },
     },
     summary = [=[Darkmaul Shadowcallers are ogres located in the Font of Shadows at the Darkmaul Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305913,

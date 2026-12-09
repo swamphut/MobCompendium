@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 37711 ===
--- generated: ac95c4bc5829
+-- generated: 5da2121dcb42
 NS.RegisterNamedMob(37711, {
     name = "Hungering Ghoul",
     subtitle = "Ghoul · Cult of the Damned",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(37711, {
     summary = [=[
         Hungering Ghouls are ghouls found in the Pit of Saron. Two ghouls can be found in groups of four with a Deathwhisper Shadowcaster and a Deathwhisper Torturer southwest of the pit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devour Flesh",
@@ -34,7 +33,7 @@ NS.RegisterNamedMob(37711, {
 -- === END: 37711 ===
 
 -- === ENTRY: 36879 ===
--- generated: 1201c86c5b59
+-- generated: adefc2758a1c
 NS.RegisterNamedMob(36879, {
     name = "Plagueborn Horror",
     subtitle = "Plague eruptor · Scourge",
@@ -51,7 +50,6 @@ NS.RegisterNamedMob(36879, {
     summary = [=[
         Plagueborn Horror are plague eruptors found in the Pit of Saron. They can be found moving several parts of abominations to Krick and Ick.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70274,
@@ -77,7 +75,7 @@ NS.RegisterNamedMob(36879, {
 -- === END: 36879 ===
 
 -- === ENTRY: 36477 ===
--- generated: be0415e89b4f
+-- generated: 39e826a62be4
 NS.RegisterNamedMob(36477, {
     name = "Krick and Ick",
     subtitle = "Named Creature",
@@ -96,7 +94,6 @@ NS.RegisterNamedMob(36477, {
 
         Their death is the objective of the Frozen Halls storyline quest Deliverance from the Pit (Alliance) / (Horde).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mighty Kick",
@@ -227,7 +224,7 @@ NS.RegisterNamedMob(36477, {
 -- === END: 36477 ===
 
 -- === ENTRY: forgemaster_garfrost ===
--- generated: 5356fdc7c997
+-- generated: 5f9eb8c46bb8
 NS.RegisterNamedMob("forgemaster_garfrost", {
     name = "Forgemaster Garfrost",
     subtitle = "Flesh giant",
@@ -247,7 +244,6 @@ NS.RegisterNamedMob("forgemaster_garfrost", {
 
         During the Scourge resurgence, Garfrost was one of the undead forces reanimated by Mawsworn kyrian in Malykriss: The Vile Hold in Icecrown. Later, adventurers of both the Alliance and the Horde were sent by the Argent Crusade to kill him once again.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Permafrost",
@@ -365,7 +361,7 @@ NS.RegisterNamedMob("forgemaster_garfrost", {
 -- === END: forgemaster_garfrost ===
 
 -- === ENTRY: 36886 ===
--- generated: 0a40ba8ecedc
+-- generated: 8b30e3b8f144
 NS.RegisterNamedMob(36886, {
     name = "Geist Ambusher",
     subtitle = "Geist · Scourge",
@@ -382,7 +378,6 @@ NS.RegisterNamedMob(36886, {
     summary = [=[
         Geist Ambushers are geists found in the Pit of Saron. They spawn only after your party kills Forgemaster Garfrost. After which, on the path between Garfrost and the hill leading up to the cave, a group of freed slaves will annouce they plan on attacking the Scourgelord's location. These ambushers jump off a ledge and attack the group of freed slaves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69504,
@@ -396,7 +391,7 @@ NS.RegisterNamedMob(36886, {
 -- === END: 36886 ===
 
 -- === ENTRY: 116827 ===
--- generated: 4ffa2f6ebab2
+-- generated: aafc64f548e7
 NS.RegisterNamedMob(116827, {
     name = "Andjor Dragontamer",
     subtitle = "Vrykul · Sveldrek",
@@ -413,7 +408,6 @@ NS.RegisterNamedMob(116827, {
     summary = [=[
         Andjor Dragontamer is a vrykul located in Pit of Saron. He is the leader of the Sveldrek group of vrykul and rides the Sveldrek Broodmother.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239989,
@@ -462,7 +456,7 @@ NS.RegisterNamedMob(36796, {
 -- === END: 36796 ===
 
 -- === ENTRY: 257190 ===
--- generated: cc1201056fda
+-- generated: ef05e3cb1693
 NS.RegisterNamedMob(257190, {
     name = "Iceborn Proto-Drake",
     subtitle = "Proto-dragon · Scourge",
@@ -482,7 +476,6 @@ NS.RegisterNamedMob(257190, {
 
         Two drakes served as mounts for Ymirjar Skycallers south of the pit along the path to Forgemaster Garfrost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1278986,
@@ -508,7 +501,7 @@ NS.RegisterNamedMob(257190, {
 -- === END: 257190 ===
 
 -- === ENTRY: 36841 ===
--- generated: 2b77cdc788db
+-- generated: bdbc7db93a4c
 NS.RegisterNamedMob(36841, {
     name = "Fallen Warrior",
     subtitle = "Skeleton · Scourge",
@@ -524,7 +517,6 @@ NS.RegisterNamedMob(36841, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Warriors are skeletons found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61044,
@@ -550,7 +542,7 @@ NS.RegisterNamedMob(36841, {
 -- === END: 36841 ===
 
 -- === ENTRY: 36874 ===
--- generated: ea21a74f2071
+-- generated: b3f0ee5ec429
 NS.RegisterNamedMob(36874, {
     name = "Disturbed Glacial Revenant",
     subtitle = "Ice revenant",
@@ -566,7 +558,6 @@ NS.RegisterNamedMob(36874, {
     summary = [=[
         Disturbed Glacial Revenants are ice revenants found in the cave leading to Scourgelord's Command in heroic mode Pit of Saron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Avalanche",
@@ -583,7 +574,7 @@ NS.RegisterNamedMob(36874, {
 -- === END: 36874 ===
 
 -- === ENTRY: 37713 ===
--- generated: 4b4ce7d82617
+-- generated: bf17c277e217
 NS.RegisterNamedMob(37713, {
     name = "Deathwhisper Torturer",
     subtitle = "Cult of the Damned",
@@ -598,7 +589,6 @@ NS.RegisterNamedMob(37713, {
     summary = [=[
         Deathwhisper Torturers are orcs and ice trolls found in the Pit of Saron. They are accompanied by a Deathwhisper Shadowcaster and two Hungering Ghouls southwest of the pit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Agony",
@@ -619,7 +609,7 @@ NS.RegisterNamedMob(37713, {
 -- === END: 37713 ===
 
 -- === ENTRY: 37712 ===
--- generated: dbb38c23785c
+-- generated: 39de31d69799
 NS.RegisterNamedMob(37712, {
     name = "Deathwhisper Shadowcaster",
     subtitle = "Undead · Cult of the Damned",
@@ -636,7 +626,6 @@ NS.RegisterNamedMob(37712, {
     summary = [=[
         Deathwhisper Shadowcasters can be found in the Pit of Saron. They are accompanied by a Deathwhisper Torturer and two Hungering Ghouls southwest of the pit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70386,
@@ -656,7 +645,7 @@ NS.RegisterNamedMob(37712, {
 -- === END: 37712 ===
 
 -- === ENTRY: 252563 ===
--- generated: b87ad2989327
+-- generated: 6a9dff702ff9
 NS.RegisterNamedMob(252563, {
     name = "Dreadpulse Lich",
     subtitle = "Lich · Scourge",
@@ -671,7 +660,6 @@ NS.RegisterNamedMob(252563, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadpulse Liches are liches found in the Pit of Saron. They can see through stealth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258804,
@@ -697,7 +685,7 @@ NS.RegisterNamedMob(252563, {
 -- === END: 252563 ===
 
 -- === ENTRY: 252567 ===
--- generated: cab41e2f2601
+-- generated: 917ed4472b5c
 NS.RegisterNamedMob(252567, {
     name = "Gloombound Shadebringer",
     subtitle = "Maldraxxi skeleton · Scourge",
@@ -712,7 +700,6 @@ NS.RegisterNamedMob(252567, {
         { "Status", "Killable" },
     },
     summary = [=[Gloombound Shadebringers are Maldraxxi skeletons found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258431,
@@ -726,7 +713,7 @@ NS.RegisterNamedMob(252567, {
 -- === END: 252567 ===
 
 -- === ENTRY: 252559 ===
--- generated: e085d17523cd
+-- generated: 7be40c0e17bd
 NS.RegisterNamedMob(252559, {
     name = "Leaping Geist",
     subtitle = "Geist · Scourge",
@@ -741,7 +728,6 @@ NS.RegisterNamedMob(252559, {
         { "Status", "Killable" },
     },
     summary = [=[Leaping Geists are geists found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258464,
@@ -778,7 +764,7 @@ NS.RegisterNamedMob(252557, {
 -- === END: 252557 ===
 
 -- === ENTRY: 252551 ===
--- generated: 403972c6b58a
+-- generated: 0f1471051f8a
 NS.RegisterNamedMob(252551, {
     name = "Deathwhisper Necrolyte",
     subtitle = "Maldraxxi skeleton · Scourge",
@@ -795,7 +781,6 @@ NS.RegisterNamedMob(252551, {
     summary = [=[
         Deathwhisper Necrolytes are Maldraxxi skeletons found in the Pit of Saron. They are found along with Arcanist Cadavers and Risen Soldiers, which can only be killed by killing the Necrolyte.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1277258,
@@ -814,7 +799,7 @@ NS.RegisterNamedMob(252551, {
 -- === END: 252551 ===
 
 -- === ENTRY: 252603 ===
--- generated: 53ef9ec78bfd
+-- generated: edb5566c6d18
 NS.RegisterNamedMob(252603, {
     name = "Arcanist Cadaver",
     subtitle = "Skeleton · Scourge",
@@ -831,7 +816,6 @@ NS.RegisterNamedMob(252603, {
     summary = [=[
         Arcanist Cadavers are skeletons found alongside Deathwhisper Necrolytes in the Pit of Saron. They have 1 health, but can only be killed by killing the Necrolyte.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258456,
@@ -850,7 +834,7 @@ NS.RegisterNamedMob(252603, {
 -- === END: 252603 ===
 
 -- === ENTRY: 252555 ===
--- generated: ae90ba676678
+-- generated: 4a8afc93a763
 NS.RegisterNamedMob(252555, {
     name = "Lumbering Plaguehorror",
     subtitle = "Plague eruptor · Scourge",
@@ -865,7 +849,6 @@ NS.RegisterNamedMob(252555, {
         { "Status", "Killable" },
     },
     summary = [=[Lumbering Plaguehorrors are plague eruptors found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258469,
@@ -893,7 +876,7 @@ NS.RegisterNamedMob(252555, {
 -- === END: 252555 ===
 
 -- === ENTRY: 252564 ===
--- generated: 976048a0ae15
+-- generated: a6019377d29b
 NS.RegisterNamedMob(252564, {
     name = "Glacieth",
     subtitle = "Ice revenant",
@@ -909,7 +892,6 @@ NS.RegisterNamedMob(252564, {
     summary = [=[
         Glacieth is an ice revenant found inside the tunnel leading to Scourgelord Tyrannus in the Pit of Saron. Killing it will stop the ice chunks from falling down in the tunnel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1259188,
@@ -1113,7 +1095,7 @@ NS.RegisterNamedMob("scourgelord_tyrannus", {
 -- === END: scourgelord_tyrannus ===
 
 -- === ENTRY: 116828 ===
--- generated: e1bdf7d22f6b
+-- generated: f7d4718f0fe6
 NS.RegisterNamedMob(116828, {
     name = "Sveldrek Broodmother",
     subtitle = "Frost wyrm · Sveldrek",
@@ -1127,7 +1109,6 @@ NS.RegisterNamedMob(116828, {
         { "Location", "Pit of Saron" },
     },
     summary = [=[Sveldrek Broodmother is a frost wyrm found in Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239977,
@@ -1168,7 +1149,7 @@ NS.RegisterNamedMob(116798, {
 -- === END: 116798 ===
 
 -- === ENTRY: 36896 ===
--- generated: 026d513f99f7
+-- generated: 863c6f118cb6
 NS.RegisterNamedMob(36896, {
     name = "Stonespine Gargoyle",
     subtitle = "Gargoyle · Scourge",
@@ -1185,7 +1166,6 @@ NS.RegisterNamedMob(36896, {
     summary = [=[
         Stonespine Gargoyles are gargoyles found in the Pit of Saron in and around the pit itself. The gargoyles do not start out attackable. They must first drag-and-drop slaves of the opposite faction before they can be attacked or aggroed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69520,
@@ -1227,7 +1207,7 @@ NS.RegisterNamedMob(36881, {
 -- === END: 36881 ===
 
 -- === ENTRY: 116779 ===
--- generated: a460d61534ef
+-- generated: f0c80f0248ca
 NS.RegisterNamedMob(116779, {
     name = "Sveldrek Tamer",
     subtitle = "Vrykul · Sveldrek",
@@ -1242,7 +1222,6 @@ NS.RegisterNamedMob(116779, {
         { "Status", "Killable" },
     },
     summary = [=[Sveldrek Tamers are vrykul located in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237616,
@@ -1256,7 +1235,7 @@ NS.RegisterNamedMob(116779, {
 -- === END: 116779 ===
 
 -- === ENTRY: 36830 ===
--- generated: 067f9b3d897e
+-- generated: e4fa231736b0
 NS.RegisterNamedMob(36830, {
     name = "Wrathbone Laborer",
     subtitle = "Skeleton",
@@ -1272,7 +1251,6 @@ NS.RegisterNamedMob(36830, {
     summary = [=[
         Wrathbone Laborers can be found in the Pit of Saron. They can be pulled solo and will keep healers/ranged occupied with Blinding Dirt while pounding the tank.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70302,
@@ -1321,7 +1299,7 @@ NS.RegisterNamedMob(116783, {
 -- === END: 116783 ===
 
 -- === ENTRY: 36842 ===
--- generated: 13ef8e438cf8
+-- generated: b9bb4020e46e
 NS.RegisterNamedMob(36842, {
     name = "Wrathbone Coldwraith",
     subtitle = "Skeletal mage · Scourge",
@@ -1336,7 +1314,6 @@ NS.RegisterNamedMob(36842, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathbone Coldwraiths are skeletal mages found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69573,
@@ -1355,7 +1332,7 @@ NS.RegisterNamedMob(36842, {
 -- === END: 36842 ===
 
 -- === ENTRY: 252558 ===
--- generated: bd20fd31ac81
+-- generated: d94a3262e5f2
 NS.RegisterNamedMob(252558, {
     name = "Rotting Ghoul (Pit of Saron)",
     subtitle = "Ghoul · Scourge",
@@ -1370,7 +1347,6 @@ NS.RegisterNamedMob(252558, {
         { "Status", "Killable" },
     },
     summary = [=[Rotting Ghouls are ghouls found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258458,
@@ -1386,7 +1362,7 @@ NS.RegisterNamedMob(252558, {
 -- === END: 252558 ===
 
 -- === ENTRY: 252565 ===
--- generated: 2901bccb858c
+-- generated: 1c0f49b27d30
 NS.RegisterNamedMob(252565, {
     name = "Wrathbone Enforcer",
     subtitle = "Maldraxxi skeleton · Scourge",
@@ -1401,7 +1377,6 @@ NS.RegisterNamedMob(252565, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathbone Enforcers are Maldraxxi skeletons found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258435,
@@ -1422,7 +1397,7 @@ NS.RegisterNamedMob(252565, {
 -- === END: 252565 ===
 
 -- === ENTRY: 252561 ===
--- generated: 0794af1d483e
+-- generated: 1b0499263781
 NS.RegisterNamedMob(252561, {
     name = "Quarry Tormentor",
     subtitle = "Maldraxxi skeleton · Scourge",
@@ -1437,7 +1412,6 @@ NS.RegisterNamedMob(252561, {
         { "Status", "Killable" },
     },
     summary = [=[Quarry Tormentors are Maldraxxi skeletons found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258434,
@@ -1458,7 +1432,7 @@ NS.RegisterNamedMob(252561, {
 -- === END: 252561 ===
 
 -- === ENTRY: 252602 ===
--- generated: 460a5c6ccb87
+-- generated: 0530131cb624
 NS.RegisterNamedMob(252602, {
     name = "Risen Soldier (Pit of Saron)",
     subtitle = "Skeleton · Scourge",
@@ -1475,7 +1449,6 @@ NS.RegisterNamedMob(252602, {
     summary = [=[
         Risen Soldiers are skeletons found alongside Deathwhisper Necrolytes in the Pit of Saron. They have 1 health, but can only be killed by killing the Necrolyte.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258451,
@@ -1494,7 +1467,7 @@ NS.RegisterNamedMob(252602, {
 -- === END: 252602 ===
 
 -- === ENTRY: 252606 ===
--- generated: d6da01aa289b
+-- generated: 3d4c1c8877ce
 NS.RegisterNamedMob(252606, {
     name = "Plungetalon Gargoyle",
     subtitle = "Gargoyle · Scourge",
@@ -1510,7 +1483,6 @@ NS.RegisterNamedMob(252606, {
         { "Status", "Killable" },
     },
     summary = [=[Plungetalon Gargoyles are gargoyles found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258997,
@@ -1538,7 +1510,7 @@ NS.RegisterNamedMob(252606, {
 -- === END: 252606 ===
 
 -- === ENTRY: 252566 ===
--- generated: b91e8ae1a0c2
+-- generated: a5e291d79b04
 NS.RegisterNamedMob(252566, {
     name = "Rimebone Coldwraith",
     subtitle = "Maldraxxi skeleton · Scourge",
@@ -1553,7 +1525,6 @@ NS.RegisterNamedMob(252566, {
         { "Status", "Killable" },
     },
     summary = [=[Rimebone Coldwraiths are Maldraxxi skeletons found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258436,
@@ -1574,7 +1545,7 @@ NS.RegisterNamedMob(252566, {
 -- === END: 252566 ===
 
 -- === ENTRY: 255037 ===
--- generated: 5a1d42e85433
+-- generated: 63f49b4424a0
 NS.RegisterNamedMob(255037, {
     name = "Shade of Krick",
     subtitle = "Projection · Scourge",
@@ -1589,7 +1560,6 @@ NS.RegisterNamedMob(255037, {
         { "Status", "Killable" },
     },
     summary = [=[Shades of Krick are projections summoned during the Ick and Krick encounter in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1271678,
@@ -1612,7 +1582,7 @@ NS.RegisterNamedMob(255037, {
 -- === END: 255037 ===
 
 -- === ENTRY: 254684 ===
--- generated: 181265398645
+-- generated: 61f15e57ca36
 NS.RegisterNamedMob(254684, {
     name = "Rotling",
     subtitle = "Ghoul · Scourge",
@@ -1629,7 +1599,6 @@ NS.RegisterNamedMob(254684, {
     summary = [=[
         Rotlings are ghouls summoned during the Scourgelord Tyrannus encounter at the Scourgelord's Command in the Pit of Saron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1262929,
@@ -1645,7 +1614,7 @@ NS.RegisterNamedMob(254684, {
 -- === END: 254684 ===
 
 -- === ENTRY: 254691 ===
--- generated: a1a16d930f13
+-- generated: 40203bd624d9
 NS.RegisterNamedMob(254691, {
     name = "Scourge Plaguespreader",
     subtitle = "Abomination leftover · Scourge",
@@ -1662,7 +1631,6 @@ NS.RegisterNamedMob(254691, {
     summary = [=[
         Scourge Plaguespreaders are abomination leftovers summoned during the Scourgelord Tyrannus encounter at the Scourgelord's Command in the Pit of Saron on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1262997,
@@ -1704,7 +1672,7 @@ NS.RegisterNamedMob(36907, {
 -- === END: 36907 ===
 
 -- === ENTRY: 31260 ===
--- generated: 9aa0712ca28b
+-- generated: b7a08dc7cefb
 NS.RegisterNamedMob(31260, {
     name = "Ymirjar Skycaller",
     subtitle = "Frost vrykul · Ymirjar",
@@ -1721,7 +1689,6 @@ NS.RegisterNamedMob(31260, {
     summary = [=[
         Ymirjar Skycallers can be found in the Pit of Saron in Icecrown Citadel. Two skycallers are mounted astride their personal Iceborn Proto-Drakes pathing along the southern lip of the pit toward Forgemaster Garfrost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70292,
@@ -1752,7 +1719,7 @@ NS.RegisterNamedMob(31260, {
 -- === END: 31260 ===
 
 -- === ENTRY: 36893 ===
--- generated: 6b253bd8fa48
+-- generated: 279ca00fe17c
 NS.RegisterNamedMob(36893, {
     name = "Ymirjar Flamebearer",
     subtitle = "Vargul · Ymirjar",
@@ -1769,7 +1736,6 @@ NS.RegisterNamedMob(36893, {
     summary = [=[
         Ymirjar Flamebearers are vargul found in the Pit of Saron on the path leading to Scourgelord's Command. They are summoned by the Ymirjar Deathbringer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69583,
@@ -1844,7 +1810,7 @@ NS.RegisterNamedMob(36877, {
 -- === END: 36877 ===
 
 -- === ENTRY: 36840 ===
--- generated: 55e601c533b9
+-- generated: 76bc5727736c
 NS.RegisterNamedMob(36840, {
     name = "Ymirjar Wrathbringer",
     subtitle = "Vargul · Ymirjar",
@@ -1861,7 +1827,6 @@ NS.RegisterNamedMob(36840, {
     summary = [=[
         Ymirjar Wrathbringers are vargul found in the Pit of Saron in Icecrown Citadel on the path leading to Scourgelord's Command. They are summoned by the Ymirjar Deathbringer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69603,
@@ -1898,7 +1863,7 @@ NS.RegisterNamedMob(37729, {
 -- === END: 37729 ===
 
 -- === ENTRY: 37728 ===
--- generated: e52d33cb86a4
+-- generated: b985c9161b33
 NS.RegisterNamedMob(37728, {
     name = "Wrathbone Sorcerer",
     subtitle = "Skeleton · Scourge",
@@ -1913,7 +1878,6 @@ NS.RegisterNamedMob(37728, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathbone Sorcerers are skeletons found in the Pit of Saron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70388,
@@ -1934,7 +1898,7 @@ NS.RegisterNamedMob(37728, {
 -- === END: 37728 ===
 
 -- === ENTRY: 252610 ===
--- generated: 2e8f900790a6
+-- generated: 3affec44c4d8
 NS.RegisterNamedMob(252610, {
     name = "Ymirjar Graveblade",
     subtitle = "Vrykul · Scourge, Ymirjar",
@@ -1951,7 +1915,6 @@ NS.RegisterNamedMob(252610, {
     summary = [=[
         Ymirjar Graveblades are vrykul found in the Pit of Saron. They can see through stealth. Some of them ride on or have Iceborn Proto-Drakes at their side.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1278963,

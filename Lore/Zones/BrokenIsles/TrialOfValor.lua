@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 114537 ===
--- generated: b19bb927ab2d
+-- generated: 839d4e0a0082
 NS.RegisterNamedMob(114537, {
     name = "Helya (Trial of Valor tactics)",
     subtitle = "Val'kyr",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(114537, {
         { "Status", "Killable" },
     },
     summary = [=[Helya is the final boss in Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stage One: Low Tide",
@@ -409,7 +408,7 @@ NS.RegisterNamedMob(114537, {
 -- === END: 114537 ===
 
 -- === ENTRY: 116335 ===
--- generated: 072459b4839d
+-- generated: 28da6033eee0
 NS.RegisterNamedMob(116335, {
     name = "Helarjar Mistwatcher",
     subtitle = "Kvaldir · Helarjar",
@@ -424,7 +423,6 @@ NS.RegisterNamedMob(116335, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Mistwatchers are kvaldir located in the Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228854,
@@ -443,7 +441,7 @@ NS.RegisterNamedMob(116335, {
 -- === END: 116335 ===
 
 -- === ENTRY: 114547 ===
--- generated: 6fb1700be59f
+-- generated: a17b13188225
 NS.RegisterNamedMob(114547, {
     name = "Ancient Bonethrall",
     subtitle = "Skeletal vrykul",
@@ -457,7 +455,6 @@ NS.RegisterNamedMob(114547, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Bonethralls are skeletal vrykul located in Haustvald in the Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228609,
@@ -487,7 +484,7 @@ NS.RegisterNamedMob(114547, {
 -- === END: 114547 ===
 
 -- === ENTRY: 114539 ===
--- generated: 867b23337380
+-- generated: 908899348c19
 NS.RegisterNamedMob(114539, {
     name = "Kvaldir Reefcaller",
     subtitle = "Kvaldir",
@@ -502,7 +499,6 @@ NS.RegisterNamedMob(114539, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Reefcallers are kvaldir located in Haustvald in the Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228373,
@@ -521,7 +517,7 @@ NS.RegisterNamedMob(114539, {
 -- === END: 114539 ===
 
 -- === ENTRY: 114532 ===
--- generated: 07fa8ff44b38
+-- generated: a2b566f832a3
 NS.RegisterNamedMob(114532, {
     name = "Bonespeaker Soulbinder",
     subtitle = "Vrykul · Bonespeakers",
@@ -536,7 +532,6 @@ NS.RegisterNamedMob(114532, {
         { "Status", "Killable" },
     },
     summary = [=[Bonespeaker Soulbinders are vrykul located in Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228395,
@@ -575,7 +570,7 @@ NS.RegisterNamedMob("gripping_tentacle", {
 -- === END: gripping_tentacle ===
 
 -- === ENTRY: 114813 ===
--- generated: b6c32d5c5222
+-- generated: d2ee9f7fee29
 NS.RegisterNamedMob(114813, {
     name = "Kvaldir Tide Witch",
     subtitle = "Kvaldir · Helarjar",
@@ -590,7 +585,6 @@ NS.RegisterNamedMob(114813, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Tide Witches are kvaldir located in Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228868,
@@ -867,7 +861,7 @@ NS.RegisterNamedMob(114263, {
 -- === END: 114263 ===
 
 -- === ENTRY: 114538 ===
--- generated: 1ceceba3cbee
+-- generated: 7da7dbdea747
 NS.RegisterNamedMob(114538, {
     name = "Kvaldir Spiritrender",
     subtitle = "Kvaldir",
@@ -882,7 +876,6 @@ NS.RegisterNamedMob(114538, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Spiritrenders are kvaldir located in Haustvald in the Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228321,
@@ -901,7 +894,7 @@ NS.RegisterNamedMob(114538, {
 -- === END: 114538 ===
 
 -- === ENTRY: 114932 ===
--- generated: f50d7a2c19d0
+-- generated: 80eeea5b9edd
 NS.RegisterNamedMob(114932, {
     name = "Deepbrine Monstrosity",
     subtitle = "Unbound water elemental",
@@ -915,7 +908,6 @@ NS.RegisterNamedMob(114932, {
         { "Status", "Killable" },
     },
     summary = [=[Deepbrine Monstrosities are unbound water elementals located in Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228889,
@@ -945,7 +937,7 @@ NS.RegisterNamedMob(114932, {
 -- === END: 114932 ===
 
 -- === ENTRY: 114922 ===
--- generated: e7318e7af17e
+-- generated: fdc568d0423c
 NS.RegisterNamedMob(114922, {
     name = "Dark Seraph",
     subtitle = "Val'kyr · Helarjar",
@@ -960,7 +952,6 @@ NS.RegisterNamedMob(114922, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Seraphs are Val'kyr located in Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228875,
@@ -1002,7 +993,7 @@ NS.RegisterNamedMob(114811, {
 -- === END: 114811 ===
 
 -- === ENTRY: 114553 ===
--- generated: ef560514ef38
+-- generated: d56f6b1dbeb7
 NS.RegisterNamedMob(114553, {
     name = "Bilewater Slime (Trial of Valor)",
     subtitle = "Ooze",
@@ -1016,7 +1007,6 @@ NS.RegisterNamedMob(114553, {
         { "Status", "Killable" },
     },
     summary = [=[Bilewater Slimes are oozes summoned by Helya at Helya's Throne in the Trial of Valor raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 227990,
@@ -1032,7 +1022,7 @@ NS.RegisterNamedMob(114553, {
 -- === END: 114553 ===
 
 -- === ENTRY: 114709 ===
--- generated: 1ee4fd5dd3b2
+-- generated: 9f881c9a20dc
 NS.RegisterNamedMob(114709, {
     name = "Grimelord",
     subtitle = "Flesh giant · Helarjar",
@@ -1047,7 +1037,6 @@ NS.RegisterNamedMob(114709, {
         { "Status", "Killable" },
     },
     summary = [=[Grimelords are flesh giants summoned by Helya at Helya's Throne in the Trial of Valor raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228519,
@@ -1080,7 +1069,7 @@ NS.RegisterNamedMob(114709, {
 -- === END: 114709 ===
 
 -- === ENTRY: 114809 ===
--- generated: 8476e02cd21e
+-- generated: 7468ac2fdb38
 NS.RegisterNamedMob(114809, {
     name = "Night Watch Mariner (Trial of Valor)",
     subtitle = "Kvaldir · Helarjar",
@@ -1095,7 +1084,6 @@ NS.RegisterNamedMob(114809, {
         { "Status", "Killable" },
     },
     summary = [=[Night Watch Mariners are kvaldir summoned by Helya at Helya's Throne in the Trial of Valor raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228611,
@@ -1128,7 +1116,7 @@ NS.RegisterNamedMob(114809, {
 -- === END: 114809 ===
 
 -- === ENTRY: 114568 ===
--- generated: 2818897b82c8
+-- generated: e2df2fac9877
 NS.RegisterNamedMob(114568, {
     name = "Decaying Minion",
     subtitle = "Skeletal vrykul · Helarjar",
@@ -1145,7 +1133,6 @@ NS.RegisterNamedMob(114568, {
     summary = [=[
         Decaying Minions are skeletal vrykul summoned by Helya at Helya's Throne in the Trial of Valor raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228121,
@@ -1169,7 +1156,7 @@ NS.RegisterNamedMob(114568, {
 -- === END: 114568 ===
 
 -- === ENTRY: 114923 ===
--- generated: d065c1283144
+-- generated: 98fde45ae377
 NS.RegisterNamedMob(114923, {
     name = "Shatterbone Skeleton",
     subtitle = "Skeleton · Helarjar",
@@ -1184,7 +1171,6 @@ NS.RegisterNamedMob(114923, {
         { "Status", "Killable" },
     },
     summary = [=[Shatterbone Skeletons are vrykul skeletons located in Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228845,
@@ -1200,7 +1186,7 @@ NS.RegisterNamedMob(114923, {
 -- === END: 114923 ===
 
 -- === ENTRY: 114548 ===
--- generated: ca0a044feed7
+-- generated: 43ea4af7f9ea
 NS.RegisterNamedMob(114548, {
     name = "Rotsoul Giant",
     subtitle = "Flesh giant",
@@ -1215,7 +1201,6 @@ NS.RegisterNamedMob(114548, {
         { "Status", "Killable" },
     },
     summary = [=[Rotsoul Giants are flesh giants located in Haustvald in the Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228388,
@@ -1229,7 +1214,7 @@ NS.RegisterNamedMob(114548, {
 -- === END: 114548 ===
 
 -- === ENTRY: 114546 ===
--- generated: 41f1b202a674
+-- generated: 2f98890e176f
 NS.RegisterNamedMob(114546, {
     name = "Risen Bonethrall",
     subtitle = "Skeletal vrykul",
@@ -1243,7 +1228,6 @@ NS.RegisterNamedMob(114546, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Bonethralls are skeletal vrykul located in Haustvald in the Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228305,
@@ -1257,7 +1241,7 @@ NS.RegisterNamedMob(114546, {
 -- === END: 114546 ===
 
 -- === ENTRY: 114996 ===
--- generated: b2e79e386d31
+-- generated: 7d0ec7eda9d1
 NS.RegisterNamedMob(114996, {
     name = "Valarjar Runebearer",
     subtitle = "Vrykul · Valarjar",
@@ -1274,7 +1258,6 @@ NS.RegisterNamedMob(114996, {
     summary = [=[
         Valarjar Runebearers are vrykul summoned by Odyn at the Hall of Glory in the Trial of Valor raid. They are each branded with a specific rune.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 227490,
@@ -1335,7 +1318,7 @@ NS.RegisterNamedMob(114996, {
 -- === END: 114996 ===
 
 -- === ENTRY: 114881 ===
--- generated: 45fa020416f3
+-- generated: 22d7ba3516e3
 NS.RegisterNamedMob(114881, {
     name = "Striking Tentacle (Trial of Valor)",
     subtitle = "Tentacle",
@@ -1349,7 +1332,6 @@ NS.RegisterNamedMob(114881, {
         { "Status", "Killable" },
     },
     summary = [=[Striking Tentacles are tentacles summoned by Helya at Helya's Throne in the Trial of Valor raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228730,

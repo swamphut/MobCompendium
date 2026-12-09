@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18700 ===
--- generated: 4880b8abff85
+-- generated: 46848931a491
 NS.RegisterNamedMob(18700, {
     name = "Reanimated Bones",
     subtitle = "Skeleton",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(18700, {
         { "Status", "Killable" },
     },
     summary = [=[Reanimated Bones are skeletons located in the Auchenai Crypts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13584,
@@ -39,7 +38,7 @@ NS.RegisterNamedMob(18700, {
 -- === END: 18700 ===
 
 -- === ENTRY: 18495 ===
--- generated: 91653eaa5dd5
+-- generated: 151906aa6fab
 NS.RegisterNamedMob(18495, {
     name = "Auchenai Vindicator",
     subtitle = "Draenei · Auchenai",
@@ -54,7 +53,6 @@ NS.RegisterNamedMob(18495, {
         { "Status", "Killable" },
     },
     summary = [=[Auchenai Vindicators are Auchenai draenei found in Auchenai Crypts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17439,
@@ -112,7 +110,7 @@ NS.RegisterNamedMob(18495, {
 -- === END: 18495 ===
 
 -- === ENTRY: 18371 ===
--- generated: 0413611fade7
+-- generated: b30b61b650be
 NS.RegisterNamedMob(18371, {
     name = "Shirrak the Dead Watcher",
     subtitle = "Named Creature",
@@ -126,7 +124,6 @@ NS.RegisterNamedMob(18371, {
     summary = [=[
         Shirrak the Dead Watcher is the first boss of the Auchenai Crypts in Auchindoun. He is located at the end of the Bridge of Souls. Though he looks like an observer, he is actually an undead construct created by Exarch Maladaar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Inhibit Magic",
@@ -235,7 +232,7 @@ NS.RegisterNamedMob(18371, {
 -- === END: 18371 ===
 
 -- === ENTRY: 18503 ===
--- generated: 9f4fccac4773
+-- generated: ebbe0ce670c6
 NS.RegisterNamedMob(18503, {
     name = "Phantasmal Possessor",
     subtitle = "Draenei",
@@ -250,7 +247,6 @@ NS.RegisterNamedMob(18503, {
     summary = [=[
         Phantasmal Possessors are draenei ghosts summoned by Auchenai Monks, Auchenai Soulpriests and Auchenai Vindicators in Auchenai Crypts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32830,
@@ -290,7 +286,7 @@ NS.RegisterNamedMob(18498, {
 -- === END: 18498 ===
 
 -- === ENTRY: 18524 ===
--- generated: 8f5c22f514dc
+-- generated: 6580f62fb42e
 NS.RegisterNamedMob(18524, {
     name = "Angered Skeleton",
     subtitle = "Skeleton",
@@ -304,7 +300,6 @@ NS.RegisterNamedMob(18524, {
         { "Status", "Killable" },
     },
     summary = [=[Angered Skeletons are skeletons found in Auchenai Crypts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32886,
@@ -349,7 +344,7 @@ NS.RegisterNamedMob(18521, {
 -- === END: 18521 ===
 
 -- === ENTRY: 18373 ===
--- generated: 910159f3f034
+-- generated: d53d27277525
 NS.RegisterNamedMob(18373, {
     name = "Exarch Maladaar (tactics)",
     subtitle = "Draenei · Auchenai",
@@ -368,7 +363,6 @@ NS.RegisterNamedMob(18373, {
 
         After his death, the naaru D'ore appears and redeems his spirit that eventually appears to Greatfather Aldrimus and thanks him for having him killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ribbon of Souls",
@@ -477,7 +471,7 @@ NS.RegisterNamedMob(18373, {
 -- === END: 18373 ===
 
 -- === ENTRY: 18558 ===
--- generated: 388bc4a6ad89
+-- generated: b259c25ea97a
 NS.RegisterNamedMob(18558, {
     name = "Phasing Sorcerer",
     subtitle = "Draenei",
@@ -490,7 +484,6 @@ NS.RegisterNamedMob(18558, {
         { "Location", "Auchenai Crypts" },
     },
     summary = [=[Phasing Sorcerers are draenei ghosts located in the Auchenai Crypts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15744,
@@ -516,7 +509,7 @@ NS.RegisterNamedMob(18558, {
 -- === END: 18558 ===
 
 -- === ENTRY: 18497 ===
--- generated: 1a796026e3c4
+-- generated: 356324180803
 NS.RegisterNamedMob(18497, {
     name = "Auchenai Monk",
     subtitle = "Draenei · Auchenai",
@@ -531,7 +524,6 @@ NS.RegisterNamedMob(18497, {
         { "Status", "Killable" },
     },
     summary = [=[Auchenai Monks are draenei of the Auchenai found in the Auchenai Crypts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32846,
@@ -597,7 +589,7 @@ NS.RegisterNamedMob(18497, {
 -- === END: 18497 ===
 
 -- === ENTRY: 18506 ===
--- generated: 9636dfeb4a1d
+-- generated: 4bd492f4f4e1
 NS.RegisterNamedMob(18506, {
     name = "Raging Soul",
     subtitle = "Draenei",
@@ -611,7 +603,6 @@ NS.RegisterNamedMob(18506, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Souls are draenei souls that can be found in Auchenai Crypts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32811,
@@ -651,7 +642,7 @@ NS.RegisterNamedMob(18441, {
 -- === END: 18441 ===
 
 -- === ENTRY: 18702 ===
--- generated: 843c5d2a8dbf
+-- generated: 5c4621857670
 NS.RegisterNamedMob(18702, {
     name = "Auchenai Necromancer",
     subtitle = "Draenei · Auchenai",
@@ -666,7 +657,6 @@ NS.RegisterNamedMob(18702, {
         { "Status", "Killable" },
     },
     summary = [=[Auchenai Necromancers are draenei of the Auchenai found in Auchenai Crypts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35839,
@@ -706,7 +696,7 @@ NS.RegisterNamedMob(18702, {
 -- === END: 18702 ===
 
 -- === ENTRY: 18557 ===
--- generated: 0e3f135502b4
+-- generated: 1138eb69198d
 NS.RegisterNamedMob(18557, {
     name = "Phasing Cleric",
     subtitle = "Draenei",
@@ -719,7 +709,6 @@ NS.RegisterNamedMob(18557, {
         { "Location", "Auchenai Crypts" },
     },
     summary = [=[Phasing Clerics are draenei ghosts located in the Auchenai Crypts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22883,
@@ -743,7 +732,7 @@ NS.RegisterNamedMob(18557, {
 -- === END: 18557 ===
 
 -- === ENTRY: 18500 ===
--- generated: 899f0f23e12f
+-- generated: bda436aba84e
 NS.RegisterNamedMob(18500, {
     name = "Unliving Cleric",
     subtitle = "Draenei",
@@ -759,7 +748,6 @@ NS.RegisterNamedMob(18500, {
     summary = [=[
         Unliving Clerics are draenei ghosts summoned by Auchenai Monks, Auchenai Soulpriests and Auchenai Vindicators in Auchenai Crypts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22883,
@@ -783,7 +771,7 @@ NS.RegisterNamedMob(18500, {
 -- === END: 18500 ===
 
 -- === ENTRY: 18556 ===
--- generated: efbf31c381f9
+-- generated: 34a2101fde7d
 NS.RegisterNamedMob(18556, {
     name = "Phasing Soldier",
     subtitle = "Draenei",
@@ -796,7 +784,6 @@ NS.RegisterNamedMob(18556, {
         { "Location", "Auchenai Crypts" },
     },
     summary = [=[Phasing Soldiers are draenei ghosts located in the Auchenai Crypts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32828,
@@ -817,7 +804,7 @@ NS.RegisterNamedMob(18556, {
 -- === END: 18556 ===
 
 -- === ENTRY: 18559 ===
--- generated: 1cd846d502d2
+-- generated: 3e25b5be1cb3
 NS.RegisterNamedMob(18559, {
     name = "Phasing Stalker",
     subtitle = "Draenei",
@@ -830,7 +817,6 @@ NS.RegisterNamedMob(18559, {
         { "Location", "Auchenai Crypts" },
     },
     summary = [=[Phasing Stalkers are draenei ghosts located in the Auchenai Crypts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31975,
@@ -856,7 +842,7 @@ NS.RegisterNamedMob(18559, {
 -- === END: 18559 ===
 
 -- === ENTRY: 18478 ===
--- generated: 04e1ea86a95b
+-- generated: 2342f74bba23
 NS.RegisterNamedMob(18478, {
     name = "Avatar of the Martyred",
     subtitle = "Draenei",
@@ -872,7 +858,6 @@ NS.RegisterNamedMob(18478, {
     summary = [=[
         The Avatar of the Martyred can be found in Auchenai Crypts. It is summoned by Exarch Maladaar during his boss fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mortal Strike",
@@ -899,7 +884,7 @@ NS.RegisterNamedMob(18478, {
 -- === END: 18478 ===
 
 -- === ENTRY: 18499 ===
--- generated: 38d9e8561c26
+-- generated: bee7d8a5e714
 NS.RegisterNamedMob(18499, {
     name = "Unliving Sorcerer",
     subtitle = "Draenei",
@@ -915,7 +900,6 @@ NS.RegisterNamedMob(18499, {
     summary = [=[
         Unliving Sorcerers are draenei ghosts summoned by Auchenai Monks, Auchenai Soulpriests and Auchenai Vindicators in Auchenai Crypts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15744,

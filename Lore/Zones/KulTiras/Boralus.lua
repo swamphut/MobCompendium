@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 126387 ===
--- generated: 029b2e3d9a5e
+-- generated: d156606f8a4b
 NS.RegisterNamedMob(126387, {
     name = "Coastal Scavenger",
     subtitle = "Albatross",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(126387, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Scavengers are albatrosses located along the shores of Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163716,
@@ -129,7 +128,7 @@ NS.RegisterNamedMob(122454, {
 -- === END: 122454 ===
 
 -- === ENTRY: 140744 ===
--- generated: 3b01fcc7ac07
+-- generated: d2beac45509c
 NS.RegisterNamedMob(140744, {
     name = "Emery Camden",
     subtitle = "Human · Ashvane Trading Company",
@@ -144,7 +143,6 @@ NS.RegisterNamedMob(140744, {
         { "Status", "Killable" },
     },
     summary = [=[Emery Camden is a human located at the Ashvane Company Yards in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279448,
@@ -215,7 +213,7 @@ NS.RegisterNamedMob(133981, {
 -- === END: 133981 ===
 
 -- === ENTRY: 147168 ===
--- generated: 0de2817e2b8e
+-- generated: e3d0bf43e49a
 NS.RegisterNamedMob(147168, {
     name = "7th Legion Stalwart",
     subtitle = "7th Legion",
@@ -230,7 +228,6 @@ NS.RegisterNamedMob(147168, {
     summary = [=[
         7th Legion Stalwarts are humans, dwarves, and worgen located in Tiragarde Sound, Nazmir, and Stormsong Valley during Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273767,
@@ -279,7 +276,7 @@ NS.RegisterNamedMob(147168, {
 -- === END: 147168 ===
 
 -- === ENTRY: 136174 ===
--- generated: 2cafb64178b4
+-- generated: 480ce0fc438d
 NS.RegisterNamedMob(136174, {
     name = "Sister Adrianna",
     subtitle = "Human · Tidesages",
@@ -295,7 +292,6 @@ NS.RegisterNamedMob(136174, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Adrianna is a human located at Stormsong Monastery in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271276,
@@ -322,7 +318,7 @@ NS.RegisterNamedMob(136174, {
 -- === END: 136174 ===
 
 -- === ENTRY: 147072 ===
--- generated: fe98583f42ce
+-- generated: 496623ebe30a
 NS.RegisterNamedMob(147072, {
     name = "Captain Briggs",
     subtitle = "Human · Boralus Guard",
@@ -339,7 +335,6 @@ NS.RegisterNamedMob(147072, {
     summary = [=[
         Captain Briggs is a human who spawns to defend the Mariner's Row in Boralus during the Faction Assault on Tiragarde Sound quest Breaching Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -380,7 +375,7 @@ NS.RegisterNamedMob(147072, {
 -- === END: 147072 ===
 
 -- === ENTRY: 135325 ===
--- generated: 967dd9907c39
+-- generated: 4e9a3548eb70
 NS.RegisterNamedMob(135325, {
     name = "Ashvane Conspirator",
     subtitle = "Human · Ashvane Trading Company",
@@ -395,7 +390,6 @@ NS.RegisterNamedMob(135325, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Conspirators are humans located in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269169,
@@ -427,7 +421,7 @@ NS.RegisterNamedMob(135325, {
 -- === END: 135325 ===
 
 -- === ENTRY: 136280 ===
--- generated: ecf9e8a677fb
+-- generated: 13e9ba843bf2
 NS.RegisterNamedMob(136280, {
     name = "Agitated Albatross",
     subtitle = "Albatross",
@@ -443,7 +437,6 @@ NS.RegisterNamedMob(136280, {
     summary = [=[
         Agitated Albatrosses are albatrosses located in Crosswind Commons in Boralus. They are only visible during the world quest Albatrocity.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -471,7 +464,7 @@ NS.RegisterNamedMob(136280, {
 -- === END: 136280 ===
 
 -- === ENTRY: 135065 ===
--- generated: f094f79a663f
+-- generated: 0ec3857c24cb
 NS.RegisterNamedMob(135065, {
     name = "Ashvane Bodyguard",
     subtitle = "Human · Ashvane Trading Company",
@@ -487,7 +480,6 @@ NS.RegisterNamedMob(135065, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Bodyguards are humans located in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266273,
@@ -505,7 +497,7 @@ NS.RegisterNamedMob(135065, {
 -- === END: 135065 ===
 
 -- === ENTRY: 138603 ===
--- generated: e6baf5d047a2
+-- generated: a578fc565d9b
 NS.RegisterNamedMob(138603, {
     name = "Don Adams (NPC)",
     subtitle = "Human · Scrimshaw",
@@ -520,7 +512,6 @@ NS.RegisterNamedMob(138603, {
         { "Status", "Killable" },
     },
     summary = [=[Don Adams is a human located in the basement of the Kelp Club in Hook Point in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279945,
@@ -566,7 +557,7 @@ NS.RegisterNamedMob(138603, {
 -- === END: 138603 ===
 
 -- === ENTRY: 141773 ===
--- generated: 2aee22902a77
+-- generated: e38a2d14a625
 NS.RegisterNamedMob(141773, {
     name = "Ashvane Enforcer",
     subtitle = "Human · Ashvane Trading Company",
@@ -584,7 +575,6 @@ NS.RegisterNamedMob(141773, {
     summary = [=[
         Ashvane Enforcers are members of the Ashvane Trading Company located in Boralus as well as at the Ashvane Encampment and Redrock Harbor in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270017,
@@ -653,7 +643,7 @@ NS.RegisterNamedMob(141773, {
 -- === END: 141773 ===
 
 -- === ENTRY: 136177 ===
--- generated: f9244a6aaed5
+-- generated: 7f28ba0a4048
 NS.RegisterNamedMob(136177, {
     name = "Sister Celicia",
     subtitle = "Human · Tidesages",
@@ -669,7 +659,6 @@ NS.RegisterNamedMob(136177, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Celicia is a human located at Stormsong Monastery in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271276,
@@ -696,7 +685,7 @@ NS.RegisterNamedMob(136177, {
 -- === END: 136177 ===
 
 -- === ENTRY: 141908 ===
--- generated: 0d394edeb53b
+-- generated: 440a4d446e23
 NS.RegisterNamedMob(141908, {
     name = "Bound Tidesurger",
     subtitle = "Bound water elemental",
@@ -712,7 +701,6 @@ NS.RegisterNamedMob(141908, {
     summary = [=[
         Bound Tidesurgers are bound water elementals appearing in a basement of a building to attack Thomas Zelling in Stormsong Monastery in Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -737,7 +725,7 @@ NS.RegisterNamedMob(141908, {
 -- === END: 141908 ===
 
 -- === ENTRY: 140570 ===
--- generated: 19837c2ef079
+-- generated: d7afa7f05a6f
 NS.RegisterNamedMob(140570, {
     name = "Boralus Militia",
     subtitle = "Human",
@@ -751,7 +739,6 @@ NS.RegisterNamedMob(140570, {
         { "Status", "Killable" },
     },
     summary = [=[Boralus Militias are humans located in Stormsong Monastery in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273301,
@@ -805,7 +792,7 @@ NS.RegisterNamedMob(141001, {
 -- === END: 141001 ===
 
 -- === ENTRY: 141934 ===
--- generated: bcce770dcc73
+-- generated: 1896af58b87d
 NS.RegisterNamedMob(141934, {
     name = "K'thir Guardian",
     subtitle = "K'thir",
@@ -821,7 +808,6 @@ NS.RegisterNamedMob(141934, {
     summary = [=[
         K'thir Guardians are k'thir appearing in a basement of a building to attack Thomas Zelling in Stormsong Monastery in Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274231,
@@ -839,7 +825,7 @@ NS.RegisterNamedMob(141934, {
 -- === END: 141934 ===
 
 -- === ENTRY: 146826 ===
--- generated: b976f813b82a
+-- generated: 0ac9c010c923
 NS.RegisterNamedMob(146826, {
     name = "Citybreaker Oka",
     subtitle = "Devilsaur",
@@ -853,7 +839,6 @@ NS.RegisterNamedMob(146826, {
         { "Status", "Killable" },
     },
     summary = [=[Citybreaker Oka is a devilsaur located in Crosswind Commons in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260355,
@@ -876,7 +861,7 @@ NS.RegisterNamedMob(146826, {
 -- === END: 146826 ===
 
 -- === ENTRY: 143647 ===
--- generated: 746cda8f3c9b
+-- generated: 81b50ea84cfc
 NS.RegisterNamedMob(143647, {
     name = "Lil' Friend",
     subtitle = "Vulpera · Scrimshaw",
@@ -893,7 +878,6 @@ NS.RegisterNamedMob(143647, {
     summary = [=[
         Lil' Friend is a vulpera that can be summoned by Don Adams at the Kelp Club in Hook Point in Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271333,
@@ -914,7 +898,7 @@ NS.RegisterNamedMob(143647, {
 -- === END: 143647 ===
 
 -- === ENTRY: 141907 ===
--- generated: 31a95f01f4c0
+-- generated: 0f22d2f12518
 NS.RegisterNamedMob(141907, {
     name = "Crawling Monstrosity",
     subtitle = "Fleshbeast",
@@ -930,7 +914,6 @@ NS.RegisterNamedMob(141907, {
     summary = [=[
         Crawling Monstrosities are fleshbeasts appearing in a basement of a building to attack Thomas Zelling in Stormsong Monastery in Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270597,
@@ -948,7 +931,7 @@ NS.RegisterNamedMob(141907, {
 -- === END: 141907 ===
 
 -- === ENTRY: 137763 ===
--- generated: 5000079870d1
+-- generated: 3af16215936d
 NS.RegisterNamedMob(137763, {
     name = "Coral Snapper",
     subtitle = "Crab",
@@ -964,7 +947,6 @@ NS.RegisterNamedMob(137763, {
     summary = [=[
         Coral Snappers are crabs located in the waters off the Jeweled Coast in Stormsong Valley, the Umber Shore in Tiragarde Sound, and Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259462,
@@ -978,7 +960,7 @@ NS.RegisterNamedMob(137763, {
 -- === END: 137763 ===
 
 -- === ENTRY: 140572 ===
--- generated: eca6d0c6fe51
+-- generated: 7f5fbe9e6377
 NS.RegisterNamedMob(140572, {
     name = "Brother Marrin",
     subtitle = "Human · Tidesages",
@@ -995,7 +977,6 @@ NS.RegisterNamedMob(140572, {
     summary = [=[
         Brother Marrin is a tidesage found at the Stormsong Monastery in Boralus. He owns the Curio of the Depths, one of the keys used to unlock the Abyssal Scepter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280141,
@@ -1028,7 +1009,7 @@ NS.RegisterNamedMob(140572, {
 -- === END: 140572 ===
 
 -- === ENTRY: 126642 ===
--- generated: 62ea66d343fc
+-- generated: b7cd4612fce8
 NS.RegisterNamedMob(126642, {
     name = "Sandyback Crab",
     subtitle = "Crab",
@@ -1042,7 +1023,6 @@ NS.RegisterNamedMob(126642, {
         { "Status", "Killable" },
     },
     summary = [=[Sandyback Crabs are crabs located in Tiragarde Sound, Stormsong Valley, and Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79174,
@@ -1063,7 +1043,7 @@ NS.RegisterNamedMob(126642, {
 -- === END: 126642 ===
 
 -- === ENTRY: 123224 ===
--- generated: 8d3636fb659a
+-- generated: a9102a6b0650
 NS.RegisterNamedMob(123224, {
     name = "Icecrest Seal",
     subtitle = "Lion seal",
@@ -1077,7 +1057,6 @@ NS.RegisterNamedMob(123224, {
         { "Status", "Killable" },
     },
     summary = [=[Icecrest Seals are lion seals located at Anglepoint Wharf in Tiragarde Sound and in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185729,
@@ -1098,7 +1077,7 @@ NS.RegisterNamedMob(123224, {
 -- === END: 123224 ===
 
 -- === ENTRY: 136166 ===
--- generated: 4ac22e901130
+-- generated: f581d6b23bce
 NS.RegisterNamedMob(136166, {
     name = "Brother Matthew",
     subtitle = "Human · Tidesages",
@@ -1113,7 +1092,6 @@ NS.RegisterNamedMob(136166, {
         { "Status", "Killable" },
     },
     summary = [=[Brother Matthew is a tidesage found at the Stormsong Monastery in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257598,
@@ -1141,7 +1119,7 @@ NS.RegisterNamedMob(136166, {
 -- === END: 136166 ===
 
 -- === ENTRY: 136198 ===
--- generated: 3b2b972276a5
+-- generated: 60c21f4aa17d
 NS.RegisterNamedMob(136198, {
     name = "Mattius \"The Gun\" Grubb",
     subtitle = "Human",
@@ -1157,7 +1135,6 @@ NS.RegisterNamedMob(136198, {
     summary = [=[
         Mattius "The Gun" Grubb is a human located in Crosswind Commons in Boralus. He leads a group of Strongarm Smugglers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -1190,7 +1167,7 @@ NS.RegisterNamedMob(136198, {
 -- === END: 136198 ===
 
 -- === ENTRY: 126682 ===
--- generated: d9cdbe15ebbd
+-- generated: be507ab569df
 NS.RegisterNamedMob(126682, {
     name = "Saltfin Swimmer",
     subtitle = "Grouper",
@@ -1205,7 +1182,6 @@ NS.RegisterNamedMob(126682, {
         { "Status", "Killable" },
     },
     summary = [=[Saltfin Swimmers are groupers located in the waters of Kul Tiras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117892,
@@ -1219,7 +1195,7 @@ NS.RegisterNamedMob(126682, {
 -- === END: 126682 ===
 
 -- === ENTRY: 136248 ===
--- generated: 97932fdf6f8b
+-- generated: 9720008ad90f
 NS.RegisterNamedMob(136248, {
     name = "Grasp from Beyond",
     subtitle = "Tentacle",
@@ -1233,7 +1209,6 @@ NS.RegisterNamedMob(136248, {
         { "Status", "Killable" },
     },
     summary = [=[The Grasp from Beyond is a tentacle located in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279539,
@@ -1258,7 +1233,7 @@ NS.RegisterNamedMob(136248, {
 -- === END: 136248 ===
 
 -- === ENTRY: 143718 ===
--- generated: d91e52ab5d97
+-- generated: f067d8c5164c
 NS.RegisterNamedMob(143718, {
     name = "Overfed Snapper",
     subtitle = "Crab",
@@ -1275,7 +1250,6 @@ NS.RegisterNamedMob(143718, {
     summary = [=[
         Overfed Snappers are crabs located in Boralus Harbor in Boralus, in Tiragarde Sound, Stormsong Valley, and Zuldazar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259462,
@@ -1289,7 +1263,7 @@ NS.RegisterNamedMob(143718, {
 -- === END: 143718 ===
 
 -- === ENTRY: 133976 ===
--- generated: 66c253188132
+-- generated: 4bfa781b15a6
 NS.RegisterNamedMob(133976, {
     name = "Brother Darrel",
     subtitle = "Human · Tidesages",
@@ -1305,7 +1279,6 @@ NS.RegisterNamedMob(133976, {
         { "Status", "Killable" },
     },
     summary = [=[Brother Darrel is a human located in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271412,
@@ -1335,7 +1308,7 @@ NS.RegisterNamedMob(133976, {
 -- === END: 133976 ===
 
 -- === ENTRY: 140606 ===
--- generated: c36e08019855
+-- generated: b182def830f7
 NS.RegisterNamedMob(140606, {
     name = "Archivist Medira",
     subtitle = "Human · House Stormsong",
@@ -1352,7 +1325,6 @@ NS.RegisterNamedMob(140606, {
     summary = [=[
         Archivist Medira is a human located at Stormsong Monastery in Boralus. She owns the Compass of Clarity, which is one of the keys used to unlock the Abyssal Scepter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -1387,7 +1359,7 @@ NS.RegisterNamedMob(140606, {
 -- === END: 140606 ===
 
 -- === ENTRY: 136343 ===
--- generated: 4613f2f1eeab
+-- generated: 38e362dfab1f
 NS.RegisterNamedMob(136343, {
     name = "K'thir Occultist",
     subtitle = "K'thir",
@@ -1401,7 +1373,6 @@ NS.RegisterNamedMob(136343, {
         { "Status", "Killable" },
     },
     summary = [=[K'thir Occultists are k'thir located in the Stormsong Monastery in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274061,
@@ -1455,7 +1426,7 @@ NS.RegisterNamedMob(134845, {
 -- === END: 134845 ===
 
 -- === ENTRY: 144212 ===
--- generated: 137055f7523b
+-- generated: f6da84cacba2
 NS.RegisterNamedMob(144212, {
     name = "Scrimshaw Ruffian",
     subtitle = "Human · Scrimshaw",
@@ -1470,7 +1441,6 @@ NS.RegisterNamedMob(144212, {
         { "Status", "Killable" },
     },
     summary = [=[Scrimshaw Ruffians are humans located in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198577,
@@ -1484,7 +1454,7 @@ NS.RegisterNamedMob(144212, {
 -- === END: 144212 ===
 
 -- === ENTRY: stormsong_loyalist ===
--- generated: c54d820e3274
+-- generated: 6eda4dac0aca
 NS.RegisterNamedMob("stormsong_loyalist", {
     name = "Stormsong Loyalist",
     subtitle = "Human · House Stormsong",
@@ -1501,7 +1471,6 @@ NS.RegisterNamedMob("stormsong_loyalist", {
     summary = [=[
         Stormsong Loyalists are humans located at the Stormsong Monastery in Boralus as well as in Tiragarde Sound and Stormsong Valley
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277471,
@@ -1559,7 +1528,7 @@ NS.RegisterNamedMob("stormsong_loyalist", {
 -- === END: stormsong_loyalist ===
 
 -- === ENTRY: 135107 ===
--- generated: d5e5e73d0d6b
+-- generated: bfcc14e2a681
 NS.RegisterNamedMob(135107, {
     name = "Scrimshaw Thug",
     subtitle = "Human · Scrimshaw",
@@ -1575,7 +1544,6 @@ NS.RegisterNamedMob(135107, {
         { "Status", "Killable" },
     },
     summary = [=[Scrimshaw Thugs are humans located at Hook Point in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198577,
@@ -1600,7 +1568,7 @@ NS.RegisterNamedMob(135107, {
 -- === END: 135107 ===
 
 -- === ENTRY: tidesage_archivist ===
--- generated: ef3e8defe72f
+-- generated: d66ac101b2bf
 NS.RegisterNamedMob("tidesage_archivist", {
     name = "Tidesage Archivist",
     subtitle = "Human · Tidesages",
@@ -1615,7 +1583,6 @@ NS.RegisterNamedMob("tidesage_archivist", {
         { "Status", "Killable" },
     },
     summary = [=[Tidesage Archivists are humans located in Stormsong Monastery in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225514,
@@ -1702,7 +1669,7 @@ NS.RegisterNamedMob(123818, {
 -- === END: 123818 ===
 
 -- === ENTRY: 144213 ===
--- generated: b4174aa09cc0
+-- generated: ec075b22a9c7
 NS.RegisterNamedMob(144213, {
     name = "Scrimshaw Racketeer",
     subtitle = "Human · Scrimshaw",
@@ -1717,7 +1684,6 @@ NS.RegisterNamedMob(144213, {
         { "Status", "Killable" },
     },
     summary = [=[Scrimshaw Racketeers are humans located in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261866,
@@ -1740,7 +1706,7 @@ NS.RegisterNamedMob(144213, {
 -- === END: 144213 ===
 
 -- === ENTRY: 125088 ===
--- generated: e5cb8a3a1511
+-- generated: 4b885ef23cd6
 NS.RegisterNamedMob(125088, {
     name = "Stoneshell Sea Turtle",
     subtitle = "Sea turtle",
@@ -1756,7 +1722,6 @@ NS.RegisterNamedMob(125088, {
     summary = [=[
         Stoneshell Sea Turtles are sea turtles located in Boralus and Tiragarde Sound where they are accompanied by their hatchlings. One is found dead at the Port of Zem'lan in Vol'dun, being skinned by Shiny Benyani.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271295,
@@ -1770,7 +1735,7 @@ NS.RegisterNamedMob(125088, {
 -- === END: 125088 ===
 
 -- === ENTRY: tidesage_initiate ===
--- generated: 0e9b492538ed
+-- generated: efcb29d69257
 NS.RegisterNamedMob("tidesage_initiate", {
     name = "Tidesage Initiate",
     subtitle = "Human · Tidesages",
@@ -1789,7 +1754,6 @@ NS.RegisterNamedMob("tidesage_initiate", {
 
         They were instructed by Sister Celicia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225514,
@@ -1859,7 +1823,7 @@ NS.RegisterNamedMob("tidesage_initiate", {
 -- === END: tidesage_initiate ===
 
 -- === ENTRY: 134840 ===
--- generated: d91ad8d46e48
+-- generated: a5f9ca5a3e76
 NS.RegisterNamedMob(134840, {
     name = "Scrimshaw Underboss",
     subtitle = "Human · Scrimshaw",
@@ -1874,7 +1838,6 @@ NS.RegisterNamedMob(134840, {
         { "Status", "Killable" },
     },
     summary = [=[Scrimshaw Underbosses are humans located at Dampwick Ward and Hook Point in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274377,
@@ -1921,7 +1884,7 @@ NS.RegisterNamedMob(146014, {
 -- === END: 146014 ===
 
 -- === ENTRY: 128593 ===
--- generated: 107192a096ad
+-- generated: 71216d5785f1
 NS.RegisterNamedMob(128593, {
     name = "Stoneshell Sea Turtle Hatchling",
     subtitle = "Sea turtle",
@@ -1934,7 +1897,6 @@ NS.RegisterNamedMob(128593, {
         { "Location", "Boralus; Vol'dun" },
     },
     summary = [=[Stoneshell Sea Turtle Hatchlings are sea turtles located in Boralus and Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271295,
@@ -1968,7 +1930,7 @@ NS.RegisterNamedMob(130246, {
 -- === END: 130246 ===
 
 -- === ENTRY: 138058 ===
--- generated: 422f70d62837
+-- generated: 9a7f4c8589fe
 NS.RegisterNamedMob(138058, {
     name = "Batrider Swales",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -1985,7 +1947,6 @@ NS.RegisterNamedMob(138058, {
     summary = [=[
         Batrider Swales is a Forsaken located at Proudmoore Academy in Boralus. He attacks the capital during Defending the Academy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270312,
@@ -2030,7 +1991,7 @@ NS.RegisterNamedMob(123210, {
 -- === END: 123210 ===
 
 -- === ENTRY: 134838 ===
--- generated: 20000e703aa1
+-- generated: 03b8564a77cf
 NS.RegisterNamedMob(134838, {
     name = "Scrimshaw Footpad",
     subtitle = "Human · Scrimshaw",
@@ -2045,7 +2006,6 @@ NS.RegisterNamedMob(134838, {
         { "Status", "Killable" },
     },
     summary = [=[Scrimshaw Footpads are humans located at Hook Point in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261866,
@@ -2074,7 +2034,7 @@ NS.RegisterNamedMob(134838, {
 -- === END: 134838 ===
 
 -- === ENTRY: 139287 ===
--- generated: 98719dfc851b
+-- generated: 03a726effef2
 NS.RegisterNamedMob(139287, {
     name = "Sawtooth",
     subtitle = "Sawtooth shark",
@@ -2088,7 +2048,6 @@ NS.RegisterNamedMob(139287, {
         { "Status", "Killable" },
     },
     summary = [=[Sawtooth is a sawtooth shark located in Boralus Harbor in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216263,
@@ -2168,7 +2127,7 @@ NS.RegisterNamedMob(138340, {
 -- === END: 138340 ===
 
 -- === ENTRY: 138319 ===
--- generated: 630283f82040
+-- generated: eb07148e46ef
 NS.RegisterNamedMob(138319, {
     name = "Lieutenant Wade",
     subtitle = "Human · House Stormsong",
@@ -2183,7 +2142,6 @@ NS.RegisterNamedMob(138319, {
         { "Status", "Killable" },
     },
     summary = [=[Lieutenant Wade is a human located at the Stormsong Monastery in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Run Through",
@@ -2204,7 +2162,7 @@ NS.RegisterNamedMob(138319, {
 -- === END: 138319 ===
 
 -- === ENTRY: 141991 ===
--- generated: 3df11e751a09
+-- generated: 9ef7965ecc06
 NS.RegisterNamedMob(141991, {
     name = "Tiragarde Tideskipper",
     subtitle = "Dolphin",
@@ -2218,7 +2176,6 @@ NS.RegisterNamedMob(141991, {
         { "Status", "Killable" },
     },
     summary = [=[Tiragarde Tideskippers are dolphins located in Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275986,
@@ -2237,7 +2194,7 @@ NS.RegisterNamedMob(141991, {
 -- === END: 141991 ===
 
 -- === ENTRY: 140758 ===
--- generated: 329de13beba3
+-- generated: cfa6551ff576
 NS.RegisterNamedMob(140758, {
     name = "Tidesage Summoner",
     subtitle = "Human · Tidesages",
@@ -2255,7 +2212,6 @@ NS.RegisterNamedMob(140758, {
     summary = [=[
         Tidesage Summoners are humans located in Stormsong Monastery in Boralus. Three of them are channeling the Unleashed Tidebreaker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225514,
@@ -2294,7 +2250,7 @@ NS.RegisterNamedMob(140758, {
 -- === END: 140758 ===
 
 -- === ENTRY: 140586 ===
--- generated: 0ddcf2462aef
+-- generated: e6525395235d
 NS.RegisterNamedMob(140586, {
     name = "Unleashed Tidebreaker",
     subtitle = "Unbound water elemental",
@@ -2310,7 +2266,6 @@ NS.RegisterNamedMob(140586, {
     summary = [=[
         Unleashed Tidebreaker is an unbound water elemental being channeled by Tidesage Summoners in Stormsong Monastery in Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274080,

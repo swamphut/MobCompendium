@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 82597 ===
--- generated: 70f461e8487f
+-- generated: 71515a8419b3
 NS.RegisterNamedMob(82597, {
     name = "Grom'kar Captain",
     subtitle = "Orc · Grom'kar",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(82597, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Captains are orcs located in Grimrail Depot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Reckless Slash",
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(82597, {
 -- === END: 82597 ===
 
 -- === ENTRY: 82579 ===
--- generated: e4ea629ad305
+-- generated: 6409e1655bcd
 NS.RegisterNamedMob(82579, {
     name = "Grom'kar Far Seer",
     subtitle = "Orc · Grom'kar",
@@ -47,7 +46,6 @@ NS.RegisterNamedMob(82579, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Far Seers are orcs located in Grimrail Depot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166364,
@@ -68,7 +66,7 @@ NS.RegisterNamedMob(82579, {
 -- === END: 82579 ===
 
 -- === ENTRY: gromkar_gunner ===
--- generated: 757fc757a77d
+-- generated: 1f2a23e0a255
 NS.RegisterNamedMob("gromkar_gunner", {
     name = "Grom'kar Gunner",
     subtitle = "Orc · Grom'kar",
@@ -83,7 +81,6 @@ NS.RegisterNamedMob("gromkar_gunner", {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Gunners are orcs located in Grimrail Depot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ignite",
@@ -102,7 +99,7 @@ NS.RegisterNamedMob("gromkar_gunner", {
 -- === END: gromkar_gunner ===
 
 -- === ENTRY: 81212 ===
--- generated: 919973c89a1c
+-- generated: 95bb09fcb378
 NS.RegisterNamedMob(81212, {
     name = "Grimrail Overseer",
     subtitle = "Orc · Iron Horde",
@@ -117,7 +114,6 @@ NS.RegisterNamedMob(81212, {
         { "Status", "Killable" },
     },
     summary = [=[Grimrail Overseers are orcs located in Grimrail Depot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164168,
@@ -144,7 +140,7 @@ NS.RegisterNamedMob(81212, {
 -- === END: 81212 ===
 
 -- === ENTRY: 82590 ===
--- generated: ee25070f152b
+-- generated: 42af83d973c4
 NS.RegisterNamedMob(82590, {
     name = "Grimrail Scout",
     subtitle = "Goblin · Blackfuse Company",
@@ -159,7 +155,6 @@ NS.RegisterNamedMob(82590, {
         { "Status", "Killable" },
     },
     summary = [=[Grimrail Scouts are goblins located in Grimrail Depot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166397,
@@ -178,7 +173,7 @@ NS.RegisterNamedMob(82590, {
 -- === END: 82590 ===
 
 -- === ENTRY: gromkar_boomer ===
--- generated: 000521719e2d
+-- generated: 1b188f82b02e
 NS.RegisterNamedMob("gromkar_boomer", {
     name = "Grom'kar Boomer",
     subtitle = "Orc · Grom'kar, alternate Blackrock clan",
@@ -193,7 +188,6 @@ NS.RegisterNamedMob("gromkar_boomer", {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Boomers are orcs located in Grimrail Depot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blackrock Mortar",
@@ -210,7 +204,7 @@ NS.RegisterNamedMob("gromkar_boomer", {
 -- === END: gromkar_boomer ===
 
 -- === ENTRY: 88163 ===
--- generated: d60c588a1211
+-- generated: 66616ce2f115
 NS.RegisterNamedMob(88163, {
     name = "Grom'kar Cinderseer",
     subtitle = "Orc · Grom'kar",
@@ -225,7 +219,6 @@ NS.RegisterNamedMob(88163, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Cinderseers are orcs located in Grimrail Depot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flametongue",
@@ -301,7 +294,7 @@ NS.RegisterNamedMob(77816, {
 -- === END: 77816 ===
 
 -- === ENTRY: 80938 ===
--- generated: 057d7effef8b
+-- generated: 0bd52ae01045
 NS.RegisterNamedMob(80938, {
     name = "Grom'kar Hulk",
     subtitle = "Dire orc · Grom'kar",
@@ -316,7 +309,6 @@ NS.RegisterNamedMob(80938, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Hulks are dire orcs located in Grimrail Depot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Getting Angry",
@@ -351,7 +343,7 @@ NS.RegisterNamedMob(82594, {
 -- === END: 82594 ===
 
 -- === ENTRY: 81236 ===
--- generated: 9ba072658046
+-- generated: d5cf48627925
 NS.RegisterNamedMob(81236, {
     name = "Grimrail Technician",
     subtitle = "Goblin · Blackfuse Company",
@@ -366,7 +358,6 @@ NS.RegisterNamedMob(81236, {
         { "Status", "Killable" },
     },
     summary = [=[Grimrail Technicians are goblins located at the Train Depot inside Grimrail Depot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164192,
@@ -395,7 +386,7 @@ NS.RegisterNamedMob(81236, {
 -- === END: 81236 ===
 
 -- === ENTRY: 81407 ===
--- generated: b1d323cea6f7
+-- generated: 29aa3fb1f228
 NS.RegisterNamedMob(81407, {
     name = "Grimrail Bombardier",
     subtitle = "Orc · Iron Horde",
@@ -412,7 +403,6 @@ NS.RegisterNamedMob(81407, {
     summary = [=[
         Grimrail Bombardiers are orcs found throwing bombs on the ramp section immediately after the first boss in the Grimrail Depot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164187,
@@ -444,7 +434,7 @@ NS.RegisterNamedMob(81407, {
 -- === END: 81407 ===
 
 -- === ENTRY: 81235 ===
--- generated: 0ffd9fbb1941
+-- generated: 15fbdd8f5c6e
 NS.RegisterNamedMob(81235, {
     name = "Grimrail Laborer",
     subtitle = "Orc · Iron Horde",
@@ -459,7 +449,6 @@ NS.RegisterNamedMob(81235, {
         { "Status", "Killable" },
     },
     summary = [=[Grimrail Laborers are orcs found in the section before the first boss in the Grimrail Depot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164102,
@@ -477,7 +466,7 @@ NS.RegisterNamedMob(81235, {
 -- === END: 81235 ===
 
 -- === ENTRY: 80936 ===
--- generated: 2cc6a72bb94f
+-- generated: 173b0f2467e3
 NS.RegisterNamedMob(80936, {
     name = "Grom'kar Grenadier (Grimrail Depot)",
     subtitle = "Orc · Iron Horde",
@@ -495,7 +484,6 @@ NS.RegisterNamedMob(80936, {
     summary = [=[
         Grom'kar Grenadiers are orcs found aboard the Grimrail in the section before the second boss in the Grimrail Depot. They drop no loot. They also spawn as adds during the fight with Nitrogg Thundertower.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161150,
@@ -509,7 +497,7 @@ NS.RegisterNamedMob(80936, {
 -- === END: 80936 ===
 
 -- === ENTRY: 79548 ===
--- generated: 63445217754d
+-- generated: 384dfc741364
 NS.RegisterNamedMob(79548, {
     name = "Assault Cannon",
     subtitle = "Cannon · Iron Horde",
@@ -526,7 +514,6 @@ NS.RegisterNamedMob(79548, {
     summary = [=[
         The Assault Cannon is a cannon that is used by Nitrogg Thundertower during the second phase of his boss encounter aboard the Grimrail in the Grimrail Depot dungeon. Phase three starts when the cannon is destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167589,
@@ -753,7 +740,7 @@ NS.RegisterNamedMob(80004, {
 -- === END: 80004 ===
 
 -- === ENTRY: 80005 ===
--- generated: bbb4b9f43bce
+-- generated: ab87d5a74e8b
 NS.RegisterNamedMob(80005, {
     name = "Skylord Tovra",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -773,7 +760,6 @@ NS.RegisterNamedMob(80005, {
 
         She was faced by the heroes of the Alliance at the Grimrail's crash site. They successfully eliminated the master of rylaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Freezing Snare",

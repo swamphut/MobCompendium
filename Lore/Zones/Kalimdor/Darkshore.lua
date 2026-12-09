@@ -30,7 +30,7 @@ NS.RegisterNamedMob(34406, {
 -- === END: 34406 ===
 
 -- === ENTRY: 146652 ===
--- generated: cb2062431930
+-- generated: b2837c54408c
 NS.RegisterNamedMob(146652, {
     name = "Bolstered Deathguard",
     subtitle = "Forsaken · Deathguard, Forsaken kingdom",
@@ -47,7 +47,6 @@ NS.RegisterNamedMob(146652, {
     summary = [=[
         Bolstered Deathguards are Forsaken located in the Ruins of Auberdine in Darkshore during In Darkest Night.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -74,7 +73,7 @@ NS.RegisterNamedMob(146652, {
 -- === END: 146652 ===
 
 -- === ENTRY: 147281 ===
--- generated: d9068c7e0f11
+-- generated: df5b4a4d0c8d
 NS.RegisterNamedMob(147281, {
     name = "Air Elemental (Darkshore)",
     subtitle = "Air elemental",
@@ -88,7 +87,6 @@ NS.RegisterNamedMob(147281, {
         { "Status", "Killable" },
     },
     summary = [=[Air Elementals are air elementals located in the Eye of the Vortex in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83005,
@@ -102,7 +100,7 @@ NS.RegisterNamedMob(147281, {
 -- === END: 147281 ===
 
 -- === ENTRY: 11713 ===
--- generated: d8266e56ab08
+-- generated: 3f6ab80b185f
 NS.RegisterNamedMob(11713, {
     name = "Blackwood Tracker",
     subtitle = "Furbolg · Blackwood tribe",
@@ -119,7 +117,6 @@ NS.RegisterNamedMob(11713, {
     summary = [=[
         Blackwood Trackers are furbolgs accompanying Marosh the Devious in Twilight Vale in Darkshore during One Shot. One Kill..
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6950,
@@ -138,7 +135,7 @@ NS.RegisterNamedMob(11713, {
 -- === END: 11713 ===
 
 -- === ENTRY: 148908 ===
--- generated: 234a20c0d92a
+-- generated: c1b57ee5e17f
 NS.RegisterNamedMob(148908, {
     name = "Angry Wisp",
     subtitle = "Wisp",
@@ -152,7 +149,6 @@ NS.RegisterNamedMob(148908, {
         { "Status", "Killable" },
     },
     summary = [=[Angry Wisps are wisps located near Ashwood Depot in Darkshore during Dark Ranger Round-Up.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288748,
@@ -168,7 +164,7 @@ NS.RegisterNamedMob(148908, {
 -- === END: 148908 ===
 
 -- === ENTRY: 147744 ===
--- generated: 603d01b3e9b1
+-- generated: 075c2806c270
 NS.RegisterNamedMob(147744, {
     name = "Amberclaw",
     subtitle = "Crab",
@@ -182,7 +178,6 @@ NS.RegisterNamedMob(147744, {
         { "Status", "Killable" },
     },
     summary = [=[Amberclaw is a crab mount of Glrglrr located in Mist's Edge in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244776,
@@ -212,7 +207,7 @@ NS.RegisterNamedMob(147744, {
 -- === END: 147744 ===
 
 -- === ENTRY: 33041 ===
--- generated: 89d054704c4d
+-- generated: d56851fc2e6d
 NS.RegisterNamedMob(33041, {
     name = "Aetherion",
     subtitle = "Lightning revenant",
@@ -229,7 +224,6 @@ NS.RegisterNamedMob(33041, {
 
         Cloudtamer Wildmane, a fanatic of the Twilight Cult, spoke highly of him, "...we will destroy Lor'danel, with Aetherion as our vanguard!" she yells before being destroyed by the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75079,
@@ -263,7 +257,7 @@ NS.RegisterNamedMob(33041, {
 -- === END: 33041 ===
 
 -- === ENTRY: 2186 ===
--- generated: 79d15bce251c
+-- generated: e8e1af988095
 NS.RegisterNamedMob(2186, {
     name = "Carnivous the Breaker",
     subtitle = "Furbolg · Deadwood tribe (presumed)",
@@ -280,7 +274,6 @@ NS.RegisterNamedMob(2186, {
     summary = [=[
         Carnivous the Breaker is a rare furbolg found roaming Twilight Vale in Darkshore. He is on a 2-3 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -303,7 +296,7 @@ NS.RegisterNamedMob(2186, {
 -- === END: 2186 ===
 
 -- === ENTRY: 146856 ===
--- generated: fa17e269302f
+-- generated: 61c74a340ad0
 NS.RegisterNamedMob(146856, {
     name = "Ashen Raider",
     subtitle = "Orc",
@@ -317,7 +310,6 @@ NS.RegisterNamedMob(146856, {
         { "Status", "Killable" },
     },
     summary = [=[Ashen Raiders are orcs located in Bashal'Aran in Darkshore during In Darkest Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 289641,
@@ -341,7 +333,7 @@ NS.RegisterNamedMob(146856, {
 -- === END: 146856 ===
 
 -- === ENTRY: 146956 ===
--- generated: 91ff1f17856a
+-- generated: eec2fd3c9e8b
 NS.RegisterNamedMob(146956, {
     name = "Ashen Deathguard",
     subtitle = "Forsaken · Deathguard, Forsaken kingdom",
@@ -359,7 +351,6 @@ NS.RegisterNamedMob(146956, {
     summary = [=[
         Ashen Deathguards are Forsaken attacking Bashal'Aran and present in Ashwood Depot in Darkshore during In Darkest Night. They are killed by Tyrande Whisperwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270533,
@@ -390,7 +381,7 @@ NS.RegisterNamedMob(146956, {
 -- === END: 146956 ===
 
 -- === ENTRY: 147989 ===
--- generated: 6a72b2930557
+-- generated: 90e05dbf64b2
 NS.RegisterNamedMob(147989, {
     name = "Animated Keeper Fragment",
     subtitle = "Crawling hand · Greymist tribe",
@@ -405,7 +396,6 @@ NS.RegisterNamedMob(147989, {
         { "Status", "Destroyable" },
     },
     summary = [=[Animated Keeper Fragments are crawling hands accompanying Greymist Relic-Keepers in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288931,
@@ -419,7 +409,7 @@ NS.RegisterNamedMob(147989, {
 -- === END: 147989 ===
 
 -- === ENTRY: 34357 ===
--- generated: a8ed5e5ae262
+-- generated: 267234aa18ef
 NS.RegisterNamedMob(34357, {
     name = "Aman",
     subtitle = "Projection",
@@ -433,7 +423,6 @@ NS.RegisterNamedMob(34357, {
         { "Location", "Remtravel's Excavation, Darkshore" },
     },
     summary = [=[Aman is a giant projection in the form of a titanic watcher.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Bolt",
@@ -480,7 +469,7 @@ NS.RegisterNamedMob(34357, {
 -- === END: 34357 ===
 
 -- === ENTRY: 32899 ===
--- generated: 464b6e6bd7cf
+-- generated: 3134a2e4a0d7
 NS.RegisterNamedMob(32899, {
     name = "High Cultist Azerynn",
     subtitle = "Human · Twilight's Hammer",
@@ -495,7 +484,6 @@ NS.RegisterNamedMob(32899, {
         { "Status", "Killable" },
     },
     summary = [=[High Cultist Azerynn is a human with the Twilight's Hammer found in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30615,
@@ -540,7 +528,7 @@ NS.RegisterNamedMob(32899, {
 -- === END: 32899 ===
 
 -- === ENTRY: 32990 ===
--- generated: c6ccf63c7ea3
+-- generated: 2a01c832b392
 NS.RegisterNamedMob(32990, {
     name = "Skylord Braax",
     subtitle = "Orc · Twilight's Hammer",
@@ -557,7 +545,6 @@ NS.RegisterNamedMob(32990, {
     summary = [=[
         Skylord Braax is one of the three Twilight's Hammer cultists that are responsible for the elementals that have overrun the destroyed town of Auberdine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12548,
@@ -597,7 +584,7 @@ NS.RegisterNamedMob(32990, {
 -- === END: 32990 ===
 
 -- === ENTRY: 146714 ===
--- generated: 25af2bbe3ff8
+-- generated: 5193a58d7ef1
 NS.RegisterNamedMob(146714, {
     name = "Bilegut",
     subtitle = "Abomination · Forsaken kingdom",
@@ -612,7 +599,6 @@ NS.RegisterNamedMob(146714, {
         { "Status", "Killable" },
     },
     summary = [=[Bilegut is an abomination located in the Ruins of Auberdine in Darkshore during In Darkest Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224806,
@@ -638,7 +624,7 @@ NS.RegisterNamedMob(146714, {
 -- === END: 146714 ===
 
 -- === ENTRY: 148787 ===
--- generated: fe9ba4d4b2fd
+-- generated: e37f07b2b1b2
 NS.RegisterNamedMob(148787, {
     name = "Alash'anir",
     subtitle = "Chimaera",
@@ -652,7 +638,6 @@ NS.RegisterNamedMob(148787, {
         { "Status", "Killable" },
     },
     summary = [=[Alash'anir is a chimaera located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 289047,
@@ -710,7 +695,7 @@ NS.RegisterNamedMob(34485, {
 -- === END: 34485 ===
 
 -- === ENTRY: elder_brownpaw ===
--- generated: 3846e4eb9422
+-- generated: 708d0241234e
 NS.RegisterNamedMob("elder_brownpaw", {
     name = "Elder Brownpaw",
     subtitle = "Furbolg · Blackwood tribe",
@@ -729,7 +714,6 @@ NS.RegisterNamedMob("elder_brownpaw", {
 
         Elder Brownpaw was rescued by the Alliance as the Horde marched in and took their home. In the Battle for Darkshore the furbolgs tried to reclaim it, but the Horde fought them off, targeting both Brownpaw and Elder Brolg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5605,
@@ -771,7 +755,7 @@ NS.RegisterNamedMob("elder_brownpaw", {
 -- === END: elder_brownpaw ===
 
 -- === ENTRY: 146744 ===
--- generated: 194a5414dadb
+-- generated: 4299460196af
 NS.RegisterNamedMob(146744, {
     name = "Ashen Enforcer",
     subtitle = "Orc",
@@ -785,7 +769,6 @@ NS.RegisterNamedMob(146744, {
         { "Status", "Killable" },
     },
     summary = [=[Ashen Enforcers are orcs located in the Withering Thicket in Darkshore during In Darkest Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276109,
@@ -820,7 +803,7 @@ NS.RegisterNamedMob(146744, {
 -- === END: 146744 ===
 
 -- === ENTRY: elder_brolg ===
--- generated: da37ac9d570c
+-- generated: de89a6045120
 NS.RegisterNamedMob("elder_brolg", {
     name = "Elder Brolg",
     subtitle = "Furbolg · Blackwood tribe",
@@ -839,7 +822,6 @@ NS.RegisterNamedMob("elder_brolg", {
 
         Elder Brolg was rescued by the Alliance as the Horde marched in and took their home. In the Battle for Darkshore the furbolgs tried to reclaim it, but the Horde fought them off, targeting both Brolg and Elder Brownpaw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288813,
@@ -872,7 +854,7 @@ NS.RegisterNamedMob("elder_brolg", {
 -- === END: elder_brolg ===
 
 -- === ENTRY: 33009 ===
--- generated: 32063fa58466
+-- generated: af1d2d66dcf9
 NS.RegisterNamedMob(33009, {
     name = "Corrupted Thistle Bear",
     subtitle = "Brown bear",
@@ -886,7 +868,6 @@ NS.RegisterNamedMob(33009, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Thistle Bears are brown bears found in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87187,
@@ -951,7 +932,7 @@ NS.RegisterNamedMob(34350, {
 -- === END: 34350 ===
 
 -- === ENTRY: 146757 ===
--- generated: 15e8445196c8
+-- generated: 5f19ecab0d0b
 NS.RegisterNamedMob(146757, {
     name = "Dark Executor",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -967,7 +948,6 @@ NS.RegisterNamedMob(146757, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Executors are Forsaken located in the Withering Thicket in Darkshore during In Darkest Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261488,
@@ -994,7 +974,7 @@ NS.RegisterNamedMob(146757, {
 -- === END: 146757 ===
 
 -- === ENTRY: 148020 ===
--- generated: ed35d590c1b2
+-- generated: 6f651147fa00
 NS.RegisterNamedMob(148020, {
     name = "Darkscale Brute",
     subtitle = "Naga brute · Darkscale",
@@ -1009,7 +989,6 @@ NS.RegisterNamedMob(148020, {
         { "Status", "Killable" },
     },
     summary = [=[Darkscale Brutes are naga brutes located in Ameth'Aran and Twilight Shore in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -1062,7 +1041,7 @@ NS.RegisterNamedMob(32935, {
 -- === END: 32935 ===
 
 -- === ENTRY: 37917 ===
--- generated: 77fc93f2aa33
+-- generated: 4e73e5aaafc9
 NS.RegisterNamedMob(37917, {
     name = "Crown Thug",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -1081,7 +1060,6 @@ NS.RegisterNamedMob(37917, {
 
         They were also found west of Ambermill in Silverpine Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70074,
@@ -1102,7 +1080,7 @@ NS.RegisterNamedMob(37917, {
 -- === END: 37917 ===
 
 -- === ENTRY: 146686 ===
--- generated: 55b28b84858b
+-- generated: 0c81cc3d87c5
 NS.RegisterNamedMob(146686, {
     name = "Cowled Plaguebringer",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -1119,7 +1097,6 @@ NS.RegisterNamedMob(146686, {
     summary = [=[
         Cowled Plaguebringers are Forsaken located in the Ruins of Auberdine in Darkshore during In Darkest Night.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 284989,
@@ -1168,7 +1145,7 @@ NS.RegisterNamedMob(34302, {
 -- === END: 34302 ===
 
 -- === ENTRY: 147241 ===
--- generated: e7a8c40b726a
+-- generated: 2d3333d910ff
 NS.RegisterNamedMob(147241, {
     name = "Cyclarus",
     subtitle = "Air elemental",
@@ -1182,7 +1159,6 @@ NS.RegisterNamedMob(147241, {
         { "Status", "Killable" },
     },
     summary = [=[Cyclarus is an air elemental located in the Eye of the Vortex in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288706,
@@ -1222,7 +1198,7 @@ NS.RegisterNamedMob(147241, {
 -- === END: 147241 ===
 
 -- === ENTRY: 148371 ===
--- generated: e1d5fac7ba98
+-- generated: 4fd29688a75b
 NS.RegisterNamedMob(148371, {
     name = "Dangerfish Fry",
     subtitle = "Grouper · Greymist tribe",
@@ -1237,7 +1213,6 @@ NS.RegisterNamedMob(148371, {
         { "Status", "Killable" },
     },
     summary = [=[Dangerfish Fry are groupers located in the Wreckage of the Silver Dawning in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131226,
@@ -1251,7 +1226,7 @@ NS.RegisterNamedMob(148371, {
 -- === END: 148371 ===
 
 -- === ENTRY: 147260 ===
--- generated: 133751033dee
+-- generated: 35bfe7afa297
 NS.RegisterNamedMob(147260, {
     name = "Conflagros",
     subtitle = "Fire elemental",
@@ -1265,7 +1240,6 @@ NS.RegisterNamedMob(147260, {
         { "Status", "Killable" },
     },
     summary = [=[Conflagros is a fire elemental located in the Blazing Strand in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fire Fall",
@@ -1298,7 +1272,7 @@ NS.RegisterNamedMob(147260, {
 -- === END: 147260 ===
 
 -- === ENTRY: 33179 ===
--- generated: 52d205f5ce07
+-- generated: 8e9f63a7393b
 NS.RegisterNamedMob(33179, {
     name = "Cursed Highborne",
     subtitle = "Banshee · Highborne",
@@ -1315,7 +1289,6 @@ NS.RegisterNamedMob(33179, {
     summary = [=[
         Cursed Highborne are banshees of the Highborne night elves of Ameth'Aran that weren't saved by Athrikus Narassin after the Sundering. After the Cataclysm, they've moved to Bashal'Aran.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51897,
@@ -1351,7 +1324,7 @@ NS.RegisterNamedMob(33179, {
 -- === END: 33179 ===
 
 -- === ENTRY: 149679 ===
--- generated: 9eb4afbb2d4d
+-- generated: 199a3e7a82d0
 NS.RegisterNamedMob(149679, {
     name = "Coaststalker Shark",
     subtitle = "Sawtooth shark",
@@ -1365,7 +1338,6 @@ NS.RegisterNamedMob(149679, {
         { "Status", "Killable" },
     },
     summary = [=[Coaststalker Sharks are sawtooth sharks located off the coast of Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255593,
@@ -1379,7 +1351,7 @@ NS.RegisterNamedMob(149679, {
 -- === END: 149679 ===
 
 -- === ENTRY: 33884 ===
--- generated: c4aef1d6fcb5
+-- generated: e168b037b821
 NS.RegisterNamedMob(33884, {
     name = "Corrupted Duskrat",
     subtitle = "Rat",
@@ -1396,7 +1368,6 @@ NS.RegisterNamedMob(33884, {
     summary = [=[
         Corrupted Duskrats are rats located in Cliffspring Hollow in Darkshore. They release clouds of corruption on death, affecting anything passing through.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63940,
@@ -1410,7 +1381,7 @@ NS.RegisterNamedMob(33884, {
 -- === END: 33884 ===
 
 -- === ENTRY: 144993 ===
--- generated: e790b3365444
+-- generated: de925f0750d3
 NS.RegisterNamedMob(144993, {
     name = "Crazed Thistlebear",
     subtitle = "Bear",
@@ -1424,7 +1395,6 @@ NS.RegisterNamedMob(144993, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Thistlebears are bears located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87187,
@@ -1476,7 +1446,7 @@ NS.RegisterNamedMob("darkscale_myrmidon", {
 -- === END: darkscale_myrmidon ===
 
 -- === ENTRY: 147314 ===
--- generated: e6cd91e372ef
+-- generated: 932d0115426a
 NS.RegisterNamedMob(147314, {
     name = "Darkscale Looter",
     subtitle = "Naga · Darkscale",
@@ -1491,7 +1461,6 @@ NS.RegisterNamedMob(147314, {
         { "Status", "Killable" },
     },
     summary = [=[Darkscale Looters are naga located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201151,
@@ -1519,7 +1488,7 @@ NS.RegisterNamedMob(147314, {
 -- === END: 147314 ===
 
 -- === ENTRY: 33044 ===
--- generated: ac5ace2a3ca3
+-- generated: 55e89038036f
 NS.RegisterNamedMob(33044, {
     name = "Corrupted Blackwood",
     subtitle = "Furbolg · Blackwood tribe",
@@ -1534,7 +1503,6 @@ NS.RegisterNamedMob(33044, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Blackwood are Blackwood furbolgs found in the Twilight Vale in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15039,
@@ -1557,7 +1525,7 @@ NS.RegisterNamedMob(33044, {
 -- === END: 33044 ===
 
 -- === ENTRY: 34414 ===
--- generated: 776dd35b1fb8
+-- generated: 6d9640759614
 NS.RegisterNamedMob(34414, {
     name = "Darkscale Siren",
     subtitle = "Naga · Darkscale",
@@ -1575,7 +1543,6 @@ NS.RegisterNamedMob(34414, {
     summary = [=[
         Darkscale Sirens are naga found at Nazj'vel in Darkshore. During the Battle for Darkshore they can be found at Bashal'Aran.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -1655,7 +1622,7 @@ NS.RegisterNamedMob(33311, {
 -- === END: 33311 ===
 
 -- === ENTRY: 146667 ===
--- generated: 9715e9d294c9
+-- generated: c6d00ddde345
 NS.RegisterNamedMob(146667, {
     name = "Deranged Plaguefiend",
     subtitle = "Geist · Forsaken kingdom",
@@ -1673,7 +1640,6 @@ NS.RegisterNamedMob(146667, {
     summary = [=[
         Deranged Plaguefiends are geists located in the Ruins of Auberdine and Bashal'Aran in Darkshore during In Darkest Night.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278919,
@@ -1712,7 +1678,7 @@ NS.RegisterNamedMob(33058, {
 -- === END: 33058 ===
 
 -- === ENTRY: 33083 ===
--- generated: 785af604ad6a
+-- generated: 2eacfdfa24b7
 NS.RegisterNamedMob(33083, {
     name = "Enraged Earth Elemental",
     subtitle = "Earth elemental",
@@ -1726,7 +1692,6 @@ NS.RegisterNamedMob(33083, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Earth Elementals are earth elementals found at Ameth'Aran in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75023,
@@ -1744,7 +1709,7 @@ NS.RegisterNamedMob(33083, {
 -- === END: 33083 ===
 
 -- === ENTRY: 34413 ===
--- generated: 97a55f3f6e59
+-- generated: 34c105bffb1a
 NS.RegisterNamedMob(34413, {
     name = "Faceless One (Darkshore)",
     subtitle = "N'raqi",
@@ -1758,7 +1723,6 @@ NS.RegisterNamedMob(34413, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Ones are faceless ones found at the Master's Glaive in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1800,7 +1764,7 @@ NS.RegisterNamedMob(32890, {
 -- === END: 32890 ===
 
 -- === ENTRY: 148010 ===
--- generated: 8649804a638d
+-- generated: 33b085528244
 NS.RegisterNamedMob(148010, {
     name = "Darkscale Raider",
     subtitle = "Naga · Darkscale",
@@ -1815,7 +1779,6 @@ NS.RegisterNamedMob(148010, {
         { "Status", "Killable" },
     },
     summary = [=[Darkscale Raiders are naga located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258768,
@@ -1844,7 +1807,7 @@ NS.RegisterNamedMob(148010, {
 -- === END: 148010 ===
 
 -- === ENTRY: 3667 ===
--- generated: 7d8569cc184d
+-- generated: eeb1c03fc0d3
 NS.RegisterNamedMob(3667, {
     name = "Anaya Dawnrunner",
     subtitle = "Named Creature",
@@ -1857,7 +1820,6 @@ NS.RegisterNamedMob(3667, {
         { "Status", "Active" },
     },
     summary = [=[Anaya Dawnrunner was night elf ghost found in Darkshore, her spirit resides now in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5884,
@@ -2007,7 +1969,7 @@ NS.RegisterNamedMob("darkscale_scout", {
 -- === END: darkscale_scout ===
 
 -- === ENTRY: 147954 ===
--- generated: f1daf8a5479a
+-- generated: 13f6ff6bbd65
 NS.RegisterNamedMob(147954, {
     name = "Faceless Minion (Darkshore)",
     subtitle = "N'raqi",
@@ -2021,7 +1983,6 @@ NS.RegisterNamedMob(147954, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Minions are n'raqi located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262739,
@@ -2044,7 +2005,7 @@ NS.RegisterNamedMob(147954, {
 -- === END: 147954 ===
 
 -- === ENTRY: 147262 ===
--- generated: 26aad79201d3
+-- generated: ef353ef8208f
 NS.RegisterNamedMob(147262, {
     name = "Darkscale Tidecaller",
     subtitle = "Naga · Darkscale",
@@ -2059,7 +2020,6 @@ NS.RegisterNamedMob(147262, {
         { "Status", "Killable" },
     },
     summary = [=[Darkscale Tidecallers are naga located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38033,
@@ -2089,7 +2049,7 @@ NS.RegisterNamedMob(147262, {
 -- === END: 147262 ===
 
 -- === ENTRY: 146906 ===
--- generated: 554f859736f5
+-- generated: d3793489c8e5
 NS.RegisterNamedMob(146906, {
     name = "Festering Hulk",
     subtitle = "Abomination · Forsaken kingdom",
@@ -2104,7 +2064,6 @@ NS.RegisterNamedMob(146906, {
         { "Status", "Killable" },
     },
     summary = [=[Festering Hulks are abominations attacking Bashal'Aran in Darkshore during In Darkest Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224806,
@@ -2118,7 +2077,7 @@ NS.RegisterNamedMob(146906, {
 -- === END: 146906 ===
 
 -- === ENTRY: 147658 ===
--- generated: 7de17e5c6d0c
+-- generated: a0d9d3347c35
 NS.RegisterNamedMob(147658, {
     name = "Enraged Highborne",
     subtitle = "Spectre · Highborne",
@@ -2133,7 +2092,6 @@ NS.RegisterNamedMob(147658, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Highborne are spectres located in the Ruins of Mathystra in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -2156,7 +2114,7 @@ NS.RegisterNamedMob(147658, {
 -- === END: 147658 ===
 
 -- === ENTRY: 147284 ===
--- generated: 4b07a170c186
+-- generated: 00ae58310652
 NS.RegisterNamedMob(147284, {
     name = "Fire Elemental (Darkshore)",
     subtitle = "Fire elemental",
@@ -2170,7 +2128,6 @@ NS.RegisterNamedMob(147284, {
         { "Status", "Killable" },
     },
     summary = [=[Fire Elementals are fire elementals located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33526,
@@ -2207,7 +2164,7 @@ NS.RegisterNamedMob(32997, {
 -- === END: 32997 ===
 
 -- === ENTRY: 147988 ===
--- generated: 0e3f01605edb
+-- generated: bb16bdb90339
 NS.RegisterNamedMob(147988, {
     name = "Greymist Relic-Keeper",
     subtitle = "Murloc · Greymist tribe",
@@ -2222,7 +2179,6 @@ NS.RegisterNamedMob(147988, {
         { "Status", "Killable" },
     },
     summary = [=[Greymist Relic-Keepers are murlocs located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165772,
@@ -2288,7 +2244,7 @@ NS.RegisterNamedMob(34368, {
 -- === END: 34368 ===
 
 -- === ENTRY: 32985 ===
--- generated: 798c040ed96a
+-- generated: 13d63684459c
 NS.RegisterNamedMob(32985, {
     name = "Frenzied Cyclone",
     subtitle = "Air elemental",
@@ -2302,7 +2258,6 @@ NS.RegisterNamedMob(32985, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Cyclones are air elementals found in the Ruins of Auberdine in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -2327,7 +2282,7 @@ NS.RegisterNamedMob(32985, {
 -- === END: 32985 ===
 
 -- === ENTRY: 147261 ===
--- generated: 5d5889abb748
+-- generated: 3a4625c58a43
 NS.RegisterNamedMob(147261, {
     name = "Granokk",
     subtitle = "Earth elemental",
@@ -2343,7 +2298,6 @@ NS.RegisterNamedMob(147261, {
     summary = [=[
         Granokk is an earth elemental located in a cave in Darkshore. It is being channeled by Twilight Stonebinders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288729,
@@ -2368,7 +2322,7 @@ NS.RegisterNamedMob(147261, {
 -- === END: 147261 ===
 
 -- === ENTRY: 48763 ===
--- generated: 0dd7eaa82e44
+-- generated: c9ebd0cde27f
 NS.RegisterNamedMob(48763, {
     name = "Forlorn Highborne",
     subtitle = "Wraith · Highborne",
@@ -2383,7 +2337,6 @@ NS.RegisterNamedMob(48763, {
         { "Status", "Killable" },
     },
     summary = [=[Forlorn Highborne are wraiths found at the Bashal'Aran Collapse in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75017,
@@ -2397,7 +2350,7 @@ NS.RegisterNamedMob(48763, {
 -- === END: 48763 ===
 
 -- === ENTRY: 147987 ===
--- generated: 1897b4fc29e2
+-- generated: ea27a5cce9c6
 NS.RegisterNamedMob(147987, {
     name = "Greymist Scavenger",
     subtitle = "Murloc · Greymist tribe",
@@ -2412,7 +2365,6 @@ NS.RegisterNamedMob(147987, {
         { "Status", "Killable" },
     },
     summary = [=[Greymist Scavengers are murlocs located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288819,
@@ -2430,7 +2382,7 @@ NS.RegisterNamedMob(147987, {
 -- === END: 147987 ===
 
 -- === ENTRY: 33262 ===
--- generated: cc8a4c91879a
+-- generated: 7901a2abb01c
 NS.RegisterNamedMob(33262, {
     name = "Greymist Tidehunter",
     subtitle = "Murloc · Greymist tribe",
@@ -2450,7 +2402,6 @@ NS.RegisterNamedMob(33262, {
 
         They are also present during the events of the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -2488,7 +2439,7 @@ NS.RegisterNamedMob(33262, {
 -- === END: 33262 ===
 
 -- === ENTRY: 7015 ===
--- generated: ebca9a734039
+-- generated: d5f62f8a4e14
 NS.RegisterNamedMob(7015, {
     name = "Flagglemurk the Cruel",
     subtitle = "Murloc · Greymist tribe",
@@ -2505,7 +2456,6 @@ NS.RegisterNamedMob(7015, {
     summary = [=[
         Flagglemurk the Cruel is a rare mob murloc found roaming on the Mist's Edge beach in Darkshore. It is on a 2-3 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11428,
@@ -2554,7 +2504,7 @@ NS.RegisterNamedMob(3619, {
 -- === END: 3619 ===
 
 -- === ENTRY: 149654 ===
--- generated: 557d78efdc39
+-- generated: ac54a54dd995
 NS.RegisterNamedMob(149654, {
     name = "Glimmerspine",
     subtitle = "Deepsea crab",
@@ -2571,7 +2521,6 @@ NS.RegisterNamedMob(149654, {
     summary = [=[
         Glimmerspine is a deepsea crab located on the coast near Ashwood Depot in Darkshore. It is being attacked by Mooncrazed Tidehunters. It is also present during the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -2610,7 +2559,7 @@ NS.RegisterNamedMob(149654, {
 -- === END: 149654 ===
 
 -- === ENTRY: 2150 ===
--- generated: a688b5bb1cdb
+-- generated: 77d14cbf9737
 NS.RegisterNamedMob(2150, {
     name = "Zenn Foulhoof",
     subtitle = "Satyr · Darnassus",
@@ -2628,7 +2577,6 @@ NS.RegisterNamedMob(2150, {
     summary = [=[
         Zenn Foulhoof is a satyr located east of Dolanaar in Teldrassil. He also appears hostile in Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21062,
@@ -2673,7 +2621,7 @@ NS.RegisterNamedMob(2150, {
 -- === END: 2150 ===
 
 -- === ENTRY: 33277 ===
--- generated: c791b7689014
+-- generated: f7f8d71f1110
 NS.RegisterNamedMob(33277, {
     name = "Greymist Warrior",
     subtitle = "Murloc · Greymist tribe",
@@ -2693,7 +2641,6 @@ NS.RegisterNamedMob(33277, {
 
         They are also present during the events of the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74972,
@@ -2746,7 +2693,7 @@ NS.RegisterNamedMob(34370, {
 -- === END: 34370 ===
 
 -- === ENTRY: 34339 ===
--- generated: e9766aad4adb
+-- generated: 9b5e505002df
 NS.RegisterNamedMob(34339, {
     name = "Greymist Refugee",
     subtitle = "Murloc · Greymist tribe",
@@ -2760,7 +2707,6 @@ NS.RegisterNamedMob(34339, {
         { "Location", "Remtravel's Excavation, Darkshore" },
     },
     summary = [=[Greymist Refugees are murlocs that can be found at Remtravel's Excavation in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75097,
@@ -2783,7 +2729,7 @@ NS.RegisterNamedMob(34339, {
 -- === END: 34339 ===
 
 -- === ENTRY: 147942 ===
--- generated: 264ccae4ff2f
+-- generated: 0f36066dd764
 NS.RegisterNamedMob(147942, {
     name = "Twilight Prophet Graeme",
     subtitle = "Human · Twilight's Hammer",
@@ -2798,7 +2744,6 @@ NS.RegisterNamedMob(147942, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Prophet Graeme is a human located at the Master's Glaive in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288894,
@@ -2864,7 +2809,7 @@ NS.RegisterNamedMob(147746, {
 -- === END: 147746 ===
 
 -- === ENTRY: 2207 ===
--- generated: f4e3beaaa837
+-- generated: ec1cb74c491e
 NS.RegisterNamedMob(2207, {
     name = "Greymist Oracle",
     subtitle = "Murloc · Greymist tribe",
@@ -2879,7 +2824,6 @@ NS.RegisterNamedMob(2207, {
         { "Status", "Killable" },
     },
     summary = [=[Greymist Oracles are murlocs found at Remtravel's Excavation in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -2901,7 +2845,7 @@ NS.RegisterNamedMob(2207, {
 -- === END: 2207 ===
 
 -- === ENTRY: 2206 ===
--- generated: 67d06cacc096
+-- generated: cc914114ba18
 NS.RegisterNamedMob(2206, {
     name = "Greymist Hunter",
     subtitle = "Murloc · Greymist tribe",
@@ -2916,7 +2860,6 @@ NS.RegisterNamedMob(2206, {
         { "Status", "Killable" },
     },
     summary = [=[Greymist Hunters are murlocs found in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10277,
@@ -2934,7 +2877,7 @@ NS.RegisterNamedMob(2206, {
 -- === END: 2206 ===
 
 -- === ENTRY: 33207 ===
--- generated: 44a002c6fba1
+-- generated: 6f31c3cc1a5d
 NS.RegisterNamedMob(33207, {
     name = "Lady Janira",
     subtitle = "Naga · Darkscale",
@@ -2951,7 +2894,6 @@ NS.RegisterNamedMob(33207, {
     summary = [=[
         Lady Janira is a naga found in the Ruins of Lornesta in Darkshore. She leads a large group of Darkscale Scouts and seems to be searching for something within the ruins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11642,
@@ -3011,7 +2953,7 @@ NS.RegisterNamedMob(130077, {
 -- === END: 130077 ===
 
 -- === ENTRY: 34369 ===
--- generated: 3b552c28e6e8
+-- generated: 7930573afb02
 NS.RegisterNamedMob(34369, {
     name = "Hermit Tide Crawler",
     subtitle = "Crab",
@@ -3024,7 +2966,6 @@ NS.RegisterNamedMob(34369, {
         { "Location", "Twilight Shore, Darkshore" },
     },
     summary = [=[Hermit Tide Crawlers are crabs occasionally found along the Twilight Shore in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75004,
@@ -3038,7 +2979,7 @@ NS.RegisterNamedMob(34369, {
 -- === END: 34369 ===
 
 -- === ENTRY: 149683 ===
--- generated: 3a715f6a9ae1
+-- generated: 0aa6b479597c
 NS.RegisterNamedMob(149683, {
     name = "Lurking Ray",
     subtitle = "Ray",
@@ -3052,7 +2993,6 @@ NS.RegisterNamedMob(149683, {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Rays are rays located off the coast of Darkshore. They swim in packs of three.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259408,
@@ -3066,7 +3006,7 @@ NS.RegisterNamedMob(149683, {
 -- === END: 149683 ===
 
 -- === ENTRY: 146740 ===
--- generated: d5eeee6d240e
+-- generated: f8503857efed
 NS.RegisterNamedMob(146740, {
     name = "Mag'har Beastlord",
     subtitle = "Mag'har orc · alternate Mag'har, alternate Thunderlord clan",
@@ -3083,7 +3023,6 @@ NS.RegisterNamedMob(146740, {
     summary = [=[
         Mag'har Beastlords are three Mag'har orcs holding Ash'alah bound in the Withering Thicket in Darkshore during In Darkest Night.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147580,
@@ -3126,7 +3065,7 @@ NS.RegisterNamedMob(146740, {
 -- === END: 146740 ===
 
 -- === ENTRY: 144946 ===
--- generated: 4c799fabe2eb
+-- generated: 0901261c8624
 NS.RegisterNamedMob(144946, {
     name = "Ivus the Forest Lord (Darkshore)",
     subtitle = "Ancient · Darnassus",
@@ -3142,7 +3081,6 @@ NS.RegisterNamedMob(144946, {
     summary = [=[
         Ivus the Forest Lord is an ancient world boss located in Darkshore when the Horde has control of the zone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 282404,
@@ -3236,7 +3174,7 @@ NS.RegisterNamedMob(144946, {
 -- === END: 144946 ===
 
 -- === ENTRY: 149678 ===
--- generated: a777d6e4b7d1
+-- generated: 25054c7de8c1
 NS.RegisterNamedMob(149678, {
     name = "Luminous Grouper (Darkshore)",
     subtitle = "Grouper",
@@ -3250,7 +3188,6 @@ NS.RegisterNamedMob(149678, {
         { "Status", "Killable" },
     },
     summary = [=[Luminous Groupers are groupers located off the coast of Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117892,
@@ -3264,7 +3201,7 @@ NS.RegisterNamedMob(149678, {
 -- === END: 149678 ===
 
 -- === ENTRY: 147240 ===
--- generated: ab810fd0f0c7
+-- generated: a13f2e7a78b0
 NS.RegisterNamedMob(147240, {
     name = "Hydrath",
     subtitle = "Water elemental",
@@ -3278,7 +3215,6 @@ NS.RegisterNamedMob(147240, {
         { "Status", "Killable" },
     },
     summary = [=[Hydrath is a water elemental located in the Maw of the Void in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Surging Depths",
@@ -3309,7 +3245,7 @@ NS.RegisterNamedMob(147240, {
 -- === END: 147240 ===
 
 -- === ENTRY: 2191 ===
--- generated: bafc8dc6d3b7
+-- generated: a0a6dc601692
 NS.RegisterNamedMob(2191, {
     name = "Licillin",
     subtitle = "Grell",
@@ -3325,7 +3261,6 @@ NS.RegisterNamedMob(2191, {
     summary = [=[
         Licillin is a rare grell found at Cliffspring Hollow in Darkshore. He is on a 2-3 hour respawn timer. Contrary to other grells in the area he's a warlock and casts Shadow Bolts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -3348,7 +3283,7 @@ NS.RegisterNamedMob(2191, {
 -- === END: 2191 ===
 
 -- === ENTRY: 146458 ===
--- generated: 4ca61e714c68
+-- generated: 52d522d79340
 NS.RegisterNamedMob(146458, {
     name = "Lieutenant Maliyra",
     subtitle = "Night elf · Army of the Black Moon",
@@ -3363,7 +3298,6 @@ NS.RegisterNamedMob(146458, {
         { "Status", "Killable" },
     },
     summary = [=[Lieutenant Maliyra is a night elf located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273609,
@@ -3398,7 +3332,7 @@ NS.RegisterNamedMob(146458, {
 -- === END: 146458 ===
 
 -- === ENTRY: 34385 ===
--- generated: 69ccf6c33977
+-- generated: 8f248c3e365c
 NS.RegisterNamedMob(34385, {
     name = "Horoo the Flamekeeper",
     subtitle = "Wildkin · Moontouched",
@@ -3415,7 +3349,6 @@ NS.RegisterNamedMob(34385, {
     summary = [=[
         Horoo the Flamekeeper is a wildkin ghost found in Darkshore. For some reason he's classified as humanoid instead of undead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15798,
@@ -3433,7 +3366,7 @@ NS.RegisterNamedMob(34385, {
 -- === END: 34385 ===
 
 -- === ENTRY: 11714 ===
--- generated: 04982e162ab1
+-- generated: 81fbe720ad14
 NS.RegisterNamedMob(11714, {
     name = "Marosh the Devious",
     subtitle = "Furbolg · Blackwood tribe",
@@ -3452,7 +3385,6 @@ NS.RegisterNamedMob(11714, {
 
         Sentinel Aynasha was traveling to Auberdine with an important message when she was attacked by Marosh and his trackers. During the attack she was poisoned, leaving her barely able to stand. She however was able to escape from the attack and retreated to a small cove. While hidden in the small cove, she tried to make an antidote to treat to poison, but was soon located by the furbolg trackers. Marosh resumed the attack on Aynasha while she defended herself with her bow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6950,
@@ -3495,7 +3427,7 @@ NS.RegisterNamedMob(146947, {
 -- === END: 146947 ===
 
 -- === ENTRY: 2165 ===
--- generated: d9d08b483c44
+-- generated: 9be91192fbda
 NS.RegisterNamedMob(2165, {
     name = "Grizzled Thistle Bear",
     subtitle = "Brown bear",
@@ -3511,7 +3443,6 @@ NS.RegisterNamedMob(2165, {
     summary = [=[
         Grizzled Thistle Bears are brown bears found in a small area in southern Darkshore between the Grove of the Ancients and Blackwood Den.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -3578,7 +3509,7 @@ NS.RegisterNamedMob(33978, {
 -- === END: 33978 ===
 
 -- === ENTRY: 149657 ===
--- generated: a9329eac5eb2
+-- generated: 9488257b559a
 NS.RegisterNamedMob(149657, {
     name = "Madfeather",
     subtitle = "Wildkin",
@@ -3593,7 +3524,6 @@ NS.RegisterNamedMob(149657, {
         { "Status", "Killable" },
     },
     summary = [=[Madfeather is a wildkin located in Darkshore. It is also present during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75011,
@@ -3637,7 +3567,7 @@ NS.RegisterNamedMob(149657, {
 -- === END: 149657 ===
 
 -- === ENTRY: 33043 ===
--- generated: fcb590442482
+-- generated: 5d5f5cb2fa19
 NS.RegisterNamedMob(33043, {
     name = "Maddened Blackwood",
     subtitle = "Furbolg · Blackwood tribe",
@@ -3652,7 +3582,6 @@ NS.RegisterNamedMob(33043, {
         { "Status", "Killable" },
     },
     summary = [=[Maddened Blackwoods are Blackwood furbolgs found in the Twilight Vale in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75014,
@@ -3670,7 +3599,7 @@ NS.RegisterNamedMob(33043, {
 -- === END: 33043 ===
 
 -- === ENTRY: 148297 ===
--- generated: 0dda60bd2ab5
+-- generated: 7e8d8fb87b6b
 NS.RegisterNamedMob(148297, {
     name = "Plagueling",
     subtitle = "Beetle",
@@ -3684,7 +3613,6 @@ NS.RegisterNamedMob(148297, {
         { "Status", "Killable" },
     },
     summary = [=[Plaguelings are beetles summoned by Ivus the Decayed in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 287589,
@@ -3720,7 +3648,7 @@ NS.RegisterNamedMob(34399, {
 -- === END: 34399 ===
 
 -- === ENTRY: 147970 ===
--- generated: 875ebef1d128
+-- generated: 24aeaae31a27
 NS.RegisterNamedMob(147970, {
     name = "Mrggr'marr",
     subtitle = "Murloc · Greymist tribe",
@@ -3735,7 +3663,6 @@ NS.RegisterNamedMob(147970, {
         { "Status", "Killable" },
     },
     summary = [=[Mrggr'marr is a murloc located on the coast in Remtravel's Excavation in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -3786,7 +3713,7 @@ NS.RegisterNamedMob(33313, {
 -- === END: 33313 ===
 
 -- === ENTRY: 148025 ===
--- generated: 9bc9c15726d7
+-- generated: 4c8ca961aada
 NS.RegisterNamedMob(148025, {
     name = "Commander Ral'esh",
     subtitle = "Naga lord · Darkscale",
@@ -3801,7 +3728,6 @@ NS.RegisterNamedMob(148025, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Ral'esh is a naga lord located in Twilight Shore in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -3868,7 +3794,7 @@ NS.RegisterNamedMob(2070, {
 -- === END: 2070 ===
 
 -- === ENTRY: 149680 ===
--- generated: f9828975074e
+-- generated: 6a722bc3ddf0
 NS.RegisterNamedMob(149680, {
     name = "Overfed Crawler",
     subtitle = "Crab",
@@ -3882,7 +3808,6 @@ NS.RegisterNamedMob(149680, {
         { "Status", "Killable" },
     },
     summary = [=[Overfed Crawlers are crabs located off the coast of Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243563,
@@ -3896,7 +3821,7 @@ NS.RegisterNamedMob(149680, {
 -- === END: 149680 ===
 
 -- === ENTRY: 3616 ===
--- generated: ea604de74ba1
+-- generated: b159a84b8717
 NS.RegisterNamedMob(3616, {
     name = "Onu",
     subtitle = "Ancient of Lore · Circle of Ancients, Darnassus",
@@ -3914,7 +3839,6 @@ NS.RegisterNamedMob(3616, {
     summary = [=[
         Onu is an Ancient of Lore quest giver located in the Grove of the Ancients in Darkshore. He is a member of the Circle of Ancients and is known to be patient and wise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278202,
@@ -4004,7 +3928,7 @@ NS.RegisterNamedMob(3616, {
 -- === END: 3616 ===
 
 -- === ENTRY: 2237 ===
--- generated: c95a29436bbb
+-- generated: 9d87060d14ac
 NS.RegisterNamedMob(2237, {
     name = "Moonstalker Sire",
     subtitle = "Nightsaber",
@@ -4018,7 +3942,6 @@ NS.RegisterNamedMob(2237, {
         { "Status", "Killable" },
     },
     summary = [=[Moonstalker Sires are nightsabers found in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75008,
@@ -4037,7 +3960,7 @@ NS.RegisterNamedMob(2237, {
 -- === END: 2237 ===
 
 -- === ENTRY: 144840 ===
--- generated: bb5c78d62946
+-- generated: 9475fa2ac57d
 NS.RegisterNamedMob(144840, {
     name = "Mottled Fawn",
     subtitle = "Deer",
@@ -4051,7 +3974,6 @@ NS.RegisterNamedMob(144840, {
         { "Status", "Killable" },
     },
     summary = [=[Mottled Fawns are deer following Whitetail Does in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256382,
@@ -4091,7 +4013,7 @@ NS.RegisterNamedMob(34398, {
 -- === END: 34398 ===
 
 -- === ENTRY: 2192 ===
--- generated: 83c9f1f9781e
+-- generated: 76a9ed102888
 NS.RegisterNamedMob(2192, {
     name = "Firecaller Radison",
     subtitle = "Human · Twilight's Hammer",
@@ -4108,7 +4030,6 @@ NS.RegisterNamedMob(2192, {
     summary = [=[
         Firecaller Radison is a rare human found wandering the center isle in the Master's Glaive in Darkshore. He is on a 4-6 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5915,
@@ -4136,7 +4057,7 @@ NS.RegisterNamedMob(2192, {
 -- === END: 2192 ===
 
 -- === ENTRY: 149644 ===
--- generated: 0691667fe894
+-- generated: 905e94ca19d3
 NS.RegisterNamedMob(149644, {
     name = "Moonhazed Nightsaber",
     subtitle = "Nightsaber",
@@ -4152,7 +4073,6 @@ NS.RegisterNamedMob(149644, {
     summary = [=[
         Moonhazed Nightsabers are nightsabers located northeast of the Maw of the Void in Darkshore. These cats come in grey and black.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5915,
@@ -4176,7 +4096,7 @@ NS.RegisterNamedMob(149644, {
 -- === END: 149644 ===
 
 -- === ENTRY: 2184 ===
--- generated: 00d06adfb3a8
+-- generated: a3bcd49e5aef
 NS.RegisterNamedMob(2184, {
     name = "Lady Moongazer",
     subtitle = "Night elf",
@@ -4190,7 +4110,6 @@ NS.RegisterNamedMob(2184, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Moongazer is a rare night elf ghost found in Ameth'Aran in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -4217,7 +4136,7 @@ NS.RegisterNamedMob(2184, {
 -- === END: 2184 ===
 
 -- === ENTRY: 33127 ===
--- generated: 1133cc7f4e1e
+-- generated: b258420d9da4
 NS.RegisterNamedMob(33127, {
     name = "Moonstalker",
     subtitle = "Nightsaber",
@@ -4236,7 +4155,6 @@ NS.RegisterNamedMob(33127, {
 
         Shadowclaw, a rare mob moonstalker, is located in Withering Thicket, and is hostile towards the Horde during the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75008,
@@ -4257,7 +4175,7 @@ NS.RegisterNamedMob(33127, {
 -- === END: 33127 ===
 
 -- === ENTRY: 2071 ===
--- generated: b1cff0987feb
+-- generated: 29eae639fb1b
 NS.RegisterNamedMob(2071, {
     name = "Moonstalker Matriarch",
     subtitle = "Nightsaber",
@@ -4273,7 +4191,6 @@ NS.RegisterNamedMob(2071, {
     summary = [=[
         Moonstalker Matriarchs are nightsabers found in Darkshore, usually accompanied by a Moonstalker Runt, which can make solo hunting them significantly harder than the Moonstalker Sire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66060,
@@ -4292,7 +4209,7 @@ NS.RegisterNamedMob(2071, {
 -- === END: 2071 ===
 
 -- === ENTRY: 147708 ===
--- generated: 8e9a95fff121
+-- generated: fc7bdc260e29
 NS.RegisterNamedMob(147708, {
     name = "Athrikus Narassin",
     subtitle = "Spectre",
@@ -4309,7 +4226,6 @@ NS.RegisterNamedMob(147708, {
     summary = [=[
         Athrikus Narassin was a Highborne night elf and the leader of the Cult of the Dark Strand in Darkshore. Years after the Third War, Balthule Shadowstrike tasked Alliance adventurers to kill him and bring back his head, leaving his tome in the burnt tower. He eventually returned as a spectre by the time of the Fourth War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221424,
@@ -4425,7 +4341,7 @@ NS.RegisterNamedMob(33082, {
 -- === END: 33082 ===
 
 -- === ENTRY: 7017 ===
--- generated: 3c6c565fb678
+-- generated: 61b9849e09c6
 NS.RegisterNamedMob(7017, {
     name = "Lord Sinslayer",
     subtitle = "Naga · Stormscale",
@@ -4442,7 +4358,6 @@ NS.RegisterNamedMob(7017, {
     summary = [=[
         Lord Sinslayer is a rare mob naga found in Nazj'vel in Darkshore. He is on a 2-3 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13586,
@@ -4465,7 +4380,7 @@ NS.RegisterNamedMob(7017, {
 -- === END: 7017 ===
 
 -- === ENTRY: royal_dreadguard ===
--- generated: 1b3c7cb98a4f
+-- generated: 44ca5ce0dd4f
 NS.RegisterNamedMob("royal_dreadguard", {
     name = "Royal Dreadguard",
     subtitle = "Forsaken · Undercity",
@@ -4491,7 +4406,6 @@ NS.RegisterNamedMob("royal_dreadguard", {
 
         After the Forsaken reclaimed the Ruins of Lordaeron, they came to reside in the eastern part of the city. With the Dark Lady gone, they now protect the new Desolate Council.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263064,
@@ -4523,7 +4437,7 @@ NS.RegisterNamedMob("royal_dreadguard", {
 -- === END: royal_dreadguard ===
 
 -- === ENTRY: 146907 ===
--- generated: 04f6efd26b88
+-- generated: 0e1066c05fab
 NS.RegisterNamedMob(146907, {
     name = "Risen Marksman",
     subtitle = "Skeleton · Forsaken",
@@ -4538,7 +4452,6 @@ NS.RegisterNamedMob(146907, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Marksmen are skeletons attacking Bashal'Aran in Darkshore during In Darkest Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 289599,
@@ -4554,7 +4467,7 @@ NS.RegisterNamedMob(146907, {
 -- === END: 146907 ===
 
 -- === ENTRY: 146755 ===
--- generated: f2533a2be045
+-- generated: 20311ebf25ec
 NS.RegisterNamedMob(146755, {
     name = "Slavering Skullcleaver",
     subtitle = "Jungle troll",
@@ -4571,7 +4484,6 @@ NS.RegisterNamedMob(146755, {
     summary = [=[
         Slavering Skullcleavers are jungle trolls located in the Withering Thicket and Bashal'Aran in Darkshore during In Darkest Night.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270544,
@@ -4636,7 +4548,7 @@ NS.RegisterNamedMob(146960, {
 -- === END: 146960 ===
 
 -- === ENTRY: 147738 ===
--- generated: 228f644648d1
+-- generated: 3f714b492135
 NS.RegisterNamedMob(147738, {
     name = "Shallows Crawler",
     subtitle = "Crab · Greymist tribe",
@@ -4652,7 +4564,6 @@ NS.RegisterNamedMob(147738, {
         { "Status", "Killable" },
     },
     summary = [=[Shallows Crawlers are crabs located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243563,
@@ -4670,7 +4581,7 @@ NS.RegisterNamedMob(147738, {
 -- === END: 147738 ===
 
 -- === ENTRY: 32996 ===
--- generated: 5fc76fe3308e
+-- generated: bd72e2e99470
 NS.RegisterNamedMob(32996, {
     name = "Sharax the Defiler",
     subtitle = "Satyr · Jadefire",
@@ -4687,7 +4598,6 @@ NS.RegisterNamedMob(32996, {
     summary = [=[
         Sharax the Defiler is a satyr found in Darkshore. He managed to corrupt the Blackwood furbolgs and to set up Jadefire Braziers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75015,
@@ -4712,7 +4622,7 @@ NS.RegisterNamedMob(32996, {
 -- === END: 32996 ===
 
 -- === ENTRY: 147751 ===
--- generated: 4b682eff0219
+-- generated: ca70b722d4c5
 NS.RegisterNamedMob(147751, {
     name = "Shattershard",
     subtitle = "Azerite elemental",
@@ -4726,7 +4636,6 @@ NS.RegisterNamedMob(147751, {
         { "Status", "Killable" },
     },
     summary = [=[Shattershard is an Azerite fury located in Gloomtide Strand in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Azerite Empowerment",
@@ -4754,7 +4663,7 @@ NS.RegisterNamedMob(147751, {
 -- === END: 147751 ===
 
 -- === ENTRY: shadowclaw ===
--- generated: 594af45706c1
+-- generated: f247ac4269b9
 NS.RegisterNamedMob("shadowclaw", {
     name = "Shadowclaw",
     subtitle = "Nightsaber",
@@ -4772,7 +4681,6 @@ NS.RegisterNamedMob("shadowclaw", {
 
         It is also present during the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Weakness",
@@ -4821,7 +4729,7 @@ NS.RegisterNamedMob("shadowclaw", {
 -- === END: shadowclaw ===
 
 -- === ENTRY: 147332 ===
--- generated: b7f5bc6a176c
+-- generated: 1e164f0d5753
 NS.RegisterNamedMob(147332, {
     name = "Stonebinder Ssra'vess",
     subtitle = "Naga · Darkscale",
@@ -4836,7 +4744,6 @@ NS.RegisterNamedMob(147332, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebinder Ssra'vess is a naga located in Ameth'Aran in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288765,
@@ -4873,7 +4780,7 @@ NS.RegisterNamedMob(147332, {
 -- === END: 147332 ===
 
 -- === ENTRY: 149665 ===
--- generated: 44aa7513163e
+-- generated: a27e508e1045
 NS.RegisterNamedMob(149665, {
     name = "Scalefiend",
     subtitle = "Naga brute · Darkscale",
@@ -4891,7 +4798,6 @@ NS.RegisterNamedMob(149665, {
     summary = [=[
         Scalefiend is a naga brute located in the Ruins of Lornesta in Darkshore. It is also present during the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213856,
@@ -4950,7 +4856,7 @@ NS.RegisterNamedMob(146949, {
 -- === END: 146949 ===
 
 -- === ENTRY: 146963 ===
--- generated: 83e02efa5aeb
+-- generated: 241ede20ff12
 NS.RegisterNamedMob(146963, {
     name = "Shortufse Sapper",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -4967,7 +4873,6 @@ NS.RegisterNamedMob(146963, {
     summary = [=[
         Shortufse Sappers are goblins located in Ashwood Depot in Darkshore during In Darkest Night. They are killed by Tyrande Whisperwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explosives Pack",
@@ -4980,7 +4885,7 @@ NS.RegisterNamedMob(146963, {
 -- === END: 146963 ===
 
 -- === ENTRY: 33057 ===
--- generated: e4436f5111a6
+-- generated: fa37027e174a
 NS.RegisterNamedMob(33057, {
     name = "Twilight Zealot (Darkshore)",
     subtitle = "Human · Twilight's Hammer",
@@ -4997,7 +4902,6 @@ NS.RegisterNamedMob(33057, {
     summary = [=[
         Twilight Zealots are humans of the Twilight's Hammer cult found at the Earthshatter Cavern in Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75019,
@@ -5022,7 +4926,7 @@ NS.RegisterNamedMob(33057, {
 -- === END: 33057 ===
 
 -- === ENTRY: gren_tornfur ===
--- generated: 4155893c808c
+-- generated: 73fa74d240f5
 NS.RegisterNamedMob("gren_tornfur", {
     name = "Gren Tornfur",
     subtitle = "Furbolg · Blackwood tribe",
@@ -5041,7 +4945,6 @@ NS.RegisterNamedMob("gren_tornfur", {
 
         During the War of the Thorns, Gren Tornfur was rescued by the Alliance as the Horde marched in. By the time of the Battle for Darkshore, he had been consumed by dark magic and corrupted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 287042,
@@ -5087,7 +4990,7 @@ NS.RegisterNamedMob("gren_tornfur", {
 -- === END: gren_tornfur ===
 
 -- === ENTRY: 147263 ===
--- generated: 814529341b1f
+-- generated: ecad1bc54652
 NS.RegisterNamedMob(147263, {
     name = "Twilight Galecaster",
     subtitle = "Twilight's Hammer",
@@ -5102,7 +5005,6 @@ NS.RegisterNamedMob(147263, {
     summary = [=[
         Twilight Galecasters are humans, worgen, blood elves, and orcs located at the Eye of the Vortex in Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256066,
@@ -5139,7 +5041,7 @@ NS.RegisterNamedMob(147263, {
 -- === END: 147263 ===
 
 -- === ENTRY: 147270 ===
--- generated: 8d32ac4c2042
+-- generated: dd1381c5073b
 NS.RegisterNamedMob(147270, {
     name = "Twilight Enforcer (Darkshore)",
     subtitle = "Twilight's Hammer",
@@ -5152,7 +5054,6 @@ NS.RegisterNamedMob(147270, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Enforcers are located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33914,
@@ -5181,7 +5082,7 @@ NS.RegisterNamedMob(147270, {
 -- === END: 147270 ===
 
 -- === ENTRY: 147264 ===
--- generated: 2047b91f9a14
+-- generated: 940cb24c9003
 NS.RegisterNamedMob(147264, {
     name = "Twilight Flamebringer",
     subtitle = "Twilight's Hammer",
@@ -5196,7 +5097,6 @@ NS.RegisterNamedMob(147264, {
     summary = [=[
         Twilight Flamebringers are humans, worgen, blood elves, and orcs located in the Blazing Strand in Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288710,
@@ -5232,7 +5132,7 @@ NS.RegisterNamedMob(147264, {
 -- === END: 147264 ===
 
 -- === ENTRY: 32989 ===
--- generated: cd24e4072572
+-- generated: 8faba7cade32
 NS.RegisterNamedMob(32989, {
     name = "Windmaster Tzu-Tzu",
     subtitle = "Jungle troll · Twilight's Hammer",
@@ -5249,7 +5149,6 @@ NS.RegisterNamedMob(32989, {
     summary = [=[
         Windmaster Tzu-Tzu is one of the three Twilight's Hammer cultists that are responsible for the elementals that have overrun the destroyed town of Auberdine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13281,
@@ -5284,7 +5183,7 @@ NS.RegisterNamedMob(32989, {
 -- === END: 32989 ===
 
 -- === ENTRY: 147949 ===
--- generated: a4b31833da0c
+-- generated: 448b3115428c
 NS.RegisterNamedMob(147949, {
     name = "Twilight Fanatic (Master's Glaive)",
     subtitle = "Twilight's Hammer",
@@ -5299,7 +5198,6 @@ NS.RegisterNamedMob(147949, {
     summary = [=[
         Twilight Fanatics are humans, orcs, worgen, and blood elves located in at the Master's Glaive in Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183345,
@@ -5328,7 +5226,7 @@ NS.RegisterNamedMob(147949, {
 -- === END: 147949 ===
 
 -- === ENTRY: 147265 ===
--- generated: e8ea81cab41b
+-- generated: 207546964a28
 NS.RegisterNamedMob(147265, {
     name = "Twilight Stonebinder",
     subtitle = "Twilight's Hammer",
@@ -5341,7 +5239,6 @@ NS.RegisterNamedMob(147265, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Stonebinders are located in a cave channeling in Granokk in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288729,
@@ -5377,7 +5274,7 @@ NS.RegisterNamedMob(147265, {
 -- === END: 147265 ===
 
 -- === ENTRY: 34405 ===
--- generated: 990d3f09814b
+-- generated: 34516bf40368
 NS.RegisterNamedMob(34405, {
     name = "Twilight Worker",
     subtitle = "Twilight's Hammer",
@@ -5392,7 +5289,6 @@ NS.RegisterNamedMob(34405, {
     summary = [=[
         Twilight Workers are laborers of the Twilight's Hammer cult found at the Master's Glaive in Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75059,
@@ -5411,7 +5307,7 @@ NS.RegisterNamedMob(34405, {
 -- === END: 34405 ===
 
 -- === ENTRY: 2172 ===
--- generated: e74265ea0c6d
+-- generated: 2aa8cbbaed6c
 NS.RegisterNamedMob(2172, {
     name = "Strider Clutchmother",
     subtitle = "Tallstrider",
@@ -5427,7 +5323,6 @@ NS.RegisterNamedMob(2172, {
     summary = [=[
         Strider Clutchmother is a rare mob tallstrider located in southern Darkshore, recognized by her teal skin. She roams with two Foreststrider Fledglings that both attack if she is attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7272,
@@ -5474,7 +5369,7 @@ NS.RegisterNamedMob(33903, {
 -- === END: 33903 ===
 
 -- === ENTRY: 32888 ===
--- generated: adc5031f42e4
+-- generated: 2b356059f2f7
 NS.RegisterNamedMob(32888, {
     name = "Twilight Fanatic",
     subtitle = "Human",
@@ -5490,7 +5385,6 @@ NS.RegisterNamedMob(32888, {
     summary = [=[
         Twilight Fanatics are humans of the Twilight's Hammer cult found at the Twilight's Hammer camp near Mist's Edge in Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75021,
@@ -5528,7 +5422,7 @@ NS.RegisterNamedMob(32888, {
 -- === END: 32888 ===
 
 -- === ENTRY: 144842 ===
--- generated: 93a441ee060b
+-- generated: 9f19345add40
 NS.RegisterNamedMob(144842, {
     name = "Tide Crawler",
     subtitle = "Crab",
@@ -5542,7 +5436,6 @@ NS.RegisterNamedMob(144842, {
         { "Status", "Killable" },
     },
     summary = [=[Tide Crawlers are crabs located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243563,
@@ -5556,7 +5449,7 @@ NS.RegisterNamedMob(144842, {
 -- === END: 144842 ===
 
 -- === ENTRY: 34282 ===
--- generated: b23271ac0f7c
+-- generated: 7d070a46e966
 NS.RegisterNamedMob(34282, {
     name = "Twilight Rider",
     subtitle = "Human · Twilight's Hammer",
@@ -5574,7 +5467,6 @@ NS.RegisterNamedMob(34282, {
     summary = [=[
         Twilight Riders are Twilight's Hammer drake riders found flying around the Eye of the Vortex in Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65060,
@@ -5592,7 +5484,7 @@ NS.RegisterNamedMob(34282, {
 -- === END: 34282 ===
 
 -- === ENTRY: 147659 ===
--- generated: 1d602f9aac68
+-- generated: 302c85c7a9cc
 NS.RegisterNamedMob(147659, {
     name = "Tormented Highborne",
     subtitle = "Banshee · Highborne",
@@ -5607,7 +5499,6 @@ NS.RegisterNamedMob(147659, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Highborne are banshees located in the Ruins of Mathystra in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 284171,
@@ -5625,7 +5516,7 @@ NS.RegisterNamedMob(147659, {
 -- === END: 147659 ===
 
 -- === ENTRY: 147723 ===
--- generated: 929135cfc781
+-- generated: 8c487aba55d1
 NS.RegisterNamedMob(147723, {
     name = "Tortured Spirit (Darkshore)",
     subtitle = "Voidwraith",
@@ -5639,7 +5530,6 @@ NS.RegisterNamedMob(147723, {
         { "Status", "Killable" },
     },
     summary = [=[Tortured Spirits are voidwraiths located at the Tower of Althalaxx in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157355,
@@ -5660,7 +5550,7 @@ NS.RegisterNamedMob(147723, {
 -- === END: 147723 ===
 
 -- === ENTRY: 34326 ===
--- generated: 17e40eff4da6
+-- generated: 03ea1b557442
 NS.RegisterNamedMob(34326, {
     name = "Doomspeaker Trevellion",
     subtitle = "Human · Twilight's Hammer",
@@ -5678,7 +5568,6 @@ NS.RegisterNamedMob(34326, {
     summary = [=[
         Doomspeaker Trevellion is a human of the Twilight's Hammer cult found at the Master's Glaive in Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -5706,7 +5595,7 @@ NS.RegisterNamedMob(34326, {
 -- === END: 34326 ===
 
 -- === ENTRY: 34427 ===
--- generated: fb94096f5737
+-- generated: 8d08e765f0e2
 NS.RegisterNamedMob(34427, {
     name = "Thalya the Voidcaller",
     subtitle = "Human · Twilight's Hammer",
@@ -5723,7 +5612,6 @@ NS.RegisterNamedMob(34427, {
     summary = [=[
         Thalya the Voidcaller is a human of the Twilight's Hammer cult found at the Master's Glaive in Darkshore. She is accompanied by a Voidwalker Minion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 344691,
@@ -5741,7 +5629,7 @@ NS.RegisterNamedMob(34427, {
 -- === END: 34427 ===
 
 -- === ENTRY: 149575 ===
--- generated: 8a07e34bb00f
+-- generated: 48d362049e3e
 NS.RegisterNamedMob(149575, {
     name = "Twilight Wavebreaker",
     subtitle = "Twilight's Hammer",
@@ -5754,7 +5642,6 @@ NS.RegisterNamedMob(149575, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Wavebreakers are cultists located in the Maw of the Void in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38033,
@@ -5788,7 +5675,7 @@ NS.RegisterNamedMob(149575, {
 -- === END: 149575 ===
 
 -- === ENTRY: 32988 ===
--- generated: 5abbf296961d
+-- generated: 5c3524c71d31
 NS.RegisterNamedMob(32988, {
     name = "Cloudtamer Wildmane",
     subtitle = "Tauren · Twilight's Hammer",
@@ -5805,7 +5692,6 @@ NS.RegisterNamedMob(32988, {
     summary = [=[
         Cloudtamer Wildmane is one of the three Twilight's Hammer cultists that are responsible for the elementals that have overrun the destroyed town of Auberdine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15039,
@@ -5843,7 +5729,7 @@ NS.RegisterNamedMob(32988, {
 -- === END: 32988 ===
 
 -- === ENTRY: 34423 ===
--- generated: 8af11d00cf6d
+-- generated: d546adbccc07
 NS.RegisterNamedMob(34423, {
     name = "Warlord Wrathspine",
     subtitle = "Naga lord · Darkscale",
@@ -5858,7 +5744,6 @@ NS.RegisterNamedMob(34423, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Wrathspine is a naga lord located inside the cave of Nazj'vel, in southern Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Knockdown",
@@ -5883,7 +5768,7 @@ NS.RegisterNamedMob(34423, {
 -- === END: 34423 ===
 
 -- === ENTRY: 32928 ===
--- generated: 3e14d4ee5b08
+-- generated: 986cc3a47d3a
 NS.RegisterNamedMob(32928, {
     name = "Vile Spray",
     subtitle = "Water elemental",
@@ -5897,7 +5782,6 @@ NS.RegisterNamedMob(32928, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Sprays are water elementals found along Mist's Edge in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -5941,7 +5825,7 @@ NS.RegisterNamedMob(34396, {
 -- === END: 34396 ===
 
 -- === ENTRY: 33021 ===
--- generated: 1a875033132b
+-- generated: 26b7ec930f9d
 NS.RegisterNamedMob(33021, {
     name = "Vile Grell",
     subtitle = "Grell",
@@ -5954,7 +5838,6 @@ NS.RegisterNamedMob(33021, {
         { "Location", "Cliffspring Hollow, Darkshore" },
     },
     summary = [=[Vile Grells are grells found at the Cliffspring Hollow in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75060,
@@ -5974,7 +5857,7 @@ NS.RegisterNamedMob(33021, {
 -- === END: 33021 ===
 
 -- === ENTRY: 34331 ===
--- generated: eeed502cf21c
+-- generated: afc79d74bfda
 NS.RegisterNamedMob(34331, {
     name = "Yoth'al the Devourer",
     subtitle = "N'raqi",
@@ -5988,7 +5871,6 @@ NS.RegisterNamedMob(34331, {
         { "Status", "Killable" },
     },
     summary = [=[Yoth'al the Devourer is a faceless one in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16568,
@@ -6039,7 +5921,7 @@ NS.RegisterNamedMob(33024, {
 -- === END: 33024 ===
 
 -- === ENTRY: 7016 ===
--- generated: 521a8b49b067
+-- generated: f0d1d721328b
 NS.RegisterNamedMob(7016, {
     name = "Lady Vespira",
     subtitle = "Naga · Stormscale (presumed)",
@@ -6054,7 +5936,6 @@ NS.RegisterNamedMob(7016, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Vespira is a rare naga found in Darkshore. She is on an 8.5 to 12.5 hour respawn timer.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12549,
@@ -6146,7 +6027,7 @@ NS.RegisterNamedMob(33864, {
 -- === END: 33864 ===
 
 -- === ENTRY: 33022 ===
--- generated: a6f83ee5999a
+-- generated: 526cac05c329
 NS.RegisterNamedMob(33022, {
     name = "Vile Corruptor",
     subtitle = "Satyr",
@@ -6160,7 +6041,6 @@ NS.RegisterNamedMob(33022, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Corruptors are satyrs found at the Cliffspring Hollow in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75061,
@@ -6202,7 +6082,7 @@ NS.RegisterNamedMob(34304, {
 -- === END: 34304 ===
 
 -- === ENTRY: 33180 ===
--- generated: 8f91d69c0375
+-- generated: b9fc9910a3d7
 NS.RegisterNamedMob(33180, {
     name = "Writhing Highborne",
     subtitle = "Wraith · Highborne",
@@ -6219,7 +6099,6 @@ NS.RegisterNamedMob(33180, {
     summary = [=[
         Writhing Highborne are wraiths of Ameth'Aran that weren't saved by Athrikus Narassin after the Sundering. They've been moved to Bashal'Aran after the Cataclysm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Doom",
@@ -6280,7 +6159,7 @@ NS.RegisterNamedMob(32999, {
 -- === END: 32999 ===
 
 -- === ENTRY: 48764 ===
--- generated: d0efb2bfe22b
+-- generated: 0618865de830
 NS.RegisterNamedMob(48764, {
     name = "Telarius Voidstrider",
     subtitle = "Named Creature",
@@ -6294,7 +6173,6 @@ NS.RegisterNamedMob(48764, {
     summary = [=[
         Telarius Voidstrider is a night elf demon hunter located in the Bashal'Aran Collapse, accessed by jumping into the Maw of the Void in Darkshore. Although he is not marked as an undead, he is in fact a ghost, having been slain during a confrontation with the warden Maiev Shadowsong many years before the Shattering. Telarius was very powerful in life, and his ghost is only a shade of his former power. He carries scrolls which vaguely reveal part of the process of becoming a demon hunter. When given the writings, Ranger Glynda Nal'Shea decides to deliver them to the High Priestess to ensure that the taboo information is kept hidden.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79937,
@@ -6338,7 +6216,7 @@ NS.RegisterNamedMob(48764, {
 -- === END: 48764 ===
 
 -- === ENTRY: 145057 ===
--- generated: ef5dc8921637
+-- generated: 96989f63b92f
 NS.RegisterNamedMob(145057, {
     name = "Wisp (Darkshore)",
     subtitle = "Wisp",
@@ -6351,7 +6229,6 @@ NS.RegisterNamedMob(145057, {
         { "Location", "Darkshore" },
     },
     summary = [=[Wisps are wisps located in Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 282620,
@@ -6370,7 +6247,7 @@ NS.RegisterNamedMob(145057, {
 -- === END: 145057 ===
 
 -- === ENTRY: 149635 ===
--- generated: dc30ce21e0f7
+-- generated: c92186bdbbd5
 NS.RegisterNamedMob(149635, {
     name = "Blooming Protector",
     subtitle = "Ancient protector",
@@ -6384,7 +6261,6 @@ NS.RegisterNamedMob(149635, {
         { "Status", "Killable" },
     },
     summary = [=[Blooming Protectors are ancient protectors located in Darkshore during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 290209,
@@ -6402,7 +6278,7 @@ NS.RegisterNamedMob(149635, {
 -- === END: 149635 ===
 
 -- === ENTRY: blackpaw ===
--- generated: 4dd2b800651c
+-- generated: a66ce01635e8
 NS.RegisterNamedMob("blackpaw", {
     name = "Blackpaw",
     subtitle = "Bear",
@@ -6417,7 +6293,6 @@ NS.RegisterNamedMob("blackpaw", {
     summary = [=[
         Blackpaw is a bear located north of Bashal'Aran in Darkshore. He is also present during the Battle for Darkshore, where he was hibernating and woken by the warfront. Agathe Wyrmwood is trying to subjugate the bear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -6462,7 +6337,7 @@ NS.RegisterNamedMob("blackpaw", {
 -- === END: blackpaw ===
 
 -- === ENTRY: 146401 ===
--- generated: 934e164ebe07
+-- generated: 93cae5d301a1
 NS.RegisterNamedMob(146401, {
     name = "Darkscale Dig-Slave",
     subtitle = "Deep sea murloc · Darkscale",
@@ -6477,7 +6352,6 @@ NS.RegisterNamedMob(146401, {
         { "Status", "Killable" },
     },
     summary = [=[Darkscale Dig-Slaves are deep sea murlocs located in Darkshore during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -6495,7 +6369,7 @@ NS.RegisterNamedMob(146401, {
 -- === END: 146401 ===
 
 -- === ENTRY: 144765 ===
--- generated: 69c11d4093cd
+-- generated: 5107a121747d
 NS.RegisterNamedMob(144765, {
     name = "Asithra Diresong",
     subtitle = "Naga · Darkscale",
@@ -6510,7 +6384,6 @@ NS.RegisterNamedMob(144765, {
         { "Status", "Killable" },
     },
     summary = [=[Asithra Diresong is a naga located in Darkshore during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 283911,
@@ -6536,7 +6409,7 @@ NS.RegisterNamedMob(144765, {
 -- === END: 144765 ===
 
 -- === ENTRY: 146650 ===
--- generated: 27acda406b99
+-- generated: 31ee53b6dea9
 NS.RegisterNamedMob(146650, {
     name = "Champion Sentinel",
     subtitle = "Night elf · Sentinels",
@@ -6550,7 +6423,6 @@ NS.RegisterNamedMob(146650, {
         { "Location", "Battle for Darkshore" },
     },
     summary = [=[Champion Sentinels are night elves located in the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190410,
@@ -6585,7 +6457,7 @@ NS.RegisterNamedMob(146650, {
 -- === END: 146650 ===
 
 -- === ENTRY: 145488 ===
--- generated: a4a1d1bfb4f2
+-- generated: 2cc67e1d9fac
 NS.RegisterNamedMob(145488, {
     name = "Blightguard Alchemist",
     subtitle = "Forsaken · Blightguard, Forsaken kingdom",
@@ -6600,7 +6472,6 @@ NS.RegisterNamedMob(145488, {
         { "Status", "Killable" },
     },
     summary = [=[Blightguard Alchemists are Forsaken located in Darkshore during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273956,
@@ -6621,7 +6492,7 @@ NS.RegisterNamedMob(145488, {
 -- === END: 145488 ===
 
 -- === ENTRY: 144759 ===
--- generated: b351ba4c102e
+-- generated: db2675259523
 NS.RegisterNamedMob(144759, {
     name = "Keeper Dagda",
     subtitle = "Keeper of the grove · Army of the Black Moon",
@@ -6638,7 +6509,6 @@ NS.RegisterNamedMob(144759, {
     summary = [=[
         Keeper Dagda is a keeper of the grove located in Darkshore during the Battle for Darkshore, helping the wisps near Bashal'Aran after the Alliance adventurer captured Cinderfall Grove and inspired them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22127,
@@ -6667,7 +6537,7 @@ NS.RegisterNamedMob(144759, {
 -- === END: 144759 ===
 
 -- === ENTRY: shredmaster_blix ===
--- generated: 3f85cd61b94c
+-- generated: 35a90c8dcfef
 NS.RegisterNamedMob("shredmaster_blix", {
     name = "Shredmaster Blix",
     subtitle = "Goblin",
@@ -6683,7 +6553,6 @@ NS.RegisterNamedMob("shredmaster_blix", {
     summary = [=[
         Shredmaster Blix is a goblin operaing a shredder located at Lor'danel Landing in Darkshore just before the Battle for Darkshore. During the battle, he is found in Cinderfall Grove for both factions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288949,
@@ -6706,7 +6575,7 @@ NS.RegisterNamedMob("shredmaster_blix", {
 -- === END: shredmaster_blix ===
 
 -- === ENTRY: 145267 ===
--- generated: 88b52339c1d3
+-- generated: 4a33ba044e97
 NS.RegisterNamedMob(145267, {
     name = "AzerMEK Mk. II",
     subtitle = "Shredder",
@@ -6721,7 +6590,6 @@ NS.RegisterNamedMob(145267, {
         { "Status", "Destroyable" },
     },
     summary = [=[AzerMEK Mk. II is a shredder located in Darkshore during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 284082,
@@ -6749,7 +6617,7 @@ NS.RegisterNamedMob(145267, {
 -- === END: 145267 ===
 
 -- === ENTRY: 145129 ===
--- generated: f26282028f9e
+-- generated: d79efcb47df1
 NS.RegisterNamedMob(145129, {
     name = "Deathguard Champion",
     subtitle = "Forsaken · Deathguard, Forsaken kingdom",
@@ -6764,7 +6632,6 @@ NS.RegisterNamedMob(145129, {
         { "Status", "Killable" },
     },
     summary = [=[Deathguard Champions are Forsaken located in the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -6788,7 +6655,7 @@ NS.RegisterNamedMob(145129, {
 -- === END: 145129 ===
 
 -- === ENTRY: 146653 ===
--- generated: e67b27803ca1
+-- generated: cb6531a0c7be
 NS.RegisterNamedMob(146653, {
     name = "Champion Hunter",
     subtitle = "Night elf · Hunter",
@@ -6805,7 +6672,6 @@ NS.RegisterNamedMob(146653, {
     summary = [=[
         Champion Hunters are night elves located in Battle for Darkshore. They also appear as female Champion Huntresses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288281,
@@ -6824,7 +6690,7 @@ NS.RegisterNamedMob(146653, {
 -- === END: 146653 ===
 
 -- === ENTRY: 148618 ===
--- generated: 84db3ab7d513
+-- generated: 080c3a50a519
 NS.RegisterNamedMob(148618, {
     name = "Archdruid Andrenius",
     subtitle = "Night elf",
@@ -6840,7 +6706,6 @@ NS.RegisterNamedMob(148618, {
     summary = [=[
         Archdruid Andrenius is a night elf druid located in Bashal'Aran in Darkshore during the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218803,
@@ -6866,7 +6731,7 @@ NS.RegisterNamedMob(148618, {
 -- === END: 148618 ===
 
 -- === ENTRY: 145487 ===
--- generated: 593090885806
+-- generated: e272ff055835
 NS.RegisterNamedMob(145487, {
     name = "Blightguard Fusilier",
     subtitle = "Forsaken · Blightguard, Forsaken kingdom",
@@ -6881,7 +6746,6 @@ NS.RegisterNamedMob(145487, {
         { "Status", "Killable" },
     },
     summary = [=[Blightguard Fusiliers are Forsaken located in Darkshore during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288433,
@@ -6902,7 +6766,7 @@ NS.RegisterNamedMob(145487, {
 -- === END: 145487 ===
 
 -- === ENTRY: 145485 ===
--- generated: b9955a217e44
+-- generated: b26cdc07b77a
 NS.RegisterNamedMob(145485, {
     name = "Blightguard Footman",
     subtitle = "Forsaken · Blightguard, Forsaken kingdom",
@@ -6917,7 +6781,6 @@ NS.RegisterNamedMob(145485, {
         { "Status", "Killable" },
     },
     summary = [=[Blightguard Footmen are Forsaken located in Darkshore during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -6936,7 +6799,7 @@ NS.RegisterNamedMob(145485, {
 -- === END: 145485 ===
 
 -- === ENTRY: 146677 ===
--- generated: 9e55657577cc
+-- generated: 8859b61e631f
 NS.RegisterNamedMob(146677, {
     name = "Avatar of Suffering",
     subtitle = "Avatar of Vengeance",
@@ -6952,7 +6815,6 @@ NS.RegisterNamedMob(146677, {
     summary = [=[
         Avatars of Suffering are avatars of vengeance summoned by Sira Moonwarden during the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190410,
@@ -6966,7 +6828,7 @@ NS.RegisterNamedMob(146677, {
 -- === END: 146677 ===
 
 -- === ENTRY: 148586 ===
--- generated: b3bad439f98b
+-- generated: d69808708ac8
 NS.RegisterNamedMob(148586, {
     name = "Professor Blightwell",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -6984,7 +6846,6 @@ NS.RegisterNamedMob(148586, {
     summary = [=[
         Professor Blightwell is a Forsaken located in Gloomtide Strand in Darkshore during the Battle for Darkshore. He trains Putrid Abominations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286260,
@@ -7004,7 +6865,7 @@ NS.RegisterNamedMob(148586, {
 -- === END: 148586 ===
 
 -- === ENTRY: 145195 ===
--- generated: 96b4fddd6727
+-- generated: 039e88c3ba72
 NS.RegisterNamedMob(145195, {
     name = "Dredge Fleet Destroyer",
     subtitle = "Boat · Dredge Fleet",
@@ -7019,7 +6880,6 @@ NS.RegisterNamedMob(145195, {
         { "Status", "Destroyable" },
     },
     summary = [=[Dredge Fleet Destroyers are boats located in Darkshore during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267279,
@@ -7033,7 +6893,7 @@ NS.RegisterNamedMob(145195, {
 -- === END: 145195 ===
 
 -- === ENTRY: 145513 ===
--- generated: 98c5b1de8004
+-- generated: 57a3641d1100
 NS.RegisterNamedMob(145513, {
     name = "Dredge Fleet Sawbones",
     subtitle = "Goblin · Dredge Fleet",
@@ -7048,7 +6908,6 @@ NS.RegisterNamedMob(145513, {
         { "Status", "Killable" },
     },
     summary = [=[Dredge Fleet Sawbones are goblins located in Darkshore during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133889,
@@ -7074,7 +6933,7 @@ NS.RegisterNamedMob(145513, {
 -- === END: 145513 ===
 
 -- === ENTRY: 146457 ===
--- generated: 8554106e1844
+-- generated: 1b7375dd9cdb
 NS.RegisterNamedMob(146457, {
     name = "Lieutenant Ivyth",
     subtitle = "Night elf · Army of the Black Moon",
@@ -7091,7 +6950,6 @@ NS.RegisterNamedMob(146457, {
     summary = [=[
         Lieutenant Ivyth is a night elf druid located at Mist's Edge in Darkshore during the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79870,
@@ -7133,7 +6991,7 @@ NS.RegisterNamedMob(146457, {
 -- === END: 146457 ===
 
 -- === ENTRY: myara_nightsong ===
--- generated: 53b79246ae4c
+-- generated: df971f0e3b2f
 NS.RegisterNamedMob("myara_nightsong", {
     name = "Myara Nightsong",
     subtitle = "Night elf · Army of the Black Moon, Darnassian Army",
@@ -7150,7 +7008,6 @@ NS.RegisterNamedMob("myara_nightsong", {
     summary = [=[
         Myara Sunsong is night elf acting as captain of the Darnassian Army and the commander of the Arlithrien Lodge in Amirdrassil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194584,
@@ -7187,7 +7044,7 @@ NS.RegisterNamedMob("myara_nightsong", {
 -- === END: myara_nightsong ===
 
 -- === ENTRY: 146456 ===
--- generated: 2744175455ce
+-- generated: 3ffe71b70b94
 NS.RegisterNamedMob(146456, {
     name = "Lieutenant Golras",
     subtitle = "Night elf · Army of the Black Moon",
@@ -7204,7 +7061,6 @@ NS.RegisterNamedMob(146456, {
     summary = [=[
         Lieutenant Golras is a night elf located just west of Cliffspring River in Darkshore during the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278600,
@@ -7242,7 +7098,7 @@ NS.RegisterNamedMob(146456, {
 -- === END: 146456 ===
 
 -- === ENTRY: 145510 ===
--- generated: 5d1ff3f4fcaf
+-- generated: 2f4c27739711
 NS.RegisterNamedMob(145510, {
     name = "Dredge Fleet Marine",
     subtitle = "Goblin · Dredge Fleet",
@@ -7257,7 +7113,6 @@ NS.RegisterNamedMob(145510, {
         { "Status", "Killable" },
     },
     summary = [=[Dredge Fleet Marines are goblins located in Darkshore during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288433,
@@ -7278,7 +7133,7 @@ NS.RegisterNamedMob(145510, {
 -- === END: 145510 ===
 
 -- === ENTRY: grimhorn ===
--- generated: 376e869b5a32
+-- generated: 7ee8e7cc018f
 NS.RegisterNamedMob("grimhorn", {
     name = "Grimhorn",
     subtitle = "Stag",
@@ -7296,7 +7151,6 @@ NS.RegisterNamedMob("grimhorn", {
 
         It is also present during the Battle for Darkshore, where it is locked in a struggle with Croz Bloodrage, and the two take turns getting wounded and saved by adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256378,
@@ -7343,7 +7197,7 @@ NS.RegisterNamedMob("grimhorn", {
 -- === END: grimhorn ===
 
 -- === ENTRY: kaldorei_chimaera ===
--- generated: c75438957d06
+-- generated: 470d3ee6167e
 NS.RegisterNamedMob("kaldorei_chimaera", {
     name = "Kaldorei Chimaera",
     subtitle = "Chimaera · Darnassus",
@@ -7359,7 +7213,6 @@ NS.RegisterNamedMob("kaldorei_chimaera", {
     summary = [=[
         Kaldorei Chimaeras are chimaeras located in the Battle for Darkshore. They are ridden by Kaldorei Chimaera Riders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311831,
@@ -7392,7 +7245,7 @@ NS.RegisterNamedMob("kaldorei_chimaera", {
 -- === END: kaldorei_chimaera ===
 
 -- === ENTRY: goblin_harvester ===
--- generated: 8cf160ef5e8a
+-- generated: e423ab5e349e
 NS.RegisterNamedMob("goblin_harvester", {
     name = "Goblin Harvester",
     subtitle = "Goblin shredder",
@@ -7408,7 +7261,6 @@ NS.RegisterNamedMob("goblin_harvester", {
     summary = [=[
         Goblin Harvesters are goblin shredders located in Darkshore. They also participate in the Battle for Darkshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 284263,
@@ -7440,7 +7292,7 @@ NS.RegisterNamedMob("goblin_harvester", {
 -- === END: goblin_harvester ===
 
 -- === ENTRY: 145132 ===
--- generated: 70cf2f0d020d
+-- generated: da148c7f9da7
 NS.RegisterNamedMob(145132, {
     name = "Veteran Deathguard",
     subtitle = "Forsaken · Deathguard, Forsaken kingdom",
@@ -7455,7 +7307,6 @@ NS.RegisterNamedMob(145132, {
         { "Status", "Killable" },
     },
     summary = [=[Veteran Deathguards are Forsaken located in the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -7479,7 +7330,7 @@ NS.RegisterNamedMob(145132, {
 -- === END: 145132 ===
 
 -- === ENTRY: 146485 ===
--- generated: c7a9314d3269
+-- generated: c212d15653e8
 NS.RegisterNamedMob(146485, {
     name = "Nevara Nightshade",
     subtitle = "Night elf · Army of the Black Moon",
@@ -7494,7 +7345,6 @@ NS.RegisterNamedMob(146485, {
         { "Status", "Killable" },
     },
     summary = [=[Nevara Nightshade is a night elf located in the Ruins of Auberdine during the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261488,
@@ -7541,7 +7391,7 @@ NS.RegisterNamedMob(146485, {
 -- === END: 146485 ===
 
 -- === ENTRY: 147411 ===
--- generated: 178cdfc5eea4
+-- generated: 9d3b05977eda
 NS.RegisterNamedMob(147411, {
     name = "Blightguard Captain Thedric",
     subtitle = "Forsaken · Blightguard, Forsaken kingdom",
@@ -7558,7 +7408,6 @@ NS.RegisterNamedMob(147411, {
     summary = [=[
         Blightguard Captain Thedric is a Forsaken located in Darkshore during the Battle for Darkshore. He rides a proto-dragon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blight Barrel",
@@ -7581,7 +7430,7 @@ NS.RegisterNamedMob(147411, {
 -- === END: 147411 ===
 
 -- === ENTRY: 146769 ===
--- generated: fcafd8310bf9
+-- generated: 3ce9f4ba84c0
 NS.RegisterNamedMob(146769, {
     name = "Druid of the Claw (Battle for Darkshore)",
     subtitle = "Night elf · Druids of the Claw",
@@ -7597,7 +7446,6 @@ NS.RegisterNamedMob(146769, {
         { "Status", "Killable" },
     },
     summary = [=[Druids of the Claw are night elves located in Lor'danel Landing in Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233799,
@@ -7628,7 +7476,7 @@ NS.RegisterNamedMob(146769, {
 -- === END: 146769 ===
 
 -- === ENTRY: 146657 ===
--- generated: bc778a5f3f98
+-- generated: f7ab4c0bc81a
 NS.RegisterNamedMob(146657, {
     name = "Veteran Sentinel",
     subtitle = "Night elf · Sentinels",
@@ -7643,7 +7491,6 @@ NS.RegisterNamedMob(146657, {
         { "Status", "Killable" },
     },
     summary = [=[Veteran Sentinels are night elves located in the Battle for Darkshore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190410,

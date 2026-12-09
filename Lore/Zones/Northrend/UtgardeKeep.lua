@@ -33,7 +33,7 @@ NS.RegisterNamedMob(24085, {
 -- === END: 24085 ===
 
 -- === ENTRY: 24201 ===
--- generated: efe472d5939c
+-- generated: 3d89a9559465
 NS.RegisterNamedMob(24201, {
     name = "Dalronn the Controller",
     subtitle = "Human",
@@ -49,7 +49,6 @@ NS.RegisterNamedMob(24201, {
     summary = [=[
         Dalronn the Controller is a necromancer boss in Utgarde Keep who accompanies the vrykul Skarvald the Constructor. Both of them will fight at the same time when aggroed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -147,7 +146,7 @@ NS.RegisterNamedMob(29735, {
 -- === END: 29735 ===
 
 -- === ENTRY: 24083 ===
--- generated: af05b11fb84f
+-- generated: b512f25b9e3d
 NS.RegisterNamedMob(24083, {
     name = "Enslaved Proto-Drake",
     subtitle = "Proto-dragon",
@@ -161,7 +160,6 @@ NS.RegisterNamedMob(24083, {
         { "Status", "Killable" },
     },
     summary = [=[Enslaved Proto-Drakes are proto-dragons located in Utgarde Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59692,
@@ -246,7 +244,7 @@ NS.RegisterNamedMob(23960, {
 -- === END: 23960 ===
 
 -- === ENTRY: 24079 ===
--- generated: e7b2b831386a
+-- generated: 6183b4076a83
 NS.RegisterNamedMob(24079, {
     name = "Dragonflayer Forge Master",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -261,7 +259,6 @@ NS.RegisterNamedMob(24079, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Forge Masters are vrykul located in Utgarde Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59601,
@@ -282,7 +279,7 @@ NS.RegisterNamedMob(24079, {
 -- === END: 24079 ===
 
 -- === ENTRY: 24080 ===
--- generated: fce07aef7f11
+-- generated: 1576ee9dd50f
 NS.RegisterNamedMob(24080, {
     name = "Dragonflayer Weaponsmith",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -295,7 +292,6 @@ NS.RegisterNamedMob(24080, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Weaponsmiths are vrykul located in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43930,
@@ -335,7 +331,7 @@ NS.RegisterNamedMob(24080, {
 -- === END: 24080 ===
 
 -- === ENTRY: 23961 ===
--- generated: 3245a2ab7fa1
+-- generated: 9456fd9f7e79
 NS.RegisterNamedMob(23961, {
     name = "Dragonflayer Ironhelm",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -350,7 +346,6 @@ NS.RegisterNamedMob(23961, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Ironhelms are vrykul located in Utgarde Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cauterize",
@@ -390,7 +385,7 @@ NS.RegisterNamedMob(23961, {
 -- === END: 23961 ===
 
 -- === ENTRY: 24082 ===
--- generated: cd1dd57dda2b
+-- generated: f0ff83c66e7a
 NS.RegisterNamedMob(24082, {
     name = "Proto-Drake Handler",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -403,7 +398,6 @@ NS.RegisterNamedMob(24082, {
         { "Status", "Killable" },
     },
     summary = [=[Proto-Drake Handlers are vrykul located in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37578,
@@ -443,7 +437,7 @@ NS.RegisterNamedMob(24082, {
 -- === END: 24082 ===
 
 -- === ENTRY: 24200 ===
--- generated: af44fb104ff1
+-- generated: be4f91f6e2a7
 NS.RegisterNamedMob(24200, {
     name = "Skarvald the Constructor",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -460,7 +454,6 @@ NS.RegisterNamedMob(24200, {
     summary = [=[
         Skarvald the Constructor is a vrykul boss in the Utgarde Keep. It is likely he is the one building the tunnel to Gjalerbron. He is also accompanied by Dalronn the Controller, a necromancer. Both of them will fight at the same time when aggroed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge",
@@ -619,7 +612,7 @@ NS.RegisterNamedMob(24200, {
 -- === END: 24200 ===
 
 -- === ENTRY: 24078 ===
--- generated: 54e4b7895f6b
+-- generated: 73f3acec65c4
 NS.RegisterNamedMob(24078, {
     name = "Dragonflayer Metalworker",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -634,7 +627,6 @@ NS.RegisterNamedMob(24078, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Metalworkers are vrykul located in the Furnace of Hate in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43930,
@@ -675,7 +667,7 @@ NS.RegisterNamedMob(24078, {
 -- === END: 24078 ===
 
 -- === ENTRY: 28419 ===
--- generated: 8fc257048563
+-- generated: c4bfe47ff9d8
 NS.RegisterNamedMob(28419, {
     name = "Frenzied Geist",
     subtitle = "Geist · Scourge",
@@ -688,7 +680,6 @@ NS.RegisterNamedMob(28419, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Geists are geists located in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40414,
@@ -889,7 +880,7 @@ NS.RegisterNamedMob("ingvar_the_plunderer", {
 -- === END: ingvar_the_plunderer ===
 
 -- === ENTRY: 23956 ===
--- generated: 70762661a8ec
+-- generated: e0db4509fc32
 NS.RegisterNamedMob(23956, {
     name = "Dragonflayer Strategist",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -904,7 +895,6 @@ NS.RegisterNamedMob(23956, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Strategists are vrykul located throughout Utgarde Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42972,
@@ -940,7 +930,7 @@ NS.RegisterNamedMob(23956, {
 -- === END: 23956 ===
 
 -- === ENTRY: 24849 ===
--- generated: f6bbaed5c332
+-- generated: 026b5eb679c6
 NS.RegisterNamedMob(24849, {
     name = "Proto-Drake Rider",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -955,7 +945,6 @@ NS.RegisterNamedMob(24849, {
         { "Status", "Killable" },
     },
     summary = [=[Proto-Drake Riders are vrykul located in Utgarde Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59605,
@@ -1009,7 +998,7 @@ NS.RegisterNamedMob(24071, {
 -- === END: 24071 ===
 
 -- === ENTRY: 23953 ===
--- generated: 277e90c57d0a
+-- generated: fd8401a8264b
 NS.RegisterNamedMob(23953, {
     name = "Prince Keleseth (tactics)",
     subtitle = "Darkfallen · Blood Prince Council, San'layn, Scourge",
@@ -1024,7 +1013,6 @@ NS.RegisterNamedMob(23953, {
         { "Status", "Killable" },
     },
     summary = [=[Prince Keleseth is a Darkfallen of the San'layn and the first boss of Utgarde Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -1115,7 +1103,7 @@ NS.RegisterNamedMob(23953, {
 -- === END: 23953 ===
 
 -- === ENTRY: 23970 ===
--- generated: b3e4a751f49d
+-- generated: c6858b26f6cb
 NS.RegisterNamedMob(23970, {
     name = "Vrykul Skeleton",
     subtitle = "Skeleton",
@@ -1129,7 +1117,6 @@ NS.RegisterNamedMob(23970, {
         { "Status", "Killable" },
     },
     summary = [=[Vrykul Skeletons are skeletons located in Utgarde Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59386,
@@ -1150,7 +1137,7 @@ NS.RegisterNamedMob(23970, {
 -- === END: 23970 ===
 
 -- === ENTRY: 24084 ===
--- generated: 27aea9e4cad6
+-- generated: 415661b7ffc9
 NS.RegisterNamedMob(24084, {
     name = "Tunneling Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -1165,7 +1152,6 @@ NS.RegisterNamedMob(24084, {
         { "Status", "Killable" },
     },
     summary = [=[Tunneling Ghouls are ghouls located in Utgarde Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42702,

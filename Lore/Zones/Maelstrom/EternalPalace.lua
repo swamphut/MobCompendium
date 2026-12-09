@@ -24,7 +24,7 @@ NS.RegisterNamedMob(153194, {
 -- === END: 153194 ===
 
 -- === ENTRY: 154240 ===
--- generated: 42687afa274c
+-- generated: 44456112f47f
 NS.RegisterNamedMob(154240, {
     name = "Azshara's Devoted",
     subtitle = "Naga",
@@ -39,7 +39,6 @@ NS.RegisterNamedMob(154240, {
         { "Status", "Killable" },
     },
     summary = [=[Azshara's Devoted are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299890,
@@ -53,7 +52,7 @@ NS.RegisterNamedMob(154240, {
 -- === END: 154240 ===
 
 -- === ENTRY: 155920 ===
--- generated: f009521f9d3b
+-- generated: 05458a9d83ea
 NS.RegisterNamedMob(155920, {
     name = "Azsh'ari Galeblade",
     subtitle = "Naga · Azsh'ari",
@@ -68,7 +67,6 @@ NS.RegisterNamedMob(155920, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Galeblades are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304167,
@@ -82,7 +80,7 @@ NS.RegisterNamedMob(155920, {
 -- === END: 155920 ===
 
 -- === ENTRY: 155612 ===
--- generated: 559189b15da6
+-- generated: 42ee4c71759b
 NS.RegisterNamedMob(155612, {
     name = "Azsh'ari Channeler",
     subtitle = "Naga · Azsh'ari",
@@ -97,7 +95,6 @@ NS.RegisterNamedMob(155612, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Channelers are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303312,
@@ -118,7 +115,7 @@ NS.RegisterNamedMob(155612, {
 -- === END: 155612 ===
 
 -- === ENTRY: 156132 ===
--- generated: 900f0a72d9ae
+-- generated: 86981dd87420
 NS.RegisterNamedMob(156132, {
     name = "Azsh'ari Witch",
     subtitle = "Naga · Azsh'ari",
@@ -134,7 +131,6 @@ NS.RegisterNamedMob(156132, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Witches are naga located in the Eternal Palace as part of the Orgozoa encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295822,
@@ -160,7 +156,7 @@ NS.RegisterNamedMob(156132, {
 -- === END: 156132 ===
 
 -- === ENTRY: 155271 ===
--- generated: 9de7ff4d0a09
+-- generated: edee021685dd
 NS.RegisterNamedMob(155271, {
     name = "Abyssal Spearhunter",
     subtitle = "Deep sea murloc",
@@ -174,7 +170,6 @@ NS.RegisterNamedMob(155271, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Spearhunters are deep sea murlocs located in the Darkest Depths in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304245,
@@ -212,7 +207,7 @@ NS.RegisterNamedMob(154719, {
 -- === END: 154719 ===
 
 -- === ENTRY: 155354 ===
--- generated: 6518a56aea4d
+-- generated: ee3bca406e32
 NS.RegisterNamedMob(155354, {
     name = "Azshara's Indomitable",
     subtitle = "Naga centaur",
@@ -226,7 +221,6 @@ NS.RegisterNamedMob(155354, {
         { "Status", "Killable" },
     },
     summary = [=[Azshara's Indomitables are naga centaur located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304729,
@@ -240,7 +234,7 @@ NS.RegisterNamedMob(155354, {
 -- === END: 155354 ===
 
 -- === ENTRY: 155629 ===
--- generated: 155cadeb2e16
+-- generated: 992b761807e6
 NS.RegisterNamedMob(155629, {
     name = "Azsh'ari Stormbinder",
     subtitle = "Naga · Azsh'ari",
@@ -255,7 +249,6 @@ NS.RegisterNamedMob(155629, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Stormbinders are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303185,
@@ -276,7 +269,7 @@ NS.RegisterNamedMob(155629, {
 -- === END: 155629 ===
 
 -- === ENTRY: 155813 ===
--- generated: fdd82f25787e
+-- generated: 6dc32c8f9a02
 NS.RegisterNamedMob(155813, {
     name = "Court Attendant",
     subtitle = "Naga",
@@ -290,7 +283,6 @@ NS.RegisterNamedMob(155813, {
         { "Status", "Killable" },
     },
     summary = [=[Court Attendants are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303772,
@@ -304,7 +296,7 @@ NS.RegisterNamedMob(155813, {
 -- === END: 155813 ===
 
 -- === ENTRY: 155917 ===
--- generated: c9b8b115120b
+-- generated: 27af273a81fd
 NS.RegisterNamedMob(155917, {
     name = "Azsh'ari Stormcaller",
     subtitle = "Naga · Azsh'ari",
@@ -319,7 +311,6 @@ NS.RegisterNamedMob(155917, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Stormcallers are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304189,
@@ -338,7 +329,7 @@ NS.RegisterNamedMob(155917, {
 -- === END: 155917 ===
 
 -- === ENTRY: 155634 ===
--- generated: 15e6ec3c9205
+-- generated: 55589291305b
 NS.RegisterNamedMob(155634, {
     name = "Bound Storm",
     subtitle = "Water elemental",
@@ -353,7 +344,6 @@ NS.RegisterNamedMob(155634, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Storms are water elementals located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303276,
@@ -374,7 +364,7 @@ NS.RegisterNamedMob(155634, {
 -- === END: 155634 ===
 
 -- === ENTRY: 155688 ===
--- generated: 1923231c77a1
+-- generated: 133c58f8e792
 NS.RegisterNamedMob(155688, {
     name = "Azsh'ari Frostbinder",
     subtitle = "Naga · Azsh'ari",
@@ -389,7 +379,6 @@ NS.RegisterNamedMob(155688, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Frostbinders are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303421,
@@ -417,7 +406,7 @@ NS.RegisterNamedMob(155688, {
 -- === END: 155688 ===
 
 -- === ENTRY: 155272 ===
--- generated: 82a8225a1059
+-- generated: 3a36d96c1cfa
 NS.RegisterNamedMob(155272, {
     name = "Blackwater Oracle",
     subtitle = "Deep sea murloc",
@@ -431,7 +420,6 @@ NS.RegisterNamedMob(155272, {
         { "Status", "Killable" },
     },
     summary = [=[Blackwater Oracles are deep sea murlocs located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304253,
@@ -471,7 +459,7 @@ NS.RegisterNamedMob(153059, {
 -- === END: 153059 ===
 
 -- === ENTRY: 155628 ===
--- generated: 383c8ba813f0
+-- generated: 1c9d691a82fd
 NS.RegisterNamedMob(155628, {
     name = "Azsh'ari Oracle (Eternal Palace)",
     subtitle = "Naga · Azsh'ari",
@@ -486,7 +474,6 @@ NS.RegisterNamedMob(155628, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Oracles are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303187,
@@ -531,7 +518,7 @@ NS.RegisterNamedMob(154721, {
 -- === END: 154721 ===
 
 -- === ENTRY: 155276 ===
--- generated: 3f251405123d
+-- generated: bfbc22277a0f
 NS.RegisterNamedMob(155276, {
     name = "Bursting Cragfish",
     subtitle = "Grouper",
@@ -545,7 +532,6 @@ NS.RegisterNamedMob(155276, {
         { "Status", "Killable" },
     },
     summary = [=[Bursting Cragfish are groupers located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304297,
@@ -559,7 +545,7 @@ NS.RegisterNamedMob(155276, {
 -- === END: 155276 ===
 
 -- === ENTRY: 155686 ===
--- generated: 3d98bcaa93fc
+-- generated: b5d3d2578c7c
 NS.RegisterNamedMob(155686, {
     name = "Azsh'ari Venomwatcher",
     subtitle = "Naga · Azsh'ari",
@@ -574,7 +560,6 @@ NS.RegisterNamedMob(155686, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Venomwatchers are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303506,
@@ -609,7 +594,7 @@ NS.RegisterNamedMob(155686, {
 -- === END: 155686 ===
 
 -- === ENTRY: 155768 ===
--- generated: 1d09d63fd160
+-- generated: e064ad7b9a68
 NS.RegisterNamedMob(155768, {
     name = "Squallbinder Mal'ur",
     subtitle = "Naga",
@@ -623,7 +608,6 @@ NS.RegisterNamedMob(155768, {
         { "Status", "Killable" },
     },
     summary = [=[Squallbinder Mal'ur is a naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303401,
@@ -658,7 +642,7 @@ NS.RegisterNamedMob(155768, {
 -- === END: 155768 ===
 
 -- === ENTRY: 155277 ===
--- generated: 336c4bc4509c
+-- generated: 43ab397caf75
 NS.RegisterNamedMob(155277, {
     name = "Gorjesh the Smasher",
     subtitle = "Naga brute",
@@ -672,7 +656,6 @@ NS.RegisterNamedMob(155277, {
         { "Status", "Killable" },
     },
     summary = [=[Gorjesh the Smasher is a naga brute located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303513,
@@ -701,7 +684,7 @@ NS.RegisterNamedMob(155277, {
 -- === END: 155277 ===
 
 -- === ENTRY: 154685 ===
--- generated: dee816369447
+-- generated: 93f777d86e06
 NS.RegisterNamedMob(154685, {
     name = "Echo of Delirium",
     subtitle = "N'raqi",
@@ -715,7 +698,6 @@ NS.RegisterNamedMob(154685, {
         { "Status", "Killable" },
     },
     summary = [=[The Echo of Delirium is a n'raqi located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302593,
@@ -731,7 +713,7 @@ NS.RegisterNamedMob(154685, {
 -- === END: 154685 ===
 
 -- === ENTRY: 155873 ===
--- generated: 62047ad05991
+-- generated: 6aefdc7e721f
 NS.RegisterNamedMob(155873, {
     name = "Darkcast Annihilator",
     subtitle = "N'raqi",
@@ -745,7 +727,6 @@ NS.RegisterNamedMob(155873, {
         { "Status", "Killable" },
     },
     summary = [=[Darkcast Annihilators are n'raqi located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303972,
@@ -897,7 +878,7 @@ NS.RegisterNamedMob(153142, {
 -- === END: 153142 ===
 
 -- === ENTRY: 151900 ===
--- generated: 1eb27e12fce3
+-- generated: 6cf56d0f3a79
 NS.RegisterNamedMob(151900, {
     name = "Horrific Summoner",
     subtitle = "N'raqi",
@@ -912,7 +893,6 @@ NS.RegisterNamedMob(151900, {
         { "Status", "Killable" },
     },
     summary = [=[Horrific Summoners are n'raqi located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294515,
@@ -955,7 +935,7 @@ NS.RegisterNamedMob(151581, {
 -- === END: 151581 ===
 
 -- === ENTRY: 155763 ===
--- generated: 0584fbfd7d15
+-- generated: 2a1ccf6eee35
 NS.RegisterNamedMob(155763, {
     name = "Darkweaver Kar'dress",
     subtitle = "Naga",
@@ -969,7 +949,6 @@ NS.RegisterNamedMob(155763, {
         { "Status", "Killable" },
     },
     summary = [=[Darkweaver Kar'dress is a naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303623,
@@ -995,7 +974,7 @@ NS.RegisterNamedMob(155763, {
 -- === END: 155763 ===
 
 -- === ENTRY: 156130 ===
--- generated: a7bd478536b9
+-- generated: 1f67f73e7a25
 NS.RegisterNamedMob(156130, {
     name = "Lesser Zoatroid (Eternal Palace)",
     subtitle = "Merciless one",
@@ -1010,7 +989,6 @@ NS.RegisterNamedMob(156130, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Zoatroids are greater merciless ones located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305246,
@@ -1031,7 +1009,7 @@ NS.RegisterNamedMob(156130, {
 -- === END: 156130 ===
 
 -- === ENTRY: 155275 ===
--- generated: 3ba0be9c58d3
+-- generated: 1838dad6726d
 NS.RegisterNamedMob(155275, {
     name = "Tideshaper Korvess",
     subtitle = "Naga",
@@ -1045,7 +1023,6 @@ NS.RegisterNamedMob(155275, {
         { "Status", "Killable" },
     },
     summary = [=[Tideshaper Korvess is a naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303401,
@@ -1083,7 +1060,7 @@ NS.RegisterNamedMob(155275, {
 -- === END: 155275 ===
 
 -- === ENTRY: 156133 ===
--- generated: 32c7b8c8dfce
+-- generated: 79e89cb4365f
 NS.RegisterNamedMob(156133, {
     name = "Dreadcoil Hulk",
     subtitle = "Naga brute",
@@ -1098,7 +1075,6 @@ NS.RegisterNamedMob(156133, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadcoil Hulks are naga brutes located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296691,
@@ -1138,7 +1114,7 @@ NS.RegisterNamedMob(155845, {
 -- === END: 155845 ===
 
 -- === ENTRY: 154682 ===
--- generated: 5460c092b92d
+-- generated: 580459e0e174
 NS.RegisterNamedMob(154682, {
     name = "Echo of Fear",
     subtitle = "N'raqi",
@@ -1152,7 +1128,6 @@ NS.RegisterNamedMob(154682, {
         { "Status", "Killable" },
     },
     summary = [=[Echo of Fear is a n'raqi located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303543,
@@ -1168,7 +1143,7 @@ NS.RegisterNamedMob(154682, {
 -- === END: 154682 ===
 
 -- === ENTRY: 155767 ===
--- generated: 583a9af568d9
+-- generated: 44f0a5af24ae
 NS.RegisterNamedMob(155767, {
     name = "Grul'taj",
     subtitle = "Naga brute",
@@ -1182,7 +1157,6 @@ NS.RegisterNamedMob(155767, {
         { "Status", "Killable" },
     },
     summary = [=[Grul'taj is a naga brute located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303741,
@@ -1230,7 +1204,7 @@ NS.RegisterNamedMob(153060, {
 -- === END: 153060 ===
 
 -- === ENTRY: 155791 ===
--- generated: 119b796f6d4c
+-- generated: c81cdd7264a6
 NS.RegisterNamedMob(155791, {
     name = "Horrific Shrieker",
     subtitle = "N'raqi",
@@ -1244,7 +1218,6 @@ NS.RegisterNamedMob(155791, {
         { "Status", "Killable" },
     },
     summary = [=[Horrific Shriekers are n'raqi located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303972,
@@ -1279,7 +1252,7 @@ NS.RegisterNamedMob(155791, {
 -- === END: 155791 ===
 
 -- === ENTRY: 154565 ===
--- generated: ae2df8f9d8db
+-- generated: a9b782d45aef
 NS.RegisterNamedMob(154565, {
     name = "Loyal Myrmidon",
     subtitle = "Naga",
@@ -1293,7 +1266,6 @@ NS.RegisterNamedMob(154565, {
         { "Status", "Killable" },
     },
     summary = [=[Loyal Myrmidons are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41924,
@@ -1312,7 +1284,7 @@ NS.RegisterNamedMob(154565, {
 -- === END: 154565 ===
 
 -- === ENTRY: 155273 ===
--- generated: c83fcd2b31d5
+-- generated: 1242f31a3ad1
 NS.RegisterNamedMob(155273, {
     name = "Garval the Vanquisher",
     subtitle = "Naga",
@@ -1326,7 +1298,6 @@ NS.RegisterNamedMob(155273, {
         { "Status", "Killable" },
     },
     summary = [=[Garval the Vanquisher is a naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303506,
@@ -1347,7 +1318,7 @@ NS.RegisterNamedMob(155273, {
 -- === END: 155273 ===
 
 -- === ENTRY: 155814 ===
--- generated: 0202b237cf12
+-- generated: ddd3c5b9f78f
 NS.RegisterNamedMob(155814, {
     name = "Eldritch Understudy",
     subtitle = "Naga",
@@ -1361,7 +1332,6 @@ NS.RegisterNamedMob(155814, {
         { "Status", "Killable" },
     },
     summary = [=[Eldritch Understudies are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303777,
@@ -1380,7 +1350,7 @@ NS.RegisterNamedMob(155814, {
 -- === END: 155814 ===
 
 -- === ENTRY: 155810 ===
--- generated: 2e6c1b85b10a
+-- generated: bab910dea520
 NS.RegisterNamedMob(155810, {
     name = "Frozen Sentry",
     subtitle = "Water elemental",
@@ -1394,7 +1364,6 @@ NS.RegisterNamedMob(155810, {
         { "Status", "Killable" },
     },
     summary = [=[Frozen Sentries are water elementals summoned by Squallbinder Mal'ur in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303756,
@@ -1408,7 +1377,7 @@ NS.RegisterNamedMob(155810, {
 -- === END: 155810 ===
 
 -- === ENTRY: 153064 ===
--- generated: 8875c8b94ca9
+-- generated: 09ba5077647d
 NS.RegisterNamedMob(153064, {
     name = "Overzealous Hulk",
     subtitle = "Naga brute",
@@ -1423,7 +1392,6 @@ NS.RegisterNamedMob(153064, {
         { "Status", "Killable" },
     },
     summary = [=[Overzealous Hulks are naga brutes located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298531,
@@ -1444,7 +1412,7 @@ NS.RegisterNamedMob(153064, {
 -- === END: 153064 ===
 
 -- === ENTRY: 155764 ===
--- generated: 9560e302a823
+-- generated: 72124ae6cd4e
 NS.RegisterNamedMob(155764, {
     name = "Rak'sha the Swift",
     subtitle = "Naga",
@@ -1458,7 +1426,6 @@ NS.RegisterNamedMob(155764, {
         { "Status", "Killable" },
     },
     summary = [=[Rak'sha the Swift is a naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303690,
@@ -1481,7 +1448,7 @@ NS.RegisterNamedMob(155764, {
 -- === END: 155764 ===
 
 -- === ENTRY: 153091 ===
--- generated: f2aff2d15dd0
+-- generated: 72f4325b1f36
 NS.RegisterNamedMob(153091, {
     name = "Serena Scarscale",
     subtitle = "Naga · Nazjatar Empire",
@@ -1496,7 +1463,6 @@ NS.RegisterNamedMob(153091, {
         { "Status", "Killable" },
     },
     summary = [=[Serena Scarscale is a naga sea witch who served Illidan Stormrage and Queen Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297972,
@@ -1564,7 +1530,7 @@ NS.RegisterNamedMob(152852, {
 -- === END: 152852 ===
 
 -- === ENTRY: 155919 ===
--- generated: e3cf7e123689
+-- generated: 45d916027518
 NS.RegisterNamedMob(155919, {
     name = "Stormling (Eternal Palace)",
     subtitle = "Unbound air elemental",
@@ -1579,7 +1545,6 @@ NS.RegisterNamedMob(155919, {
         { "Status", "Killable" },
     },
     summary = [=[Stormlings are unbound air elementals summoned by Azsh'ari Stormcallers in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296673,
@@ -1613,7 +1578,7 @@ NS.RegisterNamedMob(152853, {
 -- === END: 152853 ===
 
 -- === ENTRY: 155869 ===
--- generated: 7b567bce6190
+-- generated: b1d150b2e57d
 NS.RegisterNamedMob(155869, {
     name = "Shirakess Shadowcaster",
     subtitle = "Naga · Shirakess",
@@ -1628,7 +1593,6 @@ NS.RegisterNamedMob(155869, {
         { "Status", "Killable" },
     },
     summary = [=[Shirakess Shadowcaster is a naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303926,
@@ -1651,7 +1615,7 @@ NS.RegisterNamedMob(155869, {
 -- === END: 155869 ===
 
 -- === ENTRY: 132170 ===
--- generated: e12bcae803f0
+-- generated: 00185f259694
 NS.RegisterNamedMob(132170, {
     name = "Striped Pacu",
     subtitle = "Fish",
@@ -1665,7 +1629,6 @@ NS.RegisterNamedMob(132170, {
         { "Status", "Killable" },
     },
     summary = [=[Striped Pacu is a fish located in Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -2045,7 +2008,7 @@ NS.RegisterNamedMob(155126, {
 -- === END: 155126 ===
 
 -- === ENTRY: 153335 ===
--- generated: 8b3c92055d2b
+-- generated: 64000b09006c
 NS.RegisterNamedMob(153335, {
     name = "Potent Spark",
     subtitle = "Spark",
@@ -2058,7 +2021,6 @@ NS.RegisterNamedMob(153335, {
         { "Location", "Eternal Palace" },
     },
     summary = [=[Potent Sparks are sparks located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297851,
@@ -2141,7 +2103,7 @@ NS.RegisterNamedMob(152364, {
 -- === END: 152364 ===
 
 -- === ENTRY: 155899 ===
--- generated: 9cd46f1c47aa
+-- generated: b756315f5f4b
 NS.RegisterNamedMob(155899, {
     name = "Sak'ja",
     subtitle = "Naga",
@@ -2155,7 +2117,6 @@ NS.RegisterNamedMob(155899, {
         { "Status", "Killable" },
     },
     summary = [=[Sak'ja is a naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304048,
@@ -2181,7 +2142,7 @@ NS.RegisterNamedMob(155899, {
 -- === END: 155899 ===
 
 -- === ENTRY: 155738 ===
--- generated: 81bee559dd9a
+-- generated: b18feb201ffe
 NS.RegisterNamedMob(155738, {
     name = "Rallying Banner",
     subtitle = "Banner · Zanj'ir, Azsh'ari",
@@ -2198,7 +2159,6 @@ NS.RegisterNamedMob(155738, {
     summary = [=[
         Rallying Banners are banners summoned by Zanj'ir Gladiators, Azsh'ari Frostbinders, Azsh'ari Venomwatchers, Garval the Vanquisher, Gorjesh the Smasher, and Tideshaper Korvess in the Eternal Palace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303503,
@@ -2341,7 +2301,7 @@ NS.RegisterNamedMob(152128, {
 -- === END: 152128 ===
 
 -- === ENTRY: 152512 ===
--- generated: 1d5caa49221c
+-- generated: 9e4866489a93
 NS.RegisterNamedMob(152512, {
     name = "Stormwraith",
     subtitle = "Air elemental",
@@ -2355,7 +2315,6 @@ NS.RegisterNamedMob(152512, {
         { "Status", "Killable" },
     },
     summary = [=[Stormwraiths are air elementals located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296737,
@@ -2383,7 +2342,7 @@ NS.RegisterNamedMob(152512, {
 -- === END: 152512 ===
 
 -- === ENTRY: 155860 ===
--- generated: 3dbd8f6d3a25
+-- generated: e18f3eec1378
 NS.RegisterNamedMob(155860, {
     name = "Shirakess Voidreaper",
     subtitle = "Naga · Shirakess",
@@ -2398,7 +2357,6 @@ NS.RegisterNamedMob(155860, {
         { "Status", "Killable" },
     },
     summary = [=[Shirakess Voidreapers are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303890,
@@ -2479,7 +2437,7 @@ NS.RegisterNamedMob(155648, {
 -- === END: 155648 ===
 
 -- === ENTRY: 155619 ===
--- generated: 00fe842c8898
+-- generated: ee39bf64069a
 NS.RegisterNamedMob(155619, {
     name = "Zanj'ir Honor Guard",
     subtitle = "Naga · Zanj'ir",
@@ -2494,7 +2452,6 @@ NS.RegisterNamedMob(155619, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Honor Guards are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -2513,7 +2470,7 @@ NS.RegisterNamedMob(155619, {
 -- === END: 155619 ===
 
 -- === ENTRY: 155859 ===
--- generated: 3bd8d10c9a80
+-- generated: 25b001bce50b
 NS.RegisterNamedMob(155859, {
     name = "Vizja'ra",
     subtitle = "Naga",
@@ -2527,7 +2484,6 @@ NS.RegisterNamedMob(155859, {
         { "Status", "Killable" },
     },
     summary = [=[Vizja'ra is a naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304048,
@@ -2553,7 +2509,7 @@ NS.RegisterNamedMob(155859, {
 -- === END: 155859 ===
 
 -- === ENTRY: 155691 ===
--- generated: 6082c1d57e0b
+-- generated: 154639a1ac79
 NS.RegisterNamedMob(155691, {
     name = "Zanj'ir Wrangler",
     subtitle = "Naga · Zanj'ir",
@@ -2568,7 +2524,6 @@ NS.RegisterNamedMob(155691, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Wranglers are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303396,
@@ -2615,7 +2570,7 @@ NS.RegisterNamedMob(154723, {
 -- === END: 154723 ===
 
 -- === ENTRY: 154612 ===
--- generated: 15b3c380c57a
+-- generated: f286474aa903
 NS.RegisterNamedMob(154612, {
     name = "Unleashed Nightmare",
     subtitle = "Mutated abomination",
@@ -2629,7 +2584,6 @@ NS.RegisterNamedMob(154612, {
         { "Status", "Killable" },
     },
     summary = [=[Unleashed Nightmares are mutated abominations located in Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294652,
@@ -2645,7 +2599,7 @@ NS.RegisterNamedMob(154612, {
 -- === END: 154612 ===
 
 -- === ENTRY: 156625 ===
--- generated: 7b1c7de25a61
+-- generated: fdb3820004cb
 NS.RegisterNamedMob(156625, {
     name = "Zoatroid (Eternal Palace)",
     subtitle = "Merciless one",
@@ -2662,7 +2616,6 @@ NS.RegisterNamedMob(156625, {
     summary = [=[
         Zoatroids are greater merciless ones located in the Eternal Palace. Others are part of the Orgozoa encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298465,
@@ -2688,7 +2641,7 @@ NS.RegisterNamedMob(156625, {
 -- === END: 156625 ===
 
 -- === ENTRY: 155618 ===
--- generated: de3ff182a98a
+-- generated: 28f410d76f62
 NS.RegisterNamedMob(155618, {
     name = "Zanj'ir Huntress",
     subtitle = "Naga · Zanj'ir",
@@ -2703,7 +2656,6 @@ NS.RegisterNamedMob(155618, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Huntresses are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303298,
@@ -2727,7 +2679,7 @@ NS.RegisterNamedMob(155618, {
 -- === END: 155618 ===
 
 -- === ENTRY: 155689 ===
--- generated: 4f69a29fa7a8
+-- generated: 6670ef9f651b
 NS.RegisterNamedMob(155689, {
     name = "Zanj'ir Gladiator",
     subtitle = "Naga · Zanj'ir",
@@ -2742,7 +2694,6 @@ NS.RegisterNamedMob(155689, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Gladiators are naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303453,
@@ -2777,7 +2728,7 @@ NS.RegisterNamedMob(155689, {
 -- === END: 155689 ===
 
 -- === ENTRY: 155693 ===
--- generated: 53cb100d222f
+-- generated: ec84f9b7698b
 NS.RegisterNamedMob(155693, {
     name = "Subdued Brute",
     subtitle = "Naga brute",
@@ -2791,7 +2742,6 @@ NS.RegisterNamedMob(155693, {
         { "Status", "Killable" },
     },
     summary = [=[Subdued Brutes are naga brutes located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266095,
@@ -2810,7 +2760,7 @@ NS.RegisterNamedMob(155693, {
 -- === END: 155693 ===
 
 -- === ENTRY: 156131 ===
--- generated: bcecf679186e
+-- generated: b5a9194b22b8
 NS.RegisterNamedMob(156131, {
     name = "Zanj'ir Myrmidon (Eternal Palace)",
     subtitle = "Naga elite · Zanj'ir",
@@ -2826,7 +2776,6 @@ NS.RegisterNamedMob(156131, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Myrmidons are naga elites located in the Eternal Palace as part of the Orgozoa encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295779,
@@ -2854,7 +2803,7 @@ NS.RegisterNamedMob(156131, {
 -- === END: 156131 ===
 
 -- === ENTRY: 155616 ===
--- generated: e313725f7fe8
+-- generated: 5693fa301221
 NS.RegisterNamedMob(155616, {
     name = "Zanj'ir Brute (Eternal Palace)",
     subtitle = "Naga brute · Zanj'ir",
@@ -2869,7 +2818,6 @@ NS.RegisterNamedMob(155616, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Brutes are naga brutes located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266095,
@@ -2895,7 +2843,7 @@ NS.RegisterNamedMob(155616, {
 -- === END: 155616 ===
 
 -- === ENTRY: 155871 ===
--- generated: e519ab68d671
+-- generated: 0d8d3a21233a
 NS.RegisterNamedMob(155871, {
     name = "Voidbound Terror",
     subtitle = "N'raqi",
@@ -2909,7 +2857,6 @@ NS.RegisterNamedMob(155871, {
         { "Status", "Killable" },
     },
     summary = [=[Voidbound Terrors are n'raqi located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303939,
@@ -2937,7 +2884,7 @@ NS.RegisterNamedMob(155871, {
 -- === END: 155871 ===
 
 -- === ENTRY: 155900 ===
--- generated: 812f59df2d36
+-- generated: 56e378ec34e8
 NS.RegisterNamedMob(155900, {
     name = "Zsal'iss",
     subtitle = "Naga",
@@ -2951,7 +2898,6 @@ NS.RegisterNamedMob(155900, {
         { "Status", "Killable" },
     },
     summary = [=[Zsal'iss is a naga located in the Eternal Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304049,

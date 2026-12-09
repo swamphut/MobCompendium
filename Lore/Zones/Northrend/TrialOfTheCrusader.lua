@@ -23,7 +23,7 @@ NS.RegisterNamedMob(35610, {
 -- === END: 35610 ===
 
 -- === ENTRY: 36124 ===
--- generated: 6abe4d8b8982
+-- generated: 44a648bc5f3b
 NS.RegisterNamedMob(36124, {
     name = "Harkzog",
     subtitle = "Orc · Durotar",
@@ -41,7 +41,6 @@ NS.RegisterNamedMob(36124, {
     summary = [=[
         Harkzog is a Horde warlock and is one of the possible opponents for Alliance in the Faction Champions battle in the Trial of the Crusader raid instance, together with his pet Zhaagrym.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fear",
@@ -293,7 +292,7 @@ NS.RegisterNamedMob(34460, {
 -- === END: 34460 ===
 
 -- === ENTRY: 34466 ===
--- generated: 1f6e9e425df2
+-- generated: 9624cddad9f9
 NS.RegisterNamedMob(34466, {
     name = "Anthar Forgemender",
     subtitle = "Dwarf · Church of the Holy Light, Kingdom of Ironforge",
@@ -311,7 +310,6 @@ NS.RegisterNamedMob(34466, {
     summary = [=[
         Anthar Forgemender is an Alliance dwarf priest found at the Argent Tournament in Icecrown. He also has a chance to appear in the Trial of the Crusader against the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Power Word",
@@ -662,7 +660,7 @@ NS.RegisterNamedMob(34564, {
 -- === END: 34564 ===
 
 -- === ENTRY: 34441 ===
--- generated: edae4401a24d
+-- generated: ffbb38d3f0f5
 NS.RegisterNamedMob(34441, {
     name = "Vivienne Blackwhisper",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -679,7 +677,6 @@ NS.RegisterNamedMob(34441, {
     summary = [=[
         Vivienne Blackwhisper is a Horde Forsaken priest with a chance to appear in the Trial of the Crusader against the Alliance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65546,
@@ -797,7 +794,7 @@ NS.RegisterNamedMob(34449, {
 -- === END: 34449 ===
 
 -- === ENTRY: 34815 ===
--- generated: bd73590b15d1
+-- generated: 18cd535d0863
 NS.RegisterNamedMob(34815, {
     name = "Felflame Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -814,7 +811,6 @@ NS.RegisterNamedMob(34815, {
     summary = [=[
         Felflame Infernal are demonic infernals loyal to Lord Jaraxxus inside Trial of the Crusader. They appear when Jaraxxus burrows volcanoes from the coliseum floor, in TotGC the volcanoes have health and will continually spew the infernals until killed
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66495,
@@ -835,7 +831,7 @@ NS.RegisterNamedMob(34815, {
 -- === END: 34815 ===
 
 -- === ENTRY: 34474 ===
--- generated: 887f5ff33c07
+-- generated: 790dd1ec99df
 NS.RegisterNamedMob(34474, {
     name = "Serissa Grimdabbler",
     subtitle = "Gnome · Gnomeregan",
@@ -852,7 +848,6 @@ NS.RegisterNamedMob(34474, {
     summary = [=[
         Serissa Grimdabbler is an Alliance warlock and is one of the possible opponents for Horde in the Faction Champions battle in the Trial of the Crusader raid instance, together with her pet Zhaagrym.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fear",
@@ -998,7 +993,7 @@ NS.RegisterNamedMob(34461, {
 -- === END: 34461 ===
 
 -- === ENTRY: 36119 ===
--- generated: 3bf574dfb1de
+-- generated: 29fc12b001aa
 NS.RegisterNamedMob(36119, {
     name = "Caiphus the Stern",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -1016,7 +1011,6 @@ NS.RegisterNamedMob(36119, {
     summary = [=[
         Caiphus the Stern is a Horde Forsaken priest found at the Argent Tournament in Icecrown. He also has a chance to appear in the Trial of the Crusader against the Alliance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65546,
@@ -1082,7 +1076,7 @@ NS.RegisterNamedMob(36119, {
 -- === END: 36119 ===
 
 -- === ENTRY: 34606 ===
--- generated: 7c86450ea49c
+-- generated: 138c8e57752f
 NS.RegisterNamedMob(34606, {
     name = "Frost Sphere",
     subtitle = "Named Creature",
@@ -1093,7 +1087,6 @@ NS.RegisterNamedMob(34606, {
         { "Location", "Trial of the Crusader" },
     },
     summary = [=[Frost Sphere is an orb located in the Trial of the Crusader.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66193,
@@ -1109,7 +1102,7 @@ NS.RegisterNamedMob(34606, {
 -- === END: 34606 ===
 
 -- === ENTRY: 34780 ===
--- generated: 7ef594928539
+-- generated: 0f062618e6b4
 NS.RegisterNamedMob(34780, {
     name = "Lord Jaraxxus (tactics)",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1126,7 +1119,6 @@ NS.RegisterNamedMob(34780, {
     summary = [=[
         Lord Jaraxxus is an eredar demon lord of the Burning Legion. He is the second boss of the Trial of the Crusader raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 67108,
@@ -1394,7 +1386,7 @@ NS.RegisterNamedMob(34448, {
 -- === END: 34448 ===
 
 -- === ENTRY: 35763 ===
--- generated: 389dd84d01f2
+-- generated: d41b053fdb93
 NS.RegisterNamedMob(35763, {
     name = "Skittering Scarab",
     subtitle = "Carrion beetle",
@@ -1410,7 +1402,6 @@ NS.RegisterNamedMob(35763, {
     summary = [=[
         Skittering Scarabs are undead carrion beetles located in the Icy Depths in the Trial of the Crusader.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65775,
@@ -1424,7 +1415,7 @@ NS.RegisterNamedMob(35763, {
 -- === END: 35763 ===
 
 -- === ENTRY: 34463 ===
--- generated: 763ef106b6b8
+-- generated: ec1221f6af46
 NS.RegisterNamedMob(34463, {
     name = "Shaabad",
     subtitle = "Draenei · Exodar",
@@ -1441,7 +1432,6 @@ NS.RegisterNamedMob(34463, {
     summary = [=[
         Shaabad is an Alliance draenei shaman with a chance to appear in the Trial of the Crusader against the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Earth Shock",
@@ -1848,7 +1838,7 @@ NS.RegisterNamedMob(34470, {
 -- === END: 34470 ===
 
 -- === ENTRY: 34826 ===
--- generated: f67bd2ec14cd
+-- generated: 66ab1affa828
 NS.RegisterNamedMob(34826, {
     name = "Mistress of Pain",
     subtitle = "Shivarra · Burning Legion",
@@ -1865,7 +1855,6 @@ NS.RegisterNamedMob(34826, {
     summary = [=[
         Mistress of Pain is an elite shivarra mistress faithfully under the command of Lord Jaraxxus, appearing in the Trial of the Crusader raid. They enter the coliseum from nether portals Jaraxxus summons. In Trial of the Grand Crusader the mistresses will continue to appear as long as the portal is alive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee",
@@ -1938,7 +1927,7 @@ NS.RegisterNamedMob(36109, {
 -- === END: 36109 ===
 
 -- === ENTRY: 34472 ===
--- generated: 22ac2dcbd7fa
+-- generated: 79df64e8bf91
 NS.RegisterNamedMob(34472, {
     name = "Irieth Shadowstep",
     subtitle = "Human · Stormwind",
@@ -1955,7 +1944,6 @@ NS.RegisterNamedMob(34472, {
     summary = [=[
         Maz'dinah is a Alliance subtlety rogue and is one of the possible opponents for Horde in the Faction Champions battle in the Trial of the Crusader raid instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blind",
@@ -2087,7 +2075,7 @@ NS.RegisterNamedMob(36122, {
 -- === END: 36122 ===
 
 -- === ENTRY: 34473 ===
--- generated: a9749023f4e2
+-- generated: 680f8836ddf7
 NS.RegisterNamedMob(34473, {
     name = "Brienna Nightfell",
     subtitle = "Human · Stormwind",
@@ -2104,7 +2092,6 @@ NS.RegisterNamedMob(34473, {
     summary = [=[
         Brienna Nightfell is an Alliance shadow priest and is one of the possible opponents for Horde in the Faction Champions battle in the Trial of the Crusader raid instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414266,
@@ -2178,7 +2165,7 @@ NS.RegisterNamedMob(34473, {
 -- === END: 34473 ===
 
 -- === ENTRY: 36121 ===
--- generated: a99776fd538b
+-- generated: b411614a4b16
 NS.RegisterNamedMob(36121, {
     name = "Maz'dinah",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -2196,7 +2183,6 @@ NS.RegisterNamedMob(36121, {
     summary = [=[
         Maz'dinah is a Horde subtlety rogue and is one of the possible opponents for Alliance in the Faction Champions battle in the Trial of the Crusader raid instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blind",
@@ -2241,7 +2227,7 @@ NS.RegisterNamedMob(36121, {
 -- === END: 36121 ===
 
 -- === ENTRY: 34607 ===
--- generated: a0116f43b5fb
+-- generated: 443b73c962ea
 NS.RegisterNamedMob(34607, {
     name = "Nerubian Burrower",
     subtitle = "Crypt fiend · Scourge",
@@ -2256,7 +2242,6 @@ NS.RegisterNamedMob(34607, {
         { "Status", "Killable" },
     },
     summary = [=[Nerubian Burrowers are crypt fiends located in the Trial of the Crusader.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 67721,
@@ -2287,7 +2272,7 @@ NS.RegisterNamedMob(34607, {
 -- === END: 34607 ===
 
 -- === ENTRY: 34800 ===
--- generated: 0f61051e51ea
+-- generated: cba12c5a5b29
 NS.RegisterNamedMob(34800, {
     name = "Snobold Vassal",
     subtitle = "Snobold",
@@ -2303,7 +2288,6 @@ NS.RegisterNamedMob(34800, {
     summary = [=[
         Snobold Vassals are snobolds riding their master, Gormok the Impaler, during the Northrend Beasts encounter in the Trial of the Crusader.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66408,
@@ -2351,7 +2335,7 @@ NS.RegisterNamedMob(34825, {
 -- === END: 34825 ===
 
 -- === ENTRY: 34455 ===
--- generated: 751ece3b3c30
+-- generated: f52f92cafaba
 NS.RegisterNamedMob(34455, {
     name = "Broln Stouthorn",
     subtitle = "Tauren · United tauren tribes",
@@ -2368,7 +2352,6 @@ NS.RegisterNamedMob(34455, {
     summary = [=[
         Broln Stouthorn is a Horde enhancement shaman and is one of the possible opponents for Alliance in the Faction Champions battle in the Trial of the Crusader raid instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Earth Shock",
@@ -2831,7 +2814,7 @@ NS.RegisterNamedMob(34444, {
 -- === END: 34444 ===
 
 -- === ENTRY: 34605 ===
--- generated: 1b930f0215ca
+-- generated: a5da781bbe74
 NS.RegisterNamedMob(34605, {
     name = "Swarm Scarab",
     subtitle = "Carrion beetle",
@@ -2846,7 +2829,6 @@ NS.RegisterNamedMob(34605, {
     summary = [=[
         Swarm Scarabs are undead carrion beetles in the service of the resurrected Anub'arak inside Trial of the Crusaders Icy Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Determination",

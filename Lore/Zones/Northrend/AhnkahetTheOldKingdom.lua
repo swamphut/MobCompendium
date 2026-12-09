@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 30286 ===
--- generated: df1ffd7b0730
+-- generated: 2a06242e2e63
 NS.RegisterNamedMob(30286, {
     name = "Frostbringer",
     subtitle = "Skeletal mage · Scourge",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(30286, {
         { "Status", "Killable" },
     },
     summary = [=[Frostbringers are skeletal mages located in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15063,
@@ -45,7 +44,7 @@ NS.RegisterNamedMob(30286, {
 -- === END: 30286 ===
 
 -- === ENTRY: 30284 ===
--- generated: 3e88683cee36
+-- generated: 184755475371
 NS.RegisterNamedMob(30284, {
     name = "Bonegrinder",
     subtitle = "Flesh giant · Scourge",
@@ -60,7 +59,6 @@ NS.RegisterNamedMob(30284, {
         { "Status", "Killable" },
     },
     summary = [=[Bonegrinders are flesh giants located in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -93,7 +91,7 @@ NS.RegisterNamedMob(30284, {
 -- === END: 30284 ===
 
 -- === ENTRY: 30258 ===
--- generated: cf3abefdd056
+-- generated: 9e52381138ef
 NS.RegisterNamedMob(30258, {
     name = "Amanitar",
     subtitle = "Bog beast",
@@ -109,7 +107,6 @@ NS.RegisterNamedMob(30258, {
     summary = [=[
         Amanitar is an optional boss in Ahn'kahet: The Old Kingdom that only appears in heroic mode. The boss is located in the bog area where the Funky Fungi quest used to be completed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mini",
@@ -170,7 +167,7 @@ NS.RegisterNamedMob(30258, {
 -- === END: 30258 ===
 
 -- === ENTRY: 30287 ===
--- generated: 35b121715fc0
+-- generated: 8ea8a51c9109
 NS.RegisterNamedMob(30287, {
     name = "Plundering Geist",
     subtitle = "Geist · Scourge",
@@ -184,7 +181,6 @@ NS.RegisterNamedMob(30287, {
         { "Location", "Ahn'kahet: The Old Kingdom" },
     },
     summary = [=[Plundering Geists are geists located in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56715,
@@ -198,7 +194,7 @@ NS.RegisterNamedMob(30287, {
 -- === END: 30287 ===
 
 -- === ENTRY: 30416 ===
--- generated: 5410a51c7cf4
+-- generated: 7a3127058016
 NS.RegisterNamedMob(30416, {
     name = "Bound Fire Elemental",
     subtitle = "Fire elemental",
@@ -211,7 +207,6 @@ NS.RegisterNamedMob(30416, {
         { "Location", "Ahn'kahet: The Old Kingdom" },
     },
     summary = [=[Bound Fire Elementals are found in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12470,
@@ -230,7 +225,7 @@ NS.RegisterNamedMob(30416, {
 -- === END: 30416 ===
 
 -- === ENTRY: 30419 ===
--- generated: 454e6d135d4c
+-- generated: 08576562a669
 NS.RegisterNamedMob(30419, {
     name = "Bound Water Elemental (Ahn'kahet)",
     subtitle = "Water elemental",
@@ -244,7 +239,6 @@ NS.RegisterNamedMob(30419, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Water Elementals are water elementals found in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56862,
@@ -265,7 +259,7 @@ NS.RegisterNamedMob(30419, {
 -- === END: 30419 ===
 
 -- === ENTRY: 30418 ===
--- generated: bb7f5e80bec9
+-- generated: 198c9e0cb6fe
 NS.RegisterNamedMob(30418, {
     name = "Bound Air Elemental (Ahn'kahet)",
     subtitle = "Air elemental",
@@ -281,7 +275,6 @@ NS.RegisterNamedMob(30418, {
     summary = [=[
         Bound Air Elementals are air elementals that are guarding the Desecrated Altar in Ahn'kahet: The Old Kingdom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46150,
@@ -328,7 +321,7 @@ NS.RegisterNamedMob(30285, {
 -- === END: 30285 ===
 
 -- === ENTRY: 30276 ===
--- generated: 8d7f4a3ea3e0
+-- generated: 44323ad980fd
 NS.RegisterNamedMob(30276, {
     name = "Ahn'kahar Web Winder",
     subtitle = "Crypt fiend · Ahn'kahar",
@@ -344,7 +337,6 @@ NS.RegisterNamedMob(30276, {
     summary = [=[
         Ahn'kahar Web Winders are Ahn'kahar crypt fiends found inside the Hall of the Conquered Kings in Ahn'kahet: The Old Kingdom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56632,
@@ -372,7 +364,7 @@ NS.RegisterNamedMob(30276, {
 -- === END: 30276 ===
 
 -- === ENTRY: 30414 ===
--- generated: 9d6c47d5e7ca
+-- generated: a8dfbc7857db
 NS.RegisterNamedMob(30414, {
     name = "Forgotten One (Ahn'kahet)",
     subtitle = "N'raqi",
@@ -385,7 +377,6 @@ NS.RegisterNamedMob(30414, {
         { "Location", "Ahn'kahet: The Old Kingdom" },
     },
     summary = [=[Forgotten Ones can be found in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34322,
@@ -415,7 +406,7 @@ NS.RegisterNamedMob(30414, {
 -- === END: 30414 ===
 
 -- === ENTRY: 30283 ===
--- generated: eee9c71b1ad3
+-- generated: 24a4b427e55d
 NS.RegisterNamedMob(30283, {
     name = "Plague Walker",
     subtitle = "Plague eruptor · Scourge",
@@ -430,7 +421,6 @@ NS.RegisterNamedMob(30283, {
         { "Status", "Killable" },
     },
     summary = [=[Plague Walkers are plague eruptors located in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61459,
@@ -453,7 +443,7 @@ NS.RegisterNamedMob(30283, {
 -- === END: 30283 ===
 
 -- === ENTRY: 30279 ===
--- generated: 4f06889c4987
+-- generated: 4dc481719344
 NS.RegisterNamedMob(30279, {
     name = "Deep Crawler",
     subtitle = "Bone spider",
@@ -467,7 +457,6 @@ NS.RegisterNamedMob(30279, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Crawlers are bone spiders found in Ahn'kahet: The Old Kingdom. It can't be tamed by hunters.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56584,
@@ -497,7 +486,7 @@ NS.RegisterNamedMob(30279, {
 -- === END: 30279 ===
 
 -- === ENTRY: 30277 ===
--- generated: 39a41f1626bd
+-- generated: bdfb81eb0c71
 NS.RegisterNamedMob(30277, {
     name = "Ahn'kahar Slasher",
     subtitle = "Crypt fiend · Ahn'kahar",
@@ -514,7 +503,6 @@ NS.RegisterNamedMob(30277, {
     summary = [=[
         Ahn'kahar Slashers are crypt fiends found in the first section of the Ahn'kahet: The Old Kingdom instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42746,
@@ -543,7 +531,7 @@ NS.RegisterNamedMob(30277, {
 -- === END: 30277 ===
 
 -- === ENTRY: 31104 ===
--- generated: f3e052678d22
+-- generated: e28f8f139188
 NS.RegisterNamedMob(31104, {
     name = "Ahn'kahar Watcher",
     subtitle = "Crypt fiend · Ahn'kahar",
@@ -560,7 +548,6 @@ NS.RegisterNamedMob(31104, {
     summary = [=[
         Ahn'kahar Watchers are Ahn'kahar crypt fiends found inside the Hall of the Conquered Kings in Ahn'kahet: The Old Kingdom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42746,
@@ -588,7 +575,7 @@ NS.RegisterNamedMob(31104, {
 -- === END: 31104 ===
 
 -- === ENTRY: 30176 ===
--- generated: 2ecb918e1b77
+-- generated: 850e98cc1d2e
 NS.RegisterNamedMob(30176, {
     name = "Ahn'kahar Guardian",
     subtitle = "Crypt fiend · Ahn'kahar",
@@ -605,7 +592,6 @@ NS.RegisterNamedMob(30176, {
     summary = [=[
         Ahn'kahar Guardians spawn from eggs during the boss encounter with Elder Nadox in the Ahn'kahet: The Old Kingdom instance. While the guardian is within range of the boss, Elder Nadox becomes immune to all attacks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56153,
@@ -631,7 +617,7 @@ NS.RegisterNamedMob(30176, {
 -- === END: 30176 ===
 
 -- === ENTRY: 30391 ===
--- generated: 94eeb937dd07
+-- generated: 32b90fa2b7da
 NS.RegisterNamedMob(30391, {
     name = "Healthy Mushroom",
     subtitle = "Mushroom",
@@ -644,7 +630,6 @@ NS.RegisterNamedMob(30391, {
         { "Location", "Shimmering Bog, Ahn'kahet: The Old Kingdom" },
     },
     summary = [=[Healthy Mushroom is a mushroom located in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Potent Fungus",
@@ -659,7 +644,7 @@ NS.RegisterNamedMob(30391, {
 -- === END: 30391 ===
 
 -- === ENTRY: 30278 ===
--- generated: 2ad5232a0d3e
+-- generated: 90b02391a088
 NS.RegisterNamedMob(30278, {
     name = "Ahn'kahar Spell Flinger",
     subtitle = "Crypt fiend · Ahn'kahar",
@@ -674,7 +659,6 @@ NS.RegisterNamedMob(30278, {
         { "Status", "Killable" },
     },
     summary = [=[Ahn'kahar Spell Flingers are crypt fiends located in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56698,
@@ -702,7 +686,7 @@ NS.RegisterNamedMob(30278, {
 -- === END: 30278 ===
 
 -- === ENTRY: 30338 ===
--- generated: 8cd94d200693
+-- generated: 3a9b19dc067b
 NS.RegisterNamedMob(30338, {
     name = "Ahn'kahar Swarmer",
     subtitle = "Threadling · Ahn'kahar",
@@ -716,7 +700,6 @@ NS.RegisterNamedMob(30338, {
         { "Location", "Ahn'kahet: The Old Kingdom" },
     },
     summary = [=[Ahn'kahar Swarmers are threadlings found in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56158,
@@ -757,7 +740,7 @@ NS.RegisterNamedMob(30114, {
 -- === END: 30114 ===
 
 -- === ENTRY: 30319 ===
--- generated: eb30824d6872
+-- generated: ac65cd0197a7
 NS.RegisterNamedMob(30319, {
     name = "Twilight Darkcaster",
     subtitle = "Forsaken · Twilight's Hammer",
@@ -772,7 +755,6 @@ NS.RegisterNamedMob(30319, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Darkcasters are found in Ahn'kahet: The Old Kingdom in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61563,
@@ -803,7 +785,7 @@ NS.RegisterNamedMob(30319, {
 -- === END: 30319 ===
 
 -- === ENTRY: 30435 ===
--- generated: c291ff6b7393
+-- generated: 41d88a732c61
 NS.RegisterNamedMob(30435, {
     name = "Poisonous Mushroom",
     subtitle = "Mushroom",
@@ -816,7 +798,6 @@ NS.RegisterNamedMob(30435, {
         { "Location", "Shimmering Bog, Ahn'kahet: The Old Kingdom" },
     },
     summary = [=[Healthy Mushroom is a mushroom located in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57061,
@@ -830,7 +811,7 @@ NS.RegisterNamedMob(30435, {
 -- === END: 30435 ===
 
 -- === ENTRY: 30111 ===
--- generated: 26f5886b3d49
+-- generated: e8b7b0c95205
 NS.RegisterNamedMob(30111, {
     name = "Twilight Worshipper",
     subtitle = "Twilight's Hammer",
@@ -845,7 +826,6 @@ NS.RegisterNamedMob(30111, {
     summary = [=[
         Twilight Worshippers are jungle trolls and tauren found in Ahn'kahet: The Old Kingdom in Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61567,
@@ -873,7 +853,7 @@ NS.RegisterNamedMob(30111, {
 -- === END: 30111 ===
 
 -- === ENTRY: 30179 ===
--- generated: 9eb29a9f1a14
+-- generated: 06576d812336
 NS.RegisterNamedMob(30179, {
     name = "Twilight Apostle",
     subtitle = "Orc · Twilight's Hammer",
@@ -888,7 +868,6 @@ NS.RegisterNamedMob(30179, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Apostles are orcs found in Ahn'kahet: The Old Kingdom in Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28902,
@@ -942,7 +921,7 @@ NS.RegisterNamedMob(30624, {
 -- === END: 30624 ===
 
 -- === ENTRY: 29310 ===
--- generated: 5b7947c32433
+-- generated: 4c0a3bb287af
 NS.RegisterNamedMob(29310, {
     name = "Jedoga Shadowseeker",
     subtitle = "Orc · Twilight's Hammer",
@@ -959,7 +938,6 @@ NS.RegisterNamedMob(29310, {
     summary = [=[
         Jedoga Shadowseeker is the third boss found in Ahn'kahet. She is a female orc and leader to the Twilight's Hammer and a servant of Yogg-Saron, an Old God.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cyclone Strike",
@@ -1068,7 +1046,7 @@ NS.RegisterNamedMob(29310, {
 -- === END: 29310 ===
 
 -- === ENTRY: 30329 ===
--- generated: f854b1d1842d
+-- generated: b5934403c63a
 NS.RegisterNamedMob(30329, {
     name = "Savage Cave Beast",
     subtitle = "Bog beast",
@@ -1082,7 +1060,6 @@ NS.RegisterNamedMob(30329, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Cave Beasts are bog beasts located in the Shimmering Bog in Ahn'kahet: The Old Kingdom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",

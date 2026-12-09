@@ -26,7 +26,7 @@ NS.RegisterNamedMob(101913, {
 -- === END: 101913 ===
 
 -- === ENTRY: 98878 ===
--- generated: 7012e477b60e
+-- generated: 2042f4635fde
 NS.RegisterNamedMob(98878, {
     name = "Dreadscar Torturer",
     subtitle = "Inquisitor · Dreadscar, Burning Legion",
@@ -41,7 +41,6 @@ NS.RegisterNamedMob(98878, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadscar Torturers are inquisitors located in Dreadscar Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Expulse Shadows",
@@ -88,7 +87,7 @@ NS.RegisterNamedMob(102045, {
 -- === END: 102045 ===
 
 -- === ENTRY: 99397 ===
--- generated: 4f0671c78bfa
+-- generated: 09741a3eaf7a
 NS.RegisterNamedMob(99397, {
     name = "Dreadscar Sunderer",
     subtitle = "Wrathguard · Dreadscar, Burning Legion",
@@ -103,7 +102,6 @@ NS.RegisterNamedMob(99397, {
         { "Location", "Dreadscar Rift" },
     },
     summary = [=[Dreadscar Sunderers are wrathguard located in Dreadscar Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204087,
@@ -148,7 +146,7 @@ NS.RegisterNamedMob("dreadscar_incinerator", {
 -- === END: dreadscar_incinerator ===
 
 -- === ENTRY: 98836 ===
--- generated: 267085babe9d
+-- generated: 5035edf28eac
 NS.RegisterNamedMob(98836, {
     name = "Beshtal",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -165,7 +163,6 @@ NS.RegisterNamedMob(98836, {
     summary = [=[
         Beshtal is a jailer located at Jagganoth's Lair in the Dreadscar Rift. As he is killed in the area of the Twisting Nether, he is very likely gone for good.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188818,
@@ -186,7 +183,7 @@ NS.RegisterNamedMob(98836, {
 -- === END: 98836 ===
 
 -- === ENTRY: 119733 ===
--- generated: a54bade0186f
+-- generated: 1d747bea6ed5
 NS.RegisterNamedMob(119733, {
     name = "Xorothian Ritualist",
     subtitle = "Human · Burning Legion",
@@ -201,7 +198,6 @@ NS.RegisterNamedMob(119733, {
         { "Status", "Killable" },
     },
     summary = [=[Xorothian Ritualists are humans located on the Summoning Platform in the Dreadscar Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -249,7 +245,7 @@ NS.RegisterNamedMob(101956, {
 -- === END: 101956 ===
 
 -- === ENTRY: 98834 ===
--- generated: dfc3f8fad711
+-- generated: 1ff2a52e01f6
 NS.RegisterNamedMob(98834, {
     name = "Xel'toth",
     subtitle = "Infernal · Burning Legion",
@@ -266,7 +262,6 @@ NS.RegisterNamedMob(98834, {
     summary = [=[
         Xel'toth is an infernal located at the Jagganoth's Lair in the Dreadscar Rift. As he is killed in the area of the Twisting Nether, he is very likely gone for good.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209008,
@@ -304,7 +299,7 @@ NS.RegisterNamedMob(113678, {
 -- === END: 113678 ===
 
 -- === ENTRY: 119840 ===
--- generated: 76b6964878ee
+-- generated: 53390f60a98f
 NS.RegisterNamedMob(119840, {
     name = "Arax'ath",
     subtitle = "Man'ari eredar",
@@ -322,7 +317,6 @@ NS.RegisterNamedMob(119840, {
 
         Since he died on the Twisting Nether, he is gone for good.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135664,
@@ -436,7 +430,7 @@ NS.RegisterNamedMob(101059, {
 -- === END: 101059 ===
 
 -- === ENTRY: 98876 ===
--- generated: 6bcaeb21e108
+-- generated: d870dc9a3da1
 NS.RegisterNamedMob(98876, {
     name = "Blighted Scavenger",
     subtitle = "Felstalker · Dreadscar, Council of the Black Harvest",
@@ -452,7 +446,6 @@ NS.RegisterNamedMob(98876, {
         { "Status", "Killable / Alive" },
     },
     summary = [=[Blighted Scavengers are felstalkers located in Dreadscar Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198603,

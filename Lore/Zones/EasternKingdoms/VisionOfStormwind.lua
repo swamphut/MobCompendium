@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 157158 ===
--- generated: f2a030ca5bce
+-- generated: f8530118f3e3
 NS.RegisterNamedMob(157158, {
     name = "Cultist Slavedriver",
     subtitle = "Human · Black Empire",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(157158, {
         { "Status", "Killable" },
     },
     summary = [=[Cultist Slavedrivers are humans located in the Trade District in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309882,
@@ -33,7 +32,7 @@ NS.RegisterNamedMob(157158, {
 -- === END: 157158 ===
 
 -- === ENTRY: 158478 ===
--- generated: 60402af0dbb3
+-- generated: e2698083cb2a
 NS.RegisterNamedMob(158478, {
     name = "Corruption Tumor",
     subtitle = "Black Empire",
@@ -49,7 +48,6 @@ NS.RegisterNamedMob(158478, {
     summary = [=[
         Corruption Tumors are located in the Vision of Stormwind and in Uldum and the Vale of Eternal Blossoms during Black Empire Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308980,
@@ -69,7 +67,7 @@ NS.RegisterNamedMob(158478, {
 -- === END: 158478 ===
 
 -- === ENTRY: 158136 ===
--- generated: 744523ccf737
+-- generated: 72a777e02eb4
 NS.RegisterNamedMob(158136, {
     name = "Inquisitor Darkspeak",
     subtitle = "Human · Black Empire",
@@ -84,7 +82,6 @@ NS.RegisterNamedMob(158136, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Darkspeak is a human located in the Trade District of the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308366,
@@ -120,7 +117,7 @@ NS.RegisterNamedMob(158136, {
 -- === END: 158136 ===
 
 -- === ENTRY: 158690 ===
--- generated: f47463e75250
+-- generated: affbc090b48f
 NS.RegisterNamedMob(158690, {
     name = "Cultist Tormenter",
     subtitle = "Night elf · Black Empire",
@@ -135,7 +132,6 @@ NS.RegisterNamedMob(158690, {
         { "Status", "Killable" },
     },
     summary = [=[Cultist Tormenters are night elves located in the Trade District in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296537,
@@ -169,7 +165,7 @@ NS.RegisterNamedMob(158774, {
 -- === END: 158774 ===
 
 -- === ENTRY: 152939 ===
--- generated: df3b45e3b7f5
+-- generated: a2e1c8b36f1f
 NS.RegisterNamedMob(152939, {
     name = "Boundless Corruption",
     subtitle = "Fleshbeast · Black Empire",
@@ -184,7 +180,6 @@ NS.RegisterNamedMob(152939, {
         { "Status", "Killable" },
     },
     summary = [=[Boundless Corruptions are fleshbeasts located in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296911,
@@ -220,7 +215,7 @@ NS.RegisterNamedMob(160416, {
 -- === END: 160416 ===
 
 -- === ENTRY: 153760 ===
--- generated: 9c9cfecfc54f
+-- generated: dd0731018cd8
 NS.RegisterNamedMob(153760, {
     name = "Enthralled Footman",
     subtitle = "Human · Black Empire",
@@ -235,7 +230,6 @@ NS.RegisterNamedMob(153760, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Footmen are humans located in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298584,
@@ -251,7 +245,7 @@ NS.RegisterNamedMob(153760, {
 -- === END: 153760 ===
 
 -- === ENTRY: crawling_corruption ===
--- generated: ab6930351b94
+-- generated: 4302a5588686
 NS.RegisterNamedMob("crawling_corruption", {
     name = "Crawling Corruption",
     subtitle = "Fleshbeast · Black Empire",
@@ -268,7 +262,6 @@ NS.RegisterNamedMob("crawling_corruption", {
     summary = [=[
         Crawling Corruptions are fleshbeasts located in the Vision of Stormwind and the Vision of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296510,
@@ -286,7 +279,7 @@ NS.RegisterNamedMob("crawling_corruption", {
 -- === END: crawling_corruption ===
 
 -- === ENTRY: 5511 ===
--- generated: 5284d06bb745
+-- generated: f5db964aaeeb
 NS.RegisterNamedMob(5511, {
     name = "Therum Deepforge",
     subtitle = "Dwarf · Stormwind",
@@ -312,7 +305,6 @@ NS.RegisterNamedMob(5511, {
 
         After the Fourth War, King Anduin Wrynn commissioned Therum to forge a weapon for young adventurers of the Alliance, while Ezul'aan, Mulric Boldrock, Signilda Hardforge, and Veruca Darkstream specifically spoke with Therum about their students and the materials.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309671,
@@ -407,7 +399,7 @@ NS.RegisterNamedMob(160404, {
 -- === END: 160404 ===
 
 -- === ENTRY: 160699 ===
--- generated: 770622fb108a
+-- generated: d884df6e2793
 NS.RegisterNamedMob(160699, {
     name = "Angry Mailemental",
     subtitle = "Arcane elemental",
@@ -423,7 +415,6 @@ NS.RegisterNamedMob(160699, {
     summary = [=[
         The Angry Mailemental is an arcane elemental found hiding in mailboxes throughout the Vision of Orgrimmar and Vision of Stormwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312816,
@@ -437,7 +428,7 @@ NS.RegisterNamedMob(160699, {
 -- === END: 160699 ===
 
 -- === ENTRY: 159633 ===
--- generated: 142c40c311b1
+-- generated: 410693d388f9
 NS.RegisterNamedMob(159633, {
     name = "Cultist Executioner",
     subtitle = "Human · Black Empire",
@@ -452,7 +443,6 @@ NS.RegisterNamedMob(159633, {
         { "Status", "Killable" },
     },
     summary = [=[Cultist Executioners are humans located in the Old Town in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311323,
@@ -473,7 +463,7 @@ NS.RegisterNamedMob(159633, {
 -- === END: 159633 ===
 
 -- === ENTRY: 152809 ===
--- generated: 0cc950ea215d
+-- generated: eda81998d257
 NS.RegisterNamedMob(152809, {
     name = "Alx'kov the Infested",
     subtitle = "N'raqi · Black Empire",
@@ -488,7 +478,6 @@ NS.RegisterNamedMob(152809, {
         { "Status", "Killable" },
     },
     summary = [=[Alx'kov the Infested is a n'raqi located in the Old Town in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308305,
@@ -527,7 +516,7 @@ NS.RegisterNamedMob(152809, {
 -- === END: 152809 ===
 
 -- === ENTRY: 156145 ===
--- generated: a652ae5e45b3
+-- generated: 275c147de928
 NS.RegisterNamedMob(156145, {
     name = "Burrowing Appendage",
     subtitle = "Tentacle · Black Empire",
@@ -543,7 +532,6 @@ NS.RegisterNamedMob(156145, {
         { "Status", "Killable" },
     },
     summary = [=[Burrowing Appendages are tentacles located in the Vision of Stormwind and the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305155,
@@ -606,7 +594,7 @@ NS.RegisterNamedMob(160420, {
 -- === END: 160420 ===
 
 -- === ENTRY: 159632 ===
--- generated: f1f426df5ef6
+-- generated: a3dfd2b038ed
 NS.RegisterNamedMob(159632, {
     name = "Cultist Shadowblade",
     subtitle = "Gnome · Black Empire",
@@ -621,7 +609,6 @@ NS.RegisterNamedMob(159632, {
         { "Status", "Killable" },
     },
     summary = [=[Cultist Shadowblades are gnomes located in the Old Town in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311267,
@@ -677,7 +664,7 @@ NS.RegisterNamedMob(5519, {
 -- === END: 5519 ===
 
 -- === ENTRY: 156820 ===
--- generated: ae2281bb316d
+-- generated: 5cb872aa29ef
 NS.RegisterNamedMob(156820, {
     name = "Dod",
     subtitle = "Human",
@@ -691,7 +678,6 @@ NS.RegisterNamedMob(156820, {
         { "Status", "Killable" },
     },
     summary = [=[Dod is a human located in the Pig and Whistle Tavern in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308346,
@@ -720,7 +706,7 @@ NS.RegisterNamedMob(156820, {
 -- === END: 156820 ===
 
 -- === ENTRY: 164188 ===
--- generated: 8749bf623827
+-- generated: 5fde0ecd90ee
 NS.RegisterNamedMob(164188, {
     name = "Horrific Figment",
     subtitle = "N'raqi · Black Empire",
@@ -738,7 +724,6 @@ NS.RegisterNamedMob(164188, {
     summary = [=[
         Horrific Figments are n'raqi located in the Vision of Stormwind and the Vision of Orgrimmar. They spawn while below 50% sanity while the Faceless Mask of Dark Imagination (quest item) is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296718,
@@ -759,7 +744,7 @@ NS.RegisterNamedMob(164188, {
 -- === END: 164188 ===
 
 -- === ENTRY: 158437 ===
--- generated: 59178c4afb06
+-- generated: 740f4b40ebd7
 NS.RegisterNamedMob(158437, {
     name = "Fallen Taskmaster",
     subtitle = "Void elf · Black Empire",
@@ -774,7 +759,6 @@ NS.RegisterNamedMob(158437, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Taskmasters are void elves located in the Dwarven District in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308967,
@@ -795,7 +779,7 @@ NS.RegisterNamedMob(158437, {
 -- === END: 158437 ===
 
 -- === ENTRY: 153130 ===
--- generated: 463ea3fe156e
+-- generated: 25c2efebdcac
 NS.RegisterNamedMob(153130, {
     name = "Greater Void Elemental",
     subtitle = "Voidwalker · Black Empire",
@@ -811,7 +795,6 @@ NS.RegisterNamedMob(153130, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Void Elementals are voidwalkers located in the Vision of Orgrimmar and Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297315,
@@ -827,7 +810,7 @@ NS.RegisterNamedMob(153130, {
 -- === END: 153130 ===
 
 -- === ENTRY: 158279 ===
--- generated: 258376c9d666
+-- generated: f6ef7d19f92a
 NS.RegisterNamedMob(158279, {
     name = "Haywire Clockwork Rocket Bot",
     subtitle = "Clockwork robot",
@@ -841,7 +824,6 @@ NS.RegisterNamedMob(158279, {
         { "Status", "Destroyable" },
     },
     summary = [=[The Haywire Clockwork Rocket Bot is a clockwork robot located in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308643,
@@ -855,7 +837,7 @@ NS.RegisterNamedMob(158279, {
 -- === END: 158279 ===
 
 -- === ENTRY: 152722 ===
--- generated: e8296383bb2a
+-- generated: 2763a999ca2f
 NS.RegisterNamedMob(152722, {
     name = "Fallen Voidspeaker",
     subtitle = "Void elf · Black Empire",
@@ -870,7 +852,6 @@ NS.RegisterNamedMob(152722, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Voidspeakers are void elves located in Cathedral Square in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308172,
@@ -932,7 +913,7 @@ NS.RegisterNamedMob(156642, {
 -- === END: 156642 ===
 
 -- === ENTRY: 158158 ===
--- generated: f511e639e9ed
+-- generated: 7b37dc3558d3
 NS.RegisterNamedMob(158158, {
     name = "Forge-Guard Hurrul",
     subtitle = "Dark Iron dwarf · Forgeguard",
@@ -947,7 +928,6 @@ NS.RegisterNamedMob(158158, {
         { "Status", "Killable" },
     },
     summary = [=[Forge-Guard Hurrul is a Dark Iron dwarf located in the Dwarven District in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308406,
@@ -999,7 +979,7 @@ NS.RegisterNamedMob(158140, {
 -- === END: 158140 ===
 
 -- === ENTRY: 158315 ===
--- generated: 3f5086d53d3d
+-- generated: 747c03cbf1c4
 NS.RegisterNamedMob(158315, {
     name = "Eye of Chaos",
     subtitle = "Eye · Black Empire",
@@ -1016,7 +996,6 @@ NS.RegisterNamedMob(158315, {
     summary = [=[
         Eyes of Chaos are eyes located in the Vision of Stormwind as part of the encounter with Overlord Mathias Shaw in Old Town and later with Alleria Windrunner if Shaw was defeated. Eyes will drain sanity if the player is facing them. Do not waste any time attacking them directly, just focus on the boss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308669,
@@ -1063,7 +1042,7 @@ NS.RegisterNamedMob(152988, {
 -- === END: 152988 ===
 
 -- === ENTRY: 152987 ===
--- generated: d7a75acb12bb
+-- generated: 9b2a5305bf9c
 NS.RegisterNamedMob(152987, {
     name = "Faceless Willbreaker",
     subtitle = "N'raqi · Black Empire",
@@ -1079,7 +1058,6 @@ NS.RegisterNamedMob(152987, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Willbreakers are n'raqi located in the Vision of Orgrimmar and the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296718,
@@ -1104,7 +1082,7 @@ NS.RegisterNamedMob(152987, {
 -- === END: 152987 ===
 
 -- === ENTRY: 158035 ===
--- generated: a54dc2d48e34
+-- generated: 250479017209
 NS.RegisterNamedMob(158035, {
     name = "Magister Umbric (Vision of Stormwind)",
     subtitle = "Void elf · Black Empire",
@@ -1119,7 +1097,6 @@ NS.RegisterNamedMob(158035, {
         { "Status", "Killable" },
     },
     summary = [=[Magister Umbric is a void elf located in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309373,
@@ -1219,7 +1196,7 @@ NS.RegisterNamedMob(11026, {
 -- === END: 11026 ===
 
 -- === ENTRY: 156641 ===
--- generated: baadb1de6983
+-- generated: e02caf327f22
 NS.RegisterNamedMob(156641, {
     name = "Enthralled Weaponsmith",
     subtitle = "Black Empire",
@@ -1234,7 +1211,6 @@ NS.RegisterNamedMob(156641, {
     summary = [=[
         Enthralled Weaponsmiths are Dark Iron dwarves and gnomes located in the Dwarven District in the Vision of Stormwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306770,
@@ -1248,7 +1224,7 @@ NS.RegisterNamedMob(156641, {
 -- === END: 156641 ===
 
 -- === ENTRY: 158146 ===
--- generated: e6606a65f499
+-- generated: 9ac4b1fe643c
 NS.RegisterNamedMob(158146, {
     name = "Fallen Riftwalker",
     subtitle = "Void elf · Black Empire",
@@ -1265,7 +1241,6 @@ NS.RegisterNamedMob(158146, {
     summary = [=[
         Fallen Riftwalkers are void elves located in the Vision of Stormwind. They are found keeping watch outside the Cathedral of Light. They must be dealt with, before Alleria Windrunner can be engaged in combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308481,
@@ -1286,7 +1261,7 @@ NS.RegisterNamedMob(158146, {
 -- === END: 158146 ===
 
 -- === ENTRY: 158092 ===
--- generated: e28c7bd3300a
+-- generated: 23826e61b16e
 NS.RegisterNamedMob(158092, {
     name = "Fallen Heartpiercer",
     subtitle = "Void elf · Black Empire",
@@ -1301,7 +1276,6 @@ NS.RegisterNamedMob(158092, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Heartpiercers are void elves located in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308308,
@@ -1315,7 +1289,7 @@ NS.RegisterNamedMob(158092, {
 -- === END: 158092 ===
 
 -- === ENTRY: 160704 ===
--- generated: 6127960d23b1
+-- generated: b884ce4c62de
 NS.RegisterNamedMob(160704, {
     name = "Letter Encrusted Void Globule",
     subtitle = "Ooze · Black Empire",
@@ -1332,7 +1306,6 @@ NS.RegisterNamedMob(160704, {
     summary = [=[
         The Letter Encrusted Void Globule is an oozeling found hiding in mailboxes throughout the Vision of Orgrimmar and Vision of Stormwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296492,
@@ -1386,7 +1359,7 @@ NS.RegisterNamedMob(5510, {
 -- === END: 5510 ===
 
 -- === ENTRY: 242570 ===
--- generated: 79ec2dcd541e
+-- generated: a49b4059fca5
 NS.RegisterNamedMob(242570, {
     name = "Haymar the Devout",
     subtitle = "Blood elf",
@@ -1402,7 +1375,6 @@ NS.RegisterNamedMob(242570, {
     summary = [=[
         Haymar the Devout is a blood elf located in the Dwarven District in the Vision of Stormwind during Horrific Visions Revisited. With at least one mask active, find Haymar astride the Felreaver Deathcycle outside the Auction House. Aggro the deathcycle to have Haymar hop off, then defeat him and interact with the Voidfire Deathcycle Frame to spawn it at the base camp south of the Coreway in Dornogal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308967,
@@ -1442,7 +1414,7 @@ NS.RegisterNamedMob(242570, {
 -- === END: 242570 ===
 
 -- === ENTRY: 158157 ===
--- generated: 569fd2841aad
+-- generated: c21631217017
 NS.RegisterNamedMob(158157, {
     name = "Overlord Mathias Shaw",
     subtitle = "Human · Black Empire",
@@ -1459,7 +1431,6 @@ NS.RegisterNamedMob(158157, {
     summary = [=[
         Overlord Mathias Shaw is a corrupted version of Master Mathias Shaw located in the Vision of Stormwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292350,
@@ -1514,7 +1485,7 @@ NS.RegisterNamedMob(160708, {
 -- === END: 160708 ===
 
 -- === ENTRY: 5518 ===
--- generated: 427c1a080e1f
+-- generated: e7e2d7aef416
 NS.RegisterNamedMob(5518, {
     name = "Lilliam Sparkspindle",
     subtitle = "Gnome · Gnomeregan",
@@ -1536,7 +1507,6 @@ NS.RegisterNamedMob(5518, {
 
         A version of Lilliam appears in the Vision of Stormwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306770,
@@ -1618,7 +1588,7 @@ NS.RegisterNamedMob(159266, {
 -- === END: 159266 ===
 
 -- === ENTRY: 156795 ===
--- generated: 1d550816c55a
+-- generated: e1a78da82bca
 NS.RegisterNamedMob(156795, {
     name = "SI:7 Informant",
     subtitle = "Human · SI:7",
@@ -1632,7 +1602,6 @@ NS.RegisterNamedMob(156795, {
         { "Location", "Vision of Stormwind" },
     },
     summary = [=[SI:7 Informants are humans located in the Old Town in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298033,
@@ -1651,7 +1620,7 @@ NS.RegisterNamedMob(156795, {
 -- === END: 156795 ===
 
 -- === ENTRY: 158286 ===
--- generated: 75fa1f966a41
+-- generated: 9836c06ea69e
 NS.RegisterNamedMob(158286, {
     name = "Reprogrammed Warbot",
     subtitle = "Clockwork robot",
@@ -1664,7 +1633,6 @@ NS.RegisterNamedMob(158286, {
         { "Location", "Vision of Stormwind" },
     },
     summary = [=[The Reprogrammed Warbot is a clockwork robot located in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308645,
@@ -1678,7 +1646,7 @@ NS.RegisterNamedMob(158286, {
 -- === END: 158286 ===
 
 -- === ENTRY: 1349 ===
--- generated: 7c31a17d4091
+-- generated: 33c60f436b0c
 NS.RegisterNamedMob(1349, {
     name = "Agustus Moulaine",
     subtitle = "Human · Stormwind",
@@ -1698,7 +1666,6 @@ NS.RegisterNamedMob(1349, {
 
         In the Vision of Stormwind, a version of Agustus is found within his shop, having seemingly killed Theresa Moulaine. He is found channeling void magic on her corpse. Killing him provides the Requited Bulwark buff which increases versatility by 7% for 1 hour.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314801,
@@ -1751,7 +1718,7 @@ NS.RegisterNamedMob(1349, {
 -- === END: 1349 ===
 
 -- === ENTRY: 159275 ===
--- generated: fab43ec3ee7d
+-- generated: 62b49a3f3c8c
 NS.RegisterNamedMob(159275, {
     name = "Portal Keeper (Vision of Stormwind)",
     subtitle = "Void elf · Black Empire",
@@ -1766,7 +1733,6 @@ NS.RegisterNamedMob(159275, {
         { "Status", "Killable" },
     },
     summary = [=[Portal Keepers are void elves located in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308172,
@@ -1789,7 +1755,7 @@ NS.RegisterNamedMob(159275, {
 -- === END: 159275 ===
 
 -- === ENTRY: 156794 ===
--- generated: 3928ae6c8173
+-- generated: fdc937c12ba0
 NS.RegisterNamedMob(156794, {
     name = "SI:7 Light-Hunter",
     subtitle = "Human · SI:7",
@@ -1804,7 +1770,6 @@ NS.RegisterNamedMob(156794, {
         { "Status", "Killable" },
     },
     summary = [=[SI:7 Light-Hunters are humans located in the Old Town in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311373,
@@ -1823,7 +1788,7 @@ NS.RegisterNamedMob(156794, {
 -- === END: 156794 ===
 
 -- === ENTRY: 153541 ===
--- generated: 2b46032e7a8f
+-- generated: 1b79348f06be
 NS.RegisterNamedMob(153541, {
     name = "Slavemaster Ul'rok",
     subtitle = "N'raqi · Black Empire",
@@ -1840,7 +1805,6 @@ NS.RegisterNamedMob(153541, {
     summary = [=[
         Slavemaster Ul'rok is a n'raqi located in the Trade District in the Vision of Stormwind. The slavemaster must be dealt with before the Torment Cells can be opened.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298701,
@@ -1915,7 +1879,7 @@ NS.RegisterNamedMob(160871, {
 -- === END: 160871 ===
 
 -- === ENTRY: 156949 ===
--- generated: e1b374b40637
+-- generated: b3609227ec43
 NS.RegisterNamedMob(156949, {
     name = "Armsmaster Terenson",
     subtitle = "Human",
@@ -1929,7 +1893,6 @@ NS.RegisterNamedMob(156949, {
         { "Status", "Killable" },
     },
     summary = [=[Armsmaster Terenson is a human located in the Old Town in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311399,
@@ -1962,7 +1925,7 @@ NS.RegisterNamedMob(156949, {
 -- === END: 156949 ===
 
 -- === ENTRY: 161293 ===
--- generated: ff11ee54419b
+-- generated: 52199e44bc94
 NS.RegisterNamedMob(161293, {
     name = "Neglected Guild Bank",
     subtitle = "Golem",
@@ -1978,7 +1941,6 @@ NS.RegisterNamedMob(161293, {
     summary = [=[
         The Neglected Guild Bank is a golem located in the bank in the Vision of Stormwind. Killing it provides the Enriched buff which increases critical strike chance by 10% for 1 hour.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314112,
@@ -1992,7 +1954,7 @@ NS.RegisterNamedMob(161293, {
 -- === END: 161293 ===
 
 -- === ENTRY: 277 ===
--- generated: fc126523c3a6
+-- generated: 57d5737f1a1e
 NS.RegisterNamedMob(277, {
     name = "Roberto Pupellyverbos",
     subtitle = "Human · Stormwind",
@@ -2014,7 +1976,6 @@ NS.RegisterNamedMob(277, {
 
         A version of Roberto appears in the Vision of Stormwind in a maddened state, attacking the heroes. He is depicted as a and his shop is full of buckets of blood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43104,
@@ -2103,7 +2064,7 @@ NS.RegisterNamedMob(157838, {
 -- === END: 157838 ===
 
 -- === ENTRY: 158452 ===
--- generated: 5074d8375c7c
+-- generated: b0ad54a99645
 NS.RegisterNamedMob(158452, {
     name = "Mindtwist Tendril",
     subtitle = "Eye stalk",
@@ -2116,7 +2077,6 @@ NS.RegisterNamedMob(158452, {
         { "Location", "Vision of Stormwind" },
     },
     summary = [=[Mindtwist Tendrils are eye stalks located in the Vision of Stormwind.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308945,
@@ -2132,7 +2092,7 @@ NS.RegisterNamedMob(158452, {
 -- === END: 158452 ===
 
 -- === ENTRY: 1435 ===
--- generated: d1671d02a5d6
+-- generated: ad99d96fb73f
 NS.RegisterNamedMob(1435, {
     name = "Zardeth of the Black Claw",
     subtitle = "Human · Slaughtered Lamb coven, Kingdom of Stormwind, Council of the Black Harvest",
@@ -2156,7 +2116,6 @@ NS.RegisterNamedMob(1435, {
 
         An alternate version of Zardeth appears in the Vision of Stormwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308801,
@@ -2209,7 +2168,7 @@ NS.RegisterNamedMob(1435, {
 -- === END: 1435 ===
 
 -- === ENTRY: craggle_wobbletop ===
--- generated: d394db19a852
+-- generated: c305f61ee515
 NS.RegisterNamedMob("craggle_wobbletop", {
     name = "Craggle Wobbletop",
     subtitle = "Gnome · Gnomeregan",
@@ -2230,7 +2189,6 @@ NS.RegisterNamedMob("craggle_wobbletop", {
 
         A version of Craggle appears in the Vision of Stormwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308664,
@@ -2332,7 +2290,7 @@ NS.RegisterNamedMob("craggle_wobbletop", {
 -- === END: craggle_wobbletop ===
 
 -- === ENTRY: 158411 ===
--- generated: c09c5803ec0b
+-- generated: f407fd371929
 NS.RegisterNamedMob(158411, {
     name = "Unstable Servant",
     subtitle = "Voidwalker",
@@ -2348,7 +2306,6 @@ NS.RegisterNamedMob(158411, {
     summary = [=[
         Unstable Servants are voidwalkers summoned by Actiss the Deceiver in Uldum and by Zardeth of the Black Claw in the Vision of Stormwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308876,
@@ -2371,7 +2328,7 @@ NS.RegisterNamedMob(158411, {
 -- === END: 158411 ===
 
 -- === ENTRY: 152718 ===
--- generated: 579b833200f2
+-- generated: 7546670f2e5d
 NS.RegisterNamedMob(152718, {
     name = "Alleria Windrunner (Vision of Stormwind)",
     subtitle = "Void elf · Black Empire",
@@ -2390,7 +2347,6 @@ NS.RegisterNamedMob(152718, {
 
         She has fallen to the madness of the Void and is orchestrating the downfall of Stormwind from the Cathedral of Light. There, Turalyon is killed by Alleria as the former attempts to reason with her, dying just as adventurers enter into the vision, begging them to save his son. The adventurers are ultimately unsuccessful, as Alleria consumes Arator into a portal of the void before engaging the adventurers and being ultimately defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298701,
@@ -2462,7 +2418,7 @@ NS.RegisterNamedMob(152718, {
 -- === END: 152718 ===
 
 -- === ENTRY: 152669 ===
--- generated: 870482bf21bf
+-- generated: 0dbe4097a485
 NS.RegisterNamedMob(152669, {
     name = "Void Globule",
     subtitle = "Ooze · Black Empire",
@@ -2478,7 +2434,6 @@ NS.RegisterNamedMob(152669, {
         { "Status", "Killable" },
     },
     summary = [=[Void Globules are oozelings located in the Vision of Stormwind and in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296492,
@@ -2496,7 +2451,7 @@ NS.RegisterNamedMob(152669, {
 -- === END: 152669 ===
 
 -- === ENTRY: 238079 ===
--- generated: 9c664d0e2ae4
+-- generated: 44eedb607d7e
 NS.RegisterNamedMob(238079, {
     name = "Void-Forged Stallion",
     subtitle = "Horse",
@@ -2514,7 +2469,6 @@ NS.RegisterNamedMob(238079, {
 
         It has a 100% chance to drop the Void-Forged Stallion's Reins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,

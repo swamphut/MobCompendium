@@ -175,7 +175,7 @@ NS.RegisterNamedMob(67691, {
 -- === END: 67691 ===
 
 -- === ENTRY: 67266 ===
--- generated: 0985650f08e6
+-- generated: fde86d076567
 NS.RegisterNamedMob(67266, {
     name = "Rak'gor Bloodrazor",
     subtitle = "Orc · Kor'kron",
@@ -193,7 +193,6 @@ NS.RegisterNamedMob(67266, {
     summary = [=[
         Rak'gor Bloodrazor is an elite orc who accompanied Garrosh Hellscream to Pandaria as his bodyguard. Garrosh then ordered Rak'gor to go with Vol'jin to investigate the saurok rookery in the Dagger in the Dark scenario. He was followed by two Kor'kron Bodyguards. It is revealed in the end that he is actually an assassin, rather than a scout leader, and was dispatched by Garrosh Hellscream to put an end to Vol'jin's dissension permanently, if he proves himself a traitor by disagreeing. Throughout the ambush, he questions the adventurers' loyalties, but with the aid of Vol'jin's totems, the heroes were able to defeat the duplicitous orc.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133002,
@@ -312,7 +311,7 @@ NS.RegisterNamedMob(67748, {
 -- === END: 67748 ===
 
 -- === ENTRY: 67264 ===
--- generated: c2192a9304bf
+-- generated: 344518a20458
 NS.RegisterNamedMob(67264, {
     name = "Broodmaster Noshi",
     subtitle = "Saurok · Darkhatched tribe",
@@ -326,7 +325,6 @@ NS.RegisterNamedMob(67264, {
         { "Location", "Dagger in the Dark" },
     },
     summary = [=[Broodmaster Noshi is a saurok in the Dagger in the Dark scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Death Nova",
@@ -367,7 +365,7 @@ NS.RegisterNamedMob(68037, {
 -- === END: 68037 ===
 
 -- === ENTRY: 67263 ===
--- generated: f958d58c3121
+-- generated: 88598e814f06
 NS.RegisterNamedMob(67263, {
     name = "Darkhatched Lizard-Lord",
     subtitle = "Saurok · Darkhatched tribe",
@@ -381,7 +379,6 @@ NS.RegisterNamedMob(67263, {
         { "Location", "Dagger in the Dark" },
     },
     summary = [=[Darkhatched Lizard-Lord is a saurok in the Dagger in the Dark scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge",

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: agatha ===
--- generated: 56d2185db9d0
+-- generated: f3dc3f1e74af
 NS.RegisterNamedMob("agatha", {
     name = "Agatha",
     subtitle = "Val'kyr · Mawsworn, Sylvanas Windrunner",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob("agatha", {
         { "Status", "Deceased" },
     },
     summary = [=[Agatha is a Val'kyr in service to the Dark Lady.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83173,
@@ -97,7 +96,7 @@ NS.RegisterNamedMob("agatha", {
 -- === END: agatha ===
 
 -- === ENTRY: 178824 ===
--- generated: 4b768ce6564b
+-- generated: 0d3719165d6f
 NS.RegisterNamedMob(178824, {
     name = "Borr-Gahn",
     subtitle = "Charred behemoth · Mawsworn",
@@ -116,7 +115,6 @@ NS.RegisterNamedMob(178824, {
 
         Its name resembles Borr-Geth, a charred behemoth found in the Maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358748,
@@ -147,7 +145,7 @@ NS.RegisterNamedMob(178824, {
 -- === END: 178824 ===
 
 -- === ENTRY: 179942 ===
--- generated: 15514757655c
+-- generated: 8667172ddc23
 NS.RegisterNamedMob(179942, {
     name = "Deathseeker Eye",
     subtitle = "Soul seeker · Mawsworn",
@@ -165,7 +163,6 @@ NS.RegisterNamedMob(179942, {
     summary = [=[
         Deathseeker Eyes are soul seekers located at the Eye's Overlook in the Sanctum of Domination. They must be slain to draw the attention of the Eye of the Jailer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355992,
@@ -203,7 +200,7 @@ NS.RegisterNamedMob(179942, {
 -- === END: 179942 ===
 
 -- === ENTRY: brynja ===
--- generated: 105aa1071291
+-- generated: a6ab8b3840e0
 NS.RegisterNamedMob("brynja", {
     name = "Brynja",
     subtitle = "Val'kyr · Mawsworn, Sylvanas Windrunner",
@@ -218,7 +215,6 @@ NS.RegisterNamedMob("brynja", {
         { "Status", "Deceased" },
     },
     summary = [=[Brynja was one of the nine Val'kyr to enter a pact with Sylvanas Windrunner.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "A Murder of Crows",
@@ -273,7 +269,7 @@ NS.RegisterNamedMob("brynja", {
 -- === END: brynja ===
 
 -- === ENTRY: 180780 ===
--- generated: a2802ba80e6d
+-- generated: a8d28f5aadfe
 NS.RegisterNamedMob(180780, {
     name = "Dreadmaw (soul eater)",
     subtitle = "Soul eater",
@@ -289,7 +285,6 @@ NS.RegisterNamedMob(180780, {
     summary = [=[
         Dreadmaw is a soul eater located at Gorgoa, River of Souls in the Sanctum of Domination. It stands alongside Hollowsoul with Terrorspine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357124,
@@ -303,7 +298,7 @@ NS.RegisterNamedMob(180780, {
 -- === END: 180780 ===
 
 -- === ENTRY: 179257 ===
--- generated: bcbfdea0cb8e
+-- generated: 7e76b6642d1b
 NS.RegisterNamedMob(179257, {
     name = "Burning Shade",
     subtitle = "Shade · Mawsworn",
@@ -318,7 +313,6 @@ NS.RegisterNamedMob(179257, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Shades are shades located in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358769,
@@ -337,7 +331,7 @@ NS.RegisterNamedMob(179257, {
 -- === END: 179257 ===
 
 -- === ENTRY: 180782 ===
--- generated: cf64be0494d3
+-- generated: 60366455f605
 NS.RegisterNamedMob(180782, {
     name = "Consumed Soul",
     subtitle = "Shade · Mawsworn",
@@ -352,7 +346,6 @@ NS.RegisterNamedMob(180782, {
         { "Status", "Killable" },
     },
     summary = [=[Consumed Souls are shades located in the Torment Chambers the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358769,
@@ -366,7 +359,7 @@ NS.RegisterNamedMob(180782, {
 -- === END: 180782 ===
 
 -- === ENTRY: 178851 ===
--- generated: 3950a47cae10
+-- generated: 0b28d912f2c6
 NS.RegisterNamedMob(178851, {
     name = "Burning Stygia",
     subtitle = "Bound fire elemental",
@@ -380,7 +373,6 @@ NS.RegisterNamedMob(178851, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Stygia are bound fire elementals located in the Stygian Forge in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358239,
@@ -399,7 +391,7 @@ NS.RegisterNamedMob(178851, {
 -- === END: 178851 ===
 
 -- === ENTRY: 178731 ===
--- generated: 8c6931fbbfd6
+-- generated: 10470f6e95e4
 NS.RegisterNamedMob(178731, {
     name = "Bonesteel",
     subtitle = "Mawsworn",
@@ -412,7 +404,6 @@ NS.RegisterNamedMob(178731, {
         { "Status", "Killable" },
     },
     summary = [=[Bonesteel is a Mawsworn located in Shadowsteel Foundry in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357091,
@@ -449,7 +440,7 @@ NS.RegisterNamedMob(178731, {
 -- === END: 178731 ===
 
 -- === ENTRY: daschla ===
--- generated: 11e6d98ea57d
+-- generated: 8a70d419091f
 NS.RegisterNamedMob("daschla", {
     name = "Daschla",
     subtitle = "Val'kyr · Mawsworn, Sylvanas Windrunner",
@@ -466,7 +457,6 @@ NS.RegisterNamedMob("daschla", {
     summary = [=[
         Daschla is a Val'kyr in service to the Dark Lady. She flies around the Deathknell Graves raising the dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85950,
@@ -498,7 +488,7 @@ NS.RegisterNamedMob("daschla", {
 -- === END: daschla ===
 
 -- === ENTRY: arthura ===
--- generated: 8720c4e6fe44
+-- generated: d774e6a3b5e8
 NS.RegisterNamedMob("arthura", {
     name = "Arthura",
     subtitle = "Val'kyr · Mawsworn, Sylvanas Windrunner",
@@ -513,7 +503,6 @@ NS.RegisterNamedMob("arthura", {
         { "Status", "Deceased" },
     },
     summary = [=[Arthura is a Val'kyr in service to the Dark Lady.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83173,
@@ -562,7 +551,7 @@ NS.RegisterNamedMob("arthura", {
 -- === END: arthura ===
 
 -- === ENTRY: 175727 ===
--- generated: 31f4b22e5c86
+-- generated: 6f4a09bd7767
 NS.RegisterNamedMob(175727, {
     name = "Soulrender Dormazain",
     subtitle = "Mawsworn",
@@ -576,7 +565,6 @@ NS.RegisterNamedMob(175727, {
         { "Status", "Killable" },
     },
     summary = [=[Soulrender Dormazain is a boss located in the Font of Fury in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soulrender Dormazain",
@@ -832,7 +820,7 @@ NS.RegisterNamedMob(175727, {
 -- === END: 175727 ===
 
 -- === ENTRY: 177613 ===
--- generated: 452fee0f3578
+-- generated: f48bc70ac4b6
 NS.RegisterNamedMob(177613, {
     name = "Burning Soul (Sanctum of Domination)",
     subtitle = "Soul",
@@ -845,7 +833,6 @@ NS.RegisterNamedMob(177613, {
         { "Location", "Sanctum of Domination" },
     },
     summary = [=[Burning Souls are souls located in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 350653,
@@ -861,7 +848,7 @@ NS.RegisterNamedMob(177613, {
 -- === END: 177613 ===
 
 -- === ENTRY: 180385 ===
--- generated: 6a271697b6a9
+-- generated: 365872371026
 NS.RegisterNamedMob(180385, {
     name = "Condemned Soul Remnant",
     subtitle = "Soul",
@@ -877,7 +864,6 @@ NS.RegisterNamedMob(180385, {
     summary = [=[
         Condemned Soul Remnants are souls that fly around Gorgoa, River of Souls in the Sanctum of Domination. Killing them grants the player 20% increased movement speed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355425,
@@ -900,7 +886,7 @@ NS.RegisterNamedMob(180385, {
 -- === END: 180385 ===
 
 -- === ENTRY: 176404 ===
--- generated: 00b28be0d239
+-- generated: d2ebdf570b11
 NS.RegisterNamedMob(176404, {
     name = "Dark Sentinel (Sanctum of Domination)",
     subtitle = "Projection",
@@ -916,7 +902,6 @@ NS.RegisterNamedMob(176404, {
     summary = [=[
         Dark Sentinels are projections that spawn during the Sylvanas Windrunner encounter at the Pinnacle of Domination in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358711,
@@ -932,7 +917,7 @@ NS.RegisterNamedMob(176404, {
 -- === END: 176404 ===
 
 -- === ENTRY: 180426 ===
--- generated: 8edfd00944ec
+-- generated: b10d0ee33723
 NS.RegisterNamedMob(180426, {
     name = "Feeding Horror",
     subtitle = "Maw fog beast",
@@ -948,7 +933,6 @@ NS.RegisterNamedMob(180426, {
     summary = [=[
         Feeding Horrors are Maw fog beasts located outside of the Loom of Fates in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358695,
@@ -964,7 +948,7 @@ NS.RegisterNamedMob(180426, {
 -- === END: 180426 ===
 
 -- === ENTRY: 180427 ===
--- generated: a80fb07cd4bf
+-- generated: 5381447a02f6
 NS.RegisterNamedMob(180427, {
     name = "Loom Guardian",
     subtitle = "Maw caster · Mawsworn",
@@ -981,7 +965,6 @@ NS.RegisterNamedMob(180427, {
     summary = [=[
         Loom Guardians are Maw casters that guard the way to the Loom of Fates in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357354,
@@ -1004,7 +987,7 @@ NS.RegisterNamedMob(180427, {
 -- === END: 180427 ===
 
 -- === ENTRY: 175731 ===
--- generated: 91a3986e68a3
+-- generated: c15d46c3cdc8
 NS.RegisterNamedMob(175731, {
     name = "Guardian of the First Ones",
     subtitle = "Automa",
@@ -1020,7 +1003,6 @@ NS.RegisterNamedMob(175731, {
     summary = [=[
         The Guardian of the First Ones is an automa boss fought at the Chained Precipice in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Purging Protocol",
@@ -1200,7 +1182,7 @@ NS.RegisterNamedMob(175731, {
 -- === END: 175731 ===
 
 -- === ENTRY: 180407 ===
--- generated: 6ea52311ba2a
+-- generated: ec8f39073f39
 NS.RegisterNamedMob(180407, {
     name = "Gorgoan Sentinel",
     subtitle = "Maw caster · Mawsworn",
@@ -1217,7 +1199,6 @@ NS.RegisterNamedMob(180407, {
     summary = [=[
         Gorgoan Sentinels are Maw casters located at Gorgoa, River of Souls and the Crown of Gorgoa in the Sanctum of Domination. Several can also been found dead in the building before the River of Souls, slain by the Knights of the Ebon Blade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357239,
@@ -1238,7 +1219,7 @@ NS.RegisterNamedMob(180407, {
 -- === END: 180407 ===
 
 -- === ENTRY: 180392 ===
--- generated: 147a44adf1de
+-- generated: 5c311593e702
 NS.RegisterNamedMob(180392, {
     name = "Gorgoan Souldrinker",
     subtitle = "Maw caster · Mawsworn",
@@ -1253,7 +1234,6 @@ NS.RegisterNamedMob(180392, {
         { "Status", "Killable" },
     },
     summary = [=[Gorgoan Souldrinkers are Maw casters located at the Crown of Gorgoa in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357259,
@@ -1279,7 +1259,7 @@ NS.RegisterNamedMob(180392, {
 -- === END: 180392 ===
 
 -- === ENTRY: 180781 ===
--- generated: 4f03893eb280
+-- generated: 9f7cfc19f432
 NS.RegisterNamedMob(180781, {
     name = "Frothing Hound",
     subtitle = "Soul eater · Mawsworn",
@@ -1294,7 +1274,6 @@ NS.RegisterNamedMob(180781, {
         { "Status", "Killable" },
     },
     summary = [=[Frothing Hounds are soul eaters located in the Font of Fury in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357124,
@@ -1315,7 +1294,7 @@ NS.RegisterNamedMob(180781, {
 -- === END: 180781 ===
 
 -- === ENTRY: 178071 ===
--- generated: 0054ac3c4124
+-- generated: a32d6b8fa011
 NS.RegisterNamedMob(178071, {
     name = "Maw Assassin",
     subtitle = "Maw necromancer · Mawsworn",
@@ -1330,7 +1309,6 @@ NS.RegisterNamedMob(178071, {
         { "Status", "Killable" },
     },
     summary = [=[Maw Assassins are Maw necromancers located in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128044,
@@ -1359,7 +1337,7 @@ NS.RegisterNamedMob(178071, {
 -- === END: 178071 ===
 
 -- === ENTRY: infused_goliath ===
--- generated: e804d96f6222
+-- generated: 75bca6d629c7
 NS.RegisterNamedMob("infused_goliath", {
     name = "Infused Goliath",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -1376,7 +1354,6 @@ NS.RegisterNamedMob("infused_goliath", {
     summary = [=[
         Infused Goliaths are Mawsworn constructs located in Torghast, Tower of the Damned in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355049,
@@ -1397,7 +1374,7 @@ NS.RegisterNamedMob("infused_goliath", {
 -- === END: infused_goliath ===
 
 -- === ENTRY: 180864 ===
--- generated: d136a0040a25
+-- generated: c97548e8db40
 NS.RegisterNamedMob(180864, {
     name = "High Torturer",
     subtitle = "Maw caster · Mawsworn",
@@ -1414,7 +1391,6 @@ NS.RegisterNamedMob(180864, {
     summary = [=[
         High Torturers are Maw casters that can be found torturing the Remnant of Ner'zhul at the Penance of the Fallen King in the Sanctum of Domination. Once all of them are killed, the Remnant of Ner'zhul will be freed, making him attackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357083,
@@ -1642,7 +1618,7 @@ NS.RegisterNamedMob(175559, {
 -- === END: 175559 ===
 
 -- === ENTRY: 176879 ===
--- generated: 4fc5ce00f1f3
+-- generated: 0ef39cb975f7
 NS.RegisterNamedMob(176879, {
     name = "Hollowsoul",
     subtitle = "Maw caster · Mawsworn",
@@ -1659,7 +1635,6 @@ NS.RegisterNamedMob(176879, {
     summary = [=[
         Hollowsoul is a Maw caster who guards the entrance to the Torment Chambers from Gorgoa, River of Souls in the Sanctum of Domination. They are accompanied by two soul eaters, Dreadmaw and Terrorspine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357125,
@@ -1693,7 +1668,7 @@ NS.RegisterNamedMob(176879, {
 -- === END: 176879 ===
 
 -- === ENTRY: 180417 ===
--- generated: 0f9055f2b683
+-- generated: b13479520322
 NS.RegisterNamedMob(180417, {
     name = "Loom Artificer",
     subtitle = "Maw caster · Mawsworn",
@@ -1710,7 +1685,6 @@ NS.RegisterNamedMob(180417, {
     summary = [=[
         Loom Artificers are Maw casters that guard the way to the Loom of Fates in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357083,
@@ -1797,7 +1771,7 @@ NS.RegisterNamedMob(180665, {
 -- === END: 180665 ===
 
 -- === ENTRY: 180840 ===
--- generated: 59556c5b7ba1
+-- generated: 41153e4e8055
 NS.RegisterNamedMob(180840, {
     name = "Frostbound Devoted",
     subtitle = "Maldraxxi skeleton · Mawsworn",
@@ -1815,7 +1789,6 @@ NS.RegisterNamedMob(180840, {
     summary = [=[
         Frostbound Devoted are skeletons located in the Throne of the Damned in the Sanctum of Domination. Several are also summoned during the fight against Kel'Thuzad.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355389,
@@ -1829,7 +1802,7 @@ NS.RegisterNamedMob(180840, {
 -- === END: 180840 ===
 
 -- === ENTRY: 177892 ===
--- generated: 215ccbddf95e
+-- generated: 7e8b15d1e6c7
 NS.RegisterNamedMob(177892, {
     name = "Mawforged Goliath",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -1846,7 +1819,6 @@ NS.RegisterNamedMob(177892, {
     summary = [=[
         Mawforged Goliaths are Mawsworn constructs located in the Sanctum of Domination during the fight against Sylvanas Windrunner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355841,
@@ -1876,7 +1848,7 @@ NS.RegisterNamedMob(177892, {
 -- === END: 177892 ===
 
 -- === ENTRY: 177893 ===
--- generated: cfbe831bc30e
+-- generated: 1f229420ddcf
 NS.RegisterNamedMob(177893, {
     name = "Mawforged Colossus",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -1893,7 +1865,6 @@ NS.RegisterNamedMob(177893, {
     summary = [=[
         Mawforged Colossi are Mawsworn constructs located in the Sanctum of Domination during the fight against Sylvanas Windrunner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351562,
@@ -1923,7 +1894,7 @@ NS.RegisterNamedMob(177893, {
 -- === END: 177893 ===
 
 -- === ENTRY: 180323 ===
--- generated: 1ace8676a6a0
+-- generated: f21163143b9e
 NS.RegisterNamedMob(180323, {
     name = "Fatespawn Monstrosity",
     subtitle = "Manifestation",
@@ -1939,7 +1910,6 @@ NS.RegisterNamedMob(180323, {
     summary = [=[
         Fatespawn Monstrosities are manifestations located in the Sanctum of Domination during the fight against Fatescribe Roh-Kalo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357144,
@@ -1955,7 +1925,7 @@ NS.RegisterNamedMob(180323, {
 -- === END: 180323 ===
 
 -- === ENTRY: 179010 ===
--- generated: 0a8b125e29c8
+-- generated: fc135a1ea573
 NS.RegisterNamedMob(179010, {
     name = "Fatespawn Anomaly",
     subtitle = "Manifestation",
@@ -1971,7 +1941,6 @@ NS.RegisterNamedMob(179010, {
     summary = [=[
         Fatespawn Anomalies are manifestations located in the Sanctum of Domination during the fight against Fatescribe Roh-Kalo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353398,
@@ -1985,7 +1954,7 @@ NS.RegisterNamedMob(179010, {
 -- === END: 179010 ===
 
 -- === ENTRY: 177407 ===
--- generated: ff0fe3bb3a42
+-- generated: b7c5d6c6b94e
 NS.RegisterNamedMob(177407, {
     name = "Formless Mass",
     subtitle = "Manifestation",
@@ -2001,7 +1970,6 @@ NS.RegisterNamedMob(177407, {
     summary = [=[
         Formless Masses are manifestations summoned by Kyra during The Nine encounter in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 350339,
@@ -2017,7 +1985,7 @@ NS.RegisterNamedMob(177407, {
 -- === END: 177407 ===
 
 -- === ENTRY: 178628 ===
--- generated: 1eef4bb3bb23
+-- generated: 30b5b6b8cc29
 NS.RegisterNamedMob(178628, {
     name = "Mawsworn Darkcaster (Sanctum of Domination)",
     subtitle = "Maw caster · Mawsworn",
@@ -2033,7 +2001,6 @@ NS.RegisterNamedMob(178628, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Darkcasters are Maw casters located in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355090,
@@ -2064,7 +2031,7 @@ NS.RegisterNamedMob(178628, {
 -- === END: 178628 ===
 
 -- === ENTRY: 178043 ===
--- generated: 6af7cc50d7a5
+-- generated: 6ce1b3150161
 NS.RegisterNamedMob(178043, {
     name = "Mawsworn Lancer",
     subtitle = "Kyrian · Mawsworn",
@@ -2081,7 +2048,6 @@ NS.RegisterNamedMob(178043, {
     summary = [=[
         Mawsworn Lancers are Mawsworn kyrian located at the Eye's Overlook in the Sanctum of Domination. They must be slain to draw the attention of the Eye of the Jailer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356139,
@@ -2109,7 +2075,7 @@ NS.RegisterNamedMob(178043, {
 -- === END: 178043 ===
 
 -- === ENTRY: 180664 ===
--- generated: 9da20ef314ff
+-- generated: f3ff44e83acb
 NS.RegisterNamedMob(180664, {
     name = "Mawsworn Infuser",
     subtitle = "Kyrian · Mawsworn",
@@ -2126,7 +2092,6 @@ NS.RegisterNamedMob(180664, {
     summary = [=[
         Mawsworn Infusers are Mawsworn kyrian located at the Eye's Overlook in the Sanctum of Domination. They must be killed to draw the attention of the Eye of the Jailer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358836,
@@ -2147,7 +2112,7 @@ NS.RegisterNamedMob(180664, {
 -- === END: 180664 ===
 
 -- === ENTRY: 176949 ===
--- generated: 05679f44d917
+-- generated: bf65cef1a448
 NS.RegisterNamedMob(176949, {
     name = "Mawsworn Embermage",
     subtitle = "Maw caster · Mawsworn",
@@ -2164,7 +2129,6 @@ NS.RegisterNamedMob(176949, {
     summary = [=[
         Mawsworn Embermages are Maw casters located in the Stygian Forge in the Sanctum of Domination. Two of them also come out onto the Eye's Overlook after the Eye of the Jailer has been defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358226,
@@ -2178,7 +2142,7 @@ NS.RegisterNamedMob(176949, {
 -- === END: 176949 ===
 
 -- === ENTRY: 178623 ===
--- generated: 4709eed52609
+-- generated: c2fbed83ee32
 NS.RegisterNamedMob(178623, {
     name = "Mawsworn Guard (Sanctum of Domination)",
     subtitle = "Maw guard · Mawsworn",
@@ -2193,7 +2157,6 @@ NS.RegisterNamedMob(178623, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Guards are Maw guards located in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355062,
@@ -2214,7 +2177,7 @@ NS.RegisterNamedMob(178623, {
 -- === END: 178623 ===
 
 -- === ENTRY: 180387 ===
--- generated: 61ce0aaf4fd5
+-- generated: 6fc8a2c450ed
 NS.RegisterNamedMob(180387, {
     name = "Mawsworn Paindrinker",
     subtitle = "Maw caster · Mawsworn",
@@ -2229,7 +2192,6 @@ NS.RegisterNamedMob(180387, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Paindrinkers are Maw casters located in the Font of Fury in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357280,
@@ -2248,7 +2210,7 @@ NS.RegisterNamedMob(180387, {
 -- === END: 180387 ===
 
 -- === ENTRY: 176953 ===
--- generated: cf8350ae3933
+-- generated: 19ac3163293b
 NS.RegisterNamedMob(176953, {
     name = "Mawsworn Flamehand",
     subtitle = "Maw caster · Mawsworn",
@@ -2265,7 +2227,6 @@ NS.RegisterNamedMob(176953, {
     summary = [=[
         Mawsworn Flamehands are Maw casters located in the Stygian Forge in the Sanctum of Domination. One also comes out onto the Eye's Overlook once the Eye of the Jailer has been defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357359,
@@ -2284,7 +2245,7 @@ NS.RegisterNamedMob(176953, {
 -- === END: 176953 ===
 
 -- === ENTRY: 180389 ===
--- generated: fc5b2ca3e79c
+-- generated: 4396e767086b
 NS.RegisterNamedMob(180389, {
     name = "Mawsworn Rageguard",
     subtitle = "Maw guard · Mawsworn",
@@ -2299,7 +2260,6 @@ NS.RegisterNamedMob(180389, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Rageguards are Maw guards located in the Font of Fury in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358762,
@@ -2320,7 +2280,7 @@ NS.RegisterNamedMob(180389, {
 -- === END: 180389 ===
 
 -- === ENTRY: 178631 ===
--- generated: 0d0e15718678
+-- generated: 3019ab687b67
 NS.RegisterNamedMob(178631, {
     name = "Mawsworn Commander",
     subtitle = "Maw guard · Mawsworn",
@@ -2337,7 +2297,6 @@ NS.RegisterNamedMob(178631, {
     summary = [=[
         Mawsworn Commanders are Maw guards located at Torghast, Tower of the Damned in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355228,
@@ -2360,7 +2319,7 @@ NS.RegisterNamedMob(178631, {
 -- === END: 178631 ===
 
 -- === ENTRY: 178625 ===
--- generated: 1d94dee048e7
+-- generated: be43e23fe0b8
 NS.RegisterNamedMob(178625, {
     name = "Mawsworn Archer (Sanctum of Domination)",
     subtitle = "Maw guard · Mawsworn",
@@ -2375,7 +2334,6 @@ NS.RegisterNamedMob(178625, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Archers are Maw guards located in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355069,
@@ -2394,7 +2352,7 @@ NS.RegisterNamedMob(178625, {
 -- === END: 178625 ===
 
 -- === ENTRY: 180415 ===
--- generated: 12eaf3f438f4
+-- generated: 1f4b217c5544
 NS.RegisterNamedMob(180415, {
     name = "Mawsworn Axeguard",
     subtitle = "Maw guard · Mawsworn",
@@ -2411,7 +2369,6 @@ NS.RegisterNamedMob(180415, {
     summary = [=[
         Mawsworn Axeguards are Maw guards located at the Crown of Gorgoa in the Sanctum of Domination. Several can be found dead in the building before Gorgoa, River of Souls, slain by the Knights of the Ebon Blade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slice",
@@ -2475,7 +2432,7 @@ NS.RegisterNamedMob(180379, {
 -- === END: 180379 ===
 
 -- === ENTRY: 177787 ===
--- generated: e272e5de15e7
+-- generated: d4416da732c0
 NS.RegisterNamedMob(177787, {
     name = "Mawsworn Hopebreaker",
     subtitle = "Maw caster · Mawsworn",
@@ -2492,7 +2449,6 @@ NS.RegisterNamedMob(177787, {
     summary = [=[
         Mawsworn Hopebreakers are maw casters located in the Sanctum of Domination during the fight against Sylvanas Windrunner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351091,
@@ -2522,7 +2478,7 @@ NS.RegisterNamedMob(177787, {
 -- === END: 177787 ===
 
 -- === ENTRY: 177889 ===
--- generated: e11905d3470e
+-- generated: cd25346b2b45
 NS.RegisterNamedMob(177889, {
     name = "Mawforged Souljudge",
     subtitle = "Kyrian · Mawsworn",
@@ -2539,7 +2495,6 @@ NS.RegisterNamedMob(177889, {
     summary = [=[
         Mawforged Souljudges are Mawsworn kyrian located in the Sanctum of Domination during the fight against Sylvanas Windrunner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355826,
@@ -2583,7 +2538,7 @@ NS.RegisterNamedMob(177889, {
 -- === END: 177889 ===
 
 -- === ENTRY: 177891 ===
--- generated: 1ca9b3f84e03
+-- generated: fc2bf83f6ea3
 NS.RegisterNamedMob(177891, {
     name = "Mawforged Summoner",
     subtitle = "Maw caster · Mawsworn",
@@ -2600,7 +2555,6 @@ NS.RegisterNamedMob(177891, {
     summary = [=[
         Mawforged Summoners are Maw casters located in the Sanctum of Domination during the fight against Sylvanas Windrunner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351939,
@@ -2628,7 +2582,7 @@ NS.RegisterNamedMob(177891, {
 -- === END: 177891 ===
 
 -- === ENTRY: 177594 ===
--- generated: 44b800391efd
+-- generated: 18a3be793bc6
 NS.RegisterNamedMob(177594, {
     name = "Mawsworn Agonizer",
     subtitle = "Maw caster",
@@ -2644,7 +2598,6 @@ NS.RegisterNamedMob(177594, {
     summary = [=[
         Mawsworn Agonizers are Maw casters located in the Sanctum of Domination during the fight against Soulrender Dormazain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351787,
@@ -2667,7 +2620,7 @@ NS.RegisterNamedMob(177594, {
 -- === END: 177594 ===
 
 -- === ENTRY: 179177 ===
--- generated: 6a7ebe7b8d23
+-- generated: 069699fd80d7
 NS.RegisterNamedMob(179177, {
     name = "Mawsworn Overlord",
     subtitle = "Maw caster",
@@ -2683,7 +2636,6 @@ NS.RegisterNamedMob(179177, {
     summary = [=[
         Mawsworn Overlords are Maw casters located in the Sanctum of Domination during the fight against Soulrender Dormazain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354055,
@@ -2706,7 +2658,7 @@ NS.RegisterNamedMob(179177, {
 -- === END: 179177 ===
 
 -- === ENTRY: 178029 ===
--- generated: 1957cc18a9c3
+-- generated: 7abd9e26815f
 NS.RegisterNamedMob(178029, {
     name = "Mawsworn Wingsoldier",
     subtitle = "Kyrian · Mawsworn",
@@ -2723,7 +2675,6 @@ NS.RegisterNamedMob(178029, {
     summary = [=[
         Mawsworn Wingsoldiers are Mawsworn kyrian located at Eye's Overlook in the Sanctum of Domination. They must be slain to draw the attention of the Eye of the Jailer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355950,
@@ -2923,7 +2874,7 @@ NS.RegisterNamedMob(175730, {
 -- === END: 175730 ===
 
 -- === ENTRY: 180070 ===
--- generated: a2c7de743806
+-- generated: 833493b6ae33
 NS.RegisterNamedMob(180070, {
     name = "Mawsworn Scryer",
     subtitle = "Maw caster",
@@ -2937,7 +2888,6 @@ NS.RegisterNamedMob(180070, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Scryer is a Maw caster located at the Chained Precipice in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357396,
@@ -2962,7 +2912,7 @@ NS.RegisterNamedMob(180070, {
 -- === END: 180070 ===
 
 -- === ENTRY: 178732 ===
--- generated: 8114685568dd
+-- generated: b9a6da4eaefd
 NS.RegisterNamedMob(178732, {
     name = "Mawsworn Runesmith",
     subtitle = "Maw guard · Mawsworn",
@@ -2979,7 +2929,6 @@ NS.RegisterNamedMob(178732, {
     summary = [=[
         Mawsworn Runesmiths are Maw guards located in the Shadowsteel Foundry and the Stygian Forge in the Sanctum of Domination. Two of them also come out onto the Eye's Overlook after the Eye of the Jailer has been defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357522,
@@ -3000,7 +2949,7 @@ NS.RegisterNamedMob(178732, {
 -- === END: 178732 ===
 
 -- === ENTRY: 175729 ===
--- generated: e0867ccf8baf
+-- generated: eee84bf70c74
 NS.RegisterNamedMob(175729, {
     name = "Remnant of Ner'zhul",
     subtitle = "Soul",
@@ -3016,7 +2965,6 @@ NS.RegisterNamedMob(175729, {
     summary = [=[
         Remnant of Ner'zhul is a boss located in the Penance of the Fallen King in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Orb of Torment",
@@ -3204,7 +3152,7 @@ NS.RegisterNamedMob(175729, {
 -- === END: 175729 ===
 
 -- === ENTRY: 177154 ===
--- generated: 13dc865981cc
+-- generated: d1c0738b461b
 NS.RegisterNamedMob(177154, {
     name = "Mawsworn Vanguard",
     subtitle = "Maw guard · Mawsworn",
@@ -3222,7 +3170,6 @@ NS.RegisterNamedMob(177154, {
     summary = [=[
         Mawsworn Vanguards are Maw guards standing guard assembled in huge numbers before Bonesteel in the Shadowsteel Foundry in the Sanctum of Domination. Some are also summoned during the fight against Sylvanas Windrunner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 350865,
@@ -3264,7 +3211,7 @@ NS.RegisterNamedMob(177154, {
 -- === END: 177154 ===
 
 -- === ENTRY: 176959 ===
--- generated: b433893aff06
+-- generated: 853dd9f7cfed
 NS.RegisterNamedMob(176959, {
     name = "Mawsworn Soulmage",
     subtitle = "Maw caster · Mawsworn",
@@ -3280,7 +3227,6 @@ NS.RegisterNamedMob(176959, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Soulmages are Maw casters located in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 352834,
@@ -3309,7 +3255,7 @@ NS.RegisterNamedMob(176959, {
 -- === END: 176959 ===
 
 -- === ENTRY: 178041 ===
--- generated: 86ba903d3054
+-- generated: 92a69596d640
 NS.RegisterNamedMob(178041, {
     name = "Mawsworn Shackler (Sanctum of Domination)",
     subtitle = "Kyrian · Mawsworn",
@@ -3326,7 +3272,6 @@ NS.RegisterNamedMob(178041, {
     summary = [=[
         Mawsworn Shacklers are kyrian located at Eye's Overlook in the Sanctum of Domination. They must be slain to draw the attention of the Eye of the Jailer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 348074,
@@ -3354,7 +3299,7 @@ NS.RegisterNamedMob(178041, {
 -- === END: 178041 ===
 
 -- === ENTRY: 178862 ===
--- generated: 07cb02474287
+-- generated: c02d807eb848
 NS.RegisterNamedMob(178862, {
     name = "Screamspike",
     subtitle = "Maw caster · Mawsworn",
@@ -3371,7 +3316,6 @@ NS.RegisterNamedMob(178862, {
     summary = [=[
         Screamspike is a Maw caster who is located in and controls the Black Bellows in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Master of the Bellows",
@@ -3396,7 +3340,7 @@ NS.RegisterNamedMob(178862, {
 -- === END: 178862 ===
 
 -- === ENTRY: 176956 ===
--- generated: 1137ab89523f
+-- generated: 14f1756f23f2
 NS.RegisterNamedMob(176956, {
     name = "Shadowsteel Goliath",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -3413,7 +3357,6 @@ NS.RegisterNamedMob(176956, {
     summary = [=[
         Shadowsteel Goliaths are Mawsworn constructs standing guard outside of the Shadowsteel Foundry in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357081,
@@ -3579,7 +3522,7 @@ NS.RegisterNamedMob(176523, {
 -- === END: 176523 ===
 
 -- === ENTRY: 176957 ===
--- generated: cfc18a7b1dd3
+-- generated: b9e39a09183b
 NS.RegisterNamedMob(176957, {
     name = "Shadowsteel Colossus",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -3597,7 +3540,6 @@ NS.RegisterNamedMob(176957, {
     summary = [=[
         Shadowsteel Colossi are Mawsworn constructs located at the Crown of Gorgoa in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357218,
@@ -3618,7 +3560,7 @@ NS.RegisterNamedMob(176957, {
 -- === END: 176957 ===
 
 -- === ENTRY: 176520 ===
--- generated: 845512fc5387
+-- generated: 8ecd8d0b0010
 NS.RegisterNamedMob(176520, {
     name = "Ocular Commander",
     subtitle = "Maw guard · Mawsworn",
@@ -3635,7 +3577,6 @@ NS.RegisterNamedMob(176520, {
     summary = [=[
         Ocular Commanders are Maw guards located at the Eye's Overlook in the Sanctum of Domination. They patrol the area and are accompanied by Mawsworn Lancers. They must be slain to draw the attention of the Eye of the Jailer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 348648,
@@ -3660,7 +3601,7 @@ NS.RegisterNamedMob(176520, {
 -- === END: 176520 ===
 
 -- === ENTRY: 179124 ===
--- generated: 793a7d320959
+-- generated: 1edd911c93f5
 NS.RegisterNamedMob(179124, {
     name = "Shade of Destiny",
     subtitle = "Shade",
@@ -3676,7 +3617,6 @@ NS.RegisterNamedMob(179124, {
     summary = [=[
         Shades of Destiny are shades located in the Sanctum of Domination during the fight against Fatescribe Roh-Kalo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353432,
@@ -3697,7 +3637,7 @@ NS.RegisterNamedMob(179124, {
 -- === END: 179124 ===
 
 -- === ENTRY: 178624 ===
--- generated: 1a782cf4b0f3
+-- generated: def1755a8caf
 NS.RegisterNamedMob(178624, {
     name = "Mawsworn Sentry (Sanctum of Domination)",
     subtitle = "Maw guard · Mawsworn",
@@ -3714,7 +3654,6 @@ NS.RegisterNamedMob(178624, {
     summary = [=[
         Mawsworn Sentries are Maw guards found at Torghast, Tower of the Damned in the Sanctum of Domination raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298831,
@@ -3728,7 +3667,7 @@ NS.RegisterNamedMob(178624, {
 -- === END: 178624 ===
 
 -- === ENTRY: 179847 ===
--- generated: 19def30bd75d
+-- generated: ae96fcad6fc5
 NS.RegisterNamedMob(179847, {
     name = "Shadowsteel Horror",
     subtitle = "Bound fire elemental",
@@ -3744,7 +3683,6 @@ NS.RegisterNamedMob(179847, {
     summary = [=[
         Shadowsteel Horrors are bound fire elementals summoned by Painsmith Raznal at the Screaming Anvil in the Sanctum of Domination on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357735,
@@ -3760,7 +3698,7 @@ NS.RegisterNamedMob(179847, {
 -- === END: 179847 ===
 
 -- === ENTRY: 177117 ===
--- generated: 77f87862b544
+-- generated: 3191cc8ee77c
 NS.RegisterNamedMob(177117, {
     name = "Orb of Torment",
     subtitle = "Orb",
@@ -3776,7 +3714,6 @@ NS.RegisterNamedMob(177117, {
     summary = [=[
         Orbs of Torment spawn during the Remnant of Ner'zhul encounter at the Penance of the Fallen King in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355790,
@@ -3900,7 +3837,7 @@ NS.RegisterNamedMob(175726, {
 -- === END: 175726 ===
 
 -- === ENTRY: 180779 ===
--- generated: 2a4937e65d45
+-- generated: 0ffa133e5c7f
 NS.RegisterNamedMob(180779, {
     name = "Terrorspine",
     subtitle = "Soul eater",
@@ -3916,7 +3853,6 @@ NS.RegisterNamedMob(180779, {
     summary = [=[
         Terrorspine is a soul eater located at Gorgoa, River of Souls in the Sanctum of Domination. It stands alongside Hollowsoul with Dreadmaw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357123,
@@ -3932,7 +3868,7 @@ NS.RegisterNamedMob(180779, {
 -- === END: 180779 ===
 
 -- === ENTRY: 176940 ===
--- generated: 86a7fa11ed63
+-- generated: 8cfa5208f734
 NS.RegisterNamedMob(176940, {
     name = "Soulember",
     subtitle = "Maw caster · Mawsworn",
@@ -3949,7 +3885,6 @@ NS.RegisterNamedMob(176940, {
     summary = [=[
         Soulember is a Maw caster, flanked by two Mawsworn Flamehands and Mawsworn Embermages, located on the lower floor of the Stygian Forge in the Sanctum of Domination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357565,
@@ -3977,7 +3912,7 @@ NS.RegisterNamedMob(176940, {
 -- === END: 176940 ===
 
 -- === ENTRY: 176974 ===
--- generated: c3a2043fa6e9
+-- generated: ecb7257e45c8
 NS.RegisterNamedMob(176974, {
     name = "Soul Reaver",
     subtitle = "Banshee · Mawsworn",
@@ -3995,7 +3930,6 @@ NS.RegisterNamedMob(176974, {
     summary = [=[
         Soul Reavers are banshees located at the Throne of the Damned in the Sanctum of Domination. Several are also summoned during the fight against Kel'Thuzad.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 352141,
@@ -4018,7 +3952,7 @@ NS.RegisterNamedMob(176974, {
 -- === END: 176974 ===
 
 -- === ENTRY: 177004 ===
--- generated: d77be215da6e
+-- generated: ff367e2cbd63
 NS.RegisterNamedMob(177004, {
     name = "Tortured Amalgamation (Sanctum of Domination)",
     subtitle = "Shade · Mawsworn",
@@ -4033,7 +3967,6 @@ NS.RegisterNamedMob(177004, {
         { "Status", "Killable" },
     },
     summary = [=[Tortured Amalgamations are shades located in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356945,
@@ -4616,7 +4549,7 @@ NS.RegisterNamedMob(152253, {
 -- === END: 152253 ===
 
 -- === ENTRY: 176880 ===
--- generated: 4539320261f2
+-- generated: c2671a0c77cc
 NS.RegisterNamedMob(176880, {
     name = "Soulscream Tormentor",
     subtitle = "Maw caster · Mawsworn",
@@ -4631,7 +4564,6 @@ NS.RegisterNamedMob(176880, {
         { "Status", "Killable" },
     },
     summary = [=[Soulscream Tormentors are Maw casters located in the Torment Chambers in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358770,
@@ -4679,7 +4611,7 @@ NS.RegisterNamedMob(178903, {
 -- === END: 178903 ===
 
 -- === ENTRY: 180865 ===
--- generated: f9fcd241653c
+-- generated: e52196bb6ff7
 NS.RegisterNamedMob(180865, {
     name = "Twisted Warden",
     subtitle = "Husk · Mawsworn",
@@ -4694,7 +4626,6 @@ NS.RegisterNamedMob(180865, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Wardens are husks located at the Penance of the Fallen King in the Sanctum of Domination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358982,
@@ -4886,7 +4817,7 @@ NS.RegisterNamedMob(178738, {
 -- === END: 178738 ===
 
 -- === ENTRY: 180473 ===
--- generated: 00d95957b835
+-- generated: 2aa9f699a8f9
 NS.RegisterNamedMob(180473, {
     name = "Unstoppable Abomination (Sanctum of Domination)",
     subtitle = "Maldraxxi abomination · Mawsworn",
@@ -4904,7 +4835,6 @@ NS.RegisterNamedMob(180473, {
     summary = [=[
         Unstoppable Abominations are abominations located in the Throne of the Damned in the Sanctum of Domination. Several are also summoned during the fight against Kel'Thuzad.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 349805,
@@ -4927,7 +4857,7 @@ NS.RegisterNamedMob(180473, {
 -- === END: 180473 ===
 
 -- === ENTRY: 176521 ===
--- generated: b682b5537624
+-- generated: 7920ccde94a1
 NS.RegisterNamedMob(176521, {
     name = "Stygian Abductor (Sanctum of Domination)",
     subtitle = "Kyrian",
@@ -4943,7 +4873,6 @@ NS.RegisterNamedMob(176521, {
     summary = [=[
         Stygian Abductors are Mawsworn kyrian located in the Sanctum of Domination during the fight against the Eye of the Jailer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 348074,
@@ -4966,7 +4895,7 @@ NS.RegisterNamedMob(176521, {
 -- === END: 176521 ===
 
 -- === ENTRY: 180690 ===
--- generated: 78d3a49b3e5b
+-- generated: 5cc962a55148
 NS.RegisterNamedMob(180690, {
     name = "Vazzaren the Seeker",
     subtitle = "Maw caster · Mawsworn",
@@ -4983,7 +4912,6 @@ NS.RegisterNamedMob(180690, {
     summary = [=[
         Vazzaren the Seeker is a Maw caster found at the Chained Precipice in the Sanctum of Domination. For Knowledge is Power (achievement), Vazzaren has to be pulled into the Guardian of the First Ones encounter, and then into the Energy Core's Radiant Energy. The name will then change to Vazzeran the Enlightened, who can then be defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358441,

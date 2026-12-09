@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 161112 ===
--- generated: 1ecde492c326
+-- generated: 1ab37f73fbfe
 NS.RegisterNamedMob(161112, {
     name = "King Phaoris (Vision of the Twisting Sands)",
     subtitle = "Tol'vir · Black Empire",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(161112, {
         { "Status", "Killable" },
     },
     summary = [=[King Phaoris is a tol'vir located in the Vision of the Twisting Sands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -108,7 +107,7 @@ NS.RegisterNamedMob(158953, {
 -- === END: 158953 ===
 
 -- === ENTRY: 161291 ===
--- generated: c7398cc8c9d0
+-- generated: 0bcc0ce3a443
 NS.RegisterNamedMob(161291, {
     name = "Deepwater Summoner",
     subtitle = "Black Empire",
@@ -121,7 +120,6 @@ NS.RegisterNamedMob(161291, {
         { "Status", "Killable" },
     },
     summary = [=[Deepwater Summoners are night elves and jungle trolls located in the Vision of the Twisting Sands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274231,
@@ -203,7 +201,7 @@ NS.RegisterNamedMob(161110, {
 -- === END: 161110 ===
 
 -- === ENTRY: 161463 ===
--- generated: 26cd7bd84bf7
+-- generated: 127baa14d03c
 NS.RegisterNamedMob(161463, {
     name = "Depthcaller Velshen",
     subtitle = "Night elf · Black Empire",
@@ -218,7 +216,6 @@ NS.RegisterNamedMob(161463, {
         { "Status", "Killable" },
     },
     summary = [=[Depthcaller Velshen is a night elf located in the Vision of the Twisting Sands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274231,
@@ -254,7 +251,7 @@ NS.RegisterNamedMob(161463, {
 -- === END: 161463 ===
 
 -- === ENTRY: 161157 ===
--- generated: e3e576904b99
+-- generated: 8898c246e577
 NS.RegisterNamedMob(161157, {
     name = "Sandstone Destroyer",
     subtitle = "Anubisath · Black Empire",
@@ -270,7 +267,6 @@ NS.RegisterNamedMob(161157, {
         { "Status", "Killable" },
     },
     summary = [=[Sandstone Destroyers are anubisaths located in the Vision of the Twisting Sands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312854,
@@ -312,7 +308,7 @@ NS.RegisterNamedMob(161157, {
 -- === END: 161157 ===
 
 -- === ENTRY: 161451 ===
--- generated: a3d3130f63d7
+-- generated: 363771a3c0c8
 NS.RegisterNamedMob(161451, {
     name = "Manipulator Yar'shath",
     subtitle = "N'raqi · Black Empire",
@@ -327,7 +323,6 @@ NS.RegisterNamedMob(161451, {
         { "Status", "Killable" },
     },
     summary = [=[Manipulator Yar'shath is a n'raqi located in the Vision of the Twisting Sands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314115,
@@ -367,7 +362,7 @@ NS.RegisterNamedMob(161451, {
 -- === END: 161451 ===
 
 -- === ENTRY: 161683 ===
--- generated: b4de6b9fb17f
+-- generated: b9e969865bb4
 NS.RegisterNamedMob(161683, {
     name = "Antak'shal",
     subtitle = "Anubisath · Black Empire",
@@ -382,7 +377,6 @@ NS.RegisterNamedMob(161683, {
         { "Status", "Killable" },
     },
     summary = [=[Antak'shal is an anubisath located in the Vision of the Twisting Sands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314151,
@@ -420,7 +414,7 @@ NS.RegisterNamedMob(161683, {
 -- === END: 161683 ===
 
 -- === ENTRY: akhet ===
--- generated: f9618425d6a9
+-- generated: 24f390aadca4
 NS.RegisterNamedMob("akhet", {
     name = "Akhet",
     subtitle = "Lion · Ramkahen, Uldum Accord",
@@ -441,7 +435,6 @@ NS.RegisterNamedMob("akhet", {
 
         He also appears in the Vale of Twisting Sands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226052,
@@ -473,7 +466,7 @@ NS.RegisterNamedMob("akhet", {
 -- === END: akhet ===
 
 -- === ENTRY: 161532 ===
--- generated: 43c8107ec96f
+-- generated: c5d758c410b7
 NS.RegisterNamedMob(161532, {
     name = "Instructor Teshal",
     subtitle = "Human",
@@ -487,7 +480,6 @@ NS.RegisterNamedMob(161532, {
         { "Status", "Killable" },
     },
     summary = [=[Instructor Teshal is a human located in the Vision of the Twisting Sands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277058,
@@ -526,7 +518,7 @@ NS.RegisterNamedMob(161532, {
 -- === END: 161532 ===
 
 -- === ENTRY: 161467 ===
--- generated: 7f3bd6e0c762
+-- generated: b068effb7cf2
 NS.RegisterNamedMob(161467, {
     name = "Portalkeeper Jin'tashal",
     subtitle = "Jungle troll · Black Empire",
@@ -541,7 +533,6 @@ NS.RegisterNamedMob(161467, {
         { "Status", "Killable" },
     },
     summary = [=[Portalkeeper Jin'tashal is a jungle troll located in the Vision of the Twisting Sands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314033,

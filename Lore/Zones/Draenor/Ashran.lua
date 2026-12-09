@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 85767 ===
--- generated: 370dc24a45b5
+-- generated: 0ce15e04bc22
 NS.RegisterNamedMob(85767, {
     name = "Cursed Harbinger",
     subtitle = "Arakkoa",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(85767, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Harbingers are arakkoa located in the Dark Woods in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176701,
@@ -49,7 +48,7 @@ NS.RegisterNamedMob(85767, {
 -- === END: 85767 ===
 
 -- === ENTRY: 83729 ===
--- generated: e3da309e79ac
+-- generated: 06ca63331f27
 NS.RegisterNamedMob(83729, {
     name = "Ashmaul Warden",
     subtitle = "Ogre · Ashmaul",
@@ -64,7 +63,6 @@ NS.RegisterNamedMob(83729, {
         { "Status", "Killable" },
     },
     summary = [=[Ashmaul Wardens are ogres located in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Backhand",
@@ -83,7 +81,7 @@ NS.RegisterNamedMob(83729, {
 -- === END: 83729 ===
 
 -- === ENTRY: 83812 ===
--- generated: 262913bbbf26
+-- generated: 4c1c563b86d8
 NS.RegisterNamedMob(83812, {
     name = "Ashmaul Enforcer",
     subtitle = "Ogre · Ashmaul",
@@ -98,7 +96,6 @@ NS.RegisterNamedMob(83812, {
         { "Status", "Killable" },
     },
     summary = [=[Ashmaul Enforcers are ogres located in Brute's Rise on Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176728,
@@ -112,7 +109,7 @@ NS.RegisterNamedMob(83812, {
 -- === END: 83812 ===
 
 -- === ENTRY: 74886 ===
--- generated: 998788a923c4
+-- generated: 25cb1bb7be35
 NS.RegisterNamedMob(74886, {
     name = "Ashmaul Bruiser",
     subtitle = "Ogre · Ashmaul",
@@ -127,7 +124,6 @@ NS.RegisterNamedMob(74886, {
         { "Status", "Killable" },
     },
     summary = [=[Ashmaul Bruisers are ogres located in the Ring of Conquest on Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169733,
@@ -148,7 +144,7 @@ NS.RegisterNamedMob(74886, {
 -- === END: 74886 ===
 
 -- === ENTRY: 84906 ===
--- generated: 83531e33ecfa
+-- generated: 3e569adfafc9
 NS.RegisterNamedMob(84906, {
     name = "Ashmaul Magma Caster",
     subtitle = "Ogre · Ashmaul",
@@ -163,7 +159,6 @@ NS.RegisterNamedMob(84906, {
         { "Status", "Killable" },
     },
     summary = [=[Ashmaul Magma Caster is an ogre riding Oraggro in the Ring of Conquest in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lava Burst Volley",
@@ -210,7 +205,7 @@ NS.RegisterNamedMob(83819, {
 -- === END: 83819 ===
 
 -- === ENTRY: 83804 ===
--- generated: db1db0408502
+-- generated: 9c461a4913bc
 NS.RegisterNamedMob(83804, {
     name = "Ashmaul Gutwrencher",
     subtitle = "Boar · Ashmaul",
@@ -227,7 +222,6 @@ NS.RegisterNamedMob(83804, {
     summary = [=[
         Ashmaul Gutwrenchers are hostile boars found in Brute's Rise in Ashran. They appear to be the tamed form of Wild Goreger.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Boar Charge",
@@ -242,7 +236,7 @@ NS.RegisterNamedMob(83804, {
 -- === END: 83804 ===
 
 -- === ENTRY: 84876 ===
--- generated: d8371473f099
+-- generated: 8859db917b8f
 NS.RegisterNamedMob(84876, {
     name = "Ashmaul Destroyer",
     subtitle = "Ogre · Ashmaul",
@@ -257,7 +251,6 @@ NS.RegisterNamedMob(84876, {
         { "Status", "Killable" },
     },
     summary = [=[Ashmaul Destroyers are ogres located in the Ring of Conquest on Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Earth Smash",
@@ -270,7 +263,7 @@ NS.RegisterNamedMob(84876, {
 -- === END: 84876 ===
 
 -- === ENTRY: 84875 ===
--- generated: eb4f177695a5
+-- generated: d576b78e050c
 NS.RegisterNamedMob(84875, {
     name = "Ancient Inferno",
     subtitle = "Fire elemental",
@@ -286,7 +279,6 @@ NS.RegisterNamedMob(84875, {
     summary = [=[
         Ancient Inferno is a fire elemental located at the Ring of Conquest in Ashran. It is being channeled by four Ashmaul Pyromancers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lava Burst",
@@ -320,7 +312,7 @@ NS.RegisterNamedMob(84875, {
 -- === END: 84875 ===
 
 -- === ENTRY: 84878 ===
--- generated: a749959a0ddc
+-- generated: c83e7d5d24a6
 NS.RegisterNamedMob(84878, {
     name = "Ashmaul Pyromancer",
     subtitle = "Ogre · Ashmaul",
@@ -337,7 +329,6 @@ NS.RegisterNamedMob(84878, {
     summary = [=[
         Ashmaul Pyromancers are ogres located in the Ring of Conquest in Ashran. Four are channeling the Ancient Inferno.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169742,
@@ -356,7 +347,7 @@ NS.RegisterNamedMob(84878, {
 -- === END: 84878 ===
 
 -- === ENTRY: 84097 ===
--- generated: a435edfb37b3
+-- generated: 26d5485908a8
 NS.RegisterNamedMob(84097, {
     name = "Boneshallow Spider",
     subtitle = "Bone spider",
@@ -375,7 +366,6 @@ NS.RegisterNamedMob(84097, {
 
         These minor creatures are usually found in groups of at least 6, patrolling the grounds or waiting by broken-down buildings. However, their highest concentrations can be found inside the area's small towers, where dozens of the creatures can be found lurking in the upper brickwork, waiting to drop upon anyone who should enter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168690,
@@ -389,7 +379,7 @@ NS.RegisterNamedMob(84097, {
 -- === END: 84097 ===
 
 -- === ENTRY: 76659 ===
--- generated: 830b9e91f03c
+-- generated: 5896cbe936b0
 NS.RegisterNamedMob(76659, {
     name = "Ancient Spirit (Ashran)",
     subtitle = "Orc",
@@ -403,7 +393,6 @@ NS.RegisterNamedMob(76659, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Spirits are orc ghosts located in Ashran. They are summoned by Korthall Soulgorger.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ancient Suffering",
@@ -462,7 +451,7 @@ NS.RegisterNamedMob(83681, {
 -- === END: 83681 ===
 
 -- === ENTRY: 84102 ===
--- generated: 7acae20f6802
+-- generated: 77dc409f1ade
 NS.RegisterNamedMob(84102, {
     name = "Cadaverous Vulture",
     subtitle = "Vulture",
@@ -476,7 +465,6 @@ NS.RegisterNamedMob(84102, {
         { "Status", "Killable" },
     },
     summary = [=[Cadaverous Vultures are skeletal vultures found in the Ashmaul Burial Grounds in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168696,
@@ -490,7 +478,7 @@ NS.RegisterNamedMob(84102, {
 -- === END: 84102 ===
 
 -- === ENTRY: 84877 ===
--- generated: 4d8a519a386a
+-- generated: 79d3fd1b36ba
 NS.RegisterNamedMob(84877, {
     name = "Ashmaul Stoneshaper",
     subtitle = "Ogre · Ashmaul",
@@ -505,7 +493,6 @@ NS.RegisterNamedMob(84877, {
         { "Status", "Killable" },
     },
     summary = [=[Ashmaul Stoneshapers are ogres located in the Ring of Conquest on Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169730,
@@ -524,7 +511,7 @@ NS.RegisterNamedMob(84877, {
 -- === END: 84877 ===
 
 -- === ENTRY: 83790 ===
--- generated: 2221f1b6be90
+-- generated: e3debad08b58
 NS.RegisterNamedMob(83790, {
     name = "Ashmaul Flamespeaker",
     subtitle = "Ogre · Ashmaul",
@@ -539,7 +526,6 @@ NS.RegisterNamedMob(83790, {
         { "Status", "Killable" },
     },
     summary = [=[Ashmaul Flamespeakers are ogres found in Brute's Rise in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176753,
@@ -569,7 +555,7 @@ NS.RegisterNamedMob(83790, {
 -- === END: 83790 ===
 
 -- === ENTRY: 83803 ===
--- generated: 41b2e836b72d
+-- generated: 56fa7a959e03
 NS.RegisterNamedMob(83803, {
     name = "Ashmaul Forager",
     subtitle = "Ogre · Ashmaul",
@@ -584,7 +570,6 @@ NS.RegisterNamedMob(83803, {
         { "Status", "Killable" },
     },
     summary = [=[Ashmaul Foragers are ogres located in Brute's Rise on Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167699,
@@ -612,7 +597,7 @@ NS.RegisterNamedMob(83803, {
 -- === END: 83803 ===
 
 -- === ENTRY: 88698 ===
--- generated: 36f9d10ebba6
+-- generated: d48eb370209e
 NS.RegisterNamedMob(88698, {
     name = "Brute (Ashran)",
     subtitle = "Ogre · Ashmaul",
@@ -627,7 +612,6 @@ NS.RegisterNamedMob(88698, {
         { "Status", "Alive" },
     },
     summary = [=[Brute is an ogre leader of the Ashmaul located at Brute's Rise in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176728,
@@ -649,7 +633,7 @@ NS.RegisterNamedMob(88698, {
 -- === END: 88698 ===
 
 -- === ENTRY: 79933 ===
--- generated: 40f14e8b04d0
+-- generated: f75f4d26b866
 NS.RegisterNamedMob(79933, {
     name = "Carnivorous Plant",
     subtitle = "Named Creature",
@@ -663,7 +647,6 @@ NS.RegisterNamedMob(79933, {
     summary = [=[
         Carnivorous Plants are spitters that are summoned by Mandragoraster at the Amphitheater of Annihilation in Ashran.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161349,
@@ -722,7 +705,7 @@ NS.RegisterNamedMob(85766, {
 -- === END: 85766 ===
 
 -- === ENTRY: 88699 ===
--- generated: 93347faa6f11
+-- generated: 26fda4657b44
 NS.RegisterNamedMob(88699, {
     name = "Hammer (ogre)",
     subtitle = "Ogre · Ashmaul",
@@ -737,7 +720,6 @@ NS.RegisterNamedMob(88699, {
         { "Status", "Alive" },
     },
     summary = [=[Hammer is an ogre located at Brute's Rise in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176728,
@@ -751,7 +733,7 @@ NS.RegisterNamedMob(88699, {
 -- === END: 88699 ===
 
 -- === ENTRY: 78936 ===
--- generated: 55e4c136af29
+-- generated: 086d3e0af8b4
 NS.RegisterNamedMob(78936, {
     name = "Goren Iron-eater",
     subtitle = "Goren",
@@ -765,7 +747,6 @@ NS.RegisterNamedMob(78936, {
         { "Status", "Killable" },
     },
     summary = [=[Goren Iron-eaters are goren found in the Molten Quarry in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176211,
@@ -799,7 +780,7 @@ NS.RegisterNamedMob(85763, {
 -- === END: 85763 ===
 
 -- === ENTRY: 83683 ===
--- generated: 500017f9eb78
+-- generated: 500e6e27567e
 NS.RegisterNamedMob(83683, {
     name = "Mandragoraster",
     subtitle = "Mandragora",
@@ -813,7 +794,6 @@ NS.RegisterNamedMob(83683, {
         { "Status", "Killable" },
     },
     summary = [=[Mandragoraster is a mandragora located at the Amphitheater of Annihilation in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161344,
@@ -848,7 +828,7 @@ NS.RegisterNamedMob(83683, {
 -- === END: 83683 ===
 
 -- === ENTRY: 85765 ===
--- generated: 208ee841d02a
+-- generated: e299760d5ca7
 NS.RegisterNamedMob(85765, {
     name = "Cursed Kaliri",
     subtitle = "Kaliri",
@@ -862,7 +842,6 @@ NS.RegisterNamedMob(85765, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Kaliri is a kaliri located in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158508,
@@ -910,7 +889,7 @@ NS.RegisterNamedMob(84349, {
 -- === END: 84349 ===
 
 -- === ENTRY: 84893 ===
--- generated: ad70f8341cc4
+-- generated: dd1074d96320
 NS.RegisterNamedMob(84893, {
     name = "Goregore",
     subtitle = "Boar",
@@ -924,7 +903,6 @@ NS.RegisterNamedMob(84893, {
         { "Status", "Killable" },
     },
     summary = [=[Goregore is a boar located at the Ring of Conquest in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169668,
@@ -1026,7 +1004,7 @@ NS.RegisterNamedMob(87362, {
 -- === END: 87362 ===
 
 -- === ENTRY: 91919 ===
--- generated: 7b978298bd7c
+-- generated: 8cc845c2b1f7
 NS.RegisterNamedMob(91919, {
     name = "Marked Apexis Windwraith",
     subtitle = "Arakkoa",
@@ -1039,7 +1017,6 @@ NS.RegisterNamedMob(91919, {
         { "Location", "Ashran" },
     },
     summary = [=[Marked Apexis Windwraiths are arakkoa ghosts located in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Piercing Rush",
@@ -1064,7 +1041,7 @@ NS.RegisterNamedMob(91919, {
 -- === END: 91919 ===
 
 -- === ENTRY: 80858 ===
--- generated: 7372d5a8290d
+-- generated: 3355e30b0e5a
 NS.RegisterNamedMob(80858, {
     name = "Kor'lok",
     subtitle = "Ogre mage · alternate Gorian Empire",
@@ -1083,7 +1060,6 @@ NS.RegisterNamedMob(80858, {
 
         For details on Kor'lok's involvement in the battle of Ashran, see Ashran.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Booming Shout",
@@ -1172,7 +1148,7 @@ NS.RegisterNamedMob(83841, {
 -- === END: 83841 ===
 
 -- === ENTRY: 81087 ===
--- generated: a34d0b99ebe3
+-- generated: 9bb0ecffd94f
 NS.RegisterNamedMob(81087, {
     name = "Gor'vosh Necromancer",
     subtitle = "Ogre · Gor'vosh",
@@ -1187,7 +1163,6 @@ NS.RegisterNamedMob(81087, {
         { "Status", "Killable" },
     },
     summary = [=[Gor'vosh Necromancer are ogres found in the Ashmaul Burial Grounds in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168634,
@@ -1206,7 +1181,7 @@ NS.RegisterNamedMob(81087, {
 -- === END: 81087 ===
 
 -- === ENTRY: 85771 ===
--- generated: 26ef87d70e5b
+-- generated: fe623c04bf27
 NS.RegisterNamedMob(85771, {
     name = "Elder Darkweaver Kath",
     subtitle = "Arakkoa",
@@ -1220,7 +1195,6 @@ NS.RegisterNamedMob(85771, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Darkweaver Kath is an arakkoa located in Dark Woods in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158830,
@@ -1291,7 +1265,7 @@ NS.RegisterNamedMob(78557, {
 -- === END: 78557 ===
 
 -- === ENTRY: 83694 ===
--- generated: a8344d2f4392
+-- generated: df2e4ee13b07
 NS.RegisterNamedMob(83694, {
     name = "Sharpclaw Poison-Shaper",
     subtitle = "Saberon · Sharpclaw tribe",
@@ -1306,7 +1280,6 @@ NS.RegisterNamedMob(83694, {
         { "Status", "Killable" },
     },
     summary = [=[Sharpclaw Poison-Shapers are saberon found at the Gorian Falls in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Erupting Poison",
@@ -1348,7 +1321,7 @@ NS.RegisterNamedMob(83691, {
 -- === END: 83691 ===
 
 -- === ENTRY: 80511 ===
--- generated: 195b573bf2c8
+-- generated: 3698264fa512
 NS.RegisterNamedMob(80511, {
     name = "Power Geode",
     subtitle = "Geode",
@@ -1362,7 +1335,6 @@ NS.RegisterNamedMob(80511, {
         { "Status", "Killable" },
     },
     summary = [=[Power Geodes are geodes located in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Power Geode",
@@ -1395,7 +1367,7 @@ NS.RegisterNamedMob(79411, {
 -- === END: 79411 ===
 
 -- === ENTRY: 83690 ===
--- generated: 58beab56a004
+-- generated: bde6e6b7bda3
 NS.RegisterNamedMob(83690, {
     name = "Panthran Witchdoctor",
     subtitle = "Saberon · Panthran tribe",
@@ -1412,7 +1384,6 @@ NS.RegisterNamedMob(83690, {
     summary = [=[
         Panthran Witchdoctors are hostile saberon mobs found in Gorian Falls, Ashran. They are usually found near small settlements, sometimes accompanied by patrolling Panthran Prides.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Blast",
@@ -1455,7 +1426,7 @@ NS.RegisterNamedMob(83687, {
 -- === END: 83687 ===
 
 -- === ENTRY: 81225 ===
--- generated: c0b82b3182be
+-- generated: 473bcf56d76b
 NS.RegisterNamedMob(81225, {
     name = "Risen Spirit (Ashran)",
     subtitle = "Wraith",
@@ -1469,7 +1440,6 @@ NS.RegisterNamedMob(81225, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Spirits are wraiths located in Ashmaul Burial Grounds in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79115,
@@ -1493,7 +1463,7 @@ NS.RegisterNamedMob(81225, {
 -- === END: 81225 ===
 
 -- === ENTRY: 83689 ===
--- generated: d49f6f1778da
+-- generated: 3fe8e8211a3b
 NS.RegisterNamedMob(83689, {
     name = "Sharpclaw Hunter",
     subtitle = "Saberon · Sharpclaw tribe",
@@ -1508,7 +1478,6 @@ NS.RegisterNamedMob(83689, {
         { "Status", "Killable" },
     },
     summary = [=[Sharpclaw Hunters are hostile saberon mobs found in Gorian Falls in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Leap",
@@ -1556,7 +1525,7 @@ NS.RegisterNamedMob(83715, {
 -- === END: 83715 ===
 
 -- === ENTRY: 84904 ===
--- generated: 77f71a80a4a1
+-- generated: 99e0295d4304
 NS.RegisterNamedMob(84904, {
     name = "Oraggro",
     subtitle = "Gronnling",
@@ -1572,7 +1541,6 @@ NS.RegisterNamedMob(84904, {
     summary = [=[
         Oraggro is a gronnling located in the Ring of Conquest in Ashran. It is being ridden by an Ashmaul Magma Caster.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169716,
@@ -1631,7 +1599,7 @@ NS.RegisterNamedMob(81065, {
 -- === END: 81065 ===
 
 -- === ENTRY: 85750 ===
--- generated: 5ffe80df44d4
+-- generated: a8c074d82769
 NS.RegisterNamedMob(85750, {
     name = "Sharptalon Outcast",
     subtitle = "Arakkoa",
@@ -1645,7 +1613,6 @@ NS.RegisterNamedMob(85750, {
         { "Status", "Killable" },
     },
     summary = [=[Sharptalon Outcasts are arakkoa found in the Dark Woods in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176704,
@@ -1755,7 +1722,7 @@ NS.RegisterNamedMob(84350, {
 -- === END: 84350 ===
 
 -- === ENTRY: 85752 ===
--- generated: 05833f403d1f
+-- generated: c4e9d74537ed
 NS.RegisterNamedMob(85752, {
     name = "Outcast Harbinger",
     subtitle = "Arakkoa",
@@ -1769,7 +1736,6 @@ NS.RegisterNamedMob(85752, {
         { "Status", "Killable" },
     },
     summary = [=[Outcast Harbingers are arakkoa found in the Dark Woods in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176701,
@@ -1810,7 +1776,7 @@ NS.RegisterNamedMob(83692, {
 -- === END: 83692 ===
 
 -- === ENTRY: 78935 ===
--- generated: 643692e03c20
+-- generated: 1988acb4243f
 NS.RegisterNamedMob(78935, {
     name = "Rubyspike Goren",
     subtitle = "Named Creature",
@@ -1822,7 +1788,6 @@ NS.RegisterNamedMob(78935, {
         { "Status", "Killable" },
     },
     summary = [=[Rubyspike Goren are goren found at the Molten Quarry in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176208,
@@ -1879,7 +1844,7 @@ NS.RegisterNamedMob(84644, {
 -- === END: 84644 ===
 
 -- === ENTRY: 83719 ===
--- generated: c626797e0707
+-- generated: a2e6b482d301
 NS.RegisterNamedMob(83719, {
     name = "Wild Goreger",
     subtitle = "Boar",
@@ -1895,7 +1860,6 @@ NS.RegisterNamedMob(83719, {
     summary = [=[
         Wild Goregers are boars found in Brute's Rise in Ashran. These minor creatures are found in groups of 5-7.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176735,
@@ -2039,7 +2003,7 @@ NS.RegisterNamedMob(79413, {
 -- === END: 79413 ===
 
 -- === ENTRY: 84110 ===
--- generated: 0ebe71f9f063
+-- generated: 080321127253
 NS.RegisterNamedMob(84110, {
     name = "Korthall Soulgorger",
     subtitle = "Orc",
@@ -2053,7 +2017,6 @@ NS.RegisterNamedMob(84110, {
         { "Status", "Killable" },
     },
     summary = [=[Korthall Soulgorger is an orc located in Ashran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Geyser",

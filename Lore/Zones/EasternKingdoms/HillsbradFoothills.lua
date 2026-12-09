@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 50335 ===
--- generated: 02948c407f5a
+-- generated: e687b0b2de6e
 NS.RegisterNamedMob(50335, {
     name = "Alitus",
     subtitle = "Eagle",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(50335, {
         { "Status", "Killable" },
     },
     summary = [=[Alitus is a rare undead eagle located at the Ruins of Southshore in Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5708,
@@ -92,7 +91,7 @@ NS.RegisterNamedMob(50967, {
 -- === END: 50967 ===
 
 -- === ENTRY: 48268 ===
--- generated: caf661b5f94e
+-- generated: 0ab85dc36bcd
 NS.RegisterNamedMob(48268, {
     name = "Battle Creeper",
     subtitle = "Bone spider · Undercity",
@@ -107,7 +106,6 @@ NS.RegisterNamedMob(48268, {
         { "Status", "Alive" },
     },
     summary = [=[Battle Creepers are bone spiders found alongside Dark Rangers in Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3396,
@@ -121,7 +119,7 @@ NS.RegisterNamedMob(48268, {
 -- === END: 48268 ===
 
 -- === ENTRY: 48136 ===
--- generated: bcd2d7de6158
+-- generated: caa964965e85
 NS.RegisterNamedMob(48136, {
     name = "Blight Slime",
     subtitle = "Ooze",
@@ -137,7 +135,6 @@ NS.RegisterNamedMob(48136, {
     summary = [=[
         Blight Slimes are oozelings found within the Ruins of Southshore in the Hillsbrad Foothills. Unlike the Angry Blight Slimes, these are neutral.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9459,
@@ -151,7 +148,7 @@ NS.RegisterNamedMob(48136, {
 -- === END: 48136 ===
 
 -- === ENTRY: 49264 ===
--- generated: 4dc6a811b894
+-- generated: 2ebdd9eeeef7
 NS.RegisterNamedMob(49264, {
     name = "Bloodvenom",
     subtitle = "Unbound water elemental",
@@ -165,7 +162,6 @@ NS.RegisterNamedMob(49264, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodvenom is an unbound water elemental found imprisoned at Durnholde Keep in Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39207,
@@ -185,7 +181,7 @@ NS.RegisterNamedMob(49264, {
 -- === END: 49264 ===
 
 -- === ENTRY: 45728 ===
--- generated: 6a31cb460b0d
+-- generated: 56a8438cc546
 NS.RegisterNamedMob(45728, {
     name = "Arcane Remnant (Hillsbrad Foothills)",
     subtitle = "Arcane elemental",
@@ -199,7 +195,6 @@ NS.RegisterNamedMob(45728, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Remnant are arcane elementals located in Dalaran Crater of Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22938,
@@ -242,7 +237,7 @@ NS.RegisterNamedMob(14223, {
 -- === END: 14223 ===
 
 -- === ENTRY: 228745 ===
--- generated: f1592ce72ac3
+-- generated: 00c9b5a2d2e3
 NS.RegisterNamedMob(228745, {
     name = "The Abominable Greench",
     subtitle = "Yeti",
@@ -259,7 +254,6 @@ NS.RegisterNamedMob(228745, {
     summary = [=[
         The Abominable Greench is an elite yeti and the main boss of the Feast of Winter Veil. He has stolen shipments of treats from Smokywood Pastures and stuffed them in his lair, Growless Cave in the Alterac Mountains (in northern Hillsbrad Foothills) along with a variety of stolen toys and holiday items, as well as kidnapped Metzen the Reindeer. The Greench is served by Rotten Little Helpers who've become fed up with working for Greatfather Winter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451185,
@@ -327,7 +321,7 @@ NS.RegisterNamedMob(228745, {
 -- === END: 228745 ===
 
 -- === ENTRY: 47790 ===
--- generated: 1910da62eae9
+-- generated: 2be52448a6ed
 NS.RegisterNamedMob(47790, {
     name = "Magistrate Burnside",
     subtitle = "Named Creature",
@@ -344,7 +338,6 @@ NS.RegisterNamedMob(47790, {
 
         He was the most recent leader of the Hillsbrad Fields until the Forsaken assaulted the town. Burnside and a few dozen Hillsbrad residents stayed behind to defend the town but was ultimately defeated, imprisoned, and experimented on. Now he has joined the ranks of the undead as an elite skeletal mage. He is invulnerable, floating inside a bubble. Master Apothecary Lydon in the Sludge Fields wants him dead in order to remove all traces of Warden Stillwater's experiments. During the fight, Apothecary Lydon and Jenny are assisting the adventurer in killing him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89159,
@@ -406,7 +399,7 @@ NS.RegisterNamedMob(2248, {
 -- === END: 2248 ===
 
 -- === ENTRY: 2318 ===
--- generated: d75158b40748
+-- generated: 01911d5dfe48
 NS.RegisterNamedMob(2318, {
     name = "Argus Shadow Mage",
     subtitle = "Human · Argus Wake",
@@ -423,7 +416,6 @@ NS.RegisterNamedMob(2318, {
     summary = [=[
         Argus Shadow Mages are humans found in the Hillsbrad Foothills. When they reach low health, they can transform into skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20816,
@@ -468,7 +460,7 @@ NS.RegisterNamedMob(51022, {
 -- === END: 51022 ===
 
 -- === ENTRY: 48319 ===
--- generated: a748da4c473c
+-- generated: 7952becb1732
 NS.RegisterNamedMob(48319, {
     name = "Angry Blight Slime",
     subtitle = "Ooze",
@@ -484,7 +476,6 @@ NS.RegisterNamedMob(48319, {
     summary = [=[
         Angry Blight Slimes are oozes found within the Ruins of Southshore in Hillsbrad Foothills. Unlike the normal Blight Slimes, these are always hostile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9459,
@@ -534,7 +525,7 @@ NS.RegisterNamedMob(14279, {
 -- === END: 14279 ===
 
 -- === ENTRY: 50955 ===
--- generated: 65b2b91316e2
+-- generated: 42a9a258fafa
 NS.RegisterNamedMob(50955, {
     name = "Carcinak",
     subtitle = "Deepsea crab",
@@ -550,7 +541,6 @@ NS.RegisterNamedMob(50955, {
     summary = [=[
         Carcinak is a rare deepsea crab located just to the south of the Ruins of Southshore in Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79175,
@@ -564,7 +554,7 @@ NS.RegisterNamedMob(50955, {
 -- === END: 50955 ===
 
 -- === ENTRY: 48322 ===
--- generated: 08c925b7c3c8
+-- generated: 5e819f745137
 NS.RegisterNamedMob(48322, {
     name = "Chet the Slime-Breeder",
     subtitle = "Ooze",
@@ -580,7 +570,6 @@ NS.RegisterNamedMob(48322, {
     summary = [=[
         Chet the Slime-Breeder is an ooze breeding pool of Angry Blight Slimes found within the townhall of the Ruins of Southshore in Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31281,
@@ -691,7 +680,7 @@ NS.RegisterNamedMob(2356, {
 -- === END: 2356 ===
 
 -- === ENTRY: 49269 ===
--- generated: 0c5d266af3ca
+-- generated: ae9e93360ec6
 NS.RegisterNamedMob(49269, {
     name = "Dun Garok Spirit",
     subtitle = "Wraith",
@@ -706,7 +695,6 @@ NS.RegisterNamedMob(49269, {
     summary = [=[
         Dun Garok Spirits are the ghosts of Riflemen, Priests, Mountaineers and Soldiers who fell proudly in the defense of Dun Garok. Even in death, they still fight for their land. Their former commander Captain Ironhill believes that they have suffered enough and wishes to put them to rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31376,
@@ -751,7 +739,7 @@ NS.RegisterNamedMob(50858, {
 -- === END: 50858 ===
 
 -- === ENTRY: 2385 ===
--- generated: c90b84e778f4
+-- generated: cb32ab528d83
 NS.RegisterNamedMob(2385, {
     name = "Foothill Stalker",
     subtitle = "Mountain lion",
@@ -765,7 +753,6 @@ NS.RegisterNamedMob(2385, {
         { "Status", "Killable" },
     },
     summary = [=[Foothill Stalkers are mountain lions found in the Hillsbrad Foothills and Old Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,
@@ -799,7 +786,7 @@ NS.RegisterNamedMob(2385, {
 -- === END: 2385 ===
 
 -- === ENTRY: 48628 ===
--- generated: 27fc10b096c7
+-- generated: 961fd73381b9
 NS.RegisterNamedMob(48628, {
     name = "Ferocious Yeti",
     subtitle = "Yeti",
@@ -816,7 +803,6 @@ NS.RegisterNamedMob(48628, {
     summary = [=[
         Ferocious Yetis are yetis found around Darrow Hill and the cavern beneath it in Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -834,7 +820,7 @@ NS.RegisterNamedMob(48628, {
 -- === END: 48628 ===
 
 -- === ENTRY: 2416 ===
--- generated: a704d8d951f1
+-- generated: 569d3454d4ff
 NS.RegisterNamedMob(2416, {
     name = "Crushridge Plunderer",
     subtitle = "Ogre · Crushridge",
@@ -849,7 +835,6 @@ NS.RegisterNamedMob(2416, {
         { "Status", "Killable" },
     },
     summary = [=[Crushridge Plunderers are ogres found in the Ruins of Alterac in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9143,
@@ -875,7 +860,7 @@ NS.RegisterNamedMob(2416, {
 -- === END: 2416 ===
 
 -- === ENTRY: 2251 ===
--- generated: c871060f64fd
+-- generated: 7178738e2bfa
 NS.RegisterNamedMob(2251, {
     name = "Giant Yeti",
     subtitle = "Yeti",
@@ -889,7 +874,6 @@ NS.RegisterNamedMob(2251, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Yetis are yetis found in the Ruins of Alterac in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3131,
@@ -907,7 +891,7 @@ NS.RegisterNamedMob(2251, {
 -- === END: 2251 ===
 
 -- === ENTRY: 2350 ===
--- generated: 3777eed2d449
+-- generated: aba8852e0160
 NS.RegisterNamedMob(2350, {
     name = "Forest Creeper",
     subtitle = "Tarantula",
@@ -923,7 +907,6 @@ NS.RegisterNamedMob(2350, {
     summary = [=[
         Forest Creepers are tarantulas found all over Hillsbrad Foothills, Old Hillsbrad Foothills, and Tarren Mill vs Southshore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3396,
@@ -937,7 +920,7 @@ NS.RegisterNamedMob(2350, {
 -- === END: 2350 ===
 
 -- === ENTRY: 2368 ===
--- generated: 526d43dde060
+-- generated: bd0fe4d8855d
 NS.RegisterNamedMob(2368, {
     name = "Daggerspine Shorestalker",
     subtitle = "Naga · Daggerspine",
@@ -952,7 +935,6 @@ NS.RegisterNamedMob(2368, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerspine Shorestalkers are naga located at the Eastern Strand in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7164,
@@ -979,7 +961,7 @@ NS.RegisterNamedMob(2368, {
 -- === END: 2368 ===
 
 -- === ENTRY: 2287 ===
--- generated: cdac8b8acb46
+-- generated: 57ef06f66149
 NS.RegisterNamedMob(2287, {
     name = "Crushridge Warmonger",
     subtitle = "Ogre · Crushridge",
@@ -996,7 +978,6 @@ NS.RegisterNamedMob(2287, {
     summary = [=[
         Crushridge Warmongers are ogres of the Crushridge clan, who can be found in the Ruins of Alterac in Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -1030,7 +1011,7 @@ NS.RegisterNamedMob(2287, {
 -- === END: 2287 ===
 
 -- === ENTRY: 2256 ===
--- generated: 88b910e285b1
+-- generated: f425601c1eab
 NS.RegisterNamedMob(2256, {
     name = "Crushridge Enforcer",
     subtitle = "Ogre · Crushridge",
@@ -1045,7 +1026,6 @@ NS.RegisterNamedMob(2256, {
         { "Status", "Killable" },
     },
     summary = [=[Crushridge Enforcers can be found in the Ruins of Alterac in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9791,
@@ -1102,7 +1082,7 @@ NS.RegisterNamedMob(2369, {
 -- === END: 2369 ===
 
 -- === ENTRY: 2370 ===
--- generated: 03c78ffa3f62
+-- generated: 1fb3901f0c53
 NS.RegisterNamedMob(2370, {
     name = "Daggerspine Screamer",
     subtitle = "Naga · Daggerspine",
@@ -1117,7 +1097,6 @@ NS.RegisterNamedMob(2370, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerspine Screamers are naga located at the Eastern Strand in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3589,
@@ -1139,7 +1118,7 @@ NS.RegisterNamedMob(2370, {
 -- === END: 2370 ===
 
 -- === ENTRY: 2371 ===
--- generated: de5ca2e54933
+-- generated: 3d50c4b2b5c2
 NS.RegisterNamedMob(2371, {
     name = "Daggerspine Siren",
     subtitle = "Naga · Daggerspine",
@@ -1154,7 +1133,6 @@ NS.RegisterNamedMob(2371, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerspine Sirens can be found in Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6728,
@@ -1192,7 +1170,7 @@ NS.RegisterNamedMob(2371, {
 -- === END: 2371 ===
 
 -- === ENTRY: 2255 ===
--- generated: 00ad8ae60ee0
+-- generated: 541894b7ba60
 NS.RegisterNamedMob(2255, {
     name = "Crushridge Mage",
     subtitle = "Ogre mage · Crushridge",
@@ -1207,7 +1185,6 @@ NS.RegisterNamedMob(2255, {
         { "Status", "Killable" },
     },
     summary = [=[Crushridge Mages can be found in the Ruins of Alterac in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -1235,7 +1212,7 @@ NS.RegisterNamedMob(2255, {
 -- === END: 2255 ===
 
 -- === ENTRY: 49268 ===
--- generated: db38d8a6dae8
+-- generated: 9daed5d97001
 NS.RegisterNamedMob(49268, {
     name = "D-1000",
     subtitle = "Mercury elemental",
@@ -1251,7 +1228,6 @@ NS.RegisterNamedMob(49268, {
     summary = [=[
         D-1000 is an unbound mercury elemental, imprisoned at Durnholde Keep in the Hillsbrad Foothills. During the fight, it changes form into a yeti, gargoyle, and frostwyrm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61369,
@@ -1284,7 +1260,7 @@ NS.RegisterNamedMob(49268, {
 -- === END: 49268 ===
 
 -- === ENTRY: 2254 ===
--- generated: e35a2532bc01
+-- generated: 841b0c640755
 NS.RegisterNamedMob(2254, {
     name = "Crushridge Mauler",
     subtitle = "Ogre · Crushridge",
@@ -1299,7 +1275,6 @@ NS.RegisterNamedMob(2254, {
         { "Status", "Killable" },
     },
     summary = [=[Crushridge Maulers are ogres found in the Ruins of Alterac in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -1334,7 +1309,7 @@ NS.RegisterNamedMob(2254, {
 -- === END: 2254 ===
 
 -- === ENTRY: 51076 ===
--- generated: cd57c3bf1856
+-- generated: a4f6204d3c75
 NS.RegisterNamedMob(51076, {
     name = "Lopex",
     subtitle = "Fox",
@@ -1348,7 +1323,6 @@ NS.RegisterNamedMob(51076, {
         { "Status", "Killable" },
     },
     summary = [=[Lopex is a rare fox located north of Durnholde Keep in Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75529,
@@ -1362,7 +1336,7 @@ NS.RegisterNamedMob(51076, {
 -- === END: 51076 ===
 
 -- === ENTRY: 2422 ===
--- generated: 24fce273e410
+-- generated: 177b0b7972de
 NS.RegisterNamedMob(2422, {
     name = "Glommus",
     subtitle = "Ogre · Crushridge",
@@ -1383,7 +1357,6 @@ NS.RegisterNamedMob(2422, {
 
         Glommus is located in a small hut found along the righthand path of the T road junction that you'll find just inside the Ruins of Alterac.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9128,
@@ -1440,7 +1413,7 @@ NS.RegisterNamedMob(48017, {
 -- === END: 48017 ===
 
 -- === ENTRY: 48184 ===
--- generated: 5544dfaa0fd6
+-- generated: 20877b783065
 NS.RegisterNamedMob(48184, {
     name = "Hill Stag",
     subtitle = "Stag",
@@ -1453,7 +1426,6 @@ NS.RegisterNamedMob(48184, {
         { "Location", "Hillsbrad Foothills" },
     },
     summary = [=[Hill Stags are stags found in central Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81087,
@@ -1476,7 +1448,7 @@ NS.RegisterNamedMob(48184, {
 -- === END: 48184 ===
 
 -- === ENTRY: 14281 ===
--- generated: 105ccecf34c1
+-- generated: f706386b1566
 NS.RegisterNamedMob(14281, {
     name = "Jimmy the Bleeder",
     subtitle = "Human · Syndicate",
@@ -1493,7 +1465,6 @@ NS.RegisterNamedMob(14281, {
     summary = [=[
         Jimmy the Bleeder is a rare mob human found in the Hillsbrad Foothills. He is a member of the Syndicate, and killing him will affect your standings with Ravenholdt as well as the Syndicate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2589,
@@ -1518,7 +1489,7 @@ NS.RegisterNamedMob(14281, {
 -- === END: 14281 ===
 
 -- === ENTRY: 48187 ===
--- generated: 68f04587adbe
+-- generated: 0298d9378039
 NS.RegisterNamedMob(48187, {
     name = "Hill Fawn",
     subtitle = "Deer",
@@ -1533,7 +1504,6 @@ NS.RegisterNamedMob(48187, {
         { "Status", "Killable" },
     },
     summary = [=[Hill Fawns are deer found throughout central Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90685,
@@ -1581,7 +1551,7 @@ NS.RegisterNamedMob(6033, {
 -- === END: 6033 ===
 
 -- === ENTRY: 121200 ===
--- generated: 7febc23d6474
+-- generated: 845efef48750
 NS.RegisterNamedMob(121200, {
     name = "Ok'rok Icetouch",
     subtitle = "Ogre mage",
@@ -1599,7 +1569,6 @@ NS.RegisterNamedMob(121200, {
 
         While wandering the ruins, he will occasionally trap other ogres in the area in ice and then laugh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -1659,7 +1628,7 @@ NS.RegisterNamedMob("infested_bear_cub", {
 -- === END: infested_bear_cub ===
 
 -- === ENTRY: 47010 ===
--- generated: fd2fd43eeaba
+-- generated: 5ba8c1131407
 NS.RegisterNamedMob(47010, {
     name = "Indigos",
     subtitle = "Blue drake · Blue dragonflight",
@@ -1678,7 +1647,6 @@ NS.RegisterNamedMob(47010, {
 
         He is immune to arcane damage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60903,
@@ -1704,7 +1672,7 @@ NS.RegisterNamedMob(47010, {
 -- === END: 47010 ===
 
 -- === ENTRY: 50929 ===
--- generated: ff1bebda0a9e
+-- generated: 583e08ba455e
 NS.RegisterNamedMob(50929, {
     name = "Little Bjorn",
     subtitle = "Plagued bear",
@@ -1720,7 +1688,6 @@ NS.RegisterNamedMob(50929, {
     summary = [=[
         Little Bjorn is a rare plagued bear located to the south of the Azurelode Mine in Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15727,
@@ -1765,7 +1732,7 @@ NS.RegisterNamedMob(132085, {
 -- === END: 132085 ===
 
 -- === ENTRY: 2453 ===
--- generated: e41d3fe589c4
+-- generated: e0ce436d617a
 NS.RegisterNamedMob(2453, {
     name = "Lo'Grosh",
     subtitle = "Ogre mage",
@@ -1779,7 +1746,6 @@ NS.RegisterNamedMob(2453, {
         { "Status", "Killable" },
     },
     summary = [=[Lo'Grosh is a rare ogre mage located in the Ruins of Alterac in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -1819,7 +1785,7 @@ NS.RegisterNamedMob(2453, {
 -- === END: 2453 ===
 
 -- === ENTRY: 2417 ===
--- generated: c1243a0aa236
+-- generated: 67c64e2beb54
 NS.RegisterNamedMob(2417, {
     name = "Grel'borg the Miser",
     subtitle = "Ogre mage · Crushridge",
@@ -1838,7 +1804,6 @@ NS.RegisterNamedMob(2417, {
 
         Count Remington Ridgewell wants the tiara Grel'borg possesses. Both Keeper Bel'dugur and Gerrig Bonegrip sought the magical star also in Grel'borg's possession.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -1879,7 +1844,7 @@ NS.RegisterNamedMob(2417, {
 -- === END: 2417 ===
 
 -- === ENTRY: 47204 ===
--- generated: 7dae9ed8ee1f
+-- generated: fa817f99b1ee
 NS.RegisterNamedMob(47204, {
     name = "Infested Bear",
     subtitle = "Plagued bear",
@@ -1897,7 +1862,6 @@ NS.RegisterNamedMob(47204, {
 
         One is found caged outside the Grand Menagerie in Tazavesh, the Veiled Market.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84867,
@@ -1920,7 +1884,7 @@ NS.RegisterNamedMob(47204, {
 -- === END: 47204 ===
 
 -- === ENTRY: 49266 ===
--- generated: 2d62c262b544
+-- generated: 7dd56d968621
 NS.RegisterNamedMob(49266, {
     name = "Infernus",
     subtitle = "Unbound fire elemental",
@@ -1936,7 +1900,6 @@ NS.RegisterNamedMob(49266, {
     summary = [=[
         Infernus is an unbound fire elemental, imprisoned at Durnholde Keep in Hillsbrad Foothills. He is made out of molten lava and raging fire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90257,
@@ -1966,7 +1929,7 @@ NS.RegisterNamedMob(49266, {
 -- === END: 49266 ===
 
 -- === ENTRY: 47793 ===
--- generated: 28098e84d5e5
+-- generated: 197f08225b77
 NS.RegisterNamedMob(47793, {
     name = "The Ray-Getz-Kalaba Monstrosity",
     subtitle = "Mutated abomination",
@@ -1984,7 +1947,6 @@ NS.RegisterNamedMob(47793, {
 
         It was pieced together by Warden Stillwater out of three farmers, presumably farmers Ray, Getz, and Kalaba. Master Apothecary Lydon wants it and Warden Stillwater's other monstrosities dealt with before the final confrontation with Stillwater.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 95002,
@@ -2002,7 +1964,7 @@ NS.RegisterNamedMob(47793, {
 -- === END: 47793 ===
 
 -- === ENTRY: 50765 ===
--- generated: 4a6a52c5620a
+-- generated: 60b3b061bc8e
 NS.RegisterNamedMob(50765, {
     name = "Miasmiss",
     subtitle = "Bone spider",
@@ -2016,7 +1978,6 @@ NS.RegisterNamedMob(50765, {
         { "Status", "Killable" },
     },
     summary = [=[Miasmiss is a rare bone spider located at the Azurelode Mine in Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2030,7 +1991,7 @@ NS.RegisterNamedMob(50765, {
 -- === END: 50765 ===
 
 -- === ENTRY: 47759 ===
--- generated: fa7c285b6404
+-- generated: 1bba6ac714d2
 NS.RegisterNamedMob(47759, {
     name = "Muckgill",
     subtitle = "Murloc",
@@ -2044,7 +2005,6 @@ NS.RegisterNamedMob(47759, {
         { "Status", "Killable" },
     },
     summary = [=[Muckgill is a murloc found along the Western Strand in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -2062,7 +2022,7 @@ NS.RegisterNamedMob(47759, {
 -- === END: 47759 ===
 
 -- === ENTRY: 47859 ===
--- generated: 58dc3b6653f7
+-- generated: eeda0b0637cf
 NS.RegisterNamedMob(47859, {
     name = "Risen Hillsbrad Farmer",
     subtitle = "Ghoul",
@@ -2080,7 +2040,6 @@ NS.RegisterNamedMob(47859, {
 
         In another life, these poor souls were Hillsbrad Farmers before they were hunted down by the Forsaken. Those that survived now torment the Human Seedlings buried in the fields. Flesh-Shaper Arnauld wants samples from them and reassures the player it is for purely academic purposes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -2107,7 +2066,7 @@ NS.RegisterNamedMob(47859, {
 -- === END: 47859 ===
 
 -- === ENTRY: 2421 ===
--- generated: 1fdd74e9121b
+-- generated: a8726f745e8d
 NS.RegisterNamedMob(2421, {
     name = "Muckrake",
     subtitle = "Ogre · Crushridge",
@@ -2128,7 +2087,6 @@ NS.RegisterNamedMob(2421, {
 
         Muckrake is located alone in a ramshackle building located at the "T" road junction just inside the Ruins of Alterac.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Disarm (Physical)",
@@ -2149,7 +2107,7 @@ NS.RegisterNamedMob(2421, {
 -- === END: 2421 ===
 
 -- === ENTRY: 2452 ===
--- generated: bfe099bf5706
+-- generated: 15b0efaea480
 NS.RegisterNamedMob(2452, {
     name = "Skhowl",
     subtitle = "Yeti",
@@ -2163,7 +2121,6 @@ NS.RegisterNamedMob(2452, {
         { "Status", "Killable" },
     },
     summary = [=[Skhowl is a rare yeti found in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -2196,7 +2153,7 @@ NS.RegisterNamedMob(2452, {
 -- === END: 2452 ===
 
 -- === ENTRY: 2258 ===
--- generated: be1b95e28c54
+-- generated: ccd1b9733d4c
 NS.RegisterNamedMob(2258, {
     name = "Maggarrak",
     subtitle = "Unbound earth elemental",
@@ -2210,7 +2167,6 @@ NS.RegisterNamedMob(2258, {
         { "Status", "Killable" },
     },
     summary = [=[Maggarrak is a rare unbound earth elemental found south of Strahnbrad in Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6524,
@@ -2258,7 +2214,7 @@ NS.RegisterNamedMob(69846, {
 -- === END: 69846 ===
 
 -- === ENTRY: 2257 ===
--- generated: 89d2e60902bf
+-- generated: ee3e7ba2d0ef
 NS.RegisterNamedMob(2257, {
     name = "Mug'thol",
     subtitle = "Ogre · Crushridge",
@@ -2275,7 +2231,6 @@ NS.RegisterNamedMob(2257, {
     summary = [=[
         Mug'thol is a ferocious and crafty ogre warlord ruling over the Crushridge clan in the Alterac Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -2396,7 +2351,7 @@ NS.RegisterNamedMob(14278, {
 -- === END: 14278 ===
 
 -- === ENTRY: 2372 ===
--- generated: 9231626a0e3c
+-- generated: db2a43dba34d
 NS.RegisterNamedMob(2372, {
     name = "Mudsnout Gnoll",
     subtitle = "Gnoll · Mudsnout",
@@ -2413,7 +2368,6 @@ NS.RegisterNamedMob(2372, {
     summary = [=[
         Mudsnout Gnolls are gnolls found around Nethander Stead in the Hillsbrad Foothills, which they seem to have taken over for the use of growing their Mudsnout Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3650,
@@ -2435,7 +2389,7 @@ NS.RegisterNamedMob(2372, {
 -- === END: 2372 ===
 
 -- === ENTRY: 2250 ===
--- generated: 23a15259586f
+-- generated: c5532a250db4
 NS.RegisterNamedMob(2250, {
     name = "Mountain Yeti",
     subtitle = "Yeti",
@@ -2449,7 +2403,6 @@ NS.RegisterNamedMob(2250, {
         { "Status", "Killable" },
     },
     summary = [=[Mountain Yetis are yetis found in Alterac Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3131,
@@ -2467,7 +2420,7 @@ NS.RegisterNamedMob(2250, {
 -- === END: 2250 ===
 
 -- === ENTRY: 2373 ===
--- generated: 5d9810a3ce2f
+-- generated: beb4502c19ca
 NS.RegisterNamedMob(2373, {
     name = "Mudsnout Shaman",
     subtitle = "Gnoll · Mudsnout",
@@ -2484,7 +2437,6 @@ NS.RegisterNamedMob(2373, {
     summary = [=[
         Mudsnout Shaman are gnolls found around Nethander Stead in the Hillsbrad Foothills, which they seem to have taken over for the use of growing their Mudsnout Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 959,
@@ -2543,7 +2495,7 @@ NS.RegisterNamedMob(56515, {
 -- === END: 56515 ===
 
 -- === ENTRY: 2420 ===
--- generated: e19433a2a113
+-- generated: 0de7bbc7cd11
 NS.RegisterNamedMob(2420, {
     name = "Targ",
     subtitle = "Ogre · Crushridge",
@@ -2562,7 +2514,6 @@ NS.RegisterNamedMob(2420, {
 
         He is a loyal lieutenant of Mug'thol. Melisara wanted Targ's head.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2587,7 +2538,7 @@ NS.RegisterNamedMob(2420, {
 -- === END: 2420 ===
 
 -- === ENTRY: 47792 ===
--- generated: bb9b3654d707
+-- generated: 1a2796592ae6
 NS.RegisterNamedMob(47792, {
     name = "Blacksmith Verringtan",
     subtitle = "None",
@@ -2605,7 +2556,6 @@ NS.RegisterNamedMob(47792, {
 
         High Executor Darthalia wanted Verringtan killed in order to stop the supply of weapons to the humans. However, now Johnny Awesome wants revenge for the death of Johnny's horse, Twinkles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83021,
@@ -2632,7 +2582,7 @@ NS.RegisterNamedMob(47792, {
 -- === END: 47792 ===
 
 -- === ENTRY: 14221 ===
--- generated: b10a4573220f
+-- generated: d7ad179d1e0d
 NS.RegisterNamedMob(14221, {
     name = "Gravis Slipknot",
     subtitle = "Human",
@@ -2648,7 +2598,6 @@ NS.RegisterNamedMob(14221, {
     summary = [=[
         Gravis Slipknot is a rare human found at Strahnbrad in the Alterac Mountains, north of Hillsbrad Foothills. He is a member of the Syndicate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -2696,7 +2645,7 @@ NS.RegisterNamedMob(48515, {
 -- === END: 48515 ===
 
 -- === ENTRY: 2242 ===
--- generated: 4315e6d77f2e
+-- generated: 643ef35480d9
 NS.RegisterNamedMob(2242, {
     name = "Syndicate Spy",
     subtitle = "human",
@@ -2710,7 +2659,6 @@ NS.RegisterNamedMob(2242, {
         { "Status", "Killable" },
     },
     summary = [=[Syndicate Spies are humans found in Strahnbrad in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -2765,7 +2713,7 @@ NS.RegisterNamedMob(2377, {
 -- === END: 2377 ===
 
 -- === ENTRY: 2374 ===
--- generated: 61ddd47a0423
+-- generated: 66673146eea9
 NS.RegisterNamedMob(2374, {
     name = "Torn Fin Coastrunner",
     subtitle = "Murloc · Torn Fin",
@@ -2780,7 +2728,6 @@ NS.RegisterNamedMob(2374, {
         { "Status", "Killable" },
     },
     summary = [=[Torn Fin Coastrunners are murlocs located in Western Strand in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -2794,7 +2741,7 @@ NS.RegisterNamedMob(2374, {
 -- === END: 2374 ===
 
 -- === ENTRY: 2319 ===
--- generated: eacb82f8c4f0
+-- generated: b22c990d73de
 NS.RegisterNamedMob(2319, {
     name = "Syndicate Wizard",
     subtitle = "Human",
@@ -2808,7 +2755,6 @@ NS.RegisterNamedMob(2319, {
         { "Status", "Killable" },
     },
     summary = [=[Syndicate Wizards are humans found in Strahnbrad in the Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20815,
@@ -2901,7 +2847,7 @@ NS.RegisterNamedMob(50818, {
 -- === END: 50818 ===
 
 -- === ENTRY: 51057 ===
--- generated: cf606271a362
+-- generated: 35a2c45601ae
 NS.RegisterNamedMob(51057, {
     name = "Weevil",
     subtitle = "Beetle",
@@ -2915,7 +2861,6 @@ NS.RegisterNamedMob(51057, {
         { "Status", "Killable" },
     },
     summary = [=[Weevil is a rare beetle located inside the yeti cave in Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -2936,7 +2881,7 @@ NS.RegisterNamedMob(51057, {
 -- === END: 51057 ===
 
 -- === ENTRY: 46820 ===
--- generated: c2eac622d144
+-- generated: 21b3afc576ef
 NS.RegisterNamedMob(46820, {
     name = "Summoned Water Elemental (Hillsbrad Foothills)",
     subtitle = "Water elemental",
@@ -2951,7 +2896,6 @@ NS.RegisterNamedMob(46820, {
     summary = [=[
         Summoned Water Elementals are water elementals located around Dalaran Crater in the Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87180,
@@ -2965,7 +2909,7 @@ NS.RegisterNamedMob(46820, {
 -- === END: 46820 ===
 
 -- === ENTRY: 49265 ===
--- generated: 539c404a6dd0
+-- generated: f1935d39c970
 NS.RegisterNamedMob(49265, {
     name = "Teracula",
     subtitle = "Unbound earth elemental",
@@ -2979,7 +2923,6 @@ NS.RegisterNamedMob(49265, {
         { "Status", "Killable" },
     },
     summary = [=[Teracula is an unbound earth elemental, imprisoned at Durnholde Keep in Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89932,
@@ -3033,7 +2976,7 @@ NS.RegisterNamedMob(26614, {
 -- === END: 26614 ===
 
 -- === ENTRY: 2376 ===
--- generated: 75a7518db453
+-- generated: 08a3a5f6812a
 NS.RegisterNamedMob(2376, {
     name = "Torn Fin Oracle",
     subtitle = "Murloc · Torn Fin",
@@ -3050,7 +2993,6 @@ NS.RegisterNamedMob(2376, {
     summary = [=[
         Torn Fin Oracles are members of the Torn Fin tribe of murlocs located at Southshore's coast in the Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -3141,7 +3083,7 @@ NS.RegisterNamedMob(49251, {
 -- === END: 49251 ===
 
 -- === ENTRY: 47789 ===
--- generated: bd23021fc655
+-- generated: 6963e167f354
 NS.RegisterNamedMob(47789, {
     name = "Clerk Horrace Whitesteed",
     subtitle = "Hillsbrad, Alliance",
@@ -3157,7 +3099,6 @@ NS.RegisterNamedMob(47789, {
     summary = [=[
         Clerk Horrace Whitesteed is a skeleton found in the Sludge Fields. He was originally a human found in Hillsbrad Fields. He also killed a deathguard named Toma. His journal can be found by Horde adventurers during the quest The Battle for Hillsbrad (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42745,
@@ -3179,7 +3120,7 @@ NS.RegisterNamedMob(47789, {
 -- === END: 47789 ===
 
 -- === ENTRY: 47484 ===
--- generated: 6b5a7eabd6d9
+-- generated: 779ef12edebc
 NS.RegisterNamedMob(47484, {
     name = "Yetimus the Yeti Lord",
     subtitle = "Yeti",
@@ -3193,7 +3134,6 @@ NS.RegisterNamedMob(47484, {
         { "Status", "Killable" },
     },
     summary = [=[Yetimus the Yeti Lord is an elite yeti found wandering in central Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88535,
@@ -3211,7 +3151,7 @@ NS.RegisterNamedMob(47484, {
 -- === END: 47484 ===
 
 -- === ENTRY: 49263 ===
--- generated: 373bd1412b01
+-- generated: bf58d6b556b4
 NS.RegisterNamedMob(49263, {
     name = "Zephyrus",
     subtitle = "Unbound air elemental",
@@ -3225,7 +3165,6 @@ NS.RegisterNamedMob(49263, {
         { "Status", "Killable" },
     },
     summary = [=[Zephyrus is an unbound air elemental, imprisoned at Durnholde Keep in Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80066,
@@ -3248,7 +3187,7 @@ NS.RegisterNamedMob(49263, {
 -- === END: 49263 ===
 
 -- === ENTRY: 14277 ===
--- generated: 5ee109dace61
+-- generated: a63022758070
 NS.RegisterNamedMob(14277, {
     name = "Lady Zephris",
     subtitle = "Naga · Daggerspine",
@@ -3265,7 +3204,6 @@ NS.RegisterNamedMob(14277, {
     summary = [=[
         Lady Zephris is a rare naga found patrolling the Eastern Strand coastline in Hillsbrad Foothills. She is on a 5-8 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79860,
@@ -3300,7 +3238,7 @@ NS.RegisterNamedMob(14277, {
 -- === END: 14277 ===
 
 -- === ENTRY: 2247 ===
--- generated: fbeed4570b4f
+-- generated: b47596ad8cf1
 NS.RegisterNamedMob(2247, {
     name = "Syndicate Enforcer",
     subtitle = "human · Syndicate",
@@ -3314,7 +3252,6 @@ NS.RegisterNamedMob(2247, {
         { "Location", "Dandred's Fold, Alterac Mountains" },
     },
     summary = [=[Syndicate Enforcers are humans found in Dandred's Fold in the Alterac Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15576,
@@ -3356,7 +3293,7 @@ NS.RegisterNamedMob(2411, {
 -- === END: 2411 ===
 
 -- === ENTRY: 2349 ===
--- generated: 90f6c2a1406e
+-- generated: 000c4b278c23
 NS.RegisterNamedMob(2349, {
     name = "Giant Moss Creeper",
     subtitle = "Tarantula",
@@ -3372,7 +3309,6 @@ NS.RegisterNamedMob(2349, {
     summary = [=[
         Giant Moss Creepers are tarantulas found in western Alterac Mountains and various areas in Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3396,
@@ -3390,7 +3326,7 @@ NS.RegisterNamedMob(2349, {
 -- === END: 2349 ===
 
 -- === ENTRY: 2440 ===
--- generated: 8f3d3a53505c
+-- generated: 89390b1ebb04
 NS.RegisterNamedMob(2440, {
     name = "Drunken Footpad",
     subtitle = "Human · Syndicate",
@@ -3407,7 +3343,6 @@ NS.RegisterNamedMob(2440, {
     summary = [=[
         The Drunken Footpad is a human Syndicate agent found in the Alterac Mountains. He is a convenient source of Southshore Stout for Horde players who need to bribe Henchman Valik.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13584,
@@ -3489,7 +3424,7 @@ NS.RegisterNamedMob(6239, {
 -- === END: 6239 ===
 
 -- === ENTRY: 2447 ===
--- generated: 38197fc7a49f
+-- generated: 61fde9bee089
 NS.RegisterNamedMob(2447, {
     name = "Narillasanz",
     subtitle = "Red drake · Red dragonflight",
@@ -3506,7 +3441,6 @@ NS.RegisterNamedMob(2447, {
     summary = [=[
         Narillasanz is an elite rare mob red drake found primarily in the Alterac Mountains, but could sometimes be found along the river in the Hillsbrad Foothills at the northeast end of the zone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9573,
@@ -3561,7 +3495,7 @@ NS.RegisterNamedMob(2414, {
 -- === END: 2414 ===
 
 -- === ENTRY: 2423 ===
--- generated: 54dfc9bcde21
+-- generated: 9c5bcf486332
 NS.RegisterNamedMob(2423, {
     name = "Aliden Perenolde",
     subtitle = "Human · Syndicate",
@@ -3580,7 +3514,6 @@ NS.RegisterNamedMob(2423, {
 
         Aliden has not been seen since the Cataclysm, presumably having been killed by Horde adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11974,
@@ -3768,7 +3701,7 @@ NS.RegisterNamedMob(2406, {
 -- === END: 2406 ===
 
 -- === ENTRY: 2431 ===
--- generated: 805398a9f73a
+-- generated: 3d87d892435d
 NS.RegisterNamedMob(2431, {
     name = "Jailor Borhuin",
     subtitle = "Human · Syndicate",
@@ -3785,7 +3718,6 @@ NS.RegisterNamedMob(2431, {
     summary = [=[
         Jailor Borhuin is a human found either in the inn or the town hall in Strahnbrad in the Alterac Mountains. Borhuin carried the key needed to free Gol'dir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8379,
@@ -3813,7 +3745,7 @@ NS.RegisterNamedMob(2431, {
 -- === END: 2431 ===
 
 -- === ENTRY: 2246 ===
--- generated: 0cba7a39750d
+-- generated: 62ed1342ac09
 NS.RegisterNamedMob(2246, {
     name = "Syndicate Assassin",
     subtitle = "Human · Syndicate",
@@ -3828,7 +3760,6 @@ NS.RegisterNamedMob(2246, {
         { "Status", "Killable" },
     },
     summary = [=[Syndicate Assassins are humans found in Dandred's Fold in the Alterac Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -3855,7 +3786,7 @@ NS.RegisterNamedMob(2246, {
 -- === END: 2246 ===
 
 -- === ENTRY: 2243 ===
--- generated: 99e3575d9f44
+-- generated: 7179cbb5392b
 NS.RegisterNamedMob(2243, {
     name = "Syndicate Sentry",
     subtitle = "Human",
@@ -3869,7 +3800,6 @@ NS.RegisterNamedMob(2243, {
         { "Status", "Killable" },
     },
     summary = [=[Syndicate Sentries are Humans found in the Uplands in Alterac Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -3973,7 +3903,7 @@ NS.RegisterNamedMob(3984, {
 -- === END: 3984 ===
 
 -- === ENTRY: 2306 ===
--- generated: 70020af6aaae
+-- generated: fc1e03f99be4
 NS.RegisterNamedMob(2306, {
     name = "Baron Vardus",
     subtitle = "Human · Syndicate",
@@ -3994,7 +3924,6 @@ NS.RegisterNamedMob(2306, {
 
         Since the Cataclysm, the Uplands are deserted and Baron Vardus has likely been killed by adventurers in lore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -4022,7 +3951,7 @@ NS.RegisterNamedMob(2306, {
 -- === END: 2306 ===
 
 -- === ENTRY: 2240 ===
--- generated: 7ac8e727b21c
+-- generated: e9c292cf5801
 NS.RegisterNamedMob(2240, {
     name = "Syndicate Footpad",
     subtitle = "Human · Syndicate",
@@ -4036,7 +3965,6 @@ NS.RegisterNamedMob(2240, {
         { "Location", "Alterac Mountains" },
     },
     summary = [=[Syndicate Footpads could be found in Alterac Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,

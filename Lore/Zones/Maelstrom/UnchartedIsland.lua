@@ -29,7 +29,7 @@ NS.RegisterNamedMob(143779, {
 -- === END: 143779 ===
 
 -- === ENTRY: 138948 ===
--- generated: 2f4a36f4f7b7
+-- generated: e1ff5f1af342
 NS.RegisterNamedMob(138948, {
     name = "Akakakoo",
     subtitle = "Hozen · Kunzen tribe",
@@ -44,7 +44,6 @@ NS.RegisterNamedMob(138948, {
         { "Status", "Killable" },
     },
     summary = [=[Akakakoo is the leader of the Kunzen hozen in Kunza-Kunza on the Uncharted Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255308,
@@ -80,7 +79,7 @@ NS.RegisterNamedMob(138948, {
 -- === END: 138948 ===
 
 -- === ENTRY: 143780 ===
--- generated: 8e1963c12e99
+-- generated: b498908bd2f9
 NS.RegisterNamedMob(143780, {
     name = "Jungle Tiger",
     subtitle = "Tiger",
@@ -95,7 +94,6 @@ NS.RegisterNamedMob(143780, {
         { "Status", "Killable" },
     },
     summary = [=[Jungle Tigers are tigers located on the Uncharted Island and on the other expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -118,7 +116,7 @@ NS.RegisterNamedMob(143780, {
 -- === END: 143780 ===
 
 -- === ENTRY: 138945 ===
--- generated: f4c3a4a98701
+-- generated: f466d66679e0
 NS.RegisterNamedMob(138945, {
     name = "Kunzen Hozen",
     subtitle = "Hozen · Kunzen tribe",
@@ -134,7 +132,6 @@ NS.RegisterNamedMob(138945, {
         { "Status", "Killable" },
     },
     summary = [=[Kunzen Hozen are hozen located in Kunza-Kunza on the Uncharted Island and other expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255288,
@@ -152,7 +149,7 @@ NS.RegisterNamedMob(138945, {
 -- === END: 138945 ===
 
 -- === ENTRY: 138939 ===
--- generated: 02a2c2e0cadc
+-- generated: 03164fb6dc14
 NS.RegisterNamedMob(138939, {
     name = "Scrapscuttler",
     subtitle = "Crab",
@@ -166,7 +163,6 @@ NS.RegisterNamedMob(138939, {
         { "Status", "Killable" },
     },
     summary = [=[Scrapscuttlers are crabs located on the Uncharted Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256069,
@@ -188,7 +184,7 @@ NS.RegisterNamedMob(138939, {
 -- === END: 138939 ===
 
 -- === ENTRY: 138944 ===
--- generated: 9d4d0e70c93f
+-- generated: d468ba89ccc8
 NS.RegisterNamedMob(138944, {
     name = "Kunzen Leafeater",
     subtitle = "Hozen · Kunzen tribe",
@@ -204,7 +200,6 @@ NS.RegisterNamedMob(138944, {
         { "Status", "Killable" },
     },
     summary = [=[Kunzen Leafeaters are hozen located in Kunza-Kunza on the Uncharted Island and on Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -222,7 +217,7 @@ NS.RegisterNamedMob(138944, {
 -- === END: 138944 ===
 
 -- === ENTRY: 143781 ===
--- generated: 905da1b3e6d3
+-- generated: 63fc1c6e8b9d
 NS.RegisterNamedMob(143781, {
     name = "Juvenile Knucklebump",
     subtitle = "Gorilla · Knucklebump",
@@ -240,7 +235,6 @@ NS.RegisterNamedMob(143781, {
     summary = [=[
         Juvenile Knucklebumps are gorillas located on the Uncharted Island and on the other expedition isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275366,
@@ -258,7 +252,7 @@ NS.RegisterNamedMob(143781, {
 -- === END: 143781 ===
 
 -- === ENTRY: 138946 ===
--- generated: 8f2b700ae817
+-- generated: 317854df6122
 NS.RegisterNamedMob(138946, {
     name = "Kunzen Hunter (island expedition)",
     subtitle = "Hozen · Kunzen tribe",
@@ -274,7 +268,6 @@ NS.RegisterNamedMob(138946, {
         { "Status", "Killable" },
     },
     summary = [=[Kunzen Hunters are hozen located in Kunza-Kunza on the Uncharted Island and on Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244811,
@@ -292,7 +285,7 @@ NS.RegisterNamedMob(138946, {
 -- === END: 138946 ===
 
 -- === ENTRY: 138896 ===
--- generated: 7eee2f2fd602
+-- generated: a63595cd4856
 NS.RegisterNamedMob(138896, {
     name = "Encrusted Kingscuttler",
     subtitle = "Crab",
@@ -306,7 +299,6 @@ NS.RegisterNamedMob(138896, {
         { "Status", "Killable" },
     },
     summary = [=[The Encrusted Kingscuttler is a crab located on the Uncharted Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244808,
@@ -329,7 +321,7 @@ NS.RegisterNamedMob(138896, {
 -- === END: 138896 ===
 
 -- === ENTRY: 143782 ===
--- generated: e553a4a88470
+-- generated: 6bcf331b086c
 NS.RegisterNamedMob(143782, {
     name = "Knucklebump Gorilla",
     subtitle = "Gorilla · Knucklebump",
@@ -347,7 +339,6 @@ NS.RegisterNamedMob(143782, {
     summary = [=[
         Knucklebump Gorillas are gorillas located on the Uncharted Island and on the other expedition isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275366,
@@ -370,7 +361,7 @@ NS.RegisterNamedMob(143782, {
 -- === END: 143782 ===
 
 -- === ENTRY: 143783 ===
--- generated: 644572ab5739
+-- generated: 4a08c50ce937
 NS.RegisterNamedMob(143783, {
     name = "Knucklebump Stomper",
     subtitle = "Gorilla · Knucklebump",
@@ -388,7 +379,6 @@ NS.RegisterNamedMob(143783, {
     summary = [=[
         Knucklebump Stompers are gorillas located on the Uncharted Islands and on the other expedition isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275366,

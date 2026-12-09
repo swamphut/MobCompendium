@@ -30,7 +30,7 @@ NS.RegisterNamedMob(164255, {
 -- === END: 164255 ===
 
 -- === ENTRY: 168361 ===
--- generated: 2587cd816566
+-- generated: b34b409ffbf4
 NS.RegisterNamedMob(168361, {
     name = "Fen Hornet",
     subtitle = "Ravager wasp",
@@ -44,7 +44,6 @@ NS.RegisterNamedMob(168361, {
         { "Status", "Killable" },
     },
     summary = [=[Fen Hornets are ravager wasps located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 327515,
@@ -70,7 +69,7 @@ NS.RegisterNamedMob(168361, {
 -- === END: 168361 ===
 
 -- === ENTRY: 164737 ===
--- generated: 2479b0916ad7
+-- generated: 2ca15ddb9e47
 NS.RegisterNamedMob(164737, {
     name = "Brood Ambusher",
     subtitle = "Aranakk",
@@ -84,7 +83,6 @@ NS.RegisterNamedMob(164737, {
         { "Status", "Killable" },
     },
     summary = [=[Brood Ambushers are aranakk located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338077,
@@ -125,7 +123,7 @@ NS.RegisterNamedMob(164737, {
 -- === END: 164737 ===
 
 -- === ENTRY: 163862 ===
--- generated: b42248743805
+-- generated: 7b545e8ea531
 NS.RegisterNamedMob(163862, {
     name = "Defender of Many Eyes",
     subtitle = "Maldraxxi skeleton",
@@ -139,7 +137,6 @@ NS.RegisterNamedMob(163862, {
         { "Status", "Killable" },
     },
     summary = [=[Defenders of Many Eyes are Maldraxxi skeletons located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340358,
@@ -182,7 +179,7 @@ NS.RegisterNamedMob(168365, {
 -- === END: 168365 ===
 
 -- === ENTRY: 169861 ===
--- generated: 6d1af2d9ecbd
+-- generated: c162a4fa752d
 NS.RegisterNamedMob(169861, {
     name = "Ickor Bileflesh",
     subtitle = "Maldraxxi necromancer",
@@ -196,7 +193,6 @@ NS.RegisterNamedMob(169861, {
         { "Status", "Killable" },
     },
     summary = [=[Ickor Bileflesh is a Maldraxxi necromancer located in the Festering Sanctum in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330816,
@@ -232,7 +228,7 @@ NS.RegisterNamedMob(169861, {
 -- === END: 169861 ===
 
 -- === ENTRY: 168572 ===
--- generated: 3cfed76ace21
+-- generated: d5850bf66bda
 NS.RegisterNamedMob(168572, {
     name = "Fungi Stormer",
     subtitle = "Fungret",
@@ -246,7 +242,6 @@ NS.RegisterNamedMob(168572, {
         { "Status", "Killable" },
     },
     summary = [=[Fungi Stormers is a fungret located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328177,
@@ -260,7 +255,7 @@ NS.RegisterNamedMob(168572, {
 -- === END: 168572 ===
 
 -- === ENTRY: 168578 ===
--- generated: 0e749aeec4cc
+-- generated: c42f8a566960
 NS.RegisterNamedMob(168578, {
     name = "Fungalmancer",
     subtitle = "Fungret",
@@ -277,7 +272,6 @@ NS.RegisterNamedMob(168578, {
     summary = [=[
         Fungalmancers are fungrets located in the Putrefied Forest in Plaguefall. Dead ones are found in the Bubbling Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329917,
@@ -298,7 +292,7 @@ NS.RegisterNamedMob(168578, {
 -- === END: 168578 ===
 
 -- === ENTRY: 163882 ===
--- generated: 9d4745afee5a
+-- generated: 32fa3b949e5a
 NS.RegisterNamedMob(163882, {
     name = "Decaying Flesh Giant",
     subtitle = "Flesh giant",
@@ -313,7 +307,6 @@ NS.RegisterNamedMob(163882, {
         { "Status", "Killable" },
     },
     summary = [=[Decaying Flesh Giants are flesh giants located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329239,
@@ -343,7 +336,7 @@ NS.RegisterNamedMob(163882, {
 -- === END: 163882 ===
 
 -- === ENTRY: 163894 ===
--- generated: e1d517f13467
+-- generated: 2e9c75a8feb4
 NS.RegisterNamedMob(163894, {
     name = "Blighted Spinebreaker",
     subtitle = "Maldraxxi abomination",
@@ -359,7 +352,6 @@ NS.RegisterNamedMob(163894, {
     summary = [=[
         Blighted Spinebreakers are Maldraxxi abominations located in Plaguefall. When they die, Slithering Oozes will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318949,
@@ -386,7 +378,7 @@ NS.RegisterNamedMob(163894, {
 -- === END: 163894 ===
 
 -- === ENTRY: 168886 ===
--- generated: cd2e8d9eefc2
+-- generated: 13be340e074e
 NS.RegisterNamedMob(168886, {
     name = "Virulax Blightweaver",
     subtitle = "Undead",
@@ -400,7 +392,6 @@ NS.RegisterNamedMob(168886, {
         { "Status", "Killable" },
     },
     summary = [=[Virulax Blightweaver is a mad scientist located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320576,
@@ -432,7 +423,7 @@ NS.RegisterNamedMob(168886, {
 -- === END: 168886 ===
 
 -- === ENTRY: 170927 ===
--- generated: 62e7099237b0
+-- generated: 683de0c16924
 NS.RegisterNamedMob(170927, {
     name = "Erupting Ooze",
     subtitle = "Ooze",
@@ -447,7 +438,6 @@ NS.RegisterNamedMob(170927, {
         { "Status", "Killable" },
     },
     summary = [=[Erupting Oozes are oozelings summoned by Doctor Ickus in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341443,
@@ -481,7 +471,7 @@ NS.RegisterNamedMob(170474, {
 -- === END: 170474 ===
 
 -- === ENTRY: 164707 ===
--- generated: dd9e33aeac1d
+-- generated: fd1f8960b23a
 NS.RegisterNamedMob(164707, {
     name = "Congealed Slime",
     subtitle = "Ooze",
@@ -499,7 +489,6 @@ NS.RegisterNamedMob(164707, {
         Congealed Slimes are oozes summoned by Doctor Ickus at the Forge of Pestilence in Plaguefall on Mythic difficulty. Players of the Necrolord Covenant can use Fleshcraft on their corpses to gain:
         - Congealed Contagion: Reduces allies damage received by 10% who are within 15 yards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333737,
@@ -525,7 +514,7 @@ NS.RegisterNamedMob(164707, {
 -- === END: 164707 ===
 
 -- === ENTRY: 171474 ===
--- generated: 1c0d100163c9
+-- generated: 36be4556cca8
 NS.RegisterNamedMob(171474, {
     name = "Finger Food",
     subtitle = "Ooze",
@@ -541,7 +530,6 @@ NS.RegisterNamedMob(171474, {
     summary = [=[
         Finger Food is an ooze that spawns during the Globgrog encouner at the Bubbling Wastes in Plaguefall on Mythic difficulty. For Full Gores Meal, Globgrog has to be kited on top of this mob, causing him to eat it. This is the first of the three oozes that Globgrog has to eat for the achievement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334640,
@@ -555,7 +543,7 @@ NS.RegisterNamedMob(171474, {
 -- === END: 171474 ===
 
 -- === ENTRY: 172094 ===
--- generated: 5151b398e3a3
+-- generated: e503b1accad8
 NS.RegisterNamedMob(172094, {
     name = "Dissectible Dessert",
     subtitle = "Ooze",
@@ -571,7 +559,6 @@ NS.RegisterNamedMob(172094, {
     summary = [=[
         The Dissectible Dessert is an ooze that spawns during the Globgrog encouner at the Bubbling Wastes in Plaguefall on Mythic difficulty. For Full Gores Meal, Globgrog has to be kited on top of this mob, causing him to eat it. This is the last of the three oozes that Globgrog has to eat for the achievement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335909,
@@ -585,7 +572,7 @@ NS.RegisterNamedMob(172094, {
 -- === END: 172094 ===
 
 -- === ENTRY: 168579 ===
--- generated: 0b916be0ce6f
+-- generated: 43ad92883e36
 NS.RegisterNamedMob(168579, {
     name = "Fen Hatchling",
     subtitle = "Wasp",
@@ -599,7 +586,6 @@ NS.RegisterNamedMob(168579, {
         { "Status", "Killable" },
     },
     summary = [=[Fen Hatchlings are wasps that spawn from Hatchling Nests at the Putrefied Forest in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335882,
@@ -615,7 +601,7 @@ NS.RegisterNamedMob(168579, {
 -- === END: 168579 ===
 
 -- === ENTRY: 169696 ===
--- generated: 27a7b5b6c28d
+-- generated: baf436312300
 NS.RegisterNamedMob(169696, {
     name = "Mire Soldier",
     subtitle = "Fungret",
@@ -632,7 +618,6 @@ NS.RegisterNamedMob(169696, {
     summary = [=[
         Mire Soldiers are fungrets located in the Putrefied Forest in Plaguefall. Dead ones are found at the Bubbling Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330417,
@@ -659,7 +644,7 @@ NS.RegisterNamedMob(169696, {
 -- === END: 169696 ===
 
 -- === ENTRY: 168969 ===
--- generated: 196c6d8612fd
+-- generated: bd24a58dd0f0
 NS.RegisterNamedMob(168969, {
     name = "Gushing Slime",
     subtitle = "Ooze",
@@ -673,7 +658,6 @@ NS.RegisterNamedMob(168969, {
         { "Status", "Killable" },
     },
     summary = [=[Gushing Slimes are oozes located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328661,
@@ -697,7 +681,7 @@ NS.RegisterNamedMob(168969, {
 -- === END: 168969 ===
 
 -- === ENTRY: 168907 ===
--- generated: 0ba8da3aa462
+-- generated: 31de84be0f90
 NS.RegisterNamedMob(168907, {
     name = "Slime Tentacle",
     subtitle = "Tentacle",
@@ -712,7 +696,6 @@ NS.RegisterNamedMob(168907, {
         { "Status", "Killable" },
     },
     summary = [=[Slime Tentacles are tentacles located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328429,
@@ -733,7 +716,7 @@ NS.RegisterNamedMob(168907, {
 -- === END: 168907 ===
 
 -- === ENTRY: 163891 ===
--- generated: c02a2e1740fd
+-- generated: bb1789fdfef4
 NS.RegisterNamedMob(163891, {
     name = "Rotmarrow Slime",
     subtitle = "Ooze",
@@ -748,7 +731,6 @@ NS.RegisterNamedMob(163891, {
         { "Status", "Killable" },
     },
     summary = [=[Rotmarrow Slimes are oozes located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319070,
@@ -777,7 +759,7 @@ NS.RegisterNamedMob(163891, {
 -- === END: 163891 ===
 
 -- === ENTRY: 168580 ===
--- generated: 013aefe4facb
+-- generated: 64fbba857853
 NS.RegisterNamedMob(168580, {
     name = "Plagueborer",
     subtitle = "Bloodlouse",
@@ -791,7 +773,6 @@ NS.RegisterNamedMob(168580, {
         { "Status", "Killable" },
     },
     summary = [=[Plagueborers are bloodlice located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 344003,
@@ -805,7 +786,7 @@ NS.RegisterNamedMob(168580, {
 -- === END: 168580 ===
 
 -- === ENTRY: 168878 ===
--- generated: 6d1bfcedd196
+-- generated: 96a457a58fd7
 NS.RegisterNamedMob(168878, {
     name = "Rigged Plagueborer",
     subtitle = "Bloodlouse",
@@ -820,7 +801,6 @@ NS.RegisterNamedMob(168878, {
         { "Status", "Killable" },
     },
     summary = [=[Rigged Plagueborers are bloodlice located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328501,
@@ -841,7 +821,7 @@ NS.RegisterNamedMob(168878, {
 -- === END: 168878 ===
 
 -- === ENTRY: 168310 ===
--- generated: b5d30af16d08
+-- generated: a711ea23e514
 NS.RegisterNamedMob(168310, {
     name = "Plagueroc (Plaguefall)",
     subtitle = "Deathroc",
@@ -856,7 +836,6 @@ NS.RegisterNamedMob(168310, {
         { "Status", "Killable" },
     },
     summary = [=[Plaguerocs are deathrocs located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 327882,
@@ -913,7 +892,7 @@ NS.RegisterNamedMob(164967, {
 -- === END: 164967 ===
 
 -- === ENTRY: 164705 ===
--- generated: 5a28a5c3b56c
+-- generated: ddfb3018c7b7
 NS.RegisterNamedMob(164705, {
     name = "Pestilence Slime",
     subtitle = "Ooze",
@@ -928,7 +907,6 @@ NS.RegisterNamedMob(164705, {
         { "Status", "Killable" },
     },
     summary = [=[Pestilence Slimes are oozes located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340356,
@@ -959,7 +937,7 @@ NS.RegisterNamedMob(164705, {
 -- === END: 164705 ===
 
 -- === ENTRY: 168627 ===
--- generated: e141858c4d46
+-- generated: d797501c63c3
 NS.RegisterNamedMob(168627, {
     name = "Plaguebinder",
     subtitle = "Undead",
@@ -973,7 +951,6 @@ NS.RegisterNamedMob(168627, {
         { "Status", "Killable" },
     },
     summary = [=[Plaguebinders are undead located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328180,
@@ -1003,7 +980,7 @@ NS.RegisterNamedMob(168627, {
 -- === END: 168627 ===
 
 -- === ENTRY: plaguebelcher ===
--- generated: 8f52c1cadad5
+-- generated: f6f052c8ef82
 NS.RegisterNamedMob("plaguebelcher", {
     name = "Plaguebelcher",
     subtitle = "slime giant",
@@ -1017,7 +994,6 @@ NS.RegisterNamedMob("plaguebelcher", {
         { "Status", "Killable" },
     },
     summary = [=[Plaguebelchers are slime giants located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 327584,
@@ -1050,7 +1026,7 @@ NS.RegisterNamedMob("plaguebelcher", {
 -- === END: plaguebelcher ===
 
 -- === ENTRY: 168574 ===
--- generated: 21cdcde04aa2
+-- generated: c7d2d8523bb3
 NS.RegisterNamedMob(168574, {
     name = "Pestilent Harvester",
     subtitle = "Fungret",
@@ -1067,7 +1043,6 @@ NS.RegisterNamedMob(168574, {
     summary = [=[
         Pestilent Harvesters are fungrets located in the Putrefied Forest in Plaguefall. Dead ones are found in the Bubbling Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 327995,
@@ -1097,7 +1072,7 @@ NS.RegisterNamedMob(168574, {
 -- === END: 168574 ===
 
 -- === ENTRY: 168968 ===
--- generated: f904859846b1
+-- generated: 9f5a32f6855c
 NS.RegisterNamedMob(168968, {
     name = "Plaguebound Fallen",
     subtitle = "Maldraxxi skeleton",
@@ -1112,7 +1087,6 @@ NS.RegisterNamedMob(168968, {
         { "Status", "Killable" },
     },
     summary = [=[Plaguebound Fallen are Maldraxxi skeletons located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331871,
@@ -1126,7 +1100,7 @@ NS.RegisterNamedMob(168968, {
 -- === END: 168968 ===
 
 -- === ENTRY: 163892 ===
--- generated: 2828fd802a4f
+-- generated: 11cc83cedd6c
 NS.RegisterNamedMob(163892, {
     name = "Rotting Slimeclaw",
     subtitle = "Abomination leftover",
@@ -1140,7 +1114,6 @@ NS.RegisterNamedMob(163892, {
         { "Status", "Killable" },
     },
     summary = [=[Rotting Slimeclaws are abomination leftovers located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320512,
@@ -1158,7 +1131,7 @@ NS.RegisterNamedMob(163892, {
 -- === END: 163892 ===
 
 -- === ENTRY: 163857 ===
--- generated: 6cebbd6ef62a
+-- generated: 142d09f086c4
 NS.RegisterNamedMob(163857, {
     name = "Plaguebound Devoted",
     subtitle = "Named Creature",
@@ -1173,7 +1146,6 @@ NS.RegisterNamedMob(163857, {
     summary = [=[
         Plaguebound Devoted are slime giants and Maldraxxi skeletons located in the Festering Sanctum in Plaguefall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340702,
@@ -1189,7 +1161,7 @@ NS.RegisterNamedMob(163857, {
 -- === END: 163857 ===
 
 -- === ENTRY: 165430 ===
--- generated: c5ce50b6a349
+-- generated: 400022c35c20
 NS.RegisterNamedMob(165430, {
     name = "Malignant Spawn",
     subtitle = "Slime giant",
@@ -1203,7 +1175,6 @@ NS.RegisterNamedMob(165430, {
         { "Status", "Killable" },
     },
     summary = [=[Malignant Spawn are slime giants summoned by Margrave Stradama in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322236,
@@ -1219,7 +1190,7 @@ NS.RegisterNamedMob(165430, {
 -- === END: 165430 ===
 
 -- === ENTRY: 172093 ===
--- generated: 3156e243f597
+-- generated: a2ee9cf23992
 NS.RegisterNamedMob(172093, {
     name = "Hearty Haunch",
     subtitle = "Ooze",
@@ -1235,7 +1206,6 @@ NS.RegisterNamedMob(172093, {
     summary = [=[
         Hearty Haunch is an ooze that spawns during the Globgrog encouner at the Bubbling Wastes in Plaguefall on Mythic difficulty. For Full Gores Meal, Globgrog has to be kited on top of this mob, causing him to eat it. This is the second of the three oozes that Globgrog has to eat for the achievement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335908,
@@ -1291,7 +1261,7 @@ NS.RegisterNamedMob("slimy_morsel", {
 -- === END: slimy_morsel ===
 
 -- === ENTRY: 169498 ===
--- generated: 4afd05bf5775
+-- generated: 3e093cde7899
 NS.RegisterNamedMob(169498, {
     name = "Plague Bomb",
     subtitle = "Ooze",
@@ -1307,7 +1277,6 @@ NS.RegisterNamedMob(169498, {
     summary = [=[
         Plague Bombs are oozes summoned by Doctor Ickus at the Forge of Pestilence in Plaguefall. After 30 seconds, they will explode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321406,
@@ -1411,7 +1380,7 @@ NS.RegisterNamedMob(164267, {
 -- === END: 164267 ===
 
 -- === ENTRY: 168837 ===
--- generated: e90cdf370a31
+-- generated: ce2784073c77
 NS.RegisterNamedMob(168837, {
     name = "Stealthling",
     subtitle = "Spider",
@@ -1425,7 +1394,6 @@ NS.RegisterNamedMob(168837, {
         { "Status", "Killable" },
     },
     summary = [=[Stealthlings are spiders summoned by Brood Ambushers in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338081,
@@ -1466,7 +1434,7 @@ NS.RegisterNamedMob(168747, {
 -- === END: 168747 ===
 
 -- === ENTRY: 171656 ===
--- generated: 12467dbf001e
+-- generated: 2d2c830de46e
 NS.RegisterNamedMob(171656, {
     name = "Venomous Sniper Captain",
     subtitle = "Maldraxxi skeleton",
@@ -1480,7 +1448,6 @@ NS.RegisterNamedMob(171656, {
         { "Status", "Killable" },
     },
     summary = [=[Venomous Sniper Captains are Maldraxxi skeletons located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328338,
@@ -1507,7 +1474,7 @@ NS.RegisterNamedMob(171656, {
 -- === END: 171656 ===
 
 -- === ENTRY: 167493 ===
--- generated: 9b0f439cc88f
+-- generated: 7c020f4b7991
 NS.RegisterNamedMob(167493, {
     name = "Venomous Sniper",
     subtitle = "Maldraxxi skeleton",
@@ -1522,7 +1489,6 @@ NS.RegisterNamedMob(167493, {
         { "Status", "Killable" },
     },
     summary = [=[Venomous Snipers are Maldraxxi skeletons located in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328338,
@@ -1584,7 +1550,7 @@ NS.RegisterNamedMob(171887, {
 -- === END: 171887 ===
 
 -- === ENTRY: 170851 ===
--- generated: fac63777a78f
+-- generated: c73cfcda8bdb
 NS.RegisterNamedMob(170851, {
     name = "Volatile Plague Bomb",
     subtitle = "Ooze",
@@ -1602,7 +1568,6 @@ NS.RegisterNamedMob(170851, {
 
         In order to cause Doctor Ickus to summon these, Volatile Substances have to be picked up prior to the fight and thrown into each of the green alchemical pools in the area, causing the pools to become purple. The first Volatile Substance can be picked up from the table near the first pool on the right from the entrance to the area. Each subsequent one will spawn next to a pool that has become purple. Once all of them are purple, the boss fight can be started and Doctor Ickus will spawn these oozes instead of the regular Plague Bombs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333225,
@@ -1616,7 +1581,7 @@ NS.RegisterNamedMob(170851, {
 -- === END: 170851 ===
 
 -- === ENTRY: 164550 ===
--- generated: d3305c917923
+-- generated: f901b88a6d87
 NS.RegisterNamedMob(164550, {
     name = "Slithering Ooze",
     subtitle = "Ooze",
@@ -1632,7 +1597,6 @@ NS.RegisterNamedMob(164550, {
     summary = [=[
         Slithering Oozes are oozes that spawn when Blighted Spinebreakers die at the Virulent Mire in Plaguefall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320103,
@@ -1646,7 +1610,7 @@ NS.RegisterNamedMob(164550, {
 -- === END: 164550 ===
 
 -- === ENTRY: 169159 ===
--- generated: e4068b82de52
+-- generated: 1550b68cee76
 NS.RegisterNamedMob(169159, {
     name = "Unstable Canister",
     subtitle = "Barrel",
@@ -1660,7 +1624,6 @@ NS.RegisterNamedMob(169159, {
         { "Status", "Destroyable" },
     },
     summary = [=[Unstable Canisters are plague barrels found at the Virulent Mire in Plaguefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328986,

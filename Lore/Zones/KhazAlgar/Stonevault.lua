@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 210108 ===
--- generated: dc2983fedf94
+-- generated: 24c3410bf9b7
 NS.RegisterNamedMob(210108, {
     name = "E.D.N.A.",
     subtitle = "Golem",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(210108, {
         { "Status", "Killable" },
     },
     summary = [=[E.D.N.A. is a boss in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424903,
@@ -110,7 +109,7 @@ NS.RegisterNamedMob(210108, {
 -- === END: 210108 ===
 
 -- === ENTRY: 210156 ===
--- generated: 73d76944fc89
+-- generated: c4767fd58ac8
 NS.RegisterNamedMob(210156, {
     name = "Skarmorak",
     subtitle = "Golem",
@@ -124,7 +123,6 @@ NS.RegisterNamedMob(210156, {
         { "Status", "Killable" },
     },
     summary = [=[Skarmorak is a boss in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423200,
@@ -224,7 +222,7 @@ NS.RegisterNamedMob(210156, {
 -- === END: 210156 ===
 
 -- === ENTRY: 213119 ===
--- generated: e411ab2564b2
+-- generated: eb124817cf25
 NS.RegisterNamedMob(213119, {
     name = "Void Speaker Eirich",
     subtitle = "Skardyn",
@@ -238,7 +236,6 @@ NS.RegisterNamedMob(213119, {
         { "Status", "Killable" },
     },
     summary = [=[Void Speaker Eirich is a boss in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427315,
@@ -343,7 +340,7 @@ NS.RegisterNamedMob(213119, {
 -- === END: 213119 ===
 
 -- === ENTRY: 213216 ===
--- generated: 17eca94323ef
+-- generated: 5b2d6c0cecfe
 NS.RegisterNamedMob(213216, {
     name = "Master Machinists",
     subtitle = "Earthen",
@@ -359,7 +356,6 @@ NS.RegisterNamedMob(213216, {
     summary = [=[
         Master Machinists is a boss encounter consisting of Speaker Dorlita and Speaker Brokk in the Stonevault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439577,
@@ -529,7 +525,7 @@ NS.RegisterNamedMob(213217, {
 -- === END: 213217 ===
 
 -- === ENTRY: 213954 ===
--- generated: 0260466c6d40
+-- generated: 7f84ee910734
 NS.RegisterNamedMob(213954, {
     name = "Rock Smasher",
     subtitle = "Cave giant",
@@ -543,7 +539,6 @@ NS.RegisterNamedMob(213954, {
         { "Status", "Killable" },
     },
     summary = [=[Rock Smashers are cave giants located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428887,
@@ -559,7 +554,7 @@ NS.RegisterNamedMob(213954, {
 -- === END: 213954 ===
 
 -- === ENTRY: 212389 ===
--- generated: 0b649b9fc007
+-- generated: a292d392fd35
 NS.RegisterNamedMob(212389, {
     name = "Cursedheart Invader",
     subtitle = "Skardyn",
@@ -574,7 +569,6 @@ NS.RegisterNamedMob(212389, {
         { "Status", "Killable" },
     },
     summary = [=[Cursedheart Invaders are skardyn located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426283,
@@ -597,7 +591,7 @@ NS.RegisterNamedMob(212389, {
 -- === END: 212389 ===
 
 -- === ENTRY: 210109 ===
--- generated: efe16f74acf3
+-- generated: 87f990eac4d0
 NS.RegisterNamedMob(210109, {
     name = "Earth Infused Golem",
     subtitle = "Stone golem",
@@ -612,7 +606,6 @@ NS.RegisterNamedMob(210109, {
         { "Status", "Killable" },
     },
     summary = [=[Earth Infused Golems are stone golems located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425974,
@@ -628,7 +621,7 @@ NS.RegisterNamedMob(210109, {
 -- === END: 210109 ===
 
 -- === ENTRY: 212453 ===
--- generated: 14cd092ceed6
+-- generated: cf85a06a5e9c
 NS.RegisterNamedMob(212453, {
     name = "Ghastly Voidsoul",
     subtitle = "Skardyn",
@@ -642,7 +635,6 @@ NS.RegisterNamedMob(212453, {
         { "Status", "Killable" },
     },
     summary = [=[Ghastly Voidsouls are skardyn located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449455,
@@ -658,7 +650,7 @@ NS.RegisterNamedMob(212453, {
 -- === END: 212453 ===
 
 -- === ENTRY: 222923 ===
--- generated: 4d082dfc8be4
+-- generated: c9a0a3f28fcf
 NS.RegisterNamedMob(222923, {
     name = "Repurposed Loaderbot",
     subtitle = "Haulbot",
@@ -672,7 +664,6 @@ NS.RegisterNamedMob(222923, {
         { "Status", "Killable" },
     },
     summary = [=[Repurposed Loaderbots are haulbots located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 447141,
@@ -711,7 +702,7 @@ NS.RegisterNamedMob(224516, {
 -- === END: 224516 ===
 
 -- === ENTRY: 212764 ===
--- generated: 4e9d76d0c46a
+-- generated: 7a571cb96be8
 NS.RegisterNamedMob(212764, {
     name = "Engine Speaker",
     subtitle = "Earthen",
@@ -725,7 +716,6 @@ NS.RegisterNamedMob(212764, {
         { "Status", "Killable" },
     },
     summary = [=[Engine Speakers are earthen located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464876,
@@ -741,7 +731,7 @@ NS.RegisterNamedMob(212764, {
 -- === END: 212764 ===
 
 -- === ENTRY: 213338 ===
--- generated: 66d19aa560cf
+-- generated: bf087fe8251c
 NS.RegisterNamedMob(213338, {
     name = "Forgebound Mender",
     subtitle = "Earthen · Oathsworn",
@@ -756,7 +746,6 @@ NS.RegisterNamedMob(213338, {
         { "Status", "Killable" },
     },
     summary = [=[Forgebound Menders are earthen located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 429110,
@@ -775,7 +764,7 @@ NS.RegisterNamedMob(213338, {
 -- === END: 213338 ===
 
 -- === ENTRY: 213343 ===
--- generated: 09d72483706e
+-- generated: 9dfc90678c63
 NS.RegisterNamedMob(213343, {
     name = "Forge Loader",
     subtitle = "Ironstrider",
@@ -789,7 +778,6 @@ NS.RegisterNamedMob(213343, {
         { "Status", "Killable" },
     },
     summary = [=[Forge Loaders are ironstriders located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449130,
@@ -812,7 +800,7 @@ NS.RegisterNamedMob(213343, {
 -- === END: 213343 ===
 
 -- === ENTRY: 212405 ===
--- generated: 0082a370e854
+-- generated: 42cbb864dbab
 NS.RegisterNamedMob(212405, {
     name = "Aspiring Forgehand",
     subtitle = "Earthen",
@@ -826,7 +814,6 @@ NS.RegisterNamedMob(212405, {
         { "Status", "Killable" },
     },
     summary = [=[Aspiring Forgehands are earthen located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423766,
@@ -842,7 +829,7 @@ NS.RegisterNamedMob(212405, {
 -- === END: 212405 ===
 
 -- === ENTRY: 214264 ===
--- generated: 81a60d2f5bc5
+-- generated: 7b0eb3380b35
 NS.RegisterNamedMob(214264, {
     name = "Cursedforge Honor Guard",
     subtitle = "Skardyn",
@@ -856,7 +843,6 @@ NS.RegisterNamedMob(214264, {
         { "Status", "Killable" },
     },
     summary = [=[Cursedforge Honor Guards are skardyn located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448640,
@@ -875,7 +861,7 @@ NS.RegisterNamedMob(214264, {
 -- === END: 214264 ===
 
 -- === ENTRY: 224962 ===
--- generated: 6eddf4d8890e
+-- generated: a12ceec3d86a
 NS.RegisterNamedMob(224962, {
     name = "Cursedforge Mender",
     subtitle = "Skardyn",
@@ -889,7 +875,6 @@ NS.RegisterNamedMob(224962, {
         { "Status", "Killable" },
     },
     summary = [=[Cursedforge Menders are skardyn located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 429110,
@@ -908,7 +893,7 @@ NS.RegisterNamedMob(224962, {
 -- === END: 224962 ===
 
 -- === ENTRY: 214066 ===
--- generated: 617d9cc5ab18
+-- generated: 137e4c9d129e
 NS.RegisterNamedMob(214066, {
     name = "Cursedforge Stoneshaper",
     subtitle = "Skardyn",
@@ -922,7 +907,6 @@ NS.RegisterNamedMob(214066, {
         { "Status", "Killable" },
     },
     summary = [=[Cursedforge Stoneshapers are skardyn located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 429427,
@@ -941,7 +925,7 @@ NS.RegisterNamedMob(214066, {
 -- === END: 214066 ===
 
 -- === ENTRY: 212765 ===
--- generated: 77050c1733db
+-- generated: 7fa9b17e6e8e
 NS.RegisterNamedMob(212765, {
     name = "Void-Bound Despoiler",
     subtitle = "Skardyn",
@@ -955,7 +939,6 @@ NS.RegisterNamedMob(212765, {
         { "Status", "Killable" },
     },
     summary = [=[Void-Bound Despoilers are skardyn located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 459210,
@@ -976,7 +959,7 @@ NS.RegisterNamedMob(212765, {
 -- === END: 212765 ===
 
 -- === ENTRY: 221979 ===
--- generated: 10d5fddc3620
+-- generated: d403f47cad9a
 NS.RegisterNamedMob(221979, {
     name = "Void Bound Howler",
     subtitle = "Skardyn",
@@ -990,7 +973,6 @@ NS.RegisterNamedMob(221979, {
         { "Status", "Killable" },
     },
     summary = [=[Void Bound Howlers are skardyn located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445207,
@@ -1006,7 +988,7 @@ NS.RegisterNamedMob(221979, {
 -- === END: 221979 ===
 
 -- === ENTRY: 214350 ===
--- generated: a8012e68b95c
+-- generated: 46aa3c594ba6
 NS.RegisterNamedMob(214350, {
     name = "Turned Speaker",
     subtitle = "Skardyn",
@@ -1020,7 +1002,6 @@ NS.RegisterNamedMob(214350, {
         { "Status", "Killable" },
     },
     summary = [=[Turned Speakers are skardyn located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 429545,
@@ -1036,7 +1017,7 @@ NS.RegisterNamedMob(214350, {
 -- === END: 214350 ===
 
 -- === ENTRY: 212400 ===
--- generated: 48c75e5bb3fb
+-- generated: 969184cf49ea
 NS.RegisterNamedMob(212400, {
     name = "Void-Touched Elemental",
     subtitle = "Earth elemental",
@@ -1050,7 +1031,6 @@ NS.RegisterNamedMob(212400, {
         { "Status", "Killable" },
     },
     summary = [=[Void-Touched Elementals are earth elementals located in the Stonevault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426345,

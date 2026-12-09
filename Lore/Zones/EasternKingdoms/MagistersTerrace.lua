@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 231861 ===
--- generated: 9ed260c6fbf6
+-- generated: 1fcc18638914
 NS.RegisterNamedMob(231861, {
     name = "Arcanotron Custos",
     subtitle = "Construct",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(231861, {
         { "Status", "Killable" },
     },
     summary = [=[Arcanotron Custos is a boss in the Magisters' Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 474345,
@@ -139,7 +138,7 @@ NS.RegisterNamedMob(231861, {
 -- === END: 231861 ===
 
 -- === ENTRY: 231863 ===
--- generated: 04912088763a
+-- generated: f7e0c74b0a22
 NS.RegisterNamedMob(231863, {
     name = "Seranel Sunlash",
     subtitle = "Blood elf · Spellbreakers, Magisters",
@@ -159,7 +158,6 @@ NS.RegisterNamedMob(231863, {
 
         After the debacle, he remained stationed at the terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1224903,
@@ -281,7 +279,7 @@ NS.RegisterNamedMob(231863, {
 -- === END: 231863 ===
 
 -- === ENTRY: 231865 ===
--- generated: 6befb1b696ba
+-- generated: b919942d7637
 NS.RegisterNamedMob(231865, {
     name = "Degentrius",
     subtitle = "Domanaar",
@@ -295,7 +293,6 @@ NS.RegisterNamedMob(231865, {
         { "Status", "Killable" },
     },
     summary = [=[Degentrius is a boss in the Magisters' Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1214714,
@@ -435,7 +432,7 @@ NS.RegisterNamedMob(231865, {
 -- === END: 231865 ===
 
 -- === ENTRY: 231864 ===
--- generated: 950b4b62ff75
+-- generated: 06c6dd288025
 NS.RegisterNamedMob(231864, {
     name = "Gemellus",
     subtitle = "Siphoid",
@@ -450,7 +447,6 @@ NS.RegisterNamedMob(231864, {
         { "Status", "Killable" },
     },
     summary = [=[Gemellus is a boss in the Magisters' Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1223847,
@@ -544,7 +540,7 @@ NS.RegisterNamedMob(231864, {
 -- === END: 231864 ===
 
 -- === ENTRY: 232369 ===
--- generated: ad4ddf2cf087
+-- generated: 0c192b39af5b
 NS.RegisterNamedMob(232369, {
     name = "Arcane Magister",
     subtitle = "Blood elf · Magisters",
@@ -560,7 +556,6 @@ NS.RegisterNamedMob(232369, {
         { "Status", "Defeatable" },
     },
     summary = [=[Arcane Magisters are blood elves located in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468962,
@@ -581,7 +576,7 @@ NS.RegisterNamedMob(232369, {
 -- === END: 232369 ===
 
 -- === ENTRY: 257476 ===
--- generated: f675f1a9d830
+-- generated: ecb3e0996399
 NS.RegisterNamedMob(257476, {
     name = "Arcane Sentry (Magisters' Terrace)",
     subtitle = "Arcane golem",
@@ -596,7 +591,6 @@ NS.RegisterNamedMob(257476, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Sentries are arcane golems located in Arcane Atheneum in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1282050,
@@ -629,7 +623,7 @@ NS.RegisterNamedMob(257476, {
 -- === END: 257476 ===
 
 -- === ENTRY: 234486 ===
--- generated: e1ac8b9e1690
+-- generated: d8ce573a43c2
 NS.RegisterNamedMob(234486, {
     name = "Lightward Healer",
     subtitle = "Blood elf",
@@ -644,7 +638,6 @@ NS.RegisterNamedMob(234486, {
         { "Status", "Defeatable" },
     },
     summary = [=[Lightward Healers are blood elves located in Arcane Atheneum in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1255187,
@@ -665,7 +658,7 @@ NS.RegisterNamedMob(234486, {
 -- === END: 234486 ===
 
 -- === ENTRY: 251917 ===
--- generated: 7bb8824ab64f
+-- generated: 2d05adc2ecc7
 NS.RegisterNamedMob(251917, {
     name = "Animated Codex",
     subtitle = "Flying tome",
@@ -680,7 +673,6 @@ NS.RegisterNamedMob(251917, {
         { "Status", "Defeatable" },
     },
     summary = [=[Animated Codexes are flying tomes located in Arcane Atheneum in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1244985,
@@ -694,7 +686,7 @@ NS.RegisterNamedMob(251917, {
 -- === END: 251917 ===
 
 -- === ENTRY: 259387 ===
--- generated: 91ceffeca13d
+-- generated: 268ab1c31127
 NS.RegisterNamedMob(259387, {
     name = "Spellwoven Familiar",
     subtitle = "Arcane elemental",
@@ -710,7 +702,6 @@ NS.RegisterNamedMob(259387, {
     summary = [=[
         Spellwoven Familiars are arcane elementals located in Grand Magister's Asylum in Magister's Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1279994,
@@ -726,7 +717,7 @@ NS.RegisterNamedMob(259387, {
 -- === END: 259387 ===
 
 -- === ENTRY: 241325 ===
--- generated: 93806576b936
+-- generated: dcf2235fc588
 NS.RegisterNamedMob(241325, {
     name = "Sunblade Enforcer",
     subtitle = "Blood elf · Sunblade",
@@ -744,7 +735,6 @@ NS.RegisterNamedMob(241325, {
     summary = [=[
         Sunblade Enforcers are blood elves located in Arcane Atheneum and Tower of Theory in Magister's Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252910,
@@ -765,7 +755,7 @@ NS.RegisterNamedMob(241325, {
 -- === END: 241325 ===
 
 -- === ENTRY: 257161 ===
--- generated: c21b7306135a
+-- generated: fc54f6fc038f
 NS.RegisterNamedMob(257161, {
     name = "Blazing Pyromancer",
     subtitle = "Blood elf",
@@ -780,7 +770,6 @@ NS.RegisterNamedMob(257161, {
         { "Status", "Defeatable" },
     },
     summary = [=[Blazing Pyromancer are blood elves located in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1254301,
@@ -812,7 +801,7 @@ NS.RegisterNamedMob(257161, {
 -- === END: 257161 ===
 
 -- === ENTRY: 241444 ===
--- generated: f8acdbc6c4dc
+-- generated: 514086ade09b
 NS.RegisterNamedMob(241444, {
     name = "Runed Spellbreaker",
     subtitle = "Blood elf · Spellbreakers, Quel'Thalas",
@@ -828,7 +817,6 @@ NS.RegisterNamedMob(241444, {
         { "Status", "Defeatable" },
     },
     summary = [=[Runed Spellbreakers are blood elves located in Grand Magister's Asylum in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1244907,
@@ -851,7 +839,7 @@ NS.RegisterNamedMob(241444, {
 -- === END: 241444 ===
 
 -- === ENTRY: 234065 ===
--- generated: be5da6de8dee
+-- generated: 812e0edfe7d8
 NS.RegisterNamedMob(234065, {
     name = "Hollowsoul Shredder",
     subtitle = "Voidwraith",
@@ -866,7 +854,6 @@ NS.RegisterNamedMob(234065, {
         { "Status", "Killable" },
     },
     summary = [=[Hollowsoul Shredders are voidwraiths located in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227020,
@@ -880,7 +867,7 @@ NS.RegisterNamedMob(234065, {
 -- === END: 234065 ===
 
 -- === ENTRY: 234064 ===
--- generated: ce8624511940
+-- generated: c9f1d00f7d72
 NS.RegisterNamedMob(234064, {
     name = "Dreadful Voidwalker",
     subtitle = "Voidwalker",
@@ -894,7 +881,6 @@ NS.RegisterNamedMob(234064, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadful Voidwalker are voidwalkers located in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1248327,
@@ -908,7 +894,7 @@ NS.RegisterNamedMob(234064, {
 -- === END: 234064 ===
 
 -- === ENTRY: 249086 ===
--- generated: 93b3401f130b
+-- generated: eb056ee6739a
 NS.RegisterNamedMob(249086, {
     name = "Void Terror (Magisters' Terrace)",
     subtitle = "Void revenant",
@@ -922,7 +908,6 @@ NS.RegisterNamedMob(249086, {
         { "Status", "Defeatable" },
     },
     summary = [=[Void Terrors are Void revenants located in the Tower of Theory in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1245068,
@@ -945,7 +930,7 @@ NS.RegisterNamedMob(249086, {
 -- === END: 249086 ===
 
 -- === ENTRY: 234068 ===
--- generated: e8d438d71e10
+-- generated: 2deb0ffc2198
 NS.RegisterNamedMob(234068, {
     name = "Shadowrift Voidcaller",
     subtitle = "Voidcaller",
@@ -959,7 +944,6 @@ NS.RegisterNamedMob(234068, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowrift Voidcallers are voidcallers located in Upper Tower in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1255462,
@@ -982,7 +966,7 @@ NS.RegisterNamedMob(234068, {
 -- === END: 234068 ===
 
 -- === ENTRY: 234066 ===
--- generated: b28dbb92b099
+-- generated: 40edf2df11ae
 NS.RegisterNamedMob(234066, {
     name = "Devouring Tyrant",
     subtitle = "Voidwalker",
@@ -996,7 +980,6 @@ NS.RegisterNamedMob(234066, {
         { "Status", "Killable" },
     },
     summary = [=[Devouring Tyrants are voidwalkers located in the Upper Tower in Magister's Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1264687,

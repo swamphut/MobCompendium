@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 110323 ===
--- generated: 3905f1967da4
+-- generated: 0e21b3ea4fe4
 NS.RegisterNamedMob(110323, {
     name = "Armond Thaco",
     subtitle = "Skeletal mage",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(110323, {
 
         He is a former member of the Kirin Tor, killed by escaping demons and impersonated by one of them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215999,
@@ -52,7 +51,7 @@ NS.RegisterNamedMob(110323, {
 -- === END: 110323 ===
 
 -- === ENTRY: 47552 ===
--- generated: 4caaaebdeecb
+-- generated: 3b2dc534a4f4
 NS.RegisterNamedMob(47552, {
     name = "Exiled Mage",
     subtitle = "Human",
@@ -66,7 +65,6 @@ NS.RegisterNamedMob(47552, {
         { "Status", "Killable" },
     },
     summary = [=[Exiled Mages are humans located in the Hole in Tol Barad.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22938,
@@ -124,7 +122,7 @@ NS.RegisterNamedMob(47593, {
 -- === END: 47593 ===
 
 -- === ENTRY: 47531 ===
--- generated: a665b05218c0
+-- generated: f4b7ae296777
 NS.RegisterNamedMob(47531, {
     name = "Captive Spirit",
     subtitle = "Wraith",
@@ -138,7 +136,6 @@ NS.RegisterNamedMob(47531, {
         { "Status", "Killable" },
     },
     summary = [=[Captive Spirits are wraiths located in Tol Barad.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81193,
@@ -156,7 +153,7 @@ NS.RegisterNamedMob(47531, {
 -- === END: 47531 ===
 
 -- === ENTRY: 47537 ===
--- generated: c816a8244402
+-- generated: 1668615b50d6
 NS.RegisterNamedMob(47537, {
     name = "Archmage Galus",
     subtitle = "Skeletal mage",
@@ -169,7 +166,6 @@ NS.RegisterNamedMob(47537, {
         { "Location", "Cursed Depths, Tol Barad" },
     },
     summary = [=[Archmage Galus is a skeletal mage found at Cursed Depths in Tol Barad.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79860,
@@ -244,7 +240,7 @@ NS.RegisterNamedMob(47544, {
 -- === END: 47544 ===
 
 -- === ENTRY: 47591 ===
--- generated: 08079e3f556e
+-- generated: 3c48266d136a
 NS.RegisterNamedMob(47591, {
     name = "Baradin Crocolisk",
     subtitle = "Crocolisk",
@@ -261,7 +257,6 @@ NS.RegisterNamedMob(47591, {
     summary = [=[
         Baradin Crocolisks are crocolisks found in the swamp west of Baradin Hold in Tol Barad. These crocs will vanish fifteen minutes before each battle and appear a few minutes after the completion of one.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -298,7 +293,7 @@ NS.RegisterNamedMob(47591, {
 -- === END: 47591 ===
 
 -- === ENTRY: 48036 ===
--- generated: 490ecdd84ba0
+-- generated: 47e12846a755
 NS.RegisterNamedMob(48036, {
     name = "Warden Silva",
     subtitle = "Human",
@@ -316,7 +311,6 @@ NS.RegisterNamedMob(48036, {
 
         He and his former guards are now in cahoots with rogue mages, lording over a group of imprisoned workers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -353,7 +347,7 @@ NS.RegisterNamedMob(48036, {
 -- === END: 48036 ===
 
 -- === ENTRY: 109955 ===
--- generated: 4db4946f0599
+-- generated: cb483bd0df5b
 NS.RegisterNamedMob(109955, {
     name = "Nagaz",
     subtitle = "Orc · Shadow Council, Argus Wake, Syndicate",
@@ -369,7 +363,6 @@ NS.RegisterNamedMob(109955, {
         { "Status", "Deceased (lore), Killable" },
     },
     summary = [=[Nagaz is an orc warrior.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221290,
@@ -408,7 +401,7 @@ NS.RegisterNamedMob(109955, {
 -- === END: 109955 ===
 
 -- === ENTRY: 47542 ===
--- generated: f53a4e282cba
+-- generated: a01359525f55
 NS.RegisterNamedMob(47542, {
     name = "Cell Watcher",
     subtitle = "Observer",
@@ -427,7 +420,6 @@ NS.RegisterNamedMob(47542, {
 
         They were also present during the third invasion of the Burning Legion and encountered by the Black Harvest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36414,
@@ -471,7 +463,7 @@ NS.RegisterNamedMob(48630, {
 -- === END: 48630 ===
 
 -- === ENTRY: 47540 ===
--- generated: 044352456854
+-- generated: 316285896756
 NS.RegisterNamedMob(47540, {
     name = "Shivarra Destroyer (Tol Barad)",
     subtitle = "Shivarra · Burning Legion",
@@ -487,7 +479,6 @@ NS.RegisterNamedMob(47540, {
         { "Status", "Killable" },
     },
     summary = [=[Shivarra Destroyers are shivarra found in Tol Barad.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36040,
@@ -519,7 +510,7 @@ NS.RegisterNamedMob(47540, {
 -- === END: 47540 ===
 
 -- === ENTRY: 47550 ===
--- generated: 552a3287830c
+-- generated: cbc9746df54d
 NS.RegisterNamedMob(47550, {
     name = "Imprisoned Worker",
     subtitle = "Named Creature",
@@ -531,7 +522,6 @@ NS.RegisterNamedMob(47550, {
         { "Status", "Killable" },
     },
     summary = [=[Imprisoned Workers are dwarves and humans found in the Hole in Tol Barad.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -577,7 +567,7 @@ NS.RegisterNamedMob(48537, {
 -- === END: 48537 ===
 
 -- === ENTRY: 47534 ===
--- generated: 138bcb1b7d93
+-- generated: 6f7011169168
 NS.RegisterNamedMob(47534, {
     name = "Cellblock Ooze",
     subtitle = "Ooze",
@@ -591,7 +581,6 @@ NS.RegisterNamedMob(47534, {
         { "Status", "Killable" },
     },
     summary = [=[Cellblock Oozes are oozes that can be found in the Cursed Depths at Tol Barad.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9459,
@@ -609,7 +598,7 @@ NS.RegisterNamedMob(47534, {
 -- === END: 47534 ===
 
 -- === ENTRY: 47590 ===
--- generated: 9b9c2b729c88
+-- generated: 733961d219cf
 NS.RegisterNamedMob(47590, {
     name = "Ghastly Convict",
     subtitle = "Human",
@@ -623,7 +612,6 @@ NS.RegisterNamedMob(47590, {
         { "Status", "Killable" },
     },
     summary = [=[Ghastly Convicts are human ghosts found in the Cursed Depths at Tol Barad.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -646,7 +634,7 @@ NS.RegisterNamedMob(47590, {
 -- === END: 47590 ===
 
 -- === ENTRY: 47549 ===
--- generated: 21908c4a8a41
+-- generated: 2961a5dd93ae
 NS.RegisterNamedMob(47549, {
     name = "Imprisoned Imp (Tol Barad)",
     subtitle = "Fel imp",
@@ -663,7 +651,6 @@ NS.RegisterNamedMob(47549, {
     summary = [=[
         Imprisoned Imps are fel imps that can be found inside D-Block at Tol Barad. A slightly different version is encountered during An Eye for a Scepter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36227,
@@ -710,7 +697,7 @@ NS.RegisterNamedMob(47548, {
 -- === END: 47548 ===
 
 -- === ENTRY: 47561 ===
--- generated: 01eb6ece0d4d
+-- generated: b015a7928633
 NS.RegisterNamedMob(47561, {
     name = "Warden Guard",
     subtitle = "Human",
@@ -724,7 +711,6 @@ NS.RegisterNamedMob(47561, {
         { "Status", "Killable" },
     },
     summary = [=[Warden Guards are humans who can be found guarding Warden Silva inside the Hole at Tol Barad.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85240,

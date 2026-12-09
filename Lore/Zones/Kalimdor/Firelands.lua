@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 53130 ===
--- generated: cf3a96bb2504
+-- generated: ef7b93ff7782
 NS.RegisterNamedMob(53130, {
     name = "Ancient Lava Dweller",
     subtitle = "Lava worm",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(53130, {
     summary = [=[
         Ancient Lava Dweller is a lava worm found in Firelands. It can be found at the north end of the river of lava that runs through the Firelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97549,
@@ -61,7 +60,7 @@ NS.RegisterNamedMob(53791, {
 -- === END: 53791 ===
 
 -- === ENTRY: 107096 ===
--- generated: 12991a5e10c9
+-- generated: b47777ebd5bc
 NS.RegisterNamedMob(107096, {
     name = "Chargore",
     subtitle = "Magma giant · Pyroth",
@@ -77,7 +76,6 @@ NS.RegisterNamedMob(107096, {
         { "Status", "Killable" },
     },
     summary = [=[Chargore is a magma giant located at the Molten Fields in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213772,
@@ -105,7 +103,7 @@ NS.RegisterNamedMob(107096, {
 -- === END: 107096 ===
 
 -- === ENTRY: 53494 ===
--- generated: 2a4abf97ae92
+-- generated: e2b06a2fa599
 NS.RegisterNamedMob(53494, {
     name = "Baleroc",
     subtitle = "Fire elemental",
@@ -123,7 +121,6 @@ NS.RegisterNamedMob(53494, {
 
         World first heroic kill on 25-man achieved 7.7.2011 by Method - EU-Xavius.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26662,
@@ -330,7 +327,7 @@ NS.RegisterNamedMob(53494, {
 -- === END: 53494 ===
 
 -- === ENTRY: blazing_talon_initiate ===
--- generated: c8427f23fe6c
+-- generated: 66917f42b707
 NS.RegisterNamedMob("blazing_talon_initiate", {
     name = "Blazing Talon Initiate",
     subtitle = "Night elf · Druids of the Flame",
@@ -344,7 +341,6 @@ NS.RegisterNamedMob("blazing_talon_initiate", {
         { "Location", "Firelands" },
     },
     summary = [=[Blazing Talon Initiates are Druids of the Flame found in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98885,
@@ -407,7 +403,7 @@ NS.RegisterNamedMob(54276, {
 -- === END: 54276 ===
 
 -- === ENTRY: 53134 ===
--- generated: e0dd7bfdbefa
+-- generated: 30c2f4f2801f
 NS.RegisterNamedMob(53134, {
     name = "Ancient Core Hound (Firelands)",
     subtitle = "Core hound",
@@ -423,7 +419,6 @@ NS.RegisterNamedMob(53134, {
     summary = [=[
         Ancient Core Hounds are core hounds found in the Firelands. One can be seen in Molten Front, during the quest Fire in the Skies, being chained by flamewakers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99693,
@@ -453,7 +448,7 @@ NS.RegisterNamedMob(53134, {
 -- === END: 53134 ===
 
 -- === ENTRY: 53734 ===
--- generated: 52d61e0219e5
+-- generated: 316c9e104453
 NS.RegisterNamedMob(53734, {
     name = "Blazing Talon Clawshaper",
     subtitle = "Night elf · Druids of the Flame",
@@ -468,7 +463,6 @@ NS.RegisterNamedMob(53734, {
         { "Location", "Firelands" },
     },
     summary = [=[Blazing Talon Clawshapers are druids of the Flame located in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99919,
@@ -507,7 +501,7 @@ NS.RegisterNamedMob(54275, {
 -- === END: 54275 ===
 
 -- === ENTRY: 52530 ===
--- generated: 2a64ddf85ff1
+-- generated: 90c23906fe19
 NS.RegisterNamedMob(52530, {
     name = "Alysrazor",
     subtitle = "Fire hawk",
@@ -525,7 +519,6 @@ NS.RegisterNamedMob(52530, {
 
         World first heroic kill on 25-man achieved 5.7.2011 by Vodka - US-Alterac Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Firestorm",
@@ -774,7 +767,7 @@ NS.RegisterNamedMob(52530, {
 -- === END: 52530 ===
 
 -- === ENTRY: 53656 ===
--- generated: e4468fe6a970
+-- generated: bbf3efc36e72
 NS.RegisterNamedMob(53656, {
     name = "Cinderweb Clutchkeeper",
     subtitle = "Fire spider",
@@ -787,7 +780,6 @@ NS.RegisterNamedMob(53656, {
         { "Location", "Firelands" },
     },
     summary = [=[Cinderweb Clutchkeepers are fire spiders found in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100700,
@@ -976,7 +968,7 @@ NS.RegisterNamedMob(52498, {
 -- === END: 52498 ===
 
 -- === ENTRY: 53635 ===
--- generated: 15a8bce80c26
+-- generated: d51c7966b86b
 NS.RegisterNamedMob(53635, {
     name = "Cinderweb Drone",
     subtitle = "Fire spider",
@@ -991,7 +983,6 @@ NS.RegisterNamedMob(53635, {
     summary = [=[
         Cinderweb Drones are fire spiders found in the Firelands. They also appear during the fight against Beth'tilac.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100634,
@@ -1026,7 +1017,7 @@ NS.RegisterNamedMob(53635, {
 -- === END: 53635 ===
 
 -- === ENTRY: 53642 ===
--- generated: 393527e0164a
+-- generated: cfab06b71390
 NS.RegisterNamedMob(53642, {
     name = "Cinderweb Spinner (Firelands)",
     subtitle = "Fire spider",
@@ -1040,7 +1031,6 @@ NS.RegisterNamedMob(53642, {
         { "Location", "Firelands" },
     },
     summary = [=[Cinderweb Spinners are fire spiders found in Beth'tilac's Lair within the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98471,
@@ -1059,7 +1049,7 @@ NS.RegisterNamedMob(53642, {
 -- === END: 53642 ===
 
 -- === ENTRY: 105049 ===
--- generated: 37480ad8bd3f
+-- generated: 842968b703eb
 NS.RegisterNamedMob(105049, {
     name = "Cinderweb Creeper (Firelands)",
     subtitle = "Fire spider",
@@ -1075,7 +1065,6 @@ NS.RegisterNamedMob(105049, {
     summary = [=[
         Cinderweb Creepers are fire spiders located in Beth'tilac's Lair in the Firelands during the max-level Shaman Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213686,
@@ -1111,7 +1100,7 @@ NS.RegisterNamedMob(107210, {
 -- === END: 107210 ===
 
 -- === ENTRY: 53223 ===
--- generated: cd5a5002b65e
+-- generated: 85c96a6bdc50
 NS.RegisterNamedMob(53223, {
     name = "Flamewaker Beast Handler",
     subtitle = "Flamewaker",
@@ -1125,7 +1114,6 @@ NS.RegisterNamedMob(53223, {
         { "Status", "Killable" },
     },
     summary = [=[Flamewaker Beast Handlers are flamewakers located in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99695,
@@ -1139,7 +1127,7 @@ NS.RegisterNamedMob(53223, {
 -- === END: 53223 ===
 
 -- === ENTRY: 53470 ===
--- generated: c6a40da4d1ea
+-- generated: 57cc8d422ab7
 NS.RegisterNamedMob(53470, {
     name = "Enraged Magma Hound",
     subtitle = "Fel beast",
@@ -1154,7 +1142,6 @@ NS.RegisterNamedMob(53470, {
     summary = [=[
         Enraged Magma Hound are core hounds located in the Molten Fields in the Firelands during Fire in the Skies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99865,
@@ -1240,7 +1227,7 @@ NS.RegisterNamedMob(105375, {
 -- === END: 105375 ===
 
 -- === ENTRY: 53121 ===
--- generated: c68f61eec74d
+-- generated: cd77318c43b2
 NS.RegisterNamedMob(53121, {
     name = "Flamewaker Cauterizer",
     subtitle = "Flamewaker",
@@ -1253,7 +1240,6 @@ NS.RegisterNamedMob(53121, {
         { "Location", "Firelands" },
     },
     summary = [=[Flamewaker Cauterizers are flamewakers located in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cauterize",
@@ -1272,7 +1258,7 @@ NS.RegisterNamedMob(53121, {
 -- === END: 53121 ===
 
 -- === ENTRY: 143645 ===
--- generated: 8cc19469380a
+-- generated: e1222e01a317
 NS.RegisterNamedMob(143645, {
     name = "Dark Iron Cultist",
     subtitle = "Dark Iron dwarf · Cult of Ragnaros",
@@ -1287,7 +1273,6 @@ NS.RegisterNamedMob(143645, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Cultists are Dark Iron dwarves located in the Firelands during Firelands (quest).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16804,
@@ -1447,7 +1432,7 @@ NS.RegisterNamedMob(53120, {
 -- === END: 53120 ===
 
 -- === ENTRY: 53127 ===
--- generated: 8f2a70773812
+-- generated: cc962ce9ae5f
 NS.RegisterNamedMob(53127, {
     name = "Fire Scorpion",
     subtitle = "Flame scorpion",
@@ -1463,7 +1448,6 @@ NS.RegisterNamedMob(53127, {
     summary = [=[
         Fire Scorpions are flame scorpions found in the Firelands, near the entrance. They are found in packs with a Greater Fire Scorpion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99993,
@@ -1512,7 +1496,7 @@ NS.RegisterNamedMob(53187, {
 -- === END: 53187 ===
 
 -- === ENTRY: 53745 ===
--- generated: ef44d8fc6a29
+-- generated: 724124c63044
 NS.RegisterNamedMob(53745, {
     name = "Engorged Broodling",
     subtitle = "Fire spider",
@@ -1526,7 +1510,6 @@ NS.RegisterNamedMob(53745, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Broodlings are elite fire spiders found in Beth'tilac's Lair in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99990,
@@ -1588,7 +1571,7 @@ NS.RegisterNamedMob(54161, {
 -- === END: 54161 ===
 
 -- === ENTRY: 54073 ===
--- generated: fce56dd3c4be
+-- generated: 7e852093205c
 NS.RegisterNamedMob(54073, {
     name = "Flamewaker Hound Master",
     subtitle = "Flamewaker",
@@ -1602,7 +1585,6 @@ NS.RegisterNamedMob(54073, {
         { "Status", "Killable" },
     },
     summary = [=[Flamewaker Hound Masters are flamewakers located in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100778,
@@ -1638,7 +1620,7 @@ NS.RegisterNamedMob(105141, {
 -- === END: 105141 ===
 
 -- === ENTRY: 105112 ===
--- generated: 1ae04510fd23
+-- generated: f83f1296e535
 NS.RegisterNamedMob(105112, {
     name = "Garixxia",
     subtitle = "Fire spider · Cinderweb",
@@ -1655,7 +1637,6 @@ NS.RegisterNamedMob(105112, {
     summary = [=[
         Garixxia is a fire spider located in Beth'tilac's Lair in Firelands. She guarded Emberscar, Brand of Damnation until the Farseer of the Earthen Ring entered the lair to claim the weapon. The spider hoped she would feast on them, but instead the shaman hero killed her children and her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Feed",
@@ -1710,7 +1691,7 @@ NS.RegisterNamedMob(53244, {
 -- === END: 53244 ===
 
 -- === ENTRY: 53375 ===
--- generated: 5ae29e36086d
+-- generated: 12f44a7b55e3
 NS.RegisterNamedMob(53375, {
     name = "Herald of the Burning End",
     subtitle = "Night elf · Druids of the Flame",
@@ -1727,7 +1708,6 @@ NS.RegisterNamedMob(53375, {
     summary = [=[
         Herald of the Burning End is a Druid of the Flame that appears during heroic Alysrazor and summons the Molten Meteor, killing himself in the process.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99274,
@@ -1757,7 +1737,7 @@ NS.RegisterNamedMob(53375, {
 -- === END: 53375 ===
 
 -- === ENTRY: 53793 ===
--- generated: 0892eca7f1eb
+-- generated: 2af14447fdfc
 NS.RegisterNamedMob(53793, {
     name = "Harbinger of Flame",
     subtitle = "Night elf · Druids of the Flame",
@@ -1773,7 +1753,6 @@ NS.RegisterNamedMob(53793, {
     summary = [=[
         Harbingers of Flame are night elf Druids of the Flame found in the Firelands. Players will need to fight them before engaging Volcanus as part of the Dragonwrath, Tarecgosa's Rest legendary questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100094,
@@ -1799,7 +1778,7 @@ NS.RegisterNamedMob(53793, {
 -- === END: 53793 ===
 
 -- === ENTRY: 52619 ===
--- generated: 70b8a447a592
+-- generated: 7d957b6f76a9
 NS.RegisterNamedMob(52619, {
     name = "Liquid Obsidian",
     subtitle = "Ooze",
@@ -1813,7 +1792,6 @@ NS.RegisterNamedMob(52619, {
         { "Status", "Killable" },
     },
     summary = [=[Liquid Obsidians are oozelings found at Rhyolith Plateau in Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99875,
@@ -1827,7 +1805,7 @@ NS.RegisterNamedMob(52619, {
 -- === END: 52619 ===
 
 -- === ENTRY: 53622 ===
--- generated: bbb50018ed5d
+-- generated: 2dfbad670380
 NS.RegisterNamedMob(53622, {
     name = "Lava Spawn (Firelands)",
     subtitle = "Fire elemental",
@@ -1843,7 +1821,6 @@ NS.RegisterNamedMob(53622, {
     summary = [=[
         Lava Spawns are fire elementals that appear in the Firelands. What makes them unique is that if not killed fast, they will split. If they split more than a couple times, they will overwhelm the adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99576,
@@ -1862,7 +1839,7 @@ NS.RegisterNamedMob(53622, {
 -- === END: 53622 ===
 
 -- === ENTRY: inferno_hawk ===
--- generated: c42b9f61e88c
+-- generated: ad358dbd38dc
 NS.RegisterNamedMob("inferno_hawk", {
     name = "Inferno Hawk",
     subtitle = "Fire hawk",
@@ -1876,7 +1853,6 @@ NS.RegisterNamedMob("inferno_hawk", {
         { "Status", "Alive" },
     },
     summary = [=[Inferno Hawks are fire hawks found in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99762,
@@ -1906,7 +1882,7 @@ NS.RegisterNamedMob("inferno_hawk", {
 -- === END: inferno_hawk ===
 
 -- === ENTRY: 53206 ===
--- generated: b2e53bb9f17c
+-- generated: d826aa47a02c
 NS.RegisterNamedMob(53206, {
     name = "Hell Hound",
     subtitle = "Hell hound",
@@ -1919,7 +1895,6 @@ NS.RegisterNamedMob(53206, {
         { "Location", "Firelands" },
     },
     summary = [=[Hell Hounds are found in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100057,
@@ -1933,7 +1908,7 @@ NS.RegisterNamedMob(53206, {
 -- === END: 53206 ===
 
 -- === ENTRY: 53575 ===
--- generated: 05ffb1965be8
+-- generated: 7d76efb29785
 NS.RegisterNamedMob(53575, {
     name = "Lava Wielder",
     subtitle = "Unbound fire elemental",
@@ -1946,7 +1921,6 @@ NS.RegisterNamedMob(53575, {
         { "Location", "Firelands" },
     },
     summary = [=[Lava Wielder is an unbound fire elemental found in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99503,
@@ -1960,7 +1934,7 @@ NS.RegisterNamedMob(53575, {
 -- === END: 53575 ===
 
 -- === ENTRY: 52620 ===
--- generated: be1ecb277ec3
+-- generated: 61c86fa9d576
 NS.RegisterNamedMob(52620, {
     name = "Fragment of Rhyolith",
     subtitle = "Fire elemental",
@@ -1974,7 +1948,6 @@ NS.RegisterNamedMob(52620, {
         { "Status", "Killable" },
     },
     summary = [=[Fragment of Rhyoliths are fire elementals found in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98646,
@@ -1990,7 +1963,7 @@ NS.RegisterNamedMob(52620, {
 -- === END: 52620 ===
 
 -- === ENTRY: 53188 ===
--- generated: 6b23bf8a47eb
+-- generated: 7bdace9993ec
 NS.RegisterNamedMob(53188, {
     name = "Flamewaker Subjugator",
     subtitle = "Flamewaker",
@@ -2004,7 +1977,6 @@ NS.RegisterNamedMob(53188, {
         { "Status", "Killable" },
     },
     summary = [=[Flamewaker Subjugators are flamewakers found at the Molten Fields in Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100526,
@@ -2062,7 +2034,7 @@ NS.RegisterNamedMob(54277, {
 -- === END: 54277 ===
 
 -- === ENTRY: 53231 ===
--- generated: d49c271966de
+-- generated: e446584260f8
 NS.RegisterNamedMob(53231, {
     name = "Lava Scion",
     subtitle = "Unbound fire elemental",
@@ -2075,7 +2047,6 @@ NS.RegisterNamedMob(53231, {
         { "Location", "Firelands" },
     },
     summary = [=[Lava Scions are unbound fire elementals found in Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99128,
@@ -2143,7 +2114,7 @@ NS.RegisterNamedMob(53224, {
 -- === END: 53224 ===
 
 -- === ENTRY: 53476 ===
--- generated: 216351bd4aac
+-- generated: 9200671d3aea
 NS.RegisterNamedMob(53476, {
     name = "Lava Monstrosity",
     subtitle = "Lava worm",
@@ -2160,7 +2131,6 @@ NS.RegisterNamedMob(53476, {
     summary = [=[
         Lava Monstrosities are lava worms located throughout the Firelands. The ones at Mortal's Demise serve Smolderon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99868,
@@ -2184,7 +2154,7 @@ NS.RegisterNamedMob(53476, {
 -- === END: 53476 ===
 
 -- === ENTRY: 53500 ===
--- generated: 25ad81c88b7e
+-- generated: 36c17ce20ef1
 NS.RegisterNamedMob(53500, {
     name = "Living Meteor",
     subtitle = "Named Creature",
@@ -2196,7 +2166,6 @@ NS.RegisterNamedMob(53500, {
         { "Location", "Firelands" },
     },
     summary = [=[Living Meteors appear during phase 3 with Ragnaros in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99317,
@@ -2243,7 +2212,7 @@ NS.RegisterNamedMob(53500, {
 -- === END: 53500 ===
 
 -- === ENTRY: 54143 ===
--- generated: fcab002d20ef
+-- generated: 6acfad49339b
 NS.RegisterNamedMob(54143, {
     name = "Molten Flamefather",
     subtitle = "Molten giant",
@@ -2258,7 +2227,6 @@ NS.RegisterNamedMob(54143, {
     summary = [=[
         Molten Flamefathers are molten giants found at Mortal's Demise in the Firelands. They create volcanoes that spawn Magmakins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100724,
@@ -2274,7 +2242,7 @@ NS.RegisterNamedMob(54143, {
 -- === END: 54143 ===
 
 -- === ENTRY: 105147 ===
--- generated: 76ebc3ba3650
+-- generated: 85daa09cb143
 NS.RegisterNamedMob(105147, {
     name = "Slag Elemental (Firelands)",
     subtitle = "Slag elemental · Pyroth",
@@ -2291,7 +2259,6 @@ NS.RegisterNamedMob(105147, {
     summary = [=[
         Slag Elementals are slag elementals located throughout the Firelands during the max-level Shaman Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213670,
@@ -2305,7 +2272,7 @@ NS.RegisterNamedMob(105147, {
 -- === END: 105147 ===
 
 -- === ENTRY: 53545 ===
--- generated: ef36f21117e6
+-- generated: e34f09a13168
 NS.RegisterNamedMob(53545, {
     name = "Molten Spewer",
     subtitle = "Lava worm",
@@ -2318,7 +2285,6 @@ NS.RegisterNamedMob(53545, {
         { "Location", "Firelands" },
     },
     summary = [=[Molten Spewers are lava worms found in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99613,
@@ -2343,7 +2309,7 @@ NS.RegisterNamedMob(53545, {
 -- === END: 53545 ===
 
 -- === ENTRY: 107097 ===
--- generated: 38490389d877
+-- generated: 73de675a5655
 NS.RegisterNamedMob(107097, {
     name = "Slagmaul",
     subtitle = "Magma giant · Pyroth",
@@ -2358,7 +2324,6 @@ NS.RegisterNamedMob(107097, {
         { "Status", "Killable" },
     },
     summary = [=[Slagmaul is a magma giant located at the Molten Fields in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213730,
@@ -2376,7 +2341,7 @@ NS.RegisterNamedMob(107097, {
 -- === END: 107097 ===
 
 -- === ENTRY: 105227 ===
--- generated: 245c9f5ff51b
+-- generated: ab7cb79c8a7c
 NS.RegisterNamedMob(105227, {
     name = "Pyroth",
     subtitle = "Magma giant · Firelands",
@@ -2391,7 +2356,6 @@ NS.RegisterNamedMob(105227, {
         { "Status", "Deceased" },
     },
     summary = [=[Pyroth is a magma giant and the son of Rhyolith.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213841,
@@ -2460,7 +2424,7 @@ NS.RegisterNamedMob(53520, {
 -- === END: 53520 ===
 
 -- === ENTRY: 53691 ===
--- generated: 6fe94b7792e7
+-- generated: 78a7bb045351
 NS.RegisterNamedMob(53691, {
     name = "Shannox",
     subtitle = "Flamewaker",
@@ -2476,7 +2440,6 @@ NS.RegisterNamedMob(53691, {
     summary = [=[
         Shannox is a flamewaker boss of the Firelands raid instance. This boss is summoned once a certain amount of trash has been cleared in the main area of the Firelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Immolation Trap",
@@ -2685,7 +2648,7 @@ NS.RegisterNamedMob(53691, {
 -- === END: 53691 ===
 
 -- === ENTRY: 53189 ===
--- generated: a18880ad64a5
+-- generated: 35d644b8fa3a
 NS.RegisterNamedMob(53189, {
     name = "Molten Elemental (Firelands)",
     subtitle = "Unbound fire elemental",
@@ -2698,7 +2661,6 @@ NS.RegisterNamedMob(53189, {
         { "Location", "Firelands" },
     },
     summary = [=[Molten Elementals are unbound fire elementals found in Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100158,
@@ -2714,7 +2676,7 @@ NS.RegisterNamedMob(53189, {
 -- === END: 53189 ===
 
 -- === ENTRY: 53095 ===
--- generated: 9b88af8d49b6
+-- generated: 69b4bd1d0115
 NS.RegisterNamedMob(53095, {
     name = "Matriarch Fire Turtle",
     subtitle = "Fire turtle",
@@ -2728,7 +2690,6 @@ NS.RegisterNamedMob(53095, {
         { "Status", "Killable" },
     },
     summary = [=[Matriarch Fire Turtles are fire turtles found in Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100263,
@@ -2764,7 +2725,7 @@ NS.RegisterNamedMob(105047, {
 -- === END: 105047 ===
 
 -- === ENTRY: 53695 ===
--- generated: cf44ef17b2e3
+-- generated: 63acd3c95a74
 NS.RegisterNamedMob(53695, {
     name = "Rageface",
     subtitle = "Hell hound",
@@ -2778,7 +2739,6 @@ NS.RegisterNamedMob(53695, {
         { "Status", "Killable" },
     },
     summary = [=[Rageface is a hell hound and one of the two pets of Shannox.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100129,
@@ -2833,7 +2793,7 @@ NS.RegisterNamedMob(53617, {
 -- === END: 53617 ===
 
 -- === ENTRY: 53694 ===
--- generated: 5acf78634ca6
+-- generated: 4d0fd04e69a6
 NS.RegisterNamedMob(53694, {
     name = "Riplimb",
     subtitle = "Hell hound",
@@ -2847,7 +2807,6 @@ NS.RegisterNamedMob(53694, {
         { "Status", "Killable" },
     },
     summary = [=[Riplimb is a hell hound and one of the two pets of Shannox.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99832,
@@ -2903,7 +2862,7 @@ NS.RegisterNamedMob(54274, {
 -- === END: 54274 ===
 
 -- === ENTRY: 54144 ===
--- generated: 8c2cfc693091
+-- generated: 404acddde962
 NS.RegisterNamedMob(54144, {
     name = "Magmakin",
     subtitle = "Lava elemental",
@@ -2918,7 +2877,6 @@ NS.RegisterNamedMob(54144, {
     summary = [=[
         Magmakin are lava elementals that spawn from a volcano created by Molten Flamefathers in Firelands. They explode when they reach a player, knocking them and anyone else nearby back.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100755,
@@ -3280,7 +3238,7 @@ NS.RegisterNamedMob(53141, {
 -- === END: 53141 ===
 
 -- === ENTRY: 53094 ===
--- generated: c26a2541858d
+-- generated: 7a68562efb6d
 NS.RegisterNamedMob(53094, {
     name = "Patriarch Fire Turtle",
     subtitle = "Fire turtle",
@@ -3293,7 +3251,6 @@ NS.RegisterNamedMob(53094, {
         { "Location", "Firelands" },
     },
     summary = [=[Patriarch Fire Turtles are fire turtles found in Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100418,
@@ -3332,7 +3289,7 @@ NS.RegisterNamedMob(53094, {
 -- === END: 53094 ===
 
 -- === ENTRY: 53898 ===
--- generated: 33e66026460a
+-- generated: 78a9118a51e3
 NS.RegisterNamedMob(53898, {
     name = "Voracious Hatchling",
     subtitle = "Fire hawk",
@@ -3347,7 +3304,6 @@ NS.RegisterNamedMob(53898, {
     summary = [=[
         Voracious Hatchlings are fire hawks who appear during the first phase of the fight against Alysrazor. She will fly above the raid and you will have to deal with two types of adds - Blazing Talon Initiate and Voracious Hatchling. The Hatchlings, will spawn as a pair early in this stage and will fixate on the player closest to their egg. After some time, the Hatchlings will grow hungry and their melee attacks will give them 20% chance to throw a Tantrum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99389,
@@ -3389,7 +3345,7 @@ NS.RegisterNamedMob(53898, {
 -- === END: 53898 ===
 
 -- === ENTRY: 52571 ===
--- generated: 7c215c05d345
+-- generated: b2592002f8d0
 NS.RegisterNamedMob(52571, {
     name = "Majordomo Staghelm",
     subtitle = "Night elf · Druids of the Flame",
@@ -3406,7 +3362,6 @@ NS.RegisterNamedMob(52571, {
     summary = [=[
         Majordomo Staghelm (formerly Archdruid Fandral Staghelm) is the penultimate boss of the Firelands raid instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26662,
@@ -3674,7 +3629,7 @@ NS.RegisterNamedMob(53732, {
 -- === END: 53732 ===
 
 -- === ENTRY: 53211 ===
--- generated: d233bcf6ac27
+-- generated: d99c680be774
 NS.RegisterNamedMob(53211, {
     name = "Spark of Rhyolith",
     subtitle = "Unbound fire elemental",
@@ -3687,7 +3642,6 @@ NS.RegisterNamedMob(53211, {
         { "Location", "Firelands" },
     },
     summary = [=[Spark of Rhyoliths are unbound fire elementals found in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98596,
@@ -3741,7 +3695,7 @@ NS.RegisterNamedMob(52593, {
 -- === END: 52593 ===
 
 -- === ENTRY: 53825 ===
--- generated: 70ede055715f
+-- generated: a6858a4c8744
 NS.RegisterNamedMob(53825, {
     name = "Tormented Protector",
     subtitle = "Ancient protector",
@@ -3754,7 +3708,6 @@ NS.RegisterNamedMob(53825, {
         { "Location", "Firelands" },
     },
     summary = [=[Tormented Protector is an ancient protector found in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Stomp",
@@ -3826,7 +3779,7 @@ NS.RegisterNamedMob(53630, {
 -- === END: 53630 ===
 
 -- === ENTRY: 53140 ===
--- generated: d41beafbcab0
+-- generated: 67f85a7dbd71
 NS.RegisterNamedMob(53140, {
     name = "Son of Flame (Firelands)",
     subtitle = "Fire elemental",
@@ -3839,7 +3792,6 @@ NS.RegisterNamedMob(53140, {
         { "Location", "Firelands" },
     },
     summary = [=[Sons of Flame are fire elementals that appear in the fights with Ragnaros in the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99414,
@@ -3862,7 +3814,7 @@ NS.RegisterNamedMob(53140, {
 -- === END: 53140 ===
 
 -- === ENTRY: 105137 ===
--- generated: db61d7f121ed
+-- generated: 1646e75fd12b
 NS.RegisterNamedMob(105137, {
     name = "Wild Inferno",
     subtitle = "Fire elemental",
@@ -3878,7 +3830,6 @@ NS.RegisterNamedMob(105137, {
     summary = [=[
         Wild Infernos are fire elementals located throughout the Firelands during the max-level Shaman Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38391,

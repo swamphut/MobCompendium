@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 218523 ===
--- generated: a985546f7a4c
+-- generated: 8ce86a354d5e
 NS.RegisterNamedMob(218523, {
     name = "Goldie Baronbottom",
     subtitle = "Goblin · Venture Company",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(218523, {
     summary = [=[
         Goldie Baronbottom is a Venture Company goblin located in the Cinderbrew Meadery. She seized control of the meadery after it was damaged shortly in a battle against nerubians and Wenbrandt, the owner, grew impatient waiting for the repairs and accepted an offer from the Venture Company to "restructure" it. Once she became the "BEE.E.O." she ordered her employees to start caging the cinderbees and diluting the cinderbrew in an attempt to increase productivity at the cost of the brew's quality and the bees' well-being. Wenbrandt eventually enlisted adventurers in reclaiming his meadery from Goldie and her goons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 435567,
@@ -133,7 +132,7 @@ NS.RegisterNamedMob(218523, {
 -- === END: 218523 ===
 
 -- === ENTRY: 218000 ===
--- generated: 3cbe585af6f2
+-- generated: 4678061bb5bc
 NS.RegisterNamedMob(218000, {
     name = "Benk Buzzbee",
     subtitle = "Goblin · Venture Company",
@@ -149,7 +148,6 @@ NS.RegisterNamedMob(218000, {
         { "Status", "Killable" },
     },
     summary = [=[Benk Buzzbee is a boss in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 438025,
@@ -263,7 +261,7 @@ NS.RegisterNamedMob(218000, {
 -- === END: 218000 ===
 
 -- === ENTRY: 210267 ===
--- generated: 160c63bb63cb
+-- generated: d20f2043cb2e
 NS.RegisterNamedMob(210267, {
     name = "I'pa",
     subtitle = "Living honey",
@@ -277,7 +275,6 @@ NS.RegisterNamedMob(210267, {
         { "Status", "Killable" },
     },
     summary = [=[I'pa is a boss in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439365,
@@ -361,7 +358,7 @@ NS.RegisterNamedMob(210267, {
 -- === END: 210267 ===
 
 -- === ENTRY: 210271 ===
--- generated: df54ff7d666c
+-- generated: c3dcc757a0bf
 NS.RegisterNamedMob(210271, {
     name = "Brew Master Aldryr",
     subtitle = "Human · Venture Company",
@@ -376,7 +373,6 @@ NS.RegisterNamedMob(210271, {
         { "Status", "Killable" },
     },
     summary = [=[Brew Master Aldryr is a boss in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442525,
@@ -502,7 +498,7 @@ NS.RegisterNamedMob(210271, {
 -- === END: 210271 ===
 
 -- === ENTRY: 214697 ===
--- generated: e00e78120fdd
+-- generated: e3eca4959b79
 NS.RegisterNamedMob(214697, {
     name = "Chef Chewie",
     subtitle = "Ogre · Venture Company",
@@ -517,7 +513,6 @@ NS.RegisterNamedMob(214697, {
         { "Status", "Killable" },
     },
     summary = [=[Chef Chewie is an ogre chef located in the Flaming Taps in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 434745,
@@ -573,7 +568,7 @@ NS.RegisterNamedMob(217126, {
 -- === END: 217126 ===
 
 -- === ENTRY: 210269 ===
--- generated: c2c34f126244
+-- generated: e2cbc4dee185
 NS.RegisterNamedMob(210269, {
     name = "Hired Muscle (Cinderbrew Meadery)",
     subtitle = "Human · Venture Company",
@@ -588,7 +583,6 @@ NS.RegisterNamedMob(210269, {
         { "Status", "Killable" },
     },
     summary = [=[Hired Muscles are humans located in the Flaming Taps in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441408,
@@ -618,7 +612,7 @@ NS.RegisterNamedMob(210269, {
 -- === END: 210269 ===
 
 -- === ENTRY: 214920 ===
--- generated: fcefe9f0067d
+-- generated: b795b560d5a4
 NS.RegisterNamedMob(214920, {
     name = "Tasting Room Attendant",
     subtitle = "Goblin · Venture Company",
@@ -633,7 +627,6 @@ NS.RegisterNamedMob(214920, {
         { "Status", "Killable" },
     },
     summary = [=[Tasting Room Attendants are goblins located in the Flaming Taps in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 434706,
@@ -656,7 +649,7 @@ NS.RegisterNamedMob(214920, {
 -- === END: 214920 ===
 
 -- === ENTRY: 210264 ===
--- generated: d50fd6881b8a
+-- generated: 148abd71d7e4
 NS.RegisterNamedMob(210264, {
     name = "Bee Wrangler",
     subtitle = "Goblin · Venture Company",
@@ -671,7 +664,6 @@ NS.RegisterNamedMob(210264, {
         { "Status", "Killable" },
     },
     summary = [=[Bee Wranglers are goblins located in the Buzz Barns in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441351,
@@ -695,7 +687,7 @@ NS.RegisterNamedMob(210264, {
 -- === END: 210264 ===
 
 -- === ENTRY: 220946 ===
--- generated: 35b2a68da1ce
+-- generated: b4388c7538d8
 NS.RegisterNamedMob(220946, {
     name = "Venture Co. Honey Harvester",
     subtitle = "Gnoll · Venture Company",
@@ -710,7 +702,6 @@ NS.RegisterNamedMob(220946, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Honey Harvesters are gnolls located in the Buzz Barns in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442589,
@@ -731,7 +722,7 @@ NS.RegisterNamedMob(220946, {
 -- === END: 220946 ===
 
 -- === ENTRY: 220141 ===
--- generated: 39d3f7b2b340
+-- generated: 4344ce3789fa
 NS.RegisterNamedMob(220141, {
     name = "Royal Jelly Purveyor",
     subtitle = "Jungle troll · Venture Company",
@@ -746,7 +737,6 @@ NS.RegisterNamedMob(220141, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Jelly Purveyors are jungle trolls located in the Buzz Barns in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440687,
@@ -767,7 +757,7 @@ NS.RegisterNamedMob(220141, {
 -- === END: 220141 ===
 
 -- === ENTRY: 218865 ===
--- generated: ca1db4b948f0
+-- generated: 82a00f72df8f
 NS.RegisterNamedMob(218865, {
     name = "Bee-let",
     subtitle = "Cinderbee",
@@ -782,7 +772,6 @@ NS.RegisterNamedMob(218865, {
         { "Status", "Killable" },
     },
     summary = [=[Bee-lets are cinderbees located in the Buzz Barns in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441397,
@@ -798,7 +787,7 @@ NS.RegisterNamedMob(218865, {
 -- === END: 218865 ===
 
 -- === ENTRY: 214673 ===
--- generated: fa96695c177f
+-- generated: a3af4ce406d8
 NS.RegisterNamedMob(214673, {
     name = "Flavor Scientist",
     subtitle = "Venture Company",
@@ -812,7 +801,6 @@ NS.RegisterNamedMob(214673, {
         { "Status", "Killable" },
     },
     summary = [=[Flavor Scientists are goblins and gnomes located in the Stills in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441434,
@@ -841,7 +829,7 @@ NS.RegisterNamedMob(214673, {
 -- === END: 214673 ===
 
 -- === ENTRY: 223423 ===
--- generated: 2434fc73202d
+-- generated: b940c94ae0b0
 NS.RegisterNamedMob(223423, {
     name = "Careless Hopgoblin",
     subtitle = "Hobgoblin · Venture Company",
@@ -856,7 +844,6 @@ NS.RegisterNamedMob(223423, {
         { "Status", "Killable" },
     },
     summary = [=[Careless Hopgoblins are hobgoblins located in the Stills in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449106,
@@ -877,7 +864,7 @@ NS.RegisterNamedMob(223423, {
 -- === END: 223423 ===
 
 -- === ENTRY: 220060 ===
--- generated: 665f14dfa87c
+-- generated: c78666388e84
 NS.RegisterNamedMob(220060, {
     name = "Taste Tester",
     subtitle = "Goblin · Venture Company",
@@ -892,7 +879,6 @@ NS.RegisterNamedMob(220060, {
         { "Status", "Killable" },
     },
     summary = [=[Taste Testers are goblins located in the Stills in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441242,
@@ -913,7 +899,7 @@ NS.RegisterNamedMob(220060, {
 -- === END: 220060 ===
 
 -- === ENTRY: 223562 ===
--- generated: 4b46fa39efe4
+-- generated: 723a1539f589
 NS.RegisterNamedMob(223562, {
     name = "Brew Drop",
     subtitle = "Oozeling",
@@ -930,7 +916,6 @@ NS.RegisterNamedMob(223562, {
     summary = [=[
         Brew Drops are oozelings located in the Stills in Cinderbrew Meadery. Others are summoned by Careless Hopgoblins and I'pa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440104,
@@ -958,7 +943,7 @@ NS.RegisterNamedMob(223562, {
 -- === END: 223562 ===
 
 -- === ENTRY: 218016 ===
--- generated: 537fa2ffbbce
+-- generated: 71ddb2bf8752
 NS.RegisterNamedMob(218016, {
     name = "Ravenous Cinderbee",
     subtitle = "Cinderbee",
@@ -972,7 +957,6 @@ NS.RegisterNamedMob(218016, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Cinderbees are cinderbees located in the Buzz Barns in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439418,
@@ -1002,7 +986,7 @@ NS.RegisterNamedMob(218016, {
 -- === END: 218016 ===
 
 -- === ENTRY: 215819 ===
--- generated: 613a4a91f30f
+-- generated: fea79b5b4ee7
 NS.RegisterNamedMob(215819, {
     name = "Thirsty Patron",
     subtitle = "Orc",
@@ -1016,7 +1000,6 @@ NS.RegisterNamedMob(215819, {
         { "Status", "Killable" },
     },
     summary = [=[Thirsty Patrons are orcs located in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431896,
@@ -1032,7 +1015,7 @@ NS.RegisterNamedMob(215819, {
 -- === END: 215819 ===
 
 -- === ENTRY: 214668 ===
--- generated: cbbf391c0272
+-- generated: 80654b1094d7
 NS.RegisterNamedMob(214668, {
     name = "Venture Co. Patron",
     subtitle = "Venture Company",
@@ -1047,7 +1030,6 @@ NS.RegisterNamedMob(214668, {
     summary = [=[
         Venture Co. Patron are gnolls, goblins, humans, and trolls located in the Flaming Taps in Cinderbrew Meadery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441408,
@@ -1070,7 +1052,7 @@ NS.RegisterNamedMob(214668, {
 -- === END: 214668 ===
 
 -- === ENTRY: 218671 ===
--- generated: 1b700a295b0c
+-- generated: 71f19e66f697
 NS.RegisterNamedMob(218671, {
     name = "Venture Co. Pyromaniac",
     subtitle = "Goblin · Venture Company",
@@ -1085,7 +1067,6 @@ NS.RegisterNamedMob(218671, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Pyromaniacs are goblins located in the Flaming Taps and Stills in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453909,
@@ -1113,7 +1094,7 @@ NS.RegisterNamedMob(218671, {
 -- === END: 218671 ===
 
 -- === ENTRY: 223497 ===
--- generated: df161ad2ee1c
+-- generated: 5595be8a9a82
 NS.RegisterNamedMob(223497, {
     name = "Worker Bee",
     subtitle = "Cinderbee",
@@ -1128,7 +1109,6 @@ NS.RegisterNamedMob(223497, {
         { "Status", "Killable" },
     },
     summary = [=[Worker Bees are cinderbees located in the Buzz Barns in Cinderbrew Meadery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443487,
@@ -1151,7 +1131,7 @@ NS.RegisterNamedMob(223497, {
 -- === END: 223497 ===
 
 -- === ENTRY: 219588 ===
--- generated: d076ea0a1ee8
+-- generated: 056e899d159e
 NS.RegisterNamedMob(219588, {
     name = "Yes Man",
     subtitle = "Goblin · Venture Company",
@@ -1170,7 +1150,6 @@ NS.RegisterNamedMob(219588, {
 
         During the fight, their name changes to Concur Sir, Agree Gentleman, and Assent Bloke.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439468,

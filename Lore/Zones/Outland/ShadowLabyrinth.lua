@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18638 ===
--- generated: a124015a72a3
+-- generated: 0c51c5d734b9
 NS.RegisterNamedMob(18638, {
     name = "Cabal Zealot",
     subtitle = "Orc · Cabal",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(18638, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Zealots are orcs found in the Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33958,
@@ -81,7 +80,7 @@ NS.RegisterNamedMob(18663, {
 -- === END: 18663 ===
 
 -- === ENTRY: 18639 ===
--- generated: 2d61c85efbf4
+-- generated: 3cd372df5257
 NS.RegisterNamedMob(18639, {
     name = "Cabal Spellbinder",
     subtitle = "Broken · Cabal",
@@ -96,7 +95,6 @@ NS.RegisterNamedMob(18639, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Spellbinders are Broken found in Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33502,
@@ -136,7 +134,7 @@ NS.RegisterNamedMob(18639, {
 -- === END: 18639 ===
 
 -- === ENTRY: 18632 ===
--- generated: 623280cb52c4
+-- generated: 852e7020a9e9
 NS.RegisterNamedMob(18632, {
     name = "Cabal Executioner",
     subtitle = "Orc · Cabal",
@@ -151,7 +149,6 @@ NS.RegisterNamedMob(18632, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Executioners are orcs found in Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30485,
@@ -196,7 +193,7 @@ NS.RegisterNamedMob(18632, {
 -- === END: 18632 ===
 
 -- === ENTRY: 18794 ===
--- generated: 57ea3aba4ca9
+-- generated: 0f210b9cfd36
 NS.RegisterNamedMob(18794, {
     name = "Cabal Ritualist",
     subtitle = "Orc · Cabal",
@@ -211,7 +208,6 @@ NS.RegisterNamedMob(18794, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Ritualists are orcs found in the Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33487,
@@ -277,7 +273,7 @@ NS.RegisterNamedMob(18794, {
 -- === END: 18794 ===
 
 -- === ENTRY: 18636 ===
--- generated: 667e33ad9d68
+-- generated: e2185f3fe7ae
 NS.RegisterNamedMob(18636, {
     name = "Cabal Assassin",
     subtitle = "Orc · Cabal",
@@ -292,7 +288,6 @@ NS.RegisterNamedMob(18636, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Assassins are orcs found in the Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30992,
@@ -326,7 +321,7 @@ NS.RegisterNamedMob(18636, {
 -- === END: 18636 ===
 
 -- === ENTRY: 18830 ===
--- generated: 3778b1f8a59a
+-- generated: 47ca015d691d
 NS.RegisterNamedMob(18830, {
     name = "Cabal Fanatic",
     subtitle = "Orc · Cabal",
@@ -341,7 +336,6 @@ NS.RegisterNamedMob(18830, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Fanatics are orcs found in the Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12021,
@@ -377,7 +371,7 @@ NS.RegisterNamedMob(18830, {
 -- === END: 18830 ===
 
 -- === ENTRY: 18667 ===
--- generated: c8439e402871
+-- generated: 94b19eeda68c
 NS.RegisterNamedMob(18667, {
     name = "Blackheart the Inciter",
     subtitle = "Ogre mage · Cabal, Shadow Council",
@@ -392,7 +386,6 @@ NS.RegisterNamedMob(18667, {
         { "Status", "Killable" },
     },
     summary = [=[Blackheart the Inciter was one of the few two-headed ogres within the Shadow Council.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Incite Chaos",
@@ -564,7 +557,7 @@ NS.RegisterNamedMob(18848, {
 -- === END: 18848 ===
 
 -- === ENTRY: 18641 ===
--- generated: 92a00fd5fa49
+-- generated: 96b3fbcc8704
 NS.RegisterNamedMob(18641, {
     name = "Cabal Familiar",
     subtitle = "Fel imp · Cabal",
@@ -579,7 +572,6 @@ NS.RegisterNamedMob(18641, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Familiars are fel imps found in Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20801,
@@ -593,7 +585,7 @@ NS.RegisterNamedMob(18641, {
 -- === END: 18641 ===
 
 -- === ENTRY: 18642 ===
--- generated: 5243c46b17fa
+-- generated: 90f86da3f132
 NS.RegisterNamedMob(18642, {
     name = "Fel Guardhound",
     subtitle = "Felhound",
@@ -607,7 +599,6 @@ NS.RegisterNamedMob(18642, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Guardhounds are felhounds located in Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30849,
@@ -623,7 +614,7 @@ NS.RegisterNamedMob(18642, {
 -- === END: 18642 ===
 
 -- === ENTRY: 18796 ===
--- generated: 3bec4d528962
+-- generated: a843f6f835c5
 NS.RegisterNamedMob(18796, {
     name = "Fel Overseer",
     subtitle = "Felguard · Shadow Council",
@@ -637,7 +628,6 @@ NS.RegisterNamedMob(18796, {
         { "Location", "Shadow Labyrinth" },
     },
     summary = [=[Fel Overseers are felguard found in the Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mortal Strike",
@@ -667,7 +657,7 @@ NS.RegisterNamedMob(18796, {
 -- === END: 18796 ===
 
 -- === ENTRY: 18631 ===
--- generated: b220af771c27
+-- generated: 8d237f3da916
 NS.RegisterNamedMob(18631, {
     name = "Cabal Cultist",
     subtitle = "Orc · Cabal",
@@ -682,7 +672,6 @@ NS.RegisterNamedMob(18631, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Cultists are orcs found in the Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15614,
@@ -712,7 +701,7 @@ NS.RegisterNamedMob(18631, {
 -- === END: 18631 ===
 
 -- === ENTRY: 18633 ===
--- generated: a8908d4c44bd
+-- generated: 1da5de2fc179
 NS.RegisterNamedMob(18633, {
     name = "Cabal Acolyte",
     subtitle = "Cabal",
@@ -725,7 +714,6 @@ NS.RegisterNamedMob(18633, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Acolytes can be found in the Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12039,
@@ -755,7 +743,7 @@ NS.RegisterNamedMob(18633, {
 -- === END: 18633 ===
 
 -- === ENTRY: 18635 ===
--- generated: c61f46314b0b
+-- generated: 2925df2d35bb
 NS.RegisterNamedMob(18635, {
     name = "Cabal Deathsworn",
     subtitle = "Cabal",
@@ -768,7 +756,6 @@ NS.RegisterNamedMob(18635, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Deathsworns can be found in the Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33480,
@@ -794,7 +781,7 @@ NS.RegisterNamedMob(18635, {
 -- === END: 18635 ===
 
 -- === ENTRY: 18640 ===
--- generated: 356138d0b905
+-- generated: 765bc9963f7b
 NS.RegisterNamedMob(18640, {
     name = "Cabal Warlock",
     subtitle = "Orc · Cabal",
@@ -809,7 +796,6 @@ NS.RegisterNamedMob(18640, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Warlocks are orcs found in the Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13787,
@@ -846,7 +832,7 @@ NS.RegisterNamedMob(18640, {
 -- === END: 18640 ===
 
 -- === ENTRY: 18731 ===
--- generated: b8c1d8961b57
+-- generated: 5fce7732c764
 NS.RegisterNamedMob(18731, {
     name = "Ambassador Hellmaw",
     subtitle = "Terrorguard · Burning Legion",
@@ -863,7 +849,6 @@ NS.RegisterNamedMob(18731, {
     summary = [=[
         Ambassador Hellmaw is the first boss of the Shadow Labyrinth in Auchindoun. The Cabal feeds him prisoners that have outlived their usefulness.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30231,
@@ -943,7 +928,7 @@ NS.RegisterNamedMob(18731, {
 -- === END: 18731 ===
 
 -- === ENTRY: 18634 ===
--- generated: d770802e50e5
+-- generated: 7b7f5de7b0c7
 NS.RegisterNamedMob(18634, {
     name = "Cabal Summoner",
     subtitle = "Orc · Cabal",
@@ -958,7 +943,6 @@ NS.RegisterNamedMob(18634, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Summoners are orcs found in the Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14034,
@@ -1032,7 +1016,7 @@ NS.RegisterNamedMob(19208, {
 -- === END: 19208 ===
 
 -- === ENTRY: 19209 ===
--- generated: 7f790416ee28
+-- generated: b601db9feebd
 NS.RegisterNamedMob(19209, {
     name = "Summoned Cabal Deathsworn",
     subtitle = "Cabal",
@@ -1045,7 +1029,6 @@ NS.RegisterNamedMob(19209, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Cabal Deathsworns are orcs and Broken located throughout Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33480,
@@ -1071,7 +1054,7 @@ NS.RegisterNamedMob(19209, {
 -- === END: 19209 ===
 
 -- === ENTRY: 19226 ===
--- generated: a80ef8d5b28e
+-- generated: 85365739e04c
 NS.RegisterNamedMob(19226, {
     name = "Void Traveler",
     subtitle = "Void lord",
@@ -1085,7 +1068,6 @@ NS.RegisterNamedMob(19226, {
         { "Status", "Killable" },
     },
     summary = [=[Void Travelers are elite voidwalkers found in Shadow Labyrinth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Nova",
@@ -1106,7 +1088,7 @@ NS.RegisterNamedMob(19226, {
 -- === END: 19226 ===
 
 -- === ENTRY: 18732 ===
--- generated: d4473dc6149b
+-- generated: b83db93cfc10
 NS.RegisterNamedMob(18732, {
     name = "Grandmaster Vorpil",
     subtitle = "Orc · Cabal and so the Shadow Council",
@@ -1121,7 +1103,6 @@ NS.RegisterNamedMob(18732, {
         { "Status", "Killable" },
     },
     summary = [=[Grandmaster Vorpil is the third boss of Shadow Labyrinth in Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt Volley",

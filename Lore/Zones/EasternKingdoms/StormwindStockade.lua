@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 46375 ===
--- generated: 022d7ff40d67
+-- generated: 10d204c20b86
 NS.RegisterNamedMob(46375, {
     name = "Rowdy Troublemaker",
     subtitle = "Human",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(46375, {
         { "Status", "Killable" },
     },
     summary = [=[Rowdy Troublemakers are human prisoners found in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86740,
@@ -34,7 +33,7 @@ NS.RegisterNamedMob(46375, {
 -- === END: 46375 ===
 
 -- === ENTRY: 46260 ===
--- generated: 4e6fab75b5c2
+-- generated: 341a0a122d46
 NS.RegisterNamedMob(46260, {
     name = "Searing Destroyer",
     subtitle = "Fire elemental",
@@ -47,7 +46,6 @@ NS.RegisterNamedMob(46260, {
         { "Location", "Stormwind Stockade" },
     },
     summary = [=[Searing Destroyers are fire elementals found in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15744,
@@ -63,7 +61,7 @@ NS.RegisterNamedMob(46260, {
 -- === END: 46260 ===
 
 -- === ENTRY: 46261 ===
--- generated: 0de7dd36564a
+-- generated: 4b3a48e5381a
 NS.RegisterNamedMob(46261, {
     name = "Enraged Fire Elemental",
     subtitle = "Fire elemental",
@@ -76,7 +74,6 @@ NS.RegisterNamedMob(46261, {
         { "Location", "Stormwind Stockade" },
     },
     summary = [=[Enraged Fire Elementals are fire elementals located in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56646,
@@ -95,7 +92,7 @@ NS.RegisterNamedMob(46261, {
 -- === END: 46261 ===
 
 -- === ENTRY: 46262 ===
--- generated: 302248b4ee96
+-- generated: 613dd71c54c2
 NS.RegisterNamedMob(46262, {
     name = "Rumbling Earth",
     subtitle = "Earth elemental",
@@ -109,7 +106,6 @@ NS.RegisterNamedMob(46262, {
         { "Status", "Killable" },
     },
     summary = [=[Rumbling Earths are earth elementals found in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86771,
@@ -145,7 +141,7 @@ NS.RegisterNamedMob(46382, {
 -- === END: 46382 ===
 
 -- === ENTRY: 46264 ===
--- generated: e9dc3d25dedb
+-- generated: d465055dc274
 NS.RegisterNamedMob(46264, {
     name = "Lord Overheat",
     subtitle = "Fire elemental",
@@ -159,7 +155,6 @@ NS.RegisterNamedMob(46264, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Overheat is a fire elemental found in Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12466,
@@ -214,7 +209,7 @@ NS.RegisterNamedMob(46264, {
 -- === END: 46264 ===
 
 -- === ENTRY: 46252 ===
--- generated: f7106db425a8
+-- generated: cd30f5e46357
 NS.RegisterNamedMob(46252, {
     name = "Riverpaw Shaman",
     subtitle = "Gnoll · Riverpaw pack",
@@ -229,7 +224,6 @@ NS.RegisterNamedMob(46252, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Shaman are Riverpaw gnolls found in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23381,
@@ -248,7 +242,7 @@ NS.RegisterNamedMob(46252, {
 -- === END: 46252 ===
 
 -- === ENTRY: 134084 ===
--- generated: 494a698a219f
+-- generated: 65da9a6daf84
 NS.RegisterNamedMob(134084, {
     name = "7th Legion Sharpshooter (Stockade)",
     subtitle = "7th Legion",
@@ -263,7 +257,6 @@ NS.RegisterNamedMob(134084, {
     summary = [=[
         7th Legion Sharpshooters are members of the 7th Legion located in the Stormwind Stockade during The Stormwind Extraction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185857,
@@ -277,7 +270,7 @@ NS.RegisterNamedMob(134084, {
 -- === END: 134084 ===
 
 -- === ENTRY: 134083 ===
--- generated: 564797fe9f9c
+-- generated: ca9b4a45822a
 NS.RegisterNamedMob(134083, {
     name = "7th Legion Enforcer",
     subtitle = "7th Legion",
@@ -292,7 +285,6 @@ NS.RegisterNamedMob(134083, {
     summary = [=[
         7th Legion Enforcers are members of the 7th Legion located in the Stormwind Stockade during The Stormwind Extraction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185684,
@@ -306,7 +298,7 @@ NS.RegisterNamedMob(134083, {
 -- === END: 134083 ===
 
 -- === ENTRY: 46379 ===
--- generated: d01ddabcb47b
+-- generated: 394a177dc016
 NS.RegisterNamedMob(46379, {
     name = "Vicious Thug",
     subtitle = "Human",
@@ -320,7 +312,6 @@ NS.RegisterNamedMob(46379, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Thugs are human prisoners located in the main corridor of the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86738,
@@ -341,7 +332,7 @@ NS.RegisterNamedMob(46379, {
 -- === END: 46379 ===
 
 -- === ENTRY: 46381 ===
--- generated: c1ccca9aa841
+-- generated: 7d3e1ba18664
 NS.RegisterNamedMob(46381, {
     name = "Shifty Thief",
     subtitle = "Human",
@@ -355,7 +346,6 @@ NS.RegisterNamedMob(46381, {
         { "Status", "Killable" },
     },
     summary = [=[Shifty Thieves are humans found in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -374,7 +364,7 @@ NS.RegisterNamedMob(46381, {
 -- === END: 46381 ===
 
 -- === ENTRY: 134091 ===
--- generated: 7edd5498a0db
+-- generated: 584ea89bbdfc
 NS.RegisterNamedMob(134091, {
     name = "7th Legion Battlemage (Stormwind Stockade)",
     subtitle = "Human · 7th Legion",
@@ -391,7 +381,6 @@ NS.RegisterNamedMob(134091, {
     summary = [=[
         7th Legion Battlemages are members of the 7th Legion located in the Stormwind Stockade during The Stormwind Extraction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270543,
@@ -410,7 +399,7 @@ NS.RegisterNamedMob(134091, {
 -- === END: 134091 ===
 
 -- === ENTRY: 46249 ===
--- generated: 9650f6beffd1
+-- generated: ed541e18f408
 NS.RegisterNamedMob(46249, {
     name = "Riverpaw Slayer",
     subtitle = "Gnoll · Riverpaw pack",
@@ -425,7 +414,6 @@ NS.RegisterNamedMob(46249, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Slayers are Riverpaw gnolls found in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77720,
@@ -446,7 +434,7 @@ NS.RegisterNamedMob(46249, {
 -- === END: 46249 ===
 
 -- === ENTRY: 46263 ===
--- generated: 4fd65e3f1007
+-- generated: bc04941c677c
 NS.RegisterNamedMob(46263, {
     name = "Slag Fury",
     subtitle = "Lava elemental",
@@ -460,7 +448,6 @@ NS.RegisterNamedMob(46263, {
         { "Status", "Killable" },
     },
     summary = [=[Slag Furies are lava elementals found in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86765,
@@ -474,7 +461,7 @@ NS.RegisterNamedMob(46263, {
 -- === END: 46263 ===
 
 -- === ENTRY: 46248 ===
--- generated: fed2aba7d818
+-- generated: 0580abb0c36b
 NS.RegisterNamedMob(46248, {
     name = "Riverpaw Basher",
     subtitle = "Gnoll · Riverpaw pack",
@@ -489,7 +476,6 @@ NS.RegisterNamedMob(46248, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Bashers are Riverpaw gnolls found in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86814,
@@ -503,7 +489,7 @@ NS.RegisterNamedMob(46248, {
 -- === END: 46248 ===
 
 -- === ENTRY: 46250 ===
--- generated: f39ead7803b7
+-- generated: c2fc99cb5a0d
 NS.RegisterNamedMob(46250, {
     name = "Riverpaw Poacher",
     subtitle = "Gnoll · Riverpaw pack",
@@ -518,7 +504,6 @@ NS.RegisterNamedMob(46250, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Poachers are Riverpaw gnolls found in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31290,
@@ -537,7 +522,7 @@ NS.RegisterNamedMob(46250, {
 -- === END: 46250 ===
 
 -- === ENTRY: 46383 ===
--- generated: b6e14869c38d
+-- generated: fc7df7331b8c
 NS.RegisterNamedMob(46383, {
     name = "Randolph Moloch",
     subtitle = "Human",
@@ -555,7 +540,6 @@ NS.RegisterNamedMob(46383, {
 
         Moloch starts the fight with a bow, then starts swinging.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86726,
@@ -611,7 +595,7 @@ NS.RegisterNamedMob(46383, {
 -- === END: 46383 ===
 
 -- === ENTRY: 46251 ===
--- generated: 43b3ddd97b17
+-- generated: 0fcb5460e974
 NS.RegisterNamedMob(46251, {
     name = "Riverpaw Looter",
     subtitle = "Gnoll · Riverpaw pack",
@@ -626,7 +610,6 @@ NS.RegisterNamedMob(46251, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Looters are Riverpaw gnolls found in the Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86820,
@@ -647,7 +630,7 @@ NS.RegisterNamedMob(46251, {
 -- === END: 46251 ===
 
 -- === ENTRY: 46254 ===
--- generated: 0d353ff7ee97
+-- generated: 724e083c67f4
 NS.RegisterNamedMob(46254, {
     name = "Hogger (tactics)",
     subtitle = "Gnoll",
@@ -661,7 +644,6 @@ NS.RegisterNamedMob(46254, {
         { "Status", "Killable" },
     },
     summary = [=[Hogger is a gnoll found in Stormwind Stockade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",

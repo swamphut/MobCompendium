@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 213658 ===
--- generated: a54fea377bea
+-- generated: f27364750d34
 NS.RegisterNamedMob(213658, {
     name = "Kol Brunkrag",
     subtitle = "Earthen · Machine Speakers",
@@ -24,7 +24,6 @@ NS.RegisterNamedMob(213658, {
 
         By the time that Dagran Thaurissan II and his grandfather Magni arrived at Taelloch, accompanied by an adventurer, Brunkrag's body had been fully warped from that of an Earthen to a jagged, shadow-infested elemental form. The three outlanders eventually slew Brunkrag and accessed her memory gem, discovering that she had witnessed the High Speaker's treachery and become infected. In an attempt to protect the town from her own madness, Brunkrag sealed herself in an isolated cave. Despite this, the shadow seeped from her and turned the miners and villagers into skardyn. Brunkrag and Taelloch at large were avenged shortly thereafter, when the adventurer and their allies slew Eirich and dismantled his conspiracy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452320,
@@ -95,7 +94,7 @@ NS.RegisterNamedMob(220391, {
 -- === END: 220391 ===
 
 -- === ENTRY: 220274 ===
--- generated: 1c3060119b47
+-- generated: 7948e10ed5ad
 NS.RegisterNamedMob(220274, {
     name = "Aquellion",
     subtitle = "Water elemental",
@@ -109,7 +108,6 @@ NS.RegisterNamedMob(220274, {
         { "Status", "Killable" },
     },
     summary = [=[Aquellion is a water elemental located in the Living Grotto in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456735,
@@ -146,7 +144,7 @@ NS.RegisterNamedMob(220274, {
 -- === END: 220274 ===
 
 -- === ENTRY: 220265 ===
--- generated: 542f027b79c0
+-- generated: 810bf97ee4ad
 NS.RegisterNamedMob(220265, {
     name = "Automaxor",
     subtitle = "Haulbot",
@@ -160,7 +158,6 @@ NS.RegisterNamedMob(220265, {
         { "Status", "Killable" },
     },
     summary = [=[Automaxor is a haulbot located just to the east of the Earthenworks in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453611,
@@ -199,7 +196,7 @@ NS.RegisterNamedMob(220265, {
 -- === END: 220265 ===
 
 -- === ENTRY: 220267 ===
--- generated: 9b5eea932397
+-- generated: 83755e5a7d58
 NS.RegisterNamedMob(220267, {
     name = "Charmonger",
     subtitle = "Kobold",
@@ -213,7 +210,6 @@ NS.RegisterNamedMob(220267, {
         { "Status", "Killable" },
     },
     summary = [=[Charmonger is a kobold located just north of the Hallowfall Gate in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453553,
@@ -248,7 +244,7 @@ NS.RegisterNamedMob(220267, {
 -- === END: 220267 ===
 
 -- === ENTRY: 220276 ===
--- generated: b8a4d135e464
+-- generated: 3c4ec7ab23e7
 NS.RegisterNamedMob(220276, {
     name = "Candleflyer Captain",
     subtitle = "Kobold",
@@ -264,7 +260,6 @@ NS.RegisterNamedMob(220276, {
     summary = [=[
         Candleflyer Captain is a kobold located in the Warrens in the Ringing Deeps. He flies around a small area atop a candlefly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456263,
@@ -322,7 +317,7 @@ NS.RegisterNamedMob(220999, {
 -- === END: 220999 ===
 
 -- === ENTRY: 232594 ===
--- generated: 4229a6149e9f
+-- generated: 41588151c18d
 NS.RegisterNamedMob(232594, {
     name = "Bloated Abcess",
     subtitle = "Ooze",
@@ -336,7 +331,6 @@ NS.RegisterNamedMob(232594, {
         { "Status", "Killable" },
     },
     summary = [=[Bloated Abcess is an ooze located at the Writhing Fields in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468549,
@@ -362,7 +356,7 @@ NS.RegisterNamedMob(232594, {
 -- === END: 232594 ===
 
 -- === ENTRY: 234002 ===
--- generated: 56416877f047
+-- generated: ba0a860f30a4
 NS.RegisterNamedMob(234002, {
     name = "Bloodmad Orderly",
     subtitle = "Hobgoblin",
@@ -376,7 +370,6 @@ NS.RegisterNamedMob(234002, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmad Orderly is a hobgoblin located at the Writhing Fields in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1213832,
@@ -417,7 +410,7 @@ NS.RegisterNamedMob(224949, {
 -- === END: 224949 ===
 
 -- === ENTRY: 234003 ===
--- generated: afe3255e807d
+-- generated: 1ef6a0ee3cf0
 NS.RegisterNamedMob(234003, {
     name = "Bloodmad Operator",
     subtitle = "Shredder",
@@ -432,7 +425,6 @@ NS.RegisterNamedMob(234003, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmad Operator is a shredder located at the Writhing Fields in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 473075,
@@ -453,7 +445,7 @@ NS.RegisterNamedMob(234003, {
 -- === END: 234003 ===
 
 -- === ENTRY: 220261 ===
--- generated: c611680319ba
+-- generated: f7fcedb989f7
 NS.RegisterNamedMob(220261, {
     name = "Captured Jawgrub",
     subtitle = "Jawcrawler",
@@ -467,7 +459,6 @@ NS.RegisterNamedMob(220261, {
         { "Status", "Killable" },
     },
     summary = [=[Captured Jawgrubs are jawcrawlers located in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -505,7 +496,7 @@ NS.RegisterNamedMob(217484, {
 -- === END: 217484 ===
 
 -- === ENTRY: 220257 ===
--- generated: 49c6fded9d47
+-- generated: b4a7abe91420
 NS.RegisterNamedMob(220257, {
     name = "Captured Undercrawler",
     subtitle = "Undercrawler",
@@ -520,7 +511,6 @@ NS.RegisterNamedMob(220257, {
         { "Status", "Killable" },
     },
     summary = [=[Captured Undercrawlers are undercrawlers located in the Warrens in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440372,
@@ -540,7 +530,7 @@ NS.RegisterNamedMob(220257, {
 -- === END: 220257 ===
 
 -- === ENTRY: 219949 ===
--- generated: 267b2ecfe05d
+-- generated: 8fde15f4eb6e
 NS.RegisterNamedMob(219949, {
     name = "Cavern Basilisk",
     subtitle = "Basilisk",
@@ -555,7 +545,6 @@ NS.RegisterNamedMob(219949, {
         { "Status", "Killable" },
     },
     summary = [=[Cavern Basilisks are basilisks located in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374719,
@@ -578,7 +567,7 @@ NS.RegisterNamedMob(219949, {
 -- === END: 219949 ===
 
 -- === ENTRY: 214960 ===
--- generated: 852db5071b6c
+-- generated: 20173ca04111
 NS.RegisterNamedMob(214960, {
     name = "Bubbling Mudskip",
     subtitle = "Skipper",
@@ -593,7 +582,6 @@ NS.RegisterNamedMob(214960, {
         { "Status", "Killable" },
     },
     summary = [=[Bubbling Mudskips are skippers located in Shimmermist Falls in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440506,
@@ -607,7 +595,7 @@ NS.RegisterNamedMob(214960, {
 -- === END: 214960 ===
 
 -- === ENTRY: 225894 ===
--- generated: dda7a54c6553
+-- generated: ebb95c32f362
 NS.RegisterNamedMob(225894, {
     name = "Awakened Sulfuric Devastator",
     subtitle = "Fire elemental",
@@ -621,7 +609,6 @@ NS.RegisterNamedMob(225894, {
         { "Status", "Killable" },
     },
     summary = [=[Awakened Sulfuric Devastators are fire elementals located in Nibelgaz Mine in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458778,
@@ -662,7 +649,7 @@ NS.RegisterNamedMob(225894, {
 -- === END: 225894 ===
 
 -- === ENTRY: 234004 ===
--- generated: c58dcff7d148
+-- generated: d8970678136d
 NS.RegisterNamedMob(234004, {
     name = "Bloodmad Researcher",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -678,7 +665,6 @@ NS.RegisterNamedMob(234004, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmad Researchers are goblins located in the Writhing Fields in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471671,
@@ -696,7 +682,7 @@ NS.RegisterNamedMob(234004, {
 -- === END: 234004 ===
 
 -- === ENTRY: 220269 ===
--- generated: 91de51992025
+-- generated: 01556073965a
 NS.RegisterNamedMob(220269, {
     name = "Cragmund",
     subtitle = "Cave giant",
@@ -709,7 +695,6 @@ NS.RegisterNamedMob(220269, {
         { "Location", "Cataract River, Ringing Deeps" },
     },
     summary = [=[Cragmund is a cave giant located at Cataract River in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453200,
@@ -740,7 +725,7 @@ NS.RegisterNamedMob(220269, {
 -- === END: 220269 ===
 
 -- === ENTRY: 220238 ===
--- generated: 916b246ed474
+-- generated: 5c41eeb43c3d
 NS.RegisterNamedMob(220238, {
     name = "Cindersting",
     subtitle = "Fire wasp",
@@ -756,7 +741,6 @@ NS.RegisterNamedMob(220238, {
     summary = [=[
         Cindersting is a fire wasp located in the Chittering Den in the Ringing Deeps. It is Flindersnik's pet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445130,
@@ -781,7 +765,7 @@ NS.RegisterNamedMob(220238, {
 -- === END: 220238 ===
 
 -- === ENTRY: 224791 ===
--- generated: 21deeaadc69b
+-- generated: ecd9d504e7d8
 NS.RegisterNamedMob(224791, {
     name = "Corrupted Golem",
     subtitle = "Golem",
@@ -795,7 +779,6 @@ NS.RegisterNamedMob(224791, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Golem is a golem located in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452009,
@@ -820,7 +803,7 @@ NS.RegisterNamedMob(224791, {
 -- === END: 224791 ===
 
 -- === ENTRY: 213565 ===
--- generated: eb7b419853aa
+-- generated: bb3be43757ec
 NS.RegisterNamedMob(213565, {
     name = "Cursed Miner",
     subtitle = "Skardyn",
@@ -834,7 +817,6 @@ NS.RegisterNamedMob(213565, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Miners are skardyn found in Taelloch in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456438,
@@ -854,7 +836,7 @@ NS.RegisterNamedMob(213565, {
 -- === END: 213565 ===
 
 -- === ENTRY: 220266 ===
--- generated: d4edab332ebc
+-- generated: bddbb340f625
 NS.RegisterNamedMob(220266, {
     name = "Coalesced Monstrosity",
     subtitle = "Ooze",
@@ -870,7 +852,6 @@ NS.RegisterNamedMob(220266, {
     summary = [=[
         The Coalesced Monstrosity is a giant ooze located at the Shadowvein Extraction Site in the Ringing Deeps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453588,
@@ -899,7 +880,7 @@ NS.RegisterNamedMob(220266, {
 -- === END: 220266 ===
 
 -- === ENTRY: 212617 ===
--- generated: 01ba62e592ed
+-- generated: 1c7381bc04e6
 NS.RegisterNamedMob(212617, {
     name = "Cogchewer",
     subtitle = "Kobold · Sparklit",
@@ -917,7 +898,6 @@ NS.RegisterNamedMob(212617, {
     summary = [=[
         Cogchewer is a kobold located in the Lost Mines in the Ringing Deeps. Cogchewer works as a muscle for the Candle King. He is in charge of mine's defenses and rebuilds earthen gears for wars. Skitter asked an adventurer to kill Cogchewer and recover his keys.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445781,
@@ -944,7 +924,7 @@ NS.RegisterNamedMob(212617, {
 -- === END: 212617 ===
 
 -- === ENTRY: 225695 ===
--- generated: 33ea22f5bca5
+-- generated: 20942526db2a
 NS.RegisterNamedMob(225695, {
     name = "Compliance Enforcer",
     subtitle = "Hobgoblin · Darkfuse Enforcement",
@@ -959,7 +939,6 @@ NS.RegisterNamedMob(225695, {
         { "Status", "Killable" },
     },
     summary = [=[Compliance Enforcers are goblins located in the Verdant Gutters in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1213641,
@@ -998,7 +977,7 @@ NS.RegisterNamedMob(225695, {
 -- === END: 225695 ===
 
 -- === ENTRY: 233251 ===
--- generated: 52c0fbba7b66
+-- generated: b85fb380bb44
 NS.RegisterNamedMob(233251, {
     name = "Gozzic Cogcrane",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1014,7 +993,6 @@ NS.RegisterNamedMob(233251, {
         { "Status", "Killable" },
     },
     summary = [=[Gozzic Cogcrane is a goblin overboss of the Writhing Fields. Renzik "The Shiv" wants him dead]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470250,
@@ -1032,7 +1010,7 @@ NS.RegisterNamedMob(233251, {
 -- === END: 233251 ===
 
 -- === ENTRY: 234006 ===
--- generated: 78cff0185224
+-- generated: f862afca2ddf
 NS.RegisterNamedMob(234006, {
     name = "Darkfuse Centri-bot",
     subtitle = "clockwerk goblin · Darkfuse Enforcement",
@@ -1047,7 +1025,6 @@ NS.RegisterNamedMob(234006, {
         { "Status", "Destroyable" },
     },
     summary = [=[Darkfuse Centri-bots are clockwerk goblins located in the Writhing Fields in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472510,
@@ -1066,7 +1043,7 @@ NS.RegisterNamedMob(234006, {
 -- === END: 234006 ===
 
 -- === ENTRY: 234000 ===
--- generated: 044fca17e4d6
+-- generated: f8b31d7c58e5
 NS.RegisterNamedMob(234000, {
     name = "Darkfuse Blood Researcher",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1081,7 +1058,6 @@ NS.RegisterNamedMob(234000, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Blood Researchers are goblins located in the Writhing Fields in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471671,
@@ -1099,7 +1075,7 @@ NS.RegisterNamedMob(234000, {
 -- === END: 234000 ===
 
 -- === ENTRY: 214958 ===
--- generated: 9ed2db146201
+-- generated: 14e866c6c94c
 NS.RegisterNamedMob(214958, {
     name = "Creeping Lashroom",
     subtitle = "Lashroom",
@@ -1113,7 +1089,6 @@ NS.RegisterNamedMob(214958, {
         { "Status", "Killable" },
     },
     summary = [=[Creeping Lashrooms are lashrooms located in Shimmermist Falls in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -1150,7 +1125,7 @@ NS.RegisterNamedMob(225697, {
 -- === END: 225697 ===
 
 -- === ENTRY: 234001 ===
--- generated: 40da05772c19
+-- generated: 803b1b38c96d
 NS.RegisterNamedMob(234001, {
     name = "Darkfuse Blood Technician",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1165,7 +1140,6 @@ NS.RegisterNamedMob(234001, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Blood Technicians are goblins located in the Writhing Fields in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472047,
@@ -1179,7 +1153,7 @@ NS.RegisterNamedMob(234001, {
 -- === END: 234001 ===
 
 -- === ENTRY: 230922 ===
--- generated: de7d39e11420
+-- generated: 1308fec85f9d
 NS.RegisterNamedMob(230922, {
     name = "Darkchasm Krolusk",
     subtitle = "Krolusk",
@@ -1193,7 +1167,6 @@ NS.RegisterNamedMob(230922, {
         { "Status", "Killable" },
     },
     summary = [=[Darkchasm Krolusks are krolusks located in the Writhing Fields in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456138,
@@ -1207,7 +1180,7 @@ NS.RegisterNamedMob(230922, {
 -- === END: 230922 ===
 
 -- === ENTRY: 225679 ===
--- generated: a22294b2d361
+-- generated: 5b441c0d2395
 NS.RegisterNamedMob(225679, {
     name = "Crowd Disperser",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1224,7 +1197,6 @@ NS.RegisterNamedMob(225679, {
     summary = [=[
         Crowd Dispersers are goblins located in the Verdant Gutters in the Ringing Deeps. They are riding Black Blood-powered aerial units.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472216,
@@ -1257,7 +1229,7 @@ NS.RegisterNamedMob(225679, {
 -- === END: 225679 ===
 
 -- === ENTRY: 222791 ===
--- generated: a946553d1d16
+-- generated: dc3a71afd1ad
 NS.RegisterNamedMob(222791, {
     name = "Crateron",
     subtitle = "Molten giant",
@@ -1273,7 +1245,6 @@ NS.RegisterNamedMob(222791, {
     summary = [=[
         Crateron is the worldsoul memory of a molten giant located in the Ringing Deeps during Worldsoul Memory: Elemental Fury event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455152,
@@ -1310,7 +1281,7 @@ NS.RegisterNamedMob(222791, {
 -- === END: 222791 ===
 
 -- === ENTRY: 224527 ===
--- generated: 6c161eec3dac
+-- generated: 8cb28191e821
 NS.RegisterNamedMob(224527, {
     name = "Cogwalker (Ringing Deeps)",
     subtitle = "Cogwalker",
@@ -1324,7 +1295,6 @@ NS.RegisterNamedMob(224527, {
         { "Status", "Destroyable" },
     },
     summary = [=[Cogwalkers are cogwalkers located in the Earthenworks and Lost Mines in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451775,
@@ -1338,7 +1308,7 @@ NS.RegisterNamedMob(224527, {
 -- === END: 224527 ===
 
 -- === ENTRY: 212884 ===
--- generated: 79b00611b16d
+-- generated: 54829eaac3e0
 NS.RegisterNamedMob(212884, {
     name = "Dogmatic Forgecaster",
     subtitle = "Earthen",
@@ -1352,7 +1322,6 @@ NS.RegisterNamedMob(212884, {
         { "Status", "Killable" },
     },
     summary = [=[Dogmatic Forgecasters are earthen located in the Earthenworks in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451812,
@@ -1393,7 +1362,7 @@ NS.RegisterNamedMob(212884, {
 -- === END: 212884 ===
 
 -- === ENTRY: 217672 ===
--- generated: 423166c0c864
+-- generated: 5e9ad7dfbdc1
 NS.RegisterNamedMob(217672, {
     name = "Deranged Skardyn",
     subtitle = "Skardyn",
@@ -1408,7 +1377,6 @@ NS.RegisterNamedMob(217672, {
         { "Status", "Killable" },
     },
     summary = [=[Deranged Skardyn are skardyn found in the Hall of Awakening in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456438,
@@ -1424,7 +1392,7 @@ NS.RegisterNamedMob(217672, {
 -- === END: 217672 ===
 
 -- === ENTRY: 222492 ===
--- generated: 6c7bdec3b857
+-- generated: e90b8e463474
 NS.RegisterNamedMob(222492, {
     name = "Deviant Skardyn",
     subtitle = "Skardyn",
@@ -1439,7 +1407,6 @@ NS.RegisterNamedMob(222492, {
         { "Status", "Killable" },
     },
     summary = [=[Deviant Skardyn are skardyn found in the Hall of Awakening in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456453,
@@ -1475,7 +1442,7 @@ NS.RegisterNamedMob("derelict_golem", {
 -- === END: derelict_golem ===
 
 -- === ENTRY: 220286 ===
--- generated: a8a19992e3d4
+-- generated: 90dfb74c3c52
 NS.RegisterNamedMob(220286, {
     name = "Deepflayer Broodmother",
     subtitle = "Deepflayer",
@@ -1491,7 +1458,6 @@ NS.RegisterNamedMob(220286, {
     summary = [=[
         Deepflayer Broodmother is a deepflayer in the Ringing Deeps. She flies in a large circle high above the Earthenworks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455158,
@@ -1532,7 +1498,7 @@ NS.RegisterNamedMob(220286, {
 -- === END: 220286 ===
 
 -- === ENTRY: 218393 ===
--- generated: d653850d82a3
+-- generated: 71b73a6efe15
 NS.RegisterNamedMob(218393, {
     name = "Disturbed Earthgorger",
     subtitle = "Jawcrawler",
@@ -1546,7 +1512,6 @@ NS.RegisterNamedMob(218393, {
         { "Status", "Killable" },
     },
     summary = [=[Disturbed Earthgorger is a jawcrawler located in the Obsidian Hollow in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449290,
@@ -1592,7 +1557,7 @@ NS.RegisterNamedMob(218393, {
 -- === END: 218393 ===
 
 -- === ENTRY: 220272 ===
--- generated: 885bd04ad1f4
+-- generated: 3056d3812e9b
 NS.RegisterNamedMob(220272, {
     name = "Deathbound Husk",
     subtitle = "Skardyn",
@@ -1606,7 +1571,6 @@ NS.RegisterNamedMob(220272, {
         { "Status", "Killable" },
     },
     summary = [=[Deathbound Husk is a skardyn located in the Taelloch Mine in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456649,
@@ -1633,7 +1597,7 @@ NS.RegisterNamedMob(220272, {
 -- === END: 220272 ===
 
 -- === ENTRY: 212876 ===
--- generated: ec71cd4cf17a
+-- generated: a99c8c38f239
 NS.RegisterNamedMob(212876, {
     name = "Dogmatic Soot-Seer",
     subtitle = "Earthen",
@@ -1648,7 +1612,6 @@ NS.RegisterNamedMob(212876, {
         { "Status", "Killable" },
     },
     summary = [=[Dogmatic Soot-Seers are earthen located at the Earthenworks in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451890,
@@ -1695,7 +1658,7 @@ NS.RegisterNamedMob(212876, {
 -- === END: 212876 ===
 
 -- === ENTRY: 224858 ===
--- generated: 0e5c6143191b
+-- generated: 890b1088f643
 NS.RegisterNamedMob(224858, {
     name = "Haxle Drillbit",
     subtitle = "Goblin · Opportunity Acquisitions",
@@ -1713,7 +1676,6 @@ NS.RegisterNamedMob(224858, {
     summary = [=[
         Haxle Drillbit is a goblin located at Opportunity Point in the Ringing Deeps. Monte Gazlowe sent adventurers after him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 469802,
@@ -1736,7 +1698,7 @@ NS.RegisterNamedMob(224858, {
 -- === END: 224858 ===
 
 -- === ENTRY: 225681 ===
--- generated: a9d37c1a0105
+-- generated: d39332aae2c9
 NS.RegisterNamedMob(225681, {
     name = "Darkfuse Muscle",
     subtitle = "Darkfuse Enforcement",
@@ -1749,7 +1711,6 @@ NS.RegisterNamedMob(225681, {
         { "Location", "Verdant Gutters, Ringing Deeps" },
     },
     summary = [=[Darkfuse Muscles are goblins and hobgoblins located in the Verdant Gutters in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471423,
@@ -1770,7 +1731,7 @@ NS.RegisterNamedMob(225681, {
 -- === END: 225681 ===
 
 -- === ENTRY: 225680 ===
--- generated: 6a08c887b437
+-- generated: f5a18c679a05
 NS.RegisterNamedMob(225680, {
     name = "Darkfuse Manager",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1785,7 +1746,6 @@ NS.RegisterNamedMob(225680, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Managers are goblins located in the Verdant Gutters in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471671,
@@ -1832,7 +1792,7 @@ NS.RegisterNamedMob(220761, {
 -- === END: 220761 ===
 
 -- === ENTRY: 221518 ===
--- generated: bbcde5ae082c
+-- generated: 8967a1ca7d9c
 NS.RegisterNamedMob(221518, {
     name = "Deathspore Bud",
     subtitle = "Lashroom",
@@ -1846,7 +1806,6 @@ NS.RegisterNamedMob(221518, {
         { "Status", "Killable" },
     },
     summary = [=[Deathspore Buds are lashrooms located in the Obsidian Hollow in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455190,
@@ -1866,7 +1825,7 @@ NS.RegisterNamedMob(221518, {
 -- === END: 221518 ===
 
 -- === ENTRY: 221424 ===
--- generated: 1cf99d2cf085
+-- generated: c64b72d5a6da
 NS.RegisterNamedMob(221424, {
     name = "Deathspore Lashroom",
     subtitle = "Lashroom",
@@ -1880,7 +1839,6 @@ NS.RegisterNamedMob(221424, {
         { "Status", "Killable" },
     },
     summary = [=[Deathspore Lashrooms are lashrooms located in Obsidian Hollow in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455231,
@@ -1914,7 +1872,7 @@ NS.RegisterNamedMob(221424, {
 -- === END: 221424 ===
 
 -- === ENTRY: 226018 ===
--- generated: 16b1255cceb1
+-- generated: 708e8021b950
 NS.RegisterNamedMob(226018, {
     name = "Deep-Dwelling Lashroom",
     subtitle = "Lashroom",
@@ -1930,7 +1888,6 @@ NS.RegisterNamedMob(226018, {
     summary = [=[
         Deep-Dwelling Lashrooms are lashrooms located in the border between the Ringing Deeps and Azj-Kahet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -1946,7 +1903,7 @@ NS.RegisterNamedMob(226018, {
 -- === END: 226018 ===
 
 -- === ENTRY: 224865 ===
--- generated: fce9b74bb287
+-- generated: 22f6fb8cae73
 NS.RegisterNamedMob(224865, {
     name = "Defense Bot",
     subtitle = "Bombling",
@@ -1962,7 +1919,6 @@ NS.RegisterNamedMob(224865, {
     summary = [=[
         Defense Bots are bomblings located in the Ringing Deeps during Good Help These Days. They were protecting Haxle Drillbit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 469824,
@@ -1978,7 +1934,7 @@ NS.RegisterNamedMob(224865, {
 -- === END: 224865 ===
 
 -- === ENTRY: 217264 ===
--- generated: 7a35b93945f3
+-- generated: 3867ed1c7b24
 NS.RegisterNamedMob(217264, {
     name = "Displaced Jawgrub",
     subtitle = "Jawcrawler",
@@ -1992,7 +1948,6 @@ NS.RegisterNamedMob(217264, {
         { "Status", "Killable" },
     },
     summary = [=[Displaced Jawgrubs are jawcrawlers located in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -2030,7 +1985,7 @@ NS.RegisterNamedMob(215735, {
 -- === END: 215735 ===
 
 -- === ENTRY: 215733 ===
--- generated: 301830fd352d
+-- generated: 812837463896
 NS.RegisterNamedMob(215733, {
     name = "Deeps Larva",
     subtitle = "Rockworm",
@@ -2046,7 +2001,6 @@ NS.RegisterNamedMob(215733, {
     summary = [=[
         Deeps Larvae are rockworms located at the Shadowvein Extraction Site in Ringing Deeps. They stay burrowed underground until a player comes near, prompting them to attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -2097,7 +2051,7 @@ NS.RegisterNamedMob(222756, {
 -- === END: 222756 ===
 
 -- === ENTRY: 217416 ===
--- generated: 176d3c87baca
+-- generated: d0941bd0a694
 NS.RegisterNamedMob(217416, {
     name = "Geothermus",
     subtitle = "Steam elemental",
@@ -2111,7 +2065,6 @@ NS.RegisterNamedMob(217416, {
         { "Status", "Killable" },
     },
     summary = [=[Geothermus is a steam elemental located above the inn of Gundargaz in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396302,
@@ -2129,7 +2082,7 @@ NS.RegisterNamedMob(217416, {
 -- === END: 217416 ===
 
 -- === ENTRY: 219797 ===
--- generated: 7dee0287f84f
+-- generated: deec9aa35089
 NS.RegisterNamedMob(219797, {
     name = "Glintwick",
     subtitle = "Kobold · Waterworks kobolds",
@@ -2144,7 +2097,6 @@ NS.RegisterNamedMob(219797, {
         { "Status", "Killable" },
     },
     summary = [=[Glintwick is a kobold located in the Waterworks in the Ringing Deeps. She is a gem thief.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455875,
@@ -2176,7 +2128,7 @@ NS.RegisterNamedMob(219797, {
 -- === END: 219797 ===
 
 -- === ENTRY: 223091 ===
--- generated: 2ad7e0a4cf43
+-- generated: 69441af24915
 NS.RegisterNamedMob(223091, {
     name = "Grimlurk",
     subtitle = "Krolusk",
@@ -2190,7 +2142,6 @@ NS.RegisterNamedMob(223091, {
         { "Status", "Killable" },
     },
     summary = [=[Grimlurk is a krolusk located in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456138,
@@ -2215,7 +2166,7 @@ NS.RegisterNamedMob(223091, {
 -- === END: 223091 ===
 
 -- === ENTRY: 220888 ===
--- generated: d2ece0a10d0f
+-- generated: 34721dce4bd0
 NS.RegisterNamedMob(220888, {
     name = "Fog Wither",
     subtitle = "Mistlurker",
@@ -2230,7 +2181,6 @@ NS.RegisterNamedMob(220888, {
         { "Status", "Killable" },
     },
     summary = [=[Fog Withers are mistlurkers found in Taelloch in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446261,
@@ -2246,7 +2196,7 @@ NS.RegisterNamedMob(220888, {
 -- === END: 220888 ===
 
 -- === ENTRY: 216221 ===
--- generated: 067c49d56c5a
+-- generated: 2d0b8c69e14c
 NS.RegisterNamedMob(216221, {
     name = "Earthen-Ward Sentinel",
     subtitle = "Golem",
@@ -2260,7 +2210,6 @@ NS.RegisterNamedMob(216221, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen-Ward Sentinel is a golem found in the Hall of Awakening in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452024,
@@ -2280,7 +2229,7 @@ NS.RegisterNamedMob(216221, {
 -- === END: 216221 ===
 
 -- === ENTRY: 220029 ===
--- generated: 1936430b7572
+-- generated: d7d09b9f0db4
 NS.RegisterNamedMob(220029, {
     name = "Gearsweep",
     subtitle = "Cogwalker",
@@ -2294,7 +2243,6 @@ NS.RegisterNamedMob(220029, {
         { "Status", "Killable" },
     },
     summary = [=[Gearsweeps are cogwalkers found in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451732,
@@ -2308,7 +2256,7 @@ NS.RegisterNamedMob(220029, {
 -- === END: 220029 ===
 
 -- === ENTRY: 213743 ===
--- generated: ecbbe7d82bc3
+-- generated: 3ffbe7549605
 NS.RegisterNamedMob(213743, {
     name = "Enraged Skardyn",
     subtitle = "Skardyn",
@@ -2322,7 +2270,6 @@ NS.RegisterNamedMob(213743, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Skardyn are skardyn found in the Hall of Awakening in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456438,
@@ -2373,7 +2320,7 @@ NS.RegisterNamedMob(225768, {
 -- === END: 225768 ===
 
 -- === ENTRY: 225754 ===
--- generated: d531bd5e500d
+-- generated: 5614cfc3ab59
 NS.RegisterNamedMob(225754, {
     name = "Gozzic's Bloody Shredder",
     subtitle = "Shredder · Darkfuse Enforcement",
@@ -2390,7 +2337,6 @@ NS.RegisterNamedMob(225754, {
     summary = [=[
         Gozzic's Bloody Shredder is a goblin shredder found in the Writhing Fields and is piloted by Gozzic Cogcrane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470047,
@@ -2411,7 +2357,7 @@ NS.RegisterNamedMob(225754, {
 -- === END: 225754 ===
 
 -- === ENTRY: 235372 ===
--- generated: a05a9885ef75
+-- generated: 7be80b7fc29d
 NS.RegisterNamedMob(235372, {
     name = "Guttergorger",
     subtitle = "Slime giant",
@@ -2425,7 +2371,6 @@ NS.RegisterNamedMob(235372, {
         { "Status", "Killable" },
     },
     summary = [=[Guttergorger is a slime giant located at the Writhing Fields in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471662,
@@ -2455,7 +2400,7 @@ NS.RegisterNamedMob(235372, {
 -- === END: 235372 ===
 
 -- === ENTRY: 217314 ===
--- generated: c319f05389f4
+-- generated: a9d3f8c672b6
 NS.RegisterNamedMob(217314, {
     name = "Gorged Lashroom",
     subtitle = "Lashroom",
@@ -2469,7 +2414,6 @@ NS.RegisterNamedMob(217314, {
         { "Status", "Killable" },
     },
     summary = [=[Gorged Lashrooms are lashrooms located in the Living Grotto in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -2514,7 +2458,7 @@ NS.RegisterNamedMob(234023, {
 -- === END: 234023 ===
 
 -- === ENTRY: 216574 ===
--- generated: 1b143df373ca
+-- generated: 8a1716863fd4
 NS.RegisterNamedMob(216574, {
     name = "Greasebaddaden",
     subtitle = "Slime giant",
@@ -2528,7 +2472,6 @@ NS.RegisterNamedMob(216574, {
         { "Status", "Killable" },
     },
     summary = [=[Greasebaddaden is a slime giant located at the Verdant Gutters in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1217660,
@@ -2551,7 +2494,7 @@ NS.RegisterNamedMob(216574, {
 -- === END: 216574 ===
 
 -- === ENTRY: 215771 ===
--- generated: 900563dffde8
+-- generated: d9421b289266
 NS.RegisterNamedMob(215771, {
     name = "Encroaching Undercrawler",
     subtitle = "Undercrawler",
@@ -2565,7 +2508,6 @@ NS.RegisterNamedMob(215771, {
         { "Status", "Killable" },
     },
     summary = [=[Encroaching Undercrawlers are undercrawlers located in the Warrens in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440372,
@@ -2590,7 +2532,7 @@ NS.RegisterNamedMob(215771, {
 -- === END: 215771 ===
 
 -- === ENTRY: 220232 ===
--- generated: 1b162a5b5be7
+-- generated: b346f5fdfa77
 NS.RegisterNamedMob(220232, {
     name = "Glumtooth Rider",
     subtitle = "Kobold · Glumtooth Gang",
@@ -2605,7 +2547,6 @@ NS.RegisterNamedMob(220232, {
         { "Status", "Killable" },
     },
     summary = [=[Glumtooth Riders are kobolds riding undercrawlers located in the Warrens in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432135,
@@ -2623,7 +2564,7 @@ NS.RegisterNamedMob(220232, {
 -- === END: 220232 ===
 
 -- === ENTRY: 222741 ===
--- generated: f036b43e3812
+-- generated: 9fc8a1727720
 NS.RegisterNamedMob(222741, {
     name = "Earthfury Cragshar",
     subtitle = "Earth elemental",
@@ -2639,7 +2580,6 @@ NS.RegisterNamedMob(222741, {
     summary = [=[
         Earthfury Cragshar is the worldsoul memory of an earth elemental located in the Ringing Deeps during Worldsoul Memory: Elemental Fury event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456256,
@@ -2663,7 +2603,7 @@ NS.RegisterNamedMob(222741, {
 -- === END: 222741 ===
 
 -- === ENTRY: 219635 ===
--- generated: feab862fcbcc
+-- generated: 7a2a568d6406
 NS.RegisterNamedMob(219635, {
     name = "High Speaker's Construct",
     subtitle = "Haulbot",
@@ -2678,7 +2618,6 @@ NS.RegisterNamedMob(219635, {
         { "Status", "Destroyable" },
     },
     summary = [=[High Speaker's Constructs are haulbots located in the Earthenworks in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455380,
@@ -2699,7 +2638,7 @@ NS.RegisterNamedMob(219635, {
 -- === END: 219635 ===
 
 -- === ENTRY: 217379 ===
--- generated: ffa83ad31844
+-- generated: 4c4d9794556a
 NS.RegisterNamedMob(217379, {
     name = "Infested Jawgrub",
     subtitle = "Jawcrawler",
@@ -2715,7 +2654,6 @@ NS.RegisterNamedMob(217379, {
     summary = [=[
         Infested Jawgrubs are jawcrawlers infested with undercrawler eggs, located in the Chittering Den in the Ringing Deeps. Some of them crawl around the area at 20% health; when killed, they spawn three Bursting Hatchlings. Others already lie dead around the area, their bodies still covered in eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 434500,
@@ -2763,7 +2701,7 @@ NS.RegisterNamedMob(220389, {
 -- === END: 220389 ===
 
 -- === ENTRY: 214576 ===
--- generated: cfc4d90011b9
+-- generated: f7b604dc272d
 NS.RegisterNamedMob(214576, {
     name = "Iron-Runed Protector",
     subtitle = "Golem",
@@ -2777,7 +2715,6 @@ NS.RegisterNamedMob(214576, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen-Ward Sentinel is a golem found in the Hall of Awakening.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440007,
@@ -2812,7 +2749,7 @@ NS.RegisterNamedMob(214576, {
 -- === END: 214576 ===
 
 -- === ENTRY: 217225 ===
--- generated: 0d2fa817755d
+-- generated: 3f75693068b2
 NS.RegisterNamedMob(217225, {
     name = "Machinist Protector",
     subtitle = "Earthen",
@@ -2827,7 +2764,6 @@ NS.RegisterNamedMob(217225, {
         { "Status", "Killable" },
     },
     summary = [=[Machinist Protectors are earthen found in the Hall of Awakening in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 435465,
@@ -2846,7 +2782,7 @@ NS.RegisterNamedMob(217225, {
 -- === END: 217225 ===
 
 -- === ENTRY: 221199 ===
--- generated: 05c49ba82ee7
+-- generated: 9461e0930645
 NS.RegisterNamedMob(221199, {
     name = "Hungerer of the Deeps",
     subtitle = "Mistlurker",
@@ -2860,7 +2796,6 @@ NS.RegisterNamedMob(221199, {
         { "Status", "Killable" },
     },
     summary = [=[Hungerer of the Deeps is a mistlurker located in the Obsidian Hollow in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456835,
@@ -2906,7 +2841,7 @@ NS.RegisterNamedMob(221199, {
 -- === END: 221199 ===
 
 -- === ENTRY: 220285 ===
--- generated: d96b35ab7ea6
+-- generated: fea769128d62
 NS.RegisterNamedMob(220285, {
     name = "Lurker of the Deeps",
     subtitle = "Kraken",
@@ -2922,7 +2857,6 @@ NS.RegisterNamedMob(220285, {
     summary = [=[
         Lurker of the Deeps is a kraken located slightly northwest of Opportunity Point in the Ringing Deeps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458256,
@@ -2967,7 +2901,7 @@ NS.RegisterNamedMob(220285, {
 -- === END: 220285 ===
 
 -- === ENTRY: 220287 ===
--- generated: 46fe481a1316
+-- generated: 421856cbc62e
 NS.RegisterNamedMob(220287, {
     name = "Kelpmire",
     subtitle = "Fungal giant",
@@ -2981,7 +2915,6 @@ NS.RegisterNamedMob(220287, {
         { "Status", "Killable" },
     },
     summary = [=[Kelpmire is a fungal giant located at the Waterworks in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453709,
@@ -3017,7 +2950,7 @@ NS.RegisterNamedMob(220287, {
 -- === END: 220287 ===
 
 -- === ENTRY: 224918 ===
--- generated: e7e9a486c578
+-- generated: 8a8771daae29
 NS.RegisterNamedMob(224918, {
     name = "Haywire MEK IV",
     subtitle = "Crowd pummeler",
@@ -3031,7 +2964,6 @@ NS.RegisterNamedMob(224918, {
         { "Status", "Destroyable" },
     },
     summary = [=[Haywire MEK IV is a crowd pummeler located at Opportunity Point in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 463331,
@@ -3089,7 +3021,7 @@ NS.RegisterNamedMob(218967, {
 -- === END: 218967 ===
 
 -- === ENTRY: 234382 ===
--- generated: 4f900f61b650
+-- generated: f2fafc7de09c
 NS.RegisterNamedMob(234382, {
     name = "Maddended Eyestalk",
     subtitle = "Eye stalk",
@@ -3103,7 +3035,6 @@ NS.RegisterNamedMob(234382, {
         { "Status", "Killable" },
     },
     summary = [=[Maddended Eyestalk is an eye stalk located at the Writhing Fields in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1219617,
@@ -3131,7 +3062,7 @@ NS.RegisterNamedMob(234382, {
 -- === END: 234382 ===
 
 -- === ENTRY: 224607 ===
--- generated: dc9453c2e6ac
+-- generated: 6fe10f320edf
 NS.RegisterNamedMob(224607, {
     name = "Lashroom Ambusher",
     subtitle = "Lashroom",
@@ -3146,7 +3077,6 @@ NS.RegisterNamedMob(224607, {
         { "Status", "Killable" },
     },
     summary = [=[Lashroom Ambushers are lashrooms located at the Cataract River in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -3187,7 +3117,7 @@ NS.RegisterNamedMob(231712, {
 -- === END: 231712 ===
 
 -- === ENTRY: 215739 ===
--- generated: 1433d99148e9
+-- generated: e48b57c002d5
 NS.RegisterNamedMob(215739, {
     name = "Invasive Undercrawler",
     subtitle = "Undercrawler",
@@ -3202,7 +3132,6 @@ NS.RegisterNamedMob(215739, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Undercrawlers are undercrawlers located in the Warrens in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440372,
@@ -3269,7 +3198,7 @@ NS.RegisterNamedMob(224914, {
 -- === END: 224914 ===
 
 -- === ENTRY: 222720 ===
--- generated: f7e5881924a7
+-- generated: abb6a0051ba9
 NS.RegisterNamedMob(222720, {
     name = "Kiji the Stomper",
     subtitle = "Brutosaur",
@@ -3285,7 +3214,6 @@ NS.RegisterNamedMob(222720, {
     summary = [=[
         Kiji the Stomper is the worldsoul memory of a brutosaur located in the Ringing Deeps during Worldsoul Memory: Primal Predators event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454875,
@@ -3313,7 +3241,7 @@ NS.RegisterNamedMob(222720, {
 -- === END: 222720 ===
 
 -- === ENTRY: 222762 ===
--- generated: 626496a74648
+-- generated: dce412917ff7
 NS.RegisterNamedMob(222762, {
     name = "Flame Viscerator Ignes",
     subtitle = "Fire elemental",
@@ -3329,7 +3257,6 @@ NS.RegisterNamedMob(222762, {
     summary = [=[
         Flame Viscerator Ignes is the worldsoul memory of a fire elemental located in the Ringing Deeps during Worldsoul Memory: Elemental Fury event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455111,
@@ -3361,7 +3288,7 @@ NS.RegisterNamedMob(222762, {
 -- === END: 222762 ===
 
 -- === ENTRY: 227538 ===
--- generated: 4805c734d547
+-- generated: 2876ac29a259
 NS.RegisterNamedMob(227538, {
     name = "Ironhide Gazer",
     subtitle = "Basilisk",
@@ -3375,7 +3302,6 @@ NS.RegisterNamedMob(227538, {
         { "Status", "Killable" },
     },
     summary = [=[Ironhide Gazers are basilisks located in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374158,
@@ -3389,7 +3315,7 @@ NS.RegisterNamedMob(227538, {
 -- === END: 227538 ===
 
 -- === ENTRY: 206844 ===
--- generated: 710b002ba8be
+-- generated: 870bf8978045
 NS.RegisterNamedMob(206844, {
     name = "Oath-Eater",
     subtitle = "Tidal guardian",
@@ -3404,7 +3330,6 @@ NS.RegisterNamedMob(206844, {
         { "Status", "Killable" },
     },
     summary = [=[Oath-Eater is a tidal guardian located in the Shimmermist Falls in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452651,
@@ -3429,7 +3354,7 @@ NS.RegisterNamedMob(206844, {
 -- === END: 206844 ===
 
 -- === ENTRY: 214162 ===
--- generated: 8909266d3242
+-- generated: c8576818d276
 NS.RegisterNamedMob(214162, {
     name = "The Ringing Death",
     subtitle = "Bat",
@@ -3443,7 +3368,6 @@ NS.RegisterNamedMob(214162, {
         { "Status", "Killable" },
     },
     summary = [=[The Ringing Death is a bat located in Brunwin's Terrace in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 461869,
@@ -3477,7 +3401,7 @@ NS.RegisterNamedMob(214162, {
 -- === END: 214162 ===
 
 -- === ENTRY: 215233 ===
--- generated: 48908f48bbac
+-- generated: f134d6619f6c
 NS.RegisterNamedMob(215233, {
     name = "Urthgrafr Riftcaller",
     subtitle = "Cave giant",
@@ -3491,7 +3415,6 @@ NS.RegisterNamedMob(215233, {
         { "Status", "Killable" },
     },
     summary = [=[Urthgrafr Riftcaller is a cave giant located in Nibelgaz Mine in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378454,
@@ -3533,7 +3456,7 @@ NS.RegisterNamedMob(220390, {
 -- === END: 220390 ===
 
 -- === ENTRY: 215772 ===
--- generated: 8bcf99ac2ad2
+-- generated: caccc9c4bafa
 NS.RegisterNamedMob(215772, {
     name = "Queen Rickiticka",
     subtitle = "Undercrawler",
@@ -3549,7 +3472,6 @@ NS.RegisterNamedMob(215772, {
     summary = [=[
         Queen Rickiticka is the queen of the undercrawlers located in the Chittering Den in the Ringing Deeps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 447400,
@@ -3573,7 +3495,7 @@ NS.RegisterNamedMob(215772, {
 -- === END: 215772 ===
 
 -- === ENTRY: 220410 ===
--- generated: 9228b0e0ce2b
+-- generated: f268c730d225
 NS.RegisterNamedMob(220410, {
     name = "Oozemodius",
     subtitle = "Slime giant",
@@ -3587,7 +3509,6 @@ NS.RegisterNamedMob(220410, {
         { "Status", "Killable" },
     },
     summary = [=[Oozemodius is a slime giant located in the Fetid Grotto in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455915,
@@ -3615,7 +3536,7 @@ NS.RegisterNamedMob(220410, {
 -- === END: 220410 ===
 
 -- === ENTRY: supervisor_radlock ===
--- generated: 92a27d8ed18e
+-- generated: 5c6f2d5c1480
 NS.RegisterNamedMob("supervisor_radlock", {
     name = "Supervisor Radlock",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -3632,7 +3553,6 @@ NS.RegisterNamedMob("supervisor_radlock", {
     summary = [=[
         Supervisor Radlock is a goblin located in the Deepforge Golemworks in the Ringing Deeps. After an adventurer and Brinthe scouted him and the area, they later confronted him and defeated his shredder with golems, after which he escaped.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455052,
@@ -3651,7 +3571,7 @@ NS.RegisterNamedMob("supervisor_radlock", {
 -- === END: supervisor_radlock ===
 
 -- === ENTRY: 220273 ===
--- generated: da685dc4609b
+-- generated: f41fa20aa558
 NS.RegisterNamedMob(220273, {
     name = "Rampaging Blight",
     subtitle = "Skardyn",
@@ -3665,7 +3585,6 @@ NS.RegisterNamedMob(220273, {
         { "Status", "Killable" },
     },
     summary = [=[Rampaging Blight is a skardyn located in the Rumbling Wastes in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455975,
@@ -3701,7 +3620,7 @@ NS.RegisterNamedMob(220273, {
 -- === END: 220273 ===
 
 -- === ENTRY: 218251 ===
--- generated: 56800db71b54
+-- generated: 1170e7f53f5b
 NS.RegisterNamedMob(218251, {
     name = "Malfunctioning Railbot",
     subtitle = "Haulbot",
@@ -3716,7 +3635,6 @@ NS.RegisterNamedMob(218251, {
         { "Status", "Killable" },
     },
     summary = [=[Malfunctioning Railbots are haulbots located at the Ironhaul Station in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455380,
@@ -3734,7 +3652,7 @@ NS.RegisterNamedMob(218251, {
 -- === END: 218251 ===
 
 -- === ENTRY: 225390 ===
--- generated: 15287546ff51
+-- generated: 0df73ef004f9
 NS.RegisterNamedMob(225390, {
     name = "Risen Magma",
     subtitle = "Fire elemental",
@@ -3748,7 +3666,6 @@ NS.RegisterNamedMob(225390, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Magmas are fire elementals located at the Hallowfall Gate in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377923,
@@ -3809,7 +3726,7 @@ NS.RegisterNamedMob(219608, {
 -- === END: 219608 ===
 
 -- === ENTRY: 219605 ===
--- generated: 962879ec1300
+-- generated: 20eba7c372c9
 NS.RegisterNamedMob(219605, {
     name = "Peaceful Lashroom",
     subtitle = "Lashroom",
@@ -3823,7 +3740,6 @@ NS.RegisterNamedMob(219605, {
         { "Status", "Killable" },
     },
     summary = [=[Peaceful Lashrooms are lashrooms located in the Abyssal Excavation in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -3839,7 +3755,7 @@ NS.RegisterNamedMob(219605, {
 -- === END: 219605 ===
 
 -- === ENTRY: 222691 ===
--- generated: 53b48631aeca
+-- generated: e4e0e825031d
 NS.RegisterNamedMob(222691, {
     name = "Nalo'xic",
     subtitle = "Direhorn",
@@ -3855,7 +3771,6 @@ NS.RegisterNamedMob(222691, {
     summary = [=[
         Nalo'xic is the worldsoul memory of a direhorn located in the Ringing Deeps during Worldsoul Memory: Primal Predators event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454694,
@@ -3885,7 +3800,7 @@ NS.RegisterNamedMob(222691, {
 -- === END: 222691 ===
 
 -- === ENTRY: 222718 ===
--- generated: adf83e8a71fa
+-- generated: 087fe995b8d5
 NS.RegisterNamedMob(222718, {
     name = "Pterrordaxus",
     subtitle = "Pterrordax",
@@ -3901,7 +3816,6 @@ NS.RegisterNamedMob(222718, {
     summary = [=[
         Pterrordaxus is the worldsoul memory of a pterrordax located in the Ringing Deeps during Worldsoul Memory: Primal Predators event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454945,
@@ -3931,7 +3845,7 @@ NS.RegisterNamedMob(222718, {
 -- === END: 222718 ===
 
 -- === ENTRY: 222743 ===
--- generated: 831dc195d5df
+-- generated: cc1335879c06
 NS.RegisterNamedMob(222743, {
     name = "Oremex Flamebreaker",
     subtitle = "Core hound",
@@ -3947,7 +3861,6 @@ NS.RegisterNamedMob(222743, {
     summary = [=[
         Oremex Flamebreaker is the worldsoul memory of a core hound located in the Ringing Deeps during Worldsoul Memory: Elemental Fury event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455894,
@@ -3973,7 +3886,7 @@ NS.RegisterNamedMob(222743, {
 -- === END: 222743 ===
 
 -- === ENTRY: 226700 ===
--- generated: 72bbe0701825
+-- generated: 26daa500de36
 NS.RegisterNamedMob(226700, {
     name = "Mudstone Basilisk",
     subtitle = "Basilisk",
@@ -3987,7 +3900,6 @@ NS.RegisterNamedMob(226700, {
         { "Status", "Killable" },
     },
     summary = [=[Mudstone Basilisks are basilisks located in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374719,
@@ -4003,7 +3915,7 @@ NS.RegisterNamedMob(226700, {
 -- === END: 226700 ===
 
 -- === ENTRY: 220271 ===
--- generated: 42e690234ea0
+-- generated: 19137be05616
 NS.RegisterNamedMob(220271, {
     name = "Terror of the Forge",
     subtitle = "Deepstrider",
@@ -4017,7 +3929,6 @@ NS.RegisterNamedMob(220271, {
         { "Status", "Killable" },
     },
     summary = [=[The Terror of the Forge is a deepstrider located in the Earthenworks in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452442,
@@ -4046,7 +3957,7 @@ NS.RegisterNamedMob(220271, {
 -- === END: 220271 ===
 
 -- === ENTRY: 220241 ===
--- generated: 3d22abae05cf
+-- generated: 95118d77d201
 NS.RegisterNamedMob(220241, {
     name = "Rockgore",
     subtitle = "Jawcrawler",
@@ -4060,7 +3971,6 @@ NS.RegisterNamedMob(220241, {
         { "Status", "Alive" },
     },
     summary = [=[Rockgore is Brekk's pet jawcrawler, located in the Chittering Den in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449290,
@@ -4092,7 +4002,7 @@ NS.RegisterNamedMob(220241, {
 -- === END: 220241 ===
 
 -- === ENTRY: 220362 ===
--- generated: 3179b8afe695
+-- generated: 9991a6e3a3a8
 NS.RegisterNamedMob(220362, {
     name = "Smaragthr",
     subtitle = "Scorpid",
@@ -4106,7 +4016,6 @@ NS.RegisterNamedMob(220362, {
         { "Status", "Killable" },
     },
     summary = [=[Smaragthr is a scorpid located at Shadowvein Point in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456198,
@@ -4126,7 +4035,7 @@ NS.RegisterNamedMob(220362, {
 -- === END: 220362 ===
 
 -- === ENTRY: 213566 ===
--- generated: 4e89607b7c75
+-- generated: 7d8ba3c6abc0
 NS.RegisterNamedMob(213566, {
     name = "Skardyn Husk",
     subtitle = "Skardyn",
@@ -4141,7 +4050,6 @@ NS.RegisterNamedMob(213566, {
         { "Status", "Killable" },
     },
     summary = [=[Skardyn Husks are skardyn found in Taelloch in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456453,
@@ -4161,7 +4069,7 @@ NS.RegisterNamedMob(213566, {
 -- === END: 213566 ===
 
 -- === ENTRY: 232871 ===
--- generated: 78288543704f
+-- generated: a1cb238ced36
 NS.RegisterNamedMob(232871, {
     name = "Swarming Cogwalker",
     subtitle = "Cogwalker",
@@ -4176,7 +4084,6 @@ NS.RegisterNamedMob(232871, {
         { "Status", "Killable" },
     },
     summary = [=[Swarming Cogwalkers are cogwalkers located in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451732,
@@ -4217,7 +4124,7 @@ NS.RegisterNamedMob(216487, {
 -- === END: 216487 ===
 
 -- === ENTRY: 219148 ===
--- generated: a119fd4673fb
+-- generated: 1d9090d72c9b
 NS.RegisterNamedMob(219148, {
     name = "Skardyn Metamorphosis",
     subtitle = "Oozeling",
@@ -4231,7 +4138,6 @@ NS.RegisterNamedMob(219148, {
         { "Status", "Killable" },
     },
     summary = [=[Skardyn Metamorphosis are oozelings found in the Hall of Awakening in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 438803,
@@ -4250,7 +4156,7 @@ NS.RegisterNamedMob(219148, {
 -- === END: 219148 ===
 
 -- === ENTRY: 220275 ===
--- generated: 29ae43b17d72
+-- generated: 2180f26b391c
 NS.RegisterNamedMob(220275, {
     name = "King Splash",
     subtitle = "Skipper",
@@ -4265,7 +4171,6 @@ NS.RegisterNamedMob(220275, {
         { "Status", "Killable" },
     },
     summary = [=[King Splash is a skipper located at Shimmermist Falls in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456780,
@@ -4300,7 +4205,7 @@ NS.RegisterNamedMob(220275, {
 -- === END: 220275 ===
 
 -- === ENTRY: 221217 ===
--- generated: 143792e555ca
+-- generated: 0fa0154cd5a3
 NS.RegisterNamedMob(221217, {
     name = "Spore-infused Shalewing",
     subtitle = "Shalewing",
@@ -4316,7 +4221,6 @@ NS.RegisterNamedMob(221217, {
     summary = [=[
         Spore-infused Shalewing is a shalewing in the Ringing Deeps. It flies around in a large circle in the Obsidian Hollow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456861,
@@ -4353,7 +4257,7 @@ NS.RegisterNamedMob(221217, {
 -- === END: 221217 ===
 
 -- === ENTRY: 225389 ===
--- generated: eba0e34dfe78
+-- generated: d164b6ba58f2
 NS.RegisterNamedMob(225389, {
     name = "Slag Bubble",
     subtitle = "Ooze",
@@ -4367,7 +4271,6 @@ NS.RegisterNamedMob(225389, {
         { "Status", "Killable" },
     },
     summary = [=[Slag Bubbles are oozes located at the Hallowfall Gate in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370042,
@@ -4407,7 +4310,7 @@ NS.RegisterNamedMob(220615, {
 -- === END: 220615 ===
 
 -- === ENTRY: 223416 ===
--- generated: c5f09b19b5ed
+-- generated: a285285dde19
 NS.RegisterNamedMob(223416, {
     name = "Tainted Fragment",
     subtitle = "Geode",
@@ -4421,7 +4324,6 @@ NS.RegisterNamedMob(223416, {
         { "Status", "Killable" },
     },
     summary = [=[Tainted Fragments are geodes located at Taelloch in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 430238,
@@ -4439,7 +4341,7 @@ NS.RegisterNamedMob(223416, {
 -- === END: 223416 ===
 
 -- === ENTRY: 224818 ===
--- generated: b905e5ce3fc5
+-- generated: 7e89fb16529a
 NS.RegisterNamedMob(224818, {
     name = "Stoneborn Colossus",
     subtitle = "Earth elemental",
@@ -4453,7 +4355,6 @@ NS.RegisterNamedMob(224818, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneborn Colossi are earth elementals located in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454864,
@@ -4501,7 +4402,7 @@ NS.RegisterNamedMob(212885, {
 -- === END: 212885 ===
 
 -- === ENTRY: 219799 ===
--- generated: 4ad0cf27e0f0
+-- generated: 4472ef7ec932
 NS.RegisterNamedMob(219799, {
     name = "Sweetsnuffler",
     subtitle = "Mole",
@@ -4517,7 +4418,6 @@ NS.RegisterNamedMob(219799, {
     summary = [=[
         Sweetsnufflers are moles located at Brunwin's Terrace in the Ringing Deeps. They have a nose for sweets and greedy claws for everything else. They appear to like cinderbrew.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450188,
@@ -4540,7 +4440,7 @@ NS.RegisterNamedMob(219799, {
 -- === END: 219799 ===
 
 -- === ENTRY: 222682 ===
--- generated: 1c9f07ab835c
+-- generated: b00750ade6c1
 NS.RegisterNamedMob(222682, {
     name = "Clawmother Tengi",
     subtitle = "Ravasaur",
@@ -4556,7 +4456,6 @@ NS.RegisterNamedMob(222682, {
     summary = [=[
         Clawmother Tengi is the worldsoul memory of a ravasaur located in the Ringing Deeps during Worldsoul Memory: Primal Predators event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454625,
@@ -4584,7 +4483,7 @@ NS.RegisterNamedMob(222682, {
 -- === END: 222682 ===
 
 -- === ENTRY: 222690 ===
--- generated: 34f2a2376ded
+-- generated: b21a0345c453
 NS.RegisterNamedMob(222690, {
     name = "Tor'go",
     subtitle = "Devilsaur",
@@ -4600,7 +4499,6 @@ NS.RegisterNamedMob(222690, {
     summary = [=[
         Tor'go is the worldsoul memory of a devilsaur located in the Ringing Deeps during Worldsoul Memory: Primal Predators event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454596,
@@ -4628,7 +4526,7 @@ NS.RegisterNamedMob(222690, {
 -- === END: 222690 ===
 
 -- === ENTRY: 226397 ===
--- generated: 773414753c24
+-- generated: efd704ebed32
 NS.RegisterNamedMob(226397, {
     name = "Rockslab Basilisk",
     subtitle = "Basilisk",
@@ -4642,7 +4540,6 @@ NS.RegisterNamedMob(226397, {
         { "Status", "Killable" },
     },
     summary = [=[Rockslab Basilisks are basilisks located in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374719,
@@ -4658,7 +4555,7 @@ NS.RegisterNamedMob(226397, {
 -- === END: 226397 ===
 
 -- === ENTRY: 220270 ===
--- generated: 9622483af9cd
+-- generated: 67bdcd2d6b4b
 NS.RegisterNamedMob(220270, {
     name = "Zilthara",
     subtitle = "Basilisk",
@@ -4672,7 +4569,6 @@ NS.RegisterNamedMob(220270, {
         { "Status", "Killable" },
     },
     summary = [=[Zilthara is a basilisk located near the Earthenworks in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452912,
@@ -4706,7 +4602,7 @@ NS.RegisterNamedMob(220270, {
 -- === END: 220270 ===
 
 -- === ENTRY: 220385 ===
--- generated: b42ce80ae4b2
+-- generated: 281e38c53ee9
 NS.RegisterNamedMob(220385, {
     name = "Boss Whiskerlash",
     subtitle = "Kobold · Glumtooth Gang",
@@ -4723,7 +4619,6 @@ NS.RegisterNamedMob(220385, {
     summary = [=[
         Boss Whiskerlash is a kobold located in the Chittering Den in the Ringing Deeps. He has three undercrawler pets, Bileweb, Rankfang, and Kriksi.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424328,
@@ -4754,7 +4649,7 @@ NS.RegisterNamedMob(220385, {
 -- === END: 220385 ===
 
 -- === ENTRY: 212993 ===
--- generated: aa24bea4bdc5
+-- generated: 846d55a4f802
 NS.RegisterNamedMob(212993, {
     name = "Torchsnarl",
     subtitle = "Swolbold",
@@ -4771,7 +4666,6 @@ NS.RegisterNamedMob(212993, {
     summary = [=[
         Torchsnarl is a swolbold located in the Ringing Deeps. One of The Candle King's enforcers, Torchsnarl held sway over the Warrens and took vicious pleasure in oppressing dissent. After being defeated by an adventurer sent by Skitter, he runs away and is later encountered in Darkflame Cleft. He is presumably the leader of the Waxtail kobolds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426619,
@@ -4796,7 +4690,7 @@ NS.RegisterNamedMob(212993, {
 -- === END: 212993 ===
 
 -- === ENTRY: 223263 ===
--- generated: 1511f126b9b4
+-- generated: 3cc3b0fe172b
 NS.RegisterNamedMob(223263, {
     name = "Supervisor Varric",
     subtitle = "Earthen",
@@ -4811,7 +4705,6 @@ NS.RegisterNamedMob(223263, {
         { "Status", "Killable" },
     },
     summary = [=[Supervisor Varric is an earthen fought in the Earthenworks in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445781,
@@ -4855,7 +4748,7 @@ NS.RegisterNamedMob(223414, {
 -- === END: 223414 ===
 
 -- === ENTRY: 223911 ===
--- generated: 64ab7dd10d33
+-- generated: 38b6abf41f47
 NS.RegisterNamedMob(223911, {
     name = "Zealot's Guardbot",
     subtitle = "Haulbot",
@@ -4869,7 +4762,6 @@ NS.RegisterNamedMob(223911, {
         { "Status", "Killable" },
     },
     summary = [=[Zealot's Guardbots are haulbots found in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455380,
@@ -4883,7 +4775,7 @@ NS.RegisterNamedMob(223911, {
 -- === END: 223911 ===
 
 -- === ENTRY: 223904 ===
--- generated: 653e083fce38
+-- generated: bb6a262632b2
 NS.RegisterNamedMob(223904, {
     name = "Zealous Ironguard",
     subtitle = "Ironstrider",
@@ -4897,7 +4789,6 @@ NS.RegisterNamedMob(223904, {
         { "Status", "Killable" },
     },
     summary = [=[Zealous Ironguard are ironstriders found in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452009,
@@ -4947,7 +4838,7 @@ NS.RegisterNamedMob(217299, {
 -- === END: 217299 ===
 
 -- === ENTRY: 217200 ===
--- generated: 9b7bb412c30d
+-- generated: b0c1b6ce3ac5
 NS.RegisterNamedMob(217200, {
     name = "Void Crystal Monstrosity",
     subtitle = "Golem",
@@ -4962,7 +4853,6 @@ NS.RegisterNamedMob(217200, {
         { "Status", "Killable" },
     },
     summary = [=[Void Crystal Monstrosity is a golem found in the Hall of Awakening in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456101,
@@ -4981,7 +4871,7 @@ NS.RegisterNamedMob(217200, {
 -- === END: 217200 ===
 
 -- === ENTRY: 220268 ===
--- generated: cadef2816a0d
+-- generated: b132f2c5473b
 NS.RegisterNamedMob(220268, {
     name = "Trungal",
     subtitle = "Lashroom",
@@ -4997,7 +4887,6 @@ NS.RegisterNamedMob(220268, {
     summary = [=[
         Trungal is a lashroom located in the Chittering Den in the Ringing Deeps. It can only be attacked after killing all of the Roots of Trungal in and around the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453242,
@@ -5037,7 +4926,7 @@ NS.RegisterNamedMob(220268, {
 -- === END: 220268 ===
 
 -- === ENTRY: 215813 ===
--- generated: d5b8c7b4db5c
+-- generated: a1377ff4044f
 NS.RegisterNamedMob(215813, {
     name = "Verdant Hulk",
     subtitle = "Genesaur",
@@ -5051,7 +4940,6 @@ NS.RegisterNamedMob(215813, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Hulk is a genesaur located in the Living Grotto in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452730,
@@ -5071,7 +4959,7 @@ NS.RegisterNamedMob(215813, {
 -- === END: 215813 ===
 
 -- === ENTRY: 215077 ===
--- generated: fdaae5411cc2
+-- generated: 551ae678ba3d
 NS.RegisterNamedMob(215077, {
     name = "Wickbreaker",
     subtitle = "Fire elemental",
@@ -5087,7 +4975,6 @@ NS.RegisterNamedMob(215077, {
     summary = [=[
         Wickbreaker is a fire elemental located at the Lost Mines in the Ringing Deeps during the quest Retaking the Mines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368983,
@@ -5107,7 +4994,7 @@ NS.RegisterNamedMob(215077, {
 -- === END: 215077 ===
 
 -- === ENTRY: 219788 ===
--- generated: 145ec6ceb9e3
+-- generated: ea625e6fb6ea
 NS.RegisterNamedMob(219788, {
     name = "Waterworks Gem-Thief",
     subtitle = "Kobold",
@@ -5121,7 +5008,6 @@ NS.RegisterNamedMob(219788, {
         { "Status", "Killable" },
     },
     summary = [=[Waterworks Gem-Thieves are kobolds located in the Waterworks in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432135,
@@ -5155,7 +5041,7 @@ NS.RegisterNamedMob(219788, {
 -- === END: 219788 ===
 
 -- === ENTRY: 215792 ===
--- generated: a6c0578bf87c
+-- generated: 105c366ea0cb
 NS.RegisterNamedMob(215792, {
     name = "Vigorous Lashroom",
     subtitle = "Lashroom",
@@ -5170,7 +5056,6 @@ NS.RegisterNamedMob(215792, {
         { "Status", "Killable" },
     },
     summary = [=[Vigorous Lashrooms are lashrooms located in the Living Grotto in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,

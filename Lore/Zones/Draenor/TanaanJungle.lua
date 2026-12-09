@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 89695 ===
--- generated: 0cc122d79a5c
+-- generated: e06861b31d50
 NS.RegisterNamedMob(89695, {
     name = "Blackfang Savage",
     subtitle = "Saberon · Blackfang tribe",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(89695, {
         { "Status", "Killable" },
     },
     summary = [=[Blackfang Savages are saberon located in Fang'rila in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bone Cleaver",
@@ -36,7 +35,7 @@ NS.RegisterNamedMob(89695, {
 -- === END: 89695 ===
 
 -- === ENTRY: 92766 ===
--- generated: 3eefe347218b
+-- generated: c9b22d6b1f51
 NS.RegisterNamedMob(92766, {
     name = "Akrrilo",
     subtitle = "Saberon · Blackfang tribe",
@@ -55,7 +54,6 @@ NS.RegisterNamedMob(92766, {
 
         The Minor Blackfang Challenge Totem will summon him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128044,
@@ -83,7 +81,7 @@ NS.RegisterNamedMob(92766, {
 -- === END: 92766 ===
 
 -- === ENTRY: 92481 ===
--- generated: 1d48860ff39d
+-- generated: 230cb5463f88
 NS.RegisterNamedMob(92481, {
     name = "Blackfang Shaman",
     subtitle = "Saberon · Blackfang tribe",
@@ -98,7 +96,6 @@ NS.RegisterNamedMob(92481, {
         { "Status", "Killable" },
     },
     summary = [=[Blackfang Shaman are saberon located in Fang'rila in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174769,
@@ -129,7 +126,7 @@ NS.RegisterNamedMob(92481, {
 -- === END: 92481 ===
 
 -- === ENTRY: 90884 ===
--- generated: f94423f1fb85
+-- generated: c6b126cce5ef
 NS.RegisterNamedMob(90884, {
     name = "Bilkor the Thrower",
     subtitle = "Orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -144,7 +141,6 @@ NS.RegisterNamedMob(90884, {
         { "Status", "Killable" },
     },
     summary = [=[Bilkor the Thrower is an orc located at Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158665,
@@ -186,7 +182,7 @@ NS.RegisterNamedMob(90884, {
 -- === END: 90884 ===
 
 -- === ENTRY: 91871 ===
--- generated: 441f91a304ee
+-- generated: 883e950468ef
 NS.RegisterNamedMob(91871, {
     name = "Argosh the Destroyer",
     subtitle = "Abyssal · Burning Legion",
@@ -201,7 +197,6 @@ NS.RegisterNamedMob(91871, {
         { "Status", "Killable" },
     },
     summary = [=[Argosh the Destroyer is an abyssal located at The Felblight in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183419,
@@ -228,7 +223,7 @@ NS.RegisterNamedMob(91871, {
 -- === END: 91871 ===
 
 -- === ENTRY: 93229 ===
--- generated: 9392d93a1193
+-- generated: 2148a2254620
 NS.RegisterNamedMob(93229, {
     name = "Fel Rangari Anaara",
     subtitle = "Man'ari eredar · Sargerei",
@@ -247,7 +242,6 @@ NS.RegisterNamedMob(93229, {
 
         She is intended as a hunter challenge and will severely injure anyone else that attacks with her Deadly Shot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184640,
@@ -336,7 +330,7 @@ NS.RegisterNamedMob(95187, {
 -- === END: 95187 ===
 
 -- === ENTRY: 91301 ===
--- generated: 7c6daa079b9c
+-- generated: 214dd1b7548d
 NS.RegisterNamedMob(91301, {
     name = "Bleeding Globule",
     subtitle = "Ooze",
@@ -350,7 +344,6 @@ NS.RegisterNamedMob(91301, {
         { "Status", "Killable" },
     },
     summary = [=[Bleeding Globules are oozes located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185017,
@@ -368,7 +361,7 @@ NS.RegisterNamedMob(91301, {
 -- === END: 91301 ===
 
 -- === ENTRY: 92596 ===
--- generated: bd89fbc4899e
+-- generated: d162574fe1dd
 NS.RegisterNamedMob(92596, {
     name = "Bleeding Hollow Herbalist",
     subtitle = "Orc · alternate Bleeding Hollow clan",
@@ -383,7 +376,6 @@ NS.RegisterNamedMob(92596, {
         { "Status", "Killable" },
     },
     summary = [=[Bleeding Hollow Herbalists are orcs located in Stygana Cavern in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Funnel",
@@ -414,7 +406,7 @@ NS.RegisterNamedMob(92596, {
 -- === END: 92596 ===
 
 -- === ENTRY: 92552 ===
--- generated: f25802accb8e
+-- generated: 97c122486733
 NS.RegisterNamedMob(92552, {
     name = "Belgork",
     subtitle = "Orc · Grom'kar, alternate Blackrock clan, Iron Horde",
@@ -431,7 +423,6 @@ NS.RegisterNamedMob(92552, {
     summary = [=[
         Belgork is a Grom'kar officer attempting to keep Ironmonger's Hold in Tanaan Jungle clear of Thromma the Gutslicer's Pale orcs. He is guarded by two Grom'kar Bulwarks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Intimidate",
@@ -480,7 +471,7 @@ NS.RegisterNamedMob(92552, {
 -- === END: 92552 ===
 
 -- === ENTRY: 89706 ===
--- generated: 338c79126f70
+-- generated: f981d92ea547
 NS.RegisterNamedMob(89706, {
     name = "Bleeding Hollow Brute",
     subtitle = "Dire orc · alternate Bleeding Hollow clan",
@@ -495,7 +486,6 @@ NS.RegisterNamedMob(89706, {
         { "Status", "Killable" },
     },
     summary = [=[Bleeding Hollow Brutes are dire orcs located in Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188784,
@@ -573,7 +563,7 @@ NS.RegisterNamedMob(92657, {
 -- === END: 92657 ===
 
 -- === ENTRY: 92465 ===
--- generated: fab048a00d4c
+-- generated: a50a8e101050
 NS.RegisterNamedMob(92465, {
     name = "The Blackfang",
     subtitle = "Saberon · Blackfang tribe",
@@ -590,7 +580,6 @@ NS.RegisterNamedMob(92465, {
     summary = [=[
         The Blackfang is the saberon leader of the Blackfang tribe, located at Fang'rila in the Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183960,
@@ -615,7 +604,7 @@ NS.RegisterNamedMob(92465, {
 -- === END: 92465 ===
 
 -- === ENTRY: 89747 ===
--- generated: ff6bb6c57cdc
+-- generated: 688f96a53894
 NS.RegisterNamedMob(89747, {
     name = "Blackfang Hunter",
     subtitle = "Saberon · Blackfang tribe",
@@ -630,7 +619,6 @@ NS.RegisterNamedMob(89747, {
         { "Status", "Killable" },
     },
     summary = [=[Blackfang Hunters are saberon located in Fang'rila in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shredding Net",
@@ -673,7 +661,7 @@ NS.RegisterNamedMob(95181, {
 -- === END: 95181 ===
 
 -- === ENTRY: 92466 ===
--- generated: a7165baa82e8
+-- generated: 757c44d24e22
 NS.RegisterNamedMob(92466, {
     name = "Blackfang Prowler",
     subtitle = "Saberon · Blackfang tribe",
@@ -689,7 +677,6 @@ NS.RegisterNamedMob(92466, {
         { "Status", "Killable" },
     },
     summary = [=[Blackfang Prowlers are saberon located in Fang'rila in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rending Claws",
@@ -708,7 +695,7 @@ NS.RegisterNamedMob(92466, {
 -- === END: 92466 ===
 
 -- === ENTRY: 89703 ===
--- generated: b02a8f6b5efe
+-- generated: e3376c23372b
 NS.RegisterNamedMob(89703, {
     name = "Bleeding Hollow Cabalist",
     subtitle = "Orc · alternate Bleeding Hollow clan",
@@ -724,7 +711,6 @@ NS.RegisterNamedMob(89703, {
         { "Status", "Killable" },
     },
     summary = [=[Bleeding Hollow Cabalists are orcs located in Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Funnel",
@@ -767,7 +753,7 @@ NS.RegisterNamedMob(89703, {
 -- === END: 89703 ===
 
 -- === ENTRY: 92981 ===
--- generated: 5afde37fb8ca
+-- generated: 6f9659e85caf
 NS.RegisterNamedMob(92981, {
     name = "Adolescent Thundertail",
     subtitle = "Riverbeast",
@@ -781,7 +767,6 @@ NS.RegisterNamedMob(92981, {
         { "Status", "Killable" },
     },
     summary = [=[Adolescent Thundertails are small riverbeasts found at the Thundertail Wallow in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -803,7 +788,7 @@ NS.RegisterNamedMob(92981, {
 -- === END: 92981 ===
 
 -- === ENTRY: 91230 ===
--- generated: 1feea76f26a6
+-- generated: d5f7df321289
 NS.RegisterNamedMob(91230, {
     name = "Cloaked Shadowraider",
     subtitle = "Arakkoa · alternate Shadow Council",
@@ -818,7 +803,6 @@ NS.RegisterNamedMob(91230, {
         { "Location", "Tanaan Jungle" },
     },
     summary = [=[Cloaked Shadowraiders are arakkoa located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -841,7 +825,7 @@ NS.RegisterNamedMob(91230, {
 -- === END: 91230 ===
 
 -- === ENTRY: 90434 ===
--- generated: ac9052b190ed
+-- generated: 67e5c4375e30
 NS.RegisterNamedMob(90434, {
     name = "Ceraxas",
     subtitle = "Fel wolf",
@@ -857,7 +841,6 @@ NS.RegisterNamedMob(90434, {
     summary = [=[
         Ceraxas is a fel wolf located at the Temple of Sha'naar in Tanaan Jungle. Killing her causes Abandoned Fel Pup to appear nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183303,
@@ -892,7 +875,7 @@ NS.RegisterNamedMob(90434, {
 -- === END: 90434 ===
 
 -- === ENTRY: 91093 ===
--- generated: 21f19927250b
+-- generated: 8723a3cf8f27
 NS.RegisterNamedMob(91093, {
     name = "Bramblefell",
     subtitle = "Draenor ancient",
@@ -906,7 +889,6 @@ NS.RegisterNamedMob(91093, {
         { "Status", "Killable" },
     },
     summary = [=[Bramblefell is a draenor ancient located at Zorammarsh in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175480,
@@ -957,7 +939,7 @@ NS.RegisterNamedMob(93607, {
 -- === END: 93607 ===
 
 -- === ENTRY: 93084 ===
--- generated: e6dffd5cac2b
+-- generated: fc553f06a9fc
 NS.RegisterNamedMob(93084, {
     name = "Blood Globule",
     subtitle = "Ooze",
@@ -974,7 +956,6 @@ NS.RegisterNamedMob(93084, {
     summary = [=[
         Blood Globules are oozelings located in Tanaan Jungle and in alternate Hellfire Citadel as a part of the Kilrogg Deadeye encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Surge",
@@ -987,7 +968,7 @@ NS.RegisterNamedMob(93084, {
 -- === END: 93084 ===
 
 -- === ENTRY: 90210 ===
--- generated: 6edfa812f3a8
+-- generated: 9101087304e2
 NS.RegisterNamedMob(90210, {
     name = "Bleeding Hollow Scavenger",
     subtitle = "Orc · alternate Bleeding Hollow clan",
@@ -1005,7 +986,6 @@ NS.RegisterNamedMob(90210, {
     summary = [=[
         Bleeding Hollow Scavengers are orcs located in Stygana Cavern, the unnamed port in eastern Tanaan Jungle, and the unnamed settlement past the alternate Dark Portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163586,
@@ -1044,7 +1024,7 @@ NS.RegisterNamedMob(90210, {
 -- === END: 90210 ===
 
 -- === ENTRY: 90519 ===
--- generated: b7e18921e53a
+-- generated: 0e4d5c146b9a
 NS.RegisterNamedMob(90519, {
     name = "Cindral the Wildfire",
     subtitle = "Fire fury",
@@ -1060,7 +1040,6 @@ NS.RegisterNamedMob(90519, {
     summary = [=[
         Cindral the Wildfire is a fire fury is appears after all the Remnants of Cindral are killed off in the Ironhold Harbor's forge area of Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167353,
@@ -1094,7 +1073,7 @@ NS.RegisterNamedMob(90519, {
 -- === END: 90519 ===
 
 -- === ENTRY: 89699 ===
--- generated: d1883381bfc8
+-- generated: 93d161d575d8
 NS.RegisterNamedMob(89699, {
     name = "Bleeding Hollow Hunter",
     subtitle = "Orc · alternate Bleeding Hollow clan",
@@ -1110,7 +1089,6 @@ NS.RegisterNamedMob(89699, {
         { "Status", "Killable" },
     },
     summary = [=[Bleeding Hollow Hunters are orcs located in Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting",
@@ -1151,7 +1129,7 @@ NS.RegisterNamedMob(89699, {
 -- === END: 89699 ===
 
 -- === ENTRY: 89705 ===
--- generated: 9c3465147419
+-- generated: dd6bc8dcb00b
 NS.RegisterNamedMob(89705, {
     name = "Bleeding Hollow Impaler",
     subtitle = "Orc · alternate Bleeding Hollow clan",
@@ -1166,7 +1144,6 @@ NS.RegisterNamedMob(89705, {
         { "Status", "Killable" },
     },
     summary = [=[Bleeding Hollow Impalers are orcs located in Zeth'Gol and Stygana Cavern in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sanguinary Stab",
@@ -1210,7 +1187,7 @@ NS.RegisterNamedMob(89705, {
 -- === END: 89705 ===
 
 -- === ENTRY: 90211 ===
--- generated: b86b22c20210
+-- generated: 3717389c8175
 NS.RegisterNamedMob(90211, {
     name = "Bleeding Hollow Looter",
     subtitle = "Orc · alternate Bleeding Hollow clan",
@@ -1226,7 +1203,6 @@ NS.RegisterNamedMob(90211, {
         { "Status", "Killable" },
     },
     summary = [=[Bleeding Hollow Looters are orcs located in Heartblood in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184399,
@@ -1247,7 +1223,7 @@ NS.RegisterNamedMob(90211, {
 -- === END: 90211 ===
 
 -- === ENTRY: 80401 ===
--- generated: f53a513c0551
+-- generated: 7ffbc43cbebc
 NS.RegisterNamedMob(80401, {
     name = "Child of Keravnos",
     subtitle = "Hydra",
@@ -1261,7 +1237,6 @@ NS.RegisterNamedMob(80401, {
         { "Status", "Killable" },
     },
     summary = [=[Children of Keravnos are hydras located in Zorammarsh in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162908,
@@ -1275,7 +1250,7 @@ NS.RegisterNamedMob(80401, {
 -- === END: 80401 ===
 
 -- === ENTRY: 92532 ===
--- generated: 5e99ab896950
+-- generated: 6a2c408f80f4
 NS.RegisterNamedMob(92532, {
     name = "Cave Spider",
     subtitle = "Spider",
@@ -1289,7 +1264,6 @@ NS.RegisterNamedMob(92532, {
         { "Status", "Killable" },
     },
     summary = [=[Cave Spiders are spiders summoned by Pale Spidermasters in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165669,
@@ -1310,7 +1284,7 @@ NS.RegisterNamedMob(92532, {
 -- === END: 92532 ===
 
 -- === ENTRY: 89741 ===
--- generated: e944e0ffec25
+-- generated: a851e3d03b90
 NS.RegisterNamedMob(89741, {
     name = "Bloodfang Ravager",
     subtitle = "Ravager",
@@ -1324,7 +1298,6 @@ NS.RegisterNamedMob(89741, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfang Ravagers are ravagers located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162951,
@@ -1406,7 +1379,7 @@ NS.RegisterNamedMob(88998, {
 -- === END: 88998 ===
 
 -- === ENTRY: 89789 ===
--- generated: 5594ec306714
+-- generated: fad3de8cb156
 NS.RegisterNamedMob(89789, {
     name = "Bloodfang Swarmer",
     subtitle = "Ravager wasp",
@@ -1420,7 +1393,6 @@ NS.RegisterNamedMob(89789, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfang Swarmers are ravager wasps found at the Thornmire in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167130,
@@ -1452,7 +1424,7 @@ NS.RegisterNamedMob(89789, {
 -- === END: 89789 ===
 
 -- === ENTRY: 91050 ===
--- generated: f2aa4a2076ec
+-- generated: 46008ce7b3c1
 NS.RegisterNamedMob(91050, {
     name = "Canopy Axebeak",
     subtitle = "Axebeak",
@@ -1466,7 +1438,6 @@ NS.RegisterNamedMob(91050, {
         { "Status", "Killable" },
     },
     summary = [=[Canopy Axebeaks are axebeaks found at the Rainfern Basin in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171183,
@@ -1509,7 +1480,7 @@ NS.RegisterNamedMob(50486, {
 -- === END: 50486 ===
 
 -- === ENTRY: 93585 ===
--- generated: e316fb0fd9cd
+-- generated: 9e5745c69826
 NS.RegisterNamedMob(93585, {
     name = "Blood Droplet",
     subtitle = "Ooze",
@@ -1525,7 +1496,6 @@ NS.RegisterNamedMob(93585, {
     summary = [=[
         Blood Droplets are oozes summoned by the Remnant of the Blood Moon at Zeth'Gol in Tanaan Jungle and the Living Growth at the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185017,
@@ -1539,7 +1509,7 @@ NS.RegisterNamedMob(93585, {
 -- === END: 93585 ===
 
 -- === ENTRY: 92647 ===
--- generated: 640eb87ab4a5
+-- generated: 580f9f9997f8
 NS.RegisterNamedMob(92647, {
     name = "Felsmith Damorka",
     subtitle = "Fel orc · Iron Horde",
@@ -1554,7 +1524,6 @@ NS.RegisterNamedMob(92647, {
         { "Status", "Killable" },
     },
     summary = [=[Felsmith Damorka is a fel orc located at the Fel Forge in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188486,
@@ -1626,7 +1595,7 @@ NS.RegisterNamedMob(92876, {
 -- === END: 92876 ===
 
 -- === ENTRY: 107553 ===
--- generated: 41fdcf4fea60
+-- generated: 04c1ba1e93e5
 NS.RegisterNamedMob(107553, {
     name = "Deranged Iron Engineer",
     subtitle = "Orc · Iron Horde",
@@ -1643,7 +1612,6 @@ NS.RegisterNamedMob(107553, {
     summary = [=[
         Deranged Iron Engineers are orcs that is located at the alternate Hellfire Citadel in Tanaan Jungle. Two of them are guarding the War-Iron Axebeak from being tamed by hunters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213500,
@@ -1657,7 +1625,7 @@ NS.RegisterNamedMob(107553, {
 -- === END: 107553 ===
 
 -- === ENTRY: 83441 ===
--- generated: 9e1167d90c83
+-- generated: 2e32d443f5b8
 NS.RegisterNamedMob(83441, {
     name = "Cluster Bomb Palette",
     subtitle = "Bomb",
@@ -1672,7 +1640,6 @@ NS.RegisterNamedMob(83441, {
     summary = [=[
         Cluster Bomb Palettes are located in Blackrock Quarry in Tanaan Jungle during the Assault on the Dark Portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167180,
@@ -1686,7 +1653,7 @@ NS.RegisterNamedMob(83441, {
 -- === END: 83441 ===
 
 -- === ENTRY: 90265 ===
--- generated: 84c0d3fdade8
+-- generated: 0357aa92dbf0
 NS.RegisterNamedMob(90265, {
     name = "Corrupted Sentry",
     subtitle = "Apexis guardian",
@@ -1700,7 +1667,6 @@ NS.RegisterNamedMob(90265, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Sentries are fel-corrupted Apexis guardians located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energy Arc",
@@ -1717,7 +1683,7 @@ NS.RegisterNamedMob(90265, {
 -- === END: 90265 ===
 
 -- === ENTRY: 93285 ===
--- generated: 8ee3a218d7b8
+-- generated: 8a0f6389564b
 NS.RegisterNamedMob(93285, {
     name = "Crazed Outcast Servant",
     subtitle = "Arakkoa",
@@ -1733,7 +1699,6 @@ NS.RegisterNamedMob(93285, {
     summary = [=[
         Crazed Outcast Servants are cursed arakkoa located in the Hidden Marsh Ruins in Zorammarsh. They were the servants of an expeditionary group led by Adherent Exhumers in Tanaan Jungle. The group finally discovered the lost Shrine of the Blazing Crusader, only to be slaughtered upon opening it by Kris'kar the Unredeemed. These survivors became crazed by the experience and will stop anyone who attempts to reach the Crusader's shrine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159245,
@@ -1765,7 +1730,7 @@ NS.RegisterNamedMob(93285, {
 -- === END: 93285 ===
 
 -- === ENTRY: 92513 ===
--- generated: a3f8593be2ca
+-- generated: 0930292aad85
 NS.RegisterNamedMob(92513, {
     name = "Daggerfish Hunter",
     subtitle = "Grouper",
@@ -1779,7 +1744,6 @@ NS.RegisterNamedMob(92513, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerfish Hunters are groupers located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170373,
@@ -1815,7 +1779,7 @@ NS.RegisterNamedMob(89689, {
 -- === END: 89689 ===
 
 -- === ENTRY: 89791 ===
--- generated: 382b5fd88d09
+-- generated: 0bcbbe41dc52
 NS.RegisterNamedMob(89791, {
     name = "Demonfang Crawler",
     subtitle = "Fel spider",
@@ -1829,7 +1793,6 @@ NS.RegisterNamedMob(89791, {
         { "Status", "Killable" },
     },
     summary = [=[Demonfang Crawlers are fel spiders located in the Felblight in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165669,
@@ -1874,7 +1837,7 @@ NS.RegisterNamedMob(92875, {
 -- === END: 92875 ===
 
 -- === ENTRY: 92745 ===
--- generated: eecde01b1ad8
+-- generated: b363d987e04e
 NS.RegisterNamedMob(92745, {
     name = "Demonfang Larva",
     subtitle = "Larva",
@@ -1890,7 +1853,6 @@ NS.RegisterNamedMob(92745, {
     summary = [=[
         Demonfang Larvae are larvae that spawn from the corpses of Rotting Diretusks in the Felblight in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174152,
@@ -1934,7 +1896,7 @@ NS.RegisterNamedMob(92576, {
 -- === END: 92576 ===
 
 -- === ENTRY: 92010 ===
--- generated: 2d156b301a22
+-- generated: f7ceac0f899d
 NS.RegisterNamedMob(92010, {
     name = "Cyrukh",
     subtitle = "Named Creature",
@@ -1948,7 +1910,6 @@ NS.RegisterNamedMob(92010, {
     summary = [=[
         Cyrukh is an elemental lord that has been empowered by alternate Gul'dan and the Cipher of Damnation, driving it insane. Gul'dan intends to use Cyrukh to sever the link between the elements and alternate Draenor, something that his main timeline counterpart succeeded in.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Rain",
@@ -1987,7 +1948,7 @@ NS.RegisterNamedMob(92010, {
 -- === END: 92010 ===
 
 -- === ENTRY: 93024 ===
--- generated: 9e7dcccbeb40
+-- generated: dd863c732762
 NS.RegisterNamedMob(93024, {
     name = "Corrupting Fiend",
     subtitle = "Imp · Burning Legion",
@@ -2002,7 +1963,6 @@ NS.RegisterNamedMob(93024, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupting Fiends are imps located in the Felblight in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169039,
@@ -2022,7 +1982,7 @@ NS.RegisterNamedMob(93024, {
 -- === END: 93024 ===
 
 -- === ENTRY: 93039 ===
--- generated: 0575ccfaa1a7
+-- generated: 47fd66113c1c
 NS.RegisterNamedMob(93039, {
     name = "Corrupted Elemental Flame",
     subtitle = "Unbound fire elemental",
@@ -2038,7 +1998,6 @@ NS.RegisterNamedMob(93039, {
     summary = [=[
         Corrupted Elemental Flames are fel-corrupted unbound fire elementals located in the Felblight in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170376,
@@ -2054,7 +2013,7 @@ NS.RegisterNamedMob(93039, {
 -- === END: 93039 ===
 
 -- === ENTRY: 95053 ===
--- generated: 9fe7a31333b7
+-- generated: f23d8abdbb9d
 NS.RegisterNamedMob(95053, {
     name = "Deathtalon",
     subtitle = "Dread raven · alternate Sethekk",
@@ -2074,7 +2033,6 @@ NS.RegisterNamedMob(95053, {
         When it spawns, it will be marked on the world map with and a zone-wide announcement will be broadcasted:
         - "Shadow Lord Iskar"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158546,
@@ -2117,7 +2075,7 @@ NS.RegisterNamedMob(95053, {
 -- === END: 95053 ===
 
 -- === ENTRY: 80425 ===
--- generated: cd6fa52923ad
+-- generated: 9109a099fe28
 NS.RegisterNamedMob(80425, {
     name = "Daggerfish Darter",
     subtitle = "Grouper",
@@ -2134,7 +2092,6 @@ NS.RegisterNamedMob(80425, {
     summary = [=[
         Daggerfish Darters are groupers located in Zorammarsh in Tanaan Jungle where the local hydras hunt them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126922,
@@ -2148,7 +2105,7 @@ NS.RegisterNamedMob(80425, {
 -- === END: 80425 ===
 
 -- === ENTRY: 91314 ===
--- generated: bdb7ef5d7945
+-- generated: 140941a882a1
 NS.RegisterNamedMob(91314, {
     name = "Crimson Stinger",
     subtitle = "Scorpid",
@@ -2162,7 +2119,6 @@ NS.RegisterNamedMob(91314, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Stingers are scorpids found inside the Descent in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 95948,
@@ -2181,7 +2137,7 @@ NS.RegisterNamedMob(91314, {
 -- === END: 91314 ===
 
 -- === ENTRY: 92051 ===
--- generated: 5d237b0a6857
+-- generated: 3aec73e59cdc
 NS.RegisterNamedMob(92051, {
     name = "Doomguard Overfiend",
     subtitle = "Doomguard · Burning Legion",
@@ -2196,7 +2152,6 @@ NS.RegisterNamedMob(92051, {
         { "Status", "Killable" },
     },
     summary = [=[Doomguard Overfiends are doomguard located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183834,
@@ -2224,7 +2179,7 @@ NS.RegisterNamedMob(92051, {
 -- === END: 92051 ===
 
 -- === ENTRY: 90888 ===
--- generated: 1075ed85f7c0
+-- generated: 07f7ea35ff2a
 NS.RegisterNamedMob(90888, {
     name = "Drivnul",
     subtitle = "Orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -2239,7 +2194,6 @@ NS.RegisterNamedMob(90888, {
         { "Status", "Killable" },
     },
     summary = [=[Drivnul is an orc located at the Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175611,
@@ -2314,7 +2268,7 @@ NS.RegisterNamedMob(91052, {
 -- === END: 91052 ===
 
 -- === ENTRY: 91475 ===
--- generated: accead5da73c
+-- generated: 608acff68d4e
 NS.RegisterNamedMob(91475, {
     name = "Eye of Kilrogg (Tanaan Jungle)",
     subtitle = "Eye of Kilrogg",
@@ -2332,7 +2286,6 @@ NS.RegisterNamedMob(91475, {
 
         One also appears briefly during the Warlords of Draenor intro experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Death Perception",
@@ -2355,7 +2308,7 @@ NS.RegisterNamedMob(91475, {
 -- === END: 91475 ===
 
 -- === ENTRY: 93058 ===
--- generated: ac4ea528fa70
+-- generated: 8c8433cde82f
 NS.RegisterNamedMob(93058, {
     name = "Fathomless Skitterer",
     subtitle = "Deepsea crab",
@@ -2369,7 +2322,6 @@ NS.RegisterNamedMob(93058, {
         { "Status", "Killable" },
     },
     summary = [=[Fathomless Skitterers are deepsea crabs located at Scuttler's Coast in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172366,
@@ -2387,7 +2339,7 @@ NS.RegisterNamedMob(93058, {
 -- === END: 93058 ===
 
 -- === ENTRY: 90655 ===
--- generated: 5ca34f1f3e9e
+-- generated: 7e8f2225d987
 NS.RegisterNamedMob(90655, {
     name = "Eye of the Discordant",
     subtitle = "Observer",
@@ -2403,7 +2355,6 @@ NS.RegisterNamedMob(90655, {
     summary = [=[
         Eyes of the Discordant are observers accompanying Sethekk Invokers in the Ruins of Kra'nak in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Energy",
@@ -2423,7 +2374,7 @@ NS.RegisterNamedMob(90655, {
 -- === END: 90655 ===
 
 -- === ENTRY: 95056 ===
--- generated: ddcd5316d1ba
+-- generated: 4799c200cd36
 NS.RegisterNamedMob(95056, {
     name = "Doomroller",
     subtitle = "Siegemaker · Iron Horde",
@@ -2443,7 +2394,6 @@ NS.RegisterNamedMob(95056, {
         When it spawns, it will be marked on the world map with and a zone-wide announcement will be broadcasted:
         - "Siegemaster Mar'tak"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188579,
@@ -2474,7 +2424,7 @@ NS.RegisterNamedMob(95056, {
 -- === END: 95056 ===
 
 -- === ENTRY: 90887 ===
--- generated: 59fb58740a4c
+-- generated: 9497ce1750f8
 NS.RegisterNamedMob(90887, {
     name = "Dorg the Bloody",
     subtitle = "Dire orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -2489,7 +2439,6 @@ NS.RegisterNamedMob(90887, {
         { "Status", "Killable" },
     },
     summary = [=[Dorg the Bloody is a dire orc located at Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161601,
@@ -2526,7 +2475,7 @@ NS.RegisterNamedMob(90887, {
 -- === END: 90887 ===
 
 -- === ENTRY: 92546 ===
--- generated: 9bb223c17fc2
+-- generated: 353b1ff06559
 NS.RegisterNamedMob(92546, {
     name = "Eredar Chaosborn",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2541,7 +2490,6 @@ NS.RegisterNamedMob(92546, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Chaosborn are man'ari eredar located at the Temple of Sha'naar in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184236,
@@ -2600,7 +2548,7 @@ NS.RegisterNamedMob(95327, {
 -- === END: 95327 ===
 
 -- === ENTRY: 93226 ===
--- generated: ffa1d2c01a25
+-- generated: 5310a7b6299f
 NS.RegisterNamedMob(93226, {
     name = "Fathomless Mauler",
     subtitle = "Deepsea crab",
@@ -2614,7 +2562,6 @@ NS.RegisterNamedMob(93226, {
         { "Status", "Killable" },
     },
     summary = [=[Fathomless Maulers are deepsea crabs located at Scuttler's Coast in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188446,
@@ -2632,7 +2579,7 @@ NS.RegisterNamedMob(93226, {
 -- === END: 93226 ===
 
 -- === ENTRY: 92819 ===
--- generated: ce714f081352
+-- generated: 7cd5dae97f05
 NS.RegisterNamedMob(92819, {
     name = "Eyepiercer",
     subtitle = "Saberon · Blackfang tribe",
@@ -2651,7 +2598,6 @@ NS.RegisterNamedMob(92819, {
 
         The Prime Blackfang Challenge Totem will summon him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184090,
@@ -2707,7 +2653,7 @@ NS.RegisterNamedMob(95235, {
 -- === END: 95235 ===
 
 -- === ENTRY: 98283 ===
--- generated: 90318b1dce05
+-- generated: 3ebdf899b4bf
 NS.RegisterNamedMob(98283, {
     name = "Drakum",
     subtitle = "Orc · Bleeding Hollow, Iron Horde",
@@ -2722,7 +2668,6 @@ NS.RegisterNamedMob(98283, {
         { "Status", "Killable" },
     },
     summary = [=[Drakum is an orc located east of the destroyed alternate Dark Portal in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158665,
@@ -2754,7 +2699,7 @@ NS.RegisterNamedMob(98283, {
 -- === END: 98283 ===
 
 -- === ENTRY: 89788 ===
--- generated: 29b100a17c44
+-- generated: 452302b9cd1f
 NS.RegisterNamedMob(89788, {
     name = "Direwing Predator",
     subtitle = "Bat",
@@ -2768,7 +2713,6 @@ NS.RegisterNamedMob(89788, {
         { "Status", "Killable" },
     },
     summary = [=[Direwing Predators are bats located in Zorammarsh in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166347,
@@ -2793,7 +2737,7 @@ NS.RegisterNamedMob(89788, {
 -- === END: 89788 ===
 
 -- === ENTRY: 91313 ===
--- generated: 0632fa31ce05
+-- generated: ae1d9e15f2bc
 NS.RegisterNamedMob(91313, {
     name = "Enraged Blood Spirit",
     subtitle = "Orc · alternate Bleeding Hollow clan",
@@ -2808,7 +2752,6 @@ NS.RegisterNamedMob(91313, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Blood Spirits are orc ghosts found inside the Descent in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -2858,7 +2801,7 @@ NS.RegisterNamedMob(91313, {
 -- === END: 91313 ===
 
 -- === ENTRY: 92625 ===
--- generated: 4fd3ac4490ad
+-- generated: d04ba667cc3d
 NS.RegisterNamedMob(92625, {
     name = "Doomguard Enforcer",
     subtitle = "Doomguard · Burning Legion",
@@ -2875,7 +2818,6 @@ NS.RegisterNamedMob(92625, {
     summary = [=[
         The Doomguard Enforcer is a doomguard that spawns after killing the four channeling Sargerei Felbinders inside the Sha'naari Cavern in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170802,
@@ -2926,7 +2868,7 @@ NS.RegisterNamedMob(92625, {
 -- === END: 92625 ===
 
 -- === ENTRY: 89972 ===
--- generated: 2b782c459e8c
+-- generated: af41433b464d
 NS.RegisterNamedMob(89972, {
     name = "Emberhide Packbeast",
     subtitle = "Clefthoof",
@@ -2942,7 +2884,6 @@ NS.RegisterNamedMob(89972, {
     summary = [=[
         Emberhide Packbeasts are clefthooves found at the Ironhold Harbor in Tanaan Jungle. They drop no normal loot, but are skinnable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158150,
@@ -2972,7 +2913,7 @@ NS.RegisterNamedMob(89972, {
 -- === END: 89972 ===
 
 -- === ENTRY: 90124 ===
--- generated: 83eb8e437704
+-- generated: 4f53545be030
 NS.RegisterNamedMob(90124, {
     name = "Emberhide Warbeast",
     subtitle = "Clefthoof",
@@ -2988,7 +2929,6 @@ NS.RegisterNamedMob(90124, {
     summary = [=[
         Emberhide Warbeasts are clefthooves found at the Ironhold Harbor in Tanaan Jungle. They are ridden by Grom'kar Leadslingers. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176065,
@@ -3013,7 +2953,7 @@ NS.RegisterNamedMob(90124, {
 -- === END: 90124 ===
 
 -- === ENTRY: 92398 ===
--- generated: e997c1272b34
+-- generated: 6627a4e809db
 NS.RegisterNamedMob(92398, {
     name = "Felblood Evoker",
     subtitle = "Fel orc · alternate Shadow Council",
@@ -3028,7 +2968,6 @@ NS.RegisterNamedMob(92398, {
         { "Status", "Killable" },
     },
     summary = [=[Felblood Evokers are fel orcs located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183886,
@@ -3104,7 +3043,7 @@ NS.RegisterNamedMob(91539, {
 -- === END: 91539 ===
 
 -- === ENTRY: 89369 ===
--- generated: a7e7e6d7470c
+-- generated: f631701d2312
 NS.RegisterNamedMob(89369, {
     name = "Fel Iron Warlock",
     subtitle = "Orc · Iron Horde",
@@ -3121,7 +3060,6 @@ NS.RegisterNamedMob(89369, {
     summary = [=[
         Fel Iron Warlocks are orcs located at the alternate Throne of Kil'jaeden in Tanaan Jungle during certain bugged phases. They are accompanied by Imp Minions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13787,
@@ -3141,7 +3079,7 @@ NS.RegisterNamedMob(89369, {
 -- === END: 89369 ===
 
 -- === ENTRY: 95248 ===
--- generated: 03e189d5999a
+-- generated: be718ac20875
 NS.RegisterNamedMob(95248, {
     name = "Felbound Stalker",
     subtitle = "Fel wolf",
@@ -3155,7 +3093,6 @@ NS.RegisterNamedMob(95248, {
         { "Status", "Killable" },
     },
     summary = [=[Felbound Stalkers are fel wolves located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Caustic Bite",
@@ -3172,7 +3109,7 @@ NS.RegisterNamedMob(95248, {
 -- === END: 95248 ===
 
 -- === ENTRY: 92397 ===
--- generated: 7a8129870a86
+-- generated: c07b505211e9
 NS.RegisterNamedMob(92397, {
     name = "Felblood Goliath",
     subtitle = "Fel orc · alternate Shadow Council",
@@ -3187,7 +3124,6 @@ NS.RegisterNamedMob(92397, {
         { "Status", "Killable" },
     },
     summary = [=[Felblood Goliaths are fel orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183881,
@@ -3265,7 +3201,7 @@ NS.RegisterNamedMob(93650, {
 -- === END: 93650 ===
 
 -- === ENTRY: 89714 ===
--- generated: e642fefef82d
+-- generated: c66a37168c81
 NS.RegisterNamedMob(89714, {
     name = "Fel Ooze",
     subtitle = "Ooze",
@@ -3279,7 +3215,6 @@ NS.RegisterNamedMob(89714, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Oozes are fel-corrupted oozes located near fel lava in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166463,
@@ -3295,7 +3230,7 @@ NS.RegisterNamedMob(89714, {
 -- === END: 89714 ===
 
 -- === ENTRY: 90620 ===
--- generated: a9acb226e17b
+-- generated: 9f9414e125de
 NS.RegisterNamedMob(90620, {
     name = "Felborn Enforcer",
     subtitle = "Ogre · alternate Shadow Council, Gorian Empire",
@@ -3310,7 +3245,6 @@ NS.RegisterNamedMob(90620, {
         { "Status", "Killable" },
     },
     summary = [=[Felborn Enforcers are ogres located in the Ruins of Kra'nak in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183141,
@@ -3352,7 +3286,7 @@ NS.RegisterNamedMob(90620, {
 -- === END: 90620 ===
 
 -- === ENTRY: 92396 ===
--- generated: 3bb17384ea53
+-- generated: 2b146803bbf2
 NS.RegisterNamedMob(92396, {
     name = "Felblood Corruptor",
     subtitle = "Fel orc · alternate Shadow Council",
@@ -3368,7 +3302,6 @@ NS.RegisterNamedMob(92396, {
         { "Status", "Killable" },
     },
     summary = [=[Felblood Corruptors are fel orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183863,
@@ -3415,7 +3348,7 @@ NS.RegisterNamedMob(92396, {
 -- === END: 92396 ===
 
 -- === ENTRY: 91764 ===
--- generated: a8d8f46642ca
+-- generated: dd183646e32c
 NS.RegisterNamedMob(91764, {
     name = "Felblood Deadeye",
     subtitle = "Fel orc · Iron Horde",
@@ -3430,7 +3363,6 @@ NS.RegisterNamedMob(91764, {
         { "Status", "Killable" },
     },
     summary = [=[Felblood Deadeyes are fel orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184800,
@@ -3467,7 +3399,7 @@ NS.RegisterNamedMob(91764, {
 -- === END: 91764 ===
 
 -- === ENTRY: 92082 ===
--- generated: cc8d4fb1699a
+-- generated: efaf099b229b
 NS.RegisterNamedMob(92082, {
     name = "Felflame Fiend",
     subtitle = "Imp · Burning Legion",
@@ -3482,7 +3414,6 @@ NS.RegisterNamedMob(92082, {
         { "Status", "Killable" },
     },
     summary = [=[Felflame Fiends are imps located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169039,
@@ -3505,7 +3436,7 @@ NS.RegisterNamedMob(92082, {
 -- === END: 92082 ===
 
 -- === ENTRY: 93168 ===
--- generated: 92235a8d26b2
+-- generated: c02ddf75421d
 NS.RegisterNamedMob(93168, {
     name = "Felbore",
     subtitle = "Infernal · Burning Legion",
@@ -3520,7 +3451,6 @@ NS.RegisterNamedMob(93168, {
         { "Status", "Killable" },
     },
     summary = [=[Felbore is an infernal located in The Bore in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185986,
@@ -3575,7 +3505,7 @@ NS.RegisterNamedMob(89796, {
 -- === END: 89796 ===
 
 -- === ENTRY: 90066 ===
--- generated: 94067c6e30a1
+-- generated: 139063366c98
 NS.RegisterNamedMob(90066, {
     name = "Felblood Warrior",
     subtitle = "Fel orc · Iron Horde",
@@ -3591,7 +3521,6 @@ NS.RegisterNamedMob(90066, {
         { "Status", "Killable" },
     },
     summary = [=[Felblood Warriors are fel orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -3647,7 +3576,7 @@ NS.RegisterNamedMob(90066, {
 -- === END: 90066 ===
 
 -- === ENTRY: 91760 ===
--- generated: 981faa694da3
+-- generated: a3ee8ab2f367
 NS.RegisterNamedMob(91760, {
     name = "Felblood Overseer",
     subtitle = "Fel orc · Iron Horde, alternate Bleeding Hollow clan",
@@ -3663,7 +3592,6 @@ NS.RegisterNamedMob(91760, {
         { "Status", "Killable" },
     },
     summary = [=[Felblood Overseers are fel orcs located at the Felblight, Fel Forge, and Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blistering Slash",
@@ -3701,7 +3629,7 @@ NS.RegisterNamedMob(91760, {
 -- === END: 91760 ===
 
 -- === ENTRY: 89754 ===
--- generated: 3e9a776a3132
+-- generated: 61af6abab75c
 NS.RegisterNamedMob(89754, {
     name = "Felblood Warlock",
     subtitle = "Fel orc · Iron Horde",
@@ -3716,7 +3644,6 @@ NS.RegisterNamedMob(89754, {
         { "Status", "Killable" },
     },
     summary = [=[Felblood Warlocks are fel orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demonblood Vial",
@@ -3747,7 +3674,7 @@ NS.RegisterNamedMob(89754, {
 -- === END: 89754 ===
 
 -- === ENTRY: 89748 ===
--- generated: 37065f768859
+-- generated: 0a9ab6c184ba
 NS.RegisterNamedMob(89748, {
     name = "Felborn Instructor",
     subtitle = "Fel orc · alternate Shadow Council",
@@ -3762,7 +3689,6 @@ NS.RegisterNamedMob(89748, {
         { "Status", "Killable" },
     },
     summary = [=[Felborn Instructors are fel orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32197,
@@ -3802,7 +3728,7 @@ NS.RegisterNamedMob(89748, {
 -- === END: 89748 ===
 
 -- === ENTRY: 90517 ===
--- generated: 8e93d76c4891
+-- generated: 95e7c289dd11
 NS.RegisterNamedMob(90517, {
     name = "Felbound Wolf",
     subtitle = "Fel wolf",
@@ -3816,7 +3742,6 @@ NS.RegisterNamedMob(90517, {
         { "Status", "Killable" },
     },
     summary = [=[Felbound Wolves are wolves located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183275,
@@ -3837,7 +3762,7 @@ NS.RegisterNamedMob(90517, {
 -- === END: 90517 ===
 
 -- === ENTRY: 90425 ===
--- generated: 9a67d9968fe7
+-- generated: d3608ddf1ce6
 NS.RegisterNamedMob(90425, {
     name = "Felguard (Tanaan Jungle)",
     subtitle = "Felguard · Burning Legion",
@@ -3852,7 +3777,6 @@ NS.RegisterNamedMob(90425, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard are felguard found at the Sha'naari Cavern and Temple of Sha'naar in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183268,
@@ -3894,7 +3818,7 @@ NS.RegisterNamedMob(90425, {
 -- === END: 90425 ===
 
 -- === ENTRY: 91251 ===
--- generated: 69a812a00012
+-- generated: c048f296ab8e
 NS.RegisterNamedMob(91251, {
     name = "Felsworn Bulwark",
     subtitle = "Orc · Iron Horde",
@@ -3910,7 +3834,6 @@ NS.RegisterNamedMob(91251, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Bulwarks are Iron Horde orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -3954,7 +3877,7 @@ NS.RegisterNamedMob(91251, {
 -- === END: 91251 ===
 
 -- === ENTRY: 93269 ===
--- generated: 00af0f66b822
+-- generated: 244801ffecbe
 NS.RegisterNamedMob(93269, {
     name = "Felsworn Vanguard",
     subtitle = "Fel orc · Iron Horde",
@@ -3969,7 +3892,6 @@ NS.RegisterNamedMob(93269, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Vanguards are Iron Horde fel orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -4044,7 +3966,7 @@ NS.RegisterNamedMob(88980, {
 -- === END: 88980 ===
 
 -- === ENTRY: 92508 ===
--- generated: b9d0ca6ca5db
+-- generated: e1ccbd55b905
 NS.RegisterNamedMob(92508, {
     name = "Gloomtalon",
     subtitle = "Saberon · Blackfang tribe",
@@ -4059,7 +3981,6 @@ NS.RegisterNamedMob(92508, {
         { "Status", "Killable" },
     },
     summary = [=[Gloomtalon is saberon that is located at Fang'rila in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165773,
@@ -4091,7 +4012,7 @@ NS.RegisterNamedMob(92508, {
 -- === END: 92508 ===
 
 -- === ENTRY: 92873 ===
--- generated: 68061e36ad3e
+-- generated: e97f36bfd885
 NS.RegisterNamedMob(92873, {
     name = "Felsworn Soultwister",
     subtitle = "Fel orc · Iron Horde",
@@ -4106,7 +4027,6 @@ NS.RegisterNamedMob(92873, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Soultwisters are Iron Horde fel orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183863,
@@ -4151,7 +4071,7 @@ NS.RegisterNamedMob(92873, {
 -- === END: 92873 ===
 
 -- === ENTRY: 93258 ===
--- generated: 34552b502995
+-- generated: 059584c4cd36
 NS.RegisterNamedMob(93258, {
     name = "Felsworn Conjurer",
     subtitle = "Fel orc · Iron Horde",
@@ -4166,7 +4086,6 @@ NS.RegisterNamedMob(93258, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Conjurers are Iron Horde fel orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176725,
@@ -4202,7 +4121,7 @@ NS.RegisterNamedMob(93258, {
 -- === END: 93258 ===
 
 -- === ENTRY: 91106 ===
--- generated: 74471c6738d3
+-- generated: 927f3a9d246b
 NS.RegisterNamedMob(91106, {
     name = "Felsworn Reaver",
     subtitle = "Fel orc · Iron Horde",
@@ -4217,7 +4136,6 @@ NS.RegisterNamedMob(91106, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Reavers are Iron Horde orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -4270,7 +4188,7 @@ NS.RegisterNamedMob(91106, {
 -- === END: 91106 ===
 
 -- === ENTRY: 95190 ===
--- generated: ca74c318dae7
+-- generated: dcffa6f4b670
 NS.RegisterNamedMob(95190, {
     name = "Findrath'Nadrir",
     subtitle = "Nathrezim",
@@ -4284,7 +4202,6 @@ NS.RegisterNamedMob(95190, {
         { "Status", "Killable" },
     },
     summary = [=[Findrath'Nadrir is a nathrezim located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170216,
@@ -4305,7 +4222,7 @@ NS.RegisterNamedMob(95190, {
 -- === END: 95190 ===
 
 -- === ENTRY: 93125 ===
--- generated: 2524b3ea5ccd
+-- generated: 88f6ca681dd9
 NS.RegisterNamedMob(93125, {
     name = "Glub'glok",
     subtitle = "Lobstrok · Murktide",
@@ -4322,7 +4239,6 @@ NS.RegisterNamedMob(93125, {
     summary = [=[
         Glub'glok is a lobstrok located in Ironbeard's Treasure in the Cave of Betrayal in southwestern Zorammarsh in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174793,
@@ -4373,7 +4289,7 @@ NS.RegisterNamedMob(91105, {
 -- === END: 91105 ===
 
 -- === ENTRY: felsworn_berserker ===
--- generated: 76e8cb41564f
+-- generated: a9f585373ff3
 NS.RegisterNamedMob("felsworn_berserker", {
     name = "Felsworn Berserker",
     subtitle = "Fel orc · Iron Horde",
@@ -4388,7 +4304,6 @@ NS.RegisterNamedMob("felsworn_berserker", {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Berserkers are fel orcs of the Iron Horde located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -4441,7 +4356,7 @@ NS.RegisterNamedMob("felsworn_berserker", {
 -- === END: felsworn_berserker ===
 
 -- === ENTRY: 89686 ===
--- generated: 9f00d23f2ac6
+-- generated: efeb8cf69543
 NS.RegisterNamedMob(89686, {
     name = "Felsworn Blood-Talon",
     subtitle = "Arakkoa · alternate Shadow Council",
@@ -4458,7 +4373,6 @@ NS.RegisterNamedMob(89686, {
     summary = [=[
         Felsworn Blood-Talons are alternate Shadow Council arakkoa located at the Ruins of Kra'nak in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185117,
@@ -4486,7 +4400,7 @@ NS.RegisterNamedMob(89686, {
 -- === END: 89686 ===
 
 -- === ENTRY: 93267 ===
--- generated: 80fbfbf039c2
+-- generated: b7af1efb6d14
 NS.RegisterNamedMob(93267, {
     name = "Felsworn Hulk",
     subtitle = "Dire orc · Iron Horde",
@@ -4501,7 +4415,6 @@ NS.RegisterNamedMob(93267, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Hulks are Iron Horde dire orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161601,
@@ -4524,7 +4437,7 @@ NS.RegisterNamedMob(93267, {
 -- === END: 93267 ===
 
 -- === ENTRY: 89683 ===
--- generated: efbaada8b970
+-- generated: d2bd897b0b26
 NS.RegisterNamedMob(89683, {
     name = "Felsworn Thunderer",
     subtitle = "Arakkoa · alternate Shadow Council",
@@ -4541,7 +4454,6 @@ NS.RegisterNamedMob(89683, {
     summary = [=[
         Felsworn Thunderers are alternate Shadow Council arakkoa located at the Ruins of Kra'nak in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185127,
@@ -4571,7 +4483,7 @@ NS.RegisterNamedMob(89683, {
 -- === END: 89683 ===
 
 -- === ENTRY: 98284 ===
--- generated: 7690ba0aef6d
+-- generated: 1e1a845e1f12
 NS.RegisterNamedMob(98284, {
     name = "Gondar",
     subtitle = "Orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -4588,7 +4500,6 @@ NS.RegisterNamedMob(98284, {
     summary = [=[
         Gondar is an orc located in the building just southeast of the destroyed Dark Portal in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163586,
@@ -4626,7 +4537,7 @@ NS.RegisterNamedMob(98284, {
 -- === END: 98284 ===
 
 -- === ENTRY: 92026 ===
--- generated: a1c5520deafb
+-- generated: 86ca17c87495
 NS.RegisterNamedMob(92026, {
     name = "Felguard Sentinel (Tanaan Jungle)",
     subtitle = "Felguard · Burning Legion",
@@ -4641,7 +4552,6 @@ NS.RegisterNamedMob(92026, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Sentinels are felguard located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171056,
@@ -4669,7 +4579,7 @@ NS.RegisterNamedMob(92026, {
 -- === END: 92026 ===
 
 -- === ENTRY: 91098 ===
--- generated: 87a7c5b0d886
+-- generated: 96e69c529455
 NS.RegisterNamedMob(91098, {
     name = "Felspark",
     subtitle = "Entropic elemental",
@@ -4683,7 +4593,6 @@ NS.RegisterNamedMob(91098, {
         { "Status", "Killable" },
     },
     summary = [=[Felspark is an entropic elemental located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167353,
@@ -4714,7 +4623,7 @@ NS.RegisterNamedMob(91098, {
 -- === END: 91098 ===
 
 -- === ENTRY: 95159 ===
--- generated: 354fa33b7677
+-- generated: 5a39c7219610
 NS.RegisterNamedMob(95159, {
     name = "Galthenos",
     subtitle = "Nathrezim",
@@ -4728,7 +4637,6 @@ NS.RegisterNamedMob(95159, {
         { "Status", "Killable" },
     },
     summary = [=[Galthenos is a nathrezim located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183810,
@@ -4756,7 +4664,7 @@ NS.RegisterNamedMob(95159, {
 -- === END: 95159 ===
 
 -- === ENTRY: 91721 ===
--- generated: 26944cec1515
+-- generated: 7815439cd4ab
 NS.RegisterNamedMob(91721, {
     name = "Forge Engineer",
     subtitle = "Orc · Iron Horde",
@@ -4771,7 +4679,6 @@ NS.RegisterNamedMob(91721, {
         { "Status", "Killable" },
     },
     summary = [=[Forge Engineers are orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183793,
@@ -4814,7 +4721,7 @@ NS.RegisterNamedMob(91721, {
 -- === END: 91721 ===
 
 -- === ENTRY: 80466 ===
--- generated: 347829e36279
+-- generated: cfd883839f1b
 NS.RegisterNamedMob(80466, {
     name = "Foul Bursting Chomper",
     subtitle = "Mandragora",
@@ -4830,7 +4737,6 @@ NS.RegisterNamedMob(80466, {
     summary = [=[
         The Foul Bursting Chomper is a mandragora located in the Thornmire in Tanaan Jungle during certain bugged phases. It will occasionally eat a nearby plant, granting a temporary poison cloud around it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161533,
@@ -4872,7 +4778,7 @@ NS.RegisterNamedMob(80466, {
 -- === END: 80466 ===
 
 -- === ENTRY: 93057 ===
--- generated: da41f16bac29
+-- generated: 033888684866
 NS.RegisterNamedMob(93057, {
     name = "Grannok",
     subtitle = "Fel orc · Iron Horde",
@@ -4887,7 +4793,6 @@ NS.RegisterNamedMob(93057, {
         { "Status", "Killable" },
     },
     summary = [=[Grannok is an orc located at The Iron Front in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183863,
@@ -4938,7 +4843,7 @@ NS.RegisterNamedMob(93057, {
 -- === END: 93057 ===
 
 -- === ENTRY: 89936 ===
--- generated: 3a15957acef5
+-- generated: 7093071f407b
 NS.RegisterNamedMob(89936, {
     name = "Grom'kar Dockhand",
     subtitle = "Orc · Grom'kar",
@@ -4953,7 +4858,6 @@ NS.RegisterNamedMob(89936, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Dockhands are orcs located in Ironhold Harbor in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carrying Bombs",
@@ -4977,7 +4881,7 @@ NS.RegisterNamedMob(89936, {
 -- === END: 89936 ===
 
 -- === ENTRY: 92941 ===
--- generated: 3f269ce5f619
+-- generated: 0685b38fa77b
 NS.RegisterNamedMob(92941, {
     name = "Gorabosh",
     subtitle = "Orc · Bleeding Hollow, Iron Horde",
@@ -4994,7 +4898,6 @@ NS.RegisterNamedMob(92941, {
     summary = [=[
         Gorabosh is an orc located at the Bleeding Hollow Hunting Grounds in Tanaan Jungle. He is a user of blood magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135889,
@@ -5044,7 +4947,7 @@ NS.RegisterNamedMob(92941, {
 -- === END: 92941 ===
 
 -- === ENTRY: 91243 ===
--- generated: 1358c8089bc3
+-- generated: 86bed4e83725
 NS.RegisterNamedMob(91243, {
     name = "Tho'gar Gorefist",
     subtitle = "Fel orc · Iron Horde",
@@ -5059,7 +4962,6 @@ NS.RegisterNamedMob(91243, {
         { "Status", "Killable" },
     },
     summary = [=[Tho'gar Gorefist is an orc located at The Iron Front in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183863,
@@ -5115,7 +5017,7 @@ NS.RegisterNamedMob(91243, {
 -- === END: 91243 ===
 
 -- === ENTRY: 89777 ===
--- generated: 46e29177877d
+-- generated: 4cb16eda7480
 NS.RegisterNamedMob(89777, {
     name = "Grom'kar Leadslinger",
     subtitle = "Orc · Grom'kar",
@@ -5130,7 +5032,6 @@ NS.RegisterNamedMob(89777, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Leadslingers are orcs located in Ironhold Harbor in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Incendiary Shot",
@@ -5154,7 +5055,7 @@ NS.RegisterNamedMob(89777, {
 -- === END: 89777 ===
 
 -- === ENTRY: 98285 ===
--- generated: cbddd2ba95a2
+-- generated: c373cd7994ea
 NS.RegisterNamedMob(98285, {
     name = "Smashum Grabb",
     subtitle = "Dire orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -5171,7 +5072,6 @@ NS.RegisterNamedMob(98285, {
     summary = [=[
         Smashum Grabb is a dire orc located at the blood altar east of the destroyed Dark Portal in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161601,
@@ -5198,7 +5098,7 @@ NS.RegisterNamedMob(98285, {
 -- === END: 98285 ===
 
 -- === ENTRY: 89718 ===
--- generated: 6a336afbbac0
+-- generated: f28d9d04290e
 NS.RegisterNamedMob(89718, {
     name = "Greater Axebeak",
     subtitle = "Axebeak",
@@ -5212,7 +5112,6 @@ NS.RegisterNamedMob(89718, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Axebeaks are axebeaks located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -5226,7 +5125,7 @@ NS.RegisterNamedMob(89718, {
 -- === END: 89718 ===
 
 -- === ENTRY: 90256 ===
--- generated: e38ff6c1fab3
+-- generated: a183d6647c03
 NS.RegisterNamedMob(90256, {
     name = "Grom'kar Reinforcement",
     subtitle = "Orc · Grom'kar",
@@ -5246,7 +5145,6 @@ NS.RegisterNamedMob(90256, {
 
         They originally appeared at the alternate Path of Glory in Talador.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shoulder Charge",
@@ -5321,7 +5219,7 @@ NS.RegisterNamedMob(90224, {
 -- === END: 90224 ===
 
 -- === ENTRY: 90136 ===
--- generated: 1c20f4ea66ff
+-- generated: a2408cf76c4c
 NS.RegisterNamedMob(90136, {
     name = "Grom'kar Cauterizer",
     subtitle = "Orc · Grom'kar",
@@ -5336,7 +5234,6 @@ NS.RegisterNamedMob(90136, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Cauterizers are orcs located in Ironhold Harbor in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cauterize",
@@ -5372,7 +5269,7 @@ NS.RegisterNamedMob(90136, {
 -- === END: 90136 ===
 
 -- === ENTRY: 91832 ===
--- generated: 4fb9b63cb1f1
+-- generated: d8d0a854de15
 NS.RegisterNamedMob(91832, {
     name = "Grom'kar Warrior",
     subtitle = "Orc · Grom'kar",
@@ -5387,7 +5284,6 @@ NS.RegisterNamedMob(91832, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Warriors are orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Pact",
@@ -5412,7 +5308,7 @@ NS.RegisterNamedMob(91832, {
 -- === END: 91832 ===
 
 -- === ENTRY: 92694 ===
--- generated: 08066633697b
+-- generated: f1e35b66d1a5
 NS.RegisterNamedMob(92694, {
     name = "The Goreclaw",
     subtitle = "Raptor",
@@ -5426,7 +5322,6 @@ NS.RegisterNamedMob(92694, {
         { "Status", "Killable" },
     },
     summary = [=[The Goreclaw is a raptor located in the Raptor's Maw in Zorammarsh in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165308,
@@ -5483,7 +5378,7 @@ NS.RegisterNamedMob(90495, {
 -- === END: 90495 ===
 
 -- === ENTRY: 89973 ===
--- generated: fd12cf4f0e8f
+-- generated: 38197fa3c3a5
 NS.RegisterNamedMob(89973, {
     name = "Grom'kar Beastbreaker",
     subtitle = "Orc · Grom'kar, alternate Thunderlord clan",
@@ -5498,7 +5393,6 @@ NS.RegisterNamedMob(89973, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Beastbreakers are orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grappling Hook",
@@ -5526,7 +5420,7 @@ NS.RegisterNamedMob(89973, {
 -- === END: 89973 ===
 
 -- === ENTRY: 93264 ===
--- generated: 379dcf828107
+-- generated: 37ddc627473d
 NS.RegisterNamedMob(93264, {
     name = "Captain Grok'mar",
     subtitle = "Fel orc · Iron Horde",
@@ -5541,7 +5435,6 @@ NS.RegisterNamedMob(93264, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Grok'mar is a fel orc located at the Warcamp Gromdar in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183881,
@@ -5585,7 +5478,7 @@ NS.RegisterNamedMob(93264, {
 -- === END: 93264 ===
 
 -- === ENTRY: 89857 ===
--- generated: d09d4d1c7391
+-- generated: b90f5b2b9181
 NS.RegisterNamedMob(89857, {
     name = "Grom'kar Sentry",
     subtitle = "Orc · Grom'kar",
@@ -5600,7 +5493,6 @@ NS.RegisterNamedMob(89857, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Sentries are orcs located in Ironhold Harbor in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Hardened",
@@ -5684,7 +5576,7 @@ NS.RegisterNamedMob(95172, {
 -- === END: 95172 ===
 
 -- === ENTRY: 90510 ===
--- generated: 730ea03034c3
+-- generated: 209d84bbf56c
 NS.RegisterNamedMob(90510, {
     name = "Iron Siegesmith",
     subtitle = "Orc · Iron Horde",
@@ -5699,7 +5591,6 @@ NS.RegisterNamedMob(90510, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Siegesmiths are orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158240,
@@ -5728,7 +5619,7 @@ NS.RegisterNamedMob(90510, {
 -- === END: 90510 ===
 
 -- === ENTRY: 90074 ===
--- generated: 9ab60d0b9944
+-- generated: c200fee06529
 NS.RegisterNamedMob(90074, {
     name = "Iron Battle Engine",
     subtitle = "Siegemaker · Iron Horde",
@@ -5743,7 +5634,6 @@ NS.RegisterNamedMob(90074, {
         { "Status", "Destroyable" },
     },
     summary = [=[Iron Battle Engines are siegemakers located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179785,
@@ -5761,7 +5651,7 @@ NS.RegisterNamedMob(90074, {
 -- === END: 90074 ===
 
 -- === ENTRY: 92977 ===
--- generated: 96e5604e6f63
+-- generated: bc21e3d32132
 NS.RegisterNamedMob(92977, {
     name = "The Iron Houndmaster",
     subtitle = "Orc · Iron Horde",
@@ -5778,7 +5668,6 @@ NS.RegisterNamedMob(92977, {
     summary = [=[
         The Iron Houndmaster is an orc located at The Iron Front in Tanaan Jungle. He is guarded by three wolves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157843,
@@ -5810,7 +5699,7 @@ NS.RegisterNamedMob(92977, {
 -- === END: 92977 ===
 
 -- === ENTRY: 90777 ===
--- generated: d2667b76ae5d
+-- generated: a07272940817
 NS.RegisterNamedMob(90777, {
     name = "High Priest Ikzan",
     subtitle = "Arakkoa · alternate Shadow Council",
@@ -5826,7 +5715,6 @@ NS.RegisterNamedMob(90777, {
         { "Status", "Killable" },
     },
     summary = [=[High Priest Ikzan is a rare arakkoa found in the Ruins of Kra'nak in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Felstorm Gale",
@@ -5882,7 +5770,7 @@ NS.RegisterNamedMob(90777, {
 -- === END: 90777 ===
 
 -- === ENTRY: 90497 ===
--- generated: c14a00a47732
+-- generated: 1e6aea94de61
 NS.RegisterNamedMob(90497, {
     name = "Iron Sniper",
     subtitle = "Orc · Iron Horde",
@@ -5897,7 +5785,6 @@ NS.RegisterNamedMob(90497, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Snipers are orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184800,
@@ -5932,7 +5819,7 @@ NS.RegisterNamedMob(90497, {
 -- === END: 90497 ===
 
 -- === ENTRY: 89688 ===
--- generated: e9f265f5e613
+-- generated: acd93c2964fe
 NS.RegisterNamedMob(89688, {
     name = "Hulking Diretusk",
     subtitle = "Helboar",
@@ -5946,7 +5833,6 @@ NS.RegisterNamedMob(89688, {
         { "Status", "Killable" },
     },
     summary = [=[The Hulking Diretusks are Helboars located just north of Vol'mar in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -5976,7 +5862,7 @@ NS.RegisterNamedMob(89688, {
 -- === END: 89688 ===
 
 -- === ENTRY: 93263 ===
--- generated: 6423ae2b2846
+-- generated: 1284ddc49b41
 NS.RegisterNamedMob(93263, {
     name = "Iron Warsmith",
     subtitle = "Orc · Iron Horde",
@@ -5991,7 +5877,6 @@ NS.RegisterNamedMob(93263, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Warsmiths are orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158128,
@@ -6011,7 +5896,7 @@ NS.RegisterNamedMob(93263, {
 -- === END: 93263 ===
 
 -- === ENTRY: 93596 ===
--- generated: 2322653419e9
+-- generated: 3616314c247c
 NS.RegisterNamedMob(93596, {
     name = "Iron Turret (Tanaan Jungle)",
     subtitle = "Cannon · Iron Horde",
@@ -6026,7 +5911,6 @@ NS.RegisterNamedMob(93596, {
         { "Status", "Destroyable" },
     },
     summary = [=[Iron Turrets are cannons located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185186,
@@ -6040,7 +5924,7 @@ NS.RegisterNamedMob(93596, {
 -- === END: 93596 ===
 
 -- === ENTRY: 95178 ===
--- generated: 50f827f619fd
+-- generated: 32c15ffc6ac3
 NS.RegisterNamedMob(95178, {
     name = "Halvonoth",
     subtitle = "Nathrezim",
@@ -6059,7 +5943,6 @@ NS.RegisterNamedMob(95178, {
 
         Having been promoted, he appears as Overseer Halvonoth at Storm's Reach in Stormheim during a Legion Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carrion Swarm",
@@ -6084,7 +5967,7 @@ NS.RegisterNamedMob(95178, {
 -- === END: 95178 ===
 
 -- === ENTRY: 89935 ===
--- generated: 3237441d5425
+-- generated: 93c8c28bbd3c
 NS.RegisterNamedMob(89935, {
     name = "Grom'kar Warsmith",
     subtitle = "Orc · Grom'kar, alternate Blackrock clan",
@@ -6099,7 +5982,6 @@ NS.RegisterNamedMob(89935, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Warsmiths are orcs located in Ironhold Harbor in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cluster Bombs",
@@ -6119,7 +6001,7 @@ NS.RegisterNamedMob(89935, {
 -- === END: 89935 ===
 
 -- === ENTRY: 93265 ===
--- generated: 6e946acf4dab
+-- generated: 855e623ef13f
 NS.RegisterNamedMob(93265, {
     name = "Iron Grimshot",
     subtitle = "Fel orc · Iron Horde",
@@ -6134,7 +6016,6 @@ NS.RegisterNamedMob(93265, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Grimshots are fel orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184800,
@@ -6166,7 +6047,7 @@ NS.RegisterNamedMob(93265, {
 -- === END: 93265 ===
 
 -- === ENTRY: 90585 ===
--- generated: c6bc374c00af
+-- generated: 65fff1bb8c10
 NS.RegisterNamedMob(90585, {
     name = "Iron Wargronn (Tanaan Jungle)",
     subtitle = "Gronn · Iron Horde",
@@ -6181,7 +6062,6 @@ NS.RegisterNamedMob(90585, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Wargronn are gronn located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172781,
@@ -6238,7 +6118,7 @@ NS.RegisterNamedMob(91119, {
 -- === END: 91119 ===
 
 -- === ENTRY: 91250 ===
--- generated: 361ba7c05c7c
+-- generated: 722b50db5074
 NS.RegisterNamedMob(91250, {
     name = "Iron Warwolf",
     subtitle = "Wolf · Iron Horde",
@@ -6253,7 +6133,6 @@ NS.RegisterNamedMob(91250, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Warwolves are wolves located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131944,
@@ -6271,7 +6150,7 @@ NS.RegisterNamedMob(91250, {
 -- === END: 91250 ===
 
 -- === ENTRY: 93579 ===
--- generated: 41cb65129736
+-- generated: 7f140b9248f7
 NS.RegisterNamedMob(93579, {
     name = "Iron Scout (Tanaan Jungle)",
     subtitle = "Orc · Iron Horde",
@@ -6286,7 +6165,6 @@ NS.RegisterNamedMob(93579, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Scouts are orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157843,
@@ -6315,7 +6193,7 @@ NS.RegisterNamedMob(93579, {
 -- === END: 93579 ===
 
 -- === ENTRY: 92028 ===
--- generated: cc916655769a
+-- generated: ff668ba8c09b
 NS.RegisterNamedMob(92028, {
     name = "Herald of Chaos (Draenor)",
     subtitle = "Wrathguard · Burning Legion",
@@ -6330,7 +6208,6 @@ NS.RegisterNamedMob(92028, {
         { "Status", "Killable" },
     },
     summary = [=[Heralds of Chaos are wrathguard found at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170068,
@@ -6366,7 +6243,7 @@ NS.RegisterNamedMob(92028, {
 -- === END: 92028 ===
 
 -- === ENTRY: 90245 ===
--- generated: 8c429f187f25
+-- generated: b867d4848f17
 NS.RegisterNamedMob(90245, {
     name = "Highlands Axebeak",
     subtitle = "Axebeak",
@@ -6380,7 +6257,6 @@ NS.RegisterNamedMob(90245, {
         { "Status", "Killable" },
     },
     summary = [=[Highlands Axebeaks are axebeaks found at the Ruins of Kra'nak in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -6398,7 +6274,7 @@ NS.RegisterNamedMob(90245, {
 -- === END: 90245 ===
 
 -- === ENTRY: 92031 ===
--- generated: 707d542a0e96
+-- generated: 26e1cb22ce97
 NS.RegisterNamedMob(92031, {
     name = "Infernal Devastator",
     subtitle = "Infernal · Burning Legion",
@@ -6414,7 +6290,6 @@ NS.RegisterNamedMob(92031, {
         { "Status", "Killable" },
     },
     summary = [=[Infernal Devastators are infernals found at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182574,
@@ -6453,7 +6328,7 @@ NS.RegisterNamedMob(92031, {
 -- === END: 92031 ===
 
 -- === ENTRY: 93076 ===
--- generated: 0b4c8e3a9887
+-- generated: 22942b2de69a
 NS.RegisterNamedMob(93076, {
     name = "Captain Ironbeard (Tanaan Jungle)",
     subtitle = "Skeletal orc",
@@ -6469,7 +6344,6 @@ NS.RegisterNamedMob(93076, {
     summary = [=[
         Captain Ironbeard is a skeletal orc found in the Grotto of the Double-crossed Captain, located inside the Cave of Betrayal in southwestern Zorammarsh in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170625,
@@ -6531,7 +6405,7 @@ NS.RegisterNamedMob(93076, {
 -- === END: 93076 ===
 
 -- === ENTRY: 80405 ===
--- generated: db2728587f8e
+-- generated: f3436bbd72a9
 NS.RegisterNamedMob(80405, {
     name = "Keravnos Broodmother",
     subtitle = "Hydra",
@@ -6545,7 +6419,6 @@ NS.RegisterNamedMob(80405, {
         { "Status", "Killable" },
     },
     summary = [=[Keravnos Broodmothers are hydras located in Zorammarsh in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162908,
@@ -6559,7 +6432,7 @@ NS.RegisterNamedMob(80405, {
 -- === END: 80405 ===
 
 -- === ENTRY: 96240 ===
--- generated: 1e059c7a13d1
+-- generated: 865b65195c18
 NS.RegisterNamedMob(96240, {
     name = "Lok'goron Hashslinger",
     subtitle = "Orc",
@@ -6573,7 +6446,6 @@ NS.RegisterNamedMob(96240, {
         { "Status", "Killable" },
     },
     summary = [=[The Lok'goron Hashslinger is an orc found in the Lok'goron Foundry in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157843,
@@ -6626,7 +6498,7 @@ NS.RegisterNamedMob(95189, {
 -- === END: 95189 ===
 
 -- === ENTRY: 90437 ===
--- generated: deb4be10d69e
+-- generated: c5a278c382cd
 NS.RegisterNamedMob(90437, {
     name = "Jax'zor",
     subtitle = "Felguard · Burning Legion",
@@ -6643,7 +6515,6 @@ NS.RegisterNamedMob(90437, {
     summary = [=[
         Jax'zor is a felguard located at the Temple of Sha'naar in Tanaan Jungle. The cave entrance is located on the mid-level of the temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183268,
@@ -6668,7 +6539,7 @@ NS.RegisterNamedMob(90437, {
 -- === END: 90437 ===
 
 -- === ENTRY: 80398 ===
--- generated: ab0d1d494fa3
+-- generated: 8c3a244f438c
 NS.RegisterNamedMob(80398, {
     name = "Keravnos",
     subtitle = "Hydra",
@@ -6682,7 +6553,6 @@ NS.RegisterNamedMob(80398, {
         { "Status", "Killable" },
     },
     summary = [=[Keravnos is a hydra located at the Zorammarsh in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161971,
@@ -6778,7 +6648,7 @@ NS.RegisterNamedMob(95236, {
 -- === END: 95236 ===
 
 -- === ENTRY: 90094 ===
--- generated: c5a36606a1d0
+-- generated: 4435739c89e1
 NS.RegisterNamedMob(90094, {
     name = "Harbormaster Korak",
     subtitle = "Orc · Iron Horde",
@@ -6793,7 +6663,6 @@ NS.RegisterNamedMob(90094, {
         { "Status", "Killable" },
     },
     summary = [=[Harbormaster Korak is an orc located at the Ironhold Harbor in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183485,
@@ -6832,7 +6701,7 @@ NS.RegisterNamedMob(90094, {
 -- === END: 90094 ===
 
 -- === ENTRY: 92517 ===
--- generated: 8e36e99d11c5
+-- generated: d0b2ba0bd64d
 NS.RegisterNamedMob(92517, {
     name = "Krell the Serene",
     subtitle = "Saberon · Blackfang tribe",
@@ -6847,7 +6716,6 @@ NS.RegisterNamedMob(92517, {
         { "Status", "Killable" },
     },
     summary = [=[Krell the Serene is saberon located at Fang'rila in the Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78827,
@@ -6886,7 +6754,7 @@ NS.RegisterNamedMob(92517, {
 -- === END: 92517 ===
 
 -- === ENTRY: 95305 ===
--- generated: 9c017848bc03
+-- generated: 99eabffdcca8
 NS.RegisterNamedMob(95305, {
     name = "Ironfang Stalker",
     subtitle = "Wolf",
@@ -6900,7 +6768,6 @@ NS.RegisterNamedMob(95305, {
         { "Status", "Killable" },
     },
     summary = [=[Ironfang Stalkers are wolves located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Caustic Bite",
@@ -6917,7 +6784,7 @@ NS.RegisterNamedMob(95305, {
 -- === END: 95305 ===
 
 -- === ENTRY: 91232 ===
--- generated: bf9bdba526e9
+-- generated: 5826b32026d6
 NS.RegisterNamedMob(91232, {
     name = "Commander Krag'goth",
     subtitle = "Orc · Iron Horde",
@@ -6934,7 +6801,6 @@ NS.RegisterNamedMob(91232, {
     summary = [=[
         Commander Krag'goth is an orc located at The Iron Front in Tanaan Jungle on the outside upper level of a tower. He can often be found staring at Siege Weapon Schematics.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158414,
@@ -7004,7 +6870,7 @@ NS.RegisterNamedMob(95170, {
 -- === END: 95170 ===
 
 -- === ENTRY: 93279 ===
--- generated: b65051919a26
+-- generated: e10d153e659a
 NS.RegisterNamedMob(93279, {
     name = "Kris'kar the Unredeemed",
     subtitle = "Arakkoa",
@@ -7020,7 +6886,6 @@ NS.RegisterNamedMob(93279, {
     summary = [=[
         Kris'kar the Unredeemed is an undead high arakkoa located at the Shrine of the Blazing Crusader in Tanaan Jungle. He slew a group of arakkoa when they re-opened the shrine, with a couple of Outcast servants managing to survive (though now crazed).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158142,
@@ -7063,7 +6928,7 @@ NS.RegisterNamedMob(93279, {
 -- === END: 93279 ===
 
 -- === ENTRY: 80453 ===
--- generated: 67a96add43f4
+-- generated: 79d57b5a39af
 NS.RegisterNamedMob(80453, {
     name = "Keravnos Wanderer",
     subtitle = "Hydra",
@@ -7078,7 +6943,6 @@ NS.RegisterNamedMob(80453, {
         { "Status", "Killable" },
     },
     summary = [=[Keravnos Wanderers are hydras located in Zorammarsh in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162908,
@@ -7092,7 +6956,7 @@ NS.RegisterNamedMob(80453, {
 -- === END: 80453 ===
 
 -- === ENTRY: 80404 ===
--- generated: 813a6d423388
+-- generated: cf1025d1e5d0
 NS.RegisterNamedMob(80404, {
     name = "Keravnos Monitor",
     subtitle = "Hydra",
@@ -7106,7 +6970,6 @@ NS.RegisterNamedMob(80404, {
         { "Status", "Killable" },
     },
     summary = [=[Keravnos Monitors are hydras located in Zorammarsh in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162908,
@@ -7120,7 +6983,7 @@ NS.RegisterNamedMob(80404, {
 -- === END: 80404 ===
 
 -- === ENTRY: 92429 ===
--- generated: 559e5b22ac9b
+-- generated: 136dcf083267
 NS.RegisterNamedMob(92429, {
     name = "Broodlord Ixkor",
     subtitle = "Ravager",
@@ -7134,7 +6997,6 @@ NS.RegisterNamedMob(92429, {
         { "Status", "Killable" },
     },
     summary = [=[Broodlord Ixkor is a ravager located at Thornmire in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185199,
@@ -7164,7 +7026,7 @@ NS.RegisterNamedMob(92429, {
 -- === END: 92429 ===
 
 -- === ENTRY: 94015 ===
--- generated: e8df6b633202
+-- generated: 3445a1bc4a6d
 NS.RegisterNamedMob(94015, {
     name = "Supreme Lord Kazzak",
     subtitle = "Doomlord · Burning Legion",
@@ -7181,7 +7043,6 @@ NS.RegisterNamedMob(94015, {
     summary = [=[
         Supreme Lord Kazzak is a world boss doomlord found at the alternate Throne of Kil'jaeden of Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187664,
@@ -7284,7 +7145,7 @@ NS.RegisterNamedMob(94015, {
 -- === END: 94015 ===
 
 -- === ENTRY: 93370 ===
--- generated: 5a33b29d1746
+-- generated: 22a118c55fb4
 NS.RegisterNamedMob(93370, {
     name = "Lok'goron Sentry",
     subtitle = "Orc · Iron Horde",
@@ -7299,7 +7160,6 @@ NS.RegisterNamedMob(93370, {
         { "Status", "Killable" },
     },
     summary = [=[Lok'goron Sentries are orcs found at the Lok'goron Foundry in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158193,
@@ -7394,7 +7254,7 @@ NS.RegisterNamedMob(92636, {
 -- === END: 92636 ===
 
 -- === ENTRY: 92901 ===
--- generated: 56a07ad2dcb5
+-- generated: 50faeba9b76c
 NS.RegisterNamedMob(92901, {
     name = "Murktide Squallweaver",
     subtitle = "Lobstrok · Murktide",
@@ -7411,7 +7271,6 @@ NS.RegisterNamedMob(92901, {
     summary = [=[
         Murktide Squallweavers are lobstrok located in the Cave of Betrayal and at Scuttler's Coast in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178702,
@@ -7437,7 +7296,7 @@ NS.RegisterNamedMob(92901, {
 -- === END: 92901 ===
 
 -- === ENTRY: 89675 ===
--- generated: 46515949df67
+-- generated: e77e4b454735
 NS.RegisterNamedMob(89675, {
     name = "Commander Org'mok",
     subtitle = "Fel orc · Iron Horde",
@@ -7454,7 +7313,6 @@ NS.RegisterNamedMob(89675, {
     summary = [=[
         Commander Org'mok is a fel orc vignette that roams the Fel Forge in Tanaan Jungle atop Org'mok's Beast. After the beast is killed, Org'mok dismounts and becomes killable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158414,
@@ -7504,7 +7362,7 @@ NS.RegisterNamedMob(89675, {
 -- === END: 89675 ===
 
 -- === ENTRY: 92915 ===
--- generated: 63aee98a32ce
+-- generated: 8ef9cd0772d6
 NS.RegisterNamedMob(92915, {
     name = "Murktide Hatchling",
     subtitle = "Lobstrok · Murktide",
@@ -7521,7 +7379,6 @@ NS.RegisterNamedMob(92915, {
     summary = [=[
         Murktide Hatchlings are lobstrok located in the Cave of Betrayal and at Scuttler's Coast in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131133,
@@ -7535,7 +7392,7 @@ NS.RegisterNamedMob(92915, {
 -- === END: 92915 ===
 
 -- === ENTRY: 93002 ===
--- generated: fc93f5e97e13
+-- generated: ab828a049af9
 NS.RegisterNamedMob(93002, {
     name = "Magwia",
     subtitle = "Riverbeast",
@@ -7549,7 +7406,6 @@ NS.RegisterNamedMob(93002, {
         { "Status", "Killable" },
     },
     summary = [=[Magwia is a riverbeast located at Thundertail Wallow in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -7579,7 +7435,7 @@ NS.RegisterNamedMob(93002, {
 -- === END: 93002 ===
 
 -- === ENTRY: 90438 ===
--- generated: f8e507aedea5
+-- generated: 0e830623340c
 NS.RegisterNamedMob(90438, {
     name = "Lady Oran",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -7596,7 +7452,6 @@ NS.RegisterNamedMob(90438, {
     summary = [=[
         Lady Oran is an eredar located at the Temple of Sha'naar in Tanaan Jungle. She be found in two locations at the temple: Inside the cave in front of the fissure and outdoors on the top level of the temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183396,
@@ -7628,7 +7483,7 @@ NS.RegisterNamedMob(90438, {
 -- === END: 90438 ===
 
 -- === ENTRY: 98408 ===
--- generated: 4a07421c61e9
+-- generated: ee9a04fbd819
 NS.RegisterNamedMob(98408, {
     name = "Fel Overseer Mudlump",
     subtitle = "Orc · Iron Horde",
@@ -7645,7 +7500,6 @@ NS.RegisterNamedMob(98408, {
     summary = [=[
         Fel Overseer Mudlump is a rare elite orc located behind the gates of alternate Hellfire Citadel in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193829,
@@ -7772,7 +7626,7 @@ NS.RegisterNamedMob(95184, {
 -- === END: 95184 ===
 
 -- === ENTRY: 90024 ===
--- generated: b50666196bdd
+-- generated: 3e6c24840143
 NS.RegisterNamedMob(90024, {
     name = "Sergeant Mor'grak",
     subtitle = "Orc · Iron Horde",
@@ -7787,7 +7641,6 @@ NS.RegisterNamedMob(90024, {
         { "Status", "Killable" },
     },
     summary = [=[Sergeant Mor'grak is an orc located at the Ironhold Harbor in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168083,
@@ -7812,7 +7665,7 @@ NS.RegisterNamedMob(90024, {
 -- === END: 90024 ===
 
 -- === ENTRY: 90226 ===
--- generated: f2ffc5107153
+-- generated: f03578fa0ad4
 NS.RegisterNamedMob(90226, {
     name = "Magril the Seer",
     subtitle = "Fel orc · alternate Shadow Council",
@@ -7829,7 +7682,6 @@ NS.RegisterNamedMob(90226, {
     summary = [=[
         Magril the Seer is a disgruntled alternate Shadow Council warlock that has been stationed on the edge of Tanaan Jungle near the alternate Dark Portal, seemingly in exile - another victim of the Shadow Council's cutthroat politics. Magril's Journal states that alternate Grand Warlock Nethekurse outwitted him and stole his place as overseer of the fel conversion pits in the Fel Forge, and that he's attempting to bolster the Dark Portal's enchantments to regain alternate Gul'dan's favor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170396,
@@ -7878,7 +7730,7 @@ NS.RegisterNamedMob(90226, {
 -- === END: 90226 ===
 
 -- === ENTRY: 90163 ===
--- generated: d7a1053c603e
+-- generated: dce5e712788c
 NS.RegisterNamedMob(90163, {
     name = "Ogron Hauler (Tanaan Jungle)",
     subtitle = "Ogron · Iron Horde",
@@ -7893,7 +7745,6 @@ NS.RegisterNamedMob(90163, {
         { "Status", "Killable" },
     },
     summary = [=[Ogron Haulers are ogron located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302399,
@@ -7916,7 +7767,7 @@ NS.RegisterNamedMob(90163, {
 -- === END: 90163 ===
 
 -- === ENTRY: 91695 ===
--- generated: 0ad7c993aa60
+-- generated: 0948d61e3f64
 NS.RegisterNamedMob(91695, {
     name = "Grand Warlock Nethekurse (alternate universe)",
     subtitle = "Fel orc · alternate Shadow Council",
@@ -7935,7 +7786,6 @@ NS.RegisterNamedMob(91695, {
 
         He is in charge of the fel conversion pits at the Fel Forge, a position originally coveted by Magril the Seer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Spin",
@@ -7975,7 +7825,7 @@ NS.RegisterNamedMob(91695, {
 -- === END: 91695 ===
 
 -- === ENTRY: 92411 ===
--- generated: 09cbb9201e48
+-- generated: 4eb50ace9b97
 NS.RegisterNamedMob(92411, {
     name = "Overlord Ma'gruth",
     subtitle = "Fel orc · alternate Shadow Council",
@@ -7990,7 +7840,6 @@ NS.RegisterNamedMob(92411, {
         { "Status", "Killable" },
     },
     summary = [=[Overlord Ma'gruth is an orc located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -8034,7 +7883,7 @@ NS.RegisterNamedMob(92411, {
 -- === END: 92411 ===
 
 -- === ENTRY: 89676 ===
--- generated: 290036102532
+-- generated: 9efc1a977578
 NS.RegisterNamedMob(89676, {
     name = "Org'mok's Beast",
     subtitle = "Fel beast",
@@ -8050,7 +7899,6 @@ NS.RegisterNamedMob(89676, {
     summary = [=[
         Org'mok's Beast is a fel beast that carries Commander Org'mok around the Fel Forge in Tanaan Jungle. After the beast is killed, Org'mok dismounts and becomes killable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171444,
@@ -8064,7 +7912,7 @@ NS.RegisterNamedMob(89676, {
 -- === END: 89676 ===
 
 -- === ENTRY: 92910 ===
--- generated: 0b147ec3deb5
+-- generated: 8a5bd7737b2d
 NS.RegisterNamedMob(92910, {
     name = "Murktide Slashclaw",
     subtitle = "Lobstrok · Murktide",
@@ -8081,7 +7929,6 @@ NS.RegisterNamedMob(92910, {
     summary = [=[
         Murktide Slashclaws are lobstrok located in the Cave of Betrayal and at Scuttler's Coast in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178703,
@@ -8095,7 +7942,7 @@ NS.RegisterNamedMob(92910, {
 -- === END: 92910 ===
 
 -- === ENTRY: 89749 ===
--- generated: 91f197a83529
+-- generated: e29a88cc1c48
 NS.RegisterNamedMob(89749, {
     name = "Marsh Gulper",
     subtitle = "Toad",
@@ -8109,7 +7956,6 @@ NS.RegisterNamedMob(89749, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Gulpers are toads located in Zorammarsh and at the Fang'rila lake in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158531,
@@ -8132,7 +7978,7 @@ NS.RegisterNamedMob(89749, {
 -- === END: 89749 ===
 
 -- === ENTRY: 90811 ===
--- generated: 369c67beba33
+-- generated: 39abfc441b28
 NS.RegisterNamedMob(90811, {
     name = "Nefarious Fiend",
     subtitle = "Imp",
@@ -8148,7 +7994,6 @@ NS.RegisterNamedMob(90811, {
     summary = [=[
         Nefarious Fiends are imps that are summoned by Sethekk Invokers at the Ruins of Kra'nak in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182899,
@@ -8171,7 +8016,7 @@ NS.RegisterNamedMob(90811, {
 -- === END: 90811 ===
 
 -- === ENTRY: 95185 ===
--- generated: d83593b89d28
+-- generated: 9f8281608b0e
 NS.RegisterNamedMob(95185, {
     name = "Ralstiroth",
     subtitle = "Nathrezim",
@@ -8185,7 +8030,6 @@ NS.RegisterNamedMob(95185, {
         { "Status", "Killable" },
     },
     summary = [=[Ralstiroth is a nathrezim located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183810,
@@ -8208,7 +8052,7 @@ NS.RegisterNamedMob(95185, {
 -- === END: 95185 ===
 
 -- === ENTRY: 108181 ===
--- generated: 6447551fda7f
+-- generated: 9f52671c2dca
 NS.RegisterNamedMob(108181, {
     name = "Reassigned Warbeast",
     subtitle = "Clefthoof · Iron Horde",
@@ -8223,7 +8067,6 @@ NS.RegisterNamedMob(108181, {
         { "Status", "Killable" },
     },
     summary = [=[Reassigned Warbeast is a clefthoof located in Ironhold Harbor in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Headbutt",
@@ -8263,7 +8106,7 @@ NS.RegisterNamedMob(90080, {
 -- === END: 90080 ===
 
 -- === ENTRY: 92536 ===
--- generated: eeae6c8981ed
+-- generated: 0c96d1e02899
 NS.RegisterNamedMob(92536, {
     name = "Pale Oracle",
     subtitle = "Pale orc",
@@ -8277,7 +8120,6 @@ NS.RegisterNamedMob(92536, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Oracle is a pale orc located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Reflexes",
@@ -8322,7 +8164,7 @@ NS.RegisterNamedMob(92537, {
 -- === END: 92537 ===
 
 -- === ENTRY: 91009 ===
--- generated: 0f61592f9297
+-- generated: 87f9e57e2055
 NS.RegisterNamedMob(91009, {
     name = "Putre'thar",
     subtitle = "Void hound",
@@ -8336,7 +8178,6 @@ NS.RegisterNamedMob(91009, {
         { "Status", "Killable" },
     },
     summary = [=[Putre'thar is a void hound located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183720,
@@ -8370,7 +8211,7 @@ NS.RegisterNamedMob(91009, {
 -- === END: 91009 ===
 
 -- === ENTRY: 92197 ===
--- generated: 75a949695759
+-- generated: 72b2591db464
 NS.RegisterNamedMob(92197, {
     name = "Relgor",
     subtitle = "Orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -8385,7 +8226,6 @@ NS.RegisterNamedMob(92197, {
         { "Status", "Killable" },
     },
     summary = [=[Relgor is an orc located at Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188504,
@@ -8433,7 +8273,7 @@ NS.RegisterNamedMob(92197, {
 -- === END: 92197 ===
 
 -- === ENTRY: 92607 ===
--- generated: c0422a51d8e2
+-- generated: a460efc6295d
 NS.RegisterNamedMob(92607, {
     name = "Python Hatchling",
     subtitle = "Snake",
@@ -8447,7 +8287,6 @@ NS.RegisterNamedMob(92607, {
         { "Status", "Killable" },
     },
     summary = [=[Python Hatchlings are snakes located in Zorammarsh in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34811,
@@ -8524,7 +8363,7 @@ NS.RegisterNamedMob(95179, {
 -- === END: 95179 ===
 
 -- === ENTRY: 91227 ===
--- generated: 4f3a54b44a0a
+-- generated: d27222113c8e
 NS.RegisterNamedMob(91227, {
     name = "Remnant of the Blood Moon",
     subtitle = "Ooze",
@@ -8540,7 +8379,6 @@ NS.RegisterNamedMob(91227, {
     summary = [=[
         The Remnant of the Blood Moon is an ooze that appears when the Blood Moon is destroyed at the blood altar in Zeth'Gol in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185167,
@@ -8597,7 +8435,7 @@ NS.RegisterNamedMob(92529, {
 -- === END: 92529 ===
 
 -- === ENTRY: 90782 ===
--- generated: 04b810b3d865
+-- generated: b4dbdf623a7b
 NS.RegisterNamedMob(90782, {
     name = "Rasthe",
     subtitle = "Skeletal wind serpent · alternate Sethekk",
@@ -8613,7 +8451,6 @@ NS.RegisterNamedMob(90782, {
     summary = [=[
         Rasthe, Son of Sethe, is a skeletal wind serpent vignette at the Ruins of Kra'nak in Tanaan Jungle. He is being revived by the alternate Sethekk arakkoa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Downdraft",
@@ -8638,7 +8475,7 @@ NS.RegisterNamedMob(90782, {
 -- === END: 90782 ===
 
 -- === ENTRY: 92817 ===
--- generated: b6477f068f05
+-- generated: 1b6eb0ac579c
 NS.RegisterNamedMob(92817, {
     name = "Rendarr",
     subtitle = "Saberon · Blackfang tribe",
@@ -8657,7 +8494,6 @@ NS.RegisterNamedMob(92817, {
 
         The Major Blackfang Challenge Totem will summon him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174768,
@@ -8682,7 +8518,7 @@ NS.RegisterNamedMob(92817, {
 -- === END: 92817 ===
 
 -- === ENTRY: 95177 ===
--- generated: 22eec2272ecf
+-- generated: 09dfc43cea26
 NS.RegisterNamedMob(95177, {
     name = "Ranotheric",
     subtitle = "Nathrezim",
@@ -8696,7 +8532,6 @@ NS.RegisterNamedMob(95177, {
         { "Status", "Killable" },
     },
     summary = [=[Ranotheric is a nathrezim located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183810,
@@ -8724,7 +8559,7 @@ NS.RegisterNamedMob(95177, {
 -- === END: 95177 ===
 
 -- === ENTRY: 93334 ===
--- generated: d73ffc910154
+-- generated: d036efa80e2e
 NS.RegisterNamedMob(93334, {
     name = "Prophetess of Devastation",
     subtitle = "Shivarra · Burning Legion",
@@ -8739,7 +8574,6 @@ NS.RegisterNamedMob(93334, {
         { "Status", "Killable" },
     },
     summary = [=[Prophetess of Devastation is a shivarra located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heat Wave",
@@ -8792,7 +8626,7 @@ NS.RegisterNamedMob(92563, {
 -- === END: 92563 ===
 
 -- === ENTRY: 90522 ===
--- generated: 7b64a4192be4
+-- generated: fd98c9072b16
 NS.RegisterNamedMob(90522, {
     name = "Remnant of Cindral",
     subtitle = "Ooze",
@@ -8807,7 +8641,6 @@ NS.RegisterNamedMob(90522, {
         { "Status", "Killable" },
     },
     summary = [=[Remnants of Cindral are oozes located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Immolation",
@@ -8824,7 +8657,7 @@ NS.RegisterNamedMob(90522, {
 -- === END: 90522 ===
 
 -- === ENTRY: 92530 ===
--- generated: c80a2704d9b5
+-- generated: a98e77b0574a
 NS.RegisterNamedMob(92530, {
     name = "Pale Bestower",
     subtitle = "Pale orc",
@@ -8838,7 +8671,6 @@ NS.RegisterNamedMob(92530, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Bestowers are pale orcs found at Ironmonger's Hold in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160376,
@@ -8879,7 +8711,7 @@ NS.RegisterNamedMob(89745, {
 -- === END: 89745 ===
 
 -- === ENTRY: 90221 ===
--- generated: 753f4ebdb7b8
+-- generated: 7bde18febca4
 NS.RegisterNamedMob(90221, {
     name = "Rulkrik the Pillager",
     subtitle = "Orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -8894,7 +8726,6 @@ NS.RegisterNamedMob(90221, {
         { "Status", "Killable" },
     },
     summary = [=[Rulkrik the Pillager is an orc located at Zeth'Kur in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184382,
@@ -8926,7 +8757,7 @@ NS.RegisterNamedMob(90221, {
 -- === END: 90221 ===
 
 -- === ENTRY: 92274 ===
--- generated: 015a1341e8d1
+-- generated: b72efa1a2189
 NS.RegisterNamedMob(92274, {
     name = "Painmistress Selora",
     subtitle = "Sayaad",
@@ -8940,7 +8771,6 @@ NS.RegisterNamedMob(92274, {
         { "Status", "Killable" },
     },
     summary = [=[Painmistress Selora is a succubus located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183751,
@@ -8977,7 +8807,7 @@ NS.RegisterNamedMob(92274, {
 -- === END: 92274 ===
 
 -- === ENTRY: 95183 ===
--- generated: 93e1164f746b
+-- generated: acfc656910fd
 NS.RegisterNamedMob(95183, {
     name = "Ril'Morgus",
     subtitle = "Nathrezim",
@@ -8991,7 +8821,6 @@ NS.RegisterNamedMob(95183, {
         { "Status", "Killable" },
     },
     summary = [=[Ril'Morgus is a nathrezim located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183810,
@@ -9026,7 +8855,7 @@ NS.RegisterNamedMob(95183, {
 -- === END: 95183 ===
 
 -- === ENTRY: 92575 ===
--- generated: 8640d0a95409
+-- generated: 7aa0f56ee999
 NS.RegisterNamedMob(92575, {
     name = "Sargerei Summoner",
     subtitle = "Draenei · Sargerei, Burning Legion",
@@ -9043,7 +8872,6 @@ NS.RegisterNamedMob(92575, {
     summary = [=[
         Sargerei Summoners are draenei located at the Temple of Sha'naar in Tanaan Jungle. They have forsaken the rest of the draenei people in exchange for demonic power. Now part of the Sargerei, they inhabit the once sacred draenei temple and carry out alternate Gul'dan's bidding by summoning demons. They can be seen throughout the temple with Dark Felstalkers in tow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84533,
@@ -9125,7 +8953,7 @@ NS.RegisterNamedMob(90421, {
 -- === END: 90421 ===
 
 -- === ENTRY: 90649 ===
--- generated: f59790510f25
+-- generated: 8d46723025ef
 NS.RegisterNamedMob(90649, {
     name = "Sethekk Dreadclaw",
     subtitle = "Arakkoa · alternate Sethekk, alternate Shadow Council",
@@ -9141,7 +8969,6 @@ NS.RegisterNamedMob(90649, {
         { "Status", "Killable" },
     },
     summary = [=[Sethekk Dreadclaws are arakkoa located in the Ruins of Kra'nak in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174844,
@@ -9173,7 +9000,7 @@ NS.RegisterNamedMob(90649, {
 -- === END: 90649 ===
 
 -- === ENTRY: 92627 ===
--- generated: e12892f50f53
+-- generated: f4f45a5f739c
 NS.RegisterNamedMob(92627, {
     name = "Rendrak",
     subtitle = "Bat",
@@ -9189,7 +9016,6 @@ NS.RegisterNamedMob(92627, {
     summary = [=[
         Rendrak is a bat located at Zorammarsh in Tanaan Jungle. It will be summoned when heroes combine 10 Smelly Musk Gland.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184371,
@@ -9219,7 +9045,7 @@ NS.RegisterNamedMob(92627, {
 -- === END: 92627 ===
 
 -- === ENTRY: 89744 ===
--- generated: 41b6473095cb
+-- generated: 1597afdb26d0
 NS.RegisterNamedMob(89744, {
     name = "Scaleclaw Lashtail",
     subtitle = "Raptor",
@@ -9233,7 +9059,6 @@ NS.RegisterNamedMob(89744, {
         { "Status", "Killable" },
     },
     summary = [=[Scaleclaw Lashtails are raptors located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165308,
@@ -9252,7 +9077,7 @@ NS.RegisterNamedMob(89744, {
 -- === END: 89744 ===
 
 -- === ENTRY: 94472 ===
--- generated: a28aa272b7f0
+-- generated: 8ceaac2970c1
 NS.RegisterNamedMob(94472, {
     name = "Savage Whale Shark",
     subtitle = "Whale shark",
@@ -9266,7 +9091,6 @@ NS.RegisterNamedMob(94472, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Whale Sharks are whale sharks located around Ironhold Harbor in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221425,
@@ -9296,7 +9120,7 @@ NS.RegisterNamedMob(94472, {
 -- === END: 94472 ===
 
 -- === ENTRY: 90312 ===
--- generated: 7df1fa19a633
+-- generated: 3f4f2adc3c77
 NS.RegisterNamedMob(90312, {
     name = "Sethekk Neophyte",
     subtitle = "Arakkoa · alternate Sethekk, alternate Shadow Council",
@@ -9314,7 +9138,6 @@ NS.RegisterNamedMob(90312, {
     summary = [=[
         Sethekk Neophytes are arakkoa located in the Ruins of Kra'nak in Tanaan Jungle. Some are performing rituals at Ritual Circles and Felflame Orbs under the tutelage of Felborn Instructors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180589,
@@ -9366,7 +9189,7 @@ NS.RegisterNamedMob(90312, {
 -- === END: 90312 ===
 
 -- === ENTRY: 91727 ===
--- generated: 81fcef130ec5
+-- generated: 7bdaee8639b1
 NS.RegisterNamedMob(91727, {
     name = "Executor Riloth",
     subtitle = "Doomguard · Burning Legion",
@@ -9381,7 +9204,6 @@ NS.RegisterNamedMob(91727, {
         { "Status", "Killable" },
     },
     summary = [=[Executor Riloth is a doomguard located at the Fel Forge in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170802,
@@ -9433,7 +9255,7 @@ NS.RegisterNamedMob(91727, {
 -- === END: 91727 ===
 
 -- === ENTRY: 90654 ===
--- generated: e29446ff9690
+-- generated: 84fa1769a965
 NS.RegisterNamedMob(90654, {
     name = "Sethekk Invoker",
     subtitle = "Arakkoa · alternate Sethekk, alternate Shadow Council",
@@ -9449,7 +9271,6 @@ NS.RegisterNamedMob(90654, {
         { "Status", "Killable" },
     },
     summary = [=[Sethekk Invokers are arakkoa located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -9479,7 +9300,7 @@ NS.RegisterNamedMob(90654, {
 -- === END: 90654 ===
 
 -- === ENTRY: 90885 ===
--- generated: 1014e1950eef
+-- generated: 82e874fac103
 NS.RegisterNamedMob(90885, {
     name = "Rogond the Tracker",
     subtitle = "Orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -9494,7 +9315,6 @@ NS.RegisterNamedMob(90885, {
         { "Status", "Killable" },
     },
     summary = [=[Rogond the Tracker is an orc located at Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting",
@@ -9560,7 +9380,7 @@ NS.RegisterNamedMob(88920, {
 -- === END: 88920 ===
 
 -- === ENTRY: 89742 ===
--- generated: 4b3a93a38368
+-- generated: f3b34e22e5de
 NS.RegisterNamedMob(89742, {
     name = "Scaleclaw Devourer",
     subtitle = "Raptor",
@@ -9574,7 +9394,6 @@ NS.RegisterNamedMob(89742, {
         { "Status", "Killable" },
     },
     summary = [=[Scaleclaw Devourers are raptors located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165308,
@@ -9593,7 +9412,7 @@ NS.RegisterNamedMob(89742, {
 -- === END: 89742 ===
 
 -- === ENTRY: 90295 ===
--- generated: 0d5512b669cc
+-- generated: 9ff3a7a452e2
 NS.RegisterNamedMob(90295, {
     name = "Sargerei Nullifier",
     subtitle = "Draenei · Sargerei, Burning Legion",
@@ -9611,7 +9430,6 @@ NS.RegisterNamedMob(90295, {
     summary = [=[
         Sargerei Nullifiers are draenei found at the Temple of Sha'naar in Tanaan Jungle. They have forsaken the rest of the draenei people and joined the Sargerei. Now in service alternate Gul'dan, they guard the once sacred draenei temple, as well as take part in torturing the souls trapped within.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Felfire Slam",
@@ -9650,7 +9468,7 @@ NS.RegisterNamedMob(90295, {
 -- === END: 90295 ===
 
 -- === ENTRY: 91088 ===
--- generated: b3175ff7f127
+-- generated: b8f786aade0d
 NS.RegisterNamedMob(91088, {
     name = "Sargerei Adept",
     subtitle = "Draenei · Sargerei",
@@ -9665,7 +9483,6 @@ NS.RegisterNamedMob(91088, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Adepts are draenei located in the Blighted Hollow in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32741,
@@ -9722,7 +9539,7 @@ NS.RegisterNamedMob(95176, {
 -- === END: 95176 ===
 
 -- === ENTRY: 90286 ===
--- generated: 7f1bc1bfe932
+-- generated: c779b54c735e
 NS.RegisterNamedMob(90286, {
     name = "Sargerei Felbinder",
     subtitle = "Draenei · Sargerei, Burning Legion",
@@ -9739,7 +9556,6 @@ NS.RegisterNamedMob(90286, {
     summary = [=[
         Sargerei Felbinders are draenei located at the Temple of Sha'naar in Tanaan Jungle. They have forsaken the rest of the draenei people in exchange for demonic powers. Now part of the Sargerei, they inhabit the once sacred draenei temple of Sha'naar, where they carry out Gul'dan's bidding by torturing and subjugating the souls trapped within.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -9778,7 +9594,7 @@ NS.RegisterNamedMob(90286, {
 -- === END: 90286 ===
 
 -- === ENTRY: 90607 ===
--- generated: 37e703b59d08
+-- generated: 6bdd8d2833c0
 NS.RegisterNamedMob(90607, {
     name = "Sethekk Oracle (Tanaan Jungle)",
     subtitle = "Arakkoa · alternate Sethekk, alternate Shadow Council",
@@ -9794,7 +9610,6 @@ NS.RegisterNamedMob(90607, {
         { "Status", "Killable" },
     },
     summary = [=[Sethekk Oracles are arakkoa located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183323,
@@ -9843,7 +9658,7 @@ NS.RegisterNamedMob(93236, {
 -- === END: 93236 ===
 
 -- === ENTRY: 92937 ===
--- generated: 671230a30889
+-- generated: 875232fc193d
 NS.RegisterNamedMob(92937, {
     name = "Soul Fragment (Tanaan Jungle)",
     subtitle = "Skeletal wind serpent",
@@ -9858,7 +9673,6 @@ NS.RegisterNamedMob(92937, {
     summary = [=[
         Soul Fragments are skeletal wind serpents summoned by Rasthe at the Ruins of Kra'nak in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184174,
@@ -9872,7 +9686,7 @@ NS.RegisterNamedMob(92937, {
 -- === END: 92937 ===
 
 -- === ENTRY: 93001 ===
--- generated: 7a8f0c3ec5ba
+-- generated: f61c366fcd4c
 NS.RegisterNamedMob(93001, {
     name = "Szirek the Twisted",
     subtitle = "Fel orc · Iron Horde",
@@ -9887,7 +9701,6 @@ NS.RegisterNamedMob(93001, {
         { "Status", "Killable" },
     },
     summary = [=[Szirek the Twisted is a fel orc located at The Iron Front in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183905,
@@ -9957,7 +9770,7 @@ NS.RegisterNamedMob(93001, {
 -- === END: 93001 ===
 
 -- === ENTRY: 92495 ===
--- generated: e598098abe5d
+-- generated: 00b5096aee11
 NS.RegisterNamedMob(92495, {
     name = "Soulslicer",
     subtitle = "Saberon · Blackfang tribe",
@@ -9972,7 +9785,6 @@ NS.RegisterNamedMob(92495, {
         { "Status", "Killable" },
     },
     summary = [=[Soulslicer is saberon located at Fang'rila in the Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184017,
@@ -10007,7 +9819,7 @@ NS.RegisterNamedMob(92495, {
 -- === END: 92495 ===
 
 -- === ENTRY: 95044 ===
--- generated: 97515ae088f9
+-- generated: 2b2edb8e1b12
 NS.RegisterNamedMob(95044, {
     name = "Terrorfist",
     subtitle = "Gronnling · Iron Horde",
@@ -10027,7 +9839,6 @@ NS.RegisterNamedMob(95044, {
         When it spawns, it will be marked on the world map with and a zone-wide announcement will be broadcasted:
         - "Frogan"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172679,
@@ -10082,7 +9893,7 @@ NS.RegisterNamedMob(89697, {
 -- === END: 89697 ===
 
 -- === ENTRY: 92606 ===
--- generated: e6bc0cbac566
+-- generated: 82c5fb693a75
 NS.RegisterNamedMob(92606, {
     name = "Sylissa",
     subtitle = "Snake",
@@ -10096,7 +9907,6 @@ NS.RegisterNamedMob(92606, {
         { "Status", "Killable" },
     },
     summary = [=[Sylissa is a snake located at Zorammarsh in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147430,
@@ -10150,7 +9960,7 @@ NS.RegisterNamedMob(92887, {
 -- === END: 92887 ===
 
 -- === ENTRY: 93003 ===
--- generated: 21d95f800d37
+-- generated: 22be47754553
 NS.RegisterNamedMob(93003, {
     name = "Tanaan Gloomhunter",
     subtitle = "Warp stalker",
@@ -10164,7 +9974,6 @@ NS.RegisterNamedMob(93003, {
         { "Status", "Killable" },
     },
     summary = [=[Tanaan Gloomhunters are warp stalkers located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173876,
@@ -10229,7 +10038,7 @@ NS.RegisterNamedMob(92912, {
 -- === END: 92912 ===
 
 -- === ENTRY: 90254 ===
--- generated: 06c4a5ca4321
+-- generated: 03826a146b62
 NS.RegisterNamedMob(90254, {
     name = "Thargruk the Defiler",
     subtitle = "Fel orc · alternate Shadow Council, Iron Horde",
@@ -10244,7 +10053,6 @@ NS.RegisterNamedMob(90254, {
         { "Status", "Killable" },
     },
     summary = [=[Thargruk the Defiler is an orc located in eastern Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169185,
@@ -10284,7 +10092,7 @@ NS.RegisterNamedMob(90254, {
 -- === END: 90254 ===
 
 -- === ENTRY: 90225 ===
--- generated: ca45e2abf265
+-- generated: cdeaaff48076
 NS.RegisterNamedMob(90225, {
     name = "Shadow Vanguard (Tanaan Jungle)",
     subtitle = "Orc · Iron Horde",
@@ -10299,7 +10107,6 @@ NS.RegisterNamedMob(90225, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Vanguards are orcs located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170371,
@@ -10326,7 +10133,7 @@ NS.RegisterNamedMob(90225, {
 -- === END: 90225 ===
 
 -- === ENTRY: 93266 ===
--- generated: 22ed848e2b8a
+-- generated: e41163025d9c
 NS.RegisterNamedMob(93266, {
     name = "Summoned Felhound",
     subtitle = "Felhound",
@@ -10342,7 +10149,6 @@ NS.RegisterNamedMob(93266, {
     summary = [=[
         Summoned Felhounds are felhounds found alongside Felsworn Conjurers at Warcamp Gromdar in Tanaan Jungle. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170778,
@@ -10360,7 +10166,7 @@ NS.RegisterNamedMob(93266, {
 -- === END: 93266 ===
 
 -- === ENTRY: 91262 ===
--- generated: d0630b8eeb97
+-- generated: dd0d89b48aa0
 NS.RegisterNamedMob(91262, {
     name = "Summoned Fiend",
     subtitle = "Imp",
@@ -10376,7 +10182,6 @@ NS.RegisterNamedMob(91262, {
     summary = [=[
         The Summoned Fiend is an imp that appears to be getting tortured by a Sethekk Neophyte at the Ruins of Kra'nak in Tanaan Jungle. A nearby Felborn Enforcer will periodically point and laugh at it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169036,
@@ -10413,7 +10218,7 @@ NS.RegisterNamedMob(91262, {
 -- === END: 91262 ===
 
 -- === ENTRY: 93217 ===
--- generated: 0177d5763225
+-- generated: c3efb14ae19f
 NS.RegisterNamedMob(93217, {
     name = "Tanglewood Ancient",
     subtitle = "Draenor ancient",
@@ -10427,7 +10232,6 @@ NS.RegisterNamedMob(93217, {
         { "Status", "Killable" },
     },
     summary = [=[Tanglewood Ancients are Draenor ancients found at various areas in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165851,
@@ -10450,7 +10254,7 @@ NS.RegisterNamedMob(93217, {
 -- === END: 93217 ===
 
 -- === ENTRY: 92451 ===
--- generated: b35fbac50e8a
+-- generated: db523cd97604
 NS.RegisterNamedMob(92451, {
     name = "Varyx the Damned",
     subtitle = "Arakkoa · alternate Sethekk",
@@ -10467,7 +10271,6 @@ NS.RegisterNamedMob(92451, {
     summary = [=[
         Varyx the Damned is an arakkoa located at the Ruins of Kra'nak, one of the many rare mobs of Tanaan Jungle which could be found by the Hunter's Seeking Crystal and Master Hunter's Seeking Crystal. He was originally designed to be "activated" by 5 different players blocking beams of energy leading to him, but this mechanic was removed after several hotfix attempts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185277,
@@ -10505,7 +10308,7 @@ NS.RegisterNamedMob(92451, {
 -- === END: 92451 ===
 
 -- === ENTRY: 90429 ===
--- generated: 07431cdc8bae
+-- generated: 5741acd0bb00
 NS.RegisterNamedMob(90429, {
     name = "Imp-Master Valessa",
     subtitle = "Draenei · Sargerei",
@@ -10520,7 +10323,6 @@ NS.RegisterNamedMob(90429, {
         { "Status", "Killable" },
     },
     summary = [=[Imp-Master Valessa is a draenei located at the Temple of Sha'naar in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -10548,7 +10350,7 @@ NS.RegisterNamedMob(90429, {
 -- === END: 90429 ===
 
 -- === ENTRY: 92002 ===
--- generated: d7a1156169e1
+-- generated: b275a37990ab
 NS.RegisterNamedMob(92002, {
     name = "Vile Packhunter",
     subtitle = "Felstalker · Burning Legion",
@@ -10563,7 +10365,6 @@ NS.RegisterNamedMob(92002, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Packhunters are felstalkers located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183820,
@@ -10586,7 +10387,7 @@ NS.RegisterNamedMob(92002, {
 -- === END: 92002 ===
 
 -- === ENTRY: 93028 ===
--- generated: 875908afcae2
+-- generated: 6f7d2d1ddd93
 NS.RegisterNamedMob(93028, {
     name = "Driss Vile",
     subtitle = "Orc · Iron Horde",
@@ -10601,7 +10402,6 @@ NS.RegisterNamedMob(93028, {
         { "Status", "Killable" },
     },
     summary = [=[Driss Vile is an orc located at Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185997,
@@ -10658,7 +10458,7 @@ NS.RegisterNamedMob(93028, {
 -- === END: 93028 ===
 
 -- === ENTRY: 89756 ===
--- generated: f5bd4ceedabf
+-- generated: eb678e49ae51
 NS.RegisterNamedMob(89756, {
     name = "Undergrowth Lurker",
     subtitle = "Bone spider",
@@ -10672,7 +10472,6 @@ NS.RegisterNamedMob(89756, {
         { "Status", "Killable" },
     },
     summary = [=[Undergrowth Lurkers are bone spiders located in the Felblight in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165779,
@@ -10849,7 +10648,7 @@ NS.RegisterNamedMob(92574, {
 -- === END: 92574 ===
 
 -- === ENTRY: 90442 ===
--- generated: 0ff0ea4cf1fc
+-- generated: 7a51891ae8a6
 NS.RegisterNamedMob(90442, {
     name = "Mistress Thavra",
     subtitle = "Shivarra · Burning Legion",
@@ -10866,7 +10665,6 @@ NS.RegisterNamedMob(90442, {
     summary = [=[
         Mistress Thavra is a shivarra located at the Temple of Sha'naar in Tanaan Jungle. She can be found at the end of the upper level inside the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170325,
@@ -10891,7 +10689,7 @@ NS.RegisterNamedMob(90442, {
 -- === END: 90442 ===
 
 -- === ENTRY: 91374 ===
--- generated: 2cad51a4170c
+-- generated: 551f78cbd394
 NS.RegisterNamedMob(91374, {
     name = "Podlord Wakkawam",
     subtitle = "Podling",
@@ -10905,7 +10703,6 @@ NS.RegisterNamedMob(91374, {
         { "Status", "Killable" },
     },
     summary = [=[Podlord Wakkawam is a podling located at the Rainfern Grotto in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15656,
@@ -10939,7 +10736,7 @@ NS.RegisterNamedMob(91374, {
 -- === END: 91374 ===
 
 -- === ENTRY: 91047 ===
--- generated: ca7e96dd147b
+-- generated: cff0b860d43b
 NS.RegisterNamedMob(91047, {
     name = "Wakkaling",
     subtitle = "Podling",
@@ -10953,7 +10750,6 @@ NS.RegisterNamedMob(91047, {
         { "Status", "Killable" },
     },
     summary = [=[Wakkalings are podlings located in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166605,
@@ -10971,7 +10767,7 @@ NS.RegisterNamedMob(91047, {
 -- === END: 91047 ===
 
 -- === ENTRY: 95054 ===
--- generated: 56ca5118b08d
+-- generated: 85cba21cd839
 NS.RegisterNamedMob(95054, {
     name = "Vengeance (Tanaan Jungle)",
     subtitle = "Avatar",
@@ -10990,7 +10786,6 @@ NS.RegisterNamedMob(95054, {
         When it spawns, it will be marked on the world map with and a zone-wide announcement will be broadcasted:
         - "Tyrant Velhari"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170178,
@@ -11019,7 +10814,7 @@ NS.RegisterNamedMob(95054, {
 -- === END: 95054 ===
 
 -- === ENTRY: 92979 ===
--- generated: 0c646718f149
+-- generated: a82e4455324e
 NS.RegisterNamedMob(92979, {
     name = "Thundertail Riverbeast",
     subtitle = "Riverbeast",
@@ -11033,7 +10828,6 @@ NS.RegisterNamedMob(92979, {
         { "Status", "Killable" },
     },
     summary = [=[Thundertail Riverbeasts are riverbeasts found at the Thundertail Wallow in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -11060,7 +10854,7 @@ NS.RegisterNamedMob(92979, {
 -- === END: 92979 ===
 
 -- === ENTRY: 93175 ===
--- generated: e14a7ec548ea
+-- generated: 0879fec48188
 NS.RegisterNamedMob(93175, {
     name = "Uncontrolled Distortion",
     subtitle = "Arcane elemental",
@@ -11076,7 +10870,6 @@ NS.RegisterNamedMob(93175, {
     summary = [=[
         The Uncontrolled Distortion is an arcane elemental found next to the Book of Zyzzix and Understudy Zyzzix's corpse at the Fel Forge in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167616,
@@ -11100,7 +10893,7 @@ NS.RegisterNamedMob(93175, {
 -- === END: 93175 ===
 
 -- === ENTRY: 93621 ===
--- generated: e71db28d5c85
+-- generated: 74ce84fbcb64
 NS.RegisterNamedMob(93621, {
     name = "Undergrowth Bloom",
     subtitle = "Lasher",
@@ -11116,7 +10909,6 @@ NS.RegisterNamedMob(93621, {
     summary = [=[
         Undergrowth Blooms are lashers found at the Bleeding Hollow Hunting Grounds and just west of Vol'mar in Tanaan Jungle. They are mostly buried except for their heads until they are attacked. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169567,
@@ -11130,7 +10922,7 @@ NS.RegisterNamedMob(93621, {
 -- === END: 93621 ===
 
 -- === ENTRY: 90122 ===
--- generated: 232cb8a539a2
+-- generated: 856cdf513215
 NS.RegisterNamedMob(90122, {
     name = "Zoug the Heavy",
     subtitle = "Ogron · Iron Horde",
@@ -11145,7 +10937,6 @@ NS.RegisterNamedMob(90122, {
         { "Status", "Killable" },
     },
     summary = [=[Zoug the Heavy is an ogron located at the Ironhold Harbor in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183455,
@@ -11179,7 +10970,7 @@ NS.RegisterNamedMob(90122, {
 -- === END: 90122 ===
 
 -- === ENTRY: 91087 ===
--- generated: e76d4881df2d
+-- generated: b55cd526d017
 NS.RegisterNamedMob(91087, {
     name = "Zeter'el",
     subtitle = "Overfiend · Burning Legion",
@@ -11194,7 +10985,6 @@ NS.RegisterNamedMob(91087, {
         { "Status", "Killable" },
     },
     summary = [=[Zeter'el is an overfiend vignette located in the Blighted Hollow in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184228,
@@ -11248,7 +11038,7 @@ NS.RegisterNamedMob(95165, {
 -- === END: 95165 ===
 
 -- === ENTRY: 92408 ===
--- generated: dad5abb03f0f
+-- generated: c4c3992d8e7c
 NS.RegisterNamedMob(92408, {
     name = "Xanzith the Everlasting",
     subtitle = "Observer",
@@ -11264,7 +11054,6 @@ NS.RegisterNamedMob(92408, {
     summary = [=[
         Xanzith the Everlasting is an observer located at the alternate Throne of Kil'jaeden in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183656,
@@ -11292,7 +11081,7 @@ NS.RegisterNamedMob(92408, {
 -- === END: 92408 ===
 
 -- === ENTRY: 95164 ===
--- generated: f91e108146c9
+-- generated: d4ecd4111a0b
 NS.RegisterNamedMob(95164, {
     name = "Zemorath",
     subtitle = "Nathrezim · Burning Legion",
@@ -11312,7 +11101,6 @@ NS.RegisterNamedMob(95164, {
 
         He also appears during the Legion Assaults, during the assault on Stormheim, where he corrupts the local Bilgefin murlocs into the Legion's service.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carrion Swarm",
@@ -11357,7 +11145,7 @@ NS.RegisterNamedMob(95164, {
 -- === END: 95164 ===
 
 -- === ENTRY: 95173 ===
--- generated: f8025521d075
+-- generated: 52089ac6fe73
 NS.RegisterNamedMob(95173, {
     name = "Xalgros",
     subtitle = "Nathrezim",
@@ -11371,7 +11159,6 @@ NS.RegisterNamedMob(95173, {
         { "Status", "Killable" },
     },
     summary = [=[Xalgros is a nathrezim located at the alternate Throne of Kil'jaeden in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183810,
@@ -11399,7 +11186,7 @@ NS.RegisterNamedMob(95173, {
 -- === END: 95173 ===
 
 -- === ENTRY: 90936 ===
--- generated: 340cc4368826
+-- generated: 192cd40d9b67
 NS.RegisterNamedMob(90936, {
     name = "Bloodhunter Zulk",
     subtitle = "Orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -11414,7 +11201,6 @@ NS.RegisterNamedMob(90936, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodhunter Zulk is an orc located at Zeth'Gol in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163586,
@@ -11539,7 +11325,7 @@ NS.RegisterNamedMob(78509, {
 -- === END: 78509 ===
 
 -- === ENTRY: 78830 ===
--- generated: 678f9e207cfb
+-- generated: d1554ce8d7d0
 NS.RegisterNamedMob(78830, {
     name = "Bleeding Hollow Ritualist",
     subtitle = "Orc · alternate Bleeding Hollow clan",
@@ -11556,7 +11342,6 @@ NS.RegisterNamedMob(78830, {
     summary = [=[
         Bleeding Hollow Ritualists are orcs seen during the Assault on the Dark Portal. They use blood magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Ritual",
@@ -11710,7 +11495,7 @@ NS.RegisterNamedMob(78510, {
 -- === END: 78510 ===
 
 -- === ENTRY: 78507 ===
--- generated: db05d0966f3c
+-- generated: 61db3315fedf
 NS.RegisterNamedMob(78507, {
     name = "Bleeding Hollow Savage",
     subtitle = "Orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -11727,7 +11512,6 @@ NS.RegisterNamedMob(78507, {
     summary = [=[
         Bleeding Hollow Savages are orcs of the alternate Bleeding Hollow clan that can be found at small camps at Heartblood in Tanaan Jungle during the Assault on the Dark Portal. They are holding Draenei and Frostwolves prisoner, draining them of blood for rituals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting",
@@ -11762,7 +11546,7 @@ NS.RegisterNamedMob(78507, {
 -- === END: 78507 ===
 
 -- === ENTRY: 80715 ===
--- generated: 3c5b8728b4db
+-- generated: 580534f109e4
 NS.RegisterNamedMob(80715, {
     name = "Deathspine Ravager",
     subtitle = "Ravager",
@@ -11776,7 +11560,6 @@ NS.RegisterNamedMob(80715, {
         { "Status", "Killable" },
     },
     summary = [=[Deathspine Ravagers are ravagers located in the Heartblood of Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162930,
@@ -11794,7 +11577,7 @@ NS.RegisterNamedMob(80715, {
 -- === END: 80715 ===
 
 -- === ENTRY: 82484 ===
--- generated: 463087f60151
+-- generated: dd0054396f0a
 NS.RegisterNamedMob(82484, {
     name = "Iron Gronnling",
     subtitle = "Gronnling · Iron Horde",
@@ -11811,7 +11594,6 @@ NS.RegisterNamedMob(82484, {
     summary = [=[
         Iron Gronnlings are gronnlings found at the alternate Dark Portal in Tanaan Jungle during Assault on the Dark Portal. They come in a wave of two.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167432,
@@ -11857,7 +11639,7 @@ NS.RegisterNamedMob(81357, {
 -- === END: 81357 ===
 
 -- === ENTRY: 79585 ===
--- generated: c365412bdbbb
+-- generated: b0820fcfb901
 NS.RegisterNamedMob(79585, {
     name = "Taskmaster Gurran",
     subtitle = "Orc · Iron Horde, alternate Shadowmoon clan",
@@ -11874,7 +11656,6 @@ NS.RegisterNamedMob(79585, {
     summary = [=[
         Taskmaster Gurran is an orc lieutenant of alternate Ner'zhul in the Umbral Halls in Tanaan Jungle during the Assault on the Dark Portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165685,
@@ -11902,7 +11683,7 @@ NS.RegisterNamedMob(79585, {
 -- === END: 79585 ===
 
 -- === ENTRY: 81129 ===
--- generated: e2376fb970dc
+-- generated: 1213de94338a
 NS.RegisterNamedMob(81129, {
     name = "Burning Blade Saberguard",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -11919,7 +11700,6 @@ NS.RegisterNamedMob(81129, {
     summary = [=[
         Burning Blade Saberguards are orcs found at the Blackrock Quarry in Tanaan Jungle during the Assault on the Dark Portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166085,
@@ -11937,7 +11717,7 @@ NS.RegisterNamedMob(81129, {
 -- === END: 81129 ===
 
 -- === ENTRY: 85856 ===
--- generated: a42b3cb94f02
+-- generated: 4d29995a7d11
 NS.RegisterNamedMob(85856, {
     name = "Bloodthirsty Axebeak",
     subtitle = "Axebeak",
@@ -11951,7 +11731,6 @@ NS.RegisterNamedMob(85856, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodthirsty Axebeaks are axebeaks located in Tanaan Jungle during the Assault on the Dark Portal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158509,
@@ -11974,7 +11753,7 @@ NS.RegisterNamedMob(85856, {
 -- === END: 85856 ===
 
 -- === ENTRY: 80574 ===
--- generated: c1c49a4fee41
+-- generated: 154d53b6bec8
 NS.RegisterNamedMob(80574, {
     name = "Overseer Gotrigg",
     subtitle = "Orc · Iron Horde, alternate Burning Blade clan",
@@ -11991,7 +11770,6 @@ NS.RegisterNamedMob(80574, {
     summary = [=[
         Overseer Gotrigg is an orc found in Blackrock Quarry in Tanaan Jungle during the Assault on the Dark Portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166401,
@@ -12016,7 +11794,7 @@ NS.RegisterNamedMob(80574, {
 -- === END: 80574 ===
 
 -- === ENTRY: 79702 ===
--- generated: e7d17e7c9bd6
+-- generated: d9a01e2df97f
 NS.RegisterNamedMob(79702, {
     name = "Keli'dan the Breaker (alternate universe)",
     subtitle = "Orc · Iron Horde, alternate Shadowmoon clan",
@@ -12033,7 +11811,6 @@ NS.RegisterNamedMob(79702, {
     summary = [=[
         Keli'dan the Breaker is an orc sorcerer located at the Umbral Halls in Tanaan Jungle. He is one of alternate Ner'zhul's lieutenants and the Master Sorcerer of the alternate Shadowmoon clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165875,
@@ -12080,7 +11857,7 @@ NS.RegisterNamedMob(79702, {
 -- === END: 79702 ===
 
 -- === ENTRY: 82530 ===
--- generated: 4cead6b8e985
+-- generated: 4a9ee36faa36
 NS.RegisterNamedMob(82530, {
     name = "Mandragora (Assault on the Dark Portal)",
     subtitle = "Mandragora",
@@ -12096,7 +11873,6 @@ NS.RegisterNamedMob(82530, {
     summary = [=[
         The Mandragora is a mandragora located at the Kargathar Proving Grounds in Tanaan Jungle during the Assault on the Dark Portal. Occasionally, a Shattered Hand Torturer will feed the the creature with one of the prisoners, either a Battered Frostwolf Prisoner or a Battered Karabor Prisoner. It acts passively towards the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161533,
@@ -12166,7 +11942,7 @@ NS.RegisterNamedMob(80775, {
 -- === END: 80775 ===
 
 -- === ENTRY: 79583 ===
--- generated: 61c6aee1bfd5
+-- generated: 7b5e62edb241
 NS.RegisterNamedMob(79583, {
     name = "Ungra",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -12183,7 +11959,6 @@ NS.RegisterNamedMob(79583, {
     summary = [=[
         Ungra is an orc lieutenant of alternate Ner'zhul in the Umbral Halls of Tanaan Jungle. When Luuka was captured by the orcs, she would consider Ungra, Gurran and Ankova the meanest. However, Luuka was found and protected by an intruding adventurer and Yrel who confronted the Masters of Shadow - Ungra would order someone to inform Keli'dan of the intrusion before her defeat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165689,
@@ -12258,7 +12033,7 @@ NS.RegisterNamedMob(82315, {
 -- === END: 82315 ===
 
 -- === ENTRY: 86780 ===
--- generated: 1897288d7a2a
+-- generated: cc34c52be0ea
 NS.RegisterNamedMob(86780, {
     name = "Napestone Riverbeast",
     subtitle = "Riverbeast",
@@ -12274,7 +12049,6 @@ NS.RegisterNamedMob(86780, {
     summary = [=[
         Napestone Riverbeasts are riverbeasts located in the waters below Tar'thog Bridge in Tanaan Jungle during the Assault on the Dark Portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167439,
@@ -12313,7 +12087,7 @@ NS.RegisterNamedMob(78651, {
 -- === END: 78651 ===
 
 -- === ENTRY: 82647 ===
--- generated: f4bfcfc5abd5
+-- generated: 1fa17eb76500
 NS.RegisterNamedMob(82647, {
     name = "Tormented Soul (Tanaan Jungle)",
     subtitle = "Named Creature",
@@ -12325,7 +12099,6 @@ NS.RegisterNamedMob(82647, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Souls are orc and draenei souls located in Assault on the Dark Portal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Savagery",
@@ -12344,7 +12117,7 @@ NS.RegisterNamedMob(82647, {
 -- === END: 82647 ===
 
 -- === ENTRY: 83538 ===
--- generated: b6aea5c77a28
+-- generated: 243af69d52a0
 NS.RegisterNamedMob(83538, {
     name = "Warsong Commander",
     subtitle = "Orc · alternate Warsong clan, Iron Horde",
@@ -12361,7 +12134,6 @@ NS.RegisterNamedMob(83538, {
     summary = [=[
         Warsong Commanders are orcs located by the Dark Portal in Tanaan Jungle during the Assault on the Dark Portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166743,

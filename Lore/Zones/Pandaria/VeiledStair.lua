@@ -32,7 +32,7 @@ NS.RegisterNamedMob(63495, {
 -- === END: 63495 ===
 
 -- === ENTRY: 62928 ===
--- generated: 3525fc4c124f
+-- generated: 6656d9d1460c
 NS.RegisterNamedMob(62928, {
     name = "Darkhatched Soulbleeder",
     subtitle = "Saurok · Darkhatched tribe",
@@ -47,7 +47,6 @@ NS.RegisterNamedMob(62928, {
         { "Status", "Killable" },
     },
     summary = [=[Darkhatched Soulbleeder are saurok located in the Ancient Passage at the Veiled Stair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -161,7 +160,7 @@ NS.RegisterNamedMob(63425, {
 -- === END: 63425 ===
 
 -- === ENTRY: 63494 ===
--- generated: e5f8e0aa4fe1
+-- generated: 0a4f89823c00
 NS.RegisterNamedMob(63494, {
     name = "Leechfingers",
     subtitle = "Saurok · Hatescale tribe",
@@ -176,7 +175,6 @@ NS.RegisterNamedMob(63494, {
         { "Status", "Killable" },
     },
     summary = [=[Leechfingers is a saurok located in Hatescale Burrow in the Veiled Stair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125290,
@@ -205,7 +203,7 @@ NS.RegisterNamedMob(63494, {
 -- === END: 63494 ===
 
 -- === ENTRY: 154529 ===
--- generated: 189b816732ab
+-- generated: 5e05e80261ef
 NS.RegisterNamedMob(154529, {
     name = "Lurking Observer",
     subtitle = "Eye · Black Empire",
@@ -221,7 +219,6 @@ NS.RegisterNamedMob(154529, {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Observers are eye servants of N'Zoth located in the Veiled Stair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201872,

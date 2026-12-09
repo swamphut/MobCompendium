@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 195300 ===
--- generated: 609377e304e9
+-- generated: 52f3a8a786ff
 NS.RegisterNamedMob(195300, {
     name = "Arkhuu",
     subtitle = "Arcane elemental",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(195300, {
         { "Status", "Killable" },
     },
     summary = [=[Arkhuu is an arcane elemental that spawns inside a cave at in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392075,
@@ -45,7 +44,7 @@ NS.RegisterNamedMob(195300, {
 -- === END: 195300 ===
 
 -- === ENTRY: 186790 ===
--- generated: eb111ab41138
+-- generated: 19736d8da11f
 NS.RegisterNamedMob(186790, {
     name = "Animated Mountain",
     subtitle = "Mountain giant",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob(186790, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Mountains are mountain giants located at Vakthros Summit in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396697,
@@ -73,7 +71,7 @@ NS.RegisterNamedMob(186790, {
 -- === END: 186790 ===
 
 -- === ENTRY: 186053 ===
--- generated: 0a8b2e75a1fa
+-- generated: 6304a501fab5
 NS.RegisterNamedMob(186053, {
     name = "Ambushing Warrior",
     subtitle = "Gnoll · Brackenhide",
@@ -88,7 +86,6 @@ NS.RegisterNamedMob(186053, {
         { "Status", "Killable" },
     },
     summary = [=[Ambushing Warriors are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372397,
@@ -106,7 +103,7 @@ NS.RegisterNamedMob(186053, {
 -- === END: 186053 ===
 
 -- === ENTRY: 194752 ===
--- generated: 2ec98678183b
+-- generated: b9ae60f2d9bb
 NS.RegisterNamedMob(194752, {
     name = "Agitated Horned Filcher",
     subtitle = "Owl",
@@ -120,7 +117,6 @@ NS.RegisterNamedMob(194752, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Horned Filchers are owls that spawn at around in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384993,
@@ -134,7 +130,7 @@ NS.RegisterNamedMob(194752, {
 -- === END: 194752 ===
 
 -- === ENTRY: 195968 ===
--- generated: 11a9eba5bc3c
+-- generated: d0bd12b4f3d3
 NS.RegisterNamedMob(195968, {
     name = "Angerdrool",
     subtitle = "Bruffalon",
@@ -150,7 +146,6 @@ NS.RegisterNamedMob(195968, {
     summary = [=[
         Angerdrool is a bruffalon attacking the Community Feast in Iskaara in the Azure Span when the soup reaches rare quality.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374137,
@@ -174,7 +169,7 @@ NS.RegisterNamedMob(195968, {
 -- === END: 195968 ===
 
 -- === ENTRY: 194270 ===
--- generated: 7a44e2883a22
+-- generated: 1ce67875c883
 NS.RegisterNamedMob(194270, {
     name = "Arcane Devourer (Azure Span)",
     subtitle = "Arcane elemental",
@@ -188,7 +183,6 @@ NS.RegisterNamedMob(194270, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Devourer is an arcane elemental located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387300,
@@ -233,7 +227,7 @@ NS.RegisterNamedMob(191319, {
 -- === END: 191319 ===
 
 -- === ENTRY: 186054 ===
--- generated: 1f1b0b932bf9
+-- generated: 1e9a4fc5f701
 NS.RegisterNamedMob(186054, {
     name = "Ambushing Shaman",
     subtitle = "Gnoll · Brackenhide",
@@ -248,7 +242,6 @@ NS.RegisterNamedMob(186054, {
         { "Status", "Killable" },
     },
     summary = [=[Ambushing Shaman are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378835,
@@ -262,7 +255,7 @@ NS.RegisterNamedMob(186054, {
 -- === END: 186054 ===
 
 -- === ENTRY: 190779 ===
--- generated: 785f871f55f3
+-- generated: 2d7c1e779c30
 NS.RegisterNamedMob(190779, {
     name = "Arcane Golem (Azure Span)",
     subtitle = "Crystal elemental",
@@ -277,7 +270,6 @@ NS.RegisterNamedMob(190779, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Golems are crystal elementals located in the Cobalt Assembly in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396861,
@@ -310,7 +302,7 @@ NS.RegisterNamedMob(190779, {
 -- === END: 190779 ===
 
 -- === ENTRY: 190776 ===
--- generated: 490e80eb5902
+-- generated: 8f1ae7c8c4d6
 NS.RegisterNamedMob(190776, {
     name = "Arcane Commander",
     subtitle = "Arcane revenant",
@@ -324,7 +316,6 @@ NS.RegisterNamedMob(190776, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Commanders are arcane revenants located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375237,
@@ -354,7 +345,7 @@ NS.RegisterNamedMob(190776, {
 -- === END: 190776 ===
 
 -- === ENTRY: 190947 ===
--- generated: 1b1f4fba17db
+-- generated: bfbe3f0ddf2f
 NS.RegisterNamedMob(190947, {
     name = "Altered Wymling",
     subtitle = "Mana wyrm",
@@ -368,7 +359,6 @@ NS.RegisterNamedMob(190947, {
         { "Status", "Killable" },
     },
     summary = [=[Altered Wymlings are mana wyrms located in Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384046,
@@ -386,7 +376,7 @@ NS.RegisterNamedMob(190947, {
 -- === END: 190947 ===
 
 -- === ENTRY: 190780 ===
--- generated: b1c2af51465d
+-- generated: ef106f3ffc35
 NS.RegisterNamedMob(190780, {
     name = "Arcane Elemental (Azure Span)",
     subtitle = "Arcane elemental",
@@ -401,7 +391,6 @@ NS.RegisterNamedMob(190780, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Elementals are arcane elementals located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384249,
@@ -439,7 +428,7 @@ NS.RegisterNamedMob(190780, {
 -- === END: 190780 ===
 
 -- === ENTRY: 203709 ===
--- generated: cea8fa0ba36e
+-- generated: 0b3338562dd0
 NS.RegisterNamedMob(203709, {
     name = "Forgemaster Algrin",
     subtitle = "Djaradin",
@@ -457,7 +446,6 @@ NS.RegisterNamedMob(203709, {
 
         Algrin is eventually slain by adventurers as part of their efforts, and Igira swears their deaths to avenge her apprentice.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399656,
@@ -504,7 +492,7 @@ NS.RegisterNamedMob(196999, {
 -- === END: 196999 ===
 
 -- === ENTRY: 207417 ===
--- generated: c9765ecd9a2d
+-- generated: 8866ae03ff1f
 NS.RegisterNamedMob(207417, {
     name = "Ashbound Cauterizer",
     subtitle = "Night elf",
@@ -520,7 +508,6 @@ NS.RegisterNamedMob(207417, {
     summary = [=[
         Ashbound Cauterizers are night elves who spawn as part of Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389487,
@@ -548,7 +535,7 @@ NS.RegisterNamedMob(207417, {
 -- === END: 207417 ===
 
 -- === ENTRY: 209754 ===
--- generated: 730ca174c924
+-- generated: 58240616b263
 NS.RegisterNamedMob(209754, {
     name = "Allied Cinderrager",
     subtitle = "Proto-dragon",
@@ -564,7 +551,6 @@ NS.RegisterNamedMob(209754, {
     summary = [=[
         Allied Cinderragers are proto-dragons that spawn at the end of Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -591,7 +577,7 @@ NS.RegisterNamedMob(209754, {
 -- === END: 209754 ===
 
 -- === ENTRY: 207952 ===
--- generated: 91e915736df6
+-- generated: 853d25f3fe19
 NS.RegisterNamedMob(207952, {
     name = "Ashbound Captain",
     subtitle = "Night elf",
@@ -607,7 +593,6 @@ NS.RegisterNamedMob(207952, {
     summary = [=[
         Ashbound Captains are night elves who spawn at the end of minor Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419274,
@@ -749,7 +734,7 @@ NS.RegisterNamedMob(193532, {
 -- === END: 193532 ===
 
 -- === ENTRY: 190325 ===
--- generated: 3cbc75c7e2c8
+-- generated: 56d86c423369
 NS.RegisterNamedMob(190325, {
     name = "Barkback Yeti",
     subtitle = "Yeti",
@@ -763,7 +748,6 @@ NS.RegisterNamedMob(190325, {
         { "Status", "Killable" },
     },
     summary = [=[Barkback Yetis are yetis located in Upper Frostlands in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -782,7 +766,7 @@ NS.RegisterNamedMob(190325, {
 -- === END: 190325 ===
 
 -- === ENTRY: 197557 ===
--- generated: 8a4d94246a2f
+-- generated: e89e421469d3
 NS.RegisterNamedMob(197557, {
     name = "Bisquius",
     subtitle = "Algan",
@@ -798,7 +782,6 @@ NS.RegisterNamedMob(197557, {
     summary = [=[
         Bisquius is a soup elemental that spawns at the end of the Community Feast event in Iskaara of the Azure Span when the soup reaches "legendary" quality.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391195,
@@ -849,7 +832,7 @@ NS.RegisterNamedMob(197557, {
 -- === END: 197557 ===
 
 -- === ENTRY: 186517 ===
--- generated: af7cec663881
+-- generated: 60e3f28b4e6d
 NS.RegisterNamedMob(186517, {
     name = "Bakra the Bully",
     subtitle = "Gnoll · Shadepaw pack",
@@ -864,7 +847,6 @@ NS.RegisterNamedMob(186517, {
         { "Status", "Killable" },
     },
     summary = [=[Bakra the Bully is a gnoll located in Big Tree Hills in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372460,
@@ -902,7 +884,7 @@ NS.RegisterNamedMob(186517, {
 -- === END: 186517 ===
 
 -- === ENTRY: 199777 ===
--- generated: 8de6d9caf1fc
+-- generated: e13fdc5c5740
 NS.RegisterNamedMob(199777, {
     name = "Azure Vorquin",
     subtitle = "Vorquin",
@@ -916,7 +898,6 @@ NS.RegisterNamedMob(199777, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Vorquin are vorquin located in western Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -955,7 +936,7 @@ NS.RegisterNamedMob(195157, {
 -- === END: 195157 ===
 
 -- === ENTRY: 194390 ===
--- generated: c9b6e281b34a
+-- generated: 48699c1cceeb
 NS.RegisterNamedMob(194390, {
     name = "Barnacle Brashe",
     subtitle = "Algan",
@@ -971,7 +952,6 @@ NS.RegisterNamedMob(194390, {
     summary = [=[
         Barnacle Brashe is an algan serving as mount for Brackle in a cave at the Whaler's Nook in the Azure Span.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378394,
@@ -1009,7 +989,7 @@ NS.RegisterNamedMob(194286, {
 -- === END: 194286 ===
 
 -- === ENTRY: 194283 ===
--- generated: 2eea9a6557b4
+-- generated: b4f16b2ee955
 NS.RegisterNamedMob(194283, {
     name = "Azure Herdmare",
     subtitle = "Vorquin",
@@ -1024,7 +1004,6 @@ NS.RegisterNamedMob(194283, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Herdmares are vorquin located in the Ruins of Karnthar in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -1047,7 +1026,7 @@ NS.RegisterNamedMob(194283, {
 -- === END: 194283 ===
 
 -- === ENTRY: 193116 ===
--- generated: 5016f8685f7e
+-- generated: ef7e3f3c972a
 NS.RegisterNamedMob(193116, {
     name = "Beogoka",
     subtitle = "Furbolg",
@@ -1061,7 +1040,6 @@ NS.RegisterNamedMob(193116, {
         { "Status", "Killable" },
     },
     summary = [=[Beogoka is a furbolg located in the Upper Frostlands in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381575,
@@ -1103,7 +1081,7 @@ NS.RegisterNamedMob(193116, {
 -- === END: 193116 ===
 
 -- === ENTRY: 194210 ===
--- generated: 94d10768fe0a
+-- generated: 96d901106dda
 NS.RegisterNamedMob(194210, {
     name = "Azure Pathfinder",
     subtitle = "Crystal elemental",
@@ -1117,7 +1095,6 @@ NS.RegisterNamedMob(194210, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Pathfinder is a crystal elemental located in the Upper Frostlands in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395353,
@@ -1137,7 +1114,7 @@ NS.RegisterNamedMob(194210, {
 -- === END: 194210 ===
 
 -- === ENTRY: 209097 ===
--- generated: 4be6363e7000
+-- generated: 21750d56a0e8
 NS.RegisterNamedMob(209097, {
     name = "Blazeheart Ravager",
     subtitle = "Night elf",
@@ -1153,7 +1130,6 @@ NS.RegisterNamedMob(209097, {
     summary = [=[
         Blazeheart Ravagers are night elves who spawn as part of Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -1167,7 +1143,7 @@ NS.RegisterNamedMob(209097, {
 -- === END: 209097 ===
 
 -- === ENTRY: 209098 ===
--- generated: a3b83b1b840f
+-- generated: 12b736044986
 NS.RegisterNamedMob(209098, {
     name = "Ashen Emberwing",
     subtitle = "Kaliri",
@@ -1181,7 +1157,6 @@ NS.RegisterNamedMob(209098, {
         { "Status", "Killable" },
     },
     summary = [=[Ashen Emberwings are kaliri that spawn as part of Dreamsurge portal events on the Dragon Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414506,
@@ -1195,7 +1170,7 @@ NS.RegisterNamedMob(209098, {
 -- === END: 209098 ===
 
 -- === ENTRY: 207284 ===
--- generated: f82bf98a81e0
+-- generated: c4f011c7a3fc
 NS.RegisterNamedMob(207284, {
     name = "Ashbound Defender",
     subtitle = "Night elf",
@@ -1211,7 +1186,6 @@ NS.RegisterNamedMob(207284, {
     summary = [=[
         Ashbound Defenders are night elves who spawn as part of minor Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -1225,7 +1199,7 @@ NS.RegisterNamedMob(207284, {
 -- === END: 207284 ===
 
 -- === ENTRY: 207332 ===
--- generated: da326fc34900
+-- generated: 130e89152238
 NS.RegisterNamedMob(207332, {
     name = "Ashbound Flamecaller",
     subtitle = "Night elf",
@@ -1241,7 +1215,6 @@ NS.RegisterNamedMob(207332, {
     summary = [=[
         Ashbound Flamecallers are night elves who spawn as part of minor Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -1255,7 +1228,7 @@ NS.RegisterNamedMob(207332, {
 -- === END: 207332 ===
 
 -- === ENTRY: 194747 ===
--- generated: fa68adfa02a8
+-- generated: ea1e6ab91b32
 NS.RegisterNamedMob(194747, {
     name = "Blaring Caprine",
     subtitle = "Goat",
@@ -1269,7 +1242,6 @@ NS.RegisterNamedMob(194747, {
         { "Status", "Killable" },
     },
     summary = [=[Blaring Caprines are goats that spawn at around in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -1283,7 +1255,7 @@ NS.RegisterNamedMob(194747, {
 -- === END: 194747 ===
 
 -- === ENTRY: 195056 ===
--- generated: 182593016fa1
+-- generated: eb88e03ecc1e
 NS.RegisterNamedMob(195056, {
     name = "Berserk Yeti",
     subtitle = "Yeti",
@@ -1299,7 +1271,6 @@ NS.RegisterNamedMob(195056, {
     summary = [=[
         Berserk Yetis are yetis that spawn at the Upper Frostlands in the Azure Span during Grand Hunts. They constantly throw snowballs at both each other and nearby creatures, stunning them briefly and knocking them back slightly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -1318,7 +1289,7 @@ NS.RegisterNamedMob(195056, {
 -- === END: 195056 ===
 
 -- === ENTRY: 197353 ===
--- generated: 7ec716b6681b
+-- generated: e9c1ea25ab02
 NS.RegisterNamedMob(197353, {
     name = "Blisterhide",
     subtitle = "Bear",
@@ -1332,7 +1303,6 @@ NS.RegisterNamedMob(197353, {
         { "Status", "Killable" },
     },
     summary = [=[Blisterhide is a plagued bear located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275112,
@@ -1355,7 +1325,7 @@ NS.RegisterNamedMob(197353, {
 -- === END: 197353 ===
 
 -- === ENTRY: 197121 ===
--- generated: 857c3e4eb8d8
+-- generated: 3d7346b8d1fd
 NS.RegisterNamedMob(197121, {
     name = "Bonebolt Hunter",
     subtitle = "Gnoll",
@@ -1369,7 +1339,6 @@ NS.RegisterNamedMob(197121, {
         { "Status", "Killable" },
     },
     summary = [=[Bonebolt Hunters are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395836,
@@ -1394,7 +1363,7 @@ NS.RegisterNamedMob(197121, {
 -- === END: 197121 ===
 
 -- === ENTRY: 193644 ===
--- generated: 91ea8a441094
+-- generated: f2f8f97eeae5
 NS.RegisterNamedMob(193644, {
     name = "Bouldron",
     subtitle = "Proto-dragon · Primalists",
@@ -1411,7 +1380,6 @@ NS.RegisterNamedMob(193644, {
     summary = [=[
         Bouldron is a proto-dragon located in the Primalist Future and the other zones of the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387049,
@@ -1450,7 +1418,7 @@ NS.RegisterNamedMob(193644, {
 -- === END: 193644 ===
 
 -- === ENTRY: 192003 ===
--- generated: b006eba2b0e0
+-- generated: 7002af5f54b7
 NS.RegisterNamedMob(192003, {
     name = "Bloodhorn (rhino)",
     subtitle = "Rhino",
@@ -1464,7 +1432,6 @@ NS.RegisterNamedMob(192003, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodhorn is a rhino located east of Iskaara in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394647,
@@ -1511,7 +1478,7 @@ NS.RegisterNamedMob(206048, {
 -- === END: 206048 ===
 
 -- === ENTRY: 194392 ===
--- generated: 4c3f0ead5b23
+-- generated: 0da6041686ab
 NS.RegisterNamedMob(194392, {
     name = "Brackle",
     subtitle = "Gorloc",
@@ -1525,7 +1492,6 @@ NS.RegisterNamedMob(194392, {
         { "Status", "Killable" },
     },
     summary = [=[Brackle is gorloc mounted on Barnacle Brashe in a cave at the Whaler's Nook in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389279,
@@ -1557,7 +1523,7 @@ NS.RegisterNamedMob(194392, {
 -- === END: 194392 ===
 
 -- === ENTRY: 187553 ===
--- generated: 426b9cc80d86
+-- generated: 01792e91f47a
 NS.RegisterNamedMob(187553, {
     name = "Bloodclaw (gnoll)",
     subtitle = "Gnoll · Stormfang",
@@ -1574,7 +1540,6 @@ NS.RegisterNamedMob(187553, {
     summary = [=[
         Bloodclaw is a gnoll located in Brackenhide Waterhole in the Azure Span. He became a warboss right after a previous one was killed by an adventurer sent by Detry Hornswald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389274,
@@ -1625,7 +1590,7 @@ NS.RegisterNamedMob(187553, {
 -- === END: 187553 ===
 
 -- === ENTRY: 193259 ===
--- generated: fa18c599099d
+-- generated: fd80f5b3c9da
 NS.RegisterNamedMob(193259, {
     name = "Blue Terror",
     subtitle = "Owl",
@@ -1639,7 +1604,6 @@ NS.RegisterNamedMob(193259, {
         { "Status", "Killable" },
     },
     summary = [=[Blue Terror is an owl located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384993,
@@ -1659,7 +1623,7 @@ NS.RegisterNamedMob(193259, {
 -- === END: 193259 ===
 
 -- === ENTRY: 193178 ===
--- generated: c2e29e920dbc
+-- generated: 6c5a5c87ed09
 NS.RegisterNamedMob(193178, {
     name = "Blightfur",
     subtitle = "Gnoll",
@@ -1675,7 +1639,6 @@ NS.RegisterNamedMob(193178, {
     summary = [=[
         Blightfur is a gnoll who appears after speaking with Golkrin in the Creektooth Den in the Azure Span.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394463,
@@ -1710,7 +1673,7 @@ NS.RegisterNamedMob(193178, {
 -- === END: 193178 ===
 
 -- === ENTRY: 191558 ===
--- generated: dd2f1d9c5a80
+-- generated: 24ecf562be54
 NS.RegisterNamedMob(191558, {
     name = "Brambledoe",
     subtitle = "Deer",
@@ -1725,7 +1688,6 @@ NS.RegisterNamedMob(191558, {
         { "Status", "Killable" },
     },
     summary = [=[Brambledoes are deer located at and around the Ancient Outlook in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -1739,7 +1701,7 @@ NS.RegisterNamedMob(191558, {
 -- === END: 191558 ===
 
 -- === ENTRY: 186362 ===
--- generated: df2633dc3397
+-- generated: c2447dad0536
 NS.RegisterNamedMob(186362, {
     name = "Brackenhide Rotflinger",
     subtitle = "Gnoll · Brackenhide",
@@ -1754,7 +1716,6 @@ NS.RegisterNamedMob(186362, {
         { "Status", "Killable" },
     },
     summary = [=[Brackenhide Rotflingers are gnolls located in Brackenhide Brambles in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378835,
@@ -1793,7 +1754,7 @@ NS.RegisterNamedMob(186362, {
 -- === END: 186362 ===
 
 -- === ENTRY: brackenhide_scrapper ===
--- generated: c83cf76dd398
+-- generated: 800ad9c75085
 NS.RegisterNamedMob("brackenhide_scrapper", {
     name = "Brackenhide Scrapper",
     subtitle = "Gnoll · Brackenhide",
@@ -1808,7 +1769,6 @@ NS.RegisterNamedMob("brackenhide_scrapper", {
         { "Status", "Killable" },
     },
     summary = [=[Brackenhide Scrappers are gnolls located in Brackenhide Outskirts in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372397,
@@ -1847,7 +1807,7 @@ NS.RegisterNamedMob("brackenhide_scrapper", {
 -- === END: brackenhide_scrapper ===
 
 -- === ENTRY: 188542 ===
--- generated: 3b65ffc84e86
+-- generated: c1baf0d6c5ad
 NS.RegisterNamedMob(188542, {
     name = "Brackenhide Deadeye",
     subtitle = "Gnoll · Brackenhide",
@@ -1862,7 +1822,6 @@ NS.RegisterNamedMob(188542, {
         { "Status", "Killable" },
     },
     summary = [=[Brackenhide Deadeyes are gnolls located in Brackenhide Outskirts in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372560,
@@ -1900,7 +1859,7 @@ NS.RegisterNamedMob(188542, {
 -- === END: 188542 ===
 
 -- === ENTRY: 187285 ===
--- generated: b600e21b2214
+-- generated: db3945839886
 NS.RegisterNamedMob(187285, {
     name = "Brinetooth Bruiser",
     subtitle = "Gorloc · Brinetooth",
@@ -1915,7 +1874,6 @@ NS.RegisterNamedMob(187285, {
         { "Status", "Killable" },
     },
     summary = [=[Brinetooth Bruisers are gorlocs located in Gorloc Shore in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387473,
@@ -1944,7 +1902,7 @@ NS.RegisterNamedMob(187285, {
 -- === END: 187285 ===
 
 -- === ENTRY: 187273 ===
--- generated: 43ea213e0e32
+-- generated: 23d3ff654cbe
 NS.RegisterNamedMob(187273, {
     name = "Brinetooth Jabber",
     subtitle = "Gorloc · Brinetooth",
@@ -1959,7 +1917,6 @@ NS.RegisterNamedMob(187273, {
         { "Status", "Killable" },
     },
     summary = [=[Brinetooth Jabbers are gorlocs located in Gorloc Shore in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377502,
@@ -1981,7 +1938,7 @@ NS.RegisterNamedMob(187273, {
 -- === END: 187273 ===
 
 -- === ENTRY: 187281 ===
--- generated: 2e7360b8d3da
+-- generated: f8f0b7c70bf3
 NS.RegisterNamedMob(187281, {
     name = "Brinetooth Hunter",
     subtitle = "Gorloc · Brinetooth",
@@ -1996,7 +1953,6 @@ NS.RegisterNamedMob(187281, {
         { "Status", "Killable" },
     },
     summary = [=[Brinetooth Hunters are gorlocs located in Gorloc Shore in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387054,
@@ -2025,7 +1981,7 @@ NS.RegisterNamedMob(187281, {
 -- === END: 187281 ===
 
 -- === ENTRY: brackenhide_putrifier ===
--- generated: 4dbd7774f64d
+-- generated: a3abfd62b9b2
 NS.RegisterNamedMob("brackenhide_putrifier", {
     name = "Brackenhide Putrifier",
     subtitle = "Gnoll · Brackenhide",
@@ -2040,7 +1996,6 @@ NS.RegisterNamedMob("brackenhide_putrifier", {
         { "Status", "Killable" },
     },
     summary = [=[Brackenhide Putrifiers are gnolls located in Brackenhide Brambles in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28902,
@@ -2084,7 +2039,7 @@ NS.RegisterNamedMob("brackenhide_putrifier", {
 -- === END: brackenhide_putrifier ===
 
 -- === ENTRY: 207337 ===
--- generated: 914aa1cbf6b4
+-- generated: c473a65402fc
 NS.RegisterNamedMob(207337, {
     name = "Blazing Flamewing",
     subtitle = "Molten phoenix",
@@ -2100,7 +2055,6 @@ NS.RegisterNamedMob(207337, {
     summary = [=[
         Blazing Flamewings are molten phoenixes that spawn when fighting Dreamsurge empowered rare elite mobs on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369921,
@@ -2114,7 +2068,7 @@ NS.RegisterNamedMob(207337, {
 -- === END: 207337 ===
 
 -- === ENTRY: 207335 ===
--- generated: 0a5dae5d3d8f
+-- generated: 164d6a642e4e
 NS.RegisterNamedMob(207335, {
     name = "Blazing Emberwing",
     subtitle = "Kaliri",
@@ -2130,7 +2084,6 @@ NS.RegisterNamedMob(207335, {
     summary = [=[
         Blazing Emberwings are kaliri that spawn as part of minor Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414506,
@@ -2166,7 +2119,7 @@ NS.RegisterNamedMob(207334, {
 -- === END: 207334 ===
 
 -- === ENTRY: 187751 ===
--- generated: 4f433c622baa
+-- generated: da716bb3bab0
 NS.RegisterNamedMob(187751, {
     name = "Charfang",
     subtitle = "Gnoll",
@@ -2180,7 +2133,6 @@ NS.RegisterNamedMob(187751, {
         { "Status", "Killable" },
     },
     summary = [=[Charfang is a gnoll located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393731,
@@ -2224,7 +2176,7 @@ NS.RegisterNamedMob(187751, {
 -- === END: 187751 ===
 
 -- === ENTRY: 186962 ===
--- generated: ae79307e1a4f
+-- generated: f8629db90eef
 NS.RegisterNamedMob(186962, {
     name = "Cascade (water elemental)",
     subtitle = "Water elemental",
@@ -2238,7 +2190,6 @@ NS.RegisterNamedMob(186962, {
         { "Status", "Killable" },
     },
     summary = [=[Cascade is a water elemental located at Drake Eye's Pond in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381659,
@@ -2268,7 +2219,7 @@ NS.RegisterNamedMob(186962, {
 -- === END: 186962 ===
 
 -- === ENTRY: 193976 ===
--- generated: 53e25854df03
+-- generated: 73a4c34a231b
 NS.RegisterNamedMob(193976, {
     name = "Craghorn Goat",
     subtitle = "Goat",
@@ -2282,7 +2233,6 @@ NS.RegisterNamedMob(193976, {
         { "Status", "Killable" },
     },
     summary = [=[Craghorn Goats are goats located on the coasts of the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -2296,7 +2246,7 @@ NS.RegisterNamedMob(193976, {
 -- === END: 193976 ===
 
 -- === ENTRY: 199285 ===
--- generated: 597f96a26c49
+-- generated: aae3918ad1f3
 NS.RegisterNamedMob(199285, {
     name = "Charfrost Icicle",
     subtitle = "Ice elemental · Primalists",
@@ -2311,7 +2261,6 @@ NS.RegisterNamedMob(199285, {
         { "Status", "Killable" },
     },
     summary = [=[Charfrost Icicles are ice elementals located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375671,
@@ -2325,7 +2274,7 @@ NS.RegisterNamedMob(199285, {
 -- === END: 199285 ===
 
 -- === ENTRY: 193680 ===
--- generated: e3f8e3ec8743
+-- generated: c693dd7b9aed
 NS.RegisterNamedMob(193680, {
     name = "Zurgaz Corebreaker",
     subtitle = "Orc · Primalists",
@@ -2340,7 +2289,6 @@ NS.RegisterNamedMob(193680, {
         { "Status", "Killable" },
     },
     summary = [=[Zurgaz Corebreaker is an orc located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395594,
@@ -2373,7 +2321,7 @@ NS.RegisterNamedMob(193680, {
 -- === END: 193680 ===
 
 -- === ENTRY: 199282 ===
--- generated: f5df40735981
+-- generated: 7dfbffaa7d70
 NS.RegisterNamedMob(199282, {
     name = "Charfrost Raider",
     subtitle = "Primalists",
@@ -2386,7 +2334,6 @@ NS.RegisterNamedMob(199282, {
         { "Status", "Killable" },
     },
     summary = [=[Charfrost Raiders are blood elves and night elves located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378012,
@@ -2404,7 +2351,7 @@ NS.RegisterNamedMob(199282, {
 -- === END: 199282 ===
 
 -- === ENTRY: 184453 ===
--- generated: f1637da2b097
+-- generated: 783332b4f0d8
 NS.RegisterNamedMob(184453, {
     name = "Brutal Motivator",
     subtitle = "Sundered Flame",
@@ -2417,7 +2364,6 @@ NS.RegisterNamedMob(184453, {
         { "Status", "Killable" },
     },
     summary = [=[Brutal Motivators are drakonid located at the Cobalt Assembly in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396854,
@@ -2467,7 +2413,7 @@ NS.RegisterNamedMob(184453, {
 -- === END: 184453 ===
 
 -- === ENTRY: 199276 ===
--- generated: dce2af2dcbe7
+-- generated: 040abdc4ba71
 NS.RegisterNamedMob(199276, {
     name = "Charfrost Pillager",
     subtitle = "Primalists",
@@ -2480,7 +2426,6 @@ NS.RegisterNamedMob(199276, {
         { "Status", "Killable" },
     },
     summary = [=[Charfrost Pillagers are blood elves and jungle trolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -2498,7 +2443,7 @@ NS.RegisterNamedMob(199276, {
 -- === END: 199276 ===
 
 -- === ENTRY: 199278 ===
--- generated: b397e34bc14d
+-- generated: 0f078c9dad26
 NS.RegisterNamedMob(199278, {
     name = "Charfrost Marauder",
     subtitle = "Primalists",
@@ -2511,7 +2456,6 @@ NS.RegisterNamedMob(199278, {
         { "Status", "Killable" },
     },
     summary = [=[Charfrost Marauders are dwarves and orcs located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386700,
@@ -2531,7 +2475,7 @@ NS.RegisterNamedMob(199278, {
 -- === END: 199278 ===
 
 -- === ENTRY: 193685 ===
--- generated: e3461cc1685f
+-- generated: d58ff7ccadf3
 NS.RegisterNamedMob(193685, {
     name = "Chargum",
     subtitle = "Proto-dragon",
@@ -2547,7 +2491,6 @@ NS.RegisterNamedMob(193685, {
     summary = [=[
         Chargum is a proto-dragon located on the Dragon Isles during air Primal Storms. It is the mount of Pipspark Thundersnap.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395531,
@@ -2563,7 +2506,7 @@ NS.RegisterNamedMob(193685, {
 -- === END: 193685 ===
 
 -- === ENTRY: 197118 ===
--- generated: b3ffba046ed1
+-- generated: 7a9b773d95b1
 NS.RegisterNamedMob(197118, {
     name = "Claw Fighter",
     subtitle = "Gnoll",
@@ -2577,7 +2520,6 @@ NS.RegisterNamedMob(197118, {
         { "Status", "Killable" },
     },
     summary = [=[Claw Fighters are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390983,
@@ -2609,7 +2551,7 @@ NS.RegisterNamedMob(197118, {
 -- === END: 197118 ===
 
 -- === ENTRY: 199286 ===
--- generated: aba7d530eb7c
+-- generated: aba8a6c5bee2
 NS.RegisterNamedMob(199286, {
     name = "Charfrost Flamebelcher",
     subtitle = "Fire elemental · Primalists",
@@ -2624,7 +2566,6 @@ NS.RegisterNamedMob(199286, {
         { "Status", "Killable" },
     },
     summary = [=[Charfrost Flamebelchers are fire elementals located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372093,
@@ -2665,7 +2606,7 @@ NS.RegisterNamedMob(194045, {
 -- === END: 194045 ===
 
 -- === ENTRY: 199284 ===
--- generated: f761bbffde96
+-- generated: 4f7b9e4d72a0
 NS.RegisterNamedMob(199284, {
     name = "Charfrost Looter",
     subtitle = "Primalists",
@@ -2678,7 +2619,6 @@ NS.RegisterNamedMob(199284, {
         { "Status", "Killable" },
     },
     summary = [=[Charfrost Looters are Dark Iron dwarves, jungle trolls, and tauren located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364041,
@@ -2701,7 +2641,7 @@ NS.RegisterNamedMob(199284, {
 -- === END: 199284 ===
 
 -- === ENTRY: 187528 ===
--- generated: 956d5d64ab45
+-- generated: 4ddc156bf2c4
 NS.RegisterNamedMob(187528, {
     name = "Cracktooth",
     subtitle = "Gnoll · Duskpaw",
@@ -2716,7 +2656,6 @@ NS.RegisterNamedMob(187528, {
         { "Status", "Killable" },
     },
     summary = [=[Cracktooth is a gnoll located in the Brackenhide Waterhole in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393535,
@@ -2786,7 +2725,7 @@ NS.RegisterNamedMob(192261, {
 -- === END: 192261 ===
 
 -- === ENTRY: 189312 ===
--- generated: b22d0f6734b5
+-- generated: 51901c9823bc
 NS.RegisterNamedMob(189312, {
     name = "Calving Elemental",
     subtitle = "Ice elemental",
@@ -2800,7 +2739,6 @@ NS.RegisterNamedMob(189312, {
         { "Status", "Killable" },
     },
     summary = [=[Calving Elementals are ice elementals located in Camp Antonidas in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375671,
@@ -2818,7 +2756,7 @@ NS.RegisterNamedMob(189312, {
 -- === END: 189312 ===
 
 -- === ENTRY: 204207 ===
--- generated: c2e02d1ba8c0
+-- generated: b5fb2012fd6b
 NS.RegisterNamedMob(204207, {
     name = "Burned Ravager",
     subtitle = "Proto-dragon · Primalists",
@@ -2836,7 +2774,6 @@ NS.RegisterNamedMob(204207, {
     summary = [=[
         Burned Ravagers are proto-dragons located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults. Some carry Flamebringer Shaman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376399,
@@ -2910,7 +2847,7 @@ NS.RegisterNamedMob(198469, {
 -- === END: 198469 ===
 
 -- === ENTRY: 193645 ===
--- generated: 1c15bd50fe75
+-- generated: 586ffd97f4c7
 NS.RegisterNamedMob(193645, {
     name = "Crystalus",
     subtitle = "Proto-dragon · Primalists",
@@ -2925,7 +2862,6 @@ NS.RegisterNamedMob(193645, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalus is a proto-dragon located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392281,
@@ -2960,7 +2896,7 @@ NS.RegisterNamedMob(193645, {
 -- === END: 193645 ===
 
 -- === ENTRY: 197124 ===
--- generated: 06b138590918
+-- generated: 1816db0dc109
 NS.RegisterNamedMob(197124, {
     name = "Decay Speaker",
     subtitle = "Gnoll",
@@ -2974,7 +2910,6 @@ NS.RegisterNamedMob(197124, {
         { "Status", "Killable" },
     },
     summary = [=[Decay Speakers are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395950,
@@ -2994,7 +2929,7 @@ NS.RegisterNamedMob(197124, {
 -- === END: 197124 ===
 
 -- === ENTRY: 193420 ===
--- generated: 1d9165f87b47
+-- generated: 4a507c980a1c
 NS.RegisterNamedMob(193420, {
     name = "Desiccated Deer",
     subtitle = "Stag",
@@ -3008,7 +2943,6 @@ NS.RegisterNamedMob(193420, {
         { "Status", "Killable" },
     },
     summary = [=[Desiccated Deer are stags located in western Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -3022,7 +2956,7 @@ NS.RegisterNamedMob(193420, {
 -- === END: 193420 ===
 
 -- === ENTRY: 187743 ===
--- generated: 4f64bf148533
+-- generated: eecd6d5a4a58
 NS.RegisterNamedMob(187743, {
     name = "Crudely Bound Elemental",
     subtitle = "Named Creature",
@@ -3034,7 +2968,6 @@ NS.RegisterNamedMob(187743, {
         { "Status", "Killable" },
     },
     summary = [=[Crudely Bound Elementals are air elementals and earth elementals located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391958,
@@ -3073,7 +3006,7 @@ NS.RegisterNamedMob(193425, {
 -- === END: 193425 ===
 
 -- === ENTRY: 195267 ===
--- generated: 6be069f51c55
+-- generated: a908539c68a6
 NS.RegisterNamedMob(195267, {
     name = "Darktooth Spirit-Caller",
     subtitle = "Gnoll · Darktooth tribe",
@@ -3088,7 +3021,6 @@ NS.RegisterNamedMob(195267, {
         { "Status", "Killable" },
     },
     summary = [=[Darktooth Spirit-Callers are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389435,
@@ -3122,7 +3054,7 @@ NS.RegisterNamedMob(186702, {
 -- === END: 186702 ===
 
 -- === ENTRY: 187750 ===
--- generated: 8522ecbb9b0d
+-- generated: 103edd85bed5
 NS.RegisterNamedMob(187750, {
     name = "Deathwind",
     subtitle = "Gnoll",
@@ -3136,7 +3068,6 @@ NS.RegisterNamedMob(187750, {
         { "Status", "Killable" },
     },
     summary = [=[Deathwind is a gnoll located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391842,
@@ -3178,7 +3109,7 @@ NS.RegisterNamedMob(187750, {
 -- === END: 187750 ===
 
 -- === ENTRY: 198312 ===
--- generated: 6dc49a308b5b
+-- generated: 6494494b71f8
 NS.RegisterNamedMob(198312, {
     name = "Crustosteo",
     subtitle = "Crab",
@@ -3192,7 +3123,6 @@ NS.RegisterNamedMob(198312, {
         { "Status", "Killable" },
     },
     summary = [=[Crustosteo is a crab located in a cave on Lev'al Rock Isle in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389258,
@@ -3218,7 +3148,7 @@ NS.RegisterNamedMob(198312, {
 -- === END: 198312 ===
 
 -- === ENTRY: 181536 ===
--- generated: 7fc67517feca
+-- generated: 012d115f6b4e
 NS.RegisterNamedMob(181536, {
     name = "Destabilized Elemental",
     subtitle = "Arcane elemental",
@@ -3234,7 +3164,6 @@ NS.RegisterNamedMob(181536, {
     summary = [=[
         Destabilized Elementals are arcane elementals located in the Azure Archives in the Azure Span. They turn into Stabilized Elementals after quests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378850,
@@ -3294,7 +3223,7 @@ NS.RegisterNamedMob(190730, {
 -- === END: 190730 ===
 
 -- === ENTRY: 201054 ===
--- generated: 9d3c08b5a19a
+-- generated: 8473d10d446d
 NS.RegisterNamedMob(201054, {
     name = "Crimson Oldblood",
     subtitle = "Proto-dragon · Primalists",
@@ -3311,7 +3240,6 @@ NS.RegisterNamedMob(201054, {
     summary = [=[
         Crimson Oldblood are proto-dragons located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401105,
@@ -3336,7 +3264,7 @@ NS.RegisterNamedMob(201054, {
 -- === END: 201054 ===
 
 -- === ENTRY: 197944 ===
--- generated: 54918bd5a13d
+-- generated: 8b030936a194
 NS.RegisterNamedMob(197944, {
     name = "Crusty Seawing",
     subtitle = "Albatross",
@@ -3350,7 +3278,6 @@ NS.RegisterNamedMob(197944, {
         { "Status", "Killable" },
     },
     summary = [=[Crusty Seawings are albatrosses located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -3410,7 +3337,7 @@ NS.RegisterNamedMob(197024, {
 -- === END: 197024 ===
 
 -- === ENTRY: 195337 ===
--- generated: 0a0a7756ca2d
+-- generated: d88c23c28a15
 NS.RegisterNamedMob(195337, {
     name = "Chief Dead Eye",
     subtitle = "Gnoll · Darktooth tribe",
@@ -3427,7 +3354,6 @@ NS.RegisterNamedMob(195337, {
     summary = [=[
         Chief Dead Eye is a gnoll located in Darktooth Pond in the Azure Span. He is the leader of the Darktooth tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372397,
@@ -3468,7 +3394,7 @@ NS.RegisterNamedMob(217158, {
 -- === END: 217158 ===
 
 -- === ENTRY: 207413 ===
--- generated: 9af588057b04
+-- generated: 36fedd4dc1f3
 NS.RegisterNamedMob(207413, {
     name = "Devouring Blaze",
     subtitle = "Fire elemental",
@@ -3484,7 +3410,6 @@ NS.RegisterNamedMob(207413, {
     summary = [=[
         Devouring Blazes are fire elementals that spawn as part of Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383298,
@@ -3520,7 +3445,7 @@ NS.RegisterNamedMob(197866, {
 -- === END: 197866 ===
 
 -- === ENTRY: 194491 ===
--- generated: b902218d907a
+-- generated: b92125ca9535
 NS.RegisterNamedMob(194491, {
     name = "Elusive Elder Frigidpelt",
     subtitle = "Ice bear",
@@ -3534,7 +3459,6 @@ NS.RegisterNamedMob(194491, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Elder Frigidpelt is an ice bear summoned by Elusive Creature Bait in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384385,
@@ -3568,7 +3492,7 @@ NS.RegisterNamedMob(194491, {
 -- === END: 194491 ===
 
 -- === ENTRY: 193892 ===
--- generated: e47220801eb2
+-- generated: 19726b831734
 NS.RegisterNamedMob(193892, {
     name = "Elusive Bull",
     subtitle = "Bruffalon",
@@ -3584,7 +3508,6 @@ NS.RegisterNamedMob(193892, {
     summary = [=[
         Elusive Bull is a bruffalon summoned by Elusive Creature Bait in the Ohn'ahran Plains and the Azure Span.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -3618,7 +3541,7 @@ NS.RegisterNamedMob(193892, {
 -- === END: 193892 ===
 
 -- === ENTRY: 196377 ===
--- generated: c4d671e6d92d
+-- generated: b53c3d44fa5b
 NS.RegisterNamedMob(196377, {
     name = "Edavix",
     subtitle = "Arcane revenant",
@@ -3632,7 +3555,6 @@ NS.RegisterNamedMob(196377, {
         { "Status", "Killable" },
     },
     summary = [=[Edavix is an arcane revenant located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392336,
@@ -3728,7 +3650,7 @@ NS.RegisterNamedMob(197864, {
 -- === END: 197864 ===
 
 -- === ENTRY: 194103 ===
--- generated: 6dc5d11faa71
+-- generated: 0f461723bd46
 NS.RegisterNamedMob(194103, {
     name = "Elusive Rimeclaw Bear",
     subtitle = "Ice bear",
@@ -3742,7 +3664,6 @@ NS.RegisterNamedMob(194103, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Rimeclaw Bear is an ice bear summoned by Elusive Creature Bait in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396709,
@@ -3771,7 +3692,7 @@ NS.RegisterNamedMob(194103, {
 -- === END: 194103 ===
 
 -- === ENTRY: 190259 ===
--- generated: d6d28de83486
+-- generated: 40beb09ceba0
 NS.RegisterNamedMob(190259, {
     name = "Echo of Loss",
     subtitle = "Blue dragonspawn",
@@ -3785,7 +3706,6 @@ NS.RegisterNamedMob(190259, {
         { "Status", "Killable" },
     },
     summary = [=[Echo of Loss is a blue dragonspawn located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385979,
@@ -3805,7 +3725,7 @@ NS.RegisterNamedMob(190259, {
 -- === END: 190259 ===
 
 -- === ENTRY: 186515 ===
--- generated: b6fa86cf10a9
+-- generated: 32de55bb0def
 NS.RegisterNamedMob(186515, {
     name = "Hyenamaster Durgun",
     subtitle = "Gnoll · Shadepaw pack",
@@ -3820,7 +3740,6 @@ NS.RegisterNamedMob(186515, {
         { "Status", "Killable" },
     },
     summary = [=[Hyenamaster Durgun is a gnoll located in Big Tree Hills in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394264,
@@ -3848,7 +3767,7 @@ NS.RegisterNamedMob(186515, {
 -- === END: 186515 ===
 
 -- === ENTRY: 186746 ===
--- generated: 6953dc445fd1
+-- generated: d704a7757aeb
 NS.RegisterNamedMob(186746, {
     name = "Elemental Punisher",
     subtitle = "Earth elemental",
@@ -3862,7 +3781,6 @@ NS.RegisterNamedMob(186746, {
         { "Status", "Killable" },
     },
     summary = [=[Elemental Punishers are earth elementals located at Vakthros Range in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396069,
@@ -3885,7 +3803,7 @@ NS.RegisterNamedMob(186746, {
 -- === END: 186746 ===
 
 -- === ENTRY: 190737 ===
--- generated: 6bf99f647550
+-- generated: 68b15ae52bff
 NS.RegisterNamedMob(190737, {
     name = "Earthenforged Invader",
     subtitle = "Furbolg · Primalists",
@@ -3900,7 +3818,6 @@ NS.RegisterNamedMob(190737, {
         { "Status", "Killable" },
     },
     summary = [=[Earthenforged Invaders are furbolgs located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386761,
@@ -3930,7 +3847,7 @@ NS.RegisterNamedMob(190737, {
 -- === END: 190737 ===
 
 -- === ENTRY: 208029 ===
--- generated: eabedd32e20b
+-- generated: e3ebfed6a0a2
 NS.RegisterNamedMob(208029, {
     name = "Doomshadow",
     subtitle = "Named Creature",
@@ -3944,7 +3861,6 @@ NS.RegisterNamedMob(208029, {
     summary = [=[
         Doomshadow is the boss of The Big Dig: Traitor's Rest public event at Traitor's Rest in southwestern Azure Span for the Azerothian Archives. Eadweard Dalyngrigge describes Doomshadow as "a two-headed shadowflame-infused, malevolent beast of a dragon whose spirit rises up and attacks us once we start digging". All the loot it drops is unique to it and the dig caches.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431811,
@@ -3976,7 +3892,7 @@ NS.RegisterNamedMob(208029, {
 -- === END: 208029 ===
 
 -- === ENTRY: 193986 ===
--- generated: bad8b66b0644
+-- generated: cc88b2bbb93c
 NS.RegisterNamedMob(193986, {
     name = "Elusive Slyvern",
     subtitle = "Slyvern",
@@ -3992,7 +3908,6 @@ NS.RegisterNamedMob(193986, {
     summary = [=[
         Elusive Slyverns are slyverns summoned by Elusive Creature Bait in the Azure Span and the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -4030,7 +3945,7 @@ NS.RegisterNamedMob(193986, {
 -- === END: 193986 ===
 
 -- === ENTRY: 194102 ===
--- generated: 0675e1a46b6e
+-- generated: 7b5546c1ed95
 NS.RegisterNamedMob(194102, {
     name = "Elusive Elder Slyvern",
     subtitle = "Slyvern",
@@ -4044,7 +3959,6 @@ NS.RegisterNamedMob(194102, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Elder Slyvern is a slyvern summoned by Elusive Creature Bait in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -4082,7 +3996,7 @@ NS.RegisterNamedMob(194102, {
 -- === END: 194102 ===
 
 -- === ENTRY: 193855 ===
--- generated: 2bb4db4676c1
+-- generated: b975ac058c5a
 NS.RegisterNamedMob(193855, {
     name = "Elusive Vorquin",
     subtitle = "Vorquin",
@@ -4098,7 +4012,6 @@ NS.RegisterNamedMob(193855, {
     summary = [=[
         Elusive Vorquin are vorquin summoned by Elusive Creature Bait throughout the Waking Shores, the Azure Span, Thaldraszus, and the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -4137,7 +4050,7 @@ NS.RegisterNamedMob(193855, {
 -- === END: 193855 ===
 
 -- === ENTRY: 194489 ===
--- generated: 425559a1a023
+-- generated: 355b63bac105
 NS.RegisterNamedMob(194489, {
     name = "Elusive Elder Drake",
     subtitle = "Duck",
@@ -4153,7 +4066,6 @@ NS.RegisterNamedMob(194489, {
     summary = [=[
         Elusive Elder Drake is a duck summoned by Elusive Creature Bait in the Drake Eye's Pond in the Azure Span.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -4196,7 +4108,7 @@ NS.RegisterNamedMob(194489, {
 -- === END: 194489 ===
 
 -- === ENTRY: 193882 ===
--- generated: 6da13e669241
+-- generated: deb630560dd4
 NS.RegisterNamedMob(193882, {
     name = "Elusive Feral Bakar",
     subtitle = "Bakar",
@@ -4212,7 +4124,6 @@ NS.RegisterNamedMob(193882, {
     summary = [=[
         Elusive Feral Bakar are bakar that have a chance to spawn when using Elusive Creature Bait in the Azure Span and Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -4236,7 +4147,7 @@ NS.RegisterNamedMob(193882, {
 -- === END: 193882 ===
 
 -- === ENTRY: 193891 ===
--- generated: 598c35de7fe1
+-- generated: 794ea6a74f14
 NS.RegisterNamedMob(193891, {
     name = "Elusive Crystalspine",
     subtitle = "Crystalspine",
@@ -4252,7 +4163,6 @@ NS.RegisterNamedMob(193891, {
     summary = [=[
         Elusive Crystalspines are crystalspines that have a chance to spawn when using Elusive Creature Bait in the Azure Span and Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385049,
@@ -4266,7 +4176,7 @@ NS.RegisterNamedMob(193891, {
 -- === END: 193891 ===
 
 -- === ENTRY: 193894 ===
--- generated: 27bb16d40dd5
+-- generated: a84d4b6dcf36
 NS.RegisterNamedMob(193894, {
     name = "Elusive Ottuk",
     subtitle = "Ottuk",
@@ -4282,7 +4192,6 @@ NS.RegisterNamedMob(193894, {
     summary = [=[
         Elusive Ottuks are ottuks that have a chance to spawn when using Elusive Creature Bait in the Azure Span and Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385049,
@@ -4301,7 +4210,7 @@ NS.RegisterNamedMob(193894, {
 -- === END: 193894 ===
 
 -- === ENTRY: 194105 ===
--- generated: 155a4762610c
+-- generated: 566931bc0c12
 NS.RegisterNamedMob(194105, {
     name = "Elusive Elder Armoredon",
     subtitle = "Armoredon",
@@ -4317,7 +4226,6 @@ NS.RegisterNamedMob(194105, {
     summary = [=[
         Elusive Elder Armoredons are armoredons that have a chance to spawn when using Elusive Creature Bait in the Azure Span.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375446,
@@ -4346,7 +4254,7 @@ NS.RegisterNamedMob(194105, {
 -- === END: 194105 ===
 
 -- === ENTRY: 186328 ===
--- generated: 60bb178452e1
+-- generated: e9d722b98dd4
 NS.RegisterNamedMob(186328, {
     name = "Fiery Carver",
     subtitle = "Primalists",
@@ -4359,7 +4267,6 @@ NS.RegisterNamedMob(186328, {
         { "Status", "Killable" },
     },
     summary = [=[Fiery Carvers are located at Vakthros Range in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364041,
@@ -4422,7 +4329,7 @@ NS.RegisterNamedMob(193428, {
 -- === END: 193428 ===
 
 -- === ENTRY: 193545 ===
--- generated: eff2634620cc
+-- generated: e3cd4532c666
 NS.RegisterNamedMob(193545, {
     name = "Feral Bakar",
     subtitle = "Bakar",
@@ -4437,7 +4344,6 @@ NS.RegisterNamedMob(193545, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Bakar are bakar located in the Ohn'ahran Plains and Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -4451,7 +4357,7 @@ NS.RegisterNamedMob(193545, {
 -- === END: 193545 ===
 
 -- === ENTRY: 193678 ===
--- generated: 0bcc9acab1ff
+-- generated: 79291bb4abaa
 NS.RegisterNamedMob(193678, {
     name = "Fieraan",
     subtitle = "Blood elf · Primalists",
@@ -4468,7 +4374,6 @@ NS.RegisterNamedMob(193678, {
     summary = [=[
         Fieraan is a blood elf located on the Dragon Isles during Primal Storms. Her companions are Maeleera and Leerain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395821,
@@ -4496,7 +4401,7 @@ NS.RegisterNamedMob(193678, {
 -- === END: 193678 ===
 
 -- === ENTRY: 193444 ===
--- generated: 38ad27727109
+-- generated: 950a1b06c882
 NS.RegisterNamedMob(193444, {
     name = "Feasting Wyrm",
     subtitle = "Mana wyrm",
@@ -4511,7 +4416,6 @@ NS.RegisterNamedMob(193444, {
         { "Status", "Killable" },
     },
     summary = [=[Feasting Wyrms are mana wyrms located in the Azure Archives in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387300,
@@ -4529,7 +4433,7 @@ NS.RegisterNamedMob(193444, {
 -- === END: 193444 ===
 
 -- === ENTRY: 196155 ===
--- generated: 35b6feb90feb
+-- generated: 5c954a098934
 NS.RegisterNamedMob(196155, {
     name = "Enraged Air Elemental",
     subtitle = "Air elemental · Primalists",
@@ -4544,7 +4448,6 @@ NS.RegisterNamedMob(196155, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Air Elemental is an air elemental located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396877,
@@ -4572,7 +4475,7 @@ NS.RegisterNamedMob(196155, {
 -- === END: 196155 ===
 
 -- === ENTRY: 193675 ===
--- generated: 121e13ffb4af
+-- generated: 5090aa44a7b3
 NS.RegisterNamedMob(193675, {
     name = "Kain Firebrand",
     subtitle = "Dark Iron dwarf · Primalists",
@@ -4587,7 +4490,6 @@ NS.RegisterNamedMob(193675, {
         { "Status", "Killable" },
     },
     summary = [=[Kain Firebrand is a Dark Iron dwarf located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395222,
@@ -4626,7 +4528,7 @@ NS.RegisterNamedMob(193675, {
 -- === END: 193675 ===
 
 -- === ENTRY: 187749 ===
--- generated: 23487d1d2852
+-- generated: c7515b20a9fa
 NS.RegisterNamedMob(187749, {
     name = "Facebreaker",
     subtitle = "Gnoll",
@@ -4640,7 +4542,6 @@ NS.RegisterNamedMob(187749, {
         { "Status", "Killable" },
     },
     summary = [=[Facebreaker is a gnoll located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372460,
@@ -4680,7 +4581,7 @@ NS.RegisterNamedMob(187749, {
 -- === END: 187749 ===
 
 -- === ENTRY: 193650 ===
--- generated: 1c572287b426
+-- generated: 34bc5e633576
 NS.RegisterNamedMob(193650, {
     name = "Emblazion",
     subtitle = "Fire elemental · Primalists",
@@ -4695,7 +4596,6 @@ NS.RegisterNamedMob(193650, {
         { "Status", "Killable" },
     },
     summary = [=[Emblazion is a fire elemental located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395541,
@@ -4732,7 +4632,7 @@ NS.RegisterNamedMob(193650, {
 -- === END: 193650 ===
 
 -- === ENTRY: 194882 ===
--- generated: de38d39f42bd
+-- generated: 87e4700361a4
 NS.RegisterNamedMob(194882, {
     name = "Enchanted Crystaline Construct",
     subtitle = "Crystal elemental",
@@ -4748,7 +4648,6 @@ NS.RegisterNamedMob(194882, {
     summary = [=[
         Enchanted Crystaline Construct is an crystal elemental located in the Azure Span. Enchanters with 25 points in Dragon Isles enchanting summon it when interacting with the Mana-Starved Crystal Cluster on the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394037,
@@ -4776,7 +4675,7 @@ NS.RegisterNamedMob(194882, {
 -- === END: 194882 ===
 
 -- === ENTRY: 198571 ===
--- generated: df613d322eb8
+-- generated: f682c39fccc8
 NS.RegisterNamedMob(198571, {
     name = "Enraged Sprout",
     subtitle = "Podling",
@@ -4790,7 +4689,6 @@ NS.RegisterNamedMob(198571, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Sprout is a podling summoned by Agitated Roused Seedling on the Dragon Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385108,
@@ -4804,7 +4702,7 @@ NS.RegisterNamedMob(198571, {
 -- === END: 198571 ===
 
 -- === ENTRY: 193686 ===
--- generated: 884e6e9e91bd
+-- generated: 5aef8e9c54e3
 NS.RegisterNamedMob(193686, {
     name = "Neela Firebane",
     subtitle = "Jungle troll · Primalists",
@@ -4819,7 +4717,6 @@ NS.RegisterNamedMob(193686, {
         { "Status", "Killable" },
     },
     summary = [=[Neela Firebane is a jungle troll located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389487,
@@ -4859,7 +4756,7 @@ NS.RegisterNamedMob(193686, {
 -- === END: 193686 ===
 
 -- === ENTRY: 188102 ===
--- generated: e640e4322ec0
+-- generated: e0eb3ddf55e3
 NS.RegisterNamedMob(188102, {
     name = "Khargall Fivefangs",
     subtitle = "Furbolg",
@@ -4873,7 +4770,6 @@ NS.RegisterNamedMob(188102, {
         { "Status", "Killable" },
     },
     summary = [=[Khargall Fivefangs is a furbolg located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381575,
@@ -4908,7 +4804,7 @@ NS.RegisterNamedMob(188102, {
 -- === END: 188102 ===
 
 -- === ENTRY: 189314 ===
--- generated: a9e9e1d4eeb6
+-- generated: 569b8e92da22
 NS.RegisterNamedMob(189314, {
     name = "Encroaching Hornswog",
     subtitle = "Hornswog",
@@ -4922,7 +4818,6 @@ NS.RegisterNamedMob(189314, {
         { "Status", "Killable" },
     },
     summary = [=[Encroaching Hornswogs are hornswogs located in Camp Antonidas in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378113,
@@ -4945,7 +4840,7 @@ NS.RegisterNamedMob(189314, {
 -- === END: 189314 ===
 
 -- === ENTRY: 203707 ===
--- generated: d538e1ae660c
+-- generated: 881442cfd79c
 NS.RegisterNamedMob(203707, {
     name = "Flamebringer Cauterizer",
     subtitle = "Zandalari troll · Primalists",
@@ -4962,7 +4857,6 @@ NS.RegisterNamedMob(203707, {
     summary = [=[
         Flamebringer Cauterizers are Zandalari trolls located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368983,
@@ -4985,7 +4879,7 @@ NS.RegisterNamedMob(203707, {
 -- === END: 203707 ===
 
 -- === ENTRY: 203705 ===
--- generated: ab73ff23e875
+-- generated: 841fb64f4889
 NS.RegisterNamedMob(203705, {
     name = "Flamebringer Elementalist",
     subtitle = "Night elf · Primalists",
@@ -5002,7 +4896,6 @@ NS.RegisterNamedMob(203705, {
     summary = [=[
         Flamebringer Elementalists are night elves located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400974,
@@ -5025,7 +4918,7 @@ NS.RegisterNamedMob(203705, {
 -- === END: 203705 ===
 
 -- === ENTRY: 203703 ===
--- generated: 5efcfe8f3361
+-- generated: b22b35de5c52
 NS.RegisterNamedMob(203703, {
     name = "Flamebringer Rageblood",
     subtitle = "Tauren · Primalists",
@@ -5042,7 +4935,6 @@ NS.RegisterNamedMob(203703, {
     summary = [=[
         Flamebringer Rageblood are tauren located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -5063,7 +4955,7 @@ NS.RegisterNamedMob(203703, {
 -- === END: 203703 ===
 
 -- === ENTRY: 203700 ===
--- generated: b2dbd1858607
+-- generated: c9f62d9d8671
 NS.RegisterNamedMob(203700, {
     name = "Flamebringer Shaman",
     subtitle = "Night elf · Primalists",
@@ -5080,7 +4972,6 @@ NS.RegisterNamedMob(203700, {
     summary = [=[
         Flamebringer Shaman are night elves on Burned Ravagers located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400974,
@@ -5113,7 +5004,7 @@ NS.RegisterNamedMob(203700, {
 -- === END: 203700 ===
 
 -- === ENTRY: 189843 ===
--- generated: 6fb1abc50ab2
+-- generated: 34508656eaa3
 NS.RegisterNamedMob(189843, {
     name = "Fire Elemental (Azure Span)",
     subtitle = "Fire elemental",
@@ -5127,7 +5018,6 @@ NS.RegisterNamedMob(189843, {
         { "Status", "Killable" },
     },
     summary = [=[Fire Elementals are fire elementals located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396078,
@@ -5185,7 +5075,7 @@ NS.RegisterNamedMob(193765, {
 -- === END: 193765 ===
 
 -- === ENTRY: 187505 ===
--- generated: cd8948096b16
+-- generated: 8247ad974eb8
 NS.RegisterNamedMob(187505, {
     name = "Flayfist",
     subtitle = "Gnoll · Gnawbone gnolls",
@@ -5200,7 +5090,6 @@ NS.RegisterNamedMob(187505, {
         { "Status", "Killable" },
     },
     summary = [=[Flayfist is a gnoll located in a cave in Brackenhide Waterhole in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393731,
@@ -5275,7 +5164,7 @@ NS.RegisterNamedMob(190743, {
 -- === END: 190743 ===
 
 -- === ENTRY: 199354 ===
--- generated: ebac77b5e2a9
+-- generated: 93167a6161dc
 NS.RegisterNamedMob(199354, {
     name = "Frostsnout Bear",
     subtitle = "Ice bear",
@@ -5289,7 +5178,6 @@ NS.RegisterNamedMob(199354, {
         { "Status", "Killable" },
     },
     summary = [=[Frostsnout Bears are ice bears located in central Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384385,
@@ -5308,7 +5196,7 @@ NS.RegisterNamedMob(199354, {
 -- === END: 199354 ===
 
 -- === ENTRY: 193063 ===
--- generated: cd3c64534a61
+-- generated: 01f825dabc19
 NS.RegisterNamedMob(193063, {
     name = "Frigidpelt Matriarch",
     subtitle = "Ice bear",
@@ -5322,7 +5210,6 @@ NS.RegisterNamedMob(193063, {
         { "Status", "Killable" },
     },
     summary = [=[Frigidpelt Matriarchs are ice bears located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394355,
@@ -5340,7 +5227,7 @@ NS.RegisterNamedMob(193063, {
 -- === END: 193063 ===
 
 -- === ENTRY: 193214 ===
--- generated: 06015864a92d
+-- generated: 90e308b40bca
 NS.RegisterNamedMob(193214, {
     name = "Forgotten Creation",
     subtitle = "Arcane revenant",
@@ -5354,7 +5241,6 @@ NS.RegisterNamedMob(193214, {
         { "Status", "Killable" },
     },
     summary = [=[The Forgotten Creation is an arcane revenant located at the Azure Archives in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387067,
@@ -5396,7 +5282,7 @@ NS.RegisterNamedMob(193214, {
 -- === END: 193214 ===
 
 -- === ENTRY: 192030 ===
--- generated: fab286623201
+-- generated: 0697969a3640
 NS.RegisterNamedMob(192030, {
     name = "Frostfist",
     subtitle = "Ice giant",
@@ -5410,7 +5296,6 @@ NS.RegisterNamedMob(192030, {
         { "Status", "Killable" },
     },
     summary = [=[Frostfist is an ice giant located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394641,
@@ -5440,7 +5325,7 @@ NS.RegisterNamedMob(192030, {
 -- === END: 192030 ===
 
 -- === ENTRY: 192043 ===
--- generated: 79cff4ef9594
+-- generated: a28e9053be86
 NS.RegisterNamedMob(192043, {
     name = "Frostjaw",
     subtitle = "Ice bear",
@@ -5456,7 +5341,6 @@ NS.RegisterNamedMob(192043, {
     summary = [=[
         Frostjaw is an ice bear located in Winterpelt Hollow in the Azure Span. It is nibbling on a Highhorn Bull.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394708,
@@ -5503,7 +5387,7 @@ NS.RegisterNamedMob(187032, {
 -- === END: 187032 ===
 
 -- === ENTRY: 194171 ===
--- generated: d7c87b258b4c
+-- generated: b9c65440d3fd
 NS.RegisterNamedMob(194171, {
     name = "Frostcoat Bear",
     subtitle = "Ice bear",
@@ -5518,7 +5402,6 @@ NS.RegisterNamedMob(194171, {
         { "Status", "Killable" },
     },
     summary = [=[Frostcoat Bears are ice bears located in the Azure Span and the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384385,
@@ -5532,7 +5415,7 @@ NS.RegisterNamedMob(194171, {
 -- === END: 194171 ===
 
 -- === ENTRY: 189217 ===
--- generated: 4c325b4f06c9
+-- generated: b4ccdde4eef3
 NS.RegisterNamedMob(189217, {
     name = "Frigellus",
     subtitle = "Ice elemental",
@@ -5548,7 +5431,6 @@ NS.RegisterNamedMob(189217, {
     summary = [=[
         Frigellus is an ice elemental located in the Azure Span. It was once a cherished plaything of Malygos.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378754,
@@ -5566,7 +5448,7 @@ NS.RegisterNamedMob(189217, {
 -- === END: 189217 ===
 
 -- === ENTRY: 193698 ===
--- generated: f4c27918c4fb
+-- generated: 3de6ce6ac324
 NS.RegisterNamedMob(193698, {
     name = "Frigidpelt Den Mother",
     subtitle = "Ice bear",
@@ -5580,7 +5462,6 @@ NS.RegisterNamedMob(193698, {
         { "Status", "Killable" },
     },
     summary = [=[Frigidpelt Den Mother is an ice bear located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394977,
@@ -5625,7 +5506,7 @@ NS.RegisterNamedMob(187828, {
 -- === END: 187828 ===
 
 -- === ENTRY: 195258 ===
--- generated: 6074c769854f
+-- generated: a4ec9c930f36
 NS.RegisterNamedMob(195258, {
     name = "Frantic Wildwater Ottuk",
     subtitle = "Ottuk",
@@ -5641,7 +5522,6 @@ NS.RegisterNamedMob(195258, {
     summary = [=[
         Frantic Wildwater Ottuks are ottuks that spawn at the Lonely Falls in the Azure Span during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -5655,7 +5535,7 @@ NS.RegisterNamedMob(195258, {
 -- === END: 195258 ===
 
 -- === ENTRY: 186115 ===
--- generated: 775295f3d56d
+-- generated: 16e2623019f3
 NS.RegisterNamedMob(186115, {
     name = "Frostspike Guardian",
     subtitle = "Ice elemental",
@@ -5669,7 +5549,6 @@ NS.RegisterNamedMob(186115, {
         { "Status", "Killable" },
     },
     summary = [=[Frostspike Guardians are ice elementals located in Shiverweb Vale in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375671,
@@ -5705,7 +5584,7 @@ NS.RegisterNamedMob(185871, {
 -- === END: 185871 ===
 
 -- === ENTRY: 206073 ===
--- generated: 5410a97bc9c6
+-- generated: deeb98f8cb75
 NS.RegisterNamedMob(206073, {
     name = "Fowl Beast",
     subtitle = "Duck",
@@ -5719,7 +5598,6 @@ NS.RegisterNamedMob(206073, {
         { "Status", "Killable" },
     },
     summary = [=[Fowl Beasts are ducks located at Winterpelt Hollow in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375249,
@@ -5737,7 +5615,7 @@ NS.RegisterNamedMob(206073, {
 -- === END: 206073 ===
 
 -- === ENTRY: 191356 ===
--- generated: 6e5a104ce143
+-- generated: b80d30d2e1b2
 NS.RegisterNamedMob(191356, {
     name = "Frostpaw (Azure Span)",
     subtitle = "Gnoll · Snowhide tribe",
@@ -5754,7 +5632,6 @@ NS.RegisterNamedMob(191356, {
     summary = [=[
         Frostpaw is a gnoll located in Snowhide Camp in the Azure Span. He is summoned by using Wooden Hammer on three Whack a Gnolls on Tree Stump, which causes Snowball to appear who calls Frostpaw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375839,
@@ -5795,7 +5672,7 @@ NS.RegisterNamedMob(191356, {
 -- === END: 191356 ===
 
 -- === ENTRY: 209837 ===
--- generated: 233cb9272a5c
+-- generated: 1d83d1af6dd5
 NS.RegisterNamedMob(209837, {
     name = "Flamewing Ascendant",
     subtitle = "Dread raven",
@@ -5811,7 +5688,6 @@ NS.RegisterNamedMob(209837, {
     summary = [=[
         Flamewing Ascendants are dread ravens that spawn at the end of Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369942,
@@ -5838,7 +5714,7 @@ NS.RegisterNamedMob(209837, {
 -- === END: 209837 ===
 
 -- === ENTRY: 207336 ===
--- generated: 47e20dc59639
+-- generated: 20adaf96e74c
 NS.RegisterNamedMob(207336, {
     name = "Flameheart Overseer",
     subtitle = "Night elf · Druids of the Flame",
@@ -5855,7 +5731,6 @@ NS.RegisterNamedMob(207336, {
     summary = [=[
         Flameheart Overseers are night elves who spawn as part of minor Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -5883,7 +5758,7 @@ NS.RegisterNamedMob(207336, {
 -- === END: 207336 ===
 
 -- === ENTRY: 193652 ===
--- generated: d05c46dd4404
+-- generated: cff82be5bcc5
 NS.RegisterNamedMob(193652, {
     name = "Grizzlerock",
     subtitle = "Furbolg · Primalists",
@@ -5898,7 +5773,6 @@ NS.RegisterNamedMob(193652, {
         { "Status", "Killable" },
     },
     summary = [=[Grizzlerock is a furbolg located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389376,
@@ -5937,7 +5811,7 @@ NS.RegisterNamedMob(193652, {
 -- === END: 193652 ===
 
 -- === ENTRY: 201557 ===
--- generated: 6368c3520eeb
+-- generated: e39ac5629601
 NS.RegisterNamedMob(201557, {
     name = "Graniteclaw",
     subtitle = "Furbolg · Primalists",
@@ -5952,7 +5826,6 @@ NS.RegisterNamedMob(201557, {
         { "Status", "Killable" },
     },
     summary = [=[Graniteclaw is a furbolg located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387657,
@@ -5991,7 +5864,7 @@ NS.RegisterNamedMob(201557, {
 -- === END: 201557 ===
 
 -- === ENTRY: 193157 ===
--- generated: 653c4929b7ea
+-- generated: 51d717b956d5
 NS.RegisterNamedMob(193157, {
     name = "Dragonhunter Gorund",
     subtitle = "Djaradin",
@@ -6005,7 +5878,6 @@ NS.RegisterNamedMob(193157, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonhunter Gorund is a djaradin located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -6039,7 +5911,7 @@ NS.RegisterNamedMob(193157, {
 -- === END: 193157 ===
 
 -- === ENTRY: 193653 ===
--- generated: daed7f6b784d
+-- generated: 8170f282d98a
 NS.RegisterNamedMob(193653, {
     name = "Gaelzion",
     subtitle = "Air elemental · Primalists",
@@ -6054,7 +5926,6 @@ NS.RegisterNamedMob(193653, {
         { "Status", "Killable" },
     },
     summary = [=[Gaelzion is an air elemental located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383975,
@@ -6091,7 +5962,7 @@ NS.RegisterNamedMob(193653, {
 -- === END: 193653 ===
 
 -- === ENTRY: 197354 ===
--- generated: 327ca3ea2673
+-- generated: 509b29b8e63b
 NS.RegisterNamedMob(197354, {
     name = "Gnarls",
     subtitle = "Ancient",
@@ -6105,7 +5976,6 @@ NS.RegisterNamedMob(197354, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarls is an ancient located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394622,
@@ -6140,7 +6010,7 @@ NS.RegisterNamedMob(197354, {
 -- === END: 197354 ===
 
 -- === ENTRY: 197663 ===
--- generated: f9c5b7a11eab
+-- generated: 4ac4d692bc75
 NS.RegisterNamedMob(197663, {
     name = "Grizzled Mauler",
     subtitle = "Bear",
@@ -6154,7 +6024,6 @@ NS.RegisterNamedMob(197663, {
         { "Status", "Killable" },
     },
     summary = [=[Grizzled Maulers are bears found south and southwest of Camp Antonidas in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -6173,7 +6042,7 @@ NS.RegisterNamedMob(197663, {
 -- === END: 197663 ===
 
 -- === ENTRY: 196165 ===
--- generated: 04191a78bb23
+-- generated: e3c3ee2351b6
 NS.RegisterNamedMob(196165, {
     name = "Gethdazr",
     subtitle = "Proto-dragon",
@@ -6187,7 +6056,6 @@ NS.RegisterNamedMob(196165, {
         { "Status", "Killable" },
     },
     summary = [=[Gethdazr is a proto-dragon located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395163,
@@ -6229,7 +6097,7 @@ NS.RegisterNamedMob(196165, {
 -- === END: 196165 ===
 
 -- === ENTRY: 191979 ===
--- generated: 464181c35e43
+-- generated: 1de7b8ea73d6
 NS.RegisterNamedMob(191979, {
     name = "Gristle",
     subtitle = "Hyena",
@@ -6243,7 +6111,6 @@ NS.RegisterNamedMob(191979, {
         { "Status", "Killable" },
     },
     summary = [=[Gristle is a hyena accompanying Huntmaster Krakle with Snap in Timbertooth Trail in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372503,
@@ -6257,7 +6124,7 @@ NS.RegisterNamedMob(191979, {
 -- === END: 191979 ===
 
 -- === ENTRY: 193655 ===
--- generated: fd2253005d25
+-- generated: fa4d6fa79803
 NS.RegisterNamedMob(193655, {
     name = "Frozion",
     subtitle = "Water elemental · Primalists",
@@ -6272,7 +6139,6 @@ NS.RegisterNamedMob(193655, {
         { "Status", "Killable" },
     },
     summary = [=[Frozion is a water elemental located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389474,
@@ -6309,7 +6175,7 @@ NS.RegisterNamedMob(193655, {
 -- === END: 193655 ===
 
 -- === ENTRY: 197174 ===
--- generated: a17fc2675598
+-- generated: d63ae675cf80
 NS.RegisterNamedMob(197174, {
     name = "Furious Horned Filcher",
     subtitle = "Owl",
@@ -6323,7 +6189,6 @@ NS.RegisterNamedMob(197174, {
         { "Status", "Killable" },
     },
     summary = [=[Furious Horned Filchers are owls that spawn at around in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384993,
@@ -6337,7 +6202,7 @@ NS.RegisterNamedMob(197174, {
 -- === END: 197174 ===
 
 -- === ENTRY: 193654 ===
--- generated: d19aa0d83e0b
+-- generated: c56029080f27
 NS.RegisterNamedMob(193654, {
     name = "Gravlion",
     subtitle = "Earth elemental · Primalists",
@@ -6352,7 +6217,6 @@ NS.RegisterNamedMob(193654, {
         { "Status", "Killable" },
     },
     summary = [=[Gravlion is an earth elemental located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395560,
@@ -6378,7 +6242,7 @@ NS.RegisterNamedMob(193654, {
 -- === END: 193654 ===
 
 -- === ENTRY: 190723 ===
--- generated: eed3b3071626
+-- generated: 6d7b4268c4af
 NS.RegisterNamedMob(190723, {
     name = "Gloomfur Sasquatch",
     subtitle = "Wendigo",
@@ -6392,7 +6256,6 @@ NS.RegisterNamedMob(190723, {
         { "Status", "Killable" },
     },
     summary = [=[Gloomfur Sasquatch is a wendigo located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -6406,7 +6269,7 @@ NS.RegisterNamedMob(190723, {
 -- === END: 190723 ===
 
 -- === ENTRY: 192759 ===
--- generated: 6bd85dd6f3b9
+-- generated: 36417e6c9fbb
 NS.RegisterNamedMob(192759, {
     name = "Gorger",
     subtitle = "Armoredon",
@@ -6420,7 +6283,6 @@ NS.RegisterNamedMob(192759, {
         { "Status", "Killable" },
     },
     summary = [=[Gorger is an armoredon located south of Khuri's Fishing Spot in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396807,
@@ -6440,7 +6302,7 @@ NS.RegisterNamedMob(192759, {
 -- === END: 192759 ===
 
 -- === ENTRY: 187752 ===
--- generated: 974cd7baf5e7
+-- generated: 6d5fe9b5030e
 NS.RegisterNamedMob(187752, {
     name = "Hacklung",
     subtitle = "Gnoll",
@@ -6454,7 +6316,6 @@ NS.RegisterNamedMob(187752, {
         { "Status", "Killable" },
     },
     summary = [=[Hacklung is a gnoll located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393793,
@@ -6521,7 +6382,7 @@ NS.RegisterNamedMob(198703, {
 -- === END: 198703 ===
 
 -- === ENTRY: 196540 ===
--- generated: 6dba2cdc2c60
+-- generated: b8e56cd8c769
 NS.RegisterNamedMob(196540, {
     name = "Furious Flame",
     subtitle = "Fire elemental",
@@ -6537,7 +6398,6 @@ NS.RegisterNamedMob(196540, {
     summary = [=[
         Furious Flames are fire elementals located in the Waking Shores, Ohn'ahran Plains, Azure Span, Thaldraszus, Forbidden Reach, Zaralek Cavern, and the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372093,
@@ -6558,7 +6418,7 @@ NS.RegisterNamedMob(196540, {
 -- === END: 196540 ===
 
 -- === ENTRY: 193269 ===
--- generated: ae8b3be97e8d
+-- generated: b9369c0fd3eb
 NS.RegisterNamedMob(193269, {
     name = "Grumbletrunk",
     subtitle = "Mammoth",
@@ -6572,7 +6432,6 @@ NS.RegisterNamedMob(193269, {
         { "Status", "Killable" },
     },
     summary = [=[Grumbletrunk is a mammoth located east of Iskaara in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394833,
@@ -6613,7 +6472,7 @@ NS.RegisterNamedMob(193269, {
 -- === END: 193269 ===
 
 -- === ENTRY: 193251 ===
--- generated: bbd9244041ac
+-- generated: f49721e6d52d
 NS.RegisterNamedMob(193251, {
     name = "Gruffy",
     subtitle = "Goat",
@@ -6627,7 +6486,6 @@ NS.RegisterNamedMob(193251, {
         { "Status", "Killable" },
     },
     summary = [=[Gruffy is goat located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176065,
@@ -6662,7 +6520,7 @@ NS.RegisterNamedMob(193251, {
 -- === END: 193251 ===
 
 -- === ENTRY: 197177 ===
--- generated: 37a83d545c1f
+-- generated: 4c17c860ac57
 NS.RegisterNamedMob(197177, {
     name = "Fuming Ice Burrower",
     subtitle = "Jormungar",
@@ -6678,7 +6536,6 @@ NS.RegisterNamedMob(197177, {
     summary = [=[
         Fuming Ice Burrowers are jormungar that spawn at the Upper Frostlands in the Azure Span during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396823,
@@ -6731,7 +6588,7 @@ NS.RegisterNamedMob(186399, {
 -- === END: 186399 ===
 
 -- === ENTRY: 199279 ===
--- generated: e9ad9ad98005
+-- generated: 6f11c861e7dd
 NS.RegisterNamedMob(199279, {
     name = "Icebreaker (Azure Span)",
     subtitle = "Jormungar",
@@ -6747,7 +6604,6 @@ NS.RegisterNamedMob(199279, {
     summary = [=[
         Icebreaker is a jormungar located in the Azure Span. It kills Saza while her blade is stuck in the worm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381537,
@@ -6774,7 +6630,7 @@ NS.RegisterNamedMob(199279, {
 -- === END: 199279 ===
 
 -- === ENTRY: 200815 ===
--- generated: 52cc47b56e3a
+-- generated: c6cf5aa69092
 NS.RegisterNamedMob(200815, {
     name = "Honeyfreeze Buzzer",
     subtitle = "Bee",
@@ -6788,7 +6644,6 @@ NS.RegisterNamedMob(200815, {
         { "Status", "Killable" },
     },
     summary = [=[Honeyfreeze Buzzers are bees located in the Upper Frostlands in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267545,
@@ -6802,7 +6657,7 @@ NS.RegisterNamedMob(200815, {
 -- === END: 200815 ===
 
 -- === ENTRY: 187566 ===
--- generated: f07dbbd95efd
+-- generated: 9f8462bee410
 NS.RegisterNamedMob(187566, {
     name = "Hyena Matriarch",
     subtitle = "Hyena",
@@ -6816,7 +6671,6 @@ NS.RegisterNamedMob(187566, {
         { "Status", "Killable" },
     },
     summary = [=[Hyena Matriarchs are hyenas located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372557,
@@ -6834,7 +6688,7 @@ NS.RegisterNamedMob(187566, {
 -- === END: 187566 ===
 
 -- === ENTRY: horned_filcher ===
--- generated: 9cea5c52fb47
+-- generated: b3176bcff517
 NS.RegisterNamedMob("horned_filcher", {
     name = "Horned Filcher",
     subtitle = "Owl",
@@ -6848,7 +6702,6 @@ NS.RegisterNamedMob("horned_filcher", {
         { "Status", "Killable" },
     },
     summary = [=[Horned Filchers are owls located west of Camp Antonidas in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384993,
@@ -6888,7 +6741,7 @@ NS.RegisterNamedMob(187565, {
 -- === END: 187565 ===
 
 -- === ENTRY: 189220 ===
--- generated: 392a6960f6d7
+-- generated: 7007232b3ce1
 NS.RegisterNamedMob(189220, {
     name = "Highland Mammoth Bull",
     subtitle = "Mammoth",
@@ -6903,7 +6756,6 @@ NS.RegisterNamedMob(189220, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Mammoth Bulls are mammoths located in western and eastern Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -6953,7 +6805,7 @@ NS.RegisterNamedMob(194296, {
 -- === END: 194296 ===
 
 -- === ENTRY: highland_mammoth ===
--- generated: 7827fb1936f1
+-- generated: 5e00e6885e15
 NS.RegisterNamedMob("highland_mammoth", {
     name = "Highland Mammoth",
     subtitle = "Mammoth",
@@ -6967,7 +6819,6 @@ NS.RegisterNamedMob("highland_mammoth", {
         { "Status", "Killable" },
     },
     summary = [=[Highland Mammoths are mammoths located in western and eastern Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -6985,7 +6836,7 @@ NS.RegisterNamedMob("highland_mammoth", {
 -- === END: highland_mammoth ===
 
 -- === ENTRY: 194272 ===
--- generated: 186b00657f10
+-- generated: 98f0df17bce0
 NS.RegisterNamedMob(194272, {
     name = "Highlands Bruffalon",
     subtitle = "Bruffalon",
@@ -7001,7 +6852,6 @@ NS.RegisterNamedMob(194272, {
     summary = [=[
         Highlands Bruffalons are bruffalon located around Camp Nowhere and north of Camp Antonidas in the Azure Span.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -7036,7 +6886,7 @@ NS.RegisterNamedMob(194305, {
 -- === END: 194305 ===
 
 -- === ENTRY: 194300 ===
--- generated: b7846ae94220
+-- generated: c141e97743e0
 NS.RegisterNamedMob(194300, {
     name = "Highlands Cow",
     subtitle = "Bruffalon",
@@ -7051,7 +6901,6 @@ NS.RegisterNamedMob(194300, {
         { "Status", "Killable" },
     },
     summary = [=[Highlands Cows are bruffalon located throughout the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -7129,7 +6978,7 @@ NS.RegisterNamedMob(187816, {
 -- === END: 187816 ===
 
 -- === ENTRY: 187826 ===
--- generated: 0ca63ca08caf
+-- generated: e8c654fd5975
 NS.RegisterNamedMob(187826, {
     name = "Icegnaw Mantacorn",
     subtitle = "Mantacorn",
@@ -7143,7 +6992,6 @@ NS.RegisterNamedMob(187826, {
         { "Status", "Killable" },
     },
     summary = [=[Icegnaw Mantacorn are mantacorn located around Iskaara in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384474,
@@ -7162,7 +7010,7 @@ NS.RegisterNamedMob(187826, {
 -- === END: 187826 ===
 
 -- === ENTRY: 197197 ===
--- generated: 3d63ccd0f2d4
+-- generated: dee16ad7c1ec
 NS.RegisterNamedMob(197197, {
     name = "Hectic Wildwater Ottuk",
     subtitle = "Ottuk",
@@ -7178,7 +7026,6 @@ NS.RegisterNamedMob(197197, {
     summary = [=[
         Hectic Wildwater Ottuks are ottuks that spawn at the Lonely Falls in the Azure Span during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -7192,7 +7039,7 @@ NS.RegisterNamedMob(197197, {
 -- === END: 197197 ===
 
 -- === ENTRY: 193980 ===
--- generated: 352283d3f6c2
+-- generated: c0a40d269bb7
 NS.RegisterNamedMob(193980, {
     name = "Icehorn Goat",
     subtitle = "Goat",
@@ -7206,7 +7053,6 @@ NS.RegisterNamedMob(193980, {
         { "Status", "Killable" },
     },
     summary = [=[Icehorn Goats are goats located in the Upper Frostlands in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -7220,7 +7066,7 @@ NS.RegisterNamedMob(193980, {
 -- === END: 193980 ===
 
 -- === ENTRY: 198348 ===
--- generated: cf896a057fe3
+-- generated: 79a8d25d291b
 NS.RegisterNamedMob(198348, {
     name = "Highpeaks Goat",
     subtitle = "Goat",
@@ -7235,7 +7081,6 @@ NS.RegisterNamedMob(198348, {
         { "Status", "Killable" },
     },
     summary = [=[Highpeaks Goats are goats located throughout the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -7249,7 +7094,7 @@ NS.RegisterNamedMob(198348, {
 -- === END: 198348 ===
 
 -- === ENTRY: 203699 ===
--- generated: 911f2d1b542b
+-- generated: afe42d53d8a5
 NS.RegisterNamedMob(203699, {
     name = "Half-bound Rageflame",
     subtitle = "Fire elemental · Primalists",
@@ -7266,7 +7111,6 @@ NS.RegisterNamedMob(203699, {
     summary = [=[
         Half-bound Rageflames are fire elementals located in the Ohn'ahran Plains and in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368983,
@@ -7295,7 +7139,7 @@ NS.RegisterNamedMob(203699, {
 -- === END: 203699 ===
 
 -- === ENTRY: 193647 ===
--- generated: 84075c70b9fe
+-- generated: e128f1d34ded
 NS.RegisterNamedMob(193647, {
     name = "Karantun",
     subtitle = "Proto-dragon · Primalists",
@@ -7310,7 +7154,6 @@ NS.RegisterNamedMob(193647, {
         { "Status", "Killable" },
     },
     summary = [=[Karantun is a proto-dragon located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368434,
@@ -7354,7 +7197,7 @@ NS.RegisterNamedMob(193647, {
 -- === END: 193647 ===
 
 -- === ENTRY: 186516 ===
--- generated: 163f5c0cea52
+-- generated: 922a8facf8a3
 NS.RegisterNamedMob(186516, {
     name = "Trap-Layer Kerwal",
     subtitle = "Gnoll · Shadepaw pack",
@@ -7369,7 +7212,6 @@ NS.RegisterNamedMob(186516, {
         { "Status", "Killable" },
     },
     summary = [=[Trap-Layer Kerwal is a gnoll located in Big Tree Hills in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372560,
@@ -7397,7 +7239,7 @@ NS.RegisterNamedMob(186516, {
 -- === END: 186516 ===
 
 -- === ENTRY: 193648 ===
--- generated: 03a7f76b54dc
+-- generated: 10337e89ebad
 NS.RegisterNamedMob(193648, {
     name = "Infernum",
     subtitle = "Proto-dragon · Primalists",
@@ -7414,7 +7256,6 @@ NS.RegisterNamedMob(193648, {
     summary = [=[
         Infernum is a proto-dragon located in the Primalist Future and other zones of the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387049,
@@ -7435,7 +7276,7 @@ NS.RegisterNamedMob(193648, {
 -- === END: 193648 ===
 
 -- === ENTRY: 190778 ===
--- generated: 5ed12b223700
+-- generated: 3913998dee75
 NS.RegisterNamedMob(190778, {
     name = "Keen Skywatcher",
     subtitle = "Proto-dragon · Sundered Flame",
@@ -7450,7 +7291,6 @@ NS.RegisterNamedMob(190778, {
         { "Status", "Killable" },
     },
     summary = [=[Keen Skywatchers are proto-dragons located at the Cobalt Assembly in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393326,
@@ -7475,7 +7315,7 @@ NS.RegisterNamedMob(190778, {
 -- === END: 190778 ===
 
 -- === ENTRY: 194761 ===
--- generated: 9c45fe33274c
+-- generated: 566b6e6b49fc
 NS.RegisterNamedMob(194761, {
     name = "Khuumog",
     subtitle = "Bear",
@@ -7491,7 +7331,6 @@ NS.RegisterNamedMob(194761, {
     summary = [=[
         Khuumog is a bear that spawns at in the Azure Span during Grand Hunts. Initially it is asleep and can not be attacked, it becomes attackable after petting it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392341,
@@ -7514,7 +7353,7 @@ NS.RegisterNamedMob(194761, {
 -- === END: 194761 ===
 
 -- === ENTRY: 196973 ===
--- generated: 3e6a2784b172
+-- generated: c94ffce6c476
 NS.RegisterNamedMob(196973, {
     name = "Kerzanthi",
     subtitle = "Dracthyr · Sundered Flame",
@@ -7529,7 +7368,6 @@ NS.RegisterNamedMob(196973, {
         { "Status", "Killable" },
     },
     summary = [=[Kerzanthi is a dracthyr located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387297,
@@ -7592,7 +7430,7 @@ NS.RegisterNamedMob(192012, {
 -- === END: 192012 ===
 
 -- === ENTRY: 193682 ===
--- generated: a72f97884147
+-- generated: 534276d78e0e
 NS.RegisterNamedMob(193682, {
     name = "Rouen Icewind",
     subtitle = "Night elf",
@@ -7606,7 +7444,6 @@ NS.RegisterNamedMob(193682, {
         { "Status", "Killable" },
     },
     summary = [=[Rouen Icewind is a night elf located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15244,
@@ -7629,7 +7466,7 @@ NS.RegisterNamedMob(193682, {
 -- === END: 193682 ===
 
 -- === ENTRY: 183422 ===
--- generated: a29333a62e3a
+-- generated: 8e785c7cbe3a
 NS.RegisterNamedMob(183422, {
     name = "Korthrox the Destroyer",
     subtitle = "Proto-dragon · Primalists",
@@ -7646,7 +7483,6 @@ NS.RegisterNamedMob(183422, {
     summary = [=[
         Korthrox the Destroyer is a fire-infused proto-dragon located at Vakthros Summit in the Azure Span. They are a lieutenant of Raszageth, called in to reinforce the Primalist forces during their assault on Vakthros. Kalecgos requested adventurers defeat them as he fought Raszageth above. During the fight against them, Kalecgos will occasionally summon runes to give immunity to some of Korthrox's attacks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389534,
@@ -7686,7 +7522,7 @@ NS.RegisterNamedMob(183422, {
 -- === END: 183422 ===
 
 -- === ENTRY: 186660 ===
--- generated: 5263bb26f49a
+-- generated: 401458e7fc1c
 NS.RegisterNamedMob(186660, {
     name = "Kargpaw the Fetid",
     subtitle = "Gnoll · Shadepaw pack",
@@ -7701,7 +7537,6 @@ NS.RegisterNamedMob(186660, {
         { "Status", "Killable" },
     },
     summary = [=[Kargpaw the Fetid is a gnoll located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392744,
@@ -7728,7 +7563,7 @@ NS.RegisterNamedMob(186660, {
 -- === END: 186660 ===
 
 -- === ENTRY: 186923 ===
--- generated: 90b40279ba5f
+-- generated: 97591adf7166
 NS.RegisterNamedMob(186923, {
     name = "Frostcaller Julh'ek",
     subtitle = "Jungle troll · Primalists",
@@ -7743,7 +7578,6 @@ NS.RegisterNamedMob(186923, {
         { "Status", "Killable" },
     },
     summary = [=[Frostcaller Julh'ek is a jungle troll located in Shiverweb Vale in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391821,
@@ -7785,7 +7619,7 @@ NS.RegisterNamedMob(186923, {
 -- === END: 186923 ===
 
 -- === ENTRY: 185715 ===
--- generated: 85ff421bbfc4
+-- generated: 00f05cf6f676
 NS.RegisterNamedMob(185715, {
     name = "Insatiable Hornswog",
     subtitle = "Hornswog",
@@ -7799,7 +7633,6 @@ NS.RegisterNamedMob(185715, {
         { "Status", "Killable" },
     },
     summary = [=[Insatiable Hornswogs are hornswogs located in the Azure Archives in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396454,
@@ -7839,7 +7672,7 @@ NS.RegisterNamedMob(193498, {
 -- === END: 193498 ===
 
 -- === ENTRY: 194436 ===
--- generated: 6735797155d3
+-- generated: e866d441cbcd
 NS.RegisterNamedMob(194436, {
     name = "Juvenile Thickmane Bear",
     subtitle = "Bear",
@@ -7853,7 +7686,6 @@ NS.RegisterNamedMob(194436, {
         { "Status", "Killable" },
     },
     summary = [=[Juvenile Thickmane Bears are bears located south of Three-Falls Lookout in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42648,
@@ -7979,7 +7811,7 @@ NS.RegisterNamedMob(192487, {
 -- === END: 192487 ===
 
 -- === ENTRY: 190244 ===
--- generated: 93b5f2f874a1
+-- generated: 77877b060796
 NS.RegisterNamedMob(190244, {
     name = "Mahg the Trampler",
     subtitle = "Mountain giant",
@@ -7993,7 +7825,6 @@ NS.RegisterNamedMob(190244, {
         { "Status", "Killable" },
     },
     summary = [=[Mahg the Trampler is a mountain giant located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388182,
@@ -8047,7 +7878,7 @@ NS.RegisterNamedMob(198314, {
 -- === END: 198314 ===
 
 -- === ENTRY: 193679 ===
--- generated: 49d6ca53088a
+-- generated: e5f1f3b1b9ad
 NS.RegisterNamedMob(193679, {
     name = "Leerain",
     subtitle = "Blood elf · Primalists",
@@ -8064,7 +7895,6 @@ NS.RegisterNamedMob(193679, {
     summary = [=[
         Leerain is a blood elf located on the Dragon Isles during Primal Storms. His companions are Fieraan and Maeleera.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395821,
@@ -8092,7 +7922,7 @@ NS.RegisterNamedMob(193679, {
 -- === END: 193679 ===
 
 -- === ENTRY: 193677 ===
--- generated: 27d14e635270
+-- generated: 50af79e4408e
 NS.RegisterNamedMob(193677, {
     name = "Maeleera",
     subtitle = "Blood elf · Primalists",
@@ -8109,7 +7939,6 @@ NS.RegisterNamedMob(193677, {
     summary = [=[
         Maeleera is a blood elf located on the Dragon Isles during Primal Storms. Her companions are Fieraan and Leerain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395821,
@@ -8144,7 +7973,7 @@ NS.RegisterNamedMob(193677, {
 -- === END: 193677 ===
 
 -- === ENTRY: 196972 ===
--- generated: 944484117170
+-- generated: 4605808b7193
 NS.RegisterNamedMob(196972, {
     name = "Korvelnor",
     subtitle = "Dracthyr · Sundered Flame",
@@ -8159,7 +7988,6 @@ NS.RegisterNamedMob(196972, {
         { "Status", "Killable" },
     },
     summary = [=[Korvelnor is a dracthyr located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389424,
@@ -8195,7 +8023,7 @@ NS.RegisterNamedMob(196972, {
 -- === END: 196972 ===
 
 -- === ENTRY: 201561 ===
--- generated: c3471701f4df
+-- generated: 276a6ed867dc
 NS.RegisterNamedMob(201561, {
     name = "Motivator Krathos",
     subtitle = "Bronze drakonid · Sundered Flame",
@@ -8210,7 +8038,6 @@ NS.RegisterNamedMob(201561, {
         { "Status", "Killable" },
     },
     summary = [=[Motivator Krathos is a bronze drakonid located in the Cobalt Assembly in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375363,
@@ -8271,7 +8098,7 @@ NS.RegisterNamedMob(198313, {
 -- === END: 198313 ===
 
 -- === ENTRY: 196900 ===
--- generated: e285b5f66f63
+-- generated: 7ae67e7f0478
 NS.RegisterNamedMob(196900, {
     name = "Lost Elemental",
     subtitle = "Fire elemental",
@@ -8285,7 +8112,6 @@ NS.RegisterNamedMob(196900, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Elemental is a fire elemental located in Upper Frostlands in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396107,
@@ -8299,7 +8125,7 @@ NS.RegisterNamedMob(196900, {
 -- === END: 196900 ===
 
 -- === ENTRY: 187645 ===
--- generated: e5d4ec4f0255
+-- generated: f61cd49c4cf3
 NS.RegisterNamedMob(187645, {
     name = "Krojek The Shoreprowler",
     subtitle = "Shark",
@@ -8313,7 +8139,6 @@ NS.RegisterNamedMob(187645, {
         { "Status", "Killable" },
     },
     summary = [=[Krojek The Shoreprowler is a shark swimming south of Iskaara in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393609,
@@ -8357,7 +8182,7 @@ NS.RegisterNamedMob(192486, {
 -- === END: 192486 ===
 
 -- === ENTRY: 191972 ===
--- generated: 07ff47e281ea
+-- generated: a97fa69c75af
 NS.RegisterNamedMob(191972, {
     name = "Huntmaster Krakle",
     subtitle = "Gnoll",
@@ -8371,7 +8196,6 @@ NS.RegisterNamedMob(191972, {
         { "Status", "Killable" },
     },
     summary = [=[Huntmaster Krakle is a gnoll sneaking around in Timbertooth Trail in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372460,
@@ -8417,7 +8241,7 @@ NS.RegisterNamedMob(191972, {
 -- === END: 191972 ===
 
 -- === ENTRY: 193196 ===
--- generated: 09d83b3eefcb
+-- generated: ed7d20c6b2ee
 NS.RegisterNamedMob(193196, {
     name = "Trilvarus Loreweaver",
     subtitle = "Blue drakonid",
@@ -8433,7 +8257,6 @@ NS.RegisterNamedMob(193196, {
     summary = [=[
         Trilvarus Loreweaver is a blue drakonid located in the Upper Frostlands in the Azure Span. She appears when Olias Rivershaw and an adventurer stabilizes the Uncharged Focus with the help of the nearby Singing Fragment.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379052,
@@ -8494,7 +8317,7 @@ NS.RegisterNamedMob(191033, {
 -- === END: 191033 ===
 
 -- === ENTRY: 191032 ===
--- generated: abb3154a94de
+-- generated: 643d8e0daa99
 NS.RegisterNamedMob(191032, {
     name = "Mana Wyrm (Azure Span)",
     subtitle = "Mana wyrm",
@@ -8508,7 +8331,6 @@ NS.RegisterNamedMob(191032, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Wyrms are mana wyrms located in the Azure Archives in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387300,
@@ -8522,7 +8344,7 @@ NS.RegisterNamedMob(191032, {
 -- === END: 191032 ===
 
 -- === ENTRY: 198004 ===
--- generated: 0f4c5d75a308
+-- generated: 5e4adfc4d326
 NS.RegisterNamedMob(198004, {
     name = "Mange the Outcast",
     subtitle = "Gnoll · Brackenhide",
@@ -8537,7 +8359,6 @@ NS.RegisterNamedMob(198004, {
         { "Status", "Killable" },
     },
     summary = [=[Mange the Outcast is a gnoll located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383143,
@@ -8568,7 +8389,7 @@ NS.RegisterNamedMob(198004, {
 -- === END: 198004 ===
 
 -- === ENTRY: 195429 ===
--- generated: 0e889cb96f5f
+-- generated: 0579ec50db18
 NS.RegisterNamedMob(195429, {
     name = "Mana Thirster (Azure Span)",
     subtitle = "Mana wyrm",
@@ -8582,7 +8403,6 @@ NS.RegisterNamedMob(195429, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Thirsters are mana wyrm located in the Cobalt Assembly in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389583,
@@ -8600,7 +8420,7 @@ NS.RegisterNamedMob(195429, {
 -- === END: 195429 ===
 
 -- === ENTRY: 195971 ===
--- generated: 72ed5f36c228
+-- generated: c83730835018
 NS.RegisterNamedMob(195971, {
     name = "Luumak the Insatiable",
     subtitle = "Hydra",
@@ -8614,7 +8434,6 @@ NS.RegisterNamedMob(195971, {
         { "Status", "Killable" },
     },
     summary = [=[Luumak the Insatiable is a hydra located in Iskaara in the Azure Span during the Community Feast.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388696,
@@ -8637,7 +8456,7 @@ NS.RegisterNamedMob(195971, {
 -- === END: 195971 ===
 
 -- === ENTRY: 209191 ===
--- generated: 1ae62f61431f
+-- generated: 2d1869a969d6
 NS.RegisterNamedMob(209191, {
     name = "Magma Soldier",
     subtitle = "Fire fury",
@@ -8653,7 +8472,6 @@ NS.RegisterNamedMob(209191, {
     summary = [=[
         Magma Soldiers are fire furies summoned by Molten Generals at the end of Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419435,
@@ -8702,7 +8520,7 @@ NS.RegisterNamedMob(192243, {
 -- === END: 192243 ===
 
 -- === ENTRY: 186921 ===
--- generated: 6e9c83fb8449
+-- generated: 197593b35fde
 NS.RegisterNamedMob(186921, {
     name = "Frostcaller Nai'jin",
     subtitle = "Jungle troll · Primalists",
@@ -8717,7 +8535,6 @@ NS.RegisterNamedMob(186921, {
         { "Status", "Killable" },
     },
     summary = [=[Frostcaller Nai'jin is a jungle troll located in Shiverweb Vale in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391821,
@@ -8758,7 +8575,7 @@ NS.RegisterNamedMob(186921, {
 -- === END: 186921 ===
 
 -- === ENTRY: 193225 ===
--- generated: 1c9bc7d7f241
+-- generated: a1d098ad7b52
 NS.RegisterNamedMob(193225, {
     name = "Notfar the Unbearable",
     subtitle = "Furbolg",
@@ -8772,7 +8589,6 @@ NS.RegisterNamedMob(193225, {
         { "Status", "Killable" },
     },
     summary = [=[Notfar the Unbearable is a furbolg located inside a cave at the southern shore of the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394663,
@@ -8809,7 +8625,7 @@ NS.RegisterNamedMob(193225, {
 -- === END: 193225 ===
 
 -- === ENTRY: 186329 ===
--- generated: e8a0104212c5
+-- generated: 33908b43da67
 NS.RegisterNamedMob(186329, {
     name = "Mountain Shaper",
     subtitle = "Furbolg · Primalists",
@@ -8824,7 +8640,6 @@ NS.RegisterNamedMob(186329, {
         { "Status", "Killable" },
     },
     summary = [=[Mountain Shapers are furbolgs located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387657,
@@ -8885,7 +8700,7 @@ NS.RegisterNamedMob(191560, {
 -- === END: 191560 ===
 
 -- === ENTRY: 189026 ===
--- generated: 4bf4a22f0f40
+-- generated: ac3d31a29a42
 NS.RegisterNamedMob(189026, {
     name = "Nibbling Hornswog",
     subtitle = "Hornswog",
@@ -8899,7 +8714,6 @@ NS.RegisterNamedMob(189026, {
         { "Status", "Killable" },
     },
     summary = [=[Nibbling Hornswogs are hornswogs located at the Azure Archives in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378113,
@@ -8919,7 +8733,7 @@ NS.RegisterNamedMob(189026, {
 -- === END: 189026 ===
 
 -- === ENTRY: 191741 ===
--- generated: 813266b675ca
+-- generated: 1936dbcb3bdd
 NS.RegisterNamedMob(191741, {
     name = "Mysterious Apparition",
     subtitle = "Black drakonid · Black dragonflight",
@@ -8935,7 +8749,6 @@ NS.RegisterNamedMob(191741, {
         { "Status", "Alive" },
     },
     summary = [=[Mysterious Apparition is a black drakonid ghost located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387398,
@@ -8970,7 +8783,7 @@ NS.RegisterNamedMob(191741, {
 -- === END: 191741 ===
 
 -- === ENTRY: 195093 ===
--- generated: ad5656032466
+-- generated: d08b9f3b8b5a
 NS.RegisterNamedMob(195093, {
     name = "Moskhoi",
     subtitle = "Jormungar",
@@ -8984,7 +8797,6 @@ NS.RegisterNamedMob(195093, {
         { "Status", "Killable" },
     },
     summary = [=[Moskhoi is a jormungar located in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392484,
@@ -9011,7 +8823,7 @@ NS.RegisterNamedMob(195093, {
 -- === END: 195093 ===
 
 -- === ENTRY: 196535 ===
--- generated: 69246bd011d5
+-- generated: f37c315fbe92
 NS.RegisterNamedMob(196535, {
     name = "Nezascar the Sightless",
     subtitle = "Proto-dragon",
@@ -9025,7 +8837,6 @@ NS.RegisterNamedMob(196535, {
         { "Status", "Killable" },
     },
     summary = [=[Nezascar the Sightless is a proto-dragon located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393411,
@@ -9048,7 +8859,7 @@ NS.RegisterNamedMob(196535, {
 -- === END: 196535 ===
 
 -- === ENTRY: 195286 ===
--- generated: bd50d6928eaa
+-- generated: 3fd06ec84ad6
 NS.RegisterNamedMob(195286, {
     name = "Mantai",
     subtitle = "Water elemental",
@@ -9062,7 +8873,6 @@ NS.RegisterNamedMob(195286, {
         { "Status", "Killable" },
     },
     summary = [=[Mantai is a water elemental located in the Azure Span as part of Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392021,
@@ -9117,7 +8927,7 @@ NS.RegisterNamedMob(195286, {
 -- === END: 195286 ===
 
 -- === ENTRY: 195970 ===
--- generated: bbe7e32c8a85
+-- generated: 6557b881f27c
 NS.RegisterNamedMob(195970, {
     name = "Munchbeak Turtle",
     subtitle = "Turtle",
@@ -9131,7 +8941,6 @@ NS.RegisterNamedMob(195970, {
         { "Status", "Killable" },
     },
     summary = [=[Munchbeak Turtles are turtles located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389271,
@@ -9177,7 +8986,7 @@ NS.RegisterNamedMob(198138, {
 -- === END: 198138 ===
 
 -- === ENTRY: 184444 ===
--- generated: b5c21908bfc9
+-- generated: ed2ba4e7034e
 NS.RegisterNamedMob(184444, {
     name = "Oppressive Artificer",
     subtitle = "Dragonspawn · Sundered Flame",
@@ -9192,7 +9001,6 @@ NS.RegisterNamedMob(184444, {
         { "Status", "Killable" },
     },
     summary = [=[Oppressive Artificers are dragonspawn located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395857,
@@ -9236,7 +9044,7 @@ NS.RegisterNamedMob(184444, {
 -- === END: 184444 ===
 
 -- === ENTRY: 191951 ===
--- generated: 805ef914c597
+-- generated: a0d5c633c0e5
 NS.RegisterNamedMob(191951, {
     name = "Massive Thresher",
     subtitle = "Thresher shark",
@@ -9252,7 +9060,6 @@ NS.RegisterNamedMob(191951, {
     summary = [=[
         Massive Threshers are thresher sharks located in the Waking Shores, the Azure Span, Thaldraszus, and the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377971,
@@ -9327,7 +9134,7 @@ NS.RegisterNamedMob(197397, {
 -- === END: 197397 ===
 
 -- === ENTRY: 193201 ===
--- generated: 698e59843613
+-- generated: 53392565bcbd
 NS.RegisterNamedMob(193201, {
     name = "Mucka the Raker",
     subtitle = "Timbertooth",
@@ -9343,7 +9150,6 @@ NS.RegisterNamedMob(193201, {
     summary = [=[
         Mucka the Raker is a timbertooth located in Timbertooth Trail in the Azure Span. Killing a Muckling enrages Mucka.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375422,
@@ -9368,7 +9174,7 @@ NS.RegisterNamedMob(193201, {
 -- === END: 193201 ===
 
 -- === ENTRY: 193219 ===
--- generated: ae9f06d78d76
+-- generated: 3962cb684f7a
 NS.RegisterNamedMob(193219, {
     name = "Muckling (Azure Span)",
     subtitle = "Timbertooth",
@@ -9384,7 +9190,6 @@ NS.RegisterNamedMob(193219, {
     summary = [=[
         Muckling is a timbertooth located in Timbertooth Trail in the Azure Span. Killing it enrages Mucka the Raker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375420,
@@ -9400,7 +9205,7 @@ NS.RegisterNamedMob(193219, {
 -- === END: 193219 ===
 
 -- === ENTRY: 207941 ===
--- generated: 400d2214417a
+-- generated: 93e85f78b7c6
 NS.RegisterNamedMob(207941, {
     name = "Molten General",
     subtitle = "Molten giant",
@@ -9416,7 +9221,6 @@ NS.RegisterNamedMob(207941, {
     summary = [=[
         Molten Generals are molten giants that spawn at the end of Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419540,
@@ -9464,7 +9268,7 @@ NS.RegisterNamedMob(190221, {
 -- === END: 190221 ===
 
 -- === ENTRY: 186421 ===
--- generated: 33d6856b886b
+-- generated: 152ea66321de
 NS.RegisterNamedMob(186421, {
     name = "Primal Drift",
     subtitle = "Ice elemental",
@@ -9478,7 +9282,6 @@ NS.RegisterNamedMob(186421, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Drifts are ice elementals located in Shiverweb Vale in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372452,
@@ -9492,7 +9295,7 @@ NS.RegisterNamedMob(186421, {
 -- === END: 186421 ===
 
 -- === ENTRY: 190556 ===
--- generated: c24b112da153
+-- generated: e364dbe60765
 NS.RegisterNamedMob(190556, {
     name = "Primal Icechuck",
     subtitle = "Timbertooth",
@@ -9506,7 +9309,6 @@ NS.RegisterNamedMob(190556, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Icechucks are timbertooths located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375420,
@@ -9522,7 +9324,7 @@ NS.RegisterNamedMob(190556, {
 -- === END: 190556 ===
 
 -- === ENTRY: 186438 ===
--- generated: 17b455f4ff70
+-- generated: 0380daee99ea
 NS.RegisterNamedMob(186438, {
     name = "Primal Lava Elemental (Azure Span)",
     subtitle = "Lava elemental",
@@ -9536,7 +9338,6 @@ NS.RegisterNamedMob(186438, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Lava Elementals are lava elementals located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391849,
@@ -9577,7 +9378,7 @@ NS.RegisterNamedMob(192103, {
 -- === END: 192103 ===
 
 -- === ENTRY: 193960 ===
--- generated: e31cdcc5b3e6
+-- generated: 50deb59ace4d
 NS.RegisterNamedMob(193960, {
     name = "Pinemoss Giant",
     subtitle = "Mountain giant",
@@ -9591,7 +9392,6 @@ NS.RegisterNamedMob(193960, {
         { "Status", "Killable" },
     },
     summary = [=[Pinemoss Giants are mountain giants located east of Iskaara in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388182,
@@ -9614,7 +9414,7 @@ NS.RegisterNamedMob(193960, {
 -- === END: 193960 ===
 
 -- === ENTRY: 190996 ===
--- generated: 65cea7773747
+-- generated: 486f1ab26b80
 NS.RegisterNamedMob(190996, {
     name = "Primal Earthshaper",
     subtitle = "Primalists",
@@ -9627,7 +9427,6 @@ NS.RegisterNamedMob(190996, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Earthshapers are humans, dwarves, and Highmountain tauren located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396775,
@@ -9663,7 +9462,7 @@ NS.RegisterNamedMob(190996, {
 -- === END: 190996 ===
 
 -- === ENTRY: 191204 ===
--- generated: edb97365f167
+-- generated: 6048551ddad0
 NS.RegisterNamedMob(191204, {
     name = "Pleasant Yearling",
     subtitle = "Vorquin",
@@ -9678,7 +9477,6 @@ NS.RegisterNamedMob(191204, {
         { "Status", "Killable" },
     },
     summary = [=[Pleasant Yearlings are vorquin located at Pleasant Hill and South Hold Gate in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -9697,7 +9495,7 @@ NS.RegisterNamedMob(191204, {
 -- === END: 191204 ===
 
 -- === ENTRY: 190739 ===
--- generated: d0b8af64e5fd
+-- generated: 0f52bae59741
 NS.RegisterNamedMob(190739, {
     name = "Primalbound Water Spirit",
     subtitle = "Water revenant · Primalists",
@@ -9712,7 +9510,6 @@ NS.RegisterNamedMob(190739, {
         { "Status", "Killable" },
     },
     summary = [=[Primalbound Water Spirits are water revenants located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375385,
@@ -9733,7 +9530,7 @@ NS.RegisterNamedMob(190739, {
 -- === END: 190739 ===
 
 -- === ENTRY: 190995 ===
--- generated: 2f844a02aef1
+-- generated: 3c7513a44672
 NS.RegisterNamedMob(190995, {
     name = "Primal Watercaller",
     subtitle = "Named Creature",
@@ -9745,7 +9542,6 @@ NS.RegisterNamedMob(190995, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Watercallers are humans, jungle trolls, and night elves located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391825,
@@ -9784,7 +9580,7 @@ NS.RegisterNamedMob(190995, {
 -- === END: 190995 ===
 
 -- === ENTRY: 193387 ===
--- generated: 9603d9e162cb
+-- generated: 575bf5b43c7d
 NS.RegisterNamedMob(193387, {
     name = "Owl (Azure Span)",
     subtitle = "Owl",
@@ -9798,7 +9594,6 @@ NS.RegisterNamedMob(193387, {
         { "Status", "Killable" },
     },
     summary = [=[Owl is an owl flying around Kattigat's and To'tik's camp in the Lost Ruins in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384993,
@@ -9843,7 +9638,7 @@ NS.RegisterNamedMob(196768, {
 -- === END: 196768 ===
 
 -- === ENTRY: 186550 ===
--- generated: 2a873b05edca
+-- generated: 7095b94a8813
 NS.RegisterNamedMob(186550, {
     name = "Primal Fire Elemental (Azure Span)",
     subtitle = "Fire elemental",
@@ -9857,7 +9652,6 @@ NS.RegisterNamedMob(186550, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Fire Elementals are fire elementals located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383866,
@@ -9927,7 +9721,7 @@ NS.RegisterNamedMob(192070, {
 -- === END: 192070 ===
 
 -- === ENTRY: 195248 ===
--- generated: b81d1d8daad2
+-- generated: eda079c9c57a
 NS.RegisterNamedMob(195248, {
     name = "Parched Shortcoat Mauler",
     subtitle = "Bear",
@@ -9943,7 +9737,6 @@ NS.RegisterNamedMob(195248, {
     summary = [=[
         Parched Shortcoat Maulers are bears that spawn at around northeast of Camp Nowhere in the Azure Span during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396709,
@@ -9989,7 +9782,7 @@ NS.RegisterNamedMob(191061, {
 -- === END: 191061 ===
 
 -- === ENTRY: 200931 ===
--- generated: f31dda171c99
+-- generated: 686afc378e04
 NS.RegisterNamedMob(200931, {
     name = "Primal Nightflame",
     subtitle = "Proto-dragon · Primalists",
@@ -10006,7 +9799,6 @@ NS.RegisterNamedMob(200931, {
     summary = [=[
         Primal Nightflames are proto-dragons located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405048,
@@ -10061,7 +9853,7 @@ NS.RegisterNamedMob(200931, {
 -- === END: 200931 ===
 
 -- === ENTRY: 209753 ===
--- generated: 98299905f05d
+-- generated: 00b0ea8e310a
 NS.RegisterNamedMob(209753, {
     name = "Planesborn Annihilator",
     subtitle = "Fire elemental · Elemental",
@@ -10078,7 +9870,6 @@ NS.RegisterNamedMob(209753, {
     summary = [=[
         Planesborn Annihilators are fire elementals located in the Waking Shores, Ohn'ahran Plains, Azure Span, and Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400993,
@@ -10103,7 +9894,7 @@ NS.RegisterNamedMob(209753, {
 -- === END: 209753 ===
 
 -- === ENTRY: 195247 ===
--- generated: b96d697c3b51
+-- generated: 06dff9101041
 NS.RegisterNamedMob(195247, {
     name = "Parched Shortcoat Bear",
     subtitle = "Bear",
@@ -10117,7 +9908,6 @@ NS.RegisterNamedMob(195247, {
         { "Status", "Killable" },
     },
     summary = [=[Parched Shortcoat Bears are bears that spawn at around in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -10131,7 +9921,7 @@ NS.RegisterNamedMob(195247, {
 -- === END: 195247 ===
 
 -- === ENTRY: 186759 ===
--- generated: c8f635961872
+-- generated: dc9264a12958
 NS.RegisterNamedMob(186759, {
     name = "Primalist Worshipper",
     subtitle = "Tarasek · Primalists",
@@ -10146,7 +9936,6 @@ NS.RegisterNamedMob(186759, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Worshippers are tarasek located at Vakthros Range in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369050,
@@ -10160,7 +9949,7 @@ NS.RegisterNamedMob(186759, {
 -- === END: 186759 ===
 
 -- === ENTRY: proto_drake_azure_span ===
--- generated: fefc0de93fa0
+-- generated: 6667e9c70ced
 NS.RegisterNamedMob("proto_drake_azure_span", {
     name = "Proto-Drake (Azure Span)",
     subtitle = "Proto-dragon · Primalists",
@@ -10175,7 +9964,6 @@ NS.RegisterNamedMob("proto_drake_azure_span", {
         { "Status", "Killable" },
     },
     summary = [=[Proto-Drakes are proto-dragons located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387049,
@@ -10196,7 +9984,7 @@ NS.RegisterNamedMob("proto_drake_azure_span", {
 -- === END: proto_drake_azure_span ===
 
 -- === ENTRY: 190070 ===
--- generated: 1869c3cfbac0
+-- generated: 162aee6626ca
 NS.RegisterNamedMob(190070, {
     name = "Primalist Stormslinger",
     subtitle = "Vulpera · Primalists",
@@ -10214,7 +10002,6 @@ NS.RegisterNamedMob(190070, {
     summary = [=[
         Primalist Stormslingers are vulpera that originally spawned at air invasions during the Tempest Unleashed pre-expansion event. They now appear on the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390361,
@@ -10249,7 +10036,7 @@ NS.RegisterNamedMob(190070, {
 -- === END: 190070 ===
 
 -- === ENTRY: 191093 ===
--- generated: ed0387048c9e
+-- generated: eba23d62c1da
 NS.RegisterNamedMob(191093, {
     name = "Primalist Earthrazer",
     subtitle = "Dwarf · Primalists",
@@ -10267,7 +10054,6 @@ NS.RegisterNamedMob(191093, {
     summary = [=[
         Primalist Earthrazers are dwarves that originally spawned at earth invasions during the Tempest Unleashed pre-expansion event. They now appear on the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387337,
@@ -10300,7 +10086,7 @@ NS.RegisterNamedMob(191093, {
 -- === END: 191093 ===
 
 -- === ENTRY: 189206 ===
--- generated: 0bea75e663d5
+-- generated: ec64ecf407e1
 NS.RegisterNamedMob(189206, {
     name = "Primalist Galewarden",
     subtitle = "Tauren · Primalists",
@@ -10318,7 +10104,6 @@ NS.RegisterNamedMob(189206, {
     summary = [=[
         Primalist Galewardens are tauren that originally spawned at air invasions during the Tempest Unleashed pre-expansion event. They now appear on the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391939,
@@ -10348,7 +10133,7 @@ NS.RegisterNamedMob(189206, {
 -- === END: 189206 ===
 
 -- === ENTRY: 189205 ===
--- generated: 71b61e5809ac
+-- generated: 81f887f9f83a
 NS.RegisterNamedMob(189205, {
     name = "Primalist Stormchanter",
     subtitle = "Night elf · Primalists",
@@ -10366,7 +10151,6 @@ NS.RegisterNamedMob(189205, {
     summary = [=[
         Primalist Stormchanters are night elves that originally spawned at air invasions during the Tempest Unleashed pre-expansion event. They now appear on the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377765,
@@ -10394,7 +10178,7 @@ NS.RegisterNamedMob(189205, {
 -- === END: 189205 ===
 
 -- === ENTRY: 190904 ===
--- generated: bb1eabcd7a93
+-- generated: 8cd11ee778d4
 NS.RegisterNamedMob(190904, {
     name = "Primalist Flowbreaker",
     subtitle = "Draenei · Primalists",
@@ -10412,7 +10196,6 @@ NS.RegisterNamedMob(190904, {
     summary = [=[
         Primalist Flowbreakers are draenei that originally spawned at water invasions during the Tempest Unleashed pre-expansion event. They now appear on the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389474,
@@ -10447,7 +10230,7 @@ NS.RegisterNamedMob(190904, {
 -- === END: 190904 ===
 
 -- === ENTRY: 194741 ===
--- generated: 42eb16902940
+-- generated: d5ed1efe2941
 NS.RegisterNamedMob(194741, {
     name = "Rampaging Forest Giant",
     subtitle = "Stone giant",
@@ -10463,7 +10246,6 @@ NS.RegisterNamedMob(194741, {
     summary = [=[
         Rampaging Forest Giants are stone giants that spawn at around west of Camp Antonidas in the Azure Span during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388182,
@@ -10486,7 +10268,7 @@ NS.RegisterNamedMob(194741, {
 -- === END: 194741 ===
 
 -- === ENTRY: 186112 ===
--- generated: 88960be22d24
+-- generated: 334e4e3919b3
 NS.RegisterNamedMob(186112, {
     name = "Primalist Infuser",
     subtitle = "Primalists",
@@ -10499,7 +10281,6 @@ NS.RegisterNamedMob(186112, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Infusers are blood elves and jungle trolls located in Shiverweb Vale in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303308,
@@ -10540,7 +10321,7 @@ NS.RegisterNamedMob(186112, {
 -- === END: 186112 ===
 
 -- === ENTRY: 191092 ===
--- generated: 633ddd27a1e2
+-- generated: b9935a76a1d8
 NS.RegisterNamedMob(191092, {
     name = "Primalist Landshaker",
     subtitle = "Tauren · Primalists",
@@ -10558,7 +10339,6 @@ NS.RegisterNamedMob(191092, {
     summary = [=[
         Primalist Landshakers are tauren that originally spawned at earth invasions during the Tempest Unleashed pre-expansion event. They now appear on the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379134,
@@ -10585,7 +10365,7 @@ NS.RegisterNamedMob(191092, {
 -- === END: 191092 ===
 
 -- === ENTRY: 191376 ===
--- generated: be2227f80198
+-- generated: 23c179cee21d
 NS.RegisterNamedMob(191376, {
     name = "Primalist Flamestriker",
     subtitle = "Primalists",
@@ -10601,7 +10381,6 @@ NS.RegisterNamedMob(191376, {
     summary = [=[
         Primalist Flamestrikers are primalists that originally spawned at fire invasions during the Tempest Unleashed pre-expansion event. They now appear on the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378150,
@@ -10636,7 +10415,7 @@ NS.RegisterNamedMob(191376, {
 -- === END: 191376 ===
 
 -- === ENTRY: 186111 ===
--- generated: dfe18a85db07
+-- generated: 67b9158214f3
 NS.RegisterNamedMob(186111, {
     name = "Primalist Tender",
     subtitle = "Primalists",
@@ -10649,7 +10428,6 @@ NS.RegisterNamedMob(186111, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Tenders are dwarves and orcs located in Shiverweb Vale in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386700,
@@ -10687,7 +10465,7 @@ NS.RegisterNamedMob(186111, {
 -- === END: 186111 ===
 
 -- === ENTRY: 190738 ===
--- generated: 96558be538e2
+-- generated: eb77cb60513d
 NS.RegisterNamedMob(190738, {
     name = "Primalsworn Furbolg",
     subtitle = "Furbolg · Primalists",
@@ -10702,7 +10480,6 @@ NS.RegisterNamedMob(190738, {
         { "Status", "Killable" },
     },
     summary = [=[Primalsworn Furbolgs are furbolgs located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390983,
@@ -10722,7 +10499,7 @@ NS.RegisterNamedMob(190738, {
 -- === END: 190738 ===
 
 -- === ENTRY: 191378 ===
--- generated: 13523e5502cd
+-- generated: 170f73e1be66
 NS.RegisterNamedMob(191378, {
     name = "Primalist Fireslinger",
     subtitle = "Blood elf · Primalists",
@@ -10740,7 +10517,6 @@ NS.RegisterNamedMob(191378, {
     summary = [=[
         Primalist Fireslingers are blood elves that originally spawned at fire invasions during the Tempest Unleashed pre-expansion event. They now appear on the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368983,
@@ -10785,7 +10561,7 @@ NS.RegisterNamedMob(191378, {
 -- === END: 191378 ===
 
 -- === ENTRY: 190900 ===
--- generated: 4c6e619007d4
+-- generated: cbbc54666500
 NS.RegisterNamedMob(190900, {
     name = "Primalist Iceslinger",
     subtitle = "Jungle troll · Primalists",
@@ -10803,7 +10579,6 @@ NS.RegisterNamedMob(190900, {
     summary = [=[
         Primalist Iceslingers are jungle trolls that originally spawned at water invasions during the Tempest Unleashed pre-expansion event. They now appear on the Dragon Isles during Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391825,
@@ -10841,7 +10616,7 @@ NS.RegisterNamedMob(190900, {
 -- === END: 190900 ===
 
 -- === ENTRY: 196193 ===
--- generated: d983ef16e1a7
+-- generated: 250983e53694
 NS.RegisterNamedMob(196193, {
     name = "Primalist Summoner",
     subtitle = "Primalists",
@@ -10855,7 +10630,6 @@ NS.RegisterNamedMob(196193, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Summoners are humans, night elves, and jungle trolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391825,
@@ -10886,7 +10660,7 @@ NS.RegisterNamedMob(196193, {
 -- === END: 196193 ===
 
 -- === ENTRY: 193062 ===
--- generated: 3b223026d585
+-- generated: 0d28404f337a
 NS.RegisterNamedMob(193062, {
     name = "Prowling Frigidpelt",
     subtitle = "Ice bear",
@@ -10900,7 +10674,6 @@ NS.RegisterNamedMob(193062, {
         { "Status", "Killable" },
     },
     summary = [=[Prowling Frigidpelts are ice bears located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384385,
@@ -10918,7 +10691,7 @@ NS.RegisterNamedMob(193062, {
 -- === END: 193062 ===
 
 -- === ENTRY: 193430 ===
--- generated: eb78765e60f9
+-- generated: 8bd4e211a0d3
 NS.RegisterNamedMob(193430, {
     name = "Prowling Vulture",
     subtitle = "Vulture",
@@ -10932,7 +10705,6 @@ NS.RegisterNamedMob(193430, {
         { "Status", "Killable" },
     },
     summary = [=[Prowling Vultures are vultures located in western Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374765,
@@ -10946,7 +10718,7 @@ NS.RegisterNamedMob(193430, {
 -- === END: 193430 ===
 
 -- === ENTRY: 207429 ===
--- generated: 2618bb27febf
+-- generated: c8d5a653ebe2
 NS.RegisterNamedMob(207429, {
     name = "Raging Blazehound",
     subtitle = "Hell hound",
@@ -10962,7 +10734,6 @@ NS.RegisterNamedMob(207429, {
     summary = [=[
         Raging Blazehounds are hell hounds that spawn as part of Dreamsurge portal events on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398384,
@@ -10976,7 +10747,7 @@ NS.RegisterNamedMob(207429, {
 -- === END: 207429 ===
 
 -- === ENTRY: 195012 ===
--- generated: da657ea0eb73
+-- generated: 0cf846538f31
 NS.RegisterNamedMob(195012, {
     name = "Raging Ice Burrower",
     subtitle = "Jormungar",
@@ -10992,7 +10763,6 @@ NS.RegisterNamedMob(195012, {
     summary = [=[
         Raging Ice Burrowers are jormungar that spawn at the Upper Frostlands in the Azure Span during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382542,
@@ -11006,7 +10776,7 @@ NS.RegisterNamedMob(195012, {
 -- === END: 195012 ===
 
 -- === ENTRY: 197371 ===
--- generated: c9e05e885b07
+-- generated: 433bc10a1e74
 NS.RegisterNamedMob(197371, {
     name = "Ravenous Tundra Bear",
     subtitle = "Ice bear",
@@ -11020,7 +10790,6 @@ NS.RegisterNamedMob(197371, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Tundra Bear is an ice bear located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396709,
@@ -11048,7 +10817,7 @@ NS.RegisterNamedMob(197371, {
 -- === END: 197371 ===
 
 -- === ENTRY: 196971 ===
--- generated: 0a8eb8232064
+-- generated: 7ad1824dca97
 NS.RegisterNamedMob(196971, {
     name = "Rendvith",
     subtitle = "Dracthyr · Sundered Flame",
@@ -11063,7 +10832,6 @@ NS.RegisterNamedMob(196971, {
         { "Status", "Killable" },
     },
     summary = [=[Rendvith is a dracthyr located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389583,
@@ -11104,7 +10872,7 @@ NS.RegisterNamedMob(196971, {
 -- === END: 196971 ===
 
 -- === ENTRY: 195743 ===
--- generated: 4c9099ab2453
+-- generated: 482da9d51099
 NS.RegisterNamedMob(195743, {
     name = "Roaming Frigidpelt",
     subtitle = "Ice bear",
@@ -11118,7 +10886,6 @@ NS.RegisterNamedMob(195743, {
         { "Status", "Killable" },
     },
     summary = [=[Roaming Frigidpelts are ice bears located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384385,
@@ -11132,7 +10899,7 @@ NS.RegisterNamedMob(195743, {
 -- === END: 195743 ===
 
 -- === ENTRY: 186787 ===
--- generated: 7c0ac3a6ee34
+-- generated: 551ab2db88d5
 NS.RegisterNamedMob(186787, {
     name = "Ritual Guardian (Azure Span)",
     subtitle = "Tarasek · Primalists",
@@ -11147,7 +10914,6 @@ NS.RegisterNamedMob(186787, {
         { "Status", "Killable" },
     },
     summary = [=[Ritual Guardians are tarasek located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396355,
@@ -11161,7 +10927,7 @@ NS.RegisterNamedMob(186787, {
 -- === END: 186787 ===
 
 -- === ENTRY: 201558 ===
--- generated: 83a41374c9ff
+-- generated: 01f448a56a32
 NS.RegisterNamedMob(201558, {
     name = "Malgain Rockknell",
     subtitle = "Highmountain tauren · Primalists",
@@ -11176,7 +10942,6 @@ NS.RegisterNamedMob(201558, {
         { "Status", "Killable" },
     },
     summary = [=[Malgain Rockknell is a Highmountain tauren located in Imbu in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396775,
@@ -11226,7 +10991,7 @@ NS.RegisterNamedMob(201558, {
 -- === END: 201558 ===
 
 -- === ENTRY: 197356 ===
--- generated: 2a0ab368ac78
+-- generated: 67eb7a6f89aa
 NS.RegisterNamedMob(197356, {
     name = "High Shaman Rotknuckle",
     subtitle = "Gnoll",
@@ -11240,7 +11005,6 @@ NS.RegisterNamedMob(197356, {
         { "Status", "Killable" },
     },
     summary = [=[High Shaman Rotknuckle is a gnoll located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383143,
@@ -11266,7 +11030,7 @@ NS.RegisterNamedMob(197356, {
 -- === END: 197356 ===
 
 -- === ENTRY: 193959 ===
--- generated: b8b9e9c9533d
+-- generated: 2797d903e842
 NS.RegisterNamedMob(193959, {
     name = "Scaleshell Hatchling",
     subtitle = "Turtle",
@@ -11282,7 +11046,6 @@ NS.RegisterNamedMob(193959, {
     summary = [=[
         Scaleshell Hatchlings are turtles located on the southern shores of the Azure Span. Some are watched over by Coastal Scaleshells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -11296,7 +11059,7 @@ NS.RegisterNamedMob(193959, {
 -- === END: 193959 ===
 
 -- === ENTRY: 186361 ===
--- generated: 0a532e350c46
+-- generated: a6a85d5af968
 NS.RegisterNamedMob(186361, {
     name = "Rotting Treant",
     subtitle = "Treant",
@@ -11310,7 +11073,6 @@ NS.RegisterNamedMob(186361, {
         { "Status", "Killable" },
     },
     summary = [=[Rotting Treants are treants located in Brackenhide Brambles in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387006,
@@ -11336,7 +11098,7 @@ NS.RegisterNamedMob(186361, {
 -- === END: 186361 ===
 
 -- === ENTRY: 189391 ===
--- generated: 1d45c0fc839e
+-- generated: 42cf002ef986
 NS.RegisterNamedMob(189391, {
     name = "Stormshackler Rynea",
     subtitle = "Night elf · Primalists",
@@ -11353,7 +11115,6 @@ NS.RegisterNamedMob(189391, {
     summary = [=[
         Stormshackler Rynea is a night elf located in a cave in Winterpelt Hollow in the Azure Span. She captured Chieftain Kranac Sagesnow and tried to corrupt his furbolgs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389518,
@@ -11383,7 +11144,7 @@ NS.RegisterNamedMob(189391, {
 -- === END: 189391 ===
 
 -- === ENTRY: 189851 ===
--- generated: 0c3a62c3fd1b
+-- generated: 1cb6a80d60c6
 NS.RegisterNamedMob(189851, {
     name = "Ritual Scout",
     subtitle = "Tarasek",
@@ -11397,7 +11158,6 @@ NS.RegisterNamedMob(189851, {
         { "Status", "Killable" },
     },
     summary = [=[Ritual Scouts are tarasek located at Vakthros Summit in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396360,
@@ -11423,7 +11183,7 @@ NS.RegisterNamedMob(189851, {
 -- === END: 189851 ===
 
 -- === ENTRY: 193429 ===
--- generated: 96cede3284c0
+-- generated: 70ab1a1e10dd
 NS.RegisterNamedMob(193429, {
     name = "Ravaged Bruffalon",
     subtitle = "Bruffalon",
@@ -11437,7 +11197,6 @@ NS.RegisterNamedMob(193429, {
         { "Status", "Killable" },
     },
     summary = [=[Ravaged Bruffalon are bruffalon located in western Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -11472,7 +11231,7 @@ NS.RegisterNamedMob(193502, {
 -- === END: 193502 ===
 
 -- === ENTRY: 193503 ===
--- generated: 1741453b2575
+-- generated: af877afabd1a
 NS.RegisterNamedMob(193503, {
     name = "Red Furred Cow",
     subtitle = "Bruffalon",
@@ -11487,7 +11246,6 @@ NS.RegisterNamedMob(193503, {
         { "Status", "Killable" },
     },
     summary = [=[Red Furred Cows are bruffalon located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -11501,7 +11259,7 @@ NS.RegisterNamedMob(193503, {
 -- === END: 193503 ===
 
 -- === ENTRY: 186397 ===
--- generated: 05c7b04eb242
+-- generated: 7ee7fd452a35
 NS.RegisterNamedMob(186397, {
     name = "Restless Wind",
     subtitle = "Air elemental",
@@ -11515,7 +11273,6 @@ NS.RegisterNamedMob(186397, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Winds are air elementals located at Kauriq Gleamlet in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391958,
@@ -11565,7 +11322,7 @@ NS.RegisterNamedMob(186427, {
 -- === END: 186427 ===
 
 -- === ENTRY: 193507 ===
--- generated: 93237ce8e4b3
+-- generated: 530b4cae8dee
 NS.RegisterNamedMob(193507, {
     name = "Red Furred Bull",
     subtitle = "Moose",
@@ -11580,7 +11337,6 @@ NS.RegisterNamedMob(193507, {
         { "Status", "Killable" },
     },
     summary = [=[Red Furred Bulls are bruffalon located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -11594,7 +11350,7 @@ NS.RegisterNamedMob(193507, {
 -- === END: 193507 ===
 
 -- === ENTRY: 203698 ===
--- generated: 493082c13d2f
+-- generated: af274eacf194
 NS.RegisterNamedMob(203698, {
     name = "Rampant Shadowflame",
     subtitle = "Shadowflame elemental · Primalists",
@@ -11611,7 +11367,6 @@ NS.RegisterNamedMob(203698, {
     summary = [=[
         Rampant Shadowflames are shadowflame elementals located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406346,
@@ -11643,7 +11398,7 @@ NS.RegisterNamedMob(203698, {
 -- === END: 203698 ===
 
 -- === ENTRY: 194575 ===
--- generated: 5f2e1da8edae
+-- generated: bb07978a9e53
 NS.RegisterNamedMob(194575, {
     name = "Rising Tempest",
     subtitle = "Air elemental",
@@ -11666,7 +11421,6 @@ NS.RegisterNamedMob(194575, {
         - Raging Windlord in the Forbidden Reach
         - Stormbound Sorcerer in the Primalist Future
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383981,
@@ -11680,7 +11434,7 @@ NS.RegisterNamedMob(194575, {
 -- === END: 194575 ===
 
 -- === ENTRY: 197173 ===
--- generated: 6dcaa95391da
+-- generated: 8e6ceb584730
 NS.RegisterNamedMob(197173, {
     name = "Roaring Caprine",
     subtitle = "Goat",
@@ -11694,7 +11448,6 @@ NS.RegisterNamedMob(197173, {
         { "Status", "Killable" },
     },
     summary = [=[Roaring Caprines are goats that spawn at around in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -11708,7 +11461,7 @@ NS.RegisterNamedMob(197173, {
 -- === END: 197173 ===
 
 -- === ENTRY: 197843 ===
--- generated: 607b89b68b5e
+-- generated: 6f20c7f713ff
 NS.RegisterNamedMob(197843, {
     name = "Seeing Eye Proto-Drake",
     subtitle = "Proto-dragon",
@@ -11722,7 +11475,6 @@ NS.RegisterNamedMob(197843, {
         { "Status", "Killable" },
     },
     summary = [=[Seeing Eye Proto-Drakes are proto-dragons located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396423,
@@ -11743,7 +11495,7 @@ NS.RegisterNamedMob(197843, {
 -- === END: 197843 ===
 
 -- === ENTRY: shiverweb_crawler ===
--- generated: 89a3a003fe3b
+-- generated: eb200befb866
 NS.RegisterNamedMob("shiverweb_crawler", {
     name = "Shiverweb Crawler",
     subtitle = "Ice spider",
@@ -11757,7 +11509,6 @@ NS.RegisterNamedMob("shiverweb_crawler", {
         { "Status", "Killable" },
     },
     summary = [=[Shiverweb Crawlers are ice spiders located in Shiverweb Vale and Lost Ruins in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385912,
@@ -11784,7 +11535,7 @@ NS.RegisterNamedMob("shiverweb_crawler", {
 -- === END: shiverweb_crawler ===
 
 -- === ENTRY: 195397 ===
--- generated: 2728e30fd5aa
+-- generated: c4128f17a36c
 NS.RegisterNamedMob(195397, {
     name = "Shiverweb Crusher",
     subtitle = "Ice spider",
@@ -11798,7 +11549,6 @@ NS.RegisterNamedMob(195397, {
         { "Status", "Killable" },
     },
     summary = [=[Shiverweb Crushers are ice spiders located in Shiverweb Vale in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392111,
@@ -11821,7 +11571,7 @@ NS.RegisterNamedMob(195397, {
 -- === END: 195397 ===
 
 -- === ENTRY: 185811 ===
--- generated: e33e9ffa85e5
+-- generated: 57570c9cec48
 NS.RegisterNamedMob(185811, {
     name = "Shiverweb Creeper",
     subtitle = "Ice spider",
@@ -11835,7 +11585,6 @@ NS.RegisterNamedMob(185811, {
         { "Status", "Killable" },
     },
     summary = [=[Shiverweb Creepers are ice spiders located in Shiverweb Vale in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389515,
@@ -11856,7 +11605,7 @@ NS.RegisterNamedMob(185811, {
 -- === END: 185811 ===
 
 -- === ENTRY: 192749 ===
--- generated: 6eea2aacfe4e
+-- generated: b7a675c50bf2
 NS.RegisterNamedMob(192749, {
     name = "Sharpfang",
     subtitle = "Gnoll · Shadepaw pack",
@@ -11871,7 +11620,6 @@ NS.RegisterNamedMob(192749, {
         { "Status", "Killable" },
     },
     summary = [=[Sharpfang is a gnoll located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392006,
@@ -11909,7 +11657,7 @@ NS.RegisterNamedMob(193956, {
 -- === END: 193956 ===
 
 -- === ENTRY: 193966 ===
--- generated: 82c9adeef015
+-- generated: fa93d55cdc6f
 NS.RegisterNamedMob(193966, {
     name = "Seaspan Runner",
     subtitle = "Vorquin",
@@ -11923,7 +11671,6 @@ NS.RegisterNamedMob(193966, {
         { "Status", "Killable" },
     },
     summary = [=[Seaspan Runners are vorquin roaming in packs of three at the southern shore of the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -11977,7 +11724,7 @@ NS.RegisterNamedMob(194380, {
 -- === END: 194380 ===
 
 -- === ENTRY: 194375 ===
--- generated: 603ed5c295b5
+-- generated: e80319939d48
 NS.RegisterNamedMob(194375, {
     name = "Seething Seakelp",
     subtitle = "Algan",
@@ -11991,7 +11738,6 @@ NS.RegisterNamedMob(194375, {
         { "Status", "Killable" },
     },
     summary = [=[Seething Seakelps are algan located in Gorloc Shore in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372495,
@@ -12005,7 +11751,7 @@ NS.RegisterNamedMob(194375, {
 -- === END: 194375 ===
 
 -- === ENTRY: 203411 ===
--- generated: 4601667dbae9
+-- generated: ab61fc32a284
 NS.RegisterNamedMob(203411, {
     name = "Shadeisethal",
     subtitle = "Proto-dragon · Primalists",
@@ -12020,7 +11766,6 @@ NS.RegisterNamedMob(203411, {
         { "Status", "Killable" },
     },
     summary = [=[Shadeisethal is a proto-dragon located in Suffusion Camp: Frostburn in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409747,
@@ -12047,7 +11792,7 @@ NS.RegisterNamedMob(203411, {
 -- === END: 203411 ===
 
 -- === ENTRY: 201218 ===
--- generated: d0bf3b2b1f66
+-- generated: e313bf657733
 NS.RegisterNamedMob(201218, {
     name = "Shadowflame Primalist",
     subtitle = "Jungle troll · Primalists",
@@ -12064,7 +11809,6 @@ NS.RegisterNamedMob(201218, {
     summary = [=[
         Shadowflame Primalists are jungle troll located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405868,
@@ -12108,7 +11852,7 @@ NS.RegisterNamedMob(201218, {
 -- === END: 201218 ===
 
 -- === ENTRY: 197954 ===
--- generated: db19b2b1ee43
+-- generated: 7f475d0883dd
 NS.RegisterNamedMob(197954, {
     name = "Scavenging Snipshell",
     subtitle = "Hermit crab",
@@ -12122,7 +11866,6 @@ NS.RegisterNamedMob(197954, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Snipshells are hermit crabs located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -12182,7 +11925,7 @@ NS.RegisterNamedMob("shadepaw_bandit", {
 -- === END: shadepaw_bandit ===
 
 -- === ENTRY: 183343 ===
--- generated: b5c330821d05
+-- generated: bb7aed25c14e
 NS.RegisterNamedMob(183343, {
     name = "Shadepaw Bruiser",
     subtitle = "Gnoll · Shadepaw pack",
@@ -12198,7 +11941,6 @@ NS.RegisterNamedMob(183343, {
         { "Status", "Killable" },
     },
     summary = [=[Shadepaw Bruisers are gnolls located in Kargpaw's Den in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372529,
@@ -12231,7 +11973,7 @@ NS.RegisterNamedMob(183343, {
 -- === END: 183343 ===
 
 -- === ENTRY: 186490 ===
--- generated: a9f7d268b684
+-- generated: 390062fb424c
 NS.RegisterNamedMob(186490, {
     name = "Shadepaw Hunter",
     subtitle = "Gnoll · Shadepaw pack",
@@ -12246,7 +11988,6 @@ NS.RegisterNamedMob(186490, {
         { "Status", "Killable" },
     },
     summary = [=[Shadepaw Hunters are gnolls located in Kargpaw's Den in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372560,
@@ -12284,7 +12025,7 @@ NS.RegisterNamedMob(186490, {
 -- === END: 186490 ===
 
 -- === ENTRY: 190188 ===
--- generated: cb7bd976fa21
+-- generated: 13b2262d4298
 NS.RegisterNamedMob(190188, {
     name = "Shadepaw Skulker",
     subtitle = "Gnoll · Shadepaw pack",
@@ -12299,7 +12040,6 @@ NS.RegisterNamedMob(190188, {
         { "Status", "Killable" },
     },
     summary = [=[Shadepaw Skulkers are gnolls located in Kargpaw's Den in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392006,
@@ -12328,7 +12068,7 @@ NS.RegisterNamedMob(190188, {
 -- === END: 190188 ===
 
 -- === ENTRY: 192352 ===
--- generated: 321aafa2a208
+-- generated: 07301f7a74be
 NS.RegisterNamedMob(192352, {
     name = "Shadepaw Trainer",
     subtitle = "Gnoll · Shadepaw pack",
@@ -12343,7 +12083,6 @@ NS.RegisterNamedMob(192352, {
         { "Status", "Killable" },
     },
     summary = [=[Shadepaw Trainers are gnolls located in Kargpaw's Den in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392006,
@@ -12370,7 +12109,7 @@ NS.RegisterNamedMob(192352, {
 -- === END: 192352 ===
 
 -- === ENTRY: 197344 ===
--- generated: 69394017111a
+-- generated: 3df0363e291a
 NS.RegisterNamedMob(197344, {
     name = "Snarglebone",
     subtitle = "Gnoll",
@@ -12384,7 +12123,6 @@ NS.RegisterNamedMob(197344, {
         { "Status", "Killable" },
     },
     summary = [=[Snarglebone is a gnoll located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372397,
@@ -12405,7 +12143,7 @@ NS.RegisterNamedMob(197344, {
 -- === END: 197344 ===
 
 -- === ENTRY: 189653 ===
--- generated: 01655a9b5a16
+-- generated: 032714a79db9
 NS.RegisterNamedMob(189653, {
     name = "Snowhide Brute",
     subtitle = "Gnoll · Snowhide tribe",
@@ -12420,7 +12158,6 @@ NS.RegisterNamedMob(189653, {
         { "Status", "Killable" },
     },
     summary = [=[Snowhide Brutes are gnolls located in Snowhide Camp in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372397,
@@ -12450,7 +12187,7 @@ NS.RegisterNamedMob(189653, {
 -- === END: 189653 ===
 
 -- === ENTRY: 185812 ===
--- generated: c175d72e7eac
+-- generated: 557c9920f2c9
 NS.RegisterNamedMob(185812, {
     name = "Shiverweb Queen",
     subtitle = "Ice spider",
@@ -12465,7 +12202,6 @@ NS.RegisterNamedMob(185812, {
         { "Status", "Killable" },
     },
     summary = [=[Shiverweb Queens are ice spiders located in Shiverweb Vale and Lost Ruins in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265724,
@@ -12498,7 +12234,7 @@ NS.RegisterNamedMob(185812, {
 -- === END: 185812 ===
 
 -- === ENTRY: 190761 ===
--- generated: e66db709aa7e
+-- generated: 4a6ff6fc6858
 NS.RegisterNamedMob(190761, {
     name = "Sky Vixen Shokhari",
     subtitle = "Slyvern",
@@ -12512,7 +12248,6 @@ NS.RegisterNamedMob(190761, {
         { "Status", "Killable" },
     },
     summary = [=[Sky Vixen Shokhari is a slyvern located north of Brackenhide Hollow in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377854,
@@ -12554,7 +12289,7 @@ NS.RegisterNamedMob(193880, {
 -- === END: 193880 ===
 
 -- === ENTRY: 193673 ===
--- generated: 8ec03ca27aaa
+-- generated: b8e6b3ba7c70
 NS.RegisterNamedMob(193673, {
     name = "Shortcoat Mauler",
     subtitle = "Bear",
@@ -12571,7 +12306,6 @@ NS.RegisterNamedMob(193673, {
     summary = [=[
         Shortcoat Maulers are bears located throughout the Azure Span. Some are found near Shortcoat Bear Cubs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -12590,7 +12324,7 @@ NS.RegisterNamedMob(193673, {
 -- === END: 193673 ===
 
 -- === ENTRY: 190384 ===
--- generated: 2b18d14d832f
+-- generated: d68eaa5f6357
 NS.RegisterNamedMob(190384, {
     name = "Snoll the Icebreaker",
     subtitle = "Gnoll · Snowhide tribe",
@@ -12605,7 +12339,6 @@ NS.RegisterNamedMob(190384, {
         { "Status", "Killable" },
     },
     summary = [=[Snoll the Icebreaker is a gnoll located in Snowhide Camp in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372441,
@@ -12654,7 +12387,7 @@ NS.RegisterNamedMob("skitterfly_critter", {
 -- === END: skitterfly_critter ===
 
 -- === ENTRY: 193497 ===
--- generated: 3f78a931c4cc
+-- generated: 7a5c249d5f14
 NS.RegisterNamedMob(193497, {
     name = "Shortcoat Bear",
     subtitle = "Bear",
@@ -12671,7 +12404,6 @@ NS.RegisterNamedMob(193497, {
     summary = [=[
         Shortcoat Bears are bears located throughout the Azure Span. Some are found near Shortcoat Bear Cubs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -12712,7 +12444,7 @@ NS.RegisterNamedMob(200450, {
 -- === END: 200450 ===
 
 -- === ENTRY: 186922 ===
--- generated: d8ab559d25c6
+-- generated: eb905922fbd9
 NS.RegisterNamedMob(186922, {
     name = "Frostcaller Sin'tia",
     subtitle = "Jungle troll · Primalists",
@@ -12727,7 +12459,6 @@ NS.RegisterNamedMob(186922, {
         { "Status", "Killable" },
     },
     summary = [=[Frostcaller Sin'tia is a jungle troll located in Shiverweb Vale in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391821,
@@ -12767,7 +12498,7 @@ NS.RegisterNamedMob(186922, {
 -- === END: 186922 ===
 
 -- === ENTRY: 191978 ===
--- generated: d4ab37d2f047
+-- generated: b57be37e34ab
 NS.RegisterNamedMob(191978, {
     name = "Snap (hyena)",
     subtitle = "Hyena",
@@ -12781,7 +12512,6 @@ NS.RegisterNamedMob(191978, {
         { "Status", "Killable" },
     },
     summary = [=[Snap is a hyena accompanying Huntmaster Krakle with Gristle in Timbertooth Trail in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372503,
@@ -12818,7 +12548,7 @@ NS.RegisterNamedMob(182439, {
 -- === END: 182439 ===
 
 -- === ENTRY: 193149 ===
--- generated: 4f503ebb2745
+-- generated: d84c7585c94d
 NS.RegisterNamedMob(193149, {
     name = "Skag the Thrower",
     subtitle = "Stone giant · Giant",
@@ -12833,7 +12563,6 @@ NS.RegisterNamedMob(193149, {
         { "Status", "Killable" },
     },
     summary = [=[Skag the Thrower is a stone giant located in Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394843,
@@ -12877,7 +12606,7 @@ NS.RegisterNamedMob(193149, {
 -- === END: 193149 ===
 
 -- === ENTRY: 186668 ===
--- generated: dc69d1594eb9
+-- generated: 39ecfcb7d279
 NS.RegisterNamedMob(186668, {
     name = "Sickly Brute",
     subtitle = "Gnoll · Shadepaw pack",
@@ -12892,7 +12621,6 @@ NS.RegisterNamedMob(186668, {
         { "Status", "Killable" },
     },
     summary = [=[Sickly Brutes are gnolls located in Kargpaw's Den in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372529,
@@ -12935,7 +12663,7 @@ NS.RegisterNamedMob(186668, {
 -- === END: 186668 ===
 
 -- === ENTRY: 186768 ===
--- generated: d48305383ad2
+-- generated: e7bbe362c7ac
 NS.RegisterNamedMob(186768, {
     name = "Sickly Grunt",
     subtitle = "Gnoll · Shadepaw pack",
@@ -12950,7 +12678,6 @@ NS.RegisterNamedMob(186768, {
         { "Status", "Killable" },
     },
     summary = [=[Sickly Grunts are gnolls located in Kargpaw's Den in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372397,
@@ -12988,7 +12715,7 @@ NS.RegisterNamedMob(186768, {
 -- === END: 186768 ===
 
 -- === ENTRY: 193505 ===
--- generated: edd9c1730512
+-- generated: 09196b2192b8
 NS.RegisterNamedMob(193505, {
     name = "Sickly Pilferer",
     subtitle = "Gnoll · Shadepaw pack",
@@ -13003,7 +12730,6 @@ NS.RegisterNamedMob(193505, {
         { "Status", "Killable" },
     },
     summary = [=[Sickly Pilferer is a gnoll located in Kargpaw's Den in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372397,
@@ -13021,7 +12747,7 @@ NS.RegisterNamedMob(193505, {
 -- === END: 193505 ===
 
 -- === ENTRY: 186667 ===
--- generated: 91109e461254
+-- generated: 10b421b34d22
 NS.RegisterNamedMob(186667, {
     name = "Sickly Shaman",
     subtitle = "Gnoll · Shadepaw pack",
@@ -13036,7 +12762,6 @@ NS.RegisterNamedMob(186667, {
         { "Status", "Killable" },
     },
     summary = [=[Sickly Shaman are gnolls located in Kargpaw's Den in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372276,
@@ -13074,7 +12799,7 @@ NS.RegisterNamedMob(186667, {
 -- === END: 186667 ===
 
 -- === ENTRY: 197079 ===
--- generated: a2aff279e013
+-- generated: c52d25340f06
 NS.RegisterNamedMob(197079, {
     name = "Steamed Crab",
     subtitle = "Crab",
@@ -13088,7 +12813,6 @@ NS.RegisterNamedMob(197079, {
         { "Status", "Killable" },
     },
     summary = [=[Steamed Crabs are crabs located in melted glacier pools at Vakthros Range in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388745,
@@ -13151,7 +12875,7 @@ NS.RegisterNamedMob(189656, {
 -- === END: 189656 ===
 
 -- === ENTRY: 201555 ===
--- generated: a2fd210fb9c0
+-- generated: cfe4d1b9045e
 NS.RegisterNamedMob(201555, {
     name = "Srivantor",
     subtitle = "Dracthyr · Sundered Flame",
@@ -13166,7 +12890,6 @@ NS.RegisterNamedMob(201555, {
         { "Status", "Killable" },
     },
     summary = [=[Srivantor is a dracthyr located at the Cobalt Assembly in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387189,
@@ -13224,7 +12947,7 @@ NS.RegisterNamedMob(192102, {
 -- === END: 192102 ===
 
 -- === ENTRY: 187748 ===
--- generated: 436cfeaad680
+-- generated: 0cc103a28412
 NS.RegisterNamedMob(187748, {
     name = "Spineripper",
     subtitle = "Gnoll",
@@ -13238,7 +12961,6 @@ NS.RegisterNamedMob(187748, {
         { "Status", "Killable" },
     },
     summary = [=[Spineripper is a gnoll located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372529,
@@ -13280,7 +13002,7 @@ NS.RegisterNamedMob(187748, {
 -- === END: 187748 ===
 
 -- === ENTRY: 189939 ===
--- generated: 5109bf87b291
+-- generated: 25e988ae79e6
 NS.RegisterNamedMob(189939, {
     name = "Ruvin Stonegrinder",
     subtitle = "Orc · Primalists",
@@ -13295,7 +13017,6 @@ NS.RegisterNamedMob(189939, {
         { "Status", "Killable" },
     },
     summary = [=[Ruvin Stonegrinder is an orc located at Vakthros Range in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -13345,7 +13066,7 @@ NS.RegisterNamedMob(192882, {
 -- === END: 192882 ===
 
 -- === ENTRY: 190428 ===
--- generated: 3d19799c14cb
+-- generated: b9e3bb06b666
 NS.RegisterNamedMob(190428, {
     name = "Snowhide Yeti Hunter",
     subtitle = "Gnoll · Snowhide tribe",
@@ -13361,7 +13082,6 @@ NS.RegisterNamedMob(190428, {
         { "Status", "Killable" },
     },
     summary = [=[Snowhide Yeti Hunters are gnolls located in Snowhide Camp in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372560,
@@ -13398,7 +13118,7 @@ NS.RegisterNamedMob(190428, {
 -- === END: 190428 ===
 
 -- === ENTRY: 193706 ===
--- generated: adf6aec88882
+-- generated: 81da41bcaa52
 NS.RegisterNamedMob(193706, {
     name = "Snufflegust",
     subtitle = "Ice bear",
@@ -13412,7 +13132,6 @@ NS.RegisterNamedMob(193706, {
         { "Status", "Killable" },
     },
     summary = [=[Snufflegust is an ice bear located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388305,
@@ -13437,7 +13156,7 @@ NS.RegisterNamedMob(193706, {
 -- === END: 193706 ===
 
 -- === ENTRY: 189654 ===
--- generated: c15a98a22b27
+-- generated: 040a32b61690
 NS.RegisterNamedMob(189654, {
     name = "Snowhide Shaman",
     subtitle = "Gnoll · Snowhide tribe",
@@ -13452,7 +13171,6 @@ NS.RegisterNamedMob(189654, {
         { "Status", "Killable" },
     },
     summary = [=[Snowhide Shaman are gnolls located in Snowhide Camp in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -13493,7 +13211,7 @@ NS.RegisterNamedMob(189654, {
 -- === END: 189654 ===
 
 -- === ENTRY: 199822 ===
--- generated: d883ec768d7a
+-- generated: 865c8861c5d3
 NS.RegisterNamedMob(199822, {
     name = "Snowstone Crusher",
     subtitle = "Furbolg · Primalists",
@@ -13508,7 +13226,6 @@ NS.RegisterNamedMob(199822, {
         { "Status", "Killable" },
     },
     summary = [=[Snowstone Crushers are furbolgs located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387657,
@@ -13535,7 +13252,7 @@ NS.RegisterNamedMob(199822, {
 -- === END: 199822 ===
 
 -- === ENTRY: 193238 ===
--- generated: bbe2a47ce839
+-- generated: 36e3210f76bf
 NS.RegisterNamedMob(193238, {
     name = "Spellwrought Snowman",
     subtitle = "Ice elemental",
@@ -13551,7 +13268,6 @@ NS.RegisterNamedMob(193238, {
     summary = [=[
         Spellwrought Snowman is a rare elite ice elemental located in the Azure Span. It is spawned by collecting 10 arcane energy orbs and bringing them, one at a time, to the Arcane Pedestal next to Archmage Cleary.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394590,
@@ -13581,7 +13297,7 @@ NS.RegisterNamedMob(193238, {
 -- === END: 193238 ===
 
 -- === ENTRY: 194402 ===
--- generated: bb58b50841ee
+-- generated: 79c98a0246a5
 NS.RegisterNamedMob(194402, {
     name = "Spellforged Destroyer",
     subtitle = "Titan construct",
@@ -13595,7 +13311,6 @@ NS.RegisterNamedMob(194402, {
         { "Status", "Destroyable" },
     },
     summary = [=[Spellforged Destroyer is a titan construct located at the Forge of Arcanum in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395279,
@@ -13615,7 +13330,7 @@ NS.RegisterNamedMob(194402, {
 -- === END: 194402 ===
 
 -- === ENTRY: 193422 ===
--- generated: 9b6a23544696
+-- generated: f7a655f2af06
 NS.RegisterNamedMob(193422, {
     name = "Starving Bullfrog",
     subtitle = "Frog",
@@ -13629,7 +13344,6 @@ NS.RegisterNamedMob(193422, {
         { "Status", "Killable" },
     },
     summary = [=[Starving Bullfrogs are frogs located in the western Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388747,
@@ -13645,7 +13359,7 @@ NS.RegisterNamedMob(193422, {
 -- === END: 193422 ===
 
 -- === ENTRY: 184456 ===
--- generated: 0d44e3b232b5
+-- generated: 4f881450bbb3
 NS.RegisterNamedMob(184456, {
     name = "Spellforged Brute",
     subtitle = "Ettin",
@@ -13659,7 +13373,6 @@ NS.RegisterNamedMob(184456, {
         { "Status", "Killable" },
     },
     summary = [=[Spellforged Brute is an ettin located in the Forge of Arcanum in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395685,
@@ -13679,7 +13392,7 @@ NS.RegisterNamedMob(184456, {
 -- === END: 184456 ===
 
 -- === ENTRY: 195967 ===
--- generated: 07684cda0dd8
+-- generated: 2bfff98cf415
 NS.RegisterNamedMob(195967, {
     name = "Starving Snail",
     subtitle = "Water snail",
@@ -13693,7 +13406,6 @@ NS.RegisterNamedMob(195967, {
         { "Status", "Killable" },
     },
     summary = [=[Starving Snails are water snails located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392675,
@@ -13712,7 +13424,7 @@ NS.RegisterNamedMob(195967, {
 -- === END: 195967 ===
 
 -- === ENTRY: 194966 ===
--- generated: eca36ed7693e
+-- generated: b7b1fe2d45cb
 NS.RegisterNamedMob(194966, {
     name = "Snowy Mammoth Bull",
     subtitle = "Mammoth",
@@ -13727,7 +13439,6 @@ NS.RegisterNamedMob(194966, {
         { "Status", "Killable" },
     },
     summary = [=[Snowy Mammoth Bulls are mammoths located in the Upper Frostlands in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -13755,7 +13466,7 @@ NS.RegisterNamedMob(194966, {
 -- === END: 194966 ===
 
 -- === ENTRY: 193997 ===
--- generated: b02cc60b3b7d
+-- generated: 476aa3c2daf6
 NS.RegisterNamedMob(193997, {
     name = "Stonebark Giant",
     subtitle = "Stone giant",
@@ -13771,7 +13482,6 @@ NS.RegisterNamedMob(193997, {
     summary = [=[
         Stonebark Giants are stone giants located in the cliffs south of the Azure Archives in the Azure Span.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388182,
@@ -13794,7 +13504,7 @@ NS.RegisterNamedMob(193997, {
 -- === END: 193997 ===
 
 -- === ENTRY: 187387 ===
--- generated: da56d938fd52
+-- generated: 9091b30c59c7
 NS.RegisterNamedMob(187387, {
     name = "Stoneheart",
     subtitle = "Furbolg · Primalists, Rustpine clan",
@@ -13811,7 +13521,6 @@ NS.RegisterNamedMob(187387, {
     summary = [=[
         Stoneheart is a furbolg located in the Lair of Stoneheart in the Azure Span. He is the chieftain of the Rustpine clan. He accepted the gifts of the Primalists, and their magic corrupted the clan. Rustpine Resisters tried to stop him, but he killed them. Narn also tried to stop him, but failed too, barely escaping with his life. After being saved, Radza Thunderclaw sent adventurer to kill Stoneheart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393806,
@@ -13854,7 +13563,7 @@ NS.RegisterNamedMob(187387, {
 -- === END: 187387 ===
 
 -- === ENTRY: 187930 ===
--- generated: 073d4c7b8948
+-- generated: b9302ed16985
 NS.RegisterNamedMob(187930, {
     name = "Stormfang Hexspiter",
     subtitle = "Gnoll",
@@ -13868,7 +13577,6 @@ NS.RegisterNamedMob(187930, {
         { "Status", "Killable" },
     },
     summary = [=[Stormfang Hexspiters are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372276,
@@ -13903,7 +13611,7 @@ NS.RegisterNamedMob(187930, {
 -- === END: 187930 ===
 
 -- === ENTRY: 188171 ===
--- generated: 292ea02270e8
+-- generated: 773fd659693b
 NS.RegisterNamedMob(188171, {
     name = "Arcane Manipulator Tharohn",
     subtitle = "Dracthyr · Sundered Flame",
@@ -13922,7 +13630,6 @@ NS.RegisterNamedMob(188171, {
 
         After a large arcane surge was noticed by the members of the Dragonscale Expedition in Camp Nowhere, Rannan Korren and Lathos Sunband began investigating the ruins and disabling the overcharged Dragon Consoles in the area. She noticed their intrusion and unleashed a surge of arcane energy on the area as she worked to claim Karnthar's power. As the pair attempted to undo her work and shut down the final console, she was killed by an adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389583,
@@ -13956,7 +13663,7 @@ NS.RegisterNamedMob(188171, {
 -- === END: 188171 ===
 
 -- === ENTRY: 195132 ===
--- generated: 61a1a35ddb43
+-- generated: 945569ccc89a
 NS.RegisterNamedMob(195132, {
     name = "Tevgai",
     subtitle = "Bear",
@@ -13970,7 +13677,6 @@ NS.RegisterNamedMob(195132, {
         { "Status", "Killable" },
     },
     summary = [=[Tevgai is a bear found at the Upper Frostlands in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392884,
@@ -13998,7 +13704,7 @@ NS.RegisterNamedMob(195132, {
 -- === END: 195132 ===
 
 -- === ENTRY: 187551 ===
--- generated: 4ad8926e69f9
+-- generated: d21239293082
 NS.RegisterNamedMob(187551, {
     name = "Stormfang Dustcaller",
     subtitle = "Gnoll",
@@ -14012,7 +13718,6 @@ NS.RegisterNamedMob(187551, {
         { "Status", "Killable" },
     },
     summary = [=[Stormfang Dustcallers are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371551,
@@ -14047,7 +13752,7 @@ NS.RegisterNamedMob(187551, {
 -- === END: 187551 ===
 
 -- === ENTRY: 193288 ===
--- generated: 50c5795ebb6e
+-- generated: 048d53d7c37e
 NS.RegisterNamedMob(193288, {
     name = "Summoned Destroyer",
     subtitle = "Fire elemental",
@@ -14063,7 +13768,6 @@ NS.RegisterNamedMob(193288, {
     summary = [=[
         Summoned Destroyer is a fire elemental located in Vakthros Range in the Azure Span. Nearby are several Injured Mages and Luddy Quicksnap, who is battling it in their defense.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396078,
@@ -14083,7 +13787,7 @@ NS.RegisterNamedMob(193288, {
 -- === END: 193288 ===
 
 -- === ENTRY: 187552 ===
--- generated: 5a722c971432
+-- generated: 600aaf179429
 NS.RegisterNamedMob(187552, {
     name = "Stormfang Shaman",
     subtitle = "Gnoll",
@@ -14098,7 +13802,6 @@ NS.RegisterNamedMob(187552, {
         { "Status", "Killable" },
     },
     summary = [=[Stormfang Shaman are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391842,
@@ -14138,7 +13841,7 @@ NS.RegisterNamedMob(187552, {
 -- === END: 187552 ===
 
 -- === ENTRY: 199318 ===
--- generated: 4a663b07e152
+-- generated: ed936eb4261e
 NS.RegisterNamedMob(199318, {
     name = "Storm Scryer",
     subtitle = "Primalists",
@@ -14151,7 +13854,6 @@ NS.RegisterNamedMob(199318, {
         { "Status", "Killable" },
     },
     summary = [=[Storm Scryers are night elves and vulpera located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377765,
@@ -14173,7 +13875,7 @@ NS.RegisterNamedMob(199318, {
 -- === END: 199318 ===
 
 -- === ENTRY: 187931 ===
--- generated: 75f658c11f04
+-- generated: 92893f5cc42a
 NS.RegisterNamedMob(187931, {
     name = "Stormfang Bonecaster",
     subtitle = "Gnoll",
@@ -14187,7 +13889,6 @@ NS.RegisterNamedMob(187931, {
         { "Status", "Killable" },
     },
     summary = [=[Stormfang Bonecasters are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199433,
@@ -14227,7 +13928,7 @@ NS.RegisterNamedMob(187931, {
 -- === END: 187931 ===
 
 -- === ENTRY: 199319 ===
--- generated: 27b0acac97fe
+-- generated: 80d529ebc64e
 NS.RegisterNamedMob(199319, {
     name = "Storm Scout",
     subtitle = "Primalists",
@@ -14240,7 +13941,6 @@ NS.RegisterNamedMob(199319, {
         { "Status", "Killable" },
     },
     summary = [=[Storm Scouts are tauren and jungle trolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377771,
@@ -14256,7 +13956,7 @@ NS.RegisterNamedMob(199319, {
 -- === END: 199319 ===
 
 -- === ENTRY: 196970 ===
--- generated: b62e0dcaaa84
+-- generated: 0ad5b0fe1dd0
 NS.RegisterNamedMob(196970, {
     name = "Taranthiza",
     subtitle = "Dracthyr · Sundered Flame",
@@ -14271,7 +13971,6 @@ NS.RegisterNamedMob(196970, {
         { "Status", "Killable" },
     },
     summary = [=[Taranthiza is a dracthyr located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390389,
@@ -14305,7 +14004,7 @@ NS.RegisterNamedMob(196970, {
 -- === END: 196970 ===
 
 -- === ENTRY: 194763 ===
--- generated: 1d486b9eef54
+-- generated: a68b5b47eae1
 NS.RegisterNamedMob(194763, {
     name = "Tenmod",
     subtitle = "Mountain giant",
@@ -14319,7 +14018,6 @@ NS.RegisterNamedMob(194763, {
         { "Status", "Killable" },
     },
     summary = [=[Tenmod is a mountain giant located in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391856,
@@ -14376,7 +14074,7 @@ NS.RegisterNamedMob(187549, {
 -- === END: 187549 ===
 
 -- === ENTRY: 191995 ===
--- generated: b930ae974142
+-- generated: 7eb8d1c6082c
 NS.RegisterNamedMob(191995, {
     name = "Old Stonetusk",
     subtitle = "Mammoth",
@@ -14392,7 +14090,6 @@ NS.RegisterNamedMob(191995, {
     summary = [=[
         Old Stonetusk is a mammoth wandering the forest east of Camp Antonidas in the Azure Span. Being in great pain, Hemet Nesingwary wants to put him to rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394833,
@@ -14415,7 +14112,7 @@ NS.RegisterNamedMob(191995, {
 -- === END: 191995 ===
 
 -- === ENTRY: 184461 ===
--- generated: 94212bbe11c3
+-- generated: ad119d48bb2e
 NS.RegisterNamedMob(184461, {
     name = "Tarasek Marauder",
     subtitle = "Tarasek · Sundered Flame",
@@ -14430,7 +14127,6 @@ NS.RegisterNamedMob(184461, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Marauders are tarasek located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396360,
@@ -14462,7 +14158,7 @@ NS.RegisterNamedMob(184461, {
 -- === END: 184461 ===
 
 -- === ENTRY: 190726 ===
--- generated: dd4de071fef5
+-- generated: 6ac7616d649d
 NS.RegisterNamedMob(190726, {
     name = "Striped Bruffalon",
     subtitle = "Bruffalon",
@@ -14476,7 +14172,6 @@ NS.RegisterNamedMob(190726, {
         { "Status", "Killable" },
     },
     summary = [=[Striped Bruffalon are bruffalon located south of Three-Falls Lookout in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -14494,7 +14189,7 @@ NS.RegisterNamedMob(190726, {
 -- === END: 190726 ===
 
 -- === ENTRY: 203307 ===
--- generated: 38349d35efc0
+-- generated: 5fe868558984
 NS.RegisterNamedMob(203307, {
     name = "Tarasek Boarder",
     subtitle = "Tarasek · Primalists",
@@ -14511,7 +14206,6 @@ NS.RegisterNamedMob(203307, {
     summary = [=[
         Tarasek Boarders are tarasek located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405784,
@@ -14525,7 +14219,7 @@ NS.RegisterNamedMob(203307, {
 -- === END: 203307 ===
 
 -- === ENTRY: 197085 ===
--- generated: f6c437ce59c9
+-- generated: 04c027c4d624
 NS.RegisterNamedMob(197085, {
     name = "Tarasek Scavenger (Azure Span)",
     subtitle = "Tarasek · Sundered Flame",
@@ -14541,7 +14235,6 @@ NS.RegisterNamedMob(197085, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Scavengers are tarasek located in the Zelthrak Outpost in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369157,
@@ -14590,7 +14283,7 @@ NS.RegisterNamedMob(192257, {
 -- === END: 192257 ===
 
 -- === ENTRY: 194760 ===
--- generated: bfeab73cd4ac
+-- generated: 6eb4590a1972
 NS.RegisterNamedMob(194760, {
     name = "Uurhilt",
     subtitle = "Goat",
@@ -14604,7 +14297,6 @@ NS.RegisterNamedMob(194760, {
         { "Status", "Killable" },
     },
     summary = [=[Uurhilt is a goat that spawns at around in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392455,
@@ -14636,7 +14328,7 @@ NS.RegisterNamedMob(194760, {
 -- === END: 194760 ===
 
 -- === ENTRY: 194046 ===
--- generated: 08b1207c61f6
+-- generated: d5f1ddfbcdac
 NS.RegisterNamedMob(194046, {
     name = "Tidal Rager",
     subtitle = "Water elemental",
@@ -14650,7 +14342,6 @@ NS.RegisterNamedMob(194046, {
         { "Status", "Killable" },
     },
     summary = [=[Tidal Ragers are water elementals located on the southern shores of the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372862,
@@ -14664,7 +14355,7 @@ NS.RegisterNamedMob(194046, {
 -- === END: 194046 ===
 
 -- === ENTRY: 187036 ===
--- generated: 2c74250a3ad4
+-- generated: 9b61babadd94
 NS.RegisterNamedMob(187036, {
     name = "Unbound Attendant",
     subtitle = "Crystal elemental",
@@ -14678,7 +14369,6 @@ NS.RegisterNamedMob(187036, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Attendants are crystal elementals located in the Azure Archives in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392013,
@@ -14696,7 +14386,7 @@ NS.RegisterNamedMob(187036, {
 -- === END: 187036 ===
 
 -- === ENTRY: 193684 ===
--- generated: a777eff3721e
+-- generated: 403597f690d7
 NS.RegisterNamedMob(193684, {
     name = "Pipspark Thundersnap",
     subtitle = "Gnome · Primalists",
@@ -14713,7 +14403,6 @@ NS.RegisterNamedMob(193684, {
     summary = [=[
         Pipspark Thundersnap is a gnome, mounted atop Chargum, located on the Dragon Isles during air Primal Storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395493,
@@ -14745,7 +14434,7 @@ NS.RegisterNamedMob(193684, {
 -- === END: 193684 ===
 
 -- === ENTRY: 197119 ===
--- generated: 77404e0ebfd4
+-- generated: 4e23e9899f5a
 NS.RegisterNamedMob(197119, {
     name = "Trickclaw Mystic",
     subtitle = "Gnoll",
@@ -14759,7 +14448,6 @@ NS.RegisterNamedMob(197119, {
         { "Status", "Killable" },
     },
     summary = [=[Trickclaw Mystics are gnolls located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395946,
@@ -14782,7 +14470,7 @@ NS.RegisterNamedMob(197119, {
 -- === END: 197119 ===
 
 -- === ENTRY: 193223 ===
--- generated: 05a05e707291
+-- generated: 2bb8c2397490
 NS.RegisterNamedMob(193223, {
     name = "Vakril",
     subtitle = "Tuskarr",
@@ -14796,7 +14484,6 @@ NS.RegisterNamedMob(193223, {
         { "Status", "Alive" },
     },
     summary = [=[Vakril is a tuskarr located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12024,
@@ -14836,7 +14523,7 @@ NS.RegisterNamedMob(193223, {
 -- === END: 193223 ===
 
 -- === ENTRY: 186392 ===
--- generated: 62d3a0d85538
+-- generated: 15690d1bf1bc
 NS.RegisterNamedMob(186392, {
     name = "Vicious Ice Borer",
     subtitle = "Jormungar",
@@ -14850,7 +14537,6 @@ NS.RegisterNamedMob(186392, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Ice Borers are jormungar located south of Camp Antonidas in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381538,
@@ -14888,7 +14574,7 @@ NS.RegisterNamedMob(195255, {
 -- === END: 195255 ===
 
 -- === ENTRY: 197123 ===
--- generated: a4022c2eb54f
+-- generated: 1d01814285ba
 NS.RegisterNamedMob(197123, {
     name = "Vicious Hyena",
     subtitle = "Hyena",
@@ -14902,7 +14588,6 @@ NS.RegisterNamedMob(197123, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Hyenas are hyenas located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395967,
@@ -14920,7 +14605,7 @@ NS.RegisterNamedMob(197123, {
 -- === END: 197123 ===
 
 -- === ENTRY: 193427 ===
--- generated: 279c079f76cb
+-- generated: dfa106505fdb
 NS.RegisterNamedMob(193427, {
     name = "Tired Goat",
     subtitle = "Goat",
@@ -14934,7 +14619,6 @@ NS.RegisterNamedMob(193427, {
         { "Status", "Killable" },
     },
     summary = [=[Tired Goats are goats located in the western Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -14952,7 +14636,7 @@ NS.RegisterNamedMob(193427, {
 -- === END: 193427 ===
 
 -- === ENTRY: 181775 ===
--- generated: 9ed7f08d2a2f
+-- generated: a4878a0910a0
 NS.RegisterNamedMob(181775, {
     name = "Uncontrolled Guardian",
     subtitle = "Arcane revenant",
@@ -14968,7 +14652,6 @@ NS.RegisterNamedMob(181775, {
     summary = [=[
         Uncontrolled Guardians are arcane revenants located in the Azure Archives in the Azure Span. They turn into Attentive Guardians after quests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387465,
@@ -15015,7 +14698,7 @@ NS.RegisterNamedMob(193594, {
 -- === END: 193594 ===
 
 -- === ENTRY: 193691 ===
--- generated: 8d5ddee8bbc8
+-- generated: 61890a8a9ce9
 NS.RegisterNamedMob(193691, {
     name = "Fisherman Tinnak",
     subtitle = "Tuskarr",
@@ -15031,7 +14714,6 @@ NS.RegisterNamedMob(193691, {
     summary = [=[
         Fisherman Tinnak is a tuskarr ghost summoned by interacting with a Broken Fishing Pole, Torn Fishing Net, and Old Harpoon in the Upper Frostlands in the Azure Span.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372235,
@@ -15073,7 +14755,7 @@ NS.RegisterNamedMob(193691, {
 -- === END: 193691 ===
 
 -- === ENTRY: 201554 ===
--- generated: 586df9faff3a
+-- generated: 7551065ea5e4
 NS.RegisterNamedMob(201554, {
     name = "Unstable Arcanogolem",
     subtitle = "Crystal elemental · Elemental",
@@ -15088,7 +14770,6 @@ NS.RegisterNamedMob(201554, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Arcanogolem is a crystal elemental located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385351,
@@ -15125,7 +14806,7 @@ NS.RegisterNamedMob(201554, {
 -- === END: 201554 ===
 
 -- === ENTRY: 190731 ===
--- generated: d27a8866e4d6
+-- generated: d4c457782d44
 NS.RegisterNamedMob(190731, {
     name = "Thickmane Bear",
     subtitle = "Bear",
@@ -15139,7 +14820,6 @@ NS.RegisterNamedMob(190731, {
         { "Status", "Killable" },
     },
     summary = [=[Thickmane Bears are bears located south of Three-Falls Lookout in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -15162,7 +14842,7 @@ NS.RegisterNamedMob(190731, {
 -- === END: 190731 ===
 
 -- === ENTRY: 194439 ===
--- generated: 0424b9f4d6e3
+-- generated: 9943ef293673
 NS.RegisterNamedMob(194439, {
     name = "Thickmane Matriarch",
     subtitle = "Bear",
@@ -15176,7 +14856,6 @@ NS.RegisterNamedMob(194439, {
         { "Status", "Killable" },
     },
     summary = [=[Thickmane Matriarchs are bears located south of Three-Falls Lookout in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -15204,7 +14883,7 @@ NS.RegisterNamedMob(194439, {
 -- === END: 194439 ===
 
 -- === ENTRY: 201439 ===
--- generated: 0f3d7cb23c50
+-- generated: bbe998161acc
 NS.RegisterNamedMob(201439, {
     name = "Trueborn Dropflame",
     subtitle = "Tarasek · Primalists",
@@ -15221,7 +14900,6 @@ NS.RegisterNamedMob(201439, {
     summary = [=[
         Trueborn Dropflames are tarasek located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390169,
@@ -15246,7 +14924,7 @@ NS.RegisterNamedMob(201439, {
 -- === END: 201439 ===
 
 -- === ENTRY: 189392 ===
--- generated: 5f0abe7b8c5d
+-- generated: b96457bc7bbe
 NS.RegisterNamedMob(189392, {
     name = "Winterpelt Prisoner",
     subtitle = "Furbolg · Winterpelt Furbolg",
@@ -15261,7 +14939,6 @@ NS.RegisterNamedMob(189392, {
         { "Status", "Killable / Alive" },
     },
     summary = [=[Winterpelt Prisoners are furbolgs located in a cave in Winterpelt Hollow in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387657,
@@ -15284,7 +14961,7 @@ NS.RegisterNamedMob(189392, {
 -- === END: 189392 ===
 
 -- === ENTRY: 193674 ===
--- generated: 340d5e038336
+-- generated: a994df70ff69
 NS.RegisterNamedMob(193674, {
     name = "Voraazka",
     subtitle = "Drakonid · Primalists",
@@ -15299,7 +14976,6 @@ NS.RegisterNamedMob(193674, {
         { "Status", "Killable" },
     },
     summary = [=[Voraazka is a drakonid located on the Dragon Isles during Primal Storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -15338,7 +15014,7 @@ NS.RegisterNamedMob(193674, {
 -- === END: 193674 ===
 
 -- === ENTRY: 201559 ===
--- generated: ab07e8d1960e
+-- generated: 18e20574e2b1
 NS.RegisterNamedMob(201559, {
     name = "Shiobhan Waterborn",
     subtitle = "Dwarf · Primalists",
@@ -15353,7 +15029,6 @@ NS.RegisterNamedMob(201559, {
         { "Status", "Killable" },
     },
     summary = [=[Shiobhan Waterborn is a dwarf located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391825,
@@ -15401,7 +15076,7 @@ NS.RegisterNamedMob(201559, {
 -- === END: 201559 ===
 
 -- === ENTRY: 201556 ===
--- generated: b4beb79ddaa9
+-- generated: fa20e7ed50c0
 NS.RegisterNamedMob(201556, {
     name = "Waterpots",
     subtitle = "Water revenant",
@@ -15415,7 +15090,6 @@ NS.RegisterNamedMob(201556, {
         { "Status", "Killable" },
     },
     summary = [=[Waterpots is a water revenant located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381649,
@@ -15454,7 +15128,7 @@ NS.RegisterNamedMob(201556, {
 -- === END: 201556 ===
 
 -- === ENTRY: 186391 ===
--- generated: 5f4b255753dc
+-- generated: 1ed197dfef63
 NS.RegisterNamedMob(186391, {
     name = "Vicious Ice Slitherer",
     subtitle = "Jormungar",
@@ -15469,7 +15143,6 @@ NS.RegisterNamedMob(186391, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Ice Slitherers are jormungar located south of Camp Antonidas in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382542,
@@ -15539,7 +15212,7 @@ NS.RegisterNamedMob("vorquin_foal", {
 -- === END: vorquin_foal ===
 
 -- === ENTRY: 196809 ===
--- generated: 392a6c6686d6
+-- generated: 249149ce0a72
 NS.RegisterNamedMob(196809, {
     name = "Wild Kelp Elemental",
     subtitle = "Algan",
@@ -15553,7 +15226,6 @@ NS.RegisterNamedMob(196809, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Kelp Elemental is an algan located in a cave on Longclaw Island in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397095,
@@ -15580,7 +15252,7 @@ NS.RegisterNamedMob(196809, {
 -- === END: 196809 ===
 
 -- === ENTRY: 190467 ===
--- generated: be105200698f
+-- generated: 63c82461f037
 NS.RegisterNamedMob(190467, {
     name = "Vorgan the Mangler",
     subtitle = "Jormungar",
@@ -15594,7 +15266,6 @@ NS.RegisterNamedMob(190467, {
         { "Status", "Killable" },
     },
     summary = [=[Vorgan the Mangler is a jormungar located in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396823,
@@ -15658,7 +15329,7 @@ NS.RegisterNamedMob(192019, {
 -- === END: 192019 ===
 
 -- === ENTRY: 193409 ===
--- generated: a6da71155bc0
+-- generated: 8b3fec4e3f86
 NS.RegisterNamedMob(193409, {
     name = "Wildwater Ottuk",
     subtitle = "Ottuk",
@@ -15674,7 +15345,6 @@ NS.RegisterNamedMob(193409, {
     summary = [=[
         Wildwater Ottuks are ottuks located around Camp Nowhere in the Azure Span. They are accompanied by Wildwater Ottuk Pups.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -15713,7 +15383,7 @@ NS.RegisterNamedMob(193433, {
 -- === END: 193433 ===
 
 -- === ENTRY: 187497 ===
--- generated: 08fcf5590d7f
+-- generated: 5d2e28c7aba4
 NS.RegisterNamedMob(187497, {
     name = "Waste Water Elemental",
     subtitle = "Water elemental",
@@ -15727,7 +15397,6 @@ NS.RegisterNamedMob(187497, {
         { "Status", "Killable" },
     },
     summary = [=[Waste Water Elementals are water elementals located in Brackenhide Waterhole in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372486,
@@ -15741,7 +15410,7 @@ NS.RegisterNamedMob(187497, {
 -- === END: 187497 ===
 
 -- === ENTRY: 193405 ===
--- generated: 79ea3ab9162c
+-- generated: f144f556d8b6
 NS.RegisterNamedMob(193405, {
     name = "Wildwater Timbertooth",
     subtitle = "Beaver",
@@ -15757,7 +15426,6 @@ NS.RegisterNamedMob(193405, {
     summary = [=[
         Wildwater Timberteeth are timbertooths located at and near Timbertooth Trail as well as by the river east of Camp Nowhere in the Azure Span.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375420,
@@ -15773,7 +15441,7 @@ NS.RegisterNamedMob(193405, {
 -- === END: 193405 ===
 
 -- === ENTRY: 190944 ===
--- generated: fed8ed3e2eb6
+-- generated: 01c4d4e4e32d
 NS.RegisterNamedMob(190944, {
     name = "Vorquin Strider",
     subtitle = "Vorquin",
@@ -15787,7 +15455,6 @@ NS.RegisterNamedMob(190944, {
         { "Status", "Killable" },
     },
     summary = [=[Vorquin Striders are vorquin located south of Three-Falls Lookout in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -15805,7 +15472,7 @@ NS.RegisterNamedMob(190944, {
 -- === END: 190944 ===
 
 -- === ENTRY: 193632 ===
--- generated: 98c07646df5f
+-- generated: 2061820b67de
 NS.RegisterNamedMob(193632, {
     name = "Wilrive",
     subtitle = "Water elemental",
@@ -15819,7 +15486,6 @@ NS.RegisterNamedMob(193632, {
         { "Status", "Killable" },
     },
     summary = [=[Wilrive is a water elemental located in Timbertooth Trail in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394721,
@@ -15842,7 +15508,7 @@ NS.RegisterNamedMob(193632, {
 -- === END: 193632 ===
 
 -- === ENTRY: 207378 ===
--- generated: 669b3f77a635
+-- generated: 1d80b372dbaf
 NS.RegisterNamedMob(207378, {
     name = "Wildfire Mote",
     subtitle = "Named Creature",
@@ -15854,7 +15520,6 @@ NS.RegisterNamedMob(207378, {
         { "Status", "Killable" },
     },
     summary = [=[Wildfire Motes are spawned when fighting Dreamsurge empowered rare elite mobs on the Dragon Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414693,
@@ -15875,7 +15540,7 @@ NS.RegisterNamedMob(207378, {
 -- === END: 207378 ===
 
 -- === ENTRY: 197178 ===
--- generated: 01a3b31c2615
+-- generated: 29cc7e5218ec
 NS.RegisterNamedMob(197178, {
     name = "Violent Yeti",
     subtitle = "Yeti",
@@ -15891,7 +15556,6 @@ NS.RegisterNamedMob(197178, {
     summary = [=[
         Violent Yetis are yetis that spawn at the Upper Frostlands in the Azure Span during Grand Hunts. They constantly throw snowballs at both each other and nearby creatures, stunning them briefly and knocking them back slightly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -15910,7 +15574,7 @@ NS.RegisterNamedMob(197178, {
 -- === END: 197178 ===
 
 -- === ENTRY: 193599 ===
--- generated: 68f48383b6d4
+-- generated: 46cb911df7f8
 NS.RegisterNamedMob(193599, {
     name = "Wildwater Matriarch",
     subtitle = "Timbertooth",
@@ -15927,7 +15591,6 @@ NS.RegisterNamedMob(193599, {
     summary = [=[
         Wildwater Matriarchs are timbertooths found near Camp Nowhere in the Azure Span. They are also found in the Azure Span and the Ohn'ahran Plains during Cataloging world quests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375422,
@@ -15948,7 +15611,7 @@ NS.RegisterNamedMob(193599, {
 -- === END: 193599 ===
 
 -- === ENTRY: 195283 ===
--- generated: b526e5aa247c
+-- generated: 772316501454
 NS.RegisterNamedMob(195283, {
     name = "Yamakh",
     subtitle = "Goat",
@@ -15962,7 +15625,6 @@ NS.RegisterNamedMob(195283, {
         { "Status", "Killable" },
     },
     summary = [=[Yamakh is a goat located in the Azure Span during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392455,
@@ -15989,7 +15651,7 @@ NS.RegisterNamedMob(195283, {
 -- === END: 195283 ===
 
 -- === ENTRY: 195101 ===
--- generated: de1fccff1d1f
+-- generated: d4b50b457e55
 NS.RegisterNamedMob(195101, {
     name = "Yaankhi",
     subtitle = "Mammoth",
@@ -16005,7 +15667,6 @@ NS.RegisterNamedMob(195101, {
     summary = [=[
         Yaankhi is a mammoth with a yeti on its back found at the Upper Frostlands in the Azure Span during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392927,
@@ -16028,7 +15689,7 @@ NS.RegisterNamedMob(195101, {
 -- === END: 195101 ===
 
 -- === ENTRY: 192038 ===
--- generated: 5e7728ab865c
+-- generated: 42608657a464
 NS.RegisterNamedMob(192038, {
     name = "Yetor",
     subtitle = "Yeti",
@@ -16042,7 +15703,6 @@ NS.RegisterNamedMob(192038, {
         { "Status", "Killable" },
     },
     summary = [=[Yetor a yeti located in a cave in the Upper Frostlands in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164257,
@@ -16070,7 +15730,7 @@ NS.RegisterNamedMob(192038, {
 -- === END: 192038 ===
 
 -- === ENTRY: 201553 ===
--- generated: 50e01138e1d2
+-- generated: 44da93faf148
 NS.RegisterNamedMob(201553, {
     name = "Grand Artificer Zeerak",
     subtitle = "Black dragonspawn · Sundered Flame",
@@ -16085,7 +15745,6 @@ NS.RegisterNamedMob(201553, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Artificer Zeerak is a black dragonspawn located in the Cobalt Assembly in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382101,
@@ -16163,7 +15822,7 @@ NS.RegisterNamedMob(193511, {
 -- === END: 193511 ===
 
 -- === ENTRY: 193509 ===
--- generated: 9aa7ab27e725
+-- generated: 7a71026ebee8
 NS.RegisterNamedMob(193509, {
     name = "Woodland Filcher",
     subtitle = "Owl",
@@ -16177,7 +15836,6 @@ NS.RegisterNamedMob(193509, {
         { "Status", "Killable" },
     },
     summary = [=[Woodland Filchers are owls located at and around the Ancient Outlook in the Azure Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384993,
@@ -16191,7 +15849,7 @@ NS.RegisterNamedMob(193509, {
 -- === END: 193509 ===
 
 -- === ENTRY: 200451 ===
--- generated: 4c0c1b822872
+-- generated: e6b7bf602ffc
 NS.RegisterNamedMob(200451, {
     name = "Zaqali Blazestalker (Fyrakk Assaults)",
     subtitle = "Djaradin · Zaqali tribe",
@@ -16208,7 +15866,6 @@ NS.RegisterNamedMob(200451, {
     summary = [=[
         Zaqali Blazestalkers are djaradin located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369241,
@@ -16254,7 +15911,7 @@ NS.RegisterNamedMob(200451, {
 -- === END: 200451 ===
 
 -- === ENTRY: 200452 ===
--- generated: 8f15d38a5bdb
+-- generated: 769a2cd168cd
 NS.RegisterNamedMob(200452, {
     name = "Zaqali Heatbinder (Fyrakk Assaults)",
     subtitle = "Djaradin · Zaqali tribe",
@@ -16271,7 +15928,6 @@ NS.RegisterNamedMob(200452, {
     summary = [=[
         Zaqali Heatbinders are djaradin located in the Azure Span and Ohn'ahran Plains during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389487,
@@ -16315,7 +15971,7 @@ NS.RegisterNamedMob(200452, {
 -- === END: 200452 ===
 
 -- === ENTRY: 201097 ===
--- generated: 48c55cee456b
+-- generated: 1c5113e8ce6a
 NS.RegisterNamedMob(201097, {
     name = "Zaqali Cragslasher",
     subtitle = "Djaradin · Zaqali tribe",
@@ -16333,7 +15989,6 @@ NS.RegisterNamedMob(201097, {
     summary = [=[
         Zaqali Cragslashers are djaradin located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376472,
@@ -16370,7 +16025,7 @@ NS.RegisterNamedMob(201097, {
 -- === END: 201097 ===
 
 -- === ENTRY: 200454 ===
--- generated: f3a3f64ff6d4
+-- generated: 38099ccbe444
 NS.RegisterNamedMob(200454, {
     name = "Zaqali Firecaller",
     subtitle = "Djaradin · Zaqali tribe",
@@ -16387,7 +16042,6 @@ NS.RegisterNamedMob(200454, {
     summary = [=[
         Zaqali Firecallers are djaradin located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406342,
@@ -16431,7 +16085,7 @@ NS.RegisterNamedMob(200454, {
 -- === END: 200454 ===
 
 -- === ENTRY: 202439 ===
--- generated: 190dc5daea68
+-- generated: 93c8abf8e2b5
 NS.RegisterNamedMob(202439, {
     name = "Zaqali Wingripper",
     subtitle = "Djaradin · Zaqali tribe",
@@ -16448,7 +16102,6 @@ NS.RegisterNamedMob(202439, {
     summary = [=[
         Zaqali Wingrippers are djaradin located in Suffusion Camp: Cinderwind in the Ohn'ahran Plains and in Suffusion Camp: Frostburn in the Azure Span during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369946,
@@ -16474,7 +16127,7 @@ NS.RegisterNamedMob(202439, {
 -- === END: 202439 ===
 
 -- === ENTRY: 201341 ===
--- generated: 84af08f6c864
+-- generated: c3223e36a2ce
 NS.RegisterNamedMob(201341, {
     name = "Zaqali Hauler",
     subtitle = "Magmammoth · Zaqali tribe",
@@ -16491,7 +16144,6 @@ NS.RegisterNamedMob(201341, {
     summary = [=[
         Zaqali Haulers are magmammoths located in the Azure Span and the Ohn'ahran Plains during Fyrakk Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393454,
@@ -16514,7 +16166,7 @@ NS.RegisterNamedMob(201341, {
 -- === END: 201341 ===
 
 -- === ENTRY: 197366 ===
--- generated: a956eb41a924
+-- generated: 16d861d32cb4
 NS.RegisterNamedMob(197366, {
     name = "Withering Writhebark",
     subtitle = "Corrupted ancient",
@@ -16530,7 +16182,6 @@ NS.RegisterNamedMob(197366, {
     summary = [=[
         Withering Writhebarks are corrupted ancients spawned by using Overload Elemental Herb on decayed herbs on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394620,

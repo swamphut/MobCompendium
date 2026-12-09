@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 21852 ===
--- generated: 20dde0230c7d
+-- generated: 1ff2c4e69b6c
 NS.RegisterNamedMob(21852, {
     name = "Auchenai Warrior",
     subtitle = "Draenei · Auchenai",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(21852, {
     summary = [=[
         Auchenai Warriors are draenei found at the Bone Wastes south of Auchindoun in Terokkar Forest. They are found fighting Sha'tar Vindicators. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37592,
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(21852, {
 -- === END: 21852 ===
 
 -- === ENTRY: 16810 ===
--- generated: 3b8d596c3344
+-- generated: 7122001e92da
 NS.RegisterNamedMob(16810, {
     name = "Bonechewer Backbreaker",
     subtitle = "Fel orc · Bonechewer clan",
@@ -57,7 +56,6 @@ NS.RegisterNamedMob(16810, {
     summary = [=[
         Bonechewer Backbreakers are spellcasters of the Bonechewer clan found at the Bonechewer Ruins in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -114,7 +112,7 @@ NS.RegisterNamedMob(23099, {
 -- === END: 23099 ===
 
 -- === ENTRY: 23219 ===
--- generated: 53a75cc8d32d
+-- generated: b8e88f2204e3
 NS.RegisterNamedMob(23219, {
     name = "Blackwind Warp Chaser",
     subtitle = "Warp stalker",
@@ -128,7 +126,6 @@ NS.RegisterNamedMob(23219, {
         { "Status", "Killable" },
     },
     summary = [=[Blackwind Warp Chasers are warp stalkers found at Skettis in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32942,
@@ -165,7 +162,7 @@ NS.RegisterNamedMob(23219, {
 -- === END: 23219 ===
 
 -- === ENTRY: 16772 ===
--- generated: e83b700ee0e5
+-- generated: 7e7ec1dcee21
 NS.RegisterNamedMob(16772, {
     name = "Bonechewer Devastator",
     subtitle = "Fel orc · Bonechewer clan",
@@ -180,7 +177,6 @@ NS.RegisterNamedMob(16772, {
         { "Status", "Killable" },
     },
     summary = [=[Bonechewer Devastators are fel orcs found at the Bonechewer Ruins in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8646,
@@ -201,7 +197,7 @@ NS.RegisterNamedMob(16772, {
 -- === END: 16772 ===
 
 -- === ENTRY: 23161 ===
--- generated: e9f23b5390ec
+-- generated: 010f3299f42d
 NS.RegisterNamedMob(23161, {
     name = "Darkscreecher Akkarai",
     subtitle = "Arakkoa",
@@ -219,7 +215,6 @@ NS.RegisterNamedMob(23161, {
 
         Open a skull pile at one of the red summoning portals in Skettis. If you have 10 Time-Lost Scrolls, you will be presented with a list of names. Select "Darkscreecher Akkarai". The scrolls will be expended and Akkarai will appear in a flash of lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38981,
@@ -328,7 +323,7 @@ NS.RegisterNamedMob(23096, {
 -- === END: 23096 ===
 
 -- === ENTRY: 21730 ===
--- generated: 7cb43c977823
+-- generated: cb327e23224a
 NS.RegisterNamedMob(21730, {
     name = "Alluvion",
     subtitle = "Water elemental",
@@ -344,7 +339,6 @@ NS.RegisterNamedMob(21730, {
     summary = [=[
         Alluvion is a water elemental found in Blackwind Lake in Terokkar Forest, accessible only by flying.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15063,
@@ -392,7 +386,7 @@ NS.RegisterNamedMob(23098, {
 -- === END: 23098 ===
 
 -- === ENTRY: 18540 ===
--- generated: a05822723961
+-- generated: e5e8db4f9831
 NS.RegisterNamedMob(18540, {
     name = "Ayit",
     subtitle = "Arakkoa · Shienor",
@@ -407,7 +401,6 @@ NS.RegisterNamedMob(18540, {
         { "Status", "Killable" },
     },
     summary = [=[Ayit is an arakkoa found at Veil Shienor in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -431,7 +424,7 @@ NS.RegisterNamedMob(18540, {
 -- === END: 18540 ===
 
 -- === ENTRY: 21242 ===
--- generated: 5d1639418bdd
+-- generated: dbe6dd1e02c5
 NS.RegisterNamedMob(21242, {
     name = "Auchenai Death-Speaker",
     subtitle = "Draenei · Auchenai",
@@ -448,7 +441,6 @@ NS.RegisterNamedMob(21242, {
     summary = [=[
         Auchenai Death-Speakers are draenei found at the Bone Wastes in Terokkar Forest, specifically at the Writhing Mound and the southeast part of Auchindoun. They also occasionally spawn from the cocoons at Netherweb Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18267,
@@ -478,7 +470,7 @@ NS.RegisterNamedMob(21242, {
 -- === END: 21242 ===
 
 -- === ENTRY: 18539 ===
--- generated: 4715f0cceb3d
+-- generated: 7530797f3856
 NS.RegisterNamedMob(18539, {
     name = "Ashkaz",
     subtitle = "Arakkoa · Reskk",
@@ -493,7 +485,6 @@ NS.RegisterNamedMob(18539, {
         { "Status", "Killable" },
     },
     summary = [=[Ashkaz is an arakkoa found at Veil Reskk in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32907,
@@ -534,7 +525,7 @@ NS.RegisterNamedMob(18539, {
 -- === END: 18539 ===
 
 -- === ENTRY: 21284 ===
--- generated: 8538b2c92ee7
+-- generated: 45cdb6b9ce99
 NS.RegisterNamedMob(21284, {
     name = "Auchenai Initiate",
     subtitle = "Draenei · Auchenai",
@@ -551,7 +542,6 @@ NS.RegisterNamedMob(21284, {
     summary = [=[
         Auchenai Initiates are draenei found directly southeast of Auchindoun at the Bone Wastes in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37592,
@@ -574,7 +564,7 @@ NS.RegisterNamedMob(21284, {
 -- === END: 21284 ===
 
 -- === ENTRY: 21723 ===
--- generated: 25889320dc57
+-- generated: 8666de102b83
 NS.RegisterNamedMob(21723, {
     name = "Blackwind Sabercat",
     subtitle = "Saber cat",
@@ -588,7 +578,6 @@ NS.RegisterNamedMob(21723, {
         { "Status", "Killable" },
     },
     summary = [=[Blackwind Sabercats are saber cats found at the Blackwind Valley in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33912,
@@ -602,7 +591,7 @@ NS.RegisterNamedMob(21723, {
 -- === END: 21723 ===
 
 -- === ENTRY: 21849 ===
--- generated: aa02429cdd18
+-- generated: 0019e52154d5
 NS.RegisterNamedMob(21849, {
     name = "Bone Crawler",
     subtitle = "Bone worm",
@@ -616,7 +605,6 @@ NS.RegisterNamedMob(21849, {
         { "Status", "Killable" },
     },
     summary = [=[Bone Crawlers are bone worms found at the Bone Wastes in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32738,
@@ -635,7 +623,7 @@ NS.RegisterNamedMob(21849, {
 -- === END: 21849 ===
 
 -- === ENTRY: 21285 ===
--- generated: 1549085dc879
+-- generated: 0d82ade33a29
 NS.RegisterNamedMob(21285, {
     name = "Auchenai Doomsayer",
     subtitle = "Draenei · Auchenai",
@@ -652,7 +640,6 @@ NS.RegisterNamedMob(21285, {
     summary = [=[
         Auchenai Doomsayers are draenei found at the Bone Wastes in Terokkar Forest, specifically at the Writhing Mound and just south of Auchindoun. At the latter location they can be found animating the spirits of Slain Auchenai Warriors into Unliving Initiates and Slain Sha'tar Vindicators into Unliving Guardians.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11642,
@@ -683,7 +670,7 @@ NS.RegisterNamedMob(21285, {
 -- === END: 21285 ===
 
 -- === ENTRY: 21941 ===
--- generated: b5bbb00ca22b
+-- generated: 9a412122c632
 NS.RegisterNamedMob(21941, {
     name = "Accursed Apparition",
     subtitle = "Shade",
@@ -699,7 +686,6 @@ NS.RegisterNamedMob(21941, {
     summary = [=[
         Accursed Apparitions are shades found at the Derelict Caravan in Terokkar Forest. They can detect Stealth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11975,
@@ -718,7 +704,7 @@ NS.RegisterNamedMob(21941, {
 -- === END: 21941 ===
 
 -- === ENTRY: 22466 ===
--- generated: 69fd51553f38
+-- generated: 8f3c4f3ff4c6
 NS.RegisterNamedMob(22466, {
     name = "Bone Sifter",
     subtitle = "Bone worm",
@@ -734,7 +720,6 @@ NS.RegisterNamedMob(22466, {
     summary = [=[
         The Bone Sifter is a bone worm found at the Bone Wastes in Terokkar Forest. It spawns during Digging Through Bones, after Chief Archaeologist Letoll hits the drum he uncovers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32738,
@@ -775,7 +760,7 @@ NS.RegisterNamedMob(23206, {
 -- === END: 23206 ===
 
 -- === ENTRY: 21902 ===
--- generated: 7d6decfce887
+-- generated: 371778fbc8ed
 NS.RegisterNamedMob(21902, {
     name = "Cabal Spell-weaver",
     subtitle = "Cabal",
@@ -790,7 +775,6 @@ NS.RegisterNamedMob(21902, {
     summary = [=[
         Cabal Spell-weavers are orcs and Broken found at the Shadow Stair in Terokkar Forest. Four of them are keeping an Enslaved Doomguard under control. Defeating three will cause the demon to break free.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17173,
@@ -833,7 +817,7 @@ NS.RegisterNamedMob(21902, {
 -- === END: 21902 ===
 
 -- === ENTRY: 115695 ===
--- generated: fb57ab20f169
+-- generated: eb424939459f
 NS.RegisterNamedMob(115695, {
     name = "Dampscale Patriarch",
     subtitle = "Basilisk",
@@ -847,7 +831,6 @@ NS.RegisterNamedMob(115695, {
         { "Status", "Killable" },
     },
     summary = [=[The Dampscale Patriarch is a basilisk found in Lake Jorune in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -879,7 +862,7 @@ NS.RegisterNamedMob(115695, {
 -- === END: 115695 ===
 
 -- === ENTRY: 38030 ===
--- generated: cc17c37c029b
+-- generated: 20d461f45119
 NS.RegisterNamedMob(38030, {
     name = "Crown Underling",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -896,7 +879,6 @@ NS.RegisterNamedMob(38030, {
     summary = [=[
         Crown Underlings are Forsaken of the Crown Chemical Company found at the Cenarion Thicket of Terokkar Forest. They are guarding the Chemical Wagons nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -919,7 +901,7 @@ NS.RegisterNamedMob(38030, {
 -- === END: 38030 ===
 
 -- === ENTRY: 18470 ===
--- generated: a945fa71190e
+-- generated: 1e4303149c9b
 NS.RegisterNamedMob(18470, {
     name = "Bonelasher",
     subtitle = "Vulture",
@@ -935,7 +917,6 @@ NS.RegisterNamedMob(18470, {
     summary = [=[
         Bonelashers are vultures found at the Bone Wastes in Terokkar Forest. They also occasionally spawn from the cocoons at Netherweb Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34363,
@@ -957,7 +938,7 @@ NS.RegisterNamedMob(18470, {
 -- === END: 18470 ===
 
 -- === ENTRY: 16805 ===
--- generated: 5a5efcddddae
+-- generated: e0b1e9f0d5b0
 NS.RegisterNamedMob(16805, {
     name = "Broken Skeleton",
     subtitle = "Skeleton",
@@ -973,7 +954,6 @@ NS.RegisterNamedMob(16805, {
     summary = [=[
         Broken Skeletons are skeletons found at the Bone Wastes in Terokkar Forest. They also occasionally spawn from the cocoons at Netherweb Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17014,
@@ -993,7 +973,7 @@ NS.RegisterNamedMob(16805, {
 -- === END: 16805 ===
 
 -- === ENTRY: 22378 ===
--- generated: 9b7c82c8f899
+-- generated: b84d43ac11f1
 NS.RegisterNamedMob(22378, {
     name = "Cabal Interrogator",
     subtitle = "Orc · Cabal",
@@ -1008,7 +988,6 @@ NS.RegisterNamedMob(22378, {
         { "Status", "Killable" },
     },
     summary = [=[The Cabal Interrogator is an orc found guarding Akuno in the Shadow Tomb in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15691,
@@ -1062,7 +1041,7 @@ NS.RegisterNamedMob(19503, {
 -- === END: 19503 ===
 
 -- === ENTRY: 21660 ===
--- generated: edd426403fbd
+-- generated: ff41a8081b64
 NS.RegisterNamedMob(21660, {
     name = "Cabal Abjurist",
     subtitle = "Cabal, Burning Legion",
@@ -1075,7 +1054,6 @@ NS.RegisterNamedMob(21660, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Abjurists are orcs and Broken found at the Shadow Tomb in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34446,
@@ -1113,7 +1091,7 @@ NS.RegisterNamedMob(21660, {
 -- === END: 21660 ===
 
 -- === ENTRY: 18463 ===
--- generated: 204a2f9b2bc5
+-- generated: 3380c635f5f3
 NS.RegisterNamedMob(18463, {
     name = "Dampscale Devourer",
     subtitle = "Basilisk",
@@ -1127,7 +1105,6 @@ NS.RegisterNamedMob(18463, {
         { "Status", "Killable" },
     },
     summary = [=[Dampscale Devourers are basilisks found along the rivers of eastern Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -1148,7 +1125,7 @@ NS.RegisterNamedMob(18463, {
 -- === END: 18463 ===
 
 -- === ENTRY: 18689 ===
--- generated: 58272517523a
+-- generated: bf681e882bb2
 NS.RegisterNamedMob(18689, {
     name = "Crippler",
     subtitle = "Bone golem",
@@ -1164,7 +1141,6 @@ NS.RegisterNamedMob(18689, {
     summary = [=[
         Crippler is a rare mob bone golem found in Terokkar Forest. He may spawn outside of the Tomb of Lights, but generally roams the entire Bone Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38882,
@@ -1202,7 +1178,7 @@ NS.RegisterNamedMob(18689, {
 -- === END: 18689 ===
 
 -- === ENTRY: 21662 ===
--- generated: 042c96868941
+-- generated: 56f5e6e293e6
 NS.RegisterNamedMob(21662, {
     name = "Cabal Tomb-Raider",
     subtitle = "Orc · Cabal",
@@ -1217,7 +1193,6 @@ NS.RegisterNamedMob(21662, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Tomb-Raiders are orcs found at the Shadow Tomb in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -1255,7 +1230,7 @@ NS.RegisterNamedMob(21662, {
 -- === END: 21662 ===
 
 -- === ENTRY: 18461 ===
--- generated: ed3d890e45e5
+-- generated: ae38f3a5e670
 NS.RegisterNamedMob(18461, {
     name = "Dampscale Basilisk",
     subtitle = "Basilisk",
@@ -1269,7 +1244,6 @@ NS.RegisterNamedMob(18461, {
         { "Status", "Killable" },
     },
     summary = [=[Dampscale Basilisks are basilisks found along the shores of Silmyr Lake in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32905,
@@ -1290,7 +1264,7 @@ NS.RegisterNamedMob(18461, {
 -- === END: 18461 ===
 
 -- === ENTRY: 21907 ===
--- generated: 1ac5d493f028
+-- generated: 0311b3b528e3
 NS.RegisterNamedMob(21907, {
     name = "Cabal Initiate",
     subtitle = "Orc · Cabal",
@@ -1305,7 +1279,6 @@ NS.RegisterNamedMob(21907, {
         { "Status", "Killable" },
     },
     summary = [=[Cabal Initiates are orcs found at the Shadow Stair in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1348,7 +1321,7 @@ NS.RegisterNamedMob(21907, {
 -- === END: 21907 ===
 
 -- === ENTRY: 18647 ===
--- generated: 35e24c0dc780
+-- generated: 22a98c7d3894
 NS.RegisterNamedMob(18647, {
     name = "Deathskitter",
     subtitle = "Spider",
@@ -1364,7 +1337,6 @@ NS.RegisterNamedMob(18647, {
     summary = [=[
         Deathskitter is a spider found in the Terokkar Forest. It is immune to frost traps, and roams the border of the Bone Wastes between Allerian Stronghold and Veil Shalas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32902,
@@ -1382,7 +1354,7 @@ NS.RegisterNamedMob(18647, {
 -- === END: 18647 ===
 
 -- === ENTRY: 21198 ===
--- generated: f675185ceee7
+-- generated: 74a5d01106c7
 NS.RegisterNamedMob(21198, {
     name = "Deathtalon Spirit",
     subtitle = "Arakkoa · Rhaze",
@@ -1397,7 +1369,6 @@ NS.RegisterNamedMob(21198, {
         { "Status", "Killable" },
     },
     summary = [=[Deathtalon Spirits are arakkoa ghosts found at Veil Rhaze in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36093,
@@ -1415,7 +1386,7 @@ NS.RegisterNamedMob(21198, {
 -- === END: 21198 ===
 
 -- === ENTRY: 21661 ===
--- generated: d8693b18cb8f
+-- generated: a694036b17bb
 NS.RegisterNamedMob(21661, {
     name = "Cabal Skirmisher",
     subtitle = "Orc · Cabal",
@@ -1432,7 +1403,6 @@ NS.RegisterNamedMob(21661, {
     summary = [=[
         Cabal Skirmishers are orcs found at the Shadow Stair and Shadow Tomb in Terokkar Forest. They also occasionally spawn from the cocoons at Netherweb Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1477,7 +1447,7 @@ NS.RegisterNamedMob(21661, {
 -- === END: 21661 ===
 
 -- === ENTRY: 18260 ===
--- generated: d2437e5c3879
+-- generated: 9d1675b2e4a6
 NS.RegisterNamedMob(18260, {
     name = "Boulderfist Invader",
     subtitle = "Ogre · Boulderfist clan",
@@ -1494,7 +1464,6 @@ NS.RegisterNamedMob(18260, {
     summary = [=[
         Boulderfist Invaders are ogres found throughout the Bleeding Hollow Ruins in Terokkar Forest. A pair are found dancing for the amusement of Unkor the Ruthless.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2676,
@@ -1521,7 +1490,7 @@ NS.RegisterNamedMob(18260, {
 -- === END: 18260 ===
 
 -- === ENTRY: 22105 ===
--- generated: 7ad36f64147a
+-- generated: c813d17bf002
 NS.RegisterNamedMob(22105, {
     name = "Decrepit Clefthoof",
     subtitle = "Clefthoof",
@@ -1535,7 +1504,6 @@ NS.RegisterNamedMob(22105, {
         { "Status", "Killable" },
     },
     summary = [=[Decrepit Clefthooves are clefthooves found in the southeastern Bone Wastes in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1560,7 +1528,7 @@ NS.RegisterNamedMob(22105, {
 -- === END: 22105 ===
 
 -- === ENTRY: 5355 ===
--- generated: 99a76d9af3cc
+-- generated: a72bf42e22ef
 NS.RegisterNamedMob(5355, {
     name = "Firewing Defender",
     subtitle = "Blood elf · Firewing",
@@ -1577,7 +1545,6 @@ NS.RegisterNamedMob(5355, {
     summary = [=[
         Firewing Defenders are blood elves found defending Firewing Point in Terokkar Forest from would-be attackers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33390,
@@ -1623,7 +1590,7 @@ NS.RegisterNamedMob(5355, {
 -- === END: 5355 ===
 
 -- === ENTRY: 16769 ===
--- generated: e39dce001245
+-- generated: 3fccf0d909e9
 NS.RegisterNamedMob(16769, {
     name = "Firewing Warlock",
     subtitle = "Blood elf · Firewing",
@@ -1640,7 +1607,6 @@ NS.RegisterNamedMob(16769, {
     summary = [=[
         Firewing Warlocks are blood elves found at Firewing Point in Terokkar Forest. They stand around magical obelisks and runed circles and are found channeling magic energies into the Mana Bomb.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33390,
@@ -1703,7 +1669,7 @@ NS.RegisterNamedMob(16769, {
 -- === END: 16769 ===
 
 -- === ENTRY: 21370 ===
--- generated: fab5584aa71f
+-- generated: fcd969148953
 NS.RegisterNamedMob(21370, {
     name = "Ethereal Nethermancer",
     subtitle = "Ethereal",
@@ -1717,7 +1683,6 @@ NS.RegisterNamedMob(21370, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Nethermancers are ethereals found at and inside the Tomb of Lights in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17173,
@@ -1740,7 +1705,7 @@ NS.RegisterNamedMob(21370, {
 -- === END: 21370 ===
 
 -- === ENTRY: 18467 ===
--- generated: c9a946429550
+-- generated: 83b9bdd689c0
 NS.RegisterNamedMob(18467, {
     name = "Dreadfang Widow",
     subtitle = "Crystal spider",
@@ -1754,7 +1719,6 @@ NS.RegisterNamedMob(18467, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadfang Widows are crystal spiders found at and around the Bone Wastes in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32902,
@@ -1779,7 +1743,7 @@ NS.RegisterNamedMob(18467, {
 -- === END: 18467 ===
 
 -- === ENTRY: 21368 ===
--- generated: 789597ef308d
+-- generated: dc8c4dab1b6a
 NS.RegisterNamedMob(21368, {
     name = "Ethereal Plunderer",
     subtitle = "Ethereal",
@@ -1797,7 +1761,6 @@ NS.RegisterNamedMob(21368, {
 
         Ethereal Plunderers are ethereals found at and inside the Tomb of Lights in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -1822,7 +1785,7 @@ NS.RegisterNamedMob(21368, {
 -- === END: 21368 ===
 
 -- === ENTRY: 23163 ===
--- generated: 59b1ae931933
+-- generated: 903869e30c5b
 NS.RegisterNamedMob(23163, {
     name = "Gezzarak the Huntress",
     subtitle = "Warp stalker",
@@ -1840,7 +1803,6 @@ NS.RegisterNamedMob(23163, {
 
         Open a skull pile at one of the red summoning portals in Skettis. If you have 10 Time-Lost Scrolls, you will be presented with a list of names. Select "Gezzarak the Huntress". The scrolls will be expended and Gezzarak will appear in a flash of lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40434,
@@ -1888,7 +1850,7 @@ NS.RegisterNamedMob(23163, {
 -- === END: 23163 ===
 
 -- === ENTRY: 1410 ===
--- generated: 083eaff14f2a
+-- generated: e4d61d92d99e
 NS.RegisterNamedMob(1410, {
     name = "Firewing Bloodwarder",
     subtitle = "Blood elf · Firewing",
@@ -1903,7 +1865,6 @@ NS.RegisterNamedMob(1410, {
         { "Status", "Killable" },
     },
     summary = [=[Firewing Bloodwarders are blood elves found at Firewing Point in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33390,
@@ -1975,7 +1936,7 @@ NS.RegisterNamedMob("flayer_youngling", {
 -- === END: flayer_youngling ===
 
 -- === ENTRY: 21963 ===
--- generated: 0d0e81344c3f
+-- generated: 300e1c09243d
 NS.RegisterNamedMob(21963, {
     name = "Enslaved Doomguard",
     subtitle = "Doomguard",
@@ -1991,7 +1952,6 @@ NS.RegisterNamedMob(21963, {
     summary = [=[
         The Enslaved Doomguard is a doomguard found at the Shadow Stair in Terokkar Forest. Enslaved by four Cabal Spell-weavers, the demon will break free once three of them are defeated, and will quickly turn on its captors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -2048,7 +2008,7 @@ NS.RegisterNamedMob(22369, {
 -- === END: 22369 ===
 
 -- === ENTRY: 18466 ===
--- generated: 2beef17ca4e3
+-- generated: a3e216bc3dd4
 NS.RegisterNamedMob(18466, {
     name = "Dreadfang Lurker",
     subtitle = "Crystal spider",
@@ -2062,7 +2022,6 @@ NS.RegisterNamedMob(18466, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadfang Lurkers are crystal spiders found in northern Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32902,
@@ -2083,7 +2042,7 @@ NS.RegisterNamedMob(18466, {
 -- === END: 18466 ===
 
 -- === ENTRY: 23100 ===
--- generated: 35f12fd2eb09
+-- generated: 4a711116cd54
 NS.RegisterNamedMob(23100, {
     name = "Flawless Arcane Elemental",
     subtitle = "Arcane elemental",
@@ -2099,7 +2058,6 @@ NS.RegisterNamedMob(23100, {
     summary = [=[
         The Flawless Arcane Elemental is an arcane elemental summoned by Sar'this at Lake Jorune in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20829,
@@ -2121,7 +2079,7 @@ NS.RegisterNamedMob(23100, {
 -- === END: 23100 ===
 
 -- === ENTRY: 22144 ===
--- generated: 5444c486a88c
+-- generated: ab552ae50ab2
 NS.RegisterNamedMob(22144, {
     name = "Gordunni Elementalist",
     subtitle = "Ogre mage · Gordunni",
@@ -2136,7 +2094,6 @@ NS.RegisterNamedMob(22144, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Elementalists are ogre mages found at the Barrier Hills in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -2177,7 +2134,7 @@ NS.RegisterNamedMob(22144, {
 -- === END: 22144 ===
 
 -- === ENTRY: 18583 ===
--- generated: 312a1bee9007
+-- generated: a3c8bcb5a5cf
 NS.RegisterNamedMob(18583, {
     name = "Lisaile Fireweaver",
     subtitle = "Blood elf · Firewing",
@@ -2194,7 +2151,6 @@ NS.RegisterNamedMob(18583, {
     summary = [=[
         Lisaile Fireweaver is a blood elf found inside the barracks at the Bonechewer Ruins in Terokkar Forest. She seems to act as a contact between the fel orcs and the Firewing blood elves in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12470,
@@ -2259,7 +2215,7 @@ NS.RegisterNamedMob(18548, {
 -- === END: 18548 ===
 
 -- === ENTRY: 22148 ===
--- generated: 8bcc3208ad4f
+-- generated: 7e0aeb86e8df
 NS.RegisterNamedMob(22148, {
     name = "Gordunni Head-Splitter",
     subtitle = "Ogre · Gordunni",
@@ -2274,7 +2230,6 @@ NS.RegisterNamedMob(22148, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Head-Splitters are ogres found at the Barrier Hills in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2301,7 +2256,7 @@ NS.RegisterNamedMob(22148, {
 -- === END: 22148 ===
 
 -- === ENTRY: 23022 ===
--- generated: 71aa85314249
+-- generated: 7a3c1e7103d8
 NS.RegisterNamedMob(23022, {
     name = "Gordunni Soulreaper",
     subtitle = "Ogre mage · Gordunni",
@@ -2316,7 +2271,6 @@ NS.RegisterNamedMob(23022, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Soulreapers are ogre mages found at the Barrier Hills in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20743,
@@ -2348,7 +2302,7 @@ NS.RegisterNamedMob(23022, {
 -- === END: 23022 ===
 
 -- === ENTRY: 22143 ===
--- generated: 2073ea94b281
+-- generated: 56190cca68c0
 NS.RegisterNamedMob(22143, {
     name = "Gordunni Back-Breaker",
     subtitle = "Ogre · Gordunni",
@@ -2363,7 +2317,6 @@ NS.RegisterNamedMob(22143, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Back-Breakers are ogres found at the Barrier Hills in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37974,
@@ -2419,7 +2372,7 @@ NS.RegisterNamedMob(212098, {
 -- === END: 212098 ===
 
 -- === ENTRY: 18720 ===
--- generated: 9ba2a85a81f8
+-- generated: 7c5f29ae901a
 NS.RegisterNamedMob(18720, {
     name = "Shadowmaster Grieve",
     subtitle = "Orc · Shadow Council",
@@ -2437,7 +2390,6 @@ NS.RegisterNamedMob(18720, {
     summary = [=[
         Shadowmaster Grieve is an orc found inside the barracks at Grangol'var Village in Terokkar Forest. He's the Shadow Council's leader at the village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -2462,7 +2414,7 @@ NS.RegisterNamedMob(18720, {
 -- === END: 18720 ===
 
 -- === ENTRY: 18670 ===
--- generated: 752e445eb1db
+-- generated: 2cba9992238e
 NS.RegisterNamedMob(18670, {
     name = "Ironjaw",
     subtitle = "Wolf",
@@ -2478,7 +2430,6 @@ NS.RegisterNamedMob(18670, {
     summary = [=[
         Ironjaw is a timber wolf found just west of Firewing Point in Terokkar Forest. He has an unusual coloration only shared with Halycon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32918,
@@ -2509,7 +2460,7 @@ NS.RegisterNamedMob(18670, {
 -- === END: 18670 ===
 
 -- === ENTRY: 21816 ===
--- generated: d060ad726669
+-- generated: c1c1406ef820
 NS.RegisterNamedMob(21816, {
     name = "Ironspine Chomper",
     subtitle = "Basilisk",
@@ -2525,7 +2476,6 @@ NS.RegisterNamedMob(21816, {
     summary = [=[
         Ironspine Chompers are basilisks found at various spots in Terokkar Forest, most commonly around the northeastern edge of the zone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -2543,7 +2493,7 @@ NS.RegisterNamedMob(21816, {
 -- === END: 21816 ===
 
 -- === ENTRY: 21724 ===
--- generated: ce8150c58009
+-- generated: 1fe5256a6013
 NS.RegisterNamedMob(21724, {
     name = "Hawkbane",
     subtitle = "Saber cat",
@@ -2559,7 +2509,6 @@ NS.RegisterNamedMob(21724, {
     summary = [=[
         Hawkbane is a rare saber cat found at Skettis in Terokkar Forest. He was originally found inside the cave at Blackwind Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33912,
@@ -2573,7 +2522,7 @@ NS.RegisterNamedMob(21724, {
 -- === END: 21724 ===
 
 -- === ENTRY: 18460 ===
--- generated: c32fe0079c3c
+-- generated: d806a1b94080
 NS.RegisterNamedMob(18460, {
     name = "Lost Spirit",
     subtitle = "Named Creature",
@@ -2587,7 +2536,6 @@ NS.RegisterNamedMob(18460, {
     summary = [=[
         Lost Spirits are draenei and Broken ghosts found at the Bone Wastes, just west and south of Auchindoun in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32938,
@@ -2605,7 +2553,7 @@ NS.RegisterNamedMob(18460, {
 -- === END: 18460 ===
 
 -- === ENTRY: 22095 ===
--- generated: a98d523a7e5c
+-- generated: 689774ed18eb
 NS.RegisterNamedMob(22095, {
     name = "Infested Root-Walker",
     subtitle = "Treant",
@@ -2621,7 +2569,6 @@ NS.RegisterNamedMob(22095, {
     summary = [=[
         Infested Root-Walkers are treants found at the Bone Wastes in Terokkar Forest. They can be gathered with the herbalism skill upon death and can drop Unidentified Plant Parts, one of the only mobs outside of Zangarmarsh to do so.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39000,
@@ -2654,7 +2601,7 @@ NS.RegisterNamedMob(22095, {
 -- === END: 22095 ===
 
 -- === ENTRY: 22337 ===
--- generated: 50e12863f50a
+-- generated: d7ad0fb49cbe
 NS.RegisterNamedMob(22337, {
     name = "Malevolent Hatchling",
     subtitle = "Kaliri · Lithic",
@@ -2669,7 +2616,6 @@ NS.RegisterNamedMob(22337, {
         { "Status", "Killable" },
     },
     summary = [=[Malevolent Hatchlings are kaliri released from Cursed Eggs at Veil Lithic of Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36140,
@@ -2692,7 +2638,7 @@ NS.RegisterNamedMob(22337, {
 -- === END: 22337 ===
 
 -- === ENTRY: 21854 ===
--- generated: 4d35973593d1
+-- generated: 5a0885c09f0a
 NS.RegisterNamedMob(21854, {
     name = "Ironspine Petrifier",
     subtitle = "Basilisk",
@@ -2706,7 +2652,6 @@ NS.RegisterNamedMob(21854, {
         { "Status", "Killable" },
     },
     summary = [=[Ironspine Petrifiers are basilisks found in northern Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32905,
@@ -2729,7 +2674,7 @@ NS.RegisterNamedMob(21854, {
 -- === END: 21854 ===
 
 -- === ENTRY: 115661 ===
--- generated: 54bf21841c2e
+-- generated: 1b10fec49c3c
 NS.RegisterNamedMob(115661, {
     name = "Kal'okkar",
     subtitle = "Kaliri",
@@ -2743,7 +2688,6 @@ NS.RegisterNamedMob(115661, {
         { "Status", "Killable" },
     },
     summary = [=[Kal'okkar is a kaliri found at the Skethyl Mountains above Skettis in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -2764,7 +2708,7 @@ NS.RegisterNamedMob(115661, {
 -- === END: 115661 ===
 
 -- === ENTRY: 19847 ===
--- generated: 0c691d07f095
+-- generated: 01a48bb231cd
 NS.RegisterNamedMob(19847, {
     name = "Levixus",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2783,7 +2727,6 @@ NS.RegisterNamedMob(19847, {
 
         Levixus was born as one of the draenei; his father is Nitrin the Learned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -2857,7 +2800,7 @@ NS.RegisterNamedMob(22807, {
 -- === END: 22807 ===
 
 -- === ENTRY: 23066 ===
--- generated: 05e25683b22d
+-- generated: fec8cd340304
 NS.RegisterNamedMob(23066, {
     name = "Talonpriest Ishaal",
     subtitle = "Arakkoa",
@@ -2875,7 +2818,6 @@ NS.RegisterNamedMob(23066, {
 
         Killing Ishaal gives 10 Sha'tari Skyguard reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17843,
@@ -2925,7 +2867,7 @@ NS.RegisterNamedMob(23066, {
 -- === END: 23066 ===
 
 -- === ENTRY: 22381 ===
--- generated: 614744d6ad63
+-- generated: 2a29c86b9539
 NS.RegisterNamedMob(22381, {
     name = "Hathyss the Wicked",
     subtitle = "Shivarra · Burning Legion",
@@ -2942,7 +2884,6 @@ NS.RegisterNamedMob(22381, {
     summary = [=[
         Hathyss the Wicked is a shivarra found inside the Shadow Tomb at the Bone Wastes in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36541,
@@ -2967,7 +2908,7 @@ NS.RegisterNamedMob(22381, {
 -- === END: 22381 ===
 
 -- === ENTRY: 22388 ===
--- generated: cf37d7faf5cc
+-- generated: e712258ede1b
 NS.RegisterNamedMob(22388, {
     name = "Lithic Talonguard",
     subtitle = "Arakkoa · Lithic",
@@ -2982,7 +2923,6 @@ NS.RegisterNamedMob(22388, {
         { "Status", "Killable" },
     },
     summary = [=[Lithic Talonguards are arakkoa found at Veil Lithic in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -3000,7 +2940,7 @@ NS.RegisterNamedMob(22388, {
 -- === END: 22388 ===
 
 -- === ENTRY: 18533 ===
--- generated: 28778459f33b
+-- generated: bad8d3584571
 NS.RegisterNamedMob(18533, {
     name = "Luanga the Imprisoner",
     subtitle = "Arakkoa",
@@ -3018,7 +2958,6 @@ NS.RegisterNamedMob(18533, {
 
         The magical energies released during Skywing's transformation back into his true arakkoa form liberated Miniwing, a fledgling bird imprisoned by Luanga in order to power his fowl curse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32907,
@@ -3075,7 +3014,7 @@ NS.RegisterNamedMob(18533, {
 -- === END: 18533 ===
 
 -- === ENTRY: 22387 ===
--- generated: a9b139476857
+-- generated: 143a2bb3bbc2
 NS.RegisterNamedMob(22387, {
     name = "Lithic Oracle",
     subtitle = "Arakkoa · Lithic",
@@ -3090,7 +3029,6 @@ NS.RegisterNamedMob(22387, {
         { "Status", "Killable" },
     },
     summary = [=[Lithic Oracles are arakkoa found at Veil Lithic in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32907,
@@ -3134,7 +3072,7 @@ NS.RegisterNamedMob(22387, {
 -- === END: 22387 ===
 
 -- === ENTRY: 22038 ===
--- generated: 216323bb9712
+-- generated: ef8c0def6f31
 NS.RegisterNamedMob(22038, {
     name = "Hai'shulud",
     subtitle = "Bone worm",
@@ -3150,7 +3088,6 @@ NS.RegisterNamedMob(22038, {
     summary = [=[
         Hai'shulud is a bone worm summoned by using the Fumper after killing a Decrepit Clefthoof at the southeastern Bone Wastes in Terokkar Forest. He is known as .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32738,
@@ -3179,7 +3116,7 @@ NS.RegisterNamedMob(22038, {
 -- === END: 22038 ===
 
 -- === ENTRY: 23165 ===
--- generated: b489e93cac14
+-- generated: 2a1927691878
 NS.RegisterNamedMob(23165, {
     name = "Karrog",
     subtitle = "Colossus",
@@ -3197,7 +3134,6 @@ NS.RegisterNamedMob(23165, {
 
         Open a skull pile at one of the red summoning portals in Skettis. If you have 10 Time-Lost Scrolls then you will be presented with a list of names. Select "Karrog". The scrolls will be expended and Karrog will appear in a flash of lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40416,
@@ -3243,7 +3179,7 @@ NS.RegisterNamedMob(23165, {
 -- === END: 23165 ===
 
 -- === ENTRY: 18686 ===
--- generated: a1af415fc7e6
+-- generated: 2109c8d842be
 NS.RegisterNamedMob(18686, {
     name = "Doomsayer Jurim",
     subtitle = "Draenei",
@@ -3259,7 +3195,6 @@ NS.RegisterNamedMob(18686, {
     summary = [=[
         Doomsayer Jurim is a rare draenei who wanders the roads around northern Terokkar Forest, usually around Tuurem and the Cenarion Thicket.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39212,
@@ -3312,7 +3247,7 @@ NS.RegisterNamedMob(18686, {
 -- === END: 18686 ===
 
 -- === ENTRY: 22482 ===
--- generated: f361d3a3e6f2
+-- generated: c7856e1f2613
 NS.RegisterNamedMob(22482, {
     name = "Mature Bone Sifter",
     subtitle = "Bone worm",
@@ -3328,7 +3263,6 @@ NS.RegisterNamedMob(22482, {
     summary = [=[
         Mature Bone Sifters are bone worms found at the Bone Wastes in Terokkar Forest. They have a chance to spawn upon using Fumper (2) during Fumping.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32738,
@@ -3351,7 +3285,7 @@ NS.RegisterNamedMob(22482, {
 -- === END: 22482 ===
 
 -- === ENTRY: 23051 ===
--- generated: 43d7f27c9413
+-- generated: 88ab1cf2d3b6
 NS.RegisterNamedMob(23051, {
     name = "Monstrous Kaliri",
     subtitle = "Kaliri",
@@ -3367,7 +3301,6 @@ NS.RegisterNamedMob(23051, {
     summary = [=[
         Monstrous Kaliri are huge kaliri bred by the arakkoa. These huge avians are bred within the bounds of Skettis itself, and are often seen patrolling the skies above the city. The Sha'tari Skyguard regularly sends daring fliers to bomb the monstrous kaliri eggs before they can hatch, thus preventing the possibility of losing any more of their numbers to them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31553,
@@ -3405,7 +3338,7 @@ NS.RegisterNamedMob(23051, {
 -- === END: 23051 ===
 
 -- === ENTRY: 16519 ===
--- generated: 3a719e979bd6
+-- generated: 7c911371f641
 NS.RegisterNamedMob(16519, {
     name = "Shadowy Executioner",
     subtitle = "Shadow Council",
@@ -3420,7 +3353,6 @@ NS.RegisterNamedMob(16519, {
     summary = [=[
         Shadowy Executioners are humans, orcs, and jungle trolls found at Grangol'var Village in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77720,
@@ -3454,7 +3386,7 @@ NS.RegisterNamedMob(16519, {
 -- === END: 16519 ===
 
 -- === ENTRY: 18455 ===
--- generated: bbc3f8c215e7
+-- generated: 0dfd994c0141
 NS.RegisterNamedMob(18455, {
     name = "Shalassi Oracle",
     subtitle = "Arakkoa · Shalassi",
@@ -3469,7 +3401,6 @@ NS.RegisterNamedMob(18455, {
         { "Status", "Killable" },
     },
     summary = [=[Shalassi Oracles are arakkoa found at Veil Shalas in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32907,
@@ -3513,7 +3444,7 @@ NS.RegisterNamedMob(18455, {
 -- === END: 18455 ===
 
 -- === ENTRY: 17088 ===
--- generated: 867ee2a81123
+-- generated: 406a75d7acf2
 NS.RegisterNamedMob(17088, {
     name = "Shadowy Summoner",
     subtitle = "Shadow Council",
@@ -3528,7 +3459,6 @@ NS.RegisterNamedMob(17088, {
     summary = [=[
         Shadowy Summoners are members of the Shadow Council found at Grangol'var Village in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13878,
@@ -3572,7 +3502,7 @@ NS.RegisterNamedMob(17088, {
 -- === END: 17088 ===
 
 -- === ENTRY: 22452 ===
--- generated: ac0f153e81be
+-- generated: 74e22d2713b9
 NS.RegisterNamedMob(22452, {
     name = "Reanimated Exarch",
     subtitle = "Draenei · Auchenai, Council of Exarchs",
@@ -3589,7 +3519,6 @@ NS.RegisterNamedMob(22452, {
     summary = [=[
         The Reanimated Exarch is a draenei ghost summoned when using the Auchenai Coffin at Auchindoun in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8258,
@@ -3621,7 +3550,7 @@ NS.RegisterNamedMob(22452, {
 -- === END: 22452 ===
 
 -- === ENTRY: 21200 ===
--- generated: e1d2db0ea118
+-- generated: 2589e5bda0ed
 NS.RegisterNamedMob(21200, {
     name = "Screeching Spirit",
     subtitle = "Arakkoa · Rhaze",
@@ -3636,7 +3565,6 @@ NS.RegisterNamedMob(21200, {
         { "Status", "Killable" },
     },
     summary = [=[Screeching Spirits are arakkoa ghosts found at Veil Rhaze in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16588,
@@ -3664,7 +3592,7 @@ NS.RegisterNamedMob(21200, {
 -- === END: 21200 ===
 
 -- === ENTRY: 18685 ===
--- generated: a224808828ba
+-- generated: baca15c3acba
 NS.RegisterNamedMob(18685, {
     name = "Okrek",
     subtitle = "Arakkoa",
@@ -3678,7 +3606,6 @@ NS.RegisterNamedMob(18685, {
         { "Status", "Killable" },
     },
     summary = [=[Okrek is a rare arakkoa found in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13787,
@@ -3732,7 +3659,7 @@ NS.RegisterNamedMob(18685, {
 -- === END: 18685 ===
 
 -- === ENTRY: 24922 ===
--- generated: d9538643639a
+-- generated: cd6771c37645
 NS.RegisterNamedMob(24922, {
     name = "Razorthorn Ravager",
     subtitle = "Ravager · Razorthorn flayers",
@@ -3749,7 +3676,6 @@ NS.RegisterNamedMob(24922, {
     summary = [=[
         Razorthorn Ravagers are ravagers found on the Razorthorn Rise in Terokkar Forest along with Razorthorn Flayers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44935,
@@ -3790,7 +3716,7 @@ NS.RegisterNamedMob(24922, {
 -- === END: 24922 ===
 
 -- === ENTRY: 22307 ===
--- generated: 8d1d8cc2f718
+-- generated: 761bf86674ae
 NS.RegisterNamedMob(22307, {
     name = "Rotting Forest-Rager",
     subtitle = "Draenor ancient",
@@ -3810,7 +3736,6 @@ NS.RegisterNamedMob(22307, {
 
         They can be gathered with the herbalism skill upon death, and can drop Unidentified Plant Parts, one of the only mobs outside of Zangarmarsh to do so.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15548,
@@ -3899,7 +3824,7 @@ NS.RegisterNamedMob(22483, {
 -- === END: 22483 ===
 
 -- === ENTRY: 24920 ===
--- generated: 71d67c805561
+-- generated: d8669f1b0a2a
 NS.RegisterNamedMob(24920, {
     name = "Razorthorn Flayer",
     subtitle = "Rock flayer · Razorthorn flayers",
@@ -3916,7 +3841,6 @@ NS.RegisterNamedMob(24920, {
     summary = [=[
         Razorthorn Flayers are rock flayers found patrolling on the Razorthorn Rise in Terokkar Forest along with Razorthorn Ravagers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33896,
@@ -3951,7 +3875,7 @@ NS.RegisterNamedMob(24920, {
 -- === END: 24920 ===
 
 -- === ENTRY: 18719 ===
--- generated: 250fdd43d616
+-- generated: cdb02311e2fc
 NS.RegisterNamedMob(18719, {
     name = "Shadowy Advisor",
     subtitle = "Shadow Council",
@@ -3966,7 +3890,6 @@ NS.RegisterNamedMob(18719, {
     summary = [=[
         The Shadowy Advisor is one of the three Shadow Council members at the Grangol'var Village in Terokkar Forest who need to be questioned for Who Are They?. They are found talking with Shadowmaster Grieve inside the barracks about how to hide their local operations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -3984,7 +3907,7 @@ NS.RegisterNamedMob(18719, {
 -- === END: 18719 ===
 
 -- === ENTRY: 18438 ===
--- generated: 0165e6c6ebf5
+-- generated: 8c6cfa45eb3d
 NS.RegisterNamedMob(18438, {
     name = "Naphthal'ar",
     subtitle = "Moth",
@@ -3998,7 +3921,6 @@ NS.RegisterNamedMob(18438, {
         { "Status", "Killable" },
     },
     summary = [=[Naphthal'ar is a moth found at the top of the tower at the Cenarion Thicket in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32913,
@@ -4021,7 +3943,7 @@ NS.RegisterNamedMob(18438, {
 -- === END: 18438 ===
 
 -- === ENTRY: 18469 ===
--- generated: 74655bb46ef3
+-- generated: efde65e63d5c
 NS.RegisterNamedMob(18469, {
     name = "Royal Teromoth",
     subtitle = "Moth",
@@ -4037,7 +3959,6 @@ NS.RegisterNamedMob(18469, {
     summary = [=[
         Royal Teromoths are moths found in Terokkar Forest, just south of Shattrath City and in the northeast part of the zone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32904,
@@ -4060,7 +3981,7 @@ NS.RegisterNamedMob(18469, {
 -- === END: 18469 ===
 
 -- === ENTRY: 22100 ===
--- generated: 433b8c27b58a
+-- generated: 04215dbe19d4
 NS.RegisterNamedMob(22100, {
     name = "Scorpid Bonecrawler",
     subtitle = "Scorpid",
@@ -4076,7 +3997,6 @@ NS.RegisterNamedMob(22100, {
     summary = [=[
         Scorpid Bonecrawlers are scorpids found at the western and northern parts of the Bone Wastes in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33962,
@@ -4097,7 +4017,7 @@ NS.RegisterNamedMob(22100, {
 -- === END: 22100 ===
 
 -- === ENTRY: 18475 ===
--- generated: cab19bd246f6
+-- generated: daa02d86c398
 NS.RegisterNamedMob(18475, {
     name = "Mug'gok",
     subtitle = "Ogre",
@@ -4113,7 +4033,6 @@ NS.RegisterNamedMob(18475, {
     summary = [=[
         Mug'gok is an ogre found wandering back and forth between the Bleeding Hollow Ruins and Veil Lithic in Terokkar Forest. He drops no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31994,
@@ -4140,7 +4059,7 @@ NS.RegisterNamedMob(18475, {
 -- === END: 18475 ===
 
 -- === ENTRY: 210584 ===
--- generated: 491445cdcc12
+-- generated: 7c33d4c418e0
 NS.RegisterNamedMob(210584, {
     name = "Memory of Death (Terokkar Forest)",
     subtitle = "Projection",
@@ -4157,7 +4076,6 @@ NS.RegisterNamedMob(210584, {
     summary = [=[
         Memories of Death are projections of Durotan and Nightstalker found at Auchindoun in Terokkar Forest as part of the draenei heritage questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432432,
@@ -4189,7 +4107,7 @@ NS.RegisterNamedMob(210584, {
 -- === END: 210584 ===
 
 -- === ENTRY: 18718 ===
--- generated: 5c665b95cf6c
+-- generated: 76506f74722f
 NS.RegisterNamedMob(18718, {
     name = "Shadowy Hunter",
     subtitle = "Shadow Council",
@@ -4204,7 +4122,6 @@ NS.RegisterNamedMob(18718, {
     summary = [=[
         Shadowy Hunters are members of the Shadow Council found at Grangol'var Village in Terokkar Forest. They can see through the disguise used during Who Are They?.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32915,
@@ -4227,7 +4144,7 @@ NS.RegisterNamedMob(18718, {
 -- === END: 18718 ===
 
 -- === ENTRY: 21324 ===
--- generated: 481589e1227a
+-- generated: c14b751bd76c
 NS.RegisterNamedMob(21324, {
     name = "Spirit Raven",
     subtitle = "Ghost",
@@ -4241,7 +4158,6 @@ NS.RegisterNamedMob(21324, {
         { "Status", "Killable" },
     },
     summary = [=[Spirit Raven are undead ravens found at Veil Rhaze in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38254,
@@ -4285,7 +4201,7 @@ NS.RegisterNamedMob(6412, {
 -- === END: 6412 ===
 
 -- === ENTRY: 22199 ===
--- generated: fd85ecef1e5b
+-- generated: c80a0fdde14e
 NS.RegisterNamedMob(22199, {
     name = "Slaag",
     subtitle = "Gronn",
@@ -4301,7 +4217,6 @@ NS.RegisterNamedMob(22199, {
     summary = [=[
         The gronn Slaag is one of the seven sons of Gruul the Dragonkiller. He exiled himself from the Blade's Edge Mountains and took control of the Gordunni ogres that reside in the Barrier Hills just outside of Shattrath City. He is one of the three Gronn who Mog'dorg the Wizened asks adventurers to kill.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41982,
@@ -4324,7 +4239,7 @@ NS.RegisterNamedMob(22199, {
 -- === END: 22199 ===
 
 -- === ENTRY: 21650 ===
--- generated: 2fb494cc58a1
+-- generated: 7ace72ac057d
 NS.RegisterNamedMob(21650, {
     name = "Skettis Talonite",
     subtitle = "Arakkoa",
@@ -4338,7 +4253,6 @@ NS.RegisterNamedMob(21650, {
         { "Status", "Killable" },
     },
     summary = [=[Skettis Talonites are arakkoa found at Skettis in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11428,
@@ -4361,7 +4275,7 @@ NS.RegisterNamedMob(21650, {
 -- === END: 21650 ===
 
 -- === ENTRY: 18453 ===
--- generated: 780664186c38
+-- generated: e3f12d447068
 NS.RegisterNamedMob(18453, {
     name = "Skithian Windripper",
     subtitle = "Arakkoa · Skithian",
@@ -4376,7 +4290,6 @@ NS.RegisterNamedMob(18453, {
         { "Status", "Killable" },
     },
     summary = [=[Skithian Windrippers are arakkoa found at Veil Skith in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32907,
@@ -4418,7 +4331,7 @@ NS.RegisterNamedMob(18453, {
 -- === END: 18453 ===
 
 -- === ENTRY: 18454 ===
--- generated: 285bb298935c
+-- generated: 28aff2ebbf4d
 NS.RegisterNamedMob(18454, {
     name = "Shalassi Talonguard",
     subtitle = "Arakkoa · Shalassi",
@@ -4433,7 +4346,6 @@ NS.RegisterNamedMob(18454, {
         { "Status", "Killable" },
     },
     summary = [=[Shalassi Talonguards are arakkoa found at Veil Shalas in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -4447,7 +4359,7 @@ NS.RegisterNamedMob(18454, {
 -- === END: 18454 ===
 
 -- === ENTRY: 21649 ===
--- generated: 631a19e4fcd0
+-- generated: 627df20656ae
 NS.RegisterNamedMob(21649, {
     name = "Skettis Windwalker",
     subtitle = "Arakkoa",
@@ -4461,7 +4373,6 @@ NS.RegisterNamedMob(21649, {
         { "Status", "Killable" },
     },
     summary = [=[Skettis Windwalkers are arakkoa found at Skettis in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -4493,7 +4404,7 @@ NS.RegisterNamedMob(21649, {
 -- === END: 21649 ===
 
 -- === ENTRY: 18451 ===
--- generated: ef993ee1dd82
+-- generated: 2f130bc6a9cd
 NS.RegisterNamedMob(18451, {
     name = "Shienor Wing Guard",
     subtitle = "Arakkoa · Shienor",
@@ -4508,7 +4419,6 @@ NS.RegisterNamedMob(18451, {
         { "Status", "Killable" },
     },
     summary = [=[Shienor Wing Guards are arakkoa found at Veil Reskk and Veil Shienor in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -4552,7 +4462,7 @@ NS.RegisterNamedMob(17467, {
 -- === END: 17467 ===
 
 -- === ENTRY: 21728 ===
--- generated: f6afbfef956e
+-- generated: 8b6048dbac1c
 NS.RegisterNamedMob(21728, {
     name = "Skettis Surger",
     subtitle = "Water elemental",
@@ -4568,7 +4478,6 @@ NS.RegisterNamedMob(21728, {
     summary = [=[
         Skettis Surgers are water elementals found primarily in Blackwind Lake in Terokkar Forest. They can also be found up through Blackwind Valley and Skethyl Mountains, following along the river.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -4589,7 +4498,7 @@ NS.RegisterNamedMob(21728, {
 -- === END: 21728 ===
 
 -- === ENTRY: 21804 ===
--- generated: a63c2aac46ba
+-- generated: d750cd459729
 NS.RegisterNamedMob(21804, {
     name = "Skettis Kaliri",
     subtitle = "Kaliri",
@@ -4603,7 +4512,6 @@ NS.RegisterNamedMob(21804, {
         { "Status", "Killable" },
     },
     summary = [=[Skettis Kaliri are kaliri found flying around Skettis in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5708,
@@ -4648,7 +4556,7 @@ NS.RegisterNamedMob(18750, {
 -- === END: 18750 ===
 
 -- === ENTRY: 18450 ===
--- generated: effdf9e22a6e
+-- generated: e8d10d17fa07
 NS.RegisterNamedMob(18450, {
     name = "Shienor Sorcerer",
     subtitle = "Arakkoa · Shienor",
@@ -4663,7 +4571,6 @@ NS.RegisterNamedMob(18450, {
         { "Status", "Killable" },
     },
     summary = [=[Shienor Sorcerers are arakkoa found at Veil Reskk and Veil Shienor in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32907,
@@ -4739,7 +4646,7 @@ NS.RegisterNamedMob(18449, {
 -- === END: 18449 ===
 
 -- === ENTRY: 18452 ===
--- generated: eaf31d4b1c77
+-- generated: 2e75ae6976a9
 NS.RegisterNamedMob(18452, {
     name = "Skithian Dreadhawk",
     subtitle = "Arakkoa · Skithian",
@@ -4756,7 +4663,6 @@ NS.RegisterNamedMob(18452, {
     summary = [=[
         Skithian Dreadhawks are arakkoa found at Veil Skith in Terokkar Forest. They also occasionally spawn from the cocoons at Netherweb Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10277,
@@ -4786,7 +4692,7 @@ NS.RegisterNamedMob(18452, {
 -- === END: 18452 ===
 
 -- === ENTRY: 21911 ===
--- generated: 77dc0be42390
+-- generated: d08748f4e7fb
 NS.RegisterNamedMob(21911, {
     name = "Skettis Soulcaller",
     subtitle = "Arakkoa",
@@ -4800,7 +4706,6 @@ NS.RegisterNamedMob(21911, {
         { "Status", "Killable" },
     },
     summary = [=[Skettis Soulcallers are arakkoa found at Skettis in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5137,
@@ -4830,7 +4735,7 @@ NS.RegisterNamedMob(21911, {
 -- === END: 21911 ===
 
 -- === ENTRY: 23067 ===
--- generated: 7bbbd169aa09
+-- generated: d6d04ddc7eb5
 NS.RegisterNamedMob(23067, {
     name = "Talonpriest Skizzik",
     subtitle = "Arakkoa",
@@ -4846,7 +4751,6 @@ NS.RegisterNamedMob(23067, {
     summary = [=[
         Talonpriest Skizzik is an arakkoa ghost found at Skettis in Terokkar Forest. Talonpriest Skizzik can only be seen and engaged in combat while under the effects of an Elixir of Shadows, obtainable from the quest World of Shadows (quest) and the repeatable quest More Shadow Dust.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17165,
@@ -4888,7 +4792,7 @@ NS.RegisterNamedMob(23067, {
 -- === END: 23067 ===
 
 -- === ENTRY: 21644 ===
--- generated: ecae547d0d82
+-- generated: b6f2603fd864
 NS.RegisterNamedMob(21644, {
     name = "Skettis Wing Guard",
     subtitle = "Arakkoa",
@@ -4902,7 +4806,6 @@ NS.RegisterNamedMob(21644, {
         { "Status", "Killable" },
     },
     summary = [=[Skettis Wing Guards are arakkoa found at Skettis in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -4950,7 +4853,7 @@ NS.RegisterNamedMob(21644, {
 -- === END: 21644 ===
 
 -- === ENTRY: 21515 ===
--- generated: 49d32e16e2ee
+-- generated: 25291f6d29e2
 NS.RegisterNamedMob(21515, {
     name = "Trachela",
     subtitle = "Vulture",
@@ -4968,7 +4871,6 @@ NS.RegisterNamedMob(21515, {
 
         Unlike the other carrion birds in the area, Trachela has white plumage with black highlights, giving her a unique appearance. She is tameable by hunters. She is also immune to most crowd control and is immune to frost traps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32903,
@@ -4986,7 +4888,7 @@ NS.RegisterNamedMob(21515, {
 -- === END: 21515 ===
 
 -- === ENTRY: 18648 ===
--- generated: c5982f9e47fc
+-- generated: 8617bf7e3c53
 NS.RegisterNamedMob(18648, {
     name = "Stonegazer",
     subtitle = "Basilisk",
@@ -5000,7 +4902,6 @@ NS.RegisterNamedMob(18648, {
         { "Status", "Killable" },
     },
     summary = [=[Stonegazer is a basilisk found along the edge of Terokkar Forest, northwest of Firewing Point.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32905,
@@ -5022,7 +4923,7 @@ NS.RegisterNamedMob(18648, {
 -- === END: 18648 ===
 
 -- === ENTRY: 21763 ===
--- generated: 16eb13209d8d
+-- generated: c5c83c1c9be5
 NS.RegisterNamedMob(21763, {
     name = "Time-Lost Skettis Worshipper",
     subtitle = "Arakkoa",
@@ -5036,7 +4937,6 @@ NS.RegisterNamedMob(21763, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Skettis Worshippers are arakkoa ghosts located in Skettis in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38167,
@@ -5054,7 +4954,7 @@ NS.RegisterNamedMob(21763, {
 -- === END: 21763 ===
 
 -- === ENTRY: 18707 ===
--- generated: c58d8c00e6a2
+-- generated: cac02312a22b
 NS.RegisterNamedMob(18707, {
     name = "Torgos",
     subtitle = "Vulture",
@@ -5070,7 +4970,6 @@ NS.RegisterNamedMob(18707, {
     summary = [=[
         Torgos is a two-headed vulture and the lord of the Outland carrion birds. He can be seen flying through the air high above the Bone Wastes in Terokkar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32903,
@@ -5128,7 +5027,7 @@ NS.RegisterNamedMob(21636, {
 -- === END: 21636 ===
 
 -- === ENTRY: 21651 ===
--- generated: d49051ba15f6
+-- generated: 713bc469925a
 NS.RegisterNamedMob(21651, {
     name = "Time-Lost Skettis Reaver",
     subtitle = "Arakkoa",
@@ -5142,7 +5041,6 @@ NS.RegisterNamedMob(21651, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Skettis Reavers are arakkoa ghosts located in Skettis in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42247,
@@ -5170,7 +5068,7 @@ NS.RegisterNamedMob(21651, {
 -- === END: 21651 ===
 
 -- === ENTRY: 18477 ===
--- generated: 09e82b85d717
+-- generated: 082379f76a2a
 NS.RegisterNamedMob(18477, {
     name = "Timber Worg Alpha",
     subtitle = "Wolf",
@@ -5186,7 +5084,6 @@ NS.RegisterNamedMob(18477, {
     summary = [=[
         Timber Worg Alphas are worgs located in Terokkar Forest, primarily south of Shattrath City and between Tuurem, Firewing Point, and Bonechewer Ruins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3149,
@@ -5245,7 +5142,7 @@ NS.RegisterNamedMob(22441, {
 -- === END: 22441 ===
 
 -- === ENTRY: 18457 ===
--- generated: 26c4fddbd5b6
+-- generated: 804c570d9e15
 NS.RegisterNamedMob(18457, {
     name = "Tuurem Hunter",
     subtitle = "Lost One · Tuurem",
@@ -5260,7 +5157,6 @@ NS.RegisterNamedMob(18457, {
         { "Status", "Killable" },
     },
     summary = [=[Tuurem Hunters are Lost Ones found in Tuurem in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -5278,7 +5174,7 @@ NS.RegisterNamedMob(18457, {
 -- === END: 18457 ===
 
 -- === ENTRY: 18476 ===
--- generated: 56679df5c80f
+-- generated: e412fb422f63
 NS.RegisterNamedMob(18476, {
     name = "Timber Worg",
     subtitle = "Wolf",
@@ -5292,7 +5188,6 @@ NS.RegisterNamedMob(18476, {
         { "Status", "Killable" },
     },
     summary = [=[Timber Worgs are worgs located in Terokkar Forest, found primarily southeast of Shattrath City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32918,
@@ -5325,7 +5220,7 @@ NS.RegisterNamedMob(18476, {
 -- === END: 18476 ===
 
 -- === ENTRY: 18262 ===
--- generated: f97c4490584d
+-- generated: dab4bc3a81fc
 NS.RegisterNamedMob(18262, {
     name = "Unkor the Ruthless",
     subtitle = "Ogre mage · Boulderfist clan",
@@ -5342,7 +5237,6 @@ NS.RegisterNamedMob(18262, {
     summary = [=[
         Unkor the Ruthless is an ogre located in the center of Bleeding Hollow Ruins in Terokkar Forest. He is found with a pair of Boulderfist Invaders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2676,
@@ -5419,7 +5313,7 @@ NS.RegisterNamedMob(21430, {
 -- === END: 21430 ===
 
 -- === ENTRY: 21787 ===
--- generated: 29b72ea06cb2
+-- generated: 7b03c834415b
 NS.RegisterNamedMob(21787, {
     name = "Time-Lost Skettis High Priest",
     subtitle = "Arakkoa · Skettis",
@@ -5436,7 +5330,6 @@ NS.RegisterNamedMob(21787, {
     summary = [=[
         Time-Lost Skettis High Priests are arakkoa ghosts located in Skettis in Terokkar Forest. They are invisible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42420,
@@ -5471,7 +5364,7 @@ NS.RegisterNamedMob(21787, {
 -- === END: 21787 ===
 
 -- === ENTRY: 23029 ===
--- generated: 7a4df978b5b7
+-- generated: 01f78a17025a
 NS.RegisterNamedMob(23029, {
     name = "Talonsworn Forest-Rager",
     subtitle = "Draenor ancient",
@@ -5485,7 +5378,6 @@ NS.RegisterNamedMob(23029, {
         { "Status", "Killable" },
     },
     summary = [=[Talonsworn Forest-Ragers are Draenor ancients located in Skettis deep in the Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15548,
@@ -5532,7 +5424,7 @@ NS.RegisterNamedMob(18456, {
 -- === END: 18456 ===
 
 -- === ENTRY: 20682 ===
--- generated: ee23caf90805
+-- generated: 73afcf5b2d32
 NS.RegisterNamedMob(20682, {
     name = "Terokkarantula",
     subtitle = "Spider",
@@ -5550,7 +5442,6 @@ NS.RegisterNamedMob(20682, {
 
         Vindicator Haylen wants Terokkarantula dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25809,
@@ -5573,7 +5464,7 @@ NS.RegisterNamedMob(20682, {
 -- === END: 20682 ===
 
 -- === ENTRY: 23162 ===
--- generated: 95ff992fcc23
+-- generated: d9cb3a0b4c16
 NS.RegisterNamedMob(23162, {
     name = "Vakkiz the Windrager",
     subtitle = "Wind serpent",
@@ -5590,7 +5481,6 @@ NS.RegisterNamedMob(23162, {
     summary = [=[
         Vakkiz the Windrager is one of four descendants of Terokk's ancient enemies who are being held by the Skettis talonpriests. You learn of their existence from a tome named Adversarial Bloodlines. At 40% HP, Vakkiz morphs into a skeletal wind serpent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40420,
@@ -5623,7 +5513,7 @@ NS.RegisterNamedMob(23162, {
 -- === END: 23162 ===
 
 -- === ENTRY: 18468 ===
--- generated: ca1e5fa02c84
+-- generated: c06a2094c144
 NS.RegisterNamedMob(18468, {
     name = "Teromoth",
     subtitle = "Moth",
@@ -5637,7 +5527,6 @@ NS.RegisterNamedMob(18468, {
         { "Status", "Killable" },
     },
     summary = [=[Teromoths are moths found in the south of Cenarion Thicket in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32904,
@@ -5655,7 +5544,7 @@ NS.RegisterNamedMob(18468, {
 -- === END: 18468 ===
 
 -- === ENTRY: 212100 ===
--- generated: d5e11f46665f
+-- generated: 82b57dd53372
 NS.RegisterNamedMob(212100, {
     name = "Unstable Draenite",
     subtitle = "Crystal elemental",
@@ -5671,7 +5560,6 @@ NS.RegisterNamedMob(212100, {
     summary = [=[
         Unstable Draenites are crystal elementals that appear after interacting with Draenite Crates in Terokkar Forest during Rush Order.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432364,
@@ -5685,7 +5573,7 @@ NS.RegisterNamedMob(212100, {
 -- === END: 212100 ===
 
 -- === ENTRY: 17142 ===
--- generated: 10a8e8582f24
+-- generated: ce254dee68ae
 NS.RegisterNamedMob(17142, {
     name = "Wrekt Warrior",
     subtitle = "Broken · Wrekt",
@@ -5700,7 +5588,6 @@ NS.RegisterNamedMob(17142, {
         { "Status", "Killable" },
     },
     summary = [=[Wrekt Warriors are Broken located at Tuurem in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -5724,7 +5611,7 @@ NS.RegisterNamedMob(17142, {
 -- === END: 17142 ===
 
 -- === ENTRY: 18554 ===
--- generated: d99306657c10
+-- generated: 91ffc7bf2c2f
 NS.RegisterNamedMob(18554, {
     name = "Sharth Voldoun",
     subtitle = "Blood elf · Firewing",
@@ -5739,7 +5626,6 @@ NS.RegisterNamedMob(18554, {
         { "Status", "Deceased (lore), Killable (WoW)" },
     },
     summary = [=[Sharth Voldoun is the Blood Knight leader of Kael'thas' forces at Firewing Point.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32917,
@@ -5783,7 +5669,7 @@ NS.RegisterNamedMob(18554, {
 -- === END: 18554 ===
 
 -- === ENTRY: 18437 ===
--- generated: 473935ba6b56
+-- generated: 89e678168d98
 NS.RegisterNamedMob(18437, {
     name = "Vicious Teromoth",
     subtitle = "Moth",
@@ -5796,7 +5682,6 @@ NS.RegisterNamedMob(18437, {
         { "Location", "Cenarion Thicket, Terokkar Forest" },
     },
     summary = [=[Vicious Teromoths are moths found in the Cenarion Thicket in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32913,
@@ -5847,7 +5732,7 @@ NS.RegisterNamedMob(18595, {
 -- === END: 18595 ===
 
 -- === ENTRY: 23068 ===
--- generated: 4d0298f86a18
+-- generated: fc2d66b2e562
 NS.RegisterNamedMob(23068, {
     name = "Talonpriest Zellek",
     subtitle = "Arakkoa",
@@ -5865,7 +5750,6 @@ NS.RegisterNamedMob(23068, {
 
         He can only be fought under the effects of Elixir of Shadows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17173,
@@ -5917,7 +5801,7 @@ NS.RegisterNamedMob("warpstalker_hatchling", {
 -- === END: warpstalker_hatchling ===
 
 -- === ENTRY: 17143 ===
--- generated: 699b56ba7193
+-- generated: 9e1705904c44
 NS.RegisterNamedMob(17143, {
     name = "Wrekt Seer",
     subtitle = "Broken · Wrekt",
@@ -5932,7 +5816,6 @@ NS.RegisterNamedMob(17143, {
         { "Status", "Killable" },
     },
     summary = [=[Wrekt Seers are Broken found in Tuurem in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11642,
@@ -5979,7 +5862,7 @@ NS.RegisterNamedMob(22419, {
 -- === END: 22419 ===
 
 -- === ENTRY: 18464 ===
--- generated: cd03dc0ca271
+-- generated: 09e5f37c86aa
 NS.RegisterNamedMob(18464, {
     name = "Warp Stalker (Terokkar Forest)",
     subtitle = "Warp stalker",
@@ -5993,7 +5876,6 @@ NS.RegisterNamedMob(18464, {
         { "Status", "Killable" },
     },
     summary = [=[Warp Stalkers are warp stalkers located in several areas of western and eastern Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32939,
@@ -6021,7 +5903,7 @@ NS.RegisterNamedMob(18464, {
 -- === END: 18464 ===
 
 -- === ENTRY: 18465 ===
--- generated: fb5646ded638
+-- generated: c84dee04e5c4
 NS.RegisterNamedMob(18465, {
     name = "Warp Hunter",
     subtitle = "Warp stalker",
@@ -6035,7 +5917,6 @@ NS.RegisterNamedMob(18465, {
         { "Status", "Killable" },
     },
     summary = [=[Warp Hunters are warp stalkers found in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32939,
@@ -6063,7 +5944,7 @@ NS.RegisterNamedMob(18465, {
 -- === END: 18465 ===
 
 -- === ENTRY: 22045 ===
--- generated: 867dc5c9ac6e
+-- generated: 62a32876bced
 NS.RegisterNamedMob(22045, {
     name = "Vengeful Husk",
     subtitle = "Zombie",
@@ -6077,7 +5958,6 @@ NS.RegisterNamedMob(22045, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Husks are zombies located at the Derelict Caravan in Terokkar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38621,

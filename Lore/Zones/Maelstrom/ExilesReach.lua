@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 153964 ===
--- generated: 66db09d13580
+-- generated: dd5cae04177c
 NS.RegisterNamedMob(153964, {
     name = "Bloodbeak (Exile's Reach)",
     subtitle = "Roc · Darkmaul",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(153964, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodbeak is a roc located at the Harpy Roost in Exile's Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317561,
@@ -58,7 +57,7 @@ NS.RegisterNamedMob(167351, {
 -- === END: 167351 ===
 
 -- === ENTRY: 163031 ===
--- generated: 82c6cf18cc2e
+-- generated: a9f24265cb27
 NS.RegisterNamedMob(163031, {
     name = "Gutgruk the Tough",
     subtitle = "Ogre · Darkmaul",
@@ -76,7 +75,6 @@ NS.RegisterNamedMob(163031, {
     summary = [=[
         Gutgruk the Tough is an ogre who patrols near the Darkmaul Bridge on Exile's Reach. He kidnapped part of the Alliance or Horde's first expedition to the island, and he intends to capture the second expedition as well. Coulston Nereus or Drizza Sidestabber intended to use poison to kill him, but they were killed themselves before they could do so.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317209,
@@ -99,7 +97,7 @@ NS.RegisterNamedMob(163031, {
 -- === END: 163031 ===
 
 -- === ENTRY: 160433 ===
--- generated: bfcfc600b2ba
+-- generated: 76c665c27601
 NS.RegisterNamedMob(160433, {
     name = "Barrow Spiderling",
     subtitle = "Spider",
@@ -112,7 +110,6 @@ NS.RegisterNamedMob(160433, {
         { "Location", "Ogre Ruins; Hrun's Barrow, Exile's Reach" },
     },
     summary = [=[Barrow Spiderlings are spiders located in Hrun's Barrow in Exile's Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316915,
@@ -155,7 +152,7 @@ NS.RegisterNamedMob("combat_dummy", {
 -- === END: combat_dummy ===
 
 -- === ENTRY: 155192 ===
--- generated: 04d4dc84de86
+-- generated: 9204f51ab79a
 NS.RegisterNamedMob(155192, {
     name = "Harpy Ambusher",
     subtitle = "Harpy · Darkmaul",
@@ -172,7 +169,6 @@ NS.RegisterNamedMob(155192, {
     summary = [=[
         Harpy Ambushers are harpies located at the Harpy Roost in Exile's Reach. They spawn during The Rescue of Meredy Huntswell / The Rescue of Herbert Gloomburst.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317077,
@@ -190,7 +186,7 @@ NS.RegisterNamedMob(155192, {
 -- === END: 155192 ===
 
 -- === ENTRY: 151091 ===
--- generated: 135ed77dc0fc
+-- generated: d148e1185a2b
 NS.RegisterNamedMob(151091, {
     name = "Geolord Grek'og",
     subtitle = "Quilboar · Exile's Reach quilboar",
@@ -207,7 +203,6 @@ NS.RegisterNamedMob(151091, {
     summary = [=[
         Geolord Grek'og is a quilboar located at the Quilboar Briarpatch in Exile's Reach. He is conducting a necromantic ritual on Lindie Springstock and Cork Fizzlepop.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270453,
@@ -234,7 +229,7 @@ NS.RegisterNamedMob(151091, {
 -- === END: 151091 ===
 
 -- === ENTRY: 156676 ===
--- generated: 3b48c1267a2a
+-- generated: 28a9355e8744
 NS.RegisterNamedMob(156676, {
     name = "Gork the Basher",
     subtitle = "Ogre · Darkmaul",
@@ -251,7 +246,6 @@ NS.RegisterNamedMob(156676, {
     summary = [=[
         Gork the Basher is a rare ogre located at the Quilboar Briarpatch on Exile's Reach. He oversees the quilboar tribe on behalf of Gor'groth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276991,
@@ -296,7 +290,7 @@ NS.RegisterNamedMob(156676, {
 -- === END: 156676 ===
 
 -- === ENTRY: 154145 ===
--- generated: 3c37eb4f2a21
+-- generated: 86311147fe78
 NS.RegisterNamedMob(154145, {
     name = "Grunk",
     subtitle = "Ogre · Darkmaul",
@@ -314,7 +308,6 @@ NS.RegisterNamedMob(154145, {
     summary = [=[
         Grunk is an ogre located at Darkmaul Citadel in Exile's Reach. During Right Beneath Their Eyes, he's toward the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317547,
@@ -349,7 +342,7 @@ NS.RegisterNamedMob(154145, {
 -- === END: 154145 ===
 
 -- === ENTRY: harpy_snatcher ===
--- generated: 0091a19ffc35
+-- generated: 89e55ab40e22
 NS.RegisterNamedMob("harpy_snatcher", {
     name = "Harpy Snatcher",
     subtitle = "Harpy · Darkmaul",
@@ -364,7 +357,6 @@ NS.RegisterNamedMob("harpy_snatcher", {
         { "Status", "Killable" },
     },
     summary = [=[Harpy Snatchers are harpies located at the Harpy Roost in Exile's Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317077,
@@ -409,7 +401,7 @@ NS.RegisterNamedMob("harpy_snatcher", {
 -- === END: harpy_snatcher ===
 
 -- === ENTRY: 156900 ===
--- generated: c576aa89d06b
+-- generated: 102283b74c8e
 NS.RegisterNamedMob(156900, {
     name = "Hrun the Exiled",
     subtitle = "Skeleton",
@@ -426,7 +418,6 @@ NS.RegisterNamedMob(156900, {
     summary = [=[
         Hrun the Exiled is a skeleton located on the bottom of Hrun's Barrow in Exile's Reach. He is performing a ritual and tormenting Ralia Dreamchaser and Crenna Earth-Daughter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319310,
@@ -449,7 +440,7 @@ NS.RegisterNamedMob(156900, {
 -- === END: 156900 ===
 
 -- === ENTRY: 161130 ===
--- generated: d4c765925544
+-- generated: b9787854d71f
 NS.RegisterNamedMob(161130, {
     name = "Coastal Goat",
     subtitle = "Goat",
@@ -463,7 +454,6 @@ NS.RegisterNamedMob(161130, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Goats are goats located at the Abandoned Camp in Exile's Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275568,
@@ -481,7 +471,7 @@ NS.RegisterNamedMob(161130, {
 -- === END: 161130 ===
 
 -- === ENTRY: 160394 ===
--- generated: 69bec5b68593
+-- generated: 15ee57a7f4e1
 NS.RegisterNamedMob(160394, {
     name = "Barrow Spider",
     subtitle = "Spider",
@@ -494,7 +484,6 @@ NS.RegisterNamedMob(160394, {
         { "Location", "Ogre Ruins; Hrun's Barrow, Exile's Reach" },
     },
     summary = [=[Barrow Spiders are spiders located in Hrun's Barrow in Exile's Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316927,
@@ -537,7 +526,7 @@ NS.RegisterNamedMob(161228, {
 -- === END: 161228 ===
 
 -- === ENTRY: 161133 ===
--- generated: 7deeb16830ee
+-- generated: 5ad99d4f3b35
 NS.RegisterNamedMob(161133, {
     name = "Coastal Albatross",
     subtitle = "Albatross",
@@ -551,7 +540,6 @@ NS.RegisterNamedMob(161133, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Albatrosses are albatrosses located at the Abandoned Camp on Exile's Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316974,
@@ -569,7 +557,7 @@ NS.RegisterNamedMob(161133, {
 -- === END: 161133 ===
 
 -- === ENTRY: 152843 ===
--- generated: dba1909b287d
+-- generated: facff1f84cd2
 NS.RegisterNamedMob(152843, {
     name = "Harpy Boltcaller",
     subtitle = "Harpy",
@@ -584,7 +572,6 @@ NS.RegisterNamedMob(152843, {
         { "Status", "Killable" },
     },
     summary = [=[Harpy Boltcallers are harpies located at the Harpy Roost in Exile's Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270929,
@@ -686,7 +673,7 @@ NS.RegisterNamedMob(167343, {
 -- === END: 167343 ===
 
 -- === ENTRY: 153266 ===
--- generated: f0a8d83b2563
+-- generated: 9356ff220be9
 NS.RegisterNamedMob(153266, {
     name = "Killclaw the Terrible",
     subtitle = "Bear",
@@ -702,7 +689,6 @@ NS.RegisterNamedMob(153266, {
     summary = [=[
         Killclaw the Terrible is a bear located at Killclaw's Lair in Exile's Reach. In his lair are several corpses of Ogre Shadowcasters which apparently came to hunt him but failed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199167,
@@ -787,7 +773,7 @@ NS.RegisterNamedMob(165150, {
 -- === END: 165150 ===
 
 -- === ENTRY: 154103 ===
--- generated: 959c07f96072
+-- generated: aad9c5756719
 NS.RegisterNamedMob(154103, {
     name = "Ogre Chef",
     subtitle = "Ogre · Darkmaul",
@@ -806,7 +792,6 @@ NS.RegisterNamedMob(154103, {
 
         During Right Beneath Their Eyes, he's toward the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305913,
@@ -831,7 +816,7 @@ NS.RegisterNamedMob(154103, {
 -- === END: 154103 ===
 
 -- === ENTRY: 153583 ===
--- generated: 5a75eb69d4d9
+-- generated: 5d9800674c1f
 NS.RegisterNamedMob(153583, {
     name = "Jugnug",
     subtitle = "Ogre · Darkmaul",
@@ -849,7 +834,6 @@ NS.RegisterNamedMob(153583, {
     summary = [=[
         Jugnug is an ogre located at the Darkmaul Citadel on Exile's Reach. During Right Beneath Their Eyes, he's toward the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319334,
@@ -877,7 +861,7 @@ NS.RegisterNamedMob(153583, {
 -- === END: 153583 ===
 
 -- === ENTRY: 156986 ===
--- generated: 66cbe7c6b4f8
+-- generated: 64320ee4b51e
 NS.RegisterNamedMob(156986, {
     name = "Ogre Taskmaster",
     subtitle = "Ogre · Darkmaul",
@@ -892,7 +876,6 @@ NS.RegisterNamedMob(156986, {
         { "Status", "Killable" },
     },
     summary = [=[Ogre Taskmaster is a rare ogre located at the Harpy Roost in Exile's Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -925,7 +908,7 @@ NS.RegisterNamedMob(156986, {
 -- === END: 156986 ===
 
 -- === ENTRY: 153239 ===
--- generated: f93dde8dcd39
+-- generated: ed3c68ee7bcc
 NS.RegisterNamedMob(153239, {
     name = "Ogre Brute (Exile's Reach)",
     subtitle = "Ogre · Darkmaul",
@@ -942,7 +925,6 @@ NS.RegisterNamedMob(153239, {
     summary = [=[
         Ogre Brutes are ogres located at the Darkmaul Citadel on Exile's Reach. During Right Beneath Their Eyes, they're toward the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316890,
@@ -979,7 +961,7 @@ NS.RegisterNamedMob(153239, {
 -- === END: 153239 ===
 
 -- === ENTRY: 161131 ===
--- generated: f1db292b017d
+-- generated: 1edb3cfdf394
 NS.RegisterNamedMob(161131, {
     name = "Prickly Porcupine",
     subtitle = "Porcupine",
@@ -993,7 +975,6 @@ NS.RegisterNamedMob(161131, {
         { "Status", "Killable" },
     },
     summary = [=[Prickly Porcupines are porcupines located at the Abandoned Camp on Exile's Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256337,
@@ -1036,7 +1017,7 @@ NS.RegisterNamedMob(150229, {
 -- === END: 150229 ===
 
 -- === ENTRY: 169162 ===
--- generated: 08e604d61380
+-- generated: 60fe0e35376f
 NS.RegisterNamedMob(169162, {
     name = "Hunting Worg",
     subtitle = "Worg · Darkmaul",
@@ -1054,7 +1035,6 @@ NS.RegisterNamedMob(169162, {
     summary = [=[
         Hunting Worgs are worgs located at the Harpy Roost in Exile's Reach. They are small and commonly found in packs of two.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275012,
@@ -1182,7 +1162,7 @@ NS.RegisterNamedMob(165730, {
 -- === END: 165730 ===
 
 -- === ENTRY: 153242 ===
--- generated: fa1ace3ecaef
+-- generated: dd52d083ed98
 NS.RegisterNamedMob(153242, {
     name = "Ogre Shadowcaster",
     subtitle = "Ogre · Darkmaul",
@@ -1202,7 +1182,6 @@ NS.RegisterNamedMob(153242, {
 
         Some can also be found dead at the entrance to Killclaw's Lair, where Killclaw the Terrible walks around slashing and biting at their bodies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305913,
@@ -1341,7 +1320,7 @@ NS.RegisterNamedMob(156532, {
 -- === END: 156532 ===
 
 -- === ENTRY: 153582 ===
--- generated: 12a25851ca7c
+-- generated: 08e148187bb7
 NS.RegisterNamedMob(153582, {
     name = "Wug",
     subtitle = "Ogre · Darkmaul",
@@ -1359,7 +1338,6 @@ NS.RegisterNamedMob(153582, {
     summary = [=[
         Wug is an ogre located at the Darkmaul Citadel on Exile's Reach. During Right Beneath Their Eyes, he's toward the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321820,
@@ -1435,7 +1413,7 @@ NS.RegisterNamedMob(153238, {
 -- === END: 153238 ===
 
 -- === ENTRY: 162817 ===
--- generated: bb916b4a8d84
+-- generated: e1e56480dc28
 NS.RegisterNamedMob(162817, {
     name = "Torgok",
     subtitle = "Ogre · Darkmaul",
@@ -1452,7 +1430,6 @@ NS.RegisterNamedMob(162817, {
     summary = [=[
         Torgok is an ogre located at the Ogre Ruins in Exile's Reach. He is performing a ritual on captive Alliance and Horde members, so rescue parties sent new recruits to kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319298,
@@ -1494,7 +1471,7 @@ NS.RegisterNamedMob(162817, {
 -- === END: 162817 ===
 
 -- === ENTRY: 156716 ===
--- generated: af2d1fcd0349
+-- generated: 8fce9f4b5eb6
 NS.RegisterNamedMob(156716, {
     name = "Wandering Boar",
     subtitle = "Boar",
@@ -1511,7 +1488,6 @@ NS.RegisterNamedMob(156716, {
     summary = [=[
         Wandering Boars are boars located at the Darkmaul Plains and at the entrance of Quilboar Briarpatch in Exile's Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256091,
@@ -1550,7 +1526,7 @@ NS.RegisterNamedMob(165758, {
 -- === END: 165758 ===
 
 -- === ENTRY: 150238 ===
--- generated: ae7732c4e157
+-- generated: 5f5399cc3674
 NS.RegisterNamedMob(150238, {
     name = "Quilboar Geomancer",
     subtitle = "Quilboar · Darkmaul",
@@ -1567,7 +1543,6 @@ NS.RegisterNamedMob(150238, {
     summary = [=[
         Quilboar Geomancers are quilboar located at the Quilboar Briarpatch in Exile's Reach. They serve under Geolord Grek'og and are in league with the Darkmaul ogres.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321188,
@@ -1589,7 +1564,7 @@ NS.RegisterNamedMob(150238, {
 -- === END: 150238 ===
 
 -- === ENTRY: 150237 ===
--- generated: e7bb7e030a1a
+-- generated: f9325107c801
 NS.RegisterNamedMob(150237, {
     name = "Quilboar Warrior",
     subtitle = "Quilboar · Darkmaul",
@@ -1606,7 +1581,6 @@ NS.RegisterNamedMob(150237, {
     summary = [=[
         Quilboar Warriors are quilboar located at the Quilboar Briarpatch in Exile's Reach. They serve under Geolord Grek'og and are in league with the Darkmaul ogres.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317383,

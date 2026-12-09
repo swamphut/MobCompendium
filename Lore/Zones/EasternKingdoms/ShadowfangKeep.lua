@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 47134 ===
--- generated: a340deb03cb4
+-- generated: be71a2a210e1
 NS.RegisterNamedMob(47134, {
     name = "Corpse Eater (Shadowfang Keep)",
     subtitle = "Ghoul",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(47134, {
         { "Status", "Killable" },
     },
     summary = [=[Corpse Eaters are ghouls found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91088,
@@ -43,7 +42,7 @@ NS.RegisterNamedMob(47134, {
 -- === END: 47134 ===
 
 -- === ENTRY: 46962 ===
--- generated: 33babeba9259
+-- generated: 6b23c6b55c19
 NS.RegisterNamedMob(46962, {
     name = "Baron Ashbury (tactics)",
     subtitle = "Forsaken",
@@ -57,7 +56,6 @@ NS.RegisterNamedMob(46962, {
         { "Status", "Killable" },
     },
     summary = [=[Baron Ashbury is the first boss of the Shadowfang Keep instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93423,
@@ -205,7 +203,7 @@ NS.RegisterNamedMob(46962, {
 -- === END: 46962 ===
 
 -- === ENTRY: 36296 ===
--- generated: 3d6fca4e55ed
+-- generated: f77eaa4797f3
 NS.RegisterNamedMob(36296, {
     name = "Apothecary Hummel",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -224,7 +222,6 @@ NS.RegisterNamedMob(36296, {
 
         He painted the X-45 Heartbreaker bright pink for an unrequited love.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68589,
@@ -363,7 +360,7 @@ NS.RegisterNamedMob(36296, {
 -- === END: 36296 ===
 
 -- === ENTRY: 36272 ===
--- generated: d52f7c2c7159
+-- generated: f432a2d8d633
 NS.RegisterNamedMob(36272, {
     name = "Apothecary Frye",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -378,7 +375,6 @@ NS.RegisterNamedMob(36272, {
         { "Status", "Killable" },
     },
     summary = [=[Apothecary Frye is a boss found in Shadowfang Keep during the Love is in the Air event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68704,
@@ -416,7 +412,7 @@ NS.RegisterNamedMob(36272, {
 -- === END: 36272 ===
 
 -- === ENTRY: 3875 ===
--- generated: 2f80214ace34
+-- generated: 2c84ec83b25d
 NS.RegisterNamedMob(3875, {
     name = "Haunted Servitor",
     subtitle = "Human",
@@ -430,7 +426,6 @@ NS.RegisterNamedMob(3875, {
         { "Status", "Killable" },
     },
     summary = [=[Haunted Servitors are level 19-85 elite human ghosts that can be found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91291,
@@ -515,7 +510,7 @@ NS.RegisterNamedMob(47131, {
 -- === END: 47131 ===
 
 -- === ENTRY: 3869 ===
--- generated: 3a408478c693
+-- generated: 745f41ef9fe0
 NS.RegisterNamedMob(3869, {
     name = "Lesser Gargoyle",
     subtitle = "Gargoyle",
@@ -529,7 +524,6 @@ NS.RegisterNamedMob(3869, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Gargoyles are gargoyles located in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91611,
@@ -543,7 +537,7 @@ NS.RegisterNamedMob(3869, {
 -- === END: 3869 ===
 
 -- === ENTRY: 47141 ===
--- generated: 89d6e596b42c
+-- generated: 51d1b4154d67
 NS.RegisterNamedMob(47141, {
     name = "Dread Scryer",
     subtitle = "Skeletal mage",
@@ -556,7 +550,6 @@ NS.RegisterNamedMob(47141, {
         { "Location", "Shadowfang Keep" },
     },
     summary = [=[Dread Scryers are skeletal mages found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Missiles",
@@ -589,7 +582,7 @@ NS.RegisterNamedMob(47141, {
 -- === END: 47141 ===
 
 -- === ENTRY: 36565 ===
--- generated: 62ab6224489e
+-- generated: 90fcf5c7f693
 NS.RegisterNamedMob(36565, {
     name = "Apothecary Baxter",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -604,7 +597,6 @@ NS.RegisterNamedMob(36565, {
         { "Status", "Killable" },
     },
     summary = [=[Apothecary Baxter is a boss found in Shadowfang Keep during the Love is in the Air event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68946,
@@ -629,7 +621,7 @@ NS.RegisterNamedMob(36565, {
 -- === END: 36565 ===
 
 -- === ENTRY: 3872 ===
--- generated: 0dd512cb613b
+-- generated: 2f883620e66e
 NS.RegisterNamedMob(3872, {
     name = "Deathsworn Captain",
     subtitle = "Ghost",
@@ -644,7 +636,6 @@ NS.RegisterNamedMob(3872, {
     summary = [=[
         The Deathsworn Captain, killed in Arugal's raid on Shadowfang Keep, now remains patrolling the walls as a ghost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -696,7 +687,7 @@ NS.RegisterNamedMob(47232, {
 -- === END: 47232 ===
 
 -- === ENTRY: 47135 ===
--- generated: 92aa7028ceb8
+-- generated: 714c9c01e531
 NS.RegisterNamedMob(47135, {
     name = "Fetid Ghoul",
     subtitle = "Ghoul",
@@ -710,7 +701,6 @@ NS.RegisterNamedMob(47135, {
         { "Status", "Killable" },
     },
     summary = [=[Fetid Ghouls are ghouls found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91561,
@@ -731,7 +721,7 @@ NS.RegisterNamedMob(47135, {
 -- === END: 47135 ===
 
 -- === ENTRY: 46964 ===
--- generated: 03b0df2ad230
+-- generated: c4aa82de54b3
 NS.RegisterNamedMob(46964, {
     name = "Lord Godfrey (tactics)",
     subtitle = "Undead",
@@ -745,7 +735,6 @@ NS.RegisterNamedMob(46964, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Godfrey is an undead former Gilnean noble and the last encounter in the Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93629,
@@ -867,7 +856,7 @@ NS.RegisterNamedMob(4958, {
 -- === END: 4958 ===
 
 -- === ENTRY: 3864 ===
--- generated: 7932aa43a081
+-- generated: e55708f05e0c
 NS.RegisterNamedMob(3864, {
     name = "Fel Steed",
     subtitle = "Felsteed",
@@ -880,7 +869,6 @@ NS.RegisterNamedMob(3864, {
         { "Location", "Shadowfang Keep" },
     },
     summary = [=[Fel Steeds can be found in the courtyard of Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7139,
@@ -904,7 +892,7 @@ NS.RegisterNamedMob(3864, {
 -- === END: 3864 ===
 
 -- === ENTRY: 47132 ===
--- generated: 50f77caa8fa7
+-- generated: 96c443be925a
 NS.RegisterNamedMob(47132, {
     name = "Dark Creeper",
     subtitle = "Geist",
@@ -917,7 +905,6 @@ NS.RegisterNamedMob(47132, {
         { "Location", "Shadowfang Keep" },
     },
     summary = [=[Dark Creepers are geists found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Touch",
@@ -930,7 +917,7 @@ NS.RegisterNamedMob(47132, {
 -- === END: 47132 ===
 
 -- === ENTRY: 47140 ===
--- generated: 14126f01d182
+-- generated: 5524bf2eeafa
 NS.RegisterNamedMob(47140, {
     name = "Sorcerous Skeleton",
     subtitle = "Skeletal mage",
@@ -943,7 +930,6 @@ NS.RegisterNamedMob(47140, {
         { "Location", "Shadowfang Keep" },
     },
     summary = [=[Sorcerous Skeletons are skeletal mages found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fire Blast",
@@ -966,7 +952,7 @@ NS.RegisterNamedMob(47140, {
 -- === END: 47140 ===
 
 -- === ENTRY: 47138 ===
--- generated: 74613ff7749e
+-- generated: 37cd4a9d72b9
 NS.RegisterNamedMob(47138, {
     name = "Pustulant Monstrosity",
     subtitle = "Plague eruptor",
@@ -979,7 +965,6 @@ NS.RegisterNamedMob(47138, {
         { "Location", "Shadowfang Keep" },
     },
     summary = [=[Pustulant Monstrosities are plague eruptors found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91677,
@@ -995,7 +980,7 @@ NS.RegisterNamedMob(47138, {
 -- === END: 47138 ===
 
 -- === ENTRY: 50857 ===
--- generated: 3cc79e80cdad
+-- generated: 1f8911def55e
 NS.RegisterNamedMob(50857, {
     name = "Odo the Blindwatcher",
     subtitle = "Worgen · Shadowfang pack",
@@ -1013,7 +998,6 @@ NS.RegisterNamedMob(50857, {
     summary = [=[
         Odo the Blindwatcher, having already been killed in the past, is now summoned as a ghost worgen by Baron Silverlaine during his encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93952,
@@ -1038,7 +1022,7 @@ NS.RegisterNamedMob(50857, {
 -- === END: 50857 ===
 
 -- === ENTRY: 50834 ===
--- generated: 0f204d93c69c
+-- generated: 1df78e77fa6c
 NS.RegisterNamedMob(50834, {
     name = "Rethilgore",
     subtitle = "Worgen · Shadowfang pack",
@@ -1056,7 +1040,6 @@ NS.RegisterNamedMob(50834, {
     summary = [=[
         Rethilgore, having already been killed in the past, has a chance to be summoned as a ghost worgen by Baron Silverlaine in Shadowfang Keep when his health is brought to ~25%.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93863,
@@ -1078,7 +1061,7 @@ NS.RegisterNamedMob(50834, {
 -- === END: 50834 ===
 
 -- === ENTRY: 50615 ===
--- generated: 189fb0ba6c04
+-- generated: b533c1023b24
 NS.RegisterNamedMob(50615, {
     name = "Tormented Officer",
     subtitle = "Human",
@@ -1093,7 +1076,6 @@ NS.RegisterNamedMob(50615, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Officers are human ghosts located in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Unholy Empowerment",
@@ -1125,7 +1107,7 @@ NS.RegisterNamedMob(50615, {
 -- === END: 50615 ===
 
 -- === ENTRY: 4278 ===
--- generated: d75069aa3e87
+-- generated: 9baca2c0e0d1
 NS.RegisterNamedMob(4278, {
     name = "Commander Springvale",
     subtitle = "Ghost",
@@ -1141,7 +1123,6 @@ NS.RegisterNamedMob(4278, {
     summary = [=[
         Commander Springvale is a human ghost and the third boss in Shadowfang Keep. By dungeon teleport, he is located in the keep's council room.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93685,
@@ -1293,7 +1274,7 @@ NS.RegisterNamedMob(4278, {
 -- === END: 4278 ===
 
 -- === ENTRY: 50869 ===
--- generated: 82954261b588
+-- generated: 7385b0f67ba3
 NS.RegisterNamedMob(50869, {
     name = "Razorclaw the Butcher",
     subtitle = "Worgen · Shadowfang pack",
@@ -1310,7 +1291,6 @@ NS.RegisterNamedMob(50869, {
     summary = [=[
         Razorclaw the Butcher, having already been killed in the past, has a chance to be summoned as a ghost worgen by Baron Silverlaine when his health is brought to ~25%.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93930,
@@ -1337,7 +1317,7 @@ NS.RegisterNamedMob(50869, {
 -- === END: 50869 ===
 
 -- === ENTRY: 47145 ===
--- generated: f5be3b7e7d10
+-- generated: 7599b92d5d61
 NS.RegisterNamedMob(47145, {
     name = "Spitebone Guardian",
     subtitle = "Skeleton",
@@ -1350,7 +1330,6 @@ NS.RegisterNamedMob(47145, {
         { "Location", "Shadowfang Keep" },
     },
     summary = [=[Spitebone Guardians are skeletons found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shield Bash",
@@ -1375,7 +1354,7 @@ NS.RegisterNamedMob(47145, {
 -- === END: 47145 ===
 
 -- === ENTRY: 3870 ===
--- generated: 6e8b668718d2
+-- generated: 01808cebc6d4
 NS.RegisterNamedMob(3870, {
     name = "Stone Sleeper",
     subtitle = "Gargoyle",
@@ -1391,7 +1370,6 @@ NS.RegisterNamedMob(3870, {
         Stone Sleepers are gargoyles found on the Wall Walk in Shadowfang Keep. They are initially untargetable and sit stationary on the merlons, but come alive and attack when a player gets close, accompanied by the following message:
         "A nearby Gargoyle comes to life!"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30615,
@@ -1407,7 +1385,7 @@ NS.RegisterNamedMob(3870, {
 -- === END: 3870 ===
 
 -- === ENTRY: 50851 ===
--- generated: 3adeb80f981f
+-- generated: a1338dfd809a
 NS.RegisterNamedMob(50851, {
     name = "Wolf Master Nandos",
     subtitle = "Worgen",
@@ -1423,7 +1401,6 @@ NS.RegisterNamedMob(50851, {
     summary = [=[
         Wolf Master Nandos, having already been killed in the past, is now summoned as a ghost worgen by Baron Silverlaine when his health is brought to ~50%.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93861,
@@ -1443,7 +1420,7 @@ NS.RegisterNamedMob(50851, {
 -- === END: 50851 ===
 
 -- === ENTRY: 3887 ===
--- generated: 45f07cbcea56
+-- generated: 0fff9ee4d59c
 NS.RegisterNamedMob(3887, {
     name = "Baron Silverlaine",
     subtitle = "Human",
@@ -1461,7 +1438,6 @@ NS.RegisterNamedMob(3887, {
 
         Baron Silveraline and his family were killed by the worgen, summoned by Archmage Arugal from the Emerald Dream to aid Gilneans against the Scourge, after they turned on the Gilneans. After the Fourth War, Mathias Shaw reported a common belief that the ghost of Baron Silverlaine still haunts the keep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23224,
@@ -1565,7 +1541,7 @@ NS.RegisterNamedMob(3887, {
 -- === END: 3887 ===
 
 -- === ENTRY: 3865 ===
--- generated: 4c4091b0e424
+-- generated: 9b56cb89b1e4
 NS.RegisterNamedMob(3865, {
     name = "Shadow Charger",
     subtitle = "Skeletal horse",
@@ -1578,7 +1554,6 @@ NS.RegisterNamedMob(3865, {
         { "Location", "Shadowfang Keep" },
     },
     summary = [=[Shadow Chargers are level 18-85 elite skeletal horses that can be found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91309,
@@ -1650,7 +1625,7 @@ NS.RegisterNamedMob(47143, {
 -- === END: 47143 ===
 
 -- === ENTRY: 47137 ===
--- generated: a28f9d3f3ac6
+-- generated: ffb8d1df89fa
 NS.RegisterNamedMob(47137, {
     name = "Mindless Horror",
     subtitle = "Plague eruptor",
@@ -1663,7 +1638,6 @@ NS.RegisterNamedMob(47137, {
         { "Location", "Shadowfang Keep" },
     },
     summary = [=[Mindless Horrors are plague eruptors found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91220,
@@ -1684,7 +1658,7 @@ NS.RegisterNamedMob(47137, {
 -- === END: 47137 ===
 
 -- === ENTRY: 47136 ===
--- generated: e922a63fda0b
+-- generated: 47391c80f4d7
 NS.RegisterNamedMob(47136, {
     name = "Unstable Ravager",
     subtitle = "Ghoul",
@@ -1698,7 +1672,6 @@ NS.RegisterNamedMob(47136, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Ravagers are ghouls found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3242,
@@ -1717,7 +1690,7 @@ NS.RegisterNamedMob(47136, {
 -- === END: 47136 ===
 
 -- === ENTRY: 47146 ===
--- generated: 70f52caeb6a5
+-- generated: 570509168ff5
 NS.RegisterNamedMob(47146, {
     name = "Spitebone Flayer",
     subtitle = "Skeleton",
@@ -1730,7 +1703,6 @@ NS.RegisterNamedMob(47146, {
         { "Location", "Shadowfang Keep" },
     },
     summary = [=[Spitebone Flayers are skeletons found in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flay",
@@ -1743,7 +1715,7 @@ NS.RegisterNamedMob(47146, {
 -- === END: 47146 ===
 
 -- === ENTRY: 50613 ===
--- generated: f05ffe26e732
+-- generated: c66ce28634c6
 NS.RegisterNamedMob(50613, {
     name = "Wailing Guardsman",
     subtitle = "Human",
@@ -1757,7 +1729,6 @@ NS.RegisterNamedMob(50613, {
         { "Location", "Shadowfang Keep" },
     },
     summary = [=[Wailing Guardsmen are human ghosts in Shadowfang Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Unholy Empowerment",
@@ -1784,7 +1755,7 @@ NS.RegisterNamedMob(50613, {
 -- === END: 50613 ===
 
 -- === ENTRY: 46963 ===
--- generated: fe9ffd600225
+-- generated: 8eb90f907554
 NS.RegisterNamedMob(46963, {
     name = "Lord Walden (tactics)",
     subtitle = "Undead",
@@ -1798,7 +1769,6 @@ NS.RegisterNamedMob(46963, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Walden is the fourth boss of the Shadowfang Keep instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93527,

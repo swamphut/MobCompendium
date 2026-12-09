@@ -29,7 +29,7 @@ NS.RegisterNamedMob(36396, {
 -- === END: 36396 ===
 
 -- === ENTRY: 37953 ===
--- generated: bc3927f72157
+-- generated: 2ac3109d3459
 NS.RegisterNamedMob(37953, {
     name = "Dark Scout",
     subtitle = "Darkfallen · Forsaken kingdom",
@@ -46,7 +46,6 @@ NS.RegisterNamedMob(37953, {
     summary = [=[
         The Dark Scout is a Darkfallen dark ranger shadowing the worgen player during their journey to the Blackwald. She ambushes and attempts to slay the player during Losing Your Tail.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70796,
@@ -87,7 +86,7 @@ NS.RegisterNamedMob(38364, {
 -- === END: 38364 ===
 
 -- === ENTRY: 37492 ===
--- generated: 844157151167
+-- generated: 49cde770dbfa
 NS.RegisterNamedMob(37492, {
     name = "Blackwald Fox",
     subtitle = "Fox",
@@ -101,7 +100,6 @@ NS.RegisterNamedMob(37492, {
         { "Status", "Killable" },
     },
     summary = [=[Blackwald Foxes are foxes found wandering much of the Blackwald in Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75533,
@@ -115,7 +113,7 @@ NS.RegisterNamedMob(37492, {
 -- === END: 37492 ===
 
 -- === ENTRY: baron_ashbury ===
--- generated: b30e2f5ed69c
+-- generated: eb46bf0369e3
 NS.RegisterNamedMob("baron_ashbury", {
     name = "Baron Ashbury",
     subtitle = "Forsaken · Lord Godfrey",
@@ -130,7 +128,6 @@ NS.RegisterNamedMob("baron_ashbury", {
         { "Status", "Killable" },
     },
     summary = [=[Baron Ashbury was an eastern nobleman from Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -271,7 +268,7 @@ NS.RegisterNamedMob(37686, {
 -- === END: 37686 ===
 
 -- === ENTRY: 36488 ===
--- generated: d878f1a5fb8c
+-- generated: e2763eee5e7e
 NS.RegisterNamedMob(36488, {
     name = "Forsaken Castaway",
     subtitle = "Forsaken · Forsaken navy, Forsaken kingdom",
@@ -288,7 +285,6 @@ NS.RegisterNamedMob(36488, {
     summary = [=[
         Forsaken Castaways are the survivors of the capsized fleet that was docked along Duskmist Shore before tidal waves from the Cataclysm destroyed them. They are now descending upon the Hayward Fishery in Gilneas en masse, much to the dismay of the Hayward brothers. The brothers are attempting to escape the invasion and devastation by sea, but are being thwarted in their efforts by the castaways.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75395,
@@ -306,7 +302,7 @@ NS.RegisterNamedMob(36488, {
 -- === END: 36488 ===
 
 -- === ENTRY: 37884 ===
--- generated: 255aa2bd8775
+-- generated: 799694c818d3
 NS.RegisterNamedMob(37884, {
     name = "Disturbed Spirit",
     subtitle = "Wraith",
@@ -322,7 +318,6 @@ NS.RegisterNamedMob(37884, {
     summary = [=[
         Disturbed Spirits are the spirits of deceased Gilneans who were disturbed when fleeing survivors of the Forsaken assault and the Cataclysm unearthed their hallowed mementos. They now wander the grounds of Aderic's Repose in Gilneas, waiting to be put to rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75528,
@@ -340,7 +335,7 @@ NS.RegisterNamedMob(37884, {
 -- === END: 37884 ===
 
 -- === ENTRY: 37692 ===
--- generated: 66baa8b34e19
+-- generated: 66c33c3d76fd
 NS.RegisterNamedMob(37692, {
     name = "Forsaken Infantry",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -358,7 +353,6 @@ NS.RegisterNamedMob(37692, {
     summary = [=[
         Forsaken Infantry are part of the main ground forces occupying both Emberstone Village in northeastern Gilneas and Gilneas City during The Battle for Gilneas City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57846,
@@ -376,7 +370,7 @@ NS.RegisterNamedMob(37692, {
 -- === END: 37692 ===
 
 -- === ENTRY: 37802 ===
--- generated: 2d9872200754
+-- generated: 716118bad76c
 NS.RegisterNamedMob(37802, {
     name = "Brothogg the Slavemaster",
     subtitle = "Abomination · Forsaken kingdom",
@@ -393,7 +387,6 @@ NS.RegisterNamedMob(37802, {
     summary = [=[
         Brothogg the Slavemaster is a abomination slavemaster forcing miners to mine for the Forsaken in Emberstone Mine under the command of Executor Cornell. He has worked many of the slaves to death, including Marcus' wife.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59395,
@@ -411,7 +404,7 @@ NS.RegisterNamedMob(37802, {
 -- === END: 37802 ===
 
 -- === ENTRY: 36283 ===
--- generated: a7c29f49a188
+-- generated: b28c8731fa26
 NS.RegisterNamedMob(36283, {
     name = "Forsaken Catapult (Gilneas)",
     subtitle = "Forsaken catapult",
@@ -429,7 +422,6 @@ NS.RegisterNamedMob(36283, {
 
         Later, they are hostile units hurling barrels of the plague into Gilneas City from the Northern Headlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Launch",
@@ -456,7 +448,7 @@ NS.RegisterNamedMob(36283, {
 -- === END: 36283 ===
 
 -- === ENTRY: 36207 ===
--- generated: 675a037b9a7e
+-- generated: 9431120e4faa
 NS.RegisterNamedMob(36207, {
     name = "Forsaken Assassin (Gilneas)",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -473,7 +465,6 @@ NS.RegisterNamedMob(36207, {
     summary = [=[
         The Forsaken Assassin is presumably responsible for the death of the on the outskirts of the town of Duskhaven in Gilneas. They will spawn immediately after players accept the quest Invasion, proclaiming that Gilneas will soon fall to the Forsaken.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75360,
@@ -496,7 +487,7 @@ NS.RegisterNamedMob(36207, {
 -- === END: 36207 ===
 
 -- === ENTRY: 36397 ===
--- generated: 205a3cf0faf5
+-- generated: aeec26dea21e
 NS.RegisterNamedMob(36397, {
     name = "Captain Anson",
     subtitle = "Forsaken · Forsaken navy, Forsaken kingdom",
@@ -513,7 +504,6 @@ NS.RegisterNamedMob(36397, {
     summary = [=[
         Captain Anson is the commander of one of the Forsaken battleships that were bombarding Duskhaven during the Worgen starting experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75363,
@@ -759,7 +749,7 @@ NS.RegisterNamedMob(36399, {
 -- === END: 36399 ===
 
 -- === ENTRY: 37701 ===
--- generated: 0f41aedf5ed3
+-- generated: 6e1c168a8ad8
 NS.RegisterNamedMob(37701, {
     name = "Forsaken Slavedriver",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -774,7 +764,6 @@ NS.RegisterNamedMob(37701, {
         { "Status", "Killable" },
     },
     summary = [=[Forsaken Slavedrivers are in charge of keeping the s working within Emberstone Mine in Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3551,
@@ -850,7 +839,7 @@ NS.RegisterNamedMob(43767, {
 -- === END: 43767 ===
 
 -- === ENTRY: 36512 ===
--- generated: 097144420a67
+-- generated: 68a5774af0ac
 NS.RegisterNamedMob(36512, {
     name = "Fox",
     subtitle = "Fox",
@@ -867,7 +856,6 @@ NS.RegisterNamedMob(36512, {
     summary = [=[
         Foxes are canines found wandering through the apple trees of the Crowley Orchard in Gilneas. This particular breed is the first fox encountered by worgen players and, for Hunters, the first pet they can tame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75529,
@@ -923,7 +911,7 @@ NS.RegisterNamedMob(37916, {
 -- === END: 37916 ===
 
 -- === ENTRY: 36231 ===
--- generated: 3706d8a28ba6
+-- generated: 61c3729090f1
 NS.RegisterNamedMob(36231, {
     name = "Horrid Abomination",
     subtitle = "Abomination · Forsaken kingdom",
@@ -938,7 +926,6 @@ NS.RegisterNamedMob(36231, {
         { "Status", "Killable" },
     },
     summary = [=[Horrid Abominations are elite abominations attacking the town of Duskhaven in Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68864,
@@ -967,7 +954,7 @@ NS.RegisterNamedMob(36231, {
 -- === END: 36231 ===
 
 -- === ENTRY: 36294 ===
--- generated: c671e4788ff1
+-- generated: 5e31e9f999a4
 NS.RegisterNamedMob(36294, {
     name = "Koroth the Hillbreaker",
     subtitle = "Ettin · Servants of Koroth",
@@ -985,7 +972,6 @@ NS.RegisterNamedMob(36294, {
     summary = [=[
         Koroth the Hillbreaker is an ettin that worgen players meet during their starting zone questing. He is the meanest, most destructive force in all of Gilneas. Koroth appears to have a big group of Ogre Minions in his den who are instructed to attack every creature that comes close.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16044,
@@ -1102,7 +1088,7 @@ NS.RegisterNamedMob(37921, {
 -- === END: 37921 ===
 
 -- === ENTRY: 36671 ===
--- generated: 650c20da2f1a
+-- generated: 9f3c6d78a4b0
 NS.RegisterNamedMob(36671, {
     name = "Forsaken Scout (Gilneas)",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -1117,7 +1103,6 @@ NS.RegisterNamedMob(36671, {
         { "Status", "Killable" },
     },
     summary = [=[Forsaken Scouts are Forsaken located in Wahl Cottage in Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75388,
@@ -1131,7 +1116,7 @@ NS.RegisterNamedMob(36671, {
 -- === END: 36671 ===
 
 -- === ENTRY: 36312 ===
--- generated: 7d083fac646f
+-- generated: 5d45f6de8a26
 NS.RegisterNamedMob(36312, {
     name = "Dark Ranger Thyala",
     subtitle = "Forsaken kingdom",
@@ -1149,7 +1134,6 @@ NS.RegisterNamedMob(36312, {
 
         She also appears in the Emerald Dream version of Gilneas City during A Gilnean's Dream as part of the Heritage of Gilneas. She is killed by Tess Greymane and the Gilnean champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68683,
@@ -1227,7 +1211,7 @@ NS.RegisterNamedMob(43764, {
 -- === END: 43764 ===
 
 -- === ENTRY: 38022 ===
--- generated: 52e63b95acd3
+-- generated: d508c355168f
 NS.RegisterNamedMob(38022, {
     name = "Veteran Dark Ranger",
     subtitle = "Darkfallen · Forsaken kingdom",
@@ -1244,7 +1228,6 @@ NS.RegisterNamedMob(38022, {
     summary = [=[
         Veteran Dark Rangers are Darkfallen dark rangers of the Forsaken found at Woods' End Cabin in Gilneas. They are tasked with locating (and safeguarding) the coveted Scythe of Elune.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75439,
@@ -1342,7 +1325,7 @@ NS.RegisterNamedMob(36882, {
 -- === END: 36882 ===
 
 -- === ENTRY: 37045 ===
--- generated: 1ec065bd9990
+-- generated: 7b3b680f9dcf
 NS.RegisterNamedMob(37045, {
     name = "Rygna",
     subtitle = "Spider",
@@ -1358,7 +1341,6 @@ NS.RegisterNamedMob(37045, {
     summary = [=[
         Rygna is the matriarch of the Vilebrood spiders of Gilneas, residing at her lair northeast of Stormglen Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69964,
@@ -1408,7 +1390,7 @@ NS.RegisterNamedMob(37685, {
 -- === END: 37685 ===
 
 -- === ENTRY: 37885 ===
--- generated: 95b65b016fe7
+-- generated: d6c91d2e2f32
 NS.RegisterNamedMob(37885, {
     name = "Restless Ancestor",
     subtitle = "Human",
@@ -1424,7 +1406,6 @@ NS.RegisterNamedMob(37885, {
     summary = [=[
         Restless Ancestors are the spirits of deceased Gilneans who were disturbed when fleeing survivors of the Forsaken assault and Cataclysm unearthed their hallowed mementos. They now wander the grounds of Aderic's Repose in Gilneas, waiting to be put to rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75527,
@@ -1438,7 +1419,7 @@ NS.RegisterNamedMob(37885, {
 -- === END: 37885 ===
 
 -- === ENTRY: 44130 ===
--- generated: b1f877a6d385
+-- generated: 5c9f4ec20b6c
 NS.RegisterNamedMob(44130, {
     name = "Vilebrood Webspinner",
     subtitle = "Spider",
@@ -1455,7 +1436,6 @@ NS.RegisterNamedMob(44130, {
 
         Before these spiders appear, the identical Vilebrood Skitterer are in the village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1492,7 +1472,7 @@ NS.RegisterNamedMob(37939, {
 -- === END: 37939 ===
 
 -- === ENTRY: 37716 ===
--- generated: 8a43c883d77f
+-- generated: 366a14a33bb1
 NS.RegisterNamedMob(37716, {
     name = "Tempest's Reach Watchman",
     subtitle = "Human · Gilneas",
@@ -1510,7 +1490,6 @@ NS.RegisterNamedMob(37716, {
 
         Because Lord Godfrey convinced Lord Walden and Baron Ashbury to help him turn King Genn Greymane over to the Forsaken, these watchmen are initially hostile. They become friendly after Walden, Ashbury, and Godfrey's deaths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75356,
@@ -1524,7 +1503,7 @@ NS.RegisterNamedMob(37716, {
 -- === END: 37716 ===
 
 -- === ENTRY: lord_walden ===
--- generated: 6d35e5b4ac2e
+-- generated: b6e2ee74cf06
 NS.RegisterNamedMob("lord_walden", {
     name = "Lord Walden",
     subtitle = "Forsaken · Lord Godfrey",
@@ -1539,7 +1518,6 @@ NS.RegisterNamedMob("lord_walden", {
         { "Status", "Killable" },
     },
     summary = [=[Lord Walden was a human nobleman from eastern Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75359,
@@ -1621,7 +1599,7 @@ NS.RegisterNamedMob("lord_walden", {
 -- === END: lord_walden ===
 
 -- === ENTRY: 44111 ===
--- generated: ddf1939f225a
+-- generated: ae4943ec02a6
 NS.RegisterNamedMob(44111, {
     name = "Worgen Invader",
     subtitle = "Worgen",
@@ -1635,7 +1613,6 @@ NS.RegisterNamedMob(44111, {
         { "Status", "Killable" },
     },
     summary = [=[Worgen Invaders are worgen located in Stormglen Village in Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15716,

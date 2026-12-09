@@ -26,7 +26,7 @@ NS.RegisterNamedMob(36153, {
 -- === END: 36153 ===
 
 -- === ENTRY: 34763 ===
--- generated: 181fc13f1eb8
+-- generated: ef1a12da546e
 NS.RegisterNamedMob(34763, {
     name = "Daggertooth Shark",
     subtitle = "Shark",
@@ -40,7 +40,6 @@ NS.RegisterNamedMob(34763, {
         { "Status", "Killable" },
     },
     summary = [=[Daggertooth Sharks are sharks found at Shipwreck Shore on the Lost Isles during the initial phases.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -54,7 +53,7 @@ NS.RegisterNamedMob(34763, {
 -- === END: 34763 ===
 
 -- === ENTRY: 36149 ===
--- generated: 112c07d6a16f
+-- generated: 12f4fc7ae9e4
 NS.RegisterNamedMob(36149, {
     name = "Alliance Sailor (Lost Isles)",
     subtitle = "Human · Alliance navy",
@@ -70,7 +69,6 @@ NS.RegisterNamedMob(36149, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Sailors are humans located aboard Vengeance Wake near the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -88,7 +86,7 @@ NS.RegisterNamedMob(36149, {
 -- === END: 36149 ===
 
 -- === ENTRY: 39142 ===
--- generated: f005f57dc697
+-- generated: 8da475e32d24
 NS.RegisterNamedMob(39142, {
     name = "Darkblade Cyn",
     subtitle = "Night elf · SI:7",
@@ -103,7 +101,6 @@ NS.RegisterNamedMob(39142, {
         { "Status", "Killable" },
     },
     summary = [=[Darkblade Cyn is a night elf found in the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -131,7 +128,7 @@ NS.RegisterNamedMob(39142, {
 -- === END: 39142 ===
 
 -- === ENTRY: 39589 ===
--- generated: ca02b7955186
+-- generated: 86bd2c5fdadb
 NS.RegisterNamedMob(39589, {
     name = "Brute Bodyguard (Lost Isles)",
     subtitle = "Hobgoblin · Bilgewater Cartel",
@@ -146,7 +143,6 @@ NS.RegisterNamedMob(39589, {
         { "Status", "Killable" },
     },
     summary = [=[Brute Bodyguards are hobgoblins located on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76137,
@@ -165,7 +161,7 @@ NS.RegisterNamedMob(39589, {
 -- === END: 39589 ===
 
 -- === ENTRY: 34699 ===
--- generated: 077a4ca68d3a
+-- generated: 8b124491badf
 NS.RegisterNamedMob(34699, {
     name = "Bomb-Throwing Monkey",
     subtitle = "Monkey",
@@ -181,7 +177,6 @@ NS.RegisterNamedMob(34699, {
     summary = [=[
         Bomb-Throwing Monkeys are monkeys that have stolen bombs from the Bilgewater Cartel who have recently been shipwrecked on the Lost Isles. Since stealing the bombs that monkeys enjoy throwing the bombs around the isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8858,
@@ -199,7 +194,7 @@ NS.RegisterNamedMob(34699, {
 -- === END: 34699 ===
 
 -- === ENTRY: 39042 ===
--- generated: a379f1c03063
+-- generated: fe5e4777e85f
 NS.RegisterNamedMob(39042, {
     name = "Alliance Paratrooper",
     subtitle = "Ironforge 127th Paratroopers, Alliance air force",
@@ -219,7 +214,6 @@ NS.RegisterNamedMob(39042, {
 
         Horde players attack them on the ground and shoot down their planes from the sky.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -237,7 +231,7 @@ NS.RegisterNamedMob(39042, {
 -- === END: 39042 ===
 
 -- === ENTRY: chip_endale ===
--- generated: a37fc1684bbf
+-- generated: 5e2d5345f52d
 NS.RegisterNamedMob("chip_endale", {
     name = "Chip Endale",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -256,7 +250,6 @@ NS.RegisterNamedMob("chip_endale", {
 
         When it came time to escape to the Lost Isles, he ended his contract with the goblin adventurer he's "dating", stating he's going to start his own brand with Candy. He later joined Trade Prince Gallywix and starts a partner brand with Candy. He was soon killed by goblin adventurers, with Candy dating adventurers simply killing him while his definitely real ex-boyfriend/girlfriend cuts out his heart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75964,
@@ -339,7 +332,7 @@ NS.RegisterNamedMob("chip_endale", {
 -- === END: chip_endale ===
 
 -- === ENTRY: 39141 ===
--- generated: b60a3eedebb0
+-- generated: 317518c6d6ed
 NS.RegisterNamedMob(39141, {
     name = "Commander Arrington",
     subtitle = "Human · SI:7",
@@ -354,7 +347,6 @@ NS.RegisterNamedMob(39141, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Arrington is a human found on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -392,7 +384,7 @@ NS.RegisterNamedMob(39141, {
 -- === END: 39141 ===
 
 -- === ENTRY: 39193 ===
--- generated: 2a1ec80831c9
+-- generated: 9608e4a9bc17
 NS.RegisterNamedMob(39193, {
     name = "Brute Overseer",
     subtitle = "Hobgoblin · Bilgewater Cartel",
@@ -407,7 +399,6 @@ NS.RegisterNamedMob(39193, {
         { "Status", "Killable" },
     },
     summary = [=[Brute Overseers are hobgoblins located in the Gallywix Labor Mine on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76136,
@@ -441,7 +432,7 @@ NS.RegisterNamedMob(39193, {
 -- === END: 39193 ===
 
 -- === ENTRY: 38845 ===
--- generated: 958cba62b11e
+-- generated: b8ac3af0234d
 NS.RegisterNamedMob(38845, {
     name = "Child of Volcanoth",
     subtitle = "Fire turtle",
@@ -457,7 +448,6 @@ NS.RegisterNamedMob(38845, {
     summary = [=[
         Children of Volcanoth are the fire turtle children of the pygmy god, Volcanoth. They can be found high atop the Lost Peak on the Lost Isles, within the Lost Caldera.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8873,
@@ -475,7 +465,7 @@ NS.RegisterNamedMob(38845, {
 -- === END: 38845 ===
 
 -- === ENTRY: 36621 ===
--- generated: 02b246db23d4
+-- generated: afa66f87244f
 NS.RegisterNamedMob(36621, {
     name = "Alliance Wizard",
     subtitle = "Human · Alliance army",
@@ -490,7 +480,6 @@ NS.RegisterNamedMob(36621, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Wizards are humans located on the Vengeance Wake in the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -504,7 +493,7 @@ NS.RegisterNamedMob(36621, {
 -- === END: 36621 ===
 
 -- === ENTRY: candy_cane ===
--- generated: 355c978b1ca6
+-- generated: 5eb191929713
 NS.RegisterNamedMob("candy_cane", {
     name = "Candy Cane",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -525,7 +514,6 @@ NS.RegisterNamedMob("candy_cane", {
 
         During her final battle, she will insult male goblin players by saying that they had no skills and are jealous that she found a man with real skills and insult female goblin players by insulting their looks and claiming she can never replace her in Chip's heart, despite the fact that Chip is dead at this point.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75924,
@@ -620,7 +608,7 @@ NS.RegisterNamedMob(36732, {
 -- === END: 36732 ===
 
 -- === ENTRY: 38448 ===
--- generated: c11893261bd2
+-- generated: 288dfb3d75c6
 NS.RegisterNamedMob(38448, {
     name = "Faceless of the Deep",
     subtitle = "N'raqi · Vashj'elan",
@@ -637,7 +625,6 @@ NS.RegisterNamedMob(38448, {
     summary = [=[
         Faceless of the Deep is a faceless one, and leader of the naga, located in the Ruins of Vashj'elan, Lost Isles. The Faceless of the Deep appears to be ancient in age as he remembers when the goblins were created.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72055,
@@ -664,7 +651,7 @@ NS.RegisterNamedMob(38448, {
 -- === END: 38448 ===
 
 -- === ENTRY: 35897 ===
--- generated: d955eba17746
+-- generated: c2510ae370ea
 NS.RegisterNamedMob(35897, {
     name = "Freezya",
     subtitle = "Spitter",
@@ -679,7 +666,6 @@ NS.RegisterNamedMob(35897, {
         { "Status", "Killable" },
     },
     summary = [=[Freezyas are weeds found in the Vicious Vale on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68209,
@@ -697,7 +683,7 @@ NS.RegisterNamedMob(35897, {
 -- === END: 35897 ===
 
 -- === ENTRY: 39194 ===
--- generated: 92a778ba1d3c
+-- generated: 59151c3bbcd8
 NS.RegisterNamedMob(39194, {
     name = "Blastshadow the Brutemaster",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -714,7 +700,6 @@ NS.RegisterNamedMob(39194, {
     summary = [=[
         Blastshadow the Brutemaster is the leader of the Brute Overseers of the Gallywix Labor Mine on the Lost Isles. He uses a Soulstone to remain immortal, and has a pet succubus named Delicia Whipsnaps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corruption",
@@ -761,7 +746,7 @@ NS.RegisterNamedMob("goblin_zombie", {
 -- === END: goblin_zombie ===
 
 -- === ENTRY: 40067 ===
--- generated: c28d0621dc74
+-- generated: a9175d95596c
 NS.RegisterNamedMob(40067, {
     name = "Iceeya",
     subtitle = "Spitter",
@@ -775,7 +760,6 @@ NS.RegisterNamedMob(40067, {
         { "Status", "Killable" },
     },
     summary = [=[Iceeyas are weeds found on the northwestern side of the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74724,
@@ -816,7 +800,7 @@ NS.RegisterNamedMob(39039, {
 -- === END: 39039 ===
 
 -- === ENTRY: 38575 ===
--- generated: 898a9ca20f81
+-- generated: fa6d2efcd4fc
 NS.RegisterNamedMob(38575, {
     name = "Oomlot Tribesman",
     subtitle = "Pygmy · Oomlot tribe",
@@ -831,7 +815,6 @@ NS.RegisterNamedMob(38575, {
         { "Status", "Killable" },
     },
     summary = [=[Oomlot Tribesmen are pygmies found in Oomlot Village on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74613,
@@ -845,7 +828,7 @@ NS.RegisterNamedMob(38575, {
 -- === END: 38575 ===
 
 -- === ENTRY: 38224 ===
--- generated: 1d0a1934e0e7
+-- generated: 92b7e1f83d52
 NS.RegisterNamedMob(38224, {
     name = "Mechachicken",
     subtitle = "Mechanical chicken",
@@ -860,7 +843,6 @@ NS.RegisterNamedMob(38224, {
     summary = [=[
         Mechachicken is an oversized mechanical chicken originally part of the Town-In-A-Box package. It was designed to provide food in case of emergencies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71657,
@@ -886,7 +868,7 @@ NS.RegisterNamedMob(38224, {
 -- === END: 38224 ===
 
 -- === ENTRY: 35904 ===
--- generated: 2fa44d215694
+-- generated: 3adf07646121
 NS.RegisterNamedMob(35904, {
     name = "Jungle Cat",
     subtitle = "Panther",
@@ -902,7 +884,6 @@ NS.RegisterNamedMob(35904, {
     summary = [=[
         Jungle Cats are panthers initially encountered in the area immediately surrounding the Horde Base Camp on the Lost Isles. They can be found in the higher elevations of the smaller island. They can be seen attacking frogs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,
@@ -916,7 +897,7 @@ NS.RegisterNamedMob(35904, {
 -- === END: 35904 ===
 
 -- === ENTRY: 39376 ===
--- generated: 5e1e2ac19b2b
+-- generated: 45b576569966
 NS.RegisterNamedMob(39376, {
     name = "KTC Oil Bot",
     subtitle = "Crowd pummeler · Bilgewater Cartel",
@@ -933,7 +914,6 @@ NS.RegisterNamedMob(39376, {
     summary = [=[
         KTC Oil Bots are crowd pummeler bots found at the KTC Oil Platform on the Lost Isles. They are operated by Chip Endale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 73867,
@@ -951,7 +931,7 @@ NS.RegisterNamedMob(39376, {
 -- === END: 39376 ===
 
 -- === ENTRY: 35838 ===
--- generated: f0b2efd26797
+-- generated: 6f07ef25490a
 NS.RegisterNamedMob(35838, {
     name = "Pygmy Witchdoctor",
     subtitle = "Pygmy",
@@ -966,7 +946,6 @@ NS.RegisterNamedMob(35838, {
     summary = [=[
         The Pygmy Witchdoctor is a pygmy found in the Kaja'mite Cavern on the Lost Isles during the initial phases.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11986,
@@ -985,7 +964,7 @@ NS.RegisterNamedMob(35838, {
 -- === END: 35838 ===
 
 -- === ENTRY: 35896 ===
--- generated: b1bbb05f2c0c
+-- generated: 38ae2183b4f7
 NS.RegisterNamedMob(35896, {
     name = "Poison Spitter",
     subtitle = "Spitter",
@@ -999,7 +978,6 @@ NS.RegisterNamedMob(35896, {
         { "Status", "Killable" },
     },
     summary = [=[Poison Spitters are spitters found in the Vicious Vale on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68207,
@@ -1076,7 +1054,7 @@ NS.RegisterNamedMob("naga_hatchling", {
 -- === END: naga_hatchling ===
 
 -- === ENTRY: 38809 ===
--- generated: 909cf5a65b68
+-- generated: 50c50cd23ab4
 NS.RegisterNamedMob(38809, {
     name = "Malmo",
     subtitle = "Pygmy · Oostan",
@@ -1091,7 +1069,6 @@ NS.RegisterNamedMob(38809, {
         { "Status", "Killable" },
     },
     summary = [=[Malmo is a pygmy witch doctor of Oostan Sor village located on Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75945,
@@ -1123,7 +1100,7 @@ NS.RegisterNamedMob(38809, {
 -- === END: 38809 ===
 
 -- === ENTRY: 36719 ===
--- generated: 0016255c9ab8
+-- generated: b3d534a9ae96
 NS.RegisterNamedMob(36719, {
     name = "Pterrordax Scavenger",
     subtitle = "Pterrordax",
@@ -1138,7 +1115,6 @@ NS.RegisterNamedMob(36719, {
     summary = [=[
         Pterrordax Scavengers are pterrordax found flying above the Shipwreck Shore on the Lost Isles during the initial phases.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31273,
@@ -1152,7 +1128,7 @@ NS.RegisterNamedMob(36719, {
 -- === END: 36719 ===
 
 -- === ENTRY: 38811 ===
--- generated: f87b4854232d
+-- generated: 26ce2f12b644
 NS.RegisterNamedMob(38811, {
     name = "Oostan Headhunter",
     subtitle = "Pygmy · Oomlot tribe",
@@ -1167,7 +1143,6 @@ NS.RegisterNamedMob(38811, {
         { "Status", "Killable" },
     },
     summary = [=[Oostan Headhunters are pygmies located on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84837,
@@ -1220,7 +1195,7 @@ NS.RegisterNamedMob(36129, {
 -- === END: 36129 ===
 
 -- === ENTRY: 40064 ===
--- generated: 1a72774efe43
+-- generated: 199bfd0727eb
 NS.RegisterNamedMob(40064, {
     name = "Jungle Panther (Lost Isles)",
     subtitle = "Panther",
@@ -1236,7 +1211,6 @@ NS.RegisterNamedMob(40064, {
     summary = [=[
         Jungle Panthers are panthers found in the Lost Isles. They can be found in the western zones of the bigger island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -1255,7 +1229,7 @@ NS.RegisterNamedMob(40064, {
 -- === END: 40064 ===
 
 -- === ENTRY: 38808 ===
--- generated: f72c0081a238
+-- generated: 65b2268dda3a
 NS.RegisterNamedMob(38808, {
     name = "Gaahl",
     subtitle = "Pygmy · Oomlot tribe",
@@ -1270,7 +1244,6 @@ NS.RegisterNamedMob(38808, {
         { "Status", "Killable" },
     },
     summary = [=[Gaahl is a pygmy witch doctor of Oostan Nord village located on Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12548,
@@ -1295,7 +1268,7 @@ NS.RegisterNamedMob(38808, {
 -- === END: 38808 ===
 
 -- === ENTRY: 38574 ===
--- generated: b8210c959c71
+-- generated: a8167674af39
 NS.RegisterNamedMob(38574, {
     name = "Oomlot Shaman",
     subtitle = "Pygmy · Oomlot tribe",
@@ -1311,7 +1284,6 @@ NS.RegisterNamedMob(38574, {
         { "Status", "Killable" },
     },
     summary = [=[Oomlot Shaman are pygmies found on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13281,
@@ -1389,7 +1361,7 @@ NS.RegisterNamedMob(36721, {
 -- === END: 36721 ===
 
 -- === ENTRY: 38810 ===
--- generated: 22b054ac7de7
+-- generated: 4ee881d8e2d0
 NS.RegisterNamedMob(38810, {
     name = "Teloch",
     subtitle = "Pygmy · Oomlot tribe",
@@ -1404,7 +1376,6 @@ NS.RegisterNamedMob(38810, {
         { "Status", "Killable" },
     },
     summary = [=[Teloch is a pygmy witch doctor of Oostan Ost village located on Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75946,
@@ -1436,7 +1407,7 @@ NS.RegisterNamedMob(38810, {
 -- === END: 38810 ===
 
 -- === ENTRY: 39143 ===
--- generated: 776215b75a62
+-- generated: 3acf3e65623f
 NS.RegisterNamedMob(39143, {
     name = "Alexi Silenthowl",
     subtitle = "Worgen · SI:7",
@@ -1451,7 +1422,6 @@ NS.RegisterNamedMob(39143, {
         { "Status", "Killable" },
     },
     summary = [=[Alexi Silenthowl is a worgen found on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79862,
@@ -1506,7 +1476,7 @@ NS.RegisterNamedMob(38850, {
 -- === END: 38850 ===
 
 -- === ENTRY: 39449 ===
--- generated: 3d9149bde1a5
+-- generated: d972103a3dfa
 NS.RegisterNamedMob(39449, {
     name = "Southsea Mercenary",
     subtitle = "Human · Southsea Freebooters",
@@ -1521,7 +1491,6 @@ NS.RegisterNamedMob(39449, {
         { "Status", "Killable" },
     },
     summary = [=[Southsea Mercenaries are humans located in Slave Pits on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75361,
@@ -1543,7 +1512,7 @@ NS.RegisterNamedMob(39449, {
 -- === END: 39449 ===
 
 -- === ENTRY: 38359 ===
--- generated: 6f4d2fe5d8ef
+-- generated: 62cbba2042d5
 NS.RegisterNamedMob(38359, {
     name = "Vashj'elan Warrior",
     subtitle = "Naga · Vashj'elan",
@@ -1560,7 +1529,6 @@ NS.RegisterNamedMob(38359, {
     summary = [=[
         Vashj'elan Warriors are naga located in the Ruins of Vashj'elan on the Lost Isles. Brett "Coins" McQuid wants their hides.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1583,7 +1551,7 @@ NS.RegisterNamedMob(38359, {
 -- === END: 38359 ===
 
 -- === ENTRY: 35891 ===
--- generated: 616152bfeab5
+-- generated: 95abce33a376
 NS.RegisterNamedMob(35891, {
     name = "SI:7 Infiltrator",
     subtitle = "Human · SI:7",
@@ -1600,7 +1568,6 @@ NS.RegisterNamedMob(35891, {
     summary = [=[
         SI:7 Infiltrators are humans that periodically spawn to attack the Orc Survivors in Horde Base Camp on the Lost Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15691,
@@ -1614,7 +1581,7 @@ NS.RegisterNamedMob(35891, {
 -- === END: 35891 ===
 
 -- === ENTRY: 35812 ===
--- generated: 01ae50f01c9e
+-- generated: 0e7f310f5389
 NS.RegisterNamedMob(35812, {
     name = "Smart Mining Monkey",
     subtitle = "Monkey",
@@ -1631,7 +1598,6 @@ NS.RegisterNamedMob(35812, {
     summary = [=[
         Smart Mining Monkeys are monkeys who were trained to mine Kaja'mite and because they came in contact with this ore it had the same effect on them as it had on the goblins: it made them smarter. Because of this, they made up a plan to take over the Kaja'mite Cavern on the Lost Isles. Goblin players are sent to take the mine from the smart mining monkeys.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38560,
@@ -1645,7 +1611,7 @@ NS.RegisterNamedMob(35812, {
 -- === END: 35812 ===
 
 -- === ENTRY: 40068 ===
--- generated: effe4c3a3815
+-- generated: e15f6fee8a6a
 NS.RegisterNamedMob(40068, {
     name = "Venom Spitter",
     subtitle = "Spitter",
@@ -1659,7 +1625,6 @@ NS.RegisterNamedMob(40068, {
         { "Status", "Killable" },
     },
     summary = [=[Venom Spitters are spitters found on the northwestern side of the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74726,
@@ -1678,7 +1643,7 @@ NS.RegisterNamedMob(40068, {
 -- === END: 40068 ===
 
 -- === ENTRY: 38360 ===
--- generated: 232c3c8f34d3
+-- generated: 819bfbb277c0
 NS.RegisterNamedMob(38360, {
     name = "Vashj'elan Siren",
     subtitle = "Naga · Vashj'elan",
@@ -1695,7 +1660,6 @@ NS.RegisterNamedMob(38360, {
     summary = [=[
         Vashj'elan Sirens are naga located in the Ruins of Vashj'elan in the Lost Isles. These mobs become neutral towards you as you start the quest Surrender or Else!. Brett "Coins" McQuid wants their hide.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -1718,7 +1682,7 @@ NS.RegisterNamedMob(38360, {
 -- === END: 38360 ===
 
 -- === ENTRY: 36740 ===
--- generated: 670df57d0b4f
+-- generated: 722fcd240cfb
 NS.RegisterNamedMob(36740, {
     name = "Teraptor Hatchling",
     subtitle = "Raptor",
@@ -1734,7 +1698,6 @@ NS.RegisterNamedMob(36740, {
     summary = [=[
         Teraptor Hatchlings are raptors found at Shipwreck Shore on the Lost Isles during the initial phases.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -1780,7 +1743,7 @@ NS.RegisterNamedMob(36103, {
 -- === END: 36103 ===
 
 -- === ENTRY: 36735 ===
--- generated: be6bb3c9459c
+-- generated: 6c734fe024e0
 NS.RegisterNamedMob(36735, {
     name = "Teraptor Matriarch",
     subtitle = "Raptor",
@@ -1794,7 +1757,6 @@ NS.RegisterNamedMob(36735, {
         { "Status", "Killable" },
     },
     summary = [=[Teraptor Matriarch is a large raptor and leader of the local raptors on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35321,
@@ -1813,7 +1775,7 @@ NS.RegisterNamedMob(36735, {
 -- === END: 36735 ===
 
 -- === ENTRY: 38855 ===
--- generated: 30d74b2c42ba
+-- generated: 6aef41bf91d7
 NS.RegisterNamedMob(38855, {
     name = "Volcanoth",
     subtitle = "Fire turtle",
@@ -1831,7 +1793,6 @@ NS.RegisterNamedMob(38855, {
 
         After Volcanoth is killed by the goblin adventurer, the volcano in which it dwelled erupts, setting much of the island ablaze.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 73097,
@@ -1849,7 +1810,7 @@ NS.RegisterNamedMob(38855, {
 -- === END: 38855 ===
 
 -- === ENTRY: 38187 ===
--- generated: fee582c90cff
+-- generated: 355f13fc426b
 NS.RegisterNamedMob(38187, {
     name = "Spiny Raptor",
     subtitle = "Raptor",
@@ -1864,7 +1825,6 @@ NS.RegisterNamedMob(38187, {
     summary = [=[
         Spiny Raptors are raptors located in Raptor Rise on the Lost Isles. They come in colors of green, red, blue and black.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42320,
@@ -1882,7 +1842,7 @@ NS.RegisterNamedMob(38187, {
 -- === END: 38187 ===
 
 -- === ENTRY: 36092 ===
--- generated: 3eca08e69b68
+-- generated: 65d5539ad86b
 NS.RegisterNamedMob(36092, {
     name = "SI:7 Assassin (Lost Isles)",
     subtitle = "Human · SI:7",
@@ -1899,7 +1859,6 @@ NS.RegisterNamedMob(36092, {
     summary = [=[
         SI:7 Assassins are humans loyal to the Alliance that can be found hidden within the Savage Glen on the Lost Isles. They can only be seen while on the quest Infrared = Infradead while using the provided Infrared Heat Focals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14873,
@@ -1917,7 +1876,7 @@ NS.RegisterNamedMob(36092, {
 -- === END: 36092 ===
 
 -- === ENTRY: 37114 ===
--- generated: fa9b47ac6776
+-- generated: ae0877668d72
 NS.RegisterNamedMob(37114, {
     name = "Steamwheedle Shark",
     subtitle = "Shredder · Jastor Gallywix",
@@ -1934,7 +1893,6 @@ NS.RegisterNamedMob(37114, {
     summary = [=[
         Steamwheedle Sharks are shredders that have been modified to play a version of football, or footbomb. They are initially encountered on Kezan during the Necessary Roughness quest, and are later employed by Trade Prince Gallywix at the Bilgewater Lumber Yard on the Lost Isles as a clear-cutting crew.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70027,
@@ -1969,7 +1927,7 @@ NS.RegisterNamedMob(37114, {
 -- === END: 37114 ===
 
 -- === ENTRY: 33420 ===
--- generated: 4c3527db7aa0
+-- generated: ddaca1e0f25a
 NS.RegisterNamedMob(33420, {
     name = "Strange Tentacle",
     subtitle = "Tentacle",
@@ -1982,7 +1940,6 @@ NS.RegisterNamedMob(33420, {
         { "Location", "Ruins of Vashj'elan, Lost Isles" },
     },
     summary = [=[Strange Tentacles are tentacles found in the Ruins of Vashj'elan on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71812,
@@ -1996,7 +1953,7 @@ NS.RegisterNamedMob(33420, {
 -- === END: 33420 ===
 
 -- === ENTRY: 36681 ===
--- generated: 992625115691
+-- generated: 2c87d4b0d881
 NS.RegisterNamedMob(36681, {
     name = "Ravenous Lurker",
     subtitle = "Hammerhead shark",
@@ -2010,7 +1967,6 @@ NS.RegisterNamedMob(36681, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Lurkers are hammerhead sharks found at the Dire Strait on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -2100,7 +2056,7 @@ NS.RegisterNamedMob(39195, {
 -- === END: 39195 ===
 
 -- === ENTRY: 38851 ===
--- generated: d3280291b121
+-- generated: 9d174d895cde
 NS.RegisterNamedMob(38851, {
     name = "Volcanoth Priest",
     subtitle = "Pygmy",
@@ -2114,7 +2070,6 @@ NS.RegisterNamedMob(38851, {
         { "Status", "Killable" },
     },
     summary = [=[Volcanoth Priests are pygmies located in the Lost Caldera on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72991,
@@ -2128,7 +2083,7 @@ NS.RegisterNamedMob(38851, {
 -- === END: 38851 ===
 
 -- === ENTRY: 38696 ===
--- generated: ec9acaa1ff11
+-- generated: ef228493da92
 NS.RegisterNamedMob(38696, {
     name = "Yngwie",
     subtitle = "Pygmy · Oomlot tribe",
@@ -2143,7 +2098,6 @@ NS.RegisterNamedMob(38696, {
         { "Status", "Killable" },
     },
     summary = [=[Yngwie is a powerful pygmy witch doctor and leader of Oomlot Village located on the Lost Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75942,

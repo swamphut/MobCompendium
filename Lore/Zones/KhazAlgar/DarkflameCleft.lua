@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 215177 ===
--- generated: bdd273bde9de
+-- generated: d18ead090d66
 NS.RegisterNamedMob(215177, {
     name = "Waximus",
     subtitle = "Wax golem",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(215177, {
     summary = [=[
         Waximus is a large wax golem located in the Waxatory in Darkflame Cleft. Defeating it during New Candle, New Hope, will cause the wax, blocking the way further in, to melt. The same will happen if the two nearby Oil Packed Braziers are lit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456441,
@@ -56,7 +55,7 @@ NS.RegisterNamedMob(215177, {
 -- === END: 215177 ===
 
 -- === ENTRY: 213883 ===
--- generated: 234f9b0ec057
+-- generated: 95b8f11a7492
 NS.RegisterNamedMob(213883, {
     name = "Dripear the Waxy",
     subtitle = "Kobold",
@@ -72,7 +71,6 @@ NS.RegisterNamedMob(213883, {
     summary = [=[
         Dripear the Waxy is a kobold located in the Hall of the Candle King in Darkflame Cleft. He caries The Candle Keys needed to open the nearby Discarded Loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 459937,
@@ -107,7 +105,7 @@ NS.RegisterNamedMob(213883, {
 -- === END: 213883 ===
 
 -- === ENTRY: 210149 ===
--- generated: 94d002604af6
+-- generated: 5bf80bf001a3
 NS.RegisterNamedMob(210149, {
     name = "Ol' Waxbeard",
     subtitle = "Kobold",
@@ -122,7 +120,6 @@ NS.RegisterNamedMob(210149, {
         { "Status", "Killable" },
     },
     summary = [=[Ol' Waxbeard is a boss in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 421875,
@@ -240,7 +237,7 @@ NS.RegisterNamedMob(210149, {
 -- === END: 210149 ===
 
 -- === ENTRY: 208743 ===
--- generated: e76cee8894bf
+-- generated: 41929a0f80a9
 NS.RegisterNamedMob(208743, {
     name = "Blazikon",
     subtitle = "Wax golem",
@@ -254,7 +251,6 @@ NS.RegisterNamedMob(208743, {
         { "Status", "Killable" },
     },
     summary = [=[Blazikon is a wax golem boss in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423099,
@@ -360,7 +356,7 @@ NS.RegisterNamedMob(208743, {
 -- === END: 208743 ===
 
 -- === ENTRY: 222096 ===
--- generated: d5f733200345
+-- generated: 1f4db2a2f6b6
 NS.RegisterNamedMob(222096, {
     name = "The Candle King",
     subtitle = "Swolbold",
@@ -377,7 +373,6 @@ NS.RegisterNamedMob(222096, {
     summary = [=[
         The Candle King is the tyrannical ruler of the kobolds of the Ringing Deeps, fought as a boss in Darkflame Cleft.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420659,
@@ -483,7 +478,7 @@ NS.RegisterNamedMob(222096, {
 -- === END: 222096 ===
 
 -- === ENTRY: 210797 ===
--- generated: e8670a69f9ba
+-- generated: c70fea826305
 NS.RegisterNamedMob(210797, {
     name = "The Darkness",
     subtitle = "Fleshbeast",
@@ -498,7 +493,6 @@ NS.RegisterNamedMob(210797, {
         { "Status", "Defeatable" },
     },
     summary = [=[The Darkness is a boss in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422806,
@@ -631,7 +625,7 @@ NS.RegisterNamedMob(210797, {
 -- === END: 210797 ===
 
 -- === ENTRY: 212412 ===
--- generated: 90b9a6125108
+-- generated: 03a01fc1a9ee
 NS.RegisterNamedMob(212412, {
     name = "Sootsnout",
     subtitle = "Kobold",
@@ -648,7 +642,6 @@ NS.RegisterNamedMob(212412, {
     summary = [=[
         Sootsnout is a kobold located in the Hall of the Candle King in Darkflame Cleft. She summoned Wickbreaker during Retaking the Mines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426677,
@@ -676,7 +669,7 @@ NS.RegisterNamedMob(212412, {
 -- === END: 212412 ===
 
 -- === ENTRY: 210810 ===
--- generated: be18c05754e8
+-- generated: 1e2a04a76d6e
 NS.RegisterNamedMob(210810, {
     name = "Menial Laborer",
     subtitle = "Kobold",
@@ -691,7 +684,6 @@ NS.RegisterNamedMob(210810, {
         { "Status", "Killable" },
     },
     summary = [=[Menial Laborers are kobolds located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425565,
@@ -707,7 +699,7 @@ NS.RegisterNamedMob(210810, {
 -- === END: 210810 ===
 
 -- === ENTRY: 211121 ===
--- generated: 805f2961963c
+-- generated: 4cfce96f31c2
 NS.RegisterNamedMob(211121, {
     name = "Rank Overseer",
     subtitle = "Swolbold",
@@ -721,7 +713,6 @@ NS.RegisterNamedMob(211121, {
         { "Status", "Killable" },
     },
     summary = [=[Rank Overseers are swolbolds located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428066,
@@ -748,7 +739,7 @@ NS.RegisterNamedMob(211121, {
 -- === END: 211121 ===
 
 -- === ENTRY: 210812 ===
--- generated: 9dd3c808e1f2
+-- generated: de354b65c83f
 NS.RegisterNamedMob(210812, {
     name = "Royal Wicklighter",
     subtitle = "Kobold",
@@ -762,7 +753,6 @@ NS.RegisterNamedMob(210812, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Wicklighters are kobolds located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428019,
@@ -781,7 +771,7 @@ NS.RegisterNamedMob(210812, {
 -- === END: 210812 ===
 
 -- === ENTRY: 210818 ===
--- generated: fe26eb86d96d
+-- generated: 1d62c7d6042b
 NS.RegisterNamedMob(210818, {
     name = "Lowly Moleherd",
     subtitle = "Kobold",
@@ -795,7 +785,6 @@ NS.RegisterNamedMob(210818, {
         { "Status", "Killable" },
     },
     summary = [=[Lowly Moleherds are kobolds located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425536,
@@ -821,7 +810,7 @@ NS.RegisterNamedMob(210818, {
 -- === END: 210818 ===
 
 -- === ENTRY: 211977 ===
--- generated: 8d8dfcbd8cd4
+-- generated: e38c24a87c72
 NS.RegisterNamedMob(211977, {
     name = "Pack Mole",
     subtitle = "Mole",
@@ -835,7 +824,6 @@ NS.RegisterNamedMob(211977, {
         { "Status", "Killable" },
     },
     summary = [=[Pack Moles are moles located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427929,
@@ -851,7 +839,7 @@ NS.RegisterNamedMob(211977, {
 -- === END: 211977 ===
 
 -- === ENTRY: 208450 ===
--- generated: 7c0273d9fee1
+-- generated: 976f694007d1
 NS.RegisterNamedMob(208450, {
     name = "Wandering Candle",
     subtitle = "Wax golem",
@@ -865,7 +853,6 @@ NS.RegisterNamedMob(208450, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Candles are wax golems located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 430171,
@@ -884,7 +871,7 @@ NS.RegisterNamedMob(208450, {
 -- === END: 208450 ===
 
 -- === ENTRY: 212383 ===
--- generated: ce7aa6726ce0
+-- generated: 785766750b2f
 NS.RegisterNamedMob(212383, {
     name = "Kobold Taskworker",
     subtitle = "Kobold",
@@ -898,7 +885,6 @@ NS.RegisterNamedMob(212383, {
         { "Status", "Killable" },
     },
     summary = [=[Kobold Taskworkers are kobolds located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426883,
@@ -912,7 +898,7 @@ NS.RegisterNamedMob(212383, {
 -- === END: 212383 ===
 
 -- === ENTRY: blazing_fiend_darkflame_cleft ===
--- generated: 97b83cc2589c
+-- generated: fb305e0788cb
 NS.RegisterNamedMob("blazing_fiend_darkflame_cleft", {
     name = "Blazing Fiend (Darkflame Cleft)",
     subtitle = "Fire elemental",
@@ -926,7 +912,6 @@ NS.RegisterNamedMob("blazing_fiend_darkflame_cleft", {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Fiends are fire elementals located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424322,
@@ -942,7 +927,7 @@ NS.RegisterNamedMob("blazing_fiend_darkflame_cleft", {
 -- === END: blazing_fiend_darkflame_cleft ===
 
 -- === ENTRY: 213913 ===
--- generated: 8ee48cee461b
+-- generated: e169842b1c08
 NS.RegisterNamedMob(213913, {
     name = "Kobold Flametender",
     subtitle = "Kobold",
@@ -956,7 +941,6 @@ NS.RegisterNamedMob(213913, {
         { "Status", "Killable" },
     },
     summary = [=[Kobold Flametenders are kobolds located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428563,
@@ -970,7 +954,7 @@ NS.RegisterNamedMob(213913, {
 -- === END: 213913 ===
 
 -- === ENTRY: 208457 ===
--- generated: ef0ce23e479f
+-- generated: a1c2f592b3cf
 NS.RegisterNamedMob(208457, {
     name = "Skittering Darkness",
     subtitle = "Fleshbeast",
@@ -985,7 +969,6 @@ NS.RegisterNamedMob(208457, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Darknesses are fleshbeasts located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422393,
@@ -999,7 +982,7 @@ NS.RegisterNamedMob(208457, {
 -- === END: 208457 ===
 
 -- === ENTRY: 210539 ===
--- generated: c0017f3dd271
+-- generated: 5ddd4b6c58a3
 NS.RegisterNamedMob(210539, {
     name = "Corridor Creeper",
     subtitle = "Serpent of N'Zoth",
@@ -1016,7 +999,6 @@ NS.RegisterNamedMob(210539, {
     summary = [=[
         Corridor Creepers are serpents of N'Zoth located in Darkflame Cleft. Some are sleeping and are named Corridor Sleepers until awakened.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422628,
@@ -1030,7 +1012,7 @@ NS.RegisterNamedMob(210539, {
 -- === END: 210539 ===
 
 -- === ENTRY: 208456 ===
--- generated: dca77e508297
+-- generated: b71659e1fe5f
 NS.RegisterNamedMob(208456, {
     name = "Shuffling Horror",
     subtitle = "Fleshbeast",
@@ -1044,7 +1026,6 @@ NS.RegisterNamedMob(208456, {
         { "Status", "Killable" },
     },
     summary = [=[Shuffling Horrors are fleshbeasts located in Darkflame Cleft.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422541,

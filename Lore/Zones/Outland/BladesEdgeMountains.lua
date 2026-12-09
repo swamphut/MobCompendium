@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 22241 ===
--- generated: 2de59fa71bef
+-- generated: df34a63001a2
 NS.RegisterNamedMob(22241, {
     name = "Bash'ir Raider",
     subtitle = "Ethereal · Bash'ir",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(22241, {
         { "Status", "Killable" },
     },
     summary = [=[Bash'ir Raiders are ethereals located in Bash'ir Landing in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35922,
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(22241, {
 -- === END: 22241 ===
 
 -- === ENTRY: 22181 ===
--- generated: d15854aebc5d
+-- generated: 5aad0de03477
 NS.RegisterNamedMob(22181, {
     name = "Aether Ray",
     subtitle = "Nether ray",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob(22181, {
 
         When wrangled for the related quests, their name changes to Wrangled Aether Ray.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35333,
@@ -80,7 +78,7 @@ NS.RegisterNamedMob(22181, {
 -- === END: 22181 ===
 
 -- === ENTRY: 23153 ===
--- generated: 5dac125caca0
+-- generated: aa7e0a00dafc
 NS.RegisterNamedMob(23153, {
     name = "Bash'ir Surveyor",
     subtitle = "Ethereal · Bash'ir",
@@ -97,7 +95,6 @@ NS.RegisterNamedMob(23153, {
     summary = [=[
         The Bash'ir Surveyor is an ethereal who wanders around the Crystal Spine in the Blade's Edge Mountains, along with 2 Mana-Debt Slaves. Upon getting close to the various creatures that live there, he will put them into a stasis field for a short time. Periodically, he will order the slaves to check the crystals that are found there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40881,
@@ -134,7 +131,7 @@ NS.RegisterNamedMob(23153, {
 -- === END: 23153 ===
 
 -- === ENTRY: 22175 ===
--- generated: 27577122823c
+-- generated: ad54eda552ab
 NS.RegisterNamedMob(22175, {
     name = "Apexis Flayer",
     subtitle = "Rock flayer · Apexis flayers",
@@ -148,7 +145,6 @@ NS.RegisterNamedMob(22175, {
         { "Location", "Blade's Edge Mountains" },
     },
     summary = [=[Apexis Flayers are rock flayers found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -220,7 +216,7 @@ NS.RegisterNamedMob(23390, {
 -- === END: 23390 ===
 
 -- === ENTRY: 19973 ===
--- generated: e85790a30b91
+-- generated: 81194a97da1e
 NS.RegisterNamedMob(19973, {
     name = "Abyssal Flamebringer",
     subtitle = "Abyssal · Burning Legion",
@@ -237,7 +233,6 @@ NS.RegisterNamedMob(19973, {
     summary = [=[
         Abyssal Flamebringers are abyssals found at Forge Camp: Terror in the Blade's Edge Mountains. They are good for roasting foods on. Due to their AoE infernal attack (Abyssal Strike) that inflicts around 800 damage, and also the fact that they are immune to fire damage and therefore to anything the fire elementals can use, they are pretty good to enslave as a Warlock.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37633,
@@ -307,7 +302,7 @@ NS.RegisterNamedMob(21470, {
 -- === END: 21470 ===
 
 -- === ENTRY: 23247 ===
--- generated: fc68de4fc68a
+-- generated: 466741b37178
 NS.RegisterNamedMob(23247, {
     name = "Bash'ir Subprimal",
     subtitle = "Ethereal · Bash'ir",
@@ -322,7 +317,6 @@ NS.RegisterNamedMob(23247, {
         { "Status", "Killable" },
     },
     summary = [=[Bash'ir Subprimals are ethereals located in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15232,
@@ -336,7 +330,7 @@ NS.RegisterNamedMob(23247, {
 -- === END: 23247 ===
 
 -- === ENTRY: 22242 ===
--- generated: 560ab15cff0d
+-- generated: 48e758dc0394
 NS.RegisterNamedMob(22242, {
     name = "Bash'ir Spell-Thief",
     subtitle = "Ethereal · Bash'ir",
@@ -351,7 +345,6 @@ NS.RegisterNamedMob(22242, {
         { "Status", "Killable" },
     },
     summary = [=[Bash'ir Spell-Thief can be found in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38860,
@@ -365,7 +358,7 @@ NS.RegisterNamedMob(22242, {
 -- === END: 22242 ===
 
 -- === ENTRY: 23368 ===
--- generated: fe14f3dbf198
+-- generated: 0c1337ed36c2
 NS.RegisterNamedMob(23368, {
     name = "Bash'ir Controller",
     subtitle = "Ethereal · Bash'ir",
@@ -380,7 +373,6 @@ NS.RegisterNamedMob(23368, {
         { "Status", "Killable" },
     },
     summary = [=[Bash'ir Controllers are ethereals located in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34944,
@@ -402,7 +394,7 @@ NS.RegisterNamedMob(23368, {
 -- === END: 23368 ===
 
 -- === ENTRY: 22243 ===
--- generated: 4535355b62f2
+-- generated: d5e86b475753
 NS.RegisterNamedMob(22243, {
     name = "Bash'ir Arcanist",
     subtitle = "Ethereal · Bash'ir",
@@ -416,7 +408,6 @@ NS.RegisterNamedMob(22243, {
         { "Location", "Bash'ir Landing, Blade's Edge Mountains" },
     },
     summary = [=[Bash'ir Arcanists are located at Bash'ir Landing in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -470,7 +461,7 @@ NS.RegisterNamedMob(21817, {
 -- === END: 21817 ===
 
 -- === ENTRY: 22275 ===
--- generated: 99dc3f8761da
+-- generated: d37efaaf8528
 NS.RegisterNamedMob(22275, {
     name = "Apexis Guardian",
     subtitle = "Colossus",
@@ -486,7 +477,6 @@ NS.RegisterNamedMob(22275, {
     summary = [=[
         Apexis Guardians can be found in Blade's Edge Mountains. A guardian is summoned from an apexis monument for 35 Apexis Shard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40846,
@@ -514,7 +504,7 @@ NS.RegisterNamedMob(22275, {
 -- === END: 22275 ===
 
 -- === ENTRY: 20095 ===
--- generated: b19d4d0ccbee
+-- generated: 4e48baacd6e8
 NS.RegisterNamedMob(20095, {
     name = "Grimnok Battleborn",
     subtitle = "Ogre · Bloodmaul clan",
@@ -531,7 +521,6 @@ NS.RegisterNamedMob(20095, {
     summary = [=[
         Grimnok Battleborn is the ogre leading the Bloodmaul clan atop Southmaul Tower at the Bloodmaul Outpost in the Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37786,
@@ -563,7 +552,7 @@ NS.RegisterNamedMob(20095, {
 -- === END: 20095 ===
 
 -- === ENTRY: 23414 ===
--- generated: bae0fcf2dabc
+-- generated: 86192609710c
 NS.RegisterNamedMob(23414, {
     name = "Bash'ir Inquisitor",
     subtitle = "Ethereal · Bash'ir",
@@ -578,7 +567,6 @@ NS.RegisterNamedMob(23414, {
         { "Status", "Killable" },
     },
     summary = [=[Bash'ir Inquisitors are ethereals located in Bash'ir Landing in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40935,
@@ -597,7 +585,7 @@ NS.RegisterNamedMob(23414, {
 -- === END: 23414 ===
 
 -- === ENTRY: 23332 ===
--- generated: 85e441d5aea3
+-- generated: 4d45612d204b
 NS.RegisterNamedMob(23332, {
     name = "Bash'ir Reckoner",
     subtitle = "Ethereal · Bash'ir",
@@ -612,7 +600,6 @@ NS.RegisterNamedMob(23332, {
         { "Status", "Killable" },
     },
     summary = [=[Bash'ir Reckoners are ethereals located at Bash'ir Landing in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40935,
@@ -664,7 +651,7 @@ NS.RegisterNamedMob(23391, {
 -- === END: 23391 ===
 
 -- === ENTRY: 23249 ===
--- generated: f50c20f07ad9
+-- generated: fa8978597be3
 NS.RegisterNamedMob(23249, {
     name = "Bash'ir Flesh Fiend",
     subtitle = "Fleshbeast · Bash'ir",
@@ -679,7 +666,6 @@ NS.RegisterNamedMob(23249, {
         { "Status", "Killable" },
     },
     summary = [=[Bash'ir Flesh Fiends are fleshbeasts found in Bash'ir Landing in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29935,
@@ -698,7 +684,7 @@ NS.RegisterNamedMob(23249, {
 -- === END: 23249 ===
 
 -- === ENTRY: 19747 ===
--- generated: 215a27750caf
+-- generated: 11abcb225d9c
 NS.RegisterNamedMob(19747, {
     name = "Baelmon the Hound-Master",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -714,7 +700,6 @@ NS.RegisterNamedMob(19747, {
     summary = [=[
         Baelmon the Hound-Master is in charge of the summoning of Wrath Hounds and Lesser Wrath Hounds in Blade's Edge Mountains, resides at Death's Door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -765,7 +750,7 @@ NS.RegisterNamedMob(19747, {
 -- === END: 19747 ===
 
 -- === ENTRY: 19995 ===
--- generated: 75146d9b07cf
+-- generated: 2e0775739bb9
 NS.RegisterNamedMob(19995, {
     name = "Bladespire Brute (Blade's Edge Mountains)",
     subtitle = "Ogre · Bladespire clan",
@@ -780,7 +765,6 @@ NS.RegisterNamedMob(19995, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Brutes are ogres located in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodmaul Intoxication",
@@ -817,7 +801,7 @@ NS.RegisterNamedMob(19995, {
 -- === END: 19995 ===
 
 -- === ENTRY: 20729 ===
--- generated: 738eee7c415c
+-- generated: 8d7cf07652ba
 NS.RegisterNamedMob(20729, {
     name = "Bladespire Ravager",
     subtitle = "Raptor",
@@ -831,7 +815,6 @@ NS.RegisterNamedMob(20729, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Ravagers are raptors found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22911,
@@ -889,7 +872,7 @@ NS.RegisterNamedMob(21446, {
 -- === END: 21446 ===
 
 -- === ENTRY: 19997 ===
--- generated: 12e6b5a35599
+-- generated: c44310cc1601
 NS.RegisterNamedMob(19997, {
     name = "Bladespire Enforcer",
     subtitle = "Ogre · Bladespire clan",
@@ -904,7 +887,6 @@ NS.RegisterNamedMob(19997, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Enforcers are ogres located in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -932,7 +914,7 @@ NS.RegisterNamedMob(19997, {
 -- === END: 19997 ===
 
 -- === ENTRY: 20728 ===
--- generated: 624f1b78fe1a
+-- generated: f4ba6298cdcb
 NS.RegisterNamedMob(20728, {
     name = "Bladespire Raptor",
     subtitle = "Raptor",
@@ -946,7 +928,6 @@ NS.RegisterNamedMob(20728, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Raptors are raptors found at Bladespire Hold in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35321,
@@ -968,7 +949,7 @@ NS.RegisterNamedMob(20728, {
 -- === END: 20728 ===
 
 -- === ENTRY: 21033 ===
--- generated: 558627c89e71
+-- generated: 8b1c4629947f
 NS.RegisterNamedMob(21033, {
     name = "Bladewing Bloodletter",
     subtitle = "Rylak",
@@ -984,7 +965,6 @@ NS.RegisterNamedMob(21033, {
     summary = [=[
         Bladewing Bloodletters are mutated rylaks found south of Thunderlord Stronghold in the Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37838,
@@ -1009,7 +989,7 @@ NS.RegisterNamedMob(21033, {
 -- === END: 21033 ===
 
 -- === ENTRY: 20766 ===
--- generated: efb46b105f4b
+-- generated: 9ff4d23e4005
 NS.RegisterNamedMob(20766, {
     name = "Bladespire Mystic",
     subtitle = "Ogre mage · Bladespire clan",
@@ -1024,7 +1004,6 @@ NS.RegisterNamedMob(20766, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Mystics are ogre mages located at the Bladespire Grounds in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37599,
@@ -1086,7 +1065,7 @@ NS.RegisterNamedMob(22108, {
 -- === END: 22108 ===
 
 -- === ENTRY: 19996 ===
--- generated: c0c6dd6d79bb
+-- generated: b635fd2cb4aa
 NS.RegisterNamedMob(19996, {
     name = "Bladespire Battlemage",
     subtitle = "Ogre mage · Bladespire clan",
@@ -1101,7 +1080,6 @@ NS.RegisterNamedMob(19996, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Battlemages are ogre mages located in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -1152,7 +1130,7 @@ NS.RegisterNamedMob(21497, {
 -- === END: 21497 ===
 
 -- === ENTRY: 19998 ===
--- generated: 27769756c437
+-- generated: 90740699b2fe
 NS.RegisterNamedMob(19998, {
     name = "Bladespire Shaman",
     subtitle = "Ogre · Bladespire clan",
@@ -1167,7 +1145,6 @@ NS.RegisterNamedMob(19998, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Shaman are ogres located in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35240,
@@ -1227,7 +1204,7 @@ NS.RegisterNamedMob(19998, {
 -- === END: 19998 ===
 
 -- === ENTRY: 20330 ===
--- generated: 6445773224c4
+-- generated: dd22ea2ba805
 NS.RegisterNamedMob(20330, {
     name = "Bloodmaul Battle Worg",
     subtitle = "Worg · Bloodmaul clan",
@@ -1244,7 +1221,6 @@ NS.RegisterNamedMob(20330, {
     summary = [=[
         Bloodmaul Battle Worgs are worgs found in the Daggermaw Canyon and Bloodmaul Camp in the Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37776,
@@ -1258,7 +1234,7 @@ NS.RegisterNamedMob(20330, {
 -- === END: 20330 ===
 
 -- === ENTRY: 20765 ===
--- generated: a60bcb7c7d1f
+-- generated: 833047e0b24c
 NS.RegisterNamedMob(20765, {
     name = "Bladespire Crusher",
     subtitle = "Ogre · Bladespire clan",
@@ -1273,7 +1249,6 @@ NS.RegisterNamedMob(20765, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Crushers are ogres located at the Bladespire Grounds in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1306,7 +1281,7 @@ NS.RegisterNamedMob(20765, {
 -- === END: 20765 ===
 
 -- === ENTRY: 21975 ===
--- generated: 319ae291546f
+-- generated: 962bbfc0ddf0
 NS.RegisterNamedMob(21975, {
     name = "Bladespire Sober Defender",
     subtitle = "Ogre · Bladespire clan",
@@ -1321,7 +1296,6 @@ NS.RegisterNamedMob(21975, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Sober Defenders are ogres located in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1350,7 +1324,7 @@ NS.RegisterNamedMob(21975, {
 -- === END: 21975 ===
 
 -- === ENTRY: 19991 ===
--- generated: d09f3d92c496
+-- generated: 0fdf55754af5
 NS.RegisterNamedMob(19991, {
     name = "Bloodmaul Brute (Blade's Edge Mountains)",
     subtitle = "Ogre · Bloodmaul clan",
@@ -1367,7 +1341,6 @@ NS.RegisterNamedMob(19991, {
     summary = [=[
         Bloodmaul Brutes are ogres located in Bloodmaul Ravine and Bloodmaul Outpost in the Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34932,
@@ -1402,7 +1375,7 @@ NS.RegisterNamedMob(19991, {
 -- === END: 19991 ===
 
 -- === ENTRY: 20756 ===
--- generated: e77953b7af1c
+-- generated: 5ee84913a7c6
 NS.RegisterNamedMob(20756, {
     name = "Bladespire Chef (Blade's Edge Mountains)",
     subtitle = "Ogre · Bladespire clan",
@@ -1417,7 +1390,6 @@ NS.RegisterNamedMob(20756, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Chefs are ogres located in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Meat Slap",
@@ -1434,7 +1406,7 @@ NS.RegisterNamedMob(20756, {
 -- === END: 20756 ===
 
 -- === ENTRY: 21296 ===
--- generated: be28438bf022
+-- generated: 8240bf33e2bf
 NS.RegisterNamedMob(21296, {
     name = "Bladespire Champion",
     subtitle = "Ogre · Bladespire clan",
@@ -1449,7 +1421,6 @@ NS.RegisterNamedMob(21296, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Champions are ogres found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35240,
@@ -1493,7 +1464,7 @@ NS.RegisterNamedMob(21296, {
 -- === END: 21296 ===
 
 -- === ENTRY: 19957 ===
--- generated: dd1eb21fe086
+-- generated: 6bf264d3a979
 NS.RegisterNamedMob(19957, {
     name = "Bloodmaul Brewmaster",
     subtitle = "Ogre · Bloodmaul clan",
@@ -1510,7 +1481,6 @@ NS.RegisterNamedMob(19957, {
     summary = [=[
         Bloodmaul Brewmasters are ogres found in most Bloodmaul holdings in the central canyon in the Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37591,
@@ -1534,7 +1504,7 @@ NS.RegisterNamedMob(19957, {
 -- === END: 19957 ===
 
 -- === ENTRY: 20058 ===
--- generated: 3cece497daf3
+-- generated: c58775caf8fc
 NS.RegisterNamedMob(20058, {
     name = "Bloodmaul Dire Wolf",
     subtitle = "Dire wolf · Bloodmaul clan",
@@ -1551,7 +1521,6 @@ NS.RegisterNamedMob(20058, {
     summary = [=[
         Bloodmaul Dire Wolves are dire wolves found in the Blade's Edge Mountains, in the company of Bloodmaul ogres in Bloodmaul Outpost and Bloodmaul Ravine. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -1565,7 +1534,7 @@ NS.RegisterNamedMob(20058, {
 -- === END: 20058 ===
 
 -- === ENTRY: 20334 ===
--- generated: 3480cd33edb3
+-- generated: 945028bb2722
 NS.RegisterNamedMob(20334, {
     name = "Bladespire Cook",
     subtitle = "Ogre · Bladespire clan",
@@ -1580,7 +1549,6 @@ NS.RegisterNamedMob(20334, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Cooks are ogres located in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35240,
@@ -1629,7 +1597,7 @@ NS.RegisterNamedMob(20334, {
 -- === END: 20334 ===
 
 -- === ENTRY: 22044 ===
--- generated: 0e6bb450fd6c
+-- generated: 789f5b7cfac3
 NS.RegisterNamedMob(22044, {
     name = "Cavern Crawler",
     subtitle = "Spider",
@@ -1643,7 +1611,6 @@ NS.RegisterNamedMob(22044, {
         { "Status", "Killable" },
     },
     summary = [=[Cavern Crawlers are spiders found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1661,7 +1628,7 @@ NS.RegisterNamedMob(22044, {
 -- === END: 22044 ===
 
 -- === ENTRY: 20768 ===
--- generated: 6571165f999c
+-- generated: 259e5943a70b
 NS.RegisterNamedMob(20768, {
     name = "Gnosh Brognat",
     subtitle = "Ogre · Bladespire clan",
@@ -1676,7 +1643,6 @@ NS.RegisterNamedMob(20768, {
         { "Status", "Killable" },
     },
     summary = [=[Gnosh Brognat is an ogre found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37597,
@@ -1728,7 +1694,7 @@ NS.RegisterNamedMob(19956, {
 -- === END: 19956 ===
 
 -- === ENTRY: 22160 ===
--- generated: 939c4b1ec629
+-- generated: 80b845b08dfb
 NS.RegisterNamedMob(22160, {
     name = "Bloodmaul Taskmaster",
     subtitle = "Ogre · Bloodmaul clan",
@@ -1745,7 +1711,6 @@ NS.RegisterNamedMob(22160, {
     summary = [=[
         Bloodmaul Taskmasters are ogres found in Daggermaw Canyon in Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37786,
@@ -1792,7 +1757,7 @@ NS.RegisterNamedMob(22480, {
 -- === END: 22480 ===
 
 -- === ENTRY: 21238 ===
--- generated: f74418f8c110
+-- generated: 469a63db23f6
 NS.RegisterNamedMob(21238, {
     name = "Bloodmaul Drudger",
     subtitle = "Ogre · Bloodmaul clan",
@@ -1809,7 +1774,6 @@ NS.RegisterNamedMob(21238, {
     summary = [=[
         Bloodmaul Drudgers are ogres found in Draenethyst Mine in the Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34932,
@@ -1840,7 +1804,7 @@ NS.RegisterNamedMob(21238, {
 -- === END: 21238 ===
 
 -- === ENTRY: 19994 ===
--- generated: 9bed4d6307ea
+-- generated: f0f1a8ff1a5d
 NS.RegisterNamedMob(19994, {
     name = "Bloodmaul Warlock",
     subtitle = "Ogre mage · Bloodmaul clan",
@@ -1857,7 +1821,6 @@ NS.RegisterNamedMob(19994, {
     summary = [=[
         Bloodmaul Warlocks are ogre magi found in Daggermaw Canyon and Bloodmaul Camp in the Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34932,
@@ -1893,7 +1856,7 @@ NS.RegisterNamedMob(19994, {
 -- === END: 19994 ===
 
 -- === ENTRY: 21294 ===
--- generated: 2d633b15f63f
+-- generated: 68bc114db944
 NS.RegisterNamedMob(21294, {
     name = "Bloodmaul Goon",
     subtitle = "Ogre · Bloodmaul clan",
@@ -1910,7 +1873,6 @@ NS.RegisterNamedMob(21294, {
     summary = [=[
         Bloodmaul Goons are Bloodmaul ogres that run up the tower to attack the player, after Bladespire Clan Banner is placed, in Bloodmaul Outpost in Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10966,
@@ -1936,7 +1898,7 @@ NS.RegisterNamedMob(21294, {
 -- === END: 21294 ===
 
 -- === ENTRY: 19992 ===
--- generated: 4bf379c25924
+-- generated: 96b92e78c38c
 NS.RegisterNamedMob(19992, {
     name = "Bloodmaul Shaman",
     subtitle = "Ogre · Bloodmaul clan",
@@ -1953,7 +1915,6 @@ NS.RegisterNamedMob(19992, {
     summary = [=[
         Bloodmaul Shaman are ogres located in Bloodmaul Ravine in the Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34932,
@@ -2015,7 +1976,7 @@ NS.RegisterNamedMob("cogblade_raptor", {
 -- === END: cogblade_raptor ===
 
 -- === ENTRY: 23353 ===
--- generated: 853ce8212924
+-- generated: ddf65753bf0a
 NS.RegisterNamedMob(23353, {
     name = "Braxxus",
     subtitle = "Fel beast",
@@ -2031,7 +1992,6 @@ NS.RegisterNamedMob(23353, {
     summary = [=[
         Braxxus is a fel beast that can be summoned from Fel Crystal Prisms in Forge Camp: Wrath and Forge Camp: Terror in the Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41437,
@@ -2076,7 +2036,7 @@ NS.RegisterNamedMob(23353, {
 -- === END: 23353 ===
 
 -- === ENTRY: 19948 ===
--- generated: 9bf08d833259
+-- generated: 6fe48fa91c71
 NS.RegisterNamedMob(19948, {
     name = "Bloodmaul Skirmisher",
     subtitle = "Ogre · Bloodmaul clan",
@@ -2093,7 +2053,6 @@ NS.RegisterNamedMob(19948, {
     summary = [=[
         Bloodmaul Skirmishers are ogres located in Bloodmaul Ravine and Bloodmaul Outpost in the Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34932,
@@ -2182,7 +2141,7 @@ NS.RegisterNamedMob(21452, {
 -- === END: 21452 ===
 
 -- === ENTRY: 21046 ===
--- generated: 3c9b72264291
+-- generated: 479b7f316f8d
 NS.RegisterNamedMob(21046, {
     name = "Boulder'mok Brute",
     subtitle = "Ogre · Bladespire clan",
@@ -2197,7 +2156,6 @@ NS.RegisterNamedMob(21046, {
         { "Status", "Killable" },
     },
     summary = [=[Boulder'mok Brutes are ogres located in Raven's Wood in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37577,
@@ -2225,7 +2183,7 @@ NS.RegisterNamedMob(21046, {
 -- === END: 21046 ===
 
 -- === ENTRY: 22384 ===
--- generated: 670e6b4d4fc0
+-- generated: c355fda86761
 NS.RegisterNamedMob(22384, {
     name = "Bloodmaul Soothsayer",
     subtitle = "Ogre mage · Bloodmaul clan",
@@ -2242,7 +2200,6 @@ NS.RegisterNamedMob(22384, {
     summary = [=[
         Bloodmaul Soothsayers are ogre magi found in Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13787,
@@ -2266,7 +2223,7 @@ NS.RegisterNamedMob(22384, {
 -- === END: 22384 ===
 
 -- === ENTRY: 19993 ===
--- generated: f1dc1fa243d6
+-- generated: 66e330c44a07
 NS.RegisterNamedMob(19993, {
     name = "Bloodmaul Mauler",
     subtitle = "Ogre · Bloodmaul clan",
@@ -2283,7 +2240,6 @@ NS.RegisterNamedMob(19993, {
     summary = [=[
         Bloodmaul Maulers are ogres found in Daggermaw Canyon and Bloodmaul Camp in the Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34932,
@@ -2339,7 +2295,7 @@ NS.RegisterNamedMob(21189, {
 -- === END: 21189 ===
 
 -- === ENTRY: 21048 ===
--- generated: ed7233e540f8
+-- generated: b349dfa71fb6
 NS.RegisterNamedMob(21048, {
     name = "Boulder'mok Chieftain",
     subtitle = "Ogre · Bladespire clan",
@@ -2354,7 +2310,6 @@ NS.RegisterNamedMob(21048, {
         { "Status", "Killable" },
     },
     summary = [=[Boulder'mok Chieftain is an ogre found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35492,
@@ -2384,7 +2339,7 @@ NS.RegisterNamedMob(21048, {
 -- === END: 21048 ===
 
 -- === ENTRY: 19952 ===
--- generated: 538e74e2ede0
+-- generated: 570779d09f16
 NS.RegisterNamedMob(19952, {
     name = "Bloodmaul Geomancer",
     subtitle = "Ogre mage · Bloodmaul clan",
@@ -2401,7 +2356,6 @@ NS.RegisterNamedMob(19952, {
     summary = [=[
         Bloodmaul Geomancers are ogres found in Bloodmaul Ravine and Bloodmaul Outpost in the Blade's Edge Mountains. They become once becoming neutral with Ogri'la. However, they remain attackable without damaging Ogri'la reputation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34932,
@@ -2435,7 +2389,7 @@ NS.RegisterNamedMob(19952, {
 -- === END: 19952 ===
 
 -- === ENTRY: 19961 ===
--- generated: 8fa7df269ea7
+-- generated: 03b44bef1192
 NS.RegisterNamedMob(19961, {
     name = "Doomforge Attendant",
     subtitle = "Gan'arg · Burning Legion",
@@ -2450,7 +2404,6 @@ NS.RegisterNamedMob(19961, {
         { "Status", "Killable" },
     },
     summary = [=[Doomforge Attendants are gan'arg located in Forge Camp: Anger in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36846,
@@ -2475,7 +2428,7 @@ NS.RegisterNamedMob(19961, {
 -- === END: 19961 ===
 
 -- === ENTRY: 23174 ===
--- generated: 3562ed6ea9bb
+-- generated: aa192ef8ce35
 NS.RegisterNamedMob(23174, {
     name = "Crystalfused Miner",
     subtitle = "Gan'arg · Burning Legion",
@@ -2492,7 +2445,6 @@ NS.RegisterNamedMob(23174, {
     summary = [=[
         Crystalfused Miners are gan'arg that can be found patrolling the westernmost plateau in the Blade's Edge Mountains, along with the Mo'arg Extractor. They will spawn at either Forge Camp: Terror or Forge Camp: Wrath and will patrol towards the Vortex Summit. There, they will stop at 2 spots, where they will attempt to mine the crystals in the area. After that, they will head back to the forge camp they came from, where they will despawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32614,
@@ -2510,7 +2462,7 @@ NS.RegisterNamedMob(23174, {
 -- === END: 23174 ===
 
 -- === ENTRY: 20753 ===
--- generated: abaa1920bab8
+-- generated: 77de5776e332
 NS.RegisterNamedMob(20753, {
     name = "Dorgok",
     subtitle = "Ogre mage · Bloodmaul clan",
@@ -2529,7 +2481,6 @@ NS.RegisterNamedMob(20753, {
 
         For Alliance characters Dorgok drops Gorgrom's Favor which begins a new quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -2582,7 +2533,7 @@ NS.RegisterNamedMob(23250, {
 -- === END: 23250 ===
 
 -- === ENTRY: 19960 ===
--- generated: a1f473d4b3aa
+-- generated: af5c71d35f0a
 NS.RegisterNamedMob(19960, {
     name = "Doomforge Engineer",
     subtitle = "Mo'arg · Burning Legion",
@@ -2597,7 +2548,6 @@ NS.RegisterNamedMob(19960, {
         { "Status", "Killable" },
     },
     summary = [=[Doomforge Engineers can be found in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36253,
@@ -2624,7 +2574,7 @@ NS.RegisterNamedMob(19960, {
 -- === END: 19960 ===
 
 -- === ENTRY: 22443 ===
--- generated: 60251877a9d0
+-- generated: c74215c7b359
 NS.RegisterNamedMob(22443, {
     name = "Death's Door Fel Cannon",
     subtitle = "Fel cannon · Burning Legion",
@@ -2639,7 +2589,6 @@ NS.RegisterNamedMob(22443, {
         { "Location", "Death's Door, Blade's Edge Mountains" },
     },
     summary = [=[Death's Door Fel Cannons are fel cannons located at Death's Door in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39222,
@@ -2679,7 +2628,7 @@ NS.RegisterNamedMob(22052, {
 -- === END: 22052 ===
 
 -- === ENTRY: 21042 ===
--- generated: a0f7b2a3b209
+-- generated: 7e05485424f8
 NS.RegisterNamedMob(21042, {
     name = "Dire Raven",
     subtitle = "Raven",
@@ -2694,7 +2643,6 @@ NS.RegisterNamedMob(21042, {
     summary = [=[
         Dire Ravens are large ravens found in Raven's Wood in Blade's Edge Mountains. Blackscale often times comes down from his flight to kill the Dire Raven in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31273,
@@ -2766,7 +2714,7 @@ NS.RegisterNamedMob(22826, {
 -- === END: 22826 ===
 
 -- === ENTRY: 19978 ===
--- generated: 8a3f76f0e4f5
+-- generated: aa129a64cdbf
 NS.RegisterNamedMob(19978, {
     name = "Deathforge Over-Smith",
     subtitle = "Mo'arg · Burning Legion",
@@ -2780,7 +2728,6 @@ NS.RegisterNamedMob(19978, {
         { "Location", "Death's Door, Blade's Edge Mountains" },
     },
     summary = [=[Deathforge Over-Smiths are mo'arg located in Death's Door in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36486,
@@ -2805,7 +2752,7 @@ NS.RegisterNamedMob(19978, {
 -- === END: 19978 ===
 
 -- === ENTRY: 21023 ===
--- generated: a5737e7f4394
+-- generated: d897f82185fb
 NS.RegisterNamedMob(21023, {
     name = "Stronglimb Deeproot",
     subtitle = "Ancient of War",
@@ -2823,7 +2770,6 @@ NS.RegisterNamedMob(21023, {
 
         Herbalists can gather from his corpse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11922,
@@ -2848,7 +2794,7 @@ NS.RegisterNamedMob(21023, {
 -- === END: 21023 ===
 
 -- === ENTRY: 22255 ===
--- generated: 0dc8cb16ee84
+-- generated: 0280b1964049
 NS.RegisterNamedMob(22255, {
     name = "Daggertail Lizard",
     subtitle = "Warp stalker",
@@ -2864,7 +2810,6 @@ NS.RegisterNamedMob(22255, {
     summary = [=[
         Daggertail Lizards are warp stalkers located on the Crystal Spine plateau in the Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32942,
@@ -2883,7 +2828,7 @@ NS.RegisterNamedMob(22255, {
 -- === END: 22255 ===
 
 -- === ENTRY: 22019 ===
--- generated: 62a039b3763d
+-- generated: 381bfc9af6a4
 NS.RegisterNamedMob(22019, {
     name = "Kolphis Darkscale",
     subtitle = "Orc · Wyrmcult",
@@ -2899,7 +2844,6 @@ NS.RegisterNamedMob(22019, {
     summary = [=[
         Kolphis Darkscale can be found in Blade's Edge Mountains. Normally hostile to players, however while Overseer Disguise is worn he'll be friendly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2936,7 +2880,7 @@ NS.RegisterNamedMob(22019, {
 -- === END: 22019 ===
 
 -- === ENTRY: 20751 ===
--- generated: ee1bad2843e0
+-- generated: 9dcb9361667f
 NS.RegisterNamedMob(20751, {
     name = "Daggermaw Lashtail",
     subtitle = "Raptor",
@@ -2949,7 +2893,6 @@ NS.RegisterNamedMob(20751, {
         { "Location", "Blade's Edge Mountains" },
     },
     summary = [=[Daggermaw Lashtail can be found in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35570,
@@ -3003,7 +2946,7 @@ NS.RegisterNamedMob(21519, {
 -- === END: 21519 ===
 
 -- === ENTRY: 19979 ===
--- generated: f84ce09823e3
+-- generated: 9bb24484c106
 NS.RegisterNamedMob(19979, {
     name = "Deathforge Technician",
     subtitle = "Gan'arg · Burning Legion",
@@ -3020,7 +2963,6 @@ NS.RegisterNamedMob(19979, {
     summary = [=[
         Deathforge Technicians are gan'arg that work on the devices in Death's Door of Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36825,
@@ -3043,7 +2985,7 @@ NS.RegisterNamedMob(19979, {
 -- === END: 19979 ===
 
 -- === ENTRY: 21032 ===
--- generated: cabffadbe993
+-- generated: 395408ffc3c7
 NS.RegisterNamedMob(21032, {
     name = "Dreadwing",
     subtitle = "Nether dragon · Netherwing dragonflight",
@@ -3057,7 +2999,6 @@ NS.RegisterNamedMob(21032, {
         { "Location", "Blade's Edge Mountains" },
     },
     summary = [=[Dreadwing is a nether dragon found in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36513,
@@ -3080,7 +3021,7 @@ NS.RegisterNamedMob(21032, {
 -- === END: 21032 ===
 
 -- === ENTRY: 19963 ===
--- generated: ec22a8dd8d2d
+-- generated: be87ffae3194
 NS.RegisterNamedMob(19963, {
     name = "Doomcryer",
     subtitle = "Shivarra",
@@ -3095,7 +3036,6 @@ NS.RegisterNamedMob(19963, {
     summary = [=[
         Doomcryer is a shivarra found in the Blade's Edge Mountains. She is in command of Forge Camp: Anger. In a quest, a player can convince Doomcryer's superior that Forge Camp: Anger has revolted. The commander believes that because Doomcryer did not alert her earlier, she must be undermining her authority. In the quest, You're Fired!, she has the adventurer kill Doomcryer to stop her constant undermining of her authority.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37629,
@@ -3142,7 +3082,7 @@ NS.RegisterNamedMob(21449, {
 -- === END: 21449 ===
 
 -- === ENTRY: 20731 ===
--- generated: c9534a942e19
+-- generated: 7b7a08993a35
 NS.RegisterNamedMob(20731, {
     name = "Droggam",
     subtitle = "Ogre mage · Bladespire clan",
@@ -3159,7 +3099,6 @@ NS.RegisterNamedMob(20731, {
     summary = [=[
         Droggam is an ogre mage found in Bladespire Hold in the Blade's Edge Mountains. Droggam is one of several leaders of the Bladespire clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball",
@@ -3189,7 +3128,7 @@ NS.RegisterNamedMob(20731, {
 -- === END: 20731 ===
 
 -- === ENTRY: 21123 ===
--- generated: 06bc42078870
+-- generated: efc9369fa3f7
 NS.RegisterNamedMob(21123, {
     name = "Felsworn Scalewing",
     subtitle = "Wind serpent",
@@ -3203,7 +3142,6 @@ NS.RegisterNamedMob(21123, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Scalewings can be found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32093,
@@ -3251,7 +3189,7 @@ NS.RegisterNamedMob(23385, {
 -- === END: 23385 ===
 
 -- === ENTRY: 115598 ===
--- generated: fdce604d0b29
+-- generated: b0028f9aaca4
 NS.RegisterNamedMob(115598, {
     name = "Empowered Earth Elemental",
     subtitle = "Unbound earth elemental",
@@ -3267,7 +3205,6 @@ NS.RegisterNamedMob(115598, {
     summary = [=[
         The Empowered Earth Elemental is an unbound earth elemental located in Bloodmaul Outpost in Blade's Edge Mountains accompanying Geo-Lord Garug.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82839,
@@ -3311,7 +3248,7 @@ NS.RegisterNamedMob(20668, {
 -- === END: 20668 ===
 
 -- === ENTRY: 21300 ===
--- generated: aeb5598e76f5
+-- generated: 82377a8d3775
 NS.RegisterNamedMob(21300, {
     name = "Fel Corrupter",
     subtitle = "Burning Legion",
@@ -3326,7 +3263,6 @@ NS.RegisterNamedMob(21300, {
     summary = [=[
         Fel Corrupters are servants of the Burning Legion who can be found in Blade's Edge Mountains. Killing them is the objective of Culling the Wild.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -3387,7 +3323,7 @@ NS.RegisterNamedMob(115597, {
 -- === END: 115597 ===
 
 -- === ENTRY: 20713 ===
--- generated: 88261dbf7b97
+-- generated: b423a5d45745
 NS.RegisterNamedMob(20713, {
     name = "Fey Drake",
     subtitle = "Faerie dragon",
@@ -3401,7 +3337,6 @@ NS.RegisterNamedMob(20713, {
         { "Status", "Killable" },
     },
     summary = [=[Fey Drakes are faerie dragons found in Veil Lashh in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36718,
@@ -3426,7 +3361,7 @@ NS.RegisterNamedMob(20713, {
 -- === END: 20713 ===
 
 -- === ENTRY: 21729 ===
--- generated: 321e13060fa9
+-- generated: 9c5eac68c349
 NS.RegisterNamedMob(21729, {
     name = "Electromental",
     subtitle = "Spark",
@@ -3440,7 +3375,6 @@ NS.RegisterNamedMob(21729, {
         { "Status", "Killable" },
     },
     summary = [=[Electromentals are sparks located in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37273,
@@ -3454,7 +3388,7 @@ NS.RegisterNamedMob(21729, {
 -- === END: 21729 ===
 
 -- === ENTRY: 22291 ===
--- generated: 0236fa9c658c
+-- generated: 730ca08fd3f6
 NS.RegisterNamedMob(22291, {
     name = "Furnace Guard",
     subtitle = "Felguard · Burning Legion",
@@ -3469,7 +3403,6 @@ NS.RegisterNamedMob(22291, {
         { "Status", "Killable" },
     },
     summary = [=[Furnace Guards are felguard guarding Forge Camp Wrath in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -3485,7 +3418,7 @@ NS.RegisterNamedMob(22291, {
 -- === END: 22291 ===
 
 -- === ENTRY: 21124 ===
--- generated: 9e765b5d6e75
+-- generated: c8913f292a7d
 NS.RegisterNamedMob(21124, {
     name = "Felsworn Daggermaw",
     subtitle = "Raptor",
@@ -3499,7 +3432,6 @@ NS.RegisterNamedMob(21124, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Daggermaws can be found in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7367,
@@ -3538,7 +3470,7 @@ NS.RegisterNamedMob(21423, {
 -- === END: 21423 ===
 
 -- === ENTRY: 21254 ===
--- generated: c29f184aecea
+-- generated: 6a6678a0abcb
 NS.RegisterNamedMob(21254, {
     name = "Dullgrom Dredger",
     subtitle = "Ogre · Bloodmaul clan",
@@ -3555,7 +3487,6 @@ NS.RegisterNamedMob(21254, {
     summary = [=[
         Dullgrom Dredgers are ogres who are being controlled by the arakkoa in Trogma's Claim in the Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -3599,7 +3530,7 @@ NS.RegisterNamedMob(21254, {
 -- === END: 21254 ===
 
 -- === ENTRY: 20730 ===
--- generated: 0989b6ecdc5e
+-- generated: e8a8e6a6eaa5
 NS.RegisterNamedMob(20730, {
     name = "Glumdor",
     subtitle = "Ogre",
@@ -3615,7 +3546,6 @@ NS.RegisterNamedMob(20730, {
     summary = [=[
         Glumdor is an ogre who patrols the front ramp leading to Gorr'Dim in Bladespire Hold in the Blade's Edge Mountains. He has a unique ability to steal the player's weapon and use it against them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32009,
@@ -3661,7 +3591,7 @@ NS.RegisterNamedMob(20730, {
 -- === END: 20730 ===
 
 -- === ENTRY: 20757 ===
--- generated: 66288aba0640
+-- generated: 192b9489ee01
 NS.RegisterNamedMob(20757, {
     name = "Fingrom",
     subtitle = "Ogre mage",
@@ -3677,7 +3607,6 @@ NS.RegisterNamedMob(20757, {
     summary = [=[
         Fingrom is an ogre located at Gruul's Lair in Blade's Edge Mountains. He leads the Bladespire ogres.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17145,
@@ -3716,7 +3645,7 @@ NS.RegisterNamedMob(20757, {
 -- === END: 20757 ===
 
 -- === ENTRY: 20555 ===
--- generated: cd94a5a3a657
+-- generated: 293ec802bb54
 NS.RegisterNamedMob(20555, {
     name = "Goc",
     subtitle = "Gronn",
@@ -3732,7 +3661,6 @@ NS.RegisterNamedMob(20555, {
     summary = [=[
         The gronn Goc is one of the seven sons of Gruul the Dragonkiller and the master of the Bladespire ogres. Both Baron Sablemane and Rexxar ask players to help them kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38783,
@@ -3759,7 +3687,7 @@ NS.RegisterNamedMob(20555, {
 -- === END: 20555 ===
 
 -- === ENTRY: 23261 ===
--- generated: 87a17a5d84b7
+-- generated: ddd84290ce4b
 NS.RegisterNamedMob(23261, {
     name = "Furywing",
     subtitle = "Black dragon · Black dragonflight",
@@ -3776,7 +3704,6 @@ NS.RegisterNamedMob(23261, {
     summary = [=[
         Furywing is a black dragon that flies over Bash'ir Landing and the Crystal Spine in the Blade's Edge Mountains. Adventurers should be very careful around Furywing - if she detects anyone she will spit a fireball at them, dealing ~3000 damage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -3803,7 +3730,7 @@ NS.RegisterNamedMob(23261, {
 -- === END: 23261 ===
 
 -- === ENTRY: 22281 ===
--- generated: 14a24139947b
+-- generated: ffca0a684e4c
 NS.RegisterNamedMob(22281, {
     name = "Galvanoth",
     subtitle = "Annihilan",
@@ -3819,7 +3746,6 @@ NS.RegisterNamedMob(22281, {
     summary = [=[
         Galvanoth is one of the defenders of Forge Camp: Wrath in Blade's Edge Mountains. Galvanoth is one of four demons that can be summoned when you insert 35 Apexis Shards into a Fel Crystal Prism. Before the patch 4.3.0 nerf, he hit for 1000 on a properly geared tank and required four to five people to kill.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39139,
@@ -3884,7 +3810,7 @@ NS.RegisterNamedMob(23323, {
 -- === END: 23323 ===
 
 -- === ENTRY: 22204 ===
--- generated: 48b7558a6aa0
+-- generated: 3584a53eacf9
 NS.RegisterNamedMob(22204, {
     name = "Fear Fiend",
     subtitle = "Terrorguard · Burning Legion",
@@ -3899,7 +3825,6 @@ NS.RegisterNamedMob(22204, {
         { "Status", "Killable" },
     },
     summary = [=[Fear Fiends are terrorguards located in Forge Camp: Terror in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34259,
@@ -3945,7 +3870,7 @@ NS.RegisterNamedMob(22827, {
 -- === END: 22827 ===
 
 -- === ENTRY: 20924 ===
--- generated: 49ae247b7e5f
+-- generated: b0df1b01b982
 NS.RegisterNamedMob(20924, {
     name = "Grishnath Basilisk",
     subtitle = "Basilisk · Grishna",
@@ -3960,7 +3885,6 @@ NS.RegisterNamedMob(20924, {
         { "Status", "Killable" },
     },
     summary = [=[Grishnath Basilisks are basilisks found in Grishnath in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37590,
@@ -3974,7 +3898,7 @@ NS.RegisterNamedMob(20924, {
 -- === END: 20924 ===
 
 -- === ENTRY: 20732 ===
--- generated: 7f26bf2c358b
+-- generated: 1e00f0d2aac8
 NS.RegisterNamedMob(20732, {
     name = "Gorr'Dim",
     subtitle = "Ogre mage · Bladespire clan",
@@ -3990,7 +3914,6 @@ NS.RegisterNamedMob(20732, {
     summary = [=[
         Gorr'Dim is an ogre mage found in Bladespire Hold in the Blade's Edge Mountains. Gorr'Dim is one of several leaders of the Bladespire clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15091,
@@ -4028,7 +3951,7 @@ NS.RegisterNamedMob(20732, {
 -- === END: 20732 ===
 
 -- === ENTRY: 19990 ===
--- generated: 5d2736108ba4
+-- generated: aef75098a0c7
 NS.RegisterNamedMob(19990, {
     name = "Grishna Scorncrow",
     subtitle = "Arakkoa · Grishna",
@@ -4043,7 +3966,6 @@ NS.RegisterNamedMob(19990, {
         { "Status", "Killable" },
     },
     summary = [=[Grishna Scorncrow are arakkoa found at Grishnath in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37473,
@@ -4066,7 +3988,7 @@ NS.RegisterNamedMob(19990, {
 -- === END: 19990 ===
 
 -- === ENTRY: 19988 ===
--- generated: 215921119f10
+-- generated: d327595fd1a5
 NS.RegisterNamedMob(19988, {
     name = "Grishna Falconwing",
     subtitle = "Arakkoa · Grishna",
@@ -4081,7 +4003,6 @@ NS.RegisterNamedMob(19988, {
         { "Status", "Killable" },
     },
     summary = [=[Grishna Harbingers are arakkoa found at Grishnath in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80020,
@@ -4152,7 +4073,7 @@ NS.RegisterNamedMob(20116, {
 -- === END: 20116 ===
 
 -- === ENTRY: 22226 ===
--- generated: b376d7e8d89e
+-- generated: 127748e8c315
 NS.RegisterNamedMob(22226, {
     name = "Koi-Koi Spirit",
     subtitle = "Ghost · Grishna",
@@ -4168,7 +4089,6 @@ NS.RegisterNamedMob(22226, {
     summary = [=[
         Koi-Koi Spirits are arakkoa ghosts found in Raven's Wood in the Blade's Edge Mountains. They appear when using an Exorcism Feather on a Raven's Wood Leafbeard during Exorcising the Trees.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36093,
@@ -4187,7 +4107,7 @@ NS.RegisterNamedMob(22226, {
 -- === END: 22226 ===
 
 -- === ENTRY: 21022 ===
--- generated: b0c06f07ced2
+-- generated: 05b6c30ccf86
 NS.RegisterNamedMob(21022, {
     name = "Grovestalker Lynx",
     subtitle = "Lynx",
@@ -4201,7 +4121,6 @@ NS.RegisterNamedMob(21022, {
         { "Status", "Killable" },
     },
     summary = [=[Grovestalker Lynxes are lynxes found in the Living Grove in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36589,
@@ -4219,7 +4138,7 @@ NS.RegisterNamedMob(21022, {
 -- === END: 21022 ===
 
 -- === ENTRY: 23281 ===
--- generated: 04f8620ca0ba
+-- generated: 1e1172d2bcd8
 NS.RegisterNamedMob(23281, {
     name = "Insidion",
     subtitle = "Black dragon · Black dragonflight",
@@ -4236,7 +4155,6 @@ NS.RegisterNamedMob(23281, {
     summary = [=[
         Insidion is a black dragon that flies over Bash'ir Landing and the Crystal Spine in the Blade's Edge Mountains. Be very careful around Insidion - if he detects you he will spit a fireball at you. (~3000 damage)
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40032,
@@ -4278,7 +4196,7 @@ NS.RegisterNamedMob(20327, {
 -- === END: 20327 ===
 
 -- === ENTRY: 23333 ===
--- generated: 777fd4b953c4
+-- generated: e5c824d0abb7
 NS.RegisterNamedMob(23333, {
     name = "The Grand Collector",
     subtitle = "Ethereal · Bash'ir",
@@ -4295,7 +4213,6 @@ NS.RegisterNamedMob(23333, {
     summary = [=[
         The Grand Collector appears in Blade's Edge Mountains near the end of the Bash'ir Landing raid, serving as the event's "final boss".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40937,
@@ -4365,7 +4282,7 @@ NS.RegisterNamedMob(21767, {
 -- === END: 21767 ===
 
 -- === ENTRY: 20216 ===
--- generated: ef202ff41101
+-- generated: 0fd95f3a8c8c
 NS.RegisterNamedMob(20216, {
     name = "Grulloc",
     subtitle = "Gronn",
@@ -4381,7 +4298,6 @@ NS.RegisterNamedMob(20216, {
     summary = [=[
         The gronn Grulloc is one of the seven sons of Gruul the Dragonkiller. Grulloc spends his time guarding a bag of unknown contents in a place known as the Cursed Hollow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38771,
@@ -4423,7 +4339,7 @@ NS.RegisterNamedMob(20216, {
 -- === END: 20216 ===
 
 -- === ENTRY: 19989 ===
--- generated: b5cd4cd887ea
+-- generated: 74e23877595d
 NS.RegisterNamedMob(19989, {
     name = "Grishna Harbinger",
     subtitle = "Arakkoa · Grishna",
@@ -4438,7 +4354,6 @@ NS.RegisterNamedMob(19989, {
         { "Status", "Killable" },
     },
     summary = [=[Grishna Harbingers are arakkoa located at Grishnath in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37473,
@@ -4466,7 +4381,7 @@ NS.RegisterNamedMob(19989, {
 -- === END: 19989 ===
 
 -- === ENTRY: 21319 ===
--- generated: 0b285beb5f5e
+-- generated: 4531166ec555
 NS.RegisterNamedMob(21319, {
     name = "Gor Grimgut",
     subtitle = "Ogre · Bloodmaul clan",
@@ -4483,7 +4398,6 @@ NS.RegisterNamedMob(21319, {
     summary = [=[
         Gor Grimgut is a Bloodmaul ogre who is guarding The Thunderspike in the back of the Draenethyst Mine in the Blade's Edge Mountains. When Horde players on the quest The Thunderspike (quest) try to pick up the Thunderspike, he will spawn and start attacking. Once he is dead, players can take the Thunderspike from his corpse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35492,
@@ -4506,7 +4420,7 @@ NS.RegisterNamedMob(21319, {
 -- === END: 21319 ===
 
 -- === ENTRY: 20329 ===
--- generated: c319d910c7bf
+-- generated: 7b2eee5a02d6
 NS.RegisterNamedMob(20329, {
     name = "Grishna Matriarch",
     subtitle = "Arakkoa · Grishna",
@@ -4521,7 +4435,6 @@ NS.RegisterNamedMob(20329, {
         { "Status", "Killable" },
     },
     summary = [=[Grishna Matriarch is an arakkoa located at Grishnath in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37473,
@@ -4549,7 +4462,7 @@ NS.RegisterNamedMob(20329, {
 -- === END: 20329 ===
 
 -- === ENTRY: 18692 ===
--- generated: 4e4b880ef1eb
+-- generated: 939deda781ac
 NS.RegisterNamedMob(18692, {
     name = "Hemathion",
     subtitle = "Black dragon · Black dragonflight",
@@ -4566,7 +4479,6 @@ NS.RegisterNamedMob(18692, {
     summary = [=[
         Hemathion is a rare black dragon that spawns in the middle of the Vortex Summit in the Blade's Edge Mountains (located on the western edge, only accessible by flying mount).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38895,
@@ -4615,7 +4527,7 @@ NS.RegisterNamedMob(18692, {
 -- === END: 18692 ===
 
 -- === ENTRY: 21380 ===
--- generated: 74f8cce10d5c
+-- generated: 217a6b684233
 NS.RegisterNamedMob(21380, {
     name = "Greater Crust Burster",
     subtitle = "Sand worm",
@@ -4629,7 +4541,6 @@ NS.RegisterNamedMob(21380, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Crust Bursters are sand worms located in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31747,
@@ -4673,7 +4584,7 @@ NS.RegisterNamedMob(21514, {
 -- === END: 21514 ===
 
 -- === ENTRY: 19943 ===
--- generated: aab51ff4c0f9
+-- generated: 7ea01a564f6d
 NS.RegisterNamedMob(19943, {
     name = "Lashh'an Talonite",
     subtitle = "Arakkoa · Lashh'an",
@@ -4688,7 +4599,6 @@ NS.RegisterNamedMob(19943, {
         { "Status", "Killable" },
     },
     summary = [=[Lashh'an Talonites are arakkoa found at Veil Lashh in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -4711,7 +4621,7 @@ NS.RegisterNamedMob(19943, {
 -- === END: 19943 ===
 
 -- === ENTRY: 20113 ===
--- generated: d5e74c40f7ed
+-- generated: 8249576c2f94
 NS.RegisterNamedMob(20113, {
     name = "Lashh'an Matriarch",
     subtitle = "Arakkoa · Lashh'an",
@@ -4726,7 +4636,6 @@ NS.RegisterNamedMob(20113, {
         { "Status", "Killable" },
     },
     summary = [=[Lashh'an Matriarchs are arakkoa found at Veil Lashh in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37579,
@@ -4754,7 +4663,7 @@ NS.RegisterNamedMob(20113, {
 -- === END: 20113 ===
 
 -- === ENTRY: 20109 ===
--- generated: fccec7e3c331
+-- generated: 3409810994df
 NS.RegisterNamedMob(20109, {
     name = "Lashh'an Kaliri",
     subtitle = "Kaliri · Lashh'an",
@@ -4768,7 +4677,6 @@ NS.RegisterNamedMob(20109, {
         { "Location", "Veil Lashh, Blade's Edge Mountains" },
     },
     summary = [=[Lashh'an Kaliri are kaliri found at Veil Lashh in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8602,
@@ -4782,7 +4690,7 @@ NS.RegisterNamedMob(20109, {
 -- === END: 20109 ===
 
 -- === ENTRY: 18693 ===
--- generated: 873c1f80c2c1
+-- generated: a04f49c256a5
 NS.RegisterNamedMob(18693, {
     name = "Speaker Mar'grom",
     subtitle = "Ogre mage",
@@ -4798,7 +4706,6 @@ NS.RegisterNamedMob(18693, {
     summary = [=[
         Speaker Mar'grom is a rare ogre found in the Blade's Edge Mountains. He walks among the different ogre clans of Blade's Edge, trying to convince them to unite against the gronn. He also speaks against the message of Mog'dorg the Wizened, as he apparently does not know, or believe, that Ogri'la exists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12466,
@@ -4854,7 +4761,7 @@ NS.RegisterNamedMob(18693, {
 -- === END: 18693 ===
 
 -- === ENTRY: 22132 ===
--- generated: 442cc0b06477
+-- generated: 631dd256a133
 NS.RegisterNamedMob(22132, {
     name = "Mature Cavern Crawler",
     subtitle = "Spider",
@@ -4870,7 +4777,6 @@ NS.RegisterNamedMob(22132, {
     summary = [=[
         Cavern Crawlers are spiders found in the caverns to lead from Zangarmarsh into the Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7951,
@@ -4904,7 +4810,7 @@ NS.RegisterNamedMob(21820, {
 -- === END: 21820 ===
 
 -- === ENTRY: 19944 ===
--- generated: 3c42be1cd5e1
+-- generated: 2fd410cc3214
 NS.RegisterNamedMob(19944, {
     name = "Lashh'an Wing Guard",
     subtitle = "Arakkoa · Lashh'an",
@@ -4919,7 +4825,6 @@ NS.RegisterNamedMob(19944, {
         { "Status", "Killable" },
     },
     summary = [=[Lashh'an Wing Guards are arakkoa located at Veil Lashh in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36888,
@@ -4944,7 +4849,7 @@ NS.RegisterNamedMob(19944, {
 -- === END: 19944 ===
 
 -- === ENTRY: 21389 ===
--- generated: c96a7a2a6bf6
+-- generated: a21ff1c442f0
 NS.RegisterNamedMob(21389, {
     name = "Maxnar the Ashmaw",
     subtitle = "Drakonid · Wyrmcult, Black dragonflight",
@@ -4961,7 +4866,6 @@ NS.RegisterNamedMob(21389, {
     summary = [=[
         Maxnar the Ashmaw is a black drakonid found in Blackwing Coven in Blade's Edge Mountains. He is the leader of the Blackwing Wyrmcultists. The druids of Evergrove ask that any able adventurers slay him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -4991,7 +4895,7 @@ NS.RegisterNamedMob(21389, {
 -- === END: 21389 ===
 
 -- === ENTRY: 22396 ===
--- generated: 1579661eeafc
+-- generated: bea1aa573fae
 NS.RegisterNamedMob(22396, {
     name = "Draaca Longtail",
     subtitle = "Draenei · Wyrmcult",
@@ -5008,7 +4912,6 @@ NS.RegisterNamedMob(22396, {
     summary = [=[
         Draaca Longtail is the leader of the wyrmcultists in Wyrmskull Tunnel in the Blade's Edge Mountains. Watcher Moonshade asks adventurers to kill her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32009,
@@ -5069,7 +4972,7 @@ NS.RegisterNamedMob(22499, {
 -- === END: 22499 ===
 
 -- === ENTRY: 21839 ===
--- generated: 252fa5322371
+-- generated: fbcb56ce200d
 NS.RegisterNamedMob(21839, {
     name = "Mature Silkwing",
     subtitle = "Moth",
@@ -5083,7 +4986,6 @@ NS.RegisterNamedMob(21839, {
         { "Status", "Killable" },
     },
     summary = [=[Mature Silkwings are moths found in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32914,
@@ -5164,7 +5066,7 @@ NS.RegisterNamedMob(22825, {
 -- === END: 22825 ===
 
 -- === ENTRY: 19945 ===
--- generated: c7b5e7e5a35e
+-- generated: 2b45c56b6ea7
 NS.RegisterNamedMob(19945, {
     name = "Lashh'an Windwalker",
     subtitle = "Arakkoa · Lashh'an",
@@ -5179,7 +5081,6 @@ NS.RegisterNamedMob(19945, {
         { "Status", "Killable" },
     },
     summary = [=[Lashh'an Windwalkers are arakkoa found at Veil Lashh in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -5204,7 +5105,7 @@ NS.RegisterNamedMob(19945, {
 -- === END: 19945 ===
 
 -- === ENTRY: 21004 ===
--- generated: 26da6ac58286
+-- generated: 46787e8bab73
 NS.RegisterNamedMob(21004, {
     name = "Lesser Nether Drake",
     subtitle = "Nether drake · Netherwing dragonflight",
@@ -5218,7 +5119,6 @@ NS.RegisterNamedMob(21004, {
         { "Location", "Singing Ridge, Blade's Edge Mountains" },
     },
     summary = [=[Lesser Nether Drakes are nether drakes located in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36513,
@@ -5236,7 +5136,7 @@ NS.RegisterNamedMob(21004, {
 -- === END: 21004 ===
 
 -- === ENTRY: 21072 ===
--- generated: 3e1150f12ea4
+-- generated: 6ca8c803939e
 NS.RegisterNamedMob(21072, {
     name = "Living Grove Defender",
     subtitle = "Treant",
@@ -5249,7 +5149,6 @@ NS.RegisterNamedMob(21072, {
         { "Location", "Living Grove, Blade's Edge Mountains" },
     },
     summary = [=[Living Grove Defenders are treants summoned with Rina's Bough during Protecting Our Own (Alliance).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12747,
@@ -5265,7 +5164,7 @@ NS.RegisterNamedMob(21072, {
 -- === END: 21072 ===
 
 -- === ENTRY: 20600 ===
--- generated: e0ea5b45e779
+-- generated: b8b2a0817d79
 NS.RegisterNamedMob(20600, {
     name = "Maggoc",
     subtitle = "Gronn",
@@ -5281,7 +5180,6 @@ NS.RegisterNamedMob(20600, {
     summary = [=[
         The gronn Maggoc is one of the seven sons of Gruul the Dragonkiller, found patrolling Razor Ridge and Scalewing Shelf in the Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42139,
@@ -5329,7 +5227,7 @@ NS.RegisterNamedMob(20600, {
 -- === END: 20600 ===
 
 -- === ENTRY: 21233 ===
--- generated: 1f9078cc4446
+-- generated: e46b48bcdc88
 NS.RegisterNamedMob(21233, {
     name = "Legion Fel Cannon",
     subtitle = "Fel cannon",
@@ -5344,7 +5242,6 @@ NS.RegisterNamedMob(21233, {
     summary = [=[
         Legion Fel Cannons can be found in Nagrand, Shadowmoon Valley, Blade's Edge Mountains, and the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36238,
@@ -5358,7 +5255,7 @@ NS.RegisterNamedMob(21233, {
 -- === END: 21233 ===
 
 -- === ENTRY: 23154 ===
--- generated: 78ea467f2017
+-- generated: 8d5b8b6b1f86
 NS.RegisterNamedMob(23154, {
     name = "Mana-Debt Slave",
     subtitle = "Bash'ir",
@@ -5373,7 +5270,6 @@ NS.RegisterNamedMob(23154, {
     summary = [=[
         Mana-Debt Slaves are slaves of the Bash'ir ethereals in the Blade's Edge Mountains. A Bash'ir Arcanist will occasionally call several of them in to realign the Bash'ir Crystalforge at Bash'ir Landing. Two of them can also be found wandering around the Crystal Spine with the Bash'ir Surveyor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40884,
@@ -5405,7 +5301,7 @@ NS.RegisterNamedMob(23154, {
 -- === END: 23154 ===
 
 -- === ENTRY: 22304 ===
--- generated: d721bb9ce06e
+-- generated: eff1551f2c3d
 NS.RegisterNamedMob(22304, {
     name = "Mo'arg Extractor",
     subtitle = "Mo'arg · Burning Legion",
@@ -5422,7 +5318,6 @@ NS.RegisterNamedMob(22304, {
     summary = [=[
         The Mo'arg Extractor is a mo'arg that can be found patrolling the westernmost plateau in the Blade's Edge Mountains, along with 2 Crystalfused Miners. They will spawn at either Forge Camp: Terror, or Forge Camp: Wrath and will patrol towards the Vortex Summit. There, they will stop at 2 spots, where they will attempt to mine the crystals in the area. After that, they will head back to the forge camp they came from, where they will despawn. Upon reaching the mining spots, this mob will cast a fear on any wildlife that is nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40839,
@@ -5459,7 +5354,7 @@ NS.RegisterNamedMob(22304, {
 -- === END: 22304 ===
 
 -- === ENTRY: 18690 ===
--- generated: 14e4b730fe23
+-- generated: 841a9ca50eb4
 NS.RegisterNamedMob(18690, {
     name = "Morcrush",
     subtitle = "Colossus",
@@ -5475,7 +5370,6 @@ NS.RegisterNamedMob(18690, {
     summary = [=[
         Morcrush is a rare colossus found patrolling in eastern Blade's Edge Mountains. It spawns Morcrush Shardlings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35238,
@@ -5507,7 +5401,7 @@ NS.RegisterNamedMob(18690, {
 -- === END: 18690 ===
 
 -- === ENTRY: 20021 ===
--- generated: 2ad4ed904e94
+-- generated: 4bdb983779be
 NS.RegisterNamedMob(20021, {
     name = "Nether Whelp",
     subtitle = "Nether whelp · Netherwing dragonflight",
@@ -5522,7 +5416,6 @@ NS.RegisterNamedMob(20021, {
         { "Status", "Killable" },
     },
     summary = [=[Nether Whelp spawn when a Nether Drake Egg is broken in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38881,
@@ -5559,7 +5452,7 @@ NS.RegisterNamedMob(20021, {
 -- === END: 20021 ===
 
 -- === ENTRY: 20998 ===
--- generated: 36d44411ffec
+-- generated: 9cfa7a0d9538
 NS.RegisterNamedMob(20998, {
     name = "Ridgespine Horror",
     subtitle = "Spider",
@@ -5573,7 +5466,6 @@ NS.RegisterNamedMob(20998, {
         { "Status", "Killable" },
     },
     summary = [=[Ridgespine Horrors are spiders found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22766,
@@ -5628,7 +5520,7 @@ NS.RegisterNamedMob("rabbit_critter", {
 -- === END: rabbit_critter ===
 
 -- === ENTRY: 20609 ===
--- generated: 2261be5d0970
+-- generated: ed0179250544
 NS.RegisterNamedMob(20609, {
     name = "Razaani Nexus Stalker",
     subtitle = "Ethereal · Razaani",
@@ -5643,7 +5535,6 @@ NS.RegisterNamedMob(20609, {
         { "Status", "Killable" },
     },
     summary = [=[Razaani Nexus Stalkers are ethereals found at Razaan's Landing in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11975,
@@ -5682,7 +5573,7 @@ NS.RegisterNamedMob(22123, {
 -- === END: 22123 ===
 
 -- === ENTRY: 21057 ===
--- generated: e5e40b7d3a92
+-- generated: 8a544598757d
 NS.RegisterNamedMob(21057, {
     name = "Nexus-Prince Razaan",
     subtitle = "Ethereal · Razaani",
@@ -5699,7 +5590,6 @@ NS.RegisterNamedMob(21057, {
     summary = [=[
         Nexus-Prince Razaan is an ethereal at the head of the Razaani, running an operation in the Blade's Edge Mountains involving the collection of souls. His death was requested by by Leoroxx or Toshley, in order to recover his Collection of Souls and put an end to his macabre twisting of magic and technology.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35924,
@@ -5726,7 +5616,7 @@ NS.RegisterNamedMob(21057, {
 -- === END: 21057 ===
 
 -- === ENTRY: 20714 ===
--- generated: 7432c60b2cf5
+-- generated: ad8a31aea931
 NS.RegisterNamedMob(20714, {
     name = "Ridgespine Stalker",
     subtitle = "Spider",
@@ -5740,7 +5630,6 @@ NS.RegisterNamedMob(20714, {
         { "Status", "Killable" },
     },
     summary = [=[Ridgespine Stalkers are spiders found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -5828,7 +5717,7 @@ NS.RegisterNamedMob(21853, {
 -- === END: 21853 ===
 
 -- === ENTRY: 20614 ===
--- generated: 64ab2ebbc1f2
+-- generated: 77e26d1d30bb
 NS.RegisterNamedMob(20614, {
     name = "Razaani Spell-Thief",
     subtitle = "Ethereal · Razaani",
@@ -5843,7 +5732,6 @@ NS.RegisterNamedMob(20614, {
         { "Status", "Killable" },
     },
     summary = [=[Razaani Spell-Thieves are ethereals found at Razaan's Landing in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36508,
@@ -5857,7 +5745,7 @@ NS.RegisterNamedMob(20614, {
 -- === END: 20614 ===
 
 -- === ENTRY: 21326 ===
--- generated: 3687262b5919
+-- generated: b57d8ab8e3ca
 NS.RegisterNamedMob(21326, {
     name = "Raven's Wood Leafbeard",
     subtitle = "Draenor ancient",
@@ -5871,7 +5759,6 @@ NS.RegisterNamedMob(21326, {
         { "Status", "Killable" },
     },
     summary = [=[Raven's Wood Leafbeards are Draenor ancients found in Raven's Wood in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37696,
@@ -5889,7 +5776,7 @@ NS.RegisterNamedMob(21326, {
 -- === END: 21326 ===
 
 -- === ENTRY: 23354 ===
--- generated: 9e234ed5d08a
+-- generated: bc5bb4e0355e
 NS.RegisterNamedMob(23354, {
     name = "Mo'arg Incinerator",
     subtitle = "Mo'arg · Burning Legion",
@@ -5908,7 +5795,6 @@ NS.RegisterNamedMob(23354, {
 
         Other possible demon spawns are Galvanoth, Braxxus, and Zarcsin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44431,
@@ -5957,7 +5843,7 @@ NS.RegisterNamedMob(23354, {
 -- === END: 23354 ===
 
 -- === ENTRY: 20726 ===
--- generated: 1096043ea975
+-- generated: f1143575330e
 NS.RegisterNamedMob(20726, {
     name = "Mugdorg",
     subtitle = "Ogre mage · Bladespire clan",
@@ -5974,7 +5860,6 @@ NS.RegisterNamedMob(20726, {
     summary = [=[
         Mugdorg is an ogre mage found in Bladespire Hold in the Blade's Edge Mountains. Mugdorg is one of several leaders of the Bladespire clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35240,
@@ -6015,7 +5900,7 @@ NS.RegisterNamedMob(20726, {
 -- === END: 20726 ===
 
 -- === ENTRY: 21325 ===
--- generated: 54f9223e6578
+-- generated: 65d1d6b54883
 NS.RegisterNamedMob(21325, {
     name = "Raven's Wood Stonebark",
     subtitle = "Draenor ancient",
@@ -6031,7 +5916,6 @@ NS.RegisterNamedMob(21325, {
     summary = [=[
         Raven's Wood Stonebark are possessed ancients of Draenor found in Raven's Wood in the Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37823,
@@ -6114,7 +5998,7 @@ NS.RegisterNamedMob(24917, {
 -- === END: 24917 ===
 
 -- === ENTRY: 23282 ===
--- generated: 620dd730931a
+-- generated: e0d099669f8a
 NS.RegisterNamedMob(23282, {
     name = "Obsidia",
     subtitle = "Black dragonflight",
@@ -6130,7 +6014,6 @@ NS.RegisterNamedMob(23282, {
     summary = [=[
         Obsidia is a black dragon that flies over the Vortex Summit in the Blade's Edge Mountains of Outland. She also appears in Obsidian Lair in Twilight Highlands as a level 85 elite mob. She was revealed to be one of the last mature and breeding black dragons, but was marked for extermination by the red dragonflight and was killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36922,
@@ -6227,7 +6110,7 @@ NS.RegisterNamedMob(23282, {
 -- === END: 23282 ===
 
 -- === ENTRY: 20601 ===
--- generated: f5bdc75c9866
+-- generated: 5e25d6081e1a
 NS.RegisterNamedMob(20601, {
     name = "Razaani Raider",
     subtitle = "Ethereal · Razaani",
@@ -6242,7 +6125,6 @@ NS.RegisterNamedMob(20601, {
         { "Status", "Killable" },
     },
     summary = [=[Razaani Raiders are ethereals found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35922,
@@ -6263,7 +6145,7 @@ NS.RegisterNamedMob(20601, {
 -- === END: 20601 ===
 
 -- === ENTRY: 22344 ===
--- generated: 50bee114c97d
+-- generated: 94a773b7922d
 NS.RegisterNamedMob(22344, {
     name = "Morcrush Shardling",
     subtitle = "Colossus",
@@ -6277,7 +6159,6 @@ NS.RegisterNamedMob(22344, {
         { "Status", "Killable" },
     },
     summary = [=[Morcrush Shardlings are colossi that spawn from Morcrush in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34970,
@@ -6298,7 +6179,7 @@ NS.RegisterNamedMob(22344, {
 -- === END: 22344 ===
 
 -- === ENTRY: 115644 ===
--- generated: 8ed634af8774
+-- generated: 366755ac2510
 NS.RegisterNamedMob(115644, {
     name = "Scalewing Queen",
     subtitle = "Wind serpent",
@@ -6312,7 +6193,6 @@ NS.RegisterNamedMob(115644, {
         { "Status", "Killable" },
     },
     summary = [=[Scalewing Queen is a wind serpent located in Scalewing Shelf in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37841,
@@ -6350,7 +6230,7 @@ NS.RegisterNamedMob(20514, {
 -- === END: 20514 ===
 
 -- === ENTRY: 23246 ===
--- generated: e10735731d30
+-- generated: 7b3528e01720
 NS.RegisterNamedMob(23246, {
     name = "Slavering Slave",
     subtitle = "Fleshbeast",
@@ -6364,7 +6244,6 @@ NS.RegisterNamedMob(23246, {
         { "Status", "Killable" },
     },
     summary = [=[Slavering Slaves are fleshbeasts found in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40976,
@@ -6378,7 +6257,7 @@ NS.RegisterNamedMob(23246, {
 -- === END: 23246 ===
 
 -- === ENTRY: 21021 ===
--- generated: 59330c9afb12
+-- generated: 7e4c954eadab
 NS.RegisterNamedMob(21021, {
     name = "Scorch Imp",
     subtitle = "Fel imp",
@@ -6392,7 +6271,6 @@ NS.RegisterNamedMob(21021, {
         { "Status", "Killable" },
     },
     summary = [=[Scorch Imps are fel imps located in Skald in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -6410,7 +6288,7 @@ NS.RegisterNamedMob(21021, {
 -- === END: 21021 ===
 
 -- === ENTRY: 22180 ===
--- generated: 0edd548b5007
+-- generated: f24fa9fad920
 NS.RegisterNamedMob(22180, {
     name = "Shard-Hide Boar",
     subtitle = "Helboar",
@@ -6424,7 +6302,6 @@ NS.RegisterNamedMob(22180, {
         { "Status", "Killable" },
     },
     summary = [=[Shard-Hide Boars are helboars found in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40773,
@@ -6443,7 +6320,7 @@ NS.RegisterNamedMob(22180, {
 -- === END: 22180 ===
 
 -- === ENTRY: 23061 ===
--- generated: ba23a603cd74
+-- generated: 3e99799454f8
 NS.RegisterNamedMob(23061, {
     name = "Rivendark",
     subtitle = "Black dragon · Black dragonflight",
@@ -6462,7 +6339,6 @@ NS.RegisterNamedMob(23061, {
 
         Rivendark can be called down at any time by opening Rivendark's Egg at Rivendark's Perch (requires 35 Apexis Shards. When summoned, he lands and attacks the party.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36922,
@@ -6494,7 +6370,7 @@ NS.RegisterNamedMob(23061, {
 -- === END: 23061 ===
 
 -- === ENTRY: 20925 ===
--- generated: 84b12f1d911e
+-- generated: 959cce2ae1db
 NS.RegisterNamedMob(20925, {
     name = "Scalded Basilisk",
     subtitle = "Basilisk",
@@ -6508,7 +6384,6 @@ NS.RegisterNamedMob(20925, {
         { "Status", "Killable" },
     },
     summary = [=[Scalded Basilisks are basilisks located at Skald in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35236,
@@ -6583,7 +6458,7 @@ NS.RegisterNamedMob("scalded_basilisk_hatchling", {
 -- === END: scalded_basilisk_hatchling ===
 
 -- === ENTRY: 19987 ===
--- generated: 35a4b461d745
+-- generated: f992c6a9d83b
 NS.RegisterNamedMob(19987, {
     name = "Ruuan'ok Ravenguard",
     subtitle = "Arakkoa · Ruuan'ok",
@@ -6598,7 +6473,6 @@ NS.RegisterNamedMob(19987, {
         { "Status", "Killable" },
     },
     summary = [=[Ruuan'ok Ravenguards are arakkoa found within Veil Ruuan in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36888,
@@ -6644,7 +6518,7 @@ NS.RegisterNamedMob(20987, {
 -- === END: 20987 ===
 
 -- === ENTRY: 21373 ===
--- generated: 1bc5c10e5ead
+-- generated: e512b067bd0a
 NS.RegisterNamedMob(21373, {
     name = "Silkwing",
     subtitle = "Moth",
@@ -6659,7 +6533,6 @@ NS.RegisterNamedMob(21373, {
         { "Status", "Killable" },
     },
     summary = [=[Silkwings are moths that spawn from Silkwing Larvae in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32914,
@@ -6677,7 +6550,7 @@ NS.RegisterNamedMob(21373, {
 -- === END: 21373 ===
 
 -- === ENTRY: 20888 ===
--- generated: c5c1fd1cff10
+-- generated: 509f42aee0fa
 NS.RegisterNamedMob(20888, {
     name = "Solus the Eternal",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -6694,7 +6567,6 @@ NS.RegisterNamedMob(20888, {
     summary = [=[
         Solus the Eternal is an eredar summoned at Bash'ir Landing in the Blade's Edge Mountains from a Ethereum Stasis Chamber.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -6727,7 +6599,7 @@ NS.RegisterNamedMob(20888, {
 -- === END: 20888 ===
 
 -- === ENTRY: 20749 ===
--- generated: c412e94d9d2d
+-- generated: d27e77d3a681
 NS.RegisterNamedMob(20749, {
     name = "Scalewing Serpent",
     subtitle = "Wind serpent",
@@ -6741,7 +6613,6 @@ NS.RegisterNamedMob(20749, {
         { "Status", "Killable" },
     },
     summary = [=[Scalewing Serpents are wind serpents found in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37841,
@@ -6764,7 +6635,7 @@ NS.RegisterNamedMob(20749, {
 -- === END: 20749 ===
 
 -- === ENTRY: 20747 ===
--- generated: 561552930db4
+-- generated: 0b6e915ac296
 NS.RegisterNamedMob(20747, {
     name = "Silkwing Larva",
     subtitle = "Larva",
@@ -6779,7 +6650,6 @@ NS.RegisterNamedMob(20747, {
     summary = [=[
         Silkwing Larvae are giant larvae that crawl around Vekhaar Stand in Blade's Edge Mountains. When low on health, they will begin to hatch into a Silkwing moth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36948,
@@ -6797,7 +6667,7 @@ NS.RegisterNamedMob(20747, {
 -- === END: 20747 ===
 
 -- === ENTRY: 19986 ===
--- generated: 08a5cfb0ad58
+-- generated: e166bea24484
 NS.RegisterNamedMob(19986, {
     name = "Ruuan'ok Skyfury",
     subtitle = "Arakkoa · Ruuan'ok",
@@ -6812,7 +6682,6 @@ NS.RegisterNamedMob(19986, {
         { "Status", "Killable" },
     },
     summary = [=[Ruuan'ok Skyfuries are arakkoa found within Veil Ruuan in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37681,
@@ -6830,7 +6699,7 @@ NS.RegisterNamedMob(19986, {
 -- === END: 19986 ===
 
 -- === ENTRY: 19985 ===
--- generated: e595727db351
+-- generated: 895346c350bb
 NS.RegisterNamedMob(19985, {
     name = "Ruuan'ok Cloudgazer",
     subtitle = "Arakkoa · Ruuan'ok",
@@ -6845,7 +6714,6 @@ NS.RegisterNamedMob(19985, {
         { "Status", "Killable" },
     },
     summary = [=[Ruuan'ok Cloudgazers are arakkoa found within Veil Ruuan in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -6898,7 +6766,7 @@ NS.RegisterNamedMob(22306, {
 -- === END: 22306 ===
 
 -- === ENTRY: 20211 ===
--- generated: 242c0e56f9f6
+-- generated: debf7568719b
 NS.RegisterNamedMob(20211, {
     name = "Ruuan'ok Matriarch",
     subtitle = "Arakkoa · Ruuan'ok",
@@ -6913,7 +6781,6 @@ NS.RegisterNamedMob(20211, {
         { "Status", "Killable" },
     },
     summary = [=[Ruuan'ok Matriarchs are arakkoa found within Veil Ruuan in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35784,
@@ -6946,7 +6813,7 @@ NS.RegisterNamedMob(20211, {
 -- === END: 20211 ===
 
 -- === ENTRY: 9637 ===
--- generated: d344ca720593
+-- generated: 9401f2e24e04
 NS.RegisterNamedMob(9637, {
     name = "Scorching Totem",
     subtitle = "Totem",
@@ -6959,7 +6826,6 @@ NS.RegisterNamedMob(9637, {
         { "Location", "Various" },
     },
     summary = [=[Scorching Totems are totems summoned by various mobs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62546,
@@ -6983,7 +6849,7 @@ NS.RegisterNamedMob(9637, {
 -- === END: 9637 ===
 
 -- === ENTRY: 22911 ===
--- generated: a645dff2e3de
+-- generated: 8ac99f6cbe35
 NS.RegisterNamedMob(22911, {
     name = "Vim'gol the Vile",
     subtitle = "Ogre mage",
@@ -6999,7 +6865,6 @@ NS.RegisterNamedMob(22911, {
     summary = [=[
         Vim'gol the Vile is an ogre mage found at Vim'gol's Circle in the Blade's Edge Mountains. To summon him, the party must stand in five circles of fire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7741,
@@ -7032,7 +6897,7 @@ NS.RegisterNamedMob(22911, {
 -- === END: 22911 ===
 
 -- === ENTRY: 22912 ===
--- generated: 359c7271d88c
+-- generated: d4a6d0213e95
 NS.RegisterNamedMob(22912, {
     name = "Sundered Spirit",
     subtitle = "Ogre",
@@ -7047,7 +6912,6 @@ NS.RegisterNamedMob(22912, {
     summary = [=[
         Sundered Spirits are ghosts of ogres slain by Skulloc Soulgrinder found at Soulgrinder's Barrow in the Blade's Edge Mountains. They attempt to destroy the Soulgrinder during the quest Into the Soulgrinder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -7068,7 +6932,7 @@ NS.RegisterNamedMob(22912, {
 -- === END: 22912 ===
 
 -- === ENTRY: 19984 ===
--- generated: 672cc8fdc087
+-- generated: 719e8a538f62
 NS.RegisterNamedMob(19984, {
     name = "Vekh'nir Dreadhawk",
     subtitle = "Arakkoa · Vekh'nir",
@@ -7083,7 +6947,6 @@ NS.RegisterNamedMob(19984, {
         { "Status", "Killable" },
     },
     summary = [=[Vekh'nir Dreadhawks are arakkoa found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11642,
@@ -7129,7 +6992,7 @@ NS.RegisterNamedMob(19984, {
 -- === END: 19984 ===
 
 -- === ENTRY: 22298 ===
--- generated: 9ec63c97c82f
+-- generated: 40f04f2a6343
 NS.RegisterNamedMob(22298, {
     name = "Vile Fire-Soul",
     subtitle = "Fire elemental",
@@ -7142,7 +7005,6 @@ NS.RegisterNamedMob(22298, {
         { "Location", "Forge Camp: Terror, Blade's Edge Mountains" },
     },
     summary = [=[Vile Fire-Souls are fire elementals located in Forge Camp: Terror in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -7165,7 +7027,7 @@ NS.RegisterNamedMob(22298, {
 -- === END: 22298 ===
 
 -- === ENTRY: 21837 ===
--- generated: f0d5f0352e9c
+-- generated: 2698de738a9d
 NS.RegisterNamedMob(21837, {
     name = "Summoned Wrath Hound",
     subtitle = "Core hound",
@@ -7178,7 +7040,6 @@ NS.RegisterNamedMob(21837, {
         { "Location", "Death's Door, Blade's Edge Mountains" },
     },
     summary = [=[Summoned Wrath Hounds are found at Death's Door in Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22911,
@@ -7197,7 +7058,7 @@ NS.RegisterNamedMob(21837, {
 -- === END: 21837 ===
 
 -- === ENTRY: 19983 ===
--- generated: b363e22a6846
+-- generated: bc3c17e1d07c
 NS.RegisterNamedMob(19983, {
     name = "Vekh'nir Stormcaller",
     subtitle = "Arakkoa · Vekh'nir",
@@ -7212,7 +7073,6 @@ NS.RegisterNamedMob(19983, {
         { "Status", "Killable" },
     },
     summary = [=[Vekh'nir Stormcallers are arakkoa found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32717,
@@ -7240,7 +7100,7 @@ NS.RegisterNamedMob(19983, {
 -- === END: 19983 ===
 
 -- === ENTRY: 22244 ===
--- generated: 6c5bc89a1a77
+-- generated: cf7c6a1fb7d2
 NS.RegisterNamedMob(22244, {
     name = "Unbound Ethereal",
     subtitle = "Ethereal",
@@ -7254,7 +7114,6 @@ NS.RegisterNamedMob(22244, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Ethereals are ethereals located in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38932,
@@ -7270,7 +7129,7 @@ NS.RegisterNamedMob(22244, {
 -- === END: 22244 ===
 
 -- === ENTRY: 22305 ===
--- generated: 7c31908225b6
+-- generated: c93222f55b60
 NS.RegisterNamedMob(22305, {
     name = "Vekh",
     subtitle = "Arakkoa · Vekh'nir",
@@ -7287,7 +7146,6 @@ NS.RegisterNamedMob(22305, {
     summary = [=[
         Vekh is an arakkoa found in Trogma's Claim in the Blade's Edge Mountains. He is the leader of the Vekh'nir arakkoa which have enslaved all the ogres of the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11642,
@@ -7443,7 +7301,7 @@ NS.RegisterNamedMob(22282, {
 -- === END: 22282 ===
 
 -- === ENTRY: 24039 ===
--- generated: 5fcef23108d3
+-- generated: e79b8766b25f
 NS.RegisterNamedMob(24039, {
     name = "Sundered Ghost",
     subtitle = "Ogre",
@@ -7459,7 +7317,6 @@ NS.RegisterNamedMob(24039, {
     summary = [=[
         Sundered Ghosts are ogre ghosts summoned by Skulloc Soulgrinder in Soulgrinder's Barrow in Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20816,
@@ -7567,7 +7424,7 @@ NS.RegisterNamedMob("squirrel_critter", {
 -- === END: squirrel_critter ===
 
 -- === ENTRY: 22910 ===
--- generated: 05dba6d4e56e
+-- generated: 57b8675e8cd2
 NS.RegisterNamedMob(22910, {
     name = "Skulloc Soulgrinder",
     subtitle = "Gronn",
@@ -7583,7 +7440,6 @@ NS.RegisterNamedMob(22910, {
     summary = [=[
         The gronn Skulloc Soulgrinder is one of the seven sons of Gruul, and is summonable at Soulgrinder's Barrow after fighting off numerous ogre spirits. He was trained by the ogre warlock Vim'gol the Vile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39622,
@@ -7619,7 +7475,7 @@ NS.RegisterNamedMob(22910, {
 -- === END: 22910 ===
 
 -- === ENTRY: 20161 ===
--- generated: 57259209ca85
+-- generated: 124c3e015a26
 NS.RegisterNamedMob(20161, {
     name = "Vekh'nir Matriarch",
     subtitle = "Arakkoa · Vekh'nir",
@@ -7634,7 +7490,6 @@ NS.RegisterNamedMob(20161, {
         { "Status", "Killable" },
     },
     summary = [=[Vekh'nir Matriarchs are arakkoa found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35784,
@@ -7670,7 +7525,7 @@ NS.RegisterNamedMob(20161, {
 -- === END: 20161 ===
 
 -- === ENTRY: 22500 ===
--- generated: f36c8fb1db68
+-- generated: e51acddded52
 NS.RegisterNamedMob(22500, {
     name = "Void Hound",
     subtitle = "Void hound",
@@ -7683,7 +7538,6 @@ NS.RegisterNamedMob(22500, {
         { "Location", "Death's Door, Blade's Edge Mountains" },
     },
     summary = [=[Void Hounds are void hounds found at Death's Door in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36406,
@@ -7697,7 +7551,7 @@ NS.RegisterNamedMob(22500, {
 -- === END: 22500 ===
 
 -- === ENTRY: 19982 ===
--- generated: ee04be84569d
+-- generated: d22278589c99
 NS.RegisterNamedMob(19982, {
     name = "Vekh'nir Keeneye",
     subtitle = "Arakkoa · Vekh'nir",
@@ -7712,7 +7566,6 @@ NS.RegisterNamedMob(19982, {
         { "Status", "Killable" },
     },
     summary = [=[Vekh'nir Keeneyes are arakkoa found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38541,
@@ -7738,7 +7591,7 @@ NS.RegisterNamedMob(19982, {
 -- === END: 19982 ===
 
 -- === ENTRY: 21383 ===
--- generated: c78c97b0c55a
+-- generated: 7eca3eb9b148
 NS.RegisterNamedMob(21383, {
     name = "Wyrmcult Acolyte",
     subtitle = "Named Creature",
@@ -7751,7 +7604,6 @@ NS.RegisterNamedMob(21383, {
     summary = [=[
         Wyrmcult Acolytes can be found in Blade's Edge Mountains. They become friendly when wearing the Overseer Disguise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37635,
@@ -7854,7 +7706,7 @@ NS.RegisterNamedMob(21810, {
 -- === END: 21810 ===
 
 -- === ENTRY: 22254 ===
--- generated: d5be02ecfe68
+-- generated: f1e3cd57eccb
 NS.RegisterNamedMob(22254, {
     name = "Wrath Corruptor",
     subtitle = "Named Creature",
@@ -7868,7 +7720,6 @@ NS.RegisterNamedMob(22254, {
     summary = [=[
         Wrath Corruptors are orc and undead warlocks patrolling Vortex Summit in the Blade's Edge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40350,
@@ -7892,7 +7743,7 @@ NS.RegisterNamedMob(22254, {
 -- === END: 22254 ===
 
 -- === ENTRY: 20557 ===
--- generated: 914b14db78ad
+-- generated: 576f136e2418
 NS.RegisterNamedMob(20557, {
     name = "Wrath Hound",
     subtitle = "Fel beast",
@@ -7906,7 +7757,6 @@ NS.RegisterNamedMob(20557, {
         { "Status", "Killable" },
     },
     summary = [=[Wrath Hounds are fel beasts found at Forge Camp Wrath in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36406,
@@ -7920,7 +7770,7 @@ NS.RegisterNamedMob(20557, {
 -- === END: 20557 ===
 
 -- === ENTRY: 21387 ===
--- generated: 3778f4d59b64
+-- generated: d268d2a1950c
 NS.RegisterNamedMob(21387, {
     name = "Wyrmcult Blackwhelp",
     subtitle = "Black whelp · Black dragonflight, Wyrmcult",
@@ -7936,7 +7786,6 @@ NS.RegisterNamedMob(21387, {
     summary = [=[
         Wyrmcult Blackwhelps are black whelps found in Blackwing Coven in the Blade's Edge Mountains. They become friendly when wearing the Overseer Disguise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19816,
@@ -7954,7 +7803,7 @@ NS.RegisterNamedMob(21387, {
 -- === END: 21387 ===
 
 -- === ENTRY: 21382 ===
--- generated: 57fb6fbaa0fd
+-- generated: 9dae3f25e9b1
 NS.RegisterNamedMob(21382, {
     name = "Wyrmcult Zealot",
     subtitle = "Wyrmcult",
@@ -7969,7 +7818,6 @@ NS.RegisterNamedMob(21382, {
     summary = [=[
         The Wyrmcult Zealot is a wyrmcult member, who, when low on health, transforms in a dragonkin called Wyrmcult Blessed. They become friendly when wearing the Overseer Disguise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37635,
@@ -8033,7 +7881,7 @@ NS.RegisterNamedMob(21637, {
 -- === END: 21637 ===
 
 -- === ENTRY: 21381 ===
--- generated: 3ce65a3c7f61
+-- generated: 140ccdc11f20
 NS.RegisterNamedMob(21381, {
     name = "Young Crust Burster",
     subtitle = "Rock borer",
@@ -8047,7 +7895,6 @@ NS.RegisterNamedMob(21381, {
         { "Status", "Killable" },
     },
     summary = [=[Young Crust Bursters are rock borers located in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -8072,7 +7919,7 @@ NS.RegisterNamedMob(21381, {
 -- === END: 21381 ===
 
 -- === ENTRY: 21492 ===
--- generated: 1e509bf9c356
+-- generated: c8e9f92a5459
 NS.RegisterNamedMob(21492, {
     name = "Wyrmcult Blessed",
     subtitle = "Black dragonspawn · Wyrmcult, Black dragonflight",
@@ -8089,7 +7936,6 @@ NS.RegisterNamedMob(21492, {
     summary = [=[
         Wyrmcult Blessed are members of the wyrmcult found in Raven's Wood in Blade's Edge Mountains. When they are engaged in battle and reach low health, they turn into dragonspawn and gain 50%-60% health. They are resistant to fire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11969,
@@ -8108,7 +7954,7 @@ NS.RegisterNamedMob(21492, {
 -- === END: 21492 ===
 
 -- === ENTRY: 22099 ===
--- generated: bac5b8ceec1e
+-- generated: 2eeb50e48121
 NS.RegisterNamedMob(22099, {
     name = "Wyrmcult Provisioner",
     subtitle = "Human",
@@ -8129,7 +7975,6 @@ NS.RegisterNamedMob(22099, {
         - Wyrmcultist's Cloak, a cloak providing +24 fire resistance, one of the cheapest decent fire resistance items.
         - Orb of the Blackwhelp, which will transform you into a black dragonwhelp for a short time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34802,
@@ -8152,7 +7997,7 @@ NS.RegisterNamedMob(22099, {
 -- === END: 22099 ===
 
 -- === ENTRY: 23355 ===
--- generated: ae61485f94e2
+-- generated: 9b778c3f1927
 NS.RegisterNamedMob(23355, {
     name = "Zarcsin",
     subtitle = "Terrorguard",
@@ -8168,7 +8013,6 @@ NS.RegisterNamedMob(23355, {
     summary = [=[
         Zarcsin is one of several possible demons that can be summoned when inserting 35 Apexis Shards into a Fel Crystal Prism found at either Forge Camp: Wrath or Forge Camp: Terror. He is mostly a tank and spank fight, but he does a fire cone AoE called Fel Flames that hits for roughly 700 damage every second for 3 or 4 seconds so keep him faced away from rest of the group. He enrages at 50% health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41447,
@@ -8207,7 +8051,7 @@ NS.RegisterNamedMob(23355, {
 -- === END: 23355 ===
 
 -- === ENTRY: 21796 ===
--- generated: d64d0fb43bae
+-- generated: 249008b08471
 NS.RegisterNamedMob(21796, {
     name = "Wyrm from Beyond",
     subtitle = "Mana wyrm",
@@ -8223,7 +8067,6 @@ NS.RegisterNamedMob(21796, {
     summary = [=[
         Wyrm from Beyond is a mana wyrm from beyond. These creatures will randomly be summoned into Outland in Singing Ridge while using Oscillating Frequency Scanners during the quest Gauging the Resonant Frequency.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13321,
@@ -8249,7 +8092,7 @@ NS.RegisterNamedMob(21796, {
 -- === END: 21796 ===
 
 -- === ENTRY: 22195 ===
--- generated: 34375b7b70d8
+-- generated: 934256391d2f
 NS.RegisterNamedMob(22195, {
     name = "Wrath Speaker",
     subtitle = "Shivarra · Burning Legion",
@@ -8264,7 +8107,6 @@ NS.RegisterNamedMob(22195, {
         { "Status", "Killable" },
     },
     summary = [=[Wrath Speakers are shivarra located at Forge Camp: Wrath in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -8306,7 +8148,7 @@ NS.RegisterNamedMob(22308, {
 -- === END: 22308 ===
 
 -- === ENTRY: 21811 ===
--- generated: a7f314c26e7c
+-- generated: d09790655cf9
 NS.RegisterNamedMob(21811, {
     name = "Wyrmcult Broodling",
     subtitle = "Black whelp · Black dragonflight, Wyrmcult",
@@ -8320,7 +8162,6 @@ NS.RegisterNamedMob(21811, {
         { "Location", "Blade's Edge Mountains" },
     },
     summary = [=[Wyrmcult Broodlings are black whelps found in the Blade's Edge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34083,

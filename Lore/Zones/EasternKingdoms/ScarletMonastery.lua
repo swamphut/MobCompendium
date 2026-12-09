@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 6490 ===
--- generated: 512ece6ab438
+-- generated: 63e81e7e45ab
 NS.RegisterNamedMob(6490, {
     name = "Azshir the Sleepless",
     subtitle = "Ghost",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(6490, {
     summary = [=[
         Azshir the Sleepless is a rare mob that can be found wandering the graveyard of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5137,
@@ -54,7 +53,7 @@ NS.RegisterNamedMob(6490, {
 -- === END: 6490 ===
 
 -- === ENTRY: 6427 ===
--- generated: c40b61ef87f4
+-- generated: 36c780b04b2f
 NS.RegisterNamedMob(6427, {
     name = "Haunting Phantasm",
     subtitle = "Shade",
@@ -68,7 +67,6 @@ NS.RegisterNamedMob(6427, {
         { "Status", "Killable" },
     },
     summary = [=[Haunting Phantasms are elite shades found inside the Graveyard wing of the Scarlet Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8986,
@@ -82,7 +80,7 @@ NS.RegisterNamedMob(6427, {
 -- === END: 6427 ===
 
 -- === ENTRY: 6488 ===
--- generated: 929146a4cfb7
+-- generated: c6795beecb1f
 NS.RegisterNamedMob(6488, {
     name = "Fallen Champion",
     subtitle = "Undead",
@@ -98,7 +96,6 @@ NS.RegisterNamedMob(6488, {
     summary = [=[
         The Fallen Champion is an undead rare mob found in the Graveyard wing of the Scarlet Monastery. Aside from the tabard, he uses the same armor and weapon as the living Scarlet Champions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -127,7 +124,7 @@ NS.RegisterNamedMob(6488, {
 -- === END: 6488 ===
 
 -- === ENTRY: 59884 ===
--- generated: bfdabf431f8b
+-- generated: eec3612e5ef0
 NS.RegisterNamedMob(59884, {
     name = "Fallen Crusader",
     subtitle = "Zombie",
@@ -143,7 +140,6 @@ NS.RegisterNamedMob(59884, {
     summary = [=[
         Fallen Crusaders are raised by several at a time during his encounter. They can be easily killed, but their corpses do not disappear on death. This is so Thalnos can summon an to possess one of the fallen crusader's corpses, turning it in to an . For this reason, crusaders should be gathered up and killed away from where the boss is going to be tanked to force the spirit to travel some distance in order to reach it's targeted crusader.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mind Rot",
@@ -175,7 +171,7 @@ NS.RegisterNamedMob(23775, {
 -- === END: 23775 ===
 
 -- === ENTRY: 108837 ===
--- generated: d0fb2f32c9f0
+-- generated: 8eb5404bd00b
 NS.RegisterNamedMob(108837, {
     name = "High Commander Goodchilde",
     subtitle = "Human · Scarlet Crusade",
@@ -192,7 +188,6 @@ NS.RegisterNamedMob(108837, {
     summary = [=[
         High Commander Michael Goodchilde is a human located at the Crusader's Chapel in the Scarlet Monastery during The Scarlet Assault questline. After the death of High Inquisitor Whitemane, Goodchilde took the remaining Scarlet Crusaders under his wing. He is described as a zealot, murderer, and a hardened knight who has dedicated his life to the eradication of the undead. He fell in battle against the Deathlord of the Ebon Blade, who sought to revive Whitemane as a horsewoman during the Burning Legion's third invasion of Azeroth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200679,
@@ -243,7 +238,7 @@ NS.RegisterNamedMob(108837, {
 -- === END: 108837 ===
 
 -- === ENTRY: 59789 ===
--- generated: a8eda2305a41
+-- generated: 7cbc1896225f
 NS.RegisterNamedMob(59789, {
     name = "Thalnos the Soulrender",
     subtitle = "Skeletal mage · Scarlet Crusade",
@@ -258,7 +253,6 @@ NS.RegisterNamedMob(59789, {
         { "Status", "Killable" },
     },
     summary = [=[Thalnos the Soulrender is the first boss of Scarlet Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115139,
@@ -363,7 +357,7 @@ NS.RegisterNamedMob(59789, {
 -- === END: 59789 ===
 
 -- === ENTRY: 59893 ===
--- generated: a340131c7f00
+-- generated: 44dd7597f0ac
 NS.RegisterNamedMob(59893, {
     name = "Empowering Spirit",
     subtitle = "Wraith",
@@ -381,7 +375,6 @@ NS.RegisterNamedMob(59893, {
 
         Spirits spawn right next to Thalnos, so if the crusaders are near him as well, they will not be able to be killed in time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115157,
@@ -417,7 +410,7 @@ NS.RegisterNamedMob(59930, {
 -- === END: 59930 ===
 
 -- === ENTRY: 23682 ===
--- generated: ae48be7108e0
+-- generated: a059322f1c11
 NS.RegisterNamedMob(23682, {
     name = "Headless Horseman",
     subtitle = "Human · Independent",
@@ -437,7 +430,6 @@ NS.RegisterNamedMob(23682, {
 
         The Horseman was once Sir Thomson Thomson, a human paladin of the Scarlet Crusade who went insane, was beheaded by his comrades, and was cursed after his death by the demon Balnazzar. Now undead, he believes that he is alive and everyone else is dead, and that it is his righteous duty to cleanse the world in fire. He is known for his dramatic laughter, for speaking almost entirely in rhyming verse, and for his use of fire and animated pumpkin soldiers. When defeated, his true form as Sir Thomas is revealed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hot Head",
@@ -705,7 +697,7 @@ NS.RegisterNamedMob(59706, {
 -- === END: 59706 ===
 
 -- === ENTRY: 4542 ===
--- generated: 66adca751fd9
+-- generated: ca4e886dfaa4
 NS.RegisterNamedMob(4542, {
     name = "High Inquisitor Fairbanks",
     subtitle = "Human",
@@ -726,7 +718,6 @@ NS.RegisterNamedMob(4542, {
 
         A living version of Fairbanks can still be seen in Old Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8282,
@@ -825,7 +816,7 @@ NS.RegisterNamedMob(4542, {
 -- === END: 4542 ===
 
 -- === ENTRY: 150080 ===
--- generated: 4d4ce385146c
+-- generated: 6f1cc8a98cd6
 NS.RegisterNamedMob(150080, {
     name = "Scarlet Commander Mograine",
     subtitle = "Human",
@@ -842,7 +833,6 @@ NS.RegisterNamedMob(150080, {
     summary = [=[
         Scarlet Commander Mograine was the young commander of the military forces of the Scarlet Crusade at Scarlet Monastery. He is an elite paladin boss located in the Crusader's Chapel of the Cathedral in the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14518,
@@ -935,7 +925,7 @@ NS.RegisterNamedMob(150080, {
 -- === END: 150080 ===
 
 -- === ENTRY: 60033 ===
--- generated: 3d0c62c92790
+-- generated: 1402d611a2dd
 NS.RegisterNamedMob(60033, {
     name = "Frenzied Spirit",
     subtitle = "Wraith",
@@ -951,7 +941,6 @@ NS.RegisterNamedMob(60033, {
     summary = [=[
         Frenzied Spirits are level 31 - 91 elite wraiths that can be found at the far end of the Forlorn Cloister of the Scarlet Monastery, near to .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115524,
@@ -965,7 +954,7 @@ NS.RegisterNamedMob(60033, {
 -- === END: 60033 ===
 
 -- === ENTRY: 60040 ===
--- generated: 8a20c1a51d09
+-- generated: 38b35da6b08a
 NS.RegisterNamedMob(60040, {
     name = "Commander Durand",
     subtitle = "Human · Scarlet Crusade",
@@ -982,7 +971,6 @@ NS.RegisterNamedMob(60040, {
     summary = [=[
         Commander Durand and High Inquisitor Whitemane compose the third and final boss encounter of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flash of Steel",
@@ -1024,7 +1012,7 @@ NS.RegisterNamedMob(60040, {
 -- === END: 60040 ===
 
 -- === ENTRY: 59223 ===
--- generated: 2899c1e583b4
+-- generated: 779641bd7fe1
 NS.RegisterNamedMob(59223, {
     name = "Brother Korloff",
     subtitle = "Human · Scarlet Crusade",
@@ -1041,7 +1029,6 @@ NS.RegisterNamedMob(59223, {
     summary = [=[
         Brother Korloff is an elite human boss of the Scarlet Crusade that can be found at the Chapel Gardens in the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flying Kick",
@@ -1117,7 +1104,7 @@ NS.RegisterNamedMob(59223, {
 -- === END: 59223 ===
 
 -- === ENTRY: 3975 ===
--- generated: 0b867ff13f68
+-- generated: 78d791ecc11c
 NS.RegisterNamedMob(3975, {
     name = "Herod",
     subtitle = "Human · Scarlet Crusade",
@@ -1134,7 +1121,6 @@ NS.RegisterNamedMob(3975, {
     summary = [=[
         Herod is an elite human boss found in the Scarlet Monastery's Armory. He used and dropped Herod's Shoulder, the Raging Berserker's Helm and the axe Ravager (axe).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1240,7 +1226,7 @@ NS.RegisterNamedMob(3975, {
 -- === END: 3975 ===
 
 -- === ENTRY: 6426 ===
--- generated: e09ada63ffe9
+-- generated: e90cbf42041c
 NS.RegisterNamedMob(6426, {
     name = "Anguished Dead",
     subtitle = "Zombie",
@@ -1254,7 +1240,6 @@ NS.RegisterNamedMob(6426, {
         { "Status", "Killable" },
     },
     summary = [=[Anguished Dead are zombies found inside the Graveyard wing of the Scarlet Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7068,
@@ -1268,7 +1253,7 @@ NS.RegisterNamedMob(6426, {
 -- === END: 6426 ===
 
 -- === ENTRY: 3974 ===
--- generated: b0d186cc4151
+-- generated: 7df1e65aafb2
 NS.RegisterNamedMob(3974, {
     name = "Houndmaster Loksey (tactics)",
     subtitle = "Human · Scarlet Crusade",
@@ -1283,7 +1268,6 @@ NS.RegisterNamedMob(3974, {
         { "Status", "Killable" },
     },
     summary = [=[Houndmaster Loksey is an elite human mini-boss located in the Scarlet Monastery's Library wing.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77808,
@@ -1440,7 +1424,7 @@ NS.RegisterNamedMob(59705, {
 -- === END: 59705 ===
 
 -- === ENTRY: 4291 ===
--- generated: b621860fc327
+-- generated: 1673146465a0
 NS.RegisterNamedMob(4291, {
     name = "Scarlet Diviner",
     subtitle = "Human · Scarlet Crusade",
@@ -1457,7 +1441,6 @@ NS.RegisterNamedMob(4291, {
     summary = [=[
         Scarlet Diviners are humans of the Scarlet Crusade found inside the Library wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20815,
@@ -1487,7 +1470,7 @@ NS.RegisterNamedMob(4291, {
 -- === END: 4291 ===
 
 -- === ENTRY: 4288 ===
--- generated: 5bdd9180a618
+-- generated: 096aa153b957
 NS.RegisterNamedMob(4288, {
     name = "Scarlet Beastmaster",
     subtitle = "Human",
@@ -1503,7 +1486,6 @@ NS.RegisterNamedMob(4288, {
     summary = [=[
         Scarlet Beastmasters are humans of the Scarlet Crusade found inside the Library wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7896,
@@ -1537,7 +1519,7 @@ NS.RegisterNamedMob(4288, {
 -- === END: 4288 ===
 
 -- === ENTRY: 4287 ===
--- generated: 1283b307912b
+-- generated: 3623ed9f8fbf
 NS.RegisterNamedMob(4287, {
     name = "Scarlet Gallant",
     subtitle = "Human · Scarlet Crusade",
@@ -1554,7 +1536,6 @@ NS.RegisterNamedMob(4287, {
     summary = [=[
         Scarlet Gallants are humans of the Scarlet Crusade found inside the Library wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14517,
@@ -1584,7 +1565,7 @@ NS.RegisterNamedMob(4287, {
 -- === END: 4287 ===
 
 -- === ENTRY: 4303 ===
--- generated: daf765794360
+-- generated: 47243b14eb57
 NS.RegisterNamedMob(4303, {
     name = "Scarlet Abbot",
     subtitle = "Human",
@@ -1600,7 +1581,6 @@ NS.RegisterNamedMob(4303, {
     summary = [=[
         Scarlet Abbots are humans of the Scarlet Crusade found inside the Cathedral wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12039,
@@ -1647,7 +1627,7 @@ NS.RegisterNamedMob(23545, {
 -- === END: 23545 ===
 
 -- === ENTRY: 4302 ===
--- generated: 4b9e89c3ab87
+-- generated: 5f01e6a793e6
 NS.RegisterNamedMob(4302, {
     name = "Scarlet Champion",
     subtitle = "Human · Scarlet Crusade",
@@ -1667,7 +1647,6 @@ NS.RegisterNamedMob(4302, {
 
         For all their holy powers, there were Champions that fell in battle against the undead. These Fallen Champions have been resurrected as minions of the Lich King and have been seen roaming the Scarlet Monastery Graveyard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17143,
@@ -1687,7 +1666,7 @@ NS.RegisterNamedMob(4302, {
 -- === END: 4302 ===
 
 -- === ENTRY: 4290 ===
--- generated: 60a8c85b0756
+-- generated: 3208aa71d41e
 NS.RegisterNamedMob(4290, {
     name = "Scarlet Guardsman",
     subtitle = "Human · Scarlet Crusade",
@@ -1704,7 +1683,6 @@ NS.RegisterNamedMob(4290, {
     summary = [=[
         Scarlet Guardsmen are humans of the Scarlet Crusade found inside the Armory wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7164,
@@ -1736,7 +1714,7 @@ NS.RegisterNamedMob(4290, {
 -- === END: 4290 ===
 
 -- === ENTRY: 58555 ===
--- generated: ec6d727f1e98
+-- generated: 35142ca2ff10
 NS.RegisterNamedMob(58555, {
     name = "Scarlet Fanatic",
     subtitle = "Human · Scarlet Crusade",
@@ -1753,7 +1731,6 @@ NS.RegisterNamedMob(58555, {
     summary = [=[
         Scarlet Fanatics are elite human monks of the Scarlet Crusade that can be found in the Chapel Gardens of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fanatical Strike",
@@ -1770,7 +1747,7 @@ NS.RegisterNamedMob(58555, {
 -- === END: 58555 ===
 
 -- === ENTRY: 4297 ===
--- generated: 37a3144c2255
+-- generated: 7ad0315f6274
 NS.RegisterNamedMob(4297, {
     name = "Scarlet Conjuror",
     subtitle = "Human · Scarlet Crusade",
@@ -1787,7 +1764,6 @@ NS.RegisterNamedMob(4297, {
     summary = [=[
         Scarlet Conjurors are humans of the Scarlet Crusade found inside the Armory wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20823,
@@ -1815,7 +1791,7 @@ NS.RegisterNamedMob(4297, {
 -- === END: 4297 ===
 
 -- === ENTRY: 4299 ===
--- generated: ba556efe921a
+-- generated: 96b60c44ef5a
 NS.RegisterNamedMob(4299, {
     name = "Scarlet Chaplain",
     subtitle = "Human · Scarlet Crusade",
@@ -1833,7 +1809,6 @@ NS.RegisterNamedMob(4299, {
     summary = [=[
         Scarlet Chaplains are elite humans of the Scarlet Crusade found inside the Library and Cathedral wings of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22187,
@@ -1863,7 +1838,7 @@ NS.RegisterNamedMob(4299, {
 -- === END: 4299 ===
 
 -- === ENTRY: 4296 ===
--- generated: f5e434bf93fc
+-- generated: cbc7049a4153
 NS.RegisterNamedMob(4296, {
     name = "Scarlet Adept",
     subtitle = "Human · Scarlet Crusade",
@@ -1880,7 +1855,6 @@ NS.RegisterNamedMob(4296, {
     summary = [=[
         Scarlet Adepts are humans of the Scarlet Crusade found inside the Library wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11642,
@@ -1908,7 +1882,7 @@ NS.RegisterNamedMob(4296, {
 -- === END: 4296 ===
 
 -- === ENTRY: 59746 ===
--- generated: 5a6f9fa3c7c4
+-- generated: 00544bfda94a
 NS.RegisterNamedMob(59746, {
     name = "Scarlet Centurion",
     subtitle = "Human · Scarlet Crusade",
@@ -1926,7 +1900,6 @@ NS.RegisterNamedMob(59746, {
     summary = [=[
         Scarlet Centurions are humans of the Scarlet Crusade found inside the Forlorn Cloister of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115519,
@@ -1986,7 +1959,7 @@ NS.RegisterNamedMob(23694, {
 -- === END: 23694 ===
 
 -- === ENTRY: 58783 ===
--- generated: 26dafd0cabee
+-- generated: 0c879b1a14bd
 NS.RegisterNamedMob(58783, {
     name = "Scarlet Initiate",
     subtitle = "Human · Scarlet Crusade",
@@ -2001,7 +1974,6 @@ NS.RegisterNamedMob(58783, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Initiates are humans of the Scarlet Crusade found inside the Scarlet Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heal",
@@ -2018,7 +1990,7 @@ NS.RegisterNamedMob(58783, {
 -- === END: 58783 ===
 
 -- === ENTRY: 108842 ===
--- generated: bfc7f9dd16ad
+-- generated: f11955c18177
 NS.RegisterNamedMob(108842, {
     name = "Scarlet Cleric (Legion)",
     subtitle = "Human · Scarlet Crusade",
@@ -2035,7 +2007,6 @@ NS.RegisterNamedMob(108842, {
     summary = [=[
         Scarlet Clerics were humans located in Scarlet Monastery when the Ebon Blade attacked it to raise Sally Whitemane during the Burning Legion's third invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38209,
@@ -2058,7 +2029,7 @@ NS.RegisterNamedMob(108842, {
 -- === END: 108842 ===
 
 -- === ENTRY: 4293 ===
--- generated: 400a124463f8
+-- generated: e9c24758f617
 NS.RegisterNamedMob(4293, {
     name = "Scarlet Scryer",
     subtitle = "Human · Scarlet Crusade",
@@ -2075,7 +2046,6 @@ NS.RegisterNamedMob(4293, {
     summary = [=[
         Scarlet Scryers are elite humans of the Scarlet Crusade found inside the Graveyard wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -2106,7 +2076,7 @@ NS.RegisterNamedMob(4293, {
 -- === END: 4293 ===
 
 -- === ENTRY: 4294 ===
--- generated: 5342091ba1d0
+-- generated: bbf105717e30
 NS.RegisterNamedMob(4294, {
     name = "Scarlet Sorcerer",
     subtitle = "Human · Scarlet Crusade",
@@ -2123,7 +2093,6 @@ NS.RegisterNamedMob(4294, {
     summary = [=[
         Scarlet Sorcerers are humans of the Scarlet Crusade found inside the Cathedral wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8364,
@@ -2158,7 +2127,7 @@ NS.RegisterNamedMob(4294, {
 -- === END: 4294 ===
 
 -- === ENTRY: 4286 ===
--- generated: 36eb22d490f1
+-- generated: 2a716814440f
 NS.RegisterNamedMob(4286, {
     name = "Scarlet Soldier",
     subtitle = "Human · Scarlet Crusade",
@@ -2175,7 +2144,6 @@ NS.RegisterNamedMob(4286, {
     summary = [=[
         Scarlet Soldiers are humans of the Scarlet Crusade found inside the Armory wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3639,
@@ -2330,7 +2298,7 @@ NS.RegisterNamedMob(3977, {
 -- === END: 3977 ===
 
 -- === ENTRY: 108843 ===
--- generated: 73a0d1709142
+-- generated: 1b555b2fda46
 NS.RegisterNamedMob(108843, {
     name = "Scarlet Templar",
     subtitle = "Human · Scarlet Crusade",
@@ -2347,7 +2315,6 @@ NS.RegisterNamedMob(108843, {
     summary = [=[
         Scarlet Templar are humans located in Scarlet Monastery when the Ebon Blade attacked it to raise Sally Whitemane during the Burning Legion's third invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consecration",
@@ -2383,7 +2350,7 @@ NS.RegisterNamedMob(108843, {
 -- === END: 108843 ===
 
 -- === ENTRY: 58605 ===
--- generated: 51dbc74c863d
+-- generated: add874bfa264
 NS.RegisterNamedMob(58605, {
     name = "Scarlet Judicator",
     subtitle = "Human · Scarlet Crusade",
@@ -2400,7 +2367,6 @@ NS.RegisterNamedMob(58605, {
     summary = [=[
         Scarlet Judicators are humans of the Scarlet Crusade found in the Chapel Gardens of the Scarlet Monastery. The first judicators seen are drunk as can be and are neutral instead of hostile. Feel free to ignore them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 111107,
@@ -2452,7 +2418,7 @@ NS.RegisterNamedMob(6575, {
 -- === END: 6575 ===
 
 -- === ENTRY: 58590 ===
--- generated: a637d8dfd3c7
+-- generated: bde8a6a8907b
 NS.RegisterNamedMob(58590, {
     name = "Scarlet Zealot (Scarlet Cathedral)",
     subtitle = "Human · Scarlet Crusade",
@@ -2469,7 +2435,6 @@ NS.RegisterNamedMob(58590, {
     summary = [=[
         Scarlet Zealots are elite humans of the Scarlet Crusade that can be found in the Chapel Gardens of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heal",
@@ -2490,7 +2455,7 @@ NS.RegisterNamedMob(58590, {
 -- === END: 58590 ===
 
 -- === ENTRY: 4306 ===
--- generated: 67cec1a509cf
+-- generated: e3f88d8107a7
 NS.RegisterNamedMob(4306, {
     name = "Scarlet Torturer",
     subtitle = "Human · Scarlet Crusade",
@@ -2507,7 +2472,6 @@ NS.RegisterNamedMob(4306, {
     summary = [=[
         Scarlet Torturers are elite humans of the Scarlet Crusade that could once be found inside the Graveyard wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9275,
@@ -2529,7 +2493,7 @@ NS.RegisterNamedMob(4306, {
 -- === END: 4306 ===
 
 -- === ENTRY: 4540 ===
--- generated: 99f3952d7f28
+-- generated: 26109ea32133
 NS.RegisterNamedMob(4540, {
     name = "Scarlet Monk",
     subtitle = "Human · Scarlet Crusade",
@@ -2547,7 +2511,6 @@ NS.RegisterNamedMob(4540, {
     summary = [=[
         Scarlet Monks are human monks of the Scarlet Crusade found inside the Library and Cathedral wings of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76583,
@@ -2620,7 +2583,7 @@ NS.RegisterNamedMob(59771, {
 -- === END: 59771 ===
 
 -- === ENTRY: 3983 ===
--- generated: 436c8c1b242e
+-- generated: 9cdfe840024f
 NS.RegisterNamedMob(3983, {
     name = "Interrogator Vishas",
     subtitle = "Human · Scarlet Crusade",
@@ -2635,7 +2598,6 @@ NS.RegisterNamedMob(3983, {
         { "Status", "Killable" },
     },
     summary = [=[Interrogator James Vishas is a human found in the Scarlet Monastery Graveyard.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9034,
@@ -2682,7 +2644,7 @@ NS.RegisterNamedMob(3983, {
 -- === END: 3983 ===
 
 -- === ENTRY: 4300 ===
--- generated: 95429b9decf9
+-- generated: a2443421ff32
 NS.RegisterNamedMob(4300, {
     name = "Scarlet Wizard",
     subtitle = "Human · Scarlet Crusade",
@@ -2698,7 +2660,6 @@ NS.RegisterNamedMob(4300, {
     summary = [=[
         Scarlet Wizards are humans of the Scarlet Crusade found inside the Cathedral wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34517,
@@ -2728,7 +2689,7 @@ NS.RegisterNamedMob(4300, {
 -- === END: 4300 ===
 
 -- === ENTRY: 4292 ===
--- generated: 88b8eebbe8d1
+-- generated: c57bc10658df
 NS.RegisterNamedMob(4292, {
     name = "Scarlet Protector",
     subtitle = "Human · Scarlet Crusade",
@@ -2745,7 +2706,6 @@ NS.RegisterNamedMob(4292, {
     summary = [=[
         Scarlet Protectors are humans of the Scarlet Crusade found inside the Armory wing of the Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8258,

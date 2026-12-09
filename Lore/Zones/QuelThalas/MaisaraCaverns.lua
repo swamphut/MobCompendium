@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 247570 ===
--- generated: 9791f4fef5c0
+-- generated: 7ded9d760d19
 NS.RegisterNamedMob(247570, {
     name = "Muro'jin and Nekraxx",
     subtitle = "Vilebranch tribe",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(247570, {
         { "Status", "Killable" },
     },
     summary = [=[Muro'jin and Nekraxx is a boss in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1260731,
@@ -180,7 +179,7 @@ NS.RegisterNamedMob(247570, {
 -- === END: 247570 ===
 
 -- === ENTRY: 248605 ===
--- generated: 64619935ea93
+-- generated: f8a09896cfbf
 NS.RegisterNamedMob(248605, {
     name = "Rak'tul, Vessel of Souls",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -195,7 +194,6 @@ NS.RegisterNamedMob(248605, {
         { "Status", "Killable" },
     },
     summary = [=[Rak'tul, Vessel of Souls is a boss in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252676,
@@ -394,7 +392,7 @@ NS.RegisterNamedMob(248678, {
 -- === END: 248678 ===
 
 -- === ENTRY: 249024 ===
--- generated: 56284851248c
+-- generated: d08a9eef3ade
 NS.RegisterNamedMob(249024, {
     name = "Hollow Soulrender",
     subtitle = "Troll lich",
@@ -408,7 +406,6 @@ NS.RegisterNamedMob(249024, {
         { "Status", "Killable" },
     },
     summary = [=[Hollow Soulrenders are troll liches found in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1271623,
@@ -436,7 +433,7 @@ NS.RegisterNamedMob(249024, {
 -- === END: 249024 ===
 
 -- === ENTRY: 248684 ===
--- generated: c64fa147fd0f
+-- generated: 8a6c824771df
 NS.RegisterNamedMob(248684, {
     name = "Frenzied Berserker",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -451,7 +448,6 @@ NS.RegisterNamedMob(248684, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Berserkers are forest trolls found in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1255765,
@@ -472,7 +468,7 @@ NS.RegisterNamedMob(248684, {
 -- === END: 248684 ===
 
 -- === ENTRY: 242964 ===
--- generated: 5ad119959421
+-- generated: e8fb27e144af
 NS.RegisterNamedMob(242964, {
     name = "Keen Headhunter",
     subtitle = "Forest troll",
@@ -486,7 +482,6 @@ NS.RegisterNamedMob(242964, {
         { "Status", "Killable" },
     },
     summary = [=[Keen Headhunters are forest trolls found in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266381,
@@ -512,7 +507,7 @@ NS.RegisterNamedMob(242964, {
 -- === END: 242964 ===
 
 -- === ENTRY: 248686 ===
--- generated: b36c40aedc01
+-- generated: 9fb9128e9b99
 NS.RegisterNamedMob(248686, {
     name = "Dread Souleater",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -527,7 +522,6 @@ NS.RegisterNamedMob(248686, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Souleaters are forest trolls located in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257088,
@@ -550,7 +544,7 @@ NS.RegisterNamedMob(248686, {
 -- === END: 248686 ===
 
 -- === ENTRY: 249020 ===
--- generated: e16868d8a73b
+-- generated: 7fe826586133
 NS.RegisterNamedMob(249020, {
     name = "Hexbound Eagle",
     subtitle = "Eagle",
@@ -564,7 +558,6 @@ NS.RegisterNamedMob(249020, {
         { "Status", "Killable" },
     },
     summary = [=[Hexbound Eagles are eagles located in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257780,
@@ -580,7 +573,7 @@ NS.RegisterNamedMob(249020, {
 -- === END: 249020 ===
 
 -- === ENTRY: 248685 ===
--- generated: bfa490156ef2
+-- generated: 8c7d63f276d8
 NS.RegisterNamedMob(248685, {
     name = "Ritual Hexxer",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -595,7 +588,6 @@ NS.RegisterNamedMob(248685, {
         { "Status", "Killable" },
     },
     summary = [=[Ritual Hexxers are forest trolls located in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1256008,
@@ -614,7 +606,7 @@ NS.RegisterNamedMob(248685, {
 -- === END: 248685 ===
 
 -- === ENTRY: 249022 ===
--- generated: 3e33727fdad5
+-- generated: 13f82997f928
 NS.RegisterNamedMob(249022, {
     name = "Bramblemaw Bear",
     subtitle = "Bear",
@@ -628,7 +620,6 @@ NS.RegisterNamedMob(249022, {
         { "Status", "Killable" },
     },
     summary = [=[Bramblemaw Bears are bears located in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1256561,
@@ -644,7 +635,7 @@ NS.RegisterNamedMob(249022, {
 -- === END: 249022 ===
 
 -- === ENTRY: 248756 ===
--- generated: 1041ec9e9ccc
+-- generated: cd5bcd45977d
 NS.RegisterNamedMob(248756, {
     name = "Hex Guardian",
     subtitle = "Enchanted tiki · Vilebranch tribe",
@@ -660,7 +651,6 @@ NS.RegisterNamedMob(248756, {
         { "Status", "Killable" },
     },
     summary = [=[Hex Guardians are enchanted tikis located in Zul'Aman and the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1247928,
@@ -744,7 +734,7 @@ NS.RegisterNamedMob(248693, {
 -- === END: 248693 ===
 
 -- === ENTRY: 253683 ===
--- generated: 8079269f2ef0
+-- generated: 933db8bc9b99
 NS.RegisterNamedMob(253683, {
     name = "Rokh'zal",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -760,7 +750,6 @@ NS.RegisterNamedMob(253683, {
         { "Status", "Killable" },
     },
     summary = [=[Rokh'zal is a forest troll located in the Wailing Depths in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1262241,
@@ -788,7 +777,7 @@ NS.RegisterNamedMob(253683, {
 -- === END: 253683 ===
 
 -- === ENTRY: 248690 ===
--- generated: 752d755967b6
+-- generated: f59badb0225a
 NS.RegisterNamedMob(248690, {
     name = "Grim Skirmisher",
     subtitle = "Skeletal troll",
@@ -802,7 +791,6 @@ NS.RegisterNamedMob(248690, {
         { "Status", "Killable" },
     },
     summary = [=[Grim Skirmishers are skeletal trolls located in the Wailing Depths in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1270079,
@@ -818,7 +806,7 @@ NS.RegisterNamedMob(248690, {
 -- === END: 248690 ===
 
 -- === ENTRY: 248692 ===
--- generated: ee994b240b5e
+-- generated: c469929ce2d5
 NS.RegisterNamedMob(248692, {
     name = "Reanimated Warrior (Maisara Caverns)",
     subtitle = "Skeletal troll",
@@ -832,7 +820,6 @@ NS.RegisterNamedMob(248692, {
         { "Status", "Killable" },
     },
     summary = [=[Reanimated Warriors are skeletal trolls located in the Wailing Depths in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257920,
@@ -858,7 +845,7 @@ NS.RegisterNamedMob(248692, {
 -- === END: 248692 ===
 
 -- === ENTRY: 249030 ===
--- generated: b53edbe33c48
+-- generated: 9bd01f691953
 NS.RegisterNamedMob(249030, {
     name = "Restless Gnarldin",
     subtitle = "Gnarldin",
@@ -872,7 +859,6 @@ NS.RegisterNamedMob(249030, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Gnarldin are gnarldin ghosts located in the Wailing Depths in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257895,
@@ -900,7 +886,7 @@ NS.RegisterNamedMob(249030, {
 -- === END: 249030 ===
 
 -- === ENTRY: 249025 ===
--- generated: 652f683fc3e9
+-- generated: 851254c000b6
 NS.RegisterNamedMob(249025, {
     name = "Bound Defender",
     subtitle = "Troll lich",
@@ -914,7 +900,6 @@ NS.RegisterNamedMob(249025, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Defenders are troll liches located in the Wailing Depths in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1259651,
@@ -942,7 +927,7 @@ NS.RegisterNamedMob(249025, {
 -- === END: 249025 ===
 
 -- === ENTRY: 253473 ===
--- generated: 0301f10837f1
+-- generated: 85df131e612d
 NS.RegisterNamedMob(253473, {
     name = "Gloomwing Bat",
     subtitle = "Bat",
@@ -956,7 +941,6 @@ NS.RegisterNamedMob(253473, {
         { "Status", "Killable" },
     },
     summary = [=[Gloomwing Bats are bats located in the Wailing Depths in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1259182,
@@ -992,7 +976,7 @@ NS.RegisterNamedMob(251674, {
 -- === END: 251674 ===
 
 -- === ENTRY: 248595 ===
--- generated: ffeb2102f26c
+-- generated: 2bbd32a5ed07
 NS.RegisterNamedMob(248595, {
     name = "Vordaza",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1007,7 +991,6 @@ NS.RegisterNamedMob(248595, {
         { "Status", "Killable" },
     },
     summary = [=[Vordaza is a boss in the Maisara Caverns. She was the favorite apprentice of Hex Lord Malacrass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1250708,
@@ -1171,7 +1154,7 @@ NS.RegisterNamedMob(248595, {
 -- === END: 248595 ===
 
 -- === ENTRY: 249036 ===
--- generated: 97ed1db6332c
+-- generated: 8a4744abcf12
 NS.RegisterNamedMob(249036, {
     name = "Tormented Shade",
     subtitle = "Forest troll",
@@ -1185,7 +1168,6 @@ NS.RegisterNamedMob(249036, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Shades are undead forest trolls found in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1259255,
@@ -1199,7 +1181,7 @@ NS.RegisterNamedMob(249036, {
 -- === END: 249036 ===
 
 -- === ENTRY: 254740 ===
--- generated: adfd647d2b40
+-- generated: 834acf7bad82
 NS.RegisterNamedMob(254740, {
     name = "Umbral Shadowbinder",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1214,7 +1196,6 @@ NS.RegisterNamedMob(254740, {
         { "Status", "Killable" },
     },
     summary = [=[Umbral Shadowbinders are forest trolls located in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1263336,
@@ -1237,7 +1218,7 @@ NS.RegisterNamedMob(254740, {
 -- === END: 254740 ===
 
 -- === ENTRY: 249002 ===
--- generated: 2fbf87ef22bf
+-- generated: 85b4d586bc83
 NS.RegisterNamedMob(249002, {
     name = "Warding Mask",
     subtitle = "Enchanted tiki · Vilebranch tribe",
@@ -1252,7 +1233,6 @@ NS.RegisterNamedMob(249002, {
         { "Status", "Killable" },
     },
     summary = [=[Warding Masks are enchanted tikis located in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257328,
@@ -1289,7 +1269,7 @@ NS.RegisterNamedMob(248681, {
 -- === END: 248681 ===
 
 -- === ENTRY: 253458 ===
--- generated: 3824017a552a
+-- generated: 635434b365da
 NS.RegisterNamedMob(253458, {
     name = "Zaib'yan",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1304,7 +1284,6 @@ NS.RegisterNamedMob(253458, {
         { "Status", "Killable" },
     },
     summary = [=[Rokh'zal is a forest troll located in the Wailing Depths in the Maisara Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1259882,

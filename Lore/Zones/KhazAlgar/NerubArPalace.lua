@@ -329,7 +329,7 @@ NS.RegisterNamedMob(223779, {
 -- === END: 223779 ===
 
 -- === ENTRY: 222455 ===
--- generated: 8dd12f9405db
+-- generated: 0888e3ba128d
 NS.RegisterNamedMob(222455, {
     name = "Black Blood Harvester (Nerub-ar Palace)",
     subtitle = "Nerubian · Azj-Kahet",
@@ -344,7 +344,6 @@ NS.RegisterNamedMob(222455, {
         { "Status", "Killable" },
     },
     summary = [=[Black Blood Harvesters are nerubians located in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448098,
@@ -370,7 +369,7 @@ NS.RegisterNamedMob(222455, {
 -- === END: 222455 ===
 
 -- === ENTRY: 227300 ===
--- generated: 2ae4e6183346
+-- generated: cc5cc459e676
 NS.RegisterNamedMob(227300, {
     name = "Bile-Soaked Spawn",
     subtitle = "Stagshell",
@@ -386,7 +385,6 @@ NS.RegisterNamedMob(227300, {
     summary = [=[
         Bile-Soaked Spawn are stagshells summoned by Ulgrax the Devourer in Nerub-ar Palace on Mythic difficulty only.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455870,
@@ -436,7 +434,7 @@ NS.RegisterNamedMob(221986, {
 -- === END: 221986 ===
 
 -- === ENTRY: 219045 ===
--- generated: 00560ac18c4c
+-- generated: ab1275e0062a
 NS.RegisterNamedMob(219045, {
     name = "Colossal Spider",
     subtitle = "Undercrawler",
@@ -452,7 +450,6 @@ NS.RegisterNamedMob(219045, {
     summary = [=[
         Colossal Spiders are undercrawlers that hatch from Colossal Eggs during the fight against Broodtwister Ovi'nax in the Brood Pens in Nerub-ar Palace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446694,
@@ -489,7 +486,7 @@ NS.RegisterNamedMob(219045, {
 -- === END: 219045 ===
 
 -- === ENTRY: 220626 ===
--- generated: 0ccd98560e49
+-- generated: c4f74931ca78
 NS.RegisterNamedMob(220626, {
     name = "Blood Parasite",
     subtitle = "Jawcrawler",
@@ -505,7 +502,6 @@ NS.RegisterNamedMob(220626, {
     summary = [=[
         Blood Parasites are jawcrawlers that hatch from Quivering Broodclusters during the fight against Broodtwister Ovi'nax in the Brood Pens in Nerub-ar Palace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442250,
@@ -540,7 +536,7 @@ NS.RegisterNamedMob(220626, {
 -- === END: 220626 ===
 
 -- === ENTRY: 223150 ===
--- generated: 56d47078ff4a
+-- generated: 29da7bd9e457
 NS.RegisterNamedMob(223150, {
     name = "Ascended Voidspeaker",
     subtitle = "Ascended nerubian",
@@ -556,7 +552,6 @@ NS.RegisterNamedMob(223150, {
     summary = [=[
         Ascended Voidspeakers are ascended nerubians that take part in the Queen Ansurek fight in Nerub-ar Palace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448300,
@@ -601,7 +596,7 @@ NS.RegisterNamedMob(223150, {
 -- === END: 223150 ===
 
 -- === ENTRY: 223204 ===
--- generated: 7836e614b21b
+-- generated: 7a4ab34f1ecf
 NS.RegisterNamedMob(223204, {
     name = "Chamber Guardian (Nerub-ar Palace)",
     subtitle = "Ascended nerubian",
@@ -617,7 +612,6 @@ NS.RegisterNamedMob(223204, {
     summary = [=[
         Chamber Guardians are ascended nerubians that take part in the Queen Ansurek fight in Nerub-ar Palace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448300,
@@ -647,7 +641,7 @@ NS.RegisterNamedMob(223204, {
 -- === END: 223204 ===
 
 -- === ENTRY: 224368 ===
--- generated: 6b8615fcb159
+-- generated: 25a2aedcbe0d
 NS.RegisterNamedMob(224368, {
     name = "Chamber Expeller",
     subtitle = "Ascended nerubian",
@@ -663,7 +657,6 @@ NS.RegisterNamedMob(224368, {
     summary = [=[
         Chamber Expellers are ascended nerubians that take part in the Queen Ansurek fight in Nerub-ar Palace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448300,
@@ -686,7 +679,7 @@ NS.RegisterNamedMob(224368, {
 -- === END: 224368 ===
 
 -- === ENTRY: 223674 ===
--- generated: 02e28fd0805d
+-- generated: 8b214d19347c
 NS.RegisterNamedMob(223674, {
     name = "Caustic Skitterer",
     subtitle = "Threadling",
@@ -700,7 +693,6 @@ NS.RegisterNamedMob(223674, {
         { "Status", "Killable" },
     },
     summary = [=[Caustic Skitterers are threadlings that take part in the Queen Ansurek fight in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449236,
@@ -716,7 +708,7 @@ NS.RegisterNamedMob(223674, {
 -- === END: 223674 ===
 
 -- === ENTRY: 229399 ===
--- generated: ae1328f822d9
+-- generated: 0cc81fcaae6b
 NS.RegisterNamedMob(229399, {
     name = "Blood Drainer",
     subtitle = "Nerubian sage · Kingdom of Azj-Kahet",
@@ -731,7 +723,6 @@ NS.RegisterNamedMob(229399, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Drainers are nerubian sages located in the Grand Rampart in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 462264,
@@ -747,7 +738,7 @@ NS.RegisterNamedMob(229399, {
 -- === END: 229399 ===
 
 -- === ENTRY: 225817 ===
--- generated: a2c9e4e87f7e
+-- generated: 23c65dc6e450
 NS.RegisterNamedMob(225817, {
     name = "Caustic Skyrazor",
     subtitle = "Skyrazor · Kingdom of Azj-Kahet",
@@ -763,7 +754,6 @@ NS.RegisterNamedMob(225817, {
         { "Status", "Killable" },
     },
     summary = [=[Caustic Skyrazors are skyrazors located in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454813,
@@ -798,7 +788,7 @@ NS.RegisterNamedMob(225817, {
 -- === END: 225817 ===
 
 -- === ENTRY: 222461 ===
--- generated: af6cc0aa08ce
+-- generated: 2baa12d7b6b6
 NS.RegisterNamedMob(222461, {
     name = "Congealed Mass",
     subtitle = "Oozeling",
@@ -813,7 +803,6 @@ NS.RegisterNamedMob(222461, {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Masses are oozelings located in the Grand Rampart in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446249,
@@ -834,7 +823,7 @@ NS.RegisterNamedMob(222461, {
 -- === END: 222461 ===
 
 -- === ENTRY: chitin_knight ===
--- generated: 5b882b326f8e
+-- generated: 1934189e43ae
 NS.RegisterNamedMob("chitin_knight", {
     name = "Chitin Knight",
     subtitle = "Ascended nerubian · Kingdom of Azj-Kahet, Sureki",
@@ -849,7 +838,6 @@ NS.RegisterNamedMob("chitin_knight", {
         { "Status", "Killable" },
     },
     summary = [=[Chitin Knights are ascended nerubians located in the Terrace of Majesty in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440184,
@@ -870,7 +858,7 @@ NS.RegisterNamedMob("chitin_knight", {
 -- === END: chitin_knight ===
 
 -- === ENTRY: 222235 ===
--- generated: 402d3ae4a808
+-- generated: 374062eda767
 NS.RegisterNamedMob(222235, {
     name = "Bloodthirsty Swarmer",
     subtitle = "Nerubian flyer · Kingdom of Azj-Kahet",
@@ -885,7 +873,6 @@ NS.RegisterNamedMob(222235, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodthirsty Swarmers are nerubian flyers located in the Grand Rampart in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445909,
@@ -899,7 +886,7 @@ NS.RegisterNamedMob(222235, {
 -- === END: 222235 ===
 
 -- === ENTRY: 224970 ===
--- generated: c1c29f68da6c
+-- generated: 6aadfe6d1c02
 NS.RegisterNamedMob(224970, {
     name = "Caustic Bomber",
     subtitle = "Stagshell",
@@ -913,7 +900,6 @@ NS.RegisterNamedMob(224970, {
         { "Status", "Killable" },
     },
     summary = [=[Caustic Bombers are stagshells located in the Terrace of Majesty in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453129,
@@ -949,7 +935,7 @@ NS.RegisterNamedMob(222459, {
 -- === END: 222459 ===
 
 -- === ENTRY: 222167 ===
--- generated: 071ea1cbfec3
+-- generated: abe361e9945b
 NS.RegisterNamedMob(222167, {
     name = "Brood Infuser",
     subtitle = "Skitterling · Kingdom of Azj-Kahet",
@@ -964,7 +950,6 @@ NS.RegisterNamedMob(222167, {
         { "Status", "Killable" },
     },
     summary = [=[Brood Infusers are skitterlings located in the Narthex in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 462998,
@@ -990,7 +975,7 @@ NS.RegisterNamedMob(222167, {
 -- === END: 222167 ===
 
 -- === ENTRY: 214506 ===
--- generated: dadf5df6c7d0
+-- generated: 4962988f0d21
 NS.RegisterNamedMob(214506, {
     name = "Broodtwister Ovi'nax",
     subtitle = "Nerubian",
@@ -1004,7 +989,6 @@ NS.RegisterNamedMob(214506, {
         { "Status", "Killable" },
     },
     summary = [=[Broodtwister Ovi'nax is a boss in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442526,
@@ -1378,7 +1362,7 @@ NS.RegisterNamedMob(249832, {
 -- === END: 249832 ===
 
 -- === ENTRY: 216205 ===
--- generated: e95be89fd6ab
+-- generated: 049d9518f88a
 NS.RegisterNamedMob(216205, {
     name = "Ravenous Spawn",
     subtitle = "Stagshell",
@@ -1392,7 +1376,6 @@ NS.RegisterNamedMob(216205, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Spawn are stagshells summoned by Ulgrax the Devourer in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439037,
@@ -1413,7 +1396,7 @@ NS.RegisterNamedMob(216205, {
 -- === END: 216205 ===
 
 -- === ENTRY: 221667 ===
--- generated: 2b1379880e73
+-- generated: 8b32a1f286fc
 NS.RegisterNamedMob(221667, {
     name = "Lost Watcher",
     subtitle = "N'raqi",
@@ -1427,7 +1410,6 @@ NS.RegisterNamedMob(221667, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Watchers are n'raqi summoned by The Bloodbound Horror in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451288,
@@ -1448,7 +1430,7 @@ NS.RegisterNamedMob(221667, {
 -- === END: 221667 ===
 
 -- === ENTRY: 221945 ===
--- generated: 047d7cc90304
+-- generated: f3492124bb66
 NS.RegisterNamedMob(221945, {
     name = "Forgotten Harbinger",
     subtitle = "N'raqi",
@@ -1462,7 +1444,6 @@ NS.RegisterNamedMob(221945, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Harbingers are n'raqi summoned by The Bloodbound Horror in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445174,
@@ -1478,7 +1459,7 @@ NS.RegisterNamedMob(221945, {
 -- === END: 221945 ===
 
 -- === ENTRY: 223318 ===
--- generated: 630a918a4250
+-- generated: dd79a0f4c8a2
 NS.RegisterNamedMob(223318, {
     name = "Devoted Worshipper",
     subtitle = "Nerubian sage",
@@ -1495,7 +1476,6 @@ NS.RegisterNamedMob(223318, {
     summary = [=[
         Devoted Worshippers are nerubian sages that take part in the Queen Ansurek fight in Nerub-ar Palace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448458,
@@ -1555,7 +1535,7 @@ NS.RegisterNamedMob(221344, {
 -- === END: 221344 ===
 
 -- === ENTRY: 223839 ===
--- generated: e7c8128ca6fd
+-- generated: 9c84864dc03f
 NS.RegisterNamedMob(223839, {
     name = "Queen's Guard Ge'zah",
     subtitle = "Ascended nerubian · Kingdom of Azj-Kahet, Sureki",
@@ -1570,7 +1550,6 @@ NS.RegisterNamedMob(223839, {
         { "Status", "Killable" },
     },
     summary = [=[Queen's Guard Ge'zah is an ascended nerubian located in the Crown of Shadows in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449696,
@@ -1600,7 +1579,7 @@ NS.RegisterNamedMob(223839, {
 -- === END: 223839 ===
 
 -- === ENTRY: 223822 ===
--- generated: e77e187f0922
+-- generated: bd5ab248b9b0
 NS.RegisterNamedMob(223822, {
     name = "Queen's Guard Re'zah",
     subtitle = "Ascended nerubian · Kingdom of Azj-Kahet, Sureki",
@@ -1615,7 +1594,6 @@ NS.RegisterNamedMob(223822, {
         { "Status", "Killable" },
     },
     summary = [=[Queen's Guard Re'zah is an ascended nerubian located in the Crown of Shadows in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449697,
@@ -1645,7 +1623,7 @@ NS.RegisterNamedMob(223822, {
 -- === END: 223822 ===
 
 -- === ENTRY: 222213 ===
--- generated: a57e2c16bdf8
+-- generated: 9ff85e8329ff
 NS.RegisterNamedMob(222213, {
     name = "Lurking Marauder",
     subtitle = "Nerubian · Kingdom of Azj-Kahet",
@@ -1661,7 +1639,6 @@ NS.RegisterNamedMob(222213, {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Marauders are nerubians located in the Pulsing Pit in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441294,
@@ -1699,7 +1676,7 @@ NS.RegisterNamedMob(219724, {
 -- === END: 219724 ===
 
 -- === ENTRY: 222981 ===
--- generated: 01d2652a0c7b
+-- generated: 71167b335a0b
 NS.RegisterNamedMob(222981, {
     name = "Fatal Nightmare",
     subtitle = "Nerubian flyer · Kingdom of Azj-Kahet",
@@ -1714,7 +1691,6 @@ NS.RegisterNamedMob(222981, {
         { "Status", "Killable" },
     },
     summary = [=[Fatal Nightmares are nerubian flyers located in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 462434,
@@ -1750,7 +1726,7 @@ NS.RegisterNamedMob(219847, {
 -- === END: 219847 ===
 
 -- === ENTRY: 218315 ===
--- generated: c208d51d8704
+-- generated: f676a4efc47d
 NS.RegisterNamedMob(218315, {
     name = "Kaheti Sentry",
     subtitle = "Nerubian · Kingdom of Azj-Kahet",
@@ -1766,7 +1742,6 @@ NS.RegisterNamedMob(218315, {
         { "Status", "Killable" },
     },
     summary = [=[Kaheti Sentries are nerubians located in the Grand Rampart in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443929,
@@ -1785,7 +1760,7 @@ NS.RegisterNamedMob(218315, {
 -- === END: 218315 ===
 
 -- === ENTRY: 223372 ===
--- generated: 1b72b44d7587
+-- generated: 561208413773
 NS.RegisterNamedMob(223372, {
     name = "Prime Slime",
     subtitle = "Slime giant",
@@ -1799,7 +1774,6 @@ NS.RegisterNamedMob(223372, {
         { "Status", "Killable" },
     },
     summary = [=[Prime Slimes are slime giants located in the Pulsing Pit in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 462249,
@@ -1829,7 +1803,7 @@ NS.RegisterNamedMob(223372, {
 -- === END: 223372 ===
 
 -- === ENTRY: 222193 ===
--- generated: fdbae818b06a
+-- generated: df0c6b63cf62
 NS.RegisterNamedMob(222193, {
     name = "Hollow Frostweaver",
     subtitle = "Nerubian · Kingdom of Azj-Kahet",
@@ -1845,7 +1819,6 @@ NS.RegisterNamedMob(222193, {
         { "Status", "Killable" },
     },
     summary = [=[Hollow Frostweavers are nerubians located in the Grand Rampart in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441402,
@@ -1889,7 +1862,7 @@ NS.RegisterNamedMob("kaheti_skirmisher", {
 -- === END: kaheti_skirmisher ===
 
 -- === ENTRY: 222786 ===
--- generated: 973ca141d422
+-- generated: f39a916c9e3e
 NS.RegisterNamedMob(222786, {
     name = "Parasitic Worm",
     subtitle = "Jawcrawler",
@@ -1903,7 +1876,6 @@ NS.RegisterNamedMob(222786, {
         { "Status", "Killable" },
     },
     summary = [=[Parasitic Worms are jawcrawlers located in the Pulsing Pit in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458077,
@@ -1933,7 +1905,7 @@ NS.RegisterNamedMob(222786, {
 -- === END: 222786 ===
 
 -- === ENTRY: 222368 ===
--- generated: 04b345ca6ea2
+-- generated: 6979b5cfba48
 NS.RegisterNamedMob(222368, {
     name = "Exalted Priest",
     subtitle = "Ascended nerubian · Kingdom of Azj-Kahet",
@@ -1948,7 +1920,6 @@ NS.RegisterNamedMob(222368, {
         { "Status", "Killable" },
     },
     summary = [=[Exalted Priests are ascended nerubians located in the Narthex in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 459850,
@@ -1969,7 +1940,7 @@ NS.RegisterNamedMob(222368, {
 -- === END: 222368 ===
 
 -- === ENTRY: 219853 ===
--- generated: 260a70cc836b
+-- generated: abc90afd90aa
 NS.RegisterNamedMob(219853, {
     name = "Sikran",
     subtitle = "Ascended nerubian · Sureki",
@@ -1985,7 +1956,6 @@ NS.RegisterNamedMob(219853, {
         { "Status", "Killable" },
     },
     summary = [=[Sikran is a boss in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 433475,
@@ -2293,7 +2263,7 @@ NS.RegisterNamedMob(215657, {
 -- === END: 215657 ===
 
 -- === ENTRY: 214502 ===
--- generated: 6f21511790ba
+-- generated: 78bb5558a0f8
 NS.RegisterNamedMob(214502, {
     name = "The Bloodbound Horror",
     subtitle = "Ooze",
@@ -2307,7 +2277,6 @@ NS.RegisterNamedMob(214502, {
         { "Status", "Killable" },
     },
     summary = [=[The Bloodbound Horror is a boss in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444363,
@@ -2497,7 +2466,7 @@ NS.RegisterNamedMob("skeinspinner_takazj", {
 -- === END: skeinspinner_takazj ===
 
 -- === ENTRY: 221863 ===
--- generated: 1027963738de
+-- generated: 851d3a5c3a93
 NS.RegisterNamedMob(221863, {
     name = "Summoned Acolyte",
     subtitle = "Nerubian",
@@ -2512,7 +2481,6 @@ NS.RegisterNamedMob(221863, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Acolytes are nerubians that take part in the Queen Ansurek fight in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445013,
@@ -2533,7 +2501,7 @@ NS.RegisterNamedMob(221863, {
 -- === END: 221863 ===
 
 -- === ENTRY: 222274 ===
--- generated: 255d010b69bb
+-- generated: 005df46f3bc8
 NS.RegisterNamedMob(222274, {
     name = "Sureki Darkblade",
     subtitle = "Ascended nerubian · Kingdom of Azj-Kahet, Sureki",
@@ -2548,7 +2516,6 @@ NS.RegisterNamedMob(222274, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Darkblades are ascended nerubians located in the Terrace of Majesty in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458582,
@@ -2576,7 +2543,7 @@ NS.RegisterNamedMob(222274, {
 -- === END: 222274 ===
 
 -- === ENTRY: royal_scribe ===
--- generated: 0dd5a0818ad7
+-- generated: 6aca376aa2a9
 NS.RegisterNamedMob("royal_scribe", {
     name = "Royal Scribe",
     subtitle = "Nerubian sage · Kingdom of Azj-Kahet",
@@ -2591,7 +2558,6 @@ NS.RegisterNamedMob("royal_scribe", {
         { "Status", "Killable" },
     },
     summary = [=[Royal Scribes are nerubian sages located in the Grand Rampart in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443138,
@@ -2612,7 +2578,7 @@ NS.RegisterNamedMob("royal_scribe", {
 -- === END: royal_scribe ===
 
 -- === ENTRY: royal_weaver ===
--- generated: c9e5ab05deb0
+-- generated: 3f498faef1ee
 NS.RegisterNamedMob("royal_weaver", {
     name = "Royal Weaver",
     subtitle = "Nerubian · Kingdom of Azj-Kahet",
@@ -2627,7 +2593,6 @@ NS.RegisterNamedMob("royal_weaver", {
         { "Status", "Killable" },
     },
     summary = [=[Royal Weavers are nerubians located in the Terrace of Majesty in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 450364,
@@ -2668,7 +2633,7 @@ NS.RegisterNamedMob(220139, {
 -- === END: 220139 ===
 
 -- === ENTRY: 224066 ===
--- generated: 493ce7f06652
+-- generated: 3fb25aed8e1e
 NS.RegisterNamedMob(224066, {
     name = "Sureki Vanguard",
     subtitle = "Nerubian · Kingdom of Azj-Kahet, Sureki",
@@ -2683,7 +2648,6 @@ NS.RegisterNamedMob(224066, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Vanguards are nerubians located in the Grand Rampart in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 436991,
@@ -2699,7 +2663,7 @@ NS.RegisterNamedMob(224066, {
 -- === END: 224066 ===
 
 -- === ENTRY: 218439 ===
--- generated: bbf332324110
+-- generated: d50be1689265
 NS.RegisterNamedMob(218439, {
     name = "Sureki War Banner",
     subtitle = "Banner",
@@ -2713,7 +2677,6 @@ NS.RegisterNamedMob(218439, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki War Banners are banners summoned by Sureki Vanguards in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 436991,
@@ -2729,7 +2692,7 @@ NS.RegisterNamedMob(218439, {
 -- === END: 218439 ===
 
 -- === ENTRY: 220138 ===
--- generated: 4720e4023c99
+-- generated: aaf08f0f4d85
 NS.RegisterNamedMob(220138, {
     name = "Regurgitating Monstrosity",
     subtitle = "Slime giant",
@@ -2743,7 +2706,6 @@ NS.RegisterNamedMob(220138, {
         { "Status", "Killable" },
     },
     summary = [=[Regurgitating Monstrosities are slime giants located in the Pulsing Pit in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441097,
@@ -2759,7 +2721,7 @@ NS.RegisterNamedMob(220138, {
 -- === END: 220138 ===
 
 -- === ENTRY: 218884 ===
--- generated: 6b7956dc6d2e
+-- generated: e2b0a90a6c24
 NS.RegisterNamedMob(218884, {
     name = "Shattershell Scarab",
     subtitle = "Stagshell",
@@ -2775,7 +2737,6 @@ NS.RegisterNamedMob(218884, {
     summary = [=[
         Shattershell Scarabs are stagshells summoned by Anub'arash during the Silken Court fight in Nerub-ar Palace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 438706,
@@ -2831,7 +2792,7 @@ NS.RegisterNamedMob(227507, {
 -- === END: 227507 ===
 
 -- === ENTRY: 216663 ===
--- generated: 7098e65ced35
+-- generated: 06617f615d80
 NS.RegisterNamedMob(216663, {
     name = "The Bloodfeaster",
     subtitle = "Undercrawler",
@@ -2845,7 +2806,6 @@ NS.RegisterNamedMob(216663, {
         { "Status", "Killable" },
     },
     summary = [=[The Bloodfeaster is an undercrawler located in the Pulsing Pit in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 433537,
@@ -2868,7 +2828,7 @@ NS.RegisterNamedMob(216663, {
 -- === END: 216663 ===
 
 -- === ENTRY: 222564 ===
--- generated: 954e4ccefb58
+-- generated: ca3839d40a2a
 NS.RegisterNamedMob(222564, {
     name = "Rupturing Ooze",
     subtitle = "Ooze",
@@ -2882,7 +2842,6 @@ NS.RegisterNamedMob(222564, {
         { "Status", "Killable" },
     },
     summary = [=[Rupturing Oozes are oozelings located in the Pulsing Pit in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446469,
@@ -2898,7 +2857,7 @@ NS.RegisterNamedMob(222564, {
 -- === END: 222564 ===
 
 -- === ENTRY: 222581 ===
--- generated: 929b65e9b41a
+-- generated: c7d3abf0e9a6
 NS.RegisterNamedMob(222581, {
     name = "Ruptured Ooze",
     subtitle = "Ooze",
@@ -2912,7 +2871,6 @@ NS.RegisterNamedMob(222581, {
         { "Status", "Killable" },
     },
     summary = [=[Ruptured Oozes are oozelings summoned by Rupturing Oozes in the Pulsing Pit in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446486,
@@ -2947,7 +2905,7 @@ NS.RegisterNamedMob(229995, {
 -- === END: 229995 ===
 
 -- === ENTRY: 221845 ===
--- generated: bf0d187af4e4
+-- generated: b4a122f7e5b2
 NS.RegisterNamedMob(221845, {
     name = "Xur'khun the Defiled",
     subtitle = "Nerubian sage · Azj-Kahet",
@@ -2962,7 +2920,6 @@ NS.RegisterNamedMob(221845, {
         { "Status", "Killable" },
     },
     summary = [=[Xur'khun the Defiled is a nerubian sage located in the Pulsing Pit in Nerub-ar Palace]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444180,
@@ -3001,7 +2958,7 @@ NS.RegisterNamedMob(221845, {
 -- === END: 221845 ===
 
 -- === ENTRY: 219046 ===
--- generated: 374562dd5438
+-- generated: 68ecf903ecbf
 NS.RegisterNamedMob(219046, {
     name = "Voracious Worm",
     subtitle = "Jawcrawler",
@@ -3017,7 +2974,6 @@ NS.RegisterNamedMob(219046, {
     summary = [=[
         Voracious Worm are jawcrawlers that hatch from Squirming Eggs during the fight against Broodtwister Ovi'nax in the Brood Pens in Nerub-ar Palace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446690,
@@ -3045,7 +3001,7 @@ NS.RegisterNamedMob(219046, {
 -- === END: 219046 ===
 
 -- === ENTRY: 218320 ===
--- generated: 618ffe137423
+-- generated: 056bccc16d28
 NS.RegisterNamedMob(218320, {
     name = "Web Acolyte",
     subtitle = "Nerubian sage · Kingdom of Azj-Kahet",
@@ -3060,7 +3016,6 @@ NS.RegisterNamedMob(218320, {
         { "Status", "Killable" },
     },
     summary = [=[Web Acolytes are nerubian sages located in the Grand Rampart in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441747,
@@ -3079,7 +3034,7 @@ NS.RegisterNamedMob(218320, {
 -- === END: 218320 ===
 
 -- === ENTRY: 225423 ===
--- generated: 1e583321e3e5
+-- generated: 8a8e8dcd9b18
 NS.RegisterNamedMob(225423, {
     name = "Volatile Ooze (Nerub-ar Palace)",
     subtitle = "Ooze",
@@ -3093,7 +3048,6 @@ NS.RegisterNamedMob(225423, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Oozes are oozelings located in the Pulsing Pit in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453439,
@@ -3109,7 +3063,7 @@ NS.RegisterNamedMob(225423, {
 -- === END: 225423 ===
 
 -- === ENTRY: 218317 ===
--- generated: e9fb388d1c7d
+-- generated: 5f2c2247ef50
 NS.RegisterNamedMob(218317, {
     name = "Woven Threadmancer",
     subtitle = "Nerubian sage · Kingdom of Azj-Kahet",
@@ -3124,7 +3078,6 @@ NS.RegisterNamedMob(218317, {
         { "Status", "Killable" },
     },
     summary = [=[Woven Threadmancers are nerubian sages located in the Grand Rampart in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444000,
@@ -3147,7 +3100,7 @@ NS.RegisterNamedMob(218317, {
 -- === END: 218317 ===
 
 -- === ENTRY: 221537 ===
--- generated: 5a54a137c9c3
+-- generated: 94ff91552d19
 NS.RegisterNamedMob(221537, {
     name = "Unstable Experiment",
     subtitle = "Jawcrawler",
@@ -3161,7 +3114,6 @@ NS.RegisterNamedMob(221537, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Experiments are jawcrawlers located in the Narthex in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444023,
@@ -3175,7 +3127,7 @@ NS.RegisterNamedMob(221537, {
 -- === END: 221537 ===
 
 -- === ENTRY: 222145 ===
--- generated: 2494f6c49df4
+-- generated: d16d521fd9f5
 NS.RegisterNamedMob(222145, {
     name = "Voracious Stagshell",
     subtitle = "Stagshell",
@@ -3189,7 +3141,6 @@ NS.RegisterNamedMob(222145, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Stagshells are stagshells located in the Narthex in Nerub-ar Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458920,

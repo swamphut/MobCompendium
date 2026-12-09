@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 52791 ===
--- generated: bdc7b54a9bdc
+-- generated: 856c20d4a07c
 NS.RegisterNamedMob(52791, {
     name = "Charred Flamewaker",
     subtitle = "Flamewaker",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(52791, {
         { "Status", "Killable" },
     },
     summary = [=[Charred Flamewakers are flamewakers located in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flamestrike",
@@ -45,7 +44,7 @@ NS.RegisterNamedMob(52791, {
 -- === END: 52791 ===
 
 -- === ENTRY: 54320 ===
--- generated: 162c4d54eb65
+-- generated: a1c44df57f5a
 NS.RegisterNamedMob(54320, {
     name = "Ban'thalos",
     subtitle = "Spirit beast",
@@ -62,7 +61,6 @@ NS.RegisterNamedMob(54320, {
 
         According to Zekhan's report after the Fourth War, the great spirit owl soars above the shrine to the stag loa, Malorne. According to some legends, they were allies long ago, fighting side by side in the war against the demons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101632,
@@ -90,7 +88,7 @@ NS.RegisterNamedMob(54320, {
 -- === END: 54320 ===
 
 -- === ENTRY: 152572 ===
--- generated: 35119654c7d1
+-- generated: 2c7ef9347278
 NS.RegisterNamedMob(152572, {
     name = "Azerite Leviathan",
     subtitle = "Kraken",
@@ -106,7 +104,6 @@ NS.RegisterNamedMob(152572, {
     summary = [=[
         The Azerite Leviathan is a kraken found at Nordrassil on Mount Hyjal during an attack by agitated Azerite elementals. It hides among Nordrassil's roots in the second Well of Eternity.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -136,7 +133,7 @@ NS.RegisterNamedMob(152572, {
 -- === END: 152572 ===
 
 -- === ENTRY: 46925 ===
--- generated: de467c2f6575
+-- generated: 1841fe5547f5
 NS.RegisterNamedMob(46925, {
     name = "Ashbearer",
     subtitle = "Flamewaker",
@@ -151,7 +148,6 @@ NS.RegisterNamedMob(46925, {
     summary = [=[
         Ashbearers are flamewakers found at Flamewake in Mount Hyjal. They appear to attack the flameward during Prepping the Soil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80561,
@@ -175,7 +171,7 @@ NS.RegisterNamedMob(46925, {
 -- === END: 46925 ===
 
 -- === ENTRY: 53267 ===
--- generated: db8067dc9682
+-- generated: 77f4c377a534
 NS.RegisterNamedMob(53267, {
     name = "Andrazor",
     subtitle = "Fire hawk",
@@ -191,7 +187,6 @@ NS.RegisterNamedMob(53267, {
     summary = [=[
         Andrazor is an elite fire hawk occasionally found at Sethria's Roost in Mount Hyjal. He's one of the four fiery lords that can appear here.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98711,
@@ -222,7 +217,7 @@ NS.RegisterNamedMob(53267, {
 -- === END: 53267 ===
 
 -- === ENTRY: 50057 ===
--- generated: b434a6849e8c
+-- generated: 1f184b52711a
 NS.RegisterNamedMob(50057, {
     name = "Blazewing",
     subtitle = "Phoenix",
@@ -237,7 +232,6 @@ NS.RegisterNamedMob(50057, {
     summary = [=[
         Blazewing is a rare phoenix that appears in the Scorched Plain in Mount Hyjal. If killed in the air, the corpse will not fall to the ground, and players may need to use AoE loot to reach their reward.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93515,
@@ -265,7 +259,7 @@ NS.RegisterNamedMob(50057, {
 -- === END: 50057 ===
 
 -- === ENTRY: 54318 ===
--- generated: 42210b25bb05
+-- generated: d6e9449e7871
 NS.RegisterNamedMob(54318, {
     name = "Ankha",
     subtitle = "Spectral saber",
@@ -282,7 +276,6 @@ NS.RegisterNamedMob(54318, {
 
         According to Zekhan's report after the Fourth War, many hunters have come to Hyjal to track the siblings Ankha and Magria, but taming them is not easy. While it is easy to spot them due to their coloration, it is harder to tame them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101631,
@@ -307,7 +300,7 @@ NS.RegisterNamedMob(54318, {
 -- === END: 54318 ===
 
 -- === ENTRY: 52795 ===
--- generated: 1df7501b5c9f
+-- generated: e7972937295a
 NS.RegisterNamedMob(52795, {
     name = "Brimstone Hound",
     subtitle = "Core hound",
@@ -323,7 +316,6 @@ NS.RegisterNamedMob(52795, {
     summary = [=[
         Brimstone Hound is a core hound located in the Regrowth in Mount Hyjal during the invasion from Firelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87356,
@@ -373,7 +365,7 @@ NS.RegisterNamedMob(38896, {
 -- === END: 38896 ===
 
 -- === ENTRY: 152098 ===
--- generated: c12413a3ff6a
+-- generated: 3866e669868c
 NS.RegisterNamedMob(152098, {
     name = "Azerite Droplet",
     subtitle = "Named Creature",
@@ -387,7 +379,6 @@ NS.RegisterNamedMob(152098, {
     summary = [=[
         Azerite Droplets are Azerite elemental oozelings found at Nordrassil on Mount Hyjal during the attack by Azerite elementals. They appear in swarms near Azerite wounds in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286840,
@@ -405,7 +396,7 @@ NS.RegisterNamedMob(152098, {
 -- === END: 152098 ===
 
 -- === ENTRY: 41084 ===
--- generated: dfaaa0103a88
+-- generated: 00d60cd438a0
 NS.RegisterNamedMob(41084, {
     name = "Blaithe",
     subtitle = "Bird of prey",
@@ -421,7 +412,6 @@ NS.RegisterNamedMob(41084, {
     summary = [=[
         Blaithe was an ancient bird of prey and the former consort of Aviana. He lived in a series of huge nests high atop the ridge overlooking the Shrine of Aviana in Mount Hyjal. He had been mad with grief for ten thousand years, and became a shell of his former self, a beast of pure rage. In an attempt to contact Aviana, the druid Choluna had him killed so she could use "something of her past", a feather of her consort, to reach out to her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -475,7 +465,7 @@ NS.RegisterNamedMob(50478, {
 -- === END: 50478 ===
 
 -- === ENTRY: 40336 ===
--- generated: a946fa2ca289
+-- generated: f724bded3e71
 NS.RegisterNamedMob(40336, {
     name = "Charbringer",
     subtitle = "Flamewaker",
@@ -489,7 +479,6 @@ NS.RegisterNamedMob(40336, {
         { "Status", "Killable" },
     },
     summary = [=[Charbringers are flamewakers found along the shore of the Ashen Lake in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80561,
@@ -517,7 +506,7 @@ NS.RegisterNamedMob(40336, {
 -- === END: 40336 ===
 
 -- === ENTRY: 40491 ===
--- generated: 7bf7f3032b7a
+-- generated: e90b780603cc
 NS.RegisterNamedMob(40491, {
     name = "High Cultist Azennios",
     subtitle = "Human · Twilight's Hammer",
@@ -533,7 +522,6 @@ NS.RegisterNamedMob(40491, {
     summary = [=[
         High Cultist Azennios is a human associated with the Twilight's Hammer clan. He can be found at the Seat of the Chosen in Mount Hyjal, attempting to smooth over relations with the ogres of the cult by talking with Karr'gonn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -556,7 +544,7 @@ NS.RegisterNamedMob(40491, {
 -- === END: 40491 ===
 
 -- === ENTRY: 152136 ===
--- generated: ec7a56733699
+-- generated: 42a7eed5e8ce
 NS.RegisterNamedMob(152136, {
     name = "Azerite Gorger (gyreworm)",
     subtitle = "Gyreworm",
@@ -572,7 +560,6 @@ NS.RegisterNamedMob(152136, {
     summary = [=[
         Azerite Gorgers can be found at Nordrassil on Mount Hyjal during the attack by agitated Azerite elementals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -590,7 +577,7 @@ NS.RegisterNamedMob(152136, {
 -- === END: 152136 ===
 
 -- === ENTRY: 52794 ===
--- generated: d90ff5e95929
+-- generated: f83c9280ae6d
 NS.RegisterNamedMob(52794, {
     name = "Brimstone Destroyer (elemental)",
     subtitle = "Unbound fire elemental",
@@ -604,7 +591,6 @@ NS.RegisterNamedMob(52794, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Destroyers are unbound fire elementals located in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Shock",
@@ -629,7 +615,7 @@ NS.RegisterNamedMob(52794, {
 -- === END: 52794 ===
 
 -- === ENTRY: 40814 ===
--- generated: c64043f962ae
+-- generated: 3a15efe69453
 NS.RegisterNamedMob(40814, {
     name = "Azralon the Gatekeeper",
     subtitle = "Flamewaker · Ragnaros",
@@ -646,7 +632,6 @@ NS.RegisterNamedMob(40814, {
     summary = [=[
         Azralon the Gatekeeper is a flamewaker located on the shores of Sulfuron Spire in Mount Hyjal. He is one of Ragnaros' most powerful lieutenants and is the sole gatekeeper to the Sulfuron Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80606,
@@ -690,7 +675,7 @@ NS.RegisterNamedMob(40434, {
 -- === END: 40434 ===
 
 -- === ENTRY: 119812 ===
--- generated: db342f94d756
+-- generated: 5470661d83ce
 NS.RegisterNamedMob(119812, {
     name = "Dark Trapper",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -707,7 +692,6 @@ NS.RegisterNamedMob(119812, {
     summary = [=[
         Dark Trappers are elite jailers attacking the Shrine of Aviana on Mount Hyjal Defense of Aviana and on Rhut'van Peak in Azsuna during You Can't Take the Sky from Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Anguished Souls",
@@ -794,7 +778,7 @@ NS.RegisterNamedMob(115758, {
 -- === END: 115758 ===
 
 -- === ENTRY: 46910 ===
--- generated: 59041eced205
+-- generated: 19b568fa6fe0
 NS.RegisterNamedMob(46910, {
     name = "Core Hound (Hyjal)",
     subtitle = "Core hound",
@@ -807,7 +791,6 @@ NS.RegisterNamedMob(46910, {
         { "Location", "Flamewake, Mount Hyjal" },
     },
     summary = [=[Core Hounds are core hounds found at Flamewake in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87356,
@@ -825,7 +808,7 @@ NS.RegisterNamedMob(46910, {
 -- === END: 46910 ===
 
 -- === ENTRY: 40844 ===
--- generated: b216d75b8aab
+-- generated: e9f54919715f
 NS.RegisterNamedMob(40844, {
     name = "Cindermaul",
     subtitle = "Unbound earth elemental · Twilight's Hammer",
@@ -842,7 +825,6 @@ NS.RegisterNamedMob(40844, {
     summary = [=[
         Cindermaul, the Portal Master is an earth elemental in the Firelands Forgeworks in Mount Hyjal. He is a crafty elemental that calls forth reinforcements from the other planes. Cindermaul drops a Battered Stone Chest when defeated, which contains the Tome of Openings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76295,
@@ -948,7 +930,7 @@ NS.RegisterNamedMob(119816, {
 -- === END: 119816 ===
 
 -- === ENTRY: 119810 ===
--- generated: 42fba0feabd7
+-- generated: 222ca325c685
 NS.RegisterNamedMob(119810, {
     name = "Dread Vanguard",
     subtitle = "Felguard · Burning Legion",
@@ -965,7 +947,6 @@ NS.RegisterNamedMob(119810, {
     summary = [=[
         Dread Vanguards are felguard attacking the Shrine of Aviana on Mount Hyjal during Defense of Aviana and on Rhut'van Peak in Azsuna during You Can't Take the Sky from Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Emblazoned Swipe",
@@ -1007,7 +988,7 @@ NS.RegisterNamedMob(121330, {
 -- === END: 121330 ===
 
 -- === ENTRY: 39846 ===
--- generated: 65cb491d56ab
+-- generated: ad10bed7dfe1
 NS.RegisterNamedMob(39846, {
     name = "Leyden Copperkleist",
     subtitle = "Dark Iron dwarf · Twilight's Hammer",
@@ -1024,7 +1005,6 @@ NS.RegisterNamedMob(39846, {
     summary = [=[
         Leyden Copperkleist is a Dark Iron dwarf scientist affiliated with Twilight's Hammer, currently working to establish and maintain gateways from Mount Hyjal to the Elemental Planes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12548,
@@ -1053,7 +1033,7 @@ NS.RegisterNamedMob(39846, {
 -- === END: 39846 ===
 
 -- === ENTRY: 40838 ===
--- generated: 069434693779
+-- generated: 2c5a5d1a72c2
 NS.RegisterNamedMob(40838, {
     name = "Dark Iron Laborer",
     subtitle = "Dark Iron dwarf · Twilight's Hammer",
@@ -1068,7 +1048,6 @@ NS.RegisterNamedMob(40838, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Laborers are Dark Iron dwarves located in Firelands Forgeworks in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11971,
@@ -1120,7 +1099,7 @@ NS.RegisterNamedMob(39752, {
 -- === END: 39752 ===
 
 -- === ENTRY: 40755 ===
--- generated: 98ed82d09fa3
+-- generated: 1b5c5fcd0c4d
 NS.RegisterNamedMob(40755, {
     name = "Emissary of Flame",
     subtitle = "Flamewaker",
@@ -1134,7 +1113,6 @@ NS.RegisterNamedMob(40755, {
         { "Status", "Killable" },
     },
     summary = [=[Emissaries of Flame are flamewakers located in the Sanctum of the Prophets in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52626,
@@ -1202,7 +1180,7 @@ NS.RegisterNamedMob(40561, {
 -- === END: 40561 ===
 
 -- === ENTRY: 52816 ===
--- generated: 5565bf3e8858
+-- generated: 57da24e103d6
 NS.RegisterNamedMob(52816, {
     name = "Charred Invader",
     subtitle = "Fire elemental",
@@ -1219,7 +1197,6 @@ NS.RegisterNamedMob(52816, {
     summary = [=[
         Charred Invaders are fire elementals that can be found at the Regrowth in Mount Hyjal. They also spawn at Nordune Ridge during A Ritual of Flame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -1267,7 +1244,7 @@ NS.RegisterNamedMob(40884, {
 -- === END: 40884 ===
 
 -- === ENTRY: 52399 ===
--- generated: c88259eff3c2
+-- generated: 9d1b5897a37f
 NS.RegisterNamedMob(52399, {
     name = "Galenges",
     subtitle = "Flamewaker · Ragnaros",
@@ -1282,7 +1259,6 @@ NS.RegisterNamedMob(52399, {
         { "Status", "Killable" },
     },
     summary = [=[Galenges is a flamewaker located at the Flamewake in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82615,
@@ -1326,7 +1302,7 @@ NS.RegisterNamedMob(52399, {
 -- === END: 52399 ===
 
 -- === ENTRY: 52289 ===
--- generated: aa207181229a
+-- generated: 90e627fae097
 NS.RegisterNamedMob(52289, {
     name = "Fiery Behemoth",
     subtitle = "Molten giant · Ragnaros",
@@ -1346,7 +1322,6 @@ NS.RegisterNamedMob(52289, {
 
         They also appear in the Deaths of Chromie scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96687,
@@ -1419,7 +1394,7 @@ NS.RegisterNamedMob(49780, {
 -- === END: 49780 ===
 
 -- === ENTRY: 39726 ===
--- generated: e8449a38888a
+-- generated: 44c19952b6c3
 NS.RegisterNamedMob(39726, {
     name = "Garnoth, Fist of the Legion",
     subtitle = "Pit lord · Burning Legion",
@@ -1434,7 +1409,6 @@ NS.RegisterNamedMob(39726, {
         { "Status", "Killable" },
     },
     summary = [=[Garnoth, Fist of the Legion is an annihilan at the Gates of Sothann.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35895,
@@ -1477,7 +1451,7 @@ NS.RegisterNamedMob(119817, {
 -- === END: 119817 ===
 
 -- === ENTRY: 119815 ===
--- generated: 5fd7e32d452b
+-- generated: e29f5a40e6b2
 NS.RegisterNamedMob(119815, {
     name = "Frozensoul Interrogator",
     subtitle = "Inquisitor · Burning Legion",
@@ -1494,7 +1468,6 @@ NS.RegisterNamedMob(119815, {
     summary = [=[
         Frozensoul Interrogators are inquisitors attacking the Shrine of Aviana on Mount Hyjal Defense of Aviana and on Rhut'van Peak in Azsuna during You Can't Take the Sky from Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Expulse Shadows",
@@ -1542,7 +1515,7 @@ NS.RegisterNamedMob(41501, {
 -- === END: 41501 ===
 
 -- === ENTRY: 39646 ===
--- generated: efc5cf54f77f
+-- generated: 86c40ce430d1
 NS.RegisterNamedMob(39646, {
     name = "Gar'gol",
     subtitle = "Ogre · Twilight's Hammer",
@@ -1559,7 +1532,6 @@ NS.RegisterNamedMob(39646, {
     summary = [=[
         Gar'gol is an ogre located at Gar'gol's Hovel in Mount Hyjal. He is the leader and carries the key to Kristoff Manheim freedom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1633,7 +1605,7 @@ NS.RegisterNamedMob(40564, {
 -- === END: 40564 ===
 
 -- === ENTRY: 119976 ===
--- generated: ceb5a185ded5
+-- generated: 46c9da60dbae
 NS.RegisterNamedMob(119976, {
     name = "Felsorrow Assailant",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1648,7 +1620,6 @@ NS.RegisterNamedMob(119976, {
         { "Status", "Killable" },
     },
     summary = [=[Felsorrow Assailants are man'ari eredar located at the Shrine of Aviana in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -1665,7 +1636,7 @@ NS.RegisterNamedMob(119976, {
 -- === END: 119976 ===
 
 -- === ENTRY: 119802 ===
--- generated: edcbe5307498
+-- generated: 422d44a7bab2
 NS.RegisterNamedMob(119802, {
     name = "Felbound Trickster",
     subtitle = "Imp · Burning Legion",
@@ -1682,7 +1653,6 @@ NS.RegisterNamedMob(119802, {
     summary = [=[
         Felbound Tricksters are imps attacking the Shrine of Aviana on Mount Hyjal Defense of Aviana and on Rhut'van Peak in Azsuna during You Can't Take the Sky from Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -1696,7 +1666,7 @@ NS.RegisterNamedMob(119802, {
 -- === END: 119802 ===
 
 -- === ENTRY: 50055 ===
--- generated: 84f25a74b514
+-- generated: 0a8726504690
 NS.RegisterNamedMob(50055, {
     name = "Firesworn (Mount Hyjal)",
     subtitle = "Lava elemental",
@@ -1710,7 +1680,6 @@ NS.RegisterNamedMob(50055, {
         { "Status", "Killable" },
     },
     summary = [=[Firesworn are the minions of Garr in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93512,
@@ -1729,7 +1698,7 @@ NS.RegisterNamedMob(50055, {
 -- === END: 50055 ===
 
 -- === ENTRY: 41396 ===
--- generated: c5e4717a0a16
+-- generated: 6b66d45ed5b2
 NS.RegisterNamedMob(41396, {
     name = "Fiery Tormentor",
     subtitle = "Bound fire elemental",
@@ -1743,7 +1712,6 @@ NS.RegisterNamedMob(41396, {
         { "Status", "Killable" },
     },
     summary = [=[Fiery Tormentors are bound fire elementals found at the Flamewake in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77508,
@@ -1776,7 +1744,7 @@ NS.RegisterNamedMob(41396, {
 -- === END: 41396 ===
 
 -- === ENTRY: 40709 ===
--- generated: 908d73ca26ed
+-- generated: 54c08bdd29ef
 NS.RegisterNamedMob(40709, {
     name = "Flame Ascendant",
     subtitle = "Elemental ascendant · Twilight's Hammer",
@@ -1791,7 +1759,6 @@ NS.RegisterNamedMob(40709, {
         { "Status", "Killable" },
     },
     summary = [=[Flame Ascendants are elemental ascendants found in Ascendant's Rise in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87487,
@@ -1816,7 +1783,7 @@ NS.RegisterNamedMob(40709, {
 -- === END: 40709 ===
 
 -- === ENTRY: 52219 ===
--- generated: 34da5ab4f13e
+-- generated: f5baf8caf6e9
 NS.RegisterNamedMob(52219, {
     name = "Flame Terror",
     subtitle = "Unbound fire elemental",
@@ -1830,7 +1797,6 @@ NS.RegisterNamedMob(52219, {
         { "Status", "Killable" },
     },
     summary = [=[Flame Terrors are unbound fire elementals that can be found at Ashen Lake in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77508,
@@ -1914,7 +1880,7 @@ NS.RegisterNamedMob(47263, {
 -- === END: 47263 ===
 
 -- === ENTRY: 39643 ===
--- generated: 0442f7239886
+-- generated: cd648bc13f0a
 NS.RegisterNamedMob(39643, {
     name = "Hovel Shadowcaster",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -1929,7 +1895,6 @@ NS.RegisterNamedMob(39643, {
         { "Status", "Killable" },
     },
     summary = [=[Hovel Shadowcasters are ogre mages in Gar'gol's Hovel in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16231,
@@ -2025,7 +1990,7 @@ NS.RegisterNamedMob(42657, {
 -- === END: 42657 ===
 
 -- === ENTRY: 39844 ===
--- generated: c1b4942f2305
+-- generated: 71da6105d31b
 NS.RegisterNamedMob(39844, {
     name = "Howling Riftdweller",
     subtitle = "Unbound air elemental",
@@ -2039,7 +2004,6 @@ NS.RegisterNamedMob(39844, {
         { "Status", "Killable" },
     },
     summary = [=[Howling Riftdwellers are unbound air elementals located at Lightning Ledge in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32018,
@@ -2125,7 +2089,7 @@ NS.RegisterNamedMob(42663, {
 -- === END: 42663 ===
 
 -- === ENTRY: 40147 ===
--- generated: c6be23679419
+-- generated: a56f0eb39bc7
 NS.RegisterNamedMob(40147, {
     name = "Baron Geddon (Mount Hyjal)",
     subtitle = "Fire elemental",
@@ -2139,7 +2103,6 @@ NS.RegisterNamedMob(40147, {
         { "Status", "Killable" },
     },
     summary = [=[Baron Geddon is a fire elemental found in the Verdant Thicket on Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74813,
@@ -2231,7 +2194,7 @@ NS.RegisterNamedMob(50056, {
 -- === END: 50056 ===
 
 -- === ENTRY: 53271 ===
--- generated: 1d8130923276
+-- generated: 6c77c7176a15
 NS.RegisterNamedMob(53271, {
     name = "Fah Jarakk",
     subtitle = "Molten giant",
@@ -2247,7 +2210,6 @@ NS.RegisterNamedMob(53271, {
     summary = [=[
         Fah Jarakk is an elite molten giant occasionally found at Sethria's Roost in Mount Hyjal. He's one of the four fiery lords that can appear here.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96687,
@@ -2278,7 +2240,7 @@ NS.RegisterNamedMob(53271, {
 -- === END: 53271 ===
 
 -- === ENTRY: 53265 ===
--- generated: e9dec1c55fc1
+-- generated: 262b627d746b
 NS.RegisterNamedMob(53265, {
     name = "Kelbnar",
     subtitle = "Hell hound",
@@ -2294,7 +2256,6 @@ NS.RegisterNamedMob(53265, {
     summary = [=[
         Kelbnar is a hell hound occasionally found at Sethria's Roost in Mount Hyjal. He's one of the four fiery lords that can appear here.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2349,7 +2310,7 @@ NS.RegisterNamedMob(101603, {
 -- === END: 101603 ===
 
 -- === ENTRY: 39642 ===
--- generated: 9d4b70b5edc4
+-- generated: f1dd1d1b343b
 NS.RegisterNamedMob(39642, {
     name = "Hovel Brute",
     subtitle = "Ogre · Twilight's Hammer",
@@ -2364,7 +2325,6 @@ NS.RegisterNamedMob(39642, {
         { "Status", "Killable" },
     },
     summary = [=[Hovel Brutes are ogres located in Gar'gol's Hovel in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80512,
@@ -2494,7 +2454,7 @@ NS.RegisterNamedMob(40134, {
 -- === END: 40134 ===
 
 -- === ENTRY: 39939 ===
--- generated: 57f210e40eca
+-- generated: d36a5329138b
 NS.RegisterNamedMob(39939, {
     name = "Raging Firestorm",
     subtitle = "Fire revenant",
@@ -2508,7 +2468,6 @@ NS.RegisterNamedMob(39939, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Firestorms are fire revenants located at the Inferno in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80549,
@@ -2526,7 +2485,7 @@ NS.RegisterNamedMob(39939, {
 -- === END: 39939 ===
 
 -- === ENTRY: 39445 ===
--- generated: b96a67e8b119
+-- generated: 67de616c0836
 NS.RegisterNamedMob(39445, {
     name = "Lycanthoth Vandal",
     subtitle = "Worgen · Twilight's Hammer",
@@ -2544,7 +2503,6 @@ NS.RegisterNamedMob(39445, {
     summary = [=[
         Lycanthoth Vandals are worgen found at the Shrine of Goldrinn in Mount Hyjal. These worgen are from Gilneas, but have been corrupted by the Twilight's Hammer and now serve them as mindless beasts. When Lycanthoth is defeated and Goldrinn restored, the wolf kills three vandals, retaking the shrine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80514,
@@ -2571,7 +2529,7 @@ NS.RegisterNamedMob(39445, {
 -- === END: 39445 ===
 
 -- === ENTRY: 40998 ===
--- generated: 9e510f913708
+-- generated: c34c073acb5d
 NS.RegisterNamedMob(40998, {
     name = "King Moltron",
     subtitle = "Molten giant",
@@ -2585,7 +2543,6 @@ NS.RegisterNamedMob(40998, {
         { "Status", "Killable" },
     },
     summary = [=[King Moltron is an elite molten giant found at the Throne of Flame in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80600,
@@ -2646,7 +2603,7 @@ NS.RegisterNamedMob(40819, {
 -- === END: 40819 ===
 
 -- === ENTRY: 40464 ===
--- generated: cfe663996e8f
+-- generated: 51d686b97870
 NS.RegisterNamedMob(40464, {
     name = "Magma Giant (Mount Hyjal)",
     subtitle = "Molten giant · Firelands",
@@ -2661,7 +2618,6 @@ NS.RegisterNamedMob(40464, {
         { "Status", "Killable" },
     },
     summary = [=[Magma Giants are molten giants located around Throne of Flame in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80600,
@@ -2675,7 +2631,7 @@ NS.RegisterNamedMob(40464, {
 -- === END: 40464 ===
 
 -- === ENTRY: 39756 ===
--- generated: f8f1448a3482
+-- generated: 753908b33053
 NS.RegisterNamedMob(39756, {
     name = "The Manipulator",
     subtitle = "Human",
@@ -2691,7 +2647,6 @@ NS.RegisterNamedMob(39756, {
     summary = [=[
         The Manipulator is a human associated with the Twilight's Hammer clan. He tries to stop you from using the Eye of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -2741,7 +2696,7 @@ NS.RegisterNamedMob(40922, {
 -- === END: 40922 ===
 
 -- === ENTRY: 54319 ===
--- generated: 76f7a2482c3c
+-- generated: 5586a7178b3d
 NS.RegisterNamedMob(54319, {
     name = "Magria",
     subtitle = "Spectral saber",
@@ -2758,7 +2713,6 @@ NS.RegisterNamedMob(54319, {
 
         According to Zekhan's report after the Fourth War, many hunters have come to Hyjal to track the siblings Ankha and Magria, but taming them is not easy. While it is easy to spot them due to their coloration, it is harder to tame them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101631,
@@ -2783,7 +2737,7 @@ NS.RegisterNamedMob(54319, {
 -- === END: 54319 ===
 
 -- === ENTRY: 116624 ===
--- generated: c35c741d15d3
+-- generated: 196f61d3d459
 NS.RegisterNamedMob(116624, {
     name = "Mother Mirenda",
     subtitle = "Imp mother · Burning Legion",
@@ -2800,7 +2754,6 @@ NS.RegisterNamedMob(116624, {
     summary = [=[
         Mother Mirenda is an imp mother located at the Shrine of Aviana in Mount Hyjal. She summons Lesser Imps during combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "A Mother's Love",
@@ -2829,7 +2782,7 @@ NS.RegisterNamedMob(116624, {
 -- === END: 116624 ===
 
 -- === ENTRY: 40845 ===
--- generated: 2514c2df137e
+-- generated: 096e7aab15c1
 NS.RegisterNamedMob(40845, {
     name = "Forgemaster Pyrendius",
     subtitle = "Flamewaker · Twilight's Hammer",
@@ -2846,7 +2799,6 @@ NS.RegisterNamedMob(40845, {
     summary = [=[
         Forgemaster Pyrendius crafts many of the cursed weapons used by the Twilight's Hammer. Defeating him strikes a solid blow against their supply of weaponry.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18543,
@@ -2876,7 +2828,7 @@ NS.RegisterNamedMob(40845, {
 -- === END: 40845 ===
 
 -- === ENTRY: 52749 ===
--- generated: d849716c6d7c
+-- generated: f1f4ac761e32
 NS.RegisterNamedMob(52749, {
     name = "Pyrachnis",
     subtitle = "Fire spider",
@@ -2892,7 +2844,6 @@ NS.RegisterNamedMob(52749, {
     summary = [=[
         Pyrachnis is a lieutenant of Beth'tilac that can be found within the Regrowth's Fire Portal of Mount Hyjal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97515,
@@ -2920,7 +2871,7 @@ NS.RegisterNamedMob(52749, {
 -- === END: 52749 ===
 
 -- === ENTRY: 39446 ===
--- generated: 4322193a4d90
+-- generated: f7839ad1ea96
 NS.RegisterNamedMob(39446, {
     name = "Lycanthoth",
     subtitle = "Wolf · Twilight's Hammer",
@@ -2938,7 +2889,6 @@ NS.RegisterNamedMob(39446, {
 
         His followers are named Lycanthoth Vandals and are Gilneans in worgen form.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37776,
@@ -2969,7 +2919,7 @@ NS.RegisterNamedMob(39446, {
 -- === END: 39446 ===
 
 -- === ENTRY: 40340 ===
--- generated: 5d4cdfbb20dd
+-- generated: 47a48f9b16a7
 NS.RegisterNamedMob(40340, {
     name = "Nemesis",
     subtitle = "Fire turtle · Twilight's Hammer",
@@ -2988,7 +2938,6 @@ NS.RegisterNamedMob(40340, {
 
         First found roaming the Flamewake in Mount Hyjal, he ends up retreating to the Crucible of Flame when the fire receded. Even after his death echoes of Nemesis keep trying to break through to Mount Hyjal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77777,
@@ -3013,7 +2962,7 @@ NS.RegisterNamedMob(40340, {
 -- === END: 40340 ===
 
 -- === ENTRY: 52649 ===
--- generated: ab39c668fd5f
+-- generated: 4f3d44d566e1
 NS.RegisterNamedMob(52649, {
     name = "Millagazor",
     subtitle = "Fire hawk · Ragnaros (Old Gods' forces)",
@@ -3030,7 +2979,6 @@ NS.RegisterNamedMob(52649, {
     summary = [=[
         Millagazor is a fire hawk that is summoned through a portal in the Regrowth of Mount Hyjal. He was loyal to Ragnaros. At this time it is unknown how many of Millagazor's eggs were corrupted. Targeted by Matoclaw, adventurers fight him. When he tries to flee, birds of Hyjal attack him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11839,
@@ -3058,7 +3006,7 @@ NS.RegisterNamedMob(52649, {
 -- === END: 52649 ===
 
 -- === ENTRY: 52766 ===
--- generated: 74c28f50394f
+-- generated: 3e71d0a510e2
 NS.RegisterNamedMob(52766, {
     name = "Lylagar",
     subtitle = "Core hound · Ragnaros",
@@ -3073,7 +3021,6 @@ NS.RegisterNamedMob(52766, {
         { "Status", "Killable" },
     },
     summary = [=[Lylagar is a core hound located at the Flamewake in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98106,
@@ -3102,7 +3049,7 @@ NS.RegisterNamedMob(52766, {
 -- === END: 52766 ===
 
 -- === ENTRY: 121329 ===
--- generated: 9dfd37b535dc
+-- generated: 7e9f1826ac65
 NS.RegisterNamedMob(121329, {
     name = "Plagueridden Trickster",
     subtitle = "Imp · Burning Legion",
@@ -3119,7 +3066,6 @@ NS.RegisterNamedMob(121329, {
     summary = [=[
         Plagueridden Tricksters are imps attacking the Shrine of Aviana on Mount Hyjal during the Defense of Aviana scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182096,
@@ -3133,7 +3079,7 @@ NS.RegisterNamedMob(121329, {
 -- === END: 121329 ===
 
 -- === ENTRY: 41565 ===
--- generated: 18f6a58b7aad
+-- generated: ef988377edfb
 NS.RegisterNamedMob(41565, {
     name = "Molten Tormentor",
     subtitle = "Unbound fire elemental",
@@ -3149,7 +3095,6 @@ NS.RegisterNamedMob(41565, {
     summary = [=[
         Molten Tormentors are unbound fire elementals that can be found at the Crucible of Flame in Mount Hyjal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83018,
@@ -3191,7 +3136,7 @@ NS.RegisterNamedMob(53264, {
 -- === END: 53264 ===
 
 -- === ENTRY: 54362 ===
--- generated: 61e0734f24cf
+-- generated: a46dd1cfef98
 NS.RegisterNamedMob(54362, {
     name = "Scarred Acolyte",
     subtitle = "Night elf · Druids of the Flame",
@@ -3206,7 +3151,6 @@ NS.RegisterNamedMob(54362, {
         { "Status", "Killable" },
     },
     summary = [=[Scarred Acolytes are night elves located in the Regrowth in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101378,
@@ -3268,7 +3212,7 @@ NS.RegisterNamedMob(48724, {
 -- === END: 48724 ===
 
 -- === ENTRY: 41255 ===
--- generated: 9694089dabf0
+-- generated: b0f744e90d1b
 NS.RegisterNamedMob(41255, {
     name = "Sethria",
     subtitle = "Twilight dragon",
@@ -3286,7 +3230,6 @@ NS.RegisterNamedMob(41255, {
 
         Using Shadow Cloak Generators she has hidden Aviana's egg from the druids that would reclaim it, nestled amongst her eggs at the Roost. It seems that Sethria is behind the harpy situation at the Shrine of Aviana, as revealed by Marion Wormwing when she is captured and interrogated for the quest A Bird in Hand. Thisalee Crow and the Druids of the Talon help players in killing her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78129,
@@ -3332,7 +3275,7 @@ NS.RegisterNamedMob(41255, {
 -- === END: 41255 ===
 
 -- === ENTRY: 52300 ===
--- generated: 0c8ed1a6f790
+-- generated: 009e796f6fbe
 NS.RegisterNamedMob(52300, {
     name = "Seething Pyrelord",
     subtitle = "Fire revenant",
@@ -3351,7 +3294,6 @@ NS.RegisterNamedMob(52300, {
 
         They also appear during The Deaths of Chromie scenario dropping Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96693,
@@ -3402,7 +3344,7 @@ NS.RegisterNamedMob(52300, {
 -- === END: 52300 ===
 
 -- === ENTRY: 40403 ===
--- generated: 2a3daccf4f58
+-- generated: dc02036e2654
 NS.RegisterNamedMob(40403, {
     name = "Spinescale Matriarch",
     subtitle = "Basilisk",
@@ -3416,7 +3358,6 @@ NS.RegisterNamedMob(40403, {
         { "Status", "killable" },
     },
     summary = [=[The Spinescale Matriarch has set up a lair on the road between Winterspring and Doom's Vigil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32905,
@@ -3459,7 +3400,7 @@ NS.RegisterNamedMob(40841, {
 -- === END: 40841 ===
 
 -- === ENTRY: 40229 ===
--- generated: 4c29eda44f80
+-- generated: 513d4e5ae13d
 NS.RegisterNamedMob(40229, {
     name = "Scalding Rock Elemental",
     subtitle = "Lava elemental",
@@ -3473,7 +3414,6 @@ NS.RegisterNamedMob(40229, {
         { "Status", "Killable" },
     },
     summary = [=[Scalding Rock Elementals are lava elemental mobs in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80638,
@@ -3491,7 +3431,7 @@ NS.RegisterNamedMob(40229, {
 -- === END: 40229 ===
 
 -- === ENTRY: 152097 ===
--- generated: 0c47b53672bd
+-- generated: 1afb3054e0d1
 NS.RegisterNamedMob(152097, {
     name = "Roiling Azerite",
     subtitle = "Azerite elemental",
@@ -3507,7 +3447,6 @@ NS.RegisterNamedMob(152097, {
     summary = [=[
         Roiling Azerite can be found at Nordrassil on Mount Hyjal during the attack by agitated Azerite elementals. Some of them are attacking Frantic Faerie Dragons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -3544,7 +3483,7 @@ NS.RegisterNamedMob(96081, {
 -- === END: 96081 ===
 
 -- === ENTRY: 39348 ===
--- generated: d479e2d48967
+-- generated: 6196aa679201
 NS.RegisterNamedMob(39348, {
     name = "Smolderos the Carbonizer",
     subtitle = "Core hound",
@@ -3558,7 +3497,6 @@ NS.RegisterNamedMob(39348, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderos the Carbonizer is a core hound located in Mount Hyjal. He should be avoided at all times.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -3728,7 +3666,7 @@ NS.RegisterNamedMob(54317, {
 -- === END: 54317 ===
 
 -- === ENTRY: 41563 ===
--- generated: c6bf733ad5eb
+-- generated: 3d5147e73c8b
 NS.RegisterNamedMob(41563, {
     name = "Shadowflame Master",
     subtitle = "Human · Twilight's Hammer",
@@ -3745,7 +3683,6 @@ NS.RegisterNamedMob(41563, {
     summary = [=[
         Shadowflame Masters are human members of the Twilight's Hammer cult who can be found at the Crucible of Flame in Mount Hyjal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32707,
@@ -3830,7 +3767,7 @@ NS.RegisterNamedMob(52557, {
 -- === END: 52557 ===
 
 -- === ENTRY: 41226 ===
--- generated: 21fec5388ac8
+-- generated: 6b5177441255
 NS.RegisterNamedMob(41226, {
     name = "Sethria's Hatchling",
     subtitle = "Twilight drake",
@@ -3847,7 +3784,6 @@ NS.RegisterNamedMob(41226, {
     summary = [=[
         Sethria's Hatchlings are twilight drakes that sometimes spawn when deactivating Shadow Cloak Generators at Sethria's Roost in Mount Hyjal during Egg Hunt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78143,
@@ -3933,7 +3869,7 @@ NS.RegisterNamedMob(50053, {
 -- === END: 50053 ===
 
 -- === ENTRY: 40562 ===
--- generated: 12ccfcba19fb
+-- generated: 507dba587ab8
 NS.RegisterNamedMob(40562, {
     name = "Twilight Initiate (Mount Hyjal)",
     subtitle = "Twilight's Hammer",
@@ -3946,7 +3882,6 @@ NS.RegisterNamedMob(40562, {
         { "Location", "Mount Hyjal" },
     },
     summary = [=[Twilight Initiates are located in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -4041,7 +3976,7 @@ NS.RegisterNamedMob(39833, {
 -- === END: 39833 ===
 
 -- === ENTRY: 40563 ===
--- generated: e3dc6a7e7399
+-- generated: 18277fbdc719
 NS.RegisterNamedMob(40563, {
     name = "Twilight Enforcer (Mount Hyjal)",
     subtitle = "Ogre · Twilight's Hammer",
@@ -4056,7 +3991,6 @@ NS.RegisterNamedMob(40563, {
         { "Location", "Mount Hyjal" },
     },
     summary = [=[Twilight Enforcers are ogres located in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37577,
@@ -4096,7 +4030,7 @@ NS.RegisterNamedMob(40563, {
 -- === END: 40563 ===
 
 -- === ENTRY: 39974 ===
--- generated: ef81913fc095
+-- generated: a67c4ba6feb9
 NS.RegisterNamedMob(39974, {
     name = "Twilight Inferno Lord",
     subtitle = "Orc · Twilight's Hammer",
@@ -4111,7 +4045,6 @@ NS.RegisterNamedMob(39974, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Inferno Lords are orcs located in the Inferno on Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13339,
@@ -4155,7 +4088,7 @@ NS.RegisterNamedMob(39974, {
 -- === END: 39974 ===
 
 -- === ENTRY: 41029 ===
--- generated: 71c97a3388ab
+-- generated: 0025ce3a90bc
 NS.RegisterNamedMob(41029, {
     name = "Twilight Dragonkin",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -4170,7 +4103,6 @@ NS.RegisterNamedMob(41029, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Dragonkin are twilight dragonspawn located in Sethria's Roost in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78121,
@@ -4200,7 +4132,7 @@ NS.RegisterNamedMob(41029, {
 -- === END: 41029 ===
 
 -- === ENTRY: 41502 ===
--- generated: bddfec857e1c
+-- generated: e4b4987facaf
 NS.RegisterNamedMob(41502, {
     name = "Twilight Field Captain",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -4215,7 +4147,6 @@ NS.RegisterNamedMob(41502, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Field Captains are ogre magi located in the Scorched Plain on Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80983,
@@ -4241,7 +4172,7 @@ NS.RegisterNamedMob(41502, {
 -- === END: 41502 ===
 
 -- === ENTRY: 40107 ===
--- generated: 7e7009a6a73c
+-- generated: 67270d977494
 NS.RegisterNamedMob(40107, {
     name = "Thol'embaar",
     subtitle = "Molten giant",
@@ -4256,7 +4187,6 @@ NS.RegisterNamedMob(40107, {
     summary = [=[
         Thol'embaar is a fire elemental lord. His true name, Vol'talo Thol'embaar, has considerable power, and the character learns it during the quest The Name Never Spoken to help defeat him. During Black Heart of Flame, the character summons Thol'embaar and defeats him, ending the fire elemental threat to the Grove of Aessina.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Stomp",
@@ -4284,7 +4214,7 @@ NS.RegisterNamedMob(40107, {
 -- === END: 40107 ===
 
 -- === ENTRY: 38951 ===
--- generated: 8e0f8d1582e2
+-- generated: 4e24ddb09af4
 NS.RegisterNamedMob(38951, {
     name = "Twilight Assassin (Hyjal)",
     subtitle = "Twilight's Hammer",
@@ -4297,7 +4227,6 @@ NS.RegisterNamedMob(38951, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Assassins are assassins of the Twilight's Hammer in the Hyjal Barrow Dens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -4316,7 +4245,7 @@ NS.RegisterNamedMob(38951, {
 -- === END: 38951 ===
 
 -- === ENTRY: 39926 ===
--- generated: ee1fe4b2a98c
+-- generated: 01760bdfc394
 NS.RegisterNamedMob(39926, {
     name = "Twilight Inciter",
     subtitle = "Human · Twilight's Hammer",
@@ -4333,7 +4262,6 @@ NS.RegisterNamedMob(39926, {
     summary = [=[
         Twilight Inciters are Twilight's Hammer cultists found at Nordrassil on Mount Hyjal. They can be uncovered by giving Juniper Berries to the local faerie dragons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -4370,7 +4298,7 @@ NS.RegisterNamedMob(39926, {
 -- === END: 39926 ===
 
 -- === ENTRY: 50058 ===
--- generated: 85694d1c5abc
+-- generated: 63ab87484e74
 NS.RegisterNamedMob(50058, {
     name = "Terrorpene",
     subtitle = "Fire turtle",
@@ -4386,7 +4314,6 @@ NS.RegisterNamedMob(50058, {
     summary = [=[
         Terrorpene is an enormous turtle that lives in the fire near Sulfuron Spire. He is known for being the only lavatortise to be tamed by hunters. Interestingly, the smoke that spouts from volcano on his nose is quite an attraction for those who wish to catch him. He has the same model as Volcanoth and Nemesis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93521,
@@ -4406,7 +4333,7 @@ NS.RegisterNamedMob(50058, {
 -- === END: 50058 ===
 
 -- === ENTRY: 39437 ===
--- generated: f8fbd82bc72a
+-- generated: 1fb6fe43c8ff
 NS.RegisterNamedMob(39437, {
     name = "Twilight Hunter",
     subtitle = "Jungle troll · Twilight's Hammer",
@@ -4423,7 +4350,6 @@ NS.RegisterNamedMob(39437, {
     summary = [=[
         Twilight Hunters are jungle trolls of the Twilight's Hammer located at Wolf's Run in Mount Hyjal. They hunt game to extinction in the parts of the forest that haven't been set on fire, and seem to have a taste for people, though whether that's out of preference or desperation is unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80012,
@@ -4493,7 +4419,7 @@ NS.RegisterNamedMob(40650, {
 -- === END: 40650 ===
 
 -- === ENTRY: 41031 ===
--- generated: 351ab90a9ce6
+-- generated: ea0ab50bb8cb
 NS.RegisterNamedMob(41031, {
     name = "Twilight Juggernaut",
     subtitle = "Twilight dragonspawn",
@@ -4509,7 +4435,6 @@ NS.RegisterNamedMob(41031, {
     summary = [=[
         Twilight Juggernauts are twilight dragonspawn of the twilight dragonflight located at Sethria's Roost in Mount Hyjal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77224,
@@ -4532,7 +4457,7 @@ NS.RegisterNamedMob(41031, {
 -- === END: 41031 ===
 
 -- === ENTRY: 40882 ===
--- generated: 1491310e964c
+-- generated: 76cb5326531c
 NS.RegisterNamedMob(40882, {
     name = "Twilight Infiltrator (Mount Hyjal)",
     subtitle = "Human · Twilight's Hammer",
@@ -4547,7 +4472,6 @@ NS.RegisterNamedMob(40882, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Infiltrators are humans located in a camp near Nordrassil in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15536,
@@ -4602,7 +4526,7 @@ NS.RegisterNamedMob(40551, {
 -- === END: 40551 ===
 
 -- === ENTRY: 41030 ===
--- generated: 7e3110dd99fa
+-- generated: 91f3e307ff89
 NS.RegisterNamedMob(41030, {
     name = "Twilight Dragonkin Armorer",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -4617,7 +4541,6 @@ NS.RegisterNamedMob(41030, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Dragonkin Armorers are twilight dragonspawn located in Sethria's Roost in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78127,
@@ -4647,7 +4570,7 @@ NS.RegisterNamedMob(41030, {
 -- === END: 41030 ===
 
 -- === ENTRY: 40713 ===
--- generated: 9e900833383b
+-- generated: 562aaa06b35c
 NS.RegisterNamedMob(40713, {
     name = "Twilight Augur",
     subtitle = "Human · Twilight's Hammer",
@@ -4662,7 +4585,6 @@ NS.RegisterNamedMob(40713, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Augurs are humans located at the Sanctum of the Prophets in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80607,
@@ -4680,7 +4602,7 @@ NS.RegisterNamedMob(40713, {
 -- === END: 40713 ===
 
 -- === ENTRY: 38926 ===
--- generated: 193e67d48f1b
+-- generated: 23d7b2160386
 NS.RegisterNamedMob(38926, {
     name = "Twilight Flamecaller",
     subtitle = "Human · Twilight's Hammer",
@@ -4695,7 +4617,6 @@ NS.RegisterNamedMob(38926, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Flamecallers are humans located at and around the Verdant Thicket in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15536,
@@ -4755,7 +4676,7 @@ NS.RegisterNamedMob(41112, {
 -- === END: 41112 ===
 
 -- === ENTRY: 39843 ===
--- generated: c90c5ec9beb7
+-- generated: 5113feb05f50
 NS.RegisterNamedMob(39843, {
     name = "Twilight Stormcaller",
     subtitle = "Twilight's Hammer",
@@ -4768,7 +4689,6 @@ NS.RegisterNamedMob(39843, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Stormcallers are humans and ogre mages located at Lightning Ledge in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80068,
@@ -4823,7 +4743,7 @@ NS.RegisterNamedMob(39342, {
 -- === END: 39342 ===
 
 -- === ENTRY: twilight_stormwaker ===
--- generated: 68bfa3708db1
+-- generated: 287c8ebc822f
 NS.RegisterNamedMob("twilight_stormwaker", {
     name = "Twilight Stormwaker",
     subtitle = "Twilight's Hammer, Twilight dragonflight",
@@ -4835,7 +4755,6 @@ NS.RegisterNamedMob("twilight_stormwaker", {
         { "Location", "Mount Hyjal" },
     },
     summary = [=[Twilight Stormwakers are humans riding twilight drakes located in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65060,
@@ -4853,7 +4772,7 @@ NS.RegisterNamedMob("twilight_stormwaker", {
 -- === END: twilight_stormwaker ===
 
 -- === ENTRY: 119801 ===
--- generated: 43b32163af55
+-- generated: 6b802ac7a33c
 NS.RegisterNamedMob(119801, {
     name = "Warbringer Felblade",
     subtitle = "Wrathguard · Burning Legion",
@@ -4870,7 +4789,6 @@ NS.RegisterNamedMob(119801, {
     summary = [=[
         Warbringer Felblades are wrathguard attacking the Shrine of Aviana on Mount Hyjal Defense of Aviana and on Rhut'van Peak in Azsuna during You Can't Take the Sky from Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dread Blades",
@@ -4889,7 +4807,7 @@ NS.RegisterNamedMob(119801, {
 -- === END: 119801 ===
 
 -- === ENTRY: 40123 ===
--- generated: 320a9b52d1a6
+-- generated: a47874eb419d
 NS.RegisterNamedMob(40123, {
     name = "Twilight Overseer",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -4904,7 +4822,6 @@ NS.RegisterNamedMob(40123, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Overseers are ogre mages located near the Twilight Command Post in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22678,
@@ -4956,7 +4873,7 @@ NS.RegisterNamedMob(40066, {
 -- === END: 40066 ===
 
 -- === ENTRY: 40463 ===
--- generated: ac524cc03941
+-- generated: 94f041664fcd
 NS.RegisterNamedMob(40463, {
     name = "Twilight Subjugator",
     subtitle = "Twilight's Hammer",
@@ -4971,7 +4888,6 @@ NS.RegisterNamedMob(40463, {
     summary = [=[
         Twilight Subjugators are humans, tauren, orcs, and trolls located at the Ascendant's Rise in Mount Hyjal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -4999,7 +4915,7 @@ NS.RegisterNamedMob(40463, {
 -- === END: 40463 ===
 
 -- === ENTRY: 38913 ===
--- generated: 6e59b4a993ed
+-- generated: 751471a712ba
 NS.RegisterNamedMob(38913, {
     name = "Twilight Vanquisher",
     subtitle = "Twilight's Hammer",
@@ -5014,7 +4930,6 @@ NS.RegisterNamedMob(38913, {
     summary = [=[
         Twilight Vanquishers are Twilight's Hammer members found in Verdant Thicket in the highest, northern part of Mount Hyjal. They appear in 4 versions: human male, orc female, Grimtotem tauren male and troll male.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63227,
@@ -5037,7 +4952,7 @@ NS.RegisterNamedMob(38913, {
 -- === END: 38913 ===
 
 -- === ENTRY: 40767 ===
--- generated: 40481ee1ca46
+-- generated: 24d89dbca464
 NS.RegisterNamedMob(40767, {
     name = "Twilight Retainer",
     subtitle = "Human · Twilight's Hammer",
@@ -5052,7 +4967,6 @@ NS.RegisterNamedMob(40767, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Retainers are humans located at the Sanctum of the Prophets in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80561,
@@ -5080,7 +4994,7 @@ NS.RegisterNamedMob(40767, {
 -- === END: 40767 ===
 
 -- === ENTRY: 41500 ===
--- generated: 29f77dc76722
+-- generated: b0b49958dae0
 NS.RegisterNamedMob(41500, {
     name = "Twilight Scorchlord",
     subtitle = "Human · Twilight's Hammer",
@@ -5097,7 +5011,6 @@ NS.RegisterNamedMob(41500, {
     summary = [=[
         Twilight Scorchlords are humans located in the Scorched Plain on Mount Hyjal. They are accompanied by Fiery Minions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -5133,7 +5046,7 @@ NS.RegisterNamedMob(41500, {
 -- === END: 41500 ===
 
 -- === ENTRY: 41028 ===
--- generated: ff73bc01fed7
+-- generated: f9cf371c5bda
 NS.RegisterNamedMob(41028, {
     name = "Wormwing Screecher",
     subtitle = "Harpy · Wormwing",
@@ -5150,7 +5063,6 @@ NS.RegisterNamedMob(41028, {
     summary = [=[
         Wormwing Screechers are harpies located near the Shrine of Aviana in Mount Hyjal. They are phased out after completing the quests in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19514,
@@ -5279,7 +5191,7 @@ NS.RegisterNamedMob(39438, {
 -- === END: 39438 ===
 
 -- === ENTRY: 39436 ===
--- generated: e0c206b379c4
+-- generated: 8b4be8a5aa07
 NS.RegisterNamedMob(39436, {
     name = "Twilight Proveditor",
     subtitle = "Ogre · Twilight's Hammer",
@@ -5295,7 +5207,6 @@ NS.RegisterNamedMob(39436, {
     summary = [=[
         Twilight Proveditors are ogres serving the Twilight's Hammer at Wolf's Run in Mount Hyjal. They maintain a supply line alongside the Twilight Slavedrivers and their Twilight Slaves, carrying Twilight Supplies. Servants of Cho'gall, these ogres have pledged that they will give a pound of their flesh for every pound of supplies they fail to deliver, and would rather die than fail their master.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80182,
@@ -5313,7 +5224,7 @@ NS.RegisterNamedMob(39436, {
 -- === END: 39436 ===
 
 -- === ENTRY: 121328 ===
--- generated: 857eedae68b5
+-- generated: 1b067fe46044
 NS.RegisterNamedMob(121328, {
     name = "Voidflame Trickster",
     subtitle = "Imp · Burning Legion",
@@ -5330,7 +5241,6 @@ NS.RegisterNamedMob(121328, {
     summary = [=[
         Voidflame Tricksters are imps attacking the Shrine of Aviana on Mount Hyjal during the Defense of Aviana scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182172,
@@ -5344,7 +5254,7 @@ NS.RegisterNamedMob(121328, {
 -- === END: 121328 ===
 
 -- === ENTRY: 46991 ===
--- generated: 865ebc1346c7
+-- generated: 3ba16317785a
 NS.RegisterNamedMob(46991, {
     name = "Unbound Fire Elemental (Mount Hyjal)",
     subtitle = "Unbound fire elemental",
@@ -5360,7 +5270,6 @@ NS.RegisterNamedMob(46991, {
     summary = [=[
         Unbound Fire Elementals are unbound fire elementals found at the Darkwhisper Gorge in Mount Hyjal during some of the later phases.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13729,

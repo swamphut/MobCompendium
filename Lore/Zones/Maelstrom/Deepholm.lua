@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 44885 ===
--- generated: 9fbd9377063d
+-- generated: 4cb596b3bb6f
 NS.RegisterNamedMob(44885, {
     name = "Bound Air Elemental",
     subtitle = "Bound air elemental · Twilight's Hammer",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(44885, {
     summary = [=[
         The Bound Air Elemental is a mini-boss that has been summoned by the Twilight Cryptomancers. Along with the other two bound elementals, it must be slain in order to gain access to and fight Haethen Kaul for Fight Fire and Water and Air with...
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22414,
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(44885, {
 -- === END: 44885 ===
 
 -- === ENTRY: 44289 ===
--- generated: 28d522618b9c
+-- generated: 5ceab2af8b22
 NS.RegisterNamedMob(44289, {
     name = "Abyssion",
     subtitle = "Twilight dragon · Twilight dragonflight",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob(44289, {
 
         After Abyssion's defeat, the Earthen Ring inspected his lair, found the twilight eggs, and exposed the fact that Deathwing had been using Deepholm as a replacement for the Obsidian Sanctum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82878,
@@ -94,7 +92,7 @@ NS.RegisterNamedMob(44289, {
 -- === END: 44289 ===
 
 -- === ENTRY: 108950 ===
--- generated: 95a82e8cc75d
+-- generated: f13ef76b27cc
 NS.RegisterNamedMob(108950, {
     name = "Crimson Geode",
     subtitle = "Geode",
@@ -108,7 +106,6 @@ NS.RegisterNamedMob(108950, {
         { "Status", "Killable" },
     },
     summary = [=[The Crimson Geode is a geode located on a ledge, just southwest of Therazane's Throne in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202075,
@@ -175,7 +172,7 @@ NS.RegisterNamedMob(101062, {
 -- === END: 101062 ===
 
 -- === ENTRY: 44151 ===
--- generated: 5ad2b80a27de
+-- generated: eff1a2b3d4b5
 NS.RegisterNamedMob(44151, {
     name = "Bouldergut",
     subtitle = "Stone trogg · Needlerock",
@@ -194,7 +191,6 @@ NS.RegisterNamedMob(44151, {
 
         Following his death, he was succeeded by Borlock.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -250,7 +246,7 @@ NS.RegisterNamedMob(47072, {
 -- === END: 47072 ===
 
 -- === ENTRY: 44886 ===
--- generated: 1d8a44466422
+-- generated: 33613a2a72df
 NS.RegisterNamedMob(44886, {
     name = "Bound Water Elemental (Deepholm)",
     subtitle = "Bound water elemental · Twilight's Hammer",
@@ -267,7 +263,6 @@ NS.RegisterNamedMob(44886, {
     summary = [=[
         The Bound Water Elemental is a mini-boss that has been summoned by the Twilight Cryptomancers. Along with the other two bound elementals, it must be slain in order to gain access to and fight Haethen Kaul for Fight Fire and Water and Air with...
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -288,7 +283,7 @@ NS.RegisterNamedMob(44886, {
 -- === END: 44886 ===
 
 -- === ENTRY: 43031 ===
--- generated: 97fdfe4b68b9
+-- generated: 22952f1dd9a6
 NS.RegisterNamedMob(43031, {
     name = "Agitated Tunneler",
     subtitle = "Gyreworm",
@@ -303,7 +298,6 @@ NS.RegisterNamedMob(43031, {
     summary = [=[
         Agitated Tunnelers are gyreworms located at Lorthuna's Gate in Deepholm only during Unsolid Ground. They are lured out using a Jade Crystal Composite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80563,
@@ -350,7 +344,7 @@ NS.RegisterNamedMob(44425, {
 -- === END: 44425 ===
 
 -- === ENTRY: 44887 ===
--- generated: 79f424ec11ac
+-- generated: 061f6bf5b886
 NS.RegisterNamedMob(44887, {
     name = "Bound Fire Elemental (Deepholm)",
     subtitle = "Bound fire elemental · Twilight's Hammer",
@@ -367,7 +361,6 @@ NS.RegisterNamedMob(44887, {
     summary = [=[
         The Bound Fire Elemental is a mini-boss that has been summoned by the Twilight Cryptomancers. Along with the other two bound elementals, it must be slain in order to gain access to and fight Haethen Kaul for Fight Fire and Water and Air with...
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13729,
@@ -391,7 +384,7 @@ NS.RegisterNamedMob(44887, {
 -- === END: 44887 ===
 
 -- === ENTRY: 109852 ===
--- generated: a302603c0243
+-- generated: 505f396a6f5c
 NS.RegisterNamedMob(109852, {
     name = "Borlock of the Deeps",
     subtitle = "Stone trogg · Felrock",
@@ -408,7 +401,6 @@ NS.RegisterNamedMob(109852, {
     summary = [=[
         Borlock of the Deeps is a stone trogg located at the Needlerock Chasm in Deepholm. He leads the Felrock tribe. After the demon Geth'xun fell down into Deepholm through the Maelstrom due to a clash with Thrall, Borlock and his tribe joined forces with the demon. The champion of the Earthen Ring was sent to interrogate him and upon dying he revealed Geth'xun's hiding place.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220495,
@@ -463,7 +455,7 @@ NS.RegisterNamedMob(3868, {
 -- === END: 3868 ===
 
 -- === ENTRY: 44258 ===
--- generated: fc5055801af9
+-- generated: 7b30546f0301
 NS.RegisterNamedMob(44258, {
     name = "Colossal Gyreworm",
     subtitle = "Gyreworm",
@@ -479,7 +471,6 @@ NS.RegisterNamedMob(44258, {
     summary = [=[
         The Colossal Gyreworm is a gyreworm located in the Scoured Reach and Crumbling Depths of Deepholm. It burrows through a tunnel in the Crumbling Depths, digesting any unfortunate adventurers before spitting them out.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 95169,
@@ -493,7 +484,7 @@ NS.RegisterNamedMob(44258, {
 -- === END: 44258 ===
 
 -- === ENTRY: 43641 ===
--- generated: de5b2ff63fdb
+-- generated: 163bd86712f9
 NS.RegisterNamedMob(43641, {
     name = "Aeosera",
     subtitle = "Stone dragon",
@@ -510,7 +501,6 @@ NS.RegisterNamedMob(43641, {
     summary = [=[
         Aeosera is the leader and broodmother of the stone dragons of Deepholm. She showed deference to Deathwing while he inhabited Deepholm and needed regular reminding of her subservience to Therazane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84448,
@@ -621,7 +611,7 @@ NS.RegisterNamedMob(50062, {
 -- === END: 50062 ===
 
 -- === ENTRY: avalanchion ===
--- generated: e5a1d949f0da
+-- generated: ea5d328a9411
 NS.RegisterNamedMob("avalanchion", {
     name = "Avalanchion",
     subtitle = "Earth elemental · Therazane, Earthen Ring",
@@ -642,7 +632,6 @@ NS.RegisterNamedMob("avalanchion", {
 
         Avalanchion is eventually sent by Therazane to aid the Earthen Ring in their fight against the Burning Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23392,
@@ -752,7 +741,7 @@ NS.RegisterNamedMob("avalanchion", {
 -- === END: avalanchion ===
 
 -- === ENTRY: 53894 ===
--- generated: a688f7650919
+-- generated: 509b2b789cc6
 NS.RegisterNamedMob(53894, {
     name = "Corestone of Patience",
     subtitle = "Unbound earth elemental",
@@ -768,7 +757,6 @@ NS.RegisterNamedMob(53894, {
     summary = [=[
         Corestones of Patience are unbound earth elementals that can be found at the Staidridge in Deepholm. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16711,
@@ -796,7 +784,7 @@ NS.RegisterNamedMob(53894, {
 -- === END: 53894 ===
 
 -- === ENTRY: 133562 ===
--- generated: aada3033d471
+-- generated: 20977ae9c55c
 NS.RegisterNamedMob(133562, {
     name = "Endurite Gyreworm",
     subtitle = "Gyreworm",
@@ -810,7 +798,6 @@ NS.RegisterNamedMob(133562, {
         { "Status", "Killable" },
     },
     summary = [=[Endurite Gyreworms are gyreworms located in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294553,
@@ -850,7 +837,7 @@ NS.RegisterNamedMob(43237, {
 -- === END: 43237 ===
 
 -- === ENTRY: 98380 ===
--- generated: b0f80baf1068
+-- generated: 96529c007ed2
 NS.RegisterNamedMob(98380, {
     name = "Devouring Imp",
     subtitle = "Imp · Burning Legion",
@@ -865,7 +852,6 @@ NS.RegisterNamedMob(98380, {
         { "Status", "Killable" },
     },
     summary = [=[Devouring Imps are imps located in the Crumbling Depths in Deepholm during The Hammer in the Deep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -903,7 +889,7 @@ NS.RegisterNamedMob(49770, {
 -- === END: 49770 ===
 
 -- === ENTRY: 43388 ===
--- generated: 75610c5ba647
+-- generated: 4145163df9c9
 NS.RegisterNamedMob(43388, {
     name = "Doomshroom",
     subtitle = "Mushroom",
@@ -916,7 +902,6 @@ NS.RegisterNamedMob(43388, {
         { "Location", "Crimson Expanse, Deepholm" },
     },
     summary = [=[Doomshrooms are mushrooms found growing all over the Crimson Expanse in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50542,
@@ -934,7 +919,7 @@ NS.RegisterNamedMob(43388, {
 -- === END: 43388 ===
 
 -- === ENTRY: 44076 ===
--- generated: d680c975a8be
+-- generated: a60a44e04714
 NS.RegisterNamedMob(44076, {
     name = "Defaced Earthrager",
     subtitle = "Bound earth elemental",
@@ -948,7 +933,6 @@ NS.RegisterNamedMob(44076, {
         { "Status", "Killable" },
     },
     summary = [=[Defaced Earthragers are bound earth elementals located in Twilight Precipice in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80117,
@@ -971,7 +955,7 @@ NS.RegisterNamedMob(44076, {
 -- === END: 44076 ===
 
 -- === ENTRY: 42918 ===
--- generated: feb4645945fa
+-- generated: 04b427f15b1f
 NS.RegisterNamedMob(42918, {
     name = "Zoltrik Drakebane",
     subtitle = "Jungle troll · Twilight's Hammer",
@@ -987,7 +971,6 @@ NS.RegisterNamedMob(42918, {
         { "Status", "Killable" },
     },
     summary = [=[Zoltrik Drakebane is a jungle troll found at the Twilight Precipice in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82589,
@@ -1015,7 +998,7 @@ NS.RegisterNamedMob(42918, {
 -- === END: 42918 ===
 
 -- === ENTRY: 43026 ===
--- generated: b7647c86fb6e
+-- generated: c9238250c41a
 NS.RegisterNamedMob(43026, {
     name = "Deepstone Elemental",
     subtitle = "Earth elemental",
@@ -1031,7 +1014,6 @@ NS.RegisterNamedMob(43026, {
     summary = [=[
         Deepstone Elementals are earth elementals found trying to dismantle the Storm's Fury Wreckage in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82839,
@@ -1060,7 +1042,7 @@ NS.RegisterNamedMob(43026, {
 -- === END: 43026 ===
 
 -- === ENTRY: 44218 ===
--- generated: 45c97bedf1ba
+-- generated: e25c6e35fe2b
 NS.RegisterNamedMob(44218, {
     name = "Emerald Colossus",
     subtitle = "Gemstone colossus",
@@ -1076,7 +1058,6 @@ NS.RegisterNamedMob(44218, {
     summary = [=[
         Emerald Colossi are elite gemstone colossi located within the Shattered Field in Deepholm. They are required to be fought after applying The Axe of Earthly Sundering.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86610,
@@ -1125,7 +1106,7 @@ NS.RegisterNamedMob(49771, {
 -- === END: 49771 ===
 
 -- === ENTRY: 47071 ===
--- generated: c19deb57fc9a
+-- generated: 778f61023206
 NS.RegisterNamedMob(47071, {
     name = "Deep Spider",
     subtitle = "Shale spider",
@@ -1140,7 +1121,6 @@ NS.RegisterNamedMob(47071, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Spiders are shale spiders located in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shale Flurry",
@@ -1153,7 +1133,7 @@ NS.RegisterNamedMob(47071, {
 -- === END: 47071 ===
 
 -- === ENTRY: 43254 ===
--- generated: f001e8d80c1c
+-- generated: c57a954a79de
 NS.RegisterNamedMob(43254, {
     name = "Energized Geode",
     subtitle = "Geode",
@@ -1168,7 +1148,6 @@ NS.RegisterNamedMob(43254, {
     summary = [=[
         Energized Geodes are geodes found around the Temple of Earth in Deepholm. They are electric enough to charge the Depleted Totem.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84163,
@@ -1218,7 +1197,7 @@ NS.RegisterNamedMob(42543, {
 -- === END: 42543 ===
 
 -- === ENTRY: 45084 ===
--- generated: c2dadd043a21
+-- generated: 553ff4bcbe3c
 NS.RegisterNamedMob(45084, {
     name = "Elemental Overseer",
     subtitle = "Bound earth elemental · Twilight's Hammer",
@@ -1235,7 +1214,6 @@ NS.RegisterNamedMob(45084, {
     summary = [=[
         Elemental Overseers are bound earth elementals located just southeast of Deathwing's Fall in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33688,
@@ -1258,7 +1236,7 @@ NS.RegisterNamedMob(45084, {
 -- === END: 45084 ===
 
 -- === ENTRY: 48533 ===
--- generated: 94427a291c82
+-- generated: d02459556eec
 NS.RegisterNamedMob(48533, {
     name = "Enormous Gyreworm",
     subtitle = "Gyreworm",
@@ -1272,7 +1250,6 @@ NS.RegisterNamedMob(48533, {
         { "Status", "Killable" },
     },
     summary = [=[The Enormous Gyreworms are gyreworms spawned during Beneath the Surface in northern Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90625,
@@ -1311,7 +1288,7 @@ NS.RegisterNamedMob(105804, {
 -- === END: 105804 ===
 
 -- === ENTRY: 44683 ===
--- generated: c5cbed61d3d4
+-- generated: 2c6093ab0a21
 NS.RegisterNamedMob(44683, {
     name = "Desecrated Earthrager",
     subtitle = "Earth revenant · Twilight's Hammer",
@@ -1326,7 +1303,6 @@ NS.RegisterNamedMob(44683, {
         { "Status", "Killable" },
     },
     summary = [=[Desecrated Earthragers are earth revenants located in the Temple of Earth in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80117,
@@ -1354,7 +1330,7 @@ NS.RegisterNamedMob(44683, {
 -- === END: 44683 ===
 
 -- === ENTRY: 53739 ===
--- generated: adadeed50311
+-- generated: 7f31ed299ef2
 NS.RegisterNamedMob(53739, {
     name = "Element of Patience",
     subtitle = "Earth revenant",
@@ -1370,7 +1346,6 @@ NS.RegisterNamedMob(53739, {
     summary = [=[
         Elements of Patience are earth revenants that can be found at the Staidridge in Deepholm. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17137,
@@ -1440,7 +1415,7 @@ NS.RegisterNamedMob(53739, {
 -- === END: 53739 ===
 
 -- === ENTRY: 109339 ===
--- generated: feb7fee4138b
+-- generated: 383e12c3f031
 NS.RegisterNamedMob(109339, {
     name = "Felhide Basilisk",
     subtitle = "Basilisk",
@@ -1456,7 +1431,6 @@ NS.RegisterNamedMob(109339, {
     summary = [=[
         Felhide Basilisks are fel-corrupted basilisks located in the Pale Roost in Deepholm. They are the mounts of Felrock Beast Tamers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200506,
@@ -1475,7 +1449,7 @@ NS.RegisterNamedMob(109339, {
 -- === END: 109339 ===
 
 -- === ENTRY: 44035 ===
--- generated: 5c12cd096daa
+-- generated: 5d03f45da858
 NS.RegisterNamedMob(44035, {
     name = "Fungal Monstrosity",
     subtitle = "Fungal giant",
@@ -1489,7 +1463,6 @@ NS.RegisterNamedMob(44035, {
         { "Status", "Killable" },
     },
     summary = [=[Fungal Monstrosities are fungal giants located in the Needlerock Chasm in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35244,
@@ -1509,7 +1482,7 @@ NS.RegisterNamedMob(44035, {
 -- === END: 44035 ===
 
 -- === ENTRY: 42921 ===
--- generated: 191ed4b66eb6
+-- generated: fb3b530f873b
 NS.RegisterNamedMob(42921, {
     name = "Dragul Giantbutcher",
     subtitle = "Orc · Twilight's Hammer",
@@ -1524,7 +1497,6 @@ NS.RegisterNamedMob(42921, {
         { "Status", "Killable" },
     },
     summary = [=[Dragul Giantbutcher is an orc located in Lorthuna's Gate in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86816,
@@ -1547,7 +1519,7 @@ NS.RegisterNamedMob(42921, {
 -- === END: 42921 ===
 
 -- === ENTRY: 105821 ===
--- generated: 8623d3143251
+-- generated: 9a0803a13985
 NS.RegisterNamedMob(105821, {
     name = "Enthralled Crystalrager",
     subtitle = "Bound earth elemental · Twilight's Hammer",
@@ -1564,7 +1536,6 @@ NS.RegisterNamedMob(105821, {
     summary = [=[
         Enthralled Crystalragers are bound earth elementals located at the Twilight Throne and the Twilight Depths in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213526,
@@ -1578,7 +1549,7 @@ NS.RegisterNamedMob(105821, {
 -- === END: 105821 ===
 
 -- === ENTRY: 109301 ===
--- generated: 447f49236c93
+-- generated: 8ecbb1cbc396
 NS.RegisterNamedMob(109301, {
     name = "Felrock Rager",
     subtitle = "Stone trogg · Felrock",
@@ -1593,7 +1564,6 @@ NS.RegisterNamedMob(109301, {
         { "Status", "Killable" },
     },
     summary = [=[Felrock Ragers are stone troggs located in the Pale Roost and Needlerock Chasm in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -1632,7 +1602,7 @@ NS.RegisterNamedMob(109301, {
 -- === END: 109301 ===
 
 -- === ENTRY: 44257 ===
--- generated: c2c66b6fd451
+-- generated: c7952935baec
 NS.RegisterNamedMob(44257, {
     name = "Gyreworm",
     subtitle = "Gyreworm",
@@ -1646,7 +1616,6 @@ NS.RegisterNamedMob(44257, {
         { "Status", "Killable" },
     },
     summary = [=[Gyreworms are gyreworms found in northern Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80117,
@@ -1664,7 +1633,7 @@ NS.RegisterNamedMob(44257, {
 -- === END: 44257 ===
 
 -- === ENTRY: 42475 ===
--- generated: e487633c46f8
+-- generated: 2daed59557ad
 NS.RegisterNamedMob(42475, {
     name = "Fungal Behemoth",
     subtitle = "Fungal giant",
@@ -1679,7 +1648,6 @@ NS.RegisterNamedMob(42475, {
     summary = [=[
         Fungal Behemoths are fungal giants that can be found throughout the Crimson Expanse in Deepholm. Their skin has "gone soft" due to the magic of the stone troggs, and the Stone Lord, Gorsik the Tumultuous fears the infection will spread unless they are killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32065,
@@ -1705,7 +1673,7 @@ NS.RegisterNamedMob(42475, {
 -- === END: 42475 ===
 
 -- === ENTRY: 109302 ===
--- generated: 82da4a3ff985
+-- generated: 9c1e506a34b2
 NS.RegisterNamedMob(109302, {
     name = "Felrock Beast Tamer",
     subtitle = "Stone trogg · Felrock",
@@ -1722,7 +1690,6 @@ NS.RegisterNamedMob(109302, {
     summary = [=[
         Felrock Beast Tamers are fel-corrupted stone troggs located in the Pale Roost and Needlerock Chasm in Deepholm. They can be seen riding Felhide Basilisks or corrupting Stone Drakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220487,
@@ -1762,7 +1729,7 @@ NS.RegisterNamedMob(109302, {
 -- === END: 109302 ===
 
 -- === ENTRY: 50059 ===
--- generated: 4442bc0b1b67
+-- generated: 106b8285145c
 NS.RegisterNamedMob(50059, {
     name = "Golgarok",
     subtitle = "Gemstone colossus",
@@ -1776,7 +1743,6 @@ NS.RegisterNamedMob(50059, {
         { "Status", "Killable" },
     },
     summary = [=[Golgarok is a rare gemstone colossus found in southern Deepholm at Quaking Fields.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80117,
@@ -1813,7 +1779,7 @@ NS.RegisterNamedMob(50059, {
 -- === END: 50059 ===
 
 -- === ENTRY: 43339 ===
--- generated: 1f7870b85b22
+-- generated: e41b8b62b9e5
 NS.RegisterNamedMob(43339, {
     name = "Gorgonite",
     subtitle = "Basilisk",
@@ -1829,7 +1795,6 @@ NS.RegisterNamedMob(43339, {
     summary = [=[
         Gorgonite is a basilisk found almost due north of the Temple of Earth in the Shuddering Spires of Deepholm. His powers have become so great he can petrify Stone Bats and even a Son of Kor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86677,
@@ -1862,7 +1827,7 @@ NS.RegisterNamedMob(43339, {
 -- === END: 43339 ===
 
 -- === ENTRY: 42780 ===
--- generated: 726d57eef95d
+-- generated: bf4edf1aa38c
 NS.RegisterNamedMob(42780, {
     name = "Irestone Rumbler",
     subtitle = "Earth elemental · Therazane",
@@ -1878,7 +1843,6 @@ NS.RegisterNamedMob(42780, {
         { "Status", "Killable" },
     },
     summary = [=[Irestone Rumblers are earth elementals located in Jagged Wastes in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23114,
@@ -1908,7 +1872,7 @@ NS.RegisterNamedMob(42780, {
 -- === END: 42780 ===
 
 -- === ENTRY: 43372 ===
--- generated: 64e425966ff7
+-- generated: afbb44be0ecb
 NS.RegisterNamedMob(43372, {
     name = "Fungalmancer Glop",
     subtitle = "Stone trogg",
@@ -1924,7 +1888,6 @@ NS.RegisterNamedMob(43372, {
     summary = [=[
         Fungalmancer Glop is one the leaders of the stone troggs in Deepholm. Glop actually represents a lot of individuals, as the leader of the group hands down his name and title to his son. Even though it's technically many different troggs, they do and say the exact same things.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81304,
@@ -1964,7 +1927,7 @@ NS.RegisterNamedMob(43372, {
 -- === END: 43372 ===
 
 -- === ENTRY: 42766 ===
--- generated: 7dd0aec5f532
+-- generated: 265fa1d56590
 NS.RegisterNamedMob(42766, {
     name = "Gorged Gyreworm",
     subtitle = "Gyreworm",
@@ -1979,7 +1942,6 @@ NS.RegisterNamedMob(42766, {
         { "Status", "Killable" },
     },
     summary = [=[Gorged Gyreworm is a gyreworm located in the Scoured Reach in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9591,
@@ -2029,7 +1991,7 @@ NS.RegisterNamedMob(43502, {
 -- === END: 43502 ===
 
 -- === ENTRY: 109299 ===
--- generated: caaec2aef673
+-- generated: e14f8fc41054
 NS.RegisterNamedMob(109299, {
     name = "Felrock Mystic",
     subtitle = "Stone trogg · Felrock",
@@ -2046,7 +2008,6 @@ NS.RegisterNamedMob(109299, {
     summary = [=[
         Felrock Mystics are fel-corrupted stone troggs located in the Pale Roost and Needlerock Chasm in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -2076,7 +2037,7 @@ NS.RegisterNamedMob(109299, {
 -- === END: 109299 ===
 
 -- === ENTRY: 43954 ===
--- generated: 60a307f97881
+-- generated: 30f4e0554301
 NS.RegisterNamedMob(43954, {
     name = "Fungal Terror",
     subtitle = "Fungal giant",
@@ -2092,7 +2053,6 @@ NS.RegisterNamedMob(43954, {
     summary = [=[
         Fungal Terrors are fungal giants located in Needlerock Slag in Deepholm. Their spores managed to get into Deepholm when Deathwing destroyed the World Pillar, he broke open a rift between Azeroth and Deepholm. Here Needlerock Mystics use their magic to accelerate the growth of these giants and control their minds to use them as weapons against the elementals and the earthen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35244,
@@ -2136,7 +2096,7 @@ NS.RegisterNamedMob(49847, {
 -- === END: 49847 ===
 
 -- === ENTRY: 44988 ===
--- generated: d89959be3494
+-- generated: 3701ca4973e8
 NS.RegisterNamedMob(44988, {
     name = "Greater Quicksilver Ooze",
     subtitle = "Mercury elemental",
@@ -2150,7 +2110,6 @@ NS.RegisterNamedMob(44988, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Quicksilver Oozes are mercury elemental oozes located in Upper Silvermarsh in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86766,
@@ -2171,7 +2130,7 @@ NS.RegisterNamedMob(44988, {
 -- === END: 44988 ===
 
 -- === ENTRY: 111085 ===
--- generated: 220c86932486
+-- generated: 9fe3688a9ddb
 NS.RegisterNamedMob(111085, {
     name = "Geth'xun",
     subtitle = "Fel lord · Burning Legion",
@@ -2191,7 +2150,6 @@ NS.RegisterNamedMob(111085, {
 
         He later appeared at the Storm's Eye Overlook of the Maelstrom where he and his army attacked the shaman of the Earthen Ring. He was locked in combat with Thrall. After mocking and besting him, he was about to strike the final blow, only to be hit by the adventurer with the magic of the Maelstrom Pillar, empowered by the other shaman. The blast knocked him down the Maelstrom into Deepholm, alongside Thrall's weapon, the Doomhammer. He corrupted the local troggs who told him that the Doomhammer had fallen into the Crumbling Depths. He seemingly captured Stonehearth Prospectors to show him the way. Once inside the depths, he summoned imps, corrupted the cavern's inhabitants, and went after the Doomhammer. As he tried to pick it up, the weapon protected itself with earth magic. At the same time, Thrall, Stormcaller Mylra, and the adventurer entered the chamber. She taunted Geth'xun, forcing him to attack her, while the adventurer went on to pick the Doomhammer up. He bested the dwarf shaman, but the adventurer had the Doomhammer in hand and went on to attack Geth'xun, successfully killing him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192658,
@@ -2238,7 +2196,7 @@ NS.RegisterNamedMob(43358, {
 -- === END: 43358 ===
 
 -- === ENTRY: 43158 ===
--- generated: e68ccdf40aad
+-- generated: f06ba5137ee6
 NS.RegisterNamedMob(43158, {
     name = "Mercurial Ooze",
     subtitle = "Ooze",
@@ -2252,7 +2210,6 @@ NS.RegisterNamedMob(43158, {
         { "Status", "Killable" },
     },
     summary = [=[Mercurial Oozes are mercury oozelings found in the Upper Silvermarsh in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86766,
@@ -2277,7 +2234,7 @@ NS.RegisterNamedMob(43158, {
 -- === END: 43158 ===
 
 -- === ENTRY: 43123 ===
--- generated: 026469da9075
+-- generated: b4efbae4e977
 NS.RegisterNamedMob(43123, {
     name = "Living Blood",
     subtitle = "Ooze",
@@ -2291,7 +2248,6 @@ NS.RegisterNamedMob(43123, {
         { "Status", "Killable" },
     },
     summary = [=[Living Bloods are oozelings located at Deathwing's Fall in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31281,
@@ -2317,7 +2273,7 @@ NS.RegisterNamedMob(43123, {
 -- === END: 43123 ===
 
 -- === ENTRY: 44835 ===
--- generated: ca1480d8728e
+-- generated: bd91375dda3f
 NS.RegisterNamedMob(44835, {
     name = "Haethen Kaul",
     subtitle = "Human · Twilight's Hammer",
@@ -2334,7 +2290,6 @@ NS.RegisterNamedMob(44835, {
     summary = [=[
         Haethen Kaul is the leader of the Twilight's Hammer's operations at the Twilight Terrace in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83791,
@@ -2413,7 +2368,7 @@ NS.RegisterNamedMob(44835, {
 -- === END: 44835 ===
 
 -- === ENTRY: 43995 ===
--- generated: 2ddfbac93bfb
+-- generated: 814a6b3a49c0
 NS.RegisterNamedMob(43995, {
     name = "Needlerock Mystic",
     subtitle = "Stone trogg · Needlerock",
@@ -2428,7 +2383,6 @@ NS.RegisterNamedMob(43995, {
         { "Status", "Killable" },
     },
     summary = [=[Needlerock Mystics are stone trogg casters located in Needlerock Slag in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79811,
@@ -2478,7 +2432,7 @@ NS.RegisterNamedMob(46561, {
 -- === END: 46561 ===
 
 -- === ENTRY: 44967 ===
--- generated: 308f0595c49b
+-- generated: f29e4b60fe7d
 NS.RegisterNamedMob(44967, {
     name = "Maziel",
     subtitle = "Mercury elemental · Twilight's Hammer",
@@ -2495,7 +2449,6 @@ NS.RegisterNamedMob(44967, {
     summary = [=[
         Maziel was an insane Twilight's Hammer clan researcher once called High Cultist Maziel. He was researching the properties of quicksilver and mercurial oozes. Apparently, he figured out a way to transform himself into a pure quicksilver elemental and now resides in the Silverlight Cave within the Lower Silvermarsh of Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86766,
@@ -2522,7 +2475,7 @@ NS.RegisterNamedMob(44967, {
 -- === END: 44967 ===
 
 -- === ENTRY: 44936 ===
--- generated: 1b08ea55266f
+-- generated: d1ac20d9eb67
 NS.RegisterNamedMob(44936, {
     name = "Murkstone Trogg",
     subtitle = "Stone trogg",
@@ -2536,7 +2489,6 @@ NS.RegisterNamedMob(44936, {
         { "Status", "Killable" },
     },
     summary = [=[Murkstone Troggs are stone troggs located in Upper Silvermarsh in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -2568,7 +2520,7 @@ NS.RegisterNamedMob(44936, {
 -- === END: 44936 ===
 
 -- === ENTRY: 43258 ===
--- generated: 250a546811da
+-- generated: aee0f9ce74b2
 NS.RegisterNamedMob(43258, {
     name = "Lodestone Elemental",
     subtitle = "Unbound earth elemental",
@@ -2582,7 +2534,6 @@ NS.RegisterNamedMob(43258, {
         { "Status", "Killable" },
     },
     summary = [=[Lodestone Elementals are earth elementals found around the Temple of Earth in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84163,
@@ -2610,7 +2561,7 @@ NS.RegisterNamedMob(43258, {
 -- === END: 43258 ===
 
 -- === ENTRY: 152148 ===
--- generated: 8140519d4abe
+-- generated: 89afaaa0ca96
 NS.RegisterNamedMob(152148, {
     name = "Massive Endurite Gyreworm",
     subtitle = "Gyreworm",
@@ -2624,7 +2575,6 @@ NS.RegisterNamedMob(152148, {
         { "Status", "Killable" },
     },
     summary = [=[Massive Endurite Gyreworms are gyreworms located in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294553,
@@ -2642,7 +2592,7 @@ NS.RegisterNamedMob(152148, {
 -- === END: 152148 ===
 
 -- === ENTRY: 42801 ===
--- generated: 3d9a0589dbc9
+-- generated: 2e1a1a08c021
 NS.RegisterNamedMob(42801, {
     name = "Mor'norokk the Hateful",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -2662,7 +2612,6 @@ NS.RegisterNamedMob(42801, {
 
         Stormcaller Mylra calls for the ogre's capture in order to question him on the whereabouts of the World Pillar. After adventurers beat him into submission, Mor'norokk feigns defeat, only to subdue them when they drop their guard. As Mor'norokk is about to drop the heroes from the ship, Mylra comes to the rescue, hanging the ogre himself from the rope. Afterward, Mylra dangles Mor'norokk above one of the ship's propellers in order to get him to talk. After he divulges what he knows, Mylra reveals he was never in any real danger, as her storm elementals would have protected him from harm. Furious at the prospect that he had betrayed the Twilight Council, Mor'norokk drops himself into the blades, killing himself as he proclaims he'd rather die than face what they would do to him. Mylra then expresses curiosity at his fear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -2695,7 +2644,7 @@ NS.RegisterNamedMob(42801, {
 -- === END: 42801 ===
 
 -- === ENTRY: 42524 ===
--- generated: f22310a71d6c
+-- generated: ca846e369e69
 NS.RegisterNamedMob(42524, {
     name = "Jaspertip Borer",
     subtitle = "Rock flayer",
@@ -2709,7 +2658,6 @@ NS.RegisterNamedMob(42524, {
         { "Status", "Killable" },
     },
     summary = [=[Jaspertip Borers are rock flayers found in western Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86733,
@@ -2775,7 +2723,7 @@ NS.RegisterNamedMob(49822, {
 -- === END: 49822 ===
 
 -- === ENTRY: 44220 ===
--- generated: 3250e4817ef8
+-- generated: 8d9a7d8e8fc8
 NS.RegisterNamedMob(44220, {
     name = "Jade Rager",
     subtitle = "Unbound earth elemental",
@@ -2791,7 +2739,6 @@ NS.RegisterNamedMob(44220, {
     summary = [=[
         Jade Ragers are unbound earth elementals located in the Quaking Fields and Avalanchion's Vault in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86606,
@@ -2819,7 +2766,7 @@ NS.RegisterNamedMob(44220, {
 -- === END: 44220 ===
 
 -- === ENTRY: 42914 ===
--- generated: 78eb6f91e49c
+-- generated: 7681438bbc28
 NS.RegisterNamedMob(42914, {
     name = "High Priestess Lorthuna",
     subtitle = "Blood elf · Twilight's Hammer",
@@ -2837,7 +2784,6 @@ NS.RegisterNamedMob(42914, {
     summary = [=[
         High Priestess Lorthuna is a blood elf and one of the leaders to the Twilight's Hammer stationed in Deepholm. The adventurers and the Earthen Ring thinned out the cult and fought Lorthuna, but she escaped. She later led the final assault on the Temple of Earth. After she killed Maruut Stonebinder, Therazane and her forces joined the battle, with the Stonemother personally killing Lorthuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83593,
@@ -2894,7 +2840,7 @@ NS.RegisterNamedMob(42914, {
 -- === END: 42914 ===
 
 -- === ENTRY: 43981 ===
--- generated: ec22b88f4ccd
+-- generated: 44da3f136aa5
 NS.RegisterNamedMob(43981, {
     name = "Jadecrest Basilisk",
     subtitle = "Basilisk",
@@ -2909,7 +2855,6 @@ NS.RegisterNamedMob(43981, {
         { "Status", "Killable" },
     },
     summary = [=[Jadecrest Basilisks are basilisks located in Alabaster Shelf in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86581,
@@ -2933,7 +2878,7 @@ NS.RegisterNamedMob(43981, {
 -- === END: 43981 ===
 
 -- === ENTRY: 43171 ===
--- generated: 791faf7e8333
+-- generated: 5cec2aea6ffd
 NS.RegisterNamedMob(43171, {
     name = "Jaspertip Crystal-gorger",
     subtitle = "Rock flayer",
@@ -2947,7 +2892,6 @@ NS.RegisterNamedMob(43171, {
         { "Status", "Killable" },
     },
     summary = [=[Jaspertip Crystal-gorgers are rock flayers found in the Shuddering Spires in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80585,
@@ -2965,7 +2909,7 @@ NS.RegisterNamedMob(43171, {
 -- === END: 43171 ===
 
 -- === ENTRY: 42525 ===
--- generated: 13c2585d4590
+-- generated: 6be5af5e9990
 NS.RegisterNamedMob(42525, {
     name = "Jaspertip Ravager",
     subtitle = "Rock flayer",
@@ -2979,7 +2923,6 @@ NS.RegisterNamedMob(42525, {
         { "Status", "Killable" },
     },
     summary = [=[Jaspertip Ravagers are rock flayers that can be found at the Shuddering Spires in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80585,
@@ -3002,7 +2945,7 @@ NS.RegisterNamedMob(42525, {
 -- === END: 42525 ===
 
 -- === ENTRY: 42521 ===
--- generated: b191d8d17ec5
+-- generated: 2086c0a86ef7
 NS.RegisterNamedMob(42521, {
     name = "Jaspertip Swarmer",
     subtitle = "Rock flayer",
@@ -3018,7 +2961,6 @@ NS.RegisterNamedMob(42521, {
     summary = [=[
         Jaspertip Swarmers are rock flayers that can be found in packs at the Shuddering Spires in Deepholm. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80585,
@@ -3036,7 +2978,7 @@ NS.RegisterNamedMob(42521, {
 -- === END: 42521 ===
 
 -- === ENTRY: 44221 ===
--- generated: 91fa1c5008fa
+-- generated: a35e8b168d6b
 NS.RegisterNamedMob(44221, {
     name = "Scalesworn Cultist",
     subtitle = "Human · Twilight's Hammer",
@@ -3051,7 +2993,6 @@ NS.RegisterNamedMob(44221, {
         { "Status", "Killable" },
     },
     summary = [=[Scalesworn Cultists are humans located in Abyssion's Lair in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86582,
@@ -3069,7 +3010,7 @@ NS.RegisterNamedMob(44221, {
 -- === END: 44221 ===
 
 -- === ENTRY: 43134 ===
--- generated: f7f13609fc08
+-- generated: 82fe666f3cbc
 NS.RegisterNamedMob(43134, {
     name = "Stone Trogg Ambusher",
     subtitle = "Stone trogg",
@@ -3085,7 +3026,6 @@ NS.RegisterNamedMob(43134, {
     summary = [=[
         Stone Trogg Ambushers are stone troggs invading the Stonehearth in Deepholm. They are fighting the Stonehearth Defenders and are required to be slain in We're Surrounded.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -3109,7 +3049,7 @@ NS.RegisterNamedMob(43134, {
 -- === END: 43134 ===
 
 -- === ENTRY: 43373 ===
--- generated: 47e62f10826b
+-- generated: 205b1820aa1b
 NS.RegisterNamedMob(43373, {
     name = "Raging Crystal-walker",
     subtitle = "Colossus · Therazane",
@@ -3123,7 +3063,6 @@ NS.RegisterNamedMob(43373, {
         { "Location", "Verlok Stand & Crimson Expanse, Deepholm" },
     },
     summary = [=[Raging Crystal-walkers are colossi located in Verlok Stand and Crimson Expanse in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80835,
@@ -3176,7 +3115,7 @@ NS.RegisterNamedMob("stone_drake", {
 -- === END: stone_drake ===
 
 -- === ENTRY: 43598 ===
--- generated: cdb7890b16ea
+-- generated: 564965c987c6
 NS.RegisterNamedMob(43598, {
     name = "Stone Trogg Beast Tamer",
     subtitle = "Stone trogg",
@@ -3192,7 +3131,6 @@ NS.RegisterNamedMob(43598, {
     summary = [=[
         Stone Trogg Beast Tamers are stone troggs located in the Pale Roost in Deepholm. They are attempting to tame Shalehide Basilisks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52080,
@@ -3219,7 +3157,7 @@ NS.RegisterNamedMob(43598, {
 -- === END: 43598 ===
 
 -- === ENTRY: 43228 ===
--- generated: 7ccc13ee0d27
+-- generated: f787f809545c
 NS.RegisterNamedMob(43228, {
     name = "Stone Trogg Berserker",
     subtitle = "Stone trogg",
@@ -3235,7 +3173,6 @@ NS.RegisterNamedMob(43228, {
     summary = [=[
         Stone Trogg Berserkers are stone troggs located in Stonehearth in Deepholm. Gravel Longslab wants them killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79878,
@@ -3295,7 +3232,7 @@ NS.RegisterNamedMob(48639, {
 -- === END: 48639 ===
 
 -- === ENTRY: 42607 ===
--- generated: 9535dc3ef43d
+-- generated: e0d812b93a03
 NS.RegisterNamedMob(42607, {
     name = "Rockslice Ripper",
     subtitle = "Rock flayer · Rockslice flayers",
@@ -3310,7 +3247,6 @@ NS.RegisterNamedMob(42607, {
         { "Status", "Killable" },
     },
     summary = [=[Rockslice Flayers are rock flayers found around the Quartzite Basin in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42607,
@@ -3333,7 +3269,7 @@ NS.RegisterNamedMob(42607, {
 -- === END: 42607 ===
 
 -- === ENTRY: 43847 ===
--- generated: 2c3281a3ffcb
+-- generated: b9d3fb574199
 NS.RegisterNamedMob(43847, {
     name = "Needlerock Pummeller",
     subtitle = "Stone trogg · Needlerock",
@@ -3350,7 +3286,6 @@ NS.RegisterNamedMob(43847, {
     summary = [=[
         Needlerock Pummellers are stone troggs that spawn alongside Stone Trogg Rockmagi at the Fractured Front in Deepholm during Close Escort.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -3406,7 +3341,7 @@ NS.RegisterNamedMob(43374, {
 -- === END: 43374 ===
 
 -- === ENTRY: 43356 ===
--- generated: 390caa314e4b
+-- generated: b348b96cec07
 NS.RegisterNamedMob(43356, {
     name = "Porecite the Silent",
     subtitle = "Colossus · Therazane",
@@ -3420,7 +3355,6 @@ NS.RegisterNamedMob(43356, {
         { "Location", "Deepholm" },
     },
     summary = [=[Porecite the Silent is a colossus located in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38621,
@@ -3443,7 +3377,7 @@ NS.RegisterNamedMob(43356, {
 -- === END: 43356 ===
 
 -- === ENTRY: 42606 ===
--- generated: c136cdab50ee
+-- generated: e91635fa862d
 NS.RegisterNamedMob(42606, {
     name = "Rockslice Flayer",
     subtitle = "Rock flayer · Rockslice flayers",
@@ -3460,7 +3394,6 @@ NS.RegisterNamedMob(42606, {
     summary = [=[
         Rockslice Flayers are rock flayers found around the Quartzite Basin in Deepholm. They are normally found mining some ore structures.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86734,
@@ -3503,7 +3436,7 @@ NS.RegisterNamedMob(42925, {
 -- === END: 42925 ===
 
 -- === ENTRY: 43181 ===
--- generated: 33302f978119
+-- generated: c2e88bbc8caf
 NS.RegisterNamedMob(43181, {
     name = "Shalehide Basilisk",
     subtitle = "Basilisk",
@@ -3517,7 +3450,6 @@ NS.RegisterNamedMob(43181, {
         { "Status", "Killable" },
     },
     summary = [=[Shalehide Basilisks are basilisks located in Shuddering Spires in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86581,
@@ -3541,7 +3473,7 @@ NS.RegisterNamedMob(43181, {
 -- === END: 43181 ===
 
 -- === ENTRY: 44131 ===
--- generated: 456b60824184
+-- generated: e68869917205
 NS.RegisterNamedMob(44131, {
     name = "Servant of Therazane",
     subtitle = "Mountain giant · Therazane",
@@ -3556,7 +3488,6 @@ NS.RegisterNamedMob(44131, {
         { "Location", "Deepholm" },
     },
     summary = [=[Servants of Therazane are colossi located in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85855,
@@ -3576,7 +3507,7 @@ NS.RegisterNamedMob(44131, {
 -- === END: 44131 ===
 
 -- === ENTRY: 44124 ===
--- generated: e7640afe3ea8
+-- generated: 1d202f7137cc
 NS.RegisterNamedMob(44124, {
     name = "Opal Stonethrower",
     subtitle = "Gemstone colossus · Therazane",
@@ -3594,7 +3525,6 @@ NS.RegisterNamedMob(44124, {
     summary = [=[
         Opal Stonethrowers are gemstone colossi located on the Twilight Precipice in Deepholm during Therazane's assault on the Twilight's Hammer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81632,
@@ -3628,7 +3558,7 @@ NS.RegisterNamedMob(42523, {
 -- === END: 42523 ===
 
 -- === ENTRY: 43250 ===
--- generated: 03723e0e6c99
+-- generated: 28ed36d230ba
 NS.RegisterNamedMob(43250, {
     name = "Needlerock Rider",
     subtitle = "Stone trogg · Needlerock",
@@ -3645,7 +3575,6 @@ NS.RegisterNamedMob(43250, {
     summary = [=[
         Needlerock Riders are stone troggs located at Stonehearth in Deepholm. They are trying to fight off the earthen and are mounted on Deadly Crystalgazers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -3691,7 +3620,7 @@ NS.RegisterNamedMob(42747, {
 -- === END: 42747 ===
 
 -- === ENTRY: 44879 ===
--- generated: 7b8e480ce19d
+-- generated: 9eef5b10e1b1
 NS.RegisterNamedMob(44879, {
     name = "Ogre Bodyguard (Deepholm)",
     subtitle = "Ogre · Twilight's Hammer",
@@ -3708,7 +3637,6 @@ NS.RegisterNamedMob(44879, {
     summary = [=[
         Ogre Bodyguards are ogres who can be found protecting Millhouse Manastorm at his camp at the Upper Silvermarsh in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -3753,7 +3681,7 @@ NS.RegisterNamedMob(44879, {
 -- === END: 44879 ===
 
 -- === ENTRY: 44619 ===
--- generated: c9332cd68a70
+-- generated: 1cd4ccf0ef98
 NS.RegisterNamedMob(44619, {
     name = "Twilight Binder",
     subtitle = "Twilight's Hammer",
@@ -3768,7 +3696,6 @@ NS.RegisterNamedMob(44619, {
     summary = [=[
         Twilight Binders are blood elves, humans, Forsaken, and gnomes located in Avalanchion's Vault in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79868,
@@ -3855,7 +3782,7 @@ NS.RegisterNamedMob(44148, {
 -- === END: 44148 ===
 
 -- === ENTRY: 44649 ===
--- generated: 35a4810dd9e5
+-- generated: 03ecb4624c20
 NS.RegisterNamedMob(44649, {
     name = "Twilight Centurion",
     subtitle = "Twilight's Hammer",
@@ -3868,7 +3795,6 @@ NS.RegisterNamedMob(44649, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Centurions are located in Avalanchion's Vault in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -3889,7 +3815,7 @@ NS.RegisterNamedMob(44649, {
 -- === END: 44649 ===
 
 -- === ENTRY: 105814 ===
--- generated: f4beeaea856b
+-- generated: 222b84533d63
 NS.RegisterNamedMob(105814, {
     name = "Twilight Ascendant",
     subtitle = "Elemental ascendant · Twilight's Hammer",
@@ -3906,7 +3832,6 @@ NS.RegisterNamedMob(105814, {
     summary = [=[
         Twilight Ascendants are elemental ascendants located in the Twilight Depths in Deepholm. Some of them are conducting void rituals on Therazane's earth elementals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213518,
@@ -3933,7 +3858,7 @@ NS.RegisterNamedMob(105814, {
 -- === END: 105814 ===
 
 -- === ENTRY: 43218 ===
--- generated: 3c0ccf996a21
+-- generated: d5ba3d9fa591
 NS.RegisterNamedMob(43218, {
     name = "Twilight Bloodshaper",
     subtitle = "Human · Twilight's Hammer",
@@ -3948,7 +3873,6 @@ NS.RegisterNamedMob(43218, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Bloodshapers are humans located at Deathwing's Fall in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38027,
@@ -3971,7 +3895,7 @@ NS.RegisterNamedMob(43218, {
 -- === END: 43218 ===
 
 -- === ENTRY: 43971 ===
--- generated: 4d23eba199af
+-- generated: b656303a5a43
 NS.RegisterNamedMob(43971, {
     name = "Stonescale Drake",
     subtitle = "Stone drake",
@@ -3985,7 +3909,6 @@ NS.RegisterNamedMob(43971, {
         { "Status", "Killable" },
     },
     summary = [=[Stonescale Drakes are stone drakes located at the Alabaster Shelf of Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83861,
@@ -4044,7 +3967,7 @@ NS.RegisterNamedMob(45988, {
 -- === END: 45988 ===
 
 -- === ENTRY: 44847 ===
--- generated: 8a545c33a23b
+-- generated: 98c174a6c5bb
 NS.RegisterNamedMob(44847, {
     name = "Twilight Armsman",
     subtitle = "Twilight's Hammer",
@@ -4059,7 +3982,6 @@ NS.RegisterNamedMob(44847, {
     summary = [=[
         Twilight Armsmen are tauren, jungle troll, human, and dwarf warriors who are part of the Twilight's Hammer. They can be slain for The Twilight Plot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79878,
@@ -4084,7 +4006,7 @@ NS.RegisterNamedMob(44847, {
 -- === END: 44847 ===
 
 -- === ENTRY: 50060 ===
--- generated: 7e725859b707
+-- generated: c361cefd91d9
 NS.RegisterNamedMob(50060, {
     name = "Terborus",
     subtitle = "Gyreworm",
@@ -4098,7 +4020,6 @@ NS.RegisterNamedMob(50060, {
         { "Status", "Killable" },
     },
     summary = [=[Terborus is a rare gyreworm found at the Scoured Reach in northern Deepholm, just outside the cave.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32738,
@@ -4123,7 +4044,7 @@ NS.RegisterNamedMob(50060, {
 -- === END: 50060 ===
 
 -- === ENTRY: 42923 ===
--- generated: da96f69f1087
+-- generated: 876bf17420e3
 NS.RegisterNamedMob(42923, {
     name = "Boldrich Stonerender",
     subtitle = "Human · Twilight Hammer",
@@ -4138,7 +4059,6 @@ NS.RegisterNamedMob(42923, {
         { "Status", "Killable" },
     },
     summary = [=[Boldrich Stonerender is one of the leaders of the Twilight Hammer that is stationed in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -4161,7 +4081,7 @@ NS.RegisterNamedMob(42923, {
 -- === END: 42923 ===
 
 -- === ENTRY: 47184 ===
--- generated: 718056e02b8c
+-- generated: 2a1be9f6dd50
 NS.RegisterNamedMob(47184, {
     name = "Stone Trogg Fungalmancer",
     subtitle = "Stone trogg",
@@ -4175,7 +4095,6 @@ NS.RegisterNamedMob(47184, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Trogg Fungalmancers are stone troggs located in Needlerock Chasm in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32065,
@@ -4189,7 +4108,7 @@ NS.RegisterNamedMob(47184, {
 -- === END: 47184 ===
 
 -- === ENTRY: 43174 ===
--- generated: 4894ad39cc79
+-- generated: a5805f752473
 NS.RegisterNamedMob(43174, {
     name = "Stone Trogg Digger",
     subtitle = "Stone trogg",
@@ -4205,7 +4124,6 @@ NS.RegisterNamedMob(43174, {
     summary = [=[
         Stone Trogg Diggers are stone troggs located in Stonehearth in Deepholm. They are occupied with mining.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -4228,7 +4146,7 @@ NS.RegisterNamedMob(43174, {
 -- === END: 43174 ===
 
 -- === ENTRY: 43234 ===
--- generated: ce3ed564dcc5
+-- generated: d4efdad96785
 NS.RegisterNamedMob(43234, {
     name = "Stone Trogg Geomancer",
     subtitle = "Stone trogg",
@@ -4244,7 +4162,6 @@ NS.RegisterNamedMob(43234, {
     summary = [=[
         Stone Trogg Geomancers are enemies of the Stonehearth, which can be found in the Fractured Front in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32734,
@@ -4274,7 +4191,7 @@ NS.RegisterNamedMob(43234, {
 -- === END: 43234 ===
 
 -- === ENTRY: 43616 ===
--- generated: 3d43b2226cd7
+-- generated: 57201e4b1dcf
 NS.RegisterNamedMob(43616, {
     name = "Stone Trogg Earthrager",
     subtitle = "Stone trogg",
@@ -4290,7 +4207,6 @@ NS.RegisterNamedMob(43616, {
     summary = [=[
         Stone Trogg Earthragers are stone troggs that can be found at the Pale Roost in Deepholm. They net Shalehide Basilisks so that Stone Trogg Beast Tamers can attempt to tame them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80117,
@@ -4321,7 +4237,7 @@ NS.RegisterNamedMob(43616, {
 -- === END: 43616 ===
 
 -- === ENTRY: 43652 ===
--- generated: d09a91aebcd4
+-- generated: dcf74f5dfd72
 NS.RegisterNamedMob(43652, {
     name = "Stone Trogg Rockmagus",
     subtitle = "Stone trogg",
@@ -4337,7 +4253,6 @@ NS.RegisterNamedMob(43652, {
     summary = [=[
         Stone Trogg Rockmagi are stone troggs that spawn alongside Needlerock Pummellers at the Fractured Front in Deepholm during Close Escort.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79927,
@@ -4363,7 +4278,7 @@ NS.RegisterNamedMob(43652, {
 -- === END: 43652 ===
 
 -- === ENTRY: 42916 ===
--- generated: 99a3d5479687
+-- generated: 105570043fca
 NS.RegisterNamedMob(42916, {
     name = "Twilight Soulreaper",
     subtitle = "Human · Twilight's Hammer",
@@ -4378,7 +4293,6 @@ NS.RegisterNamedMob(42916, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Soulreapers are humans located in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -4408,7 +4322,7 @@ NS.RegisterNamedMob(42916, {
 -- === END: 42916 ===
 
 -- === ENTRY: 44849 ===
--- generated: 570b4b6b1656
+-- generated: 2daa6e0a93eb
 NS.RegisterNamedMob(44849, {
     name = "Twilight Crusher",
     subtitle = "Ogre · Twilight's Hammer",
@@ -4423,7 +4337,6 @@ NS.RegisterNamedMob(44849, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Crushers are Twilight's Hammer ogres located at the Masters' Gate in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63227,
@@ -4451,7 +4364,7 @@ NS.RegisterNamedMob(44849, {
 -- === END: 44849 ===
 
 -- === ENTRY: 44681 ===
--- generated: 985480fc694b
+-- generated: da793dfcc9f1
 NS.RegisterNamedMob(44681, {
     name = "Twilight Heretic",
     subtitle = "Twilight's Hammer",
@@ -4464,7 +4377,6 @@ NS.RegisterNamedMob(44681, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Heretics are dwarves and Forsaken attacking the Temple of Earth in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -4487,7 +4399,7 @@ NS.RegisterNamedMob(44681, {
 -- === END: 44681 ===
 
 -- === ENTRY: 105312 ===
--- generated: 15b1ed7227ff
+-- generated: d10672b975e9
 NS.RegisterNamedMob(105312, {
     name = "Twilight Darkcaller",
     subtitle = "Twilight's Hammer",
@@ -4502,7 +4414,6 @@ NS.RegisterNamedMob(105312, {
     summary = [=[
         Twilight Darkcallers are human and blood elven members of the Twilight's Hammer located at the Twilight Throne and in the Twilight Depths in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183345,
@@ -4523,7 +4434,7 @@ NS.RegisterNamedMob(105312, {
 -- === END: 105312 ===
 
 -- === ENTRY: 105329 ===
--- generated: 7603017c5478
+-- generated: d22b4934b241
 NS.RegisterNamedMob(105329, {
     name = "Twilight Endbringer",
     subtitle = "Twilight's Hammer",
@@ -4538,7 +4449,6 @@ NS.RegisterNamedMob(105329, {
     summary = [=[
         Twilight Endbringers are humans, jungle trolls, blood elves, and orcs located at the Twilight Throne in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213503,
@@ -4558,7 +4468,7 @@ NS.RegisterNamedMob(105329, {
 -- === END: 105329 ===
 
 -- === ENTRY: 44680 ===
--- generated: 26ef5a26c1f8
+-- generated: 2af8b4ebfa08
 NS.RegisterNamedMob(44680, {
     name = "Twilight Defiler",
     subtitle = "Twilight's Hammer",
@@ -4573,7 +4483,6 @@ NS.RegisterNamedMob(44680, {
     summary = [=[
         Twilight Defilers are humans, Forsaken, jungle trolls, and orcs attacking the Temple of Earth in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -4596,7 +4505,7 @@ NS.RegisterNamedMob(44680, {
 -- === END: 44680 ===
 
 -- === ENTRY: 43992 ===
--- generated: c7dead6aae71
+-- generated: ea4fe74edefe
 NS.RegisterNamedMob(43992, {
     name = "Twilight Dragonstalker",
     subtitle = "Human · Twilight's Hammer",
@@ -4613,7 +4522,6 @@ NS.RegisterNamedMob(43992, {
     summary = [=[
         Twilight Dragonstalkers are humans located in Alabaster Shelf in Deepholm. They are channeling magic from Stonescale Drakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -4638,7 +4546,7 @@ NS.RegisterNamedMob(43992, {
 -- === END: 43992 ===
 
 -- === ENTRY: 42885 ===
--- generated: c579b2f7ba5a
+-- generated: 4bc5065f5d2b
 NS.RegisterNamedMob(42885, {
     name = "Twilight Saboteur",
     subtitle = "Human · Twilight's Hammer",
@@ -4654,7 +4562,6 @@ NS.RegisterNamedMob(42885, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Saboteurs are humans located on the Llane's Oath flying above Lorthuna's Gate in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31516,
@@ -4681,7 +4588,7 @@ NS.RegisterNamedMob(42885, {
 -- === END: 42885 ===
 
 -- === ENTRY: 42924 ===
--- generated: 6bb245d483e0
+-- generated: 6a958458106e
 NS.RegisterNamedMob(42924, {
     name = "Twilight Laborer",
     subtitle = "Twilight's Hammer",
@@ -4694,7 +4601,6 @@ NS.RegisterNamedMob(42924, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Laborers are dwarves, orcs, and tauren located in Lorthuna's Gate in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58461,
@@ -4714,7 +4620,7 @@ NS.RegisterNamedMob(42924, {
 -- === END: 42924 ===
 
 -- === ENTRY: 44855 ===
--- generated: 284e49e350ff
+-- generated: df6b6e570ecf
 NS.RegisterNamedMob(44855, {
     name = "Twilight Cryptomancer",
     subtitle = "Twilight's Hammer",
@@ -4727,7 +4633,6 @@ NS.RegisterNamedMob(44855, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Cryptomancers are Twilight's Hammer fire mages located at the Masters' Gate in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79857,
@@ -4764,7 +4669,7 @@ NS.RegisterNamedMob(44855, {
 -- === END: 44855 ===
 
 -- === ENTRY: 42823 ===
--- generated: 6e302ac01919
+-- generated: 0878e2e7db5c
 NS.RegisterNamedMob(42823, {
     name = "Twilight Priestess",
     subtitle = "Twilight's Hammer",
@@ -4777,7 +4682,6 @@ NS.RegisterNamedMob(42823, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Priestesses are blood elves and humans located in Lorthuna's Gate in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16588,
@@ -4823,7 +4727,7 @@ NS.RegisterNamedMob(44039, {
 -- === END: 44039 ===
 
 -- === ENTRY: 43967 ===
--- generated: af8308df430a
+-- generated: 6af41e713e5e
 NS.RegisterNamedMob(43967, {
     name = "Twilight Scalesister",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -4838,7 +4742,6 @@ NS.RegisterNamedMob(43967, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Scalesisters are twilight dragonspawn located at Abyssion's Lair in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86585,
@@ -4858,7 +4761,7 @@ NS.RegisterNamedMob(43967, {
 -- === END: 43967 ===
 
 -- === ENTRY: 43966 ===
--- generated: 2585f0b9b053
+-- generated: 1ae392398bc9
 NS.RegisterNamedMob(43966, {
     name = "Twilight Dragonspawn",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -4873,7 +4776,6 @@ NS.RegisterNamedMob(43966, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Dragonspawn are twilight dragonspawn found at the Twilight Overlook in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86583,
@@ -4893,7 +4795,7 @@ NS.RegisterNamedMob(43966, {
 -- === END: 43966 ===
 
 -- === ENTRY: 42824 ===
--- generated: f508980726ab
+-- generated: 75f6a6f0cc66
 NS.RegisterNamedMob(42824, {
     name = "Twilight Pyremaw",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -4909,7 +4811,6 @@ NS.RegisterNamedMob(42824, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Pyremaws are twilight drakes located at Twilight Precipice in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36513,
@@ -4933,7 +4834,7 @@ NS.RegisterNamedMob(42824, {
 -- === END: 42824 ===
 
 -- === ENTRY: 42917 ===
--- generated: e0f15e50b93f
+-- generated: 106593b431f0
 NS.RegisterNamedMob(42917, {
     name = "Twilight Duskwarden",
     subtitle = "Twilight's Hammer",
@@ -4947,7 +4848,6 @@ NS.RegisterNamedMob(42917, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Duskwardens are orcs and humans located in Lorthuna's Gate in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11977,
@@ -5005,7 +4905,7 @@ NS.RegisterNamedMob(44769, {
 -- === END: 44769 ===
 
 -- === ENTRY: 105802 ===
--- generated: 7dddb01541d5
+-- generated: 0c3b95bf3755
 NS.RegisterNamedMob(105802, {
     name = "Twilight Earthbreaker (Deepholm)",
     subtitle = "Ogre · Twilight's Hammer",
@@ -5022,7 +4922,6 @@ NS.RegisterNamedMob(105802, {
     summary = [=[
         Twilight Earthbreakers are ogres located at the Twilight Throne and in the Twilight Depths in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213509,
@@ -5058,7 +4957,7 @@ NS.RegisterNamedMob(105802, {
 -- === END: 105802 ===
 
 -- === ENTRY: 43367 ===
--- generated: a495668d594b
+-- generated: aa6cb14b5fd8
 NS.RegisterNamedMob(43367, {
     name = "Verlok Grubthumper",
     subtitle = "Stone trogg · Verlok",
@@ -5075,7 +4974,6 @@ NS.RegisterNamedMob(43367, {
     summary = [=[
         Verlok Grubthumpers are stone troggs found throughout the Crimson Expanse and Verlok Stand of Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85867,
@@ -5093,7 +4991,7 @@ NS.RegisterNamedMob(43367, {
 -- === END: 43367 ===
 
 -- === ENTRY: 43368 ===
--- generated: 3bbfc84a8644
+-- generated: f10731f1fc06
 NS.RegisterNamedMob(43368, {
     name = "Verlok Shroomtender",
     subtitle = "Stone trogg · Verlok",
@@ -5110,7 +5008,6 @@ NS.RegisterNamedMob(43368, {
     summary = [=[
         Verlok Shroomtenders are stone troggs found throughout the Crimson Expanse and Verlok Stand of Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83796,
@@ -5133,7 +5030,7 @@ NS.RegisterNamedMob(43368, {
 -- === END: 43368 ===
 
 -- === ENTRY: 43513 ===
--- generated: 84625915ca9c
+-- generated: 2262028db572
 NS.RegisterNamedMob(43513, {
     name = "Verlok Pillartumbler",
     subtitle = "Stone trogg · Verlok",
@@ -5148,7 +5045,6 @@ NS.RegisterNamedMob(43513, {
         { "Status", "Killable" },
     },
     summary = [=[Verlok Pillartumblers are stone troggs located in Verlok Stand in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -5171,7 +5067,7 @@ NS.RegisterNamedMob(43513, {
 -- === END: 43513 ===
 
 -- === ENTRY: 106225 ===
--- generated: 311de2abbe85
+-- generated: c696f3172555
 NS.RegisterNamedMob(106225, {
     name = "Zeryxia",
     subtitle = "Twilight drake · Twilight dragonflight, Twilight's Hammer",
@@ -5193,7 +5089,6 @@ NS.RegisterNamedMob(106225, {
 
         Claiming to have heard the whispers of Sintharia from beyond the grave, she learned of a way to use the power of the void to subjugate the elements to their will. She planned to use this dark magic to rend Azeroth asunder once again. The Earthen Ring, seeking to unite the four Elemental Lords against the Burning Legion, were asked to rid Deepholm of the Twilight's Hammer by Therazane and stop them from controlling her children. The Farseer and Muln Earthfury led the attack on the Twilight Throne in Deepholm, killing Zeryxia's Twilight cultists and discovering her plans. The Earthen Ring shaman delved bellow the Twilight Throne into the Twilight Depths tunnels, they discovered a huge cache of Twilight dragon eggs, the tunnels were filled with young whelps and drakes. The shaman approached the Mistress of Twilight to stop her plans. She revealed herself to be a mature twilight drake, larger and more powerful than those previously encountered. As she dies, she claims the twilight dragonflight shall endure and that she goes to meet her mother on the other side.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213657,
@@ -5226,7 +5121,7 @@ NS.RegisterNamedMob(106225, {
 -- === END: 106225 ===
 
 -- === ENTRY: 105965 ===
--- generated: 6f8058e366a9
+-- generated: 4e8d786cd9a7
 NS.RegisterNamedMob(105965, {
     name = "Wyrmwing Stalker",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -5241,7 +5136,6 @@ NS.RegisterNamedMob(105965, {
         { "Status", "Killable" },
     },
     summary = [=[Wyrmwing Stalkers are twilight drakes located in the Twilight Depths in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213608,
@@ -5260,7 +5154,7 @@ NS.RegisterNamedMob(105965, {
 -- === END: 105965 ===
 
 -- === ENTRY: 50061 ===
--- generated: 8f88abb3e95a
+-- generated: 7e7dc9dcad74
 NS.RegisterNamedMob(50061, {
     name = "Xariona",
     subtitle = "Twilight Dragon · Twilight dragonflight",
@@ -5275,7 +5169,6 @@ NS.RegisterNamedMob(50061, {
         { "Status", "Killable" },
     },
     summary = [=[Xariona is a rare elite twilight dragon found in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93544,
@@ -5304,7 +5197,7 @@ NS.RegisterNamedMob(50061, {
 -- === END: 50061 ===
 
 -- === ENTRY: 42711 ===
--- generated: cef9beb68150
+-- generated: 825d62aa52b2
 NS.RegisterNamedMob(42711, {
     name = "Verlok Basilisk Rider",
     subtitle = "Stone trogg · Verlok",
@@ -5322,7 +5215,6 @@ NS.RegisterNamedMob(42711, {
     summary = [=[
         Verlok Basilisk Riders are stone troggs found riding their Crystal Gorged Basilisks throughout the Crimson Expanse and Verlok Stand of Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81314,
@@ -5345,7 +5237,7 @@ NS.RegisterNamedMob(42711, {
 -- === END: 42711 ===
 
 -- === ENTRY: 44038 ===
--- generated: 27e7552940e2
+-- generated: 221575a30239
 NS.RegisterNamedMob(44038, {
     name = "Young Stone Drake",
     subtitle = "Stone drake",
@@ -5359,7 +5251,6 @@ NS.RegisterNamedMob(44038, {
         { "Status", "Killable" },
     },
     summary = [=[Young Stone Drakes are small stone drakes that spawn while fighting Aeonaxx in Deepholm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11985,

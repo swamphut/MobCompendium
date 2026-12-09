@@ -57,7 +57,7 @@ NS.RegisterNamedMob(153169, {
 -- === END: 153169 ===
 
 -- === ENTRY: 153099 ===
--- generated: 775ce48851dc
+-- generated: ed4d5efa3466
 NS.RegisterNamedMob(153099, {
     name = "Baruk Protector",
     subtitle = "Terracotta warrior · Baruk clan",
@@ -73,7 +73,6 @@ NS.RegisterNamedMob(153099, {
         { "Status", "Killable" },
     },
     summary = [=[Baruk Protectors are terracotta warriors located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309061,
@@ -125,7 +124,7 @@ NS.RegisterNamedMob(153099, {
 -- === END: 153099 ===
 
 -- === ENTRY: 64403 ===
--- generated: 0e3fce77cf5a
+-- generated: 5d04d930cf98
 NS.RegisterNamedMob(64403, {
     name = "Alani",
     subtitle = "Cloud serpent",
@@ -144,7 +143,6 @@ NS.RegisterNamedMob(64403, {
 
         Alani is present during the Assaults in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126188,
@@ -175,7 +173,7 @@ NS.RegisterNamedMob(64403, {
 -- === END: 64403 ===
 
 -- === ENTRY: 63695 ===
--- generated: f6330fb1fdb7
+-- generated: a320f8bf07ca
 NS.RegisterNamedMob(63695, {
     name = "Baolai the Immolator",
     subtitle = "Mogu · Shao-Tien clan",
@@ -190,7 +188,6 @@ NS.RegisterNamedMob(63695, {
         { "Status", "Killable" },
     },
     summary = [=[Baolai the Immolator is a mogu located in the Ruins of Guo-Lai in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125987,
@@ -218,7 +215,7 @@ NS.RegisterNamedMob(63695, {
 -- === END: 63695 ===
 
 -- === ENTRY: 155970 ===
--- generated: 713f71a8e8b3
+-- generated: 5cd9e1fc710c
 NS.RegisterNamedMob(155970, {
     name = "Anima Sentinel",
     subtitle = "Blood golem",
@@ -232,7 +229,6 @@ NS.RegisterNamedMob(155970, {
         { "Status", "Destroyable" },
     },
     summary = [=[Anima Sentinels are blood golems located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308352,
@@ -256,7 +252,7 @@ NS.RegisterNamedMob(155970, {
 -- === END: 155970 ===
 
 -- === ENTRY: 160874 ===
--- generated: 58da42c1bb11
+-- generated: e1560920015d
 NS.RegisterNamedMob(160874, {
     name = "Drone Keeper Ak'thet",
     subtitle = "Mantid",
@@ -270,7 +266,6 @@ NS.RegisterNamedMob(160874, {
         { "Status", "Killable" },
     },
     summary = [=[Drone Keeper Ak'thet is a mantid located in Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313957,
@@ -340,7 +335,7 @@ NS.RegisterNamedMob(50822, {
 -- === END: 50822 ===
 
 -- === ENTRY: 157466 ===
--- generated: adcdb2cbc504
+-- generated: 8c1fbc583e9a
 NS.RegisterNamedMob(157466, {
     name = "Anh-De the Loyal",
     subtitle = "Quilen",
@@ -354,7 +349,6 @@ NS.RegisterNamedMob(157466, {
         { "Status", "Killable" },
     },
     summary = [=[Anh-De the Loyal is a quilen located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308060,
@@ -381,7 +375,7 @@ NS.RegisterNamedMob(157466, {
 -- === END: 157466 ===
 
 -- === ENTRY: 153096 ===
--- generated: 825bfa106956
+-- generated: ce2439db0273
 NS.RegisterNamedMob(153096, {
     name = "Animated Warden",
     subtitle = "Quilen",
@@ -395,7 +389,6 @@ NS.RegisterNamedMob(153096, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Wardens are quilen located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309801,
@@ -422,7 +415,7 @@ NS.RegisterNamedMob(153096, {
 -- === END: 153096 ===
 
 -- === ENTRY: 157924 ===
--- generated: 1b91836b70d3
+-- generated: a546987bba62
 NS.RegisterNamedMob(157924, {
     name = "Anima Globule",
     subtitle = "Ooze",
@@ -437,7 +430,6 @@ NS.RegisterNamedMob(157924, {
         { "Status", "Killable" },
     },
     summary = [=[Anima Globules are oozelings located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308388,
@@ -462,7 +454,7 @@ NS.RegisterNamedMob(157924, {
 -- === END: 157924 ===
 
 -- === ENTRY: 58459 ===
--- generated: a14a505912f6
+-- generated: 91b0cf1d074e
 NS.RegisterNamedMob(58459, {
     name = "Ashweb Weaver",
     subtitle = "Bone spider",
@@ -477,7 +469,6 @@ NS.RegisterNamedMob(58459, {
         { "Status", "Killable" },
     },
     summary = [=[Ashweb Weavers are bone spiders located in the Ruins of Guo-Lai in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126475,
@@ -525,7 +516,7 @@ NS.RegisterNamedMob(58568, {
 -- === END: 58568 ===
 
 -- === ENTRY: 155948 ===
--- generated: efb694848424
+-- generated: fbc5efa93e70
 NS.RegisterNamedMob(155948, {
     name = "Anima Construct",
     subtitle = "Blood golem",
@@ -540,7 +531,6 @@ NS.RegisterNamedMob(155948, {
         { "Status", "Killable" },
     },
     summary = [=[Anima Constructs are blood golems located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308352,
@@ -574,7 +564,7 @@ NS.RegisterNamedMob(155948, {
 -- === END: 155948 ===
 
 -- === ENTRY: 58949 ===
--- generated: 6f6d8c674a09
+-- generated: 834e89aff783
 NS.RegisterNamedMob(58949, {
     name = "Bai-Jin the Butcher",
     subtitle = "Mogu · Shao-Tien",
@@ -589,7 +579,6 @@ NS.RegisterNamedMob(58949, {
         { "Status", "Killable" },
     },
     summary = [=[Bai-Jin the Butcher is a rare mogu found at the Five Sisters in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 112930,
@@ -643,7 +632,7 @@ NS.RegisterNamedMob(58671, {
 -- === END: 58671 ===
 
 -- === ENTRY: 58778 ===
--- generated: 2eec300f7e11
+-- generated: abe41cb736d0
 NS.RegisterNamedMob(58778, {
     name = "Aetha",
     subtitle = "Air spirit",
@@ -657,7 +646,6 @@ NS.RegisterNamedMob(58778, {
         { "Status", "Killable" },
     },
     summary = [=[Aetha is an air spirit located in Mistfall Village in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126015,
@@ -682,7 +670,7 @@ NS.RegisterNamedMob(58778, {
 -- === END: 58778 ===
 
 -- === ENTRY: 58475 ===
--- generated: ab713a430266
+-- generated: 3790d883464e
 NS.RegisterNamedMob(58475, {
     name = "Ashweb Piercer",
     subtitle = "Bone spider",
@@ -696,7 +684,6 @@ NS.RegisterNamedMob(58475, {
         { "Status", "Killable" },
     },
     summary = [=[Ashweb Piercers are bone spiders located in the Ruins of Guo-Lai in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126463,
@@ -714,7 +701,7 @@ NS.RegisterNamedMob(58475, {
 -- === END: 58475 ===
 
 -- === ENTRY: 58448 ===
--- generated: fcd186ead465
+-- generated: a2d513923a79
 NS.RegisterNamedMob(58448, {
     name = "Black Bengal Goat",
     subtitle = "Goat",
@@ -729,7 +716,6 @@ NS.RegisterNamedMob(58448, {
         { "Status", "Killable" },
     },
     summary = [=[Black Bengal Goats are goats located throughout the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115848,
@@ -747,7 +733,7 @@ NS.RegisterNamedMob(58448, {
 -- === END: 58448 ===
 
 -- === ENTRY: 157183 ===
--- generated: 28ffcb274f32
+-- generated: 35100902ee4c
 NS.RegisterNamedMob(157183, {
     name = "Coagulated Anima",
     subtitle = "Ooze",
@@ -763,7 +749,6 @@ NS.RegisterNamedMob(157183, {
     summary = [=[
         Coagulated Anima is an ooze made from anima located at the Setting Sun Garrison in the Vale of Eternal Blossoms during the Black Empire Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313931,
@@ -824,7 +809,7 @@ NS.RegisterNamedMob(161382, {
 -- === END: 161382 ===
 
 -- === ENTRY: 58474 ===
--- generated: c62e407b94dc
+-- generated: 1f039ee44ea5
 NS.RegisterNamedMob(58474, {
     name = "Bloodtip",
     subtitle = "Bone spider",
@@ -838,7 +823,6 @@ NS.RegisterNamedMob(58474, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodtip is a bone spider located in Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126669,
@@ -866,7 +850,7 @@ NS.RegisterNamedMob(58474, {
 -- === END: 58474 ===
 
 -- === ENTRY: 64762 ===
--- generated: b6add95ca59e
+-- generated: 81f5ebdb26b8
 NS.RegisterNamedMob(64762, {
     name = "Bloodtip Swarmer",
     subtitle = "Bone spider",
@@ -880,7 +864,6 @@ NS.RegisterNamedMob(64762, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodtip Swarmers are bone spiders found alongside Bloodtip in Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126636,
@@ -916,7 +899,7 @@ NS.RegisterNamedMob(50951, {
 -- === END: 50951 ===
 
 -- === ENTRY: 160878 ===
--- generated: d6f0c3d8cb06
+-- generated: 5c7972d115dd
 NS.RegisterNamedMob(160878, {
     name = "Buh'gzaki the Blasphemous",
     subtitle = "Mantid · Vil'thik",
@@ -933,7 +916,6 @@ NS.RegisterNamedMob(160878, {
     summary = [=[
         Buh'gzaki the Blasphemous is a mantid located at the Gate of the Setting Sun in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314367,
@@ -994,7 +976,7 @@ NS.RegisterNamedMob(64706, {
 -- === END: 64706 ===
 
 -- === ENTRY: 163704 ===
--- generated: f55b69163848
+-- generated: 894d768e17e2
 NS.RegisterNamedMob(163704, {
     name = "Deephive Voidsinger",
     subtitle = "Mantid · Deephive",
@@ -1009,7 +991,6 @@ NS.RegisterNamedMob(163704, {
         { "Status", "Killable" },
     },
     summary = [=[Deephive Voidsingers are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316216,
@@ -1037,7 +1018,7 @@ NS.RegisterNamedMob(163704, {
 -- === END: 163704 ===
 
 -- === ENTRY: 63045 ===
--- generated: d30001092f34
+-- generated: 598c3b0155f9
 NS.RegisterNamedMob(63045, {
     name = "Dominated Scalelord",
     subtitle = "Saurok · Paleblade tribe",
@@ -1054,7 +1035,6 @@ NS.RegisterNamedMob(63045, {
     summary = [=[
         Dominated Scalelords appear alongside General Temuja in the Summer Fields of the Vale of Eternal Blossoms. It is likely the unnamed leader of the Paleblade tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126184,
@@ -1072,7 +1052,7 @@ NS.RegisterNamedMob(63045, {
 -- === END: 63045 ===
 
 -- === ENTRY: 153171 ===
--- generated: 4449daf889d8
+-- generated: ed56bb3e5a03
 NS.RegisterNamedMob(153171, {
     name = "Depths Monstrosity",
     subtitle = "Water elemental",
@@ -1086,7 +1066,6 @@ NS.RegisterNamedMob(153171, {
         { "Status", "Killable" },
     },
     summary = [=[Depths Monstrosity is a water elemental located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313173,
@@ -1125,7 +1104,7 @@ NS.RegisterNamedMob(153171, {
 -- === END: 153171 ===
 
 -- === ENTRY: 58768 ===
--- generated: 7ac30d74c52d
+-- generated: 31bc8b3c8a6d
 NS.RegisterNamedMob(58768, {
     name = "Cracklefang",
     subtitle = "Storm worg",
@@ -1143,7 +1122,6 @@ NS.RegisterNamedMob(58768, {
 
         The remains of the worg have seemingly been reanimated as Sanguifang by the mogu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126032,
@@ -1161,7 +1139,7 @@ NS.RegisterNamedMob(58768, {
 -- === END: 58768 ===
 
 -- === ENTRY: 153179 ===
--- generated: 9c2aee3fedb2
+-- generated: 3f69b2382f96
 NS.RegisterNamedMob(153179, {
     name = "Drowned Adherent",
     subtitle = "K'thir · Black Empire",
@@ -1178,7 +1156,6 @@ NS.RegisterNamedMob(153179, {
     summary = [=[
         Drowned Adherents are k'thir located in Mogu'shan Palace in the Vale of Eternal Blossoms during the Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -1230,7 +1207,7 @@ NS.RegisterNamedMob(153179, {
 -- === END: 153179 ===
 
 -- === ENTRY: 154200 ===
--- generated: a0007590fcec
+-- generated: e79e72bdba7a
 NS.RegisterNamedMob(154200, {
     name = "Depthsborn Binder",
     subtitle = "N'raqi · Black Empire",
@@ -1246,7 +1223,6 @@ NS.RegisterNamedMob(154200, {
         { "Status", "Killable" },
     },
     summary = [=[Depthsborn Binders are n'raqi located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317503,
@@ -1288,7 +1264,7 @@ NS.RegisterNamedMob(154200, {
 -- === END: 154200 ===
 
 -- === ENTRY: 58411 ===
--- generated: 9c90f6405a75
+-- generated: 3923bd3215f7
 NS.RegisterNamedMob(58411, {
     name = "Docile Porcupine",
     subtitle = "Porcupine",
@@ -1302,7 +1278,6 @@ NS.RegisterNamedMob(58411, {
         { "Status", "Killable" },
     },
     summary = [=[Docile Porcupines are porcupines located throughout the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 113967,
@@ -1391,7 +1366,7 @@ NS.RegisterNamedMob(153956, {
 -- === END: 153956 ===
 
 -- === ENTRY: 153106 ===
--- generated: 308b04490728
+-- generated: 16d680817098
 NS.RegisterNamedMob(153106, {
     name = "Dokani Bloodshaper",
     subtitle = "Mogu · Dokani clan",
@@ -1407,7 +1382,6 @@ NS.RegisterNamedMob(153106, {
         { "Status", "Killable" },
     },
     summary = [=[Dokani Bloodshapers are mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309768,
@@ -1468,7 +1442,7 @@ NS.RegisterNamedMob(153106, {
 -- === END: 153106 ===
 
 -- === ENTRY: 155959 ===
--- generated: b4f1b2ff3321
+-- generated: d18d8d3314f8
 NS.RegisterNamedMob(155959, {
     name = "Deathbound Servant",
     subtitle = "Skeleton",
@@ -1485,7 +1459,6 @@ NS.RegisterNamedMob(155959, {
     summary = [=[
         Deathbound Servants are skeletons accompanying Dokani Bloodshapers in the Tu Shen Burial Ground in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308358,
@@ -1503,7 +1476,7 @@ NS.RegisterNamedMob(155959, {
 -- === END: 155959 ===
 
 -- === ENTRY: 153915 ===
--- generated: 8b175b1738f4
+-- generated: cb4f7ddbbafa
 NS.RegisterNamedMob(153915, {
     name = "Drifting Monstrosity",
     subtitle = "Eyeball jellyfish · Black Empire",
@@ -1520,7 +1493,6 @@ NS.RegisterNamedMob(153915, {
     summary = [=[
         Drifting Monstrosities are eyeball jellyfish located in a pool in the Summer Fields in the Vale of Eternal Blossoms during the Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -1552,7 +1524,7 @@ NS.RegisterNamedMob(153915, {
 -- === END: 153915 ===
 
 -- === ENTRY: 153107 ===
--- generated: 169678bf4a77
+-- generated: ced093b8e4c3
 NS.RegisterNamedMob(153107, {
     name = "Dokani Shadewalker",
     subtitle = "Mogu · Dokani clan",
@@ -1567,7 +1539,6 @@ NS.RegisterNamedMob(153107, {
         { "Status", "Killable" },
     },
     summary = [=[Dokani Shadewalkers are mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309768,
@@ -1621,7 +1592,7 @@ NS.RegisterNamedMob(153107, {
 -- === END: 153107 ===
 
 -- === ENTRY: 157287 ===
--- generated: b64fb46a305a
+-- generated: 9b0c683aa8cd
 NS.RegisterNamedMob(157287, {
     name = "Dokani Obliterator",
     subtitle = "Blood golem · Dokani clan",
@@ -1636,7 +1607,6 @@ NS.RegisterNamedMob(157287, {
         { "Status", "Killable" },
     },
     summary = [=[Dokani Obliterator is a blood golem located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307327,
@@ -1712,7 +1682,7 @@ NS.RegisterNamedMob(163705, {
 -- === END: 163705 ===
 
 -- === ENTRY: 160825 ===
--- generated: f9d8369a110b
+-- generated: 01294af895aa
 NS.RegisterNamedMob(160825, {
     name = "Amber-Shaper Esh'ri",
     subtitle = "Mantid",
@@ -1726,7 +1696,6 @@ NS.RegisterNamedMob(160825, {
         { "Status", "Killable" },
     },
     summary = [=[Amber-Shaper Esh'ri is a mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312257,
@@ -1795,7 +1764,7 @@ NS.RegisterNamedMob(160931, {
 -- === END: 160931 ===
 
 -- === ENTRY: 160876 ===
--- generated: 55f0eca01fe6
+-- generated: ab2023832c95
 NS.RegisterNamedMob(160876, {
     name = "Enraged Amber Elemental",
     subtitle = "Unbound fire elemental",
@@ -1809,7 +1778,6 @@ NS.RegisterNamedMob(160876, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Amber Elemental is an unbound fire elemental located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313630,
@@ -1846,7 +1814,7 @@ NS.RegisterNamedMob(160876, {
 -- === END: 160876 ===
 
 -- === ENTRY: 157267 ===
--- generated: fd3809decc49
+-- generated: 72ea30fde930
 NS.RegisterNamedMob(157267, {
     name = "Escaped Mutation",
     subtitle = "Fleshbeast · Black Empire",
@@ -1861,7 +1829,6 @@ NS.RegisterNamedMob(157267, {
         { "Status", "Killable" },
     },
     summary = [=[Escaped Mutation is a fleshbeast located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310127,
@@ -1920,7 +1887,7 @@ NS.RegisterNamedMob(157267, {
 -- === END: 157267 ===
 
 -- === ENTRY: 153904 ===
--- generated: be4289415aad
+-- generated: 3d6dcf755a7a
 NS.RegisterNamedMob(153904, {
     name = "Faceless Tormentor",
     subtitle = "N'raqi · Black Empire",
@@ -1937,7 +1904,6 @@ NS.RegisterNamedMob(153904, {
     summary = [=[
         Faceless Tormentors are n'raqi located throughout the Vale of Eternal Blossoms during the Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314107,
@@ -1997,7 +1963,7 @@ NS.RegisterNamedMob(58454, {
 -- === END: 58454 ===
 
 -- === ENTRY: 62881 ===
--- generated: 480d908e7f8a
+-- generated: a7c28c3317cc
 NS.RegisterNamedMob(62881, {
     name = "Gaohun the Soul-Severer",
     subtitle = "Mogu · Shao-Tien clan",
@@ -2014,7 +1980,6 @@ NS.RegisterNamedMob(62881, {
     summary = [=[
         Gaohun the Soul-Severer is a mogu located in the Guo-Lai Halls in the Vale of Eternal Blossoms. He is holding a Golden Lotus Guard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126420,
@@ -2042,7 +2007,7 @@ NS.RegisterNamedMob(62881, {
 -- === END: 62881 ===
 
 -- === ENTRY: 62880 ===
--- generated: a512f31a6a15
+-- generated: e707b245cbaa
 NS.RegisterNamedMob(62880, {
     name = "Gochao the Ironfist",
     subtitle = "Mogu · Shao-Tien clan",
@@ -2057,7 +2022,6 @@ NS.RegisterNamedMob(62880, {
         { "Status", "Killable" },
     },
     summary = [=[Gochao the Ironfist is a mogu located at Ruins Rise in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126307,
@@ -2090,7 +2054,7 @@ NS.RegisterNamedMob(62880, {
 -- === END: 62880 ===
 
 -- === ENTRY: 59157 ===
--- generated: ea88f2008478
+-- generated: 1f9891e85456
 NS.RegisterNamedMob(59157, {
     name = "Granite Quilen",
     subtitle = "Quilen",
@@ -2104,7 +2068,6 @@ NS.RegisterNamedMob(59157, {
         { "Status", "Killable" },
     },
     summary = [=[Granite Quilen are quilen located at the Emperor's Approach in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126880,
@@ -2127,7 +2090,7 @@ NS.RegisterNamedMob(59157, {
 -- === END: 59157 ===
 
 -- === ENTRY: 153903 ===
--- generated: bf94a8965918
+-- generated: 8f7924d0cfb5
 NS.RegisterNamedMob(153903, {
     name = "Faceless Conqueror",
     subtitle = "N'raqi · Black Empire",
@@ -2144,7 +2107,6 @@ NS.RegisterNamedMob(153903, {
     summary = [=[
         Faceless Conquerors are n'raqi located throughout the Vale of Eternal Blossoms during the Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276268,
@@ -2193,7 +2155,7 @@ NS.RegisterNamedMob(153903, {
 -- === END: 153903 ===
 
 -- === ENTRY: 153347 ===
--- generated: 4014e9a4382c
+-- generated: 2a44a2ee6f42
 NS.RegisterNamedMob(153347, {
     name = "Eye of the Corruptor (floating eyeball)",
     subtitle = "Eye · Black Empire",
@@ -2210,7 +2172,6 @@ NS.RegisterNamedMob(153347, {
     summary = [=[
         Eye of the Corruptor are eyes located throughout the Vale of Eternal Blossoms during the Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297879,
@@ -2252,7 +2213,7 @@ NS.RegisterNamedMob(65205, {
 -- === END: 65205 ===
 
 -- === ENTRY: 156271 ===
--- generated: 9c93c18c83d4
+-- generated: 52ab40acae30
 NS.RegisterNamedMob(156271, {
     name = "Guardian of the Vault",
     subtitle = "Quilen",
@@ -2266,7 +2227,6 @@ NS.RegisterNamedMob(156271, {
         { "Status", "Killable" },
     },
     summary = [=[Guardians of the Vault are quilen located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309708,
@@ -2318,7 +2278,7 @@ NS.RegisterNamedMob(64686, {
 -- === END: 64686 ===
 
 -- === ENTRY: 153908 ===
--- generated: ef174205acf2
+-- generated: ce6eec2a4275
 NS.RegisterNamedMob(153908, {
     name = "Eye of the Empire",
     subtitle = "Eye stalk · Black Empire",
@@ -2336,7 +2296,6 @@ NS.RegisterNamedMob(153908, {
     summary = [=[
         Eyes of the Empire are eye stalks surrounded by smaller tentacles found in the Vale of Eternal Blossoms during Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -2396,7 +2355,7 @@ NS.RegisterNamedMob(156535, {
 -- === END: 156535 ===
 
 -- === ENTRY: 156289 ===
--- generated: 249304a08630
+-- generated: 40293499f158
 NS.RegisterNamedMob(156289, {
     name = "Empowered War Wagon",
     subtitle = "War wagon",
@@ -2413,7 +2372,6 @@ NS.RegisterNamedMob(156289, {
     summary = [=[
         Empowered War Wagons are war wagons found at the Gate of the Setting Sun in the Vale of Eternal Blossoms during mantid assaults when Empowered War Wagon (quest) is up. They can not be damaged normally. In order to destroy them, Shadow-Pan Munitions have to be picked up and placed near them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305141,
@@ -2431,7 +2389,7 @@ NS.RegisterNamedMob(156289, {
 -- === END: 156289 ===
 
 -- === ENTRY: 160930 ===
--- generated: d034c4195694
+-- generated: dbc1f0f1ad4a
 NS.RegisterNamedMob(160930, {
     name = "Infused Amber Ooze",
     subtitle = "Ooze",
@@ -2447,7 +2405,6 @@ NS.RegisterNamedMob(160930, {
     summary = [=[
         Infused Amber Ooze is an oozeling of amber located in Setting Sun Garrison in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313936,
@@ -2493,7 +2450,7 @@ NS.RegisterNamedMob(160930, {
 -- === END: 160930 ===
 
 -- === ENTRY: 157341 ===
--- generated: e4eefc1e3a6a
+-- generated: ae858284ea3c
 NS.RegisterNamedMob(157341, {
     name = "Haofeng",
     subtitle = "Cloud serpent",
@@ -2507,7 +2464,6 @@ NS.RegisterNamedMob(157341, {
         { "Status", "Killable" },
     },
     summary = [=[Haofeng is a cloud serpent located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308335,
@@ -2532,7 +2488,7 @@ NS.RegisterNamedMob(157341, {
 -- === END: 157341 ===
 
 -- === ENTRY: 50749 ===
--- generated: 019ff11b4cd9
+-- generated: 5921d30f6d9e
 NS.RegisterNamedMob(50749, {
     name = "Kal'tik the Blight",
     subtitle = "Mantid · Krik'thik",
@@ -2550,7 +2506,6 @@ NS.RegisterNamedMob(50749, {
     summary = [=[
         Kal'tik the Blight is a rare mantid found north-west of the Setting Sun Garrison in the Vale of Eternal Blossoms. Kal'tik is a pandarian champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314078,
@@ -2600,7 +2555,7 @@ NS.RegisterNamedMob(50749, {
 -- === END: 50749 ===
 
 -- === ENTRY: 63691 ===
--- generated: 39efb5c4e67f
+-- generated: 4480172cb427
 NS.RegisterNamedMob(63691, {
     name = "Huo-Shuang",
     subtitle = "Mogu · Shao-Tien clan",
@@ -2615,7 +2570,6 @@ NS.RegisterNamedMob(63691, {
         { "Status", "Killable" },
     },
     summary = [=[Huo-Shuang is a mogu located in the Hall of the Serpent in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126556,
@@ -2700,7 +2654,7 @@ NS.RegisterNamedMob(66263, {
 -- === END: 66263 ===
 
 -- === ENTRY: 157291 ===
--- generated: f286ab15008d
+-- generated: c72789dad68c
 NS.RegisterNamedMob(157291, {
     name = "Spymaster Hul'ach",
     subtitle = "Mogu · Zan-Tien clan",
@@ -2715,7 +2669,6 @@ NS.RegisterNamedMob(157291, {
         { "Status", "Killable" },
     },
     summary = [=[Spymaster Hul'ach is a mogu located in the Ruins of Guo-Lai in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306873,
@@ -2749,7 +2702,7 @@ NS.RegisterNamedMob(157291, {
 -- === END: 157291 ===
 
 -- === ENTRY: 65169 ===
--- generated: e3e1a8aae72f
+-- generated: 42126e770b9e
 NS.RegisterNamedMob(65169, {
     name = "Jade Colossus",
     subtitle = "Terracotta warrior",
@@ -2764,7 +2717,6 @@ NS.RegisterNamedMob(65169, {
         { "Status", "Killable" },
     },
     summary = [=[Jade Colossi are terracotta warriors found in the Guo-Lai Vault in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127422,
@@ -2794,7 +2746,7 @@ NS.RegisterNamedMob(65169, {
 -- === END: 65169 ===
 
 -- === ENTRY: 157266 ===
--- generated: 251f001fb0c7
+-- generated: 11937f0665ab
 NS.RegisterNamedMob(157266, {
     name = "Kilxl the Gaping Maw",
     subtitle = "Serpent of N'Zoth · Black Empire",
@@ -2809,7 +2761,6 @@ NS.RegisterNamedMob(157266, {
         { "Status", "Killable" },
     },
     summary = [=[Kilxl the Gaping Maw is a serpent of N'Zoth located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310236,
@@ -2836,7 +2787,7 @@ NS.RegisterNamedMob(157266, {
 -- === END: 157266 ===
 
 -- === ENTRY: 160968 ===
--- generated: 305dc23fb03a
+-- generated: 998745c5c79f
 NS.RegisterNamedMob(160968, {
     name = "Jade Colossus (rare elite)",
     subtitle = "Terracotta warrior",
@@ -2852,7 +2803,6 @@ NS.RegisterNamedMob(160968, {
     summary = [=[
         Jade Colossus is a terracotta warrior located within the Hall of Statues in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -2921,7 +2871,7 @@ NS.RegisterNamedMob(50349, {
 -- === END: 50349 ===
 
 -- === ENTRY: 50958 ===
--- generated: 058c493d4c1d
+-- generated: c50658c43711
 NS.RegisterNamedMob(50958, {
     name = "Kalan'ii",
     subtitle = "Deepsea crab",
@@ -2939,7 +2889,6 @@ NS.RegisterNamedMob(50958, {
 
         Although Kalan'ii is an elite, it has no drops of note and has a short (roughly five-minute) respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79175,
@@ -2958,7 +2907,7 @@ NS.RegisterNamedMob(50958, {
 -- === END: 50958 ===
 
 -- === ENTRY: 157985 ===
--- generated: d87247c98653
+-- generated: 91bf91dc6ef3
 NS.RegisterNamedMob(157985, {
     name = "Commander I'juk",
     subtitle = "Mantid · Zara'thik",
@@ -2973,7 +2922,6 @@ NS.RegisterNamedMob(157985, {
         { "Status", "Killable" },
     },
     summary = [=[Commander I'juk is a mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276878,
@@ -3013,7 +2961,7 @@ NS.RegisterNamedMob(157985, {
 -- === END: 157985 ===
 
 -- === ENTRY: 157171 ===
--- generated: 003fd4508b7f
+-- generated: 5c709240d4ed
 NS.RegisterNamedMob(157171, {
     name = "Heixi the Stonelord",
     subtitle = "Mogu · Baruk clan",
@@ -3028,7 +2976,6 @@ NS.RegisterNamedMob(157171, {
         { "Status", "Killable" },
     },
     summary = [=[Heixi the Stonelord is a mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308886,
@@ -3075,7 +3022,7 @@ NS.RegisterNamedMob(157171, {
 -- === END: 157171 ===
 
 -- === ENTRY: 157290 ===
--- generated: 07efd50c39f9
+-- generated: 81df8421a493
 NS.RegisterNamedMob(157290, {
     name = "Jade Watcher",
     subtitle = "Quilen",
@@ -3089,7 +3036,6 @@ NS.RegisterNamedMob(157290, {
         { "Status", "Killable" },
     },
     summary = [=[Jade Watcher is a quilen located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309807,
@@ -3114,7 +3060,7 @@ NS.RegisterNamedMob(157290, {
 -- === END: 157290 ===
 
 -- === ENTRY: 157947 ===
--- generated: 7e3ed1bbced4
+-- generated: 153301518df5
 NS.RegisterNamedMob(157947, {
     name = "Klaxxi Amber-Guard",
     subtitle = "Mantid · Klaxxi",
@@ -3129,7 +3075,6 @@ NS.RegisterNamedMob(157947, {
         { "Status", "Killable" },
     },
     summary = [=[Klaxxi Amber-Guards are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309659,
@@ -3164,7 +3109,7 @@ NS.RegisterNamedMob(157947, {
 -- === END: 157947 ===
 
 -- === ENTRY: 157153 ===
--- generated: 4ba74b1b0ed0
+-- generated: 4f3b5512f06d
 NS.RegisterNamedMob(157153, {
     name = "Ha-Li",
     subtitle = "Teroclaw",
@@ -3180,7 +3125,6 @@ NS.RegisterNamedMob(157153, {
     summary = [=[
         Ha-Li is a teroclaw flying above the Ruins of Guo-Lai in the level 50 version of Vale of Eternal Blossoms, unlocked from the Black Empire Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311132,
@@ -3220,7 +3164,7 @@ NS.RegisterNamedMob(157153, {
 -- === END: 157153 ===
 
 -- === ENTRY: 160810 ===
--- generated: 899f0905ec5f
+-- generated: 6e2eaffafa17
 NS.RegisterNamedMob(160810, {
     name = "Harbinger Il'koxik",
     subtitle = "Mantid · Vil'thik",
@@ -3235,7 +3179,6 @@ NS.RegisterNamedMob(160810, {
         { "Status", "Killable" },
     },
     summary = [=[Harbinger Il'koxik is a mantid located in Winterbough Glade in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313675,
@@ -3275,7 +3218,7 @@ NS.RegisterNamedMob(160810, {
 -- === END: 160810 ===
 
 -- === ENTRY: 153241 ===
--- generated: fc04bc453c2d
+-- generated: 14426a416f8c
 NS.RegisterNamedMob(153241, {
     name = "Hovok",
     subtitle = "Kunchong",
@@ -3291,7 +3234,6 @@ NS.RegisterNamedMob(153241, {
     summary = [=[
         Hovok is a kunchong located in the Setting Sun Garrison in the Vale of Eternal Blossoms. It is being empowered by Mending Ambers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307345,
@@ -3309,7 +3251,7 @@ NS.RegisterNamedMob(153241, {
 -- === END: 153241 ===
 
 -- === ENTRY: 65170 ===
--- generated: 4cc134c91115
+-- generated: a9fb23f2e5e0
 NS.RegisterNamedMob(65170, {
     name = "Jade Warrior",
     subtitle = "Terracotta warrior",
@@ -3326,7 +3268,6 @@ NS.RegisterNamedMob(65170, {
     summary = [=[
         Jade Warriors are terracotta warriors found at the Hall of Statues and Guo-Lai Vault inside the Guo-Lai Halls in the Vale of Eternal Blossoms. They are inactive at first, but will active upon getting close to them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126235,
@@ -3351,7 +3292,7 @@ NS.RegisterNamedMob(65170, {
 -- === END: 65170 ===
 
 -- === ENTRY: 161672 ===
--- generated: 0766020f172b
+-- generated: a683af6edef8
 NS.RegisterNamedMob(161672, {
     name = "Kri'vin",
     subtitle = "Kunchong",
@@ -3367,7 +3308,6 @@ NS.RegisterNamedMob(161672, {
     summary = [=[
         Kri'vin is a kunchong located where Jin Yang Road meets the Gate of the Setting Sun in Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315761,
@@ -3397,7 +3337,7 @@ NS.RegisterNamedMob(161672, {
 -- === END: 161672 ===
 
 -- === ENTRY: 161150 ===
--- generated: d9843d76fe95
+-- generated: 2a0ac729afb0
 NS.RegisterNamedMob(161150, {
     name = "Lesser Amber Elemental",
     subtitle = "Unbound fire elemental",
@@ -3413,7 +3353,6 @@ NS.RegisterNamedMob(161150, {
     summary = [=[
         Lesser Amber Elementals are unbound fire elementals summoned by Amber-Shaper Esh'ri in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313680,
@@ -3427,7 +3366,7 @@ NS.RegisterNamedMob(161150, {
 -- === END: 161150 ===
 
 -- === ENTRY: 153274 ===
--- generated: 836d566c8714
+-- generated: c129c127ddd5
 NS.RegisterNamedMob(153274, {
     name = "Kunchong Hatchling (Vale of Eternal Blossoms)",
     subtitle = "Kunchong",
@@ -3442,7 +3381,6 @@ NS.RegisterNamedMob(153274, {
         { "Status", "Killable" },
     },
     summary = [=[Kunchong Hatchlings are kunchong located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312320,
@@ -3462,7 +3400,7 @@ NS.RegisterNamedMob(153274, {
 -- === END: 153274 ===
 
 -- === ENTRY: 63978 ===
--- generated: da9959e51c72
+-- generated: bb608444ba97
 NS.RegisterNamedMob(63978, {
     name = "Kri'chon",
     subtitle = "Amber scorpion",
@@ -3478,7 +3416,6 @@ NS.RegisterNamedMob(63978, {
     summary = [=[
         Kri'chon is an amber scorpion located at the Gate of the Setting Sun in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127601,
@@ -3528,7 +3465,7 @@ NS.RegisterNamedMob(63974, {
 -- === END: 63974 ===
 
 -- === ENTRY: 153278 ===
--- generated: a3744c91cbec
+-- generated: 26d1930857af
 NS.RegisterNamedMob(153278, {
     name = "Kunchong Destroyer",
     subtitle = "Kunchong",
@@ -3542,7 +3479,6 @@ NS.RegisterNamedMob(153278, {
         { "Status", "Killable" },
     },
     summary = [=[Kunchong Destroyers are kunchong located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312243,
@@ -3576,7 +3512,7 @@ NS.RegisterNamedMob(153278, {
 -- === END: 153278 ===
 
 -- === ENTRY: 160625 ===
--- generated: 9a88edbfc4e8
+-- generated: 579c0a504825
 NS.RegisterNamedMob(160625, {
     name = "Maddening Bile",
     subtitle = "Ooze · Black Empire",
@@ -3593,7 +3529,6 @@ NS.RegisterNamedMob(160625, {
     summary = [=[
         Maddening Bile are oozelings located in the Digestion Chamber in the Vale of Eternal Blossoms during the Assault in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314121,
@@ -3625,7 +3560,7 @@ NS.RegisterNamedMob(160625, {
 -- === END: 160625 ===
 
 -- === ENTRY: 58817 ===
--- generated: 9530019f58f3
+-- generated: 3f828881f7b7
 NS.RegisterNamedMob(58817, {
     name = "Spirit of Lao-Fe",
     subtitle = "Mogu",
@@ -3641,7 +3576,6 @@ NS.RegisterNamedMob(58817, {
     summary = [=[
         Lao-Fe the Slavebinder was the last emperor of the mogu empire, killed at the end of the Pandaren Revolution in the Vale of Eternal Blossoms. The Spirit of Lao-Fe, along with the spirits of pandaren rebels and his mogu army, haunt the Tu Shen Burial Ground overlooking Mistfall Village to this day.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126471,
@@ -3678,7 +3612,7 @@ NS.RegisterNamedMob(58817, {
 -- === END: 58817 ===
 
 -- === ENTRY: 157942 ===
--- generated: df6ee10e291f
+-- generated: c70ef0a7f024
 NS.RegisterNamedMob(157942, {
     name = "Klaxxi Wakener",
     subtitle = "Mantid · Klaxxi",
@@ -3693,7 +3627,6 @@ NS.RegisterNamedMob(157942, {
         { "Status", "Killable" },
     },
     summary = [=[Klaxxi Wakeners are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312243,
@@ -3721,7 +3654,7 @@ NS.RegisterNamedMob(157942, {
 -- === END: 157942 ===
 
 -- === ENTRY: 157959 ===
--- generated: 5d32be71c92d
+-- generated: a9783ea7ffa5
 NS.RegisterNamedMob(157959, {
     name = "Klaxxi Amberseeker",
     subtitle = "Mantid · Klaxxi",
@@ -3736,7 +3669,6 @@ NS.RegisterNamedMob(157959, {
         { "Status", "Killable" },
     },
     summary = [=[Klaxxi Amberseekers are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312095,
@@ -3761,7 +3693,7 @@ NS.RegisterNamedMob(157959, {
 -- === END: 157959 ===
 
 -- === ENTRY: 160872 ===
--- generated: f8c989666c86
+-- generated: e0c173bbcd0f
 NS.RegisterNamedMob(160872, {
     name = "Destroyer Krox'tazar",
     subtitle = "Kunchong",
@@ -3775,7 +3707,6 @@ NS.RegisterNamedMob(160872, {
         { "Status", "Killable" },
     },
     summary = [=[Destroyer Krox'tazar is a kunchong located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313985,
@@ -3824,7 +3755,7 @@ NS.RegisterNamedMob(160872, {
 -- === END: 160872 ===
 
 -- === ENTRY: 160867 ===
--- generated: 27875684ed9c
+-- generated: 9943e8072153
 NS.RegisterNamedMob(160867, {
     name = "Kzit'kovok",
     subtitle = "Amber scorpion",
@@ -3840,7 +3771,6 @@ NS.RegisterNamedMob(160867, {
     summary = [=[
         Kzit'kovok is an amber scorpion that wanders primarily around the Ruins of Guo-Lai in the Vale of Eternal Blossoms. It only spawns during Assault: The Endless Swarm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314331,
@@ -3882,7 +3812,7 @@ NS.RegisterNamedMob(160867, {
 -- === END: 160867 ===
 
 -- === ENTRY: 154467 ===
--- generated: bc474047ffde
+-- generated: 979752b2022c
 NS.RegisterNamedMob(154467, {
     name = "Chief Mek-mek",
     subtitle = "Hozen · Squidtail tribe, Black Empire",
@@ -3899,7 +3829,6 @@ NS.RegisterNamedMob(154467, {
     summary = [=[
         Chief Mek-mek is a hozen controlled by a merciless one in the Summer Fields in the Vale of Eternal Blossoms during the Assault in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309889,
@@ -3931,7 +3860,7 @@ NS.RegisterNamedMob(154467, {
 -- === END: 154467 ===
 
 -- === ENTRY: 153906 ===
--- generated: 5e97ce73d490
+-- generated: 0a5c93f2f7ee
 NS.RegisterNamedMob(153906, {
     name = "Living Infestation",
     subtitle = "Fleshbeast · Black Empire",
@@ -3949,7 +3878,6 @@ NS.RegisterNamedMob(153906, {
     summary = [=[
         Living Infestations are fleshbeasts summoned by the Eyes of the Corruptor throughout the Vale of Eternal Blossoms during the Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312523,
@@ -4005,7 +3933,7 @@ NS.RegisterNamedMob(63976, {
 -- === END: 63976 ===
 
 -- === ENTRY: 72280 ===
--- generated: 153249365e46
+-- generated: 6c2214d7e6d7
 NS.RegisterNamedMob(72280, {
     name = "Manifestation of Pride",
     subtitle = "Sha",
@@ -4019,7 +3947,6 @@ NS.RegisterNamedMob(72280, {
         { "Status", "Killable" },
     },
     summary = [=[Manifestations of Pride are sha located in the Summer Fields in the Vale of Eternal Blossoms]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128099,
@@ -4035,7 +3962,7 @@ NS.RegisterNamedMob(72280, {
 -- === END: 72280 ===
 
 -- === ENTRY: 154332 ===
--- generated: 33e2c64ad129
+-- generated: dfa0e3f0f0df
 NS.RegisterNamedMob(154332, {
     name = "Voidtender Malketh",
     subtitle = "Human · Black Empire",
@@ -4053,7 +3980,6 @@ NS.RegisterNamedMob(154332, {
     summary = [=[
         Voidtender Malketh is a human located at the Pools of Power in the Vale of Eternal Blossoms. Upon reaching 50% health, he will transform into a n'raqi.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250505,
@@ -4129,7 +4055,7 @@ NS.RegisterNamedMob(63973, {
 -- === END: 63973 ===
 
 -- === ENTRY: 153826 ===
--- generated: 866bc147459b
+-- generated: 0be2665295c7
 NS.RegisterNamedMob(153826, {
     name = "Lost Guardian (Vale of Eternal Blossoms)",
     subtitle = "Pandaren spirit · Black Empire",
@@ -4146,7 +4072,6 @@ NS.RegisterNamedMob(153826, {
     summary = [=[
         Lost Guardians are corrupted pandaren spirits found in the Vale of Eternal Blossoms during Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312720,
@@ -4164,7 +4089,7 @@ NS.RegisterNamedMob(153826, {
 -- === END: 153826 ===
 
 -- === ENTRY: 157529 ===
--- generated: 06d1d9ad4f55
+-- generated: 6cebfacc4ac3
 NS.RegisterNamedMob(157529, {
     name = "Living Growth",
     subtitle = "Ooze · Black Empire",
@@ -4181,7 +4106,6 @@ NS.RegisterNamedMob(157529, {
     summary = [=[
         The Living Growth is a corrupted ooze that spawns at in the Vale of Eternal Blossoms during Black Empire assaults when Pulsating Mound is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185167,
@@ -4209,7 +4133,7 @@ NS.RegisterNamedMob(157529, {
 -- === END: 157529 ===
 
 -- === ENTRY: 59156 ===
--- generated: e89215bd49fe
+-- generated: 9d95e68afdc7
 NS.RegisterNamedMob(59156, {
     name = "Mogu Effigy",
     subtitle = "Terracotta warrior",
@@ -4223,7 +4147,6 @@ NS.RegisterNamedMob(59156, {
         { "Status", "Killable" },
     },
     summary = [=[Mogu Effigies are terracotta warriors located at the Golden Stair in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127189,
@@ -4266,7 +4189,7 @@ NS.RegisterNamedMob(50843, {
 -- === END: 50843 ===
 
 -- === ENTRY: 153208 ===
--- generated: c269d6578f13
+-- generated: 2d942921618c
 NS.RegisterNamedMob(153208, {
     name = "Onyx Warserpent",
     subtitle = "Cloud serpent · Zan-Tien clan",
@@ -4281,7 +4204,6 @@ NS.RegisterNamedMob(153208, {
         { "Status", "Killable" },
     },
     summary = [=[Onyx Warserpents are cloud serpents flying throughout the Vale of Eternal Blossoms during Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129657,
@@ -4306,7 +4228,7 @@ NS.RegisterNamedMob(153208, {
 -- === END: 153208 ===
 
 -- === ENTRY: 160826 ===
--- generated: ce60ad0e19d6
+-- generated: a7ebae930e7f
 NS.RegisterNamedMob(160826, {
     name = "Hive-Guard Naz'ruzek",
     subtitle = "Mantid · Vil'thik",
@@ -4323,7 +4245,6 @@ NS.RegisterNamedMob(160826, {
     summary = [=[
         Hive-Guard Naz'ruzek is a mantid located in the Setting Sun Garrison in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313669,
@@ -4393,7 +4314,7 @@ NS.RegisterNamedMob(58453, {
 -- === END: 58453 ===
 
 -- === ENTRY: paleblade_flesheater ===
--- generated: c1dd5106ab90
+-- generated: 86dcc7cf1833
 NS.RegisterNamedMob("paleblade_flesheater", {
     name = "Paleblade Flesheater",
     subtitle = "Saurok · Paleblade tribe",
@@ -4410,7 +4331,6 @@ NS.RegisterNamedMob("paleblade_flesheater", {
     summary = [=[
         Paleblade Flesheaters are saurok that have been mind-controlled by the mogu in the area. Most of them are dead since the sha corrupted the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126370,
@@ -4468,7 +4388,7 @@ NS.RegisterNamedMob(50840, {
 -- === END: 50840 ===
 
 -- === ENTRY: 63044 ===
--- generated: 6651f6b87482
+-- generated: 707eea5d25b0
 NS.RegisterNamedMob(63044, {
     name = "Paleblade Slithertongue",
     subtitle = "Saurok · Paleblade tribe",
@@ -4485,7 +4405,6 @@ NS.RegisterNamedMob(63044, {
     summary = [=[
         Paleblade Slithertongues are saurok found around Whitepetal Lake in the Vale of Eternal Blossoms. Most of them are dead since the sha corrupted the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126397,
@@ -4536,7 +4455,7 @@ NS.RegisterNamedMob("mogu_statue", {
 -- === END: mogu_statue ===
 
 -- === ENTRY: 67833 ===
--- generated: adc4d117f896
+-- generated: 83ba21f39e2b
 NS.RegisterNamedMob(67833, {
     name = "Mercurial Guardian",
     subtitle = "Quilen",
@@ -4552,7 +4471,6 @@ NS.RegisterNamedMob(67833, {
     summary = [=[
         The Mercurial Guardian is a quilen located at the Ancestral Rise in the Vale of Eternal Blossoms. It can only be attacked during Voice of the Gods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36205,
@@ -4642,7 +4560,7 @@ NS.RegisterNamedMob(50806, {
 -- === END: 50806 ===
 
 -- === ENTRY: 156549 ===
--- generated: cd1b5aea85ea
+-- generated: a32ea2c859b7
 NS.RegisterNamedMob(156549, {
     name = "Menek the Infused",
     subtitle = "Dragon turtle",
@@ -4656,7 +4574,6 @@ NS.RegisterNamedMob(156549, {
         { "Status", "Killable" },
     },
     summary = [=[Menek the Infused is a dragon turtle located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309887,
@@ -4687,7 +4604,7 @@ NS.RegisterNamedMob(156549, {
 -- === END: 156549 ===
 
 -- === ENTRY: 154447 ===
--- generated: 4d861b0de0c6
+-- generated: 6b00ef23ca20
 NS.RegisterNamedMob(154447, {
     name = "Brother Meller",
     subtitle = "K'thir · Black Empire",
@@ -4704,7 +4621,6 @@ NS.RegisterNamedMob(154447, {
     summary = [=[
         Brother Meller is a k'thir present at the Golden Pagoda during the assault in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273544,
@@ -4735,7 +4651,7 @@ NS.RegisterNamedMob(154447, {
 -- === END: 154447 ===
 
 -- === ENTRY: 160868 ===
--- generated: cc4a00488ff3
+-- generated: 0847a7db7678
 NS.RegisterNamedMob(160868, {
     name = "Harrier Nir'verash",
     subtitle = "Mantid",
@@ -4749,7 +4665,6 @@ NS.RegisterNamedMob(160868, {
         { "Status", "Killable" },
     },
     summary = [=[Harrier Nir'verash is a mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312350,
@@ -4786,7 +4701,7 @@ NS.RegisterNamedMob(160868, {
 -- === END: 160868 ===
 
 -- === ENTRY: 110675 ===
--- generated: 2a7ccbb8ed1b
+-- generated: e07bb83ead52
 NS.RegisterNamedMob(110675, {
     name = "Thunder Serpent Nalak'Ra",
     subtitle = "Cloud serpent · Shao-Tien",
@@ -4803,7 +4718,6 @@ NS.RegisterNamedMob(110675, {
     summary = [=[
         Thunder Serpent Nalak'Ra is a cloud serpent located in the Hall of the Serpent of the Guo-Lai Halls in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224549,
@@ -4828,7 +4742,7 @@ NS.RegisterNamedMob(110675, {
 -- === END: 110675 ===
 
 -- === ENTRY: 67877 ===
--- generated: 0e1d8b684bec
+-- generated: c58ae6a70b19
 NS.RegisterNamedMob(67877, {
     name = "Mercurial Visage",
     subtitle = "Quilen",
@@ -4844,7 +4758,6 @@ NS.RegisterNamedMob(67877, {
     summary = [=[
         Mercurial Visages are small quilen spawned while fighting the Mercurial Guardian at the Ancestral Rise in the Vale of Eternal Blossoms during Voice of the Gods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133816,
@@ -4885,7 +4798,7 @@ NS.RegisterNamedMob(160630, {
 -- === END: 160630 ===
 
 -- === ENTRY: 65130 ===
--- generated: 71fc32149bb1
+-- generated: 4d45a0fc3939
 NS.RegisterNamedMob(65130, {
     name = "Shao-Tien Imperion",
     subtitle = "Mogu · Shao-Tien clan",
@@ -4901,7 +4814,6 @@ NS.RegisterNamedMob(65130, {
         { "Status", "Killable" },
     },
     summary = [=[Shao-Tien Imperions are mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126305,
@@ -4927,7 +4839,7 @@ NS.RegisterNamedMob(65130, {
 -- === END: 65130 ===
 
 -- === ENTRY: 65134 ===
--- generated: f629d0bf36ed
+-- generated: e2f41c20160d
 NS.RegisterNamedMob(65134, {
     name = "Shao-Tien Fist",
     subtitle = "Mogu · Shao-Tien clan",
@@ -4943,7 +4855,6 @@ NS.RegisterNamedMob(65134, {
         { "Status", "Killable" },
     },
     summary = [=[Shao-Tien Fists are mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126903,
@@ -5058,7 +4969,7 @@ NS.RegisterNamedMob(65131, {
 -- === END: 65131 ===
 
 -- === ENTRY: 153907 ===
--- generated: 549a751cecef
+-- generated: 54d9f8beac66
 NS.RegisterNamedMob(153907, {
     name = "Putrid Ichor",
     subtitle = "Ooze",
@@ -5073,7 +4984,6 @@ NS.RegisterNamedMob(153907, {
     summary = [=[
         Putrid Ichors are oozelings located throughout the Vale of Eternal Blossoms during the Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313199,
@@ -5103,7 +5013,7 @@ NS.RegisterNamedMob(153907, {
 -- === END: 153907 ===
 
 -- === ENTRY: 157298 ===
--- generated: 5c8a6623e8b8
+-- generated: 0e04f1c11be0
 NS.RegisterNamedMob(157298, {
     name = "Screaming Soul",
     subtitle = "Mogu",
@@ -5119,7 +5029,6 @@ NS.RegisterNamedMob(157298, {
     summary = [=[
         Screaming Souls are mogu ghosts located in the Vale of Eternal Blossoms. Appears in front of a sarcophagus in Tu Shen Burial Ground after interacting with the three nearby Suspicious Tombstones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308459,
@@ -5168,7 +5077,7 @@ NS.RegisterNamedMob(63610, {
 -- === END: 63610 ===
 
 -- === ENTRY: 156083 ===
--- generated: 7b3714373df9
+-- generated: faa8065a788a
 NS.RegisterNamedMob(156083, {
     name = "Sanguifang",
     subtitle = "Skeletal hound",
@@ -5184,7 +5093,6 @@ NS.RegisterNamedMob(156083, {
     summary = [=[
         Sanguifang is a skeletal hound located in the Vale of Eternal Blossoms. Seemingly, this is the remains of Cracklefang, reanimated by the mogu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126032,
@@ -5211,7 +5119,7 @@ NS.RegisterNamedMob(156083, {
 -- === END: 156083 ===
 
 -- === ENTRY: 58928 ===
--- generated: c83e2a400098
+-- generated: da1a50b6c4f8
 NS.RegisterNamedMob(58928, {
     name = "Shao-Tien Antiquator",
     subtitle = "Mogu · Shao-Tien clan",
@@ -5226,7 +5134,6 @@ NS.RegisterNamedMob(58928, {
         { "Status", "Killable" },
     },
     summary = [=[Shao-Tien Antiquators are mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127466,
@@ -5247,7 +5154,7 @@ NS.RegisterNamedMob(58928, {
 -- === END: 58928 ===
 
 -- === ENTRY: 157160 ===
--- generated: e39a91503df4
+-- generated: d8d5773502e4
 NS.RegisterNamedMob(157160, {
     name = "Houndlord Ren",
     subtitle = "Mogu · Zan-Tien clan",
@@ -5264,7 +5171,6 @@ NS.RegisterNamedMob(157160, {
     summary = [=[
         Houndlord Ren is a mogu located in Autumnshade Ridge in the Vale of Eternal Blossoms. He only spawns during Assault: The Warring Clans.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308861,
@@ -5325,7 +5231,7 @@ NS.RegisterNamedMob(63611, {
 -- === END: 63611 ===
 
 -- === ENTRY: 60373 ===
--- generated: 4902c584f507
+-- generated: b8dea00cee75
 NS.RegisterNamedMob(60373, {
     name = "Reanimated Quilen",
     subtitle = "Quilen",
@@ -5339,7 +5245,6 @@ NS.RegisterNamedMob(60373, {
         { "Status", "Killable" },
     },
     summary = [=[Reanimated Quilen are quilen located in the Silent Sanctuary in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127157,
@@ -5362,7 +5267,7 @@ NS.RegisterNamedMob(60373, {
 -- === END: 60373 ===
 
 -- === ENTRY: 158409 ===
--- generated: dfa541fba56d
+-- generated: a38b35557d33
 NS.RegisterNamedMob(158409, {
     name = "Rusan",
     subtitle = "Quilen · Zan-Tien clan",
@@ -5377,7 +5282,6 @@ NS.RegisterNamedMob(158409, {
         { "Status", "Killable" },
     },
     summary = [=[Rusan is a quilen located in the Vale of Eternal Blossoms. The quilen is summoned by Houndlord Ren.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308859,
@@ -5395,7 +5299,7 @@ NS.RegisterNamedMob(158409, {
 -- === END: 158409 ===
 
 -- === ENTRY: 154490 ===
--- generated: 20673071bc7c
+-- generated: a1464f882d12
 NS.RegisterNamedMob(154490, {
     name = "Rijz'x the Devourer",
     subtitle = "Tidal guardian",
@@ -5411,7 +5315,6 @@ NS.RegisterNamedMob(154490, {
     summary = [=[
         Rijz'x the Devourer is a tidal guardian located at a pond in the Summer Fields in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306873,
@@ -5451,7 +5354,7 @@ NS.RegisterNamedMob(154490, {
 -- === END: 154490 ===
 
 -- === ENTRY: 65133 ===
--- generated: 5bb242ba6e7d
+-- generated: 94d1dc954b34
 NS.RegisterNamedMob(65133, {
     name = "Shao-Tien Sorcerer",
     subtitle = "Mogu · Shao-Tien clan",
@@ -5466,7 +5369,6 @@ NS.RegisterNamedMob(65133, {
         { "Status", "Killable" },
     },
     summary = [=[Shao-Tien Sorcerers are mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127552,
@@ -5484,7 +5386,7 @@ NS.RegisterNamedMob(65133, {
 -- === END: 65133 ===
 
 -- === ENTRY: 157162 ===
--- generated: f0574578177e
+-- generated: 98b021940600
 NS.RegisterNamedMob(157162, {
     name = "Rei Lun",
     subtitle = "Cloud serpent",
@@ -5500,7 +5402,6 @@ NS.RegisterNamedMob(157162, {
     summary = [=[
         Rei Lun is a cloud serpent located in the Hall of the Serpent within Guo-Lai Halls in the Vale of Eternal Blossoms. It only appears during Assault: The Warring Clans.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309420,
@@ -5575,7 +5476,7 @@ NS.RegisterNamedMob(65132, {
 -- === END: 65132 ===
 
 -- === ENTRY: 58771 ===
--- generated: 53051eb97bc3
+-- generated: 2caff9c3f61e
 NS.RegisterNamedMob(58771, {
     name = "Quid",
     subtitle = "Water spirit",
@@ -5592,7 +5493,6 @@ NS.RegisterNamedMob(58771, {
     summary = [=[
         Quid is a water spirit located in the Vale of Eternal Blossoms. During N'Zoth's assault, Quid has been corrupted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125995,
@@ -5677,7 +5577,7 @@ NS.RegisterNamedMob(50336, {
 -- === END: 50336 ===
 
 -- === ENTRY: 154451 ===
--- generated: 5d31ba101b80
+-- generated: a0de0b22af3d
 NS.RegisterNamedMob(154451, {
     name = "Squidtail Screamer",
     subtitle = "Hozen · Squidtail tribe, Black Empire",
@@ -5694,7 +5594,6 @@ NS.RegisterNamedMob(154451, {
     summary = [=[
         Squidtail Screamers are hozen located in the Summer Fields in the Vale of Eternal Blossoms during the Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313279,
@@ -5717,7 +5616,7 @@ NS.RegisterNamedMob(154451, {
 -- === END: 154451 ===
 
 -- === ENTRY: 155958 ===
--- generated: dbd8abeb79fb
+-- generated: b51a029fbf5e
 NS.RegisterNamedMob(155958, {
     name = "Tashara",
     subtitle = "Titanic watcher · Baruk clan",
@@ -5733,7 +5632,6 @@ NS.RegisterNamedMob(155958, {
         { "Status", "Killable" },
     },
     summary = [=[Tashara is a titanic watcher located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314589,
@@ -5776,7 +5674,7 @@ NS.RegisterNamedMob(155958, {
 -- === END: 155958 ===
 
 -- === ENTRY: 63641 ===
--- generated: ae7033c37e11
+-- generated: afea2ba10b67
 NS.RegisterNamedMob(63641, {
     name = "Shao-Tien Torturer",
     subtitle = "Mogu · Shao-Tien clan",
@@ -5791,7 +5689,6 @@ NS.RegisterNamedMob(63641, {
         { "Status", "Killable" },
     },
     summary = [=[Shao-Tien Torturers are mogu located in the Ruins of Guo-Lai in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127482,
@@ -5820,7 +5717,7 @@ NS.RegisterNamedMob(63641, {
 -- === END: 63641 ===
 
 -- === ENTRY: 63101 ===
--- generated: bd9448215c06
+-- generated: 37dac139004d
 NS.RegisterNamedMob(63101, {
     name = "General Temuja",
     subtitle = "Mogu · Shao-Tien clan",
@@ -5835,7 +5732,6 @@ NS.RegisterNamedMob(63101, {
         { "Status", "Killable" },
     },
     summary = [=[General Temuja is a mogu located in Winterbough Glade in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126185,
@@ -5863,7 +5759,7 @@ NS.RegisterNamedMob(63101, {
 -- === END: 63101 ===
 
 -- === ENTRY: 154600 ===
--- generated: 0caef21dfa19
+-- generated: 83c12f22cd3f
 NS.RegisterNamedMob(154600, {
     name = "Teng the Awakened",
     subtitle = "Mogu",
@@ -5877,7 +5773,6 @@ NS.RegisterNamedMob(154600, {
         { "Status", "Killable" },
     },
     summary = [=[Teng the Awakened is a mogu ghost located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308459,
@@ -5910,7 +5805,7 @@ NS.RegisterNamedMob(154600, {
 -- === END: 154600 ===
 
 -- === ENTRY: 63605 ===
--- generated: 9970f90faca7
+-- generated: 8d5907b9d4d0
 NS.RegisterNamedMob(63605, {
     name = "Stonebound Watcher",
     subtitle = "Quilen · Stonebound",
@@ -5926,7 +5821,6 @@ NS.RegisterNamedMob(63605, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Watchers are quilen located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127157,
@@ -5971,7 +5865,7 @@ NS.RegisterNamedMob(59158, {
 -- === END: 59158 ===
 
 -- === ENTRY: 58457 ===
--- generated: fd17cea41914
+-- generated: 3ac050e5a4c8
 NS.RegisterNamedMob(58457, {
     name = "Silkfeather Hawk",
     subtitle = "Hawk",
@@ -5986,7 +5880,6 @@ NS.RegisterNamedMob(58457, {
         { "Status", "Killable" },
     },
     summary = [=[Silkfeather Hawks are hawks found in Mistfall Village in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115132,
@@ -6013,7 +5906,7 @@ NS.RegisterNamedMob(58457, {
 -- === END: 58457 ===
 
 -- === ENTRY: 110570 ===
--- generated: 99b7e6abc11e
+-- generated: ec215adacc97
 NS.RegisterNamedMob(110570, {
     name = "Shao-Tien Wraith",
     subtitle = "Mogu · Shao-Tien clan",
@@ -6028,7 +5921,6 @@ NS.RegisterNamedMob(110570, {
         { "Status", "Killable" },
     },
     summary = [=[Shao-Tien Wraiths are mogu ghosts located throughout Guo-Lai Halls in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224541,
@@ -6055,7 +5947,7 @@ NS.RegisterNamedMob(110570, {
 -- === END: 110570 ===
 
 -- === ENTRY: 110569 ===
--- generated: d7f2bfe0cca5
+-- generated: a19db1bfebd4
 NS.RegisterNamedMob(110569, {
     name = "Shao-Tien Spirit Warrior",
     subtitle = "Mogu · Shao-Tien",
@@ -6072,7 +5964,6 @@ NS.RegisterNamedMob(110569, {
     summary = [=[
         Shao-Tien Spirit Warriors are mogu ghosts located throughout Guo-Lai Halls in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126902,
@@ -6137,7 +6028,7 @@ NS.RegisterNamedMob(59971, {
 -- === END: 59971 ===
 
 -- === ENTRY: 160906 ===
--- generated: cb24e2da7efa
+-- generated: 19860328da6f
 NS.RegisterNamedMob(160906, {
     name = "Skiver",
     subtitle = "Ravager wasp",
@@ -6151,7 +6042,6 @@ NS.RegisterNamedMob(160906, {
         { "Status", "Killable" },
     },
     summary = [=[Skiver is a ravager wasp located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314132,
@@ -6190,7 +6080,7 @@ NS.RegisterNamedMob(160906, {
 -- === END: 160906 ===
 
 -- === ENTRY: 58455 ===
--- generated: 48759101e884
+-- generated: 3741cacb6215
 NS.RegisterNamedMob(58455, {
     name = "Stillwater Crocolisk",
     subtitle = "Crocolisk",
@@ -6209,7 +6099,6 @@ NS.RegisterNamedMob(58455, {
 
         These crocolisks have since become corrupted by the sha energies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126924,
@@ -6236,7 +6125,7 @@ NS.RegisterNamedMob(58455, {
 -- === END: 58455 ===
 
 -- === ENTRY: 63240 ===
--- generated: f2a8ec5edc00
+-- generated: 1138b4a764c7
 NS.RegisterNamedMob(63240, {
     name = "Shadowmaster Sydow",
     subtitle = "Mogu · Shao-Tien clan",
@@ -6251,7 +6140,6 @@ NS.RegisterNamedMob(63240, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmaster Sydow is a mogu located at Mistfall Village in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126283,
@@ -6288,7 +6176,7 @@ NS.RegisterNamedMob(63240, {
 -- === END: 63240 ===
 
 -- === ENTRY: 58452 ===
--- generated: b6d42ecb54b8
+-- generated: 2cb5ec2edfd3
 NS.RegisterNamedMob(58452, {
     name = "Silvery Carp",
     subtitle = "Carp",
@@ -6304,7 +6192,6 @@ NS.RegisterNamedMob(58452, {
     summary = [=[
         Silvery Carp are carp located at a river by Mistfall Village in the Vale of Eternal Blossoms. They are present during the Assaults in the vale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126923,
@@ -6318,7 +6205,7 @@ NS.RegisterNamedMob(58452, {
 -- === END: 58452 ===
 
 -- === ENTRY: 157097 ===
--- generated: 3cfe87c730ea
+-- generated: 71cc01d875e1
 NS.RegisterNamedMob(157097, {
     name = "Solux",
     subtitle = "Mogu · Baruk clan",
@@ -6333,7 +6220,6 @@ NS.RegisterNamedMob(157097, {
         { "Status", "Killable" },
     },
     summary = [=[Solux is a mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -6382,7 +6268,7 @@ NS.RegisterNamedMob(157097, {
 -- === END: 157097 ===
 
 -- === ENTRY: 157279 ===
--- generated: 29e155238efd
+-- generated: 7271ddfd0832
 NS.RegisterNamedMob(157279, {
     name = "Stormhowl",
     subtitle = "Storm worg",
@@ -6398,7 +6284,6 @@ NS.RegisterNamedMob(157279, {
     summary = [=[
         Stormhowl is a storm worg located at Sunblossom Hill in the Vale of Eternal Blossoms during a mogu assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311163,
@@ -6430,7 +6315,7 @@ NS.RegisterNamedMob(157279, {
 -- === END: 157279 ===
 
 -- === ENTRY: 153268 ===
--- generated: a57f174b074c
+-- generated: a831aa297c77
 NS.RegisterNamedMob(153268, {
     name = "Swarm Ravager",
     subtitle = "Wasp",
@@ -6444,7 +6329,6 @@ NS.RegisterNamedMob(153268, {
         { "Status", "Killable" },
     },
     summary = [=[Swarm Ravagers are wasps found in western Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177575,
@@ -6493,7 +6377,7 @@ NS.RegisterNamedMob(72279, {
 -- === END: 72279 ===
 
 -- === ENTRY: 157621 ===
--- generated: 5eb9b8fe2035
+-- generated: d5b6a85ffd10
 NS.RegisterNamedMob(157621, {
     name = "Vil'thik Ambersinger",
     subtitle = "Mantid · Vil'thik",
@@ -6510,7 +6394,6 @@ NS.RegisterNamedMob(157621, {
     summary = [=[
         Vil'thik Ambersingers are mantid located in the Vale of Eternal Blossoms. They appear when defending Chin and Tohi from mantid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312262,
@@ -6531,7 +6414,7 @@ NS.RegisterNamedMob(157621, {
 -- === END: 157621 ===
 
 -- === ENTRY: 154394 ===
--- generated: 4e903d541913
+-- generated: bed438f932a2
 NS.RegisterNamedMob(154394, {
     name = "Veskan the Fallen",
     subtitle = "Saurok · Clearscale tribe, Black Empire",
@@ -6548,7 +6431,6 @@ NS.RegisterNamedMob(154394, {
     summary = [=[
         Veskan the Fallen is a saurok and chieftain of the Clearscale tribe. He is present during the Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307289,
@@ -6582,7 +6464,7 @@ NS.RegisterNamedMob(154394, {
 -- === END: 154394 ===
 
 -- === ENTRY: 58456 ===
--- generated: ef43effd4783
+-- generated: d6776e5aed06
 NS.RegisterNamedMob(58456, {
     name = "Thundermaw",
     subtitle = "Storm worg",
@@ -6599,7 +6481,6 @@ NS.RegisterNamedMob(58456, {
     summary = [=[
         Thundermaws are storm worgs located throughout western Vale of Eternal Blossoms. Some are feasting on Fairlands Gazelles and can be observed drinking water from the lake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128999,
@@ -6652,7 +6533,7 @@ NS.RegisterNamedMob(50780, {
 -- === END: 50780 ===
 
 -- === ENTRY: 153326 ===
--- generated: 096a56a99c23
+-- generated: 7aaec1380cd5
 NS.RegisterNamedMob(153326, {
     name = "Vil'raxx",
     subtitle = "C'Thrax · Black Empire",
@@ -6667,7 +6548,6 @@ NS.RegisterNamedMob(153326, {
         { "Status", "Killable" },
     },
     summary = [=[Vil'raxx is a C'Thrax located at the Pools of Power in Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317587,
@@ -6726,7 +6606,7 @@ NS.RegisterNamedMob(157934, {
 -- === END: 157934 ===
 
 -- === ENTRY: 157618 ===
--- generated: 3e4c6ea2d94c
+-- generated: 9e3027d05361
 NS.RegisterNamedMob(157618, {
     name = "Vil'thik Harrier",
     subtitle = "Mantid · Vil'thik",
@@ -6742,7 +6622,6 @@ NS.RegisterNamedMob(157618, {
         { "Status", "Killable" },
     },
     summary = [=[Vil'thik Harriers are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312350,
@@ -6762,7 +6641,7 @@ NS.RegisterNamedMob(157618, {
 -- === END: 157618 ===
 
 -- === ENTRY: 157156 ===
--- generated: 23743b719fa9
+-- generated: 1835276a3a44
 NS.RegisterNamedMob(157156, {
     name = "Torsheg",
     subtitle = "Mogu · Zan-Tien clan",
@@ -6777,7 +6656,6 @@ NS.RegisterNamedMob(157156, {
         { "Status", "Killable" },
     },
     summary = [=[Torsheg is a mogu located at the Golden Stair in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309674,
@@ -6844,7 +6722,7 @@ NS.RegisterNamedMob(157755, {
 -- === END: 157755 ===
 
 -- === ENTRY: 153910 ===
--- generated: 2d0fff2e64d8
+-- generated: 3306ee9e5f69
 NS.RegisterNamedMob(153910, {
     name = "Tidal Corruptor",
     subtitle = "K'thir · Black Empire",
@@ -6861,7 +6739,6 @@ NS.RegisterNamedMob(153910, {
     summary = [=[
         Tidal Corruptors are k'thir located throughout the Vale of Eternal Blossoms during the Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312537,
@@ -6908,7 +6785,7 @@ NS.RegisterNamedMob(153910, {
 -- === END: 153910 ===
 
 -- === ENTRY: 157176 ===
--- generated: 9d10889a2544
+-- generated: 61c568519263
 NS.RegisterNamedMob(157176, {
     name = "The Forgotten",
     subtitle = "Undead · Black Empire",
@@ -6925,7 +6802,6 @@ NS.RegisterNamedMob(157176, {
     summary = [=[
         The Forgotten is an undead located on a platform in the Emperor's Approach in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312680,
@@ -6967,7 +6843,7 @@ NS.RegisterNamedMob(157176, {
 -- === END: 157176 ===
 
 -- === ENTRY: 58769 ===
--- generated: 835d2195d5d1
+-- generated: c72bfa743f45
 NS.RegisterNamedMob(58769, {
     name = "Vicejaw",
     subtitle = "Crocolisk",
@@ -6983,7 +6859,6 @@ NS.RegisterNamedMob(58769, {
     summary = [=[
         Vicejaw is a rare crocolisk found on the northern shores of Whitepetal Lake in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126077,
@@ -7008,7 +6883,7 @@ NS.RegisterNamedMob(58769, {
 -- === END: 58769 ===
 
 -- === ENTRY: 158655 ===
--- generated: d1fd6e20a5f1
+-- generated: 9dd9548e408c
 NS.RegisterNamedMob(158655, {
     name = "Unstable Lazuli",
     subtitle = "Crystal",
@@ -7024,7 +6899,6 @@ NS.RegisterNamedMob(158655, {
     summary = [=[
         Unstable Lazuli are crystals summoned by Rei Lun in the Hall of the Serpent in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309427,
@@ -7040,7 +6914,7 @@ NS.RegisterNamedMob(158655, {
 -- === END: 158655 ===
 
 -- === ENTRY: 153255 ===
--- generated: d10d31dd626c
+-- generated: 0edc578056f5
 NS.RegisterNamedMob(153255, {
     name = "Vil'thik Amber-Mender",
     subtitle = "Mantid · Vil'thik",
@@ -7056,7 +6930,6 @@ NS.RegisterNamedMob(153255, {
         { "Status", "Killable" },
     },
     summary = [=[Vil'thik Amber-Menders are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312243,
@@ -7086,7 +6959,7 @@ NS.RegisterNamedMob(153255, {
 -- === END: 153255 ===
 
 -- === ENTRY: 157468 ===
--- generated: dbacb73983f8
+-- generated: 56cbce18f397
 NS.RegisterNamedMob(157468, {
     name = "Tisiphon",
     subtitle = "Hydra",
@@ -7100,7 +6973,6 @@ NS.RegisterNamedMob(157468, {
         { "Status", "Killable" },
     },
     summary = [=[Tisiphon is a hydra summoned by Danielle's Lucky Fishing Rod in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299401,
@@ -7132,7 +7004,7 @@ NS.RegisterNamedMob(157468, {
 -- === END: 157468 ===
 
 -- === ENTRY: 157103 ===
--- generated: b6e66cb1ca57
+-- generated: 7f8a1a24f5a1
 NS.RegisterNamedMob(157103, {
     name = "Tsah'tal",
     subtitle = "Mogu · Dokani clan",
@@ -7147,7 +7019,6 @@ NS.RegisterNamedMob(157103, {
         { "Status", "Killable" },
     },
     summary = [=[Tsah'tal is a mogu located in the Five Sisters in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313816,
@@ -7248,7 +7119,7 @@ NS.RegisterNamedMob(50359, {
 -- === END: 50359 ===
 
 -- === ENTRY: 157757 ===
--- generated: faeeb476c6c6
+-- generated: 7ac1109e673f
 NS.RegisterNamedMob(157757, {
     name = "Vil'thik Amber-Shaper",
     subtitle = "Mantid · Vil'thik",
@@ -7263,7 +7134,6 @@ NS.RegisterNamedMob(157757, {
         { "Status", "Killable" },
     },
     summary = [=[Vil'thik Amber-Shapers are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312243,
@@ -7310,7 +7180,7 @@ NS.RegisterNamedMob(66881, {
 -- === END: 66881 ===
 
 -- === ENTRY: 63510 ===
--- generated: ac0632fc417d
+-- generated: b7f23644d160
 NS.RegisterNamedMob(63510, {
     name = "Wulon",
     subtitle = "Quilen · Shao-Tien clan",
@@ -7325,7 +7195,6 @@ NS.RegisterNamedMob(63510, {
         { "Status", "Killable" },
     },
     summary = [=[Wulon is a quilen located in the Silent Sanctuary in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126378,
@@ -7390,7 +7259,7 @@ NS.RegisterNamedMob(162507, {
 -- === END: 162507 ===
 
 -- === ENTRY: 160893 ===
--- generated: be49d9dacd5a
+-- generated: 99ef036bf84d
 NS.RegisterNamedMob(160893, {
     name = "Captain Vor'lek",
     subtitle = "Mantid",
@@ -7404,7 +7273,6 @@ NS.RegisterNamedMob(160893, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Vor'lek is a mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314218,
@@ -7453,7 +7321,7 @@ NS.RegisterNamedMob(160893, {
 -- === END: 160893 ===
 
 -- === ENTRY: 157443 ===
--- generated: 5573896af5dd
+-- generated: ff637030ffe1
 NS.RegisterNamedMob(157443, {
     name = "Xiln the Mountain",
     subtitle = "Mogu · Zan-Tien clan",
@@ -7468,7 +7336,6 @@ NS.RegisterNamedMob(157443, {
         { "Status", "Killable" },
     },
     summary = [=[Xiln the Mountain is a mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309659,
@@ -7503,7 +7370,7 @@ NS.RegisterNamedMob(157443, {
 -- === END: 157443 ===
 
 -- === ENTRY: 153095 ===
--- generated: 305f5a431bee
+-- generated: c23f0d1cff36
 NS.RegisterNamedMob(153095, {
     name = "Zan-Tien Caller",
     subtitle = "Mogu · Zan-Tien clan",
@@ -7519,7 +7386,6 @@ NS.RegisterNamedMob(153095, {
         { "Status", "Killable" },
     },
     summary = [=[Zan-Tien Callers are mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306873,
@@ -7577,7 +7443,7 @@ NS.RegisterNamedMob(153095, {
 -- === END: 153095 ===
 
 -- === ENTRY: 110582 ===
--- generated: bcda4de96579
+-- generated: d5de5d57baed
 NS.RegisterNamedMob(110582, {
     name = "Xioliang",
     subtitle = "Mogu · Shao-Tien",
@@ -7592,7 +7458,6 @@ NS.RegisterNamedMob(110582, {
         { "Status", "Killable" },
     },
     summary = [=[Xioliang is a mogu ghost located in the Guo-Lai Ritual Chamber in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224675,
@@ -7620,7 +7485,7 @@ NS.RegisterNamedMob(110582, {
 -- === END: 110582 ===
 
 -- === ENTRY: 63977 ===
--- generated: 595417f4c625
+-- generated: f9df439f658d
 NS.RegisterNamedMob(63977, {
     name = "Vyraxxis",
     subtitle = "Mantid · Krik'thik",
@@ -7635,7 +7500,6 @@ NS.RegisterNamedMob(63977, {
         { "Status", "Killable" },
     },
     summary = [=[Vyraxxis is a mantid located in the Gate of the Setting Sun in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97164,
@@ -7670,7 +7534,7 @@ NS.RegisterNamedMob(63977, {
 -- === END: 63977 ===
 
 -- === ENTRY: 157101 ===
--- generated: 0eb293ef2fd4
+-- generated: 676e93a9d6d6
 NS.RegisterNamedMob(157101, {
     name = "Xigan",
     subtitle = "Mogu · Zan-Tien clan",
@@ -7685,7 +7549,6 @@ NS.RegisterNamedMob(157101, {
         { "Status", "Killable" },
     },
     summary = [=[Xigan is a mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306873,
@@ -7719,7 +7582,7 @@ NS.RegisterNamedMob(157101, {
 -- === END: 157101 ===
 
 -- === ENTRY: 157759 ===
--- generated: 2a3d7c02d619
+-- generated: f92a9ecf9e67
 NS.RegisterNamedMob(157759, {
     name = "Vil'thik Warrior",
     subtitle = "Mantid · Vil'thik",
@@ -7735,7 +7598,6 @@ NS.RegisterNamedMob(157759, {
         { "Status", "Killable" },
     },
     summary = [=[Vil'thik Warriors are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288813,
@@ -7760,7 +7622,7 @@ NS.RegisterNamedMob(157759, {
 -- === END: 157759 ===
 
 -- === ENTRY: 157808 ===
--- generated: 3e839f3d06a6
+-- generated: 0f833d104c72
 NS.RegisterNamedMob(157808, {
     name = "Vil'thik Swarmborn",
     subtitle = "Mantid · Vil'thik",
@@ -7776,7 +7638,6 @@ NS.RegisterNamedMob(157808, {
         { "Status", "Killable" },
     },
     summary = [=[Vil'thik Swarmborn are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316500,
@@ -7804,7 +7665,7 @@ NS.RegisterNamedMob(157808, {
 -- === END: 157808 ===
 
 -- === ENTRY: 154495 ===
--- generated: 088134c7f49c
+-- generated: f9671a579825
 NS.RegisterNamedMob(154495, {
     name = "Will of N'Zoth",
     subtitle = "Beholder · Black Empire",
@@ -7819,7 +7680,6 @@ NS.RegisterNamedMob(154495, {
         { "Status", "Killable" },
     },
     summary = [=[The Will of N'Zoth is a beholder located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310271,
@@ -7854,7 +7714,7 @@ NS.RegisterNamedMob(154495, {
 -- === END: 154495 ===
 
 -- === ENTRY: 153267 ===
--- generated: e1f31e1e44e0
+-- generated: 32f5ea23471e
 NS.RegisterNamedMob(153267, {
     name = "Vil'thik Swarmkeeper",
     subtitle = "Mantid · Vil'thik",
@@ -7869,7 +7729,6 @@ NS.RegisterNamedMob(153267, {
         { "Status", "Killable" },
     },
     summary = [=[Vil'thik Swarmkeepers are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316500,
@@ -7904,7 +7763,7 @@ NS.RegisterNamedMob(153267, {
 -- === END: 153267 ===
 
 -- === ENTRY: 58450 ===
--- generated: 94418341ee2e
+-- generated: 7d5be2ae8fa4
 NS.RegisterNamedMob(58450, {
     name = "White Crane",
     subtitle = "Crane",
@@ -7921,7 +7780,6 @@ NS.RegisterNamedMob(58450, {
     summary = [=[
         White Cranes are cranes located at the Summer Fields in the Vale of Eternal Blossoms. After the Vale was corrupted, so too were the cranes. They are also present during Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126929,
@@ -7945,7 +7803,7 @@ NS.RegisterNamedMob(58450, {
 -- === END: 58450 ===
 
 -- === ENTRY: 154104 ===
--- generated: fdb532a74ad5
+-- generated: 0d219aff5839
 NS.RegisterNamedMob(154104, {
     name = "Vshj'ix the Seeker",
     subtitle = "Merciless one · Black Empire",
@@ -7962,7 +7820,6 @@ NS.RegisterNamedMob(154104, {
     summary = [=[
         Vshj'ix the Seeker is a merciless one that spawns at the end of a series of waves at in the Vale of Eternal Blossoms during Stormstout Holdout.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317579,
@@ -7985,7 +7842,7 @@ NS.RegisterNamedMob(154104, {
 -- === END: 154104 ===
 
 -- === ENTRY: 153913 ===
--- generated: 7ae7c4f9c2bf
+-- generated: 64d1b9d28d29
 NS.RegisterNamedMob(153913, {
     name = "Whispering Watcher",
     subtitle = "Grouper",
@@ -8001,7 +7858,6 @@ NS.RegisterNamedMob(153913, {
     summary = [=[
         Whispering Watchers are corrupted groupers found in eastern Vale of Eternal Blossoms during Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -8019,7 +7875,7 @@ NS.RegisterNamedMob(153913, {
 -- === END: 153913 ===
 
 -- === ENTRY: 154559 ===
--- generated: f4f0c959a0ca
+-- generated: 1e1e93eebee3
 NS.RegisterNamedMob(154559, {
     name = "Deeplord Zrihj",
     subtitle = "N'raqi · Black Empire",
@@ -8036,7 +7892,6 @@ NS.RegisterNamedMob(154559, {
     summary = [=[
         Deeplord Zrihj is a rare elite n'raqi located within the Big Blossom Mine in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312884,
@@ -8088,7 +7943,7 @@ NS.RegisterNamedMob(154559, {
 -- === END: 154559 ===
 
 -- === ENTRY: 160922 ===
--- generated: 07c82872c30c
+-- generated: dc1ccaba2db2
 NS.RegisterNamedMob(160922, {
     name = "Needler Zhesalla",
     subtitle = "Mantid · Vil'thik",
@@ -8103,7 +7958,6 @@ NS.RegisterNamedMob(160922, {
         { "Status", "Killable" },
     },
     summary = [=[Needler Zhesalla is a mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313939,
@@ -8140,7 +7994,7 @@ NS.RegisterNamedMob(160922, {
 -- === END: 160922 ===
 
 -- === ENTRY: 161370 ===
--- generated: c5791621361c
+-- generated: f30bac8a6f0c
 NS.RegisterNamedMob(161370, {
     name = "Zara'thik Swarmguard (Vale of Eternal Blossoms)",
     subtitle = "Mantid · Zara'thik",
@@ -8155,7 +8009,6 @@ NS.RegisterNamedMob(161370, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Swarmguards are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314316,
@@ -8182,7 +8035,7 @@ NS.RegisterNamedMob(161370, {
 -- === END: 161370 ===
 
 -- === ENTRY: 154087 ===
--- generated: 6a7025b5bbb1
+-- generated: 4312db6d76f6
 NS.RegisterNamedMob(154087, {
     name = "Zror'um the Infinite",
     subtitle = "Eyeball jellyfish · Black Empire",
@@ -8199,7 +8052,6 @@ NS.RegisterNamedMob(154087, {
     summary = [=[
         Zror'um the Infinite is a eyeball jellyfish located in the water in front of the Mogu'shan Palace in the Vale of Eternal Blossoms when the Black Empire assault is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309821,
@@ -8260,7 +8112,7 @@ NS.RegisterNamedMob(154087, {
 -- === END: 154087 ===
 
 -- === ENTRY: 156675 ===
--- generated: 439a62fe454f
+-- generated: 1b5eb9c0ba5c
 NS.RegisterNamedMob(156675, {
     name = "Zan-Tien Scout",
     subtitle = "Mogu · Zan-Tien clan",
@@ -8275,7 +8127,6 @@ NS.RegisterNamedMob(156675, {
         { "Status", "Killable" },
     },
     summary = [=[Zan-Tien Scouts are mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309757,
@@ -8318,7 +8169,7 @@ NS.RegisterNamedMob(156675, {
 -- === END: 156675 ===
 
 -- === ENTRY: 158052 ===
--- generated: 79c3850f5405
+-- generated: 3ad7c59ca60b
 NS.RegisterNamedMob(158052, {
     name = "Zara'thik Skirmisher",
     subtitle = "Mantid · Zara'thik",
@@ -8334,7 +8185,6 @@ NS.RegisterNamedMob(158052, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Skirmishers are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -8374,7 +8224,7 @@ NS.RegisterNamedMob(158052, {
 -- === END: 158052 ===
 
 -- === ENTRY: 157345 ===
--- generated: fb80a25312af
+-- generated: 9baf37351d6f
 NS.RegisterNamedMob(157345, {
     name = "Zan-Tien Subjugator",
     subtitle = "Mogu · Zan-Tien clan",
@@ -8389,7 +8239,6 @@ NS.RegisterNamedMob(157345, {
         { "Status", "Killable" },
     },
     summary = [=[Zan-Tien Subjugators are mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306873,
@@ -8440,7 +8289,7 @@ NS.RegisterNamedMob(157345, {
 -- === END: 157345 ===
 
 -- === ENTRY: 153094 ===
--- generated: e093ec16f7f9
+-- generated: 43fb7a2b18fd
 NS.RegisterNamedMob(153094, {
     name = "Zan-Tien Raider",
     subtitle = "Mogu · Zan-Tien clan",
@@ -8456,7 +8305,6 @@ NS.RegisterNamedMob(153094, {
         { "Status", "Killable" },
     },
     summary = [=[Zan-Tien Raiders are mogu located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306873,
@@ -8507,7 +8355,7 @@ NS.RegisterNamedMob(153094, {
 -- === END: 153094 ===
 
 -- === ENTRY: 157792 ===
--- generated: 35827b17e1d3
+-- generated: 46163b69fe90
 NS.RegisterNamedMob(157792, {
     name = "Zara'thik Hive-Guard",
     subtitle = "Mantid · Zara'thik",
@@ -8523,7 +8371,6 @@ NS.RegisterNamedMob(157792, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Hive-Guards are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315697,
@@ -8571,7 +8418,7 @@ NS.RegisterNamedMob(157792, {
 -- === END: 157792 ===
 
 -- === ENTRY: 153273 ===
--- generated: 7179c02faa67
+-- generated: 1f2b29bafbd9
 NS.RegisterNamedMob(153273, {
     name = "Zara'thik Depthspeaker",
     subtitle = "Mantid · Zara'thik",
@@ -8589,7 +8436,6 @@ NS.RegisterNamedMob(153273, {
     summary = [=[
         Zara'thik Depthspeakers are mantid located at Mogu'shan Terrace in Kun-Lai Summit where a group of them are found slain. They are also found in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312257,
@@ -8636,7 +8482,7 @@ NS.RegisterNamedMob(153273, {
 -- === END: 153273 ===
 
 -- === ENTRY: 110660 ===
--- generated: 6ae3e16fb28d
+-- generated: 44ff4f6653bc
 NS.RegisterNamedMob(110660, {
     name = "Zhu of the Eternal Stone",
     subtitle = "Mogu · Shao-Tien",
@@ -8651,7 +8497,6 @@ NS.RegisterNamedMob(110660, {
         { "Status", "Killable" },
     },
     summary = [=[Zhu of the Eternal Stone is a mogu located in the Guo-Lai Vault in Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224563,
@@ -8683,7 +8528,7 @@ NS.RegisterNamedMob(110660, {
 -- === END: 110660 ===
 
 -- === ENTRY: 157793 ===
--- generated: d16021e763f2
+-- generated: af15001ca751
 NS.RegisterNamedMob(157793, {
     name = "Zara'thik Soldier",
     subtitle = "Mantid · Zara'thik",
@@ -8699,7 +8544,6 @@ NS.RegisterNamedMob(157793, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Soldiers are mantid located in the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312467,
@@ -8744,7 +8588,7 @@ NS.RegisterNamedMob(157793, {
 -- === END: 157793 ===
 
 -- === ENTRY: 161371 ===
--- generated: 76b56e3fab22
+-- generated: 3d9d48d627a7
 NS.RegisterNamedMob(161371, {
     name = "Zara'thik Ambershaper (Vale of Eternal Blossoms)",
     subtitle = "Mantid · Zara'thik",
@@ -8761,7 +8605,6 @@ NS.RegisterNamedMob(161371, {
     summary = [=[
         Zara'thik Ambershapers are mantid located in the Vale of Eternal Blossoms. They are summoned by Grand Empress Shek'zara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314321,

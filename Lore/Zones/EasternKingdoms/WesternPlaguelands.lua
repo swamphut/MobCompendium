@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 44316 ===
--- generated: 9b9c16988067
+-- generated: 848d57a7f40d
 NS.RegisterNamedMob(44316, {
     name = "Desiccated Spearman",
     subtitle = "Skeletal warrior · Scourge",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(44316, {
         { "Status", "Killable" },
     },
     summary = [=[Desiccated Spearmen are skeletal warriors located in Andorhal in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85644,
@@ -149,7 +148,7 @@ NS.RegisterNamedMob(44443, {
 -- === END: 44443 ===
 
 -- === ENTRY: 44489 ===
--- generated: 7fe77ab5fc2c
+-- generated: 6e2b4a028fd1
 NS.RegisterNamedMob(44489, {
     name = "Corn Stalker",
     subtitle = "Zombie",
@@ -163,7 +162,6 @@ NS.RegisterNamedMob(44489, {
         { "Status", "Killable" },
     },
     summary = [=[Corn Stalkers can be found at Dalson's Farm in Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85729,
@@ -181,7 +179,7 @@ NS.RegisterNamedMob(44489, {
 -- === END: 44489 ===
 
 -- === ENTRY: 109952 ===
--- generated: 8458b2c8f94b
+-- generated: 9aa3b5936901
 NS.RegisterNamedMob(109952, {
     name = "Dark-Sworn Warlock",
     subtitle = "Shadow Council",
@@ -197,7 +195,6 @@ NS.RegisterNamedMob(109952, {
     summary = [=[
         Dark-Sworn Warlocks are humans and Forsaken located in Caer Darrow in Western Plaguelands and in Tol Barad.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189992,
@@ -228,7 +225,7 @@ NS.RegisterNamedMob(109952, {
 -- === END: 109952 ===
 
 -- === ENTRY: 109953 ===
--- generated: 2ecbd4a9011d
+-- generated: c94fe965b87a
 NS.RegisterNamedMob(109953, {
     name = "Dark-Sworn Enforcer",
     subtitle = "Shadow Council",
@@ -244,7 +241,6 @@ NS.RegisterNamedMob(109953, {
     summary = [=[
         Dark-Sworn Enforcers are humans, orcs, and blood elves located in Caer Darrow in Western Plaguelands and in Tol Barad.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202704,
@@ -268,7 +264,7 @@ NS.RegisterNamedMob(109953, {
 -- === END: 109953 ===
 
 -- === ENTRY: 44315 ===
--- generated: fea2bb80df80
+-- generated: 6e83a736612d
 NS.RegisterNamedMob(44315, {
     name = "Desiccated Magus",
     subtitle = "Skeletal mage · Scourge",
@@ -286,7 +282,6 @@ NS.RegisterNamedMob(44315, {
     summary = [=[
         Desiccated Magi are skeletal mages located in Andorhal in the Western Plaguelands. They also appear there during I Intend to Live Forever.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79847,
@@ -343,7 +338,7 @@ NS.RegisterNamedMob(44444, {
 -- === END: 44444 ===
 
 -- === ENTRY: 51058 ===
--- generated: dff650be1e04
+-- generated: 7d5a8f58defb
 NS.RegisterNamedMob(51058, {
     name = "Aphis",
     subtitle = "Beetle",
@@ -357,7 +352,6 @@ NS.RegisterNamedMob(51058, {
         { "Status", "Killable" },
     },
     summary = [=[Aphis is a rare beetle that can be found in the Weeping Cave in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -378,7 +372,7 @@ NS.RegisterNamedMob(51058, {
 -- === END: 51058 ===
 
 -- === ENTRY: 44433 ===
--- generated: 39f3353b4d0c
+-- generated: 50a728ee2041
 NS.RegisterNamedMob(44433, {
     name = "Alliance Laborer",
     subtitle = "Human · Stormwind",
@@ -396,7 +390,6 @@ NS.RegisterNamedMob(44433, {
     summary = [=[
         Alliance Laborers are humans located in Felstone Field in Western Plaguelands. They get killed and transformed into Forsaken Troopers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85681,
@@ -414,7 +407,7 @@ NS.RegisterNamedMob(44433, {
 -- === END: 44433 ===
 
 -- === ENTRY: 44448 ===
--- generated: ae8abc0bee0c
+-- generated: 50c8e2dba428
 NS.RegisterNamedMob(44448, {
     name = "Andorhal Defender",
     subtitle = "Human · Stormwind",
@@ -430,7 +423,6 @@ NS.RegisterNamedMob(44448, {
         { "Status", "Killable" },
     },
     summary = [=[Andorhal Defenders are humans located in Andorhal in Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85525,
@@ -448,7 +440,7 @@ NS.RegisterNamedMob(44448, {
 -- === END: 44448 ===
 
 -- === ENTRY: andorhal_deathguard ===
--- generated: 07253bc83d6e
+-- generated: 873cf0d0e73b
 NS.RegisterNamedMob("andorhal_deathguard", {
     name = "Andorhal Deathguard",
     subtitle = "Forsaken · Undercity, Deathguard",
@@ -469,7 +461,6 @@ NS.RegisterNamedMob("andorhal_deathguard", {
 
         They appear to have glowing blue eyes, a death knight trait shared by several notable characters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85524,
@@ -487,7 +478,7 @@ NS.RegisterNamedMob("andorhal_deathguard", {
 -- === END: andorhal_deathguard ===
 
 -- === ENTRY: 177860 ===
--- generated: a3ac60393822
+-- generated: ee1bdda616cc
 NS.RegisterNamedMob(177860, {
     name = "Desiccated Swordsman",
     subtitle = "Skeletal warrior · Scourge",
@@ -504,7 +495,6 @@ NS.RegisterNamedMob(177860, {
     summary = [=[
         Desiccated Swordsmen are skeletal warriors located in Andorhal in the Western Plaguelands during I Intend to Live Forever.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 289636,
@@ -541,7 +531,7 @@ NS.RegisterNamedMob(44475, {
 -- === END: 44475 ===
 
 -- === ENTRY: 108815 ===
--- generated: 217504beb3db
+-- generated: 993d6540d102
 NS.RegisterNamedMob(108815, {
     name = "Anguished Spectre",
     subtitle = "Banshee",
@@ -557,7 +547,6 @@ NS.RegisterNamedMob(108815, {
     summary = [=[
         Anguished Spectres are banshees located in Sorrow Hill in the Western Plaguelands during the Seeking Guidance questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201686,
@@ -584,7 +573,7 @@ NS.RegisterNamedMob(108815, {
 -- === END: 108815 ===
 
 -- === ENTRY: 50345 ===
--- generated: b31fe0513ca7
+-- generated: 890e6f3c6b0f
 NS.RegisterNamedMob(50345, {
     name = "Alit",
     subtitle = "Owl",
@@ -600,7 +589,6 @@ NS.RegisterNamedMob(50345, {
     summary = [=[
         Alit is a rare owl that can be found flying around in an area to the west of Andorhal in Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5708,
@@ -614,7 +602,7 @@ NS.RegisterNamedMob(50345, {
 -- === END: 50345 ===
 
 -- === ENTRY: 109605 ===
--- generated: ae58ed2d0c70
+-- generated: 02e2b04c4f0a
 NS.RegisterNamedMob(109605, {
     name = "Braelyn Firehand",
     subtitle = "Blood elf · Shadow Council",
@@ -632,7 +620,6 @@ NS.RegisterNamedMob(109605, {
     summary = [=[
         Braelyn Firehand was a blood elf quest giver located at Sun Rock Retreat in the Stonetalon Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220671,
@@ -680,7 +667,7 @@ NS.RegisterNamedMob(109605, {
 -- === END: 109605 ===
 
 -- === ENTRY: 44484 ===
--- generated: e7b3b7b63d19
+-- generated: 90f6c2c8a333
 NS.RegisterNamedMob(44484, {
     name = "Flesh-Cobbled Brute",
     subtitle = "Wight · Cult of the Damned",
@@ -695,7 +682,6 @@ NS.RegisterNamedMob(44484, {
         { "Status", "Killable" },
     },
     summary = [=[Flesh-Cobbled Brutes are wights in the Weeping Cave in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91335,
@@ -722,7 +708,7 @@ NS.RegisterNamedMob(44484, {
 -- === END: 44484 ===
 
 -- === ENTRY: 50778 ===
--- generated: 78cb55380c88
+-- generated: 9d866265e5fb
 NS.RegisterNamedMob(50778, {
     name = "Ironweb",
     subtitle = "Bone spider",
@@ -738,7 +724,6 @@ NS.RegisterNamedMob(50778, {
     summary = [=[
         Ironweb is a rare bone spider that can be found directly to the southwest of the Writhing Haunt in the Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -752,7 +737,7 @@ NS.RegisterNamedMob(50778, {
 -- === END: 50778 ===
 
 -- === ENTRY: 1847 ===
--- generated: a369831f2648
+-- generated: 33b9bfaf7ec4
 NS.RegisterNamedMob(1847, {
     name = "Foulmane",
     subtitle = "Ghoul · Scourge",
@@ -771,7 +756,6 @@ NS.RegisterNamedMob(1847, {
 
         With the land slowly being cleansed, Foulmane retreated to Sorrow Hill Crypt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -795,7 +779,7 @@ NS.RegisterNamedMob(1847, {
 -- === END: 1847 ===
 
 -- === ENTRY: 108824 ===
--- generated: 54ff4712d4c8
+-- generated: 54f4f1abe1f1
 NS.RegisterNamedMob(108824, {
     name = "Disturbed Resident",
     subtitle = "Human",
@@ -812,7 +796,6 @@ NS.RegisterNamedMob(108824, {
     summary = [=[
         Disturbed Residents are human ghosts located in Sorrow Hill in the Western Plaguelands during the Seeking Guidance questline. After being defeated, their spirits ascend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219015,
@@ -839,7 +822,7 @@ NS.RegisterNamedMob(108824, {
 -- === END: 108824 ===
 
 -- === ENTRY: 4472 ===
--- generated: 1fef5512fe5b
+-- generated: 4319be4f03df
 NS.RegisterNamedMob(4472, {
     name = "Haunting Vision",
     subtitle = "Wraith · Scourge",
@@ -854,7 +837,6 @@ NS.RegisterNamedMob(4472, {
         { "Status", "Killable" },
     },
     summary = [=[Haunting Visions are wraiths inhabiting Gahrron's Withering in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85786,
@@ -875,7 +857,7 @@ NS.RegisterNamedMob(4472, {
 -- === END: 4472 ===
 
 -- === ENTRY: 44482 ===
--- generated: 9566ab6ac76f
+-- generated: 1cb79a895cac
 NS.RegisterNamedMob(44482, {
     name = "Hulking Plaguebear",
     subtitle = "Plagued bear",
@@ -889,7 +871,6 @@ NS.RegisterNamedMob(44482, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Plaguebears are brown plagued bears found in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85419,
@@ -914,7 +895,7 @@ NS.RegisterNamedMob(44482, {
 -- === END: 44482 ===
 
 -- === ENTRY: 50937 ===
--- generated: 9cf8b58499f7
+-- generated: 6a441f659784
 NS.RegisterNamedMob(50937, {
     name = "Hamhide",
     subtitle = "Boar",
@@ -930,7 +911,6 @@ NS.RegisterNamedMob(50937, {
     summary = [=[
         Hamhide is a rare boar found wandering near the hills to the southwest of Northridge Lumber Camp in Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -944,7 +924,7 @@ NS.RegisterNamedMob(50937, {
 -- === END: 50937 ===
 
 -- === ENTRY: 44485 ===
--- generated: d7da148d0dfe
+-- generated: 31c49d2fd6dc
 NS.RegisterNamedMob(44485, {
     name = "Flesh-Cobbled Ripper",
     subtitle = "Wight · Cult of the Damned",
@@ -959,7 +939,6 @@ NS.RegisterNamedMob(44485, {
         { "Status", "Killable" },
     },
     summary = [=[Flesh-Cobbled Rippers are wights in the Weeping Cave in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -996,7 +975,7 @@ NS.RegisterNamedMob(1802, {
 -- === END: 1802 ===
 
 -- === ENTRY: 44481 ===
--- generated: 3f69d8f9a56d
+-- generated: 3ece1299695e
 NS.RegisterNamedMob(44481, {
     name = "Diseased Hawk",
     subtitle = "Hawk",
@@ -1012,7 +991,6 @@ NS.RegisterNamedMob(44481, {
     summary = [=[
         Diseased Hawks are undead hawks circling above a hill just east of the Menders' Stead in the Western Plaguelands. They are normally unattackable, but during A Different Approach players are tasked with bringing them down and killing them with Zen'Kiki's help.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81236,
@@ -1030,7 +1008,7 @@ NS.RegisterNamedMob(44481, {
 -- === END: 44481 ===
 
 -- === ENTRY: 45212 ===
--- generated: 870fcaa014f1
+-- generated: b10f358ae1ac
 NS.RegisterNamedMob(45212, {
     name = "Gory",
     subtitle = "Abomination · Independent, Alliance (favor)",
@@ -1045,7 +1023,6 @@ NS.RegisterNamedMob(45212, {
         { "Status", "Active" },
     },
     summary = [=[Gory is an abomination found at the Writhing Haunt in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1091,7 +1068,7 @@ NS.RegisterNamedMob(45212, {
 -- === END: 45212 ===
 
 -- === ENTRY: 1815 ===
--- generated: aad3b216842d
+-- generated: 284b94a10d98
 NS.RegisterNamedMob(1815, {
     name = "Diseased Black Bear",
     subtitle = "Plagued bear",
@@ -1105,7 +1082,6 @@ NS.RegisterNamedMob(1815, {
         { "Status", "Killable" },
     },
     summary = [=[Diseased Black Bears are black plagued bears found in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -1126,7 +1102,7 @@ NS.RegisterNamedMob(1815, {
 -- === END: 1815 ===
 
 -- === ENTRY: 1817 ===
--- generated: b8385986d71a
+-- generated: 5c61c12c8c3f
 NS.RegisterNamedMob(1817, {
     name = "Diseased Wolf",
     subtitle = "Wolf",
@@ -1140,7 +1116,6 @@ NS.RegisterNamedMob(1817, {
         { "Status", "Killable" },
     },
     summary = [=[Diseased Wolves are wolves found in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -1168,7 +1143,7 @@ NS.RegisterNamedMob(1817, {
 -- === END: 1817 ===
 
 -- === ENTRY: 109608 ===
--- generated: 0607787a1654
+-- generated: 66b1918186d2
 NS.RegisterNamedMob(109608, {
     name = "Jergosh the Invoker",
     subtitle = "Orc · Shadow Council, Searing Blade",
@@ -1183,7 +1158,6 @@ NS.RegisterNamedMob(109608, {
         { "Status", "Deceased (lore)" },
     },
     summary = [=[Jergosh the Invoker is an orc warlock.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189992,
@@ -1234,7 +1208,7 @@ NS.RegisterNamedMob(109608, {
 -- === END: 109608 ===
 
 -- === ENTRY: 50809 ===
--- generated: bbe9e650c68b
+-- generated: 594b1350ac6b
 NS.RegisterNamedMob(50809, {
     name = "Heress",
     subtitle = "Vulture",
@@ -1250,7 +1224,6 @@ NS.RegisterNamedMob(50809, {
     summary = [=[
         Heress is a rare vulture that can be found directly to the northwest of Felstone Field in Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8139,
@@ -1269,7 +1242,7 @@ NS.RegisterNamedMob(50809, {
 -- === END: 50809 ===
 
 -- === ENTRY: 1849 ===
--- generated: abca54f63e77
+-- generated: d6143015e351
 NS.RegisterNamedMob(1849, {
     name = "Dreadwhisper",
     subtitle = "Shade · Scourge",
@@ -1284,7 +1257,6 @@ NS.RegisterNamedMob(1849, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadwhisper is a rare shade found in the barn at Gahrron's Withering in Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -1314,7 +1286,7 @@ NS.RegisterNamedMob(1849, {
 -- === END: 1849 ===
 
 -- === ENTRY: 44317 ===
--- generated: 062866fcfcd9
+-- generated: 358e858a7676
 NS.RegisterNamedMob(44317, {
     name = "The Ravenian",
     subtitle = "Wight",
@@ -1330,7 +1302,6 @@ NS.RegisterNamedMob(44317, {
     summary = [=[
         The Ravenian is an elite wight that appears during the Battle for Andorhal in Andorhal in the Western Plaguelands, where he is killed by Horde players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1353,7 +1324,7 @@ NS.RegisterNamedMob(44317, {
 -- === END: 44317 ===
 
 -- === ENTRY: 50931 ===
--- generated: 7249579d02b0
+-- generated: 878201cc900f
 NS.RegisterNamedMob(50931, {
     name = "Mange",
     subtitle = "Plagued bear",
@@ -1368,7 +1339,6 @@ NS.RegisterNamedMob(50931, {
     summary = [=[
         Mange is a rare plagued bear that can be found just to the east of Gahrron's Withering in Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87187,
@@ -1387,7 +1357,7 @@ NS.RegisterNamedMob(50931, {
 -- === END: 50931 ===
 
 -- === ENTRY: 44562 ===
--- generated: 0d480477acb9
+-- generated: 36e24a600355
 NS.RegisterNamedMob(44562, {
     name = "Opengut Behemoth",
     subtitle = "Abomination",
@@ -1402,7 +1372,6 @@ NS.RegisterNamedMob(44562, {
         { "Status", "Killable" },
     },
     summary = [=[Opengut Behemoths are found in Andorhal in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1428,7 +1397,7 @@ NS.RegisterNamedMob(44562, {
 -- === END: 44562 ===
 
 -- === ENTRY: 1824 ===
--- generated: 166b64986cc5
+-- generated: 114a643feee1
 NS.RegisterNamedMob(1824, {
     name = "Plague Lurker",
     subtitle = "Spider",
@@ -1442,7 +1411,6 @@ NS.RegisterNamedMob(1824, {
         { "Status", "Killable" },
     },
     summary = [=[Plague Lurkers are spiders found in central Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85713,
@@ -1462,7 +1430,7 @@ NS.RegisterNamedMob(1824, {
 -- === END: 1824 ===
 
 -- === ENTRY: 44551 ===
--- generated: d5833704277e
+-- generated: 154c5890e545
 NS.RegisterNamedMob(44551, {
     name = "Rabid Fox",
     subtitle = "Fox",
@@ -1476,7 +1444,6 @@ NS.RegisterNamedMob(44551, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Foxes are foxes found in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85691,
@@ -1494,7 +1461,7 @@ NS.RegisterNamedMob(44551, {
 -- === END: 44551 ===
 
 -- === ENTRY: 44284 ===
--- generated: e34af785bf76
+-- generated: eb00fe8b66f4
 NS.RegisterNamedMob(44284, {
     name = "Northridge Spider",
     subtitle = "Spider",
@@ -1508,7 +1475,6 @@ NS.RegisterNamedMob(44284, {
         { "Status", "Killable" },
     },
     summary = [=[Northridge Spiders are spiders found at Northridge Lumber Camp in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -1522,7 +1488,7 @@ NS.RegisterNamedMob(44284, {
 -- === END: 44284 ===
 
 -- === ENTRY: 44442 ===
--- generated: 2584bd18043c
+-- generated: b399da519090
 NS.RegisterNamedMob(44442, {
     name = "Instructor Malicia",
     subtitle = "High elf · Cult of the Damned",
@@ -1539,7 +1505,6 @@ NS.RegisterNamedMob(44442, {
     summary = [=[
         Instructor Malicia is a high elf located at Malicia's Outpost in the Western Plaguelands. Formerly an instructor in Scholomance, she has begun field-training cultists near the Weeping Cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13747,
@@ -1564,7 +1529,7 @@ NS.RegisterNamedMob(44442, {
 -- === END: 44442 ===
 
 -- === ENTRY: 44488 ===
--- generated: 1335c3396666
+-- generated: 1a767ba5c5dd
 NS.RegisterNamedMob(44488, {
     name = "Pome Wraith",
     subtitle = "Skeletal mage",
@@ -1578,7 +1543,6 @@ NS.RegisterNamedMob(44488, {
         { "Status", "Killable" },
     },
     summary = [=[Pome Wraiths can be found at Dalson's Farm in Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85737,
@@ -1624,7 +1588,7 @@ NS.RegisterNamedMob(45239, {
 -- === END: 45239 ===
 
 -- === ENTRY: 111122 ===
--- generated: 11bba3091c33
+-- generated: 469c7e83dab6
 NS.RegisterNamedMob(111122, {
     name = "Large Vile Slime",
     subtitle = "Ooze",
@@ -1639,7 +1603,6 @@ NS.RegisterNamedMob(111122, {
         { "Status", "Killable" },
     },
     summary = [=[Large Vile Slime is an ooze found alongside the Thondroril River in Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37361,
@@ -1677,7 +1640,7 @@ NS.RegisterNamedMob(111122, {
 -- === END: 111122 ===
 
 -- === ENTRY: 177859 ===
--- generated: 57596a08a8f6
+-- generated: ffa7f782d003
 NS.RegisterNamedMob(177859, {
     name = "Opengut Abomination",
     subtitle = "Abomination · Scourge",
@@ -1692,7 +1655,6 @@ NS.RegisterNamedMob(177859, {
         { "Status", "Killable" },
     },
     summary = [=[Opengut Abominations are abominations located in Andorhal in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323309,
@@ -1710,7 +1672,7 @@ NS.RegisterNamedMob(177859, {
 -- === END: 177859 ===
 
 -- === ENTRY: 1850 ===
--- generated: aa76b0fad4bb
+-- generated: 802e850a6f24
 NS.RegisterNamedMob(1850, {
     name = "Putridius",
     subtitle = "Abomination · Scourge, Cult of the Damned",
@@ -1726,7 +1688,6 @@ NS.RegisterNamedMob(1850, {
     summary = [=[
         Putridius is a rare abomination found just before the portal to Scholomance in the Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10966,
@@ -1748,7 +1709,7 @@ NS.RegisterNamedMob(1850, {
 -- === END: 1850 ===
 
 -- === ENTRY: 50906 ===
--- generated: 69126e733f77
+-- generated: 6059f0f4f12e
 NS.RegisterNamedMob(50906, {
     name = "Mutilax",
     subtitle = "Wasp",
@@ -1764,7 +1725,6 @@ NS.RegisterNamedMob(50906, {
     summary = [=[
         Mutilax is a rare wasp that can be found to the northeast of Northridge Lumber Camp in Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1778,7 +1738,7 @@ NS.RegisterNamedMob(50906, {
 -- === END: 50906 ===
 
 -- === ENTRY: 44445 ===
--- generated: 36211b0e455d
+-- generated: c4c8b660285d
 NS.RegisterNamedMob(44445, {
     name = "Krastinovian Disciple",
     subtitle = "Cult of the Damned",
@@ -1795,7 +1755,6 @@ NS.RegisterNamedMob(44445, {
 
         They are apprentices of Doctor Theolen Krastinov.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38556,
@@ -1813,7 +1772,7 @@ NS.RegisterNamedMob(44445, {
 -- === END: 44445 ===
 
 -- === ENTRY: 51029 ===
--- generated: 72666631ed90
+-- generated: ae1195ff1a05
 NS.RegisterNamedMob(51029, {
     name = "Parasitus",
     subtitle = "Rock borer",
@@ -1829,7 +1788,6 @@ NS.RegisterNamedMob(51029, {
     summary = [=[
         Parasitus is a rare rock borer found in the Darrowmere Lake just to the west of Caer Darrow in Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44477,
@@ -1843,7 +1801,7 @@ NS.RegisterNamedMob(51029, {
 -- === END: 51029 ===
 
 -- === ENTRY: 44478 ===
--- generated: 016c3521fc19
+-- generated: f39d391d40b0
 NS.RegisterNamedMob(44478, {
     name = "Redpine Gnoll",
     subtitle = "Gnoll · Redpine tribe",
@@ -1862,7 +1820,6 @@ NS.RegisterNamedMob(44478, {
 
         Redpine Gnolls are gnolls located at Redpine Dell in the Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -1880,7 +1837,7 @@ NS.RegisterNamedMob(44478, {
 -- === END: 44478 ===
 
 -- === ENTRY: 45155 ===
--- generated: 854cddcab591
+-- generated: 4caa19b76e44
 NS.RegisterNamedMob(45155, {
     name = "Moldfang",
     subtitle = "Ghost · Redpine tribe",
@@ -1897,7 +1854,6 @@ NS.RegisterNamedMob(45155, {
     summary = [=[
         Moldfang is a gnoll ghost located in the Western Plaguelands. There is a smaller gnoll to his left that channels a shadow spell into Moldfang's body until the player attacks Moldfang.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86070,
@@ -1919,7 +1875,7 @@ NS.RegisterNamedMob(45155, {
 -- === END: 45155 ===
 
 -- === ENTRY: 1851 ===
--- generated: e6270c900ca4
+-- generated: 6b655033edff
 NS.RegisterNamedMob(1851, {
     name = "The Husk",
     subtitle = "Bog beast",
@@ -1933,7 +1889,6 @@ NS.RegisterNamedMob(1851, {
         { "Status", "Killable" },
     },
     summary = [=[The Husk is a rare bog beast found in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17230,
@@ -1976,7 +1931,7 @@ NS.RegisterNamedMob(44329, {
 -- === END: 44329 ===
 
 -- === ENTRY: 45154 ===
--- generated: 1979a27db605
+-- generated: bfc378b0f91c
 NS.RegisterNamedMob(45154, {
     name = "Redpine Necromancer",
     subtitle = "Gnoll · Redpine tribe",
@@ -1991,7 +1946,6 @@ NS.RegisterNamedMob(45154, {
         { "Status", "Killable" },
     },
     summary = [=[Redpine Necromancers are gnoll necromancers located in Hearthglen Pass in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86064,
@@ -2010,7 +1964,7 @@ NS.RegisterNamedMob(45154, {
 -- === END: 45154 ===
 
 -- === ENTRY: 1783 ===
--- generated: 257f8bf40c9b
+-- generated: c5b378a6a792
 NS.RegisterNamedMob(1783, {
     name = "Skeletal Flayer",
     subtitle = "Skeletal warrior · Scourge",
@@ -2027,7 +1981,6 @@ NS.RegisterNamedMob(1783, {
     summary = [=[
         Skeletal Flayers are skeletal warriors found in the Sorrow Hill Crypt in the Western Plaguelands during Ambushed! (Western Plaguelands).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85521,
@@ -2049,7 +2002,7 @@ NS.RegisterNamedMob(1783, {
 -- === END: 1783 ===
 
 -- === ENTRY: 1784 ===
--- generated: 1ab9d680515a
+-- generated: 9ce22b924cfa
 NS.RegisterNamedMob(1784, {
     name = "Skeletal Sorcerer",
     subtitle = "Skeletal mage · Scourge",
@@ -2066,7 +2019,6 @@ NS.RegisterNamedMob(1784, {
     summary = [=[
         Skeletal Sorcerers are skeletal mages of the Scourge in Sorrow Hill Crypt in the Western Plaguelands during the quest Ambushed! (Western Plaguelands)
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -2098,7 +2050,7 @@ NS.RegisterNamedMob(1784, {
 -- === END: 1784 ===
 
 -- === ENTRY: 44473 ===
--- generated: 5154c74442b9
+-- generated: e72a1b01ba52
 NS.RegisterNamedMob(44473, {
     name = "Shaggy Black Bear",
     subtitle = "Black bear",
@@ -2112,7 +2064,6 @@ NS.RegisterNamedMob(44473, {
         { "Status", "Killable" },
     },
     summary = [=[Shaggy Black Bears are black bears found in the southwestern area of Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85415,
@@ -2137,7 +2088,7 @@ NS.RegisterNamedMob(44473, {
 -- === END: 44473 ===
 
 -- === ENTRY: 45153 ===
--- generated: 470bf3ff02db
+-- generated: 1b0a03016ce6
 NS.RegisterNamedMob(45153, {
     name = "Redpine Looter",
     subtitle = "Gnoll · Redpine tribe",
@@ -2152,7 +2103,6 @@ NS.RegisterNamedMob(45153, {
         { "Status", "Killable" },
     },
     summary = [=[Redpine Looter are gnolls located at Taelan's Tower in Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14873,
@@ -2170,7 +2120,7 @@ NS.RegisterNamedMob(45153, {
 -- === END: 45153 ===
 
 -- === ENTRY: 11078 ===
--- generated: 62661e320fb6
+-- generated: c14b9d9ac02c
 NS.RegisterNamedMob(11078, {
     name = "Cauldron Lord Soulwrath",
     subtitle = "Wraith · Scourge",
@@ -2189,7 +2139,6 @@ NS.RegisterNamedMob(11078, {
 
         Soulwrath carries the key to the Gahrron's Withering Scourge Cauldron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85800,
@@ -2244,7 +2193,7 @@ NS.RegisterNamedMob(11078, {
 -- === END: 11078 ===
 
 -- === ENTRY: 44487 ===
--- generated: 8874838f22ad
+-- generated: e4102ddad9c7
 NS.RegisterNamedMob(44487, {
     name = "Thrashing Pumpkin",
     subtitle = "Squashling",
@@ -2258,7 +2207,6 @@ NS.RegisterNamedMob(44487, {
         { "Status", "Killable" },
     },
     summary = [=[Thrashing Pumpkins can be found at Dalson's Farm in Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85733,
@@ -2278,7 +2226,7 @@ NS.RegisterNamedMob(44487, {
 -- === END: 44487 ===
 
 -- === ENTRY: 108830 ===
--- generated: 06656292d8aa
+-- generated: 349b5b4784b9
 NS.RegisterNamedMob(108830, {
     name = "Risen Legionnaire",
     subtitle = "Skeleton",
@@ -2292,7 +2240,6 @@ NS.RegisterNamedMob(108830, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Legionnaires are skeletons located in Sorrow Hill in Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218992,
@@ -2323,7 +2270,7 @@ NS.RegisterNamedMob(108830, {
 -- === END: 108830 ===
 
 -- === ENTRY: 45156 ===
--- generated: 1326f00d1854
+-- generated: 76e646c29bb6
 NS.RegisterNamedMob(45156, {
     name = "Shadril",
     subtitle = "Spider",
@@ -2338,7 +2285,6 @@ NS.RegisterNamedMob(45156, {
     summary = [=[
         Shadril is a spider in the gold mine north of Hearthglen in the Western Plaguelands. It is terrorizing the Hearthglen Drudges within the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86071,
@@ -2368,7 +2314,7 @@ NS.RegisterNamedMob(45156, {
 -- === END: 45156 ===
 
 -- === ENTRY: 1837 ===
--- generated: e71d303f90e4
+-- generated: 707a5f55cf5a
 NS.RegisterNamedMob(1837, {
     name = "Scarlet Judge",
     subtitle = "Human · Scarlet Crusade",
@@ -2385,7 +2331,6 @@ NS.RegisterNamedMob(1837, {
     summary = [=[
         The Scarlet Judge is a rare human found in the Western Plaguelands. He can be found near some crates and raw unidentified meat. The judge is now one of the rare surviving Scarlet Crusade members in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14518,
@@ -2423,7 +2368,7 @@ NS.RegisterNamedMob(1837, {
 -- === END: 1837 ===
 
 -- === ENTRY: 1885 ===
--- generated: 09f18ffbac0c
+-- generated: 14ddd4ea6804
 NS.RegisterNamedMob(1885, {
     name = "Scarlet Smith",
     subtitle = "Human · Scarlet Crusade",
@@ -2440,7 +2385,6 @@ NS.RegisterNamedMob(1885, {
     summary = [=[
         The Scarlet Smith is a rare human found in the Western Plaguelands. Previously spawning in Hearthglen, the smith is now one of the rare surviving Scarlet Crusade members in the Western Plaguelands, living in the northern parts of the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11428,
@@ -2467,7 +2411,7 @@ NS.RegisterNamedMob(1885, {
 -- === END: 1885 ===
 
 -- === ENTRY: 1839 ===
--- generated: 317ff9d2517d
+-- generated: 57df1ac10a7b
 NS.RegisterNamedMob(1839, {
     name = "Scarlet High Clerist",
     subtitle = "Human · Scarlet Crusade",
@@ -2486,7 +2430,6 @@ NS.RegisterNamedMob(1839, {
 
         Since the Cataclysm, the high clerist is now one of the rare surviving Scarlet Crusade members in the area. He can be seen observing the corpses of his fellow crusaders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17141,
@@ -2517,7 +2460,7 @@ NS.RegisterNamedMob(1839, {
 -- === END: 1839 ===
 
 -- === ENTRY: 1838 ===
--- generated: bf54e3741a12
+-- generated: e92997155c90
 NS.RegisterNamedMob(1838, {
     name = "Scarlet Interrogator",
     subtitle = "Human · Scarlet Crusade",
@@ -2534,7 +2477,6 @@ NS.RegisterNamedMob(1838, {
     summary = [=[
         The Scarlet Interrogator is a rare human found in Dalson's Farm the Western Plaguelands. The interrogator is now one of the rare surviving Scarlet Crusade members in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11962,
@@ -2560,7 +2502,7 @@ NS.RegisterNamedMob(1838, {
 -- === END: 1838 ===
 
 -- === ENTRY: 111212 ===
--- generated: c245cb4510b3
+-- generated: da24245a67a3
 NS.RegisterNamedMob(111212, {
     name = "Spectral Mortar",
     subtitle = "Mortar",
@@ -2573,7 +2515,6 @@ NS.RegisterNamedMob(111212, {
         { "Location", "Western Plaguelands" },
     },
     summary = [=[Spectral Mortars are mortars located in Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spectral Mortar Shot",
@@ -2586,7 +2527,7 @@ NS.RegisterNamedMob(111212, {
 -- === END: 111212 ===
 
 -- === ENTRY: 1841 ===
--- generated: 6f88582c755b
+-- generated: b46daa30552d
 NS.RegisterNamedMob(1841, {
     name = "Scarlet Executioner",
     subtitle = "Human · Scarlet Crusade",
@@ -2603,7 +2544,6 @@ NS.RegisterNamedMob(1841, {
     summary = [=[
         The Scarlet Executioner is a rare human found in the Western Plaguelands. The executioner is now one of the rare surviving Scarlet Crusade members in the area. He is surrounded by bodies of gnolls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -2643,7 +2583,7 @@ NS.RegisterNamedMob(1841, {
 -- === END: 1841 ===
 
 -- === ENTRY: 44479 ===
--- generated: 9f26665a661a
+-- generated: 16e004d3a334
 NS.RegisterNamedMob(44479, {
     name = "Redpine Shaman",
     subtitle = "Gnoll · Redpine tribe",
@@ -2662,7 +2602,6 @@ NS.RegisterNamedMob(44479, {
 
         Redpine Shaman are gnolls located at Redpine Dell in the Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75068,
@@ -2687,7 +2626,7 @@ NS.RegisterNamedMob(44479, {
 -- === END: 44479 ===
 
 -- === ENTRY: 51031 ===
--- generated: e5e7376d357c
+-- generated: b91c58cbe08b
 NS.RegisterNamedMob(51031, {
     name = "Tracker (mastiff)",
     subtitle = "Mastiff",
@@ -2703,7 +2642,6 @@ NS.RegisterNamedMob(51031, {
     summary = [=[
         Tracker is a rare mastiff found in the hills just to the west of Malicia's Outpost in Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3150,
@@ -2723,7 +2661,7 @@ NS.RegisterNamedMob(51031, {
 -- === END: 51031 ===
 
 -- === ENTRY: 50922 ===
--- generated: 786c41a25991
+-- generated: 60dd1c78ca6c
 NS.RegisterNamedMob(50922, {
     name = "Warg",
     subtitle = "Worg",
@@ -2738,7 +2676,6 @@ NS.RegisterNamedMob(50922, {
     summary = [=[
         Warg is a rare worg found wandering a small area to the east of The Writhing Haunt in Western Plaguelands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5781,
@@ -2752,7 +2689,7 @@ NS.RegisterNamedMob(50922, {
 -- === END: 50922 ===
 
 -- === ENTRY: 44474 ===
--- generated: 9c24cce580a6
+-- generated: a93104ebd182
 NS.RegisterNamedMob(44474, {
     name = "Whitetail Fox",
     subtitle = "Fox",
@@ -2766,7 +2703,6 @@ NS.RegisterNamedMob(44474, {
         { "Status", "Killable" },
     },
     summary = [=[Whitetail Foxes are foxes found in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85690,
@@ -2789,7 +2725,7 @@ NS.RegisterNamedMob(44474, {
 -- === END: 44474 ===
 
 -- === ENTRY: 44486 ===
--- generated: 5ff339a6bdb0
+-- generated: 616cbae34bec
 NS.RegisterNamedMob(44486, {
     name = "Unholy Corpuscle",
     subtitle = "Ooze",
@@ -2803,7 +2739,6 @@ NS.RegisterNamedMob(44486, {
         { "Status", "Killable" },
     },
     summary = [=[Unholy Corpuscles are oozelings at the Weeping Cave in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86002,
@@ -2821,7 +2756,7 @@ NS.RegisterNamedMob(44486, {
 -- === END: 44486 ===
 
 -- === ENTRY: 1804 ===
--- generated: c92127765a9a
+-- generated: 3ecdefc3ba89
 NS.RegisterNamedMob(1804, {
     name = "Wailing Death",
     subtitle = "Banshee",
@@ -2835,7 +2770,6 @@ NS.RegisterNamedMob(1804, {
         { "Status", "Killable" },
     },
     summary = [=[Wailing Deaths are Scourge banshees found in the Western Plaguelands around Gahrron's Withering.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7713,
@@ -2849,7 +2783,7 @@ NS.RegisterNamedMob(1804, {
 -- === END: 1804 ===
 
 -- === ENTRY: 1822 ===
--- generated: 964d254d1f5c
+-- generated: ad33f60a016f
 NS.RegisterNamedMob(1822, {
     name = "Venom Mist Lurker",
     subtitle = "Tarantula",
@@ -2863,7 +2797,6 @@ NS.RegisterNamedMob(1822, {
         { "Status", "Killable" },
     },
     summary = [=[Venom Mist Lurkers are tarantulas found in the Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85826,
@@ -2886,7 +2819,7 @@ NS.RegisterNamedMob(1822, {
 -- === END: 1822 ===
 
 -- === ENTRY: 177856 ===
--- generated: 9901ab047c91
+-- generated: d598ce4bb965
 NS.RegisterNamedMob(177856, {
     name = "Vicious Ghoul (Western Plaguelands)",
     subtitle = "Ghoul · Scourge",
@@ -2904,7 +2837,6 @@ NS.RegisterNamedMob(177856, {
     summary = [=[
         Vicious Ghouls are ghouls located in Andorhal in the Western Plaguelands during I Intend to Live Forever.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357860,
@@ -2924,7 +2856,7 @@ NS.RegisterNamedMob(177856, {
 -- === END: 177856 ===
 
 -- === ENTRY: 14522 ===
--- generated: 5eabdc6683c8
+-- generated: 75e8cfbc73da
 NS.RegisterNamedMob(14522, {
     name = "Ur'dan",
     subtitle = "Orc · Shadow Council",
@@ -2946,7 +2878,6 @@ NS.RegisterNamedMob(14522, {
 
         Ur'dan joins Jergosh the Invoker to retrieve the Book of Medivh at Caer Darrow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79930,

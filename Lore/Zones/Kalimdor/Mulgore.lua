@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 36845 ===
--- generated: 984f8e1bd68e
+-- generated: d339d06334d6
 NS.RegisterNamedMob(36845, {
     name = "Agitated Earth Spirit",
     subtitle = "Earth elemental",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(36845, {
         { "Location", "Bael'dun Digsite, Mulgore" },
     },
     summary = [=[Agitated Earth Spirits are earth elementals located at Bael'dun Digsite in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81305,
@@ -57,7 +56,7 @@ NS.RegisterNamedMob(149340, {
 -- === END: 149340 ===
 
 -- === ENTRY: 3056 ===
--- generated: c509a726a28f
+-- generated: 64fe419bad60
 NS.RegisterNamedMob(3056, {
     name = "Ghost Howl",
     subtitle = "Wolf",
@@ -71,7 +70,6 @@ NS.RegisterNamedMob(3056, {
         { "Status", "Killable" },
     },
     summary = [=[Ghost Howl is a wolf found roaming the plains around the base of Thunder Bluff in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78832,
@@ -117,7 +115,7 @@ NS.RegisterNamedMob(3056, {
 -- === END: 3056 ===
 
 -- === ENTRY: 3051 ===
--- generated: fd2c0e1a5fc6
+-- generated: a9fbddb0d6b9
 NS.RegisterNamedMob(3051, {
     name = "Supervisor Fizsprocket",
     subtitle = "Goblin · Venture Company",
@@ -134,7 +132,6 @@ NS.RegisterNamedMob(3051, {
     summary = [=[
         Supervisor Fizsprocket is a goblin member of the Venture Company and the supervisor of the Venture Co. Mine in Mulgore. The Venture Co. was refused mining rights in Mulgore, but they would not take no for an answer. Mogul Razdunk and the company's advisory board were encouraging Fizsprocket to expand Mulgore operations to lumber harvesting as well. The board was going to provide the supervisor with several of their newest model shredders and raw materials to construct a mill. The tauren in the area were enraged with his mining division in their delicate land. Tauren Outrunners had destroyed one of the supply caravans on its way to the mine, and Morin Cloudstalker asked adventurers to kill Fizsprocket and take his clipboard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79733,
@@ -223,7 +220,7 @@ NS.RegisterNamedMob(2957, {
 -- === END: 2957 ===
 
 -- === ENTRY: 36943 ===
--- generated: 1487c17c2a0f
+-- generated: 8a22f66ef363
 NS.RegisterNamedMob(36943, {
     name = "Bristleback Invader",
     subtitle = "Quilboar · Bristleback tribe",
@@ -240,7 +237,6 @@ NS.RegisterNamedMob(36943, {
     summary = [=[
         Bristleback Invaders are quilboar members of the Bristleback tribe. These barbarous quilboar have slaughtered many tauren and destroyed their homes. They fight the Fledgling Braves in the Thornsnarl, and are among the first enemies tauren braves must face.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81653,
@@ -288,7 +284,7 @@ NS.RegisterNamedMob(2956, {
 -- === END: 2956 ===
 
 -- === ENTRY: 5787 ===
--- generated: f51962787bbb
+-- generated: 1af8aee7ee33
 NS.RegisterNamedMob(5787, {
     name = "Enforcer Emilgund",
     subtitle = "Ogre · Venture Company",
@@ -305,7 +301,6 @@ NS.RegisterNamedMob(5787, {
     summary = [=[
         Enforcer Emilgund is a [[rare mob|rare] ogre who guards the entrance to the Venture Co. Mine in Mulgore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -328,7 +323,7 @@ NS.RegisterNamedMob(5787, {
 -- === END: 5787 ===
 
 -- === ENTRY: 3566 ===
--- generated: c66d5738e7b3
+-- generated: ec9841cf0110
 NS.RegisterNamedMob(3566, {
     name = "Flatland Prowler",
     subtitle = "Mountain lion",
@@ -342,7 +337,6 @@ NS.RegisterNamedMob(3566, {
         { "Status", "Killable" },
     },
     summary = [=[Flatland Prowlers are mountain lions found in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81683,
@@ -364,7 +358,7 @@ NS.RegisterNamedMob(3566, {
 -- === END: 3566 ===
 
 -- === ENTRY: 3232 ===
--- generated: cc6725ebc6ea
+-- generated: d6f67fd0713c
 NS.RegisterNamedMob(3232, {
     name = "Bristleback Interloper",
     subtitle = "Quilboar · Bristleback tribe",
@@ -379,7 +373,6 @@ NS.RegisterNamedMob(3232, {
         { "Status", "Killable" },
     },
     summary = [=[Bristleback Interlopers are quilboar found in Red Rocks in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81653,
@@ -407,7 +400,7 @@ NS.RegisterNamedMob(3232, {
 -- === END: 3232 ===
 
 -- === ENTRY: 3058 ===
--- generated: 4379064abe52
+-- generated: 2103802d2344
 NS.RegisterNamedMob(3058, {
     name = "Arra'chea",
     subtitle = "Kodo",
@@ -423,7 +416,6 @@ NS.RegisterNamedMob(3058, {
     summary = [=[
         Arra'chea is a named kodo found roaming the hills just east of Thunder Bluff. Its horn was once sought by Cairne Bloodhoof.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -457,7 +449,7 @@ NS.RegisterNamedMob(3058, {
 -- === END: 3058 ===
 
 -- === ENTRY: 36708 ===
--- generated: f58ffc800c28
+-- generated: e355fd18abcf
 NS.RegisterNamedMob(36708, {
     name = "Bristleback Gun Thief",
     subtitle = "Quilboar · Bristleback tribe",
@@ -474,7 +466,6 @@ NS.RegisterNamedMob(36708, {
     summary = [=[
         Bristleback Gun Thieves are quilboar who have stolen guns from a tauren village while the tauren were occupied with the attack on Camp Narache. Adana Thunderhorn would like to get them back. The gun thieves are seen firing their stolen weapons in the air in southern Mulgore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81653,
@@ -506,7 +497,7 @@ NS.RegisterNamedMob(36708, {
 -- === END: 36708 ===
 
 -- === ENTRY: 36696 ===
--- generated: 0cad9f162a14
+-- generated: e15d7057dfce
 NS.RegisterNamedMob(36696, {
     name = "Armored Battleboar",
     subtitle = "Boar · Bristleback tribe",
@@ -525,7 +516,6 @@ NS.RegisterNamedMob(36696, {
 
         Adana Thunderhorn asks adventurers to put down the boars and set fire to the troughs of meat they feed from.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3385,
@@ -539,7 +529,7 @@ NS.RegisterNamedMob(36696, {
 -- === END: 36696 ===
 
 -- === ENTRY: 36697 ===
--- generated: 8cf7b9283be5
+-- generated: 32c9288ad47e
 NS.RegisterNamedMob(36697, {
     name = "Bristleback Thorncaller",
     subtitle = "Quilboar · Bristleback tribe",
@@ -556,7 +546,6 @@ NS.RegisterNamedMob(36697, {
     summary = [=[
         Bristleback Thorncallers are quilboar thornweavers of the Bristleback tribe found in the Thornsnarl on Red Cloud Mesa. They are responsible for seeding and growing new thorned roots for the quilboar to live in. These thorns mar the land and choke out other life, turning the earth around them barren. The great Cataclysm has driven the Bristlebacks from their dens, and the Thorncallers have begun planting their thorns on Red Cloud Mesa. Adana Thunderhorn asks adventurers to kill the Thorncallers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81653,
@@ -581,7 +570,7 @@ NS.RegisterNamedMob(36697, {
 -- === END: 36697 ===
 
 -- === ENTRY: 2952 ===
--- generated: 19354cedbde2
+-- generated: 2ad19b0889e9
 NS.RegisterNamedMob(2952, {
     name = "Bristleback Invaders",
     subtitle = "Quilboar · Bristleback tribe",
@@ -596,7 +585,6 @@ NS.RegisterNamedMob(2952, {
         { "Status", "Killable" },
     },
     summary = [=[Bristleback Invaders are quilboar located in the Thornsnarl in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81653,
@@ -639,7 +627,7 @@ NS.RegisterNamedMob("gazelle_fawn", {
 -- === END: gazelle_fawn ===
 
 -- === ENTRY: 36828 ===
--- generated: 211242543ee8
+-- generated: 3f1872a12e4b
 NS.RegisterNamedMob(36828, {
     name = "Grimtotem Defiler",
     subtitle = "Tauren · Grimtotem tribe",
@@ -657,7 +645,6 @@ NS.RegisterNamedMob(36828, {
     summary = [=[
         Grimtotem Defilers are tauren of the Grimtotem tribe that wander around the Thunderhorn Water Well in Mulgore. After the Grimtotem were exiled following the Cataclysm, these vile tauren have tainted the well and guard it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grim Totem",
@@ -697,7 +684,7 @@ NS.RegisterNamedMob(2974, {
 -- === END: 2974 ===
 
 -- === ENTRY: 36832 ===
--- generated: a85d391ccf19
+-- generated: 181e6cbf5ab6
 NS.RegisterNamedMob(36832, {
     name = "Grimtotem Vandal",
     subtitle = "Tauren · Grimtotem tribe",
@@ -714,7 +701,6 @@ NS.RegisterNamedMob(36832, {
     summary = [=[
         Grimtotem Stragglers are members of the Grimtotem tribe that wander around the Wildmane Water Well in Mulgore. After the Grimtotem were exiled following the Cataclysm, these vile tauren have tainted the well and guard it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grim Totem",
@@ -739,7 +725,7 @@ NS.RegisterNamedMob(36832, {
 -- === END: 36832 ===
 
 -- === ENTRY: 36825 ===
--- generated: db2089ef27d6
+-- generated: 8c20037518af
 NS.RegisterNamedMob(36825, {
     name = "Grimtotem Straggler",
     subtitle = "Tauren · Grimtotem tribe",
@@ -756,7 +742,6 @@ NS.RegisterNamedMob(36825, {
     summary = [=[
         Grimtotem Stragglers are members of the Grimtotem tribe that wander around the Winterhoof Water Well in Mulgore. After the Grimtotem were exiled following the Cataclysm, these vile tauren have tainted the well and guard it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grim Totem",
@@ -811,7 +796,7 @@ NS.RegisterNamedMob(43975, {
 -- === END: 43975 ===
 
 -- === ENTRY: 37178 ===
--- generated: e0b8d5a28919
+-- generated: 24d61b0fd488
 NS.RegisterNamedMob(37178, {
     name = "Grimtotem Defender",
     subtitle = "Tauren · Grimtotem tribe",
@@ -826,7 +811,6 @@ NS.RegisterNamedMob(37178, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Defenders are tauren battling against Thunder Bluff Braves in Stonetalon Pass in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -863,7 +847,7 @@ NS.RegisterNamedMob(37062, {
 -- === END: 37062 ===
 
 -- === ENTRY: 5785 ===
--- generated: 0301b572a480
+-- generated: a807f6bb3c03
 NS.RegisterNamedMob(5785, {
     name = "Sister Hatelash",
     subtitle = "Harpy · Windfury harpies",
@@ -878,7 +862,6 @@ NS.RegisterNamedMob(5785, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Hatelash is a rare harpy found in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81181,
@@ -913,7 +896,7 @@ NS.RegisterNamedMob(5785, {
 -- === END: 5785 ===
 
 -- === ENTRY: 36827 ===
--- generated: f946348de446
+-- generated: a8fa7432fd7e
 NS.RegisterNamedMob(36827, {
     name = "Grimtotem Vagabond",
     subtitle = "Tauren · Grimtotem tribe",
@@ -931,7 +914,6 @@ NS.RegisterNamedMob(36827, {
     summary = [=[
         Grimtotem Vagabonds are tauren of the Grimtotem tribe that wander around the Thunderhorn Water Well in Mulgore. After the Grimtotem were exiled following the Cataclysm, these vile tauren have tainted the well and guard it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grim Totem",
@@ -976,7 +958,7 @@ NS.RegisterNamedMob(2973, {
 -- === END: 2973 ===
 
 -- === ENTRY: 36931 ===
--- generated: cb179468c2b9
+-- generated: 8c08d1281755
 NS.RegisterNamedMob(36931, {
     name = "Orno Grimtotem",
     subtitle = "Tauren · Grimtotem tribe",
@@ -995,7 +977,6 @@ NS.RegisterNamedMob(36931, {
 
         During the subsequent battle, Orno became enraged when he realized there was a chance that he could lose. Upon this realization, he stunned his opponent and then was subsequently confronted by Baine Bloodhoof. Seeing this is to be the perfect chance, Orno ignored his former foe and ordered his men to attack the young Bloodhoof. However, Baine would prove himself to be no weakling and Orno would lose his life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -1034,7 +1015,7 @@ NS.RegisterNamedMob(2972, {
 -- === END: 2972 ===
 
 -- === ENTRY: 2949 ===
--- generated: f7bf33c0cb0a
+-- generated: 1f2232732904
 NS.RegisterNamedMob(2949, {
     name = "Palemane Tanner",
     subtitle = "Gnoll · Palemane tribe",
@@ -1051,7 +1032,6 @@ NS.RegisterNamedMob(2949, {
     summary = [=[
         Palemane Tanners are Palemane gnolls found in both Palemane Rock and the gnoll camp under Red Cloud Mesa in Mulgore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9739,
@@ -1114,7 +1094,7 @@ NS.RegisterNamedMob(43976, {
 -- === END: 43976 ===
 
 -- === ENTRY: 3068 ===
--- generated: c86ee3cb946c
+-- generated: b4a2300c8794
 NS.RegisterNamedMob(3068, {
     name = "Mazzranache",
     subtitle = "Tallstrider",
@@ -1130,7 +1110,6 @@ NS.RegisterNamedMob(3068, {
     summary = [=[
         Mazzranache is a rare tallstrider found in Mulgore, south-west of Thunder Bluff. He has a unique, pink skin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7272,
@@ -1165,7 +1144,7 @@ NS.RegisterNamedMob(3068, {
 -- === END: 3068 ===
 
 -- === ENTRY: 149452 ===
--- generated: 7538c8bc86ef
+-- generated: 58c583bcd6c6
 NS.RegisterNamedMob(149452, {
     name = "Necrofiend",
     subtitle = "Haunt",
@@ -1181,7 +1160,6 @@ NS.RegisterNamedMob(149452, {
     summary = [=[
         Necrofiends are haunts found in the Sun Rock Retreat, Stonetalon Mountains when crossed over into the Shadowlands. They later attacked Bloodhoof Village in Mulgore during the Heritage of the Shu'halo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304249,
@@ -1199,7 +1177,7 @@ NS.RegisterNamedMob(149452, {
 -- === END: 149452 ===
 
 -- === ENTRY: 2950 ===
--- generated: b0694c7be6a3
+-- generated: a7a79e4d97a8
 NS.RegisterNamedMob(2950, {
     name = "Palemane Skinner",
     subtitle = "Gnoll · Palemane tribe",
@@ -1216,7 +1194,6 @@ NS.RegisterNamedMob(2950, {
     summary = [=[
         Palemane Skinners are Palemane gnolls found in both Palemane Rock and the gnoll camp under Red Cloud Mesa in Mulgore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81705,
@@ -1234,7 +1211,7 @@ NS.RegisterNamedMob(2950, {
 -- === END: 2950 ===
 
 -- === ENTRY: 2958 ===
--- generated: 34f87349f5fb
+-- generated: 26c1cc65cfc9
 NS.RegisterNamedMob(2958, {
     name = "Prairie Wolf",
     subtitle = "Wolf",
@@ -1249,7 +1226,6 @@ NS.RegisterNamedMob(2958, {
         { "Status", "Killable" },
     },
     summary = [=[Prairie Wolves are wolves found in the areas west and south of Bloodhoof Village in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5781,
@@ -1280,7 +1256,7 @@ NS.RegisterNamedMob(2958, {
 -- === END: 2958 ===
 
 -- === ENTRY: 2951 ===
--- generated: 88264abf2fc8
+-- generated: e808a6ef13f8
 NS.RegisterNamedMob(2951, {
     name = "Palemane Poacher",
     subtitle = "Gnoll · Palemane tribe",
@@ -1297,7 +1273,6 @@ NS.RegisterNamedMob(2951, {
     summary = [=[
         Palemane Poachers are Palemane gnolls found in both Palemane Rock and the gnoll camp under Red Cloud Mesa in Mulgore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80009,
@@ -1320,7 +1295,7 @@ NS.RegisterNamedMob(2951, {
 -- === END: 2951 ===
 
 -- === ENTRY: 2959 ===
--- generated: fa79a5296863
+-- generated: c865fb7a8148
 NS.RegisterNamedMob(2959, {
     name = "Prairie Stalker",
     subtitle = "Wolf",
@@ -1333,7 +1308,6 @@ NS.RegisterNamedMob(2959, {
         { "Location", "Mulgore" },
     },
     summary = [=[Prairie Stalkers are wolves found in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -1356,7 +1330,7 @@ NS.RegisterNamedMob(2959, {
 -- === END: 2959 ===
 
 -- === ENTRY: 2955 ===
--- generated: 9b009ffc34e3
+-- generated: 14d5be5e2ee6
 NS.RegisterNamedMob(2955, {
     name = "Plainstrider",
     subtitle = "Tallstrider",
@@ -1372,7 +1346,6 @@ NS.RegisterNamedMob(2955, {
     summary = [=[
         Plainstriders are tallstriders that are native to Red Cloud Mesa in Mulgore. They are colored brown. Often, they are hunted for their meat and feathers by the tauren in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66060,
@@ -1394,7 +1367,7 @@ NS.RegisterNamedMob(2955, {
 -- === END: 2955 ===
 
 -- === ENTRY: 2960 ===
--- generated: 50fb49e3d66c
+-- generated: a700a3b356a5
 NS.RegisterNamedMob(2960, {
     name = "Prairie Wolf Alpha",
     subtitle = "Wolf",
@@ -1410,7 +1383,6 @@ NS.RegisterNamedMob(2960, {
     summary = [=[
         Prairie Wolf Alphas are wolves found in northern Mulgore. In Classic, they can also be found in eastern Mulgore along the road to the Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -1448,7 +1420,7 @@ NS.RegisterNamedMob(2960, {
 -- === END: 2960 ===
 
 -- === ENTRY: 149698 ===
--- generated: 1ced55df3a56
+-- generated: 18bedece2065
 NS.RegisterNamedMob(149698, {
     name = "Malicious Spirit (Mulgore)",
     subtitle = "Ghost",
@@ -1464,7 +1436,6 @@ NS.RegisterNamedMob(149698, {
     summary = [=[
         Malicious Spirits are ghosts that attack Bloodhoof Village in Mulgore during the Heritage of the Shu'halo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304244,
@@ -1487,7 +1458,7 @@ NS.RegisterNamedMob(149698, {
 -- === END: 149698 ===
 
 -- === ENTRY: 5786 ===
--- generated: 54895eaf230e
+-- generated: ccfb89b7706c
 NS.RegisterNamedMob(5786, {
     name = "Snagglespear",
     subtitle = "Gnoll · Palemane tribe",
@@ -1504,7 +1475,6 @@ NS.RegisterNamedMob(5786, {
     summary = [=[
         Snagglespear is a rare gnoll found in the gnoll camps south of Bloodhoof Village in Mulgore. He may be the leader of the Palemane tribe. He is on a 1-2 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1532,7 +1502,7 @@ NS.RegisterNamedMob(5786, {
 -- === END: 5786 ===
 
 -- === ENTRY: 5807 ===
--- generated: 99c0122410d0
+-- generated: 41e227490eaa
 NS.RegisterNamedMob(5807, {
     name = "The Rake",
     subtitle = "Lion",
@@ -1548,7 +1518,6 @@ NS.RegisterNamedMob(5807, {
     summary = [=[
         The Rake is a rare mob lion found in Mulgore, east of Thunder Bluff in the Golden Plains. He is on a one hour spawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -1577,7 +1546,7 @@ NS.RegisterNamedMob(5807, {
 -- === END: 5807 ===
 
 -- === ENTRY: 36712 ===
--- generated: b31f1bde345d
+-- generated: 434504d84da5
 NS.RegisterNamedMob(36712, {
     name = "Chief Squealer Thornmantle",
     subtitle = "Quilboar · Bristleback tribe",
@@ -1597,7 +1566,6 @@ NS.RegisterNamedMob(36712, {
 
         After the death of Chief Sharptusk Thornmantle, Squealer took leadership of the tribe and became known as Chief Squealer Thornmantle. He led the Bristleback attack on Camp Narache, killing Greatmother Hawkwind. He fled and hid afterwards and now hides in Thornmantle's Hideout, fending off any braves the tauren send in after him. Adana Thunderhorn asks adventurers to kill Thornmantle and bring his mane back to Chief Hawkwind in honor of the Greatmother.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81691,
@@ -1626,7 +1594,7 @@ NS.RegisterNamedMob(36712, {
 -- === END: 36712 ===
 
 -- === ENTRY: 2971 ===
--- generated: 5ed8edc6b161
+-- generated: 2596a6bcff3e
 NS.RegisterNamedMob(2971, {
     name = "Taloned Swoop",
     subtitle = "Vulture",
@@ -1640,7 +1608,6 @@ NS.RegisterNamedMob(2971, {
         { "Status", "Killable" },
     },
     summary = [=[Taloned Swoops are vultures found in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81680,
@@ -1661,7 +1628,7 @@ NS.RegisterNamedMob(2971, {
 -- === END: 2971 ===
 
 -- === ENTRY: 43599 ===
--- generated: 81ba5992c8db
+-- generated: 73a7d64f0f55
 NS.RegisterNamedMob(43599, {
     name = "Thornguard (quilboar)",
     subtitle = "Quilboar · Bristleback tribe",
@@ -1678,7 +1645,6 @@ NS.RegisterNamedMob(43599, {
     summary = [=[
         The Thornguards are two Bristleback quilboar who guard the entrance to Thornmantle's Hideout on Red Cloud Mesa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81653,
@@ -1697,7 +1663,7 @@ NS.RegisterNamedMob(43599, {
 -- === END: 43599 ===
 
 -- === ENTRY: 2970 ===
--- generated: 264a1314e46d
+-- generated: 5b80961f41dc
 NS.RegisterNamedMob(2970, {
     name = "Swoop",
     subtitle = "Vulture",
@@ -1711,7 +1677,6 @@ NS.RegisterNamedMob(2970, {
         { "Status", "Killable" },
     },
     summary = [=[Swoops are vultures found in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77522,
@@ -1729,7 +1694,7 @@ NS.RegisterNamedMob(2970, {
 -- === END: 2970 ===
 
 -- === ENTRY: 2978 ===
--- generated: b5d3b183914e
+-- generated: 258df36db6a8
 NS.RegisterNamedMob(2978, {
     name = "Venture Co. Worker",
     subtitle = "Venture Company",
@@ -1744,7 +1709,6 @@ NS.RegisterNamedMob(2978, {
     summary = [=[
         Venture Co. Workers are members of the Venture Company found in the Venture Co. Mine in Mulgore. Their project overseer is Supervisor Fizsprocket.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46202,
@@ -1771,7 +1735,7 @@ NS.RegisterNamedMob(2978, {
 -- === END: 2978 ===
 
 -- === ENTRY: 151225 ===
--- generated: 823297436dd4
+-- generated: 765b2fcefdb7
 NS.RegisterNamedMob(151225, {
     name = "Venture Lackey",
     subtitle = "Venture Company",
@@ -1786,7 +1750,6 @@ NS.RegisterNamedMob(151225, {
     summary = [=[
         Venture Lackeys are Dark Iron dwarves, jungle trolls, and humans accompanying Verd Twiceswindle by a cave north of Red Rocks in Mulgore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271652,
@@ -1800,7 +1763,7 @@ NS.RegisterNamedMob(151225, {
 -- === END: 151225 ===
 
 -- === ENTRY: 2963 ===
--- generated: b70914515fc3
+-- generated: 7109bfeba58a
 NS.RegisterNamedMob(2963, {
     name = "Windfury Wind Witch",
     subtitle = "Harpy · Windfury harpies",
@@ -1814,7 +1777,6 @@ NS.RegisterNamedMob(2963, {
         { "Location", "Mulgore" },
     },
     summary = [=[Windfury Wind Witches are Windfury harpies found in various locations in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81181,
@@ -1862,7 +1824,7 @@ NS.RegisterNamedMob(2977, {
 -- === END: 2977 ===
 
 -- === ENTRY: 2964 ===
--- generated: d94ce8ab3d44
+-- generated: f165b77decc4
 NS.RegisterNamedMob(2964, {
     name = "Windfury Sorceress",
     subtitle = "Harpy · Windfury harpies",
@@ -1877,7 +1839,6 @@ NS.RegisterNamedMob(2964, {
         { "Status", "Killable" },
     },
     summary = [=[Windfury Sorceresses are Windfury harpies found in various locations in northern Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79913,
@@ -1907,7 +1868,7 @@ NS.RegisterNamedMob(2964, {
 -- === END: 2964 ===
 
 -- === ENTRY: 2976 ===
--- generated: a174da1e0b66
+-- generated: 6e15bc42da04
 NS.RegisterNamedMob(2976, {
     name = "Venture Co. Laborer",
     subtitle = "Venture Company",
@@ -1922,7 +1883,6 @@ NS.RegisterNamedMob(2976, {
     summary = [=[
         Venture Co. Laborers are members of the Venture Company that can be found wandering the Ravaged Caravan in Mulgore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81772,
@@ -1943,7 +1903,7 @@ NS.RegisterNamedMob(2976, {
 -- === END: 2976 ===
 
 -- === ENTRY: 43720 ===
--- generated: f72233f2d244
+-- generated: 97a3601015cd
 NS.RegisterNamedMob(43720, {
     name = "\"Pokey\" Thornmantle",
     subtitle = "Quilboar · Bristleback tribe",
@@ -1960,7 +1920,6 @@ NS.RegisterNamedMob(43720, {
     summary = [=[
         "Pokey" Thornmantle is a rare quilboar found near the battleboar pens south of Camp Narache. He wields a fish as a weapon and it is possible that he is a relative of "Squealer" Thornmantle. He always drops a small pouch of a random color.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81653,
@@ -1986,7 +1945,7 @@ NS.RegisterNamedMob(43720, {
 -- === END: 43720 ===
 
 -- === ENTRY: 2979 ===
--- generated: 37c2ea3a0204
+-- generated: 978c6b0bf547
 NS.RegisterNamedMob(2979, {
     name = "Venture Co. Supervisor",
     subtitle = "Venture Company",
@@ -2000,7 +1959,6 @@ NS.RegisterNamedMob(2979, {
     summary = [=[
         Venture Co. Supervisors are members of the Venture Company located at the Venture Co. Mine in Mulgore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81754,
@@ -2046,7 +2004,7 @@ NS.RegisterNamedMob(53561, {
 -- === END: 53561 ===
 
 -- === ENTRY: 2965 ===
--- generated: 21d9963f58d1
+-- generated: 7104d0d3a905
 NS.RegisterNamedMob(2965, {
     name = "Windfury Matriarch",
     subtitle = "Harpy · Windfury harpies",
@@ -2061,7 +2019,6 @@ NS.RegisterNamedMob(2965, {
         { "Status", "Killable" },
     },
     summary = [=[Windfury Matriarchs are Windfury harpies found in various locations in northern Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81707,
@@ -2079,7 +2036,7 @@ NS.RegisterNamedMob(2965, {
 -- === END: 2965 ===
 
 -- === ENTRY: 2966 ===
--- generated: e7c45f8f17de
+-- generated: 96ad8b3474ea
 NS.RegisterNamedMob(2966, {
     name = "Young Battleboar",
     subtitle = "Boar · Bristleback tribe",
@@ -2096,7 +2053,6 @@ NS.RegisterNamedMob(2966, {
     summary = [=[
         Battleboars are boars found in Red Cloud Mesa in Mulgore. Killing them and collecting their meat and snouts was required by Grull Hawkwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79581,
@@ -2114,7 +2070,7 @@ NS.RegisterNamedMob(2966, {
 -- === END: 2966 ===
 
 -- === ENTRY: 43613 ===
--- generated: 3f903da2bff8
+-- generated: df9dc344c104
 NS.RegisterNamedMob(43613, {
     name = "Doomsayer Wiserunner",
     subtitle = "Tauren · Twilight's Hammer",
@@ -2134,7 +2090,6 @@ NS.RegisterNamedMob(43613, {
 
         He was formerly known as Seer Wiserunner and once helped new tauren with their Rite of Wisdom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79857,
@@ -2183,7 +2138,7 @@ NS.RegisterNamedMob(43613, {
 -- === END: 43613 ===
 
 -- === ENTRY: 2969 ===
--- generated: 179bd6216ee9
+-- generated: f66ac78e18af
 NS.RegisterNamedMob(2969, {
     name = "Wiry Swoop",
     subtitle = "Vulture",
@@ -2196,7 +2151,6 @@ NS.RegisterNamedMob(2969, {
         { "Location", "Mulgore" },
     },
     summary = [=[Wiry Swoops are vultures found in Mulgore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81680,

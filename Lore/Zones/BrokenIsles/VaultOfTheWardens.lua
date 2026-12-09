@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 102583 ===
--- generated: bb1349b70dfe
+-- generated: cf0539c9acfa
 NS.RegisterNamedMob(102583, {
     name = "Fel Scorcher",
     subtitle = "Felstalker · Burning Legion",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(102583, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Scorchers are felstalkers located in the Demon Ward in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202663,
@@ -52,7 +51,7 @@ NS.RegisterNamedMob(102583, {
 -- === END: 102583 ===
 
 -- === ENTRY: 97677 ===
--- generated: 801bfffed1da
+-- generated: f1dfb8d7c6c1
 NS.RegisterNamedMob(97677, {
     name = "Barbed Spiderling",
     subtitle = "Aranasi spiderling",
@@ -68,7 +67,6 @@ NS.RegisterNamedMob(97677, {
     summary = [=[
         Barbed Spiderlings are aranasi spiderlings located in the Tomb of the Penitent in the Vault of the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193951,
@@ -82,7 +80,7 @@ NS.RegisterNamedMob(97677, {
 -- === END: 97677 ===
 
 -- === ENTRY: 97632 ===
--- generated: 5338330515f7
+-- generated: a589d78912e1
 NS.RegisterNamedMob(97632, {
     name = "Crusher (mo'arg)",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -97,7 +95,6 @@ NS.RegisterNamedMob(97632, {
         { "Status", "Killable" },
     },
     summary = [=[Crusher is a mo'arg brute located in the Ward of the Betrayer in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199556,
@@ -139,7 +136,7 @@ NS.RegisterNamedMob(97632, {
 -- === END: 97632 ===
 
 -- === ENTRY: 101901 ===
--- generated: f6db3c99f870
+-- generated: 608cb87865bc
 NS.RegisterNamedMob(101901, {
     name = "Explosive Inquisitor Eye",
     subtitle = "Guardian eye · Burning Legion",
@@ -154,7 +151,6 @@ NS.RegisterNamedMob(101901, {
         { "Status", "Killable" },
     },
     summary = [=[Explosive Inquisitor Eyes are guardian eyes located in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explosive Shadows",
@@ -171,7 +167,7 @@ NS.RegisterNamedMob(101901, {
 -- === END: 101901 ===
 
 -- === ENTRY: 97228 ===
--- generated: 72cb427c1ea5
+-- generated: 02163605c4e9
 NS.RegisterNamedMob(97228, {
     name = "Abyssal Shard",
     subtitle = "Abyssal · Burning Legion",
@@ -187,7 +183,6 @@ NS.RegisterNamedMob(97228, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Shards are abyssals located in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hellfire",
@@ -230,7 +225,7 @@ NS.RegisterNamedMob(100351, {
 -- === END: 100351 ===
 
 -- === ENTRY: 101508 ===
--- generated: 71c61487f669
+-- generated: 21445b444b62
 NS.RegisterNamedMob(101508, {
     name = "Doomguard (Vault of the Wardens)",
     subtitle = "Doomguard · Burning Legion",
@@ -245,7 +240,6 @@ NS.RegisterNamedMob(101508, {
         { "Status", "Killable" },
     },
     summary = [=[Doomguard are doomguard located in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt Volley",
@@ -273,7 +267,7 @@ NS.RegisterNamedMob(101508, {
 -- === END: 101508 ===
 
 -- === ENTRY: 92776 ===
--- generated: 761e0386d701
+-- generated: fa1dbfbb9d42
 NS.RegisterNamedMob(92776, {
     name = "Fel Shocktrooper",
     subtitle = "Felguard · Burning Legion",
@@ -289,7 +283,6 @@ NS.RegisterNamedMob(92776, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Shocktroopers are felguard located in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bladestorm",
@@ -323,7 +316,7 @@ NS.RegisterNamedMob(92776, {
 -- === END: 92776 ===
 
 -- === ENTRY: 100667 ===
--- generated: 471bb3c48291
+-- generated: ffcf3d144783
 NS.RegisterNamedMob(100667, {
     name = "Jin Featherfall",
     subtitle = "Night elf",
@@ -337,7 +330,6 @@ NS.RegisterNamedMob(100667, {
         { "Status", "Alive" },
     },
     summary = [=[Jin Featherfall is a night elf warden located in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97154,
@@ -355,7 +347,7 @@ NS.RegisterNamedMob(100667, {
 -- === END: 100667 ===
 
 -- === ENTRY: 95886 ===
--- generated: 61bdc54be84d
+-- generated: 06e0c521d0e1
 NS.RegisterNamedMob(95886, {
     name = "Ash'Golm",
     subtitle = "Molten giant",
@@ -370,7 +362,6 @@ NS.RegisterNamedMob(95886, {
         { "Status", "Killable" },
     },
     summary = [=[Ash'Golm (or Ash'golm) is a molten giant boss in the Vault of Ice in Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lava",
@@ -513,7 +504,7 @@ NS.RegisterNamedMob(95886, {
 -- === END: 95886 ===
 
 -- === ENTRY: 96783 ===
--- generated: 5bbc09b15664
+-- generated: 7c4ff74bfe3e
 NS.RegisterNamedMob(96783, {
     name = "Bastillax",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -532,7 +523,6 @@ NS.RegisterNamedMob(96783, {
 
         In the dungeon version of the Vault of the Wardens, Bastillax's corpse can be seen in the Chamber of Night, still lying in the same spot where he fell.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200002,
@@ -583,7 +573,7 @@ NS.RegisterNamedMob(96783, {
 -- === END: 96783 ===
 
 -- === ENTRY: 97678 ===
--- generated: ad71375b0dc9
+-- generated: e868ec8bef8f
 NS.RegisterNamedMob(97678, {
     name = "Aranasi Broodmother",
     subtitle = "Aranasi",
@@ -597,7 +587,6 @@ NS.RegisterNamedMob(97678, {
         { "Status", "Killable" },
     },
     summary = [=[Aranasi Broodmothers are aranasi located in the Tomb of the Penitent in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193997,
@@ -640,7 +629,7 @@ NS.RegisterNamedMob(99651, {
 -- === END: 99651 ===
 
 -- === ENTRY: 107101 ===
--- generated: 91646f15a341
+-- generated: 9022214ee959
 NS.RegisterNamedMob(107101, {
     name = "Fel Fury",
     subtitle = "Unbound fire elemental",
@@ -656,7 +645,6 @@ NS.RegisterNamedMob(107101, {
     summary = [=[
         Fel Furies are unbound fire elementals summoned by Tirathon Saltheril at the Warden's Court in the Vault of the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212547,
@@ -682,7 +670,7 @@ NS.RegisterNamedMob(107101, {
 -- === END: 107101 ===
 
 -- === ENTRY: 99657 ===
--- generated: c61ab5511a71
+-- generated: 5c290a557350
 NS.RegisterNamedMob(99657, {
     name = "Deranged Mindflayer",
     subtitle = "N'raqi",
@@ -698,7 +686,6 @@ NS.RegisterNamedMob(99657, {
     summary = [=[
         The Deranged Mindflayer is a n'raqi that is released from its prison cell when Inquisitor Tormentorum opens the northeastern cell block at the Demon Ward in the Vault of the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26043,
@@ -727,7 +714,7 @@ NS.RegisterNamedMob(99657, {
 -- === END: 99657 ===
 
 -- === ENTRY: 99675 ===
--- generated: de32df5189d6
+-- generated: 669960d1f32e
 NS.RegisterNamedMob(99675, {
     name = "Enormous Stone Quilen (Vault of the Wardens)",
     subtitle = "Quilen",
@@ -743,7 +730,6 @@ NS.RegisterNamedMob(99675, {
     summary = [=[
         The Enormous Stone Quilen is a quilen that is released from its prison cell when Inquisitor Tormentorum opens the northwestern cell block at the Demon Ward in the Vault of the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125096,
@@ -764,7 +750,7 @@ NS.RegisterNamedMob(99675, {
 -- === END: 99675 ===
 
 -- === ENTRY: 104293 ===
--- generated: b2bf401323ca
+-- generated: d4b2d1182c14
 NS.RegisterNamedMob(104293, {
     name = "Avatar of Shadow",
     subtitle = "Avatar",
@@ -781,7 +767,6 @@ NS.RegisterNamedMob(104293, {
     summary = [=[
         Avatars of Shadow are summoned by Cordana Felsong at the Vault of the Betrayer in the Vault of the Wardens. They will steal Elune's Light from the player holding it, and will keep it for as long as they are alive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206459,
@@ -824,7 +809,7 @@ NS.RegisterNamedMob(101647, {
 -- === END: 101647 ===
 
 -- === ENTRY: 95888 ===
--- generated: fbf6be16843b
+-- generated: 33fc267a68f7
 NS.RegisterNamedMob(95888, {
     name = "Cordana Felsong (tactics)",
     subtitle = "Night elf · Burning Legion",
@@ -839,7 +824,6 @@ NS.RegisterNamedMob(95888, {
         { "Status", "Killable" },
     },
     summary = [=[Cordana Felsong is the final boss in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Elune's Light",
@@ -1011,7 +995,7 @@ NS.RegisterNamedMob(95888, {
 -- === END: 95888 ===
 
 -- === ENTRY: 96587 ===
--- generated: 6869644c9e28
+-- generated: 6dddc9822f6b
 NS.RegisterNamedMob(96587, {
     name = "Felsworn Infester",
     subtitle = "Satyr · Burning Legion",
@@ -1029,7 +1013,6 @@ NS.RegisterNamedMob(96587, {
     summary = [=[
         Felsworn Infesters are satyrs located in the Chamber of Night and Warden's Court in the Vault of the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191595,
@@ -1054,7 +1037,7 @@ NS.RegisterNamedMob(96587, {
 -- === END: 96587 ===
 
 -- === ENTRY: 98533 ===
--- generated: bb797d599666
+-- generated: 2f5fabd67870
 NS.RegisterNamedMob(98533, {
     name = "Foul Mother",
     subtitle = "Imp mother · Burning Legion",
@@ -1069,7 +1052,6 @@ NS.RegisterNamedMob(98533, {
         { "Status", "Killable" },
     },
     summary = [=[Foul Mother is an imp mother located in the Warden's Court in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194064,
@@ -1121,7 +1103,7 @@ NS.RegisterNamedMob(97334, {
 -- === END: 97334 ===
 
 -- === ENTRY: 105824 ===
--- generated: 89eb69c00b9b
+-- generated: 564ea381b414
 NS.RegisterNamedMob(105824, {
     name = "Grimoira",
     subtitle = "Imp mother",
@@ -1135,7 +1117,6 @@ NS.RegisterNamedMob(105824, {
         { "Status", "Killable" },
     },
     summary = [=[Grimoira is an imp mother located in the Vault of Law in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216319,
@@ -1186,7 +1167,7 @@ NS.RegisterNamedMob(105824, {
 -- === END: 105824 ===
 
 -- === ENTRY: 96997 ===
--- generated: ce37e73343b4
+-- generated: 34394d4e3b26
 NS.RegisterNamedMob(96997, {
     name = "Kethrazor",
     subtitle = "Inquisitor",
@@ -1202,7 +1183,6 @@ NS.RegisterNamedMob(96997, {
     summary = [=[
         Kethrazor is an inquisitor found at the Tomb of the Penitent in Vault of the Wardens during the demon hunter starting experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200999,
@@ -1244,7 +1224,7 @@ NS.RegisterNamedMob(96997, {
 -- === END: 96997 ===
 
 -- === ENTRY: 96682 ===
--- generated: 0a5b20091a50
+-- generated: 017218ec9154
 NS.RegisterNamedMob(96682, {
     name = "Immolanth",
     subtitle = "Overfiend · Burning Legion",
@@ -1261,7 +1241,6 @@ NS.RegisterNamedMob(96682, {
     summary = [=[
         Immolanth is an overfiend encountered in the Vault of Law in the Vault of the Wardens during the demon hunter starting experience quest Forged in Fire. He led a Burning Legion army that conquered and eventually ruled a distant nexus world, but he was eventually captured and imprisoned by the wardens. During the Legion attack on the Vault, Immolanth is freed and demon hunter adventurers must defeat him with the help of Cyana Nightglaive and two Freed Illidari.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199758,
@@ -1304,7 +1283,7 @@ NS.RegisterNamedMob(96579, {
 -- === END: 96579 ===
 
 -- === ENTRY: 97044 ===
--- generated: 93c2a00fbe40
+-- generated: c7f4d21603bf
 NS.RegisterNamedMob(97044, {
     name = "Inquisitor (Vault of the Wardens)",
     subtitle = "Inquisitor · Burning Legion",
@@ -1319,7 +1298,6 @@ NS.RegisterNamedMob(97044, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitors are located in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Madness",
@@ -1344,7 +1322,7 @@ NS.RegisterNamedMob(97044, {
 -- === END: 97044 ===
 
 -- === ENTRY: 102566 ===
--- generated: 5058c002ad78
+-- generated: c1e87ee516da
 NS.RegisterNamedMob(102566, {
     name = "Grimhorn the Enslaver",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -1362,7 +1340,6 @@ NS.RegisterNamedMob(102566, {
     summary = [=[
         Grimhorn the Enslaver is a jailer demon located in the Demon Ward in the Vault of the Wardens. He appears at the door preceding the Fallen Passage after Dreadlord Mendacius is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202608,
@@ -1386,7 +1363,7 @@ NS.RegisterNamedMob(102566, {
 -- === END: 102566 ===
 
 -- === ENTRY: 96657 ===
--- generated: 584645d8c0cf
+-- generated: 9eeeabc6aea2
 NS.RegisterNamedMob(96657, {
     name = "Blade Dancer Illianna",
     subtitle = "Shivarra · Burning Legion",
@@ -1403,7 +1380,6 @@ NS.RegisterNamedMob(96657, {
     summary = [=[
         Blade Dancer Illianna is a shivarra located in the Demon Ward in the Vault of the Wardens. She appears at the door preceding the Vault of Mirrors after Inquisitor Tormentorum is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191527,
@@ -1436,7 +1412,7 @@ NS.RegisterNamedMob(96657, {
 -- === END: 96657 ===
 
 -- === ENTRY: 97069 ===
--- generated: 2be1131ba584
+-- generated: 60ca64a74f2b
 NS.RegisterNamedMob(97069, {
     name = "Wrath-Lord Lekos",
     subtitle = "Wrathguard",
@@ -1450,7 +1426,6 @@ NS.RegisterNamedMob(97069, {
         { "Status", "Killable" },
     },
     summary = [=[Wrath-Lord Lekos is a wrathguard found at the Illidari Ward in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200918,
@@ -1492,7 +1467,7 @@ NS.RegisterNamedMob(97069, {
 -- === END: 97069 ===
 
 -- === ENTRY: 98954 ===
--- generated: 00d6669248ad
+-- generated: c4a3334cca6b
 NS.RegisterNamedMob(98954, {
     name = "Felsworn Myrmidon",
     subtitle = "Naga · Burning Legion",
@@ -1509,7 +1484,6 @@ NS.RegisterNamedMob(98954, {
     summary = [=[
         Felsworn Myrmidons are naga located in the Chamber of Night and Warden's Court in the Vault of the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191743,
@@ -1525,7 +1499,7 @@ NS.RegisterNamedMob(98954, {
 -- === END: 98954 ===
 
 -- === ENTRY: 95887 ===
--- generated: e2046c25210f
+-- generated: dc8e83a3a9af
 NS.RegisterNamedMob(95887, {
     name = "Glazer",
     subtitle = "Beholder",
@@ -1539,7 +1513,6 @@ NS.RegisterNamedMob(95887, {
         { "Status", "Killable" },
     },
     summary = [=[Glazer is a beholder found at the Vault of Mirrors in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pulse",
@@ -1654,7 +1627,7 @@ NS.RegisterNamedMob(95887, {
 -- === END: 95887 ===
 
 -- === ENTRY: 96584 ===
--- generated: 862049aa5994
+-- generated: d8e0420fc8c3
 NS.RegisterNamedMob(96584, {
     name = "Immoliant Fury",
     subtitle = "Wrathguard · Burning Legion",
@@ -1670,7 +1643,6 @@ NS.RegisterNamedMob(96584, {
         { "Status", "Killable" },
     },
     summary = [=[Immoliant Furies are wrathguard located in the Chamber of Night in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191556,
@@ -1684,7 +1656,7 @@ NS.RegisterNamedMob(96584, {
 -- === END: 96584 ===
 
 -- === ENTRY: 99956 ===
--- generated: 9fa99637e9eb
+-- generated: d05ff9d817ff
 NS.RegisterNamedMob(99956, {
     name = "Fel-Infused Fury",
     subtitle = "Night elf",
@@ -1699,7 +1671,6 @@ NS.RegisterNamedMob(99956, {
         { "Status", "Killable" },
     },
     summary = [=[Fel-Infused Furies are night elves located in the Chamber of Night in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196796,
@@ -1723,7 +1694,7 @@ NS.RegisterNamedMob(99956, {
 -- === END: 99956 ===
 
 -- === ENTRY: 99644 ===
--- generated: e4fe454efc0e
+-- generated: abf8a70fa705
 NS.RegisterNamedMob(99644, {
     name = "Felguard Annihilator (Vault of the Wardens)",
     subtitle = "Felguard",
@@ -1737,7 +1708,6 @@ NS.RegisterNamedMob(99644, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Annihilators are felguard located in the Demon Ward in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225416,
@@ -1761,7 +1731,7 @@ NS.RegisterNamedMob(99644, {
 -- === END: 99644 ===
 
 -- === ENTRY: 99728 ===
--- generated: c6fea485230f
+-- generated: 91437dc5e539
 NS.RegisterNamedMob(99728, {
     name = "Grimguard",
     subtitle = "Felguard · Burning Legion",
@@ -1778,7 +1748,6 @@ NS.RegisterNamedMob(99728, {
     summary = [=[
         Grimguard are felguard summoned by Dreadlord Mendacius in the Demon Ward in the Vault of the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199172,
@@ -1804,7 +1773,7 @@ NS.RegisterNamedMob(99728, {
 -- === END: 99728 ===
 
 -- === ENTRY: 109017 ===
--- generated: 25bc222597fc
+-- generated: d5fd8d77f648
 NS.RegisterNamedMob(109017, {
     name = "Cordana Felsong (specter)",
     subtitle = "Night elf · Burning Legion",
@@ -1821,7 +1790,6 @@ NS.RegisterNamedMob(109017, {
     summary = [=[
         The specter of Cordana Felsong is an enemy fought in the Vault of Mirrors in the Vault of the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216873,
@@ -1837,7 +1805,7 @@ NS.RegisterNamedMob(109017, {
 -- === END: 109017 ===
 
 -- === ENTRY: 101406 ===
--- generated: 4df19550e30f
+-- generated: 272eab2aa045
 NS.RegisterNamedMob(101406, {
     name = "Fel Spirit (Vault of the Wardens)",
     subtitle = "Named Creature",
@@ -1851,7 +1819,6 @@ NS.RegisterNamedMob(101406, {
     summary = [=[
         Fel Spirits are summoned by Immolanth at the Vault of Law in the Vault of the Wardens during the demon hunter starting experience.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199831,
@@ -1865,7 +1832,7 @@ NS.RegisterNamedMob(101406, {
 -- === END: 101406 ===
 
 -- === ENTRY: 107114 ===
--- generated: cf021f412cb8
+-- generated: 54ec8dfa8e28
 NS.RegisterNamedMob(107114, {
     name = "Tormenting Orb",
     subtitle = "Guardian eye · Burning Legion",
@@ -1881,7 +1848,6 @@ NS.RegisterNamedMob(107114, {
         { "Status", "Killable" },
     },
     summary = [=[Tormenting Orbs are guardian eyes located in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Inquisitive Stare",
@@ -1896,7 +1862,7 @@ NS.RegisterNamedMob(107114, {
 -- === END: 107114 ===
 
 -- === ENTRY: 99649 ===
--- generated: a4f645457957
+-- generated: ce2d059f1377
 NS.RegisterNamedMob(99649, {
     name = "Dreadlord Mendacius",
     subtitle = "Nathrezim",
@@ -1912,7 +1878,6 @@ NS.RegisterNamedMob(99649, {
     summary = [=[
         Dreadlord Mendacius is a nathrezim located in the Demon Ward in the Vault of the Wardens. He appears at the door preceding the Vault of Ice after Blade Dancer Illianna is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196249,
@@ -1936,7 +1901,7 @@ NS.RegisterNamedMob(99649, {
 -- === END: 99649 ===
 
 -- === ENTRY: 100364 ===
--- generated: 9186f7930ac1
+-- generated: f9b7f2a47449
 NS.RegisterNamedMob(100364, {
     name = "Spirit of Vengeance (Vault of the Wardens)",
     subtitle = "Spirit of Vengeance",
@@ -1952,7 +1917,6 @@ NS.RegisterNamedMob(100364, {
     summary = [=[
         Spirits of Vengeance are spirits of vengeance located in the Tomb of the Penitent in the Vault of the Wardens. During the encounter, they are summoned by avatars of vengeance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214989,
@@ -2118,7 +2082,7 @@ NS.RegisterNamedMob("tirathon_saltheril", {
 -- === END: tirathon_saltheril ===
 
 -- === ENTRY: 102584 ===
--- generated: d3f15f7542cd
+-- generated: a2b76dc877f1
 NS.RegisterNamedMob(102584, {
     name = "Malignant Defiler",
     subtitle = "Felstalker · Burning Legion",
@@ -2133,7 +2097,6 @@ NS.RegisterNamedMob(102584, {
         { "Status", "Killable" },
     },
     summary = [=[Malignant Defilers are felstalkers located in the Demon Ward in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202658,
@@ -2147,7 +2110,7 @@ NS.RegisterNamedMob(102584, {
 -- === END: 102584 ===
 
 -- === ENTRY: 98177 ===
--- generated: cc957a21003f
+-- generated: d3d702e4071d
 NS.RegisterNamedMob(98177, {
     name = "Glayvianna Soulrender",
     subtitle = "Night elf · Burning Legion",
@@ -2165,7 +2128,6 @@ NS.RegisterNamedMob(98177, {
     summary = [=[
         Glayvianna Soulrender is a night elf found floating over a heap of dead demons, seemingly absorbing their energy, in the Chamber of Night in Vault of the Wardens. She was tempted to betray the Illidari and become Felsworn by Cordana Felsong.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193607,
@@ -2196,7 +2158,7 @@ NS.RegisterNamedMob(98177, {
 -- === END: 98177 ===
 
 -- === ENTRY: 99704 ===
--- generated: df79de6ae393
+-- generated: 15a5cdd18898
 NS.RegisterNamedMob(99704, {
     name = "Shadowmoon Warlock (Vault of the Wardens)",
     subtitle = "Fel orc · Shadowmoon clan",
@@ -2211,7 +2173,6 @@ NS.RegisterNamedMob(99704, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Warlocks are fel orcs located in the Demon Ward in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13338,
@@ -2237,7 +2198,7 @@ NS.RegisterNamedMob(99704, {
 -- === END: 99704 ===
 
 -- === ENTRY: 92990 ===
--- generated: f4ed29aa9c9d
+-- generated: 84d0edda31ab
 NS.RegisterNamedMob(92990, {
     name = "Sledge",
     subtitle = "Mo'arg brute",
@@ -2251,7 +2212,6 @@ NS.RegisterNamedMob(92990, {
         { "Status", "Killable" },
     },
     summary = [=[Sledge is a mo'arg brute found at the Ward of the Betrayer in Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199604,
@@ -2335,7 +2295,7 @@ NS.RegisterNamedMob(97330, {
 -- === END: 97330 ===
 
 -- === ENTRY: 99645 ===
--- generated: 9efc20920b12
+-- generated: fe3119ce2f93
 NS.RegisterNamedMob(99645, {
     name = "Shadowmoon Technician (Vault of the Wardens)",
     subtitle = "Fel orc · Shadowmoon clan",
@@ -2350,7 +2310,6 @@ NS.RegisterNamedMob(99645, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Technicians are fel orcs located in the Demon Ward in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196157,
@@ -2369,7 +2328,7 @@ NS.RegisterNamedMob(99645, {
 -- === END: 99645 ===
 
 -- === ENTRY: 92782 ===
--- generated: aa62da1bc3f9
+-- generated: 0189c1ef9917
 NS.RegisterNamedMob(92782, {
     name = "Savage Felstalker",
     subtitle = "Felstalker · Burning Legion",
@@ -2385,7 +2344,6 @@ NS.RegisterNamedMob(92782, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Felstalkers are felstalkers located in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Abyss Howl",
@@ -2408,7 +2366,7 @@ NS.RegisterNamedMob(92782, {
 -- === END: 92782 ===
 
 -- === ENTRY: 96015 ===
--- generated: 7f7237e603da
+-- generated: d0c90f068456
 NS.RegisterNamedMob(96015, {
     name = "Inquisitor Tormentorum",
     subtitle = "Inquisitor · Burning Legion",
@@ -2424,7 +2382,6 @@ NS.RegisterNamedMob(96015, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Tormentorum is an inquisitor located in the Demon Ward in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sap Soul",
@@ -2589,7 +2546,7 @@ NS.RegisterNamedMob(100665, {
 -- === END: 100665 ===
 
 -- === ENTRY: 98926 ===
--- generated: 9e81440dbeab
+-- generated: 283b445844c9
 NS.RegisterNamedMob(98926, {
     name = "Shadow Hunter (Vault of the Wardens)",
     subtitle = "Blood elf · Burning Legion",
@@ -2605,7 +2562,6 @@ NS.RegisterNamedMob(98926, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Hunters are blood elves located in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194592,
@@ -2631,7 +2587,7 @@ NS.RegisterNamedMob(98926, {
 -- === END: 98926 ===
 
 -- === ENTRY: 99678 ===
--- generated: aa7a44f3c635
+-- generated: 9920acf6720e
 NS.RegisterNamedMob(99678, {
     name = "Lingering Corruption (Vault of the Wardens)",
     subtitle = "Sha",
@@ -2645,7 +2601,6 @@ NS.RegisterNamedMob(99678, {
         { "Status", "Killable" },
     },
     summary = [=[Lingering Corruption are sha located in the Demon Ward in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206019,
@@ -2661,7 +2616,7 @@ NS.RegisterNamedMob(99678, {
 -- === END: 99678 ===
 
 -- === ENTRY: 99676 ===
--- generated: 8f78b08ee4df
+-- generated: 64d596b27b32
 NS.RegisterNamedMob(99676, {
     name = "Mogu'shan Secret-Keeper (Vault of the Wardens)",
     subtitle = "Mogu",
@@ -2677,7 +2632,6 @@ NS.RegisterNamedMob(99676, {
     summary = [=[
         Mogu'shan Secret-Keepers are two mogu ghosts that are released from their prison cells when Inquisitor Tormentorum opens the northwestern cell block at the Demon Ward in the Vault of the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203685,
@@ -2698,7 +2652,7 @@ NS.RegisterNamedMob(99676, {
 -- === END: 99676 ===
 
 -- === ENTRY: 99233 ===
--- generated: 1dd856c66c72
+-- generated: f989e8f8dbdf
 NS.RegisterNamedMob(99233, {
     name = "Living Ember (Vault of the Wardens)",
     subtitle = "Fire elemental",
@@ -2714,7 +2668,6 @@ NS.RegisterNamedMob(99233, {
     summary = [=[
         Living Embers are fire elementals summoned by Ash'Golm at the Vault of Ice in the Vault of the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1244188,
@@ -2793,7 +2746,7 @@ NS.RegisterNamedMob(99655, {
 -- === END: 99655 ===
 
 -- === ENTRY: 97225 ===
--- generated: 4e7d07fbf676
+-- generated: 5078ed14897e
 NS.RegisterNamedMob(97225, {
     name = "Wrathguard Legate",
     subtitle = "Wrathguard · Wrathguard",
@@ -2809,7 +2762,6 @@ NS.RegisterNamedMob(97225, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Legates are wrathguard located in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Wound",
@@ -2838,7 +2790,7 @@ NS.RegisterNamedMob(97225, {
 -- === END: 97225 ===
 
 -- === ENTRY: 96480 ===
--- generated: 478aa2b3d694
+-- generated: 5fb1b354c428
 NS.RegisterNamedMob(96480, {
     name = "Viletongue Belcher",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -2853,7 +2805,6 @@ NS.RegisterNamedMob(96480, {
         { "Status", "Killable" },
     },
     summary = [=[Viletongue Belchers are wyrmtongues located in the Chamber of Night in the Vault of the Wardens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191678,

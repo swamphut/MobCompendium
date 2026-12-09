@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 2570 ===
--- generated: 2af6763e945d
+-- generated: d927111d026e
 NS.RegisterNamedMob(2570, {
     name = "Boulderfist Shaman",
     subtitle = "Ogre · Boulderfist clan",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(2570, {
     summary = [=[
         Boulderfist Shaman are ogres found in Stromgarde Keep in the Arathi Highlands. Turn right before heading up the ramp to the keep itself, then turn left in the next passage. This will lead you to an area where you will find Boulderfist Maulers and Boulderfist Shaman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11986,
@@ -62,7 +61,7 @@ NS.RegisterNamedMob(2570, {
 -- === END: 2570 ===
 
 -- === ENTRY: 141615 ===
--- generated: 143662542ef7
+-- generated: 1366ec889850
 NS.RegisterNamedMob(141615, {
     name = "Burning Goliath",
     subtitle = "Unbound fire elemental",
@@ -76,7 +75,6 @@ NS.RegisterNamedMob(141615, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Goliath is a fire elemental located in the Circle of Elements in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256479,
@@ -129,7 +127,7 @@ NS.RegisterNamedMob(141615, {
 -- === END: 141615 ===
 
 -- === ENTRY: 2793 ===
--- generated: 46b39dfa12ee
+-- generated: 77a90b5a533a
 NS.RegisterNamedMob(2793, {
     name = "Kor'gresh Coldrage",
     subtitle = "Ogre mage · Boulderfist clan",
@@ -149,7 +147,6 @@ NS.RegisterNamedMob(2793, {
 
         Kor'gresh is a rare elite. He is also present during the Battle for Stromgarde, imprisoning Anthony S Tarque or Olfig Ironroar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -213,7 +210,7 @@ NS.RegisterNamedMob(2793, {
 -- === END: 2793 ===
 
 -- === ENTRY: 2566 ===
--- generated: 3463d45c13f3
+-- generated: d144e47f971f
 NS.RegisterNamedMob(2566, {
     name = "Boulderfist Brute",
     subtitle = "Ogre · Boulderfist clan",
@@ -230,7 +227,6 @@ NS.RegisterNamedMob(2566, {
     summary = [=[
         Boulderfist Brutes are ogres of the Boulderfist clan. They can be found in the southern part of the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 4955,
@@ -255,7 +251,7 @@ NS.RegisterNamedMob(2566, {
 -- === END: 2566 ===
 
 -- === ENTRY: 2567 ===
--- generated: fcdb2082ebfa
+-- generated: 30968adcd7f2
 NS.RegisterNamedMob(2567, {
     name = "Boulderfist Magus",
     subtitle = "Ogre mage · Boulderfist clan",
@@ -271,7 +267,6 @@ NS.RegisterNamedMob(2567, {
     summary = [=[
         Boulderfist Magi are ogres of the Boulderfist tribe. They can be found in the southern part of the Arathi Highlands near the Thandol Span.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -335,7 +330,7 @@ NS.RegisterNamedMob(50337, {
 -- === END: 50337 ===
 
 -- === ENTRY: 142508 ===
--- generated: 1a0cd8787a7b
+-- generated: 7100f960ed13
 NS.RegisterNamedMob(142508, {
     name = "Branchlord Aldrus",
     subtitle = "Ancient",
@@ -352,7 +347,6 @@ NS.RegisterNamedMob(142508, {
     summary = [=[
         Branchlord Aldrus is an ancient located in the Arathi Highlands. He is also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Entanglement",
@@ -391,7 +385,7 @@ NS.RegisterNamedMob(142508, {
 -- === END: 142508 ===
 
 -- === ENTRY: 141663 ===
--- generated: 31d9d1154b05
+-- generated: 4dc8dbe28329
 NS.RegisterNamedMob(141663, {
     name = "Burning Guardian",
     subtitle = "Unbound fire elemental",
@@ -407,7 +401,6 @@ NS.RegisterNamedMob(141663, {
     summary = [=[
         Burning Guardians are unbound fire elementals located at the Circle of Elements and west of the Circle of East Binding in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256467,
@@ -428,7 +421,7 @@ NS.RegisterNamedMob(141663, {
 -- === END: 141663 ===
 
 -- === ENTRY: 2569 ===
--- generated: d87a24f34f91
+-- generated: 1fe22633da13
 NS.RegisterNamedMob(2569, {
     name = "Boulderfist Mauler",
     subtitle = "Ogre · Boulderfist clan",
@@ -445,7 +438,6 @@ NS.RegisterNamedMob(2569, {
     summary = [=[
         Boulderfist Maulers are ogres found in Stromgarde Keep in the Arathi Highlands. Turn right before heading up the ramp to the keep itself, then turn left in the next passage. This will lead you to an area where you will find Boulderfist Shamans and Boulderfist Maulers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 4955,
@@ -461,7 +453,7 @@ NS.RegisterNamedMob(2569, {
 -- === END: 2569 ===
 
 -- === ENTRY: 2761 ===
--- generated: 1ae5a80ebece
+-- generated: 9c2cca0926f3
 NS.RegisterNamedMob(2761, {
     name = "Cresting Exile",
     subtitle = "Water elemental",
@@ -480,7 +472,6 @@ NS.RegisterNamedMob(2761, {
 
         They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -526,7 +517,7 @@ NS.RegisterNamedMob(2761, {
 -- === END: 2761 ===
 
 -- === ENTRY: 2571 ===
--- generated: 2e88f669a892
+-- generated: bf1f13dd2e1b
 NS.RegisterNamedMob(2571, {
     name = "Boulderfist Lord",
     subtitle = "Ogre · Boulderfist clan",
@@ -544,7 +535,6 @@ NS.RegisterNamedMob(2571, {
 
         Their name and their Devotion Aura ability are a reference to the original ogre lords of Warcraft III.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fist of Stone (Physical)",
@@ -567,7 +557,7 @@ NS.RegisterNamedMob(2571, {
 -- === END: 2571 ===
 
 -- === ENTRY: 141618 ===
--- generated: b6035e29c2be
+-- generated: c57c1fa4d702
 NS.RegisterNamedMob(141618, {
     name = "Cresting Goliath",
     subtitle = "Water elemental",
@@ -584,7 +574,6 @@ NS.RegisterNamedMob(141618, {
     summary = [=[
         Cresting Goliath is a water elemental located in the Circle of East Binding in the Arathi Highlands. Some of them appear during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gale",
@@ -687,7 +676,7 @@ NS.RegisterNamedMob(2760, {
 -- === END: 2760 ===
 
 -- === ENTRY: 2783 ===
--- generated: 36592a42ab05
+-- generated: 95b992a3ce31
 NS.RegisterNamedMob(2783, {
     name = "Marez Cowl",
     subtitle = "Orc · Syndicate, Argus Wake",
@@ -706,7 +695,6 @@ NS.RegisterNamedMob(2783, {
 
         Dark Ranger Alina wants the bloodstone orb that Marez carries, while Captain Nials wants Marez's head.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -742,7 +730,7 @@ NS.RegisterNamedMob(2783, {
 -- === END: 2783 ===
 
 -- === ENTRY: 2564 ===
--- generated: 1512971b24dd
+-- generated: 28512fe96094
 NS.RegisterNamedMob(2564, {
     name = "Boulderfist Enforcer",
     subtitle = "Ogre · Boulderfist clan",
@@ -759,7 +747,6 @@ NS.RegisterNamedMob(2564, {
     summary = [=[
         Boulderfist Enforcers are ogres of the Boulderfist found inside Boulder'gor in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 4955,
@@ -800,7 +787,7 @@ NS.RegisterNamedMob(2564, {
 -- === END: 2564 ===
 
 -- === ENTRY: 50891 ===
--- generated: 25c43ce3c571
+-- generated: 8eeb0ef2bad7
 NS.RegisterNamedMob(50891, {
     name = "Boros",
     subtitle = "Wasp",
@@ -815,7 +802,6 @@ NS.RegisterNamedMob(50891, {
     summary = [=[
         Boros is a rare wasp located at the hills directly to the northwest of Dabyrie's Farmstead in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -829,7 +815,7 @@ NS.RegisterNamedMob(50891, {
 -- === END: 50891 ===
 
 -- === ENTRY: 2580 ===
--- generated: 104c4f037b9e
+-- generated: 49dad40f368b
 NS.RegisterNamedMob(2580, {
     name = "Elder Mesa Buzzard",
     subtitle = "Buzzard",
@@ -843,7 +829,6 @@ NS.RegisterNamedMob(2580, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Mesa Buzzards are buzzards found in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8139,
@@ -857,7 +842,7 @@ NS.RegisterNamedMob(2580, {
 -- === END: 2580 ===
 
 -- === ENTRY: 2574 ===
--- generated: cbfade340605
+-- generated: 535d2064cb34
 NS.RegisterNamedMob(2574, {
     name = "Drywhisker Digger",
     subtitle = "Kobold · Drywhisker",
@@ -872,7 +857,6 @@ NS.RegisterNamedMob(2574, {
         { "Location", "Arathi Highlands" },
     },
     summary = [=[Drywhisker Diggers are kobolds located in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82617,
@@ -909,7 +893,7 @@ NS.RegisterNamedMob(2574, {
 -- === END: 2574 ===
 
 -- === ENTRY: 2601 ===
--- generated: b1772e819a12
+-- generated: 07ec2d7599d8
 NS.RegisterNamedMob(2601, {
     name = "Foulbelly",
     subtitle = "Ogre · Boulderfist clan",
@@ -929,7 +913,6 @@ NS.RegisterNamedMob(2601, {
 
         By the time of the Battle for Stromgarde, Foulbelly relocated to Boulderfist Outpost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aura of Rot",
@@ -1002,7 +985,7 @@ NS.RegisterNamedMob(2775, {
 -- === END: 2775 ===
 
 -- === ENTRY: 2597 ===
--- generated: cba0c13dbd7c
+-- generated: bb194aec0fab
 NS.RegisterNamedMob(2597, {
     name = "Lord Falconcrest",
     subtitle = "Human · The Syndicate",
@@ -1019,7 +1002,6 @@ NS.RegisterNamedMob(2597, {
     summary = [=[
         Lord Falconcrest is one of the leaders of the Syndicate. He is found in Stromgarde Keep in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -1062,7 +1044,7 @@ NS.RegisterNamedMob(2597, {
 -- === END: 2597 ===
 
 -- === ENTRY: 2611 ===
--- generated: 15469a37c526
+-- generated: 27ffb3358f08
 NS.RegisterNamedMob(2611, {
     name = "Fozruk",
     subtitle = "Mountain giant",
@@ -1080,7 +1062,6 @@ NS.RegisterNamedMob(2611, {
 
         An ally of Thenan and the Drywhisker kobolds, Fozruk carries the magical rod which unlocks the Keystone in the Circle of Inner Binding.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6524,
@@ -1103,7 +1084,7 @@ NS.RegisterNamedMob(2611, {
 -- === END: 2611 ===
 
 -- === ENTRY: 2595 ===
--- generated: e9f9514dfbc1
+-- generated: d3608b252f10
 NS.RegisterNamedMob(2595, {
     name = "Daggerspine Raider",
     subtitle = "Naga · Daggerspine",
@@ -1118,7 +1099,6 @@ NS.RegisterNamedMob(2595, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerspine Raiders are naga found in the sea south of the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Net (Physical)",
@@ -1139,7 +1119,7 @@ NS.RegisterNamedMob(2595, {
 -- === END: 2595 ===
 
 -- === ENTRY: 2573 ===
--- generated: c8a41370593e
+-- generated: ad0ea44caac9
 NS.RegisterNamedMob(2573, {
     name = "Drywhisker Surveyor",
     subtitle = "Kobold · Drywhisker",
@@ -1153,7 +1133,6 @@ NS.RegisterNamedMob(2573, {
         { "Location", "Arathi Highlands" },
     },
     summary = [=[Drywhisker Surveyors are kobolds located in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -1185,7 +1164,7 @@ NS.RegisterNamedMob(2573, {
 -- === END: 2573 ===
 
 -- === ENTRY: 142571 ===
--- generated: 36091f2a5039
+-- generated: 6cb79ad061a1
 NS.RegisterNamedMob(142571, {
     name = "Feeboz",
     subtitle = "Kobold · Drywhisker",
@@ -1203,7 +1182,6 @@ NS.RegisterNamedMob(142571, {
     summary = [=[
         Feeboz is a kobold found following the mountain giant Fozruk in the Arathi Highlands. As of Battle for Azeroth, he now follows his son, also named Fozruk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34083,
@@ -1231,7 +1209,7 @@ NS.RegisterNamedMob(142571, {
 -- === END: 142571 ===
 
 -- === ENTRY: 142433 ===
--- generated: d99ee8feb41b
+-- generated: 9589d3274ca9
 NS.RegisterNamedMob(142433, {
     name = "Fozruk (son)",
     subtitle = "Mountain giant",
@@ -1247,7 +1225,6 @@ NS.RegisterNamedMob(142433, {
     summary = [=[
         Fozruk is the son of Fozruk. He is a mountain giant found in the Arathi Highlands accompanied by Feeboz, Znort, and Sleeby. During the Battle for Stromgarde, he can be recruited to help the invading forces and attack the enemy bases.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253731,
@@ -1288,7 +1265,7 @@ NS.RegisterNamedMob(142433, {
 -- === END: 142433 ===
 
 -- === ENTRY: 2609 ===
--- generated: 28112b42aa07
+-- generated: 158e3786b168
 NS.RegisterNamedMob(2609, {
     name = "Geomancer Flintdagger",
     subtitle = "Kobold · Drywhisker",
@@ -1304,7 +1281,6 @@ NS.RegisterNamedMob(2609, {
         { "Status", "Killable" },
     },
     summary = [=[Geomancer Flintdagger is a rare kobold found in Drywhisker Gorge in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2601,
@@ -1393,7 +1369,7 @@ NS.RegisterNamedMob(2572, {
 -- === END: 2572 ===
 
 -- === ENTRY: 141658 ===
--- generated: 95c19e205072
+-- generated: f6c4e78e6c5f
 NS.RegisterNamedMob(141658, {
     name = "Cresting Guardian",
     subtitle = "Unbound water elemental",
@@ -1409,7 +1385,6 @@ NS.RegisterNamedMob(141658, {
     summary = [=[
         Cresting Guardians are unbound water elementals located in the Circle of East Binding in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Water Bolt",
@@ -1470,7 +1445,7 @@ NS.RegisterNamedMob(230196, {
 -- === END: 230196 ===
 
 -- === ENTRY: 230021 ===
--- generated: b52dd242d3db
+-- generated: 4c7e66c4003d
 NS.RegisterNamedMob(230021, {
     name = "Defias Lookout",
     subtitle = "Human · Red Dawn, Defias Brotherhood",
@@ -1485,7 +1460,6 @@ NS.RegisterNamedMob(230021, {
         { "Status", "Killable" },
     },
     summary = [=[Defias Lookouts are humans located in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456891,
@@ -1523,7 +1497,7 @@ NS.RegisterNamedMob(230021, {
 -- === END: 230021 ===
 
 -- === ENTRY: 230412 ===
--- generated: ff3b8d3a32a1
+-- generated: 4b6d6bc3ec4c
 NS.RegisterNamedMob(230412, {
     name = "Defias Enforcer (Arathi Highlands)",
     subtitle = "Human · Defias Brotherhood, Red Dawn",
@@ -1538,7 +1512,6 @@ NS.RegisterNamedMob(230412, {
         { "Status", "Killable" },
     },
     summary = [=[Defias Enforcers are humans located in Ar'gorok in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389247,
@@ -1558,7 +1531,7 @@ NS.RegisterNamedMob(230412, {
 -- === END: 230412 ===
 
 -- === ENTRY: 138960 ===
--- generated: a7beccb7c9b3
+-- generated: 4a765439c44e
 NS.RegisterNamedMob(138960, {
     name = "Darkspear Headhunter (Battle for Stromgarde)",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -1575,7 +1548,6 @@ NS.RegisterNamedMob(138960, {
     summary = [=[
         Darkspear Headhunters are jungle trolls located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247218,
@@ -1591,7 +1563,7 @@ NS.RegisterNamedMob(138960, {
 -- === END: 138960 ===
 
 -- === ENTRY: 2559 ===
--- generated: 106a48bc0894
+-- generated: 740e49bb1d5a
 NS.RegisterNamedMob(2559, {
     name = "Highland Strider",
     subtitle = "Raptor",
@@ -1605,7 +1577,6 @@ NS.RegisterNamedMob(2559, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Striders are raptors found in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -1677,7 +1648,7 @@ NS.RegisterNamedMob(5951, {
 -- === END: 5951 ===
 
 -- === ENTRY: 142725 ===
--- generated: dd620c3d0a7b
+-- generated: 16555b16d453
 NS.RegisterNamedMob(142725, {
     name = "Horrific Apparition",
     subtitle = "Voidcaller",
@@ -1693,7 +1664,6 @@ NS.RegisterNamedMob(142725, {
     summary = [=[
         Horrific Apparitions are voidcallers located in Ar'gorok and Stromgarde Keep in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280524,
@@ -1723,7 +1693,7 @@ NS.RegisterNamedMob(142725, {
 -- === END: 142725 ===
 
 -- === ENTRY: 142423 ===
--- generated: 21a02893bd3f
+-- generated: 76ef04d9633b
 NS.RegisterNamedMob(142423, {
     name = "Overseer Krix",
     subtitle = "Kobold · Drywhisker",
@@ -1741,7 +1711,6 @@ NS.RegisterNamedMob(142423, {
     summary = [=[
         Overseer Krix is a kobold located in Galson's Lode in the Arathi Highlands, and a priority target for the Horde and the Alliance during the Battle for Stromgarde. He eventually succumbed to his opponents. The Lil' Donkey that was to be his dinner was saved and found a new home.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263228,
@@ -1826,7 +1795,7 @@ NS.RegisterNamedMob(24476, {
 -- === END: 24476 ===
 
 -- === ENTRY: 44728 ===
--- generated: 226b0f77b8a5
+-- generated: e6ff14eac310
 NS.RegisterNamedMob(44728, {
     name = "Joseph",
     subtitle = "Human · Red Dawn",
@@ -1844,7 +1813,6 @@ NS.RegisterNamedMob(44728, {
     summary = [=[
         Joseph was a human paladin. Once a member of the Scarlet Crusade, he sought to reform the order by leading the Scarlet renegades in a revolt across the Scarlet Monastery. Years later, Joseph helped Veronica Nials to form the Red Dawn, a human supremacist organization led by Marran Trollbane. During their coup in Stromgarde Keep, he was killed by Geya'rah, Faerin Lothar and the adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1240428,
@@ -1926,7 +1894,7 @@ NS.RegisterNamedMob(44728, {
 -- === END: 44728 ===
 
 -- === ENTRY: 142709 ===
--- generated: cc5535218e3b
+-- generated: 3caa5be7870b
 NS.RegisterNamedMob(142709, {
     name = "Beastrider Kama",
     subtitle = "Forest troll · Witherbark tribe",
@@ -1941,7 +1909,6 @@ NS.RegisterNamedMob(142709, {
         { "Status", "Killable" },
     },
     summary = [=[Beastrider Kama is a forest troll located in Witherbark Village in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge",
@@ -1979,7 +1946,7 @@ NS.RegisterNamedMob(142709, {
 -- === END: 142709 ===
 
 -- === ENTRY: 2603 ===
--- generated: 7915c2cbbc0d
+-- generated: f9477160681a
 NS.RegisterNamedMob(2603, {
     name = "Kovork",
     subtitle = "Ogre · Boulderfist clan",
@@ -1997,7 +1964,6 @@ NS.RegisterNamedMob(2603, {
     summary = [=[
         Kovork is a rare ogre found inside the cave at Boulder'gor in the Boulderfist Outpost in the Arathi Highlands. He is on a 5-8 hour respawn timer and drops the mace he is armed with.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Big Foot Kick",
@@ -2046,7 +2012,7 @@ NS.RegisterNamedMob(2603, {
 -- === END: 2603 ===
 
 -- === ENTRY: 2565 ===
--- generated: 0b2d27707772
+-- generated: e4ec3e75a06f
 NS.RegisterNamedMob(2565, {
     name = "Giant Plains Creeper",
     subtitle = "Tarantula",
@@ -2061,7 +2027,6 @@ NS.RegisterNamedMob(2565, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Plains Creepers are tarantulas found in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 4962,
@@ -2100,7 +2065,7 @@ NS.RegisterNamedMob(5185, {
 -- === END: 5185 ===
 
 -- === ENTRY: 144053 ===
--- generated: c84a5f95a2a8
+-- generated: 405c7d797255
 NS.RegisterNamedMob(144053, {
     name = "Hunting Hound (Arathi Highlands)",
     subtitle = "Mastiff",
@@ -2114,7 +2079,6 @@ NS.RegisterNamedMob(144053, {
         { "Status", "Killable" },
     },
     summary = [=[Hunting Hounds are mastiffs located in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271273,
@@ -2128,7 +2092,7 @@ NS.RegisterNamedMob(144053, {
 -- === END: 144053 ===
 
 -- === ENTRY: highland_thrasher ===
--- generated: 2bcd62e5aacb
+-- generated: 8422066bdc2b
 NS.RegisterNamedMob("highland_thrasher", {
     name = "Highland Thrasher",
     subtitle = "Raptor",
@@ -2144,7 +2108,6 @@ NS.RegisterNamedMob("highland_thrasher", {
     summary = [=[
         Highland Thrashers are raptors found in the Arathi Highlands. They are also present during the Battle for Stromgarde, and they also appear on the hills overlooking Arathi Basin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83366,
@@ -2164,7 +2127,7 @@ NS.RegisterNamedMob("highland_thrasher", {
 -- === END: highland_thrasher ===
 
 -- === ENTRY: 2604 ===
--- generated: 5cb729f5cf2a
+-- generated: dc25dd478ae6
 NS.RegisterNamedMob(2604, {
     name = "Molok the Crusher",
     subtitle = "Ogre · Boulderfist clan",
@@ -2184,7 +2147,6 @@ NS.RegisterNamedMob(2604, {
 
         He is also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91933,
@@ -2254,7 +2216,7 @@ NS.RegisterNamedMob(2604, {
 -- === END: 2604 ===
 
 -- === ENTRY: 2579 ===
--- generated: acca416d6e56
+-- generated: 39103c318ba4
 NS.RegisterNamedMob(2579, {
     name = "Mesa Buzzard",
     subtitle = "Vulture",
@@ -2268,7 +2230,6 @@ NS.RegisterNamedMob(2579, {
         { "Status", "Killable" },
     },
     summary = [=[Mesa Buzzards are vultures located in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8139,
@@ -2282,7 +2243,7 @@ NS.RegisterNamedMob(2579, {
 -- === END: 2579 ===
 
 -- === ENTRY: 2561 ===
--- generated: 3e06695a2959
+-- generated: c209653ab6ef
 NS.RegisterNamedMob(2561, {
     name = "Highland Fleshstalker",
     subtitle = "Raptor",
@@ -2298,7 +2259,6 @@ NS.RegisterNamedMob(2561, {
     summary = [=[
         Highland Fleshstalkers are raptors found surrounding Boulderfist Hall, southwest of Witherbark Village, in southern Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3393,
@@ -2316,7 +2276,7 @@ NS.RegisterNamedMob(2561, {
 -- === END: 2561 ===
 
 -- === ENTRY: 230342 ===
--- generated: c66cd6462ad8
+-- generated: 56c980ab80c1
 NS.RegisterNamedMob(230342, {
     name = "Imposter Refugee",
     subtitle = "Human · Syndicate",
@@ -2333,7 +2293,6 @@ NS.RegisterNamedMob(230342, {
     summary = [=[
         Imposter Refugees are humans found in Hammerfall in the Arathi Highlands during the Rise of the Red Dawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427376,
@@ -2382,7 +2341,7 @@ NS.RegisterNamedMob(240579, {
 -- === END: 240579 ===
 
 -- === ENTRY: 142436 ===
--- generated: 1454e95e68bf
+-- generated: cbe273907bc0
 NS.RegisterNamedMob(142436, {
     name = "Ragebeak",
     subtitle = "Wildkin",
@@ -2399,7 +2358,6 @@ NS.RegisterNamedMob(142436, {
     summary = [=[
         Ragebeak is a wildkin located in Highlands Mill and Hatchet Ridge in the Arathi Highlands. It is also present near Newstead during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -2437,7 +2395,7 @@ NS.RegisterNamedMob(142436, {
 -- === END: 142436 ===
 
 -- === ENTRY: 108236 ===
--- generated: 92dcd86a5c49
+-- generated: ddd95d84c935
 NS.RegisterNamedMob(108236, {
     name = "Ojin'ba",
     subtitle = "Forest troll · Witherbark tribe",
@@ -2454,7 +2412,6 @@ NS.RegisterNamedMob(108236, {
     summary = [=[
         Ojin'ba, chieftess of the Witherbark tribe, is a forest troll located at the entrance to the Tower of Arathor in the Arathi Highlands during the The Ruined Kingdom questline. Prince Galen wants her killed for Our Oldest Enemies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224364,
@@ -2472,7 +2429,7 @@ NS.RegisterNamedMob(108236, {
 -- === END: 108236 ===
 
 -- === ENTRY: 142435 ===
--- generated: c638de2bb025
+-- generated: c84d1c05c475
 NS.RegisterNamedMob(142435, {
     name = "Plaguefeather",
     subtitle = "Vulture",
@@ -2489,7 +2446,6 @@ NS.RegisterNamedMob(142435, {
     summary = [=[
         Plaguefeather is a vulture located in the Arathi Highlands. She is also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278190,
@@ -2527,7 +2483,7 @@ NS.RegisterNamedMob(142435, {
 -- === END: 142435 ===
 
 -- === ENTRY: plains_creeper ===
--- generated: 283a809fcb1e
+-- generated: 678abe44cb8e
 NS.RegisterNamedMob("plains_creeper", {
     name = "Plains Creeper",
     subtitle = "Tarantula",
@@ -2543,7 +2499,6 @@ NS.RegisterNamedMob("plains_creeper", {
     summary = [=[
         Plains Creepers are tarantulas found in the Arathi Highlands. They are also present during the Battle for Stromgarde. They appear on the hills overlooking Arathi Basin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Encasing Webs",
@@ -2581,7 +2536,7 @@ NS.RegisterNamedMob(132122, {
 -- === END: 132122 ===
 
 -- === ENTRY: 2887 ===
--- generated: b45c256117a5
+-- generated: 48addbf9316e
 NS.RegisterNamedMob(2887, {
     name = "Prismatic Exile",
     subtitle = "Named Creature",
@@ -2594,7 +2549,6 @@ NS.RegisterNamedMob(2887, {
     summary = [=[
         Prismatic Exiles are summoned by Myzrael when players release her from her prison in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34083,
@@ -2639,7 +2593,7 @@ NS.RegisterNamedMob(2098, {
 -- === END: 2098 ===
 
 -- === ENTRY: 49245 ===
--- generated: 20c007f1d4a7
+-- generated: 3686f483c44e
 NS.RegisterNamedMob(49245, {
     name = "Rampaging Owlbeast",
     subtitle = "Wildkin",
@@ -2658,7 +2612,6 @@ NS.RegisterNamedMob(49245, {
 
         By the time of the Fourth War, the owlbeasts seem to have moved to the opposite side of Thoradin's Wall, into the Arathi Highlands. They are also seen during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3252,
@@ -2676,7 +2629,7 @@ NS.RegisterNamedMob(49245, {
 -- === END: 49245 ===
 
 -- === ENTRY: 51063 ===
--- generated: 1ae4b5ae1a8c
+-- generated: da54ffeb23cb
 NS.RegisterNamedMob(51063, {
     name = "Phalanax",
     subtitle = "Beetle",
@@ -2691,7 +2644,6 @@ NS.RegisterNamedMob(51063, {
     summary = [=[
         Phalanax is a rare beetle found inside the western cave at Boulderfist Hall in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87395,
@@ -2707,7 +2659,7 @@ NS.RegisterNamedMob(51063, {
 -- === END: 51063 ===
 
 -- === ENTRY: 2602 ===
--- generated: d398e47b0a52
+-- generated: f20c89cb3c64
 NS.RegisterNamedMob(2602, {
     name = "Ruul Onestone",
     subtitle = "Ogre mage · Boulderfist clan",
@@ -2725,7 +2677,6 @@ NS.RegisterNamedMob(2602, {
     summary = [=[
         Ruul Onestone is an ogre rare mob found at the Circle of West Binding in the Arathi Highlands. In Classic, he is on a 21 to 32 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -2782,7 +2733,7 @@ NS.RegisterNamedMob(2602, {
 -- === END: 2602 ===
 
 -- === ENTRY: 2599 ===
--- generated: d3f07b9f59b3
+-- generated: 2aa79bb820e6
 NS.RegisterNamedMob(2599, {
     name = "Otto",
     subtitle = "Human · Syndicate",
@@ -2801,7 +2752,6 @@ NS.RegisterNamedMob(2599, {
 
         After the undead Galen Trollbane took the citadel, Otto and Falconcrest are no longer found there, implying they were finally killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80182,
@@ -2819,7 +2769,7 @@ NS.RegisterNamedMob(2599, {
 -- === END: 2599 ===
 
 -- === ENTRY: 141668 ===
--- generated: eddb719e0756
+-- generated: 43e2b547d44b
 NS.RegisterNamedMob(141668, {
     name = "Echo of Myzrael",
     subtitle = "Earth elemental",
@@ -2833,7 +2783,6 @@ NS.RegisterNamedMob(141668, {
         { "Status", "Killable" },
     },
     summary = [=[The Echo of Myzrael is located in the Circle of Inner Binding in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279439,
@@ -2929,7 +2878,7 @@ NS.RegisterNamedMob(2606, {
 -- === END: 2606 ===
 
 -- === ENTRY: 2598 ===
--- generated: 9716a1256223
+-- generated: f477655ac975
 NS.RegisterNamedMob(2598, {
     name = "Darbel Montrose",
     subtitle = "Human · Shadow Council, Syndicate",
@@ -2951,7 +2900,6 @@ NS.RegisterNamedMob(2598, {
 
         After the Alliance and Horde begin fighting over Stromgarde, Darbel can be found at the Dabyrie's Farmstead (when Alliance controls Stromgarde) or Go'Shek Farm (when Horde controls Stromgarde) when they are taken over by the Syndicate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8994,
@@ -3008,7 +2956,7 @@ NS.RegisterNamedMob(2598, {
 -- === END: 2598 ===
 
 -- === ENTRY: 2755 ===
--- generated: 718ace46f8d5
+-- generated: 9739def3973c
 NS.RegisterNamedMob(2755, {
     name = "Myzrael",
     subtitle = "Earth elemental",
@@ -3025,7 +2973,6 @@ NS.RegisterNamedMob(2755, {
     summary = [=[
         Myzrael is an earth elemental summoned in the Circle of Inner Binding in the Arathi Highlands and also found roaming a small area in Deepholm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 4938,
@@ -3083,7 +3030,7 @@ NS.RegisterNamedMob(2755, {
 -- === END: 2755 ===
 
 -- === ENTRY: 2773 ===
--- generated: 5cb0f704df30
+-- generated: 80f45b8fa5be
 NS.RegisterNamedMob(2773, {
     name = "Or'Kalar",
     subtitle = "Ogre · Boulderfist clan, Crushridge clan",
@@ -3102,7 +3049,6 @@ NS.RegisterNamedMob(2773, {
 
         Mug'thol commands him from the Alterac Mountains. Because of this, it's unclear if Or'Kalar is with the Boulderfist clan or the Crushridge clan. However, Or'Kalar does lead the Boulderfist ogres in Stromgarde Keep, but not the entire clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75685,
@@ -3151,7 +3097,7 @@ NS.RegisterNamedMob(2779, {
 -- === END: 2779 ===
 
 -- === ENTRY: 112710 ===
--- generated: c6ef4dd8734d
+-- generated: 0d0835b8e546
 NS.RegisterNamedMob(112710, {
     name = "Soul Fragment (Arathi Highlands)",
     subtitle = "Banshee",
@@ -3164,7 +3110,6 @@ NS.RegisterNamedMob(112710, {
         { "Location", "Arathi Highlands" },
     },
     summary = [=[Soul Fragment is a banshee located in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224369,
@@ -3178,7 +3123,7 @@ NS.RegisterNamedMob(112710, {
 -- === END: 112710 ===
 
 -- === ENTRY: 50804 ===
--- generated: 46583a09b067
+-- generated: b616e28a9e12
 NS.RegisterNamedMob(50804, {
     name = "Ripwing",
     subtitle = "Vulture",
@@ -3194,7 +3139,6 @@ NS.RegisterNamedMob(50804, {
     summary = [=[
         Ripwing is a rare vulture that can be found flying around in a small area to the east of the Circle of Inner Binding in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5708,
@@ -3208,7 +3152,7 @@ NS.RegisterNamedMob(50804, {
 -- === END: 50804 ===
 
 -- === ENTRY: 50940 ===
--- generated: f3b00a6b30bf
+-- generated: b27d126a54a4
 NS.RegisterNamedMob(50940, {
     name = "Swee",
     subtitle = "Boar",
@@ -3222,7 +3166,6 @@ NS.RegisterNamedMob(50940, {
         { "Status", "Killable" },
     },
     summary = [=[Swee is a rare armored boar found in the stables at Go'Shek Farm in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79581,
@@ -3241,7 +3184,7 @@ NS.RegisterNamedMob(50940, {
 -- === END: 50940 ===
 
 -- === ENTRY: 142717 ===
--- generated: 38c88025afa1
+-- generated: 048e3f7c490f
 NS.RegisterNamedMob(142717, {
     name = "SQUAAAWK!",
     subtitle = "Vulture",
@@ -3257,7 +3200,6 @@ NS.RegisterNamedMob(142717, {
     summary = [=[
         SQUAAAWK! is a vulture located in Boulderfist Hall in the Arathi Highlands. It is the pet of Man-Hunter Rog.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277012,
@@ -3305,7 +3247,7 @@ NS.RegisterNamedMob(51040, {
 -- === END: 51040 ===
 
 -- === ENTRY: 142569 ===
--- generated: 02beb3b4bca8
+-- generated: 28723e16deac
 NS.RegisterNamedMob(142569, {
     name = "Sleeby",
     subtitle = "Kobold · Drywhisker",
@@ -3323,7 +3265,6 @@ NS.RegisterNamedMob(142569, {
     summary = [=[
         Sleeby is a kobold that could be found following the mountain giant Fozruk in the Arathi Highlands. As of Battle for Azeroth, he now follows Fozruk's son, also named Fozruk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10577,
@@ -3354,7 +3295,7 @@ NS.RegisterNamedMob(142569, {
 -- === END: 142569 ===
 
 -- === ENTRY: 124653 ===
--- generated: 461ee274b562
+-- generated: 0d53f58e2df5
 NS.RegisterNamedMob(124653, {
     name = "Serpent Ward (Arathi Highlands)",
     subtitle = "Serpent ward",
@@ -3369,7 +3310,6 @@ NS.RegisterNamedMob(124653, {
     summary = [=[
         Serpent Wards are serpent wards summoned by Darkspear Shadow Hunters in the Arathi Highlands during the Battle for Stromgarde. They are also summoned by Witherbark Shadow Hunters in Witherbark Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247573,
@@ -3383,7 +3323,7 @@ NS.RegisterNamedMob(124653, {
 -- === END: 124653 ===
 
 -- === ENTRY: 2583 ===
--- generated: 4c467b1f543f
+-- generated: 3242564b8d7b
 NS.RegisterNamedMob(2583, {
     name = "Stromgarde Troll Hunter",
     subtitle = "Human · Stormwind, Stromgarde Militia, Stromic army, Kingdom of Stromgarde",
@@ -3402,7 +3342,6 @@ NS.RegisterNamedMob(2583, {
 
         Undead Troll Hunters serving Prince Galen roam the city during the The Ruined Kingdom questline. They are initially friendly, but turn hostile after Galen betrays the player following the completion of Death... and Decay and Our Oldest Enemies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17137,
@@ -3449,7 +3388,7 @@ NS.RegisterNamedMob(1933, {
 -- === END: 1933 ===
 
 -- === ENTRY: 50865 ===
--- generated: ce28ee152f43
+-- generated: e4523a2349c0
 NS.RegisterNamedMob(50865, {
     name = "Saurix",
     subtitle = "Raptor",
@@ -3465,7 +3404,6 @@ NS.RegisterNamedMob(50865, {
     summary = [=[
         Saurix is a rare raptor located at the hills around halfway between the tunnel leading to the Hinterlands and Dabyrie's Farmstead in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83366,
@@ -3481,7 +3419,7 @@ NS.RegisterNamedMob(50865, {
 -- === END: 50865 ===
 
 -- === ENTRY: 141620 ===
--- generated: e443fc37fd9a
+-- generated: c92b29a59bfc
 NS.RegisterNamedMob(141620, {
     name = "Rumbling Goliath",
     subtitle = "Unbound earth elemental",
@@ -3496,7 +3434,6 @@ NS.RegisterNamedMob(141620, {
         { "Status", "Killable" },
     },
     summary = [=[Rumbling Goliath is an unbound earth elemental located in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rupture",
@@ -3530,7 +3467,7 @@ NS.RegisterNamedMob(141620, {
 -- === END: 141620 ===
 
 -- === ENTRY: 107810 ===
--- generated: fa9cc63ff93c
+-- generated: f0ba2bbf3188
 NS.RegisterNamedMob(107810, {
     name = "Stromgarde Cavalryman",
     subtitle = "Undead · Stromic army, Kingdom of Stromgarde",
@@ -3552,7 +3489,6 @@ NS.RegisterNamedMob(107810, {
 
         Stromgarde Cavalrymen are the knights of Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -3585,7 +3521,7 @@ NS.RegisterNamedMob(107810, {
 -- === END: 107810 ===
 
 -- === ENTRY: 2600 ===
--- generated: 10c2f2aeeb88
+-- generated: 3631797e683b
 NS.RegisterNamedMob(2600, {
     name = "Singer",
     subtitle = "Human · Syndicate",
@@ -3607,7 +3543,6 @@ NS.RegisterNamedMob(2600, {
 
         In Battle for Azeroth, she appears at Dabyrie's Farmstead or Go'Shek Farm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -3650,7 +3585,7 @@ NS.RegisterNamedMob(2600, {
 -- === END: 2600 ===
 
 -- === ENTRY: 142716 ===
--- generated: 88f5fff3a20c
+-- generated: 027a8310f5cc
 NS.RegisterNamedMob(142716, {
     name = "Man-Hunter Rog",
     subtitle = "Ogre · Boulderfist clan",
@@ -3665,7 +3600,6 @@ NS.RegisterNamedMob(142716, {
         { "Status", "Killable" },
     },
     summary = [=[Man-Hunter Rog is an ogre located in Boulderfist Hall in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288111,
@@ -3714,7 +3648,7 @@ NS.RegisterNamedMob(142716, {
 -- === END: 142716 ===
 
 -- === ENTRY: 141659 ===
--- generated: 1cfc3820d2b8
+-- generated: 2f5042039d91
 NS.RegisterNamedMob(141659, {
     name = "Rumbling Guardian",
     subtitle = "Unbound earth elemental",
@@ -3730,7 +3664,6 @@ NS.RegisterNamedMob(141659, {
     summary = [=[
         Rumbling Guardians are unbound earth elementals located at the Circle of Inner Binding and west of the Circle of East Binding in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82841,
@@ -3751,7 +3684,7 @@ NS.RegisterNamedMob(141659, {
 -- === END: 141659 ===
 
 -- === ENTRY: 2592 ===
--- generated: 7a87ae6538d8
+-- generated: 747c98250200
 NS.RegisterNamedMob(2592, {
     name = "Rumbling Exile",
     subtitle = "Earth elemental",
@@ -3770,7 +3703,6 @@ NS.RegisterNamedMob(2592, {
 
         They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hardened",
@@ -3796,7 +3728,7 @@ NS.RegisterNamedMob(2592, {
 -- === END: 2592 ===
 
 -- === ENTRY: 142437 ===
--- generated: 3f72c555233e
+-- generated: fb45e13d78e9
 NS.RegisterNamedMob(142437, {
     name = "Skullripper",
     subtitle = "Raptor",
@@ -3813,7 +3745,6 @@ NS.RegisterNamedMob(142437, {
     summary = [=[
         Skullripper is a raptor located east of Dabyrie's Farmstead and north of Go'Shek Farm in the Arathi Highlands. She is also present south of Circle of Elements during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165308,
@@ -3851,7 +3782,7 @@ NS.RegisterNamedMob(142437, {
 -- === END: 142437 ===
 
 -- === ENTRY: red_dawn_recruit ===
--- generated: 439d75dfa4ce
+-- generated: 48c4b3798270
 NS.RegisterNamedMob("red_dawn_recruit", {
     name = "Red Dawn Recruit",
     subtitle = "Human · Red Dawn",
@@ -3868,7 +3799,6 @@ NS.RegisterNamedMob("red_dawn_recruit", {
     summary = [=[
         Red Dawn Recruits are humans located in Ar'gorok and Stromgarde Keep in the Arathi Highlands during the Rise of the Red Dawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389269,
@@ -3889,7 +3819,7 @@ NS.RegisterNamedMob("red_dawn_recruit", {
 -- === END: red_dawn_recruit ===
 
 -- === ENTRY: 230407 ===
--- generated: 661f45e22734
+-- generated: cfb2c7c22c17
 NS.RegisterNamedMob(230407, {
     name = "Scarlet Inquisitor (Arathi Highlands)",
     subtitle = "Human · Scarlet Crusade, Red Dawn",
@@ -3904,7 +3834,6 @@ NS.RegisterNamedMob(230407, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Inquisitors are humans located in Ar'gorok in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1240745,
@@ -3931,7 +3860,7 @@ NS.RegisterNamedMob(230407, {
 -- === END: 230407 ===
 
 -- === ENTRY: 2241 ===
--- generated: e4b6a3735925
+-- generated: 8c4ec9ce3571
 NS.RegisterNamedMob(2241, {
     name = "Syndicate Thief",
     subtitle = "Human · Syndicate",
@@ -3947,7 +3876,6 @@ NS.RegisterNamedMob(2241, {
         { "Status", "Killable" },
     },
     summary = [=[Syndicate Thieves are humans found in Stromgarde Keep in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42648,
@@ -3984,7 +3912,7 @@ NS.RegisterNamedMob(2241, {
 -- === END: 2241 ===
 
 -- === ENTRY: 2586 ===
--- generated: 6830518156fb
+-- generated: 605a177853a0
 NS.RegisterNamedMob(2586, {
     name = "Syndicate Highwayman",
     subtitle = "Human · Syndicate",
@@ -4001,7 +3929,6 @@ NS.RegisterNamedMob(2586, {
     summary = [=[
         Syndicate Highwaymen are humans found at Northfold Manor in the Arathi Highlands. They are members of the Syndicate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -4031,7 +3958,7 @@ NS.RegisterNamedMob(2586, {
 -- === END: 2586 ===
 
 -- === ENTRY: 2588 ===
--- generated: 333389851b9f
+-- generated: e4fbb675f168
 NS.RegisterNamedMob(2588, {
     name = "Syndicate Prowler",
     subtitle = "Human",
@@ -4047,7 +3974,6 @@ NS.RegisterNamedMob(2588, {
     summary = [=[
         Syndicate Prowlers are humans of the Syndicate located inside Stromgarde Keep in the Arathi highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -4071,7 +3997,7 @@ NS.RegisterNamedMob(2588, {
 -- === END: 2588 ===
 
 -- === ENTRY: 142729 ===
--- generated: 6be9941e6c59
+-- generated: f8f8e819c661
 NS.RegisterNamedMob(142729, {
     name = "Syndicate Harvest Reaper",
     subtitle = "Harvest golem · Syndicate",
@@ -4088,7 +4014,6 @@ NS.RegisterNamedMob(142729, {
     summary = [=[
         Syndicate Harvest Reapers are harvest golems located in Dabyrie's Farmstead and Go'Shek Farm in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7342,
@@ -4134,7 +4059,7 @@ NS.RegisterNamedMob("tiny_twister", {
 -- === END: tiny_twister ===
 
 -- === ENTRY: 2590 ===
--- generated: 85e25d70743a
+-- generated: f959d5927249
 NS.RegisterNamedMob(2590, {
     name = "Syndicate Conjuror",
     subtitle = "Human",
@@ -4149,7 +4074,6 @@ NS.RegisterNamedMob(2590, {
     summary = [=[
         Syndicate Conjurors are humans and members of the Syndicate. They can be found inside Stromgarde Keep in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25085,
@@ -4173,7 +4097,7 @@ NS.RegisterNamedMob(2590, {
 -- === END: 2590 ===
 
 -- === ENTRY: 2763 ===
--- generated: 5e472ac1b086
+-- generated: 66547047e82e
 NS.RegisterNamedMob(2763, {
     name = "Thenan",
     subtitle = "Mountain giant",
@@ -4191,7 +4115,6 @@ NS.RegisterNamedMob(2763, {
 
         An ally of Fozruk and the Drywhisker kobolds, he spawns near the Keystone in the Circle of Inner Binding upon completion of the quest Breaking the Keystone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80835,
@@ -4209,7 +4132,7 @@ NS.RegisterNamedMob(2763, {
 -- === END: 2763 ===
 
 -- === ENTRY: 143433 ===
--- generated: f10bb7895d8b
+-- generated: ec9126cb5197
 NS.RegisterNamedMob(143433, {
     name = "Syndicate Harvest Shredder",
     subtitle = "Harvest golem · Syndicate",
@@ -4226,7 +4149,6 @@ NS.RegisterNamedMob(143433, {
     summary = [=[
         Syndicate Harvest Shredders are harvest golems located in Dabyrie's Farmstead and Go'Shek Farm in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7342,
@@ -4247,7 +4169,7 @@ NS.RegisterNamedMob(143433, {
 -- === END: 143433 ===
 
 -- === ENTRY: 2587 ===
--- generated: 2d8d24db03ea
+-- generated: 4028d12003ef
 NS.RegisterNamedMob(2587, {
     name = "Syndicate Pathstalker",
     subtitle = "Human",
@@ -4263,7 +4185,6 @@ NS.RegisterNamedMob(2587, {
     summary = [=[
         Syndicate Pathstalkers are humans and they can be found at Northfold Manor in the Arathi Highlands. They are members of the Syndicate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -4281,7 +4202,7 @@ NS.RegisterNamedMob(2587, {
 -- === END: 2587 ===
 
 -- === ENTRY: 2591 ===
--- generated: feace30b4aa2
+-- generated: e45212e5eca6
 NS.RegisterNamedMob(2591, {
     name = "Syndicate Magus",
     subtitle = "Human",
@@ -4296,7 +4217,6 @@ NS.RegisterNamedMob(2591, {
     summary = [=[
         Syndicate Magi are humans and members of the Syndicate. They can be found inside Stromgarde Keep in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8364,
@@ -4336,7 +4256,7 @@ NS.RegisterNamedMob(2591, {
 -- === END: 2591 ===
 
 -- === ENTRY: 141616 ===
--- generated: ab05df12f901
+-- generated: 12cc92fda228
 NS.RegisterNamedMob(141616, {
     name = "Thundering Goliath",
     subtitle = "Unbound air elemental",
@@ -4353,7 +4273,6 @@ NS.RegisterNamedMob(141616, {
     summary = [=[
         The Thundering Goliath is an unbound air elemental located in the Circle of Outer Binding in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Icy Gust",
@@ -4395,7 +4314,7 @@ NS.RegisterNamedMob(141616, {
 -- === END: 141616 ===
 
 -- === ENTRY: 141648 ===
--- generated: 65015d84d840
+-- generated: 9d40ff45868e
 NS.RegisterNamedMob(141648, {
     name = "Thundering Guardian",
     subtitle = "Unbound air elemental",
@@ -4411,7 +4330,6 @@ NS.RegisterNamedMob(141648, {
     summary = [=[
         Thundering Guardians are unbound air elementals located at the Circle of Outer Binding and west of the Circle of East Binding in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262346,
@@ -4437,7 +4355,7 @@ NS.RegisterNamedMob(141648, {
 -- === END: 141648 ===
 
 -- === ENTRY: 2762 ===
--- generated: 7a174835d993
+-- generated: 30991f920edc
 NS.RegisterNamedMob(2762, {
     name = "Thundering Exile",
     subtitle = "Air elemental",
@@ -4456,7 +4374,6 @@ NS.RegisterNamedMob(2762, {
 
         They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -4518,7 +4435,7 @@ NS.RegisterNamedMob(2589, {
 -- === END: 2589 ===
 
 -- === ENTRY: galen_trollbane ===
--- generated: a698d268b54a
+-- generated: f533c14b4c19
 NS.RegisterNamedMob("galen_trollbane", {
     name = "Galen Trollbane",
     subtitle = "Forsaken · House of Trollbane, Kingdom of Stromgarde",
@@ -4535,7 +4452,6 @@ NS.RegisterNamedMob("galen_trollbane", {
     summary = [=[
         Galen Trollbane was the ruler of the human kingdom of Stromgarde prior to the Cataclysm. He took leadership of Stromgarde following the ultimate demise of his father Thoras Trollbane and rejoined the Alliance. After his death at the hands of the Horde seeking Trol'kalar, he was resurrected on the orders of Sylvanas Windrunner and sought to obtain the sword for her. Around the time of the Burning Legion's third invasion, he declared himself king of a now undead-inhabited Stromgarde, but was ultimately slain by the Knights of the Ebon Blade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224888,
@@ -4645,7 +4561,7 @@ NS.RegisterNamedMob("galen_trollbane", {
 -- === END: galen_trollbane ===
 
 -- === ENTRY: 230338 ===
--- generated: 229104661735
+-- generated: 906bb25fbaca
 NS.RegisterNamedMob(230338, {
     name = "Syndicate Pyromancer",
     subtitle = "Human · Syndicate",
@@ -4662,7 +4578,6 @@ NS.RegisterNamedMob(230338, {
     summary = [=[
         Syndicate Pyromancers are humans found in Hammerfall in the Arathi Highlands during the Rise of the Red Dawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -4682,7 +4597,7 @@ NS.RegisterNamedMob(230338, {
 -- === END: 230338 ===
 
 -- === ENTRY: 230340 ===
--- generated: 70d522a089bc
+-- generated: 3ec9aa07b813
 NS.RegisterNamedMob(230340, {
     name = "Syndicate Torchthrower",
     subtitle = "Human · Syndicate",
@@ -4699,7 +4614,6 @@ NS.RegisterNamedMob(230340, {
     summary = [=[
         Syndicate Torchthrowers are humans found in Hammerfall in the Arathi Highlands during the Rise of the Red Dawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239721,
@@ -4717,7 +4631,7 @@ NS.RegisterNamedMob(230340, {
 -- === END: 230340 ===
 
 -- === ENTRY: 230332 ===
--- generated: 36c84ba9cc46
+-- generated: e926b852aab0
 NS.RegisterNamedMob(230332, {
     name = "Syndicate Battle Shredder",
     subtitle = "Harvest golem · Syndicate",
@@ -4733,7 +4647,6 @@ NS.RegisterNamedMob(230332, {
         { "Status", "Killable" },
     },
     summary = [=[Syndicate Battle Shredders are harvest golem located in Hammerfall in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440231,
@@ -4758,7 +4671,7 @@ NS.RegisterNamedMob(230332, {
 -- === END: 230332 ===
 
 -- === ENTRY: 230411 ===
--- generated: c8c07b90ad0a
+-- generated: e5d84d26f004
 NS.RegisterNamedMob(230411, {
     name = "Syndicate Outlaw",
     subtitle = "Human · Syndicate, Red Dawn",
@@ -4773,7 +4686,6 @@ NS.RegisterNamedMob(230411, {
         { "Status", "Killable" },
     },
     summary = [=[Syndicate Outlaws are human located in Ar'gorok in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427376,
@@ -4800,7 +4712,7 @@ NS.RegisterNamedMob(230411, {
 -- === END: 230411 ===
 
 -- === ENTRY: 51631 ===
--- generated: 683704ed80ac
+-- generated: 4d5c26fe5e60
 NS.RegisterNamedMob(51631, {
     name = "Witherbark Fisher",
     subtitle = "Forest troll · Witherbark tribe",
@@ -4818,7 +4730,6 @@ NS.RegisterNamedMob(51631, {
     summary = [=[
         Witherbark Fishers are forest trolls of the Witherbark Village located in Witherbark Village in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288103,
@@ -4865,7 +4776,7 @@ NS.RegisterNamedMob(51631, {
 -- === END: 51631 ===
 
 -- === ENTRY: witherbark_troll ===
--- generated: 3cda24c50a38
+-- generated: 08e18b22d9e6
 NS.RegisterNamedMob("witherbark_troll", {
     name = "Witherbark Troll",
     subtitle = "Forest troll · Witherbark tribe",
@@ -4884,7 +4795,6 @@ NS.RegisterNamedMob("witherbark_troll", {
 
         Some are captured in Boulderfist Hall. They also appear in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 4974,
@@ -4922,7 +4832,7 @@ NS.RegisterNamedMob("witherbark_troll", {
 -- === END: witherbark_troll ===
 
 -- === ENTRY: 2776 ===
--- generated: b515658e91af
+-- generated: a7a2568c97a8
 NS.RegisterNamedMob(2776, {
     name = "Vengeful Surge",
     subtitle = "Water elemental",
@@ -4938,7 +4848,6 @@ NS.RegisterNamedMob(2776, {
     summary = [=[
         Vengeful Surges are water elementals that appear at Faldir's Cove in the Arathi Highlands during Goggle Boggle (retail) and Sunken Treasure (1) () to attack Professor Phizzlethorpe when he disturbs the Charging Stone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -4954,7 +4863,7 @@ NS.RegisterNamedMob(2776, {
 -- === END: 2776 ===
 
 -- === ENTRY: wild_horse ===
--- generated: 3366fd87653e
+-- generated: c712a9622978
 NS.RegisterNamedMob("wild_horse", {
     name = "Wild Horse",
     subtitle = "Horse",
@@ -4970,7 +4879,6 @@ NS.RegisterNamedMob("wild_horse", {
     summary = [=[
         Wild Horses are horses found in eastern Gilneas, eastern Hillsbrad Foothills, western Arathi Highlands, and the Battle for Stromgarde version of Arathi.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75534,
@@ -4984,7 +4892,7 @@ NS.RegisterNamedMob("wild_horse", {
 -- === END: wild_horse ===
 
 -- === ENTRY: 2557 ===
--- generated: ba9bb2cf5943
+-- generated: 306921f20869
 NS.RegisterNamedMob(2557, {
     name = "Witherbark Shadow Hunter",
     subtitle = "Forest troll · Witherbark tribe",
@@ -5002,7 +4910,6 @@ NS.RegisterNamedMob(2557, {
     summary = [=[
         Witherbark Shadow Hunters are forest trolls of the Witherbark tribe in the Arathi Highlands. They can be found in the cave south of Witherbark Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Weakness (Shadow)",
@@ -5051,7 +4958,7 @@ NS.RegisterNamedMob(2557, {
 -- === END: 2557 ===
 
 -- === ENTRY: 107795 ===
--- generated: 8eccfd336ae8
+-- generated: cff23cef8ab8
 NS.RegisterNamedMob(107795, {
     name = "Witherbark Bloodrager",
     subtitle = "Forest troll · Witherbark tribe",
@@ -5068,7 +4975,6 @@ NS.RegisterNamedMob(107795, {
     summary = [=[
         Witherbark Bloodragers are huge, elite forest trolls roaming the mage district of Stromgarde Keep in the Arathi Highlands during the The Ruined Kingdom questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164257,
@@ -5091,7 +4997,7 @@ NS.RegisterNamedMob(107795, {
 -- === END: 107795 ===
 
 -- === ENTRY: witherbark_axe_thrower ===
--- generated: 906cea8a5e43
+-- generated: be1d750974c4
 NS.RegisterNamedMob("witherbark_axe_thrower", {
     name = "Witherbark Axe Thrower",
     subtitle = "Forest troll · Witherbark tribe",
@@ -5110,7 +5016,6 @@ NS.RegisterNamedMob("witherbark_axe_thrower", {
 
         During the The Ruined Kingdom questline, Witherbark Axe Throwers and other Witherbarks occupy the mage district of Stromgarde Keep. Prince Galen asks the death knight player to kill them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10277,
@@ -5159,7 +5064,7 @@ NS.RegisterNamedMob("witherbark_axe_thrower", {
 -- === END: witherbark_axe_thrower ===
 
 -- === ENTRY: 2558 ===
--- generated: f141d462f849
+-- generated: c0f2a2f70c62
 NS.RegisterNamedMob(2558, {
     name = "Witherbark Berserker",
     subtitle = "Forest troll · Witherbark tribe",
@@ -5174,7 +5079,6 @@ NS.RegisterNamedMob(2558, {
         { "Status", "Killable" },
     },
     summary = [=[Witherbark Berserkers are forest trolls found in the Arathi Highlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3019,
@@ -5201,7 +5105,7 @@ NS.RegisterNamedMob(2558, {
 -- === END: 2558 ===
 
 -- === ENTRY: witherbark_witch_doctor ===
--- generated: 9bb9fc19b5ba
+-- generated: 710a9c9dbceb
 NS.RegisterNamedMob("witherbark_witch_doctor", {
     name = "Witherbark Witch Doctor",
     subtitle = "Forest troll · Witherbark tribe",
@@ -5220,7 +5124,6 @@ NS.RegisterNamedMob("witherbark_witch_doctor", {
 
         During the The Ruined Kingdom questline, Witherbark Witch Doctors and other Witherbarks occupy the mage district of Stromgarde Keep. Prince Galen asks the death knight player to kill them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5605,
@@ -5308,7 +5211,7 @@ NS.RegisterNamedMob("witherbark_witch_doctor", {
 -- === END: witherbark_witch_doctor ===
 
 -- === ENTRY: witherbark_headhunter ===
--- generated: 3d3645b7a75e
+-- generated: 75927eb3ab65
 NS.RegisterNamedMob("witherbark_headhunter", {
     name = "Witherbark Headhunter",
     subtitle = "Forest troll · Witherbark tribe",
@@ -5327,7 +5230,6 @@ NS.RegisterNamedMob("witherbark_headhunter", {
 
         During the The Ruined Kingdom questline, Witherbark Headhunters and other Witherbarks occupy the mage district of Stromgarde Keep. Prince Galen asks the death knight player to kill them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Execute (Physical)",
@@ -5379,7 +5281,7 @@ NS.RegisterNamedMob("witherbark_headhunter", {
 -- === END: witherbark_headhunter ===
 
 -- === ENTRY: 2553 ===
--- generated: 78e7bb9ef3f2
+-- generated: 1d408016f7bc
 NS.RegisterNamedMob(2553, {
     name = "Witherbark Shadowcaster",
     subtitle = "Forest troll · Witherbark tribe",
@@ -5399,7 +5301,6 @@ NS.RegisterNamedMob(2553, {
 
         They also appear during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Summon Imp (Shadow)",
@@ -5428,7 +5329,7 @@ NS.RegisterNamedMob(2553, {
 -- === END: 2553 ===
 
 -- === ENTRY: 142696 ===
--- generated: 7bab86b36539
+-- generated: 9c44bda627b5
 NS.RegisterNamedMob(142696, {
     name = "Witherbark Raider",
     subtitle = "Forest troll · Witherbark tribe",
@@ -5446,7 +5347,6 @@ NS.RegisterNamedMob(142696, {
     summary = [=[
         Witherbark Raiders are forest trolls mounted on raptors found in the Witherbark Village in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288103,
@@ -5504,7 +5404,7 @@ NS.RegisterNamedMob(142696, {
 -- === END: 142696 ===
 
 -- === ENTRY: 2605 ===
--- generated: b1a1fe54c8ab
+-- generated: 796aadcea040
 NS.RegisterNamedMob(2605, {
     name = "Zalas Witherbark",
     subtitle = "Forest troll · Witherbark tribe",
@@ -5522,7 +5422,6 @@ NS.RegisterNamedMob(2605, {
     summary = [=[
         Zalas Witherbark is a rare forest troll found in the cave south of Witherbark Village in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chains of Ice",
@@ -5577,7 +5476,7 @@ NS.RegisterNamedMob(2605, {
 -- === END: 2605 ===
 
 -- === ENTRY: 142438 ===
--- generated: 3af1d60f185f
+-- generated: 837b6a01e553
 NS.RegisterNamedMob(142438, {
     name = "Venomarus",
     subtitle = "Tarantula",
@@ -5594,7 +5493,6 @@ NS.RegisterNamedMob(142438, {
     summary = [=[
         Venomarus is a tarantula located northeast of Go'Shek Farm in the Arathi Highlands. It is also present around Hatchet Ridge during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165658,
@@ -5632,7 +5530,7 @@ NS.RegisterNamedMob(142438, {
 -- === END: 142438 ===
 
 -- === ENTRY: 49249 ===
--- generated: 5655ebadd477
+-- generated: 6d9b1666310c
 NS.RegisterNamedMob(49249, {
     name = "Vicious Black Bear",
     subtitle = "Black bear",
@@ -5651,7 +5549,6 @@ NS.RegisterNamedMob(49249, {
 
         By the time of the Fourth War, the black bears seem to have moved to the opposite side of Thoradin's Wall, into the Arathi Highlands. They are also seen during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demoralizing Roar",
@@ -5668,7 +5565,7 @@ NS.RegisterNamedMob(49249, {
 -- === END: 49249 ===
 
 -- === ENTRY: 142597 ===
--- generated: cca9d5fa31f1
+-- generated: cd2491283792
 NS.RegisterNamedMob(142597, {
     name = "Witherbark Bonebreaker",
     subtitle = "Dire troll · Witherbark tribe",
@@ -5686,7 +5583,6 @@ NS.RegisterNamedMob(142597, {
     summary = [=[
         Witherbark Bonebreakers are forest dire trolls located in Witherbark Village in the Arathi Highlands. They also appear during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -5733,7 +5629,7 @@ NS.RegisterNamedMob(142597, {
 -- === END: 142597 ===
 
 -- === ENTRY: 142723 ===
--- generated: fde5530bd6a4
+-- generated: 1c4f4cf8f843
 NS.RegisterNamedMob(142723, {
     name = "Vengeful Ghost",
     subtitle = "Wraith",
@@ -5749,7 +5645,6 @@ NS.RegisterNamedMob(142723, {
     summary = [=[
         Vengeful Ghosts are ghosts of deceased Stromic soldiers summoned by Arathor Faithfuls, Stromgarde Faithfuls, and Stromgarde Priests in the Arathi Highlands and in the Battle for Stromgarde. Should the Alliance control Arathi, these can also be spirits of the fallen Horde soldiers in Ar'gorok (If the Horde controls Arathi, they will be fallen Alliance soldiers in Stromgarde Keep).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drain Life",
@@ -5773,7 +5668,7 @@ NS.RegisterNamedMob(142723, {
 -- === END: 142723 ===
 
 -- === ENTRY: 142570 ===
--- generated: 89deeb805d6f
+-- generated: e913b243901f
 NS.RegisterNamedMob(142570, {
     name = "Znort",
     subtitle = "Kobold · Drywhisker",
@@ -5791,7 +5686,6 @@ NS.RegisterNamedMob(142570, {
     summary = [=[
         Znort was a kobold that could be found following the mountain giant Fozruk in the Arathi Highlands. As of Battle for Azeroth, he now follows his son, also named Fozruk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -5817,7 +5711,7 @@ NS.RegisterNamedMob(142570, {
 -- === END: 142570 ===
 
 -- === ENTRY: 50770 ===
--- generated: d0b823c98acb
+-- generated: edea95604383
 NS.RegisterNamedMob(50770, {
     name = "Zorn",
     subtitle = "Tarantula",
@@ -5832,7 +5726,6 @@ NS.RegisterNamedMob(50770, {
     summary = [=[
         Zorn is a rare tarantula located near the northern end of the Thoradin's Wall in the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -5865,7 +5758,7 @@ NS.RegisterNamedMob(2578, {
 -- === END: 2578 ===
 
 -- === ENTRY: 142440 ===
--- generated: 237169a3c966
+-- generated: 7cb8c0957c9f
 NS.RegisterNamedMob(142440, {
     name = "Yogursa",
     subtitle = "Plagued bear",
@@ -5882,7 +5775,6 @@ NS.RegisterNamedMob(142440, {
     summary = [=[
         Yogursa is a bear located north of Newstead in the Arathi Highlands. It is also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181346,
@@ -5924,7 +5816,7 @@ NS.RegisterNamedMob(142440, {
 -- === END: 142440 ===
 
 -- === ENTRY: alliance_siege_engine ===
--- generated: fb6d5a07a28d
+-- generated: 8c4bdae291f5
 NS.RegisterNamedMob("alliance_siege_engine", {
     name = "Alliance Siege Engine",
     subtitle = "Siege engine",
@@ -5939,7 +5831,6 @@ NS.RegisterNamedMob("alliance_siege_engine", {
     summary = [=[
         Alliance Siege Engines are siege engines located in Stromgarde Keep in the Arathi Highlands. They are damaged and a Dwarven Engineer is working on one. They are also present during the Battle for Stromgarde, appearing in both versions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248780,
@@ -5980,7 +5871,7 @@ NS.RegisterNamedMob("alliance_siege_engine", {
 -- === END: alliance_siege_engine ===
 
 -- === ENTRY: 133510 ===
--- generated: f7f6949de869
+-- generated: fa716d84d488
 NS.RegisterNamedMob(133510, {
     name = "Alliance Paladin",
     subtitle = "Human · Knights of the Silver Hand",
@@ -5998,7 +5889,6 @@ NS.RegisterNamedMob(133510, {
     summary = [=[
         Alliance Paladins are humans located in the Arathi Highlands during the Battle for Stromgarde. They appear in both versions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262618,
@@ -6030,7 +5920,7 @@ NS.RegisterNamedMob(133510, {
 -- === END: 133510 ===
 
 -- === ENTRY: 139066 ===
--- generated: 3967374a2ae8
+-- generated: 43473b25d411
 NS.RegisterNamedMob(139066, {
     name = "Ar'gorok Witch Doctor",
     subtitle = "Jungle troll · Darkspear tribe, Darkspear circle",
@@ -6047,7 +5937,6 @@ NS.RegisterNamedMob(139066, {
     summary = [=[
         Ar'gorok Witch Doctors are jungle trolls located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262361,
@@ -6071,7 +5960,7 @@ NS.RegisterNamedMob(139066, {
 -- === END: 139066 ===
 
 -- === ENTRY: 137320 ===
--- generated: 23db7163b98a
+-- generated: ef67fae53f19
 NS.RegisterNamedMob(137320, {
     name = "Champion Defender",
     subtitle = "Human · League of Arathor, Stromic army, Kingdom of Stromgarde",
@@ -6086,7 +5975,6 @@ NS.RegisterNamedMob(137320, {
         { "Status", "Killable" },
     },
     summary = [=[Champion Defenders are humans located in Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -6115,7 +6003,7 @@ NS.RegisterNamedMob(137320, {
 -- === END: 137320 ===
 
 -- === ENTRY: 139976 ===
--- generated: 7827be6c8e0b
+-- generated: afd0379a0750
 NS.RegisterNamedMob(139976, {
     name = "Champion Batrider",
     subtitle = "Jungle troll",
@@ -6129,7 +6017,6 @@ NS.RegisterNamedMob(139976, {
         { "Status", "Killable" },
     },
     summary = [=[Champion Batriders are jungle trolls located in the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262625,
@@ -6195,7 +6082,7 @@ NS.RegisterNamedMob(138300, {
 -- === END: 138300 ===
 
 -- === ENTRY: 137288 ===
--- generated: 71dec543902f
+-- generated: ca21f964c1b7
 NS.RegisterNamedMob(137288, {
     name = "Champion of Ironforge",
     subtitle = "Dwarf · Kingdom of Ironforge",
@@ -6212,7 +6099,6 @@ NS.RegisterNamedMob(137288, {
     summary = [=[
         Champions of Ironforge are dwarves located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -6243,7 +6129,7 @@ NS.RegisterNamedMob(137288, {
 -- === END: 137288 ===
 
 -- === ENTRY: 139064 ===
--- generated: 4be93f9fe382
+-- generated: 920c63db130c
 NS.RegisterNamedMob(139064, {
     name = "Ar'gorok Shaman",
     subtitle = "Orc",
@@ -6257,7 +6143,6 @@ NS.RegisterNamedMob(139064, {
         { "Status", "Killable" },
     },
     summary = [=[Ar'gorok Shaman are orcs located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262361,
@@ -6351,7 +6236,7 @@ NS.RegisterNamedMob(131976, {
 -- === END: 131976 ===
 
 -- === ENTRY: 142734 ===
--- generated: 850920172980
+-- generated: 8e59103c729b
 NS.RegisterNamedMob(142734, {
     name = "Arathor Defender",
     subtitle = "Human · League of Arathor, Stromic army, Kingdom of Stromgarde",
@@ -6369,7 +6254,6 @@ NS.RegisterNamedMob(142734, {
     summary = [=[
         Arathor Defenders are humans located in Dabyrie's Farmstead in the Arathi Highlands. They also participate in the Battle for Stromgarde. A single defender is found in Witherbark Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -6395,7 +6279,7 @@ NS.RegisterNamedMob(142734, {
 -- === END: 142734 ===
 
 -- === ENTRY: 139979 ===
--- generated: 2d2f08388039
+-- generated: c878e55f6e99
 NS.RegisterNamedMob(139979, {
     name = "Champion Blood Knight",
     subtitle = "Blood elf · Blood Knights",
@@ -6410,7 +6294,6 @@ NS.RegisterNamedMob(139979, {
         { "Status", "Killable" },
     },
     summary = [=[Champion Blood Knights are blood elves located in the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262617,
@@ -6424,7 +6307,7 @@ NS.RegisterNamedMob(139979, {
 -- === END: 139979 ===
 
 -- === ENTRY: 142733 ===
--- generated: d672dc7051e3
+-- generated: 1d4dd485d896
 NS.RegisterNamedMob(142733, {
     name = "Arathor Arbalest",
     subtitle = "Human · League of Arathor, Stromic army, Kingdom of Stromgarde",
@@ -6441,7 +6324,6 @@ NS.RegisterNamedMob(142733, {
     summary = [=[
         Arathor Arbalests are humans located at Dabyrie's Farmstead in the Arathi Highlands. They also participate in the Battle for Stromgarde fighting against the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268924,
@@ -6462,7 +6344,7 @@ NS.RegisterNamedMob(142733, {
 -- === END: 142733 ===
 
 -- === ENTRY: 133461 ===
--- generated: f1712af949dc
+-- generated: 82cd76338852
 NS.RegisterNamedMob(133461, {
     name = "Alliance Priest (Battle for Stromgarde)",
     subtitle = "Human · Church of the Holy Light",
@@ -6479,7 +6361,6 @@ NS.RegisterNamedMob(133461, {
     summary = [=[
         Alliance Priests are humans located in the Arathi Highlands during the Battle for Stromgarde. They appear in both versions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heal",
@@ -6503,7 +6384,7 @@ NS.RegisterNamedMob(133461, {
 -- === END: 133461 ===
 
 -- === ENTRY: 142001 ===
--- generated: 908330710476
+-- generated: 76ca857fd0b9
 NS.RegisterNamedMob(142001, {
     name = "Circle Apprentice",
     subtitle = "Human",
@@ -6520,7 +6401,6 @@ NS.RegisterNamedMob(142001, {
     summary = [=[
         Circle Apprentices are human mages located in the Circle of Elements in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -6548,7 +6428,7 @@ NS.RegisterNamedMob(142001, {
 -- === END: 142001 ===
 
 -- === ENTRY: 142735 ===
--- generated: 149bddbcdb92
+-- generated: 3370d53c77dc
 NS.RegisterNamedMob(142735, {
     name = "Arathor Faithful",
     subtitle = "Human · League of Arathor, Stromic army, Church of the Holy Light, Kingdom of Stromgarde",
@@ -6566,7 +6446,6 @@ NS.RegisterNamedMob(142735, {
     summary = [=[
         Arathor Faithfuls are human priests located at Dabyrie's Farmstead in the Arathi Highlands. They also participate in the Battle for Stromgarde fighting against the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262309,
@@ -6597,7 +6476,7 @@ NS.RegisterNamedMob(142735, {
 -- === END: 142735 ===
 
 -- === ENTRY: 138192 ===
--- generated: 5f54679c4c4d
+-- generated: eec12d92f1a9
 NS.RegisterNamedMob(138192, {
     name = "Champion Mountaineer",
     subtitle = "Dwarf · Kingdom of Ironforge",
@@ -6612,7 +6491,6 @@ NS.RegisterNamedMob(138192, {
         { "Status", "Killable" },
     },
     summary = [=[Champion Mountaineers are dwarves located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272259,
@@ -6631,7 +6509,7 @@ NS.RegisterNamedMob(138192, {
 -- === END: 138192 ===
 
 -- === ENTRY: 155586 ===
--- generated: db1c6fe4545d
+-- generated: abe4d1fc8df0
 NS.RegisterNamedMob(155586, {
     name = "Arathor Ancestor",
     subtitle = "Wraith",
@@ -6647,7 +6525,6 @@ NS.RegisterNamedMob(155586, {
     summary = [=[
         Arathor Ancestors are wraiths of Arathor humans located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302946,
@@ -6661,7 +6538,7 @@ NS.RegisterNamedMob(155586, {
 -- === END: 155586 ===
 
 -- === ENTRY: 142002 ===
--- generated: 6496d436ba2f
+-- generated: b7d62cc8720d
 NS.RegisterNamedMob(142002, {
     name = "Circle Spellweaver",
     subtitle = "Human",
@@ -6677,7 +6554,6 @@ NS.RegisterNamedMob(142002, {
     summary = [=[
         Circle Spellweavers are human mages located at the Circle of Elements in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262006,
@@ -6698,7 +6574,7 @@ NS.RegisterNamedMob(142002, {
 -- === END: 142002 ===
 
 -- === ENTRY: 138224 ===
--- generated: d8b8ac3fe8b9
+-- generated: 8c1e13594fb0
 NS.RegisterNamedMob(138224, {
     name = "Crusading Lightbringer",
     subtitle = "Human · Knights of the Silver Hand",
@@ -6716,7 +6592,6 @@ NS.RegisterNamedMob(138224, {
     summary = [=[
         Crusading Lightbringers are human paladins located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272073,
@@ -6730,7 +6605,7 @@ NS.RegisterNamedMob(138224, {
 -- === END: 138224 ===
 
 -- === ENTRY: 137244 ===
--- generated: 1cfd9712658e
+-- generated: 0a463cdb5d33
 NS.RegisterNamedMob(137244, {
     name = "Champion Priest",
     subtitle = "Human · Church of the Holy Light",
@@ -6745,7 +6620,6 @@ NS.RegisterNamedMob(137244, {
         { "Status", "Killable" },
     },
     summary = [=[Champion Priests are humans located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262309,
@@ -6764,7 +6638,7 @@ NS.RegisterNamedMob(137244, {
 -- === END: 137244 ===
 
 -- === ENTRY: 20339 ===
--- generated: a1316225fbeb
+-- generated: 3caf63e733a0
 NS.RegisterNamedMob(20339, {
     name = "Oric Coe",
     subtitle = "Gnome · League of Arathor, Stromic army",
@@ -6783,7 +6657,6 @@ NS.RegisterNamedMob(20339, {
 
         He and Adam returned to the Arathi Highlands and participated in the Battle for Stromgarde alongside the League of Arathor fighting against the Horde from Ar'gorok.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball",
@@ -6804,7 +6677,7 @@ NS.RegisterNamedMob(20339, {
 -- === END: 20339 ===
 
 -- === ENTRY: 138196 ===
--- generated: 1f450266c188
+-- generated: d95ee8b446bd
 NS.RegisterNamedMob(138196, {
     name = "Champion Shadowcaster",
     subtitle = "Dark Iron clan",
@@ -6819,7 +6692,6 @@ NS.RegisterNamedMob(138196, {
     summary = [=[
         Champion Shadowcasters are dwarves and Dark Iron dwarves located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dwarven Grudge",
@@ -6852,7 +6724,7 @@ NS.RegisterNamedMob(138196, {
 -- === END: 138196 ===
 
 -- === ENTRY: 138194 ===
--- generated: 495d392bf2ee
+-- generated: 9c24604b5a1b
 NS.RegisterNamedMob(138194, {
     name = "Champion Priest of Ironforge",
     subtitle = "Dwarf · Kingdom of Ironforge, Church of the Holy Light",
@@ -6869,7 +6741,6 @@ NS.RegisterNamedMob(138194, {
     summary = [=[
         Champion Priests of Ironforge are dwarves located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272259,
@@ -6893,7 +6764,7 @@ NS.RegisterNamedMob(138194, {
 -- === END: 138194 ===
 
 -- === ENTRY: 136283 ===
--- generated: fcd550ed2264
+-- generated: 6af05c330388
 NS.RegisterNamedMob(136283, {
     name = "Dark Iron Doom-Singer",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -6910,7 +6781,6 @@ NS.RegisterNamedMob(136283, {
     summary = [=[
         Dark Iron Doom-Singers are Dark Iron dwarf warlocks located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -6933,7 +6803,7 @@ NS.RegisterNamedMob(136283, {
 -- === END: 136283 ===
 
 -- === ENTRY: 135327 ===
--- generated: dd2a92ed7db0
+-- generated: 5952fb302759
 NS.RegisterNamedMob(135327, {
     name = "Dwarven Mortar",
     subtitle = "Mortar · Kingdom of Ironforge",
@@ -6950,7 +6820,6 @@ NS.RegisterNamedMob(135327, {
     summary = [=[
         Dwarven Mortars are mortars operated by Ironforge Artillerists in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mortar Shot",
@@ -6983,7 +6852,7 @@ NS.RegisterNamedMob(138710, {
 -- === END: 138710 ===
 
 -- === ENTRY: 142730 ===
--- generated: e322cb537428
+-- generated: c9510ccc19f7
 NS.RegisterNamedMob(142730, {
     name = "Defiler Arbalest",
     subtitle = "Forsaken · Defilers, Forsaken kingdom",
@@ -7001,7 +6870,6 @@ NS.RegisterNamedMob(142730, {
     summary = [=[
         Defiler Arbalests are Forsaken crossbowmen located in Go'Shek Farm in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268924,
@@ -7022,7 +6890,7 @@ NS.RegisterNamedMob(142730, {
 -- === END: 142730 ===
 
 -- === ENTRY: 140766 ===
--- generated: 05664332324e
+-- generated: 725b13f9b502
 NS.RegisterNamedMob(140766, {
     name = "Champion Daramir",
     subtitle = "Blood elf · Blood Knights",
@@ -7040,7 +6908,6 @@ NS.RegisterNamedMob(140766, {
     summary = [=[
         Champion Daramir is a blood elf paladin participating in the Battle for Stromgarde found fighting at the Northfold Crossing against the Alliance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crusader Strike",
@@ -7061,7 +6928,7 @@ NS.RegisterNamedMob(140766, {
 -- === END: 140766 ===
 
 -- === ENTRY: 142732 ===
--- generated: 662aa8ed710f
+-- generated: 713569c5df93
 NS.RegisterNamedMob(142732, {
     name = "Defiler Shadow Priest",
     subtitle = "Forsaken · Defilers, Forsaken kingdom",
@@ -7079,7 +6946,6 @@ NS.RegisterNamedMob(142732, {
     summary = [=[
         Defiler Shadow Priests are Forsaken located in Go'Shek Farm in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17165,
@@ -7110,7 +6976,7 @@ NS.RegisterNamedMob(142732, {
 -- === END: 142732 ===
 
 -- === ENTRY: 138878 ===
--- generated: faac86b5e065
+-- generated: 5ece3b43ae16
 NS.RegisterNamedMob(138878, {
     name = "Circle Sorcerer",
     subtitle = "Blood elf",
@@ -7125,7 +6991,6 @@ NS.RegisterNamedMob(138878, {
         { "Status", "Killable" },
     },
     summary = [=[Circle Sorcerers are blood elves located in the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262006,
@@ -7146,7 +7011,7 @@ NS.RegisterNamedMob(138878, {
 -- === END: 138878 ===
 
 -- === ENTRY: 142731 ===
--- generated: dc6cee444a1d
+-- generated: 17e379307fda
 NS.RegisterNamedMob(142731, {
     name = "Defiler Footman",
     subtitle = "Forsaken · Defilers, Forsaken kingdom",
@@ -7164,7 +7029,6 @@ NS.RegisterNamedMob(142731, {
     summary = [=[
         Defiler Footmen are Forsaken located in Go'Shek Farm in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -7190,7 +7054,7 @@ NS.RegisterNamedMob(142731, {
 -- === END: 142731 ===
 
 -- === ENTRY: 138962 ===
--- generated: 6896184b3ee4
+-- generated: 9e5138a16c3b
 NS.RegisterNamedMob(138962, {
     name = "Darkspear Witch Doctor (Battle for Stromgarde)",
     subtitle = "Jungle troll · Darkspear tribe, Darkspear circle",
@@ -7205,7 +7069,6 @@ NS.RegisterNamedMob(138962, {
         { "Status", "Killable" },
     },
     summary = [=[Darkspear Witch Doctors are jungle trolls located in the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262361,
@@ -7290,7 +7153,7 @@ NS.RegisterNamedMob(137324, {
 -- === END: 137324 ===
 
 -- === ENTRY: 133830 ===
--- generated: a5e4d104364b
+-- generated: 9c0da5051761
 NS.RegisterNamedMob(133830, {
     name = "Empowered Water Elemental",
     subtitle = "Bound water elemental",
@@ -7306,7 +7169,6 @@ NS.RegisterNamedMob(133830, {
     summary = [=[
         Empowered Water Elementals are bound water elementals summoned by Justine Frost in the Arathi Highlands during the Battle for Stromgarde, appearing in both versions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frostbolt Volley",
@@ -7323,7 +7185,7 @@ NS.RegisterNamedMob(133830, {
 -- === END: 133830 ===
 
 -- === ENTRY: 135160 ===
--- generated: 015a653be09b
+-- generated: 0609d84e5f24
 NS.RegisterNamedMob(135160, {
     name = "Ironforge Footman",
     subtitle = "Dwarf · Ironforge Guard",
@@ -7338,7 +7200,6 @@ NS.RegisterNamedMob(135160, {
         { "Status", "Killable" },
     },
     summary = [=[Ironforge Footmen are dwarves located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Defend",
@@ -7359,7 +7220,7 @@ NS.RegisterNamedMob(135160, {
 -- === END: 135160 ===
 
 -- === ENTRY: 137443 ===
--- generated: 47085c4ac009
+-- generated: d74a18749d9e
 NS.RegisterNamedMob(137443, {
     name = "Friar Farshire",
     subtitle = "Human",
@@ -7376,7 +7237,6 @@ NS.RegisterNamedMob(137443, {
     summary = [=[
         Friar Farshire is a human located in Valorcall Pass in Arathi Highlands during the Battle for Stromgarde. He comes from Newstead and is riding a mule.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263682,
@@ -7399,7 +7259,7 @@ NS.RegisterNamedMob(137443, {
 -- === END: 137443 ===
 
 -- === ENTRY: eitrigg ===
--- generated: 8a64ac3216b4
+-- generated: d2bb9c425beb
 NS.RegisterNamedMob("eitrigg", {
     name = "Eitrigg",
     subtitle = "Orc · Blackrock clan, Orgrimmar, Horde, Argent Crusade, Valarjar, Armies of Legionfall, Sons of Lothar",
@@ -7418,7 +7278,6 @@ NS.RegisterNamedMob("eitrigg", {
 
         Eitrigg served the Horde as an advisor to the Warchief. His wise counsel was considered valuable by Thrall, but disregarded by Garrosh Hellscream. He also joined Tirion in Northrend as a commander of the Argent Crusade's Zul'Drak division. After the Fourth War, Eitrigg served to keep the orcs strong, and by the time of , he became the chieftain of the Blackrock clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270225,
@@ -7911,7 +7770,7 @@ NS.RegisterNamedMob("eitrigg", {
 -- === END: eitrigg ===
 
 -- === ENTRY: 138085 ===
--- generated: 5d7d0c48a0e6
+-- generated: b28372bcb2da
 NS.RegisterNamedMob(138085, {
     name = "Ironforge Priest",
     subtitle = "Kingdom of Ironforge, Church of the Holy Light",
@@ -7926,7 +7785,6 @@ NS.RegisterNamedMob(138085, {
     summary = [=[
         Ironforge Priests are dwarves and Dark Iron dwarves located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dwarven Grudge",
@@ -7947,7 +7805,7 @@ NS.RegisterNamedMob(138085, {
 -- === END: 138085 ===
 
 -- === ENTRY: justine_frost ===
--- generated: d0080227a7fb
+-- generated: dc205284a984
 NS.RegisterNamedMob("justine_frost", {
     name = "Justine Frost",
     subtitle = "Human",
@@ -7963,7 +7821,6 @@ NS.RegisterNamedMob("justine_frost", {
     summary = [=[
         Justine Frost is a human located in the Circle of Elements in the Arathi Highlands during the Battle for Stromgarde, appearing in both versions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277733,
@@ -8003,7 +7860,7 @@ NS.RegisterNamedMob("justine_frost", {
 -- === END: justine_frost ===
 
 -- === ENTRY: 142244 ===
--- generated: 47dd6db3350c
+-- generated: 422a18282d67
 NS.RegisterNamedMob(142244, {
     name = "High Perch Axe Thrower",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -8021,7 +7878,6 @@ NS.RegisterNamedMob(142244, {
     summary = [=[
         High Perch Axe Throwers are jungle trolls located in High Perch in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261548,
@@ -8058,7 +7914,7 @@ NS.RegisterNamedMob(142246, {
 -- === END: 142246 ===
 
 -- === ENTRY: 135368 ===
--- generated: c9a4692ad2a8
+-- generated: 68c725426739
 NS.RegisterNamedMob(135368, {
     name = "Ironforge Artillerist",
     subtitle = "Dwarf · Kingdom of Ironforge",
@@ -8076,7 +7932,6 @@ NS.RegisterNamedMob(135368, {
     summary = [=[
         Ironforge Artillerists are dwarves located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dwarven Grudge",
@@ -8093,7 +7948,7 @@ NS.RegisterNamedMob(135368, {
 -- === END: 135368 ===
 
 -- === ENTRY: 20273 ===
--- generated: e94edfc470c8
+-- generated: c5794367366a
 NS.RegisterNamedMob(20273, {
     name = "Adam Eternum",
     subtitle = "Human · League of Arathor, Stromic army, Kingdom of Stromgarde",
@@ -8112,7 +7967,6 @@ NS.RegisterNamedMob(20273, {
 
         He was only available during the monthly (Call to Arms: Arathi Basin).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge",
@@ -8150,7 +8004,7 @@ NS.RegisterNamedMob(20273, {
 -- === END: 20273 ===
 
 -- === ENTRY: 140761 ===
--- generated: dbb2e333a4de
+-- generated: 96dcc2680a14
 NS.RegisterNamedMob(140761, {
     name = "Arcanist Ilira",
     subtitle = "Blood elf · Quel'Thalas",
@@ -8167,7 +8021,6 @@ NS.RegisterNamedMob(140761, {
     summary = [=[
         Arcanist Ilira is a blood elf located at the Circle of Elements in the Arathi Highlands during the Battle for Stromgarde, appearing in both versions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277828,
@@ -8199,7 +8052,7 @@ NS.RegisterNamedMob(140761, {
 -- === END: 140761 ===
 
 -- === ENTRY: 135161 ===
--- generated: cf864bd01324
+-- generated: b0e27e87aea9
 NS.RegisterNamedMob(135161, {
     name = "Ironforge Mountaineer (Arathi Highlands)",
     subtitle = "Dwarf · Kingdom of Ironforge",
@@ -8216,7 +8069,6 @@ NS.RegisterNamedMob(135161, {
     summary = [=[
         Ironforge Mountaineers are dwarves located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dwarven Grudge",
@@ -8233,7 +8085,7 @@ NS.RegisterNamedMob(135161, {
 -- === END: 135161 ===
 
 -- === ENTRY: 140200 ===
--- generated: b378ba6fbb67
+-- generated: 27913f56d0a8
 NS.RegisterNamedMob(140200, {
     name = "Highlands Mill Grunt",
     subtitle = "Orc",
@@ -8249,7 +8101,6 @@ NS.RegisterNamedMob(140200, {
     summary = [=[
         Highlands Mill Grunts are orcs located in Highlands Mill in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Raging Strike",
@@ -8264,7 +8115,7 @@ NS.RegisterNamedMob(140200, {
 -- === END: 140200 ===
 
 -- === ENTRY: 142245 ===
--- generated: d9ec1f0241b9
+-- generated: be4b1ba950ac
 NS.RegisterNamedMob(142245, {
     name = "High Perch Grunt",
     subtitle = "Orc",
@@ -8281,7 +8132,6 @@ NS.RegisterNamedMob(142245, {
     summary = [=[
         High Perch Grunts are orcs located in High Perch in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247218,
@@ -8297,7 +8147,7 @@ NS.RegisterNamedMob(142245, {
 -- === END: 142245 ===
 
 -- === ENTRY: 138943 ===
--- generated: 1fe8d2f6e831
+-- generated: 9de674e1d171
 NS.RegisterNamedMob(138943, {
     name = "Grizzled Wind Rider",
     subtitle = "Orc",
@@ -8311,7 +8161,6 @@ NS.RegisterNamedMob(138943, {
         { "Status", "Killable" },
     },
     summary = [=[Grizzled Wind Riders are orcs located in the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273479,
@@ -8339,7 +8188,7 @@ NS.RegisterNamedMob(138943, {
 -- === END: 138943 ===
 
 -- === ENTRY: 141206 ===
--- generated: 2474a21764cb
+-- generated: b4da5deca9e5
 NS.RegisterNamedMob(141206, {
     name = "Newstead Raider",
     subtitle = "Orc",
@@ -8353,7 +8202,6 @@ NS.RegisterNamedMob(141206, {
         { "Status", "Killable" },
     },
     summary = [=[Newstead Raiders are orcs located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Oil Bomb",
@@ -8402,7 +8250,7 @@ NS.RegisterNamedMob(137375, {
 -- === END: 137375 ===
 
 -- === ENTRY: 143426 ===
--- generated: 9ea4d9923b4d
+-- generated: 6edbda8dc133
 NS.RegisterNamedMob(143426, {
     name = "Northfold Grenadier",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -8417,7 +8265,6 @@ NS.RegisterNamedMob(143426, {
         { "Status", "Killable" },
     },
     summary = [=[Northfold Grenadiers are goblins located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280362,
@@ -8431,7 +8278,7 @@ NS.RegisterNamedMob(143426, {
 -- === END: 143426 ===
 
 -- === ENTRY: 142266 ===
--- generated: bd9b9142e1fd
+-- generated: 64b15d44fffc
 NS.RegisterNamedMob(142266, {
     name = "Newstead Axe Thrower",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -8448,7 +8295,6 @@ NS.RegisterNamedMob(142266, {
     summary = [=[
         Newstead Axe Throwers are jungle trolls located in Newstead in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261548,
@@ -8462,7 +8308,7 @@ NS.RegisterNamedMob(142266, {
 -- === END: 142266 ===
 
 -- === ENTRY: 142041 ===
--- generated: 0a0b822d4479
+-- generated: 86fb412b2a9e
 NS.RegisterNamedMob(142041, {
     name = "Northfold Arbalest",
     subtitle = "Human · Stormwind Army",
@@ -8479,7 +8325,6 @@ NS.RegisterNamedMob(142041, {
     summary = [=[
         Northfold Arbalests are human crossbowmen located in Northfold Crossing in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268924,
@@ -8493,7 +8338,7 @@ NS.RegisterNamedMob(142041, {
 -- === END: 142041 ===
 
 -- === ENTRY: 142267 ===
--- generated: 5b0c7079c2b2
+-- generated: 45f3cdb65443
 NS.RegisterNamedMob(142267, {
     name = "Newstead Grunt",
     subtitle = "Orc",
@@ -8509,7 +8354,6 @@ NS.RegisterNamedMob(142267, {
     summary = [=[
         Newstead Grunts are orcs located in Newstead in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247218,
@@ -8525,7 +8369,7 @@ NS.RegisterNamedMob(142267, {
 -- === END: 142267 ===
 
 -- === ENTRY: 137328 ===
--- generated: 99ca13c71686
+-- generated: 8f83b49c7899
 NS.RegisterNamedMob(137328, {
     name = "Lightforged Champion",
     subtitle = "Army of the Light, Silver Hand",
@@ -8540,7 +8384,6 @@ NS.RegisterNamedMob(137328, {
     summary = [=[
         Lightforged Champions are Lightforged draenei and humans located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272084,
@@ -8568,7 +8411,7 @@ NS.RegisterNamedMob(137328, {
 -- === END: 137328 ===
 
 -- === ENTRY: 142135 ===
--- generated: 5870d56a3f47
+-- generated: c6b2228e563f
 NS.RegisterNamedMob(142135, {
     name = "Northfold Grunt",
     subtitle = "Orc",
@@ -8584,7 +8427,6 @@ NS.RegisterNamedMob(142135, {
     summary = [=[
         Northfold Grunts are orcs located in Northfold Crossing in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247218,
@@ -8600,7 +8442,7 @@ NS.RegisterNamedMob(142135, {
 -- === END: 142135 ===
 
 -- === ENTRY: 137321 ===
--- generated: 54569817a340
+-- generated: 12fa95b60dc2
 NS.RegisterNamedMob(137321, {
     name = "Knight of Arathor",
     subtitle = "Human · League of Arathor, Stromic army, Kingdom of Stromgarde",
@@ -8615,7 +8457,6 @@ NS.RegisterNamedMob(137321, {
         { "Status", "Killable" },
     },
     summary = [=[Knights of Arathor are humans located in Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261488,
@@ -8667,7 +8508,7 @@ NS.RegisterNamedMob(138276, {
 -- === END: 138276 ===
 
 -- === ENTRY: 139617 ===
--- generated: 1f0806589624
+-- generated: 82d5b1ba4a5c
 NS.RegisterNamedMob(139617, {
     name = "Veteran Reaver Kromshok",
     subtitle = "Orc",
@@ -8683,7 +8524,6 @@ NS.RegisterNamedMob(139617, {
     summary = [=[
         Veteran Reaver Kromshok is an orc located in Stromgarde Keep in the Arathi Highlands during the Battle for Stromgarde. He is one of the Reavers of the Tempest's Roar crew.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Air Ship Bombardment",
@@ -8706,7 +8546,7 @@ NS.RegisterNamedMob(139617, {
 -- === END: 139617 ===
 
 -- === ENTRY: 142133 ===
--- generated: 17230994b10d
+-- generated: 86a695d40ea6
 NS.RegisterNamedMob(142133, {
     name = "Northfold Axe Thrower",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -8723,7 +8563,6 @@ NS.RegisterNamedMob(142133, {
     summary = [=[
         Northfold Axe Throwers are jungle trolls located in Northfold Crossing in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261548,
@@ -8737,7 +8576,7 @@ NS.RegisterNamedMob(142133, {
 -- === END: 142133 ===
 
 -- === ENTRY: 27120 ===
--- generated: 5cf72b39db71
+-- generated: e640d6ed17ed
 NS.RegisterNamedMob(27120, {
     name = "Raider Captain Kronn",
     subtitle = "Orc",
@@ -8755,7 +8594,6 @@ NS.RegisterNamedMob(27120, {
 
         Years later, he traveled to the Arathi Highlands to participate in the Battle for Stromgarde fighting against the Alliance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Oil Bomb",
@@ -8801,7 +8639,7 @@ NS.RegisterNamedMob(137377, {
 -- === END: 137377 ===
 
 -- === ENTRY: veronica_nials ===
--- generated: 8aea33b4822e
+-- generated: 51f4d21b5886
 NS.RegisterNamedMob("veronica_nials", {
     name = "Veronica Nials",
     subtitle = "Human · Red Dawn",
@@ -8818,7 +8656,6 @@ NS.RegisterNamedMob("veronica_nials", {
     summary = [=[
         Veronica Nials is a human and high-ranking member of the Red Dawn. Once a captain of the Stromic army, Veronica was promoted to the rank colonel in command of Stromgarde during King Danath Trollbane's absence in Khaz Algar. However, she was secretly a follower of Lady Marran Trollbane and helped her organize a civil war, which ended with the defeat and exile of the Red Dawn from the Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261488,
@@ -8922,7 +8759,7 @@ NS.RegisterNamedMob("veronica_nials", {
 -- === END: veronica_nials ===
 
 -- === ENTRY: 138103 ===
--- generated: c7b3bff772b2
+-- generated: 18464979de2e
 NS.RegisterNamedMob(138103, {
     name = "Stromgarde Arbalest",
     subtitle = "Human · Stromic army, Kingdom of Stromgarde",
@@ -8938,7 +8775,6 @@ NS.RegisterNamedMob(138103, {
         { "Status", "Killable" },
     },
     summary = [=[Stromgarde Arbalests are humans located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268924,
@@ -8979,7 +8815,7 @@ NS.RegisterNamedMob(138884, {
 -- === END: 138884 ===
 
 -- === ENTRY: 135770 ===
--- generated: 2afcf45265cc
+-- generated: f58f68335fd0
 NS.RegisterNamedMob(135770, {
     name = "Veteran Sergeant Slayde",
     subtitle = "Human · 7th Legion",
@@ -8996,7 +8832,6 @@ NS.RegisterNamedMob(135770, {
     summary = [=[
         Veteran Sergeant Slayde is a human located in Ar'gorok in Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267250,
@@ -9029,7 +8864,7 @@ NS.RegisterNamedMob(135770, {
 -- === END: 135770 ===
 
 -- === ENTRY: 135130 ===
--- generated: 847d0910367b
+-- generated: 5556686f044b
 NS.RegisterNamedMob(135130, {
     name = "Siege Tower",
     subtitle = "Siege tower",
@@ -9045,7 +8880,6 @@ NS.RegisterNamedMob(135130, {
     summary = [=[
         Two Siege Towers are located in front of Stromgarde Keep in Arathi Highlands during the Battle for Stromgarde firing at Horde troops.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267172,
@@ -9108,7 +8942,7 @@ NS.RegisterNamedMob(139955, {
 -- === END: 139955 ===
 
 -- === ENTRY: 142718 ===
--- generated: b9bf39163d81
+-- generated: 7e08df0dfe2a
 NS.RegisterNamedMob(142718, {
     name = "Stromgarde Gryphon Rider",
     subtitle = "Human · Stromic army, Kingdom of Stromgarde, Alliance",
@@ -9125,7 +8959,6 @@ NS.RegisterNamedMob(142718, {
     summary = [=[
         Stromgarde Gryphon Riders are human gryphon riders flying at and near Stromgarde Keep in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262644,
@@ -9144,7 +8977,7 @@ NS.RegisterNamedMob(142718, {
 -- === END: 142718 ===
 
 -- === ENTRY: 136254 ===
--- generated: 97cc80b52d2b
+-- generated: 9c93c1e1570a
 NS.RegisterNamedMob(136254, {
     name = "Stromgarde Knight",
     subtitle = "Human · League of Arathor, Stromic army, Kingdom of Stromgarde",
@@ -9159,7 +8992,6 @@ NS.RegisterNamedMob(136254, {
         { "Status", "Killable" },
     },
     summary = [=[Stromgarde Knights are humans located in Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261488,
@@ -9178,7 +9010,7 @@ NS.RegisterNamedMob(136254, {
 -- === END: 136254 ===
 
 -- === ENTRY: 147166 ===
--- generated: 57379840f919
+-- generated: d93751e8e029
 NS.RegisterNamedMob(147166, {
     name = "Rokhan",
     subtitle = "Jungle troll · Darkspear tribe, Horde, Horde Council, Warsong Offensive, Dream Wardens",
@@ -9197,7 +9029,6 @@ NS.RegisterNamedMob(147166, {
 
         Rokhan became instrumental to the winning over of the Zandalari Empire to ally with the Horde, becoming close friends with the princess, and later queen, Talanji. When the Horde became divided between Varok Saurfang's revolutionaries and Sylvanas Windrunner's loyalists, Rokhan stood by Saurfang's side. Following Saurfang's death and abandonment of the Horde by Sylvanas, the Horde reunited and elected to form a council-style leadership over choosing a new Warchief. Despite his private doubts Rokhan, with his tribe's faith and the encouragement of the Horde leaders, became the new Chieftain of the Darkspear tribe and their representative on the Horde Council.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271712,
@@ -9555,7 +9386,7 @@ NS.RegisterNamedMob(147166, {
 -- === END: 147166 ===
 
 -- === ENTRY: 142023 ===
--- generated: 708b8b167846
+-- generated: 8ddd7cde19e8
 NS.RegisterNamedMob(142023, {
     name = "Stromgarde Faithful",
     subtitle = "Human · Stromic army, Kingdom of Stromgarde, Church of the Holy Light",
@@ -9572,7 +9403,6 @@ NS.RegisterNamedMob(142023, {
     summary = [=[
         Stromgarde Faithful is a human priest patroling Valorcall Pass in the Arathi Highlands. More of them are found in the Battle for Stromgarde, guarding the entrance to Stromgarde Keep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262309,
@@ -9596,7 +9426,7 @@ NS.RegisterNamedMob(142023, {
 -- === END: 142023 ===
 
 -- === ENTRY: 131577 ===
--- generated: da81777a180b
+-- generated: a8f5330bd15e
 NS.RegisterNamedMob(131577, {
     name = "Spirit of Fire (Arathi Highlands)",
     subtitle = "Bound fire elemental",
@@ -9613,7 +9443,6 @@ NS.RegisterNamedMob(131577, {
     summary = [=[
         The Spirits of Fire are bound fire elementals located in Arathi Highlands during the Battle for Stromgarde. The Horde cleansed them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Apocalypse",
@@ -9654,7 +9483,7 @@ NS.RegisterNamedMob(131577, {
 -- === END: 131577 ===
 
 -- === ENTRY: 142033 ===
--- generated: 26d2df6517b9
+-- generated: 2e274efca566
 NS.RegisterNamedMob(142033, {
     name = "Stromgarde Footman (BfA)",
     subtitle = "Human · Stromic army, Kingdom of Stromgarde",
@@ -9671,7 +9500,6 @@ NS.RegisterNamedMob(142033, {
     summary = [=[
         Stromgarde Footmen are human footmen located in Stromgarde Keep and at Northfold Crossing in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -9690,7 +9518,7 @@ NS.RegisterNamedMob(142033, {
 -- === END: 142033 ===
 
 -- === ENTRY: 142307 ===
--- generated: e3afc33028e2
+-- generated: 6f8a186110dc
 NS.RegisterNamedMob(142307, {
     name = "Shu'halo Flame-Binder",
     subtitle = "Tauren · United tauren tribes",
@@ -9707,7 +9535,6 @@ NS.RegisterNamedMob(142307, {
     summary = [=[
         Shu'halo Flame-Binders are tauren located at the Circle of Elements in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258714,
@@ -9759,7 +9586,7 @@ NS.RegisterNamedMob(138751, {
 -- === END: 138751 ===
 
 -- === ENTRY: 142027 ===
--- generated: ddd8be3c2986
+-- generated: f7f945980210
 NS.RegisterNamedMob(142027, {
     name = "Valorcall Spellweaver",
     subtitle = "Human · Stormwind Army",
@@ -9776,7 +9603,6 @@ NS.RegisterNamedMob(142027, {
     summary = [=[
         Valorcall Spellweavers are humans located at Valorcall Pass in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262006,
@@ -9797,7 +9623,7 @@ NS.RegisterNamedMob(142027, {
 -- === END: 142027 ===
 
 -- === ENTRY: 138746 ===
--- generated: 937c5af936c8
+-- generated: 00e0d073a351
 NS.RegisterNamedMob(138746, {
     name = "Sunwalker Champion",
     subtitle = "Tauren · Sunwalkers",
@@ -9812,7 +9638,6 @@ NS.RegisterNamedMob(138746, {
         { "Status", "Killable" },
     },
     summary = [=[Sunwalker Champions are tauren located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262618,
@@ -9840,7 +9665,7 @@ NS.RegisterNamedMob(138746, {
 -- === END: 138746 ===
 
 -- === ENTRY: 124459 ===
--- generated: 02eccf3647c6
+-- generated: 527d5be8b872
 NS.RegisterNamedMob(124459, {
     name = "Kraga Tidefury",
     subtitle = "Orc",
@@ -9856,7 +9681,6 @@ NS.RegisterNamedMob(124459, {
     summary = [=[
         Kraga Tidefury is an orc located in the Arathi Highlands during the Battle for Stromgarde, appearing in both versions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260779,
@@ -9903,7 +9727,7 @@ NS.RegisterNamedMob(124459, {
 -- === END: 124459 ===
 
 -- === ENTRY: 132716 ===
--- generated: d7393763c4a1
+-- generated: b4aaf425c25b
 NS.RegisterNamedMob(132716, {
     name = "Foreman Tully",
     subtitle = "Human · Kingdom of Stromgarde",
@@ -9921,7 +9745,6 @@ NS.RegisterNamedMob(132716, {
     summary = [=[
         Foreman Tully is a human located in the Galson's Lode in the Arathi Highlands. She is also present in Drywhisker Mine during the Battle for Stromgarde, appearing in both versions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263199,
@@ -9955,7 +9778,7 @@ NS.RegisterNamedMob(132716, {
 -- === END: 132716 ===
 
 -- === ENTRY: 142028 ===
--- generated: 77795cdf459b
+-- generated: e2d79232f19a
 NS.RegisterNamedMob(142028, {
     name = "Valorcall Engineer",
     subtitle = "Gnome",
@@ -9971,7 +9794,6 @@ NS.RegisterNamedMob(142028, {
     summary = [=[
         Valorcall Engineers are gnomes located at Valorcall Pass in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260857,
@@ -9985,7 +9807,7 @@ NS.RegisterNamedMob(142028, {
 -- === END: 142028 ===
 
 -- === ENTRY: danath_trollbane ===
--- generated: 1e9833b173ae
+-- generated: 323f343dd7bd
 NS.RegisterNamedMob("danath_trollbane", {
     name = "Danath Trollbane",
     subtitle = "Human · House of Trollbane, Honor Hold, Sons of Lothar, Kingdom of Stromgarde",
@@ -10008,7 +9830,6 @@ NS.RegisterNamedMob("danath_trollbane", {
 
         In the years that followed, Stromgarde struggled to recover from the war, and Danath chose his niece Marran to act as the kingdom's regent. However, she revealed herself to be a belligerent ruler and devoted believer in the legacy of the Arathorian Empire; and with the help of her followers and the 7th Legion, she sought to wage war against the Horde for the control of the Highlands. Her plans were eventually halted upon her arrest, and King Danath assured his wish to maintain peace between Stromgarde and Hammerfall, focusing his nation's efforts on supporting the Alliance against Xal'atath in Khaz Algar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303075,
@@ -10369,7 +10190,7 @@ NS.RegisterNamedMob("danath_trollbane", {
 -- === END: danath_trollbane ===
 
 -- === ENTRY: 142005 ===
--- generated: 96b23fa93afb
+-- generated: d5be27fa533e
 NS.RegisterNamedMob(142005, {
     name = "Valorcall Defender",
     subtitle = "Human · Stormwind Army",
@@ -10386,7 +10207,6 @@ NS.RegisterNamedMob(142005, {
     summary = [=[
         Valorcall Defenders are humans located in Valorcall Pass, in front of Stromgarde Keep, Highlands Mill, and Galson's Lode in the Arathi Highlands when the Alliance controls the zone. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -10405,7 +10225,7 @@ NS.RegisterNamedMob(142005, {
 -- === END: 142005 ===
 
 -- === ENTRY: 142249 ===
--- generated: 2c5c5d9dc00a
+-- generated: 5266e8c175f0
 NS.RegisterNamedMob(142249, {
     name = "Valorcall Axe Thrower",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -10422,7 +10242,6 @@ NS.RegisterNamedMob(142249, {
     summary = [=[
         Valorcall Axe Throwers are jungle trolls located at Valorcall Pass in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261548,
@@ -10485,7 +10304,7 @@ NS.RegisterNamedMob(138748, {
 -- === END: 138748 ===
 
 -- === ENTRY: 142017 ===
--- generated: 3487715abbe9
+-- generated: f8b7eddfc53a
 NS.RegisterNamedMob(142017, {
     name = "Valorcall Cavalry",
     subtitle = "Human · Stormwind Army",
@@ -10502,7 +10321,6 @@ NS.RegisterNamedMob(142017, {
     summary = [=[
         Valorcall Cavalries are humans located at Valorcall Pass and Newstead in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261488,
@@ -10521,7 +10339,7 @@ NS.RegisterNamedMob(142017, {
 -- === END: 142017 ===
 
 -- === ENTRY: 142026 ===
--- generated: 83d301cac420
+-- generated: 2332e304fd84
 NS.RegisterNamedMob(142026, {
     name = "Valorcall Faithful",
     subtitle = "Human · Church of the Holy Light",
@@ -10538,7 +10356,6 @@ NS.RegisterNamedMob(142026, {
     summary = [=[
         Valorcall Faithfuls are humans located at Valorcall Pass in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262309,
@@ -10557,7 +10374,7 @@ NS.RegisterNamedMob(142026, {
 -- === END: 142026 ===
 
 -- === ENTRY: 142034 ===
--- generated: 869f215b1d7a
+-- generated: e512d678589d
 NS.RegisterNamedMob(142034, {
     name = "Stromgarde Priest",
     subtitle = "Human · Stromic army, Kingdom of Stromgarde, Church of the Holy Light, Alliance",
@@ -10574,7 +10391,6 @@ NS.RegisterNamedMob(142034, {
     summary = [=[
         Stromgarde Priests are humans located at Northfold Crossing in the Arathi Highlands and in the Battle for Stromgarde warfront. Female versions appear as Stromgarde Priestesses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262309,
@@ -10619,7 +10435,7 @@ NS.RegisterNamedMob(133438, {
 -- === END: 133438 ===
 
 -- === ENTRY: 142019 ===
--- generated: 61ebede808b6
+-- generated: ad2b18ff4bb4
 NS.RegisterNamedMob(142019, {
     name = "Valorcall Marksman",
     subtitle = "Human · Stormwind Army",
@@ -10636,7 +10452,6 @@ NS.RegisterNamedMob(142019, {
     summary = [=[
         Valorcall Marksmen are humans located at Valorcall Pass and in front of Stromgarde Keep in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260857,
@@ -10650,7 +10465,7 @@ NS.RegisterNamedMob(142019, {
 -- === END: 142019 ===
 
 -- === ENTRY: 142254 ===
--- generated: ebc81e041f18
+-- generated: 1ef0cb48932d
 NS.RegisterNamedMob(142254, {
     name = "Valorcall Raider",
     subtitle = "Orc",
@@ -10666,7 +10481,6 @@ NS.RegisterNamedMob(142254, {
     summary = [=[
         Valorcall Raiders are orcs located at Valorcall Pass in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262615,
@@ -10687,7 +10501,7 @@ NS.RegisterNamedMob(142254, {
 -- === END: 142254 ===
 
 -- === ENTRY: 142250 ===
--- generated: be49f78d11a5
+-- generated: ceb5ba5d926b
 NS.RegisterNamedMob(142250, {
     name = "Valorcall Grunt",
     subtitle = "Orc",
@@ -10703,7 +10517,6 @@ NS.RegisterNamedMob(142250, {
     summary = [=[
         Valorcall Grunts are orcs located at Valorcall Pass in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247218,
@@ -10719,7 +10532,7 @@ NS.RegisterNamedMob(142250, {
 -- === END: 142250 ===
 
 -- === ENTRY: 142036 ===
--- generated: acfdd7b03da5
+-- generated: 04b19dacbfea
 NS.RegisterNamedMob(142036, {
     name = "Stromgarde Sorcerer",
     subtitle = "Human · Stromic army, Kingdom of Stromgarde",
@@ -10736,7 +10549,6 @@ NS.RegisterNamedMob(142036, {
     summary = [=[
         Stromgarde Sorcerers are humans located in Northfold Crossing and Stromgarde Keep in the Arathi Highlands. They also participate in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262006,
@@ -10757,7 +10569,7 @@ NS.RegisterNamedMob(142036, {
 -- === END: 142036 ===
 
 -- === ENTRY: 137765 ===
--- generated: 0a64b70d358f
+-- generated: 932828e325fd
 NS.RegisterNamedMob(137765, {
     name = "Veteran Priest",
     subtitle = "Human · Church of the Holy Light",
@@ -10772,7 +10584,6 @@ NS.RegisterNamedMob(137765, {
         { "Status", "Killable" },
     },
     summary = [=[Veteran Priests are humans located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262309,
@@ -10791,7 +10602,7 @@ NS.RegisterNamedMob(137765, {
 -- === END: 137765 ===
 
 -- === ENTRY: 139448 ===
--- generated: 19a60aa1a483
+-- generated: 8c0778983a40
 NS.RegisterNamedMob(139448, {
     name = "Gwyndra Wildhammer",
     subtitle = "Wildhammer dwarf · Wildhammer clan",
@@ -10808,7 +10619,6 @@ NS.RegisterNamedMob(139448, {
     summary = [=[
         Gwyndra Wildhammer is a Wildhammer dwarf shaman located in the Arathi Highlands during the Battle for Stromgarde. She is appearing in both versions of the warfront.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charged Bolt",
@@ -10839,7 +10649,7 @@ NS.RegisterNamedMob(139448, {
 -- === END: 139448 ===
 
 -- === ENTRY: 142003 ===
--- generated: 3422d308efbf
+-- generated: 0db814aa512d
 NS.RegisterNamedMob(142003, {
     name = "Wildhammer Flame-Binder",
     subtitle = "Wildhammer dwarf · Wildhammer clan",
@@ -10856,7 +10666,6 @@ NS.RegisterNamedMob(142003, {
     summary = [=[
         Wildhammer Flame-Binders are Wildhammer dwarves located in the Circle of Elements in the Arathi Highlands. They are also present during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258714,
@@ -10882,7 +10691,7 @@ NS.RegisterNamedMob(142003, {
 -- === END: 142003 ===
 
 -- === ENTRY: 138098 ===
--- generated: c51e51d9b74b
+-- generated: 860891d5e7c7
 NS.RegisterNamedMob(138098, {
     name = "Veteran of Ironforge",
     subtitle = "Dwarf · Ironforge Guard",
@@ -10897,7 +10706,6 @@ NS.RegisterNamedMob(138098, {
         { "Status", "Killable" },
     },
     summary = [=[Veterans of Ironforge are dwarves located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Defend",
@@ -10918,7 +10726,7 @@ NS.RegisterNamedMob(138098, {
 -- === END: 138098 ===
 
 -- === ENTRY: 138105 ===
--- generated: 46cef089618f
+-- generated: 20d25ffddfb5
 NS.RegisterNamedMob(138105, {
     name = "Veteran of Stromgarde",
     subtitle = "Human · Stormwind, Stromic army, Kingdom of Stromgarde",
@@ -10933,7 +10741,6 @@ NS.RegisterNamedMob(138105, {
         { "Status", "Killable" },
     },
     summary = [=[Veterans of Stromgarde are humans located in Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260830,
@@ -10957,7 +10764,7 @@ NS.RegisterNamedMob(138105, {
 -- === END: 138105 ===
 
 -- === ENTRY: 135164 ===
--- generated: 27b265fbf31b
+-- generated: eeae4998f21c
 NS.RegisterNamedMob(135164, {
     name = "Wildhammer Raider",
     subtitle = "Wildhammer dwarf · Wildhammer clan",
@@ -10975,7 +10782,6 @@ NS.RegisterNamedMob(135164, {
     summary = [=[
         Wildhammer Raiders are Wildhammer dwarves located in Stromgarde Keep in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call Lightning",
@@ -10996,7 +10802,7 @@ NS.RegisterNamedMob(135164, {
 -- === END: 135164 ===
 
 -- === ENTRY: 139957 ===
--- generated: d1ac9b6ffff1
+-- generated: cb121909aaba
 NS.RegisterNamedMob(139957, {
     name = "Veteran Blood Knight (Battle for Stromgarde)",
     subtitle = "Blood elf · Blood Knights",
@@ -11013,7 +10819,6 @@ NS.RegisterNamedMob(139957, {
     summary = [=[
         Veteran Blood Knights are blood elf paladins located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262618,
@@ -11034,7 +10839,7 @@ NS.RegisterNamedMob(139957, {
 -- === END: 139957 ===
 
 -- === ENTRY: 138201 ===
--- generated: 37377913036a
+-- generated: 2ffe7208c6eb
 NS.RegisterNamedMob(138201, {
     name = "Wildhammer Champion",
     subtitle = "Wildhammer dwarf · Wildhammer clan",
@@ -11051,7 +10856,6 @@ NS.RegisterNamedMob(138201, {
     summary = [=[
         Wildhammer Champions are Wildhammer dwarves located in the Arathi Highlands during the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call Lightning",
@@ -11100,7 +10904,7 @@ NS.RegisterNamedMob(137395, {
 -- === END: 137395 ===
 
 -- === ENTRY: 136644 ===
--- generated: 7d1cfbcea35f
+-- generated: f93dcc8d13d1
 NS.RegisterNamedMob(136644, {
     name = "War Machine",
     subtitle = "Siege tower",
@@ -11114,7 +10918,6 @@ NS.RegisterNamedMob(136644, {
         { "Status", "Killable" },
     },
     summary = [=[War Machines are siege towers located in the Arathi Highlands during the Battle for Stromgarde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devastator Cannon",
@@ -11131,7 +10934,7 @@ NS.RegisterNamedMob(136644, {
 -- === END: 136644 ===
 
 -- === ENTRY: 138711 ===
--- generated: 5fb8c55a667f
+-- generated: c03c0a36ae32
 NS.RegisterNamedMob(138711, {
     name = "Voodoo Vengeance",
     subtitle = "Enchanted tiki",
@@ -11146,7 +10949,6 @@ NS.RegisterNamedMob(138711, {
     summary = [=[
         Voodoo Vengeance are enchanted tikis summoned by Darkspear Witch Doctors in the Battle for Stromgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272705,

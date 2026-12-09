@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 79596 ===
--- generated: b56d6310968e
+-- generated: cbec58494280
 NS.RegisterNamedMob(79596, {
     name = "Adherent Sun-Priest",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(79596, {
         { "Status", "Killable" },
     },
     summary = [=[Adherent Sun-Priests are arakkoa located in Skettis in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158433,
@@ -49,7 +48,7 @@ NS.RegisterNamedMob(79596, {
 -- === END: 79596 ===
 
 -- === ENTRY: 81876 ===
--- generated: ecb9afcae71f
+-- generated: dea087c9165d
 NS.RegisterNamedMob(81876, {
     name = "Adherent Wind-Lasher",
     subtitle = "High arakkoa · Adherents of Rukhmar",
@@ -64,7 +63,6 @@ NS.RegisterNamedMob(81876, {
         { "Status", "Killable" },
     },
     summary = [=[Adherent Wind-Lashers are high arakkoa located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158459,
@@ -92,7 +90,7 @@ NS.RegisterNamedMob(81876, {
 -- === END: 81876 ===
 
 -- === ENTRY: 82529 ===
--- generated: d4dc344ef0cf
+-- generated: bbb56ead4954
 NS.RegisterNamedMob(82529, {
     name = "Adherent Harrier",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -108,7 +106,6 @@ NS.RegisterNamedMob(82529, {
         { "Status", "Killable" },
     },
     summary = [=[Adherent Harriers are arakkoa located in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158142,
@@ -174,7 +171,7 @@ NS.RegisterNamedMob(82529, {
 -- === END: 82529 ===
 
 -- === ENTRY: amorphic_cognitor ===
--- generated: a6169e05dd71
+-- generated: f8fc2c360d5a
 NS.RegisterNamedMob("amorphic_cognitor", {
     name = "Amorphic Cognitor",
     subtitle = "Merciless one",
@@ -189,7 +186,6 @@ NS.RegisterNamedMob("amorphic_cognitor", {
     summary = [=[
         Amorphic Cognitors are creatures reminiscent of merciless ones that appear to come out of the alternate Zangar Sea. They are seen killing and mind-controlling the goblins, ogres and pale orcs along the shore of the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172068,
@@ -251,7 +247,7 @@ NS.RegisterNamedMob("amorphic_cognitor", {
 -- === END: amorphic_cognitor ===
 
 -- === ENTRY: 80614 ===
--- generated: ac798a0f6356
+-- generated: 8d2586657594
 NS.RegisterNamedMob(80614, {
     name = "Blade-Dancer Aeryx",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -268,7 +264,6 @@ NS.RegisterNamedMob(80614, {
     summary = [=[
         Blade-Dancer Aeryx is a arakkoa of the Adherents of Rukhmar that can be found in the Spires of Arak. Aeryx has orders from Skyreach calling for the deaths of the Arakkoa Outcasts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165328,
@@ -303,7 +298,7 @@ NS.RegisterNamedMob(80614, {
 -- === END: 80614 ===
 
 -- === ENTRY: 85526 ===
--- generated: 1202f6c2fbe6
+-- generated: e0e0263f0091
 NS.RegisterNamedMob(85526, {
     name = "Amberspike Drone",
     subtitle = "Ravager wasp",
@@ -317,7 +312,6 @@ NS.RegisterNamedMob(85526, {
         { "Status", "Killable" },
     },
     summary = [=[Amberspike Drones are ravager wasps located in the Writhing Mire in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Terminal Sting",
@@ -330,7 +324,7 @@ NS.RegisterNamedMob(85526, {
 -- === END: 85526 ===
 
 -- === ENTRY: 84111 ===
--- generated: e20c1e34dc3a
+-- generated: da69229c163c
 NS.RegisterNamedMob(84111, {
     name = "Adherent Skystriker",
     subtitle = "Arakkoa",
@@ -344,7 +338,6 @@ NS.RegisterNamedMob(84111, {
         { "Status", "Killable" },
     },
     summary = [=[Adherent Skystrikers are arakkoa located at the Windswept Terrace in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165328,
@@ -385,7 +378,7 @@ NS.RegisterNamedMob(84111, {
 -- === END: 84111 ===
 
 -- === ENTRY: 82728 ===
--- generated: 3d9e928e7d75
+-- generated: 7ba404a2f095
 NS.RegisterNamedMob(82728, {
     name = "Agitated Piglet",
     subtitle = "Boar",
@@ -399,7 +392,6 @@ NS.RegisterNamedMob(82728, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Piglets are boars found in Murkbog in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161040,
@@ -417,7 +409,7 @@ NS.RegisterNamedMob(82728, {
 -- === END: 82728 ===
 
 -- === ENTRY: 79598 ===
--- generated: a2ede4907d73
+-- generated: f97951c04cfb
 NS.RegisterNamedMob(79598, {
     name = "Adherent Bladewing",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -435,7 +427,6 @@ NS.RegisterNamedMob(79598, {
     summary = [=[
         Adherent Bladewings are arakkoa located in Skettis in the Spires of Arak. Dead ones are found in Ishaal's Hut, and others appear in the Undergrowth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165328,
@@ -493,7 +484,7 @@ NS.RegisterNamedMob(84158, {
 -- === END: 84158 ===
 
 -- === ENTRY: 82145 ===
--- generated: ed206f3c97c7
+-- generated: 232c45357313
 NS.RegisterNamedMob(82145, {
     name = "Overseer Akrath",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -510,7 +501,6 @@ NS.RegisterNamedMob(82145, {
     summary = [=[
         Overseer Akrath is an Adherent of Rukhmar and the leader of the Apexis Excavation that accidentally stumbled upon a large ruin filled with Apexis technology. He controls the Apexis turret, using it to carve away chunks of mountain, and to incinerate any Arakkoa Outcasts that try to flee. He has lost a fair bit of pocket change in the cushions of the Overseer's Chair he uses to operate the turret. When adventurers encounter him he has killed two Enslaved Outcasts using the turret and has a third cornered.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158142,
@@ -556,7 +546,7 @@ NS.RegisterNamedMob(82145, {
 -- === END: 82145 ===
 
 -- === ENTRY: 80687 ===
--- generated: 2b85ad7c5565
+-- generated: b22093ec6ea7
 NS.RegisterNamedMob(80687, {
     name = "Adolescent Dread Raven",
     subtitle = "Dread raven",
@@ -570,7 +560,6 @@ NS.RegisterNamedMob(80687, {
         { "Status", "Killable" },
     },
     summary = [=[Adolescent Dread Ravens are dread ravens located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Headbutt",
@@ -591,7 +580,7 @@ NS.RegisterNamedMob(80687, {
 -- === END: 80687 ===
 
 -- === ENTRY: 82285 ===
--- generated: e1c1d6de647f
+-- generated: f7704be329f7
 NS.RegisterNamedMob(82285, {
     name = "Adherent Sol-Shaper",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -609,7 +598,6 @@ NS.RegisterNamedMob(82285, {
     summary = [=[
         Adherent Sol-Shapers are arakkoa found at the Apexis Chamber and Leorajh's Den in the Spires of Arak. They can also be seen flying at the Apexis Excavation during Hot Seat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165606,
@@ -632,7 +620,7 @@ NS.RegisterNamedMob(82285, {
 -- === END: 82285 ===
 
 -- === ENTRY: 82817 ===
--- generated: 0df8a7228870
+-- generated: 4f35ad01a8bc
 NS.RegisterNamedMob(82817, {
     name = "Adherent Wind-Thrasher",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -650,7 +638,6 @@ NS.RegisterNamedMob(82817, {
     summary = [=[
         Adherent Wind-Thrashers are arakkoa found at the Terrace of Dawn in the Spires of Arak during When All Is Aligned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158459,
@@ -668,7 +655,7 @@ NS.RegisterNamedMob(82817, {
 -- === END: 82817 ===
 
 -- === ENTRY: 82591 ===
--- generated: d5b8a915ac54
+-- generated: d54be51b2487
 NS.RegisterNamedMob(82591, {
     name = "Adherent Gale-Spinner",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -686,7 +673,6 @@ NS.RegisterNamedMob(82591, {
     summary = [=[
         Adherent Gale-Spinners are arakkoa that spawn at Syth's camp at the Undergrowth in the Spires of Arak during All Due Respect. Dead ones can also be found at Ishaal's Hut with Shattered Hand banners planted on their corpses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158459,
@@ -725,7 +711,7 @@ NS.RegisterNamedMob(83487, {
 -- === END: 83487 ===
 
 -- === ENTRY: 82803 ===
--- generated: 1cbdd97b9398
+-- generated: a8b4a152816b
 NS.RegisterNamedMob(82803, {
     name = "Adherent Razorwing",
     subtitle = "Adherents of Rukhmar",
@@ -740,7 +726,6 @@ NS.RegisterNamedMob(82803, {
     summary = [=[
         Adherent Razorwings are arakkoa found at the Terrace of Dawn in the Spires of Arak during When All Is Aligned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165328,
@@ -817,7 +802,7 @@ NS.RegisterNamedMob(82806, {
 -- === END: 82806 ===
 
 -- === ENTRY: 84856 ===
--- generated: c09d35896580
+-- generated: dec685020e1a
 NS.RegisterNamedMob(84856, {
     name = "Blightglow",
     subtitle = "Sporebat",
@@ -833,7 +818,6 @@ NS.RegisterNamedMob(84856, {
     summary = [=[
         Blightglow is a sporebat found patroling the coast of the Evanescent Sea just northeast of Pinchwhistle Gearworks in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172652,
@@ -898,7 +882,7 @@ NS.RegisterNamedMob(82944, {
 -- === END: 82944 ===
 
 -- === ENTRY: 82947 ===
--- generated: 57dd3b18c72d
+-- generated: 667967d1a11a
 NS.RegisterNamedMob(82947, {
     name = "Bloodmane Bonereaver",
     subtitle = "Saberon · Bloodmane tribe",
@@ -914,7 +898,6 @@ NS.RegisterNamedMob(82947, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmane Bonereavers are saberon located in Bloodmane Pridelands in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171799,
@@ -935,7 +918,7 @@ NS.RegisterNamedMob(82947, {
 -- === END: 82947 ===
 
 -- === ENTRY: 80450 ===
--- generated: dc2a037aa6ba
+-- generated: a55289c7096b
 NS.RegisterNamedMob(80450, {
     name = "Bloodmane Gutripper",
     subtitle = "Saberon · Bloodmane tribe",
@@ -950,7 +933,6 @@ NS.RegisterNamedMob(80450, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmane Gutrippers are saberon located in Bloodmane Valley in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Shout",
@@ -979,7 +961,7 @@ NS.RegisterNamedMob(80450, {
 -- === END: 80450 ===
 
 -- === ENTRY: 85900 ===
--- generated: 4349b146046f
+-- generated: 5c684aa809c8
 NS.RegisterNamedMob(85900, {
     name = "Bloodmane Longclaw",
     subtitle = "Saberon · Bloodmane tribe",
@@ -994,7 +976,6 @@ NS.RegisterNamedMob(85900, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmane Longclaws are saberon located in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shredding Net",
@@ -1013,7 +994,7 @@ NS.RegisterNamedMob(85900, {
 -- === END: 85900 ===
 
 -- === ENTRY: 86035 ===
--- generated: df73bccdc876
+-- generated: 3d70a9fe5859
 NS.RegisterNamedMob(86035, {
     name = "Apexis Assault Construct",
     subtitle = "Apexis guardian",
@@ -1026,7 +1007,6 @@ NS.RegisterNamedMob(86035, {
         { "Location", "Spires of Arak" },
     },
     summary = [=[Apexis Assault Constructs are Apexis guardians located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Smash",
@@ -1047,7 +1027,7 @@ NS.RegisterNamedMob(86035, {
 -- === END: 86035 ===
 
 -- === ENTRY: 90412 ===
--- generated: c007e3ca5a98
+-- generated: 11d954f743f0
 NS.RegisterNamedMob(90412, {
     name = "Vok Blacktongue",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -1065,7 +1045,6 @@ NS.RegisterNamedMob(90412, {
     summary = [=[
         Vok Blacktongue is an orc located at the Pillars of Fate in Spires of Arak. He was a high ritualist of Shadowmoon, and a master runecarver.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157772,
@@ -1102,7 +1081,7 @@ NS.RegisterNamedMob(90412, {
 -- === END: 90412 ===
 
 -- === ENTRY: 82229 ===
--- generated: 4e7344d3041f
+-- generated: 2c13353742f0
 NS.RegisterNamedMob(82229, {
     name = "Apexis Destroyer",
     subtitle = "Apexis guardian",
@@ -1116,7 +1095,6 @@ NS.RegisterNamedMob(82229, {
         { "Status", "Destroyable" },
     },
     summary = [=[Apexis Destroyers are Apexis guardians located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165473,
@@ -1134,7 +1112,7 @@ NS.RegisterNamedMob(82229, {
 -- === END: 82229 ===
 
 -- === ENTRY: 80455 ===
--- generated: a2b50736b92f
+-- generated: bb52f4b4abd8
 NS.RegisterNamedMob(80455, {
     name = "Bloodmane Razorclaw",
     subtitle = "Saberon · Bloodmane tribe",
@@ -1149,7 +1127,6 @@ NS.RegisterNamedMob(80455, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmane Razorclaws are saberons located at Ravenskar in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82828,
@@ -1174,7 +1151,7 @@ NS.RegisterNamedMob(80455, {
 -- === END: 80455 ===
 
 -- === ENTRY: 84058 ===
--- generated: 628eccc384bf
+-- generated: 5dde8245d4a9
 NS.RegisterNamedMob(84058, {
     name = "Bladefist Ravager",
     subtitle = "Ravager",
@@ -1189,7 +1166,6 @@ NS.RegisterNamedMob(84058, {
         { "Status", "Killable" },
     },
     summary = [=[Bladefist Ravagers are ravagers located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162930,
@@ -1249,7 +1225,7 @@ NS.RegisterNamedMob(89990, {
 -- === END: 89990 ===
 
 -- === ENTRY: 85219 ===
--- generated: 5b65532d35c1
+-- generated: d65f1bb61978
 NS.RegisterNamedMob(85219, {
     name = "Taskmaster Banegore",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -1264,7 +1240,6 @@ NS.RegisterNamedMob(85219, {
         { "Status", "Killable" },
     },
     summary = [=[Taskmaster Banegore is an orc located at the Writhing Mire in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174125,
@@ -1306,7 +1281,7 @@ NS.RegisterNamedMob(85219, {
 -- === END: 85219 ===
 
 -- === ENTRY: 89882 ===
--- generated: cbfce5ff2d02
+-- generated: d4b119ecab89
 NS.RegisterNamedMob(89882, {
     name = "Bloodmane Prowler",
     subtitle = "Saberon · Bloodmane tribe",
@@ -1324,7 +1299,6 @@ NS.RegisterNamedMob(89882, {
     summary = [=[
         Bloodmane Prowlers are saberon ghosts summoned by Gor'thul in the Bloodmane Pridelands in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179412,
@@ -1338,7 +1312,7 @@ NS.RegisterNamedMob(89882, {
 -- === END: 89882 ===
 
 -- === ENTRY: 82938 ===
--- generated: 533a9e28f9e3
+-- generated: 5d2a309a79d0
 NS.RegisterNamedMob(82938, {
     name = "Bloodmane Hunter",
     subtitle = "Saberon · Bloodmane tribe",
@@ -1353,7 +1327,6 @@ NS.RegisterNamedMob(82938, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmane Hunters are saberon located in the Bloodmane Pridelands in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177088,
@@ -1371,7 +1344,7 @@ NS.RegisterNamedMob(82938, {
 -- === END: 82938 ===
 
 -- === ENTRY: 88229 ===
--- generated: d9832779263e
+-- generated: 1dc8aac7e443
 NS.RegisterNamedMob(88229, {
     name = "Jacob Anders",
     subtitle = "Worgen · Horde (de facto), Alliance (feign), Gilneas",
@@ -1390,7 +1363,6 @@ NS.RegisterNamedMob(88229, {
 
         He has betrayed the Alliance as he was dealing with the Horde. He refused to be taken into custody and was killed by the adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176156,
@@ -1442,7 +1414,7 @@ NS.RegisterNamedMob(88229, {
 -- === END: 88229 ===
 
 -- === ENTRY: 80447 ===
--- generated: 320c9d6a455c
+-- generated: de1acef5f0a4
 NS.RegisterNamedMob(80447, {
     name = "Bloodmane Raider",
     subtitle = "Saberon · Bloodmane tribe",
@@ -1457,7 +1429,6 @@ NS.RegisterNamedMob(80447, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmane Raiders are saberon located in Bloodmane Valley in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15727,
@@ -1508,7 +1479,7 @@ NS.RegisterNamedMob(86294, {
 -- === END: 86294 ===
 
 -- === ENTRY: 81875 ===
--- generated: 010bc3a7dcd7
+-- generated: 95c53bd774d6
 NS.RegisterNamedMob(81875, {
     name = "Apexis Guardian (Spires of Arak)",
     subtitle = "Apexis guardian · Adherents of Rukhmar",
@@ -1523,7 +1494,6 @@ NS.RegisterNamedMob(81875, {
         { "Status", "Killable" },
     },
     summary = [=[Apexis Guardians are Apexis guardians located in the Apexis Excavation in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158644,
@@ -1561,7 +1531,7 @@ NS.RegisterNamedMob(81875, {
 -- === END: 81875 ===
 
 -- === ENTRY: 86205 ===
--- generated: 77770be66e69
+-- generated: 6e00290b9b2c
 NS.RegisterNamedMob(86205, {
     name = "Befuddled Relic-Seeker",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -1578,7 +1548,6 @@ NS.RegisterNamedMob(86205, {
     summary = [=[
         Befuddled Relic-Seekers are ogres located in the Spires of Arak. They are fighting Highmaul Skullcrushers and Highmaul Relic-Seekers at Lost Veil Anzu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172068,
@@ -1740,7 +1709,7 @@ NS.RegisterNamedMob(85051, {
 -- === END: 85051 ===
 
 -- === ENTRY: 80770 ===
--- generated: 3dd6dfa60fb0
+-- generated: 0dcd9a762300
 NS.RegisterNamedMob(80770, {
     name = "Bloodmane Stalker",
     subtitle = "Saberon · Bloodmane tribe",
@@ -1755,7 +1724,6 @@ NS.RegisterNamedMob(80770, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmane Stalkers are saberon located in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Stalk",
@@ -1772,7 +1740,7 @@ NS.RegisterNamedMob(80770, {
 -- === END: 80770 ===
 
 -- === ENTRY: 84838 ===
--- generated: 147f28a1800e
+-- generated: 39a73e88ddb5
 NS.RegisterNamedMob(84838, {
     name = "Poisonmaster Bortusk",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -1787,7 +1755,6 @@ NS.RegisterNamedMob(84838, {
         { "Status", "Killable" },
     },
     summary = [=[Poisonmaster Bortusk is an orc located at the Shattered Rise in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174130,
@@ -1834,7 +1801,7 @@ NS.RegisterNamedMob(84838, {
 -- === END: 84838 ===
 
 -- === ENTRY: 86076 ===
--- generated: 395d38b7f159
+-- generated: 9cd3908f0198
 NS.RegisterNamedMob(86076, {
     name = "Brokenfang",
     subtitle = "Saberon · Bloodmane tribe",
@@ -1850,7 +1817,6 @@ NS.RegisterNamedMob(86076, {
         { "Status", "Killable" },
     },
     summary = [=[Brokenfang is a saberon located at the Bloodmane Pridelands in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171928,
@@ -1895,7 +1861,7 @@ NS.RegisterNamedMob(84821, {
 -- === END: 84821 ===
 
 -- === ENTRY: 84887 ===
--- generated: eab64cd2d325
+-- generated: 0846bd9581e7
 NS.RegisterNamedMob(84887, {
     name = "Betsi Boombasket",
     subtitle = "Goblin",
@@ -1911,7 +1877,6 @@ NS.RegisterNamedMob(84887, {
     summary = [=[
         Betsi Boombasket is a goblin located in the northern part of Pinchwhistle Point, she has a small camp with an impressive amount of explosives.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175100,
@@ -1945,7 +1910,7 @@ NS.RegisterNamedMob(84887, {
 -- === END: 84887 ===
 
 -- === ENTRY: 82136 ===
--- generated: bae728362226
+-- generated: 55531d8770b1
 NS.RegisterNamedMob(82136, {
     name = "Watch Commander Branson",
     subtitle = "Skeleton",
@@ -1961,7 +1926,6 @@ NS.RegisterNamedMob(82136, {
     summary = [=[
         Watch Commander Branson is a skeleton located in the basement of the Briny Barnacle in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173254,
@@ -1991,7 +1955,7 @@ NS.RegisterNamedMob(82136, {
 -- === END: 82136 ===
 
 -- === ENTRY: 82240 ===
--- generated: 1f8da25b4f58
+-- generated: b0201e77c48e
 NS.RegisterNamedMob(82240, {
     name = "Coerced Villager",
     subtitle = "Human",
@@ -2005,7 +1969,6 @@ NS.RegisterNamedMob(82240, {
         { "Status", "Killable" },
     },
     summary = [=[Coerced Villagers are human ghosts located at Admiral Taylor's Garrison in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -2056,7 +2019,7 @@ NS.RegisterNamedMob(82240, {
 -- === END: 82240 ===
 
 -- === ENTRY: 88495 ===
--- generated: cb10be657601
+-- generated: 8195774211a2
 NS.RegisterNamedMob(88495, {
     name = "Bloodtalon Raptor (Spires of Arak)",
     subtitle = "Raptor",
@@ -2070,7 +2033,6 @@ NS.RegisterNamedMob(88495, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodtalon Raptors are raptors located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153161,
@@ -2089,7 +2051,7 @@ NS.RegisterNamedMob(88495, {
 -- === END: 88495 ===
 
 -- === ENTRY: bulbapore ===
--- generated: 550a2cbb5ad6
+-- generated: af5c79b95e8f
 NS.RegisterNamedMob("bulbapore", {
     name = "Bulbapore",
     subtitle = "Fungal giant",
@@ -2103,7 +2065,6 @@ NS.RegisterNamedMob("bulbapore", {
         { "Status", "Killable" },
     },
     summary = [=[Bulbapore is a fungal giant located at the Evanescent Sea in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174523,
@@ -2156,7 +2117,7 @@ NS.RegisterNamedMob("bulbapore", {
 -- === END: bulbapore ===
 
 -- === ENTRY: 80763 ===
--- generated: 495fc764b665
+-- generated: a7c8dc7bfaef
 NS.RegisterNamedMob(80763, {
     name = "Bubbling Blood",
     subtitle = "Ooze",
@@ -2170,7 +2131,6 @@ NS.RegisterNamedMob(80763, {
         { "Status", "Killable" },
     },
     summary = [=[Bubbling Bloods are oozes located in Sethekk Hollow in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166463,
@@ -2195,7 +2155,7 @@ NS.RegisterNamedMob(80763, {
 -- === END: 80763 ===
 
 -- === ENTRY: 86147 ===
--- generated: 6ca72c2dfcc5
+-- generated: 8ab995e3ce50
 NS.RegisterNamedMob(86147, {
     name = "Bloodmane Terrorclaw",
     subtitle = "Saberon · Bloodmane tribe",
@@ -2210,7 +2170,6 @@ NS.RegisterNamedMob(86147, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmane Terrorclaws are saberon located in Bloodmane Valley in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163581,
@@ -2242,7 +2201,7 @@ NS.RegisterNamedMob(86147, {
 -- === END: 86147 ===
 
 -- === ENTRY: 88521 ===
--- generated: 20c0e66216f0
+-- generated: e138f697f356
 NS.RegisterNamedMob(88521, {
     name = "Bloodroot Ancient",
     subtitle = "Draenor ancient",
@@ -2258,7 +2217,6 @@ NS.RegisterNamedMob(88521, {
     summary = [=[
         Bloodroot Ancients are Draenor ancients found to the southwest of the Pinchwhistle Gearworks in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165851,
@@ -2281,7 +2239,7 @@ NS.RegisterNamedMob(88521, {
 -- === END: 88521 ===
 
 -- === ENTRY: 88630 ===
--- generated: 7f6d9ab1237b
+-- generated: f668f3a374c5
 NS.RegisterNamedMob(88630, {
     name = "Bonespike Ravager",
     subtitle = "Ravager",
@@ -2297,7 +2255,6 @@ NS.RegisterNamedMob(88630, {
     summary = [=[
         Bonespike Ravagers are ravagers found just west of Veil Terokk, and just west of Talon Watch in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162951,
@@ -2318,7 +2275,7 @@ NS.RegisterNamedMob(88630, {
 -- === END: 88630 ===
 
 -- === ENTRY: 85697 ===
--- generated: 7621c37080d9
+-- generated: 62171b69f9d2
 NS.RegisterNamedMob(85697, {
     name = "Coalesced Void Fragment",
     subtitle = "Voidwalker",
@@ -2334,7 +2291,6 @@ NS.RegisterNamedMob(85697, {
     summary = [=[
         Coalesced Void Fragments are voidwalkers that are summoned while fighting Kenos the Unraveler at the Pillars of Fate in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171070,
@@ -2354,7 +2310,7 @@ NS.RegisterNamedMob(85697, {
 -- === END: 85697 ===
 
 -- === ENTRY: 85901 ===
--- generated: edbb16a5a4ac
+-- generated: 816572206368
 NS.RegisterNamedMob(85901, {
     name = "Crazed Obliterator",
     subtitle = "Named Creature",
@@ -2369,7 +2325,6 @@ NS.RegisterNamedMob(85901, {
     summary = [=[
         The Crazed Obliterator is a pale orc located in the Howling Crag in the Spires of Arak. He transforms into a dire orc Empowered Obliterator, then walks away and disappears.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171715,
@@ -2400,7 +2355,7 @@ NS.RegisterNamedMob(85901, {
 -- === END: 85901 ===
 
 -- === ENTRY: 80558 ===
--- generated: 0f86395e1d4f
+-- generated: 5c04b8cfb09d
 NS.RegisterNamedMob(80558, {
     name = "Echidnaean Broodmother",
     subtitle = "Hydra",
@@ -2416,7 +2371,6 @@ NS.RegisterNamedMob(80558, {
     summary = [=[
         Echidnaean Broodmothers are hydras found close to Echidna in the central area of Echidnean Shelf in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164934,
@@ -2437,7 +2391,7 @@ NS.RegisterNamedMob(80558, {
 -- === END: 80558 ===
 
 -- === ENTRY: 82933 ===
--- generated: 986049797cfc
+-- generated: 045113dcaff7
 NS.RegisterNamedMob(82933, {
     name = "The Ebon Hunter",
     subtitle = "Spore walker",
@@ -2451,7 +2405,6 @@ NS.RegisterNamedMob(82933, {
         { "Status", "Killable" },
     },
     summary = [=[The Ebon Walker is a spore walker found in Forlorn Delta in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167286,
@@ -2471,7 +2424,7 @@ NS.RegisterNamedMob(82933, {
 -- === END: 82933 ===
 
 -- === ENTRY: 80559 ===
--- generated: 1b6fed91f5d2
+-- generated: 292de92f2d3f
 NS.RegisterNamedMob(80559, {
     name = "Echidnaean Monitor",
     subtitle = "Hydra",
@@ -2485,7 +2438,6 @@ NS.RegisterNamedMob(80559, {
         { "Status", "Killable" },
     },
     summary = [=[Echidnaean Monitors are hydras found patrolling the Echidnean Shelf in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164924,
@@ -2506,7 +2458,7 @@ NS.RegisterNamedMob(80559, {
 -- === END: 80559 ===
 
 -- === ENTRY: 82247 ===
--- generated: 1670af96d759
+-- generated: 97dc8887762b
 NS.RegisterNamedMob(82247, {
     name = "Nas Dunberlin",
     subtitle = "Human",
@@ -2520,7 +2472,6 @@ NS.RegisterNamedMob(82247, {
         { "Status", "Killable" },
     },
     summary = [=[Nas Dunberlin is a human ghost located at Admiral Taylor's Garrison in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -2566,7 +2517,7 @@ NS.RegisterNamedMob(82247, {
 -- === END: 82247 ===
 
 -- === ENTRY: dread_raven_mob ===
--- generated: 4c43ce2d439b
+-- generated: 0a50e68638ef
 NS.RegisterNamedMob("dread_raven_mob", {
     name = "Dread Raven",
     subtitle = "Dread raven · Adherents of Rukhmar",
@@ -2581,7 +2532,6 @@ NS.RegisterNamedMob("dread_raven_mob", {
         { "Status", "Killable" },
     },
     summary = [=[Dread Ravens are dread ravens located in Spires of Arak and Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Headbutt",
@@ -2636,7 +2586,7 @@ NS.RegisterNamedMob("dread_raven_mob", {
 -- === END: dread_raven_mob ===
 
 -- === ENTRY: 88674 ===
--- generated: 3807d2203a13
+-- generated: 14fb0404b862
 NS.RegisterNamedMob(88674, {
     name = "Darkhide Leaper",
     subtitle = "Toad",
@@ -2650,7 +2600,6 @@ NS.RegisterNamedMob(88674, {
         { "Status", "Killable" },
     },
     summary = [=[Darkhide Leapers are toads located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158537,
@@ -2680,7 +2629,7 @@ NS.RegisterNamedMob(88674, {
 -- === END: 88674 ===
 
 -- === ENTRY: 81168 ===
--- generated: 5d51f1ed0034
+-- generated: d8b60ea0b829
 NS.RegisterNamedMob(81168, {
     name = "Crimsonwing Wasp",
     subtitle = "Ravager wasp",
@@ -2695,7 +2644,6 @@ NS.RegisterNamedMob(81168, {
         { "Status", "Killable" },
     },
     summary = [=[Crimsonwing Wasps are ravager wasps located in Wreck of the Mother Lode in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162951,
@@ -2727,7 +2675,7 @@ NS.RegisterNamedMob(81168, {
 -- === END: 81168 ===
 
 -- === ENTRY: 79895 ===
--- generated: 2f8e4fcafb02
+-- generated: 5b35080fb4a2
 NS.RegisterNamedMob(79895, {
     name = "Echo Hunter",
     subtitle = "Vampire bat",
@@ -2741,7 +2689,6 @@ NS.RegisterNamedMob(79895, {
         { "Status", "Killable" },
     },
     summary = [=[Echo Hunters are vampire bats located in the Undergrowth in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166347,
@@ -2766,7 +2713,7 @@ NS.RegisterNamedMob(79895, {
 -- === END: 79895 ===
 
 -- === ENTRY: 82828 ===
--- generated: a10017eae9c4
+-- generated: 5e63661b8677
 NS.RegisterNamedMob(82828, {
     name = "Displaced Kaliri",
     subtitle = "Kaliri",
@@ -2781,7 +2728,6 @@ NS.RegisterNamedMob(82828, {
         { "Status", "Killable" },
     },
     summary = [=[Displaced Kaliri are kaliri found in Veil Zekk in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158498,
@@ -2800,7 +2746,7 @@ NS.RegisterNamedMob(82828, {
 -- === END: 82828 ===
 
 -- === ENTRY: 80372 ===
--- generated: f93d70c03989
+-- generated: 35f206f02597
 NS.RegisterNamedMob(80372, {
     name = "Echidna",
     subtitle = "Hydra",
@@ -2815,7 +2761,6 @@ NS.RegisterNamedMob(80372, {
     summary = [=[
         Echidna is a rare elite hydra found in the central area of the Echidnean Shelf in the Spires of Arak. The other hydras here are named after her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164944,
@@ -2904,7 +2849,7 @@ NS.RegisterNamedMob(83600, {
 -- === END: 83600 ===
 
 -- === ENTRY: 86216 ===
--- generated: 376e7628b4ec
+-- generated: 969f54bbd9ff
 NS.RegisterNamedMob(86216, {
     name = "Deranged Plunderer",
     subtitle = "Goblin",
@@ -2918,7 +2863,6 @@ NS.RegisterNamedMob(86216, {
         { "Status", "Killable" },
     },
     summary = [=[Deranged Plunderers are goblins located in the Lost Veil Anzu in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172068,
@@ -2953,7 +2897,7 @@ NS.RegisterNamedMob(86216, {
 -- === END: 86216 ===
 
 -- === ENTRY: 87639 ===
--- generated: 86c3f21d980a
+-- generated: 91f80fec28eb
 NS.RegisterNamedMob(87639, {
     name = "Urna Darkfathom",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -2968,7 +2912,6 @@ NS.RegisterNamedMob(87639, {
         { "Status", "Killable" },
     },
     summary = [=[Urna Darkfathom is an orc located at the Pillars of Fate in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175191,
@@ -2996,7 +2939,7 @@ NS.RegisterNamedMob(87639, {
 -- === END: 87639 ===
 
 -- === ENTRY: 88489 ===
--- generated: d4479a2dc0c1
+-- generated: b4e84fdc8cd5
 NS.RegisterNamedMob(88489, {
     name = "Echidnaean Rockjaw",
     subtitle = "Hydra",
@@ -3010,7 +2953,6 @@ NS.RegisterNamedMob(88489, {
         { "Status", "Killable" },
     },
     summary = [=[Echidnaean Rockjaws are hydras located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161577,
@@ -3038,7 +2980,7 @@ NS.RegisterNamedMob(88489, {
 -- === END: 88489 ===
 
 -- === ENTRY: 84013 ===
--- generated: 7ee8ad78675f
+-- generated: 086eaab53290
 NS.RegisterNamedMob(84013, {
     name = "Darting Swift Feather",
     subtitle = "Kaliri",
@@ -3052,7 +2994,6 @@ NS.RegisterNamedMob(84013, {
         { "Status", "Killable" },
     },
     summary = [=[Darting Swift Feathers are kaliri found in alternate Skettis in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158507,
@@ -3083,7 +3024,7 @@ NS.RegisterNamedMob(84013, {
 -- === END: 84013 ===
 
 -- === ENTRY: 88578 ===
--- generated: cc15f5c9ad72
+-- generated: a485bf118af8
 NS.RegisterNamedMob(88578, {
     name = "Crimsonbarb Ravager",
     subtitle = "Ravager",
@@ -3099,7 +3040,6 @@ NS.RegisterNamedMob(88578, {
     summary = [=[
         Crimsonbarb Ravagers are ravagers found immediately south of the Pinchwhistle Gearworks in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162951,
@@ -3120,7 +3060,7 @@ NS.RegisterNamedMob(88578, {
 -- === END: 88578 ===
 
 -- === ENTRY: 88587 ===
--- generated: ed0fca2ffebc
+-- generated: e174db8037bb
 NS.RegisterNamedMob(88587, {
     name = "Darkbeak Kaliri",
     subtitle = "Kaliri",
@@ -3136,7 +3076,6 @@ NS.RegisterNamedMob(88587, {
     summary = [=[
         Darkbeak Kaliri are kaliri found immediately north of the Pinchwhistle Gearworks in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158498,
@@ -3160,7 +3099,7 @@ NS.RegisterNamedMob(88587, {
 -- === END: 88587 ===
 
 -- === ENTRY: 83769 ===
--- generated: 6f08c1a733bc
+-- generated: a4993823aeee
 NS.RegisterNamedMob(83769, {
     name = "Energized Phoenix",
     subtitle = "Phoenix",
@@ -3176,7 +3115,6 @@ NS.RegisterNamedMob(83769, {
     summary = [=[
         Energized Phoenixes are phoenixes located in Spires of Arak as part of the Rukhmar encounter. Once defeated, they turn into Piles of Ash, and in turn, Depleted Phoenixes spawn from them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177354,
@@ -3197,7 +3135,7 @@ NS.RegisterNamedMob(83769, {
 -- === END: 83769 ===
 
 -- === ENTRY: 83444 ===
--- generated: 851a72533497
+-- generated: ea4b8902ef26
 NS.RegisterNamedMob(83444, {
     name = "Electrified Stingtail",
     subtitle = "Ravager wasp",
@@ -3211,7 +3149,6 @@ NS.RegisterNamedMob(83444, {
         { "Status", "Killable" },
     },
     summary = [=[Electrified Stingtails are ravager wasps located in the Murkbog in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169152,
@@ -3231,7 +3168,7 @@ NS.RegisterNamedMob(83444, {
 -- === END: 83444 ===
 
 -- === ENTRY: 80512 ===
--- generated: bc1396c4730c
+-- generated: 28e40befbb84
 NS.RegisterNamedMob(80512, {
     name = "Essence Fiend",
     subtitle = "Fleshbeast",
@@ -3245,7 +3182,6 @@ NS.RegisterNamedMob(80512, {
         { "Status", "Killable" },
     },
     summary = [=[Essence Fiends are fleshbeasts located at Veil Akraz in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169491,
@@ -3268,7 +3204,7 @@ NS.RegisterNamedMob(80512, {
 -- === END: 80512 ===
 
 -- === ENTRY: 82028 ===
--- generated: ca04c6cd6925
+-- generated: 639c1e8ca5a1
 NS.RegisterNamedMob(82028, {
     name = "Ghastly Guard",
     subtitle = "Human",
@@ -3283,7 +3219,6 @@ NS.RegisterNamedMob(82028, {
         { "Status", "Killable" },
     },
     summary = [=[Ghastly Guards are human ghosts located in Admiral Taylor's Garrison in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -3335,7 +3270,7 @@ NS.RegisterNamedMob(82028, {
 -- === END: 82028 ===
 
 -- === ENTRY: 86482 ===
--- generated: bfc44c2a7c51
+-- generated: 31e2f9c238d6
 NS.RegisterNamedMob(86482, {
     name = "Val'dune Fleshcrafter",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -3350,7 +3285,6 @@ NS.RegisterNamedMob(86482, {
         { "Status", "Killable" },
     },
     summary = [=[Val'dune Fleshcrafter is an orc located at the Bladefist Hold in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172788,
@@ -3382,7 +3316,7 @@ NS.RegisterNamedMob(86482, {
 -- === END: 86482 ===
 
 -- === ENTRY: 82320 ===
--- generated: 24c3bfb9a7fa
+-- generated: 9449da0640d5
 NS.RegisterNamedMob(82320, {
     name = "Ephial",
     subtitle = "Human",
@@ -3401,7 +3335,6 @@ NS.RegisterNamedMob(82320, {
 
         After the Alliance established their garrison in Arak, Taylor noticed that Ephial was obsessed with ley lines. When a group of lumberjacks disappeared, he and Nas Dunberlin went to clear the area of wasps. A few days later, the Iron Horde attacked and Ephial went missing after the fighting but subsequently returned. Wrathion told Taylor to keep an eye on Ephial. When Taylor left for the Ring of Blood arena battles, Ephial took control of the garrison. After Taylor returned, he was determined to put things right but Ephial turned on his comrades, killed everyone in the garrison and raised them as ghosts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -3429,7 +3362,7 @@ NS.RegisterNamedMob(82320, {
 -- === END: 82320 ===
 
 -- === ENTRY: 87029 ===
--- generated: b406124b2dd0
+-- generated: ffa9cab4409d
 NS.RegisterNamedMob(87029, {
     name = "Giga Sentinel",
     subtitle = "Apexis guardian",
@@ -3443,7 +3376,6 @@ NS.RegisterNamedMob(87029, {
         { "Status", "Killable" },
     },
     summary = [=[Giga Sentinel is an Apexis guardian located at the Lost Veil Anzu in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174496,
@@ -3484,7 +3416,7 @@ NS.RegisterNamedMob(87029, {
 -- === END: 87029 ===
 
 -- === ENTRY: 82038 ===
--- generated: f8b095c8496d
+-- generated: c6857b45b41e
 NS.RegisterNamedMob(82038, {
     name = "Ghastly Nightwatch",
     subtitle = "Human",
@@ -3499,7 +3431,6 @@ NS.RegisterNamedMob(82038, {
         { "Status", "Killable" },
     },
     summary = [=[Ghastly Nightwatches are human ghosts located in Admiral Taylor's Garrison in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ethereal",
@@ -3556,7 +3487,7 @@ NS.RegisterNamedMob(83891, {
 -- === END: 83891 ===
 
 -- === ENTRY: 83987 ===
--- generated: e6e1afe88d29
+-- generated: 3cce8ad7dd72
 NS.RegisterNamedMob(83987, {
     name = "Glowing Energizer",
     subtitle = "Apexis guardian",
@@ -3570,7 +3501,6 @@ NS.RegisterNamedMob(83987, {
         { "Status", "Killable" },
     },
     summary = [=[Glowing Energizers are Apexis guardians located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158638,
@@ -3612,7 +3542,7 @@ NS.RegisterNamedMob(83987, {
 -- === END: 83987 ===
 
 -- === ENTRY: 84890 ===
--- generated: 48e9e59248de
+-- generated: 5039c52d1def
 NS.RegisterNamedMob(84890, {
     name = "Festerbloom",
     subtitle = "Mandragora",
@@ -3627,7 +3557,6 @@ NS.RegisterNamedMob(84890, {
         { "Status", "Killable" },
     },
     summary = [=[Festerbloom is a mandragora located in Murkbog in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161466,
@@ -3670,7 +3599,7 @@ NS.RegisterNamedMob(84890, {
 -- === END: 84890 ===
 
 -- === ENTRY: 82243 ===
--- generated: 2ea26fa801a6
+-- generated: b0aa1f89f8d8
 NS.RegisterNamedMob(82243, {
     name = "Fungal Hulk",
     subtitle = "Fungal giant",
@@ -3684,7 +3613,6 @@ NS.RegisterNamedMob(82243, {
         { "Status", "Killable" },
     },
     summary = [=[Fungal Hulks are fungal giants located in the Sporemist Shallows in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172656,
@@ -3726,7 +3654,7 @@ NS.RegisterNamedMob(85036, {
 -- === END: 85036 ===
 
 -- === ENTRY: 86207 ===
--- generated: 83da2952078d
+-- generated: 67fa79b41257
 NS.RegisterNamedMob(86207, {
     name = "Enthralled Shadowdweller",
     subtitle = "Dire orc",
@@ -3740,7 +3668,6 @@ NS.RegisterNamedMob(86207, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Shadowdwellers are Pale dire orcs located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Amorphic Cognitor",
@@ -3765,7 +3692,7 @@ NS.RegisterNamedMob(86207, {
 -- === END: 86207 ===
 
 -- === ENTRY: 86978 ===
--- generated: 3265bf38ff12
+-- generated: 373bbce24b7a
 NS.RegisterNamedMob(86978, {
     name = "Gaze",
     subtitle = "Observer",
@@ -3783,7 +3710,6 @@ NS.RegisterNamedMob(86978, {
 
         The rare mob is summoned by using Voidpriest Sekkta's Fel Grimoire in his hut on the western path from Talador in the northwestern corner of Spires of Arak. Interacting with the Fel Grimoire will summon Gaze once again, as it knocks the player away from the hut and wiggles its way out of the hut into the air.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175275,
@@ -3850,7 +3776,7 @@ NS.RegisterNamedMob(83854, {
 -- === END: 83854 ===
 
 -- === ENTRY: 79973 ===
--- generated: 5a21799d2466
+-- generated: cabbc489d8fd
 NS.RegisterNamedMob(79973, {
     name = "Face-Stealer",
     subtitle = "Shade",
@@ -3864,7 +3790,6 @@ NS.RegisterNamedMob(79973, {
         { "Status", "Killable" },
     },
     summary = [=[Face-Stealers are shades located in Veil Akraz in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170795,
@@ -3883,7 +3808,7 @@ NS.RegisterNamedMob(79973, {
 -- === END: 79973 ===
 
 -- === ENTRY: 89085 ===
--- generated: 69fd3c010acd
+-- generated: 372ca7b09476
 NS.RegisterNamedMob(89085, {
     name = "Flighted Storm-Spinner",
     subtitle = "Arakkoa",
@@ -3897,7 +3822,6 @@ NS.RegisterNamedMob(89085, {
         { "Status", "Killable" },
     },
     summary = [=[Flighted Storm-Spinners are arakkoa found at alternate Skettis in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158142,
@@ -3969,7 +3893,7 @@ NS.RegisterNamedMob(82253, {
 -- === END: 82253 ===
 
 -- === ENTRY: 80815 ===
--- generated: 321b2333550b
+-- generated: 4a3867db8993
 NS.RegisterNamedMob(80815, {
     name = "Talon King Ikiss (alternate universe)",
     subtitle = "Arakkoa · Sethekk",
@@ -3986,7 +3910,6 @@ NS.RegisterNamedMob(80815, {
     summary = [=[
         Ikiss is the leader of the alternate Sethekk, a cult of arakkoa who worship the dead god alternate Sethe, the very same being who cursed them into their broken, flightless state. Ikiss is obsessed with the ancient arakkoa king alternate Terokk, and has gone as far as to give himself the title of Talon King and claim that he is Terokk reborn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163791,
@@ -4018,7 +3941,7 @@ NS.RegisterNamedMob(80815, {
 -- === END: 80815 ===
 
 -- === ENTRY: 81184 ===
--- generated: c68298a848ae
+-- generated: dce7fffe171a
 NS.RegisterNamedMob(81184, {
     name = "Infected Bruiser",
     subtitle = "Goblin · Steamwheedle Cartel",
@@ -4036,7 +3959,6 @@ NS.RegisterNamedMob(81184, {
     summary = [=[
         Infected Bruisers are goblins located in Pinchwhistle Point in Spires of Arak. They are in a zombie-like trance, with fungi sprouting out of their heads.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173711,
@@ -4074,7 +3996,7 @@ NS.RegisterNamedMob(81184, {
 -- === END: 81184 ===
 
 -- === ENTRY: 84951 ===
--- generated: fe31eda03761
+-- generated: 6d22fe2c9e94
 NS.RegisterNamedMob(84951, {
     name = "Gobblefin",
     subtitle = "Grouper",
@@ -4090,7 +4012,6 @@ NS.RegisterNamedMob(84951, {
     summary = [=[
         Gobblefin is a grouper found under a mushroom south of the Writhing Mire, offshore of Admiral Taylor's Garrison in western Spires of Arak. The fish can be looted for Tangle of Fishing Hooks and 20-30 Garrison Resources.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175379,
@@ -4115,7 +4036,7 @@ NS.RegisterNamedMob(84951, {
 -- === END: 84951 ===
 
 -- === ENTRY: 86461 ===
--- generated: 23619f8e28e5
+-- generated: f9eebaede151
 NS.RegisterNamedMob(86461, {
     name = "Bagdoth Goredrinker",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -4130,7 +4051,6 @@ NS.RegisterNamedMob(86461, {
         { "Status", "Killable" },
     },
     summary = [=[Bagdoth Goredrinker is an orc located at the Bladefist Hold in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172744,
@@ -4155,7 +4075,7 @@ NS.RegisterNamedMob(86461, {
 -- === END: 86461 ===
 
 -- === ENTRY: 81183 ===
--- generated: 0bfcaacf718e
+-- generated: 3044ef89fa50
 NS.RegisterNamedMob(81183, {
     name = "Infected Lumberjack",
     subtitle = "Goblin · Steamwheedle Cartel",
@@ -4170,7 +4090,6 @@ NS.RegisterNamedMob(81183, {
         { "Status", "Killable" },
     },
     summary = [=[Infected Lumberjacks are goblins located at Pinchwhistle Point in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173711,
@@ -4229,7 +4148,7 @@ NS.RegisterNamedMob(82800, {
 -- === END: 82800 ===
 
 -- === ENTRY: 86155 ===
--- generated: 582faefb0d6f
+-- generated: 194c585b3610
 NS.RegisterNamedMob(86155, {
     name = "Highmaul Relic-Seeker",
     subtitle = "Ogre · alternate Highmaul clan, alternate Gorian Empire",
@@ -4244,7 +4163,6 @@ NS.RegisterNamedMob(86155, {
         { "Status", "Killable" },
     },
     summary = [=[Highmaul Relic-Seekers are ogres located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164307,
@@ -4306,7 +4224,7 @@ NS.RegisterNamedMob(88386, {
 -- === END: 88386 ===
 
 -- === ENTRY: 89144 ===
--- generated: db8201265e63
+-- generated: 1cce350ba26a
 NS.RegisterNamedMob(89144, {
     name = "Infected Mechanic",
     subtitle = "Goblin",
@@ -4320,7 +4238,6 @@ NS.RegisterNamedMob(89144, {
         { "Status", "Killable" },
     },
     summary = [=[Infected Mechanics are goblins located in the Lost Veil Anzu in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173676,
@@ -4343,7 +4260,7 @@ NS.RegisterNamedMob(89144, {
 -- === END: 89144 ===
 
 -- === ENTRY: 89843 ===
--- generated: 5fd4a1dd20e1
+-- generated: 552386aceca8
 NS.RegisterNamedMob(89843, {
     name = "Gor'thul",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -4361,7 +4278,6 @@ NS.RegisterNamedMob(89843, {
     summary = [=[
         Gor'thul is an orc located at the Bloodmane Pridelands in Spires of Arak. His clothes and his blood magic abilities mark him as one of the Iron Blood Mages of the alternate Shattered Hand clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179364,
@@ -4496,7 +4412,7 @@ NS.RegisterNamedMob(85888, {
 -- === END: 85888 ===
 
 -- === ENTRY: haunted_hound ===
--- generated: 3e705fa4c982
+-- generated: 1cd8a44da869
 NS.RegisterNamedMob("haunted_hound", {
     name = "Haunted Hound",
     subtitle = "Mastiff",
@@ -4510,7 +4426,6 @@ NS.RegisterNamedMob("haunted_hound", {
         { "Status", "Killable" },
     },
     summary = [=[Haunted Hounds are mastiff ghosts located in Admiral Taylor's Garrison in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ghostly Howl",
@@ -4555,7 +4470,7 @@ NS.RegisterNamedMob(82671, {
 -- === END: 82671 ===
 
 -- === ENTRY: 89127 ===
--- generated: 01e50636a7c4
+-- generated: 000b5f2adc56
 NS.RegisterNamedMob(89127, {
     name = "Highmaul Skullcrusher",
     subtitle = "Ogre · alternate Highmaul clan, alternate Gorian Empire",
@@ -4572,7 +4487,6 @@ NS.RegisterNamedMob(89127, {
     summary = [=[
         Highmaul Skullcrushers are ogres located in the Spires of Arak. They are fighting Befuddled Relic-Seeker and Amorphic Cognitor at Lost Veil Anzu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164325,
@@ -4606,7 +4520,7 @@ NS.RegisterNamedMob(89127, {
 -- === END: 89127 ===
 
 -- === ENTRY: 85325 ===
--- generated: a60e94f513a8
+-- generated: 19b557cd0cda
 NS.RegisterNamedMob(85325, {
     name = "Infected Bar Patron",
     subtitle = "Goblin · Steamwheedle Cartel",
@@ -4622,7 +4536,6 @@ NS.RegisterNamedMob(85325, {
         { "Status", "Killable" },
     },
     summary = [=[Infected Bar Patrons are goblins located in Pinchwhistle Point in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173711,
@@ -4659,7 +4572,7 @@ NS.RegisterNamedMob(85325, {
 -- === END: 85325 ===
 
 -- === ENTRY: 88678 ===
--- generated: 5d2853d0b662
+-- generated: e81d9b4fede3
 NS.RegisterNamedMob(88678, {
     name = "Gnarlwood Ancient",
     subtitle = "Draenor ancient",
@@ -4673,7 +4586,6 @@ NS.RegisterNamedMob(88678, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlwood Ancients are Draenor ancients found at the Gnarlwood Pass in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165851,
@@ -4709,7 +4621,7 @@ NS.RegisterNamedMob(86634, {
 -- === END: 86634 ===
 
 -- === ENTRY: 90458 ===
--- generated: cfb91d34e290
+-- generated: 677739a89a9b
 NS.RegisterNamedMob(90458, {
     name = "Jagganath",
     subtitle = "Skeletal orc · alternate Shadowmoon clan",
@@ -4724,7 +4636,6 @@ NS.RegisterNamedMob(90458, {
         { "Status", "Killable" },
     },
     summary = [=[Jagganath is a skeletal orc located at the Pillars of Fate in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170456,
@@ -4765,7 +4676,7 @@ NS.RegisterNamedMob(88669, {
 -- === END: 88669 ===
 
 -- === ENTRY: 81934 ===
--- generated: 13d45c7bcf19
+-- generated: 9390aeda7d16
 NS.RegisterNamedMob(81934, {
     name = "Sol-Shaper Krashyx",
     subtitle = "Arakkoa",
@@ -4779,7 +4690,6 @@ NS.RegisterNamedMob(81934, {
         { "Status", "Killable" },
     },
     summary = [=[Sol-Shaper Krashyx is an arakkoa found in the Apexis Excavation in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171503,
@@ -4824,7 +4734,7 @@ NS.RegisterNamedMob(81934, {
 -- === END: 81934 ===
 
 -- === ENTRY: 84001 ===
--- generated: f84e1393b536
+-- generated: ce631442922c
 NS.RegisterNamedMob(84001, {
     name = "Windkeeper Koreyx",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -4841,7 +4751,6 @@ NS.RegisterNamedMob(84001, {
     summary = [=[
         Windkeeper Koreyx is an Adherent of Rukhmar that oversees Windswept Terrace. He does battle with Arakkoa Outcasts that were carried to his terrace by Ka'alu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165328,
@@ -4923,7 +4832,7 @@ NS.RegisterNamedMob(90072, {
 -- === END: 90072 ===
 
 -- === ENTRY: 86044 ===
--- generated: fde01c0d7e44
+-- generated: 13c730e9a815
 NS.RegisterNamedMob(86044, {
     name = "Irradiated Jawbreaker",
     subtitle = "Dire orc",
@@ -4937,7 +4846,6 @@ NS.RegisterNamedMob(86044, {
         { "Status", "Killable" },
     },
     summary = [=[Irradiated Jawbreakers are pale dire orcs located in the Howling Crag in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171899,
@@ -4966,7 +4874,7 @@ NS.RegisterNamedMob(86044, {
 -- === END: 86044 ===
 
 -- === ENTRY: 85037 ===
--- generated: eb54025f149b
+-- generated: 8c70cd319ea2
 NS.RegisterNamedMob(85037, {
     name = "Kenos the Unraveler",
     subtitle = "Voidlord",
@@ -4982,7 +4890,6 @@ NS.RegisterNamedMob(85037, {
     summary = [=[
         Kenos the Unraveler is a voidlord located at the Pillars of Fate in Spires of Arak. To summon Kenos, three players are required for each to activate a Void-Touched Runestone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172716,
@@ -5117,7 +5024,7 @@ NS.RegisterNamedMob(82244, {
 -- === END: 82244 ===
 
 -- === ENTRY: 84810 ===
--- generated: 9ff007511375
+-- generated: e1ec3fbae8fa
 NS.RegisterNamedMob(84810, {
     name = "Kalos the Bloodbathed",
     subtitle = "Arakkoa",
@@ -5131,7 +5038,6 @@ NS.RegisterNamedMob(84810, {
         { "Status", "Killable" },
     },
     summary = [=[Kalos the Bloodbathed is an arakkoa found in Sethekk Hollow in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175611,
@@ -5192,7 +5098,7 @@ NS.RegisterNamedMob(82063, {
 -- === END: 82063 ===
 
 -- === ENTRY: 87656 ===
--- generated: adffe38f5a85
+-- generated: 12e655311fa2
 NS.RegisterNamedMob(87656, {
     name = "Kirox the Wind Dancer",
     subtitle = "Arakkoa",
@@ -5206,7 +5112,6 @@ NS.RegisterNamedMob(87656, {
         { "Status", "Killable" },
     },
     summary = [=[Kirox the Wind Dancer is an arakkoa located in alternate Skettis in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158142,
@@ -5282,7 +5187,7 @@ NS.RegisterNamedMob(82950, {
 -- === END: 82950 ===
 
 -- === ENTRY: 86215 ===
--- generated: 8c1b5499a401
+-- generated: 1fb4e111f987
 NS.RegisterNamedMob(86215, {
     name = "Infected Plunderer",
     subtitle = "Goblin",
@@ -5296,7 +5201,6 @@ NS.RegisterNamedMob(86215, {
         { "Status", "Killable" },
     },
     summary = [=[Infected Plunderers are goblins located in the Lost Veil Anzu in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173764,
@@ -5324,7 +5228,7 @@ NS.RegisterNamedMob(86215, {
 -- === END: 86215 ===
 
 -- === ENTRY: 85902 ===
--- generated: 36dd7ababd23
+-- generated: 7d555c47d5e0
 NS.RegisterNamedMob(85902, {
     name = "Insane Nullifier",
     subtitle = "Pale orc · Howling Crag pale",
@@ -5342,7 +5246,6 @@ NS.RegisterNamedMob(85902, {
     summary = [=[
         The Insane Nullifier is a pale orc located at the Howling Crag in Spires of Arak. He transforms into a Voidlord Empowered Nullifier.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171754,
@@ -5377,7 +5280,7 @@ NS.RegisterNamedMob(85902, {
 -- === END: 85902 ===
 
 -- === ENTRY: 87026 ===
--- generated: 469f4c7c1101
+-- generated: 6e940f04fec5
 NS.RegisterNamedMob(87026, {
     name = "Mecha Plunderer",
     subtitle = "Juggernaut (mechanical)",
@@ -5392,7 +5295,6 @@ NS.RegisterNamedMob(87026, {
         { "Status", "Killable" },
     },
     summary = [=[Mecha Plunderer is a juggernaut located at the Lost Veil Anzu in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174601,
@@ -5433,7 +5335,7 @@ NS.RegisterNamedMob(87026, {
 -- === END: 87026 ===
 
 -- === ENTRY: 84955 ===
--- generated: 482dfe11d49c
+-- generated: 180066535caa
 NS.RegisterNamedMob(84955, {
     name = "Jiasska the Sporegorger",
     subtitle = "Hydra",
@@ -5449,7 +5351,6 @@ NS.RegisterNamedMob(84955, {
     summary = [=[
         Jiasska the Sporegorger is a hydra found on the southernmost point of alternate Draenor on the beach below Pinchwhistle Point in the Spires of Arak. Around the hydra, seveal dead Infected Bruisers litter the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161587,
@@ -5504,7 +5405,7 @@ NS.RegisterNamedMob(84955, {
 -- === END: 84955 ===
 
 -- === ENTRY: 86153 ===
--- generated: fa3ebf6b4042
+-- generated: 77a68c4c9495
 NS.RegisterNamedMob(86153, {
     name = "Juvenile Razorback",
     subtitle = "Boar",
@@ -5520,7 +5421,6 @@ NS.RegisterNamedMob(86153, {
     summary = [=[
         The Juvenile Razorback is a boar found next to a pond at the Bloodmane Valley in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -5548,7 +5448,7 @@ NS.RegisterNamedMob(86153, {
 -- === END: 86153 ===
 
 -- === ENTRY: 85893 ===
--- generated: 063547dc5c1b
+-- generated: f1344d4582ef
 NS.RegisterNamedMob(85893, {
     name = "Raving Venomslasher",
     subtitle = "Pale orc",
@@ -5562,7 +5462,6 @@ NS.RegisterNamedMob(85893, {
         { "Status", "Killable" },
     },
     summary = [=[Raving Venomslashers are pale orcs located in the Howling Crag in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poison Claws",
@@ -5587,7 +5486,7 @@ NS.RegisterNamedMob(85893, {
 -- === END: 85893 ===
 
 -- === ENTRY: 86135 ===
--- generated: 499872469e39
+-- generated: 6b41958bca6f
 NS.RegisterNamedMob(86135, {
     name = "Ralshira",
     subtitle = "Saberon · Bloodmane tribe",
@@ -5602,7 +5501,6 @@ NS.RegisterNamedMob(86135, {
         { "Status", "Killable" },
     },
     summary = [=[Ralshira is a saberon located at the Bloodmane Pridelands in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172005,
@@ -5647,7 +5545,7 @@ NS.RegisterNamedMob(86621, {
 -- === END: 86621 ===
 
 -- === ENTRY: 82722 ===
--- generated: 3593dc6eebc6
+-- generated: 7a95c1716193
 NS.RegisterNamedMob(82722, {
     name = "Putrid Mandragora",
     subtitle = "Mandragora",
@@ -5661,7 +5559,6 @@ NS.RegisterNamedMob(82722, {
         { "Status", "Killable" },
     },
     summary = [=[Putrid Mandragoras are mandragoras located in the Murkbog in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161533,
@@ -5693,7 +5590,7 @@ NS.RegisterNamedMob(82722, {
 -- === END: 82722 ===
 
 -- === ENTRY: 86724 ===
--- generated: ae4f5a9a3c40
+-- generated: c14aafd7e8f1
 NS.RegisterNamedMob(86724, {
     name = "Hermit Palefur",
     subtitle = "Saberon",
@@ -5707,7 +5604,6 @@ NS.RegisterNamedMob(86724, {
         { "Status", "Killable" },
     },
     summary = [=[Hermit Palefur is a saberon found in the Howling Crag in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167440,
@@ -5775,7 +5671,7 @@ NS.RegisterNamedMob(80502, {
 -- === END: 80502 ===
 
 -- === ENTRY: 84872 ===
--- generated: 40db3d90d8f9
+-- generated: 99aae4f351da
 NS.RegisterNamedMob(84872, {
     name = "Oskiira the Vengeful",
     subtitle = "Dread raven",
@@ -5790,7 +5686,6 @@ NS.RegisterNamedMob(84872, {
     summary = [=[
         Oskiira the Vengeful is a dread raven found just south of Talon Altar in the Spires of Arak. Behind Oskiira lies a nest of broken eggs, around the nest lies the remains of a dread raven and three Sethekk Chosen. While seemingly a ghost, Oskiira is currently of the beast type.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158546,
@@ -5830,7 +5725,7 @@ NS.RegisterNamedMob(84872, {
 -- === END: 84872 ===
 
 -- === ENTRY: 88579 ===
--- generated: 2b790b58bd70
+-- generated: 9db6266229c8
 NS.RegisterNamedMob(88579, {
     name = "Pridelands Stalker",
     subtitle = "Tiger",
@@ -5844,7 +5739,6 @@ NS.RegisterNamedMob(88579, {
         { "Status", "Killable" },
     },
     summary = [=[Pridelands Stalkers are tigers located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pounce",
@@ -5865,7 +5759,7 @@ NS.RegisterNamedMob(88579, {
 -- === END: 88579 ===
 
 -- === ENTRY: 82146 ===
--- generated: 901e0318f35c
+-- generated: 7280b31598e2
 NS.RegisterNamedMob(82146, {
     name = "Michael Mueller",
     subtitle = "Human",
@@ -5879,7 +5773,6 @@ NS.RegisterNamedMob(82146, {
         { "Status", "Killable" },
     },
     summary = [=[Michael Mueller is a human ghost found in Admiral Taylor's Garrison in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165144,
@@ -5933,7 +5826,7 @@ NS.RegisterNamedMob(83436, {
 -- === END: 83436 ===
 
 -- === ENTRY: 82623 ===
--- generated: b3c2613e5656
+-- generated: ad694df66a85
 NS.RegisterNamedMob(82623, {
     name = "Sun-Talon Oberyx",
     subtitle = "Arakkoa",
@@ -5949,7 +5842,6 @@ NS.RegisterNamedMob(82623, {
     summary = [=[
         Sun-Talon Oberyx is an arakkoa found within the Ravager Den in the Undergrowth of the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158099,
@@ -6009,7 +5901,7 @@ NS.RegisterNamedMob(84417, {
 -- === END: 84417 ===
 
 -- === ENTRY: 79516 ===
--- generated: a47e87dd6e57
+-- generated: 55fdf466b15f
 NS.RegisterNamedMob(79516, {
     name = "Sun-Sage Rathyx",
     subtitle = "Arakkoa",
@@ -6023,7 +5915,6 @@ NS.RegisterNamedMob(79516, {
         { "Status", "Killable" },
     },
     summary = [=[Sun-Sage Rathyx is an arakkoa in alternate Skettis in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167954,
@@ -6060,7 +5951,7 @@ NS.RegisterNamedMob(79516, {
 -- === END: 79516 ===
 
 -- === ENTRY: 86151 ===
--- generated: d22d44b06f0d
+-- generated: 72cac6fdde5d
 NS.RegisterNamedMob(86151, {
     name = "Razorback Sow",
     subtitle = "Boar",
@@ -6076,7 +5967,6 @@ NS.RegisterNamedMob(86151, {
     summary = [=[
         Razorback Sows are boars found next to two ponds at and directly north of the Bloodmane Valley in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -6104,7 +5994,7 @@ NS.RegisterNamedMob(86151, {
 -- === END: 86151 ===
 
 -- === ENTRY: 86150 ===
--- generated: a737f4e1b01b
+-- generated: cb2dec8ce5d8
 NS.RegisterNamedMob(86150, {
     name = "Razorback Piglet",
     subtitle = "Boar",
@@ -6120,7 +6010,6 @@ NS.RegisterNamedMob(86150, {
     summary = [=[
         Razorback Piglets are boars found in two ponds at and directly north of the Bloodmane Valley in the Spires of Arak. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44530,
@@ -6141,7 +6030,7 @@ NS.RegisterNamedMob(86150, {
 -- === END: 86150 ===
 
 -- === ENTRY: 88589 ===
--- generated: 5b6ae8e4dac1
+-- generated: ba3c663ee63f
 NS.RegisterNamedMob(88589, {
     name = "Pridelands Goretusk",
     subtitle = "Boar",
@@ -6155,7 +6044,6 @@ NS.RegisterNamedMob(88589, {
         { "Status", "Killable" },
     },
     summary = [=[Pridelands Goretusks are boars found at various areas in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -6188,7 +6076,7 @@ NS.RegisterNamedMob(88589, {
 -- === END: 88589 ===
 
 -- === ENTRY: 83897 ===
--- generated: 1da1a1e7f80c
+-- generated: ee234cdd743f
 NS.RegisterNamedMob(83897, {
     name = "Razorback Hog",
     subtitle = "Boar",
@@ -6204,7 +6092,6 @@ NS.RegisterNamedMob(83897, {
     summary = [=[
         Razorback Hogs are boars that are pets of Bloodmane Terrorclaws at the Bloodmane Valley, and Huntmaster Sorrowfang at Ravenskar in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -6251,7 +6138,7 @@ NS.RegisterNamedMob(81169, {
 -- === END: 81169 ===
 
 -- === ENTRY: 84833 ===
--- generated: eb59cb324a9f
+-- generated: 0c51eff350e4
 NS.RegisterNamedMob(84833, {
     name = "Sangrikass",
     subtitle = "Wind serpent",
@@ -6267,7 +6154,6 @@ NS.RegisterNamedMob(84833, {
     summary = [=[
         Sangrikass is a wind serpent located in Sethekk Hollow in the Spires of Arak which is hatching from corrupted egg. He is summoned by killing the four Sethekk Serpent Tenders at the Spawn of Sethe vignette.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174453,
@@ -6311,7 +6197,7 @@ NS.RegisterNamedMob(84833, {
 -- === END: 84833 ===
 
 -- === ENTRY: 87493 ===
--- generated: b4198ec2dcec
+-- generated: d0bfb49fb1e1
 NS.RegisterNamedMob(87493, {
     name = "Rukhmar (tactics)",
     subtitle = "Firehawk",
@@ -6328,7 +6214,6 @@ NS.RegisterNamedMob(87493, {
     summary = [=[
         Rukhmar is a world boss found in the Spires of Arak in alternate Draenor, and started spawning on February 3rd, 2015. She spawns circling Skyreach in the northern part of the zone. The nearest flight path is at the Apexis Excavation, and there is a summoning stone for Skyreach at roughly that can be used to summon the raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167614,
@@ -6488,7 +6373,7 @@ NS.RegisterNamedMob(82046, {
 -- === END: 82046 ===
 
 -- === ENTRY: 80640 ===
--- generated: cdc49649b287
+-- generated: 071ad1e930fc
 NS.RegisterNamedMob(80640, {
     name = "Sethekk Chosen",
     subtitle = "Arakkoa · alternate Sethekk",
@@ -6503,7 +6388,6 @@ NS.RegisterNamedMob(80640, {
         { "Status", "Killable" },
     },
     summary = [=[Sethekk Chosen are arakkoa located in the Sethekk Hollow in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158659,
@@ -6541,7 +6425,7 @@ NS.RegisterNamedMob(80640, {
 -- === END: 80640 ===
 
 -- === ENTRY: 86168 ===
--- generated: 5c302d16fd53
+-- generated: 773c56773370
 NS.RegisterNamedMob(86168, {
     name = "Repugnant Shadowdweller",
     subtitle = "Pale orc",
@@ -6555,7 +6439,6 @@ NS.RegisterNamedMob(86168, {
         { "Status", "Killable" },
     },
     summary = [=[Repugnant Shadowdwellers are pale orcs located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Icy Grip",
@@ -6622,7 +6505,7 @@ NS.RegisterNamedMob(80644, {
 -- === END: 80644 ===
 
 -- === ENTRY: 88481 ===
--- generated: 9edfb512cc0f
+-- generated: 1889545464f2
 NS.RegisterNamedMob(88481, {
     name = "Sandhide Watcher",
     subtitle = "Basilisk",
@@ -6638,7 +6521,6 @@ NS.RegisterNamedMob(88481, {
     summary = [=[
         Sandhide Watchers are basilisks located just east of Pinchwhistle Point at the coast of the Evanescent Sea in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173180,
@@ -6654,7 +6536,7 @@ NS.RegisterNamedMob(88481, {
 -- === END: 88481 ===
 
 -- === ENTRY: 86123 ===
--- generated: fec0535f4c6c
+-- generated: c614e83095c7
 NS.RegisterNamedMob(86123, {
     name = "Sethekk Oracle (Spires of Arak)",
     subtitle = "Arakkoa · alternate Sethekk",
@@ -6669,7 +6551,6 @@ NS.RegisterNamedMob(86123, {
         { "Status", "Killable" },
     },
     summary = [=[Sethekk Oracles are arakkoa located in Sethekk Hollow in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Indoctrinate",
@@ -6756,7 +6637,7 @@ NS.RegisterNamedMob(82232, {
 -- === END: 82232 ===
 
 -- === ENTRY: 80638 ===
--- generated: 2272dd98bea6
+-- generated: a84cd55d67ff
 NS.RegisterNamedMob(80638, {
     name = "Sethekk Prophet (Spires of Arak)",
     subtitle = "Arakkoa · alternate Sethekk",
@@ -6771,7 +6652,6 @@ NS.RegisterNamedMob(80638, {
         { "Status", "Killable" },
     },
     summary = [=[Sethekk Prophets are arakkoa located in the Sethekk Hollow in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158809,
@@ -6841,7 +6721,7 @@ NS.RegisterNamedMob(87419, {
 -- === END: 87419 ===
 
 -- === ENTRY: 80641 ===
--- generated: 47ca360e3497
+-- generated: fc32fd937782
 NS.RegisterNamedMob(80641, {
     name = "Sethekk Harbinger",
     subtitle = "Arakkoa · alternate Sethekk",
@@ -6856,7 +6736,6 @@ NS.RegisterNamedMob(80641, {
         { "Status", "Killable" },
     },
     summary = [=[Sethekk Harbingers are arakkoa located in Sethekk Hollow in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158809,
@@ -6897,7 +6776,7 @@ NS.RegisterNamedMob(80641, {
 -- === END: 80641 ===
 
 -- === ENTRY: 85417 ===
--- generated: 1ca54355c73f
+-- generated: cbaaddf2d519
 NS.RegisterNamedMob(85417, {
     name = "Sablewing Kaliri",
     subtitle = "Kaliri",
@@ -6911,7 +6790,6 @@ NS.RegisterNamedMob(85417, {
         { "Status", "Killable" },
     },
     summary = [=[Sablewing Kaliri are kaliri found in Bloodmane Valley in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158507,
@@ -6942,7 +6820,7 @@ NS.RegisterNamedMob(85417, {
 -- === END: 85417 ===
 
 -- === ENTRY: reanimated_bones_draenor ===
--- generated: 0a542eb3723e
+-- generated: 4a6b37e7c447
 NS.RegisterNamedMob("reanimated_bones_draenor", {
     name = "Reanimated Bones (Draenor)",
     subtitle = "Skeletal orc",
@@ -6958,7 +6836,6 @@ NS.RegisterNamedMob("reanimated_bones_draenor", {
     summary = [=[
         Reanimated Bones are skeletal orcs found at the Pillars of Fate in the Spires of Arak. They can be found on their own, but also as minions of Shadowmoon Enslavers, and are summoned by one of the Shadowmoon Deathcallers in groups of five that die by themselves after a short while. They also appear at Lunarfall and Frostwall during Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170456,
@@ -6976,7 +6853,7 @@ NS.RegisterNamedMob("reanimated_bones_draenor", {
 -- === END: reanimated_bones_draenor ===
 
 -- === ENTRY: 85617 ===
--- generated: 578282103de8
+-- generated: 6ca5ee6fe897
 NS.RegisterNamedMob(85617, {
     name = "Seething Blood",
     subtitle = "Ooze",
@@ -6992,7 +6869,6 @@ NS.RegisterNamedMob(85617, {
     summary = [=[
         Seething Bloods are oozes that are summoned by alternate Sethe at the Broken Spire in the Spires of Arak during Sethe, the Dead God. They will move towards alternate Anzu, exploding if they reach him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170991,
@@ -7008,7 +6884,7 @@ NS.RegisterNamedMob(85617, {
 -- === END: 85617 ===
 
 -- === ENTRY: 85570 ===
--- generated: bccd404b1df2
+-- generated: c71523f955cb
 NS.RegisterNamedMob(85570, {
     name = "Sethek Supplicant",
     subtitle = "Arakkoa · alternate Sethekk",
@@ -7025,7 +6901,6 @@ NS.RegisterNamedMob(85570, {
     summary = [=[
         Sethek Supplicants are arakkoa that spawn at the Broken Spire in the Spires of Arak during Sethe, the Dead God. They will try to protect alternate Sethe by channeling their own life force at him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170887,
@@ -7065,7 +6940,7 @@ NS.RegisterNamedMob(87027, {
 -- === END: 87027 ===
 
 -- === ENTRY: 86295 ===
--- generated: 12c70a5784c6
+-- generated: 025e05185208
 NS.RegisterNamedMob(86295, {
     name = "Shattered Hand Blood-Twister",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -7080,7 +6955,6 @@ NS.RegisterNamedMob(86295, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Blood-Twisters are orcs located at Bladefist Hold in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Rage",
@@ -7110,7 +6984,7 @@ NS.RegisterNamedMob(86295, {
 -- === END: 86295 ===
 
 -- === ENTRY: shattered_hand_blood_singer ===
--- generated: 9b3e3417262f
+-- generated: 32970556ead4
 NS.RegisterNamedMob("shattered_hand_blood_singer", {
     name = "Shattered Hand Blood-Singer",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -7125,7 +6999,6 @@ NS.RegisterNamedMob("shattered_hand_blood_singer", {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Blood-Singers are orcs located in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Defiled Blood",
@@ -7161,7 +7034,7 @@ NS.RegisterNamedMob("shattered_hand_blood_singer", {
 -- === END: shattered_hand_blood_singer ===
 
 -- === ENTRY: 86128 ===
--- generated: 6b294aadca86
+-- generated: 3cf72a11f57a
 NS.RegisterNamedMob(86128, {
     name = "Shadowmoon Enslaver (Spires of Arak)",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -7176,7 +7049,6 @@ NS.RegisterNamedMob(86128, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Enslavers are orcs located in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consume Void",
@@ -7199,7 +7071,7 @@ NS.RegisterNamedMob(86128, {
 -- === END: 86128 ===
 
 -- === ENTRY: 79938 ===
--- generated: 3dda845320bf
+-- generated: 1d63d5c77b1c
 NS.RegisterNamedMob(79938, {
     name = "Shadowbark",
     subtitle = "Draenor ancient",
@@ -7213,7 +7085,6 @@ NS.RegisterNamedMob(79938, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowbark is a Draenor ancient located in Undergrowth in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mighty Leap",
@@ -7246,7 +7117,7 @@ NS.RegisterNamedMob(79938, {
 -- === END: 79938 ===
 
 -- === ENTRY: shadeback_ravager ===
--- generated: c33f9126cb6e
+-- generated: 7e516432dfd3
 NS.RegisterNamedMob("shadeback_ravager", {
     name = "Shadeback Ravager",
     subtitle = "Ravager",
@@ -7260,7 +7131,6 @@ NS.RegisterNamedMob("shadeback_ravager", {
         { "Status", "Killable" },
     },
     summary = [=[Shadeback Ravagers are ravagers located in Shadowglade in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lacerating Spines",
@@ -7321,7 +7191,7 @@ NS.RegisterNamedMob(85068, {
 -- === END: 85068 ===
 
 -- === ENTRY: 82130 ===
--- generated: 6c64c90f5a29
+-- generated: 5477f6fecc0d
 NS.RegisterNamedMob(82130, {
     name = "Shattered Hand Blade Dancer",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -7336,7 +7206,6 @@ NS.RegisterNamedMob(82130, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Blade Dancers are orcs located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170574,
@@ -7400,7 +7269,7 @@ NS.RegisterNamedMob(85066, {
 -- === END: 85066 ===
 
 -- === ENTRY: 80224 ===
--- generated: 971d6bd6efe2
+-- generated: d093dbf57b60
 NS.RegisterNamedMob(80224, {
     name = "Shadeback Thornmother",
     subtitle = "Ravager",
@@ -7414,7 +7283,6 @@ NS.RegisterNamedMob(80224, {
         { "Status", "Killable" },
     },
     summary = [=[The Shadeback Thornmother is a ravager located in the Shadowglade in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169581,
@@ -7446,7 +7314,7 @@ NS.RegisterNamedMob(80224, {
 -- === END: 80224 ===
 
 -- === ENTRY: 80643 ===
--- generated: 08ee0b5664f1
+-- generated: a1e08d10f11f
 NS.RegisterNamedMob(80643, {
     name = "Sethekk Wind Serpent",
     subtitle = "Skeletal wind serpent · alternate Sethekk",
@@ -7461,7 +7329,6 @@ NS.RegisterNamedMob(80643, {
         { "Status", "Killable" },
     },
     summary = [=[Sethekk Wind Serpents are skeletal wind serpents located in Sethekk Hollow in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrosive Breath",
@@ -7480,7 +7347,7 @@ NS.RegisterNamedMob(80643, {
 -- === END: 80643 ===
 
 -- === ENTRY: 86138 ===
--- generated: bc98480c1dfa
+-- generated: fbf76c771aa7
 NS.RegisterNamedMob(86138, {
     name = "Shadowclaw (saberon)",
     subtitle = "Saberon · Bloodmane tribe",
@@ -7495,7 +7362,6 @@ NS.RegisterNamedMob(86138, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowclaw is a saberon located at the Bloodmane Pridelands in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172042,
@@ -7609,7 +7475,7 @@ NS.RegisterNamedMob(80976, {
 -- === END: 80976 ===
 
 -- === ENTRY: 85073 ===
--- generated: d0852148556a
+-- generated: 46eb187303e0
 NS.RegisterNamedMob(85073, {
     name = "Shadowmoon Voidtwister",
     subtitle = "Orc · Shadowmoon clan",
@@ -7627,7 +7493,6 @@ NS.RegisterNamedMob(85073, {
     summary = [=[
         Shadowmoon Voidtwisters are orcs found at the Pillars of Fate in Spires of Arak, where they use Void Totems to torment orc spirits. They also appear at Lunarfall and Frostwall during Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157406,
@@ -7661,7 +7526,7 @@ NS.RegisterNamedMob(85073, {
 -- === END: 85073 ===
 
 -- === ENTRY: 86324 ===
--- generated: 18e17ed0bcf6
+-- generated: 3c4e8df0db04
 NS.RegisterNamedMob(86324, {
     name = "Shadowmoon Deathcaller",
     subtitle = "Orc · Shadowmoon clan",
@@ -7679,7 +7544,6 @@ NS.RegisterNamedMob(86324, {
     summary = [=[
         Shadowmoon Deathcallers are orcs found at the Pillars of Fate in the Spires of Arak. One of them will periodically summon groups of five Reanimated Bones, which will die by themselves after a short while. They also appear at Lunarfall and Frostwall during Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172437,
@@ -7709,7 +7573,7 @@ NS.RegisterNamedMob(86324, {
 -- === END: 86324 ===
 
 -- === ENTRY: 85075 ===
--- generated: 7b58f9ac9dbd
+-- generated: bdefb21c05cc
 NS.RegisterNamedMob(85075, {
     name = "Shadowmoon Defiler",
     subtitle = "Orc · Shadowmoon clan",
@@ -7727,7 +7591,6 @@ NS.RegisterNamedMob(85075, {
     summary = [=[
         Shadowmoon Defilers are orcs found at the Pillars of Fate in the Spires of Arak. They also appear at Lunarfall and Frostwall during Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170559,
@@ -7760,7 +7623,7 @@ NS.RegisterNamedMob(85075, {
 -- === END: 85075 ===
 
 -- === ENTRY: 83654 ===
--- generated: ced948542944
+-- generated: 12fdd8a8bc81
 NS.RegisterNamedMob(83654, {
     name = "Shattered Hand Bonebreaker",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -7775,7 +7638,6 @@ NS.RegisterNamedMob(83654, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Bonebreakers are orcs found at Shadow's Vigil in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174438,
@@ -7805,7 +7667,7 @@ NS.RegisterNamedMob(83654, {
 -- === END: 83654 ===
 
 -- === ENTRY: shattered_hand_flayer ===
--- generated: f08effc6d90f
+-- generated: 1e4e1984ee0e
 NS.RegisterNamedMob("shattered_hand_flayer", {
     name = "Shattered Hand Flayer",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -7822,7 +7684,6 @@ NS.RegisterNamedMob("shattered_hand_flayer", {
     summary = [=[
         Shattered Hand Flayers are orcs located in Camp Thornscar in the Spires of Arak. They are riding Thornscar Ravagers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade Flurry",
@@ -7848,7 +7709,7 @@ NS.RegisterNamedMob("shattered_hand_flayer", {
 -- === END: shattered_hand_flayer ===
 
 -- === ENTRY: 86296 ===
--- generated: 28caeb82a319
+-- generated: e9b85c0e7d7c
 NS.RegisterNamedMob(86296, {
     name = "Shattered Hand Cutter",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -7863,7 +7724,6 @@ NS.RegisterNamedMob(86296, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Cutters are orcs located in Bladefist Hold in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172635,
@@ -7889,7 +7749,7 @@ NS.RegisterNamedMob(86296, {
 -- === END: 86296 ===
 
 -- === ENTRY: 85299 ===
--- generated: 7a6d6a7521ae
+-- generated: 55764533130c
 NS.RegisterNamedMob(85299, {
     name = "Skeletal Ancestor",
     subtitle = "Skeletal orc",
@@ -7903,7 +7763,6 @@ NS.RegisterNamedMob(85299, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Ancestors are skeletal orcs located in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wicked Slash",
@@ -7920,7 +7779,7 @@ NS.RegisterNamedMob(85299, {
 -- === END: 85299 ===
 
 -- === ENTRY: 83850 ===
--- generated: c634a96a3b58
+-- generated: 5e1ea509897d
 NS.RegisterNamedMob(83850, {
     name = "Shattered Hand Sadist",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -7936,7 +7795,6 @@ NS.RegisterNamedMob(83850, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Sadists are orcs located in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175463,
@@ -7965,7 +7823,7 @@ NS.RegisterNamedMob(83850, {
 -- === END: 83850 ===
 
 -- === ENTRY: 86416 ===
--- generated: 30f5d525f483
+-- generated: 78531eed3105
 NS.RegisterNamedMob(86416, {
     name = "Shattered Hand Dominator",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -7980,7 +7838,6 @@ NS.RegisterNamedMob(86416, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Dominators are orcs located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172657,
@@ -8004,7 +7861,7 @@ NS.RegisterNamedMob(86416, {
 -- === END: 86416 ===
 
 -- === ENTRY: shattered_hand_cutthroat ===
--- generated: 0a2b93dfee92
+-- generated: 896cf14903f3
 NS.RegisterNamedMob("shattered_hand_cutthroat", {
     name = "Shattered Hand Cutthroat",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -8019,7 +7876,6 @@ NS.RegisterNamedMob("shattered_hand_cutthroat", {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Cutthroats are orcs located in Camp Thornscar in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169484,
@@ -8125,7 +7981,7 @@ NS.RegisterNamedMob(85428, {
 -- === END: 85428 ===
 
 -- === ENTRY: 84035 ===
--- generated: 8120bf3f2f05
+-- generated: 8de738d115d6
 NS.RegisterNamedMob(84035, {
     name = "Shattered Hand Stalker",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -8140,7 +7996,6 @@ NS.RegisterNamedMob(84035, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Stalkers are orcs located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tumble",
@@ -8157,7 +8012,7 @@ NS.RegisterNamedMob(84035, {
 -- === END: 84035 ===
 
 -- === ENTRY: 83146 ===
--- generated: 2fed92d2ab8e
+-- generated: 37440320ba84
 NS.RegisterNamedMob(83146, {
     name = "Shattered Hand Grunt (Draenor)",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -8174,7 +8029,6 @@ NS.RegisterNamedMob(83146, {
     summary = [=[
         Shattered Hand Grunts are orcs located in Talador and in Spires of Arak. Some of them tried to take out the Ebon Hunter but failed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Break Legs",
@@ -8221,7 +8075,7 @@ NS.RegisterNamedMob(83146, {
 -- === END: 83146 ===
 
 -- === ENTRY: 83940 ===
--- generated: 962017dca2dc
+-- generated: 5ae634cdff4e
 NS.RegisterNamedMob(83940, {
     name = "Shattered Hand Brewer",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -8239,7 +8093,6 @@ NS.RegisterNamedMob(83940, {
     summary = [=[
         Shattered Hand Brewers are orcs found at the Shattered Rise in the Spires of Arak. Dead ones can also be found immediately to the west.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175465,
@@ -8267,7 +8120,7 @@ NS.RegisterNamedMob(83940, {
 -- === END: 83940 ===
 
 -- === ENTRY: 85214 ===
--- generated: 62900342f2c0
+-- generated: 97ba32695896
 NS.RegisterNamedMob(85214, {
     name = "Shattered Hand Flesh-Sculpter",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -8282,7 +8135,6 @@ NS.RegisterNamedMob(85214, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Flesh-Sculpters are orcs found at the Writhing Mire in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175935,
@@ -8309,7 +8161,7 @@ NS.RegisterNamedMob(85214, {
 -- === END: 85214 ===
 
 -- === ENTRY: 84032 ===
--- generated: c266af70d063
+-- generated: 896bdf3fa6b5
 NS.RegisterNamedMob(84032, {
     name = "Shattered Hand Gladiator (Draenor)",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -8326,7 +8178,6 @@ NS.RegisterNamedMob(84032, {
     summary = [=[
         Shattered Hand Gladiators are orcs found at Bladefist Hold in the Spires of Arak during The Avatar of Terokk. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169484,
@@ -8349,7 +8200,7 @@ NS.RegisterNamedMob(84032, {
 -- === END: 84032 ===
 
 -- === ENTRY: 83706 ===
--- generated: 9cacac636769
+-- generated: c5f549446bb8
 NS.RegisterNamedMob(83706, {
     name = "Shattered Hand Harvester",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -8364,7 +8215,6 @@ NS.RegisterNamedMob(83706, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Harvesters are orcs found at the Harvesting Pits in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175022,
@@ -8423,7 +8273,7 @@ NS.RegisterNamedMob(83706, {
 -- === END: 83706 ===
 
 -- === ENTRY: 84086 ===
--- generated: 19fc0aaa469c
+-- generated: a6d402c09995
 NS.RegisterNamedMob(84086, {
     name = "Shattered Hand Reaper",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -8441,7 +8291,6 @@ NS.RegisterNamedMob(84086, {
     summary = [=[
         Shattered Hand Reapers are orcs found at Bladefist Hold in the Spires of Arak during The Avatar of Terokk. They drop no loot. Dead ones can also be found near The Ebon Hunter at the Forlorn Delta.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172635,
@@ -8459,7 +8308,7 @@ NS.RegisterNamedMob(84086, {
 -- === END: 84086 ===
 
 -- === ENTRY: 83749 ===
--- generated: 0dbfcfd038a9
+-- generated: 0c6881b428c8
 NS.RegisterNamedMob(83749, {
     name = "Shattered Hand Sightless",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -8474,7 +8323,6 @@ NS.RegisterNamedMob(83749, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Sightless are orcs found at the Harvesting Pits in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175014,
@@ -8533,7 +8381,7 @@ NS.RegisterNamedMob(83749, {
 -- === END: 83749 ===
 
 -- === ENTRY: 84087 ===
--- generated: bc573d90676e
+-- generated: d73cfec29e82
 NS.RegisterNamedMob(84087, {
     name = "Shattered Hand Slayer",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -8551,7 +8399,6 @@ NS.RegisterNamedMob(84087, {
     summary = [=[
         Shattered Hand Slayers are orcs found at Bladefist Hold in the Spires of Arak during The Avatar of Terokk. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172657,
@@ -8571,7 +8418,7 @@ NS.RegisterNamedMob(84087, {
 -- === END: 84087 ===
 
 -- === ENTRY: 82632 ===
--- generated: 7575abf013ab
+-- generated: 7c6b76ce2a50
 NS.RegisterNamedMob(82632, {
     name = "Spineslicer",
     subtitle = "Ravager",
@@ -8585,7 +8432,6 @@ NS.RegisterNamedMob(82632, {
         { "Status", "Killable" },
     },
     summary = [=[Spineslicer is a ravager located at the Bloodmane Valley in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173267,
@@ -8615,7 +8461,7 @@ NS.RegisterNamedMob(82632, {
 -- === END: 82632 ===
 
 -- === ENTRY: 83990 ===
--- generated: 54082329e20a
+-- generated: 24ec946df5db
 NS.RegisterNamedMob(83990, {
     name = "Solar Magnifier",
     subtitle = "Apexis guardian",
@@ -8629,7 +8475,6 @@ NS.RegisterNamedMob(83990, {
         { "Status", "Killable" },
     },
     summary = [=[Solar Magnifier is an Apexis guardian located in alternate Skettis in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169108,
@@ -8670,7 +8515,7 @@ NS.RegisterNamedMob(83990, {
 -- === END: 83990 ===
 
 -- === ENTRY: 82805 ===
--- generated: bf14ffa6061b
+-- generated: 808b5d702f81
 NS.RegisterNamedMob(82805, {
     name = "Smoldering Ancient",
     subtitle = "Draenor ancient",
@@ -8684,7 +8529,6 @@ NS.RegisterNamedMob(82805, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldering Ancients are Draenor ancients located at Veil Zekk in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175347,
@@ -8733,7 +8577,7 @@ NS.RegisterNamedMob(88079, {
 -- === END: 88079 ===
 
 -- === ENTRY: 90404 ===
--- generated: 7e24f9463132
+-- generated: 82ce7dc03296
 NS.RegisterNamedMob(90404, {
     name = "Koros Soulsplinter",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -8751,7 +8595,6 @@ NS.RegisterNamedMob(90404, {
     summary = [=[
         Koros Soulsplinter is an orc located at the Pillars of Fate in Spires of Arak. A reclusive hermit, he preferred to spend his time out of sight of the living, preferring communing with the dead over his living brethren.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171886,
@@ -8788,7 +8631,7 @@ NS.RegisterNamedMob(90404, {
 -- === END: 90404 ===
 
 -- === ENTRY: 82265 ===
--- generated: 423a139fe6ce
+-- generated: 4246b8034c3b
 NS.RegisterNamedMob(82265, {
     name = "Spore Shambler",
     subtitle = "Bog beast",
@@ -8804,7 +8647,6 @@ NS.RegisterNamedMob(82265, {
     summary = [=[
         Spore Shamblers are bog beasts found on the southernmost point of alternate Draenor. They wander the area around Jiasska the Sporegorger, and Mutafen at the coast of The South Sea in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173285,
@@ -8822,7 +8664,7 @@ NS.RegisterNamedMob(82265, {
 -- === END: 82265 ===
 
 -- === ENTRY: 80637 ===
--- generated: 5e0d17f8b970
+-- generated: 2f8d7a66adcf
 NS.RegisterNamedMob(80637, {
     name = "Spiteful Animate",
     subtitle = "Ooze",
@@ -8836,7 +8678,6 @@ NS.RegisterNamedMob(80637, {
         { "Status", "Killable" },
     },
     summary = [=[Spiteful Animates are oozes located in the Sethekk Hollow in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166463,
@@ -8880,7 +8721,7 @@ NS.RegisterNamedMob(82055, {
 -- === END: 82055 ===
 
 -- === ENTRY: 81138 ===
--- generated: f6418086ec3d
+-- generated: 11b12ebaef8c
 NS.RegisterNamedMob(81138, {
     name = "Spore Drifter",
     subtitle = "Sporebat",
@@ -8894,7 +8735,6 @@ NS.RegisterNamedMob(81138, {
         { "Status", "Killable" },
     },
     summary = [=[Spore Drifters are spore bats located in the Sporemist Shallows in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172652,
@@ -8914,7 +8754,7 @@ NS.RegisterNamedMob(81138, {
 -- === END: 81138 ===
 
 -- === ENTRY: 84467 ===
--- generated: 5e8b5fe5ec75
+-- generated: 3902cacdaad4
 NS.RegisterNamedMob(84467, {
     name = "Skyreach Tempest-Keeper",
     subtitle = "High arakkoa · Adherents of Rukhmar",
@@ -8930,7 +8770,6 @@ NS.RegisterNamedMob(84467, {
         { "Status", "Killable" },
     },
     summary = [=[Skyreach Tempest-Keepers are high arakkoa located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158459,
@@ -8975,7 +8814,7 @@ NS.RegisterNamedMob(84467, {
 -- === END: 84467 ===
 
 -- === ENTRY: 82147 ===
--- generated: fabd418eb48c
+-- generated: d8195e5b0b5a
 NS.RegisterNamedMob(82147, {
     name = "Smithy",
     subtitle = "Human",
@@ -8989,7 +8828,6 @@ NS.RegisterNamedMob(82147, {
         { "Status", "Killable" },
     },
     summary = [=[Smithy is a human ghost located at Admiral Taylor's Garrison in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174566,
@@ -9047,7 +8885,7 @@ NS.RegisterNamedMob(83896, {
 -- === END: 83896 ===
 
 -- === ENTRY: 84303 ===
--- generated: 5ceacc4d2cef
+-- generated: 5837a8ea809e
 NS.RegisterNamedMob(84303, {
     name = "Skyreach Dreadtalon",
     subtitle = "High arakkoa · Adherents of Rukhmar",
@@ -9063,7 +8901,6 @@ NS.RegisterNamedMob(84303, {
         { "Status", "Killable" },
     },
     summary = [=[Skyreach Dreadtalons are high arakkoa located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158099,
@@ -9113,7 +8950,7 @@ NS.RegisterNamedMob(84303, {
 -- === END: 84303 ===
 
 -- === ENTRY: 82314 ===
--- generated: 29af1c473549
+-- generated: 6aabe2bfa01c
 NS.RegisterNamedMob(82314, {
     name = "Soulscythe",
     subtitle = "Bone wraith",
@@ -9129,7 +8966,6 @@ NS.RegisterNamedMob(82314, {
     summary = [=[
         Soulscythe is a bone wraith that appears on Admiral Taylor's Farm in Spires of Arak. It is created by the traitor Ephial by fusing together the bodies of Admiral Taylor and several of his dead soldiers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52080,
@@ -9167,7 +9003,7 @@ NS.RegisterNamedMob(82314, {
 -- === END: 82314 ===
 
 -- === ENTRY: 91489 ===
--- generated: 5cef955d6da6
+-- generated: c858eda31a9c
 NS.RegisterNamedMob(91489, {
     name = "Spore-Addled Goblin",
     subtitle = "Goblin",
@@ -9183,7 +9019,6 @@ NS.RegisterNamedMob(91489, {
     summary = [=[
         Spore-Addled Goblin is a goblin located at Pinchwhistle Point in the Spires of Arak during Bringing the Bass (Horde).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173711,
@@ -9199,7 +9034,7 @@ NS.RegisterNamedMob(91489, {
 -- === END: 91489 ===
 
 -- === ENTRY: 85542 ===
--- generated: 5d99aefe5add
+-- generated: f43c1a4186e0
 NS.RegisterNamedMob(85542, {
     name = "Skyreach Labormaster",
     subtitle = "Arakkoa",
@@ -9213,7 +9048,6 @@ NS.RegisterNamedMob(85542, {
         { "Status", "Killable" },
     },
     summary = [=[Skyreach Labormasters are arakkoa found at alternate Skettis in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171432,
@@ -9250,7 +9084,7 @@ NS.RegisterNamedMob(85542, {
 -- === END: 85542 ===
 
 -- === ENTRY: 88078 ===
--- generated: d0552500d2fa
+-- generated: 65e7179716a1
 NS.RegisterNamedMob(88078, {
     name = "Skyreach Dawnbreaker",
     subtitle = "Arakkoa",
@@ -9267,7 +9101,6 @@ NS.RegisterNamedMob(88078, {
     summary = [=[
         Skyreach Dawnbreakers are arakkoa found at alternate Skettis in the Spires of Arak. Some of them have Solar Familiar companions. One of them can be found riding a Dread Raven.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158431,
@@ -9333,7 +9166,7 @@ NS.RegisterNamedMob(88078, {
 -- === END: 88078 ===
 
 -- === ENTRY: 86163 ===
--- generated: 8b807f3eb22b
+-- generated: 194cdfe3c0c0
 NS.RegisterNamedMob(86163, {
     name = "Skyreach Archaeologist",
     subtitle = "Arakkoa",
@@ -9349,7 +9182,6 @@ NS.RegisterNamedMob(86163, {
     summary = [=[
         Skyreach Archaeologists are two arakkoa found inside a cave at Lost Veil Anzu in the Spires of Arak. They will periodically extract energy from one of the Apexis Pylons in the room, after which they will use that energy to power up one of the nearby Forgotten Sentinels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158459,
@@ -9375,7 +9207,7 @@ NS.RegisterNamedMob(86163, {
 -- === END: 86163 ===
 
 -- === ENTRY: 85887 ===
--- generated: 02608f3267f7
+-- generated: eeec03cbdc7e
 NS.RegisterNamedMob(85887, {
     name = "Stored Projection",
     subtitle = "Arakkoa",
@@ -9390,7 +9222,6 @@ NS.RegisterNamedMob(85887, {
     summary = [=[
         Stored Projection is an arakkoa projection located in the Howling Crag in the Spires of Arak. Initially shielded, they can be made vulnerable through the use of Apexis Keystone (quest item).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chakram",
@@ -9473,7 +9304,7 @@ NS.RegisterNamedMob(88988, {
 -- === END: 88988 ===
 
 -- === ENTRY: 84775 ===
--- generated: 5799d52b0238
+-- generated: c5a0fdd9b568
 NS.RegisterNamedMob(84775, {
     name = "Tesska the Broken",
     subtitle = "Arakkoa",
@@ -9491,7 +9322,6 @@ NS.RegisterNamedMob(84775, {
 
         The first time killed, Tesska will drop Tesska's Cursed Talisman along with some Garrison Resources.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170187,
@@ -9529,7 +9359,7 @@ NS.RegisterNamedMob(84775, {
 -- === END: 84775 ===
 
 -- === ENTRY: 85520 ===
--- generated: 0dbe28bb6f4d
+-- generated: 35abec984587
 NS.RegisterNamedMob(85520, {
     name = "Swarmleaf",
     subtitle = "Draenor ancient",
@@ -9543,7 +9373,6 @@ NS.RegisterNamedMob(85520, {
         { "Status", "Killable" },
     },
     summary = [=[Swarmleaf is a Draenor ancient located in the Nest of the Ravenspeakers in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174997,
@@ -9569,7 +9398,7 @@ NS.RegisterNamedMob(85520, {
 -- === END: 85520 ===
 
 -- === ENTRY: 87815 ===
--- generated: 8c1b6420ab3b
+-- generated: 162f7ffa2abe
 NS.RegisterNamedMob(87815, {
     name = "Sun Powered Guardian",
     subtitle = "Apexis guardian",
@@ -9583,7 +9412,6 @@ NS.RegisterNamedMob(87815, {
         { "Status", "Killable" },
     },
     summary = [=[Sun Powered Guardians are Apexis guardians located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158644,
@@ -9683,7 +9511,7 @@ NS.RegisterNamedMob(83960, {
 -- === END: 83960 ===
 
 -- === ENTRY: 84807 ===
--- generated: 44b8501c84cf
+-- generated: 3c79e96483a5
 NS.RegisterNamedMob(84807, {
     name = "Durkath Steelmaw",
     subtitle = "Orc · Iron Horde, alternate Shattered Hand clan",
@@ -9698,7 +9526,6 @@ NS.RegisterNamedMob(84807, {
         { "Status", "Killable" },
     },
     summary = [=[Durkath Steelmaw is an orc located in Camp Thornscar in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bladed Crusher",
@@ -9727,7 +9554,7 @@ NS.RegisterNamedMob(84807, {
 -- === END: 84807 ===
 
 -- === ENTRY: 90071 ===
--- generated: 300119740816
+-- generated: e8d242ace37f
 NS.RegisterNamedMob(90071, {
     name = "Sun-Charged Eel",
     subtitle = "Eel",
@@ -9741,7 +9568,6 @@ NS.RegisterNamedMob(90071, {
         { "Status", "Killable" },
     },
     summary = [=[Sun-Charged Eel is an eel located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161640,
@@ -9755,7 +9581,7 @@ NS.RegisterNamedMob(90071, {
 -- === END: 90071 ===
 
 -- === ENTRY: 80694 ===
--- generated: f9412cd82a9b
+-- generated: 57a136dc9efd
 NS.RegisterNamedMob(80694, {
     name = "Stonescale",
     subtitle = "Raptor",
@@ -9769,7 +9595,6 @@ NS.RegisterNamedMob(80694, {
         { "Status", "Killable" },
     },
     summary = [=[Stonescale is a raptor found in Spires of Arak. Several Ravenspeaker Statues can be found nearby.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173175,
@@ -9789,7 +9614,7 @@ NS.RegisterNamedMob(80694, {
 -- === END: 80694 ===
 
 -- === ENTRY: 84805 ===
--- generated: d7dfb7cf710f
+-- generated: 94271c03ec24
 NS.RegisterNamedMob(84805, {
     name = "Stonespite",
     subtitle = "Basilisk",
@@ -9803,7 +9628,6 @@ NS.RegisterNamedMob(84805, {
         { "Status", "Killable" },
     },
     summary = [=[Stonespite is a basilisk located in Apexis Excavation in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174628,
@@ -9867,7 +9691,7 @@ NS.RegisterNamedMob(84836, {
 -- === END: 84836 ===
 
 -- === ENTRY: 84965 ===
--- generated: f1e3c7ff4a51
+-- generated: cf251dd0e0d7
 NS.RegisterNamedMob(84965, {
     name = "Sun Charged Guardian",
     subtitle = "Apexis guardian",
@@ -9881,7 +9705,6 @@ NS.RegisterNamedMob(84965, {
         { "Status", "Killable" },
     },
     summary = [=[Sun Charged Guardian is a Apexis guardians located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158638,
@@ -9916,7 +9739,7 @@ NS.RegisterNamedMob(84965, {
 -- === END: 84965 ===
 
 -- === ENTRY: 84905 ===
--- generated: 5c9d7ed30c1d
+-- generated: 289d58677015
 NS.RegisterNamedMob(84905, {
     name = "Stingtail Worker",
     subtitle = "Ravager wasp",
@@ -9932,7 +9755,6 @@ NS.RegisterNamedMob(84905, {
     summary = [=[
         Stingtail Workers are ravager wasps located in the Murkbog in the Spires of Arak. They are part of the Stingtail Nest vignette.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167119,
@@ -9970,7 +9792,7 @@ NS.RegisterNamedMob(87540, {
 -- === END: 87540 ===
 
 -- === ENTRY: 90408 ===
--- generated: 00c756cd73df
+-- generated: 16b08dcad013
 NS.RegisterNamedMob(90408, {
     name = "Lor Stonefist",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -9988,7 +9810,6 @@ NS.RegisterNamedMob(90408, {
     summary = [=[
         Lor Stonefist is an orc located at the Pillars of Fate in Spires of Arak. A warrior of the alternate Shadowmoon clan, she showed a particular affinity for the crystals native to the land. She studied the native crystals for ways to improve their potential abilities. Stonefist was a tall and imposing woman. Her brutish features belied her intelligence. She eventually killed Artificer Maatun after helping him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147108,
@@ -10060,7 +9881,7 @@ NS.RegisterNamedMob(84912, {
 -- === END: 84912 ===
 
 -- === ENTRY: 82726 ===
--- generated: 41fe90612a4f
+-- generated: ededf1282c30
 NS.RegisterNamedMob(82726, {
     name = "Surly Bogwallow",
     subtitle = "Boar",
@@ -10074,7 +9895,6 @@ NS.RegisterNamedMob(82726, {
         { "Status", "Killable" },
     },
     summary = [=[Surly Bogwallows are boars located at Murkbog in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -10126,7 +9946,7 @@ NS.RegisterNamedMob(83988, {
 -- === END: 83988 ===
 
 -- === ENTRY: 85532 ===
--- generated: 72ebebcdc951
+-- generated: 5ccbec5f314b
 NS.RegisterNamedMob(85532, {
     name = "Swarmleaf Drone",
     subtitle = "Ravager wasp",
@@ -10142,7 +9962,6 @@ NS.RegisterNamedMob(85532, {
     summary = [=[
         Swarmleaf Drones are ravager wasps found near Swarmleaf just north of the Bloodmane Valley in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167119,
@@ -10182,7 +10001,7 @@ NS.RegisterNamedMob(82230, {
 -- === END: 82230 ===
 
 -- === ENTRY: 85078 ===
--- generated: dc322588a82d
+-- generated: eea400e97304
 NS.RegisterNamedMob(85078, {
     name = "Voidreaver Urnae",
     subtitle = "Orc · Iron Horde, alternate Shadowmoon clan",
@@ -10197,7 +10016,6 @@ NS.RegisterNamedMob(85078, {
         { "Status", "Killable" },
     },
     summary = [=[Voidreaver Urnae is an orc located at the Pillars of Fate in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170757,
@@ -10246,7 +10064,7 @@ NS.RegisterNamedMob(85078, {
 -- === END: 85078 ===
 
 -- === ENTRY: 83834 ===
--- generated: 12e716d49901
+-- generated: b5eec9a913a2
 NS.RegisterNamedMob(83834, {
     name = "Gardul Venomshiv",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -10262,7 +10080,6 @@ NS.RegisterNamedMob(83834, {
         { "Status", "Killable" },
     },
     summary = [=[Gardul Venomshiv is an orc located at the Shattered Rise in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169186,
@@ -10303,7 +10120,7 @@ NS.RegisterNamedMob(83834, {
 -- === END: 83834 ===
 
 -- === ENTRY: 85429 ===
--- generated: 109a96302328
+-- generated: f62e5390fc42
 NS.RegisterNamedMob(85429, {
     name = "Varashian Vilefang",
     subtitle = "Hydra",
@@ -10320,7 +10137,6 @@ NS.RegisterNamedMob(85429, {
     summary = [=[
         Varashian Vilefangs are hydras located in the Writhing Mire in the Spires of Arak. Several of them are seen dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161577,
@@ -10359,7 +10175,7 @@ NS.RegisterNamedMob(85429, {
 -- === END: 85429 ===
 
 -- === ENTRY: 85898 ===
--- generated: 8b82628d24d4
+-- generated: 6e105647fb4f
 NS.RegisterNamedMob(85898, {
     name = "Vile Siphonmaster",
     subtitle = "Pale orc · Howling Crag pale",
@@ -10377,7 +10193,6 @@ NS.RegisterNamedMob(85898, {
     summary = [=[
         The Vile Siphonmaster is a pale orc located at the Howling Crag in Spires of Arak. He transforms into a dire orc Empowered Siphonmaster.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160376,
@@ -10452,7 +10267,7 @@ NS.RegisterNamedMob(85221, {
 -- === END: 85221 ===
 
 -- === ENTRY: 81933 ===
--- generated: 37231b13595c
+-- generated: 21a42a352c9c
 NS.RegisterNamedMob(81933, {
     name = "Sol-Shaper Veoryx",
     subtitle = "Arakkoa",
@@ -10466,7 +10281,6 @@ NS.RegisterNamedMob(81933, {
         { "Status", "Killable" },
     },
     summary = [=[Sol-Shaper Veoryx is an arakkoa found in the Apexis Excavation in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171503,
@@ -10511,7 +10325,7 @@ NS.RegisterNamedMob(81933, {
 -- === END: 81933 ===
 
 -- === ENTRY: 82646 ===
--- generated: 6d999b3f4acb
+-- generated: 7ba1a7baf723
 NS.RegisterNamedMob(82646, {
     name = "Venombarb",
     subtitle = "Rylak",
@@ -10525,7 +10339,6 @@ NS.RegisterNamedMob(82646, {
         { "Status", "Killable" },
     },
     summary = [=[Venombarb is an elite rylak located in the Howling Crag in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172768,
@@ -10557,7 +10370,7 @@ NS.RegisterNamedMob(82646, {
 -- === END: 82646 ===
 
 -- === ENTRY: 84962 ===
--- generated: 15a9aa42e4bd
+-- generated: 69e26ebec514
 NS.RegisterNamedMob(84962, {
     name = "Sol-Shaper Valarik",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -10574,7 +10387,6 @@ NS.RegisterNamedMob(84962, {
     summary = [=[
         Sol-Shaper Valarik is an arakkoa located in the Apexis Chamber at the Bloodmane Valley in Spires of Arak. He is the author of the Adherent Note.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175410,
@@ -10607,7 +10419,7 @@ NS.RegisterNamedMob(84962, {
 -- === END: 84962 ===
 
 -- === ENTRY: 82027 ===
--- generated: ab9ad6c1ae4c
+-- generated: 0e8e65cd3abc
 NS.RegisterNamedMob(82027, {
     name = "Tormented Villager",
     subtitle = "Human",
@@ -10621,7 +10433,6 @@ NS.RegisterNamedMob(82027, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Villagers are human ghosts located at Admiral Taylor's Garrison in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -10668,7 +10479,7 @@ NS.RegisterNamedMob(82027, {
 -- === END: 82027 ===
 
 -- === ENTRY: 85453 ===
--- generated: 4ac45939c5e0
+-- generated: 34a00e32660c
 NS.RegisterNamedMob(85453, {
     name = "Thornscar Ravager",
     subtitle = "Ravager · alternate Shattered Hand clan, Iron Horde",
@@ -10685,7 +10496,6 @@ NS.RegisterNamedMob(85453, {
     summary = [=[
         Thornscar Ravagers are ravagers located in Camp Thornscar in the Spires of Arak. They are ridden by Shattered Hand Flayers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162951,
@@ -10706,7 +10516,7 @@ NS.RegisterNamedMob(85453, {
 -- === END: 85453 ===
 
 -- === ENTRY: 80509 ===
--- generated: f5ae1a60b9e3
+-- generated: 6250d773e485
 NS.RegisterNamedMob(80509, {
     name = "Malrok Thornscar",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -10722,7 +10532,6 @@ NS.RegisterNamedMob(80509, {
         { "Status", "Killable" },
     },
     summary = [=[Malrok Thornscar is an orc located in Veil Akraz in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169622,
@@ -10769,7 +10578,7 @@ NS.RegisterNamedMob(80509, {
 -- === END: 80509 ===
 
 -- === ENTRY: 83740 ===
--- generated: f956a4cc11d0
+-- generated: f7c54c7233a5
 NS.RegisterNamedMob(83740, {
     name = "Toxicfang Rylak",
     subtitle = "Rylak",
@@ -10783,7 +10592,6 @@ NS.RegisterNamedMob(83740, {
         { "Status", "Killable" },
     },
     summary = [=[Toxicfang Rylaks are rylaks located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163337,
@@ -10797,7 +10605,7 @@ NS.RegisterNamedMob(83740, {
 -- === END: 83740 ===
 
 -- === ENTRY: 82050 ===
--- generated: 4c775b00ffdd
+-- generated: 8a42b0a9107b
 NS.RegisterNamedMob(82050, {
     name = "Varasha",
     subtitle = "Hydra",
@@ -10816,7 +10624,6 @@ NS.RegisterNamedMob(82050, {
 
         After Varasha is slain, the egg can be looted to obtain a Hydraling.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163991,
@@ -10880,7 +10687,7 @@ NS.RegisterNamedMob(85050, {
 -- === END: 85050 ===
 
 -- === ENTRY: 85894 ===
--- generated: 6853d1597c49
+-- generated: 0fab18523180
 NS.RegisterNamedMob(85894, {
     name = "Twisted Bilecaster",
     subtitle = "Pale orc",
@@ -10894,7 +10701,6 @@ NS.RegisterNamedMob(85894, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Bilecasters are pale orcs located in the Howling Crag in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160376,
@@ -10949,7 +10755,7 @@ NS.RegisterNamedMob(88462, {
 -- === END: 88462 ===
 
 -- === ENTRY: 85026 ===
--- generated: d9be0eea735c
+-- generated: 9a47ddd57247
 NS.RegisterNamedMob(85026, {
     name = "Soul-Twister Torek",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -10964,7 +10770,6 @@ NS.RegisterNamedMob(85026, {
         { "Status", "Killable" },
     },
     summary = [=[Soul-Twister Torek is an orc located at the Pillars of Fate in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170813,
@@ -11003,7 +10808,7 @@ NS.RegisterNamedMob(85026, {
 -- === END: 85026 ===
 
 -- === ENTRY: 89125 ===
--- generated: 8b23bd399c56
+-- generated: a2dfee08b0b1
 NS.RegisterNamedMob(89125, {
     name = "Vigilant Dreadtalon",
     subtitle = "Arakkoa",
@@ -11019,7 +10824,6 @@ NS.RegisterNamedMob(89125, {
     summary = [=[
         Vigilant Dreadtalons are arakkoa found inside and in front of a cave at Lost Veil Anzu in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165328,
@@ -11047,7 +10851,7 @@ NS.RegisterNamedMob(89125, {
 -- === END: 89125 ===
 
 -- === ENTRY: 88643 ===
--- generated: 26761c884caf
+-- generated: 1f14120823ac
 NS.RegisterNamedMob(88643, {
     name = "Viletongue Rylak",
     subtitle = "Rylak",
@@ -11061,7 +10865,6 @@ NS.RegisterNamedMob(88643, {
         { "Status", "Killable" },
     },
     summary = [=[Viletongue Rylaks are rylaks located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163338,
@@ -11080,7 +10883,7 @@ NS.RegisterNamedMob(88643, {
 -- === END: 88643 ===
 
 -- === ENTRY: 85303 ===
--- generated: df076414b5a2
+-- generated: 0dc9e4e87a3e
 NS.RegisterNamedMob(85303, {
     name = "Void Spawn (Spires of Arak)",
     subtitle = "Voidwalker",
@@ -11096,7 +10899,6 @@ NS.RegisterNamedMob(85303, {
     summary = [=[
         Void Spawns are voidwalkers located in the Twisting Nether phase of the Pillars of Fate in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170111,
@@ -11143,7 +10945,7 @@ NS.RegisterNamedMob(86550, {
 -- === END: 86550 ===
 
 -- === ENTRY: 85304 ===
--- generated: 59f7c83bd341
+-- generated: ed642aa6344e
 NS.RegisterNamedMob(85304, {
     name = "Void Beast (Spires of Arak)",
     subtitle = "Void hound",
@@ -11157,7 +10959,6 @@ NS.RegisterNamedMob(85304, {
         { "Status", "Killable" },
     },
     summary = [=[Void Beasts are void hounds located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170889,
@@ -11180,7 +10981,7 @@ NS.RegisterNamedMob(85304, {
 -- === END: 85304 ===
 
 -- === ENTRY: 84865 ===
--- generated: 1bef63d58c07
+-- generated: b87b3f4c4d24
 NS.RegisterNamedMob(84865, {
     name = "Widow Wasp",
     subtitle = "Ravager wasp",
@@ -11195,7 +10996,6 @@ NS.RegisterNamedMob(84865, {
         { "Status", "Killable" },
     },
     summary = [=[Widow Wasps are ravager wasps located in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sting",
@@ -11253,7 +11053,7 @@ NS.RegisterNamedMob(82886, {
 -- === END: 82886 ===
 
 -- === ENTRY: 81524 ===
--- generated: 4d9a46972441
+-- generated: 95f74496de49
 NS.RegisterNamedMob(81524, {
     name = "Volatile Sludge",
     subtitle = "Ooze",
@@ -11266,7 +11066,6 @@ NS.RegisterNamedMob(81524, {
         { "Location", "Pinchwhistle Point, Spires of Arak" },
     },
     summary = [=[Volatile Sludges are oozes found in the Pinchwhistle Point in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173280,
@@ -11286,7 +11085,7 @@ NS.RegisterNamedMob(81524, {
 -- === END: 81524 ===
 
 -- === ENTRY: 85082 ===
--- generated: 1da886b7c769
+-- generated: 9abf9fa19fd5
 NS.RegisterNamedMob(85082, {
     name = "Void Alpha",
     subtitle = "Void wolf",
@@ -11300,7 +11099,6 @@ NS.RegisterNamedMob(85082, {
         { "Status", "Killable" },
     },
     summary = [=[Void Alphas are void wolves located in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150428,
@@ -11354,7 +11152,7 @@ NS.RegisterNamedMob(85052, {
 -- === END: 85052 ===
 
 -- === ENTRY: 86455 ===
--- generated: 1c3dce55d3d2
+-- generated: be420c14f276
 NS.RegisterNamedMob(86455, {
     name = "Brood Mother Xylax",
     subtitle = "Ravager",
@@ -11368,7 +11166,6 @@ NS.RegisterNamedMob(86455, {
         { "Status", "Killable" },
     },
     summary = [=[Brood Mother Xylax is a ravager located under the Bladefist Hold in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172729,
@@ -11425,7 +11222,7 @@ NS.RegisterNamedMob(85316, {
 -- === END: 85316 ===
 
 -- === ENTRY: 85392 ===
--- generated: fbcd6e4a2093
+-- generated: d4fe9580da1f
 NS.RegisterNamedMob(85392, {
     name = "Void Horror (Spires of Arak)",
     subtitle = "Voidwalker",
@@ -11439,7 +11236,6 @@ NS.RegisterNamedMob(85392, {
         { "Status", "Killable" },
     },
     summary = [=[Void Horrors are voidwalkers located in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171343,
@@ -11469,7 +11265,7 @@ NS.RegisterNamedMob(85392, {
 -- === END: 85392 ===
 
 -- === ENTRY: 88677 ===
--- generated: e3dee04cf320
+-- generated: a96a9e54bb12
 NS.RegisterNamedMob(88677, {
     name = "Whitebreast Diver",
     subtitle = "Kaliri",
@@ -11483,7 +11279,6 @@ NS.RegisterNamedMob(88677, {
         { "Status", "Killable" },
     },
     summary = [=[Whitebreast Divers are kaliri found at various areas in the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158498,

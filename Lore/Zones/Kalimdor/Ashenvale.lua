@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 3765 ===
--- generated: 9e5a6438d946
+-- generated: fe649ac72c4a
 NS.RegisterNamedMob(3765, {
     name = "Bleakheart Satyr",
     subtitle = "Satyr · Bleakheart",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(3765, {
         { "Status", "Killable" },
     },
     summary = [=[Bleakheart Satyrs are satyrs found in Satyrnaar in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -42,7 +41,7 @@ NS.RegisterNamedMob(3765, {
 -- === END: 3765 ===
 
 -- === ENTRY: 3917 ===
--- generated: 15dca98e811c
+-- generated: 0c1cf676a4f2
 NS.RegisterNamedMob(3917, {
     name = "Befouled Water Elemental",
     subtitle = "Water elemental",
@@ -58,7 +57,6 @@ NS.RegisterNamedMob(3917, {
     summary = [=[
         Befouled Water Elementals are water elementals found in Ashenvale. Mastok Wrilehiss wants them killed. Sentinel Velene Starstrike wanted their bracers collected for divination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6873,
@@ -86,7 +84,7 @@ NS.RegisterNamedMob(3917, {
 -- === END: 3917 ===
 
 -- === ENTRY: 3773 ===
--- generated: b75e120733b9
+-- generated: 82067b33515c
 NS.RegisterNamedMob(3773, {
     name = "Akkrilus",
     subtitle = "Doomguard · Burning Legion",
@@ -103,7 +101,6 @@ NS.RegisterNamedMob(3773, {
     summary = [=[
         Akkrilus is a rare mob doomguard found close to the northern entrance to Fire Scar Shrine in Ashenvale. He is on a 21-32 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -126,7 +123,7 @@ NS.RegisterNamedMob(3773, {
 -- === END: 3773 ===
 
 -- === ENTRY: 3815 ===
--- generated: 660f6bbe8a3f
+-- generated: e7390dc93edf
 NS.RegisterNamedMob(3815, {
     name = "Blink Dragon",
     subtitle = "Faerie Dragon",
@@ -142,7 +139,6 @@ NS.RegisterNamedMob(3815, {
     summary = [=[
         Blink Dragons are faerie dragons found at Raynewood Retreat and the Moonwell of Purity in Ashenvale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8611,
@@ -156,7 +152,7 @@ NS.RegisterNamedMob(3815, {
 -- === END: 3815 ===
 
 -- === ENTRY: 3987 ===
--- generated: 8e5cd918dcfd
+-- generated: 78493a3c90c0
 NS.RegisterNamedMob(3987, {
     name = "Dal Bloodclaw",
     subtitle = "Furbolg · Thistlefur tribe",
@@ -173,7 +169,6 @@ NS.RegisterNamedMob(3987, {
     summary = [=[
         Dal Bloodclaw is a Thistlefur furbolg found in Thistlefur Hold in Ashenvale. Before the Cataclysm, he was wandering around Thistlefur Village, and Raene Wolfrunner wanted his skull.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21049,
@@ -243,7 +238,7 @@ NS.RegisterNamedMob(33394, {
 -- === END: 33394 ===
 
 -- === ENTRY: 3932 ===
--- generated: a22fab7a88c7
+-- generated: c6019a9dcf83
 NS.RegisterNamedMob(3932, {
     name = "Bloodtooth Guard",
     subtitle = "Furbolg · Bloodtooth tribe",
@@ -258,7 +253,6 @@ NS.RegisterNamedMob(3932, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodtooth Guards are furbolgs found in Bloodtooth Camp in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78842,
@@ -281,7 +275,7 @@ NS.RegisterNamedMob(3932, {
 -- === END: 3932 ===
 
 -- === ENTRY: 3767 ===
--- generated: 7a96ee0efaf4
+-- generated: 092206ba20f5
 NS.RegisterNamedMob(3767, {
     name = "Bleakheart Trickster",
     subtitle = "Satyr · Bleakheart",
@@ -296,7 +290,6 @@ NS.RegisterNamedMob(3767, {
         { "Status", "Killable" },
     },
     summary = [=[Bleakheart Tricksters are satyrs that can be found in Satyrnaar in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77457,
@@ -319,7 +312,7 @@ NS.RegisterNamedMob(3767, {
 -- === END: 3767 ===
 
 -- === ENTRY: 34499 ===
--- generated: ad68008ae84e
+-- generated: aa3c8f7e6ff4
 NS.RegisterNamedMob(34499, {
     name = "Oso Bramblescar",
     subtitle = "Night elf · Druids of the Claw",
@@ -336,7 +329,6 @@ NS.RegisterNamedMob(34499, {
     summary = [=[
         Oso Bramblescar is a night elf in bear form located at the Shady Nook in Ashenvale. He guards the Iron Pommel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87185,
@@ -360,7 +352,7 @@ NS.RegisterNamedMob(34499, {
 -- === END: 34499 ===
 
 -- === ENTRY: 3770 ===
--- generated: 1ae123da902b
+-- generated: d31362f6ae13
 NS.RegisterNamedMob(3770, {
     name = "Bleakheart Shadowstalker",
     subtitle = "Satyr · Bleakheart",
@@ -375,7 +367,6 @@ NS.RegisterNamedMob(3770, {
         { "Status", "Killable" },
     },
     summary = [=[Bleakheart Shadowstalkers are satyrs found in Satyrnaar in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -470,7 +461,7 @@ NS.RegisterNamedMob(33444, {
 -- === END: 33444 ===
 
 -- === ENTRY: 3771 ===
--- generated: c3976a55cb45
+-- generated: 3edc9a1e5d8e
 NS.RegisterNamedMob(3771, {
     name = "Bleakheart Hellcaller",
     subtitle = "Satyr · Bleakheart",
@@ -489,7 +480,6 @@ NS.RegisterNamedMob(3771, {
 
         During the Burning Legion's third invasion, they were rallied by Rethazar the Fallen and fought by the druids sent from the Dreamgrove.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -533,7 +523,7 @@ NS.RegisterNamedMob(3771, {
 -- === END: 3771 ===
 
 -- === ENTRY: 3696 ===
--- generated: aced4f21bdbb
+-- generated: 83ee82a9c911
 NS.RegisterNamedMob(3696, {
     name = "Ran Bloodtooth",
     subtitle = "Furbolg · Bloodtooth tribe",
@@ -550,7 +540,6 @@ NS.RegisterNamedMob(3696, {
     summary = [=[
         Ran Bloodtooth is a furbolg found in Bloodtooth Camp in Ashenvale. He is the king of all furbolg in Ashenvale. Krolg near Mystral Lake wants Ran killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78841,
@@ -617,7 +606,7 @@ NS.RegisterNamedMob("ashenvale_assailant", {
 -- === END: ashenvale_assailant ===
 
 -- === ENTRY: 3809 ===
--- generated: f82cd50f9d47
+-- generated: ae51a6f32fa9
 NS.RegisterNamedMob(3809, {
     name = "Ashenvale Bear",
     subtitle = "Brown bear",
@@ -631,7 +620,6 @@ NS.RegisterNamedMob(3809, {
         { "Status", "Killable" },
     },
     summary = [=[Ashenvale Bears are brown bears found in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84867,
@@ -651,7 +639,7 @@ NS.RegisterNamedMob(3809, {
 -- === END: 3809 ===
 
 -- === ENTRY: 10641 ===
--- generated: 5f37a8c0c48d
+-- generated: 95da01905eb8
 NS.RegisterNamedMob(10641, {
     name = "Branch Snapper",
     subtitle = "Bog beast",
@@ -665,7 +653,6 @@ NS.RegisterNamedMob(10641, {
         { "Status", "Killable" },
     },
     summary = [=[Branch Snapper is a rare bog beast patrolling the roads west of Thunder Peak in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78808,
@@ -679,7 +666,7 @@ NS.RegisterNamedMob(10641, {
 -- === END: 10641 ===
 
 -- === ENTRY: 3812 ===
--- generated: 370516f24feb
+-- generated: b2f630a122ba
 NS.RegisterNamedMob(3812, {
     name = "Clattering Crawler",
     subtitle = "Crab",
@@ -697,7 +684,6 @@ NS.RegisterNamedMob(3812, {
 
         Tyrande Whisperwind killed several of them on her way to reclaim Darkshore during the Fourth War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78744,
@@ -711,7 +697,7 @@ NS.RegisterNamedMob(3812, {
 -- === END: 3812 ===
 
 -- === ENTRY: 10642 ===
--- generated: 0ffc01e67a9d
+-- generated: dc97b33517a1
 NS.RegisterNamedMob(10642, {
     name = "Eck'alom",
     subtitle = "Water elemental",
@@ -727,7 +713,6 @@ NS.RegisterNamedMob(10642, {
     summary = [=[
         Eck'alom is a rare water elemental found in or around Mystral Lake in Ashenvale. It is on a 21-32 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6873,
@@ -778,7 +763,7 @@ NS.RegisterNamedMob(34609, {
 -- === END: 34609 ===
 
 -- === ENTRY: 3818 ===
--- generated: 0985685cb8bb
+-- generated: 10dc1ec29538
 NS.RegisterNamedMob(3818, {
     name = "Elder Shadowhorn Stag",
     subtitle = "Stag",
@@ -792,7 +777,6 @@ NS.RegisterNamedMob(3818, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Shadowhorn Stags are stags found in the central Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6922,
@@ -820,7 +804,7 @@ NS.RegisterNamedMob(3818, {
 -- === END: 3818 ===
 
 -- === ENTRY: 6072 ===
--- generated: fb7c430d7388
+-- generated: c3d3aeee165d
 NS.RegisterNamedMob(6072, {
     name = "Diathorus the Seeker",
     subtitle = "Nathrezim · Burning Legion",
@@ -844,7 +828,6 @@ NS.RegisterNamedMob(6072, {
 
         He appears in the Revendreth during The Nathrezim initially hidden as a Suspicious Dredger.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37624,
@@ -901,7 +884,7 @@ NS.RegisterNamedMob(6072, {
 -- === END: 6072 ===
 
 -- === ENTRY: 3940 ===
--- generated: 6a81a24a7fe0
+-- generated: cc35451a9878
 NS.RegisterNamedMob(3940, {
     name = "Taneel Darkwood",
     subtitle = "Named Creature",
@@ -915,7 +898,6 @@ NS.RegisterNamedMob(3940, {
     summary = [=[
         Taneel Darkwood is a night elf ghost found in the Dor'Danil Barrow Den in Ashenvale. Kayneth Stillwind and Gaivan Shadewalker would like Taneel to be put to rest because he turned insane by the taint of the Forest Heart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13860,
@@ -942,7 +924,7 @@ NS.RegisterNamedMob(3940, {
 -- === END: 3940 ===
 
 -- === ENTRY: 3834 ===
--- generated: bf674d00de57
+-- generated: 45ca05ad5292
 NS.RegisterNamedMob(3834, {
     name = "Crazed Ancient",
     subtitle = "Treant",
@@ -958,7 +940,6 @@ NS.RegisterNamedMob(3834, {
     summary = [=[
         Crazed Ancients are treants located in the Howling Vale and near the road that leads into Felwood from Ashenvale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6909,
@@ -979,7 +960,7 @@ NS.RegisterNamedMob(3834, {
 -- === END: 3834 ===
 
 -- === ENTRY: 12474 ===
--- generated: e3af0ffa2774
+-- generated: 801601353da4
 NS.RegisterNamedMob(12474, {
     name = "Emeraldon Boughguard",
     subtitle = "Green dragonspawn · Emerald Nightmare",
@@ -994,7 +975,6 @@ NS.RegisterNamedMob(12474, {
         { "Status", "Killable" },
     },
     summary = [=[Emeraldon Boughguards are green dragonspawn found guarding Bough Shadow in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -1028,7 +1008,7 @@ NS.RegisterNamedMob(12474, {
 -- === END: 12474 ===
 
 -- === ENTRY: 12498 ===
--- generated: 61ea84e1846e
+-- generated: 3cdc107b5b7e
 NS.RegisterNamedMob(12498, {
     name = "Dreamstalker",
     subtitle = "Green drake · Emerald Nightmare",
@@ -1045,7 +1025,6 @@ NS.RegisterNamedMob(12498, {
     summary = [=[
         Dreamstalker is a green drake who sits at the foot of the portal in Bough Shadow in Ashenvale. It is said that this portal leads to the Emerald Dream. Aiding him in guarding the portal is the ever-patrolling Phantim, and an assortment of dragonkin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrosive Acid Breath",
@@ -1064,7 +1043,7 @@ NS.RegisterNamedMob(12498, {
 -- === END: 12498 ===
 
 -- === ENTRY: 3942 ===
--- generated: 41d16cf4feb7
+-- generated: a271e1894186
 NS.RegisterNamedMob(3942, {
     name = "Mavoris Cloudsbreak",
     subtitle = "Night elf",
@@ -1080,7 +1059,6 @@ NS.RegisterNamedMob(3942, {
     summary = [=[
         Mavoris Cloudsbreak is a night elf ghost found in the Dor'Danil Barrow Den in Ashenvale. Kayneth Stillwind and Gaivan Shadewalker would like Mavoris to be put to rest because he turned insane by the taint of the Forest Heart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -1115,7 +1093,7 @@ NS.RegisterNamedMob(3942, {
 -- === END: 3942 ===
 
 -- === ENTRY: 3810 ===
--- generated: f96f7cbe6248
+-- generated: de77e5f16cbc
 NS.RegisterNamedMob(3810, {
     name = "Elder Ashenvale Bear",
     subtitle = "Bear",
@@ -1129,7 +1107,6 @@ NS.RegisterNamedMob(3810, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Ashenvale Bears are brown bears found in central Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84867,
@@ -1145,7 +1122,7 @@ NS.RegisterNamedMob(3810, {
 -- === END: 3810 ===
 
 -- === ENTRY: 26116 ===
--- generated: 008a77324b82
+-- generated: 09ac43f0246a
 NS.RegisterNamedMob(26116, {
     name = "Frostwave Lieutenant",
     subtitle = "Water elemental",
@@ -1161,7 +1138,6 @@ NS.RegisterNamedMob(26116, {
     summary = [=[
         The Frostwave Lieutenant is a water elemental summoned by touching an Ice Stone in Zoram Strand in Ashenvale during the Midsummer Fire Festival. As a water elemental, it is intrinsically immune to spells in the frost school.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122,
@@ -1188,7 +1164,7 @@ NS.RegisterNamedMob(26116, {
 -- === END: 26116 ===
 
 -- === ENTRY: 3743 ===
--- generated: f276326f113e
+-- generated: df7e35017d27
 NS.RegisterNamedMob(3743, {
     name = "Foulweald Warrior",
     subtitle = "Furbolg",
@@ -1202,7 +1178,6 @@ NS.RegisterNamedMob(3743, {
         { "Status", "Killable" },
     },
     summary = [=[Foulweald Warriors are furbolgs of the Foulweald tribe found at Greenpaw Village in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6816,
@@ -1248,7 +1223,7 @@ NS.RegisterNamedMob(12921, {
 -- === END: 12921 ===
 
 -- === ENTRY: 3774 ===
--- generated: b60af791a92b
+-- generated: 08317f25084d
 NS.RegisterNamedMob(3774, {
     name = "Felslayer",
     subtitle = "Felhound · Burning Legion",
@@ -1263,7 +1238,6 @@ NS.RegisterNamedMob(3774, {
         { "Status", "Killable" },
     },
     summary = [=[Felslayers are felhounds that can be found around the Fire Scar Shrine in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13321,
@@ -1304,7 +1278,7 @@ NS.RegisterNamedMob(3745, {
 -- === END: 3745 ===
 
 -- === ENTRY: 12476 ===
--- generated: c7402d0623c1
+-- generated: 6c486067c668
 NS.RegisterNamedMob(12476, {
     name = "Emeraldon Oracle",
     subtitle = "Green dragonspawn · Emerald Nightmare",
@@ -1319,7 +1293,6 @@ NS.RegisterNamedMob(12476, {
         { "Status", "Killable" },
     },
     summary = [=[Emeraldon Oracles are green dragonspawn found guarding Bough Shadow in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9591,
@@ -1354,7 +1327,7 @@ NS.RegisterNamedMob(12476, {
 -- === END: 12476 ===
 
 -- === ENTRY: 3825 ===
--- generated: 0d6be14ad496
+-- generated: 6b3f9ee7c05c
 NS.RegisterNamedMob(3825, {
     name = "Ghostpaw Alpha",
     subtitle = "Wolf",
@@ -1368,7 +1341,6 @@ NS.RegisterNamedMob(3825, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostpaw Alphas are wolves found in southern Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78837,
@@ -1387,7 +1359,7 @@ NS.RegisterNamedMob(3825, {
 -- === END: 3825 ===
 
 -- === ENTRY: 3758 ===
--- generated: cbfdbc20eec7
+-- generated: 4efa948dc216
 NS.RegisterNamedMob(3758, {
     name = "Felmusk Satyr",
     subtitle = "Satyr · Felmusk",
@@ -1402,7 +1374,6 @@ NS.RegisterNamedMob(3758, {
         { "Status", "Killable" },
     },
     summary = [=[Felmusk Satyrs are Felmusk satyrs that can be found in Night Run in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1440,7 +1411,7 @@ NS.RegisterNamedMob(3758, {
 -- === END: 3758 ===
 
 -- === ENTRY: 4619 ===
--- generated: d26ef9e82bd5
+-- generated: 5f315ee7e015
 NS.RegisterNamedMob(4619, {
     name = "Geltharis",
     subtitle = "Satyr · Xavian",
@@ -1457,7 +1428,6 @@ NS.RegisterNamedMob(4619, {
     summary = [=[
         Geltharis is a satyr located in Ashenvale. Illiyana wants the return of the branch that Geltharis possesses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7098,
@@ -1490,7 +1460,7 @@ NS.RegisterNamedMob(4619, {
 -- === END: 4619 ===
 
 -- === ENTRY: 3762 ===
--- generated: 19a455fc704f
+-- generated: 4da5dea75d4a
 NS.RegisterNamedMob(3762, {
     name = "Felmusk Felsworn",
     subtitle = "Satyr · Felmusk",
@@ -1505,7 +1475,6 @@ NS.RegisterNamedMob(3762, {
         { "Status", "Killable" },
     },
     summary = [=[Felmusk Felsworns are Felmusk satyrs that can be found in Night Run in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1548,7 +1517,7 @@ NS.RegisterNamedMob(3762, {
 -- === END: 3762 ===
 
 -- === ENTRY: 3759 ===
--- generated: 954c7c81d508
+-- generated: e31cb73255ac
 NS.RegisterNamedMob(3759, {
     name = "Felmusk Rogue",
     subtitle = "Satyr · Felmusk",
@@ -1563,7 +1532,6 @@ NS.RegisterNamedMob(3759, {
         { "Status", "Killable" },
     },
     summary = [=[Felmusk Rogues are Felmusk satyrs that can be found in Night Run in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1601,7 +1569,7 @@ NS.RegisterNamedMob(3759, {
 -- === END: 3759 ===
 
 -- === ENTRY: 3824 ===
--- generated: 109d0b9d5103
+-- generated: 1e81c3480b58
 NS.RegisterNamedMob(3824, {
     name = "Ghostpaw Howler",
     subtitle = "Wolf",
@@ -1615,7 +1583,6 @@ NS.RegisterNamedMob(3824, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostpaw Howlers are wolves found along the eastern side of Falfarren River in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3264,
@@ -1629,7 +1596,7 @@ NS.RegisterNamedMob(3824, {
 -- === END: 3824 ===
 
 -- === ENTRY: 3763 ===
--- generated: 7e5f60c44249
+-- generated: 7b1ddd7a4d8a
 NS.RegisterNamedMob(3763, {
     name = "Felmusk Shadowstalker",
     subtitle = "Satyr · Felmusk",
@@ -1644,7 +1611,6 @@ NS.RegisterNamedMob(3763, {
         { "Status", "Killable" },
     },
     summary = [=[Felmusk Shadowstalkers are Felmusk satyrs that can be found in Night Run in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1687,7 +1653,7 @@ NS.RegisterNamedMob(3763, {
 -- === END: 3763 ===
 
 -- === ENTRY: 3748 ===
--- generated: 248045e1c306
+-- generated: f99fae6e7ddf
 NS.RegisterNamedMob(3748, {
     name = "Foulweald Totemic",
     subtitle = "Furbolg · Foulweald tribe",
@@ -1703,7 +1669,6 @@ NS.RegisterNamedMob(3748, {
     summary = [=[
         Foulweald Totemics are members of the Foulweald tribe and can be found at Greenpaw Village in Ashenvale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrupted Intellect (Nature)",
@@ -1730,7 +1695,7 @@ NS.RegisterNamedMob(3748, {
 -- === END: 3748 ===
 
 -- === ENTRY: 12475 ===
--- generated: 641c6b010c3e
+-- generated: 08c950793bf5
 NS.RegisterNamedMob(12475, {
     name = "Emeraldon Tree Warder",
     subtitle = "Green dragonspawn · Emerald Nightmare",
@@ -1745,7 +1710,6 @@ NS.RegisterNamedMob(12475, {
         { "Status", "Killable" },
     },
     summary = [=[Emeraldon Tree Warders are green dragonspawn found guarding Bough Shadow in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78921,
@@ -1782,7 +1746,7 @@ NS.RegisterNamedMob(12475, {
 -- === END: 12475 ===
 
 -- === ENTRY: 3823 ===
--- generated: 2efde22e6037
+-- generated: 5e694041f133
 NS.RegisterNamedMob(3823, {
     name = "Ghostpaw Runner",
     subtitle = "Wolf",
@@ -1799,7 +1763,6 @@ NS.RegisterNamedMob(3823, {
     summary = [=[
         Ghostpaw Runners are wolves found in northwestern Ashenvale. Unlike most beasts, Ghostpaw Runners are capable of fleeing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78703,
@@ -1822,7 +1785,7 @@ NS.RegisterNamedMob(3823, {
 -- === END: 3823 ===
 
 -- === ENTRY: 3721 ===
--- generated: e5dd56a6b506
+-- generated: b7da42b13953
 NS.RegisterNamedMob(3721, {
     name = "Mystlash Hydra",
     subtitle = "Hydra",
@@ -1841,7 +1804,6 @@ NS.RegisterNamedMob(3721, {
 
         Tyrande Whisperwind killed several of them on her way to reclaim Darkshore during the Fourth War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6917,
@@ -1855,7 +1817,7 @@ NS.RegisterNamedMob(3721, {
 -- === END: 3721 ===
 
 -- === ENTRY: 34602 ===
--- generated: cce4c4a1b5c5
+-- generated: a3c04a0f88af
 NS.RegisterNamedMob(34602, {
     name = "Kaliva",
     subtitle = "Shivarra · Burning Legion",
@@ -1872,7 +1834,6 @@ NS.RegisterNamedMob(34602, {
     summary = [=[
         Kaliva is a shivarra that has captured Bolyun, Harlown Darkweave, and Alenndaar Lapidaar in Bolyun's Camp in Ashenvale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81650,
@@ -1903,7 +1864,7 @@ NS.RegisterNamedMob(34602, {
 -- === END: 34602 ===
 
 -- === ENTRY: 17300 ===
--- generated: 8c25e22f0c89
+-- generated: 5b55d0e1f672
 NS.RegisterNamedMob(17300, {
     name = "Gorgannon",
     subtitle = "Nathrezim · Burning Legion",
@@ -1927,7 +1888,6 @@ NS.RegisterNamedMob(17300, {
 
         He appears in Dawnkeep in the Revendreth, accompanying Mal'Ganis. Initially hidden as a Suspicious Dredger, Mal'Ganis sent Gorgannon and Diathorus to attack the Stonewright.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37624,
@@ -2009,7 +1969,7 @@ NS.RegisterNamedMob(12918, {
 -- === END: 12918 ===
 
 -- === ENTRY: 34206 ===
--- generated: e9c872e3eba0
+-- generated: fecd2b823919
 NS.RegisterNamedMob(34206, {
     name = "Kaldorei Assassin",
     subtitle = "Night elf",
@@ -2024,7 +1984,6 @@ NS.RegisterNamedMob(34206, {
     summary = [=[
         Kaldorei Assassin is a night elf sneaking around inside and outside Kargathia Keep in Ashenvale. She killed Envoy Sheelah, and Overseer Gorthak asks Horde adventurers to kill her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -2073,7 +2032,7 @@ NS.RegisterNamedMob(66331, {
 -- === END: 66331 ===
 
 -- === ENTRY: 3772 ===
--- generated: 365c4251ba0d
+-- generated: 36871711d275
 NS.RegisterNamedMob(3772, {
     name = "Lesser Felguard",
     subtitle = "Felguard · Burning Legion",
@@ -2088,7 +2047,6 @@ NS.RegisterNamedMob(3772, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Felguard are felguard found around the Fire Scar Shrine in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2118,7 +2076,7 @@ NS.RegisterNamedMob(3772, {
 -- === END: 3772 ===
 
 -- === ENTRY: 12860 ===
--- generated: 6a7222c54457
+-- generated: 05102002ce9d
 NS.RegisterNamedMob(12860, {
     name = "Duriel Moonfire",
     subtitle = "Night elf · Sentinels",
@@ -2135,7 +2093,6 @@ NS.RegisterNamedMob(12860, {
     summary = [=[
         Duriel Moonfire is a night elf found in Silverwing Outpost in Ashenvale. She spawns during Torek's assault on the outpost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11428,
@@ -2162,7 +2119,7 @@ NS.RegisterNamedMob(12860, {
 -- === END: 12860 ===
 
 -- === ENTRY: 10644 ===
--- generated: 60383d8cb76b
+-- generated: c263d694aaf4
 NS.RegisterNamedMob(10644, {
     name = "Mist Howler",
     subtitle = "Timber wolf",
@@ -2176,7 +2133,6 @@ NS.RegisterNamedMob(10644, {
         { "Status", "Killable" },
     },
     summary = [=[Mist Howler is a rare timber wolf found in northwestern Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -2211,7 +2167,7 @@ NS.RegisterNamedMob(10644, {
 -- === END: 10644 ===
 
 -- === ENTRY: 34295 ===
--- generated: 0e98b7e68177
+-- generated: 4c3ae6a7f490
 NS.RegisterNamedMob(34295, {
     name = "Lord Magmathar",
     subtitle = "Fire elemental",
@@ -2226,7 +2182,6 @@ NS.RegisterNamedMob(34295, {
     summary = [=[
         Lord Magmathar is a fire elemental perched atop Thunder Peak in Ashenvale. He has caused an eruption in the forest and want to burn it with his minions. The shaman of the Earthen Ring try to kill him with the help of Arctanus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65215,
@@ -2262,7 +2217,7 @@ NS.RegisterNamedMob(34295, {
 -- === END: 34295 ===
 
 -- === ENTRY: 10639 ===
--- generated: 95ad79bdec68
+-- generated: 852fce749cde
 NS.RegisterNamedMob(10639, {
     name = "Rorgish Jowl",
     subtitle = "Furbolg · Thistlefur",
@@ -2279,7 +2234,6 @@ NS.RegisterNamedMob(10639, {
     summary = [=[
         Rorgish Jowl is a rare furbolg found roaming the Thistlefur Village camps in Ashenvale. He is on a 4-6 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6813,
@@ -2310,7 +2264,7 @@ NS.RegisterNamedMob(10639, {
 -- === END: 10639 ===
 
 -- === ENTRY: 34314 ===
--- generated: 4bec4f21188d
+-- generated: 34958a189cdc
 NS.RegisterNamedMob(34314, {
     name = "Lava Rager",
     subtitle = "Fire elemental",
@@ -2323,7 +2277,6 @@ NS.RegisterNamedMob(34314, {
         { "Location", "Thunder Peak, Ashenvale" },
     },
     summary = [=[Lava Ragers are fire elementals found at Thunder Peak in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11829,
@@ -2350,7 +2303,7 @@ NS.RegisterNamedMob(34314, {
 -- === END: 34314 ===
 
 -- === ENTRY: 11697 ===
--- generated: 9025c580478c
+-- generated: ff06696d5f9c
 NS.RegisterNamedMob(11697, {
     name = "Mannoroc Lasher",
     subtitle = "Sayaad · Burning Legion",
@@ -2365,7 +2318,6 @@ NS.RegisterNamedMob(11697, {
         { "Status", "Killable" },
     },
     summary = [=[Mannoroc Lashers are succubi found near or in the Demon Fall Canyon in southern Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18543,
@@ -2418,7 +2370,7 @@ NS.RegisterNamedMob(34163, {
 -- === END: 34163 ===
 
 -- === ENTRY: 3941 ===
--- generated: 9d39a8f3b757
+-- generated: adc6b0b48706
 NS.RegisterNamedMob(3941, {
     name = "Uthil Mooncall",
     subtitle = "Night elf",
@@ -2434,7 +2386,6 @@ NS.RegisterNamedMob(3941, {
     summary = [=[
         Uthil Mooncall is a night elf druid ghost found in the Dor'Danil Barrow Den in Ashenvale. Kayneth Stillwind and Gaivan Shadewalker want Uthil to be put to rest because he turned insane by the taint of the Forest Heart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7090,
@@ -2504,7 +2455,7 @@ NS.RegisterNamedMob(4054, {
 -- === END: 4054 ===
 
 -- === ENTRY: 10647 ===
--- generated: d8490237e768
+-- generated: e6d1353c2125
 NS.RegisterNamedMob(10647, {
     name = "Prince Raze",
     subtitle = "Satyr · Burning Legion, Xavian",
@@ -2521,7 +2472,6 @@ NS.RegisterNamedMob(10647, {
     summary = [=[
         Prince Raze is a rare satyr found in Xavian in Ashenvale. He is on a 5-8 hour respawn timer. His most powerful ability is his Charged Arcane Bolt which can easily kill a player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16570,
@@ -2558,7 +2508,7 @@ NS.RegisterNamedMob(10647, {
 -- === END: 10647 ===
 
 -- === ENTRY: 3799 ===
--- generated: 53f2f606e980
+-- generated: de0d9936f1b1
 NS.RegisterNamedMob(3799, {
     name = "Severed Druid",
     subtitle = "Night elf",
@@ -2572,7 +2522,6 @@ NS.RegisterNamedMob(3799, {
         { "Status", "Killable" },
     },
     summary = [=[Severed Druids are night elf spirits found at Dor'Danil Barrow Den in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12160,
@@ -2598,7 +2547,7 @@ NS.RegisterNamedMob(3799, {
 -- === END: 3799 ===
 
 -- === ENTRY: 3928 ===
--- generated: b0f46d40bc4f
+-- generated: dbf67f94d14e
 NS.RegisterNamedMob(3928, {
     name = "Rotting Slime",
     subtitle = "Ooze",
@@ -2612,7 +2561,6 @@ NS.RegisterNamedMob(3928, {
         { "Status", "Killable" },
     },
     summary = [=[Rotting Slimes are oozes found in the southeastern part of Ashenvale forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6907,
@@ -2665,7 +2613,7 @@ NS.RegisterNamedMob("rusty_snail", {
 -- === END: rusty_snail ===
 
 -- === ENTRY: 6073 ===
--- generated: 2ad87d594ff4
+-- generated: 46c0b34533ca
 NS.RegisterNamedMob(6073, {
     name = "Searing Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -2680,7 +2628,6 @@ NS.RegisterNamedMob(6073, {
         { "Status", "Killable" },
     },
     summary = [=[Searing Infernals are infernals found near or in the Demon Fall Canyon in southern Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36247,
@@ -2728,7 +2675,7 @@ NS.RegisterNamedMob(12898, {
 -- === END: 12898 ===
 
 -- === ENTRY: 6115 ===
--- generated: a8ac64b9ab80
+-- generated: 5e4af56c5e15
 NS.RegisterNamedMob(6115, {
     name = "Roaming Felguard",
     subtitle = "Felguard · Burning Legion",
@@ -2743,7 +2690,6 @@ NS.RegisterNamedMob(6115, {
         { "Status", "Killable" },
     },
     summary = [=[Roaming Felguard are felguard found near or in the Demon Fall Canyon in southern Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22859,
@@ -2766,7 +2712,7 @@ NS.RegisterNamedMob(6115, {
 -- === END: 6115 ===
 
 -- === ENTRY: 3783 ===
--- generated: 00a5899194bd
+-- generated: 2523df5fbf74
 NS.RegisterNamedMob(3783, {
     name = "Shadethicket Raincaller",
     subtitle = "Bog beast",
@@ -2780,7 +2726,6 @@ NS.RegisterNamedMob(3783, {
         { "Status", "Killable" },
     },
     summary = [=[Shadethicket Raincallers are bog beasts found in the Ruins of Stardust in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -2801,7 +2746,7 @@ NS.RegisterNamedMob(3783, {
 -- === END: 3783 ===
 
 -- === ENTRY: 10640 ===
--- generated: 54f7ce57daa4
+-- generated: cb5b177bc455
 NS.RegisterNamedMob(10640, {
     name = "Oakpaw",
     subtitle = "Corrupted furbolg · Foulweald",
@@ -2818,7 +2763,6 @@ NS.RegisterNamedMob(10640, {
     summary = [=[
         Oakpaw is a rare furbolg found roaming throughout Greenpaw Village in Ashenvale. He's on a 10.5-16 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6817,
@@ -2847,7 +2791,7 @@ NS.RegisterNamedMob(10640, {
 -- === END: 10640 ===
 
 -- === ENTRY: 3784 ===
--- generated: 7af9c44a760e
+-- generated: b0dc6ea568fb
 NS.RegisterNamedMob(3784, {
     name = "Shadethicket Bark Ripper",
     subtitle = "Bog beast",
@@ -2861,7 +2805,6 @@ NS.RegisterNamedMob(3784, {
         { "Status", "Killable" },
     },
     summary = [=[Shadethicket Bark Rippers are bog beasts found near the rivers of eastern Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -2875,7 +2818,7 @@ NS.RegisterNamedMob(3784, {
 -- === END: 3784 ===
 
 -- === ENTRY: 3803 ===
--- generated: 4f7dbecff40f
+-- generated: fdad7046eb62
 NS.RegisterNamedMob(3803, {
     name = "Severed Keeper",
     subtitle = "Night elf",
@@ -2889,7 +2832,6 @@ NS.RegisterNamedMob(3803, {
         { "Status", "Killable" },
     },
     summary = [=[Severed Keepers are night elf ghosts found in Dor'Danil Barrow Den in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15798,
@@ -2910,7 +2852,7 @@ NS.RegisterNamedMob(3803, {
 -- === END: 3803 ===
 
 -- === ENTRY: 3943 ===
--- generated: 850778a78236
+-- generated: c40d64acfc56
 NS.RegisterNamedMob(3943, {
     name = "Ruuzel",
     subtitle = "Naga · Wrathtail",
@@ -2925,7 +2867,6 @@ NS.RegisterNamedMob(3943, {
         { "Status", "Killable" },
     },
     summary = [=[Ruuzel is a naga found on Ruuzel's Isle in Ashenvale. Talen wants the ring Ruuzel possesses.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hand of Azshara",
@@ -2980,7 +2921,7 @@ NS.RegisterNamedMob(34066, {
 -- === END: 34066 ===
 
 -- === ENTRY: 3782 ===
--- generated: 902d67c36515
+-- generated: 31622752f18e
 NS.RegisterNamedMob(3782, {
     name = "Shadethicket Stone Mover",
     subtitle = "Bog beast",
@@ -2994,7 +2935,6 @@ NS.RegisterNamedMob(3782, {
         { "Status", "Killable" },
     },
     summary = [=[Shadethicket Stone Movers are bog beasts found near the rivers of eastern Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6864,
@@ -3008,7 +2948,7 @@ NS.RegisterNamedMob(3782, {
 -- === END: 3782 ===
 
 -- === ENTRY: 5314 ===
--- generated: 27268fe049a6
+-- generated: 7761356b94f5
 NS.RegisterNamedMob(5314, {
     name = "Phantim",
     subtitle = "Green drake · Emerald Nightmare",
@@ -3027,7 +2967,6 @@ NS.RegisterNamedMob(5314, {
 
         Phantim wanders Bough Shadow along with other, weaker dragonkin while helping guard one of the portals of Azeroth. The portal itself is guarded by Dreamstalker and leads into the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20667,
@@ -3048,7 +2987,7 @@ NS.RegisterNamedMob(5314, {
 -- === END: 5314 ===
 
 -- === ENTRY: 33389 ===
--- generated: de077a347ef5
+-- generated: 341ab9c8eaf0
 NS.RegisterNamedMob(33389, {
     name = "Thistlefur Wise One",
     subtitle = "Furbolg",
@@ -3064,7 +3003,6 @@ NS.RegisterNamedMob(33389, {
     summary = [=[
         Thistlefur Wise Ones are furbolgs of the Thistlefur tribe found at the Ruins of Ordil'Aran in Ashenvale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6813,
@@ -3094,7 +3032,7 @@ NS.RegisterNamedMob(33389, {
 -- === END: 33389 ===
 
 -- === ENTRY: 34500 ===
--- generated: ecd62df21cbc
+-- generated: 9930b22fc6d4
 NS.RegisterNamedMob(34500, {
     name = "Shady Nook Guardian",
     subtitle = "Brown bear",
@@ -3108,7 +3046,6 @@ NS.RegisterNamedMob(34500, {
         { "Status", "Killable" },
     },
     summary = [=[Shady Nook Guardians are brown bears found around the Shady Nook in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87185,
@@ -3127,7 +3064,7 @@ NS.RegisterNamedMob(34500, {
 -- === END: 34500 ===
 
 -- === ENTRY: 3781 ===
--- generated: 85e73f94fc2a
+-- generated: efccce7a415b
 NS.RegisterNamedMob(3781, {
     name = "Shadethicket Wood Shaper",
     subtitle = "Bog beast",
@@ -3141,7 +3078,6 @@ NS.RegisterNamedMob(3781, {
         { "Status", "Killable" },
     },
     summary = [=[Shadethicket Wood Shapers are bog beasts that can be found in the Ruins of Stardust in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12747,
@@ -3157,7 +3093,7 @@ NS.RegisterNamedMob(3781, {
 -- === END: 3781 ===
 
 -- === ENTRY: 3921 ===
--- generated: 1613986d6fdb
+-- generated: 0f5d60796a42
 NS.RegisterNamedMob(3921, {
     name = "Thistlefur Ursa",
     subtitle = "Furbolg · Thistlefur tribe",
@@ -3172,7 +3108,6 @@ NS.RegisterNamedMob(3921, {
         { "Status", "Killable" },
     },
     summary = [=[Thistlefur Ursa are furbolgs of the Thistlefur tribe found at Thistlefur Hold in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6813,
@@ -3217,7 +3152,7 @@ NS.RegisterNamedMob(3921, {
 -- === END: 3921 ===
 
 -- === ENTRY: 12677 ===
--- generated: 867b2667d87a
+-- generated: 0082b0e0a077
 NS.RegisterNamedMob(12677, {
     name = "Shadumbra",
     subtitle = "Nightsaber · Darnassus",
@@ -3232,7 +3167,6 @@ NS.RegisterNamedMob(12677, {
         { "Status", "Killable" },
     },
     summary = [=[Shadumbra is a nightsaber that defends Raynewood Retreat in Ashenvale against the Horde.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65762,
@@ -3290,7 +3224,7 @@ NS.RegisterNamedMob(3780, {
 -- === END: 3780 ===
 
 -- === ENTRY: 3922 ===
--- generated: 89cabad34ec0
+-- generated: 91c0a3682b30
 NS.RegisterNamedMob(3922, {
     name = "Thistlefur Totemic",
     subtitle = "Furbolg · Thistlefur tribe",
@@ -3305,7 +3239,6 @@ NS.RegisterNamedMob(3922, {
         { "Status", "Killable" },
     },
     summary = [=[Thistlefur Totemics are furbolgs of the Thistlefur tribe found at Thistlefur Hold in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6813,
@@ -3338,7 +3271,7 @@ NS.RegisterNamedMob(3922, {
 -- === END: 3922 ===
 
 -- === ENTRY: 33390 ===
--- generated: fa815e2a1a37
+-- generated: 77d2d3cd4b65
 NS.RegisterNamedMob(33390, {
     name = "Thistlefur Warrior",
     subtitle = "Furbolg",
@@ -3354,7 +3287,6 @@ NS.RegisterNamedMob(33390, {
     summary = [=[
         Thistlefur Warriors are furbolgs of the Thistlefur tribe found at the Ruins of Ordil'Aran in Ashenvale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -3379,7 +3311,7 @@ NS.RegisterNamedMob(33390, {
 -- === END: 33390 ===
 
 -- === ENTRY: 3926 ===
--- generated: 4573aeee6cbe
+-- generated: 0787bfadc3ec
 NS.RegisterNamedMob(3926, {
     name = "Thistlefur Pathfinder",
     subtitle = "Furbolg · Thistlefur tribe",
@@ -3396,7 +3328,6 @@ NS.RegisterNamedMob(3926, {
     summary = [=[
         Thistlefur Pathfinders are furbolgs of the Thistlefur tribe. They can be found at Thistlefur Hold in Ashenvale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78754,
@@ -3427,7 +3358,7 @@ NS.RegisterNamedMob(3926, {
 -- === END: 3926 ===
 
 -- === ENTRY: 33419 ===
--- generated: 0fc34a54b093
+-- generated: a0c2850dce59
 NS.RegisterNamedMob(33419, {
     name = "Tendril from Below",
     subtitle = "Tentacle",
@@ -3441,7 +3372,6 @@ NS.RegisterNamedMob(33419, {
         { "Status", "Killable" },
     },
     summary = [=[Tendrils from Below are tentacles that can be found at Lake Falathim in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78751,
@@ -3488,7 +3418,7 @@ NS.RegisterNamedMob(48182, {
 -- === END: 48182 ===
 
 -- === ENTRY: 3924 ===
--- generated: 8a91e3a255f1
+-- generated: 3b51d395482a
 NS.RegisterNamedMob(3924, {
     name = "Thistlefur Shaman",
     subtitle = "Furbolg · Thistlefur tribe",
@@ -3503,7 +3433,6 @@ NS.RegisterNamedMob(3924, {
         { "Status", "Killable" },
     },
     summary = [=[Thistlefur Shaman are furbolgs of the Thistlefur tribe found at Thistlefur Hold in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -3541,7 +3470,7 @@ NS.RegisterNamedMob(3924, {
 -- === END: 3924 ===
 
 -- === ENTRY: 3814 ===
--- generated: 15171c86f8b5
+-- generated: 37ce60e63806
 NS.RegisterNamedMob(3814, {
     name = "Spined Crawler",
     subtitle = "Crab",
@@ -3558,7 +3487,6 @@ NS.RegisterNamedMob(3814, {
 
         Tyrande Whisperwind killed several of them on her way to reclaim Darkshore during the Fourth War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78744,
@@ -3577,7 +3505,7 @@ NS.RegisterNamedMob(3814, {
 -- === END: 3814 ===
 
 -- === ENTRY: 121911 ===
--- generated: 9d6ab63d8fe9
+-- generated: d68fd6a0a0c1
 NS.RegisterNamedMob(121911, {
     name = "Taerar (Anniversary)",
     subtitle = "Green dragon",
@@ -3591,7 +3519,6 @@ NS.RegisterNamedMob(121911, {
         { "Status", "Killable" },
     },
     summary = [=[Taerar is a green dragon that is a part of the WoW Anniversary event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243661,
@@ -3661,7 +3588,7 @@ NS.RegisterNamedMob(121911, {
 -- === END: 121911 ===
 
 -- === ENTRY: 3817 ===
--- generated: 820892ba12a3
+-- generated: 54acdef6b3e1
 NS.RegisterNamedMob(3817, {
     name = "Shadowhorn Stag",
     subtitle = "Stag",
@@ -3675,7 +3602,6 @@ NS.RegisterNamedMob(3817, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowhorn Stags are stags located in eastern Ashenvale forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6922,
@@ -3702,7 +3628,7 @@ NS.RegisterNamedMob(3817, {
 -- === END: 3817 ===
 
 -- === ENTRY: 3792 ===
--- generated: ee1b844cc49d
+-- generated: 6cf4d159e009
 NS.RegisterNamedMob(3792, {
     name = "Terrowulf Packlord",
     subtitle = "Worgen · Terrowulf pack",
@@ -3721,7 +3647,6 @@ NS.RegisterNamedMob(3792, {
 
         As of Cataclysm, the Terrowulf Packlord now is the last remaining worgen of the Terrowulf pack that holds their name. He can be found on his hands and knees in the Vale on a ledge, Looking almost dazed. It is likely due to the vale having been overrun by crazed ancients.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6507,
@@ -3747,7 +3672,7 @@ NS.RegisterNamedMob(3792, {
 -- === END: 3792 ===
 
 -- === ENTRY: 3925 ===
--- generated: 9bf8b26d6f19
+-- generated: d53d212130f5
 NS.RegisterNamedMob(3925, {
     name = "Thistlefur Avenger",
     subtitle = "Furbolg · Thistlefur tribe",
@@ -3764,7 +3689,6 @@ NS.RegisterNamedMob(3925, {
     summary = [=[
         Thistlefur Avengers are furbolgs of the Thistlefur tribe. They can be found at Thistlefur Hold in Ashenvale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6813,
@@ -3799,7 +3723,7 @@ NS.RegisterNamedMob(3925, {
 -- === END: 3925 ===
 
 -- === ENTRY: 12759 ===
--- generated: 189b5f55e1d1
+-- generated: 898fe2c56211
 NS.RegisterNamedMob(12759, {
     name = "Tideress",
     subtitle = "Water elemental",
@@ -3817,7 +3741,6 @@ NS.RegisterNamedMob(12759, {
 
         Mastok Wrilehiss is concerned about the corruption of Mystral Lake, and is interested in the water globe that Tideress drops.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6873,
@@ -3850,7 +3773,7 @@ NS.RegisterNamedMob(12759, {
 -- === END: 12759 ===
 
 -- === ENTRY: 10559 ===
--- generated: e4ed42590fe5
+-- generated: 86e3a514fd18
 NS.RegisterNamedMob(10559, {
     name = "Lady Vespia",
     subtitle = "Naga · Wrathtail",
@@ -3867,7 +3790,6 @@ NS.RegisterNamedMob(10559, {
     summary = [=[
         Lady Vespia is a rare naga found roaming the coastline at the Zoram Strand in Ashenvale. She is on a 4 to 6 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -3909,7 +3831,7 @@ NS.RegisterNamedMob(10559, {
 -- === END: 10559 ===
 
 -- === ENTRY: 3919 ===
--- generated: c080f80bea73
+-- generated: bccc15a0a275
 NS.RegisterNamedMob(3919, {
     name = "Withered Ancient",
     subtitle = "Treant",
@@ -3925,7 +3847,6 @@ NS.RegisterNamedMob(3919, {
     summary = [=[
         Withered Ancients are corrupted treants located in the Howling Vale and near the road that leads into Felwood from Ashenvale.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6909,
@@ -3974,7 +3895,7 @@ NS.RegisterNamedMob(12836, {
 -- === END: 12836 ===
 
 -- === ENTRY: 12678 ===
--- generated: 55c2a130f454
+-- generated: 15f0fc3e90cb
 NS.RegisterNamedMob(12678, {
     name = "Ursangous",
     subtitle = "Bear · Darnassus",
@@ -3991,7 +3912,6 @@ NS.RegisterNamedMob(12678, {
     summary = [=[
         Ursangous is a bear that roams the forests of Ashenvale. He is normally found north of the Talondeep Path and west of Silverwind Refuge. Senani Thunderheart at Splintertree Post would like Ursangous' cold, dead paw. Much to the dismay of many hunters, he is untamable. This bear has a small quarter-crescent emblem on his paw, implying he was trained by night elves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10101,
@@ -4018,7 +3938,7 @@ NS.RegisterNamedMob(12678, {
 -- === END: 12678 ===
 
 -- === ENTRY: 12940 ===
--- generated: fdb9f1349283
+-- generated: babc562474fb
 NS.RegisterNamedMob(12940, {
     name = "Vorsha the Lasher",
     subtitle = "Hydra",
@@ -4034,7 +3954,6 @@ NS.RegisterNamedMob(12940, {
     summary = [=[
         Vorsha the Lasher is a hydra found in Ashenvale. Vorsha has attacked the nearby Horde outpost several times. The local naga keep a brazier lit in her honor. The orc Muglash wants Vorsha killed, using a plan to draw out Vorsha by extinguishing her brazier.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6607,
@@ -4090,7 +4009,7 @@ NS.RegisterNamedMob(25866, {
 -- === END: 25866 ===
 
 -- === ENTRY: 146577 ===
--- generated: 3b472c9a47bb
+-- generated: b69c8ea4c8a4
 NS.RegisterNamedMob(146577, {
     name = "Veiled Deathstalker",
     subtitle = "Forsaken · Deathstalkers, Forsaken kingdom",
@@ -4105,7 +4024,6 @@ NS.RegisterNamedMob(146577, {
         { "Status", "Killable" },
     },
     summary = [=[Veiled Deathstalkers are Forsaken located in the Zoram Strand in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265679,
@@ -4160,7 +4078,7 @@ NS.RegisterNamedMob(146577, {
 -- === END: 146577 ===
 
 -- === ENTRY: 3820 ===
--- generated: 9b3cf1e5a384
+-- generated: c0d5a207a375
 NS.RegisterNamedMob(3820, {
     name = "Wildthorn Venomspitter",
     subtitle = "Tarantula",
@@ -4174,7 +4092,6 @@ NS.RegisterNamedMob(3820, {
         { "Status", "Killable" },
     },
     summary = [=[Wildthorn Venomspitters are tarantulas found in eastern Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6917,
@@ -4188,7 +4105,7 @@ NS.RegisterNamedMob(3820, {
 -- === END: 3820 ===
 
 -- === ENTRY: 3711 ===
--- generated: a780295421e7
+-- generated: fcc1b868bc03
 NS.RegisterNamedMob(3711, {
     name = "Wrathtail Myrmidon",
     subtitle = "Naga · Wrathtail",
@@ -4203,7 +4120,6 @@ NS.RegisterNamedMob(3711, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathtail Myrmidons are naga found on Ruuzel's Isle in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11977,
@@ -4230,7 +4146,7 @@ NS.RegisterNamedMob(3711, {
 -- === END: 3711 ===
 
 -- === ENTRY: 3821 ===
--- generated: c025fd2f80e9
+-- generated: 2f113c620b2d
 NS.RegisterNamedMob(3821, {
     name = "Wildthorn Lurker",
     subtitle = "Tarantula",
@@ -4243,7 +4159,6 @@ NS.RegisterNamedMob(3821, {
         { "Location", "Southeastern Ashenvale" },
     },
     summary = [=[Wildthorn Lurkers are tarantulas found near the Warsong Labor Camp in southeastern Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -4262,7 +4177,7 @@ NS.RegisterNamedMob(3821, {
 -- === END: 3821 ===
 
 -- === ENTRY: 25924 ===
--- generated: 4ace45aa6d74
+-- generated: f9bc0fb299b2
 NS.RegisterNamedMob(25924, {
     name = "Twilight Speaker Viktor",
     subtitle = "Forsaken · Twilight's Hammer",
@@ -4279,7 +4194,6 @@ NS.RegisterNamedMob(25924, {
     summary = [=[
         Twilight Speaker Viktor is a Forsaken located at Zoram Strand in Ashenvale. He is a part of the Midsummer Fire Festival.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184,
@@ -4330,7 +4244,7 @@ NS.RegisterNamedMob(34160, {
 -- === END: 34160 ===
 
 -- === ENTRY: 12037 ===
--- generated: 6322d5014731
+-- generated: 27a0d63fb9a2
 NS.RegisterNamedMob(12037, {
     name = "Ursol'lok",
     subtitle = "Bear",
@@ -4346,7 +4260,6 @@ NS.RegisterNamedMob(12037, {
     summary = [=[
         Ursol'lok is a rare black bear found roaming northeastern Ashenvale. It has a 10.5-16 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -4367,7 +4280,7 @@ NS.RegisterNamedMob(12037, {
 -- === END: 12037 ===
 
 -- === ENTRY: 3944 ===
--- generated: 7b855473f60b
+-- generated: 5deda3486b0b
 NS.RegisterNamedMob(3944, {
     name = "Wrathtail Priestess",
     subtitle = "Naga · Wrathtail",
@@ -4382,7 +4295,6 @@ NS.RegisterNamedMob(3944, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathtail Priestesses are naga found on Ruuzel's Isle in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Holy Fire",
@@ -4417,7 +4329,7 @@ NS.RegisterNamedMob(3944, {
 -- === END: 3944 ===
 
 -- === ENTRY: 3819 ===
--- generated: f895c1e420f2
+-- generated: 0062dadeeb8d
 NS.RegisterNamedMob(3819, {
     name = "Wildthorn Stalker",
     subtitle = "Tarantula",
@@ -4433,7 +4345,6 @@ NS.RegisterNamedMob(3819, {
     summary = [=[
         Wildthorn Stalkers are tarantulas found near Astranaar in western Ashenvale. Their venom is fast-acting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12023,
@@ -4447,7 +4358,7 @@ NS.RegisterNamedMob(3819, {
 -- === END: 3819 ===
 
 -- === ENTRY: 3816 ===
--- generated: 8f0f0bc97789
+-- generated: 63615209d8e2
 NS.RegisterNamedMob(3816, {
     name = "Wild Buck",
     subtitle = "Stag",
@@ -4461,7 +4372,6 @@ NS.RegisterNamedMob(3816, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Bucks are stags found in northwestern Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -4479,7 +4389,7 @@ NS.RegisterNamedMob(3816, {
 -- === END: 3816 ===
 
 -- === ENTRY: 25863 ===
--- generated: e58220d93466
+-- generated: dc49050c1e87
 NS.RegisterNamedMob(25863, {
     name = "Twilight Firesworn",
     subtitle = "Twilight's Hammer",
@@ -4494,7 +4404,6 @@ NS.RegisterNamedMob(25863, {
     summary = [=[
         Twilight Firesworn are members of the Twilight's Hammer located in the Zoram Strand of Ashenvale during the Midsummer Fire Festival.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184,
@@ -4527,7 +4436,7 @@ NS.RegisterNamedMob(25863, {
 -- === END: 25863 ===
 
 -- === ENTRY: 3715 ===
--- generated: 532dfc959f5a
+-- generated: 8a2e2f22da2e
 NS.RegisterNamedMob(3715, {
     name = "Wrathtail Sea Witch",
     subtitle = "Naga · Wrathtail",
@@ -4541,7 +4450,6 @@ NS.RegisterNamedMob(3715, {
         { "Location", "Zoram Strand, Ashenvale" },
     },
     summary = [=[Wrathtail Sea Witches are naga found at Zoram Strand in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Blast (Nature)",
@@ -4564,7 +4472,7 @@ NS.RegisterNamedMob(3715, {
 -- === END: 3715 ===
 
 -- === ENTRY: 3717 ===
--- generated: 8f1831ac338d
+-- generated: c73ff2500952
 NS.RegisterNamedMob(3717, {
     name = "Wrathtail Sorceress",
     subtitle = "Naga · Wrathtail",
@@ -4584,7 +4492,6 @@ NS.RegisterNamedMob(3717, {
 
         Tyrande Whisperwind killed several of them on her way to reclaim Darkshore during the Fourth War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Nova (Frost)",
@@ -4609,7 +4516,7 @@ NS.RegisterNamedMob(3717, {
 -- === END: 3717 ===
 
 -- === ENTRY: 3754 ===
--- generated: a702674055ff
+-- generated: f04c0d004d4d
 NS.RegisterNamedMob(3754, {
     name = "Xavian Betrayer",
     subtitle = "Satyr · Xavian",
@@ -4624,7 +4531,6 @@ NS.RegisterNamedMob(3754, {
         { "Status", "Killable" },
     },
     summary = [=[Xavian Betrayers are satyrs found in Xavian in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6925,
@@ -4647,7 +4553,7 @@ NS.RegisterNamedMob(3754, {
 -- === END: 3754 ===
 
 -- === ENTRY: 3752 ===
--- generated: f2594dfbdd17
+-- generated: bba55e76a8db
 NS.RegisterNamedMob(3752, {
     name = "Xavian Rogue",
     subtitle = "Satyr · Xavian",
@@ -4662,7 +4568,6 @@ NS.RegisterNamedMob(3752, {
         { "Status", "Killable" },
     },
     summary = [=[Xavian Rogues are satyrs found in Xavian in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6925,
@@ -4685,7 +4590,7 @@ NS.RegisterNamedMob(3752, {
 -- === END: 3752 ===
 
 -- === ENTRY: 3712 ===
--- generated: 884bf1c28797
+-- generated: 2f881e5cc388
 NS.RegisterNamedMob(3712, {
     name = "Wrathtail Razortail",
     subtitle = "Naga · Wrathtail",
@@ -4699,7 +4604,6 @@ NS.RegisterNamedMob(3712, {
         { "Location", "Zoram Strand, Ashenvale" },
     },
     summary = [=[Wrathtail Razortails are naga found at Zoram Strand in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pierce Armor (Physical)",
@@ -4722,7 +4626,7 @@ NS.RegisterNamedMob(3712, {
 -- === END: 3712 ===
 
 -- === ENTRY: 3755 ===
--- generated: 53b445e17842
+-- generated: 9c23506b135a
 NS.RegisterNamedMob(3755, {
     name = "Xavian Felsworn",
     subtitle = "Satyr · Xavian",
@@ -4737,7 +4641,6 @@ NS.RegisterNamedMob(3755, {
         { "Status", "Killable" },
     },
     summary = [=[Xavian Felsworns are satyrs found in Xavian in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -4760,7 +4663,7 @@ NS.RegisterNamedMob(3755, {
 -- === END: 3755 ===
 
 -- === ENTRY: 3757 ===
--- generated: d6eb52645fe8
+-- generated: 82adcc99837d
 NS.RegisterNamedMob(3757, {
     name = "Xavian Hellcaller",
     subtitle = "Satyr · Xavian",
@@ -4775,7 +4678,6 @@ NS.RegisterNamedMob(3757, {
         { "Status", "Killable" },
     },
     summary = [=[Xavian Hellcallers are satyrs found in Xavian in Ashenvale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -4807,7 +4709,7 @@ NS.RegisterNamedMob(3757, {
 -- === END: 3757 ===
 
 -- === ENTRY: 3713 ===
--- generated: 17e14459a94d
+-- generated: 1b4e09b01d99
 NS.RegisterNamedMob(3713, {
     name = "Wrathtail Wave Rider",
     subtitle = "Naga · Wrathtail",
@@ -4826,7 +4728,6 @@ NS.RegisterNamedMob(3713, {
 
         Tyrande Whisperwind killed several of them on her way to reclaim Darkshore during the Fourth War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Whirlpool",

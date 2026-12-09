@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 101384 ===
--- generated: 23369f69bc5c
+-- generated: 9df25d1302b1
 NS.RegisterNamedMob(101384, {
     name = "Blightborn Sludge",
     subtitle = "Haunt · Emerald Nightmare",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(101384, {
         { "Status", "Killable" },
     },
     summary = [=[Blightborn Sludges are haunts located in Ursoc's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208568,
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(101384, {
 -- === END: 101384 ===
 
 -- === ENTRY: 101390 ===
--- generated: 4a1859e03a97
+-- generated: 70138444ff3c
 NS.RegisterNamedMob(101390, {
     name = "Arch-Desecrator Malithar",
     subtitle = "Night elf · Emerald Nightmare",
@@ -51,7 +50,6 @@ NS.RegisterNamedMob(101390, {
         { "Status", "Killable" },
     },
     summary = [=[Arch-Desecrator Malithar is a night elf located at Ursoc's Lair in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208724,
@@ -71,7 +69,7 @@ NS.RegisterNamedMob(101390, {
 -- === END: 101390 ===
 
 -- === ENTRY: 101388 ===
--- generated: 728b4867c0de
+-- generated: ea09ac826124
 NS.RegisterNamedMob(101388, {
     name = "Rothoof Shadowstalker",
     subtitle = "Satyr",
@@ -86,7 +84,6 @@ NS.RegisterNamedMob(101388, {
         { "Status", "Killable" },
     },
     summary = [=[Rothoof Shadowstalkers are satyrs located in Ursoc's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208688,
@@ -105,7 +102,7 @@ NS.RegisterNamedMob(101388, {
 -- === END: 101388 ===
 
 -- === ENTRY: 101386 ===
--- generated: ac19e58da6c5
+-- generated: 99daec5cd3f7
 NS.RegisterNamedMob(101386, {
     name = "Rothoof Defiler",
     subtitle = "Satyr",
@@ -119,7 +116,6 @@ NS.RegisterNamedMob(101386, {
         { "Status", "Killable" },
     },
     summary = [=[Rothoof Defilers are satyrs located in Ursoc's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208599,
@@ -133,7 +129,7 @@ NS.RegisterNamedMob(101386, {
 -- === END: 101386 ===
 
 -- === ENTRY: 101389 ===
--- generated: ad641b10a85c
+-- generated: 5a8e50feb8f1
 NS.RegisterNamedMob(101389, {
     name = "Corrupted Defender",
     subtitle = "Corrupted ancient · Emerald Nightmare",
@@ -148,7 +144,6 @@ NS.RegisterNamedMob(101389, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Defenders are corrupted ancients located in Ursoc's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208620,

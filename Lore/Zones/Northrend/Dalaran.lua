@@ -47,7 +47,7 @@ NS.RegisterNamedMob(97587, {
 -- === END: 97587 ===
 
 -- === ENTRY: 116362 ===
--- generated: 4b05743338b0
+-- generated: 7c5b38ce84f1
 NS.RegisterNamedMob(116362, {
     name = "Eriah Dawnsbane",
     subtitle = "Human · Nethersworn",
@@ -62,7 +62,6 @@ NS.RegisterNamedMob(116362, {
         { "Status", "Killable" },
     },
     summary = [=[Eriah Dawnsbane is a human rogue located in Underbelly of Dalaran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206867,
@@ -95,7 +94,7 @@ NS.RegisterNamedMob(116362, {
 -- === END: 116362 ===
 
 -- === ENTRY: 119223 ===
--- generated: a2e8282b1350
+-- generated: 02fbf6c9a222
 NS.RegisterNamedMob(119223, {
     name = "Felwing Screecher",
     subtitle = "Felbat · Burning Legion",
@@ -113,7 +112,6 @@ NS.RegisterNamedMob(119223, {
     summary = [=[
         Felwing Screechers are felbats located on the Broken Shore, Dalaran and in Highmountain during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -126,7 +124,7 @@ NS.RegisterNamedMob(119223, {
 -- === END: 119223 ===
 
 -- === ENTRY: 108710 ===
--- generated: 141862bd4479
+-- generated: f51f170f2c52
 NS.RegisterNamedMob(108710, {
     name = "Guardian Orb",
     subtitle = "Orb",
@@ -140,7 +138,6 @@ NS.RegisterNamedMob(108710, {
         { "Status", "Killable" },
     },
     summary = [=[Guardian Orbs are located in Alodi's Bank Vault in Dalaran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215921,
@@ -154,7 +151,7 @@ NS.RegisterNamedMob(108710, {
 -- === END: 108710 ===
 
 -- === ENTRY: 106547 ===
--- generated: 6670dae48003
+-- generated: b38ccc57334b
 NS.RegisterNamedMob(106547, {
     name = "Drunken Mage",
     subtitle = "Human · Kirin Tor",
@@ -177,7 +174,6 @@ NS.RegisterNamedMob(106547, {
         Upon bringing him down to 1% health, he gains the "Knock Out" buff and falls asleep on the floor.
         "Drunken Mage"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183108,
@@ -196,7 +192,7 @@ NS.RegisterNamedMob(106547, {
 -- === END: 106547 ===
 
 -- === ENTRY: 101460 ===
--- generated: dfbd9dbd5813
+-- generated: 2ffae774490a
 NS.RegisterNamedMob(101460, {
     name = "Dreadscar Jailer",
     subtitle = "Jailer (demon) · Dreadscar, Council of the Black Harvest",
@@ -214,7 +210,6 @@ NS.RegisterNamedMob(101460, {
     summary = [=[
         Dreadscar Jailers are jailers located in Dalaran's Underbelly imprisoning the members of the Council of the Black Harvest. They later reappeared on Dreadscar Rift.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188818,
@@ -259,7 +254,7 @@ NS.RegisterNamedMob(111161, {
 -- === END: 111161 ===
 
 -- === ENTRY: 120575 ===
--- generated: 7ae49b0e12fa
+-- generated: c8b2ad1079d5
 NS.RegisterNamedMob(120575, {
     name = "Hungering Stalker",
     subtitle = "Felstalker · Burning Legion",
@@ -277,7 +272,6 @@ NS.RegisterNamedMob(120575, {
     summary = [=[
         Hungering Stalkers are felstalkers located on the Broken Shore and Dalaran's Underbelly. They also appear in Azsuna, Highmountain, Stormheim, and Val'sharah during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mana Rage",
@@ -296,7 +290,7 @@ NS.RegisterNamedMob(120575, {
 -- === END: 120575 ===
 
 -- === ENTRY: 120581 ===
--- generated: 7bad9fbc3cbe
+-- generated: 03c4fca82075
 NS.RegisterNamedMob(120581, {
     name = "Draining Eye",
     subtitle = "Observer",
@@ -311,7 +305,6 @@ NS.RegisterNamedMob(120581, {
         { "Status", "Killable" },
     },
     summary = [=[Draining Eyes are observers located on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175212,
@@ -386,7 +379,7 @@ NS.RegisterNamedMob(113378, {
 -- === END: 113378 ===
 
 -- === ENTRY: 219655 ===
--- generated: 21e6a801225a
+-- generated: fa58969ed3f7
 NS.RegisterNamedMob(219655, {
     name = "Drone Abductor",
     subtitle = "Nerubian flyer · Azj-Kahet",
@@ -404,7 +397,6 @@ NS.RegisterNamedMob(219655, {
     summary = [=[
         Drone Abductors are nerubian flyers located in Dalaran. They can be seen abducting the citizens of the city.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449522,
@@ -424,7 +416,7 @@ NS.RegisterNamedMob(219655, {
 -- === END: 219655 ===
 
 -- === ENTRY: 219654 ===
--- generated: b8d100bab04a
+-- generated: e6f570aee89d
 NS.RegisterNamedMob(219654, {
     name = "Drone Bomber",
     subtitle = "Nerubian flyer · Azj-Kahet",
@@ -441,7 +433,6 @@ NS.RegisterNamedMob(219654, {
     summary = [=[
         Drone Bombers are nerubian flyers located in Dalaran. They fly high above the streets, carrying bombs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446681,
@@ -459,7 +450,7 @@ NS.RegisterNamedMob(219654, {
 -- === END: 219654 ===
 
 -- === ENTRY: 219651 ===
--- generated: b74663629806
+-- generated: 4097cc82384e
 NS.RegisterNamedMob(219651, {
     name = "Dark Apothecary",
     subtitle = "Nerubian · Azj-Kahet",
@@ -476,7 +467,6 @@ NS.RegisterNamedMob(219651, {
     summary = [=[
         Dark Apothecaries are nerubians that attack Dalaran during the War Within intro experience. They're found in the Underbelly during Rupture (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431714,
@@ -565,7 +555,7 @@ NS.RegisterNamedMob("dungeoneers_training_dummy", {
 -- === END: dungeoneers_training_dummy ===
 
 -- === ENTRY: 116192 ===
--- generated: f22e4af3c1f9
+-- generated: 686a52f73c9e
 NS.RegisterNamedMob(116192, {
     name = "Bone Servant",
     subtitle = "Skeleton",
@@ -581,7 +571,6 @@ NS.RegisterNamedMob(116192, {
     summary = [=[
         Bone Servants are skeletons summoned by Underbelly Lowlives at the Underbelly in Dalaran during Secrets in the Underbelly, and by Nethersworn Cultists at the Felbreach Hollow on the Broken Shore during Runes of Rending.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39214,
@@ -595,7 +584,7 @@ NS.RegisterNamedMob(116192, {
 -- === END: 116192 ===
 
 -- === ENTRY: 116311 ===
--- generated: cad5a435392d
+-- generated: fbbb01defe47
 NS.RegisterNamedMob(116311, {
     name = "Nethersworn Assassin",
     subtitle = "Blood elf · Nethersworn",
@@ -613,7 +602,6 @@ NS.RegisterNamedMob(116311, {
     summary = [=[
         Nethersworn Assassins are blood elf assassins found in the Legerdemain Lounge and Underbelly in Dalaran.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -696,7 +684,7 @@ NS.RegisterNamedMob(112554, {
 -- === END: 112554 ===
 
 -- === ENTRY: 32664 ===
--- generated: 7a979493530e
+-- generated: ef0f10c70650
 NS.RegisterNamedMob(32664, {
     name = "Segacedi",
     subtitle = "Shark",
@@ -715,7 +703,6 @@ NS.RegisterNamedMob(32664, {
 
         During the Purge of Dalaran, Sorin Magehand is levitating a Sunreaver citizen over Segacedi, and when engaged drops him onto the shark to be devoured.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216282,
@@ -759,7 +746,7 @@ NS.RegisterNamedMob(105338, {
 -- === END: 105338 ===
 
 -- === ENTRY: 97381 ===
--- generated: 0dd134444b22
+-- generated: cf0efe2cd1c1
 NS.RegisterNamedMob(97381, {
     name = "Screek",
     subtitle = "Bat",
@@ -773,7 +760,6 @@ NS.RegisterNamedMob(97381, {
         { "Status", "Killable" },
     },
     summary = [=[Screek is a bat located at the Underbelly in Dalaran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184371,
@@ -801,7 +787,7 @@ NS.RegisterNamedMob(97381, {
 -- === END: 97381 ===
 
 -- === ENTRY: 105339 ===
--- generated: a66ce74f2e57
+-- generated: ece1902f9b45
 NS.RegisterNamedMob(105339, {
     name = "Shadowgore Darkcaster",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -821,7 +807,6 @@ NS.RegisterNamedMob(105339, {
 
         One of them traveled to Dalaran and killed Desmond Gravesorrow before a subtlety rogue in search of intel on Akaari could speak to him. This one can be encountered by all classes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210015,
@@ -842,7 +827,7 @@ NS.RegisterNamedMob(105339, {
 -- === END: 105339 ===
 
 -- === ENTRY: 107778 ===
--- generated: 7ba2cf8d22cf
+-- generated: 670a952600e2
 NS.RegisterNamedMob(107778, {
     name = "Mana-Engorged Spiderling",
     subtitle = "Spider",
@@ -858,7 +843,6 @@ NS.RegisterNamedMob(107778, {
     summary = [=[
         Mana-Engorged Spiderlings are spiders located in the Underbelly in Dalaran. They spawn when the Rotten Egg has been destroyed. They come in red, violet, and blue color variations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140541,
@@ -872,7 +856,7 @@ NS.RegisterNamedMob(107778, {
 -- === END: 107778 ===
 
 -- === ENTRY: 105537 ===
--- generated: 56d464921717
+-- generated: 26b381b8b72e
 NS.RegisterNamedMob(105537, {
     name = "Shadowgore Bloodmaiden",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -891,7 +875,6 @@ NS.RegisterNamedMob(105537, {
 
         One of them traveled to the Legerdemain Lounge in Dalaran disguised as Akaari in order to lead the rogue adventurer and Valeera Sanguinar on a false trail.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210012,
@@ -912,7 +895,7 @@ NS.RegisterNamedMob(105537, {
 -- === END: 105537 ===
 
 -- === ENTRY: 97387 ===
--- generated: a5bf2706f121
+-- generated: 257930747889
 NS.RegisterNamedMob(97387, {
     name = "Mana Seeper",
     subtitle = "Arcane elemental",
@@ -925,7 +908,6 @@ NS.RegisterNamedMob(97387, {
         { "Location", "Circle of Wills, Dalaran" },
     },
     summary = [=[Mana Seepers are arcane elementals found in the Circle of Wills in Dalaran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183409,
@@ -949,7 +931,7 @@ NS.RegisterNamedMob(97387, {
 -- === END: 97387 ===
 
 -- === ENTRY: 98831 ===
--- generated: 631aa525e694
+-- generated: bdba4758d138
 NS.RegisterNamedMob(98831, {
     name = "Jagganoth",
     subtitle = "Annihilan · Dreadscar, Burning Legion",
@@ -967,7 +949,6 @@ NS.RegisterNamedMob(98831, {
     summary = [=[
         Jagganoth was an annihilan of the Burning Legion, acting as a subordinate of the nathrezim Mephistroth and the Overlord of the Dreadscar Rift. During the third invasion of the Burning Legion, he was killed by the Sixth of the Council of the Black Harvest, who took his place at the head of the Dreadscar forces. His corpse was later hanged and used to empower the Felblood Altar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209140,
@@ -1055,7 +1036,7 @@ NS.RegisterNamedMob(219653, {
 -- === END: 219653 ===
 
 -- === ENTRY: 219664 ===
--- generated: 09442f278e4e
+-- generated: 6df320ab2f64
 NS.RegisterNamedMob(219664, {
     name = "Rampaging Threadling",
     subtitle = "Threadling · Azj-Kahet",
@@ -1071,7 +1052,6 @@ NS.RegisterNamedMob(219664, {
         { "Status", "Killable" },
     },
     summary = [=[Rampaging Threadlings are threadlings that attack Dalaran during the War Within intro experience.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444055,
@@ -1091,7 +1071,7 @@ NS.RegisterNamedMob(219664, {
 -- === END: 219664 ===
 
 -- === ENTRY: 219661 ===
--- generated: 7b6f66d314ee
+-- generated: fbb9117b34f3
 NS.RegisterNamedMob(219661, {
     name = "Nerubian Venomspitter",
     subtitle = "Nerubian · Azj-Kahet",
@@ -1109,7 +1089,6 @@ NS.RegisterNamedMob(219661, {
     summary = [=[
         Nerubian Venomspitters are nerubians located in Dalaran. They can be seen abducting the citizens of the city.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431612,
@@ -1136,7 +1115,7 @@ NS.RegisterNamedMob(219661, {
 -- === END: 219661 ===
 
 -- === ENTRY: 219657 ===
--- generated: 779f57a7c550
+-- generated: bb08fd15718b
 NS.RegisterNamedMob(219657, {
     name = "Nerubian War-Weaver",
     subtitle = "Nerubian · Azj-Kahet",
@@ -1154,7 +1133,6 @@ NS.RegisterNamedMob(219657, {
     summary = [=[
         Nerubian War-Weavers are nerubians located in Dalaran. They can be seen abducting the citizens of the city.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432142,
@@ -1179,7 +1157,7 @@ NS.RegisterNamedMob(219657, {
 -- === END: 219657 ===
 
 -- === ENTRY: 219665 ===
--- generated: cb52a2690cb8
+-- generated: 3c418d34b72c
 NS.RegisterNamedMob(219665, {
     name = "Queensguard An'Jak Shabtir",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -1196,7 +1174,6 @@ NS.RegisterNamedMob(219665, {
     summary = [=[
         Queensguard An'Jak Shabtir is a nerubian spiderlord who attacks Dalaran during the War Within intro experience. He can be found in front of the Dalaran Merchant's Bank.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 460034,
@@ -1249,7 +1226,7 @@ NS.RegisterNamedMob(248169, {
 -- === END: 248169 ===
 
 -- === ENTRY: 241725 ===
--- generated: 4093667626be
+-- generated: 07cda4cc6a0d
 NS.RegisterNamedMob(241725, {
     name = "Fel Lord Nezmet",
     subtitle = "Burning Legion",
@@ -1264,7 +1241,6 @@ NS.RegisterNamedMob(241725, {
     summary = [=[
         Fel Lord Nezmet is a fel lord found at the Violet Citadel in Dalaran during the introduction questline of Legion Remix.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187341,
@@ -1354,7 +1330,7 @@ NS.RegisterNamedMob(114375, {
 -- === END: 114375 ===
 
 -- === ENTRY: 110721 ===
--- generated: 3afd3174b6f6
+-- generated: c7a79a148dbb
 NS.RegisterNamedMob(110721, {
     name = "Unamused Imp",
     subtitle = "Imp",
@@ -1368,7 +1344,6 @@ NS.RegisterNamedMob(110721, {
         { "Status", "Killable" },
     },
     summary = [=[Unamused Imps are imps summoned by Imp-Binding Contract in the Underbelly of Dalaran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36227,
@@ -1386,7 +1361,7 @@ NS.RegisterNamedMob(110721, {
 -- === END: 110721 ===
 
 -- === ENTRY: 97390 ===
--- generated: 303bd59b03da
+-- generated: d828a27c1b5c
 NS.RegisterNamedMob(97390, {
     name = "Thieving Scoundrel",
     subtitle = "Named Creature",
@@ -1400,7 +1375,6 @@ NS.RegisterNamedMob(97390, {
     summary = [=[
         Thieving Scoundrel is located at the Underbelly in Dalaran. It can spawn as a Mag'har orc, blood elf, goblin, and dwarf.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128096,
@@ -1469,7 +1443,7 @@ NS.RegisterNamedMob(116323, {
 -- === END: 116323 ===
 
 -- === ENTRY: akaari_shadowgore ===
--- generated: 754a77637b9b
+-- generated: 550228224227
 NS.RegisterNamedMob("akaari_shadowgore", {
     name = "Akaari Shadowgore",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1488,7 +1462,6 @@ NS.RegisterNamedMob("akaari_shadowgore", {
 
         Subtlety rogues seeking to claim the Fangs confront Akaari at her citadel in the Twisting Nether.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209237,
@@ -1705,7 +1678,7 @@ NS.RegisterNamedMob(219662, {
 -- === END: 219662 ===
 
 -- === ENTRY: 219648 ===
--- generated: 050e83d98304
+-- generated: 3f63485f7a10
 NS.RegisterNamedMob(219648, {
     name = "Skitterling Chemist",
     subtitle = "Skitterling · Azj-Kahet",
@@ -1722,7 +1695,6 @@ NS.RegisterNamedMob(219648, {
     summary = [=[
         Skitterling Chemists are skitterlings that attack Dalaran during the War Within intro experience. They're found in the Underbelly during Rupture (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442628,
@@ -1784,7 +1756,7 @@ NS.RegisterNamedMob(228427, {
 -- === END: 228427 ===
 
 -- === ENTRY: 107802 ===
--- generated: 6895e7f4bb54
+-- generated: e368e5d7a294
 NS.RegisterNamedMob(107802, {
     name = "Magdrezoth",
     subtitle = "Annihilan · Burning Legion",
@@ -1802,7 +1774,6 @@ NS.RegisterNamedMob(107802, {
     summary = [=[
         Magdrezoth is an annihilan who first appeared during Legion Invasions and also attacked Dalaran above Deadwind Pass. Afterward, he appears near the Stony Highlands in Stormheim during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240095,
@@ -1829,7 +1800,7 @@ NS.RegisterNamedMob(107802, {
 -- === END: 107802 ===
 
 -- === ENTRY: idrazuul ===
--- generated: 434df5025ac1
+-- generated: e09c822f5649
 NS.RegisterNamedMob("idrazuul", {
     name = "Idra'zuul",
     subtitle = "Fel lord · Burning Legion",
@@ -1848,7 +1819,6 @@ NS.RegisterNamedMob("idrazuul", {
 
         He previously appeared at Hillsbrad Foothills, Tanaris, and Dalaran during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223447,
@@ -1892,7 +1862,7 @@ NS.RegisterNamedMob("idrazuul", {
 -- === END: idrazuul ===
 
 -- === ENTRY: hellfire_infernal ===
--- generated: bcffa7f2954c
+-- generated: 8a2386b97f26
 NS.RegisterNamedMob("hellfire_infernal", {
     name = "Hellfire Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -1915,7 +1885,6 @@ NS.RegisterNamedMob("hellfire_infernal", {
         - Broken Shore.
         - Invasion Points.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205258,
@@ -1965,7 +1934,7 @@ NS.RegisterNamedMob("hellfire_infernal", {
 -- === END: hellfire_infernal ===
 
 -- === ENTRY: 104934 ===
--- generated: 8f4f4b697872
+-- generated: 13860b91453b
 NS.RegisterNamedMob(104934, {
     name = "Thar'gokk",
     subtitle = "Annihilan · Burning Legion",
@@ -1983,7 +1952,6 @@ NS.RegisterNamedMob(104934, {
     summary = [=[
         Thar'gokk is an annihilan that first appeared in Tanaris and Dalaran during Legion Invasions. He later reappears at Illidari Stand in Azsuna during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240095,
@@ -2010,7 +1978,7 @@ NS.RegisterNamedMob(104934, {
 -- === END: 104934 ===
 
 -- === ENTRY: blazing_imp ===
--- generated: b064c27e75a0
+-- generated: 1cb85821a999
 NS.RegisterNamedMob("blazing_imp", {
     name = "Blazing Imp",
     subtitle = "Imp · Burning Legion",
@@ -2027,7 +1995,6 @@ NS.RegisterNamedMob("blazing_imp", {
     summary = [=[
         Blazing Imps are imps that attacked Dalaran while it's above Deadwind Pass prior to the Broken Isles invasion. Later, they can be found also in Court of Stars, Warden's Court in the Vault of the Wardens, and on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203368,

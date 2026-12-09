@@ -24,7 +24,7 @@ NS.RegisterNamedMob(217118, {
 -- === END: 217118 ===
 
 -- === ENTRY: 209230 ===
--- generated: 8c27278a8a1d
+-- generated: fc3c8b5312af
 NS.RegisterNamedMob(209230, {
     name = "Kyrioss",
     subtitle = "Stormrook",
@@ -38,7 +38,6 @@ NS.RegisterNamedMob(209230, {
         { "Status", "Killable" },
     },
     summary = [=[Kyrioss is a boss in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420739,
@@ -137,7 +136,7 @@ NS.RegisterNamedMob(209230, {
 -- === END: 209230 ===
 
 -- === ENTRY: 207205 ===
--- generated: de0f277f5727
+-- generated: 8f5748d3a119
 NS.RegisterNamedMob(207205, {
     name = "Stormguard Gorren",
     subtitle = "Skardyn",
@@ -156,7 +155,6 @@ NS.RegisterNamedMob(207205, {
 
         Gorren arrived on Kyrioss in the Storm's Roost and taunted Stormrider Vokmar as he and adventurers entered the area. He then proceeded to jump off into the Crashing Storm Hall, where he was infused with the void, becoming skardyn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424737,
@@ -277,7 +275,7 @@ NS.RegisterNamedMob(207205, {
 -- === END: 207205 ===
 
 -- === ENTRY: 207207 ===
--- generated: 1678eced6ce1
+-- generated: fae8ef182b5c
 NS.RegisterNamedMob(207207, {
     name = "Voidstone Monstrosity",
     subtitle = "Golem",
@@ -291,7 +289,6 @@ NS.RegisterNamedMob(207207, {
         { "Status", "Killable" },
     },
     summary = [=[Voidstone Monstrosity (also referred to as the Skardyn Monstrosity) is a boss in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423305,
@@ -435,7 +432,7 @@ NS.RegisterNamedMob(207207, {
 -- === END: 207207 ===
 
 -- === ENTRY: 209801 ===
--- generated: 42b74e9033a6
+-- generated: a119222c1ae5
 NS.RegisterNamedMob(209801, {
     name = "Quartermaster Koratite",
     subtitle = "Skardyn",
@@ -449,7 +446,6 @@ NS.RegisterNamedMob(209801, {
         { "Status", "Killable" },
     },
     summary = [=[Quartermaster Koratite is a skardyn earthen located at the Rookery Landing in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426893,
@@ -472,7 +468,7 @@ NS.RegisterNamedMob(209801, {
 -- === END: 209801 ===
 
 -- === ENTRY: 207197 ===
--- generated: 17d690cd9a91
+-- generated: f9ea9dad77d0
 NS.RegisterNamedMob(207197, {
     name = "Cursed Rookguard",
     subtitle = "Skardyn",
@@ -487,7 +483,6 @@ NS.RegisterNamedMob(207197, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Rookguards are skardyn located throughout the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427402,
@@ -501,7 +496,7 @@ NS.RegisterNamedMob(207197, {
 -- === END: 207197 ===
 
 -- === ENTRY: 207198 ===
--- generated: ee1c1b2be958
+-- generated: fcac8ebf620f
 NS.RegisterNamedMob(207198, {
     name = "Cursed Thunderer",
     subtitle = "Skardyn",
@@ -516,7 +511,6 @@ NS.RegisterNamedMob(207198, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Thunderers are skardyn located in the Rookery Landing and Storm's Roost in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 430109,
@@ -530,7 +524,7 @@ NS.RegisterNamedMob(207198, {
 -- === END: 207198 ===
 
 -- === ENTRY: 212786 ===
--- generated: 7d3d7991801e
+-- generated: 9cb399795bd7
 NS.RegisterNamedMob(212786, {
     name = "Voidrider",
     subtitle = "Stormrook",
@@ -544,7 +538,6 @@ NS.RegisterNamedMob(212786, {
         { "Status", "Killable" },
     },
     summary = [=[Voidriders are stormrooks located in Rookery Landing and Storm's Roost in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427323,
@@ -565,7 +558,7 @@ NS.RegisterNamedMob(212786, {
 -- === END: 212786 ===
 
 -- === ENTRY: 207186 ===
--- generated: cc360bd32a79
+-- generated: 6f5004129210
 NS.RegisterNamedMob(207186, {
     name = "Unruly Stormrook",
     subtitle = "Stormrook",
@@ -579,7 +572,6 @@ NS.RegisterNamedMob(207186, {
         { "Status", "Killable" },
     },
     summary = [=[Unruly Stormrooks are stormrooks located in the Storm's Roost in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427616,
@@ -598,7 +590,7 @@ NS.RegisterNamedMob(207186, {
 -- === END: 207186 ===
 
 -- === ENTRY: 207199 ===
--- generated: 35c743f23f08
+-- generated: ce5774e13442
 NS.RegisterNamedMob(207199, {
     name = "Cursed Rooktender",
     subtitle = "Skardyn",
@@ -612,7 +604,6 @@ NS.RegisterNamedMob(207199, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Rooktenders are skardyn located in the Storm's Roost in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427260,
@@ -628,7 +619,7 @@ NS.RegisterNamedMob(207199, {
 -- === END: 207199 ===
 
 -- === ENTRY: 214421 ===
--- generated: 582d4bfaeff4
+-- generated: 56681d9458b6
 NS.RegisterNamedMob(214421, {
     name = "Coalescing Void Diffuser",
     subtitle = "Skardyn",
@@ -642,7 +633,6 @@ NS.RegisterNamedMob(214421, {
         { "Status", "Killable" },
     },
     summary = [=[Coalescing Void Diffusers are skardyn located in the Stormrider Barracks in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 430805,
@@ -665,7 +655,7 @@ NS.RegisterNamedMob(214421, {
 -- === END: 214421 ===
 
 -- === ENTRY: 214439 ===
--- generated: 88a0b6693abc
+-- generated: 72161b6b0c00
 NS.RegisterNamedMob(214439, {
     name = "Corrupted Oracle",
     subtitle = "Skardyn",
@@ -679,7 +669,6 @@ NS.RegisterNamedMob(214439, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Oracles are skardyn located in the Stormrider Barracks in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 430179,
@@ -702,7 +691,7 @@ NS.RegisterNamedMob(214439, {
 -- === END: 214439 ===
 
 -- === ENTRY: 214419 ===
--- generated: 1527ddd04543
+-- generated: e3c3b324a9ed
 NS.RegisterNamedMob(214419, {
     name = "Void-Cursed Crusher",
     subtitle = "Skardyn",
@@ -719,7 +708,6 @@ NS.RegisterNamedMob(214419, {
     summary = [=[
         Void-Cursed Crushers are skardyn located in the Stormrider Barracks, Dock Lifts, and Abandoned Mines in the Rookery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423979,
@@ -735,7 +723,7 @@ NS.RegisterNamedMob(214419, {
 -- === END: 214419 ===
 
 -- === ENTRY: 219066 ===
--- generated: f690cffc2e4a
+-- generated: 451b3fffb7e5
 NS.RegisterNamedMob(219066, {
     name = "Afflicted Civilian",
     subtitle = "Skardyn",
@@ -751,7 +739,6 @@ NS.RegisterNamedMob(219066, {
     summary = [=[
         Afflicted Civilians are skardyn located in the Abandoned Mines in the Crashing Storm Hall in the Rookery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443854,
@@ -765,7 +752,7 @@ NS.RegisterNamedMob(219066, {
 -- === END: 219066 ===
 
 -- === ENTRY: 212793 ===
--- generated: 0f4bcae9850e
+-- generated: af355b68872a
 NS.RegisterNamedMob(212793, {
     name = "Void Ascendant (Rookery)",
     subtitle = "Skardyn",
@@ -779,7 +766,6 @@ NS.RegisterNamedMob(212793, {
         { "Status", "Killable" },
     },
     summary = [=[Void Ascendants are skardyn located in the Dock Lifts and Abandoned Mines in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 430256,
@@ -798,7 +784,7 @@ NS.RegisterNamedMob(212793, {
 -- === END: 212793 ===
 
 -- === ENTRY: 207202 ===
--- generated: f98e85dcd022
+-- generated: 216d0707e7fd
 NS.RegisterNamedMob(207202, {
     name = "Void Fragment (Rookery)",
     subtitle = "Geode",
@@ -812,7 +798,6 @@ NS.RegisterNamedMob(207202, {
         { "Status", "Killable" },
     },
     summary = [=[Void Fragments are located alongside Void Ascendants in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 430288,
@@ -831,7 +816,7 @@ NS.RegisterNamedMob(207202, {
 -- === END: 207202 ===
 
 -- === ENTRY: 212739 ===
--- generated: 588809ac9475
+-- generated: 467026b0467e
 NS.RegisterNamedMob(212739, {
     name = "Consuming Voidstone",
     subtitle = "Skardyn",
@@ -845,7 +830,6 @@ NS.RegisterNamedMob(212739, {
         { "Status", "Killable" },
     },
     summary = [=[Consuming Voidstones are skardyn located in the Abandoned Mines in the Rookery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432781,
@@ -861,7 +845,7 @@ NS.RegisterNamedMob(212739, {
 -- === END: 212739 ===
 
 -- === ENTRY: 213741 ===
--- generated: 7a0114bced61
+-- generated: 418a26ecb66f
 NS.RegisterNamedMob(213741, {
     name = "Voidstone Awakened",
     subtitle = "Golem",
@@ -877,7 +861,6 @@ NS.RegisterNamedMob(213741, {
     summary = [=[
         Voidstone Awakened are golems summoned by the Voidstone Monstrosity in the Abandoned Mines in the Rookery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 429029,

@@ -29,7 +29,7 @@ NS.RegisterNamedMob(124024, {
 -- === END: 124024 ===
 
 -- === ENTRY: 131112 ===
--- generated: 748c44d315a0
+-- generated: 8d4309f18152
 NS.RegisterNamedMob(131112, {
     name = "Cutwater Striker",
     subtitle = "Human · Cutwater Corsairs",
@@ -44,7 +44,6 @@ NS.RegisterNamedMob(131112, {
         { "Status", "Killable" },
     },
     summary = [=[Cutwater Strikers are humans located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272620,
@@ -58,7 +57,7 @@ NS.RegisterNamedMob(131112, {
 -- === END: 131112 ===
 
 -- === ENTRY: 135366 ===
--- generated: 0907b984dcc8
+-- generated: b0d7d15662dc
 NS.RegisterNamedMob(135366, {
     name = "Blacktooth Arsonist",
     subtitle = "Wildhammer dwarf · Blacktooth Brawlers",
@@ -73,7 +72,6 @@ NS.RegisterNamedMob(135366, {
         { "Status", "Killable" },
     },
     summary = [=[Blacktooth Arsonists are Wildhammer dwarves located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265889,
@@ -87,7 +85,7 @@ NS.RegisterNamedMob(135366, {
 -- === END: 135366 ===
 
 -- === ENTRY: ashvane_jailer ===
--- generated: b83bc6d19bc2
+-- generated: f348b7138426
 NS.RegisterNamedMob("ashvane_jailer", {
     name = "Ashvane Jailer",
     subtitle = "Human · Ashvane Trading Company",
@@ -102,7 +100,6 @@ NS.RegisterNamedMob("ashvane_jailer", {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Jailers are humans located in the Officer Quarters in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shank",
@@ -137,7 +134,7 @@ NS.RegisterNamedMob("ashvane_jailer", {
 -- === END: ashvane_jailer ===
 
 -- === ENTRY: 140034 ===
--- generated: 844f3a6174a4
+-- generated: 73c2329910e0
 NS.RegisterNamedMob(140034, {
     name = "Bonestripper Krolusk",
     subtitle = "Krolusk",
@@ -151,7 +148,6 @@ NS.RegisterNamedMob(140034, {
         { "Status", "Killable" },
     },
     summary = [=[Bonestripper Krolusks are krolusks located on the shores of Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255595,
@@ -172,7 +168,7 @@ NS.RegisterNamedMob(140034, {
 -- === END: 140034 ===
 
 -- === ENTRY: 130026 ===
--- generated: c06d004bd686
+-- generated: 48081643b7d7
 NS.RegisterNamedMob(130026, {
     name = "Bilge Rat Seaspeaker",
     subtitle = "Saurok · Bilge Rats, Brinescale",
@@ -187,7 +183,6 @@ NS.RegisterNamedMob(130026, {
         { "Status", "Killable" },
     },
     summary = [=[Bilge Rat Seaspeakers are saurok located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258150,
@@ -208,7 +203,7 @@ NS.RegisterNamedMob(130026, {
 -- === END: 130026 ===
 
 -- === ENTRY: 127486 ===
--- generated: ea92305f3cac
+-- generated: 57cdc5765a25
 NS.RegisterNamedMob(127486, {
     name = "Ashvane Officer",
     subtitle = "Human · Ashvane Trading Company",
@@ -223,7 +218,6 @@ NS.RegisterNamedMob(127486, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Officers are humans located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258313,
@@ -246,7 +240,7 @@ NS.RegisterNamedMob(127486, {
 -- === END: 127486 ===
 
 -- === ENTRY: 127497 ===
--- generated: 47596a6fa619
+-- generated: f5eb534a7aa9
 NS.RegisterNamedMob(127497, {
     name = "Ashvane Warden",
     subtitle = "Human · Ashvane Trading Company",
@@ -261,7 +255,6 @@ NS.RegisterNamedMob(127497, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Wardens are humans located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heavily Armed",
@@ -278,7 +271,7 @@ NS.RegisterNamedMob(127497, {
 -- === END: 127497 ===
 
 -- === ENTRY: 147205 ===
--- generated: 88daad89d3be
+-- generated: 4cdd5df963be
 NS.RegisterNamedMob(147205, {
     name = "Warden Amical",
     subtitle = "Human · Kul Tiras",
@@ -293,7 +286,6 @@ NS.RegisterNamedMob(147205, {
         { "Status", "Killable" },
     },
     summary = [=[Warden Amical is a human located in Tol Dagor during the extraction of Priscilla Ashvane.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270017,
@@ -336,7 +328,7 @@ NS.RegisterNamedMob(130582, {
 -- === END: 130582 ===
 
 -- === ENTRY: 130028 ===
--- generated: c51181419931
+-- generated: 71213d50de77
 NS.RegisterNamedMob(130028, {
     name = "Ashvane Priest",
     subtitle = "Human · Ashvane Trading Company",
@@ -351,7 +343,6 @@ NS.RegisterNamedMob(130028, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Priests are humans located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258938,
@@ -374,7 +365,7 @@ NS.RegisterNamedMob(130028, {
 -- === END: 130028 ===
 
 -- === ENTRY: 127488 ===
--- generated: cae3976f29eb
+-- generated: f4e453342fd4
 NS.RegisterNamedMob(127488, {
     name = "Ashvane Flamecaster",
     subtitle = "Human · Ashvane Trading Company",
@@ -389,7 +380,6 @@ NS.RegisterNamedMob(127488, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Flamecasters are humans located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258869,
@@ -408,7 +398,7 @@ NS.RegisterNamedMob(127488, {
 -- === END: 127488 ===
 
 -- === ENTRY: 135706 ===
--- generated: 1ed82326ed98
+-- generated: 2565e28203cf
 NS.RegisterNamedMob(135706, {
     name = "Bilge Rat Looter",
     subtitle = "Vulpera · Bilge Rats",
@@ -424,7 +414,6 @@ NS.RegisterNamedMob(135706, {
         { "Status", "Killable" },
     },
     summary = [=[Bilge Rat Looters are vulpera located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258133,
@@ -501,7 +490,7 @@ NS.RegisterNamedMob(130685, {
 -- === END: 130685 ===
 
 -- === ENTRY: 131445 ===
--- generated: 0e3bd77df5a3
+-- generated: a89859bcb80b
 NS.RegisterNamedMob(131445, {
     name = "Block Warden",
     subtitle = "Human · Ashvane Trading Company",
@@ -517,7 +506,6 @@ NS.RegisterNamedMob(131445, {
         { "Status", "Killable" },
     },
     summary = [=[Block Wardens are humans located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heavily Armed",
@@ -534,7 +522,7 @@ NS.RegisterNamedMob(131445, {
 -- === END: 131445 ===
 
 -- === ENTRY: 130027 ===
--- generated: fe265f2dc4a4
+-- generated: e37f4516ebb3
 NS.RegisterNamedMob(130027, {
     name = "Ashvane Marine",
     subtitle = "Human · Ashvane Trading Company",
@@ -550,7 +538,6 @@ NS.RegisterNamedMob(130027, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Marines are humans located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185857,
@@ -578,7 +565,7 @@ NS.RegisterNamedMob(130027, {
 -- === END: 130027 ===
 
 -- === ENTRY: 131785 ===
--- generated: c82f9fd193ad
+-- generated: 3fff83cc0027
 NS.RegisterNamedMob(131785, {
     name = "Buzzing Drone",
     subtitle = "Roach",
@@ -592,7 +579,6 @@ NS.RegisterNamedMob(131785, {
         { "Status", "Killable" },
     },
     summary = [=[Buzzing Drones are roaches located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260016,
@@ -608,7 +594,7 @@ NS.RegisterNamedMob(131785, {
 -- === END: 131785 ===
 
 -- === ENTRY: 127482 ===
--- generated: 7ddd7567524d
+-- generated: cac185119e55
 NS.RegisterNamedMob(127482, {
     name = "Sewer Vicejaw",
     subtitle = "Crocolisk",
@@ -625,7 +611,6 @@ NS.RegisterNamedMob(127482, {
     summary = [=[
         Sewer Vicejaws are crocolisks located in the Sodden Depths in Tol Dagor. They can be found eating the remains of Despondent Scallywags.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258079,
@@ -667,7 +652,7 @@ NS.RegisterNamedMob(148591, {
 -- === END: 148591 ===
 
 -- === ENTRY: 130655 ===
--- generated: dd686efc523a
+-- generated: 7e797fd05588
 NS.RegisterNamedMob(130655, {
     name = "Bobby Howlis",
     subtitle = "Worgen",
@@ -681,7 +666,6 @@ NS.RegisterNamedMob(130655, {
         { "Status", "Killable" },
     },
     summary = [=[Bobby Howlis is the brother of Jes Howlis that assists him in the heroic version of the encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260066,
@@ -718,7 +702,7 @@ NS.RegisterNamedMob(130655, {
 -- === END: 130655 ===
 
 -- === ENTRY: 127479 ===
--- generated: afb29e163423
+-- generated: 4a5ef9308fee
 NS.RegisterNamedMob(127479, {
     name = "The Sand Queen",
     subtitle = "Krolusk",
@@ -735,7 +719,6 @@ NS.RegisterNamedMob(127479, {
     summary = [=[
         The Sand Queen is the first boss of Tol Dagor. She first appeared during the quest Out Like Flynn as the Alliance adventurer and Flynn Fairwind escaped the prison of Tol Dagor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call of the Sand Queen",
@@ -825,7 +808,7 @@ NS.RegisterNamedMob(127479, {
 -- === END: 127479 ===
 
 -- === ENTRY: 133972 ===
--- generated: 18cb472b9358
+-- generated: 3f73bc466b64
 NS.RegisterNamedMob(133972, {
     name = "Heavy Cannon",
     subtitle = "Cannon",
@@ -841,7 +824,6 @@ NS.RegisterNamedMob(133972, {
     summary = [=[
         Heavy Cannons are cannons located at the Overseer's Redoubt in Tol Dagor. They can be used to attack enemies, although allies caught in the line of fire will take damage all the same. They can be used to ignite Munitions Barrels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263197,
@@ -882,7 +864,7 @@ NS.RegisterNamedMob(140033, {
 -- === END: 140033 ===
 
 -- === ENTRY: 130025 ===
--- generated: a332f7e81de4
+-- generated: 6c9b3c52467c
 NS.RegisterNamedMob(130025, {
     name = "Irontide Thug",
     subtitle = "Human · Irontide Raiders",
@@ -897,7 +879,6 @@ NS.RegisterNamedMob(130025, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Thugs are humans located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258128,
@@ -938,7 +919,7 @@ NS.RegisterNamedMob(134906, {
 -- === END: 134906 ===
 
 -- === ENTRY: 135448 ===
--- generated: 5d6cb3b03432
+-- generated: 2f7e9f3a5108
 NS.RegisterNamedMob(135448, {
     name = "Gol'than the Malodorous",
     subtitle = "Ooze",
@@ -952,7 +933,6 @@ NS.RegisterNamedMob(135448, {
         { "Status", "Killable" },
     },
     summary = [=[Gol'than the Malodorous is an ooze located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sewage Eruption",
@@ -975,7 +955,7 @@ NS.RegisterNamedMob(135448, {
 -- === END: 135448 ===
 
 -- === ENTRY: 127484 ===
--- generated: 25a1ee8ebbdf
+-- generated: f19fe3a3114c
 NS.RegisterNamedMob(127484, {
     name = "Jes Howlis",
     subtitle = "Worgen",
@@ -990,7 +970,6 @@ NS.RegisterNamedMob(127484, {
         { "Status", "Killable" },
     },
     summary = [=[Jes Howlis is the second boss of Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flashing Daggers",
@@ -1125,7 +1104,7 @@ NS.RegisterNamedMob(127484, {
 -- === END: 127484 ===
 
 -- === ENTRY: 127503 ===
--- generated: a113a8d177e6
+-- generated: bfb5cb98f104
 NS.RegisterNamedMob(127503, {
     name = "Overseer Korgus",
     subtitle = "Human",
@@ -1140,7 +1119,6 @@ NS.RegisterNamedMob(127503, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Korgus is the last boss of Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heartstopper Venom",
@@ -1324,7 +1302,7 @@ NS.RegisterNamedMob(127478, {
 -- === END: 127478 ===
 
 -- === ENTRY: 137098 ===
--- generated: 8c9630051ef1
+-- generated: 32ef781bd4db
 NS.RegisterNamedMob(137098, {
     name = "Liskorath",
     subtitle = "Saurolisk",
@@ -1336,7 +1314,6 @@ NS.RegisterNamedMob(137098, {
         { "Status", "Killable" },
     },
     summary = [=[Liskorath is a saurolisk located in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269340,
@@ -1365,7 +1342,7 @@ NS.RegisterNamedMob(137098, {
 -- === END: 137098 ===
 
 -- === ENTRY: 127490 ===
--- generated: f285506ad5bc
+-- generated: 595a0b6994a8
 NS.RegisterNamedMob(127490, {
     name = "Knight Captain Valyri",
     subtitle = "Human",
@@ -1380,7 +1357,6 @@ NS.RegisterNamedMob(127490, {
         { "Status", "Killable" },
     },
     summary = [=[Knight Captain Valyri is the third boss of Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Arsenal",
@@ -1484,7 +1460,7 @@ NS.RegisterNamedMob(130683, {
 -- === END: 130683 ===
 
 -- === ENTRY: 133597 ===
--- generated: af169bdff15a
+-- generated: 8bab70a527c7
 NS.RegisterNamedMob(133597, {
     name = "Tiragarde Barracuda",
     subtitle = "Shark",
@@ -1497,7 +1473,6 @@ NS.RegisterNamedMob(133597, {
         { "Location", "Tol Dagor" },
     },
     summary = [=[Tiragarde Barracudas are sharks located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262541,
@@ -1511,7 +1486,7 @@ NS.RegisterNamedMob(133597, {
 -- === END: 133597 ===
 
 -- === ENTRY: 127480 ===
--- generated: 599d1f3029de
+-- generated: 1b12ae40699a
 NS.RegisterNamedMob(127480, {
     name = "Stinging Parasite",
     subtitle = "Roach",
@@ -1524,7 +1499,6 @@ NS.RegisterNamedMob(127480, {
         { "Location", "Tol Dagor" },
     },
     summary = [=[Stinging Parasites are roaches located in Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258075,
@@ -1540,7 +1514,7 @@ NS.RegisterNamedMob(127480, {
 -- === END: 127480 ===
 
 -- === ENTRY: 127381 ===
--- generated: 6b41b9dfe972
+-- generated: 895d97fc12c9
 NS.RegisterNamedMob(127381, {
     name = "Silt Crab",
     subtitle = "Deepsea crab",
@@ -1555,7 +1529,6 @@ NS.RegisterNamedMob(127381, {
         { "Status", "Killable" },
     },
     summary = [=[Silt Crabs are deepsea crabs located on the shores of Tol Dagor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258058,

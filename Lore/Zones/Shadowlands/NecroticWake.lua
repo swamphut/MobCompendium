@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 165824 ===
--- generated: f4f1765cc8e2
+-- generated: 3da24f1519bf
 NS.RegisterNamedMob(165824, {
     name = "Nar'zudah",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(165824, {
         { "Status", "Killable" },
     },
     summary = [=[Nar'zudah is a Maldraxxi necromancer located in Final Toll in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335141,
@@ -109,7 +108,7 @@ NS.RegisterNamedMob(164479, {
 -- === END: 164479 ===
 
 -- === ENTRY: 165911 ===
--- generated: 376bf76b15e6
+-- generated: a8abe01109be
 NS.RegisterNamedMob(165911, {
     name = "Loyal Creation",
     subtitle = "Maldraxxi abomination",
@@ -123,7 +122,6 @@ NS.RegisterNamedMob(165911, {
         { "Status", "Killable" },
     },
     summary = [=[Loyal Creations are abominations located in the Stitchwerks in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320696,
@@ -151,7 +149,7 @@ NS.RegisterNamedMob(165911, {
 -- === END: 165911 ===
 
 -- === ENTRY: 165872 ===
--- generated: 31d9b5aae94d
+-- generated: 814a37ee0b97
 NS.RegisterNamedMob(165872, {
     name = "Flesh Crafter",
     subtitle = "Undead · House of Constructs",
@@ -166,7 +164,6 @@ NS.RegisterNamedMob(165872, {
         { "Status", "Killable" },
     },
     summary = [=[Flesh Crafters are undead located in the Stitchwerks in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 327130,
@@ -248,7 +245,7 @@ NS.RegisterNamedMob(166945, {
 -- === END: 166945 ===
 
 -- === ENTRY: 166302 ===
--- generated: d0ec82658a7a
+-- generated: d023c98bd778
 NS.RegisterNamedMob(166302, {
     name = "Corpse Harvester",
     subtitle = "Undead",
@@ -262,7 +259,6 @@ NS.RegisterNamedMob(166302, {
         { "Status", "Killable" },
     },
     summary = [=[Corpse Harvesters are mad scientists located in the Grim Harvest in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334748,
@@ -281,7 +277,7 @@ NS.RegisterNamedMob(166302, {
 -- === END: 166302 ===
 
 -- === ENTRY: 174786 ===
--- generated: 6c9380a9053b
+-- generated: 1eafcc28a13e
 NS.RegisterNamedMob(174786, {
     name = "Brittlebone Crossbowman",
     subtitle = "Maldraxxi skeleton",
@@ -298,7 +294,6 @@ NS.RegisterNamedMob(174786, {
     summary = [=[
         Brittlebone Crossbowmen are Maldraxxi skeletons located at the Fall of Courage in the Necrotic Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328687,
@@ -312,7 +307,7 @@ NS.RegisterNamedMob(174786, {
 -- === END: 174786 ===
 
 -- === ENTRY: 163126 ===
--- generated: 0178f975af97
+-- generated: 23449cbcc6bd
 NS.RegisterNamedMob(163126, {
     name = "Brittlebone Mage",
     subtitle = "Maldraxxi skeleton",
@@ -326,7 +321,6 @@ NS.RegisterNamedMob(163126, {
         { "Status", "Killable" },
     },
     summary = [=[Brittlebone Mages are Maldraxxi skeletons located at the Fall of Courage in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333602,
@@ -352,7 +346,7 @@ NS.RegisterNamedMob(163126, {
 -- === END: 163126 ===
 
 -- === ENTRY: 163621 ===
--- generated: 30cde2459e74
+-- generated: 90eba6c5fc31
 NS.RegisterNamedMob(163621, {
     name = "Goregrind",
     subtitle = "Maldraxxi abomination",
@@ -366,7 +360,6 @@ NS.RegisterNamedMob(163621, {
         { "Status", "Killable" },
     },
     summary = [=[Goregrind is an abomination located in the Stitchwerks in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333477,
@@ -394,7 +387,7 @@ NS.RegisterNamedMob(163621, {
 -- === END: 163621 ===
 
 -- === ENTRY: 163622 ===
--- generated: d3de7bbfe33f
+-- generated: cc5f7f67f6f7
 NS.RegisterNamedMob(163622, {
     name = "Goregrind Bits",
     subtitle = "Abomination leftover",
@@ -408,7 +401,6 @@ NS.RegisterNamedMob(163622, {
         { "Status", "Killable" },
     },
     summary = [=[Goregrind Bits are abomination leftovers located in the Stitchwerks in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338022,
@@ -422,7 +414,7 @@ NS.RegisterNamedMob(163622, {
 -- === END: 163622 ===
 
 -- === ENTRY: 164702 ===
--- generated: d5f04f868b0f
+-- generated: 5c62d1ee8bee
 NS.RegisterNamedMob(164702, {
     name = "Carrion Worm (Necrotic Wake)",
     subtitle = "Larva",
@@ -436,7 +428,6 @@ NS.RegisterNamedMob(164702, {
         { "Status", "Killable" },
     },
     summary = [=[Carrion Worms are larvae summoned by Blightbone at the Grim Harvest in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320614,
@@ -471,7 +462,7 @@ NS.RegisterNamedMob(164702, {
 -- === END: 164702 ===
 
 -- === ENTRY: 173016 ===
--- generated: 4c5fd25fa45a
+-- generated: af5e2b052b62
 NS.RegisterNamedMob(173016, {
     name = "Corpse Collector",
     subtitle = "Mad scientist",
@@ -485,7 +476,6 @@ NS.RegisterNamedMob(173016, {
         { "Status", "Killable" },
     },
     summary = [=[Corpse Collectors are mad scientists found at the Stitchwerks in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334748,
@@ -511,7 +501,7 @@ NS.RegisterNamedMob(173016, {
 -- === END: 173016 ===
 
 -- === ENTRY: 171095 ===
--- generated: e4f6248cc2ef
+-- generated: 8f4fbaf9fbb2
 NS.RegisterNamedMob(171095, {
     name = "Grisly Colossus",
     subtitle = "Maldraxxi skeleton",
@@ -527,7 +517,6 @@ NS.RegisterNamedMob(171095, {
     summary = [=[
         The Grisly Colossus is a Maldraxxi skeleton that is summoned by interacting with the Grisly Curio in the southern corner of Amarth's encounter area at the Fall of Courage in the Necrotic Wake. For Bountiful Harvest, it needs to be killed on Mythic difficulty and then Amarth has to use his Final Harvest ability on its corpse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324323,
@@ -548,7 +537,7 @@ NS.RegisterNamedMob(171095, {
 -- === END: 171095 ===
 
 -- === ENTRY: 172981 ===
--- generated: f2a87741f934
+-- generated: 8e739c77802f
 NS.RegisterNamedMob(172981, {
     name = "Kyrian Stitchwerk",
     subtitle = "Maldraxxi abomination",
@@ -562,7 +551,6 @@ NS.RegisterNamedMob(172981, {
         { "Status", "Killable" },
     },
     summary = [=[Kyrian Stitchwerks are Maldraxxi abominations found at the Stitchwerks in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338456,
@@ -583,7 +571,7 @@ NS.RegisterNamedMob(172981, {
 -- === END: 172981 ===
 
 -- === ENTRY: 167731 ===
--- generated: 2e953c3e441d
+-- generated: a0c9eaf1a92d
 NS.RegisterNamedMob(167731, {
     name = "Separation Assistant",
     subtitle = "Maldraxxi",
@@ -599,7 +587,6 @@ NS.RegisterNamedMob(167731, {
     summary = [=[
         Separation Assistants are Maldraxxi mad scientists located in the Stitchwerks in the Necrotic Wake, as part of the precursor to the Surgeon Stitchflesh encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338606,
@@ -715,7 +702,7 @@ NS.RegisterNamedMob(166882, {
 -- === END: 166882 ===
 
 -- === ENTRY: 163619 ===
--- generated: 9c1ffb528d0a
+-- generated: 343a2c7cbd25
 NS.RegisterNamedMob(163619, {
     name = "Zolramus Bonecarver",
     subtitle = "Maldraxxi necromancer",
@@ -731,7 +718,6 @@ NS.RegisterNamedMob(163619, {
     summary = [=[
         Zolramus Bonecarvers are Maldraxxi necromancers located in the Final Toll and Fall of Courage in the Necrotic Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321807,
@@ -747,7 +733,7 @@ NS.RegisterNamedMob(163619, {
 -- === END: 163619 ===
 
 -- === ENTRY: 173044 ===
--- generated: 3930ec506773
+-- generated: 29113cde56da
 NS.RegisterNamedMob(173044, {
     name = "Stitching Assistant",
     subtitle = "Maldraxxi",
@@ -763,7 +749,6 @@ NS.RegisterNamedMob(173044, {
     summary = [=[
         Stitching Assistants are Maldraxxi mad scientists located in the Stitchwerks in the Necrotic Wake, as part of the precursor to the Surgeon Stitchflesh encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334748,
@@ -789,7 +774,7 @@ NS.RegisterNamedMob(173044, {
 -- === END: 173044 ===
 
 -- === ENTRY: 164414 ===
--- generated: 83cda285adc5
+-- generated: 98480b37b7c5
 NS.RegisterNamedMob(164414, {
     name = "Reanimated Mage",
     subtitle = "Maldraxxi skeleton",
@@ -805,7 +790,6 @@ NS.RegisterNamedMob(164414, {
     summary = [=[
         Reanimated Mages are Maldraxxi skeletons located in the Fall of Courage in the Necrotic Wake summoned by Amarth during his encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328664,
@@ -833,7 +817,7 @@ NS.RegisterNamedMob(164414, {
 -- === END: 164414 ===
 
 -- === ENTRY: 165919 ===
--- generated: af8c7fb19dcf
+-- generated: a4f25cca7a79
 NS.RegisterNamedMob(165919, {
     name = "Skeletal Marauder",
     subtitle = "Maldraxxi skeleton",
@@ -850,7 +834,6 @@ NS.RegisterNamedMob(165919, {
     summary = [=[
         Skeletal Marauders are Maldraxxi skeletons located in the Final Toll and Fall of Courage in the Necrotic Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343470,
@@ -878,7 +861,7 @@ NS.RegisterNamedMob(165919, {
 -- === END: 165919 ===
 
 -- === ENTRY: 174783 ===
--- generated: 6ee3099b7363
+-- generated: 4c2453a58423
 NS.RegisterNamedMob(174783, {
     name = "Opeth",
     subtitle = "Maldraxxi necromancer",
@@ -892,7 +875,6 @@ NS.RegisterNamedMob(174783, {
         { "Status", "Killable" },
     },
     summary = [=[Opeth is a Maldraxxi necromancer located in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343504,
@@ -906,7 +888,7 @@ NS.RegisterNamedMob(174783, {
 -- === END: 174783 ===
 
 -- === ENTRY: 165197 ===
--- generated: 20d29fdd3763
+-- generated: f7d556d2cc36
 NS.RegisterNamedMob(165197, {
     name = "Skeletal Monstrosity",
     subtitle = "Boneguard",
@@ -921,7 +903,6 @@ NS.RegisterNamedMob(165197, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Monstrosity is a boneguard located in the Fall of Courage in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324381,
@@ -978,7 +959,7 @@ NS.RegisterNamedMob(164427, {
 -- === END: 164427 ===
 
 -- === ENTRY: 165222 ===
--- generated: 9f71a29b2a20
+-- generated: 40e055558613
 NS.RegisterNamedMob(165222, {
     name = "Zolramus Bonemender",
     subtitle = "Maldraxxi necromancer",
@@ -994,7 +975,6 @@ NS.RegisterNamedMob(165222, {
     summary = [=[
         Zolramus Bonemenders are Maldraxxi necromancers located in the Final Toll and Fall of Courage in the Necrotic Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335143,
@@ -1015,7 +995,7 @@ NS.RegisterNamedMob(165222, {
 -- === END: 165222 ===
 
 -- === ENTRY: 166266 ===
--- generated: b9078d4a3a57
+-- generated: fe3eb3836494
 NS.RegisterNamedMob(166266, {
     name = "Spare Parts (Necrotic Wake)",
     subtitle = "Named Creature",
@@ -1028,7 +1008,6 @@ NS.RegisterNamedMob(166266, {
         { "Status", "Killable" },
     },
     summary = [=[Spare Parts are crawling spines and crawling hands located in the Stitchwerks in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334610,
@@ -1042,7 +1021,7 @@ NS.RegisterNamedMob(166266, {
 -- === END: 166266 ===
 
 -- === ENTRY: 168246 ===
--- generated: 48a84cb4353e
+-- generated: fdc1d7dfdca7
 NS.RegisterNamedMob(168246, {
     name = "Reanimated Crossbowman",
     subtitle = "Maldraxxi skeleton",
@@ -1058,7 +1037,6 @@ NS.RegisterNamedMob(168246, {
     summary = [=[
         Reanimated Crossbowmen are Maldraxxi skeletons located in the Fall of Courage in the Necrotic Wake, summoned by Amarth during his encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333629,
@@ -1072,7 +1050,7 @@ NS.RegisterNamedMob(168246, {
 -- === END: 168246 ===
 
 -- === ENTRY: 164578 ===
--- generated: ac767caf0200
+-- generated: 272443d997dc
 NS.RegisterNamedMob(164578, {
     name = "Stitchflesh's Creation",
     subtitle = "Maldraxxi abomination",
@@ -1088,7 +1066,6 @@ NS.RegisterNamedMob(164578, {
     summary = [=[
         Stitchflesh's Creations are Maldraxxi abominations summoned by Surgeon Stitchflesh in the Necrotic Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 348170,
@@ -1116,7 +1093,7 @@ NS.RegisterNamedMob(164578, {
 -- === END: 164578 ===
 
 -- === ENTRY: 163620 ===
--- generated: 81924c8f5e6a
+-- generated: 50c236287079
 NS.RegisterNamedMob(163620, {
     name = "Rotspew",
     subtitle = "Maldraxxi abomination",
@@ -1130,7 +1107,6 @@ NS.RegisterNamedMob(163620, {
         { "Status", "Killable" },
     },
     summary = [=[Rotspew is an abomination located in the Stitchwerks in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320376,
@@ -1158,7 +1134,7 @@ NS.RegisterNamedMob(163620, {
 -- === END: 163620 ===
 
 -- === ENTRY: 163623 ===
--- generated: 51f0f8cdbb41
+-- generated: 59f3cca4a0b3
 NS.RegisterNamedMob(163623, {
     name = "Rotspew Leftovers",
     subtitle = "Abomination leftover",
@@ -1172,7 +1148,6 @@ NS.RegisterNamedMob(163623, {
         { "Status", "Killable" },
     },
     summary = [=[Rotspew Leftovers are abomination leftovers located in the Stitchwerks in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338022,
@@ -1206,7 +1181,7 @@ NS.RegisterNamedMob(171500, {
 -- === END: 171500 ===
 
 -- === ENTRY: 164815 ===
--- generated: 77de741b3db3
+-- generated: c6288ae95d7d
 NS.RegisterNamedMob(164815, {
     name = "Zolramus Siphoner",
     subtitle = "Maldraxxi necromancer",
@@ -1220,7 +1195,6 @@ NS.RegisterNamedMob(164815, {
         { "Status", "Killable" },
     },
     summary = [=[Zolramus Siphoners are Maldraxxi necromancers located in the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320839,
@@ -1236,7 +1210,7 @@ NS.RegisterNamedMob(164815, {
 -- === END: 164815 ===
 
 -- === ENTRY: 163618 ===
--- generated: 632410e9e91e
+-- generated: 0eb2a9d35e6e
 NS.RegisterNamedMob(163618, {
     name = "Zolramus Necromancer",
     subtitle = "Maldraxxi necromancer",
@@ -1253,7 +1227,6 @@ NS.RegisterNamedMob(163618, {
     summary = [=[
         Zolramus Necromancers are Maldraxxi necromancers located in the Final Toll and Fall of Courage in the Necrotic Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321780,

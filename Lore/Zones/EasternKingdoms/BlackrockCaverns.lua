@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 40013 ===
--- generated: e2708d1c6115
+-- generated: 4fe8400bfd3d
 NS.RegisterNamedMob(40013, {
     name = "Buster",
     subtitle = "Core hound",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(40013, {
         { "Location", "Beauty's Lair, Blackrock Caverns" },
     },
     summary = [=[Buster is one of four pets accompanying Beauty, an optional boss in Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76665,
@@ -38,7 +37,7 @@ NS.RegisterNamedMob(40013, {
 -- === END: 40013 ===
 
 -- === ENTRY: 40817 ===
--- generated: 37ea698913f3
+-- generated: 3de60dd07325
 NS.RegisterNamedMob(40817, {
     name = "Shadow of Obsidius",
     subtitle = "Earth ascendant",
@@ -51,7 +50,6 @@ NS.RegisterNamedMob(40817, {
         { "Location", "Blackrock Caverns" },
     },
     summary = [=[The Shadows of Obsidius are reflections of Ascendant Lord Obsidius that assist during the battle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Twitchy",
@@ -72,7 +70,7 @@ NS.RegisterNamedMob(40817, {
 -- === END: 40817 ===
 
 -- === ENTRY: 40011 ===
--- generated: 522052b82698
+-- generated: abee51506a28
 NS.RegisterNamedMob(40011, {
     name = "Spot (core hound)",
     subtitle = "Core hound",
@@ -85,7 +83,6 @@ NS.RegisterNamedMob(40011, {
         { "Location", "Beauty's Lair, Blackrock Caverns" },
     },
     summary = [=[Spot is one of four pets accompanying Beauty, an optional boss in Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76665,
@@ -106,7 +103,7 @@ NS.RegisterNamedMob(40011, {
 -- === END: 40011 ===
 
 -- === ENTRY: 40084 ===
--- generated: fe086c3153d8
+-- generated: b0a6ea7926ec
 NS.RegisterNamedMob(40084, {
     name = "Bellows Slave",
     subtitle = "Trogg",
@@ -120,7 +117,6 @@ NS.RegisterNamedMob(40084, {
         { "Status", "Killable" },
     },
     summary = [=[Bellows Slaves are trogg slaves found at the Twilight Forge in Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76622,
@@ -208,7 +204,7 @@ NS.RegisterNamedMob(39985, {
 -- === END: 39985 ===
 
 -- === ENTRY: 39679 ===
--- generated: ae11952d4cfe
+-- generated: 53f80bd73c6c
 NS.RegisterNamedMob(39679, {
     name = "Corla, Herald of Twilight",
     subtitle = "Human · Twilight's Hammer",
@@ -224,7 +220,6 @@ NS.RegisterNamedMob(39679, {
         { "Status", "Killable" },
     },
     summary = [=[Corla, Herald of Twilight is the second and an optional boss of the Blackrock Caverns in Cataclysm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Evolution",
@@ -367,7 +362,7 @@ NS.RegisterNamedMob(39679, {
 -- === END: 39679 ===
 
 -- === ENTRY: 39665 ===
--- generated: eb14499b8e68
+-- generated: c1050719fe24
 NS.RegisterNamedMob(39665, {
     name = "Rom'ogg Bonecrusher",
     subtitle = "Ogre lord · Twilight's Hammer",
@@ -382,7 +377,6 @@ NS.RegisterNamedMob(39665, {
         { "Status", "Killable" },
     },
     summary = [=[Rom'ogg Bonecrusher is the first boss of the Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Quake",
@@ -530,7 +524,7 @@ NS.RegisterNamedMob(39700, {
 -- === END: 39700 ===
 
 -- === ENTRY: 40021 ===
--- generated: 41c8391290cf
+-- generated: 6575d73674a9
 NS.RegisterNamedMob(40021, {
     name = "Incendiary Spark",
     subtitle = "Fire elemental",
@@ -544,7 +538,6 @@ NS.RegisterNamedMob(40021, {
         { "Status", "Killable" },
     },
     summary = [=[Incendiary Sparks are fire elementals found at the Scar of the Worldbreaker in Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76718,
@@ -585,7 +578,7 @@ NS.RegisterNamedMob(50376, {
 -- === END: 50376 ===
 
 -- === ENTRY: 39705 ===
--- generated: bb6eff05116c
+-- generated: 0e9e127183fe
 NS.RegisterNamedMob(39705, {
     name = "Ascendant Lord Obsidius",
     subtitle = "Earth ascendant · Twilight's Hammer",
@@ -602,7 +595,6 @@ NS.RegisterNamedMob(39705, {
     summary = [=[
         Ascendant Lord Obsidius is the last boss of Blackrock Caverns in World of Warcraft: Cataclysm. He used to be a shaman called Dessirik the Depraved.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Transformation",
@@ -700,7 +692,7 @@ NS.RegisterNamedMob(39705, {
 -- === END: 39705 ===
 
 -- === ENTRY: 40015 ===
--- generated: 00f8ddb44902
+-- generated: 0603ac265d4b
 NS.RegisterNamedMob(40015, {
     name = "Runty",
     subtitle = "Core hound",
@@ -713,7 +705,6 @@ NS.RegisterNamedMob(40015, {
         { "Location", "Beauty's Lair, Blackrock Caverns" },
     },
     summary = [=[Runty is one of four pets accompanying Beauty, an optional boss in Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76665,
@@ -734,7 +725,7 @@ NS.RegisterNamedMob(40015, {
 -- === END: 40015 ===
 
 -- === ENTRY: 39987 ===
--- generated: a6fc34ff32be
+-- generated: ad271d3574be
 NS.RegisterNamedMob(39987, {
     name = "Evolved Twilight Zealot",
     subtitle = "Twilight drakonid · Twilight's Hammer",
@@ -751,7 +742,6 @@ NS.RegisterNamedMob(39987, {
     summary = [=[
         Evolved Twilight Zealots are twilight drakonid or ascendants found in Blackrock Caverns. They are transformed Twilight Zealots.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76575,
@@ -815,7 +805,7 @@ NS.RegisterNamedMob(39987, {
 -- === END: 39987 ===
 
 -- === ENTRY: 40008 ===
--- generated: 93cc12632cfb
+-- generated: aba17d81c8ca
 NS.RegisterNamedMob(40008, {
     name = "Lucky (core hound)",
     subtitle = "Core hound",
@@ -828,7 +818,6 @@ NS.RegisterNamedMob(40008, {
         { "Location", "Beauty's Lair, Blackrock Caverns" },
     },
     summary = [=[Lucky is one of four pets accompanying Beauty, an optional boss in Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76665,
@@ -869,7 +858,7 @@ NS.RegisterNamedMob(40004, {
 -- === END: 40004 ===
 
 -- === ENTRY: 39994 ===
--- generated: 37e7a6c14be2
+-- generated: 0732bb961124
 NS.RegisterNamedMob(39994, {
     name = "Conflagration",
     subtitle = "Fire elemental",
@@ -882,7 +871,6 @@ NS.RegisterNamedMob(39994, {
         { "Location", "Twilight Forge, Blackrock Caverns" },
     },
     summary = [=[Conflagrations are fire elementals located at the Twilight Forge in the Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75077,
@@ -910,7 +898,7 @@ NS.RegisterNamedMob(39994, {
 -- === END: 39994 ===
 
 -- === ENTRY: 39982 ===
--- generated: 139c29b31dd6
+-- generated: a673c237d701
 NS.RegisterNamedMob(39982, {
     name = "Crazed Mage",
     subtitle = "Named Creature",
@@ -922,7 +910,6 @@ NS.RegisterNamedMob(39982, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Mages are located in the Chamber of Incineration in the Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76509,
@@ -946,7 +933,7 @@ NS.RegisterNamedMob(39982, {
 -- === END: 39982 ===
 
 -- === ENTRY: 39698 ===
--- generated: b03009f62f9d
+-- generated: 7dd420dbc99a
 NS.RegisterNamedMob(39698, {
     name = "Karsh Steelbender",
     subtitle = "Drakonid · Twilight's Hammer",
@@ -963,7 +950,6 @@ NS.RegisterNamedMob(39698, {
     summary = [=[
         Karsh Steelbender is the third boss of Blackrock Caverns in World of Warcraft: Cataclysm. He is a twilight drakonid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75842,
@@ -1069,7 +1055,7 @@ NS.RegisterNamedMob(39698, {
 -- === END: 39698 ===
 
 -- === ENTRY: 40017 ===
--- generated: 0030c8377b31
+-- generated: 3aba8a279455
 NS.RegisterNamedMob(40017, {
     name = "Twilight Element Warden",
     subtitle = "Tauren · Twilight's Hammer",
@@ -1084,7 +1070,6 @@ NS.RegisterNamedMob(40017, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Element Wardens are tauren found at the Scar of the Worldbreaker in the Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76680,
@@ -1117,7 +1102,7 @@ NS.RegisterNamedMob(40017, {
 -- === END: 40017 ===
 
 -- === ENTRY: 39978 ===
--- generated: fc56c0c13823
+-- generated: a095f081b25b
 NS.RegisterNamedMob(39978, {
     name = "Twilight Torturer",
     subtitle = "Ogre mage · Twilight's Hammer clan",
@@ -1132,7 +1117,6 @@ NS.RegisterNamedMob(39978, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Torturers are ogre magi found in Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75590,
@@ -1163,7 +1147,7 @@ NS.RegisterNamedMob(39978, {
 -- === END: 39978 ===
 
 -- === ENTRY: 39980 ===
--- generated: ca8f801b04d5
+-- generated: ad6caa827459
 NS.RegisterNamedMob(39980, {
     name = "Twilight Sadist",
     subtitle = "Forsaken · Twilight's Hammer clan",
@@ -1178,7 +1162,6 @@ NS.RegisterNamedMob(39980, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Sadists are found in Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76502,
@@ -1209,7 +1192,7 @@ NS.RegisterNamedMob(39980, {
 -- === END: 39980 ===
 
 -- === ENTRY: 40019 ===
--- generated: f87436ef8ad1
+-- generated: c82213054a23
 NS.RegisterNamedMob(40019, {
     name = "Twilight Obsidian Borer",
     subtitle = "Human · Twilight's Hammer",
@@ -1224,7 +1207,6 @@ NS.RegisterNamedMob(40019, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Obsidian Borer are humans found in Blackrock Caverns.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76688,

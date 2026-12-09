@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 125136 ===
--- generated: c7e5a2ce2384
+-- generated: 7acee4ce9827
 NS.RegisterNamedMob(125136, {
     name = "Dark Tendril",
     subtitle = "Tentacle",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(125136, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Tendrils are tentacles located in Thunder Bluff and Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hurl the Void",
@@ -42,7 +41,7 @@ NS.RegisterNamedMob(125136, {
 -- === END: 125136 ===
 
 -- === ENTRY: 125141 ===
--- generated: 834b36c5ef92
+-- generated: b1f52ab49642
 NS.RegisterNamedMob(125141, {
     name = "Shadow of Uul",
     subtitle = "Haunt",
@@ -56,7 +55,6 @@ NS.RegisterNamedMob(125141, {
         { "Status", "Killable" },
     },
     summary = [=[Shadows of Uul are located in Thunder Bluff and Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consuming Bite",
@@ -71,7 +69,7 @@ NS.RegisterNamedMob(125141, {
 -- === END: 125141 ===
 
 -- === ENTRY: 130726 ===
--- generated: da5d01d3f72b
+-- generated: 3810bbbd424e
 NS.RegisterNamedMob(130726, {
     name = "Qy'telek",
     subtitle = "N'raqi",
@@ -85,7 +83,6 @@ NS.RegisterNamedMob(130726, {
         { "Status", "Killable" },
     },
     summary = [=[Qy'telek is a n'raqi located in Thunder Bluff.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260304,
@@ -110,7 +107,7 @@ NS.RegisterNamedMob(130726, {
 -- === END: 130726 ===
 
 -- === ENTRY: 149547 ===
--- generated: c44671f791fb
+-- generated: 66a562d9639f
 NS.RegisterNamedMob(149547, {
     name = "Malevolent Spirit",
     subtitle = "Wraith",
@@ -124,7 +121,6 @@ NS.RegisterNamedMob(149547, {
         { "Status", "Killable" },
     },
     summary = [=[The Malevolent Spirit is a wraith that attacked Thunder Bluff during the Heritage of the Shu'halo.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304321,

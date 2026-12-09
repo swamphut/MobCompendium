@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 43537 ===
--- generated: 6d8a88df862c
+-- generated: 9f97d37074f3
 NS.RegisterNamedMob(43537, {
     name = "Stonecore Earthshaper",
     subtitle = "Twilight's Hammer",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(43537, {
         { "Status", "Killable" },
     },
     summary = [=[Stonecore Earthshapers are dwarves and Dark Iron dwarves found in the Stonecore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81463,
@@ -50,7 +49,7 @@ NS.RegisterNamedMob(43537, {
 -- === END: 43537 ===
 
 -- === ENTRY: 43438 ===
--- generated: dbc9ec63dfc9
+-- generated: cce4aeab6d9c
 NS.RegisterNamedMob(43438, {
     name = "Corborus",
     subtitle = "Gyreworm",
@@ -66,7 +65,6 @@ NS.RegisterNamedMob(43438, {
     summary = [=[
         Corborus is a massive gyreworm who been enslaved by Deathwing, It is the first boss of the Stonecore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crystal Barrage",
@@ -205,7 +203,7 @@ NS.RegisterNamedMob(42428, {
 -- === END: 42428 ===
 
 -- === ENTRY: 42810 ===
--- generated: d6ff0c2c8c34
+-- generated: 09f51fcb5736
 NS.RegisterNamedMob(42810, {
     name = "Crystalspawn Giant",
     subtitle = "Colossus",
@@ -221,7 +219,6 @@ NS.RegisterNamedMob(42810, {
     summary = [=[
         Crystalspawn Giants are colossi found in the Stonecore. They are encountered in the area between the first and second boss, along with Stonecore Flayers and Rock Borers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81008,
@@ -247,7 +244,7 @@ NS.RegisterNamedMob(42810, {
 -- === END: 42810 ===
 
 -- === ENTRY: 43430 ===
--- generated: 8f249008fee1
+-- generated: bac0d8797281
 NS.RegisterNamedMob(43430, {
     name = "Stonecore Berserker",
     subtitle = "Orc · Twilight's Hammer",
@@ -261,7 +258,6 @@ NS.RegisterNamedMob(43430, {
         { "Location", "Stonecore" },
     },
     summary = [=[Stonecore Berserkers are orcs found in the Stonecore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81574,
@@ -282,7 +278,7 @@ NS.RegisterNamedMob(43430, {
 -- === END: 43430 ===
 
 -- === ENTRY: 42696 ===
--- generated: 524eac062d26
+-- generated: 98ce5a2d15d1
 NS.RegisterNamedMob(42696, {
     name = "Stonecore Warbringer",
     subtitle = "Tauren · Twilight's Hammer",
@@ -297,7 +293,6 @@ NS.RegisterNamedMob(42696, {
         { "Status", "Killable" },
     },
     summary = [=[Stonecore Warbringer is a tauren found in the Stonecore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -316,7 +311,7 @@ NS.RegisterNamedMob(42696, {
 -- === END: 42696 ===
 
 -- === ENTRY: 42692 ===
--- generated: 8451dd47478a
+-- generated: 7b5161a1a9b4
 NS.RegisterNamedMob(42692, {
     name = "Stonecore Bruiser",
     subtitle = "Ogre lord · Twilight's Hammer",
@@ -331,7 +326,6 @@ NS.RegisterNamedMob(42692, {
         { "Status", "Killable" },
     },
     summary = [=[Stonecore Bruisers are ogre lords located in the Stonecore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80221,
@@ -387,7 +381,7 @@ NS.RegisterNamedMob(42789, {
 -- === END: 42789 ===
 
 -- === ENTRY: 43286 ===
--- generated: 1600f943578d
+-- generated: fe72be778dce
 NS.RegisterNamedMob(43286, {
     name = "Crystal Shard",
     subtitle = "Geode",
@@ -401,7 +395,6 @@ NS.RegisterNamedMob(43286, {
         { "Location", "Winding Halls & Sparkling Crawl, Stonecore" },
     },
     summary = [=[Crystal Shards are geodes seen during the Corborus encounter in Stonecore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explode",
@@ -422,7 +415,7 @@ NS.RegisterNamedMob(43286, {
 -- === END: 43286 ===
 
 -- === ENTRY: 43214 ===
--- generated: ca6ab474558a
+-- generated: 9214b45a619d
 NS.RegisterNamedMob(43214, {
     name = "Slabhide",
     subtitle = "Stone drake",
@@ -436,7 +429,6 @@ NS.RegisterNamedMob(43214, {
         { "Status", "Killable" },
     },
     summary = [=[Slabhide is the second boss of the Stonecore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lava Fissure",
@@ -503,7 +495,7 @@ NS.RegisterNamedMob(43214, {
 -- === END: 43214 ===
 
 -- === ENTRY: 42808 ===
--- generated: 9316bd60a334
+-- generated: f5c910b1bab5
 NS.RegisterNamedMob(42808, {
     name = "Stonecore Flayer",
     subtitle = "Rock flayer",
@@ -517,7 +509,6 @@ NS.RegisterNamedMob(42808, {
         { "Status", "Killable" },
     },
     summary = [=[Stonecore Flayers are rock flayers found in the Stonecore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79922,
@@ -531,7 +522,7 @@ NS.RegisterNamedMob(42808, {
 -- === END: 42808 ===
 
 -- === ENTRY: 43917 ===
--- generated: 0eba052ccd1e
+-- generated: 798a4c4f5484
 NS.RegisterNamedMob(43917, {
     name = "Rock Borer (shale spider)",
     subtitle = "Shale spider",
@@ -546,7 +537,6 @@ NS.RegisterNamedMob(43917, {
         { "Status", "Killable" },
     },
     summary = [=[Rock Borers are shale spiders found in the Stonecore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rock Bore",
@@ -668,7 +658,7 @@ NS.RegisterNamedMob(42333, {
 -- === END: 42333 ===
 
 -- === ENTRY: 42691 ===
--- generated: bc7a3648d77e
+-- generated: 9ddd53c1e8be
 NS.RegisterNamedMob(42691, {
     name = "Stonecore Rift Conjurer",
     subtitle = "Human · Twilight's Hammer",
@@ -683,7 +673,6 @@ NS.RegisterNamedMob(42691, {
         { "Status", "Killable" },
     },
     summary = [=[Stonecore Rift Conjurers are human warlocks found in the Stonecore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80308,

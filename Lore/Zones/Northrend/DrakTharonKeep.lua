@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 27431 ===
--- generated: b042b7d72280
+-- generated: 9b1837439b79
 NS.RegisterNamedMob(27431, {
     name = "Drakkari Commander",
     subtitle = "Ice troll · Drakkari tribe",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(27431, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Commanders are ice trolls found in Drak'Tharon Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49724,
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(27431, {
 -- === END: 27431 ===
 
 -- === ENTRY: 26627 ===
--- generated: 010622d3013b
+-- generated: 4c4c52b5ba3a
 NS.RegisterNamedMob(26627, {
     name = "Crystal Handler",
     subtitle = "Human",
@@ -60,7 +59,6 @@ NS.RegisterNamedMob(26627, {
         { "Location", "Drak'Tharon Keep" },
     },
     summary = [=[Crystal Handlers can be found in Drak'Tharon Keep during the Novos the Summoner encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flash of Darkness",
@@ -73,7 +71,7 @@ NS.RegisterNamedMob(26627, {
 -- === END: 26627 ===
 
 -- === ENTRY: 26639 ===
--- generated: 27211098c822
+-- generated: 3d00d7d0526b
 NS.RegisterNamedMob(26639, {
     name = "Drakkari Shaman",
     subtitle = "Ice troll · Drakkari tribe",
@@ -92,7 +90,6 @@ NS.RegisterNamedMob(26639, {
 
         One is held captive at Conquest Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48894,
@@ -118,7 +115,7 @@ NS.RegisterNamedMob(26639, {
 -- === END: 26639 ===
 
 -- === ENTRY: 26625 ===
--- generated: fd153e7b72ea
+-- generated: 1b5e3b0477cd
 NS.RegisterNamedMob(26625, {
     name = "Darkweb Recluse",
     subtitle = "Spider",
@@ -132,7 +129,6 @@ NS.RegisterNamedMob(26625, {
         { "Status", "Killable" },
     },
     summary = [=[Darkweb Recluses are spiders found in Drak'Tharon Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Encasing Webs",
@@ -149,7 +145,7 @@ NS.RegisterNamedMob(26625, {
 -- === END: 26625 ===
 
 -- === ENTRY: 26620 ===
--- generated: 5eb0d6ac8d48
+-- generated: 32b03c295daa
 NS.RegisterNamedMob(26620, {
     name = "Drakkari Guardian",
     subtitle = "Ice troll · Drakkari tribe",
@@ -164,7 +160,6 @@ NS.RegisterNamedMob(26620, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Guardians are ice trolls found in Drak'Tharon Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -194,7 +189,7 @@ NS.RegisterNamedMob(26620, {
 -- === END: 26620 ===
 
 -- === ENTRY: 26628 ===
--- generated: 25421c475a7e
+-- generated: 3b0cbd76b22a
 NS.RegisterNamedMob(26628, {
     name = "Drakkari Scytheclaw",
     subtitle = "Raptor · Drakkari tribe",
@@ -209,7 +204,6 @@ NS.RegisterNamedMob(26628, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Scytheclaw are raptors found in the Raptor Pens of Drak'Tharon Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13738,
@@ -227,7 +221,7 @@ NS.RegisterNamedMob(26628, {
 -- === END: 26628 ===
 
 -- === ENTRY: 27597 ===
--- generated: 56f5c93fb892
+-- generated: 2025f81ba385
 NS.RegisterNamedMob(27597, {
     name = "Hulking Corpse",
     subtitle = "Wight",
@@ -240,7 +234,6 @@ NS.RegisterNamedMob(27597, {
         { "Location", "Drak'Tharon Keep" },
     },
     summary = [=[Hulking Corpses can be found in Drak'Tharon Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Thunderclap",
@@ -511,7 +504,7 @@ NS.RegisterNamedMob(26824, {
 -- === END: 26824 ===
 
 -- === ENTRY: 26641 ===
--- generated: 859545378f3a
+-- generated: ed4f6ffab23f
 NS.RegisterNamedMob(26641, {
     name = "Drakkari Gutripper",
     subtitle = "Raptor · Drakkari tribe",
@@ -526,7 +519,6 @@ NS.RegisterNamedMob(26641, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Gutrippers are raptors found in the Raptor Pens of Drak'Tharon Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49710,
@@ -703,7 +695,7 @@ NS.RegisterNamedMob(26636, {
 -- === END: 26636 ===
 
 -- === ENTRY: 26638 ===
--- generated: 50b5ca321012
+-- generated: f1aa340f03fb
 NS.RegisterNamedMob(26638, {
     name = "Risen Drakkari Bat Rider",
     subtitle = "Scourge troll · Scourge",
@@ -718,7 +710,6 @@ NS.RegisterNamedMob(26638, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Drakkari Bat Riders are Scourge trolls found in Drak'Tharon Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50414,
@@ -737,7 +728,7 @@ NS.RegisterNamedMob(26638, {
 -- === END: 26638 ===
 
 -- === ENTRY: 26623 ===
--- generated: f078f98b36b8
+-- generated: ebef0b18b485
 NS.RegisterNamedMob(26623, {
     name = "Scourge Brute",
     subtitle = "Skeletal warrior · Scourge",
@@ -754,7 +745,6 @@ NS.RegisterNamedMob(26623, {
     summary = [=[
         Scourge Brutes are skeletal warriors found on the overlook of Drak'Tharon Keep battling the surviving Drakkari trolls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47668,
@@ -780,7 +770,7 @@ NS.RegisterNamedMob(26623, {
 -- === END: 26623 ===
 
 -- === ENTRY: 26637 ===
--- generated: 1e7cf44da3e4
+-- generated: fdc48ebc0d0e
 NS.RegisterNamedMob(26637, {
     name = "Risen Drakkari Handler",
     subtitle = "Scourge troll · Scourge, Drakkari tribe",
@@ -797,7 +787,6 @@ NS.RegisterNamedMob(26637, {
     summary = [=[
         Risen Drakkari Handlers were Drakkari ice trolls in charge of watching over the raptors in Drak'Tharon Keep. They have been killed and raised as scourge trolls by Scourge necromancers. They ride Drakkari Raptor Mounts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -852,7 +841,7 @@ NS.RegisterNamedMob(26624, {
 -- === END: 26624 ===
 
 -- === ENTRY: 26630 ===
--- generated: 845916e0be46
+-- generated: e8f5877a3121
 NS.RegisterNamedMob(26630, {
     name = "Trollgore",
     subtitle = "Dire troll",
@@ -871,7 +860,6 @@ NS.RegisterNamedMob(26630, {
 
         During the Scourge resurgence, Trollgore was one of the undead forces reanimated by Mawsworn kyrian at the Bombardment in Icecrown. Later, adventurers of both the Alliance and the Horde were sent by the Argent Crusade to kill him once again.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64147,
@@ -994,7 +982,7 @@ NS.RegisterNamedMob(26630, {
 -- === END: 26630 ===
 
 -- === ENTRY: 26626 ===
--- generated: 63baf2f3cac5
+-- generated: 3bd41508564b
 NS.RegisterNamedMob(26626, {
     name = "Scourge Reanimator",
     subtitle = "Human · Scourge",
@@ -1009,7 +997,6 @@ NS.RegisterNamedMob(26626, {
         { "Status", "Killable" },
     },
     summary = [=[Scourge Reanimators are human necromancers found in Drak'Tharon Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50379,
@@ -1037,7 +1024,7 @@ NS.RegisterNamedMob(26626, {
 -- === END: 26626 ===
 
 -- === ENTRY: 26830 ===
--- generated: 81c333ade969
+-- generated: cac9c150c4bc
 NS.RegisterNamedMob(26830, {
     name = "Risen Drakkari Death Knight",
     subtitle = "Scourge troll · Scourge",
@@ -1052,7 +1039,6 @@ NS.RegisterNamedMob(26830, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Drakkari Death Knights are Scourge trolls found in Drak'Tharon Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59010,
@@ -1103,7 +1089,7 @@ NS.RegisterNamedMob(27600, {
 -- === END: 27600 ===
 
 -- === ENTRY: 26635 ===
--- generated: 77fae298661d
+-- generated: 440f05c38747
 NS.RegisterNamedMob(26635, {
     name = "Risen Drakkari Warrior",
     subtitle = "Scourge troll · Scourge",
@@ -1118,7 +1104,6 @@ NS.RegisterNamedMob(26635, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Drakkari Warriors are Scourge trolls found in Drak'Tharon Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,

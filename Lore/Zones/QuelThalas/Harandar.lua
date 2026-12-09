@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 249849 ===
--- generated: 2b457850d7fd
+-- generated: 2b617a80dad9
 NS.RegisterNamedMob(249849, {
     name = "Ha'kalawe",
     subtitle = "Sporeglider",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(249849, {
         { "Status", "Killable" },
     },
     summary = [=[Ha'kalawe is a sporeglider located in Harandar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1243763,
@@ -46,7 +45,7 @@ NS.RegisterNamedMob(249849, {
 -- === END: 249849 ===
 
 -- === ENTRY: 248649 ===
--- generated: 53275c0bc997
+-- generated: 0069d9f5fbd4
 NS.RegisterNamedMob(248649, {
     name = "Fungal Strider",
     subtitle = "Fungal strider",
@@ -64,7 +63,6 @@ NS.RegisterNamedMob(248649, {
 
         Getting killed by one rewards "Hold aggro, I got this".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258976,
@@ -320,7 +318,7 @@ NS.RegisterNamedMob(237453, {
 -- === END: 237453 ===
 
 -- === ENTRY: 248986 ===
--- generated: f4e87440396f
+-- generated: 106d979faa56
 NS.RegisterNamedMob(248986, {
     name = "Malgar the Uprooter",
     subtitle = "Genesaur",
@@ -334,7 +332,6 @@ NS.RegisterNamedMob(248986, {
         { "Status", "Killable" },
     },
     summary = [=[Malgar the Uprooter is a genesaur located in the Grudge Pit in Harandar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1245362,
@@ -377,7 +374,7 @@ NS.RegisterNamedMob(250246, {
 -- === END: 250246 ===
 
 -- === ENTRY: 248741 ===
--- generated: 9c7780b7c441
+-- generated: b6d50fe1c65d
 NS.RegisterNamedMob(248741, {
     name = "Rhazul",
     subtitle = "Grimlynx",
@@ -391,7 +388,6 @@ NS.RegisterNamedMob(248741, {
         { "Status", "Killable" },
     },
     summary = [=[Rhazul is a grimlynx located in Harandar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Feral Lunge",
@@ -415,7 +411,7 @@ NS.RegisterNamedMob(248741, {
 -- === END: 248741 ===
 
 -- === ENTRY: 250086 ===
--- generated: 7fe26e20e7c0
+-- generated: 109eb436166a
 NS.RegisterNamedMob(250086, {
     name = "Stumpy",
     subtitle = "Devilsaptor",
@@ -429,7 +425,6 @@ NS.RegisterNamedMob(250086, {
         { "Status", "Killable" },
     },
     summary = [=[Stumpy is a devilsaptor located in Harandar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Primal Rage",
@@ -524,7 +519,7 @@ NS.RegisterNamedMob(251305, {
 -- === END: 251305 ===
 
 -- === ENTRY: 249776 ===
--- generated: 68d19133dfe3
+-- generated: 9137c6ba28c8
 NS.RegisterNamedMob(249776, {
     name = "Thorm'belan",
     subtitle = "Thornmaw",
@@ -538,7 +533,6 @@ NS.RegisterNamedMob(249776, {
         { "Status", "Killable" },
     },
     summary = [=[Thorm'belan is a world boss in Harandar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257825,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 702 ===
--- generated: a1f738af02f8
+-- generated: 5242badac42b
 NS.RegisterNamedMob(702, {
     name = "Bloodscalp Scavenger",
     subtitle = "Jungle troll · Bloodscalp tribe",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(702, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodscalp Scavengers are jungle trolls located in the Tkashi Ruins in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(702, {
 -- === END: 702 ===
 
 -- === ENTRY: 701 ===
--- generated: f79b9839d4ec
+-- generated: 0197c8a466e3
 NS.RegisterNamedMob(701, {
     name = "Bloodscalp Mystic",
     subtitle = "Jungle troll · Bloodscalp tribe",
@@ -64,7 +63,6 @@ NS.RegisterNamedMob(701, {
     summary = [=[
         Bloodscalp Mystics are Bloodscalp tribe trolls located at the Ruins of Zul'Kunda in Northern Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -105,7 +103,7 @@ NS.RegisterNamedMob(701, {
 -- === END: 701 ===
 
 -- === ENTRY: 1059 ===
--- generated: ba6186dfe638
+-- generated: fc026e2072b4
 NS.RegisterNamedMob(1059, {
     name = "Ana'thek the Cruel",
     subtitle = "Jungle troll · Skullsplitter tribe",
@@ -120,7 +118,6 @@ NS.RegisterNamedMob(1059, {
         { "Status", "Killable" },
     },
     summary = [=[Ana'thek the Cruel is a jungle troll found in the Ruins of Zul'Mamwe in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -208,7 +205,7 @@ NS.RegisterNamedMob(595, {
 -- === END: 595 ===
 
 -- === ENTRY: 660 ===
--- generated: 490f2978dbbb
+-- generated: 0f41985868d6
 NS.RegisterNamedMob(660, {
     name = "Bloodscalp Witch Doctor",
     subtitle = "Jungle troll · Bloodscalp tribe",
@@ -225,7 +222,6 @@ NS.RegisterNamedMob(660, {
     summary = [=[
         Bloodscalp Witch Doctors are jungle trolls located at Zuuldaia Ruins in Northern Stranglethorn. Some have been petrified by the Crystal Spine Matriarch on Yojamba Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8376,
@@ -262,7 +258,7 @@ NS.RegisterNamedMob(660, {
 -- === END: 660 ===
 
 -- === ENTRY: 699 ===
--- generated: bfa82a2e56a7
+-- generated: 7bd5d7f410fb
 NS.RegisterNamedMob(699, {
     name = "Bloodscalp Beastmaster",
     subtitle = "Jungle troll · Bloodscalp tribe",
@@ -277,7 +273,6 @@ NS.RegisterNamedMob(699, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodscalp Beastmasters are jungle trolls found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3612,
@@ -310,7 +305,7 @@ NS.RegisterNamedMob(699, {
 -- === END: 699 ===
 
 -- === ENTRY: 101624 ===
--- generated: 2e18d987352b
+-- generated: 44265a19b67a
 NS.RegisterNamedMob(101624, {
     name = "Adult Truesilver Crab",
     subtitle = "Crab",
@@ -326,7 +321,6 @@ NS.RegisterNamedMob(101624, {
     summary = [=[
         The Adult Truesilver Crab is a crab located in a shipwreck in the Vile Reef in Northern Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79175,
@@ -344,7 +338,7 @@ NS.RegisterNamedMob(101624, {
 -- === END: 101624 ===
 
 -- === ENTRY: 43910 ===
--- generated: d24a5bf6c2c7
+-- generated: 1a77178235c0
 NS.RegisterNamedMob(43910, {
     name = "Chief Anders",
     subtitle = "Human · Kurzen's Expedition",
@@ -361,7 +355,6 @@ NS.RegisterNamedMob(43910, {
     summary = [=[
         Chief Anders is one of the four big Kurzen's Expedition chiefs. He leads the commandos and jungle fighters and is responsible for maintaining the compound's militia and protecting the compound resources from rebel attacks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79862,
@@ -407,7 +400,7 @@ NS.RegisterNamedMob(43910, {
 -- === END: 43910 ===
 
 -- === ENTRY: 697 ===
--- generated: 58c812064474
+-- generated: a5886ff5c746
 NS.RegisterNamedMob(697, {
     name = "Bloodscalp Shaman",
     subtitle = "Jungle troll · Bloodscalp tribe",
@@ -424,7 +417,6 @@ NS.RegisterNamedMob(697, {
     summary = [=[
         Bloodscalp Shaman are jungle trolls located at Bal'lal Ruins in Northern Stranglethorn. Some have been petrified by the Crystal Spine Matriarch on Yojamba Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -464,7 +456,7 @@ NS.RegisterNamedMob(697, {
 -- === END: 697 ===
 
 -- === ENTRY: 731 ===
--- generated: 4298a14191ef
+-- generated: 3b7bc4d8e2f4
 NS.RegisterNamedMob(731, {
     name = "King Bangalash",
     subtitle = "Tiger",
@@ -489,7 +481,6 @@ NS.RegisterNamedMob(731, {
 
         Despite Hemet's request, Bangalash appears in the Brawler's Guild fights as part of the Stranglethorn Streak rumble encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -512,7 +503,7 @@ NS.RegisterNamedMob(731, {
 -- === END: 731 ===
 
 -- === ENTRY: 597 ===
--- generated: 6a036c683e39
+-- generated: 1444d1169993
 NS.RegisterNamedMob(597, {
     name = "Bloodscalp Berserker",
     subtitle = "Jungle troll · Bloodscalp tribe",
@@ -529,7 +520,6 @@ NS.RegisterNamedMob(597, {
     summary = [=[
         Bloodscalp Berserkers are jungle trolls located at Zuuldaia Ruins in Northern Stranglethorn. Some have been petrified by the Crystal Spine Matriarch on Yojamba Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -589,7 +579,7 @@ NS.RegisterNamedMob(694, {
 -- === END: 694 ===
 
 -- === ENTRY: 698 ===
--- generated: 9db69820e25a
+-- generated: b31d450c7466
 NS.RegisterNamedMob(698, {
     name = "Bloodscalp Tiger",
     subtitle = "Tiger · Bloodscalp tribe",
@@ -606,7 +596,6 @@ NS.RegisterNamedMob(698, {
     summary = [=[
         Bloodscalp Tigers are tigers found in Northern Stranglethorn. They are pets of the Bloodscalp trolls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -668,7 +657,7 @@ NS.RegisterNamedMob(587, {
 -- === END: 587 ===
 
 -- === ENTRY: 671 ===
--- generated: c966ddac0205
+-- generated: e3a380879aac
 NS.RegisterNamedMob(671, {
     name = "Bloodscalp Headhunter",
     subtitle = "Jungle troll · Bloodscalp tribe",
@@ -683,7 +672,6 @@ NS.RegisterNamedMob(671, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodscalp Headhunters are jungle trolls located in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -715,7 +703,7 @@ NS.RegisterNamedMob(671, {
 -- === END: 671 ===
 
 -- === ENTRY: 728 ===
--- generated: 72c7d673b113
+-- generated: 0f81d6571644
 NS.RegisterNamedMob(728, {
     name = "Bhag'thera",
     subtitle = "Panther",
@@ -733,7 +721,6 @@ NS.RegisterNamedMob(728, {
 
         Prior to , the beast was found either north or southwest of the Mosh'Ogg Ogre Mound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -760,7 +747,7 @@ NS.RegisterNamedMob(728, {
 -- === END: 728 ===
 
 -- === ENTRY: 210405 ===
--- generated: 72183a7b5c47
+-- generated: c42ab9028af4
 NS.RegisterNamedMob(210405, {
     name = "Animated Offering",
     subtitle = "Ooze",
@@ -776,7 +763,6 @@ NS.RegisterNamedMob(210405, {
     summary = [=[
         Animated Offerings are oozes located in Zul'Gurub in Northern Stranglethorn during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263502,
@@ -813,7 +799,7 @@ NS.RegisterNamedMob(210405, {
 -- === END: 210405 ===
 
 -- === ENTRY: 130598 ===
--- generated: 39a49a356615
+-- generated: 46a72367abb2
 NS.RegisterNamedMob(130598, {
     name = "Crystal Spine Matriarch",
     subtitle = "Basilisk",
@@ -827,7 +813,6 @@ NS.RegisterNamedMob(130598, {
         { "Status", "Killable" },
     },
     summary = [=[The Crystal Spine Matriarch is a basilisk located on Yojamba Isle in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160164,
@@ -891,7 +876,7 @@ NS.RegisterNamedMob(43351, {
 -- === END: 43351 ===
 
 -- === ENTRY: 689 ===
--- generated: aecb6292f148
+-- generated: a91289ba99f0
 NS.RegisterNamedMob(689, {
     name = "Crystal Spine Basilisk",
     subtitle = "Basilisk",
@@ -905,7 +890,6 @@ NS.RegisterNamedMob(689, {
         { "Status", "Killable" },
     },
     summary = [=[Crystal Spine Basilisks are basilisks found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3635,
@@ -931,7 +915,7 @@ NS.RegisterNamedMob(689, {
 -- === END: 689 ===
 
 -- === ENTRY: 1085 ===
--- generated: 5377a0b7a604
+-- generated: fb1fe8267a02
 NS.RegisterNamedMob(1085, {
     name = "Elder Stranglethorn Tiger",
     subtitle = "Tiger",
@@ -945,7 +929,6 @@ NS.RegisterNamedMob(1085, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Stranglethorn Tigers are tigers found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,
@@ -996,7 +979,7 @@ NS.RegisterNamedMob(42838, {
 -- === END: 42838 ===
 
 -- === ENTRY: 42858 ===
--- generated: 3de2a88fbd8e
+-- generated: 466d47921e09
 NS.RegisterNamedMob(42858, {
     name = "Braddok",
     subtitle = "Jungle troll · Skullsplitter tribe",
@@ -1013,7 +996,6 @@ NS.RegisterNamedMob(42858, {
     summary = [=[
         Braddok is a jungle troll shaman of the Skullsplitter tribe located at the Ruins of Zul'Mamwe in Northern Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79890,
@@ -1070,7 +1052,7 @@ NS.RegisterNamedMob(42858, {
 -- === END: 42858 ===
 
 -- === ENTRY: 14487 ===
--- generated: f66106f850b3
+-- generated: 90354d7b7747
 NS.RegisterNamedMob(14487, {
     name = "Gluggl",
     subtitle = "Murloc · Murkgill tribe",
@@ -1085,7 +1067,6 @@ NS.RegisterNamedMob(14487, {
         { "Status", "Killable" },
     },
     summary = [=[Gluggl is a rare murloc found near Kal'ai Ruins in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6306,
@@ -1103,7 +1084,7 @@ NS.RegisterNamedMob(14487, {
 -- === END: 14487 ===
 
 -- === ENTRY: 43911 ===
--- generated: bf16b389c098
+-- generated: 3fd254807597
 NS.RegisterNamedMob(43911, {
     name = "Chief Gaulus",
     subtitle = "Human · Kurzen's Expedition",
@@ -1120,7 +1101,6 @@ NS.RegisterNamedMob(43911, {
     summary = [=[
         Chief Gaulus leads the medicine men and head shrinkers of Kurzen's Expedition. He is also responsible for medical corps and maintaining peace with nearby Bloodscalps and Skullsplitters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19514,
@@ -1147,7 +1127,7 @@ NS.RegisterNamedMob(43911, {
 -- === END: 43911 ===
 
 -- === ENTRY: 2635 ===
--- generated: 49cffd87ff50
+-- generated: 767d05ca932e
 NS.RegisterNamedMob(2635, {
     name = "Elder Snapjaw Crocolisk",
     subtitle = "Crocolisk",
@@ -1166,7 +1146,6 @@ NS.RegisterNamedMob(2635, {
 
         One also appears in the Brawler's Guild encounter Stranglethorn Streak in Bizmo's Brawlpub and Brawl'gar Arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -1189,7 +1168,7 @@ NS.RegisterNamedMob(2635, {
 -- === END: 2635 ===
 
 -- === ENTRY: 43912 ===
--- generated: 05ad1fe25794
+-- generated: ac4ac8834987
 NS.RegisterNamedMob(43912, {
     name = "Chief Esquivel",
     subtitle = "Human · Kurzen's Expedition",
@@ -1204,7 +1183,6 @@ NS.RegisterNamedMob(43912, {
         { "Status", "Killable" },
     },
     summary = [=[Chief Esquivel is the interim chief of the Kurzen's Expedition after the death of Colonel Kurzen.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -1251,7 +1229,7 @@ NS.RegisterNamedMob(43912, {
 -- === END: 43912 ===
 
 -- === ENTRY: 11383 ===
--- generated: eefa1ef5da3c
+-- generated: cbf55041a74e
 NS.RegisterNamedMob(11383, {
     name = "High Priestess Hai'watna",
     subtitle = "Jungle troll",
@@ -1266,7 +1244,6 @@ NS.RegisterNamedMob(11383, {
     summary = [=[
         High Priestess Hai'watna is a rare jungle troll found in one of the towers just outside Zul'Gurub in Northern Stranglethorn where she seems to be channeling some kind of spell.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15586,
@@ -1285,7 +1262,7 @@ NS.RegisterNamedMob(11383, {
 -- === END: 11383 ===
 
 -- === ENTRY: 26204 ===
--- generated: 23b9e2d0c125
+-- generated: 1ed31a412040
 NS.RegisterNamedMob(26204, {
     name = "Chillwind Lieutenant",
     subtitle = "Air elemental",
@@ -1301,7 +1278,6 @@ NS.RegisterNamedMob(26204, {
     summary = [=[
         Chillwind Lieutenant is a summoned air elemental in Northern Stranglethorn. He can be summoned by touching an Ice Stone as part of the Midsummer Fire Festival.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23115,
@@ -1353,7 +1329,7 @@ NS.RegisterNamedMob(52406, {
 -- === END: 52406 ===
 
 -- === ENTRY: 53166 ===
--- generated: 38f3264a94fa
+-- generated: ef7c0be5884e
 NS.RegisterNamedMob(53166, {
     name = "Gurubashi Soul-Seeker",
     subtitle = "Jungle troll · Gurubashi tribe",
@@ -1368,7 +1344,6 @@ NS.RegisterNamedMob(53166, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Soul-Seekers are jungle trolls located in [[]] of Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98818,
@@ -1382,7 +1357,7 @@ NS.RegisterNamedMob(53166, {
 -- === END: 53166 ===
 
 -- === ENTRY: 4723 ===
--- generated: 6487c6f5f768
+-- generated: fcc27de0febe
 NS.RegisterNamedMob(4723, {
     name = "Foreman Cozzle",
     subtitle = "Goblin · Venture Company",
@@ -1401,7 +1376,6 @@ NS.RegisterNamedMob(4723, {
 
         When Baron Revilgaz learned that the shredders in the Venture Co. Base Camp had been equipped with a new model fuel regulator, he sent his men to track down the blueprints, wishing to send them to Pozzik in the Mirage Raceway, where he hoped they would give the goblin team an edge against their gnome rivals. However, his men were outsmarted by Foreman Cozzle and came back empty-handed. Later, Revilgaz hired adventurers who successfully managed to steal the plans from Cozzle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83824,
@@ -1436,7 +1410,7 @@ NS.RegisterNamedMob(4723, {
 -- === END: 4723 ===
 
 -- === ENTRY: 6066 ===
--- generated: 0d8a15d9873b
+-- generated: d3cb79e3b1a4
 NS.RegisterNamedMob(6066, {
     name = "Earthgrab Totem",
     subtitle = "Totem",
@@ -1465,7 +1439,6 @@ NS.RegisterNamedMob(6066, {
         - Wagga Snarltusk in Stormsong Valley
         - Bristlemane Bramble-Weavers during the Island Expeditions
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8377,
@@ -1479,7 +1452,7 @@ NS.RegisterNamedMob(6066, {
 -- === END: 6066 ===
 
 -- === ENTRY: 214994 ===
--- generated: 46ba920831df
+-- generated: a4cd672eb070
 NS.RegisterNamedMob(214994, {
     name = "Foul Offering",
     subtitle = "Ooze",
@@ -1495,7 +1468,6 @@ NS.RegisterNamedMob(214994, {
     summary = [=[
         Foul Offerings are oozes located in Zul'Gurub in Northern Stranglethorn during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 430549,
@@ -1527,7 +1499,7 @@ NS.RegisterNamedMob(214994, {
 -- === END: 214994 ===
 
 -- === ENTRY: 976 ===
--- generated: 89bb2be22045
+-- generated: 9db2378cbe36
 NS.RegisterNamedMob(976, {
     name = "Kurzen War Tiger",
     subtitle = "Tiger · Kurzen's Expedition",
@@ -1542,7 +1514,6 @@ NS.RegisterNamedMob(976, {
         { "Status", "Killable" },
     },
     summary = [=[Kurzen War Tigers are tigers found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98775,
@@ -1568,7 +1539,7 @@ NS.RegisterNamedMob(976, {
 -- === END: 976 ===
 
 -- === ENTRY: 687 ===
--- generated: b3f398eaaaca
+-- generated: ab156801400e
 NS.RegisterNamedMob(687, {
     name = "Jungle Stalker (raptor)",
     subtitle = "Raptor",
@@ -1582,7 +1553,6 @@ NS.RegisterNamedMob(687, {
         { "Status", "Killable" },
     },
     summary = [=[Jungle Stalkers are raptors found northeast of Fort Livingston in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -1610,7 +1580,7 @@ NS.RegisterNamedMob(687, {
 -- === END: 687 ===
 
 -- === ENTRY: 977 ===
--- generated: a228bcf3fe83
+-- generated: a39c3c1fd2a2
 NS.RegisterNamedMob(977, {
     name = "Kurzen War Panther",
     subtitle = "Panther · Kurzen's Expedition",
@@ -1625,7 +1595,6 @@ NS.RegisterNamedMob(977, {
         { "Status", "Killable" },
     },
     summary = [=[Kurzen War Panthers are panthers found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -1639,7 +1608,7 @@ NS.RegisterNamedMob(977, {
 -- === END: 977 ===
 
 -- === ENTRY: 941 ===
--- generated: fc09baf21908
+-- generated: e2ffdd16935a
 NS.RegisterNamedMob(941, {
     name = "Kurzen Headshrinker",
     subtitle = "Human · Kurzen's Expedition",
@@ -1654,7 +1623,6 @@ NS.RegisterNamedMob(941, {
         { "Status", "Killable" },
     },
     summary = [=[Kurzen Headshrinkers are humans found at Kurzen's Compound in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98775,
@@ -1688,7 +1656,7 @@ NS.RegisterNamedMob(941, {
 -- === END: 941 ===
 
 -- === ENTRY: 686 ===
--- generated: 5bef57dddcb3
+-- generated: 06c50aa554fa
 NS.RegisterNamedMob(686, {
     name = "Lashtail Raptor",
     subtitle = "Raptor",
@@ -1707,7 +1675,6 @@ NS.RegisterNamedMob(686, {
 
         One also appears in the Brawler's Guild encounter Stranglethorn Streak in Bizmo's Brawlpub and Brawl'gar Arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33126,
@@ -1740,7 +1707,7 @@ NS.RegisterNamedMob(686, {
 -- === END: 686 ===
 
 -- === ENTRY: 51662 ===
--- generated: 33b964759507
+-- generated: 12e8afff16e4
 NS.RegisterNamedMob(51662, {
     name = "Mahamba",
     subtitle = "Crocolisk · Bloodscalp tribe",
@@ -1756,7 +1723,6 @@ NS.RegisterNamedMob(51662, {
     summary = [=[
         Mahamba, the Water Spirit, is an enormous crocolisk rare mob located on the east shore of Lake Nazferiti, on the northern edge of the Venture Co. Base Camp in Northern Stranglethorn. They are one of three totemic spirits worshipped by the Bloodscalp tribe, whose members carry idols of the Water Spirit in the form of small crocolisk leather dolls. The other two Bloodscalp spirits are Pogeyan (fire) and Tsul'Kalu (earth).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -1777,7 +1743,7 @@ NS.RegisterNamedMob(51662, {
 -- === END: 51662 ===
 
 -- === ENTRY: 52224 ===
--- generated: 7c594a3a3b41
+-- generated: 120e028face3
 NS.RegisterNamedMob(52224, {
     name = "Jungle Serpent",
     subtitle = "Snake",
@@ -1793,7 +1759,6 @@ NS.RegisterNamedMob(52224, {
     summary = [=[
         Jungle Serpents are snakes found attacking Fort Livingston, Bambala and various other places in Northern Stranglethorn during the Rise of the Zandalari quest chain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20539,
@@ -1909,7 +1874,7 @@ NS.RegisterNamedMob(979, {
 -- === END: 979 ===
 
 -- === ENTRY: 942 ===
--- generated: 9e89995c1a1a
+-- generated: 7d287bfc3ca0
 NS.RegisterNamedMob(942, {
     name = "Kurzen Witch Doctor",
     subtitle = "Human · Kurzen's Expedition",
@@ -1924,7 +1889,6 @@ NS.RegisterNamedMob(942, {
         { "Status", "Killable" },
     },
     summary = [=[Kurzen Witch Doctors are humans found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57780,
@@ -1964,7 +1928,7 @@ NS.RegisterNamedMob(943, {
 -- === END: 943 ===
 
 -- === ENTRY: 940 ===
--- generated: 3a64aed44417
+-- generated: c58f5d857f30
 NS.RegisterNamedMob(940, {
     name = "Kurzen Medicine Man",
     subtitle = "Human · Kurzen's Expedition",
@@ -1981,7 +1945,6 @@ NS.RegisterNamedMob(940, {
     summary = [=[
         Kurzen Medicine Man can be found in Northern Stranglethorn. To prevent insubordination, Kurzen had his Medicine Men distribute an elixir throughout the compound under the guise of medicine. The elixir contains the blood of Crystal Spine Basilisks and a strange Whispering Blue Stone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Inner Fire",
@@ -2006,7 +1969,7 @@ NS.RegisterNamedMob(940, {
 -- === END: 940 ===
 
 -- === ENTRY: 938 ===
--- generated: 4648d1ab0b9e
+-- generated: e78a0e8209b5
 NS.RegisterNamedMob(938, {
     name = "Kurzen Commando",
     subtitle = "Human · Kurzen's Expedition",
@@ -2023,7 +1986,6 @@ NS.RegisterNamedMob(938, {
     summary = [=[
         Kurzen Commandos are humans found in Kurzen's Compound in Northern Stranglethorn. They walk around in stealth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2591,
@@ -2057,7 +2019,7 @@ NS.RegisterNamedMob(938, {
 -- === END: 938 ===
 
 -- === ENTRY: 691 ===
--- generated: bc7682dddd08
+-- generated: 406d1559a453
 NS.RegisterNamedMob(691, {
     name = "Lesser Water Elemental",
     subtitle = "Water elemental",
@@ -2072,7 +2034,6 @@ NS.RegisterNamedMob(691, {
     summary = [=[
         Lesser Water Elementals are water elementals found all around the haunted isle in Northern Stranglethorn. They were all being summoned by a magic wizard named Gazban. Stone of the Tides could be used to control them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38033,
@@ -2126,7 +2087,7 @@ NS.RegisterNamedMob(939, {
 -- === END: 939 ===
 
 -- === ENTRY: 214913 ===
--- generated: 609ac07a1d09
+-- generated: 18ce2a6e83ad
 NS.RegisterNamedMob(214913, {
     name = "Hakkari Ritualist",
     subtitle = "Jungle troll · Hakkari",
@@ -2144,7 +2105,6 @@ NS.RegisterNamedMob(214913, {
     summary = [=[
         Hakkari Ritualists are jungle trolls located in Zul'Gurub in Northern Stranglethorn during Stalking the Stalker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17201,
@@ -2172,7 +2132,7 @@ NS.RegisterNamedMob(214913, {
 -- === END: 214913 ===
 
 -- === ENTRY: 709 ===
--- generated: 9824c526dc70
+-- generated: 637044da5c45
 NS.RegisterNamedMob(709, {
     name = "Mosh'Ogg Warmonger",
     subtitle = "Ogre · Mosh'Ogg",
@@ -2186,7 +2146,6 @@ NS.RegisterNamedMob(709, {
         { "Location", "Mosh'Ogg Ogre Mound, Northern Stranglethorn" },
     },
     summary = [=[Mosh'Ogg Warmongers are ogres located at Mosh'Ogg Ogre Mound in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8147,
@@ -2206,7 +2165,7 @@ NS.RegisterNamedMob(709, {
 -- === END: 709 ===
 
 -- === ENTRY: 723 ===
--- generated: 1355199f6d85
+-- generated: 1dc97bf79cf4
 NS.RegisterNamedMob(723, {
     name = "Mosh'Ogg Butcher",
     subtitle = "Ogre · Mosh'Ogg",
@@ -2221,7 +2180,6 @@ NS.RegisterNamedMob(723, {
         { "Status", "Killable" },
     },
     summary = [=[Mosh'Ogg Butcher is a rare mob ogre found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2239,7 +2197,7 @@ NS.RegisterNamedMob(723, {
 -- === END: 723 ===
 
 -- === ENTRY: 4458 ===
--- generated: 51c9cdab891b
+-- generated: 9a5c8f7f00c3
 NS.RegisterNamedMob(4458, {
     name = "Murkgill Hunter",
     subtitle = "Murloc · Murkgill tribe",
@@ -2254,7 +2212,6 @@ NS.RegisterNamedMob(4458, {
         { "Status", "Killable" },
     },
     summary = [=[Murkgill Hunter are murlocs located at the Kal'ai Ruins in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10277,
@@ -2272,7 +2229,7 @@ NS.RegisterNamedMob(4458, {
 -- === END: 4458 ===
 
 -- === ENTRY: 51658 ===
--- generated: 8f0e1ebfab67
+-- generated: 148ab2653c32
 NS.RegisterNamedMob(51658, {
     name = "Mogh the Dead",
     subtitle = "Jungle troll · Skullsplitter tribe",
@@ -2290,7 +2247,6 @@ NS.RegisterNamedMob(51658, {
     summary = [=[
         Mogh the Dead, formerly Mogh the Undying, is a rare jungle troll witch doctor found in the Ruins of Zul'Mamwe in Northern Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17173,
@@ -2334,7 +2290,7 @@ NS.RegisterNamedMob(51658, {
 -- === END: 51658 ===
 
 -- === ENTRY: 1062 ===
--- generated: 6cd2242485f9
+-- generated: 95cd3059c5b8
 NS.RegisterNamedMob(1062, {
     name = "Nezzliok the Dire",
     subtitle = "Jungle troll · Bloodscalp tribe",
@@ -2353,7 +2309,6 @@ NS.RegisterNamedMob(1062, {
 
         Nimboya wants to find out from Nezzliok what happened to his chief's son, Yenniku, but knowing that Nezzliok would never speak freely, he tasks adventurers with bringing him his head so Nimboya can place it within a cauldron and make it talk. Nezzliok eventually reveals that Yenniku was taken by Zanzil the Outcast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 421,
@@ -2382,7 +2337,7 @@ NS.RegisterNamedMob(1062, {
 -- === END: 1062 ===
 
 -- === ENTRY: 43913 ===
--- generated: 7ff21ea5138f
+-- generated: e53490157131
 NS.RegisterNamedMob(43913, {
     name = "Chief Miranda",
     subtitle = "Human · Kurzen's Expedition",
@@ -2399,7 +2354,6 @@ NS.RegisterNamedMob(43913, {
     summary = [=[
         Chief Miranda, one of the four chiefs of Kurzen's Expedition, leads the Kurzen Shadow Ops and is responsible for maintaining blue stone cache and for further research into its uses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17140,
@@ -2470,7 +2424,7 @@ NS.RegisterNamedMob(52372, {
 -- === END: 52372 ===
 
 -- === ENTRY: 679 ===
--- generated: 5925ed4455dc
+-- generated: 0cc5b67de0fa
 NS.RegisterNamedMob(679, {
     name = "Mosh'Ogg Shaman",
     subtitle = "Ogre · Mosh'Ogg",
@@ -2484,7 +2438,6 @@ NS.RegisterNamedMob(679, {
         { "Location", "Mosh'ogg Ogre Mound, Northern Stranglethorn" },
     },
     summary = [=[Mosh'Ogg Shaman are ogres located at the Mosh'Ogg Ogre Mound in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -2510,7 +2463,7 @@ NS.RegisterNamedMob(679, {
 -- === END: 679 ===
 
 -- === ENTRY: 4459 ===
--- generated: efb94229fc50
+-- generated: 0c9ed8ebb164
 NS.RegisterNamedMob(4459, {
     name = "Murkgill Oracle",
     subtitle = "Murloc · Murkgill tribe",
@@ -2525,7 +2478,6 @@ NS.RegisterNamedMob(4459, {
         { "Status", "Killable" },
     },
     summary = [=[Murkgill Oracle are located at the Kal'ai Ruins in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11986,
@@ -2548,7 +2500,7 @@ NS.RegisterNamedMob(4459, {
 -- === END: 4459 ===
 
 -- === ENTRY: 680 ===
--- generated: ccc724e00a91
+-- generated: ffc1992a2fcb
 NS.RegisterNamedMob(680, {
     name = "Mosh'Ogg Lord",
     subtitle = "Ogre · Mosh'Ogg",
@@ -2563,7 +2515,6 @@ NS.RegisterNamedMob(680, {
         { "Status", "Killable" },
     },
     summary = [=[Mosh'Ogg Lords are ogres found in the Mosh'Ogg Ogre Mound in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9128,
@@ -2596,7 +2547,7 @@ NS.RegisterNamedMob(680, {
 -- === END: 680 ===
 
 -- === ENTRY: 17207 ===
--- generated: efbb2a59ab1d
+-- generated: e1153181b14e
 NS.RegisterNamedMob(17207, {
     name = "Naias",
     subtitle = "Water elemental",
@@ -2614,7 +2565,6 @@ NS.RegisterNamedMob(17207, {
 
         Naias is the mastermind behind the troll Bloodscalp tribe and their exotic magic. Some Bloodscalps bear totems written in Kalimag that mark them as an ally of Naias and worthy to channel his power. The Bloodscalps have used Naias' magic to become the strongest tribe in the area. For his part Naias does not think highly of the Bloodscalps, treating them as his playthings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -2645,7 +2595,7 @@ NS.RegisterNamedMob(17207, {
 -- === END: 17207 ===
 
 -- === ENTRY: 678 ===
--- generated: 7ef694592983
+-- generated: 981ed081db41
 NS.RegisterNamedMob(678, {
     name = "Mosh'Ogg Mauler",
     subtitle = "Ogre · Mosh'Ogg",
@@ -2659,7 +2609,6 @@ NS.RegisterNamedMob(678, {
         { "Location", "Mosh'Ogg Ogre Mound, Northern Stranglethorn" },
     },
     summary = [=[Mosh'Ogg Maulers are ogres located at the Mosh'Ogg Ogre Mound in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80182,
@@ -2673,7 +2622,7 @@ NS.RegisterNamedMob(678, {
 -- === END: 678 ===
 
 -- === ENTRY: 1144 ===
--- generated: 8c62a7b6d8db
+-- generated: 7df45115dc8b
 NS.RegisterNamedMob(1144, {
     name = "Mosh'Ogg Witch Doctor",
     subtitle = "Ogre · Mosh'Ogg",
@@ -2693,7 +2642,6 @@ NS.RegisterNamedMob(1144, {
 
         During the Heritage of the Darkspear, they appeared in the Mosh'Ogg Ogre Mound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -2735,7 +2683,7 @@ NS.RegisterNamedMob(1144, {
 -- === END: 1144 ===
 
 -- === ENTRY: 710 ===
--- generated: 183d0ce116b9
+-- generated: c41f129c96ed
 NS.RegisterNamedMob(710, {
     name = "Mosh'Ogg Spellcrafter",
     subtitle = "Ogre mage · Mosh'Ogg",
@@ -2755,7 +2703,6 @@ NS.RegisterNamedMob(710, {
 
         They were present during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -2795,7 +2742,7 @@ NS.RegisterNamedMob(710, {
 -- === END: 710 ===
 
 -- === ENTRY: 4460 ===
--- generated: 5c374f2e5f4f
+-- generated: f0fda2ee982d
 NS.RegisterNamedMob(4460, {
     name = "Murkgill Coldbringer",
     subtitle = "Murloc · Murkgill tribe",
@@ -2809,7 +2756,6 @@ NS.RegisterNamedMob(4460, {
         { "Location", "Kal'ai Ruins, Northern Stranglethorn" },
     },
     summary = [=[Murkgill Coldbringers are located at the Kal'ai Ruins in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -2835,7 +2781,7 @@ NS.RegisterNamedMob(4460, {
 -- === END: 4460 ===
 
 -- === ENTRY: 4457 ===
--- generated: 51b65dfa4028
+-- generated: 8ee1c53c0c68
 NS.RegisterNamedMob(4457, {
     name = "Murkgill Forager",
     subtitle = "Murloc · Murkgill tribe",
@@ -2850,7 +2796,6 @@ NS.RegisterNamedMob(4457, {
         { "Status", "Killable" },
     },
     summary = [=[Murkgill Foragers are located at the Kal'ai Ruins in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2869,7 +2814,7 @@ NS.RegisterNamedMob(4457, {
 -- === END: 4457 ===
 
 -- === ENTRY: 1142 ===
--- generated: 05f94030e4de
+-- generated: 390ca54f6417
 NS.RegisterNamedMob(1142, {
     name = "Mosh'Ogg Brute",
     subtitle = "Ogre · Mosh'Ogg",
@@ -2889,7 +2834,6 @@ NS.RegisterNamedMob(1142, {
 
         During the Heritage of the Darkspear, they appeared in the Mosh'Ogg Ogre Mound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57846,
@@ -2971,7 +2915,7 @@ NS.RegisterNamedMob(4461, {
 -- === END: 4461 ===
 
 -- === ENTRY: 818 ===
--- generated: cbda0de985e0
+-- generated: e80b278e6116
 NS.RegisterNamedMob(818, {
     name = "Mai'Zoth",
     subtitle = "Ogre mage · Mosh'Ogg",
@@ -2991,7 +2935,6 @@ NS.RegisterNamedMob(818, {
 
         Mai'Zoth seemingly survived the attempts on his life. Following the war against the Primalists, Rokhan stated that Mai'Zoth should have died long ago, but his magics were still strong. When the Darkspear Chieftain and Kevo ya Siti were looking for Lukou, they found her inside the mound, with Rokhan being sure the ogre mage was holding the loa, so he sent the Darkspear champion to kill Mai'Zoth and free Lukou.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -3080,7 +3023,7 @@ NS.RegisterNamedMob(669, {
 -- === END: 669 ===
 
 -- === ENTRY: 877 ===
--- generated: 745f46174e45
+-- generated: c05ec7410397
 NS.RegisterNamedMob(877, {
     name = "Saltscale Forager",
     subtitle = "Murloc · Saltscale tribe",
@@ -3095,7 +3038,6 @@ NS.RegisterNamedMob(877, {
         { "Status", "Killable" },
     },
     summary = [=[Saltscale Foragers are murlocs found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -3182,7 +3124,7 @@ NS.RegisterNamedMob(783, {
 -- === END: 783 ===
 
 -- === ENTRY: 879 ===
--- generated: d97897d2fa59
+-- generated: 081aa4c52123
 NS.RegisterNamedMob(879, {
     name = "Saltscale Hunter",
     subtitle = "Murloc · Saltscale tribe",
@@ -3197,7 +3139,6 @@ NS.RegisterNamedMob(879, {
         { "Status", "Killable" },
     },
     summary = [=[Saltscale Hunters are murlocs found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10277,
@@ -3219,7 +3160,7 @@ NS.RegisterNamedMob(879, {
 -- === END: 879 ===
 
 -- === ENTRY: 729 ===
--- generated: 187e1b23b5c2
+-- generated: 6daccde8dde5
 NS.RegisterNamedMob(729, {
     name = "Sin'Dall",
     subtitle = "Tiger",
@@ -3237,7 +3178,6 @@ NS.RegisterNamedMob(729, {
 
         Ajeck Rouack wants her paw. Sin'Dall can be found on a small hill north of Grom'gol Base Camp, and southwest of Nesingwary's Expedition.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75008,
@@ -3269,7 +3209,7 @@ NS.RegisterNamedMob(729, {
 -- === END: 729 ===
 
 -- === ENTRY: 780 ===
--- generated: 15fd5968f691
+-- generated: 0e21b7fc780d
 NS.RegisterNamedMob(780, {
     name = "Skullsplitter Mystic",
     subtitle = "Jungle troll · Skullsplitter tribe",
@@ -3286,7 +3226,6 @@ NS.RegisterNamedMob(780, {
     summary = [=[
         Skullsplitter Mystics are jungle trolls located in Northern Stranglethorn. Members of the Skullsplitter tribe, these vicious trolls are spell casters who attack from afar. They sometimes use strange instruments of magic called Skullsplitter Fetishes. They also wear Split Bone Necklaces, like most of their tribe. Their strong Skullsplitter Tusks are much sought after by the merchants of Booty Bay as imitation tiger fangs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11986,
@@ -3320,7 +3259,7 @@ NS.RegisterNamedMob(780, {
 -- === END: 780 ===
 
 -- === ENTRY: 871 ===
--- generated: dc882d7ce7f4
+-- generated: a18f67303e4d
 NS.RegisterNamedMob(871, {
     name = "Saltscale Warrior",
     subtitle = "Murloc · Saltscale tribe",
@@ -3335,7 +3274,6 @@ NS.RegisterNamedMob(871, {
         { "Status", "Killable" },
     },
     summary = [=[Saltscale Warriors are murlocs found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10277,
@@ -3357,7 +3295,7 @@ NS.RegisterNamedMob(871, {
 -- === END: 871 ===
 
 -- === ENTRY: 873 ===
--- generated: 8352954551af
+-- generated: a57633408e17
 NS.RegisterNamedMob(873, {
     name = "Saltscale Oracle",
     subtitle = "Murloc · Saltscale",
@@ -3372,7 +3310,6 @@ NS.RegisterNamedMob(873, {
         { "Status", "Killable" },
     },
     summary = [=[Saltscale Oracles can be found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11986,
@@ -3399,7 +3336,7 @@ NS.RegisterNamedMob(873, {
 -- === END: 873 ===
 
 -- === ENTRY: 875 ===
--- generated: 4350169bd66f
+-- generated: 3e16f678c8d5
 NS.RegisterNamedMob(875, {
     name = "Saltscale Tide Lord",
     subtitle = "Murloc · Saltscale",
@@ -3413,7 +3350,6 @@ NS.RegisterNamedMob(875, {
         { "Location", "Northern Stranglethorn" },
     },
     summary = [=[Saltscale Tide Lords can be found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -3441,7 +3377,7 @@ NS.RegisterNamedMob(875, {
 -- === END: 875 ===
 
 -- === ENTRY: 14488 ===
--- generated: 9a5a77e3b8e2
+-- generated: b94b9935d907
 NS.RegisterNamedMob(14488, {
     name = "Roloch",
     subtitle = "Ogre",
@@ -3454,7 +3390,6 @@ NS.RegisterNamedMob(14488, {
         { "Location", "Mizjah Ruins, Northern Stranglethorn" },
     },
     summary = [=[Roloch is a rare mob ogre found in the Mizjah Ruins in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -3489,7 +3424,7 @@ NS.RegisterNamedMob(905, {
 -- === END: 905 ===
 
 -- === ENTRY: 51663 ===
--- generated: 780a44f8a66f
+-- generated: 9abf4d9abb4c
 NS.RegisterNamedMob(51663, {
     name = "Pogeyan",
     subtitle = "Mountain lion · Bloodscalp tribe",
@@ -3505,7 +3440,6 @@ NS.RegisterNamedMob(51663, {
     summary = [=[
         Pogeyan, the Fire Spirit, is a mountain lion rare mob wandering the area north of the Bal'lal Ruins and west of the Tkashi Ruins in Northern Stranglethorn. They are one of three totemic spirits worshipped by the Bloodscalp tribe, whose members carry idols of the Fire Spirit in the form of cat-like fur trinkets. The other two Bloodscalp spirits are Mahamba (water) and Tsul'Kalu (earth).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -3539,7 +3473,7 @@ NS.RegisterNamedMob(784, {
 -- === END: 784 ===
 
 -- === ENTRY: 736 ===
--- generated: 8e4be70f2e31
+-- generated: 1ef49e700580
 NS.RegisterNamedMob(736, {
     name = "Panther",
     subtitle = "Panther",
@@ -3553,7 +3487,6 @@ NS.RegisterNamedMob(736, {
         { "Status", "Killable" },
     },
     summary = [=[Panthers are panthers found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,
@@ -3585,7 +3518,7 @@ NS.RegisterNamedMob(736, {
 -- === END: 736 ===
 
 -- === ENTRY: 684 ===
--- generated: 8e7ecfc42484
+-- generated: 7713f1d9401a
 NS.RegisterNamedMob(684, {
     name = "Shadowmaw Panther",
     subtitle = "Panther",
@@ -3601,7 +3534,6 @@ NS.RegisterNamedMob(684, {
     summary = [=[
         Shadowmaw Panthers are panthers found in Northern Stranglethorn. Unlike other Stranglethorn Panthers, they use a form of Stealth and hence can be quite difficult to track down.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -3633,7 +3565,7 @@ NS.RegisterNamedMob(684, {
 -- === END: 684 ===
 
 -- === ENTRY: 696 ===
--- generated: f14c1629dc7e
+-- generated: 270fa3374d86
 NS.RegisterNamedMob(696, {
     name = "Skullsplitter Axe Thrower",
     subtitle = "Jungle troll · Skullsplitter tribe",
@@ -3648,7 +3580,6 @@ NS.RegisterNamedMob(696, {
         { "Status", "Killable" },
     },
     summary = [=[Skullsplitter Axe Throwers are jungle trolls found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3148,
@@ -3758,7 +3689,7 @@ NS.RegisterNamedMob(672, {
 -- === END: 672 ===
 
 -- === ENTRY: 1152 ===
--- generated: 388b37b35212
+-- generated: dd3a0c01c02d
 NS.RegisterNamedMob(1152, {
     name = "Snapjaw Crocolisk",
     subtitle = "Crocolisk",
@@ -3772,7 +3703,6 @@ NS.RegisterNamedMob(1152, {
         { "Status", "Killable" },
     },
     summary = [=[Snapjaw Crocolisks are crocolisks found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -3790,7 +3720,7 @@ NS.RegisterNamedMob(1152, {
 -- === END: 1152 ===
 
 -- === ENTRY: 675 ===
--- generated: cfed2021ca0f
+-- generated: 514f072ba235
 NS.RegisterNamedMob(675, {
     name = "Venture Co. Foreman",
     subtitle = "Goblin · Venture Company",
@@ -3804,7 +3734,6 @@ NS.RegisterNamedMob(675, {
         { "Location", "Northern Stranglethorn" },
     },
     summary = [=[Venture Co. Foremen are goblins located in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8258,
@@ -3822,7 +3751,7 @@ NS.RegisterNamedMob(675, {
 -- === END: 675 ===
 
 -- === ENTRY: 43050 ===
--- generated: e1ba6ede8c03
+-- generated: 1b07fcd7b9de
 NS.RegisterNamedMob(43050, {
     name = "Vale Howler",
     subtitle = "Monkey",
@@ -3836,7 +3765,6 @@ NS.RegisterNamedMob(43050, {
         { "Status", "Killable" },
     },
     summary = [=[Vale Howlers are monkeys found all over Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83012,
@@ -3854,7 +3782,7 @@ NS.RegisterNamedMob(43050, {
 -- === END: 43050 ===
 
 -- === ENTRY: 685 ===
--- generated: 8d29714e2684
+-- generated: 6dd280a02fa6
 NS.RegisterNamedMob(685, {
     name = "Stranglethorn Raptor",
     subtitle = "Raptor",
@@ -3868,7 +3796,6 @@ NS.RegisterNamedMob(685, {
         { "Status", "Killable" },
     },
     summary = [=[Stranglethorn Raptors can be found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83366,
@@ -3935,7 +3862,7 @@ NS.RegisterNamedMob(756, {
 -- === END: 756 ===
 
 -- === ENTRY: 667 ===
--- generated: c20ad9b9ddc3
+-- generated: ace558cb7514
 NS.RegisterNamedMob(667, {
     name = "Skullsplitter Warrior",
     subtitle = "Jungle troll · Skullsplitter tribe",
@@ -3950,7 +3877,6 @@ NS.RegisterNamedMob(667, {
         { "Status", "Killable" },
     },
     summary = [=[Skullsplitter Warriors are jungle trolls found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3148,
@@ -3978,7 +3904,7 @@ NS.RegisterNamedMob(667, {
 -- === END: 667 ===
 
 -- === ENTRY: 1096 ===
--- generated: 8980acffe8c2
+-- generated: e2802ff46145
 NS.RegisterNamedMob(1096, {
     name = "Venture Co. Geologist",
     subtitle = "Goblin",
@@ -3994,7 +3920,6 @@ NS.RegisterNamedMob(1096, {
     summary = [=[
         Venture Co. Geologists are goblins found in Northern Stranglethorn. Killing them is worth +5 reputation with Booty Bay.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83824,
@@ -4024,7 +3949,7 @@ NS.RegisterNamedMob(1096, {
 -- === END: 1096 ===
 
 -- === ENTRY: 1094 ===
--- generated: 86dd22010243
+-- generated: 696925e13f55
 NS.RegisterNamedMob(1094, {
     name = "Venture Co. Miner",
     subtitle = "Goblin",
@@ -4039,7 +3964,6 @@ NS.RegisterNamedMob(1094, {
     summary = [=[
         Venture Co. Miners are goblins found in Northern Stranglethorn. Killing them is worth +5 reputation with Booty Bay.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -4066,7 +3990,7 @@ NS.RegisterNamedMob(1094, {
 -- === END: 1094 ===
 
 -- === ENTRY: 730 ===
--- generated: 6ce146494003
+-- generated: 01d012d3e1cf
 NS.RegisterNamedMob(730, {
     name = "Tethis",
     subtitle = "Raptor",
@@ -4084,7 +4008,6 @@ NS.RegisterNamedMob(730, {
 
         In , Tethis is located north of the Gurubashi Arena instead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83366,
@@ -4113,7 +4036,7 @@ NS.RegisterNamedMob(730, {
 -- === END: 730 ===
 
 -- === ENTRY: 921 ===
--- generated: e0a6e0c9634b
+-- generated: 594ef0ce530d
 NS.RegisterNamedMob(921, {
     name = "Venture Co. Lumberjack",
     subtitle = "Goblin · Venture Company",
@@ -4128,7 +4051,6 @@ NS.RegisterNamedMob(921, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Lumberjacks are goblins found in the Venture Co. Base Camp of Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -4142,7 +4064,7 @@ NS.RegisterNamedMob(921, {
 -- === END: 921 ===
 
 -- === ENTRY: 1097 ===
--- generated: 2f875674bf40
+-- generated: ef9bc55e840b
 NS.RegisterNamedMob(1097, {
     name = "Venture Co. Mechanic",
     subtitle = "Goblin · Venture Company",
@@ -4158,7 +4080,6 @@ NS.RegisterNamedMob(1097, {
     summary = [=[
         Venture Co. Mechanics are goblins found in Northern Stranglethorn. Killing Venture Co. Mechanic will result in +5 reputation with Booty Bay.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14443,
@@ -4187,7 +4108,7 @@ NS.RegisterNamedMob(1097, {
 -- === END: 1097 ===
 
 -- === ENTRY: 670 ===
--- generated: eec562173c73
+-- generated: 8335e5814a0a
 NS.RegisterNamedMob(670, {
     name = "Skullsplitter Witch Doctor",
     subtitle = "Jungle troll · Skullsplitter tribe",
@@ -4204,7 +4125,6 @@ NS.RegisterNamedMob(670, {
     summary = [=[
         Skullsplitter Witch Doctors are members of the Skullsplitter tribe. These vicious jungle trolls are spell casters who attack from afar. They sometimes use strange instruments of magic called Skullsplitter Fetishes. They also wear Split Bone Necklaces, like most of their tribe. Their strong Skullsplitter Tusks are much sought after by the merchants of Booty Bay as imitation tiger fangs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5605,
@@ -4236,7 +4156,7 @@ NS.RegisterNamedMob(670, {
 -- === END: 670 ===
 
 -- === ENTRY: 51661 ===
--- generated: d78779e236bd
+-- generated: 882bc6ad2e0d
 NS.RegisterNamedMob(51661, {
     name = "Tsul'Kalu",
     subtitle = "Gorilla · Bloodscalp tribe",
@@ -4252,7 +4172,6 @@ NS.RegisterNamedMob(51661, {
     summary = [=[
         Tsul'Kalu (or Tsul'kalu), the Earth Spirit, is a huge white gorilla rare mob wandering west of Lake Nazferiti in Northern Stranglethorn. They are one of three totemic spirits worshipped by the Bloodscalp tribe, whose members carry idols of the Earth Spirit in the form of small ape-shaped statues. The other two Bloodscalp spirits are Mahamba (water) and Pogeyan (fire).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79927,
@@ -4362,7 +4281,7 @@ NS.RegisterNamedMob(683, {
 -- === END: 683 ===
 
 -- === ENTRY: 674 ===
--- generated: 5eea80429e5b
+-- generated: 024586ef5b4a
 NS.RegisterNamedMob(674, {
     name = "Venture Co. Strip Miner",
     subtitle = "Goblin · Venture Company",
@@ -4377,7 +4296,6 @@ NS.RegisterNamedMob(674, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Strip Miners are goblins located in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8800,
@@ -4400,7 +4318,7 @@ NS.RegisterNamedMob(674, {
 -- === END: 674 ===
 
 -- === ENTRY: 2530 ===
--- generated: 3b98cac7c05f
+-- generated: be2cc91b961d
 NS.RegisterNamedMob(2530, {
     name = "Yenniku",
     subtitle = "Jungle troll · Darkspear tribe, Zanzil (enslaved)",
@@ -4415,7 +4333,6 @@ NS.RegisterNamedMob(2530, {
         { "Status", "Defeatable" },
     },
     summary = [=[Yenniku is a Darkspear troll. He is Vol'jin's youngest son.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12548,
@@ -4456,7 +4373,7 @@ NS.RegisterNamedMob(2530, {
 -- === END: 2530 ===
 
 -- === ENTRY: 676 ===
--- generated: d2c624e80459
+-- generated: a61d0ce530eb
 NS.RegisterNamedMob(676, {
     name = "Venture Co. Surveyor",
     subtitle = "Goblin · Venture Company",
@@ -4471,7 +4388,6 @@ NS.RegisterNamedMob(676, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Surveyors are goblins found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80382,
@@ -4497,7 +4413,7 @@ NS.RegisterNamedMob(676, {
 -- === END: 676 ===
 
 -- === ENTRY: 677 ===
--- generated: 99b1960b9062
+-- generated: c2797a29a6cc
 NS.RegisterNamedMob(677, {
     name = "Venture Co. Tinkerer",
     subtitle = "Goblin",
@@ -4511,7 +4427,6 @@ NS.RegisterNamedMob(677, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Tinkerers are goblins located in Northern Stranglethorn. They work for the Venture Co.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20823,
@@ -4554,7 +4469,7 @@ NS.RegisterNamedMob(677, {
 -- === END: 677 ===
 
 -- === ENTRY: 4260 ===
--- generated: 5e0203b3d8be
+-- generated: f8177dd11e3d
 NS.RegisterNamedMob(4260, {
     name = "Venture Co. Shredder",
     subtitle = "Shredder · Venture Company",
@@ -4573,7 +4488,6 @@ NS.RegisterNamedMob(4260, {
 
         Killing Venture Co. Shredders will result in +5 reputation with Booty Bay.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83825,
@@ -4591,7 +4505,7 @@ NS.RegisterNamedMob(4260, {
 -- === END: 4260 ===
 
 -- === ENTRY: 2667 ===
--- generated: 1ac3091ddc1d
+-- generated: 10d8a66ab978
 NS.RegisterNamedMob(2667, {
     name = "Ward of Laze",
     subtitle = "Totem · Mosh'Ogg",
@@ -4608,7 +4522,6 @@ NS.RegisterNamedMob(2667, {
     summary = [=[
         Wards of Laze are totems summoned by Mosh'Ogg Witch Doctors in Mizjah Ruins in Northern Stranglethorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3826,
@@ -4622,7 +4535,7 @@ NS.RegisterNamedMob(2667, {
 -- === END: 2667 ===
 
 -- === ENTRY: 681 ===
--- generated: ac6431773a66
+-- generated: 40e6e6ff4647
 NS.RegisterNamedMob(681, {
     name = "Young Stranglethorn Tiger",
     subtitle = "Tiger",
@@ -4637,7 +4550,6 @@ NS.RegisterNamedMob(681, {
         { "Status", "Killable" },
     },
     summary = [=[Young Stranglethorn Tigers are tigers found in Northern Stranglethorn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,

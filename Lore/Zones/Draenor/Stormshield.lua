@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 88076 ===
--- generated: c956c44037d2
+-- generated: d77b546bb366
 NS.RegisterNamedMob(88076, {
     name = "Sand Scavenger",
     subtitle = "Deepsea crab",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(88076, {
         { "Status", "Killable" },
     },
     summary = [=[Sand Scavengers are deepsea crabs located in Warspear and Stormshield.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120468,

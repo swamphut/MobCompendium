@@ -27,7 +27,7 @@ NS.RegisterNamedMob(118489, {
 -- === END: 118489 ===
 
 -- === ENTRY: 110995 ===
--- generated: 4b1a5ccdb7d6
+-- generated: af115f88b769
 NS.RegisterNamedMob(110995, {
     name = "Ranger General Feleor",
     subtitle = "Night elf",
@@ -43,7 +43,6 @@ NS.RegisterNamedMob(110995, {
     summary = [=[
         Ranger General Feleor is a night elf located in the Chamber of War in Black Rook Hold during Black Rook Hold: The Sorrow. She was risen and found alongside General Tel'arn. Like him, she was given eternal rest by the request of Rensar Greathoof.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221113,
@@ -109,7 +108,7 @@ NS.RegisterNamedMob(102781, {
 -- === END: 102781 ===
 
 -- === ENTRY: 98637 ===
--- generated: 14ba0fcb307f
+-- generated: 9c08e6297678
 NS.RegisterNamedMob(98637, {
     name = "Ancient Widow",
     subtitle = "Spider",
@@ -123,7 +122,6 @@ NS.RegisterNamedMob(98637, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Widow is a spider located in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221380,
@@ -285,7 +283,7 @@ NS.RegisterNamedMob(98542, {
 -- === END: 98542 ===
 
 -- === ENTRY: 101549 ===
--- generated: 7b7edc3815d9
+-- generated: b108bd5689ab
 NS.RegisterNamedMob(101549, {
     name = "Arcane Minion",
     subtitle = "Arcane elemental",
@@ -301,7 +299,6 @@ NS.RegisterNamedMob(101549, {
     summary = [=[
         Arcane Minions are arcane elementals located in the Grand Hall in Black Rook Hold. They are Risen Arcanists' pets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200256,
@@ -338,7 +335,7 @@ NS.RegisterNamedMob(98813, {
 -- === END: 98813 ===
 
 -- === ENTRY: 111290 ===
--- generated: a6678e71022b
+-- generated: e07bf5a5984c
 NS.RegisterNamedMob(111290, {
     name = "Braxas the Fleshcarver",
     subtitle = "Overfiend · Burning Legion",
@@ -355,7 +352,6 @@ NS.RegisterNamedMob(111290, {
     summary = [=[
         Braxas the Fleshcarver is an overfiend located at the Ravenshold in Black Rook Hold. A Legion commander so cruel, that even his own men fear him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221680,
@@ -413,7 +409,7 @@ NS.RegisterNamedMob(113555, {
 -- === END: 113555 ===
 
 -- === ENTRY: 113148 ===
--- generated: f174c8dfc6d5
+-- generated: 479f852ec8ed
 NS.RegisterNamedMob(113148, {
     name = "Fel Hound",
     subtitle = "Felhound · Burning Legion",
@@ -429,7 +425,6 @@ NS.RegisterNamedMob(113148, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Hounds are felhounds found at Black Rook Hold during Ravencrest's Legacy (quest).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204885,
@@ -448,7 +443,7 @@ NS.RegisterNamedMob(113148, {
 -- === END: 113148 ===
 
 -- === ENTRY: 113145 ===
--- generated: 4bd971409342
+-- generated: 4b0681317dd7
 NS.RegisterNamedMob(113145, {
     name = "Doomguard (Black Rook Hold)",
     subtitle = "Doomguard · Burning Legion",
@@ -464,7 +459,6 @@ NS.RegisterNamedMob(113145, {
         { "Status", "Killable" },
     },
     summary = [=[Doomguard are doomguard found at Black Rook Hold during Ravencrest's Legacy (quest).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190145,
@@ -478,7 +472,7 @@ NS.RegisterNamedMob(113145, {
 -- === END: 113145 ===
 
 -- === ENTRY: 113149 ===
--- generated: a17ada61cb4e
+-- generated: 44c035880b7e
 NS.RegisterNamedMob(113149, {
     name = "Felguard (Black Rook Hold)",
     subtitle = "Felguard · Burning Legion",
@@ -494,7 +488,6 @@ NS.RegisterNamedMob(113149, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard are felguard found at Black Rook Hold during Ravencrest's Legacy (quest).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204114,
@@ -520,7 +513,7 @@ NS.RegisterNamedMob(113149, {
 -- === END: 113149 ===
 
 -- === ENTRY: 114244 ===
--- generated: 9aa223c6eb71
+-- generated: 232eada3403e
 NS.RegisterNamedMob(114244, {
     name = "Eredar Mageslayer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -536,7 +529,6 @@ NS.RegisterNamedMob(114244, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Mageslayers are man'ari eredar found at Black Rook Hold during Ravencrest's Legacy (quest).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211491,
@@ -564,7 +556,7 @@ NS.RegisterNamedMob(114244, {
 -- === END: 114244 ===
 
 -- === ENTRY: 113436 ===
--- generated: c2aebf375ab6
+-- generated: f748aae77c3e
 NS.RegisterNamedMob(113436, {
     name = "Colossal Siegebreaker",
     subtitle = "Infernal · Burning Legion",
@@ -581,7 +573,6 @@ NS.RegisterNamedMob(113436, {
     summary = [=[
         The Colossal Siegebreaker is a massive infernal found at Black Rook Hold during Ravencrest's Legacy (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218885,
@@ -604,7 +595,7 @@ NS.RegisterNamedMob(113436, {
 -- === END: 113436 ===
 
 -- === ENTRY: 101839 ===
--- generated: 1e2c1caccb40
+-- generated: fd97c05c58a9
 NS.RegisterNamedMob(101839, {
     name = "Risen Companion",
     subtitle = "Nightsaber · Rooksguard",
@@ -619,7 +610,6 @@ NS.RegisterNamedMob(101839, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Companions are nightsabers located in the Grand Hall in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225963,
@@ -635,7 +625,7 @@ NS.RegisterNamedMob(101839, {
 -- === END: 101839 ===
 
 -- === ENTRY: 98280 ===
--- generated: 67f9d72d2602
+-- generated: d19fa433ce39
 NS.RegisterNamedMob(98280, {
     name = "Risen Arcanist",
     subtitle = "Night elf · Rooksguard",
@@ -651,7 +641,6 @@ NS.RegisterNamedMob(98280, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Arcanists are undead night elves located in the Grand Hall in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200248,
@@ -665,7 +654,7 @@ NS.RegisterNamedMob(98280, {
 -- === END: 98280 ===
 
 -- === ENTRY: 102788 ===
--- generated: c96ff57a55a1
+-- generated: 8bde5b3fa621
 NS.RegisterNamedMob(102788, {
     name = "Felspite Dominator",
     subtitle = "Felguard · Burning Legion",
@@ -681,7 +670,6 @@ NS.RegisterNamedMob(102788, {
         { "Status", "Killable" },
     },
     summary = [=[Felspite Dominators are felguard located in Rook's Rise in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 227913,
@@ -700,7 +688,7 @@ NS.RegisterNamedMob(102788, {
 -- === END: 102788 ===
 
 -- === ENTRY: 98368 ===
--- generated: 97375a4f9f3f
+-- generated: 57bff1dad515
 NS.RegisterNamedMob(98368, {
     name = "Ghostly Protector",
     subtitle = "Night elf · Rooksguard",
@@ -715,7 +703,6 @@ NS.RegisterNamedMob(98368, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostly Protectors are night elf ghosts located in the Ravenscrypt in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200105,
@@ -980,7 +967,7 @@ NS.RegisterNamedMob(98696, {
 -- === END: 98696 ===
 
 -- === ENTRY: 111068 ===
--- generated: 82199402f15a
+-- generated: 50c2a49a794a
 NS.RegisterNamedMob(111068, {
     name = "Archmage Galeorn",
     subtitle = "Night elf · Rooksguard",
@@ -995,7 +982,6 @@ NS.RegisterNamedMob(111068, {
         { "Status", "Killable" },
     },
     summary = [=[Archmage Galeorn is a night elf located in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200248,
@@ -1027,7 +1013,7 @@ NS.RegisterNamedMob(111068, {
 -- === END: 111068 ===
 
 -- === ENTRY: 102095 ===
--- generated: fbca3388767f
+-- generated: fb1101c7884f
 NS.RegisterNamedMob(102095, {
     name = "Risen Lancer",
     subtitle = "Night elf · Rooksguard",
@@ -1044,7 +1030,6 @@ NS.RegisterNamedMob(102095, {
     summary = [=[
         Risen Lancers are undead night elves located in Rook's Rise and Lord Ravencrest's Chamber in Black Rook Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214002,
@@ -1060,7 +1045,7 @@ NS.RegisterNamedMob(102095, {
 -- === END: 102095 ===
 
 -- === ENTRY: 98538 ===
--- generated: fb62ab7a9eab
+-- generated: 06f84a717329
 NS.RegisterNamedMob(98538, {
     name = "Lady Velandras Ravencrest",
     subtitle = "Night elf · House of Ravencrest",
@@ -1078,7 +1063,6 @@ NS.RegisterNamedMob(98538, {
     summary = [=[
         Lady Velandras Ravencrest is a night elf ghost located in the Ravenscrypt of Black Rook Hold. She first appears in the Mausoleum of Lady Velandras as a hostile spirit, but her soul is later subsumed into the Amalgam of Souls within the Grand Sepulcher, along with the souls of Lord Etheldrin Ravencrest and Staellis Rivermoor. Following the amalgam's destruction, she is brought back to her senses and is no longer hostile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196916,
@@ -1101,7 +1085,7 @@ NS.RegisterNamedMob(98538, {
 -- === END: 98538 ===
 
 -- === ENTRY: 99664 ===
--- generated: af9e61aeee7e
+-- generated: 0afc0907cf00
 NS.RegisterNamedMob(99664, {
     name = "Restless Soul",
     subtitle = "Banshee",
@@ -1120,7 +1104,6 @@ NS.RegisterNamedMob(99664, {
 
         They transform into Frustrated Souls and attack if they are kept from being absorbed into the Amalgam of Souls for 60 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196930,
@@ -1177,7 +1160,7 @@ NS.RegisterNamedMob(98970, {
 -- === END: 98970 ===
 
 -- === ENTRY: 98275 ===
--- generated: a8784b518784
+-- generated: 13b3e3ae07c3
 NS.RegisterNamedMob(98275, {
     name = "Risen Archer",
     subtitle = "Night elf · Rooksguard",
@@ -1192,7 +1175,6 @@ NS.RegisterNamedMob(98275, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Archers are undead night elves located in the Grand Hall in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200345,
@@ -1213,7 +1195,7 @@ NS.RegisterNamedMob(98275, {
 -- === END: 98275 ===
 
 -- === ENTRY: 98691 ===
--- generated: c875f2543cf5
+-- generated: f5aaefcc9133
 NS.RegisterNamedMob(98691, {
     name = "Risen Scout",
     subtitle = "Night elf · Rooksguard",
@@ -1228,7 +1210,6 @@ NS.RegisterNamedMob(98691, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Scouts are undead night elves located in the Grand Hall in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200291,
@@ -1242,7 +1223,7 @@ NS.RegisterNamedMob(98691, {
 -- === END: 98691 ===
 
 -- === ENTRY: 98370 ===
--- generated: 83394d670951
+-- generated: 94fa11647ab0
 NS.RegisterNamedMob(98370, {
     name = "Ghostly Councilor",
     subtitle = "Night elf · Rooksguard",
@@ -1257,7 +1238,6 @@ NS.RegisterNamedMob(98370, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostly Councilors are night elf ghosts located in the Ravenscrypt in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225573,
@@ -1276,7 +1256,7 @@ NS.RegisterNamedMob(98370, {
 -- === END: 98370 ===
 
 -- === ENTRY: 112725 ===
--- generated: 6023bb6b4f7d
+-- generated: a28c1f0c597f
 NS.RegisterNamedMob(112725, {
     name = "Kalyndras",
     subtitle = "Night elf",
@@ -1294,7 +1274,6 @@ NS.RegisterNamedMob(112725, {
 
         He was responsible for overseeing the Hold's armory and munitions storage. Like most of Ravencrest's servants, he fell to demons during the War of the Ancients.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224426,
@@ -1322,7 +1301,7 @@ NS.RegisterNamedMob(112725, {
 -- === END: 112725 ===
 
 -- === ENTRY: 111361 ===
--- generated: 2733a9ea66af
+-- generated: c7ae3114fa90
 NS.RegisterNamedMob(111361, {
     name = "Kelorn Nightblade",
     subtitle = "Night elf · Kaldorei Empire, Burning Legion",
@@ -1339,7 +1318,6 @@ NS.RegisterNamedMob(111361, {
     summary = [=[
         Kelorn Nightblade was a night elf dispatched by Captain Varo'then to assassinate Lord Kur'talos Ravencrest on behest of Queen Azshara during the War of the Ancients.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221876,
@@ -1378,7 +1356,7 @@ NS.RegisterNamedMob(111361, {
 -- === END: 111361 ===
 
 -- === ENTRY: 99857 ===
--- generated: 8c0f6c31266f
+-- generated: 0673c0104c67
 NS.RegisterNamedMob(99857, {
     name = "Lord Etheldrin Ravencrest",
     subtitle = "Night elf · House of Ravencrest",
@@ -1395,7 +1373,6 @@ NS.RegisterNamedMob(99857, {
     summary = [=[
         Lord Etheldrin Ravencrest is a night elf ghost located in the Ravenscrypt of Black Rook Hold. He first appears in the Mausoleum of Lord Etheldrin as a hostile spirit, but his soul is later subsumed into the Amalgam of Souls within the Grand Sepulcher, along with the souls of Lady Velandras Ravencrest and Staellis Rivermoor. Following the amalgam's destruction, he is brought back to his senses and is no longer hostile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194966,
@@ -1423,7 +1400,7 @@ NS.RegisterNamedMob(99857, {
 -- === END: 99857 ===
 
 -- === ENTRY: 113820 ===
--- generated: 6d51c317776a
+-- generated: 3527a1ad033f
 NS.RegisterNamedMob(113820, {
     name = "Gibbering Felspawn",
     subtitle = "Felbat · Burning Legion",
@@ -1438,7 +1415,6 @@ NS.RegisterNamedMob(113820, {
         { "Status", "Killable" },
     },
     summary = [=[Gibbering Felspawns are felbats located in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rancor",
@@ -1451,7 +1427,7 @@ NS.RegisterNamedMob(113820, {
 -- === END: 113820 ===
 
 -- === ENTRY: 98366 ===
--- generated: 3715bf848152
+-- generated: e518b537b975
 NS.RegisterNamedMob(98366, {
     name = "Ghostly Retainer",
     subtitle = "Night elf · Rooksguard",
@@ -1466,7 +1442,6 @@ NS.RegisterNamedMob(98366, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostly Retainers are night elf ghosts located in the Ravenscrypt in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200084,
@@ -1482,7 +1457,7 @@ NS.RegisterNamedMob(98366, {
 -- === END: 98366 ===
 
 -- === ENTRY: 110993 ===
--- generated: aa2aebbcc8ea
+-- generated: 5aae580ca34a
 NS.RegisterNamedMob(110993, {
     name = "General Tel'arn",
     subtitle = "Night elf",
@@ -1498,7 +1473,6 @@ NS.RegisterNamedMob(110993, {
     summary = [=[
         General Tel'arn is a night elf located in the Chamber of War at Black Rook Hold. He was one of the greatest heroes during the War of the Ancients, but after being risen, his failures had driven him insane. Heroes are sent in by Rensar Greathoof to grant him eternal rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221117,
@@ -1524,7 +1498,7 @@ NS.RegisterNamedMob(110993, {
 -- === END: 110993 ===
 
 -- === ENTRY: 98243 ===
--- generated: f002d0f323f0
+-- generated: 4c6ea43c6d48
 NS.RegisterNamedMob(98243, {
     name = "Soul-Torn Champion",
     subtitle = "Night elf · Rooksguard",
@@ -1539,7 +1513,6 @@ NS.RegisterNamedMob(98243, {
         { "Status", "Killable" },
     },
     summary = [=[Soul-Torn Champions are night elves located in the Grand Hall in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200261,
@@ -1562,7 +1535,7 @@ NS.RegisterNamedMob(98243, {
 -- === END: 98243 ===
 
 -- === ENTRY: 105174 ===
--- generated: b9c31c142dee
+-- generated: f94d9ec0e8e8
 NS.RegisterNamedMob(105174, {
     name = "Smashspite the Hateful",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -1582,7 +1555,6 @@ NS.RegisterNamedMob(105174, {
 
         He is the third boss in Black Rook Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Earthshaking Stomp",
@@ -1693,7 +1665,7 @@ NS.RegisterNamedMob(105174, {
 -- === END: 105174 ===
 
 -- === ENTRY: 102094 ===
--- generated: 7275bf93ae3d
+-- generated: 5c788737093f
 NS.RegisterNamedMob(102094, {
     name = "Risen Swordsman",
     subtitle = "Night elf · Rooksguard",
@@ -1710,7 +1682,6 @@ NS.RegisterNamedMob(102094, {
     summary = [=[
         Risen Swordsmen are undead night elves located in Rook's Rise and Lord Ravencrest's Chamber in Black Rook Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214003,
@@ -1744,7 +1715,7 @@ NS.RegisterNamedMob(98681, {
 -- === END: 98681 ===
 
 -- === ENTRY: 100485 ===
--- generated: c56dce413287
+-- generated: 0c1036e11fe3
 NS.RegisterNamedMob(100485, {
     name = "Soul-torn Vanguard",
     subtitle = "Night elf · Rooksguard",
@@ -1759,7 +1730,6 @@ NS.RegisterNamedMob(100485, {
         { "Status", "Killable" },
     },
     summary = [=[Soul-torn Vanguards are undead night elves located in the Grand Hall in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bonecrushing Strike",
@@ -1772,7 +1742,7 @@ NS.RegisterNamedMob(100485, {
 -- === END: 100485 ===
 
 -- === ENTRY: 98677 ===
--- generated: 287213d2b0c4
+-- generated: 4fbf41ec720f
 NS.RegisterNamedMob(98677, {
     name = "Rook Spiderling",
     subtitle = "Bone spider",
@@ -1789,7 +1759,6 @@ NS.RegisterNamedMob(98677, {
     summary = [=[
         Rook Spiderlings are bone spiders located on the stairs leading to the Grand Hall in Black Rook Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225917,
@@ -1810,7 +1779,7 @@ NS.RegisterNamedMob(98677, {
 -- === END: 98677 ===
 
 -- === ENTRY: 98706 ===
--- generated: 83bf484a07c2
+-- generated: 18c0f003ca13
 NS.RegisterNamedMob(98706, {
     name = "Commander Shemdah'sohn",
     subtitle = "Night elf · Rooksguard",
@@ -1825,7 +1794,6 @@ NS.RegisterNamedMob(98706, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Shemdah'sohn is a night elf located in the Grand Hall in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200261,
@@ -1906,7 +1874,7 @@ NS.RegisterNamedMob(111064, {
 -- === END: 111064 ===
 
 -- === ENTRY: 98810 ===
--- generated: 9581777accab
+-- generated: 28522b11f900
 NS.RegisterNamedMob(98810, {
     name = "Wrathguard Bladelord",
     subtitle = "Wrathguard · Burning Legion",
@@ -1921,7 +1889,6 @@ NS.RegisterNamedMob(98810, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Bladelords are wrathguard located in Ravenshold in Black Rook Hold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201139,

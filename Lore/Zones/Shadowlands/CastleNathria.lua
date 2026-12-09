@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 172993 ===
--- generated: 186d0a611849
+-- generated: 19600430bf93
 NS.RegisterNamedMob(172993, {
     name = "Afterimage of Castellan Niklaus",
     subtitle = "Projection",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(172993, {
         { "Status", "Killable" },
     },
     summary = [=[Afterimage of Castellan Niklaus is a projection of Castellan Niklaus located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346698,
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(172993, {
 -- === END: 172993 ===
 
 -- === ENTRY: 173190 ===
--- generated: 14a69f7339ff
+-- generated: a391eb017d73
 NS.RegisterNamedMob(173190, {
     name = "Court Hawkeye",
     subtitle = "Venthyr",
@@ -46,7 +45,6 @@ NS.RegisterNamedMob(173190, {
         { "Status", "Killable" },
     },
     summary = [=[Court Hawkeyes are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341352,
@@ -81,7 +79,7 @@ NS.RegisterNamedMob(173190, {
 -- === END: 173190 ===
 
 -- === ENTRY: 173444 ===
--- generated: 8761cbb29ead
+-- generated: 821406eec718
 NS.RegisterNamedMob(173444, {
     name = "Caramain",
     subtitle = "Stoneborn",
@@ -97,7 +95,6 @@ NS.RegisterNamedMob(173444, {
     summary = [=[
         Caramain is a stoneborn located in Castle Nathria. Upon entering the Grand Walk, he is the first right most stone statue you can see. After defeating Mudlump, Sire Denathrius will enter the room and taunt the adventurers before giving anima to the statues, bringing Caramain and the others to life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343320,
@@ -135,7 +132,7 @@ NS.RegisterNamedMob(173444, {
 -- === END: 173444 ===
 
 -- === ENTRY: 165479 ===
--- generated: e6f34e43b521
+-- generated: 186dcb987958
 NS.RegisterNamedMob(165479, {
     name = "Court Enforcer",
     subtitle = "Venthyr",
@@ -149,7 +146,6 @@ NS.RegisterNamedMob(165479, {
         { "Status", "Killable" },
     },
     summary = [=[Court Enforcers are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341196,
@@ -182,7 +178,7 @@ NS.RegisterNamedMob(165479, {
 -- === END: 165479 ===
 
 -- === ENTRY: 173568 ===
--- generated: 7cdc7ac271f0
+-- generated: f2103a54072e
 NS.RegisterNamedMob(173568, {
     name = "Anima Crazed Worker",
     subtitle = "Dredger",
@@ -196,7 +192,6 @@ NS.RegisterNamedMob(173568, {
         { "Status", "Killable" },
     },
     summary = [=[Anima Crazed Workers are dredgers located in the Purloined Stores in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339770,
@@ -241,7 +236,7 @@ NS.RegisterNamedMob(189707, {
 -- === END: 189707 ===
 
 -- === ENTRY: 172803 ===
--- generated: 85567badb2e6
+-- generated: c4ba427d790c
 NS.RegisterNamedMob(172803, {
     name = "Afterimage of Baroness Frieda",
     subtitle = "Projection",
@@ -255,7 +250,6 @@ NS.RegisterNamedMob(172803, {
         { "Status", "Killable" },
     },
     summary = [=[Afterimage of Baroness Frieda is a projection of Baroness Frieda located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337110,
@@ -271,7 +265,7 @@ NS.RegisterNamedMob(172803, {
 -- === END: 172803 ===
 
 -- === ENTRY: belligerent_waiter ===
--- generated: 134a63892898
+-- generated: 3725901aff4d
 NS.RegisterNamedMob("belligerent_waiter", {
     name = "Belligerent Waiter",
     subtitle = "Dredger",
@@ -284,7 +278,6 @@ NS.RegisterNamedMob("belligerent_waiter", {
         { "Location", "Castle Nathria" },
     },
     summary = [=[Belligerent Waiters are dredgers located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346934,
@@ -305,7 +298,7 @@ NS.RegisterNamedMob("belligerent_waiter", {
 -- === END: belligerent_waiter ===
 
 -- === ENTRY: 173802 ===
--- generated: 96db41f3fd32
+-- generated: 0b2def7fd21d
 NS.RegisterNamedMob(173802, {
     name = "Carved Assistant",
     subtitle = "Stone fiend",
@@ -319,7 +312,6 @@ NS.RegisterNamedMob(173802, {
         { "Status", "Killable" },
     },
     summary = [=[Carved Assistants are stone fiends located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340646,
@@ -335,7 +327,7 @@ NS.RegisterNamedMob(173802, {
 -- === END: 173802 ===
 
 -- === ENTRY: 165481 ===
--- generated: c32b13647bd9
+-- generated: a0a247f7fb38
 NS.RegisterNamedMob(165481, {
     name = "Court Assassin",
     subtitle = "Venthyr",
@@ -349,7 +341,6 @@ NS.RegisterNamedMob(165481, {
         { "Status", "Killable" },
     },
     summary = [=[Court Assassins are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341611,
@@ -403,7 +394,7 @@ NS.RegisterNamedMob(165481, {
 -- === END: 165481 ===
 
 -- === ENTRY: 167566 ===
--- generated: 406ed8afa126
+-- generated: a904792473ea
 NS.RegisterNamedMob(167566, {
     name = "Bleakwing Assassin",
     subtitle = "Stoneborn",
@@ -419,7 +410,6 @@ NS.RegisterNamedMob(167566, {
     summary = [=[
         Bleakwing Assassins are stoneborn accompanying High Torturer Darithos in Pride's Prison in Castle Nathria as part of the Sun King's Salvation encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341475,
@@ -440,7 +430,7 @@ NS.RegisterNamedMob(167566, {
 -- === END: 167566 ===
 
 -- === ENTRY: 173053 ===
--- generated: e20cf5c84368
+-- generated: e82356849cbb
 NS.RegisterNamedMob(173053, {
     name = "Afterimage of Lord Stavros",
     subtitle = "Projection",
@@ -454,7 +444,6 @@ NS.RegisterNamedMob(173053, {
         { "Status", "Killable" },
     },
     summary = [=[Afterimage of Lord Stavros is a projection of Lord Stavros located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331634,
@@ -641,7 +630,7 @@ NS.RegisterNamedMob(189706, {
 -- === END: 189706 ===
 
 -- === ENTRY: 169457 ===
--- generated: 8e1d393bd0a1
+-- generated: fac4d98070af
 NS.RegisterNamedMob(169457, {
     name = "Bargast",
     subtitle = "Gargon",
@@ -657,7 +646,6 @@ NS.RegisterNamedMob(169457, {
     summary = [=[
         Bargast is one of Huntsman Altimor's pet gargon in Castle Nathria. It shares health with Altimor and its fellow gargon, Margore and Hecutis. Altimor refers to Bargast as his "favorite" of the three.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334504,
@@ -685,7 +673,7 @@ NS.RegisterNamedMob(169457, {
 -- === END: 169457 ===
 
 -- === ENTRY: 174208 ===
--- generated: 5d891935a21c
+-- generated: 2aceffa0f811
 NS.RegisterNamedMob(174208, {
     name = "Court Executor",
     subtitle = "Venthyr",
@@ -700,7 +688,6 @@ NS.RegisterNamedMob(174208, {
         { "Status", "Killable" },
     },
     summary = [=[Court Executors are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341131,
@@ -749,7 +736,7 @@ NS.RegisterNamedMob(174208, {
 -- === END: 174208 ===
 
 -- === ENTRY: 175205 ===
--- generated: 69e9f2c9d946
+-- generated: c91344af06e6
 NS.RegisterNamedMob(175205, {
     name = "Baleful Shadow",
     subtitle = "Manifestation",
@@ -766,7 +753,6 @@ NS.RegisterNamedMob(175205, {
     summary = [=[
         Baleful Shadows are manifestations summoned by Lord Evershade during phase two of the Sire Denathrius encounter in Castle Nathria on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 344776,
@@ -780,7 +766,7 @@ NS.RegisterNamedMob(175205, {
 -- === END: 175205 ===
 
 -- === ENTRY: 169925 ===
--- generated: 73cd877d57c8
+-- generated: 881920640b68
 NS.RegisterNamedMob(169925, {
     name = "Begrudging Waiter",
     subtitle = "Dredger",
@@ -796,7 +782,6 @@ NS.RegisterNamedMob(169925, {
     summary = [=[
         Begrudging Waiters are dredgers summoned by Castellan Niklaus during the Council of Blood encounter in Castle Nathria after one of the other two bosses is dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330968,
@@ -810,7 +795,7 @@ NS.RegisterNamedMob(169925, {
 -- === END: 169925 ===
 
 -- === ENTRY: 170197 ===
--- generated: dcd2379f9a30
+-- generated: 2ef844a0d285
 NS.RegisterNamedMob(170197, {
     name = "Conjured Manifestation",
     subtitle = "Manifestation",
@@ -827,7 +812,6 @@ NS.RegisterNamedMob(170197, {
     summary = [=[
         Conjured Manifestations are manifestations summoned by Lady Inerva Darkvein on Heroic and Mythic difficulties, and by Kullan in Castle Nathria.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331550,
@@ -841,7 +825,7 @@ NS.RegisterNamedMob(170197, {
 -- === END: 170197 ===
 
 -- === ENTRY: 173466 ===
--- generated: 438d799dfc96
+-- generated: 9100b0b9549e
 NS.RegisterNamedMob(173466, {
     name = "Fara (Castle Nathria)",
     subtitle = "Venthyr",
@@ -855,7 +839,6 @@ NS.RegisterNamedMob(173466, {
         { "Status", "Killable" },
     },
     summary = [=[Fara is a venthyr located in the Purloined Stores in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345790,
@@ -908,7 +891,7 @@ NS.RegisterNamedMob(168973, {
 -- === END: 168973 ===
 
 -- === ENTRY: 174126 ===
--- generated: ea17eed1da25
+-- generated: 9fb9a4c2bdd2
 NS.RegisterNamedMob(174126, {
     name = "Baron Duskhollow",
     subtitle = "Venthyr",
@@ -923,7 +906,6 @@ NS.RegisterNamedMob(174126, {
         { "Status", "Killable" },
     },
     summary = [=[Baron Duskhollow is a venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341796,
@@ -951,7 +933,7 @@ NS.RegisterNamedMob(174126, {
 -- === END: 174126 ===
 
 -- === ENTRY: 173448 ===
--- generated: 1c67d715ff64
+-- generated: 4bad5f87a1b1
 NS.RegisterNamedMob(173448, {
     name = "Dragost",
     subtitle = "Venthyr",
@@ -965,7 +947,6 @@ NS.RegisterNamedMob(173448, {
         { "Status", "Killable" },
     },
     summary = [=[Dragost is a venthyr located in the Purloined Stores in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345783,
@@ -1276,7 +1257,7 @@ NS.RegisterNamedMob(168938, {
 -- === END: 168938 ===
 
 -- === ENTRY: 173464 ===
--- generated: 813142392c9f
+-- generated: 0b74e4388338
 NS.RegisterNamedMob(173464, {
     name = "Deplina",
     subtitle = "Venthyr",
@@ -1290,7 +1271,6 @@ NS.RegisterNamedMob(173464, {
         { "Status", "Killable" },
     },
     summary = [=[Deplina is a venthyr located in the Purloined Stores in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339557,
@@ -1318,7 +1298,7 @@ NS.RegisterNamedMob(173464, {
 -- === END: 173464 ===
 
 -- === ENTRY: 167999 ===
--- generated: bcae4bf80974
+-- generated: 58ee3a904f26
 NS.RegisterNamedMob(167999, {
     name = "Echo of Sin",
     subtitle = "Manifestation",
@@ -1332,7 +1312,6 @@ NS.RegisterNamedMob(167999, {
         { "Status", "Killable" },
     },
     summary = [=[Echoes of Sin are manifestations located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326824,
@@ -1346,7 +1325,7 @@ NS.RegisterNamedMob(167999, {
 -- === END: 167999 ===
 
 -- === ENTRY: 174134 ===
--- generated: 4a1f69d7835c
+-- generated: f372ea202b40
 NS.RegisterNamedMob(174134, {
     name = "Lord Evershade",
     subtitle = "Venthyr",
@@ -1361,7 +1340,6 @@ NS.RegisterNamedMob(174134, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Evershade is a venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 344313,
@@ -1387,7 +1365,7 @@ NS.RegisterNamedMob(174134, {
 -- === END: 174134 ===
 
 -- === ENTRY: 173142 ===
--- generated: b5fcaeea5eb8
+-- generated: 182bdf664506
 NS.RegisterNamedMob(173142, {
     name = "Dread Feaster",
     subtitle = "Devourer",
@@ -1401,7 +1379,6 @@ NS.RegisterNamedMob(173142, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Feasters are devourers located in the Destroyer's Breach in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -1466,7 +1443,7 @@ NS.RegisterNamedMob(166969, {
 -- === END: 166969 ===
 
 -- === ENTRY: 175992 ===
--- generated: 066559598b89
+-- generated: 03d5f5e437f6
 NS.RegisterNamedMob(175992, {
     name = "Dutiful Attendant (Castle Nathria)",
     subtitle = "Venthyr",
@@ -1480,7 +1457,6 @@ NS.RegisterNamedMob(175992, {
         { "Status", "Killable" },
     },
     summary = [=[Dutiful Attendants are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346694,
@@ -1496,7 +1472,7 @@ NS.RegisterNamedMob(175992, {
 -- === END: 175992 ===
 
 -- === ENTRY: 169196 ===
--- generated: 0f7cb3aefa01
+-- generated: 2e6139f86c95
 NS.RegisterNamedMob(169196, {
     name = "Crimson Cabalist",
     subtitle = "Venthyr",
@@ -1511,7 +1487,6 @@ NS.RegisterNamedMob(169196, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Cabalists are venthyr located in Castle Nathria during the fight against Sire Denathrius.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329711,
@@ -1534,7 +1509,7 @@ NS.RegisterNamedMob(169196, {
 -- === END: 169196 ===
 
 -- === ENTRY: 165483 ===
--- generated: 3a9812ebf238
+-- generated: cc4987cfe507
 NS.RegisterNamedMob(165483, {
     name = "Court Hierarch",
     subtitle = "Venthyr",
@@ -1548,7 +1523,6 @@ NS.RegisterNamedMob(165483, {
         { "Status", "Killable" },
     },
     summary = [=[Court Hierarchs are venthyr found at the Halls of the Faithful in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341900,
@@ -1588,7 +1562,7 @@ NS.RegisterNamedMob(165483, {
 -- === END: 165483 ===
 
 -- === ENTRY: 176026 ===
--- generated: cdd489d90db8
+-- generated: 8207a628a340
 NS.RegisterNamedMob(176026, {
     name = "Dancing Fools",
     subtitle = "Venthyr",
@@ -1604,7 +1578,6 @@ NS.RegisterNamedMob(176026, {
     summary = [=[
         Dancing Fools are pairs of Waltzing Venthyr who become targetable and attackable during Violent Uproar casts during the Council of Blood encounter in Castle Nathria when Lord Stavros is the last boss alive. Killing them will create a safe space that protects players from the cast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346303,
@@ -1620,7 +1593,7 @@ NS.RegisterNamedMob(176026, {
 -- === END: 176026 ===
 
 -- === ENTRY: 173430 ===
--- generated: 01e9ea25e8b6
+-- generated: c14c1e3d5de8
 NS.RegisterNamedMob(173430, {
     name = "Dark Animus (Castle Nathria)",
     subtitle = "Blood golem",
@@ -1636,7 +1609,6 @@ NS.RegisterNamedMob(173430, {
     summary = [=[
         The Dark Animus is a blood golem summoned during the Lady Inerva Darkvein encounter in Castle Nathria. To summon it, a player needs to summon their Son of Animus, which will start channeling Absorbing Anima for four minutes. Once the channel is completed, the pet will despawn and the Dark Animus will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136954,
@@ -1652,7 +1624,7 @@ NS.RegisterNamedMob(173430, {
 -- === END: 173430 ===
 
 -- === ENTRY: 165061 ===
--- generated: 0009235380cf
+-- generated: e40b33300a9b
 NS.RegisterNamedMob(165061, {
     name = "Crimson Assassin",
     subtitle = "Stoneborn",
@@ -1668,7 +1640,6 @@ NS.RegisterNamedMob(165061, {
     summary = [=[
         Crimson Assassins are stoneborn that spawn at the Royal Cellars in Castle Nathria during A Reflection of Truth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317958,
@@ -1700,7 +1671,7 @@ NS.RegisterNamedMob(165061, {
 -- === END: 165061 ===
 
 -- === ENTRY: 165059 ===
--- generated: 82cfce6b3e6d
+-- generated: 79e9ecedbef2
 NS.RegisterNamedMob(165059, {
     name = "Crimson Protector",
     subtitle = "Stoneborn",
@@ -1716,7 +1687,6 @@ NS.RegisterNamedMob(165059, {
     summary = [=[
         Crimson Protectors are stoneborn that spawn at the Royal Cellars in Castle Nathria during A Reflection of Truth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316856,
@@ -1741,7 +1711,7 @@ NS.RegisterNamedMob(165059, {
 -- === END: 165059 ===
 
 -- === ENTRY: 165470 ===
--- generated: bb41282ea0c7
+-- generated: 8ecbbf826764
 NS.RegisterNamedMob(165470, {
     name = "Nathrian Executor",
     subtitle = "Venthyr",
@@ -1756,7 +1726,6 @@ NS.RegisterNamedMob(165470, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Executors are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341866,
@@ -1784,7 +1753,7 @@ NS.RegisterNamedMob(165470, {
 -- === END: 165470 ===
 
 -- === ENTRY: 173446 ===
--- generated: 68c01327ef8a
+-- generated: d4ffce669abe
 NS.RegisterNamedMob(173446, {
     name = "Hargitas",
     subtitle = "Stoneborn",
@@ -1800,7 +1769,6 @@ NS.RegisterNamedMob(173446, {
     summary = [=[
         Hargitas is a stoneborn located in Castle Nathria. Upon entering the Grand Walk, he is the first left most stone statue you can see. After defeating Mudlump, Sire Denathrius will enter the room and taunt the adventurers before giving anima to the statues, bringing Hargitas and the others to life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343316,
@@ -1840,7 +1808,7 @@ NS.RegisterNamedMob(173446, {
 -- === END: 173446 ===
 
 -- === ENTRY: 173953 ===
--- generated: ee862e71a9ee
+-- generated: a59eb064bc28
 NS.RegisterNamedMob(173953, {
     name = "Loyal Gargon",
     subtitle = "Gargon",
@@ -1854,7 +1822,6 @@ NS.RegisterNamedMob(173953, {
         { "Status", "Killable" },
     },
     summary = [=[Loyal Gargon are gargon summoned by Nathrian Trackers in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342250,
@@ -1928,7 +1895,7 @@ NS.RegisterNamedMob("general_grashaal", {
 -- === END: general_grashaal ===
 
 -- === ENTRY: 174069 ===
--- generated: 23fddc9d85dd
+-- generated: c6a6ff5c4207
 NS.RegisterNamedMob(174069, {
     name = "Hulking Gargon",
     subtitle = "Gargon",
@@ -1942,7 +1909,6 @@ NS.RegisterNamedMob(174069, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Gargon are gargon located in the Kennels in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329989,
@@ -1963,7 +1929,7 @@ NS.RegisterNamedMob(174069, {
 -- === END: 174069 ===
 
 -- === ENTRY: 174336 ===
--- generated: e3848142b356
+-- generated: 0aa55c72e499
 NS.RegisterNamedMob(174336, {
     name = "Kennel Overseer",
     subtitle = "Venthyr",
@@ -1978,7 +1944,6 @@ NS.RegisterNamedMob(174336, {
         { "Status", "Killable" },
     },
     summary = [=[Kennel Overseers are venthyr located in Houndkeeper's Alley and the Kennels in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341742,
@@ -2007,7 +1972,7 @@ NS.RegisterNamedMob(174336, {
 -- === END: 174336 ===
 
 -- === ENTRY: 173469 ===
--- generated: 78f8869ce24d
+-- generated: 2aa24c1a1c6c
 NS.RegisterNamedMob(173469, {
     name = "Kullan",
     subtitle = "Venthyr",
@@ -2021,7 +1986,6 @@ NS.RegisterNamedMob(173469, {
         { "Status", "Killable" },
     },
     summary = [=[Kullan is a venthyr located in the Purloined Stores in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339525,
@@ -2044,7 +2008,7 @@ NS.RegisterNamedMob(173469, {
 -- === END: 173469 ===
 
 -- === ENTRY: 165474 ===
--- generated: 14f33b3d4463
+-- generated: d8e6fef6381b
 NS.RegisterNamedMob(165474, {
     name = "Nathrian Assassin",
     subtitle = "Venthyr",
@@ -2058,7 +2022,6 @@ NS.RegisterNamedMob(165474, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Assassins are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341151,
@@ -2077,7 +2040,7 @@ NS.RegisterNamedMob(165474, {
 -- === END: 165474 ===
 
 -- === ENTRY: 173609 ===
--- generated: 9beffdeaaf55
+-- generated: ebf18be0fda0
 NS.RegisterNamedMob(173609, {
     name = "Nathrian Conservator",
     subtitle = "Venthyr",
@@ -2091,7 +2054,6 @@ NS.RegisterNamedMob(173609, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Conservators are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339992,
@@ -2112,7 +2074,7 @@ NS.RegisterNamedMob(173609, {
 -- === END: 173609 ===
 
 -- === ENTRY: 170199 ===
--- generated: 6023d2f4e3eb
+-- generated: b5a0a4c1ddda
 NS.RegisterNamedMob(170199, {
     name = "Harnessed Specter",
     subtitle = "Manifestation",
@@ -2128,7 +2090,6 @@ NS.RegisterNamedMob(170199, {
     summary = [=[
         Harnessed Specters are manifestations summoned by Lady Inerva Darkvein in the Purloined Stores in Castle Nathria.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334017,
@@ -2149,7 +2110,7 @@ NS.RegisterNamedMob(170199, {
 -- === END: 170199 ===
 
 -- === ENTRY: 174162 ===
--- generated: 3b6199c44666
+-- generated: a6a0246a25c6
 NS.RegisterNamedMob(174162, {
     name = "Countess Gloomveil",
     subtitle = "Venthyr",
@@ -2164,7 +2125,6 @@ NS.RegisterNamedMob(174162, {
         { "Status", "Killable" },
     },
     summary = [=[Countess Gloomveil is a venthyr located in the Gallery in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341796,
@@ -2275,7 +2235,7 @@ NS.RegisterNamedMob(164261, {
 -- === END: 164261 ===
 
 -- === ENTRY: 168337 ===
--- generated: f55926ce514e
+-- generated: ef7a32c90e6b
 NS.RegisterNamedMob(168337, {
     name = "Moldovaak",
     subtitle = "Stoneborn",
@@ -2291,7 +2251,6 @@ NS.RegisterNamedMob(168337, {
     summary = [=[
         Moldovaak is a stoneborn located in Castle Nathria. Upon entering the Grand Walk, he is the second left most stone statue you can see. After defeating Mudlump, Sire Denathrius will enter the room and taunt the adventurers before giving anima to the statues, bringing Moldovaak and the others to life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343322,
@@ -2331,7 +2290,7 @@ NS.RegisterNamedMob(168337, {
 -- === END: 168337 ===
 
 -- === ENTRY: 165471 ===
--- generated: 7e751b9ceb6b
+-- generated: dd91661e8904
 NS.RegisterNamedMob(165471, {
     name = "Nathrian Duelist",
     subtitle = "Venthyr",
@@ -2346,7 +2305,6 @@ NS.RegisterNamedMob(165471, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Duelists are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341151,
@@ -2360,7 +2318,7 @@ NS.RegisterNamedMob(165471, {
 -- === END: 165471 ===
 
 -- === ENTRY: 165067 ===
--- generated: 9aae70c58e7e
+-- generated: 8bf275ff5f0f
 NS.RegisterNamedMob(165067, {
     name = "Margore",
     subtitle = "Gargon",
@@ -2376,7 +2334,6 @@ NS.RegisterNamedMob(165067, {
     summary = [=[
         Margore is one of Huntsman Altimor's pet gargon in Castle Nathria. It shares health with Altimor and its fellow gargon, Bargast and Hecutis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334504,
@@ -2404,7 +2361,7 @@ NS.RegisterNamedMob(165067, {
 -- === END: 165067 ===
 
 -- === ENTRY: 169458 ===
--- generated: a1ad5e55cae3
+-- generated: 3c4860a0da60
 NS.RegisterNamedMob(169458, {
     name = "Hecutis",
     subtitle = "Gargon",
@@ -2420,7 +2377,6 @@ NS.RegisterNamedMob(169458, {
     summary = [=[
         Hecutis is one of Huntsman Altimor's pet gargon in Castle Nathria. It shares health with Altimor and its fellow gargon, Bargast and Margore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334504,
@@ -2453,7 +2409,7 @@ NS.RegisterNamedMob(169458, {
 -- === END: 169458 ===
 
 -- === ENTRY: 173145 ===
--- generated: 7266c3be4c9a
+-- generated: 22030a4b2da4
 NS.RegisterNamedMob(173145, {
     name = "Gorging Mite",
     subtitle = "Devourer",
@@ -2467,7 +2423,6 @@ NS.RegisterNamedMob(173145, {
         { "Status", "Killable" },
     },
     summary = [=[Gorging Mites are devourers located in the Destroyer's Breach in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -2490,7 +2445,7 @@ NS.RegisterNamedMob(173145, {
 -- === END: 173145 ===
 
 -- === ENTRY: 165469 ===
--- generated: a1afef6a79e9
+-- generated: 35a4966a4a80
 NS.RegisterNamedMob(165469, {
     name = "Nathrian Enforcer",
     subtitle = "Venthyr",
@@ -2505,7 +2460,6 @@ NS.RegisterNamedMob(165469, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Enforcers are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341196,
@@ -2526,7 +2480,7 @@ NS.RegisterNamedMob(165469, {
 -- === END: 165469 ===
 
 -- === ENTRY: 173633 ===
--- generated: f9de782f85a7
+-- generated: d9063666185e
 NS.RegisterNamedMob(173633, {
     name = "Nathrian Archivist",
     subtitle = "Venthyr",
@@ -2540,7 +2494,6 @@ NS.RegisterNamedMob(173633, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Archivists are venthyr located in the Spoils of Sin in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343287,
@@ -2559,7 +2512,7 @@ NS.RegisterNamedMob(173633, {
 -- === END: 173633 ===
 
 -- === ENTRY: 173800 ===
--- generated: be83afcf15b0
+-- generated: db573d541b41
 NS.RegisterNamedMob(173800, {
     name = "Sewer Rat (Castle Nathria)",
     subtitle = "Rat",
@@ -2573,7 +2526,6 @@ NS.RegisterNamedMob(173800, {
         { "Status", "Killable" },
     },
     summary = [=[Sewer Rats are rats located in the Overgrown Oubliette in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340640,
@@ -2592,7 +2544,7 @@ NS.RegisterNamedMob(173800, {
 -- === END: 173800 ===
 
 -- === ENTRY: 173641 ===
--- generated: a1905f51b776
+-- generated: 87fd674f15db
 NS.RegisterNamedMob(173641, {
     name = "Nathrian Gargon",
     subtitle = "Gargon",
@@ -2607,7 +2559,6 @@ NS.RegisterNamedMob(173641, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Gargon are gargon located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342219,
@@ -2621,7 +2572,7 @@ NS.RegisterNamedMob(173641, {
 -- === END: 173641 ===
 
 -- === ENTRY: 173189 ===
--- generated: b48b5d1318e1
+-- generated: 55729bea4e08
 NS.RegisterNamedMob(173189, {
     name = "Nathrian Hawkeye",
     subtitle = "Venthyr",
@@ -2635,7 +2586,6 @@ NS.RegisterNamedMob(173189, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Hawkeyes are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341197,
@@ -2661,7 +2611,7 @@ NS.RegisterNamedMob(173189, {
 -- === END: 173189 ===
 
 -- === ENTRY: 174093 ===
--- generated: 02c730592980
+-- generated: 3fa7d52f525c
 NS.RegisterNamedMob(174093, {
     name = "Nathrian Ranger",
     subtitle = "Venthyr",
@@ -2675,7 +2625,6 @@ NS.RegisterNamedMob(174093, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Rangers are venthyr located at Houndkeeper's Alley in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341199,
@@ -2689,7 +2638,7 @@ NS.RegisterNamedMob(174093, {
 -- === END: 174093 ===
 
 -- === ENTRY: 173973 ===
--- generated: f3df31a1c2e1
+-- generated: b0fb9a371e05
 NS.RegisterNamedMob(173973, {
     name = "Nathrian Tracker",
     subtitle = "Venthyr",
@@ -2703,7 +2652,6 @@ NS.RegisterNamedMob(173973, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Trackers are venthyr located at Houndkeeper's Alley in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341520,
@@ -2736,7 +2684,7 @@ NS.RegisterNamedMob(173973, {
 -- === END: 173973 ===
 
 -- === ENTRY: 174092 ===
--- generated: 84241b6646c3
+-- generated: 61bc170fd0bb
 NS.RegisterNamedMob(174092, {
     name = "Nathrian Gargon Rider",
     subtitle = "Venthyr",
@@ -2750,7 +2698,6 @@ NS.RegisterNamedMob(174092, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Gargon Riders are venthyr located at Houndkeeper's Alley in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341352,
@@ -2771,7 +2718,7 @@ NS.RegisterNamedMob(174092, {
 -- === END: 174092 ===
 
 -- === ENTRY: 174012 ===
--- generated: 13edbc5c8093
+-- generated: 1c61e20a340e
 NS.RegisterNamedMob(174012, {
     name = "Executrix Ophelia",
     subtitle = "Venthyr",
@@ -2785,7 +2732,6 @@ NS.RegisterNamedMob(174012, {
         { "Status", "Killable" },
     },
     summary = [=[Executrix Ophelia is a venthyr located in the Halls of the Faithful in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341131,
@@ -2818,7 +2764,7 @@ NS.RegisterNamedMob(174012, {
 -- === END: 174012 ===
 
 -- === ENTRY: 173949 ===
--- generated: f478e1f2a116
+-- generated: 1a822138aab1
 NS.RegisterNamedMob(173949, {
     name = "Nathrian Soldier",
     subtitle = "Venthyr",
@@ -2832,7 +2778,6 @@ NS.RegisterNamedMob(173949, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Soldiers are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341889,
@@ -2872,7 +2817,7 @@ NS.RegisterNamedMob(188703, {
 -- === END: 188703 ===
 
 -- === ENTRY: 173798 ===
--- generated: 54c3ff83c99d
+-- generated: 6422ef1f438d
 NS.RegisterNamedMob(173798, {
     name = "Rat of Unusual Size",
     subtitle = "Rat",
@@ -2889,7 +2834,6 @@ NS.RegisterNamedMob(173798, {
     summary = [=[
         Rats of Unusual Size are rats. One is located in Castle Nathria and can be fought while another is found caged in Tazavesh, the Veiled Market.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340623,
@@ -2915,7 +2859,7 @@ NS.RegisterNamedMob(173798, {
 -- === END: 173798 ===
 
 -- === ENTRY: 168962 ===
--- generated: 68c7a31bc1f1
+-- generated: 2e18f8e91fd7
 NS.RegisterNamedMob(168962, {
     name = "Reborn Phoenix",
     subtitle = "Phoenix",
@@ -2929,7 +2873,6 @@ NS.RegisterNamedMob(168962, {
         { "Status", "Killable" },
     },
     summary = [=[Reborn Phoenix is a phoenix located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328479,
@@ -2982,7 +2925,7 @@ NS.RegisterNamedMob(188302, {
 -- === END: 188302 ===
 
 -- === ENTRY: 165472 ===
--- generated: 501b3f08734c
+-- generated: 59ef4ca2df36
 NS.RegisterNamedMob(165472, {
     name = "Nathrian Siphoner",
     subtitle = "Venthyr",
@@ -2996,7 +2939,6 @@ NS.RegisterNamedMob(165472, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Siphoners are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341131,
@@ -3017,7 +2959,7 @@ NS.RegisterNamedMob(165472, {
 -- === END: 165472 ===
 
 -- === ENTRY: 174090 ===
--- generated: 1ef977203064
+-- generated: 00e39ba64808
 NS.RegisterNamedMob(174090, {
     name = "Nathrian Hierarch",
     subtitle = "Venthyr",
@@ -3031,7 +2973,6 @@ NS.RegisterNamedMob(174090, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Hierarchs are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341900,
@@ -3057,7 +2998,7 @@ NS.RegisterNamedMob(174090, {
 -- === END: 174090 ===
 
 -- === ENTRY: 174100 ===
--- generated: a381b585f18c
+-- generated: 1d6753ec8ba7
 NS.RegisterNamedMob(174100, {
     name = "Nathrian Singuard",
     subtitle = "Venthyr",
@@ -3071,7 +3012,6 @@ NS.RegisterNamedMob(174100, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Singuards are venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341196,
@@ -3106,7 +3046,7 @@ NS.RegisterNamedMob(174100, {
 -- === END: 174100 ===
 
 -- === ENTRY: 173613 ===
--- generated: cbcc41578d43
+-- generated: 65ecf156c229
 NS.RegisterNamedMob(173613, {
     name = "Nathrian Registrar",
     subtitle = "Venthyr",
@@ -3120,7 +3060,6 @@ NS.RegisterNamedMob(173613, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrian Registrars are venthyr located in the Spoils of Sin in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340011,
@@ -3134,7 +3073,7 @@ NS.RegisterNamedMob(173613, {
 -- === END: 173613 ===
 
 -- === ENTRY: 165764 ===
--- generated: 66009f5174b1
+-- generated: 9b80f9bca59f
 NS.RegisterNamedMob(165764, {
     name = "Rockbound Vanquisher",
     subtitle = "Stoneborn",
@@ -3150,7 +3089,6 @@ NS.RegisterNamedMob(165764, {
     summary = [=[
         Rockbound Vanquishers are stoneborn that spawn during the Sun King's Salvation fight in Pride's Prison in Castle Nathria.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341308,
@@ -3179,7 +3117,7 @@ NS.RegisterNamedMob(165764, {
 -- === END: 165764 ===
 
 -- === ENTRY: 168700 ===
--- generated: a45c5301c1d7
+-- generated: ac02eda0f189
 NS.RegisterNamedMob(168700, {
     name = "Pestering Fiend",
     subtitle = "Stone fiend",
@@ -3195,7 +3133,6 @@ NS.RegisterNamedMob(168700, {
     summary = [=[
         Pestering Fiends are stone fiends that spawn during the Sun King's Salvation fight in Pride's Prison in Castle Nathria.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328254,
@@ -3218,7 +3155,7 @@ NS.RegisterNamedMob(168700, {
 -- === END: 168700 ===
 
 -- === ENTRY: 165763 ===
--- generated: 870f7a4a6a48
+-- generated: 6c4bd8448a91
 NS.RegisterNamedMob(165763, {
     name = "Vile Occultist",
     subtitle = "Vampire",
@@ -3234,7 +3171,6 @@ NS.RegisterNamedMob(165763, {
     summary = [=[
         Vile Occultists are venthyr located in Pride's Prison in Castle Nathria as part of the Sun King's Salvation encounter. They are channeling anima from Sinstone Markers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335581,
@@ -3272,7 +3208,7 @@ NS.RegisterNamedMob(165763, {
 -- === END: 165763 ===
 
 -- === ENTRY: 174338 ===
--- generated: 975c48219af6
+-- generated: 745e474b328a
 NS.RegisterNamedMob(174338, {
     name = "Stinky Feedhauler",
     subtitle = "Dredger",
@@ -3286,7 +3222,6 @@ NS.RegisterNamedMob(174338, {
         { "Status", "Killable" },
     },
     summary = [=[Stinky Feedhaulers are dredgers located in Houndkeeper's Alley in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342248,
@@ -3322,7 +3257,7 @@ NS.RegisterNamedMob(166970, {
 -- === END: 166970 ===
 
 -- === ENTRY: 173146 ===
--- generated: 4eefcc61fdb1
+-- generated: 5087ae83faa6
 NS.RegisterNamedMob(173146, {
     name = "Vileskull Skyterror",
     subtitle = "Devourer",
@@ -3337,7 +3272,6 @@ NS.RegisterNamedMob(173146, {
         { "Status", "Killable" },
     },
     summary = [=[Winged Ravagers are devourers located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -3454,7 +3388,7 @@ NS.RegisterNamedMob(164407, {
 -- === END: 164407 ===
 
 -- === ENTRY: 173445 ===
--- generated: 9130e4f94d2b
+-- generated: 66e0ee7385f3
 NS.RegisterNamedMob(173445, {
     name = "Sindrel",
     subtitle = "Stoneborn",
@@ -3470,7 +3404,6 @@ NS.RegisterNamedMob(173445, {
     summary = [=[
         Sindrel is a stoneborn located in Castle Nathria. Upon entering the Grand Walk, he is the second right most stone statue you can see. After defeating Mudlump, Sire Denathrius will enter the room and taunt the adventurers before giving anima to the statues, bringing Sindrel and the others to life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343325,
@@ -3508,7 +3441,7 @@ NS.RegisterNamedMob(173445, {
 -- === END: 173445 ===
 
 -- === ENTRY: 164406 ===
--- generated: cb991ad0b51c
+-- generated: 658be21438f4
 NS.RegisterNamedMob(164406, {
     name = "Shriekwing",
     subtitle = "Stoneborn",
@@ -3526,7 +3459,6 @@ NS.RegisterNamedMob(164406, {
 
         As this fight is the first in the instance, it exists to test the raid's situational/environmental awareness, with mechanics that can punish the group for a single player's mistakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "The Blood Lantern",
@@ -3652,7 +3584,7 @@ NS.RegisterNamedMob(164406, {
 -- === END: 164406 ===
 
 -- === ENTRY: 174071 ===
--- generated: eccf7a68f012
+-- generated: 4f31f70fa220
 NS.RegisterNamedMob(174071, {
     name = "Vicious Gargon (Castle Nathria)",
     subtitle = "Gargon",
@@ -3666,7 +3598,6 @@ NS.RegisterNamedMob(174071, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Gargon are gargon located in the Kennels in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -3778,7 +3709,7 @@ NS.RegisterNamedMob(165759, {
 -- === END: 165759 ===
 
 -- === ENTRY: 174161 ===
--- generated: b8417d1d2572
+-- generated: 4a9118097a1c
 NS.RegisterNamedMob(174161, {
     name = "Lady Sinsear",
     subtitle = "Venthyr",
@@ -3793,7 +3724,6 @@ NS.RegisterNamedMob(174161, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Sinsear is a venthyr located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341728,
@@ -4000,7 +3930,7 @@ NS.RegisterNamedMob(168112, {
 -- === END: 168112 ===
 
 -- === ENTRY: 173276 ===
--- generated: 1b424dc65eb4
+-- generated: 49b4ac7344a4
 NS.RegisterNamedMob(173276, {
     name = "Stone Legion Commando",
     subtitle = "Stoneborn · Stone Legion",
@@ -4016,7 +3946,6 @@ NS.RegisterNamedMob(173276, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Commandos are stoneborn located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339444,
@@ -4072,7 +4001,7 @@ NS.RegisterNamedMob(173276, {
 -- === END: 173276 ===
 
 -- === ENTRY: 172858 ===
--- generated: 319457dfec6e
+-- generated: df4ba9ee8a72
 NS.RegisterNamedMob(172858, {
     name = "Stone Legion Goliath",
     subtitle = "Stoneborn · Stone Legion",
@@ -4088,7 +4017,6 @@ NS.RegisterNamedMob(172858, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Goliaths are stoneborn located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342694,
@@ -4158,7 +4086,7 @@ NS.RegisterNamedMob(172858, {
 -- === END: 172858 ===
 
 -- === ENTRY: 173280 ===
--- generated: 3be2bb1c4a7c
+-- generated: f74425af4054
 NS.RegisterNamedMob(173280, {
     name = "Stone Legion Skirmisher",
     subtitle = "Stoneborn · Stone Legion",
@@ -4174,7 +4102,6 @@ NS.RegisterNamedMob(173280, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Skirmishers are stoneborn located in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339407,
@@ -4211,7 +4138,7 @@ NS.RegisterNamedMob(173280, {
 -- === END: 173280 ===
 
 -- === ENTRY: 173604 ===
--- generated: 3989eaf03ad8
+-- generated: 4bc87698c130
 NS.RegisterNamedMob(173604, {
     name = "Sinister Antiquarian",
     subtitle = "Venthyr",
@@ -4225,7 +4152,6 @@ NS.RegisterNamedMob(173604, {
         { "Status", "Killable" },
     },
     summary = [=[Sinister Antiquarians are venthyr located in the Spoils of Sin in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340019,
@@ -4246,7 +4172,7 @@ NS.RegisterNamedMob(173604, {
 -- === END: 173604 ===
 
 -- === ENTRY: 165762 ===
--- generated: fa1c318de1e3
+-- generated: aa236dc12213
 NS.RegisterNamedMob(165762, {
     name = "Soul Infuser",
     subtitle = "Venthyr",
@@ -4262,7 +4188,6 @@ NS.RegisterNamedMob(165762, {
     summary = [=[
         Soul Infusers are venthyr that spawn during the Sun King's Salvation fight in Pride's Prison in Castle Nathria.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326075,
@@ -4288,7 +4213,7 @@ NS.RegisterNamedMob(165762, {
 -- === END: 165762 ===
 
 -- === ENTRY: 174843 ===
--- generated: c00a3e8917c7
+-- generated: f817c98d0495
 NS.RegisterNamedMob(174843, {
     name = "Stoneborn Maitre D'",
     subtitle = "Stoneborn",
@@ -4302,7 +4227,6 @@ NS.RegisterNamedMob(174843, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneborn Maitre D' is a stoneborn located at the Feast of Arrogance in Castle Nathria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345553,
@@ -4335,7 +4259,7 @@ NS.RegisterNamedMob(174843, {
 -- === END: 174843 ===
 
 -- === ENTRY: 171557 ===
--- generated: 4389f54c331b
+-- generated: fdc1946ef9fb
 NS.RegisterNamedMob(171557, {
     name = "Shade of Bargast",
     subtitle = "Gargon",
@@ -4351,7 +4275,6 @@ NS.RegisterNamedMob(171557, {
     summary = [=[
         Shades of Bargast are gargons summoned by Bargast during the Huntsman Altimor encounter in Castle Nathria.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334708,
@@ -4365,7 +4288,7 @@ NS.RegisterNamedMob(171557, {
 -- === END: 171557 ===
 
 -- === ENTRY: 169924 ===
--- generated: 49b79d321e6f
+-- generated: 72cc3f88b9b8
 NS.RegisterNamedMob(169924, {
     name = "Veteran Stoneguard",
     subtitle = "Stoneborn",
@@ -4381,7 +4304,6 @@ NS.RegisterNamedMob(169924, {
     summary = [=[
         Veteran Stoneguards are stoneborn summoned by Castellan Niklaus during the Council of Blood encounter in Castle Nathria after both of the other two bosses are dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346790,

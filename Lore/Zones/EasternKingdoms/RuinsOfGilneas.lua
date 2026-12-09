@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 57810 ===
--- generated: 9018a1f5b23a
+-- generated: 1374170d98c1
 NS.RegisterNamedMob(57810, {
     name = "Blackhowl Sniper",
     subtitle = "Human · Blackhowl",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(57810, {
         { "Status", "Killable" },
     },
     summary = [=[Blackhowl Snipers are humans located at Gilneas City in the Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12024,
@@ -57,7 +56,7 @@ NS.RegisterNamedMob(150192, {
 -- === END: 150192 ===
 
 -- === ENTRY: 57812 ===
--- generated: 5699063d1ebe
+-- generated: 591f731c0e60
 NS.RegisterNamedMob(57812, {
     name = "Blackhowl Stalker",
     subtitle = "Worgen · Blackhowl",
@@ -72,7 +71,6 @@ NS.RegisterNamedMob(57812, {
         { "Status", "Killable" },
     },
     summary = [=[Blackhowl Stalkers are worgen located at the Gilneas City in Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12024,
@@ -86,7 +84,7 @@ NS.RegisterNamedMob(57812, {
 -- === END: 57812 ===
 
 -- === ENTRY: 45499 ===
--- generated: 233b345ce8fb
+-- generated: 0dfcec535667
 NS.RegisterNamedMob(45499, {
     name = "Gilnean Warhound",
     subtitle = "Mastiff · Gilneas",
@@ -101,7 +99,6 @@ NS.RegisterNamedMob(45499, {
         { "Location", "Ruins of Gilneas" },
     },
     summary = [=[Gilnean Warhounds are level 14-15 mastiffs found in Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86345,
@@ -141,7 +138,7 @@ NS.RegisterNamedMob(150188, {
 -- === END: 150188 ===
 
 -- === ENTRY: 57805 ===
--- generated: cc768cd83da5
+-- generated: 731beec246c1
 NS.RegisterNamedMob(57805, {
     name = "Blackhowl Footsoldier",
     subtitle = "Human · Blackhowl",
@@ -158,7 +155,6 @@ NS.RegisterNamedMob(57805, {
     summary = [=[
         Blackhowl Footsoldiers are humans located at the Gilneas City in Ruins of Gilneas. They can be seen patrolling the streets, practicing their skills at Training Dummies, or playing dice.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12024,
@@ -191,7 +187,7 @@ NS.RegisterNamedMob(57805, {
 -- === END: 57805 ===
 
 -- === ENTRY: 45367 ===
--- generated: 4d15e06da169
+-- generated: 35e533dfe5cb
 NS.RegisterNamedMob(45367, {
     name = "Gilnean Hound",
     subtitle = "Mastiff",
@@ -207,7 +203,6 @@ NS.RegisterNamedMob(45367, {
     summary = [=[
         Gilnean Hounds are mastiffs and one of the few creatures that inhabit the northern part of the Ruins of Gilneas, in both the Northern Headlands and the Northgate Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68687,
@@ -221,7 +216,7 @@ NS.RegisterNamedMob(45367, {
 -- === END: 45367 ===
 
 -- === ENTRY: 45536 ===
--- generated: 76d9d8a3e41d
+-- generated: c732d6c1e239
 NS.RegisterNamedMob(45536, {
     name = "Bloodfang Scout",
     subtitle = "Worgen · Bloodfang pack, Gilneas Liberation Front",
@@ -237,7 +232,6 @@ NS.RegisterNamedMob(45536, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfang Scouts are Bloodfang worgen located in the Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -270,7 +264,7 @@ NS.RegisterNamedMob(45536, {
 -- === END: 45536 ===
 
 -- === ENTRY: 45403 ===
--- generated: 1dc465e786fd
+-- generated: 309d01082489
 NS.RegisterNamedMob(45403, {
     name = "7th Legion Submariner",
     subtitle = "Human · 7th Legion",
@@ -287,7 +281,6 @@ NS.RegisterNamedMob(45403, {
     summary = [=[
         7th Legion Submariners are mobs located in the Cathedral Quarter of Gilneas City during the invasion of Gilneas. After the 7th Legion submarines reached the shore of Gilneas, sinking down the entire Horde fleet, the submariners under the command of Master Sergeant Pietro Zaren were ordered to occupy Gilneas City. Pietro and his submariners attacked Rutsak's Guard and Dreadwatch Outpost, slaughtering every Forsaken trooper, the only survivor being Captain Rutsak, who they intentionally left alive so that he may witness their strength. Captain Rutsak later orders players to avenge his soldiers by slaughtering 7th Legion Submariners located in the Cathedral Quarter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81087,
@@ -331,7 +324,7 @@ NS.RegisterNamedMob(57861, {
 -- === END: 57861 ===
 
 -- === ENTRY: 57802 ===
--- generated: da73d5541c9e
+-- generated: 4a0b35da420f
 NS.RegisterNamedMob(57802, {
     name = "Lord Hiram Creed",
     subtitle = "Drakonid · Blackhowl, Black dragonflight, Old Gods' forces (de facto)\n Supposedly: Gilneas, Alliance",
@@ -350,7 +343,6 @@ NS.RegisterNamedMob(57802, {
 
         Black Prince Wrathion sent his rogue champion who sought to earn his favor to assassinate Creed in his crusade to eliminate all corrupted black dragons on Azeroth. With his death, it is unknown what the fate of the Blackhowl group is.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 109196,
@@ -400,7 +392,7 @@ NS.RegisterNamedMob(57802, {
 -- === END: 57802 ===
 
 -- === ENTRY: 57806 ===
--- generated: ec5bc2319b5a
+-- generated: edcf666d99ef
 NS.RegisterNamedMob(57806, {
     name = "Blackhowl Packmaster",
     subtitle = "Worgen · Blackhowl",
@@ -415,7 +407,6 @@ NS.RegisterNamedMob(57806, {
         { "Status", "Killable" },
     },
     summary = [=[Blackhowl Packmasters are worgen located at the Gilneas City in Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80515,
@@ -442,7 +433,7 @@ NS.RegisterNamedMob(57806, {
 -- === END: 57806 ===
 
 -- === ENTRY: 204183 ===
--- generated: 05f49b4e4374
+-- generated: 0d957b68a161
 NS.RegisterNamedMob(204183, {
     name = "Inquisitor Fairbell",
     subtitle = "Human · Scarlet Crusade",
@@ -460,7 +451,6 @@ NS.RegisterNamedMob(204183, {
     summary = [=[
         Inquisitor Fairbell is a human of the Scarlet Crusade located in the Dawning Isles in Silverpine Forest during the crusaders' attack on the Ruins of Lordaeron. When the Forsaken counterattacked them, Fairbell was seen escaping via a Scarlet Portal, accompanied by Crusader Alrick. When the Crusade took control of Gilneas, she wrote to Consecrator Hennas to quickly establish a base and cleanse the remains of the dead. After the Gilneans launched their attack to reclaim their home, Tess Greymane targeted Fairbell who was in the cathedral of Gilneas City. Tess, accompanied by her father Genn, Calia Menethil, and an adventurer all attacked Fairbell. Just before the adventurer would kill her, she transformed into a massive lightspawn called Hallowed Monstrosity, but they still managed to defeat her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 430292,
@@ -502,7 +492,7 @@ NS.RegisterNamedMob(204183, {
 -- === END: 204183 ===
 
 -- === ENTRY: 210854 ===
--- generated: 205446031c44
+-- generated: e29951c0b680
 NS.RegisterNamedMob(210854, {
     name = "Gilnean Fox",
     subtitle = "Named Creature",
@@ -516,7 +506,6 @@ NS.RegisterNamedMob(210854, {
     summary = [=[
         Gilnean Foxes are foxes and vulpin located in the Ruins of Gilneas. To make the vulpin mob appear, first clear the area of the blue foxes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -530,7 +519,7 @@ NS.RegisterNamedMob(210854, {
 -- === END: 210854 ===
 
 -- === ENTRY: 211231 ===
--- generated: cc7a0e1737fd
+-- generated: ca197355b4c5
 NS.RegisterNamedMob(211231, {
     name = "Consecrator Hennas",
     subtitle = "Human · Scarlet Crusade",
@@ -547,7 +536,6 @@ NS.RegisterNamedMob(211231, {
     summary = [=[
         Consecrator Hennas is a human located at Aderic's Repose in the Ruins of Gilneas. She is the leader of the Scarlet Crusaders at Aderic's Repose, who are trying to purify the remains of those buried there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17140,
@@ -611,7 +599,7 @@ NS.RegisterNamedMob(210858, {
 -- === END: 210858 ===
 
 -- === ENTRY: 45335 ===
--- generated: 37dbd5153eaa
+-- generated: f8ab5a8b4226
 NS.RegisterNamedMob(45335, {
     name = "Highlands Fox",
     subtitle = "Fox",
@@ -627,7 +615,6 @@ NS.RegisterNamedMob(45335, {
     summary = [=[
         Highlands Foxes are foxes found in the Ruins of Gilneas, both in the Northern Headlands and Northgate Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -641,7 +628,7 @@ NS.RegisterNamedMob(45335, {
 -- === END: 45335 ===
 
 -- === ENTRY: 45301 ===
--- generated: 7d245463f935
+-- generated: d5a9b627e5c8
 NS.RegisterNamedMob(45301, {
     name = "Korok the Colossus",
     subtitle = "Ettin",
@@ -663,7 +650,6 @@ NS.RegisterNamedMob(45301, {
 
         During the Horde questing in this zone, he will hurl boulders at the forces fighting in the Northern Headlands. Killing him (ideally during In Time, All Will Be Revealed since is later killed) results in an item drop that starts an optional quest, Korok the Colossus (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84662,
@@ -686,7 +672,7 @@ NS.RegisterNamedMob(45301, {
 -- === END: 45301 ===
 
 -- === ENTRY: 45537 ===
--- generated: 73007e522860
+-- generated: e526b4a9d3ae
 NS.RegisterNamedMob(45537, {
     name = "Worgen Battlemage",
     subtitle = "Worgen · Gilneas Liberation Front",
@@ -705,7 +691,6 @@ NS.RegisterNamedMob(45537, {
 
         They are located there only during the Silverpine Forest storyline phasing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79857,
@@ -737,7 +722,7 @@ NS.RegisterNamedMob(45537, {
 -- === END: 45537 ===
 
 -- === ENTRY: 210970 ===
--- generated: e7a573c21a2a
+-- generated: 7a84578c3dae
 NS.RegisterNamedMob(210970, {
     name = "Scarlet Gravedigger",
     subtitle = "Human · Scarlet Crusade",
@@ -754,7 +739,6 @@ NS.RegisterNamedMob(210970, {
     summary = [=[
         Scarlet Gravediggers are humans located at Aderic's Repose in the Ruins of Gilneas. They are digging up the graves of the people buried there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114184,
@@ -794,7 +778,7 @@ NS.RegisterNamedMob(210970, {
 -- === END: 210970 ===
 
 -- === ENTRY: 210969 ===
--- generated: 0649b3e92915
+-- generated: 34988ba24306
 NS.RegisterNamedMob(210969, {
     name = "Scarlet Purifier (Ruins of Gilneas)",
     subtitle = "Human · Scarlet Crusade",
@@ -809,7 +793,6 @@ NS.RegisterNamedMob(210969, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Purifiers are humans located at Aderic's Repose in the Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38209,
@@ -854,7 +837,7 @@ NS.RegisterNamedMob(210969, {
 -- === END: 210969 ===
 
 -- === ENTRY: 210973 ===
--- generated: e56c7b3b42c7
+-- generated: 1fbccb05ccc8
 NS.RegisterNamedMob(210973, {
     name = "Scarlet Scout (Ruins of Gilneas)",
     subtitle = "Human · Scarlet Crusade",
@@ -872,7 +855,6 @@ NS.RegisterNamedMob(210973, {
     summary = [=[
         Scarlet Scouts are humans located at Aderic's Repose in the Ruins of Gilneas. There are also dead ones located at Keel Harbor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185857,
@@ -890,7 +872,7 @@ NS.RegisterNamedMob(210973, {
 -- === END: 210973 ===
 
 -- === ENTRY: 211919 ===
--- generated: 8b0ed2fdb990
+-- generated: 2e6ab69b5f35
 NS.RegisterNamedMob(211919, {
     name = "Scarlet Reserve",
     subtitle = "Human · Scarlet Crusade",
@@ -905,7 +887,6 @@ NS.RegisterNamedMob(211919, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Reserves are humans located in Gilneas City in the Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114184,
@@ -932,7 +913,7 @@ NS.RegisterNamedMob(211919, {
 -- === END: 211919 ===
 
 -- === ENTRY: 211884 ===
--- generated: 044fccac8c21
+-- generated: f763306c7d5b
 NS.RegisterNamedMob(211884, {
     name = "Scarlet Technician",
     subtitle = "Human · Scarlet Crusade",
@@ -947,7 +928,6 @@ NS.RegisterNamedMob(211884, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Technicians are humans located in Gilneas City in the Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20296,
@@ -976,7 +956,7 @@ NS.RegisterNamedMob(211884, {
 -- === END: 211884 ===
 
 -- === ENTRY: 214580 ===
--- generated: 534339248b4a
+-- generated: 88c652ce2800
 NS.RegisterNamedMob(214580, {
     name = "Injured Scarlet Reserve",
     subtitle = "Human · Scarlet Crusade",
@@ -991,7 +971,6 @@ NS.RegisterNamedMob(214580, {
         { "Status", "Killable" },
     },
     summary = [=[Injured Scarlet Reserves are humans located in Gilneas City in the Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114184,
@@ -1051,7 +1030,7 @@ NS.RegisterNamedMob(214577, {
 -- === END: 214577 ===
 
 -- === ENTRY: 211882 ===
--- generated: e34ab0be11c2
+-- generated: 7462da284b62
 NS.RegisterNamedMob(211882, {
     name = "Scarlet Houndsmaster",
     subtitle = "Human · Scarlet Crusade",
@@ -1068,7 +1047,6 @@ NS.RegisterNamedMob(211882, {
     summary = [=[
         Scarlet Houndsmasters are humans located in Gilneas City in the Ruins of Gilneas. They are followed by Trained Scenthounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224682,
@@ -1094,7 +1072,7 @@ NS.RegisterNamedMob(211882, {
 -- === END: 211882 ===
 
 -- === ENTRY: 211918 ===
--- generated: 5f4692d7859f
+-- generated: b47d88ff1744
 NS.RegisterNamedMob(211918, {
     name = "Trained Scenthound",
     subtitle = "Mastiff · Scarlet Crusade",
@@ -1111,7 +1089,6 @@ NS.RegisterNamedMob(211918, {
     summary = [=[
         Trained Scenthounds are mastiffs located in Gilneas City in the Ruins of Gilneas. They follow Scarlet Houndsmasters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -1160,7 +1137,7 @@ NS.RegisterNamedMob(211935, {
 -- === END: 211935 ===
 
 -- === ENTRY: 211936 ===
--- generated: 081e97119dea
+-- generated: c379bf122850
 NS.RegisterNamedMob(211936, {
     name = "Scarlet High Priest",
     subtitle = "Human · Scarlet Crusade",
@@ -1175,7 +1152,6 @@ NS.RegisterNamedMob(211936, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet High Priests are humans located in Gilneas City in the Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38209,
@@ -1207,7 +1183,7 @@ NS.RegisterNamedMob(211936, {
 -- === END: 211936 ===
 
 -- === ENTRY: 211937 ===
--- generated: 470bd5656ef6
+-- generated: 281eee184db0
 NS.RegisterNamedMob(211937, {
     name = "Scarlet Siegemaster",
     subtitle = "Human · Scarlet Crusade",
@@ -1222,7 +1198,6 @@ NS.RegisterNamedMob(211937, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Siegemasters are humans located in Gilneas City in the Ruins of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275528,
@@ -1259,7 +1234,7 @@ NS.RegisterNamedMob(211937, {
 -- === END: 211937 ===
 
 -- === ENTRY: 45292 ===
--- generated: 10a8ff23c323
+-- generated: b814a8ba5b75
 NS.RegisterNamedMob(45292, {
     name = "Worgen Rebel",
     subtitle = "Worgen · Gilneas Liberation Front",
@@ -1278,7 +1253,6 @@ NS.RegisterNamedMob(45292, {
 
         They are located there only during the Silverpine Forest storyline, after the phasing they will disappear and the fighting will cease.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79878,
@@ -1303,7 +1277,7 @@ NS.RegisterNamedMob(45292, {
 -- === END: 45292 ===
 
 -- === ENTRY: 45535 ===
--- generated: d5ad207ce627
+-- generated: 2f672e399112
 NS.RegisterNamedMob(45535, {
     name = "Worgen Rusher",
     subtitle = "Worgen · Gilneas Liberation Front",
@@ -1321,7 +1295,6 @@ NS.RegisterNamedMob(45535, {
 
         They can be found there only during the Silverpine Forest storyline phasing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -1335,7 +1308,7 @@ NS.RegisterNamedMob(45535, {
 -- === END: 45535 ===
 
 -- === ENTRY: 45405 ===
--- generated: 838a09e8ab4a
+-- generated: 55280584201a
 NS.RegisterNamedMob(45405, {
     name = "Master Sergeant Pietro Zaren",
     subtitle = "Human · 7th Legion, Knights of the Silver Hand",
@@ -1354,7 +1327,6 @@ NS.RegisterNamedMob(45405, {
 
         Forward Commander Onslaught wants him killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79977,

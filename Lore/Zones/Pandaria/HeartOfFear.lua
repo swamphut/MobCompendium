@@ -24,7 +24,7 @@ NS.RegisterNamedMob(64132, {
 -- === END: 64132 ===
 
 -- === ENTRY: 63569 ===
--- generated: 8d3afb8c637c
+-- generated: 1155a3312698
 NS.RegisterNamedMob(63569, {
     name = "Amber Searsting",
     subtitle = "Amber scorpion",
@@ -38,7 +38,6 @@ NS.RegisterNamedMob(63569, {
         { "Status", "Killable" },
     },
     summary = [=[Amber Searstings are amber scorpion mobs in the Heart of Fear raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125490,
@@ -76,7 +75,7 @@ NS.RegisterNamedMob(63568, {
 -- === END: 63568 ===
 
 -- === ENTRY: 65173 ===
--- generated: 2ce7f9ccef3a
+-- generated: 6f057b7691e1
 NS.RegisterNamedMob(65173, {
     name = "Echo of Attenuation",
     subtitle = "Mantid",
@@ -89,7 +88,6 @@ NS.RegisterNamedMob(65173, {
         { "Location", "Heart of Fear" },
     },
     summary = [=[Echo of Attenuation is a mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Attenuation",
@@ -110,7 +108,7 @@ NS.RegisterNamedMob(65173, {
 -- === END: 65173 ===
 
 -- === ENTRY: 62691 ===
--- generated: 47d541e4d049
+-- generated: b87e0f8df90d
 NS.RegisterNamedMob(62691, {
     name = "Living Amber",
     subtitle = "Ooze",
@@ -123,7 +121,6 @@ NS.RegisterNamedMob(62691, {
         { "Location", "Heart of Fear" },
     },
     summary = [=[Living Ambers are oozelings located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123020,
@@ -139,7 +136,7 @@ NS.RegisterNamedMob(62691, {
 -- === END: 62691 ===
 
 -- === ENTRY: 63048 ===
--- generated: 8f7cfc0c5690
+-- generated: d825d2952c2b
 NS.RegisterNamedMob(63048, {
     name = "Kor'thik Slicer",
     subtitle = "Mantid · Kor'thik",
@@ -154,7 +151,6 @@ NS.RegisterNamedMob(63048, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Slicers are mantid found in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123422,
@@ -180,7 +176,7 @@ NS.RegisterNamedMob(63048, {
 -- === END: 63048 ===
 
 -- === ENTRY: 64916 ===
--- generated: a7f05a3d9471
+-- generated: 17b148279d86
 NS.RegisterNamedMob(64916, {
     name = "Kor'thik Swarmguard",
     subtitle = "Mantid · Kor'thik",
@@ -195,7 +191,6 @@ NS.RegisterNamedMob(64916, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Swarmguards are mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126928,
@@ -221,7 +216,7 @@ NS.RegisterNamedMob(64916, {
 -- === END: 64916 ===
 
 -- === ENTRY: 64458 ===
--- generated: 13cd167e1016
+-- generated: 214197dedad6
 NS.RegisterNamedMob(64458, {
     name = "Kor'thik Warsinger",
     subtitle = "Mantid · Kor'thik",
@@ -235,7 +230,6 @@ NS.RegisterNamedMob(64458, {
         { "Location", "Heart of Fear" },
     },
     summary = [=[Kor'thik Warsingers are mantid found in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125422,
@@ -266,7 +260,7 @@ NS.RegisterNamedMob(64458, {
 -- === END: 64458 ===
 
 -- === ENTRY: 62402 ===
--- generated: 4702704e852c
+-- generated: c6ab04978b2d
 NS.RegisterNamedMob(62402, {
     name = "Kor'thik Elite Blademaster",
     subtitle = "Mantid · Kor'thik",
@@ -282,7 +276,6 @@ NS.RegisterNamedMob(62402, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Elite Blademasters are mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Kor'thik Strike",
@@ -297,7 +290,7 @@ NS.RegisterNamedMob(62402, {
 -- === END: 62402 ===
 
 -- === ENTRY: 63036 ===
--- generated: a85875eb53f7
+-- generated: 9e2163f0274a
 NS.RegisterNamedMob(63036, {
     name = "Kor'thik Extremist",
     subtitle = "Mantid · Kor'thik",
@@ -312,7 +305,6 @@ NS.RegisterNamedMob(63036, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Extremists are mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123502,
@@ -328,7 +320,7 @@ NS.RegisterNamedMob(63036, {
 -- === END: 63036 ===
 
 -- === ENTRY: 63591 ===
--- generated: 063cb98caa3a
+-- generated: ba0a7ec07c9b
 NS.RegisterNamedMob(63591, {
     name = "Kor'thik Reaver",
     subtitle = "Mantid · Kor'thik",
@@ -343,7 +335,6 @@ NS.RegisterNamedMob(63591, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Reavers are mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poison Bomb",
@@ -469,7 +460,7 @@ NS.RegisterNamedMob(62164, {
 -- === END: 62164 ===
 
 -- === ENTRY: 62711 ===
--- generated: d0f9d3000572
+-- generated: 01a2ffef702c
 NS.RegisterNamedMob(62711, {
     name = "Amber Monstrosity",
     subtitle = "Named Creature",
@@ -480,7 +471,6 @@ NS.RegisterNamedMob(62711, {
         { "Location", "Heart of Fear" },
     },
     summary = [=[The Amber Monstrosity is located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122402,
@@ -581,7 +571,7 @@ NS.RegisterNamedMob(64338, {
 -- === END: 64338 ===
 
 -- === ENTRY: 63597 ===
--- generated: 6fca78ed4c94
+-- generated: 1cdab596780a
 NS.RegisterNamedMob(63597, {
     name = "Coagulated Amber",
     subtitle = "Ooze",
@@ -594,7 +584,6 @@ NS.RegisterNamedMob(63597, {
         { "Location", "Heart of Fear" },
     },
     summary = [=[Coagulated Ambers are oozelings found in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125054,
@@ -608,7 +597,7 @@ NS.RegisterNamedMob(63597, {
 -- === END: 63597 ===
 
 -- === ENTRY: 64902 ===
--- generated: f08b808e7101
+-- generated: a837377102d4
 NS.RegisterNamedMob(64902, {
     name = "Kor'thik Fleshrender",
     subtitle = "Mantid · Kor'thik",
@@ -623,7 +612,6 @@ NS.RegisterNamedMob(64902, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Fleshrenders are mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126907,
@@ -673,7 +661,7 @@ NS.RegisterNamedMob(64353, {
 -- === END: 64353 ===
 
 -- === ENTRY: 62405 ===
--- generated: 7ce26de1f028
+-- generated: cd71d36e5074
 NS.RegisterNamedMob(62405, {
     name = "Sra'thik Amber-Trapper",
     subtitle = "Mantid · Sra'thik",
@@ -687,7 +675,6 @@ NS.RegisterNamedMob(62405, {
         { "Location", "Heart of Fear" },
     },
     summary = [=[Sra'thik Amber-Trappers are mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Amber Prison",
@@ -716,7 +703,7 @@ NS.RegisterNamedMob(62405, {
 -- === END: 62405 ===
 
 -- === ENTRY: 63593 ===
--- generated: ac270f953cd0
+-- generated: 66d94a1e6186
 NS.RegisterNamedMob(63593, {
     name = "Set'thik Zephyrian",
     subtitle = "Mantid · Set'thik",
@@ -730,7 +717,6 @@ NS.RegisterNamedMob(63593, {
         { "Location", "Heart of Fear" },
     },
     summary = [=[Set'thik Zephyrians are mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124085,
@@ -1099,7 +1085,7 @@ NS.RegisterNamedMob(64339, {
 -- === END: 64339 ===
 
 -- === ENTRY: 62408 ===
--- generated: 479408e410a0
+-- generated: 3168a42d4776
 NS.RegisterNamedMob(62408, {
     name = "Zar'thik Battle-Mender",
     subtitle = "Mantid · Zar'thik",
@@ -1113,7 +1099,6 @@ NS.RegisterNamedMob(62408, {
         { "Location", "Heart of Fear" },
     },
     summary = [=[Zar'thik Battle-Menders are mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mending",
@@ -1134,7 +1119,7 @@ NS.RegisterNamedMob(62408, {
 -- === END: 62408 ===
 
 -- === ENTRY: 63589 ===
--- generated: 9f1b3191946a
+-- generated: 1a8300a09434
 NS.RegisterNamedMob(63589, {
     name = "Set'thik Windblade",
     subtitle = "Mantid · Set'thik",
@@ -1148,7 +1133,6 @@ NS.RegisterNamedMob(63589, {
         { "Location", "Heart of Fear" },
     },
     summary = [=[Set'thik Windblades are mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fixate",
@@ -1323,7 +1307,7 @@ NS.RegisterNamedMob(63570, {
 -- === END: 63570 ===
 
 -- === ENTRY: 63592 ===
--- generated: ba1206501140
+-- generated: 9c2fc2f7ae6e
 NS.RegisterNamedMob(63592, {
     name = "Set'thik Gustwing",
     subtitle = "Mantid · Set'thik",
@@ -1338,7 +1322,6 @@ NS.RegisterNamedMob(63592, {
         { "Status", "Killable" },
     },
     summary = [=[Set'thik Gustwings are mantid located in the Heart of Fear.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124072,
@@ -1692,7 +1675,7 @@ NS.RegisterNamedMob(63035, {
 -- === END: 63035 ===
 
 -- === ENTRY: imperial_vizier_zorlok ===
--- generated: 189ce7590a6c
+-- generated: b8302893b3af
 NS.RegisterNamedMob("imperial_vizier_zorlok", {
     name = "Imperial Vizier Zor'lok",
     subtitle = "Mantid",
@@ -1710,7 +1693,6 @@ NS.RegisterNamedMob("imperial_vizier_zorlok", {
 
         Zor'lok is the first boss of the Heart of Fear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Inhale",

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 71382 ===
--- generated: cd3078abb98a
+-- generated: f518a8c29b82
 NS.RegisterNamedMob(71382, {
     name = "Burial Urn",
     subtitle = "Container",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(71382, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Burial Urns are containers in Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spark of Life",
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(71382, {
 -- === END: 71382 ===
 
 -- === ENTRY: 72131 ===
--- generated: 62a14a8627e1
+-- generated: 7b2acf399031
 NS.RegisterNamedMob(72131, {
     name = "Blind Blademaster",
     subtitle = "Orc · True Horde",
@@ -48,7 +47,6 @@ NS.RegisterNamedMob(72131, {
     summary = [=[
         Blind Blademasters are orcs in the Siege of Orgrimmar. Known among players for being a close range bane like Gastropod from Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 141192,
@@ -72,7 +70,7 @@ NS.RegisterNamedMob(72131, {
 -- === END: 72131 ===
 
 -- === ENTRY: 73095 ===
--- generated: 28488c51673a
+-- generated: 74bc0aa78fee
 NS.RegisterNamedMob(73095, {
     name = "Blackfuse Engineer",
     subtitle = "Goblin · Blackfuse Company",
@@ -87,7 +85,6 @@ NS.RegisterNamedMob(73095, {
         { "Status", "Killable" },
     },
     summary = [=[Blackfuse Engineers are goblins found in the Siegeworks during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Dynamite",
@@ -150,7 +147,7 @@ NS.RegisterNamedMob(72663, {
 -- === END: 72663 ===
 
 -- === ENTRY: 73153 ===
--- generated: 3702f172b821
+-- generated: 41947c517a57
 NS.RegisterNamedMob(73153, {
     name = "Arcweaver Reinforcements",
     subtitle = "Orc · True Horde",
@@ -165,7 +162,6 @@ NS.RegisterNamedMob(73153, {
         { "Status", "Killable" },
     },
     summary = [=[Arcweaver Reinforcements are orcs seen in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145999,
@@ -195,7 +191,7 @@ NS.RegisterNamedMob(73153, {
 -- === END: 73153 ===
 
 -- === ENTRY: 71578 ===
--- generated: 441809e777f8
+-- generated: 9fc3d2c5bc2d
 NS.RegisterNamedMob(71578, {
     name = "Amber Parasite",
     subtitle = "Kyparite worm",
@@ -211,7 +207,6 @@ NS.RegisterNamedMob(71578, {
     summary = [=[
         Amber Parasites are created by Rik'kal the Dissector during the encounter in the Chamber of the Paragons in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 143355,
@@ -242,7 +237,7 @@ NS.RegisterNamedMob(71578, {
 -- === END: 71578 ===
 
 -- === ENTRY: 72276 ===
--- generated: 2d879a57661c
+-- generated: d8f5c3778ada
 NS.RegisterNamedMob(72276, {
     name = "Amalgam of Corruption",
     subtitle = "Sha",
@@ -255,7 +250,6 @@ NS.RegisterNamedMob(72276, {
         { "Location", "Siege of Orgrimmar" },
     },
     summary = [=[Amalgam of Corruption is located during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Unleashed Anger",
@@ -298,7 +292,7 @@ NS.RegisterNamedMob(72276, {
 -- === END: 72276 ===
 
 -- === ENTRY: 73091 ===
--- generated: 2961076865b3
+-- generated: 9bc9c8fdd1cb
 NS.RegisterNamedMob(73091, {
     name = "Blackfuse Sellsword",
     subtitle = "Goblin · Blackfuse Company",
@@ -313,7 +307,6 @@ NS.RegisterNamedMob(73091, {
         { "Status", "Killable" },
     },
     summary = [=[Blackfuse Sellswords are goblins found in the Siegeworks during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Envenomed Shadowstep",
@@ -334,7 +327,7 @@ NS.RegisterNamedMob(73091, {
 -- === END: 73091 ===
 
 -- === ENTRY: 71591 ===
--- generated: b7fd8c53fef7
+-- generated: 57346601060c
 NS.RegisterNamedMob(71591, {
     name = "Automated Shredder",
     subtitle = "Goblin shredder · Blackfuse Company, True Horde",
@@ -350,7 +343,6 @@ NS.RegisterNamedMob(71591, {
     summary = [=[
         Automated Shredders are goblin shredders located in the Siegeworks of Siege of Orgrimmar during the Siegecrafter Blackfuse encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144208,
@@ -658,7 +650,7 @@ NS.RegisterNamedMob(73191, {
 -- === END: 73191 ===
 
 -- === ENTRY: 71923 ===
--- generated: e0d62d740e7b
+-- generated: 37b1b5455224
 NS.RegisterNamedMob(71923, {
     name = "Bloodclaw",
     subtitle = "Wolf · Kor'kron, True Horde",
@@ -675,7 +667,6 @@ NS.RegisterNamedMob(71923, {
     summary = [=[
         Bloodclaw is a Kor'kron war wolf and mount to Wavebinder Kardris during the Siege of Orgrimmar raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144303,
@@ -696,7 +687,7 @@ NS.RegisterNamedMob(71923, {
 -- === END: 71923 ===
 
 -- === ENTRY: 71380 ===
--- generated: 0998ceb57e0a
+-- generated: 8d39ba2c7bee
 NS.RegisterNamedMob(71380, {
     name = "Animated Stone Mogu",
     subtitle = "Terracotta warrior",
@@ -711,7 +702,6 @@ NS.RegisterNamedMob(71380, {
     summary = [=[
         Animated Stone Mogu are terracotta warriors found in the Artifact Storage in the Siege of Orgrimmar during the Spoils of Pandaria encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144923,
@@ -732,7 +722,7 @@ NS.RegisterNamedMob(71380, {
 -- === END: 71380 ===
 
 -- === ENTRY: 71388 ===
--- generated: 7d7944412cc7
+-- generated: b551f70eeead
 NS.RegisterNamedMob(71388, {
     name = "Amber-Encased Kunchong",
     subtitle = "Kunchong",
@@ -746,7 +736,6 @@ NS.RegisterNamedMob(71388, {
         { "Status", "Killable" },
     },
     summary = [=[Amber-Encased Kunchongs are kunchongs in Spoils of Pandaria encounter in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bubbling Amber",
@@ -786,7 +775,7 @@ NS.RegisterNamedMob(72658, {
 -- === END: 72658 ===
 
 -- === ENTRY: 72981 ===
--- generated: 95af9b4002d2
+-- generated: fcb3dc88395c
 NS.RegisterNamedMob(72981, {
     name = "Aggron",
     subtitle = "Orc · Blackfuse Company, True Horde",
@@ -801,7 +790,6 @@ NS.RegisterNamedMob(72981, {
         { "Status", "Killable" },
     },
     summary = [=[Aggron is an orc found in the Siegeworks during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146534,
@@ -824,7 +812,7 @@ NS.RegisterNamedMob(72981, {
 -- === END: 72981 ===
 
 -- === ENTRY: 71427 ===
--- generated: c21fe13f276e
+-- generated: 1528299cab67
 NS.RegisterNamedMob(71427, {
     name = "Ancient Brewmaster Spirit",
     subtitle = "Pandaren",
@@ -839,7 +827,6 @@ NS.RegisterNamedMob(71427, {
     summary = [=[
         Ancient Brewmaster Spirits are pandaren spirits found in the small pandaren crates during the Spoils of Pandaria encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Keg Toss",
@@ -866,7 +853,7 @@ NS.RegisterNamedMob(71427, {
 -- === END: 71427 ===
 
 -- === ENTRY: 72238 ===
--- generated: fab6e8541679
+-- generated: 223606c281b7
 NS.RegisterNamedMob(72238, {
     name = "Embodied Despair",
     subtitle = "Sha · Y'Shaarj",
@@ -883,7 +870,6 @@ NS.RegisterNamedMob(72238, {
     summary = [=[
         Embodied Despair are sha found in the Temple of the Red Crane during the Siege of Orgrimmar. They take part in the Garrosh Hellscream encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consumed Hope",
@@ -1044,7 +1030,7 @@ NS.RegisterNamedMob(72154, {
 -- === END: 72154 ===
 
 -- === ENTRY: 74009 ===
--- generated: cfbb3431c61e
+-- generated: 3ab8dbe81cb9
 NS.RegisterNamedMob(74009, {
     name = "Crawler Mine",
     subtitle = "Bombling · Blackfuse Company, True Horde",
@@ -1059,7 +1045,6 @@ NS.RegisterNamedMob(74009, {
         { "Status", "Killable" },
     },
     summary = [=[Crawler Mines are bomblings found in the Siegeworks during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145269,
@@ -1105,7 +1090,7 @@ NS.RegisterNamedMob(72350, {
 -- === END: 72350 ===
 
 -- === ENTRY: 73530 ===
--- generated: 38c8d15af8a9
+-- generated: 02286367fe2e
 NS.RegisterNamedMob(73530, {
     name = "Dragonmaw Grunt (Siege of Orgrimmar)",
     subtitle = "Orc · Dragonmaw clan, True Horde",
@@ -1123,7 +1108,6 @@ NS.RegisterNamedMob(73530, {
     summary = [=[
         Dragonmaw Grunts are orcs of the Dragonmaw clan during the Galakras encounter in the Dranosh'ar Landing in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148025,
@@ -1169,7 +1153,7 @@ NS.RegisterNamedMob(72945, {
 -- === END: 72945 ===
 
 -- === ENTRY: 72353 ===
--- generated: 7be5df959aad
+-- generated: 7250a0d1f659
 NS.RegisterNamedMob(72353, {
     name = "Dragonmaw Flameslinger",
     subtitle = "Orc · Dragonmaw clan, True Horde",
@@ -1185,7 +1169,6 @@ NS.RegisterNamedMob(72353, {
     summary = [=[
         Dragonmaw Flameslingers are orcs of the Dragonmaw clan during the Galakras encounter in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146763,
@@ -1199,7 +1182,7 @@ NS.RegisterNamedMob(72353, {
 -- === END: 72353 ===
 
 -- === ENTRY: 72356 ===
--- generated: 59b8c41d3f8d
+-- generated: d6b1843cbe96
 NS.RegisterNamedMob(72356, {
     name = "Master Cannoneer Dagryn",
     subtitle = "Orc · Dragonmaw clan, True Horde",
@@ -1216,7 +1199,6 @@ NS.RegisterNamedMob(72356, {
     summary = [=[
         Master Cannoneer Dagryn is an orc of the Dragonmaw clan during the Galakras encounter in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16572,
@@ -1250,7 +1232,7 @@ NS.RegisterNamedMob(72356, {
 -- === END: 72356 ===
 
 -- === ENTRY: 72958 ===
--- generated: 6216b9efa149
+-- generated: 790e4e3b6f96
 NS.RegisterNamedMob(72958, {
     name = "Dragonmaw Tidal Shaman",
     subtitle = "Orc · Dragonmaw clan, True Horde",
@@ -1267,7 +1249,6 @@ NS.RegisterNamedMob(72958, {
     summary = [=[
         Dragonmaw Tidal Shaman are orcs of the Dragonmaw clan during the Galakras encounter in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146757,
@@ -1293,7 +1274,7 @@ NS.RegisterNamedMob(72958, {
 -- === END: 72958 ===
 
 -- === ENTRY: 71206 ===
--- generated: 307cc9c5321a
+-- generated: 39b4765c6cfb
 NS.RegisterNamedMob(71206, {
     name = "Dragonmaw Proto-Drake",
     subtitle = "Proto-dragon",
@@ -1311,7 +1292,6 @@ NS.RegisterNamedMob(71206, {
 
         During the Siege of Orgrimmar, they were used against the Horde and Alliance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drakefire",
@@ -1332,7 +1312,7 @@ NS.RegisterNamedMob(71206, {
 -- === END: 71206 ===
 
 -- === ENTRY: 143425 ===
--- generated: f4d61076ee20
+-- generated: 21fba9fa1c96
 NS.RegisterNamedMob(143425, {
     name = "Echo of Garrosh Hellscream",
     subtitle = "Mag'har orc",
@@ -1348,7 +1328,6 @@ NS.RegisterNamedMob(143425, {
     summary = [=[
         Echo of Garrosh Hellscream is a projection of Garrosh Hellscream appearing in The Inner Sanctum in the Siege of Orgrimmar during Echo of Garrosh Hellscream (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280122,
@@ -1410,7 +1389,7 @@ NS.RegisterNamedMob(72365, {
 -- === END: 72365 ===
 
 -- === ENTRY: 71478 ===
--- generated: f7a7030f35ab
+-- generated: 7b404b400ad0
 NS.RegisterNamedMob(71478, {
     name = "Embodied Anguish",
     subtitle = "Pandaren",
@@ -1423,7 +1402,6 @@ NS.RegisterNamedMob(71478, {
         { "Location", "Scarred Vale; Siege of Orgrimmar" },
     },
     summary = [=[Embodied Anguish are pandaren found at Scarred Vale of Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mark of Anguish",
@@ -1442,7 +1420,7 @@ NS.RegisterNamedMob(71478, {
 -- === END: 71478 ===
 
 -- === ENTRY: 71921 ===
--- generated: 3642da193d44
+-- generated: 5724f669cc0d
 NS.RegisterNamedMob(71921, {
     name = "Darkfang",
     subtitle = "Wolf · Kor'kron, True Horde",
@@ -1459,7 +1437,6 @@ NS.RegisterNamedMob(71921, {
     summary = [=[
         Darkfang is a Kor'kron war wolf and mount to Earthbreaker Haromm during the Siege of Orgrimmar raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144303,
@@ -1502,7 +1479,7 @@ NS.RegisterNamedMob(72352, {
 -- === END: 72352 ===
 
 -- === ENTRY: 72564 ===
--- generated: de232abfb844
+-- generated: afc21b13554c
 NS.RegisterNamedMob(72564, {
     name = "Doomlord (Siege of Orgrimmar)",
     subtitle = "Terrorguard",
@@ -1516,7 +1493,6 @@ NS.RegisterNamedMob(72564, {
         { "Status", "Killable" },
     },
     summary = [=[Doomlord is a terrorguard invoked by Grol'dar during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -1557,7 +1533,7 @@ NS.RegisterNamedMob(72564, {
 -- === END: 72564 ===
 
 -- === ENTRY: 71477 ===
--- generated: bb698f4bd579
+-- generated: f92882776e9d
 NS.RegisterNamedMob(71477, {
     name = "Embodied Gloom",
     subtitle = "Pandaren",
@@ -1572,7 +1548,6 @@ NS.RegisterNamedMob(71477, {
     summary = [=[
         Embodied Gloom is a pandaren conjured by the Fallen Protectors in the Siege of Orgrimmar. It takes the form of Kun Autumnlight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corruption Shock",
@@ -1594,7 +1569,7 @@ NS.RegisterNamedMob(71477, {
 -- === END: 71477 ===
 
 -- === ENTRY: 71476 ===
--- generated: f22f408edd6a
+-- generated: 0b90114d89c1
 NS.RegisterNamedMob(71476, {
     name = "Embodied Misery",
     subtitle = "Pandaren",
@@ -1609,7 +1584,6 @@ NS.RegisterNamedMob(71476, {
     summary = [=[
         Embodied Misery is a pandaren conjured by the Fallen Protectors in the Siege of Orgrimmar. It takes the form of Anji Autumnlight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 143959,
@@ -1650,7 +1624,7 @@ NS.RegisterNamedMob(71482, {
 -- === END: 71482 ===
 
 -- === ENTRY: 71479 ===
--- generated: 7856b73d828c
+-- generated: 1943fbdfffb0
 NS.RegisterNamedMob(71479, {
     name = "Fallen Protectors",
     subtitle = "Pandaren",
@@ -1667,7 +1641,6 @@ NS.RegisterNamedMob(71479, {
     summary = [=[
         The Fallen Protectors is the second boss of Siege of Orgrimmar. This trio of bosses is a council encounter where they must be killed together.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 143497,
@@ -1873,7 +1846,7 @@ NS.RegisterNamedMob(71479, {
 -- === END: 71479 ===
 
 -- === ENTRY: 72964 ===
--- generated: 9df2d12c423d
+-- generated: 51415a5718da
 NS.RegisterNamedMob(72964, {
     name = "Goro'dan",
     subtitle = "Orc · Blackfuse Company, True Horde",
@@ -1888,7 +1861,6 @@ NS.RegisterNamedMob(72964, {
         { "Status", "Killable" },
     },
     summary = [=[Goro'dan is an orc found in the Siegeworks during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146456,
@@ -1917,7 +1889,7 @@ NS.RegisterNamedMob(72964, {
 -- === END: 72964 ===
 
 -- === ENTRY: 72237 ===
--- generated: db62074a5447
+-- generated: 92e96670ed11
 NS.RegisterNamedMob(72237, {
     name = "Embodied Fear",
     subtitle = "Sha",
@@ -1933,7 +1905,6 @@ NS.RegisterNamedMob(72237, {
     summary = [=[
         Embodied Fears are sha found in the Terrace of Endless Spring during the Siege of Orgrimmar. They take part in the Garrosh Hellscream encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consumed Courage",
@@ -1973,7 +1944,7 @@ NS.RegisterNamedMob(72263, {
 -- === END: 72263 ===
 
 -- === ENTRY: 73452 ===
--- generated: 086fc3b4d61a
+-- generated: e0172b9bd217
 NS.RegisterNamedMob(73452, {
     name = "Harbinger of Y'Shaarj",
     subtitle = "Orc · Kor'kron",
@@ -1988,7 +1959,6 @@ NS.RegisterNamedMob(73452, {
         { "Status", "Killable" },
     },
     summary = [=[Harbingers of Y'Shaarj are orcs found in the last Rough-Hewn Passage during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147647,
@@ -2009,7 +1979,7 @@ NS.RegisterNamedMob(73452, {
 -- === END: 73452 ===
 
 -- === ENTRY: 71825 ===
--- generated: 48a9db88efd2
+-- generated: f6df4cbeede6
 NS.RegisterNamedMob(71825, {
     name = "Foul Slime",
     subtitle = "Ooze",
@@ -2025,7 +1995,6 @@ NS.RegisterNamedMob(71825, {
     summary = [=[
         Foul Slimes are oozelings that spawn by Wavebinder Kardris during the Kor'kron Dark Shaman encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144064,
@@ -2039,7 +2008,7 @@ NS.RegisterNamedMob(71825, {
 -- === END: 71825 ===
 
 -- === ENTRY: 73185 ===
--- generated: e3b36e840ae5
+-- generated: e509d6cb8842
 NS.RegisterNamedMob(73185, {
     name = "Enraged Mushan Beast",
     subtitle = "Mushan · Orgrimmar",
@@ -2054,7 +2023,6 @@ NS.RegisterNamedMob(73185, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Mushan Beasts are mushan found in the The Menagerie during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crushing Swipe",
@@ -2071,7 +2039,7 @@ NS.RegisterNamedMob(73185, {
 -- === END: 73185 ===
 
 -- === ENTRY: 72236 ===
--- generated: 91b259b81928
+-- generated: aa7593d425af
 NS.RegisterNamedMob(72236, {
     name = "Embodied Doubt",
     subtitle = "Sha",
@@ -2087,7 +2055,6 @@ NS.RegisterNamedMob(72236, {
     summary = [=[
         Embodied Doubts are sha found in the Temple of the Jade Serpent during the Siege of Orgrimmar. They take part in the Garrosh Hellscream encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consumed Faith",
@@ -2129,7 +2096,7 @@ NS.RegisterNamedMob(71764, {
 -- === END: 71764 ===
 
 -- === ENTRY: 71983 ===
--- generated: 449904f3f506
+-- generated: 3697521958f5
 NS.RegisterNamedMob(71983, {
     name = "Farseer Wolf Rider",
     subtitle = "Mag'har orc · Kor'kron",
@@ -2146,7 +2113,6 @@ NS.RegisterNamedMob(71983, {
     summary = [=[
         Farseer Wolf Riders are orcs found in The Inner Sanctum during the Siege of Orgrimmar. They take part in the Garrosh Hellscream encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ancestral Fury",
@@ -2201,7 +2167,7 @@ NS.RegisterNamedMob(5606, {
 -- === END: 5606 ===
 
 -- === ENTRY: 72001 ===
--- generated: 7b13ad48f3b6
+-- generated: 3bfe2a6a6974
 NS.RegisterNamedMob(72001, {
     name = "Greater Corruption",
     subtitle = "Sha",
@@ -2214,7 +2180,6 @@ NS.RegisterNamedMob(72001, {
         { "Location", "Siege of Orgrimmar" },
     },
     summary = [=[Greater Corruption are sha found during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Disheartening Laugh",
@@ -2260,7 +2225,7 @@ NS.RegisterNamedMob(71474, {
 -- === END: 71474 ===
 
 -- === ENTRY: 71481 ===
--- generated: cabf8a49a3ea
+-- generated: 76fa765fbe35
 NS.RegisterNamedMob(71481, {
     name = "Embodied Sorrow",
     subtitle = "Pandaren",
@@ -2275,7 +2240,6 @@ NS.RegisterNamedMob(71481, {
     summary = [=[
         Embodied Sorrow is a pandaren conjured by the Fallen Protectors in the Siege of Orgrimmar. It takes the form of Ren Firetongue.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 143962,
@@ -2710,7 +2674,7 @@ NS.RegisterNamedMob(73342, {
 -- === END: 73342 ===
 
 -- === ENTRY: 71420 ===
--- generated: fd3fe951bc1d
+-- generated: ad990b403b59
 NS.RegisterNamedMob(71420, {
     name = "Hungry Kunchong",
     subtitle = "Kunchong",
@@ -2726,7 +2690,6 @@ NS.RegisterNamedMob(71420, {
     summary = [=[
         Hungry Kunchong are kunchong located in the Chamber of the Paragons in Siege of Orgrimmar. They are summoned by Kaz'tik the Manipulator.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devour",
@@ -2783,7 +2746,7 @@ NS.RegisterNamedMob(72194, {
 -- === END: 72194 ===
 
 -- === ENTRY: 72451 ===
--- generated: c329d5c8d2c1
+-- generated: acf47c1ef5ee
 NS.RegisterNamedMob(72451, {
     name = "Kor'kron Dark Shaman",
     subtitle = "Orc · True Horde, Kor'kron",
@@ -2800,7 +2763,6 @@ NS.RegisterNamedMob(72451, {
     summary = [=[
         Kor'kron Dark Shaman are orcs found in Orgrimmar during the Siege of Orgrimmar, they used to patrol the drag up to the valley of strength, though they would not be attacked by alliance characters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145547,
@@ -2834,7 +2796,7 @@ NS.RegisterNamedMob(72451, {
 -- === END: 72451 ===
 
 -- === ENTRY: 73948 ===
--- generated: 58de1ff07f1d
+-- generated: 107cae8be91d
 NS.RegisterNamedMob(73948, {
     name = "Commander Ik'tal",
     subtitle = "Mantid · Kor'thik",
@@ -2849,7 +2811,6 @@ NS.RegisterNamedMob(73948, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Ik'tal is a mantid in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Set to Blow",
@@ -2888,7 +2849,7 @@ NS.RegisterNamedMob(73094, {
 -- === END: 73094 ===
 
 -- === ENTRY: 73696 ===
--- generated: de108e24bc48
+-- generated: baebcbfa1e2d
 NS.RegisterNamedMob(73696, {
     name = "Grand Master Alchemist Ki'xen",
     subtitle = "Mantid",
@@ -2902,7 +2863,6 @@ NS.RegisterNamedMob(73696, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Master Alchemist Ki'xen is a mantid located at Rough-Hewn Passage in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148456,
@@ -2938,7 +2898,7 @@ NS.RegisterNamedMob(72847, {
 -- === END: 72847 ===
 
 -- === ENTRY: 71517 ===
--- generated: 5bad42b72858
+-- generated: c160fb5f1312
 NS.RegisterNamedMob(71517, {
     name = "Kor'kron Arcweaver",
     subtitle = "Orc · Kor'kron, True Horde",
@@ -2954,7 +2914,6 @@ NS.RegisterNamedMob(71517, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'kron Arcweavers are orcs seen during the Nazgrim encounter in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 143432,
@@ -2982,7 +2941,7 @@ NS.RegisterNamedMob(71517, {
 -- === END: 71517 ===
 
 -- === ENTRY: 73723 ===
--- generated: d1e33509bd64
+-- generated: 301fbb0bdf82
 NS.RegisterNamedMob(73723, {
     name = "Jun-Wei",
     subtitle = "Mogu · Shao-Tien clan",
@@ -2996,7 +2955,6 @@ NS.RegisterNamedMob(73723, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Jun-Wei is a mogu in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demonic Volley",
@@ -3058,7 +3016,7 @@ NS.RegisterNamedMob(5597, {
 -- === END: 5597 ===
 
 -- === ENTRY: 71772 ===
--- generated: 97eb3cb7187b
+-- generated: 461653639f7c
 NS.RegisterNamedMob(71772, {
     name = "Kor'kron Assassin (Siege of Orgrimmar)",
     subtitle = "Orc",
@@ -3072,7 +3030,6 @@ NS.RegisterNamedMob(71772, {
         { "Location", "Siege of Orgrimmar" },
     },
     summary = [=[Kor'kron Assassins are orcs seen during the Nazgrim encounter in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stealth",
@@ -3734,7 +3691,7 @@ NS.RegisterNamedMob(71543, {
 -- === END: 71543 ===
 
 -- === ENTRY: 71859 ===
--- generated: 3edb003f0016
+-- generated: 0fb94c70fab8
 NS.RegisterNamedMob(71859, {
     name = "Kor'kron Dark Shaman",
     subtitle = "Orc",
@@ -3750,7 +3707,6 @@ NS.RegisterNamedMob(71859, {
     summary = [=[
         The Kor'kron Dark Shaman are the seventh boss encounter in the Siege of Orgrimmar. They are located within Grommash Hold in the Valley of Strength after the players break through the front gates. Haromm and Kardris Dreamseeker, formerly normal shaman Class trainers, now twist and bind the elements to their will as Dark Shaman. The encounter is very telegraph heavy, and contains numerous Stay out of the fire mechanics that turn the battle field into chaos in a small amount of time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98021,
@@ -4087,7 +4043,7 @@ NS.RegisterNamedMob(986, {
 -- === END: 986 ===
 
 -- === ENTRY: 73415 ===
--- generated: 1df95145af25
+-- generated: da0074e640aa
 NS.RegisterNamedMob(73415, {
     name = "Ichor of Y'Shaarj",
     subtitle = "Ooze",
@@ -4103,7 +4059,6 @@ NS.RegisterNamedMob(73415, {
     summary = [=[
         Ichors of Y'Shaarj are oozes found at the Rough-Hewn Passage during the Siege of Orgrimmar. These mobs will continue to spawn over time from a small pool, standing it will cause it to shrink and eventually disappear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147564,
@@ -4143,7 +4098,7 @@ NS.RegisterNamedMob(73012, {
 -- === END: 73012 ===
 
 -- === ENTRY: 72452 ===
--- generated: 7a1cce68c16f
+-- generated: bcfddaaa6129
 NS.RegisterNamedMob(72452, {
     name = "Kor'kron Dire Wolf",
     subtitle = "Dire wolf · True Horde, Kor'kron",
@@ -4158,7 +4113,6 @@ NS.RegisterNamedMob(72452, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'kron Dire Wolves are dire wolves seen in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140276,
@@ -4192,7 +4146,7 @@ NS.RegisterNamedMob(73767, {
 -- === END: 73767 ===
 
 -- === ENTRY: 71658 ===
--- generated: ce9c4508c39a
+-- generated: 6f29d0842849
 NS.RegisterNamedMob(71658, {
     name = "Kor'kron Jailer",
     subtitle = "Orc · Kor'kron, True Horde",
@@ -4210,7 +4164,6 @@ NS.RegisterNamedMob(71658, {
     summary = [=[
         Kor'kron Jailers are orcs seen during the Thok the Bloodthirsty encounter in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145974,
@@ -4268,7 +4221,7 @@ NS.RegisterNamedMob(73539, {
 -- === END: 73539 ===
 
 -- === ENTRY: 72150 ===
--- generated: a7f695a3eaee
+-- generated: 475fc061f50c
 NS.RegisterNamedMob(72150, {
     name = "Kor'kron Shadowmage",
     subtitle = "Orc · True Horde, Kor'kron",
@@ -4283,7 +4236,6 @@ NS.RegisterNamedMob(72150, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'kron Shadowmages are orcs shadowmage in Orgrimmar during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145550,
@@ -4327,7 +4279,7 @@ NS.RegisterNamedMob(71985, {
 -- === END: 71985 ===
 
 -- === ENTRY: 72421 ===
--- generated: 24318512a79f
+-- generated: a3413124f81a
 NS.RegisterNamedMob(72421, {
     name = "Kor'kron Overseer (Siege of Orgrimmar)",
     subtitle = "True Horde, Kor'kron",
@@ -4343,7 +4295,6 @@ NS.RegisterNamedMob(72421, {
     summary = [=[
         Kor'kron Overseers are orcs and Mag'har orcs found in the Valley of Strength and The Siegeworks during the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -4473,7 +4424,7 @@ NS.RegisterNamedMob(72411, {
 -- === END: 72411 ===
 
 -- === ENTRY: 73414 ===
--- generated: 3ca28d482ac9
+-- generated: 179382b5c4cb
 NS.RegisterNamedMob(73414, {
     name = "Kor'kron Reaper",
     subtitle = "Mag'har orc · Kor'kron",
@@ -4490,7 +4441,6 @@ NS.RegisterNamedMob(73414, {
     summary = [=[
         Kor'kron Reapers are Mag'har orcs found in the last Rough-Hewn Passage during the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147640,
@@ -4603,7 +4553,7 @@ NS.RegisterNamedMob(72412, {
 -- === END: 72412 ===
 
 -- === ENTRY: 71516 ===
--- generated: 203d0b313ae3
+-- generated: 31e9216e0051
 NS.RegisterNamedMob(71516, {
     name = "Kor'kron Ironblade",
     subtitle = "Orc",
@@ -4616,7 +4566,6 @@ NS.RegisterNamedMob(71516, {
         { "Location", "Siege of Orgrimmar" },
     },
     summary = [=[Kor'kron Ironblades are orcs seen during the Nazgrim encounter in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 143420,
@@ -4639,7 +4588,7 @@ NS.RegisterNamedMob(71516, {
 -- === END: 71516 ===
 
 -- === ENTRY: 71383 ===
--- generated: 3e420b917199
+-- generated: 3743ee78183a
 NS.RegisterNamedMob(71383, {
     name = "Kor'thik Warcaller (Siege of Orgrimmar)",
     subtitle = "Mantid · Kor'thik",
@@ -4654,7 +4603,6 @@ NS.RegisterNamedMob(71383, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Warcallers are mantid in the Spoils of Pandaria encounter in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -4669,7 +4617,7 @@ NS.RegisterNamedMob(71383, {
 -- === END: 71383 ===
 
 -- === ENTRY: 72768 ===
--- generated: 920d3a759bec
+-- generated: 3cce9073afa0
 NS.RegisterNamedMob(72768, {
     name = "Kor'kron War Wolf",
     subtitle = "Wolf · Kor'kron, True Horde",
@@ -4684,7 +4632,6 @@ NS.RegisterNamedMob(72768, {
         { "Location", "Kor'kron Barracks, Siege of Orgrimmar" },
     },
     summary = [=[Kor'kron War Wolves are wolves seen in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146002,
@@ -4703,7 +4650,7 @@ NS.RegisterNamedMob(72768, {
 -- === END: 72768 ===
 
 -- === ENTRY: 71979 ===
--- generated: 0cb2db101ab5
+-- generated: 9dd721586ed0
 NS.RegisterNamedMob(71979, {
     name = "Kor'kron Warbringer",
     subtitle = "Mag'har orc · Kor'kron",
@@ -4720,7 +4667,6 @@ NS.RegisterNamedMob(71979, {
     summary = [=[
         Kor'kron Warbringers are Mag'har orcs found in The Inner Sanctum during the Siege of Orgrimmar. They take part in the Garrosh Hellscream encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hamstring",
@@ -4737,7 +4683,7 @@ NS.RegisterNamedMob(71979, {
 -- === END: 71979 ===
 
 -- === ENTRY: 72791 ===
--- generated: a433ba707300
+-- generated: 587969570b38
 NS.RegisterNamedMob(72791, {
     name = "Lingering Corruption",
     subtitle = "Sha",
@@ -4750,7 +4696,6 @@ NS.RegisterNamedMob(72791, {
         { "Location", "Vault of Y'Shaarj, Siege of Orgrimmar" },
     },
     summary = [=[Lingering Corruptions are sha in the Vault of Y'Shaarj of the Siege of Orgrimmar raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149207,
@@ -4766,7 +4711,7 @@ NS.RegisterNamedMob(72791, {
 -- === END: 72791 ===
 
 -- === ENTRY: 72954 ===
--- generated: 82f57a015b32
+-- generated: 63950bebb56f
 NS.RegisterNamedMob(72954, {
     name = "Kor'thik Honor Guard",
     subtitle = "Mantid · Kor'thik, Klaxxi",
@@ -4783,7 +4728,6 @@ NS.RegisterNamedMob(72954, {
     summary = [=[
         Kor'thik Honor Guards are mantid found in the Chamber of the Paragons during the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146536,
@@ -4806,7 +4750,7 @@ NS.RegisterNamedMob(72954, {
 -- === END: 72954 ===
 
 -- === ENTRY: kovok ===
--- generated: c749373751f9
+-- generated: 42a64c12bdf9
 NS.RegisterNamedMob("kovok", {
     name = "Kovok",
     subtitle = "Kunchong · Klaxxi",
@@ -4825,7 +4769,6 @@ NS.RegisterNamedMob("kovok", {
 
         When Kaz'tik was chosen for encasement as a paragon, he didn't want to risk his experiment, so he studied the notes kept by Korven the Prime on his development of the preservation chamber. Kaz'tik was able to create a modified version that could preserve Kovok as well, and thus continue his experiment where he left off when he was called on by the Klaxxi in the future.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ground Slam",
@@ -4872,7 +4815,7 @@ NS.RegisterNamedMob("kovok", {
 -- === END: kovok ===
 
 -- === ENTRY: 73454 ===
--- generated: b07094e5385c
+-- generated: 82d4a6160410
 NS.RegisterNamedMob(73454, {
     name = "Manifestation (sha)",
     subtitle = "Sha",
@@ -4885,7 +4828,6 @@ NS.RegisterNamedMob(73454, {
         { "Location", "Rough-Hewn Passage, Siege of Orgrimmar" },
     },
     summary = [=[Manifestations are sha-lings summoned by Harbingers of Y'Shaarj during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147754,
@@ -4899,7 +4841,7 @@ NS.RegisterNamedMob(73454, {
 -- === END: 73454 ===
 
 -- === ENTRY: 71644 ===
--- generated: 7c36f4a65938
+-- generated: f6807f77512f
 NS.RegisterNamedMob(71644, {
     name = "Living Corruption",
     subtitle = "Ooze",
@@ -4915,7 +4857,6 @@ NS.RegisterNamedMob(71644, {
     summary = [=[
         Living Corruptions are oozes that spawn by Malkorok during his encounter at the Kor'kron Barracks in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 143919,
@@ -4969,7 +4910,7 @@ NS.RegisterNamedMob(73226, {
 -- === END: 73226 ===
 
 -- === ENTRY: 71946 ===
--- generated: c5dd09af4b86
+-- generated: 290cea3e515d
 NS.RegisterNamedMob(71946, {
     name = "Manifestation of Pride (Siege of Orgrimmar)",
     subtitle = "Sha",
@@ -4982,7 +4923,6 @@ NS.RegisterNamedMob(71946, {
         { "Location", "Siege of Orgrimmar" },
     },
     summary = [=[Manifestation of Pride are sha found during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mocking Blast",
@@ -5001,7 +4941,7 @@ NS.RegisterNamedMob(71946, {
 -- === END: 71946 ===
 
 -- === ENTRY: 71408 ===
--- generated: eca4e0b29cbf
+-- generated: 51b87984f043
 NS.RegisterNamedMob(71408, {
     name = "Kun-Da",
     subtitle = "Terracotta warrior · Shao-Tien clan",
@@ -5015,7 +4955,6 @@ NS.RegisterNamedMob(71408, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Kun-Da is a terracotta warrior in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148513,
@@ -5043,7 +4982,7 @@ NS.RegisterNamedMob(71408, {
 -- === END: 71408 ===
 
 -- === ENTRY: 71656 ===
--- generated: 1ebd099a89f9
+-- generated: 5c79dcc8b389
 NS.RegisterNamedMob(71656, {
     name = "Kor'kron Sniper",
     subtitle = "Orc",
@@ -5056,7 +4995,6 @@ NS.RegisterNamedMob(71656, {
         { "Location", "Siege of Orgrimmar" },
     },
     summary = [=[Kor'kron Snipers are orcs seen during the Nazgrim encounter in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 143882,
@@ -5080,7 +5018,7 @@ NS.RegisterNamedMob(71656, {
 -- === END: 71656 ===
 
 -- === ENTRY: 71454 ===
--- generated: e2b59b1570c6
+-- generated: a7cf0c3c42d3
 NS.RegisterNamedMob(71454, {
     name = "Malkorok (tactics)",
     subtitle = "Dire orc",
@@ -5096,7 +5034,6 @@ NS.RegisterNamedMob(71454, {
     summary = [=[
         Malkorok is the ninth boss of Siege of Orgrimmar. The encounter is a high-damage Gear check and contains an interesting healing mechanic due to the Ancient Miasma.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 142861,
@@ -5294,7 +5231,7 @@ NS.RegisterNamedMob(71454, {
 -- === END: 71454 ===
 
 -- === ENTRY: 72357 ===
--- generated: 3b4255cf85e4
+-- generated: bfa4a261ba34
 NS.RegisterNamedMob(72357, {
     name = "Lieutenant Krugruk",
     subtitle = "Orc · Dragonmaw clan, True Horde",
@@ -5311,7 +5248,6 @@ NS.RegisterNamedMob(72357, {
     summary = [=[
         Lieutenant Krugruk is an orc of the Dragonmaw clan during the Galakras encounter in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6343,
@@ -5367,7 +5303,7 @@ NS.RegisterNamedMob(73541, {
 -- === END: 73541 ===
 
 -- === ENTRY: 72456 ===
--- generated: 99d84ec613c7
+-- generated: d4024cb43cda
 NS.RegisterNamedMob(72456, {
     name = "Korgra the Snake",
     subtitle = "Orc · Dragonmaw clan, True Horde",
@@ -5384,7 +5320,6 @@ NS.RegisterNamedMob(72456, {
     summary = [=[
         Korgra the Snake is an orc of the Dragonmaw clan during the Galakras encounter in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146902,
@@ -5420,7 +5355,7 @@ NS.RegisterNamedMob(72456, {
 -- === END: 72456 ===
 
 -- === ENTRY: 73775 ===
--- generated: 06fc4e56f41e
+-- generated: 1b9c7390cf00
 NS.RegisterNamedMob(73775, {
     name = "War Master Kragg",
     subtitle = "Orc · Kor'kron, True Horde",
@@ -5437,7 +5372,6 @@ NS.RegisterNamedMob(73775, {
     summary = [=[
         War Master Kragg is an orc seen in the Siege of Orgrimmar. In the Alliance version of the raid, Gelbin's gnomes trapped Kragg and his troops in blocks of ice. He is defeated by adventurers in the Horde version.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Obliterate",
@@ -5491,7 +5425,7 @@ NS.RegisterNamedMob(73250, {
 -- === END: 73250 ===
 
 -- === ENTRY: 71519 ===
--- generated: 6bf42a872651
+-- generated: b710f47523e8
 NS.RegisterNamedMob(71519, {
     name = "Kor'kron Warshaman",
     subtitle = "Orc",
@@ -5504,7 +5438,6 @@ NS.RegisterNamedMob(71519, {
         { "Location", "Siege of Orgrimmar" },
     },
     summary = [=[Kor'kron Warshamans are orcs seen during the Nazgrim encounter in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Earth Shield",
@@ -5550,7 +5483,7 @@ NS.RegisterNamedMob(73253, {
 -- === END: 73253 ===
 
 -- === ENTRY: 73223 ===
--- generated: 622289c497b0
+-- generated: 4f868297b588
 NS.RegisterNamedMob(73223, {
     name = "Pterrordax (Siege of Orgrimmar)",
     subtitle = "Skyscreamer",
@@ -5564,7 +5497,6 @@ NS.RegisterNamedMob(73223, {
         { "Status", "Killable" },
     },
     summary = [=[Pterrordax are skyscreamers found in the Menagerie during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148029,
@@ -5578,7 +5510,7 @@ NS.RegisterNamedMob(73223, {
 -- === END: 73223 ===
 
 -- === ENTRY: 71395 ===
--- generated: 75b917edfa30
+-- generated: 580ddbc9c8d7
 NS.RegisterNamedMob(71395, {
     name = "Modified Anima Golem",
     subtitle = "Blood golem",
@@ -5591,7 +5523,6 @@ NS.RegisterNamedMob(71395, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Modified Anima Golems are blood golems in Spoils of Pandaria in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145288,
@@ -5621,7 +5552,7 @@ NS.RegisterNamedMob(71395, {
 -- === END: 71395 ===
 
 -- === ENTRY: 72490 ===
--- generated: 8a5a860d4718
+-- generated: 3377f08d2c93
 NS.RegisterNamedMob(72490, {
     name = "Mojka",
     subtitle = "Orc · True Horde, Kor'kron",
@@ -5639,7 +5570,6 @@ NS.RegisterNamedMob(72490, {
     summary = [=[
         Mojka was an orc grunt originally located on the upper level of The Broken Tusk in Orgrimmar. By the end of the Pandaria campaign, she was promoted to overseer; she can be found watching over prisoners in the Valley of Strength during the Siege of Orgrimmar, where she can be killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -5665,7 +5595,7 @@ NS.RegisterNamedMob(72490, {
 -- === END: 72490 ===
 
 -- === ENTRY: 71967 ===
--- generated: 8eeaa1ed4e7f
+-- generated: 85c2dfd5eb29
 NS.RegisterNamedMob(71967, {
     name = "Norushen (tactics)",
     subtitle = "Titanic Watcher",
@@ -5681,7 +5611,6 @@ NS.RegisterNamedMob(71967, {
     summary = [=[
         Norushen is the third boss of Siege of Orgrimmar. While Norushen plays a pivotal role in the encounter, the target of the encounter is to overcome the Amalgam of Corruption and the Sha that spawn from the players' own pride. Norushen will then aid the players against the Sha of Pride.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corruption",
@@ -5988,7 +5917,7 @@ NS.RegisterNamedMob(71967, {
 -- === END: 71967 ===
 
 -- === ENTRY: 71430 ===
--- generated: 2540427ad46f
+-- generated: 96ee7dc50a1b
 NS.RegisterNamedMob(71430, {
     name = "Nameless Windwalker Spirit",
     subtitle = "Pandaren",
@@ -6003,7 +5932,6 @@ NS.RegisterNamedMob(71430, {
     summary = [=[
         Nameless Windwalker Spirits are pandaren spirits found in the small pandaren crates during the Spoils of Pandaria encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Path of Blossoms",
@@ -6024,7 +5952,7 @@ NS.RegisterNamedMob(71430, {
 -- === END: 71430 ===
 
 -- === ENTRY: mokvar_the_treasurer ===
--- generated: 034becabe0e2
+-- generated: 34edc3d6b87e
 NS.RegisterNamedMob("mokvar_the_treasurer", {
     name = "Mokvar the Treasurer",
     subtitle = "Orc · True Horde",
@@ -6045,7 +5973,6 @@ NS.RegisterNamedMob("mokvar_the_treasurer", {
 
         During the Siege of Orgrimmar, he can be killed for a key to the cages just outside.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145553,
@@ -6117,7 +6044,7 @@ NS.RegisterNamedMob(71715, {
 -- === END: 71715 ===
 
 -- === ENTRY: 73164 ===
--- generated: 255f41fb6b47
+-- generated: 1d60dff42a3e
 NS.RegisterNamedMob(73164, {
     name = "Monstrous Gastropod",
     subtitle = "Snail",
@@ -6131,7 +6058,6 @@ NS.RegisterNamedMob(73164, {
         { "Status", "Killable" },
     },
     summary = [=[Monstrous Gastropod is a snail found in the Menagerie during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devoured",
@@ -6166,7 +6092,7 @@ NS.RegisterNamedMob(72427, {
 -- === END: 72427 ===
 
 -- === ENTRY: 71378 ===
--- generated: 92b771536bae
+-- generated: 79df99d91d53
 NS.RegisterNamedMob(71378, {
     name = "Quilen Guardians",
     subtitle = "Quilen",
@@ -6179,7 +6105,6 @@ NS.RegisterNamedMob(71378, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Quilen Guardians are quilen in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carnivorous Bite",
@@ -6194,7 +6119,7 @@ NS.RegisterNamedMob(71378, {
 -- === END: 71378 ===
 
 -- === ENTRY: 71515 ===
--- generated: cc827170cb74
+-- generated: e3e809622cc6
 NS.RegisterNamedMob(71515, {
     name = "General Nazgrim (tactics)",
     subtitle = "Orc",
@@ -6210,7 +6135,6 @@ NS.RegisterNamedMob(71515, {
     summary = [=[
         General Nazgrim is the eighth boss of Siege of Orgrimmar. Nazgrim fought, traveled, and brought glory to the Horde during the Northrend, Cataclysm, and Pandaria campaigns alongside fellow Horde heroes. In the end, he would place his loyalty to Warchief Garrosh Hellscream before being ended by the Alliance he fought against and the Horde heroes he fought with. The encounter with Nazgrim involves dealing with his various rage-powered abilities as a Warrior and the Kor'kron adds he summons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 143494,
@@ -6571,7 +6495,7 @@ NS.RegisterNamedMob(71515, {
 -- === END: 71515 ===
 
 -- === ENTRY: 73949 ===
--- generated: c86577b267da
+-- generated: fe87c1ead187
 NS.RegisterNamedMob(73949, {
     name = "Commander Na'kaz",
     subtitle = "Mantid · Zar'thik",
@@ -6585,7 +6509,6 @@ NS.RegisterNamedMob(73949, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Commander Na'kaz is a mantid in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Set to Blow",
@@ -6604,7 +6527,7 @@ NS.RegisterNamedMob(73949, {
 -- === END: 73949 ===
 
 -- === ENTRY: 73670 ===
--- generated: 9b1900836022
+-- generated: 90eea9f5f318
 NS.RegisterNamedMob(73670, {
     name = "Gate-Crasher Sav'ah",
     subtitle = "Mantid",
@@ -6620,7 +6543,6 @@ NS.RegisterNamedMob(73670, {
     summary = [=[
         Gate-Crasher Sav'ah is a mantid located in Rough-Hewn Passage in front of the Chamber of the Paragons in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148375,
@@ -6670,7 +6592,7 @@ NS.RegisterNamedMob(72272, {
 -- === END: 72272 ===
 
 -- === ENTRY: 71393 ===
--- generated: 968b5b4dd76d
+-- generated: 2087fe38fb7e
 NS.RegisterNamedMob(71393, {
     name = "Mogu Shadow Ritualist",
     subtitle = "Mogu",
@@ -6684,7 +6606,6 @@ NS.RegisterNamedMob(71393, {
         { "Status", "Killable" },
     },
     summary = [=[Mogu Shadow Ritualists is a mogu ghost in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 142934,
@@ -7407,7 +7328,7 @@ NS.RegisterNamedMob(71529, {
 -- === END: 71529 ===
 
 -- === ENTRY: 71603 ===
--- generated: 69db9f2d493d
+-- generated: 55c3e307b50e
 NS.RegisterNamedMob(71603, {
     name = "Sha Puddle",
     subtitle = "Ooze",
@@ -7421,7 +7342,6 @@ NS.RegisterNamedMob(71603, {
         { "Status", "Killable" },
     },
     summary = [=[Sha Puddles are oozelings found at the Pools of Power of Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148251,
@@ -7447,7 +7367,7 @@ NS.RegisterNamedMob(71603, {
 -- === END: 71603 ===
 
 -- === ENTRY: 71889 ===
--- generated: e1d24c9662b8
+-- generated: 82a7ef1c3c2e
 NS.RegisterNamedMob(71889, {
     name = "Spoils of Pandaria",
     subtitle = "Chest",
@@ -7463,7 +7383,6 @@ NS.RegisterNamedMob(71889, {
     summary = [=[
         The Spoils of Pandaria is the tenth encounter of the Siege of Orgrimmar. The Goblin-Titan Defense System activates when several players activate the chest. The encounter consists of a two-group DPS race to destroying the mogu and mantid spoils on both sides of the room before the defense system wipes the raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Overview",
@@ -7721,7 +7640,7 @@ NS.RegisterNamedMob(5817, {
 -- === END: 5817 ===
 
 -- === ENTRY: 73152 ===
--- generated: c6c49e8473c6
+-- generated: e277c46175e6
 NS.RegisterNamedMob(73152, {
     name = "Storeroom Guard",
     subtitle = "Orc · True Horde",
@@ -7735,7 +7654,6 @@ NS.RegisterNamedMob(73152, {
         { "Location", "Siege of Orgrimmar" },
     },
     summary = [=[Storeroom Guard is an orc seen in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145119,
@@ -7749,7 +7667,7 @@ NS.RegisterNamedMob(73152, {
 -- === END: 73152 ===
 
 -- === ENTRY: 71385 ===
--- generated: 45f3721bc550
+-- generated: 0078c0bea41d
 NS.RegisterNamedMob(71385, {
     name = "Sri'thik Bombardier",
     subtitle = "Mantid · Sri'thik",
@@ -7763,7 +7681,6 @@ NS.RegisterNamedMob(71385, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Sri'thik Bombardiers are mantid in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gusting Charge",
@@ -7784,7 +7701,7 @@ NS.RegisterNamedMob(71385, {
 -- === END: 71385 ===
 
 -- === ENTRY: 72929 ===
--- generated: b99ea8ca8b5c
+-- generated: 96f1c5d695a2
 NS.RegisterNamedMob(72929, {
     name = "Sra'thik Amber-Master",
     subtitle = "Mantid",
@@ -7800,7 +7717,6 @@ NS.RegisterNamedMob(72929, {
     summary = [=[
         Sra'thik Amber-Masters are mantid found in the Chamber of the Paragons during the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Amber Growth",
@@ -7817,7 +7733,7 @@ NS.RegisterNamedMob(72929, {
 -- === END: 72929 ===
 
 -- === ENTRY: 8673 ===
--- generated: 635ed210d912
+-- generated: f0fef3339191
 NS.RegisterNamedMob(8673, {
     name = "Thathung",
     subtitle = "Orc · True Horde, Kor'kron",
@@ -7839,7 +7755,6 @@ NS.RegisterNamedMob(8673, {
 
         Having been promoted to Overseer, he is found holding on to Theramore Citizens in chains during the Siege of Orgrimmar where he can be killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -7865,7 +7780,7 @@ NS.RegisterNamedMob(8673, {
 -- === END: 8673 ===
 
 -- === ENTRY: 71734 ===
--- generated: 1500c530654d
+-- generated: 4a9e64619ce7
 NS.RegisterNamedMob(71734, {
     name = "Sha of Pride",
     subtitle = "Sha",
@@ -7883,7 +7798,6 @@ NS.RegisterNamedMob(71734, {
 
         The Sha of Pride is the fourth boss of the Siege of Orgrimmar raid instance, making him the final boss of the Vale of Eternal Blossoms segment which precedes the actual siege.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pride",
@@ -8178,7 +8092,7 @@ NS.RegisterNamedMob(71734, {
 -- === END: 71734 ===
 
 -- === ENTRY: 73667 ===
--- generated: abf848e72f3d
+-- generated: 0a6f6e67155a
 NS.RegisterNamedMob(73667, {
     name = "Windreaver Tar'rath",
     subtitle = "Mantid",
@@ -8194,7 +8108,6 @@ NS.RegisterNamedMob(73667, {
     summary = [=[
         Windreaver Tar'rath is a mantid located in Rough-Hewn Passage in front of the Chamber of the Paragons in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148370,
@@ -8210,7 +8123,7 @@ NS.RegisterNamedMob(73667, {
 -- === END: 73667 ===
 
 -- === ENTRY: 71433 ===
--- generated: 925eb2202cb6
+-- generated: 0affaf90d737
 NS.RegisterNamedMob(71433, {
     name = "Spark of Life (Siege of Orgrimmar)",
     subtitle = "Spark",
@@ -8223,7 +8136,6 @@ NS.RegisterNamedMob(71433, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Spark of Life are sparks in Spoils of Pandaria encounter in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 142775,
@@ -8264,7 +8176,7 @@ NS.RegisterNamedMob(72986, {
 -- === END: 72986 ===
 
 -- === ENTRY: 71984 ===
--- generated: 385c3ff573eb
+-- generated: c63842ad3c0f
 NS.RegisterNamedMob(71984, {
     name = "Siege Engineer",
     subtitle = "Mag'har orc · Kor'kron",
@@ -8281,7 +8193,6 @@ NS.RegisterNamedMob(71984, {
     summary = [=[
         Siege Engineers are Mag'har orcs found in The Inner Sanctum during the Siege of Orgrimmar. They take part in the Garrosh Hellscream encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144616,
@@ -8318,7 +8229,7 @@ NS.RegisterNamedMob(71744, {
 -- === END: 71744 ===
 
 -- === ENTRY: 72535 ===
--- generated: cdb381395fed
+-- generated: 87b25f6345b8
 NS.RegisterNamedMob(72535, {
     name = "Stone Statue",
     subtitle = "Terracotta warrior",
@@ -8331,7 +8242,6 @@ NS.RegisterNamedMob(72535, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Stone Statues are terracotta warriors in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145523,
@@ -8347,7 +8257,7 @@ NS.RegisterNamedMob(72535, {
 -- === END: 72535 ===
 
 -- === ENTRY: 71405 ===
--- generated: ac4604e06d86
+-- generated: a2a005649a05
 NS.RegisterNamedMob(71405, {
     name = "Set'thik Wind Wielder",
     subtitle = "Mantid",
@@ -8360,7 +8270,6 @@ NS.RegisterNamedMob(71405, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Set'thik Wind Wielders are mantid in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145286,
@@ -8420,7 +8329,7 @@ NS.RegisterNamedMob(72497, {
 -- === END: 72497 ===
 
 -- === ENTRY: 72656 ===
--- generated: 09cb3eb906fe
+-- generated: 6da09763b2fe
 NS.RegisterNamedMob(72656, {
     name = "Spike Mine",
     subtitle = "Land mine",
@@ -8435,7 +8344,6 @@ NS.RegisterNamedMob(72656, {
     summary = [=[
         Spike Mines are land mines found next to Kor'kron Cannons and scattered throughout the beach of Dranosh'ar Landing of Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spike Mine Detonation",
@@ -8448,7 +8356,7 @@ NS.RegisterNamedMob(72656, {
 -- === END: 72656 ===
 
 -- === ENTRY: 73526 ===
--- generated: a57ced46400d
+-- generated: dca0ac8b415c
 NS.RegisterNamedMob(73526, {
     name = "Starved Yeti",
     subtitle = "Yeti",
@@ -8462,7 +8370,6 @@ NS.RegisterNamedMob(73526, {
         { "Status", "Killable" },
     },
     summary = [=[Starved Yetis are yetis found in the The Menagerie during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wrecking Ball",
@@ -8511,7 +8418,7 @@ NS.RegisterNamedMob(5609, {
 -- === END: 5609 ===
 
 -- === ENTRY: 71409 ===
--- generated: f8acfe82d65b
+-- generated: 51a37c93a07e
 NS.RegisterNamedMob(71409, {
     name = "Commander Zak'tar",
     subtitle = "Mantid · Set'thik",
@@ -8526,7 +8433,6 @@ NS.RegisterNamedMob(71409, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Zak'tar is a mantid in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Set to Blow",
@@ -8545,7 +8451,7 @@ NS.RegisterNamedMob(71409, {
 -- === END: 71409 ===
 
 -- === ENTRY: 71397 ===
--- generated: 8e3eca1622ae
+-- generated: 81c24596d9b2
 NS.RegisterNamedMob(71397, {
     name = "Zar'thik Amber Priest",
     subtitle = "Mantid · Zar'thik",
@@ -8559,7 +8465,6 @@ NS.RegisterNamedMob(71397, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Zar'thik Amber Priests is a mantid in the Spoils of Pandaria encounter in the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mantid Swarm",
@@ -8578,7 +8483,7 @@ NS.RegisterNamedMob(71397, {
 -- === END: 71397 ===
 
 -- === ENTRY: 73724 ===
--- generated: ce9da08c32c3
+-- generated: b9b4f6543c4a
 NS.RegisterNamedMob(73724, {
     name = "Zu Yin",
     subtitle = "Terracotta warrior · Shao-Tien clan",
@@ -8592,7 +8497,6 @@ NS.RegisterNamedMob(73724, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Zu Yin is a Terracotta warrior in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148518,
@@ -8640,7 +8544,7 @@ NS.RegisterNamedMob(71398, {
 -- === END: 71398 ===
 
 -- === ENTRY: 71428 ===
--- generated: 42e4a8e9a24a
+-- generated: 497596b16763
 NS.RegisterNamedMob(71428, {
     name = "Wise Mistweaver Spirit",
     subtitle = "Pandaren",
@@ -8655,7 +8559,6 @@ NS.RegisterNamedMob(71428, {
     summary = [=[
         Wise Mistweaver Spirits are pandaren spirits found in the small pandaren crates during the Spoils of Pandaria encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eminence",
@@ -8680,7 +8583,7 @@ NS.RegisterNamedMob(71428, {
 -- === END: 71428 ===
 
 -- === ENTRY: 73951 ===
--- generated: ea7da524beb4
+-- generated: eb9f20f8ee58
 NS.RegisterNamedMob(73951, {
     name = "Commander Tik",
     subtitle = "Mantid · Sri'thik",
@@ -8694,7 +8597,6 @@ NS.RegisterNamedMob(73951, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Commander Tik is a mantid in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Set to Blow",
@@ -8734,7 +8636,7 @@ NS.RegisterNamedMob(72434, {
 -- === END: 72434 ===
 
 -- === ENTRY: 72051 ===
--- generated: ee7ba8f60006
+-- generated: 925a24bd0a03
 NS.RegisterNamedMob(72051, {
     name = "Titanic Corruption",
     subtitle = "Sha",
@@ -8747,7 +8649,6 @@ NS.RegisterNamedMob(72051, {
         { "Location", "Siege of Orgrimmar" },
     },
     summary = [=[Titanic Corruption is a sha found during the Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144628,
@@ -8780,7 +8681,7 @@ NS.RegisterNamedMob(72051, {
 -- === END: 72051 ===
 
 -- === ENTRY: 72661 ===
--- generated: 33f85151f9db
+-- generated: 2e66c6a95bd1
 NS.RegisterNamedMob(72661, {
     name = "Zeal",
     subtitle = "Sha",
@@ -8795,7 +8696,6 @@ NS.RegisterNamedMob(72661, {
     summary = [=[
         Zeal is a large sha in the Scarred Vale of the Siege of Orgrimmar raid. This Sha is a miniboss guarding the entrance to the Big Blossom Mine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Impervious Carapace",
@@ -8933,7 +8833,7 @@ NS.RegisterNamedMob(73742, {
 -- === END: 73742 ===
 
 -- === ENTRY: 73725 ===
--- generated: a6bd8dd922dd
+-- generated: 3e07de36ae20
 NS.RegisterNamedMob(73725, {
     name = "Xiang-Lin",
     subtitle = "Mogu · Shao-Tien clan",
@@ -8947,7 +8847,6 @@ NS.RegisterNamedMob(73725, {
         { "Location", "Artifact Storage, Siege of Orgrimmar" },
     },
     summary = [=[Xiang-Lin is a mogu in the Spoils of Pandaria encounter in Siege of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Jade Tempest",
@@ -8962,7 +8861,7 @@ NS.RegisterNamedMob(73725, {
 -- === END: 73725 ===
 
 -- === ENTRY: 72355 ===
--- generated: f9523f5484e1
+-- generated: 4d74642f1b24
 NS.RegisterNamedMob(72355, {
     name = "High Enforcer Thranok",
     subtitle = "Orc · Dragonmaw clan, True Horde",
@@ -8979,7 +8878,6 @@ NS.RegisterNamedMob(72355, {
     summary = [=[
         High Enforcer Thranok is an orc of the Dragonmaw clan during the Galakras encounter in the Siege of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146769,

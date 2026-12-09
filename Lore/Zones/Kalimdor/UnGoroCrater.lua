@@ -61,7 +61,7 @@ NS.RegisterNamedMob(6512, {
 -- === END: 6512 ===
 
 -- === ENTRY: 118273 ===
--- generated: 343de681e747
+-- generated: 54ee4f790183
 NS.RegisterNamedMob(118273, {
     name = "Akaridal",
     subtitle = "Saurok · Skumblade tribe",
@@ -78,7 +78,6 @@ NS.RegisterNamedMob(118273, {
     summary = [=[
         Akaridal is a saurok dinomancer of the Skumblade tribe who appears at the Golakka Hot Springs in Un'Goro Crater during the Un'Goro Madness micro-holiday. As a dinomancer, he can call upon the aid of various primal creatures: triceratops, pterodactyls and worms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235757,
@@ -141,7 +140,7 @@ NS.RegisterNamedMob(118273, {
 -- === END: 118273 ===
 
 -- === ENTRY: 107836 ===
--- generated: c6487ad14fb8
+-- generated: 8fa5c9987e11
 NS.RegisterNamedMob(107836, {
     name = "A-Me 02",
     subtitle = "Mechanical gorilla",
@@ -157,7 +156,6 @@ NS.RegisterNamedMob(107836, {
     summary = [=[
         A-Me 02 is a mechanical gorilla that is located at the back of Fungal Rock in Un'Goro Crater. It was previously the property of Karna Remtravel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214105,
@@ -180,7 +178,7 @@ NS.RegisterNamedMob(107836, {
 -- === END: 107836 ===
 
 -- === ENTRY: 6498 ===
--- generated: 6468b2eb75fa
+-- generated: 195ff638bd5b
 NS.RegisterNamedMob(6498, {
     name = "Devilsaur",
     subtitle = "Devilsaur",
@@ -193,7 +191,6 @@ NS.RegisterNamedMob(6498, {
         { "Location", "Un'Goro Crater" },
     },
     summary = [=[Devilsaurs are devilsaurs found in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee swing",
@@ -232,7 +229,7 @@ NS.RegisterNamedMob(118270, {
 -- === END: 118270 ===
 
 -- === ENTRY: 38346 ===
--- generated: da2d5df9de99
+-- generated: 408746c2154a
 NS.RegisterNamedMob(38346, {
     name = "Devilsaur Queen",
     subtitle = "Devilsaur",
@@ -249,7 +246,6 @@ NS.RegisterNamedMob(38346, {
     summary = [=[
         Devilsaur Queen is a devilsaur located at Terror Run in Un'Goro Crater. Maximillian of Northshire believes she is a dragon and wants to take her down with the assistance of his steed and squire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44531,
@@ -267,7 +263,7 @@ NS.RegisterNamedMob(38346, {
 -- === END: 38346 ===
 
 -- === ENTRY: 9163 ===
--- generated: f33e1ded5d3e
+-- generated: 7e6aeba6c809
 NS.RegisterNamedMob(9163, {
     name = "Diemetradon",
     subtitle = "Diemetradon",
@@ -281,7 +277,6 @@ NS.RegisterNamedMob(9163, {
         { "Status", "Killable" },
     },
     summary = [=[Diemetradons can be found in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83367,
@@ -341,7 +336,7 @@ NS.RegisterNamedMob(9477, {
 -- === END: 9477 ===
 
 -- === ENTRY: 6509 ===
--- generated: 2b4b430bb1cb
+-- generated: 880b94723f16
 NS.RegisterNamedMob(6509, {
     name = "Bloodpetal Lasher",
     subtitle = "Bloodpetal",
@@ -360,7 +355,6 @@ NS.RegisterNamedMob(6509, {
 
         They also appear in Un'Goro Crater of the Emerald Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14110,
@@ -462,7 +456,7 @@ NS.RegisterNamedMob(118956, {
 -- === END: 118956 ===
 
 -- === ENTRY: 9376 ===
--- generated: 5a44123a649c
+-- generated: 41393392d3d0
 NS.RegisterNamedMob(9376, {
     name = "Blazerunner",
     subtitle = "Fire elemental",
@@ -478,7 +472,6 @@ NS.RegisterNamedMob(9376, {
     summary = [=[
         Blazerunner is a fire elemental located at the pinnacle of Fire Plume Ridge in Un'Goro Crater. He is "evil of the purest form", the biggest and strongest fire elemental in Un'Goro.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17277,
@@ -563,7 +556,7 @@ NS.RegisterNamedMob(6510, {
 -- === END: 6510 ===
 
 -- === ENTRY: 6553 ===
--- generated: 68893c10fd72
+-- generated: a7a0ce66d909
 NS.RegisterNamedMob(6553, {
     name = "Gorishi Reaver",
     subtitle = "Silithid reaver",
@@ -577,7 +570,6 @@ NS.RegisterNamedMob(6553, {
         { "Status", "Killable" },
     },
     summary = [=[Gorishi Sandreavers are silithid reavers found at the Slithering Scar in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -647,7 +639,7 @@ NS.RegisterNamedMob(38329, {
 -- === END: 38329 ===
 
 -- === ENTRY: 38305 ===
--- generated: 9a659d408cc7
+-- generated: 3d2516dcd745
 NS.RegisterNamedMob(38305, {
     name = "Gorishi Fledgling Colossus",
     subtitle = "Silithid colossus",
@@ -663,7 +655,6 @@ NS.RegisterNamedMob(38305, {
     summary = [=[
         Gorishi Fledgling Colossus is a young silithid colossus found in the Slithering Scar of Un'Goro Crater. Hol'anyee Marshal wants it defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71791,
@@ -692,7 +683,7 @@ NS.RegisterNamedMob(38305, {
 -- === END: 38305 ===
 
 -- === ENTRY: 6554 ===
--- generated: 8a85ec2caf85
+-- generated: 6c698bfcda06
 NS.RegisterNamedMob(6554, {
     name = "Gorishi Stinger",
     subtitle = "Silithid wasp",
@@ -706,7 +697,6 @@ NS.RegisterNamedMob(6554, {
         { "Status", "Killable" },
     },
     summary = [=[Gorishi Stingers are silithid wasps found at the Slithering Scar in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8137,
@@ -798,7 +788,7 @@ NS.RegisterNamedMob("diemetradon_hatchling", {
 -- === END: diemetradon_hatchling ===
 
 -- === ENTRY: 9164 ===
--- generated: b028c7821a3c
+-- generated: 40c3deba568a
 NS.RegisterNamedMob(9164, {
     name = "Elder Diemetradon",
     subtitle = "Diemetradon",
@@ -812,7 +802,6 @@ NS.RegisterNamedMob(9164, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Diemetradons are diemetradons found in southwestern Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83367,
@@ -871,7 +860,7 @@ NS.RegisterNamedMob(9498, {
 -- === END: 9498 ===
 
 -- === ENTRY: 6555 ===
--- generated: 9dbf8e7f5384
+-- generated: 20e91d8d7c92
 NS.RegisterNamedMob(6555, {
     name = "Gorishi Tunneler",
     subtitle = "Silithid scarab",
@@ -885,7 +874,6 @@ NS.RegisterNamedMob(6555, {
         { "Status", "Killable" },
     },
     summary = [=[Gorishi Tunnelers are silithid scarabs found at the Slithering Scar in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8137,
@@ -913,7 +901,7 @@ NS.RegisterNamedMob(6555, {
 -- === END: 6555 ===
 
 -- === ENTRY: 6552 ===
--- generated: 3b665b528887
+-- generated: 6aa6deb54caf
 NS.RegisterNamedMob(6552, {
     name = "Gorishi Worker",
     subtitle = "Silithid worker",
@@ -927,7 +915,6 @@ NS.RegisterNamedMob(6552, {
         { "Status", "Killable" },
     },
     summary = [=[Gorishi Workers are silithid workers found at the Slithering Scar in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8137,
@@ -948,7 +935,7 @@ NS.RegisterNamedMob(6552, {
 -- === END: 6552 ===
 
 -- === ENTRY: 6583 ===
--- generated: dde420584373
+-- generated: 0e438e8594b3
 NS.RegisterNamedMob(6583, {
     name = "Gruff",
     subtitle = "Stegodon",
@@ -962,7 +949,6 @@ NS.RegisterNamedMob(6583, {
         { "Status", "Killable" },
     },
     summary = [=[Gruff is a rare stegodon found at Terror Run in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15549,
@@ -997,7 +983,7 @@ NS.RegisterNamedMob(6583, {
 -- === END: 6583 ===
 
 -- === ENTRY: 6551 ===
--- generated: fcb51f695d74
+-- generated: 3b24979f7003
 NS.RegisterNamedMob(6551, {
     name = "Gorishi Wasp",
     subtitle = "Silithid wasp",
@@ -1011,7 +997,6 @@ NS.RegisterNamedMob(6551, {
         { "Status", "Killable" },
     },
     summary = [=[Gorishi Wasps are silithid wasps found at the Slithering Scar in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1062,7 +1047,7 @@ NS.RegisterNamedMob(9165, {
 -- === END: 9165 ===
 
 -- === ENTRY: 9496 ===
--- generated: bec2ea9eca1a
+-- generated: 439eedd5e35e
 NS.RegisterNamedMob(9496, {
     name = "Gorishi Egg",
     subtitle = "Egg",
@@ -1077,7 +1062,6 @@ NS.RegisterNamedMob(9496, {
     summary = [=[
         Gorishi Eggs can be found at the Slithering Scar in Un'Goro Crater. It is being layed by Clutchmother Zavas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14206,
@@ -1091,7 +1075,7 @@ NS.RegisterNamedMob(9496, {
 -- === END: 9496 ===
 
 -- === ENTRY: 38307 ===
--- generated: ed861b394cef
+-- generated: ce1f55ee893f
 NS.RegisterNamedMob(38307, {
     name = "Gormashh",
     subtitle = "Tar beast",
@@ -1105,7 +1089,6 @@ NS.RegisterNamedMob(38307, {
         { "Status", "Killable" },
     },
     summary = [=[Gormashh is a tar beast located at the Lakkari Tar Pits in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14797,
@@ -1133,7 +1116,7 @@ NS.RegisterNamedMob(38307, {
 -- === END: 38307 ===
 
 -- === ENTRY: 9167 ===
--- generated: ce5b4febfb33
+-- generated: 1a0705839c2e
 NS.RegisterNamedMob(9167, {
     name = "Frenzied Pterrordax",
     subtitle = "Pterrordax",
@@ -1149,7 +1132,6 @@ NS.RegisterNamedMob(9167, {
     summary = [=[
         Frenzied Pterrordax are pterrordax found in the western part of Un'Goro Crater. They are hunted for their Webbed Pterrordax Scales, and Spraggle Frock has put up a bounty on them because they have become a nuisance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7399,
@@ -1170,7 +1152,7 @@ NS.RegisterNamedMob(9167, {
 -- === END: 9167 ===
 
 -- === ENTRY: 6506 ===
--- generated: 31f7b096386c
+-- generated: 1ee87aec414d
 NS.RegisterNamedMob(6506, {
     name = "Ravasaur Runner",
     subtitle = "Ravasaur",
@@ -1184,7 +1166,6 @@ NS.RegisterNamedMob(6506, {
         { "Status", "Killable" },
     },
     summary = [=[Ravasaur Runners are ravasaurs found in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83366,
@@ -1232,7 +1213,7 @@ NS.RegisterNamedMob(119041, {
 -- === END: 119041 ===
 
 -- === ENTRY: 6507 ===
--- generated: 5ebe0a6c3c61
+-- generated: 4a9baf948d27
 NS.RegisterNamedMob(6507, {
     name = "Ravasaur Hunter",
     subtitle = "Ravasaur",
@@ -1246,7 +1227,6 @@ NS.RegisterNamedMob(6507, {
         { "Status", "Killable" },
     },
     summary = [=[Ravasaur Hunters are ravasaurs found in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -1273,7 +1253,7 @@ NS.RegisterNamedMob(6507, {
 -- === END: 6507 ===
 
 -- === ENTRY: 6581 ===
--- generated: 737a11bc1169
+-- generated: 38e2b08b2a5a
 NS.RegisterNamedMob(6581, {
     name = "Ravasaur Matriarch",
     subtitle = "Ravasaur",
@@ -1286,7 +1266,6 @@ NS.RegisterNamedMob(6581, {
         { "Location", "Un'Goro Crater" },
     },
     summary = [=[Ravasaur Matriarch is a rare raptor found in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -1310,7 +1289,7 @@ NS.RegisterNamedMob(6581, {
 -- === END: 6581 ===
 
 -- === ENTRY: 6557 ===
--- generated: bde785d87965
+-- generated: ce6cd0622018
 NS.RegisterNamedMob(6557, {
     name = "Primal Ooze",
     subtitle = "Ooze",
@@ -1326,7 +1305,6 @@ NS.RegisterNamedMob(6557, {
     summary = [=[
         Primal Oozes are oozes found throughout Un'Goro Crater. Using Encased Corrupt Ooze will transform them into a Gargantuan Ooze.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14146,
@@ -1372,7 +1350,7 @@ NS.RegisterNamedMob(118929, {
 -- === END: 118929 ===
 
 -- === ENTRY: 9684 ===
--- generated: 1baf21f3267f
+-- generated: 1e7550285d5a
 NS.RegisterNamedMob(9684, {
     name = "Lar'korwi",
     subtitle = "Ravasaur",
@@ -1390,7 +1368,6 @@ NS.RegisterNamedMob(9684, {
 
         Torwa Pathfinder wants Lar'korwi's head.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -1421,7 +1398,7 @@ NS.RegisterNamedMob(9684, {
 -- === END: 9684 ===
 
 -- === ENTRY: 6505 ===
--- generated: a707e89d628c
+-- generated: 9de729984fc4
 NS.RegisterNamedMob(6505, {
     name = "Ravasaur",
     subtitle = "Ravasaur",
@@ -1435,7 +1412,6 @@ NS.RegisterNamedMob(6505, {
         { "Status", "Killable" },
     },
     summary = [=[Ravasaurs are ravasaurs found in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -1535,7 +1511,7 @@ NS.RegisterNamedMob(9166, {
 -- === END: 9166 ===
 
 -- === ENTRY: 6502 ===
--- generated: 681c190e7d17
+-- generated: af4214d8ec53
 NS.RegisterNamedMob(6502, {
     name = "Plated Stegodon",
     subtitle = "Stegodon",
@@ -1548,7 +1524,6 @@ NS.RegisterNamedMob(6502, {
         { "Location", "Terror Run, Un'Goro Crater" },
     },
     summary = [=[Plated Stegodon are stegodon found at Terror Run in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Head Smash",
@@ -1570,7 +1545,7 @@ NS.RegisterNamedMob(6502, {
 -- === END: 6502 ===
 
 -- === ENTRY: 6556 ===
--- generated: ac27c67e9e74
+-- generated: 642cfd23c176
 NS.RegisterNamedMob(6556, {
     name = "Muculent Ooze",
     subtitle = "Ooze",
@@ -1584,7 +1559,6 @@ NS.RegisterNamedMob(6556, {
         { "Status", "Killable" },
     },
     summary = [=[Muculent Oozes are oozes found in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14130,
@@ -1669,7 +1643,7 @@ NS.RegisterNamedMob(6499, {
 -- === END: 6499 ===
 
 -- === ENTRY: 118812 ===
--- generated: 0650251a19d5
+-- generated: 8bc558c69bfe
 NS.RegisterNamedMob(118812, {
     name = "Murloc (Un'Goro Crater)",
     subtitle = "Murloc",
@@ -1683,7 +1657,6 @@ NS.RegisterNamedMob(118812, {
         { "Status", "Killable" },
     },
     summary = [=[Murlocs are murlocs located in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235857,
@@ -1723,7 +1696,7 @@ NS.RegisterNamedMob(38213, {
 -- === END: 38213 ===
 
 -- === ENTRY: 6520 ===
--- generated: 273a1ae193a3
+-- generated: 6103ba3a4ac7
 NS.RegisterNamedMob(6520, {
     name = "Scorching Elemental",
     subtitle = "Fire elemental",
@@ -1739,7 +1712,6 @@ NS.RegisterNamedMob(6520, {
     summary = [=[
         Scorching Elementals are fire elementals which can be found in Un'Goro Crater. They share spawn points with the Living Blazes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13878,
@@ -1786,7 +1758,7 @@ NS.RegisterNamedMob(118274, {
 -- === END: 118274 ===
 
 -- === ENTRY: 6503 ===
--- generated: 2b44fc29b840
+-- generated: 84af645b7d4f
 NS.RegisterNamedMob(6503, {
     name = "Spiked Stegodon",
     subtitle = "Stegodon",
@@ -1800,7 +1772,6 @@ NS.RegisterNamedMob(6503, {
         { "Status", "Killable" },
     },
     summary = [=[Spiked Stegodon are stegodons found at Terror Run in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14102,
@@ -1828,7 +1799,7 @@ NS.RegisterNamedMob(6503, {
 -- === END: 6503 ===
 
 -- === ENTRY: 6501 ===
--- generated: aa64d31870fd
+-- generated: 42720ba87bdb
 NS.RegisterNamedMob(6501, {
     name = "Stegodon",
     subtitle = "Stegodon",
@@ -1841,7 +1812,6 @@ NS.RegisterNamedMob(6501, {
         { "Location", "Terror Run, Un'Goro Crater" },
     },
     summary = [=[Stegodon can be found at Terror Run in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15652,
@@ -1868,7 +1838,7 @@ NS.RegisterNamedMob(6501, {
 -- === END: 6501 ===
 
 -- === ENTRY: 6560 ===
--- generated: f7aa6cf5e725
+-- generated: 1d0853c9c755
 NS.RegisterNamedMob(6560, {
     name = "Stone Guardian",
     subtitle = "Stone golem",
@@ -1884,7 +1854,6 @@ NS.RegisterNamedMob(6560, {
     summary = [=[
         Stone Guardians are golems found in Un'Goro Crater. They once patrolled the river running across the center of the crater. During the Cataclysm, the Stone Guardians invaded Marshal's Refuge and established themselves there, killing Dadanga in the process.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83368,
@@ -1920,7 +1889,7 @@ NS.RegisterNamedMob(6560, {
 -- === END: 6560 ===
 
 -- === ENTRY: 6517 ===
--- generated: 4522426bcf40
+-- generated: 73f04944d92d
 NS.RegisterNamedMob(6517, {
     name = "Tar Beast",
     subtitle = "Tar beast",
@@ -1934,7 +1903,6 @@ NS.RegisterNamedMob(6517, {
         { "Status", "Killable" },
     },
     summary = [=[Tar Beasts are tar beasts found at the Lakkari Tar Pits in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14797,
@@ -1988,7 +1956,7 @@ NS.RegisterNamedMob(118277, {
 -- === END: 118277 ===
 
 -- === ENTRY: 6504 ===
--- generated: df0769138a63
+-- generated: 53d2ca558f00
 NS.RegisterNamedMob(6504, {
     name = "Thunderstomp Stegodon",
     subtitle = "Stegodon",
@@ -2002,7 +1970,6 @@ NS.RegisterNamedMob(6504, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderstomp Stegodons are stegodons found at Terror Run in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15652,
@@ -2057,7 +2024,7 @@ NS.RegisterNamedMob(118989, {
 -- === END: 118989 ===
 
 -- === ENTRY: 6500 ===
--- generated: 533a8086031a
+-- generated: 6d19b84a5fbc
 NS.RegisterNamedMob(6500, {
     name = "Tyrant Devilsaur",
     subtitle = "Devilsaur",
@@ -2071,7 +2038,6 @@ NS.RegisterNamedMob(6500, {
         { "Status", "Killable" },
     },
     summary = [=[Tyrant Devilsaurs are devilsaurs found throughout the Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14100,
@@ -2116,7 +2082,7 @@ NS.RegisterNamedMob(119042, {
 -- === END: 119042 ===
 
 -- === ENTRY: 38254 ===
--- generated: f5c0be51be6c
+-- generated: 9158d37927b4
 NS.RegisterNamedMob(38254, {
     name = "Steaming Fury",
     subtitle = "Steam elemental",
@@ -2130,7 +2096,6 @@ NS.RegisterNamedMob(38254, {
         { "Status", "Killable" },
     },
     summary = [=[Steaming Furies are steam elementals located in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Steam Vent",
@@ -2193,7 +2158,7 @@ NS.RegisterNamedMob(118269, {
 -- === END: 118269 ===
 
 -- === ENTRY: 6508 ===
--- generated: 150f1dceea9c
+-- generated: a11efa24751d
 NS.RegisterNamedMob(6508, {
     name = "Venomhide Ravasaur",
     subtitle = "Ravasaur",
@@ -2212,7 +2177,6 @@ NS.RegisterNamedMob(6508, {
         Striking this mob or being hit by its ability has a chance to imbue the player's weapon with poison. When the poison imbue procs, it has the following effect:
         Venomhide Poison: Target takes (25% of Spell power) nature damage every 3 seconds. 12 sec duration.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14792,
@@ -2237,7 +2201,7 @@ NS.RegisterNamedMob(6508, {
 -- === END: 6508 ===
 
 -- === ENTRY: 6582 ===
--- generated: d48ad549e5d0
+-- generated: 64d203572f94
 NS.RegisterNamedMob(6582, {
     name = "Clutchmother Zavas",
     subtitle = "Silithid reaver",
@@ -2253,7 +2217,6 @@ NS.RegisterNamedMob(6582, {
     summary = [=[
         Clutchmother Zavas is a rare silithid reaver found in the Gorishi hive in the Slithering Scar in Un'Goro Crater. She looks identical to Gorishi Reavers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -2284,7 +2247,7 @@ NS.RegisterNamedMob(6582, {
 -- === END: 6582 ===
 
 -- === ENTRY: 6585 ===
--- generated: 2527766fde9c
+-- generated: 5efc6662f806
 NS.RegisterNamedMob(6585, {
     name = "Uhk'loc",
     subtitle = "Gorilla",
@@ -2300,7 +2263,6 @@ NS.RegisterNamedMob(6585, {
     summary = [=[
         Uhk'loc is a rare gorilla found in Fungal Rock in Un'Goro Crater. Uhk'loc is the only gorilla of its color that can be tamed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9128,
@@ -2328,7 +2290,7 @@ NS.RegisterNamedMob(6585, {
 -- === END: 6585 ===
 
 -- === ENTRY: 6514 ===
--- generated: 463d6340dda5
+-- generated: 162e9ccdb722
 NS.RegisterNamedMob(6514, {
     name = "Un'Goro Gorilla",
     subtitle = "Gorilla",
@@ -2344,7 +2306,6 @@ NS.RegisterNamedMob(6514, {
     summary = [=[
         Un'Goro Gorillas are gorillas native to Un'Goro Crater, they are found at Fungal Rock. They call for help when their health drops under 25%, so it advised to pull them away from other gorillas in the vicinity.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83012,
@@ -2372,7 +2333,7 @@ NS.RegisterNamedMob(6514, {
 -- === END: 6514 ===
 
 -- === ENTRY: 9622 ===
--- generated: 71b332848712
+-- generated: 37275761c962
 NS.RegisterNamedMob(9622, {
     name = "U'cha",
     subtitle = "Gorilla",
@@ -2391,7 +2352,6 @@ NS.RegisterNamedMob(9622, {
 
         U'cha is a named gorilla found in Fungal Rock in Un'Goro Crater. Torwa Pathfinder wants U'cha's pelt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54477,
@@ -2438,7 +2398,7 @@ NS.RegisterNamedMob(9622, {
 -- === END: 9622 ===
 
 -- === ENTRY: 9162 ===
--- generated: 4e6a9cbde093
+-- generated: a04cdc35c709
 NS.RegisterNamedMob(9162, {
     name = "Young Diemetradon",
     subtitle = "Diemetradon",
@@ -2452,7 +2412,6 @@ NS.RegisterNamedMob(9162, {
         { "Status", "Killable" },
     },
     summary = [=[Young Diemetradon can be found in Un'Goro Crater.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83367,
@@ -2487,7 +2446,7 @@ NS.RegisterNamedMob(9162, {
 -- === END: 9162 ===
 
 -- === ENTRY: 6513 ===
--- generated: 48529d52b813
+-- generated: cfe3785604ef
 NS.RegisterNamedMob(6513, {
     name = "Un'Goro Stomper",
     subtitle = "Gorilla",
@@ -2503,7 +2462,6 @@ NS.RegisterNamedMob(6513, {
     summary = [=[
         Un'Goro Stompers are gorillas native to Un'Goro Crater, they are found at Fungal Rock. They get angry when their health drops under 50%, increasing their attack speed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83378,
@@ -2559,7 +2517,7 @@ NS.RegisterNamedMob(118990, {
 -- === END: 118990 ===
 
 -- === ENTRY: 6516 ===
--- generated: a7a4ba03b0b8
+-- generated: 1087d9f3fdf1
 NS.RegisterNamedMob(6516, {
     name = "Un'Goro Thunderer",
     subtitle = "Gorilla",
@@ -2573,7 +2531,6 @@ NS.RegisterNamedMob(6516, {
         { "Status", "Killable" },
     },
     summary = [=[Un'Goro Thunderers are gorillas native to Un'Goro Crater, they are found at Fungal Rock.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12553,

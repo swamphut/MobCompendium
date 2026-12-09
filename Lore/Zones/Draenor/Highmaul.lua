@@ -168,7 +168,7 @@ NS.RegisterNamedMob(77404, {
 -- === END: 77404 ===
 
 -- === ENTRY: 86326 ===
--- generated: 1f28ea92735e
+-- generated: ad4c1be92da0
 NS.RegisterNamedMob(86326, {
     name = "Breaker Ritualist (Frost)",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -183,7 +183,6 @@ NS.RegisterNamedMob(86326, {
         { "Status", "Killable" },
     },
     summary = [=[Breaker Ritualists are ogres located in Chamber of Nullification in Highmaul assisting Ko'ragh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174404,
@@ -199,7 +198,7 @@ NS.RegisterNamedMob(86326, {
 -- === END: 86326 ===
 
 -- === ENTRY: 86329 ===
--- generated: 5296be7dd08e
+-- generated: 28d69b13354b
 NS.RegisterNamedMob(86329, {
     name = "Breaker Ritualist (Fire)",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -214,7 +213,6 @@ NS.RegisterNamedMob(86329, {
         { "Status", "Killable" },
     },
     summary = [=[Breaker Ritualists are ogres located in Chamber of Nullification in Highmaul assisting Ko'ragh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173763,
@@ -230,7 +228,7 @@ NS.RegisterNamedMob(86329, {
 -- === END: 86329 ===
 
 -- === ENTRY: 81270 ===
--- generated: 7301331d9795
+-- generated: 5014724d2589
 NS.RegisterNamedMob(81270, {
     name = "Gorian Guardsman",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -245,7 +243,6 @@ NS.RegisterNamedMob(81270, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Guardsmen are ogres located in the Path of Victors in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166767,
@@ -271,7 +268,7 @@ NS.RegisterNamedMob(81270, {
 -- === END: 81270 ===
 
 -- === ENTRY: 78491 ===
--- generated: ed6e2c03b36f
+-- generated: 4c32b667757c
 NS.RegisterNamedMob(78491, {
     name = "Brackenspore",
     subtitle = "Fungal giant",
@@ -285,7 +282,6 @@ NS.RegisterNamedMob(78491, {
         { "Status", "Killable" },
     },
     summary = [=[Brackenspore is the fourth boss of Highmaul in alternate Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Creeping Moss (LFR, Normal and Heroic)",
@@ -699,7 +695,7 @@ NS.RegisterNamedMob(78714, {
 -- === END: 78714 ===
 
 -- === ENTRY: 81224 ===
--- generated: 31293a1d9adb
+-- generated: 237445de0b2c
 NS.RegisterNamedMob(81224, {
     name = "Bladespire Sorcerer",
     subtitle = "Ogre · alternate Bladespire clan, alternate Gorian Empire",
@@ -717,7 +713,6 @@ NS.RegisterNamedMob(81224, {
     summary = [=[
         Bladespire Sorcerers are ogre spellcasters summoned during the Vul'gor fight at the Coliseum in Highmaul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162351,
@@ -743,7 +738,7 @@ NS.RegisterNamedMob(81224, {
 -- === END: 81224 ===
 
 -- === ENTRY: gorian_enforcer ===
--- generated: 3fd50c9087c0
+-- generated: 9890fadf4d48
 NS.RegisterNamedMob("gorian_enforcer", {
     name = "Gorian Enforcer",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -758,7 +753,6 @@ NS.RegisterNamedMob("gorian_enforcer", {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Enforcers are ogres located in the Market District in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175665,
@@ -772,7 +766,7 @@ NS.RegisterNamedMob("gorian_enforcer", {
 -- === END: gorian_enforcer ===
 
 -- === ENTRY: 79092 ===
--- generated: 192011a6f525
+-- generated: 0f74274d64f3
 NS.RegisterNamedMob(79092, {
     name = "Fungal Flesh-Eater",
     subtitle = "Fungal giant",
@@ -787,7 +781,6 @@ NS.RegisterNamedMob(79092, {
         { "Status", "Killable" },
     },
     summary = [=[Fungal Flesh-Eaters are fungal giants summoned by Brackenspore in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165494,
@@ -815,7 +808,7 @@ NS.RegisterNamedMob(79092, {
 -- === END: 79092 ===
 
 -- === ENTRY: 81810 ===
--- generated: f0c62f095b0f
+-- generated: e6c7efab5de0
 NS.RegisterNamedMob(81810, {
     name = "Councilor Daglat",
     subtitle = "Ogre · Gorian War Council, alternate Gorian Empire",
@@ -830,7 +823,6 @@ NS.RegisterNamedMob(81810, {
         { "Status", "Killable" },
     },
     summary = [=[Councilor Daglat is an ogre located at the Throne of the Imperator in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174541,
@@ -846,7 +838,7 @@ NS.RegisterNamedMob(81810, {
 -- === END: 81810 ===
 
 -- === ENTRY: 78549 ===
--- generated: cd9c08e1f097
+-- generated: 1b9f68c77feb
 NS.RegisterNamedMob(78549, {
     name = "Gorian Reaver",
     subtitle = "Ogre · King's Guard, alternate Gorian Empire",
@@ -861,7 +853,6 @@ NS.RegisterNamedMob(78549, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Reavers are ogres located in the Throne of the Imperator in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158553,
@@ -891,7 +882,7 @@ NS.RegisterNamedMob(78549, {
 -- === END: 78549 ===
 
 -- === ENTRY: chogall_alternate_universe ===
--- generated: ef6852991de3
+-- generated: a2b5fb64e961
 NS.RegisterNamedMob("chogall_alternate_universe", {
     name = "Cho'gall (alternate universe)",
     subtitle = "Ogre mage · The Pale",
@@ -908,7 +899,6 @@ NS.RegisterNamedMob("chogall_alternate_universe", {
     summary = [=[
         Cho'gall was a two-headed ogre. He seemed to have betrayed the alternate Gorian Empire in order to further his own power and later becomes a servant of alternate Gul'dan and a member of the alternate Shadow Council. He ultimately betrayed them as well, after gaining knowledge and power from the naaru, alternate K'ure, and subjugated the Pale in the process in order to lay siege to Highmaul and claim the ancient stones wielded by alternate Imperator Mar'gok.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165059,
@@ -964,7 +954,7 @@ NS.RegisterNamedMob("chogall_alternate_universe", {
 -- === END: chogall_alternate_universe ===
 
 -- === ENTRY: 86330 ===
--- generated: 6ff0cba44715
+-- generated: b0eee082af45
 NS.RegisterNamedMob(86330, {
     name = "Breaker Ritualist (Fel)",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -979,7 +969,6 @@ NS.RegisterNamedMob(86330, {
         { "Status", "Killable" },
     },
     summary = [=[Breaker Ritualists are ogres located in Chamber of Nullification in Highmaul assisting Ko'ragh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Blast",
@@ -996,7 +985,7 @@ NS.RegisterNamedMob(86330, {
 -- === END: 86330 ===
 
 -- === ENTRY: 86256 ===
--- generated: d44bb0d98102
+-- generated: 351c2c9225f1
 NS.RegisterNamedMob(86256, {
     name = "Gorian High Sorcerer",
     subtitle = "Ogre · King's Guard, alternate Gorian Empire",
@@ -1011,7 +1000,6 @@ NS.RegisterNamedMob(86256, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian High Sorcerers are ogres located at the Throne of the Imperator in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174442,
@@ -1059,7 +1047,7 @@ NS.RegisterNamedMob(89141, {
 -- === END: 89141 ===
 
 -- === ENTRY: 78954 ===
--- generated: f616298c881d
+-- generated: 814afe510c40
 NS.RegisterNamedMob(78954, {
     name = "Drunken Bileslinger",
     subtitle = "alternate Gorian Empire",
@@ -1074,7 +1062,6 @@ NS.RegisterNamedMob(78954, {
     summary = [=[
         Drunken Bileslingers are ogres found in the stands of the Coliseum during the Kargath Bladefist encounter in Highmaul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163408,
@@ -1100,7 +1087,7 @@ NS.RegisterNamedMob(78954, {
 -- === END: 78954 ===
 
 -- === ENTRY: 77809 ===
--- generated: 48cbcb8f4dcf
+-- generated: 50e1a0d4d315
 NS.RegisterNamedMob(77809, {
     name = "Arcane Aberration (Highmaul)",
     subtitle = "Arcane elemental",
@@ -1116,7 +1103,6 @@ NS.RegisterNamedMob(77809, {
     summary = [=[
         Arcane Aberrations are arcane elementals that are spawned during the Imperator Mar'gok encounter at the Throne of the Imperator in Highmaul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158703,
@@ -1132,7 +1118,7 @@ NS.RegisterNamedMob(77809, {
 -- === END: 77809 ===
 
 -- === ENTRY: 77879 ===
--- generated: 6be2b2c6b35b
+-- generated: 3f81540ba00a
 NS.RegisterNamedMob(77879, {
     name = "Displacing Arcane Aberration",
     subtitle = "Arcane elemental",
@@ -1148,7 +1134,6 @@ NS.RegisterNamedMob(77879, {
     summary = [=[
         Displacing Arcane Aberrations are arcane elementals that are spawned during the Imperator Mar'gok encounter at the Throne of the Imperator in Highmaul while the Rune of Displacement is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158703,
@@ -1169,7 +1154,7 @@ NS.RegisterNamedMob(77879, {
 -- === END: 77879 ===
 
 -- === ENTRY: 77878 ===
--- generated: c6b48d2fd639
+-- generated: bf07e73d9212
 NS.RegisterNamedMob(77878, {
     name = "Fortified Arcane Aberration",
     subtitle = "Arcane elemental",
@@ -1185,7 +1170,6 @@ NS.RegisterNamedMob(77878, {
     summary = [=[
         Fortified Arcane Aberrations are arcane elementals that are spawned during the Imperator Mar'gok encounter at the Throne of the Imperator in Highmaul while the Rune of Fortification is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158703,
@@ -1206,7 +1190,7 @@ NS.RegisterNamedMob(77878, {
 -- === END: 77878 ===
 
 -- === ENTRY: 87229 ===
--- generated: 44bfd150e24a
+-- generated: a2d6275b9151
 NS.RegisterNamedMob(87229, {
     name = "Iron Blood Mage",
     subtitle = "Orc · Iron Horde, alternate Shattered Hand clan",
@@ -1221,7 +1205,6 @@ NS.RegisterNamedMob(87229, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Blood Mages are orcs located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174574,
@@ -1254,7 +1237,7 @@ NS.RegisterNamedMob(87229, {
 -- === END: 87229 ===
 
 -- === ENTRY: 85225 ===
--- generated: 6ed4b842ca69
+-- generated: 9a7144a023fc
 NS.RegisterNamedMob(85225, {
     name = "Gorian Sorcerer",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -1274,7 +1257,6 @@ NS.RegisterNamedMob(85225, {
 
         They also appear in the alternate Nagrand version of Highmaul. Upon approach, they teleport the player away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175879,
@@ -1293,7 +1275,7 @@ NS.RegisterNamedMob(85225, {
 -- === END: 85225 ===
 
 -- === ENTRY: 86073 ===
--- generated: 7d09cbbe3ff9
+-- generated: 408a3e8bca22
 NS.RegisterNamedMob(86073, {
     name = "Lokk",
     subtitle = "Earth fury",
@@ -1307,7 +1289,6 @@ NS.RegisterNamedMob(86073, {
         { "Status", "Killable" },
     },
     summary = [=[Lokk is an earth fury located at the Market District in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172115,
@@ -1358,7 +1339,7 @@ NS.RegisterNamedMob(88874, {
 -- === END: 88874 ===
 
 -- === ENTRY: 82519 ===
--- generated: 8cce1fdfa621
+-- generated: 3609c1215234
 NS.RegisterNamedMob(82519, {
     name = "Highmaul Conscript",
     subtitle = "Ogre · alternate Highmaul clan, alternate Gorian Empire",
@@ -1373,7 +1354,6 @@ NS.RegisterNamedMob(82519, {
         { "Status", "Killable" },
     },
     summary = [=[Highmaul Conscripts are ogres located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166185,
@@ -1408,7 +1388,7 @@ NS.RegisterNamedMob(82519, {
 -- === END: 82519 ===
 
 -- === ENTRY: 81811 ===
--- generated: 7166be4ad63f
+-- generated: ec4dbcec0bae
 NS.RegisterNamedMob(81811, {
     name = "High Councilor Mal'gris",
     subtitle = "Ogre · Gorian War Council, alternate Gorian Empire",
@@ -1425,7 +1405,6 @@ NS.RegisterNamedMob(81811, {
     summary = [=[
         High Councilor Mal'gris is an ogre located at the Throne of the Imperator in Highmaul. He is the High Councilor of the Gorian War Council.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174976,
@@ -1450,7 +1429,7 @@ NS.RegisterNamedMob(81811, {
 -- === END: 81811 ===
 
 -- === ENTRY: 79015 ===
--- generated: 4e6f425954b2
+-- generated: eb410c8f5845
 NS.RegisterNamedMob(79015, {
     name = "Ko'ragh",
     subtitle = "Ogre · alternate Highmaul clan, alternate Gorian Empire, Iron Horde",
@@ -1465,7 +1444,6 @@ NS.RegisterNamedMob(79015, {
         { "Status", "Killable" },
     },
     summary = [=[Ko'ragh is the leader of the magic breakers and the sixth boss of Highmaul in alternate Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nullification Barrier",
@@ -1630,7 +1608,7 @@ NS.RegisterNamedMob(79015, {
 -- === END: 79015 ===
 
 -- === ENTRY: 81809 ===
--- generated: aeefc0da98d3
+-- generated: 7c9e603b127b
 NS.RegisterNamedMob(81809, {
     name = "Councilor Gorluk",
     subtitle = "Ogre · Gorian War Council, alternate Gorian Empire",
@@ -1645,7 +1623,6 @@ NS.RegisterNamedMob(81809, {
         { "Status", "Killable" },
     },
     summary = [=[Councilor Gorluk is an ogre located at the Throne of the Imperator in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174608,
@@ -1659,7 +1636,7 @@ NS.RegisterNamedMob(81809, {
 -- === END: 81809 ===
 
 -- === ENTRY: 81272 ===
--- generated: d3d84c80ae7b
+-- generated: 8232c70c5ae7
 NS.RegisterNamedMob(81272, {
     name = "Gorian Runemaster",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -1674,7 +1651,6 @@ NS.RegisterNamedMob(81272, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Runemasters are ogre runemasters located in the Path of Victors in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175636,
@@ -1702,7 +1678,7 @@ NS.RegisterNamedMob(81272, {
 -- === END: 81272 ===
 
 -- === ENTRY: 78121 ===
--- generated: d7faee2c802d
+-- generated: 8beaf7af44d8
 NS.RegisterNamedMob(78121, {
     name = "Gorian Warmage",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -1717,7 +1693,6 @@ NS.RegisterNamedMob(78121, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Warmages are ogres located in the Throne of the Imperator in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174126,
@@ -1757,7 +1732,7 @@ NS.RegisterNamedMob(78121, {
 -- === END: 78121 ===
 
 -- === ENTRY: 81808 ===
--- generated: f2a43ba72a50
+-- generated: 400cc437fcdb
 NS.RegisterNamedMob(81808, {
     name = "Councilor Magknor",
     subtitle = "Ogre · Gorian War Council, alternate Gorian Empire",
@@ -1772,7 +1747,6 @@ NS.RegisterNamedMob(81808, {
         { "Status", "Killable" },
     },
     summary = [=[Councilor Magknor is an ogre located at the Throne of the Imperator in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174558,
@@ -1788,7 +1762,7 @@ NS.RegisterNamedMob(81808, {
 -- === END: 81808 ===
 
 -- === ENTRY: 81806 ===
--- generated: 37fc231c081f
+-- generated: 764e44d567c2
 NS.RegisterNamedMob(81806, {
     name = "Gorian Royal Guardsman",
     subtitle = "Ogre · King's Guard, alternate Gorian Empire",
@@ -1803,7 +1777,6 @@ NS.RegisterNamedMob(81806, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Royal Guardsmen are ogres located in the Throne of the Imperator in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174446,
@@ -1817,7 +1790,7 @@ NS.RegisterNamedMob(81806, {
 -- === END: 81806 ===
 
 -- === ENTRY: 86609 ===
--- generated: 30e765902323
+-- generated: 5993e3091ed6
 NS.RegisterNamedMob(86609, {
     name = "Iron Warmaster",
     subtitle = "Orc · Iron Horde",
@@ -1832,7 +1805,6 @@ NS.RegisterNamedMob(86609, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Warmaster is an orc located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174475,
@@ -1860,7 +1832,7 @@ NS.RegisterNamedMob(86609, {
 -- === END: 86609 ===
 
 -- === ENTRY: 87910 ===
--- generated: 831744918c39
+-- generated: fdabc662e8b6
 NS.RegisterNamedMob(87910, {
     name = "Gorian Rune-Mender",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -1877,7 +1849,6 @@ NS.RegisterNamedMob(87910, {
     summary = [=[
         Gorian Rune-Menders are ogre spellcasters protecting the Imperator's Rise within the upper section of Highmaul. They primarily function as healers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175535,
@@ -1891,7 +1862,7 @@ NS.RegisterNamedMob(87910, {
 -- === END: 87910 ===
 
 -- === ENTRY: 86607 ===
--- generated: aab9b4a941a0
+-- generated: cd58ac92932e
 NS.RegisterNamedMob(86607, {
     name = "Iron Flame Technician",
     subtitle = "Orc · Iron Horde",
@@ -1906,7 +1877,6 @@ NS.RegisterNamedMob(86607, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Flame Technicians are orcs located in Gorian Strand in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174475,
@@ -1934,7 +1904,7 @@ NS.RegisterNamedMob(86607, {
 -- === END: 86607 ===
 
 -- === ENTRY: 78926 ===
--- generated: 3f2aaa2fbd90
+-- generated: d73219dad67b
 NS.RegisterNamedMob(78926, {
     name = "Iron Bomber",
     subtitle = "Orc",
@@ -1948,7 +1918,6 @@ NS.RegisterNamedMob(78926, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Bombers are orcs located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163408,
@@ -1967,7 +1936,7 @@ NS.RegisterNamedMob(78926, {
 -- === END: 78926 ===
 
 -- === ENTRY: 82532 ===
--- generated: 9a1e83504a18
+-- generated: 11ee3a9cfb0e
 NS.RegisterNamedMob(82532, {
     name = "Krush",
     subtitle = "Boar",
@@ -1981,7 +1950,6 @@ NS.RegisterNamedMob(82532, {
         { "Status", "Killable" },
     },
     summary = [=[Krush is a boar located in The Underbelly in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166226,
@@ -2002,7 +1970,7 @@ NS.RegisterNamedMob(82532, {
 -- === END: 82532 ===
 
 -- === ENTRY: 87619 ===
--- generated: cc6ae30e1e7b
+-- generated: 93ceb980e387
 NS.RegisterNamedMob(87619, {
     name = "Gorian Warden",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -2017,7 +1985,6 @@ NS.RegisterNamedMob(87619, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Wardens are ogres located in Imperator's Rise in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175270,
@@ -2038,7 +2005,7 @@ NS.RegisterNamedMob(87619, {
 -- === END: 87619 ===
 
 -- === ENTRY: 85246 ===
--- generated: ed6b8d3a0ff3
+-- generated: e220949cf5ff
 NS.RegisterNamedMob(85246, {
     name = "Greater Void Aberration",
     subtitle = "Named Creature",
@@ -2052,7 +2019,6 @@ NS.RegisterNamedMob(85246, {
     summary = [=[
         The Greater Void Aberration is a voidcaller found at the Market District in Highmaul. It is surrounded by Night-Twisted Ritualists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175589,
@@ -2092,7 +2058,7 @@ NS.RegisterNamedMob(80557, {
 -- === END: 80557 ===
 
 -- === ENTRY: 85241 ===
--- generated: 899e12319ac2
+-- generated: daab2c74c0e9
 NS.RegisterNamedMob(85241, {
     name = "Night-Twisted Brute",
     subtitle = "Dire orc",
@@ -2105,7 +2071,6 @@ NS.RegisterNamedMob(85241, {
         { "Location", "Highmaul" },
     },
     summary = [=[Night-Twisted Brutes are dire orcs located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Massive Attacks",
@@ -2122,7 +2087,7 @@ NS.RegisterNamedMob(85241, {
 -- === END: 85241 ===
 
 -- === ENTRY: 85245 ===
--- generated: a7bbe1fa1bac
+-- generated: bc928c79f525
 NS.RegisterNamedMob(85245, {
     name = "Night-Twisted Ritualist",
     subtitle = "Pale orc",
@@ -2135,7 +2100,6 @@ NS.RegisterNamedMob(85245, {
         { "Location", "Highmaul" },
     },
     summary = [=[Night-Twisted Ritualists are pale orcs located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Touch",
@@ -2387,7 +2351,7 @@ NS.RegisterNamedMob(77428, {
 -- === END: 77428 ===
 
 -- === ENTRY: 82733 ===
--- generated: 1aa814c00e1d
+-- generated: 5b01bf1f086a
 NS.RegisterNamedMob(82733, {
     name = "Night-Twisted Shadowsworn",
     subtitle = "Pale orc",
@@ -2400,7 +2364,6 @@ NS.RegisterNamedMob(82733, {
         { "Location", "Highmaul" },
     },
     summary = [=[Night-Twisted Shadowsworns are pale orcs located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chaos Blast",
@@ -2419,7 +2382,7 @@ NS.RegisterNamedMob(82733, {
 -- === END: 82733 ===
 
 -- === ENTRY: 86072 ===
--- generated: c9c623fc7d8c
+-- generated: 7092c4a4197a
 NS.RegisterNamedMob(86072, {
     name = "Oro",
     subtitle = "Earth fury",
@@ -2433,7 +2396,6 @@ NS.RegisterNamedMob(86072, {
         { "Status", "Killable" },
     },
     summary = [=[Oro is an earth fury located at the Market District in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172066,
@@ -2459,7 +2421,7 @@ NS.RegisterNamedMob(86072, {
 -- === END: 86072 ===
 
 -- === ENTRY: 82399 ===
--- generated: 701e7ebf3091
+-- generated: 7685b8de33d4
 NS.RegisterNamedMob(82399, {
     name = "Ogron Earthshaker",
     subtitle = "Ogron · alternate Gorian Empire",
@@ -2474,7 +2436,6 @@ NS.RegisterNamedMob(82399, {
         { "Status", "Killable" },
     },
     summary = [=[Ogron Earthshakers are ogron located in the Chamber of Nullification in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166175,
@@ -2523,7 +2484,7 @@ NS.RegisterNamedMob(87589, {
 -- === END: 87589 ===
 
 -- === ENTRY: 85240 ===
--- generated: 9b0b77189e2c
+-- generated: d168c8f09a5d
 NS.RegisterNamedMob(85240, {
     name = "Night-Twisted Soothsayer",
     subtitle = "Pale orc",
@@ -2536,7 +2497,6 @@ NS.RegisterNamedMob(85240, {
         { "Location", "Highmaul" },
     },
     summary = [=[Night-Twisted Soothsayers are pale orcs located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Bolt",
@@ -2555,7 +2515,7 @@ NS.RegisterNamedMob(85240, {
 -- === END: 85240 ===
 
 -- === ENTRY: 81779 ===
--- generated: 1f18cee391e8
+-- generated: aaaa2a21f179
 NS.RegisterNamedMob(81779, {
     name = "Ogron Mauler",
     subtitle = "Ogron · King's Guard, alternate Gorian Empire",
@@ -2572,7 +2532,6 @@ NS.RegisterNamedMob(81779, {
     summary = [=[
         Ogron Maulers are ogron that flank Guard Captain Thag at the Throne of the Imperator in Highmaul. They may be part of the King's Guard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174477,
@@ -2588,7 +2547,7 @@ NS.RegisterNamedMob(81779, {
 -- === END: 81779 ===
 
 -- === ENTRY: 82400 ===
--- generated: f2b7145ca4fd
+-- generated: 43b5260ac75b
 NS.RegisterNamedMob(82400, {
     name = "Ogron Brute",
     subtitle = "Ogron",
@@ -2602,7 +2561,6 @@ NS.RegisterNamedMob(82400, {
         { "Status", "Killable" },
     },
     summary = [=[Ogron Brutes are ogron located in the Chamber of Nullification in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166189,
@@ -2618,7 +2576,7 @@ NS.RegisterNamedMob(82400, {
 -- === END: 82400 ===
 
 -- === ENTRY: 81807 ===
--- generated: 322461560f90
+-- generated: 2d6af78aa574
 NS.RegisterNamedMob(81807, {
     name = "Councilor Nouk",
     subtitle = "Ogre · Gorian War Council, alternate Gorian Empire",
@@ -2633,7 +2591,6 @@ NS.RegisterNamedMob(81807, {
         { "Status", "Killable" },
     },
     summary = [=[Councilor Nouk is an ogre located at the Throne of the Imperator in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174939,
@@ -2691,7 +2648,7 @@ NS.RegisterNamedMob(86185, {
 -- === END: 86185 ===
 
 -- === ENTRY: 82698 ===
--- generated: ab23715b8b49
+-- generated: 7b5749b9a74f
 NS.RegisterNamedMob(82698, {
     name = "Night-Twisted Devout",
     subtitle = "Pale orc",
@@ -2704,7 +2661,6 @@ NS.RegisterNamedMob(82698, {
         { "Location", "Highmaul" },
     },
     summary = [=[Night-Twisted Devouts are pale orcs located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devour",
@@ -2723,7 +2679,7 @@ NS.RegisterNamedMob(82698, {
 -- === END: 82698 ===
 
 -- === ENTRY: 80822 ===
--- generated: 66ef601524e4
+-- generated: 8656d3cc69eb
 NS.RegisterNamedMob(80822, {
     name = "Night-Twisted Berserker",
     subtitle = "Dire orc · Iron Horde",
@@ -2739,7 +2695,6 @@ NS.RegisterNamedMob(80822, {
         { "Status", "Killable" },
     },
     summary = [=[Night-Twisted Berserkers are dire orcs located in the Market District in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163323,
@@ -2762,7 +2717,7 @@ NS.RegisterNamedMob(80822, {
 -- === END: 80822 ===
 
 -- === ENTRY: 80679 ===
--- generated: 3dd3ca45911e
+-- generated: 7fe902e7dc97
 NS.RegisterNamedMob(80679, {
     name = "Night-Twisted Cadaver",
     subtitle = "Named Creature",
@@ -2777,7 +2732,6 @@ NS.RegisterNamedMob(80679, {
     summary = [=[
         Night-Twisted Cadavers are pale orcs that spawn during The Butcher encounter at the Underbelly in Highmaul on Mythic difficulty. They will walk towards The Butcher, and will explode upon either reaching him or walking near a player, leaving behind a pool of Pale Vitriol for the rest of the encounter. They also spawn upon approaching The Butcher for the first time in a run, and they will quickly be killed by him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163051,
@@ -2800,7 +2754,7 @@ NS.RegisterNamedMob(80679, {
 -- === END: 80679 ===
 
 -- === ENTRY: 80599 ===
--- generated: 9dded336d45c
+-- generated: 9e94b847e544
 NS.RegisterNamedMob(80599, {
     name = "Night-Twisted Earthwarper",
     subtitle = "Named Creature",
@@ -2814,7 +2768,6 @@ NS.RegisterNamedMob(80599, {
     summary = [=[
         Night-Twisted Earthwarpers are pale orcs that spawn during the Tectus encounter at the Market District in Highmaul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162968,
@@ -2852,7 +2805,7 @@ NS.RegisterNamedMob(80599, {
 -- === END: 80599 ===
 
 -- === ENTRY: 79082 ===
--- generated: adf58691ae44
+-- generated: 601ba0b3ea4e
 NS.RegisterNamedMob(79082, {
     name = "Mind Fungus",
     subtitle = "Named Creature",
@@ -2867,7 +2820,6 @@ NS.RegisterNamedMob(79082, {
     summary = [=[
         Mind Fungi are mushrooms that spawn during the Brackenspore encounter at the Gorian Strand in Highmaul. They also appear upon approaching Brackenspore for the first time in a run when it is fighting Iron Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163138,
@@ -2888,7 +2840,7 @@ NS.RegisterNamedMob(79082, {
 -- === END: 79082 ===
 
 -- === ENTRY: 78641 ===
--- generated: d5b9ec8aa262
+-- generated: 6100aa25a549
 NS.RegisterNamedMob(78641, {
     name = "Night-Twisted Faithful",
     subtitle = "Named Creature",
@@ -2902,7 +2854,6 @@ NS.RegisterNamedMob(78641, {
     summary = [=[
         Night-Twisted Faithful are pale orcs that are spawned by alternate Cho'gall during the last phase of the Imperator Mar'gok encounter at the Throne of the Imperator in Highmaul on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178586,
@@ -2923,7 +2874,7 @@ NS.RegisterNamedMob(78641, {
 -- === END: 78641 ===
 
 -- === ENTRY: 86290 ===
--- generated: 416d74d4ed81
+-- generated: a2778704e50f
 NS.RegisterNamedMob(86290, {
     name = "Underbelly Vagrant",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -2938,7 +2889,6 @@ NS.RegisterNamedMob(86290, {
         { "Status", "Killable" },
     },
     summary = [=[Underbelly Vagrants are homeless ogres in the Underbelly in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175673,
@@ -2957,7 +2907,7 @@ NS.RegisterNamedMob(86290, {
 -- === END: 86290 ===
 
 -- === ENTRY: 81269 ===
--- generated: e5dd232bcbbc
+-- generated: 3a32b3ab0c89
 NS.RegisterNamedMob(81269, {
     name = "Warden Thul'tok",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -2972,7 +2922,6 @@ NS.RegisterNamedMob(81269, {
         { "Status", "Killable" },
     },
     summary = [=[Warden Thul'tok is an ogre located at the Imperator's Rise in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175056,
@@ -2995,7 +2944,7 @@ NS.RegisterNamedMob(81269, {
 -- === END: 81269 ===
 
 -- === ENTRY: 78238 ===
--- generated: aebc0f055444
+-- generated: 9877b46d4f80
 NS.RegisterNamedMob(78238, {
     name = "Twin Ogron",
     subtitle = "Ogron",
@@ -3009,7 +2958,6 @@ NS.RegisterNamedMob(78238, {
         { "Status", "Killable" },
     },
     summary = [=[The Twin Ogron, Pol and Phemos, are the fifth boss of Highmaul in alternate Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Warming Up",
@@ -3203,7 +3151,7 @@ NS.RegisterNamedMob(78238, {
 -- === END: 78238 ===
 
 -- === ENTRY: 82534 ===
--- generated: aaecb851d486
+-- generated: 64e6cf36c842
 NS.RegisterNamedMob(82534, {
     name = "Spike (Highmaul)",
     subtitle = "Boar",
@@ -3217,7 +3165,6 @@ NS.RegisterNamedMob(82534, {
         { "Status", "Killable" },
     },
     summary = [=[Spike is a boar located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166226,
@@ -3458,7 +3405,7 @@ NS.RegisterNamedMob(78948, {
 -- === END: 78948 ===
 
 -- === ENTRY: 80051 ===
--- generated: 74075e04d0d6
+-- generated: 9a0b9fc2aa41
 NS.RegisterNamedMob(80051, {
     name = "Smoldering Stoneguard",
     subtitle = "Unbound earth elemental",
@@ -3472,7 +3419,6 @@ NS.RegisterNamedMob(80051, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldering Stoneguards are unbound earth elementals summoned by Vul'gor in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161703,
@@ -3486,7 +3432,7 @@ NS.RegisterNamedMob(80051, {
 -- === END: 80051 ===
 
 -- === ENTRY: 81780 ===
--- generated: 765eaf148dc9
+-- generated: f18d4fa44237
 NS.RegisterNamedMob(81780, {
     name = "Guard Captain Thag",
     subtitle = "Ogre · King's Guard, alternate Gorian Empire",
@@ -3503,7 +3449,6 @@ NS.RegisterNamedMob(81780, {
     summary = [=[
         Guard Captain Thag is the ogre captain of the King's Guard, located at the Throne of the Imperator in Highmaul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174495,
@@ -3522,7 +3467,7 @@ NS.RegisterNamedMob(81780, {
 -- === END: 81780 ===
 
 -- === ENTRY: 79296 ===
--- generated: bc0baca13957
+-- generated: 7a4dcd90c71b
 NS.RegisterNamedMob(79296, {
     name = "Ravenous Bloodmaw",
     subtitle = "Tiger",
@@ -3537,7 +3482,6 @@ NS.RegisterNamedMob(79296, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Bloodmaws are tigers located in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181113,
@@ -3561,7 +3505,7 @@ NS.RegisterNamedMob(79296, {
 -- === END: 79296 ===
 
 -- === ENTRY: 86071 ===
--- generated: cb47306545f8
+-- generated: 0e3c7a082e3e
 NS.RegisterNamedMob(86071, {
     name = "Rokkaa",
     subtitle = "Earth fury",
@@ -3575,7 +3519,6 @@ NS.RegisterNamedMob(86071, {
         { "Status", "Killable" },
     },
     summary = [=[Rokkaa is an earth fury located at the Market District in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172115,
@@ -3603,7 +3546,7 @@ NS.RegisterNamedMob(86071, {
 -- === END: 86071 ===
 
 -- === ENTRY: 82237 ===
--- generated: 6dd8a913e829
+-- generated: b10d1b460572
 NS.RegisterNamedMob(82237, {
     name = "Vul'gor",
     subtitle = "Saberon · alternate Gorian Empire",
@@ -3621,7 +3564,6 @@ NS.RegisterNamedMob(82237, {
     summary = [=[
         Vul'gor is a saberon gladiator located in the alternate Ring of Trials in alternate Nagrand. He, along with Jhorn the Mad and Thoktar Ironskull, can be found overlooking the arena floor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161712,
@@ -3716,7 +3658,7 @@ NS.RegisterNamedMob(80551, {
 -- === END: 80551 ===
 
 -- === ENTRY: 85243 ===
--- generated: 422abdef888f
+-- generated: 85fa193b5a48
 NS.RegisterNamedMob(85243, {
     name = "Void Aberration (Highmaul)",
     subtitle = "Named Creature",
@@ -3728,7 +3670,6 @@ NS.RegisterNamedMob(85243, {
         { "Status", "Killable" },
     },
     summary = [=[Void Aberrations are voidwalkers found in Highmaul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175816,
@@ -3744,7 +3685,7 @@ NS.RegisterNamedMob(85243, {
 -- === END: 85243 ===
 
 -- === ENTRY: 79183 ===
--- generated: c3d27399bcb0
+-- generated: c0fffe672afa
 NS.RegisterNamedMob(79183, {
     name = "Spore Shooter (Highmaul)",
     subtitle = "Named Creature",
@@ -3759,7 +3700,6 @@ NS.RegisterNamedMob(79183, {
     summary = [=[
         Spore Shooters are spitters that spawn during the Brackenspore encounter at the Gorian Strand in Highmaul. They also appear upon approaching Brackenspore for the first time in a run when it is fighting Iron Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160254,
@@ -3775,7 +3715,7 @@ NS.RegisterNamedMob(79183, {
 -- === END: 79183 ===
 
 -- === ENTRY: 78077 ===
--- generated: 932f4baea970
+-- generated: 45adc9ecaf3a
 NS.RegisterNamedMob(78077, {
     name = "Volatile Anomaly",
     subtitle = "Named Creature",
@@ -3790,7 +3730,6 @@ NS.RegisterNamedMob(78077, {
     summary = [=[
         Volatile Anomalies are arcane elementals that spawn during the Ko'ragh and Imperator Mar'gok encounters in Highmaul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157657,
@@ -3809,7 +3748,7 @@ NS.RegisterNamedMob(78077, {
 -- === END: 78077 ===
 
 -- === ENTRY: 87293 ===
--- generated: 20cda407de0b
+-- generated: 507b5896d3d2
 NS.RegisterNamedMob(87293, {
     name = "Phantasmal Weapon",
     subtitle = "Named Creature",
@@ -3823,7 +3762,6 @@ NS.RegisterNamedMob(87293, {
     summary = [=[
         Phantasmal Weapons are animated swords that are summoned by Councilor Gorluk at the Throne of the Imperator in Highmaul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174719,
@@ -3837,7 +3775,7 @@ NS.RegisterNamedMob(87293, {
 -- === END: 87293 ===
 
 -- === ENTRY: 77877 ===
--- generated: b9c379963a89
+-- generated: 5e9ec0e8ebef
 NS.RegisterNamedMob(77877, {
     name = "Replicating Arcane Aberration",
     subtitle = "Arcane elemental",
@@ -3853,7 +3791,6 @@ NS.RegisterNamedMob(77877, {
     summary = [=[
         Replicating Arcane Aberrations are arcane elementals that are spawned during the Imperator Mar'gok encounter at the Throne of the Imperator in Highmaul while the Rune of Replication is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158703,

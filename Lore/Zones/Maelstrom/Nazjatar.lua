@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 152415 ===
--- generated: 8e2fb684dac8
+-- generated: 6f72a43e5689
 NS.RegisterNamedMob(152415, {
     name = "Alga the Eyeless",
     subtitle = "Makrura · Kil'karrok",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(152415, {
         { "Status", "Killable" },
     },
     summary = [=[Alga the Eyeless is a makrura and located at Kal'methir in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298945,
@@ -78,7 +77,7 @@ NS.RegisterNamedMob(152415, {
 -- === END: 152415 ===
 
 -- === ENTRY: 153895 ===
--- generated: 74e303da0f24
+-- generated: 50007ca6efac
 NS.RegisterNamedMob(153895, {
     name = "Abyssal Megrim",
     subtitle = "Grouper",
@@ -94,7 +93,6 @@ NS.RegisterNamedMob(153895, {
     summary = [=[
         Abyssal Megrims are groupers located in Nazjatar. Some are found in the Abyssal Pool. A few can be found near the Spears of Azshara outside the waterwall with Ozumat. They also have a considerable presence near the Chamber of Harvesters where an Enthralled Leviathan can be found. Still more are found with Charybon outside the waterwall near the Zanj'ir Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304819,
@@ -108,7 +106,7 @@ NS.RegisterNamedMob(153895, {
 -- === END: 153895 ===
 
 -- === ENTRY: 153314 ===
--- generated: 5773c7b60fe0
+-- generated: e322e0f71038
 NS.RegisterNamedMob(153314, {
     name = "Aldrantiss",
     subtitle = "Naga elite",
@@ -122,7 +120,6 @@ NS.RegisterNamedMob(153314, {
         { "Status", "Killable" },
     },
     summary = [=[Aldrantiss is a naga elite located in the Imperial Gardens in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300614,
@@ -261,7 +258,7 @@ NS.RegisterNamedMob(154815, {
 -- === END: 154815 ===
 
 -- === ENTRY: 152794 ===
--- generated: 0b4742c917ee
+-- generated: f252ae3d6445
 NS.RegisterNamedMob(152794, {
     name = "Amethyst Spireshell",
     subtitle = "Snail",
@@ -275,7 +272,6 @@ NS.RegisterNamedMob(152794, {
         { "Status", "Killable" },
     },
     summary = [=[Amethyst Spireshells are snails located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302237,
@@ -298,7 +294,7 @@ NS.RegisterNamedMob(152794, {
 -- === END: 152794 ===
 
 -- === ENTRY: 155841 ===
--- generated: 2350968d3d00
+-- generated: 38db9b216a21
 NS.RegisterNamedMob(155841, {
     name = "Shadowbinder Athissa",
     subtitle = "Naga · Shirakess",
@@ -313,7 +309,6 @@ NS.RegisterNamedMob(155841, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowbinder Athissa is a naga located at Zin-Azshari in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303519,
@@ -433,7 +428,7 @@ NS.RegisterNamedMob(152642, {
 -- === END: 152642 ===
 
 -- === ENTRY: 150191 ===
--- generated: 5df6e8f52023
+-- generated: dcfb6769d36b
 NS.RegisterNamedMob(150191, {
     name = "Avarius",
     subtitle = "Algan",
@@ -447,7 +442,6 @@ NS.RegisterNamedMob(150191, {
         { "Status", "Killable" },
     },
     summary = [=[Avarius is an algan located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304481,
@@ -483,7 +477,7 @@ NS.RegisterNamedMob(150191, {
 -- === END: 150191 ===
 
 -- === ENTRY: 155139 ===
--- generated: e2afd1de8f6a
+-- generated: de69dd77aeac
 NS.RegisterNamedMob(155139, {
     name = "Arcane Amalgamation",
     subtitle = "Arcane elemental",
@@ -497,7 +491,6 @@ NS.RegisterNamedMob(155139, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Amalgamation is an arcane elemental summoned in Mardivas's Laboratory in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301891,
@@ -532,7 +525,7 @@ NS.RegisterNamedMob(155139, {
 -- === END: 155139 ===
 
 -- === ENTRY: 153334 ===
--- generated: 4083b5070221
+-- generated: 928160c30ac7
 NS.RegisterNamedMob(153334, {
     name = "Abyss Elemental",
     subtitle = "Arcane elemental",
@@ -546,7 +539,6 @@ NS.RegisterNamedMob(153334, {
         { "Status", "Killable" },
     },
     summary = [=[Abyss Elementals are arcane elementals located at the Gate of the Queen in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303883,
@@ -571,7 +563,7 @@ NS.RegisterNamedMob(153334, {
 -- === END: 153334 ===
 
 -- === ENTRY: 153898 ===
--- generated: 63673281e785
+-- generated: 4b6d16dbefa4
 NS.RegisterNamedMob(153898, {
     name = "Tidelord Aquatus",
     subtitle = "Water elemental",
@@ -587,7 +579,6 @@ NS.RegisterNamedMob(153898, {
     summary = [=[
         Tidelord Aquatus is a water elemental located in Nazjatar. To summon the Tidelord, kill the Azsh'ari Invokers in the area. If there are no Invokers present, kill the Unleashed Tidefury so the Invokers will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -678,7 +669,7 @@ NS.RegisterNamedMob(145338, {
 -- === END: 145338 ===
 
 -- === ENTRY: 152566 ===
--- generated: 04145bbcf051
+-- generated: 0818a91eb76f
 NS.RegisterNamedMob(152566, {
     name = "Anemonar",
     subtitle = "Coral ancient",
@@ -694,7 +685,6 @@ NS.RegisterNamedMob(152566, {
     summary = [=[
         Anemonar is a coral ancient located in Nazjatar. To wake up this ancient, kite and kill a Colossal Sky Ray on the ancient.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299807,
@@ -758,7 +748,7 @@ NS.RegisterNamedMob(152577, {
 -- === END: 152577 ===
 
 -- === ENTRY: 152122 ===
--- generated: 9a3ae5a63124
+-- generated: 1f21ac0e160c
 NS.RegisterNamedMob(152122, {
     name = "Abyssal Defiler",
     subtitle = "Merciless one",
@@ -774,7 +764,6 @@ NS.RegisterNamedMob(152122, {
     summary = [=[
         The Abyssal Defiler is a merciless one found alongside the Shirakess Speaker at Zin-Azshari in Nazjatar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303563,
@@ -788,7 +777,7 @@ NS.RegisterNamedMob(152122, {
 -- === END: 152122 ===
 
 -- === ENTRY: 150475 ===
--- generated: 66dea424b744
+-- generated: 8196b9e99865
 NS.RegisterNamedMob(150475, {
     name = "Abyssal Mindbinder",
     subtitle = "Merciless one",
@@ -804,7 +793,6 @@ NS.RegisterNamedMob(150475, {
     summary = [=[
         Abyssal Mindbinders are merciless ones that have taken control of Makrura Slaves at the Dragon's Teeth Basin in Nazjatar. They have to be removed from the slaves during Unchained Resistance, after which they will become attackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303566,
@@ -825,7 +813,7 @@ NS.RegisterNamedMob(150475, {
 -- === END: 150475 ===
 
 -- === ENTRY: azshari_stormsurger ===
--- generated: 309819039447
+-- generated: fdc8693509dd
 NS.RegisterNamedMob("azshari_stormsurger", {
     name = "Azsh'ari Stormsurger",
     subtitle = "Naga · Azsh'ari",
@@ -840,7 +828,6 @@ NS.RegisterNamedMob("azshari_stormsurger", {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Stormsurgers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299068,
@@ -915,7 +902,7 @@ NS.RegisterNamedMob("azshari_stormsurger", {
 -- === END: azshari_stormsurger ===
 
 -- === ENTRY: 152684 ===
--- generated: 87fe6afaa611
+-- generated: 5c8e737fb46c
 NS.RegisterNamedMob(152684, {
     name = "Ball Lightning",
     subtitle = "Lightning elemental",
@@ -929,7 +916,6 @@ NS.RegisterNamedMob(152684, {
         { "Status", "Killable" },
     },
     summary = [=[Ball Lightnings are lightning elementals located at the Roiling Vortex in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -948,7 +934,7 @@ NS.RegisterNamedMob(152684, {
 -- === END: 152684 ===
 
 -- === ENTRY: 152919 ===
--- generated: f5e851f2630f
+-- generated: 39de646642a5
 NS.RegisterNamedMob(152919, {
     name = "Azsh'ari Elementalist",
     subtitle = "Naga · Azsh'ari",
@@ -964,7 +950,6 @@ NS.RegisterNamedMob(152919, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Elementalists are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303320,
@@ -1020,7 +1005,7 @@ NS.RegisterNamedMob(152919, {
 -- === END: 152919 ===
 
 -- === ENTRY: 149709 ===
--- generated: c1f573efe31d
+-- generated: 02dd45e43eba
 NS.RegisterNamedMob(149709, {
     name = "Blackfin Captive",
     subtitle = "Gilgoblin",
@@ -1034,7 +1019,6 @@ NS.RegisterNamedMob(149709, {
         { "Status", "Killable" },
     },
     summary = [=[Blackfin Captives are gilgoblins located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303439,
@@ -1050,7 +1034,7 @@ NS.RegisterNamedMob(149709, {
 -- === END: 149709 ===
 
 -- === ENTRY: 152921 ===
--- generated: 2de71aa5304f
+-- generated: 38f90ef47c71
 NS.RegisterNamedMob(152921, {
     name = "Azsh'ari Tempest",
     subtitle = "Naga · Azsh'ari",
@@ -1066,7 +1050,6 @@ NS.RegisterNamedMob(152921, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Tempests are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303377,
@@ -1108,7 +1091,7 @@ NS.RegisterNamedMob(152921, {
 -- === END: 152921 ===
 
 -- === ENTRY: 152915 ===
--- generated: f2323814bd52
+-- generated: e7d63c4912ce
 NS.RegisterNamedMob(152915, {
     name = "Azsh'ari Neophyte",
     subtitle = "Naga · Azsh'ari",
@@ -1124,7 +1107,6 @@ NS.RegisterNamedMob(152915, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Neophytes are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303308,
@@ -1172,7 +1154,7 @@ NS.RegisterNamedMob(152915, {
 -- === END: 152915 ===
 
 -- === ENTRY: 150508 ===
--- generated: 4735ac17cd10
+-- generated: a4ec33560f21
 NS.RegisterNamedMob(150508, {
     name = "Azsh'ari Siegemistress",
     subtitle = "Naga · Azsh'ari",
@@ -1188,7 +1170,6 @@ NS.RegisterNamedMob(150508, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Siegemistresses are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303301,
@@ -1219,7 +1200,7 @@ NS.RegisterNamedMob(150508, {
 -- === END: 150508 ===
 
 -- === ENTRY: 152918 ===
--- generated: 935c58d320a8
+-- generated: e274e13aa214
 NS.RegisterNamedMob(152918, {
     name = "Azsh'ari Oracle",
     subtitle = "Naga · Azsh'ari",
@@ -1235,7 +1216,6 @@ NS.RegisterNamedMob(152918, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Oracles are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303320,
@@ -1289,7 +1269,7 @@ NS.RegisterNamedMob(152918, {
 -- === END: 152918 ===
 
 -- === ENTRY: 153306 ===
--- generated: fb6f93059933
+-- generated: 6c63971a6c4c
 NS.RegisterNamedMob(153306, {
     name = "Azsh'ari Leviathan",
     subtitle = "Tidal guardian · Azsh'ari",
@@ -1304,7 +1284,6 @@ NS.RegisterNamedMob(153306, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Leviathans are tidal guardians located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303681,
@@ -1338,7 +1317,7 @@ NS.RegisterNamedMob(153306, {
 -- === END: 153306 ===
 
 -- === ENTRY: azshari_invoker ===
--- generated: b6c793b3645a
+-- generated: 30093315724f
 NS.RegisterNamedMob("azshari_invoker", {
     name = "Azsh'ari Invoker",
     subtitle = "Naga · Azsh'ari",
@@ -1353,7 +1332,6 @@ NS.RegisterNamedMob("azshari_invoker", {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Invokers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303310,
@@ -1415,7 +1393,7 @@ NS.RegisterNamedMob("azshari_invoker", {
 -- === END: azshari_invoker ===
 
 -- === ENTRY: 152361 ===
--- generated: d22f5ef3990d
+-- generated: f2511144de89
 NS.RegisterNamedMob(152361, {
     name = "Banescale the Packfather",
     subtitle = "Snapdragon",
@@ -1429,7 +1407,6 @@ NS.RegisterNamedMob(152361, {
         { "Status", "Killable" },
     },
     summary = [=[Banescale the Packfather is a snapdragon located at Nar'anan in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296525,
@@ -1485,7 +1462,7 @@ NS.RegisterNamedMob(152361, {
 -- === END: 152361 ===
 
 -- === ENTRY: 148475 ===
--- generated: 18480af1d3c1
+-- generated: 43ae246fdf48
 NS.RegisterNamedMob(148475, {
     name = "Blackfin Seer",
     subtitle = "Deep sea murloc",
@@ -1499,7 +1476,6 @@ NS.RegisterNamedMob(148475, {
         { "Status", "Killable" },
     },
     summary = [=[Blackfin Seers are deep sea murlocs located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -1520,7 +1496,7 @@ NS.RegisterNamedMob(148475, {
 -- === END: 148475 ===
 
 -- === ENTRY: 152712 ===
--- generated: 8b33d2b1d9d6
+-- generated: ae35f748c75f
 NS.RegisterNamedMob(152712, {
     name = "Blindlight",
     subtitle = "Deep sea murloc · Necrofin",
@@ -1536,7 +1512,6 @@ NS.RegisterNamedMob(152712, {
     summary = [=[
         Blindlight is a deep sea murloc located in the Darkwater Cavern in Nazjatar. He will raise Risen Sailors. When engaged, the murloc will summon an Orb of the Drowned, rendering it unkillable while the orb is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301192,
@@ -1573,7 +1548,7 @@ NS.RegisterNamedMob(152712, {
 -- === END: 152712 ===
 
 -- === ENTRY: 154528 ===
--- generated: 527777ce34f3
+-- generated: 8ed4de595d4d
 NS.RegisterNamedMob(154528, {
     name = "Eranor Birtris",
     subtitle = "Night elf · Highborne",
@@ -1590,7 +1565,6 @@ NS.RegisterNamedMob(154528, {
     summary = [=[
         Eranor Birtris is a night elf ghost located at the Highborne Estates in Nazjatar. She is summoned when the adventurer interacts with Corin's Mug.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293458,
@@ -1613,7 +1587,7 @@ NS.RegisterNamedMob(154528, {
 -- === END: 154528 ===
 
 -- === ENTRY: 152620 ===
--- generated: a0a4b1653efe
+-- generated: 0fdfbe2f9da9
 NS.RegisterNamedMob(152620, {
     name = "Azsh'ari Deepstalker",
     subtitle = "Naga · Azsh'ari",
@@ -1628,7 +1602,6 @@ NS.RegisterNamedMob(152620, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Deepstalkers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303301,
@@ -1655,7 +1628,7 @@ NS.RegisterNamedMob(152620, {
 -- === END: 152620 ===
 
 -- === ENTRY: 145327 ===
--- generated: 662757ce5a7d
+-- generated: de57084a92c0
 NS.RegisterNamedMob(145327, {
     name = "Azsh'ari Summoner",
     subtitle = "Naga · Azsh'ari",
@@ -1670,7 +1643,6 @@ NS.RegisterNamedMob(145327, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Summoners are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303310,
@@ -1710,7 +1682,7 @@ NS.RegisterNamedMob(145327, {
 -- === END: 145327 ===
 
 -- === ENTRY: 153055 ===
--- generated: 8776589d8ff1
+-- generated: ea9e947f9658
 NS.RegisterNamedMob(153055, {
     name = "Azsh'ari Stormwitch",
     subtitle = "Naga · Azsh'ari",
@@ -1725,7 +1697,6 @@ NS.RegisterNamedMob(153055, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Stormwitches are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303301,
@@ -1771,7 +1742,7 @@ NS.RegisterNamedMob(153055, {
 -- === END: 153055 ===
 
 -- === ENTRY: 152558 ===
--- generated: d189291d6cda
+-- generated: 6e3af1674c21
 NS.RegisterNamedMob(152558, {
     name = "Barnacled Reefwalker",
     subtitle = "Coral ancient",
@@ -1785,7 +1756,6 @@ NS.RegisterNamedMob(152558, {
         { "Status", "Killable" },
     },
     summary = [=[Barnacled Reefwalkers are coral ancients located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299806,
@@ -1820,7 +1790,7 @@ NS.RegisterNamedMob(152558, {
 -- === END: 152558 ===
 
 -- === ENTRY: 152916 ===
--- generated: 32eeffeb2361
+-- generated: 023a9300cfdc
 NS.RegisterNamedMob(152916, {
     name = "Azsh'ari Wavebreaker",
     subtitle = "Naga · Azsh'ari",
@@ -1836,7 +1806,6 @@ NS.RegisterNamedMob(152916, {
         { "Status", "Killable" },
     },
     summary = [=[Azsh'ari Wavebreakers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303301,
@@ -1900,7 +1869,7 @@ NS.RegisterNamedMob(154715, {
 -- === END: 154715 ===
 
 -- === ENTRY: 152460 ===
--- generated: 59c5bd663634
+-- generated: 95d308b6a303
 NS.RegisterNamedMob(152460, {
     name = "Chitterspine Clicker",
     subtitle = "Chitterspine",
@@ -1915,7 +1884,6 @@ NS.RegisterNamedMob(152460, {
         { "Status", "Killable" },
     },
     summary = [=[Chitterspine Clickers are chitterspines located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302302,
@@ -1943,7 +1911,7 @@ NS.RegisterNamedMob(152460, {
 -- === END: 152460 ===
 
 -- === ENTRY: 152641 ===
--- generated: 1246446ede98
+-- generated: c4a1ef9540d1
 NS.RegisterNamedMob(152641, {
     name = "Bloodfin Hydromancer",
     subtitle = "Murloc · Bloodfin tribe",
@@ -1960,7 +1928,6 @@ NS.RegisterNamedMob(152641, {
     summary = [=[
         Bloodfin Hydromancers are murlocs located in the Bloodfin Village in Nazjatar. They will hunt those who bring about the Anger of the Bloodfin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -1981,7 +1948,7 @@ NS.RegisterNamedMob(152641, {
 -- === END: 152641 ===
 
 -- === ENTRY: 149653 ===
--- generated: fa6eaa969c96
+-- generated: 93c7ebbec2b7
 NS.RegisterNamedMob(149653, {
     name = "Carnivorous Lasher",
     subtitle = "Lasher",
@@ -1997,7 +1964,6 @@ NS.RegisterNamedMob(149653, {
     summary = [=[
         Carnivorous Lasher is a lasher summoned by planting a Germinating Seed in the Fertile Soil in Nazjatar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270516,
@@ -2019,7 +1985,7 @@ NS.RegisterNamedMob(149653, {
 -- === END: 149653 ===
 
 -- === ENTRY: 153026 ===
--- generated: 4d326d31b158
+-- generated: 80ed75c7e705
 NS.RegisterNamedMob(153026, {
     name = "Braxicus",
     subtitle = "Hermit crab",
@@ -2033,7 +1999,6 @@ NS.RegisterNamedMob(153026, {
         { "Status", "Killable" },
     },
     summary = [=[Braxicus is a hermit crab located in Dragon's Teeth Basin in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304907,
@@ -2065,7 +2030,7 @@ NS.RegisterNamedMob(153026, {
 -- === END: 153026 ===
 
 -- === ENTRY: 152274 ===
--- generated: 298920fee093
+-- generated: dce49f862990
 NS.RegisterNamedMob(152274, {
     name = "Bloodfin Murloc",
     subtitle = "Murloc · Bloodfin tribe",
@@ -2080,7 +2045,6 @@ NS.RegisterNamedMob(152274, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfin Murlocs are murlocs located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299889,
@@ -2098,7 +2062,7 @@ NS.RegisterNamedMob(152274, {
 -- === END: 152274 ===
 
 -- === ENTRY: 152635 ===
--- generated: 794c8dcbc8c9
+-- generated: 5220d694eceb
 NS.RegisterNamedMob(152635, {
     name = "Bloodfin Sentry",
     subtitle = "Murloc · Bloodfin tribe",
@@ -2115,7 +2079,6 @@ NS.RegisterNamedMob(152635, {
     summary = [=[
         Bloodfin Sentries are murlocs located in the Bloodfin Village in Nazjatar. They will hunt those who bring about the Anger of the Bloodfin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299889,
@@ -2137,7 +2100,7 @@ NS.RegisterNamedMob(152635, {
 -- === END: 152635 ===
 
 -- === ENTRY: 154182 ===
--- generated: a630b6d8f75b
+-- generated: dff1a9d56b3f
 NS.RegisterNamedMob(154182, {
     name = "Broken Snapdragon",
     subtitle = "Snapdragon",
@@ -2151,7 +2114,6 @@ NS.RegisterNamedMob(154182, {
         { "Status", "Killable" },
     },
     summary = [=[Broken Snapdragons are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296254,
@@ -2187,7 +2149,7 @@ NS.RegisterNamedMob(154182, {
 -- === END: 154182 ===
 
 -- === ENTRY: 152556 ===
--- generated: 5394c1d97b5f
+-- generated: eb77ee923ff8
 NS.RegisterNamedMob(152556, {
     name = "Chasm-Haunter",
     subtitle = "Eel",
@@ -2201,7 +2163,6 @@ NS.RegisterNamedMob(152556, {
         { "Status", "Killable" },
     },
     summary = [=[The Chasm-Haunter is an eel located in the Forgotten Tunnel in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300610,
@@ -2226,7 +2187,7 @@ NS.RegisterNamedMob(152556, {
 -- === END: 152556 ===
 
 -- === ENTRY: 152462 ===
--- generated: 479f1294b156
+-- generated: 7a5c881086b8
 NS.RegisterNamedMob(152462, {
     name = "Chitterspine Ambusher",
     subtitle = "Chitterspine",
@@ -2241,7 +2202,6 @@ NS.RegisterNamedMob(152462, {
         { "Status", "Killable" },
     },
     summary = [=[Chitterspine Ambushers are chitterspines located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302302,
@@ -2279,7 +2239,7 @@ NS.RegisterNamedMob(152462, {
 -- === END: 152462 ===
 
 -- === ENTRY: 152464 ===
--- generated: 781255b9cd58
+-- generated: 7522f1b824c8
 NS.RegisterNamedMob(152464, {
     name = "Caverndark Terror",
     subtitle = "Chitterspine",
@@ -2293,7 +2253,6 @@ NS.RegisterNamedMob(152464, {
         { "Status", "Killable" },
     },
     summary = [=[The Caverndark Terror is a chitterspine located in the Chitterspine Grotto in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302568,
@@ -2337,7 +2296,7 @@ NS.RegisterNamedMob(152464, {
 -- === END: 152464 ===
 
 -- === ENTRY: 150308 ===
--- generated: 732e5ca20cc0
+-- generated: 8c71d5bd8d43
 NS.RegisterNamedMob(150308, {
     name = "Brinestone Elemental",
     subtitle = "Algan",
@@ -2351,7 +2310,6 @@ NS.RegisterNamedMob(150308, {
         { "Status", "Killable" },
     },
     summary = [=[Brinestone Elemental is an algan located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304796,
@@ -2374,7 +2332,7 @@ NS.RegisterNamedMob(150308, {
 -- === END: 150308 ===
 
 -- === ENTRY: 150926 ===
--- generated: eabd253981bb
+-- generated: 68c6b506bcf2
 NS.RegisterNamedMob(150926, {
     name = "Burning Amalgamation",
     subtitle = "Unbound fire elemental",
@@ -2388,7 +2346,6 @@ NS.RegisterNamedMob(150926, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Amalgamation is an unbound fire elemental summoned in Mardivas's Laboratory in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301833,
@@ -2413,7 +2370,7 @@ NS.RegisterNamedMob(150926, {
 -- === END: 150926 ===
 
 -- === ENTRY: 152755 ===
--- generated: c83c17ad2cb6
+-- generated: da8ec48a80cc
 NS.RegisterNamedMob(152755, {
     name = "Bloodswarm Frenzy",
     subtitle = "Frenzy",
@@ -2427,7 +2384,6 @@ NS.RegisterNamedMob(152755, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodswarm Frenzies are frenzies located in the Hanging Reef in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297837,
@@ -2446,7 +2402,7 @@ NS.RegisterNamedMob(152755, {
 -- === END: 152755 ===
 
 -- === ENTRY: 150373 ===
--- generated: 0d5be5ddb9be
+-- generated: 3331e4d70414
 NS.RegisterNamedMob(150373, {
     name = "Bloated Sky Ray",
     subtitle = "Fathom ray",
@@ -2460,7 +2416,6 @@ NS.RegisterNamedMob(150373, {
         { "Status", "Killable" },
     },
     summary = [=[Bloated Sky Rays are fathom rays located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297447,
@@ -2485,7 +2440,7 @@ NS.RegisterNamedMob(150373, {
 -- === END: 150373 ===
 
 -- === ENTRY: 152369 ===
--- generated: 50d9738c38ed
+-- generated: 8df859dd6501
 NS.RegisterNamedMob(152369, {
     name = "Bloodfin Oracle",
     subtitle = "Murloc · Bloodfin tribe",
@@ -2500,7 +2455,6 @@ NS.RegisterNamedMob(152369, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfin Oracles are murlocs located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -2523,7 +2477,7 @@ NS.RegisterNamedMob(152369, {
 -- === END: 152369 ===
 
 -- === ENTRY: 152367 ===
--- generated: 7f5e9f8c3026
+-- generated: 4a104e866ba3
 NS.RegisterNamedMob(152367, {
     name = "Bloodfin Forager",
     subtitle = "Murloc · Bloodfin tribe",
@@ -2538,7 +2492,6 @@ NS.RegisterNamedMob(152367, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfin Foragers are murlocs located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -2577,7 +2530,7 @@ NS.RegisterNamedMob(152368, {
 -- === END: 152368 ===
 
 -- === ENTRY: 152822 ===
--- generated: 01a5960c63ac
+-- generated: 3f39ea75c008
 NS.RegisterNamedMob(152822, {
     name = "Broken Blackfin",
     subtitle = "Gilgoblin",
@@ -2591,7 +2544,6 @@ NS.RegisterNamedMob(152822, {
         { "Status", "Killable" },
     },
     summary = [=[Broken Blackfins are gilgoblins located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303439,
@@ -2611,7 +2563,7 @@ NS.RegisterNamedMob(152822, {
 -- === END: 152822 ===
 
 -- === ENTRY: 152273 ===
--- generated: 765b7e6349e0
+-- generated: 0bb440faff6b
 NS.RegisterNamedMob(152273, {
     name = "Bloodfin Tidecaller",
     subtitle = "Murloc · Bloodfin tribe",
@@ -2626,7 +2578,6 @@ NS.RegisterNamedMob(152273, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfin Tidecallers are murlocs located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -2664,7 +2615,7 @@ NS.RegisterNamedMob(151750, {
 -- === END: 151750 ===
 
 -- === ENTRY: 152463 ===
--- generated: 10167e9b286c
+-- generated: eec7968fef5c
 NS.RegisterNamedMob(152463, {
     name = "Chitterspine Deeplurker",
     subtitle = "Chitterspine",
@@ -2678,7 +2629,6 @@ NS.RegisterNamedMob(152463, {
         { "Status", "Killable" },
     },
     summary = [=[Chitterspine Deeplurkers are chitterspines located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302295,
@@ -2704,7 +2654,7 @@ NS.RegisterNamedMob(152463, {
 -- === END: 152463 ===
 
 -- === ENTRY: 152461 ===
--- generated: d7daafe17a0b
+-- generated: 54e6e2d2da65
 NS.RegisterNamedMob(152461, {
     name = "Chitterspine Crab",
     subtitle = "Chitterspine",
@@ -2719,7 +2669,6 @@ NS.RegisterNamedMob(152461, {
         { "Status", "Killable" },
     },
     summary = [=[Chitterspine Crabs are chitterspines located in Chitterspine Grotto in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302302,
@@ -2752,7 +2701,7 @@ NS.RegisterNamedMob(152461, {
 -- === END: 152461 ===
 
 -- === ENTRY: 153814 ===
--- generated: 66842cbb5d15
+-- generated: 9a7be1e486bc
 NS.RegisterNamedMob(153814, {
     name = "Chitterspine Guillotine",
     subtitle = "Chitterspine",
@@ -2766,7 +2715,6 @@ NS.RegisterNamedMob(153814, {
         { "Status", "Killable" },
     },
     summary = [=[Chitterspine Guillotines are chitterspines located in Brinestone Cove in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302295,
@@ -2799,7 +2747,7 @@ NS.RegisterNamedMob(153814, {
 -- === END: 153814 ===
 
 -- === ENTRY: 150568 ===
--- generated: ef9031579011
+-- generated: efe24bd42c5c
 NS.RegisterNamedMob(150568, {
     name = "Deep Reefwalker",
     subtitle = "Coral ancient",
@@ -2813,7 +2761,6 @@ NS.RegisterNamedMob(150568, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Reefwalkers are coral ancients located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299806,
@@ -2848,7 +2795,7 @@ NS.RegisterNamedMob(150568, {
 -- === END: 150568 ===
 
 -- === ENTRY: 152675 ===
--- generated: 13fac5d6bc65
+-- generated: f703e2a0630c
 NS.RegisterNamedMob(152675, {
     name = "Crashing Waveguard",
     subtitle = "Unbound water elemental",
@@ -2862,7 +2809,6 @@ NS.RegisterNamedMob(152675, {
         { "Status", "Killable" },
     },
     summary = [=[Crashing Waveguards are unbound water elementals located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -2911,7 +2857,7 @@ NS.RegisterNamedMob(153890, {
 -- === END: 153890 ===
 
 -- === ENTRY: 152756 ===
--- generated: 11038d700a25
+-- generated: 326c557d0df2
 NS.RegisterNamedMob(152756, {
     name = "Daggertooth Terror",
     subtitle = "Frenzy",
@@ -2925,7 +2871,6 @@ NS.RegisterNamedMob(152756, {
         { "Status", "Killable" },
     },
     summary = [=[Daggertooth Terror is a frenzy located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297837,
@@ -2971,7 +2916,7 @@ NS.RegisterNamedMob(150467, {
 -- === END: 150467 ===
 
 -- === ENTRY: 153825 ===
--- generated: 9fdc39a14434
+-- generated: cb51a50d1550
 NS.RegisterNamedMob(153825, {
     name = "Cracklemaw Colossus",
     subtitle = "Tidal guardian",
@@ -2987,7 +2932,6 @@ NS.RegisterNamedMob(153825, {
     summary = [=[
         The Cracklemaw Colossus is a tidal guardian located in the Brinestone Cove in Nazjatar. It is fought while riding Scale Lord Theronar. The colossus will summon Cracklemaw Spawns during the fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298893,
@@ -3015,7 +2959,7 @@ NS.RegisterNamedMob(153825, {
 -- === END: 153825 ===
 
 -- === ENTRY: 152551 ===
--- generated: 6c94213c334c
+-- generated: 031bbcaf8906
 NS.RegisterNamedMob(152551, {
     name = "Deepcoil Constrictor",
     subtitle = "Shadow serpent",
@@ -3029,7 +2973,6 @@ NS.RegisterNamedMob(152551, {
         { "Status", "Killable" },
     },
     summary = [=[Deepcoil Constrictors are shadow serpents located in the Deepcoil Hatchery in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305469,
@@ -3071,7 +3014,7 @@ NS.RegisterNamedMob(149707, {
 -- === END: 149707 ===
 
 -- === ENTRY: 128928 ===
--- generated: f75935ddd51f
+-- generated: 07f9a4f0fa7d
 NS.RegisterNamedMob(128928, {
     name = "Crab Egg",
     subtitle = "Egg",
@@ -3086,7 +3029,6 @@ NS.RegisterNamedMob(128928, {
     summary = [=[
         Crab Eggs are eggs laid by the Sandclaw Stoneshell in Nazjatar and Deathclaw Egg-Mother in Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255506,
@@ -3100,7 +3042,7 @@ NS.RegisterNamedMob(128928, {
 -- === END: 128928 ===
 
 -- === ENTRY: 153818 ===
--- generated: 5925d2898506
+-- generated: e9c2122c49d9
 NS.RegisterNamedMob(153818, {
     name = "Crackleclaw Crab",
     subtitle = "Crab",
@@ -3114,7 +3056,6 @@ NS.RegisterNamedMob(153818, {
         { "Status", "Killable" },
     },
     summary = [=[Crackleclaw Crabs are crabs located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244808,
@@ -3135,7 +3076,7 @@ NS.RegisterNamedMob(153818, {
 -- === END: 153818 ===
 
 -- === ENTRY: 153804 ===
--- generated: aa96e26a1534
+-- generated: 2c86183c5a34
 NS.RegisterNamedMob(153804, {
     name = "Chitterspine Encroacher",
     subtitle = "Chitterspine",
@@ -3150,7 +3091,6 @@ NS.RegisterNamedMob(153804, {
         { "Status", "Killable" },
     },
     summary = [=[Chitterspine Encroachers are chitterspines located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302302,
@@ -3183,7 +3123,7 @@ NS.RegisterNamedMob(153804, {
 -- === END: 153804 ===
 
 -- === ENTRY: 153812 ===
--- generated: 3db7000a5151
+-- generated: b45e9c9bc921
 NS.RegisterNamedMob(153812, {
     name = "Chitterspine Lurker",
     subtitle = "Chitterspine",
@@ -3197,7 +3137,6 @@ NS.RegisterNamedMob(153812, {
         { "Status", "Killable" },
     },
     summary = [=[Chitterspine Lurkers are stealthed chitterspines located in Brinestone Cove in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302302,
@@ -3259,7 +3198,7 @@ NS.RegisterNamedMob(154707, {
 -- === END: 154707 ===
 
 -- === ENTRY: 126423 ===
--- generated: 5200bd229673
+-- generated: 01c087dbe67b
 NS.RegisterNamedMob(126423, {
     name = "Coralback Crab",
     subtitle = "Crab",
@@ -3273,7 +3212,6 @@ NS.RegisterNamedMob(126423, {
         { "Status", "Killable" },
     },
     summary = [=[Coralback Crabs are crabs spawning from Crab Eggs in Nazjatar and Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244808,
@@ -3287,7 +3225,7 @@ NS.RegisterNamedMob(126423, {
 -- === END: 126423 ===
 
 -- === ENTRY: 150376 ===
--- generated: 4f3ab9bf0167
+-- generated: b85facce3fca
 NS.RegisterNamedMob(150376, {
     name = "Coral Skate",
     subtitle = "Fathom ray",
@@ -3302,7 +3240,6 @@ NS.RegisterNamedMob(150376, {
         { "Status", "Killable" },
     },
     summary = [=[Coral Skates are fathom rays summoned by Fathom Ray Broodkeepers in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297194,
@@ -3330,7 +3267,7 @@ NS.RegisterNamedMob(150376, {
 -- === END: 150376 ===
 
 -- === ENTRY: 155807 ===
--- generated: 4f65eacbf1ff
+-- generated: caf8cfa6a843
 NS.RegisterNamedMob(155807, {
     name = "Crazed Quel'dorei",
     subtitle = "Banshee · Highborne",
@@ -3345,7 +3282,6 @@ NS.RegisterNamedMob(155807, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Quel'dorei are banshees located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274968,
@@ -3404,7 +3340,7 @@ NS.RegisterNamedMob(152297, {
 -- === END: 152297 ===
 
 -- === ENTRY: 152744 ===
--- generated: fcaccaaadeda
+-- generated: 44b6cdec63cd
 NS.RegisterNamedMob(152744, {
     name = "Elder Mindbreaker",
     subtitle = "Merciless one",
@@ -3419,7 +3355,6 @@ NS.RegisterNamedMob(152744, {
     summary = [=[
         Elder Mindbreakers are merciless ones located in the Shirakess Repository and the Gate of the Queen in Nazjatar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303566,
@@ -3450,7 +3385,7 @@ NS.RegisterNamedMob(152744, {
 -- === END: 152744 ===
 
 -- === ENTRY: 153025 ===
--- generated: d9ebe9a49eff
+-- generated: d11bce4c6b8c
 NS.RegisterNamedMob(153025, {
     name = "Emorneth",
     subtitle = "Coral ancient",
@@ -3464,7 +3399,6 @@ NS.RegisterNamedMob(153025, {
         { "Status", "Killable" },
     },
     summary = [=[Emorneth is a coral ancient located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299434,
@@ -3495,7 +3429,7 @@ NS.RegisterNamedMob(153025, {
 -- === END: 153025 ===
 
 -- === ENTRY: 155698 ===
--- generated: f97426641f7e
+-- generated: d4c73219c278
 NS.RegisterNamedMob(155698, {
     name = "Fanged Guardian",
     subtitle = "Eel · Azsh'ari",
@@ -3512,7 +3446,6 @@ NS.RegisterNamedMob(155698, {
     summary = [=[
         Fanged Guardians are abyssal eels summoned by Azsh'ari Tempests and Glacier Mage Zhiela in Nazjatar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300610,
@@ -3528,7 +3461,7 @@ NS.RegisterNamedMob(155698, {
 -- === END: 155698 ===
 
 -- === ENTRY: 153928 ===
--- generated: 4b741ced8a4f
+-- generated: 180a8983ad5d
 NS.RegisterNamedMob(153928, {
     name = "Tidelord Dispersius",
     subtitle = "Water elemental",
@@ -3544,7 +3477,6 @@ NS.RegisterNamedMob(153928, {
     summary = [=[
         Tidelord Dispersius is a water elemental located in Nazjatar. To summon the Tidelord, kill the Azsh'ari Invokers in the area. If there are no Invokers present, kill the Unleashed Tidefury so the Invokers will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -3635,7 +3567,7 @@ NS.RegisterNamedMob(153315, {
 -- === END: 153315 ===
 
 -- === ENTRY: 150862 ===
--- generated: 2a7844739d4a
+-- generated: 66e609a804bb
 NS.RegisterNamedMob(150862, {
     name = "Dusty Amalgamation",
     subtitle = "Earth elemental",
@@ -3651,7 +3583,6 @@ NS.RegisterNamedMob(150862, {
     summary = [=[
         Dusty Amalgamation is an earth elemental summoned in Mardivas's Laboratory in Nazjatar when applying a Strange Oceanic Sediment to the Lesser Lithic Arcanocrystal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301888,
@@ -3679,7 +3610,7 @@ NS.RegisterNamedMob(150862, {
 -- === END: 150862 ===
 
 -- === ENTRY: 145967 ===
--- generated: 47b90a0263b6
+-- generated: 03ea83512865
 NS.RegisterNamedMob(145967, {
     name = "Fathom Ray",
     subtitle = "Fathom ray",
@@ -3693,7 +3624,6 @@ NS.RegisterNamedMob(145967, {
         { "Location", "Nazjatar" },
     },
     summary = [=[Fathom Rays are fathom rays located throughout Nazjatar. One is located in Newhome.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297230,
@@ -3722,7 +3652,7 @@ NS.RegisterNamedMob(145967, {
 -- === END: 145967 ===
 
 -- === ENTRY: 152386 ===
--- generated: 9d14186b925f
+-- generated: ecc355ba5193
 NS.RegisterNamedMob(152386, {
     name = "Enraged Specter",
     subtitle = "Named Creature",
@@ -3734,7 +3664,6 @@ NS.RegisterNamedMob(152386, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Specters are banshees and spectres located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304931,
@@ -3753,7 +3682,7 @@ NS.RegisterNamedMob(152386, {
 -- === END: 152386 ===
 
 -- === ENTRY: 155361 ===
--- generated: 7394bc25b8af
+-- generated: fb912e060e04
 NS.RegisterNamedMob(155361, {
     name = "Elun'alor Honor Guard",
     subtitle = "Night elf · Highborne",
@@ -3768,7 +3697,6 @@ NS.RegisterNamedMob(155361, {
         { "Status", "Killable" },
     },
     summary = [=[Elun'alor Honor Guards are night elf ghosts located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270543,
@@ -3782,7 +3710,7 @@ NS.RegisterNamedMob(155361, {
 -- === END: 155361 ===
 
 -- === ENTRY: 144647 ===
--- generated: ad854f6a9732
+-- generated: d58ec1f16608
 NS.RegisterNamedMob(144647, {
     name = "Deeptide Frenzy",
     subtitle = "Frenzy",
@@ -3796,7 +3724,6 @@ NS.RegisterNamedMob(144647, {
         { "Status", "Killable" },
     },
     summary = [=[Deeptide Frenzies are frenzies located in the waters of Spears of Azshara in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297837,
@@ -3815,7 +3742,7 @@ NS.RegisterNamedMob(144647, {
 -- === END: 144647 ===
 
 -- === ENTRY: 153934 ===
--- generated: 2484fda20711
+-- generated: e1547bb1743d
 NS.RegisterNamedMob(153934, {
     name = "Tidemistress Ethendriss",
     subtitle = "Naga",
@@ -3831,7 +3758,6 @@ NS.RegisterNamedMob(153934, {
     summary = [=[
         Tidemistress Ethendriss is a naga located at the Spears of Azshara in Nazjatar. She is sacrificing 7th Legion Captives and Honorbound Captives in order to summon forth Wekemara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305010,
@@ -3876,7 +3802,7 @@ NS.RegisterNamedMob(153934, {
 -- === END: 153934 ===
 
 -- === ENTRY: 153948 ===
--- generated: 3632780743fa
+-- generated: fa82e60d6f4d
 NS.RegisterNamedMob(153948, {
     name = "Drowned Oracle",
     subtitle = "Banshee",
@@ -3892,7 +3818,6 @@ NS.RegisterNamedMob(153948, {
     summary = [=[
         Drowned Oracles are banshees located at Elun'alor Temple in Nazjatar. They were once priestesses of Elune who refused to bow to Queen Azshara. In response to their defiance, Azshara cursed them with a restless death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304931,
@@ -3919,7 +3844,7 @@ NS.RegisterNamedMob(153948, {
 -- === END: 153948 ===
 
 -- === ENTRY: 150834 ===
--- generated: c9b87202a7a3
+-- generated: 9f9646a7f4d5
 NS.RegisterNamedMob(150834, {
     name = "Disturbed Algan",
     subtitle = "Algan",
@@ -3933,7 +3858,6 @@ NS.RegisterNamedMob(150834, {
         { "Status", "Killable" },
     },
     summary = [=[Disturbed Algan are algan located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304481,
@@ -3962,7 +3886,7 @@ NS.RegisterNamedMob(150834, {
 -- === END: 150834 ===
 
 -- === ENTRY: 152116 ===
--- generated: 68fb5f6ea580
+-- generated: 140c8c5f634f
 NS.RegisterNamedMob(152116, {
     name = "Eye of the Corruptor",
     subtitle = "Merciless one",
@@ -3976,7 +3900,6 @@ NS.RegisterNamedMob(152116, {
         { "Status", "Killable" },
     },
     summary = [=[The Eye of the Corruptor is a greater merciless one located in Zin-Azshari in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260237,
@@ -4028,7 +3951,7 @@ NS.RegisterNamedMob(152116, {
 -- === END: 152116 ===
 
 -- === ENTRY: 145343 ===
--- generated: 6d35d5151762
+-- generated: 8b6648429081
 NS.RegisterNamedMob(145343, {
     name = "Deepcoil Serpent",
     subtitle = "Shadow serpent",
@@ -4044,7 +3967,6 @@ NS.RegisterNamedMob(145343, {
     summary = [=[
         Deepcoil Serpents are shadow serpents located in the Deepcoil Tunnels and the Deepcoil Hatchery in Nazjatar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305469,
@@ -4083,7 +4005,7 @@ NS.RegisterNamedMob(65090, {
 -- === END: 65090 ===
 
 -- === ENTRY: 152291 ===
--- generated: d193c1b01af9
+-- generated: c0c74aa57c8d
 NS.RegisterNamedMob(152291, {
     name = "Deepglider",
     subtitle = "Fathom ray",
@@ -4097,7 +4019,6 @@ NS.RegisterNamedMob(152291, {
         { "Status", "Killable" },
     },
     summary = [=[Deepglider is a fathom ray flying around Coral Forest in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304358,
@@ -4165,7 +4086,7 @@ NS.RegisterNamedMob(154092, {
 -- === END: 154092 ===
 
 -- === ENTRY: 153947 ===
--- generated: 8840745888d7
+-- generated: 3bb5ba9144fe
 NS.RegisterNamedMob(153947, {
     name = "Fallen Priestess (Nazjatar)",
     subtitle = "Banshee",
@@ -4179,7 +4100,6 @@ NS.RegisterNamedMob(153947, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Priestesses are banshees located in Zin-Azshari in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304931,
@@ -4205,7 +4125,7 @@ NS.RegisterNamedMob(153947, {
 -- === END: 153947 ===
 
 -- === ENTRY: 152931 ===
--- generated: 810ea9ca1223
+-- generated: 72cb44c71e8d
 NS.RegisterNamedMob(152931, {
     name = "Gregarious Aristocrat",
     subtitle = "Night elf · Highborne",
@@ -4219,7 +4139,6 @@ NS.RegisterNamedMob(152931, {
         { "Location", "Highborne Estates, Nazjatar" },
     },
     summary = [=[Gregarious Aristocrats are night elf ghosts located at the Highborne Estates in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270543,
@@ -4250,7 +4169,7 @@ NS.RegisterNamedMob(152931, {
 -- === END: 152931 ===
 
 -- === ENTRY: 155701 ===
--- generated: 38736549371c
+-- generated: cb26a6528ebb
 NS.RegisterNamedMob(155701, {
     name = "Frost Elemental",
     subtitle = "Ice elemental",
@@ -4264,7 +4183,6 @@ NS.RegisterNamedMob(155701, {
         { "Status", "Killable" },
     },
     summary = [=[Frost Elementals are ice elementals summoned by Undana Frostbarb in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277137,
@@ -4278,7 +4196,7 @@ NS.RegisterNamedMob(155701, {
 -- === END: 155701 ===
 
 -- === ENTRY: 152963 ===
--- generated: 37c8593a1ff9
+-- generated: adb9ddf49d9f
 NS.RegisterNamedMob(152963, {
     name = "Lord Ha'kass",
     subtitle = "Naga lord",
@@ -4292,7 +4210,6 @@ NS.RegisterNamedMob(152963, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Ha'kass is a naga lord located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -4317,7 +4234,7 @@ NS.RegisterNamedMob(152963, {
 -- === END: 152963 ===
 
 -- === ENTRY: 148454 ===
--- generated: d7c093351245
+-- generated: 2f9bb52da491
 NS.RegisterNamedMob(148454, {
     name = "Glimmershell Crab",
     subtitle = "Hermit crab",
@@ -4336,7 +4253,6 @@ NS.RegisterNamedMob(148454, {
 
         Several are found caged in the Grand Menagerie in Tazavesh, the Veiled Market.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297584,
@@ -4388,7 +4304,7 @@ NS.RegisterNamedMob(154705, {
 -- === END: 154705 ===
 
 -- === ENTRY: 152553 ===
--- generated: 76913facb948
+-- generated: 5f4bbf94cd83
 NS.RegisterNamedMob(152553, {
     name = "Garnetscale",
     subtitle = "Dragon turtle",
@@ -4402,7 +4318,6 @@ NS.RegisterNamedMob(152553, {
         { "Status", "Killable" },
     },
     summary = [=[Garnetscale is a dragon turtle located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265445,
@@ -4440,7 +4355,7 @@ NS.RegisterNamedMob(152553, {
 -- === END: 152553 ===
 
 -- === ENTRY: 152426 ===
--- generated: e691c6a294a1
+-- generated: 4b9f89043e97
 NS.RegisterNamedMob(152426, {
     name = "Glimmershell Hulk",
     subtitle = "Hermit crab",
@@ -4456,7 +4371,6 @@ NS.RegisterNamedMob(152426, {
     summary = [=[
         Glimmershell Hulks are hermit crabs located in Dragon's Teeth Basin in Nazjatar. While they are usually quite peaceful, they will turn hostile on anyone who breaks their eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297665,
@@ -4482,7 +4396,7 @@ NS.RegisterNamedMob(152426, {
 -- === END: 152426 ===
 
 -- === ENTRY: 154935 ===
--- generated: 273da76927ab
+-- generated: a54109c618e7
 NS.RegisterNamedMob(154935, {
     name = "Gorgonian Scavenger",
     subtitle = "Deepsea crab",
@@ -4496,7 +4410,6 @@ NS.RegisterNamedMob(154935, {
         { "Status", "Killable" },
     },
     summary = [=[Gorgonian Scavengers are deepsea crabs located in Gorgonian Overlook in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243563,
@@ -4517,7 +4430,7 @@ NS.RegisterNamedMob(154935, {
 -- === END: 154935 ===
 
 -- === ENTRY: 152046 ===
--- generated: 5484495f4f3a
+-- generated: 9b0c5ef9b74b
 NS.RegisterNamedMob(152046, {
     name = "Sandel Fin",
     subtitle = "Gilgoblin · Unshackled",
@@ -4534,7 +4447,6 @@ NS.RegisterNamedMob(152046, {
     summary = [=[
         Sandel Fin is a gilgoblin located in Nazjatar. He was mindcontrolled by a Lesser Zoatroid, forcing the Horde adventurer and Neri Sharpfin to kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Conversion",
@@ -4551,7 +4463,7 @@ NS.RegisterNamedMob(152046, {
 -- === END: 152046 ===
 
 -- === ENTRY: 152548 ===
--- generated: 8392d83a6d79
+-- generated: fe9aa3f66c79
 NS.RegisterNamedMob(152548, {
     name = "Scale Matriarch Gratinax",
     subtitle = "Hydra",
@@ -4565,7 +4477,6 @@ NS.RegisterNamedMob(152548, {
         { "Status", "Killable" },
     },
     summary = [=[Scale Matriarch Gratinax is a hydra located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266151,
@@ -4642,7 +4553,7 @@ NS.RegisterNamedMob(154711, {
 -- === END: 154711 ===
 
 -- === ENTRY: 152687 ===
--- generated: 063def0326f8
+-- generated: bf1d93d0ed2e
 NS.RegisterNamedMob(152687, {
     name = "Gusting Soldier",
     subtitle = "Unbound air elemental",
@@ -4656,7 +4567,6 @@ NS.RegisterNamedMob(152687, {
         { "Status", "Killable" },
     },
     summary = [=[Gusting Soldiers are unbound air elementals located at the Roiling Vortex in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -4726,7 +4636,7 @@ NS.RegisterNamedMob(153304, {
 -- === END: 153304 ===
 
 -- === ENTRY: 150696 ===
--- generated: 19cd8e9f5c47
+-- generated: db08c6b86b36
 NS.RegisterNamedMob(150696, {
     name = "Fathom Ray Broodkeeper",
     subtitle = "Fathom ray",
@@ -4740,7 +4650,6 @@ NS.RegisterNamedMob(150696, {
         { "Status", "Killable" },
     },
     summary = [=[Fathom Ray Broodkeepers are fathom rays located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297230,
@@ -4780,7 +4689,7 @@ NS.RegisterNamedMob(150696, {
 -- === END: 150696 ===
 
 -- === ENTRY: 153308 ===
--- generated: a63328fef202
+-- generated: 2bde37067c42
 NS.RegisterNamedMob(153308, {
     name = "Fury of Azshara",
     subtitle = "Arcanamental",
@@ -4794,7 +4703,6 @@ NS.RegisterNamedMob(153308, {
         { "Status", "Killable" },
     },
     summary = [=[Furies of Azshara are arcanamentals located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304180,
@@ -4847,7 +4755,7 @@ NS.RegisterNamedMob(153308, {
 -- === END: 153308 ===
 
 -- === ENTRY: 152164 ===
--- generated: ec87970de3b9
+-- generated: d7d50710b997
 NS.RegisterNamedMob(152164, {
     name = "Frenzied Elemental",
     subtitle = "Unbound water elemental",
@@ -4861,7 +4769,6 @@ NS.RegisterNamedMob(152164, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Elementals are unbound water elementals located at the Drowned Market in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300110,
@@ -4914,7 +4821,7 @@ NS.RegisterNamedMob(152564, {
 -- === END: 152564 ===
 
 -- === ENTRY: 152323 ===
--- generated: 8a2a8bd55bbd
+-- generated: b1caa81c865e
 NS.RegisterNamedMob(152323, {
     name = "King Gakula",
     subtitle = "Murloc · Bloodfin tribe",
@@ -4932,7 +4839,6 @@ NS.RegisterNamedMob(152323, {
     summary = [=[
         King Gakula is a murloc located at Bloodfin Village in Nazjatar. He spawns after shooing some Bloodfin Tadpoles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299992,
@@ -4977,7 +4883,7 @@ NS.RegisterNamedMob(152323, {
 -- === END: 152323 ===
 
 -- === ENTRY: 152445 ===
--- generated: 2211a193f870
+-- generated: 44d866f4d7e2
 NS.RegisterNamedMob(152445, {
     name = "Glimmershell Crawler",
     subtitle = "Hermit crab",
@@ -4993,7 +4899,6 @@ NS.RegisterNamedMob(152445, {
     summary = [=[
         Glimmershell Crawlers are hermit crabs located in Dragon's Teeth Basin in Nazjatar. While they are usually quite peaceful, they will turn hostile on anyone who breaks their eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297662,
@@ -5019,7 +4924,7 @@ NS.RegisterNamedMob(152445, {
 -- === END: 152445 ===
 
 -- === ENTRY: 152968 ===
--- generated: 6a28828482f4
+-- generated: 1e2fdddc0e1e
 NS.RegisterNamedMob(152968, {
     name = "Gler'thogg",
     subtitle = "Merciless one",
@@ -5033,7 +4938,6 @@ NS.RegisterNamedMob(152968, {
         { "Status", "Killable" },
     },
     summary = [=[Gler'thogg is a merciless one located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -5060,7 +4964,7 @@ NS.RegisterNamedMob(152968, {
 -- === END: 152968 ===
 
 -- === ENTRY: 150864 ===
--- generated: afe29c65a3dd
+-- generated: 5163baaf5ee9
 NS.RegisterNamedMob(150864, {
     name = "Herald of Salgos",
     subtitle = "Sandstorm elemental",
@@ -5074,7 +4978,6 @@ NS.RegisterNamedMob(150864, {
         { "Status", "Killable" },
     },
     summary = [=[Herald of Salgos is a sandstorm elemental summoned in Mardivas's Laboratory in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304927,
@@ -5113,7 +5016,7 @@ NS.RegisterNamedMob(150864, {
 -- === END: 150864 ===
 
 -- === ENTRY: 151769 ===
--- generated: 2fe3c8fea80d
+-- generated: 958475439d02
 NS.RegisterNamedMob(151769, {
     name = "Hungry Lasher",
     subtitle = "Lasher",
@@ -5129,7 +5032,6 @@ NS.RegisterNamedMob(151769, {
     summary = [=[
         The Hungry Lasher is a lasher summoned by planting a Germinating Seed (starter) in the Fertile Soil in the Coral Grove in Nazjatar. The lasher must be fed ten Bloated Seaflies in order to grow to its maximum size.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278052,
@@ -5157,7 +5059,7 @@ NS.RegisterNamedMob(151769, {
 -- === END: 151769 ===
 
 -- === ENTRY: 152262 ===
--- generated: e2e2b2234b92
+-- generated: 7212979cebb2
 NS.RegisterNamedMob(152262, {
     name = "Highborne Spellweaver",
     subtitle = "Night elf · Highborne",
@@ -5172,7 +5074,6 @@ NS.RegisterNamedMob(152262, {
         { "Status", "Killable" },
     },
     summary = [=[Highborne Spellweavers are night elf ghosts located in the Drowned Market in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270543,
@@ -5210,7 +5111,7 @@ NS.RegisterNamedMob(152262, {
 -- === END: 152262 ===
 
 -- === ENTRY: 149722 ===
--- generated: 1a284135c1a5
+-- generated: c328b28bc04b
 NS.RegisterNamedMob(149722, {
     name = "Highborne Noble",
     subtitle = "Night elf · Highborne",
@@ -5224,7 +5125,6 @@ NS.RegisterNamedMob(149722, {
         { "Location", "Highborne Estates, Nazjatar" },
     },
     summary = [=[Highborne Nobles are night elf ghosts located at the Highborne Estates in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270543,
@@ -5266,7 +5166,7 @@ NS.RegisterNamedMob(149722, {
 -- === END: 149722 ===
 
 -- === ENTRY: 152235 ===
--- generated: b3d2e5b1e8df
+-- generated: da6491572ab9
 NS.RegisterNamedMob(152235, {
     name = "Highborne Arcanist",
     subtitle = "Night elf · Highborne",
@@ -5284,7 +5184,6 @@ NS.RegisterNamedMob(152235, {
     summary = [=[
         Highborne Arcanists are night elf ghosts of the Highborne located in Nazjatar. Some initially refused to believe that Queen Azshara abandoned them and their city, but Shandris Feathermoon sent an Alliance adventurer to comfort them and tell them of Azshara's betrayal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270543,
@@ -5316,7 +5215,7 @@ NS.RegisterNamedMob(152235, {
 -- === END: 152235 ===
 
 -- === ENTRY: 151423 ===
--- generated: b26d6e7617ff
+-- generated: 725460d9eac3
 NS.RegisterNamedMob(151423, {
     name = "Highborne Enforcer",
     subtitle = "Night elf · Highborne",
@@ -5331,7 +5230,6 @@ NS.RegisterNamedMob(151423, {
         { "Status", "Killable" },
     },
     summary = [=[Highborne Enforcers are night elf ghosts located in the Drowned Market in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293458,
@@ -5376,7 +5274,7 @@ NS.RegisterNamedMob(154990, {
 -- === END: 154990 ===
 
 -- === ENTRY: 152070 ===
--- generated: d28e61af2de5
+-- generated: 48bed83c33b2
 NS.RegisterNamedMob(152070, {
     name = "Highborne Guardian",
     subtitle = "Night elf · Highborne",
@@ -5390,7 +5288,6 @@ NS.RegisterNamedMob(152070, {
         { "Location", "Highborne Estates, Nazjatar" },
     },
     summary = [=[Highborne Guardians are night elf ghosts located at the Highborne Estates in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293458,
@@ -5414,7 +5311,7 @@ NS.RegisterNamedMob(152070, {
 -- === END: 152070 ===
 
 -- === ENTRY: 153078 ===
--- generated: af9f6f56efef
+-- generated: 1074b778b8c4
 NS.RegisterNamedMob(153078, {
     name = "Hand of Azshara",
     subtitle = "Naga centaur · Azshara's Royal Guard",
@@ -5429,7 +5326,6 @@ NS.RegisterNamedMob(153078, {
         { "Status", "Killable" },
     },
     summary = [=[The Hands of Azshara are naga located at the Gate of the Queen in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303762,
@@ -5465,7 +5361,7 @@ NS.RegisterNamedMob(153078, {
 -- === END: 153078 ===
 
 -- === ENTRY: 152244 ===
--- generated: 185b36ca702a
+-- generated: f165c6cd7776
 NS.RegisterNamedMob(152244, {
     name = "Highborne Sharpshooter",
     subtitle = "Night elf · Highborne",
@@ -5481,7 +5377,6 @@ NS.RegisterNamedMob(152244, {
         { "Status", "Killable" },
     },
     summary = [=[Highborne Sharpshooters are night elf ghosts located in the Drowned Market in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295496,
@@ -5515,7 +5410,7 @@ NS.RegisterNamedMob(152244, {
 -- === END: 152244 ===
 
 -- === ENTRY: 152069 ===
--- generated: 167a69106143
+-- generated: 645d5873d584
 NS.RegisterNamedMob(152069, {
     name = "Highborne Magus",
     subtitle = "Night elf · Highborne",
@@ -5529,7 +5424,6 @@ NS.RegisterNamedMob(152069, {
         { "Location", "Highborne Estates, Nazjatar" },
     },
     summary = [=[Highborne Magus are night elf ghosts located at the Highborne Estates in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270543,
@@ -5620,7 +5514,7 @@ NS.RegisterNamedMob(155635, {
 -- === END: 155635 ===
 
 -- === ENTRY: 152071 ===
--- generated: 6e3191b4d9f5
+-- generated: 2a081a42a6f3
 NS.RegisterNamedMob(152071, {
     name = "Highborne Erudite",
     subtitle = "Night elf · Highborne",
@@ -5634,7 +5528,6 @@ NS.RegisterNamedMob(152071, {
         { "Location", "Highborne Estates, Nazjatar" },
     },
     summary = [=[Highborne Erudites are night elf ghosts located at the Highborne Estates in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293705,
@@ -5701,7 +5594,7 @@ NS.RegisterNamedMob(154709, {
 -- === END: 154709 ===
 
 -- === ENTRY: 152984 ===
--- generated: 34be5b2c5263
+-- generated: b0abc586c642
 NS.RegisterNamedMob(152984, {
     name = "Haggronar",
     subtitle = "Sea giant",
@@ -5715,7 +5608,6 @@ NS.RegisterNamedMob(152984, {
         { "Status", "Killable" },
     },
     summary = [=[Haggronar is a sea giant located behind Elun'alor Temple in Zin-Azshari in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224717,
@@ -5743,7 +5635,7 @@ NS.RegisterNamedMob(152984, {
 -- === END: 152984 ===
 
 -- === ENTRY: 152893 ===
--- generated: 810e939d3c5c
+-- generated: 68e65371638a
 NS.RegisterNamedMob(152893, {
     name = "Highborne Echo",
     subtitle = "Night elf · Highborne",
@@ -5758,7 +5650,6 @@ NS.RegisterNamedMob(152893, {
         { "Status", "Killable" },
     },
     summary = [=[Highborne Echoes are night elf ghosts located at the Highborne Estates in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293458,
@@ -5790,7 +5681,7 @@ NS.RegisterNamedMob(152893, {
 -- === END: 152893 ===
 
 -- === ENTRY: 154950 ===
--- generated: 7ab886fae17e
+-- generated: d9d0b399832d
 NS.RegisterNamedMob(154950, {
     name = "Herald of the Queen",
     subtitle = "Naga",
@@ -5806,7 +5697,6 @@ NS.RegisterNamedMob(154950, {
     summary = [=[
         The Herald of the Queen is a naga located in the Void Chamber in Nazjatar where she is trying to convert Mak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303301,
@@ -5837,7 +5727,7 @@ NS.RegisterNamedMob(154950, {
 -- === END: 154950 ===
 
 -- === ENTRY: 153682 ===
--- generated: ce66d10631be
+-- generated: 06498828590a
 NS.RegisterNamedMob(153682, {
     name = "Harpoon Cannon",
     subtitle = "Cannon",
@@ -5851,7 +5741,6 @@ NS.RegisterNamedMob(153682, {
         { "Status", "Destroyable" },
     },
     summary = [=[Harpoon Cannons are cannons found at the Spears of Azshara in Nazjatar during The Lords of Water.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298490,
@@ -5869,7 +5758,7 @@ NS.RegisterNamedMob(153682, {
 -- === END: 153682 ===
 
 -- === ENTRY: 153933 ===
--- generated: b3b6af4b5a41
+-- generated: 7f871cfa668b
 NS.RegisterNamedMob(153933, {
     name = "Hissing Steamrager",
     subtitle = "Unbound air elemental",
@@ -5885,7 +5774,6 @@ NS.RegisterNamedMob(153933, {
     summary = [=[
         Hissing Steamragers are unbound air elementals that have a chance to spawn whenever a Steam Fissure is plugged at the Dragon's Teeth Basin in Nazjatar during A Steamy Situation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304821,
@@ -5938,7 +5826,7 @@ NS.RegisterNamedMob(151810, {
 -- === END: 151810 ===
 
 -- === ENTRY: 145324 ===
--- generated: 96ecaec9525d
+-- generated: 859b076befc6
 NS.RegisterNamedMob(145324, {
     name = "Imperial Defender",
     subtitle = "Naga elite · Azshara's Royal Guard",
@@ -5954,7 +5842,6 @@ NS.RegisterNamedMob(145324, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Defenders are naga elites located at the Gate of the Queen in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303830,
@@ -6000,7 +5887,7 @@ NS.RegisterNamedMob(145324, {
 -- === END: 145324 ===
 
 -- === ENTRY: 148391 ===
--- generated: 28f7b03c50ed
+-- generated: f141aeb462c6
 NS.RegisterNamedMob(148391, {
     name = "Kil'karrok Scavenger",
     subtitle = "Makrura · Kil'karrok",
@@ -6015,7 +5902,6 @@ NS.RegisterNamedMob(148391, {
         { "Status", "Killable" },
     },
     summary = [=[Kil'karrok Scavengers are makrura that roam Kal'methir in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297939,
@@ -6047,7 +5933,7 @@ NS.RegisterNamedMob(148391, {
 -- === END: 148391 ===
 
 -- === ENTRY: 153263 ===
--- generated: 0bdcdf7d9883
+-- generated: b84d96accf3d
 NS.RegisterNamedMob(153263, {
     name = "Kritch",
     subtitle = "Makrura",
@@ -6063,7 +5949,6 @@ NS.RegisterNamedMob(153263, {
     summary = [=[
         Kritch is a makrura located in Darkwater Cavern in Nazjatar. Once killed, nearby Tidelost Refugees will flee the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298945,
@@ -6093,7 +5978,7 @@ NS.RegisterNamedMob(153263, {
 -- === END: 153263 ===
 
 -- === ENTRY: 153019 ===
--- generated: a215c8dff128
+-- generated: 9d56823a5de5
 NS.RegisterNamedMob(153019, {
     name = "Commander Kresh",
     subtitle = "Naga",
@@ -6107,7 +5992,6 @@ NS.RegisterNamedMob(153019, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Kresh is a naga located in Gorgonian Overlook in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303160,
@@ -6162,7 +6046,7 @@ NS.RegisterNamedMob(153019, {
 -- === END: 153019 ===
 
 -- === ENTRY: 152412 ===
--- generated: 1a570f8dd302
+-- generated: 87200ce06ff6
 NS.RegisterNamedMob(152412, {
     name = "Kil'karrok Tidal Shaman",
     subtitle = "Makrura · Kil'karrok",
@@ -6177,7 +6061,6 @@ NS.RegisterNamedMob(152412, {
         { "Status", "Killable" },
     },
     summary = [=[Kil'karrok Tidal Shaman are makrura that roam Kal'methir in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298826,
@@ -6221,7 +6104,7 @@ NS.RegisterNamedMob(152412, {
 -- === END: 152412 ===
 
 -- === ENTRY: 152411 ===
--- generated: b9be20348788
+-- generated: 0c29d978e032
 NS.RegisterNamedMob(152411, {
     name = "Kil'karrok Seer",
     subtitle = "Makrura · Kil'karrok",
@@ -6236,7 +6119,6 @@ NS.RegisterNamedMob(152411, {
         { "Status", "Killable" },
     },
     summary = [=[Kil'karrok Seers are makrura that roam Kal'methir in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298820,
@@ -6273,7 +6155,7 @@ NS.RegisterNamedMob(152411, {
 -- === END: 152411 ===
 
 -- === ENTRY: 152567 ===
--- generated: e2c3514d6ec3
+-- generated: 1e373718c7ea
 NS.RegisterNamedMob(152567, {
     name = "Kelpwillow",
     subtitle = "Coral ancient",
@@ -6289,7 +6171,6 @@ NS.RegisterNamedMob(152567, {
     summary = [=[
         Kelpwillow is a coral ancient located in Nazjatar. To wake up this ancient, obtain a Prismatic Crystal (item) that are found near waterfalls, find and charm a Muck Slug with the crystal then head towards the ancient with the slug.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299807,
@@ -6331,7 +6212,7 @@ NS.RegisterNamedMob(152567, {
 -- === END: 152567 ===
 
 -- === ENTRY: 154181 ===
--- generated: 4e3c77d69079
+-- generated: 466c86ae17fc
 NS.RegisterNamedMob(154181, {
     name = "Juvenile Snapdragon",
     subtitle = "Snapdragon",
@@ -6345,7 +6226,6 @@ NS.RegisterNamedMob(154181, {
         { "Status", "Killable" },
     },
     summary = [=[Juvenile Snapdragons are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296254,
@@ -6381,7 +6261,7 @@ NS.RegisterNamedMob(154181, {
 -- === END: 154181 ===
 
 -- === ENTRY: 152971 ===
--- generated: dff26e0dc24f
+-- generated: 3a0a0868f48a
 NS.RegisterNamedMob(152971, {
     name = "Inquisitor Ithriza",
     subtitle = "Naga elite",
@@ -6395,7 +6275,6 @@ NS.RegisterNamedMob(152971, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Ithriza is a naga elite located in a cave in Dragon's Teeth Basin in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -6413,7 +6292,7 @@ NS.RegisterNamedMob(152971, {
 -- === END: 152971 ===
 
 -- === ENTRY: 145346 ===
--- generated: 33522a9e5639
+-- generated: bcc5b7145f66
 NS.RegisterNamedMob(145346, {
     name = "Kil'karrok Commander",
     subtitle = "Makrura · Kil'karrok",
@@ -6428,7 +6307,6 @@ NS.RegisterNamedMob(145346, {
         { "Status", "Killable" },
     },
     summary = [=[Kil'karrok Commanders are Kil'karrok makrura that roam Kal'methir in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299067,
@@ -6476,7 +6354,7 @@ NS.RegisterNamedMob(145346, {
 -- === END: 145346 ===
 
 -- === ENTRY: 151557 ===
--- generated: cf1d3d8378bf
+-- generated: 6e0b352c9f6a
 NS.RegisterNamedMob(151557, {
     name = "Kaldorei Conjurer",
     subtitle = "Night elf",
@@ -6490,7 +6368,6 @@ NS.RegisterNamedMob(151557, {
         { "Status", "Killable" },
     },
     summary = [=[Kaldorei Conjurers are night elf ghosts located in the Drowned Market in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293705,
@@ -6504,7 +6381,7 @@ NS.RegisterNamedMob(151557, {
 -- === END: 151557 ===
 
 -- === ENTRY: 154569 ===
--- generated: 1181e3eed58e
+-- generated: dbf21351ba83
 NS.RegisterNamedMob(154569, {
     name = "Kelp Anchor",
     subtitle = "Named Creature",
@@ -6515,7 +6392,6 @@ NS.RegisterNamedMob(154569, {
         { "Location", "Nazjatar" },
     },
     summary = [=[Kelp Anchors are located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300614,
@@ -6582,7 +6458,7 @@ NS.RegisterNamedMob(153312, {
 -- === END: 153312 ===
 
 -- === ENTRY: 152448 ===
--- generated: 214b51efac9e
+-- generated: 62238d93ae67
 NS.RegisterNamedMob(152448, {
     name = "Iridescent Glimmershell",
     subtitle = "Hermit crab",
@@ -6596,7 +6472,6 @@ NS.RegisterNamedMob(152448, {
         { "Status", "Killable" },
     },
     summary = [=[Iridescent Glimmershells are hermit crabs located throughout central Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297728,
@@ -6638,7 +6513,7 @@ NS.RegisterNamedMob(152448, {
 -- === END: 152448 ===
 
 -- === ENTRY: 151775 ===
--- generated: 85fba6b6f5e2
+-- generated: 1038cd3f6603
 NS.RegisterNamedMob(151775, {
     name = "Imperial Shaper",
     subtitle = "Naga",
@@ -6651,7 +6526,6 @@ NS.RegisterNamedMob(151775, {
         { "Location", "Nazjatar" },
     },
     summary = [=[Imperial Shapers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262983,
@@ -6692,7 +6566,7 @@ NS.RegisterNamedMob(151775, {
 -- === END: 151775 ===
 
 -- === ENTRY: 152413 ===
--- generated: 7778f65c3f7a
+-- generated: ddc89ec0e554
 NS.RegisterNamedMob(152413, {
     name = "Kil'karrok Hammerclaw",
     subtitle = "Makrura · Kil'karrok",
@@ -6707,7 +6581,6 @@ NS.RegisterNamedMob(152413, {
         { "Status", "Killable" },
     },
     summary = [=[Kil'karrok Hammerclaws are makrura that roam Kal'methir in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298945,
@@ -6756,7 +6629,7 @@ NS.RegisterNamedMob(152413, {
 -- === END: 152413 ===
 
 -- === ENTRY: 148392 ===
--- generated: f8f07d5ffbe1
+-- generated: 0f97dd353d68
 NS.RegisterNamedMob(148392, {
     name = "Kil'karrok Makrura",
     subtitle = "Makrura · Kil'karrok",
@@ -6771,7 +6644,6 @@ NS.RegisterNamedMob(148392, {
         { "Status", "Killable" },
     },
     summary = [=[Kil'karrok Makrura are makrura that roam Kal'methir in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298945,
@@ -6813,7 +6685,7 @@ NS.RegisterNamedMob(148392, {
 -- === END: 148392 ===
 
 -- === ENTRY: 153327 ===
--- generated: 80d4130f2085
+-- generated: 7b16669924fb
 NS.RegisterNamedMob(153327, {
     name = "Infestation of Madness",
     subtitle = "Merciless one",
@@ -6829,7 +6701,6 @@ NS.RegisterNamedMob(153327, {
     summary = [=[
         Infestation of Madness is a merciless one located at the top spire in Kal'methir Citadel in Nazjatar during Infestation of Madness (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299401,
@@ -6910,7 +6781,7 @@ NS.RegisterNamedMob(153303, {
 -- === END: 153303 ===
 
 -- === ENTRY: 152549 ===
--- generated: 816039cb6b3e
+-- generated: c6bc48ab8ce5
 NS.RegisterNamedMob(152549, {
     name = "Lost Algan",
     subtitle = "Algan",
@@ -6924,7 +6795,6 @@ NS.RegisterNamedMob(152549, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Algan are algan located at the Ashen Strand in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304481,
@@ -6949,7 +6819,7 @@ NS.RegisterNamedMob(152549, {
 -- === END: 152549 ===
 
 -- === ENTRY: 152161 ===
--- generated: 7b4aac1196de
+-- generated: 38a9bb425ab9
 NS.RegisterNamedMob(152161, {
     name = "Maddened Soul",
     subtitle = "Named Creature",
@@ -6961,7 +6831,6 @@ NS.RegisterNamedMob(152161, {
         { "Status", "Killable" },
     },
     summary = [=[Maddened Souls are banshees and spectres located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274968,
@@ -6990,7 +6859,7 @@ NS.RegisterNamedMob(152161, {
 -- === END: 152161 ===
 
 -- === ENTRY: 155811 ===
--- generated: c2d49290b9c9
+-- generated: 24975f606032
 NS.RegisterNamedMob(155811, {
     name = "Commander Minzera",
     subtitle = "Naga centaur · Zanj'ir",
@@ -7005,7 +6874,6 @@ NS.RegisterNamedMob(155811, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Minzera is a naga centaur located at Alathir Spire in Nazjatar when the area is occupied.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303762,
@@ -7044,7 +6912,7 @@ NS.RegisterNamedMob(155811, {
 -- === END: 155811 ===
 
 -- === ENTRY: 152966 ===
--- generated: 39b126b9877a
+-- generated: 02f87659b8d4
 NS.RegisterNamedMob(152966, {
     name = "Lady Narjiss",
     subtitle = "Naga centaur",
@@ -7058,7 +6926,6 @@ NS.RegisterNamedMob(152966, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Narjiss is a naga centaur located in Zanj'ir Terrace in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270603,
@@ -7076,7 +6943,7 @@ NS.RegisterNamedMob(152966, {
 -- === END: 152966 ===
 
 -- === ENTRY: 152790 ===
--- generated: ce7cb235a0f6
+-- generated: 861d7733e063
 NS.RegisterNamedMob(152790, {
     name = "Muck Creeper",
     subtitle = "Sea slug",
@@ -7092,7 +6959,6 @@ NS.RegisterNamedMob(152790, {
     summary = [=[
         Muck Creepers are sea slugs located in Nazjatar. Sometimes they can be seen following a Sea Spireshell.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302237,
@@ -7112,7 +6978,7 @@ NS.RegisterNamedMob(152790, {
 -- === END: 152790 ===
 
 -- === ENTRY: 152534 ===
--- generated: a3e624eddbfc
+-- generated: 7bb19a068e2e
 NS.RegisterNamedMob(152534, {
     name = "Merciless Controller",
     subtitle = "Merciless one",
@@ -7126,7 +6992,6 @@ NS.RegisterNamedMob(152534, {
         { "Status", "Killable" },
     },
     summary = [=[Merciless Controller is a merciless one located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295029,
@@ -7154,7 +7019,7 @@ NS.RegisterNamedMob(152534, {
 -- === END: 152534 ===
 
 -- === ENTRY: 152555 ===
--- generated: 56d0db9e0a0b
+-- generated: ca72026cd86a
 NS.RegisterNamedMob(152555, {
     name = "Elderspawn Nalaada",
     subtitle = "Eel",
@@ -7168,7 +7033,6 @@ NS.RegisterNamedMob(152555, {
         { "Status", "Killable" },
     },
     summary = [=[Elderspawn Nalaada is an eel located in the Spears of Azshara in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300610,
@@ -7228,7 +7092,7 @@ NS.RegisterNamedMob(154725, {
 -- === END: 154725 ===
 
 -- === ENTRY: 152729 ===
--- generated: 514e54d11198
+-- generated: cd94b90afc5e
 NS.RegisterNamedMob(152729, {
     name = "Moon Priestess Liara",
     subtitle = "Night elf",
@@ -7246,7 +7110,6 @@ NS.RegisterNamedMob(152729, {
 
         It's recommended to gain the buff from Deepcoral Pod before the fight. Turn away from her and jump repeatedly to maintain distance from the effects of Mental Collapse until the spell expires.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277009,
@@ -7286,7 +7149,7 @@ NS.RegisterNamedMob(152729, {
 -- === END: 152729 ===
 
 -- === ENTRY: 153675 ===
--- generated: 79fe2931d8f7
+-- generated: fb1e01464a0f
 NS.RegisterNamedMob(153675, {
     name = "Nazarduun",
     subtitle = "Naga elite",
@@ -7300,7 +7163,6 @@ NS.RegisterNamedMob(153675, {
         { "Status", "Killable" },
     },
     summary = [=[Nazarduun is a naga elite located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303830,
@@ -7332,7 +7194,7 @@ NS.RegisterNamedMob(153675, {
 -- === END: 153675 ===
 
 -- === ENTRY: 152676 ===
--- generated: 8482bf9fcd60
+-- generated: a44b0978237a
 NS.RegisterNamedMob(152676, {
     name = "Living Water",
     subtitle = "Ooze",
@@ -7347,7 +7209,6 @@ NS.RegisterNamedMob(152676, {
         { "Status", "Killable" },
     },
     summary = [=[Living Waters are oozelings located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -7365,7 +7226,7 @@ NS.RegisterNamedMob(152676, {
 -- === END: 152676 ===
 
 -- === ENTRY: 153476 ===
--- generated: 61f7819680c0
+-- generated: cc17f8d17b72
 NS.RegisterNamedMob(153476, {
     name = "Mind-Shackled Ankoan",
     subtitle = "Ankoan · Waveblade Ankoan",
@@ -7382,7 +7243,6 @@ NS.RegisterNamedMob(153476, {
     summary = [=[
         Mind-Shackled Ankoan are ankoan located in Deepsea Slave Pen in Nazjatar. They are actually Umai, Imara, and Adaru.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270603,
@@ -7442,7 +7302,7 @@ NS.RegisterNamedMob(145322, {
 -- === END: 145322 ===
 
 -- === ENTRY: lesser_zoatroid ===
--- generated: b47a05b7cf04
+-- generated: 6e857add8de2
 NS.RegisterNamedMob("lesser_zoatroid", {
     name = "Lesser Zoatroid",
     subtitle = "Merciless one",
@@ -7458,7 +7318,6 @@ NS.RegisterNamedMob("lesser_zoatroid", {
     summary = [=[
         Lesser Zoatroids are merciless ones located in Nazjatar. Some of them spawn from Merciless Eggs in Ashen Strand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295029,
@@ -7489,7 +7348,7 @@ NS.RegisterNamedMob("lesser_zoatroid", {
 -- === END: lesser_zoatroid ===
 
 -- === ENTRY: 152879 ===
--- generated: 507ad02ab638
+-- generated: bd0649a18a8a
 NS.RegisterNamedMob(152879, {
     name = "Lady Naz'jess",
     subtitle = "Naga · Zanj'ir",
@@ -7504,7 +7363,6 @@ NS.RegisterNamedMob(152879, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Naz'jess is a naga located at the Zanj'ir Terrace in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38033,
@@ -7527,7 +7385,7 @@ NS.RegisterNamedMob(152879, {
 -- === END: 152879 ===
 
 -- === ENTRY: 153250 ===
--- generated: bd8efff1700b
+-- generated: d51d3400fba9
 NS.RegisterNamedMob(153250, {
     name = "Hoarder Moarrgl",
     subtitle = "Murloc · Bloodfin tribe",
@@ -7542,7 +7400,6 @@ NS.RegisterNamedMob(153250, {
         { "Status", "Killable" },
     },
     summary = [=[Hoarder Moarrgl is a murloc located in Bloodfin Village in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299893,
@@ -7589,7 +7446,7 @@ NS.RegisterNamedMob(153250, {
 -- === END: 153250 ===
 
 -- === ENTRY: 150928 ===
--- generated: b38d00329e52
+-- generated: e33df4d1b137
 NS.RegisterNamedMob(150928, {
     name = "Moghiea",
     subtitle = "Slag elemental",
@@ -7603,7 +7460,6 @@ NS.RegisterNamedMob(150928, {
         { "Status", "Killable" },
     },
     summary = [=[Moghiea is a slag elemental summoned in Mardivas's Laboratory in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301888,
@@ -7677,7 +7533,7 @@ NS.RegisterNamedMob(144644, {
 -- === END: 144644 ===
 
 -- === ENTRY: 154148 ===
--- generated: 5ae2e40e72de
+-- generated: 9269b52c439c
 NS.RegisterNamedMob(154148, {
     name = "Tidemistress Leth'sindra",
     subtitle = "Naga",
@@ -7693,7 +7549,6 @@ NS.RegisterNamedMob(154148, {
     summary = [=[
         Tidemistress Leth'sindra is a naga located in Nazjatar. Disturb five Undisturbed Specimen to summon this naga.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303523,
@@ -7782,7 +7637,7 @@ NS.RegisterNamedMob(152710, {
 -- === END: 152710 ===
 
 -- === ENTRY: 154509 ===
--- generated: acb7d2572e90
+-- generated: 6cfe66ef72cb
 NS.RegisterNamedMob(154509, {
     name = "Varel Pansong",
     subtitle = "Night elf · Highborne",
@@ -7799,7 +7654,6 @@ NS.RegisterNamedMob(154509, {
     summary = [=[
         Varel Pansong is a night elf ghost located at the Highborne Estates in Nazjatar. He is summoned when the adventurer interacts with the Ruined Mixing Stand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305025,
@@ -7824,7 +7678,7 @@ NS.RegisterNamedMob(154509, {
 -- === END: 154509 ===
 
 -- === ENTRY: 152465 ===
--- generated: 06e7f75fd9f5
+-- generated: 73a756433a50
 NS.RegisterNamedMob(152465, {
     name = "Needlespine",
     subtitle = "Chitterspine",
@@ -7838,7 +7692,6 @@ NS.RegisterNamedMob(152465, {
         { "Status", "Killable" },
     },
     summary = [=[Needlespine is a chitterspine located in Frostbrine Cave in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302302,
@@ -7873,7 +7726,7 @@ NS.RegisterNamedMob(152465, {
 -- === END: 152465 ===
 
 -- === ENTRY: 152791 ===
--- generated: 64937b80210d
+-- generated: 391cd1a4c525
 NS.RegisterNamedMob(152791, {
     name = "Prismatic Slug",
     subtitle = "Sea slug",
@@ -7887,7 +7740,6 @@ NS.RegisterNamedMob(152791, {
         { "Status", "Killable" },
     },
     summary = [=[Prismatic Slugs are sea slugs located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302237,
@@ -7903,7 +7755,7 @@ NS.RegisterNamedMob(152791, {
 -- === END: 152791 ===
 
 -- === ENTRY: 145970 ===
--- generated: ba80172ab428
+-- generated: be44a687f82d
 NS.RegisterNamedMob(145970, {
     name = "Razorshell Turtle",
     subtitle = "Dragon turtle",
@@ -7917,7 +7769,6 @@ NS.RegisterNamedMob(145970, {
         { "Status", "Killable" },
     },
     summary = [=[Razorshell Turtles are dragon turtles located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -7935,7 +7786,7 @@ NS.RegisterNamedMob(145970, {
 -- === END: 145970 ===
 
 -- === ENTRY: 152683 ===
--- generated: fb0595c382bd
+-- generated: eca9ab062ed2
 NS.RegisterNamedMob(152683, {
     name = "Raging Tempest (Nazjatar)",
     subtitle = "Air elemental",
@@ -7949,7 +7800,6 @@ NS.RegisterNamedMob(152683, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Tempests are air elementals located in the Spears of Azshara in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269926,
@@ -7975,7 +7825,7 @@ NS.RegisterNamedMob(152683, {
 -- === END: 152683 ===
 
 -- === ENTRY: 152416 ===
--- generated: 30d639e9b9f5
+-- generated: ce73d3c4af9c
 NS.RegisterNamedMob(152416, {
     name = "Allseer Oma'kil",
     subtitle = "Makrura · Kil'karrok",
@@ -7990,7 +7840,6 @@ NS.RegisterNamedMob(152416, {
         { "Status", "Killable" },
     },
     summary = [=[Allseer Oma'kil is a makrura located in Kal'methir in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298026,
@@ -8137,7 +7986,7 @@ NS.RegisterNamedMob(152711, {
 -- === END: 152711 ===
 
 -- === ENTRY: 155836 ===
--- generated: 54df0b50ccf3
+-- generated: 7b25e89b2f41
 NS.RegisterNamedMob(155836, {
     name = "Theurgist Nitara",
     subtitle = "Naga · Azsh'ari",
@@ -8152,7 +8001,6 @@ NS.RegisterNamedMob(155836, {
         { "Status", "Killable" },
     },
     summary = [=[Theurgist Nitara is a naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303320,
@@ -8191,7 +8039,7 @@ NS.RegisterNamedMob(155836, {
 -- === END: 155836 ===
 
 -- === ENTRY: 150856 ===
--- generated: 073f8115991a
+-- generated: 4030fcd563c0
 NS.RegisterNamedMob(150856, {
     name = "Osgen",
     subtitle = "Unbound water elemental",
@@ -8205,7 +8053,6 @@ NS.RegisterNamedMob(150856, {
         { "Status", "Killable" },
     },
     summary = [=[Osgen is an unbound water elemental summoned in Mardivas's Laboratory in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304927,
@@ -8246,7 +8093,7 @@ NS.RegisterNamedMob(150856, {
 -- === END: 150856 ===
 
 -- === ENTRY: 151157 ===
--- generated: 3394e0016b03
+-- generated: 6a7ee97aa317
 NS.RegisterNamedMob(151157, {
     name = "Omus",
     subtitle = "Water elemental",
@@ -8260,7 +8107,6 @@ NS.RegisterNamedMob(151157, {
         { "Status", "Killable" },
     },
     summary = [=[Omus is a water elemental summoned in Mardivas's Laboratory in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304927,
@@ -8313,7 +8159,7 @@ NS.RegisterNamedMob(151157, {
 -- === END: 151157 ===
 
 -- === ENTRY: 152397 ===
--- generated: aebe077081fb
+-- generated: 4c83c5bbeef8
 NS.RegisterNamedMob(152397, {
     name = "Oronu",
     subtitle = "Coral ancient",
@@ -8329,7 +8175,6 @@ NS.RegisterNamedMob(152397, {
     summary = [=[
         Oronu is a coral ancient located in Nazjatar. To wake up this ancient, summon a Drowned Hatchling near it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299807,
@@ -8371,7 +8216,7 @@ NS.RegisterNamedMob(152397, {
 -- === END: 152397 ===
 
 -- === ENTRY: 154863 ===
--- generated: 61cf18d99bae
+-- generated: afcef458df6c
 NS.RegisterNamedMob(154863, {
     name = "Phantom Hippogryph",
     subtitle = "Hippogryph",
@@ -8385,7 +8230,6 @@ NS.RegisterNamedMob(154863, {
         { "Status", "Killable" },
     },
     summary = [=[Phantom Hippogryphs are hippogryph ghosts located in the Drowned Market in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286320,
@@ -8423,7 +8267,7 @@ NS.RegisterNamedMob(154681, {
 -- === END: 154681 ===
 
 -- === ENTRY: 152444 ===
--- generated: 145aa7da78cc
+-- generated: dacc385a4bc7
 NS.RegisterNamedMob(152444, {
     name = "Prowling Snapdragon",
     subtitle = "Snapdragon",
@@ -8437,7 +8281,6 @@ NS.RegisterNamedMob(152444, {
         { "Status", "Killable" },
     },
     summary = [=[Prowling Snapdragons are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296254,
@@ -8486,7 +8329,7 @@ NS.RegisterNamedMob(151534, {
 -- === END: 151534 ===
 
 -- === ENTRY: 152792 ===
--- generated: 5a4158bc3f27
+-- generated: 0d13411b1330
 NS.RegisterNamedMob(152792, {
     name = "Prismatic Spireshell",
     subtitle = "Snail",
@@ -8499,7 +8342,6 @@ NS.RegisterNamedMob(152792, {
         { "Location", "Nazjatar" },
     },
     summary = [=[Prismatic Spireshells are snails located just southwest of the Gate of the Queen in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302179,
@@ -8513,7 +8355,7 @@ NS.RegisterNamedMob(152792, {
 -- === END: 152792 ===
 
 -- === ENTRY: 154624 ===
--- generated: 1bae52803a5f
+-- generated: af877b165cab
 NS.RegisterNamedMob(154624, {
     name = "Phantom Nightsaber",
     subtitle = "Spectral saber",
@@ -8527,7 +8369,6 @@ NS.RegisterNamedMob(154624, {
         { "Status", "Killable" },
     },
     summary = [=[Phantom Nightsabers are spectral nightsabers found at the Drowned Market in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -8546,7 +8387,7 @@ NS.RegisterNamedMob(154624, {
 -- === END: 154624 ===
 
 -- === ENTRY: 154674 ===
--- generated: 1fe2c1d4e2d9
+-- generated: 773247c20a29
 NS.RegisterNamedMob(154674, {
     name = "Merchant Renrotta",
     subtitle = "Spectre · Highborne",
@@ -8561,7 +8402,6 @@ NS.RegisterNamedMob(154674, {
         { "Status", "Killable" },
     },
     summary = [=[Merchant Renrotta is a spectre located in the Drowned Market in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304931,
@@ -8584,7 +8424,7 @@ NS.RegisterNamedMob(154674, {
 -- === END: 154674 ===
 
 -- === ENTRY: 152565 ===
--- generated: 8f33806f3f90
+-- generated: 2c6a72bd7878
 NS.RegisterNamedMob(152565, {
     name = "Seashelf Reefwalker",
     subtitle = "Coral ancient",
@@ -8598,7 +8438,6 @@ NS.RegisterNamedMob(152565, {
         { "Status", "Killable" },
     },
     summary = [=[Seashelf Reefwalkers are coral ancients located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299434,
@@ -8633,7 +8472,7 @@ NS.RegisterNamedMob(152565, {
 -- === END: 152565 ===
 
 -- === ENTRY: 154670 ===
--- generated: 64e987b2e2b5
+-- generated: 1ee6d1db8183
 NS.RegisterNamedMob(154670, {
     name = "Weeping Sanya",
     subtitle = "Banshee · Highborne",
@@ -8648,7 +8487,6 @@ NS.RegisterNamedMob(154670, {
         { "Status", "Killable" },
     },
     summary = [=[Weeping Sanya is a banshee located in Drowned Market in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304931,
@@ -8671,7 +8509,7 @@ NS.RegisterNamedMob(154670, {
 -- === END: 154670 ===
 
 -- === ENTRY: 151154 ===
--- generated: 4b4471202151
+-- generated: c3bc258ec90f
 NS.RegisterNamedMob(151154, {
     name = "Salgos the Eternal",
     subtitle = "Unbound earth elemental",
@@ -8685,7 +8523,6 @@ NS.RegisterNamedMob(151154, {
         { "Status", "Killable" },
     },
     summary = [=[Salgos the Eternal is an unbound earth elemental summoned in Mardivas's Laboratory in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304927,
@@ -8736,7 +8573,7 @@ NS.RegisterNamedMob(151154, {
 -- === END: 151154 ===
 
 -- === ENTRY: 145337 ===
--- generated: 82d77fc89c11
+-- generated: eb059ac6ea8a
 NS.RegisterNamedMob(145337, {
     name = "Sandclaw Crab",
     subtitle = "Crab",
@@ -8750,7 +8587,6 @@ NS.RegisterNamedMob(145337, {
         { "Location", "Nazjatar" },
     },
     summary = [=[Sandclaw Crabs are crabs located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244808,
@@ -8796,7 +8632,7 @@ NS.RegisterNamedMob(154698, {
 -- === END: 154698 ===
 
 -- === ENTRY: 154756 ===
--- generated: c31a7021d6e6
+-- generated: da86399512e1
 NS.RegisterNamedMob(154756, {
     name = "Razortooth Snapdragon",
     subtitle = "Snapdragon",
@@ -8810,7 +8646,6 @@ NS.RegisterNamedMob(154756, {
         { "Status", "Killable" },
     },
     summary = [=[Razortooth Snapdragons are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296254,
@@ -8835,7 +8670,7 @@ NS.RegisterNamedMob(154756, {
 -- === END: 154756 ===
 
 -- === ENTRY: 151870 ===
--- generated: 2815d09ceef9
+-- generated: cc718e7a9e68
 NS.RegisterNamedMob(151870, {
     name = "Sandcastle",
     subtitle = "Sand elemental",
@@ -8849,7 +8684,6 @@ NS.RegisterNamedMob(151870, {
         { "Status", "Killable" },
     },
     summary = [=[Sandcastle is a sand elemental located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300474,
@@ -8887,7 +8721,7 @@ NS.RegisterNamedMob(151870, {
 -- === END: 151870 ===
 
 -- === ENTRY: 152962 ===
--- generated: 912e11664a3a
+-- generated: 7df5f5e3003f
 NS.RegisterNamedMob(152962, {
     name = "Commander Sarj'eth",
     subtitle = "Naga",
@@ -8901,7 +8735,6 @@ NS.RegisterNamedMob(152962, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Sarj'eth is a naga located at Zanj'ir Terrace in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -8926,7 +8759,7 @@ NS.RegisterNamedMob(152962, {
 -- === END: 152962 ===
 
 -- === ENTRY: 150583 ===
--- generated: 48b24c0cc63a
+-- generated: 63c96d02aae8
 NS.RegisterNamedMob(150583, {
     name = "Rockweed Shambler",
     subtitle = "Algan",
@@ -8940,7 +8773,6 @@ NS.RegisterNamedMob(150583, {
         { "Status", "Killable" },
     },
     summary = [=[Rockweed Shambler is an algan located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304481,
@@ -8976,7 +8808,7 @@ NS.RegisterNamedMob(150583, {
 -- === END: 150583 ===
 
 -- === ENTRY: 152795 ===
--- generated: 835ae62ac9e6
+-- generated: fb52a28672c2
 NS.RegisterNamedMob(152795, {
     name = "Sandclaw Stoneshell",
     subtitle = "Crab",
@@ -8992,7 +8824,6 @@ NS.RegisterNamedMob(152795, {
     summary = [=[
         The Sandclaw Stoneshell is a crab located in Zin-Azshari in Nazjatar. During the fight, the crab will lay Crab Eggs hatching into Coralback Crabs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255516,
@@ -9074,7 +8905,7 @@ NS.RegisterNamedMob(151327, {
 -- === END: 151327 ===
 
 -- === ENTRY: 151662 ===
--- generated: d3f2801096ad
+-- generated: a50cbd1158b9
 NS.RegisterNamedMob(151662, {
     name = "Tidebinder Sarjezi",
     subtitle = "Naga",
@@ -9090,7 +8921,6 @@ NS.RegisterNamedMob(151662, {
     summary = [=[
         Tidebinder Sarjezi is a naga located inside a cave at Dragon's Teeth Basin in Nazjatar. She's guarding the cage that holds Farseer Ori.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303301,
@@ -9144,7 +8974,7 @@ NS.RegisterNamedMob(154703, {
 -- === END: 154703 ===
 
 -- === ENTRY: 153959 ===
--- generated: ee48de3ceab6
+-- generated: 5fbf0180b8ec
 NS.RegisterNamedMob(153959, {
     name = "Savage Snapdragon",
     subtitle = "Snapdragon",
@@ -9161,7 +8991,6 @@ NS.RegisterNamedMob(153959, {
     summary = [=[
         Savage Snapdragons are snapdragons located at Zanj'ir Terrace in Nazjatar. Feeding them with Chitterspine Roe will turn them into Sated Snapdragons for a few moments.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296254,
@@ -9193,7 +9022,7 @@ NS.RegisterNamedMob(153959, {
 -- === END: 153959 ===
 
 -- === ENTRY: 152793 ===
--- generated: 9cacb190837d
+-- generated: 81024520d1c3
 NS.RegisterNamedMob(152793, {
     name = "Sea Spireshell",
     subtitle = "Snail",
@@ -9207,7 +9036,6 @@ NS.RegisterNamedMob(152793, {
         { "Status", "Killable" },
     },
     summary = [=[Sea Spireshells are snails located at the Ashen Strand in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302237,
@@ -9245,7 +9073,7 @@ NS.RegisterNamedMob(152713, {
 -- === END: 152713 ===
 
 -- === ENTRY: 152674 ===
--- generated: 88c37262489f
+-- generated: 6ed69cc79235
 NS.RegisterNamedMob(152674, {
     name = "Restoring Spring",
     subtitle = "Unbound water elemental",
@@ -9259,7 +9087,6 @@ NS.RegisterNamedMob(152674, {
         { "Status", "Killable" },
     },
     summary = [=[Restoring Springs are unbound water elementals found at various areas in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -9288,7 +9115,7 @@ NS.RegisterNamedMob(152674, {
 -- === END: 152674 ===
 
 -- === ENTRY: 154339 ===
--- generated: 28fde89907dc
+-- generated: 29fe009e9194
 NS.RegisterNamedMob(154339, {
     name = "Sandscale Hydra",
     subtitle = "Hydra",
@@ -9302,7 +9129,6 @@ NS.RegisterNamedMob(154339, {
         { "Status", "Killable" },
     },
     summary = [=[Sandscale Hydras are hydras found at the Spears of Azshara in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304451,
@@ -9318,7 +9144,7 @@ NS.RegisterNamedMob(154339, {
 -- === END: 154339 ===
 
 -- === ENTRY: shirakess_overseer ===
--- generated: d4d338155506
+-- generated: eacb8dc04fb4
 NS.RegisterNamedMob("shirakess_overseer", {
     name = "Shirakess Overseer",
     subtitle = "Naga · Shirakess",
@@ -9333,7 +9159,6 @@ NS.RegisterNamedMob("shirakess_overseer", {
         { "Status", "Killable" },
     },
     summary = [=[Shirakess Overseers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303519,
@@ -9393,7 +9218,7 @@ NS.RegisterNamedMob("shirakess_overseer", {
 -- === END: shirakess_overseer ===
 
 -- === ENTRY: 152541 ===
--- generated: ee80c0e02d81
+-- generated: 86c28c62cb4d
 NS.RegisterNamedMob(152541, {
     name = "Siltridge Marauder",
     subtitle = "Hydra",
@@ -9407,7 +9232,6 @@ NS.RegisterNamedMob(152541, {
         { "Status", "Killable" },
     },
     summary = [=[Siltridge Marauders are hydras located at the Ashen Strand in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304453,
@@ -9455,7 +9279,7 @@ NS.RegisterNamedMob(153658, {
 -- === END: 153658 ===
 
 -- === ENTRY: 150464 ===
--- generated: a2eaa7808e5b
+-- generated: 9fdd34a3f80e
 NS.RegisterNamedMob(150464, {
     name = "Shimmerscale Eel (Nazjatar)",
     subtitle = "Eel",
@@ -9471,7 +9295,6 @@ NS.RegisterNamedMob(150464, {
     summary = [=[
         The Shimmerscale Eel is an eel located in the Abyssal Pool in Nazjatar. It will appear once the Eel Infested Waters has had sufficient amounts of Chum applied.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304747,
@@ -9496,7 +9319,7 @@ NS.RegisterNamedMob(150464, {
 -- === END: 150464 ===
 
 -- === ENTRY: 152203 ===
--- generated: 808d9cd4b92f
+-- generated: ea12da019522
 NS.RegisterNamedMob(152203, {
     name = "Lady Silazsi",
     subtitle = "Naga centaur",
@@ -9511,7 +9334,6 @@ NS.RegisterNamedMob(152203, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Silazsi is a naga centaur located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303762,
@@ -9558,7 +9380,7 @@ NS.RegisterNamedMob(152203, {
 -- === END: 152203 ===
 
 -- === ENTRY: 152238 ===
--- generated: d9d9e600ec94
+-- generated: a978f764b875
 NS.RegisterNamedMob(152238, {
     name = "Riathia Silverstar",
     subtitle = "Night elf · Highborne",
@@ -9573,7 +9395,6 @@ NS.RegisterNamedMob(152238, {
         { "Status", "Active" },
     },
     summary = [=[Riathia Silverstar is a night elf ghost located in a ruined building in Zin-Azshari in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133066,
@@ -9603,7 +9424,7 @@ NS.RegisterNamedMob(152238, {
 -- === END: 152238 ===
 
 -- === ENTRY: 152151 ===
--- generated: 983d7567a956
+-- generated: 7df9f3e6c328
 NS.RegisterNamedMob(152151, {
     name = "Shirakess Speaker",
     subtitle = "Naga · Shirakess",
@@ -9618,7 +9439,6 @@ NS.RegisterNamedMob(152151, {
         { "Status", "Killable" },
     },
     summary = [=[Shirakess Speakers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303519,
@@ -9691,7 +9511,7 @@ NS.RegisterNamedMob(153301, {
 -- === END: 153301 ===
 
 -- === ENTRY: 152552 ===
--- generated: 52f5fe1273b2
+-- generated: 8de01cf722ae
 NS.RegisterNamedMob(152552, {
     name = "Shassera",
     subtitle = "Shadow serpent",
@@ -9705,7 +9525,6 @@ NS.RegisterNamedMob(152552, {
         { "Status", "Killable" },
     },
     summary = [=[Shassera is a shadow serpent located within Shassera's Lair in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305469,
@@ -9744,7 +9563,7 @@ NS.RegisterNamedMob(152552, {
 -- === END: 152552 ===
 
 -- === ENTRY: 153843 ===
--- generated: 7a1a110916ef
+-- generated: be309a54d15b
 NS.RegisterNamedMob(153843, {
     name = "Shirakess Voidtwister",
     subtitle = "Naga · Shirakess",
@@ -9761,7 +9580,6 @@ NS.RegisterNamedMob(153843, {
     summary = [=[
         Shirakess Voidtwisters are naga located in the Deepcoil Tunnels in Nazjatar. They can be found working on the Naga Void Experiments.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303519,
@@ -9796,7 +9614,7 @@ NS.RegisterNamedMob(153843, {
 -- === END: 153843 ===
 
 -- === ENTRY: 153737 ===
--- generated: 852ab6bc1518
+-- generated: cf1d12c69a31
 NS.RegisterNamedMob(153737, {
     name = "Shirakess Apprentice",
     subtitle = "Naga · Shirakess",
@@ -9812,7 +9630,6 @@ NS.RegisterNamedMob(153737, {
         { "Status", "Killable" },
     },
     summary = [=[Shirakess Apprentices are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301168,
@@ -9871,7 +9688,7 @@ NS.RegisterNamedMob(153737, {
 -- === END: 153737 ===
 
 -- === ENTRY: 153738 ===
--- generated: dcf87aeab47a
+-- generated: c5dc7671e7e6
 NS.RegisterNamedMob(153738, {
     name = "Shirakess Subjugator",
     subtitle = "Naga · Shirakess",
@@ -9887,7 +9704,6 @@ NS.RegisterNamedMob(153738, {
         { "Status", "Killable" },
     },
     summary = [=[Shirakess Subjugators are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303604,
@@ -9955,7 +9771,7 @@ NS.RegisterNamedMob(153738, {
 -- === END: 153738 ===
 
 -- === ENTRY: 145340 ===
--- generated: 91658d75d7e3
+-- generated: 9e70d66aecfb
 NS.RegisterNamedMob(145340, {
     name = "Siltridge Hydra",
     subtitle = "Hydra",
@@ -9969,7 +9785,6 @@ NS.RegisterNamedMob(145340, {
         { "Status", "Killable" },
     },
     summary = [=[Siltridge Hydras are hydras located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304453,
@@ -9993,7 +9808,7 @@ NS.RegisterNamedMob(145340, {
 -- === END: 145340 ===
 
 -- === ENTRY: 152359 ===
--- generated: 6c696fb595ce
+-- generated: a047201a0430
 NS.RegisterNamedMob(152359, {
     name = "Siltstalker the Packmother",
     subtitle = "Snapdragon",
@@ -10007,7 +9822,6 @@ NS.RegisterNamedMob(152359, {
         { "Status", "Killable" },
     },
     summary = [=[Siltstalker the Packmother is a snapdragon located in Nar'anan in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -10071,7 +9885,7 @@ NS.RegisterNamedMob(152359, {
 -- === END: 152359 ===
 
 -- === ENTRY: 145323 ===
--- generated: b07d11ee8d03
+-- generated: f4643fa1eec9
 NS.RegisterNamedMob(145323, {
     name = "Shirakess Enthraller",
     subtitle = "Naga · Shirakess",
@@ -10087,7 +9901,6 @@ NS.RegisterNamedMob(145323, {
         { "Status", "Killable" },
     },
     summary = [=[Shirakess Enthrallers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303519,
@@ -10143,7 +9956,7 @@ NS.RegisterNamedMob(145323, {
 -- === END: 145323 ===
 
 -- === ENTRY: 152827 ===
--- generated: 3318eac347fd
+-- generated: 55ff2e86057d
 NS.RegisterNamedMob(152827, {
     name = "Shirakess Voidreaver",
     subtitle = "Naga · Shirakess",
@@ -10158,7 +9971,6 @@ NS.RegisterNamedMob(152827, {
         { "Status", "Killable" },
     },
     summary = [=[Shirakess Voidreavers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303604,
@@ -10252,7 +10064,7 @@ NS.RegisterNamedMob(152890, {
 -- === END: 152890 ===
 
 -- === ENTRY: 150462 ===
--- generated: 3c11addeb68f
+-- generated: 4c29bdcd86c5
 NS.RegisterNamedMob(150462, {
     name = "Skittering Eel",
     subtitle = "Eel",
@@ -10269,7 +10081,6 @@ NS.RegisterNamedMob(150462, {
     summary = [=[
         Skittering Eels are eels located in the Abyssal Pool in Nazjatar. They will appear by the Eel Infested Waters once the Chum has been applied.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304747,
@@ -10298,7 +10109,7 @@ NS.RegisterNamedMob(150462, {
 -- === END: 150462 ===
 
 -- === ENTRY: 152862 ===
--- generated: 39e963bd4051
+-- generated: 30bbfb385273
 NS.RegisterNamedMob(152862, {
     name = "Seething Void (Nazjatar)",
     subtitle = "Voidwraith",
@@ -10314,7 +10125,6 @@ NS.RegisterNamedMob(152862, {
     summary = [=[
         Seething Voids are voidwraiths that spawn during the Summons from the Depths event at either the Azsh'ari Terrace or Royal Approach in Nazjatar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303504,
@@ -10347,7 +10157,7 @@ NS.RegisterNamedMob(152563, {
 -- === END: 152563 ===
 
 -- === ENTRY: 152546 ===
--- generated: b8207be9da5d
+-- generated: 1a40157a6fcb
 NS.RegisterNamedMob(152546, {
     name = "Stonemaw Devourer",
     subtitle = "Hydra",
@@ -10361,7 +10171,6 @@ NS.RegisterNamedMob(152546, {
         { "Status", "Killable" },
     },
     summary = [=[Stonemaw Devourers are hydras located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304392,
@@ -10383,7 +10192,7 @@ NS.RegisterNamedMob(152546, {
 -- === END: 152546 ===
 
 -- === ENTRY: 152358 ===
--- generated: f6d3250a4a98
+-- generated: 24ab5be16e96
 NS.RegisterNamedMob(152358, {
     name = "Snapdragon Terrormaw",
     subtitle = "Snapdragon",
@@ -10398,7 +10207,6 @@ NS.RegisterNamedMob(152358, {
         { "Status", "Killable" },
     },
     summary = [=[Snapdragon Terrormaws are snapdragons located around Nar'anan in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296525,
@@ -10441,7 +10249,7 @@ NS.RegisterNamedMob(152358, {
 -- === END: 152358 ===
 
 -- === ENTRY: 154753 ===
--- generated: f9b5992b7996
+-- generated: 5500cb1f923e
 NS.RegisterNamedMob(154753, {
     name = "Snapdragon Stalker",
     subtitle = "Snapdragon",
@@ -10455,7 +10263,6 @@ NS.RegisterNamedMob(154753, {
         { "Status", "Killable" },
     },
     summary = [=[Snapdragon Stalkers are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -10487,7 +10294,7 @@ NS.RegisterNamedMob(154753, {
 -- === END: 154753 ===
 
 -- === ENTRY: 154754 ===
--- generated: 631a3ccc8bc8
+-- generated: 48b1857d0a13
 NS.RegisterNamedMob(154754, {
     name = "Snapdragon Devourer",
     subtitle = "Snapdragon",
@@ -10501,7 +10308,6 @@ NS.RegisterNamedMob(154754, {
         { "Status", "Killable" },
     },
     summary = [=[Snapdragon Devourers are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296452,
@@ -10531,7 +10337,7 @@ NS.RegisterNamedMob(154754, {
 -- === END: 154754 ===
 
 -- === ENTRY: 152383 ===
--- generated: 0abe755ed3d4
+-- generated: 5f99013c8071
 NS.RegisterNamedMob(152383, {
     name = "Snapshell Tortoise",
     subtitle = "Dragon turtle",
@@ -10547,7 +10353,6 @@ NS.RegisterNamedMob(152383, {
     summary = [=[
         Snapshell Tortoises are dragon turtles located around the Ashen Strand, in Nazjatar. Two can be found dead by the side of Tracker Onu. They are often preyed upon by the hydras of the region.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265445,
@@ -10566,7 +10371,7 @@ NS.RegisterNamedMob(152383, {
 -- === END: 152383 ===
 
 -- === ENTRY: 152547 ===
--- generated: 9a4f8fa20f63
+-- generated: bcd892207f83
 NS.RegisterNamedMob(152547, {
     name = "Stonemaw Hydra",
     subtitle = "Hydra",
@@ -10580,7 +10385,6 @@ NS.RegisterNamedMob(152547, {
         { "Status", "Killable" },
     },
     summary = [=[Stonemaw Hydras are hydras located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304453,
@@ -10604,7 +10408,7 @@ NS.RegisterNamedMob(152547, {
 -- === END: 152547 ===
 
 -- === ENTRY: 154422 ===
--- generated: 9fd7d163575b
+-- generated: 906fbd4ce1d7
 NS.RegisterNamedMob(154422, {
     name = "Snapdragon Matriarch",
     subtitle = "Snapdragon",
@@ -10618,7 +10422,6 @@ NS.RegisterNamedMob(154422, {
         { "Status", "Killable" },
     },
     summary = [=[Snapdragon Matriarch is a snapdragon located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -10641,7 +10444,7 @@ NS.RegisterNamedMob(154422, {
 -- === END: 154422 ===
 
 -- === ENTRY: 145339 ===
--- generated: 5bc861f9a329
+-- generated: afdc10a53f89
 NS.RegisterNamedMob(145339, {
     name = "Snapling",
     subtitle = "Snapdragon",
@@ -10655,7 +10458,6 @@ NS.RegisterNamedMob(145339, {
         { "Status", "Killable" },
     },
     summary = [=[Snaplings are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296060,
@@ -10677,7 +10479,7 @@ NS.RegisterNamedMob(145339, {
 -- === END: 145339 ===
 
 -- === ENTRY: 150863 ===
--- generated: 453f2b33018c
+-- generated: b309ab8e97e8
 NS.RegisterNamedMob(150863, {
     name = "Spawn of Salgos",
     subtitle = "Sand elemental",
@@ -10691,7 +10493,6 @@ NS.RegisterNamedMob(150863, {
         { "Status", "Killable" },
     },
     summary = [=[Spawn of Salgos is a sand elemental summoned in Mardivas's Laboratory in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301875,
@@ -10742,7 +10543,7 @@ NS.RegisterNamedMob(150863, {
 -- === END: 150863 ===
 
 -- === ENTRY: 154757 ===
--- generated: 1cb261b5e1bb
+-- generated: c06326aa888d
 NS.RegisterNamedMob(154757, {
     name = "Snapdragon Hatchling",
     subtitle = "Snapdragon",
@@ -10756,7 +10557,6 @@ NS.RegisterNamedMob(154757, {
         { "Status", "Killable" },
     },
     summary = [=[Snapdragon Hatchlings are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296060,
@@ -10774,7 +10574,7 @@ NS.RegisterNamedMob(154757, {
 -- === END: 154757 ===
 
 -- === ENTRY: 152357 ===
--- generated: 92ef455d7a6e
+-- generated: e81170587538
 NS.RegisterNamedMob(152357, {
     name = "Snapdragon Hunter",
     subtitle = "Snapdragon",
@@ -10789,7 +10589,6 @@ NS.RegisterNamedMob(152357, {
         { "Status", "Killable" },
     },
     summary = [=[Snapdragon Hunters are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -10832,7 +10631,7 @@ NS.RegisterNamedMob(152357, {
 -- === END: 152357 ===
 
 -- === ENTRY: 154752 ===
--- generated: cd9e476d1281
+-- generated: 20786af0dab4
 NS.RegisterNamedMob(154752, {
     name = "Snapdragon Vicejaw",
     subtitle = "Snapdragon",
@@ -10846,7 +10645,6 @@ NS.RegisterNamedMob(154752, {
         { "Status", "Killable" },
     },
     summary = [=[Snapdragon Vicejaws are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296525,
@@ -10883,7 +10681,7 @@ NS.RegisterNamedMob(154752, {
 -- === END: 154752 ===
 
 -- === ENTRY: 152362 ===
--- generated: bd8063208426
+-- generated: a434b0b9a513
 NS.RegisterNamedMob(152362, {
     name = "Snapdragon Ravager",
     subtitle = "Snapdragon",
@@ -10898,7 +10696,6 @@ NS.RegisterNamedMob(152362, {
         { "Status", "Killable" },
     },
     summary = [=[Snapdragon Ravagers are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296452,
@@ -10939,7 +10736,7 @@ NS.RegisterNamedMob(152362, {
 -- === END: 152362 ===
 
 -- === ENTRY: 152384 ===
--- generated: f1fed4bca74d
+-- generated: 429d98c83042
 NS.RegisterNamedMob(152384, {
     name = "Snapshell Hatchling",
     subtitle = "Dragon turtle",
@@ -10953,7 +10750,6 @@ NS.RegisterNamedMob(152384, {
         { "Status", "Killable" },
     },
     summary = [=[Snapshell Hatchlings are dragon turtles located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -10991,7 +10787,7 @@ NS.RegisterNamedMob(154717, {
 -- === END: 154717 ===
 
 -- === ENTRY: 152290 ===
--- generated: 30847264d34a
+-- generated: 16fe1a4c5eaa
 NS.RegisterNamedMob(152290, {
     name = "Soundless",
     subtitle = "Fathom ray",
@@ -11005,7 +10801,6 @@ NS.RegisterNamedMob(152290, {
         { "Status", "Killable" },
     },
     summary = [=[Soundless is a fathom ray located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297230,
@@ -11055,7 +10850,7 @@ NS.RegisterNamedMob(152290, {
 -- === END: 152290 ===
 
 -- === ENTRY: 155702 ===
--- generated: acab0c5e5057
+-- generated: 76725889fd79
 NS.RegisterNamedMob(155702, {
     name = "Spawn of Wekemara",
     subtitle = "Tidal guardian",
@@ -11071,7 +10866,6 @@ NS.RegisterNamedMob(155702, {
     summary = [=[
         Spawns of Wekemara are tidal guardians summoned by Wekemara when it reaches 50 % health at the Spears of Azshara in Nazjatar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302768,
@@ -11090,7 +10884,7 @@ NS.RegisterNamedMob(155702, {
 -- === END: 155702 ===
 
 -- === ENTRY: 152562 ===
--- generated: a5a036cb961f
+-- generated: d95a5bc6f1c7
 NS.RegisterNamedMob(152562, {
     name = "Sunbleached Reefwalker",
     subtitle = "Coral ancient",
@@ -11104,7 +10898,6 @@ NS.RegisterNamedMob(152562, {
         { "Status", "Killable" },
     },
     summary = [=[Sunbleached Reefwalkers are coral ancients located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299434,
@@ -11139,7 +10932,7 @@ NS.RegisterNamedMob(152562, {
 -- === END: 152562 ===
 
 -- === ENTRY: 152679 ===
--- generated: 7a8d02bb3a70
+-- generated: cd7100a55300
 NS.RegisterNamedMob(152679, {
     name = "Unleashed Current",
     subtitle = "Water elemental",
@@ -11153,7 +10946,6 @@ NS.RegisterNamedMob(152679, {
         { "Status", "Killable" },
     },
     summary = [=[Unleashed Currents are water elementals located at the Spears of Azshara in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -11182,7 +10974,7 @@ NS.RegisterNamedMob(152679, {
 -- === END: 152679 ===
 
 -- === ENTRY: 153655 ===
--- generated: ff7040af7a16
+-- generated: a09ec97148de
 NS.RegisterNamedMob(153655, {
     name = "Tidal Guardian",
     subtitle = "Tidal guardian",
@@ -11196,7 +10988,6 @@ NS.RegisterNamedMob(153655, {
         { "Status", "Killable" },
     },
     summary = [=[Tidal Guardians are tidal guardians located in the Chitterspine Caverns in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302768,
@@ -11210,7 +11001,7 @@ NS.RegisterNamedMob(153655, {
 -- === END: 153655 ===
 
 -- === ENTRY: 152492 ===
--- generated: 85694e63e147
+-- generated: 0a6c96b28ef8
 NS.RegisterNamedMob(152492, {
     name = "Tortured Soul",
     subtitle = "Banshee",
@@ -11224,7 +11015,6 @@ NS.RegisterNamedMob(152492, {
         { "Status", "Killable" },
     },
     summary = [=[Tortured Souls are banshees located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304931,
@@ -11277,7 +11067,7 @@ NS.RegisterNamedMob(153307, {
 -- === END: 153307 ===
 
 -- === ENTRY: 152360 ===
--- generated: 9fa043f25ad8
+-- generated: 995acb2dd691
 NS.RegisterNamedMob(152360, {
     name = "Toxigore the Alpha",
     subtitle = "Snapdragon",
@@ -11291,7 +11081,6 @@ NS.RegisterNamedMob(152360, {
         { "Status", "Killable" },
     },
     summary = [=[Toxigore the Alpha is a snapdragon located at Nar'anan in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296254,
@@ -11319,7 +11108,7 @@ NS.RegisterNamedMob(152360, {
 -- === END: 152360 ===
 
 -- === ENTRY: 153998 ===
--- generated: 9adbd0c1aa09
+-- generated: 00c57ad1b246
 NS.RegisterNamedMob(153998, {
     name = "Tidespring Surger",
     subtitle = "Water elemental",
@@ -11333,7 +11122,6 @@ NS.RegisterNamedMob(153998, {
         { "Status", "Killable" },
     },
     summary = [=[Tidespring Surgers are water elementals located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -11364,7 +11152,7 @@ NS.RegisterNamedMob(153998, {
 -- === END: 153998 ===
 
 -- === ENTRY: 151155 ===
--- generated: c67cdd6875ef
+-- generated: 682b1d6bc548
 NS.RegisterNamedMob(151155, {
     name = "Ungormath",
     subtitle = "Fire elemental",
@@ -11378,7 +11166,6 @@ NS.RegisterNamedMob(151155, {
         { "Status", "Killable" },
     },
     summary = [=[Ungormath is a fire elemental summoned in Mardivas's Laboratory in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304927,
@@ -11419,7 +11206,7 @@ NS.RegisterNamedMob(151155, {
 -- === END: 151155 ===
 
 -- === ENTRY: 152672 ===
--- generated: d9d943c42eb2
+-- generated: da236ac8c88c
 NS.RegisterNamedMob(152672, {
     name = "Tide Surger",
     subtitle = "Water elemental",
@@ -11433,7 +11220,6 @@ NS.RegisterNamedMob(152672, {
         { "Status", "Killable" },
     },
     summary = [=[Tide Surgers are water elementals located at the Spears of Azshara in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -11524,7 +11310,7 @@ NS.RegisterNamedMob(153296, {
 -- === END: 153296 ===
 
 -- === ENTRY: 155918 ===
--- generated: 044d7ede357f
+-- generated: 55c8e4888270
 NS.RegisterNamedMob(155918, {
     name = "Tidespring Servant",
     subtitle = "Water elemental",
@@ -11538,7 +11324,6 @@ NS.RegisterNamedMob(155918, {
         { "Status", "Killable" },
     },
     summary = [=[Tidespring Servants are water elementals located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274080,
@@ -11564,7 +11349,7 @@ NS.RegisterNamedMob(155918, {
 -- === END: 155918 ===
 
 -- === ENTRY: 152681 ===
--- generated: d52f23c1f737
+-- generated: 50d084ce6c7a
 NS.RegisterNamedMob(152681, {
     name = "Prince Typhonus",
     subtitle = "Water elemental",
@@ -11578,7 +11363,6 @@ NS.RegisterNamedMob(152681, {
         { "Status", "Killable" },
     },
     summary = [=[Prince Typhonus is a water elemental located in the Spears of Azshara in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -11605,7 +11389,7 @@ NS.RegisterNamedMob(152681, {
 -- === END: 152681 ===
 
 -- === ENTRY: 154132 ===
--- generated: dea6c69e86f0
+-- generated: 4d1c8aef2ac0
 NS.RegisterNamedMob(154132, {
     name = "Tidal Cracklemaw",
     subtitle = "Tidal guardian",
@@ -11618,7 +11402,6 @@ NS.RegisterNamedMob(154132, {
         { "Location", "Chitterspine Caverns, Nazjatar" },
     },
     summary = [=[Tidal Cracklemaws are tidal guardians located in the Chitterspine Caverns in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302772,
@@ -11647,7 +11430,7 @@ NS.RegisterNamedMob(154132, {
 -- === END: 154132 ===
 
 -- === ENTRY: 152686 ===
--- generated: 8fddcf375cdd
+-- generated: f8351b002f9e
 NS.RegisterNamedMob(152686, {
     name = "Thundering Vortex",
     subtitle = "Unbound air elemental",
@@ -11661,7 +11444,6 @@ NS.RegisterNamedMob(152686, {
         { "Status", "Killable" },
     },
     summary = [=[Thundering Vortexes are unbound air elementals located at the Roiling Vortex in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -11685,7 +11467,7 @@ NS.RegisterNamedMob(152686, {
 -- === END: 152686 ===
 
 -- === ENTRY: 152736 ===
--- generated: 13b210fd5c3c
+-- generated: e7bacf8cac8e
 NS.RegisterNamedMob(152736, {
     name = "Guardian Tannin",
     subtitle = "Night elf",
@@ -11699,7 +11481,6 @@ NS.RegisterNamedMob(152736, {
         { "Status", "Killable" },
     },
     summary = [=[Guardian Tannin is a night elf ghost located at Zin-Azshari in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -11739,7 +11520,7 @@ NS.RegisterNamedMob(152736, {
 -- === END: 152736 ===
 
 -- === ENTRY: 152697 ===
--- generated: 7f51a9c835d7
+-- generated: 2814464f9e4b
 NS.RegisterNamedMob(152697, {
     name = "Ulmath",
     subtitle = "Merciless one",
@@ -11753,7 +11534,6 @@ NS.RegisterNamedMob(152697, {
         { "Status", "Killable" },
     },
     summary = [=[Ulmath is a merciless one world boss located at Zin-Azshari in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Forlorn Fate",
@@ -11900,7 +11680,7 @@ NS.RegisterNamedMob(152990, {
 -- === END: 152990 ===
 
 -- === ENTRY: 155296 ===
--- generated: e1593770ade4
+-- generated: 55ce4c97853f
 NS.RegisterNamedMob(155296, {
     name = "Unleashed Arcanospawn",
     subtitle = "Arcane elemental",
@@ -11916,7 +11696,6 @@ NS.RegisterNamedMob(155296, {
     summary = [=[
         Unleashed Arcanospawns are arcane elementals summoned by the Unleashed Arcanofiend during the Summons from the Depths event at either the Azsh'ari Terrace or Royal Approach in Nazjatar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303681,
@@ -11935,7 +11714,7 @@ NS.RegisterNamedMob(155296, {
 -- === END: 155296 ===
 
 -- === ENTRY: 152543 ===
--- generated: b8e40439a7cf
+-- generated: 59f4214edfa0
 NS.RegisterNamedMob(152543, {
     name = "Voidscale Hydra",
     subtitle = "Hydra",
@@ -11952,7 +11731,6 @@ NS.RegisterNamedMob(152543, {
     summary = [=[
         Voidscale Hydras are hydras located at the Ashen Strand in Nazjatar. They can sometimes be found fighting with Siltridge Hydras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304453,
@@ -11976,7 +11754,7 @@ NS.RegisterNamedMob(152543, {
 -- === END: 152543 ===
 
 -- === ENTRY: 150371 ===
--- generated: b58c3505c78f
+-- generated: 8989c289a64d
 NS.RegisterNamedMob(150371, {
     name = "Volatile Tide Surger",
     subtitle = "Water elemental",
@@ -11990,7 +11768,6 @@ NS.RegisterNamedMob(150371, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Tide Surgers are water elementals located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300086,
@@ -12009,7 +11786,7 @@ NS.RegisterNamedMob(150371, {
 -- === END: 150371 ===
 
 -- === ENTRY: 152682 ===
--- generated: d87206a07bcd
+-- generated: 6981dab4d869
 NS.RegisterNamedMob(152682, {
     name = "Prince Vortran",
     subtitle = "Air elemental",
@@ -12025,7 +11802,6 @@ NS.RegisterNamedMob(152682, {
     summary = [=[
         Prince Vortran is a rare air elemental located in the Spears of Azshara in Nazjatar. He is accompanied by Raging Tempests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300420,
@@ -12047,7 +11823,7 @@ NS.RegisterNamedMob(152682, {
 -- === END: 152682 ===
 
 -- === ENTRY: 152568 ===
--- generated: 51b46358fb34
+-- generated: e080d7502205
 NS.RegisterNamedMob(152568, {
     name = "Urduu",
     subtitle = "Coral ancient",
@@ -12063,7 +11839,6 @@ NS.RegisterNamedMob(152568, {
     summary = [=[
         Urduu is a coral ancient located in Nazjatar. To wake up the ancient, kite a nearby Staghorn Reefwalker to it and let it use its abilities near Urduu before nuking it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299807,
@@ -12105,7 +11880,7 @@ NS.RegisterNamedMob(152568, {
 -- === END: 152568 ===
 
 -- === ENTRY: 152356 ===
--- generated: 792a2a213a04
+-- generated: 7892eaece405
 NS.RegisterNamedMob(152356, {
     name = "Venomous Snapdragon",
     subtitle = "Snapdragon",
@@ -12120,7 +11895,6 @@ NS.RegisterNamedMob(152356, {
         { "Status", "Killable" },
     },
     summary = [=[Venomous Snapdragons are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296254,
@@ -12158,7 +11932,7 @@ NS.RegisterNamedMob(152356, {
 -- === END: 152356 ===
 
 -- === ENTRY: 152545 ===
--- generated: 2b2e36bb9e34
+-- generated: f218e89d0d19
 NS.RegisterNamedMob(152545, {
     name = "Scale Matriarch Vynara",
     subtitle = "Hydra",
@@ -12172,7 +11946,6 @@ NS.RegisterNamedMob(152545, {
         { "Status", "Killable" },
     },
     summary = [=[Scale Matriarch Vynara is a hydra located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304453,
@@ -12217,7 +11990,7 @@ NS.RegisterNamedMob(152545, {
 -- === END: 152545 ===
 
 -- === ENTRY: 151719 ===
--- generated: 23ff61238ff8
+-- generated: 4cdbb706cf3c
 NS.RegisterNamedMob(151719, {
     name = "Voice in the Deeps",
     subtitle = "Merciless one",
@@ -12233,7 +12006,6 @@ NS.RegisterNamedMob(151719, {
     summary = [=[
         The Voice in the Deeps is a merciless one located in Nazjatar. Use a Molted Shell on the rocks to uncover the aberration in the small house.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294852,
@@ -12255,7 +12027,7 @@ NS.RegisterNamedMob(151719, {
 -- === END: 151719 ===
 
 -- === ENTRY: 152414 ===
--- generated: c039ff1059d2
+-- generated: eaa764a557e0
 NS.RegisterNamedMob(152414, {
     name = "Elder Unu",
     subtitle = "Makrura · Kil'karrok",
@@ -12270,7 +12042,6 @@ NS.RegisterNamedMob(152414, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Unu is the elder of the Kil'karrok makrura located at Kal'methir in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298826,
@@ -12311,7 +12082,7 @@ NS.RegisterNamedMob(152414, {
 -- === END: 152414 ===
 
 -- === ENTRY: 154285 ===
--- generated: 9cf101085df6
+-- generated: 1ef6d1493c2f
 NS.RegisterNamedMob(154285, {
     name = "Vengeful Highborne",
     subtitle = "Highborne",
@@ -12325,7 +12096,6 @@ NS.RegisterNamedMob(154285, {
     summary = [=[
         Vengeful Highborne are night elf ghosts located at the Highborne Estates in Nazjatar. They appear as banshees and spectres.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304931,
@@ -12352,7 +12122,7 @@ NS.RegisterNamedMob(154285, {
 -- === END: 154285 ===
 
 -- === ENTRY: 152544 ===
--- generated: 7fde59e765cf
+-- generated: be1ee71f9a65
 NS.RegisterNamedMob(152544, {
     name = "Voidscale Trenchstalker",
     subtitle = "Hydra",
@@ -12366,7 +12136,6 @@ NS.RegisterNamedMob(152544, {
         { "Status", "Killable" },
     },
     summary = [=[Voidscale Trenchstalkers are hydras located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304453,
@@ -12395,7 +12164,7 @@ NS.RegisterNamedMob(152544, {
 -- === END: 152544 ===
 
 -- === ENTRY: 153999 ===
--- generated: b93689802107
+-- generated: ac6c96b61460
 NS.RegisterNamedMob(153999, {
     name = "Unleashed Tidefury",
     subtitle = "Water elemental",
@@ -12409,7 +12178,6 @@ NS.RegisterNamedMob(153999, {
         { "Status", "Killable" },
     },
     summary = [=[Unleashed Tidefuries are water elementals located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -12433,7 +12201,7 @@ NS.RegisterNamedMob(153999, {
 -- === END: 153999 ===
 
 -- === ENTRY: 155838 ===
--- generated: 2243d8d7973b
+-- generated: 7469e229aad5
 NS.RegisterNamedMob(155838, {
     name = "Incantatrix Vazina",
     subtitle = "Naga · Shirakess",
@@ -12448,7 +12216,6 @@ NS.RegisterNamedMob(155838, {
         { "Status", "Killable" },
     },
     summary = [=[Incantatrix Vazina is a naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303519,
@@ -12483,7 +12250,7 @@ NS.RegisterNamedMob(155838, {
 -- === END: 155838 ===
 
 -- === ENTRY: 153896 ===
--- generated: 2f4ab4856a77
+-- generated: 231b1d23d533
 NS.RegisterNamedMob(153896, {
     name = "Water Elemental (Nazjatar)",
     subtitle = "Water elemental · Azsh'ari",
@@ -12500,7 +12267,6 @@ NS.RegisterNamedMob(153896, {
     summary = [=[
         Water Elementals are water elementals summoned by Azsh'ari Elementalists, Azsh'ari Invokers, Azsh'ari Oracles, Azsh'ari Summoners, and Theurgist Nitara in Nazjatar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -12523,7 +12289,7 @@ NS.RegisterNamedMob(153896, {
 -- === END: 153896 ===
 
 -- === ENTRY: 150468 ===
--- generated: 5b09ed11a2d2
+-- generated: ca161e53f1c1
 NS.RegisterNamedMob(150468, {
     name = "Vor'koth",
     subtitle = "Tidal guardian",
@@ -12537,7 +12303,6 @@ NS.RegisterNamedMob(150468, {
         { "Status", "Killable" },
     },
     summary = [=[Vor'koth is a tidal guardian located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302772,
@@ -12574,7 +12339,7 @@ NS.RegisterNamedMob(150468, {
 -- === END: 150468 ===
 
 -- === ENTRY: 156393 ===
--- generated: 5c4dd6b081ef
+-- generated: 9fbb820498c1
 NS.RegisterNamedMob(156393, {
     name = "Watery Amalgamation",
     subtitle = "Bound water elemental",
@@ -12590,7 +12355,6 @@ NS.RegisterNamedMob(156393, {
     summary = [=[
         Watery Amalgamation is a bound water elemental summoned in Mardivas's Laboratory in Nazjatar during Legacy of the Mad Mage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301891,
@@ -12663,7 +12427,7 @@ NS.RegisterNamedMob(153313, {
 -- === END: 153313 ===
 
 -- === ENTRY: 153080 ===
--- generated: fe9f2327e754
+-- generated: 926a70eb0a81
 NS.RegisterNamedMob(153080, {
     name = "Voice of the Queen",
     subtitle = "Naga centaur · Azshara's Royal Guard",
@@ -12678,7 +12442,6 @@ NS.RegisterNamedMob(153080, {
         { "Status", "Killable" },
     },
     summary = [=[The Voices of the Queen are naga located at the Gate of the Queen in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303695,
@@ -12714,7 +12477,7 @@ NS.RegisterNamedMob(153080, {
 -- === END: 153080 ===
 
 -- === ENTRY: 153654 ===
--- generated: 29a516413c84
+-- generated: 1adff1bd15d3
 NS.RegisterNamedMob(153654, {
     name = "Voltscale Guardian",
     subtitle = "Tidal guardian",
@@ -12728,7 +12491,6 @@ NS.RegisterNamedMob(153654, {
         { "Status", "Killable" },
     },
     summary = [=[Voltscale Guardians are tidal guardians located in the Chitterspine Caverns in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302768,
@@ -12747,7 +12509,7 @@ NS.RegisterNamedMob(153654, {
 -- === END: 153654 ===
 
 -- === ENTRY: 154755 ===
--- generated: e6b50941e091
+-- generated: e730f0416a7b
 NS.RegisterNamedMob(154755, {
     name = "Venomspine Snapdragon",
     subtitle = "Snapdragon",
@@ -12761,7 +12523,6 @@ NS.RegisterNamedMob(154755, {
         { "Status", "Killable" },
     },
     summary = [=[Venomspine Snapdragons are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296182,
@@ -12788,7 +12549,7 @@ NS.RegisterNamedMob(154755, {
 -- === END: 154755 ===
 
 -- === ENTRY: 154548 ===
--- generated: bf8476c4a575
+-- generated: fd7f837038c4
 NS.RegisterNamedMob(154548, {
     name = "Shadowcaster Vixtris",
     subtitle = "Naga",
@@ -12804,7 +12565,6 @@ NS.RegisterNamedMob(154548, {
     summary = [=[
         Shadowcaster Vixtris is a naga witch located at the Highborne Estates in Nazjatar. She can be seen torturing Corin Moonfall, attempting to bend his spirit to serve Queen Azshara's will. Nearby, she has bound three Dissenting Spirits in spirit chains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301676,
@@ -12834,7 +12594,7 @@ NS.RegisterNamedMob(154548, {
 -- === END: 154548 ===
 
 -- === ENTRY: zanjir_centurion ===
--- generated: 68d0a4238a72
+-- generated: 8e6f63718e54
 NS.RegisterNamedMob("zanjir_centurion", {
     name = "Zanj'ir Centurion",
     subtitle = "Naga · Zanj'ir",
@@ -12851,7 +12611,6 @@ NS.RegisterNamedMob("zanjir_centurion", {
     summary = [=[
         Zanj'ir Centurions are naga located in various areas in Nazjatar, including Shirakess Repository and Zanj'ir Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303160,
@@ -12923,7 +12682,7 @@ NS.RegisterNamedMob("zanjir_centurion", {
 -- === END: zanjir_centurion ===
 
 -- === ENTRY: 155840 ===
--- generated: 708dde8536de
+-- generated: 6deb9b0c9e38
 NS.RegisterNamedMob(155840, {
     name = "Warlord Zalzjar",
     subtitle = "Naga elite · Zanj'ir",
@@ -12938,7 +12697,6 @@ NS.RegisterNamedMob(155840, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Zalzjar is a naga elite located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303830,
@@ -12967,7 +12725,7 @@ NS.RegisterNamedMob(155840, {
 -- === END: 155840 ===
 
 -- === ENTRY: 151166 ===
--- generated: d1e361d6853e
+-- generated: 15c1ce0bbadc
 NS.RegisterNamedMob(151166, {
     name = "Wayward Algan",
     subtitle = "Algan",
@@ -12981,7 +12739,6 @@ NS.RegisterNamedMob(151166, {
         { "Status", "Killable" },
     },
     summary = [=[Wayward Algan are algan located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304546,
@@ -12999,7 +12756,7 @@ NS.RegisterNamedMob(151166, {
 -- === END: 151166 ===
 
 -- === ENTRY: 153697 ===
--- generated: f124e138f248
+-- generated: 4aa04f585cc1
 NS.RegisterNamedMob(153697, {
     name = "Zanj'ir Destroyer",
     subtitle = "Naga brute · Zanj'ir",
@@ -13014,7 +12771,6 @@ NS.RegisterNamedMob(153697, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Destroyers are naga brutes located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303192,
@@ -13039,7 +12795,7 @@ NS.RegisterNamedMob(153697, {
 -- === END: 153697 ===
 
 -- === ENTRY: zanjir_scaleguard ===
--- generated: 6947659f8aca
+-- generated: b25806d7d009
 NS.RegisterNamedMob("zanjir_scaleguard", {
     name = "Zanj'ir Scaleguard",
     subtitle = "Naga · Zanj'ir",
@@ -13054,7 +12810,6 @@ NS.RegisterNamedMob("zanjir_scaleguard", {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Scaleguards are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297923,
@@ -13138,7 +12893,7 @@ NS.RegisterNamedMob("zanjir_scaleguard", {
 -- === END: zanjir_scaleguard ===
 
 -- === ENTRY: 150927 ===
--- generated: 676267ec4df7
+-- generated: d97ff1227670
 NS.RegisterNamedMob(150927, {
     name = "Xue",
     subtitle = "Fire elemental",
@@ -13154,7 +12909,6 @@ NS.RegisterNamedMob(150927, {
     summary = [=[
         Xue is a fire elemental summoned in Mardivas's Laboratory in Nazjatar. He is summoned by empowering a Lesser Pyroclastic Arcanocrystal and a Greater Benthic Arcanocrystal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301875,
@@ -13210,7 +12964,7 @@ NS.RegisterNamedMob(150927, {
 -- === END: 150927 ===
 
 -- === ENTRY: 152560 ===
--- generated: d63511884f53
+-- generated: ad7ffecf2ac0
 NS.RegisterNamedMob(152560, {
     name = "Whitewave Reefwalker",
     subtitle = "Coral ancient",
@@ -13224,7 +12978,6 @@ NS.RegisterNamedMob(152560, {
         { "Status", "Killable" },
     },
     summary = [=[Whitewave Reefwalkers are coral ancients located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299806,
@@ -13259,7 +13012,7 @@ NS.RegisterNamedMob(152560, {
 -- === END: 152560 ===
 
 -- === ENTRY: zanjir_punisher ===
--- generated: d9ed10becde0
+-- generated: c1b662cc30b0
 NS.RegisterNamedMob("zanjir_punisher", {
     name = "Zanj'ir Punisher",
     subtitle = "Naga brute · Zanj'ir",
@@ -13274,7 +13027,6 @@ NS.RegisterNamedMob("zanjir_punisher", {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Punishers are naga brutes located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303197,
@@ -13312,7 +13064,7 @@ NS.RegisterNamedMob("zanjir_punisher", {
 -- === END: zanjir_punisher ===
 
 -- === ENTRY: zanjir_brawler ===
--- generated: cb56fa1ba8cd
+-- generated: 2b424f1d6276
 NS.RegisterNamedMob("zanjir_brawler", {
     name = "Zanj'ir Brawler",
     subtitle = "Naga · Zanj'ir",
@@ -13327,7 +13079,6 @@ NS.RegisterNamedMob("zanjir_brawler", {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Brawlers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303160,
@@ -13380,7 +13131,7 @@ NS.RegisterNamedMob("zanjir_brawler", {
 -- === END: zanjir_brawler ===
 
 -- === ENTRY: 152673 ===
--- generated: 0e9a157b7308
+-- generated: e8d0a85e5a0d
 NS.RegisterNamedMob(152673, {
     name = "Wave Surger",
     subtitle = "Water elemental",
@@ -13394,7 +13145,6 @@ NS.RegisterNamedMob(152673, {
         { "Status", "Killable" },
     },
     summary = [=[Wave Surgers are water elementals located at the Spears of Azshara in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -13413,7 +13163,7 @@ NS.RegisterNamedMob(152673, {
 -- === END: 152673 ===
 
 -- === ENTRY: 152671 ===
--- generated: 2fe741bbd0e9
+-- generated: ddb148661bc7
 NS.RegisterNamedMob(152671, {
     name = "Wekemara",
     subtitle = "Tidal guardian",
@@ -13429,7 +13179,6 @@ NS.RegisterNamedMob(152671, {
     summary = [=[
         Wekemara is a tidal guardian located at the Spears of Azshara in Nazjatar, being summoned by Tidemistress Ethendriss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303319,
@@ -13479,7 +13228,7 @@ NS.RegisterNamedMob(152671, {
 -- === END: 152671 ===
 
 -- === ENTRY: 154748 ===
--- generated: cdeb525d793b
+-- generated: 149963040c62
 NS.RegisterNamedMob(154748, {
     name = "Zanj'ir Brute",
     subtitle = "Naga brute · Zanj'ir",
@@ -13495,7 +13244,6 @@ NS.RegisterNamedMob(154748, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Brutes are naga brutes located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303192,
@@ -13525,7 +13273,7 @@ NS.RegisterNamedMob(154748, {
 -- === END: 154748 ===
 
 -- === ENTRY: 154557 ===
--- generated: 741ee2746201
+-- generated: e946c8d5dbfc
 NS.RegisterNamedMob(154557, {
     name = "Zanj'ir Aggressor",
     subtitle = "Naga · Zanj'ir",
@@ -13541,7 +13289,6 @@ NS.RegisterNamedMob(154557, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Aggressors are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303162,
@@ -13574,7 +13321,7 @@ NS.RegisterNamedMob(154557, {
 -- === END: 154557 ===
 
 -- === ENTRY: 152685 ===
--- generated: 942b84ff1b6b
+-- generated: 71839a9a1b35
 NS.RegisterNamedMob(152685, {
     name = "Wild Wind",
     subtitle = "Air elemental",
@@ -13588,7 +13335,6 @@ NS.RegisterNamedMob(152685, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Winds are air elementals located at the Roiling Vortex in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298347,
@@ -13609,7 +13355,7 @@ NS.RegisterNamedMob(152685, {
 -- === END: 152685 ===
 
 -- === ENTRY: 153305 ===
--- generated: d58326ff3cca
+-- generated: 3f0d6a7ec8af
 NS.RegisterNamedMob(153305, {
     name = "Zanj'ir Brutalizer",
     subtitle = "Naga brute · Zanj'ir",
@@ -13625,7 +13371,6 @@ NS.RegisterNamedMob(153305, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Brutalizers are naga brutes located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300416,
@@ -13724,7 +13469,7 @@ NS.RegisterNamedMob(153305, {
 -- === END: 153305 ===
 
 -- === ENTRY: zanjir_myrmidon ===
--- generated: d974eb8b0ca5
+-- generated: 0af1c618f272
 NS.RegisterNamedMob("zanjir_myrmidon", {
     name = "Zanj'ir Myrmidon",
     subtitle = "Naga · Zanj'ir",
@@ -13739,7 +13484,6 @@ NS.RegisterNamedMob("zanjir_myrmidon", {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Myrmidons are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297923,
@@ -13802,7 +13546,7 @@ NS.RegisterNamedMob("zanjir_myrmidon", {
 -- === END: zanjir_myrmidon ===
 
 -- === ENTRY: 153027 ===
--- generated: c9d411fbf043
+-- generated: d1bd8d4aeb9d
 NS.RegisterNamedMob(153027, {
     name = "Zanj'ir Defender",
     subtitle = "Naga · Zanj'ir",
@@ -13817,7 +13561,6 @@ NS.RegisterNamedMob(153027, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Defenders are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303161,
@@ -13846,7 +13589,7 @@ NS.RegisterNamedMob(153027, {
 -- === END: 153027 ===
 
 -- === ENTRY: 153352 ===
--- generated: 18b1a94e57fe
+-- generated: ac8948f13b3a
 NS.RegisterNamedMob(153352, {
     name = "Zanj'ir Assassin",
     subtitle = "Naga · Zanj'ir",
@@ -13861,7 +13604,6 @@ NS.RegisterNamedMob(153352, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Assassins are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303162,
@@ -13886,7 +13628,7 @@ NS.RegisterNamedMob(153352, {
 -- === END: 153352 ===
 
 -- === ENTRY: 155692 ===
--- generated: 80af53995c56
+-- generated: 80da4c5b5e77
 NS.RegisterNamedMob(155692, {
     name = "Zanj'ir Forgetender",
     subtitle = "Naga · Zanj'ir",
@@ -13901,7 +13643,6 @@ NS.RegisterNamedMob(155692, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Forgetenders are naga located in the Basin Hideout in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303427,
@@ -13927,7 +13668,7 @@ NS.RegisterNamedMob(155692, {
 -- === END: 155692 ===
 
 -- === ENTRY: 151946 ===
--- generated: ba85fdfa2e87
+-- generated: c43225575721
 NS.RegisterNamedMob(151946, {
     name = "Zanj'ir Bulwark",
     subtitle = "Naga brute · Zanj'ir",
@@ -13942,7 +13683,6 @@ NS.RegisterNamedMob(151946, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Bulwarks are naga brutes located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303192,
@@ -13978,7 +13718,7 @@ NS.RegisterNamedMob(151946, {
 -- === END: 151946 ===
 
 -- === ENTRY: 153941 ===
--- generated: 98eee7e4999d
+-- generated: d62d2dbe5968
 NS.RegisterNamedMob(153941, {
     name = "Zoatroid (Nazjatar)",
     subtitle = "Merciless one",
@@ -13993,7 +13733,6 @@ NS.RegisterNamedMob(153941, {
         { "Status", "Killable" },
     },
     summary = [=[Zoatroids are merciless ones located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303566,
@@ -14097,7 +13836,7 @@ NS.RegisterNamedMob(153302, {
 -- === END: 153302 ===
 
 -- === ENTRY: 155914 ===
--- generated: 84fcf00afdc2
+-- generated: 311d93a01436
 NS.RegisterNamedMob(155914, {
     name = "Zanj'ir Snapdragon",
     subtitle = "Snapdragon · Zanj'ir",
@@ -14112,7 +13851,6 @@ NS.RegisterNamedMob(155914, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Snapdragons are snapdragons located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296254,
@@ -14165,7 +13903,7 @@ NS.RegisterNamedMob(151778, {
 -- === END: 151778 ===
 
 -- === ENTRY: 150541 ===
--- generated: 179efbc5c338
+-- generated: b270f930d1f0
 NS.RegisterNamedMob(150541, {
     name = "Zanj'ir Slaver",
     subtitle = "Naga · Zanj'ir",
@@ -14181,7 +13919,6 @@ NS.RegisterNamedMob(150541, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Slavers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303165,
@@ -14235,7 +13972,7 @@ NS.RegisterNamedMob(150541, {
 -- === END: 150541 ===
 
 -- === ENTRY: 153832 ===
--- generated: 49304e93f2b4
+-- generated: ef63e091dfc8
 NS.RegisterNamedMob(153832, {
     name = "Zanj'ir Weaponsmith",
     subtitle = "Naga · Zanj'ir",
@@ -14250,7 +13987,6 @@ NS.RegisterNamedMob(153832, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Weaponsmiths are naga located in the Basin Hideout in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303165,
@@ -14309,7 +14045,7 @@ NS.RegisterNamedMob(153893, {
 -- === END: 153893 ===
 
 -- === ENTRY: 154194 ===
--- generated: ee7fd5737428
+-- generated: 2c1af0710c65
 NS.RegisterNamedMob(154194, {
     name = "Zanj'ir Scalewarden",
     subtitle = "Naga · Zanj'ir",
@@ -14324,7 +14060,6 @@ NS.RegisterNamedMob(154194, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Scalewardens are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297923,
@@ -14360,7 +14095,7 @@ NS.RegisterNamedMob(154194, {
 -- === END: 154194 ===
 
 -- === ENTRY: zanjir_tidelord ===
--- generated: afff9f0da872
+-- generated: 4de17345c9fb
 NS.RegisterNamedMob("zanjir_tidelord", {
     name = "Zanj'ir Tidelord",
     subtitle = "Naga lord · Zanj'ir",
@@ -14375,7 +14110,6 @@ NS.RegisterNamedMob("zanjir_tidelord", {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Tidelords are naga lords located at Zanj'ir Terrace in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303244,
@@ -14425,7 +14159,7 @@ NS.RegisterNamedMob("zanjir_tidelord", {
 -- === END: zanjir_tidelord ===
 
 -- === ENTRY: 152542 ===
--- generated: 3626578f0ba8
+-- generated: a312044685da
 NS.RegisterNamedMob(152542, {
     name = "Scale Matriarch Zodia",
     subtitle = "Hydra",
@@ -14439,7 +14173,6 @@ NS.RegisterNamedMob(152542, {
         { "Status", "Killable" },
     },
     summary = [=[Scale Matriarch Zodia is a hydra located in the Ashen Strand in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304388,
@@ -14530,7 +14263,7 @@ NS.RegisterNamedMob(153300, {
 -- === END: 153300 ===
 
 -- === ENTRY: 155488 ===
--- generated: 58b699fdf1ce
+-- generated: 46af7c925d32
 NS.RegisterNamedMob(155488, {
     name = "Zanj'ir Stormcaller",
     subtitle = "Naga · Zanj'ir",
@@ -14545,7 +14278,6 @@ NS.RegisterNamedMob(155488, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Stormcallers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302542,
@@ -14563,7 +14295,7 @@ NS.RegisterNamedMob(155488, {
 -- === END: 155488 ===
 
 -- === ENTRY: 150848 ===
--- generated: 7f1a2b1f2711
+-- generated: f324beeac8ac
 NS.RegisterNamedMob(150848, {
     name = "Zomera",
     subtitle = "Bound water elemental",
@@ -14577,7 +14309,6 @@ NS.RegisterNamedMob(150848, {
         { "Status", "Killable" },
     },
     summary = [=[Zomera is a bound water elemental summoned in Mardivas's Laboratory in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301888,
@@ -14628,7 +14359,7 @@ NS.RegisterNamedMob(150848, {
 -- === END: 150848 ===
 
 -- === ENTRY: 154222 ===
--- generated: faa7be44b3a3
+-- generated: c008be904116
 NS.RegisterNamedMob(154222, {
     name = "Zanj'ir Stalker",
     subtitle = "Naga · Zanj'ir",
@@ -14643,7 +14374,6 @@ NS.RegisterNamedMob(154222, {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Stalkers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302912,
@@ -14688,7 +14418,7 @@ NS.RegisterNamedMob(154222, {
 -- === END: 154222 ===
 
 -- === ENTRY: zanjir_trapper ===
--- generated: 41e9e9aeddf7
+-- generated: c2a7ec900dfb
 NS.RegisterNamedMob("zanjir_trapper", {
     name = "Zanj'ir Trapper",
     subtitle = "Naga · Zanj'ir",
@@ -14703,7 +14433,6 @@ NS.RegisterNamedMob("zanjir_trapper", {
         { "Status", "Killable" },
     },
     summary = [=[Zanj'ir Trappers are naga located in Nazjatar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302912,
@@ -14764,7 +14493,7 @@ NS.RegisterNamedMob("zanjir_trapper", {
 -- === END: zanjir_trapper ===
 
 -- === ENTRY: 152621 ===
--- generated: 2ba5288f82ee
+-- generated: fe2a21367ebb
 NS.RegisterNamedMob(152621, {
     name = "Warmonger Zarjesh",
     subtitle = "Naga",
@@ -14780,7 +14509,6 @@ NS.RegisterNamedMob(152621, {
     summary = [=[
         Warmonger Zarjesh is a naga who spawns as part of an event involving waves of naga when Murloco is caged at Murloco's Hideaway in Nazjatar. After he is defeated, Murloco is freed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303158,

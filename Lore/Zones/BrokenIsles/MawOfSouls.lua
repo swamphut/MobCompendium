@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 97200 ===
--- generated: 86a421eb84df
+-- generated: 6d89e77eeb0c
 NS.RegisterNamedMob(97200, {
     name = "Seacursed Soulkeeper",
     subtitle = "Kvaldir · Helarjar",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(97200, {
         { "Status", "Killable" },
     },
     summary = [=[Seacursed Soulkeepers are kvaldir who reside on the Naglfar in the Maw of Souls instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200208,
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(97200, {
 -- === END: 97200 ===
 
 -- === ENTRY: 96754 ===
--- generated: 395b7084cea8
+-- generated: 777f8ab34c96
 NS.RegisterNamedMob(96754, {
     name = "Harbaron",
     subtitle = "Constellar · Helarjar",
@@ -55,7 +54,6 @@ NS.RegisterNamedMob(96754, {
         { "Status", "Killable" },
     },
     summary = [=[Harbaron is the second boss of Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fragment",
@@ -160,7 +158,7 @@ NS.RegisterNamedMob(96754, {
 -- === END: 96754 ===
 
 -- === ENTRY: 97119 ===
--- generated: 7df9cc28b4f5
+-- generated: b2b877a45ccb
 NS.RegisterNamedMob(97119, {
     name = "Shroud Hound",
     subtitle = "Skeletal hound",
@@ -174,7 +172,6 @@ NS.RegisterNamedMob(97119, {
         { "Status", "Killable" },
     },
     summary = [=[Shroud Hounds are skeletal hounds located in the Naglfar in Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194506,
@@ -188,7 +185,7 @@ NS.RegisterNamedMob(97119, {
 -- === END: 97119 ===
 
 -- === ENTRY: 98693 ===
--- generated: b212c930eb3d
+-- generated: 2fd0fb621fa5
 NS.RegisterNamedMob(98693, {
     name = "Shackled Servitor",
     subtitle = "Vrykul",
@@ -202,7 +199,6 @@ NS.RegisterNamedMob(98693, {
         { "Status", "Killable" },
     },
     summary = [=[Shackled Servitors are vrykul located on the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194266,
@@ -218,7 +214,7 @@ NS.RegisterNamedMob(98693, {
 -- === END: 98693 ===
 
 -- === ENTRY: 98919 ===
--- generated: 4840ca0ceecb
+-- generated: 1c1858088fef
 NS.RegisterNamedMob(98919, {
     name = "Seacursed Swiftblade",
     subtitle = "Kvaldir",
@@ -232,7 +228,6 @@ NS.RegisterNamedMob(98919, {
         { "Status", "Killable" },
     },
     summary = [=[Seacursed Swiftblades are kvaldir located on the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185325,
@@ -260,7 +255,7 @@ NS.RegisterNamedMob(98919, {
 -- === END: 98919 ===
 
 -- === ENTRY: 97097 ===
--- generated: 05fcc1ebe95f
+-- generated: 90b830b2e673
 NS.RegisterNamedMob(97097, {
     name = "Helarjar Champion",
     subtitle = "Kvaldir · Helarjar",
@@ -275,7 +270,6 @@ NS.RegisterNamedMob(97097, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Champions are kvaldir located on the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198405,
@@ -303,7 +297,7 @@ NS.RegisterNamedMob(97097, {
 -- === END: 97097 ===
 
 -- === ENTRY: 97043 ===
--- generated: 316dfff04c9c
+-- generated: 648204ef3c94
 NS.RegisterNamedMob(97043, {
     name = "Seacursed Slaver",
     subtitle = "Kvaldir · Helarjar",
@@ -318,7 +312,6 @@ NS.RegisterNamedMob(97043, {
         { "Status", "Killable" },
     },
     summary = [=[Seacursed Slavers are kvaldir located in the Helmouth Cliffs in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194674,
@@ -384,7 +377,7 @@ NS.RegisterNamedMob("grasping_tentacle", {
 -- === END: grasping_tentacle ===
 
 -- === ENTRY: 103605 ===
--- generated: 0dd130a53930
+-- generated: d8b0237bef5e
 NS.RegisterNamedMob(103605, {
     name = "Shroudseeker",
     subtitle = "Skeletal hound",
@@ -400,7 +393,6 @@ NS.RegisterNamedMob(103605, {
     summary = [=[
         Shroudseeker is a skeletal hound located on the Naglfar in the Maw of Souls while the world quest Maw of Souls: Return of the Beast is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216106,
@@ -611,7 +603,7 @@ NS.RegisterNamedMob(96759, {
 -- === END: 96759 ===
 
 -- === ENTRY: 99033 ===
--- generated: 3d5d87e63ee5
+-- generated: 2d3304e6a989
 NS.RegisterNamedMob(99033, {
     name = "Helarjar Mistcaller (Maw of Souls)",
     subtitle = "Kvaldir · Helarjar",
@@ -626,7 +618,6 @@ NS.RegisterNamedMob(99033, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Mistcallers are kvaldir located on the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194610,
@@ -659,7 +650,7 @@ NS.RegisterNamedMob(99033, {
 -- === END: 99033 ===
 
 -- === ENTRY: 97185 ===
--- generated: 452bcf2682c0
+-- generated: 23e061744188
 NS.RegisterNamedMob(97185, {
     name = "The Grimewalker",
     subtitle = "Flesh giant",
@@ -673,7 +664,6 @@ NS.RegisterNamedMob(97185, {
         { "Status", "Killable" },
     },
     summary = [=[The Grimewalker is a flesh giant located on the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194099,
@@ -696,7 +686,7 @@ NS.RegisterNamedMob(97185, {
 -- === END: 97185 ===
 
 -- === ENTRY: 97182 ===
--- generated: 264e34df6a4e
+-- generated: cd4c0f55ea65
 NS.RegisterNamedMob(97182, {
     name = "Night Watch Mariner",
     subtitle = "Kvaldir",
@@ -710,7 +700,6 @@ NS.RegisterNamedMob(97182, {
         { "Status", "Killable" },
     },
     summary = [=[Night Watch Mariners are kvaldir located on the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195279,
@@ -733,7 +722,7 @@ NS.RegisterNamedMob(97182, {
 -- === END: 97182 ===
 
 -- === ENTRY: 97365 ===
--- generated: 23547eaa33f5
+-- generated: b8ad7013beba
 NS.RegisterNamedMob(97365, {
     name = "Seacursed Mistmender",
     subtitle = "Kvaldir",
@@ -747,7 +736,6 @@ NS.RegisterNamedMob(97365, {
         { "Status", "Killable" },
     },
     summary = [=[Seacursed Mistmenders are kvaldir located on the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194610,
@@ -770,7 +758,7 @@ NS.RegisterNamedMob(97365, {
 -- === END: 97365 ===
 
 -- === ENTRY: 102104 ===
--- generated: b3dfc7a034cc
+-- generated: 20c2de5528f7
 NS.RegisterNamedMob(102104, {
     name = "Enslaved Shieldmaiden",
     subtitle = "Vrykul",
@@ -784,7 +772,6 @@ NS.RegisterNamedMob(102104, {
         { "Status", "Killable" },
     },
     summary = [=[Enslaved Shieldmaidens are vrykul located in Helmouth Cliffs in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198944,
@@ -807,7 +794,7 @@ NS.RegisterNamedMob(102104, {
 -- === END: 102104 ===
 
 -- === ENTRY: 103045 ===
--- generated: 00c989676a8a
+-- generated: 89b16da1cc5e
 NS.RegisterNamedMob(103045, {
     name = "Plaguemaw",
     subtitle = "Skeletal bird of prey",
@@ -823,7 +810,6 @@ NS.RegisterNamedMob(103045, {
     summary = [=[
         Plaguemaw is a skeletal bird of prey located aboard the Naglfar in Maw of Souls while the world quest Maw of Souls: From Hell's Mouth is available. Odyn seeks his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203666,
@@ -848,7 +834,7 @@ NS.RegisterNamedMob(103045, {
 -- === END: 103045 ===
 
 -- === ENTRY: 99801 ===
--- generated: 9a016bd78d93
+-- generated: 22f06111da8b
 NS.RegisterNamedMob(99801, {
     name = "Destructor Tentacle",
     subtitle = "Tentacle",
@@ -862,7 +848,6 @@ NS.RegisterNamedMob(99801, {
         { "Status", "Killable" },
     },
     summary = [=[Destructor Tentacles are tentacles located in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rapid Rupture",
@@ -883,7 +868,7 @@ NS.RegisterNamedMob(99801, {
 -- === END: 99801 ===
 
 -- === ENTRY: 97163 ===
--- generated: 5a119d5c08f6
+-- generated: 060463a46419
 NS.RegisterNamedMob(97163, {
     name = "Cursed Falke",
     subtitle = "Falcon · Helarjar",
@@ -898,7 +883,6 @@ NS.RegisterNamedMob(97163, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Falke are undead falcons located in Helmouth Cliffs in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199185,
@@ -914,7 +898,7 @@ NS.RegisterNamedMob(97163, {
 -- === END: 97163 ===
 
 -- === ENTRY: 98246 ===
--- generated: 9f9ad9d789dd
+-- generated: 856675026cd5
 NS.RegisterNamedMob(98246, {
     name = "Risen Warrior (Maw of Souls)",
     subtitle = "Skeleton · Helheim",
@@ -930,7 +914,6 @@ NS.RegisterNamedMob(98246, {
     summary = [=[
         Risen Warriors are skeletons that assist Ymiron during his encounter in Maw of Souls on Heroic and Mythic difficulty. They are summoned by Ymiron's Arise, Fallen ability.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203816,
@@ -944,7 +927,7 @@ NS.RegisterNamedMob(98246, {
 -- === END: 98246 ===
 
 -- === ENTRY: runecarver_slave ===
--- generated: 0bcfbfb55119
+-- generated: edf95d167ddd
 NS.RegisterNamedMob("runecarver_slave", {
     name = "Runecarver Slave",
     subtitle = "Vrykul",
@@ -958,7 +941,6 @@ NS.RegisterNamedMob("runecarver_slave", {
         { "Status", "Killable" },
     },
     summary = [=[Runecarver Slaves are vrykul located in the Helmouth Cliffs in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202365,
@@ -996,7 +978,7 @@ NS.RegisterNamedMob(98761, {
 -- === END: 98761 ===
 
 -- === ENTRY: 96756 ===
--- generated: 67f2322085c6
+-- generated: 7d206abf453d
 NS.RegisterNamedMob(96756, {
     name = "Ymiron, the Fallen King",
     subtitle = "Vrykul · Helarjar",
@@ -1011,7 +993,6 @@ NS.RegisterNamedMob(96756, {
         { "Status", "Killable" },
     },
     summary = [=[Ymiron, the Fallen King is the first boss in Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Slash",
@@ -1140,7 +1121,7 @@ NS.RegisterNamedMob(96756, {
 -- === END: 96756 ===
 
 -- === ENTRY: 99188 ===
--- generated: c37eae67f02b
+-- generated: 62f6ca332026
 NS.RegisterNamedMob(99188, {
     name = "Waterlogged Soul Guard",
     subtitle = "Kvaldir · Helarjar",
@@ -1155,7 +1136,6 @@ NS.RegisterNamedMob(99188, {
         { "Status", "Killable" },
     },
     summary = [=[Waterlogged Soul Guards are kvaldir located on the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194640,
@@ -1187,7 +1167,7 @@ NS.RegisterNamedMob(99188, {
 -- === END: 99188 ===
 
 -- === ENTRY: 108494 ===
--- generated: 84fbb8abb0ba
+-- generated: aac14d98e036
 NS.RegisterNamedMob(108494, {
     name = "Soulfiend Tagerma",
     subtitle = "Kvaldir",
@@ -1201,7 +1181,6 @@ NS.RegisterNamedMob(108494, {
         { "Status", "Killable" },
     },
     summary = [=[Soulfiend Tagerma is a kvaldir located aboard the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215427,
@@ -1246,7 +1225,7 @@ NS.RegisterNamedMob(108494, {
 -- === END: 108494 ===
 
 -- === ENTRY: 99307 ===
--- generated: 202da0eaa539
+-- generated: a45a2c8e768e
 NS.RegisterNamedMob(99307, {
     name = "Skjal",
     subtitle = "Kvaldir",
@@ -1262,7 +1241,6 @@ NS.RegisterNamedMob(99307, {
     summary = [=[
         Skjal is a kvaldir mini-boss located at the forward section of the Naglfar in the Maw of Souls, right before Helya. In combat, he summons crewmates in the form of Skeletal Warriors and Skeletal Sorcerers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195279,
@@ -1317,7 +1295,7 @@ NS.RegisterNamedMob(99307, {
 -- === END: 99307 ===
 
 -- === ENTRY: 114288 ===
--- generated: a68c8d32c108
+-- generated: fd6561d929ee
 NS.RegisterNamedMob(114288, {
     name = "Skeletal Warrior (Maw of Souls)",
     subtitle = "Skeletal vrykul",
@@ -1332,7 +1310,6 @@ NS.RegisterNamedMob(114288, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Warriors are skeletal vrykul located in the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198374,
@@ -1346,7 +1323,7 @@ NS.RegisterNamedMob(114288, {
 -- === END: 114288 ===
 
 -- === ENTRY: 114289 ===
--- generated: 7540ea87d5f6
+-- generated: 5d36c4884fc8
 NS.RegisterNamedMob(114289, {
     name = "Skeletal Sorcerer (Maw of Souls)",
     subtitle = "Skeletal vrykul",
@@ -1361,7 +1338,6 @@ NS.RegisterNamedMob(114289, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Sorcerers are skeletal vrykul located on the Naglfar in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198414,
@@ -1389,7 +1365,7 @@ NS.RegisterNamedMob(114289, {
 -- === END: 114289 ===
 
 -- === ENTRY: 108794 ===
--- generated: 2637d8861398
+-- generated: ca98e9b6e330
 NS.RegisterNamedMob(108794, {
     name = "Shroudseeker's Shadow",
     subtitle = "Darkhound",
@@ -1403,7 +1379,6 @@ NS.RegisterNamedMob(108794, {
         { "Status", "Killable" },
     },
     summary = [=[Shroudseeker's Shadow is a darkhound located in the Maw of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216106,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 170490 ===
--- generated: 5bff48d5c2d0
+-- generated: 64d914c36c29
 NS.RegisterNamedMob(170490, {
     name = "Atal'ai High Priest (Other Side)",
     subtitle = "Jungle troll · Atal'ai tribe",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(170490, {
         { "Status", "Killable" },
     },
     summary = [=[Atal'ai High Priests are jungle trolls located in Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332706,
@@ -45,7 +44,7 @@ NS.RegisterNamedMob(170490, {
 -- === END: 170490 ===
 
 -- === ENTRY: 168942 ===
--- generated: c0a593b6714c
+-- generated: b715c558b8be
 NS.RegisterNamedMob(168942, {
     name = "Death Speaker",
     subtitle = "Troll lich",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob(168942, {
         { "Status", "Killable" },
     },
     summary = [=[Death Speakers are troll liches located in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333875,
@@ -85,7 +83,7 @@ NS.RegisterNamedMob(168942, {
 -- === END: 168942 ===
 
 -- === ENTRY: 167962 ===
--- generated: aa27270a97cc
+-- generated: c93561a447af
 NS.RegisterNamedMob(167962, {
     name = "Defunct Dental Drill",
     subtitle = "Extractor",
@@ -99,7 +97,6 @@ NS.RegisterNamedMob(167962, {
         { "Status", "Destroyable" },
     },
     summary = [=[Defunct Dental Drills are extractors located in De Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331927,
@@ -115,7 +112,7 @@ NS.RegisterNamedMob(167962, {
 -- === END: 167962 ===
 
 -- === ENTRY: 167965 ===
--- generated: a94136a69bad
+-- generated: 9c43e3e6c57e
 NS.RegisterNamedMob(167965, {
     name = "Lubricator",
     subtitle = "Spraybot",
@@ -129,7 +126,6 @@ NS.RegisterNamedMob(167965, {
         { "Status", "Destroyable" },
     },
     summary = [=[Lubricators are spraybots located in De Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331379,
@@ -150,7 +146,7 @@ NS.RegisterNamedMob(167965, {
 -- === END: 167965 ===
 
 -- === ENTRY: 171343 ===
--- generated: 3720fc277bec
+-- generated: 73bc1b1e07dc
 NS.RegisterNamedMob(171343, {
     name = "Bladebeak Matriarch",
     subtitle = "Crane",
@@ -164,7 +160,6 @@ NS.RegisterNamedMob(171343, {
         { "Status", "Killable" },
     },
     summary = [=[Bladebeak Matriarchs are cranes located in the Hidden Glade in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334967,
@@ -190,7 +185,7 @@ NS.RegisterNamedMob(171343, {
 -- === END: 171343 ===
 
 -- === ENTRY: 170572 ===
--- generated: aab715c51efc
+-- generated: bb29b196a66e
 NS.RegisterNamedMob(170572, {
     name = "Atal'ai Hoodoo Hexxer",
     subtitle = "Jungle troll · Atal'ai",
@@ -205,7 +200,6 @@ NS.RegisterNamedMob(170572, {
         { "Status", "Killable" },
     },
     summary = [=[Atal'ai Hoodoo Hexxers are jungle trolls located in De Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332693,
@@ -238,7 +232,7 @@ NS.RegisterNamedMob(170572, {
 -- === END: 170572 ===
 
 -- === ENTRY: 171342 ===
--- generated: 478bfb1b84a1
+-- generated: f1208f337d40
 NS.RegisterNamedMob(171342, {
     name = "Juvenile Runestag",
     subtitle = "Runestag",
@@ -254,7 +248,6 @@ NS.RegisterNamedMob(171342, {
     summary = [=[
         Juvenile Runestag are runestags located in the Hidden Glade in de Other Side. They are accompanied by Runestag Elderhorns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334530,
@@ -270,7 +263,7 @@ NS.RegisterNamedMob(171342, {
 -- === END: 171342 ===
 
 -- === ENTRY: 167963 ===
--- generated: 783c3133069e
+-- generated: ad124f1bbbd6
 NS.RegisterNamedMob(167963, {
     name = "Headless Client",
     subtitle = "Gnomebot",
@@ -284,7 +277,6 @@ NS.RegisterNamedMob(167963, {
         { "Status", "Destroyable" },
     },
     summary = [=[Headless Clients are gnomebots located in De Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332196,
@@ -310,7 +302,7 @@ NS.RegisterNamedMob(167963, {
 -- === END: 167963 ===
 
 -- === ENTRY: 170480 ===
--- generated: ada430e1d6eb
+-- generated: 9c9d7de87a58
 NS.RegisterNamedMob(170480, {
     name = "Atal'ai Deathwalker (Other Side)",
     subtitle = "Jungle troll · Atal'ai tribe",
@@ -325,7 +317,6 @@ NS.RegisterNamedMob(170480, {
         { "Status", "Killable" },
     },
     summary = [=[Atal'ai Deathwalkers are undead jungle trolls located in De Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332671,
@@ -346,7 +337,7 @@ NS.RegisterNamedMob(170480, {
 -- === END: 170480 ===
 
 -- === ENTRY: 167964 ===
--- generated: 56ea7c8b1a6e
+-- generated: 9f8926e54242
 NS.RegisterNamedMob(167964, {
     name = "4.RF-4.RF",
     subtitle = "Mechanical wolf",
@@ -360,7 +351,6 @@ NS.RegisterNamedMob(167964, {
         { "Status", "Destroyable" },
     },
     summary = [=[4.RF-4.RF is a mechanical wolf located in De Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331548,
@@ -381,7 +371,7 @@ NS.RegisterNamedMob(167964, {
 -- === END: 167964 ===
 
 -- === ENTRY: 171341 ===
--- generated: de13b6ad472f
+-- generated: 053cad61ca77
 NS.RegisterNamedMob(171341, {
     name = "Bladebeak Hatchling",
     subtitle = "Crane",
@@ -394,7 +384,6 @@ NS.RegisterNamedMob(171341, {
         { "Location", "Hidden Glade, Other Side" },
     },
     summary = [=[Bladebeak Hatchlings are cranes located in the Hidden Glade in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334664,
@@ -515,7 +504,7 @@ NS.RegisterNamedMob(166473, {
 -- === END: 166473 ===
 
 -- === ENTRY: 170486 ===
--- generated: cb8a05b9a360
+-- generated: 9fc764634753
 NS.RegisterNamedMob(170486, {
     name = "Atal'ai Devoted",
     subtitle = "Jungle troll · Atal'ai tribe",
@@ -531,7 +520,6 @@ NS.RegisterNamedMob(170486, {
         { "Status", "Killable" },
     },
     summary = [=[Atal'ai Devoted are jungle trolls found in De Other Side worshipping Hakkar the Soulflayer.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332329,
@@ -545,7 +533,7 @@ NS.RegisterNamedMob(170486, {
 -- === END: 170486 ===
 
 -- === ENTRY: 170483 ===
--- generated: 1c6674bc2187
+-- generated: 3c234cf10ad7
 NS.RegisterNamedMob(170483, {
     name = "Atal'ai Deathwalker's Spirit (Other Side)",
     subtitle = "Wraith · Atal'ai tribe",
@@ -560,7 +548,6 @@ NS.RegisterNamedMob(170483, {
         { "Status", "Killable" },
     },
     summary = [=[Atal'ai Deathwalker's Spirits are wraiths located in De Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 344739,
@@ -574,7 +561,7 @@ NS.RegisterNamedMob(170483, {
 -- === END: 170483 ===
 
 -- === ENTRY: 168934 ===
--- generated: 19407b661caa
+-- generated: 687cfcbff353
 NS.RegisterNamedMob(168934, {
     name = "Enraged Spirit (Other Side)",
     subtitle = "Dire troll",
@@ -588,7 +575,6 @@ NS.RegisterNamedMob(168934, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Spirits are dire troll ghosts located in the Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342869,
@@ -609,7 +595,7 @@ NS.RegisterNamedMob(168934, {
 -- === END: 168934 ===
 
 -- === ENTRY: 169912 ===
--- generated: 477357405e44
+-- generated: 0a2cc5491b21
 NS.RegisterNamedMob(169912, {
     name = "Enraged Mask",
     subtitle = "Enchanted tiki",
@@ -623,7 +609,6 @@ NS.RegisterNamedMob(169912, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Masks are enchanted tikis summoned by Enraged Spirits in the Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330919,
@@ -639,7 +624,7 @@ NS.RegisterNamedMob(169912, {
 -- === END: 169912 ===
 
 -- === ENTRY: 167966 ===
--- generated: d2a40ff319f0
+-- generated: db16d5b62489
 NS.RegisterNamedMob(167966, {
     name = "Experimental Sludge",
     subtitle = "Ooze",
@@ -655,7 +640,6 @@ NS.RegisterNamedMob(167966, {
     summary = [=[
         Experimental Sludges are oozes found in the first room of the Greaseworks in the Other Side. They continuously spawn on the right side of the room and move across to the left side, despawning when they reach it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331008,
@@ -671,7 +655,7 @@ NS.RegisterNamedMob(167966, {
 -- === END: 167966 ===
 
 -- === ENTRY: 164873 ===
--- generated: 521193d4182c
+-- generated: 02fe2f096d61
 NS.RegisterNamedMob(164873, {
     name = "Runestag Elderhorn",
     subtitle = "Runestag",
@@ -687,7 +671,6 @@ NS.RegisterNamedMob(164873, {
     summary = [=[
         Runestag Elderhorns are runestags located in the Hidden Glade in de Other Side. They are found accompanying Juvenile Runestags.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323136,
@@ -701,7 +684,7 @@ NS.RegisterNamedMob(164873, {
 -- === END: 164873 ===
 
 -- === ENTRY: 164862 ===
--- generated: 7ab4b01eb39e
+-- generated: d3b04c8317c2
 NS.RegisterNamedMob(164862, {
     name = "Weald Shimmermoth",
     subtitle = "Ardenmoth",
@@ -715,7 +698,6 @@ NS.RegisterNamedMob(164862, {
         { "Status", "Killable" },
     },
     summary = [=[Weald Shimmermoths are ardenmoths located in the Hidden Glade in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334493,
@@ -729,7 +711,7 @@ NS.RegisterNamedMob(164862, {
 -- === END: 164862 ===
 
 -- === ENTRY: 168992 ===
--- generated: cee77eb08f2e
+-- generated: 9ad23d3c3f11
 NS.RegisterNamedMob(168992, {
     name = "Risen Cultist (De Other Side)",
     subtitle = "Troll spectre",
@@ -743,7 +725,6 @@ NS.RegisterNamedMob(168992, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Cultists are troll spectres located in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328740,
@@ -762,7 +743,7 @@ NS.RegisterNamedMob(168992, {
 -- === END: 168992 ===
 
 -- === ENTRY: 170488 ===
--- generated: 64be9697129b
+-- generated: 6fe85218df0c
 NS.RegisterNamedMob(170488, {
     name = "Son of Hakkar (Other Side)",
     subtitle = "Wind serpent",
@@ -777,7 +758,6 @@ NS.RegisterNamedMob(170488, {
         { "Status", "Killable" },
     },
     summary = [=[Sons of Hakkar are wind serpents located in the Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332335,
@@ -805,7 +785,7 @@ NS.RegisterNamedMob(170488, {
 -- === END: 170488 ===
 
 -- === ENTRY: 171181 ===
--- generated: 1a6edb1ae1c9
+-- generated: 03106ddadaee
 NS.RegisterNamedMob(171181, {
     name = "Territorial Bladebeak",
     subtitle = "Crane",
@@ -819,7 +799,6 @@ NS.RegisterNamedMob(171181, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Bladebeaks are cranes located in the Hidden Glade in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334535,
@@ -835,7 +814,7 @@ NS.RegisterNamedMob(171181, {
 -- === END: 171181 ===
 
 -- === ENTRY: 171184 ===
--- generated: d5827f9e27ff
+-- generated: b592367d8e55
 NS.RegisterNamedMob(171184, {
     name = "Mythresh, Sky's Talons",
     subtitle = "Veilwing",
@@ -851,7 +830,6 @@ NS.RegisterNamedMob(171184, {
     summary = [=[
         Mythresh, Sky's Talons is a veilwing located next to the corpse of Meikothe, Clutch Guardian in the Hidden Glade in de Other Side.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340016,
@@ -928,7 +906,7 @@ NS.RegisterNamedMob(164450, {
 -- === END: 164450 ===
 
 -- === ENTRY: 170147 ===
--- generated: 81e5ad57b26a
+-- generated: 83a94d2e81a4
 NS.RegisterNamedMob(170147, {
     name = "Volatile Memory",
     subtitle = "Gnomebot",
@@ -942,7 +920,6 @@ NS.RegisterNamedMob(170147, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Memories are gnomebots located in De Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331398,
@@ -1012,7 +989,7 @@ NS.RegisterNamedMob(169769, {
 -- === END: 169769 ===
 
 -- === ENTRY: 167967 ===
--- generated: 8bd3b67b36b0
+-- generated: 72df30f97e9e
 NS.RegisterNamedMob(167967, {
     name = "Sentient Oil",
     subtitle = "Ooze",
@@ -1026,7 +1003,6 @@ NS.RegisterNamedMob(167967, {
         { "Status", "Killable" },
     },
     summary = [=[Sentient Oils are oozes located in De Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332234,
@@ -1054,7 +1030,7 @@ NS.RegisterNamedMob(167967, {
 -- === END: 167967 ===
 
 -- === ENTRY: 169905 ===
--- generated: c7ae4c7002e9
+-- generated: 905825e48e42
 NS.RegisterNamedMob(169905, {
     name = "Risen Warlord",
     subtitle = "Skeletal troll",
@@ -1068,7 +1044,6 @@ NS.RegisterNamedMob(169905, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Warlords are skeletal trolls located in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333641,
@@ -1089,7 +1064,7 @@ NS.RegisterNamedMob(169905, {
 -- === END: 169905 ===
 
 -- === ENTRY: 168949 ===
--- generated: 3121065783ff
+-- generated: 1ebbfe982513
 NS.RegisterNamedMob(168949, {
     name = "Risen Bonesoldier",
     subtitle = "Skeletal troll",
@@ -1103,7 +1078,6 @@ NS.RegisterNamedMob(168949, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Bonesoldiers are skeletal trolls located in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333728,
@@ -1122,7 +1096,7 @@ NS.RegisterNamedMob(168949, {
 -- === END: 168949 ===
 
 -- === ENTRY: 168986 ===
--- generated: 7596ac7872a8
+-- generated: 482354832ba7
 NS.RegisterNamedMob(168986, {
     name = "Skeletal Raptor",
     subtitle = "Skeletal raptor",
@@ -1136,7 +1110,6 @@ NS.RegisterNamedMob(168986, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Raptors are skeletal raptors located in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333711,
@@ -1152,7 +1125,7 @@ NS.RegisterNamedMob(168986, {
 -- === END: 168986 ===
 
 -- === ENTRY: 164861 ===
--- generated: eca54a95b92a
+-- generated: 4376b1f3f7cf
 NS.RegisterNamedMob(164861, {
     name = "Spriggan Barkbinder",
     subtitle = "Spriggan",
@@ -1166,7 +1139,6 @@ NS.RegisterNamedMob(164861, {
         { "Status", "Killable" },
     },
     summary = [=[Spriggan Barkbinders are spriggans located in the Hidden Glade in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321764,
@@ -1185,7 +1157,7 @@ NS.RegisterNamedMob(164861, {
 -- === END: 164861 ===
 
 -- === ENTRY: 164857 ===
--- generated: c1c6c1fd2ab3
+-- generated: 94796cef144d
 NS.RegisterNamedMob(164857, {
     name = "Spriggan Mendbender",
     subtitle = "Spriggan",
@@ -1199,7 +1171,6 @@ NS.RegisterNamedMob(164857, {
         { "Status", "Killable" },
     },
     summary = [=[Spriggan Mendbenders are spriggans located in the Hidden Glade in de Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321349,
@@ -1220,7 +1191,7 @@ NS.RegisterNamedMob(164857, {
 -- === END: 164857 ===
 
 -- === ENTRY: 168326 ===
--- generated: 016345dae971
+-- generated: b89469f339f4
 NS.RegisterNamedMob(168326, {
     name = "Shattered Visage",
     subtitle = "Projection",
@@ -1234,7 +1205,6 @@ NS.RegisterNamedMob(168326, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Visages are summoned during stage 2 of the Mueh'zala encounter in the Other Side.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325725,

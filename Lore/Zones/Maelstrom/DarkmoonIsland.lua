@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 122899 ===
--- generated: af410477fdc9
+-- generated: bff41f6f37e0
 NS.RegisterNamedMob(122899, {
     name = "Death Metal Knight",
     subtitle = "Human",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(122899, {
 
         He will spawn during their concert and the surrounding group can attack him. He spawns waves of banshees that the player needs to dodge, ghouls to kill, and has a Frost-school damage aura, so a healer is advised.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245162,
@@ -51,7 +50,7 @@ NS.RegisterNamedMob(122899, {
 -- === END: 122899 ===
 
 -- === ENTRY: 122943 ===
--- generated: 1ad2c961082e
+-- generated: 674ba113bd4c
 NS.RegisterNamedMob(122943, {
     name = "Ghoul (Darkmoon Island)",
     subtitle = "Northrend ghoul",
@@ -64,7 +63,6 @@ NS.RegisterNamedMob(122943, {
         { "Location", "Darkmoon Island" },
     },
     summary = [=[Ghouls are ghouls located in Darkmoon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245245,
@@ -80,7 +78,7 @@ NS.RegisterNamedMob(122943, {
 -- === END: 122943 ===
 
 -- === ENTRY: 56160 ===
--- generated: 51cccd366f3f
+-- generated: e8a24e7ce9b0
 NS.RegisterNamedMob(56160, {
     name = "Moonfang Snarler",
     subtitle = "Wolf",
@@ -95,7 +93,6 @@ NS.RegisterNamedMob(56160, {
     summary = [=[
         Moonfang Snarlers are wolves that appear in the forest of western Darkmoon Island. They start appearing when it's time for Moonfang to make her appearance. Killing most all of them will cause a zone-wide announcement of Moonfang Dreadhowls appearing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32919,
@@ -158,7 +155,7 @@ NS.RegisterNamedMob(55741, {
 -- === END: 55741 ===
 
 -- === ENTRY: 85531 ===
--- generated: 8e2ecbcd7b28
+-- generated: a73d50a15295
 NS.RegisterNamedMob(85531, {
     name = "Erinys",
     subtitle = "Felblood elf",
@@ -176,7 +173,6 @@ NS.RegisterNamedMob(85531, {
 
         They were created by Chester through some unknown process.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178373,
@@ -200,7 +196,7 @@ NS.RegisterNamedMob(85531, {
 -- === END: 85531 ===
 
 -- === ENTRY: 71982 ===
--- generated: fbb19ce53d7e
+-- generated: e0406727ed7a
 NS.RegisterNamedMob(71982, {
     name = "Moonfang Dreadhowl",
     subtitle = "Wolf",
@@ -217,7 +213,6 @@ NS.RegisterNamedMob(71982, {
 
         After most of them are killed, Moonfang will appear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cripping Bite",
@@ -263,7 +258,7 @@ NS.RegisterNamedMob(55475, {
 -- === END: 55475 ===
 
 -- === ENTRY: 72038 ===
--- generated: d40f5ead6f8d
+-- generated: 92f84e3a8cdb
 NS.RegisterNamedMob(72038, {
     name = "Moonfang Packmate",
     subtitle = "Wolf",
@@ -278,7 +273,6 @@ NS.RegisterNamedMob(72038, {
     summary = [=[
         Moonfang Packmates are level 102 wolves that are occasionally summoned by Moonfang during her encounter. For every enemy within 40 yards of her a packmate will appear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144519,
@@ -313,7 +307,7 @@ NS.RegisterNamedMob(55487, {
 -- === END: 55487 ===
 
 -- === ENTRY: 204964 ===
--- generated: 11e8795d3071
+-- generated: adeb51ff6d50
 NS.RegisterNamedMob(204964, {
     name = "Twinkle (fel beast)",
     subtitle = "Fel beast",
@@ -328,7 +322,6 @@ NS.RegisterNamedMob(204964, {
     summary = [=[
         Twinkle is a fel beast located in the Deathmatch Pavilion on Darkmoon Island during Beginning Impositions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418658,

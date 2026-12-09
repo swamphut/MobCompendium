@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 2754 ===
--- generated: a21e8d178fba
+-- generated: d9c47cc4308c
 NS.RegisterNamedMob(2754, {
     name = "Anathemus",
     subtitle = "Mountain giant",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(2754, {
         { "Status", "Killable" },
     },
     summary = [=[Anathemus is a rare mountain giant found in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81147,
@@ -43,7 +42,7 @@ NS.RegisterNamedMob(2754, {
 -- === END: 2754 ===
 
 -- === ENTRY: 2753 ===
--- generated: ced8fc433800
+-- generated: aef6b6080596
 NS.RegisterNamedMob(2753, {
     name = "Barnabus",
     subtitle = "Wolf",
@@ -57,7 +56,6 @@ NS.RegisterNamedMob(2753, {
         { "Status", "Killable" },
     },
     summary = [=[Barnabus is a rare mob wolf found in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -102,7 +100,7 @@ NS.RegisterNamedMob(2749, {
 -- === END: 2749 ===
 
 -- === ENTRY: 46917 ===
--- generated: 62dc8e57d97f
+-- generated: 2beedec6b6cb
 NS.RegisterNamedMob(46917, {
     name = "Darkflight Flameblade",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -118,7 +116,6 @@ NS.RegisterNamedMob(46917, {
         { "Status", "Killable" },
     },
     summary = [=[Darkflight Flameblades are black dragonspawn attacking New Kargath in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -167,7 +164,7 @@ NS.RegisterNamedMob(46467, {
 -- === END: 46467 ===
 
 -- === ENTRY: 51000 ===
--- generated: c3ffc0ebd209
+-- generated: 0ab85c2c889a
 NS.RegisterNamedMob(51000, {
     name = "Blackshell the Impenetrable",
     subtitle = "Scorpid",
@@ -182,7 +179,6 @@ NS.RegisterNamedMob(51000, {
     summary = [=[
         Blackshell the Impenetrable is a rare scorpid that can be found in the Lethlor Ravine to the east of Fuselight in the Badlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79687,
@@ -284,7 +280,7 @@ NS.RegisterNamedMob(46693, {
 -- === END: 46693 ===
 
 -- === ENTRY: 46918 ===
--- generated: 94d3a54763c1
+-- generated: 205f1009150b
 NS.RegisterNamedMob(46918, {
     name = "Darkflight Shadowspeaker",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -299,7 +295,6 @@ NS.RegisterNamedMob(46918, {
         { "Status", "Killable" },
     },
     summary = [=[Darkflight Shadowspeakers are black dragonspawn attacking New Kargath in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -367,7 +362,7 @@ NS.RegisterNamedMob(46393, {
 -- === END: 46393 ===
 
 -- === ENTRY: 2850 ===
--- generated: d873fbf6b2df
+-- generated: 2edf75bae874
 NS.RegisterNamedMob(2850, {
     name = "Broken Tooth",
     subtitle = "Mountain lion",
@@ -385,7 +380,6 @@ NS.RegisterNamedMob(2850, {
 
         In the past, his 1.0 attack speed greatly delayed the spells of enemy casters in PvP. Broken Tooth was also effective for Beast Mastery hunters previous to patch 1.7, since Broken Tooth was the most effective pet for the Frenzy and Spirit Bond (hunter talent).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -433,7 +427,7 @@ NS.RegisterNamedMob(47103, {
 -- === END: 47103 ===
 
 -- === ENTRY: 46928 ===
--- generated: 5aa7ddc4077c
+-- generated: cf3c45e7be84
 NS.RegisterNamedMob(46928, {
     name = "Dustbelcher Butcher",
     subtitle = "Ogre · Dustbelcher",
@@ -448,7 +442,6 @@ NS.RegisterNamedMob(46928, {
         { "Status", "Killable" },
     },
     summary = [=[Dustbelcher Butchers are Dustbelcher ogres located in the Dustbelch Grotto in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -553,7 +546,7 @@ NS.RegisterNamedMob(32258, {
 -- === END: 32258 ===
 
 -- === ENTRY: 2728 ===
--- generated: f56661c04714
+-- generated: 7324233bcf86
 NS.RegisterNamedMob(2728, {
     name = "Feral Crag Coyote",
     subtitle = "Coyote",
@@ -567,7 +560,6 @@ NS.RegisterNamedMob(2728, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Crag Coyotes are coyotes found in the center of the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -604,7 +596,7 @@ NS.RegisterNamedMob("king_snake", {
 -- === END: king_snake ===
 
 -- === ENTRY: 2745 ===
--- generated: cecb272bf8a3
+-- generated: 05f982b85c5b
 NS.RegisterNamedMob(2745, {
     name = "Ambassador Infernus",
     subtitle = "Fire elemental · Old Gods' forces",
@@ -621,7 +613,6 @@ NS.RegisterNamedMob(2745, {
     summary = [=[
         Ambassador Infernus is a fire elemental found in Angor Fortress in the Badlands. He oversees the Shadowforge clan's excavation of Uldaman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -644,7 +635,7 @@ NS.RegisterNamedMob(2745, {
 -- === END: 2745 ===
 
 -- === ENTRY: 46938 ===
--- generated: 14f9127cc31d
+-- generated: 56394d5a8975
 NS.RegisterNamedMob(46938, {
     name = "Moldarr",
     subtitle = "Black dragonspawn",
@@ -658,7 +649,6 @@ NS.RegisterNamedMob(46938, {
         { "Status", "Killable" },
     },
     summary = [=[Moldarr is a winged black dragonspawn located in New Kargath in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90257,
@@ -733,7 +723,7 @@ NS.RegisterNamedMob(46695, {
 -- === END: 46695 ===
 
 -- === ENTRY: 2717 ===
--- generated: 7cb5fa4c7348
+-- generated: adc5c77ad1a8
 NS.RegisterNamedMob(2717, {
     name = "Dustbelcher Mauler",
     subtitle = "Ogre",
@@ -747,7 +737,6 @@ NS.RegisterNamedMob(2717, {
         { "Status", "Killable" },
     },
     summary = [=[Dustbelcher Maulers are ogres of the Dustbelcher group located in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mauler Mash (physical)",
@@ -764,7 +753,7 @@ NS.RegisterNamedMob(2717, {
 -- === END: 2717 ===
 
 -- === ENTRY: 2831 ===
--- generated: 03d15c6fdddf
+-- generated: 0ae200287b72
 NS.RegisterNamedMob(2831, {
     name = "Giant Buzzard",
     subtitle = "Vulture",
@@ -778,7 +767,6 @@ NS.RegisterNamedMob(2831, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Buzzards are vultures found in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -893,7 +881,7 @@ NS.RegisterNamedMob(46829, {
 -- === END: 46829 ===
 
 -- === ENTRY: 46860 ===
--- generated: 0d7a807614d3
+-- generated: 783258933b8c
 NS.RegisterNamedMob(46860, {
     name = "General Jirakka",
     subtitle = "Black dragonspawn",
@@ -907,7 +895,6 @@ NS.RegisterNamedMob(46860, {
         { "Status", "Killable" },
     },
     summary = [=[General Jirakka is a black dragonspawn located in New Kargath in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90255,
@@ -930,7 +917,7 @@ NS.RegisterNamedMob(46860, {
 -- === END: 46860 ===
 
 -- === ENTRY: 4872 ===
--- generated: 3c72dff271ad
+-- generated: 01b11361aae5
 NS.RegisterNamedMob(4872, {
     name = "Obsidian Golem",
     subtitle = "Golem",
@@ -943,7 +930,6 @@ NS.RegisterNamedMob(4872, {
         { "Location", "Uldaman, Badlands" },
     },
     summary = [=[Obsidian Golems are golems found just outside of Uldaman in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9941,
@@ -959,7 +945,7 @@ NS.RegisterNamedMob(4872, {
 -- === END: 4872 ===
 
 -- === ENTRY: 46916 ===
--- generated: a493da70bdfa
+-- generated: 1a3907498f10
 NS.RegisterNamedMob(46916, {
     name = "Nyxondra's Broodling",
     subtitle = "Black whelp · Black dragonflight",
@@ -974,7 +960,6 @@ NS.RegisterNamedMob(46916, {
         { "Status", "Killable" },
     },
     summary = [=[Nyxondra's Broodlings are black whelps located in the Ruins of Kargath in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11985,
@@ -996,7 +981,7 @@ NS.RegisterNamedMob(46916, {
 -- === END: 46916 ===
 
 -- === ENTRY: 2729 ===
--- generated: 39fcad11640c
+-- generated: 1a3b19d3eff8
 NS.RegisterNamedMob(2729, {
     name = "Elder Crag Coyote",
     subtitle = "Coyote",
@@ -1010,7 +995,6 @@ NS.RegisterNamedMob(2729, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Crag Coyotes are coyotes found in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32919,
@@ -1024,7 +1008,7 @@ NS.RegisterNamedMob(2729, {
 -- === END: 2729 ===
 
 -- === ENTRY: 46861 ===
--- generated: 8d7508f88b0f
+-- generated: 70c6e218c2a7
 NS.RegisterNamedMob(46861, {
     name = "Nyxondra",
     subtitle = "Black dragon",
@@ -1043,7 +1027,6 @@ NS.RegisterNamedMob(46861, {
 
         It was later revealed that Nyxondra was in fact a sister of Onyxia and thus a daughter of Deathwing himself. Despite this, she is not listed as a relative to them in Ultimate Visual Guide, Updated and Expanded.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36922,
@@ -1086,7 +1069,7 @@ NS.RegisterNamedMob(46861, {
 -- === END: 46861 ===
 
 -- === ENTRY: 2725 ===
--- generated: 372f2f4c6d51
+-- generated: c0aae04df936
 NS.RegisterNamedMob(2725, {
     name = "Scalding Whelp",
     subtitle = "Black whelp · Black dragonflight",
@@ -1101,7 +1084,6 @@ NS.RegisterNamedMob(2725, {
         { "Status", "Killable" },
     },
     summary = [=[Scalding Whelps are black whelps found near the Lethlor Ravine in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34083,
@@ -1127,7 +1109,7 @@ NS.RegisterNamedMob(2725, {
 -- === END: 2725 ===
 
 -- === ENTRY: 7057 ===
--- generated: 49d665a97589
+-- generated: fee9430e6611
 NS.RegisterNamedMob(7057, {
     name = "Digmaster Shovelphlange",
     subtitle = "Goblin",
@@ -1143,7 +1125,6 @@ NS.RegisterNamedMob(7057, {
     summary = [=[
         Digmaster Shovelphlange is a rare elite goblin found in the North Common Hall in the Badlands. In the past, he was found just outside the Uldaman instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7164,
@@ -1166,7 +1147,7 @@ NS.RegisterNamedMob(7057, {
 -- === END: 7057 ===
 
 -- === ENTRY: 2743 ===
--- generated: 50d579747c05
+-- generated: 8efc6dc5d5fd
 NS.RegisterNamedMob(2743, {
     name = "Shadowforge Warrior",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1180,7 +1161,6 @@ NS.RegisterNamedMob(2743, {
         { "Location", "Angor Fortress, Badlands" },
     },
     summary = [=[Shadowforge Warriors are dark iron dwarves located inside Angor Fortress in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -1199,7 +1179,7 @@ NS.RegisterNamedMob(2743, {
 -- === END: 2743 ===
 
 -- === ENTRY: 2739 ===
--- generated: 4e62cd6b6cf1
+-- generated: f3e8f89d410e
 NS.RegisterNamedMob(2739, {
     name = "Shadowforge Tunneler",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1214,7 +1194,6 @@ NS.RegisterNamedMob(2739, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowforge Tunnelers are Dark Iron dwarves located east of Angor Fortress in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sunder Armor (Melee)",
@@ -1241,7 +1220,7 @@ NS.RegisterNamedMob(2739, {
 -- === END: 2739 ===
 
 -- === ENTRY: 2752 ===
--- generated: a0cb174c4a87
+-- generated: e4eb56e0f82a
 NS.RegisterNamedMob(2752, {
     name = "Rumbler",
     subtitle = "Earth elemental",
@@ -1255,7 +1234,6 @@ NS.RegisterNamedMob(2752, {
         { "Status", "Killable" },
     },
     summary = [=[Rumbler is a rare earth elemental found at the Hidden Clutch in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6524,
@@ -1334,7 +1312,7 @@ NS.RegisterNamedMob(2744, {
 -- === END: 2744 ===
 
 -- === ENTRY: 2730 ===
--- generated: a31becf2a22e
+-- generated: eecc0c6efed1
 NS.RegisterNamedMob(2730, {
     name = "Rabid Crag Coyote",
     subtitle = "Coyote",
@@ -1348,7 +1326,6 @@ NS.RegisterNamedMob(2730, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Crag Coyotes are coyotes found in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -1369,7 +1346,7 @@ NS.RegisterNamedMob(2730, {
 -- === END: 2730 ===
 
 -- === ENTRY: 4845 ===
--- generated: 93066adedd18
+-- generated: c432baa9d853
 NS.RegisterNamedMob(4845, {
     name = "Shadowforge Ruffian",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1383,7 +1360,6 @@ NS.RegisterNamedMob(4845, {
         { "Location", "Badlands and Uldaman" },
     },
     summary = [=[Shadowforge Ruffians are Dark Iron dwarves found in the Badlands and Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -1404,7 +1380,7 @@ NS.RegisterNamedMob(4845, {
 -- === END: 4845 ===
 
 -- === ENTRY: 2731 ===
--- generated: af59b0e567e3
+-- generated: d88d5257b2de
 NS.RegisterNamedMob(2731, {
     name = "Ridge Stalker",
     subtitle = "Cheetah",
@@ -1418,7 +1394,6 @@ NS.RegisterNamedMob(2731, {
         { "Status", "Killable" },
     },
     summary = [=[Ridge Stalkers are cheetahs found in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22766,
@@ -1472,7 +1447,7 @@ NS.RegisterNamedMob(92, {
 -- === END: 92 ===
 
 -- === ENTRY: 2830 ===
--- generated: 7ac143a713ba
+-- generated: e42f089e4ffa
 NS.RegisterNamedMob(2830, {
     name = "Parched Buzzard",
     subtitle = "Buzzard",
@@ -1486,7 +1461,6 @@ NS.RegisterNamedMob(2830, {
         { "Status", "Killable" },
     },
     summary = [=[Parched Buzzards are buzzards found in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -1504,7 +1478,7 @@ NS.RegisterNamedMob(2830, {
 -- === END: 2830 ===
 
 -- === ENTRY: 2734 ===
--- generated: 43cd098bf9f3
+-- generated: b8cd86e623f7
 NS.RegisterNamedMob(2734, {
     name = "Ridge Stalker Patriarch",
     subtitle = "Cheetah",
@@ -1518,7 +1492,6 @@ NS.RegisterNamedMob(2734, {
         { "Status", "Killable" },
     },
     summary = [=[Ridge Stalker Patriarchs are cheetahs found in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82828,
@@ -1537,7 +1510,7 @@ NS.RegisterNamedMob(2734, {
 -- === END: 2734 ===
 
 -- === ENTRY: 51007 ===
--- generated: d7e5f51ad648
+-- generated: ff4c5a6c94ae
 NS.RegisterNamedMob(51007, {
     name = "Serkett",
     subtitle = "Scorpid",
@@ -1552,7 +1525,6 @@ NS.RegisterNamedMob(51007, {
     summary = [=[
         Serkett is a rare scorpid found near Lotwil Veriatus' abandoned camp on the north side of the Dustbowl in the Badlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79607,
@@ -1566,7 +1538,7 @@ NS.RegisterNamedMob(51007, {
 -- === END: 51007 ===
 
 -- === ENTRY: 2742 ===
--- generated: 8e7e76f729c5
+-- generated: db906333c664
 NS.RegisterNamedMob(2742, {
     name = "Shadowforge Chanter",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1580,7 +1552,6 @@ NS.RegisterNamedMob(2742, {
         { "Location", "Angor Fortress, Badlands" },
     },
     summary = [=[Shadowforge Chanters are dark iron dwarves located inside Angor Fortress in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Power Word",
@@ -1636,7 +1607,7 @@ NS.RegisterNamedMob(4846, {
 -- === END: 4846 ===
 
 -- === ENTRY: 2732 ===
--- generated: 7f2f37504208
+-- generated: 7144b19553a9
 NS.RegisterNamedMob(2732, {
     name = "Ridge Huntress",
     subtitle = "Cheetah",
@@ -1650,7 +1621,6 @@ NS.RegisterNamedMob(2732, {
         { "Status", "Killable" },
     },
     summary = [=[Ridge Huntresses are cheetahs found in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82828,
@@ -1669,7 +1639,7 @@ NS.RegisterNamedMob(2732, {
 -- === END: 2732 ===
 
 -- === ENTRY: 2740 ===
--- generated: 850bd7581531
+-- generated: 9c49e259974d
 NS.RegisterNamedMob(2740, {
     name = "Shadowforge Darkweaver",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1684,7 +1654,6 @@ NS.RegisterNamedMob(2740, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowforge Darkweavers are Dark Iron dwarves located east of Angor Fortress in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79934,
@@ -1723,7 +1692,7 @@ NS.RegisterNamedMob(2740, {
 -- === END: 2740 ===
 
 -- === ENTRY: 46914 ===
--- generated: 0d2e418ee430
+-- generated: af235e0bb8de
 NS.RegisterNamedMob(46914, {
     name = "Raging Whelp",
     subtitle = "Black whelp · Black dragonflight",
@@ -1738,7 +1707,6 @@ NS.RegisterNamedMob(46914, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Whelps are black whelps located in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11985,
@@ -1752,7 +1720,7 @@ NS.RegisterNamedMob(46914, {
 -- === END: 46914 ===
 
 -- === ENTRY: 51018 ===
--- generated: a7fc3c95862b
+-- generated: ac3427a834fb
 NS.RegisterNamedMob(51018, {
     name = "Zormus",
     subtitle = "Warp stalker",
@@ -1766,7 +1734,6 @@ NS.RegisterNamedMob(51018, {
         { "Status", "Killable" },
     },
     summary = [=[Zormus is a rare warp stalker found in the Crypt just to the east of Dustwind Dig in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32939,
@@ -1880,7 +1847,7 @@ NS.RegisterNamedMob(46711, {
 -- === END: 46711 ===
 
 -- === ENTRY: 2893 ===
--- generated: 56c53859c2c4
+-- generated: e8af42c60578
 NS.RegisterNamedMob(2893, {
     name = "Stonevault Bonesnapper",
     subtitle = "Trogg · Stonevault",
@@ -1895,7 +1862,6 @@ NS.RegisterNamedMob(2893, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevault Bonesnappers are troggs in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12555,
@@ -1925,7 +1891,7 @@ NS.RegisterNamedMob(2893, {
 -- === END: 2893 ===
 
 -- === ENTRY: 2751 ===
--- generated: a1888c06cd70
+-- generated: 01f0fb98877b
 NS.RegisterNamedMob(2751, {
     name = "War Golem",
     subtitle = "Stone golem",
@@ -1938,7 +1904,6 @@ NS.RegisterNamedMob(2751, {
         { "Location", "Hammertoe's Digsite, Badlands" },
     },
     summary = [=[War Golem is a rare stone golem located at Hammertoe's Digsite in the Badlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9576,
@@ -1956,7 +1921,7 @@ NS.RegisterNamedMob(2751, {
 -- === END: 2751 ===
 
 -- === ENTRY: 50838 ===
--- generated: ffbdae61ac82
+-- generated: 586e1c806cd0
 NS.RegisterNamedMob(50838, {
     name = "Tabbs",
     subtitle = "Mountain lion",
@@ -1971,7 +1936,6 @@ NS.RegisterNamedMob(50838, {
     summary = [=[
         Tabbs is a rare mountain lion found sleeping just behind a small camp to the southeast of Bloodwatcher Point in the Badlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75008,
@@ -1990,7 +1954,7 @@ NS.RegisterNamedMob(50838, {
 -- === END: 50838 ===
 
 -- === ENTRY: 4856 ===
--- generated: 3db852321e02
+-- generated: 356e6c5df8a8
 NS.RegisterNamedMob(4856, {
     name = "Stonevault Cave Hunter",
     subtitle = "Trogg · Stonevault",
@@ -2007,7 +1971,6 @@ NS.RegisterNamedMob(4856, {
     summary = [=[
         Stonevault Cave Hunters are troggs found in the Badlands and the non-instanced area of Uldaman. They are mostly found in the North Common Hall and South Common Hall areas. They are members of the Stonevault group, found all over the ancient ruins. The troggs have been disturbed by the dwarves' explosives, used while mining. They now prevent any further exploration of the halls. These particular troggs have stolen the miners' equipment and use it to fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -2061,7 +2024,7 @@ NS.RegisterNamedMob(2931, {
 -- === END: 2931 ===
 
 -- === ENTRY: 51021 ===
--- generated: 9951bc04c8fe
+-- generated: 5418d875f814
 NS.RegisterNamedMob(51021, {
     name = "Vorticus",
     subtitle = "Warp stalker",
@@ -2076,7 +2039,6 @@ NS.RegisterNamedMob(51021, {
     summary = [=[
         Vorticus is a rare warp stalker found in the hills on the northwest side of the Dustbowl in the Badlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32942,

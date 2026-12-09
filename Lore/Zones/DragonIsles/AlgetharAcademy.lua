@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 196482 ===
--- generated: efa8981a5aea
+-- generated: 77c296ed64a9
 NS.RegisterNamedMob(196482, {
     name = "Overgrown Ancient",
     subtitle = "Ancient protector",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(196482, {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Ancient is a boss in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388796,
@@ -124,7 +123,7 @@ NS.RegisterNamedMob(196482, {
 -- === END: 196482 ===
 
 -- === ENTRY: 191736 ===
--- generated: 30084491a0d1
+-- generated: f70b39f629ba
 NS.RegisterNamedMob(191736, {
     name = "Crawth",
     subtitle = "Roc",
@@ -138,7 +137,6 @@ NS.RegisterNamedMob(191736, {
         { "Status", "Killable" },
     },
     summary = [=[Crawth is a boss in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377182,
@@ -253,7 +251,7 @@ NS.RegisterNamedMob(191736, {
 -- === END: 191736 ===
 
 -- === ENTRY: 190609 ===
--- generated: 69e0ee941e4a
+-- generated: a86b80ec9230
 NS.RegisterNamedMob(190609, {
     name = "Echo of Doragosa",
     subtitle = "Projection",
@@ -267,7 +265,6 @@ NS.RegisterNamedMob(190609, {
         { "Status", "Killable" },
     },
     summary = [=[Echo of Doragosa is a boss in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439488,
@@ -383,7 +380,7 @@ NS.RegisterNamedMob(190609, {
 -- === END: 190609 ===
 
 -- === ENTRY: 196044 ===
--- generated: 8f4b726dda89
+-- generated: fdcd294829c8
 NS.RegisterNamedMob(196044, {
     name = "Unruly Textbook",
     subtitle = "Flying tome · Elemental",
@@ -397,7 +394,6 @@ NS.RegisterNamedMob(196044, {
         { "Location", "Terrace of Lectures, Algeth'ar Academy" },
     },
     summary = [=[Unruly Textbooks are flying tomes located in the Terrace of Lectures in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388392,
@@ -425,7 +421,7 @@ NS.RegisterNamedMob(196044, {
 -- === END: 196044 ===
 
 -- === ENTRY: 196045 ===
--- generated: a184b5e41852
+-- generated: 0606611ebf00
 NS.RegisterNamedMob(196045, {
     name = "Corrupted Manafiend",
     subtitle = "Arcane elemental",
@@ -440,7 +436,6 @@ NS.RegisterNamedMob(196045, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Manafiends are arcane elementals located in Terrace of Lectures in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388863,
@@ -461,7 +456,7 @@ NS.RegisterNamedMob(196045, {
 -- === END: 196045 ===
 
 -- === ENTRY: 196577 ===
--- generated: 2337e80f5dbd
+-- generated: 33e5d087d758
 NS.RegisterNamedMob(196577, {
     name = "Spellbound Battleaxe",
     subtitle = "Animated object",
@@ -476,7 +471,6 @@ NS.RegisterNamedMob(196577, {
         { "Status", "Killable" },
     },
     summary = [=[Spellbound Battleaxes are animated weapons located in Terrace of Lectures in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388911,
@@ -492,7 +486,7 @@ NS.RegisterNamedMob(196577, {
 -- === END: 196577 ===
 
 -- === ENTRY: 196576 ===
--- generated: 28adb413e4a0
+-- generated: 6392c2a5f5f6
 NS.RegisterNamedMob(196576, {
     name = "Spellbound Scepter",
     subtitle = "Animated object",
@@ -507,7 +501,6 @@ NS.RegisterNamedMob(196576, {
         { "Status", "Killable" },
     },
     summary = [=[Spellbound Scepters are animated weapons located in Terrace of Lectures in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388886,
@@ -530,7 +523,7 @@ NS.RegisterNamedMob(196576, {
 -- === END: 196576 ===
 
 -- === ENTRY: 196694 ===
--- generated: c6516d28327d
+-- generated: 521d0de3a4ae
 NS.RegisterNamedMob(196694, {
     name = "Arcane Forager",
     subtitle = "Mana wyrm",
@@ -544,7 +537,6 @@ NS.RegisterNamedMob(196694, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Foragers are mana wyrms located in Terrace of Lectures in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389054,
@@ -558,7 +550,7 @@ NS.RegisterNamedMob(196694, {
 -- === END: 196694 ===
 
 -- === ENTRY: 196671 ===
--- generated: 22e554da5486
+-- generated: 1b1591923694
 NS.RegisterNamedMob(196671, {
     name = "Arcane Ravager",
     subtitle = "Mana wyrm",
@@ -572,7 +564,6 @@ NS.RegisterNamedMob(196671, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Ravagers are mana wyrms located in Terrace of Lectures in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388976,
@@ -595,7 +586,7 @@ NS.RegisterNamedMob(196671, {
 -- === END: 196671 ===
 
 -- === ENTRY: 192680 ===
--- generated: fd0b3e43a1e4
+-- generated: 21e59be6b392
 NS.RegisterNamedMob(192680, {
     name = "Guardian Sentry (Algeth'ar Academy)",
     subtitle = "Air revenant",
@@ -609,7 +600,6 @@ NS.RegisterNamedMob(192680, {
         { "Status", "Killable" },
     },
     summary = [=[Guardian Sentries are air revenants located in the Pitch in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378003,
@@ -635,7 +625,7 @@ NS.RegisterNamedMob(192680, {
 -- === END: 192680 ===
 
 -- === ENTRY: 192329 ===
--- generated: cd5e37410e68
+-- generated: d19e869d47dd
 NS.RegisterNamedMob(192329, {
     name = "Territorial Eagle",
     subtitle = "Eagle",
@@ -649,7 +639,6 @@ NS.RegisterNamedMob(192329, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Eagles are eagles located at the Pitch in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377344,
@@ -665,7 +654,7 @@ NS.RegisterNamedMob(192329, {
 -- === END: 192329 ===
 
 -- === ENTRY: 192333 ===
--- generated: 01fd0ea5d041
+-- generated: 0c6ab4aa0527
 NS.RegisterNamedMob(192333, {
     name = "Alpha Eagle",
     subtitle = "Ohuna",
@@ -679,7 +668,6 @@ NS.RegisterNamedMob(192333, {
         { "Status", "Killable" },
     },
     summary = [=[Alpha Eagles are ohuna located at the Pitch in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377389,
@@ -700,7 +688,7 @@ NS.RegisterNamedMob(192333, {
 -- === END: 192333 ===
 
 -- === ENTRY: 197406 ===
--- generated: 8c540a321a80
+-- generated: 264679825122
 NS.RegisterNamedMob(197406, {
     name = "Aggravated Skitterfly",
     subtitle = "Skitterfly",
@@ -714,7 +702,6 @@ NS.RegisterNamedMob(197406, {
         { "Status", "Killable" },
     },
     summary = [=[Aggravated Skitterflies are skitterflies located in the Botanica in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390938,
@@ -756,7 +743,7 @@ NS.RegisterNamedMob(196642, {
 -- === END: 196642 ===
 
 -- === ENTRY: 196200 ===
--- generated: 179ecf48ad21
+-- generated: 591d480c4cba
 NS.RegisterNamedMob(196200, {
     name = "Algeth'ar Echoknight",
     subtitle = "Blue drakonid",
@@ -770,7 +757,6 @@ NS.RegisterNamedMob(196200, {
         { "Status", "Killable" },
     },
     summary = [=[Algeth'ar Echoknight are blue drakonid located in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387910,
@@ -786,7 +772,7 @@ NS.RegisterNamedMob(196200, {
 -- === END: 196200 ===
 
 -- === ENTRY: 196202 ===
--- generated: 2f86d6d1df07
+-- generated: 0443e43df511
 NS.RegisterNamedMob(196202, {
     name = "Spectral Invoker",
     subtitle = "Blue dragonspawn",
@@ -800,7 +786,6 @@ NS.RegisterNamedMob(196202, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Invokers are blue dragonspawn located in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387843,
@@ -816,7 +801,7 @@ NS.RegisterNamedMob(196202, {
 -- === END: 196202 ===
 
 -- === ENTRY: 196203 ===
--- generated: f655cd769b04
+-- generated: 6255c51101e1
 NS.RegisterNamedMob(196203, {
     name = "Ethereal Restorer",
     subtitle = "Blue dragonspawn",
@@ -830,7 +815,6 @@ NS.RegisterNamedMob(196203, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Restorers are blue dragonspawn located in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387955,
@@ -851,7 +835,7 @@ NS.RegisterNamedMob(196203, {
 -- === END: 196203 ===
 
 -- === ENTRY: 196548 ===
--- generated: ca3fd04911d6
+-- generated: 55e05101c8e9
 NS.RegisterNamedMob(196548, {
     name = "Ancient Branch (Algeth'ar Academy)",
     subtitle = "Treant",
@@ -865,7 +849,6 @@ NS.RegisterNamedMob(196548, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Branches are treants summoned by the Overgrown Ancient in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396640,
@@ -879,7 +862,7 @@ NS.RegisterNamedMob(196548, {
 -- === END: 196548 ===
 
 -- === ENTRY: 194181 ===
--- generated: 5107cbfa647f
+-- generated: 6d3ff71b8d6e
 NS.RegisterNamedMob(194181, {
     name = "Vexamus",
     subtitle = "Arcane elemental",
@@ -893,7 +876,6 @@ NS.RegisterNamedMob(194181, {
         { "Status", "Killable" },
     },
     summary = [=[Vexamus is an arcane elemental boss in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387691,
@@ -979,7 +961,7 @@ NS.RegisterNamedMob(194181, {
 -- === END: 194181 ===
 
 -- === ENTRY: 197219 ===
--- generated: 3d76299fdb3d
+-- generated: b64675214374
 NS.RegisterNamedMob(197219, {
     name = "Vile Lasher",
     subtitle = "Lasher",
@@ -993,7 +975,6 @@ NS.RegisterNamedMob(197219, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Lashers are lashers located in the Botanica in Algeth'ar Academy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390912,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 61042 ===
--- generated: f87994079ef2
+-- generated: f71da47524fa
 NS.RegisterNamedMob(61042, {
     name = "Cheng Kang",
     subtitle = "Pandaren",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(61042, {
         { "Status", "Killable" },
     },
     summary = [=[Cheng Kang is a pandaren located in the Terrace of Endless Spring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Death Blossom",
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(61042, {
 -- === END: 61042 ===
 
 -- === ENTRY: 64368 ===
--- generated: 9c51bf03f646
+-- generated: 7ffd3c8785f3
 NS.RegisterNamedMob(64368, {
     name = "Apparition of Fear",
     subtitle = "Sha",
@@ -63,7 +62,6 @@ NS.RegisterNamedMob(64368, {
     summary = [=[
         Apparitions of Fear are two sha elemental located among the packs of trash mobs before the Protectors of the Endless encounter inside the Terrace of Endless Spring. When all of them are defeated along with the Apparitions of Terror the protectors' shield is disabled.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125736,
@@ -82,7 +80,7 @@ NS.RegisterNamedMob(64368, {
 -- === END: 64368 ===
 
 -- === ENTRY: 103466 ===
--- generated: d085dad161a8
+-- generated: 6ab5feacc889
 NS.RegisterNamedMob(103466, {
     name = "Fel Slime",
     subtitle = "Ooze",
@@ -99,7 +97,6 @@ NS.RegisterNamedMob(103466, {
     summary = [=[
         Fel Slimes are oozes summoned by Aspersius in the Terrace of Endless Spring. They also appear in Niskara and on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Slime",
@@ -112,7 +109,7 @@ NS.RegisterNamedMob(103466, {
 -- === END: 103466 ===
 
 -- === ENTRY: 62995 ===
--- generated: 524efd3e0562
+-- generated: 28df6613bed1
 NS.RegisterNamedMob(62995, {
     name = "Animated Protector",
     subtitle = "Water elemental",
@@ -126,7 +123,6 @@ NS.RegisterNamedMob(62995, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Protectors are water elementals located in the Terrace of Endless Spring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123505,
@@ -140,7 +136,7 @@ NS.RegisterNamedMob(62995, {
 -- === END: 62995 ===
 
 -- === ENTRY: 60583 ===
--- generated: 7f480d4d1361
+-- generated: a288f196f66c
 NS.RegisterNamedMob(60583, {
     name = "Protectors of the Endless",
     subtitle = "Jinyu",
@@ -159,7 +155,6 @@ NS.RegisterNamedMob(60583, {
 
         They were fought by Alliance adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sha Corruption",
@@ -308,7 +303,7 @@ NS.RegisterNamedMob(60583, {
 -- === END: 60583 ===
 
 -- === ENTRY: 66100 ===
--- generated: bf3d64c9ff80
+-- generated: 60d79b154b77
 NS.RegisterNamedMob(66100, {
     name = "Apparition of Terror",
     subtitle = "Sha",
@@ -324,7 +319,6 @@ NS.RegisterNamedMob(66100, {
     summary = [=[
         Apparitions of Terror are two sha located among the packs of trash mobs before the Protectors of the Endless encounter inside the Terrace of Endless Spring. When all of them are defeated along with the Apparitions of Fear the protectors' shield is disabled.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130115,
@@ -345,7 +339,7 @@ NS.RegisterNamedMob(66100, {
 -- === END: 66100 ===
 
 -- === ENTRY: 64346 ===
--- generated: 0b8816184df3
+-- generated: ea1536f17f7f
 NS.RegisterNamedMob(64346, {
     name = "Parasitoid Sha",
     subtitle = "Sha",
@@ -359,7 +353,6 @@ NS.RegisterNamedMob(64346, {
         { "Status", "Killable" },
     },
     summary = [=[]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Parasitic Clutch",
@@ -378,7 +371,7 @@ NS.RegisterNamedMob(64346, {
 -- === END: 64346 ===
 
 -- === ENTRY: 61003 ===
--- generated: 7964aa094295
+-- generated: 6ac5d178c490
 NS.RegisterNamedMob(61003, {
     name = "Dread Spawn",
     subtitle = "Sha",
@@ -392,7 +385,6 @@ NS.RegisterNamedMob(61003, {
         { "Status", "Killable" },
     },
     summary = [=[]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eternal Darkness",
@@ -415,7 +407,7 @@ NS.RegisterNamedMob(61003, {
 -- === END: 61003 ===
 
 -- === ENTRY: 61046 ===
--- generated: ae472f29b5e9
+-- generated: 69bd8b3ad96b
 NS.RegisterNamedMob(61046, {
     name = "Jinlun Kun",
     subtitle = "Pandaren",
@@ -429,7 +421,6 @@ NS.RegisterNamedMob(61046, {
         { "Status", "Killable" },
     },
     summary = [=[Jinlun Kun is a pandaren located in the Terrace of Endless Spring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Death Blossom",
@@ -454,7 +445,7 @@ NS.RegisterNamedMob(61046, {
 -- === END: 61046 ===
 
 -- === ENTRY: 101887 ===
--- generated: 5ae3b3de9ebd
+-- generated: 90c465c2923d
 NS.RegisterNamedMob(101887, {
     name = "Aspersius",
     subtitle = "Water elemental",
@@ -470,7 +461,6 @@ NS.RegisterNamedMob(101887, {
     summary = [=[
         Aspersius is a water elemental located at the Terrace of Endless Spring, it was corrupted by the Burning Legion when they invaded the area. The corrupted water elemental is fought by a party consisting of the Grand Master, Taran Zhu, Taoshi, Hawkmaster Nurong and Fei Li, who vanquish the hostile elemental and claim Sheilun, Staff of the Mists from its remains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204773,
@@ -504,7 +494,7 @@ NS.RegisterNamedMob(101887, {
 -- === END: 101887 ===
 
 -- === ENTRY: 60621 ===
--- generated: 29fc95a04bab
+-- generated: 3f28aa3d8e96
 NS.RegisterNamedMob(60621, {
     name = "Corrupted Waters",
     subtitle = "Water elemental",
@@ -518,7 +508,6 @@ NS.RegisterNamedMob(60621, {
         { "Status", "Killable" },
     },
     summary = [=[]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Empowered",
@@ -539,7 +528,7 @@ NS.RegisterNamedMob(60621, {
 -- === END: 60621 ===
 
 -- === ENTRY: 64393 ===
--- generated: 3b09b1a68948
+-- generated: 8020d326f717
 NS.RegisterNamedMob(64393, {
     name = "Night Terror",
     subtitle = "Sha",
@@ -555,7 +544,6 @@ NS.RegisterNamedMob(64393, {
     summary = [=[
         Night Terrors are sha that spawn in large numbers by the Apparitions of Fear before engaging the Protectors of the Endless in the Terrace of Endless Spring.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125760,
@@ -569,7 +557,7 @@ NS.RegisterNamedMob(64393, {
 -- === END: 64393 ===
 
 -- === ENTRY: 60885 ===
--- generated: 93fa66e518ce
+-- generated: 9d8068a054e1
 NS.RegisterNamedMob(60885, {
     name = "Minion of Fear",
     subtitle = "Sha",
@@ -583,7 +571,6 @@ NS.RegisterNamedMob(60885, {
         { "Status", "Killable" },
     },
     summary = [=[Streaming from Lei Shi's location during their encounter in Heroic mode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrupted Essence",
@@ -614,7 +601,7 @@ NS.RegisterNamedMob(60885, {
 -- === END: 60885 ===
 
 -- === ENTRY: 62977 ===
--- generated: 02d34d69c0d3
+-- generated: 1ad0b31ef7ab
 NS.RegisterNamedMob(62977, {
     name = "Fright Spawn",
     subtitle = "Sha",
@@ -628,7 +615,6 @@ NS.RegisterNamedMob(62977, {
         { "Status", "Killable" },
     },
     summary = [=[Spawned upon the death of an Embodied Terror, summoned during Tsulong's Day phase.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fright",
@@ -641,7 +627,7 @@ NS.RegisterNamedMob(62977, {
 -- === END: 62977 ===
 
 -- === ENTRY: 61038 ===
--- generated: f02cc4ff3ab5
+-- generated: 06f26b2ad698
 NS.RegisterNamedMob(61038, {
     name = "Yang Guoshi",
     subtitle = "Pandaren",
@@ -655,7 +641,6 @@ NS.RegisterNamedMob(61038, {
         { "Status", "Killable" },
     },
     summary = [=[Yang Guoshi is a pandaren located in the Terrace of Endless Spring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Death Blossom",
@@ -680,7 +665,7 @@ NS.RegisterNamedMob(61038, {
 -- === END: 61038 ===
 
 -- === ENTRY: 62969 ===
--- generated: 115c729afcc8
+-- generated: 8463901f963c
 NS.RegisterNamedMob(62969, {
     name = "Embodied Terror",
     subtitle = "Sha",
@@ -694,7 +679,6 @@ NS.RegisterNamedMob(62969, {
         { "Status", "Killable" },
     },
     summary = [=[Spawned by Tsulong during the Day phase. Will spawn several Fright Spawns upon death.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Terrorize",
@@ -911,7 +895,7 @@ NS.RegisterNamedMob(60999, {
 -- === END: 60999 ===
 
 -- === ENTRY: 63275 ===
--- generated: 8da90e569061
+-- generated: 05c1e54d3ba0
 NS.RegisterNamedMob(63275, {
     name = "Corrupted Protector",
     subtitle = "Water elemental",
@@ -927,7 +911,6 @@ NS.RegisterNamedMob(63275, {
     summary = [=[
         Corrupted Protectors are sha-corrupted water elemental trash mobs found in the Terrace of Endless Spring. Lei Shi will spawn once they have all been defeated. They were meant to protect the river, but were corrupted by the Sha of Fear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123610,
@@ -943,7 +926,7 @@ NS.RegisterNamedMob(63275, {
 -- === END: 63275 ===
 
 -- === ENTRY: 103125 ===
--- generated: c2feb8407922
+-- generated: 201e8ee2ac4a
 NS.RegisterNamedMob(103125, {
     name = "Jailhound",
     subtitle = "Felstalker · Burning Legion",
@@ -959,7 +942,6 @@ NS.RegisterNamedMob(103125, {
         { "Status", "Killable" },
     },
     summary = [=[Jailhounds are felstalkers located in the Terrace of Endless Spring during The Emperor's Gift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198603,
@@ -973,7 +955,7 @@ NS.RegisterNamedMob(103125, {
 -- === END: 103125 ===
 
 -- === ENTRY: 62983 ===
--- generated: f4b3527838cb
+-- generated: f65e1c02df06
 NS.RegisterNamedMob(62983, {
     name = "Lei Shi",
     subtitle = "Water spirit",
@@ -991,7 +973,6 @@ NS.RegisterNamedMob(62983, {
 
         She spawns by defeating the Corrupted Protectors, she ripples nervously upon their defeat, after the player causes AOE damage it will make her ripple to the point it becomes fully visible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123181,
@@ -1112,7 +1093,7 @@ NS.RegisterNamedMob(62983, {
 -- === END: 62983 ===
 
 -- === ENTRY: 101886 ===
--- generated: 8cfa6bee04ce
+-- generated: 330992ab2266
 NS.RegisterNamedMob(101886, {
     name = "Hellwarden Xaphan",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -1127,7 +1108,6 @@ NS.RegisterNamedMob(101886, {
         { "Status", "Killable" },
     },
     summary = [=[Hellwarden Xaphan is a jailer located in the Terrace of Endless Spring during The Emperor's Gift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203700,
@@ -1153,7 +1133,7 @@ NS.RegisterNamedMob(101886, {
 -- === END: 101886 ===
 
 -- === ENTRY: 61034 ===
--- generated: c6a741ed3e74
+-- generated: c69149137fc3
 NS.RegisterNamedMob(61034, {
     name = "Terror Spawn",
     subtitle = "Sha",
@@ -1169,7 +1149,6 @@ NS.RegisterNamedMob(61034, {
     summary = [=[
         Terror Spawns are elite sha mobs found in the Terrace of Endless Spring. They are adds in the Sha of Fear encounter and do not move from their spawn point.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Bulwark",
@@ -1190,7 +1169,7 @@ NS.RegisterNamedMob(61034, {
 -- === END: 61034 ===
 
 -- === ENTRY: 62919 ===
--- generated: 34a185b97b38
+-- generated: 93ad797f58be
 NS.RegisterNamedMob(62919, {
     name = "Unstable Sha",
     subtitle = "Sha",
@@ -1204,7 +1183,6 @@ NS.RegisterNamedMob(62919, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Sha are spawned during Tsulong's Day phase.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Instability",

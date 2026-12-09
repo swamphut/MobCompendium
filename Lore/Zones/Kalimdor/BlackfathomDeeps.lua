@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 75157 ===
--- generated: ef68a0b208df
+-- generated: 55194039881f
 NS.RegisterNamedMob(75157, {
     name = "Aku'mai the Venomous",
     subtitle = "Hydra",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(75157, {
         { "Status", "Killable" },
     },
     summary = [=[Aku'mai the Venomous is seen during the Aku'mai the Devourer encounter in Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151275,
@@ -59,7 +58,7 @@ NS.RegisterNamedMob(75522, {
 -- === END: 75522 ===
 
 -- === ENTRY: 74716 ===
--- generated: 50010a15186b
+-- generated: efccc5b77718
 NS.RegisterNamedMob(74716, {
     name = "Aqua Guardian",
     subtitle = "Bound water elemental",
@@ -76,7 +75,6 @@ NS.RegisterNamedMob(74716, {
     summary = [=[
         Aqua Guardians are bound water elementals summoned by Twilight Aquamancers at the Pool of Ask'ar at the Blackfathom Deeps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rip Tide",
@@ -112,7 +110,7 @@ NS.RegisterNamedMob(74509, {
 -- === END: 74509 ===
 
 -- === ENTRY: 74988 ===
--- generated: 20c03c28308d
+-- generated: cae84449481a
 NS.RegisterNamedMob(74988, {
     name = "Executioner Gore",
     subtitle = "Orc · Twilight's Hammer",
@@ -127,7 +125,6 @@ NS.RegisterNamedMob(74988, {
         { "Status", "Killable" },
     },
     summary = [=[Executioner Gore is an elite orc boss found in the Moonshrine Ruins of Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149955,
@@ -166,7 +163,7 @@ NS.RegisterNamedMob(74988, {
 -- === END: 74988 ===
 
 -- === ENTRY: 74565 ===
--- generated: 7afb33a76a14
+-- generated: 89a65ba982cc
 NS.RegisterNamedMob(74565, {
     name = "Subjugator Kor'ul",
     subtitle = "N'raqi · Twilight Hammer",
@@ -183,7 +180,6 @@ NS.RegisterNamedMob(74565, {
     summary = [=[
         Subjugator Kor'ul is a faceless one boss found in front of an Altar of Blood in the Shrine of Gelihast of Blackfathom Deeps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150634,
@@ -221,7 +217,7 @@ NS.RegisterNamedMob(74565, {
 -- === END: 74565 ===
 
 -- === ENTRY: 4818 ===
--- generated: c6e4b5f6fb81
+-- generated: 3fd54d633a62
 NS.RegisterNamedMob(4818, {
     name = "Blindlight Murloc",
     subtitle = "Deep sea murloc · Blindlight tribe",
@@ -236,7 +232,6 @@ NS.RegisterNamedMob(4818, {
         { "Status", "Killable" },
     },
     summary = [=[Blindlight Murlocs are deep sea murlocs found in the Drowned Sacellum in Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7164,
@@ -259,7 +254,7 @@ NS.RegisterNamedMob(4818, {
 -- === END: 4818 ===
 
 -- === ENTRY: 74446 ===
--- generated: 96dc339855d0
+-- generated: 1ef1392dfb1a
 NS.RegisterNamedMob(74446, {
     name = "Ghamoo-Ra",
     subtitle = "Giant turtle",
@@ -273,7 +268,6 @@ NS.RegisterNamedMob(74446, {
         { "Status", "Killable" },
     },
     summary = [=[Ghamoo-Ra is an elite giant turtle boss found in the Pool of Ask'ar of Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149869,
@@ -333,7 +327,7 @@ NS.RegisterNamedMob(75812, {
 -- === END: 75812 ===
 
 -- === ENTRY: 75155 ===
--- generated: bc26bc450061
+-- generated: 5332a9ac8c80
 NS.RegisterNamedMob(75155, {
     name = "Aku'mai the Devourer",
     subtitle = "Hydra",
@@ -347,7 +341,6 @@ NS.RegisterNamedMob(75155, {
         { "Status", "Killable" },
     },
     summary = [=[Aku'mai the Devourer is a hydra and the final boss of Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aku'mai",
@@ -428,7 +421,7 @@ NS.RegisterNamedMob(75155, {
 -- === END: 75155 ===
 
 -- === ENTRY: 75410 ===
--- generated: e6d70fce46e8
+-- generated: 969942e335c6
 NS.RegisterNamedMob(75410, {
     name = "Guardian of the Deep",
     subtitle = "Deepsea crab",
@@ -446,7 +439,6 @@ NS.RegisterNamedMob(75410, {
 
         After it chased out Old Serra'kis in order to gain a new lair to spawn its brood, Horde adventurers laid the beast low before the problem could multiply. After the Fourth War, Rexxar and Zekhan entered its lair and confirmed that Ashenvale remains free of the Guardian.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152753,
@@ -478,7 +470,7 @@ NS.RegisterNamedMob(75410, {
 -- === END: 75410 ===
 
 -- === ENTRY: 75980 ===
--- generated: 4f7f1fdb324b
+-- generated: 2b4b9d02bd36
 NS.RegisterNamedMob(75980, {
     name = "Blindlight Razorjaw",
     subtitle = "Deep sea murloc · Blindlight tribe",
@@ -493,7 +485,6 @@ NS.RegisterNamedMob(75980, {
         { "Status", "Killable" },
     },
     summary = [=[Blindlight Razorjaws are deep sea murlocs located in Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153226,
@@ -509,7 +500,7 @@ NS.RegisterNamedMob(75980, {
 -- === END: 75980 ===
 
 -- === ENTRY: 74719 ===
--- generated: e43753f3c844
+-- generated: a82652e421d6
 NS.RegisterNamedMob(74719, {
     name = "Blindlight Rotmouth",
     subtitle = "Gorloc · Blindlight tribe",
@@ -524,7 +515,6 @@ NS.RegisterNamedMob(74719, {
         { "Status", "Killable" },
     },
     summary = [=[Blindlight Rotmouths are gorlocs located in Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corpse Spew",
@@ -539,7 +529,7 @@ NS.RegisterNamedMob(74719, {
 -- === END: 74719 ===
 
 -- === ENTRY: 74721 ===
--- generated: f177c30a0bd8
+-- generated: 953ae5da7305
 NS.RegisterNamedMob(74721, {
     name = "Blindlight Bilefin",
     subtitle = "Deep sea murloc · Blindlight tribe",
@@ -555,7 +545,6 @@ NS.RegisterNamedMob(74721, {
         { "Status", "Killable" },
     },
     summary = [=[Blindlight Bilefins are deep sea murlocs located in Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bile Strike",
@@ -570,7 +559,7 @@ NS.RegisterNamedMob(74721, {
 -- === END: 74721 ===
 
 -- === ENTRY: 74476 ===
--- generated: 67b0eb6ce7ef
+-- generated: b777368900f7
 NS.RegisterNamedMob(74476, {
     name = "Domina",
     subtitle = "Forsaken · Twilight's Hammer",
@@ -587,7 +576,6 @@ NS.RegisterNamedMob(74476, {
     summary = [=[
         Domina is an elite Forsaken boss found next to an Altar of Blood in one of the side rooms of the Pool of Ask'ar in Blackfathom Deeps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149886,
@@ -648,7 +636,7 @@ NS.RegisterNamedMob(76954, {
 -- === END: 76954 ===
 
 -- === ENTRY: 74728 ===
--- generated: c795cf51fbd5
+-- generated: f978a3874f9f
 NS.RegisterNamedMob(74728, {
     name = "Twilight Lord Bathiel",
     subtitle = "Water ascendant · Twilight's Hammer",
@@ -667,7 +655,6 @@ NS.RegisterNamedMob(74728, {
 
         Serving a dark master, Bathiel took command of the Twilight's Hammer through his unbending will after the Cataclysm. His first order was to throw his sire, Twilight Lord Kelris, into the hungry maw of Aku'mai. In raising the hydra, Bathiel drew on the elements more than any shaman would dare to. He was killed by Horde champions, along with his cult members. After the Fourth War, Rexxar and Zekhan entered the Deeps in order to confirm that the Twilight's Hammer remained dead. Zekhan then reported that since his death, no other cultist seemed to have stepped in as leader.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150020,
@@ -717,7 +704,7 @@ NS.RegisterNamedMob(74728, {
 -- === END: 74728 ===
 
 -- === ENTRY: 75852 ===
--- generated: c198b802357b
+-- generated: 988be7f3c8dc
 NS.RegisterNamedMob(75852, {
     name = "Corrupted Healing Totem",
     subtitle = "Twilight's Hammer",
@@ -732,7 +719,6 @@ NS.RegisterNamedMob(75852, {
     summary = [=[
         Corrupted Healing Totems are totems that are summoned by Twilight Storm Menders in the Blackfathom Deeps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152834,
@@ -746,7 +732,7 @@ NS.RegisterNamedMob(75852, {
 -- === END: 75852 ===
 
 -- === ENTRY: 74363 ===
--- generated: 689af2ae6cbf
+-- generated: ee29bf5bcc05
 NS.RegisterNamedMob(74363, {
     name = "Twilight Shadow",
     subtitle = "Twilight's Hammer",
@@ -760,7 +746,6 @@ NS.RegisterNamedMob(74363, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Shadows are members of the Twilight's Hammer found in Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150470,
@@ -781,7 +766,7 @@ NS.RegisterNamedMob(74363, {
 -- === END: 74363 ===
 
 -- === ENTRY: 74722 ===
--- generated: e26d9a2a3c98
+-- generated: 5d6f6c0358ca
 NS.RegisterNamedMob(74722, {
     name = "Razorshell Snapjaw",
     subtitle = "Turtle",
@@ -795,7 +780,6 @@ NS.RegisterNamedMob(74722, {
         { "Status", "Killable" },
     },
     summary = [=[Razorshell Snapjaws are turtles located at the Pool of Ask'ar in Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150438,
@@ -809,7 +793,7 @@ NS.RegisterNamedMob(74722, {
 -- === END: 74722 ===
 
 -- === ENTRY: twilight_disciple ===
--- generated: 8ec03f6010a3
+-- generated: 30da058dff1b
 NS.RegisterNamedMob("twilight_disciple", {
     name = "Twilight Disciple",
     subtitle = "Twilight's Hammer",
@@ -822,7 +806,6 @@ NS.RegisterNamedMob("twilight_disciple", {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Disciples are humans, gnomes, dwarves, and orcs located in Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150377,
@@ -851,7 +834,7 @@ NS.RegisterNamedMob("twilight_disciple", {
 -- === END: twilight_disciple ===
 
 -- === ENTRY: 76038 ===
--- generated: 5f3e868169ed
+-- generated: 047902524910
 NS.RegisterNamedMob(76038, {
     name = "Twilight Shadowmage",
     subtitle = "Forsaken · Twilight's Hammer",
@@ -869,7 +852,6 @@ NS.RegisterNamedMob(76038, {
     summary = [=[
         Twilight Shadowmages are Forsaken members of the Twilight's Hammer cult found in Moonshrine Ruins in the Blackfathom Deeps. They are accompanied by Voidwalker Minions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150543,
@@ -913,7 +895,7 @@ NS.RegisterNamedMob(76038, {
 -- === END: 76038 ===
 
 -- === ENTRY: twilight_storm_mender ===
--- generated: 57518de64792
+-- generated: 4456a47a3027
 NS.RegisterNamedMob("twilight_storm_mender", {
     name = "Twilight Storm Mender",
     subtitle = "Twilight's Hammer",
@@ -926,7 +908,6 @@ NS.RegisterNamedMob("twilight_storm_mender", {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Storm Menders are shaman located in the Drowned Sacellum in Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150405,
@@ -966,7 +947,7 @@ NS.RegisterNamedMob("twilight_storm_mender", {
 -- === END: twilight_storm_mender ===
 
 -- === ENTRY: 74505 ===
--- generated: d7cde137ec88
+-- generated: 09c5163df8fc
 NS.RegisterNamedMob(74505, {
     name = "Thruk",
     subtitle = "Ogre Lord · Twilight's Hammer",
@@ -981,7 +962,6 @@ NS.RegisterNamedMob(74505, {
         { "Status", "Killable" },
     },
     summary = [=[Thruk is an elite ogre boss found in the Moonshrine Ruins of Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149908,
@@ -1025,7 +1005,7 @@ NS.RegisterNamedMob(74505, {
 -- === END: 74505 ===
 
 -- === ENTRY: 75034 ===
--- generated: 58a52a691de2
+-- generated: cfc4589fd1d2
 NS.RegisterNamedMob(75034, {
     name = "Twilight Tormentor",
     subtitle = "Forsaken · Twilight's Hammer",
@@ -1041,7 +1021,6 @@ NS.RegisterNamedMob(75034, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Tormentors are located at the Pool of Ask'ar in Blackfathom Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150543,
@@ -1055,7 +1034,7 @@ NS.RegisterNamedMob(75034, {
 -- === END: 75034 ===
 
 -- === ENTRY: 74353 ===
--- generated: 6d4d3763b01c
+-- generated: 408aed60ae37
 NS.RegisterNamedMob(74353, {
     name = "Twilight Aquamancer",
     subtitle = "Twilight's Hammer",
@@ -1071,7 +1050,6 @@ NS.RegisterNamedMob(74353, {
     summary = [=[
         Twilight Aquamancers are orc, human, and jungle troll members of the Twilight's Hammer cult found in the Pool of Ask'ar in Blackfathom Deeps. They are accompanied by Aqua Guardians.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150504,
@@ -1104,7 +1082,7 @@ NS.RegisterNamedMob(74353, {
 -- === END: 74353 ===
 
 -- === ENTRY: 74569 ===
--- generated: 81348f871626
+-- generated: d570727e07e4
 NS.RegisterNamedMob(74569, {
     name = "Restorative Waters",
     subtitle = "Water elemental",
@@ -1118,7 +1096,6 @@ NS.RegisterNamedMob(74569, {
         { "Status", "Killable" },
     },
     summary = [=[Restorative Waters are water elementals summoned by Twilight Lord Bathiel's Restorative Waters.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150035,

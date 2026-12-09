@@ -34,7 +34,7 @@ NS.RegisterNamedMob(133208, {
 -- === END: 133208 ===
 
 -- === ENTRY: 120951 ===
--- generated: ca57adb91f52
+-- generated: 9ea62b3f5c71
 NS.RegisterNamedMob(120951, {
     name = "Disciple of Halazzi",
     subtitle = "Forest troll · Amani tribe",
@@ -49,7 +49,6 @@ NS.RegisterNamedMob(120951, {
         { "Status", "Killable" },
     },
     summary = [=[The Disciple of Halazzi is a forest troll located in Tal'aman in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271026,
@@ -80,7 +79,7 @@ NS.RegisterNamedMob(120951, {
 -- === END: 120951 ===
 
 -- === ENTRY: 120949 ===
--- generated: 8bd0f0239816
+-- generated: 392a854f622a
 NS.RegisterNamedMob(120949, {
     name = "Disciple of Nalorakk",
     subtitle = "Forest troll · Amani tribe",
@@ -95,7 +94,6 @@ NS.RegisterNamedMob(120949, {
         { "Status", "Killable" },
     },
     summary = [=[The Disciple of Nalorakk is a forest troll located in Tal'aman in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brutal Strike",
@@ -136,7 +134,7 @@ NS.RegisterNamedMob(120949, {
 -- === END: 120949 ===
 
 -- === ENTRY: 136032 ===
--- generated: 39bd73e90743
+-- generated: 2e17b9488d36
 NS.RegisterNamedMob(136032, {
     name = "Child of Kimbul",
     subtitle = "Tiger · Zandalari Empire",
@@ -150,7 +148,6 @@ NS.RegisterNamedMob(136032, {
         { "Location", "Dazar'alor" },
     },
     summary = [=[The Child of Kimbul is a tiger located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161222,
@@ -178,7 +175,7 @@ NS.RegisterNamedMob(136032, {
 -- === END: 136032 ===
 
 -- === ENTRY: 133443 ===
--- generated: 02c6d0c036be
+-- generated: fa1173ebcbb8
 NS.RegisterNamedMob(133443, {
     name = "Child of Jani",
     subtitle = "Saurid",
@@ -199,7 +196,6 @@ NS.RegisterNamedMob(133443, {
 
         During the world quest Ritual Combat in Zanchul, a pack of five Children of Jani can spawn as one of the loa champions that Horde players need to defeat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -222,7 +218,7 @@ NS.RegisterNamedMob(133443, {
 -- === END: 133443 ===
 
 -- === ENTRY: 120843 ===
--- generated: bcc4a0b9eaa6
+-- generated: 1771abb9894a
 NS.RegisterNamedMob(120843, {
     name = "Amani Thug",
     subtitle = "Forest troll · Amani tribe",
@@ -237,7 +233,6 @@ NS.RegisterNamedMob(120843, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Thugs are forest trolls located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269837,
@@ -273,7 +268,7 @@ NS.RegisterNamedMob(120843, {
 -- === END: 120843 ===
 
 -- === ENTRY: crimson_cultist ===
--- generated: fcf34920a556
+-- generated: 15a38858fd4c
 NS.RegisterNamedMob("crimson_cultist", {
     name = "Crimson Cultist",
     subtitle = "Zandalari troll",
@@ -289,7 +284,6 @@ NS.RegisterNamedMob("crimson_cultist", {
     summary = [=[
         Crimson Cultists are Zandalari trolls who have turned to using blood magic from the blood trolls from Nazmir. Many of the cultists have taken over areas of Dazar'alor, such as the Old Seawall and Zanchul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Bolt",
@@ -325,7 +319,7 @@ NS.RegisterNamedMob("crimson_cultist", {
 -- === END: crimson_cultist ===
 
 -- === ENTRY: 120900 ===
--- generated: 8e9e2076044c
+-- generated: 7a92dd905b2a
 NS.RegisterNamedMob(120900, {
     name = "Amani Warrior",
     subtitle = "Forest troll · Amani tribe",
@@ -343,7 +337,6 @@ NS.RegisterNamedMob(120900, {
     summary = [=[
         Amani Warriors are forest trolls located in Tal'aman in Dazar'alor. Some of them are mounted on bears.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43519,
@@ -366,7 +359,7 @@ NS.RegisterNamedMob(120900, {
 -- === END: 120900 ===
 
 -- === ENTRY: 120946 ===
--- generated: b9cb9ecc1d82
+-- generated: 40bb204da238
 NS.RegisterNamedMob(120946, {
     name = "Disciple of Akil'zon",
     subtitle = "Forest troll · Amani tribe",
@@ -381,7 +374,6 @@ NS.RegisterNamedMob(120946, {
         { "Status", "Killable" },
     },
     summary = [=[The Disciple of Akil'zon is a forest troll located in Tal'aman in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Bolt",
@@ -410,7 +402,7 @@ NS.RegisterNamedMob(120946, {
 -- === END: 120946 ===
 
 -- === ENTRY: 130918 ===
--- generated: 5e1860bd719a
+-- generated: 161d21119c97
 NS.RegisterNamedMob(130918, {
     name = "Archelion Great Turtle",
     subtitle = "Sea turtle",
@@ -426,7 +418,6 @@ NS.RegisterNamedMob(130918, {
     summary = [=[
         Archelion Great Turtles are sea turtles located in the waters of the Port of Zandalar in Dazar'alor and Zuldazar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265169,
@@ -445,7 +436,7 @@ NS.RegisterNamedMob(130918, {
 -- === END: 130918 ===
 
 -- === ENTRY: 127079 ===
--- generated: d7241c45f438
+-- generated: 1b83831c2a6e
 NS.RegisterNamedMob(127079, {
     name = "Dregada",
     subtitle = "Dire troll",
@@ -459,7 +450,6 @@ NS.RegisterNamedMob(127079, {
         { "Status", "Killable" },
     },
     summary = [=[Dregada is a Zandalari dire troll located in Zanchul in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crushing Leap",
@@ -495,7 +485,7 @@ NS.RegisterNamedMob(127079, {
 -- === END: 127079 ===
 
 -- === ENTRY: 130257 ===
--- generated: fe2a7f4a8ca3
+-- generated: 5963bbf470d6
 NS.RegisterNamedMob(130257, {
     name = "Amani Battle Bear (Dazar'alor)",
     subtitle = "Bear · Amani tribe",
@@ -510,7 +500,6 @@ NS.RegisterNamedMob(130257, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Battle Bears are bears located in Tal'aman in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Amani Battle Armor",
@@ -533,7 +522,7 @@ NS.RegisterNamedMob(130257, {
 -- === END: 130257 ===
 
 -- === ENTRY: 136034 ===
--- generated: 198a55858178
+-- generated: 5959946e8ab9
 NS.RegisterNamedMob(136034, {
     name = "Child of Akunda",
     subtitle = "Thunder lizard · Zandalari Empire",
@@ -547,7 +536,6 @@ NS.RegisterNamedMob(136034, {
         { "Location", "Dazar'alor" },
     },
     summary = [=[Child of Akunda is a thunder lizard located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271902,
@@ -570,7 +558,7 @@ NS.RegisterNamedMob(136034, {
 -- === END: 136034 ===
 
 -- === ENTRY: 124652 ===
--- generated: 001dd1f0e35e
+-- generated: fcf4ad2915c5
 NS.RegisterNamedMob(124652, {
     name = "Crazzak the Heretic",
     subtitle = "Zandalari troll · Atal'Shadra",
@@ -585,7 +573,6 @@ NS.RegisterNamedMob(124652, {
         { "Status", "Killable" },
     },
     summary = [=[Crazzak the Heretic is a Zandalari troll located in Dazar'alor. He rides a spider.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hex of Weakness",
@@ -608,7 +595,7 @@ NS.RegisterNamedMob(124652, {
 -- === END: 124652 ===
 
 -- === ENTRY: child_of_gonk ===
--- generated: ba5d1ce2db88
+-- generated: 6356039f288a
 NS.RegisterNamedMob("child_of_gonk", {
     name = "Child of Gonk",
     subtitle = "Ravasaur · Zandalari Empire",
@@ -623,7 +610,6 @@ NS.RegisterNamedMob("child_of_gonk", {
         { "Status", "Killable" },
     },
     summary = [=[Children of Gonk are ravasaurs located in Zuldazar and Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259597,
@@ -646,7 +632,7 @@ NS.RegisterNamedMob("child_of_gonk", {
 -- === END: child_of_gonk ===
 
 -- === ENTRY: 135569 ===
--- generated: 97cbf1a0b4b4
+-- generated: f620097f770f
 NS.RegisterNamedMob(135569, {
     name = "Angered Spirit (Dazar'alor)",
     subtitle = "Zandalari troll · Zandalari Empire",
@@ -661,7 +647,6 @@ NS.RegisterNamedMob(135569, {
         { "Status", "Killable" },
     },
     summary = [=[Angered Spirits are Zandalari troll ghosts located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266187,
@@ -675,7 +660,7 @@ NS.RegisterNamedMob(135569, {
 -- === END: 135569 ===
 
 -- === ENTRY: 126618 ===
--- generated: f8cc3453b5fd
+-- generated: 76ec6b552824
 NS.RegisterNamedMob(126618, {
     name = "Bloodraged Pterrordax",
     subtitle = "Pterrordax",
@@ -689,7 +674,6 @@ NS.RegisterNamedMob(126618, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodraged Pterrordax are pterrordax located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -714,7 +698,7 @@ NS.RegisterNamedMob(126618, {
 -- === END: 126618 ===
 
 -- === ENTRY: 130256 ===
--- generated: 70c4e84b9f31
+-- generated: c066327d5ed8
 NS.RegisterNamedMob(130256, {
     name = "Amani Bear (Dazar'alor)",
     subtitle = "Bear · Amani tribe",
@@ -729,7 +713,6 @@ NS.RegisterNamedMob(130256, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Bears are bears located in Tal'aman in Tal'aman in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Claw",
@@ -748,7 +731,7 @@ NS.RegisterNamedMob(130256, {
 -- === END: 130256 ===
 
 -- === ENTRY: 120950 ===
--- generated: 27d013b4cd9b
+-- generated: dca9a0ce3b0c
 NS.RegisterNamedMob(120950, {
     name = "Disciple of Jan'alai",
     subtitle = "Forest troll · Amani tribe",
@@ -763,7 +746,6 @@ NS.RegisterNamedMob(120950, {
         { "Status", "Killable" },
     },
     summary = [=[The Disciple of Jan'alai is a forest troll located in Tal'aman in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fire Bomb",
@@ -794,7 +776,7 @@ NS.RegisterNamedMob(120950, {
 -- === END: 120950 ===
 
 -- === ENTRY: 133297 ===
--- generated: 56b240fc4d52
+-- generated: 5c825f60584f
 NS.RegisterNamedMob(133297, {
     name = "Hexmother Kala",
     subtitle = "Zandalari troll · Atal'Shadra",
@@ -809,7 +791,6 @@ NS.RegisterNamedMob(133297, {
         { "Status", "Killable" },
     },
     summary = [=[Hexmother Kala is a Zandalari troll located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hex of Weakness",
@@ -854,7 +835,7 @@ NS.RegisterNamedMob(133207, {
 -- === END: 133207 ===
 
 -- === ENTRY: 147905 ===
--- generated: 330d009ace49
+-- generated: 5dad3c7b9dfe
 NS.RegisterNamedMob(147905, {
     name = "Incensed Rastari Prelate",
     subtitle = "Zandalari troll · Rastari, Zandalari prelates, Zandalari Empire",
@@ -868,7 +849,6 @@ NS.RegisterNamedMob(147905, {
         { "Location", "Terrace of the Chosen, Dazar'alor" },
     },
     summary = [=[Incensed Rastari Prelates are Zandalari trolls located in the Terrace of the Chosen in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294339,
@@ -903,7 +883,7 @@ NS.RegisterNamedMob(147905, {
 -- === END: 147905 ===
 
 -- === ENTRY: 127072 ===
--- generated: 8e97768c10bf
+-- generated: daa20e4be0f9
 NS.RegisterNamedMob(127072, {
     name = "Guardian of the Tombs",
     subtitle = "Zandalari golem",
@@ -917,7 +897,6 @@ NS.RegisterNamedMob(127072, {
         { "Status", "Killable" },
     },
     summary = [=[Guardian of the Tombs is a Zandalari golem located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Disturb Graves",
@@ -938,7 +917,7 @@ NS.RegisterNamedMob(127072, {
 -- === END: 127072 ===
 
 -- === ENTRY: 130229 ===
--- generated: 3d7a49525b05
+-- generated: 534387f5fd78
 NS.RegisterNamedMob(130229, {
     name = "Glasshide Basilisk (Zuldazar)",
     subtitle = "Basilisk · Sandfury tribe",
@@ -955,7 +934,6 @@ NS.RegisterNamedMob(130229, {
     summary = [=[
         Glasshide Basilisks are basilisks located in Tal'farrak in Dazar'alor. Some of them are mounted by Sandfury Duneriders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268788,
@@ -971,7 +949,7 @@ NS.RegisterNamedMob(130229, {
 -- === END: 130229 ===
 
 -- === ENTRY: 147900 ===
--- generated: df8ea9c8f042
+-- generated: 0c2053df038a
 NS.RegisterNamedMob(147900, {
     name = "Irate Pa'kura Priest",
     subtitle = "Zandalari troll · Zandalari Empire, Pa'kura",
@@ -985,7 +963,6 @@ NS.RegisterNamedMob(147900, {
         { "Location", "Terrace of the Chosen, Dazar'alor" },
     },
     summary = [=[Irate Pa'kura Priests are Zandalari trolls located in the Terrace of the Chosen in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294342,
@@ -1031,7 +1008,7 @@ NS.RegisterNamedMob(147900, {
 -- === END: 147900 ===
 
 -- === ENTRY: 120850 ===
--- generated: b33111aeb879
+-- generated: 9eb1a1cb6fad
 NS.RegisterNamedMob(120850, {
     name = "Gahz'ragon",
     subtitle = "Hydra · Sandfury tribe",
@@ -1046,7 +1023,6 @@ NS.RegisterNamedMob(120850, {
         { "Status", "Killable" },
     },
     summary = [=[Gahz'ragon is a hydra located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161533,
@@ -1076,7 +1052,7 @@ NS.RegisterNamedMob(120850, {
 -- === END: 120850 ===
 
 -- === ENTRY: 131018 ===
--- generated: cc129f75d0f5
+-- generated: 58d0e19a821d
 NS.RegisterNamedMob(131018, {
     name = "Warlord Kara-na",
     subtitle = "Mogu · Kao-Tien",
@@ -1091,7 +1067,6 @@ NS.RegisterNamedMob(131018, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Kara-na is a mogu located in Dazar'alor during Zandalar Forever!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224664,
@@ -1119,7 +1094,7 @@ NS.RegisterNamedMob(131018, {
 -- === END: 131018 ===
 
 -- === ENTRY: 123342 ===
--- generated: 5ef02795649f
+-- generated: 065b4406beb4
 NS.RegisterNamedMob(123342, {
     name = "Ear of Yazma",
     subtitle = "Bone spider",
@@ -1134,7 +1109,6 @@ NS.RegisterNamedMob(123342, {
         { "Status", "Killable" },
     },
     summary = [=[Ears of Yazma are bone spiders located in Zanchul in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213758,
@@ -1152,7 +1126,7 @@ NS.RegisterNamedMob(123342, {
 -- === END: 123342 ===
 
 -- === ENTRY: 147452 ===
--- generated: 5078f6c2498b
+-- generated: f72794fc6ee1
 NS.RegisterNamedMob(147452, {
     name = "Prelate Kaj'ra",
     subtitle = "Zandalari troll",
@@ -1167,7 +1141,6 @@ NS.RegisterNamedMob(147452, {
         { "Status", "Killable" },
     },
     summary = [=[Prelate Kaj'ra is a Zandalari troll located in the Terrace of the Chosen in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294346,
@@ -1202,7 +1175,7 @@ NS.RegisterNamedMob(147452, {
 -- === END: 147452 ===
 
 -- === ENTRY: eye_of_yazma ===
--- generated: 7ef041b03700
+-- generated: 4e628e225c77
 NS.RegisterNamedMob("eye_of_yazma", {
     name = "Eye of Yazma",
     subtitle = "Spider · Zandalari Empire, Atal'Shadra",
@@ -1219,7 +1192,6 @@ NS.RegisterNamedMob("eye_of_yazma", {
     summary = [=[
         Eyes of Yazma are stealthed spiders located in Dazar'alor. They scout the city for Yazma. They were later used by Yazma to betray the city and attacked Zanchul. They can also be found at Nesingwary's Trek in Zuldazar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213758,
@@ -1242,7 +1214,7 @@ NS.RegisterNamedMob("eye_of_yazma", {
 -- === END: eye_of_yazma ===
 
 -- === ENTRY: 127074 ===
--- generated: 97937b5aa61c
+-- generated: 373b463fac43
 NS.RegisterNamedMob(127074, {
     name = "Guardian of the Dead",
     subtitle = "Zandalari golem",
@@ -1256,7 +1228,6 @@ NS.RegisterNamedMob(127074, {
         { "Status", "Killable" },
     },
     summary = [=[The Guardian of the Dead is a Zandalari golem located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Awaken the Dead",
@@ -1279,7 +1250,7 @@ NS.RegisterNamedMob(127074, {
 -- === END: 127074 ===
 
 -- === ENTRY: 127073 ===
--- generated: 6f1bed3f3842
+-- generated: 3fb6edb2848f
 NS.RegisterNamedMob(127073, {
     name = "Guardian of the Rites",
     subtitle = "Zandalari golem",
@@ -1293,7 +1264,6 @@ NS.RegisterNamedMob(127073, {
         { "Status", "Killable" },
     },
     summary = [=[The Guardian of the Rites is a Zandalari golem located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Doom Gaze",
@@ -1316,7 +1286,7 @@ NS.RegisterNamedMob(127073, {
 -- === END: 127073 ===
 
 -- === ENTRY: 147901 ===
--- generated: 645d977d77b5
+-- generated: 2de9eced7d1e
 NS.RegisterNamedMob(147901, {
     name = "Furious Raptari Druid",
     subtitle = "Zandalari troll · Zandalari Empire, Raptari",
@@ -1331,7 +1301,6 @@ NS.RegisterNamedMob(147901, {
         { "Status", "Defeatable / Killable" },
     },
     summary = [=[Furious Raptari Druids are Zandalari trolls located in the Terrace of the Chosen in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294335,
@@ -1380,7 +1349,7 @@ NS.RegisterNamedMob(147901, {
 -- === END: 147901 ===
 
 -- === ENTRY: 131040 ===
--- generated: f88ff3345f01
+-- generated: 5e71a7b73f67
 NS.RegisterNamedMob(131040, {
     name = "Kao-Tien Render",
     subtitle = "Mogu · Kao-Tien",
@@ -1395,7 +1364,6 @@ NS.RegisterNamedMob(131040, {
         { "Status", "Killable" },
     },
     summary = [=[Kao-Tien Renders are mogu located in Dazar'alor during Zandalar Forever!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269130,
@@ -1421,7 +1389,7 @@ NS.RegisterNamedMob(131040, {
 -- === END: 131040 ===
 
 -- === ENTRY: 125458 ===
--- generated: 55b0229d18d0
+-- generated: 5a1d343d288a
 NS.RegisterNamedMob(125458, {
     name = "Gurubashi Thug",
     subtitle = "Jungle troll · Gurubashi tribe",
@@ -1436,7 +1404,6 @@ NS.RegisterNamedMob(125458, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Thugs are jungle trolls located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265754,
@@ -1472,7 +1439,7 @@ NS.RegisterNamedMob(125458, {
 -- === END: 125458 ===
 
 -- === ENTRY: 126023 ===
--- generated: d2b09f0a2639
+-- generated: 6ad73793e78b
 NS.RegisterNamedMob(126023, {
     name = "Harbor Saurid",
     subtitle = "Saurid",
@@ -1487,7 +1454,6 @@ NS.RegisterNamedMob(126023, {
         { "Status", "Killable" },
     },
     summary = [=[Harbor Saurid are saurid located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24331,
@@ -1505,7 +1471,7 @@ NS.RegisterNamedMob(126023, {
 -- === END: 126023 ===
 
 -- === ENTRY: 137769 ===
--- generated: a6a3f6edd518
+-- generated: 7558970f6f82
 NS.RegisterNamedMob(137769, {
     name = "Healing Totem",
     subtitle = "Totem · Amani tribe",
@@ -1520,7 +1486,6 @@ NS.RegisterNamedMob(137769, {
         { "Status", "Destroyable" },
     },
     summary = [=[A Healing Totem is summoned by Disciple of Halazzi in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271029,
@@ -1534,7 +1499,7 @@ NS.RegisterNamedMob(137769, {
 -- === END: 137769 ===
 
 -- === ENTRY: 147781 ===
--- generated: 59c3f78747dd
+-- generated: ce1211206e82
 NS.RegisterNamedMob(147781, {
     name = "Rioting Zocalo Drudge",
     subtitle = "Zandalari troll",
@@ -1549,7 +1514,6 @@ NS.RegisterNamedMob(147781, {
     summary = [=[
         Rioting Zocalo Drudges are Zandalari trolls located in the Zocalo in Dazar'alor during Talanji's coronation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294325,
@@ -1567,7 +1531,7 @@ NS.RegisterNamedMob(147781, {
 -- === END: 147781 ===
 
 -- === ENTRY: 120899 ===
--- generated: 4b19c5d405aa
+-- generated: 3a195cefc256
 NS.RegisterNamedMob(120899, {
     name = "Kul'krazahn",
     subtitle = "Forest troll · Amani tribe",
@@ -1582,7 +1546,6 @@ NS.RegisterNamedMob(120899, {
         { "Status", "Killable" },
     },
     summary = [=[Kul'krazahn is a forest troll located in Tal'aman in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264070,
@@ -1622,7 +1585,7 @@ NS.RegisterNamedMob(120899, {
 -- === END: 120899 ===
 
 -- === ENTRY: 130242 ===
--- generated: 1ebf4afd5f7c
+-- generated: 76d23155a7c1
 NS.RegisterNamedMob(130242, {
     name = "Sandfury Speaker (Zuldazar)",
     subtitle = "Sand troll · Sandfury tribe",
@@ -1637,7 +1600,6 @@ NS.RegisterNamedMob(130242, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Speakers are sand trolls located in Tal'farrak in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120502,
@@ -1660,7 +1622,7 @@ NS.RegisterNamedMob(130242, {
 -- === END: 130242 ===
 
 -- === ENTRY: rastari_enforcer ===
--- generated: e09b8e7556fb
+-- generated: ff99dfaf97bc
 NS.RegisterNamedMob("rastari_enforcer", {
     name = "Rastari Enforcer",
     subtitle = "Zandalari troll · Zandalari Empire, Rastari",
@@ -1678,7 +1640,6 @@ NS.RegisterNamedMob("rastari_enforcer", {
 
         They are also present in both versions of the Battle of Dazar'alor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262149,
@@ -1733,7 +1694,7 @@ NS.RegisterNamedMob("rastari_enforcer", {
 -- === END: rastari_enforcer ===
 
 -- === ENTRY: 123651 ===
--- generated: 938e757663aa
+-- generated: 98c7ebe6640a
 NS.RegisterNamedMob(123651, {
     name = "Muddy Riverbeast",
     subtitle = "Riverbeast",
@@ -1748,7 +1709,6 @@ NS.RegisterNamedMob(123651, {
         { "Status", "Killable" },
     },
     summary = [=[Muddy Riverbeasts are riverbeasts located in Zuldazar and Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260425,
@@ -1766,7 +1726,7 @@ NS.RegisterNamedMob(123651, {
 -- === END: 123651 ===
 
 -- === ENTRY: 130589 ===
--- generated: 2195239dd144
+-- generated: 0b2179fe917b
 NS.RegisterNamedMob(130589, {
     name = "Roaming Nibbler",
     subtitle = "Saurid",
@@ -1782,7 +1742,6 @@ NS.RegisterNamedMob(130589, {
     summary = [=[
         Roaming Nibblers are saurid located in Zuldazar and Dazar'alor. Those found near rivers will sometimes be found nibbling the fish they have caught.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220540,
@@ -1844,7 +1803,7 @@ NS.RegisterNamedMob(142935, {
 -- === END: 142935 ===
 
 -- === ENTRY: 142765 ===
--- generated: 68f55b69756d
+-- generated: a8cbf3e1ee51
 NS.RegisterNamedMob(142765, {
     name = "Ma'da Renkala",
     subtitle = "Blood troll",
@@ -1860,7 +1819,6 @@ NS.RegisterNamedMob(142765, {
     summary = [=[
         Ma'da Renkala is a blood troll located in Dazar'alor during Zandalar Forever!. The bodies of Torcali Ironhides are found around her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278781,
@@ -1894,7 +1852,7 @@ NS.RegisterNamedMob(142765, {
 -- === END: 142765 ===
 
 -- === ENTRY: 125996 ===
--- generated: 4fe46a4c0654
+-- generated: 422b7014a02b
 NS.RegisterNamedMob(125996, {
     name = "Mista Nice",
     subtitle = "Zandalari troll",
@@ -1910,7 +1868,6 @@ NS.RegisterNamedMob(125996, {
     summary = [=[
         Mista Nice is a Zandalari troll located in the Scamp Nest at the Grand Bazaar in Dazar'alor. He summons a Voodoo Totem.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -1939,7 +1896,7 @@ NS.RegisterNamedMob(125996, {
 -- === END: 125996 ===
 
 -- === ENTRY: 146147 ===
--- generated: e46c91514143
+-- generated: fd3941acb8fd
 NS.RegisterNamedMob(146147, {
     name = "Samara",
     subtitle = "Zandalari troll · Zandalari Empire",
@@ -1961,7 +1918,6 @@ NS.RegisterNamedMob(146147, {
 
         Samara attempts one last time to end Talanji's reign by facing her and the Horde ambassador directly, claiming that she will "expose the truth" about Talanji and Bwonsamedi. She is slain, claiming that she goes to see Shadra on the other side.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294454,
@@ -2013,7 +1969,7 @@ NS.RegisterNamedMob(121017, {
 -- === END: 121017 ===
 
 -- === ENTRY: 139961 ===
--- generated: 9fc4c1baff2d
+-- generated: eb6312771861
 NS.RegisterNamedMob(139961, {
     name = "Panogo",
     subtitle = "Forest troll · Amani tribe",
@@ -2028,7 +1984,6 @@ NS.RegisterNamedMob(139961, {
         { "Status", "Killable" },
     },
     summary = [=[Panogo is a forest troll located in Tal'aman in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233421,
@@ -2051,7 +2006,7 @@ NS.RegisterNamedMob(139961, {
 -- === END: 139961 ===
 
 -- === ENTRY: 130230 ===
--- generated: 604fa39e02ed
+-- generated: 0857af7619ef
 NS.RegisterNamedMob(130230, {
     name = "Sandfury Dunerider",
     subtitle = "Sand troll · Sandfury tribe",
@@ -2068,7 +2023,6 @@ NS.RegisterNamedMob(130230, {
     summary = [=[
         Sandfury Duneriders are sand trolls located in Tal'farrak in Dazar'alor. They are mounted on Glasshide Basilisks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269093,
@@ -2091,7 +2045,7 @@ NS.RegisterNamedMob(130230, {
 -- === END: 130230 ===
 
 -- === ENTRY: sandfury_assassin ===
--- generated: 37531d1e5f14
+-- generated: aa6f3240f531
 NS.RegisterNamedMob("sandfury_assassin", {
     name = "Sandfury Assassin",
     subtitle = "Sand troll · Farraki tribe",
@@ -2110,7 +2064,6 @@ NS.RegisterNamedMob("sandfury_assassin", {
 
         Several of them attack the player in Dazar'alor during Discreet Discussions. Later, three Assassins ambush Meerah's Caravan as it's moving through the Redrock Lowlands during Knowledge of the Past. Finally, several Assassins accompany Jakra'zet in attacking the Sanctuary of the Devoted, and their corpses can be seen next to the bodies of Serrik and Temple Defenders in the room that held the sethrak keystones during Sanctuary Under Siege.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265679,
@@ -2188,7 +2141,7 @@ NS.RegisterNamedMob("sandfury_assassin", {
 -- === END: sandfury_assassin ===
 
 -- === ENTRY: 147779 ===
--- generated: 30d10ca491ac
+-- generated: 06c5c520c999
 NS.RegisterNamedMob(147779, {
     name = "Rioting Speaker",
     subtitle = "Named Creature",
@@ -2202,7 +2155,6 @@ NS.RegisterNamedMob(147779, {
     summary = [=[
         Rioting Speakers are jungle, forest, and ice trolls located in the Zocalo in Dazar'alor during Talanji's coronation. After being defeated, they apologize and leave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294312,
@@ -2240,7 +2192,7 @@ NS.RegisterNamedMob(147779, {
 -- === END: 147779 ===
 
 -- === ENTRY: 147777 ===
--- generated: b986109f09b2
+-- generated: 3982e62ca3c2
 NS.RegisterNamedMob(147777, {
     name = "Enforcer Malzon",
     subtitle = "Zandalari troll · Zandalari Empire, Rastari",
@@ -2257,7 +2209,6 @@ NS.RegisterNamedMob(147777, {
     summary = [=[
         Enforcer Malzon is a Zandalari troll located in the North Rastari Garrison in Dazar'alor during Talanji's coronation. She caused a riot in the Zocalo, but after being defeated, she sees the errors of her actions, apologizes, and leaves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294327,
@@ -2277,7 +2228,7 @@ NS.RegisterNamedMob(147777, {
 -- === END: 147777 ===
 
 -- === ENTRY: 146156 ===
--- generated: d64f86a03bf2
+-- generated: b9f1f5d9f8af
 NS.RegisterNamedMob(146156, {
     name = "Widow's Eyes",
     subtitle = "Spider",
@@ -2293,7 +2244,6 @@ NS.RegisterNamedMob(146156, {
     summary = [=[
         Widow's Eyes are spiders located in Zanchul in Dazar'alor as part of the Zandalari troll recruitment questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294448,
@@ -2374,7 +2324,7 @@ NS.RegisterNamedMob(137720, {
 -- === END: 137720 ===
 
 -- === ENTRY: sethrak_skycaller ===
--- generated: 2d2ce1d7e94f
+-- generated: d9e63ddfff41
 NS.RegisterNamedMob("sethrak_skycaller", {
     name = "Sethrak Skycaller",
     subtitle = "Sethrak · Faithless",
@@ -2391,7 +2341,6 @@ NS.RegisterNamedMob("sethrak_skycaller", {
     summary = [=[
         Sethrak Skycallers are sethrak located at the Sethrak Front in Nazmir, the Abandoned Burrows in Vol'dun, and the Sandscar Breach in Zuldazar. During Zandalar Forever!, several of them attack the Zocalo in Dazar'alor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258889,
@@ -2443,7 +2392,7 @@ NS.RegisterNamedMob(133206, {
 -- === END: 133206 ===
 
 -- === ENTRY: 124619 ===
--- generated: 74b3fafc22c4
+-- generated: 3b8a82a2c4a3
 NS.RegisterNamedMob(124619, {
     name = "Zanchuli Backstabber",
     subtitle = "Zandalari troll · Zanchuli Council",
@@ -2458,7 +2407,6 @@ NS.RegisterNamedMob(124619, {
         { "Status", "Killable" },
     },
     summary = [=[Zanchuli Backstabbers are Zandalari trolls located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Darting Daggers",
@@ -2492,7 +2440,7 @@ NS.RegisterNamedMob(124619, {
 -- === END: 124619 ===
 
 -- === ENTRY: 126586 ===
--- generated: 81f54005618f
+-- generated: e34bf49ae301
 NS.RegisterNamedMob(126586, {
     name = "Zanchuli Acolyte",
     subtitle = "Zandalari troll · Zanchuli Council, Zandalari Empire",
@@ -2508,7 +2456,6 @@ NS.RegisterNamedMob(126586, {
     summary = [=[
         Zanchuli Acolytes are Zandalari troll acolytes located at the Terrace of the Chosen and Zanchul in Dazar'alor. During the The Zanchuli Council questline, some of them are revealed to be cultists using bloodcasting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Bolt",
@@ -2565,7 +2512,7 @@ NS.RegisterNamedMob(126586, {
 -- === END: 126586 ===
 
 -- === ENTRY: 136796 ===
--- generated: d3e9d74d5b5e
+-- generated: 340c6316b1b3
 NS.RegisterNamedMob(136796, {
     name = "Smuggled Crawg",
     subtitle = "Crawg",
@@ -2579,7 +2526,6 @@ NS.RegisterNamedMob(136796, {
         { "Status", "Killable" },
     },
     summary = [=[Smuggled Crawgs are crawgs located at the Old Seawall in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263187,
@@ -2600,7 +2546,7 @@ NS.RegisterNamedMob(136796, {
 -- === END: 136796 ===
 
 -- === ENTRY: 131574 ===
--- generated: 629529be73b5
+-- generated: bad18ffcecfb
 NS.RegisterNamedMob(131574, {
     name = "Shimmerfin (carp)",
     subtitle = "Carp",
@@ -2613,7 +2559,6 @@ NS.RegisterNamedMob(131574, {
         { "Location", "Zuldazar; Dazar'alor" },
     },
     summary = [=[Shimmerfin are carp located in the rivers of Zuldazar and Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129307,
@@ -2627,7 +2572,7 @@ NS.RegisterNamedMob(131574, {
 -- === END: 131574 ===
 
 -- === ENTRY: 130575 ===
--- generated: bc2bdbf3c854
+-- generated: 3e5de68e03ed
 NS.RegisterNamedMob(130575, {
     name = "Wandering Axebeak",
     subtitle = "Axebeak",
@@ -2642,7 +2587,6 @@ NS.RegisterNamedMob(130575, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Axebeaks are axebeaks located in Zuldazar and Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -2661,7 +2605,7 @@ NS.RegisterNamedMob(130575, {
 -- === END: 130575 ===
 
 -- === ENTRY: 125460 ===
--- generated: f0f294d4566f
+-- generated: 4c598282906e
 NS.RegisterNamedMob(125460, {
     name = "Sandfury Thug",
     subtitle = "Sand troll · Sandfury tribe",
@@ -2676,7 +2620,6 @@ NS.RegisterNamedMob(125460, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Thugs are sand trolls located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Axe",
@@ -2711,7 +2654,7 @@ NS.RegisterNamedMob(125460, {
 -- === END: 125460 ===
 
 -- === ENTRY: 146160 ===
--- generated: acc49a35cfb9
+-- generated: bd2e030e00cf
 NS.RegisterNamedMob(146160, {
     name = "Widow's Fang",
     subtitle = "Spider",
@@ -2727,7 +2670,6 @@ NS.RegisterNamedMob(146160, {
     summary = [=[
         Widow's Fangs are spiders located in Zanchul in Dazar'alor as part of the Zandalari troll recruitment questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294376,
@@ -2745,7 +2687,7 @@ NS.RegisterNamedMob(146160, {
 -- === END: 146160 ===
 
 -- === ENTRY: spawn_of_kragwa ===
--- generated: 582f2d718787
+-- generated: 2e2912db5fee
 NS.RegisterNamedMob("spawn_of_kragwa", {
     name = "Spawn of Krag'wa",
     subtitle = "Frog · Zandalari Empire (Dazar'alor)",
@@ -2760,7 +2702,6 @@ NS.RegisterNamedMob("spawn_of_kragwa", {
         { "Status", "Killable / Alive" },
     },
     summary = [=[The Spawns of Krag'wa are frogs located in Nazmir. They also appear in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tongue Lash",
@@ -2783,7 +2724,7 @@ NS.RegisterNamedMob("spawn_of_kragwa", {
 -- === END: spawn_of_kragwa ===
 
 -- === ENTRY: 126331 ===
--- generated: 66ce5ba57897
+-- generated: 197e0fdb5d93
 NS.RegisterNamedMob(126331, {
     name = "Thieving Snapper",
     subtitle = "Saurid",
@@ -2800,7 +2741,6 @@ NS.RegisterNamedMob(126331, {
     summary = [=[
         Thieving Snappers are saurid located in the Zocalo in Dazar'alor and in the Shatterstone Harbor in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fear",
@@ -2833,7 +2773,7 @@ NS.RegisterNamedMob(126331, {
 -- === END: 126331 ===
 
 -- === ENTRY: 124658 ===
--- generated: 14d18959308c
+-- generated: d0dfd8e50854
 NS.RegisterNamedMob(124658, {
     name = "Zanchuli Beserker",
     subtitle = "Dire troll · Zanchuli Council",
@@ -2849,7 +2789,6 @@ NS.RegisterNamedMob(124658, {
         { "Status", "Killable" },
     },
     summary = [=[Zanchuli Beserkers are Zandalari dire trolls located in Dazar'alor and Zuldazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -2870,7 +2809,7 @@ NS.RegisterNamedMob(124658, {
 -- === END: 124658 ===
 
 -- === ENTRY: 123339 ===
--- generated: 110bd1c0a74b
+-- generated: 81a49d7c536e
 NS.RegisterNamedMob(123339, {
     name = "Zanchuli Betrayer",
     subtitle = "Zandalari troll · Zanchuli Council",
@@ -2888,7 +2827,6 @@ NS.RegisterNamedMob(123339, {
     summary = [=[
         Zanchuli Betrayers are Zandalari trolls located in Dazar'alor. Some of them attacked the Great Seal but were defeated by the Horde. Later, they attacked it again with Zul and Mythrax.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212061,
@@ -2932,7 +2870,7 @@ NS.RegisterNamedMob(123339, {
 -- === END: 123339 ===
 
 -- === ENTRY: 124549 ===
--- generated: 56dfe5a0f026
+-- generated: 0a1dcf606f1c
 NS.RegisterNamedMob(124549, {
     name = "Zulian Inquisitor",
     subtitle = "Zandalari troll · Zanchuli Council, Atal'zul",
@@ -2947,7 +2885,6 @@ NS.RegisterNamedMob(124549, {
         { "Status", "Killable" },
     },
     summary = [=[Zulian Inquisitors are Zandalari trolls located in Dazar'alor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255366,

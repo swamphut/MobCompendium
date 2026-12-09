@@ -1489,7 +1489,6 @@ function generateNamedMobLua(parsed, opts) {
 
     lines.push(`    summary = ${luaLongString(parsed.summary, "        ")},`);
     if (parsed.abilities && parsed.abilities.length > 0) {
-        lines.push(`    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.`);
         lines.push(`    abilities = {`);
         for (const ab of parsed.abilities) {
             lines.push(`        {`);

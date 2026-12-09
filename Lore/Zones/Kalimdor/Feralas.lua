@@ -25,7 +25,7 @@ NS.RegisterNamedMob(5327, {
 -- === END: 5327 ===
 
 -- === ENTRY: 5349 ===
--- generated: e49a13a03162
+-- generated: 8e53d98b1db1
 NS.RegisterNamedMob(5349, {
     name = "Arash-ethis",
     subtitle = "Wind serpent",
@@ -41,7 +41,6 @@ NS.RegisterNamedMob(5349, {
     summary = [=[
         Arash-ethis is a rare wind serpent found circling in a path southwest of Ruins of Ravenwind and west of Camp Ataya in Feralas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15117,
@@ -66,7 +65,7 @@ NS.RegisterNamedMob(5349, {
 -- === END: 5349 ===
 
 -- === ENTRY: 5347 ===
--- generated: e3817beefd1d
+-- generated: 2ad45f0eb370
 NS.RegisterNamedMob(5347, {
     name = "Antilus the Soarer",
     subtitle = "Hippogryph",
@@ -82,7 +81,6 @@ NS.RegisterNamedMob(5347, {
     summary = [=[
         Antilus the Soarer is a rare hippogryph found in the Frayfeather Highlands of Feralas. Only hunters who know the secrets of taming feathermanes can befriend him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81181,
@@ -110,7 +108,7 @@ NS.RegisterNamedMob(5347, {
 -- === END: 5347 ===
 
 -- === ENTRY: 50249 ===
--- generated: 1b5049a441c5
+-- generated: e2d2ef6619f5
 NS.RegisterNamedMob(50249, {
     name = "Camel (Feralas)",
     subtitle = "Camel",
@@ -124,7 +122,6 @@ NS.RegisterNamedMob(50249, {
         { "Status", "Killable" },
     },
     summary = [=[Camels are camels located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93568,
@@ -140,7 +137,7 @@ NS.RegisterNamedMob(50249, {
 -- === END: 50249 ===
 
 -- === ENTRY: 5345 ===
--- generated: f25461dce4d2
+-- generated: 4e0f4b9a2519
 NS.RegisterNamedMob(5345, {
     name = "Diamond Head",
     subtitle = "Makrura · Coast Crawl",
@@ -156,7 +153,6 @@ NS.RegisterNamedMob(5345, {
     summary = [=[
         Diamond Head is a makrura who used to be found in the sea around Sardor Isle. But after the Cataclysm it is found in a small pool on the eastern peak of the Twin Colossals in Feralas. Gregan Brewspewer tells about its new location.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49978,
@@ -180,7 +176,7 @@ NS.RegisterNamedMob(5345, {
 -- === END: 5345 ===
 
 -- === ENTRY: 40168 ===
--- generated: ab6e70fcb9c4
+-- generated: 4f79920a40e0
 NS.RegisterNamedMob(40168, {
     name = "Corrupted Dryad",
     subtitle = "Dryad",
@@ -194,7 +190,6 @@ NS.RegisterNamedMob(40168, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Dryads are dryads located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81954,
@@ -222,7 +217,7 @@ NS.RegisterNamedMob(40168, {
 -- === END: 40168 ===
 
 -- === ENTRY: 39958 ===
--- generated: ceb6110c8c9e
+-- generated: 2159d5044a07
 NS.RegisterNamedMob(39958, {
     name = "Bigfist",
     subtitle = "Sasquatch",
@@ -240,7 +235,6 @@ NS.RegisterNamedMob(39958, {
 
         Bigfist is the largest sasquatch ever seen in Feralas. It's unknown if the other yetis in the area are indeed yeti or normal sized sasquatch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -307,7 +301,7 @@ NS.RegisterNamedMob(14355, {
 -- === END: 14355 ===
 
 -- === ENTRY: 5328 ===
--- generated: 04035c513547
+-- generated: e4e28e0dd070
 NS.RegisterNamedMob(5328, {
     name = "Coast Crawl Deepseer",
     subtitle = "Makrura · Coast Crawl",
@@ -321,7 +315,6 @@ NS.RegisterNamedMob(5328, {
         { "Location", "Feralas" },
     },
     summary = [=[Coast Crawl Deepseers are makrura found in the sea around Sardor Isle in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -365,7 +358,7 @@ NS.RegisterNamedMob(43864, {
 -- === END: 43864 ===
 
 -- === ENTRY: 40972 ===
--- generated: 538cd8d58147
+-- generated: 2a6376a63fa7
 NS.RegisterNamedMob(40972, {
     name = "Corrupted Cliff Giant",
     subtitle = "Mountain giant",
@@ -382,7 +375,6 @@ NS.RegisterNamedMob(40972, {
 
         They are fighting Cliff Giants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81147,
@@ -405,7 +397,7 @@ NS.RegisterNamedMob(40972, {
 -- === END: 40972 ===
 
 -- === ENTRY: 5346 ===
--- generated: d66b5a62795a
+-- generated: 9e87855dfabe
 NS.RegisterNamedMob(5346, {
     name = "Bloodroar the Stalker",
     subtitle = "Yeti · Feral Scar",
@@ -420,7 +412,6 @@ NS.RegisterNamedMob(5346, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodroar the Stalker is a rare mob yeti found in the Feral Scar Vale in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3264,
@@ -467,7 +458,7 @@ NS.RegisterNamedMob(50245, {
 -- === END: 50245 ===
 
 -- === ENTRY: 5234 ===
--- generated: 218e442b0b14
+-- generated: e88b00573e9d
 NS.RegisterNamedMob(5234, {
     name = "Gordunni Mauler",
     subtitle = "Ogre · Gordunni clan",
@@ -482,7 +473,6 @@ NS.RegisterNamedMob(5234, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Maulers are ogres located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -516,7 +506,7 @@ NS.RegisterNamedMob(5234, {
 -- === END: 5234 ===
 
 -- === ENTRY: 39896 ===
--- generated: bd8e6de602c6
+-- generated: f59f412dadef
 NS.RegisterNamedMob(39896, {
     name = "Feral Scar Yeti",
     subtitle = "Yeti · Feral Scar",
@@ -532,7 +522,6 @@ NS.RegisterNamedMob(39896, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Scar Yetis are yetis located in and around Feral Scar Vale in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -559,7 +548,7 @@ NS.RegisterNamedMob(39896, {
 -- === END: 39896 ===
 
 -- === ENTRY: 5236 ===
--- generated: e6222bd494a4
+-- generated: 48d729aea339
 NS.RegisterNamedMob(5236, {
     name = "Gordunni Shaman",
     subtitle = "Ogre · Gordunni",
@@ -574,7 +563,6 @@ NS.RegisterNamedMob(5236, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Shaman are ogres found in the Ruins of Isildien in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Healing Wave",
@@ -655,7 +643,7 @@ NS.RegisterNamedMob(43865, {
 -- === END: 43865 ===
 
 -- === ENTRY: 39607 ===
--- generated: eb5a54f9fa33
+-- generated: 7c9d705cd05d
 NS.RegisterNamedMob(39607, {
     name = "Glak the Quenched",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -672,7 +660,6 @@ NS.RegisterNamedMob(39607, {
     summary = [=[
         Glak the Quenched is an ogre located at Dire Maul in Feralas. He is fought during Might of the Sentinels and Might of the Stonemaul. He is one of Cho'gall's disciples.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82376,
@@ -708,7 +695,7 @@ NS.RegisterNamedMob(11442, {
 -- === END: 11442 ===
 
 -- === ENTRY: 39957 ===
--- generated: 0faa7a83fe46
+-- generated: 24420f2efdf6
 NS.RegisterNamedMob(39957, {
     name = "Gordunni Tamer",
     subtitle = "Ogre · Gordunni",
@@ -723,7 +710,6 @@ NS.RegisterNamedMob(39957, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Tamers are ogres located in Gordunni Outpost in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81252,
@@ -766,7 +752,7 @@ NS.RegisterNamedMob(5304, {
 -- === END: 5304 ===
 
 -- === ENTRY: 11440 ===
--- generated: fb21259139a1
+-- generated: f122f1a9c7d7
 NS.RegisterNamedMob(11440, {
     name = "Gordok Enforcer",
     subtitle = "Ogre · Gordunni clan",
@@ -781,7 +767,6 @@ NS.RegisterNamedMob(11440, {
         { "Status", "Killable" },
     },
     summary = [=[Gordok Enforcers are ogre warriors located in Dire Maul in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78827,
@@ -820,7 +805,7 @@ NS.RegisterNamedMob(11440, {
 -- === END: 11440 ===
 
 -- === ENTRY: 5300 ===
--- generated: d66f1e642aa5
+-- generated: 4f509eb42dc7
 NS.RegisterNamedMob(5300, {
     name = "Frayfeather Hippogryph",
     subtitle = "Hippogryph",
@@ -840,7 +825,6 @@ NS.RegisterNamedMob(5300, {
 
         They hatch annually on February 23.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81181,
@@ -901,7 +885,7 @@ NS.RegisterNamedMob(12418, {
 -- === END: 12418 ===
 
 -- === ENTRY: 39965 ===
--- generated: 9e7c1b333a0b
+-- generated: 2fd89ba478fc
 NS.RegisterNamedMob(39965, {
     name = "Gordunni Channeler",
     subtitle = "Ogre mage · Gordunni clan",
@@ -916,7 +900,6 @@ NS.RegisterNamedMob(39965, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Channelers are ogre mages located in Gordunni Outpost in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79860,
@@ -937,7 +920,7 @@ NS.RegisterNamedMob(39965, {
 -- === END: 39965 ===
 
 -- === ENTRY: 39952 ===
--- generated: c385870ea123
+-- generated: 608efbb1cc75
 NS.RegisterNamedMob(39952, {
     name = "Gordunni Hillguard",
     subtitle = "Ogre · Gordunni clan",
@@ -952,7 +935,6 @@ NS.RegisterNamedMob(39952, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Hillguards are ogres located in Gordunni Outpost in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1017,7 +999,7 @@ NS.RegisterNamedMob(11443, {
 -- === END: 11443 ===
 
 -- === ENTRY: 39733 ===
--- generated: 67ad41ad67f0
+-- generated: 22588ed4f5a3
 NS.RegisterNamedMob(39733, {
     name = "Hatecrest Sorceress",
     subtitle = "Naga · Hatecrest",
@@ -1037,7 +1019,6 @@ NS.RegisterNamedMob(39733, {
 
         Before the Cataclysm, they could be found in Shalzaru's Lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blizzard",
@@ -1066,7 +1047,7 @@ NS.RegisterNamedMob(39733, {
 -- === END: 39733 ===
 
 -- === ENTRY: 54533 ===
--- generated: 1b53dd2959a3
+-- generated: 59336f8abdeb
 NS.RegisterNamedMob(54533, {
     name = "Prince Lakma",
     subtitle = "Chimaera",
@@ -1082,7 +1063,6 @@ NS.RegisterNamedMob(54533, {
     summary = [=[
         Prince Lakma is a rare chimaera has been seen flying in the southwestern parts of Feralas across from the sunken Isle of Dread. This island was the only source of Chimaerok Tenderloins until the isle sank beneath the waves during the Cataclysm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -1132,7 +1112,7 @@ NS.RegisterNamedMob(54533, {
 -- === END: 54533 ===
 
 -- === ENTRY: 8075 ===
--- generated: 04da0dbbc8d0
+-- generated: b78c45944c87
 NS.RegisterNamedMob(8075, {
     name = "Edana Hatetalon",
     subtitle = "Harpy · Northspring",
@@ -1151,7 +1131,6 @@ NS.RegisterNamedMob(8075, {
 
         Talo Thornhoof and Erina Willowborn both want Edana's heart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -1183,7 +1162,7 @@ NS.RegisterNamedMob(8075, {
 -- === END: 8075 ===
 
 -- === ENTRY: 5286 ===
--- generated: 3116461c23fc
+-- generated: 4b62e462d5df
 NS.RegisterNamedMob(5286, {
     name = "Longtooth Runner",
     subtitle = "Wolf",
@@ -1196,7 +1175,6 @@ NS.RegisterNamedMob(5286, {
         { "Location", "Feralas" },
     },
     summary = [=[Longtooth Runners are wolves found in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3149,
@@ -1214,7 +1192,7 @@ NS.RegisterNamedMob(5286, {
 -- === END: 5286 ===
 
 -- === ENTRY: 39949 ===
--- generated: d5f0eb17f36c
+-- generated: 99ba8f7a88c9
 NS.RegisterNamedMob(39949, {
     name = "Grimtotem Marauder",
     subtitle = "Tauren · Grimtotem tribe",
@@ -1229,7 +1207,6 @@ NS.RegisterNamedMob(39949, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Marauders are tauren located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -1292,7 +1269,7 @@ NS.RegisterNamedMob(39728, {
 -- === END: 39728 ===
 
 -- === ENTRY: 39394 ===
--- generated: 2e6bead0ffaa
+-- generated: 66efc63317a6
 NS.RegisterNamedMob(39394, {
     name = "Lethlas",
     subtitle = "Green drake · Emerald Nightmare",
@@ -1310,7 +1287,6 @@ NS.RegisterNamedMob(39394, {
     summary = [=[
         Lethlas is part of Ysera's green dragonflight and made his way into the mortal realm with the recent development of the Nightmare that caused the corruption of the Emerald Dragons. He and his broodmate, Dreamroarer, guard the gateway to the Dream at the Dream Bough in Feralas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81082,
@@ -1406,7 +1382,7 @@ NS.RegisterNamedMob(51726, {
 -- === END: 51726 ===
 
 -- === ENTRY: 5354 ===
--- generated: 88b4d6658c4e
+-- generated: 2d1ef8dc920b
 NS.RegisterNamedMob(5354, {
     name = "Gnarl Leafbrother",
     subtitle = "Treant",
@@ -1420,7 +1396,6 @@ NS.RegisterNamedMob(5354, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarl Leafbrother is a rare treant found patroling at the Grimtotem Compound in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11922,
@@ -1536,7 +1511,7 @@ NS.RegisterNamedMob(51714, {
 -- === END: 51714 ===
 
 -- === ENTRY: 40059 ===
--- generated: 8cbea9756dce
+-- generated: 7bf656890664
 NS.RegisterNamedMob(40059, {
     name = "Highborne Poltergeist",
     subtitle = "Wraith · Highborne",
@@ -1551,7 +1526,6 @@ NS.RegisterNamedMob(40059, {
         { "Status", "Killable" },
     },
     summary = [=[Highborne Poltergeists are wraiths located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81193,
@@ -1569,7 +1543,7 @@ NS.RegisterNamedMob(40059, {
 -- === END: 40059 ===
 
 -- === ENTRY: 5268 ===
--- generated: d5071777e607
+-- generated: d17e6b381852
 NS.RegisterNamedMob(5268, {
     name = "Ironfur Bear",
     subtitle = "Gray bear",
@@ -1583,7 +1557,6 @@ NS.RegisterNamedMob(5268, {
         { "Status", "Killable" },
     },
     summary = [=[Ironfur Bears are gray bears found in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81122,
@@ -1606,7 +1579,7 @@ NS.RegisterNamedMob(5268, {
 -- === END: 5268 ===
 
 -- === ENTRY: 5260 ===
--- generated: 2749d215dbf0
+-- generated: e5813b5a3525
 NS.RegisterNamedMob(5260, {
     name = "Groddoc Ape",
     subtitle = "Gorilla",
@@ -1620,7 +1593,6 @@ NS.RegisterNamedMob(5260, {
         { "Status", "Killable" },
     },
     summary = [=[Groddoc Apes are gorillas found in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81140,
@@ -1649,7 +1621,7 @@ NS.RegisterNamedMob(5260, {
 -- === END: 5260 ===
 
 -- === ENTRY: 7727 ===
--- generated: 2dbdf1bdb9c6
+-- generated: 3d9f0f41a8b6
 NS.RegisterNamedMob(7727, {
     name = "Grimtotem Shaman",
     subtitle = "Tauren · Grimtotem tribe",
@@ -1664,7 +1636,6 @@ NS.RegisterNamedMob(7727, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtotem Shaman are tauren found in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Earthbind Totem",
@@ -1698,7 +1669,7 @@ NS.RegisterNamedMob(7727, {
 -- === END: 7727 ===
 
 -- === ENTRY: 5352 ===
--- generated: 9426940ac70b
+-- generated: 94be6813ebe4
 NS.RegisterNamedMob(5352, {
     name = "Old Grizzlegut",
     subtitle = "Black bear",
@@ -1712,7 +1683,6 @@ NS.RegisterNamedMob(5352, {
         { "Status", "Killable" },
     },
     summary = [=[Old Grizzlegut is a black bear found in the Ruins of Isildien in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81122,
@@ -1735,7 +1705,7 @@ NS.RegisterNamedMob(5352, {
 -- === END: 5352 ===
 
 -- === ENTRY: 39395 ===
--- generated: 1cb455ae21ae
+-- generated: e100d00bf13b
 NS.RegisterNamedMob(39395, {
     name = "Jademir Echospawn",
     subtitle = "Green dragonspawn · Emerald Nightmare",
@@ -1750,7 +1720,6 @@ NS.RegisterNamedMob(39395, {
         { "Status", "Killable" },
     },
     summary = [=[Jademir Echospawn are green dragonspawn that can be found at Dream Bough in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81072,
@@ -1780,7 +1749,7 @@ NS.RegisterNamedMob(39395, {
 -- === END: 39395 ===
 
 -- === ENTRY: 39384 ===
--- generated: a51b2e47d819
+-- generated: 2394547312d1
 NS.RegisterNamedMob(39384, {
     name = "Noxious Whelp",
     subtitle = "Green whelp · Nightmare dragonflight",
@@ -1795,7 +1764,6 @@ NS.RegisterNamedMob(39384, {
         { "Status", "Killable" },
     },
     summary = [=[Noxious Whelps are green whelps found along the edges of Jademir Lake in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81068,
@@ -1822,7 +1790,7 @@ NS.RegisterNamedMob(39384, {
 -- === END: 39384 ===
 
 -- === ENTRY: 5462 ===
--- generated: d5d1689ecb02
+-- generated: 185c8fc0e6cf
 NS.RegisterNamedMob(5462, {
     name = "Sea Spray",
     subtitle = "Sea elemental",
@@ -1836,7 +1804,6 @@ NS.RegisterNamedMob(5462, {
         { "Status", "Killable" },
     },
     summary = [=[Sea Sprays are sea elementals found in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -1872,7 +1839,7 @@ NS.RegisterNamedMob(5462, {
 -- === END: 5462 ===
 
 -- === ENTRY: 5461 ===
--- generated: 3bc699463713
+-- generated: 281f0d958e16
 NS.RegisterNamedMob(5461, {
     name = "Sea Elemental",
     subtitle = "Sea elemental",
@@ -1886,7 +1853,6 @@ NS.RegisterNamedMob(5461, {
         { "Status", "Killable" },
     },
     summary = [=[Sea Elementals are water elementals located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -1921,7 +1887,7 @@ NS.RegisterNamedMob(5461, {
 -- === END: 5461 ===
 
 -- === ENTRY: 43838 ===
--- generated: 9ea5049a4895
+-- generated: 34e0eba4d2e2
 NS.RegisterNamedMob(43838, {
     name = "Moltar the Burning",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -1938,7 +1904,6 @@ NS.RegisterNamedMob(43838, {
     summary = [=[
         Moltar the Burning is an ogre located at Dire Maul in Feralas. He is fought during Might of the Sentinels and Might of the Stonemaul. He is one of Cho'gall's disciples.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77666,
@@ -1987,7 +1952,7 @@ NS.RegisterNamedMob(66523, {
 -- === END: 66523 ===
 
 -- === ENTRY: 40224 ===
--- generated: 8b8925926ad8
+-- generated: ff54e7cbe63b
 NS.RegisterNamedMob(40224, {
     name = "Rage Scar Yeti",
     subtitle = "Yeti · Rage Scar",
@@ -2003,7 +1968,6 @@ NS.RegisterNamedMob(40224, {
         { "Status", "Killable" },
     },
     summary = [=[Rage Scar Yetis are yetis found in and around Rage Scar Hold in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2065,7 +2029,7 @@ NS.RegisterNamedMob(11447, {
 -- === END: 11447 ===
 
 -- === ENTRY: 5350 ===
--- generated: 7ec0181c994d
+-- generated: 3a932769c4fc
 NS.RegisterNamedMob(5350, {
     name = "Qirot",
     subtitle = "Silithid wasp",
@@ -2079,7 +2043,6 @@ NS.RegisterNamedMob(5350, {
         { "Status", "Killable" },
     },
     summary = [=[Qirot is a rare silithid wasp found in the Writhing Deep in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81109,
@@ -2112,7 +2075,7 @@ NS.RegisterNamedMob(5350, {
 -- === END: 5350 ===
 
 -- === ENTRY: 43488 ===
--- generated: 2f94e9fefba1
+-- generated: 561fa0967556
 NS.RegisterNamedMob(43488, {
     name = "Mordei the Earthrender",
     subtitle = "Satyr",
@@ -2128,7 +2091,6 @@ NS.RegisterNamedMob(43488, {
     summary = [=[
         Mordei the Earthrender is a rare satyr found patrolling at the moonwell in the Twin Colossals in Feralas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80117,
@@ -2152,7 +2114,7 @@ NS.RegisterNamedMob(43488, {
 -- === END: 43488 ===
 
 -- === ENTRY: 115537 ===
--- generated: c2324c581026
+-- generated: 4b28ec61fa28
 NS.RegisterNamedMob(115537, {
     name = "Lorthalium",
     subtitle = "Hippogryph",
@@ -2168,7 +2130,6 @@ NS.RegisterNamedMob(115537, {
     summary = [=[
         Lorthalium, ancient matriarch of the Frayfeather hippogryphs, periodically appears in the Frayfeather Highlands in Feralas during the Hatching of the Hippogryphs micro-holiday. She is normally , but turns to players who have the Frayfeather Hatchling (buff) buff.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218853,
@@ -2193,7 +2154,7 @@ NS.RegisterNamedMob(115537, {
 -- === END: 115537 ===
 
 -- === ENTRY: 5366 ===
--- generated: 1964856a2ac9
+-- generated: 774f32e97d6e
 NS.RegisterNamedMob(5366, {
     name = "Northspring Windcaller",
     subtitle = "Harpy · Northspring",
@@ -2208,7 +2169,6 @@ NS.RegisterNamedMob(5366, {
         { "Status", "Killable" },
     },
     summary = [=[Northspring Windcallers are harpies located in the Ruins of Ravenwind in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -2241,7 +2201,7 @@ NS.RegisterNamedMob(5366, {
 -- === END: 5366 ===
 
 -- === ENTRY: 5362 ===
--- generated: b86c4ae049c5
+-- generated: 7609c205dcb5
 NS.RegisterNamedMob(5362, {
     name = "Northspring Harpy",
     subtitle = "Harpy · Northspring",
@@ -2256,7 +2216,6 @@ NS.RegisterNamedMob(5362, {
         { "Status", "Killable" },
     },
     summary = [=[Northspring Harpies are harpies located in the Ruins of Ravenwind in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19514,
@@ -2304,7 +2263,7 @@ NS.RegisterNamedMob(51752, {
 -- === END: 51752 ===
 
 -- === ENTRY: 40051 ===
--- generated: cae6413b540c
+-- generated: 82eb2d3e9d67
 NS.RegisterNamedMob(40051, {
     name = "General Skessesh",
     subtitle = "Naga · Hatecrest",
@@ -2323,7 +2282,6 @@ NS.RegisterNamedMob(40051, {
 
         Tambre wants him killed and his head delivered to Shandris Feathermoon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79810,
@@ -2371,7 +2329,7 @@ NS.RegisterNamedMob("stunted_yeti", {
 -- === END: stunted_yeti ===
 
 -- === ENTRY: 5359 ===
--- generated: 4b51b4891177
+-- generated: 9944556184d9
 NS.RegisterNamedMob(5359, {
     name = "Shore Strider",
     subtitle = "Sea giant",
@@ -2384,7 +2342,6 @@ NS.RegisterNamedMob(5359, {
         { "Location", "Feralas" },
     },
     summary = [=[Shore Striders are sea giants located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79810,
@@ -2409,7 +2366,7 @@ NS.RegisterNamedMob(5359, {
 -- === END: 5359 ===
 
 -- === ENTRY: 5343 ===
--- generated: 74371fc443dc
+-- generated: 0287b69a2cff
 NS.RegisterNamedMob(5343, {
     name = "Lady Szallah",
     subtitle = "Naga · Hatecrest",
@@ -2428,7 +2385,6 @@ NS.RegisterNamedMob(5343, {
 
         Prior to the Isle of Dread sinking beneath the surface, she was located within the cave there with Lord Shalzaru.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12549,
@@ -2494,7 +2450,7 @@ NS.RegisterNamedMob(5356, {
 -- === END: 5356 ===
 
 -- === ENTRY: 40193 ===
--- generated: 0bb62318ef49
+-- generated: d137f6c20b2e
 NS.RegisterNamedMob(40193, {
     name = "Sharphorn Stag",
     subtitle = "Stag",
@@ -2508,7 +2464,6 @@ NS.RegisterNamedMob(40193, {
         { "Status", "Killable" },
     },
     summary = [=[Sharphorn Stags are stags located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81087,
@@ -2531,7 +2486,7 @@ NS.RegisterNamedMob(40193, {
 -- === END: 40193 ===
 
 -- === ENTRY: 11497 ===
--- generated: 6a9dddd8fb53
+-- generated: 8dd0fa35cdff
 NS.RegisterNamedMob(11497, {
     name = "The Razza",
     subtitle = "Chimaera",
@@ -2547,7 +2502,6 @@ NS.RegisterNamedMob(11497, {
     summary = [=[
         The Razza is a rare chimaera found in the south-eastern region in Feralas at the Lower Wilds. He flies around in a destroyed Woodpaw gnoll camp. Previously, he used to be in the central arena in Dire Maul. This chimaera is a rare tamable spawn with a unique grey skin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -2575,7 +2529,7 @@ NS.RegisterNamedMob(11497, {
 -- === END: 11497 ===
 
 -- === ENTRY: taerar ===
--- generated: fa292d8149a1
+-- generated: 378c0a0377d3
 NS.RegisterNamedMob("taerar", {
     name = "Taerar",
     subtitle = "Green dragon · Green dragonflight",
@@ -2590,7 +2544,6 @@ NS.RegisterNamedMob("taerar", {
         { "Status", "Deceased (Killable), spirit within the Emerald Dream" },
     },
     summary = [=[Taerar is one of the four Dragons of Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74578,
@@ -2635,7 +2588,7 @@ NS.RegisterNamedMob("taerar", {
 -- === END: taerar ===
 
 -- === ENTRY: 11498 ===
--- generated: 4f99a8ad64ce
+-- generated: ee1929e30c74
 NS.RegisterNamedMob(11498, {
     name = "Skarr the Broken",
     subtitle = "Ogre",
@@ -2653,7 +2606,6 @@ NS.RegisterNamedMob(11498, {
 
         Skarr the Broken is a rare spawn ogre found in the Lower Wilds of Feralas, north of The Razza under a canopy that is clearly too short for him. Before the Cataclysm he was known as Skarr the Unbreakable and spawned in the Dire Maul arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2679,7 +2631,7 @@ NS.RegisterNamedMob(11498, {
 -- === END: 11498 ===
 
 -- === ENTRY: 14661 ===
--- generated: 3134176730aa
+-- generated: 1f19de20cc3f
 NS.RegisterNamedMob(14661, {
     name = "Stinglasher",
     subtitle = "Silithid wasp",
@@ -2697,7 +2649,6 @@ NS.RegisterNamedMob(14661, {
 
         Hadoken Swiftstrider wants to study Stinglasher's glands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81109,
@@ -2754,7 +2705,7 @@ NS.RegisterNamedMob(90816, {
 -- === END: 90816 ===
 
 -- === ENTRY: 5251 ===
--- generated: 162d46373214
+-- generated: 5b1b4d31d457
 NS.RegisterNamedMob(5251, {
     name = "Woodpaw Trapper",
     subtitle = "Gnoll · Woodpaw",
@@ -2769,7 +2720,6 @@ NS.RegisterNamedMob(5251, {
         { "Status", "Killable" },
     },
     summary = [=[Woodpaw Trappers are gnolls located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80019,
@@ -2806,7 +2756,7 @@ NS.RegisterNamedMob(5251, {
 -- === END: 5251 ===
 
 -- === ENTRY: 5255 ===
--- generated: 0959cfbd498d
+-- generated: d95459e4651e
 NS.RegisterNamedMob(5255, {
     name = "Woodpaw Reaver",
     subtitle = "Gnoll · Woodpaw",
@@ -2821,7 +2771,6 @@ NS.RegisterNamedMob(5255, {
         { "Status", "Killable" },
     },
     summary = [=[Woodpaw Reavers are gnolls located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -2861,7 +2810,7 @@ NS.RegisterNamedMob(5255, {
 -- === END: 5255 ===
 
 -- === ENTRY: 5254 ===
--- generated: e631bc49f28d
+-- generated: f1df19cf1350
 NS.RegisterNamedMob(5254, {
     name = "Woodpaw Mystic",
     subtitle = "Gnoll · Woodpaw",
@@ -2876,7 +2825,6 @@ NS.RegisterNamedMob(5254, {
         { "Status", "Killable" },
     },
     summary = [=[Woodpaw Mystics are gnolls located in Woodpaw Hills and Woodpaw Den in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39591,
@@ -2927,7 +2875,7 @@ NS.RegisterNamedMob(5254, {
 -- === END: 5254 ===
 
 -- === ENTRY: 5258 ===
--- generated: d92bad39909c
+-- generated: babf67e0d779
 NS.RegisterNamedMob(5258, {
     name = "Woodpaw Alpha",
     subtitle = "Gnoll · Woodpaw",
@@ -2942,7 +2890,6 @@ NS.RegisterNamedMob(5258, {
         { "Status", "Killable" },
     },
     summary = [=[Woodpaw Alphas are gnoll leaders of the Woodpaw tribe found at the Woodpaw Den in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81212,
@@ -2981,7 +2928,7 @@ NS.RegisterNamedMob(5258, {
 -- === END: 5258 ===
 
 -- === ENTRY: 5249 ===
--- generated: 801e61cb1fb3
+-- generated: d0086afcb6f9
 NS.RegisterNamedMob(5249, {
     name = "Woodpaw Mongrel",
     subtitle = "Gnoll · Woodpaw",
@@ -2996,7 +2943,6 @@ NS.RegisterNamedMob(5249, {
         { "Status", "Killable" },
     },
     summary = [=[Woodpaw Mongrels are gnolls located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81211,
@@ -3032,7 +2978,7 @@ NS.RegisterNamedMob(5249, {
 -- === END: 5249 ===
 
 -- === ENTRY: 7584 ===
--- generated: 5ebd47ea1964
+-- generated: 0b21e60f61e5
 NS.RegisterNamedMob(7584, {
     name = "Wandering Forest Walker",
     subtitle = "Treant",
@@ -3046,7 +2992,6 @@ NS.RegisterNamedMob(7584, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Forest Walkers are treants found in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6913,
@@ -3114,7 +3059,7 @@ NS.RegisterNamedMob(5361, {
 -- === END: 5361 ===
 
 -- === ENTRY: 5307 ===
--- generated: 7f3b0225e93b
+-- generated: dfa8f7ceb201
 NS.RegisterNamedMob(5307, {
     name = "Vale Screecher",
     subtitle = "Wind serpent",
@@ -3129,7 +3074,6 @@ NS.RegisterNamedMob(5307, {
     summary = [=[
         Vale Screechers are wind serpents located in Feralas. Once killed, their Screecher Spirits could originally be summoned with Yeh'kinya's Bramble.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59220,
@@ -3173,7 +3117,7 @@ NS.RegisterNamedMob(40194, {
 -- === END: 40194 ===
 
 -- === ENTRY: 40137 ===
--- generated: 879e59e51e1a
+-- generated: 10c6cbdeb00f
 NS.RegisterNamedMob(40137, {
     name = "Verinias",
     subtitle = "Named Creature",
@@ -3187,7 +3131,6 @@ NS.RegisterNamedMob(40137, {
     summary = [=[
         Verinias is a Highborne night elf that was transformed into the terrorguard named Verinias the Twisted while about to leave Darkmist in Feralas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -3218,7 +3161,7 @@ NS.RegisterNamedMob(40137, {
 -- === END: 40137 ===
 
 -- === ENTRY: 121912 ===
--- generated: 530f82a79bc9
+-- generated: de235d2b00bd
 NS.RegisterNamedMob(121912, {
     name = "Ysondre (Anniversary)",
     subtitle = "Green dragon",
@@ -3232,7 +3175,6 @@ NS.RegisterNamedMob(121912, {
         { "Status", "Killable" },
     },
     summary = [=[Ysondre is a green dragon that is a part of the WoW Anniversary event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243605,
@@ -3348,7 +3290,7 @@ NS.RegisterNamedMob(14603, {
 -- === END: 14603 ===
 
 -- === ENTRY: 5253 ===
--- generated: a369cd956513
+-- generated: 1c0739af4e5f
 NS.RegisterNamedMob(5253, {
     name = "Woodpaw Brute",
     subtitle = "Gnoll · Woodpaw",
@@ -3363,7 +3305,6 @@ NS.RegisterNamedMob(5253, {
         { "Status", "Killable" },
     },
     summary = [=[Woodpaw Brutes are gnolls located in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -3444,7 +3385,7 @@ NS.RegisterNamedMob(14639, {
 -- === END: 14639 ===
 
 -- === ENTRY: 5246 ===
--- generated: 5d3bc6397c9c
+-- generated: ad0549ca3613
 NS.RegisterNamedMob(5246, {
     name = "Zukk'ash Worker",
     subtitle = "Silithid worker",
@@ -3457,7 +3398,6 @@ NS.RegisterNamedMob(5246, {
         { "Location", "Writhing Deep, Feralas" },
     },
     summary = [=[Zukk'ash Workers are silithid workers found at the Writhing Deep in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81224,
@@ -3480,7 +3420,7 @@ NS.RegisterNamedMob(5246, {
 -- === END: 5246 ===
 
 -- === ENTRY: 5245 ===
--- generated: 64c75f5c311e
+-- generated: 42c7785dbdd6
 NS.RegisterNamedMob(5245, {
     name = "Zukk'ash Wasp",
     subtitle = "Silithid wasp",
@@ -3494,7 +3434,6 @@ NS.RegisterNamedMob(5245, {
         { "Status", "Killable" },
     },
     summary = [=[Zukk'ash Wasps are silithid workers found at the Writhing Deep in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81109,
@@ -3517,7 +3456,7 @@ NS.RegisterNamedMob(5245, {
 -- === END: 5245 ===
 
 -- === ENTRY: 5247 ===
--- generated: 4d10a26e3b8e
+-- generated: 70e41d642174
 NS.RegisterNamedMob(5247, {
     name = "Zukk'ash Tunneler",
     subtitle = "Silithid worker",
@@ -3530,7 +3469,6 @@ NS.RegisterNamedMob(5247, {
         { "Location", "Writhing Deep, Feralas" },
     },
     summary = [=[Zukk'ash Tunnelers are silithid workers found at the Writhing Deep in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -3553,7 +3491,7 @@ NS.RegisterNamedMob(5247, {
 -- === END: 5247 ===
 
 -- === ENTRY: 5244 ===
--- generated: 97e710fccbbd
+-- generated: e4e3d9b83bff
 NS.RegisterNamedMob(5244, {
     name = "Zukk'ash Stinger",
     subtitle = "Silithid wasp",
@@ -3567,7 +3505,6 @@ NS.RegisterNamedMob(5244, {
         { "Status", "Killable" },
     },
     summary = [=[Zukk'ash Stingers are silithid workers found at the Writhing Deep in Feralas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81224,

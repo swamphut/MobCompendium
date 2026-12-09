@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 139143 ===
--- generated: a0a3426ef730
+-- generated: a9e6052e4853
 NS.RegisterNamedMob(139143, {
     name = "Commander Augustine",
     subtitle = "Human · 7th Legion",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(139143, {
     summary = [=[
         Commander Augustine is a human located in the Wavespeaker's Sanctum in Stormsong Valley. He is found kneeling over the remains of Wavespeaker Reid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265770,
@@ -61,7 +60,7 @@ NS.RegisterNamedMob(139143, {
 -- === END: 139143 ===
 
 -- === ENTRY: 142522 ===
--- generated: 83a6b14ff434
+-- generated: 3d5ca54d26d7
 NS.RegisterNamedMob(142522, {
     name = "Abyssal Destroyer",
     subtitle = "Tentacle",
@@ -77,7 +76,6 @@ NS.RegisterNamedMob(142522, {
     summary = [=[
         Abyssal Destroyers are void tentacles summoned by the Adherent of the Abyss in the Saltstone Mine in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278311,
@@ -111,7 +109,7 @@ NS.RegisterNamedMob(142550, {
 -- === END: 142550 ===
 
 -- === ENTRY: 141143 ===
--- generated: 2e9c0ea10f32
+-- generated: 96c422fc4866
 NS.RegisterNamedMob(141143, {
     name = "Sister Absinthe",
     subtitle = "Human · Tidesages",
@@ -126,7 +124,6 @@ NS.RegisterNamedMob(141143, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Absinthe is a human located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271412,
@@ -174,7 +171,7 @@ NS.RegisterNamedMob(141143, {
 -- === END: 141143 ===
 
 -- === ENTRY: 139117 ===
--- generated: 981fbee17e6c
+-- generated: e8f982514f82
 NS.RegisterNamedMob(139117, {
     name = "7th Legion Marksman",
     subtitle = "Dwarf · 7th Legion",
@@ -190,7 +187,6 @@ NS.RegisterNamedMob(139117, {
         { "Status", "Killable" },
     },
     summary = [=[7th Legion Marksmen are dwarves located at Sagehold in Stormsong Valley. They also appear in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185857,
@@ -208,7 +204,7 @@ NS.RegisterNamedMob(139117, {
 -- === END: 139117 ===
 
 -- === ENTRY: 149203 ===
--- generated: 90c78b2022ab
+-- generated: 1882925ef944
 NS.RegisterNamedMob(149203, {
     name = "7th Legion Footman",
     subtitle = "Human · 7th Legion",
@@ -226,7 +222,6 @@ NS.RegisterNamedMob(149203, {
     summary = [=[
         7th Legion Footmen are humans located in Stormsong Valley and Tiragarde Sound during Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273767,
@@ -263,7 +258,7 @@ NS.RegisterNamedMob(149203, {
 -- === END: 149203 ===
 
 -- === ENTRY: 135000 ===
--- generated: ead4563d954e
+-- generated: 51dbab678e06
 NS.RegisterNamedMob(135000, {
     name = "Abyssal Corruptor",
     subtitle = "K'thir",
@@ -278,7 +273,6 @@ NS.RegisterNamedMob(135000, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Corruptors are k'thir found aboard the The Abyssal Melody in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274231,
@@ -320,7 +314,7 @@ NS.RegisterNamedMob(135000, {
 -- === END: 135000 ===
 
 -- === ENTRY: 142199 ===
--- generated: aad0411eb4b9
+-- generated: caaa7ee65f80
 NS.RegisterNamedMob(142199, {
     name = "Alpine Hawk",
     subtitle = "Hawk",
@@ -334,7 +328,6 @@ NS.RegisterNamedMob(142199, {
         { "Status", "Killable" },
     },
     summary = [=[Alpine Hawks are hawks located on Tidebreak Summit in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258143,
@@ -373,7 +366,7 @@ NS.RegisterNamedMob(139250, {
 -- === END: 139250 ===
 
 -- === ENTRY: 137910 ===
--- generated: 828040f5de5c
+-- generated: 0a57bea2c6ca
 NS.RegisterNamedMob(137910, {
     name = "Captain Ara",
     subtitle = "Human · Storm's Wake",
@@ -388,7 +381,6 @@ NS.RegisterNamedMob(137910, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Ara is a human located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273394,
@@ -432,7 +424,7 @@ NS.RegisterNamedMob(137910, {
 -- === END: 137910 ===
 
 -- === ENTRY: 7th_legion_soldier ===
--- generated: a59117f8179e
+-- generated: f59a0a360a3a
 NS.RegisterNamedMob("7th_legion_soldier", {
     name = "7th Legion Soldier",
     subtitle = "Human · 7th Legion",
@@ -448,7 +440,6 @@ NS.RegisterNamedMob("7th_legion_soldier", {
     summary = [=[
         7th Legion Soldiers are humans located in Stormsong Valley and in Uldir. They can also be seen in the Mugambala arena, watching the fights.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273766,
@@ -473,7 +464,7 @@ NS.RegisterNamedMob("7th_legion_soldier", {
 -- === END: 7th_legion_soldier ===
 
 -- === ENTRY: 137215 ===
--- generated: 9899f37c67c1
+-- generated: b60392d7cb8a
 NS.RegisterNamedMob(137215, {
     name = "Abyssal Zealot",
     subtitle = "K'thir",
@@ -488,7 +479,6 @@ NS.RegisterNamedMob(137215, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Zealots are k'thir located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274061,
@@ -562,7 +552,7 @@ NS.RegisterNamedMob(138963, {
 -- === END: 138963 ===
 
 -- === ENTRY: 137212 ===
--- generated: 2feb5db3a797
+-- generated: 4306918f1b3c
 NS.RegisterNamedMob(137212, {
     name = "Abyssal Prophet",
     subtitle = "K'thir",
@@ -576,7 +566,6 @@ NS.RegisterNamedMob(137212, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Prophets are k'thir located in Tempest's Edge in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273544,
@@ -655,7 +644,7 @@ NS.RegisterNamedMob(137770, {
 -- === END: 137770 ===
 
 -- === ENTRY: 139141 ===
--- generated: 912a36c90e67
+-- generated: b19dbcc98051
 NS.RegisterNamedMob(139141, {
     name = "Commander Alvingham",
     subtitle = "Human · 7th Legion, Knights of the Silver Hand",
@@ -670,7 +659,6 @@ NS.RegisterNamedMob(139141, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Alvingham is a human located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190010,
@@ -760,7 +748,7 @@ NS.RegisterNamedMob(140474, {
 -- === END: 140474 ===
 
 -- === ENTRY: 129980 ===
--- generated: d85c43a7341d
+-- generated: 6f56d7360635
 NS.RegisterNamedMob(129980, {
     name = "Abyssal Eel",
     subtitle = "Eel · Zeth'jir",
@@ -776,7 +764,6 @@ NS.RegisterNamedMob(129980, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Eels are eels located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167594,
@@ -803,7 +790,7 @@ NS.RegisterNamedMob(129980, {
 -- === END: 129980 ===
 
 -- === ENTRY: 138683 ===
--- generated: d5656f508cd4
+-- generated: 87a284667665
 NS.RegisterNamedMob(138683, {
     name = "General Blackstone",
     subtitle = "Forsaken",
@@ -819,7 +806,6 @@ NS.RegisterNamedMob(138683, {
     summary = [=[
         General Blackstone is a Forsaken located in Warfang Hold in Stormsong Valley during Eye for an Eye (Stormsong Valley).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280313,
@@ -859,7 +845,7 @@ NS.RegisterNamedMob(138683, {
 -- === END: 138683 ===
 
 -- === ENTRY: 131537 ===
--- generated: 682fbb72e484
+-- generated: 0c8c34d1735c
 NS.RegisterNamedMob(131537, {
     name = "Bonerender",
     subtitle = "Wendigo",
@@ -873,7 +859,6 @@ NS.RegisterNamedMob(131537, {
         { "Status", "Killable" },
     },
     summary = [=[Bonerender is a wendigo located in the Highland Flats in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268886,
@@ -898,7 +883,7 @@ NS.RegisterNamedMob(131537, {
 -- === END: 131537 ===
 
 -- === ENTRY: 129993 ===
--- generated: d6229597434a
+-- generated: 1c891b5b3a50
 NS.RegisterNamedMob(129993, {
     name = "Bound Squall",
     subtitle = "Water elemental",
@@ -914,7 +899,6 @@ NS.RegisterNamedMob(129993, {
     summary = [=[
         Bound Squalls are bound water elementals located in Layson & Sons Rigging in Stormsong Valley during Storm's Judgment.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271287,
@@ -928,7 +912,7 @@ NS.RegisterNamedMob(129993, {
 -- === END: 129993 ===
 
 -- === ENTRY: 140883 ===
--- generated: c29eda20df22
+-- generated: c210264e36e2
 NS.RegisterNamedMob(140883, {
     name = "Bloodthirsty Wolf",
     subtitle = "Wolf",
@@ -943,7 +927,6 @@ NS.RegisterNamedMob(140883, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodthirsty Wolves are wolves located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -962,7 +945,7 @@ NS.RegisterNamedMob(140883, {
 -- === END: 140883 ===
 
 -- === ENTRY: 134340 ===
--- generated: 376eb4d743f3
+-- generated: 2ba086420ae8
 NS.RegisterNamedMob(134340, {
     name = "Bound Seasurge",
     subtitle = "Bound water elemental · Zeth'jir",
@@ -977,7 +960,6 @@ NS.RegisterNamedMob(134340, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Seasurges are bound water elementals located at Thresher's Wharf in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268350,
@@ -1004,7 +986,7 @@ NS.RegisterNamedMob(134340, {
 -- === END: 134340 ===
 
 -- === ENTRY: 130554 ===
--- generated: 25e1c0517298
+-- generated: 4bd447c3a9a7
 NS.RegisterNamedMob(130554, {
     name = "Bolstered Tideguard",
     subtitle = "Human · House Stormsong",
@@ -1020,7 +1002,6 @@ NS.RegisterNamedMob(130554, {
         { "Status", "Killable" },
     },
     summary = [=[Bolstered Tideguards are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273301,
@@ -1091,7 +1072,7 @@ NS.RegisterNamedMob(141534, {
 -- === END: 141534 ===
 
 -- === ENTRY: 142582 ===
--- generated: 40d0f1c5ddee
+-- generated: 5f563bf62c54
 NS.RegisterNamedMob(142582, {
     name = "Bottlenose Tideskipper",
     subtitle = "Dolphin",
@@ -1105,7 +1086,6 @@ NS.RegisterNamedMob(142582, {
         { "Status", "Killable" },
     },
     summary = [=[Bottlenose Tideskippers are dolphins located at Thresher's Wharf in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275986,
@@ -1157,7 +1137,7 @@ NS.RegisterNamedMob(140955, {
 -- === END: 140955 ===
 
 -- === ENTRY: 137197 ===
--- generated: 34da1f6cf179
+-- generated: 14395b69b2f1
 NS.RegisterNamedMob(137197, {
     name = "Azshj'thul the Drowned",
     subtitle = "N'raqi",
@@ -1173,7 +1153,6 @@ NS.RegisterNamedMob(137197, {
     summary = [=[
         Azshj'thul the Drowned is a n'raqi that Samuel Williams is transformed into by Lord Stormsong during Storm's End (quest) in the Shrine of the Storm in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278442,
@@ -1203,7 +1182,7 @@ NS.RegisterNamedMob(137197, {
 -- === END: 137197 ===
 
 -- === ENTRY: 134147 ===
--- generated: c3c6014e32dd
+-- generated: 47d09c3efd73
 NS.RegisterNamedMob(134147, {
     name = "Beehemoth",
     subtitle = "Bee",
@@ -1219,7 +1198,6 @@ NS.RegisterNamedMob(134147, {
     summary = [=[
         Beehemoth is a bee that flies around the Highland Flats in Stormsong Valley while the world quest Beehemoth (quest) is available. It is protected by a pack of Enraged Swarmers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268334,
@@ -1255,7 +1233,7 @@ NS.RegisterNamedMob(134147, {
 -- === END: 134147 ===
 
 -- === ENTRY: 138613 ===
--- generated: a1b72cc5fcb6
+-- generated: 5ee9f9b5316e
 NS.RegisterNamedMob(138613, {
     name = "Jonah Blightblood",
     subtitle = "Forsaken",
@@ -1269,7 +1247,6 @@ NS.RegisterNamedMob(138613, {
         { "Status", "Killable" },
     },
     summary = [=[Jonah Blightblood is a Forsaken located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212061,
@@ -1294,7 +1271,7 @@ NS.RegisterNamedMob(138613, {
 -- === END: 138613 ===
 
 -- === ENTRY: bilge_rat ===
--- generated: 423b5be2adae
+-- generated: d2602a4772a7
 NS.RegisterNamedMob("bilge_rat", {
     name = "Bilge Rat",
     subtitle = "Rat",
@@ -1310,7 +1287,6 @@ NS.RegisterNamedMob("bilge_rat", {
     summary = [=[
         Bilge Rats are rats located in Millstone Hamlet in Stormsong Valley. They are released from the Pack of Rats. They also appear in the Siege of Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273391,
@@ -1333,7 +1309,7 @@ NS.RegisterNamedMob("bilge_rat", {
 -- === END: bilge_rat ===
 
 -- === ENTRY: 139793 ===
--- generated: 697e893427ff
+-- generated: 893e0018c350
 NS.RegisterNamedMob(139793, {
     name = "Barbedclaw Grizzly",
     subtitle = "Bear",
@@ -1347,7 +1323,6 @@ NS.RegisterNamedMob(139793, {
         { "Status", "Killable" },
     },
     summary = [=[Barbedclaw Grizzlies are bears located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lacerating Swipe",
@@ -1386,7 +1361,7 @@ NS.RegisterNamedMob(143217, {
 -- === END: 143217 ===
 
 -- === ENTRY: 130952 ===
--- generated: 158545566119
+-- generated: 37dd38168902
 NS.RegisterNamedMob(130952, {
     name = "Sister Ava",
     subtitle = "Human · Tidesages",
@@ -1401,7 +1376,6 @@ NS.RegisterNamedMob(130952, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Ava is a human located in Stormsong Valley. She killed Brother Addington.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271412,
@@ -1453,7 +1427,7 @@ NS.RegisterNamedMob(135928, {
 -- === END: 135928 ===
 
 -- === ENTRY: 134141 ===
--- generated: 84905687d95e
+-- generated: 5d6ba9394f9e
 NS.RegisterNamedMob(134141, {
     name = "Briarback Packmaster",
     subtitle = "Quilboar · Briarback tribe",
@@ -1468,7 +1442,6 @@ NS.RegisterNamedMob(134141, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Packmasters are quilboar located in Briarback Kraul in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270295,
@@ -1510,7 +1483,7 @@ NS.RegisterNamedMob(134141, {
 -- === END: 134141 ===
 
 -- === ENTRY: 129870 ===
--- generated: 1da5a5ea008e
+-- generated: 446bae91c22e
 NS.RegisterNamedMob(129870, {
     name = "Briarback Boarmaster",
     subtitle = "Quilboar · Briarback tribe",
@@ -1526,7 +1499,6 @@ NS.RegisterNamedMob(129870, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Boarmasters are quilboar located in Goldfield Farmstead in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270302,
@@ -1569,7 +1541,7 @@ NS.RegisterNamedMob(129870, {
 -- === END: 129870 ===
 
 -- === ENTRY: 133940 ===
--- generated: b70a33bbeda6
+-- generated: 9bbf02ca40dc
 NS.RegisterNamedMob(133940, {
     name = "Briarback Reinforcements",
     subtitle = "Quilboar · Briarback tribe",
@@ -1584,7 +1556,6 @@ NS.RegisterNamedMob(133940, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Reinforcements are quilboar summoned by Briarback Lookouts in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258156,
@@ -1610,7 +1581,7 @@ NS.RegisterNamedMob(133940, {
 -- === END: 133940 ===
 
 -- === ENTRY: 135457 ===
--- generated: 06507aa62a0f
+-- generated: 09d1a43579e5
 NS.RegisterNamedMob(135457, {
     name = "Bound Tempest",
     subtitle = "Air elemental",
@@ -1624,7 +1595,6 @@ NS.RegisterNamedMob(135457, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Tempests are air elementals located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274087,
@@ -1647,7 +1617,7 @@ NS.RegisterNamedMob(135457, {
 -- === END: 135457 ===
 
 -- === ENTRY: 130075 ===
--- generated: 91cf261a69e4
+-- generated: 2bfd1db337e8
 NS.RegisterNamedMob(130075, {
     name = "Briarback Geomancer",
     subtitle = "Quilboar · Briarback tribe",
@@ -1662,7 +1632,6 @@ NS.RegisterNamedMob(130075, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Geomancers are quilboar located in Briarback Kraul in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270453,
@@ -1703,7 +1672,7 @@ NS.RegisterNamedMob(130075, {
 -- === END: 130075 ===
 
 -- === ENTRY: 131949 ===
--- generated: 8ac45603661f
+-- generated: c3dbb5eed48b
 NS.RegisterNamedMob(131949, {
     name = "Briarback Raider",
     subtitle = "Quilboar · Briarback tribe",
@@ -1718,7 +1687,6 @@ NS.RegisterNamedMob(131949, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Raiders are quilboar located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272693,
@@ -1740,7 +1708,7 @@ NS.RegisterNamedMob(131949, {
 -- === END: 131949 ===
 
 -- === ENTRY: 129847 ===
--- generated: 11d12a69a241
+-- generated: 85b23684cc4a
 NS.RegisterNamedMob(129847, {
     name = "Bramblefist the Maddened",
     subtitle = "Ettin",
@@ -1756,7 +1724,6 @@ NS.RegisterNamedMob(129847, {
     summary = [=[
         Bramblefist the Maddened is an ettin located in Thornheart in Stormsong Valley. He was empowered by Briarback Thornmatrons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277599,
@@ -1774,7 +1741,7 @@ NS.RegisterNamedMob(129847, {
 -- === END: 129847 ===
 
 -- === ENTRY: 134229 ===
--- generated: 68ecace47c3d
+-- generated: 8205a5aeae4d
 NS.RegisterNamedMob(134229, {
     name = "Briarback Thorn-Witch",
     subtitle = "Quilboar · Briarback tribe",
@@ -1789,7 +1756,6 @@ NS.RegisterNamedMob(134229, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Thorn-Witches are quilboar located in Thornheart in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270453,
@@ -1812,7 +1778,7 @@ NS.RegisterNamedMob(134229, {
 -- === END: 134229 ===
 
 -- === ENTRY: 130073 ===
--- generated: d489fe262a34
+-- generated: 657c87bceff5
 NS.RegisterNamedMob(130073, {
     name = "Briarback Lookout",
     subtitle = "Quilboar · Briarback tribe",
@@ -1827,7 +1793,6 @@ NS.RegisterNamedMob(130073, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Lookouts are quilboar located in Briarback Kraul in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270302,
@@ -1884,7 +1849,7 @@ NS.RegisterNamedMob(130073, {
 -- === END: 130073 ===
 
 -- === ENTRY: 135155 ===
--- generated: 373eb9c95f69
+-- generated: 80444311fe35
 NS.RegisterNamedMob(135155, {
     name = "Briarback Thornmatron",
     subtitle = "Quilboar · Briarback tribe",
@@ -1901,7 +1866,6 @@ NS.RegisterNamedMob(135155, {
     summary = [=[
         Briarback Thornmatrons are quilboar located in Thornheart in Stormsong Valley. They are corrupting Bramblefist the Maddened.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270453,
@@ -1920,7 +1884,7 @@ NS.RegisterNamedMob(135155, {
 -- === END: 135155 ===
 
 -- === ENTRY: 130395 ===
--- generated: 2cd6aa123eeb
+-- generated: 9a79e9349632
 NS.RegisterNamedMob(130395, {
     name = "Briarback Warcaller",
     subtitle = "Quilboar · Briarback tribe",
@@ -1937,7 +1901,6 @@ NS.RegisterNamedMob(130395, {
     summary = [=[
         Briarback Warcallers are quilboar located in Briarback Kraul in Stormsong Valley. They carry a drum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -1964,7 +1927,7 @@ NS.RegisterNamedMob(130395, {
 -- === END: 130395 ===
 
 -- === ENTRY: 131645 ===
--- generated: 23648c077b3a
+-- generated: 8664ece566c5
 NS.RegisterNamedMob(131645, {
     name = "Briarback Rider",
     subtitle = "Quilboar · Briarback tribe",
@@ -1979,7 +1942,6 @@ NS.RegisterNamedMob(131645, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Riders are quilboar located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270302,
@@ -2010,7 +1972,7 @@ NS.RegisterNamedMob(131645, {
 -- === END: 131645 ===
 
 -- === ENTRY: 129906 ===
--- generated: 7d4313d5e6e9
+-- generated: 54c927259df5
 NS.RegisterNamedMob(129906, {
     name = "Briarback Tunneler",
     subtitle = "Quilboar · Briarback tribe",
@@ -2025,7 +1987,6 @@ NS.RegisterNamedMob(129906, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Tunnelers are quilboar located at the Amber Waves in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -2051,7 +2012,7 @@ NS.RegisterNamedMob(129906, {
 -- === END: 129906 ===
 
 -- === ENTRY: 138733 ===
--- generated: b55d9e094263
+-- generated: ea604aa916a7
 NS.RegisterNamedMob(138733, {
     name = "Briarback Crusher",
     subtitle = "Quilboar brute · Briarback tribe",
@@ -2066,7 +2027,6 @@ NS.RegisterNamedMob(138733, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Crushers are quilboar brutes located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272746,
@@ -2084,7 +2044,7 @@ NS.RegisterNamedMob(138733, {
 -- === END: 138733 ===
 
 -- === ENTRY: 138700 ===
--- generated: 1f740e4d24f7
+-- generated: 39f0a23c1d00
 NS.RegisterNamedMob(138700, {
     name = "Briarback Shaper",
     subtitle = "Quilboar · Briarback tribe",
@@ -2099,7 +2059,6 @@ NS.RegisterNamedMob(138700, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Shapers are quilboar located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272693,
@@ -2127,7 +2086,7 @@ NS.RegisterNamedMob(138700, {
 -- === END: 138700 ===
 
 -- === ENTRY: 132226 ===
--- generated: ab8390ea1a3d
+-- generated: 705eca3092b9
 NS.RegisterNamedMob(132226, {
     name = "Briarback Kraultender",
     subtitle = "Quilboar · Briarback tribe",
@@ -2142,7 +2101,6 @@ NS.RegisterNamedMob(132226, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Kraultenders are quilboar located in Burton Farmstead in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270453,
@@ -2194,7 +2152,7 @@ NS.RegisterNamedMob(132226, {
 -- === END: 132226 ===
 
 -- === ENTRY: 140150 ===
--- generated: 7d6a85d19a7f
+-- generated: 68c6f6c7c99a
 NS.RegisterNamedMob(140150, {
     name = "Briarback Enforcer",
     subtitle = "Quilboar brute · Briarback tribe",
@@ -2209,7 +2167,6 @@ NS.RegisterNamedMob(140150, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Enforcers are quilboar brutes located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270295,
@@ -2236,7 +2193,7 @@ NS.RegisterNamedMob(140150, {
 -- === END: 140150 ===
 
 -- === ENTRY: 134697 ===
--- generated: 0538644d9155
+-- generated: 8f07fdd6c986
 NS.RegisterNamedMob(134697, {
     name = "Briarback Brute",
     subtitle = "Quilboar brute · Briarback tribe",
@@ -2251,7 +2208,6 @@ NS.RegisterNamedMob(134697, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Brutes are quilboar brutes located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -2269,7 +2225,7 @@ NS.RegisterNamedMob(134697, {
 -- === END: 134697 ===
 
 -- === ENTRY: 129750 ===
--- generated: 61f3d2090c36
+-- generated: dec9aa46ab45
 NS.RegisterNamedMob(129750, {
     name = "Briarback Skirmisher",
     subtitle = "Quilboar · Briarback tribe",
@@ -2285,7 +2241,6 @@ NS.RegisterNamedMob(129750, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Skirmishers are quilboar located in Burton Farmstead in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270302,
@@ -2332,7 +2287,7 @@ NS.RegisterNamedMob(129750, {
 -- === END: 129750 ===
 
 -- === ENTRY: 134693 ===
--- generated: 18536068ef5f
+-- generated: 6a2081fd77c1
 NS.RegisterNamedMob(134693, {
     name = "Briarback Soldier",
     subtitle = "Quilboar · Briarback tribe",
@@ -2347,7 +2302,6 @@ NS.RegisterNamedMob(134693, {
         { "Status", "Killable" },
     },
     summary = [=[Briarback Soldiers are quilboar located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -2385,7 +2339,7 @@ NS.RegisterNamedMob(134359, {
 -- === END: 134359 ===
 
 -- === ENTRY: 137531 ===
--- generated: 825bb6f37e7c
+-- generated: e738cdcffd00
 NS.RegisterNamedMob(137531, {
     name = "Bristleback Clubber",
     subtitle = "Quilboar · Bilge Rats, Bristleback tribe",
@@ -2402,7 +2356,6 @@ NS.RegisterNamedMob(137531, {
     summary = [=[
         Bristleback Clubbers are quilboar located in Krakenbane Cove in Tiragarde Sound and in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244812,
@@ -2421,7 +2374,7 @@ NS.RegisterNamedMob(137531, {
 -- === END: 137531 ===
 
 -- === ENTRY: 130039 ===
--- generated: eea23ded152f
+-- generated: e3077cc4bbd5
 NS.RegisterNamedMob(130039, {
     name = "Brinebrawn Cannoneer",
     subtitle = "Human",
@@ -2435,7 +2388,6 @@ NS.RegisterNamedMob(130039, {
         { "Status", "Killable" },
     },
     summary = [=[Brinebrawn Cannoneers are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185857,
@@ -2474,7 +2426,7 @@ NS.RegisterNamedMob(130039, {
 -- === END: 130039 ===
 
 -- === ENTRY: 136205 ===
--- generated: 16b7bca262e9
+-- generated: e3f289dda9dd
 NS.RegisterNamedMob(136205, {
     name = "Coldtooth Howler",
     subtitle = "Wolf",
@@ -2488,7 +2440,6 @@ NS.RegisterNamedMob(136205, {
         { "Status", "Killable" },
     },
     summary = [=[Coldtooth Howlers are wolves located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -2507,7 +2458,7 @@ NS.RegisterNamedMob(136205, {
 -- === END: 136205 ===
 
 -- === ENTRY: 141901 ===
--- generated: 71dc6302e2bd
+-- generated: 8f55729a996a
 NS.RegisterNamedMob(141901, {
     name = "Bumbling Bee",
     subtitle = "Bee",
@@ -2521,7 +2472,6 @@ NS.RegisterNamedMob(141901, {
         { "Status", "Killable" },
     },
     summary = [=[Bumbling Bees are bees located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267545,
@@ -2559,7 +2509,7 @@ NS.RegisterNamedMob(139177, {
 -- === END: 139177 ===
 
 -- === ENTRY: 137000 ===
--- generated: 1d521f1509e4
+-- generated: ac57281791ee
 NS.RegisterNamedMob(137000, {
     name = "Cellar Crawler",
     subtitle = "Spider",
@@ -2575,7 +2525,6 @@ NS.RegisterNamedMob(137000, {
     summary = [=[
         Cellar Crawlers are spiders located near the infested windmill in Millstone Hamlet in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256401,
@@ -2596,7 +2545,7 @@ NS.RegisterNamedMob(137000, {
 -- === END: 137000 ===
 
 -- === ENTRY: 133601 ===
--- generated: c64e24f1a848
+-- generated: 85039ebab2a5
 NS.RegisterNamedMob(133601, {
     name = "Choking Horror",
     subtitle = "Plague eruptor",
@@ -2612,7 +2561,6 @@ NS.RegisterNamedMob(133601, {
     summary = [=[
         Choking Horrors are void-infused plague eruptors located in the Moldering Foyer and the Bleak Sepulcher in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278401,
@@ -2631,7 +2579,7 @@ NS.RegisterNamedMob(133601, {
 -- === END: 133601 ===
 
 -- === ENTRY: 131165 ===
--- generated: 5e16f3f18968
+-- generated: 202b722c04d6
 NS.RegisterNamedMob(131165, {
     name = "Initiate Clarke",
     subtitle = "Human",
@@ -2645,7 +2593,6 @@ NS.RegisterNamedMob(131165, {
         { "Status", "Killable" },
     },
     summary = [=[Initiate Clarke is a human located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225514,
@@ -2670,7 +2617,7 @@ NS.RegisterNamedMob(131165, {
 -- === END: 131165 ===
 
 -- === ENTRY: brinescale_wavecaller ===
--- generated: 1da9da54a4e1
+-- generated: bbaf535fdc75
 NS.RegisterNamedMob("brinescale_wavecaller", {
     name = "Brinescale Wavecaller",
     subtitle = "Saurok · Bilge Rats, Brinescale",
@@ -2685,7 +2632,6 @@ NS.RegisterNamedMob("brinescale_wavecaller", {
         { "Status", "Killable" },
     },
     summary = [=[Brinescale Wavecallers are saurok located in Tiragarde Sound and Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38033,
@@ -2729,7 +2675,7 @@ NS.RegisterNamedMob("brinescale_wavecaller", {
 -- === END: brinescale_wavecaller ===
 
 -- === ENTRY: 137025 ===
--- generated: 887a526f9a7d
+-- generated: 02218121ae86
 NS.RegisterNamedMob(137025, {
     name = "Broodmother",
     subtitle = "Spider",
@@ -2745,7 +2691,6 @@ NS.RegisterNamedMob(137025, {
     summary = [=[
         The Broodmother is a spider located in the cellar under the infested windmill in Millstone Hamlet in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265722,
@@ -2776,7 +2721,7 @@ NS.RegisterNamedMob(137025, {
 -- === END: 137025 ===
 
 -- === ENTRY: 137189 ===
--- generated: 8c421ba27354
+-- generated: c0a642bfe433
 NS.RegisterNamedMob(137189, {
     name = "Charged Gale",
     subtitle = "Air elemental",
@@ -2790,7 +2735,6 @@ NS.RegisterNamedMob(137189, {
         { "Status", "Killable" },
     },
     summary = [=[Charged Gales are air elementals located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276003,
@@ -2812,7 +2756,7 @@ NS.RegisterNamedMob(137189, {
 -- === END: 137189 ===
 
 -- === ENTRY: 133429 ===
--- generated: 33218f384246
+-- generated: 0292873584ae
 NS.RegisterNamedMob(133429, {
     name = "Bubbling Mead",
     subtitle = "Living honey",
@@ -2826,7 +2770,6 @@ NS.RegisterNamedMob(133429, {
         { "Status", "Killable" },
     },
     summary = [=[Bubbling Meads are honey unbound elementals located in Mildenhall Meadery in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267492,
@@ -2854,7 +2797,7 @@ NS.RegisterNamedMob(133429, {
 -- === END: 133429 ===
 
 -- === ENTRY: 136204 ===
--- generated: 69c300c1fc42
+-- generated: 672b87e2d03e
 NS.RegisterNamedMob(136204, {
     name = "Coldtooth Alpha",
     subtitle = "Wolf",
@@ -2868,7 +2811,6 @@ NS.RegisterNamedMob(136204, {
         { "Status", "Killable" },
     },
     summary = [=[Coldtooth Alphas are wolves found in central Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -2894,7 +2836,7 @@ NS.RegisterNamedMob(136204, {
 -- === END: 136204 ===
 
 -- === ENTRY: 136206 ===
--- generated: e0eb03d10349
+-- generated: 15955d44ed0c
 NS.RegisterNamedMob(136206, {
     name = "Coldtooth Pup",
     subtitle = "Wolf",
@@ -2908,7 +2850,6 @@ NS.RegisterNamedMob(136206, {
         { "Status", "Killable" },
     },
     summary = [=[Coldtooth Pups are small wolves found in central Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -2927,7 +2868,7 @@ NS.RegisterNamedMob(136206, {
 -- === END: 136206 ===
 
 -- === ENTRY: 138612 ===
--- generated: ce099f51d7e6
+-- generated: d027c7addfb5
 NS.RegisterNamedMob(138612, {
     name = "Adsila Darkmane",
     subtitle = "Tauren · United tauren tribes",
@@ -2942,7 +2883,6 @@ NS.RegisterNamedMob(138612, {
         { "Status", "Killable" },
     },
     summary = [=[Adsila Darkmane is a tauren located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Healing Wave",
@@ -2967,7 +2907,7 @@ NS.RegisterNamedMob(138612, {
 -- === END: 138612 ===
 
 -- === ENTRY: 134897 ===
--- generated: 6aad282e1957
+-- generated: fc9c6d1fdfb6
 NS.RegisterNamedMob(134897, {
     name = "Dagrus the Scorned",
     subtitle = "Ettin",
@@ -2983,7 +2923,6 @@ NS.RegisterNamedMob(134897, {
     summary = [=[
         Dagrus the Scorned is an ettin being controlled by a merciless one at Port Fogtide in Stormsong Valley. He is found standing above a pile of Drowned Corsairs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185350,
@@ -3011,7 +2950,7 @@ NS.RegisterNamedMob(134897, {
 -- === END: 134897 ===
 
 -- === ENTRY: 141175 ===
--- generated: 7725d60b1f6e
+-- generated: aecdcc10ece0
 NS.RegisterNamedMob(141175, {
     name = "Song Mistress Dadalea",
     subtitle = "Siren",
@@ -3027,7 +2966,6 @@ NS.RegisterNamedMob(141175, {
     summary = [=[
         Song Mistress Dadalea is a siren vignette located on Tempest's Edge in Stormsong Valley alongside three Enthralled Sailors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255832,
@@ -3067,7 +3005,7 @@ NS.RegisterNamedMob(141175, {
 -- === END: 141175 ===
 
 -- === ENTRY: 139968 ===
--- generated: 059572e015a7
+-- generated: c27ceab77dd7
 NS.RegisterNamedMob(139968, {
     name = "Corrupted Tideskipper",
     subtitle = "Dolphin",
@@ -3083,7 +3021,6 @@ NS.RegisterNamedMob(139968, {
     summary = [=[
         The Corrupted Tideskipper is a dolphin located in Stormsong Valley. It is accompanied by three Juvenile Tideskippers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275986,
@@ -3119,7 +3056,7 @@ NS.RegisterNamedMob(139968, {
 -- === END: 139968 ===
 
 -- === ENTRY: 131387 ===
--- generated: 1e7523a99bc4
+-- generated: 599fda9448eb
 NS.RegisterNamedMob(131387, {
     name = "Coppertail Fox",
     subtitle = "Fox",
@@ -3133,7 +3070,6 @@ NS.RegisterNamedMob(131387, {
         { "Status", "Killable" },
     },
     summary = [=[Coppertail Foxes are foxes located on Tidebreak Summit in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -3152,7 +3088,7 @@ NS.RegisterNamedMob(131387, {
 -- === END: 131387 ===
 
 -- === ENTRY: 135940 ===
--- generated: a493805c51a2
+-- generated: 947b41b3c286
 NS.RegisterNamedMob(135940, {
     name = "Creeping Brambles",
     subtitle = "Vine · Briarback tribe",
@@ -3167,7 +3103,6 @@ NS.RegisterNamedMob(135940, {
         { "Status", "Killable" },
     },
     summary = [=[Creeping Brambles are vines located at the Amber Waves in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270594,
@@ -3183,7 +3118,7 @@ NS.RegisterNamedMob(135940, {
 -- === END: 135940 ===
 
 -- === ENTRY: 148817 ===
--- generated: e33bb79fe299
+-- generated: c8868008c112
 NS.RegisterNamedMob(148817, {
     name = "Captain Dawnsail",
     subtitle = "Blood elf",
@@ -3200,7 +3135,6 @@ NS.RegisterNamedMob(148817, {
     summary = [=[
         Captain Dawnsail is a blood elf located in Seawatch Point in Stormsong Valley during Faction Assault on Stormsong Valley. He later appeared in Nazjatar. He was also encountered by Alliance champions on Barren Atol.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277907,
@@ -3292,7 +3226,7 @@ NS.RegisterNamedMob(135670, {
 -- === END: 135670 ===
 
 -- === ENTRY: 150715 ===
--- generated: 619df485a3b9
+-- generated: 7655667b9c0c
 NS.RegisterNamedMob(150715, {
     name = "Giles Deathstrike",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -3309,7 +3243,6 @@ NS.RegisterNamedMob(150715, {
     summary = [=[
         Giles Deathstrike is a Forsaken located in the Screaming Pit in Stormsong Valley, fighting against Mathias Shaw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -3353,7 +3286,7 @@ NS.RegisterNamedMob(143216, {
 -- === END: 143216 ===
 
 -- === ENTRY: 136183 ===
--- generated: 733fd4ca6cfe
+-- generated: 7f108d38eb26
 NS.RegisterNamedMob(136183, {
     name = "Crushtacean",
     subtitle = "Crab",
@@ -3367,7 +3300,6 @@ NS.RegisterNamedMob(136183, {
         { "Status", "Killable" },
     },
     summary = [=[Crushtacean is a crab located in a cave in the Drowned Lands in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -3407,7 +3339,7 @@ NS.RegisterNamedMob(136183, {
 -- === END: 136183 ===
 
 -- === ENTRY: 140938 ===
--- generated: 3f60857c5d55
+-- generated: cd897e4fc875
 NS.RegisterNamedMob(140938, {
     name = "Croaker",
     subtitle = "Frog",
@@ -3421,7 +3353,6 @@ NS.RegisterNamedMob(140938, {
         { "Status", "Killable" },
     },
     summary = [=[Croaker is a frog located on Tidebreak Summit in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278705,
@@ -3455,7 +3386,7 @@ NS.RegisterNamedMob(140938, {
 -- === END: 140938 ===
 
 -- === ENTRY: 137055 ===
--- generated: 59c4b4a974a0
+-- generated: 374802dbf997
 NS.RegisterNamedMob(137055, {
     name = "Lithia Costcutter",
     subtitle = "Goblin · Venture Company",
@@ -3474,7 +3405,6 @@ NS.RegisterNamedMob(137055, {
 
         She is famous for bringing jobs in under budget.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271310,
@@ -3516,7 +3446,7 @@ NS.RegisterNamedMob(137055, {
 -- === END: 137055 ===
 
 -- === ENTRY: 137404 ===
--- generated: 36f2f45435e7
+-- generated: bb057eb27a77
 NS.RegisterNamedMob(137404, {
     name = "Cranky Chicken",
     subtitle = "Chicken",
@@ -3532,7 +3462,6 @@ NS.RegisterNamedMob(137404, {
     summary = [=[
         Cranky Chickens are chickens located just behind the Davenport Residence in Millstone Hamlet in Stormsong Valley. Clicking on one causes it to attack the player rapidly, while also aggroing any nearby chickens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -3546,7 +3475,7 @@ NS.RegisterNamedMob(137404, {
 -- === END: 137404 ===
 
 -- === ENTRY: 130812 ===
--- generated: de9e6c8a93e8
+-- generated: 47e0ab4bedc3
 NS.RegisterNamedMob(130812, {
     name = "Coral Scuttler",
     subtitle = "Crab",
@@ -3560,7 +3489,6 @@ NS.RegisterNamedMob(130812, {
         { "Status", "Killable" },
     },
     summary = [=[Coral Scuttlers are crabs found along the beach at the Shimmering Shallows in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256069,
@@ -3579,7 +3507,7 @@ NS.RegisterNamedMob(130812, {
 -- === END: 130812 ===
 
 -- === ENTRY: 142332 ===
--- generated: 646efdae2e89
+-- generated: af11d0f29807
 NS.RegisterNamedMob(142332, {
     name = "Drowned Crewman",
     subtitle = "Undead",
@@ -3595,7 +3523,6 @@ NS.RegisterNamedMob(142332, {
     summary = [=[
         Drowned Crewmen are undead located on a shipwrecked ship on the bottom of the Forgotten Cove in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278410,
@@ -3640,7 +3567,7 @@ NS.RegisterNamedMob(140524, {
 -- === END: 140524 ===
 
 -- === ENTRY: 135785 ===
--- generated: ead239b6400f
+-- generated: c840333f4e55
 NS.RegisterNamedMob(135785, {
     name = "Drowned Harbinger",
     subtitle = "K'thir",
@@ -3657,7 +3584,6 @@ NS.RegisterNamedMob(135785, {
     summary = [=[
         Drowned Harbingers are k'thir located in Stormsong Valley. They appear during Eye of the Storm (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264892,
@@ -3705,7 +3631,7 @@ NS.RegisterNamedMob(135785, {
 -- === END: 135785 ===
 
 -- === ENTRY: 140275 ===
--- generated: 639c4165923b
+-- generated: b021f6f5b6b9
 NS.RegisterNamedMob(140275, {
     name = "Dire Barb",
     subtitle = "Ravager wasp",
@@ -3719,7 +3645,6 @@ NS.RegisterNamedMob(140275, {
         { "Status", "Killable" },
     },
     summary = [=[Dire Barb is a ravager wasp located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260635,
@@ -3744,7 +3669,7 @@ NS.RegisterNamedMob(140275, {
 -- === END: 140275 ===
 
 -- === ENTRY: 135585 ===
--- generated: cd27378c931d
+-- generated: 30ef71e33b21
 NS.RegisterNamedMob(135585, {
     name = "Drowned Acendant",
     subtitle = "Human",
@@ -3758,7 +3683,6 @@ NS.RegisterNamedMob(135585, {
         { "Status", "Killable" },
     },
     summary = [=[Drowned Acendants are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264892,
@@ -3780,7 +3704,7 @@ NS.RegisterNamedMob(135585, {
 -- === END: 135585 ===
 
 -- === ENTRY: 135774 ===
--- generated: 6ffc57568d50
+-- generated: 8d989c2a0c66
 NS.RegisterNamedMob(135774, {
     name = "Earthbound Servant",
     subtitle = "Earth elemental",
@@ -3794,7 +3718,6 @@ NS.RegisterNamedMob(135774, {
         { "Status", "Killable" },
     },
     summary = [=[Earthbound Servants are earth elementals located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36645,
@@ -3812,7 +3735,7 @@ NS.RegisterNamedMob(135774, {
 -- === END: 135774 ===
 
 -- === ENTRY: 139385 ===
--- generated: fb7a0b3c58ff
+-- generated: 7d4ed68d663c
 NS.RegisterNamedMob(139385, {
     name = "Deepfang",
     subtitle = "Worg",
@@ -3827,7 +3750,6 @@ NS.RegisterNamedMob(139385, {
         { "Status", "Killable" },
     },
     summary = [=[Deepfang is a worg located in the Windshorn Hills in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211845,
@@ -3862,7 +3784,7 @@ NS.RegisterNamedMob(139385, {
 -- === END: 139385 ===
 
 -- === ENTRY: 134155 ===
--- generated: c605176e78e9
+-- generated: 7a39cfbd8710
 NS.RegisterNamedMob(134155, {
     name = "Enraged Swarmer",
     subtitle = "Bee",
@@ -3879,7 +3801,6 @@ NS.RegisterNamedMob(134155, {
     summary = [=[
         The Enraged Swarmers are a pack of five bees that accompany Beehemoth in the Highland Flats in Stormsong Valley while the world quest Beehemoth (quest) is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267545,
@@ -3897,7 +3818,7 @@ NS.RegisterNamedMob(134155, {
 -- === END: 134155 ===
 
 -- === ENTRY: 133786 ===
--- generated: 1e1b08dc4942
+-- generated: 3ae06c4c7e7e
 NS.RegisterNamedMob(133786, {
     name = "Enchanting Siren",
     subtitle = "Siren",
@@ -3911,7 +3832,6 @@ NS.RegisterNamedMob(133786, {
         { "Status", "Killable" },
     },
     summary = [=[Enchanting Siren is a siren located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278682,
@@ -3951,7 +3871,7 @@ NS.RegisterNamedMob(133786, {
 -- === END: 133786 ===
 
 -- === ENTRY: 133785 ===
--- generated: 9d55c100da81
+-- generated: fac2cd54ab84
 NS.RegisterNamedMob(133785, {
     name = "Drowned Captain",
     subtitle = "Skeleton",
@@ -3967,7 +3887,6 @@ NS.RegisterNamedMob(133785, {
     summary = [=[
         Drowned Captain is a skeleton located on a shipwrecked ship on the bottom of the Forgotten Cove in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278568,
@@ -4007,7 +3926,7 @@ NS.RegisterNamedMob(133785, {
 -- === END: 133785 ===
 
 -- === ENTRY: 130088 ===
--- generated: 3250d7da1262
+-- generated: b5593a38e6e9
 NS.RegisterNamedMob(130088, {
     name = "Drowned Harpooner",
     subtitle = "Skeleton",
@@ -4021,7 +3940,6 @@ NS.RegisterNamedMob(130088, {
         { "Status", "Killable" },
     },
     summary = [=[Drowned Harpooners are skeletons located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130088,
@@ -4052,7 +3970,7 @@ NS.RegisterNamedMob(130088, {
 -- === END: 130088 ===
 
 -- === ENTRY: drowned_hierarch ===
--- generated: 1c800f217729
+-- generated: fea9817a43bc
 NS.RegisterNamedMob("drowned_hierarch", {
     name = "Drowned Hierarch",
     subtitle = "Human",
@@ -4066,7 +3984,6 @@ NS.RegisterNamedMob("drowned_hierarch", {
         { "Status", "Killable" },
     },
     summary = [=[Drowned Hierarchs are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264892,
@@ -4153,7 +4070,7 @@ NS.RegisterNamedMob(135071, {
 -- === END: 135071 ===
 
 -- === ENTRY: 142463 ===
--- generated: c509874801a4
+-- generated: edac44522ea7
 NS.RegisterNamedMob(142463, {
     name = "Enthralled Sailor",
     subtitle = "Human",
@@ -4171,7 +4088,6 @@ NS.RegisterNamedMob(142463, {
 
         There are always three Enthralled Sailors near Dadalea, and they always spawn with the same models: two men and one woman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245526,
@@ -4225,7 +4141,7 @@ NS.RegisterNamedMob(142463, {
 -- === END: 142463 ===
 
 -- === ENTRY: 133596 ===
--- generated: 0efc064f32e9
+-- generated: edc2951254b1
 NS.RegisterNamedMob(133596, {
     name = "Drowned Acolyte",
     subtitle = "K'thir",
@@ -4241,7 +4157,6 @@ NS.RegisterNamedMob(133596, {
     summary = [=[
         Drowned Acolytes is a k'thir located in the Dank Grotto, the Crumbling Chambers, and the Profaned Reliquary in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278343,
@@ -4281,7 +4196,7 @@ NS.RegisterNamedMob(137848, {
 -- === END: 137848 ===
 
 -- === ENTRY: 135506 ===
--- generated: 24f6200b8f97
+-- generated: 3b22cd971e32
 NS.RegisterNamedMob(135506, {
     name = "Enthralled Tidefury",
     subtitle = "Water elemental",
@@ -4296,7 +4211,6 @@ NS.RegisterNamedMob(135506, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Tidefuries are water elementals located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274080,
@@ -4319,7 +4233,7 @@ NS.RegisterNamedMob(135506, {
 -- === END: 135506 ===
 
 -- === ENTRY: 135684 ===
--- generated: a2471c5623f9
+-- generated: df55a7f587cd
 NS.RegisterNamedMob(135684, {
     name = "Earthen Thrall",
     subtitle = "Earth elemental",
@@ -4333,7 +4247,6 @@ NS.RegisterNamedMob(135684, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Thralls are earth elementals found at Briarback Kraul in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36645,
@@ -4393,7 +4306,7 @@ NS.RegisterNamedMob(134014, {
 -- === END: 134014 ===
 
 -- === ENTRY: 129806 ===
--- generated: 20a7e2e09860
+-- generated: df77ab4ee295
 NS.RegisterNamedMob(129806, {
     name = "Grasping Thorns",
     subtitle = "Vine · Briarback tribe",
@@ -4409,7 +4322,6 @@ NS.RegisterNamedMob(129806, {
         { "Status", "Killable" },
     },
     summary = [=[Grasping Thorns are vines located in the Collapsed Fields in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169567,
@@ -4443,7 +4355,7 @@ NS.RegisterNamedMob(129806, {
 -- === END: 129806 ===
 
 -- === ENTRY: 131663 ===
--- generated: 02099923bbbb
+-- generated: 973b5111180d
 NS.RegisterNamedMob(131663, {
     name = "Flowing Honey",
     subtitle = "Living honey",
@@ -4457,7 +4369,6 @@ NS.RegisterNamedMob(131663, {
         { "Status", "Killable" },
     },
     summary = [=[Flowing Honeys are honey elemental oozes located in the Mildenhall Meadery in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259798,
@@ -4496,7 +4407,7 @@ NS.RegisterNamedMob(131663, {
 -- === END: 131663 ===
 
 -- === ENTRY: 136419 ===
--- generated: 0aaf42721fd7
+-- generated: 70240c687461
 NS.RegisterNamedMob(136419, {
     name = "Ettin Stoneflinger",
     subtitle = "Ettin",
@@ -4510,7 +4421,6 @@ NS.RegisterNamedMob(136419, {
         { "Status", "Killable" },
     },
     summary = [=[Ettin Stoneflingers are ettins located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269652,
@@ -4566,7 +4476,7 @@ NS.RegisterNamedMob(142345, {
 -- === END: 142345 ===
 
 -- === ENTRY: 136416 ===
--- generated: 9091a11a9ccd
+-- generated: 9de1e4af5516
 NS.RegisterNamedMob(136416, {
     name = "Feral Razorclaw",
     subtitle = "Wolf",
@@ -4580,7 +4490,6 @@ NS.RegisterNamedMob(136416, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Razorclaws are wolves located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -4633,7 +4542,7 @@ NS.RegisterNamedMob(142175, {
 -- === END: 142175 ===
 
 -- === ENTRY: 139091 ===
--- generated: f0888c19ed77
+-- generated: 10ff1509a785
 NS.RegisterNamedMob(139091, {
     name = "Fettered Sea Jelly",
     subtitle = "Jellyfish",
@@ -4647,7 +4556,6 @@ NS.RegisterNamedMob(139091, {
         { "Status", "Killable" },
     },
     summary = [=[Fettered Sea Jellies are jellyfish located in at Scavenger's Shore in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273296,
@@ -4683,7 +4591,7 @@ NS.RegisterNamedMob(131693, {
 -- === END: 131693 ===
 
 -- === ENTRY: 141986 ===
--- generated: b86839c3b182
+-- generated: 23713e2d9c43
 NS.RegisterNamedMob(141986, {
     name = "Foul Larva",
     subtitle = "Caterpillar",
@@ -4699,7 +4607,6 @@ NS.RegisterNamedMob(141986, {
     summary = [=[
         Foul Larvae are caterpillars located in the Precipice of Oblivion and Forgotten Cove in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278316,
@@ -4713,7 +4620,7 @@ NS.RegisterNamedMob(141986, {
 -- === END: 141986 ===
 
 -- === ENTRY: 131166 ===
--- generated: 9affbf728f0a
+-- generated: 864f26dbf4a1
 NS.RegisterNamedMob(131166, {
     name = "Initiate Evans",
     subtitle = "Human",
@@ -4727,7 +4634,6 @@ NS.RegisterNamedMob(131166, {
         { "Status", "Killable" },
     },
     summary = [=[Initiate Evans is a human located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275574,
@@ -4759,7 +4665,7 @@ NS.RegisterNamedMob(131166, {
 -- === END: 131166 ===
 
 -- === ENTRY: 137202 ===
--- generated: 28e794fe3b71
+-- generated: 7786ae725e8d
 NS.RegisterNamedMob(137202, {
     name = "Fallen Hullwarden",
     subtitle = "Human",
@@ -4773,7 +4679,6 @@ NS.RegisterNamedMob(137202, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Hullwardens are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273301,
@@ -4834,7 +4739,7 @@ NS.RegisterNamedMob(137202, {
 -- === END: 137202 ===
 
 -- === ENTRY: 136421 ===
--- generated: cf3eed058875
+-- generated: 355b1d001a5f
 NS.RegisterNamedMob(136421, {
     name = "Ettin Earthcrusher",
     subtitle = "Ettin",
@@ -4851,7 +4756,6 @@ NS.RegisterNamedMob(136421, {
     summary = [=[
         Ettin Earthcrushers are ettins located in Sprucewood in Stormsong Valley. They besiege Millstone Hamlet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269652,
@@ -4898,7 +4802,7 @@ NS.RegisterNamedMob(142620, {
 -- === END: 142620 ===
 
 -- === ENTRY: 132007 ===
--- generated: bccd3d28d063
+-- generated: 254500386483
 NS.RegisterNamedMob(132007, {
     name = "Galestorm",
     subtitle = "Air revenant",
@@ -4912,7 +4816,6 @@ NS.RegisterNamedMob(132007, {
         { "Status", "Killable" },
     },
     summary = [=[Galestorm is an air revenant located at Mariner's Strand in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224839,
@@ -4954,7 +4857,7 @@ NS.RegisterNamedMob(132007, {
 -- === END: 132007 ===
 
 -- === ENTRY: 130116 ===
--- generated: 48dc330770f9
+-- generated: 929e73ae0444
 NS.RegisterNamedMob(130116, {
     name = "Frothing Tideblood",
     subtitle = "Ooze",
@@ -4969,7 +4872,6 @@ NS.RegisterNamedMob(130116, {
         { "Status", "Killable" },
     },
     summary = [=[Frothing Tidebloods are oozelings located at Port Fogtide in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274245,
@@ -5022,7 +4924,7 @@ NS.RegisterNamedMob(134022, {
 -- === END: 134022 ===
 
 -- === ENTRY: 130038 ===
--- generated: e0beed684a4d
+-- generated: a9feca56c128
 NS.RegisterNamedMob(130038, {
     name = "Faithful Bloodhound",
     subtitle = "Mastiff · House Stormsong",
@@ -5039,7 +4941,6 @@ NS.RegisterNamedMob(130038, {
     summary = [=[
         Faithful Bloodhounds are mastiffs who accompany Stormsong Marshals in Addington Shipyards in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271273,
@@ -5077,7 +4978,7 @@ NS.RegisterNamedMob(148916, {
 -- === END: 148916 ===
 
 -- === ENTRY: 142400 ===
--- generated: 244ac5c8151c
+-- generated: 5e6f7fb2f426
 NS.RegisterNamedMob(142400, {
     name = "Farmland Scavenger",
     subtitle = "Vulture",
@@ -5091,7 +4992,6 @@ NS.RegisterNamedMob(142400, {
         { "Status", "Killable" },
     },
     summary = [=[Farmland Scavengers are vultures found at Deal Farmstead in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -5112,7 +5012,7 @@ NS.RegisterNamedMob(142400, {
 -- === END: 142400 ===
 
 -- === ENTRY: 141226 ===
--- generated: e5ea59effef5
+-- generated: 7dda087a37b3
 NS.RegisterNamedMob(141226, {
     name = "Haegol the Hammer",
     subtitle = "Ettin",
@@ -5126,7 +5026,6 @@ NS.RegisterNamedMob(141226, {
         { "Status", "Killable" },
     },
     summary = [=[Haegol the Hammer is an ettin located in Sprucewood in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275882,
@@ -5159,7 +5058,7 @@ NS.RegisterNamedMob(141226, {
 -- === END: 141226 ===
 
 -- === ENTRY: 138581 ===
--- generated: 58e4d2bc415f
+-- generated: 5db8f7f8c620
 NS.RegisterNamedMob(138581, {
     name = "Chief Engineer Grizz",
     subtitle = "Named Creature",
@@ -5172,7 +5071,6 @@ NS.RegisterNamedMob(138581, {
         { "Status", "Killable" },
     },
     summary = [=[Chief Engineer Grizz is a goblin operating and extractor in Saltstone Mine in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276081,
@@ -5211,7 +5109,7 @@ NS.RegisterNamedMob(138581, {
 -- === END: 138581 ===
 
 -- === ENTRY: 136420 ===
--- generated: 01a9c100c965
+-- generated: 436152152fbf
 NS.RegisterNamedMob(136420, {
     name = "Grokkfist",
     subtitle = "Ettin",
@@ -5225,7 +5123,6 @@ NS.RegisterNamedMob(136420, {
         { "Status", "Killable" },
     },
     summary = [=[Grokkfist is an ettin located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275778,
@@ -5248,7 +5145,7 @@ NS.RegisterNamedMob(136420, {
 -- === END: 136420 ===
 
 -- === ENTRY: 155055 ===
--- generated: d5b311dfa9a8
+-- generated: f39980f64bf1
 NS.RegisterNamedMob(155055, {
     name = "Gurg the Hivethief",
     subtitle = "Ettin",
@@ -5262,7 +5159,6 @@ NS.RegisterNamedMob(155055, {
         { "Status", "Alive" },
     },
     summary = [=[Gurg the Hivethief is an ettin located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306459,
@@ -5289,7 +5185,7 @@ NS.RegisterNamedMob(155055, {
 -- === END: 155055 ===
 
 -- === ENTRY: 154114 ===
--- generated: 5f62d8934bc9
+-- generated: 98d319eed3ab
 NS.RegisterNamedMob(154114, {
     name = "Harvest Warden",
     subtitle = "Bee",
@@ -5303,7 +5199,6 @@ NS.RegisterNamedMob(154114, {
         { "Status", "Killable" },
     },
     summary = [=[Harvest Wardens are bees located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305996,
@@ -5331,7 +5226,7 @@ NS.RegisterNamedMob(154114, {
 -- === END: 154114 ===
 
 -- === ENTRY: 142516 ===
--- generated: 13269e386979
+-- generated: 5eed761bfa9d
 NS.RegisterNamedMob(142516, {
     name = "Brother Haines",
     subtitle = "K'thir · Tidesages",
@@ -5346,7 +5241,6 @@ NS.RegisterNamedMob(142516, {
         { "Status", "Killable" },
     },
     summary = [=[Brother Haines is a k'thir located in the Shrine of the Storm in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273544,
@@ -5377,7 +5271,7 @@ NS.RegisterNamedMob(142516, {
 -- === END: 142516 ===
 
 -- === ENTRY: 139993 ===
--- generated: 9d88cebcf9ed
+-- generated: 9ed810dfcb10
 NS.RegisterNamedMob(139993, {
     name = "Herald of Gorak Tul",
     subtitle = "Drust",
@@ -5391,7 +5285,6 @@ NS.RegisterNamedMob(139993, {
         { "Status", "Killable" },
     },
     summary = [=[Herald of Gorak Tul is a Drust located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Claw",
@@ -5425,7 +5318,7 @@ NS.RegisterNamedMob(139993, {
 -- === END: 139993 ===
 
 -- === ENTRY: 141059 ===
--- generated: 824c0567f430
+-- generated: 6dee05da3c91
 NS.RegisterNamedMob(141059, {
     name = "Grimscowl the Harebrained",
     subtitle = "Yeti",
@@ -5439,7 +5332,6 @@ NS.RegisterNamedMob(141059, {
         { "Status", "Killable" },
     },
     summary = [=[Grimscowl the Harebrained is a yeti located in Scalespine Hill in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278222,
@@ -5472,7 +5364,7 @@ NS.RegisterNamedMob(141059, {
 -- === END: 141059 ===
 
 -- === ENTRY: 154112 ===
--- generated: 505ec591a9d8
+-- generated: a7ceceedc086
 NS.RegisterNamedMob(154112, {
     name = "Harvest Pollinator",
     subtitle = "Bee",
@@ -5486,7 +5378,6 @@ NS.RegisterNamedMob(154112, {
         { "Status", "Killable" },
     },
     summary = [=[Harvest Pollinators are bees located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305996,
@@ -5507,7 +5398,7 @@ NS.RegisterNamedMob(154112, {
 -- === END: 154112 ===
 
 -- === ENTRY: 134775 ===
--- generated: 8866b6e27e74
+-- generated: ba4fff4f09e1
 NS.RegisterNamedMob(134775, {
     name = "Earthcaller Gulgort",
     subtitle = "Quilboar · Briarback tribe",
@@ -5522,7 +5413,6 @@ NS.RegisterNamedMob(134775, {
         { "Status", "Killable" },
     },
     summary = [=[Earthcaller Gulgort is a quilboar located in the Drowned Lands in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79927,
@@ -5559,7 +5449,7 @@ NS.RegisterNamedMob(134775, {
 -- === END: 134775 ===
 
 -- === ENTRY: 155045 ===
--- generated: d7c9c0b7e435
+-- generated: d02b8c3a64ac
 NS.RegisterNamedMob(155045, {
     name = "Harvest Stinger",
     subtitle = "Bee",
@@ -5573,7 +5463,6 @@ NS.RegisterNamedMob(155045, {
         { "Status", "Killable" },
     },
     summary = [=[Harvest Stingers are bees located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305996,
@@ -5589,7 +5478,7 @@ NS.RegisterNamedMob(155045, {
 -- === END: 155045 ===
 
 -- === ENTRY: 154113 ===
--- generated: 7b386ce92734
+-- generated: a77bd15b0749
 NS.RegisterNamedMob(154113, {
     name = "Harvest Swarmer",
     subtitle = "Bee",
@@ -5606,7 +5495,6 @@ NS.RegisterNamedMob(154113, {
     summary = [=[
         Harvest Swarmers are bees located in Stormsong Valley. They can be summoned by Yorag the Jelly Feaster and the Honey Smasher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305996,
@@ -5622,7 +5510,7 @@ NS.RegisterNamedMob(154113, {
 -- === END: 154113 ===
 
 -- === ENTRY: 132162 ===
--- generated: 020da536f5ba
+-- generated: 069fb707505f
 NS.RegisterNamedMob(132162, {
     name = "Vinemaster Guff",
     subtitle = "Quilboar · Briarback tribe",
@@ -5637,7 +5525,6 @@ NS.RegisterNamedMob(132162, {
         { "Status", "Killable" },
     },
     summary = [=[Vinemaster Guff is a quilboar located near Burton Farmstead in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272285,
@@ -5670,7 +5557,7 @@ NS.RegisterNamedMob(132162, {
 -- === END: 132162 ===
 
 -- === ENTRY: 137177 ===
--- generated: f43225f1f402
+-- generated: 84c9df7053dd
 NS.RegisterNamedMob(137177, {
     name = "Overlord Gugyoth",
     subtitle = "C'Thrax",
@@ -5684,7 +5571,6 @@ NS.RegisterNamedMob(137177, {
         { "Status", "Killable" },
     },
     summary = [=[Overlord Gugyoth is a C'Thrax located at Braxton Lodge in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262739,
@@ -5737,7 +5623,7 @@ NS.RegisterNamedMob(134999, {
 -- === END: 134999 ===
 
 -- === ENTRY: 140055 ===
--- generated: ed290f77186b
+-- generated: c174f6d8ed7f
 NS.RegisterNamedMob(140055, {
     name = "First Mate Grogtok",
     subtitle = "Skeletal orc",
@@ -5753,7 +5639,6 @@ NS.RegisterNamedMob(140055, {
     summary = [=[
         First Mate Grogtok is a skeletal orc appearing after looting a Long Forgotten Rum in a cave in the Drowned Lands in Stormsong Valley. He's a former pirate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258162,
@@ -5777,7 +5662,7 @@ NS.RegisterNamedMob(140055, {
 -- === END: 140055 ===
 
 -- === ENTRY: 155064 ===
--- generated: 29c0d5a0df32
+-- generated: fc780a026310
 NS.RegisterNamedMob(155064, {
     name = "Hivetrap Broodqueen",
     subtitle = "Spider",
@@ -5791,7 +5676,6 @@ NS.RegisterNamedMob(155064, {
         { "Status", "Killable" },
     },
     summary = [=[Hivetrap Broodqueens are spiders located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306280,
@@ -5810,7 +5694,7 @@ NS.RegisterNamedMob(155064, {
 -- === END: 155064 ===
 
 -- === ENTRY: 155063 ===
--- generated: 9e51c8ca9b1c
+-- generated: ee6615837626
 NS.RegisterNamedMob(155063, {
     name = "Hivetrap Lurker",
     subtitle = "Spider",
@@ -5824,7 +5708,6 @@ NS.RegisterNamedMob(155063, {
         { "Status", "Killable" },
     },
     summary = [=[Hivetrap Lurkers are spiders located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306280,
@@ -5843,7 +5726,7 @@ NS.RegisterNamedMob(155063, {
 -- === END: 155063 ===
 
 -- === ENTRY: 131513 ===
--- generated: 11b3b57be086
+-- generated: fe27b5acace0
 NS.RegisterNamedMob(131513, {
     name = "Highlands Mauler",
     subtitle = "Wendigo",
@@ -5857,7 +5740,6 @@ NS.RegisterNamedMob(131513, {
         { "Status", "Killable" },
     },
     summary = [=[Highlands Maulers are wendigos located in the Highland Flats in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -5909,7 +5791,7 @@ NS.RegisterNamedMob(139790, {
 -- === END: 139790 ===
 
 -- === ENTRY: 155048 ===
--- generated: 2c1c1f8a3fd6
+-- generated: 1eabc3dce480
 NS.RegisterNamedMob(155048, {
     name = "Honey Seeker Swarmer",
     subtitle = "Wasp",
@@ -5923,7 +5805,6 @@ NS.RegisterNamedMob(155048, {
         { "Status", "Killable" },
     },
     summary = [=[Honey Seeker Swarmers are wasps located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305898,
@@ -5937,7 +5818,7 @@ NS.RegisterNamedMob(155048, {
 -- === END: 155048 ===
 
 -- === ENTRY: highland_grizzly ===
--- generated: b23d5d321a9a
+-- generated: 35dd2b5aad85
 NS.RegisterNamedMob("highland_grizzly", {
     name = "Highland Grizzly",
     subtitle = "Bear",
@@ -5954,7 +5835,6 @@ NS.RegisterNamedMob("highland_grizzly", {
 
         Two are summoned by Scent Vial during Smells Like Trouble.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131697,
@@ -5988,7 +5868,7 @@ NS.RegisterNamedMob(141314, {
 -- === END: 141314 ===
 
 -- === ENTRY: 155047 ===
--- generated: a15f175f40bb
+-- generated: 7f74350e554a
 NS.RegisterNamedMob(155047, {
     name = "Honey Seeker",
     subtitle = "Wasp",
@@ -6002,7 +5882,6 @@ NS.RegisterNamedMob(155047, {
         { "Status", "Killable" },
     },
     summary = [=[Honey Seekers are wasps located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305898,
@@ -6016,7 +5895,7 @@ NS.RegisterNamedMob(155047, {
 -- === END: 155047 ===
 
 -- === ENTRY: 132341 ===
--- generated: 69084a9050d0
+-- generated: c135b5b85ef8
 NS.RegisterNamedMob(132341, {
     name = "Hive Mother",
     subtitle = "Bee",
@@ -6030,7 +5909,6 @@ NS.RegisterNamedMob(132341, {
         { "Status", "Killable" },
     },
     summary = [=[The Hive Mother is a bee located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268334,
@@ -6051,7 +5929,7 @@ NS.RegisterNamedMob(132341, {
 -- === END: 132341 ===
 
 -- === ENTRY: 155062 ===
--- generated: 91583f5cf551
+-- generated: a48e034ebab1
 NS.RegisterNamedMob(155062, {
     name = "Hivetrap Broodling",
     subtitle = "Spider",
@@ -6065,7 +5943,6 @@ NS.RegisterNamedMob(155062, {
         { "Status", "Killable" },
     },
     summary = [=[Hivetrap Broodlings are spiders located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306313,
@@ -6118,7 +5995,7 @@ NS.RegisterNamedMob(141313, {
 -- === END: 141313 ===
 
 -- === ENTRY: 131377 ===
--- generated: 06b26a00623d
+-- generated: 32eb982d3ca6
 NS.RegisterNamedMob(131377, {
     name = "Hive Guardian",
     subtitle = "Bee",
@@ -6133,7 +6010,6 @@ NS.RegisterNamedMob(131377, {
         { "Status", "Killable" },
     },
     summary = [=[Hive Guardians are bees located in Mildenhall Meadery in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267545,
@@ -6159,7 +6035,7 @@ NS.RegisterNamedMob(131377, {
 -- === END: 131377 ===
 
 -- === ENTRY: 155049 ===
--- generated: c36e722b783f
+-- generated: 3e79393c0b9b
 NS.RegisterNamedMob(155049, {
     name = "Honey Seeker Stinger",
     subtitle = "Wasp",
@@ -6173,7 +6049,6 @@ NS.RegisterNamedMob(155049, {
         { "Status", "Killable" },
     },
     summary = [=[Honey Seeker Stingers are wasps located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305898,
@@ -6192,7 +6067,7 @@ NS.RegisterNamedMob(155049, {
 -- === END: 155049 ===
 
 -- === ENTRY: 131600 ===
--- generated: 8d2eede1648a
+-- generated: fe27209692c2
 NS.RegisterNamedMob(131600, {
     name = "Highland Falcon",
     subtitle = "Falcon",
@@ -6206,7 +6081,6 @@ NS.RegisterNamedMob(131600, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Falcons are falcons located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256499,
@@ -6245,7 +6119,7 @@ NS.RegisterNamedMob(142390, {
 -- === END: 142390 ===
 
 -- === ENTRY: 155061 ===
--- generated: 307250047d73
+-- generated: d92075d7bded
 NS.RegisterNamedMob(155061, {
     name = "Hivetrap Weaver",
     subtitle = "Spider",
@@ -6259,7 +6133,6 @@ NS.RegisterNamedMob(155061, {
         { "Status", "Killable" },
     },
     summary = [=[Hivetrap Weavers are spiders located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306313,
@@ -6273,7 +6146,7 @@ NS.RegisterNamedMob(155061, {
 -- === END: 155061 ===
 
 -- === ENTRY: 155050 ===
--- generated: 074e83f586b2
+-- generated: 5f368ce73cf8
 NS.RegisterNamedMob(155050, {
     name = "Honey Seeker Hivemother",
     subtitle = "Wasp",
@@ -6287,7 +6160,6 @@ NS.RegisterNamedMob(155050, {
         { "Status", "Killable" },
     },
     summary = [=[Honey Seeker Hivemothers are wasps located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305898,
@@ -6326,7 +6198,7 @@ NS.RegisterNamedMob("highlands_grizzly", {
 -- === END: highlands_grizzly ===
 
 -- === ENTRY: 140666 ===
--- generated: 702365013389
+-- generated: 32c56deab618
 NS.RegisterNamedMob(140666, {
     name = "Irontide Crusher",
     subtitle = "Ettin · Irontide Raiders",
@@ -6341,7 +6213,6 @@ NS.RegisterNamedMob(140666, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Crushers are ettins located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275882,
@@ -6371,7 +6242,7 @@ NS.RegisterNamedMob(140666, {
 -- === END: 140666 ===
 
 -- === ENTRY: 141039 ===
--- generated: e1dd32799823
+-- generated: edf63b6fc7ae
 NS.RegisterNamedMob(141039, {
     name = "Ice Sickle",
     subtitle = "Bound water elemental",
@@ -6387,7 +6258,6 @@ NS.RegisterNamedMob(141039, {
     summary = [=[
         Ice Sickle is an bound water elemental located in Highland Pass in Stormsong Valley. The elemental has trapped three Stormsong Hunters in ice.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278733,
@@ -6436,7 +6306,7 @@ NS.RegisterNamedMob(141039, {
 -- === END: 141039 ===
 
 -- === ENTRY: 155053 ===
--- generated: ed9dec3da1d2
+-- generated: 9886c71b8f52
 NS.RegisterNamedMob(155053, {
     name = "Honey-Crazed Grizzly",
     subtitle = "Bear",
@@ -6450,7 +6320,6 @@ NS.RegisterNamedMob(155053, {
         { "Status", "Killable" },
     },
     summary = [=[Honey-Crazed Grizzlies are bears located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305867,
@@ -6471,7 +6340,7 @@ NS.RegisterNamedMob(155053, {
 -- === END: 155053 ===
 
 -- === ENTRY: 134425 ===
--- generated: b76f9fccdf1d
+-- generated: 66616e72063c
 NS.RegisterNamedMob(134425, {
     name = "Hulking Kraulguard",
     subtitle = "Quilboar brute · Briarback tribe",
@@ -6486,7 +6355,6 @@ NS.RegisterNamedMob(134425, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Kraulguards are quilboar brutes located in Briarback Kraul in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270295,
@@ -6528,7 +6396,7 @@ NS.RegisterNamedMob(134425, {
 -- === END: 134425 ===
 
 -- === ENTRY: 138168 ===
--- generated: 71e37b9a30ad
+-- generated: 05edb6cc0db9
 NS.RegisterNamedMob(138168, {
     name = "Irontide Coin Hauler",
     subtitle = "Named Creature",
@@ -6540,7 +6408,6 @@ NS.RegisterNamedMob(138168, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Coin Haulers are humans and hobgoblins located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145552,
@@ -6569,7 +6436,7 @@ NS.RegisterNamedMob(138168, {
 -- === END: 138168 ===
 
 -- === ENTRY: 131568 ===
--- generated: 94bc82eabb37
+-- generated: 3694815bf35e
 NS.RegisterNamedMob(131568, {
     name = "Honey-Crazed Mauler",
     subtitle = "Wendigo",
@@ -6583,7 +6450,6 @@ NS.RegisterNamedMob(131568, {
         { "Status", "Killable" },
     },
     summary = [=[Honey-Crazed Maulers are wendigo located in Highland Flats in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267532,
@@ -6606,7 +6472,7 @@ NS.RegisterNamedMob(131568, {
 -- === END: 131568 ===
 
 -- === ENTRY: 155052 ===
--- generated: 3a34af4a630b
+-- generated: f00d92912d87
 NS.RegisterNamedMob(155052, {
     name = "Honey-Crazed Bear",
     subtitle = "Bear",
@@ -6620,7 +6486,6 @@ NS.RegisterNamedMob(155052, {
         { "Status", "Killable" },
     },
     summary = [=[Honey-Crazed Bears are bears located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305867,
@@ -6636,7 +6501,7 @@ NS.RegisterNamedMob(155052, {
 -- === END: 155052 ===
 
 -- === ENTRY: 155054 ===
--- generated: ca64e1fdfab6
+-- generated: 37a3501d875e
 NS.RegisterNamedMob(155054, {
     name = "Honey-Crazed Denmother",
     subtitle = "Bear",
@@ -6650,7 +6515,6 @@ NS.RegisterNamedMob(155054, {
         { "Status", "Killable" },
     },
     summary = [=[Honey-Crazed Denmothers are bears located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305867,
@@ -6695,7 +6559,7 @@ NS.RegisterNamedMob(136584, {
 -- === END: 136584 ===
 
 -- === ENTRY: 138350 ===
--- generated: 59ac1fee01a5
+-- generated: 7b304e956407
 NS.RegisterNamedMob(138350, {
     name = "Irontide Cook",
     subtitle = "Human · Irontide Raiders",
@@ -6710,7 +6574,6 @@ NS.RegisterNamedMob(138350, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Cooks are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118781,
@@ -6733,7 +6596,7 @@ NS.RegisterNamedMob(138350, {
 -- === END: 138350 ===
 
 -- === ENTRY: 129869 ===
--- generated: 1bec48321793
+-- generated: e3e84758040d
 NS.RegisterNamedMob(129869, {
     name = "Hungry Rooter",
     subtitle = "Boar",
@@ -6747,7 +6610,6 @@ NS.RegisterNamedMob(129869, {
         { "Status", "Killable" },
     },
     summary = [=[Hungry Rooters are boars located at the Goldfield Farmstead in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44530,
@@ -6765,7 +6627,7 @@ NS.RegisterNamedMob(129869, {
 -- === END: 129869 ===
 
 -- === ENTRY: 131980 ===
--- generated: 078348bb44e7
+-- generated: 1ee4bd36e924
 NS.RegisterNamedMob(131980, {
     name = "Brug Housesmash",
     subtitle = "Ettin",
@@ -6779,7 +6641,6 @@ NS.RegisterNamedMob(131980, {
         { "Status", "Killable" },
     },
     summary = [=[Brug Housesmash is an ettin located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81147,
@@ -6797,7 +6658,7 @@ NS.RegisterNamedMob(131980, {
 -- === END: 131980 ===
 
 -- === ENTRY: 155173 ===
--- generated: 7d128ac3feec
+-- generated: 15ff132e62ae
 NS.RegisterNamedMob(155173, {
     name = "Honeyback Usurper",
     subtitle = "Bee",
@@ -6811,7 +6672,6 @@ NS.RegisterNamedMob(155173, {
         { "Status", "Killable" },
     },
     summary = [=[Honeyback Usurpers are bees located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305996,
@@ -6847,7 +6707,7 @@ NS.RegisterNamedMob(155173, {
 -- === END: 155173 ===
 
 -- === ENTRY: 148593 ===
--- generated: addc3f805f54
+-- generated: 6d7f7fae84be
 NS.RegisterNamedMob(148593, {
     name = "Tidelord Hoz'geth",
     subtitle = "Sea giant · Darktide",
@@ -6862,7 +6722,6 @@ NS.RegisterNamedMob(148593, {
         { "Status", "Killable" },
     },
     summary = [=[Tidelord Hoz'geth is a sea giant located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -6902,7 +6761,7 @@ NS.RegisterNamedMob(148593, {
 -- === END: 148593 ===
 
 -- === ENTRY: 130130 ===
--- generated: f7c37540d020
+-- generated: 56dbdbd357e0
 NS.RegisterNamedMob(130130, {
     name = "Hungry Warswine",
     subtitle = "Boar",
@@ -6916,7 +6775,6 @@ NS.RegisterNamedMob(130130, {
         { "Status", "Killable" },
     },
     summary = [=[Hungry Warswines are boars located in Muckwallow in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44530,
@@ -6930,7 +6788,7 @@ NS.RegisterNamedMob(130130, {
 -- === END: 130130 ===
 
 -- === ENTRY: 154154 ===
--- generated: 48007ad3385c
+-- generated: a0e2f58cb2bf
 NS.RegisterNamedMob(154154, {
     name = "Honey Smasher",
     subtitle = "Ettin",
@@ -6946,7 +6804,6 @@ NS.RegisterNamedMob(154154, {
     summary = [=[
         The Honey Smasher is a rare elite ettin who can be found in northern Stormsong Valley. Once per day, killing him will reward Honeyback Hive reputation and bee-related loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309571,
@@ -6993,7 +6850,7 @@ NS.RegisterNamedMob(154154, {
 -- === END: 154154 ===
 
 -- === ENTRY: 138170 ===
--- generated: 22dcadaa4439
+-- generated: 12f4bea9c641
 NS.RegisterNamedMob(138170, {
     name = "Irontide Cutthroat (Stormsong Valley)",
     subtitle = "Human · Irontide Raiders",
@@ -7008,7 +6865,6 @@ NS.RegisterNamedMob(138170, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Cutthroats are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -7038,7 +6894,7 @@ NS.RegisterNamedMob(138170, {
 -- === END: 138170 ===
 
 -- === ENTRY: 142106 ===
--- generated: dafed166a612
+-- generated: 0d27a2cf2024
 NS.RegisterNamedMob(142106, {
     name = "Ironbeard",
     subtitle = "Wendigo",
@@ -7052,7 +6908,6 @@ NS.RegisterNamedMob(142106, {
         { "Status", "Killable" },
     },
     summary = [=[Ironbeard is a wendigo located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268886,
@@ -7075,7 +6930,7 @@ NS.RegisterNamedMob(142106, {
 -- === END: 142106 ===
 
 -- === ENTRY: 140446 ===
--- generated: 6b08151f42ec
+-- generated: 70f9f24d13b9
 NS.RegisterNamedMob(140446, {
     name = "Barrel Master Jojo",
     subtitle = "Hozen · Ookin, Bilge Rats",
@@ -7090,7 +6945,6 @@ NS.RegisterNamedMob(140446, {
         { "Status", "Killable" },
     },
     summary = [=[Barrel Master Jojo is a hozen located at Briny Flats in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116845,
@@ -7113,7 +6967,7 @@ NS.RegisterNamedMob(140446, {
 -- === END: 140446 ===
 
 -- === ENTRY: 129982 ===
--- generated: 4ed1f33ce3ab
+-- generated: 979081c2e04d
 NS.RegisterNamedMob(129982, {
     name = "Makrura Brineshell",
     subtitle = "Makrura",
@@ -7128,7 +6982,6 @@ NS.RegisterNamedMob(129982, {
         { "Status", "Killable" },
     },
     summary = [=[Makrura Brineshells are makrura located at the Jeweled Coast in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186055,
@@ -7153,7 +7006,7 @@ NS.RegisterNamedMob(129982, {
 -- === END: 129982 ===
 
 -- === ENTRY: 141953 ===
--- generated: 3a73f2bce5da
+-- generated: 8406d5fc55bc
 NS.RegisterNamedMob(141953, {
     name = "Lithia Costcutter's Shredder",
     subtitle = "Shredder · Venture Company",
@@ -7170,7 +7023,6 @@ NS.RegisterNamedMob(141953, {
     summary = [=[
         Lithia Costcutter's Shredder is a Venture Company shredder located on the Jeweled Coast in Stormsong Valley. It is operated by Lithia Costcutter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270405,
@@ -7184,7 +7036,7 @@ NS.RegisterNamedMob(141953, {
 -- === END: 141953 ===
 
 -- === ENTRY: 139839 ===
--- generated: 10310d365ba2
+-- generated: e884f46cc138
 NS.RegisterNamedMob(139839, {
     name = "Chiara Marrow",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -7200,7 +7052,6 @@ NS.RegisterNamedMob(139839, {
         { "Status", "Killable" },
     },
     summary = [=[Chiara Marrow is a Forsaken located in the Clearcut in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260291,
@@ -7218,7 +7069,7 @@ NS.RegisterNamedMob(139839, {
 -- === END: 139839 ===
 
 -- === ENTRY: 139973 ===
--- generated: 2b53736ffc38
+-- generated: 788dc97140ec
 NS.RegisterNamedMob(139973, {
     name = "Juvenile Tideskipper",
     subtitle = "Dolphin",
@@ -7233,7 +7084,6 @@ NS.RegisterNamedMob(139973, {
         { "Status", "Killable" },
     },
     summary = [=[Juvenile Tideskippers are dolphins located in the Great Sea around Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275986,
@@ -7252,7 +7102,7 @@ NS.RegisterNamedMob(139973, {
 -- === END: 139973 ===
 
 -- === ENTRY: 138212 ===
--- generated: 0af6a39231da
+-- generated: ebf7eddd0f72
 NS.RegisterNamedMob(138212, {
     name = "Irontide Keelhauler",
     subtitle = "Human · Irontide Raiders",
@@ -7267,7 +7117,6 @@ NS.RegisterNamedMob(138212, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Keelhaulers are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273301,
@@ -7300,7 +7149,7 @@ NS.RegisterNamedMob(138212, {
 -- === END: 138212 ===
 
 -- === ENTRY: 133613 ===
--- generated: df5441c6adfc
+-- generated: 4922e3adfa73
 NS.RegisterNamedMob(133613, {
     name = "Land Shark (Stormsong Valley)",
     subtitle = "Shark",
@@ -7314,7 +7163,6 @@ NS.RegisterNamedMob(133613, {
         { "Status", "Killable" },
     },
     summary = [=[Land Sharks are sharks located in Stormsong Valley. Their alpha is Tidemaw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255593,
@@ -7332,7 +7180,7 @@ NS.RegisterNamedMob(133613, {
 -- === END: 133613 ===
 
 -- === ENTRY: irontide_pillager ===
--- generated: 60ab187d8b79
+-- generated: ed8471333705
 NS.RegisterNamedMob("irontide_pillager", {
     name = "Irontide Pillager",
     subtitle = "Human · Irontide Raiders",
@@ -7349,7 +7197,6 @@ NS.RegisterNamedMob("irontide_pillager", {
     summary = [=[
         Irontide Pillagers are humans located in Stormsong Valley and Tiragarde Sound. Some are found sailing Landing Boats.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274377,
@@ -7400,7 +7247,7 @@ NS.RegisterNamedMob("irontide_pillager", {
 -- === END: irontide_pillager ===
 
 -- === ENTRY: 138028 ===
--- generated: e34d18c8700e
+-- generated: 39904a7afec6
 NS.RegisterNamedMob(138028, {
     name = "Champion Lockjaw",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -7417,7 +7264,6 @@ NS.RegisterNamedMob(138028, {
     summary = [=[
         Champion Lockjaw is a Forsaken located at Brennadam Square in Stormsong Valley. He is targeted by the Alliance adventurers during the Battle for Brennadam.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262006,
@@ -7477,7 +7323,7 @@ NS.RegisterNamedMob(138177, {
 -- === END: 138177 ===
 
 -- === ENTRY: 138167 ===
--- generated: 25879816620b
+-- generated: b41309076229
 NS.RegisterNamedMob(138167, {
     name = "Irontide Trickshot",
     subtitle = "Human · Irontide Raiders",
@@ -7493,7 +7339,6 @@ NS.RegisterNamedMob(138167, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Trickshots are humans located in Stormsong Valley and in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185857,
@@ -7539,7 +7384,7 @@ NS.RegisterNamedMob(138167, {
 -- === END: 138167 ===
 
 -- === ENTRY: 139119 ===
--- generated: bbe61dda0de3
+-- generated: 9db4f8332a78
 NS.RegisterNamedMob(139119, {
     name = "Kul Tiran Marine",
     subtitle = "Human · Kul Tiras",
@@ -7555,7 +7400,6 @@ NS.RegisterNamedMob(139119, {
         { "Status", "Killable" },
     },
     summary = [=[Kul Tiran Marines are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277491,
@@ -7578,7 +7422,7 @@ NS.RegisterNamedMob(139119, {
 -- === END: 139119 ===
 
 -- === ENTRY: 141043 ===
--- generated: 5cfab23c3d92
+-- generated: 2c357236d9fe
 NS.RegisterNamedMob(141043, {
     name = "Jakala the Cruel",
     subtitle = "Jungle troll",
@@ -7594,7 +7438,6 @@ NS.RegisterNamedMob(141043, {
     summary = [=[
         Jakala the Cruel is a jungle troll located in the Amber Waves in Stormsong Valley. She appears after speaking with Doc Marrtens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270544,
@@ -7658,7 +7501,7 @@ NS.RegisterNamedMob(134954, {
 -- === END: 134954 ===
 
 -- === ENTRY: 141029 ===
--- generated: 6395c07ab2e8
+-- generated: 0c2612d99b13
 NS.RegisterNamedMob(141029, {
     name = "Kickers",
     subtitle = "Goat",
@@ -7672,7 +7515,6 @@ NS.RegisterNamedMob(141029, {
         { "Status", "Killable" },
     },
     summary = [=[Kickers is a goat located in Millstone Hamlet in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176065,
@@ -7717,7 +7559,7 @@ NS.RegisterNamedMob(141029, {
 -- === END: 141029 ===
 
 -- === ENTRY: 139133 ===
--- generated: a61d2907c857
+-- generated: 48e9322507ea
 NS.RegisterNamedMob(139133, {
     name = "Captain Malia",
     subtitle = "Human · Kul Tiras",
@@ -7732,7 +7574,6 @@ NS.RegisterNamedMob(139133, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Malia is a human located at Sagehold in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261893,
@@ -7792,7 +7633,7 @@ NS.RegisterNamedMob(142578, {
 -- === END: 142578 ===
 
 -- === ENTRY: 136944 ===
--- generated: a030f5802833
+-- generated: 9b0fca6053fe
 NS.RegisterNamedMob(136944, {
     name = "Irontide Smuggler",
     subtitle = "Human · Irontide Raiders",
@@ -7807,7 +7648,6 @@ NS.RegisterNamedMob(136944, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Smugglers are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246021,
@@ -7854,7 +7694,7 @@ NS.RegisterNamedMob(138348, {
 -- === END: 138348 ===
 
 -- === ENTRY: 138755 ===
--- generated: 83dfe180899f
+-- generated: 2a6ea53bca96
 NS.RegisterNamedMob(138755, {
     name = "Irontide Slaver",
     subtitle = "Human · Irontide Raiders",
@@ -7869,7 +7709,6 @@ NS.RegisterNamedMob(138755, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Slavers are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274377,
@@ -7899,7 +7738,7 @@ NS.RegisterNamedMob(138755, {
 -- === END: 138755 ===
 
 -- === ENTRY: 138169 ===
--- generated: 3670159e83e9
+-- generated: 7dba10d6c451
 NS.RegisterNamedMob(138169, {
     name = "Captain Calico McGee",
     subtitle = "Human · Irontide Raiders",
@@ -7916,7 +7755,6 @@ NS.RegisterNamedMob(138169, {
     summary = [=[
         Captain Calico McGee is a human located in Briny Flats in Stormsong Valley. He did some time in Tol Dagor alongside Moxie Lockspinner and owns a beautiful cat named Maurice.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271443,
@@ -7950,7 +7788,7 @@ NS.RegisterNamedMob(138169, {
 -- === END: 138169 ===
 
 -- === ENTRY: 135135 ===
--- generated: 3655a49f6e82
+-- generated: c9218383162b
 NS.RegisterNamedMob(135135, {
     name = "Mud Feeder",
     subtitle = "Bone worm",
@@ -7966,7 +7804,6 @@ NS.RegisterNamedMob(135135, {
     summary = [=[
         Mud Feeders are bone worms that appear after placing Alarm Bot Targets with Remote Earl-E Designator at Briny Flats in Stormsong Valley for Earl-E to attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276312,
@@ -7984,7 +7821,7 @@ NS.RegisterNamedMob(135135, {
 -- === END: 135135 ===
 
 -- === ENTRY: 135632 ===
--- generated: fc31a4945a60
+-- generated: d30d0748dd67
 NS.RegisterNamedMob(135632, {
     name = "Mountain Hawk",
     subtitle = "Eagle",
@@ -8002,7 +7839,6 @@ NS.RegisterNamedMob(135632, {
 
         One is summoned by Scent Vial during Smells Like Trouble.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -8043,7 +7879,7 @@ NS.RegisterNamedMob(142847, {
 -- === END: 142847 ===
 
 -- === ENTRY: 140209 ===
--- generated: 15e5f37db5d8
+-- generated: c1ddbe010628
 NS.RegisterNamedMob(140209, {
     name = "Ookin Rum Guard",
     subtitle = "Hozen · Irontide Raiders, Ookin tribe",
@@ -8058,7 +7894,6 @@ NS.RegisterNamedMob(140209, {
         { "Status", "Killable" },
     },
     summary = [=[Ookin Rum Guards are hozen located in Briny Flats in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115006,
@@ -8085,7 +7920,7 @@ NS.RegisterNamedMob(140209, {
 -- === END: 140209 ===
 
 -- === ENTRY: 136939 ===
--- generated: 89aa2eea5d19
+-- generated: 68a614468707
 NS.RegisterNamedMob(136939, {
     name = "Mother Goat",
     subtitle = "Goat",
@@ -8101,7 +7936,6 @@ NS.RegisterNamedMob(136939, {
     summary = [=[
         Mother Goats are goats located at the outskirts of Millstone Hamlet in Stormsong Valley. They are accompanied by Baby Goats.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256222,
@@ -8124,7 +7958,7 @@ NS.RegisterNamedMob(136939, {
 -- === END: 136939 ===
 
 -- === ENTRY: 129140 ===
--- generated: c16a33d1c18b
+-- generated: fe0e9b7de95e
 NS.RegisterNamedMob(129140, {
     name = "Ookin Crewman",
     subtitle = "Hozen · Bilge Rats, Ookin tribe",
@@ -8140,7 +7974,6 @@ NS.RegisterNamedMob(129140, {
         { "Status", "Killable" },
     },
     summary = [=[Ookin Crewmen are hozen located in Tiragarde Sound and Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269996,
@@ -8166,7 +7999,7 @@ NS.RegisterNamedMob(129140, {
 -- === END: 129140 ===
 
 -- === ENTRY: 155176 ===
--- generated: 4f8162754272
+-- generated: 3ce392dcfb06
 NS.RegisterNamedMob(155176, {
     name = "Old Nasha",
     subtitle = "Bear",
@@ -8180,7 +8013,6 @@ NS.RegisterNamedMob(155176, {
         { "Status", "Killable" },
     },
     summary = [=[Old Nasha is a bear located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305867,
@@ -8215,7 +8047,7 @@ NS.RegisterNamedMob(155176, {
 -- === END: 155176 ===
 
 -- === ENTRY: 141977 ===
--- generated: 5fa4fa8558a2
+-- generated: e299d09c8c79
 NS.RegisterNamedMob(141977, {
     name = "Milden Mud Snout",
     subtitle = "Riverbeast",
@@ -8229,7 +8061,6 @@ NS.RegisterNamedMob(141977, {
         { "Status", "Killable" },
     },
     summary = [=[Milden Mud Snout is a riverbeast located in Stormsong Valley. Denny can be found playing nearby.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260425,
@@ -8247,7 +8078,7 @@ NS.RegisterNamedMob(141977, {
 -- === END: 141977 ===
 
 -- === ENTRY: 133587 ===
--- generated: 80456797ec92
+-- generated: 99d70137f531
 NS.RegisterNamedMob(133587, {
     name = "Monstrous Pincher",
     subtitle = "Deepsea crab",
@@ -8263,7 +8094,6 @@ NS.RegisterNamedMob(133587, {
     summary = [=[
         Monstrous Pinchers are void-infused deepsea crabs located in the Moldering Foyer and the Bleak Sepulcher in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278371,
@@ -8284,7 +8114,7 @@ NS.RegisterNamedMob(133587, {
 -- === END: 133587 ===
 
 -- === ENTRY: 134349 ===
--- generated: cc844869d5a4
+-- generated: e4c49e1c21ad
 NS.RegisterNamedMob(134349, {
     name = "Mountain Goat",
     subtitle = "Goat",
@@ -8298,7 +8128,6 @@ NS.RegisterNamedMob(134349, {
         { "Status", "Killable" },
     },
     summary = [=[Mountain Goats are goats located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256222,
@@ -8332,7 +8161,7 @@ NS.RegisterNamedMob(143220, {
 -- === END: 143220 ===
 
 -- === ENTRY: 134813 ===
--- generated: 9f161b9f73f7
+-- generated: a6055fb1154e
 NS.RegisterNamedMob(134813, {
     name = "Binder Nalashj",
     subtitle = "Naga · Zeth'jir",
@@ -8348,7 +8177,6 @@ NS.RegisterNamedMob(134813, {
         { "Status", "Killable" },
     },
     summary = [=[Binder Nalashj is a naga summoning the Pride of Azshara at the Eventide Delta in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275702,
@@ -8425,7 +8253,7 @@ NS.RegisterNamedMob(136239, {
 -- === END: 136239 ===
 
 -- === ENTRY: 129836 ===
--- generated: 45c5d3f8265b
+-- generated: 9100c26cbe23
 NS.RegisterNamedMob(129836, {
     name = "Spelltwister Moephus",
     subtitle = "Forsaken",
@@ -8441,7 +8269,6 @@ NS.RegisterNamedMob(129836, {
     summary = [=[
         Spelltwister Moephus is a Forsaken located in a basement in Brennadam Square in Stormsong Valley where he is torturing a Frightened Villager.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263578,
@@ -8473,7 +8300,7 @@ NS.RegisterNamedMob(129836, {
 -- === END: 129836 ===
 
 -- === ENTRY: 138332 ===
--- generated: 12f272f7839e
+-- generated: 296300e661f0
 NS.RegisterNamedMob(138332, {
     name = "Tidesage Morris",
     subtitle = "Human · Tidesages",
@@ -8488,7 +8315,6 @@ NS.RegisterNamedMob(138332, {
         { "Status", "Killable" },
     },
     summary = [=[Tidesage Morris is a human located at Braxton Lodge in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277603,
@@ -8525,7 +8351,7 @@ NS.RegisterNamedMob(138332, {
 -- === END: 138332 ===
 
 -- === ENTRY: 135236 ===
--- generated: 799b617d62a6
+-- generated: 32a9fb143af0
 NS.RegisterNamedMob(135236, {
     name = "Mud Burrow Guardian",
     subtitle = "Jormungar",
@@ -8539,7 +8365,6 @@ NS.RegisterNamedMob(135236, {
         { "Status", "Killable" },
     },
     summary = [=[Mud Burrow Guardian is a jormungar located in the Briny Flats in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276312,
@@ -8571,7 +8396,7 @@ NS.RegisterNamedMob(135236, {
 -- === END: 135236 ===
 
 -- === ENTRY: 143361 ===
--- generated: 1c601aafa807
+-- generated: 3d914f6b4b5d
 NS.RegisterNamedMob(143361, {
     name = "Mischievous Ferret",
     subtitle = "Ferret",
@@ -8585,7 +8410,6 @@ NS.RegisterNamedMob(143361, {
         { "Status", "Killable" },
     },
     summary = [=[Mischievous Ferrets are ferrets found south of Brennadam in Stormsong Valley. They drop no loot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -8604,7 +8428,7 @@ NS.RegisterNamedMob(143361, {
 -- === END: 143361 ===
 
 -- === ENTRY: 136741 ===
--- generated: 1a06a8dd53e2
+-- generated: 56f78c0e001e
 NS.RegisterNamedMob(136741, {
     name = "Raging Storm",
     subtitle = "Unbound water elemental",
@@ -8617,7 +8441,6 @@ NS.RegisterNamedMob(136741, {
         { "Location", "Stormsong Valley" },
     },
     summary = [=[Raging Storms are unbound water elementals located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271287,
@@ -8635,7 +8458,7 @@ NS.RegisterNamedMob(136741, {
 -- === END: 136741 ===
 
 -- === ENTRY: 131199 ===
--- generated: fd512b29fd15
+-- generated: a0a6e0442dae
 NS.RegisterNamedMob(131199, {
     name = "Pride of Azshara",
     subtitle = "Arcanamental",
@@ -8650,7 +8473,6 @@ NS.RegisterNamedMob(131199, {
         { "Status", "Killable" },
     },
     summary = [=[The Pride of Azshara is an arcanamental located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276283,
@@ -8673,7 +8495,7 @@ NS.RegisterNamedMob(131199, {
 -- === END: 131199 ===
 
 -- === ENTRY: 137649 ===
--- generated: 841932736d63
+-- generated: 66b2ddbd7387
 NS.RegisterNamedMob(137649, {
     name = "Pest Remover Mk. II",
     subtitle = "Crowd pummeler · Venture Company",
@@ -8691,7 +8513,6 @@ NS.RegisterNamedMob(137649, {
     summary = [=[
         Pest Remover Mk. II is a crowd pummeler located at the Jeweled Coast in Stormsong Valley. Many others can be seen on water during Battle Victorious.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278040,
@@ -8752,7 +8573,7 @@ NS.RegisterNamedMob(137542, {
 -- === END: 137542 ===
 
 -- === ENTRY: 134884 ===
--- generated: 292ec9568058
+-- generated: 370d07e9510d
 NS.RegisterNamedMob(134884, {
     name = "Ragna",
     subtitle = "Earth elemental",
@@ -8766,7 +8587,6 @@ NS.RegisterNamedMob(134884, {
         { "Status", "Killable" },
     },
     summary = [=[Ragna is an earth elemental located in Muckwallow in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -8820,7 +8640,7 @@ NS.RegisterNamedMob(143219, {
 -- === END: 143219 ===
 
 -- === ENTRY: 131496 ===
--- generated: d059cb59ee32
+-- generated: 02ce457040d1
 NS.RegisterNamedMob(131496, {
     name = "Foreman Razorgnarl",
     subtitle = "Quilboar · Briarback tribe",
@@ -8835,7 +8655,6 @@ NS.RegisterNamedMob(131496, {
         { "Status", "Killable" },
     },
     summary = [=[Foreman Razorgnarl is a quilboar located at the Briarback Warrens in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270296,
@@ -8877,7 +8696,7 @@ NS.RegisterNamedMob(131496, {
 -- === END: 131496 ===
 
 -- === ENTRY: 133595 ===
--- generated: 3190f1b3ace5
+-- generated: ff1d333f6ec5
 NS.RegisterNamedMob(133595, {
     name = "Pelagic Fathomdweller",
     subtitle = "Murloc",
@@ -8893,7 +8712,6 @@ NS.RegisterNamedMob(133595, {
     summary = [=[
         Pelagic Fathomdwellers are void-infused murlocs located in the Dank Grotto, the Crumbling Chambers, and the Profaned Reliquary in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278323,
@@ -8914,7 +8732,7 @@ NS.RegisterNamedMob(133595, {
 -- === END: 133595 ===
 
 -- === ENTRY: 135939 ===
--- generated: bff0117d9318
+-- generated: 8447791290ab
 NS.RegisterNamedMob(135939, {
     name = "Vinespeaker Ratha",
     subtitle = "Quilboar · Briarback tribe",
@@ -8929,7 +8747,6 @@ NS.RegisterNamedMob(135939, {
         { "Status", "Killable" },
     },
     summary = [=[Vinespeaker Ratha is a quilboar located in a cave at the Amber Waves in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270453,
@@ -8972,7 +8789,7 @@ NS.RegisterNamedMob(135939, {
 -- === END: 135939 ===
 
 -- === ENTRY: 141239 ===
--- generated: 16200aada7ea
+-- generated: b22b0c54d620
 NS.RegisterNamedMob(141239, {
     name = "Osca the Bloodied",
     subtitle = "Bear",
@@ -8986,7 +8803,6 @@ NS.RegisterNamedMob(141239, {
         { "Status", "Killable" },
     },
     summary = [=[Osca the Bloodied is a bear located in Roaring Highland in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199167,
@@ -9028,7 +8844,7 @@ NS.RegisterNamedMob(141239, {
 -- === END: 141239 ===
 
 -- === ENTRY: 132163 ===
--- generated: 1d92d6bf4ef7
+-- generated: 82c6f1651ff8
 NS.RegisterNamedMob(132163, {
     name = "Tideguard Pontus",
     subtitle = "Human · House Stormsong",
@@ -9044,7 +8860,6 @@ NS.RegisterNamedMob(132163, {
         { "Status", "Killable" },
     },
     summary = [=[Tideguard Pontus is a human located in Brineworks in Stormsong Valley. He transforms into a k'thir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Overpowering Strike",
@@ -9091,7 +8906,7 @@ NS.RegisterNamedMob(132163, {
 -- === END: 132163 ===
 
 -- === ENTRY: 139298 ===
--- generated: 25667d965b08
+-- generated: 93766bb0a04b
 NS.RegisterNamedMob(139298, {
     name = "Pinku'shon",
     subtitle = "Hermit crab",
@@ -9105,7 +8920,6 @@ NS.RegisterNamedMob(139298, {
         { "Status", "Killable" },
     },
     summary = [=[Pinku'shon is a hermit crab located in Briny Flats in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260651,
@@ -9140,7 +8954,7 @@ NS.RegisterNamedMob(139298, {
 -- === END: 139298 ===
 
 -- === ENTRY: 136417 ===
--- generated: c6f894ad56ab
+-- generated: df3f0dc67533
 NS.RegisterNamedMob(136417, {
     name = "Razorclaw Alpha",
     subtitle = "Wolf",
@@ -9154,7 +8968,6 @@ NS.RegisterNamedMob(136417, {
         { "Status", "Killable" },
     },
     summary = [=[Razorclaw Alpha is a wolf located in a cave in Beryl Meadow in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -9184,7 +8997,7 @@ NS.RegisterNamedMob(136417, {
 -- === END: 136417 ===
 
 -- === ENTRY: 132161 ===
--- generated: e858737b2b1c
+-- generated: b365bb142ce8
 NS.RegisterNamedMob(132161, {
     name = "Vinemaster Orgsteen",
     subtitle = "Quilboar · Briarback tribe",
@@ -9199,7 +9012,6 @@ NS.RegisterNamedMob(132161, {
         { "Status", "Killable" },
     },
     summary = [=[Vinemaster Orgsteen is a quilboar located near Burton Farmstead in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224721,
@@ -9237,7 +9049,7 @@ NS.RegisterNamedMob(132161, {
 -- === END: 132161 ===
 
 -- === ENTRY: 136755 ===
--- generated: 816afd2f0db5
+-- generated: b0ff48059d91
 NS.RegisterNamedMob(136755, {
     name = "Sister Paxton",
     subtitle = "K'thir",
@@ -9253,7 +9065,6 @@ NS.RegisterNamedMob(136755, {
     summary = [=[
         Sister Paxton is a k'thir located in Stormsong Valley. She intended to stop Taelia, Tideguard Victoria, and the Alliance adventurer on their way to the Shrine of the Storm but was killed in the progress.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273544,
@@ -9276,7 +9087,7 @@ NS.RegisterNamedMob(136755, {
 -- === END: 136755 ===
 
 -- === ENTRY: 134401 ===
--- generated: 9e8ec863e47c
+-- generated: 02bfec4cf43d
 NS.RegisterNamedMob(134401, {
     name = "Lady Rash'iss",
     subtitle = "Naga · Zeth'jir",
@@ -9292,7 +9103,6 @@ NS.RegisterNamedMob(134401, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Rash'iss is a naga summoning the Pride of Azshara at the Eventide Delta in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275702,
@@ -9335,7 +9145,7 @@ NS.RegisterNamedMob(134401, {
 -- === END: 134401 ===
 
 -- === ENTRY: 131646 ===
--- generated: 6c8cef3cac8a
+-- generated: 38bd9d0ee4dd
 NS.RegisterNamedMob(131646, {
     name = "Panicked Tunneler",
     subtitle = "Quilboar · Briarback tribe",
@@ -9350,7 +9160,6 @@ NS.RegisterNamedMob(131646, {
         { "Status", "Killable" },
     },
     summary = [=[Panicked Tunnelers are quilboar located in the Amber Waves in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -9375,7 +9184,7 @@ NS.RegisterNamedMob(131646, {
 -- === END: 131646 ===
 
 -- === ENTRY: 132204 ===
--- generated: 8a39ad154ff9
+-- generated: 7a415c32ca9d
 NS.RegisterNamedMob(132204, {
     name = "Razorspine Thornling",
     subtitle = "Lasher",
@@ -9389,7 +9198,6 @@ NS.RegisterNamedMob(132204, {
         { "Status", "Killable" },
     },
     summary = [=[Razorspine Thornlings are lashers located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270516,
@@ -9411,7 +9219,7 @@ NS.RegisterNamedMob(132204, {
 -- === END: 132204 ===
 
 -- === ENTRY: 130131 ===
--- generated: ef827547aefc
+-- generated: d4676989990b
 NS.RegisterNamedMob(130131, {
     name = "Rewired Harvester",
     subtitle = "Harvest golem",
@@ -9426,7 +9234,6 @@ NS.RegisterNamedMob(130131, {
         { "Status", "Killable" },
     },
     summary = [=[Rewired Harvesters are harvest golems located in Stormsong Valley and Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257879,
@@ -9484,7 +9291,7 @@ NS.RegisterNamedMob(130131, {
 -- === END: 130131 ===
 
 -- === ENTRY: 132171 ===
--- generated: edbd2952f504
+-- generated: 0f83af8e0e03
 NS.RegisterNamedMob(132171, {
     name = "Riptide (Stormsong Valley)",
     subtitle = "Water elemental",
@@ -9500,7 +9307,6 @@ NS.RegisterNamedMob(132171, {
     summary = [=[
         Riptide is a water elemental located in Layson & Sons Rigging in Stormsong Valley during Storm's Judgment.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275937,
@@ -9552,7 +9358,7 @@ NS.RegisterNamedMob(142196, {
 -- === END: 142196 ===
 
 -- === ENTRY: 136247 ===
--- generated: 05683ace1117
+-- generated: 28c37643d13a
 NS.RegisterNamedMob(136247, {
     name = "Restless Pebbles",
     subtitle = "Unbound earth elemental",
@@ -9566,7 +9372,6 @@ NS.RegisterNamedMob(136247, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Pebbles are unbound earth elementals summoned by Earthcaller Gulgort in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270453,
@@ -9589,7 +9394,7 @@ NS.RegisterNamedMob(136247, {
 -- === END: 136247 ===
 
 -- === ENTRY: 142195 ===
--- generated: 9042fb9bd98e
+-- generated: 2fab9c2e3de5
 NS.RegisterNamedMob(142195, {
     name = "Riverland Stag",
     subtitle = "Stag",
@@ -9603,7 +9408,6 @@ NS.RegisterNamedMob(142195, {
         { "Status", "Killable" },
     },
     summary = [=[Riverland Stags are stags located on Tidebreak Summit in Stormsong Valley and in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -9617,7 +9421,7 @@ NS.RegisterNamedMob(142195, {
 -- === END: 142195 ===
 
 -- === ENTRY: 142455 ===
--- generated: 388366a457b6
+-- generated: 21c95da9b1e2
 NS.RegisterNamedMob(142455, {
     name = "Riverland Bronco",
     subtitle = "Horse",
@@ -9631,7 +9435,6 @@ NS.RegisterNamedMob(142455, {
         { "Status", "Killable" },
     },
     summary = [=[Riverland Broncos are horses located on Tidebreak Summit in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278149,
@@ -9654,7 +9457,7 @@ NS.RegisterNamedMob(142455, {
 -- === END: 142455 ===
 
 -- === ENTRY: 130897 ===
--- generated: 7408b33922c9
+-- generated: 95c1ead6499f
 NS.RegisterNamedMob(130897, {
     name = "Captain Razorspine",
     subtitle = "Quilboar brute · Briarback tribe",
@@ -9669,7 +9472,6 @@ NS.RegisterNamedMob(130897, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Razorspine is a quilboar brute located in the Collapsed Fields in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270296,
@@ -9712,7 +9514,7 @@ NS.RegisterNamedMob(130897, {
 -- === END: 130897 ===
 
 -- === ENTRY: 134966 ===
--- generated: 16603060b1f1
+-- generated: ebc5d1bc8539
 NS.RegisterNamedMob(134966, {
     name = "Restless Stone",
     subtitle = "Earth elemental",
@@ -9726,7 +9528,6 @@ NS.RegisterNamedMob(134966, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Stones are earth elementals located in the Drowned Lands in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167164,
@@ -9747,7 +9548,7 @@ NS.RegisterNamedMob(134966, {
 -- === END: 134966 ===
 
 -- === ENTRY: wavespeaker_reid ===
--- generated: 5756065ddd80
+-- generated: 0ed15945e7ef
 NS.RegisterNamedMob("wavespeaker_reid", {
     name = "Wavespeaker Reid",
     subtitle = "Tidesage Council, Drowned Council",
@@ -9764,7 +9565,6 @@ NS.RegisterNamedMob("wavespeaker_reid", {
 
         As a member of the Abyssal Council, he trains initiates in the oldest form of tidesage magic: communing with the sea.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274231,
@@ -9799,7 +9599,7 @@ NS.RegisterNamedMob("wavespeaker_reid", {
 -- === END: wavespeaker_reid ===
 
 -- === ENTRY: 132047 ===
--- generated: e88bc0317297
+-- generated: c1010a86c51c
 NS.RegisterNamedMob(132047, {
     name = "Reinforced Hullbreaker",
     subtitle = "Harvest golem",
@@ -9813,7 +9613,6 @@ NS.RegisterNamedMob(132047, {
         { "Status", "Killable" },
     },
     summary = [=[Reinforced Hullbreaker is a harvest golem located in the Brineworks in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273450,
@@ -9866,7 +9665,7 @@ NS.RegisterNamedMob(132047, {
 -- === END: 132047 ===
 
 -- === ENTRY: 142183 ===
--- generated: bfbeb44dbd37
+-- generated: f95709240cc7
 NS.RegisterNamedMob(142183, {
     name = "Riverland Doe",
     subtitle = "Deer",
@@ -9880,7 +9679,6 @@ NS.RegisterNamedMob(142183, {
         { "Status", "Killable" },
     },
     summary = [=[Riverland Does are deer located on Tidebreak Summit in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256382,
@@ -9916,7 +9714,7 @@ NS.RegisterNamedMob(131820, {
 -- === END: 131820 ===
 
 -- === ENTRY: 139577 ===
--- generated: a4f8a5c0bfc7
+-- generated: 185a777f333f
 NS.RegisterNamedMob(139577, {
     name = "Razorspine Planterror",
     subtitle = "Mandragora",
@@ -9932,7 +9730,6 @@ NS.RegisterNamedMob(139577, {
     summary = [=[
         The Razorspine Planterror is a mandragora located in Burton Farmstead in Stormsong Valley during the world quest Fiendish Fields.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161478,
@@ -10024,7 +9821,7 @@ NS.RegisterNamedMob(134450, {
 -- === END: 134450 ===
 
 -- === ENTRY: 130098 ===
--- generated: d5a967ba5696
+-- generated: c9dcc7d32dca
 NS.RegisterNamedMob(130098, {
     name = "Risen Cultist",
     subtitle = "K'thir",
@@ -10039,7 +9836,6 @@ NS.RegisterNamedMob(130098, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Cultists are k'thir located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274061,
@@ -10109,7 +9905,7 @@ NS.RegisterNamedMob(142184, {
 -- === END: 142184 ===
 
 -- === ENTRY: 139515 ===
--- generated: f4cd32c01681
+-- generated: 6bfab923e3f3
 NS.RegisterNamedMob(139515, {
     name = "Sandscour",
     subtitle = "Sandstorm elemental",
@@ -10124,7 +9920,6 @@ NS.RegisterNamedMob(139515, {
         { "Status", "Killable" },
     },
     summary = [=[Sandscour is a sandstorm elemental located in the Brineworks in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268792,
@@ -10149,7 +9944,7 @@ NS.RegisterNamedMob(139515, {
 -- === END: 139515 ===
 
 -- === ENTRY: 134341 ===
--- generated: 2269ed9ebdd7
+-- generated: ec5f405d8848
 NS.RegisterNamedMob(134341, {
     name = "Binder Sa'thress",
     subtitle = "Naga · Zeth'jir",
@@ -10166,7 +9961,6 @@ NS.RegisterNamedMob(134341, {
     summary = [=[
         Binder Sa'thress is a naga located at Seabreeze Shallows in Stormsong Valley. She is attempting to bind a Servant of Neptulon to her will.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275702,
@@ -10196,7 +9990,7 @@ NS.RegisterNamedMob(134341, {
 -- === END: 134341 ===
 
 -- === ENTRY: 140997 ===
--- generated: 2f7eabdce36a
+-- generated: 68bda6a7232f
 NS.RegisterNamedMob(140997, {
     name = "Severus the Outcast",
     subtitle = "Human",
@@ -10212,7 +10006,6 @@ NS.RegisterNamedMob(140997, {
     summary = [=[
         Severus the Outcast is a human located in Beryl Meadow in Stormsong Valley. He uses blood magic and is devouring the corpses of Harald the Scarred, Ranald Flamehair, and Herme the Wise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -10254,7 +10047,7 @@ NS.RegisterNamedMob(140997, {
 -- === END: 140997 ===
 
 -- === ENTRY: 134809 ===
--- generated: a7048f4befdb
+-- generated: 8ee8a6f453b7
 NS.RegisterNamedMob(134809, {
     name = "Binder Ser'less",
     subtitle = "Naga · Zeth'jir",
@@ -10270,7 +10063,6 @@ NS.RegisterNamedMob(134809, {
         { "Status", "Killable" },
     },
     summary = [=[Binder Ser'less is a naga summoning the Pride of Azshara at the Eventide Delta in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262983,
@@ -10298,7 +10090,7 @@ NS.RegisterNamedMob(134809, {
 -- === END: 134809 ===
 
 -- === ENTRY: 139334 ===
--- generated: a7a4f7a2a403
+-- generated: 348ce8471080
 NS.RegisterNamedMob(139334, {
     name = "Sabertron Technician",
     subtitle = "Goblin · Venture Company",
@@ -10313,7 +10105,6 @@ NS.RegisterNamedMob(139334, {
         { "Status", "Killable" },
     },
     summary = [=[The Sabertron Technician is a goblin located in a cave on the Jeweled Coast in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279199,
@@ -10336,7 +10127,7 @@ NS.RegisterNamedMob(139334, {
 -- === END: 139334 ===
 
 -- === ENTRY: sabertron ===
--- generated: 2dec63ae0a8f
+-- generated: fe6afd5d0390
 NS.RegisterNamedMob("sabertron", {
     name = "Sabertron",
     subtitle = "Mechanical cat",
@@ -10352,7 +10143,6 @@ NS.RegisterNamedMob("sabertron", {
     summary = [=[
         Sabertron are mechanical tigers located in a cave in the Jeweled Coast in Stormsong Valley. They come in red, brown, green, orange, and yellow variations. They are activated when the nearby Sabertron Technician is killed, but only one can be active at a time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278087,
@@ -10394,7 +10184,7 @@ NS.RegisterNamedMob("sabertron", {
 -- === END: sabertron ===
 
 -- === ENTRY: 135745 ===
--- generated: e23fb1232ad4
+-- generated: bb3c7d3262a2
 NS.RegisterNamedMob(135745, {
     name = "Shale Crawler",
     subtitle = "Shale spider",
@@ -10408,7 +10198,6 @@ NS.RegisterNamedMob(135745, {
         { "Status", "Killable" },
     },
     summary = [=[Shale Crawlers are shale spiders located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115656,
@@ -10422,7 +10211,7 @@ NS.RegisterNamedMob(135745, {
 -- === END: 135745 ===
 
 -- === ENTRY: 139988 ===
--- generated: dcba3268b350
+-- generated: 957aebbcb659
 NS.RegisterNamedMob(139988, {
     name = "Sandfang",
     subtitle = "Eel",
@@ -10436,7 +10225,6 @@ NS.RegisterNamedMob(139988, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfang is an eel located on a coast in eastern Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278711,
@@ -10471,7 +10259,7 @@ NS.RegisterNamedMob(139988, {
 -- === END: 139988 ===
 
 -- === ENTRY: 141832 ===
--- generated: 406d1becd984
+-- generated: 1c34b2f9b3e9
 NS.RegisterNamedMob(141832, {
     name = "Rottail",
     subtitle = "Saurolisk",
@@ -10485,7 +10273,6 @@ NS.RegisterNamedMob(141832, {
         { "Status", "Killable" },
     },
     summary = [=[Rottail is a saurolisk located in Scalespine Hill in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256362,
@@ -10515,7 +10302,7 @@ NS.RegisterNamedMob(141832, {
 -- === END: 141832 ===
 
 -- === ENTRY: 131404 ===
--- generated: 054e8d0873fc
+-- generated: a301b7a315f4
 NS.RegisterNamedMob(131404, {
     name = "Foreman Scripps",
     subtitle = "Human · House Stormsong",
@@ -10533,7 +10320,6 @@ NS.RegisterNamedMob(131404, {
     summary = [=[
         Foreman Scripps is a human located at Highland Pass in Stormsong Valley. He is initially passive and overseeing the blockade until the Stormsong loyalist are shooed away during Border Issues. After that, he can be found as a rare mob near Scripps Lumber Co., which he is presumably head of.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278720,
@@ -10600,7 +10386,7 @@ NS.RegisterNamedMob(142528, {
 -- === END: 142528 ===
 
 -- === ENTRY: 134519 ===
--- generated: 54c5363b55e7
+-- generated: 251859603c5a
 NS.RegisterNamedMob(134519, {
     name = "Royal Guard (Stormsong Valley)",
     subtitle = "Bee",
@@ -10614,7 +10400,6 @@ NS.RegisterNamedMob(134519, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Guards are bees located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267550,
@@ -10649,7 +10434,7 @@ NS.RegisterNamedMob(134519, {
 -- === END: 134519 ===
 
 -- === ENTRY: 145386 ===
--- generated: f04cc78f987f
+-- generated: 983d43322b22
 NS.RegisterNamedMob(145386, {
     name = "Soulbinder Sej'tetha",
     subtitle = "Naga · Darktide",
@@ -10664,7 +10449,6 @@ NS.RegisterNamedMob(145386, {
         { "Status", "Killable" },
     },
     summary = [=[Soulbinder Sej'tetha is a naga located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277822,
@@ -10700,7 +10484,7 @@ NS.RegisterNamedMob(145386, {
 -- === END: 145386 ===
 
 -- === ENTRY: 129302 ===
--- generated: ce675099bd8c
+-- generated: a52fae070e97
 NS.RegisterNamedMob(129302, {
     name = "Scarred Fathomjaw",
     subtitle = "Threshadon",
@@ -10715,7 +10499,6 @@ NS.RegisterNamedMob(129302, {
         { "Status", "Killable" },
     },
     summary = [=[Scarred Fathomjaws are threshadons located in Zuldazar and Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270595,
@@ -10754,7 +10537,7 @@ NS.RegisterNamedMob(142540, {
 -- === END: 142540 ===
 
 -- === ENTRY: 140811 ===
--- generated: 9422c7edbbf4
+-- generated: 986fa85adef0
 NS.RegisterNamedMob(140811, {
     name = "Shadowscale Spawnling",
     subtitle = "Eel",
@@ -10768,7 +10551,6 @@ NS.RegisterNamedMob(140811, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowscale Spawnlings are eels found near Shockjaw at the Jeweled Coast in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161640,
@@ -10782,7 +10564,7 @@ NS.RegisterNamedMob(140811, {
 -- === END: 140811 ===
 
 -- === ENTRY: 129972 ===
--- generated: 84e6da09eaa1
+-- generated: b9067e80aec1
 NS.RegisterNamedMob(129972, {
     name = "Shoalbreach Lance",
     subtitle = "Ballista · Zeth'jir",
@@ -10798,7 +10580,6 @@ NS.RegisterNamedMob(129972, {
         { "Status", "Killable" },
     },
     summary = [=[Shoalbreach Lances are naga-operated ballistae located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276252,
@@ -10848,7 +10629,7 @@ NS.RegisterNamedMob(129972, {
 -- === END: 129972 ===
 
 -- === ENTRY: 137911 ===
--- generated: 47ed5dfc1f0a
+-- generated: b104b188d4e8
 NS.RegisterNamedMob(137911, {
     name = "Shredder Pilot",
     subtitle = "Goblin",
@@ -10863,7 +10644,6 @@ NS.RegisterNamedMob(137911, {
         { "Status", "Killable" },
     },
     summary = [=[Shredder Pilots are goblins located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190190,
@@ -10886,7 +10666,7 @@ NS.RegisterNamedMob(137911, {
 -- === END: 137911 ===
 
 -- === ENTRY: 132160 ===
--- generated: 29b9b8a7e2d1
+-- generated: efbc1d99e1cf
 NS.RegisterNamedMob(132160, {
     name = "Vinemaster Smagh",
     subtitle = "Quilboar · Briarback tribe",
@@ -10901,7 +10681,6 @@ NS.RegisterNamedMob(132160, {
         { "Status", "Killable" },
     },
     summary = [=[Vinemaster Smagh is a quilboar located in the Collapsed Fields in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270959,
@@ -10934,7 +10713,7 @@ NS.RegisterNamedMob(132160, {
 -- === END: 132160 ===
 
 -- === ENTRY: 141599 ===
--- generated: 2fd1fdff6054
+-- generated: fbcf38d664be
 NS.RegisterNamedMob(141599, {
     name = "Sourtooth",
     subtitle = "Saurolisk",
@@ -10948,7 +10727,6 @@ NS.RegisterNamedMob(141599, {
         { "Status", "Killable" },
     },
     summary = [=[Sourtooth is a saurolisk located in a cave in Scalespine Hill in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256362,
@@ -10978,7 +10756,7 @@ NS.RegisterNamedMob(141599, {
 -- === END: 141599 ===
 
 -- === ENTRY: 130079 ===
--- generated: cce797f84f80
+-- generated: 7630af7437e5
 NS.RegisterNamedMob(130079, {
     name = "Wagga Snarltusk",
     subtitle = "Quilboar · Briarback tribe",
@@ -10993,7 +10771,6 @@ NS.RegisterNamedMob(130079, {
         { "Status", "Killable" },
     },
     summary = [=[Wagga Snarltusk is a quilboar located in Thornheart in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270453,
@@ -11031,7 +10808,7 @@ NS.RegisterNamedMob(130079, {
 -- === END: 130079 ===
 
 -- === ENTRY: 141877 ===
--- generated: ca3cdc13f24f
+-- generated: a1ad26e6519e
 NS.RegisterNamedMob(141877, {
     name = "Shallows Seagull",
     subtitle = "Seagull",
@@ -11047,7 +10824,6 @@ NS.RegisterNamedMob(141877, {
     summary = [=[
         Shallows Seagulls are seagulls located around Thresher's Wharf and Shimmering Shallows in Stormsong Valley. Sometimes, they attack Shallows Softshells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258822,
@@ -11061,7 +10837,7 @@ NS.RegisterNamedMob(141877, {
 -- === END: 141877 ===
 
 -- === ENTRY: 140808 ===
--- generated: 2983efd82635
+-- generated: b422d8e4fa10
 NS.RegisterNamedMob(140808, {
     name = "Shockjaw",
     subtitle = "Eel",
@@ -11075,7 +10851,6 @@ NS.RegisterNamedMob(140808, {
         { "Status", "Killable" },
     },
     summary = [=[Shockjaw is an eel located in the Jeweled Coast in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161673,
@@ -11122,7 +10897,7 @@ NS.RegisterNamedMob(142170, {
 -- === END: 142170 ===
 
 -- === ENTRY: 141088 ===
--- generated: 043d1fe522cb
+-- generated: d1c18f0e581e
 NS.RegisterNamedMob(141088, {
     name = "Squall",
     subtitle = "Air elemental",
@@ -11138,7 +10913,6 @@ NS.RegisterNamedMob(141088, {
     summary = [=[
         Squall is an air elemental located at Twin Rivers in Stormsong Valley. It is, along with a pack of Unbound Stormsurges, tormenting the local Mill Workers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187144,
@@ -11178,7 +10952,7 @@ NS.RegisterNamedMob(141088, {
 -- === END: 141088 ===
 
 -- === ENTRY: 138044 ===
--- generated: 73fc43e79dd1
+-- generated: 63f79d9872f4
 NS.RegisterNamedMob(138044, {
     name = "Chief Mate Katie Six-Toes",
     subtitle = "Human · Irontide Raiders",
@@ -11193,7 +10967,6 @@ NS.RegisterNamedMob(138044, {
         { "Status", "Killable" },
     },
     summary = [=[Chief Mate Katie Six-Toes is a human located in Briny Flats in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274377,
@@ -11226,7 +10999,7 @@ NS.RegisterNamedMob(138044, {
 -- === END: 138044 ===
 
 -- === ENTRY: 138938 ===
--- generated: 6f43a1074cd3
+-- generated: 9ed6f5a2cdde
 NS.RegisterNamedMob(138938, {
     name = "Seabreaker Skoloth",
     subtitle = "Sea giant",
@@ -11240,7 +11013,6 @@ NS.RegisterNamedMob(138938, {
         { "Status", "Killable" },
     },
     summary = [=[Seabreaker Skoloth is a sea giant located at the Jeweled Coast in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185870,
@@ -11277,7 +11049,7 @@ NS.RegisterNamedMob(138938, {
 -- === END: 138938 ===
 
 -- === ENTRY: 141988 ===
--- generated: 919e4c3446c0
+-- generated: 3013f27d7831
 NS.RegisterNamedMob(141988, {
     name = "Skittering Cliffwalker",
     subtitle = "Spider",
@@ -11291,7 +11063,6 @@ NS.RegisterNamedMob(141988, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Cliffwalker are void-infused spiders located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278303,
@@ -11305,7 +11076,7 @@ NS.RegisterNamedMob(141988, {
 -- === END: 141988 ===
 
 -- === ENTRY: 141872 ===
--- generated: f4fad27a4ea5
+-- generated: 6fbea9b39f30
 NS.RegisterNamedMob(141872, {
     name = "Shallows Softshell",
     subtitle = "Crab",
@@ -11319,7 +11090,6 @@ NS.RegisterNamedMob(141872, {
         { "Status", "Killable" },
     },
     summary = [=[Shallows Softshells are crabs located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267793,
@@ -11333,7 +11103,7 @@ NS.RegisterNamedMob(141872, {
 -- === END: 141872 ===
 
 -- === ENTRY: 130531 ===
--- generated: 1539698a1da7
+-- generated: 38b1bd44c332
 NS.RegisterNamedMob(130531, {
     name = "Shipwright Turncoat",
     subtitle = "Human · House Stormsong",
@@ -11348,7 +11118,6 @@ NS.RegisterNamedMob(130531, {
         { "Status", "Killable" },
     },
     summary = [=[Shipwright Turncoats are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275528,
@@ -11407,7 +11176,7 @@ NS.RegisterNamedMob(142194, {
 -- === END: 142194 ===
 
 -- === ENTRY: 139319 ===
--- generated: 721878a6cf48
+-- generated: f2a469d59dac
 NS.RegisterNamedMob(139319, {
     name = "Slickspill",
     subtitle = "Elemental",
@@ -11422,7 +11191,6 @@ NS.RegisterNamedMob(139319, {
         { "Status", "Killable" },
     },
     summary = [=[Slickspill is a corrupted oil elemental located on the Jeweled Coast in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279032,
@@ -11460,7 +11228,7 @@ NS.RegisterNamedMob(139319, {
 -- === END: 139319 ===
 
 -- === ENTRY: 134377 ===
--- generated: 7cf2173d7d4b
+-- generated: 82bc3752e153
 NS.RegisterNamedMob(134377, {
     name = "Slickbeak Osprey",
     subtitle = "Hawk",
@@ -11474,7 +11242,6 @@ NS.RegisterNamedMob(134377, {
         { "Status", "Killable" },
     },
     summary = [=[Slickbeak Ospreys are hawks found in eastern Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256499,
@@ -11493,7 +11260,7 @@ NS.RegisterNamedMob(134377, {
 -- === END: 134377 ===
 
 -- === ENTRY: 142579 ===
--- generated: 47a6db52485e
+-- generated: 87a6a07cc16b
 NS.RegisterNamedMob(142579, {
     name = "Spikeshell Scuttler",
     subtitle = "Deepsea crab",
@@ -11508,7 +11275,6 @@ NS.RegisterNamedMob(142579, {
         { "Status", "Killable" },
     },
     summary = [=[Spikeshell Scuttlers are deepsea crabs found in Stormsong Valley and Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -11522,7 +11288,7 @@ NS.RegisterNamedMob(142579, {
 -- === END: 142579 ===
 
 -- === ENTRY: 137944 ===
--- generated: 0fdd8a2d6103
+-- generated: 51c3a2985eb5
 NS.RegisterNamedMob(137944, {
     name = "Spiny Shallow Eel",
     subtitle = "Eel",
@@ -11538,7 +11304,6 @@ NS.RegisterNamedMob(137944, {
     summary = [=[
         Spiny Shallow Eels are eels found attacking Gurtuk Hardshell at the Jeweled Coast in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259218,
@@ -11552,7 +11317,7 @@ NS.RegisterNamedMob(137944, {
 -- === END: 137944 ===
 
 -- === ENTRY: 130010 ===
--- generated: 47f8e30d554a
+-- generated: 415741f10a5a
 NS.RegisterNamedMob(130010, {
     name = "Stormsong Cavalier",
     subtitle = "Human · House Stormsong",
@@ -11567,7 +11332,6 @@ NS.RegisterNamedMob(130010, {
         { "Status", "Killable" },
     },
     summary = [=[Stormsong Cavaliers are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -11601,7 +11365,7 @@ NS.RegisterNamedMob(130010, {
 -- === END: 130010 ===
 
 -- === ENTRY: 137893 ===
--- generated: 7e8b67d7714b
+-- generated: 62cc9d311545
 NS.RegisterNamedMob(137893, {
     name = "Storm's Wake Footman",
     subtitle = "Human · Storm's Wake",
@@ -11617,7 +11381,6 @@ NS.RegisterNamedMob(137893, {
         { "Status", "Killable" },
     },
     summary = [=[Storm's Wake Footmen are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271083,
@@ -11656,7 +11419,7 @@ NS.RegisterNamedMob(137893, {
 -- === END: 137893 ===
 
 -- === ENTRY: 130008 ===
--- generated: b803ffb9f08d
+-- generated: 9bf63c41c160
 NS.RegisterNamedMob(130008, {
     name = "Stormsong Marshal",
     subtitle = "Human · House Stormsong",
@@ -11672,7 +11435,6 @@ NS.RegisterNamedMob(130008, {
         { "Status", "Killable" },
     },
     summary = [=[Stormsong Marshals are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271272,
@@ -11719,7 +11481,7 @@ NS.RegisterNamedMob(130008, {
 -- === END: 130008 ===
 
 -- === ENTRY: 137056 ===
--- generated: dedad0f639dd
+-- generated: 4e02460dfe9d
 NS.RegisterNamedMob(137056, {
     name = "Mortas Steelfist",
     subtitle = "Goblin · Venture Company",
@@ -11734,7 +11496,6 @@ NS.RegisterNamedMob(137056, {
         { "Status", "Killable" },
     },
     summary = [=[Mortas Steelfist is a goblin located at the Jeweled Coast in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -11752,7 +11513,7 @@ NS.RegisterNamedMob(137056, {
 -- === END: 137056 ===
 
 -- === ENTRY: 140998 ===
--- generated: 67a7efbb996e
+-- generated: 644fab4aa154
 NS.RegisterNamedMob(140998, {
     name = "Gehde Stouteye",
     subtitle = "Orc",
@@ -11766,7 +11527,6 @@ NS.RegisterNamedMob(140998, {
         { "Status", "Killable" },
     },
     summary = [=[Gehde Stouteye is an orc located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276213,
@@ -11784,7 +11544,7 @@ NS.RegisterNamedMob(140998, {
 -- === END: 140998 ===
 
 -- === ENTRY: 137894 ===
--- generated: 42e26400232d
+-- generated: 1a51a68e65b6
 NS.RegisterNamedMob(137894, {
     name = "Storm's Wake Tidesage",
     subtitle = "Human · Storm's Wake, Tidesages",
@@ -11798,7 +11558,6 @@ NS.RegisterNamedMob(137894, {
         { "Location", "Stormsong Valley" },
     },
     summary = [=[Storm's Wake Tidesages are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Water Bolt",
@@ -11881,7 +11640,7 @@ NS.RegisterNamedMob(138158, {
 -- === END: 138158 ===
 
 -- === ENTRY: 135944 ===
--- generated: 109aac6b113c
+-- generated: fd588df2285d
 NS.RegisterNamedMob(135944, {
     name = "Stormcap Warrior",
     subtitle = "Fungarian",
@@ -11897,7 +11656,6 @@ NS.RegisterNamedMob(135944, {
     summary = [=[
         Stormcap Warriors are fungarians located at the Amber Waves in Stormsong Valley. They are initially disguised as Strange Mushroom Rings, surrounding a Lichen-Covered Chest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269900,
@@ -11911,7 +11669,7 @@ NS.RegisterNamedMob(135944, {
 -- === END: 135944 ===
 
 -- === ENTRY: 140776 ===
--- generated: 7efe8dbb06a2
+-- generated: 679abad0d93f
 NS.RegisterNamedMob(140776, {
     name = "Crikzul Steeltask",
     subtitle = "Orc",
@@ -11927,7 +11685,6 @@ NS.RegisterNamedMob(140776, {
     summary = [=[
         Crikzul Steeltask is an orc located in Warfang Hold in Stormsong Valley during Eye for an Eye (Stormsong Valley). He can be seen hammering on an anvil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15572,
@@ -11943,7 +11700,7 @@ NS.RegisterNamedMob(140776, {
 -- === END: 140776 ===
 
 -- === ENTRY: 139571 ===
--- generated: ff1f6686aa85
+-- generated: b1c7962fba7a
 NS.RegisterNamedMob(139571, {
     name = "Stormfused Strikesmith",
     subtitle = "Harvest golem",
@@ -11957,7 +11714,6 @@ NS.RegisterNamedMob(139571, {
         { "Status", "Killable" },
     },
     summary = [=[Stormfused Strikesmiths are harvest golems located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257879,
@@ -11995,7 +11751,7 @@ NS.RegisterNamedMob(139571, {
 -- === END: 139571 ===
 
 -- === ENTRY: 141696 ===
--- generated: d9cbe547865a
+-- generated: 1f76bec61699
 NS.RegisterNamedMob(141696, {
     name = "Stonejaw Matriarch",
     subtitle = "Saurolisk",
@@ -12009,7 +11765,6 @@ NS.RegisterNamedMob(141696, {
         { "Status", "Killable" },
     },
     summary = [=[Stonejaw Matriarchs are saurolisks located in Scalespine Hill in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256362,
@@ -12042,7 +11797,7 @@ NS.RegisterNamedMob(141696, {
 -- === END: 141696 ===
 
 -- === ENTRY: 130641 ===
--- generated: f59b57ac66cd
+-- generated: bafde969ca40
 NS.RegisterNamedMob(130641, {
     name = "Stormsong Enforcer",
     subtitle = "Human · House Stormsong",
@@ -12057,7 +11812,6 @@ NS.RegisterNamedMob(130641, {
         { "Status", "Killable" },
     },
     summary = [=[Stormsong Enforcers are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -12096,7 +11850,7 @@ NS.RegisterNamedMob(130641, {
 -- === END: 130641 ===
 
 -- === ENTRY: 141641 ===
--- generated: 2d92f508d2c4
+-- generated: 023e0eef1e87
 NS.RegisterNamedMob(141641, {
     name = "Stonejaw Saurolisk",
     subtitle = "Saurolisk",
@@ -12110,7 +11864,6 @@ NS.RegisterNamedMob(141641, {
         { "Status", "Killable" },
     },
     summary = [=[Stonejaw Saurolisks are saurolisks located in Scalespine Hill in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256350,
@@ -12138,7 +11891,7 @@ NS.RegisterNamedMob(141641, {
 -- === END: 141641 ===
 
 -- === ENTRY: 134316 ===
--- generated: cccf74b5a04d
+-- generated: 1dc34a0f0c2f
 NS.RegisterNamedMob(134316, {
     name = "Stormsong Crane",
     subtitle = "Crane",
@@ -12152,7 +11905,6 @@ NS.RegisterNamedMob(134316, {
         { "Status", "Killable" },
     },
     summary = [=[Stormsong Cranes are cranes located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -12166,7 +11918,7 @@ NS.RegisterNamedMob(134316, {
 -- === END: 134316 ===
 
 -- === ENTRY: 138259 ===
--- generated: e48660e914e2
+-- generated: 91256f25e27b
 NS.RegisterNamedMob(138259, {
     name = "Storm's Wake Invader",
     subtitle = "Human · Storm's Wake",
@@ -12181,7 +11933,6 @@ NS.RegisterNamedMob(138259, {
         { "Status", "Killable" },
     },
     summary = [=[Storm's Wake Invaders are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drowning Smash",
@@ -12251,7 +12002,7 @@ NS.RegisterNamedMob(123727, {
 -- === END: 123727 ===
 
 -- === ENTRY: 141716 ===
--- generated: b30d47fc8560
+-- generated: 18867484495b
 NS.RegisterNamedMob(141716, {
     name = "Stonejaw Youngling",
     subtitle = "Saurolisk",
@@ -12265,7 +12016,6 @@ NS.RegisterNamedMob(141716, {
         { "Status", "Killable" },
     },
     summary = [=[Stonejaw Younglings are saurolisks found at Scalespine Hill in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256350,
@@ -12281,7 +12031,7 @@ NS.RegisterNamedMob(141716, {
 -- === END: 141716 ===
 
 -- === ENTRY: 137178 ===
--- generated: 14a59bf41739
+-- generated: e0511e1500cf
 NS.RegisterNamedMob(137178, {
     name = "Tidesage Cutthroat",
     subtitle = "K'thir · Tidesages",
@@ -12296,7 +12046,6 @@ NS.RegisterNamedMob(137178, {
         { "Status", "Killable" },
     },
     summary = [=[Tidesage Cutthroats are k'thir located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Rend",
@@ -12337,7 +12086,7 @@ NS.RegisterNamedMob(137178, {
 -- === END: 137178 ===
 
 -- === ENTRY: 137179 ===
--- generated: 9fdc53f0329b
+-- generated: dc25d6e6a24f
 NS.RegisterNamedMob(137179, {
     name = "Tidesage Guardian",
     subtitle = "Human · Tidesages",
@@ -12352,7 +12101,6 @@ NS.RegisterNamedMob(137179, {
         { "Status", "Killable" },
     },
     summary = [=[Tidesage Guardians are humans located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277571,
@@ -12386,7 +12134,7 @@ NS.RegisterNamedMob(137179, {
 -- === END: 137179 ===
 
 -- === ENTRY: 137162 ===
--- generated: 45a440a24420
+-- generated: 55f529380aa1
 NS.RegisterNamedMob(137162, {
     name = "Tidesage Harbinger",
     subtitle = "K'thir · Tidesages",
@@ -12401,7 +12149,6 @@ NS.RegisterNamedMob(137162, {
         { "Status", "Killable" },
     },
     summary = [=[Tidesage Harbingers are k'thir located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277521,
@@ -12491,7 +12238,7 @@ NS.RegisterNamedMob(140711, {
 -- === END: 140711 ===
 
 -- === ENTRY: 142276 ===
--- generated: c124847852ef
+-- generated: 8e4be01e8a4b
 NS.RegisterNamedMob(142276, {
     name = "Throgg (ettin)",
     subtitle = "Ettin",
@@ -12505,7 +12252,6 @@ NS.RegisterNamedMob(142276, {
         { "Status", "Killable" },
     },
     summary = [=[Throgg is an ettin located in Muckwallow in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275882,
@@ -12584,7 +12330,7 @@ NS.RegisterNamedMob(147931, {
 -- === END: 147931 ===
 
 -- === ENTRY: 135293 ===
--- generated: c614fb2eb439
+-- generated: b45f5fa537ec
 NS.RegisterNamedMob(135293, {
     name = "Thundersnout",
     subtitle = "Boar",
@@ -12598,7 +12344,6 @@ NS.RegisterNamedMob(135293, {
         { "Status", "Killable" },
     },
     summary = [=[Thundersnout is a boar located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256089,
@@ -12635,7 +12380,7 @@ NS.RegisterNamedMob(135293, {
 -- === END: 135293 ===
 
 -- === ENTRY: 155171 ===
--- generated: 27115b92dee9
+-- generated: fe64b1507be6
 NS.RegisterNamedMob(155171, {
     name = "The Hivekiller",
     subtitle = "Wasp",
@@ -12649,7 +12394,6 @@ NS.RegisterNamedMob(155171, {
         { "Status", "Killable" },
     },
     summary = [=[The Hivekiller is a wasp located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305898,
@@ -12682,7 +12426,7 @@ NS.RegisterNamedMob(155171, {
 -- === END: 155171 ===
 
 -- === ENTRY: 131861 ===
--- generated: fcbc0241b53a
+-- generated: 77ce3ee926c3
 NS.RegisterNamedMob(131861, {
     name = "The Brue",
     subtitle = "Living honey",
@@ -12698,7 +12442,6 @@ NS.RegisterNamedMob(131861, {
     summary = [=[
         The Brue is a honey elemental ooze that appears after interacting with a Mead Barrel in the cellar of Mildenhall Meadery in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259798,
@@ -12721,7 +12464,7 @@ NS.RegisterNamedMob(131861, {
 -- === END: 131861 ===
 
 -- === ENTRY: 142857 ===
--- generated: 11921cb95d3f
+-- generated: 31bcd6f3df96
 NS.RegisterNamedMob(142857, {
     name = "Tideskipper (Kul Tiras)",
     subtitle = "Dolphin",
@@ -12736,7 +12479,6 @@ NS.RegisterNamedMob(142857, {
         { "Status", "Killable" },
     },
     summary = [=[Tideskippers are dolphins located in the Great Sea around Kul Tiras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275986,
@@ -12755,7 +12497,7 @@ NS.RegisterNamedMob(142857, {
 -- === END: 142857 ===
 
 -- === ENTRY: 130094 ===
--- generated: 1e0b41fe0e09
+-- generated: 1607c8e995ee
 NS.RegisterNamedMob(130094, {
     name = "Tidesage Seacaller",
     subtitle = "Human · Tidesages",
@@ -12773,7 +12515,6 @@ NS.RegisterNamedMob(130094, {
     summary = [=[
         Tidesage Seacallers are humans located at Port Fogtide in Stormsong Valley. They transform into k'thir. Some of them are found dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274231,
@@ -12837,7 +12578,7 @@ NS.RegisterNamedMob(130094, {
 -- === END: 130094 ===
 
 -- === ENTRY: 139980 ===
--- generated: 80c8d7f20a0b
+-- generated: 96181a7af519
 NS.RegisterNamedMob(139980, {
     name = "Taja the Tidehowler",
     subtitle = "Skeletal hound",
@@ -12853,7 +12594,6 @@ NS.RegisterNamedMob(139980, {
     summary = [=[
         Taja the Tidehowler is a skeletal hound vignette located in the Windshorn Hills in Stormsong Valley, eating the body of Sister Vaile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186302,
@@ -12886,7 +12626,7 @@ NS.RegisterNamedMob(139980, {
 -- === END: 139980 ===
 
 -- === ENTRY: 140890 ===
--- generated: 60e5907d8a63
+-- generated: 435860822e02
 NS.RegisterNamedMob(140890, {
     name = "Tahko'ki",
     subtitle = "Orc",
@@ -12900,7 +12640,6 @@ NS.RegisterNamedMob(140890, {
         { "Status", "Killable" },
     },
     summary = [=[Tahko'ki is an orc flight master located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276096,
@@ -12914,7 +12653,7 @@ NS.RegisterNamedMob(140890, {
 -- === END: 140890 ===
 
 -- === ENTRY: 136189 ===
--- generated: 3c1285d62127
+-- generated: 550ee914311a
 NS.RegisterNamedMob(136189, {
     name = "The Lichen King",
     subtitle = "Fungarian",
@@ -12930,7 +12669,6 @@ NS.RegisterNamedMob(136189, {
     summary = [=[
         The Lichen King is a fungarian located in a cave with his fungal throne in Hillcrest Pasture in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270152,
@@ -13007,7 +12745,7 @@ NS.RegisterNamedMob(140464, {
 -- === END: 140464 ===
 
 -- === ENTRY: 129981 ===
--- generated: 8619451312e1
+-- generated: 28c4d35cd720
 NS.RegisterNamedMob(129981, {
     name = "Tidebound Corsair",
     subtitle = "Skeleton",
@@ -13021,7 +12759,6 @@ NS.RegisterNamedMob(129981, {
         { "Status", "Killable" },
     },
     summary = [=[Tidebound Corsairs are skeletons located at Port Fogtide in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274061,
@@ -13053,7 +12790,7 @@ NS.RegisterNamedMob(129981, {
 -- === END: 129981 ===
 
 -- === ENTRY: 133650 ===
--- generated: 6920258bf6db
+-- generated: 84baaa5db511
 NS.RegisterNamedMob(133650, {
     name = "Tidemaw",
     subtitle = "Shark",
@@ -13067,7 +12804,6 @@ NS.RegisterNamedMob(133650, {
         { "Status", "Killable" },
     },
     summary = [=[Tidemaw is a land shark located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195378,
@@ -13085,7 +12821,7 @@ NS.RegisterNamedMob(133650, {
 -- === END: 133650 ===
 
 -- === ENTRY: 137504 ===
--- generated: 080bbb7fad9d
+-- generated: f0f45f490d5f
 NS.RegisterNamedMob(137504, {
     name = "Venture Co. Reporter",
     subtitle = "Goblin · Venture Company",
@@ -13100,7 +12836,6 @@ NS.RegisterNamedMob(137504, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Reporters are goblins located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279451,
@@ -13118,7 +12853,7 @@ NS.RegisterNamedMob(137504, {
 -- === END: 137504 ===
 
 -- === ENTRY: 138792 ===
--- generated: 71cd20081134
+-- generated: 2d1d6b18c2f5
 NS.RegisterNamedMob(138792, {
     name = "Two-Faced Tom",
     subtitle = "Ettin · Irontide Raiders",
@@ -13133,7 +12868,6 @@ NS.RegisterNamedMob(138792, {
         { "Status", "Killable" },
     },
     summary = [=[Two-Faced Tom is an ettin located in Briny Flats in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275882,
@@ -13157,7 +12891,7 @@ NS.RegisterNamedMob(138792, {
 -- === END: 138792 ===
 
 -- === ENTRY: 137620 ===
--- generated: 33d8ed1af76b
+-- generated: 8c6d3a031498
 NS.RegisterNamedMob(137620, {
     name = "Venture Co. Muscle",
     subtitle = "Venture Company",
@@ -13171,7 +12905,6 @@ NS.RegisterNamedMob(137620, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Muscles are located at the Jeweled Coast in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271567,
@@ -13198,7 +12931,7 @@ NS.RegisterNamedMob(137620, {
 -- === END: 137620 ===
 
 -- === ENTRY: 155172 ===
--- generated: 4b53ab01c35f
+-- generated: 4a2fe5e6bd97
 NS.RegisterNamedMob(155172, {
     name = "Trapdoor Bee Hunter",
     subtitle = "Spider",
@@ -13214,7 +12947,6 @@ NS.RegisterNamedMob(155172, {
     summary = [=[
         Trapdoor Bee Hunter is a spider that can appear in various areas of Stormsong Valley as part of the Lush Flower Bed event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306280,
@@ -13243,7 +12975,7 @@ NS.RegisterNamedMob(155172, {
 -- === END: 155172 ===
 
 -- === ENTRY: 137544 ===
--- generated: f6156a51fd80
+-- generated: 6ef84cae9171
 NS.RegisterNamedMob(137544, {
     name = "Venture Co. Seawrench",
     subtitle = "Venture Company",
@@ -13259,7 +12991,6 @@ NS.RegisterNamedMob(137544, {
     summary = [=[
         Venture Co. Seawrenches are dwarves, humans, and goblins found swimming in the Jeweled Coast in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279199,
@@ -13281,7 +13012,7 @@ NS.RegisterNamedMob(137544, {
 -- === END: 137544 ===
 
 -- === ENTRY: 137505 ===
--- generated: 87fb5f753e4f
+-- generated: b8081006bf25
 NS.RegisterNamedMob(137505, {
     name = "Venture Co. Mechanic (Stormsong Valley)",
     subtitle = "Goblin · Venture Company",
@@ -13297,7 +13028,6 @@ NS.RegisterNamedMob(137505, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Mechanics are goblins located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279199,
@@ -13323,7 +13053,7 @@ NS.RegisterNamedMob(137505, {
 -- === END: 137505 ===
 
 -- === ENTRY: 137967 ===
--- generated: e10da6c59b9a
+-- generated: 5c8e339f54e9
 NS.RegisterNamedMob(137967, {
     name = "Tunnel Stalker",
     subtitle = "Spider",
@@ -13337,7 +13067,6 @@ NS.RegisterNamedMob(137967, {
         { "Status", "Killable" },
     },
     summary = [=[Tunnel Stalkers are spiders attacking Mine Technicians in Saltstone Mine in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -13355,7 +13084,7 @@ NS.RegisterNamedMob(137967, {
 -- === END: 137967 ===
 
 -- === ENTRY: 137188 ===
--- generated: 4da0464ba245
+-- generated: ec88d19209db
 NS.RegisterNamedMob(137188, {
     name = "Twisted Current",
     subtitle = "Mercury elemental",
@@ -13369,7 +13098,6 @@ NS.RegisterNamedMob(137188, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Currents are mercury elementals located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274231,
@@ -13391,7 +13119,7 @@ NS.RegisterNamedMob(137188, {
 -- === END: 137188 ===
 
 -- === ENTRY: 137576 ===
--- generated: e2da96010b79
+-- generated: 0ab6c17c28d4
 NS.RegisterNamedMob(137576, {
     name = "Venture Co. Conscripts",
     subtitle = "Gilgoblin · Venture Company",
@@ -13406,7 +13134,6 @@ NS.RegisterNamedMob(137576, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Conscripts are gilgoblins swimming in the Jeweled Coast in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261866,
@@ -13460,7 +13187,7 @@ NS.RegisterNamedMob(142172, {
 -- === END: 142172 ===
 
 -- === ENTRY: 137065 ===
--- generated: 4024852ab5fa
+-- generated: e3ab28fc679b
 NS.RegisterNamedMob(137065, {
     name = "Venture Co. Oiler",
     subtitle = "Hobgoblin · Venture Company",
@@ -13475,7 +13202,6 @@ NS.RegisterNamedMob(137065, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Oilers are hobgoblins located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269206,
@@ -13501,7 +13227,7 @@ NS.RegisterNamedMob(137065, {
 -- === END: 137065 ===
 
 -- === ENTRY: 135415 ===
--- generated: a9b0eccaf250
+-- generated: 652a4fabd133
 NS.RegisterNamedMob(135415, {
     name = "Umbral Hulk",
     subtitle = "N'raqi",
@@ -13516,7 +13242,6 @@ NS.RegisterNamedMob(135415, {
         { "Status", "Killable" },
     },
     summary = [=[Umbral Hulks are n'raqi located in Sagehold in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262739,
@@ -13544,7 +13269,7 @@ NS.RegisterNamedMob(135415, {
 -- === END: 135415 ===
 
 -- === ENTRY: venture_co_firestarter ===
--- generated: 2cc14aa84305
+-- generated: 3d39980c70fe
 NS.RegisterNamedMob("venture_co_firestarter", {
     name = "Venture Co. Firestarter",
     subtitle = "Venture Company",
@@ -13559,7 +13284,6 @@ NS.RegisterNamedMob("venture_co_firestarter", {
     summary = [=[
         Venture Co. Firestarters are Dark Iron dwarves, jungle trolls, goblins, ogres, and gnolls located in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270188,
@@ -13607,7 +13331,7 @@ NS.RegisterNamedMob("venture_co_firestarter", {
 -- === END: venture_co_firestarter ===
 
 -- === ENTRY: 135418 ===
--- generated: 7c406a9bc23c
+-- generated: b4181b81f1c9
 NS.RegisterNamedMob(135418, {
     name = "Veiled Cutthroat",
     subtitle = "K'thir",
@@ -13622,7 +13346,6 @@ NS.RegisterNamedMob(135418, {
         { "Status", "Killable" },
     },
     summary = [=[Veiled Cutthroats are located in Sagehold in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274061,
@@ -13674,7 +13397,7 @@ NS.RegisterNamedMob(135418, {
 -- === END: 135418 ===
 
 -- === ENTRY: 142576 ===
--- generated: 1ea4021d454a
+-- generated: d4416c8562a6
 NS.RegisterNamedMob(142576, {
     name = "Unbound Deluge",
     subtitle = "Water elemental",
@@ -13688,7 +13411,6 @@ NS.RegisterNamedMob(142576, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Deluges are water elementals located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271287,
@@ -13766,7 +13488,7 @@ NS.RegisterNamedMob(141586, {
 -- === END: 141586 ===
 
 -- === ENTRY: 141123 ===
--- generated: 2b582d3da42e
+-- generated: fc4242b413f4
 NS.RegisterNamedMob(141123, {
     name = "Unbound Stormsurge",
     subtitle = "Unbound water elemental",
@@ -13782,7 +13504,6 @@ NS.RegisterNamedMob(141123, {
     summary = [=[
         Unbound Stormsurges are unbound water elementals in Twin Rivers in Stormsong Valley. They, along with the Squall, are tormenting the local Mill Workers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271287,
@@ -13796,7 +13517,7 @@ NS.RegisterNamedMob(141123, {
 -- === END: 141123 ===
 
 -- === ENTRY: 133792 ===
--- generated: 97faef7ebf59
+-- generated: 0c57e16edf59
 NS.RegisterNamedMob(133792, {
     name = "Writhing Horror (Stormsong Valley)",
     subtitle = "Tentacle",
@@ -13812,7 +13533,6 @@ NS.RegisterNamedMob(133792, {
     summary = [=[
         Writhing Horrors are tentacles located in Thresher's Wharf in Stormsong Valley during Deadliest Cache: Gun Fishin'.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262903,
@@ -13830,7 +13550,7 @@ NS.RegisterNamedMob(133792, {
 -- === END: 133792 ===
 
 -- === ENTRY: 142088 ===
--- generated: 573e62f21305
+-- generated: 995419dcd95a
 NS.RegisterNamedMob(142088, {
     name = "Whirlwing",
     subtitle = "Gryphon",
@@ -13846,7 +13566,6 @@ NS.RegisterNamedMob(142088, {
     summary = [=[
         Whirlwing is a large gray gryphon found flying in the sky at the southern end of the Clearcut in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278400,
@@ -13881,7 +13600,7 @@ NS.RegisterNamedMob(142088, {
 -- === END: 142088 ===
 
 -- === ENTRY: 139796 ===
--- generated: 9738bb35aeb7
+-- generated: 327d86fbaf80
 NS.RegisterNamedMob(139796, {
     name = "Wayward Goat",
     subtitle = "Goat",
@@ -13895,7 +13614,6 @@ NS.RegisterNamedMob(139796, {
         { "Status", "Killable" },
     },
     summary = [=[Wayward Goats are goats located on Tidebreak Summit in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256222,
@@ -13914,7 +13632,7 @@ NS.RegisterNamedMob(139796, {
 -- === END: 139796 ===
 
 -- === ENTRY: 142198 ===
--- generated: a71c6c577914
+-- generated: 58eb1b132af5
 NS.RegisterNamedMob(142198, {
     name = "Void-Touched Fox",
     subtitle = "Fox",
@@ -13928,7 +13646,6 @@ NS.RegisterNamedMob(142198, {
         { "Status", "Killable" },
     },
     summary = [=[Void-Touched Foxes are foxes located in Tidebreak Foothills in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75529,
@@ -13947,7 +13664,7 @@ NS.RegisterNamedMob(142198, {
 -- === END: 142198 ===
 
 -- === ENTRY: 137126 ===
--- generated: 2fd40e9522a9
+-- generated: 68760c4ebd2c
 NS.RegisterNamedMob(137126, {
     name = "Volatile Rat",
     subtitle = "Rat",
@@ -13962,7 +13679,6 @@ NS.RegisterNamedMob(137126, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Rats are rats located in Millstone Hamlet in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273391,
@@ -13980,7 +13696,7 @@ NS.RegisterNamedMob(137126, {
 -- === END: 137126 ===
 
 -- === ENTRY: 142996 ===
--- generated: 139c1fdb0393
+-- generated: 2e79333071ea
 NS.RegisterNamedMob(142996, {
     name = "Violent Expurgation",
     subtitle = "Haunt",
@@ -13996,7 +13712,6 @@ NS.RegisterNamedMob(142996, {
     summary = [=[
         The Violent Expurgation is a void-infused haunt that emerges after interacting with the Purifying Effigy in the Forgotten Coast in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279244,
@@ -14024,7 +13739,7 @@ NS.RegisterNamedMob(142996, {
 -- === END: 142996 ===
 
 -- === ENTRY: 140493 ===
--- generated: b63f9f5b5ea0
+-- generated: 93d01ee50720
 NS.RegisterNamedMob(140493, {
     name = "Veteran Commando",
     subtitle = "Orc",
@@ -14038,7 +13753,6 @@ NS.RegisterNamedMob(140493, {
         { "Status", "Killable" },
     },
     summary = [=[Veteran Commandos are orcs located in Brennadam Square in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260779,
@@ -14066,7 +13780,7 @@ NS.RegisterNamedMob(140493, {
 -- === END: 140493 ===
 
 -- === ENTRY: 136149 ===
--- generated: 5c7fb8a49da6
+-- generated: c05c0b11d256
 NS.RegisterNamedMob(136149, {
     name = "Wetshell Matriarch",
     subtitle = "Dragon turtle",
@@ -14080,7 +13794,6 @@ NS.RegisterNamedMob(136149, {
         { "Status", "Killable" },
     },
     summary = [=[Wetshell Matriarchs are dragon turtles located in Briny Flats in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271295,
@@ -14166,7 +13879,7 @@ NS.RegisterNamedMob(134136, {
 -- === END: 134136 ===
 
 -- === ENTRY: 131163 ===
--- generated: 9c143f65906f
+-- generated: 820f0ac38a83
 NS.RegisterNamedMob(131163, {
     name = "Initiate Wright",
     subtitle = "Human",
@@ -14180,7 +13893,6 @@ NS.RegisterNamedMob(131163, {
         { "Status", "Killable" },
     },
     summary = [=[Initiate Wright is a human located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271276,
@@ -14210,7 +13922,7 @@ NS.RegisterNamedMob(131163, {
 -- === END: 131163 ===
 
 -- === ENTRY: 143017 ===
--- generated: 5ecf1ac4c25b
+-- generated: 39ef0cd82bfe
 NS.RegisterNamedMob(143017, {
     name = "Voidborne Ascendant",
     subtitle = "N'raqi",
@@ -14224,7 +13936,6 @@ NS.RegisterNamedMob(143017, {
         { "Status", "Killable" },
     },
     summary = [=[Voidborne Ascendant is a n'raqi located at the Fonts of Cleansing in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279278,
@@ -14254,7 +13965,7 @@ NS.RegisterNamedMob(143017, {
 -- === END: 143017 ===
 
 -- === ENTRY: 142403 ===
--- generated: f272367cc939
+-- generated: cabc77070b19
 NS.RegisterNamedMob(142403, {
     name = "Wild Hog",
     subtitle = "Pig",
@@ -14268,7 +13979,6 @@ NS.RegisterNamedMob(142403, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Hogs are pigs located in Millstone Hamlet in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258203,
@@ -14284,7 +13994,7 @@ NS.RegisterNamedMob(142403, {
 -- === END: 142403 ===
 
 -- === ENTRY: 138615 ===
--- generated: 5a331149e926
+-- generated: fdd1979ede29
 NS.RegisterNamedMob(138615, {
     name = "Zeryna Wrin",
     subtitle = "Blood elf",
@@ -14298,7 +14008,6 @@ NS.RegisterNamedMob(138615, {
         { "Status", "Killable" },
     },
     summary = [=[Zeryna Wrin is a blood elf located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270543,
@@ -14341,7 +14050,7 @@ NS.RegisterNamedMob(129978, {
 -- === END: 129978 ===
 
 -- === ENTRY: 129803 ===
--- generated: b7d3be6b282c
+-- generated: 55613060c24b
 NS.RegisterNamedMob(129803, {
     name = "Whiplash (Stormsong Valley)",
     subtitle = "Lasher",
@@ -14355,7 +14064,6 @@ NS.RegisterNamedMob(129803, {
         { "Status", "Killable" },
     },
     summary = [=[Whiplash is a lasher located in a cave in Burton Farmstead in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278052,
@@ -14415,7 +14123,7 @@ NS.RegisterNamedMob(131951, {
 -- === END: 131951 ===
 
 -- === ENTRY: 138852 ===
--- generated: 3117b41feb58
+-- generated: e158e569a6d3
 NS.RegisterNamedMob(138852, {
     name = "Virulent Tideblood",
     subtitle = "Ooze",
@@ -14431,7 +14139,6 @@ NS.RegisterNamedMob(138852, {
     summary = [=[
         Virulent Tidebloods are oozes summoned by Wavespeaker Reid at the Wavespeaker's Sanctum in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166463,
@@ -14454,7 +14161,7 @@ NS.RegisterNamedMob(138852, {
 -- === END: 138852 ===
 
 -- === ENTRY: 135405 ===
--- generated: 4478d0ea2fae
+-- generated: 6f5fdeab4d97
 NS.RegisterNamedMob(135405, {
     name = "Zeth'jir Brute",
     subtitle = "Naga brute · Zeth'jir",
@@ -14469,7 +14176,6 @@ NS.RegisterNamedMob(135405, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Brutes are naga brutes located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217238,
@@ -14490,7 +14196,7 @@ NS.RegisterNamedMob(135405, {
 -- === END: 135405 ===
 
 -- === ENTRY: zethjir_scaleguard ===
--- generated: 9901f225ca03
+-- generated: 2916828d70e6
 NS.RegisterNamedMob("zethjir_scaleguard", {
     name = "Zeth'jir Scaleguard",
     subtitle = "Naga · Zeth'jir",
@@ -14505,7 +14211,6 @@ NS.RegisterNamedMob("zethjir_scaleguard", {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Scaleguards are naga located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -14543,7 +14248,7 @@ NS.RegisterNamedMob("zethjir_scaleguard", {
 -- === END: zethjir_scaleguard ===
 
 -- === ENTRY: 139124 ===
--- generated: 59c40ca3b013
+-- generated: d66daf7cdd9e
 NS.RegisterNamedMob(139124, {
     name = "Zeth'jir Seashaper",
     subtitle = "Naga · Zeth'jir",
@@ -14558,7 +14263,6 @@ NS.RegisterNamedMob(139124, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Seashapers are naga located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273276,
@@ -14586,7 +14290,7 @@ NS.RegisterNamedMob(139124, {
 -- === END: 139124 ===
 
 -- === ENTRY: zethjir_enthraller ===
--- generated: 2760df7a6769
+-- generated: 4b9a70efe352
 NS.RegisterNamedMob("zethjir_enthraller", {
     name = "Zeth'jir Enthraller",
     subtitle = "Naga · Zeth'jir",
@@ -14601,7 +14305,6 @@ NS.RegisterNamedMob("zethjir_enthraller", {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Enthrallers are naga located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276166,
@@ -14659,7 +14362,7 @@ NS.RegisterNamedMob("zethjir_enthraller", {
 -- === END: zethjir_enthraller ===
 
 -- === ENTRY: 155059 ===
--- generated: 2d4971d43145
+-- generated: 907a19c331ae
 NS.RegisterNamedMob(155059, {
     name = "Yorag the Jelly Feaster",
     subtitle = "Wendigo",
@@ -14675,7 +14378,6 @@ NS.RegisterNamedMob(155059, {
     summary = [=[
         Yorag the Jelly Feaster is a wendigo who appears as part of the Honeyback Harvester event in Stormsong Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306459,
@@ -14703,7 +14405,7 @@ NS.RegisterNamedMob(155059, {
 -- === END: 155059 ===
 
 -- === ENTRY: 135402 ===
--- generated: 578ac4b82e67
+-- generated: 90c0ba5c8da1
 NS.RegisterNamedMob(135402, {
     name = "Zeth'jir Enchantress",
     subtitle = "Naga · Zeth'jir",
@@ -14718,7 +14420,6 @@ NS.RegisterNamedMob(135402, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Enchantresses are naga located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259329,
@@ -14772,7 +14473,7 @@ NS.RegisterNamedMob(135402, {
 -- === END: 135402 ===
 
 -- === ENTRY: 130824 ===
--- generated: d1e2875ce446
+-- generated: 93bd0ed0fb7d
 NS.RegisterNamedMob(130824, {
     name = "Zeth'jir Seacaller",
     subtitle = "Naga · Zeth'jir",
@@ -14788,7 +14489,6 @@ NS.RegisterNamedMob(130824, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Seacallers are naga located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157534,
@@ -14853,7 +14553,7 @@ NS.RegisterNamedMob(130824, {
 -- === END: 130824 ===
 
 -- === ENTRY: 141286 ===
--- generated: a3d5fd8ca6fe
+-- generated: d57d7768e45e
 NS.RegisterNamedMob(141286, {
     name = "Poacher Zane",
     subtitle = "Human",
@@ -14867,7 +14567,6 @@ NS.RegisterNamedMob(141286, {
         { "Status", "Killable" },
     },
     summary = [=[Poacher Zane is a human located in the Roaring Highland in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277482,
@@ -14920,7 +14619,7 @@ NS.RegisterNamedMob(141286, {
 -- === END: 141286 ===
 
 -- === ENTRY: 140398 ===
--- generated: cefdc00d29a9
+-- generated: 6c291643403a
 NS.RegisterNamedMob(140398, {
     name = "Zeritarj",
     subtitle = "Naga brute",
@@ -14936,7 +14635,6 @@ NS.RegisterNamedMob(140398, {
     summary = [=[
         Zeritarj is a naga brute located in the Eventide Delta in Stormsong Valley while the world quest Zeritarj (quest) is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216456,
@@ -14979,7 +14677,7 @@ NS.RegisterNamedMob(140398, {
 -- === END: 140398 ===
 
 -- === ENTRY: 142848 ===
--- generated: d530516dd9f8
+-- generated: 8c59cd16bd8b
 NS.RegisterNamedMob(142848, {
     name = "Zeth'jir Stormcaller",
     subtitle = "Naga · Zeth'jir",
@@ -14994,7 +14692,6 @@ NS.RegisterNamedMob(142848, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Stormcallers are naga located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259329,
@@ -15036,7 +14733,7 @@ NS.RegisterNamedMob(142848, {
 -- === END: 142848 ===
 
 -- === ENTRY: 139379 ===
--- generated: c5550643471d
+-- generated: 0ae2ac99f534
 NS.RegisterNamedMob(139379, {
     name = "Zeth'jir Emissary",
     subtitle = "Naga · Zeth'jir",
@@ -15051,7 +14748,6 @@ NS.RegisterNamedMob(139379, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Emissary is a naga located outside Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -15089,7 +14785,7 @@ NS.RegisterNamedMob(139379, {
 -- === END: 139379 ===
 
 -- === ENTRY: 142846 ===
--- generated: d9f522b9ed4b
+-- generated: 1d916791fe12
 NS.RegisterNamedMob(142846, {
     name = "Zeth'jir Myrmidon",
     subtitle = "Naga · Zeth'jir",
@@ -15104,7 +14800,6 @@ NS.RegisterNamedMob(142846, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Myrmidons are naga located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -15123,7 +14818,7 @@ NS.RegisterNamedMob(142846, {
 -- === END: 142846 ===
 
 -- === ENTRY: 135404 ===
--- generated: b7c67ae02030
+-- generated: eac52c8df61b
 NS.RegisterNamedMob(135404, {
     name = "Zeth'jir Shatterer",
     subtitle = "Naga · Zeth'jir",
@@ -15138,7 +14833,6 @@ NS.RegisterNamedMob(135404, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Shatterers are naga located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -15199,7 +14893,7 @@ NS.RegisterNamedMob(148874, {
 -- === END: 148874 ===
 
 -- === ENTRY: 141263 ===
--- generated: 09241da9c863
+-- generated: 33719e9e07f7
 NS.RegisterNamedMob(141263, {
     name = "Zeth'jir Attacker",
     subtitle = "Naga · Zeth'jir",
@@ -15214,7 +14908,6 @@ NS.RegisterNamedMob(141263, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Attackers are naga located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -15244,7 +14937,7 @@ NS.RegisterNamedMob(141263, {
 -- === END: 141263 ===
 
 -- === ENTRY: 135403 ===
--- generated: e66b0fe58d90
+-- generated: d7dc740922c7
 NS.RegisterNamedMob(135403, {
     name = "Zeth'jir Ambusher",
     subtitle = "Naga · Zeth'jir",
@@ -15259,7 +14952,6 @@ NS.RegisterNamedMob(135403, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Ambushers are naga located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -15296,7 +14988,7 @@ NS.RegisterNamedMob(135403, {
 -- === END: 135403 ===
 
 -- === ENTRY: 134987 ===
--- generated: fe339ff11c6d
+-- generated: a66ba6cd655b
 NS.RegisterNamedMob(134987, {
     name = "Zeth'jir Deepfighter",
     subtitle = "Deep sea murloc · Zeth'jir",
@@ -15312,7 +15004,6 @@ NS.RegisterNamedMob(134987, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Deepfighters are deep sea murlocs located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212008,
@@ -15334,7 +15025,7 @@ NS.RegisterNamedMob(134987, {
 -- === END: 134987 ===
 
 -- === ENTRY: 140163 ===
--- generated: 61ebc220887d
+-- generated: fc023ee8494f
 NS.RegisterNamedMob(140163, {
     name = "Warbringer Yenajz",
     subtitle = "C'Thrax",
@@ -15350,7 +15041,6 @@ NS.RegisterNamedMob(140163, {
     summary = [=[
         Warbringer Yenajz is a C'Thraxxi world boss located on the Precipice of Oblivion in Stormsong Valley while the world quest The Faceless Herald is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274932,
@@ -15406,7 +15096,7 @@ NS.RegisterNamedMob(140163, {
 -- === END: 140163 ===
 
 -- === ENTRY: 141985 ===
--- generated: 5d3b5901b5ca
+-- generated: e9f44f0b27ca
 NS.RegisterNamedMob(141985, {
     name = "Herald Zaxuthril",
     subtitle = "N'raqi",
@@ -15420,7 +15110,6 @@ NS.RegisterNamedMob(141985, {
         { "Status", "Killable" },
     },
     summary = [=[Herald Zaxuthril is a n'raqi located in a cave in Mariner's Strand in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277576,
@@ -15471,7 +15160,7 @@ NS.RegisterNamedMob(136418, {
 -- === END: 136418 ===
 
 -- === ENTRY: 131084 ===
--- generated: bef38d3c1b10
+-- generated: 707de7ff008d
 NS.RegisterNamedMob(131084, {
     name = "Zeth'jir Tideguard",
     subtitle = "Naga · Zeth'jir",
@@ -15486,7 +15175,6 @@ NS.RegisterNamedMob(131084, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Tideguards are naga located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -15523,7 +15211,7 @@ NS.RegisterNamedMob(131084, {
 -- === END: 131084 ===
 
 -- === ENTRY: zethjir_tidemaiden ===
--- generated: 46f53dc62c49
+-- generated: 6451e481b1e4
 NS.RegisterNamedMob("zethjir_tidemaiden", {
     name = "Zeth'jir Tidemaiden",
     subtitle = "Naga · Zeth'jir",
@@ -15538,7 +15226,6 @@ NS.RegisterNamedMob("zethjir_tidemaiden", {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Tidemaidens are naga located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -15578,7 +15265,7 @@ NS.RegisterNamedMob("zethjir_tidemaiden", {
 -- === END: zethjir_tidemaiden ===
 
 -- === ENTRY: 139147 ===
--- generated: b7d4e023e307
+-- generated: 114349c57c40
 NS.RegisterNamedMob(139147, {
     name = "Zeth'jir Waveguard",
     subtitle = "Naga · Zeth'jir",
@@ -15593,7 +15280,6 @@ NS.RegisterNamedMob(139147, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Waveguards are naga located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182330,
@@ -15616,7 +15302,7 @@ NS.RegisterNamedMob(139147, {
 -- === END: 139147 ===
 
 -- === ENTRY: 142849 ===
--- generated: 4f4d017adc53
+-- generated: ab0edb3d0705
 NS.RegisterNamedMob(142849, {
     name = "Zeth'jir Warbringer",
     subtitle = "Naga lord · Zeth'jir",
@@ -15631,7 +15317,6 @@ NS.RegisterNamedMob(142849, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Warbringers are naga lords located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266095,
@@ -15658,7 +15343,7 @@ NS.RegisterNamedMob(142849, {
 -- === END: 142849 ===
 
 -- === ENTRY: 131143 ===
--- generated: d9e2d25eb367
+-- generated: dd65846983b1
 NS.RegisterNamedMob(131143, {
     name = "Zeth'jir Tidecaller",
     subtitle = "Naga · Zeth'jir",
@@ -15673,7 +15358,6 @@ NS.RegisterNamedMob(131143, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Tidecallers are naga located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259320,
@@ -15721,7 +15405,7 @@ NS.RegisterNamedMob(131143, {
 -- === END: 131143 ===
 
 -- === ENTRY: 131778 ===
--- generated: fff9119d4cbf
+-- generated: dbaf5d5c1c96
 NS.RegisterNamedMob(131778, {
     name = "Zeth'jir Undertow",
     subtitle = "Naga brute · Zeth'jir",
@@ -15737,7 +15421,6 @@ NS.RegisterNamedMob(131778, {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Undertows are naga brutes located in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217238,
@@ -15765,7 +15448,7 @@ NS.RegisterNamedMob(131778, {
 -- === END: 131778 ===
 
 -- === ENTRY: zethjir_tidelord ===
--- generated: 6db809d01372
+-- generated: d95a7d8f28d3
 NS.RegisterNamedMob("zethjir_tidelord", {
     name = "Zeth'jir Tidelord",
     subtitle = "Naga lord · Zeth'jir",
@@ -15780,7 +15463,6 @@ NS.RegisterNamedMob("zethjir_tidelord", {
         { "Status", "Killable" },
     },
     summary = [=[Zeth'jir Tidelords are naga lords located at Fort Daelin in Stormsong Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266095,

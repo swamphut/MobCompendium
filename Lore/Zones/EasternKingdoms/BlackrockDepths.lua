@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 9035 ===
--- generated: f717f5a1656d
+-- generated: 408584de6732
 NS.RegisterNamedMob(9035, {
     name = "Anger'rel",
     subtitle = "Dark Iron clan",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(9035, {
         { "Status", "Killable" },
     },
     summary = [=[Anger'rel can be found in the Summoners' Tomb of Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Prone to Anger",
@@ -58,7 +57,7 @@ NS.RegisterNamedMob(9035, {
 -- === END: 9035 ===
 
 -- === ENTRY: 8983 ===
--- generated: c0bf030332c4
+-- generated: e5ca95f538a8
 NS.RegisterNamedMob(8983, {
     name = "Golem Lord Argelmach",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -77,7 +76,6 @@ NS.RegisterNamedMob(8983, {
 
         Argelmach stands in a private room of the Manufactory, guarded by two elite golems. If threatened, Argelmach will draw all living Manufactory technicians and golems to eliminate adventurers. Before taking him down, adventurers would probably find it advantageous to kill all mobs in the Manufactory first to lessen the difficulty of the fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15305,
@@ -149,7 +147,7 @@ NS.RegisterNamedMob(8983, {
 -- === END: 8983 ===
 
 -- === ENTRY: 8916 ===
--- generated: 09cbedb972a6
+-- generated: 18ae4aa272a4
 NS.RegisterNamedMob(8916, {
     name = "Arena Spectator",
     subtitle = "Named Creature",
@@ -163,7 +161,6 @@ NS.RegisterNamedMob(8916, {
     summary = [=[
         Arena Spectators are humans and Dark Iron dwarves found observing the Ring of the Law in Blackrock Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9128,
@@ -217,7 +214,7 @@ NS.RegisterNamedMob(8916, {
 -- === END: 8916 ===
 
 -- === ENTRY: 139272 ===
--- generated: 6b9cfca4a6c9
+-- generated: ee4a321385be
 NS.RegisterNamedMob(139272, {
     name = "Azerite Extractor (Blackrock Depths)",
     subtitle = "Extractor · Venture Company",
@@ -234,7 +231,6 @@ NS.RegisterNamedMob(139272, {
     summary = [=[
         Azerite Extractors are extractors operated by Fanatical Drillers in the Dark Iron Highway in Blackrock Depths during Blackrock Depths (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268415,
@@ -248,7 +244,7 @@ NS.RegisterNamedMob(139272, {
 -- === END: 139272 ===
 
 -- === ENTRY: 8893 ===
--- generated: 5ef869003421
+-- generated: 90341aa20685
 NS.RegisterNamedMob(8893, {
     name = "Anvilrage Soldier",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -263,7 +259,6 @@ NS.RegisterNamedMob(8893, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Soldiers are Dark Iron dwarves found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13847,
@@ -295,7 +290,7 @@ NS.RegisterNamedMob(8893, {
 -- === END: 8893 ===
 
 -- === ENTRY: 8892 ===
--- generated: 90de31dfb453
+-- generated: d635808e4346
 NS.RegisterNamedMob(8892, {
     name = "Anvilrage Footman",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -310,7 +305,6 @@ NS.RegisterNamedMob(8892, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Footmen are Dark Iron dwarves found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76583,
@@ -333,7 +327,7 @@ NS.RegisterNamedMob(8892, {
 -- === END: 8892 ===
 
 -- === ENTRY: 8891 ===
--- generated: e0f08c4e1788
+-- generated: 6ddc9717f148
 NS.RegisterNamedMob(8891, {
     name = "Anvilrage Guardsman",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -348,7 +342,6 @@ NS.RegisterNamedMob(8891, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Guardsmen are Dark Iron dwarves found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -382,7 +375,7 @@ NS.RegisterNamedMob(8891, {
 -- === END: 8891 ===
 
 -- === ENTRY: 8895 ===
--- generated: 2749c45e173f
+-- generated: 4e611c80dc31
 NS.RegisterNamedMob(8895, {
     name = "Anvilrage Officer",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -399,7 +392,6 @@ NS.RegisterNamedMob(8895, {
     summary = [=[
         Anvilrage Officers are Dark Iron dwarves found in Blackrock Depths. Some of them train Anvilrage Soldiers and Anvilrage Medics.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15547,
@@ -439,7 +431,7 @@ NS.RegisterNamedMob(8895, {
 -- === END: 8895 ===
 
 -- === ENTRY: 8898 ===
--- generated: 3bc6907dab66
+-- generated: f29f88ac04b3
 NS.RegisterNamedMob(8898, {
     name = "Anvilrage Marshal",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -456,7 +448,6 @@ NS.RegisterNamedMob(8898, {
     summary = [=[
         Anvilrage Marshals are Dark Iron dwarves found in the West Garrison and Shadowforge City in Blackrock Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8258,
@@ -486,7 +477,7 @@ NS.RegisterNamedMob(8898, {
 -- === END: 8898 ===
 
 -- === ENTRY: 9033 ===
--- generated: 44adcf060930
+-- generated: 635b252c4206
 NS.RegisterNamedMob(9033, {
     name = "General Angerforge",
     subtitle = "Dark Iron dwarf · Angerforge family, Dark Iron clan",
@@ -505,7 +496,6 @@ NS.RegisterNamedMob(9033, {
 
         His forces are also wanted annihilated by the Horde's Warlord Goretooth for the mass murder of the 109th division of the Kargath Expeditionary Force.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15572,
@@ -615,7 +605,7 @@ NS.RegisterNamedMob(9033, {
 -- === END: 9033 ===
 
 -- === ENTRY: 8903 ===
--- generated: 4622e9735f6c
+-- generated: 60a444b6283f
 NS.RegisterNamedMob(8903, {
     name = "Anvilrage Captain",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -630,7 +620,6 @@ NS.RegisterNamedMob(8903, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Captains are Dark Iron dwarves found in the Imperial Seat in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -667,7 +656,7 @@ NS.RegisterNamedMob(8903, {
 -- === END: 8903 ===
 
 -- === ENTRY: 9031 ===
--- generated: a7a33190d3c8
+-- generated: 7867a1724b1d
 NS.RegisterNamedMob(9031, {
     name = "Anub'shiah",
     subtitle = "Crypt fiend",
@@ -685,7 +674,6 @@ NS.RegisterNamedMob(9031, {
 
         Anub'shiah is a fairly standard fight that doesn't require any special tactics. Anub'shiah is a favorite of warriors due to the Carapace plate drop.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15472,
@@ -732,7 +720,7 @@ NS.RegisterNamedMob(9031, {
 -- === END: 9031 ===
 
 -- === ENTRY: 9016 ===
--- generated: 3234b1f6f245
+-- generated: a748dfadd120
 NS.RegisterNamedMob(9016, {
     name = "Bael'Gar",
     subtitle = "Molten giant",
@@ -748,7 +736,6 @@ NS.RegisterNamedMob(9016, {
     summary = [=[
         Bael'Gar is a molten giant mini-boss found in Blackrock Depths at one end of the Dark Iron Highway. Tinkee Steamboil wants Bael'gar dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23379,
@@ -789,7 +776,7 @@ NS.RegisterNamedMob(9016, {
 -- === END: 9016 ===
 
 -- === ENTRY: 8901 ===
--- generated: 5dac394929a9
+-- generated: 40ee0a70cced
 NS.RegisterNamedMob(8901, {
     name = "Anvilrage Reservist",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -806,7 +793,6 @@ NS.RegisterNamedMob(8901, {
     summary = [=[
         Anvilrage Reservists are Dark Iron dwarves found in the West Garrison and Lyceum in Blackrock Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12057,
@@ -837,7 +823,7 @@ NS.RegisterNamedMob(8901, {
 -- === END: 8901 ===
 
 -- === ENTRY: 9537 ===
--- generated: 7b99e7f6f1f1
+-- generated: 23340d21b18e
 NS.RegisterNamedMob(9537, {
     name = "Hurley Blackbreath",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -859,7 +845,6 @@ NS.RegisterNamedMob(9537, {
 
         In the , he instead scowls and knocks down a who breaks a keg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9573,
@@ -910,7 +895,7 @@ NS.RegisterNamedMob(9537, {
 -- === END: 9537 ===
 
 -- === ENTRY: 8894 ===
--- generated: 19c332f3bec1
+-- generated: f7f5b771a4e3
 NS.RegisterNamedMob(8894, {
     name = "Anvilrage Medic",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -925,7 +910,6 @@ NS.RegisterNamedMob(8894, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Medics are Dark Iron dwarves found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15586,
@@ -958,7 +942,7 @@ NS.RegisterNamedMob(8894, {
 -- === END: 8894 ===
 
 -- === ENTRY: 8889 ===
--- generated: 77c4b5e94ed0
+-- generated: 883eab831263
 NS.RegisterNamedMob(8889, {
     name = "Anvilrage Overseer",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -973,7 +957,6 @@ NS.RegisterNamedMob(8889, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Overseers are Dark Iron dwarves found in the Detention Block in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87081,
@@ -992,7 +975,7 @@ NS.RegisterNamedMob(8889, {
 -- === END: 8889 ===
 
 -- === ENTRY: 8890 ===
--- generated: 4721e9a0b498
+-- generated: a60cc2d1ecb9
 NS.RegisterNamedMob(8890, {
     name = "Anvilrage Warden",
     subtitle = "Dark Iron dwarf · Dark Iron clan, Anvilrage",
@@ -1007,7 +990,6 @@ NS.RegisterNamedMob(8890, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Wardens are Dark Iron dwarves found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -1028,7 +1010,7 @@ NS.RegisterNamedMob(8890, {
 -- === END: 8890 ===
 
 -- === ENTRY: 9541 ===
--- generated: e9d5a4a3746a
+-- generated: ae03fc7e0991
 NS.RegisterNamedMob(9541, {
     name = "Blackbreath Crony",
     subtitle = "Dark Iron dwarf",
@@ -1044,7 +1026,6 @@ NS.RegisterNamedMob(9541, {
     summary = [=[
         Blackbreath Cronys are Dark Iron dwarves that appear alongside Hurley Blackbreath in Grim Guzzler of Blackrock Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15583,
@@ -1063,7 +1044,7 @@ NS.RegisterNamedMob(9541, {
 -- === END: 9541 ===
 
 -- === ENTRY: 139689 ===
--- generated: 57c98a419e97
+-- generated: 644fab8c236c
 NS.RegisterNamedMob(139689, {
     name = "Congealed Azerite (Blackrock Depths)",
     subtitle = "Ooze",
@@ -1077,7 +1058,6 @@ NS.RegisterNamedMob(139689, {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Azerite are oozes located in Blackrock Depths during Blackrock Depths (quest).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -1124,7 +1104,7 @@ NS.RegisterNamedMob(37937, {
 -- === END: 37937 ===
 
 -- === ENTRY: 8910 ===
--- generated: 25494d739b3b
+-- generated: 657b3d291034
 NS.RegisterNamedMob(8910, {
     name = "Blazing Fireguard",
     subtitle = "Fire elemental",
@@ -1138,7 +1118,6 @@ NS.RegisterNamedMob(8910, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Fireguards are fire elementals found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15241,
@@ -1166,7 +1145,7 @@ NS.RegisterNamedMob(8910, {
 -- === END: 8910 ===
 
 -- === ENTRY: 9056 ===
--- generated: b9b878bfab58
+-- generated: 266ce22ec495
 NS.RegisterNamedMob(9056, {
     name = "Fineous Darkvire",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -1187,7 +1166,6 @@ NS.RegisterNamedMob(9056, {
 
         His daughter, Fenella Darkvire, who does not share his bad reputation, is now one of the premier architects of Queen Moira Thaurissan. Ironically, his poor reputation was not of his own doing, but his daughter's, who presented stolen plans to the Emperor in his name. In order to protect her reputation, as his was tarnished, he went along with the deception; eventually leading to his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13953,
@@ -1241,7 +1219,7 @@ NS.RegisterNamedMob(9056, {
 -- === END: 9056 ===
 
 -- === ENTRY: 16051 ===
--- generated: a8f935f43c2c
+-- generated: 5d11f31a1fba
 NS.RegisterNamedMob(16051, {
     name = "Snokh Blackspine",
     subtitle = "Quilboar",
@@ -1257,7 +1235,6 @@ NS.RegisterNamedMob(16051, {
     summary = [=[
         Snokh Blackspine is a quilboar fire mage, and is part of Theldren's team of gladiators at the Blackrock Depths arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15503,
@@ -1308,7 +1285,7 @@ NS.RegisterNamedMob(16051, {
 -- === END: 16051 ===
 
 -- === ENTRY: 8922 ===
--- generated: 11480ea8d4c3
+-- generated: fc210fce4b6c
 NS.RegisterNamedMob(8922, {
     name = "Bloodhound Mastiff",
     subtitle = "Darkhound",
@@ -1325,7 +1302,6 @@ NS.RegisterNamedMob(8922, {
     summary = [=[
         Bloodhound Mastiffs are darkhounds found in Blackrock Depths. The Dark Iron dwarves use them to sniff out stealthed intruders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7140,
@@ -1344,7 +1320,7 @@ NS.RegisterNamedMob(8922, {
 -- === END: 8922 ===
 
 -- === ENTRY: 9445 ===
--- generated: 3b79dfabb065
+-- generated: c93939aa9edf
 NS.RegisterNamedMob(9445, {
     name = "Dark Guard",
     subtitle = "Dark Iron dwarf",
@@ -1360,7 +1336,6 @@ NS.RegisterNamedMob(9445, {
     summary = [=[
         Dark Guard is a Dark Iron dwarf located next to Dark Keepers in Blackrock Depths. They spawn after opening the Dark Keeper Portrait.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15580,
@@ -1374,7 +1349,7 @@ NS.RegisterNamedMob(9445, {
 -- === END: 9445 ===
 
 -- === ENTRY: 8928 ===
--- generated: 3c0ef50371b4
+-- generated: 5f6e80959eb4
 NS.RegisterNamedMob(8928, {
     name = "Burrowing Thundersnout",
     subtitle = "Thunder lizard",
@@ -1390,7 +1365,6 @@ NS.RegisterNamedMob(8928, {
     summary = [=[
         Burrowing Thundersnouts are thunder lizards that appear in the Ring of Law event in Blackrock Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15611,
@@ -1418,7 +1392,7 @@ NS.RegisterNamedMob(8928, {
 -- === END: 8928 ===
 
 -- === ENTRY: 176995 ===
--- generated: cb599df8b5fd
+-- generated: 5914e901120e
 NS.RegisterNamedMob(176995, {
     name = "Boiling Flamebringer",
     subtitle = "Fire elemental",
@@ -1432,7 +1406,6 @@ NS.RegisterNamedMob(176995, {
         { "Status", "Killable" },
     },
     summary = [=[The Boiling Flamebringer is a fire elemental located in the Grim Guzzler in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -1450,7 +1423,7 @@ NS.RegisterNamedMob(176995, {
 -- === END: 176995 ===
 
 -- === ENTRY: 9178 ===
--- generated: fc8a84bf2c68
+-- generated: 0e22d5e185a3
 NS.RegisterNamedMob(9178, {
     name = "Burning Spirit",
     subtitle = "Fire elemental",
@@ -1466,7 +1439,6 @@ NS.RegisterNamedMob(9178, {
     summary = [=[
         Burning Spirits are fire elementals summoned by Ambassador Flamelash throughout the entire fight in the Chamber of Enchantment in Blackrock Depths. They appear on the runes surrounding the boss, and will move towards him, where they are absorbed to increase Flamelash's damage output.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13489,
@@ -1480,7 +1452,7 @@ NS.RegisterNamedMob(9178, {
 -- === END: 9178 ===
 
 -- === ENTRY: 8932 ===
--- generated: ef07340e618b
+-- generated: 031499a6eb7b
 NS.RegisterNamedMob(8932, {
     name = "Borer Beetle",
     subtitle = "Beetle",
@@ -1493,7 +1465,6 @@ NS.RegisterNamedMob(8932, {
         { "Location", "Blackrock Depths" },
     },
     summary = [=[Borer Beetles are beetles found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -1512,7 +1483,7 @@ NS.RegisterNamedMob(8932, {
 -- === END: 8932 ===
 
 -- === ENTRY: 8927 ===
--- generated: 726f0d7cfdba
+-- generated: 59ce9671c127
 NS.RegisterNamedMob(8927, {
     name = "Dark Screecher",
     subtitle = "Bat",
@@ -1526,7 +1497,6 @@ NS.RegisterNamedMob(8927, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Screechers are bats found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8281,
@@ -1547,7 +1517,7 @@ NS.RegisterNamedMob(8927, {
 -- === END: 8927 ===
 
 -- === ENTRY: 8926 ===
--- generated: a72ff3a10cd5
+-- generated: 814ff536b768
 NS.RegisterNamedMob(8926, {
     name = "Deep Stinger",
     subtitle = "Scorpid",
@@ -1563,7 +1533,6 @@ NS.RegisterNamedMob(8926, {
     summary = [=[
         Deep Stingers are scorpids found in Blackrock Depths. They are a random enemy summoned by the Ring of Law event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1589,7 +1558,7 @@ NS.RegisterNamedMob(8926, {
 -- === END: 8926 ===
 
 -- === ENTRY: 9441 ===
--- generated: f86059e0ae9d
+-- generated: 0358efedf22b
 NS.RegisterNamedMob(9441, {
     name = "Dark Keeper Zimrel",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -1606,7 +1575,6 @@ NS.RegisterNamedMob(9441, {
     summary = [=[
         Dark Keeper Zimrel Darktooth is a Dark Iron dwarf located in Blackrock Depths. He is one of six possible Keepers which spawn after a party member looks at the portrait in the Black Vault anteroom. He drops the Dark Keeper Key which is needed to open the Dark Coffer in the Black Vault. Zimrel spawns above the Arena, where the crowd is. The Dark Keeper does not turn the crowd against the party if the arena event has already been defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15238,
@@ -1638,7 +1606,7 @@ NS.RegisterNamedMob(9441, {
 -- === END: 9441 ===
 
 -- === ENTRY: 8933 ===
--- generated: d708cb25ccdf
+-- generated: 4444d9a63831
 NS.RegisterNamedMob(8933, {
     name = "Cave Creeper",
     subtitle = "Tarantula",
@@ -1654,7 +1622,6 @@ NS.RegisterNamedMob(8933, {
     summary = [=[
         Cave Creepers are tarantulas found in Blackrock Depths. They have a chance of being randomly summoned as part of the Ring of Law event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13298,
@@ -1682,7 +1649,7 @@ NS.RegisterNamedMob(8933, {
 -- === END: 8933 ===
 
 -- === ENTRY: 8921 ===
--- generated: 5da576c7fa6d
+-- generated: fa5e25984840
 NS.RegisterNamedMob(8921, {
     name = "Bloodhound",
     subtitle = "Darkhound",
@@ -1698,7 +1665,6 @@ NS.RegisterNamedMob(8921, {
     summary = [=[
         Bloodhounds are red darkhounds found in the Blackrock Depths. The Dark Iron dwarves use them to sniff out intruders who attempt to hide in stealth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13692,
@@ -1717,7 +1683,7 @@ NS.RegisterNamedMob(8921, {
 -- === END: 8921 ===
 
 -- === ENTRY: 9443 ===
--- generated: 5ba4cf99c400
+-- generated: 10c6877c29c5
 NS.RegisterNamedMob(9443, {
     name = "Dark Keeper Pelver",
     subtitle = "Dark Iron dwarf",
@@ -1733,7 +1699,6 @@ NS.RegisterNamedMob(9443, {
     summary = [=[
         Dark Keeper Pelver Deepstomp can be found in Blackrock Depths. He is one of six possible Keepers which spawn after a party member looks at the portrait in the Black Vault anteroom. He drops the Dark Keeper Key which is needed to open the Dark Coffer in the Black Vault. Pelver appears inside the Domicile on its upper level.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12675,
@@ -1759,7 +1724,7 @@ NS.RegisterNamedMob(9443, {
 -- === END: 9443 ===
 
 -- === ENTRY: 23872 ===
--- generated: 141bee134913
+-- generated: 5e09762ddc49
 NS.RegisterNamedMob(23872, {
     name = "Coren Direbrew",
     subtitle = "Dark Iron dwarf",
@@ -1775,7 +1740,6 @@ NS.RegisterNamedMob(23872, {
     summary = [=[
         Coren Direbrew can be found in Blackrock Depths during Brewfest. Players may fight him endlessly, in order to obtain his trinket collections. The Direbrew's Remote, Swift Brewfest Ram and Great Brewfest Kodo drops however, are only available via the daily drop bags.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Direbrew Disarm",
@@ -2042,7 +2006,7 @@ NS.RegisterNamedMob(23795, {
 -- === END: 23795 ===
 
 -- === ENTRY: 8925 ===
--- generated: 7e058ada4c6a
+-- generated: d714b694e709
 NS.RegisterNamedMob(8925, {
     name = "Dredge Worm",
     subtitle = "Rock borer",
@@ -2060,7 +2024,6 @@ NS.RegisterNamedMob(8925, {
 
         There are also variants of Dredge Worms in Silithus called Dredge Strikers and Dredge Crushers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6917,
@@ -2086,7 +2049,7 @@ NS.RegisterNamedMob(8925, {
 -- === END: 8925 ===
 
 -- === ENTRY: rixxa_fluxflame ===
--- generated: d08b12e4cd2b
+-- generated: 6d1e97d02fcc
 NS.RegisterNamedMob("rixxa_fluxflame", {
     name = "Rixxa Fluxflame",
     subtitle = "Goblin · Venture Company",
@@ -2103,7 +2066,6 @@ NS.RegisterNamedMob("rixxa_fluxflame", {
     summary = [=[
         Rixxa Fluxflame is a Venture Company goblin located in the MOTHERLODE!!. Overseeing the creation of the Venture Co's supply of Azerite Catalyst during the Fourth War, she is a renowned chemist and gleeful pyromaniac. She led the Venture Company's attack on Blackrock Depths where they stole Ironfoe from the Dark Iron dwarves. Later she fought Moira Thaurissan's Dark Iron champions in Crapopolis who assaulted the Venture operation in order to recover their stolen artifact.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Searing Reagent",
@@ -2189,7 +2151,7 @@ NS.RegisterNamedMob("rixxa_fluxflame", {
 -- === END: rixxa_fluxflame ===
 
 -- === ENTRY: 9029 ===
--- generated: dbd23a72a938
+-- generated: d911b38b22ad
 NS.RegisterNamedMob(9029, {
     name = "Eviscerator",
     subtitle = "Worgen",
@@ -2207,7 +2169,6 @@ NS.RegisterNamedMob(9029, {
 
         When a player enters the Ring of Law in the Depths, an arena event will occur where players have to face three waves of non-elite enemies and finally an elite mini-boss. Eviscerator is one of six possible mini-bosses that could appear. The other ones are Anub'shiah, Grizzle, Gorosh the Dervish, Hedrum the Creeper, and Ok'thor the Breaker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7121,
@@ -2231,7 +2192,7 @@ NS.RegisterNamedMob(9029, {
 -- === END: 9029 ===
 
 -- === ENTRY: 9156 ===
--- generated: f71f43595bdf
+-- generated: d9aa2a474565
 NS.RegisterNamedMob(9156, {
     name = "Ambassador Flamelash",
     subtitle = "Flamewaker",
@@ -2249,7 +2210,6 @@ NS.RegisterNamedMob(9156, {
 
         The encounter is quite easy for a balanced group. However, if care is not taken to somehow destroy the Burning Spirits that he summons, they will heal him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Spirit",
@@ -2288,7 +2248,7 @@ NS.RegisterNamedMob(9156, {
 -- === END: 9156 ===
 
 -- === ENTRY: 26764 ===
--- generated: 59366616d604
+-- generated: 1035fe036be8
 NS.RegisterNamedMob(26764, {
     name = "Ilsa Direbrew",
     subtitle = "Dark Iron dwarf",
@@ -2303,7 +2263,6 @@ NS.RegisterNamedMob(26764, {
     summary = [=[
         Ilsa Direbrew is a Dark Iron dwarf that spawns alongside Ursula Direbrew in the Grim Guzzler, inside Blackrock Depths, when Coren Direbrew is engaged in a fight and reaches 35% of health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50276,
@@ -2322,7 +2281,7 @@ NS.RegisterNamedMob(26764, {
 -- === END: 26764 ===
 
 -- === ENTRY: 9040 ===
--- generated: 9b1ff68a70b3
+-- generated: b6941137df8a
 NS.RegisterNamedMob(9040, {
     name = "Dope'rel",
     subtitle = "Dark iron clan",
@@ -2335,7 +2294,6 @@ NS.RegisterNamedMob(9040, {
         { "Status", "Killable" },
     },
     summary = [=[Dope'rel is a Dark Iron dwarf ghost found in the Summoners' Tomb of Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dual Wield",
@@ -2372,7 +2330,7 @@ NS.RegisterNamedMob(9040, {
 -- === END: 9040 ===
 
 -- === ENTRY: 9027 ===
--- generated: 2bfc187d888e
+-- generated: f42918fb008b
 NS.RegisterNamedMob(9027, {
     name = "Gorosh the Dervish",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -2391,7 +2349,6 @@ NS.RegisterNamedMob(9027, {
 
         Gorosh hits very hard and has a devastating Mortal Strike attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86629,
@@ -2449,7 +2406,7 @@ NS.RegisterNamedMob(140504, {
 -- === END: 140504 ===
 
 -- === ENTRY: 8899 ===
--- generated: 1855147b66e3
+-- generated: f6c6f2ecc8a4
 NS.RegisterNamedMob(8899, {
     name = "Doomforge Dragoon",
     subtitle = "Dark Iron dwarf · Doomforge",
@@ -2464,7 +2421,6 @@ NS.RegisterNamedMob(8899, {
         { "Status", "Killable" },
     },
     summary = [=[Doomforge Dragoons are Dark Iron dwarves found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2518,7 +2474,7 @@ NS.RegisterNamedMob(16095, {
 -- === END: 16095 ===
 
 -- === ENTRY: 9037 ===
--- generated: 3d4ff441d9f9
+-- generated: 7dfcec62465f
 NS.RegisterNamedMob(9037, {
     name = "Gloom'rel",
     subtitle = "Dark Iron clan",
@@ -2535,7 +2491,6 @@ NS.RegisterNamedMob(9037, {
 
         He offers the mining quest to learn how to smelt Dark Iron. Thus it is important to talk to Gloom'rel before speaking to Doom'rel, who will start off the event in which The Seven are killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -2615,7 +2570,7 @@ NS.RegisterNamedMob(9037, {
 -- === END: 9037 ===
 
 -- === ENTRY: 8909 ===
--- generated: 89172093fe9c
+-- generated: d6a2459d5dce
 NS.RegisterNamedMob(8909, {
     name = "Fireguard (Blackrock Depths)",
     subtitle = "Fire elemental",
@@ -2629,7 +2584,6 @@ NS.RegisterNamedMob(8909, {
         { "Status", "Killable" },
     },
     summary = [=[Fireguards are fire elementals found in the East Garrison and Halls of the Law in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14034,
@@ -2643,7 +2597,7 @@ NS.RegisterNamedMob(8909, {
 -- === END: 8909 ===
 
 -- === ENTRY: 9039 ===
--- generated: de9ccbef3217
+-- generated: 891478b34b33
 NS.RegisterNamedMob(9039, {
     name = "Doom'rel",
     subtitle = "Dark Iron clan",
@@ -2656,7 +2610,6 @@ NS.RegisterNamedMob(9039, {
         { "Status", "Killable" },
     },
     summary = [=[Doom'rel can be found in the Summoners' Tomb of Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Voidwalkers",
@@ -2703,7 +2656,7 @@ NS.RegisterNamedMob(9039, {
 -- === END: 9039 ===
 
 -- === ENTRY: 8900 ===
--- generated: 824692b2c84d
+-- generated: 7163ca0f7143
 NS.RegisterNamedMob(8900, {
     name = "Doomforge Arcanasmith",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -2718,7 +2671,6 @@ NS.RegisterNamedMob(8900, {
         { "Status", "Killable" },
     },
     summary = [=[Doomforge Arcanasmiths are arcane mages found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13748,
@@ -2745,7 +2697,7 @@ NS.RegisterNamedMob(8900, {
 -- === END: 8900 ===
 
 -- === ENTRY: 9476 ===
--- generated: 2d4ef74f98f4
+-- generated: 7b1fb1bd2ca6
 NS.RegisterNamedMob(9476, {
     name = "Watchman Doomgrip",
     subtitle = "Dark Iron dwarf",
@@ -2761,7 +2713,6 @@ NS.RegisterNamedMob(9476, {
     summary = [=[
         Watchman Doomgrip is a Dark Iron dwarf found in Blackrock Depths. He is summoned when you open all lockers of the Black Vault. The Secret Safe spawns upon his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15504,
@@ -2790,7 +2741,7 @@ NS.RegisterNamedMob(9476, {
 -- === END: 9476 ===
 
 -- === ENTRY: 9018 ===
--- generated: 0534fc149bab
+-- generated: 658c6730427a
 NS.RegisterNamedMob(9018, {
     name = "High Interrogator Gerstahn",
     subtitle = "Human · Twilight's Hammer",
@@ -2807,7 +2758,6 @@ NS.RegisterNamedMob(9018, {
     summary = [=[
         High Interrogator Gerstahn is an elite human member of the Twilight's Hammer clan found in the center of the Detention Block in Blackrock Depths. She is the only person in the prison area that holds a Prison Cell Key to all of the cells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14033,
@@ -2858,7 +2808,7 @@ NS.RegisterNamedMob(9018, {
 -- === END: 9018 ===
 
 -- === ENTRY: 26822 ===
--- generated: a5a5b07828b6
+-- generated: 219bd87eab8b
 NS.RegisterNamedMob(26822, {
     name = "Ursula Direbrew",
     subtitle = "Dark Iron dwarf",
@@ -2873,7 +2823,6 @@ NS.RegisterNamedMob(26822, {
     summary = [=[
         Ursula Direbrew is a Dark Iron dwarf that spawns alongside Ilsa Direbrew in the Grim Guzzler, inside Blackrock Depths, when Coren Direbrew is engaged in a fight and reaches 35% of health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51413,
@@ -2899,7 +2848,7 @@ NS.RegisterNamedMob(26822, {
 -- === END: 26822 ===
 
 -- === ENTRY: 9319 ===
--- generated: 7ce93be566ef
+-- generated: ab8139ab5216
 NS.RegisterNamedMob(9319, {
     name = "Houndmaster Grebmar",
     subtitle = "Dark Iron dwarf",
@@ -2919,7 +2868,6 @@ NS.RegisterNamedMob(9319, {
 
         He is soloable by most classes, but getting to him is difficult for any non-stealth classes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86629,
@@ -2964,7 +2912,7 @@ NS.RegisterNamedMob(9319, {
 -- === END: 9319 ===
 
 -- === ENTRY: 8897 ===
--- generated: 57647e70bb88
+-- generated: 0e73dee7afa1
 NS.RegisterNamedMob(8897, {
     name = "Doomforge Craftsman",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -2979,7 +2927,6 @@ NS.RegisterNamedMob(8897, {
         { "Status", "Killable" },
     },
     summary = [=[Doomforge Craftsmen are Dark Iron dwarf engineers found in the Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9143,
@@ -3011,7 +2958,7 @@ NS.RegisterNamedMob(8897, {
 -- === END: 8897 ===
 
 -- === ENTRY: 9030 ===
--- generated: bf104cca8071
+-- generated: 67ba40996940
 NS.RegisterNamedMob(9030, {
     name = "Ok'thor the Breaker",
     subtitle = "Ogre mage",
@@ -3029,7 +2976,6 @@ NS.RegisterNamedMob(9030, {
 
         When a player enters the Ring of Law in the Depths, an arena event will occur where players have to face three waves of non-elite enemies and finally an elite mini-boss. Ok'thor is one of six possible mini-bosses that could appear. The other ones are Anub'shiah, Eviscerator, Grizzle, Hedrum the Creeper, and Gorosh the Dervish.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15254,
@@ -3067,7 +3013,7 @@ NS.RegisterNamedMob(9030, {
 -- === END: 9030 ===
 
 -- === ENTRY: 9017 ===
--- generated: 10c0508b09bb
+-- generated: 0f78a03e9ec2
 NS.RegisterNamedMob(9017, {
     name = "Lord Incendius",
     subtitle = "Fire elemental",
@@ -3083,7 +3029,6 @@ NS.RegisterNamedMob(9017, {
     summary = [=[
         Lord Incendius is a fire elemental who guards the Black Anvil in Shadowforge City in Blackrock Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13899,
@@ -3172,7 +3117,7 @@ NS.RegisterNamedMob(9017, {
 -- === END: 9017 ===
 
 -- === ENTRY: 16049 ===
--- generated: f54a35e12f9d
+-- generated: a603ef64b623
 NS.RegisterNamedMob(16049, {
     name = "Lefty",
     subtitle = "Gnome",
@@ -3190,7 +3135,6 @@ NS.RegisterNamedMob(16049, {
 
         His weapon, Lefty's Brass Knuckle, can sometimes be found in the Arena Spoils after defeating Theldren's team.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15503,
@@ -3224,7 +3168,7 @@ NS.RegisterNamedMob(16049, {
 -- === END: 16049 ===
 
 -- === ENTRY: 9554 ===
--- generated: 78d81ca91ce5
+-- generated: c24c8ee1493b
 NS.RegisterNamedMob(9554, {
     name = "Hammered Patron",
     subtitle = "Dark Iron dwarf",
@@ -3237,7 +3181,6 @@ NS.RegisterNamedMob(9554, {
         { "Location", "Grim Guzzler, Blackrock Depths" },
     },
     summary = [=[Hammered Patrons are Dark Iron dwarves found in the Grim Guzzler in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -3285,7 +3228,7 @@ NS.RegisterNamedMob(9554, {
 -- === END: 9554 ===
 
 -- === ENTRY: 9547 ===
--- generated: e361d1fd3e67
+-- generated: d0d4ec51070a
 NS.RegisterNamedMob(9547, {
     name = "Guzzling Patron",
     subtitle = "Dark Iron dwarf",
@@ -3301,7 +3244,6 @@ NS.RegisterNamedMob(9547, {
     summary = [=[
         Guzzling Patrons Dark Iron dwarves found at the Grim Guzzler in Blackrock Depths. They are initially neutral but will become hostile (along with all other mobs in the bar) if Plugger Spazzring is killed or has Grim Guzzler Key pickpocketed from him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14868,
@@ -3343,7 +3285,7 @@ NS.RegisterNamedMob(9547, {
 -- === END: 9547 ===
 
 -- === ENTRY: 16053 ===
--- generated: f2ecdc30ef36
+-- generated: 198ed913e69d
 NS.RegisterNamedMob(16053, {
     name = "Korv",
     subtitle = "Tauren",
@@ -3359,7 +3301,6 @@ NS.RegisterNamedMob(16053, {
     summary = [=[
         Korv is a tauren shaman, and is part of Theldren's team of gladiators at the Blackrock Depths arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drink Healing Potion",
@@ -3410,7 +3351,7 @@ NS.RegisterNamedMob(16053, {
 -- === END: 16053 ===
 
 -- === ENTRY: 9034 ===
--- generated: 70a0b8ced384
+-- generated: 0de73813d20a
 NS.RegisterNamedMob(9034, {
     name = "Hate'rel",
     subtitle = "Dark Iron clan",
@@ -3423,7 +3364,6 @@ NS.RegisterNamedMob(9034, {
         { "Status", "Killable" },
     },
     summary = [=[Hate'rel can be found in the Summoners' Tomb of Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -3454,7 +3394,7 @@ NS.RegisterNamedMob(9034, {
 -- === END: 9034 ===
 
 -- === ENTRY: 8923 ===
--- generated: 704ce263cecc
+-- generated: 394785969cc3
 NS.RegisterNamedMob(8923, {
     name = "Panzor the Invincible",
     subtitle = "Golem",
@@ -3468,7 +3408,6 @@ NS.RegisterNamedMob(8923, {
         { "Status", "Killable" },
     },
     summary = [=[Panzor the Invincible is an elite rare mob golem found in the Mold Foundry in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9941,
@@ -3484,7 +3423,7 @@ NS.RegisterNamedMob(8923, {
 -- === END: 8923 ===
 
 -- === ENTRY: 8908 ===
--- generated: b573f4061d45
+-- generated: df68372737e5
 NS.RegisterNamedMob(8908, {
     name = "Molten War Golem",
     subtitle = "Golem",
@@ -3498,7 +3437,6 @@ NS.RegisterNamedMob(8908, {
         { "Status", "Killable" },
     },
     summary = [=[Molten War Golem is a golem found in Mold Foundry in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15570,
@@ -3519,7 +3457,7 @@ NS.RegisterNamedMob(8908, {
 -- === END: 8908 ===
 
 -- === ENTRY: 9032 ===
--- generated: b4cd9fb7d694
+-- generated: f5388275e7e4
 NS.RegisterNamedMob(9032, {
     name = "Hedrum the Creeper",
     subtitle = "Crystal spider",
@@ -3535,7 +3473,6 @@ NS.RegisterNamedMob(9032, {
     summary = [=[
         Hedrum the Creeper is an elite crystal spider that sometimes appears in Blackrock Depths. When a player enters the Ring of Law in the Depths, an arena event will occur where players have to face three waves of non-elite enemies and finally an elite mini-boss. Hedrum is one of six possible mini-bosses that could appear. The other ones are Anub'shiah, Eviscerator, Grizzle, Gorosh the Dervish, and Ok'thor the Breaker. Don't underestimate her low level - she can bring down groups in seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15475,
@@ -3566,7 +3503,7 @@ NS.RegisterNamedMob(9032, {
 -- === END: 9032 ===
 
 -- === ENTRY: 9024 ===
--- generated: f1765cb1dba3
+-- generated: 705d8f5b61f9
 NS.RegisterNamedMob(9024, {
     name = "Pyromancer Loregrain",
     subtitle = "Tauren · Twilight's Hammer",
@@ -3585,7 +3522,6 @@ NS.RegisterNamedMob(9024, {
 
         Prior to patch 1.10, Loregrain was a rare mob, however, they still haven't changed the icon back to elite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15038,
@@ -3651,7 +3587,7 @@ NS.RegisterNamedMob(9024, {
 -- === END: 9024 ===
 
 -- === ENTRY: 9938 ===
--- generated: 0fa21b975468
+-- generated: 1ed2aff22822
 NS.RegisterNamedMob(9938, {
     name = "Magmus",
     subtitle = "Molten giant",
@@ -3669,7 +3605,6 @@ NS.RegisterNamedMob(9938, {
 
         Magmus protects the Emperor's Seat from penetration by any interested adventurers. When forced into battle, Magmus triggers statues in the Iron Hall to spew fire. The fire can be avoided by standing between statues while taking down Magmus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13900,
@@ -3701,7 +3636,7 @@ NS.RegisterNamedMob(9938, {
 -- === END: 9938 ===
 
 -- === ENTRY: 16052 ===
--- generated: 1ecbeef5a9ba
+-- generated: da930242c0d3
 NS.RegisterNamedMob(16052, {
     name = "Malgen Longspear",
     subtitle = "Centaur",
@@ -3719,7 +3654,6 @@ NS.RegisterNamedMob(16052, {
 
         His weapon, Malgen's Long Bow, can sometimes be found in the Arena Spoils after defeating Theldren's team.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15503,
@@ -3767,7 +3701,7 @@ NS.RegisterNamedMob(16052, {
 -- === END: 16052 ===
 
 -- === ENTRY: 9439 ===
--- generated: 0a537ae0c0c3
+-- generated: 8cf9581f0f0d
 NS.RegisterNamedMob(9439, {
     name = "Dark Keeper Uggel",
     subtitle = "Dark Iron dwarf",
@@ -3783,7 +3717,6 @@ NS.RegisterNamedMob(9439, {
     summary = [=[
         Dark Keeper Uggel Hammerhand can be found in Blackrock Depths. He is one of six possible Keepers which spawn after a party member looks at the portrait in the Black Vault anteroom. He drops the Dark Keeper Key which is needed to open the Dark Coffer in the Black Vault. Uggel will be inside a room to the right of the Coffer room, which looks like a cave with various dwarves and golems.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -3810,7 +3743,7 @@ NS.RegisterNamedMob(9439, {
 -- === END: 9439 ===
 
 -- === ENTRY: 139270 ===
--- generated: 04f00b74cb15
+-- generated: 567ac17ffeec
 NS.RegisterNamedMob(139270, {
     name = "Lesser Crawler Mine",
     subtitle = "Bombling · Venture Company",
@@ -3827,7 +3760,6 @@ NS.RegisterNamedMob(139270, {
     summary = [=[
         Lesser Crawler Mines are bomblings located in the Dark Iron Highway in Blackrock Depths during Blackrock Depths (quest). Wanton Sappers can be seen operating on them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275096,
@@ -3850,7 +3782,7 @@ NS.RegisterNamedMob(139270, {
 -- === END: 139270 ===
 
 -- === ENTRY: 9028 ===
--- generated: 69d826ea9669
+-- generated: 49a20d7e276f
 NS.RegisterNamedMob(9028, {
     name = "Grizzle",
     subtitle = "Dire troll",
@@ -3866,7 +3798,6 @@ NS.RegisterNamedMob(9028, {
     summary = [=[
         Grizzle is an elite red dire troll that sometimes appears in Blackrock Depths. When a player enters the Ring of Law in the Depths, an arena event will occur where players have to face three waves of non-elite enemies and finally an elite mini-boss. Grizzle is one of six possible mini-bosses that could appear. The other ones are Anub'shiah, Eviscerator, Gorosh the Dervish, Hedrum the Creeper, and Ok'thor the Breaker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -3890,7 +3821,7 @@ NS.RegisterNamedMob(9028, {
 -- === END: 9028 ===
 
 -- === ENTRY: 9502 ===
--- generated: c6b65e40998b
+-- generated: 03f1c5c134a8
 NS.RegisterNamedMob(9502, {
     name = "Phalanx (golem)",
     subtitle = "Golem",
@@ -3908,7 +3839,6 @@ NS.RegisterNamedMob(9502, {
 
         During peaceful bar times, Phalanx is friendly. If Private Rocknot drinks too many Dark Iron Ale Mugs and decides to make a ruckus, Phalanx will quickly turn into a hostile enemy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14099,
@@ -3948,7 +3878,7 @@ NS.RegisterNamedMob(9502, {
 -- === END: 9502 ===
 
 -- === ENTRY: 9437 ===
--- generated: fccf054905db
+-- generated: 03809ea2e72c
 NS.RegisterNamedMob(9437, {
     name = "Dark Keeper Vorfalk",
     subtitle = "Dark Iron dwarf",
@@ -3964,7 +3894,6 @@ NS.RegisterNamedMob(9437, {
     summary = [=[
         Dark Keeper Vorfalk Irongourd can be found in Blackrock Depths. He is one of six possible Keepers which spawn after a party member looks at the portrait in the Black Vault anteroom. He drops the Dark Keeper Key which is needed to open the Dark Coffer in the Black Vault. Vorfalk can be found inside the neutral Bar, the Grim Guzzler. Attacking him will aggro the patrons of the bar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Bolt",
@@ -3990,7 +3919,7 @@ NS.RegisterNamedMob(9437, {
 -- === END: 9437 ===
 
 -- === ENTRY: 10076 ===
--- generated: 7a3a31f2b077
+-- generated: 4e2ce03348cd
 NS.RegisterNamedMob(10076, {
     name = "High Priestess of Thaurissan",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -4005,7 +3934,6 @@ NS.RegisterNamedMob(10076, {
         { "Status", "Killable" },
     },
     summary = [=[The High Priestess of Thaurissan is an elite Dark Iron dwarf found in the Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15586,
@@ -4058,7 +3986,7 @@ NS.RegisterNamedMob(9436, {
 -- === END: 9436 ===
 
 -- === ENTRY: 9499 ===
--- generated: e2a31ad7c8cb
+-- generated: 769e07858e08
 NS.RegisterNamedMob(9499, {
     name = "Plugger Spazzring",
     subtitle = "Leper gnome",
@@ -4079,7 +4007,6 @@ NS.RegisterNamedMob(9499, {
 
         He can be still seen in the area after the Dark Iron clan formally pledged themselves to King Anduin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Owner of the Grim Guzzler",
@@ -4186,7 +4113,7 @@ NS.RegisterNamedMob(9499, {
 -- === END: 9499 ===
 
 -- === ENTRY: 9442 ===
--- generated: 4dbef76c5a2a
+-- generated: 39f9650caf41
 NS.RegisterNamedMob(9442, {
     name = "Dark Keeper Ofgut",
     subtitle = "Dark Iron dwarf",
@@ -4202,7 +4129,6 @@ NS.RegisterNamedMob(9442, {
     summary = [=[
         Dark Keeper Ofgut Stonefist can be found in Blackrock Depths. He is one of six possible Keepers which spawn after a party member looks at the portrait in the Black Vault anteroom. He drops the Dark Keeper Key which is needed to open the Dark Coffer in the Black Vault. Ofgut appears amidst a group of dwarves near General Angerforge. You will need to be able to open the Shadowforge Lock to get to him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -4219,7 +4145,7 @@ NS.RegisterNamedMob(9442, {
 -- === END: 9442 ===
 
 -- === ENTRY: 9956 ===
--- generated: ee36df0b3fa4
+-- generated: db56b9680af5
 NS.RegisterNamedMob(9956, {
     name = "Shadowforge Flame Keeper",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -4236,7 +4162,6 @@ NS.RegisterNamedMob(9956, {
     summary = [=[
         Shadowforge Flame Keepers are Dark Iron dwarves found in the Lyceum in Blackrock Depths. The torches they drop are required to light the two braziers in order to open the doors to the Iron Hall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9128,
@@ -4269,7 +4194,7 @@ NS.RegisterNamedMob(9956, {
 -- === END: 9956 ===
 
 -- === ENTRY: 16054 ===
--- generated: de6626fa3848
+-- generated: 3a6087ebd52c
 NS.RegisterNamedMob(16054, {
     name = "Rezznik",
     subtitle = "Goblin",
@@ -4285,7 +4210,6 @@ NS.RegisterNamedMob(16054, {
     summary = [=[
         Rezznik is a goblin engineer, and is part of Theldren's team of gladiators at the Blackrock Depths arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8209,
@@ -4315,7 +4239,7 @@ NS.RegisterNamedMob(16054, {
 -- === END: 16054 ===
 
 -- === ENTRY: 9025 ===
--- generated: cc5b2206ec6b
+-- generated: 355501fff16b
 NS.RegisterNamedMob(9025, {
     name = "Lord Roccor",
     subtitle = "Lava elemental",
@@ -4333,7 +4257,6 @@ NS.RegisterNamedMob(9025, {
 
         Before Mists of Pandaria's removal of personal class items, he was notable for dropping a druid idol, as well as the enchanting formula for the Smoking Heart of the Mountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6524,
@@ -4369,7 +4292,7 @@ NS.RegisterNamedMob(9025, {
 -- === END: 9025 ===
 
 -- === ENTRY: 8904 ===
--- generated: fb3f02be4f0b
+-- generated: 30812766bd1c
 NS.RegisterNamedMob(8904, {
     name = "Shadowforge Senator",
     subtitle = "Dark Iron dwarf · Shadowforge Senate, Dark Iron clan",
@@ -4385,7 +4308,6 @@ NS.RegisterNamedMob(8904, {
     summary = [=[
         Shadowforge Senators are members of the Shadowforge Senate that can be found in the Imperial Seat in Blackrock Depths. As members of the Senate, they are part of the body governing the Dark Iron nation, along with Emperor Dagran Thaurissan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14868,
@@ -4438,7 +4360,7 @@ NS.RegisterNamedMob(8904, {
 -- === END: 8904 ===
 
 -- === ENTRY: 9543 ===
--- generated: 5e36ae923982
+-- generated: 4901cb779926
 NS.RegisterNamedMob(9543, {
     name = "Ribbly Screwspigot",
     subtitle = "Goblin",
@@ -4457,7 +4379,6 @@ NS.RegisterNamedMob(9543, {
 
         He also appears in the , where after intimidating him he runs out of the Guzzler to Shadowforge City and can be attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -4521,7 +4442,7 @@ NS.RegisterNamedMob(9543, {
 -- === END: 9543 ===
 
 -- === ENTRY: 9038 ===
--- generated: 094c58aafaf1
+-- generated: 0840139a139a
 NS.RegisterNamedMob(9038, {
     name = "Seeth'rel",
     subtitle = "Dark Iron clan",
@@ -4534,7 +4455,6 @@ NS.RegisterNamedMob(9038, {
         { "Status", "Killable" },
     },
     summary = [=[Seeth'rel can be found in the Summoners' Tomb of Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -4592,7 +4512,7 @@ NS.RegisterNamedMob(9038, {
 -- === END: 9038 ===
 
 -- === ENTRY: 10043 ===
--- generated: 9fb9866598ed
+-- generated: 01c517440338
 NS.RegisterNamedMob(10043, {
     name = "Ribbly's Crony",
     subtitle = "Named Creature",
@@ -4606,7 +4526,6 @@ NS.RegisterNamedMob(10043, {
     summary = [=[
         Ribbly's Cronies are jungle trolls and tauren found in Blackrock Depths. They work for Ribbly Screwspigot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15692,
@@ -4650,7 +4569,7 @@ NS.RegisterNamedMob(10043, {
 -- === END: 10043 ===
 
 -- === ENTRY: 8896 ===
--- generated: 2edc07f83861
+-- generated: f77f6c67202c
 NS.RegisterNamedMob(8896, {
     name = "Shadowforge Peasant",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -4665,7 +4584,6 @@ NS.RegisterNamedMob(8896, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowforge Peasants are Dark Iron dwarves found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -4709,7 +4627,7 @@ NS.RegisterNamedMob(8896, {
 -- === END: 8896 ===
 
 -- === ENTRY: 8906 ===
--- generated: ba1b51d86faa
+-- generated: c2689a12e430
 NS.RegisterNamedMob(8906, {
     name = "Ragereaver Golem",
     subtitle = "Golem",
@@ -4723,7 +4641,6 @@ NS.RegisterNamedMob(8906, {
         { "Status", "Killable" },
     },
     summary = [=[Ragereaver Golems are golems located in the Manufactory in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15088,
@@ -4756,7 +4673,7 @@ NS.RegisterNamedMob(8906, {
 -- === END: 8906 ===
 
 -- === ENTRY: 16050 ===
--- generated: b03b2bf14825
+-- generated: 3852ca58996c
 NS.RegisterNamedMob(16050, {
     name = "Rotfang",
     subtitle = "Gnoll",
@@ -4772,7 +4689,6 @@ NS.RegisterNamedMob(16050, {
     summary = [=[
         Rotfang is a gnoll rogue, and is part of Theldren's team of gladiators at the Blackrock Depths arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15503,
@@ -4825,7 +4741,7 @@ NS.RegisterNamedMob(16050, {
 -- === END: 16050 ===
 
 -- === ENTRY: 8902 ===
--- generated: d60f842a63ed
+-- generated: 7ec0892bfda4
 NS.RegisterNamedMob(8902, {
     name = "Shadowforge Citizen",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -4842,7 +4758,6 @@ NS.RegisterNamedMob(8902, {
     summary = [=[
         Shadowforge Citizens are Dark Iron dwarves found at the Ring of the Law and Shadowforge City in Blackrock Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -5028,7 +4943,7 @@ NS.RegisterNamedMob(21250, {
 -- === END: 21250 ===
 
 -- === ENTRY: 9041 ===
--- generated: c4f8a3aa8c7f
+-- generated: 3dbd873f1877
 NS.RegisterNamedMob(9041, {
     name = "Warder Stilgiss",
     subtitle = "Dark Iron dwarf",
@@ -5046,7 +4961,6 @@ NS.RegisterNamedMob(9041, {
 
         Unlike most of the other demon dogs in Blackrock Depths, Verek is *not* particularly sensitive to stealthed characters. On stealth runs, this duo is easy to distract and sneak by. Once past, you can pull them into the coffer room and kill them. The dog is stunnable, Stilgiss is not. The icon is still rare, even though it isn't anymore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12674,
@@ -5105,7 +5019,7 @@ NS.RegisterNamedMob(9041, {
 -- === END: 9041 ===
 
 -- === ENTRY: 205218 ===
--- generated: 16a589a39a70
+-- generated: 67328b9e8894
 NS.RegisterNamedMob(205218, {
     name = "Spitfire Totem",
     subtitle = "Totem",
@@ -5123,7 +5037,6 @@ NS.RegisterNamedMob(205218, {
 
         They are also summoned by in the Imperial Seat in .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 410843,
@@ -5139,7 +5052,7 @@ NS.RegisterNamedMob(205218, {
 -- === END: 205218 ===
 
 -- === ENTRY: 16055 ===
--- generated: cb49acc18f18
+-- generated: 89a177440d72
 NS.RegisterNamedMob(16055, {
     name = "Va'jashni",
     subtitle = "Jungle troll",
@@ -5155,7 +5068,6 @@ NS.RegisterNamedMob(16055, {
     summary = [=[
         Va'jashni is a troll priest, and is part of Theldren's team of gladiators at the Blackrock Depths arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27605,
@@ -5169,7 +5081,7 @@ NS.RegisterNamedMob(16055, {
 -- === END: 16055 ===
 
 -- === ENTRY: 8920 ===
--- generated: 4befa31aed43
+-- generated: 15c089b38267
 NS.RegisterNamedMob(8920, {
     name = "Weapon Technician",
     subtitle = "Gnome",
@@ -5183,7 +5095,6 @@ NS.RegisterNamedMob(8920, {
         { "Status", "Killable" },
     },
     summary = [=[Weapon Technicians are gnomes found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7896,
@@ -5224,7 +5135,7 @@ NS.RegisterNamedMob(8920, {
 -- === END: 8920 ===
 
 -- === ENTRY: 16059 ===
--- generated: 275c315e6317
+-- generated: 27238fd2fa69
 NS.RegisterNamedMob(16059, {
     name = "Theldren",
     subtitle = "Dwarf",
@@ -5240,7 +5151,6 @@ NS.RegisterNamedMob(16059, {
     summary = [=[
         Theldren is an elite dwarf who hangs out at the arena Ring of the Law in Blackrock Depths. He is part of several gladiators which he participates along with in the arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27578,
@@ -5363,7 +5273,7 @@ NS.RegisterNamedMob(139267, {
 -- === END: 139267 ===
 
 -- === ENTRY: 8912 ===
--- generated: f642e8114ee9
+-- generated: 8bb0eee6c9a6
 NS.RegisterNamedMob(8912, {
     name = "Twilight's Hammer Torturer",
     subtitle = "Named Creature",
@@ -5375,7 +5285,6 @@ NS.RegisterNamedMob(8912, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight's Hammer Torturers are members of the Twilight's Hammer found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14032,
@@ -5396,7 +5305,7 @@ NS.RegisterNamedMob(8912, {
 -- === END: 8912 ===
 
 -- === ENTRY: 9036 ===
--- generated: 316a129f19b9
+-- generated: 57ca07d102d1
 NS.RegisterNamedMob(9036, {
     name = "Vile'rel",
     subtitle = "Dark Iron clan",
@@ -5409,7 +5318,6 @@ NS.RegisterNamedMob(9036, {
         { "Status", "Killable" },
     },
     summary = [=[Vile'rel can be found in the Summoners' Tomb of Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heal",
@@ -5440,7 +5348,7 @@ NS.RegisterNamedMob(9036, {
 -- === END: 9036 ===
 
 -- === ENTRY: 8913 ===
--- generated: 50176bba88d2
+-- generated: e69187f2f690
 NS.RegisterNamedMob(8913, {
     name = "Twilight Emissary",
     subtitle = "Twilight's Hammer",
@@ -5453,7 +5361,6 @@ NS.RegisterNamedMob(8913, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Emissaries are members of the Twilight's Hammer that can be found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13748,
@@ -5499,7 +5406,7 @@ NS.RegisterNamedMob(8913, {
 -- === END: 8913 ===
 
 -- === ENTRY: 9438 ===
--- generated: a5b6a2be2534
+-- generated: eb4fcb8a4090
 NS.RegisterNamedMob(9438, {
     name = "Dark Keeper Bethek",
     subtitle = "Dark Iron dwarf",
@@ -5515,7 +5422,6 @@ NS.RegisterNamedMob(9438, {
     summary = [=[
         Dark Keeper Bethek Stormbrow is a Dark Iron dwarf that can be found in Blackrock Depths. He is one of six possible Keepers which spawn after a party member looks at the portrait in the Black Vault anteroom. He drops the Dark Keeper Key which is needed to open the Dark Coffer in the Black Vault. Once you examine the picture Bethek will patrol with his adds into the Coffer Room.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15228,
@@ -5546,7 +5452,7 @@ NS.RegisterNamedMob(9438, {
 -- === END: 9438 ===
 
 -- === ENTRY: 8914 ===
--- generated: 6ff87ce280ca
+-- generated: 25f3eeeb0dbc
 NS.RegisterNamedMob(8914, {
     name = "Twilight Bodyguard",
     subtitle = "Twilight's Hammer",
@@ -5559,7 +5465,6 @@ NS.RegisterNamedMob(8914, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Bodyguards are members of the Twilight's Hammer that can be found in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13903,
@@ -5589,7 +5494,7 @@ NS.RegisterNamedMob(8914, {
 -- === END: 8914 ===
 
 -- === ENTRY: 8907 ===
--- generated: 6eae0cc12138
+-- generated: 5258203a8ef0
 NS.RegisterNamedMob(8907, {
     name = "Wrath Hammer Construct",
     subtitle = "Golem",
@@ -5603,7 +5508,6 @@ NS.RegisterNamedMob(8907, {
         { "Status", "Killable" },
     },
     summary = [=[Wrath Hammer Constructs are golems found in the Manufactory in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15575,
@@ -5632,7 +5536,7 @@ NS.RegisterNamedMob(8907, {
 -- === END: 8907 ===
 
 -- === ENTRY: 16058 ===
--- generated: 2d745ad8019e
+-- generated: 9b8c7fdac5a5
 NS.RegisterNamedMob(16058, {
     name = "Volida",
     subtitle = "Forsaken · Theldren",
@@ -5649,7 +5553,6 @@ NS.RegisterNamedMob(16058, {
     summary = [=[
         Volida is a Forsaken frost mage, and is part of Theldren's team of gladiators at the Blackrock Depths arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27618,
@@ -5678,7 +5581,7 @@ NS.RegisterNamedMob(16058, {
 -- === END: 16058 ===
 
 -- === ENTRY: 9042 ===
--- generated: 73258faf0ba6
+-- generated: 8062aa7ea266
 NS.RegisterNamedMob(9042, {
     name = "Verek",
     subtitle = "Darkhound",
@@ -5696,7 +5599,6 @@ NS.RegisterNamedMob(9042, {
 
         Unlike the bloodhounds and bloodhound mastiffs in BRD, Verek is not particularly sensitive to stealthed characters. He is stunnable, while Stilgiss is not.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15042,
@@ -5720,7 +5622,7 @@ NS.RegisterNamedMob(9042, {
 -- === END: 9042 ===
 
 -- === ENTRY: 139896 ===
--- generated: 6ce7b8801658
+-- generated: d796593d1397
 NS.RegisterNamedMob(139896, {
     name = "Venture Co. Earthshaper (Blackrock Depths)",
     subtitle = "Goblin · Venture Company",
@@ -5737,7 +5639,6 @@ NS.RegisterNamedMob(139896, {
     summary = [=[
         Venture Co. Earthshapers are goblins located in the Dark Iron Highway in Blackrock Depths during Blackrock Depths (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268709,
@@ -5760,7 +5661,7 @@ NS.RegisterNamedMob(139896, {
 -- === END: 139896 ===
 
 -- === ENTRY: 8905 ===
--- generated: b5daf67e7c0d
+-- generated: 78ae111fa83d
 NS.RegisterNamedMob(8905, {
     name = "Warbringer Construct",
     subtitle = "Golem",
@@ -5774,7 +5675,6 @@ NS.RegisterNamedMob(8905, {
         { "Status", "Killable" },
     },
     summary = [=[Warbringer Constructs are golems found in the Hall of Crafting in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15621,
@@ -5800,7 +5700,7 @@ NS.RegisterNamedMob(8905, {
 -- === END: 8905 ===
 
 -- === ENTRY: 8915 ===
--- generated: 55d7b8ad64ef
+-- generated: 836dc0665f49
 NS.RegisterNamedMob(8915, {
     name = "Twilight's Hammer Ambassador",
     subtitle = "Twilight's Hammer",
@@ -5815,7 +5715,6 @@ NS.RegisterNamedMob(8915, {
     summary = [=[
         Twilight's Hammer Ambassadors are members of the Twilight's Hammer who have been sent to the Shadowforge Senate in the Imperial Seat in Blackrock Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12248,
@@ -5868,7 +5767,7 @@ NS.RegisterNamedMob(8915, {
 -- === END: 8915 ===
 
 -- === ENTRY: 139686 ===
--- generated: e88a1e906b50
+-- generated: e4257fe3e7dc
 NS.RegisterNamedMob(139686, {
     name = "Unbound Azerite (Blackrock Depths)",
     subtitle = "Azerite elemental",
@@ -5884,7 +5783,6 @@ NS.RegisterNamedMob(139686, {
     summary = [=[
         Unbound Azerite is an Azerite elemental located in Blackrock Depths during Blackrock Depths (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -5903,7 +5801,7 @@ NS.RegisterNamedMob(139686, {
 -- === END: 139686 ===
 
 -- === ENTRY: 139687 ===
--- generated: 6118fd3c340a
+-- generated: d69b42f498f0
 NS.RegisterNamedMob(139687, {
     name = "Unleashed Azerite (Blackrock Depths)",
     subtitle = "Azerite elemental",
@@ -5919,7 +5817,6 @@ NS.RegisterNamedMob(139687, {
     summary = [=[
         Unleashed Azerite are Azerite elementals located in Blackrock Depths during Blackrock Depths (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -5933,7 +5830,7 @@ NS.RegisterNamedMob(139687, {
 -- === END: 139687 ===
 
 -- === ENTRY: 139268 ===
--- generated: 9f9712ea34eb
+-- generated: b4021c3dd899
 NS.RegisterNamedMob(139268, {
     name = "Venture Co. Skyscorcher (Blackrock Depths)",
     subtitle = "Goblin · Venture Company",
@@ -5950,7 +5847,6 @@ NS.RegisterNamedMob(139268, {
     summary = [=[
         Venture Co. Skyscorchers are goblins located in Shadowforge City in Blackrock Depths during Blackrock Depths (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273647,

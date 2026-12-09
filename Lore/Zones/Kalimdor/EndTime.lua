@@ -27,7 +27,7 @@ NS.RegisterNamedMob(54512, {
 -- === END: 54512 ===
 
 -- === ENTRY: 54432 ===
--- generated: f1a51a6bb835
+-- generated: 37b460d58b04
 NS.RegisterNamedMob(54432, {
     name = "Murozond (tactics)",
     subtitle = "Infinite wyrm · Infinite dragonflight, Old Gods' forces",
@@ -42,7 +42,6 @@ NS.RegisterNamedMob(54432, {
         { "Status", "Killable" },
     },
     summary = [=[Murozond is the final boss in the End Time instance and the lord of the Infinite dragonflight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Temporal Blast",
@@ -167,7 +166,7 @@ NS.RegisterNamedMob(54432, {
 -- === END: 54432 ===
 
 -- === ENTRY: 54507 ===
--- generated: b1e60e71b08d
+-- generated: 73b2f2609bd8
 NS.RegisterNamedMob(54507, {
     name = "Time-Twisted Scourge Beast",
     subtitle = "Plague eruptor",
@@ -183,7 +182,6 @@ NS.RegisterNamedMob(54507, {
     summary = [=[
         Time-Twisted Scourge Beasts are plague eruptors mobs limping around the Ruby Dragonshrine in End Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101888,
@@ -232,7 +230,7 @@ NS.RegisterNamedMob(54701, {
 -- === END: 54701 ===
 
 -- === ENTRY: 54690 ===
--- generated: ecccd2d8eb7a
+-- generated: f8dc8372165b
 NS.RegisterNamedMob(54690, {
     name = "Time-Twisted Priest",
     subtitle = "High elf",
@@ -246,7 +244,6 @@ NS.RegisterNamedMob(54690, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Twisted Priests are high elven priests walking the Azure Dragonshrine in End Time.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102405,
@@ -267,7 +264,7 @@ NS.RegisterNamedMob(54690, {
 -- === END: 54690 ===
 
 -- === ENTRY: 54552 ===
--- generated: ddb1532e7a26
+-- generated: 1cee376398db
 NS.RegisterNamedMob(54552, {
     name = "Time-Twisted Breaker",
     subtitle = "Dragonspawn · Black dragonflight",
@@ -282,7 +279,6 @@ NS.RegisterNamedMob(54552, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Twisted Breakers are Black Dragonflight dragonspawns in the Obsidian Dragonshrine in End Time.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102132,
@@ -323,7 +319,7 @@ NS.RegisterNamedMob(54952, {
 -- === END: 54952 ===
 
 -- === ENTRY: 54431 ===
--- generated: 152e472244ae
+-- generated: a4e051f365b6
 NS.RegisterNamedMob(54431, {
     name = "Echo of Baine",
     subtitle = "Tauren",
@@ -337,7 +333,6 @@ NS.RegisterNamedMob(54431, {
         { "Status", "Killable" },
     },
     summary = [=[Echo of Baine is a boss to appear in the End Time instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101836,
@@ -427,7 +422,7 @@ NS.RegisterNamedMob(54431, {
 -- === END: 54431 ===
 
 -- === ENTRY: 54693 ===
--- generated: 45e82ebd3fbf
+-- generated: 6ef7ad687773
 NS.RegisterNamedMob(54693, {
     name = "Time-Twisted Rifleman",
     subtitle = "Dwarf",
@@ -441,7 +436,6 @@ NS.RegisterNamedMob(54693, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Twisted Riflemen are dwarven riflemen walking the Azure Dragonshrine in End Time.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102411,
@@ -462,7 +456,7 @@ NS.RegisterNamedMob(54693, {
 -- === END: 54693 ===
 
 -- === ENTRY: 54920 ===
--- generated: 8a81a7446484
+-- generated: 37ffccfb72e0
 NS.RegisterNamedMob(54920, {
     name = "Infinite Suppressor",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -479,7 +473,6 @@ NS.RegisterNamedMob(54920, {
     summary = [=[
         Infinite Suppressors are infinite dragonflight dragonspawn guarding the Hourglass of Time in End Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102601,
@@ -502,7 +495,7 @@ NS.RegisterNamedMob(54920, {
 -- === END: 54920 ===
 
 -- === ENTRY: 54923 ===
--- generated: 4bcf8190ac5e
+-- generated: 7c8f1d169295
 NS.RegisterNamedMob(54923, {
     name = "Infinite Warden",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -517,7 +510,6 @@ NS.RegisterNamedMob(54923, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Wardens are infinite dragonflight dragonspawn guarding the Hourglass of Time in End Time.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102599,
@@ -538,7 +530,7 @@ NS.RegisterNamedMob(54923, {
 -- === END: 54923 ===
 
 -- === ENTRY: 54687 ===
--- generated: b603000f8d99
+-- generated: 18f27c7e49eb
 NS.RegisterNamedMob(54687, {
     name = "Time-Twisted Footman",
     subtitle = "Human",
@@ -552,7 +544,6 @@ NS.RegisterNamedMob(54687, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Twisted Footmen are human footmen walking the Azure Dragonshrine in End Time.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101817,
@@ -604,7 +595,7 @@ NS.RegisterNamedMob(54688, {
 -- === END: 54688 ===
 
 -- === ENTRY: 54511 ===
--- generated: a0632b664279
+-- generated: 1a01113aacfe
 NS.RegisterNamedMob(54511, {
     name = "Time-Twisted Geist",
     subtitle = "Geist",
@@ -618,7 +609,6 @@ NS.RegisterNamedMob(54511, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Twisted Geists are geists mobs squirming around the Ruby Dragonshrine in End Time.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102066,
@@ -653,7 +643,7 @@ NS.RegisterNamedMob(54511, {
 -- === END: 54511 ===
 
 -- === ENTRY: 54517 ===
--- generated: 74cafd619d8e
+-- generated: ea310473346e
 NS.RegisterNamedMob(54517, {
     name = "Time-Twisted Shadowtalon",
     subtitle = "Eagle",
@@ -669,7 +659,6 @@ NS.RegisterNamedMob(54517, {
     summary = [=[
         Time-Twisted Shadowtalons are undead eagles swooping around the Ruby Dragonshrine in End Time. They can be found feasting on the corpse of a dead Time-Twisted Scourge Beast and are non-elite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee",
@@ -682,7 +671,7 @@ NS.RegisterNamedMob(54517, {
 -- === END: 54517 ===
 
 -- === ENTRY: 54553 ===
--- generated: 8245dfb7c370
+-- generated: 09867daabe9b
 NS.RegisterNamedMob(54553, {
     name = "Time-Twisted Seer",
     subtitle = "Dragonspawn · Black dragonflight",
@@ -699,7 +688,6 @@ NS.RegisterNamedMob(54553, {
     summary = [=[
         Time-Twisted Seers are black dragonflight dragonspawn found in the Obsidian Dragonshrine in End Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102158,
@@ -718,7 +706,7 @@ NS.RegisterNamedMob(54553, {
 -- === END: 54553 ===
 
 -- === ENTRY: 54544 ===
--- generated: 7a441b20d91c
+-- generated: 8276e201461a
 NS.RegisterNamedMob(54544, {
     name = "Echo of Tyrande",
     subtitle = "Night elf",
@@ -732,7 +720,6 @@ NS.RegisterNamedMob(54544, {
         { "Status", "Killable" },
     },
     summary = [=[Echo of Tyrande is a boss to appear in the End Time instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Moonbolt",
@@ -903,7 +890,7 @@ NS.RegisterNamedMob(54191, {
 -- === END: 54191 ===
 
 -- === ENTRY: 54543 ===
--- generated: ef2ab8efab8f
+-- generated: 82305af916c1
 NS.RegisterNamedMob(54543, {
     name = "Time-Twisted Drake",
     subtitle = "Drake · Black dragonflight",
@@ -918,7 +905,6 @@ NS.RegisterNamedMob(54543, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Twisted Drakes are Black Dragonflight drakes in the Obsidian Dragonshrine in End Time.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102134,
@@ -937,7 +923,7 @@ NS.RegisterNamedMob(54543, {
 -- === END: 54543 ===
 
 -- === ENTRY: 54445 ===
--- generated: 7ad904d03e5a
+-- generated: 4bbf675a4cdb
 NS.RegisterNamedMob(54445, {
     name = "Echo of Jaina",
     subtitle = "Human",
@@ -953,7 +939,6 @@ NS.RegisterNamedMob(54445, {
     summary = [=[
         Echo of Jaina is a boss to appear in the End Time instance. Players will need to find 16 splinters of her broken staff scattered across the Azure Dragonshrine as well as battling her time-twisted allies before it is possible to begin the encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101812,
@@ -1038,7 +1023,7 @@ NS.RegisterNamedMob(54445, {
 -- === END: 54445 ===
 
 -- === ENTRY: 54550 ===
--- generated: a424ef5c0353
+-- generated: 9669620ec575
 NS.RegisterNamedMob(54550, {
     name = "Undying Flame",
     subtitle = "Named Creature",
@@ -1049,7 +1034,6 @@ NS.RegisterNamedMob(54550, {
         { "Location", "Obsidian Dragonshrine, End Time" },
     },
     summary = [=[Undying Flames are flames summoned by Time-Twisted Seers at the Obsidian Dragonshrine of End Time.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102057,
@@ -1068,7 +1052,7 @@ NS.RegisterNamedMob(54550, {
 -- === END: 54550 ===
 
 -- === ENTRY: 54691 ===
--- generated: ab91b99c9275
+-- generated: 8565246b6ddb
 NS.RegisterNamedMob(54691, {
     name = "Time-Twisted Sorceress",
     subtitle = "High elf",
@@ -1082,7 +1066,6 @@ NS.RegisterNamedMob(54691, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Twisted Sorceresses are high elven sorcerers walking the Azure Dragonshrine in End Time.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101816,
@@ -1110,7 +1093,7 @@ NS.RegisterNamedMob(54691, {
 -- === END: 54691 ===
 
 -- === ENTRY: 54123 ===
--- generated: 28cae41a471f
+-- generated: e3aea4147b9b
 NS.RegisterNamedMob(54123, {
     name = "Echo of Sylvanas",
     subtitle = "Forsaken",
@@ -1124,7 +1107,6 @@ NS.RegisterNamedMob(54123, {
         { "Status", "Killable" },
     },
     summary = [=[Echo of Sylvanas is a boss to appear in the End Time instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "The Calling of the Highborne",

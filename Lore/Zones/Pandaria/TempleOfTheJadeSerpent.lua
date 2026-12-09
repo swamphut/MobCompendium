@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 109933 ===
--- generated: 9d18d455f832
+-- generated: c93d271c7af9
 NS.RegisterNamedMob(109933, {
     name = "Arbiter of the Inquisiiton",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(109933, {
     summary = [=[
         Arbiters of the Inquisiiton are man'ari eredar located in the Temple of the Jade Serpent during The Trial at the Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202861,
@@ -87,7 +86,7 @@ NS.RegisterNamedMob(57080, {
 -- === END: 57080 ===
 
 -- === ENTRY: 56732 ===
--- generated: 178d3570c21c
+-- generated: a181828132c8
 NS.RegisterNamedMob(56732, {
     name = "Liu Flameheart",
     subtitle = "Pandaren · Order of the Cloud Serpent",
@@ -105,7 +104,6 @@ NS.RegisterNamedMob(56732, {
     summary = [=[
         Liu Flameheart is a Priestess of the Jade Serpent. Apparently, one duty she performs is to train the Serpent Trainers, newer members of the order alongside their young Tamed Serpents, inside the inner courtyard of the temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106823,
@@ -209,7 +207,7 @@ NS.RegisterNamedMob(56732, {
 -- === END: 56732 ===
 
 -- === ENTRY: 57109 ===
--- generated: 4c86de7d4cf2
+-- generated: 4c79df05086a
 NS.RegisterNamedMob(57109, {
     name = "Minion of Doubt",
     subtitle = "Sha",
@@ -225,7 +223,6 @@ NS.RegisterNamedMob(57109, {
     summary = [=[
         Minion of Doubt are sha that are trying to kill, along with the Lesser Sha, the Serpent Warriors in the Terrace of the Twin Dragons in the Temple of the Jade Serpent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 110099,
@@ -244,7 +241,7 @@ NS.RegisterNamedMob(57109, {
 -- === END: 57109 ===
 
 -- === ENTRY: 200137 ===
--- generated: a4c57e0fb47e
+-- generated: c5bc5c5185a3
 NS.RegisterNamedMob(200137, {
     name = "Depraved Mistweaver",
     subtitle = "Pandaren",
@@ -259,7 +256,6 @@ NS.RegisterNamedMob(200137, {
     summary = [=[
         Depraved Mistweavers are pandaren found in the Terrace of the Twin Dragons in the Temple of the Jade Serpent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397914,
@@ -287,7 +283,7 @@ NS.RegisterNamedMob(200137, {
 -- === END: 200137 ===
 
 -- === ENTRY: 59598 ===
--- generated: 707b5b6801c1
+-- generated: 2ef7281e2f6e
 NS.RegisterNamedMob(59598, {
     name = "Lesser Sha",
     subtitle = "Sha",
@@ -303,7 +299,6 @@ NS.RegisterNamedMob(59598, {
     summary = [=[
         Lesser Sha are found in the Scrollkeeper's Sanctum in the Temple of the Jade Serpent. They are near literary characters that been brought to life. They are also found in the Terrace of the Twin Dragons trying to kill the Serpent Warriors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114599,
@@ -317,7 +312,7 @@ NS.RegisterNamedMob(59598, {
 -- === END: 59598 ===
 
 -- === ENTRY: 72726 ===
--- generated: f2ee19ddcef7
+-- generated: 02b8d3a4103e
 NS.RegisterNamedMob(72726, {
     name = "Ghost of Lin Da-Gu",
     subtitle = "Pandaren",
@@ -333,7 +328,6 @@ NS.RegisterNamedMob(72726, {
     summary = [=[
         Ghost of Lin Da-Gu is a pandaren summoned by interacting with Lin Family Scroll in the Heart of Jade in the Temple of the Jade Serpent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145887,
@@ -376,7 +370,7 @@ NS.RegisterNamedMob(72726, {
 -- === END: 72726 ===
 
 -- === ENTRY: 200131 ===
--- generated: 3db1c5543669
+-- generated: 7135b2fbde9a
 NS.RegisterNamedMob(200131, {
     name = "Sha-Touched Guardian",
     subtitle = "Pandaren",
@@ -391,7 +385,6 @@ NS.RegisterNamedMob(200131, {
     summary = [=[
         Sha-Touched Guardians are pandaren found in the Terrace of the Twin Dragons in the Temple of the Jade Serpent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397899,
@@ -414,7 +407,7 @@ NS.RegisterNamedMob(200131, {
 -- === END: 200131 ===
 
 -- === ENTRY: 56439 ===
--- generated: e25cfc48f88a
+-- generated: 5fe9aa7c557d
 NS.RegisterNamedMob(56439, {
     name = "Sha of Doubt",
     subtitle = "Sha",
@@ -431,7 +424,6 @@ NS.RegisterNamedMob(56439, {
     summary = [=[
         The Sha of Doubt is one of the seven prime sha after Anger, Despair, Fear, Hatred, and Violence and mostly tries to take over the Jade Forest, especially over the temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106736,
@@ -534,7 +526,7 @@ NS.RegisterNamedMob(56439, {
 -- === END: 56439 ===
 
 -- === ENTRY: 56511 ===
--- generated: de67e72f9e07
+-- generated: c74a5d284590
 NS.RegisterNamedMob(56511, {
     name = "Corrupt Living Water",
     subtitle = "Water elemental",
@@ -549,7 +541,6 @@ NS.RegisterNamedMob(56511, {
     summary = [=[
         Corrupt Living Waters are sha-corrupted water elementals found at the Fountain of the Everseeing in the Temple of the Jade Serpent. When destroyed, several Corrupt Droplets appear from them. They are also seen putting something into the waters of the fountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106653,
@@ -563,7 +554,7 @@ NS.RegisterNamedMob(56511, {
 -- === END: 56511 ===
 
 -- === ENTRY: 59547 ===
--- generated: e1fb3e54145d
+-- generated: a769f011c218
 NS.RegisterNamedMob(59547, {
     name = "Jiang (Temple of the Jade Serpent)",
     subtitle = "Pandaren",
@@ -578,7 +569,6 @@ NS.RegisterNamedMob(59547, {
     summary = [=[
         Jiang is a literary pandaren found in Scrollkeeper's Sanctum in the Temple of the Jade Serpent. He and Xiang have been brought to life by the sha bringing stories to life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114805,
@@ -620,7 +610,7 @@ NS.RegisterNamedMob(109396, {
 -- === END: 109396 ===
 
 -- === ENTRY: 109821 ===
--- generated: 47420379e955
+-- generated: 0657309586a5
 NS.RegisterNamedMob(109821, {
     name = "Lord Korithis",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -637,7 +627,6 @@ NS.RegisterNamedMob(109821, {
     summary = [=[
         Lord Korithis is an eredar found in the Heart of Jade in the Temple of the Jade Serpent. Korithis is the leader of the demonic invasion force attacking the temple, the Grandmaster, Monkey King and Priestess Summerpetal fought Korithis while Yu'lon fought his felbat Yigthregor. After the eredar is slain, Yu'lon bestows Fu Zan, the Wanderer's Companion to the Grandmaster.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202704,
@@ -670,7 +659,7 @@ NS.RegisterNamedMob(109821, {
 -- === END: 109821 ===
 
 -- === ENTRY: 110416 ===
--- generated: 17cc465fbda2
+-- generated: 828f05fce930
 NS.RegisterNamedMob(110416, {
     name = "Impling Pillager",
     subtitle = "Imp · Burning Legion",
@@ -688,7 +677,6 @@ NS.RegisterNamedMob(110416, {
     summary = [=[
         Impling Pillagers are imps located in the Temple of the Jade Serpent during The Trial at the Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182098,
@@ -845,7 +833,7 @@ NS.RegisterNamedMob("wise_mari", {
 -- === END: wise_mari ===
 
 -- === ENTRY: 109397 ===
--- generated: 068da618852f
+-- generated: cfdc9413c185
 NS.RegisterNamedMob(109397, {
     name = "Belphiar",
     subtitle = "Observer · Burning Legion",
@@ -860,7 +848,6 @@ NS.RegisterNamedMob(109397, {
         { "Status", "Killable" },
     },
     summary = [=[Belphiar is an observer located in the Temple of the Jade Serpent. He killed Lorewalker Stonestep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bad Breath",
@@ -887,7 +874,7 @@ NS.RegisterNamedMob(109397, {
 -- === END: 109397 ===
 
 -- === ENTRY: 59555 ===
--- generated: 6181a2c07dd4
+-- generated: 403cb6901bfb
 NS.RegisterNamedMob(59555, {
     name = "Haunting Sha",
     subtitle = "Sha",
@@ -902,7 +889,6 @@ NS.RegisterNamedMob(59555, {
     summary = [=[
         Haunting Sha are sha in the Temple of the Jade Serpent. They are responsible for making stories corrupted and come to life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114646,
@@ -916,7 +902,7 @@ NS.RegisterNamedMob(59555, {
 -- === END: 59555 ===
 
 -- === ENTRY: 200126 ===
--- generated: 51afeaf4dbc7
+-- generated: e5577d5cebfd
 NS.RegisterNamedMob(200126, {
     name = "Fallen Waterspeaker",
     subtitle = "Jinyu",
@@ -932,7 +918,6 @@ NS.RegisterNamedMob(200126, {
     summary = [=[
         Fallen Waterspeakers are jinyu found in the Fountain of the Everseeing and Terrace of the Twin Dragons in the Temple of the Jade Serpent. They have been corrupted by the Sha of Doubt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397888,
@@ -946,7 +931,7 @@ NS.RegisterNamedMob(200126, {
 -- === END: 200126 ===
 
 -- === ENTRY: 200388 ===
--- generated: 90a19d646cfa
+-- generated: 710cc7f099f8
 NS.RegisterNamedMob(200388, {
     name = "Malformed Sha",
     subtitle = "Sha",
@@ -960,7 +945,6 @@ NS.RegisterNamedMob(200388, {
         { "Status", "Killable" },
     },
     summary = [=[Malformed Sha are sha located in the Temple of the Jade Serpent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397503,
@@ -974,7 +958,7 @@ NS.RegisterNamedMob(200388, {
 -- === END: 200388 ===
 
 -- === ENTRY: 109394 ===
--- generated: d129b16fd842
+-- generated: 0e186999f3a0
 NS.RegisterNamedMob(109394, {
     name = "Torturer of the Inquisition",
     subtitle = "Inquisitor · Burning Legion",
@@ -989,7 +973,6 @@ NS.RegisterNamedMob(109394, {
         { "Status", "Killable" },
     },
     summary = [=[Torturer of the Inquisition is an inquisitor located in the Temple of the Jade Serpent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Expulse Shadows",
@@ -1018,7 +1001,7 @@ NS.RegisterNamedMob(109394, {
 -- === END: 109394 ===
 
 -- === ENTRY: 59552 ===
--- generated: 81f88b379fff
+-- generated: 589c973f8ddc
 NS.RegisterNamedMob(59552, {
     name = "The Crybaby Hozen",
     subtitle = "Hozen",
@@ -1034,7 +1017,6 @@ NS.RegisterNamedMob(59552, {
     summary = [=[
         The Crybaby Hozen is an elite hozen in the Scrollkeeper's Sanctum of the Temple of the Jade Serpent. It is a creature from pandaren literature brought to life by Haunting Sha.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396018,
@@ -1057,7 +1039,7 @@ NS.RegisterNamedMob(59552, {
 -- === END: 59552 ===
 
 -- === ENTRY: 59546 ===
--- generated: 340529d701b9
+-- generated: 1c98476f7aaf
 NS.RegisterNamedMob(59546, {
     name = "The Talking Fish",
     subtitle = "Carp",
@@ -1072,7 +1054,6 @@ NS.RegisterNamedMob(59546, {
     summary = [=[
         The Talking Fish is a carp found in the Scrollkeeper's Sanctum of the Temple of the Jade Serpent. It is from a pandaren literature that has been brought to life by Haunting Sha.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114811,
@@ -1100,7 +1081,7 @@ NS.RegisterNamedMob(59546, {
 -- === END: 59546 ===
 
 -- === ENTRY: 58826 ===
--- generated: 044c42e24c57
+-- generated: ce122d0e3b22
 NS.RegisterNamedMob(58826, {
     name = "Zao Sunseeker",
     subtitle = "Pandaren",
@@ -1117,7 +1098,6 @@ NS.RegisterNamedMob(58826, {
 
         In the library, he starts shooting the suns while helping the players. After the suns are destroyed, he becomes corrupted by Sha of Doubt and tries to kill the players that he describes as "mirages".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 112084,
@@ -1150,7 +1130,7 @@ NS.RegisterNamedMob(58826, {
 -- === END: 58826 ===
 
 -- === ENTRY: 65317 ===
--- generated: 5e869d588187
+-- generated: 1a534485322d
 NS.RegisterNamedMob(65317, {
     name = "Xiang",
     subtitle = "Pandaren",
@@ -1165,7 +1145,6 @@ NS.RegisterNamedMob(65317, {
     summary = [=[
         Xiang is a literary pandaren found in Scrollkeeper's Sanctum in the Temple of the Jade Serpent. He and Jiang have been brought to life by the sha bringing stories to life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114805,
@@ -1310,7 +1289,7 @@ NS.RegisterNamedMob(56843, {
 -- === END: 56843 ===
 
 -- === ENTRY: 109395 ===
--- generated: 99f3b9498f0d
+-- generated: ae6443e41707
 NS.RegisterNamedMob(109395, {
     name = "Soulflayer of the Inquisiton",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1327,7 +1306,6 @@ NS.RegisterNamedMob(109395, {
     summary = [=[
         Soulflayers of the Inquisiton are man'ari eredar located in the Temple of the Jade Serpent during The Trial at the Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202703,
@@ -1355,7 +1333,7 @@ NS.RegisterNamedMob(109395, {
 -- === END: 109395 ===
 
 -- === ENTRY: 200387 ===
--- generated: 5c65285bf3b6
+-- generated: a6110012e574
 NS.RegisterNamedMob(200387, {
     name = "Shambling Infester",
     subtitle = "Sha",
@@ -1370,7 +1348,6 @@ NS.RegisterNamedMob(200387, {
     summary = [=[
         Shambling Infesters are large sha found in the Terrace of the Twin Dragons in the Temple of the Jade Serpent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398300,
@@ -1391,7 +1368,7 @@ NS.RegisterNamedMob(200387, {
 -- === END: 200387 ===
 
 -- === ENTRY: 59051 ===
--- generated: 0ddc6ff0d4ef
+-- generated: f6d9d7dbd082
 NS.RegisterNamedMob(59051, {
     name = "Strife and Peril",
     subtitle = "Mistlurker",
@@ -1410,7 +1387,6 @@ NS.RegisterNamedMob(59051, {
 
         The legend says when Osong traveled to Kun'lai plains, he encountered the two of them. As more the yaungol attacked them, the more powerful they became, when he left them alone, it shrank to nothingness.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114571,
@@ -1443,7 +1419,7 @@ NS.RegisterNamedMob(59051, {
 -- === END: 59051 ===
 
 -- === ENTRY: 56915 ===
--- generated: 61635a2ca89d
+-- generated: 6960fb85913a
 NS.RegisterNamedMob(56915, {
     name = "Sun",
     subtitle = "Animated object",
@@ -1458,7 +1434,6 @@ NS.RegisterNamedMob(56915, {
     summary = [=[
         The five suns are literary animated objects originating from the Corrupted Scroll containing the tale of Zao Sunseeker and attempts to burn the library and the hero down. They're part of the Lorewalker Stonestep encounter in the Scrollkeeper's Sanctum, Temple of the Jade Serpent. It's said that they caused great wildfires and Zao eliminated them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107223,
@@ -1472,7 +1447,7 @@ NS.RegisterNamedMob(56915, {
 -- === END: 56915 ===
 
 -- === ENTRY: 59553 ===
--- generated: 4996fd108fc0
+-- generated: 948f5433712b
 NS.RegisterNamedMob(59553, {
     name = "The Songbird Queen",
     subtitle = "Crane",
@@ -1488,7 +1463,6 @@ NS.RegisterNamedMob(59553, {
     summary = [=[
         The Songbird Queen is a crane that can be found in the Scrollkeeper's Sanctum of the Temple of the Jade Serpent. The Songbird Queen most likely comes from the pandaren literature that been brought to life by Haunting Sha.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114826,
@@ -1502,7 +1476,7 @@ NS.RegisterNamedMob(59553, {
 -- === END: 59553 ===
 
 -- === ENTRY: 59545 ===
--- generated: 6441b0791dba
+-- generated: f9742c37cc17
 NS.RegisterNamedMob(59545, {
     name = "The Golden Beetle",
     subtitle = "Beetle",
@@ -1516,7 +1490,6 @@ NS.RegisterNamedMob(59545, {
         { "Status", "Killable" },
     },
     summary = [=[The Golden Beetle is a beetle found in the Scrollkeeper's Sanctum of Temple of the Jade Serpent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128051,
@@ -1537,7 +1510,7 @@ NS.RegisterNamedMob(59545, {
 -- === END: 59545 ===
 
 -- === ENTRY: 59544 ===
--- generated: eaacef71e543
+-- generated: 914b0d5434e2
 NS.RegisterNamedMob(59544, {
     name = "The Nodding Tiger",
     subtitle = "Tiger",
@@ -1553,7 +1526,6 @@ NS.RegisterNamedMob(59544, {
     summary = [=[
         The Nodding Tiger is an elite tiger in the Scrollkeeper's Sanctum of the Temple of the Jade Serpent. It is a creature from pandaren literature brought to life by Haunting Sha.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59544,
@@ -1753,7 +1725,7 @@ NS.RegisterNamedMob(56784, {
 -- === END: 56784 ===
 
 -- === ENTRY: 109438 ===
--- generated: a6e15ec36240
+-- generated: c2e703a74688
 NS.RegisterNamedMob(109438, {
     name = "Wrathguard Felstriker",
     subtitle = "Wrathguard · Burning Legion",
@@ -1769,7 +1741,6 @@ NS.RegisterNamedMob(109438, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Felstrikers are wrathguard located in the Temple of the Jade Serpent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204087,

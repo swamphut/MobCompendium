@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 138082 ===
--- generated: fac00da7ce79
+-- generated: cf57f17309ac
 NS.RegisterNamedMob(138082, {
     name = "Belligerent Supporter",
     subtitle = "Goblin",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(138082, {
     summary = [=[
         Belligerent Supporters are goblins located in Crapopolis in the MOTHERLODE!! As their name indicates, they are footbomb supporters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278706,
@@ -34,7 +33,7 @@ NS.RegisterNamedMob(138082, {
 -- === END: 138082 ===
 
 -- === ENTRY: 138369 ===
--- generated: 85efefeafaa2
+-- generated: 698c90660954
 NS.RegisterNamedMob(138369, {
     name = "Footbomb Hooligan",
     subtitle = "Goblin",
@@ -50,7 +49,6 @@ NS.RegisterNamedMob(138369, {
     summary = [=[
         Footbomb Hooligans are goblins located in Crapopolis in the MOTHERLODE!! As their name indicates, they are footbomb hooligans.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278702,
@@ -69,7 +67,7 @@ NS.RegisterNamedMob(138369, {
 -- === END: 138369 ===
 
 -- === ENTRY: 133482 ===
--- generated: 5a24707a4ab9
+-- generated: 01aa10a9c079
 NS.RegisterNamedMob(133482, {
     name = "Crawler Mine (Motherlode)",
     subtitle = "Bombling",
@@ -82,7 +80,6 @@ NS.RegisterNamedMob(133482, {
         { "Location", "Motherlode" },
     },
     summary = [=[Crawler Mines are bomblings located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262348,
@@ -105,7 +102,7 @@ NS.RegisterNamedMob(133482, {
 -- === END: 133482 ===
 
 -- === ENTRY: 130435 ===
--- generated: 000109294d7f
+-- generated: 8658317685db
 NS.RegisterNamedMob(130435, {
     name = "Addled Thug",
     subtitle = "Hobgoblin",
@@ -123,7 +120,6 @@ NS.RegisterNamedMob(130435, {
 
         They are able to see through stealth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263636,
@@ -216,7 +212,7 @@ NS.RegisterNamedMob(129214, {
 -- === END: 129214 ===
 
 -- === ENTRY: 140615 ===
--- generated: 8c9702a40c70
+-- generated: d08acbf6f064
 NS.RegisterNamedMob(140615, {
     name = "Butchie",
     subtitle = "Goblin · Venture Company",
@@ -231,7 +227,6 @@ NS.RegisterNamedMob(140615, {
         { "Status", "Killable" },
     },
     summary = [=[Butchie is a goblin located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275435,
@@ -259,7 +254,7 @@ NS.RegisterNamedMob(140615, {
 -- === END: 140615 ===
 
 -- === ENTRY: 144286 ===
--- generated: 2bcee0db7275
+-- generated: 45056cac70c5
 NS.RegisterNamedMob(144286, {
     name = "Asset Manager",
     subtitle = "Goblin",
@@ -273,7 +268,6 @@ NS.RegisterNamedMob(144286, {
         { "Status", "Killable" },
     },
     summary = [=[Asset Managers are goblins located in Rocketzan in the MOTHERLODE!!]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276304,
@@ -287,7 +281,7 @@ NS.RegisterNamedMob(144286, {
 -- === END: 144286 ===
 
 -- === ENTRY: 137713 ===
--- generated: 888782e4d019
+-- generated: f90bb85ba7ad
 NS.RegisterNamedMob(137713, {
     name = "Big Money Crab",
     subtitle = "Deepsea crab",
@@ -301,7 +295,6 @@ NS.RegisterNamedMob(137713, {
         { "Status", "Killable" },
     },
     summary = [=[Big Money Crabs are deepsea crabs located at the Platinum Sands in the MOTHERLODE!!]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270866,
@@ -317,7 +310,7 @@ NS.RegisterNamedMob(137713, {
 -- === END: 137713 ===
 
 -- === ENTRY: 133593 ===
--- generated: dbcb7daab62a
+-- generated: c95323a07f80
 NS.RegisterNamedMob(133593, {
     name = "Expert Technician",
     subtitle = "Human",
@@ -331,7 +324,6 @@ NS.RegisterNamedMob(133593, {
         { "Status", "Killable" },
     },
     summary = [=[Expert Technicians are humans located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262540,
@@ -397,7 +389,7 @@ NS.RegisterNamedMob(136688, {
 -- === END: 136688 ===
 
 -- === ENTRY: 129802 ===
--- generated: efd321ab3363
+-- generated: c8f204077d13
 NS.RegisterNamedMob(129802, {
     name = "Earthrager",
     subtitle = "Azerite elemental",
@@ -411,7 +403,6 @@ NS.RegisterNamedMob(129802, {
         { "Status", "Killable" },
     },
     summary = [=[Earthragers are Azerite elementals summoned by Azerokk in Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257544,
@@ -442,7 +433,7 @@ NS.RegisterNamedMob(129802, {
 -- === END: 129802 ===
 
 -- === ENTRY: 140912 ===
--- generated: 737f959faadd
+-- generated: d68f33786a1e
 NS.RegisterNamedMob(140912, {
     name = "Rally Bigbombs",
     subtitle = "Goblin · Venture Company",
@@ -459,7 +450,6 @@ NS.RegisterNamedMob(140912, {
     summary = [=[
         Rally Bigbombs is a goblin located in R&D in the Motherlode. He used to be Jastor Gallywix's chief weapons researcher before he took a huge payday to work for the Venture Company. As such, Jastor ordered his death. His explosives are empowered with Azerite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275786,
@@ -493,7 +483,7 @@ NS.RegisterNamedMob(140912, {
 -- === END: 140912 ===
 
 -- === ENTRY: 140837 ===
--- generated: 0b5ef9788f5a
+-- generated: 415297b1104a
 NS.RegisterNamedMob(140837, {
     name = "Enslaved Rockfury",
     subtitle = "Azerite elemental",
@@ -507,7 +497,6 @@ NS.RegisterNamedMob(140837, {
         { "Status", "Killable" },
     },
     summary = [=[Enslaved Rockfuries are Azerite elementals summoned by Butchie in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268702,
@@ -570,7 +559,7 @@ NS.RegisterNamedMob(129227, {
 -- === END: 129227 ===
 
 -- === ENTRY: 134012 ===
--- generated: 533361488006
+-- generated: b744ea9c4483
 NS.RegisterNamedMob(134012, {
     name = "Taskmaster Askari",
     subtitle = "Orc",
@@ -584,7 +573,6 @@ NS.RegisterNamedMob(134012, {
         { "Status", "Killable" },
     },
     summary = [=[Taskmaster Askari is an orc located in Lucky Strike Mines in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263583,
@@ -627,7 +615,7 @@ NS.RegisterNamedMob(134012, {
 -- === END: 134012 ===
 
 -- === ENTRY: 136643 ===
--- generated: 734563884e20
+-- generated: e31773795647
 NS.RegisterNamedMob(136643, {
     name = "Azerite Extractor (Motherlode)",
     subtitle = "Extractor · Venture Company",
@@ -644,7 +632,6 @@ NS.RegisterNamedMob(136643, {
     summary = [=[
         Azerite Extractors are extractors operated by Fanatical Drillers located in Lucky Strike Mines in the Motherlode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268415,
@@ -672,7 +659,7 @@ NS.RegisterNamedMob(136643, {
 -- === END: 136643 ===
 
 -- === ENTRY: 133345 ===
--- generated: 31c79c4ff067
+-- generated: b428bc227d59
 NS.RegisterNamedMob(133345, {
     name = "Feckless Assistant",
     subtitle = "Goblin",
@@ -686,7 +673,6 @@ NS.RegisterNamedMob(133345, {
         { "Status", "Killable" },
     },
     summary = [=[Feckless Assistants are goblins located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263103,
@@ -725,7 +711,7 @@ NS.RegisterNamedMob(133345, {
 -- === END: 133345 ===
 
 -- === ENTRY: 134232 ===
--- generated: e95b9b721938
+-- generated: 2443041dac18
 NS.RegisterNamedMob(134232, {
     name = "Hired Assassin",
     subtitle = "Orc · Venture Company",
@@ -740,7 +726,6 @@ NS.RegisterNamedMob(134232, {
         { "Status", "Killable" },
     },
     summary = [=[Hired Assassins are orcs located in Crapopolis in the MOTHERLODE!!]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267354,
@@ -780,7 +765,7 @@ NS.RegisterNamedMob(134232, {
 -- === END: 134232 ===
 
 -- === ENTRY: 130635 ===
--- generated: 83cb0d03ef65
+-- generated: e0c1c92168dc
 NS.RegisterNamedMob(130635, {
     name = "Stonefury",
     subtitle = "Azerite elemental",
@@ -794,7 +779,6 @@ NS.RegisterNamedMob(130635, {
         { "Status", "Killable" },
     },
     summary = [=[Stonefury is an Azerite elemental located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268702,
@@ -817,7 +801,7 @@ NS.RegisterNamedMob(130635, {
 -- === END: 130635 ===
 
 -- === ENTRY: 130488 ===
--- generated: 0cd6092bcea1
+-- generated: 85180ee2a7f7
 NS.RegisterNamedMob(130488, {
     name = "Mech Jockey",
     subtitle = "Goblin",
@@ -831,7 +815,6 @@ NS.RegisterNamedMob(130488, {
         { "Status", "Killable" },
     },
     summary = [=[Mech Jockeys are goblins located in Crapopolis in the MOTHERLODE!!]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267433,
@@ -876,7 +859,7 @@ NS.RegisterNamedMob(130488, {
 -- === END: 130488 ===
 
 -- === ENTRY: 130437 ===
--- generated: f23139864e03
+-- generated: 4ff39f7bcb4a
 NS.RegisterNamedMob(130437, {
     name = "Mine Rat (Motherlode)",
     subtitle = "Kobold",
@@ -890,7 +873,6 @@ NS.RegisterNamedMob(130437, {
         { "Status", "Killable" },
     },
     summary = [=[Mine Rats are kobolds located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263209,
@@ -904,7 +886,7 @@ NS.RegisterNamedMob(130437, {
 -- === END: 130437 ===
 
 -- === ENTRY: 136470 ===
--- generated: 993e94309eb4
+-- generated: 04e456f232ae
 NS.RegisterNamedMob(136470, {
     name = "Refreshment Vendor",
     subtitle = "Goblin",
@@ -920,7 +902,6 @@ NS.RegisterNamedMob(136470, {
     summary = [=[
         Refreshment Vendors are goblins located in Crapopolis in the MOTHERLODE!! They seem to be high on Kaja'Cola, spouting out random ideas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280604,
@@ -976,7 +957,7 @@ NS.RegisterNamedMob(136470, {
 -- === END: 136470 ===
 
 -- === ENTRY: 130485 ===
--- generated: 42a92f1f28f2
+-- generated: 4e06c00a8e2a
 NS.RegisterNamedMob(130485, {
     name = "Mechanized Peacekeeper",
     subtitle = "Crowd pummeler",
@@ -991,7 +972,6 @@ NS.RegisterNamedMob(130485, {
         { "Status", "Killable" },
     },
     summary = [=[Mechanized Peacekeepers are crowd pummelers located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263628,
@@ -1038,7 +1018,7 @@ NS.RegisterNamedMob(130485, {
 -- === END: 130485 ===
 
 -- === ENTRY: 133963 ===
--- generated: ad4be0fd9468
+-- generated: c9abc75facb8
 NS.RegisterNamedMob(133963, {
     name = "Test Subject (rat)",
     subtitle = "Rat",
@@ -1052,7 +1032,6 @@ NS.RegisterNamedMob(133963, {
         { "Status", "Killable" },
     },
     summary = [=[Test Subjects are rats located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268815,
@@ -1071,7 +1050,7 @@ NS.RegisterNamedMob(133963, {
 -- === END: 133963 ===
 
 -- === ENTRY: 137029 ===
--- generated: 743757844784
+-- generated: 489cd282b5a6
 NS.RegisterNamedMob(137029, {
     name = "Ordnance Specialist",
     subtitle = "Goblin",
@@ -1086,7 +1065,6 @@ NS.RegisterNamedMob(137029, {
         { "Status", "Killable" },
     },
     summary = [=[Ordnance Specialists are goblins located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269090,
@@ -1109,7 +1087,7 @@ NS.RegisterNamedMob(137029, {
 -- === END: 137029 ===
 
 -- === ENTRY: 130436 ===
--- generated: d0cb73bcf1be
+-- generated: 1090ddf57de3
 NS.RegisterNamedMob(130436, {
     name = "Off-Duty Laborer",
     subtitle = "Named Creature",
@@ -1124,7 +1102,6 @@ NS.RegisterNamedMob(130436, {
     summary = [=[
         Off-Duty Laborers are jungle trolls, humans, Dark Iron dwarves, and goblins located in Crapopolis in the Motherlode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258674,
@@ -1154,7 +1131,7 @@ NS.RegisterNamedMob(130436, {
 -- === END: 130436 ===
 
 -- === ENTRY: 140775 ===
--- generated: 1629325b7958
+-- generated: 82ef43ea600e
 NS.RegisterNamedMob(140775, {
     name = "Resonant Pillar",
     subtitle = "Named Creature",
@@ -1165,7 +1142,6 @@ NS.RegisterNamedMob(140775, {
         { "Location", "Motherlode" },
     },
     summary = [=[Resonant Pillar is located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275417,
@@ -1179,7 +1155,7 @@ NS.RegisterNamedMob(140775, {
 -- === END: 140775 ===
 
 -- === ENTRY: 134005 ===
--- generated: 2958a4629511
+-- generated: f5779487501a
 NS.RegisterNamedMob(134005, {
     name = "Shalebiter",
     subtitle = "Gyreworm",
@@ -1193,7 +1169,6 @@ NS.RegisterNamedMob(134005, {
         { "Status", "Killable" },
     },
     summary = [=[Shalebiter is a gyreworm located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263262,
@@ -1207,7 +1182,7 @@ NS.RegisterNamedMob(134005, {
 -- === END: 134005 ===
 
 -- === ENTRY: 142625 ===
--- generated: 1947e2144811
+-- generated: 279205c5b2dd
 NS.RegisterNamedMob(142625, {
     name = "Ledley the Bold",
     subtitle = "Goblin",
@@ -1221,7 +1196,6 @@ NS.RegisterNamedMob(142625, {
         { "Status", "Killable" },
     },
     summary = [=[Ledley the Bold is a goblin located in Crapopolis in the MOTHERLODE!!]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278673,
@@ -1248,7 +1222,7 @@ NS.RegisterNamedMob(142625, {
 -- === END: 142625 ===
 
 -- === ENTRY: rowdy_reveler ===
--- generated: 76cd94b7c751
+-- generated: 57984d907e7f
 NS.RegisterNamedMob("rowdy_reveler", {
     name = "Rowdy Reveler",
     subtitle = "Goblin",
@@ -1262,7 +1236,6 @@ NS.RegisterNamedMob("rowdy_reveler", {
         { "Status", "Killable" },
     },
     summary = [=[Rowdy Reveler are goblins located in Crapopolis in the MOTHERLODE!!]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276304,
@@ -1380,7 +1353,7 @@ NS.RegisterNamedMob(129232, {
 -- === END: 129232 ===
 
 -- === ENTRY: 137940 ===
--- generated: 864919d09e8e
+-- generated: b83185c4f694
 NS.RegisterNamedMob(137940, {
     name = "Safety Shark",
     subtitle = "Shark",
@@ -1394,7 +1367,6 @@ NS.RegisterNamedMob(137940, {
         { "Status", "Killable" },
     },
     summary = [=[Safety Sharks are sharks located in Plume Lake in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257478,
@@ -1430,7 +1402,7 @@ NS.RegisterNamedMob("posh_vacationer", {
 -- === END: posh_vacationer ===
 
 -- === ENTRY: venture_co_skyscorcher ===
--- generated: 39896c1a85cd
+-- generated: bcdc5a04f192
 NS.RegisterNamedMob("venture_co_skyscorcher", {
     name = "Venture Co. Skyscorcher",
     subtitle = "Goblin · Venture Company",
@@ -1445,7 +1417,6 @@ NS.RegisterNamedMob("venture_co_skyscorcher", {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Skyscorchers are goblins located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262513,
@@ -1473,7 +1444,7 @@ NS.RegisterNamedMob("venture_co_skyscorcher", {
 -- === END: venture_co_skyscorcher ===
 
 -- === ENTRY: 130653 ===
--- generated: f57de85e56f3
+-- generated: 4a54a271ff31
 NS.RegisterNamedMob(130653, {
     name = "Wanton Sapper",
     subtitle = "Goblin · Venture Company",
@@ -1488,7 +1459,6 @@ NS.RegisterNamedMob(130653, {
         { "Status", "Killable" },
     },
     summary = [=[Wanton Sappers are goblins located in Lucky Strike Mines in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268712,
@@ -1525,7 +1495,7 @@ NS.RegisterNamedMob(130653, {
 -- === END: 130653 ===
 
 -- === ENTRY: 136934 ===
--- generated: 6b4e83fb55b9
+-- generated: d3d4250cf421
 NS.RegisterNamedMob(136934, {
     name = "Weapons Tester",
     subtitle = "Jungle troll",
@@ -1539,7 +1509,6 @@ NS.RegisterNamedMob(136934, {
         { "Status", "Killable" },
     },
     summary = [=[Weapons Testers are jungle trolls located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268846,
@@ -1562,7 +1531,7 @@ NS.RegisterNamedMob(136934, {
 -- === END: 136934 ===
 
 -- === ENTRY: 133430 ===
--- generated: 5a11cd8248c8
+-- generated: 2469aa1d96cb
 NS.RegisterNamedMob(133430, {
     name = "Venture Co. Mastermind",
     subtitle = "Goblin · Venture Company",
@@ -1577,7 +1546,6 @@ NS.RegisterNamedMob(133430, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Masterminds are goblins located in R&D in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262947,
@@ -1609,7 +1577,7 @@ NS.RegisterNamedMob(133430, {
 -- === END: 133430 ===
 
 -- === ENTRY: 133463 ===
--- generated: 7ca4184d8003
+-- generated: a1633aa5235d
 NS.RegisterNamedMob(133463, {
     name = "Venture Co. War Machine",
     subtitle = "Shredder · Venture Company",
@@ -1624,7 +1592,6 @@ NS.RegisterNamedMob(133463, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. War Machines are shredders located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269099,
@@ -1645,7 +1612,7 @@ NS.RegisterNamedMob(133463, {
 -- === END: 133463 ===
 
 -- === ENTRY: 130661 ===
--- generated: 59e2550660a8
+-- generated: 7886ffe63030
 NS.RegisterNamedMob(130661, {
     name = "Venture Co. Earthshaper",
     subtitle = "Goblin · Venture Company",
@@ -1660,7 +1627,6 @@ NS.RegisterNamedMob(130661, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Earthshapers are goblins located in Lucky Strike Mines in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268709,
@@ -1694,7 +1660,7 @@ NS.RegisterNamedMob(130661, {
 -- === END: 130661 ===
 
 -- === ENTRY: 133432 ===
--- generated: 49ccd438239f
+-- generated: adefa0c831a0
 NS.RegisterNamedMob(133432, {
     name = "Venture Co. Alchemist",
     subtitle = "Goblin · Venture Company",
@@ -1709,7 +1675,6 @@ NS.RegisterNamedMob(133432, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Alchemists are goblins located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262268,
@@ -1734,7 +1699,7 @@ NS.RegisterNamedMob(133432, {
 -- === END: 133432 ===
 
 -- === ENTRY: 140902 ===
--- generated: c118d0a2e4a8
+-- generated: d39bb8bb0a12
 NS.RegisterNamedMob(140902, {
     name = "Vog'rish, the Ascended",
     subtitle = "Ogre",
@@ -1748,7 +1713,6 @@ NS.RegisterNamedMob(140902, {
         { "Status", "Killable" },
     },
     summary = [=[Vog'rish, the Ascended is an ogre located in the Motherlode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275598,

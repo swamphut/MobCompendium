@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 506 ===
--- generated: ebede99ee9ed
+-- generated: 295500b126ce
 NS.RegisterNamedMob(506, {
     name = "Sergeant Brashclaw",
     subtitle = "Gnoll · Riverpaw pack",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(506, {
     summary = [=[
         Sergeant Brashclaw is a rare gnoll found in a gnoll camp in Westfall. He is on a 2-3 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -52,7 +51,7 @@ NS.RegisterNamedMob(506, {
 -- === END: 506 ===
 
 -- === ENTRY: 834 ===
--- generated: af1f7411acf5
+-- generated: 50fe2e977ef1
 NS.RegisterNamedMob(834, {
     name = "Coyote",
     subtitle = "Coyote",
@@ -66,7 +65,6 @@ NS.RegisterNamedMob(834, {
         { "Status", "Killable" },
     },
     summary = [=[Coyotes are coyotes found in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80362,
@@ -84,7 +82,7 @@ NS.RegisterNamedMob(834, {
 -- === END: 834 ===
 
 -- === ENTRY: 594 ===
--- generated: ce9e9896371a
+-- generated: a169b5c1e799
 NS.RegisterNamedMob(594, {
     name = "Defias Henchman",
     subtitle = "Human · Defias Brotherhood",
@@ -100,7 +98,6 @@ NS.RegisterNamedMob(594, {
     summary = [=[
         Defias Henchmen are humans of the Defias Brotherhood that can be found attacking Sentinel Hill in Westfall. Before the Shattering they could be found in the Deadmines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3248,
@@ -173,7 +170,7 @@ NS.RegisterNamedMob(6250, {
 -- === END: 6250 ===
 
 -- === ENTRY: 449 ===
--- generated: d2bab6403df8
+-- generated: b3ae106110c9
 NS.RegisterNamedMob(449, {
     name = "Defias Knuckleduster",
     subtitle = "Human · Defias Brotherhood",
@@ -190,7 +187,6 @@ NS.RegisterNamedMob(449, {
     summary = [=[
         Defias Knuckledusters are members of the Defias Brotherhood found attacking Sentinel Hill in Westfall. Before the Cataclysm, they could be most often found patrolling the Dagger Hills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80597,
@@ -222,7 +218,7 @@ NS.RegisterNamedMob(449, {
 -- === END: 449 ===
 
 -- === ENTRY: 42669 ===
--- generated: 2c013d646233
+-- generated: 4cbef2087961
 NS.RegisterNamedMob(42669, {
     name = "Chasm Slime",
     subtitle = "Ooze",
@@ -236,7 +232,6 @@ NS.RegisterNamedMob(42669, {
         { "Status", "Killable" },
     },
     summary = [=[Chasm Slimes are oozelings located in the Raging Chasm in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80570,
@@ -258,7 +253,7 @@ NS.RegisterNamedMob(42669, {
 -- === END: 42669 ===
 
 -- === ENTRY: 6180 ===
--- generated: ba0e4c2fb72c
+-- generated: ed212710b7b6
 NS.RegisterNamedMob(6180, {
     name = "Defias Raider",
     subtitle = "Human · Defias Brotherhood",
@@ -277,7 +272,6 @@ NS.RegisterNamedMob(6180, {
 
         Before the Cataclysm, they were attacking Daphne Stilwell in Dagger Hills in during The Tome of Valor (4).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7165,
@@ -306,7 +300,7 @@ NS.RegisterNamedMob(6180, {
 -- === END: 6180 ===
 
 -- === ENTRY: 596 ===
--- generated: 8272c20ae561
+-- generated: 4645d2041826
 NS.RegisterNamedMob(596, {
     name = "Brainwashed Noble",
     subtitle = "Human",
@@ -324,7 +318,6 @@ NS.RegisterNamedMob(596, {
 
         There are now two nobles in the new Deadmines; these new nobles don't polymorph like their classic counterpart, but possess even more powerful abilities.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36032,
@@ -375,7 +368,7 @@ NS.RegisterNamedMob(596, {
 -- === END: 596 ===
 
 -- === ENTRY: 589 ===
--- generated: 89773847d1bf
+-- generated: fc2d2c33c4e7
 NS.RegisterNamedMob(589, {
     name = "Defias Pillager",
     subtitle = "Human · Defias Brotherhood",
@@ -395,7 +388,6 @@ NS.RegisterNamedMob(589, {
 
         In Classic, they are feared because of their high damage fireballs. Another factor in this mob's lethality is its often close clustering with other Pillagers and nearby Defias Looters. A combination of a Pillager's Frost Armor, Looter's Disarm, and Looter's Backstab make tangling with two mobs a nearly impossible task for the level 14-16 quester. Pillagers are still dangerous when their level is green, taking out huge chunks of health even with the occasional resist.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79857,
@@ -439,7 +431,7 @@ NS.RegisterNamedMob(589, {
 -- === END: 589 ===
 
 -- === ENTRY: 590 ===
--- generated: 9dc69efde8ab
+-- generated: fecf1da4b410
 NS.RegisterNamedMob(590, {
     name = "Defias Looter",
     subtitle = "Human",
@@ -453,7 +445,6 @@ NS.RegisterNamedMob(590, {
         { "Status", "Killable" },
     },
     summary = [=[Defias Looters are part of the Defias Brotherhood located in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -484,7 +475,7 @@ NS.RegisterNamedMob(590, {
 -- === END: 590 ===
 
 -- === ENTRY: 520 ===
--- generated: b4d73859c552
+-- generated: b9070f4f5b7d
 NS.RegisterNamedMob(520, {
     name = "Brack",
     subtitle = "Murloc · Westfall murlocs",
@@ -501,7 +492,6 @@ NS.RegisterNamedMob(520, {
     summary = [=[
         Brack is a rare mob murloc found patrolling the Longshore coastline in Westfall together with Slark. He runs quickly, so catching him without pulling any of his murloc friends can be difficult. He is on a 2-3 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -533,7 +523,7 @@ NS.RegisterNamedMob(520, {
 -- === END: 520 ===
 
 -- === ENTRY: 42342 ===
--- generated: f3aeefab3beb
+-- generated: 81d421e5490d
 NS.RegisterNamedMob(42342, {
     name = "Energized Harvest Reaper",
     subtitle = "Harvest golem",
@@ -549,7 +539,6 @@ NS.RegisterNamedMob(42342, {
     summary = [=[
         Energized Harvest Reapers are harvest golems located at the Molsen Farm, Alexston Farmstead, and above Gold Coast Quarry in Westfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80572,
@@ -572,7 +561,7 @@ NS.RegisterNamedMob(42342, {
 -- === END: 42342 ===
 
 -- === ENTRY: 599 ===
--- generated: c03983f65477
+-- generated: e7ca6e81f589
 NS.RegisterNamedMob(599, {
     name = "Marisa du'Paige",
     subtitle = "Human · Defias Brotherhood",
@@ -587,7 +576,6 @@ NS.RegisterNamedMob(599, {
         { "Status", "Killable" },
     },
     summary = [=[Marisa du'Paige is a rare human mage that spawns in the caves outside the Deadmines instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79860,
@@ -626,7 +614,7 @@ NS.RegisterNamedMob(599, {
 -- === END: 599 ===
 
 -- === ENTRY: defias_thief_westfall ===
--- generated: 091bad32ea94
+-- generated: 002b36a15cbd
 NS.RegisterNamedMob("defias_thief_westfall", {
     name = "Defias Thief (Westfall)",
     subtitle = "Human · Defias Brotherhood",
@@ -641,7 +629,6 @@ NS.RegisterNamedMob("defias_thief_westfall", {
         { "Status", "killable" },
     },
     summary = [=[Defias Thieves are humans found in Westfall during the Lion's Heritage questline.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403988,
@@ -671,7 +658,7 @@ NS.RegisterNamedMob("defias_thief_westfall", {
 -- === END: defias_thief_westfall ===
 
 -- === ENTRY: 42357 ===
--- generated: c32644f7471f
+-- generated: 2230a5ba6b94
 NS.RegisterNamedMob(42357, {
     name = "Hulking Goretusk",
     subtitle = "Boar",
@@ -685,7 +672,6 @@ NS.RegisterNamedMob(42357, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Goretusks are boars located in southern parts of Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -704,7 +690,7 @@ NS.RegisterNamedMob(42357, {
 -- === END: 42357 ===
 
 -- === ENTRY: 1424 ===
--- generated: 60676caa92e1
+-- generated: 7faeec25c571
 NS.RegisterNamedMob(1424, {
     name = "Master Digger",
     subtitle = "Kobold · Kobolds of Elwynn Forest",
@@ -721,7 +707,6 @@ NS.RegisterNamedMob(1424, {
     summary = [=[
         Master Digger is a rare kobold that can be found in the innermost part of Jangolode Mine in Westfall. He is on a 1.5 - 2.5 hour respawn timer. He should be fought by level 10 and below players with caution. His real name, if any, is unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80382,
@@ -770,7 +755,7 @@ NS.RegisterNamedMob(1424, {
 -- === END: 1424 ===
 
 -- === ENTRY: 1109 ===
--- generated: 41d5b1610a82
+-- generated: 729dcbbcbad4
 NS.RegisterNamedMob(1109, {
     name = "Fleshripper",
     subtitle = "Vulture",
@@ -786,7 +771,6 @@ NS.RegisterNamedMob(1109, {
     summary = [=[
         Fleshrippers are vultures native to Westfall. Several areas these vultures are found, such as the Moonbrook cemetery, they will despawn around 8 PM server time and Rotten Ghouls will spawn shortly after.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -809,7 +793,7 @@ NS.RegisterNamedMob(1109, {
 -- === END: 1109 ===
 
 -- === ENTRY: 572 ===
--- generated: 7f8978f7450d
+-- generated: db5154a911ea
 NS.RegisterNamedMob(572, {
     name = "Leprithus",
     subtitle = "Ghoul",
@@ -829,7 +813,6 @@ NS.RegisterNamedMob(572, {
         - Under a tree a little south west of the Jangolode Mine. The tree has a small square fence about it with some coffins within the fence line. Here it wont move from.
         - In the Dagger Hills, directly to the north and slightly to the east of the Deadmine's gates (in Stranglethorn Vale). There is another tree with coffins under it, here it will path back and forth from this location to the bridge to Duskwood, east of The Dead Acre.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -958,7 +941,7 @@ NS.RegisterNamedMob("helix_gearbreaker", {
 -- === END: helix_gearbreaker ===
 
 -- === ENTRY: 154 ===
--- generated: be9464e7585e
+-- generated: d01851f87579
 NS.RegisterNamedMob(154, {
     name = "Greater Fleshripper",
     subtitle = "Vulture",
@@ -971,7 +954,6 @@ NS.RegisterNamedMob(154, {
         { "Location", "Westfall" },
     },
     summary = [=[Greater Fleshrippers are vultures found in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -985,7 +967,7 @@ NS.RegisterNamedMob(154, {
 -- === END: 154 ===
 
 -- === ENTRY: 1236 ===
--- generated: c2ed059c1f5c
+-- generated: a888de1bba41
 NS.RegisterNamedMob(1236, {
     name = "Kobold Digger",
     subtitle = "Kobold · Kobolds of Elwynn Forest",
@@ -1000,7 +982,6 @@ NS.RegisterNamedMob(1236, {
         { "Status", "Killable" },
     },
     summary = [=[Kobold Diggers are kobolds found in Jangolode Mine in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -1014,7 +995,7 @@ NS.RegisterNamedMob(1236, {
 -- === END: 1236 ===
 
 -- === ENTRY: 458 ===
--- generated: 48e893437ccc
+-- generated: b3c280912a3d
 NS.RegisterNamedMob(458, {
     name = "Murloc Hunter",
     subtitle = "Murloc · Westfall murlocs",
@@ -1029,7 +1010,6 @@ NS.RegisterNamedMob(458, {
         { "Status", "Killable" },
     },
     summary = [=[Murloc Hunters hunt the shores of Westfall. Usually accompanied by a pet crab.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8656,
@@ -1052,7 +1032,7 @@ NS.RegisterNamedMob(458, {
 -- === END: 458 ===
 
 -- === ENTRY: 157 ===
--- generated: 9ca372b6cb4c
+-- generated: 1d45b014ac8a
 NS.RegisterNamedMob(157, {
     name = "Goretusk",
     subtitle = "Boar",
@@ -1066,7 +1046,6 @@ NS.RegisterNamedMob(157, {
         { "Status", "Killable" },
     },
     summary = [=[Goretusks are boars found in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -1095,7 +1074,7 @@ NS.RegisterNamedMob(157, {
 -- === END: 157 ===
 
 -- === ENTRY: 115 ===
--- generated: 0e4bd0fc6e88
+-- generated: 5b1e90f9d1e3
 NS.RegisterNamedMob(115, {
     name = "Harvest Reaper",
     subtitle = "Harvest golem",
@@ -1108,7 +1087,6 @@ NS.RegisterNamedMob(115, {
         { "Location", "Dead Acre, Westfall" },
     },
     summary = [=[Harvest Reapers are mechanical harvest golems found at the Dead Acre in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7342,
@@ -1152,7 +1130,7 @@ NS.RegisterNamedMob(42656, {
 -- === END: 42656 ===
 
 -- === ENTRY: 42677 ===
--- generated: 847ccd36aadb
+-- generated: fabf5861d633
 NS.RegisterNamedMob(42677, {
     name = "Moonbrook Thug",
     subtitle = "Human · Defias Brotherhood",
@@ -1169,7 +1147,6 @@ NS.RegisterNamedMob(42677, {
     summary = [=[
         Moonbrook Thugs are Vanessa VanCleef's minions, found armed with broken bottles and loitering around the town of Moonbrook in Westfall. When they arrived, they began handing out propaganda pamphlets to the local homeless, inciting them to violence. They also carry Red Bandanas, hinting at their affiliation with the newly reborn Defias Brotherhood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80146,
@@ -1206,7 +1183,7 @@ NS.RegisterNamedMob(42677, {
 -- === END: 42677 ===
 
 -- === ENTRY: 456 ===
--- generated: efeab2123492
+-- generated: 4297669bd3a7
 NS.RegisterNamedMob(456, {
     name = "Murloc Minor Oracle",
     subtitle = "Murloc · Westfall murlocs",
@@ -1223,7 +1200,6 @@ NS.RegisterNamedMob(456, {
     summary = [=[
         Murloc Minor Oracles are murlocs located at the northern coast of Westfall. Some are found on the shipwrecks off shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34828,
@@ -1263,7 +1239,7 @@ NS.RegisterNamedMob(456, {
 -- === END: 456 ===
 
 -- === ENTRY: 126 ===
--- generated: 4596bba747f3
+-- generated: 85e8ee554a55
 NS.RegisterNamedMob(126, {
     name = "Murloc Coastrunner",
     subtitle = "Murloc · Westfall murlocs",
@@ -1278,7 +1254,6 @@ NS.RegisterNamedMob(126, {
         { "Status", "Killable" },
     },
     summary = [=[Murloc Coastrunners are murlocs located at the northern coast of Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7357,
@@ -1309,7 +1284,7 @@ NS.RegisterNamedMob(126, {
 -- === END: 126 ===
 
 -- === ENTRY: 114 ===
--- generated: 06a59f6d0224
+-- generated: 7b7528e94af0
 NS.RegisterNamedMob(114, {
     name = "Harvest Watcher",
     subtitle = "Harvest golem",
@@ -1322,7 +1297,6 @@ NS.RegisterNamedMob(114, {
         { "Location", "Farms in Westfall" },
     },
     summary = [=[The terrifying Harvest Watcher are harvest golems found in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7342,
@@ -1347,7 +1321,7 @@ NS.RegisterNamedMob(114, {
 -- === END: 114 ===
 
 -- === ENTRY: 500 ===
--- generated: 52a7ac5e11a9
+-- generated: a205cafad739
 NS.RegisterNamedMob(500, {
     name = "Riverpaw Scout",
     subtitle = "Gnoll · Riverpaw pack",
@@ -1363,7 +1337,6 @@ NS.RegisterNamedMob(500, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Scouts are gnolls most commonly found near the Jansen Stead in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -1398,7 +1371,7 @@ NS.RegisterNamedMob(500, {
 -- === END: 500 ===
 
 -- === ENTRY: 123 ===
--- generated: f0b23f5b52ba
+-- generated: aa773a792675
 NS.RegisterNamedMob(123, {
     name = "Riverpaw Mongrel",
     subtitle = "Gnoll · Riverpaw pack",
@@ -1414,7 +1387,6 @@ NS.RegisterNamedMob(123, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Mongrels are Riverpaw gnolls found along the western portion of Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80475,
@@ -1439,7 +1411,7 @@ NS.RegisterNamedMob(123, {
 -- === END: 123 ===
 
 -- === ENTRY: 98 ===
--- generated: 53926a2677e2
+-- generated: cbcdc8de3586
 NS.RegisterNamedMob(98, {
     name = "Riverpaw Taskmaster",
     subtitle = "Gnoll · Riverpaw Pack",
@@ -1454,7 +1426,6 @@ NS.RegisterNamedMob(98, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Taskmasters are gnolls located in the Dust Plains in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3229,
@@ -1490,7 +1461,7 @@ NS.RegisterNamedMob(98, {
 -- === END: 98 ===
 
 -- === ENTRY: 171 ===
--- generated: bd9f82c589c4
+-- generated: 0f79cd20a9d8
 NS.RegisterNamedMob(171, {
     name = "Murloc Warrior",
     subtitle = "Murloc · Westfall murlocs",
@@ -1505,7 +1476,6 @@ NS.RegisterNamedMob(171, {
         { "Status", "Killable" },
     },
     summary = [=[Murloc Warriors are murlocs located along the western coast of Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7357,
@@ -1532,7 +1502,7 @@ NS.RegisterNamedMob(171, {
 -- === END: 171 ===
 
 -- === ENTRY: 124 ===
--- generated: ffd583f19af0
+-- generated: 87cd871389ea
 NS.RegisterNamedMob(124, {
     name = "Riverpaw Brute",
     subtitle = "Gnoll · Riverpaw pack",
@@ -1548,7 +1518,6 @@ NS.RegisterNamedMob(124, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Brutes are gnolls found in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -1588,7 +1557,7 @@ NS.RegisterNamedMob(124, {
 -- === END: 124 ===
 
 -- === ENTRY: 846 ===
--- generated: 9d4c61dea22f
+-- generated: 77186ee24a8a
 NS.RegisterNamedMob(846, {
     name = "Rotten Ghoul",
     subtitle = "Ghoul",
@@ -1607,7 +1576,6 @@ NS.RegisterNamedMob(846, {
         - In the Dagger Hills, directly to the north and slightly to the east of the Deadmines' gates (in Stranglethorn Vale). There is another tree with coffins under it, here they will path back and forth from this location to the bridge to Duskwood, east of The Dead Acre.
         - In the Moonbrook cemetery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -1625,7 +1593,7 @@ NS.RegisterNamedMob(846, {
 -- === END: 846 ===
 
 -- === ENTRY: 515 ===
--- generated: 84185a86e0a8
+-- generated: 0231ebbef635
 NS.RegisterNamedMob(515, {
     name = "Murloc Raider",
     subtitle = "Murloc · Westfall murlocs",
@@ -1640,7 +1608,6 @@ NS.RegisterNamedMob(515, {
         { "Status", "Killable" },
     },
     summary = [=[Murloc Raiders are murlocs located at the northern coast of Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80522,
@@ -1668,7 +1635,7 @@ NS.RegisterNamedMob(515, {
 -- === END: 515 ===
 
 -- === ENTRY: 501 ===
--- generated: 6c8ee2b37eb7
+-- generated: 54a6826d442e
 NS.RegisterNamedMob(501, {
     name = "Riverpaw Herbalist",
     subtitle = "Gnoll · Riverpaw pack",
@@ -1684,7 +1651,6 @@ NS.RegisterNamedMob(501, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Herbalists are gnolls located in various areas of Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80472,
@@ -1745,7 +1711,7 @@ NS.RegisterNamedMob(830, {
 -- === END: 830 ===
 
 -- === ENTRY: 117 ===
--- generated: 671c2b9c0773
+-- generated: 9b089ec44d6c
 NS.RegisterNamedMob(117, {
     name = "Riverpaw Gnoll",
     subtitle = "Gnoll · Riverpaw pack",
@@ -1760,7 +1726,6 @@ NS.RegisterNamedMob(117, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Gnolls are gnolls located in the northern Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80475,
@@ -1785,7 +1750,7 @@ NS.RegisterNamedMob(117, {
 -- === END: 117 ===
 
 -- === ENTRY: 513 ===
--- generated: 21b5f79181fb
+-- generated: 27809c6f5047
 NS.RegisterNamedMob(513, {
     name = "Murloc Netter",
     subtitle = "Murloc · Westfall murlocs",
@@ -1800,7 +1765,6 @@ NS.RegisterNamedMob(513, {
         { "Status", "Killable" },
     },
     summary = [=[Murloc Netters are murlocs located along the northwestern coast of Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -1825,7 +1789,7 @@ NS.RegisterNamedMob(513, {
 -- === END: 513 ===
 
 -- === ENTRY: 831 ===
--- generated: ad0f2c144137
+-- generated: f1001c250d61
 NS.RegisterNamedMob(831, {
     name = "Sea Crawler",
     subtitle = "Crab",
@@ -1839,7 +1803,6 @@ NS.RegisterNamedMob(831, {
         { "Status", "Killable" },
     },
     summary = [=[Sea Crawlers are crabs found on the western shores of Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78744,
@@ -1864,7 +1827,7 @@ NS.RegisterNamedMob(831, {
 -- === END: 831 ===
 
 -- === ENTRY: 452 ===
--- generated: ff925f0d4d5f
+-- generated: 015c26891e77
 NS.RegisterNamedMob(452, {
     name = "Riverpaw Bandit",
     subtitle = "Gnoll · Riverpaw pack",
@@ -1884,7 +1847,6 @@ NS.RegisterNamedMob(452, {
 
         After the Cataclysm, they attacked Sentinel Hill.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30478,
@@ -1937,7 +1899,7 @@ NS.RegisterNamedMob(452, {
 -- === END: 452 ===
 
 -- === ENTRY: 453 ===
--- generated: 80c0ddd88725
+-- generated: 60e80e225e7f
 NS.RegisterNamedMob(453, {
     name = "Riverpaw Mystic",
     subtitle = "Gnoll · Riverpaw pack",
@@ -1952,7 +1914,6 @@ NS.RegisterNamedMob(453, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Mystics are gnolls located in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79913,
@@ -1988,7 +1949,7 @@ NS.RegisterNamedMob(453, {
 -- === END: 453 ===
 
 -- === ENTRY: 517 ===
--- generated: 0bf385a4acb2
+-- generated: 98d02886e9e3
 NS.RegisterNamedMob(517, {
     name = "Murloc Oracle",
     subtitle = "Murloc · Westfall murlocs",
@@ -2003,7 +1964,6 @@ NS.RegisterNamedMob(517, {
         { "Status", "Killable" },
     },
     summary = [=[Murloc Oracles are murlocs located along the southwestern coast of Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9734,
@@ -2046,7 +2006,7 @@ NS.RegisterNamedMob(517, {
 -- === END: 517 ===
 
 -- === ENTRY: 127 ===
--- generated: d89ee076d894
+-- generated: 85b74986f4b4
 NS.RegisterNamedMob(127, {
     name = "Murloc Tidehunter",
     subtitle = "Murloc · Westfall murlocs",
@@ -2061,7 +2021,6 @@ NS.RegisterNamedMob(127, {
         { "Status", "Killable" },
     },
     summary = [=[Murloc Tidehunters are murlocs located along the southwestern coast of Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -2094,7 +2053,7 @@ NS.RegisterNamedMob(127, {
 -- === END: 127 ===
 
 -- === ENTRY: 1065 ===
--- generated: 55e3f54b15e7
+-- generated: 3370538bcd7d
 NS.RegisterNamedMob(1065, {
     name = "Riverpaw Shaman (Westfall)",
     subtitle = "Gnoll · Riverpaw pack",
@@ -2109,7 +2068,6 @@ NS.RegisterNamedMob(1065, {
         { "Status", "Killable" },
     },
     summary = [=[Riverpaw Shaman are gnolls found in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -2156,7 +2114,7 @@ NS.RegisterNamedMob(1216, {
 -- === END: 1216 ===
 
 -- === ENTRY: 623 ===
--- generated: d4a0e6f7024a
+-- generated: 704df67f950e
 NS.RegisterNamedMob(623, {
     name = "Skeletal Miner",
     subtitle = "Skeleton",
@@ -2170,7 +2128,6 @@ NS.RegisterNamedMob(623, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Miners are skeletons located in the pre-instance part of the Deadmines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -2192,7 +2149,7 @@ NS.RegisterNamedMob(623, {
 -- === END: 623 ===
 
 -- === ENTRY: 624 ===
--- generated: f045dcc3e809
+-- generated: 63c4c4f12716
 NS.RegisterNamedMob(624, {
     name = "Undead Excavator",
     subtitle = "Ghoul",
@@ -2206,7 +2163,6 @@ NS.RegisterNamedMob(624, {
         { "Status", "Killable" },
     },
     summary = [=[Undead Excavators are ghouls found in the pre-instance part of the Deadmines in Westfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5137,
@@ -2228,7 +2184,7 @@ NS.RegisterNamedMob(624, {
 -- === END: 624 ===
 
 -- === ENTRY: 626 ===
--- generated: ab2bd585f1c6
+-- generated: 403b6b1e7a38
 NS.RegisterNamedMob(626, {
     name = "Foreman Thistlenettle",
     subtitle = "Ghoul",
@@ -2244,7 +2200,6 @@ NS.RegisterNamedMob(626, {
     summary = [=[
         Foreman Thistlenettle is a ghoul that can be found in a collapsed tunnel of the Deadmines, not far from the entrance to the instance proper. He was a dwarven member of the Explorers' League and the Miners' League, the foreman of a mining company, and Wilder Thistlenettle's brother. When the company was caught in a cave-in within the mines, Foreman Thistlenettle and many of his coworkers were killed, and they now roam the tunnel as restless undead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5219,
@@ -2275,7 +2230,7 @@ NS.RegisterNamedMob(626, {
 -- === END: 626 ===
 
 -- === ENTRY: 625 ===
--- generated: 5206c8650d46
+-- generated: 07ebf79a2bce
 NS.RegisterNamedMob(625, {
     name = "Undead Dynamiter",
     subtitle = "Ghoul",
@@ -2291,7 +2246,6 @@ NS.RegisterNamedMob(625, {
     summary = [=[
         Undead Dynamiters are ghouls that can be found in the pre-instance part of the Deadmines in Westfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7395,
@@ -2361,7 +2315,7 @@ NS.RegisterNamedMob(454, {
 -- === END: 454 ===
 
 -- === ENTRY: 42653 ===
--- generated: 796199f6eca3
+-- generated: 206138357cd0
 NS.RegisterNamedMob(42653, {
     name = "Jango Spothide",
     subtitle = "Gnoll",
@@ -2377,7 +2331,6 @@ NS.RegisterNamedMob(42653, {
     summary = [=[
         Jango Spothide is a gnoll found at the Dust Plains in Westfall. He is the leader of the Riverpaw gnolls in Westfall. Vanessa VanCleef paid him to lead the gnolls into attacking Sentinel Hill.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -2407,7 +2360,7 @@ NS.RegisterNamedMob(42653, {
 -- === END: 42653 ===
 
 -- === ENTRY: 462 ===
--- generated: b34d3c806cc4
+-- generated: 49190334797a
 NS.RegisterNamedMob(462, {
     name = "Vultros",
     subtitle = "Vulture",
@@ -2430,7 +2383,6 @@ NS.RegisterNamedMob(462, {
         - Furlbrow's Pumpkin Patch
         - Stendel's Pond
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -2451,7 +2403,7 @@ NS.RegisterNamedMob(462, {
 -- === END: 462 ===
 
 -- === ENTRY: 519 ===
--- generated: b652de7547fa
+-- generated: ec4b89517efd
 NS.RegisterNamedMob(519, {
     name = "Slark",
     subtitle = "Murloc · Westfall murlocs",
@@ -2467,7 +2419,6 @@ NS.RegisterNamedMob(519, {
     summary = [=[
         Slark is a rare mob murloc found patrolling the Longshore coast in Westfall with his buddy Brack. Slark is very fast moving, and catching him without any of his comrades is very hard. He is on a 1.5-2.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79892,

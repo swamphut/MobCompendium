@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 17871 ===
--- generated: 6dcbf2666bcc
+-- generated: 5d4eb0e47fcf
 NS.RegisterNamedMob(17871, {
     name = "Underbog Shambler",
     subtitle = "Bog beast",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(17871, {
         { "Status", "Killable" },
     },
     summary = [=[Underbog Shamblers are bog beasts found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31427,
@@ -44,7 +43,7 @@ NS.RegisterNamedMob(17871, {
 -- === END: 17871 ===
 
 -- === ENTRY: 19632 ===
--- generated: 48dd9000fe7a
+-- generated: bb3c887a9dcd
 NS.RegisterNamedMob(19632, {
     name = "Lykul Stinger",
     subtitle = "Firefly",
@@ -57,7 +56,6 @@ NS.RegisterNamedMob(19632, {
         { "Location", "Underbog" },
     },
     summary = [=[Lykul Stinger are elite fireflies found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34392,
@@ -73,7 +71,7 @@ NS.RegisterNamedMob(19632, {
 -- === END: 19632 ===
 
 -- === ENTRY: 17882 ===
--- generated: b5533eb8fea7
+-- generated: b53ee0a8b016
 NS.RegisterNamedMob(17882, {
     name = "The Black Stalker",
     subtitle = "Spore walker",
@@ -87,7 +85,6 @@ NS.RegisterNamedMob(17882, {
         { "Status", "Killable" },
     },
     summary = [=[The Black Stalker is the final boss of The Underbog wing in Coilfang Reservoir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Levitate",
@@ -195,7 +192,7 @@ NS.RegisterNamedMob(17882, {
 -- === END: 17882 ===
 
 -- === ENTRY: 17724 ===
--- generated: 9416bd7c50f5
+-- generated: 11f80efccebf
 NS.RegisterNamedMob(17724, {
     name = "Underbat",
     subtitle = "Sporebat",
@@ -211,7 +208,6 @@ NS.RegisterNamedMob(17724, {
     summary = [=[
         Underbats are sporebats located in the Underbog. Killing them will result in +7 reputation with Cenarion Expedition.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37956,
@@ -233,7 +229,7 @@ NS.RegisterNamedMob(17724, {
 -- === END: 17724 ===
 
 -- === ENTRY: 17734 ===
--- generated: 771785fda335
+-- generated: 08df333ed68a
 NS.RegisterNamedMob(17734, {
     name = "Underbog Lord",
     subtitle = "Fungal giant",
@@ -249,7 +245,6 @@ NS.RegisterNamedMob(17734, {
     summary = [=[
         Underbog Lords are fungal giants located in the Underbog. Killing them will result in +7 reputation with Cenarion Expedition
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -302,7 +297,7 @@ NS.RegisterNamedMob(17734, {
 -- === END: 17734 ===
 
 -- === ENTRY: 17723 ===
--- generated: 82fbce8e6c35
+-- generated: a539fc8667a7
 NS.RegisterNamedMob(17723, {
     name = "Bog Giant",
     subtitle = "Fungal giant",
@@ -316,7 +311,6 @@ NS.RegisterNamedMob(17723, {
         { "Status", "Killable" },
     },
     summary = [=[Bog Giants are fungal giants located in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -349,7 +343,7 @@ NS.RegisterNamedMob(17723, {
 -- === END: 17723 ===
 
 -- === ENTRY: 20465 ===
--- generated: de6a90633e6e
+-- generated: 44c029252597
 NS.RegisterNamedMob(20465, {
     name = "Underbog Frenzy",
     subtitle = "Frenzy",
@@ -365,7 +359,6 @@ NS.RegisterNamedMob(20465, {
     summary = [=[
         Underbog Frenzies are elite frenzies found in the Underbog. They can detect Stealth. Upon killing Ghaz'an, these die as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12097,
@@ -379,7 +372,7 @@ NS.RegisterNamedMob(20465, {
 -- === END: 20465 ===
 
 -- === ENTRY: 17771 ===
--- generated: 4f5c35e8a3f0
+-- generated: db7abd69811f
 NS.RegisterNamedMob(17771, {
     name = "Murkblood Oracle",
     subtitle = "Broken · Murkblood tribe",
@@ -394,7 +387,6 @@ NS.RegisterNamedMob(17771, {
         { "Status", "Killable" },
     },
     summary = [=[Murkblood Oracles are Broken found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12248,
@@ -443,7 +435,7 @@ NS.RegisterNamedMob(17771, {
 -- === END: 17771 ===
 
 -- === ENTRY: 17729 ===
--- generated: 6a385c791041
+-- generated: 7ddc5f60e0dc
 NS.RegisterNamedMob(17729, {
     name = "Murkblood Spearman",
     subtitle = "Broken · Murkblood tribe",
@@ -457,7 +449,6 @@ NS.RegisterNamedMob(17729, {
         { "Location", "Underbog" },
     },
     summary = [=[Murkblood Spearmen are Broken found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -483,7 +474,7 @@ NS.RegisterNamedMob(17729, {
 -- === END: 17729 ===
 
 -- === ENTRY: 17725 ===
--- generated: f8ddb4928302
+-- generated: 5f47e32a4ea5
 NS.RegisterNamedMob(17725, {
     name = "Underbog Lurker",
     subtitle = "Bog beast",
@@ -497,7 +488,6 @@ NS.RegisterNamedMob(17725, {
         { "Status", "Killable" },
     },
     summary = [=[Underbog Lurkers are bog beasts found in the Underbog. Gzhun'tt wants their hibiscus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34161,
@@ -524,7 +514,7 @@ NS.RegisterNamedMob(17725, {
 -- === END: 17725 ===
 
 -- === ENTRY: 17730 ===
--- generated: 8c4ec3b51211
+-- generated: bb714d770420
 NS.RegisterNamedMob(17730, {
     name = "Murkblood Healer",
     subtitle = "Broken · Murkblood tribe",
@@ -538,7 +528,6 @@ NS.RegisterNamedMob(17730, {
         { "Location", "Underbog" },
     },
     summary = [=[Murkblood Healers are Broken found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29427,
@@ -562,7 +551,7 @@ NS.RegisterNamedMob(17730, {
 -- === END: 17730 ===
 
 -- === ENTRY: 17728 ===
--- generated: 3f39e87a3697
+-- generated: 07d0cfe48a52
 NS.RegisterNamedMob(17728, {
     name = "Murkblood Tribesman",
     subtitle = "Broken · Murkblood tribe",
@@ -576,7 +565,6 @@ NS.RegisterNamedMob(17728, {
         { "Location", "Underbog" },
     },
     summary = [=[Murkblood Tribesmen are Broken found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -595,7 +583,7 @@ NS.RegisterNamedMob(17728, {
 -- === END: 17728 ===
 
 -- === ENTRY: 17731 ===
--- generated: 1ed4d95f0bf1
+-- generated: eb992bb380c6
 NS.RegisterNamedMob(17731, {
     name = "Fen Ray",
     subtitle = "Nether ray",
@@ -608,7 +596,6 @@ NS.RegisterNamedMob(17731, {
         { "Location", "Underbog" },
     },
     summary = [=[Fen Rays are nether rays located in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34984,
@@ -624,7 +611,7 @@ NS.RegisterNamedMob(17731, {
 -- === END: 17731 ===
 
 -- === ENTRY: 17826 ===
--- generated: 5e6f64afc897
+-- generated: 08aea3baac61
 NS.RegisterNamedMob(17826, {
     name = "Swamplord Musel'ek",
     subtitle = "Broken · Murkblood tribe",
@@ -641,7 +628,6 @@ NS.RegisterNamedMob(17826, {
     summary = [=[
         Swamplord Musel'ek is a Broken hunter, ruler of the Murkblood, and the third boss of the Underbog in Coilfang Reservoir. He is accompanied by his pet, Claw, who is part of the quest Lost in Action which can be obtained from Watcher Jhang in front of the entrance to the dungeon. However his location in the dungeon brings into question why he is here surrounded by beasts instead of with his fellow Murkblood. This may suggest that he is in exile and hiding in the untamed parts of the Underbog.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Raptor Strike",
@@ -767,7 +753,7 @@ NS.RegisterNamedMob(17826, {
 -- === END: 17826 ===
 
 -- === ENTRY: 17770 ===
--- generated: 1f777b7322fb
+-- generated: 8e8b2be0a2fc
 NS.RegisterNamedMob(17770, {
     name = "Hungarfen",
     subtitle = "Fungal giant",
@@ -785,7 +771,6 @@ NS.RegisterNamedMob(17770, {
 
         He has been tending a very special plant, known as the Underspore, to perfection for millennia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Underbog Mushroom",
@@ -855,7 +840,7 @@ NS.RegisterNamedMob(17770, {
 -- === END: 17770 ===
 
 -- === ENTRY: 17990 ===
--- generated: cb66e1be925b
+-- generated: e077f04b6e7c
 NS.RegisterNamedMob(17990, {
     name = "Underbog Mushroom",
     subtitle = "Mushroom",
@@ -868,7 +853,6 @@ NS.RegisterNamedMob(17990, {
         { "Location", "Underbog" },
     },
     summary = [=[Underbog Mushroom can be found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34168,
@@ -884,7 +868,7 @@ NS.RegisterNamedMob(17990, {
 -- === END: 17990 ===
 
 -- === ENTRY: 18105 ===
--- generated: 9d68ff113c18
+-- generated: 9d4f2088977b
 NS.RegisterNamedMob(18105, {
     name = "Ghaz'an",
     subtitle = "Hydra · Illidan's Naga, Illidan's forces",
@@ -899,7 +883,6 @@ NS.RegisterNamedMob(18105, {
         { "Status", "Killable" },
     },
     summary = [=[Ghaz'an is an hydra boss of the Underbog in Coilfang Reservoir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acid Breath",
@@ -962,7 +945,7 @@ NS.RegisterNamedMob(18105, {
 -- === END: 18105 ===
 
 -- === ENTRY: 17732 ===
--- generated: e3420860d271
+-- generated: 386a5ab51618
 NS.RegisterNamedMob(17732, {
     name = "Lykul Wasp",
     subtitle = "Firefly",
@@ -975,7 +958,6 @@ NS.RegisterNamedMob(17732, {
         { "Location", "Underbog" },
     },
     summary = [=[Lykul Wasps are fireflies found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -996,7 +978,7 @@ NS.RegisterNamedMob(17732, {
 -- === END: 17732 ===
 
 -- === ENTRY: 22299 ===
--- generated: a76681a5b8d4
+-- generated: ff0134936387
 NS.RegisterNamedMob(22299, {
     name = "Spore Strider",
     subtitle = "Spore walker",
@@ -1012,7 +994,6 @@ NS.RegisterNamedMob(22299, {
     summary = [=[
         Spore Striders are spore walkers that are summoned by the Black Stalker in the Underbog on heroic mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20824,
@@ -1026,7 +1007,7 @@ NS.RegisterNamedMob(22299, {
 -- === END: 22299 ===
 
 -- === ENTRY: 17726 ===
--- generated: f9741aeb8088
+-- generated: 8cc93eb7fa24
 NS.RegisterNamedMob(17726, {
     name = "Wrathfin Myrmidon",
     subtitle = "Naga · Wrathfin",
@@ -1041,7 +1022,6 @@ NS.RegisterNamedMob(17726, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathfin Myrmidons are naga found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31410,
@@ -1055,7 +1035,7 @@ NS.RegisterNamedMob(17726, {
 -- === END: 17726 ===
 
 -- === ENTRY: 17735 ===
--- generated: e93f7d41f2d4
+-- generated: 8edf122fc89a
 NS.RegisterNamedMob(17735, {
     name = "Wrathfin Warrior",
     subtitle = "Naga · Wrathfin",
@@ -1070,7 +1050,6 @@ NS.RegisterNamedMob(17735, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathfin Warriors are naga found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1096,7 +1075,7 @@ NS.RegisterNamedMob(17735, {
 -- === END: 17735 ===
 
 -- === ENTRY: 17727 ===
--- generated: 320aa866992b
+-- generated: 85d24319e51e
 NS.RegisterNamedMob(17727, {
     name = "Wrathfin Sentry",
     subtitle = "Naga · Wrathfin",
@@ -1110,7 +1089,6 @@ NS.RegisterNamedMob(17727, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathfin Sentries are naga found in the Underbog.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,

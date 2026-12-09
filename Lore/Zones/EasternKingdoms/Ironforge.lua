@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 145698 ===
--- generated: f92c3cc6c5b8
+-- generated: 50881909c6ba
 NS.RegisterNamedMob(145698, {
     name = "Roc'maw the Burrower",
     subtitle = "Trogg",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(145698, {
         { "Status", "Killable" },
     },
     summary = [=[Roc'maw the Burrower is a trogg located in Old Ironforge in Ironforge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -43,7 +42,7 @@ NS.RegisterNamedMob(145698, {
 -- === END: 145698 ===
 
 -- === ENTRY: 146117 ===
--- generated: 7a0334b82635
+-- generated: 60c3aa3e6dd7
 NS.RegisterNamedMob(146117, {
     name = "Ancient Golem Guard",
     subtitle = "Dwarven golem",
@@ -57,7 +56,6 @@ NS.RegisterNamedMob(146117, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Golem Guards are dwarven golems located in Aegrim's Study in Ironforge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263027,
@@ -83,7 +81,7 @@ NS.RegisterNamedMob(146117, {
 -- === END: 146117 ===
 
 -- === ENTRY: 145469 ===
--- generated: 71096eadf546
+-- generated: e628c46afdce
 NS.RegisterNamedMob(145469, {
     name = "Trogg Invader",
     subtitle = "Trogg",
@@ -97,7 +95,6 @@ NS.RegisterNamedMob(145469, {
         { "Status", "Killable" },
     },
     summary = [=[Trogg Invaders are troggs located in Old Ironforge in Ironforge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,

@@ -25,7 +25,7 @@ NS.RegisterNamedMob(120309, {
 -- === END: 120309 ===
 
 -- === ENTRY: 121048 ===
--- generated: b060c1390c1a
+-- generated: 99f1c5bd2275
 NS.RegisterNamedMob(121048, {
     name = "Revitalized Monstrosity",
     subtitle = "Abomination",
@@ -41,7 +41,6 @@ NS.RegisterNamedMob(121048, {
     summary = [=[
         Revitalized Monstrosities are abominations found at Kyranastrasz' Rest on the Lost Glacier. Killing them will grant stacks of Essence of the Red.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241620,

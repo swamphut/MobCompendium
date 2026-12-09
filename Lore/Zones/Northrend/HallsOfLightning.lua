@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 29240 ===
--- generated: 473beda70fc6
+-- generated: a81e36df2fea
 NS.RegisterNamedMob(29240, {
     name = "Stormforged Lieutenant",
     subtitle = "Iron Dwarf",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(29240, {
         { "Location", "Unyielding Garrison, Halls of Lightning" },
     },
     summary = [=[Stormforged Lieutenant are iron dwarves located in Halls of Lightning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Weld",
@@ -90,7 +89,7 @@ NS.RegisterNamedMob(28920, {
 -- === END: 28920 ===
 
 -- === ENTRY: 28546 ===
--- generated: d0f499c545f1
+-- generated: 6af291b615b6
 NS.RegisterNamedMob(28546, {
     name = "Ionar",
     subtitle = "Lightning revenant",
@@ -106,7 +105,6 @@ NS.RegisterNamedMob(28546, {
     summary = [=[
         Ionar is a lightning revenant, and the third boss found in the Halls of Lightning, located in the Thundering Overlook. Ionar guards the way into Loken's inner sanctum in the Terrestrial Watchtower, stopping all those who would attempt to kill his master.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Static Overload",
@@ -204,7 +202,7 @@ NS.RegisterNamedMob(28825, {
 -- === END: 28825 ===
 
 -- === ENTRY: 28578 ===
--- generated: 2e2725e1ce3f
+-- generated: 358629a3e88c
 NS.RegisterNamedMob(28578, {
     name = "Hardened Steel Reaver",
     subtitle = "Iron vrykul · Iron army",
@@ -221,7 +219,6 @@ NS.RegisterNamedMob(28578, {
     summary = [=[
         Hardened Steel Reavers are iron vrykul located in the Unyielding Garrison in the Halls of Lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Iron Cleave",
@@ -240,7 +237,7 @@ NS.RegisterNamedMob(28578, {
 -- === END: 28578 ===
 
 -- === ENTRY: 28695 ===
--- generated: f3cc61ea4ab9
+-- generated: fa645d900914
 NS.RegisterNamedMob(28695, {
     name = "Molten Golem",
     subtitle = "Iron golem",
@@ -256,7 +253,6 @@ NS.RegisterNamedMob(28695, {
     summary = [=[
         Molten Golems are iron golems that appear in the fight against Volkhan in the Iron Crucible in the Halls of Lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59530,
@@ -296,7 +292,7 @@ NS.RegisterNamedMob(28695, {
 -- === END: 28695 ===
 
 -- === ENTRY: 28582 ===
--- generated: ec003f380f64
+-- generated: 87d4acc345b6
 NS.RegisterNamedMob(28582, {
     name = "Stormforged Mender",
     subtitle = "Iron Dwarf",
@@ -309,7 +305,6 @@ NS.RegisterNamedMob(28582, {
         { "Location", "Unyielding Garrison, Halls of Lightning" },
     },
     summary = [=[Stormforged Menders are iron dwarves located in the Unyielding Garrison in the Halls of Lightning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hammer Blow",
@@ -332,7 +327,7 @@ NS.RegisterNamedMob(28582, {
 -- === END: 28582 ===
 
 -- === ENTRY: 28580 ===
--- generated: 7c0a64fdffd3
+-- generated: 40996669ba19
 NS.RegisterNamedMob(28580, {
     name = "Hardened Steel Skycaller",
     subtitle = "Iron vrykul",
@@ -348,7 +343,6 @@ NS.RegisterNamedMob(28580, {
     summary = [=[
         Hardened Steel Skycallers are iron vrykul warriors under Lokens iron army. They are located in the Unyielding Garrison in the Halls of Lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61507,
@@ -379,7 +373,7 @@ NS.RegisterNamedMob(28580, {
 -- === END: 28580 ===
 
 -- === ENTRY: 28579 ===
--- generated: aa846838c356
+-- generated: 163b8b2bb4c3
 NS.RegisterNamedMob(28579, {
     name = "Hardened Steel Berserker",
     subtitle = "Iron vrykul · Iron army",
@@ -396,7 +390,6 @@ NS.RegisterNamedMob(28579, {
     summary = [=[
         Hardened Steel Berserkers are iron vrykul located in the Unyielding Garrison in the Halls of Lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -415,7 +408,7 @@ NS.RegisterNamedMob(28579, {
 -- === END: 28579 ===
 
 -- === ENTRY: 28585 ===
--- generated: 934844b38da5
+-- generated: 4ec525cc1ff4
 NS.RegisterNamedMob(28585, {
     name = "Slag",
     subtitle = "Lava elemental",
@@ -430,7 +423,6 @@ NS.RegisterNamedMob(28585, {
     summary = [=[
         Slag can be found in the Halls of Lightning in the form of lava elementals. They are the byproduct of Volkhan's furnace and stop spawning after his defeat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blast Wave",
@@ -447,7 +439,7 @@ NS.RegisterNamedMob(28585, {
 -- === END: 28585 ===
 
 -- === ENTRY: 28836 ===
--- generated: b43bb7421651
+-- generated: 377dbe113eaf
 NS.RegisterNamedMob(28836, {
     name = "Stormforged Runeshaper",
     subtitle = "Iron Dwarf",
@@ -460,7 +452,6 @@ NS.RegisterNamedMob(28836, {
         { "Location", "Halls of Lightning" },
     },
     summary = [=[Stormforged Runeshapers are iron dwarves located in the Halls of Lightning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charged Flurry",
@@ -477,7 +468,7 @@ NS.RegisterNamedMob(28836, {
 -- === END: 28836 ===
 
 -- === ENTRY: 28926 ===
--- generated: 3ca7aac7c07e
+-- generated: b7ce6a18098c
 NS.RegisterNamedMob(28926, {
     name = "Spark of Ionar",
     subtitle = "Spark",
@@ -490,7 +481,6 @@ NS.RegisterNamedMob(28926, {
         { "Location", "Halls of Lightning" },
     },
     summary = [=[Sparks of Ionar are sparks located in the Halls of Lightning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcing Burn",
@@ -505,7 +495,7 @@ NS.RegisterNamedMob(28926, {
 -- === END: 28926 ===
 
 -- === ENTRY: 28586 ===
--- generated: 444ca481c17a
+-- generated: 4b0afcb268ef
 NS.RegisterNamedMob(28586, {
     name = "General Bjarngrim",
     subtitle = "Iron vrykul",
@@ -521,7 +511,6 @@ NS.RegisterNamedMob(28586, {
     summary = [=[
         General Bjarngrim is an Iron vrykul warrior and the first boss in the Halls of Lightning. He commands the Iron vrykul of the Unyielding Garrison at the entrance to the Halls. He can be skipped if you take a different route.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge Up",
@@ -631,7 +620,7 @@ NS.RegisterNamedMob(28586, {
 -- === END: 28586 ===
 
 -- === ENTRY: 28923 ===
--- generated: 10781efbd025
+-- generated: 20d58e654379
 NS.RegisterNamedMob(28923, {
     name = "Loken (tactics)",
     subtitle = "Titanic watcher",
@@ -645,7 +634,6 @@ NS.RegisterNamedMob(28923, {
         { "Status", "Killable" },
     },
     summary = [=[Loken is the final boss of the Halls of Lightning, fought in the Terrestrial Watchtower.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pulsing Shockwave",
@@ -750,7 +738,7 @@ NS.RegisterNamedMob(28923, {
 -- === END: 28923 ===
 
 -- === ENTRY: 28835 ===
--- generated: 09bc7934f541
+-- generated: 2878a2375573
 NS.RegisterNamedMob(28835, {
     name = "Stormforged Construct",
     subtitle = "Iron golem",
@@ -764,7 +752,6 @@ NS.RegisterNamedMob(28835, {
         { "Status", "Killable" },
     },
     summary = [=[Stormforged Constructs are iron golems located in the Halls of Lightning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59152,
@@ -809,7 +796,7 @@ NS.RegisterNamedMob(28583, {
 -- === END: 28583 ===
 
 -- === ENTRY: 206038 ===
--- generated: e6e7d18b54d5
+-- generated: 8b2f365a692b
 NS.RegisterNamedMob(206038, {
     name = "Immortal Crusher Tentacle",
     subtitle = "Tentacle",
@@ -825,7 +812,6 @@ NS.RegisterNamedMob(206038, {
     summary = [=[
         Immortal Crusher Tentacles are tentacles found in the Beta and Gamma difficulties of the Titan Rune versions of the Halls of Lightning and Halls of Stone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413172,
@@ -855,7 +841,7 @@ NS.RegisterNamedMob(206038, {
 -- === END: 206038 ===
 
 -- === ENTRY: 28587 ===
--- generated: 7c8ea481d8a3
+-- generated: cc22ba92672f
 NS.RegisterNamedMob(28587, {
     name = "Volkhan",
     subtitle = "Fire giant",
@@ -869,7 +855,6 @@ NS.RegisterNamedMob(28587, {
         { "Status", "Deceased (lore), Killable" },
     },
     summary = [=[Volkhan was a fire giant created by Loken and the second boss in the Halls of Lightning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heat",
@@ -989,7 +974,7 @@ NS.RegisterNamedMob(28587, {
 -- === END: 28587 ===
 
 -- === ENTRY: 28547 ===
--- generated: 677092121a19
+-- generated: ac4a4e9731ad
 NS.RegisterNamedMob(28547, {
     name = "Storming Vortex",
     subtitle = "Air elemental",
@@ -1003,7 +988,6 @@ NS.RegisterNamedMob(28547, {
         { "Status", "Killable" },
     },
     summary = [=[Storming Vortexes are air elementals located in the Halls of Lightning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60236,
@@ -1051,7 +1035,7 @@ NS.RegisterNamedMob(28581, {
 -- === END: 28581 ===
 
 -- === ENTRY: 28965 ===
--- generated: bb595728b731
+-- generated: 00c2d3d2aba0
 NS.RegisterNamedMob(28965, {
     name = "Titanium Thunderer",
     subtitle = "Iron vrykul",
@@ -1064,7 +1048,6 @@ NS.RegisterNamedMob(28965, {
         { "Location", "Halls of Lightning" },
     },
     summary = [=[Titanium Thunderers are iron vrykul located in the Halls of Lightning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52883,
@@ -1097,7 +1080,7 @@ NS.RegisterNamedMob(28965, {
 -- === END: 28965 ===
 
 -- === ENTRY: 28838 ===
--- generated: 67f9bcc3b00a
+-- generated: c6977769af47
 NS.RegisterNamedMob(28838, {
     name = "Titanium Vanguard",
     subtitle = "Iron vrykul",
@@ -1111,7 +1094,6 @@ NS.RegisterNamedMob(28838, {
         { "Status", "Killable" },
     },
     summary = [=[Titanium Vanguards are iron vrykul located in Halls of Lightning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58619,
@@ -1135,7 +1117,7 @@ NS.RegisterNamedMob(28838, {
 -- === END: 28838 ===
 
 -- === ENTRY: 28826 ===
--- generated: 5969dddb1f72
+-- generated: 4dee08343c46
 NS.RegisterNamedMob(28826, {
     name = "Stormfury Revenant",
     subtitle = "Air revenant",
@@ -1149,7 +1131,6 @@ NS.RegisterNamedMob(28826, {
         { "Status", "Killable" },
     },
     summary = [=[Stormfury Revenants are air revenants located in the Halls of Lightning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59168,
@@ -1170,7 +1151,7 @@ NS.RegisterNamedMob(28826, {
 -- === END: 28826 ===
 
 -- === ENTRY: 28584 ===
--- generated: 93d3b94863ad
+-- generated: dcef0c276fa5
 NS.RegisterNamedMob(28584, {
     name = "Unbound Firestorm",
     subtitle = "Fire revenant",
@@ -1186,7 +1167,6 @@ NS.RegisterNamedMob(28584, {
     summary = [=[
         Unbound Firestorms are fire revenants found in the the Halls of Lightning. They travel in groups together and are accompanied by Blistering Steamragers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59183,

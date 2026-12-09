@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 19512 ===
--- generated: eb9b04abf741
+-- generated: c25237e8648d
 NS.RegisterNamedMob(19512, {
     name = "Nethervine Reaper",
     subtitle = "Satyr · Nethervine",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(19512, {
         { "Status", "Killable" },
     },
     summary = [=[Nethervine Reapers can be found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -38,7 +37,7 @@ NS.RegisterNamedMob(19512, {
 -- === END: 19512 ===
 
 -- === ENTRY: 18419 ===
--- generated: e9231901a27e
+-- generated: b3eca1603219
 NS.RegisterNamedMob(18419, {
     name = "Bloodwarder Greenkeeper",
     subtitle = "Blood elf · Bloodwarders",
@@ -55,7 +54,6 @@ NS.RegisterNamedMob(18419, {
     summary = [=[
         Bloodwarder Greenkeepers are blood elves found in the Botanica satellite of Tempest Keep. They are researchers conducting, formulating, and watching over the blood elves' botanical experiments. The greenkeepers wield magic resembling druidic powers, but it is more likely that the source is rooted in the arcane. Thus, they are able to channel the wrath of nature to assault foes and dull their senses and abilities.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39121,
@@ -88,7 +86,7 @@ NS.RegisterNamedMob(18419, {
 -- === END: 18419 ===
 
 -- === ENTRY: 19511 ===
--- generated: 682878ffed6f
+-- generated: c35333e32c3f
 NS.RegisterNamedMob(19511, {
     name = "Nethervine Inciter",
     subtitle = "Satyr · Nethervine",
@@ -103,7 +101,6 @@ NS.RegisterNamedMob(19511, {
         { "Status", "Killable" },
     },
     summary = [=[Nethervine Inciters can be found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34616,
@@ -117,7 +114,7 @@ NS.RegisterNamedMob(19511, {
 -- === END: 19511 ===
 
 -- === ENTRY: 19598 ===
--- generated: 274b265fe50a
+-- generated: 8415bdb560ce
 NS.RegisterNamedMob(19598, {
     name = "Mutate Fleshlasher",
     subtitle = "Fleshbeast",
@@ -131,7 +128,6 @@ NS.RegisterNamedMob(19598, {
         { "Status", "Killable" },
     },
     summary = [=[Mutate Fleshlashers are fleshbeasts be found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34351,
@@ -294,7 +290,7 @@ NS.RegisterNamedMob(17975, {
 -- === END: 17975 ===
 
 -- === ENTRY: 17994 ===
--- generated: 2cda510fc757
+-- generated: 62827ccf41a6
 NS.RegisterNamedMob(17994, {
     name = "Bloodwarder Falconer",
     subtitle = "Blood elf · Bloodwarder",
@@ -311,7 +307,6 @@ NS.RegisterNamedMob(17994, {
     summary = [=[
         Bloodwarder Falconers are blood elves found in the Botanica satellite structure of Tempest Keep. Falconers, clad in light mail and leather, are swift, agile melee fighters. They serve the Bloodwarders in the Botanica by tending and training elite dragonhawks bred for combat. Falconers command their bloodfalcon pets against any attackers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34852,
@@ -349,7 +344,7 @@ NS.RegisterNamedMob(17994, {
 -- === END: 17994 ===
 
 -- === ENTRY: 18404 ===
--- generated: e4a1e78a6354
+-- generated: 1c93bb5ff71c
 NS.RegisterNamedMob(18404, {
     name = "Bloodwarder Steward",
     subtitle = "Blood elf · Bloodwarders",
@@ -366,7 +361,6 @@ NS.RegisterNamedMob(18404, {
     summary = [=[
         Bloodwarder Stewards are elite blood elven warriors equipped with enchanted greatswords and blood red plate armor. Stewards can tap into the arcane to enter a brief, but terrifying frenzy. They are among Commander Sarannis' personal guard. The Bloodwarders' charge is to defend the main entrance to the Botanica from invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34821,
@@ -380,7 +374,7 @@ NS.RegisterNamedMob(18404, {
 -- === END: 18404 ===
 
 -- === ENTRY: 19557 ===
--- generated: 9fdb64bf944e
+-- generated: 92d13cd3f8f7
 NS.RegisterNamedMob(19557, {
     name = "Greater Frayer",
     subtitle = "Orchid",
@@ -394,7 +388,6 @@ NS.RegisterNamedMob(19557, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Frayers are orchids located in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34644,
@@ -408,7 +401,7 @@ NS.RegisterNamedMob(19557, {
 -- === END: 19557 ===
 
 -- === ENTRY: 19962 ===
--- generated: 011037dbcffd
+-- generated: 7985bb78575f
 NS.RegisterNamedMob(19962, {
     name = "Blue Seedling",
     subtitle = "Orchid",
@@ -421,7 +414,6 @@ NS.RegisterNamedMob(19962, {
         { "Location", "Botanica" },
     },
     summary = [=[Blue Seedlings are orchids located in the Botanica. They are summoned by High Botanist Freywinn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bind Feet",
@@ -456,7 +448,7 @@ NS.RegisterNamedMob(19865, {
 -- === END: 19865 ===
 
 -- === ENTRY: 19608 ===
--- generated: 82011ba7effa
+-- generated: 6cbf10007c86
 NS.RegisterNamedMob(19608, {
     name = "Frayer Wildling",
     subtitle = "Orchid",
@@ -470,7 +462,6 @@ NS.RegisterNamedMob(19608, {
         { "Status", "Killable" },
     },
     summary = [=[Frayer Wildlings are orchids found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34644,
@@ -484,7 +475,7 @@ NS.RegisterNamedMob(19608, {
 -- === END: 19608 ===
 
 -- === ENTRY: 19633 ===
--- generated: 7e8fdc647d3f
+-- generated: ab53d8401906
 NS.RegisterNamedMob(19633, {
     name = "Bloodwarder Mender",
     subtitle = "Blood elf · Bloodwarders, Thalassian priesthood, Sunfury",
@@ -499,7 +490,6 @@ NS.RegisterNamedMob(19633, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwarder Menders are blood elf healers among the Bloodwarders of the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17287,
@@ -556,7 +546,7 @@ NS.RegisterNamedMob(19953, {
 -- === END: 19953 ===
 
 -- === ENTRY: 17980 ===
--- generated: 0068846cf709
+-- generated: f6f3b38ff334
 NS.RegisterNamedMob(17980, {
     name = "Laj",
     subtitle = "Lasher",
@@ -572,7 +562,6 @@ NS.RegisterNamedMob(17980, {
     summary = [=[
         Laj is the fourth boss of the Botanica wing of the Tempest Keep instance in Netherstorm. It resembles a Lasher. Laj is located in the second to last large room on the map, just before the final boss' room.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Allergic Reaction",
@@ -665,7 +654,7 @@ NS.RegisterNamedMob(17980, {
 -- === END: 17980 ===
 
 -- === ENTRY: 18155 ===
--- generated: c6357969daa1
+-- generated: 5e8ae316f0c3
 NS.RegisterNamedMob(18155, {
     name = "Bloodfalcon",
     subtitle = "Dragonhawk",
@@ -679,7 +668,6 @@ NS.RegisterNamedMob(18155, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfalcon are dragonhawks found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34856,
@@ -703,7 +691,7 @@ NS.RegisterNamedMob(18155, {
 -- === END: 18155 ===
 
 -- === ENTRY: 17993 ===
--- generated: 3b6bfb8a0c0a
+-- generated: 9fe1f4b593bf
 NS.RegisterNamedMob(17993, {
     name = "Bloodwarder Protector",
     subtitle = "Blood elf · Bloodwarders",
@@ -720,7 +708,6 @@ NS.RegisterNamedMob(17993, {
     summary = [=[
         Bloodwarder Protectors are blood elves found in the Botanica satellite of Tempest Keep. Alongside the Bloodwarders, the protectors serve as light infantry troops armed with crystalline blades and clad in ornate mail and leather armor. Bloodwarder Protectors serve on the personal guard of Commander Sarannis defending in inner areas of the Botanica from enemy advances.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29765,
@@ -763,7 +750,7 @@ NS.RegisterNamedMob(17993, {
 -- === END: 17993 ===
 
 -- === ENTRY: 19969 ===
--- generated: 65e7bb9b337a
+-- generated: 6feff4869c93
 NS.RegisterNamedMob(19969, {
     name = "Green Seedling",
     subtitle = "Orchid",
@@ -776,7 +763,6 @@ NS.RegisterNamedMob(19969, {
         { "Location", "Botanica" },
     },
     summary = [=[Green Seedlings are orchids located in the Botanica. They are summoned by High Botanist Freywinn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Toxic Pollen",
@@ -817,7 +803,7 @@ NS.RegisterNamedMob(18587, {
 -- === END: 18587 ===
 
 -- === ENTRY: 19513 ===
--- generated: db8eceb65082
+-- generated: dea67f115a1f
 NS.RegisterNamedMob(19513, {
     name = "Mutate Fear-Shrieker",
     subtitle = "Fleshbeast",
@@ -831,7 +817,6 @@ NS.RegisterNamedMob(19513, {
         { "Status", "Killable" },
     },
     summary = [=[Mutate Fear-Shrieker are fleshbeasts found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -856,7 +841,7 @@ NS.RegisterNamedMob(19513, {
 -- === END: 19513 ===
 
 -- === ENTRY: 19920 ===
--- generated: 1a61e051841a
+-- generated: 89c480113b22
 NS.RegisterNamedMob(19920, {
     name = "Thorn Flayer",
     subtitle = "Orchid",
@@ -869,7 +854,6 @@ NS.RegisterNamedMob(19920, {
         { "Location", "Botanica" },
     },
     summary = [=[Thorn Flayers are orchids located in Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mind Flay",
@@ -884,7 +868,7 @@ NS.RegisterNamedMob(19920, {
 -- === END: 19920 ===
 
 -- === ENTRY: 17976 ===
--- generated: bdf60c23fc4a
+-- generated: e9d21bd30721
 NS.RegisterNamedMob(17976, {
     name = "Commander Sarannis",
     subtitle = "Blood elf · The Bloodwarder, Sunfury",
@@ -901,7 +885,6 @@ NS.RegisterNamedMob(17976, {
     summary = [=[
         Commander Sarannis is the first boss of the Botanica wing of the Tempest Keep instance in Netherstorm. She is a blood elf warrior and is in charge of the Bloodwarder military in the Botanica. She is also entrusted with The Keystone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Resonance",
@@ -1000,7 +983,7 @@ NS.RegisterNamedMob(17976, {
 -- === END: 17976 ===
 
 -- === ENTRY: 17977 ===
--- generated: 8b0ea0bcc4b0
+-- generated: 04755beba833
 NS.RegisterNamedMob(17977, {
     name = "Warp Splinter",
     subtitle = "Ancient of the Arcane",
@@ -1014,7 +997,6 @@ NS.RegisterNamedMob(17977, {
         { "Status", "Killable" },
     },
     summary = [=[Warp Splinter, a large Ancient of the Arcane, is the fifth boss in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stomp",
@@ -1185,7 +1167,7 @@ NS.RegisterNamedMob(19508, {
 -- === END: 19508 ===
 
 -- === ENTRY: 20078 ===
--- generated: 971737fdaaf9
+-- generated: 99d0c5710608
 NS.RegisterNamedMob(20078, {
     name = "Summoned Bloodwarder Reservist",
     subtitle = "Blood elf · Bloodwarders",
@@ -1202,7 +1184,6 @@ NS.RegisterNamedMob(20078, {
     summary = [=[
         Summoned Bloodwarder Reservists are blood elves summoned by Commander Sarannis in the Botanica of Tempest Keep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34820,
@@ -1216,7 +1197,7 @@ NS.RegisterNamedMob(20078, {
 -- === END: 20078 ===
 
 -- === ENTRY: 19505 ===
--- generated: a12be7bcb268
+-- generated: 94f148cd65de
 NS.RegisterNamedMob(19505, {
     name = "Sunseeker Channeler",
     subtitle = "Blood elf · Sunseekers",
@@ -1231,7 +1212,6 @@ NS.RegisterNamedMob(19505, {
         { "Status", "Killable" },
     },
     summary = [=[Sunseeker Channelers can be found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Channel",
@@ -1252,7 +1232,7 @@ NS.RegisterNamedMob(19505, {
 -- === END: 19505 ===
 
 -- === ENTRY: 19509 ===
--- generated: efb4d175d464
+-- generated: 520b168c31d9
 NS.RegisterNamedMob(19509, {
     name = "Sunseeker Harvester",
     subtitle = "Blood elf · Sunseekers",
@@ -1266,7 +1246,6 @@ NS.RegisterNamedMob(19509, {
         { "Location", "Botanica" },
     },
     summary = [=[Sunseeker Harvesters can be found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34639,
@@ -1289,7 +1268,7 @@ NS.RegisterNamedMob(19509, {
 -- === END: 19509 ===
 
 -- === ENTRY: 19843 ===
--- generated: 1a693a3af72a
+-- generated: 880b154c5b52
 NS.RegisterNamedMob(19843, {
     name = "Nethervine Trickster",
     subtitle = "Satyr · Nethervine",
@@ -1304,7 +1283,6 @@ NS.RegisterNamedMob(19843, {
         { "Status", "Killable" },
     },
     summary = [=[Nethervine Tricksters are satyrs found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34614,
@@ -1323,7 +1301,7 @@ NS.RegisterNamedMob(19843, {
 -- === END: 19843 ===
 
 -- === ENTRY: 19919 ===
--- generated: d06a9c3c25ea
+-- generated: 7b832de68607
 NS.RegisterNamedMob(19919, {
     name = "Thorn Lasher",
     subtitle = "Orchid",
@@ -1336,7 +1314,6 @@ NS.RegisterNamedMob(19919, {
         { "Location", "Botanica" },
     },
     summary = [=[Thorn Lashers are orchids located in Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Thorn Missiles",
@@ -1349,7 +1326,7 @@ NS.RegisterNamedMob(19919, {
 -- === END: 19919 ===
 
 -- === ENTRY: 20083 ===
--- generated: 13ada643d4f5
+-- generated: 7bf9818d6ce3
 NS.RegisterNamedMob(20083, {
     name = "Summoned Bloodwarder Mender",
     subtitle = "Blood elf · Bloodwarders, Thalassian priesthood, Sunfury",
@@ -1364,7 +1341,6 @@ NS.RegisterNamedMob(20083, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Bloodwarder Menders are blood elves located in The Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35096,
@@ -1388,7 +1364,7 @@ NS.RegisterNamedMob(20083, {
 -- === END: 20083 ===
 
 -- === ENTRY: 19964 ===
--- generated: 20716533009e
+-- generated: 4c689a17abb1
 NS.RegisterNamedMob(19964, {
     name = "Red Seedling",
     subtitle = "Orchid",
@@ -1401,7 +1377,6 @@ NS.RegisterNamedMob(19964, {
         { "Location", "Botanica" },
     },
     summary = [=[Red Seedlings are orchids located in the Botanica. They are summoned by High Botanist Freywinn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fire Blast",
@@ -1414,7 +1389,7 @@ NS.RegisterNamedMob(19964, {
 -- === END: 19964 ===
 
 -- === ENTRY: 18405 ===
--- generated: e5ff5b8782ee
+-- generated: ce5606c665e8
 NS.RegisterNamedMob(18405, {
     name = "Tempest-Forge Peacekeeper",
     subtitle = "Arcane golem",
@@ -1429,7 +1404,6 @@ NS.RegisterNamedMob(18405, {
     summary = [=[
         Tempest-Forge Peacekeepers are elite arcane constructs assembled by the blood elves of Tempest Keep under Kael'thas. The Peacekeepers in particular are found within the Botanica satellite of the Keep. From within their arcane cores, the peacekeepers can unleash powerful bursts of concussive arcane energy to damage and knock back attackers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22940,
@@ -1462,7 +1436,7 @@ NS.RegisterNamedMob(18405, {
 -- === END: 18405 ===
 
 -- === ENTRY: 17978 ===
--- generated: 458798f20074
+-- generated: 783e689b8980
 NS.RegisterNamedMob(17978, {
     name = "Thorngrin the Tender",
     subtitle = "Satyr · Nethervine",
@@ -1479,7 +1453,6 @@ NS.RegisterNamedMob(17978, {
     summary = [=[
         Thorngrin the Tender is the third boss of the Botanica wing of the Tempest Keep instance in Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sacrifice",
@@ -1559,7 +1532,7 @@ NS.RegisterNamedMob(17978, {
 -- === END: 17978 ===
 
 -- === ENTRY: 19958 ===
--- generated: fb1924b6a25f
+-- generated: f5d0771bc952
 NS.RegisterNamedMob(19958, {
     name = "White Seedling",
     subtitle = "Orchid",
@@ -1572,7 +1545,6 @@ NS.RegisterNamedMob(19958, {
         { "Location", "Botanica" },
     },
     summary = [=[White Seedlings are orchids located in the Botanica. They are summoned by High Botanist Freywinn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Freezing Touch",
@@ -1585,7 +1557,7 @@ NS.RegisterNamedMob(19958, {
 -- === END: 19958 ===
 
 -- === ENTRY: 18420 ===
--- generated: 7ac7107c5d82
+-- generated: 55946a4352b3
 NS.RegisterNamedMob(18420, {
     name = "Sunseeker Geomancer",
     subtitle = "Blood elf · Sunseekers",
@@ -1602,7 +1574,6 @@ NS.RegisterNamedMob(18420, {
     summary = [=[
         Sunseeker Geomancers can be found in the Botanica, they experiment on Frayers with frost, fire, shadow and arcane magic which makes these immune to such effects for a short time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35124,
@@ -1622,7 +1593,7 @@ NS.RegisterNamedMob(18420, {
 -- === END: 18420 ===
 
 -- === ENTRY: 18421 ===
--- generated: bc624b87a926
+-- generated: 114724b27aa5
 NS.RegisterNamedMob(18421, {
     name = "Sunseeker Researcher",
     subtitle = "Blood elf · Sunseekers",
@@ -1637,7 +1608,6 @@ NS.RegisterNamedMob(18421, {
         { "Status", "Killable" },
     },
     summary = [=[Sunseeker Researchers are blood elves found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34354,
@@ -1686,7 +1656,7 @@ NS.RegisterNamedMob(18421, {
 -- === END: 18421 ===
 
 -- === ENTRY: 19486 ===
--- generated: b7324f60d22d
+-- generated: 1e5649e9a5f6
 NS.RegisterNamedMob(19486, {
     name = "Sunseeker Chemist",
     subtitle = "Blood elf · Sunseekers",
@@ -1701,7 +1671,6 @@ NS.RegisterNamedMob(19486, {
         { "Status", "Killable" },
     },
     summary = [=[Sunseeker Chemists are blood elves found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34359,
@@ -1776,7 +1745,7 @@ NS.RegisterNamedMob(18422, {
 -- === END: 18422 ===
 
 -- === ENTRY: 19507 ===
--- generated: 82348698b9bf
+-- generated: b4401e806a54
 NS.RegisterNamedMob(19507, {
     name = "Sunseeker Gene-Splicer",
     subtitle = "Blood elf · Sunseekers",
@@ -1791,7 +1760,6 @@ NS.RegisterNamedMob(19507, {
         { "Status", "Killable" },
     },
     summary = [=[Sunseeker Gene-Splicers are blood elves found in the Botanica.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34642,

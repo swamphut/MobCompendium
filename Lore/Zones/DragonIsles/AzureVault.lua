@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 187159 ===
--- generated: 994211f6f6db
+-- generated: 10e034685b04
 NS.RegisterNamedMob(187159, {
     name = "Shrieking Whelp",
     subtitle = "Blue whelp · Blue dragonflight",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(187159, {
     summary = [=[
         Shrieking Whelps are blue whelps located in the Arcane Conservatory and upper Crystal Chambers in the Azure Vault. Should they spot intruders, they will attempt to alert the initially inert Crystal Furies found in the halls of the vault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Revealing Gaze",
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(187159, {
 -- === END: 187159 ===
 
 -- === ENTRY: 191164 ===
--- generated: d2513672dd67
+-- generated: 189c53992b79
 NS.RegisterNamedMob(191164, {
     name = "Arcane Tender (treant)",
     subtitle = "Treant",
@@ -57,7 +56,6 @@ NS.RegisterNamedMob(191164, {
     summary = [=[
         Arcane Tenders are treants located in the Azure Vault. Some are found keeping Leymor in stasis in the Arcane Conservatory.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375596,
@@ -93,7 +91,7 @@ NS.RegisterNamedMob(191164, {
 -- === END: 191164 ===
 
 -- === ENTRY: 187160 ===
--- generated: 74b17b556268
+-- generated: 10aea846b22c
 NS.RegisterNamedMob(187160, {
     name = "Crystal Fury (Azure Vault)",
     subtitle = "Crystal fury",
@@ -110,7 +108,6 @@ NS.RegisterNamedMob(187160, {
     summary = [=[
         Crystal Furies are crystal furiess located in the Azure Vault. Initially inert, they will wake from their slumber if alerted by Shrieking Whelps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389686,
@@ -138,7 +135,7 @@ NS.RegisterNamedMob(187160, {
 -- === END: 187160 ===
 
 -- === ENTRY: 191313 ===
--- generated: 11ccf8eb585e
+-- generated: bb5bc22dc1f8
 NS.RegisterNamedMob(191313, {
     name = "Bubbling Sapling",
     subtitle = "Ooze",
@@ -153,7 +150,6 @@ NS.RegisterNamedMob(191313, {
     summary = [=[
         Bubbling Saplings are oozelings located around Leymor in the Arcane Conservatory in the Azure Vault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375591,
@@ -169,7 +165,7 @@ NS.RegisterNamedMob(191313, {
 -- === END: 191313 ===
 
 -- === ENTRY: 186644 ===
--- generated: 928125dc4cae
+-- generated: 2b146d967b93
 NS.RegisterNamedMob(186644, {
     name = "Leymor",
     subtitle = "Stone giant",
@@ -183,7 +179,6 @@ NS.RegisterNamedMob(186644, {
         { "Status", "Killable" },
     },
     summary = [=[Leymor is a boss in the Azure Vault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374364,
@@ -291,7 +286,7 @@ NS.RegisterNamedMob(186644, {
 -- === END: 186644 ===
 
 -- === ENTRY: 186739 ===
--- generated: 81930f9eb648
+-- generated: e1bda098c54a
 NS.RegisterNamedMob(186739, {
     name = "Azureblade",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -306,7 +301,6 @@ NS.RegisterNamedMob(186739, {
         { "Status", "Killable" },
     },
     summary = [=[Azureblade is a boss in Azure Vault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384132,
@@ -432,7 +426,7 @@ NS.RegisterNamedMob(186739, {
 -- === END: 186739 ===
 
 -- === ENTRY: telash_greywing ===
--- generated: 665307d5df2b
+-- generated: 15257dea7841
 NS.RegisterNamedMob("telash_greywing", {
     name = "Telash Greywing",
     subtitle = "Dracthyr · Sundered Flame",
@@ -451,7 +445,6 @@ NS.RegisterNamedMob("telash_greywing", {
 
         Telash initially appears as a quest giver in the Azure Span, accompanying Scalecommander Emberthal as they seek out Malygos' knowledge regarding the imprisonment of the dracthyr. Untrusting of the blue dragons or their Kirin Tor allies, Telash allied himself the Sundered Flame and broke into the Azure Vault to find the truth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388008,
@@ -574,7 +567,7 @@ NS.RegisterNamedMob("telash_greywing", {
 -- === END: telash_greywing ===
 
 -- === ENTRY: 186740 ===
--- generated: 9c7f887778b7
+-- generated: 4d48e10e8326
 NS.RegisterNamedMob(186740, {
     name = "Arcane Construct (Azure Vault)",
     subtitle = "Arcane revenant",
@@ -588,7 +581,6 @@ NS.RegisterNamedMob(186740, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Constructs are arcane revenants located in the upper Crystal Chambers in the Azure Vault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387067,
@@ -609,7 +601,7 @@ NS.RegisterNamedMob(186740, {
 -- === END: 186740 ===
 
 -- === ENTRY: 186741 ===
--- generated: 5be4adad96f1
+-- generated: 992895310b56
 NS.RegisterNamedMob(186741, {
     name = "Arcane Elemental (Azure Vault)",
     subtitle = "Arcane elemental",
@@ -623,7 +615,6 @@ NS.RegisterNamedMob(186741, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Elementals are arcane elementals located in the upper Crystal Chambers in the Azure Vault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371306,
@@ -647,7 +638,7 @@ NS.RegisterNamedMob(186741, {
 -- === END: 186741 ===
 
 -- === ENTRY: 201089 ===
--- generated: 4147d957a187
+-- generated: 713f56bd49f3
 NS.RegisterNamedMob(201089, {
     name = "Remnants of Sindragosa",
     subtitle = "Blue dragon",
@@ -663,7 +654,6 @@ NS.RegisterNamedMob(201089, {
     summary = [=[
         Remnants of Sindragosa is a blue dragon ghost of Sindragosa in the form of a frost wyrm summoned by the blue dragonflight at the bottom of the Azure Vault during The Last Conflict.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406345,
@@ -709,7 +699,7 @@ NS.RegisterNamedMob(201089, {
 -- === END: 201089 ===
 
 -- === ENTRY: 187246 ===
--- generated: 0e7c2b146a0a
+-- generated: dc40ffc99b5d
 NS.RegisterNamedMob(187246, {
     name = "Nullmagic Hornswog",
     subtitle = "Hornswog",
@@ -723,7 +713,6 @@ NS.RegisterNamedMob(187246, {
         { "Status", "Killable" },
     },
     summary = [=[Nullmagic Hornswogs are hornswogs located in the lower Crystal Chambers in the Azure Vault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386526,
@@ -739,7 +728,7 @@ NS.RegisterNamedMob(187246, {
 -- === END: 187246 ===
 
 -- === ENTRY: 187242 ===
--- generated: dfb681af3b4e
+-- generated: dfd172e726f5
 NS.RegisterNamedMob(187242, {
     name = "Tarasek Looter",
     subtitle = "Tarasek · Sundered Flame",
@@ -754,7 +743,6 @@ NS.RegisterNamedMob(187242, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Looters are tarasek located in the lower Crystal Chambers in the Azure Vault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386640,
@@ -779,7 +767,7 @@ NS.RegisterNamedMob(187242, {
 -- === END: 187242 ===
 
 -- === ENTRY: 187240 ===
--- generated: 5bdc362f4a1a
+-- generated: 9e4c2971d808
 NS.RegisterNamedMob(187240, {
     name = "Drakonid Breaker",
     subtitle = "Drakonid · Sundered Flame",
@@ -796,7 +784,6 @@ NS.RegisterNamedMob(187240, {
     summary = [=[
         Drakonid Breakers are blue drakonid, bronze drakonid, green drakonid, and red drakonid located in the lower Crystal Chambers in the Azure Vault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396991,
@@ -833,7 +820,7 @@ NS.RegisterNamedMob(187240, {
 -- === END: 187240 ===
 
 -- === ENTRY: 191739 ===
--- generated: 366a5ee69941
+-- generated: e5b96645c6ff
 NS.RegisterNamedMob(191739, {
     name = "Scalebane Lieutenant (Azure Vault)",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -848,7 +835,6 @@ NS.RegisterNamedMob(191739, {
         { "Status", "Killable" },
     },
     summary = [=[Scalebane Lieutenant is a blue dragonspawn located in the Mausoleum of Legends in the Azure Vault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374778,
@@ -874,7 +860,7 @@ NS.RegisterNamedMob(191739, {
 -- === END: 191739 ===
 
 -- === ENTRY: 189555 ===
--- generated: be1bb262a51c
+-- generated: ee91a15bb337
 NS.RegisterNamedMob(189555, {
     name = "Astral Attendant",
     subtitle = "Arcane elemental · Blue dragonflight",
@@ -891,7 +877,6 @@ NS.RegisterNamedMob(189555, {
     summary = [=[
         Astral Attendants are arcane elementals located in the upper Crystal Chambers and Mausoleum of Legends in the Azure Vault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374885,
@@ -905,7 +890,7 @@ NS.RegisterNamedMob(189555, {
 -- === END: 189555 ===
 
 -- === ENTRY: 187155 ===
--- generated: 2b448f634e19
+-- generated: c949b28abb8c
 NS.RegisterNamedMob(187155, {
     name = "Rune Seal Keeper",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -922,7 +907,6 @@ NS.RegisterNamedMob(187155, {
     summary = [=[
         Rune Seal Keepers are blue dragonspawn located in the upper Crystal Chambers and the Mausoleum of Legends in the Azure Vault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377503,
@@ -943,7 +927,7 @@ NS.RegisterNamedMob(187155, {
 -- === END: 187155 ===
 
 -- === ENTRY: 196117 ===
--- generated: 63fe64070776
+-- generated: 52595b17f2ce
 NS.RegisterNamedMob(196117, {
     name = "Crystal Thrasher",
     subtitle = "Crystal elemental",
@@ -960,7 +944,6 @@ NS.RegisterNamedMob(196117, {
     summary = [=[
         Crystal Thrashers are crystal elementals located in the Arcane Conservatory and upper Crystal Chambers in the Azure Vault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370766,
@@ -974,7 +957,7 @@ NS.RegisterNamedMob(196117, {
 -- === END: 196117 ===
 
 -- === ENTRY: 196102 ===
--- generated: e495d784d606
+-- generated: 5f08a2be6bd1
 NS.RegisterNamedMob(196102, {
     name = "Conjured Lasher",
     subtitle = "Lasher",
@@ -990,7 +973,6 @@ NS.RegisterNamedMob(196102, {
     summary = [=[
         Conjured Lashers are lashers located in the Arcane Conservatory in the Azure Vault. While initially burrowed, they will emerge when players get too close.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387564,
@@ -1006,7 +988,7 @@ NS.RegisterNamedMob(196102, {
 -- === END: 196102 ===
 
 -- === ENTRY: 192955 ===
--- generated: 83d5573f556d
+-- generated: c38e27a0ab8d
 NS.RegisterNamedMob(192955, {
     name = "Draconic Illusion",
     subtitle = "Blue dragonspawn",
@@ -1022,7 +1004,6 @@ NS.RegisterNamedMob(192955, {
     summary = [=[
         Draconic Illusions are blue dragonspawn projections summoned by Azureblade in the Mausoleum of Legends in the Azure Vault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379256,
@@ -1043,7 +1024,7 @@ NS.RegisterNamedMob(192955, {
 -- === END: 192955 ===
 
 -- === ENTRY: 190187 ===
--- generated: dc91af1abf87
+-- generated: 9b8ed74cd54a
 NS.RegisterNamedMob(190187, {
     name = "Draconic Image",
     subtitle = "Blue dragonspawn",
@@ -1059,7 +1040,6 @@ NS.RegisterNamedMob(190187, {
     summary = [=[
         Draconic Images are blue dragonspawn projections summoned by Azureblade in the Mausoleum of Legends in the Azure Vault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373932,
@@ -1080,7 +1060,7 @@ NS.RegisterNamedMob(190187, {
 -- === END: 190187 ===
 
 -- === ENTRY: 186738 ===
--- generated: fc2e795c5f18
+-- generated: 0db039fab210
 NS.RegisterNamedMob(186738, {
     name = "Umbrelskul",
     subtitle = "Blue dragon · Blue dragonflight",
@@ -1097,7 +1077,6 @@ NS.RegisterNamedMob(186738, {
     summary = [=[
         Umbrelskul is an ancient blue dragon, the son of Malygos and Sindragosa, and the final boss of the Azure Vault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386746,
@@ -1230,7 +1209,7 @@ NS.RegisterNamedMob(186738, {
 -- === END: 186738 ===
 
 -- === ENTRY: 190510 ===
--- generated: 570c45a24b35
+-- generated: a5fac6c77a91
 NS.RegisterNamedMob(190510, {
     name = "Vault Guard (Azure Vault)",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -1245,7 +1224,6 @@ NS.RegisterNamedMob(190510, {
         { "Status", "Killable" },
     },
     summary = [=[Vault Guards are blue dragonspawn located in Mausoleum of Legends in the Azure Vault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374778,
@@ -1264,7 +1242,7 @@ NS.RegisterNamedMob(190510, {
 -- === END: 190510 ===
 
 -- === ENTRY: 187154 ===
--- generated: 279acb730fdf
+-- generated: c5eb09a08285
 NS.RegisterNamedMob(187154, {
     name = "Unstable Curator",
     subtitle = "Arcane elemental",
@@ -1278,7 +1256,6 @@ NS.RegisterNamedMob(187154, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Curators are arcane elementals located in the upper Crystal Chambers in the Azure Vault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371358,

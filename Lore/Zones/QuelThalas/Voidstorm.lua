@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 245182 ===
--- generated: ff05d9ca4a5a
+-- generated: 6f05e1651c41
 NS.RegisterNamedMob(245182, {
     name = "Eruundi",
     subtitle = "Voidscarred",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(245182, {
         { "Status", "Killable" },
     },
     summary = [=[Eruundi is a voidscarred located in Masters' Perch in the Voidstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1256555,
@@ -44,7 +43,7 @@ NS.RegisterNamedMob(245182, {
 -- === END: 245182 ===
 
 -- === ENTRY: 248700 ===
--- generated: 83d3f44fd842
+-- generated: 69a33b531bf1
 NS.RegisterNamedMob(248700, {
     name = "Abysslick",
     subtitle = "Shadow elemental",
@@ -58,7 +57,6 @@ NS.RegisterNamedMob(248700, {
         { "Status", "Killable" },
     },
     summary = [=[Abysslick is a shadow elemental located in Voidstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1256004,
@@ -131,7 +129,7 @@ NS.RegisterNamedMob(255680, {
 -- === END: 255680 ===
 
 -- === ENTRY: 256598 ===
--- generated: 6cda6fb777a3
+-- generated: 700d2389fafc
 NS.RegisterNamedMob(256598, {
     name = "Celestial Behemoth",
     subtitle = "Siphoid",
@@ -146,7 +144,6 @@ NS.RegisterNamedMob(256598, {
         { "Status", "Killable" },
     },
     summary = [=[Celestial Behemoths are siphoids located in the Voidstorm and the Voidspire raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1247056,
@@ -213,7 +210,7 @@ NS.RegisterNamedMob(258189, {
 -- === END: 258189 ===
 
 -- === ENTRY: 256608 ===
--- generated: 307d140afc46
+-- generated: 5a9ebb318c23
 NS.RegisterNamedMob(256608, {
     name = "Invasive Consumptor",
     subtitle = "Consumptor",
@@ -227,7 +224,6 @@ NS.RegisterNamedMob(256608, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Consumptors are consumptors located in the Voidstorm and Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1248159,
@@ -248,7 +244,7 @@ NS.RegisterNamedMob(256608, {
 -- === END: 256608 ===
 
 -- === ENTRY: 256924 ===
--- generated: 22ddbf6c7b14
+-- generated: 3be3b8738e19
 NS.RegisterNamedMob(256924, {
     name = "Aeonelle Blackstar",
     subtitle = "Void elf · Demon hunter",
@@ -263,7 +259,6 @@ NS.RegisterNamedMob(256924, {
         { "Status", "Killable" },
     },
     summary = [=[Aeonelle Blackstar is a void elf demon hunter located in the Voidstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1271343,
@@ -302,7 +297,7 @@ NS.RegisterNamedMob(256924, {
 -- === END: 256924 ===
 
 -- === ENTRY: 248864 ===
--- generated: fc95a46211d7
+-- generated: f6e7dfdbb793
 NS.RegisterNamedMob(248864, {
     name = "Predaxas",
     subtitle = "Trigore",
@@ -317,7 +312,6 @@ NS.RegisterNamedMob(248864, {
         { "Status", "Killable" },
     },
     summary = [=[Predaxas is a world boss located at the Gorging Pit in the Voidstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1277829,
@@ -550,7 +544,7 @@ NS.RegisterNamedMob(258202, {
 -- === END: 258202 ===
 
 -- === ENTRY: 256614 ===
--- generated: cd2a7cc59b64
+-- generated: 1e06612995ca
 NS.RegisterNamedMob(256614, {
     name = "Terrace Watcher",
     subtitle = "Observer",
@@ -565,7 +559,6 @@ NS.RegisterNamedMob(256614, {
         { "Status", "Killable" },
     },
     summary = [=[Terrace Watchers are observers located in the Voidstorm and Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1236497,
@@ -588,7 +581,7 @@ NS.RegisterNamedMob(256614, {
 -- === END: 256614 ===
 
 -- === ENTRY: 256606 ===
--- generated: 02503b0b0b90
+-- generated: 812de887a386
 NS.RegisterNamedMob(256606, {
     name = "Voltaic Trigore",
     subtitle = "Trigore",
@@ -603,7 +596,6 @@ NS.RegisterNamedMob(256606, {
         { "Status", "Killable" },
     },
     summary = [=[Voltaic Trigores are trigores located in the Voidstorm and Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258797,
@@ -619,7 +611,7 @@ NS.RegisterNamedMob(256606, {
 -- === END: 256606 ===
 
 -- === ENTRY: 250491 ===
--- generated: 36c11b478526
+-- generated: dd8c6a26c350
 NS.RegisterNamedMob(250491, {
     name = "Voracious Shredclaw",
     subtitle = "Shredclaw",
@@ -634,7 +626,6 @@ NS.RegisterNamedMob(250491, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Shredclaws are shredclaws located in the Voidstorm and Voidspire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1281713,

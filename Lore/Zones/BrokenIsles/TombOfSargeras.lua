@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 120477 ===
--- generated: 5c3c56ff481f
+-- generated: 31eb74ad3a48
 NS.RegisterNamedMob(120477, {
     name = "Deep Stalker",
     subtitle = "Shadow serpent",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(120477, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Stalkers are shadow serpents located in the Abyssal Approach in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240273,
@@ -81,7 +80,7 @@ NS.RegisterNamedMob(119950, {
 -- === END: 119950 ===
 
 -- === ENTRY: 120020 ===
--- generated: 10951d7b7d01
+-- generated: c2e7fb9fd134
 NS.RegisterNamedMob(120020, {
     name = "Erdu'val",
     subtitle = "Doomguard · Burning Legion",
@@ -96,7 +95,6 @@ NS.RegisterNamedMob(120020, {
         { "Status", "Killable" },
     },
     summary = [=[Erdu'val is a doomguard located in Apostate's Reach in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241298,
@@ -116,7 +114,7 @@ NS.RegisterNamedMob(120020, {
 -- === END: 120020 ===
 
 -- === ENTRY: 115795 ===
--- generated: 95a8aac22881
+-- generated: be9c7a73b90c
 NS.RegisterNamedMob(115795, {
     name = "Abyss Stalker",
     subtitle = "Shadow serpent",
@@ -130,7 +128,6 @@ NS.RegisterNamedMob(115795, {
         { "Status", "Killable" },
     },
     summary = [=[Abyss Stalkers are located in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Concealing Murk",
@@ -155,7 +152,7 @@ NS.RegisterNamedMob(115795, {
 -- === END: 115795 ===
 
 -- === ENTRY: 120996 ===
--- generated: 4d8c61bc6904
+-- generated: 62cb5d7a1aa8
 NS.RegisterNamedMob(120996, {
     name = "Demonic Inquisition",
     subtitle = "Demon · Burning Legion",
@@ -172,7 +169,6 @@ NS.RegisterNamedMob(120996, {
     summary = [=[
         The Demonic Inquisition, Atrigan and Belac, are the second encounter in Tomb of Sargeras. These two demons are the ones who broke Rakeesh's will to the Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Torment",
@@ -449,7 +445,7 @@ NS.RegisterNamedMob(118460, {
 -- === END: 118460 ===
 
 -- === ENTRY: 120012 ===
--- generated: 0a3399dc4df9
+-- generated: c921b4ca7e45
 NS.RegisterNamedMob(120012, {
     name = "Dresanoth",
     subtitle = "Dreadlord · Burning Legion",
@@ -465,7 +461,6 @@ NS.RegisterNamedMob(120012, {
         { "Status", "Killable" },
     },
     summary = [=[Dresanoth is a dreadlord located in the Abyssal Approach in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241254,
@@ -516,7 +511,7 @@ NS.RegisterNamedMob(120012, {
 -- === END: 120012 ===
 
 -- === ENTRY: 120449 ===
--- generated: 24982030dcc1
+-- generated: 84bf55d63626
 NS.RegisterNamedMob(120449, {
     name = "Defensive Countermeasure",
     subtitle = "Titan orb",
@@ -531,7 +526,6 @@ NS.RegisterNamedMob(120449, {
     summary = [=[
         Defensive Countermeasures are titan orbs located in the Chamber of the Avatar in the Tomb of Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241345,
@@ -554,7 +548,7 @@ NS.RegisterNamedMob(120449, {
 -- === END: 120449 ===
 
 -- === ENTRY: 120574 ===
--- generated: d790490ed4be
+-- generated: 01b37ad9f219
 NS.RegisterNamedMob(120574, {
     name = "Drippy Tadpole",
     subtitle = "Murloc · Razorjaw",
@@ -569,7 +563,6 @@ NS.RegisterNamedMob(120574, {
         { "Status", "Killable" },
     },
     summary = [=[Drippy Tadpoles are murlocs hatched from Incubated Eggs in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241573,
@@ -588,7 +581,7 @@ NS.RegisterNamedMob(120574, {
 -- === END: 120574 ===
 
 -- === ENTRY: 120153 ===
--- generated: 503a59c3d8f1
+-- generated: 016aac4a6202
 NS.RegisterNamedMob(120153, {
     name = "Eonic Defender",
     subtitle = "Titanic watcher",
@@ -602,7 +595,6 @@ NS.RegisterNamedMob(120153, {
         { "Status", "Killable" },
     },
     summary = [=[Eonic Defenders is a titanic watcher located in The Guardian's Sanctum in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239439,
@@ -618,7 +610,7 @@ NS.RegisterNamedMob(120153, {
 -- === END: 120153 ===
 
 -- === ENTRY: 115896 ===
--- generated: 8010cf1a7529
+-- generated: 10a7af4a90ff
 NS.RegisterNamedMob(115896, {
     name = "Electrifying Jellyfish",
     subtitle = "Jellyfish",
@@ -631,7 +623,6 @@ NS.RegisterNamedMob(115896, {
         { "Location", "Tomb of Sargeras" },
     },
     summary = [=[Electrifying Jellyfish are helsquid located in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 230362,
@@ -647,7 +638,7 @@ NS.RegisterNamedMob(115896, {
 -- === END: 115896 ===
 
 -- === ENTRY: 121156 ===
--- generated: f57ac24e95c0
+-- generated: dc7a53b23a08
 NS.RegisterNamedMob(121156, {
     name = "Colicky Tadpole",
     subtitle = "Murloc · Razorjaw",
@@ -662,7 +653,6 @@ NS.RegisterNamedMob(121156, {
         { "Status", "Killable" },
     },
     summary = [=[Colicky Tadpoles are murlocs hatched from Incubated Eggs in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Getting Angry",
@@ -701,7 +691,7 @@ NS.RegisterNamedMob(121047, {
 -- === END: 121047 ===
 
 -- === ENTRY: 120013 ===
--- generated: a57de6ed8c56
+-- generated: 737b603b951d
 NS.RegisterNamedMob(120013, {
     name = "The Dread Stalker",
     subtitle = "Felbat · Burning Legion",
@@ -716,7 +706,6 @@ NS.RegisterNamedMob(120013, {
         { "Status", "Killable" },
     },
     summary = [=[The Dread Stalker is a felbat located in the Sunken Stair in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241716,
@@ -783,7 +772,7 @@ NS.RegisterNamedMob(118462, {
 -- === END: 118462 ===
 
 -- === ENTRY: 120022 ===
--- generated: 4447167c909a
+-- generated: 7cb629d8d2ee
 NS.RegisterNamedMob(120022, {
     name = "Deepmaw",
     subtitle = "Hydra",
@@ -797,7 +786,6 @@ NS.RegisterNamedMob(120022, {
         { "Status", "Killable" },
     },
     summary = [=[Deepmaw is a hydra located in the Lair of Harjatan in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241639,
@@ -850,7 +838,7 @@ NS.RegisterNamedMob(120022, {
 -- === END: 120022 ===
 
 -- === ENTRY: 120003 ===
--- generated: 9024e0f5fdcf
+-- generated: 85721d6c3196
 NS.RegisterNamedMob(120003, {
     name = "Warlord Darjah",
     subtitle = "Naga · Tidescale",
@@ -865,7 +853,6 @@ NS.RegisterNamedMob(120003, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Darjah is a naga located in the Abyssal Approach of the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241465,
@@ -962,7 +949,7 @@ NS.RegisterNamedMob(117769, {
 -- === END: 117769 ===
 
 -- === ENTRY: 120777 ===
--- generated: 2d40e920e651
+-- generated: cfa5ebc4f559
 NS.RegisterNamedMob(120777, {
     name = "Guardian Sentry",
     subtitle = "Arcane elemental",
@@ -978,7 +965,6 @@ NS.RegisterNamedMob(120777, {
     summary = [=[
         Guardian Sentries are arcane elementals summoned when walking over the traps in the Terrace of the Moon in the .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240766,
@@ -1008,7 +994,7 @@ NS.RegisterNamedMob(120777, {
 -- === END: 120777 ===
 
 -- === ENTRY: 118729 ===
--- generated: 7bcb064fa38e
+-- generated: cbc0ba090411
 NS.RegisterNamedMob(118729, {
     name = "Fallen Priestess (Tomb of Sargeras)",
     subtitle = "Night elf",
@@ -1023,7 +1009,6 @@ NS.RegisterNamedMob(118729, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Priestesses are night elves located in the Befouled Sanctum in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236351,
@@ -1051,7 +1036,7 @@ NS.RegisterNamedMob(118729, {
 -- === END: 118729 ===
 
 -- === ENTRY: 120191 ===
--- generated: dc198c793db9
+-- generated: 1625f5a5ce3f
 NS.RegisterNamedMob(120191, {
     name = "Eternal Soulguard",
     subtitle = "Night elf",
@@ -1065,7 +1050,6 @@ NS.RegisterNamedMob(120191, {
         { "Status", "Killable" },
     },
     summary = [=[Eternal Soulguards are night elf ghosts located in the Wailing Halls in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239810,
@@ -1086,7 +1070,7 @@ NS.RegisterNamedMob(120191, {
 -- === END: 120191 ===
 
 -- === ENTRY: 115844 ===
--- generated: e506af9ca45a
+-- generated: c873357c2d42
 NS.RegisterNamedMob(115844, {
     name = "Goroth",
     subtitle = "Annihilan · Burning Legion",
@@ -1101,7 +1085,6 @@ NS.RegisterNamedMob(115844, {
         { "Status", "Killable" },
     },
     summary = [=[Goroth is a pit lord serving as the first boss of the Tomb of Sargeras raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Armor",
@@ -1260,7 +1243,7 @@ NS.RegisterNamedMob(115844, {
 -- === END: 115844 ===
 
 -- === ENTRY: 117782 ===
--- generated: d54ca631fe33
+-- generated: 8dfeb09a9ecf
 NS.RegisterNamedMob(117782, {
     name = "Eredar Bloodmage",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1277,7 +1260,6 @@ NS.RegisterNamedMob(117782, {
     summary = [=[
         Eredar Bloodmages are man'ari eredar located aboard Kil'jaeden's ship in the Twisting Nether in the Tomb of Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235222,
@@ -1293,7 +1275,7 @@ NS.RegisterNamedMob(117782, {
 -- === END: 117782 ===
 
 -- === ENTRY: 120021 ===
--- generated: f84e1485e5a6
+-- generated: 2259b91ac8e3
 NS.RegisterNamedMob(120021, {
     name = "Kelpfist",
     subtitle = "Sea giant",
@@ -1307,7 +1289,6 @@ NS.RegisterNamedMob(120021, {
         { "Status", "Killable" },
     },
     summary = [=[Kelpfist is a sea giant located in the Collapse in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241343,
@@ -1341,7 +1322,7 @@ NS.RegisterNamedMob(120021, {
 -- === END: 120021 ===
 
 -- === ENTRY: 118930 ===
--- generated: 1afa45691600
+-- generated: f4a81104d83e
 NS.RegisterNamedMob(118930, {
     name = "Ixallon the Soulbreaker",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -1359,7 +1340,6 @@ NS.RegisterNamedMob(118930, {
     summary = [=[
         Ixallon the Soulbreaker is a demonic tyrant located aboard Kil'jaeden's ship in the Twisting Nether in the Tomb of Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239635,
@@ -1379,7 +1359,7 @@ NS.RegisterNamedMob(118930, {
 -- === END: 118930 ===
 
 -- === ENTRY: 120194 ===
--- generated: 2652759ac672
+-- generated: 3a90d5c35271
 NS.RegisterNamedMob(120194, {
     name = "Ghostly Acolyte",
     subtitle = "Night elf",
@@ -1393,7 +1373,6 @@ NS.RegisterNamedMob(120194, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostly Acolytes are night elf ghosts located in the Wailing Halls in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239741,
@@ -1414,7 +1393,7 @@ NS.RegisterNamedMob(120194, {
 -- === END: 120194 ===
 
 -- === ENTRY: 118728 ===
--- generated: ad38f3febb69
+-- generated: 7bdab60d0bd0
 NS.RegisterNamedMob(118728, {
     name = "Ghastly Bonewarden",
     subtitle = "Night elf",
@@ -1429,7 +1408,6 @@ NS.RegisterNamedMob(118728, {
         { "Status", "Killable" },
     },
     summary = [=[Ghastly Bonewardens are undead night elves located in the Befouled Sanctum in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236513,
@@ -1462,7 +1440,7 @@ NS.RegisterNamedMob(118728, {
 -- === END: 118728 ===
 
 -- === ENTRY: 116407 ===
--- generated: 7d475f407ae2
+-- generated: d104acc0be57
 NS.RegisterNamedMob(116407, {
     name = "Harjatan",
     subtitle = "Naga brute · Tidescale, Nazjatar",
@@ -1479,7 +1457,6 @@ NS.RegisterNamedMob(116407, {
     summary = [=[
         Harjatan is a naga brute located in Tomb of Sargeras. He has come to the tomb to take the Tidestone of Golganneth for Queen Azshara, who is fond of Harjatan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Abrasive Armor",
@@ -1745,7 +1722,7 @@ NS.RegisterNamedMob(116407, {
 -- === END: 116407 ===
 
 -- === ENTRY: 121790 ===
--- generated: f966ae9ef72a
+-- generated: 0542c79ee73d
 NS.RegisterNamedMob(121790, {
     name = "Fleetlord Dominator",
     subtitle = "Fel lord · Burning Legion",
@@ -1763,7 +1740,6 @@ NS.RegisterNamedMob(121790, {
     summary = [=[
         Fleetlord Dominators are fel lords located aboard Kil'jaeden's ship in the Twisting Nether in the Tomb of Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 108446,
@@ -1779,7 +1755,7 @@ NS.RegisterNamedMob(121790, {
 -- === END: 121790 ===
 
 -- === ENTRY: 121400 ===
--- generated: 2b94e5fd6d79
+-- generated: b92f3fa0e994
 NS.RegisterNamedMob(121400, {
     name = "Accusator Gnazh",
     subtitle = "Felguard · Burning Legion",
@@ -1796,7 +1772,6 @@ NS.RegisterNamedMob(121400, {
     summary = [=[
         Accusator Gnazh is a felguard located at the Conclave of Torment in the Tomb of Sargeras. He can be found standing with Coercitor Nixa and Inquisitor Sebilus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243295,
@@ -1810,7 +1785,7 @@ NS.RegisterNamedMob(121400, {
 -- === END: 121400 ===
 
 -- === ENTRY: 118022 ===
--- generated: bebd047f69ad
+-- generated: 645db4cff5cc
 NS.RegisterNamedMob(118022, {
     name = "Infernal Chaosbringer",
     subtitle = "Infernal · Burning Legion",
@@ -1825,7 +1800,6 @@ NS.RegisterNamedMob(118022, {
         { "Status", "Killable" },
     },
     summary = [=[Infernal Chaosbringers are infernals located in the Chamber of the Moon in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242906,
@@ -1846,7 +1820,7 @@ NS.RegisterNamedMob(118022, {
 -- === END: 118022 ===
 
 -- === ENTRY: 120545 ===
--- generated: adef8e31031d
+-- generated: d424b524aab7
 NS.RegisterNamedMob(120545, {
     name = "Incubated Egg",
     subtitle = "Egg · Razorjaw",
@@ -1863,7 +1837,6 @@ NS.RegisterNamedMob(120545, {
     summary = [=[
         Incubated Eggs are eggs located in the Tomb of Sargeras. Colicky Tadpole, Drippy Tadpoles, and Sickly Tadpoles hatch from them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hardened Shell",
@@ -1876,7 +1849,7 @@ NS.RegisterNamedMob(120545, {
 -- === END: 120545 ===
 
 -- === ENTRY: 119742 ===
--- generated: 987cad5e0c14
+-- generated: 44d63bd43cb6
 NS.RegisterNamedMob(119742, {
     name = "Felguard Invader (Tomb of Sargeras)",
     subtitle = "Felguard · Burning Legion",
@@ -1893,7 +1866,6 @@ NS.RegisterNamedMob(119742, {
     summary = [=[
         Felguard Invaders are felguard located in the Chamber of the Moon in the Tomb of Sargeras. They are killed with Goroth crashes into the room.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241280,
@@ -1907,7 +1879,7 @@ NS.RegisterNamedMob(119742, {
 -- === END: 119742 ===
 
 -- === ENTRY: 121030 ===
--- generated: e8eca8fe3a84
+-- generated: 2a970d06b950
 NS.RegisterNamedMob(121030, {
     name = "Fan'verg the Vicious",
     subtitle = "Night elf",
@@ -1923,7 +1895,6 @@ NS.RegisterNamedMob(121030, {
     summary = [=[
         Fan'verg the Vicious is a night elf ghost located in the Terrace of the Moon in Tomb of Sargeras. Fan'verg is found in an upstairs balcony room that overlooks the platform where the Sisters of the Moon are.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241310,
@@ -2120,7 +2091,7 @@ NS.RegisterNamedMob(120436, {
 -- === END: 120436 ===
 
 -- === ENTRY: 119206 ===
--- generated: c4990284cec5
+-- generated: f8f36e946a8f
 NS.RegisterNamedMob(119206, {
     name = "Erupting Reflection",
     subtitle = "Voidwalker",
@@ -2134,7 +2105,6 @@ NS.RegisterNamedMob(119206, {
         { "Status", "Killable" },
     },
     summary = [=[Erupting Reflections are voidwalkers located in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Erupting Dreadflame",
@@ -2157,7 +2127,7 @@ NS.RegisterNamedMob(119206, {
 -- === END: 119206 ===
 
 -- === ENTRY: 121071 ===
--- generated: 00a6bf1c214b
+-- generated: 7aeea7346a33
 NS.RegisterNamedMob(121071, {
     name = "Elder Murk-Eye",
     subtitle = "Murloc · Razorjaw",
@@ -2174,7 +2144,6 @@ NS.RegisterNamedMob(121071, {
     summary = [=[
         Elder Murk-Eye is a murloc located in the Lair of Harjatan in the Tomb of Sargeras. He is summoned by the Mrgrglhjorn for Grand Fin-ale. He is a call-back to Old Murk-Eye.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241416,
@@ -2207,7 +2176,7 @@ NS.RegisterNamedMob(121071, {
 -- === END: 121071 ===
 
 -- === ENTRY: 120720 ===
--- generated: 9a5d9c6c431b
+-- generated: 03b3b18236a4
 NS.RegisterNamedMob(120720, {
     name = "Lunar Guard",
     subtitle = "Night elf",
@@ -2221,7 +2190,6 @@ NS.RegisterNamedMob(120720, {
         { "Status", "Killable" },
     },
     summary = [=[Lunar Guards are night elf ghosts located in the Terrace of the Moon in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241175,
@@ -2237,7 +2205,7 @@ NS.RegisterNamedMob(120720, {
 -- === END: 120720 ===
 
 -- === ENTRY: 121473 ===
--- generated: 19edd6a3ab2e
+-- generated: c97d336b156a
 NS.RegisterNamedMob(121473, {
     name = "Coercitor Nixa",
     subtitle = "Sayaad · Burning Legion",
@@ -2254,7 +2222,6 @@ NS.RegisterNamedMob(121473, {
     summary = [=[
         Coercitor Nixa is a sayaad located at the Conclave of Torment in the Tomb of Sargeras. She can be found standing with Accusator Gnazh and Inquisitor Sebilus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243298,
@@ -2268,7 +2235,7 @@ NS.RegisterNamedMob(121473, {
 -- === END: 121473 ===
 
 -- === ENTRY: 120808 ===
--- generated: dc82de7658fb
+-- generated: 4cb97eb6ae20
 NS.RegisterNamedMob(120808, {
     name = "Lylth the Silent",
     subtitle = "Night elf",
@@ -2282,7 +2249,6 @@ NS.RegisterNamedMob(120808, {
         { "Status", "Killable" },
     },
     summary = [=[Lylth the Silent is a night elf ghost located in the Apostate's Reach in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241027,
@@ -2318,7 +2284,7 @@ NS.RegisterNamedMob(120808, {
 -- === END: 120808 ===
 
 -- === ENTRY: 120719 ===
--- generated: 58a710b54409
+-- generated: 4c205abe7a8f
 NS.RegisterNamedMob(120719, {
     name = "Lunar Priestess",
     subtitle = "Night elf",
@@ -2332,7 +2298,6 @@ NS.RegisterNamedMob(120719, {
         { "Status", "Killable" },
     },
     summary = [=[Lunar Priestesses are night elf ghosts located at the Terrace of the Moon in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241204,
@@ -2346,7 +2311,7 @@ NS.RegisterNamedMob(120719, {
 -- === END: 120719 ===
 
 -- === ENTRY: 120009 ===
--- generated: ae1143e3c680
+-- generated: 249fcaaa212e
 NS.RegisterNamedMob(120009, {
     name = "Naisha",
     subtitle = "Named Creature",
@@ -2359,7 +2324,6 @@ NS.RegisterNamedMob(120009, {
     summary = [=[
         Naisha was the first lieutenant of Maiev Shadowsong and the Watchers. She accompanied Maiev to hunt down Illidan Stormrage after he was set loose during the Third War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241275,
@@ -2408,7 +2372,7 @@ NS.RegisterNamedMob(120009, {
 -- === END: 120009 ===
 
 -- === ENTRY: 118289 ===
--- generated: b1a2dbba5810
+-- generated: dc2d09c797ae
 NS.RegisterNamedMob(118289, {
     name = "Maiden of Vigilance",
     subtitle = "Titan watcher",
@@ -2422,7 +2386,6 @@ NS.RegisterNamedMob(118289, {
         { "Status", "Killable" },
     },
     summary = [=[Maiden of Vigilance is a boss encounter in Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Unstable Soul",
@@ -2654,7 +2617,7 @@ NS.RegisterNamedMob(118374, {
 -- === END: 118374 ===
 
 -- === ENTRY: 120721 ===
--- generated: 2f96acbfd5b6
+-- generated: 4ee4ce877bc4
 NS.RegisterNamedMob(120721, {
     name = "Lunar Archer",
     subtitle = "Night elf",
@@ -2668,7 +2631,6 @@ NS.RegisterNamedMob(120721, {
         { "Status", "Killable" },
     },
     summary = [=[Lunar Archers are night elf ghosts located in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241213,
@@ -2689,7 +2651,7 @@ NS.RegisterNamedMob(120721, {
 -- === END: 120721 ===
 
 -- === ENTRY: 117154 ===
--- generated: d46fa83b263b
+-- generated: ab5d52bd797c
 NS.RegisterNamedMob(117154, {
     name = "Razorjaw Acolyte",
     subtitle = "Murloc · Razorjaw",
@@ -2704,7 +2666,6 @@ NS.RegisterNamedMob(117154, {
         { "Status", "Killable" },
     },
     summary = [=[Razorjaw Acolytes are murlocs located in the Lair of Harjatan in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247781,
@@ -2730,7 +2691,7 @@ NS.RegisterNamedMob(117154, {
 -- === END: 117154 ===
 
 -- === ENTRY: 119205 ===
--- generated: 4e8637fb2039
+-- generated: 8220dfd8c233
 NS.RegisterNamedMob(119205, {
     name = "Moontalon",
     subtitle = "Owl",
@@ -2744,7 +2705,6 @@ NS.RegisterNamedMob(119205, {
         { "Status", "Killable" },
     },
     summary = [=[Moontalon is an owl located in the Tomb of Sargeras. It's the pet of Captain Yathae Moonstrike.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Deathly Screech",
@@ -2759,7 +2719,7 @@ NS.RegisterNamedMob(119205, {
 -- === END: 119205 ===
 
 -- === ENTRY: 116569 ===
--- generated: a6e996b7061b
+-- generated: 473a7260c7f5
 NS.RegisterNamedMob(116569, {
     name = "Razorjaw Wavemender",
     subtitle = "Murloc · Razorjaw",
@@ -2774,7 +2734,6 @@ NS.RegisterNamedMob(116569, {
         { "Status", "Killable" },
     },
     summary = [=[Razorjaw Wavemenders are murlocs located in Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aqueous Burst",
@@ -2797,7 +2756,7 @@ NS.RegisterNamedMob(116569, {
 -- === END: 116569 ===
 
 -- === ENTRY: 121004 ===
--- generated: a3f0d4d67851
+-- generated: fd693e83d697
 NS.RegisterNamedMob(121004, {
     name = "Razorjaw Myrmidon",
     subtitle = "Murloc · Razorjaw",
@@ -2812,7 +2771,6 @@ NS.RegisterNamedMob(121004, {
         { "Status", "Killable" },
     },
     summary = [=[Razorjaw Myrmidons are murlocs located in the Lair of Harjatan in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247781,
@@ -2838,7 +2796,7 @@ NS.RegisterNamedMob(121004, {
 -- === END: 121004 ===
 
 -- === ENTRY: 117596 ===
--- generated: 5d2a38198db4
+-- generated: 954eeb66d9ec
 NS.RegisterNamedMob(117596, {
     name = "Razorjaw Gladiator",
     subtitle = "Murloc · Razorjaw",
@@ -2853,7 +2811,6 @@ NS.RegisterNamedMob(117596, {
         { "Status", "Killable" },
     },
     summary = [=[Razorjaw Gladiators are murlocs located in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Driven Assault",
@@ -2878,7 +2835,7 @@ NS.RegisterNamedMob(117596, {
 -- === END: 117596 ===
 
 -- === ENTRY: 120516 ===
--- generated: 6c3cc365e2c3
+-- generated: b39f17b0308b
 NS.RegisterNamedMob(120516, {
     name = "Razorjaw Swiftfin",
     subtitle = "Murloc · Razorjaw",
@@ -2893,7 +2850,6 @@ NS.RegisterNamedMob(120516, {
         { "Status", "Killable" },
     },
     summary = [=[Razorjaw Swiftfins are murlocs located in the Collapse in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240540,
@@ -3308,7 +3264,7 @@ NS.RegisterNamedMob(117269, {
 -- === END: 117269 ===
 
 -- === ENTRY: 119124 ===
--- generated: 19795df1f497
+-- generated: 3d33ff13f11c
 NS.RegisterNamedMob(119124, {
     name = "Malignant Reflection",
     subtitle = "Voidwalker",
@@ -3322,7 +3278,6 @@ NS.RegisterNamedMob(119124, {
         { "Status", "Killable" },
     },
     summary = [=[Malignant Reflections are voidwalkers located in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Malignant Anguish",
@@ -3339,7 +3294,7 @@ NS.RegisterNamedMob(119124, {
 -- === END: 119124 ===
 
 -- === ENTRY: 115902 ===
--- generated: 730f5fd3c960
+-- generated: 397d299de07c
 NS.RegisterNamedMob(115902, {
     name = "Razorjaw Waverunner",
     subtitle = "Deep sea murloc · Razorjaw",
@@ -3354,7 +3309,6 @@ NS.RegisterNamedMob(115902, {
         { "Status", "Killable" },
     },
     summary = [=[Razorjaw Waverunners are deep sea murlocs located in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consuming Hunger",
@@ -3379,7 +3333,7 @@ NS.RegisterNamedMob(115902, {
 -- === END: 115902 ===
 
 -- === ENTRY: 120789 ===
--- generated: 6561b0ffe70c
+-- generated: 4c4481f51079
 NS.RegisterNamedMob(120789, {
     name = "Lieutenant Silvermight",
     subtitle = "Night elf",
@@ -3395,7 +3349,6 @@ NS.RegisterNamedMob(120789, {
     summary = [=[
         Lieutenant Silvermight is a night elf ghost located in the Apostate's Reach in the Tomb of Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241105,
@@ -3409,7 +3362,7 @@ NS.RegisterNamedMob(120789, {
 -- === END: 120789 ===
 
 -- === ENTRY: 121021 ===
--- generated: 89f7bcfd8d41
+-- generated: e33fbe738654
 NS.RegisterNamedMob(121021, {
     name = "Shadowsworn Invader",
     subtitle = "Doomguard · Burning Legion",
@@ -3427,7 +3380,6 @@ NS.RegisterNamedMob(121021, {
     summary = [=[
         Shadowsworn Invaders are doomguard located in the Chamber of the Moon in the Tomb of Sargeras. They are killed when Goroth crashes into the room.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241291,
@@ -3450,7 +3402,7 @@ NS.RegisterNamedMob(121021, {
 -- === END: 121021 ===
 
 -- === ENTRY: 120019 ===
--- generated: 1d955f6ad381
+-- generated: db972655f64a
 NS.RegisterNamedMob(120019, {
     name = "Ryul the Fading",
     subtitle = "Skeleton",
@@ -3466,7 +3418,6 @@ NS.RegisterNamedMob(120019, {
     summary = [=[
         Ryul the Fading is a skeleton located at the end of the Wailing Halls in Tomb of Sargeras when the world quest is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241367,
@@ -3498,7 +3449,7 @@ NS.RegisterNamedMob(120019, {
 -- === END: 120019 ===
 
 -- === ENTRY: 120482 ===
--- generated: c6103816a69b
+-- generated: 0353acd1a2f6
 NS.RegisterNamedMob(120482, {
     name = "Tidescale Seacaller",
     subtitle = "Naga · Tidescale",
@@ -3513,7 +3464,6 @@ NS.RegisterNamedMob(120482, {
         { "Status", "Killable" },
     },
     summary = [=[Tidescale Seacallers are naga located in the Abyssal Approach in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240599,
@@ -3534,7 +3484,7 @@ NS.RegisterNamedMob(120482, {
 -- === END: 120482 ===
 
 -- === ENTRY: 115767 ===
--- generated: c8b38626deda
+-- generated: ca2de18326a0
 NS.RegisterNamedMob(115767, {
     name = "Mistress Sassz'ine",
     subtitle = "Naga · Tidescale, Nazjatar",
@@ -3552,7 +3502,6 @@ NS.RegisterNamedMob(115767, {
     summary = [=[
         Mistress Sassz'ine is a naga sea witch located in Tomb of Sargeras. She has come to the tomb to take the Tidestone of Golganneth for Queen Azshara and tainted the denizens of the ocean beneath the tomb.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Delicious Bufferfish",
@@ -3754,7 +3703,7 @@ NS.RegisterNamedMob(115767, {
 -- === END: 115767 ===
 
 -- === ENTRY: 118715 ===
--- generated: beed6abecf0b
+-- generated: 27c81aa69bc4
 NS.RegisterNamedMob(118715, {
     name = "Reanimated Templar",
     subtitle = "Night elf",
@@ -3769,7 +3718,6 @@ NS.RegisterNamedMob(118715, {
         { "Status", "Killable" },
     },
     summary = [=[Reanimated Templar are undead night elves located in the Befouled Sanctum in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236513,
@@ -3802,7 +3750,7 @@ NS.RegisterNamedMob(118715, {
 -- === END: 118715 ===
 
 -- === ENTRY: 117776 ===
--- generated: e716e41de00f
+-- generated: f12237799a5f
 NS.RegisterNamedMob(117776, {
     name = "Shadow Council Warlock (Tomb of Sargeras)",
     subtitle = "Orc · Shadow Council",
@@ -3820,7 +3768,6 @@ NS.RegisterNamedMob(117776, {
     summary = [=[
         Shadow Council Warlocks are orcs located aboard Kil'jaeden's ship in the Twisting Nether in the Tomb of Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243299,
@@ -3839,7 +3786,7 @@ NS.RegisterNamedMob(117776, {
 -- === END: 117776 ===
 
 -- === ENTRY: 121011 ===
--- generated: eb6a43d35191
+-- generated: 97b101810378
 NS.RegisterNamedMob(121011, {
     name = "Tidescale Witch",
     subtitle = "Naga · Tidescale",
@@ -3854,7 +3801,6 @@ NS.RegisterNamedMob(121011, {
         { "Status", "Killable" },
     },
     summary = [=[Tidescale Witches are naga located in the Lair of Harjatan in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241290,
@@ -3878,7 +3824,7 @@ NS.RegisterNamedMob(121011, {
 -- === END: 121011 ===
 
 -- === ENTRY: 121399 ===
--- generated: b1f669c86774
+-- generated: 04e2ec124435
 NS.RegisterNamedMob(121399, {
     name = "Inquisitor Sebilus",
     subtitle = "Inquisitor · Burning Legion",
@@ -3895,7 +3841,6 @@ NS.RegisterNamedMob(121399, {
     summary = [=[
         Inquisitor Sebilus is an inquisitor located at the Conclave of Torment in the Tomb of Sargeras. He can be found standing with Accusator Gnazh and Coercitor Nixa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243289,
@@ -3911,7 +3856,7 @@ NS.RegisterNamedMob(121399, {
 -- === END: 121399 ===
 
 -- === ENTRY: 121136 ===
--- generated: 997b55321456
+-- generated: e8604e0185ad
 NS.RegisterNamedMob(121136, {
     name = "Steam Elemental (Tomb of Sargeras)",
     subtitle = "Steam elemental · Tidescale",
@@ -3928,7 +3873,6 @@ NS.RegisterNamedMob(121136, {
     summary = [=[
         Steam Elementals are steam elementals summoned by Warlord Darjah in the Sunken Stair in the Tomb of Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241485,
@@ -3944,7 +3888,7 @@ NS.RegisterNamedMob(121136, {
 -- === END: 121136 ===
 
 -- === ENTRY: 121155 ===
--- generated: 1d7823ffbcf4
+-- generated: 2f5675793f08
 NS.RegisterNamedMob(121155, {
     name = "Sickly Tadpole",
     subtitle = "Murloc · Razorjaw",
@@ -3959,7 +3903,6 @@ NS.RegisterNamedMob(121155, {
         { "Status", "Killable" },
     },
     summary = [=[Sickly Tadpoles are murlocs hatched from Incubated Eggs in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rotten Emission",
@@ -3976,7 +3919,7 @@ NS.RegisterNamedMob(121155, {
 -- === END: 121155 ===
 
 -- === ENTRY: 120473 ===
--- generated: f126de15be0b
+-- generated: c93528c8fa03
 NS.RegisterNamedMob(120473, {
     name = "Tidescale Combatant",
     subtitle = "Naga · Tidescale",
@@ -3991,7 +3934,6 @@ NS.RegisterNamedMob(120473, {
         { "Status", "Killable" },
     },
     summary = [=[Tidescale Combatants are naga located in the Abyssal Approach in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240592,
@@ -4012,7 +3954,7 @@ NS.RegisterNamedMob(120473, {
 -- === END: 120473 ===
 
 -- === ENTRY: 118730 ===
--- generated: c80afacf5a12
+-- generated: 9f457bcf21bf
 NS.RegisterNamedMob(118730, {
     name = "Soul Residue",
     subtitle = "Fleshbeast",
@@ -4027,7 +3969,6 @@ NS.RegisterNamedMob(118730, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Residues are fleshbeasts located in the Befouled Sanctum in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236351,
@@ -4048,7 +3989,7 @@ NS.RegisterNamedMob(118730, {
 -- === END: 118730 ===
 
 -- === ENTRY: 121193 ===
--- generated: c518bc06c129
+-- generated: 93580aef48a1
 NS.RegisterNamedMob(121193, {
     name = "Shadowsoul",
     subtitle = "Voidwraith",
@@ -4062,7 +4003,6 @@ NS.RegisterNamedMob(121193, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowsouls are voidwraiths summoned by Kil'jaeden in the Twisting Nether in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241702,
@@ -4078,7 +4018,7 @@ NS.RegisterNamedMob(121193, {
 -- === END: 121193 ===
 
 -- === ENTRY: 117123 ===
--- generated: 3784dc808b3f
+-- generated: 17fc708d5687
 NS.RegisterNamedMob(117123, {
     name = "Tidescale Legionnaire",
     subtitle = "Naga · Tidescale",
@@ -4093,7 +4033,6 @@ NS.RegisterNamedMob(117123, {
         { "Status", "Killable" },
     },
     summary = [=[Tidescale Legionnaires are naga located in the Lair of Harjatan in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247781,
@@ -4119,7 +4058,7 @@ NS.RegisterNamedMob(117123, {
 -- === END: 117123 ===
 
 -- === ENTRY: 121003 ===
--- generated: 85045ec0b045
+-- generated: 693a0dd665ec
 NS.RegisterNamedMob(121003, {
     name = "Rez the Tombwatcher",
     subtitle = "Darkglare · Burning Legion",
@@ -4134,7 +4073,6 @@ NS.RegisterNamedMob(121003, {
         { "Status", "Killable" },
     },
     summary = [=[Rez the Tombwatcher is a darkglare located in the Conclave of Torment in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241233,
@@ -4150,7 +4088,7 @@ NS.RegisterNamedMob(121003, {
 -- === END: 121003 ===
 
 -- === ENTRY: 120201 ===
--- generated: 2685c50b38f7
+-- generated: 2d63910d0145
 NS.RegisterNamedMob(120201, {
     name = "Spectral Guardian (Tomb of Sargeras)",
     subtitle = "Spectral saber",
@@ -4164,7 +4102,6 @@ NS.RegisterNamedMob(120201, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Guardians are spectral nightsabers located in the Wailing Halls in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239843,
@@ -4180,7 +4117,7 @@ NS.RegisterNamedMob(120201, {
 -- === END: 120201 ===
 
 -- === ENTRY: 120182 ===
--- generated: 677302e87cdf
+-- generated: 9d861e880d34
 NS.RegisterNamedMob(120182, {
     name = "Tormented Priestess",
     subtitle = "Night elf",
@@ -4194,7 +4131,6 @@ NS.RegisterNamedMob(120182, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Priestesses are night elf ghosts located in the Wailing Halls in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239928,
@@ -4217,7 +4153,7 @@ NS.RegisterNamedMob(120182, {
 -- === END: 120182 ===
 
 -- === ENTRY: 122847 ===
--- generated: 538c5127f6f7
+-- generated: c8b0637c1452
 NS.RegisterNamedMob(122847, {
     name = "Umbral Priestess",
     subtitle = "Night elf",
@@ -4231,7 +4167,6 @@ NS.RegisterNamedMob(122847, {
         { "Status", "Killable" },
     },
     summary = [=[Umbral Priestesses are night elf ghosts located in the Apostate's Reach in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241193,
@@ -4245,7 +4180,7 @@ NS.RegisterNamedMob(122847, {
 -- === END: 122847 ===
 
 -- === ENTRY: 120697 ===
--- generated: 4f91ba834d87
+-- generated: 18e213a4530d
 NS.RegisterNamedMob(120697, {
     name = "Worshiper of Elune",
     subtitle = "Night elf",
@@ -4261,7 +4196,6 @@ NS.RegisterNamedMob(120697, {
     summary = [=[
         Worshipers of Elune are night elf ghosts that appear throughout Apostate's Reach and the Forgotten Approach in the Tomb of Sargeras after destroying the Desolate Host. Their color alternates between blue and purple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241238,
@@ -4280,7 +4214,7 @@ NS.RegisterNamedMob(120697, {
 -- === END: 120697 ===
 
 -- === ENTRY: 121138 ===
--- generated: 97f80352aad6
+-- generated: e3f2423a5bd2
 NS.RegisterNamedMob(121138, {
     name = "Tormented Fragment",
     subtitle = "Haunt",
@@ -4296,7 +4230,6 @@ NS.RegisterNamedMob(121138, {
     summary = [=[
         Tormented Fragments are located in the Tomb of Sargeras as a part of the Demonic Inquisition encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explosive Anguish",
@@ -4311,7 +4244,7 @@ NS.RegisterNamedMob(121138, {
 -- === END: 121138 ===
 
 -- === ENTRY: 117957 ===
--- generated: 481597303214
+-- generated: 03cbbad2a919
 NS.RegisterNamedMob(117957, {
     name = "Tormented Soul (Tomb of Sargeras)",
     subtitle = "Haunt",
@@ -4325,7 +4258,6 @@ NS.RegisterNamedMob(117957, {
         { "Status", "Killable" },
     },
     summary = [=[The Tormented Soul is located in Belac's Cells as a part of the Demonic Inquisition encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Corruption",
@@ -4350,7 +4282,7 @@ NS.RegisterNamedMob(117957, {
 -- === END: 117957 ===
 
 -- === ENTRY: 120158 ===
--- generated: 2f4ff67ddb1d
+-- generated: 04dedbc85aaa
 NS.RegisterNamedMob(120158, {
     name = "Volatile Corruption",
     subtitle = "Haunt · Burning Legion",
@@ -4365,7 +4297,6 @@ NS.RegisterNamedMob(120158, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Corruptions are fel haunts located in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241004,
@@ -4381,7 +4312,7 @@ NS.RegisterNamedMob(120158, {
 -- === END: 120158 ===
 
 -- === ENTRY: 119107 ===
--- generated: b82e03857829
+-- generated: 14f0b6a28823
 NS.RegisterNamedMob(119107, {
     name = "Wailing Reflection",
     subtitle = "Voidwalker",
@@ -4395,7 +4326,6 @@ NS.RegisterNamedMob(119107, {
         { "Status", "Killable" },
     },
     summary = [=[Wailing Reflections are voidwalkers located in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crescendo",
@@ -4412,7 +4342,7 @@ NS.RegisterNamedMob(119107, {
 -- === END: 119107 ===
 
 -- === ENTRY: 121498 ===
--- generated: 2ab1889ff340
+-- generated: bfa7b6ed104d
 NS.RegisterNamedMob(121498, {
     name = "Twilight Soul",
     subtitle = "Spectre",
@@ -4426,7 +4356,6 @@ NS.RegisterNamedMob(121498, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Soul is a spectre located at the Terrace of the Moon in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242494,
@@ -4458,7 +4387,7 @@ NS.RegisterNamedMob(121072, {
 -- === END: 121072 ===
 
 -- === ENTRY: 122850 ===
--- generated: 5bb3d0e680c6
+-- generated: b0fe1ac798ad
 NS.RegisterNamedMob(122850, {
     name = "Umbral Guard",
     subtitle = "Night elf",
@@ -4472,7 +4401,6 @@ NS.RegisterNamedMob(122850, {
         { "Status", "Killable" },
     },
     summary = [=[Umbral Guards are night elf ghosts located at the Terrace of the Moon in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241173,
@@ -4486,7 +4414,7 @@ NS.RegisterNamedMob(122850, {
 -- === END: 122850 ===
 
 -- === ENTRY: 122851 ===
--- generated: 9d2672390847
+-- generated: b6910bb7554a
 NS.RegisterNamedMob(122851, {
     name = "Umbral Archer",
     subtitle = "Night elf",
@@ -4500,7 +4428,6 @@ NS.RegisterNamedMob(122851, {
         { "Status", "Killable" },
     },
     summary = [=[Umbral Archers are night elf ghosts located in the Apostate's Reach in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241234,
@@ -4519,7 +4446,7 @@ NS.RegisterNamedMob(122851, {
 -- === END: 122851 ===
 
 -- === ENTRY: 120463 ===
--- generated: 3844d5f68a25
+-- generated: 5bf428d53512
 NS.RegisterNamedMob(120463, {
     name = "Undersea Custodian",
     subtitle = "Helsquid · Tidescale",
@@ -4534,7 +4461,6 @@ NS.RegisterNamedMob(120463, {
         { "Status", "Killable" },
     },
     summary = [=[Undersea Custodians are helsquids located in the Abyssal Approach in the Tomb of Sargeras.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240169,
@@ -4557,7 +4483,7 @@ NS.RegisterNamedMob(120463, {
 -- === END: 120463 ===
 
 -- === ENTRY: 120188 ===
--- generated: a449a732aa35
+-- generated: cb43934c2225
 NS.RegisterNamedMob(120188, {
     name = "Wailing Soul (Tomb of Sargeras)",
     subtitle = "Wisp",
@@ -4573,7 +4499,6 @@ NS.RegisterNamedMob(120188, {
     summary = [=[
         Wailing Souls are wisps located in the Wailing Halls in the Tomb of Sargeras. They travel in packs of eight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239666,
@@ -4596,7 +4521,7 @@ NS.RegisterNamedMob(120188, {
 -- === END: 120188 ===
 
 -- === ENTRY: 120851 ===
--- generated: e760b27619f8
+-- generated: e8a83272748a
 NS.RegisterNamedMob(120851, {
     name = "Hippogryph Lord Varah",
     subtitle = "Night elf",
@@ -4612,7 +4537,6 @@ NS.RegisterNamedMob(120851, {
     summary = [=[
         Hippogryph Lord Varah is an undead night elf located at the Terrace of the Moon in the Tomb of Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241171,

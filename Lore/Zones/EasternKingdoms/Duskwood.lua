@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 45785 ===
--- generated: c21b702e8d6c
+-- generated: 4495a2a1c3a3
 NS.RegisterNamedMob(45785, {
     name = "Carved One",
     subtitle = "Squashling",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(45785, {
     summary = [=[
         Carved One is a squashling rare mob found at the Yorgen Farmstead in Duskwood. Once killed it can be harvested with Herbalism.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78472,
@@ -38,7 +37,7 @@ NS.RegisterNamedMob(45785, {
 -- === END: 45785 ===
 
 -- === ENTRY: bloodeyes ===
--- generated: 861121339243
+-- generated: 031147ec0c72
 NS.RegisterNamedMob("bloodeyes", {
     name = "Bloodeyes",
     subtitle = "Worgen · Nightbane pack",
@@ -56,7 +55,6 @@ NS.RegisterNamedMob("bloodeyes", {
 
         During the Fourth War, the residents of Duskwood had been plagued by this particularly ferocious member of the Nightbane pack. Master Harris's sedative was used to bring the worgen back to Vassandra Stormclaw alive, who deemed her a perfect subject to test cures on.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306697,
@@ -74,7 +72,7 @@ NS.RegisterNamedMob("bloodeyes", {
 -- === END: bloodeyes ===
 
 -- === ENTRY: clessington_attendant ===
--- generated: 8958e5423b0e
+-- generated: 5246bb9a7ac7
 NS.RegisterNamedMob("clessington_attendant", {
     name = "Clessington Attendant",
     subtitle = "Human",
@@ -90,7 +88,6 @@ NS.RegisterNamedMob("clessington_attendant", {
     summary = [=[
         Clessington Attendants are humans that serve Count Clessington. They can be found in several towns within the Kingdom of Stormwind, following their master: Raven Hill in Duskwood, Moonbrook in Westfall, and Northshire in Elwynn Forest. In Raven Hill, they are initially neutral, but always attackable. They are cleaning the floors and chopping or sawing the furniture into pieces. In Moonbrook and Northshire, they are hostile and have to be fought. Most of them are depicted as hooded assassins, while some wield magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404901,
@@ -121,7 +118,7 @@ NS.RegisterNamedMob("clessington_attendant", {
 -- === END: clessington_attendant ===
 
 -- === ENTRY: 45582 ===
--- generated: 69b054ac116e
+-- generated: 9b28410a670c
 NS.RegisterNamedMob(45582, {
     name = "Black Widow",
     subtitle = "Spider",
@@ -135,7 +132,6 @@ NS.RegisterNamedMob(45582, {
         { "Status", "Killable" },
     },
     summary = [=[Black Widows are spiders found in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82715,
@@ -174,7 +170,7 @@ NS.RegisterNamedMob(45582, {
 -- === END: 45582 ===
 
 -- === ENTRY: 45614 ===
--- generated: de2cfc0a45b6
+-- generated: c198d7d93b7b
 NS.RegisterNamedMob(45614, {
     name = "Anguished Spirit",
     subtitle = "Wraith",
@@ -188,7 +184,6 @@ NS.RegisterNamedMob(45614, {
         { "Status", "Killable" },
     },
     summary = [=[Anguished Spirits are wraiths located at Addle's Stead in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80132,
@@ -202,7 +197,7 @@ NS.RegisterNamedMob(45614, {
 -- === END: 45614 ===
 
 -- === ENTRY: 43851 ===
--- generated: e42674cb2b89
+-- generated: ab52120aa8d0
 NS.RegisterNamedMob(43851, {
     name = "Buried Corpse",
     subtitle = "Ghoul",
@@ -217,7 +212,6 @@ NS.RegisterNamedMob(43851, {
     summary = [=[
         Buried Corpses are ghouls found in the Dawning Wood Catacombs of Duskwood. They spawn when walking over their graves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84863,
@@ -231,7 +225,7 @@ NS.RegisterNamedMob(43851, {
 -- === END: 43851 ===
 
 -- === ENTRY: 210 ===
--- generated: e37ea5df7492
+-- generated: 53036038d9e9
 NS.RegisterNamedMob(210, {
     name = "Bone Chewer",
     subtitle = "Ghoul",
@@ -248,7 +242,6 @@ NS.RegisterNamedMob(210, {
     summary = [=[
         Bone Chewers are ghouls found in the Raven Hill Cemetery of Duskwood. Untargetable versions are seen during Into the Void.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82625,
@@ -270,7 +263,7 @@ NS.RegisterNamedMob(210, {
 -- === END: 210 ===
 
 -- === ENTRY: 44020 ===
--- generated: 8b5926604388
+-- generated: 3d8eb0684132
 NS.RegisterNamedMob(44020, {
     name = "Barn Owl",
     subtitle = "Owl",
@@ -284,7 +277,6 @@ NS.RegisterNamedMob(44020, {
         { "Status", "Killable" },
     },
     summary = [=[Barn Owls are owls found in western Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -360,7 +352,7 @@ NS.RegisterNamedMob(289, {
 -- === END: 289 ===
 
 -- === ENTRY: 44089 ===
--- generated: 5f2d8f95e053
+-- generated: f5426c7b37ca
 NS.RegisterNamedMob(44089, {
     name = "Blackbelly Forager",
     subtitle = "Boar",
@@ -374,7 +366,6 @@ NS.RegisterNamedMob(44089, {
         { "Status", "Killable" },
     },
     summary = [=[Blackbelly Foragers are boars located at the Yorgen Farmstead in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -393,7 +384,7 @@ NS.RegisterNamedMob(44089, {
 -- === END: 44089 ===
 
 -- === ENTRY: 44029 ===
--- generated: 8871b84f9d95
+-- generated: bbc1a955341e
 NS.RegisterNamedMob(44029, {
     name = "Clattering Coldwraith",
     subtitle = "Skeletal mage",
@@ -410,7 +401,6 @@ NS.RegisterNamedMob(44029, {
     summary = [=[
         Clattering Coldwraiths are skeletal mages that can be found in the Dawning Wood Catacombs of Duskwood. Untargetable versions are seen during Into the Void.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79860,
@@ -445,7 +435,7 @@ NS.RegisterNamedMob(44029, {
 -- === END: 44029 ===
 
 -- === ENTRY: 930 ===
--- generated: a9cfa4349f52
+-- generated: 41ebf461760d
 NS.RegisterNamedMob(930, {
     name = "Black Widow Hatchling",
     subtitle = "Spider",
@@ -459,7 +449,6 @@ NS.RegisterNamedMob(930, {
         { "Status", "Killable" },
     },
     summary = [=[Black Widow Hatchlings are spiders found in and around the Raven Hill Cemetery in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12023,
@@ -505,7 +494,7 @@ NS.RegisterNamedMob(930, {
 -- === END: 930 ===
 
 -- === ENTRY: 44016 ===
--- generated: 14eac74db96c
+-- generated: 995334b013f0
 NS.RegisterNamedMob(44016, {
     name = "Coalpelt Bear",
     subtitle = "Black bear",
@@ -519,7 +508,6 @@ NS.RegisterNamedMob(44016, {
         { "Status", "Killable" },
     },
     summary = [=[Coalpelt Bears are black bears found on the western side of Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50256,
@@ -560,7 +548,7 @@ NS.RegisterNamedMob(44016, {
 -- === END: 44016 ===
 
 -- === ENTRY: 628 ===
--- generated: 27ddd888f8d2
+-- generated: e5e02f8d4a58
 NS.RegisterNamedMob(628, {
     name = "Black Ravager",
     subtitle = "Dire wolf",
@@ -574,7 +562,6 @@ NS.RegisterNamedMob(628, {
         { "Status", "Killable" },
     },
     summary = [=[Black Ravagers are dire wolves found in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2649,
@@ -604,7 +591,7 @@ NS.RegisterNamedMob(628, {
 -- === END: 628 ===
 
 -- === ENTRY: 949 ===
--- generated: c90c851bc4c3
+-- generated: e10fcbfbbcaa
 NS.RegisterNamedMob(949, {
     name = "Carrion Recluse",
     subtitle = "Spider",
@@ -618,7 +605,6 @@ NS.RegisterNamedMob(949, {
         { "Status", "Killable" },
     },
     summary = [=[Carrion Recluses are spiders found in Raven Hill Cemetery in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3609,
@@ -640,7 +626,7 @@ NS.RegisterNamedMob(949, {
 -- === END: 949 ===
 
 -- === ENTRY: 771 ===
--- generated: 7dd37b82ef25
+-- generated: 6db14b39477d
 NS.RegisterNamedMob(771, {
     name = "Commander Felstrom",
     subtitle = "Skeletal warrior",
@@ -656,7 +642,6 @@ NS.RegisterNamedMob(771, {
     summary = [=[
         Commander Felstrom is a rare mob skeletal warrior found in the Dawning Woods Catacombs in Duskwood. He is on a 5-8 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3488,
@@ -683,7 +668,7 @@ NS.RegisterNamedMob(771, {
 -- === END: 771 ===
 
 -- === ENTRY: 121913 ===
--- generated: 60e8e681064a
+-- generated: ed237520a7ae
 NS.RegisterNamedMob(121913, {
     name = "Emeriss (Anniversary)",
     subtitle = "Green dragon",
@@ -697,7 +682,6 @@ NS.RegisterNamedMob(121913, {
         { "Status", "Killable" },
     },
     summary = [=[Emeriss is a green dragon that is a part of the WoW Anniversary event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243433,
@@ -782,7 +766,7 @@ NS.RegisterNamedMob(121913, {
 -- === END: 121913 ===
 
 -- === ENTRY: 37984 ===
--- generated: 3094e2083b8d
+-- generated: 339a6fcc9fab
 NS.RegisterNamedMob(37984, {
     name = "Crown Duster",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -799,7 +783,6 @@ NS.RegisterNamedMob(37984, {
     summary = [=[
         Crown Dusters are Forsaken of the Crown Chemical Company found near the Sludge Fields in the Hillsbrad Foothills and in Darkshire in Duskwood. They were originally guarding the Chemical Wagons nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70074,
@@ -836,7 +819,7 @@ NS.RegisterNamedMob(1871, {
 -- === END: 1871 ===
 
 -- === ENTRY: 43704 ===
--- generated: 544ebf4fc097
+-- generated: 06d4714ac692
 NS.RegisterNamedMob(43704, {
     name = "Dire Wolf (Duskwood)",
     subtitle = "Dire wolf",
@@ -850,7 +833,6 @@ NS.RegisterNamedMob(43704, {
         { "Status", "Killable" },
     },
     summary = [=[Dire Wolves are dire wolves that roam northeastern Duskwood near Darkshire and Brightwood Grove.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -892,7 +874,7 @@ NS.RegisterNamedMob(43704, {
 -- === END: 43704 ===
 
 -- === ENTRY: 45740 ===
--- generated: ab5cae4170ab
+-- generated: 85f9d641a37a
 NS.RegisterNamedMob(45740, {
     name = "Watcher Eva",
     subtitle = "Undead",
@@ -908,7 +890,6 @@ NS.RegisterNamedMob(45740, {
     summary = [=[
         Watcher Eva is a rare undead and former member of the Night Watch found wandering around southeastern Duskwood. He wanders around the Tranquil Gardens Cemetery, kneels at a grave, then goes to stand inside Blind Mary's house.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57846,
@@ -950,7 +931,7 @@ NS.RegisterNamedMob(45740, {
 -- === END: 45740 ===
 
 -- === ENTRY: 264 ===
--- generated: 8ea14a45bfa8
+-- generated: 3b68b440244e
 NS.RegisterNamedMob(264, {
     name = "Althea Ebonlocke",
     subtitle = "Human · Night Watch, Veiled Hand, Burning Legion",
@@ -968,7 +949,6 @@ NS.RegisterNamedMob(264, {
     summary = [=[
         Commander Althea Ebonlocke is a human quest giver located in Darkshire in Duskwood. She is a relative of Darkshire's Mayor, Lord Ello Ebonlocke, and once led the local militia called the Night Watch, which had sworn to protect the citizens of Darkshire. She later betrayed them by joining the Veiled Hand, becoming Sister Althea Ebonlocke.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218110,
@@ -1044,7 +1024,7 @@ NS.RegisterNamedMob(264, {
 -- === END: 264 ===
 
 -- === ENTRY: 45811 ===
--- generated: c992b2bd31bd
+-- generated: 39f9c71dde0c
 NS.RegisterNamedMob(45811, {
     name = "Marina DeSirrus",
     subtitle = "Human",
@@ -1060,7 +1040,6 @@ NS.RegisterNamedMob(45811, {
     summary = [=[
         Marina DeSirrus is a rare human and one of the grave robbers residing at Sven Yorgen and Lars' old camp at the Darkened Bank in Duskwood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6595,
@@ -1157,7 +1136,7 @@ NS.RegisterNamedMob(263, {
 -- === END: 263 ===
 
 -- === ENTRY: 45801 ===
--- generated: 4501f8d41129
+-- generated: c8b6de961e68
 NS.RegisterNamedMob(45801, {
     name = "Eliza",
     subtitle = "Undead",
@@ -1176,7 +1155,6 @@ NS.RegisterNamedMob(45801, {
 
         In retail, Eliza is a rare mob. In Classic, Eliza is instead spawned by the quest Digging Through the Dirt
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81767,
@@ -1221,7 +1199,7 @@ NS.RegisterNamedMob(45801, {
 -- === END: 45801 ===
 
 -- === ENTRY: 507 ===
--- generated: 4ff1dc839751
+-- generated: ae81339dd8db
 NS.RegisterNamedMob(507, {
     name = "Fenros",
     subtitle = "Worgen · Nightbane pack",
@@ -1240,7 +1218,6 @@ NS.RegisterNamedMob(507, {
 
         Given his clothing is similar to that of a lumberjack's he was likely one before his turning into a worgen, further supported by the fact that he wields an axe as a weapon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6595,
@@ -1292,7 +1269,7 @@ NS.RegisterNamedMob(507, {
 -- === END: 507 ===
 
 -- === ENTRY: 43732 ===
--- generated: 30166dc530af
+-- generated: 730684324d3a
 NS.RegisterNamedMob(43732, {
     name = "Corpseweed",
     subtitle = "Lasher",
@@ -1306,7 +1283,6 @@ NS.RegisterNamedMob(43732, {
         { "Status", "Killable" },
     },
     summary = [=[Corpseweed are lashers found all over the Yorgen Farmstead in southern Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85253,
@@ -1324,7 +1300,7 @@ NS.RegisterNamedMob(43732, {
 -- === END: 43732 ===
 
 -- === ENTRY: morbent_fel ===
--- generated: e6c50af1c42b
+-- generated: f192c2113849
 NS.RegisterNamedMob("morbent_fel", {
     name = "Morbent Fel",
     subtitle = "Lich · Independent",
@@ -1347,7 +1323,6 @@ NS.RegisterNamedMob("morbent_fel", {
 
         Although he was a lich, a phylactery is never mentioned. However all liches have one, and since his was not destroyed, he could conceivably come back.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3109,
@@ -1381,7 +1356,7 @@ NS.RegisterNamedMob("morbent_fel", {
 -- === END: morbent_fel ===
 
 -- === ENTRY: 511 ===
--- generated: 4d02b38424cb
+-- generated: 91272256aa21
 NS.RegisterNamedMob(511, {
     name = "Insane Ghoul",
     subtitle = "Ghoul",
@@ -1399,7 +1374,6 @@ NS.RegisterNamedMob(511, {
 
         He used to roam behind the barn near the farmhouse that Blind Mary haunts. After Mary discarded her looking glass there, the Insane Ghoul picked it up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85236,
@@ -1430,7 +1404,7 @@ NS.RegisterNamedMob(511, {
 -- === END: 511 ===
 
 -- === ENTRY: 45771 ===
--- generated: 56a7125a9de6
+-- generated: 6940862cdfd4
 NS.RegisterNamedMob(45771, {
     name = "Marus",
     subtitle = "Worgen",
@@ -1446,7 +1420,6 @@ NS.RegisterNamedMob(45771, {
     summary = [=[
         Marus is a rare mob worgen found patrolling around the Rotting Orchard and a small hidden area containing his cave and a few Nightbane Shadow Weavers. He sleeps in the cave between patrols. With the death of Gutspill by adventurers prior to the Shattering, Marus has become the new pack leader of the Nightbane pack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -1470,7 +1443,7 @@ NS.RegisterNamedMob(45771, {
 -- === END: 45771 ===
 
 -- === ENTRY: 218 ===
--- generated: 2b248d1a5eae
+-- generated: df5121e21338
 NS.RegisterNamedMob(218, {
     name = "Grave Robber",
     subtitle = "Human",
@@ -1486,7 +1459,6 @@ NS.RegisterNamedMob(218, {
     summary = [=[
         Grave Robbers are humans found among the graves at Raven Hill Cemetery in Duskwood. Marina DeSirrus is among their numbers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6595,
@@ -1504,7 +1476,7 @@ NS.RegisterNamedMob(218, {
 -- === END: 218 ===
 
 -- === ENTRY: 150108 ===
--- generated: 579cd1e36f0c
+-- generated: 8928f8809202
 NS.RegisterNamedMob(150108, {
     name = "Mistfang Alpha",
     subtitle = "Wolf",
@@ -1520,7 +1492,6 @@ NS.RegisterNamedMob(150108, {
     summary = [=[
         Mistfang Alpha is a wolf located at Manor Mistmantle in Duskwood during the during the Heritage of Gilneas. Another one is found above Emberstone Mine at the Ruins of Gilneas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306527,
@@ -1576,7 +1547,7 @@ NS.RegisterNamedMob(2462, {
 -- === END: 2462 ===
 
 -- === ENTRY: 118244 ===
--- generated: e730eeaf99ba
+-- generated: a38f4e15c01e
 NS.RegisterNamedMob(118244, {
     name = "Lightning Paw",
     subtitle = "Fox",
@@ -1591,7 +1562,6 @@ NS.RegisterNamedMob(118244, {
     summary = [=[
         Lightning Paw is a rare fox spirit beast that appears in Duskwood. It can be found hiding in any sizable bush that shows blinking eyes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193078,
@@ -1646,7 +1616,7 @@ NS.RegisterNamedMob(3, {
 -- === END: 3 ===
 
 -- === ENTRY: 272 ===
--- generated: f9ae0b1e0fac
+-- generated: 65a2e765d6a3
 NS.RegisterNamedMob(272, {
     name = "Chef Grual",
     subtitle = "Human · Veiled Hand, Burning Legion",
@@ -1666,7 +1636,6 @@ NS.RegisterNamedMob(272, {
 
         During the third invasion of the Burning Legion, Grual became obsessed with the Legion, killing several inhabitants of Darkshire. He guarded the Skull of the Innocent and so was attacked by the Shadow of the Uncrowned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218171,
@@ -1701,7 +1670,7 @@ NS.RegisterNamedMob(272, {
 -- === END: 272 ===
 
 -- === ENTRY: 43923 ===
--- generated: 7d7692883329
+-- generated: 85cea2e049f6
 NS.RegisterNamedMob(43923, {
     name = "Forlorn Spirit",
     subtitle = "Wraith",
@@ -1715,7 +1684,6 @@ NS.RegisterNamedMob(43923, {
         { "Status", "Killable" },
     },
     summary = [=[Forlorn Spirits are wraiths found at Addle's Stead in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81193,
@@ -1729,7 +1697,7 @@ NS.RegisterNamedMob(43923, {
 -- === END: 43923 ===
 
 -- === ENTRY: 503 ===
--- generated: 2217750cb092
+-- generated: c6e3d40d8862
 NS.RegisterNamedMob(503, {
     name = "Lord Malathrom",
     subtitle = "Ghoul",
@@ -1745,7 +1713,6 @@ NS.RegisterNamedMob(503, {
     summary = [=[
         Lord Malathrom is a rare ghoul found in the Dawning Woods Catacombs in Duskwood. He is on a 5-8 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3537,
@@ -1772,7 +1739,7 @@ NS.RegisterNamedMob(503, {
 -- === END: 503 ===
 
 -- === ENTRY: 1270 ===
--- generated: bc03ba58e21b
+-- generated: 2f90205cac50
 NS.RegisterNamedMob(1270, {
     name = "Fetid Corpse",
     subtitle = "Ghoul",
@@ -1790,7 +1757,6 @@ NS.RegisterNamedMob(1270, {
 
         During the Fourth War, their corpses were seen by a champion of Gilneas, all killed by Mistfang wolves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7102,
@@ -1819,7 +1785,7 @@ NS.RegisterNamedMob(1270, {
 -- === END: 1270 ===
 
 -- === ENTRY: 521 ===
--- generated: 77c12de1713e
+-- generated: c03a149402dc
 NS.RegisterNamedMob(521, {
     name = "Lupos",
     subtitle = "Wolf",
@@ -1835,7 +1801,6 @@ NS.RegisterNamedMob(521, {
     summary = [=[
         Lupos is rare mob wolf found roaming around Brightwood Grove and the Darkened Bank in Duskwood. Before Patch 1.9.0 Lupos used to inflict shadow damage when it attacked. It has a 4-6 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -1863,7 +1828,7 @@ NS.RegisterNamedMob(521, {
 -- === END: 521 ===
 
 -- === ENTRY: 898 ===
--- generated: 73bebe9d13f6
+-- generated: 8ba391a776d5
 NS.RegisterNamedMob(898, {
     name = "Nightbane Worgen",
     subtitle = "Worgen · Nightbane pack",
@@ -1878,7 +1843,6 @@ NS.RegisterNamedMob(898, {
         { "Status", "Killable" },
     },
     summary = [=[Nightbane Worgen can be found in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84308,
@@ -1901,7 +1865,7 @@ NS.RegisterNamedMob(898, {
 -- === END: 898 ===
 
 -- === ENTRY: 574 ===
--- generated: 310303474567
+-- generated: 040da0f570c4
 NS.RegisterNamedMob(574, {
     name = "Naraxis",
     subtitle = "Spider",
@@ -1917,7 +1881,6 @@ NS.RegisterNamedMob(574, {
     summary = [=[
         Naraxis is a rare mob spider found in a cave southeast of Darkshire in Duskwood. She is red and green, and is the only tamable spider of that color besides the Razzashi Broodwidow, making her a unique hunter pet. She is on a 5-8 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82715,
@@ -1960,7 +1923,7 @@ NS.RegisterNamedMob(574, {
 -- === END: 574 ===
 
 -- === ENTRY: 206 ===
--- generated: 3cd1f7c73a8d
+-- generated: bedb0e908f4c
 NS.RegisterNamedMob(206, {
     name = "Nightbane Vile Fang",
     subtitle = "Worgen · Nightbane pack",
@@ -1975,7 +1938,6 @@ NS.RegisterNamedMob(206, {
         { "Status", "Killable" },
     },
     summary = [=[Nightbane Vile Fangs are worgen found in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84308,
@@ -2002,7 +1964,7 @@ NS.RegisterNamedMob(206, {
 -- === END: 206 ===
 
 -- === ENTRY: 315 ===
--- generated: aaf245cb36e4
+-- generated: fb412280f07c
 NS.RegisterNamedMob(315, {
     name = "Stalvan Mistmantle",
     subtitle = "Human",
@@ -2017,7 +1979,6 @@ NS.RegisterNamedMob(315, {
         { "Status", "Deceased (lore),, Killable (WoW)" },
     },
     summary = [=[Stalvan Mistmantle is an undead human found at Manor Mistmantle in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3105,
@@ -2086,7 +2047,7 @@ NS.RegisterNamedMob(315, {
 -- === END: 315 ===
 
 -- === ENTRY: 45619 ===
--- generated: d7eff100d0db
+-- generated: 44919ad636fb
 NS.RegisterNamedMob(45619, {
     name = "Morbidius",
     subtitle = "Skeleton",
@@ -2102,7 +2063,6 @@ NS.RegisterNamedMob(45619, {
     summary = [=[
         Morbidius is the guard of the tomb leading to Morbent's lair in Raven Hill Cemetery of Duskwood. He dies shortly after his master dies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16856,
@@ -2118,7 +2078,7 @@ NS.RegisterNamedMob(45619, {
 -- === END: 45619 ===
 
 -- === ENTRY: 604 ===
--- generated: 64680cab833f
+-- generated: 0fb20027b5a4
 NS.RegisterNamedMob(604, {
     name = "Plague Spreader (Duskwood)",
     subtitle = "Ghoul",
@@ -2137,7 +2097,6 @@ NS.RegisterNamedMob(604, {
 
         Three spawn at the border to if Private Merle escapes the Rebel Camp alive after finishing Patrol Schedules, usually killing him as he tries to flee into .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85236,
@@ -2172,7 +2131,7 @@ NS.RegisterNamedMob(604, {
 -- === END: 604 ===
 
 -- === ENTRY: 121998 ===
--- generated: 6988c1a9b92c
+-- generated: 7d299edd9532
 NS.RegisterNamedMob(121998, {
     name = "Putrid Mushroom",
     subtitle = "Mushroom",
@@ -2187,7 +2146,6 @@ NS.RegisterNamedMob(121998, {
     summary = [=[
         Putrid Mushrooms are summoned during the Warcraft's Anniversary version of the Emeriss encounter in Duskwood. They appear on the corpse of any player who dies during the encounter, and they're also created by Emeriss's Putrid Infection ability.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243448,
@@ -2210,7 +2168,7 @@ NS.RegisterNamedMob(121998, {
 -- === END: 121998 ===
 
 -- === ENTRY: 534 ===
--- generated: e8ece8dd8779
+-- generated: 800e0fa22dd9
 NS.RegisterNamedMob(534, {
     name = "Nefaru",
     subtitle = "Worgen · Nightbane pack",
@@ -2227,7 +2185,6 @@ NS.RegisterNamedMob(534, {
     summary = [=[
         Nefaru is a rare worgen found deep in Roland's Doom in Duskwood. She is on a 5-8 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -2258,7 +2215,7 @@ NS.RegisterNamedMob(534, {
 -- === END: 534 ===
 
 -- === ENTRY: 150096 ===
--- generated: 1b006a433c2d
+-- generated: 41d0e3c029f8
 NS.RegisterNamedMob(150096, {
     name = "Mistfang Howler",
     subtitle = "Wolf",
@@ -2273,7 +2230,6 @@ NS.RegisterNamedMob(150096, {
         { "Status", "Killable" },
     },
     summary = [=[Mistfang Howlers are wolves located at Manor Mistmantle in Duskwood during the Heritage of Gilneas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306523,
@@ -2298,7 +2254,7 @@ NS.RegisterNamedMob(150096, {
 -- === END: 150096 ===
 
 -- === ENTRY: 205 ===
--- generated: 1f41e6619652
+-- generated: 62881534279f
 NS.RegisterNamedMob(205, {
     name = "Nightbane Dark Runner",
     subtitle = "Worgen · Nightbane pack",
@@ -2313,7 +2269,6 @@ NS.RegisterNamedMob(205, {
         { "Status", "Killable" },
     },
     summary = [=[Nightbane Dark Runners are worgen found in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6595,
@@ -2347,7 +2302,7 @@ NS.RegisterNamedMob(205, {
 -- === END: 205 ===
 
 -- === ENTRY: 533 ===
--- generated: 707923ea1739
+-- generated: 77bb809cc7e1
 NS.RegisterNamedMob(533, {
     name = "Nightbane Shadow Weaver",
     subtitle = "Worgen · Nightbane pack",
@@ -2362,7 +2317,6 @@ NS.RegisterNamedMob(533, {
         { "Status", "Killable" },
     },
     summary = [=[Nightbane Shadow Weavers are worgen found in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77721,
@@ -2403,7 +2357,7 @@ NS.RegisterNamedMob(533, {
 -- === END: 533 ===
 
 -- === ENTRY: 522 ===
--- generated: fe87c5d2f7b9
+-- generated: 665559a96b87
 NS.RegisterNamedMob(522, {
     name = "Mor'Ladim",
     subtitle = "Skeletal warrior",
@@ -2420,7 +2374,6 @@ NS.RegisterNamedMob(522, {
     summary = [=[
         Mor'Ladim, formerly Morgan Ladimore, was a soldier of Grand Hamlet (now known as Darkshire) who participated in the Third War. As he went to help fight in Lordaeron, his homeland was laid waste. When he returned from the war Morgan could not find his wife Lys nor their children. He went mad, and in his madness killed several innocents. When he came to, he saw what had come to pass and committed suicide. His body was reanimated and became an undead monstrosity known as Mor'Ladim, who roamed near Raven Hill and killed indiscriminately.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3547,
@@ -2467,7 +2420,7 @@ NS.RegisterNamedMob(522, {
 -- === END: 522 ===
 
 -- === ENTRY: 920 ===
--- generated: 2bf1080b842d
+-- generated: c00537692a20
 NS.RegisterNamedMob(920, {
     name = "Nightbane Tainted One",
     subtitle = "Worgen · Nightbane pack",
@@ -2482,7 +2435,6 @@ NS.RegisterNamedMob(920, {
         { "Status", "Killable" },
     },
     summary = [=[Nightbane Tainted Ones are worgen found in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Worgen Taint",
@@ -2505,7 +2457,7 @@ NS.RegisterNamedMob(920, {
 -- === END: 920 ===
 
 -- === ENTRY: 44087 ===
--- generated: 70836c65340c
+-- generated: 8d40240f02ed
 NS.RegisterNamedMob(44087, {
     name = "Nightbane Stalker",
     subtitle = "Worgen · Nightbane pack",
@@ -2520,7 +2472,6 @@ NS.RegisterNamedMob(44087, {
         { "Status", "Killable" },
     },
     summary = [=[Nightbane Stalkers are worgen located at the Rotting Orchard in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -2544,7 +2495,7 @@ NS.RegisterNamedMob(44087, {
 -- === END: 44087 ===
 
 -- === ENTRY: 212 ===
--- generated: 2fedb3f8d1c7
+-- generated: 7bea77b3c609
 NS.RegisterNamedMob(212, {
     name = "Splinter Fist Warrior",
     subtitle = "Ogre · Splinter Fist",
@@ -2559,7 +2510,6 @@ NS.RegisterNamedMob(212, {
         { "Status", "Killable" },
     },
     summary = [=[Splinter Fist Warriors are ogres found in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5242,
@@ -2617,7 +2567,7 @@ NS.RegisterNamedMob(212, {
 -- === END: 212 ===
 
 -- === ENTRY: 948 ===
--- generated: 0593f11f0d02
+-- generated: b69d344d0504
 NS.RegisterNamedMob(948, {
     name = "Rotted One",
     subtitle = "Ghoul",
@@ -2634,7 +2584,6 @@ NS.RegisterNamedMob(948, {
     summary = [=[
         Rotted Ones are ghouls that can be found near Raven Hill in Duskwood. Untargetable versions are seen during Into the Void.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85234,
@@ -2661,7 +2610,7 @@ NS.RegisterNamedMob(948, {
 -- === END: 948 ===
 
 -- === ENTRY: 202 ===
--- generated: 24c0c0b77816
+-- generated: 2e2fd4ed0a54
 NS.RegisterNamedMob(202, {
     name = "Rotting Horror",
     subtitle = "Zombie",
@@ -2675,7 +2624,6 @@ NS.RegisterNamedMob(202, {
         { "Status", "Killable" },
     },
     summary = [=[Rotting Horrors are zombies located at Raven Hill and Tranquil Gardens Cemetery in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7102,
@@ -2704,7 +2652,7 @@ NS.RegisterNamedMob(202, {
 -- === END: 202 ===
 
 -- === ENTRY: 111283 ===
--- generated: df6d8b637189
+-- generated: 4964378250f5
 NS.RegisterNamedMob(111283, {
     name = "Twilight Cultist (Duskwood)",
     subtitle = "Twilight's Hammer",
@@ -2719,7 +2667,6 @@ NS.RegisterNamedMob(111283, {
     summary = [=[
         Twilight Cultists are humans, orcs, blood elves, and dwarves located in Brightwood Grove in Duskwood during Secrets of the Void (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183345,
@@ -2743,7 +2690,7 @@ NS.RegisterNamedMob(111283, {
 -- === END: 111283 ===
 
 -- === ENTRY: 3094 ===
--- generated: e857daee75fe
+-- generated: 81950685d141
 NS.RegisterNamedMob(3094, {
     name = "Unseen",
     subtitle = "Wraith",
@@ -2762,7 +2709,6 @@ NS.RegisterNamedMob(3094, {
 
         Flares and tracking couldn't detect Unseen. The warlock's Detect Invisibility spell allowed anyone to see them, but mages who were invisible could also see them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 4986,
@@ -2776,7 +2722,7 @@ NS.RegisterNamedMob(3094, {
 -- === END: 3094 ===
 
 -- === ENTRY: 1251 ===
--- generated: 3330c20db58a
+-- generated: ad5771332032
 NS.RegisterNamedMob(1251, {
     name = "Splinter Fist Firemonger",
     subtitle = "Ogre mage · Splinter Fist",
@@ -2791,7 +2737,6 @@ NS.RegisterNamedMob(1251, {
         { "Status", "Killable" },
     },
     summary = [=[Splinter Fist Firemongers are ogres located in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78509,
@@ -2833,7 +2778,7 @@ NS.RegisterNamedMob(1251, {
 -- === END: 1251 ===
 
 -- === ENTRY: 531 ===
--- generated: 52bbdd1333fd
+-- generated: a3f95e10233d
 NS.RegisterNamedMob(531, {
     name = "Skeletal Fiend",
     subtitle = "Skeleton",
@@ -2847,7 +2792,6 @@ NS.RegisterNamedMob(531, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Fiends are skeletons found in Raven Hill Cemetery in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3416,
@@ -2877,7 +2821,7 @@ NS.RegisterNamedMob(531, {
 -- === END: 531 ===
 
 -- === ENTRY: 412 ===
--- generated: 4de002bd3baa
+-- generated: 8b2abe716c4e
 NS.RegisterNamedMob(412, {
     name = "Stitches",
     subtitle = "Abomination · Abercrombie",
@@ -2893,7 +2837,6 @@ NS.RegisterNamedMob(412, {
         { "Status", "Active (lore),, Killable" },
     },
     summary = [=[Stitches is an abomination created by the necromancer Abercrombie the Embalmer to attack Darkshire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3106,
@@ -2972,7 +2915,7 @@ NS.RegisterNamedMob(49673, {
 -- === END: 49673 ===
 
 -- === ENTRY: 889 ===
--- generated: 1eebc2f7e111
+-- generated: f66fc48d8e73
 NS.RegisterNamedMob(889, {
     name = "Splinter Fist Ogre",
     subtitle = "Ogre · Splinter Fist",
@@ -2987,7 +2930,6 @@ NS.RegisterNamedMob(889, {
         { "Status", "Killable" },
     },
     summary = [=[Splinter Fist Ogres are ogres located in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80182,
@@ -3019,7 +2961,7 @@ NS.RegisterNamedMob(889, {
 -- === END: 889 ===
 
 -- === ENTRY: 203 ===
--- generated: a50b599700ed
+-- generated: d0ad0cb6065c
 NS.RegisterNamedMob(203, {
     name = "Skeletal Mage",
     subtitle = "Skeleton",
@@ -3033,7 +2975,6 @@ NS.RegisterNamedMob(203, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Mages are skeletons found at the Tranquil Gardens Cemetery in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -3070,7 +3011,7 @@ NS.RegisterNamedMob(203, {
 -- === END: 203 ===
 
 -- === ENTRY: 150411 ===
--- generated: 5e7fd74f89fc
+-- generated: 33c22dee4452
 NS.RegisterNamedMob(150411, {
     name = "Spirit of Balance",
     subtitle = "Wolf",
@@ -3086,7 +3027,6 @@ NS.RegisterNamedMob(150411, {
     summary = [=[
         The Spirit of Balance is a wolf that attacks Vassandra Stormclaw and Tess Greymane in the Twilight Grove in Duskwood during the Heritage of Gilneas. It is classified as an elemental, but bears the appearance of the adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306635,
@@ -3111,7 +3051,7 @@ NS.RegisterNamedMob(150411, {
 -- === END: 150411 ===
 
 -- === ENTRY: 48 ===
--- generated: 68bb08c9ebac
+-- generated: ae3026c709a4
 NS.RegisterNamedMob(48, {
     name = "Skeletal Warrior (Duskwood)",
     subtitle = "Skeletal warrior",
@@ -3125,7 +3065,6 @@ NS.RegisterNamedMob(48, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Warriors can be found at the Tranquil Gardens Cemetery in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85240,
@@ -3169,7 +3108,7 @@ NS.RegisterNamedMob(48, {
 -- === END: 48 ===
 
 -- === ENTRY: 44028 ===
--- generated: 7f6f8b918aed
+-- generated: 6d842eb030ae
 NS.RegisterNamedMob(44028, {
     name = "Silent Shade",
     subtitle = "Shade",
@@ -3186,7 +3125,6 @@ NS.RegisterNamedMob(44028, {
     summary = [=[
         Silent Shades are shades found in the Dawning Wood Catacombs of Duskwood. Untargetable versions are seen during Into the Void.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78826,
@@ -3227,7 +3165,7 @@ NS.RegisterNamedMob(45739, {
 -- === END: 45739 ===
 
 -- === ENTRY: 150364 ===
--- generated: 17ab75e28215
+-- generated: 91ff38a0d7aa
 NS.RegisterNamedMob(150364, {
     name = "Spirit of Fury",
     subtitle = "Spirit wolf",
@@ -3243,7 +3181,6 @@ NS.RegisterNamedMob(150364, {
     summary = [=[
         Spirits of Fury are spirit wolves attacking Tess Greymane and the Gilnean champion in the Twilight Grove in Duskwood during Waking a Dreamer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306538,
@@ -3257,7 +3194,7 @@ NS.RegisterNamedMob(150364, {
 -- === END: 150364 ===
 
 -- === ENTRY: 107736 ===
--- generated: 6aa85fb59b56
+-- generated: 6cc6a5dd16c2
 NS.RegisterNamedMob(107736, {
     name = "Felcaller Whitley",
     subtitle = "Human · Veiled Hand, Burning Legion",
@@ -3274,7 +3211,6 @@ NS.RegisterNamedMob(107736, {
     summary = [=[
         Felcaller Whitley is a cultist of the Veiled Hand found in the inn of Raven Hill in Duskwood during the Burning Legion's third invasion, surrounded by Veiled Fanatics. He is channeling a spell in a demon circle to summon demons of the Burning Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189992,
@@ -3323,7 +3259,7 @@ NS.RegisterNamedMob(107736, {
 -- === END: 107736 ===
 
 -- === ENTRY: 217 ===
--- generated: 8e45aab81a12
+-- generated: 954228fca200
 NS.RegisterNamedMob(217, {
     name = "Venom Web Spider",
     subtitle = "Spider",
@@ -3337,7 +3273,6 @@ NS.RegisterNamedMob(217, {
         { "Status", "Killable" },
     },
     summary = [=[Venom Web Spiders are spiders found at the Darkened Bank in Duskwood.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85246,
@@ -3407,7 +3342,7 @@ NS.RegisterNamedMob(66579, {
 -- === END: 66579 ===
 
 -- === ENTRY: 111284 ===
--- generated: b3039e5ba141
+-- generated: 4a17d4c170eb
 NS.RegisterNamedMob(111284, {
     name = "Twilight Lord Urgrok",
     subtitle = "Orc",
@@ -3423,7 +3358,6 @@ NS.RegisterNamedMob(111284, {
     summary = [=[
         Twilight Lord Urgrok is an orc located at the Brightwood Grove in Duskwood. He stole Natalie's Journal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224177,
@@ -3459,7 +3393,7 @@ NS.RegisterNamedMob(111284, {
 -- === END: 111284 ===
 
 -- === ENTRY: 300 ===
--- generated: bb645dc272a8
+-- generated: cbf612ae9feb
 NS.RegisterNamedMob(300, {
     name = "Zzarc'Vul",
     subtitle = "Ogre · Stone Fist Clan",
@@ -3478,7 +3412,6 @@ NS.RegisterNamedMob(300, {
 
         In order to complete his device to study the stars, Viktori Prism'Antras sent an adventurer to defeat Zzarc'Vul and get his monocle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78827,
@@ -3532,7 +3465,7 @@ NS.RegisterNamedMob(300, {
 -- === END: 300 ===
 
 -- === ENTRY: 111297 ===
--- generated: 680a3890ebe4
+-- generated: 6c770d6f092f
 NS.RegisterNamedMob(111297, {
     name = "Void Essence (Duskwood)",
     subtitle = "Voidwraith",
@@ -3546,7 +3479,6 @@ NS.RegisterNamedMob(111297, {
         { "Status", "Killable" },
     },
     summary = [=[Void Essences are voidwraiths located in Dawning Wood Catacombs in Duskwood during Into the Void.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176040,

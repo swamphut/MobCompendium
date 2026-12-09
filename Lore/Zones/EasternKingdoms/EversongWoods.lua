@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 15656 ===
--- generated: 34f47682c54b
+-- generated: d0416fafdde1
 NS.RegisterNamedMob(15656, {
     name = "Angershade",
     subtitle = "Shade · Scourge",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(15656, {
     summary = [=[
         Angershades are shades who roam the Dead Scar between the river and the path to the Ghostlands in Eversong Woods. They are more or less a weaker version of the Darkwraith.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(15656, {
 -- === END: 15656 ===
 
 -- === ENTRY: 16294 ===
--- generated: 7c4f5717350d
+-- generated: c14922fae1ac
 NS.RegisterNamedMob(16294, {
     name = "Aldaron the Reckless",
     subtitle = "Wretched",
@@ -51,7 +50,6 @@ NS.RegisterNamedMob(16294, {
     summary = [=[
         Aldaron the Reckless is a Wretched found on the pinnacle of the tower at Sunsail Anchorage in Eversong Woods. He led the siege on the anchorage and is typically guarded by two minions. Velendris Whitemorn wants his head.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -69,7 +67,7 @@ NS.RegisterNamedMob(16294, {
 -- === END: 16294 ===
 
 -- === ENTRY: 15636 ===
--- generated: 42aaa71f6c8d
+-- generated: cbf440eb8a3b
 NS.RegisterNamedMob(15636, {
     name = "Eversong Green Keeper",
     subtitle = "Treant",
@@ -84,7 +82,6 @@ NS.RegisterNamedMob(15636, {
     summary = [=[
         Eversong Green Keeper are treants located in Eversong Woods, patrolling most of the greens east of the Dead Scar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12160,
@@ -102,7 +99,7 @@ NS.RegisterNamedMob(15636, {
 -- === END: 15636 ===
 
 -- === ENTRY: 15965 ===
--- generated: 0460227c0009
+-- generated: b4e39902db95
 NS.RegisterNamedMob(15965, {
     name = "Duskwither Apprentice",
     subtitle = "Wretched",
@@ -118,7 +115,6 @@ NS.RegisterNamedMob(15965, {
     summary = [=[
         Duskwither Apprentices are Wretched who live in the Duskwither Spire in Eversong Woods and guard the Duskwither power sources. They are former apprentices of Magister Duskwither, corrupted by his research on fel crystals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13860,
@@ -132,7 +128,7 @@ NS.RegisterNamedMob(15965, {
 -- === END: 15965 ===
 
 -- === ENTRY: 15635 ===
--- generated: aefe0b600d41
+-- generated: ca6fc76f172d
 NS.RegisterNamedMob(15635, {
     name = "Eversong Tender",
     subtitle = "Treant",
@@ -146,7 +142,6 @@ NS.RegisterNamedMob(15635, {
         { "Status", "Killable" },
     },
     summary = [=[Eversong Tenders are treants who wander the greens around the middle of Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12160,
@@ -160,7 +155,7 @@ NS.RegisterNamedMob(15635, {
 -- === END: 15635 ===
 
 -- === ENTRY: 15294 ===
--- generated: 95b41742d191
+-- generated: 8e6f5bf980fb
 NS.RegisterNamedMob(15294, {
     name = "Feral Tender",
     subtitle = "Treant",
@@ -175,7 +170,6 @@ NS.RegisterNamedMob(15294, {
     summary = [=[
         Feral Tenders are treants found on Sunstrider Isle in Eversong Woods. In past times they assisted the blood elves in gardening the Isle, but have since grown out of control.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31325,
@@ -203,7 +197,7 @@ NS.RegisterNamedMob(15294, {
 -- === END: 15294 ===
 
 -- === ENTRY: 15641 ===
--- generated: b43959152b99
+-- generated: c6c62616b5ed
 NS.RegisterNamedMob(15641, {
     name = "Amani Axe Thrower",
     subtitle = "Forest troll · Amani tribe",
@@ -220,7 +214,6 @@ NS.RegisterNamedMob(15641, {
     summary = [=[
         Amani Axe Throwers are forest trolls located in the camps of Zeb'Watha and Tor'Watha which are located around Lake Elrendar in Eversong Woods. The forest trolls who inhabit the Eversong Woods and Ghostlands are bitter foes of the blood elves. It should be noted that when fighting these trolls they will stay at a distance, throwing axes until forced into melee range.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10277,
@@ -238,7 +231,7 @@ NS.RegisterNamedMob(15641, {
 -- === END: 15641 ===
 
 -- === ENTRY: 15273 ===
--- generated: 14a5f5f8e814
+-- generated: a5987283508b
 NS.RegisterNamedMob(15273, {
     name = "Arcane Wraith",
     subtitle = "Arcane wraith",
@@ -254,7 +247,6 @@ NS.RegisterNamedMob(15273, {
     summary = [=[
         Arcane Wraiths are arcane wraiths found in the Falthrien Academy in Eversong Woods, serving under Felendren the Banished.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37361,
@@ -284,7 +276,7 @@ NS.RegisterNamedMob(15273, {
 -- === END: 15273 ===
 
 -- === ENTRY: 15642 ===
--- generated: 64ea1ad6d940
+-- generated: 122efbcfc2a4
 NS.RegisterNamedMob(15642, {
     name = "Amani Shadowpriest",
     subtitle = "Forest troll · Amani tribe",
@@ -301,7 +293,6 @@ NS.RegisterNamedMob(15642, {
     summary = [=[
         Amani Shadowpriests are forest trolls located in the camps Zeb'Watha and Tor'Watha which are located around Lake Elrendar in Eversong Woods. They are the only caster-type troll in the Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11639,
@@ -380,7 +371,7 @@ NS.RegisterNamedMob(16854, {
 -- === END: 16854 ===
 
 -- === ENTRY: 15657 ===
--- generated: 94d10809c65e
+-- generated: 4e98cc0ce031
 NS.RegisterNamedMob(15657, {
     name = "Darkwraith",
     subtitle = "Shade · Scourge",
@@ -397,7 +388,6 @@ NS.RegisterNamedMob(15657, {
     summary = [=[
         Darkwraiths are shades that roam the Dead Scar between the river and the path that leads to the Ghostlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -443,7 +433,7 @@ NS.RegisterNamedMob(15652, {
 -- === END: 15652 ===
 
 -- === ENTRY: 17086 ===
--- generated: c2d36c3ec31d
+-- generated: 4eddd71e6eaf
 NS.RegisterNamedMob(17086, {
     name = "Enraged Wraith",
     subtitle = "Shade",
@@ -459,7 +449,6 @@ NS.RegisterNamedMob(17086, {
     summary = [=[
         Enraged Wraiths are level 9 - 10 undead shades that spawn during the quest Powering our Defenses and attack the Infused Crystal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -506,7 +495,7 @@ NS.RegisterNamedMob(15967, {
 -- === END: 15967 ===
 
 -- === ENTRY: 15650 ===
--- generated: b3d8f90d3b89
+-- generated: 52316cd08cbf
 NS.RegisterNamedMob(15650, {
     name = "Crazed Dragonhawk",
     subtitle = "Dragonhawk",
@@ -520,7 +509,6 @@ NS.RegisterNamedMob(15650, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Dragonhawks are dragonhawks found throughout Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29117,
@@ -538,7 +526,7 @@ NS.RegisterNamedMob(15650, {
 -- === END: 15650 ===
 
 -- === ENTRY: 15367 ===
--- generated: 269069d6c1ec
+-- generated: 46752694825f
 NS.RegisterNamedMob(15367, {
     name = "Felendren the Banished",
     subtitle = "Wretched",
@@ -556,7 +544,6 @@ NS.RegisterNamedMob(15367, {
 
         Magister Duskwither's Journal recounts that Felendren was one of the first of many to fall to base addiction at the Falthrien Academy, where he was a student.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16568,
@@ -585,7 +572,7 @@ NS.RegisterNamedMob(15367, {
 -- === END: 15367 ===
 
 -- === ENTRY: 15649 ===
--- generated: 73980542ebb4
+-- generated: cd33a939c409
 NS.RegisterNamedMob(15649, {
     name = "Feral Dragonhawk Hatchling",
     subtitle = "Dragonhawk",
@@ -598,7 +585,6 @@ NS.RegisterNamedMob(15649, {
         { "Location", "Eversong Woods" },
     },
     summary = [=[Feral Dragonhawk Hatchlings are neutral dragonhawks found in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29117,
@@ -635,7 +621,7 @@ NS.RegisterNamedMob(15655, {
 -- === END: 15655 ===
 
 -- === ENTRY: 15668 ===
--- generated: 6ca7509ef976
+-- generated: a83925bae3b9
 NS.RegisterNamedMob(15668, {
     name = "Grimscale Murloc",
     subtitle = "Murloc · Grimscale tribe",
@@ -650,7 +636,6 @@ NS.RegisterNamedMob(15668, {
         { "Status", "Killable" },
     },
     summary = [=[Grimscale Murlocs are murlocs found along the Golden Strand in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26661,
@@ -677,7 +662,7 @@ NS.RegisterNamedMob(15668, {
 -- === END: 15668 ===
 
 -- === ENTRY: 15950 ===
--- generated: cd2f5dced11b
+-- generated: 51fcd1febdb4
 NS.RegisterNamedMob(15950, {
     name = "Grimscale Seer",
     subtitle = "Murloc · Grimscale tribe",
@@ -692,7 +677,6 @@ NS.RegisterNamedMob(15950, {
         { "Status", "Killable" },
     },
     summary = [=[Grimscale Seers are murlocs found along the Tranquil Shore in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26661,
@@ -747,7 +731,7 @@ NS.RegisterNamedMob(15958, {
 -- === END: 15958 ===
 
 -- === ENTRY: 15937 ===
--- generated: 7549afa468d1
+-- generated: 710a286752fd
 NS.RegisterNamedMob(15937, {
     name = "Mmmrrrggglll",
     subtitle = "Murloc · Grimscale tribe",
@@ -766,7 +750,6 @@ NS.RegisterNamedMob(15937, {
 
         When low on health, he will heal himself back up to full health using Healing Wave. However, he only appears to do this once or twice in any given fight. He also utilizes the shaman abilities Frost Shock and Chain Lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -803,7 +786,7 @@ NS.RegisterNamedMob(15937, {
 -- === END: 15937 ===
 
 -- === ENTRY: 15654 ===
--- generated: 3b401c3e00a6
+-- generated: 90d5796f9048
 NS.RegisterNamedMob(15654, {
     name = "Plaguebone Pillager",
     subtitle = "Skeleton · Scourge",
@@ -820,7 +803,6 @@ NS.RegisterNamedMob(15654, {
     summary = [=[
         Plaguebone Pillagers are members of the Scourge who have come the closest to Silvermoon City by way of the Dead Scar. They roam fairly close to a contingent of Blood Elf guards and are occasionally part of a raiding group which attacks Fairbreeze Village from the south.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -858,7 +840,7 @@ NS.RegisterNamedMob(33710, {
 -- === END: 33710 ===
 
 -- === ENTRY: 15408 ===
--- generated: 05750e0b255c
+-- generated: 8eb038f2b019
 NS.RegisterNamedMob(15408, {
     name = "Spearcrafter Otembe",
     subtitle = "Forest troll · Amani tribe",
@@ -877,7 +859,6 @@ NS.RegisterNamedMob(15408, {
 
         Otembe has a very high uncommon drop rate while not being a rare spawn and can be easily farmed by low level blood elves seeking to get some silver or to level up enchanting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3148,
@@ -895,7 +876,7 @@ NS.RegisterNamedMob(15408, {
 -- === END: 15408 ===
 
 -- === ENTRY: 15648 ===
--- generated: 3f7de28e2b94
+-- generated: 1ee2d95df155
 NS.RegisterNamedMob(15648, {
     name = "Manawraith",
     subtitle = "Arcane elemental",
@@ -908,7 +889,6 @@ NS.RegisterNamedMob(15648, {
         { "Location", "West Sanctum, Eversong Woods" },
     },
     summary = [=[Manawraiths are arcane elementals found at the West Sanctum in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29109,
@@ -946,7 +926,7 @@ NS.RegisterNamedMob(15648, {
 -- === END: 15648 ===
 
 -- === ENTRY: 145660 ===
--- generated: 8cde0769a984
+-- generated: e83a1fd536c2
 NS.RegisterNamedMob(145660, {
     name = "Nerubis Invader",
     subtitle = "Crypt fiend · Nerubis",
@@ -963,7 +943,6 @@ NS.RegisterNamedMob(145660, {
     summary = [=[
         Nerubis Invaders are crypt fiends located at the Dead Scar near the East Sanctum of Eversong Woods during The Day Hope Died.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264892,
@@ -982,7 +961,7 @@ NS.RegisterNamedMob(145660, {
 -- === END: 145660 ===
 
 -- === ENTRY: 15966 ===
--- generated: da3dca02c4ae
+-- generated: 4a36f80e65f1
 NS.RegisterNamedMob(15966, {
     name = "Mana Serpent",
     subtitle = "Mana wyrm",
@@ -998,7 +977,6 @@ NS.RegisterNamedMob(15966, {
     summary = [=[
         Mana Serpents are mana wyrms who have overtaken Duskwither Spire and much of the Azurebreeze Coast in Eversong Woods. They feed off of the energy of the area and that of any travelers who happen upon them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25602,
@@ -1035,7 +1013,7 @@ NS.RegisterNamedMob(33712, {
 -- === END: 33712 ===
 
 -- === ENTRY: 145120 ===
--- generated: aa829813cb9f
+-- generated: 6626e85391a3
 NS.RegisterNamedMob(145120, {
     name = "Risen Abomination",
     subtitle = "Abomination · Scourge",
@@ -1054,7 +1032,6 @@ NS.RegisterNamedMob(145120, {
 
         They also appear at the Dead Scar near the East Sanctum of Eversong Woods during The Day Hope Died.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279370,
@@ -1103,7 +1080,7 @@ NS.RegisterNamedMob(144983, {
 -- === END: 144983 ===
 
 -- === ENTRY: 15409 ===
--- generated: 98a1a702e9d5
+-- generated: f148c6e98caf
 NS.RegisterNamedMob(15409, {
     name = "Old Whitebark",
     subtitle = "Treant",
@@ -1121,7 +1098,6 @@ NS.RegisterNamedMob(15409, {
 
         In the past, he led his kind to help the blood elves in the area, and formed an alliance with them, helping them to rebuild a village. He first met Larianna Riverwind near the runestone, and she gave the treant elder a pendant. However, due to the growing threats that came from the Ghostlands to the south, the blood elves were forced to burn the forest to prevent the intrusion of the Scourge, which caused the treants to turn against the blood elves. Sin'dorei adventurers killed him and delivered the pendant to Larianna. She sent them to bury the pendant near the runestone where they met. When they did that, it disturbed Whitebark's Spirit, which awoke from his slumber and attacked once more. After being defeated, he accepted the loss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11442,
@@ -1141,7 +1117,7 @@ NS.RegisterNamedMob(15409, {
 -- === END: 15409 ===
 
 -- === ENTRY: 15670 ===
--- generated: 17f931a079c1
+-- generated: 68a8b0677bf6
 NS.RegisterNamedMob(15670, {
     name = "Grimscale Forager",
     subtitle = "Murloc · Grimscale tribe",
@@ -1156,7 +1132,6 @@ NS.RegisterNamedMob(15670, {
         { "Status", "Killable" },
     },
     summary = [=[Grimscale Foragers are murlocs found along the Tranquil Shore in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7365,
@@ -1185,7 +1160,7 @@ NS.RegisterNamedMob(15670, {
 -- === END: 15670 ===
 
 -- === ENTRY: 15647 ===
--- generated: 1baf5c4cdb92
+-- generated: 9b737e794922
 NS.RegisterNamedMob(15647, {
     name = "Mana Stalker",
     subtitle = "Arcane wraith",
@@ -1198,7 +1173,6 @@ NS.RegisterNamedMob(15647, {
         { "Location", "West Sanctum, Eversong Woods" },
     },
     summary = [=[Mana Stalkers are arcane wraiths found at the West Sanctum in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15798,
@@ -1220,7 +1194,7 @@ NS.RegisterNamedMob(15647, {
 -- === END: 15647 ===
 
 -- === ENTRY: 15645 ===
--- generated: 96dc4828c748
+-- generated: a69c9c4112de
 NS.RegisterNamedMob(15645, {
     name = "Wretched Thug",
     subtitle = "Wretched",
@@ -1236,7 +1210,6 @@ NS.RegisterNamedMob(15645, {
     summary = [=[
         Wretched Thugs are wretched found on and around Sunsail Anchorage in Eversong Woods. Led by Aldaron the Reckless these wretched, along with Wretched Hooligans, have succeeded in overthrowing the anchorage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29098,
@@ -1281,7 +1254,7 @@ NS.RegisterNamedMob("ruby_sapling", {
 -- === END: ruby_sapling ===
 
 -- === ENTRY: 15298 ===
--- generated: 98bb033b15d5
+-- generated: d22bba3f932c
 NS.RegisterNamedMob(15298, {
     name = "Tainted Arcane Wraith",
     subtitle = "Arcane wraith",
@@ -1297,7 +1270,6 @@ NS.RegisterNamedMob(15298, {
     summary = [=[
         Tainted Arcane Wraiths are arcane wraiths found at Falthrien Academy of Eversong Woods. They serve under Felendren the Banished.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25603,
@@ -1356,7 +1328,7 @@ NS.RegisterNamedMob(15949, {
 -- === END: 15949 ===
 
 -- === ENTRY: 19456 ===
--- generated: e35c3ce13fce
+-- generated: 67810d05b5f6
 NS.RegisterNamedMob(19456, {
     name = "Whitebark's Spirit",
     subtitle = "Treant",
@@ -1369,7 +1341,6 @@ NS.RegisterNamedMob(19456, {
         { "Location", "Scorched Grove, Eversong Woods" },
     },
     summary = [=[Whitebark's Spirit is a treant ghost quest ender located in the Scorched Grove in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31287,
@@ -1422,7 +1393,7 @@ NS.RegisterNamedMob("springpaw_lynx", {
 -- === END: springpaw_lynx ===
 
 -- === ENTRY: 15658 ===
--- generated: 4de2edea85fd
+-- generated: c510f7f87fe8
 NS.RegisterNamedMob(15658, {
     name = "Rotlimb Marauder",
     subtitle = "Ghoul · Scourge",
@@ -1439,7 +1410,6 @@ NS.RegisterNamedMob(15658, {
     summary = [=[
         Rotlimb Marauders are one of the many Scourge who are plaguing the lands of Eversong Woods within the Dead Scar. These Ghouls also harass Fairbreeze Village and the East Sanctum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3234,
@@ -1457,7 +1427,7 @@ NS.RegisterNamedMob(15658, {
 -- === END: 15658 ===
 
 -- === ENTRY: 15407 ===
--- generated: 5fbb2741065a
+-- generated: 17d6f009e34d
 NS.RegisterNamedMob(15407, {
     name = "Chieftain Zul'Marosh",
     subtitle = "Forest troll · Amani tribe",
@@ -1474,7 +1444,6 @@ NS.RegisterNamedMob(15407, {
     summary = [=[
         Chieftain Zul'Marosh is a forest troll found in Eversong Woods, on the upper floor of the two-story house in Zeb'Watha. He is the leader of the Eversong Woods forest trolls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1556,7 +1525,7 @@ NS.RegisterNamedMob(15644, {
 -- === END: 15644 ===
 
 -- === ENTRY: 15637 ===
--- generated: 18c681cd0f21
+-- generated: ed504f75a40d
 NS.RegisterNamedMob(15637, {
     name = "Withered Green Keeper",
     subtitle = "Treant",
@@ -1572,7 +1541,6 @@ NS.RegisterNamedMob(15637, {
     summary = [=[
         Withered Green Keepers are the remnants of once-friendly treants who were at one time allied with the blood elves of Eversong Woods. They, however, retaliated when the blood elves were forced to burn the woods surrounding the Ghostlands to prevent further intrusion by the Scourge. Now, the treants, led by Old Whitebark have turned against their former allies in an attempt to foster the regrowth of their forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13584,
@@ -1616,7 +1584,7 @@ NS.RegisterNamedMob(15366, {
 -- === END: 15366 ===
 
 -- === ENTRY: 16340 ===
--- generated: 6c73a722790a
+-- generated: 944cf6fcedf0
 NS.RegisterNamedMob(16340, {
     name = "Shadowpine Ripper",
     subtitle = "Forest troll · Shadowpine tribe",
@@ -1631,7 +1599,6 @@ NS.RegisterNamedMob(16340, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowpine Rippers are forest trolls found in Eversong Woods and the Ghostlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12555,
@@ -1649,7 +1616,7 @@ NS.RegisterNamedMob(16340, {
 -- === END: 16340 ===
 
 -- === ENTRY: 16162 ===
--- generated: 3ff517b09872
+-- generated: fdb4a4cf4b3b
 NS.RegisterNamedMob(16162, {
     name = "Wretched Hooligan",
     subtitle = "Wretched",
@@ -1665,7 +1632,6 @@ NS.RegisterNamedMob(16162, {
     summary = [=[
         Wrecthed Hooligans are wretched found on and around Sunsail Anchorage in Eversong Woods. Led by Aldaron the Reckless these wretched, along with Wretched Thugs, have succeeded in overthrowing the anchorage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29098,
@@ -1788,7 +1754,7 @@ NS.RegisterNamedMob(16205, {
 -- === END: 16205 ===
 
 -- === ENTRY: lord_antenorian ===
--- generated: 67ce8bd1241a
+-- generated: f66cb74e71ba
 NS.RegisterNamedMob("lord_antenorian", {
     name = "Lord Antenorian",
     subtitle = "Blood elf · Twilight's Blade",
@@ -1805,7 +1771,6 @@ NS.RegisterNamedMob("lord_antenorian", {
     summary = [=[
         Lord Antenorian was a blood elf and the governor of Tranquillien in Eversong Woods. He was later revealed to be a member of the Twilight's Blade and a follower of Xal'atath, who ultimately betrayed him after his failure to conquer Tranquillien for the Devouring Host. He was seemingly killed by Valeera Sanguinar and the adventurers in the Shadow Enclave, but barely survived as a voidling. Antenorian eventually reconstituted his body, but was killed permanently by Arator Windrunner and Magister Umbric.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1256005,
@@ -1876,7 +1841,7 @@ NS.RegisterNamedMob("lord_antenorian", {
 -- === END: lord_antenorian ===
 
 -- === ENTRY: 238087 ===
--- generated: 892f685d2551
+-- generated: af17138118a1
 NS.RegisterNamedMob(238087, {
     name = "Agitated Wyrm",
     subtitle = "Mana wyrm",
@@ -1891,7 +1856,6 @@ NS.RegisterNamedMob(238087, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Wyrms are mana wyrms located at the Sanctum of the Sun in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251613,
@@ -1913,7 +1877,7 @@ NS.RegisterNamedMob(238087, {
 -- === END: 238087 ===
 
 -- === ENTRY: 237344 ===
--- generated: 63fd4ceb5cfd
+-- generated: af4e89385584
 NS.RegisterNamedMob(237344, {
     name = "Amani Watcher",
     subtitle = "Forest troll · Amani tribe",
@@ -1931,7 +1895,6 @@ NS.RegisterNamedMob(237344, {
     summary = [=[
         Amani Watchers are forest trolls located in Tor'Watha in Eversong Woods. After completing the Zul'Aman storyline, they become Renegade Watchers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238689,
@@ -1988,7 +1951,7 @@ NS.RegisterNamedMob(237344, {
 -- === END: 237344 ===
 
 -- === ENTRY: 236372 ===
--- generated: 66ae3f044fe0
+-- generated: 37a7ab522baa
 NS.RegisterNamedMob(236372, {
     name = "Amani Feller",
     subtitle = "Forest troll · Amani tribe",
@@ -2006,7 +1969,6 @@ NS.RegisterNamedMob(236372, {
     summary = [=[
         Amani Fellers are forest trolls located in Tor'Watha in Eversong Woods. After completing the Zul'Aman storyline, they become Amani Defectors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1236870,
@@ -2048,7 +2010,7 @@ NS.RegisterNamedMob(236372, {
 -- === END: 236372 ===
 
 -- === ENTRY: 252525 ===
--- generated: e48ee80a0203
+-- generated: dee620fddab6
 NS.RegisterNamedMob(252525, {
     name = "Amani Hauler",
     subtitle = "Forest troll · Amani tribe",
@@ -2065,7 +2027,6 @@ NS.RegisterNamedMob(252525, {
     summary = [=[
         Amani Haulers are forest trolls located in Tor'Watha in Eversong Woods. After completing the Zul'Aman storyline, they become Amani Defectors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239450,
@@ -2083,7 +2044,7 @@ NS.RegisterNamedMob(252525, {
 -- === END: 252525 ===
 
 -- === ENTRY: 236374 ===
--- generated: c30c8eefac9b
+-- generated: 322ab6417a4a
 NS.RegisterNamedMob(236374, {
     name = "Amani Enforcer",
     subtitle = "Forest troll · Amani tribe",
@@ -2100,7 +2061,6 @@ NS.RegisterNamedMob(236374, {
     summary = [=[
         Amani Enforcers are forest trolls located in Tor'Watha in Eversong Woods. After completing the Zul'Aman storyline, they become Renegade Enforcers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238091,
@@ -2165,7 +2125,7 @@ NS.RegisterNamedMob(263689, {
 -- === END: 263689 ===
 
 -- === ENTRY: 261244 ===
--- generated: 6edd6a383f5b
+-- generated: 406aa757a462
 NS.RegisterNamedMob(261244, {
     name = "Aqir Drone (Aqir Invasions)",
     subtitle = "Aqir drone · Kith'ixi",
@@ -2184,7 +2144,6 @@ NS.RegisterNamedMob(261244, {
 
         With the Void Infestation affix, they'll appear as Void Infested Aqir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373477,
@@ -2242,7 +2201,7 @@ NS.RegisterNamedMob(271853, {
 -- === END: 271853 ===
 
 -- === ENTRY: 261246 ===
--- generated: 5b1744bc4d3d
+-- generated: 7816a5f73043
 NS.RegisterNamedMob(261246, {
     name = "Aqir Hivetender",
     subtitle = "Aqir dominator · Kith'ixi",
@@ -2261,7 +2220,6 @@ NS.RegisterNamedMob(261246, {
 
         With the Void Infestation affix, they'll appear as Void Infested Aqir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1285986,
@@ -2301,7 +2259,7 @@ NS.RegisterNamedMob(261246, {
 -- === END: 261246 ===
 
 -- === ENTRY: 261194 ===
--- generated: 318c31d33a08
+-- generated: 9cc9ff296397
 NS.RegisterNamedMob(261194, {
     name = "Aqir Larva (Aqir Invasions)",
     subtitle = "Aqir · Kith'ixi",
@@ -2323,7 +2281,6 @@ NS.RegisterNamedMob(261194, {
 
         They are also summoned by Aqir Hivetenders, Aqir Voidcallers, General Vixthek, and Qinthix the Corpse Tearer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1306869,
@@ -2351,7 +2308,7 @@ NS.RegisterNamedMob(261194, {
 -- === END: 261194 ===
 
 -- === ENTRY: 261247 ===
--- generated: b2e6bcedf04c
+-- generated: c2acc4c3f8f5
 NS.RegisterNamedMob(261247, {
     name = "Aqir Quakewalker",
     subtitle = "Aqir goliath · Kith'ixi",
@@ -2370,7 +2327,6 @@ NS.RegisterNamedMob(261247, {
 
         With the Void Infestation affix, they'll appear as Void Infested Aqir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1287930,
@@ -2412,7 +2368,7 @@ NS.RegisterNamedMob(261247, {
 -- === END: 261247 ===
 
 -- === ENTRY: 261196 ===
--- generated: 2f186712f3f3
+-- generated: 5d402aae5cec
 NS.RegisterNamedMob(261196, {
     name = "Aqir Scarab (Aqir Invasions)",
     subtitle = "Aqir scarab · Kith'ixi",
@@ -2431,7 +2387,6 @@ NS.RegisterNamedMob(261196, {
 
         With the Void Infestation affix, they'll appear as Void Infested Aqir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1284613,
@@ -2466,7 +2421,7 @@ NS.RegisterNamedMob(261196, {
 -- === END: 261196 ===
 
 -- === ENTRY: 261250 ===
--- generated: 24af7137f3dc
+-- generated: 1dc8b931652e
 NS.RegisterNamedMob(261250, {
     name = "Aqir Swarmguard",
     subtitle = "Aqir goliath · Kith'ixi",
@@ -2485,7 +2440,6 @@ NS.RegisterNamedMob(261250, {
 
         With the Void Infestation affix, they'll appear as Void Infested Aqir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1288031,
@@ -2532,7 +2486,7 @@ NS.RegisterNamedMob(261250, {
 -- === END: 261250 ===
 
 -- === ENTRY: 261245 ===
--- generated: e26583ff0dfb
+-- generated: a862b9655f83
 NS.RegisterNamedMob(261245, {
     name = "Aqir Swarmsinger",
     subtitle = "Aqir drone · Kith'ixi",
@@ -2551,7 +2505,6 @@ NS.RegisterNamedMob(261245, {
 
         With the Void Infestation affix, they'll appear as Void Infested Aqir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1320602,
@@ -2593,7 +2546,7 @@ NS.RegisterNamedMob(261245, {
 -- === END: 261245 ===
 
 -- === ENTRY: 261248 ===
--- generated: e6e10e73292d
+-- generated: 44532747a4b3
 NS.RegisterNamedMob(261248, {
     name = "Aqir Venomcaster",
     subtitle = "Aqir caster · Kith'ixi",
@@ -2612,7 +2565,6 @@ NS.RegisterNamedMob(261248, {
 
         With the Void Infestation affix, they'll appear as Void Infested Aqir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1287754,
@@ -2647,7 +2599,7 @@ NS.RegisterNamedMob(261248, {
 -- === END: 261248 ===
 
 -- === ENTRY: 261249 ===
--- generated: b3bde53eed45
+-- generated: a8a6af4f02cf
 NS.RegisterNamedMob(261249, {
     name = "Aqir Voidcaller",
     subtitle = "Aqir dominator · Kith'ixi",
@@ -2666,7 +2618,6 @@ NS.RegisterNamedMob(261249, {
 
         With the Void Infestation affix, they'll appear as Void Infested Aqir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1285986,
@@ -2713,7 +2664,7 @@ NS.RegisterNamedMob(261249, {
 -- === END: 261249 ===
 
 -- === ENTRY: 270868 ===
--- generated: fea5fc98e603
+-- generated: be8846d8013b
 NS.RegisterNamedMob(270868, {
     name = "Aqir Web Weaver",
     subtitle = "Aqir caster · Kith'ixi",
@@ -2732,7 +2683,6 @@ NS.RegisterNamedMob(270868, {
 
         With the Void Infestation affix, they'll appear as Void Infested Aqir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1284613,
@@ -2760,7 +2710,7 @@ NS.RegisterNamedMob(270868, {
 -- === END: 270868 ===
 
 -- === ENTRY: 266076 ===
--- generated: 8889e65c9ae1
+-- generated: 8aa4e010f015
 NS.RegisterNamedMob(266076, {
     name = "Aqir Voidweaver",
     subtitle = "Aqir dominator · Kith'ixi",
@@ -2779,7 +2729,6 @@ NS.RegisterNamedMob(266076, {
 
         They spawn only during the Void Protection affix. They provide protection for the group of aqir it spawned with and must be killed or Crowd controled in order to damage those aqir it is protecting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1296423,
@@ -2814,7 +2763,7 @@ NS.RegisterNamedMob("butterfly_critter", {
 -- === END: butterfly_critter ===
 
 -- === ENTRY: 250026 ===
--- generated: 8286c67e257d
+-- generated: f4972e04e2a3
 NS.RegisterNamedMob(250026, {
     name = "Arcane Manathirster",
     subtitle = "Mana wyrm",
@@ -2829,7 +2778,6 @@ NS.RegisterNamedMob(250026, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Manathirsters are mana wyrms located throughout Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227550,
@@ -2863,7 +2811,7 @@ NS.RegisterNamedMob(240013, {
 -- === END: 240013 ===
 
 -- === ENTRY: 249959 ===
--- generated: 4165b76d1468
+-- generated: 349e24a2d2e2
 NS.RegisterNamedMob(249959, {
     name = "Arcane Wyrm (Eversong Woods)",
     subtitle = "Mana wyrm",
@@ -2877,7 +2825,6 @@ NS.RegisterNamedMob(249959, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Wyrms are mana wyrms located on Sunstrider Isle in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Illumination",
@@ -2894,7 +2841,7 @@ NS.RegisterNamedMob(249959, {
 -- === END: 249959 ===
 
 -- === ENTRY: 255148 ===
--- generated: 08708fd07290
+-- generated: b6812cfe9bfa
 NS.RegisterNamedMob(255148, {
     name = "Arcane Wyrmling",
     subtitle = "Mana wyrm",
@@ -2908,7 +2855,6 @@ NS.RegisterNamedMob(255148, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Wyrmlings are mana wyrms located on Sunstrider Isle in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Illumination",
@@ -2921,7 +2867,7 @@ NS.RegisterNamedMob(255148, {
 -- === END: 255148 ===
 
 -- === ENTRY: 253985 ===
--- generated: cf55120976e9
+-- generated: 3fbc8ca21f72
 NS.RegisterNamedMob(253985, {
     name = "Bloodfeather Dragonhawk",
     subtitle = "Dragonhawk",
@@ -2936,7 +2882,6 @@ NS.RegisterNamedMob(253985, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostfeather Dragonhawks are dragonhawks located in northern Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1265539,
@@ -2950,7 +2895,7 @@ NS.RegisterNamedMob(253985, {
 -- === END: 253985 ===
 
 -- === ENTRY: 250582 ===
--- generated: b3bc87373c31
+-- generated: eb19b1a8c22e
 NS.RegisterNamedMob(250582, {
     name = "Bloated Snapdragon",
     subtitle = "Snapdragon",
@@ -2964,7 +2909,6 @@ NS.RegisterNamedMob(250582, {
         { "Status", "Killable" },
     },
     summary = [=[Bloated Snapdragon is a snapdragon located in Daggerspine Landing in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1249684,
@@ -3038,7 +2982,7 @@ NS.RegisterNamedMob(250826, {
 -- === END: 250826 ===
 
 -- === ENTRY: 255348 ===
--- generated: dc55ce686dfd
+-- generated: e568b0edede2
 NS.RegisterNamedMob(255348, {
     name = "Dame Bloodshed",
     subtitle = "Lynx",
@@ -3052,7 +2996,6 @@ NS.RegisterNamedMob(255348, {
         { "Status", "Killable" },
     },
     summary = [=[Dame Bloodshed is a lynx located at Fairbreeze Village in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266343,
@@ -3104,7 +3047,7 @@ NS.RegisterNamedMob(256230, {
 -- === END: 256230 ===
 
 -- === ENTRY: 244409 ===
--- generated: 6926d4326b3c
+-- generated: 26bfa43c2df0
 NS.RegisterNamedMob(244409, {
     name = "Blood Hunter Spirit",
     subtitle = "Named Creature",
@@ -3118,7 +3061,6 @@ NS.RegisterNamedMob(244409, {
     summary = [=[
         Blood Hunter Spirits are frenzies that spawn when a player fishes up a Blood Hunter (fish) in any of the zones. Upon killing it, the player will receive another Blood Hunter straight into their inventory.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385145,
@@ -3132,7 +3074,7 @@ NS.RegisterNamedMob(244409, {
 -- === END: 244409 ===
 
 -- === ENTRY: 239459 ===
--- generated: 4e19db8d03df
+-- generated: 53d3243def93
 NS.RegisterNamedMob(239459, {
     name = "Captain Dorynth Bloodwake",
     subtitle = "Blood elf · Tideborne",
@@ -3147,7 +3089,6 @@ NS.RegisterNamedMob(239459, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Dorynth Bloodwake is a blood elf located in Sunsail Anchorage in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252629,
@@ -3201,7 +3142,7 @@ NS.RegisterNamedMob(244791, {
 -- === END: 244791 ===
 
 -- === ENTRY: 240103 ===
--- generated: b9863f542bb5
+-- generated: 5d6830c7f520
 NS.RegisterNamedMob(240103, {
     name = "Bloom Propagator",
     subtitle = "Rutaani",
@@ -3216,7 +3157,6 @@ NS.RegisterNamedMob(240103, {
         { "Status", "Killable" },
     },
     summary = [=[Bloom Propagators are rutaani located in Suncrown Village in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1249002,
@@ -3238,7 +3178,7 @@ NS.RegisterNamedMob(240103, {
 -- === END: 240103 ===
 
 -- === ENTRY: 236369 ===
--- generated: d62de6a93a59
+-- generated: 89fff46a54f9
 NS.RegisterNamedMob(236369, {
     name = "Bloom Dominator",
     subtitle = "Rutaani",
@@ -3252,7 +3192,6 @@ NS.RegisterNamedMob(236369, {
         { "Status", "Killable" },
     },
     summary = [=[Bloom Dominators are rutaani located in Suncrown Village in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1249031,
@@ -3398,7 +3337,7 @@ NS.RegisterNamedMob("batani_the_scaled", {
 -- === END: batani_the_scaled ===
 
 -- === ENTRY: 257871 ===
--- generated: 7486b8e2ffce
+-- generated: 7794ab41d11d
 NS.RegisterNamedMob(257871, {
     name = "Lazaar Baneshadow",
     subtitle = "Twilight's Blade",
@@ -3413,7 +3352,6 @@ NS.RegisterNamedMob(257871, {
     summary = [=[
         Lazaar Baneshadow is a blood elf who transforms himself into a lich in the Ruins of Deatholme in Eversong Woods. He spawns during Void Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1290604,
@@ -3447,7 +3385,7 @@ NS.RegisterNamedMob(257871, {
 -- === END: 257871 ===
 
 -- === ENTRY: 16199 ===
--- generated: 66d20c3a649c
+-- generated: 55524b7e2321
 NS.RegisterNamedMob(16199, {
     name = "Magister Darenis",
     subtitle = "Blood elf · Twilight's Blade",
@@ -3467,7 +3405,6 @@ NS.RegisterNamedMob(16199, {
 
         He eventually joined the Twilight's Blade cult and fought in the Battle for Tranquillien. Though his death is not required, he can be struck down to progress The Battle for Tranquillien.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443111,
@@ -3492,7 +3429,7 @@ NS.RegisterNamedMob(16199, {
 -- === END: 16199 ===
 
 -- === ENTRY: 253970 ===
--- generated: 79e1ea1ac945
+-- generated: 2090f6f74680
 NS.RegisterNamedMob(253970, {
     name = "Crimson Bloodfeather",
     subtitle = "Dragonhawk",
@@ -3509,7 +3446,6 @@ NS.RegisterNamedMob(253970, {
     summary = [=[
         Crimson Bloodfeathers are dragonhawks located in northern Eversong Woods. One is found on Sunstrider Isle hovering above the corpses of Arcane Manathirsters and Mana Thirsters or of Glistening Hawkstriders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Predator Rush",
@@ -3543,7 +3479,7 @@ NS.RegisterNamedMob(240002, {
 -- === END: 240002 ===
 
 -- === ENTRY: 250719 ===
--- generated: ab9469659e16
+-- generated: e994adab11fb
 NS.RegisterNamedMob(250719, {
     name = "Cre'van",
     subtitle = "Forest troll · Amani tribe",
@@ -3558,7 +3494,6 @@ NS.RegisterNamedMob(250719, {
         { "Status", "Killable" },
     },
     summary = [=[Cre'van is a forest troll located in Tor'Watha in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1260744,
@@ -3586,7 +3521,7 @@ NS.RegisterNamedMob(250719, {
 -- === END: 250719 ===
 
 -- === ENTRY: 255302 ===
--- generated: 4110bc8c562a
+-- generated: 1fc6ef2462ba
 NS.RegisterNamedMob(255302, {
     name = "Duskburn",
     subtitle = "Mana wyrm",
@@ -3600,7 +3535,6 @@ NS.RegisterNamedMob(255302, {
         { "Status", "Killable" },
     },
     summary = [=[Duskburn is a mana wyrm located in Sanctum of the Moon in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Gorge",
@@ -3620,7 +3554,7 @@ NS.RegisterNamedMob(255302, {
 -- === END: 255302 ===
 
 -- === ENTRY: 250683 ===
--- generated: e7eff29c6a86
+-- generated: 656663afa74a
 NS.RegisterNamedMob(250683, {
     name = "Coralfang",
     subtitle = "Naga brute",
@@ -3636,7 +3570,6 @@ NS.RegisterNamedMob(250683, {
     summary = [=[
         Coralfang is a naga brute located on the shore southeast of Silvermoon City in Eversong Woods. He is eating a Dead Shark.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266095,
@@ -3669,7 +3602,7 @@ NS.RegisterNamedMob(250683, {
 -- === END: 250683 ===
 
 -- === ENTRY: 253564 ===
--- generated: 261db8f0f78b
+-- generated: 19869169ad80
 NS.RegisterNamedMob(253564, {
     name = "Captured Gnarldin",
     subtitle = "Gnarldin",
@@ -3686,7 +3619,6 @@ NS.RegisterNamedMob(253564, {
     summary = [=[
         The Captured Gnarldin is a gnarldin located in the basement of a building on the west side of Silvermoon Harbor in Eversong Woods. He was imprisoned in a Bloodsworn Cage by Astalor Bloodsworn for the purpose of studying anguish.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45111,
@@ -3711,7 +3643,7 @@ NS.RegisterNamedMob(253564, {
 -- === END: 253564 ===
 
 -- === ENTRY: 237400 ===
--- generated: b97229f024d8
+-- generated: fbf58da8e2f4
 NS.RegisterNamedMob(237400, {
     name = "Displaced Lynx",
     subtitle = "Lynx",
@@ -3728,7 +3660,6 @@ NS.RegisterNamedMob(237400, {
     summary = [=[
         Displaced Lynxes are lynxes located in Fairbreeze Village in Eversong Woods. After defeating them, they turn .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1230631,
@@ -3749,7 +3680,7 @@ NS.RegisterNamedMob(237400, {
 -- === END: 237400 ===
 
 -- === ENTRY: 252688 ===
--- generated: 9589568a5180
+-- generated: 5afda17d55d0
 NS.RegisterNamedMob(252688, {
     name = "Daggerspine Infuser",
     subtitle = "Naga · Daggerspine",
@@ -3767,7 +3698,6 @@ NS.RegisterNamedMob(252688, {
     summary = [=[
         Daggerspine Infusers are naga located in Sunset Strand in Eversong Woods. More can be found in the Daggerspine Landing ritual site.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1244355,
@@ -3828,7 +3758,7 @@ NS.RegisterNamedMob(252688, {
 -- === END: 252688 ===
 
 -- === ENTRY: 251551 ===
--- generated: 9e87672e70ad
+-- generated: 1cfa4f190f6c
 NS.RegisterNamedMob(251551, {
     name = "Deeplurk Brute",
     subtitle = "Naga brute · Deeplurk",
@@ -3843,7 +3773,6 @@ NS.RegisterNamedMob(251551, {
         { "Status", "Killable" },
     },
     summary = [=[Deeplurk Brutes are naga brutes located in Sunset Strand in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90325,
@@ -3857,7 +3786,7 @@ NS.RegisterNamedMob(251551, {
 -- === END: 251551 ===
 
 -- === ENTRY: 247551 ===
--- generated: 179f4bba4b4f
+-- generated: 94628cbebf40
 NS.RegisterNamedMob(247551, {
     name = "Daggerspine Myrmidon",
     subtitle = "Naga · Daggerspine",
@@ -3875,7 +3804,6 @@ NS.RegisterNamedMob(247551, {
     summary = [=[
         Daggerspine Myrmidons are naga located in Daggerspine Landing in Eversong Woods. More can be found in the Daggerspine Landing ritual site.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1249590,
@@ -3896,7 +3824,7 @@ NS.RegisterNamedMob(247551, {
 -- === END: 247551 ===
 
 -- === ENTRY: 247553 ===
--- generated: 1784eed51200
+-- generated: 68f4ee7368ac
 NS.RegisterNamedMob(247553, {
     name = "Daggerspine Snapdragon",
     subtitle = "Snapdragon · Daggerspine",
@@ -3912,7 +3840,6 @@ NS.RegisterNamedMob(247553, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerspine Snapdragons are snapdragons located in Daggerspine Landing in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1249684,
@@ -3928,7 +3855,7 @@ NS.RegisterNamedMob(247553, {
 -- === END: 247553 ===
 
 -- === ENTRY: 256789 ===
--- generated: 2c5152cdecdb
+-- generated: b4533884b6ba
 NS.RegisterNamedMob(256789, {
     name = "Deeplurk Emissary",
     subtitle = "Naga elite",
@@ -3944,7 +3871,6 @@ NS.RegisterNamedMob(256789, {
     summary = [=[
         Deeplurk Emissaries are naga elites located in Daggerspine Landing in Eversong Woods when the Arcane Construct Warfare Void Strike is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1286727,
@@ -3994,7 +3920,7 @@ NS.RegisterNamedMob(256789, {
 -- === END: 256789 ===
 
 -- === ENTRY: 242979 ===
--- generated: 34178e7f12b3
+-- generated: 1c12dedbc9ff
 NS.RegisterNamedMob(242979, {
     name = "Dark Caller",
     subtitle = "Twilight's Blade",
@@ -4009,7 +3935,6 @@ NS.RegisterNamedMob(242979, {
     summary = [=[
         Dark Callers are cultists of the Twilight's Blade located in the Ruins of Deatholme in Eversong Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443111,
@@ -4039,7 +3964,7 @@ NS.RegisterNamedMob(242979, {
 -- === END: 242979 ===
 
 -- === ENTRY: 242976 ===
--- generated: 831246ef470e
+-- generated: bf639168474c
 NS.RegisterNamedMob(242976, {
     name = "Darkness Evoker",
     subtitle = "Ogre · Twilight's Blade",
@@ -4056,7 +3981,6 @@ NS.RegisterNamedMob(242976, {
     summary = [=[
         Darkness Evokers are ogre cultists of the Twilight's Blade located in the Ruins of Deatholme in Eversong Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443111,
@@ -4084,7 +4008,7 @@ NS.RegisterNamedMob(242976, {
 -- === END: 242976 ===
 
 -- === ENTRY: 242977 ===
--- generated: ce186c82206a
+-- generated: d39e53bab240
 NS.RegisterNamedMob(242977, {
     name = "Dark Elemental",
     subtitle = "Shadow elemental · Twilight's Blade",
@@ -4100,7 +4024,6 @@ NS.RegisterNamedMob(242977, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Elementals are shadow elementals located in the Ruins of Deatholme in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1255172,
@@ -4126,7 +4049,7 @@ NS.RegisterNamedMob(242977, {
 -- === END: 242977 ===
 
 -- === ENTRY: 242978 ===
--- generated: 3a4406cfdaaa
+-- generated: 76239d5cf99e
 NS.RegisterNamedMob(242978, {
     name = "Death Caster",
     subtitle = "Ogre · Twilight's Blade",
@@ -4143,7 +4066,6 @@ NS.RegisterNamedMob(242978, {
     summary = [=[
         Death Casters are ogre cultists of the Twilight's Blade located in the Ruins of Deatholme in Eversong Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257504,
@@ -4254,7 +4176,7 @@ NS.RegisterNamedMob(237407, {
 -- === END: 237407 ===
 
 -- === ENTRY: 252200 ===
--- generated: 36f1d59ba4a3
+-- generated: b23174fc004b
 NS.RegisterNamedMob(252200, {
     name = "Frillfish (Quel'Thalas)",
     subtitle = "Frillfish",
@@ -4269,7 +4191,6 @@ NS.RegisterNamedMob(252200, {
         { "Status", "Killable" },
     },
     summary = [=[Frillfish are frillfish located on the coasts of Eversong Woods and the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251559,
@@ -4285,7 +4206,7 @@ NS.RegisterNamedMob(252200, {
 -- === END: 252200 ===
 
 -- === ENTRY: 250043 ===
--- generated: 77d36303ad86
+-- generated: f4044f5afecf
 NS.RegisterNamedMob(250043, {
     name = "Eversong Mauler",
     subtitle = "Bear",
@@ -4299,7 +4220,6 @@ NS.RegisterNamedMob(250043, {
         { "Status", "Killable" },
     },
     summary = [=[Eversong Maulers are bears located in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444377,
@@ -4313,7 +4233,7 @@ NS.RegisterNamedMob(250043, {
 -- === END: 250043 ===
 
 -- === ENTRY: 246365 ===
--- generated: 57e4373e1f3e
+-- generated: 6b9db74b170c
 NS.RegisterNamedMob(246365, {
     name = "Encroaching Lynx",
     subtitle = "Lynx",
@@ -4327,7 +4247,6 @@ NS.RegisterNamedMob(246365, {
         { "Status", "Killable" },
     },
     summary = [=[Encroaching Lynxes are lynxes located in Sunstrider Isle, Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266343,
@@ -4380,7 +4299,7 @@ NS.RegisterNamedMob("secretary_faloria", {
 -- === END: secretary_faloria ===
 
 -- === ENTRY: thornspeaker_edgath ===
--- generated: 257f13079afa
+-- generated: ea75e99d859b
 NS.RegisterNamedMob("thornspeaker_edgath", {
     name = "Thornspeaker Edgath",
     subtitle = "Human · Thornspeakers",
@@ -4395,7 +4314,6 @@ NS.RegisterNamedMob("thornspeaker_edgath", {
         { "Status", "Killable" },
     },
     summary = [=[Thornspeaker Edgath is a human druid of the Thornspeakers and a target of Prey hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257216,
@@ -4450,7 +4368,7 @@ NS.RegisterNamedMob("thornspeaker_edgath", {
 -- === END: thornspeaker_edgath ===
 
 -- === ENTRY: 237399 ===
--- generated: c847cd6e9b3b
+-- generated: 3b2c9351b7d3
 NS.RegisterNamedMob(237399, {
     name = "Erratic Light Wyrm",
     subtitle = "Mana wyrm",
@@ -4466,7 +4384,6 @@ NS.RegisterNamedMob(237399, {
     summary = [=[
         Erratic Light Wyrm are mana wyrms located in Fairbreeze Village in Eversong Woods. When killed, they spawn Suspicious Spores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1230609,
@@ -4497,7 +4414,7 @@ NS.RegisterNamedMob(237399, {
 -- === END: 237399 ===
 
 -- === ENTRY: 241909 ===
--- generated: 91604e8e661f
+-- generated: f8c7b1bd08c1
 NS.RegisterNamedMob(241909, {
     name = "Freight Barker",
     subtitle = "Blood elf · Tideborne",
@@ -4515,7 +4432,6 @@ NS.RegisterNamedMob(241909, {
     summary = [=[
         Freight Barkers are blood elves located in Sunsail Anchorage in Eversong Woods. After being defeated, they become unattackable and run away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443111,
@@ -4545,7 +4461,7 @@ NS.RegisterNamedMob(241909, {
 -- === END: 241909 ===
 
 -- === ENTRY: 244515 ===
--- generated: 0363c2cb2ff8
+-- generated: 6a104fdb7b4e
 NS.RegisterNamedMob(244515, {
     name = "Frilled Anchorfish",
     subtitle = "Frillfish",
@@ -4559,7 +4475,6 @@ NS.RegisterNamedMob(244515, {
         { "Status", "Killable" },
     },
     summary = [=[Frilled Anchorfish are frillfish located in the waters around Sunsail Anchorage in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251559,
@@ -4595,7 +4510,7 @@ NS.RegisterNamedMob(244141, {
 -- === END: 244141 ===
 
 -- === ENTRY: 250045 ===
--- generated: c9de517eaede
+-- generated: dfdbe6c914b6
 NS.RegisterNamedMob(250045, {
     name = "Duskleg Lurker",
     subtitle = "Spider",
@@ -4612,7 +4527,6 @@ NS.RegisterNamedMob(250045, {
     summary = [=[
         Duskleg Lurkers are spiders located in the woods around Windrunner Village and the Ruins of Deatholme in Eversong Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251368,
@@ -4626,7 +4540,7 @@ NS.RegisterNamedMob(250045, {
 -- === END: 250045 ===
 
 -- === ENTRY: 248792 ===
--- generated: 2a9f7a6b4cca
+-- generated: 331ffcd99d85
 NS.RegisterNamedMob(248792, {
     name = "Gareth the Listener",
     subtitle = "Human · Twilight's Blade",
@@ -4643,7 +4557,6 @@ NS.RegisterNamedMob(248792, {
     summary = [=[
         Gareth the Listener is a human located in front of a Communications Orb in Zeb'tela Ruins in Eversong Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1256547,
@@ -4678,7 +4591,7 @@ NS.RegisterNamedMob(248792, {
 -- === END: 248792 ===
 
 -- === ENTRY: 250046 ===
--- generated: 6fb3bfefe7a4
+-- generated: 0172cf9cd075
 NS.RegisterNamedMob(250046, {
     name = "Duskling Skitterer",
     subtitle = "Spider",
@@ -4695,7 +4608,6 @@ NS.RegisterNamedMob(250046, {
     summary = [=[
         Duskling Skitterers are spiders located in the woods around Windrunner Village and the Ruins of Deatholme in Eversong Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251368,
@@ -4709,7 +4621,7 @@ NS.RegisterNamedMob(250046, {
 -- === END: 250046 ===
 
 -- === ENTRY: 254690 ===
--- generated: 68dfffeb1423
+-- generated: f85da61e9040
 NS.RegisterNamedMob(254690, {
     name = "Elder Mournbat",
     subtitle = "Bat",
@@ -4723,7 +4635,6 @@ NS.RegisterNamedMob(254690, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Mournbats are bats located in the woods near Windrunner Village in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251526,
@@ -4838,7 +4749,7 @@ NS.RegisterNamedMob("imperator_enigmalia", {
 -- === END: imperator_enigmalia ===
 
 -- === ENTRY: 247603 ===
--- generated: 82d5c2f2c066
+-- generated: 28392c515402
 NS.RegisterNamedMob(247603, {
     name = "Enclave Lurker",
     subtitle = "Spider",
@@ -4852,7 +4763,6 @@ NS.RegisterNamedMob(247603, {
         { "Status", "Killable" },
     },
     summary = [=[Enclave Lurkers are spiders located at the Farstrider Enclave in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251368,
@@ -4873,7 +4783,7 @@ NS.RegisterNamedMob(247603, {
 -- === END: 247603 ===
 
 -- === ENTRY: 249397 ===
--- generated: e10e8ef30809
+-- generated: 96f2c5842bbe
 NS.RegisterNamedMob(249397, {
     name = "Enclave Skitterer",
     subtitle = "Spider",
@@ -4887,7 +4797,6 @@ NS.RegisterNamedMob(249397, {
         { "Status", "Killable" },
     },
     summary = [=[Enclave Skitterers are spiders located at the Farstrider Enclave in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251368,
@@ -4905,7 +4814,7 @@ NS.RegisterNamedMob(249397, {
 -- === END: 249397 ===
 
 -- === ENTRY: 249301 ===
--- generated: c17a69e8189b
+-- generated: 37663f6bb1f5
 NS.RegisterNamedMob(249301, {
     name = "Forest Forager",
     subtitle = "Forest troll · Amani tribe",
@@ -4920,7 +4829,6 @@ NS.RegisterNamedMob(249301, {
         { "Status", "Killable" },
     },
     summary = [=[Forest Foragers are forest trolls located around the Farstrider Enclave in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443232,
@@ -4938,7 +4846,7 @@ NS.RegisterNamedMob(249301, {
 -- === END: 249301 ===
 
 -- === ENTRY: 261243 ===
--- generated: 34fd6bcab542
+-- generated: 2025e7f561e0
 NS.RegisterNamedMob(261243, {
     name = "Engorged Scarab (Aqir Invasions)",
     subtitle = "Aqir scarab · Kith'ixi",
@@ -4957,7 +4865,6 @@ NS.RegisterNamedMob(261243, {
 
         With the Void Infestation affix, they'll appear as Void Infested Aqir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1284613,
@@ -4992,7 +4899,7 @@ NS.RegisterNamedMob(261243, {
 -- === END: 261243 ===
 
 -- === ENTRY: 269849 ===
--- generated: 29dacbbaf069
+-- generated: c177f0309722
 NS.RegisterNamedMob(269849, {
     name = "Erratic Anguish Crystal",
     subtitle = "Named Creature",
@@ -5003,7 +4910,6 @@ NS.RegisterNamedMob(269849, {
 
         They spawn only with the Astalor's Anguish affix and patrol the area and damage any players who gets hit by its ability.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1305727,
@@ -5019,7 +4925,7 @@ NS.RegisterNamedMob(269849, {
 -- === END: 269849 ===
 
 -- === ENTRY: 250030 ===
--- generated: 17e8393ed5b8
+-- generated: 7bb892c27eaa
 NS.RegisterNamedMob(250030, {
     name = "Ghostfeather Dragonhawk",
     subtitle = "Dragonhawk",
@@ -5034,7 +4940,6 @@ NS.RegisterNamedMob(250030, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostfeather Dragonhawks are dragonhawks located in southern Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1265539,
@@ -5048,7 +4953,7 @@ NS.RegisterNamedMob(250030, {
 -- === END: 250030 ===
 
 -- === ENTRY: 254610 ===
--- generated: 3c2c242f9943
+-- generated: dcabca6ee630
 NS.RegisterNamedMob(254610, {
     name = "Ghostfeather Alpha",
     subtitle = "Dragonhawk",
@@ -5063,7 +4968,6 @@ NS.RegisterNamedMob(254610, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostfeather Alphas are dragonhawks located near Thalassian Range and in central Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1265539,
@@ -5103,7 +5007,7 @@ NS.RegisterNamedMob(240010, {
 -- === END: 240010 ===
 
 -- === ENTRY: 256836 ===
--- generated: 00b199b5c9ab
+-- generated: 2211bc3d2bfe
 NS.RegisterNamedMob(256836, {
     name = "Glistening Hawkstrider",
     subtitle = "Hawkstrider",
@@ -5118,7 +5022,6 @@ NS.RegisterNamedMob(256836, {
         { "Status", "Killable" },
     },
     summary = [=[Glistening Hawkstriders are hawkstriders located on Sunstrider Isle in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251461,
@@ -5132,7 +5035,7 @@ NS.RegisterNamedMob(256836, {
 -- === END: 256836 ===
 
 -- === ENTRY: 246633 ===
--- generated: 8ed316ccbbb2
+-- generated: 8fcd5960989b
 NS.RegisterNamedMob(246633, {
     name = "Harried Hawkstrider",
     subtitle = "Hawkstrider",
@@ -5146,7 +5049,6 @@ NS.RegisterNamedMob(246633, {
         { "Status", "Killable" },
     },
     summary = [=[Harried Hawkstrider is a hawkstrider located in Tranquil Repose in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251461,
@@ -5167,7 +5069,7 @@ NS.RegisterNamedMob(246633, {
 -- === END: 246633 ===
 
 -- === ENTRY: 245900 ===
--- generated: aa2e356903af
+-- generated: cc8b4cd7bc23
 NS.RegisterNamedMob(245900, {
     name = "Giant Bat",
     subtitle = "Bat",
@@ -5182,7 +5084,6 @@ NS.RegisterNamedMob(245900, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Bats are bats located in the woods near the Ruins of Deatholme in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251526,
@@ -5201,7 +5102,7 @@ NS.RegisterNamedMob(245900, {
 -- === END: 245900 ===
 
 -- === ENTRY: 250047 ===
--- generated: 126518f10ebe
+-- generated: 5b1c57f178bb
 NS.RegisterNamedMob(250047, {
     name = "Ghostwing Bat",
     subtitle = "Bat",
@@ -5215,7 +5116,6 @@ NS.RegisterNamedMob(250047, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostwing Bats are bats located in the woods near Windrunner Village in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251526,
@@ -5229,7 +5129,7 @@ NS.RegisterNamedMob(250047, {
 -- === END: 250047 ===
 
 -- === ENTRY: 250048 ===
--- generated: 629a8fa0aa3c
+-- generated: 77f0b5e51a4b
 NS.RegisterNamedMob(250048, {
     name = "Ghostwing Screecher",
     subtitle = "Bat",
@@ -5243,7 +5143,6 @@ NS.RegisterNamedMob(250048, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostwing Screechers are bats located in the woods near Windrunner Village in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251526,
@@ -5262,7 +5161,7 @@ NS.RegisterNamedMob(250048, {
 -- === END: 250048 ===
 
 -- === ENTRY: 254363 ===
--- generated: 59263e34722a
+-- generated: 2f670328f334
 NS.RegisterNamedMob(254363, {
     name = "Ghostclaw Lynx (Eversong Woods)",
     subtitle = "Lynx",
@@ -5277,7 +5176,6 @@ NS.RegisterNamedMob(254363, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostclaw Lynxes are lynxes located in southern Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266343,
@@ -5291,7 +5189,7 @@ NS.RegisterNamedMob(254363, {
 -- === END: 254363 ===
 
 -- === ENTRY: 250038 ===
--- generated: 533e8b5e9f9d
+-- generated: bd6711dde70b
 NS.RegisterNamedMob(250038, {
     name = "Ghostclaw Elder",
     subtitle = "Lynx",
@@ -5306,7 +5204,6 @@ NS.RegisterNamedMob(250038, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostclaw Elders are lynxes located in southern Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266343,
@@ -5327,7 +5224,7 @@ NS.RegisterNamedMob(250038, {
 -- === END: 250038 ===
 
 -- === ENTRY: 254732 ===
--- generated: d78d736444c3
+-- generated: ce142216f718
 NS.RegisterNamedMob(254732, {
     name = "Giant Duskwing",
     subtitle = "Bat",
@@ -5342,7 +5239,6 @@ NS.RegisterNamedMob(254732, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Duskwings are bats located in southern Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251526,
@@ -5393,7 +5289,7 @@ NS.RegisterNamedMob(245688, {
 -- === END: 245688 ===
 
 -- === ENTRY: 250025 ===
--- generated: 4e6269f3d740
+-- generated: 3ae24cdf3386
 NS.RegisterNamedMob(250025, {
     name = "Gorged Lightscale",
     subtitle = "Mana wyrm",
@@ -5407,7 +5303,6 @@ NS.RegisterNamedMob(250025, {
         { "Status", "Killable" },
     },
     summary = [=[Gorged Lightscales are mana wyrms located in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251616,
@@ -5426,7 +5321,7 @@ NS.RegisterNamedMob(250025, {
 -- === END: 250025 ===
 
 -- === ENTRY: 256851 ===
--- generated: 5e138db4dffa
+-- generated: af76739aa77e
 NS.RegisterNamedMob(256851, {
     name = "Golden Hopper",
     subtitle = "Frog",
@@ -5440,7 +5335,6 @@ NS.RegisterNamedMob(256851, {
         { "Status", "Killable" },
     },
     summary = [=[Golden Hoppers are frogs that can be found near water throughout Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1265527,
@@ -5618,7 +5512,7 @@ NS.RegisterNamedMob("nexus_edge_hadim", {
 -- === END: nexus_edge_hadim ===
 
 -- === ENTRY: tytalor_goldenblade ===
--- generated: 34489aa2072a
+-- generated: 60b6e3dea86e
 NS.RegisterNamedMob("tytalor_goldenblade", {
     name = "Tytalor Goldenblade",
     subtitle = "Blood elf · Quel'Thalas",
@@ -5633,7 +5527,6 @@ NS.RegisterNamedMob("tytalor_goldenblade", {
         { "Status", "Alive" },
     },
     summary = [=[Tytalor Goldenblade is a blood elf located on Sunstrider Isle in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252410,
@@ -5672,7 +5565,7 @@ NS.RegisterNamedMob("tytalor_goldenblade", {
 -- === END: tytalor_goldenblade ===
 
 -- === ENTRY: 246145 ===
--- generated: 840eda874482
+-- generated: 011064db4c8b
 NS.RegisterNamedMob(246145, {
     name = "Commander Gravok",
     subtitle = "Ogre · Twilight's Blade",
@@ -5689,7 +5582,6 @@ NS.RegisterNamedMob(246145, {
     summary = [=[
         Commander Gravok is an ogre located in Eversong Woods. He spawns while defending the Sanctum of the Moon runestone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1275961,
@@ -5717,7 +5609,7 @@ NS.RegisterNamedMob(246145, {
 -- === END: 246145 ===
 
 -- === ENTRY: 16213 ===
--- generated: 790886dea676
+-- generated: a1c832cb03ac
 NS.RegisterNamedMob(16213, {
     name = "Ranger Lethvalin",
     subtitle = "Blood elf · Twilight's Blade",
@@ -5743,7 +5635,6 @@ NS.RegisterNamedMob(16213, {
 
         He eventually joined the Twilight's Blade cult and assisted in the Battle for Tranquillien from within. He was soon killed by adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1253647,
@@ -5812,7 +5703,7 @@ NS.RegisterNamedMob(232058, {
 -- === END: 232058 ===
 
 -- === ENTRY: 237478 ===
--- generated: ad6be5a923e7
+-- generated: f50510a688bb
 NS.RegisterNamedMob(237478, {
     name = "Lash'ra Thornguard",
     subtitle = "Rutaani",
@@ -5826,7 +5717,6 @@ NS.RegisterNamedMob(237478, {
         { "Status", "Killable" },
     },
     summary = [=[Lash'ra Thornguards are rutaani located in Lightbloom Lash'Ra in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1246849,
@@ -5845,7 +5735,7 @@ NS.RegisterNamedMob(237478, {
 -- === END: 237478 ===
 
 -- === ENTRY: 237479 ===
--- generated: 4d734c9a3492
+-- generated: 6d79401568d1
 NS.RegisterNamedMob(237479, {
     name = "Lash'ra Mistcaller",
     subtitle = "Rutaani",
@@ -5859,7 +5749,6 @@ NS.RegisterNamedMob(237479, {
         { "Status", "Killable" },
     },
     summary = [=[Lash'ra Mistcallers are rutaani located in Lightbloom Lash'Ra in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1246910,
@@ -5982,7 +5871,7 @@ NS.RegisterNamedMob(239866, {
 -- === END: 239866 ===
 
 -- === ENTRY: lightfrenzied_lasher ===
--- generated: 289e774bac67
+-- generated: f3a34ed13ff4
 NS.RegisterNamedMob("lightfrenzied_lasher", {
     name = "Lightfrenzied Lasher",
     subtitle = "Lasher",
@@ -5998,7 +5887,6 @@ NS.RegisterNamedMob("lightfrenzied_lasher", {
     summary = [=[
         Lightfrenzied Lashers are lashers that can be found in Suncrown Village and Tor'Watha in Eversong Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1242766,
@@ -6022,7 +5910,7 @@ NS.RegisterNamedMob("lightfrenzied_lasher", {
 -- === END: lightfrenzied_lasher ===
 
 -- === ENTRY: 236552 ===
--- generated: 67188b995d78
+-- generated: dee0bd09840f
 NS.RegisterNamedMob(236552, {
     name = "Lightbloat Trampler",
     subtitle = "Mandragora",
@@ -6037,7 +5925,6 @@ NS.RegisterNamedMob(236552, {
         { "Status", "Killable" },
     },
     summary = [=[Lightbloat Tramplers are mandragoras located in Suncrown Village in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1242664,
@@ -6395,7 +6282,7 @@ NS.RegisterNamedMob(240003, {
 -- === END: 240003 ===
 
 -- === ENTRY: 250028 ===
--- generated: ff71b32546ac
+-- generated: 9e6deb7bb09b
 NS.RegisterNamedMob(250028, {
     name = "Mana Thirster",
     subtitle = "Mana wyrm",
@@ -6410,7 +6297,6 @@ NS.RegisterNamedMob(250028, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Thirsters are mana wyrms located near Silverglade Refuge in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251594,
@@ -6424,7 +6310,7 @@ NS.RegisterNamedMob(250028, {
 -- === END: 250028 ===
 
 -- === ENTRY: 250754 ===
--- generated: 6cfa9621c5ca
+-- generated: 5cf7caa4ca51
 NS.RegisterNamedMob(250754, {
     name = "Lady Liminus",
     subtitle = "Banshee",
@@ -6438,7 +6324,6 @@ NS.RegisterNamedMob(250754, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Liminus is a banshee located in Windrunner Spire in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 284171,
@@ -6511,7 +6396,7 @@ NS.RegisterNamedMob(255329, {
 -- === END: 255329 ===
 
 -- === ENTRY: 250050 ===
--- generated: 23830ecd35fe
+-- generated: 6167f649a535
 NS.RegisterNamedMob(250050, {
     name = "Living Springwood",
     subtitle = "Treant",
@@ -6526,7 +6411,6 @@ NS.RegisterNamedMob(250050, {
         { "Status", "Killable" },
     },
     summary = [=[Living Springwoods are treants located throughout Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251574,
@@ -6656,7 +6540,7 @@ NS.RegisterNamedMob(237496, {
 -- === END: 237496 ===
 
 -- === ENTRY: 244762 ===
--- generated: f142808db25d
+-- generated: 7250ea4ffbbe
 NS.RegisterNamedMob(244762, {
     name = "Lu'ashal",
     subtitle = "Dragonhawk",
@@ -6670,7 +6554,6 @@ NS.RegisterNamedMob(244762, {
         { "Status", "Killable" },
     },
     summary = [=[Lu'ashal is a world boss in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258427,
@@ -6784,7 +6667,7 @@ NS.RegisterNamedMob(247558, {
 -- === END: 247558 ===
 
 -- === ENTRY: 250024 ===
--- generated: d5cd2906dafb
+-- generated: 6a11ad7701da
 NS.RegisterNamedMob(250024, {
     name = "Lightscale Nibbler",
     subtitle = "Mana wyrm",
@@ -6798,7 +6681,6 @@ NS.RegisterNamedMob(250024, {
         { "Status", "Killable" },
     },
     summary = [=[Lightscale Nibblers are mana wyrms located throughout Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251613,
@@ -6812,7 +6694,7 @@ NS.RegisterNamedMob(250024, {
 -- === END: 250024 ===
 
 -- === ENTRY: 244533 ===
--- generated: 44a7537c0bce
+-- generated: 19bc105ff958
 NS.RegisterNamedMob(244533, {
     name = "Lucent Hookbeak",
     subtitle = "Petalwing",
@@ -6827,7 +6709,6 @@ NS.RegisterNamedMob(244533, {
         { "Status", "Killable" },
     },
     summary = [=[Lucent Hookbeaks are petalwings located in Suncrown Village in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1243131,
@@ -6993,7 +6874,7 @@ NS.RegisterNamedMob("thorn_witch_liset", {
 -- === END: thorn_witch_liset ===
 
 -- === ENTRY: 251019 ===
--- generated: 8911e5efe999
+-- generated: e32f6135f67b
 NS.RegisterNamedMob(251019, {
     name = "Malevolus",
     subtitle = "Voidlord",
@@ -7007,7 +6888,6 @@ NS.RegisterNamedMob(251019, {
         { "Status", "Killable" },
     },
     summary = [=[Malevolus is a voidlord located at the Tranquil Repose in Eversong Woods during Void Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252095,
@@ -7032,7 +6912,7 @@ NS.RegisterNamedMob(251019, {
 -- === END: 251019 ===
 
 -- === ENTRY: 246100 ===
--- generated: 549c6e438093
+-- generated: 4fe5cbe273e9
 NS.RegisterNamedMob(246100, {
     name = "Overseer Mognak",
     subtitle = "Ogre · Twilight's Blade",
@@ -7047,7 +6927,6 @@ NS.RegisterNamedMob(246100, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Mognak is an ogre located in the Ruins of Deatholme in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257504,
@@ -7083,7 +6962,7 @@ NS.RegisterNamedMob(246100, {
 -- === END: 246100 ===
 
 -- === ENTRY: 49950 ===
--- generated: 5084545dc298
+-- generated: 4cbafd449295
 NS.RegisterNamedMob(49950, {
     name = "Matron Narsilla",
     subtitle = "Blood elf · Twilight's Blade",
@@ -7103,7 +6982,6 @@ NS.RegisterNamedMob(49950, {
 
         She eventually joined the Twilight's Blade cult and fought in the Battle for Tranquillien. She was one of three prominent townsfolk who turned traitor, only to be taken out by adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48168,
@@ -7138,7 +7016,7 @@ NS.RegisterNamedMob(49950, {
 -- === END: 49950 ===
 
 -- === ENTRY: 240300 ===
--- generated: eba9cfe6ad6a
+-- generated: 964cd8000e22
 NS.RegisterNamedMob(240300, {
     name = "Purged of Dalaran",
     subtitle = "High elf",
@@ -7152,7 +7030,6 @@ NS.RegisterNamedMob(240300, {
         { "Status", "Killable" },
     },
     summary = [=[Purged of Dalaran are high elf ghosts located in Silverglade Refuge in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1269977,
@@ -7243,7 +7120,7 @@ NS.RegisterNamedMob(237505, {
 -- === END: 237505 ===
 
 -- === ENTRY: 261072 ===
--- generated: 4bb4e2fd3502
+-- generated: 41a29d7e3f41
 NS.RegisterNamedMob(261072, {
     name = "Imperator Pertinax",
     subtitle = "Domanaar",
@@ -7259,7 +7136,6 @@ NS.RegisterNamedMob(261072, {
     summary = [=[
         Imperator Pertinax is a world boss domanaar found on Val. He is the one leading the Void Assaults in Eversong Woods and Zul'Aman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1291048,
@@ -7428,7 +7304,7 @@ NS.RegisterNamedMob("senior_tinker_ozwold", {
 -- === END: senior_tinker_ozwold ===
 
 -- === ENTRY: 247552 ===
--- generated: 7b7754254ae3
+-- generated: ab59b1b4d739
 NS.RegisterNamedMob(247552, {
     name = "Princess Naz'jena",
     subtitle = "Naga centaur · Daggerspine",
@@ -7443,7 +7319,6 @@ NS.RegisterNamedMob(247552, {
         { "Status", "Killable" },
     },
     summary = [=[Princess Naz'jena is a naga centaur located in Daggerspine Point in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258605,
@@ -7461,7 +7336,7 @@ NS.RegisterNamedMob(247552, {
 -- === END: 247552 ===
 
 -- === ENTRY: 257345 ===
--- generated: c0ea1ec608ec
+-- generated: d94773c69051
 NS.RegisterNamedMob(257345, {
     name = "Summoner Nyr'eza",
     subtitle = "Naga",
@@ -7477,7 +7352,6 @@ NS.RegisterNamedMob(257345, {
     summary = [=[
         Summoner Nyr'eza is a naga located in Daggerspine Landing in Eversong Woods when the Arcane Construct Warfare Void Strike is active. She and Summoner Salaazi are performing a ritual to summon an Arcane Tempest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1286766,
@@ -7514,7 +7388,7 @@ NS.RegisterNamedMob(257345, {
 -- === END: 257345 ===
 
 -- === ENTRY: 245897 ===
--- generated: d782c21ec1d3
+-- generated: 39d676e735b7
 NS.RegisterNamedMob(245897, {
     name = "Nether ray (Eversong Woods)",
     subtitle = "Nether ray",
@@ -7528,7 +7402,6 @@ NS.RegisterNamedMob(245897, {
         { "Status", "Killable" },
     },
     summary = [=[Nether rays are located in the Ruins of Deatholme in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1243931,
@@ -7722,7 +7595,7 @@ NS.RegisterNamedMob("neydra_the_starving", {
 -- === END: neydra_the_starving ===
 
 -- === ENTRY: 249358 ===
--- generated: 8ba8a4040193
+-- generated: a7e6a8677de0
 NS.RegisterNamedMob(249358, {
     name = "Poisonous Passhopper",
     subtitle = "Frog",
@@ -7736,7 +7609,6 @@ NS.RegisterNamedMob(249358, {
         { "Status", "Killable" },
     },
     summary = [=[Poisonous Passhoppers are frogs located in Zeb'Nowa and the Amani Pass in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1265527,
@@ -7796,7 +7668,7 @@ NS.RegisterNamedMob("preystalker_ambusher", {
 -- === END: preystalker_ambusher ===
 
 -- === ENTRY: 260357 ===
--- generated: 7f1c83d622b4
+-- generated: e675bac3f788
 NS.RegisterNamedMob(260357, {
     name = "Nexus-Seer Nhir'sal",
     subtitle = "Void ethereal · Hal'hadar",
@@ -7813,7 +7685,6 @@ NS.RegisterNamedMob(260357, {
     summary = [=[
         Nexus-Seer Nhir'sal is a void ethereal located at Windrunner Spire in Eversong Woods during Void Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231540,
@@ -7860,7 +7731,7 @@ NS.RegisterNamedMob(260357, {
 -- === END: 260357 ===
 
 -- === ENTRY: 263573 ===
--- generated: d9f5f6c44842
+-- generated: 0c495e071943
 NS.RegisterNamedMob(263573, {
     name = "Hivekeeper Quelthax",
     subtitle = "Aqir dominator · Kith'ixi",
@@ -7877,7 +7748,6 @@ NS.RegisterNamedMob(263573, {
     summary = [=[
         Hivekeeper Quelthax is an aqir dominator who is one of the three bosses part of the Aqir Invasions event. Quelthax or one of the others will spawn at one of three spawn locations in the active Aqir Invasions zone, Eversong Woods or Zul'Aman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1309352,
@@ -7962,7 +7832,7 @@ NS.RegisterNamedMob(254526, {
 -- === END: 254526 ===
 
 -- === ENTRY: 250037 ===
--- generated: 62bb94895a5a
+-- generated: 93e6403b2e04
 NS.RegisterNamedMob(250037, {
     name = "Springclaw Elder",
     subtitle = "Lynx",
@@ -7976,7 +7846,6 @@ NS.RegisterNamedMob(250037, {
         { "Status", "Killable" },
     },
     summary = [=[Springclaw Elders are lynxes located on Sunstrider Isle in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266313,
@@ -8095,7 +7964,7 @@ NS.RegisterNamedMob(244505, {
 -- === END: 244505 ===
 
 -- === ENTRY: 257346 ===
--- generated: 70038677181f
+-- generated: 7ff4b5fa759f
 NS.RegisterNamedMob(257346, {
     name = "Summoner Salaazi",
     subtitle = "Naga",
@@ -8111,7 +7980,6 @@ NS.RegisterNamedMob(257346, {
     summary = [=[
         Summoner Salaazi is a naga located in Daggerspine Landing in Eversong Woods when the Arcane Construct Warfare Void Strike is active. She and Summoner Nyr'eza are performing a ritual to summon an Arcane Tempest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1286766,
@@ -8148,7 +8016,7 @@ NS.RegisterNamedMob(257346, {
 -- === END: 257346 ===
 
 -- === ENTRY: 254815 ===
--- generated: 4335a86fb757
+-- generated: 9c39f19e22a9
 NS.RegisterNamedMob(254815, {
     name = "Rageclaw Matriarch",
     subtitle = "Bear",
@@ -8163,7 +8031,6 @@ NS.RegisterNamedMob(254815, {
         { "Status", "Killable" },
     },
     summary = [=[Rageclaw Matriarchs are bears located in southern Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444377,
@@ -8182,7 +8049,7 @@ NS.RegisterNamedMob(254815, {
 -- === END: 254815 ===
 
 -- === ENTRY: skittish_springrunner ===
--- generated: 6ce1c7b4c93f
+-- generated: 95e6fff018e2
 NS.RegisterNamedMob("skittish_springrunner", {
     name = "Skittish Springrunner",
     subtitle = "Unicorn",
@@ -8196,7 +8063,6 @@ NS.RegisterNamedMob("skittish_springrunner", {
         { "Status", "Killable" },
     },
     summary = [=[Skittish Springrunners are unicorns located in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251585,
@@ -8250,7 +8116,7 @@ NS.RegisterNamedMob(256231, {
 -- === END: 256231 ===
 
 -- === ENTRY: 236368 ===
--- generated: 36c2f92a311f
+-- generated: 4bb3ea6db757
 NS.RegisterNamedMob(236368, {
     name = "Radiant Ruiner",
     subtitle = "Rutaani",
@@ -8264,7 +8130,6 @@ NS.RegisterNamedMob(236368, {
         { "Status", "Killable" },
     },
     summary = [=[Radiant Ruiners are rutaani located in Tor'Watha in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1246849,
@@ -8323,7 +8188,7 @@ NS.RegisterNamedMob("magister_sunbreaker", {
 -- === END: magister_sunbreaker ===
 
 -- === ENTRY: 248799 ===
--- generated: 07dd10c1f02f
+-- generated: f1a736f6e54e
 NS.RegisterNamedMob(248799, {
     name = "Shadow Elemental",
     subtitle = "Shadow elemental · Twilight's Blade",
@@ -8339,7 +8204,6 @@ NS.RegisterNamedMob(248799, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Elementals are shadow elementals located in the Zeb'tela Ruins in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1254935,
@@ -8353,7 +8217,7 @@ NS.RegisterNamedMob(248799, {
 -- === END: 248799 ===
 
 -- === ENTRY: 241578 ===
--- generated: 876ce265a487
+-- generated: d453e241fcde
 NS.RegisterNamedMob(241578, {
     name = "Sapmaw the Infestor",
     subtitle = "Devilsaptor",
@@ -8369,7 +8233,6 @@ NS.RegisterNamedMob(241578, {
     summary = [=[
         Sapmaw the Infestor is a devilsaptor located in the Tranquil Repose in Eversong Woods. He spawns while defending the runestone just west of Lightbloom Ath'Ran.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1242159,
@@ -8397,7 +8260,7 @@ NS.RegisterNamedMob(241578, {
 -- === END: 241578 ===
 
 -- === ENTRY: 260782 ===
--- generated: 149f9c493ccf
+-- generated: 4eba3986eecf
 NS.RegisterNamedMob(260782, {
     name = "Septimus",
     subtitle = "Domanaar",
@@ -8413,7 +8276,6 @@ NS.RegisterNamedMob(260782, {
     summary = [=[
         Septimus is a domanaar located at Farstrider Enclave in Eversong Woods. He spawns during Void Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252824,
@@ -8518,7 +8380,7 @@ NS.RegisterNamedMob(253923, {
 -- === END: 253923 ===
 
 -- === ENTRY: 250876 ===
--- generated: 321d216d5b8c
+-- generated: e1341f1f1395
 NS.RegisterNamedMob(250876, {
     name = "Terrinor",
     subtitle = "Bat",
@@ -8532,7 +8394,6 @@ NS.RegisterNamedMob(250876, {
         { "Status", "Killable" },
     },
     summary = [=[Terrinor is a bat located in Thalassian Range in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251526,
@@ -8650,7 +8511,7 @@ NS.RegisterNamedMob(242475, {
 -- === END: 242475 ===
 
 -- === ENTRY: 239549 ===
--- generated: 546b02893424
+-- generated: 20de27a17a1f
 NS.RegisterNamedMob(239549, {
     name = "Tideborne Freight Runner",
     subtitle = "Blood elf · Tideborne",
@@ -8668,7 +8529,6 @@ NS.RegisterNamedMob(239549, {
     summary = [=[
         Tideborne Freight Runners are blood elves located in Sunsail Anchorage in Eversong Woods. After being defeated, they become unattackable and run away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443111,
@@ -8746,7 +8606,7 @@ NS.RegisterNamedMob(239547, {
 -- === END: 239547 ===
 
 -- === ENTRY: 241592 ===
--- generated: ad56a85c4c19
+-- generated: 37051f0e4b91
 NS.RegisterNamedMob(241592, {
     name = "Tideborne Courier",
     subtitle = "Naga · Tideborne",
@@ -8761,7 +8621,6 @@ NS.RegisterNamedMob(241592, {
         { "Status", "Killable" },
     },
     summary = [=[Tideborne Couriers are naga located in the water in Sunsail Anchorage in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398780,
@@ -8808,7 +8667,7 @@ NS.RegisterNamedMob(244731, {
 -- === END: 244731 ===
 
 -- === ENTRY: 238089 ===
--- generated: b98f284cee20
+-- generated: 6dda5cbba109
 NS.RegisterNamedMob(238089, {
     name = "Territorial Dragonhawk (Eversong Woods)",
     subtitle = "Dragonhawk",
@@ -8822,7 +8681,6 @@ NS.RegisterNamedMob(238089, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Dragonhawks are dragonhawks located at the Sanctum of the Sun in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1265539,
@@ -9076,7 +8934,7 @@ NS.RegisterNamedMob("the_wing_of_akilzon", {
 -- === END: the_wing_of_akilzon ===
 
 -- === ENTRY: 252361 ===
--- generated: bbe7fad22aa0
+-- generated: 693f56488992
 NS.RegisterNamedMob(252361, {
     name = "Tarina the Tempest",
     subtitle = "Naga",
@@ -9092,7 +8950,6 @@ NS.RegisterNamedMob(252361, {
     summary = [=[
         Tarina the Tempest is a naga located at the Sunset Strand in Eversong Woods. She spawns during Void Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1249681,
@@ -9126,7 +8983,7 @@ NS.RegisterNamedMob(252361, {
 -- === END: 252361 ===
 
 -- === ENTRY: 255493 ===
--- generated: dfb4d4434a76
+-- generated: 1ea3a4c48c75
 NS.RegisterNamedMob(255493, {
     name = "Vizier Tel'nith",
     subtitle = "Void ethereal · Hal'hadar",
@@ -9143,7 +9000,6 @@ NS.RegisterNamedMob(255493, {
     summary = [=[
         Vizier Tel'nith is a void ethereal located at Zeb'Nowa in Eversong Woods. She spawns during Void Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221555,
@@ -9308,7 +9164,7 @@ NS.RegisterNamedMob(16289, {
 -- === END: 16289 ===
 
 -- === ENTRY: 49955 ===
--- generated: 7d086f1133f9
+-- generated: 6a0b980743c2
 NS.RegisterNamedMob(49955, {
     name = "Leonic Truehair",
     subtitle = "Blood elf · Twilight's Blade",
@@ -9328,7 +9184,6 @@ NS.RegisterNamedMob(49955, {
 
         Nearly twenty years later, Guard Captain Leonic is now the captain of Tranquillien's guard. He's secretly a member of the Twilight's Blade cult. When they overran the town from within, he took part in the Battle for Tranquillien until he was struck down by adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1253316,
@@ -9358,7 +9213,7 @@ NS.RegisterNamedMob(49955, {
 -- === END: 49955 ===
 
 -- === ENTRY: 252201 ===
--- generated: cb03e2ded941
+-- generated: 2c7fac903ff3
 NS.RegisterNamedMob(252201, {
     name = "Tideskipper (Quel'Thalas)",
     subtitle = "Dolphin",
@@ -9373,7 +9228,6 @@ NS.RegisterNamedMob(252201, {
         { "Status", "Killable" },
     },
     summary = [=[Tideskippers are dolphins located on the coasts of Eversong Woods and the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Echolocation",
@@ -9386,7 +9240,7 @@ NS.RegisterNamedMob(252201, {
 -- === END: 252201 ===
 
 -- === ENTRY: 250061 ===
--- generated: d725e4452d79
+-- generated: 1666fab2d2d2
 NS.RegisterNamedMob(250061, {
     name = "Tideshell Crab",
     subtitle = "Hermit crab",
@@ -9401,7 +9255,6 @@ NS.RegisterNamedMob(250061, {
         { "Status", "Killable" },
     },
     summary = [=[Tideshell Crabs are hermit crabs located on the coasts of Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -9462,7 +9315,7 @@ NS.RegisterNamedMob(242970, {
 -- === END: 242970 ===
 
 -- === ENTRY: 239521 ===
--- generated: 2b3973048a34
+-- generated: b18734c6ff5a
 NS.RegisterNamedMob(239521, {
     name = "Tideborne Freighter",
     subtitle = "Naga · Tideborne",
@@ -9478,7 +9331,6 @@ NS.RegisterNamedMob(239521, {
         { "Status", "Killable" },
     },
     summary = [=[Tideborne Freighters are naga located in Sunset Strand in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398780,
@@ -9514,7 +9366,7 @@ NS.RegisterNamedMob(239521, {
 -- === END: 239521 ===
 
 -- === ENTRY: 239519 ===
--- generated: 9d860cfefe03
+-- generated: aec822651e42
 NS.RegisterNamedMob(239519, {
     name = "Tideborne Smuggler",
     subtitle = "Naga · Tideborne",
@@ -9530,7 +9382,6 @@ NS.RegisterNamedMob(239519, {
         { "Status", "Killable" },
     },
     summary = [=[Tideborne Smugglers are naga located in Sunset Strand in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -9566,7 +9417,7 @@ NS.RegisterNamedMob(239519, {
 -- === END: 239519 ===
 
 -- === ENTRY: 249421 ===
--- generated: 9134ad892a3c
+-- generated: 2c201b315968
 NS.RegisterNamedMob(249421, {
     name = "Venomous Mournbat",
     subtitle = "Bat",
@@ -9580,7 +9431,6 @@ NS.RegisterNamedMob(249421, {
         { "Status", "Killable" },
     },
     summary = [=[Venomous Mournbats are bats located in the woods near Windrunner Village in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251526,
@@ -9603,7 +9453,7 @@ NS.RegisterNamedMob(249421, {
 -- === END: 249421 ===
 
 -- === ENTRY: 242980 ===
--- generated: d766539b12d2
+-- generated: ccdeea50e63c
 NS.RegisterNamedMob(242980, {
     name = "Twilight Death-Dealer",
     subtitle = "Twilight's Blade",
@@ -9618,7 +9468,6 @@ NS.RegisterNamedMob(242980, {
     summary = [=[
         Twilight Death-Dealers are cultists of the Twilight's Blade located in the Ruins of Deatholme in Eversong Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1256547,
@@ -9654,7 +9503,7 @@ NS.RegisterNamedMob(242980, {
 -- === END: 242980 ===
 
 -- === ENTRY: 247504 ===
--- generated: f045eb2b609a
+-- generated: ebb749a588c7
 NS.RegisterNamedMob(247504, {
     name = "Wandering Mauler",
     subtitle = "Bear",
@@ -9668,7 +9517,6 @@ NS.RegisterNamedMob(247504, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Maulers are bears located in the Tranquil Repose in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444377,
@@ -9687,7 +9535,7 @@ NS.RegisterNamedMob(247504, {
 -- === END: 247504 ===
 
 -- === ENTRY: 238516 ===
--- generated: 4b6b7b9fa076
+-- generated: 362a1b651dcb
 NS.RegisterNamedMob(238516, {
     name = "Wandering Leaftender",
     subtitle = "Treant",
@@ -9701,7 +9549,6 @@ NS.RegisterNamedMob(238516, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Leaftenders are treants located at the Sanctum of the Sun in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251574,
@@ -9805,7 +9652,7 @@ NS.RegisterNamedMob("vylenna_the_defector", {
 -- === END: vylenna_the_defector ===
 
 -- === ENTRY: 248801 ===
--- generated: d377d9821f94
+-- generated: 87258ee8a8da
 NS.RegisterNamedMob(248801, {
     name = "Twilight Agent",
     subtitle = "Twilight's Blade",
@@ -9820,7 +9667,6 @@ NS.RegisterNamedMob(248801, {
     summary = [=[
         Twilight Agents are cultists of the Twilight's Blade located in the Zeb'tela Ruins in Eversong Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1283368,
@@ -9863,7 +9709,7 @@ NS.RegisterNamedMob(248801, {
 -- === END: 248801 ===
 
 -- === ENTRY: 248798 ===
--- generated: 4018f1d32549
+-- generated: a3cc3af286d2
 NS.RegisterNamedMob(248798, {
     name = "Twilight Voidcaster",
     subtitle = "Ogre · Twilight's Blade",
@@ -9878,7 +9724,6 @@ NS.RegisterNamedMob(248798, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Voidcasters are ogres located in the Zeb'tela Ruins in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257774,
@@ -9906,7 +9751,7 @@ NS.RegisterNamedMob(248798, {
 -- === END: 248798 ===
 
 -- === ENTRY: 237386 ===
--- generated: 9ddde54feafa
+-- generated: 0b5c0401f8a6
 NS.RegisterNamedMob(237386, {
     name = "Vanatha",
     subtitle = "Forest troll · Amani tribe",
@@ -9922,7 +9767,6 @@ NS.RegisterNamedMob(237386, {
         { "Status", "Killable" },
     },
     summary = [=[Vanatha is a forest troll located at Tor'Watha in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15786,
@@ -9977,7 +9821,7 @@ NS.RegisterNamedMob(270567, {
 -- === END: 270567 ===
 
 -- === ENTRY: 263576 ===
--- generated: 25f6d94f9d16
+-- generated: cfa6068c3e0f
 NS.RegisterNamedMob(263576, {
     name = "Venomlord Vizkath",
     subtitle = "Aqir caster · Kith'ixi",
@@ -9994,7 +9838,6 @@ NS.RegisterNamedMob(263576, {
     summary = [=[
         Venomlord Vizkath is an aqir caster who is one of the three bosses part of the Aqir Invasions event. Vizkath or one of the others will spawn at one of three spawn locations in the active Aqir Invasions zone, Eversong Woods or Zul'Aman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1318180,
@@ -10022,7 +9865,7 @@ NS.RegisterNamedMob(263576, {
 -- === END: 263576 ===
 
 -- === ENTRY: 250841 ===
--- generated: eb1c32832024
+-- generated: 6d7802b18dac
 NS.RegisterNamedMob(250841, {
     name = "Bad Zed",
     subtitle = "Undead · Twilight's Blade",
@@ -10039,7 +9882,6 @@ NS.RegisterNamedMob(250841, {
     summary = [=[
         Bad Zed is an undead located in Thalassian Pass in Eversong Woods. Behind him is a Demonic Gateway. He has two Zedlings alongside him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1259087,
@@ -10131,7 +9973,7 @@ NS.RegisterNamedMob(250780, {
 -- === END: 250780 ===
 
 -- === ENTRY: 250846 ===
--- generated: 0ee63a64e208
+-- generated: e052207ffb54
 NS.RegisterNamedMob(250846, {
     name = "Zedling",
     subtitle = "Named Creature",
@@ -10145,7 +9987,6 @@ NS.RegisterNamedMob(250846, {
     summary = [=[
         Zedlings are two imps found alongside Bad Zed at the Thalassian Pass in Eversong Woods. They are tossing an ogre's severed head back and forth between each other. When they die, Bad Zed will resurrect them with full health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1259087,
@@ -10163,7 +10004,7 @@ NS.RegisterNamedMob(250846, {
 -- === END: 250846 ===
 
 -- === ENTRY: 247505 ===
--- generated: 288b82a9e765
+-- generated: da1427871100
 NS.RegisterNamedMob(247505, {
     name = "Wandering Stalker",
     subtitle = "Lynx",
@@ -10177,7 +10018,6 @@ NS.RegisterNamedMob(247505, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Stalkers are lynxes located in the Tranquil Repose in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266343,
@@ -10191,7 +10031,7 @@ NS.RegisterNamedMob(247505, {
 -- === END: 247505 ===
 
 -- === ENTRY: 252526 ===
--- generated: 4f1e4661e190
+-- generated: 6dedf86df635
 NS.RegisterNamedMob(252526, {
     name = "Yoked Pangolin",
     subtitle = "Pango · Amani tribe",
@@ -10206,7 +10046,6 @@ NS.RegisterNamedMob(252526, {
         { "Status", "Killable" },
     },
     summary = [=[Yoked Pangolins are pangos located in Tor'Watha in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266125,
@@ -10279,7 +10118,7 @@ NS.RegisterNamedMob("zadu_fist_of_nalorakk", {
 -- === END: zadu_fist_of_nalorakk ===
 
 -- === ENTRY: 247630 ===
--- generated: 9ca157ee9714
+-- generated: 36977588b214
 NS.RegisterNamedMob(247630, {
     name = "Watchful Striker",
     subtitle = "Eagle",
@@ -10293,7 +10132,6 @@ NS.RegisterNamedMob(247630, {
         { "Status", "Killable" },
     },
     summary = [=[Watchful Strikers are eagles located at the Farstrider Enclave in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1264402,
@@ -10321,7 +10159,7 @@ NS.RegisterNamedMob(247630, {
 -- === END: 247630 ===
 
 -- === ENTRY: 245942 ===
--- generated: 29798e56374d
+-- generated: 7b7ba72b6a3c
 NS.RegisterNamedMob(245942, {
     name = "Liya Waterbloom",
     subtitle = "Rutaani",
@@ -10335,7 +10173,6 @@ NS.RegisterNamedMob(245942, {
         { "Status", "Killable" },
     },
     summary = [=[Liya Waterbloom is a rutaani located at the Solaarian Sunbath in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1254240,
@@ -10367,7 +10204,7 @@ NS.RegisterNamedMob(245942, {
 -- === END: 245942 ===
 
 -- === ENTRY: 261514 ===
--- generated: 523aee4f019a
+-- generated: 5b44106604c7
 NS.RegisterNamedMob(261514, {
     name = "General Zulkix",
     subtitle = "Aqir goliath · Kith'ixi",
@@ -10384,7 +10221,6 @@ NS.RegisterNamedMob(261514, {
     summary = [=[
         General Zulkix is an aqir goliath who is one of the three bosses part of the Aqir Invasions event. Zulkix or one of the others will spawn at one of three spawn locations in the active Aqir Invasions zone, Eversong Woods or Zul'Aman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1309284,

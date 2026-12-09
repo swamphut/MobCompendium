@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 160841 ===
--- generated: c8f77aba7715
+-- generated: 935e02105098
 NS.RegisterNamedMob(160841, {
     name = "Blubbery Blobule",
     subtitle = "Ooze · Black Empire",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(160841, {
         { "Status", "Killable" },
     },
     summary = [=[Blubbery Blobule is an oozeling located in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314374,
@@ -63,7 +62,7 @@ NS.RegisterNamedMob(160841, {
 -- === END: 160841 ===
 
 -- === ENTRY: 158917 ===
--- generated: 175503875970
+-- generated: 7d708bd98847
 NS.RegisterNamedMob(158917, {
     name = "Crazed Tushui Guardian",
     subtitle = "Black Empire",
@@ -75,7 +74,6 @@ NS.RegisterNamedMob(158917, {
         { "Location", "Vale of Eternal Twilight" },
     },
     summary = [=[Crazed Tushui Guardians are pandaren, humans, and gnomes located in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314083,
@@ -209,7 +207,7 @@ NS.RegisterNamedMob(64029, {
 -- === END: 64029 ===
 
 -- === ENTRY: 159129 ===
--- generated: e4f15a32c07e
+-- generated: b283e01019f6
 NS.RegisterNamedMob(159129, {
     name = "Aysa Cloudsinger (Vale of Eternal Twilight)",
     subtitle = "Pandaren · Black Empire",
@@ -224,7 +222,6 @@ NS.RegisterNamedMob(159129, {
         { "Status", "Killable" },
     },
     summary = [=[Aysa Cloudsinger is an alternate version of Aysa Cloudsinger found in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313704,
@@ -387,7 +384,7 @@ NS.RegisterNamedMob(160755, {
 -- === END: 160755 ===
 
 -- === ENTRY: 64146 ===
--- generated: 8728cc1768a9
+-- generated: d6c68cac152b
 NS.RegisterNamedMob(64146, {
     name = "Collin Gooddreg",
     subtitle = "Dark Iron dwarf",
@@ -406,7 +403,6 @@ NS.RegisterNamedMob(64146, {
 
         A version of Collin appears in the Vale of Eternal Twilight where he appears as K'thir Darkspeaker and can be killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298025,
@@ -420,7 +416,7 @@ NS.RegisterNamedMob(64146, {
 -- === END: 64146 ===
 
 -- === ENTRY: 74021 ===
--- generated: 2bd6c9f2bbe8
+-- generated: 619c32cbdb5a
 NS.RegisterNamedMob(74021, {
     name = "Clarice Chapmann",
     subtitle = "Human",
@@ -439,7 +435,6 @@ NS.RegisterNamedMob(74021, {
 
         A version of Clarice appears in the Vale of Eternal Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171858,
@@ -803,7 +798,7 @@ NS.RegisterNamedMob(154051, {
 -- === END: 154051 ===
 
 -- === ENTRY: 159335 ===
--- generated: d845ee66f142
+-- generated: 1257e805ce5c
 NS.RegisterNamedMob(159335, {
     name = "Crazed Huojin Defender",
     subtitle = "Black Empire",
@@ -818,7 +813,6 @@ NS.RegisterNamedMob(159335, {
     summary = [=[
         Crazed Huojin Defenders are pandaren, orcs, nightborne, and jungle trolls located in the Vale of Eternal Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314083,
@@ -877,7 +871,7 @@ NS.RegisterNamedMob(60166, {
 -- === END: 60166 ===
 
 -- === ENTRY: 160805 ===
--- generated: 5a694b350027
+-- generated: 8a645016a75b
 NS.RegisterNamedMob(160805, {
     name = "Gloopy Globule",
     subtitle = "Ooze · Black Empire",
@@ -894,7 +888,6 @@ NS.RegisterNamedMob(160805, {
     summary = [=[
         Gloopy Globule is an oozeling located in the Vale of Eternal Twilight. It is created when two Absorbant Blobs merge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314374,
@@ -933,7 +926,7 @@ NS.RegisterNamedMob(160805, {
 -- === END: 160805 ===
 
 -- === ENTRY: 154056 ===
--- generated: a81def17acff
+-- generated: d98383b3251d
 NS.RegisterNamedMob(154056, {
     name = "Darksworn Disruptor",
     subtitle = "N'raqi · Black Empire",
@@ -948,7 +941,6 @@ NS.RegisterNamedMob(154056, {
         { "Status", "Killable" },
     },
     summary = [=[Darksworn Disruptors are n'raqi found in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296718,
@@ -1141,7 +1133,7 @@ NS.RegisterNamedMob(64101, {
 -- === END: 64101 ===
 
 -- === ENTRY: 156463 ===
--- generated: b3136f75b0dc
+-- generated: 79e97bb79cd4
 NS.RegisterNamedMob(156463, {
     name = "Shadowsworn Acolyte",
     subtitle = "K'thir · Black Empire",
@@ -1157,7 +1149,6 @@ NS.RegisterNamedMob(156463, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowsworn Acolytes are k'thir located in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298025,
@@ -1190,7 +1181,7 @@ NS.RegisterNamedMob(156463, {
 -- === END: 156463 ===
 
 -- === ENTRY: 64110 ===
--- generated: 976819828a0b
+-- generated: f5fb20aa9c59
 NS.RegisterNamedMob(64110, {
     name = "Marsha Stockton",
     subtitle = "Human",
@@ -1209,7 +1200,6 @@ NS.RegisterNamedMob(64110, {
 
         A K'thir Darkspeaker has disguised itself as her in the Vale of Eternal Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298025,
@@ -1290,7 +1280,7 @@ NS.RegisterNamedMob(64122, {
 -- === END: 64122 ===
 
 -- === ENTRY: 64019 ===
--- generated: 190da59c01e6
+-- generated: bd8ece03a657
 NS.RegisterNamedMob(64019, {
     name = "Brewmaster Linshi",
     subtitle = "Pandaren",
@@ -1309,7 +1299,6 @@ NS.RegisterNamedMob(64019, {
 
         A version of Linshi appears in the Vale of Eternal Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172780,
@@ -1365,7 +1354,7 @@ NS.RegisterNamedMob(64019, {
 -- === END: 64019 ===
 
 -- === ENTRY: 156451 ===
--- generated: 580f6d05ad89
+-- generated: 4dc1803ed676
 NS.RegisterNamedMob(156451, {
     name = "Darkspeaker Thul'grsh",
     subtitle = "K'thir · Black Empire",
@@ -1380,7 +1369,6 @@ NS.RegisterNamedMob(156451, {
         { "Status", "Killable" },
     },
     summary = [=[Darkspeaker Thul'grsh is a k'thir located in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314077,
@@ -1563,7 +1551,7 @@ NS.RegisterNamedMob(64099, {
 -- === END: 64099 ===
 
 -- === ENTRY: 159103 ===
--- generated: 5078057ac3ef
+-- generated: 1d57e8b39f94
 NS.RegisterNamedMob(159103, {
     name = "Manipulator Shrog'lth",
     subtitle = "N'raqi · Black Empire",
@@ -1578,7 +1566,6 @@ NS.RegisterNamedMob(159103, {
         { "Status", "Killable" },
     },
     summary = [=[Manipulator Shrog'lth is a n'raqi located in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314115,
@@ -1654,7 +1641,7 @@ NS.RegisterNamedMob(64174, {
 -- === END: 64174 ===
 
 -- === ENTRY: 160127 ===
--- generated: 381c3e041492
+-- generated: 22bf8a3da619
 NS.RegisterNamedMob(160127, {
     name = "Darkspeaker Shath'gul",
     subtitle = "K'thir · Black Empire",
@@ -1669,7 +1656,6 @@ NS.RegisterNamedMob(160127, {
         { "Status", "Killable" },
     },
     summary = [=[Darkspeaker Shath'gul is a k'thir located in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308366,
@@ -1703,7 +1689,7 @@ NS.RegisterNamedMob(160127, {
 -- === END: 160127 ===
 
 -- === ENTRY: 73674 ===
--- generated: 139c17fd2443
+-- generated: c54eb1e69551
 NS.RegisterNamedMob(73674, {
     name = "Blizzix Sparkshiv",
     subtitle = "Goblin",
@@ -1722,7 +1708,6 @@ NS.RegisterNamedMob(73674, {
 
         A version of Blizzix appears in the Vale of Eternal Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172028,
@@ -1822,7 +1807,7 @@ NS.RegisterNamedMob(156452, {
 -- === END: 156452 ===
 
 -- === ENTRY: 74022 ===
--- generated: 736d71d99c29
+-- generated: 5294fc389eeb
 NS.RegisterNamedMob(74022, {
     name = "Thelett Shaleheart",
     subtitle = "Earthen",
@@ -1841,7 +1826,6 @@ NS.RegisterNamedMob(74022, {
 
         An alternate version of Thelett appeared in the Vale of Eternal Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172750,
@@ -1863,7 +1847,7 @@ NS.RegisterNamedMob(74022, {
 -- === END: 74022 ===
 
 -- === ENTRY: 160676 ===
--- generated: f0bb5d58d0fd
+-- generated: af9191e9531f
 NS.RegisterNamedMob(160676, {
     name = "Terror Tendril (Vale of Eternal Twilight)",
     subtitle = "Tentacle · Black Empire",
@@ -1878,7 +1862,6 @@ NS.RegisterNamedMob(160676, {
         { "Status", "Killable" },
     },
     summary = [=[Terror Tendrils are tentacles found in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313363,
@@ -1901,7 +1884,7 @@ NS.RegisterNamedMob(160676, {
 -- === END: 160676 ===
 
 -- === ENTRY: 161407 ===
--- generated: 649c4c5ff948
+-- generated: 8b03c861f071
 NS.RegisterNamedMob(161407, {
     name = "Unstable Glob",
     subtitle = "Ooze · Black Empire",
@@ -1916,7 +1899,6 @@ NS.RegisterNamedMob(161407, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Globs are corrupted oozes found in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314386,
@@ -1932,7 +1914,7 @@ NS.RegisterNamedMob(161407, {
 -- === END: 161407 ===
 
 -- === ENTRY: 159318 ===
--- generated: eb20eeb9d637
+-- generated: 8c269111ad3b
 NS.RegisterNamedMob(159318, {
     name = "Shadow-Walker Yash'gth",
     subtitle = "N'raqi · Black Empire",
@@ -1947,7 +1929,6 @@ NS.RegisterNamedMob(159318, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow-Walker Yash'gth is a n'raqi located in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296718,
@@ -2167,7 +2148,7 @@ NS.RegisterNamedMob(64484, {
 -- === END: 64484 ===
 
 -- === ENTRY: 160126 ===
--- generated: 3cb59e2cc133
+-- generated: cae3f2137efd
 NS.RegisterNamedMob(160126, {
     name = "Manipulator Yggshoth",
     subtitle = "N'raqi · Black Empire",
@@ -2182,7 +2163,6 @@ NS.RegisterNamedMob(160126, {
         { "Status", "Killable" },
     },
     summary = [=[Manipulator Yggshoth is a n'raqi located in the Vale of Eternal Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309023,

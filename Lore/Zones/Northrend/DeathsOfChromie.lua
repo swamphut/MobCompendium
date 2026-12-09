@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 44449 ===
--- generated: def3373ad0a6
+-- generated: f72a76993cc7
 NS.RegisterNamedMob(44449, {
     name = "Deathguard War-Captain",
     subtitle = "Forsaken · Undercity, Deathguard, Chromie's destroyers",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(44449, {
         { "Status", "Killable" },
     },
     summary = [=[Deathguard War-Captains are Forsaken located in Andorhal in Western Plaguelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rallying Cry",
@@ -81,7 +80,7 @@ NS.RegisterNamedMob(122528, {
 -- === END: 122528 ===
 
 -- === ENTRY: 124072 ===
--- generated: 898f44f2399e
+-- generated: 2be450d8883c
 NS.RegisterNamedMob(124072, {
     name = "Alliance Force-Commander",
     subtitle = "Human · Stormwind, Chromie's destroyers",
@@ -96,7 +95,6 @@ NS.RegisterNamedMob(124072, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Force-Commander is a human located at Andorhal in The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85527,
@@ -165,7 +163,7 @@ NS.RegisterNamedMob(124284, {
 -- === END: 124284 ===
 
 -- === ENTRY: 124096 ===
--- generated: ba4f830ed9d5
+-- generated: 3f09b706d47d
 NS.RegisterNamedMob(124096, {
     name = "Briggs (worgen)",
     subtitle = "Worgen · Chromie's destroyers",
@@ -180,7 +178,6 @@ NS.RegisterNamedMob(124096, {
         { "Status", "Killable" },
     },
     summary = [=[Briggs is a worgen located at Andorhal in The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247183,
@@ -207,7 +204,7 @@ NS.RegisterNamedMob(124096, {
 -- === END: 124096 ===
 
 -- === ENTRY: 124071 ===
--- generated: 9179377f2243
+-- generated: f6b9579a8beb
 NS.RegisterNamedMob(124071, {
     name = "Alliance Defender",
     subtitle = "Human",
@@ -221,7 +218,6 @@ NS.RegisterNamedMob(124071, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Defenders are humans located in Andorhal during The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lordaeron's Call",
@@ -288,7 +284,7 @@ NS.RegisterNamedMob(123023, {
 -- === END: 123023 ===
 
 -- === ENTRY: 124073 ===
--- generated: d4b6c72b5b43
+-- generated: 1bb511a9524c
 NS.RegisterNamedMob(124073, {
     name = "Deathguard (Deaths of Chromie)",
     subtitle = "Forsaken · Deathguard, Forsaken kingdom",
@@ -303,7 +299,6 @@ NS.RegisterNamedMob(124073, {
         { "Status", "Killable" },
     },
     summary = [=[Deathguards are Forsaken located in Andorhal during The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Might of the Forsaken",
@@ -334,7 +329,7 @@ NS.RegisterNamedMob(124692, {
 -- === END: 124692 ===
 
 -- === ENTRY: 124283 ===
--- generated: f46a7b323c67
+-- generated: d4b234a83d0b
 NS.RegisterNamedMob(124283, {
     name = "Bloodless Ghoul",
     subtitle = "Ghoul",
@@ -350,7 +345,6 @@ NS.RegisterNamedMob(124283, {
     summary = [=[
         Bloodless Ghouls are ghouls located at the Ruby Dragonshrine in the Dragonblight in The Deaths of Chromie scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52461,
@@ -447,7 +441,7 @@ NS.RegisterNamedMob(122998, {
 -- === END: 122998 ===
 
 -- === ENTRY: 123458 ===
--- generated: 8c3e4b04d8c8
+-- generated: a4c19d67667f
 NS.RegisterNamedMob(123458, {
     name = "Dream Tormentor",
     subtitle = "Mistlurker",
@@ -463,7 +457,6 @@ NS.RegisterNamedMob(123458, {
     summary = [=[
         Dream Tormentors are mistlurkers located at the Emerald Dragonshrine in the Deaths of Chromie scenario. They can only be seen using a Nightmare-Catcher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245822,
@@ -511,7 +504,7 @@ NS.RegisterNamedMob(123693, {
 -- === END: 123693 ===
 
 -- === ENTRY: 122541 ===
--- generated: 731e209a1d25
+-- generated: 2b47d09a98f7
 NS.RegisterNamedMob(122541, {
     name = "Earlis the Deathrider",
     subtitle = "Human · Scourge, Chromie's destroyers",
@@ -528,7 +521,6 @@ NS.RegisterNamedMob(122541, {
     summary = [=[
         Earlis the Deathrider is a death knight located at the Ruby Dragonshrine in The Deaths of Chromie scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Death Grip",
@@ -613,7 +605,7 @@ NS.RegisterNamedMob(124102, {
 -- === END: 124102 ===
 
 -- === ENTRY: 124285 ===
--- generated: 97984ae90d9c
+-- generated: 96bc340719c8
 NS.RegisterNamedMob(124285, {
     name = "Forgotten Wailer",
     subtitle = "Banshee · Scourge",
@@ -630,7 +622,6 @@ NS.RegisterNamedMob(124285, {
     summary = [=[
         Forgotten Wailers are banshees located at the Ruby Dragonshrine in the Dragonblight in The Deaths of Chromie scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247678,
@@ -648,7 +639,7 @@ NS.RegisterNamedMob(124285, {
 -- === END: 124285 ===
 
 -- === ENTRY: 122540 ===
--- generated: 10d184113377
+-- generated: 6075e6f9bf6e
 NS.RegisterNamedMob(122540, {
     name = "Festerbloat",
     subtitle = "Abomination · Chromie's destroyers",
@@ -663,7 +654,6 @@ NS.RegisterNamedMob(122540, {
         { "Status", "Killable" },
     },
     summary = [=[Festerbloat is an abomination located at the Ruby Dragonshrine in The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248148,
@@ -725,7 +715,7 @@ NS.RegisterNamedMob(124094, {
 -- === END: 124094 ===
 
 -- === ENTRY: 122542 ===
--- generated: d2d9c68868d9
+-- generated: 5f7472fff1ed
 NS.RegisterNamedMob(122542, {
     name = "Alyndriel Graveborn",
     subtitle = "Banshee · Scourge, Chromie's destroyers",
@@ -742,7 +732,6 @@ NS.RegisterNamedMob(122542, {
     summary = [=[
         Alyndriel Graveborn is a banshee located at the Ruby Dragonshrine in The Deaths of Chromie scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Death's Hold",
@@ -772,7 +761,7 @@ NS.RegisterNamedMob(122542, {
 -- === END: 122542 ===
 
 -- === ENTRY: 123721 ===
--- generated: 1ffca936e2fa
+-- generated: 8431918d4c92
 NS.RegisterNamedMob(123721, {
     name = "Grolethax",
     subtitle = "Terrorguard · Chromie's destroyers",
@@ -787,7 +776,6 @@ NS.RegisterNamedMob(123721, {
         { "Status", "Killable" },
     },
     summary = [=[Grolethax is a terrorguard located at the Well of Eternity in The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248486,
@@ -960,7 +948,7 @@ NS.RegisterNamedMob(123682, {
 -- === END: 123682 ===
 
 -- === ENTRY: 122551 ===
--- generated: 6b0fb40398a7
+-- generated: 7249a27976a5
 NS.RegisterNamedMob(122551, {
     name = "Ley Wyrm",
     subtitle = "Mana wyrm",
@@ -976,7 +964,6 @@ NS.RegisterNamedMob(122551, {
     summary = [=[
         Ley Wyrm are mana wyrms located at the Azure Dragonshrine in the Dragonblight in The Deaths of Chromie scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246091,
@@ -1048,7 +1035,7 @@ NS.RegisterNamedMob(124052, {
 -- === END: 124052 ===
 
 -- === ENTRY: 122874 ===
--- generated: 885f57b659dc
+-- generated: 99c14d1fada1
 NS.RegisterNamedMob(122874, {
     name = "Talar Icechill",
     subtitle = "Lich · Scourge, Chromie's destroyers",
@@ -1063,7 +1050,6 @@ NS.RegisterNamedMob(122874, {
         { "Status", "Killable" },
     },
     summary = [=[Talar Icechill is a lich located at the Ruby Dragonshrine in The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Deep Freeze",
@@ -1097,7 +1083,7 @@ NS.RegisterNamedMob(122874, {
 -- === END: 122874 ===
 
 -- === ENTRY: 122871 ===
--- generated: 2179b1e7f065
+-- generated: 17c2ab227194
 NS.RegisterNamedMob(122871, {
     name = "Zorathides",
     subtitle = "Nathrezim · Chromie's destroyers",
@@ -1114,7 +1100,6 @@ NS.RegisterNamedMob(122871, {
     summary = [=[
         Zorathides is a nathrezim located at the Obsidian Dragonshrine in The Deaths of Chromie scenario. He summons Infernal Fatebringers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246942,
@@ -1155,7 +1140,7 @@ NS.RegisterNamedMob(122871, {
 -- === END: 122871 ===
 
 -- === ENTRY: 124095 ===
--- generated: a94bc74b719d
+-- generated: ecd6235eb3ec
 NS.RegisterNamedMob(124095, {
     name = "Gatzin Zapwrench",
     subtitle = "Gnome · Chromie's destroyers",
@@ -1170,7 +1155,6 @@ NS.RegisterNamedMob(124095, {
         { "Status", "Killable" },
     },
     summary = [=[Gatzin Zapwrench is a gnome located at Andorhal in The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247368,
@@ -1204,7 +1188,7 @@ NS.RegisterNamedMob(124095, {
 -- === END: 124095 ===
 
 -- === ENTRY: 124100 ===
--- generated: 6d5a94b7e957
+-- generated: c1cbbac9011c
 NS.RegisterNamedMob(124100, {
     name = "Apothecary Tillings",
     subtitle = "Forsaken · Undercity, R.A.S., Chromie's destroyers",
@@ -1219,7 +1203,6 @@ NS.RegisterNamedMob(124100, {
         { "Status", "Killable" },
     },
     summary = [=[Apothecary Tillings is a Forsaken located at Andorhal in The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247193,
@@ -1253,7 +1236,7 @@ NS.RegisterNamedMob(124100, {
 -- === END: 124100 ===
 
 -- === ENTRY: 122875 ===
--- generated: 725609d7b9e9
+-- generated: 38996151bf7d
 NS.RegisterNamedMob(122875, {
     name = "Thalas Vylethorn",
     subtitle = "Satyr · Emerald Nightmare, Chromie's destroyers",
@@ -1268,7 +1251,6 @@ NS.RegisterNamedMob(122875, {
         { "Status", "Killable" },
     },
     summary = [=[Thalas Vylethorn is a satyr located at the Emerald Dragonshrine in The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248642,
@@ -1314,7 +1296,7 @@ NS.RegisterNamedMob(122875, {
 -- === END: 122875 ===
 
 -- === ENTRY: 122553 ===
--- generated: 4f0fb5c9f303
+-- generated: b8035e18e3f5
 NS.RegisterNamedMob(122553, {
     name = "Void Gargantuan",
     subtitle = "Void god · Chromie's destroyers",
@@ -1329,7 +1311,6 @@ NS.RegisterNamedMob(122553, {
         { "Status", "Killable" },
     },
     summary = [=[Void Gargantuan is a void god located at the Azure Dragonshrine in The Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246940,
@@ -1363,7 +1344,7 @@ NS.RegisterNamedMob(122553, {
 -- === END: 122553 ===
 
 -- === ENTRY: 124103 ===
--- generated: 557fd0eb6851
+-- generated: 9a77fe8325e7
 NS.RegisterNamedMob(124103, {
     name = "Talessah Towhide",
     subtitle = "Tauren · Undercity, Chromie's destroyers",
@@ -1378,7 +1359,6 @@ NS.RegisterNamedMob(124103, {
         { "Status", "Killable" },
     },
     summary = [=[Talessah Towhide is a tauren located at Andorhal in the Deaths of Chromie scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247702,

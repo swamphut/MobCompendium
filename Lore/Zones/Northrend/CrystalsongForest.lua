@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 31404 ===
--- generated: 343e52c906be
+-- generated: 4408dd8b5f0e
 NS.RegisterNamedMob(31404, {
     name = "Azure Manabeast",
     subtitle = "Darkhound",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(31404, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Manabeasts are darkhounds located in the Azure Front in Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59105,
@@ -55,7 +54,7 @@ NS.RegisterNamedMob(31236, {
 -- === END: 31236 ===
 
 -- === ENTRY: 31393 ===
--- generated: 7148cf1e5fca
+-- generated: df7f0b7eb81b
 NS.RegisterNamedMob(31393, {
     name = "Crystal Wyrm",
     subtitle = "Blue dragonflight",
@@ -70,7 +69,6 @@ NS.RegisterNamedMob(31393, {
     summary = [=[
         Crystal Wyrms are blue dragons patrolling over the Azure Front in Crystalsong Forest. They circle the giant crystallized tree.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47425,
@@ -91,7 +89,7 @@ NS.RegisterNamedMob(31393, {
 -- === END: 31393 ===
 
 -- === ENTRY: 31231 ===
--- generated: d0830267672e
+-- generated: 256679cd42dd
 NS.RegisterNamedMob(31231, {
     name = "Lost Shandaral Spirit",
     subtitle = "Night elf · Highborne",
@@ -116,7 +114,6 @@ NS.RegisterNamedMob(31231, {
 
         They are a rare case of being "fearable" undead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15798,
@@ -139,7 +136,7 @@ NS.RegisterNamedMob(31231, {
 -- === END: 31231 ===
 
 -- === ENTRY: 31403 ===
--- generated: cdcc70b249fd
+-- generated: bbe6ceb7b454
 NS.RegisterNamedMob(31403, {
     name = "Azure Spellweaver",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -155,7 +152,6 @@ NS.RegisterNamedMob(31403, {
     summary = [=[
         Azure Spellweavers are blue dragonspawn found at the Azure Front in Crystalsong Forest. They are involved in the quest It Could Kill Us All. They can be found dead at the Violet Stand, seemingly killed by the Kirin Tor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -234,7 +230,7 @@ NS.RegisterNamedMob(33498, {
 -- === END: 33498 ===
 
 -- === ENTRY: 203476 ===
--- generated: 246f161eff90
+-- generated: 594c56318a0f
 NS.RegisterNamedMob(203476, {
     name = "Discordant Echo",
     subtitle = "Night elf",
@@ -250,7 +246,6 @@ NS.RegisterNamedMob(203476, {
     summary = [=[
         Discordant Echoes are night elf ghosts attacking the adventurer when they place the Crystal Focus in the Unbound Thicket in Crystalsong Forest during An Arcane Requiem.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390256,
@@ -280,7 +275,7 @@ NS.RegisterNamedMob(203476, {
 -- === END: 203476 ===
 
 -- === ENTRY: 29436 ===
--- generated: 830a0d0e6888
+-- generated: b20eb0ab2bc3
 NS.RegisterNamedMob(29436, {
     name = "Icetouched Earthrager",
     subtitle = "Ice revenant",
@@ -296,7 +291,6 @@ NS.RegisterNamedMob(29436, {
     summary = [=[
         Icetouched Earthragers are ice revenants located near the Ebon Watch in Zul'Drak, near the border in Dragonblight, and the Unbound Thicket in Crystalsong Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55216,
@@ -314,7 +308,7 @@ NS.RegisterNamedMob(29436, {
 -- === END: 29436 ===
 
 -- === ENTRY: 31228 ===
--- generated: d2dc08c41302
+-- generated: 44972c933471
 NS.RegisterNamedMob(31228, {
     name = "Grove Walker",
     subtitle = "Treant",
@@ -328,7 +322,6 @@ NS.RegisterNamedMob(31228, {
         { "Status", "Killable" },
     },
     summary = [=[Grove Walkers are treants found all over the western half of Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15981,
@@ -382,7 +375,7 @@ NS.RegisterNamedMob(31402, {
 -- === END: 31402 ===
 
 -- === ENTRY: 31229 ===
--- generated: 75a95e6e4da0
+-- generated: c613a56c77f3
 NS.RegisterNamedMob(31229, {
     name = "Ancient Watcher",
     subtitle = "Ancient protector",
@@ -398,7 +391,6 @@ NS.RegisterNamedMob(31229, {
     summary = [=[
         Ancient Watchers are ancient protectors found in the western half of Crystalsong Forest. They appear to be the uncorrupted versions of the Unbound Ancients.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33844,
@@ -423,7 +415,7 @@ NS.RegisterNamedMob(31229, {
 -- === END: 31229 ===
 
 -- === ENTRY: 31041 ===
--- generated: bd4a103cdc49
+-- generated: 79c9c1f14902
 NS.RegisterNamedMob(31041, {
     name = "Dispirited Ent",
     subtitle = "Treant",
@@ -439,7 +431,6 @@ NS.RegisterNamedMob(31041, {
     summary = [=[
         Dispirited Ents are treants found all around the edges of the Unbound Thicket in Crystalsong Forest. Occasionally, they get set on fire by the nearby crystal satyrs, causing them to run away and cower in fear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35361,
@@ -461,7 +452,7 @@ NS.RegisterNamedMob(31041, {
 -- === END: 31041 ===
 
 -- === ENTRY: 199423 ===
--- generated: d13ab2ebe3b7
+-- generated: 42f205e7a8f2
 NS.RegisterNamedMob(199423, {
     name = "Amalgam of Desperation",
     subtitle = "Crystal elemental",
@@ -474,7 +465,6 @@ NS.RegisterNamedMob(199423, {
         { "Location", "Crystalsong Forest" },
     },
     summary = [=[The Amalgam of Desperation is a crystal elemental located in Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387427,
@@ -529,7 +519,7 @@ NS.RegisterNamedMob(196061, {
 -- === END: 196061 ===
 
 -- === ENTRY: 30863 ===
--- generated: 2d43b4d74081
+-- generated: 69956c38afe1
 NS.RegisterNamedMob(30863, {
     name = "Shandaral Druid Spirit",
     subtitle = "Night elf",
@@ -545,7 +535,6 @@ NS.RegisterNamedMob(30863, {
     summary = [=[
         Shandaral Druid Spirits are night elf ghosts that can be found at the Ruins of Shandaral in the Crystalsong Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15798,
@@ -568,7 +557,7 @@ NS.RegisterNamedMob(30863, {
 -- === END: 30863 ===
 
 -- === ENTRY: 31401 ===
--- generated: 5766c603fffe
+-- generated: e727c3594b0a
 NS.RegisterNamedMob(31401, {
     name = "Azure Manashaper",
     subtitle = "Human · Blue dragonflight",
@@ -585,7 +574,6 @@ NS.RegisterNamedMob(31401, {
     summary = [=[
         Azure Manashapers are humans who can be found on the 4 floating platforms at the Azure Front in the Crystalsong Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10833,
@@ -606,7 +594,7 @@ NS.RegisterNamedMob(31401, {
 -- === END: 31401 ===
 
 -- === ENTRY: 31233 ===
--- generated: dde53159c4a9
+-- generated: a6749ce31ec4
 NS.RegisterNamedMob(31233, {
     name = "Sinewy Wolf",
     subtitle = "Saber worg",
@@ -620,7 +608,6 @@ NS.RegisterNamedMob(31233, {
         { "Status", "Killable" },
     },
     summary = [=[Sinewy Wolves are saber worgs found in Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36589,
@@ -648,7 +635,7 @@ NS.RegisterNamedMob(31233, {
 -- === END: 31233 ===
 
 -- === ENTRY: 30862 ===
--- generated: 025815ca0ec7
+-- generated: da8588d14d6b
 NS.RegisterNamedMob(30862, {
     name = "Unbound Ent",
     subtitle = "Corrupted treant",
@@ -662,7 +649,6 @@ NS.RegisterNamedMob(30862, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Ents are treants that wander the Unbound Thicket of Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58624,
@@ -689,7 +675,7 @@ NS.RegisterNamedMob(30862, {
 -- === END: 30862 ===
 
 -- === ENTRY: 30861 ===
--- generated: 2f81bc61b1ee
+-- generated: cba2878798cf
 NS.RegisterNamedMob(30861, {
     name = "Unbound Ancient",
     subtitle = "Ancient protector",
@@ -703,7 +689,6 @@ NS.RegisterNamedMob(30861, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Ancients are ancient protectors found in the Unbound Thicket in eastern Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33844,
@@ -728,7 +713,7 @@ NS.RegisterNamedMob(30861, {
 -- === END: 30861 ===
 
 -- === ENTRY: 30868 ===
--- generated: 66d5d8b5c619
+-- generated: 13fc55a1a1a5
 NS.RegisterNamedMob(30868, {
     name = "Unbound Corrupter",
     subtitle = "Crystal satyr · Unbound",
@@ -743,7 +728,6 @@ NS.RegisterNamedMob(30868, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Corrupters are crystal satyrs found in the Forlorn Woods in Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38204,
@@ -773,7 +757,7 @@ NS.RegisterNamedMob(30868, {
 -- === END: 30868 ===
 
 -- === ENTRY: 30860 ===
--- generated: 191e2ababe85
+-- generated: d5e5c32b8535
 NS.RegisterNamedMob(30860, {
     name = "Unbound Dryad",
     subtitle = "Crystal dryad",
@@ -787,7 +771,6 @@ NS.RegisterNamedMob(30860, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Dryads are crystal dryads found in eastern Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59124,
@@ -815,7 +798,7 @@ NS.RegisterNamedMob(30860, {
 -- === END: 30860 ===
 
 -- === ENTRY: 30856 ===
--- generated: 50d567126abe
+-- generated: 2989805671bf
 NS.RegisterNamedMob(30856, {
     name = "Unbound Trickster",
     subtitle = "Crystal satyr · Unbound",
@@ -829,7 +812,6 @@ NS.RegisterNamedMob(30856, {
         { "Location", "Forlorn Woods, Crystalsong Forest" },
     },
     summary = [=[Unbound Tricksters are crystal satyrs found in the Forlorn Woods in Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -847,7 +829,7 @@ NS.RegisterNamedMob(30856, {
 -- === END: 30856 ===
 
 -- === ENTRY: 31123 ===
--- generated: 3e2cdedec6dd
+-- generated: 59fe4c23b865
 NS.RegisterNamedMob(31123, {
     name = "Shandaral Spirit Wolf",
     subtitle = "Spirit wolf",
@@ -861,7 +843,6 @@ NS.RegisterNamedMob(31123, {
         { "Status", "Killable" },
     },
     summary = [=[Shandaral Spirit Wolves are spirit wolves located in the Unbound Thicket in Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -879,7 +860,7 @@ NS.RegisterNamedMob(31123, {
 -- === END: 31123 ===
 
 -- === ENTRY: 33422 ===
--- generated: 0c6960e1c82a
+-- generated: bee41607d15c
 NS.RegisterNamedMob(33422, {
     name = "Unbound Seer",
     subtitle = "Crystal satyr · Unbound",
@@ -894,7 +875,6 @@ NS.RegisterNamedMob(33422, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Seers are crystal satyrs found in the Forlorn Woods in Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38204,
@@ -919,7 +899,7 @@ NS.RegisterNamedMob(33422, {
 -- === END: 33422 ===
 
 -- === ENTRY: 30865 ===
--- generated: d33758af95bc
+-- generated: fc6cdebedc37
 NS.RegisterNamedMob(30865, {
     name = "Shandaral Warrior Spirit",
     subtitle = "Night elf",
@@ -935,7 +915,6 @@ NS.RegisterNamedMob(30865, {
     summary = [=[
         Shandaral Warrior Spirits are night elf ghosts located in the Unbound Thicket in Crystalsong Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57846,
@@ -960,7 +939,7 @@ NS.RegisterNamedMob(30865, {
 -- === END: 30865 ===
 
 -- === ENTRY: 30864 ===
--- generated: 2951382c20d2
+-- generated: b8a6d07655cc
 NS.RegisterNamedMob(30864, {
     name = "Shandaral Hunter Spirit",
     subtitle = "Night elf",
@@ -974,7 +953,6 @@ NS.RegisterNamedMob(30864, {
         { "Status", "Killable" },
     },
     summary = [=[Shandaral Hunter Spirits are night elf ghosts located in Crystalsong Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47168,

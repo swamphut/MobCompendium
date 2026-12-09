@@ -141,7 +141,7 @@ NS.RegisterNamedMob("eranog", {
 -- === END: eranog ===
 
 -- === ENTRY: 197793 ===
--- generated: f2d1225ab510
+-- generated: 4238ac259d28
 NS.RegisterNamedMob(197793, {
     name = "Awakened Juggernaut",
     subtitle = "Earth elemental · Primalists",
@@ -158,7 +158,6 @@ NS.RegisterNamedMob(197793, {
     summary = [=[
         Awakened Juggernaut are earth elementals located outside the Primal Convergence and in the Quarry of Infusion in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392366,
@@ -172,7 +171,7 @@ NS.RegisterNamedMob(197793, {
 -- === END: 197793 ===
 
 -- === ENTRY: 198502 ===
--- generated: b33472333ae9
+-- generated: 98319d920237
 NS.RegisterNamedMob(198502, {
     name = "Council Stormcaller",
     subtitle = "Night elf · Primalists",
@@ -187,7 +186,6 @@ NS.RegisterNamedMob(198502, {
         { "Status", "Killable" },
     },
     summary = [=[Council Stormcallers are night elves located in the Vault Approach in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394881,
@@ -231,7 +229,7 @@ NS.RegisterNamedMob(197713, {
 -- === END: 197713 ===
 
 -- === ENTRY: 196855 ===
--- generated: 35ccc9a91370
+-- generated: a723e0f8f34a
 NS.RegisterNamedMob(196855, {
     name = "Braekkas",
     subtitle = "Earth elemental · Primalists",
@@ -248,7 +246,6 @@ NS.RegisterNamedMob(196855, {
     summary = [=[
         Braekkas is an earth elemental located in the Vault Approach in the Vault of the Incarnates. He is a guard of the Primal Council.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394891,
@@ -271,7 +268,7 @@ NS.RegisterNamedMob(196855, {
 -- === END: 196855 ===
 
 -- === ENTRY: 198500 ===
--- generated: a8f9b106627b
+-- generated: 2b000c0748a0
 NS.RegisterNamedMob(198500, {
     name = "Council Earthcaller",
     subtitle = "Orc · Primalists",
@@ -286,7 +283,6 @@ NS.RegisterNamedMob(198500, {
         { "Status", "Killable" },
     },
     summary = [=[Council Earthcallers are orcs located in the Vault Approach in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394878,
@@ -311,7 +307,7 @@ NS.RegisterNamedMob(198500, {
 -- === END: 198500 ===
 
 -- === ENTRY: 198503 ===
--- generated: ca5a720ea4a8
+-- generated: d7cc5ddc7ff2
 NS.RegisterNamedMob(198503, {
     name = "Council Flamecaller",
     subtitle = "Tauren · Primalists",
@@ -326,7 +322,6 @@ NS.RegisterNamedMob(198503, {
         { "Status", "Killable" },
     },
     summary = [=[Council Flamecallers are tauren located in the Vault Approach in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394426,
@@ -351,7 +346,7 @@ NS.RegisterNamedMob(198503, {
 -- === END: 198503 ===
 
 -- === ENTRY: 189813 ===
--- generated: 6efd201ff1b3
+-- generated: 253f1f1eba3b
 NS.RegisterNamedMob(189813, {
     name = "Dathea, Ascended",
     subtitle = "Night elf · Primalists",
@@ -366,7 +361,6 @@ NS.RegisterNamedMob(189813, {
         { "Status", "Killable" },
     },
     summary = [=[Dathea, Ascended is the fifth boss of the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387849,
@@ -581,7 +575,7 @@ NS.RegisterNamedMob(189813, {
 -- === END: 189813 ===
 
 -- === ENTRY: 198501 ===
--- generated: 8f77d9b6fde9
+-- generated: 14cd8b64d0cf
 NS.RegisterNamedMob(198501, {
     name = "Council Icecaller",
     subtitle = "Draenei · Primalists",
@@ -596,7 +590,6 @@ NS.RegisterNamedMob(198501, {
         { "Status", "Killable" },
     },
     summary = [=[Council Icecallers are draenei located in the Vault Approach in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394676,
@@ -779,7 +772,7 @@ NS.RegisterNamedMob(190245, {
 -- === END: 190245 ===
 
 -- === ENTRY: 189233 ===
--- generated: a8ef09cc2362
+-- generated: 2974d148c751
 NS.RegisterNamedMob(189233, {
     name = "Caustic Spiderling",
     subtitle = "Crystal spider",
@@ -793,7 +786,6 @@ NS.RegisterNamedMob(189233, {
         { "Status", "Killable" },
     },
     summary = [=[Caustic Spiderlings are crystal spiders located in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374327,
@@ -821,7 +813,7 @@ NS.RegisterNamedMob(189233, {
 -- === END: 189233 ===
 
 -- === ENTRY: 199029 ===
--- generated: a02999cb3a2a
+-- generated: ca303b704930
 NS.RegisterNamedMob(199029, {
     name = "Cyclas",
     subtitle = "Air elemental · Primalists",
@@ -838,7 +830,6 @@ NS.RegisterNamedMob(199029, {
     summary = [=[
         Cyclas is an air elemental summoned by Dathea Stormlash in the Elemental Conclave in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397043,
@@ -868,7 +859,7 @@ NS.RegisterNamedMob(199029, {
 -- === END: 199029 ===
 
 -- === ENTRY: 197801 ===
--- generated: de40521a792c
+-- generated: e7cdb82520ee
 NS.RegisterNamedMob(197801, {
     name = "Awakened Terrasentry",
     subtitle = "Earth revenant",
@@ -884,7 +875,6 @@ NS.RegisterNamedMob(197801, {
     summary = [=[
         Awakened Terrasentries are earth revenants located outside the Primal Convergence and in the Quarry of Infusion in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392539,
@@ -900,7 +890,7 @@ NS.RegisterNamedMob(197801, {
 -- === END: 197801 ===
 
 -- === ENTRY: 198136 ===
--- generated: 7c2a0c4fd383
+-- generated: 1b0ed377064b
 NS.RegisterNamedMob(198136, {
     name = "Eminent Earthshaper",
     subtitle = "Dwarf · Primalists",
@@ -917,7 +907,6 @@ NS.RegisterNamedMob(198136, {
     summary = [=[
         Eminent Earthshaper is a dwarf located in the Quarry of Infusion in the Vault of the Incarnates. She is leading the ritual to summon Terros, but upon approach, the ritual is disrupted. Terros is summoned too early, and she is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387534,
@@ -931,7 +920,7 @@ NS.RegisterNamedMob(198136, {
 -- === END: 198136 ===
 
 -- === ENTRY: 190688 ===
--- generated: 2a2dec488a22
+-- generated: 2ac47cadb2d3
 NS.RegisterNamedMob(190688, {
     name = "Blazing Fiend (Vault of the Incarnates)",
     subtitle = "Fire elemental · Primalists",
@@ -948,7 +937,6 @@ NS.RegisterNamedMob(190688, {
     summary = [=[
         Blazing Fiends are fire elementals summoned by Kurog Grimtotem in the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375828,
@@ -976,7 +964,7 @@ NS.RegisterNamedMob(190688, {
 -- === END: 190688 ===
 
 -- === ENTRY: 197595 ===
--- generated: b6c4e578b268
+-- generated: e07fc1ab483a
 NS.RegisterNamedMob(197595, {
     name = "Earthwrought Smasher",
     subtitle = "Unbound earth elemental · Primalists",
@@ -993,7 +981,6 @@ NS.RegisterNamedMob(197595, {
     summary = [=[
         Earthwrought Smashers are unbound earth elementals summoned by Kurog Grimtotem in the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391268,
@@ -1016,7 +1003,7 @@ NS.RegisterNamedMob(197595, {
 -- === END: 197595 ===
 
 -- === ENTRY: 191230 ===
--- generated: f4bd9a83030e
+-- generated: e9ed86c9255a
 NS.RegisterNamedMob(191230, {
     name = "Dragonspawn Flamebender",
     subtitle = "Red dragonspawn · Primalists",
@@ -1034,7 +1021,6 @@ NS.RegisterNamedMob(191230, {
     summary = [=[
         Dragonspawn Flamebenders are red dragonspawn summoned by Broodkeeper Diurna in the Clutchwarren in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375485,
@@ -1057,7 +1043,7 @@ NS.RegisterNamedMob(191230, {
 -- === END: 191230 ===
 
 -- === ENTRY: 191232 ===
--- generated: 2dbd743a877b
+-- generated: 7df70b89aec4
 NS.RegisterNamedMob(191232, {
     name = "Drakonid Stormbringer",
     subtitle = "Black drakonid · Primalists",
@@ -1074,7 +1060,6 @@ NS.RegisterNamedMob(191232, {
     summary = [=[
         Drakonid Stormbringer are black drakonid summoned by Broodkeeper Diurna in the Clutchwarren in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375630,
@@ -1097,7 +1082,7 @@ NS.RegisterNamedMob(191232, {
 -- === END: 191232 ===
 
 -- === ENTRY: 197145 ===
--- generated: 16baa95b67ee
+-- generated: a732e8ba4da0
 NS.RegisterNamedMob(197145, {
     name = "Colossal Stormfiend",
     subtitle = "Air elemental · Primalists",
@@ -1114,7 +1099,6 @@ NS.RegisterNamedMob(197145, {
     summary = [=[
         Colossal Stormfiends are air elementals summoned by Raszageth the Storm-Eater in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385068,
@@ -1144,7 +1128,7 @@ NS.RegisterNamedMob(197145, {
 -- === END: 197145 ===
 
 -- === ENTRY: 199182 ===
--- generated: 565488474782
+-- generated: 08bc4bdb1ecf
 NS.RegisterNamedMob(199182, {
     name = "Jumping Spiderling",
     subtitle = "Crystal spider",
@@ -1160,7 +1144,6 @@ NS.RegisterNamedMob(199182, {
     summary = [=[
         Jumping Spiderlings are crystal spiders located in the Vault Approach, outside the Primal Convergence, and in the Iceskitter Hollow in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395997,
@@ -1209,7 +1192,7 @@ NS.RegisterNamedMob(187767, {
 -- === END: 187767 ===
 
 -- === ENTRY: 192761 ===
--- generated: e5c84ab29227
+-- generated: 5c98b0a1065a
 NS.RegisterNamedMob(192761, {
     name = "Iskakx",
     subtitle = "Proto-dragon · Primalists",
@@ -1224,7 +1207,6 @@ NS.RegisterNamedMob(192761, {
         { "Status", "Killable" },
     },
     summary = [=[Iskakx is a proto-dragon located in the Vault Approach in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393787,
@@ -1288,7 +1270,7 @@ NS.RegisterNamedMob(187771, {
 -- === END: 187771 ===
 
 -- === ENTRY: 199333 ===
--- generated: db9416edad26
+-- generated: b9e38e61738b
 NS.RegisterNamedMob(199333, {
     name = "Frostbreath Arachnid",
     subtitle = "Ice spider",
@@ -1303,7 +1285,6 @@ NS.RegisterNamedMob(199333, {
         { "Status", "Killable" },
     },
     summary = [=[Frostbreath Arachnids are ice spiders located in Iceskitter Hollow in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373817,
@@ -1550,7 +1531,7 @@ NS.RegisterNamedMob(198310, {
 -- === END: 198310 ===
 
 -- === ENTRY: 199028 ===
--- generated: 46d7386daabd
+-- generated: dfe2916c5b40
 NS.RegisterNamedMob(199028, {
     name = "Glacias",
     subtitle = "Ice elemental · Primalists",
@@ -1567,7 +1548,6 @@ NS.RegisterNamedMob(199028, {
     summary = [=[
         Glacias is an ice elemental summoned by Kadros Icewrath in the Elemental Conclave in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396400,
@@ -1595,7 +1575,7 @@ NS.RegisterNamedMob(199028, {
 -- === END: 199028 ===
 
 -- === ENTRY: 192764 ===
--- generated: 2d035cef9369
+-- generated: ae44b8109ad0
 NS.RegisterNamedMob(192764, {
     name = "Flame Guardian",
     subtitle = "Fire elemental",
@@ -1609,7 +1589,6 @@ NS.RegisterNamedMob(192764, {
         { "Status", "Killable" },
     },
     summary = [=[Flame Guardians are fire elementals located in the Vault Approach in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393307,
@@ -1633,7 +1612,7 @@ NS.RegisterNamedMob(192764, {
 -- === END: 192764 ===
 
 -- === ENTRY: 187638 ===
--- generated: 9a132838ad87
+-- generated: d4df0b5bb1c2
 NS.RegisterNamedMob(187638, {
     name = "Flamescale Tarasek",
     subtitle = "Tarasek · Primalists",
@@ -1650,7 +1629,6 @@ NS.RegisterNamedMob(187638, {
     summary = [=[
         Flamescale Tarasek are tarasek summoned by Eranog in the Primal Bulwark in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370597,
@@ -1664,7 +1642,7 @@ NS.RegisterNamedMob(187638, {
 -- === END: 187638 ===
 
 -- === ENTRY: 199233 ===
--- generated: a2aef25c38cf
+-- generated: 04fd3ddadb60
 NS.RegisterNamedMob(199233, {
     name = "Flamescale Captain",
     subtitle = "Red dragonspawn · Primalists",
@@ -1681,7 +1659,6 @@ NS.RegisterNamedMob(199233, {
     summary = [=[
         Flamescale Captains are red dragonspawn summoned by Eranog in the Primal Bulwark in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394917,
@@ -1702,7 +1679,7 @@ NS.RegisterNamedMob(199233, {
 -- === END: 199233 ===
 
 -- === ENTRY: 190686 ===
--- generated: 85ccc4ecd549
+-- generated: 8d4bb8fd4152
 NS.RegisterNamedMob(190686, {
     name = "Frozen Destroyer",
     subtitle = "Ice elemental · Primalists",
@@ -1719,7 +1696,6 @@ NS.RegisterNamedMob(190686, {
     summary = [=[
         Frozen Destroyers are ice elementals summoned by Kurog Grimtotem in the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372456,
@@ -1768,7 +1744,7 @@ NS.RegisterNamedMob(190686, {
 -- === END: 190686 ===
 
 -- === ENTRY: 198308 ===
--- generated: 6230ed6dcb33
+-- generated: 20f9ea778873
 NS.RegisterNamedMob(198308, {
     name = "Frostwrought Dominator",
     subtitle = "Ice elemental · Primalists",
@@ -1785,7 +1761,6 @@ NS.RegisterNamedMob(198308, {
     summary = [=[
         Frostwrought Dominators are ice elementals summoned by Kurog Grimtotem in the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391019,
@@ -1822,7 +1797,7 @@ NS.RegisterNamedMob(198308, {
 -- === END: 198308 ===
 
 -- === ENTRY: 198311 ===
--- generated: f097dcb8a03a
+-- generated: 0a7f9d71fcbd
 NS.RegisterNamedMob(198311, {
     name = "Flamewrought Eradicator",
     subtitle = "Fire elemental · Primalists",
@@ -1839,7 +1814,6 @@ NS.RegisterNamedMob(198311, {
     summary = [=[
         Flamewrought Eradicators are fire elementals summoned by Kurog Grimtotem in the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393309,
@@ -1862,7 +1836,7 @@ NS.RegisterNamedMob(198311, {
 -- === END: 198311 ===
 
 -- === ENTRY: 191222 ===
--- generated: caf76344299c
+-- generated: 478bd3f8cdcf
 NS.RegisterNamedMob(191222, {
     name = "Juvenile Frost Proto-Dragon",
     subtitle = "Proto-dragon · Primalists",
@@ -1879,7 +1853,6 @@ NS.RegisterNamedMob(191222, {
     summary = [=[
         Juvenile Frost Proto-Dragons are proto-dragons summoned by Broodkeeper Diurna in the Clutchwarren in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375457,
@@ -1902,7 +1875,7 @@ NS.RegisterNamedMob(191222, {
 -- === END: 191222 ===
 
 -- === ENTRY: 199547 ===
--- generated: 18899939b799
+-- generated: e1d9d508edea
 NS.RegisterNamedMob(199547, {
     name = "Frostforged Zealot",
     subtitle = "Blue drakonid · Primalists",
@@ -1919,7 +1892,6 @@ NS.RegisterNamedMob(199547, {
     summary = [=[
         Frostforged Zealots are blue drakonid summoned by Raszageth the Storm-Eater in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397382,
@@ -1935,7 +1907,7 @@ NS.RegisterNamedMob(199547, {
 -- === END: 199547 ===
 
 -- === ENTRY: 199549 ===
--- generated: e34f86864002
+-- generated: b38e385024ee
 NS.RegisterNamedMob(199549, {
     name = "Flamesworn Herald",
     subtitle = "Red drakonid · Primalists",
@@ -1952,7 +1924,6 @@ NS.RegisterNamedMob(199549, {
     summary = [=[
         Flamesworn Heralds are red drakonid summoned by Raszageth the Storm-Eater in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397468,
@@ -1975,7 +1946,7 @@ NS.RegisterNamedMob(199549, {
 -- === END: 199549 ===
 
 -- === ENTRY: 196856 ===
--- generated: 127c7aac447c
+-- generated: fa385934baac
 NS.RegisterNamedMob(196856, {
     name = "Primal Stormsentry",
     subtitle = "Air revenant · Primalists",
@@ -1992,7 +1963,6 @@ NS.RegisterNamedMob(196856, {
     summary = [=[
         Primal Stormsentries are air revenants located in the Vault Approach in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395273,
@@ -2008,7 +1978,7 @@ NS.RegisterNamedMob(196856, {
 -- === END: 196856 ===
 
 -- === ENTRY: 201560 ===
--- generated: cc09b8a6c895
+-- generated: f6222a4afca4
 NS.RegisterNamedMob(201560, {
     name = "Primalist Flamecaller (Vault of the Incarnates)",
     subtitle = "Tauren · Primalists",
@@ -2024,7 +1994,6 @@ NS.RegisterNamedMob(201560, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Flamecallers are tauren located in the Primal Bulwark in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393307,
@@ -2045,7 +2014,7 @@ NS.RegisterNamedMob(201560, {
 -- === END: 201560 ===
 
 -- === ENTRY: 192767 ===
--- generated: 93ccbd63a286
+-- generated: ecec871b6520
 NS.RegisterNamedMob(192767, {
     name = "Primal Icebulk",
     subtitle = "Ice elemental · Primalists",
@@ -2062,7 +2031,6 @@ NS.RegisterNamedMob(192767, {
     summary = [=[
         Primal Icebulks are ice elementals located outside the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395908,
@@ -2076,7 +2044,7 @@ NS.RegisterNamedMob(192767, {
 -- === END: 192767 ===
 
 -- === ENTRY: 199124 ===
--- generated: 600c8db93699
+-- generated: 6c88cdafa0cb
 NS.RegisterNamedMob(199124, {
     name = "Primalist Chillblaster",
     subtitle = "Jungle troll · Primalists",
@@ -2093,7 +2061,6 @@ NS.RegisterNamedMob(199124, {
     summary = [=[
         Primalist Chillblasters are jungle trolls located in the Vault Approach and outside the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396005,
@@ -2114,7 +2081,7 @@ NS.RegisterNamedMob(199124, {
 -- === END: 199124 ===
 
 -- === ENTRY: 187593 ===
--- generated: 3e1178b6d497
+-- generated: cf2fade79f70
 NS.RegisterNamedMob(187593, {
     name = "Primal Flame",
     subtitle = "Fire elemental · Primalists",
@@ -2130,7 +2097,6 @@ NS.RegisterNamedMob(187593, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Flames are fire elementals located in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373327,
@@ -2144,7 +2110,7 @@ NS.RegisterNamedMob(187593, {
 -- === END: 187593 ===
 
 -- === ENTRY: 198038 ===
--- generated: d14761991199
+-- generated: cd55129be21c
 NS.RegisterNamedMob(198038, {
     name = "Primal Avatar",
     subtitle = "Night elf · Primalists",
@@ -2159,7 +2125,6 @@ NS.RegisterNamedMob(198038, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Avatar is a night elf located in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396246,
@@ -2203,7 +2168,7 @@ NS.RegisterNamedMob(198038, {
 -- === END: 198038 ===
 
 -- === ENTRY: 193709 ===
--- generated: 2fd958d0d7db
+-- generated: 6a1ff94ae704
 NS.RegisterNamedMob(193709, {
     name = "Primalist Earthwarden",
     subtitle = "Tauren · Primalists",
@@ -2218,7 +2183,6 @@ NS.RegisterNamedMob(193709, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Earthwardens are tauren located in the Primal Bulwark in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393305,
@@ -2239,7 +2203,7 @@ NS.RegisterNamedMob(193709, {
 -- === END: 193709 ===
 
 -- === ENTRY: 191206 ===
--- generated: f103f40b4e5b
+-- generated: 28f1cca9853f
 NS.RegisterNamedMob(191206, {
     name = "Primalist Mage",
     subtitle = "Night elf · Primalists",
@@ -2256,7 +2220,6 @@ NS.RegisterNamedMob(191206, {
     summary = [=[
         Primalist Mages are night elves summoned by Broodkeeper Diurna in the Clutchwarren in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375716,
@@ -2272,7 +2235,7 @@ NS.RegisterNamedMob(191206, {
 -- === END: 191206 ===
 
 -- === ENTRY: 197835 ===
--- generated: 1ded6058df76
+-- generated: b4057e7c25e2
 NS.RegisterNamedMob(197835, {
     name = "Kaurdyth",
     subtitle = "Proto-dragon · Primalists",
@@ -2287,7 +2250,6 @@ NS.RegisterNamedMob(197835, {
         { "Status", "Killable" },
     },
     summary = [=[Kaurdyth is a proto-dragon located in the Vault Approach in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392635,
@@ -2310,7 +2272,7 @@ NS.RegisterNamedMob(197835, {
 -- === END: 197835 ===
 
 -- === ENTRY: 198424 ===
--- generated: 239c1109ca30
+-- generated: 75fd554de2c2
 NS.RegisterNamedMob(198424, {
     name = "Primalist Frostsculptor",
     subtitle = "Jungle troll · Primalists",
@@ -2327,7 +2289,6 @@ NS.RegisterNamedMob(198424, {
     summary = [=[
         Primalist Frostsculptors are jungle trolls located in the Vault Approach and outside the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395817,
@@ -2350,7 +2311,7 @@ NS.RegisterNamedMob(198424, {
 -- === END: 198424 ===
 
 -- === ENTRY: 199030 ===
--- generated: d98b5e15d7bd
+-- generated: 102c92b4f3a9
 NS.RegisterNamedMob(199030, {
     name = "Loamas",
     subtitle = "Earth elemental · Primalists",
@@ -2365,7 +2326,6 @@ NS.RegisterNamedMob(199030, {
         { "Status", "Killable" },
     },
     summary = [=[Loamas is an earth elemental located in the Elemental Conclave in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396503,
@@ -2395,7 +2355,7 @@ NS.RegisterNamedMob(199030, {
 -- === END: 199030 ===
 
 -- === ENTRY: 198878 ===
--- generated: d65373849ad2
+-- generated: 06d69502e6b2
 NS.RegisterNamedMob(198878, {
     name = "Primalist Tempestmaker",
     subtitle = "Night elf · Primalists",
@@ -2412,7 +2372,6 @@ NS.RegisterNamedMob(198878, {
     summary = [=[
         Primalist Tempestmakers are night elves located in the tunnel leading to Thondrozus past the Elemental Conclave and around the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395254,
@@ -2456,7 +2415,7 @@ NS.RegisterNamedMob(187772, {
 -- === END: 187772 ===
 
 -- === ENTRY: 200936 ===
--- generated: e138b91c25d2
+-- generated: 13195f93e28d
 NS.RegisterNamedMob(200936, {
     name = "Living Flame (Vault of the Incarnates)",
     subtitle = "Fire elemental · Primalists",
@@ -2471,7 +2430,6 @@ NS.RegisterNamedMob(200936, {
         { "Status", "Killable" },
     },
     summary = [=[Living Flames are fire elementals located in the Primal Bulwark in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393307,
@@ -2495,7 +2453,7 @@ NS.RegisterNamedMob(200936, {
 -- === END: 200936 ===
 
 -- === ENTRY: 199027 ===
--- generated: fd97a209e609
+-- generated: 68708ea05f91
 NS.RegisterNamedMob(199027, {
     name = "Magmas",
     subtitle = "Fire elemental · Primalists",
@@ -2512,7 +2470,6 @@ NS.RegisterNamedMob(199027, {
     summary = [=[
         Magmas is a fire elemental summoned by Embar Firepath in the Elemental Conclave in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396665,
@@ -2542,7 +2499,7 @@ NS.RegisterNamedMob(199027, {
 -- === END: 199027 ===
 
 -- === ENTRY: 198266 ===
--- generated: 2c1e8c871193
+-- generated: 1294b6df981b
 NS.RegisterNamedMob(198266, {
     name = "Pouncing Broodswarmer",
     subtitle = "Tarasek · Primalists",
@@ -2559,7 +2516,6 @@ NS.RegisterNamedMob(198266, {
     summary = [=[
         Pouncing Broodswarmers are tarasek located in the tunnel leading to the Clutchwarren in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393470,
@@ -2597,7 +2553,7 @@ NS.RegisterNamedMob(201155, {
 -- === END: 201155 ===
 
 -- === ENTRY: 194991 ===
--- generated: 20463b7b2112
+-- generated: f72a29d085d9
 NS.RegisterNamedMob(194991, {
     name = "Oathsworn Vanguard",
     subtitle = "Tauren · Primalists",
@@ -2614,7 +2570,6 @@ NS.RegisterNamedMob(194991, {
     summary = [=[
         Oathsworn Vanguards are tauren Primalists summoned by Raszageth the Storm-Eater in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385560,
@@ -2654,7 +2609,7 @@ NS.RegisterNamedMob(187768, {
 -- === END: 187768 ===
 
 -- === ENTRY: 197146 ===
--- generated: 94db6a9037b6
+-- generated: bec1bf70035d
 NS.RegisterNamedMob(197146, {
     name = "Qalashi Emissary",
     subtitle = "Djaradin · Qalashi tribe, Primalists",
@@ -2671,7 +2626,6 @@ NS.RegisterNamedMob(197146, {
     summary = [=[
         The Qalashi Emissary is a djaradin located in the Elemental Conclave in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397014,
@@ -2693,7 +2647,7 @@ NS.RegisterNamedMob(197146, {
 -- === END: 197146 ===
 
 -- === ENTRY: 197799 ===
--- generated: 339e5dd1dd52
+-- generated: 8cafc27ca7b6
 NS.RegisterNamedMob(197799, {
     name = "Quarry Infuser",
     subtitle = "Tauren · Primalists",
@@ -2710,7 +2664,6 @@ NS.RegisterNamedMob(197799, {
     summary = [=[
         Quarry Infusers are tauren located outside the Primal Convergence and the Quarry of Infusion in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392436,
@@ -2739,7 +2692,7 @@ NS.RegisterNamedMob(197799, {
 -- === END: 197799 ===
 
 -- === ENTRY: 197831 ===
--- generated: dbfbdfe34b75
+-- generated: b34203cdecc2
 NS.RegisterNamedMob(197831, {
     name = "Quarry Stonebreaker",
     subtitle = "Dwarf · Primalists",
@@ -2756,7 +2709,6 @@ NS.RegisterNamedMob(197831, {
     summary = [=[
         Quarry Stonebreakers are dwarves located outside the Primal Convergence and in the Quarry of Infusion in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392582,
@@ -2779,7 +2731,7 @@ NS.RegisterNamedMob(197831, {
 -- === END: 197831 ===
 
 -- === ENTRY: 198868 ===
--- generated: 71e3eb9d2610
+-- generated: 8b7b81cb24e0
 NS.RegisterNamedMob(198868, {
     name = "Primalist Voltweaver",
     subtitle = "Night elf · Primalists",
@@ -2796,7 +2748,6 @@ NS.RegisterNamedMob(198868, {
     summary = [=[
         Primalist Voltweavers are night elves located in the tunnel leading to Thondrozus past the Elemental Conclave and around the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395241,
@@ -3129,7 +3080,7 @@ NS.RegisterNamedMob(189492, {
 -- === END: 189492 ===
 
 -- === ENTRY: 197147 ===
--- generated: 8413e8fd6987
+-- generated: cb02c4bcdf91
 NS.RegisterNamedMob(197147, {
     name = "Qalashi Honor Guard",
     subtitle = "Djaradin · Qalashi tribe, Primalists",
@@ -3144,7 +3095,6 @@ NS.RegisterNamedMob(197147, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Honor Guards are djaradin located in the Elemental Conclave in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397011,
@@ -3163,7 +3113,7 @@ NS.RegisterNamedMob(197147, {
 -- === END: 197147 ===
 
 -- === ENTRY: 188673 ===
--- generated: e6b7126a679b
+-- generated: 9ffbfcc70c6b
 NS.RegisterNamedMob(188673, {
     name = "Smoldering Colossus",
     subtitle = "Molten giant",
@@ -3177,7 +3127,6 @@ NS.RegisterNamedMob(188673, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldering Colossi are molten giants located in the Primal Bulwark in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393298,
@@ -3198,7 +3147,7 @@ NS.RegisterNamedMob(188673, {
 -- === END: 188673 ===
 
 -- === ENTRY: 198263 ===
--- generated: d8d3dc4dfe8a
+-- generated: d7417eacdb45
 NS.RegisterNamedMob(198263, {
     name = "Stalwart Broodwarden",
     subtitle = "Red drakonid · Primalists",
@@ -3215,7 +3164,6 @@ NS.RegisterNamedMob(198263, {
     summary = [=[
         Stalwart Broodwardens are red drakonid located in the tunnel leading to the Clutchwarren in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398981,
@@ -3241,7 +3189,7 @@ NS.RegisterNamedMob(198263, {
 -- === END: 198263 ===
 
 -- === ENTRY: 197148 ===
--- generated: bbd97b72c6be
+-- generated: 5ac3055c53b6
 NS.RegisterNamedMob(197148, {
     name = "Qalashi Lavabearer (Vault of the Incarnates)",
     subtitle = "Djaradin · Qalashi tribe",
@@ -3256,7 +3204,6 @@ NS.RegisterNamedMob(197148, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Lavabearers are djaradin located in the Elemental Conclave in the Vault of the Incarnates.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394968,
@@ -3282,7 +3229,7 @@ NS.RegisterNamedMob(197148, {
 -- === END: 197148 ===
 
 -- === ENTRY: 198326 ===
--- generated: dd50df0d431d
+-- generated: 44a57278f730
 NS.RegisterNamedMob(198326, {
     name = "Stormwrought Despoiler",
     subtitle = "Air elemental · Primalists",
@@ -3299,7 +3246,6 @@ NS.RegisterNamedMob(198326, {
     summary = [=[
         Stormwrought Despoilers are air elementals summoned by Kurog Grimtotem in the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394719,
@@ -3322,7 +3268,7 @@ NS.RegisterNamedMob(198326, {
 -- === END: 198326 ===
 
 -- === ENTRY: 191510 ===
--- generated: 0267a573311a
+-- generated: 17281063060d
 NS.RegisterNamedMob(191510, {
     name = "Smoldering Hellion",
     subtitle = "Unbound fire elemental · Primalists",
@@ -3339,7 +3285,6 @@ NS.RegisterNamedMob(191510, {
     summary = [=[
         Smoldering Hellions are unbound fire elementals summoned by Flamewrought Eradicators during the Kurog Grimtotem fight in the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376063,
@@ -3353,7 +3298,7 @@ NS.RegisterNamedMob(191510, {
 -- === END: 191510 ===
 
 -- === ENTRY: 191225 ===
--- generated: 7f7dbf3487af
+-- generated: 4c5b6a9caa4e
 NS.RegisterNamedMob(191225, {
     name = "Tarasek Earthreaver",
     subtitle = "Tarasek · Primalists",
@@ -3370,7 +3315,6 @@ NS.RegisterNamedMob(191225, {
     summary = [=[
         Tarasek Earthreavers are tarasek summoned by Broodkeeper Diurna in the Clutchwarren in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376266,
@@ -3393,7 +3337,7 @@ NS.RegisterNamedMob(191225, {
 -- === END: 191225 ===
 
 -- === ENTRY: 191215 ===
--- generated: d2ad5235f86b
+-- generated: b3fe8deb73bd
 NS.RegisterNamedMob(191215, {
     name = "Tarasek Legionnaire",
     subtitle = "Tarasek · Primalists",
@@ -3411,7 +3355,6 @@ NS.RegisterNamedMob(191215, {
     summary = [=[
         Tarasek Legionnaires are tarasek summoned by Broodkeeper Diurna in the Clutchwarren in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388644,
@@ -3425,7 +3368,7 @@ NS.RegisterNamedMob(191215, {
 -- === END: 191215 ===
 
 -- === ENTRY: 193760 ===
--- generated: 563f5170e67d
+-- generated: ee75b93080d1
 NS.RegisterNamedMob(193760, {
     name = "Surging Ruiner",
     subtitle = "Air elemental · Primalists",
@@ -3442,7 +3385,6 @@ NS.RegisterNamedMob(193760, {
     summary = [=[
         Surging Ruiners are air elementals summoned by Raszageth the Storm-Eater in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382530,
@@ -3472,7 +3414,7 @@ NS.RegisterNamedMob(193760, {
 -- === END: 193760 ===
 
 -- === ENTRY: 194990 ===
--- generated: 2bb0d7e98c02
+-- generated: e31053ecd9ca
 NS.RegisterNamedMob(194990, {
     name = "Stormseeker Acolyte",
     subtitle = "Night elf · Primalists",
@@ -3489,7 +3431,6 @@ NS.RegisterNamedMob(194990, {
     summary = [=[
         Stormseeker Acolytes are night elf Primalists summoned by Raszageth the Storm-Eater in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385547,
@@ -3510,7 +3451,7 @@ NS.RegisterNamedMob(194990, {
 -- === END: 194990 ===
 
 -- === ENTRY: 191714 ===
--- generated: c852f673d193
+-- generated: c9f07505d313
 NS.RegisterNamedMob(191714, {
     name = "Seeking Stormling",
     subtitle = "Air elemental · Primalists",
@@ -3527,7 +3468,6 @@ NS.RegisterNamedMob(191714, {
     summary = [=[
         Seeking Stormlings are air elementals summoned by Colossal Stormfiends during the Raszageth the Storm-Eater fight in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389878,
@@ -3543,7 +3483,7 @@ NS.RegisterNamedMob(191714, {
 -- === END: 191714 ===
 
 -- === ENTRY: 198214 ===
--- generated: 3a16547cbdb9
+-- generated: 9e5370b20bd4
 NS.RegisterNamedMob(198214, {
     name = "Broodguardian Ziruss",
     subtitle = "Red dragonspawn · Primalists",
@@ -3560,7 +3500,6 @@ NS.RegisterNamedMob(198214, {
     summary = [=[
         Broodguardian Ziruss is a red dragonspawn located in the Vault Approach in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392945,
@@ -3593,7 +3532,7 @@ NS.RegisterNamedMob(198214, {
 -- === END: 198214 ===
 
 -- === ENTRY: 190496 ===
--- generated: 04c26b0a4187
+-- generated: 8e55b579214e
 NS.RegisterNamedMob(190496, {
     name = "Terros",
     subtitle = "Earth elemental · Primalists",
@@ -3608,7 +3547,6 @@ NS.RegisterNamedMob(190496, {
         { "Status", "Killable" },
     },
     summary = [=[Terros is the second boss of the Vault of the Incarnates. It was summoned by the Primalists.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396351,
@@ -3826,7 +3764,7 @@ NS.RegisterNamedMob(190496, {
 -- === END: 190496 ===
 
 -- === ENTRY: 194147 ===
--- generated: bcb77b060009
+-- generated: 90f820ae7cd2
 NS.RegisterNamedMob(194147, {
     name = "Volcanius",
     subtitle = "Fire elemental",
@@ -3842,7 +3780,6 @@ NS.RegisterNamedMob(194147, {
     summary = [=[
         Volcanius is a fire elemental located in the Primal Bulwark in the Vault of the Incarnates. It must be slain in order to get to Eranog.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393307,
@@ -3871,7 +3808,7 @@ NS.RegisterNamedMob(194147, {
 -- === END: 194147 ===
 
 -- === ENTRY: 192769 ===
--- generated: b37b69c5f257
+-- generated: 2f3d45131f60
 NS.RegisterNamedMob(192769, {
     name = "Thondrozus",
     subtitle = "Air elemental · Primalists",
@@ -3888,7 +3825,6 @@ NS.RegisterNamedMob(192769, {
     summary = [=[
         Thondrozus is an air elemental at the end of the tunnel past the Elemental Conclave in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395366,
@@ -3921,7 +3857,7 @@ NS.RegisterNamedMob(192769, {
 -- === END: 192769 ===
 
 -- === ENTRY: 197671 ===
--- generated: 40e2a72734d2
+-- generated: 8be6fd41033b
 NS.RegisterNamedMob(197671, {
     name = "Volatile Infuser",
     subtitle = "Air revenant · Primalists",
@@ -3939,7 +3875,6 @@ NS.RegisterNamedMob(197671, {
     summary = [=[
         Volatile Infusers are air revenants summoned by Dathea, Ascended in the Primal Bulwark in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385812,
@@ -3974,7 +3909,7 @@ NS.RegisterNamedMob(197671, {
 -- === END: 197671 ===
 
 -- === ENTRY: 194647 ===
--- generated: 596c4422a2da
+-- generated: d470880aea76
 NS.RegisterNamedMob(194647, {
     name = "Thunder Caller",
     subtitle = "Air elemental · Primalists",
@@ -3991,7 +3926,6 @@ NS.RegisterNamedMob(194647, {
     summary = [=[
         Thunder Callers are air elementals summoned by Dathea, Ascended in the Primal Bulwark in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384273,
@@ -4005,7 +3939,7 @@ NS.RegisterNamedMob(194647, {
 -- === END: 194647 ===
 
 -- === ENTRY: 190588 ===
--- generated: 4e026a495f59
+-- generated: 14f87dae9ea4
 NS.RegisterNamedMob(190588, {
     name = "Tectonic Crusher",
     subtitle = "Earth elemental · Primalists",
@@ -4023,7 +3957,6 @@ NS.RegisterNamedMob(190588, {
     summary = [=[
         Tectonic Crushers are earth elementals summoned by Kurog Grimtotem in the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374321,
@@ -4065,7 +3998,7 @@ NS.RegisterNamedMob(190588, {
 -- === END: 190588 ===
 
 -- === ENTRY: 190690 ===
--- generated: 19e8d54434c0
+-- generated: c16e375e56db
 NS.RegisterNamedMob(190690, {
     name = "Thundering Ravager",
     subtitle = "Air elemental · Primalists",
@@ -4082,7 +4015,6 @@ NS.RegisterNamedMob(190690, {
     summary = [=[
         Thundering Ravagers are air elementals summoned by Kurog Grimtotem in the Primal Convergence in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391696,

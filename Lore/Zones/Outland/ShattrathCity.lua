@@ -51,7 +51,7 @@ NS.RegisterNamedMob(22375, {
 -- === END: 22375 ===
 
 -- === ENTRY: 22376 ===
--- generated: fcbe90b67745
+-- generated: 43ff551629e3
 NS.RegisterNamedMob(22376, {
     name = "Minion of Terokk",
     subtitle = "Kaliri",
@@ -67,7 +67,6 @@ NS.RegisterNamedMob(22376, {
     summary = [=[
         Minions of Terokk are kaliri that spawn at the Lower City in Shattrath City during The Skettis Offensive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38021,

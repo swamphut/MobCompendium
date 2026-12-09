@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 171708 ===
--- generated: 41c0e89f7e9b
+-- generated: acf6624fccb7
 NS.RegisterNamedMob(171708, {
     name = "Drezgruda",
     subtitle = "Stoneborn",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(171708, {
         { "Status", "Killable" },
     },
     summary = [=[Drezgruda is a stoneborn located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330455,
@@ -69,7 +68,7 @@ NS.RegisterNamedMob(171722, {
 -- === END: 171722 ===
 
 -- === ENTRY: creepy_crawler ===
--- generated: b5ce7cfad89c
+-- generated: 1cc3c44144fb
 NS.RegisterNamedMob("creepy_crawler", {
     name = "Creepy Crawler",
     subtitle = "Varies",
@@ -89,7 +88,6 @@ NS.RegisterNamedMob("creepy_crawler", {
         - Trespassing Fleshwalker
         - Wurtzog Soultap
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345407,
@@ -108,7 +106,7 @@ NS.RegisterNamedMob("creepy_crawler", {
 -- === END: creepy_crawler ===
 
 -- === ENTRY: 172164 ===
--- generated: efdc27e39669
+-- generated: ff1ea545b569
 NS.RegisterNamedMob(172164, {
     name = "Ember Skyterror",
     subtitle = "Hawk",
@@ -122,7 +120,6 @@ NS.RegisterNamedMob(172164, {
         { "Status", "Killable" },
     },
     summary = [=[The Ember Skyterror is a hawk that can spawn during the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256499,
@@ -149,7 +146,7 @@ NS.RegisterNamedMob(172164, {
 -- === END: 172164 ===
 
 -- === ENTRY: 165686 ===
--- generated: 0511b5d6bc80
+-- generated: 8d71caaaa4fc
 NS.RegisterNamedMob(165686, {
     name = "Ashen Amalgamation",
     subtitle = "Ashen elemental",
@@ -164,7 +161,6 @@ NS.RegisterNamedMob(165686, {
         { "Status", "Killable" },
     },
     summary = [=[Ashen Amalgamation is an ashen elemental located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337063,
@@ -219,7 +215,7 @@ NS.RegisterNamedMob("burden_of_pride", {
 -- === END: burden_of_pride ===
 
 -- === ENTRY: 172180 ===
--- generated: a34c2d6e2a72
+-- generated: 78949a9dda74
 NS.RegisterNamedMob(172180, {
     name = "Blustery Boil (Ember Court)",
     subtitle = "Ooze",
@@ -233,7 +229,6 @@ NS.RegisterNamedMob(172180, {
         { "Status", "Killable" },
     },
     summary = [=[Blustery Boil is an ooze located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339930,
@@ -256,7 +251,7 @@ NS.RegisterNamedMob(172180, {
 -- === END: 172180 ===
 
 -- === ENTRY: 168433 ===
--- generated: d62da7c87512
+-- generated: 3f554a55d320
 NS.RegisterNamedMob(168433, {
     name = "Creeping Decay",
     subtitle = "Fungret",
@@ -273,7 +268,6 @@ NS.RegisterNamedMob(168433, {
     summary = [=[
         Creeping Decay are fungrets located at the camp of Melody Madcap in Maldraxxus. They also crash the Ember Court.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312645,
@@ -302,7 +296,7 @@ NS.RegisterNamedMob(168433, {
 -- === END: 168433 ===
 
 -- === ENTRY: 169160 ===
--- generated: 0e838a913043
+-- generated: ece4301c954e
 NS.RegisterNamedMob(169160, {
     name = "Dreadhound (Revendreth)",
     subtitle = "Darkhound",
@@ -318,7 +312,6 @@ NS.RegisterNamedMob(169160, {
     summary = [=[
         Dreadhounds are darkhounds located at Dredhollow in Revendreth. They are also summoned by Uninvited Hopebreakers in the Ember Court.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312645,
@@ -337,7 +330,7 @@ NS.RegisterNamedMob(169160, {
 -- === END: 169160 ===
 
 -- === ENTRY: 173084 ===
--- generated: a789d73ba864
+-- generated: d72e8fa0fb55
 NS.RegisterNamedMob(173084, {
     name = "Furtive Assassin",
     subtitle = "Venthyr",
@@ -351,7 +344,6 @@ NS.RegisterNamedMob(173084, {
         { "Status", "Killable" },
     },
     summary = [=[Furtive Assassins are venthyr located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -382,7 +374,7 @@ NS.RegisterNamedMob(173084, {
 -- === END: 173084 ===
 
 -- === ENTRY: 171741 ===
--- generated: f2cefd7ada87
+-- generated: 53327cd88f63
 NS.RegisterNamedMob(171741, {
     name = "Kedu",
     subtitle = "Devourer",
@@ -396,7 +388,6 @@ NS.RegisterNamedMob(171741, {
         { "Status", "Killable" },
     },
     summary = [=[Kedu is a devourer located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336834,
@@ -424,7 +415,7 @@ NS.RegisterNamedMob(171741, {
 -- === END: 171741 ===
 
 -- === ENTRY: 171045 ===
--- generated: c76020fb2828
+-- generated: b7ba3c0a07dc
 NS.RegisterNamedMob(171045, {
     name = "Ashen Remnant",
     subtitle = "Ashen elemental",
@@ -438,7 +429,6 @@ NS.RegisterNamedMob(171045, {
         { "Status", "Killable" },
     },
     summary = [=[Ashen Remnants are ashen elementals located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324285,
@@ -457,7 +447,7 @@ NS.RegisterNamedMob(171045, {
 -- === END: 171045 ===
 
 -- === ENTRY: 173098 ===
--- generated: 432d95dfaa13
+-- generated: 2a57562111b0
 NS.RegisterNamedMob(173098, {
     name = "House Iremoore Assassin",
     subtitle = "Venthyr · House Iremoore",
@@ -472,7 +462,6 @@ NS.RegisterNamedMob(173098, {
         { "Status", "Killable" },
     },
     summary = [=[House Iremoore Assassins are venthyr located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -501,7 +490,7 @@ NS.RegisterNamedMob(173098, {
 -- === END: 173098 ===
 
 -- === ENTRY: 171705 ===
--- generated: 25e123f09d76
+-- generated: 1f0f8b7d51a0
 NS.RegisterNamedMob(171705, {
     name = "Court Crusher",
     subtitle = "Sinstone golem",
@@ -515,7 +504,6 @@ NS.RegisterNamedMob(171705, {
         { "Status", "Killable" },
     },
     summary = [=[Court Crusher is a sinstone golem located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319383,
@@ -545,7 +533,7 @@ NS.RegisterNamedMob(171705, {
 -- === END: 171705 ===
 
 -- === ENTRY: 172186 ===
--- generated: 942dcd2dd140
+-- generated: 549ec4498e88
 NS.RegisterNamedMob(172186, {
     name = "Knockerbock",
     subtitle = "Dredger",
@@ -561,7 +549,6 @@ NS.RegisterNamedMob(172186, {
     summary = [=[
         Knockerbock is a dredger who spawns in the Ember Court, bringing some Faulty Fireworks. Clicking on the fireworks will cause him to attack. When he is about to be killed, he will evade and run away. The fireworks can then either be launched for +Dangerous, or turned in to Prince Renathal for +Safe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316068,
@@ -590,7 +577,7 @@ NS.RegisterNamedMob(172186, {
 -- === END: 172186 ===
 
 -- === ENTRY: 171339 ===
--- generated: 856776897203
+-- generated: 22c1a71058b1
 NS.RegisterNamedMob(171339, {
     name = "Escaped Prisoner",
     subtitle = "Venthyr",
@@ -606,7 +593,6 @@ NS.RegisterNamedMob(171339, {
     summary = [=[
         Escaped Prisoners are venthyr found in the Ember Court during the Prison Break event. Killing them will give +Safe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -625,7 +611,7 @@ NS.RegisterNamedMob(171339, {
 -- === END: 171339 ===
 
 -- === ENTRY: 170741 ===
--- generated: d02b2c3a7579
+-- generated: af265f6470ed
 NS.RegisterNamedMob(170741, {
     name = "Feral Fungus",
     subtitle = "Fungarian",
@@ -641,7 +627,6 @@ NS.RegisterNamedMob(170741, {
     summary = [=[
         Feral Fungi are fungarians that have a chance to spawn from eating Anima-Infused Fungi in the Ember Court. Killing them gives +Dangerous.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339934,
@@ -679,7 +664,7 @@ NS.RegisterNamedMob(171723, {
 -- === END: 171723 ===
 
 -- === ENTRY: 171713 ===
--- generated: b96dffb7464b
+-- generated: 585f6fbeb4b5
 NS.RegisterNamedMob(171713, {
     name = "Expelled Gluttony",
     subtitle = "Manifestation",
@@ -695,7 +680,6 @@ NS.RegisterNamedMob(171713, {
     summary = [=[
         Expelled Gluttonies are small manifestations found attacking the Ember Court during Party Crashers!. Alternative names that these can have are Expelled Craving, Expelled Hunger, and Expelled Indulgence.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325846,
@@ -720,7 +704,7 @@ NS.RegisterNamedMob(171713, {
 -- === END: 171713 ===
 
 -- === ENTRY: 171711 ===
--- generated: c96145a2b511
+-- generated: 3bc26020ee67
 NS.RegisterNamedMob(171711, {
     name = "Expelled Rage",
     subtitle = "Manifestation",
@@ -736,7 +720,6 @@ NS.RegisterNamedMob(171711, {
     summary = [=[
         Expelled Rages are small manifestations found attacking the Ember Court during Party Crashers!. Alternative names that these can have are Expelled Anger, Expelled Enmity, Expelled Fury, Expelled Hatred, Expelled Malice, Expelled Rancor, and Expelled Wrath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325846,
@@ -761,7 +744,7 @@ NS.RegisterNamedMob(171711, {
 -- === END: 171711 ===
 
 -- === ENTRY: 171633 ===
--- generated: 54c9b0d68139
+-- generated: 1ec680cfb18e
 NS.RegisterNamedMob(171633, {
     name = "Uninvited Bonecrusher",
     subtitle = "Gargon",
@@ -775,7 +758,6 @@ NS.RegisterNamedMob(171633, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Bonecrushers are gargon located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329990,
@@ -805,7 +787,7 @@ NS.RegisterNamedMob(171633, {
 -- === END: 171633 ===
 
 -- === ENTRY: 171404 ===
--- generated: 6429fb178268
+-- generated: 3ee07630013b
 NS.RegisterNamedMob(171404, {
     name = "Trespassing Screamer",
     subtitle = "Matron",
@@ -819,7 +801,6 @@ NS.RegisterNamedMob(171404, {
         { "Status", "Killable" },
     },
     summary = [=[Trespassing Screamers are matrons located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -846,7 +827,7 @@ NS.RegisterNamedMob(171404, {
 -- === END: 171404 ===
 
 -- === ENTRY: 171371 ===
--- generated: b8c0df023d01
+-- generated: 493ce43cfec9
 NS.RegisterNamedMob(171371, {
     name = "Trespassing Ash Ghoul",
     subtitle = "Ash ghoul",
@@ -862,7 +843,6 @@ NS.RegisterNamedMob(171371, {
     summary = [=[
         Trespassing Ash Ghoul are ash ghouls that can spawn upon interacting with Mystery Mirrors in the Ember Court. Killing them gives +Exciting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330402,
@@ -892,7 +872,7 @@ NS.RegisterNamedMob(171371, {
 -- === END: 171371 ===
 
 -- === ENTRY: 170405 ===
--- generated: 0c6b1b478265
+-- generated: cc0d9d404f60
 NS.RegisterNamedMob(170405, {
     name = "Shrouded Necromancer",
     subtitle = "Maldraxxi necromancer",
@@ -906,7 +886,6 @@ NS.RegisterNamedMob(170405, {
         { "Status", "Killable" },
     },
     summary = [=[Shrouded Necromancers are Maldraxxi necromancers located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -949,7 +928,7 @@ NS.RegisterNamedMob(170405, {
 -- === END: 170405 ===
 
 -- === ENTRY: 171749 ===
--- generated: 38bd7cde24eb
+-- generated: 8c442b16693f
 NS.RegisterNamedMob(171749, {
     name = "Sloppy (biggun)",
     subtitle = "Biggun",
@@ -963,7 +942,6 @@ NS.RegisterNamedMob(171749, {
         { "Status", "Killable" },
     },
     summary = [=[Sloppy is a biggun located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335140,
@@ -1001,7 +979,7 @@ NS.RegisterNamedMob(171749, {
 -- === END: 171749 ===
 
 -- === ENTRY: 171731 ===
--- generated: cb971a05787b
+-- generated: 9d2c773a7e55
 NS.RegisterNamedMob(171731, {
     name = "Sineater",
     subtitle = "Manifestation",
@@ -1015,7 +993,6 @@ NS.RegisterNamedMob(171731, {
         { "Status", "Killable" },
     },
     summary = [=[Sineater is a manifestation located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326227,
@@ -1043,7 +1020,7 @@ NS.RegisterNamedMob(171731, {
 -- === END: 171731 ===
 
 -- === ENTRY: 171401 ===
--- generated: 81da4347ef04
+-- generated: a4202c708ea2
 NS.RegisterNamedMob(171401, {
     name = "Trespassing Fleshwalker",
     subtitle = "Maldraxxi abomination",
@@ -1059,7 +1036,6 @@ NS.RegisterNamedMob(171401, {
     summary = [=[
         Trespassing Fleshwalkers are Maldraxxi abominations that can spawn upon interacting with Mystery Mirrors in the Ember Court. Killing them gives +Exciting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319417,
@@ -1100,7 +1076,7 @@ NS.RegisterNamedMob(171401, {
 -- === END: 171401 ===
 
 -- === ENTRY: 171403 ===
--- generated: 38241d1c42d6
+-- generated: b3efdae3c422
 NS.RegisterNamedMob(171403, {
     name = "Trespassing Fadeblade",
     subtitle = "Drust",
@@ -1116,7 +1092,6 @@ NS.RegisterNamedMob(171403, {
     summary = [=[
         Trespassing Fadeblade are Drust that can spawn upon interacting with Mystery Mirrors in the Ember Court. Killing them gives +Exciting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257517,
@@ -1147,7 +1122,7 @@ NS.RegisterNamedMob(171403, {
 -- === END: 171403 ===
 
 -- === ENTRY: 171654 ===
--- generated: ee8f47c8707a
+-- generated: 0430acb235cc
 NS.RegisterNamedMob(171654, {
     name = "Uninvited Gatecrasher",
     subtitle = "Stoneborn",
@@ -1161,7 +1136,6 @@ NS.RegisterNamedMob(171654, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Gatecrashers are stoneborn located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330461,
@@ -1205,7 +1179,7 @@ NS.RegisterNamedMob(171654, {
 -- === END: 171654 ===
 
 -- === ENTRY: 170916 ===
--- generated: 079e285c727c
+-- generated: 4e5b6801b0ec
 NS.RegisterNamedMob(170916, {
     name = "Rowdy Roadie",
     subtitle = "Dredger",
@@ -1221,7 +1195,6 @@ NS.RegisterNamedMob(170916, {
     summary = [=[
         Rowdy Roadies are dredgers found in the Ember Court when the Lost Chalice Band performs there. Killing them will give +Safe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316068,
@@ -1256,7 +1229,7 @@ NS.RegisterNamedMob(170916, {
 -- === END: 170916 ===
 
 -- === ENTRY: 171652 ===
--- generated: 5f77543016e5
+-- generated: ca6c7f6658dc
 NS.RegisterNamedMob(171652, {
     name = "Uninvited Crusher",
     subtitle = "Stoneborn",
@@ -1270,7 +1243,6 @@ NS.RegisterNamedMob(171652, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Crushers are stoneborn found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316954,
@@ -1295,7 +1267,7 @@ NS.RegisterNamedMob(171652, {
 -- === END: 171652 ===
 
 -- === ENTRY: 171653 ===
--- generated: 58447cf0e0cf
+-- generated: b22dcc45e478
 NS.RegisterNamedMob(171653, {
     name = "Uninvited Abductor",
     subtitle = "Stoneborn",
@@ -1309,7 +1281,6 @@ NS.RegisterNamedMob(171653, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Abductors are stoneborn found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317958,
@@ -1336,7 +1307,7 @@ NS.RegisterNamedMob(171653, {
 -- === END: 171653 ===
 
 -- === ENTRY: 165724 ===
--- generated: f5f208f02527
+-- generated: 49adf1162af6
 NS.RegisterNamedMob(165724, {
     name = "Uninvited Absolutist",
     subtitle = "Venthyr",
@@ -1350,7 +1321,6 @@ NS.RegisterNamedMob(165724, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Absolutists are venthyr found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -1368,7 +1338,7 @@ NS.RegisterNamedMob(165724, {
 -- === END: 165724 ===
 
 -- === ENTRY: 171715 ===
--- generated: 32ff7886472a
+-- generated: d25483c3b583
 NS.RegisterNamedMob(171715, {
     name = "Uninvited Burden",
     subtitle = "Wraith",
@@ -1382,7 +1352,6 @@ NS.RegisterNamedMob(171715, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Burdens are wraiths found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312645,
@@ -1405,7 +1374,7 @@ NS.RegisterNamedMob(171715, {
 -- === END: 171715 ===
 
 -- === ENTRY: 171717 ===
--- generated: 3005a55b6525
+-- generated: a1aef86ca7b5
 NS.RegisterNamedMob(171717, {
     name = "Uninvited Depravity",
     subtitle = "Wraith",
@@ -1419,7 +1388,6 @@ NS.RegisterNamedMob(171717, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Depravities are wraiths found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312645,
@@ -1474,7 +1442,7 @@ NS.RegisterNamedMob(171402, {
 -- === END: 171402 ===
 
 -- === ENTRY: 171400 ===
--- generated: d988ac037d6c
+-- generated: 4a0d54f24536
 NS.RegisterNamedMob(171400, {
     name = "Trespassing Elemental",
     subtitle = "Death elemental",
@@ -1490,7 +1458,6 @@ NS.RegisterNamedMob(171400, {
     summary = [=[
         Trespassing Elementals are death elementals that can spawn upon interacting with Mystery Mirrors in the Ember Court. Killing them gives +Exciting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Deathbolt Rift",
@@ -1503,7 +1470,7 @@ NS.RegisterNamedMob(171400, {
 -- === END: 171400 ===
 
 -- === ENTRY: 172848 ===
--- generated: 46438df9feac
+-- generated: ff828700fc06
 NS.RegisterNamedMob(172848, {
     name = "Opportunistic Assassin",
     subtitle = "Stoneborn",
@@ -1519,7 +1486,6 @@ NS.RegisterNamedMob(172848, {
     summary = [=[
         Opportunistic Assassins are stoneborn found in the Ember Court. They will kill players who try to leave the Ember Court area during the instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337677,
@@ -1581,7 +1547,7 @@ NS.RegisterNamedMob(171405, {
 -- === END: 171405 ===
 
 -- === ENTRY: 171734 ===
--- generated: 8c07c2257181
+-- generated: d4cea70c3c42
 NS.RegisterNamedMob(171734, {
     name = "Uninvited Swarmer",
     subtitle = "Devourer",
@@ -1595,7 +1561,6 @@ NS.RegisterNamedMob(171734, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Swarmers are devourers located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -1628,7 +1593,7 @@ NS.RegisterNamedMob(171734, {
 -- === END: 171734 ===
 
 -- === ENTRY: 171651 ===
--- generated: 4d2460ff4e19
+-- generated: a6231f03a02d
 NS.RegisterNamedMob(171651, {
     name = "Uninvited Intimidator",
     subtitle = "Gargon",
@@ -1642,7 +1607,6 @@ NS.RegisterNamedMob(171651, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Intimidators are gargon located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329987,
@@ -1680,7 +1644,7 @@ NS.RegisterNamedMob(172384, {
 -- === END: 172384 ===
 
 -- === ENTRY: 171738 ===
--- generated: 507ba0317fbc
+-- generated: e16458f5293a
 NS.RegisterNamedMob(171738, {
     name = "Uninvited Worldeater",
     subtitle = "Devourer",
@@ -1694,7 +1658,6 @@ NS.RegisterNamedMob(171738, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Worldeaters are devourers located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -1733,7 +1696,7 @@ NS.RegisterNamedMob(171738, {
 -- === END: 171738 ===
 
 -- === ENTRY: 166114 ===
--- generated: b5af1cb6a399
+-- generated: c84224bbcb28
 NS.RegisterNamedMob(166114, {
     name = "Uninvited Muckdragger",
     subtitle = "Biggun",
@@ -1747,7 +1710,6 @@ NS.RegisterNamedMob(166114, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Muckdraggers are bigguns located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322978,
@@ -1779,7 +1741,7 @@ NS.RegisterNamedMob(166114, {
 -- === END: 166114 ===
 
 -- === ENTRY: 171735 ===
--- generated: 07a866f6fb98
+-- generated: 2be0439e3b50
 NS.RegisterNamedMob(171735, {
     name = "Uninvited Scavenger",
     subtitle = "Devourer",
@@ -1793,7 +1755,6 @@ NS.RegisterNamedMob(171735, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Scavengers are devourers located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -1821,7 +1782,7 @@ NS.RegisterNamedMob(171735, {
 -- === END: 171735 ===
 
 -- === ENTRY: 171737 ===
--- generated: 9e8c7221106d
+-- generated: c13cbd9cb196
 NS.RegisterNamedMob(171737, {
     name = "Uninvited Gorger",
     subtitle = "Devourer",
@@ -1835,7 +1796,6 @@ NS.RegisterNamedMob(171737, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Gorgers are devourers located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -1867,7 +1827,7 @@ NS.RegisterNamedMob(171737, {
 -- === END: 171737 ===
 
 -- === ENTRY: 165786 ===
--- generated: 55af26de0912
+-- generated: f47b24f092de
 NS.RegisterNamedMob(165786, {
     name = "High Inquisitor Vetar",
     subtitle = "Venthyr",
@@ -1881,7 +1841,6 @@ NS.RegisterNamedMob(165786, {
         { "Status", "Killable" },
     },
     summary = [=[High Inquisitor Vetar is a venthyr located in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339905,
@@ -1924,7 +1883,7 @@ NS.RegisterNamedMob(165786, {
 -- === END: 165786 ===
 
 -- === ENTRY: 165748 ===
--- generated: 7c80db557a09
+-- generated: 3f6e102333bc
 NS.RegisterNamedMob(165748, {
     name = "Uninvited Hooligan",
     subtitle = "Dredger",
@@ -1938,7 +1897,6 @@ NS.RegisterNamedMob(165748, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Hooligans are dredgers found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335246,
@@ -1956,7 +1914,7 @@ NS.RegisterNamedMob(165748, {
 -- === END: 165748 ===
 
 -- === ENTRY: 171657 ===
--- generated: 43dca9945cee
+-- generated: 238d9fc4560e
 NS.RegisterNamedMob(171657, {
     name = "Uninvited Muckbrawler",
     subtitle = "Dredger",
@@ -1970,7 +1928,6 @@ NS.RegisterNamedMob(171657, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Muckbrawlers are dredgers found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312645,
@@ -1998,7 +1955,7 @@ NS.RegisterNamedMob(171657, {
 -- === END: 171657 ===
 
 -- === ENTRY: 171658 ===
--- generated: e70839dcd73d
+-- generated: 33626d17e574
 NS.RegisterNamedMob(171658, {
     name = "Uninvited Muckboss",
     subtitle = "Dredger",
@@ -2012,7 +1969,6 @@ NS.RegisterNamedMob(171658, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Muckbosses are dredgers found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316068,
@@ -2045,7 +2001,7 @@ NS.RegisterNamedMob(171658, {
 -- === END: 171658 ===
 
 -- === ENTRY: 172182 ===
--- generated: ba9a81e1835a
+-- generated: 0464cf8bf16f
 NS.RegisterNamedMob(172182, {
     name = "Venthyr Provocateur",
     subtitle = "Venthyr",
@@ -2059,7 +2015,6 @@ NS.RegisterNamedMob(172182, {
         { "Status", "Killable" },
     },
     summary = [=[The Venthyr Provocateur is a venthyr found at the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -2094,7 +2049,7 @@ NS.RegisterNamedMob(172182, {
 -- === END: 172182 ===
 
 -- === ENTRY: 165733 ===
--- generated: 5f61bc87fbc1
+-- generated: 717915edb392
 NS.RegisterNamedMob(165733, {
     name = "Uninvited Tormentor",
     subtitle = "Venthyr",
@@ -2108,7 +2063,6 @@ NS.RegisterNamedMob(165733, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Tormentors are venthyr found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -2126,7 +2080,7 @@ NS.RegisterNamedMob(165733, {
 -- === END: 165733 ===
 
 -- === ENTRY: 165735 ===
--- generated: 90ec111c1558
+-- generated: 03f1392643da
 NS.RegisterNamedMob(165735, {
     name = "Uninvited Hopebreaker",
     subtitle = "Venthyr",
@@ -2140,7 +2094,6 @@ NS.RegisterNamedMob(165735, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Hopebreakers are venthyr found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329299,
@@ -2168,7 +2121,7 @@ NS.RegisterNamedMob(165735, {
 -- === END: 165735 ===
 
 -- === ENTRY: 171634 ===
--- generated: c6198be3913e
+-- generated: a6e20fd445a0
 NS.RegisterNamedMob(171634, {
     name = "Uninvited Inquisitor",
     subtitle = "Venthyr",
@@ -2182,7 +2135,6 @@ NS.RegisterNamedMob(171634, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Inquisitors are venthyr found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -2222,7 +2174,7 @@ NS.RegisterNamedMob(171634, {
 -- === END: 171634 ===
 
 -- === ENTRY: 171638 ===
--- generated: ecc5e1f3fbbe
+-- generated: d38896a0e994
 NS.RegisterNamedMob(171638, {
     name = "Uninvited Sycophant",
     subtitle = "Stone fiend",
@@ -2236,7 +2188,6 @@ NS.RegisterNamedMob(171638, {
         { "Status", "Killable" },
     },
     summary = [=[Uninvited Sycophants are stone fiends found attacking the Ember Court during Party Crashers!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335110,

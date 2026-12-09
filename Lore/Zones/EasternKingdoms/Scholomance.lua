@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 59614 ===
--- generated: 64aaaee6d5e7
+-- generated: e52b88723b8e
 NS.RegisterNamedMob(59614, {
     name = "Bored Student",
     subtitle = "Named Creature",
@@ -16,7 +16,6 @@ NS.RegisterNamedMob(59614, {
         { "Status", "Killable" },
     },
     summary = [=[Bored Students can be found in the Viewing Room of Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114872,
@@ -125,7 +124,7 @@ NS.RegisterNamedMob(59359, {
 -- === END: 59359 ===
 
 -- === ENTRY: 59099 ===
--- generated: 96d5f5bdf8e8
+-- generated: bfb63b348555
 NS.RegisterNamedMob(59099, {
     name = "Fresh Test Subject",
     subtitle = "Named Creature",
@@ -141,7 +140,6 @@ NS.RegisterNamedMob(59099, {
 
         Healers who were assigned the Harsh Lesson should instead dispel friendly Fresh Test Subjects to kill the hostile Expired Test Subjects.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explosive Pain",
@@ -177,7 +175,7 @@ NS.RegisterNamedMob(59503, {
 -- === END: 59503 ===
 
 -- === ENTRY: 59193 ===
--- generated: 060a66012e18
+-- generated: 5f0a54ada164
 NS.RegisterNamedMob(59193, {
     name = "Boneweaver",
     subtitle = "Cult of the Damned",
@@ -192,7 +190,6 @@ NS.RegisterNamedMob(59193, {
     summary = [=[
         Six Boneweavers can be found in the Chamber of Summoning in Scholomance, summoning Woven Boneguards from the Bone Piles near them to attack Lilian Voss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 113629,
@@ -327,7 +324,7 @@ NS.RegisterNamedMob(59200, {
 -- === END: 59200 ===
 
 -- === ENTRY: 59467 ===
--- generated: d56a849e6f01
+-- generated: de07b8e9a196
 NS.RegisterNamedMob(59467, {
     name = "Candlestick Mage",
     subtitle = "Human",
@@ -341,7 +338,6 @@ NS.RegisterNamedMob(59467, {
         { "Status", "Killable" },
     },
     summary = [=[Candlestick Mages are humans located in Scholomance]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flickering Flame",
@@ -358,7 +354,7 @@ NS.RegisterNamedMob(59467, {
 -- === END: 59467 ===
 
 -- === ENTRY: 10495 ===
--- generated: 5702218c80c6
+-- generated: 5f6fc857899d
 NS.RegisterNamedMob(10495, {
     name = "Diseased Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -373,7 +369,6 @@ NS.RegisterNamedMob(10495, {
         { "Status", "Killable" },
     },
     summary = [=[Diseased Ghouls are ghouls located in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17742,
@@ -405,7 +400,7 @@ NS.RegisterNamedMob(10495, {
 -- === END: 10495 ===
 
 -- === ENTRY: 14861 ===
--- generated: dc6027001f5e
+-- generated: bdf072d86757
 NS.RegisterNamedMob(14861, {
     name = "Blood Steward of Kirtonos",
     subtitle = "Sayaad",
@@ -423,7 +418,6 @@ NS.RegisterNamedMob(14861, {
 
         She was added in a patch as an additional source of Blood of Innocents. But to get to her, you need to clear nearly the entire Reliquary. It was optional to kill her as Jandice Barov and Doctor Theolen Krastinov also drop the Blood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22371,
@@ -455,7 +449,7 @@ NS.RegisterNamedMob(14861, {
 -- === END: 14861 ===
 
 -- === ENTRY: 10503 ===
--- generated: 0b2679c13fb6
+-- generated: 3f2bbd194aec
 NS.RegisterNamedMob(10503, {
     name = "Jandice Barov (Classic)",
     subtitle = "Ghost · The Scourge",
@@ -474,7 +468,6 @@ NS.RegisterNamedMob(10503, {
 
         The lever (Torch) to access Scholomance's Old Treasure Chest is found near Jandice, in the south side of the basement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16098,
@@ -561,7 +554,7 @@ NS.RegisterNamedMob(11258, {
 -- === END: 11258 ===
 
 -- === ENTRY: 16120 ===
--- generated: dba47b25b18e
+-- generated: f3ea9ee9a18d
 NS.RegisterNamedMob(16120, {
     name = "Bone Mage",
     subtitle = "Skeletal mage",
@@ -575,7 +568,6 @@ NS.RegisterNamedMob(16120, {
         { "Status", "Killable" },
     },
     summary = [=[Bone Mages are skeletal mages summoned by Kormok in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16102,
@@ -628,7 +620,7 @@ NS.RegisterNamedMob(16119, {
 -- === END: 16119 ===
 
 -- === ENTRY: 10678 ===
--- generated: e923eceb4297
+-- generated: 016a4e42205e
 NS.RegisterNamedMob(10678, {
     name = "Plagued Hatchling",
     subtitle = "Dragon whelp · Scourge",
@@ -643,7 +635,6 @@ NS.RegisterNamedMob(10678, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Hatchlings are plagued whelps that can be found in the Great Ossuary in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17745,
@@ -669,7 +660,7 @@ NS.RegisterNamedMob(10678, {
 -- === END: 10678 ===
 
 -- === ENTRY: 59368 ===
--- generated: 4f0b9750eba7
+-- generated: 43d50c99e038
 NS.RegisterNamedMob(59368, {
     name = "Krastinovian Carver",
     subtitle = "Cult of the Damned",
@@ -686,7 +677,6 @@ NS.RegisterNamedMob(59368, {
 
         They are students of the rare Theolen Krastinov, and have been surgically altered to look like him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114141,
@@ -730,7 +720,7 @@ NS.RegisterNamedMob(59368, {
 -- === END: 59368 ===
 
 -- === ENTRY: 59501 ===
--- generated: 2ade9196d7d6
+-- generated: 88175cbc31f1
 NS.RegisterNamedMob(59501, {
     name = "Reanimated Corpse",
     subtitle = "Zombie · Scourge",
@@ -745,7 +735,6 @@ NS.RegisterNamedMob(59501, {
         { "Status", "Killable" },
     },
     summary = [=[Reanimated Corpses are zombies that can be found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114493,
@@ -765,7 +754,7 @@ NS.RegisterNamedMob(59501, {
 -- === END: 59501 ===
 
 -- === ENTRY: 11261 ===
--- generated: 980e93e7d24d
+-- generated: 020a88980b3e
 NS.RegisterNamedMob(11261, {
     name = "Doctor Theolen Krastinov (Classic)",
     subtitle = "Human",
@@ -781,7 +770,6 @@ NS.RegisterNamedMob(11261, {
     summary = [=[
         Doctor Theolen Krastinov, also known as "The Butcher", is an elite human in the Scholomance. Krastinov is the servant of Kirtonos the Herald, and the main torturer and provider of bodies and bodily parts for Scholomance's necromancy experiments.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18103,
@@ -838,7 +826,7 @@ NS.RegisterNamedMob(11261, {
 -- === END: 11261 ===
 
 -- === ENTRY: 10506 ===
--- generated: a27aeec7ff38
+-- generated: 479cba3bc685
 NS.RegisterNamedMob(10506, {
     name = "Kirtonos the Herald",
     subtitle = "Undead",
@@ -861,7 +849,6 @@ NS.RegisterNamedMob(10506, {
 
         Following the Cataclysm, Kirtonos can be seen flying in gargoyle form above Gahrron's Withering in the Western Plaguelands. He cannot attack or be attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12889,
@@ -932,7 +919,7 @@ NS.RegisterNamedMob(10506, {
 -- === END: 10506 ===
 
 -- === ENTRY: 11622 ===
--- generated: 3ffee4bc1e8b
+-- generated: aed874a64407
 NS.RegisterNamedMob(11622, {
     name = "Rattlegore (Classic)",
     subtitle = "Bone golem",
@@ -948,7 +935,6 @@ NS.RegisterNamedMob(11622, {
     summary = [=[
         Rattlegore is an elite bone golem mini-boss in Scholomance. He is directly under the Great Ossuary (Plagued Hatchling room) near Jandice Barov's dungeon (you can enter through the stairs or just fall through the holes in the hatchling room, but that is not recommended).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10101,
@@ -984,7 +970,7 @@ NS.RegisterNamedMob(11622, {
 -- === END: 11622 ===
 
 -- === ENTRY: 16118 ===
--- generated: 0ab2b8c8045f
+-- generated: 7ca3e7bda3a0
 NS.RegisterNamedMob(16118, {
     name = "Kormok",
     subtitle = "Ogre mage · Scourge",
@@ -1003,7 +989,6 @@ NS.RegisterNamedMob(16118, {
 
         Kormok was one of the 4 random bosses that must be killed for the left or right piece of Lord Valthalak's Amulet for the Dungeon Set 2 quest line. Currently, he can be summoned in Ras Frostwhisper's room in Legacy of Scholomance by players who still have Brazier of Invocation from this quest line.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27689,
@@ -1156,7 +1141,7 @@ NS.RegisterNamedMob(58664, {
 -- === END: 58664 ===
 
 -- === ENTRY: 1853 ===
--- generated: 17f05b1929c8
+-- generated: 1102ec3fa860
 NS.RegisterNamedMob(1853, {
     name = "Darkmaster Gandling (Classic)",
     subtitle = "Human · The Scourge",
@@ -1175,7 +1160,6 @@ NS.RegisterNamedMob(1853, {
 
         Gandling appears after the six bosses and all human mobs found in the six chambers around the Headmaster's Study are slain. The bosses are Lord Alexei Barov, Doctor Theolen Krastinov, The Ravenian, Lorekeeper Polkelt, Instructor Malicia and the Lady Illucia Barov.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15791,
@@ -1217,7 +1201,7 @@ NS.RegisterNamedMob(1853, {
 -- === END: 1853 ===
 
 -- === ENTRY: 11551 ===
--- generated: 92f094c00ee9
+-- generated: 8d644909ee19
 NS.RegisterNamedMob(11551, {
     name = "Necrofiend (Scholomance)",
     subtitle = "Crypt fiend",
@@ -1231,7 +1215,6 @@ NS.RegisterNamedMob(11551, {
         { "Status", "Killable" },
     },
     summary = [=[Necrofiends are elite crypt fiends found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -1250,7 +1233,7 @@ NS.RegisterNamedMob(11551, {
 -- === END: 11551 ===
 
 -- === ENTRY: 10507 ===
--- generated: 295cd3070af7
+-- generated: 9573cd3d4e02
 NS.RegisterNamedMob(10507, {
     name = "The Ravenian (Classic)",
     subtitle = "Wight",
@@ -1264,7 +1247,6 @@ NS.RegisterNamedMob(10507, {
         { "Status", "Killable" },
     },
     summary = [=[The Ravenian is an elite wight mini-boss found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1347,7 +1329,7 @@ NS.RegisterNamedMob(10475, {
 -- === END: 10475 ===
 
 -- === ENTRY: 10486 ===
--- generated: badd60250378
+-- generated: d297719dec52
 NS.RegisterNamedMob(10486, {
     name = "Risen Warrior (Scholomance)",
     subtitle = "Skeletal warrior · Scourge",
@@ -1362,7 +1344,6 @@ NS.RegisterNamedMob(10486, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Warriors are skeletons found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11428,
@@ -1397,7 +1378,7 @@ NS.RegisterNamedMob(10486, {
 -- === END: 10486 ===
 
 -- === ENTRY: 10477 ===
--- generated: 23c8bfdd7b14
+-- generated: 6b2837798248
 NS.RegisterNamedMob(10477, {
     name = "Scholomance Necromancer",
     subtitle = "Named Creature",
@@ -1409,7 +1390,6 @@ NS.RegisterNamedMob(10477, {
         { "Status", "Killable" },
     },
     summary = [=[Scholomance Necromancers are humans, high elves, and gnomes found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12020,
@@ -1462,7 +1442,7 @@ NS.RegisterNamedMob(10482, {
 -- === END: 10482 ===
 
 -- === ENTRY: 10469 ===
--- generated: 8a9a14af898b
+-- generated: c52740a5fb2c
 NS.RegisterNamedMob(10469, {
     name = "Scholomance Adept",
     subtitle = "Named Creature",
@@ -1473,7 +1453,6 @@ NS.RegisterNamedMob(10469, {
         { "Location", "Scholomance" },
     },
     summary = [=[Scholomance Adepts are human, high elven, and gnome mages found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15244,
@@ -1515,7 +1494,7 @@ NS.RegisterNamedMob(10469, {
 -- === END: 10469 ===
 
 -- === ENTRY: 10488 ===
--- generated: 67204673cab1
+-- generated: 1f9f3e4d8245
 NS.RegisterNamedMob(10488, {
     name = "Risen Construct",
     subtitle = "Bone golem · Scourge",
@@ -1530,7 +1509,6 @@ NS.RegisterNamedMob(10488, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Constructs are bone golems found near Rattlegore in the Great Ossuary in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16169,
@@ -1560,7 +1538,7 @@ NS.RegisterNamedMob(10488, {
 -- === END: 10488 ===
 
 -- === ENTRY: 10491 ===
--- generated: c1f1a2904f39
+-- generated: 2a8f506f95c8
 NS.RegisterNamedMob(10491, {
     name = "Risen Bonewarder",
     subtitle = "Skeletal mage · Scourge",
@@ -1577,7 +1555,6 @@ NS.RegisterNamedMob(10491, {
     summary = [=[
         Risen Bonewarders are elite skeletons that can be found in Scholomance, in the room with Lady Illucia Barov.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17715,
@@ -1605,7 +1582,7 @@ NS.RegisterNamedMob(10491, {
 -- === END: 10491 ===
 
 -- === ENTRY: 10476 ===
--- generated: 631ebcf54f41
+-- generated: 05d6d890216c
 NS.RegisterNamedMob(10476, {
     name = "Scholomance Necrolyte",
     subtitle = "Named Creature",
@@ -1617,7 +1594,6 @@ NS.RegisterNamedMob(10476, {
         { "Status", "Killable" },
     },
     summary = [=[Scholomance Necrolytes are necromancers of various races found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17151,
@@ -1645,7 +1621,7 @@ NS.RegisterNamedMob(10476, {
 -- === END: 10476 ===
 
 -- === ENTRY: 58757 ===
--- generated: 11edad52ab9f
+-- generated: 544cc9263ec1
 NS.RegisterNamedMob(58757, {
     name = "Scholomance Acolyte",
     subtitle = "Human",
@@ -1659,7 +1635,6 @@ NS.RegisterNamedMob(58757, {
         { "Status", "Killable" },
     },
     summary = [=[Scholomance Acolytes are elite humans of the Cult of the Damned found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 111599,
@@ -1694,7 +1669,7 @@ NS.RegisterNamedMob(58757, {
 -- === END: 58757 ===
 
 -- === ENTRY: 10472 ===
--- generated: 5bd6c8bf67f4
+-- generated: 278e14d6c004
 NS.RegisterNamedMob(10472, {
     name = "Scholomance Occultist",
     subtitle = "Named Creature",
@@ -1707,7 +1682,6 @@ NS.RegisterNamedMob(10472, {
     summary = [=[
         Scholomance Occultists are occultist that can be found in Scholomance. They can turn into shades which are immune to physical damage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16431,
@@ -1736,7 +1710,7 @@ NS.RegisterNamedMob(10472, {
 -- === END: 10472 ===
 
 -- === ENTRY: 11582 ===
--- generated: 431e02340b7c
+-- generated: 347b6d5ef402
 NS.RegisterNamedMob(11582, {
     name = "Scholomance Dark Summoner",
     subtitle = "Cult of the Damned",
@@ -1749,7 +1723,6 @@ NS.RegisterNamedMob(11582, {
         { "Status", "Killable" },
     },
     summary = [=[Scholomance Dark Summoners are elite humans, high elves, and gnomes found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12279,
@@ -1810,7 +1783,7 @@ NS.RegisterNamedMob(11582, {
 -- === END: 11582 ===
 
 -- === ENTRY: 10485 ===
--- generated: 7a8ac1e95692
+-- generated: 6122904e4c87
 NS.RegisterNamedMob(10485, {
     name = "Risen Aberration",
     subtitle = "Skeleton · Scourge",
@@ -1827,7 +1800,6 @@ NS.RegisterNamedMob(10485, {
     summary = [=[
         Risen Aberrations are skeletons located in Scholomance. It should be noted that these are immune to almost all magic (they are vulnerable to holy magic).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12021,
@@ -1843,7 +1815,7 @@ NS.RegisterNamedMob(10485, {
 -- === END: 10485 ===
 
 -- === ENTRY: 10487 ===
--- generated: 944269f95dc3
+-- generated: 9509176eeaed
 NS.RegisterNamedMob(10487, {
     name = "Risen Protector",
     subtitle = "Skeletal warrior · Scourge",
@@ -1858,7 +1830,6 @@ NS.RegisterNamedMob(10487, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Guards are skeletons found in the Legacy of Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17439,
@@ -1886,7 +1857,7 @@ NS.RegisterNamedMob(10487, {
 -- === END: 10487 ===
 
 -- === ENTRY: 58822 ===
--- generated: 5d4437d2a5db
+-- generated: f6a42c5ed284
 NS.RegisterNamedMob(58822, {
     name = "Risen Guard",
     subtitle = "Skeletal warrior · Scourge",
@@ -1901,7 +1872,6 @@ NS.RegisterNamedMob(58822, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Guards are elite skeletons that can be found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 111813,
@@ -1922,7 +1892,7 @@ NS.RegisterNamedMob(58822, {
 -- === END: 58822 ===
 
 -- === ENTRY: 11257 ===
--- generated: 183252fe2358
+-- generated: bc26255b2f09
 NS.RegisterNamedMob(11257, {
     name = "Scholomance Handler",
     subtitle = "Cult of the Damned",
@@ -1937,7 +1907,6 @@ NS.RegisterNamedMob(11257, {
     summary = [=[
         Scholomance Handlers are cultists found in the Great Ossuary in Scholomance where they handle the Plagued Hatchlings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10833,
@@ -1975,7 +1944,7 @@ NS.RegisterNamedMob(11257, {
 -- === END: 11257 ===
 
 -- === ENTRY: 58823 ===
--- generated: c78bde683528
+-- generated: bf15c258038c
 NS.RegisterNamedMob(58823, {
     name = "Scholomance Neophyte",
     subtitle = "Cult of the Damned",
@@ -1988,7 +1957,6 @@ NS.RegisterNamedMob(58823, {
         { "Status", "Killable" },
     },
     summary = [=[Scholomance Neophytes are humans and high elves of the Cult of the Damned found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 111715,
@@ -2017,7 +1985,7 @@ NS.RegisterNamedMob(58823, {
 -- === END: 58823 ===
 
 -- === ENTRY: 10489 ===
--- generated: b916ce867838
+-- generated: f8489cd66290
 NS.RegisterNamedMob(10489, {
     name = "Risen Guard (Classic)",
     subtitle = "Skeleton · Scourge",
@@ -2032,7 +2000,6 @@ NS.RegisterNamedMob(10489, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Guards are elite skeletons that can be found inside Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15655,
@@ -2053,7 +2020,7 @@ NS.RegisterNamedMob(10489, {
 -- === END: 10489 ===
 
 -- === ENTRY: 10470 ===
--- generated: f23c8a58600d
+-- generated: 3c9496435733
 NS.RegisterNamedMob(10470, {
     name = "Scholomance Neophyte (Classic)",
     subtitle = "Cult of the Damned",
@@ -2068,7 +2035,6 @@ NS.RegisterNamedMob(10470, {
     summary = [=[
         Scholomance Neophytes are humans, high elves, and gnomes of the Cult of the Damned found in Scholomance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12542,
@@ -2094,7 +2060,7 @@ NS.RegisterNamedMob(10470, {
 -- === END: 10470 ===
 
 -- === ENTRY: 10471 ===
--- generated: 0ddc63a68739
+-- generated: 76dc5ea4b3aa
 NS.RegisterNamedMob(10471, {
     name = "Scholomance Acolyte (Classic)",
     subtitle = "Cult of the Damned",
@@ -2109,7 +2075,6 @@ NS.RegisterNamedMob(10471, {
     summary = [=[
         Scholomance Acolytes are elite humans, high elves, and gnomes of the Cult of the Damned found in Scholomance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -2149,7 +2114,7 @@ NS.RegisterNamedMob(10471, {
 -- === END: 10471 ===
 
 -- === ENTRY: 11598 ===
--- generated: 28be4c9afb0b
+-- generated: b4fdbc3a797c
 NS.RegisterNamedMob(11598, {
     name = "Risen Guardian",
     subtitle = "Scourge",
@@ -2162,7 +2127,6 @@ NS.RegisterNamedMob(11598, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Guardians are skeletal warriors and zombies located in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -2223,7 +2187,7 @@ NS.RegisterNamedMob(59213, {
 -- === END: 59213 ===
 
 -- === ENTRY: 10480 ===
--- generated: eaff21f1d71e
+-- generated: 088646f604d0
 NS.RegisterNamedMob(10480, {
     name = "Unstable Corpse",
     subtitle = "Zombie · Scourge",
@@ -2242,7 +2206,6 @@ NS.RegisterNamedMob(10480, {
 
         Killing them results in +5 reputation with the Argent Dawn until .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17689,
@@ -2277,7 +2240,7 @@ NS.RegisterNamedMob(58842, {
 -- === END: 58842 ===
 
 -- === ENTRY: 10498 ===
--- generated: 924ab3bbe3d4
+-- generated: 14d318b519e2
 NS.RegisterNamedMob(10498, {
     name = "Spectral Tutor",
     subtitle = "Wraith",
@@ -2290,7 +2253,6 @@ NS.RegisterNamedMob(10498, {
         { "Location", "Scholomance" },
     },
     summary = [=[Spectral Tutors are wraiths located in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12528,
@@ -2325,7 +2287,7 @@ NS.RegisterNamedMob(10498, {
 -- === END: 10498 ===
 
 -- === ENTRY: 59613 ===
--- generated: 56edf4e881ad
+-- generated: 23eb05b13ef7
 NS.RegisterNamedMob(59613, {
     name = "Professor Slate",
     subtitle = "Undead · Scourge",
@@ -2342,7 +2304,6 @@ NS.RegisterNamedMob(59613, {
     summary = [=[
         Professor Slate is a mad scientist found in the Viewing Room in the Scholomance. During the fight, he changes form.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114873,
@@ -2383,7 +2344,7 @@ NS.RegisterNamedMob(59613, {
 -- === END: 59613 ===
 
 -- === ENTRY: 10500 ===
--- generated: 97cde4eea59e
+-- generated: fcc808ee258d
 NS.RegisterNamedMob(10500, {
     name = "Spectral Teacher",
     subtitle = "Wraith · Cult of the Damned",
@@ -2398,7 +2359,6 @@ NS.RegisterNamedMob(10500, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Teachers are wraiths located in the Laboratory in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17633,
@@ -2430,7 +2390,7 @@ NS.RegisterNamedMob(10500, {
 -- === END: 10500 ===
 
 -- === ENTRY: 10499 ===
--- generated: 1949d8b84b09
+-- generated: ffa0e69995f2
 NS.RegisterNamedMob(10499, {
     name = "Spectral Researcher",
     subtitle = "Wraith · Scourge",
@@ -2446,7 +2406,6 @@ NS.RegisterNamedMob(10499, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Researchers are wraiths found in Scholomance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17631,

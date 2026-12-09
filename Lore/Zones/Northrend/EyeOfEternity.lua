@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 30249 ===
--- generated: 8d2bf5e12f1b
+-- generated: 6a0cfdeda4b4
 NS.RegisterNamedMob(30249, {
     name = "Scion of Eternity",
     subtitle = "Mage hunters",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(30249, {
     summary = [=[
         Scions of Eternity are human, blood elf, and high elf mages aligned with the Blue dragonflight found in the Eye of Eternity. They are a part of phase 2 of the Malygos encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56397,
@@ -39,7 +38,7 @@ NS.RegisterNamedMob(30249, {
 -- === END: 30249 ===
 
 -- === ENTRY: primal_rage_of_the_arcane ===
--- generated: c549c2d21f3b
+-- generated: 47c12ca928ce
 NS.RegisterNamedMob("primal_rage_of_the_arcane", {
     name = "Primal Rage of the Arcane",
     subtitle = "Arcane elemental",
@@ -53,7 +52,6 @@ NS.RegisterNamedMob("primal_rage_of_the_arcane", {
         { "Status", "Killable" },
     },
     summary = [=[Primal Rage of Arcane is an arcane elemental located in the Eye of Eternity.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237149,
@@ -73,7 +71,7 @@ NS.RegisterNamedMob("primal_rage_of_the_arcane", {
 -- === END: primal_rage_of_the_arcane ===
 
 -- === ENTRY: 119300 ===
--- generated: e274f1c7bed4
+-- generated: bf8d4eb0356d
 NS.RegisterNamedMob(119300, {
     name = "Primal Rage of Frost",
     subtitle = "Water elemental",
@@ -87,7 +85,6 @@ NS.RegisterNamedMob(119300, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Rage of Frost is a water elemental located in Eye of Eternity.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237063,
@@ -122,7 +119,7 @@ NS.RegisterNamedMob(119300, {
 -- === END: 119300 ===
 
 -- === ENTRY: 30084 ===
--- generated: 38d292177eb8
+-- generated: 286f4e7e9ea2
 NS.RegisterNamedMob(30084, {
     name = "Power Spark",
     subtitle = "Spark",
@@ -137,7 +134,6 @@ NS.RegisterNamedMob(30084, {
     summary = [=[
         Power Sparks are elite sparks summoned by Malygos inside the Eye of Eternity. They are vital for a tremendous increase in damage and must be killed near raid members however Malygos will attempt to eat the sparks because they slowly travel towards him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Power Spark",
@@ -173,7 +169,7 @@ NS.RegisterNamedMob(116839, {
 -- === END: 116839 ===
 
 -- === ENTRY: 30245 ===
--- generated: 65e09f30c27b
+-- generated: e103352252a8
 NS.RegisterNamedMob(30245, {
     name = "Nexus Lord",
     subtitle = "Mage hunters",
@@ -188,7 +184,6 @@ NS.RegisterNamedMob(30245, {
     summary = [=[
         Nexus Lords are human, blood elf, and high elf mages aligned with the Blue dragonflight found in the Eye of Eternity. They are a part of phase 2 of the Malygos encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60073,
@@ -539,7 +534,7 @@ NS.RegisterNamedMob(28859, {
 -- === END: 28859 ===
 
 -- === ENTRY: 119299 ===
--- generated: e8b085d34a49
+-- generated: 77e994ebba33
 NS.RegisterNamedMob(119299, {
     name = "Primal Rage of Fire",
     subtitle = "Fire elemental",
@@ -554,7 +549,6 @@ NS.RegisterNamedMob(119299, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Rage of Fire is a fire elemental located in Eye of Eternity.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236842,
@@ -592,7 +586,7 @@ NS.RegisterNamedMob(119299, {
 -- === END: 119299 ===
 
 -- === ENTRY: 119302 ===
--- generated: e7a0fd82cc3f
+-- generated: 7b8fa8db1568
 NS.RegisterNamedMob(119302, {
     name = "Scorchling (Eye of Eternity)",
     subtitle = "Fire elemental",
@@ -608,7 +602,6 @@ NS.RegisterNamedMob(119302, {
     summary = [=[
         Scorchlings are fire elementals summoned by the Primal Rage of Fire at the Eye of Eternity during Dispersion of the Discs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236880,
@@ -622,7 +615,7 @@ NS.RegisterNamedMob(119302, {
 -- === END: 119302 ===
 
 -- === ENTRY: 119304 ===
--- generated: d260223024a9
+-- generated: 3629f206b8a3
 NS.RegisterNamedMob(119304, {
     name = "Spark of Frost",
     subtitle = "Ice elemental",
@@ -638,7 +631,6 @@ NS.RegisterNamedMob(119304, {
     summary = [=[
         Sparks of Frost are ice elementals summoned by the Primal Rage of Frost at the Eye of Eternity during Dispersion of the Discs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237033,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 2655 ===
--- generated: c281a4bfeeb1
+-- generated: 6c5f84a2f064
 NS.RegisterNamedMob(2655, {
     name = "Green Sludge",
     subtitle = "Ooze",
@@ -23,7 +23,6 @@ NS.RegisterNamedMob(2655, {
 
         Fraggar Thundermantle wanted the sludges cleared away from Skulk Rock.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9459,
@@ -97,7 +96,7 @@ NS.RegisterNamedMob(12124, {
 -- === END: 12124 ===
 
 -- === ENTRY: 43541 ===
--- generated: 9afbb1cd4802
+-- generated: c52ee132a76d
 NS.RegisterNamedMob(43541, {
     name = "Deathstalker Invader",
     subtitle = "Forsaken · Deathstalkers, Forsaken kingdom",
@@ -114,7 +113,6 @@ NS.RegisterNamedMob(43541, {
     summary = [=[
         Deathstalker Invaders are Forsaken Deathstalkers who invade the Quel'Danil Lodge during the quest In Defense of Quel'Danil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -160,7 +158,7 @@ NS.RegisterNamedMob(42907, {
 -- === END: 42907 ===
 
 -- === ENTRY: 38016 ===
--- generated: 7303ff8b1dcd
+-- generated: 12fcc0448fb8
 NS.RegisterNamedMob(38016, {
     name = "Crown Agent",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -177,7 +175,6 @@ NS.RegisterNamedMob(38016, {
     summary = [=[
         Crown Agents are part of the Crown Chemical Company found in the Hinterlands. They were once part of the removed Crushing the Crown (Hinterlands) quest, but are still present during Love is in the Air.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -195,7 +192,7 @@ NS.RegisterNamedMob(38016, {
 -- === END: 38016 ===
 
 -- === ENTRY: 7977 ===
--- generated: 4ee9883f27ea
+-- generated: f175846f0cbb
 NS.RegisterNamedMob(7977, {
     name = "Gammerita",
     subtitle = "Turtle",
@@ -215,7 +212,6 @@ NS.RegisterNamedMob(7977, {
 
         Katoom the Angler lost his best lure to Gammerita, and also mentions that she is the leader of the Snapjaws on that coast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80604,
@@ -248,7 +244,7 @@ NS.RegisterNamedMob(7977, {
 -- === END: 7977 ===
 
 -- === ENTRY: 2923 ===
--- generated: 977adc646573
+-- generated: 6e3198156ca3
 NS.RegisterNamedMob(2923, {
     name = "Mangy Silvermane",
     subtitle = "Wolf",
@@ -262,7 +258,6 @@ NS.RegisterNamedMob(2923, {
         { "Status", "Killable" },
     },
     summary = [=[Mangy Silvermanes are wolves found in the western areas of the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8139,
@@ -302,7 +297,7 @@ NS.RegisterNamedMob(16872, {
 -- === END: 16872 ===
 
 -- === ENTRY: 107617 ===
--- generated: 69d822f6503a
+-- generated: 08290be91a90
 NS.RegisterNamedMob(107617, {
     name = "Ol' Muddle",
     subtitle = "Plagued bear",
@@ -316,7 +311,6 @@ NS.RegisterNamedMob(107617, {
         { "Status", "Killable" },
     },
     summary = [=[Ol' Muddle is a plagued bear located throughout the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87187,
@@ -335,7 +329,7 @@ NS.RegisterNamedMob(107617, {
 -- === END: 107617 ===
 
 -- === ENTRY: 8217 ===
--- generated: 0a947555315f
+-- generated: f77e3246cf10
 NS.RegisterNamedMob(8217, {
     name = "Mith'rethis the Enchanter",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -350,7 +344,6 @@ NS.RegisterNamedMob(8217, {
         { "Status", "Killable" },
     },
     summary = [=[Mith'rethis the Enchanter is a rare forest troll who wanders Jintha'Alor in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3443,
@@ -380,7 +373,7 @@ NS.RegisterNamedMob(8217, {
 -- === END: 8217 ===
 
 -- === ENTRY: 2656 ===
--- generated: 4b667f5c84db
+-- generated: d86981e28f3d
 NS.RegisterNamedMob(2656, {
     name = "Jade Ooze",
     subtitle = "Ooze",
@@ -393,7 +386,6 @@ NS.RegisterNamedMob(2656, {
         { "Location", "Hinterlands" },
     },
     summary = [=[Jade Oozes can be found at the Skulk Rock in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6907,
@@ -499,7 +491,7 @@ NS.RegisterNamedMob(2658, {
 -- === END: 2658 ===
 
 -- === ENTRY: 42919 ===
--- generated: babf2710f382
+-- generated: ca81b51b4748
 NS.RegisterNamedMob(42919, {
     name = "Qiaga the Keeper",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -517,7 +509,6 @@ NS.RegisterNamedMob(42919, {
     summary = [=[
         Qiaga the Keeper is a forest troll atop the Altar of Zul in the Hinterlands. She's a high priestess of the spider loa Shadra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -550,7 +541,7 @@ NS.RegisterNamedMob(42919, {
 -- === END: 42919 ===
 
 -- === ENTRY: 8215 ===
--- generated: 4caef76f0776
+-- generated: f28384ed5617
 NS.RegisterNamedMob(8215, {
     name = "Grimungous",
     subtitle = "Mountain giant",
@@ -564,7 +555,6 @@ NS.RegisterNamedMob(8215, {
         { "Status", "Killable" },
     },
     summary = [=[Grimungous is a rare mountain giant found in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5568,
@@ -587,7 +577,7 @@ NS.RegisterNamedMob(8215, {
 -- === END: 8215 ===
 
 -- === ENTRY: 8213 ===
--- generated: ad238e272d1a
+-- generated: d577e629b7d6
 NS.RegisterNamedMob(8213, {
     name = "Ironback",
     subtitle = "Turtle",
@@ -601,7 +591,6 @@ NS.RegisterNamedMob(8213, {
         { "Status", "Killable" },
     },
     summary = [=[Ironback is a rare turtle located at the shore below the Overlook Cliffs in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79840,
@@ -643,7 +632,7 @@ NS.RegisterNamedMob("jade_oozeling", {
 -- === END: jade_oozeling ===
 
 -- === ENTRY: 121821 ===
--- generated: 3d91ea764d60
+-- generated: 61f65b85bccb
 NS.RegisterNamedMob(121821, {
     name = "Lethon (Anniversary)",
     subtitle = "Green dragon",
@@ -657,7 +646,6 @@ NS.RegisterNamedMob(121821, {
         { "Status", "Killable" },
     },
     summary = [=[Lethon is a green dragon that is a part of WoW's Anniversary.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243433,
@@ -726,7 +714,7 @@ NS.RegisterNamedMob(121821, {
 -- === END: 121821 ===
 
 -- === ENTRY: 8210 ===
--- generated: 2e3d112bc611
+-- generated: 5d03b797e0b7
 NS.RegisterNamedMob(8210, {
     name = "Razortalon",
     subtitle = "Owlkin",
@@ -740,7 +728,6 @@ NS.RegisterNamedMob(8210, {
         { "Status", "Killable" },
     },
     summary = [=[Razortalon is a rare moonkin found in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15798,
@@ -768,7 +755,7 @@ NS.RegisterNamedMob(8210, {
 -- === END: 8210 ===
 
 -- === ENTRY: 8211 ===
--- generated: 22ebb54e6c27
+-- generated: eb867b0479a9
 NS.RegisterNamedMob(8211, {
     name = "Old Cliff Jumper",
     subtitle = "Timber wolf",
@@ -784,7 +771,6 @@ NS.RegisterNamedMob(8211, {
     summary = [=[
         Old Cliff Jumper is a rare timber wolf located around the hay stacks at Featherbeard's Hovel in the Hinterlands. He possesses a unique dark greyish skin and is occasionally tamed by hunters due to his distinct look. However now The Lone Hunter shares the same skin, albeit transparent when summoned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3264,
@@ -808,7 +794,7 @@ NS.RegisterNamedMob(8211, {
 -- === END: 8211 ===
 
 -- === ENTRY: 8219 ===
--- generated: e404a5a3a642
+-- generated: ac2a81d9ccc0
 NS.RegisterNamedMob(8219, {
     name = "Zul'arek Hatefowler",
     subtitle = "Forest troll · Witherbark tribe",
@@ -825,7 +811,6 @@ NS.RegisterNamedMob(8219, {
     summary = [=[
         Zul'arek Hatefowler is a rare forest troll found at Zun'watha in the Hinterlands, which is found east of Aerie Peak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17228,
@@ -843,7 +828,7 @@ NS.RegisterNamedMob(8219, {
 -- === END: 8219 ===
 
 -- === ENTRY: 42877 ===
--- generated: 7ccdebb14039
+-- generated: df9dad950b54
 NS.RegisterNamedMob(42877, {
     name = "Morta'gya the Keeper",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -861,7 +846,6 @@ NS.RegisterNamedMob(42877, {
     summary = [=[
         Morta'gya the Keeper is a forest troll found at the end of the cave atop Jintha'Alor in the Hinterlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Word",
@@ -878,7 +862,7 @@ NS.RegisterNamedMob(42877, {
 -- === END: 42877 ===
 
 -- === ENTRY: 8216 ===
--- generated: 0ab7f1cbf437
+-- generated: 1fe7bd04b5ad
 NS.RegisterNamedMob(8216, {
     name = "Retherokk the Berserker",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -897,7 +881,6 @@ NS.RegisterNamedMob(8216, {
 
         Prior to the removal of the Wildhammer Clan with which reputation could be obtained, Retherokk was notable as the only non-elite forest troll that gave more than 1 or 2 reputation at level 60.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -920,7 +903,7 @@ NS.RegisterNamedMob(8216, {
 -- === END: 8216 ===
 
 -- === ENTRY: 8212 ===
--- generated: 37d7a287ee55
+-- generated: 0c1df92c1a46
 NS.RegisterNamedMob(8212, {
     name = "The Reak",
     subtitle = "Ooze",
@@ -934,7 +917,6 @@ NS.RegisterNamedMob(8212, {
         { "Status", "Killable" },
     },
     summary = [=[The Reak is a rare ooze found in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7279,
@@ -959,7 +941,7 @@ NS.RegisterNamedMob(8212, {
 -- === END: 8212 ===
 
 -- === ENTRY: 2929 ===
--- generated: 6b46d687ffc5
+-- generated: 5d0999ac700b
 NS.RegisterNamedMob(2929, {
     name = "Savage Owlbeast",
     subtitle = "Owlbeast",
@@ -973,7 +955,6 @@ NS.RegisterNamedMob(2929, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Owlbeasts are owlbeasts located in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7938,
@@ -1005,7 +986,7 @@ NS.RegisterNamedMob(2929, {
 -- === END: 2929 ===
 
 -- === ENTRY: 42724 ===
--- generated: 906383b009c9
+-- generated: 9fe9e0c900b5
 NS.RegisterNamedMob(42724, {
     name = "Umboda Three-Heads",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1020,7 +1001,6 @@ NS.RegisterNamedMob(42724, {
         { "Status", "Killable" },
     },
     summary = [=[Umboda Three-Heads is a forest troll found in Jintha'Alor of the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1052,7 +1032,7 @@ NS.RegisterNamedMob(42724, {
 -- === END: 42724 ===
 
 -- === ENTRY: 42879 ===
--- generated: c0e9f4f2366c
+-- generated: 2393e3c016fe
 NS.RegisterNamedMob(42879, {
     name = "Spawn of Shadra",
     subtitle = "Spider",
@@ -1066,7 +1046,6 @@ NS.RegisterNamedMob(42879, {
         { "Status", "Killable" },
     },
     summary = [=[Spawns of Shadra are spiders found in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85278,
@@ -1087,7 +1066,7 @@ NS.RegisterNamedMob(42879, {
 -- === END: 42879 ===
 
 -- === ENTRY: 2926 ===
--- generated: b9a42fc5677d
+-- generated: 9d9859452e70
 NS.RegisterNamedMob(2926, {
     name = "Silvermane Stalker",
     subtitle = "Wolf",
@@ -1101,7 +1080,6 @@ NS.RegisterNamedMob(2926, {
         { "Status", "Killable" },
     },
     summary = [=[Silvermane Stalkers are wolves found in the eastern area of the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7367,
@@ -1144,7 +1122,7 @@ NS.RegisterNamedMob(42689, {
 -- === END: 42689 ===
 
 -- === ENTRY: 2505 ===
--- generated: d52ebbbf96d4
+-- generated: 144e3eddd5f6
 NS.RegisterNamedMob(2505, {
     name = "Saltwater Snapjaw",
     subtitle = "Turtle",
@@ -1160,7 +1138,6 @@ NS.RegisterNamedMob(2505, {
     summary = [=[
         Saltwater Snapjaws are turtles found on the coast of The Overlook Cliffs, in The Hinterlands. Access to this area is from a path near Jintha'alor , by jumping off the waterfall or from Revantusk Village
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80604,
@@ -1191,7 +1168,7 @@ NS.RegisterNamedMob(2505, {
 -- === END: 2505 ===
 
 -- === ENTRY: 2924 ===
--- generated: 222bd497cd93
+-- generated: 4f81a44b5c5b
 NS.RegisterNamedMob(2924, {
     name = "Silvermane Wolf",
     subtitle = "Wolf",
@@ -1205,7 +1182,6 @@ NS.RegisterNamedMob(2924, {
         { "Status", "Killable" },
     },
     summary = [=[Silvermane Wolves are wolves found in the western areas of the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32919,
@@ -1223,7 +1199,7 @@ NS.RegisterNamedMob(2924, {
 -- === END: 2924 ===
 
 -- === ENTRY: 2927 ===
--- generated: d71db7dc103e
+-- generated: 9ebb40cd4e44
 NS.RegisterNamedMob(2927, {
     name = "Vicious Owlbeast",
     subtitle = "Wildkin",
@@ -1237,7 +1213,6 @@ NS.RegisterNamedMob(2927, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Owlbeasts are wildkin found in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85257,
@@ -1260,7 +1235,7 @@ NS.RegisterNamedMob(2927, {
 -- === END: 2927 ===
 
 -- === ENTRY: 42913 ===
--- generated: bcfb85f5a341
+-- generated: cef80fc97ef8
 NS.RegisterNamedMob(42913, {
     name = "Shadraspawn Venomspitter",
     subtitle = "Spider",
@@ -1277,7 +1252,6 @@ NS.RegisterNamedMob(42913, {
 
         As their name says, they are the spawn of the loa Shadra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6917,
@@ -1291,7 +1265,7 @@ NS.RegisterNamedMob(42913, {
 -- === END: 42913 ===
 
 -- === ENTRY: 2639 ===
--- generated: d992ea0e01fa
+-- generated: 10906de31855
 NS.RegisterNamedMob(2639, {
     name = "Vilebranch Axe Thrower",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1308,7 +1282,6 @@ NS.RegisterNamedMob(2639, {
     summary = [=[
         Vilebranch Axe Thrower is a forest troll with the Vilebranch tribe located near the Altar of Zul in the Hinterlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10277,
@@ -1322,7 +1295,7 @@ NS.RegisterNamedMob(2639, {
 -- === END: 2639 ===
 
 -- === ENTRY: 2925 ===
--- generated: 258dd85afcf3
+-- generated: f934904b0cb4
 NS.RegisterNamedMob(2925, {
     name = "Silvermane Howler",
     subtitle = "Wolf",
@@ -1336,7 +1309,6 @@ NS.RegisterNamedMob(2925, {
         { "Status", "Killable" },
     },
     summary = [=[Silvermane Howlers are wolves found in the central area of the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3149,
@@ -1359,7 +1331,7 @@ NS.RegisterNamedMob(2925, {
 -- === END: 2925 ===
 
 -- === ENTRY: 2648 ===
--- generated: c3f22df7c3d7
+-- generated: b11b16409a9b
 NS.RegisterNamedMob(2648, {
     name = "Vilebranch Aman'zasi Guard",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1374,7 +1346,6 @@ NS.RegisterNamedMob(2648, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebranch Aman'zasi Guard is a forest troll found in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8242,
@@ -1392,7 +1363,7 @@ NS.RegisterNamedMob(2648, {
 -- === END: 2648 ===
 
 -- === ENTRY: 4465 ===
--- generated: 68be59625894
+-- generated: 67dfa03c22f8
 NS.RegisterNamedMob(4465, {
     name = "Vilebranch Warrior",
     subtitle = "Forest troll",
@@ -1406,7 +1377,6 @@ NS.RegisterNamedMob(4465, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebranch Warriors are found at Jintha'alor in The Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -1459,7 +1429,7 @@ NS.RegisterNamedMob(8996, {
 -- === END: 8996 ===
 
 -- === ENTRY: 8218 ===
--- generated: c7c4dfa8327e
+-- generated: 6dc77dd826d4
 NS.RegisterNamedMob(8218, {
     name = "Witherheart the Stalker",
     subtitle = "Forest troll",
@@ -1475,7 +1445,6 @@ NS.RegisterNamedMob(8218, {
     summary = [=[
         Witherheart the Stalker is a rare forest troll found at Shadra'Alor in the Hinterlands. He uses stealth, so be sure to listen for the typical stealth sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22766,
@@ -1493,7 +1462,7 @@ NS.RegisterNamedMob(8218, {
 -- === END: 8218 ===
 
 -- === ENTRY: 14748 ===
--- generated: 5e28f1f4f533
+-- generated: 6698c0515043
 NS.RegisterNamedMob(14748, {
     name = "Vilebranch Kidnapper",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1510,7 +1479,6 @@ NS.RegisterNamedMob(14748, {
     summary = [=[
         Vilebranch Kidnappers are forest trolls who appear when Lard's Picnic Basket is messed with in the Hinterlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7160,
@@ -1538,7 +1506,7 @@ NS.RegisterNamedMob(14748, {
 -- === END: 14748 ===
 
 -- === ENTRY: 2645 ===
--- generated: 7405b5f091e9
+-- generated: c518a9380456
 NS.RegisterNamedMob(2645, {
     name = "Vilebranch Shadow Hunter",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1553,7 +1521,6 @@ NS.RegisterNamedMob(2645, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebranch Shadow Hunters are forest trolls found at Jintha'Alor in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75439,
@@ -1587,7 +1554,7 @@ NS.RegisterNamedMob(2645, {
 -- === END: 2645 ===
 
 -- === ENTRY: 2640 ===
--- generated: 06b98450b764
+-- generated: b492184d3f97
 NS.RegisterNamedMob(2640, {
     name = "Vilebranch Witch Doctor",
     subtitle = "Forest troll",
@@ -1601,7 +1568,6 @@ NS.RegisterNamedMob(2640, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebranch Witch Doctors are forest trolls found at Jintha'alor in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18503,
@@ -1631,7 +1597,7 @@ NS.RegisterNamedMob(2640, {
 -- === END: 2640 ===
 
 -- === ENTRY: 2642 ===
--- generated: 507c6c160f68
+-- generated: 144bacba7f7e
 NS.RegisterNamedMob(2642, {
     name = "Vilebranch Shadowcaster",
     subtitle = "Forest troll",
@@ -1647,7 +1613,6 @@ NS.RegisterNamedMob(2642, {
     summary = [=[
         Vilebranch Shadowcasters are found at Jintha'alor in the Hinterlands. They are considered dangerous and summon foul spirits from beyond the world.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -1674,7 +1639,7 @@ NS.RegisterNamedMob(2642, {
 -- === END: 2642 ===
 
 -- === ENTRY: 4466 ===
--- generated: a3398c71965f
+-- generated: f3fe7875d01b
 NS.RegisterNamedMob(4466, {
     name = "Vilebranch Scalper",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1689,7 +1654,6 @@ NS.RegisterNamedMob(4466, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebranch Scalpers are forest trolls found at the Altar of Zul in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81705,
@@ -1710,7 +1674,7 @@ NS.RegisterNamedMob(4466, {
 -- === END: 4466 ===
 
 -- === ENTRY: 4467 ===
--- generated: a18c8c4f4a8d
+-- generated: e828ebbed4c4
 NS.RegisterNamedMob(4467, {
     name = "Vilebranch Soothsayer",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1725,7 +1689,6 @@ NS.RegisterNamedMob(4467, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebranch Soothsayers are forest trolls found at the Altar of Zul in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20824,
@@ -1743,7 +1706,7 @@ NS.RegisterNamedMob(4467, {
 -- === END: 4467 ===
 
 -- === ENTRY: 2647 ===
--- generated: 31e5f5323449
+-- generated: 547a651bbbd1
 NS.RegisterNamedMob(2647, {
     name = "Vilebranch Soul Eater",
     subtitle = "Forest troll",
@@ -1756,7 +1719,6 @@ NS.RegisterNamedMob(2647, {
         { "Location", "Hinterlands" },
     },
     summary = [=[Vilebranch Soul Eaters are forest trolls found in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Offering",
@@ -1784,7 +1746,7 @@ NS.RegisterNamedMob(2647, {
 -- === END: 2647 ===
 
 -- === ENTRY: 2644 ===
--- generated: 99a8fb8fe674
+-- generated: 7f00925440dc
 NS.RegisterNamedMob(2644, {
     name = "Vilebranch Hideskinner",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1801,7 +1763,6 @@ NS.RegisterNamedMob(2644, {
     summary = [=[
         Vilebranch Hideskinners, part of the Vilebranch tribe, are forest trolls found throughout the 4th and 5th levels of Jintha'Alor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -1851,7 +1812,7 @@ NS.RegisterNamedMob(2681, {
 -- === END: 2681 ===
 
 -- === ENTRY: 2643 ===
--- generated: 7e2b0260307f
+-- generated: 41c37835337c
 NS.RegisterNamedMob(2643, {
     name = "Vilebranch Berserker",
     subtitle = "Forest troll",
@@ -1865,7 +1826,6 @@ NS.RegisterNamedMob(2643, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebranch Berserkers are forest trolls found in Jintha'Alor in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1921,7 +1881,7 @@ NS.RegisterNamedMob(2680, {
 -- === END: 2680 ===
 
 -- === ENTRY: 42901 ===
--- generated: 7b8282d38b6a
+-- generated: f3d151f795eb
 NS.RegisterNamedMob(42901, {
     name = "Vilebranch Broodguard",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1936,7 +1896,6 @@ NS.RegisterNamedMob(42901, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebranch Broodguards are forest trolls located in Agol'watha in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -1955,7 +1914,7 @@ NS.RegisterNamedMob(42901, {
 -- === END: 42901 ===
 
 -- === ENTRY: 43891 ===
--- generated: f6b8863c5fa5
+-- generated: 4aa3ea4ea632
 NS.RegisterNamedMob(43891, {
     name = "Vilebranch Zealot",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -1970,7 +1929,6 @@ NS.RegisterNamedMob(43891, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebranch Zealots are forest trolls located in Shadra'Alor in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84534,
@@ -1989,7 +1947,7 @@ NS.RegisterNamedMob(43891, {
 -- === END: 43891 ===
 
 -- === ENTRY: 2646 ===
--- generated: f694d37b13eb
+-- generated: 612f1930609c
 NS.RegisterNamedMob(2646, {
     name = "Vilebranch Blood Drinker",
     subtitle = "Forest troll · Vilebranch tribe",
@@ -2006,7 +1964,6 @@ NS.RegisterNamedMob(2646, {
     summary = [=[
         Vilebranch Blood Drinkers are forest trolls found at Jintha'Alor in the Hinterlands. They use blood magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11015,
@@ -2032,7 +1989,7 @@ NS.RegisterNamedMob(2646, {
 -- === END: 2646 ===
 
 -- === ENTRY: 2641 ===
--- generated: 021b31595013
+-- generated: 27940e45d0f5
 NS.RegisterNamedMob(2641, {
     name = "Vilebranch Headhunter",
     subtitle = "Forest troll",
@@ -2046,7 +2003,6 @@ NS.RegisterNamedMob(2641, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebranch Headhunters are forest trolls found at Jintha'alor in the Hinterlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7357,

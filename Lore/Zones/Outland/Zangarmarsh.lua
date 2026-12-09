@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 20088 ===
--- generated: 8044eb66db00
+-- generated: ce9e295688e6
 NS.RegisterNamedMob(20088, {
     name = "Bloodscale Overseer",
     subtitle = "Naga · Bloodscale tribe",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(20088, {
     summary = [=[
         Bloodscale Overseers are naga found at the Bloodscale Grounds in Zangarmarsh. If you aggro one of them, they will call a Wrekt Slave for help, which will attack you until the Bloodscale Overseer is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34812,
@@ -55,7 +54,7 @@ NS.RegisterNamedMob(20088, {
 -- === END: 20088 ===
 
 -- === ENTRY: 18117 ===
--- generated: 77fa39887d87
+-- generated: e4eef04180ba
 NS.RegisterNamedMob(18117, {
     name = "Ango'rosh Ogre",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -70,7 +69,6 @@ NS.RegisterNamedMob(18117, {
         { "Status", "Killable" },
     },
     summary = [=[Ango'rosh Ogres are ogres located at the Hewn Bog in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -100,7 +98,7 @@ NS.RegisterNamedMob(18117, {
 -- === END: 18117 ===
 
 -- === ENTRY: 18119 ===
--- generated: 7fd4c0c57e95
+-- generated: 04a7e40ad6dc
 NS.RegisterNamedMob(18119, {
     name = "Ango'rosh Brute",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -115,7 +113,6 @@ NS.RegisterNamedMob(18119, {
         { "Status", "Killable" },
     },
     summary = [=[Ango'rosh Brutes are ogres located at the Ango'rosh Grounds in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -134,7 +131,7 @@ NS.RegisterNamedMob(18119, {
 -- === END: 18119 ===
 
 -- === ENTRY: 20444 ===
--- generated: 5680c62c1464
+-- generated: 9bf428cd5748
 NS.RegisterNamedMob(20444, {
     name = "Ango'rosh Shadowmage",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -149,7 +146,6 @@ NS.RegisterNamedMob(20444, {
         { "Status", "Killable" },
     },
     summary = [=[Ango'rosh Shadowmages are ogre magi located inside the cave at Ango'rosh Stronghold in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -209,7 +205,7 @@ NS.RegisterNamedMob(20090, {
 -- === END: 20090 ===
 
 -- === ENTRY: 18127 ===
--- generated: 6316b08e1376
+-- generated: c898b0356447
 NS.RegisterNamedMob(18127, {
     name = "Bog Lord",
     subtitle = "Fungal giant",
@@ -223,7 +219,6 @@ NS.RegisterNamedMob(18127, {
         { "Status", "Killable" },
     },
     summary = [=[Bog Lord are fungal giants found at Quagg Ridge in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32077,
@@ -251,7 +246,7 @@ NS.RegisterNamedMob(18127, {
 -- === END: 18127 ===
 
 -- === ENTRY: 18283 ===
--- generated: aa916592f4db
+-- generated: 7071a4d9e824
 NS.RegisterNamedMob(18283, {
     name = "Blacksting",
     subtitle = "Firefly",
@@ -267,7 +262,6 @@ NS.RegisterNamedMob(18283, {
     summary = [=[
         Blacksting is a firefly that flies around the northeast corner of Feralfen Village in Zangarmarsh. It occasionally uses a debuff called "Black Blood" which prevents stealth, reduces stats by 10%, reduces damage taken by 10%, and turns your character solid black. It lasts 1 minute.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35331,
@@ -301,7 +295,7 @@ NS.RegisterNamedMob(18283, {
 -- === END: 18283 ===
 
 -- === ENTRY: 18118 ===
--- generated: 759b29a0756e
+-- generated: 05a66de3791b
 NS.RegisterNamedMob(18118, {
     name = "Ango'rosh Shaman",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -316,7 +310,6 @@ NS.RegisterNamedMob(18118, {
         { "Status", "Killable" },
     },
     summary = [=[Ango'rosh Shaman are ogre magi located at the Hewn Bog in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -366,7 +359,7 @@ NS.RegisterNamedMob(18118, {
 -- === END: 18118 ===
 
 -- === ENTRY: 18089 ===
--- generated: 86b46eeda9b8
+-- generated: 81b6bd934822
 NS.RegisterNamedMob(18089, {
     name = "Bloodscale Slavedriver",
     subtitle = "Naga · Bloodscale tribe",
@@ -383,7 +376,6 @@ NS.RegisterNamedMob(18089, {
     summary = [=[
         Bloodscale Slavedrivers are naga located at the Bloodscale Enclave in Zangarmarsh. When aggroed, they call a Wrekt Slave to attack the attacker until the Slavedriver is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -416,7 +408,7 @@ NS.RegisterNamedMob(18089, {
 -- === END: 18089 ===
 
 -- === ENTRY: 18682 ===
--- generated: c9a66de5dbf8
+-- generated: bbbffa4895d7
 NS.RegisterNamedMob(18682, {
     name = "Bog Lurker",
     subtitle = "Marsh beast",
@@ -430,7 +422,6 @@ NS.RegisterNamedMob(18682, {
         { "Status", "Killable" },
     },
     summary = [=[Bog Lurker is a rare marsh beast found in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34163,
@@ -466,7 +457,7 @@ NS.RegisterNamedMob(18682, {
 -- === END: 18682 ===
 
 -- === ENTRY: 18121 ===
--- generated: e160998a9f96
+-- generated: e359de10c083
 NS.RegisterNamedMob(18121, {
     name = "Ango'rosh Souleater",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -481,7 +472,6 @@ NS.RegisterNamedMob(18121, {
         { "Status", "Killable" },
     },
     summary = [=[Ango'rosh Souleaters are ogre mages located at the Ango'rosh Stronghold in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -514,7 +504,7 @@ NS.RegisterNamedMob(18121, {
 -- === END: 18121 ===
 
 -- === ENTRY: 20089 ===
--- generated: 9ec66cc249f0
+-- generated: 18bd84d6b706
 NS.RegisterNamedMob(20089, {
     name = "Bloodscale Wavecaller",
     subtitle = "Naga · Bloodscale tribe",
@@ -529,7 +519,6 @@ NS.RegisterNamedMob(20089, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodscale Wavecallers are naga found at the Bloodscale Grounds in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -566,7 +555,7 @@ NS.RegisterNamedMob(20089, {
 -- === END: 20089 ===
 
 -- === ENTRY: 18088 ===
--- generated: 6a1eda0a4a51
+-- generated: fcac743b712b
 NS.RegisterNamedMob(18088, {
     name = "Bloodscale Enchantress",
     subtitle = "Naga · Bloodscale tribe",
@@ -581,7 +570,6 @@ NS.RegisterNamedMob(18088, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodscale Enchantresses are naga located at the Bloodscale Enclave in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34446,
@@ -622,7 +610,7 @@ NS.RegisterNamedMob(18088, {
 -- === END: 18088 ===
 
 -- === ENTRY: 20197 ===
--- generated: 4598259cc0f9
+-- generated: ffbbb0ff68ef
 NS.RegisterNamedMob(20197, {
     name = "Bogflare Needler",
     subtitle = "Firefly",
@@ -636,7 +624,6 @@ NS.RegisterNamedMob(20197, {
         { "Status", "Killable" },
     },
     summary = [=[Bogflare Needlers are fireflies found along the northern coast of Serpent Lake in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35328,
@@ -661,7 +648,7 @@ NS.RegisterNamedMob(20197, {
 -- === END: 20197 ===
 
 -- === ENTRY: 20442 ===
--- generated: 78c40cb647fc
+-- generated: 8e4b3a137596
 NS.RegisterNamedMob(20442, {
     name = "Captain Bo'kar",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -676,7 +663,6 @@ NS.RegisterNamedMob(20442, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Bo'kar is an ogre located on a watch tower at the Ango'rosh Grounds in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35491,
@@ -699,7 +685,7 @@ NS.RegisterNamedMob(20442, {
 -- === END: 20442 ===
 
 -- === ENTRY: 19732 ===
--- generated: 101ca0243a91
+-- generated: cfdff734201a
 NS.RegisterNamedMob(19732, {
     name = "Ango'rosh Warlock",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -714,7 +700,6 @@ NS.RegisterNamedMob(19732, {
         { "Status", "Killable" },
     },
     summary = [=[Ango'rosh Warlocks are ogre magi located at the Ango'rosh Grounds in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13787,
@@ -745,7 +730,7 @@ NS.RegisterNamedMob(19732, {
 -- === END: 19732 ===
 
 -- === ENTRY: 18120 ===
--- generated: 0ed83785756c
+-- generated: 8325f7c09ee8
 NS.RegisterNamedMob(18120, {
     name = "Ango'rosh Mauler",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -762,7 +747,6 @@ NS.RegisterNamedMob(18120, {
     summary = [=[
         Ango'rosh Maulers are ogres located at the Ango'rosh Stronghold in Zangarmarsh. Looting a Box of Mushrooms causes an Ango'rosh Mauler to appear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14895,
@@ -786,7 +770,7 @@ NS.RegisterNamedMob(18120, {
 -- === END: 18120 ===
 
 -- === ENTRY: 20443 ===
--- generated: 3542dffec4e1
+-- generated: 5411a6569746
 NS.RegisterNamedMob(20443, {
     name = "Ango'rosh Sentry",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -801,7 +785,6 @@ NS.RegisterNamedMob(20443, {
         { "Status", "Killable" },
     },
     summary = [=[Ango'rosh Sentries are ogres found at the Ango'rosh Grounds in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -854,7 +837,7 @@ NS.RegisterNamedMob(20792, {
 -- === END: 20792 ===
 
 -- === ENTRY: 20196 ===
--- generated: 899662452fc9
+-- generated: 9b01066c7de8
 NS.RegisterNamedMob(20196, {
     name = "Bloodthirsty Marshfang",
     subtitle = "Nether ray",
@@ -868,7 +851,6 @@ NS.RegisterNamedMob(20196, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodthirsty Marshfangs are nether rays located in central Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17008,
@@ -896,7 +878,7 @@ NS.RegisterNamedMob(20196, {
 -- === END: 20196 ===
 
 -- === ENTRY: 18116 ===
--- generated: 179fcff36623
+-- generated: ceba65ee2635
 NS.RegisterNamedMob(18116, {
     name = "Daggerfen Assassin",
     subtitle = "Lost One · Daggerfen",
@@ -911,7 +893,6 @@ NS.RegisterNamedMob(18116, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerfen Assassins are Lost Ones found at Daggerfen Village in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22766,
@@ -937,7 +918,7 @@ NS.RegisterNamedMob(18116, {
 -- === END: 18116 ===
 
 -- === ENTRY: 19733 ===
--- generated: 5e2c3ea06671
+-- generated: 91acbc356bb9
 NS.RegisterNamedMob(19733, {
     name = "Daggerfen Servant",
     subtitle = "Lost One · Daggerfen",
@@ -952,7 +933,6 @@ NS.RegisterNamedMob(19733, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerfen Servants are Lost Ones guarding Chieftain Mummaki at Daggerfen Village in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35207,
@@ -971,7 +951,7 @@ NS.RegisterNamedMob(19733, {
 -- === END: 19733 ===
 
 -- === ENTRY: 19946 ===
--- generated: 0f751eb7c9e3
+-- generated: 3861debf4462
 NS.RegisterNamedMob(19946, {
     name = "Darkcrest Slaver",
     subtitle = "Naga · Darkcrest tribe",
@@ -988,7 +968,6 @@ NS.RegisterNamedMob(19946, {
     summary = [=[
         Darkcrest Slavers are naga found at the Darkcrest Shore in Zangarmarsh. When aggroed, they will call a nearby Dreghood Drudge to attack the attacker until the Slaver is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -1019,7 +998,7 @@ NS.RegisterNamedMob(19946, {
 -- === END: 19946 ===
 
 -- === ENTRY: 18086 ===
--- generated: 96801f158700
+-- generated: a817721b7d1a
 NS.RegisterNamedMob(18086, {
     name = "Darkcrest Taskmaster",
     subtitle = "Naga · Darkcrest tribe",
@@ -1036,7 +1015,6 @@ NS.RegisterNamedMob(18086, {
     summary = [=[
         Darkcrest Taskmasters are naga found at the Darkcrest Enclave in Zangarmarsh. When aggroed, they will call a nearby Dreghood Drudge to attack the attacker until the Taskmaster is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34812,
@@ -1067,7 +1045,7 @@ NS.RegisterNamedMob(18086, {
 -- === END: 18086 ===
 
 -- === ENTRY: 18134 ===
--- generated: b4cd8553d102
+-- generated: f17e58f6e724
 NS.RegisterNamedMob(18134, {
     name = "Fen Strider",
     subtitle = "Spore walker",
@@ -1081,7 +1059,6 @@ NS.RegisterNamedMob(18134, {
         { "Status", "Killable" },
     },
     summary = [=[Fen Striders are spore walkers found in eastern and central Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33628,
@@ -1107,7 +1084,7 @@ NS.RegisterNamedMob(18134, {
 -- === END: 18134 ===
 
 -- === ENTRY: 18115 ===
--- generated: e1387890d5f0
+-- generated: de6308f005f2
 NS.RegisterNamedMob(18115, {
     name = "Daggerfen Muckdweller",
     subtitle = "Lost One · Daggerfen",
@@ -1122,7 +1099,6 @@ NS.RegisterNamedMob(18115, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerfen Muckdwellers are Lost Ones found at Daggerfen Village in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35201,
@@ -1145,7 +1121,7 @@ NS.RegisterNamedMob(18115, {
 -- === END: 18115 ===
 
 -- === ENTRY: 18281 ===
--- generated: fc3774edc015
+-- generated: bfbc8177a1c7
 NS.RegisterNamedMob(18281, {
     name = "Boglash",
     subtitle = "Spore walker",
@@ -1159,7 +1135,6 @@ NS.RegisterNamedMob(18281, {
         { "Status", "Killable" },
     },
     summary = [=[Boglash is a spore walker found in Zangarmarsh at the rivers just south of Cenarion Refuge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35493,
@@ -1187,7 +1162,7 @@ NS.RegisterNamedMob(18281, {
 -- === END: 18281 ===
 
 -- === ENTRY: 20198 ===
--- generated: 11470218d045
+-- generated: f560e3112d30
 NS.RegisterNamedMob(20198, {
     name = "Fenglow Stinger",
     subtitle = "Firefly",
@@ -1204,7 +1179,6 @@ NS.RegisterNamedMob(20198, {
     summary = [=[
         Fenglow Stingers are fireflies found along the western coast of Sporewind Lake and directly south of Sporeggar in Zangarmarsh. Neutral, untargetable fireflies also buzz around the main building of the Cenarion Refuge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35325,
@@ -1231,7 +1205,7 @@ NS.RegisterNamedMob(20198, {
 -- === END: 20198 ===
 
 -- === ENTRY: 19947 ===
--- generated: 5e3d94c41ab3
+-- generated: 33baa4297568
 NS.RegisterNamedMob(19947, {
     name = "Darkcrest Sorceress",
     subtitle = "Naga · Darkcrest tribe",
@@ -1250,7 +1224,6 @@ NS.RegisterNamedMob(19947, {
 
         It is a straightforward fight except when chunks of ice start to be summoned around you. Jump out of the circle they make or you will be helplessly frozen for a bit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -1296,7 +1269,7 @@ NS.RegisterNamedMob(19947, {
 -- === END: 19947 ===
 
 -- === ENTRY: 20292 ===
--- generated: 207582f8bd1b
+-- generated: 9cf4023691e1
 NS.RegisterNamedMob(20292, {
     name = "Marsh Baron Brok",
     subtitle = "Marsh beast",
@@ -1312,7 +1285,6 @@ NS.RegisterNamedMob(20292, {
     summary = [=[
         Marsh Baron Brok is a marsh beast located at the Lagoon in Zangarmarsh. Although it looks like an elemental, it is somehow a humanoid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8142,
@@ -1338,7 +1310,7 @@ NS.RegisterNamedMob(20292, {
 -- === END: 20292 ===
 
 -- === ENTRY: 18681 ===
--- generated: b014633dc0cf
+-- generated: 3c814227d9f4
 NS.RegisterNamedMob(18681, {
     name = "Coilfang Emissary",
     subtitle = "Naga · Coilfang tribe",
@@ -1353,7 +1325,6 @@ NS.RegisterNamedMob(18681, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Emissary is a rare mob naga found in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33860,
@@ -1444,7 +1415,7 @@ NS.RegisterNamedMob(20079, {
 -- === END: 20079 ===
 
 -- === ENTRY: 20295 ===
--- generated: 74ba940899ef
+-- generated: ce658dd7b290
 NS.RegisterNamedMob(20295, {
     name = "Bogstrok Crusher",
     subtitle = "Lobstrok",
@@ -1458,7 +1429,6 @@ NS.RegisterNamedMob(20295, {
         { "Status", "Killable" },
     },
     summary = [=[Bogstrok Crushers are lobstrok found at Marshlight Lake in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21055,
@@ -1476,7 +1446,7 @@ NS.RegisterNamedMob(20295, {
 -- === END: 20295 ===
 
 -- === ENTRY: 18122 ===
--- generated: a70bf5b4fd56
+-- generated: f8df321d9d7b
 NS.RegisterNamedMob(18122, {
     name = "Dreghood Drudge",
     subtitle = "Broken · Dreghood tribe, Darkcrest tribe (enslaved)",
@@ -1493,7 +1463,6 @@ NS.RegisterNamedMob(18122, {
     summary = [=[
         Dreghood Drudges are Broken found at the Darkcrest Enclave and Darkcrest Shore in Zangarmarsh. Upon aggroing nearby Darkcrest Slavers or Darkcrest Taskmasters, these Broken will be called upon to assist. If they are still alive when those naga are killed, they will stop attacking.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34788,
@@ -1511,7 +1480,7 @@ NS.RegisterNamedMob(18122, {
 -- === END: 18122 ===
 
 -- === ENTRY: 20270 ===
--- generated: f9ba4417a3bb
+-- generated: f7ac128fe8ca
 NS.RegisterNamedMob(20270, {
     name = "Feralfen Druid",
     subtitle = "Lost One · Feralfen tribe",
@@ -1526,7 +1495,6 @@ NS.RegisterNamedMob(20270, {
         { "Status", "Killable" },
     },
     summary = [=[Feralfen Druids are Lost Ones found at Feralfen Village in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16561,
@@ -1585,7 +1553,7 @@ NS.RegisterNamedMob(18214, {
 -- === END: 18214 ===
 
 -- === ENTRY: 18087 ===
--- generated: 40084b2a3cd2
+-- generated: 8798dd49dc4c
 NS.RegisterNamedMob(18087, {
     name = "Darkcrest Siren",
     subtitle = "Naga · Darkcrest tribe",
@@ -1600,7 +1568,6 @@ NS.RegisterNamedMob(18087, {
         { "Status", "Killable" },
     },
     summary = [=[Darkcrest Sirens are naga found at the Darkcrest Enclave in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -1654,7 +1621,7 @@ NS.RegisterNamedMob(20710, {
 -- === END: 20710 ===
 
 -- === ENTRY: 20294 ===
--- generated: 549bb3ef0444
+-- generated: a45a254be224
 NS.RegisterNamedMob(20294, {
     name = "Bogstrok Razorclaw",
     subtitle = "Lobstrok",
@@ -1668,7 +1635,6 @@ NS.RegisterNamedMob(20294, {
         { "Status", "Killable" },
     },
     summary = [=[Bogstrok Razorclaws are lobstrok found at Marshlight Lake in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35321,
@@ -1686,7 +1652,7 @@ NS.RegisterNamedMob(20294, {
 -- === END: 20294 ===
 
 -- === ENTRY: 18080 ===
--- generated: ccd616a1823f
+-- generated: e0cc92ca6b80
 NS.RegisterNamedMob(18080, {
     name = "Kataru",
     subtitle = "Lost One · Umbrafen tribe, Illidari",
@@ -1703,7 +1669,6 @@ NS.RegisterNamedMob(18080, {
     summary = [=[
         Kataru is a Lost One found at Umbrafen Village in Zangarmarsh. He is the leader of the worst of all the traitor tribes of Lost Ones, the Umbrafen tribe. Ikeyen wants him slain for The Umbrafen Tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -1739,7 +1704,7 @@ NS.RegisterNamedMob(18080, {
 -- === END: 18080 ===
 
 -- === ENTRY: 18992 ===
--- generated: 715f0ca3e425
+-- generated: 4ebbcac26fd0
 NS.RegisterNamedMob(18992, {
     name = "Captain Krosh",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -1756,7 +1721,6 @@ NS.RegisterNamedMob(18992, {
     summary = [=[
         Captain Krosh is an ogre captain of the Ango'rosh tribe found at the Ango'rosh Grounds in Zangarmarsh. Krosh guards the Ango'rosh Attack Plans describing their planned siege of Zabra'jin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35491,
@@ -1779,7 +1743,7 @@ NS.RegisterNamedMob(18992, {
 -- === END: 18992 ===
 
 -- === ENTRY: 18046 ===
--- generated: 563d6bac928a
+-- generated: 4e698281dd19
 NS.RegisterNamedMob(18046, {
     name = "Rajah Haghazed",
     subtitle = "Naga · Darkcrest tribe, Illidan's Naga, Illidan's forces",
@@ -1796,7 +1760,6 @@ NS.RegisterNamedMob(18046, {
     summary = [=[
         Rajah Haghazed is a naga and leader of the Darkcrest tribe found in Darkcrest Enclave in Zangarmarsh. He was a fearless warrior and one of the Cenarion Expedition's most feared adversaries until Warden Hamoot sent adventurers to kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35473,
@@ -1845,7 +1808,7 @@ NS.RegisterNamedMob(18046, {
 -- === END: 18046 ===
 
 -- === ENTRY: 18160 ===
--- generated: f98fff359725
+-- generated: df430f0e2be2
 NS.RegisterNamedMob(18160, {
     name = "Overlord Gorefist",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -1860,7 +1823,6 @@ NS.RegisterNamedMob(18160, {
         { "Status", "Killable" },
     },
     summary = [=[Overlord Gorefist is an ogre found at Ango'rosh Stronghold in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1887,7 +1849,7 @@ NS.RegisterNamedMob(18160, {
 -- === END: 18160 ===
 
 -- === ENTRY: 20291 ===
--- generated: a1a24b721e44
+-- generated: 9e8f2536daae
 NS.RegisterNamedMob(20291, {
     name = "Lagoon Walker",
     subtitle = "Marsh beast",
@@ -1903,7 +1865,6 @@ NS.RegisterNamedMob(20291, {
     summary = [=[
         Lagoon Walkers are marsh beasts found on the islands at the Lagoon in Zangarmarsh. Although they look like elementals, they are somehow humanoids.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6870,
@@ -1925,7 +1886,7 @@ NS.RegisterNamedMob(20291, {
 -- === END: 20291 ===
 
 -- === ENTRY: 18159 ===
--- generated: eb0c833c8e9a
+-- generated: 41393b84e36a
 NS.RegisterNamedMob(18159, {
     name = "Boss Grog'ak",
     subtitle = "Ogre · Ango'rosh tribe",
@@ -1942,7 +1903,6 @@ NS.RegisterNamedMob(18159, {
     summary = [=[
         Boss Grog'ak is the overseer of the Ango'rosh mushroom-cutting operation found at the Hewn Bog in Zangarmarsh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -1968,7 +1928,7 @@ NS.RegisterNamedMob(18159, {
 -- === END: 18159 ===
 
 -- === ENTRY: 18044 ===
--- generated: 9f94ffe59d0d
+-- generated: 1161feacf27f
 NS.RegisterNamedMob(18044, {
     name = "Rajis Fyashe",
     subtitle = "Naga · Bloodscale tribe, Illidan's Naga, Illidan's forces",
@@ -1987,7 +1947,6 @@ NS.RegisterNamedMob(18044, {
 
         She was a powerful sorceress, but her magical skills proved ineffective against agents of the Cenarion Expedition.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34787,
@@ -2029,7 +1988,7 @@ NS.RegisterNamedMob(18044, {
 -- === END: 18044 ===
 
 -- === ENTRY: 18197 ===
--- generated: 00b5fd9cdf70
+-- generated: ccdc2d426b2a
 NS.RegisterNamedMob(18197, {
     name = "Elder Kuruti",
     subtitle = "Lost One · Feralfen tribe",
@@ -2047,7 +2006,6 @@ NS.RegisterNamedMob(18197, {
     summary = [=[
         Elder Kuruti is a Lost One located in Feralfen Village in Zangarmarsh. He is the leader of the Feralfen tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -2131,7 +2089,7 @@ NS.RegisterNamedMob(19734, {
 -- === END: 19734 ===
 
 -- === ENTRY: 18282 ===
--- generated: 5b2733e99047
+-- generated: 39ee2e7d7427
 NS.RegisterNamedMob(18282, {
     name = "Lord Klaq",
     subtitle = "Marsh beast",
@@ -2145,7 +2103,6 @@ NS.RegisterNamedMob(18282, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Klaq is a marsh beast found at the bottom of the Funggor Cavern in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35361,
@@ -2174,7 +2131,7 @@ NS.RegisterNamedMob(18282, {
 -- === END: 18282 ===
 
 -- === ENTRY: 18129 ===
--- generated: e0ce65a630ab
+-- generated: 02b868390a7d
 NS.RegisterNamedMob(18129, {
     name = "Greater Sporebat",
     subtitle = "Sporebat",
@@ -2188,7 +2145,6 @@ NS.RegisterNamedMob(18129, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Sporebats are sporebats found in western Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35336,
@@ -2241,7 +2197,7 @@ NS.RegisterNamedMob(20669, {
 -- === END: 20669 ===
 
 -- === ENTRY: 18114 ===
--- generated: fc47b87bc026
+-- generated: e7f84bf5e5f0
 NS.RegisterNamedMob(18114, {
     name = "Feralfen Mystic",
     subtitle = "Lost One · Feralfen",
@@ -2256,7 +2212,6 @@ NS.RegisterNamedMob(18114, {
         { "Status", "Killable" },
     },
     summary = [=[Feralfen Mystics are Lost Ones found at Feralfen Village in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -2308,7 +2263,7 @@ NS.RegisterNamedMob(18185, {
 -- === END: 18185 ===
 
 -- === ENTRY: 20445 ===
--- generated: 3c7fb56cf8ff
+-- generated: 6222d08a5f9c
 NS.RegisterNamedMob(20445, {
     name = "Mal'druk the Soulrender",
     subtitle = "Ogre mage · Ango'rosh tribe",
@@ -2325,7 +2280,6 @@ NS.RegisterNamedMob(20445, {
     summary = [=[
         Mal'druk the Soulrender is an ogre mage who resides in the cave under Ango'rosh Stronghold in Zangarmarsh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16568,
@@ -2361,7 +2315,7 @@ NS.RegisterNamedMob(20445, {
 -- === END: 20445 ===
 
 -- === ENTRY: 18113 ===
--- generated: bd07176259c7
+-- generated: 08ddac283e6d
 NS.RegisterNamedMob(18113, {
     name = "Feralfen Hunter",
     subtitle = "Lost One · Feralfen",
@@ -2378,7 +2332,6 @@ NS.RegisterNamedMob(18113, {
     summary = [=[
         Feralfen Hunters are Lost Ones found at Feralfen Village in Zangarmarsh. They are accompanied by Tamed Sporebats.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12024,
@@ -2417,7 +2370,7 @@ NS.RegisterNamedMob(18113, {
 -- === END: 18113 ===
 
 -- === ENTRY: 19729 ===
--- generated: afac7f36d901
+-- generated: 738a0ea18ec4
 NS.RegisterNamedMob(19729, {
     name = "Ironspine Threshalisk",
     subtitle = "Basilisk",
@@ -2431,7 +2384,6 @@ NS.RegisterNamedMob(19729, {
         { "Status", "Killable" },
     },
     summary = [=[Ironspine Threshalisks are basilisks found in the northwestern corner of Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35385,
@@ -2456,7 +2408,7 @@ NS.RegisterNamedMob(19729, {
 -- === END: 19729 ===
 
 -- === ENTRY: 19730 ===
--- generated: e142fd278dd6
+-- generated: 39c4f67d98b6
 NS.RegisterNamedMob(19730, {
     name = "Ironspine Gazer",
     subtitle = "Basilisk",
@@ -2470,7 +2422,6 @@ NS.RegisterNamedMob(19730, {
         { "Status", "Killable" },
     },
     summary = [=[Ironspine Gazers are basilisks found in the northwestern corner of Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35313,
@@ -2500,7 +2451,7 @@ NS.RegisterNamedMob(19730, {
 -- === END: 19730 ===
 
 -- === ENTRY: 20290 ===
--- generated: fb994f15ed78
+-- generated: 3c74c61c557a
 NS.RegisterNamedMob(20290, {
     name = "Lagoon Eel",
     subtitle = "Eel",
@@ -2514,7 +2465,6 @@ NS.RegisterNamedMob(20290, {
         { "Status", "Killable" },
     },
     summary = [=[Lagoon Eels are eels found at the Lagoon in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35319,
@@ -2539,7 +2489,7 @@ NS.RegisterNamedMob(20290, {
 -- === END: 20290 ===
 
 -- === ENTRY: 19174 ===
--- generated: 6dd86cff145f
+-- generated: 23228977eac8
 NS.RegisterNamedMob(19174, {
     name = "Chieftain Mummaki",
     subtitle = "Lost One · Daggerfen tribe",
@@ -2556,7 +2506,6 @@ NS.RegisterNamedMob(19174, {
     summary = [=[
         Chieftain Mummaki is the leader of the Daggerfen tribe of Lost Ones. He can be found atop the main building in Daggerfen Village in northwestern Zangarmarsh. He is accompanied by two Daggerfen Servants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -2586,7 +2535,7 @@ NS.RegisterNamedMob(19174, {
 -- === END: 19174 ===
 
 -- === ENTRY: 18130 ===
--- generated: 0992ba3a135a
+-- generated: 5b72c007d792
 NS.RegisterNamedMob(18130, {
     name = "Marshfang Ripper",
     subtitle = "Nether ray",
@@ -2602,7 +2551,6 @@ NS.RegisterNamedMob(18130, {
     summary = [=[
         Marshfang Rippers are nether rays, identical in appearance to Marshfang Slicers, that are found in eastern Zangarmarsh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22938,
@@ -2634,7 +2582,7 @@ NS.RegisterNamedMob(18130, {
 -- === END: 18130 ===
 
 -- === ENTRY: 18128 ===
--- generated: db6e94f07f42
+-- generated: 03386507627b
 NS.RegisterNamedMob(18128, {
     name = "Sporebat",
     subtitle = "Sporebat",
@@ -2648,7 +2596,6 @@ NS.RegisterNamedMob(18128, {
         { "Status", "Killable" },
     },
     summary = [=[Sporebats are sporebats found in central Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35336,
@@ -2678,7 +2625,7 @@ NS.RegisterNamedMob(18128, {
 -- === END: 18128 ===
 
 -- === ENTRY: 20283 ===
--- generated: a740845c9783
+-- generated: c81e88598038
 NS.RegisterNamedMob(20283, {
     name = "Marshrock Stomper",
     subtitle = "Basilisk",
@@ -2692,7 +2639,6 @@ NS.RegisterNamedMob(20283, {
         { "Status", "Killable" },
     },
     summary = [=[Marshrock Stompers are basilisks found along the northeastern edge of the Dead Mire in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12612,
@@ -2722,7 +2668,7 @@ NS.RegisterNamedMob(20283, {
 -- === END: 20283 ===
 
 -- === ENTRY: 18133 ===
--- generated: 2b5eec2010b2
+-- generated: f53cd998d045
 NS.RegisterNamedMob(18133, {
     name = "Marshlight Bleeder",
     subtitle = "Firefly",
@@ -2736,7 +2682,6 @@ NS.RegisterNamedMob(18133, {
         { "Status", "Killable" },
     },
     summary = [=[Marshlight Bleederes are fireflies found in western Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -2767,7 +2712,7 @@ NS.RegisterNamedMob(18133, {
 -- === END: 18133 ===
 
 -- === ENTRY: 18136 ===
--- generated: c03253e3a7c8
+-- generated: f86ac4c32f13
 NS.RegisterNamedMob(18136, {
     name = "Marsh Lurker",
     subtitle = "Marsh beast",
@@ -2781,7 +2726,6 @@ NS.RegisterNamedMob(18136, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Lurkers are marsh beasts found inside Funggor Cavern in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9616,
@@ -2803,7 +2747,7 @@ NS.RegisterNamedMob(18136, {
 -- === END: 18136 ===
 
 -- === ENTRY: 20279 ===
--- generated: afea6e147fad
+-- generated: 22212b776066
 NS.RegisterNamedMob(20279, {
     name = "Ragestone Threshalisk",
     subtitle = "Basilisk",
@@ -2817,7 +2761,6 @@ NS.RegisterNamedMob(20279, {
         { "Status", "Killable" },
     },
     summary = [=[Ragestone Threshalisks are basilisks found west of Sporewind Lake at the edge of Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3019,
@@ -2847,7 +2790,7 @@ NS.RegisterNamedMob(20279, {
 -- === END: 20279 ===
 
 -- === ENTRY: 18135 ===
--- generated: 6f5b1ff05443
+-- generated: b470712ca150
 NS.RegisterNamedMob(18135, {
     name = "Marsh Walker",
     subtitle = "Spore Walker",
@@ -2861,7 +2804,6 @@ NS.RegisterNamedMob(18135, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Walkers are spore walkers found in the western regions of Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33628,
@@ -2886,7 +2828,7 @@ NS.RegisterNamedMob(18135, {
 -- === END: 18135 ===
 
 -- === ENTRY: 18131 ===
--- generated: eb5d165f78df
+-- generated: 2391945a83b4
 NS.RegisterNamedMob(18131, {
     name = "Marshfang Slicer",
     subtitle = "Nether ray",
@@ -2900,7 +2842,6 @@ NS.RegisterNamedMob(18131, {
         { "Status", "Killable" },
     },
     summary = [=[Marshfang Slicers are gray-and-blue nether rays found around Zabra'jin in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17008,
@@ -2935,7 +2876,7 @@ NS.RegisterNamedMob(18131, {
 -- === END: 18131 ===
 
 -- === ENTRY: 20324 ===
--- generated: 537f26ca5ab8
+-- generated: 9a2a00379aca
 NS.RegisterNamedMob(20324, {
     name = "Parched Hydra",
     subtitle = "Hydra",
@@ -2949,7 +2890,6 @@ NS.RegisterNamedMob(20324, {
         { "Status", "Killable" },
     },
     summary = [=[Parched Hydras are hydras found at the Dead Mire in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35236,
@@ -2974,7 +2914,7 @@ NS.RegisterNamedMob(20324, {
 -- === END: 20324 ===
 
 -- === ENTRY: 18213 ===
--- generated: 225a457aebc9
+-- generated: e1c1c4ebeb91
 NS.RegisterNamedMob(18213, {
     name = "Mire Hydra",
     subtitle = "Hydra",
@@ -2988,7 +2928,6 @@ NS.RegisterNamedMob(18213, {
         { "Status", "Killable" },
     },
     summary = [=[Mire Hydras are hydras found along the shores of the Lagoon and Umbrafen Lake in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39419,
@@ -3015,7 +2954,7 @@ NS.RegisterNamedMob(18213, {
 -- === END: 18213 ===
 
 -- === ENTRY: 19706 ===
--- generated: dbb8c73fbb0a
+-- generated: 9a4b80750522
 NS.RegisterNamedMob(19706, {
     name = "Marshrock Threshalisk",
     subtitle = "Basilisk",
@@ -3031,7 +2970,6 @@ NS.RegisterNamedMob(19706, {
     summary = [=[
         Marshrock Threshalisks are basilisks found along the northeastern edge of the Dead Mire in Zangarmarsh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35385,
@@ -3081,7 +3019,7 @@ NS.RegisterNamedMob("sporeling_sprout", {
 -- === END: sporeling_sprout ===
 
 -- === ENTRY: 18680 ===
--- generated: 79b6a54f7539
+-- generated: b48cff72f06c
 NS.RegisterNamedMob(18680, {
     name = "Marticar",
     subtitle = "Spore Walker",
@@ -3097,7 +3035,6 @@ NS.RegisterNamedMob(18680, {
     summary = [=[
         Marticar is a rare mob spore walker found patrolling various locations in Zangarmarsh. He is faster than the average mob, and also has a lot of more health than them. He is immune to fear, slow, and immbolization effects.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35493,
@@ -3132,7 +3069,7 @@ NS.RegisterNamedMob(18680, {
 -- === END: 18680 ===
 
 -- === ENTRY: 18137 ===
--- generated: 39d688236b49
+-- generated: e70fbaa02d17
 NS.RegisterNamedMob(18137, {
     name = "Marsh Dredger",
     subtitle = "Marsh beast",
@@ -3146,7 +3083,6 @@ NS.RegisterNamedMob(18137, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Dredgers are marsh beasts found inside Funggor Cavern in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35234,
@@ -3194,7 +3130,7 @@ NS.RegisterNamedMob(18212, {
 -- === END: 18212 ===
 
 -- === ENTRY: 18286 ===
--- generated: 6cece75c3a1c
+-- generated: dc8d01d06ed0
 NS.RegisterNamedMob(18286, {
     name = "Mragesh",
     subtitle = "Hydra",
@@ -3209,7 +3145,6 @@ NS.RegisterNamedMob(18286, {
         { "Status", "Killable" },
     },
     summary = [=[Mragesh is a hydra found on the tip of an island in western Serpent Lake in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35317,
@@ -3241,7 +3176,7 @@ NS.RegisterNamedMob(18286, {
 -- === END: 18286 ===
 
 -- === ENTRY: 20280 ===
--- generated: 9060c3e1ac5e
+-- generated: a4390bb2827c
 NS.RegisterNamedMob(20280, {
     name = "Ragestone Trampler",
     subtitle = "Basilisk",
@@ -3255,7 +3190,6 @@ NS.RegisterNamedMob(20280, {
         { "Status", "Killable" },
     },
     summary = [=[Ragestone Tramplers are basilisks found west of Sporewind Lake at the edge of Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3019,
@@ -3290,7 +3224,7 @@ NS.RegisterNamedMob(20280, {
 -- === END: 20280 ===
 
 -- === ENTRY: 18125 ===
--- generated: 197f68ac3e47
+-- generated: 18b3714a7880
 NS.RegisterNamedMob(18125, {
     name = "Starving Fungal Giant",
     subtitle = "Fungal giant",
@@ -3304,7 +3238,6 @@ NS.RegisterNamedMob(18125, {
         { "Status", "Killable" },
     },
     summary = [=[Starving Fungal Giants are fungal giants found at Quagg Ridge and the Spawning Glen in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35244,
@@ -3329,7 +3262,7 @@ NS.RegisterNamedMob(18125, {
 -- === END: 18125 ===
 
 -- === ENTRY: 18138 ===
--- generated: 201603ad1c91
+-- generated: 036bd22b824b
 NS.RegisterNamedMob(18138, {
     name = "Umbrafen Eel",
     subtitle = "Eel",
@@ -3343,7 +3276,6 @@ NS.RegisterNamedMob(18138, {
         { "Status", "Killable" },
     },
     summary = [=[Umbrafen Eels are eels found at Umbrafen Lake in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35319,
@@ -3372,7 +3304,7 @@ NS.RegisterNamedMob(18138, {
 -- === END: 18138 ===
 
 -- === ENTRY: 18124 ===
--- generated: ab1e68efc4a2
+-- generated: 91fca24fb02f
 NS.RegisterNamedMob(18124, {
     name = "Withered Giant",
     subtitle = "Fungal giant",
@@ -3386,7 +3318,6 @@ NS.RegisterNamedMob(18124, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Giants are fungal giants found at the Dead Mire in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35235,
@@ -3417,7 +3348,7 @@ NS.RegisterNamedMob(18124, {
 -- === END: 18124 ===
 
 -- === ENTRY: 18154 ===
--- generated: ab582626e9db
+-- generated: 891903f9bcc5
 NS.RegisterNamedMob(18154, {
     name = "Ssslith",
     subtitle = "Naga · Bloodscale tribe",
@@ -3434,7 +3365,6 @@ NS.RegisterNamedMob(18154, {
     summary = [=[
         Ssslith is a naga found in Zangarmarsh. He spawns during Fhwoor Smash! to attack Fhwoor and an adventurer who had stolen The Ark of Ssslith.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12674,
@@ -3478,7 +3408,7 @@ NS.RegisterNamedMob(18201, {
 -- === END: 18201 ===
 
 -- === ENTRY: 20477 ===
--- generated: e874eb4c694a
+-- generated: 443dd82c7950
 NS.RegisterNamedMob(20477, {
     name = "Terrorclaw",
     subtitle = "Lobstrok",
@@ -3494,7 +3424,6 @@ NS.RegisterNamedMob(20477, {
     summary = [=[
         Terrorclaw is a monstrous lobstrok found on an island at Marshlight Lake in Zangarmarsh. Certain slavemasters belonging to the Bloodscale naga at the Bloodscale Enclave on the eastern shore of the lake have taken up the gruesome practice of feeding insubordinate slaves to Terrorclaw as punishment.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -3527,7 +3456,7 @@ NS.RegisterNamedMob(20477, {
 -- === END: 20477 ===
 
 -- === ENTRY: 20387 ===
--- generated: 58c1640975f7
+-- generated: 694d34778473
 NS.RegisterNamedMob(20387, {
     name = "Young Sporebat",
     subtitle = "Sporebat",
@@ -3541,7 +3470,6 @@ NS.RegisterNamedMob(20387, {
         { "Status", "Killable" },
     },
     summary = [=[Young Sporebats are sporebats found in eastern Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35336,
@@ -3563,7 +3491,7 @@ NS.RegisterNamedMob(20387, {
 -- === END: 20387 ===
 
 -- === ENTRY: 19519 ===
--- generated: 3ba7ad1a7b24
+-- generated: 4b41e23ebf56
 NS.RegisterNamedMob(19519, {
     name = "Starving Bog Lord",
     subtitle = "Fungal giant",
@@ -3577,7 +3505,6 @@ NS.RegisterNamedMob(19519, {
         { "Status", "Killable" },
     },
     summary = [=[Starving Bog Lords are fungal giants found at Quagg Ridge and the Spawning Glen in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35244,
@@ -3607,7 +3534,7 @@ NS.RegisterNamedMob(19519, {
 -- === END: 19519 ===
 
 -- === ENTRY: 20455 ===
--- generated: 3168f20fc063
+-- generated: 865809763f24
 NS.RegisterNamedMob(20455, {
     name = "Terror Totem",
     subtitle = "Totem",
@@ -3621,7 +3548,6 @@ NS.RegisterNamedMob(20455, {
         { "Status", "Destroyable" },
     },
     summary = [=[Terror Totems are totems summoned by Umbrafen Witchdoctors at Umbrafen Village in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35198,
@@ -3635,7 +3561,7 @@ NS.RegisterNamedMob(20455, {
 -- === END: 20455 ===
 
 -- === ENTRY: 18132 ===
--- generated: c2dc688bbef0
+-- generated: fd0504b25c14
 NS.RegisterNamedMob(18132, {
     name = "Umbraglow Stinger",
     subtitle = "Firefly",
@@ -3649,7 +3575,6 @@ NS.RegisterNamedMob(18132, {
         { "Status", "Killable" },
     },
     summary = [=[Umbraglow Stingers are fireflies found in eastern Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35325,
@@ -3696,7 +3621,7 @@ NS.RegisterNamedMob(18042, {
 -- === END: 18042 ===
 
 -- === ENTRY: 18285 ===
--- generated: 9023196eec9a
+-- generated: 04c1e2c5d98f
 NS.RegisterNamedMob(18285, {
     name = "\"Count\" Ungula",
     subtitle = "Nether ray",
@@ -3712,7 +3637,6 @@ NS.RegisterNamedMob(18285, {
     summary = [=[
         "Count" Ungula is found south of Zabra'jin in Zangarmarsh. He is an enormous nether ray, originally thought to be a myth, whose mandibles are of interest to the Cenarion Expedition.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17008,
@@ -3751,7 +3675,7 @@ NS.RegisterNamedMob(18285, {
 -- === END: 18285 ===
 
 -- === ENTRY: 18280 ===
--- generated: 099ac651b66e
+-- generated: 01b0e355e668
 NS.RegisterNamedMob(18280, {
     name = "Sporewing",
     subtitle = "Sporebat",
@@ -3767,7 +3691,6 @@ NS.RegisterNamedMob(18280, {
     summary = [=[
         Sporewing is a named sporebat that flies around the southwest corner of the Dead Mire in Zangarmarsh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35336,
@@ -3801,7 +3724,7 @@ NS.RegisterNamedMob(18280, {
 -- === END: 18280 ===
 
 -- === ENTRY: 18123 ===
--- generated: 6c315f6e2a4a
+-- generated: 1ee97d2ebf26
 NS.RegisterNamedMob(18123, {
     name = "Wrekt Slave",
     subtitle = "Broken · Wrekt, Bloodscale (enslaved)",
@@ -3818,7 +3741,6 @@ NS.RegisterNamedMob(18123, {
     summary = [=[
         Wrekt Slaves are Broken found at the Bloodscale Enclave and Bloodscale Grounds in Zangarmarsh. Upon aggroing nearby Bloodscale Overseers or Bloodscale Slavedrivers, these Broken will be called upon to assist.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -3837,7 +3759,7 @@ NS.RegisterNamedMob(18123, {
 -- === END: 18123 ===
 
 -- === ENTRY: 20115 ===
--- generated: 607c058acadd
+-- generated: e0320165a3af
 NS.RegisterNamedMob(20115, {
     name = "Umbrafen Witchdoctor",
     subtitle = "Lost One · Umbrafen tribe",
@@ -3852,7 +3774,6 @@ NS.RegisterNamedMob(20115, {
         { "Status", "Killable" },
     },
     summary = [=[Umbrafen Witchdoctors are Lost Ones found at Umbrafen Village in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7289,
@@ -3880,7 +3801,7 @@ NS.RegisterNamedMob(20115, {
 -- === END: 20115 ===
 
 -- === ENTRY: 19402 ===
--- generated: 77c983062f80
+-- generated: 6363538daa84
 NS.RegisterNamedMob(19402, {
     name = "Withered Bog Lord",
     subtitle = "Fungal giant",
@@ -3894,7 +3815,6 @@ NS.RegisterNamedMob(19402, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Bog Lords are fungal giants found at the Dead Mire in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35235,
@@ -3926,7 +3846,7 @@ NS.RegisterNamedMob(19402, {
 -- === END: 19402 ===
 
 -- === ENTRY: 18340 ===
--- generated: 0c973ad141b6
+-- generated: 5dd97e063993
 NS.RegisterNamedMob(18340, {
     name = "Steam Pump Overseer",
     subtitle = "Naga · Illidan's Naga",
@@ -3943,7 +3863,6 @@ NS.RegisterNamedMob(18340, {
     summary = [=[
         Steam Pump Overseers are naga found in Zangarmarsh. They work for Warlord Kalithresh, guarding the Steam Pumps being used to drain the lakes of Zangarmarsh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5164,
@@ -3980,7 +3899,7 @@ NS.RegisterNamedMob(18340, {
 -- === END: 18340 ===
 
 -- === ENTRY: 18079 ===
--- generated: 00219c5d6969
+-- generated: cd9f809ee5e9
 NS.RegisterNamedMob(18079, {
     name = "Umbrafen Seer",
     subtitle = "Lost One · Umbrafen",
@@ -3995,7 +3914,6 @@ NS.RegisterNamedMob(18079, {
         { "Status", "Killable" },
     },
     summary = [=[Umbrafen Seers are Lost Ones found at Umbrafen Village in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31287,
@@ -4020,7 +3938,7 @@ NS.RegisterNamedMob(18079, {
 -- === END: 18079 ===
 
 -- === ENTRY: 21894 ===
--- generated: 1d4db0b36737
+-- generated: 74c1a8b0cdba
 NS.RegisterNamedMob(21894, {
     name = "Xeleth",
     subtitle = "Observer",
@@ -4038,7 +3956,6 @@ NS.RegisterNamedMob(21894, {
 
         Xeleth was once worshipped as a god by primitive swamp creatures in Zangarmarsh. When Draenor was nearly destroyed, he retreated into a slumber deep beneath Marshlight Lake. He wears a scar made by the Imbued Silver Spear, caused by the demon hunter Altruis the Sufferer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36414,
@@ -4070,7 +3987,7 @@ NS.RegisterNamedMob(21894, {
 -- === END: 21894 ===
 
 -- === ENTRY: 18077 ===
--- generated: 4a6618ab046a
+-- generated: 4f21dcbdfb1c
 NS.RegisterNamedMob(18077, {
     name = "Umbrafen Oracle",
     subtitle = "Lost One · Umbrafen",
@@ -4085,7 +4002,6 @@ NS.RegisterNamedMob(18077, {
         { "Status", "Killable" },
     },
     summary = [=[Umbrafen Oracles are Lost Ones found at Umbrafen Village in Zangarmarsh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11986,

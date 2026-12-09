@@ -23,7 +23,7 @@ NS.RegisterNamedMob(80810, {
 -- === END: 80810 ===
 
 -- === ENTRY: 79658 ===
--- generated: 7a7fb52a3aa9
+-- generated: a250da9c47ed
 NS.RegisterNamedMob(79658, {
     name = "Arcane Anomaly (Shadowmoon Valley)",
     subtitle = "Arcane elemental",
@@ -37,7 +37,6 @@ NS.RegisterNamedMob(79658, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Anomaly is an arcane elemental located in the Shimmer Moor in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165474,
@@ -58,7 +57,7 @@ NS.RegisterNamedMob(79658, {
 -- === END: 79658 ===
 
 -- === ENTRY: 86213 ===
--- generated: 59d7051a3af2
+-- generated: 13d9063e4a6f
 NS.RegisterNamedMob(86213, {
     name = "Aqualir",
     subtitle = "Elemental fury",
@@ -72,7 +71,6 @@ NS.RegisterNamedMob(86213, {
         { "Status", "Killable" },
     },
     summary = [=[Aqualir is a rare water elemental located at Socrethar's Rise in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172195,
@@ -138,7 +136,7 @@ NS.RegisterNamedMob(80662, {
 -- === END: 80662 ===
 
 -- === ENTRY: 72783 ===
--- generated: 0928e29e0c7d
+-- generated: f81e5467e0a4
 NS.RegisterNamedMob(72783, {
     name = "All-Seeing Eye",
     subtitle = "Observer · Burning Legion",
@@ -156,7 +154,6 @@ NS.RegisterNamedMob(72783, {
     summary = [=[
         The All-Seeing Eye is an observer located in the Watcher's Den in alternate Shadowmoon Valley. Archmage Khadgar ordered Cordana Felsong and the Alliance Commander to capture it. Upon breaking its will with moonwater and the power of Elune, it was used to spy on alternate Gul'dan in Gul'var until the orc warlock noticed and blasted it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150439,
@@ -205,7 +202,7 @@ NS.RegisterNamedMob(72783, {
 -- === END: 72783 ===
 
 -- === ENTRY: 78475 ===
--- generated: 4d140b34f50c
+-- generated: 8a65395f4b96
 NS.RegisterNamedMob(78475, {
     name = "Ra'ka Bloodspear",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -220,7 +217,6 @@ NS.RegisterNamedMob(78475, {
         { "Status", "Killable" },
     },
     summary = [=[Ra'ka Bloodspear is an orc located at Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145027,
@@ -253,7 +249,7 @@ NS.RegisterNamedMob(78475, {
 -- === END: 78475 ===
 
 -- === ENTRY: 82326 ===
--- generated: a83ef8068d19
+-- generated: 172bf4a43017
 NS.RegisterNamedMob(82326, {
     name = "Ba'ruun",
     subtitle = "Fungal giant",
@@ -269,7 +265,6 @@ NS.RegisterNamedMob(82326, {
     summary = [=[
         Ba'ruun is located on the northern island of the Umbrafen in northeastern alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fungal Root",
@@ -319,7 +314,7 @@ NS.RegisterNamedMob(82326, {
 -- === END: 82326 ===
 
 -- === ENTRY: 85568 ===
--- generated: 819f2a890091
+-- generated: 6f8b1ecfa131
 NS.RegisterNamedMob(85568, {
     name = "Avalanche (elemental)",
     subtitle = "Earth Fury",
@@ -335,7 +330,6 @@ NS.RegisterNamedMob(85568, {
     summary = [=[
         Avalanche is an earth fury located on the island next to Darktide Roost in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170934,
@@ -384,7 +378,7 @@ NS.RegisterNamedMob(90104, {
 -- === END: 90104 ===
 
 -- === ENTRY: 78857 ===
--- generated: 6eb03c807ef3
+-- generated: dfb55d2737f6
 NS.RegisterNamedMob(78857, {
     name = "Bloodthorn Striker",
     subtitle = "Ravager",
@@ -399,7 +393,6 @@ NS.RegisterNamedMob(78857, {
     summary = [=[
         Bloodthorn Strikers are ravagers located in the Bloodthorn Cave and Bloodthorn Hill in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ravage Armor",
@@ -412,7 +405,7 @@ NS.RegisterNamedMob(78857, {
 -- === END: 78857 ===
 
 -- === ENTRY: 74632 ===
--- generated: ea2df7372e9f
+-- generated: 84833b88a48c
 NS.RegisterNamedMob(74632, {
     name = "Arkeddon",
     subtitle = "Voidwraith",
@@ -426,7 +419,6 @@ NS.RegisterNamedMob(74632, {
         { "Status", "Killable" },
     },
     summary = [=[Arkeddon is a voidwraith in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151248,
@@ -485,7 +477,7 @@ NS.RegisterNamedMob(81670, {
 -- === END: 81670 ===
 
 -- === ENTRY: 80606 ===
--- generated: 38dd3dd15f70
+-- generated: a217feb284fe
 NS.RegisterNamedMob(80606, {
     name = "Blademoon Botani",
     subtitle = "Botani",
@@ -499,7 +491,6 @@ NS.RegisterNamedMob(80606, {
         { "Status", "Killable" },
     },
     summary = [=[Blademoon Botani are botani located in Blademoon Bloom in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174931,
@@ -538,7 +529,7 @@ NS.RegisterNamedMob(80606, {
 -- === END: 80606 ===
 
 -- === ENTRY: 75358 ===
--- generated: 50499b282348
+-- generated: 1486f539409c
 NS.RegisterNamedMob(75358, {
     name = "Arnokk the Burner",
     subtitle = "Orc · Iron Horde",
@@ -556,7 +547,6 @@ NS.RegisterNamedMob(75358, {
     summary = [=[
         Arnokk the Burner is Commander Vorka's pyromaniacal lieutenant and a member of the Iron Horde. He is first seen discussing supply shipments with Sadana Bloodfury in Shaz'gul, flanked by a pair Warsong Ragemongers, and later participates in the Iron Horde's attack on Karabor, incinerating everything in his path.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burn!!",
@@ -618,7 +608,7 @@ NS.RegisterNamedMob(75358, {
 -- === END: 75358 ===
 
 -- === ENTRY: 77140 ===
--- generated: 50dcf3c554d9
+-- generated: 48327561286f
 NS.RegisterNamedMob(77140, {
     name = "Amaukwa",
     subtitle = "Rylak",
@@ -634,7 +624,6 @@ NS.RegisterNamedMob(77140, {
     summary = [=[
         Amaukwa is a rylak found circling counterclockwise in the skies above Moonflower Valley in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171591,
@@ -692,7 +681,7 @@ NS.RegisterNamedMob(82452, {
 -- === END: 82452 ===
 
 -- === ENTRY: 78856 ===
--- generated: 75b3b7556de2
+-- generated: b4218c167fec
 NS.RegisterNamedMob(78856, {
     name = "Bloodthorn Ravager",
     subtitle = "Ravager",
@@ -707,7 +696,6 @@ NS.RegisterNamedMob(78856, {
     summary = [=[
         Bloodthorn Ravagers are ravager located in the Bloodthorn Cave and Bloodthorn Hill in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lacerating Spines",
@@ -773,7 +761,7 @@ NS.RegisterNamedMob(80041, {
 -- === END: 80041 ===
 
 -- === ENTRY: 85394 ===
--- generated: 8c7d6a9bd98d
+-- generated: 30803c0c85a8
 NS.RegisterNamedMob(85394, {
     name = "Morakh Chillwhisper",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -790,7 +778,6 @@ NS.RegisterNamedMob(85394, {
     summary = [=[
         Morakh Chillwhisper is an orc located at Shaz'gul and Deadwalker Pass in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157406,
@@ -812,7 +799,7 @@ NS.RegisterNamedMob(85394, {
 -- === END: 85394 ===
 
 -- === ENTRY: 73805 ===
--- generated: 3840cdbb145e
+-- generated: e3f54b2e99c4
 NS.RegisterNamedMob(73805, {
     name = "Corrupted Toad",
     subtitle = "Toad",
@@ -827,7 +814,6 @@ NS.RegisterNamedMob(73805, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Toads are toads located in Cursed Woods in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158499,
@@ -897,7 +883,7 @@ NS.RegisterNamedMob(73465, {
 -- === END: 73465 ===
 
 -- === ENTRY: 96637 ===
--- generated: 17d3047230c1
+-- generated: 2905758eb65b
 NS.RegisterNamedMob(96637, {
     name = "Boneship Reveler",
     subtitle = "Skeletal orc · Bonefleet",
@@ -914,7 +900,6 @@ NS.RegisterNamedMob(96637, {
     summary = [=[
         Boneship Reveler are skeletal orcs of the Bonefleet found on the Isle of Shadows in southwestern alternate Shadowmoon Valley during Hallow's End.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74759,
@@ -932,7 +917,7 @@ NS.RegisterNamedMob(96637, {
 -- === END: 96637 ===
 
 -- === ENTRY: 79253 ===
--- generated: b307fa7b5301
+-- generated: e7e6c754bc97
 NS.RegisterNamedMob(79253, {
     name = "Botani Grower",
     subtitle = "Botani",
@@ -946,7 +931,6 @@ NS.RegisterNamedMob(79253, {
         { "Status", "Killable" },
     },
     summary = [=[Botani Growers are botani located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Leaf Blast",
@@ -967,7 +951,7 @@ NS.RegisterNamedMob(79253, {
 -- === END: 79253 ===
 
 -- === ENTRY: 78550 ===
--- generated: 59db3484b695
+-- generated: f0bebfa2892a
 NS.RegisterNamedMob(78550, {
     name = "Controlled Darkwing",
     subtitle = "Rylak",
@@ -983,7 +967,6 @@ NS.RegisterNamedMob(78550, {
     summary = [=[
         Controlled Darkwings are captured rylaks ridden by Darkwing Riders located in Darktide Roost in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177901,
@@ -1006,7 +989,7 @@ NS.RegisterNamedMob(78550, {
 -- === END: 78550 ===
 
 -- === ENTRY: 88663 ===
--- generated: a25ba792afdc
+-- generated: e56c9eda7c5f
 NS.RegisterNamedMob(88663, {
     name = "Dark Enforcer",
     subtitle = "Orc · alternate Shadow Council",
@@ -1021,7 +1004,6 @@ NS.RegisterNamedMob(88663, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Enforcers are orcs found in the Den of Secrets in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170371,
@@ -1044,7 +1026,7 @@ NS.RegisterNamedMob(88663, {
 -- === END: 88663 ===
 
 -- === ENTRY: 82515 ===
--- generated: e70a0865c7aa
+-- generated: f7fe553896b7
 NS.RegisterNamedMob(82515, {
     name = "Darktalon Hatchling",
     subtitle = "Dread raven",
@@ -1058,7 +1040,6 @@ NS.RegisterNamedMob(82515, {
         { "Status", "Killable" },
     },
     summary = [=[Darktalon Hatchlings are dread ravens located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screech",
@@ -1073,7 +1054,7 @@ NS.RegisterNamedMob(82515, {
 -- === END: 82515 ===
 
 -- === ENTRY: 81156 ===
--- generated: 61ab92ce934e
+-- generated: 689b6cfe18aa
 NS.RegisterNamedMob(81156, {
     name = "Crystalmaw Goren",
     subtitle = "Goren",
@@ -1087,7 +1068,6 @@ NS.RegisterNamedMob(81156, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalmaw Goren are goren located in Elodor Dig in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -1115,7 +1095,7 @@ NS.RegisterNamedMob(81156, {
 -- === END: 81156 ===
 
 -- === ENTRY: 80766 ===
--- generated: 018f14053a0e
+-- generated: 9a664e04fed4
 NS.RegisterNamedMob(80766, {
     name = "Botani Bloomkeeper",
     subtitle = "Botani",
@@ -1129,7 +1109,6 @@ NS.RegisterNamedMob(80766, {
         { "Status", "Killable" },
     },
     summary = [=[Botani Bloomkeepers are botani located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162969,
@@ -1151,7 +1130,7 @@ NS.RegisterNamedMob(80766, {
 -- === END: 80766 ===
 
 -- === ENTRY: 82517 ===
--- generated: db0dcc25b333
+-- generated: 58215d880389
 NS.RegisterNamedMob(82517, {
     name = "Dark Oculus",
     subtitle = "Beholder eye",
@@ -1167,7 +1146,6 @@ NS.RegisterNamedMob(82517, {
     summary = [=[
         Dark Oculi are beholder eyes located in Plains of Serenity in alternate Shadowmoon Valley. They can be seen attacking Void-Touched Stalkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160082,
@@ -1181,7 +1159,7 @@ NS.RegisterNamedMob(82517, {
 -- === END: 82517 ===
 
 -- === ENTRY: 82411 ===
--- generated: 8161f1f05446
+-- generated: 666cfcaa351b
 NS.RegisterNamedMob(82411, {
     name = "Darktalon",
     subtitle = "Dread raven",
@@ -1197,7 +1175,6 @@ NS.RegisterNamedMob(82411, {
     summary = [=[
         Darktalon is found at on the rise south of Teluuna Observatory in central alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158546,
@@ -1256,7 +1233,7 @@ NS.RegisterNamedMob(76295, {
 -- === END: 76295 ===
 
 -- === ENTRY: 96538 ===
--- generated: 997563d9abff
+-- generated: 994ce636aa47
 NS.RegisterNamedMob(96538, {
     name = "Brackish Cultivator",
     subtitle = "Skeletal orc · Bonefleet",
@@ -1273,7 +1250,6 @@ NS.RegisterNamedMob(96538, {
     summary = [=[
         Brackish Cultivators are skeletal orcs of the Bonefleet found on the Isle of Shadows in southwestern alternate Shadowmoon Valley during Hallow's End.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191293,
@@ -1291,7 +1267,7 @@ NS.RegisterNamedMob(96538, {
 -- === END: 96538 ===
 
 -- === ENTRY: 96535 ===
--- generated: 4d6cb83c2bac
+-- generated: 42991eba1544
 NS.RegisterNamedMob(96535, {
     name = "Captain Bonerender",
     subtitle = "Skeletal orc · Bonefleet",
@@ -1308,7 +1284,6 @@ NS.RegisterNamedMob(96535, {
     summary = [=[
         Captain Bonerender is a skeletal orc pirate located in Isle of Shadows in southern alternate Shadowmoon Valley. Bonerender is captain of the Bonefleet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150706,
@@ -1326,7 +1301,7 @@ NS.RegisterNamedMob(96535, {
 -- === END: 96535 ===
 
 -- === ENTRY: 73101 ===
--- generated: acbc9aa5e17d
+-- generated: 56d8f40202e8
 NS.RegisterNamedMob(73101, {
     name = "Cursed Wolf",
     subtitle = "Fel wolf",
@@ -1342,7 +1317,6 @@ NS.RegisterNamedMob(73101, {
     summary = [=[
         Cursed Wolves are fel-corrupted wolves located in the Cursed Woods in northwestern alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147629,
@@ -1383,7 +1357,7 @@ NS.RegisterNamedMob(73101, {
 -- === END: 73101 ===
 
 -- === ENTRY: 81157 ===
--- generated: 5f2b021a3140
+-- generated: 4d353f3111a8
 NS.RegisterNamedMob(81157, {
     name = "Crystalmaw Spitter",
     subtitle = "Goren",
@@ -1397,7 +1371,6 @@ NS.RegisterNamedMob(81157, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalmaw Spitters are goren located in Elodor Dig in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9591,
@@ -1420,7 +1393,7 @@ NS.RegisterNamedMob(81157, {
 -- === END: 81157 ===
 
 -- === ENTRY: 77085 ===
--- generated: be1c5faba5bd
+-- generated: ec56a099fe9b
 NS.RegisterNamedMob(77085, {
     name = "Dark Emanation",
     subtitle = "Void terror",
@@ -1436,7 +1409,6 @@ NS.RegisterNamedMob(77085, {
     summary = [=[
         The Dark Emanation is a void terror being channeled by four Shadowmoon Voidwhisperers in the northern cave of the Waning Crescent. Defeat the four voidwhisperers, and the dark emanation can be attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155779,
@@ -1484,7 +1456,7 @@ NS.RegisterNamedMob(80764, {
 -- === END: 80764 ===
 
 -- === ENTRY: 78148 ===
--- generated: 6646da689534
+-- generated: ec7d3adb2990
 NS.RegisterNamedMob(78148, {
     name = "Darktide Pilferer",
     subtitle = "Goblin · Iron Horde, Blackfuse Company",
@@ -1500,7 +1472,6 @@ NS.RegisterNamedMob(78148, {
         { "Status", "Killable" },
     },
     summary = [=[Darktide Pilferers are goblins located at Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170496,
@@ -1553,7 +1524,7 @@ NS.RegisterNamedMob(78148, {
 -- === END: 78148 ===
 
 -- === ENTRY: 85150 ===
--- generated: bbc38915bf04
+-- generated: 912015696a32
 NS.RegisterNamedMob(85150, {
     name = "Darktide Machinist",
     subtitle = "Orc · Iron Horde",
@@ -1568,7 +1539,6 @@ NS.RegisterNamedMob(85150, {
         { "Status", "Killable" },
     },
     summary = [=[Darktide Machinists are orcs located in Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158240,
@@ -1605,7 +1575,7 @@ NS.RegisterNamedMob(78219, {
 -- === END: 78219 ===
 
 -- === ENTRY: 78168 ===
--- generated: 62723b138ec7
+-- generated: f2766b35c458
 NS.RegisterNamedMob(78168, {
     name = "Darktide Guardian",
     subtitle = "Orc · Iron Horde",
@@ -1620,7 +1590,6 @@ NS.RegisterNamedMob(78168, {
         { "Status", "Killable" },
     },
     summary = [=[Darktide Guardians are orcs located in Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157388,
@@ -1677,7 +1646,7 @@ NS.RegisterNamedMob(78508, {
 -- === END: 78508 ===
 
 -- === ENTRY: 84911 ===
--- generated: 8cd25f2f185d
+-- generated: 8f6d8c9a21f5
 NS.RegisterNamedMob(84911, {
     name = "Demidos",
     subtitle = "Void God",
@@ -1695,7 +1664,6 @@ NS.RegisterNamedMob(84911, {
 
         Defeating him awards the achievement A Demidos of Reality.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170563,
@@ -1727,7 +1695,7 @@ NS.RegisterNamedMob(84911, {
 -- === END: 84911 ===
 
 -- === ENTRY: 73888 ===
--- generated: 9ad1e1d9d974
+-- generated: cb578cbfb62d
 NS.RegisterNamedMob(73888, {
     name = "King Deathbloom",
     subtitle = "Podling",
@@ -1741,7 +1709,6 @@ NS.RegisterNamedMob(73888, {
         { "Status", "Killable" },
     },
     summary = [=[King Deathbloom is a podling located in Gloomshade Grove at alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154058,
@@ -1773,7 +1740,7 @@ NS.RegisterNamedMob(73888, {
 -- === END: 73888 ===
 
 -- === ENTRY: 82514 ===
--- generated: d913bbc307af
+-- generated: 93d2ab149f7d
 NS.RegisterNamedMob(82514, {
     name = "Darktalon Young",
     subtitle = "Dread raven",
@@ -1787,7 +1754,6 @@ NS.RegisterNamedMob(82514, {
         { "Status", "Killable" },
     },
     summary = [=[Darktalon Young are dread ravens located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Headbutt",
@@ -1832,7 +1798,7 @@ NS.RegisterNamedMob(84927, {
 -- === END: 84927 ===
 
 -- === ENTRY: 82262 ===
--- generated: 5d9f29a6b95a
+-- generated: 77b5fdc601df
 NS.RegisterNamedMob(82262, {
     name = "Darktide Husk",
     subtitle = "Lobstrok · Darktide",
@@ -1848,7 +1814,6 @@ NS.RegisterNamedMob(82262, {
         { "Status", "Killable" },
     },
     summary = [=[Darktide Husks are lobstrok located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12739,
@@ -1871,7 +1836,7 @@ NS.RegisterNamedMob(82262, {
 -- === END: 82262 ===
 
 -- === ENTRY: 78822 ===
--- generated: 3d8f88b2d15d
+-- generated: 9333750e911d
 NS.RegisterNamedMob(78822, {
     name = "Darktide Bomb Bot",
     subtitle = "Bombling · Blackfuse Company",
@@ -1888,7 +1853,6 @@ NS.RegisterNamedMob(78822, {
     summary = [=[
         Darktide Bomb Bots are bomblings summoned by Assistant Fexfuse and Darktide Engineers in Darktide Roost in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170734,
@@ -1907,7 +1871,7 @@ NS.RegisterNamedMob(78822, {
 -- === END: 78822 ===
 
 -- === ENTRY: 78999 ===
--- generated: 23fe5a2e4093
+-- generated: e4a15213531b
 NS.RegisterNamedMob(78999, {
     name = "Darktide Engineer",
     subtitle = "Goblin · Blackfuse Company",
@@ -1923,7 +1887,6 @@ NS.RegisterNamedMob(78999, {
         { "Status", "Killable" },
     },
     summary = [=[Darktide Engineers are goblins located in Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170742,
@@ -1981,7 +1944,7 @@ NS.RegisterNamedMob(78999, {
 -- === END: 78999 ===
 
 -- === ENTRY: 90549 ===
--- generated: 9d2f10cfe7c8
+-- generated: 05e602183ced
 NS.RegisterNamedMob(90549, {
     name = "Dentarg (alternate universe)",
     subtitle = "Ogre · alternate Shadow Council",
@@ -1996,7 +1959,6 @@ NS.RegisterNamedMob(90549, {
         { "Status", "Killable" },
     },
     summary = [=[Dentarg is an ogre found within the Den of Secrets in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Break Will",
@@ -2052,7 +2014,7 @@ NS.RegisterNamedMob(90549, {
 -- === END: 90549 ===
 
 -- === ENTRY: 85357 ===
--- generated: 7d7cba45c170
+-- generated: ebacc7f03708
 NS.RegisterNamedMob(85357, {
     name = "Darkwing Adolescent",
     subtitle = "Rylak",
@@ -2066,7 +2028,6 @@ NS.RegisterNamedMob(85357, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwing Adolescents are rylaks located in Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177901,
@@ -2132,7 +2093,7 @@ NS.RegisterNamedMob(78523, {
 -- === END: 78523 ===
 
 -- === ENTRY: 82261 ===
--- generated: 42e70ac2ad2e
+-- generated: 569bfc742363
 NS.RegisterNamedMob(82261, {
     name = "Darktide Boneshell",
     subtitle = "Lobstrok · Darktide",
@@ -2148,7 +2109,6 @@ NS.RegisterNamedMob(82261, {
         { "Status", "Killable" },
     },
     summary = [=[Darktide Boneshells are lobstrok located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165506,
@@ -2171,7 +2131,7 @@ NS.RegisterNamedMob(82261, {
 -- === END: 82261 ===
 
 -- === ENTRY: 85098 ===
--- generated: 70efc7e6305d
+-- generated: da7f356b4a6a
 NS.RegisterNamedMob(85098, {
     name = "Darktide Windstalker",
     subtitle = "Orc · Iron Horde",
@@ -2186,7 +2146,6 @@ NS.RegisterNamedMob(85098, {
         { "Status", "Killable" },
     },
     summary = [=[Darktide Windstalkers are orcs located in Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170592,
@@ -2211,7 +2170,7 @@ NS.RegisterNamedMob(85098, {
 -- === END: 85098 ===
 
 -- === ENTRY: 78328 ===
--- generated: 20fdbb4ccde4
+-- generated: 2ee78a5952a9
 NS.RegisterNamedMob(78328, {
     name = "Darktide Rylakinator-3000",
     subtitle = "Shredder · Blackfuse Company",
@@ -2227,7 +2186,6 @@ NS.RegisterNamedMob(78328, {
         { "Status", "Destroyable" },
     },
     summary = [=[Darktide Rylakinator-3000 are shredders located in Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170478,
@@ -2262,7 +2220,7 @@ NS.RegisterNamedMob(78328, {
 -- === END: 78328 ===
 
 -- === ENTRY: 75280 ===
--- generated: dd45d1dcb008
+-- generated: d3c0f91d18ee
 NS.RegisterNamedMob(75280, {
     name = "Darkwing Matron",
     subtitle = "Rylak",
@@ -2277,7 +2235,6 @@ NS.RegisterNamedMob(75280, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwing Matrons are rylaks located in Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177885,
@@ -2309,7 +2266,7 @@ NS.RegisterNamedMob(75280, {
 -- === END: 75280 ===
 
 -- === ENTRY: 82207 ===
--- generated: c721a841c7e4
+-- generated: 72e9302e0361
 NS.RegisterNamedMob(82207, {
     name = "Faebright",
     subtitle = "Fey dragon",
@@ -2325,7 +2282,6 @@ NS.RegisterNamedMob(82207, {
     summary = [=[
         Faebright is a fey dragon found at the northeast area of the Shimmer Moor in alternate Shadowmoon Valley. It has been driven mad by the nether energies that have permeated the area. In his madness he's killed his fellow dragons and eggs. The arcane energies have also inflicted him with special powers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165354,
@@ -2392,7 +2348,7 @@ NS.RegisterNamedMob(80250, {
 -- === END: 80250 ===
 
 -- === ENTRY: 78409 ===
--- generated: adf0640bf04d
+-- generated: 134dd3afac1a
 NS.RegisterNamedMob(78409, {
     name = "Assistant Fexfuse",
     subtitle = "Goblin · Iron Horde, Blackfuse Company",
@@ -2409,7 +2365,6 @@ NS.RegisterNamedMob(78409, {
     summary = [=[
         Assistant Fexfuse is a goblin agent of the Blackfuse Company located at Darktide Roost in alternate Shadowmoon Valley. He can be found in a small Iron Horde compound, operating a machine containing a Sedated Rylak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170739,
@@ -2442,7 +2397,7 @@ NS.RegisterNamedMob(78409, {
 -- === END: 78409 ===
 
 -- === ENTRY: 74519 ===
--- generated: 8ce140e7b634
+-- generated: 6815e58355ff
 NS.RegisterNamedMob(74519, {
     name = "Essence of Darkness",
     subtitle = "Voidwraith",
@@ -2456,7 +2411,6 @@ NS.RegisterNamedMob(74519, {
         { "Status", "Killable" },
     },
     summary = [=[Essence of Darkness is a voidwraith found at Anguish Fortress in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157176,
@@ -2494,7 +2448,7 @@ NS.RegisterNamedMob(74519, {
 -- === END: 74519 ===
 
 -- === ENTRY: 80175 ===
--- generated: 7ed255e5bd34
+-- generated: f6d9fa6ad3bd
 NS.RegisterNamedMob(80175, {
     name = "Elekk",
     subtitle = "Elekk",
@@ -2508,7 +2462,6 @@ NS.RegisterNamedMob(80175, {
         { "Status", "Killable" },
     },
     summary = [=[Elekks are elekks located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158252,
@@ -2522,7 +2475,7 @@ NS.RegisterNamedMob(80175, {
 -- === END: 80175 ===
 
 -- === ENTRY: 76210 ===
--- generated: e5b2fd503716
+-- generated: 9086b653517f
 NS.RegisterNamedMob(76210, {
     name = "Essence of Anguish",
     subtitle = "Voidwraith",
@@ -2536,7 +2489,6 @@ NS.RegisterNamedMob(76210, {
         { "Status", "Killable" },
     },
     summary = [=[Essence of Anguish is a voidwraith found at the Ancestor's Grotto in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159397,
@@ -2566,7 +2518,7 @@ NS.RegisterNamedMob(76210, {
 -- === END: 76210 ===
 
 -- === ENTRY: 81481 ===
--- generated: 0317a3749e9b
+-- generated: beb9746adc7f
 NS.RegisterNamedMob(81481, {
     name = "Eldermoss",
     subtitle = "Draenor ancient",
@@ -2582,7 +2534,6 @@ NS.RegisterNamedMob(81481, {
     summary = [=[
         Eldermoss is a Draenor ancient located on a ridge on Socrethar's Rise in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170299,
@@ -2654,7 +2605,7 @@ NS.RegisterNamedMob(82291, {
 -- === END: 82291 ===
 
 -- === ENTRY: 88712 ===
--- generated: 13a6ac247a1f
+-- generated: 4d74d5f79c1b
 NS.RegisterNamedMob(88712, {
     name = "Elder Void Lord",
     subtitle = "Voidlord",
@@ -2668,7 +2619,6 @@ NS.RegisterNamedMob(88712, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Void Lords are voidlords located at the Burial Fields in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157176,
@@ -2698,7 +2648,7 @@ NS.RegisterNamedMob(88712, {
 -- === END: 88712 ===
 
 -- === ENTRY: 79020 ===
--- generated: b279130b7aff
+-- generated: 000cb12b6b60
 NS.RegisterNamedMob(79020, {
     name = "Echidnian Hydra",
     subtitle = "Hydra",
@@ -2712,7 +2662,6 @@ NS.RegisterNamedMob(79020, {
         { "Status", "Killable" },
     },
     summary = [=[Echidnian Hydras are hydras located in Nightmarsh in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161577,
@@ -2751,7 +2700,7 @@ NS.RegisterNamedMob(79020, {
 -- === END: 79020 ===
 
 -- === ENTRY: 88711 ===
--- generated: d53fb09d74d2
+-- generated: 948d22d70df4
 NS.RegisterNamedMob(88711, {
     name = "Elder Voidcaller",
     subtitle = "Voidcaller",
@@ -2765,7 +2714,6 @@ NS.RegisterNamedMob(88711, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Voidcallers are voidcallers located at the Burial Fields in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171343,
@@ -2810,7 +2758,7 @@ NS.RegisterNamedMob(87658, {
 -- === END: 87658 ===
 
 -- === ENTRY: 81639 ===
--- generated: 8de56d358699
+-- generated: d480e7b2fbbe
 NS.RegisterNamedMob(81639, {
     name = "Brambleking Fili",
     subtitle = "Podling · Shadowglen podlings",
@@ -2827,7 +2775,6 @@ NS.RegisterNamedMob(81639, {
     summary = [=[
         Brambleking Fili is a podling located in Socrethar's Rise in alternate Shadowmoon Valley. He is accompanied by an entourage of 6 Shadowglen Spitters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bramble Whirl",
@@ -2887,7 +2834,7 @@ NS.RegisterNamedMob(96765, {
 -- === END: 96765 ===
 
 -- === ENTRY: 76209 ===
--- generated: 2e8bf36ae3e8
+-- generated: 7d5d89d4ac04
 NS.RegisterNamedMob(76209, {
     name = "Essence of Shadow (Shadowmoon Valley)",
     subtitle = "Voidwraith",
@@ -2901,7 +2848,6 @@ NS.RegisterNamedMob(76209, {
         { "Status", "Killable" },
     },
     summary = [=[Essence of Shadow is a voidwraith found at Anguish Fortress in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157874,
@@ -2931,7 +2877,7 @@ NS.RegisterNamedMob(76209, {
 -- === END: 76209 ===
 
 -- === ENTRY: 87651 ===
--- generated: d8ba74d6b0bf
+-- generated: 15384aaf1f76
 NS.RegisterNamedMob(87651, {
     name = "Ebonwing Kaliri",
     subtitle = "Kaliri",
@@ -2945,7 +2891,6 @@ NS.RegisterNamedMob(87651, {
         { "Status", "Killable" },
     },
     summary = [=[Ebonwing Kaliri are kaliri found at Shaz'gul in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -2959,7 +2904,7 @@ NS.RegisterNamedMob(87651, {
 -- === END: 87651 ===
 
 -- === ENTRY: 88264 ===
--- generated: 179bd9c2b0b1
+-- generated: 0f5fe3c5d5d2
 NS.RegisterNamedMob(88264, {
     name = "Fel Imp (Shadowmoon Valley)",
     subtitle = "Imp",
@@ -2973,7 +2918,6 @@ NS.RegisterNamedMob(88264, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Imps are imps found in groups of five at Socrethar's Rise in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170640,
@@ -2994,7 +2938,7 @@ NS.RegisterNamedMob(88264, {
 -- === END: 88264 ===
 
 -- === ENTRY: gorum ===
--- generated: 6d7465fbf0c0
+-- generated: fd5abc6e41d1
 NS.RegisterNamedMob("gorum", {
     name = "Gorum",
     subtitle = "Pale · Bloodthorn pale",
@@ -3011,7 +2955,6 @@ NS.RegisterNamedMob("gorum", {
     summary = [=[
         Gorum is found clinging to the ceiling at in Bloodthorn Cave in northwestern alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160402,
@@ -3047,7 +2990,7 @@ NS.RegisterNamedMob("gorum", {
 -- === END: gorum ===
 
 -- === ENTRY: 88708 ===
--- generated: 8a175ad8a93d
+-- generated: bb96e878b705
 NS.RegisterNamedMob(88708, {
     name = "Gara",
     subtitle = "Spirit wolf",
@@ -3064,7 +3007,6 @@ NS.RegisterNamedMob(88708, {
     summary = [=[
         Gara is a wolf located at the Burial Fields in alternate Shadowmoon Valley. She died long ago along with her owner Mother Om'ra. When Ner'zhul and his clan started to practice shadow magic, Mother Om'ra was corrupted and Gara feared her. Her forlorn spirit returned to her owner's grave. When a beast master hunter pets her and shows her a Shadowberry. If one creates a Spirit Effigy, they can return it to Om'ra's grave and redeem her. However, Xan does not approve of this and takes Gara as captive. After finding a Void Lantern, one can enter the void and find a Shadowmoon Voidblade in a tree next to Elodor. When entering the void, one must kill Elder Voidcallers and/or Elder Void Lords until Xan appears. Moments before he dies, he uses Consuming Void which corrupts Gara and the only way to save her is by taming her. After this, Mother Om'ra says her goodbyes and prays to see her again.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177303,
@@ -3102,7 +3044,7 @@ NS.RegisterNamedMob(74224, {
 -- === END: 74224 ===
 
 -- === ENTRY: 87083 ===
--- generated: 80790636f0cc
+-- generated: a575f8a60da4
 NS.RegisterNamedMob(87083, {
     name = "Great-Tusk",
     subtitle = "Elekk",
@@ -3116,7 +3058,6 @@ NS.RegisterNamedMob(87083, {
         { "Status", "Killable" },
     },
     summary = [=[Great-Tusk is an elekk located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -3144,7 +3085,7 @@ NS.RegisterNamedMob(87083, {
 -- === END: 87083 ===
 
 -- === ENTRY: 77143 ===
--- generated: 09818e034fa6
+-- generated: cad57a252d71
 NS.RegisterNamedMob(77143, {
     name = "Armsmaster Gokk",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -3161,7 +3102,6 @@ NS.RegisterNamedMob(77143, {
     summary = [=[
         Armsmaster Gokk is an orc found with the Iron Horde Peons and the Iron Horde Cargo Shipment on the north-south path between Shaz'gul and the Burial Fields in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 156320,
@@ -3190,7 +3130,7 @@ NS.RegisterNamedMob(77143, {
 -- === END: 77143 ===
 
 -- === ENTRY: 73954 ===
--- generated: d0fc885c93f0
+-- generated: d508c58dc256
 NS.RegisterNamedMob(73954, {
     name = "Grom'kar Bodyguard",
     subtitle = "Orc · Grom'kar",
@@ -3205,7 +3145,6 @@ NS.RegisterNamedMob(73954, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Bodyguard is an orc located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Kickback",
@@ -3229,7 +3168,7 @@ NS.RegisterNamedMob(73954, {
 -- === END: 73954 ===
 
 -- === ENTRY: 74176 ===
--- generated: e3b8da9d544c
+-- generated: f7e7f8eeac90
 NS.RegisterNamedMob(74176, {
     name = "Gloomshade Gulper",
     subtitle = "Toad",
@@ -3243,7 +3182,6 @@ NS.RegisterNamedMob(74176, {
         { "Status", "Killable" },
     },
     summary = [=[Gloomshade Gulpers are toads located in Gloomshade Grove in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158499,
@@ -3309,7 +3247,7 @@ NS.RegisterNamedMob(74712, {
 -- === END: 74712 ===
 
 -- === ENTRY: 82268 ===
--- generated: 90e05568292c
+-- generated: f5167c640534
 NS.RegisterNamedMob(82268, {
     name = "Darkmaster Go'vid",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -3326,7 +3264,6 @@ NS.RegisterNamedMob(82268, {
     summary = [=[
         Darkmaster Go'vid is an orc found patrolling the Isle of Shadows south of Shaz'gul in southwestern alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165587,
@@ -3352,7 +3289,7 @@ NS.RegisterNamedMob(82268, {
 -- === END: 82268 ===
 
 -- === ENTRY: 82192 ===
--- generated: 9fbf31155a26
+-- generated: 603748fa8e62
 NS.RegisterNamedMob(82192, {
     name = "Glittering Mothling",
     subtitle = "Moth",
@@ -3366,7 +3303,6 @@ NS.RegisterNamedMob(82192, {
         { "Status", "Killable" },
     },
     summary = [=[Glittering Mothlings are moths located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163710,
@@ -3380,7 +3316,7 @@ NS.RegisterNamedMob(82192, {
 -- === END: 82192 ===
 
 -- === ENTRY: 75471 ===
--- generated: 468aa3e34184
+-- generated: ecefeb207f36
 NS.RegisterNamedMob(75471, {
     name = "Frenzied Swamplighter",
     subtitle = "Firefly",
@@ -3394,7 +3330,6 @@ NS.RegisterNamedMob(75471, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Swamplighters are fireflies found at Nightmarsh in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167119,
@@ -3414,7 +3349,7 @@ NS.RegisterNamedMob(75471, {
 -- === END: 75471 ===
 
 -- === ENTRY: 72674 ===
--- generated: 5e24bc76e50c
+-- generated: 71f4b9a7f147
 NS.RegisterNamedMob(72674, {
     name = "Grogal the Harvester",
     subtitle = "Orc · alternate Shadow Council",
@@ -3429,7 +3364,6 @@ NS.RegisterNamedMob(72674, {
         { "Status", "Killable" },
     },
     summary = [=[Grogal the Harvester is an orc found in Gul'var of alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Funnel",
@@ -3457,7 +3391,7 @@ NS.RegisterNamedMob(72674, {
 -- === END: 72674 ===
 
 -- === ENTRY: 87652 ===
--- generated: f79976f63d3e
+-- generated: 9b1492b4f1e4
 NS.RegisterNamedMob(87652, {
     name = "Ghost-Talon Owl",
     subtitle = "Kaliri",
@@ -3471,7 +3405,6 @@ NS.RegisterNamedMob(87652, {
         { "Status", "Killable" },
     },
     summary = [=[Ghost-Talon Owls are kaliri located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -3507,7 +3440,7 @@ NS.RegisterNamedMob(77414, {
 -- === END: 77414 ===
 
 -- === ENTRY: 79869 ===
--- generated: 1403d6b503f0
+-- generated: 88e8390ac6f0
 NS.RegisterNamedMob(79869, {
     name = "Fragment of Darkness",
     subtitle = "Voidwraith",
@@ -3523,7 +3456,6 @@ NS.RegisterNamedMob(79869, {
     summary = [=[
         Fragments of Darkness are voidwraiths found alongside Shadowmoon Acolytes at Karabor in alternate Shadowmoon Valley during The Defense of Karabor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161547,
@@ -3583,7 +3515,7 @@ NS.RegisterNamedMob(81774, {
 -- === END: 81774 ===
 
 -- === ENTRY: 73468 ===
--- generated: dec7f1d8dfcb
+-- generated: 7e9682b4d576
 NS.RegisterNamedMob(73468, {
     name = "Gul'var Grunt",
     subtitle = "Orc · alternate Shadow Council",
@@ -3599,7 +3531,6 @@ NS.RegisterNamedMob(73468, {
         { "Status", "Killable" },
     },
     summary = [=[Gul'var Grunts are orcs located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171466,
@@ -3651,7 +3582,7 @@ NS.RegisterNamedMob(78131, {
 -- === END: 78131 ===
 
 -- === ENTRY: 81697 ===
--- generated: 3ced8669f440
+-- generated: 164d85ec1d0b
 NS.RegisterNamedMob(81697, {
     name = "Invokaz",
     subtitle = "Abyssal · Burning Legion",
@@ -3666,7 +3597,6 @@ NS.RegisterNamedMob(81697, {
         { "Status", "Killable" },
     },
     summary = [=[Invokaz is an abyssal located at Socrethar's Rise in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170313,
@@ -3722,7 +3652,7 @@ NS.RegisterNamedMob(78183, {
 -- === END: 78183 ===
 
 -- === ENTRY: 83530 ===
--- generated: f51e49eae994
+-- generated: b0b0b392d34c
 NS.RegisterNamedMob(83530, {
     name = "Hyacinth Mandragora",
     subtitle = "Mandragora",
@@ -3736,7 +3666,6 @@ NS.RegisterNamedMob(83530, {
         { "Status", "Killable" },
     },
     summary = [=[Hyacinth Mandragoras are mandragoras located in Blademoon Bloom in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161533,
@@ -3773,7 +3702,7 @@ NS.RegisterNamedMob(83530, {
 -- === END: 83530 ===
 
 -- === ENTRY: 77788 ===
--- generated: 29a5aaff950f
+-- generated: 09638eaf4cc7
 NS.RegisterNamedMob(77788, {
     name = "Hungry Podling",
     subtitle = "Podling",
@@ -3788,7 +3717,6 @@ NS.RegisterNamedMob(77788, {
         { "Status", "Killable" },
     },
     summary = [=[Hungry Podlings are podlings located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149499,
@@ -3819,7 +3747,7 @@ NS.RegisterNamedMob(77788, {
 -- === END: 77788 ===
 
 -- === ENTRY: 79524 ===
--- generated: 547b98c882c3
+-- generated: d1db5e732740
 NS.RegisterNamedMob(79524, {
     name = "Hypnocroak",
     subtitle = "Frog",
@@ -3835,7 +3763,6 @@ NS.RegisterNamedMob(79524, {
     summary = [=[
         Hypnocroak is found in the Vile Cavern halfway up a cliff on the west side of the Nightmarsh, and requires a platforming exercise to get up to the mouth of the cave (or jumping down from Moonwillow Peak. Its corpse contains the Hypnosis Goggles and 10-20x Garrison Resources.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hypnotic Gaze",
@@ -3858,7 +3785,7 @@ NS.RegisterNamedMob(79524, {
 -- === END: 79524 ===
 
 -- === ENTRY: 77522 ===
--- generated: cc6a121208ae
+-- generated: 931653858d65
 NS.RegisterNamedMob(77522, {
     name = "Gul'var Peon",
     subtitle = "Orc · alternate Shadow Council",
@@ -3873,7 +3800,6 @@ NS.RegisterNamedMob(77522, {
         { "Status", "Killable" },
     },
     summary = [=[Gul'var Peons are orcs located in Gul'var in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131738,
@@ -3901,7 +3827,7 @@ NS.RegisterNamedMob(77522, {
 -- === END: 77522 ===
 
 -- === ENTRY: 83553 ===
--- generated: 3e214bf393b7
+-- generated: 11209b0101d6
 NS.RegisterNamedMob(83553, {
     name = "Insha'tar",
     subtitle = "Warp stalker",
@@ -3919,7 +3845,6 @@ NS.RegisterNamedMob(83553, {
 
         A few hundred yards to the north is the Kaliri Egg, which contains the Giant Kaliri Egg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165687,
@@ -3933,7 +3858,7 @@ NS.RegisterNamedMob(83553, {
 -- === END: 83553 ===
 
 -- === ENTRY: 96545 ===
--- generated: 167cf1fd05d7
+-- generated: 9a843a6d312b
 NS.RegisterNamedMob(96545, {
     name = "Growing Squashling",
     subtitle = "Squashling",
@@ -3949,7 +3874,6 @@ NS.RegisterNamedMob(96545, {
     summary = [=[
         Growing Squashlings are squashlings grown by Brackish Cultivators of the Bonefleet found on the Isle of Shadows in southwestern alternate Shadowmoon Valley during Hallow's End.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22695,
@@ -3967,7 +3891,7 @@ NS.RegisterNamedMob(96545, {
 -- === END: 96545 ===
 
 -- === ENTRY: iron_brute ===
--- generated: 7d61520bd6a6
+-- generated: 5605541c37f3
 NS.RegisterNamedMob("iron_brute", {
     name = "Iron Brute",
     subtitle = "Dire orc · Iron Horde",
@@ -3982,7 +3906,6 @@ NS.RegisterNamedMob("iron_brute", {
         { "Status", "Killable" },
     },
     summary = [=[Iron Brutes are dire orcs located in alternate Shadowmoon Valley and Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161601,
@@ -4015,7 +3938,7 @@ NS.RegisterNamedMob("iron_brute", {
 -- === END: iron_brute ===
 
 -- === ENTRY: 84925 ===
--- generated: f24326460f36
+-- generated: 02ed7f5d363f
 NS.RegisterNamedMob(84925, {
     name = "Quartermaster Hershak",
     subtitle = "Draenei · Sargerei",
@@ -4032,7 +3955,6 @@ NS.RegisterNamedMob(84925, {
     summary = [=[
         Quartermaster Hershak is a draenei located on a ridge on Socrethar's Rise in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170615,
@@ -4072,7 +3994,7 @@ NS.RegisterNamedMob(84925, {
 -- === END: 84925 ===
 
 -- === ENTRY: 72677 ===
--- generated: fda9b427f697
+-- generated: 1763926e6908
 NS.RegisterNamedMob(72677, {
     name = "Fel Mistress Hagra",
     subtitle = "Orc · alternate Shadow Council",
@@ -4087,7 +4009,6 @@ NS.RegisterNamedMob(72677, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Mistress Hagra is an orc located in Gul'var in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175480,
@@ -4129,7 +4050,7 @@ NS.RegisterNamedMob(72677, {
 -- === END: 72677 ===
 
 -- === ENTRY: 84999 ===
--- generated: 356bbcf64637
+-- generated: 91efeae211be
 NS.RegisterNamedMob(84999, {
     name = "Imp Servant",
     subtitle = "Imp",
@@ -4145,7 +4066,6 @@ NS.RegisterNamedMob(84999, {
     summary = [=[
         Imp Servants are imps found alongside Sargerei Demonspeakers at Socrethar's Rise in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170640,
@@ -4170,7 +4090,7 @@ NS.RegisterNamedMob(84999, {
 -- === END: 84999 ===
 
 -- === ENTRY: 85088 ===
--- generated: cde81d912dc1
+-- generated: f34d4ab89580
 NS.RegisterNamedMob(85088, {
     name = "Iron Looter",
     subtitle = "Orc · Iron Horde",
@@ -4185,7 +4105,6 @@ NS.RegisterNamedMob(85088, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Looter is an orc located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158240,
@@ -4199,7 +4118,7 @@ NS.RegisterNamedMob(85088, {
 -- === END: 85088 ===
 
 -- === ENTRY: 73884 ===
--- generated: 3fdeb0f90db1
+-- generated: ec27b2415e7f
 NS.RegisterNamedMob(73884, {
     name = "Iron Shadowskulker",
     subtitle = "Orc · Iron Horde",
@@ -4214,7 +4133,6 @@ NS.RegisterNamedMob(73884, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Shadowskulkers are orcs attacking Gardens of Eternity in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79862,
@@ -4250,7 +4168,7 @@ NS.RegisterNamedMob(73884, {
 -- === END: 73884 ===
 
 -- === ENTRY: 72362 ===
--- generated: 55b4feb4c935
+-- generated: 1f17b4623208
 NS.RegisterNamedMob(72362, {
     name = "Ku'targ the Voidseer",
     subtitle = "Orc",
@@ -4266,7 +4184,6 @@ NS.RegisterNamedMob(72362, {
     summary = [=[
         Ku'targ the Voidseer is found at in a hut outside Anguish Fortress in west-central alternate Shadowmoon Valley. He drops Ku'targ's Merciless Grips and 10-20x Garrison Resources.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 156499,
@@ -4294,7 +4211,7 @@ NS.RegisterNamedMob(72362, {
 -- === END: 72362 ===
 
 -- === ENTRY: 79560 ===
--- generated: 20853031e0f5
+-- generated: 4a92230b3a4f
 NS.RegisterNamedMob(79560, {
     name = "Krull",
     subtitle = "Dire orc",
@@ -4310,7 +4227,6 @@ NS.RegisterNamedMob(79560, {
     summary = [=[
         Krull is a dire orc who appears in alternate Velen's vision of a future in which the Iron Horde successfully assaults alternate Karabor with the alternate Dark Star.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176947,
@@ -4333,7 +4249,7 @@ NS.RegisterNamedMob(79560, {
 -- === END: 79560 ===
 
 -- === ENTRY: 78410 ===
--- generated: 07ef8d973b81
+-- generated: aa06e7774033
 NS.RegisterNamedMob(78410, {
     name = "Captain Killrath",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -4348,7 +4264,6 @@ NS.RegisterNamedMob(78410, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Killrath is an orc located at Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157388,
@@ -4381,7 +4296,7 @@ NS.RegisterNamedMob(78410, {
 -- === END: 78410 ===
 
 -- === ENTRY: 74206 ===
--- generated: 926aeb8fbaee
+-- generated: 97c2a99aca7d
 NS.RegisterNamedMob(74206, {
     name = "Killmaw",
     subtitle = "Wolf",
@@ -4397,7 +4312,6 @@ NS.RegisterNamedMob(74206, {
     summary = [=[
         Killmaw is a wolf found just outside Anguish Fortress on the Plains of Serenity, to the southeast of Embaari Village in central alternate Shadowmoon Valley. Just to the northeast on the outskirts of Embaari is the Embaari Defense Crystal, another vignette. It has several pups nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 156094,
@@ -4420,7 +4334,7 @@ NS.RegisterNamedMob(74206, {
 -- === END: 74206 ===
 
 -- === ENTRY: iron_horde_scout ===
--- generated: dfbf2fe64d09
+-- generated: 54fab44f7db9
 NS.RegisterNamedMob("iron_horde_scout", {
     name = "Iron Horde Scout",
     subtitle = "Orc · Iron Horde",
@@ -4435,7 +4349,6 @@ NS.RegisterNamedMob("iron_horde_scout", {
         { "Status", "Killable" },
     },
     summary = [=[Iron Horde Scouts are orcs located at the Moonlit Shore in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158240,
@@ -4453,7 +4366,7 @@ NS.RegisterNamedMob("iron_horde_scout", {
 -- === END: iron_horde_scout ===
 
 -- === ENTRY: 84886 ===
--- generated: 41e02e29605d
+-- generated: 93dfb5bb6675
 NS.RegisterNamedMob(84886, {
     name = "Iron Lookout",
     subtitle = "Orc · Iron Horde",
@@ -4468,7 +4381,6 @@ NS.RegisterNamedMob(84886, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Lookouts are orcs located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158240,
@@ -4482,7 +4394,7 @@ NS.RegisterNamedMob(84886, {
 -- === END: 84886 ===
 
 -- === ENTRY: 77488 ===
--- generated: c0bbf4e089a6
+-- generated: 04dbc5005289
 NS.RegisterNamedMob(77488, {
     name = "Krosnis",
     subtitle = "Infernal",
@@ -4496,7 +4408,6 @@ NS.RegisterNamedMob(77488, {
         { "Status", "Killable" },
     },
     summary = [=[Krosnis is an infernal located in Gul'var in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12743,
@@ -4594,7 +4505,7 @@ NS.RegisterNamedMob("iron_horde_grunt", {
 -- === END: iron_horde_grunt ===
 
 -- === ENTRY: 75043 ===
--- generated: d18ce8f1f854
+-- generated: 0b880b45f854
 NS.RegisterNamedMob(75043, {
     name = "Karnoth",
     subtitle = "Void god",
@@ -4608,7 +4519,6 @@ NS.RegisterNamedMob(75043, {
         { "Status", "Killable" },
     },
     summary = [=[Karnoth is a void god located at Teluuna Observatory in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151181,
@@ -4640,7 +4550,7 @@ NS.RegisterNamedMob(75043, {
 -- === END: 75043 ===
 
 -- === ENTRY: 79054 ===
--- generated: 2ba9e3c591fd
+-- generated: 378240e37dec
 NS.RegisterNamedMob(79054, {
     name = "Void Binder Kulra",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -4655,7 +4565,6 @@ NS.RegisterNamedMob(79054, {
         { "Status", "Killable" },
     },
     summary = [=[Void Binder Kulra is an orc located at the Burial Fields in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157355,
@@ -4669,7 +4578,7 @@ NS.RegisterNamedMob(79054, {
 -- === END: 79054 ===
 
 -- === ENTRY: 76438 ===
--- generated: edb11f8cac16
+-- generated: f19777c3bbef
 NS.RegisterNamedMob(76438, {
     name = "Kliaa",
     subtitle = "Firefly",
@@ -4683,7 +4592,6 @@ NS.RegisterNamedMob(76438, {
         { "Status", "Killable" },
     },
     summary = [=[Kliaa is a firefly located at Bloodthorn Hill in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154546,
@@ -4706,7 +4614,7 @@ NS.RegisterNamedMob(76438, {
 -- === END: 76438 ===
 
 -- === ENTRY: 83385 ===
--- generated: 2aef3b9ff9be
+-- generated: c6d4a91d6453
 NS.RegisterNamedMob(83385, {
     name = "Voidseer Kalurg",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -4721,7 +4629,6 @@ NS.RegisterNamedMob(83385, {
         { "Status", "Killable" },
     },
     summary = [=[Voidseer Kalurg is an orc located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167087,
@@ -4763,7 +4670,7 @@ NS.RegisterNamedMob(83385, {
 -- === END: 83385 ===
 
 -- === ENTRY: 79557 ===
--- generated: c3c4103bcb97
+-- generated: 55686d0cbe67
 NS.RegisterNamedMob(79557, {
     name = "Iron Reinforcements",
     subtitle = "Orc · Iron Horde",
@@ -4779,7 +4686,6 @@ NS.RegisterNamedMob(79557, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Reinforcements are orcs located in alternate Shadowmoon Valley during the Defense of Karabor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161547,
@@ -4851,7 +4757,7 @@ NS.RegisterNamedMob(74208, {
 -- === END: 74208 ===
 
 -- === ENTRY: 72647 ===
--- generated: ca1d45e35da8
+-- generated: 1318c73e208d
 NS.RegisterNamedMob(72647, {
     name = "Corruptor Kurgoth",
     subtitle = "Orc · alternate Shadow Council",
@@ -4866,7 +4772,6 @@ NS.RegisterNamedMob(72647, {
         { "Status", "Killable" },
     },
     summary = [=[Corruptor Kurgoth is an orc located at Gul'var in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Agony",
@@ -4891,7 +4796,7 @@ NS.RegisterNamedMob(72647, {
 -- === END: 72647 ===
 
 -- === ENTRY: 79285 ===
--- generated: 02c748c0e67a
+-- generated: 932b15ea9d63
 NS.RegisterNamedMob(79285, {
     name = "Lunarfall Matriarch",
     subtitle = "Dread raven",
@@ -4907,7 +4812,6 @@ NS.RegisterNamedMob(79285, {
     summary = [=[
         The Lunarfall Matriarch is found at Lunarfall before constructing the Alliance garrison. In her nest, look for the Lunarfall Egg, which contains 5-10x Garrison Resources. The egg can only be found while Lunarfall is not in the garrison phase, so find it before completing Establish Your Garrison (Alliance) or it will be lost forever.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158546,
@@ -4934,7 +4838,7 @@ NS.RegisterNamedMob(79285, {
 -- === END: 79285 ===
 
 -- === ENTRY: 82323 ===
--- generated: 12a6421bcc5d
+-- generated: e1601893f1d2
 NS.RegisterNamedMob(82323, {
     name = "Moonglow Sporebat",
     subtitle = "Sporebat",
@@ -4948,7 +4852,6 @@ NS.RegisterNamedMob(82323, {
         { "Status", "Killable" },
     },
     summary = [=[Moonglow Sporebats are spore bats located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Peculiar Spores",
@@ -5004,7 +4907,7 @@ NS.RegisterNamedMob(85271, {
 -- === END: 85271 ===
 
 -- === ENTRY: 90107 ===
--- generated: 8145c0b23d05
+-- generated: 353b6f875943
 NS.RegisterNamedMob(90107, {
     name = "Demolitionist Megacharge",
     subtitle = "Goblin · Iron Horde, Blackfuse Company",
@@ -5022,7 +4925,6 @@ NS.RegisterNamedMob(90107, {
     summary = [=[
         Demolitionist Megacharge is a goblin agent of the Blackfuse Company located at Darktide Roost in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182437,
@@ -5063,7 +4965,7 @@ NS.RegisterNamedMob(90107, {
 -- === END: 90107 ===
 
 -- === ENTRY: 82425 ===
--- generated: 8b2a7bac6eb1
+-- generated: 43806e4420a9
 NS.RegisterNamedMob(82425, {
     name = "Luminous Orchid",
     subtitle = "Lasher",
@@ -5077,7 +4979,6 @@ NS.RegisterNamedMob(82425, {
         { "Status", "Killable" },
     },
     summary = [=[Luminous Orchids are lashers located in Nightmarsh in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169567,
@@ -5091,7 +4992,7 @@ NS.RegisterNamedMob(82425, {
 -- === END: 82425 ===
 
 -- === ENTRY: 82378 ===
--- generated: c003599abb3a
+-- generated: 59ceee8852b8
 NS.RegisterNamedMob(82378, {
     name = "Moonbark Ancient",
     subtitle = "Draenor ancient",
@@ -5107,7 +5008,6 @@ NS.RegisterNamedMob(82378, {
     summary = [=[
         Moonbark Ancients are Draenor ancients located in alternate Shadowmoon Valley. They are fel-corrupted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gasp",
@@ -5130,7 +5030,7 @@ NS.RegisterNamedMob(82378, {
 -- === END: 82378 ===
 
 -- === ENTRY: 72537 ===
--- generated: 271c5eebedac
+-- generated: 5bf1eb4b472b
 NS.RegisterNamedMob(72537, {
     name = "Leaf-Reader Kurri",
     subtitle = "Podling",
@@ -5146,7 +5046,6 @@ NS.RegisterNamedMob(72537, {
     summary = [=[
         Leaf-Reader Kurri is a podling found at the north end of Gloomshade Grove in northwestern alternate Shadowmoon Valley, holding court over a dozen hostile podling trappers, tenders, nibblers, and spitters with a vision of a sporeling. The Leafreader's corpse holds the Mushroom of Destiny and 10-20x Garrison Resources.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154519,
@@ -5236,7 +5135,7 @@ NS.RegisterNamedMob(85001, {
 -- === END: 85001 ===
 
 -- === ENTRY: 76442 ===
--- generated: 0bf9f2e5b335
+-- generated: 55638076b1b0
 NS.RegisterNamedMob(76442, {
     name = "Maa'run",
     subtitle = "Talbuk",
@@ -5250,7 +5149,6 @@ NS.RegisterNamedMob(76442, {
         { "Status", "Killable" },
     },
     summary = [=[Maa'run is a talbuk located at the Dyvari Overgrowth in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154491,
@@ -5288,7 +5186,7 @@ NS.RegisterNamedMob(76442, {
 -- === END: 76442 ===
 
 -- === ENTRY: 77517 ===
--- generated: f35db3b17180
+-- generated: 01860a9192aa
 NS.RegisterNamedMob(77517, {
     name = "Lesser Warlock",
     subtitle = "Orc · alternate Shadow Council",
@@ -5304,7 +5202,6 @@ NS.RegisterNamedMob(77517, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Warlocks are orcs located in Gul'var in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169156,
@@ -5352,7 +5249,7 @@ NS.RegisterNamedMob(77517, {
 -- === END: 77517 ===
 
 -- === ENTRY: 75484 ===
--- generated: 3dcc1ea88a4d
+-- generated: 43c3d12da704
 NS.RegisterNamedMob(75484, {
     name = "Kuu'rat",
     subtitle = "Elekk",
@@ -5366,7 +5263,6 @@ NS.RegisterNamedMob(75484, {
         { "Status", "Killable" },
     },
     summary = [=[Kuu'rat is an elekk located at Drybone Hollow in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157291,
@@ -5430,7 +5326,7 @@ NS.RegisterNamedMob(75496, {
 -- === END: 75496 ===
 
 -- === ENTRY: 79274 ===
--- generated: 033d6f39c533
+-- generated: 2c58d4c4806e
 NS.RegisterNamedMob(79274, {
     name = "Lunarfall Ancient",
     subtitle = "Draenor ancient",
@@ -5444,7 +5340,6 @@ NS.RegisterNamedMob(79274, {
         { "Status", "Killable" },
     },
     summary = [=[Lunarfall Ancients are Draenor ancients located in Lunarfall in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165851,
@@ -5460,7 +5355,7 @@ NS.RegisterNamedMob(79274, {
 -- === END: 79274 ===
 
 -- === ENTRY: 82165 ===
--- generated: a0603752011b
+-- generated: ad049b984fb1
 NS.RegisterNamedMob(82165, {
     name = "Lunarfall Chick",
     subtitle = "Dread raven",
@@ -5474,7 +5369,6 @@ NS.RegisterNamedMob(82165, {
         { "Status", "Killable" },
     },
     summary = [=[Lunarfall Chicks are dread ravens located in Lunarfall in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159124,
@@ -5490,7 +5384,7 @@ NS.RegisterNamedMob(82165, {
 -- === END: 82165 ===
 
 -- === ENTRY: 82037 ===
--- generated: 690d51c17158
+-- generated: be76c26c2eb5
 NS.RegisterNamedMob(82037, {
     name = "Lunarfall Raven",
     subtitle = "Dread raven",
@@ -5505,7 +5399,6 @@ NS.RegisterNamedMob(82037, {
         { "Status", "Killable" },
     },
     summary = [=[Lunarfall Ravens are dread ravens located in Moonflower Valley in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screech",
@@ -5547,7 +5440,7 @@ NS.RegisterNamedMob(75475, {
 -- === END: 75475 ===
 
 -- === ENTRY: 87671 ===
--- generated: 0064a98a0253
+-- generated: e96687968434
 NS.RegisterNamedMob(87671, {
     name = "Midnight Kaliri",
     subtitle = "Kaliri",
@@ -5561,7 +5454,6 @@ NS.RegisterNamedMob(87671, {
         { "Status", "Killable" },
     },
     summary = [=[Midnight Kaliri are kaliri found just east of the Verdant Mire in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163716,
@@ -5646,7 +5538,7 @@ NS.RegisterNamedMob(88976, {
 -- === END: 88976 ===
 
 -- === ENTRY: 84908 ===
--- generated: 8f0832164b48
+-- generated: da9b4f05ba93
 NS.RegisterNamedMob(84908, {
     name = "Nightshade Consort",
     subtitle = "Shivarra · Burning Legion",
@@ -5661,7 +5553,6 @@ NS.RegisterNamedMob(84908, {
         { "Status", "Killable" },
     },
     summary = [=[Nightshade Consorts are shivarra located at Socrethar's Rise in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grim Thrust",
@@ -5689,7 +5580,7 @@ NS.RegisterNamedMob(84908, {
 -- === END: 84908 ===
 
 -- === ENTRY: 82031 ===
--- generated: 21de0b8c44b5
+-- generated: d44b44103d9c
 NS.RegisterNamedMob(82031, {
     name = "Pearlfur Grazer",
     subtitle = "Talbuk",
@@ -5703,7 +5594,6 @@ NS.RegisterNamedMob(82031, {
         { "Status", "Killable" },
     },
     summary = [=[Pearlfur Grazers are talbuks located at Lunarfall in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158252,
@@ -5717,7 +5607,7 @@ NS.RegisterNamedMob(82031, {
 -- === END: 82031 ===
 
 -- === ENTRY: 87649 ===
--- generated: c4aa4251c78c
+-- generated: e395e4159e97
 NS.RegisterNamedMob(87649, {
     name = "Moonsong Dove",
     subtitle = "Eagle",
@@ -5732,7 +5622,6 @@ NS.RegisterNamedMob(87649, {
     summary = [=[
         The Moonsong Doves are deceptive eagles located just off the road at the Path of the Light in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163716,
@@ -5746,7 +5635,7 @@ NS.RegisterNamedMob(87649, {
 -- === END: 87649 ===
 
 -- === ENTRY: 79205 ===
--- generated: 8468036df37b
+-- generated: b5a4540fa0b7
 NS.RegisterNamedMob(79205, {
     name = "Pale Devourer",
     subtitle = "Pale",
@@ -5761,7 +5650,6 @@ NS.RegisterNamedMob(79205, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Devourers are pale orcs located in Eventide Landing in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160332,
@@ -5788,7 +5676,7 @@ NS.RegisterNamedMob(79205, {
 -- === END: 79205 ===
 
 -- === ENTRY: 50883 ===
--- generated: 94338f631e9c
+-- generated: 229427cadbf9
 NS.RegisterNamedMob(50883, {
     name = "Pathrunner",
     subtitle = "Talbuk",
@@ -5802,7 +5690,6 @@ NS.RegisterNamedMob(50883, {
         { "Status", "Killable" },
     },
     summary = [=[Pathrunner is a large talbuk who dwells in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176065,
@@ -5837,7 +5724,7 @@ NS.RegisterNamedMob(50883, {
 -- === END: 50883 ===
 
 -- === ENTRY: 85029 ===
--- generated: 146230fc236a
+-- generated: cf7043acca76
 NS.RegisterNamedMob(85029, {
     name = "Shadowspeaker Niir",
     subtitle = "Draenei · Sargerei",
@@ -5852,7 +5739,6 @@ NS.RegisterNamedMob(85029, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowspeaker Niir is a draenei located on at Socrethar's Rise in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170751,
@@ -5895,7 +5781,7 @@ NS.RegisterNamedMob(85029, {
 -- === END: 85029 ===
 
 -- === ENTRY: 84341 ===
--- generated: 498d5123a4ef
+-- generated: 92adfa531b76
 NS.RegisterNamedMob(84341, {
     name = "Moonshell Crawler",
     subtitle = "Crab",
@@ -5909,7 +5795,6 @@ NS.RegisterNamedMob(84341, {
         { "Status", "Killable" },
     },
     summary = [=[Moonshell Crawlers are crabs located at Eventide Landing in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120468,
@@ -5932,7 +5817,7 @@ NS.RegisterNamedMob(84341, {
 -- === END: 84341 ===
 
 -- === ENTRY: 78387 ===
--- generated: bdeb5acadb39
+-- generated: da10f1dcda03
 NS.RegisterNamedMob(78387, {
     name = "Pearltusk Bull",
     subtitle = "Elekk",
@@ -5946,7 +5831,6 @@ NS.RegisterNamedMob(78387, {
         { "Location", "alternate Shadowmoon Valley" },
     },
     summary = [=[Pearltusk Bulls are elekks located throughout alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158207,
@@ -5962,7 +5846,7 @@ NS.RegisterNamedMob(78387, {
 -- === END: 78387 ===
 
 -- === ENTRY: nerzhul_alternate_universe ===
--- generated: dfcb6068a1f4
+-- generated: 8fe6afc09fa6
 NS.RegisterNamedMob("nerzhul_alternate_universe", {
     name = "Ner'zhul (alternate universe)",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -5982,7 +5866,6 @@ NS.RegisterNamedMob("nerzhul_alternate_universe", {
 
         Ner'zhul is one of the titular warlords in World of Warcraft: Warlords of Draenor as well as the final boss of the Shadowmoon Burial Grounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153977,
@@ -6109,7 +5992,7 @@ NS.RegisterNamedMob("pale_crawler", {
 -- === END: pale_crawler ===
 
 -- === ENTRY: 86269 ===
--- generated: f33ba132c00d
+-- generated: 9a085a4dac36
 NS.RegisterNamedMob(86269, {
     name = "Obedient Felhound",
     subtitle = "Felhound · Sargerei",
@@ -6124,7 +6007,6 @@ NS.RegisterNamedMob(86269, {
         { "Status", "Killable" },
     },
     summary = [=[Obedient Felhounds are felhounds located at Socrethar's Rise in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172328,
@@ -6142,7 +6024,7 @@ NS.RegisterNamedMob(86269, {
 -- === END: 86269 ===
 
 -- === ENTRY: 85555 ===
--- generated: 0586851da06c
+-- generated: 59d771c867f4
 NS.RegisterNamedMob(85555, {
     name = "Nagidna",
     subtitle = "Hydra",
@@ -6156,7 +6038,6 @@ NS.RegisterNamedMob(85555, {
         { "Status", "Killable" },
     },
     summary = [=[Nagidna is a hydra located at Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164919,
@@ -6206,7 +6087,7 @@ NS.RegisterNamedMob(85555, {
 -- === END: 85555 ===
 
 -- === ENTRY: 78371 ===
--- generated: 178d798fd216
+-- generated: c2f279eaeec2
 NS.RegisterNamedMob(78371, {
     name = "Pearltusk Calf",
     subtitle = "Elekk",
@@ -6221,7 +6102,6 @@ NS.RegisterNamedMob(78371, {
         { "Status", "Killable" },
     },
     summary = [=[Pearltusk Calves are elekks located throughout alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158197,
@@ -6235,7 +6115,7 @@ NS.RegisterNamedMob(78371, {
 -- === END: 78371 ===
 
 -- === ENTRY: 80076 ===
--- generated: e25a6922211a
+-- generated: d6aecb976e4f
 NS.RegisterNamedMob(80076, {
     name = "Exarch Othaar",
     subtitle = "Sargerei, alternate Shadow Council (Burning Legion)",
@@ -6250,7 +6130,6 @@ NS.RegisterNamedMob(80076, {
     summary = [=[
         Exarch Othaar was one of the five Exarchs of the alternate Council of Exarchs, leaders of draenei society under alternate Prophet Velen, until he swore himself to Sargeras and the Burning Legion, transforming into a man'ari eredar and taking the name Socrethar. After his defeat in alternate Shattrath City, he used a corrupted fel vigilant to preserve his soul until he was ultimately defeated by the adventurers in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175272,
@@ -6336,7 +6215,7 @@ NS.RegisterNamedMob(80076, {
 -- === END: 80076 ===
 
 -- === ENTRY: 78973 ===
--- generated: b5e06bb066bf
+-- generated: e8153089d406
 NS.RegisterNamedMob(78973, {
     name = "Razz Ricketroz",
     subtitle = "Goblin",
@@ -6350,7 +6229,6 @@ NS.RegisterNamedMob(78973, {
         { "Status", "Killable" },
     },
     summary = [=[Razz Ricketroz is a goblin engineer located at Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170786,
@@ -6416,7 +6294,7 @@ NS.RegisterNamedMob(75487, {
 -- === END: 75487 ===
 
 -- === ENTRY: 87699 ===
--- generated: c256e074563a
+-- generated: 3de2345ac170
 NS.RegisterNamedMob(87699, {
     name = "Rockhide Calf",
     subtitle = "Elekk",
@@ -6430,7 +6308,6 @@ NS.RegisterNamedMob(87699, {
         { "Status", "Killable" },
     },
     summary = [=[Rockhide Calves are elekks located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158197,
@@ -6467,7 +6344,7 @@ NS.RegisterNamedMob(82271, {
 -- === END: 82271 ===
 
 -- === ENTRY: 76502 ===
--- generated: 53152fa844f5
+-- generated: 95b5d95b5291
 NS.RegisterNamedMob(76502, {
     name = "Risen Ancestor (Shadowmoon Valley)",
     subtitle = "Orc",
@@ -6481,7 +6358,6 @@ NS.RegisterNamedMob(76502, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Ancestors are orc ghosts located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155055,
@@ -6506,7 +6382,7 @@ NS.RegisterNamedMob(76502, {
 -- === END: 76502 ===
 
 -- === ENTRY: 82427 ===
--- generated: 6b2e894699bb
+-- generated: 164335230297
 NS.RegisterNamedMob(82427, {
     name = "Riot Blossom",
     subtitle = "Lasher",
@@ -6520,7 +6396,6 @@ NS.RegisterNamedMob(82427, {
         { "Status", "Killable" },
     },
     summary = [=[Riot Blossoms are lashers found in Swamplight Trail in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169567,
@@ -6538,7 +6413,7 @@ NS.RegisterNamedMob(82427, {
 -- === END: 82427 ===
 
 -- === ENTRY: 74150 ===
--- generated: 05177658a69a
+-- generated: aa5e09fb1040
 NS.RegisterNamedMob(74150, {
     name = "Podling Trapper",
     subtitle = "Podling",
@@ -6553,7 +6428,6 @@ NS.RegisterNamedMob(74150, {
         { "Status", "Killable" },
     },
     summary = [=[Podling Trappers are podlings located in Gloomshade Grove in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149466,
@@ -6579,7 +6453,7 @@ NS.RegisterNamedMob(74150, {
 -- === END: 74150 ===
 
 -- === ENTRY: 72829 ===
--- generated: e39f38da5079
+-- generated: db23ba0fe17c
 NS.RegisterNamedMob(72829, {
     name = "Podling Bopper",
     subtitle = "Podling",
@@ -6593,7 +6467,6 @@ NS.RegisterNamedMob(72829, {
         { "Status", "Killable" },
     },
     summary = [=[Podling Boppers are podlings located in Gloomshade Grove in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149499,
@@ -6628,7 +6501,7 @@ NS.RegisterNamedMob(72829, {
 -- === END: 72829 ===
 
 -- === ENTRY: 81360 ===
--- generated: 1262b614eff0
+-- generated: 1e9fffe427f0
 NS.RegisterNamedMob(81360, {
     name = "Quakefist",
     subtitle = "Earth fury",
@@ -6646,7 +6519,6 @@ NS.RegisterNamedMob(81360, {
 
         Quakefist apparently killed the peacekeeper Talakuu, whose body was found in the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161781,
@@ -6664,7 +6536,7 @@ NS.RegisterNamedMob(81360, {
 -- === END: 81360 ===
 
 -- === ENTRY: 76650 ===
--- generated: a609632df5af
+-- generated: 00f16c236bd2
 NS.RegisterNamedMob(76650, {
     name = "Risen Spirit (Shadowmoon Valley)",
     subtitle = "Orc",
@@ -6680,7 +6552,6 @@ NS.RegisterNamedMob(76650, {
     summary = [=[
         Risen Spirits are orc ghosts summoned as part of the alternate Ner'zhul encounter during Darkness Falls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154805,
@@ -6700,7 +6571,7 @@ NS.RegisterNamedMob(76650, {
 -- === END: 76650 ===
 
 -- === ENTRY: 76273 ===
--- generated: 75687c242dc6
+-- generated: 03aac536a5cd
 NS.RegisterNamedMob(76273, {
     name = "Podling Nibbler",
     subtitle = "Podling",
@@ -6715,7 +6586,6 @@ NS.RegisterNamedMob(76273, {
         { "Status", "Killable" },
     },
     summary = [=[Podling Nibblers are podlings located in Gloomshade Grove in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153937,
@@ -6756,7 +6626,7 @@ NS.RegisterNamedMob(76273, {
 -- === END: 76273 ===
 
 -- === ENTRY: 82374 ===
--- generated: 9823aa604dbd
+-- generated: b0ec7db79635
 NS.RegisterNamedMob(82374, {
     name = "Rai'vosh",
     subtitle = "Unbound air elemental",
@@ -6772,7 +6642,6 @@ NS.RegisterNamedMob(82374, {
     summary = [=[
         Rai'vosh is an unbound air elemental found on Mount Kra'gor above Windreaver's Rise west of the Umbrafen. Windcaller Turog is trying to bind Rai'vosh to him, but the ritual does not go well for Rai'vosh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172341,
@@ -6838,7 +6707,7 @@ NS.RegisterNamedMob(79149, {
 -- === END: 79149 ===
 
 -- === ENTRY: 76262 ===
--- generated: dbaa28945c6b
+-- generated: bc5e95e1a8b3
 NS.RegisterNamedMob(76262, {
     name = "Podling Squirt",
     subtitle = "Podling",
@@ -6853,7 +6722,6 @@ NS.RegisterNamedMob(76262, {
         { "Status", "Killable" },
     },
     summary = [=[Podling Squirts are podlings located in Gloomshade Grove in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153937,
@@ -6897,7 +6765,7 @@ NS.RegisterNamedMob(76262, {
 -- === END: 76262 ===
 
 -- === ENTRY: 87698 ===
--- generated: bb36857ad206
+-- generated: 57917ac60dbc
 NS.RegisterNamedMob(87698, {
     name = "Rockhide Bull",
     subtitle = "Elekk",
@@ -6910,7 +6778,6 @@ NS.RegisterNamedMob(87698, {
         { "Location", "alternate Shadowmoon Valley" },
     },
     summary = [=[Rockhide Bulls are elekks located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158207,
@@ -6930,7 +6797,7 @@ NS.RegisterNamedMob(87698, {
 -- === END: 87698 ===
 
 -- === ENTRY: 74149 ===
--- generated: 282ae18137ba
+-- generated: 67e3bb857252
 NS.RegisterNamedMob(74149, {
     name = "Podling Tender",
     subtitle = "Podling",
@@ -6944,7 +6811,6 @@ NS.RegisterNamedMob(74149, {
         { "Status", "Killable" },
     },
     summary = [=[Podling Tenders are podlings located in Gloomshade Grove in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138443,
@@ -6962,7 +6828,7 @@ NS.RegisterNamedMob(74149, {
 -- === END: 74149 ===
 
 -- === ENTRY: 74147 ===
--- generated: 4f50447ce41f
+-- generated: 31be726a9486
 NS.RegisterNamedMob(74147, {
     name = "Podling Spitter",
     subtitle = "Podling",
@@ -6976,7 +6842,6 @@ NS.RegisterNamedMob(74147, {
         { "Status", "Killable" },
     },
     summary = [=[Podling Spitters are podlings located in Gloomshade Grove in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149404,
@@ -7004,7 +6869,7 @@ NS.RegisterNamedMob(74147, {
 -- === END: 74147 ===
 
 -- === ENTRY: 72793 ===
--- generated: 5664f38ad2c3
+-- generated: 2df3c8498aac
 NS.RegisterNamedMob(72793, {
     name = "Razuun",
     subtitle = "Draenei · alternate Shadow Council",
@@ -7021,7 +6886,6 @@ NS.RegisterNamedMob(72793, {
     summary = [=[
         Razuun was a draenei member of the alternate Shadow Council's inner circle. He was killed by Alliance adventurers shortly after being transformed into a man'ari eredar by alternate Gul'dan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175507,
@@ -7061,7 +6925,7 @@ NS.RegisterNamedMob(72793, {
 -- === END: 72793 ===
 
 -- === ENTRY: 81543 ===
--- generated: 513ddcaf0b01
+-- generated: dd5e96df502b
 NS.RegisterNamedMob(81543, {
     name = "Sargerei Demonlord",
     subtitle = "Demonhunter · Sargerei",
@@ -7076,7 +6940,6 @@ NS.RegisterNamedMob(81543, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Demonlords are demonhunters located at Socrethar's Rise in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Imposion",
@@ -7135,7 +6998,7 @@ NS.RegisterNamedMob(81605, {
 -- === END: 81605 ===
 
 -- === ENTRY: 84888 ===
--- generated: 93d9dec8dd5b
+-- generated: fab9d751762c
 NS.RegisterNamedMob(84888, {
     name = "Sargerei Worker",
     subtitle = "Draenei · Sargerei",
@@ -7150,7 +7013,6 @@ NS.RegisterNamedMob(84888, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Workers are draenei located at Socrethar's Rise in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bash",
@@ -7167,7 +7029,7 @@ NS.RegisterNamedMob(84888, {
 -- === END: 84888 ===
 
 -- === ENTRY: 82354 ===
--- generated: a8470d41adbc
+-- generated: 34f9306a7651
 NS.RegisterNamedMob(82354, {
     name = "Seacliff Kaliri",
     subtitle = "Kaliri",
@@ -7186,7 +7048,6 @@ NS.RegisterNamedMob(82354, {
 
         One is trapped near the Forgotten Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163716,
@@ -7217,7 +7078,7 @@ NS.RegisterNamedMob(82354, {
 -- === END: 82354 ===
 
 -- === ENTRY: 81637 ===
--- generated: b805e4a027a8
+-- generated: a203be96c6d6
 NS.RegisterNamedMob(81637, {
     name = "Shadowglen Spitter",
     subtitle = "Podling · Shadowglen podlings",
@@ -7233,7 +7094,6 @@ NS.RegisterNamedMob(81637, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowglen Spitters are podlings located in Socrethar's Rise in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24117,
@@ -7284,7 +7144,7 @@ NS.RegisterNamedMob(87700, {
 -- === END: 87700 ===
 
 -- === ENTRY: 88664 ===
--- generated: 506c03cd5665
+-- generated: 98c2dcc8dbf5
 NS.RegisterNamedMob(88664, {
     name = "Shadow Council Ritualist",
     subtitle = "Orc · alternate Shadow Council",
@@ -7299,7 +7159,6 @@ NS.RegisterNamedMob(88664, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Council Ritualists are orcs located in the Den of Secrets in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170396,
@@ -7358,7 +7217,7 @@ NS.RegisterNamedMob(86024, {
 -- === END: 86024 ===
 
 -- === ENTRY: 81542 ===
--- generated: 1e1e801ba157
+-- generated: a557b6b19bb1
 NS.RegisterNamedMob(81542, {
     name = "Sargerei Binder",
     subtitle = "Draenei · Sargerei",
@@ -7374,7 +7233,6 @@ NS.RegisterNamedMob(81542, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Binders are draenei located at Socrethar's Rise in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32741,
@@ -7438,7 +7296,7 @@ NS.RegisterNamedMob(88975, {
 -- === END: 88975 ===
 
 -- === ENTRY: 72606 ===
--- generated: 5b9332113add
+-- generated: 4ee27736bab1
 NS.RegisterNamedMob(72606, {
     name = "Rockhoof",
     subtitle = "Riverbeast",
@@ -7452,7 +7310,6 @@ NS.RegisterNamedMob(72606, {
         { "Status", "Killable" },
     },
     summary = [=[Rockhoof is a riverbeast located in the Verdant Mire in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154206,
@@ -7482,7 +7339,7 @@ NS.RegisterNamedMob(72606, {
 -- === END: 72606 ===
 
 -- === ENTRY: 76264 ===
--- generated: 982e40272308
+-- generated: f8a2bc5fafdd
 NS.RegisterNamedMob(76264, {
     name = "Shadow Skeleton",
     subtitle = "Skeletal orc",
@@ -7496,7 +7353,6 @@ NS.RegisterNamedMob(76264, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Skeletons are skeletal orcs located in Umbrafen in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161547,
@@ -7515,7 +7371,7 @@ NS.RegisterNamedMob(76264, {
 -- === END: 76264 ===
 
 -- === ENTRY: 75483 ===
--- generated: 45c3f388f058
+-- generated: a02ca940d7db
 NS.RegisterNamedMob(75483, {
     name = "Shaded Plainstalker",
     subtitle = "Warp stalker",
@@ -7529,7 +7385,6 @@ NS.RegisterNamedMob(75483, {
         { "Status", "Killable" },
     },
     summary = [=[Shaded Plainstalkers are warp stalkers located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165687,
@@ -7610,7 +7465,7 @@ NS.RegisterNamedMob(84945, {
 -- === END: 84945 ===
 
 -- === ENTRY: 77518 ===
--- generated: 99bbbc19d5b6
+-- generated: c7ae86dc2a9d
 NS.RegisterNamedMob(77518, {
     name = "Shadow Warrior",
     subtitle = "Orc · alternate Shadow Council",
@@ -7625,7 +7480,6 @@ NS.RegisterNamedMob(77518, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Warriors are orcs located in Gul'var in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170371,
@@ -7660,7 +7514,7 @@ NS.RegisterNamedMob(77518, {
 -- === END: 77518 ===
 
 -- === ENTRY: 79681 ===
--- generated: b7166cec424f
+-- generated: 717a898e6fd0
 NS.RegisterNamedMob(79681, {
     name = "Sargerei Netherbinder",
     subtitle = "Draenei · Sargerei",
@@ -7675,7 +7529,6 @@ NS.RegisterNamedMob(79681, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Netherbinders are draenei located in the Shimmer Moor in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165412,
@@ -7739,7 +7592,7 @@ NS.RegisterNamedMob(96536, {
 -- === END: 96536 ===
 
 -- === ENTRY: 83453 ===
--- generated: 9ff7fad073e8
+-- generated: 239234336f09
 NS.RegisterNamedMob(83453, {
     name = "Rushing Torrent",
     subtitle = "Water fury",
@@ -7753,7 +7606,6 @@ NS.RegisterNamedMob(83453, {
         { "Status", "Killable" },
     },
     summary = [=[Rushing Torrents are water furies found at the Moonlit Shore in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167199,
@@ -7774,7 +7626,7 @@ NS.RegisterNamedMob(83453, {
 -- === END: 83453 ===
 
 -- === ENTRY: 75508 ===
--- generated: e7abac3fa72a
+-- generated: eb08318bd2fc
 NS.RegisterNamedMob(75508, {
     name = "Seastorm Rager",
     subtitle = "Unbound water elemental",
@@ -7788,7 +7640,6 @@ NS.RegisterNamedMob(75508, {
         { "Status", "Killable" },
     },
     summary = [=[Seastorm Ragers are unbound water elementals found at the Moonlit Shore in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167190,
@@ -7850,7 +7701,7 @@ NS.RegisterNamedMob(82275, {
 -- === END: 82275 ===
 
 -- === ENTRY: 78406 ===
--- generated: 8b5ecb05d9f4
+-- generated: 2f5489fa4a92
 NS.RegisterNamedMob(78406, {
     name = "Shadowmoon Stalker",
     subtitle = "Wolf",
@@ -7865,7 +7716,6 @@ NS.RegisterNamedMob(78406, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Stalkers are wolves found all over alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131944,
@@ -7879,7 +7729,7 @@ NS.RegisterNamedMob(78406, {
 -- === END: 78406 ===
 
 -- === ENTRY: shadowmoon_darkcaster_draenor ===
--- generated: fb939e0e7326
+-- generated: c4ced192f472
 NS.RegisterNamedMob("shadowmoon_darkcaster_draenor", {
     name = "Shadowmoon Darkcaster (Draenor)",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -7898,7 +7748,6 @@ NS.RegisterNamedMob("shadowmoon_darkcaster_draenor", {
 
         They also attack the Frostwall and Lunarfall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157406,
@@ -7937,7 +7786,7 @@ NS.RegisterNamedMob("shadowmoon_darkcaster_draenor", {
 -- === END: shadowmoon_darkcaster_draenor ===
 
 -- === ENTRY: 80787 ===
--- generated: 0220b515ee9e
+-- generated: 308fff8f7c42
 NS.RegisterNamedMob(80787, {
     name = "Shadowmoon Prophet",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -7952,7 +7801,6 @@ NS.RegisterNamedMob(80787, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Prophets are orcs located in Anguish Fortress in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rain of Darkness",
@@ -7981,7 +7829,7 @@ NS.RegisterNamedMob(80787, {
 -- === END: 80787 ===
 
 -- === ENTRY: shadowmoon_peon_draenor ===
--- generated: 1b25b6796ef3
+-- generated: bd569f1726a3
 NS.RegisterNamedMob("shadowmoon_peon_draenor", {
     name = "Shadowmoon Peon (Draenor)",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -7996,7 +7844,6 @@ NS.RegisterNamedMob("shadowmoon_peon_draenor", {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Peons are orcs located in alternate Shadowmoon Valley and the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146790,
@@ -8038,7 +7885,7 @@ NS.RegisterNamedMob(81408, {
 -- === END: 81408 ===
 
 -- === ENTRY: shadowmoon_ritualist ===
--- generated: 1be1de9715ef
+-- generated: 72913ba87217
 NS.RegisterNamedMob("shadowmoon_ritualist", {
     name = "Shadowmoon Ritualist",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -8055,7 +7902,6 @@ NS.RegisterNamedMob("shadowmoon_ritualist", {
     summary = [=[
         Shadowmoon Ritualists are orcs located by the alternate Dark Portal in Tanaan Jungle during the Assault on the Dark Portal. Others are located in and south of Shaz'gul in alternate Shadowmoon Valley. They also participate in Garrison Invasions, attacking Frostwall and Lunarfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167432,
@@ -8098,7 +7944,7 @@ NS.RegisterNamedMob("shadowmoon_ritualist", {
 -- === END: shadowmoon_ritualist ===
 
 -- === ENTRY: 79012 ===
--- generated: 54b789af9068
+-- generated: b74b5dfedbe8
 NS.RegisterNamedMob(79012, {
     name = "Shadowmoon Ghost Wolf",
     subtitle = "Spirit wolf · alternate Shadowmoon clan",
@@ -8115,7 +7961,6 @@ NS.RegisterNamedMob(79012, {
     summary = [=[
         Shadowmoon Ghost Wolves are spirit wolves located in the Burial Fields in alternate Shadowmoon Valley. They are pets of Shadowmoon Ancestors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -8205,7 +8050,7 @@ NS.RegisterNamedMob(77920, {
 -- === END: 77920 ===
 
 -- === ENTRY: 80788 ===
--- generated: d8d6f97cbf3e
+-- generated: 380f653427a4
 NS.RegisterNamedMob(80788, {
     name = "Shadowmoon Necrolyte",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -8220,7 +8065,6 @@ NS.RegisterNamedMob(80788, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Necrolytes are orcs located in Anguish Fortress, alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Entropic Whirl",
@@ -8247,7 +8091,7 @@ NS.RegisterNamedMob(80788, {
 -- === END: 80788 ===
 
 -- === ENTRY: 85451 ===
--- generated: b335ac748a06
+-- generated: 66ac40212a81
 NS.RegisterNamedMob(85451, {
     name = "Malgosh Shadowkeeper",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -8262,7 +8106,6 @@ NS.RegisterNamedMob(85451, {
         { "Status", "Killable" },
     },
     summary = [=[Malgosh Shadowkeeper is an orc located in Spirit Whisper Hollow in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157406,
@@ -8288,7 +8131,7 @@ NS.RegisterNamedMob(85451, {
 -- === END: 85451 ===
 
 -- === ENTRY: 79007 ===
--- generated: b2744576bf95
+-- generated: 44f486e188da
 NS.RegisterNamedMob(79007, {
     name = "Shadowmoon Ancestor",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -8306,7 +8149,6 @@ NS.RegisterNamedMob(79007, {
     summary = [=[
         Shadowmoon Ancestors are orc ghosts located at the Burial Fields in alternate Shadowmoon Valley. They are seen walking around with a Shadowmoon Ghost Wolf.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157251,
@@ -8325,7 +8167,7 @@ NS.RegisterNamedMob(79007, {
 -- === END: 79007 ===
 
 -- === ENTRY: 81502 ===
--- generated: 80e84e5f2b0e
+-- generated: 86bce522bef9
 NS.RegisterNamedMob(81502, {
     name = "Shadowglen Thornshooter",
     subtitle = "Podling · Shadowglen podlings",
@@ -8341,7 +8183,6 @@ NS.RegisterNamedMob(81502, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowglen Thornshooters are podlings found at Socrethar's Rise in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25572,
@@ -8366,7 +8207,7 @@ NS.RegisterNamedMob(81502, {
 -- === END: 81502 ===
 
 -- === ENTRY: 78135 ===
--- generated: 9b0ab63b35a8
+-- generated: d87257032c2e
 NS.RegisterNamedMob(78135, {
     name = "Shadowmoon Channeller",
     subtitle = "Orc · Shadowmoon clan",
@@ -8381,7 +8222,6 @@ NS.RegisterNamedMob(78135, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Channellers are orcs found at Anguish Fortress in Shadowmoon Valley. They drop no loot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157702,
@@ -8422,7 +8262,7 @@ NS.RegisterNamedMob(82307, {
 -- === END: 82307 ===
 
 -- === ENTRY: shadowmoon_reaver_draenor ===
--- generated: 5647dbf3cb06
+-- generated: 7d4b927c0dd5
 NS.RegisterNamedMob("shadowmoon_reaver_draenor", {
     name = "Shadowmoon Reaver (Draenor)",
     subtitle = "Orc · Shadowmoon clan",
@@ -8439,7 +8279,6 @@ NS.RegisterNamedMob("shadowmoon_reaver_draenor", {
     summary = [=[
         Shadowmoon Reavers are orcs found at Shaz'gul and the Black Altar of Xan'tish in Shadowmoon Valley. They also appear at Lunarfall and Frostwall during Garrison Invasions. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157742,
@@ -8490,7 +8329,7 @@ NS.RegisterNamedMob("shadowmoon_reaver_draenor", {
 -- === END: shadowmoon_reaver_draenor ===
 
 -- === ENTRY: 79879 ===
--- generated: 33e96c5bad4a
+-- generated: e0bbaf9eadac
 NS.RegisterNamedMob(79879, {
     name = "Shadowmoon Acolyte (Draenor)",
     subtitle = "Orc · Shadowmoon clan",
@@ -8507,7 +8346,6 @@ NS.RegisterNamedMob(79879, {
     summary = [=[
         Shadowmoon Acolytes are orcs found at Karabor in alternate Shadowmoon Valley during The Defense of Karabor. A number of Fragments of Darkness are found alongside them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161333,
@@ -8531,7 +8369,7 @@ NS.RegisterNamedMob(79879, {
 -- === END: 79879 ===
 
 -- === ENTRY: 82881 ===
--- generated: 43fbe6b31287
+-- generated: be4528214da5
 NS.RegisterNamedMob(82881, {
     name = "Sister of Secrets",
     subtitle = "Sayaad",
@@ -8547,7 +8385,6 @@ NS.RegisterNamedMob(82881, {
     summary = [=[
         The Sister of Secrets is a sayaad located in a cave under the alternate Altar of Sha'tar in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16583,
@@ -8572,7 +8409,7 @@ NS.RegisterNamedMob(82881, {
 -- === END: 82881 ===
 
 -- === ENTRY: 77086 ===
--- generated: 384f320bcfff
+-- generated: 36adac6174a7
 NS.RegisterNamedMob(77086, {
     name = "Shadowmoon Voidwhisperer",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -8589,7 +8426,6 @@ NS.RegisterNamedMob(77086, {
     summary = [=[
         Shadowmoon Voidwhisperers are orcs located in the Waning Crescent in alternate Shadowmoon Valley. They are part of the Dark Emanation encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155545,
@@ -8615,7 +8451,7 @@ NS.RegisterNamedMob(77086, {
 -- === END: 77086 ===
 
 -- === ENTRY: silverleaf_ancient ===
--- generated: a4390f1467d4
+-- generated: eed9c0bac66e
 NS.RegisterNamedMob("silverleaf_ancient", {
     name = "Silverleaf Ancient",
     subtitle = "Draenor ancient",
@@ -8631,7 +8467,6 @@ NS.RegisterNamedMob("silverleaf_ancient", {
     summary = [=[
         Silverleaf Ancients are summoned as part of The Crystal Blade of Torvath vignette in the Shimmer Moor of alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165851,
@@ -8653,7 +8488,7 @@ NS.RegisterNamedMob("silverleaf_ancient", {
 -- === END: silverleaf_ancient ===
 
 -- === ENTRY: 81908 ===
--- generated: e255f5e64215
+-- generated: 6ab4b59b483b
 NS.RegisterNamedMob(81908, {
     name = "Shadowmoon Voidspeaker",
     subtitle = "Orc · Shadowmoon clan",
@@ -8670,7 +8505,6 @@ NS.RegisterNamedMob(81908, {
     summary = [=[
         Shadowmoon Voidspeakers are orcs who spawn at Saraah's Vale in alternate Shadowmoon Valley during Circle the Wagon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161632,
@@ -8689,7 +8523,7 @@ NS.RegisterNamedMob(81908, {
 -- === END: 81908 ===
 
 -- === ENTRY: 80162 ===
--- generated: 946e8c1781d5
+-- generated: e1a7eb2fef7c
 NS.RegisterNamedMob(80162, {
     name = "Shadowmoon Voidmancer",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -8704,7 +8538,6 @@ NS.RegisterNamedMob(80162, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Voidmancers are orcs located in Arbor Glen in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157355,
@@ -8738,7 +8571,7 @@ NS.RegisterNamedMob(80162, {
 -- === END: 80162 ===
 
 -- === ENTRY: 82175 ===
--- generated: 0ce67929a818
+-- generated: 499bb8497fd1
 NS.RegisterNamedMob(82175, {
     name = "Silverwing Kaliri",
     subtitle = "Kaliri",
@@ -8752,7 +8585,6 @@ NS.RegisterNamedMob(82175, {
         { "Status", "Killable" },
     },
     summary = [=[Silverwing Kaliri are kaliri located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -8770,7 +8602,7 @@ NS.RegisterNamedMob(82175, {
 -- === END: 82175 ===
 
 -- === ENTRY: 78276 ===
--- generated: 34a66d0ad2a6
+-- generated: db26fe863b6c
 NS.RegisterNamedMob(78276, {
     name = "Silverpelt Charger",
     subtitle = "Talbuk",
@@ -8784,7 +8616,6 @@ NS.RegisterNamedMob(78276, {
         { "Status", "Killable" },
     },
     summary = [=[Silverpelt Chargers are talbuks located in alternate Shadowmoon Valley and the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158056,
@@ -8812,7 +8643,7 @@ NS.RegisterNamedMob(78276, {
 -- === END: 78276 ===
 
 -- === ENTRY: 82543 ===
--- generated: 9d8fb22d5ab9
+-- generated: 6a04b2fb23b5
 NS.RegisterNamedMob(82543, {
     name = "Shrakun",
     subtitle = "Observer",
@@ -8826,7 +8657,6 @@ NS.RegisterNamedMob(82543, {
         { "Status", "Killable" },
     },
     summary = [=[Shrakun is an observer located at the alternate Altar of Sha'tar in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166308,
@@ -8848,7 +8678,7 @@ NS.RegisterNamedMob(82543, {
 -- === END: 82543 ===
 
 -- === ENTRY: 82196 ===
--- generated: 96c4bcbeb485
+-- generated: b687c64d7873
 NS.RegisterNamedMob(82196, {
     name = "Shadowmoon Void Priestess",
     subtitle = "Orc · Iron Horde, alternate Shadowmoon clan",
@@ -8865,7 +8695,6 @@ NS.RegisterNamedMob(82196, {
     summary = [=[
         Shadowmoon Void Priestesses are alternate Shadowmoon clan orcs located in the Burial Fields in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157406,
@@ -8890,7 +8719,7 @@ NS.RegisterNamedMob(82196, {
 -- === END: 82196 ===
 
 -- === ENTRY: 80961 ===
--- generated: 88640b050fe0
+-- generated: 2b08418711a8
 NS.RegisterNamedMob(80961, {
     name = "Shadowmoon Voidclaw",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -8905,7 +8734,6 @@ NS.RegisterNamedMob(80961, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Voidclaws are orcs located in Anguish Fortress in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Reality Rend",
@@ -8940,7 +8768,7 @@ NS.RegisterNamedMob(80961, {
 -- === END: 80961 ===
 
 -- === ENTRY: 82415 ===
--- generated: a81b13a301a1
+-- generated: 776569299fda
 NS.RegisterNamedMob(82415, {
     name = "Shinri",
     subtitle = "Talbuk",
@@ -8956,7 +8784,6 @@ NS.RegisterNamedMob(82415, {
     summary = [=[
         Shinri is a rare talbuk found patrolling the fields southwest of Karabor in southeastern alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158056,
@@ -9045,7 +8872,7 @@ NS.RegisterNamedMob(80653, {
 -- === END: 80653 ===
 
 -- === ENTRY: shadowmoon_voidaxe ===
--- generated: 70b00833094b
+-- generated: ee817b90f804
 NS.RegisterNamedMob("shadowmoon_voidaxe", {
     name = "Shadowmoon Voidaxe",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -9062,7 +8889,6 @@ NS.RegisterNamedMob("shadowmoon_voidaxe", {
     summary = [=[
         Shadowmoon Voidaxes are orcs located in the Umbral Halls in Tanaan Jungle during the Assault on the Dark Portal as well as in Shaz'gul and Anguish Fortress in alternate Shadowmoon Valley. They also attacked Karabor and the Lunarfall garrison.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Clumsy Swipe",
@@ -9126,7 +8952,7 @@ NS.RegisterNamedMob("shadowmoon_voidaxe", {
 -- === END: shadowmoon_voidaxe ===
 
 -- === ENTRY: 79843 ===
--- generated: 4de8e15ec8fb
+-- generated: af2ca1dfddad
 NS.RegisterNamedMob(79843, {
     name = "Shadowmoon Zealot (alternate universe)",
     subtitle = "Orc · alternate Shadowmoon clan, Iron Horde",
@@ -9142,7 +8968,6 @@ NS.RegisterNamedMob(79843, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Zealots are orcs located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Strikes",
@@ -9155,7 +8980,7 @@ NS.RegisterNamedMob(79843, {
 -- === END: 79843 ===
 
 -- === ENTRY: 78275 ===
--- generated: 86f69ef20fbf
+-- generated: 09a2b9a3d013
 NS.RegisterNamedMob(78275, {
     name = "Silverpelt Doe",
     subtitle = "Talbuk",
@@ -9169,7 +8994,6 @@ NS.RegisterNamedMob(78275, {
         { "Status", "Killable" },
     },
     summary = [=[Silverpelt Doe are talbuks located in alternate Shadowmoon Valley and the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158050,
@@ -9192,7 +9016,7 @@ NS.RegisterNamedMob(78275, {
 -- === END: 78275 ===
 
 -- === ENTRY: 79660 ===
--- generated: aee39813f621
+-- generated: d4f03c1b470c
 NS.RegisterNamedMob(79660, {
     name = "Shimmering Croaker",
     subtitle = "Frog",
@@ -9206,7 +9030,6 @@ NS.RegisterNamedMob(79660, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmering Croakers are frogs located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128948,
@@ -9220,7 +9043,7 @@ NS.RegisterNamedMob(79660, {
 -- === END: 79660 ===
 
 -- === ENTRY: 78274 ===
--- generated: 893e69aafb41
+-- generated: 4591595f1dba
 NS.RegisterNamedMob(78274, {
     name = "Silverpelt Calf",
     subtitle = "Talbuk",
@@ -9234,7 +9057,6 @@ NS.RegisterNamedMob(78274, {
         { "Status", "Killable" },
     },
     summary = [=[Silverpelt Calves are talbuks located in alternate Shadowmoon Valley and the Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158050,
@@ -9250,7 +9072,7 @@ NS.RegisterNamedMob(78274, {
 -- === END: 78274 ===
 
 -- === ENTRY: shadowmoon_voidbinder ===
--- generated: c101229a0353
+-- generated: 6b57eda1469b
 NS.RegisterNamedMob("shadowmoon_voidbinder", {
     name = "Shadowmoon Voidbinder",
     subtitle = "Orc · Shadowmoon clan",
@@ -9265,7 +9087,6 @@ NS.RegisterNamedMob("shadowmoon_voidbinder", {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Voidbinders are orcs found at Shaz'gul in Shadowmoon Valley. They drop no loot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157406,
@@ -9309,7 +9130,7 @@ NS.RegisterNamedMob("shadowmoon_voidbinder", {
 -- === END: shadowmoon_voidbinder ===
 
 -- === ENTRY: 80220 ===
--- generated: 2e0033bf8d67
+-- generated: 7e1d7cc1f242
 NS.RegisterNamedMob(80220, {
     name = "Shadowmoon Voidbringer",
     subtitle = "Orc · Shadowmoon clan",
@@ -9326,7 +9147,6 @@ NS.RegisterNamedMob(80220, {
     summary = [=[
         The Shadowmoon Voidbringer is an orc found patrolling Deadwalker Pass in Shadowmoon Valley, along with three Void Howlers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148442,
@@ -9349,7 +9169,7 @@ NS.RegisterNamedMob(80220, {
 -- === END: 80220 ===
 
 -- === ENTRY: 79824 ===
--- generated: 48a61911b0be
+-- generated: 2c0a9b62eff8
 NS.RegisterNamedMob(79824, {
     name = "Shadowmoon Void-Reaver",
     subtitle = "Orc · Shadowmoon clan",
@@ -9367,7 +9187,6 @@ NS.RegisterNamedMob(79824, {
     summary = [=[
         Shadowmoon Void-Reavers are orcs found at Karabor in alternate Shadowmoon Valley during The Defense of Karabor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161578,
@@ -9385,7 +9204,7 @@ NS.RegisterNamedMob(79824, {
 -- === END: 79824 ===
 
 -- === ENTRY: 72638 ===
--- generated: 78f4116b0c41
+-- generated: e5c1a1b6c737
 NS.RegisterNamedMob(72638, {
     name = "Quartermaster Thurg",
     subtitle = "Orc · Iron Horde, alternate Shadowmoon clan",
@@ -9400,7 +9219,6 @@ NS.RegisterNamedMob(72638, {
         { "Status", "Killable" },
     },
     summary = [=[Quartermaster Thurg is an orc located at Shaz'gul in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157858,
@@ -9440,7 +9258,7 @@ NS.RegisterNamedMob(72638, {
 -- === END: 72638 ===
 
 -- === ENTRY: 77314 ===
--- generated: 4599c9bdb94d
+-- generated: 58d6ce8687af
 NS.RegisterNamedMob(77314, {
     name = "Swamplighter Queen",
     subtitle = "Firefly",
@@ -9454,7 +9272,6 @@ NS.RegisterNamedMob(77314, {
         { "Status", "Killable" },
     },
     summary = [=[Swamplighter Queen is a firefly located in Swamplight Cave in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sting",
@@ -9476,7 +9293,7 @@ NS.RegisterNamedMob(77314, {
 -- === END: 77314 ===
 
 -- === ENTRY: 84914 ===
--- generated: 7b02c03894db
+-- generated: 697c055da1e7
 NS.RegisterNamedMob(84914, {
     name = "Temporal Fury",
     subtitle = "Arcane elemental",
@@ -9490,7 +9307,6 @@ NS.RegisterNamedMob(84914, {
         { "Status", "Killable" },
     },
     summary = [=[Temporal Fury is an arcane elemental located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Temporal Blast",
@@ -9507,7 +9323,7 @@ NS.RegisterNamedMob(84914, {
 -- === END: 84914 ===
 
 -- === ENTRY: 85837 ===
--- generated: b7546af0e42d
+-- generated: 86bc1369d328
 NS.RegisterNamedMob(85837, {
     name = "Slivermaw",
     subtitle = "Rockworm",
@@ -9521,7 +9337,6 @@ NS.RegisterNamedMob(85837, {
         { "Status", "Killable" },
     },
     summary = [=[Slivermaw is a rare rockworm located on Darktide Roost in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171529,
@@ -9560,7 +9375,7 @@ NS.RegisterNamedMob(85837, {
 -- === END: 85837 ===
 
 -- === ENTRY: 82544 ===
--- generated: fe0d04be000d
+-- generated: 53ca1ae3640c
 NS.RegisterNamedMob(82544, {
     name = "Tormentor Imp",
     subtitle = "Fel imp",
@@ -9576,7 +9391,6 @@ NS.RegisterNamedMob(82544, {
     summary = [=[
         Tormentor Imps are fel imps located at the alternate Altar of Sha'tar in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178680,
@@ -9599,7 +9413,7 @@ NS.RegisterNamedMob(82544, {
 -- === END: 82544 ===
 
 -- === ENTRY: 85121 ===
--- generated: 6ac165c1d5c2
+-- generated: 4dd262a78adb
 NS.RegisterNamedMob(85121, {
     name = "Lady Temptessa",
     subtitle = "Shivarra · Burning Legion",
@@ -9614,7 +9428,6 @@ NS.RegisterNamedMob(85121, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Temptessa is a rare shivarra found at Socrethar's Rise in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170465,
@@ -9690,7 +9503,7 @@ NS.RegisterNamedMob(82366, {
 -- === END: 82366 ===
 
 -- === ENTRY: 82370 ===
--- generated: 2d22705d3a24
+-- generated: d4aa34a746e2
 NS.RegisterNamedMob(82370, {
     name = "Swamplighter Worker",
     subtitle = "Firefly",
@@ -9704,7 +9517,6 @@ NS.RegisterNamedMob(82370, {
         { "Status", "Killable" },
     },
     summary = [=[Swamplighter Workers are fireflies located in Swamplight Cave in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162969,
@@ -9722,7 +9534,7 @@ NS.RegisterNamedMob(82370, {
 -- === END: 82370 ===
 
 -- === ENTRY: 75468 ===
--- generated: 994c3e66ee6f
+-- generated: 47bdc058e7aa
 NS.RegisterNamedMob(75468, {
     name = "Twilight Riverbeast",
     subtitle = "Riverbeast",
@@ -9736,7 +9548,6 @@ NS.RegisterNamedMob(75468, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Riverbeasts are riverbeasts located in Dyvari Overgrowth in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167439,
@@ -9756,7 +9567,7 @@ NS.RegisterNamedMob(75468, {
 -- === END: 75468 ===
 
 -- === ENTRY: 82362 ===
--- generated: 8e9a59f820fc
+-- generated: b43f1002349b
 NS.RegisterNamedMob(82362, {
     name = "Morva Soultwister",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -9771,7 +9582,6 @@ NS.RegisterNamedMob(82362, {
         { "Status", "Killable" },
     },
     summary = [=[Morva Soultwister is an orc located in the Black Altar of Xan'tish in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157355,
@@ -9903,7 +9713,7 @@ NS.RegisterNamedMob(80642, {
 -- === END: 80642 ===
 
 -- === ENTRY: 77310 ===
--- generated: 47678acc8cad
+-- generated: 10b2bc896399
 NS.RegisterNamedMob(77310, {
     name = "Mad \"King\" Sporeon",
     subtitle = "Podling",
@@ -9919,7 +9729,6 @@ NS.RegisterNamedMob(77310, {
     summary = [=[
         Mad "King" Sporeon is a podling vignette found in the cave high above Gloomshade Grove just north of Windreaver's Rise in northwest alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 156185,
@@ -9954,7 +9763,7 @@ NS.RegisterNamedMob(77310, {
 -- === END: 77310 ===
 
 -- === ENTRY: 87425 ===
--- generated: d5b33c8ddc9e
+-- generated: 6f8735770f06
 NS.RegisterNamedMob(87425, {
     name = "Tainted Lightwing",
     subtitle = "Moth",
@@ -9970,7 +9779,6 @@ NS.RegisterNamedMob(87425, {
     summary = [=[
         Tainted Lightwings are moths located at Deadwalker Pass and Umbrafen Point in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161547,
@@ -9996,7 +9804,7 @@ NS.RegisterNamedMob(87425, {
 -- === END: 87425 ===
 
 -- === ENTRY: 82371 ===
--- generated: 80d600a32513
+-- generated: 7684c876ed76
 NS.RegisterNamedMob(82371, {
     name = "Swamplighter Drone",
     subtitle = "Firefly",
@@ -10010,7 +9818,6 @@ NS.RegisterNamedMob(82371, {
         { "Status", "Killable" },
     },
     summary = [=[Swamplighter Drones are fireflies located in Swamplight Cave in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167119,
@@ -10030,7 +9837,7 @@ NS.RegisterNamedMob(82371, {
 -- === END: 82371 ===
 
 -- === ENTRY: void_wolf ===
--- generated: 8ffd01df83be
+-- generated: 49b27a07d246
 NS.RegisterNamedMob("void_wolf", {
     name = "Void Wolf",
     subtitle = "Void wolf · Iron Horde, alternate Shadowmoon clan",
@@ -10049,7 +9856,6 @@ NS.RegisterNamedMob("void_wolf", {
 
         Others appear in Shaz'gul during Going Undercover and Anguish Fortress in alternate Shadowmoon Valley. They also attack the Lunarfall and Frostwall garrisons during invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165999,
@@ -10101,7 +9907,7 @@ NS.RegisterNamedMob("void_wolf", {
 -- === END: void_wolf ===
 
 -- === ENTRY: 89825 ===
--- generated: ac02fbaac403
+-- generated: dac0f07d1818
 NS.RegisterNamedMob(89825, {
     name = "Undertow",
     subtitle = "Water fury",
@@ -10118,7 +9924,6 @@ NS.RegisterNamedMob(89825, {
     summary = [=[
         Undertow is a water fury located in the Tanaan Channel off the coast of alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179416,
@@ -10152,7 +9957,7 @@ NS.RegisterNamedMob(89825, {
 -- === END: 89825 ===
 
 -- === ENTRY: 75482 ===
--- generated: eb2a9ec80210
+-- generated: d009e72038a9
 NS.RegisterNamedMob(75482, {
     name = "Veloss",
     subtitle = "Sporebat",
@@ -10168,7 +9973,6 @@ NS.RegisterNamedMob(75482, {
     summary = [=[
         Veloss is a sporebat found in the upper pool of the Secluded Glade of the Cursed Woods in northwest alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154228,
@@ -10203,7 +10007,7 @@ NS.RegisterNamedMob(75482, {
 -- === END: 75482 ===
 
 -- === ENTRY: 76818 ===
--- generated: 2942c0114e66
+-- generated: adc7d6388ed3
 NS.RegisterNamedMob(76818, {
     name = "Void Horror",
     subtitle = "Voidlord",
@@ -10219,7 +10023,6 @@ NS.RegisterNamedMob(76818, {
     summary = [=[
         Void Horrors are Voidlords found at Light's Fall in alternate Shadowmoon Valley. They are summoned as part of the alternate Ner'zhul encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158585,
@@ -10237,7 +10040,7 @@ NS.RegisterNamedMob(76818, {
 -- === END: 76818 ===
 
 -- === ENTRY: 79191 ===
--- generated: 360369a6bbeb
+-- generated: eb8401325410
 NS.RegisterNamedMob(79191, {
     name = "Void Oculus",
     subtitle = "Beholder eye",
@@ -10251,7 +10054,6 @@ NS.RegisterNamedMob(79191, {
         { "Status", "Killable" },
     },
     summary = [=[Void Oculi are beholder eyes located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160081,
@@ -10275,7 +10077,7 @@ NS.RegisterNamedMob(79191, {
 -- === END: 79191 ===
 
 -- === ENTRY: 73013 ===
--- generated: 810582438b29
+-- generated: 32ebe2662133
 NS.RegisterNamedMob(73013, {
     name = "Vile Sporebat",
     subtitle = "Sporebat",
@@ -10289,7 +10091,6 @@ NS.RegisterNamedMob(73013, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Sporebats are sporebats located in the Cursed Woods in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172652,
@@ -10305,7 +10106,7 @@ NS.RegisterNamedMob(73013, {
 -- === END: 73013 ===
 
 -- === ENTRY: 72785 ===
--- generated: 21a507ff3765
+-- generated: 178626d3f0b0
 NS.RegisterNamedMob(72785, {
     name = "Twisted Ancient",
     subtitle = "Draenor ancient",
@@ -10319,7 +10120,6 @@ NS.RegisterNamedMob(72785, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Ancients are Draenor ancients located in the Cursed Woods in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173788,
@@ -10348,7 +10148,7 @@ NS.RegisterNamedMob(72785, {
 -- === END: 72785 ===
 
 -- === ENTRY: 79779 ===
--- generated: 6b5669e8fc45
+-- generated: 22194d0d7c18
 NS.RegisterNamedMob(79779, {
     name = "Underbrush Stalker",
     subtitle = "Warp stalker",
@@ -10362,7 +10162,6 @@ NS.RegisterNamedMob(79779, {
         { "Status", "Killable" },
     },
     summary = [=[Underbrush Stalkers are warp stalkers located in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowstep",
@@ -10412,7 +10211,7 @@ NS.RegisterNamedMob(82676, {
 -- === END: 82676 ===
 
 -- === ENTRY: 84096 ===
--- generated: 62a7eddd1e05
+-- generated: 4510a91a3d91
 NS.RegisterNamedMob(84096, {
     name = "Vicious Observer",
     subtitle = "Observer",
@@ -10428,7 +10227,6 @@ NS.RegisterNamedMob(84096, {
     summary = [=[
         Vicious Observers are beholder companions of Lesser Warlocks in Gul'var in alternate Shadowmoon Valley and of Demon Conjurers in alternate Telmor in Talador.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169903,
@@ -10448,7 +10246,7 @@ NS.RegisterNamedMob(84096, {
 -- === END: 84096 ===
 
 -- === ENTRY: 75492 ===
--- generated: f675411162b0
+-- generated: 4d10b8aee911
 NS.RegisterNamedMob(75492, {
     name = "Venomshade",
     subtitle = "Mandragora",
@@ -10464,7 +10262,6 @@ NS.RegisterNamedMob(75492, {
     summary = [=[
         Venomshade is found in the center of Blademoon Bloom in the southeast portion of alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154313,
@@ -10501,7 +10298,7 @@ NS.RegisterNamedMob(75492, {
 -- === END: 75492 ===
 
 -- === ENTRY: 73261 ===
--- generated: 8fde9cc26ea0
+-- generated: e1753984f1b9
 NS.RegisterNamedMob(73261, {
     name = "Ufga the Slicer",
     subtitle = "Orc · Iron Horde, alternate Shadowmoon clan",
@@ -10516,7 +10313,6 @@ NS.RegisterNamedMob(73261, {
         { "Status", "Killable" },
     },
     summary = [=[Ufga the Slicer is an orc located at Shaz'gul in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157742,
@@ -10568,7 +10364,7 @@ NS.RegisterNamedMob(82318, {
 -- === END: 82318 ===
 
 -- === ENTRY: 79721 ===
--- generated: be7f844391a6
+-- generated: 238cccef2490
 NS.RegisterNamedMob(79721, {
     name = "Underbrush Egg Snatcher",
     subtitle = "Warp stalker",
@@ -10584,7 +10380,6 @@ NS.RegisterNamedMob(79721, {
     summary = [=[
         Underbrush Egg Snatchers are warp stalkers found at the Shimmer Moor in alternate Shadowmoon Valley. Shortly after spawning, they will steal an Iridescent Egg from the nest of an Iridescent Fey Dragon. They will then run away for a bit before despawning. If they are attacked while they are running away, they will drop the egg, which can be looted for The Shimmer Moor (bonus objective).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32943,
@@ -10613,7 +10408,7 @@ NS.RegisterNamedMob(79721, {
 -- === END: 79721 ===
 
 -- === ENTRY: 77223 ===
--- generated: 3cbe37b2c3da
+-- generated: 8f2ea78798fc
 NS.RegisterNamedMob(77223, {
     name = "Void Eye",
     subtitle = "Eye",
@@ -10629,7 +10424,6 @@ NS.RegisterNamedMob(77223, {
     summary = [=[
         Void Eyes are floating eyes that are summoned by the Dark Emanation at the Waning Crescent in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158201,
@@ -10665,7 +10459,7 @@ NS.RegisterNamedMob(73693, {
 -- === END: 73693 ===
 
 -- === ENTRY: 79061 ===
--- generated: 4e338c6328f3
+-- generated: e6bbb4a8e6d6
 NS.RegisterNamedMob(79061, {
     name = "Void-Torn Kaliri",
     subtitle = "Kaliri",
@@ -10681,7 +10475,6 @@ NS.RegisterNamedMob(79061, {
     summary = [=[
         Void-Torn Kaliri are kaliri found flying around at the Burial Fields in Shadowmoon Valley. They lose their ghostly look when tamed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167012,
@@ -10695,7 +10488,7 @@ NS.RegisterNamedMob(79061, {
 -- === END: 79061 ===
 
 -- === ENTRY: 85034 ===
--- generated: 45704b986b61
+-- generated: 43816bd7a354
 NS.RegisterNamedMob(85034, {
     name = "Void Fragment (Draenor)",
     subtitle = "Voidwalker",
@@ -10712,7 +10505,6 @@ NS.RegisterNamedMob(85034, {
     summary = [=[
         Void Fragments are voidwalkers found at the Pillars of Fate in the Spires of Arak after going through a Void Portal to enter the Twisting Nether. They sometimes spawn into the regular world from Unstable Void Portals at the Pillars of Fate. They also appear in alternate Shadowmoon Valley, and at at Lunarfall and Frostwall during Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170120,
@@ -10730,7 +10522,7 @@ NS.RegisterNamedMob(85034, {
 -- === END: 85034 ===
 
 -- === ENTRY: 78088 ===
--- generated: cbcce2a9e42c
+-- generated: 8dd8ccdc8793
 NS.RegisterNamedMob(78088, {
     name = "Void Aberration (Draenor)",
     subtitle = "Voidwalker",
@@ -10747,7 +10539,6 @@ NS.RegisterNamedMob(78088, {
     summary = [=[
         Void Aberrations are voidwalkers that are spawned by Shadowmoon Prophets at Anguish Fortress in alternate Shadowmoon Valley, and Shadowmoon Void Augurs at the Pillars of Fate in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171346,
@@ -10779,7 +10570,7 @@ NS.RegisterNamedMob(78088, {
 -- === END: 78088 ===
 
 -- === ENTRY: 78025 ===
--- generated: a61f51ff4d28
+-- generated: 67313bbf1915
 NS.RegisterNamedMob(78025, {
     name = "Void Shield Totem",
     subtitle = "Totem",
@@ -10795,7 +10586,6 @@ NS.RegisterNamedMob(78025, {
     summary = [=[
         Void Shield Totems are totems that are summoned by Shadowmoon Voidbinders and the Mouthpiece of Ner'zhul at Shaz'gul in alternate Shadowmoon Valley, and Shadowmoon Voidtwisters at the Pillars of Fate in the Spires of Arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157425,
@@ -10811,7 +10601,7 @@ NS.RegisterNamedMob(78025, {
 -- === END: 78025 ===
 
 -- === ENTRY: 75434 ===
--- generated: d50315da9dea
+-- generated: 5340ebf533a1
 NS.RegisterNamedMob(75434, {
     name = "Windfang Matriarch",
     subtitle = "Wolf",
@@ -10827,7 +10617,6 @@ NS.RegisterNamedMob(75434, {
     summary = [=[
         The Windfang Matriarch appears as part of the Embaari Defense Crystal event in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79490,
@@ -10886,7 +10675,7 @@ NS.RegisterNamedMob(88990, {
 -- === END: 88990 ===
 
 -- === ENTRY: 75435 ===
--- generated: 795085a7bbf6
+-- generated: 355957fe831c
 NS.RegisterNamedMob(75435, {
     name = "Yggdrel",
     subtitle = "Draenor ancient",
@@ -10904,7 +10693,6 @@ NS.RegisterNamedMob(75435, {
 
         Unlike most rares and rare-elites in Shadowmoon Valley, Yggdrel hits incredibly hard and a group with a tank and a healer is encouraged, even at level . The Entangling Vine cannot be avoided.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159064,
@@ -10979,7 +10767,7 @@ NS.RegisterNamedMob(88713, {
 -- === END: 88713 ===
 
 -- === ENTRY: 82328 ===
--- generated: fa45ff943666
+-- generated: 9987deb012fb
 NS.RegisterNamedMob(82328, {
     name = "Volatile Spore",
     subtitle = "Spore",
@@ -10993,7 +10781,6 @@ NS.RegisterNamedMob(82328, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Spores are spores located in Umbrafen in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165929,
@@ -11013,7 +10800,7 @@ NS.RegisterNamedMob(82328, {
 -- === END: 82328 ===
 
 -- === ENTRY: commander_vorka ===
--- generated: 8233b641842f
+-- generated: 55a381cc167d
 NS.RegisterNamedMob("commander_vorka", {
     name = "Commander Vorka",
     subtitle = "Orc · Iron Horde",
@@ -11030,7 +10817,6 @@ NS.RegisterNamedMob("commander_vorka", {
     summary = [=[
         Commander Vorka is the leader of the Iron Horde's assault on alternate Shadowmoon Valley and their emissary to the alternate Shadowmoon clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150278,
@@ -11120,7 +10906,7 @@ NS.RegisterNamedMob("commander_vorka", {
 -- === END: commander_vorka ===
 
 -- === ENTRY: 77169 ===
--- generated: cbeec48ec7b4
+-- generated: 4cb780e0e5a2
 NS.RegisterNamedMob(77169, {
     name = "Voidborne Errant",
     subtitle = "Voidwraith",
@@ -11135,7 +10921,6 @@ NS.RegisterNamedMob(77169, {
         { "Status", "Killable" },
     },
     summary = [=[Voidborne Errants are voidwraiths found at Waning Crescent in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157355,
@@ -11173,7 +10958,7 @@ NS.RegisterNamedMob(77169, {
 -- === END: 77169 ===
 
 -- === ENTRY: 82220 ===
--- generated: 09381a12539a
+-- generated: da88867150ab
 NS.RegisterNamedMob(82220, {
     name = "Void-Torn Spirit",
     subtitle = "Orc",
@@ -11189,7 +10974,6 @@ NS.RegisterNamedMob(82220, {
     summary = [=[
         Void-Torn Spirits are level 90 orc ghosts found at the Burial Fields in alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wail of the Restless",
@@ -11257,7 +11041,7 @@ NS.RegisterNamedMob(88979, {
 -- === END: 88979 ===
 
 -- === ENTRY: 82513 ===
--- generated: ddf7cd831b2e
+-- generated: 0a903262eb6e
 NS.RegisterNamedMob(82513, {
     name = "Void-Touched Charger",
     subtitle = "Talbuk",
@@ -11271,7 +11055,6 @@ NS.RegisterNamedMob(82513, {
         { "Status", "Killable" },
     },
     summary = [=[Void-Touched Chargers are talbuks located at the Plains of Serenity in alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158056,
@@ -11319,7 +11102,7 @@ NS.RegisterNamedMob(86801, {
 -- === END: 86801 ===
 
 -- === ENTRY: 82535 ===
--- generated: a012026d7e69
+-- generated: 5b95d8c4013b
 NS.RegisterNamedMob(82535, {
     name = "Void-Touched Stalker",
     subtitle = "Wolf",
@@ -11335,7 +11118,6 @@ NS.RegisterNamedMob(82535, {
     summary = [=[
         Void-Touched Stalkers are injured wolves found at the Plains of Serenity, immediately north of the Nightmarsh in Shadowmoon Valley. They are getting attacked by Dark Oculi.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160517,
@@ -11371,7 +11153,7 @@ NS.RegisterNamedMob(75422, {
 -- === END: 75422 ===
 
 -- === ENTRY: 79827 ===
--- generated: 2fa5f799dcef
+-- generated: 174a04d92bc1
 NS.RegisterNamedMob(79827, {
     name = "Void-Touched Seer",
     subtitle = "Orc · Shadowmoon clan",
@@ -11389,7 +11171,6 @@ NS.RegisterNamedMob(79827, {
     summary = [=[
         Void-Touched Seers are orcs found at Karabor in alternate Shadowmoon Valley during The Defense of Karabor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161632,
@@ -11408,7 +11189,7 @@ NS.RegisterNamedMob(79827, {
 -- === END: 79827 ===
 
 -- === ENTRY: 89201 ===
--- generated: 770801a9e33f
+-- generated: f9e799a80b97
 NS.RegisterNamedMob(89201, {
     name = "Darkwing Scavenger",
     subtitle = "Rylak",
@@ -11423,7 +11204,6 @@ NS.RegisterNamedMob(89201, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwing Scavengers are rylaks located in Lunarfall during the Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177885,
@@ -11468,7 +11248,7 @@ NS.RegisterNamedMob(91086, {
 -- === END: 91086 ===
 
 -- === ENTRY: 87025 ===
--- generated: 37cf62573028
+-- generated: 196ad5f0a255
 NS.RegisterNamedMob(87025, {
     name = "Horde Opportunist",
     subtitle = "Named Creature",
@@ -11480,7 +11260,6 @@ NS.RegisterNamedMob(87025, {
         { "Status", "Killable" },
     },
     summary = [=[Horde Opportunists are blood elves and goblins located in Lunarfall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177918,
@@ -11501,7 +11280,7 @@ NS.RegisterNamedMob(87025, {
 -- === END: 87025 ===
 
 -- === ENTRY: 85341 ===
--- generated: b25601f87649
+-- generated: b8de5ef84a1f
 NS.RegisterNamedMob(85341, {
     name = "Lunarfall Raccoon",
     subtitle = "Raccoon",
@@ -11515,7 +11294,6 @@ NS.RegisterNamedMob(85341, {
         { "Status", "Killable" },
     },
     summary = [=[Lunarfall Raccoons are raccoons located in Lunarfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115355,
@@ -11533,7 +11311,7 @@ NS.RegisterNamedMob(85341, {
 -- === END: 85341 ===
 
 -- === ENTRY: 85715 ===
--- generated: 06167cedab81
+-- generated: ce7c4a94a1da
 NS.RegisterNamedMob(85715, {
     name = "Lunarfall Cavedweller",
     subtitle = "Deep sea murloc",
@@ -11551,7 +11329,6 @@ NS.RegisterNamedMob(85715, {
 
         Apart from sharing drops with the various fishing daily bags, the Cavedweller also drops a few rarer items.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61168,
@@ -11586,7 +11363,7 @@ NS.RegisterNamedMob(85715, {
 -- === END: 85715 ===
 
 -- === ENTRY: 83629 ===
--- generated: 3e917a699bd7
+-- generated: a8d59f15dc1f
 NS.RegisterNamedMob(83629, {
     name = "Lunarfall Goren Hatchling",
     subtitle = "Goren",
@@ -11600,7 +11377,6 @@ NS.RegisterNamedMob(83629, {
         { "Status", "Killable" },
     },
     summary = [=[Lunarfall Goren Hatchlings are goren located in Lunarfall Mine in Lunarfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,

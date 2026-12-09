@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 45704 ===
--- generated: 168806ccdf8c
+-- generated: 515ba027cc7d
 NS.RegisterNamedMob(45704, {
     name = "Lurking Tempest",
     subtitle = "Air elemental",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(45704, {
     summary = [=[
         Lurking Tempests are air elementals seen throughout the Vortex Pinnacle as well as during the Grand Vizier Ertan encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85467,
@@ -50,7 +49,7 @@ NS.RegisterNamedMob(45704, {
 -- === END: 45704 ===
 
 -- === ENTRY: 45477 ===
--- generated: 14654e6449fd
+-- generated: 193a91cd8e9d
 NS.RegisterNamedMob(45477, {
     name = "Gust Soldier",
     subtitle = "Unbound air elemental",
@@ -69,7 +68,6 @@ NS.RegisterNamedMob(45477, {
 
         They were also present when the shaman of the Earthen Ring came to the area during the third invasion of the Burning Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87933,
@@ -124,7 +122,7 @@ NS.RegisterNamedMob(45477, {
 -- === END: 45477 ===
 
 -- === ENTRY: 45917 ===
--- generated: 68a3ff8d5481
+-- generated: 599852bcaa55
 NS.RegisterNamedMob(45917, {
     name = "Cloud Prince",
     subtitle = "Air elemental",
@@ -138,7 +136,6 @@ NS.RegisterNamedMob(45917, {
         { "Status", "Killable" },
     },
     summary = [=[Cloud Princes are air elementals located in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88073,
@@ -161,7 +158,7 @@ NS.RegisterNamedMob(45917, {
 -- === END: 45917 ===
 
 -- === ENTRY: 45924 ===
--- generated: 1c6e5ba82412
+-- generated: b367849fe998
 NS.RegisterNamedMob(45924, {
     name = "Turbulent Squall",
     subtitle = "water elemental",
@@ -175,7 +172,6 @@ NS.RegisterNamedMob(45924, {
         { "Status", "Killable" },
     },
     summary = [=[Turbulent Squalls are water elementals located in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88175,
@@ -201,7 +197,7 @@ NS.RegisterNamedMob(45924, {
 -- === END: 45924 ===
 
 -- === ENTRY: 45930 ===
--- generated: 9f4c86094440
+-- generated: d7d648b5b646
 NS.RegisterNamedMob(45930, {
     name = "Minister of Air",
     subtitle = "Tol'vir",
@@ -215,7 +211,6 @@ NS.RegisterNamedMob(45930, {
         { "Status", "Killable" },
     },
     summary = [=[Ministers of Air are stone tol'vir found in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87762,
@@ -234,7 +229,7 @@ NS.RegisterNamedMob(45930, {
 -- === END: 45930 ===
 
 -- === ENTRY: 45912 ===
--- generated: e22f1b3ee212
+-- generated: d84db5a27621
 NS.RegisterNamedMob(45912, {
     name = "Wild Vortex",
     subtitle = "Air elemental",
@@ -253,7 +248,6 @@ NS.RegisterNamedMob(45912, {
 
         They were also present when the Earthen Ring shaman arrived to the area during the third invasion of the Burning Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 410870,
@@ -300,7 +294,7 @@ NS.RegisterNamedMob(45912, {
 -- === END: 45912 ===
 
 -- === ENTRY: 43873 ===
--- generated: c858339544b0
+-- generated: 132810818bbb
 NS.RegisterNamedMob(43873, {
     name = "Altairus",
     subtitle = "Elemental dragon",
@@ -314,7 +308,6 @@ NS.RegisterNamedMob(43873, {
         { "Status", "Killable" },
     },
     summary = [=[Altairus is an immense elemental dragon and the second boss of the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call the Wind",
@@ -394,7 +387,7 @@ NS.RegisterNamedMob(43873, {
 -- === END: 43873 ===
 
 -- === ENTRY: 104751 ===
--- generated: 26f1e76c95ed
+-- generated: 3e5d3998f532
 NS.RegisterNamedMob(104751, {
     name = "Vortos",
     subtitle = "Djinn",
@@ -408,7 +401,6 @@ NS.RegisterNamedMob(104751, {
         { "Status", "Killable" },
     },
     summary = [=[Vortos is a djinn located in the Cyclone Summit in the Vortex Pinnacle during Recharging the Blade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224839,
@@ -443,7 +435,7 @@ NS.RegisterNamedMob(104751, {
 -- === END: 104751 ===
 
 -- === ENTRY: 45926 ===
--- generated: 331de9857950
+-- generated: a6e47ed7ee80
 NS.RegisterNamedMob(45926, {
     name = "Servant of Asaad",
     subtitle = "Tol'vir",
@@ -457,7 +449,6 @@ NS.RegisterNamedMob(45926, {
         { "Status", "Killable" },
     },
     summary = [=[Servants of Asaad are stone tol'vir found in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87771,
@@ -485,7 +476,7 @@ NS.RegisterNamedMob(45926, {
 -- === END: 45926 ===
 
 -- === ENTRY: 45919 ===
--- generated: ccbf13f062fc
+-- generated: 9325b9ae3b97
 NS.RegisterNamedMob(45919, {
     name = "Young Storm Dragon",
     subtitle = "Elemental dragon",
@@ -504,7 +495,6 @@ NS.RegisterNamedMob(45919, {
 
         They were also present when the shaman of the Earthen Ring came to the area during the third invasion of the Burning Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411012,
@@ -570,7 +560,7 @@ NS.RegisterNamedMob(45919, {
 -- === END: 45919 ===
 
 -- === ENTRY: 45928 ===
--- generated: 3c996253b23b
+-- generated: 0323e637254a
 NS.RegisterNamedMob(45928, {
     name = "Executor of the Caliph",
     subtitle = "Tol'vir",
@@ -583,7 +573,6 @@ NS.RegisterNamedMob(45928, {
         { "Location", "Vortex Pinnacle" },
     },
     summary = [=[Executors of the Caliph are stone tol'vir found in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78660,
@@ -613,7 +602,7 @@ NS.RegisterNamedMob(45928, {
 -- === END: 45928 ===
 
 -- === ENTRY: 45935 ===
--- generated: 85c26e995fea
+-- generated: db43972fa13b
 NS.RegisterNamedMob(45935, {
     name = "Temple Adept",
     subtitle = "Tol'vir",
@@ -626,7 +615,6 @@ NS.RegisterNamedMob(45935, {
         { "Location", "Vortex Pinnacle" },
     },
     summary = [=[Temple Adepts are stone tol'vir found in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87780,
@@ -656,7 +644,7 @@ NS.RegisterNamedMob(45935, {
 -- === END: 45935 ===
 
 -- === ENTRY: 45915 ===
--- generated: d64c5a87814b
+-- generated: 9587aad35070
 NS.RegisterNamedMob(45915, {
     name = "Armored Mistral",
     subtitle = "Lightning revenant",
@@ -675,7 +663,6 @@ NS.RegisterNamedMob(45915, {
 
         They were also present when the Earthen Ring shaman arrived to the area during the third invasion of the Burning Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88061,
@@ -720,7 +707,7 @@ NS.RegisterNamedMob(45915, {
 -- === END: 45915 ===
 
 -- === ENTRY: 45932 ===
--- generated: 5e555dd91264
+-- generated: 2fa4dc0a477f
 NS.RegisterNamedMob(45932, {
     name = "Skyfall Star",
     subtitle = "Orb",
@@ -733,7 +720,6 @@ NS.RegisterNamedMob(45932, {
         { "Location", "Vortex Pinnacle" },
     },
     summary = [=[Skyfall Stars are seen during the Asaad encounter in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411019,
@@ -764,7 +750,7 @@ NS.RegisterNamedMob(45932, {
 -- === END: 45932 ===
 
 -- === ENTRY: 47238 ===
--- generated: c28fe7cb76aa
+-- generated: fac808fbebe8
 NS.RegisterNamedMob(47238, {
     name = "Whipping Wind",
     subtitle = "Air elemental",
@@ -778,7 +764,6 @@ NS.RegisterNamedMob(47238, {
         { "Status", "Killable" },
     },
     summary = [=[Whipping Winds are air elementals found in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411006,
@@ -797,7 +782,7 @@ NS.RegisterNamedMob(47238, {
 -- === END: 47238 ===
 
 -- === ENTRY: 43875 ===
--- generated: 4c1eb7a4851e
+-- generated: 6b451febbaf7
 NS.RegisterNamedMob(43875, {
     name = "Asaad",
     subtitle = "Djinn",
@@ -811,7 +796,6 @@ NS.RegisterNamedMob(43875, {
         { "Status", "Killable" },
     },
     summary = [=[Asaad is the third and final boss of the Vortex Pinnacle in World of Warcraft: Cataclysm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Unstable Grounding Field",
@@ -899,7 +883,7 @@ NS.RegisterNamedMob(43875, {
 -- === END: 43875 ===
 
 -- === ENTRY: 43878 ===
--- generated: 8a3023c21106
+-- generated: ebb1236b7bd5
 NS.RegisterNamedMob(43878, {
     name = "Grand Vizier Ertan",
     subtitle = "Unbound air elemental",
@@ -913,7 +897,6 @@ NS.RegisterNamedMob(43878, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Vizier Ertan is the first boss of the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cyclone Shield",
@@ -992,7 +975,7 @@ NS.RegisterNamedMob(43878, {
 -- === END: 43878 ===
 
 -- === ENTRY: 45922 ===
--- generated: 2a1b848a4209
+-- generated: d8a3303653ba
 NS.RegisterNamedMob(45922, {
     name = "Empyrean Assassin",
     subtitle = "Air elemental",
@@ -1006,7 +989,6 @@ NS.RegisterNamedMob(45922, {
         { "Status", "Killable" },
     },
     summary = [=[Empyrean Assassins are air elementals located in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88182,
@@ -1046,7 +1028,7 @@ NS.RegisterNamedMob(45572, {
 -- === END: 45572 ===
 
 -- === ENTRY: 52019 ===
--- generated: d52b0264e8ad
+-- generated: 2a945d5ae425
 NS.RegisterNamedMob(52019, {
     name = "Skyfall Nova",
     subtitle = "Named Creature",
@@ -1058,7 +1040,6 @@ NS.RegisterNamedMob(52019, {
         { "Status", "Killable" },
     },
     summary = [=[Skyfall Nova are located in the Vortex Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413263,

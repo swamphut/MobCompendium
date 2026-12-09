@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 171376 ===
--- generated: 9d76f61d9e92
+-- generated: 1e40fb4a8fa8
 NS.RegisterNamedMob(171376, {
     name = "Head Custodian Javlin",
     subtitle = "Venthyr",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(171376, {
         { "Status", "Killable" },
     },
     summary = [=[Head Custodian Javlin is a venthyr located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334326,
@@ -48,7 +47,7 @@ NS.RegisterNamedMob(171376, {
 -- === END: 171376 ===
 
 -- === ENTRY: 162041 ===
--- generated: f15091f63173
+-- generated: 65f4459f0b60
 NS.RegisterNamedMob(162041, {
     name = "Grubby Dirtcruncher",
     subtitle = "Dredger",
@@ -62,7 +61,6 @@ NS.RegisterNamedMob(162041, {
         { "Status", "Killable" },
     },
     summary = [=[Grubby Dirtcrunchers are dredgers located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316068,
@@ -86,7 +84,7 @@ NS.RegisterNamedMob(162041, {
 -- === END: 162041 ===
 
 -- === ENTRY: 162047 ===
--- generated: 7ed24664d7e3
+-- generated: c2fcf118a97e
 NS.RegisterNamedMob(162047, {
     name = "Insatiable Brute",
     subtitle = "Devourer",
@@ -100,7 +98,6 @@ NS.RegisterNamedMob(162047, {
         { "Status", "Killable" },
     },
     summary = [=[Insatiable Brutes are devourers located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334246,
@@ -148,7 +145,7 @@ NS.RegisterNamedMob(166589, {
 -- === END: 166589 ===
 
 -- === ENTRY: 171448 ===
--- generated: 88edf0296dff
+-- generated: b4f00608ab49
 NS.RegisterNamedMob(171448, {
     name = "Dreadful Huntmaster",
     subtitle = "Venthyr",
@@ -162,7 +159,6 @@ NS.RegisterNamedMob(171448, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadful Huntmasters are venthyr located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321020,
@@ -183,7 +179,7 @@ NS.RegisterNamedMob(171448, {
 -- === END: 171448 ===
 
 -- === ENTRY: grand_proctor_beryllia ===
--- generated: fff4b3c43443
+-- generated: b9fb9ccbb16f
 NS.RegisterNamedMob("grand_proctor_beryllia", {
     name = "Grand Proctor Beryllia",
     subtitle = "Venthyr",
@@ -197,7 +193,6 @@ NS.RegisterNamedMob("grand_proctor_beryllia", {
         { "Status", "Killable" },
     },
     summary = [=[Grand Proctor Beryllia is a venthyr boss located in the Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325254,
@@ -307,7 +302,7 @@ NS.RegisterNamedMob("grand_proctor_beryllia", {
 -- === END: grand_proctor_beryllia ===
 
 -- === ENTRY: 162040 ===
--- generated: 5271a7c21de0
+-- generated: c0b6d9f17bde
 NS.RegisterNamedMob(162040, {
     name = "Grand Overseer",
     subtitle = "Venthyr",
@@ -321,7 +316,6 @@ NS.RegisterNamedMob(162040, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Overseers are venthyr located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326827,
@@ -354,7 +348,7 @@ NS.RegisterNamedMob(162040, {
 -- === END: 162040 ===
 
 -- === ENTRY: 162051 ===
--- generated: 93ad8a39045d
+-- generated: b7b87fe1f50e
 NS.RegisterNamedMob(162051, {
     name = "Frenzied Ghoul (Sanguine Depths)",
     subtitle = "Ash ghoul",
@@ -368,7 +362,6 @@ NS.RegisterNamedMob(162051, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Ghouls are ash ghouls located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321220,
@@ -387,7 +380,7 @@ NS.RegisterNamedMob(162051, {
 -- === END: 162051 ===
 
 -- === ENTRY: 162046 ===
--- generated: 39fc1f489532
+-- generated: ff3a5181fbfd
 NS.RegisterNamedMob(162046, {
     name = "Famished Tick",
     subtitle = "Devourer",
@@ -402,7 +395,6 @@ NS.RegisterNamedMob(162046, {
         { "Status", "Killable" },
     },
     summary = [=[Famished Ticks are devourers located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330528,
@@ -433,7 +425,7 @@ NS.RegisterNamedMob(162046, {
 -- === END: 162046 ===
 
 -- === ENTRY: 171799 ===
--- generated: 52eafcd3fee1
+-- generated: 6cae8459d628
 NS.RegisterNamedMob(171799, {
     name = "Depths Warden",
     subtitle = "Venthyr",
@@ -447,7 +439,6 @@ NS.RegisterNamedMob(171799, {
         { "Status", "Killable" },
     },
     summary = [=[Depths Wardens are venthyr located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335306,
@@ -468,7 +459,7 @@ NS.RegisterNamedMob(171799, {
 -- === END: 171799 ===
 
 -- === ENTRY: general_kaal ===
--- generated: 79eb57d780b6
+-- generated: 28a1083f0499
 NS.RegisterNamedMob("general_kaal", {
     name = "General Kaal",
     subtitle = "Stoneborn · Stone Legion",
@@ -485,7 +476,6 @@ NS.RegisterNamedMob("general_kaal", {
     summary = [=[
         General Kaal is a Stoneborn and commander of the Stone Legion forces under Sire Denathrius. Unlike other stoneborn, she is recognizable by her eyepatch and scarlet-gold armor. She serves alongside General Grashaal and Myskia. She is the final boss of the Sanguine Depths, where she escapes at 50%, and a dual-boss with Grashaal in Castle Nathria as the Stone Legion Generals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323037,
@@ -620,7 +610,7 @@ NS.RegisterNamedMob("general_kaal", {
 -- === END: general_kaal ===
 
 -- === ENTRY: 167956 ===
--- generated: e70d96f415c4
+-- generated: 68a17ec51214
 NS.RegisterNamedMob(167956, {
     name = "Dark Acolyte (Sanguine Depths)",
     subtitle = "Venthyr",
@@ -634,7 +624,6 @@ NS.RegisterNamedMob(167956, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Acolytes are venthyr located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326712,
@@ -653,7 +642,7 @@ NS.RegisterNamedMob(167956, {
 -- === END: 167956 ===
 
 -- === ENTRY: 165076 ===
--- generated: f560c3a00323
+-- generated: c8288ce3df4b
 NS.RegisterNamedMob(165076, {
     name = "Gluttonous Tick",
     subtitle = "Devourer",
@@ -667,7 +656,6 @@ NS.RegisterNamedMob(165076, {
         { "Status", "Killable" },
     },
     summary = [=[Gluttonous Ticks are devourers located in the Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334653,
@@ -700,7 +688,7 @@ NS.RegisterNamedMob(165076, {
 -- === END: 165076 ===
 
 -- === ENTRY: 162057 ===
--- generated: cdb4324d91b9
+-- generated: 5945ce88e0f6
 NS.RegisterNamedMob(162057, {
     name = "Chamber Sentinel",
     subtitle = "Stoneborn",
@@ -715,7 +703,6 @@ NS.RegisterNamedMob(162057, {
         { "Status", "Killable" },
     },
     summary = [=[Chamber Sentinels are stoneborn located in the Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328170,
@@ -743,7 +730,7 @@ NS.RegisterNamedMob(162057, {
 -- === END: 162057 ===
 
 -- === ENTRY: 168882 ===
--- generated: 375c790b07da
+-- generated: d29506d74cfc
 NS.RegisterNamedMob(168882, {
     name = "Fleeting Manifestation",
     subtitle = "Manifestation",
@@ -758,7 +745,6 @@ NS.RegisterNamedMob(168882, {
         { "Status", "Killable" },
     },
     summary = [=[Fleeting Manifestations are manifestations summoned by Executor Tarvold in the Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323548,
@@ -779,7 +765,7 @@ NS.RegisterNamedMob(168882, {
 -- === END: 168882 ===
 
 -- === ENTRY: 168058 ===
--- generated: ec8c639540e4
+-- generated: 6a84412724a1
 NS.RegisterNamedMob(168058, {
     name = "Infused Quill-feather",
     subtitle = "Animated object",
@@ -793,7 +779,6 @@ NS.RegisterNamedMob(168058, {
         { "Status", "Destroyable" },
     },
     summary = [=[Infused Quill-feathers are animated quills found at the Depths of Despair in the Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326952,
@@ -836,7 +821,7 @@ NS.RegisterNamedMob(170129, {
 -- === END: 170129 ===
 
 -- === ENTRY: 172265 ===
--- generated: a6cb386cd364
+-- generated: 075329bce04a
 NS.RegisterNamedMob(172265, {
     name = "Remnant of Fury",
     subtitle = "Manifestation",
@@ -850,7 +835,6 @@ NS.RegisterNamedMob(172265, {
         { "Status", "Killable" },
     },
     summary = [=[Remnants of Fury are manifestations located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336277,
@@ -866,7 +850,7 @@ NS.RegisterNamedMob(172265, {
 -- === END: 172265 ===
 
 -- === ENTRY: 171805 ===
--- generated: dad7844564fb
+-- generated: 9989effdcbdb
 NS.RegisterNamedMob(171805, {
     name = "Research Scribe",
     subtitle = "Venthyr",
@@ -881,7 +865,6 @@ NS.RegisterNamedMob(171805, {
         { "Status", "Killable" },
     },
     summary = [=[Research Scribe are venthyr located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334377,
@@ -907,7 +890,7 @@ NS.RegisterNamedMob(171805, {
 -- === END: 171805 ===
 
 -- === ENTRY: 162049 ===
--- generated: 20fc6ad76315
+-- generated: cc344e708062
 NS.RegisterNamedMob(162049, {
     name = "Vestige of Doubt",
     subtitle = "Manifestation",
@@ -924,7 +907,6 @@ NS.RegisterNamedMob(162049, {
         Vestiges of Doubt are manifestations located in Sanguine Depths.
         <!--
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322212,
@@ -940,7 +922,7 @@ NS.RegisterNamedMob(162049, {
 -- === END: 162049 ===
 
 -- === ENTRY: 162103 ===
--- generated: e32dea0faed7
+-- generated: d889f95f47ef
 NS.RegisterNamedMob(162103, {
     name = "Executor Tarvold",
     subtitle = "Revendreth jailer",
@@ -954,7 +936,6 @@ NS.RegisterNamedMob(162103, {
         { "Status", "Killable" },
     },
     summary = [=[Executor Tarvold is a boss located in the Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328494,
@@ -1047,7 +1028,7 @@ NS.RegisterNamedMob(162103, {
 -- === END: 162103 ===
 
 -- === ENTRY: 171455 ===
--- generated: 6b8c7a520c36
+-- generated: bf88024f089f
 NS.RegisterNamedMob(171455, {
     name = "Stonewall Gargon",
     subtitle = "Gargon",
@@ -1062,7 +1043,6 @@ NS.RegisterNamedMob(171455, {
         { "Status", "Killable" },
     },
     summary = [=[Stonewall Gargon are gargon located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321020,
@@ -1076,7 +1056,7 @@ NS.RegisterNamedMob(171455, {
 -- === END: 171455 ===
 
 -- === ENTRY: 166396 ===
--- generated: 5f150d162631
+-- generated: b1563dd782cd
 NS.RegisterNamedMob(166396, {
     name = "Noble Skirmisher",
     subtitle = "Venthyr",
@@ -1090,7 +1070,6 @@ NS.RegisterNamedMob(166396, {
         { "Status", "Killable" },
     },
     summary = [=[Noble Skirmishers are venthyr located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324609,
@@ -1109,7 +1088,7 @@ NS.RegisterNamedMob(166396, {
 -- === END: 166396 ===
 
 -- === ENTRY: 168591 ===
--- generated: 6b7bc420a658
+-- generated: d977d4520b18
 NS.RegisterNamedMob(168591, {
     name = "Ravenous Dreadbat",
     subtitle = "Dredbat",
@@ -1124,7 +1103,6 @@ NS.RegisterNamedMob(168591, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Dreadbats are dredbats located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321020,
@@ -1143,7 +1121,7 @@ NS.RegisterNamedMob(168591, {
 -- === END: 168591 ===
 
 -- === ENTRY: 162039 ===
--- generated: 71c26f87fd35
+-- generated: 06d46d420c97
 NS.RegisterNamedMob(162039, {
     name = "Wicked Oppressor",
     subtitle = "Venthyr",
@@ -1157,7 +1135,6 @@ NS.RegisterNamedMob(162039, {
         { "Status", "Killable" },
     },
     summary = [=[Wicked Oppressors are venthyr located in Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326836,
@@ -1183,7 +1160,7 @@ NS.RegisterNamedMob(162039, {
 -- === END: 162039 ===
 
 -- === ENTRY: 162038 ===
--- generated: f4639fcc47e2
+-- generated: ece4e38a163c
 NS.RegisterNamedMob(162038, {
     name = "Regal Mistdancer",
     subtitle = "Venthyr",
@@ -1198,7 +1175,6 @@ NS.RegisterNamedMob(162038, {
         { "Status", "Killable" },
     },
     summary = [=[Regal Mistdancers are venthyr located in the Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320991,
@@ -1221,7 +1197,7 @@ NS.RegisterNamedMob(162038, {
 -- === END: 162038 ===
 
 -- === ENTRY: 162056 ===
--- generated: 09728c8087f1
+-- generated: a41c20231043
 NS.RegisterNamedMob(162056, {
     name = "Rockbound Sprite",
     subtitle = "Stone fiend",
@@ -1236,7 +1212,6 @@ NS.RegisterNamedMob(162056, {
         { "Status", "Killable" },
     },
     summary = [=[Rockbound Sprites are stone fiends located in the Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316244,
@@ -1255,7 +1230,7 @@ NS.RegisterNamedMob(162056, {
 -- === END: 162056 ===
 
 -- === ENTRY: 167955 ===
--- generated: 2c0896673dd4
+-- generated: 7b4d65093a9b
 NS.RegisterNamedMob(167955, {
     name = "Sanguine Cadet",
     subtitle = "Venthyr",
@@ -1269,7 +1244,6 @@ NS.RegisterNamedMob(167955, {
         { "Status", "Killable" },
     },
     summary = [=[Sanguine Cadets are venthyr located in the Sanguine Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326718,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 37934 ===
--- generated: f1ac610111b9
+-- generated: 3768722f56ce
 NS.RegisterNamedMob(37934, {
     name = "Blistering Zombie",
     subtitle = "Plague eruptor · Scourge",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(37934, {
         { "Status", "Killable" },
     },
     summary = [=[Blistering Zombies appear during the fight to save Valithria Dreamwalker in the Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acid Burst",
@@ -296,7 +295,7 @@ NS.RegisterNamedMob(38232, {
 -- === END: 38232 ===
 
 -- === ENTRY: 111092 ===
--- generated: d523b39b7b84
+-- generated: 0eca2b92ea84
 NS.RegisterNamedMob(111092, {
     name = "Biletongue",
     subtitle = "Mutated abomination · Scourge",
@@ -311,7 +310,6 @@ NS.RegisterNamedMob(111092, {
         { "Status", "Killable" },
     },
     summary = [=[Biletongue is a mutated abomination located in Putricide's Secret Lab in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50366,
@@ -461,7 +459,7 @@ NS.RegisterNamedMob(38184, {
 -- === END: 38184 ===
 
 -- === ENTRY: 37012 ===
--- generated: cbe5728f2ea3
+-- generated: 60e57aca1385
 NS.RegisterNamedMob(37012, {
     name = "Ancient Skeletal Soldier",
     subtitle = "Skeleton · Scourge",
@@ -476,7 +474,6 @@ NS.RegisterNamedMob(37012, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Skeletal Soldiers are skeletons located in the first two rooms of Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70964,
@@ -492,7 +489,7 @@ NS.RegisterNamedMob(37012, {
 -- === END: 37012 ===
 
 -- === ENTRY: 104016 ===
--- generated: e3c6686dd621
+-- generated: 595a92578222
 NS.RegisterNamedMob(104016, {
     name = "Covetous Hoarder",
     subtitle = "Void ethereal",
@@ -505,7 +502,6 @@ NS.RegisterNamedMob(104016, {
         { "Location", "Frozen Throne, Icecrown Citadel" },
     },
     summary = [=[The Covetous Hoarder is a void ethereal located at the Frozen Throne in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236994,
@@ -536,7 +532,7 @@ NS.RegisterNamedMob(104016, {
 -- === END: 104016 ===
 
 -- === ENTRY: 99700 ===
--- generated: b2a9c6cb1417
+-- generated: a52c4a4cef01
 NS.RegisterNamedMob(99700, {
     name = "Charbone",
     subtitle = "Plague-dog · Scourge",
@@ -553,7 +549,6 @@ NS.RegisterNamedMob(99700, {
     summary = [=[
         Charbone is a burning plague-dog summoned by Lyandra Sunstrider in Icecrown Citadel during the third stage of The Frozen Flame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -572,7 +567,7 @@ NS.RegisterNamedMob(99700, {
 -- === END: 99700 ===
 
 -- === ENTRY: 132999 ===
--- generated: 4fa7df7e2c7b
+-- generated: d99449c54656
 NS.RegisterNamedMob(132999, {
     name = "Nexus-Lord Ashaal",
     subtitle = "Void ethereal",
@@ -586,7 +581,6 @@ NS.RegisterNamedMob(132999, {
         { "Status", "Alive" },
     },
     summary = [=[Nexus-Lord Ashaal is a void ethereal located in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252438,
@@ -628,7 +622,7 @@ NS.RegisterNamedMob(132999, {
 -- === END: 132999 ===
 
 -- === ENTRY: 95433 ===
--- generated: e378237ef10b
+-- generated: a38bdc19c6fe
 NS.RegisterNamedMob(95433, {
     name = "Anguished Soul",
     subtitle = "Banshee · Scourge",
@@ -643,7 +637,6 @@ NS.RegisterNamedMob(95433, {
         { "Status", "Killable" },
     },
     summary = [=[Anguished Souls are banshees found in Icecrown Citadel during The Call of Icecrown.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200663,
@@ -657,7 +650,7 @@ NS.RegisterNamedMob(95433, {
 -- === END: 95433 ===
 
 -- === ENTRY: captain_brandon ===
--- generated: bb3766e234a1
+-- generated: d9697b145530
 NS.RegisterNamedMob("captain_brandon", {
     name = "Captain Brandon",
     subtitle = "Human · Argent Crusade, Silver Hand",
@@ -672,7 +665,6 @@ NS.RegisterNamedMob("captain_brandon", {
         { "Status", "Alive" },
     },
     summary = [=[Captain Brandon is a human paladin of the Argent Crusade and the Silver Hand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71549,
@@ -832,7 +824,7 @@ NS.RegisterNamedMob(37022, {
 -- === END: 37022 ===
 
 -- === ENTRY: 36791 ===
--- generated: a7d44068b2fe
+-- generated: 3191c8163a18
 NS.RegisterNamedMob(36791, {
     name = "Blazing Skeleton",
     subtitle = "Skeletal mage",
@@ -845,7 +837,6 @@ NS.RegisterNamedMob(36791, {
         { "Location", "Frostwing Halls, Icecrown Citadel" },
     },
     summary = [=[Blazing Skeletons appear during the fight to save Valithria Dreamwalker in the Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball",
@@ -864,7 +855,7 @@ NS.RegisterNamedMob(36791, {
 -- === END: 36791 ===
 
 -- === ENTRY: 99614 ===
--- generated: 5e9652ec78e9
+-- generated: 1f3ebc08383e
 NS.RegisterNamedMob(99614, {
     name = "Burning Skeleton",
     subtitle = "Skeleton · Scourge",
@@ -881,7 +872,6 @@ NS.RegisterNamedMob(99614, {
     summary = [=[
         Burning Skeletons are skeletal vrykul summoned by Lyandra Sunstrider in Icecrown Citadel during the third stage of The Frozen Flame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198597,
@@ -928,7 +918,7 @@ NS.RegisterNamedMob(36829, {
 -- === END: 36829 ===
 
 -- === ENTRY: 37666 ===
--- generated: 97c3e6a09708
+-- generated: d82cbf1a846e
 NS.RegisterNamedMob(37666, {
     name = "Darkfallen Tactician",
     subtitle = "Darkfallen · San'layn, Scourge",
@@ -945,7 +935,6 @@ NS.RegisterNamedMob(37666, {
     summary = [=[
         Darkfallen Tacticians are Darkfallen of the San'layn found in the Crimson Hall of Icecrown Citadel. They are normally found spread out among the trash in the halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70432,
@@ -969,7 +958,7 @@ NS.RegisterNamedMob(37666, {
 -- === END: 37666 ===
 
 -- === ENTRY: 36811 ===
--- generated: bfd1203da298
+-- generated: 359562a8595e
 NS.RegisterNamedMob(36811, {
     name = "Deathspeaker Attendant",
     subtitle = "Scourge, Cult of the Damned",
@@ -983,7 +972,6 @@ NS.RegisterNamedMob(36811, {
     summary = [=[
         Deathspeaker Attendants are trash mobs found in the Oratory of the Damned in Icecrown Citadel under the command of Lady Deathwhisper.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69387,
@@ -1046,7 +1034,7 @@ NS.RegisterNamedMob(37949, {
 -- === END: 37949 ===
 
 -- === ENTRY: 37664 ===
--- generated: 6a6911692b39
+-- generated: bcc0ed33c33c
 NS.RegisterNamedMob(37664, {
     name = "Darkfallen Archmage",
     subtitle = "Darkfallen · San'layn, Scourge",
@@ -1063,7 +1051,6 @@ NS.RegisterNamedMob(37664, {
     summary = [=[
         Darkfallen Archmages are Darkfallen of the San'layn found in the Crimson Hall of Icecrown Citadel. They are normally found spread out among the trash in the halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70408,
@@ -1108,7 +1095,7 @@ NS.RegisterNamedMob(37664, {
 -- === END: 37664 ===
 
 -- === ENTRY: 37665 ===
--- generated: 3b1a90c86d8e
+-- generated: 62949289e7f5
 NS.RegisterNamedMob(37665, {
     name = "Darkfallen Lieutenant",
     subtitle = "Darkfallen · San'layn, Scourge",
@@ -1125,7 +1112,6 @@ NS.RegisterNamedMob(37665, {
     summary = [=[
         Darkfallen Lieutenants are Darkfallen of the San'layn found in the Crimson Hall of Icecrown Citadel. They are normally found spread out among the trash in the halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70435,
@@ -1146,7 +1132,7 @@ NS.RegisterNamedMob(37665, {
 -- === END: 37665 ===
 
 -- === ENTRY: 104014 ===
--- generated: 0f5ffc88653a
+-- generated: 80b60d17bef8
 NS.RegisterNamedMob(104014, {
     name = "Dastardly Thief",
     subtitle = "Void ethereal",
@@ -1160,7 +1146,6 @@ NS.RegisterNamedMob(104014, {
         { "Status", "Killable" },
     },
     summary = [=[Dastardly Thieves are void ethereals located at the Frozen Throne in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252738,
@@ -1186,7 +1171,7 @@ NS.RegisterNamedMob(104014, {
 -- === END: 104014 ===
 
 -- === ENTRY: 36808 ===
--- generated: 48b17a4709b6
+-- generated: bdc2d3a686c8
 NS.RegisterNamedMob(36808, {
     name = "Deathspeaker Zealot",
     subtitle = "Cult of the Damned",
@@ -1201,7 +1186,6 @@ NS.RegisterNamedMob(36808, {
     summary = [=[
         Deathspeaker Zealots are tauren and draenei found in the Oratory of the Damned in Icecrown Citadel. They are members of Cult of the Damned. Their commander is Lady Deathwhisper.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69492,
@@ -1215,7 +1199,7 @@ NS.RegisterNamedMob(36808, {
 -- === END: 36808 ===
 
 -- === ENTRY: 36807 ===
--- generated: 5afb09cd83f7
+-- generated: 6d5420cd5b4e
 NS.RegisterNamedMob(36807, {
     name = "Deathspeaker Disciple",
     subtitle = "Skeletal mage · Cult of the Damned",
@@ -1229,7 +1213,6 @@ NS.RegisterNamedMob(36807, {
         { "Location", "Icecrown Citadel" },
     },
     summary = [=[Deathspeaker Disciples are skeletal mages located in the first two rooms of Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -1250,7 +1233,7 @@ NS.RegisterNamedMob(36807, {
 -- === END: 36807 ===
 
 -- === ENTRY: 36805 ===
--- generated: 6a0522d0f272
+-- generated: f758be02536a
 NS.RegisterNamedMob(36805, {
     name = "Deathspeaker Servant",
     subtitle = "Cult of the Damned",
@@ -1265,7 +1248,6 @@ NS.RegisterNamedMob(36805, {
     summary = [=[
         Deathspeaker Servants are trash mobs in Icecrown Citadel. They are members of Cult of the Damned. Their commander is Lady Deathwhisper.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69576,
@@ -1295,7 +1277,7 @@ NS.RegisterNamedMob(36805, {
 -- === END: 36805 ===
 
 -- === ENTRY: 37571 ===
--- generated: c8ccab485b9c
+-- generated: e117bd03b38d
 NS.RegisterNamedMob(37571, {
     name = "Darkfallen Advisor",
     subtitle = "Lich · Scourge",
@@ -1311,7 +1293,6 @@ NS.RegisterNamedMob(37571, {
     summary = [=[
         Darkfallen Advisors are liches found in the Crimson Hall of Icecrown Citadel. There is normally one in every group of four mobs you might run into.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72057,
@@ -1340,7 +1321,7 @@ NS.RegisterNamedMob(37571, {
 -- === END: 37571 ===
 
 -- === ENTRY: 37890 ===
--- generated: 97e0e367c90e
+-- generated: 8b39889813db
 NS.RegisterNamedMob(37890, {
     name = "Cult Fanatic",
     subtitle = "Human · Cult of the Damned, Scourge",
@@ -1356,7 +1337,6 @@ NS.RegisterNamedMob(37890, {
     summary = [=[
         Cult Fanatics are members of the Cult of the Damned that appear during the fight against Lady Deathwhisper in Icecrown Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70659,
@@ -1396,7 +1376,7 @@ NS.RegisterNamedMob(37890, {
 -- === END: 37890 ===
 
 -- === ENTRY: 38369 ===
--- generated: af522c4a62bb
+-- generated: 913e27303d38
 NS.RegisterNamedMob(38369, {
     name = "Dark Nucleus",
     subtitle = "Spark",
@@ -1409,7 +1389,6 @@ NS.RegisterNamedMob(38369, {
         { "Location", "The Upper Reaches, Icecrown Citadel" },
     },
     summary = [=[Dark Nuclei are summoned by Prince Keleseth during the Blood Council encounter in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71822,
@@ -1425,7 +1404,7 @@ NS.RegisterNamedMob(38369, {
 -- === END: 38369 ===
 
 -- === ENTRY: 37662 ===
--- generated: e81dbe41abab
+-- generated: 479d4c812edd
 NS.RegisterNamedMob(37662, {
     name = "Darkfallen Commander",
     subtitle = "Darkfallen · San'layn, Scourge",
@@ -1442,7 +1421,6 @@ NS.RegisterNamedMob(37662, {
     summary = [=[
         Darkfallen Commanders are Darkfallen of the San'layn found in the Crimson Hall of Icecrown Citadel. They are normally found spread out among the trash in the halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70750,
@@ -1710,7 +1688,7 @@ NS.RegisterNamedMob(36855, {
 -- === END: 36855 ===
 
 -- === ENTRY: 37011 ===
--- generated: cd6bc199fec3
+-- generated: 3e767457e097
 NS.RegisterNamedMob(37011, {
     name = "The Damned",
     subtitle = "Bone golem · Scourge",
@@ -1727,7 +1705,6 @@ NS.RegisterNamedMob(37011, {
     summary = [=[
         The Damned are bone golems attacking Light's Hammer in Icecrown Citadel. They hit weakly, but do a 10,000 damage AoE in a 9 yard radius when they die, so AoEing down a large group is ill-advised.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70960,
@@ -1750,7 +1727,7 @@ NS.RegisterNamedMob(37011, {
 -- === END: 37011 ===
 
 -- === ENTRY: 37595 ===
--- generated: 8ecdce9beef9
+-- generated: 0d859ae3bc5e
 NS.RegisterNamedMob(37595, {
     name = "Darkfallen Blood Knight",
     subtitle = "Darkfallen · San'layn, Scourge",
@@ -1767,7 +1744,6 @@ NS.RegisterNamedMob(37595, {
     summary = [=[
         Darkfallen Blood Knights are Darkfallen of the San'layn found in the Crimson Hall of Icecrown Citadel. They are normally found spread out among the trash in the halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70451,
@@ -1801,7 +1777,7 @@ NS.RegisterNamedMob(37595, {
 -- === END: 37595 ===
 
 -- === ENTRY: 37663 ===
--- generated: 86b7107e46ad
+-- generated: 815799529c67
 NS.RegisterNamedMob(37663, {
     name = "Darkfallen Noble",
     subtitle = "Darkfallen · San'layn, Scourge",
@@ -1818,7 +1794,6 @@ NS.RegisterNamedMob(37663, {
     summary = [=[
         Darkfallen Nobles are Darkfallen of the San'layn found in the Crimson Hall of Icecrown Citadel. They are normally found spread out among the trash in the halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70645,
@@ -1839,7 +1814,7 @@ NS.RegisterNamedMob(37663, {
 -- === END: 37663 ===
 
 -- === ENTRY: 37007 ===
--- generated: e4ae6d31fc4d
+-- generated: 7650eb21da74
 NS.RegisterNamedMob(37007, {
     name = "Deathbound Ward",
     subtitle = "Skeleton · Scourge",
@@ -1853,7 +1828,6 @@ NS.RegisterNamedMob(37007, {
         { "Location", "Lower Spire, Icecrown Citadel" },
     },
     summary = [=[Deathbound Wards are skeletons located in the Lower Spire in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71022,
@@ -1897,7 +1871,7 @@ NS.RegisterNamedMob(37007, {
 -- === END: 37007 ===
 
 -- === ENTRY: 36880 ===
--- generated: 19df47f393e4
+-- generated: 465592ae2c71
 NS.RegisterNamedMob(36880, {
     name = "Decaying Colossus",
     subtitle = "Flesh giant",
@@ -1912,7 +1886,6 @@ NS.RegisterNamedMob(36880, {
     summary = [=[
         Decaying Colossus is a flesh giant found at the top of the stairs inside the Plagueworks of Icecrown Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Massive Stomp",
@@ -1927,7 +1900,7 @@ NS.RegisterNamedMob(36880, {
 -- === END: 36880 ===
 
 -- === ENTRY: 95323 ===
--- generated: 76d0ddc8b077
+-- generated: 9d38fe68a218
 NS.RegisterNamedMob(95323, {
     name = "Enraged Zombie",
     subtitle = "Plague eruptor · Scourge",
@@ -1942,7 +1915,6 @@ NS.RegisterNamedMob(95323, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Zombie is a plague eruptor located in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189065,
@@ -2051,7 +2023,7 @@ NS.RegisterNamedMob(37228, {
 -- === END: 37228 ===
 
 -- === ENTRY: 37919 ===
--- generated: a4e6937ae60f
+-- generated: 1effb4ed38c0
 NS.RegisterNamedMob(37919, {
     name = "Empowered Vampiric Fiend",
     subtitle = "Fleshbeast",
@@ -2064,7 +2036,6 @@ NS.RegisterNamedMob(37919, {
         { "Location", "Icecrown Citadel" },
     },
     summary = [=[Empowered Vampiric Fiends are summoned by Darkfallen Nobles in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Disease Cloud",
@@ -2321,7 +2292,7 @@ NS.RegisterNamedMob(36626, {
 -- === END: 36626 ===
 
 -- === ENTRY: 93948 ===
--- generated: 6805a04f07f8
+-- generated: 840bdc31b0c9
 NS.RegisterNamedMob(93948, {
     name = "Baelgun Flamebeard",
     subtitle = "Dwarf",
@@ -2337,7 +2308,6 @@ NS.RegisterNamedMob(93948, {
     summary = [=[
         Baelgun Flamebeard was a dwarf who served as Muradin Bronzebeard's second-in-command of the Dwarven Expedition to Northrend during the Third War. After Muradin's disappearance and supposed death, Baelgun led his forces into the depths of Azjol-Nerub, where he was ultimately killed by Arthas Menethil and Anub'arak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19135,
@@ -2407,7 +2377,7 @@ NS.RegisterNamedMob(99605, {
 -- === END: 99605 ===
 
 -- === ENTRY: 98571 ===
--- generated: b4106baf0344
+-- generated: 27725e880232
 NS.RegisterNamedMob(98571, {
     name = "Frozen Necromancer",
     subtitle = "Skeletal mage · Scourge",
@@ -2422,7 +2392,6 @@ NS.RegisterNamedMob(98571, {
         { "Status", "Killable" },
     },
     summary = [=[Frozen Necromancers are skeletal mages found in Icecrown Citadel during The Frozen Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198470,
@@ -2453,7 +2422,7 @@ NS.RegisterNamedMob(98571, {
 -- === END: 98571 ===
 
 -- === ENTRY: 93963 ===
--- generated: de5b3d5b1f68
+-- generated: 81f8d1060b4a
 NS.RegisterNamedMob(93963, {
     name = "Echo of Arthas Menethil",
     subtitle = "Human",
@@ -2468,7 +2437,6 @@ NS.RegisterNamedMob(93963, {
     summary = [=[
         The Echo of Arthas Menethil is being tortured by the Echo of Ner'zhul inside Frostmourne during The Call of Icecrown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200816,
@@ -2492,7 +2460,7 @@ NS.RegisterNamedMob(93963, {
 -- === END: 93963 ===
 
 -- === ENTRY: 98570 ===
--- generated: d98a1fee9cce
+-- generated: 55aaeefca45a
 NS.RegisterNamedMob(98570, {
     name = "Frostblight Skeleton",
     subtitle = "Bone golem · Scourge",
@@ -2507,7 +2475,6 @@ NS.RegisterNamedMob(98570, {
         { "Status", "Killable" },
     },
     summary = [=[Frostblight Skeletons are bone golems found in Icecrown Citadel during The Frozen Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198449,
@@ -2526,7 +2493,7 @@ NS.RegisterNamedMob(98570, {
 -- === END: 98570 ===
 
 -- === ENTRY: 99600 ===
--- generated: e9c9609821f3
+-- generated: 4297a5ba8bc7
 NS.RegisterNamedMob(99600, {
     name = "Frozen Geist",
     subtitle = "Geist · Scourge",
@@ -2543,7 +2510,6 @@ NS.RegisterNamedMob(99600, {
     summary = [=[
         Frozen Geists are geists found in Icecrown Citadel during The Frozen Flame. Many of them are contained in Frost Blocks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198364,
@@ -2622,7 +2588,7 @@ NS.RegisterNamedMob(37546, {
 -- === END: 37546 ===
 
 -- === ENTRY: 37531 ===
--- generated: b46a7528cabe
+-- generated: 481c80698bc1
 NS.RegisterNamedMob(37531, {
     name = "Frostwarden Handler",
     subtitle = "Frost vrykul · Scourge",
@@ -2637,7 +2603,6 @@ NS.RegisterNamedMob(37531, {
         { "Status", "Killable" },
     },
     summary = [=[Frostwarden Handlers are frost vrykul located in the Frost Queen's Lair in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71337,
@@ -2656,7 +2621,7 @@ NS.RegisterNamedMob(37531, {
 -- === END: 37531 ===
 
 -- === ENTRY: 99723 ===
--- generated: cd6f47e95bdb
+-- generated: 51fb2434e096
 NS.RegisterNamedMob(99723, {
     name = "Exploding Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -2673,7 +2638,6 @@ NS.RegisterNamedMob(99723, {
     summary = [=[
         Exploding Ghouls are ghouls summoned by Lyandra Sunstrider in Icecrown Citadel during the third stage of The Frozen Flame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198550,
@@ -2710,7 +2674,7 @@ NS.RegisterNamedMob(38135, {
 -- === END: 38135 ===
 
 -- === ENTRY: 94982 ===
--- generated: b78716b66d52
+-- generated: 34dd16abddcd
 NS.RegisterNamedMob(94982, {
     name = "Echo of Ner'zhul",
     subtitle = "Orc",
@@ -2725,7 +2689,6 @@ NS.RegisterNamedMob(94982, {
     summary = [=[
         The Echo of Ner'zhul tortures the Echo of Arthas Menethil inside Blades of the Fallen Prince during The Call of Icecrown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200694,
@@ -2739,7 +2702,7 @@ NS.RegisterNamedMob(94982, {
 -- === END: 94982 ===
 
 -- === ENTRY: 98686 ===
--- generated: 1b2d67ea645f
+-- generated: b78746aa7ffb
 NS.RegisterNamedMob(98686, {
     name = "Gorewing the Awakened",
     subtitle = "Bone wraith · Scourge",
@@ -2756,7 +2719,6 @@ NS.RegisterNamedMob(98686, {
     summary = [=[
         Gorewing the Awakened is a fiery bone wraith summoned by Lyandra Sunstrider in Icecrown Citadel during the fourth stage of The Frozen Flame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198607,
@@ -2770,7 +2732,7 @@ NS.RegisterNamedMob(98686, {
 -- === END: 98686 ===
 
 -- === ENTRY: 98760 ===
--- generated: 24cf35d3ae57
+-- generated: f0cd6292c77e
 NS.RegisterNamedMob(98760, {
     name = "Iceborn Conjurer",
     subtitle = "Lich · Scourge",
@@ -2787,7 +2749,6 @@ NS.RegisterNamedMob(98760, {
     summary = [=[
         The Iceborn Conjurer is a lich found at the northern end of the Frostwing Halls in Icecrown Citadel during The Frozen Flame. She is initially spamming Chilling Winds to push the player back, alternating between casting it in the middle portion of the hall and casting it in the western and eastern parts. When the player engages her in combat, she stops casting Chilling Winds and switches to using regular Frost spells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198484,
@@ -2829,7 +2790,7 @@ NS.RegisterNamedMob(98760, {
 -- === END: 98760 ===
 
 -- === ENTRY: 37886 ===
--- generated: 10a89e86c1e1
+-- generated: e0efa9322caf
 NS.RegisterNamedMob(37886, {
     name = "Gluttonous Abomination",
     subtitle = "Abomination",
@@ -2846,7 +2807,6 @@ NS.RegisterNamedMob(37886, {
 
         When they die several Rot Worms burst out from their corpse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gut Spray",
@@ -3219,7 +3179,7 @@ NS.RegisterNamedMob(36597, {
 -- === END: 36597 ===
 
 -- === ENTRY: 93949 ===
--- generated: 38ac50def8a7
+-- generated: c3fa54304018
 NS.RegisterNamedMob(93949, {
     name = "Halahk",
     subtitle = "Human",
@@ -3239,7 +3199,6 @@ NS.RegisterNamedMob(93949, {
 
         A missing fragment of Halahk's soul, crystallized as "The Holy Lifebringer", came into the Jailer's possession after Frostmourne's shattering.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195272,
@@ -3340,7 +3299,7 @@ NS.RegisterNamedMob(28043, {
 -- === END: 28043 ===
 
 -- === ENTRY: 95324 ===
--- generated: 3f8e3630547a
+-- generated: 050cd6886d69
 NS.RegisterNamedMob(95324, {
     name = "Mindless Ghoul (Icecrown Citadel)",
     subtitle = "Ghoul · Scourge",
@@ -3355,7 +3314,6 @@ NS.RegisterNamedMob(95324, {
         { "Status", "Killable" },
     },
     summary = [=[Mindless Ghouls are ghouls located in Icecrown Citadel during The Call of Icecrown.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189066,
@@ -3369,7 +3327,7 @@ NS.RegisterNamedMob(95324, {
 -- === END: 95324 ===
 
 -- === ENTRY: 38454 ===
--- generated: 6f351354234a
+-- generated: 7b4072087bc2
 NS.RegisterNamedMob(38454, {
     name = "Kinetic Bomb",
     subtitle = "Spark",
@@ -3384,7 +3342,6 @@ NS.RegisterNamedMob(38454, {
     summary = [=[
         Kinetic Bombs are summoned by Prince Valanar during the Blood Council encounter in Icecrown Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72052,
@@ -3400,7 +3357,7 @@ NS.RegisterNamedMob(38454, {
 -- === END: 38454 ===
 
 -- === ENTRY: 36725 ===
--- generated: 8f5137c90a5f
+-- generated: 1983b26ab553
 NS.RegisterNamedMob(36725, {
     name = "Nerub'ar Broodkeeper",
     subtitle = "Crypt fiend · Nerub'ar",
@@ -3415,7 +3372,6 @@ NS.RegisterNamedMob(36725, {
         { "Status", "Killable" },
     },
     summary = [=[Nerub'ar Broodkeepers are crypt fiends located in the first two rooms of Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70965,
@@ -3640,7 +3596,7 @@ NS.RegisterNamedMob(37955, {
 -- === END: 37955 ===
 
 -- === ENTRY: 93950 ===
--- generated: 2366f73739af
+-- generated: 9054f8592feb
 NS.RegisterNamedMob(93950, {
     name = "Magroth the Defender",
     subtitle = "Human",
@@ -3656,7 +3612,6 @@ NS.RegisterNamedMob(93950, {
     summary = [=[
         Magroth the Defender was one of the last human paladins of the Knights of the Silver Hand. He was rescued from naga captivity in Dalaran by Malfurion Stormrage and Maiev Shadowsong, and later joined two of his fellow paladins, Halahk and Dagren, in defending the ruins of Lordaeron against Arthas Menethil as the leader of the Defenders of Justice. However, he was eventually killed by Arthas and Kel'Thuzad.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200669,
@@ -3702,7 +3657,7 @@ NS.RegisterNamedMob(93950, {
 -- === END: 93950 ===
 
 -- === ENTRY: 36897 ===
--- generated: 6fb25eb3f3a3
+-- generated: b2a6c14be19b
 NS.RegisterNamedMob(36897, {
     name = "Little Ooze",
     subtitle = "Ooze",
@@ -3716,7 +3671,6 @@ NS.RegisterNamedMob(36897, {
         { "Status", "Killable" },
     },
     summary = [=[Little Oozes are oozelings summoned by Rotface in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69889,
@@ -3744,7 +3698,7 @@ NS.RegisterNamedMob(36897, {
 -- === END: 36897 ===
 
 -- === ENTRY: 147003 ===
--- generated: aaea3d63dc19
+-- generated: 0ccfedd19f86
 NS.RegisterNamedMob(147003, {
     name = "Ghoul (Icecrown Citadel)",
     subtitle = "Ghoul · Scourge",
@@ -3761,7 +3715,6 @@ NS.RegisterNamedMob(147003, {
     summary = [=[
         Ghouls are ghouls summoned by the Lich King in the Frozen Throne in Icecrown Citadel during Jailor of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -3775,7 +3728,7 @@ NS.RegisterNamedMob(147003, {
 -- === END: 147003 ===
 
 -- === ENTRY: 37562 ===
--- generated: 575ccff71828
+-- generated: 3ea524e8b025
 NS.RegisterNamedMob(37562, {
     name = "Gas Cloud (ooze)",
     subtitle = "Ooze",
@@ -3788,7 +3741,6 @@ NS.RegisterNamedMob(37562, {
         { "Location", "Putricide's Laboratory of Alchemical Horrors and Fun, Icecrown Citadel" },
     },
     summary = [=[Gas Clouds are orange oozelings that are summoned by Professor Putricide in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70215,
@@ -3829,7 +3781,7 @@ NS.RegisterNamedMob(105378, {
 -- === END: 105378 ===
 
 -- === ENTRY: 95321 ===
--- generated: 38da9b17b7f3
+-- generated: a077afccece0
 NS.RegisterNamedMob(95321, {
     name = "Icefallen Geist",
     subtitle = "Geist · Scourge",
@@ -3844,7 +3796,6 @@ NS.RegisterNamedMob(95321, {
         { "Status", "Killable" },
     },
     summary = [=[Icefallen Geists are geists located in Icecrown Citadel during The Call of Icecrown.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189060,
@@ -3858,7 +3809,7 @@ NS.RegisterNamedMob(95321, {
 -- === END: 95321 ===
 
 -- === ENTRY: 36661 ===
--- generated: 534175973863
+-- generated: d7af8d383458
 NS.RegisterNamedMob(36661, {
     name = "Rimefang",
     subtitle = "Frost wyrm · Scourge, Frostbrood",
@@ -3880,7 +3831,6 @@ NS.RegisterNamedMob(36661, {
 
         Rimefang's harness, left over after his defeat, had the power to bind frost wyrms to others' will. Vrykul raiders used it in the Pit of Saron for exactly that. After the Knights of the Ebon Blade retrieved the harness, they used it to raise Thorignir drakes at Thorim's Peak in Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Icy Blast",
@@ -3927,7 +3877,7 @@ NS.RegisterNamedMob(36661, {
 -- === END: 36661 ===
 
 -- === ENTRY: 37868 ===
--- generated: ef3469506fbd
+-- generated: 051022929301
 NS.RegisterNamedMob(37868, {
     name = "Risen Archmage",
     subtitle = "Lich · Scourge",
@@ -3942,7 +3892,6 @@ NS.RegisterNamedMob(37868, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Archmages are liches who during the fight to save Valithria Dreamwalker in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Column of Frost",
@@ -3967,7 +3916,7 @@ NS.RegisterNamedMob(37868, {
 -- === END: 37868 ===
 
 -- === ENTRY: 148455 ===
--- generated: 294007e657ab
+-- generated: 91b47363af3c
 NS.RegisterNamedMob(148455, {
     name = "Reconstructed Abomination",
     subtitle = "Abomination · Scourge",
@@ -3984,7 +3933,6 @@ NS.RegisterNamedMob(148455, {
     summary = [=[
         Reconstructed Abominations are abominations located in the Light's Hammer and the subsequent passageway in Icecrown Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279370,
@@ -4008,7 +3956,7 @@ NS.RegisterNamedMob(148455, {
 -- === END: 148455 ===
 
 -- === ENTRY: 95434 ===
--- generated: a0489ab99a53
+-- generated: 3896862ffff6
 NS.RegisterNamedMob(95434, {
     name = "Phantom Swordsman",
     subtitle = "Human",
@@ -4022,7 +3970,6 @@ NS.RegisterNamedMob(95434, {
         { "Status", "Killable" },
     },
     summary = [=[Phantom Swordsmen are ghostly humans found in Icecrown Citadel during The Call of Icecrown.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189288,
@@ -4066,7 +4013,7 @@ NS.RegisterNamedMob(38009, {
 -- === END: 38009 ===
 
 -- === ENTRY: 37501 ===
--- generated: 848372c33324
+-- generated: cbeadbaa1bcf
 NS.RegisterNamedMob(37501, {
     name = "Nerub'ar Champion",
     subtitle = "Crypt fiend · Nerub'ar",
@@ -4083,7 +4030,6 @@ NS.RegisterNamedMob(37501, {
     summary = [=[
         Nerub'ar Champions are crypt fiends located in the gauntlet in the Frostwing Halls in Icecrown Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71801,
@@ -4097,7 +4043,7 @@ NS.RegisterNamedMob(37501, {
 -- === END: 37501 ===
 
 -- === ENTRY: 37502 ===
--- generated: 0f13de98cd35
+-- generated: 83f93ee4199c
 NS.RegisterNamedMob(37502, {
     name = "Nerub'ar Webweaver",
     subtitle = "Crypt fiend · Nerub'ar",
@@ -4112,7 +4058,6 @@ NS.RegisterNamedMob(37502, {
         { "Status", "Killable" },
     },
     summary = [=[Nerub'ar Webweavers are crypt fiends located in the gauntlet in the Frostwing Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71326,
@@ -4131,7 +4076,7 @@ NS.RegisterNamedMob(37502, {
 -- === END: 37502 ===
 
 -- === ENTRY: 94913 ===
--- generated: 31ba81f9c2bb
+-- generated: ff6de13c78f4
 NS.RegisterNamedMob(94913, {
     name = "Phantom Mage (Icecrown Citadel)",
     subtitle = "Human",
@@ -4145,7 +4090,6 @@ NS.RegisterNamedMob(94913, {
         { "Status", "Killable" },
     },
     summary = [=[Phantom Mages are ghostly human mages found in Icecrown Citadel during The Call of Icecrown.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79860,
@@ -4221,7 +4165,7 @@ NS.RegisterNamedMob(95622, {
 -- === END: 95622 ===
 
 -- === ENTRY: 38104 ===
--- generated: a97f4cba5b51
+-- generated: 39a3d439bb11
 NS.RegisterNamedMob(38104, {
     name = "Plagued Zombie",
     subtitle = "Zombie",
@@ -4235,7 +4179,6 @@ NS.RegisterNamedMob(38104, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Zombies are summoned by Precious in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71157,
@@ -4279,7 +4222,7 @@ NS.RegisterNamedMob(36701, {
 -- === END: 36701 ===
 
 -- === ENTRY: 37217 ===
--- generated: a55f6b485214
+-- generated: c361f5bfd807
 NS.RegisterNamedMob(37217, {
     name = "Precious",
     subtitle = "Plague-dog",
@@ -4295,7 +4238,6 @@ NS.RegisterNamedMob(37217, {
     summary = [=[
         Precious is one Rotface and Festergut's pet plague-dogs, along with Stinky. He is a miniboss in the Plagueworks of Icecrown Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71127,
@@ -4350,7 +4292,7 @@ NS.RegisterNamedMob(37217, {
 -- === END: 37217 ===
 
 -- === ENTRY: 10404 ===
--- generated: 9665c0c8562b
+-- generated: b7e8f36560a3
 NS.RegisterNamedMob(10404, {
     name = "Pustulating Horror",
     subtitle = "Plague eruptor · Scourge",
@@ -4367,7 +4309,6 @@ NS.RegisterNamedMob(10404, {
     summary = [=[
         Pustulating Horrors are plague eruptors found at the entrance to the Plagueworks in Icecrown Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71088,
@@ -4408,7 +4349,7 @@ NS.RegisterNamedMob(37232, {
 -- === END: 37232 ===
 
 -- === ENTRY: 36844 ===
--- generated: 52077b715810
+-- generated: aead8b2bce4a
 NS.RegisterNamedMob(36844, {
     name = "Risen Deathspeaker Servant",
     subtitle = "Skeleton",
@@ -4421,7 +4362,6 @@ NS.RegisterNamedMob(36844, {
         { "Location", "Icecrown Citadel" },
     },
     summary = [=[Risen Deathspeaker Servants are skeletons in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chaos Bolt",
@@ -4462,7 +4402,7 @@ NS.RegisterNamedMob(102105, {
 -- === END: 102105 ===
 
 -- === ENTRY: 94907 ===
--- generated: 7f23f39d1f07
+-- generated: 6214f81825aa
 NS.RegisterNamedMob(94907, {
     name = "Spectral Knight",
     subtitle = "Human",
@@ -4477,7 +4417,6 @@ NS.RegisterNamedMob(94907, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Knights are ghostly human knights found in Icecrown Citadel during The Call of Icecrown.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189288,
@@ -4491,7 +4430,7 @@ NS.RegisterNamedMob(94907, {
 -- === END: 94907 ===
 
 -- === ENTRY: 37907 ===
--- generated: 17e81376861b
+-- generated: 9c7184b49256
 NS.RegisterNamedMob(37907, {
     name = "Rot Worm",
     subtitle = "Carrion grub",
@@ -4505,7 +4444,6 @@ NS.RegisterNamedMob(37907, {
         { "Status", "Killable" },
     },
     summary = [=[Several Rot Worms explode from the corpse of Gluttonous Abominations in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72963,
@@ -4717,7 +4655,7 @@ NS.RegisterNamedMob(36853, {
 -- === END: 36853 ===
 
 -- === ENTRY: 36724 ===
--- generated: a8056c28deab
+-- generated: 6fa379fdcb11
 NS.RegisterNamedMob(36724, {
     name = "Servant of the Throne",
     subtitle = "Skeletal mage",
@@ -4730,7 +4668,6 @@ NS.RegisterNamedMob(36724, {
         { "Location", "Icecrown Citadel" },
     },
     summary = [=[Servants of the Throne are skeletal mages located in the first two rooms of Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Glacial Blast",
@@ -4743,7 +4680,7 @@ NS.RegisterNamedMob(36724, {
 -- === END: 36724 ===
 
 -- === ENTRY: 37025 ===
--- generated: b7c96f53d15c
+-- generated: 5e3a150abad3
 NS.RegisterNamedMob(37025, {
     name = "Stinky",
     subtitle = "Plague-dog",
@@ -4759,7 +4696,6 @@ NS.RegisterNamedMob(37025, {
     summary = [=[
         Stinky is one of Rotface and Festergut's pet plague-dogs, along with Precious. He is a miniboss in The Plagueworks of Icecrown Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71123,
@@ -4800,7 +4736,7 @@ NS.RegisterNamedMob(37025, {
 -- === END: 37025 ===
 
 -- === ENTRY: 37545 ===
--- generated: 8d6e52936da0
+-- generated: 828ca1922554
 NS.RegisterNamedMob(37545, {
     name = "Spire Minion",
     subtitle = "Ghoul · Scourge",
@@ -4815,7 +4751,6 @@ NS.RegisterNamedMob(37545, {
         { "Status", "Killable" },
     },
     summary = [=[Spire Minions are ghouls found along the way to the gunships Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70363,
@@ -4917,7 +4852,7 @@ NS.RegisterNamedMob(28044, {
 -- === END: 28044 ===
 
 -- === ENTRY: 37544 ===
--- generated: 4c1de75baa45
+-- generated: 51577c075c52
 NS.RegisterNamedMob(37544, {
     name = "Spire Gargoyle",
     subtitle = "Gargoyle · Scourge",
@@ -4931,7 +4866,6 @@ NS.RegisterNamedMob(37544, {
         { "Location", "Icecrown Citadel" },
     },
     summary = [=[Spire Gargoyles are gargoyles found along the way to the gunships Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70189,
@@ -4947,7 +4881,7 @@ NS.RegisterNamedMob(37544, {
 -- === END: 37544 ===
 
 -- === ENTRY: 37116 ===
--- generated: bea6e64b84a4
+-- generated: bd322cbc1a0c
 NS.RegisterNamedMob(37116, {
     name = "Skybreaker Sorcerer (Gunship Battle)",
     subtitle = "Named Creature",
@@ -4959,7 +4893,6 @@ NS.RegisterNamedMob(37116, {
         { "Status", "Killable" },
     },
     summary = [=[Skybreaker Sorcerers are humans and gnomes found in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69705,
@@ -4975,7 +4908,7 @@ NS.RegisterNamedMob(37116, {
 -- === END: 37116 ===
 
 -- === ENTRY: 99615 ===
--- generated: 568a3f5dd40a
+-- generated: c187673bb8fd
 NS.RegisterNamedMob(99615, {
     name = "Lyandra Sunstrider",
     subtitle = "Scourge",
@@ -4991,7 +4924,6 @@ NS.RegisterNamedMob(99615, {
     summary = [=[
         Lyandra Sunstrider is a Darkfallen mage, once a distant relative of the Sunstrider family and the latest wielder of Felo'melorn, which she retrieved from Icecrown Citadel before being killed and raised by the Scourge. She is encountered in the area that once housed the Crimson Hall within Icecrown by fire mages seeking to claim the legendary sword.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 227877,
@@ -5034,7 +4966,7 @@ NS.RegisterNamedMob(99615, {
 -- === END: 99615 ===
 
 -- === ENTRY: 37698 ===
--- generated: 4f39bcffc8a4
+-- generated: e8335eb85743
 NS.RegisterNamedMob(37698, {
     name = "Shambling Horror",
     subtitle = "Vargul",
@@ -5047,7 +4979,6 @@ NS.RegisterNamedMob(37698, {
         { "Location", "Icecrown Citadel" },
     },
     summary = [=[Shambling Horrors are vargul that spawns during the Lich King encounter in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -5108,7 +5039,7 @@ NS.RegisterNamedMob(38410, {
 -- === END: 38410 ===
 
 -- === ENTRY: 97320 ===
--- generated: f032a1440781
+-- generated: 53d2901bcc29
 NS.RegisterNamedMob(97320, {
     name = "Stoneskin Gatekeeper",
     subtitle = "Gargoyle · Scourge",
@@ -5125,7 +5056,6 @@ NS.RegisterNamedMob(97320, {
     summary = [=[
         Stoneskin Gatekeepers are gargoyles found in Icecrown Citadel during The Call of Icecrown. Two of them are guarding the gate leading to the Spire and need to be damaged until they turn to stone, at which point at least one of them must then be moved onto one of the pressure plates using Death Grip while the death knight themselves stand on the other plate in order to open the gate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192188,
@@ -5167,7 +5097,7 @@ NS.RegisterNamedMob(37230, {
 -- === END: 37230 ===
 
 -- === ENTRY: 36824 ===
--- generated: 65276c15e215
+-- generated: be496537dfd3
 NS.RegisterNamedMob(36824, {
     name = "Spirit Warden",
     subtitle = "Varies",
@@ -5182,7 +5112,6 @@ NS.RegisterNamedMob(36824, {
     summary = [=[
         The Spirit Warden only appears on heroic during the Lich King encounter in Frostmourne in Icecrown Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69397,
@@ -5208,7 +5137,7 @@ NS.RegisterNamedMob(36824, {
 -- === END: 36824 ===
 
 -- === ENTRY: 37534 ===
--- generated: ac6ccb3850e9
+-- generated: f0b939d90569
 NS.RegisterNamedMob(37534, {
     name = "Spinestalker",
     subtitle = "Frost wyrm · Scourge, Frostbrood",
@@ -5225,7 +5154,6 @@ NS.RegisterNamedMob(37534, {
     summary = [=[
         Spinestalker is a frost wyrm of the Frostbrood found inside the Frostwing Halls in Icecrown Citadel. Upon killing him and Rimefang, the queen of the Frostbrood, Sindragosa, will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee Swing",
@@ -5512,7 +5440,7 @@ NS.RegisterNamedMob(37813, {
 -- === END: 37813 ===
 
 -- === ENTRY: 111093 ===
--- generated: be70c4c7c186
+-- generated: 7a389a39d2d1
 NS.RegisterNamedMob(111093, {
     name = "Stitchwork",
     subtitle = "Abomination",
@@ -5528,7 +5456,6 @@ NS.RegisterNamedMob(111093, {
     summary = [=[
         Stitchwork is an abomination located in Putricide's Secret Lab in Icecrown Citadel. It contains the body of at least one unfortunate female adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221218,
@@ -5560,7 +5487,7 @@ NS.RegisterNamedMob(111093, {
 -- === END: 111093 ===
 
 -- === ENTRY: 37134 ===
--- generated: 3289d3981fc0
+-- generated: 8dcb96eb02d3
 NS.RegisterNamedMob(37134, {
     name = "Ymirjar Huntress",
     subtitle = "Frost vrykul · Ymirjar",
@@ -5575,7 +5502,6 @@ NS.RegisterNamedMob(37134, {
         { "Status", "Killable" },
     },
     summary = [=[Ymirjar Huntresses are frost vrykul found in the Frostwing Halls of Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71253,
@@ -5611,7 +5537,7 @@ NS.RegisterNamedMob(37134, {
 -- === END: 37134 ===
 
 -- === ENTRY: 37098 ===
--- generated: a2ff6c4df86d
+-- generated: be0f4f719217
 NS.RegisterNamedMob(37098, {
     name = "Val'kyr Herald",
     subtitle = "Val'kyr · Scourge",
@@ -5626,7 +5552,6 @@ NS.RegisterNamedMob(37098, {
         { "Status", "Killable" },
     },
     summary = [=[Val'kyr Heralds are Val'kyr found circling the Spire of Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71906,
@@ -5652,7 +5577,7 @@ NS.RegisterNamedMob(37098, {
 -- === END: 37098 ===
 
 -- === ENTRY: 37038 ===
--- generated: 8756c7bf2750
+-- generated: d2963d3bb585
 NS.RegisterNamedMob(37038, {
     name = "Vengeful Fleshreaper",
     subtitle = "Geist · Scourge",
@@ -5669,7 +5594,6 @@ NS.RegisterNamedMob(37038, {
     summary = [=[
         Vengeful Fleshreapers are geists found in the Plagueworks of Icecrown Citadel. They patrol the area in a fairly large group and more may spawn if the hidden Geist Traps are tripped.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 71164,
@@ -5701,7 +5625,7 @@ NS.RegisterNamedMob(37038, {
 -- === END: 37038 ===
 
 -- === ENTRY: 38125 ===
--- generated: 80d445640d77
+-- generated: 8252126f8c09
 NS.RegisterNamedMob(38125, {
     name = "Ymirjar Deathbringer (Icecrown Citadel)",
     subtitle = "Frost vrykul · Ymirjar",
@@ -5716,7 +5640,6 @@ NS.RegisterNamedMob(38125, {
         { "Status", "Killable" },
     },
     summary = [=[Ymirjar Deathbringers are Ymirjar frost vrykul necromancers situated in the Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -5796,7 +5719,7 @@ NS.RegisterNamedMob(38154, {
 -- === END: 38154 ===
 
 -- === ENTRY: 37799 ===
--- generated: 3891f359af1a
+-- generated: 53ec4a5b5282
 NS.RegisterNamedMob(37799, {
     name = "Vile Spirit",
     subtitle = "Wraith",
@@ -5809,7 +5732,6 @@ NS.RegisterNamedMob(37799, {
         { "Location", "The Frozen Throne, Icecrown Citadel" },
     },
     summary = [=[Vile Spirits are wraiths who spawn during the Lich King encounter in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70503,
@@ -5823,7 +5745,7 @@ NS.RegisterNamedMob(37799, {
 -- === END: 37799 ===
 
 -- === ENTRY: 37863 ===
--- generated: 91ba6bc03f03
+-- generated: 4afdb78f4be7
 NS.RegisterNamedMob(37863, {
     name = "Suppresser",
     subtitle = "Geist",
@@ -5838,7 +5760,6 @@ NS.RegisterNamedMob(37863, {
     summary = [=[
         Suppressers appear during the fight to save Valithria Dreamwalker in the Icecrown Citadel. They'll prevent efficient healing to be performed on the green dragon the longer they remain active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70588,
@@ -5882,7 +5803,7 @@ NS.RegisterNamedMob(37127, {
 -- === END: 37127 ===
 
 -- === ENTRY: 37133 ===
--- generated: e100e832b40f
+-- generated: d03939065893
 NS.RegisterNamedMob(37133, {
     name = "Ymirjar Warlord",
     subtitle = "Frost vrykul · Ymirjar",
@@ -5897,7 +5818,6 @@ NS.RegisterNamedMob(37133, {
         { "Status", "Killable" },
     },
     summary = [=[Ymirjar Warlord can be found in Frostwing Halls of Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Whirlwind",
@@ -5946,7 +5866,7 @@ NS.RegisterNamedMob(37132, {
 -- === END: 37132 ===
 
 -- === ENTRY: 98590 ===
--- generated: f703004ced07
+-- generated: 64090117e689
 NS.RegisterNamedMob(98590, {
     name = "Wretched Horror",
     subtitle = "Plague eruptor · Scourge",
@@ -5961,7 +5881,6 @@ NS.RegisterNamedMob(98590, {
         { "Status", "Killable" },
     },
     summary = [=[Wretched Horrors are plague eruptors found in Icecrown Citadel during The Frozen Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198549,
@@ -6000,7 +5919,7 @@ NS.RegisterNamedMob(111095, {
 -- === END: 111095 ===
 
 -- === ENTRY: 37901 ===
--- generated: fe3137ff427a
+-- generated: a6425ad6a3b6
 NS.RegisterNamedMob(37901, {
     name = "Vampiric Fiend",
     subtitle = "Fleshbeast",
@@ -6013,7 +5932,6 @@ NS.RegisterNamedMob(37901, {
         { "Location", "Icecrown Citadel" },
     },
     summary = [=[Vampiric Fiends are summoned by Darkfallen Nobles in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Disease Cloud",
@@ -6032,7 +5950,7 @@ NS.RegisterNamedMob(37901, {
 -- === END: 37901 ===
 
 -- === ENTRY: 37697 ===
--- generated: 521dab19bb4d
+-- generated: 68096837f420
 NS.RegisterNamedMob(37697, {
     name = "Volatile Ooze",
     subtitle = "Ooze",
@@ -6046,7 +5964,6 @@ NS.RegisterNamedMob(37697, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Oozes are oozelings summoned by Professor Putricide in Icecrown Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70492,

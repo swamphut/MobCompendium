@@ -60,7 +60,7 @@ NS.RegisterNamedMob(228154, {
 -- === END: 228154 ===
 
 -- === ENTRY: 228580 ===
--- generated: 5a73d11ef869
+-- generated: 5a0274eb166b
 NS.RegisterNamedMob(228580, {
     name = "Plank-Master Bluebelly",
     subtitle = "Vulpera · Bilge Rats",
@@ -75,7 +75,6 @@ NS.RegisterNamedMob(228580, {
         { "Status", "Killable" },
     },
     summary = [=[Plank-Master Bluebelly is a vulpera located in Stormtide Dregs on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468128,
@@ -105,7 +104,7 @@ NS.RegisterNamedMob(228580, {
 -- === END: 228580 ===
 
 -- === ENTRY: 230137 ===
--- generated: 647765bf5175
+-- generated: 7ffd6f0225db
 NS.RegisterNamedMob(230137, {
     name = "Asbjorn the Bloodsoaked",
     subtitle = "Vrykul · Bloodwake",
@@ -120,7 +119,6 @@ NS.RegisterNamedMob(230137, {
         { "Status", "Killable" },
     },
     summary = [=[Asbjorn the Bloodsoaked is a vrykul located in Stormtide Dregs on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468498,
@@ -293,7 +291,7 @@ NS.RegisterNamedMob(230179, {
 -- === END: 230179 ===
 
 -- === ENTRY: 228422 ===
--- generated: 5f94f3a76f81
+-- generated: 9e84c4fe0e46
 NS.RegisterNamedMob(228422, {
     name = "Brinescale Reaver",
     subtitle = "Saurok · Bilge Rats, Brinescale",
@@ -308,7 +306,6 @@ NS.RegisterNamedMob(228422, {
         { "Status", "Killable" },
     },
     summary = [=[Brinescale Reavers are saurok located in the southern Siren Isle while Tides of Greed is active.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464753,
@@ -338,7 +335,7 @@ NS.RegisterNamedMob(228422, {
 -- === END: 228422 ===
 
 -- === ENTRY: 231383 ===
--- generated: 19d4a56b8979
+-- generated: 5ae30d4e1cde
 NS.RegisterNamedMob(231383, {
     name = "Abyssal Dreadshell",
     subtitle = "Makrura",
@@ -352,7 +349,6 @@ NS.RegisterNamedMob(231383, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Dreadshells are makrura located on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465735,
@@ -366,7 +362,7 @@ NS.RegisterNamedMob(231383, {
 -- === END: 231383 ===
 
 -- === ENTRY: 237193 ===
--- generated: 0c2a36870997
+-- generated: 10a591276690
 NS.RegisterNamedMob(237193, {
     name = "Alluring Songcaller",
     subtitle = "Siren",
@@ -380,7 +376,6 @@ NS.RegisterNamedMob(237193, {
         { "Status", "Killable" },
     },
     summary = [=[Alluring Songcallers are sirens located in the waters around the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465723,
@@ -396,7 +391,7 @@ NS.RegisterNamedMob(237193, {
 -- === END: 237193 ===
 
 -- === ENTRY: 230263 ===
--- generated: 761eed6ce405
+-- generated: bf8ab0907d0b
 NS.RegisterNamedMob(230263, {
     name = "Brined Monstrosity",
     subtitle = "Algan",
@@ -410,7 +405,6 @@ NS.RegisterNamedMob(230263, {
         { "Status", "Killable" },
     },
     summary = [=[Brined Monstrosity is an algan located in Deadfin Mire on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470276,
@@ -438,7 +432,7 @@ NS.RegisterNamedMob(230263, {
 -- === END: 230263 ===
 
 -- === ENTRY: 229973 ===
--- generated: eee8d0d198a9
+-- generated: fea407554f4e
 NS.RegisterNamedMob(229973, {
     name = "Bloodbrine Horror",
     subtitle = "Unbound water elemental",
@@ -452,7 +446,6 @@ NS.RegisterNamedMob(229973, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodbrine Horrors are unbound water elementals located throughout southern and eastern Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465190,
@@ -475,7 +468,7 @@ NS.RegisterNamedMob(229973, {
 -- === END: 229973 ===
 
 -- === ENTRY: 231356 ===
--- generated: f3187fc335d0
+-- generated: 61f8263307a9
 NS.RegisterNamedMob(231356, {
     name = "Brinebough",
     subtitle = "Coral ancient",
@@ -489,7 +482,6 @@ NS.RegisterNamedMob(231356, {
         { "Status", "Killable" },
     },
     summary = [=[Brinebough is a rare coral ancient located at the Stormtide Dregs on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471732,
@@ -531,7 +523,7 @@ NS.RegisterNamedMob(231356, {
 -- === END: 231356 ===
 
 -- === ENTRY: 229190 ===
--- generated: 7e7035141e62
+-- generated: a8424d0b8558
 NS.RegisterNamedMob(229190, {
     name = "Bert and Benny",
     subtitle = "Ettin · Bilge Rats",
@@ -548,7 +540,6 @@ NS.RegisterNamedMob(229190, {
     summary = [=[
         Bert and Benny are a two-headed ettin located in the eastern part of the Ghoststone Diggings on the Siren Isle while Tides of Greed is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464757,
@@ -569,7 +560,7 @@ NS.RegisterNamedMob(229190, {
 -- === END: 229190 ===
 
 -- === ENTRY: 229171 ===
--- generated: f52be1edd1da
+-- generated: cd28b64805c1
 NS.RegisterNamedMob(229171, {
     name = "Bicephalic Bill",
     subtitle = "Ettin · Bilge Rats",
@@ -584,7 +575,6 @@ NS.RegisterNamedMob(229171, {
         { "Status", "Killable" },
     },
     summary = [=[Bicephalic Bill is an ettin located on the Siren Isle while Tides of Greed is active.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464757,
@@ -605,7 +595,7 @@ NS.RegisterNamedMob(229171, {
 -- === END: 229171 ===
 
 -- === ENTRY: 227719 ===
--- generated: 8716af2ecbb9
+-- generated: e285cb472d18
 NS.RegisterNamedMob(227719, {
     name = "Arathor Scout",
     subtitle = "Arathi · Hallowfall Arathi",
@@ -622,7 +612,6 @@ NS.RegisterNamedMob(227719, {
     summary = [=[
         Arathor Scouts are Arathi located in Deadfin Mire on the Siren Isle while Tides of Greed is active. They have been charmed by the island's sirens and now fight for them. Regald Hornfyre asks adventurers to free them from the sirens' charm with a Sonic Scrambler prepared for them by their goblin allies. After being freed, they become friendly to the adventurer and cheer before running away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398634,
@@ -640,7 +629,7 @@ NS.RegisterNamedMob(227719, {
 -- === END: 227719 ===
 
 -- === ENTRY: 227743 ===
--- generated: 68c5a1194942
+-- generated: eb9b61f8a1b8
 NS.RegisterNamedMob(227743, {
     name = "Alluring Songtwister",
     subtitle = "Siren",
@@ -656,7 +645,6 @@ NS.RegisterNamedMob(227743, {
     summary = [=[
         Alluring Songtwisters are sirens located in Deadfin Mire on the Siren Isle while Tides of Greed is active. They have managed to charm and take control of Arathor Scouts and Greaseguard Acquisitioners in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465723,
@@ -672,7 +660,7 @@ NS.RegisterNamedMob(227743, {
 -- === END: 227743 ===
 
 -- === ENTRY: 229790 ===
--- generated: 1e5b784584f7
+-- generated: 003a71d3eede
 NS.RegisterNamedMob(229790, {
     name = "Blacksteel Loader",
     subtitle = "Vulpera · Bilge Rats",
@@ -687,7 +675,6 @@ NS.RegisterNamedMob(229790, {
         { "Status", "Killable" },
     },
     summary = [=[Blacksteel Loaders are vulpera located in the southern Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464570,
@@ -735,7 +722,7 @@ NS.RegisterNamedMob(234729, {
 -- === END: 234729 ===
 
 -- === ENTRY: 228156 ===
--- generated: 7b089b5ad9df
+-- generated: a380a226920c
 NS.RegisterNamedMob(228156, {
     name = "Driftwave Sealion",
     subtitle = "Lion seal",
@@ -749,7 +736,6 @@ NS.RegisterNamedMob(228156, {
         { "Status", "Killable" },
     },
     summary = [=[Driftwave Sealions are lion seals located on eastern and southern coast of the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465752,
@@ -763,7 +749,7 @@ NS.RegisterNamedMob(228156, {
 -- === END: 228156 ===
 
 -- === ENTRY: 228201 ===
--- generated: 535e612e0dd2
+-- generated: c859b01f5cd3
 NS.RegisterNamedMob(228201, {
     name = "Gravesludge",
     subtitle = "Slime giant",
@@ -779,7 +765,6 @@ NS.RegisterNamedMob(228201, {
     summary = [=[
         Gravesludge is a slime giant located in the Drain on the Siren Isle, made accessible through Major Excavations donations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468734,
@@ -824,7 +809,7 @@ NS.RegisterNamedMob(228201, {
 -- === END: 228201 ===
 
 -- === ENTRY: 228155 ===
--- generated: 48ce69695941
+-- generated: 1398aa4d0f7b
 NS.RegisterNamedMob(228155, {
     name = "Grimgull",
     subtitle = "Seagull",
@@ -838,7 +823,6 @@ NS.RegisterNamedMob(228155, {
         { "Status", "Killable" },
     },
     summary = [=[Grimgull is a seagull flying north of Jetsam Drift on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466893,
@@ -880,7 +864,7 @@ NS.RegisterNamedMob(228155, {
 -- === END: 228155 ===
 
 -- === ENTRY: 228583 ===
--- generated: 5a84f7f0e458
+-- generated: a1ec5e736f55
 NS.RegisterNamedMob(228583, {
     name = "Chef Chum Platter",
     subtitle = "Ogre · Bilge Rats",
@@ -895,7 +879,6 @@ NS.RegisterNamedMob(228583, {
         { "Status", "Killable" },
     },
     summary = [=[Chef Chum Platter is an ogre located in Stormtide Dregs on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 467862,
@@ -928,7 +911,7 @@ NS.RegisterNamedMob(228583, {
 -- === END: 228583 ===
 
 -- === ENTRY: 228601 ===
--- generated: 7c201da478a3
+-- generated: b9d14b223c8f
 NS.RegisterNamedMob(228601, {
     name = "Ghostmaker",
     subtitle = "Boar",
@@ -942,7 +925,6 @@ NS.RegisterNamedMob(228601, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostmaker is a boar located at Tempest's Crest on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 467434,
@@ -972,7 +954,7 @@ NS.RegisterNamedMob(228601, {
 -- === END: 228601 ===
 
 -- === ENTRY: 228159 ===
--- generated: 8ac6d0bb2835
+-- generated: 94d77028a253
 NS.RegisterNamedMob(228159, {
     name = "Gunnlod the Sea-Drinker",
     subtitle = "Skeleton",
@@ -986,7 +968,6 @@ NS.RegisterNamedMob(228159, {
         { "Status", "Killable" },
     },
     summary = [=[Gunnlod the Sea-Drinker is a vrykul skeleton located in the Forgotten Vault on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468159,
@@ -1036,7 +1017,7 @@ NS.RegisterNamedMob(228159, {
 -- === END: 228159 ===
 
 -- === ENTRY: 231986 ===
--- generated: d8222e94e65f
+-- generated: f7239ee8e499
 NS.RegisterNamedMob(231986, {
     name = "Deepwater Matriarch",
     subtitle = "Chitterspine",
@@ -1052,7 +1033,6 @@ NS.RegisterNamedMob(231986, {
     summary = [=[
         Deepwater Matriarchs are chitterspines located in Ghoststone Diggings on the Siren Isle during storms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302295,
@@ -1078,7 +1058,7 @@ NS.RegisterNamedMob(231986, {
 -- === END: 231986 ===
 
 -- === ENTRY: 229168 ===
--- generated: d9752740e86f
+-- generated: ad2a64582372
 NS.RegisterNamedMob(229168, {
     name = "Twin-Dome Doug",
     subtitle = "Ettin · Bilge Rats",
@@ -1096,7 +1076,6 @@ NS.RegisterNamedMob(229168, {
         Twin-Dome Doug is an ettin located in Stormtide Dregs on the Siren Isle.
         <!--
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "NAME",
@@ -1166,7 +1145,7 @@ NS.RegisterNamedMob(234711, {
 -- === END: 234711 ===
 
 -- === ENTRY: 227655 ===
--- generated: 6d3b250b00f3
+-- generated: 33fc3c749559
 NS.RegisterNamedMob(227655, {
     name = "Darktide Conqueror",
     subtitle = "Naga · Darktide",
@@ -1181,7 +1160,6 @@ NS.RegisterNamedMob(227655, {
         { "Status", "Killable" },
     },
     summary = [=[Darktide Conquerors are naga located throughout the Siren Isle while Serpent's Wrath is active.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468405,
@@ -1204,7 +1182,7 @@ NS.RegisterNamedMob(227655, {
 -- === END: 227655 ===
 
 -- === ENTRY: 227656 ===
--- generated: ca18c8ad12bc
+-- generated: e7f9e31ffbb6
 NS.RegisterNamedMob(227656, {
     name = "Darktide Oracle",
     subtitle = "Naga · Darktide",
@@ -1219,7 +1197,6 @@ NS.RegisterNamedMob(227656, {
         { "Status", "Killable" },
     },
     summary = [=[Darktide Oracles are naga located throughout the Siren Isle while Serpent's Wrath is active.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464966,
@@ -1250,7 +1227,7 @@ NS.RegisterNamedMob(227656, {
 -- === END: 227656 ===
 
 -- === ENTRY: 227653 ===
--- generated: e06a3f30ce7b
+-- generated: 2a884ba7fe5f
 NS.RegisterNamedMob(227653, {
     name = "Darktide Punisher",
     subtitle = "Naga brute · Darktide",
@@ -1267,7 +1244,6 @@ NS.RegisterNamedMob(227653, {
     summary = [=[
         Darktide Punishers are naga brutes located throughout the Siren Isle while Serpent's Wrath is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465033,
@@ -1294,7 +1270,7 @@ NS.RegisterNamedMob(227653, {
 -- === END: 227653 ===
 
 -- === ENTRY: 229851 ===
--- generated: 6c32553e0a7a
+-- generated: 9dcf67b60806
 NS.RegisterNamedMob(229851, {
     name = "Darktide Aggressor",
     subtitle = "Naga · Darktide",
@@ -1309,7 +1285,6 @@ NS.RegisterNamedMob(229851, {
         { "Status", "Killable" },
     },
     summary = [=[Darktide Aggressors are naga located throughout the Siren Isle while Serpent's Wrath is active.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464928,
@@ -1329,7 +1304,7 @@ NS.RegisterNamedMob(229851, {
 -- === END: 229851 ===
 
 -- === ENTRY: 232825 ===
--- generated: 8d8656757256
+-- generated: f47670d8ac9f
 NS.RegisterNamedMob(232825, {
     name = "First Mate Dat-Dat",
     subtitle = "Hozen · Bilge Rats",
@@ -1344,7 +1319,6 @@ NS.RegisterNamedMob(232825, {
         { "Status", "Killable" },
     },
     summary = [=[First Mate Dat-Dat is a hozen located on the Siren Isle while Tides of Greed is active.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grog Bomb",
@@ -1370,7 +1344,7 @@ NS.RegisterNamedMob(232825, {
 -- === END: 232825 ===
 
 -- === ENTRY: 232080 ===
--- generated: f60da93a3ead
+-- generated: d3b5aab64c2b
 NS.RegisterNamedMob(232080, {
     name = "Deepwater Eggtender",
     subtitle = "Deepsea crab",
@@ -1384,7 +1358,6 @@ NS.RegisterNamedMob(232080, {
         { "Status", "Killable" },
     },
     summary = [=[Deepwater Eggtenders are deepsea crabs located in Stormtide Dregs on the Siren Isle during storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196111,
@@ -1558,7 +1531,7 @@ NS.RegisterNamedMob(234851, {
 -- === END: 234851 ===
 
 -- === ENTRY: 229982 ===
--- generated: b0a4805f4e34
+-- generated: 474cb13cf91a
 NS.RegisterNamedMob(229982, {
     name = "Nerathor",
     subtitle = "Dragon",
@@ -1574,7 +1547,6 @@ NS.RegisterNamedMob(229982, {
     summary = [=[
         Nerathor is an undead dragon located in the Drowned Lair on the Siren Isle, made accessible through Major Excavations donations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 469060,
@@ -1626,7 +1598,7 @@ NS.RegisterNamedMob(229982, {
 -- === END: 229982 ===
 
 -- === ENTRY: 227545 ===
--- generated: 553a0a003f78
+-- generated: f54cbd2ee9d2
 NS.RegisterNamedMob(227545, {
     name = "Ikir the Flotsurge",
     subtitle = "Sea giant",
@@ -1640,7 +1612,6 @@ NS.RegisterNamedMob(227545, {
         { "Status", "Killable" },
     },
     summary = [=[Ikir the Flotsurge is a sea giant located in Deadfin Mire on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466716,
@@ -1684,7 +1655,7 @@ NS.RegisterNamedMob(227545, {
 -- === END: 227545 ===
 
 -- === ENTRY: 229829 ===
--- generated: 654992e4226a
+-- generated: 6d3588972dd9
 NS.RegisterNamedMob(229829, {
     name = "Ookin Scoundrel",
     subtitle = "Hozen · Bilge Rats, Ookin tribe",
@@ -1700,7 +1671,6 @@ NS.RegisterNamedMob(229829, {
         { "Status", "Killable" },
     },
     summary = [=[Ookin Scoundrels are hozen located in the southern Siren Isle while Tides of Greed is active.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464581,
@@ -1729,7 +1699,7 @@ NS.RegisterNamedMob(229829, {
 -- === END: 229829 ===
 
 -- === ENTRY: 227717 ===
--- generated: 3548e82db54a
+-- generated: 85dd1c226e72
 NS.RegisterNamedMob(227717, {
     name = "Macabea The Sea Banshee",
     subtitle = "Siren",
@@ -1743,7 +1713,6 @@ NS.RegisterNamedMob(227717, {
         { "Status", "Killable" },
     },
     summary = [=[Macabea The Sea Banshee is a siren located in Deadfin Mire on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458763,
@@ -1795,7 +1764,7 @@ NS.RegisterNamedMob(227485, {
 -- === END: 227485 ===
 
 -- === ENTRY: 233137 ===
--- generated: 98d5a013b4e8
+-- generated: 9a31edbd5887
 NS.RegisterNamedMob(233137, {
     name = "Inhyldir the Cursed",
     subtitle = "Val'kyr",
@@ -1810,7 +1779,6 @@ NS.RegisterNamedMob(233137, {
         { "Status", "Killable" },
     },
     summary = [=[Inhyldir the Cursed is a Val'kyr located in the Spirit Scarred Cave on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470243,
@@ -1866,7 +1834,7 @@ NS.RegisterNamedMob(234853, {
 -- === END: 234853 ===
 
 -- === ENTRY: 227660 ===
--- generated: 407352a0732f
+-- generated: cbfa03916c51
 NS.RegisterNamedMob(227660, {
     name = "Sandsifting Hardshell",
     subtitle = "Hermit crab",
@@ -1880,7 +1848,6 @@ NS.RegisterNamedMob(227660, {
         { "Status", "Killable" },
     },
     summary = [=[Sandsifting Hardshells are hermit crabs located throughout the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465758,
@@ -1941,7 +1908,7 @@ NS.RegisterNamedMob(235339, {
 -- === END: 235339 ===
 
 -- === ENTRY: 231368 ===
--- generated: d7ce3ee998f1
+-- generated: b52299f548bc
 NS.RegisterNamedMob(231368, {
     name = "Ksvir the Forgotten",
     subtitle = "Iron vrykul · Sturmvyn clan",
@@ -1960,7 +1927,6 @@ NS.RegisterNamedMob(231368, {
 
         By the time of the Great Sundering, Ksvir the Thundered was known as second only to the might of Cyrce and wielded the blessing of Storms, a rumored gift bestowed by Thorim himself. When the naga attacked the isle and the vrykul were forced to retreat to the vault, Valwen turned to Ksvir help heal Thrayir, Eyes of the Siren. Anguished yet bound by oath as Cyrce command to lead her retreat, Ksvir lent Valwen his gift. To stabilize Thrayir's wounds, they forged five runekeys to harness the tempest that roiled above. Ksvir would keep one runekey, while the rest were scattered.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471449,
@@ -2016,7 +1982,7 @@ NS.RegisterNamedMob(231368, {
 -- === END: 231368 ===
 
 -- === ENTRY: 227654 ===
--- generated: 7af6a4df060b
+-- generated: 2476312f2239
 NS.RegisterNamedMob(227654, {
     name = "Nereu of the Silent Wave",
     subtitle = "Naga elite",
@@ -2032,7 +1998,6 @@ NS.RegisterNamedMob(227654, {
     summary = [=[
         Nereu of the Silent Wave is a naga elite located at the Stormtide Dregs on the Siren Isle while Serpent's Wrath is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470351,
@@ -2139,7 +2104,7 @@ NS.RegisterNamedMob(229837, {
 -- === END: 229837 ===
 
 -- === ENTRY: 232368 ===
--- generated: 61b331092d44
+-- generated: 0b6df515455a
 NS.RegisterNamedMob(232368, {
     name = "Tide-Champion Korval",
     subtitle = "Kvaldir",
@@ -2153,7 +2118,6 @@ NS.RegisterNamedMob(232368, {
         { "Status", "Killable" },
     },
     summary = [=[Tide-Champion Korval is a kvaldir located in the Forgotten Vault on the Siren Isle during storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466044,
@@ -2221,7 +2185,7 @@ NS.RegisterNamedMob(231366, {
 -- === END: 231366 ===
 
 -- === ENTRY: 229992 ===
--- generated: fa9bb3a9c77e
+-- generated: 16a5cfa671c7
 NS.RegisterNamedMob(229992, {
     name = "Stalagnarok",
     subtitle = "Azerite elemental",
@@ -2237,7 +2201,6 @@ NS.RegisterNamedMob(229992, {
     summary = [=[
         Stalagnarok is an Azerite elemental located in the Shuddering Hollow on the Siren Isle, made accessible through Major Excavations donations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468969,
@@ -2277,7 +2240,7 @@ NS.RegisterNamedMob(229992, {
 -- === END: 229992 ===
 
 -- === ENTRY: 227550 ===
--- generated: 45c8b727c3b1
+-- generated: 48b2b05fa329
 NS.RegisterNamedMob(227550, {
     name = "Shardsong",
     subtitle = "Crystal elemental",
@@ -2291,7 +2254,6 @@ NS.RegisterNamedMob(227550, {
         { "Status", "Killable" },
     },
     summary = [=[Shardsong is a crystal elemental located in the Forgotten Vault on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470040,
@@ -2323,7 +2285,7 @@ NS.RegisterNamedMob(227550, {
 -- === END: 227550 ===
 
 -- === ENTRY: 231090 ===
--- generated: cf200b8ce241
+-- generated: 36ca7a734a61
 NS.RegisterNamedMob(231090, {
     name = "Snacker",
     subtitle = "Shark",
@@ -2337,7 +2299,6 @@ NS.RegisterNamedMob(231090, {
         { "Status", "Killable" },
     },
     summary = [=[Snacker is a shark located north of Flotsam Shoal on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465796,
@@ -2374,7 +2335,7 @@ NS.RegisterNamedMob(231090, {
 -- === END: 231090 ===
 
 -- === ENTRY: 229853 ===
--- generated: fe1a40feae81
+-- generated: 47bbea51fe73
 NS.RegisterNamedMob(229853, {
     name = "Siris the Sea Scorpion",
     subtitle = "Naga centaur",
@@ -2388,7 +2349,6 @@ NS.RegisterNamedMob(229853, {
         { "Status", "Killable" },
     },
     summary = [=[Siris the Sea Scorpion is a naga centaur located in Stormtide Dregs on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Repulse",
@@ -2415,7 +2375,7 @@ NS.RegisterNamedMob(229853, {
 -- === END: 229853 ===
 
 -- === ENTRY: 227569 ===
--- generated: 13af814a4d5f
+-- generated: fefcc7ff50e2
 NS.RegisterNamedMob(227569, {
     name = "Storm-Touched Clawfiend",
     subtitle = "Chitterspine",
@@ -2429,7 +2389,6 @@ NS.RegisterNamedMob(227569, {
         { "Status", "Killable" },
     },
     summary = [=[The Storm-Touched Clawfiend is a chitterspine located throughout the Siren Isle during storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471424,
@@ -2486,7 +2445,7 @@ NS.RegisterNamedMob(229830, {
 -- === END: 229830 ===
 
 -- === ENTRY: 229527 ===
--- generated: 606c8d470a61
+-- generated: bc455e38e8e5
 NS.RegisterNamedMob(229527, {
     name = "Sirentusk",
     subtitle = "Boar",
@@ -2500,7 +2459,6 @@ NS.RegisterNamedMob(229527, {
         { "Status", "Killable" },
     },
     summary = [=[Sirentusks are boars found throughout the Siren Isle. They are followed by Sirentusk Piglets.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465832,
@@ -2534,7 +2492,7 @@ NS.RegisterNamedMob(234959, {
 -- === END: 234959 ===
 
 -- === ENTRY: 229625 ===
--- generated: 090ffd4ff0c3
+-- generated: 846500fe2e75
 NS.RegisterNamedMob(229625, {
     name = "Skittersong Krolusk",
     subtitle = "Krolusk",
@@ -2548,7 +2506,6 @@ NS.RegisterNamedMob(229625, {
         { "Status", "Killable" },
     },
     summary = [=[Skittersong Krolusks are krolusks located throughout the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465749,
@@ -2564,7 +2521,7 @@ NS.RegisterNamedMob(229625, {
 -- === END: 229625 ===
 
 -- === ENTRY: 229534 ===
--- generated: 8337d8e7d010
+-- generated: 9fb07b5530a8
 NS.RegisterNamedMob(229534, {
     name = "Stormfeather Falcon",
     subtitle = "Falcon",
@@ -2578,7 +2535,6 @@ NS.RegisterNamedMob(229534, {
         { "Status", "Killable" },
     },
     summary = [=[Stormfeather Falcons are falcons located throughout the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465829,
@@ -2594,7 +2550,7 @@ NS.RegisterNamedMob(229534, {
 -- === END: 229534 ===
 
 -- === ENTRY: 231417 ===
--- generated: a116c382c170
+-- generated: b4c66c90cf58
 NS.RegisterNamedMob(231417, {
     name = "Slashback Reefshark",
     subtitle = "Shark",
@@ -2608,7 +2564,6 @@ NS.RegisterNamedMob(231417, {
         { "Status", "Killable" },
     },
     summary = [=[Slashback Reefsharks are sharks swimming along the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465796,
@@ -2678,7 +2633,7 @@ NS.RegisterNamedMob(236042, {
 -- === END: 236042 ===
 
 -- === ENTRY: 229877 ===
--- generated: 5fcb0d04f4b1
+-- generated: d39f19a5c23f
 NS.RegisterNamedMob(229877, {
     name = "Warlord Thresh",
     subtitle = "Naga · Darktide",
@@ -2695,7 +2650,6 @@ NS.RegisterNamedMob(229877, {
     summary = [=[
         Warlord Thresh is a naga located at the Stormtide Dregs on the Siren Isle while Serpent's Wrath is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470296,
@@ -2721,7 +2675,7 @@ NS.RegisterNamedMob(229877, {
 -- === END: 229877 ===
 
 -- === ENTRY: 229870 ===
--- generated: 7d9511196911
+-- generated: 67965098bec1
 NS.RegisterNamedMob(229870, {
     name = "Extractor Silisai",
     subtitle = "Merciless one · Darktide",
@@ -2738,7 +2692,6 @@ NS.RegisterNamedMob(229870, {
     summary = [=[
         Extractor Silisai is a merciless one located at the Stormtide Dregs on the Siren Isle while Serpent's Wrath is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470433,
@@ -2793,7 +2746,7 @@ NS.RegisterNamedMob(229794, {
 -- === END: 229794 ===
 
 -- === ENTRY: 228547 ===
--- generated: a85495452afa
+-- generated: e25e2ff3bc3b
 NS.RegisterNamedMob(228547, {
     name = "Slaughtershell",
     subtitle = "Crab",
@@ -2807,7 +2760,6 @@ NS.RegisterNamedMob(228547, {
         { "Status", "Killable" },
     },
     summary = [=[Slaughtershell is a rare hermit crab located on the Siren Isle during storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 467021,
@@ -2842,7 +2794,7 @@ NS.RegisterNamedMob(228547, {
 -- === END: 228547 ===
 
 -- === ENTRY: 227625 ===
--- generated: 05e9938cd386
+-- generated: 1551149a1851
 NS.RegisterNamedMob(227625, {
     name = "Seafury Spiker",
     subtitle = "Deepsea crab",
@@ -2856,7 +2808,6 @@ NS.RegisterNamedMob(227625, {
         { "Status", "Killable" },
     },
     summary = [=[Seafury Spikers are deepsea crabs located throughout the Siren Isle during storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470976,
@@ -2904,7 +2855,7 @@ NS.RegisterNamedMob(228582, {
 -- === END: 228582 ===
 
 -- === ENTRY: 231353 ===
--- generated: a8f1f343d351
+-- generated: 002ad0e2326b
 NS.RegisterNamedMob(231353, {
     name = "Tempest Talon",
     subtitle = "Wyvern",
@@ -2918,7 +2869,6 @@ NS.RegisterNamedMob(231353, {
         { "Status", "Killable" },
     },
     summary = [=[Tempest Talon is a ghostly wyvern located on the Siren Isle while in the Seafury Tempest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471622,
@@ -2972,7 +2922,7 @@ NS.RegisterNamedMob(231353, {
 -- === END: 231353 ===
 
 -- === ENTRY: 227664 ===
--- generated: 79e951862f39
+-- generated: 8ed7991815ee
 NS.RegisterNamedMob(227664, {
     name = "Tidal Sandskitter",
     subtitle = "Crab",
@@ -2986,7 +2936,6 @@ NS.RegisterNamedMob(227664, {
         { "Status", "Killable" },
     },
     summary = [=[Tidal Sandskitters are crabs located throughout the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465771,
@@ -3025,7 +2974,7 @@ NS.RegisterNamedMob(230398, {
 -- === END: 230398 ===
 
 -- === ENTRY: 228151 ===
--- generated: 794c9e4768e4
+-- generated: a874866464f2
 NS.RegisterNamedMob(228151, {
     name = "Wreckwater",
     subtitle = "Bound water elemental",
@@ -3039,7 +2988,6 @@ NS.RegisterNamedMob(228151, {
         { "Status", "Killable" },
     },
     summary = [=[Wreckwater is a bound water elemental located in Deadfin Mire on the Siren Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471862,
@@ -3083,7 +3031,7 @@ NS.RegisterNamedMob(228151, {
 -- === END: 228151 ===
 
 -- === ENTRY: 227677 ===
--- generated: e70f22d87cf2
+-- generated: a1e0ec3df633
 NS.RegisterNamedMob(227677, {
     name = "Vulpera Toe-Slasher",
     subtitle = "Vulpera · Bilge Rats",
@@ -3098,7 +3046,6 @@ NS.RegisterNamedMob(227677, {
         { "Status", "Killable" },
     },
     summary = [=[Vulpera Toe-Slashers are vulpera located on the Siren Isle while Tides of Greed is active.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464570,
@@ -3121,7 +3068,7 @@ NS.RegisterNamedMob(227677, {
 -- === END: 227677 ===
 
 -- === ENTRY: 229169 ===
--- generated: 6be37b9c0929
+-- generated: 2b75a51fefff
 NS.RegisterNamedMob(229169, {
     name = "Timmy Two-Tongue",
     subtitle = "Ettin · Bilge Rats",
@@ -3138,7 +3085,6 @@ NS.RegisterNamedMob(229169, {
     summary = [=[
         Timmy Two-Tongue is an ettin located in Stormtide Dregs on the Siren Isle while Tides of Greed is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464757,
@@ -3189,7 +3135,7 @@ NS.RegisterNamedMob(229838, {
 -- === END: 229838 ===
 
 -- === ENTRY: 231357 ===
--- generated: 450bc2109085
+-- generated: e55c6f575d11
 NS.RegisterNamedMob(231357, {
     name = "Zek'ul the Shipbreaker",
     subtitle = "Kraken",
@@ -3204,7 +3150,6 @@ NS.RegisterNamedMob(231357, {
         { "Status", "Killable" },
     },
     summary = [=[Zek'ul the Shipbreaker is a kraken located on the Siren Isle during storms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472165,

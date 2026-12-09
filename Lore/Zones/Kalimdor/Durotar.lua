@@ -23,7 +23,7 @@ NS.RegisterNamedMob(37960, {
 -- === END: 37960 ===
 
 -- === ENTRY: 3125 ===
--- generated: 3007ff8c2975
+-- generated: dc58bdcdc645
 NS.RegisterNamedMob(3125, {
     name = "Clattering Scorpid",
     subtitle = "Scorpid",
@@ -40,7 +40,6 @@ NS.RegisterNamedMob(3125, {
     summary = [=[
         Clattering Scorpids are scorpids found throughout lower Durotar. They are poisonous and dangerous to fledglings who don't know how to defend themselves. The turquoise color underneath their carapace makes them a desirable creature to tame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79687,
@@ -87,7 +86,7 @@ NS.RegisterNamedMob(38987, {
 -- === END: 38987 ===
 
 -- === ENTRY: 3196 ===
--- generated: 92d58107525b
+-- generated: 8b49f4eff48a
 NS.RegisterNamedMob(3196, {
     name = "Burning Blade Neophyte",
     subtitle = "Orc · Burning Blade clan",
@@ -104,7 +103,6 @@ NS.RegisterNamedMob(3196, {
     summary = [=[
         Burning Blade Neophytes are orcs that can be found in Dustwind Cave in Durotar. They are members of the Burning Blade who are trained by the Burning Blade Cultists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80174,
@@ -179,7 +177,7 @@ NS.RegisterNamedMob(38142, {
 -- === END: 38142 ===
 
 -- === ENTRY: 37956 ===
--- generated: 6ad33fdee1e9
+-- generated: 2d65cbc79c3e
 NS.RegisterNamedMob(37956, {
     name = "Bloodtalon Raptor",
     subtitle = "Raptor · Darkspear tribe",
@@ -199,7 +197,6 @@ NS.RegisterNamedMob(37956, {
 
         During the Fourth War, some of them were killed by Mindless Trolls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -213,7 +210,7 @@ NS.RegisterNamedMob(37956, {
 -- === END: 37956 ===
 
 -- === ENTRY: 3122 ===
--- generated: 6a2b35e7c796
+-- generated: 3592ac6d3abe
 NS.RegisterNamedMob(3122, {
     name = "Bloodtalon Taillasher",
     subtitle = "Raptor",
@@ -227,7 +224,6 @@ NS.RegisterNamedMob(3122, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodtalon Taillashers are raptors found in Durotar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -241,7 +237,7 @@ NS.RegisterNamedMob(3122, {
 -- === END: 3122 ===
 
 -- === ENTRY: 3198 ===
--- generated: b0c91efbb4a3
+-- generated: 1cf84f586db0
 NS.RegisterNamedMob(3198, {
     name = "Burning Blade Apprentice",
     subtitle = "Orc · Burning Blade clan",
@@ -262,7 +258,6 @@ NS.RegisterNamedMob(3198, {
 
         Before the Cataclysm, they also used to be located in Thunder Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80174,
@@ -292,7 +287,7 @@ NS.RegisterNamedMob(3198, {
 -- === END: 3198 ===
 
 -- === ENTRY: 3197 ===
--- generated: 9c81f25046d3
+-- generated: 3500752652f3
 NS.RegisterNamedMob(3197, {
     name = "Burning Blade Fanatic",
     subtitle = "Orc · Burning Blade clan",
@@ -313,7 +308,6 @@ NS.RegisterNamedMob(3197, {
 
         Before the Cataclysm, they also used to be located in Thunder Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5262,
@@ -340,7 +334,7 @@ NS.RegisterNamedMob(3197, {
 -- === END: 3197 ===
 
 -- === ENTRY: 3195 ===
--- generated: e96314c8cf3d
+-- generated: 2d91308c4665
 NS.RegisterNamedMob(3195, {
     name = "Burning Blade Thug",
     subtitle = "Orc · Burning Blade clan",
@@ -357,7 +351,6 @@ NS.RegisterNamedMob(3195, {
     summary = [=[
         Burning Blade Thugs are Burning Blade orcs that can be found guarding the entrance to the Dustwind Cave in Durotar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80174,
@@ -392,7 +385,7 @@ NS.RegisterNamedMob(3195, {
 -- === END: 3195 ===
 
 -- === ENTRY: 3199 ===
--- generated: 085fae65acd9
+-- generated: 36487a3c1499
 NS.RegisterNamedMob(3199, {
     name = "Burning Blade Cultist",
     subtitle = "Orc · Burning Blade clan",
@@ -409,7 +402,6 @@ NS.RegisterNamedMob(3199, {
     summary = [=[
         Burning Blade Cultists are orcs that can be found in Dustwind Cave in Durotar. They are members of the Burning Blade who train the Burning Blade Neophytes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80174,
@@ -442,7 +434,7 @@ NS.RegisterNamedMob(3199, {
 -- === END: 3199 ===
 
 -- === ENTRY: 3126 ===
--- generated: e27ba78ba214
+-- generated: 0ca3830f5c3a
 NS.RegisterNamedMob(3126, {
     name = "Armored Scorpid",
     subtitle = "Scorpid",
@@ -456,7 +448,6 @@ NS.RegisterNamedMob(3126, {
         { "Status", "Killable" },
     },
     summary = [=[Armored Scorpids are yellow scorpids found in central Durotar. They can be tamed by hunters.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79840,
@@ -500,7 +491,7 @@ NS.RegisterNamedMob(3123, {
 -- === END: 3123 ===
 
 -- === ENTRY: 3183 ===
--- generated: 46169c617c4a
+-- generated: b64126223fa6
 NS.RegisterNamedMob(3183, {
     name = "Yarrog Baneshadow",
     subtitle = "Orc · Burning Blade",
@@ -517,7 +508,6 @@ NS.RegisterNamedMob(3183, {
     summary = [=[
         Yarrog Baneshadow is an orc found in the Burning Blade Coven in the Valley of Trials. Yarrog is a member of the Burning Blade. He is responsible for summoning the Felstalkers and Vile Familiars and commands his spawns from the Coven. Yarrog wears a medallion that grants him much of his power.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -657,7 +647,7 @@ NS.RegisterNamedMob(3117, {
 -- === END: 3117 ===
 
 -- === ENTRY: 3115 ===
--- generated: ab9db285a082
+-- generated: 56ae4c49a44f
 NS.RegisterNamedMob(3115, {
     name = "Dustwind Harpy",
     subtitle = "Harpy · Dustwind",
@@ -672,7 +662,6 @@ NS.RegisterNamedMob(3115, {
         { "Status", "Killable" },
     },
     summary = [=[Dustwind Harpies are harpies located in Razorwind Canyon in Durotar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80215,
@@ -699,7 +688,7 @@ NS.RegisterNamedMob(3115, {
 -- === END: 3115 ===
 
 -- === ENTRY: 5823 ===
--- generated: 62252ae1457a
+-- generated: e6a77d12bfd6
 NS.RegisterNamedMob(5823, {
     name = "Death Flayer",
     subtitle = "Scorpid",
@@ -715,7 +704,6 @@ NS.RegisterNamedMob(5823, {
     summary = [=[
         Death Flayer is a rare scorpid found roaming south of the Southfury Watershed, around the rocks near the Southfury River in Durotar. He is on a 1.5 to 2.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79840,
@@ -783,7 +771,7 @@ NS.RegisterNamedMob(3108, {
 -- === END: 3108 ===
 
 -- === ENTRY: 39452 ===
--- generated: 35e7f4bdb9eb
+-- generated: 88ddcfbc9360
 NS.RegisterNamedMob(39452, {
     name = "Dreadmaw Toothgnasher",
     subtitle = "Crocolisk",
@@ -797,7 +785,6 @@ NS.RegisterNamedMob(39452, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadmaw Toothgnashers are crocolisks found around Southfury Watershed in Durotar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12166,
@@ -859,7 +846,7 @@ NS.RegisterNamedMob(199168, {
 -- === END: 199168 ===
 
 -- === ENTRY: 3110 ===
--- generated: c08dd7cdfebb
+-- generated: 4714c3c62893
 NS.RegisterNamedMob(3110, {
     name = "Dreadmaw Crocolisk",
     subtitle = "Crocolisk",
@@ -873,7 +860,6 @@ NS.RegisterNamedMob(3110, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadmaw Crocolisks are crocolisks found in the river that separates Durotar and the Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12166,
@@ -895,7 +881,7 @@ NS.RegisterNamedMob(3110, {
 -- === END: 3110 ===
 
 -- === ENTRY: 37961 ===
--- generated: fff297e6a57d
+-- generated: 8409d7fb1f8a
 NS.RegisterNamedMob(37961, {
     name = "Corrupted Bloodtalon",
     subtitle = "Raptor",
@@ -910,7 +896,6 @@ NS.RegisterNamedMob(37961, {
     summary = [=[
         Corrupted Bloodtalons are raptors found in Zalazane's Fall in the Echo Isles in Durotar that have fallen victim to Naj'tess and his Orb of Corruption.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrupted",
@@ -931,7 +916,7 @@ NS.RegisterNamedMob(37961, {
 -- === END: 37961 ===
 
 -- === ENTRY: 3116 ===
--- generated: 10dd6141a4e9
+-- generated: 07acff664dfc
 NS.RegisterNamedMob(3116, {
     name = "Dustwind Pillager",
     subtitle = "Harpy · Dustwind",
@@ -946,7 +931,6 @@ NS.RegisterNamedMob(3116, {
         { "Status", "Killable" },
     },
     summary = [=[Dustwind Pillagers are harpies located in Drygulch Ravine in Durotar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80215,
@@ -969,7 +953,7 @@ NS.RegisterNamedMob(3116, {
 -- === END: 3116 ===
 
 -- === ENTRY: 210322 ===
--- generated: c9c8db0fba26
+-- generated: e6fbe3c6a00c
 NS.RegisterNamedMob(210322, {
     name = "Devotee of Mueh'zala",
     subtitle = "Troll lich",
@@ -985,7 +969,6 @@ NS.RegisterNamedMob(210322, {
     summary = [=[
         Devotees of Mueh'zala are troll liches located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 433123,
@@ -1015,7 +998,7 @@ NS.RegisterNamedMob(210322, {
 -- === END: 210322 ===
 
 -- === ENTRY: 210329 ===
--- generated: e191cdd73acb
+-- generated: 58cc74e24e2e
 NS.RegisterNamedMob(210329, {
     name = "Empowered Boneguard",
     subtitle = "Skeletal troll",
@@ -1031,7 +1014,6 @@ NS.RegisterNamedMob(210329, {
     summary = [=[
         Empowered Boneguards are skeletal trolls located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318773,
@@ -1100,7 +1082,7 @@ NS.RegisterNamedMob(39224, {
 -- === END: 39224 ===
 
 -- === ENTRY: 68041 ===
--- generated: 964d15cbe8e6
+-- generated: 7244733b9542
 NS.RegisterNamedMob(68041, {
     name = "Kor'kron Overseer (Echo Isles)",
     subtitle = "Orc · Kor'kron",
@@ -1119,7 +1101,6 @@ NS.RegisterNamedMob(68041, {
 
         After the Echo Isles are liberated two of them are brought to Thrall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120436,
@@ -1181,7 +1162,7 @@ NS.RegisterNamedMob(39157, {
 -- === END: 39157 ===
 
 -- === ENTRY: 199186 ===
--- generated: 70246c89a3b1
+-- generated: 635d6ec70bb1
 NS.RegisterNamedMob(199186, {
     name = "Gor'krosh",
     subtitle = "Raptor",
@@ -1199,7 +1180,6 @@ NS.RegisterNamedMob(199186, {
 
         To earn the Blessing of the Clan for their om'gora, orc adventurers are sent to investigate the killings and determine that the beast is a raptor. They then follow its tracks to its lair in the hills in southeastern Durotar (between Tiragarde Keep and the Darkspear Strand), where they summon it by interacting with its nest, kill it, take one of its namesake "long knives" as a trophy, and paint their face with its blood as proof.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403589,
@@ -1227,7 +1207,7 @@ NS.RegisterNamedMob(199186, {
 -- === END: 199186 ===
 
 -- === ENTRY: 39595 ===
--- generated: c55937ff521d
+-- generated: 28ea36549db9
 NS.RegisterNamedMob(39595, {
     name = "Furious Earthguard",
     subtitle = "Earth elemental",
@@ -1242,7 +1222,6 @@ NS.RegisterNamedMob(39595, {
     summary = [=[
         Furious Earthguards are earth elementals found in Durotar. They fight Teeming Waterguards west of Orgrimmar's front entrance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Earth Spike",
@@ -1259,7 +1238,7 @@ NS.RegisterNamedMob(39595, {
 -- === END: 39595 ===
 
 -- === ENTRY: 5824 ===
--- generated: 7380a327cd97
+-- generated: c4d4bb1a4541
 NS.RegisterNamedMob(5824, {
     name = "Captain Flat Tusk",
     subtitle = "Quilboar · Razormane tribe",
@@ -1274,7 +1253,6 @@ NS.RegisterNamedMob(5824, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Flat Tusk is a rare Razormane quilboar captain at Razormane Grounds in Durotar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5208,
@@ -1309,7 +1287,7 @@ NS.RegisterNamedMob(5824, {
 -- === END: 5824 ===
 
 -- === ENTRY: 3204 ===
--- generated: 3bab601ba425
+-- generated: ce83fc5eb103
 NS.RegisterNamedMob(3204, {
     name = "Gazz'uz",
     subtitle = "Orc · Burning Blade clan",
@@ -1328,7 +1306,6 @@ NS.RegisterNamedMob(3204, {
 
         He used to be level 14 and have a Voidwalker Minion, but this was changed in a patch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20798,
@@ -1361,7 +1338,7 @@ NS.RegisterNamedMob(3204, {
 -- === END: 3204 ===
 
 -- === ENTRY: 68048 ===
--- generated: 8013eff02a69
+-- generated: f18d7a4b2b99
 NS.RegisterNamedMob(68048, {
     name = "Gul'tar the Subjugator",
     subtitle = "Orc · Kor'kron",
@@ -1378,7 +1355,6 @@ NS.RegisterNamedMob(68048, {
     summary = [=[
         Gul'tar the Subjugator is an orc located on the Echo Isles in Durotar, during the Kor'kron take over.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Banish",
@@ -1423,7 +1399,7 @@ NS.RegisterNamedMob(68048, {
 -- === END: 68048 ===
 
 -- === ENTRY: 39272 ===
--- generated: ef32b2f9bdbd
+-- generated: 8ec6e2ce30df
 NS.RegisterNamedMob(39272, {
     name = "Foaming Sea Elemental",
     subtitle = "Sea elemental",
@@ -1439,7 +1415,6 @@ NS.RegisterNamedMob(39272, {
     summary = [=[
         Foaming Sea Elementals can be found along Scuttle Coast in Durotar. After the coast was wiped out during the Cataclysm, these elementals came charging out of the sea, proving a threat to the surrounding area. Gar'Thok sent soldiers to cull their numbers but the elementals proved too strong.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -1462,7 +1437,7 @@ NS.RegisterNamedMob(39272, {
 -- === END: 39272 ===
 
 -- === ENTRY: 199167 ===
--- generated: 39655ccbc7ae
+-- generated: 14502234c13b
 NS.RegisterNamedMob(199167, {
     name = "Flood Elemental (Durotar)",
     subtitle = "Water elemental",
@@ -1477,7 +1452,6 @@ NS.RegisterNamedMob(199167, {
     summary = [=[
         Flood Elementals are water elementals located in the waters of Thunder Ridge in Durotar during the Heritage of Draenor questline. Translucent and uninteractable versions swim around the area, while hostile versions can spawn upon interacting with Buried Seeds during The Spirit of Thunder Ridge (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -1498,7 +1472,7 @@ NS.RegisterNamedMob(199167, {
 -- === END: 199167 ===
 
 -- === ENTRY: 3102 ===
--- generated: 2c61e26ead30
+-- generated: e6a918eed60e
 NS.RegisterNamedMob(3102, {
     name = "Felstalker",
     subtitle = "Felhound · Burning Blade",
@@ -1515,7 +1489,6 @@ NS.RegisterNamedMob(3102, {
     summary = [=[
         Felstalkers are found in the Burning Blade Coven in the Valley of Trials. They are spawns of the Burning Blade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79616,
@@ -1577,7 +1550,7 @@ NS.RegisterNamedMob(68044, {
 -- === END: 68044 ===
 
 -- === ENTRY: 210370 ===
--- generated: 955e5a9110fd
+-- generated: 2b9c5a90ab13
 NS.RegisterNamedMob(210370, {
     name = "Lost Trainee Druid",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -1594,7 +1567,6 @@ NS.RegisterNamedMob(210370, {
     summary = [=[
         Lost Trainee Druids are jungle trolls located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422124,
@@ -1655,7 +1627,7 @@ NS.RegisterNamedMob(39004, {
 -- === END: 39004 ===
 
 -- === ENTRY: 39317 ===
--- generated: 854985574c65
+-- generated: c2231f0469b4
 NS.RegisterNamedMob(39317, {
     name = "Northwatch Scout",
     subtitle = "Human · Northwatch Expeditionary Force",
@@ -1674,7 +1646,6 @@ NS.RegisterNamedMob(39317, {
 
         Some of them were captured by the orcs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79584,
@@ -1712,7 +1683,7 @@ NS.RegisterNamedMob(39317, {
 -- === END: 39317 ===
 
 -- === ENTRY: 38302 ===
--- generated: 5a4370c121f3
+-- generated: 2df2d6973314
 NS.RegisterNamedMob(38302, {
     name = "Manifestation of the Sea Witch",
     subtitle = "Banshee · Spitescale",
@@ -1727,7 +1698,6 @@ NS.RegisterNamedMob(38302, {
         { "Status", "Killable" },
     },
     summary = [=[Manifestations of the Sea Witch are banshees summoned by Zar'jira in Echo Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Scar",
@@ -1744,7 +1714,7 @@ NS.RegisterNamedMob(38302, {
 -- === END: 38302 ===
 
 -- === ENTRY: 137919 ===
--- generated: 228626ba8bef
+-- generated: ddea2c6f4022
 NS.RegisterNamedMob(137919, {
     name = "Mindless Troll",
     subtitle = "Jungle troll",
@@ -1761,7 +1731,6 @@ NS.RegisterNamedMob(137919, {
     summary = [=[
         Mindless Trolls are jungle trolls located on the Darkspear Isle on the Echo Isles when Zalazane returned to attack it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278324,
@@ -1823,7 +1792,7 @@ NS.RegisterNamedMob(155412, {
 -- === END: 155412 ===
 
 -- === ENTRY: 156125 ===
--- generated: b76fe4dd3a4b
+-- generated: 432818dfa3aa
 NS.RegisterNamedMob(156125, {
     name = "Loyalist Assassin",
     subtitle = "Banshee loyalists",
@@ -1838,7 +1807,6 @@ NS.RegisterNamedMob(156125, {
     summary = [=[
         Loyalist Assassins are Forsaken and Mag'har orcs located in the Dranosh'ar Blockade in Durotar during the events of the Battle at the Gates of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212061,
@@ -1868,7 +1836,7 @@ NS.RegisterNamedMob(156125, {
 -- === END: 156125 ===
 
 -- === ENTRY: 3098 ===
--- generated: 288b3b338938
+-- generated: 8d30cc0ea4b0
 NS.RegisterNamedMob(3098, {
     name = "Mottled Boar",
     subtitle = "Boar",
@@ -1883,7 +1851,6 @@ NS.RegisterNamedMob(3098, {
     summary = [=[
         Mottled Boars are boars found on pig farms in the Valley of Trials in Durotar. Orc heroes are sent to kill these for training.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79581,
@@ -1901,7 +1868,7 @@ NS.RegisterNamedMob(3098, {
 -- === END: 3098 ===
 
 -- === ENTRY: 39072 ===
--- generated: 36dca0ebf2b6
+-- generated: f904c358f4a9
 NS.RegisterNamedMob(39072, {
     name = "Naj'tess",
     subtitle = "Naga · Spitescale",
@@ -1920,7 +1887,6 @@ NS.RegisterNamedMob(39072, {
 
         Naj'tess is the consort to the Sea Witch Zar'jira. He makes his home at Zalazane's Fall on the Echo Isles in Durotar. Using his Orb of Corruption, Naj'tess sought to turn the Darkspear tribe's raptors against them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Orb of Corruption",
@@ -1966,7 +1932,7 @@ NS.RegisterNamedMob(42504, {
 -- === END: 42504 ===
 
 -- === ENTRY: 138076 ===
--- generated: b2e5055d52dd
+-- generated: 08156e26b60a
 NS.RegisterNamedMob(138076, {
     name = "Mindless Brute",
     subtitle = "Named Creature",
@@ -1980,7 +1946,6 @@ NS.RegisterNamedMob(138076, {
     summary = [=[
         Mindless Brutes are dire troll zombies located on the Darkspear Isle and Darkspear Hold on the Echo Isles when Zalazane returned to attack it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257220,
@@ -2003,7 +1968,7 @@ NS.RegisterNamedMob(138076, {
 -- === END: 138076 ===
 
 -- === ENTRY: 199169 ===
--- generated: e41ae24f299f
+-- generated: 5fcc3f5f7a0a
 NS.RegisterNamedMob(199169, {
     name = "Mud Elemental",
     subtitle = "Mud elemental",
@@ -2018,7 +1983,6 @@ NS.RegisterNamedMob(199169, {
     summary = [=[
         Mud Elementals are mud elementals located in the waters of Thunder Ridge in Durotar during the Heritage of Draenor questline. Translucent and uninteractable versions swim around the area, while hostile versions can spawn upon interacting with Buried Seeds during The Spirit of Thunder Ridge (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115030,
@@ -2032,7 +1996,7 @@ NS.RegisterNamedMob(199169, {
 -- === END: 199169 ===
 
 -- === ENTRY: 5826 ===
--- generated: c723ac5d26e1
+-- generated: 6c3b7eb48fd9
 NS.RegisterNamedMob(5826, {
     name = "Geolord Mottle",
     subtitle = "Quilboar · Razormane tribe",
@@ -2049,7 +2013,6 @@ NS.RegisterNamedMob(5826, {
     summary = [=[
         Geolord Mottle is a rare quilboar found near in the Razormane Grounds in Durotar. She patrols the Razormane camp, ready to beat back any intruders that dare threaten her comrades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79927,
@@ -2097,7 +2060,7 @@ NS.RegisterNamedMob(3107, {
 -- === END: 3107 ===
 
 -- === ENTRY: 210324 ===
--- generated: fa0b0a927909
+-- generated: fcc22258f3a0
 NS.RegisterNamedMob(210324, {
     name = "Raised Boneripper",
     subtitle = "Skeletal raptor",
@@ -2113,7 +2076,6 @@ NS.RegisterNamedMob(210324, {
     summary = [=[
         Raised Boneripper is a skeletal raptors located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385145,
@@ -2148,7 +2110,7 @@ NS.RegisterNamedMob(210324, {
 -- === END: 210324 ===
 
 -- === ENTRY: 210375 ===
--- generated: 4dfa5d07336f
+-- generated: 01b66cdda76a
 NS.RegisterNamedMob(210375, {
     name = "Lost Trainee Hunter",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -2164,7 +2126,6 @@ NS.RegisterNamedMob(210375, {
     summary = [=[
         Lost Trainee Hunters are jungle trolls located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422124,
@@ -2197,7 +2158,7 @@ NS.RegisterNamedMob(210375, {
 -- === END: 210375 ===
 
 -- === ENTRY: 210369 ===
--- generated: 5d04cbb576e4
+-- generated: 6ed08dc700fe
 NS.RegisterNamedMob(210369, {
     name = "Lost Trainee Priest",
     subtitle = "Jungle troll · Darkspear circle, Darkspear tribe",
@@ -2213,7 +2174,6 @@ NS.RegisterNamedMob(210369, {
     summary = [=[
         Lost Trainee Priests are jungle trolls located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422124,
@@ -2246,7 +2206,7 @@ NS.RegisterNamedMob(210369, {
 -- === END: 210369 ===
 
 -- === ENTRY: 210374 ===
--- generated: aa282fee827d
+-- generated: 64b738d27663
 NS.RegisterNamedMob(210374, {
     name = "Lost Trainee Rogue",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -2262,7 +2222,6 @@ NS.RegisterNamedMob(210374, {
     summary = [=[
         Lost Trainee Rogues are jungle trolls located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422124,
@@ -2295,7 +2254,7 @@ NS.RegisterNamedMob(210374, {
 -- === END: 210374 ===
 
 -- === ENTRY: 210373 ===
--- generated: 292af69377b2
+-- generated: a98dc7c84359
 NS.RegisterNamedMob(210373, {
     name = "Lost Trainee Shaman",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -2311,7 +2270,6 @@ NS.RegisterNamedMob(210373, {
     summary = [=[
         Lost Trainee Shaman are jungle trolls located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422124,
@@ -2344,7 +2302,7 @@ NS.RegisterNamedMob(210373, {
 -- === END: 210373 ===
 
 -- === ENTRY: 210368 ===
--- generated: 809afb8f314c
+-- generated: cb2f31fb6a50
 NS.RegisterNamedMob(210368, {
     name = "Lost Trainee Warlock",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -2360,7 +2318,6 @@ NS.RegisterNamedMob(210368, {
     summary = [=[
         Lost Trainee Warlocks are jungle trolls located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422124,
@@ -2393,7 +2350,7 @@ NS.RegisterNamedMob(210368, {
 -- === END: 210368 ===
 
 -- === ENTRY: 210367 ===
--- generated: 7c9beb66b0ae
+-- generated: 900b8ad2b13d
 NS.RegisterNamedMob(210367, {
     name = "Lost Trainee Warrior",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -2409,7 +2366,6 @@ NS.RegisterNamedMob(210367, {
     summary = [=[
         Lost Trainee Warriors are jungle trolls located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422124,
@@ -2437,7 +2393,7 @@ NS.RegisterNamedMob(210367, {
 -- === END: 210367 ===
 
 -- === ENTRY: 3124 ===
--- generated: 9318c279c053
+-- generated: a855235ebebe
 NS.RegisterNamedMob(3124, {
     name = "Scorpid Worker",
     subtitle = "Scorpid",
@@ -2452,7 +2408,6 @@ NS.RegisterNamedMob(3124, {
     summary = [=[
         Scorpid Workers are scorpids found in the Valley of Trials in Durotar. They are a minor threat to the young warriors and peons that work in the Valley. Their leader is the scorpid Sarkoth who lives in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6751,
@@ -2470,7 +2425,7 @@ NS.RegisterNamedMob(3124, {
 -- === END: 3124 ===
 
 -- === ENTRY: 3113 ===
--- generated: 3be3db9c0709
+-- generated: cd5448b8be64
 NS.RegisterNamedMob(3113, {
     name = "Razormane Dustrunner",
     subtitle = "Quilboar · Razormane tribe",
@@ -2487,7 +2442,6 @@ NS.RegisterNamedMob(3113, {
     summary = [=[
         Razormane Dustrunners are quilboar that can be found in parts of Durotar. They are members of the Razormane tribe and prove a menace to nearby inhabitants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5208,
@@ -2519,7 +2473,7 @@ NS.RegisterNamedMob(3113, {
 -- === END: 3113 ===
 
 -- === ENTRY: 3111 ===
--- generated: 5c151025f81f
+-- generated: 1513e2cfd204
 NS.RegisterNamedMob(3111, {
     name = "Razormane Quilboar",
     subtitle = "Quilboar · Razormane tribe",
@@ -2536,7 +2490,6 @@ NS.RegisterNamedMob(3111, {
     summary = [=[
         Razormane Quilboar are quilboar found on the Razormane Grounds in Durotar. They are members of the Razormane tribe found wondering the northern hills that border the Valley of Trials.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5208,
@@ -2565,7 +2518,7 @@ NS.RegisterNamedMob(3111, {
 -- === END: 3111 ===
 
 -- === ENTRY: 39385 ===
--- generated: 6c2080fb3fbe
+-- generated: 23b72ad0990b
 NS.RegisterNamedMob(39385, {
     name = "Screamslash",
     subtitle = "Raptor",
@@ -2583,7 +2536,6 @@ NS.RegisterNamedMob(39385, {
 
         His death is required for That's the End of That Raptor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -2602,7 +2554,7 @@ NS.RegisterNamedMob(39385, {
 -- === END: 39385 ===
 
 -- === ENTRY: 3112 ===
--- generated: dcc3e36e6ab7
+-- generated: a587cddff66d
 NS.RegisterNamedMob(3112, {
     name = "Razormane Scout",
     subtitle = "Quilboar · Razormane tribe",
@@ -2619,7 +2571,6 @@ NS.RegisterNamedMob(3112, {
     summary = [=[
         Razormane Scouts are quilboar found on the Razormane Grounds in Durotar. They are members of the Razormane tribe found wondering the northern hills that border the Valley of Trials.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5208,
@@ -2646,7 +2597,7 @@ NS.RegisterNamedMob(3112, {
 -- === END: 3112 ===
 
 -- === ENTRY: 5435 ===
--- generated: aa392e9e9a1e
+-- generated: 85d707892286
 NS.RegisterNamedMob(5435, {
     name = "Sand Shark",
     subtitle = "Shark",
@@ -2662,7 +2613,6 @@ NS.RegisterNamedMob(5435, {
     summary = [=[
         Sand Sharks are sharks found in the seas around Durotar. Prior to the , they were also found off the coast of Tirisfal Glades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -2676,7 +2626,7 @@ NS.RegisterNamedMob(5435, {
 -- === END: 5435 ===
 
 -- === ENTRY: 3114 ===
--- generated: c73c51a53ae4
+-- generated: 98fe73f9807f
 NS.RegisterNamedMob(3114, {
     name = "Razormane Battleguard",
     subtitle = "Quilboar · Razormane tribe",
@@ -2693,7 +2643,6 @@ NS.RegisterNamedMob(3114, {
     summary = [=[
         Razormane Battleguards are quilboar that can be found in parts of Durotar. They are members of the Razormane tribe and prove a menace to nearby inhabitants and are led by Captain Flat Tusk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5208,
@@ -2732,7 +2681,7 @@ NS.RegisterNamedMob(3114, {
 -- === END: 3114 ===
 
 -- === ENTRY: 3281 ===
--- generated: 5cc67ee52973
+-- generated: d1c5654b1d01
 NS.RegisterNamedMob(3281, {
     name = "Sarkoth",
     subtitle = "Scorpid",
@@ -2748,7 +2697,6 @@ NS.RegisterNamedMob(3281, {
     summary = [=[
         Sarkoth is a large scorpid that wanders on a plateau in the Valley of Trials in Durotar. He is a menace to the citizens of the valley. Hana'zua was poisoned by Sarkoth, and wants Sarkoth's claw. Gornek was pleased to hear of Sarkoth's death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136016,
@@ -2766,7 +2714,7 @@ NS.RegisterNamedMob(3281, {
 -- === END: 3281 ===
 
 -- === ENTRY: 5822 ===
--- generated: f306cc7a058e
+-- generated: e40dfdb3d360
 NS.RegisterNamedMob(5822, {
     name = "Felweaver Scornn",
     subtitle = "Orc · Burning Blade clan",
@@ -2783,7 +2731,6 @@ NS.RegisterNamedMob(5822, {
     summary = [=[
         Felweaver Scornn is a rare orc warlock found in Skull Rock in Durotar. His pet is a Voidwalker Minion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79934,
@@ -2813,7 +2760,7 @@ NS.RegisterNamedMob(5822, {
 -- === END: 5822 ===
 
 -- === ENTRY: 145231 ===
--- generated: 47e9893cdd64
+-- generated: 6fc00302871c
 NS.RegisterNamedMob(145231, {
     name = "Shade (ghost)",
     subtitle = "Ghost",
@@ -2830,7 +2777,6 @@ NS.RegisterNamedMob(145231, {
     summary = [=[
         Shades are ghosts appearing in various locations during The Shadow Hunter questline. They appear in Zanchul, Durotar, Orgrimmar, and on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274968,
@@ -2924,7 +2870,7 @@ NS.RegisterNamedMob(39337, {
 -- === END: 39337 ===
 
 -- === ENTRY: 156126 ===
--- generated: 0633f017463b
+-- generated: 5126da99a35e
 NS.RegisterNamedMob(156126, {
     name = "Suspicious Technician",
     subtitle = "Banshee loyalists, Bilgewater Cartel",
@@ -2939,7 +2885,6 @@ NS.RegisterNamedMob(156126, {
     summary = [=[
         Suspicious Technicians are goblins and Forsaken located in the Dranosh'ar Blockade in Durotar during the events of the Battle at the Gates of Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279185,
@@ -2981,7 +2926,7 @@ NS.RegisterNamedMob(156126, {
 -- === END: 156126 ===
 
 -- === ENTRY: 3205 ===
--- generated: 94a46c04205e
+-- generated: 16c06679a4d6
 NS.RegisterNamedMob(3205, {
     name = "Zalazane",
     subtitle = "Independent",
@@ -2999,7 +2944,6 @@ NS.RegisterNamedMob(3205, {
 
         Several attempts were made by the Horde to kill the elusive witch doctor over the years until finally Vol'jin called upon all of the races of the Horde, and even the great spirits themselves, to liberate the Echo Isles on the eve of the Shattering. The Horde army defeated every obstacle the Hexmaster laid before them, cornered him on one of the smaller islands, and finally destroyed him, allowing the Darkspear to rebuild their homeland.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332,
@@ -3115,7 +3059,7 @@ NS.RegisterNamedMob(3205, {
 -- === END: 3205 ===
 
 -- === ENTRY: 3127 ===
--- generated: 287e8ef5cc15
+-- generated: 9ad2ba2e886d
 NS.RegisterNamedMob(3127, {
     name = "Venomtail Scorpid",
     subtitle = "Scorpid",
@@ -3129,7 +3073,6 @@ NS.RegisterNamedMob(3127, {
         { "Status", "Killable" },
     },
     summary = [=[Venomtail Scorpids are yellow scorpids found outside Orgrimmar in Durotar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79607,
@@ -3178,7 +3121,7 @@ NS.RegisterNamedMob(38038, {
 -- === END: 38038 ===
 
 -- === ENTRY: 39596 ===
--- generated: 684b273c9a7a
+-- generated: e02e707f703e
 NS.RegisterNamedMob(39596, {
     name = "Teeming Waterguard",
     subtitle = "Water elemental",
@@ -3194,7 +3137,6 @@ NS.RegisterNamedMob(39596, {
     summary = [=[
         Teeming Waterguards are water elementals found in Durotar. They fight Furious Earthguards west of Orgrimmar's front entrance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -3214,7 +3156,7 @@ NS.RegisterNamedMob(39596, {
 -- === END: 39596 ===
 
 -- === ENTRY: 38306 ===
--- generated: 062854e27449
+-- generated: c49ce26cd19c
 NS.RegisterNamedMob(38306, {
     name = "Zar'jira",
     subtitle = "Spitescale, Underworld Minions",
@@ -3228,7 +3170,6 @@ NS.RegisterNamedMob(38306, {
     summary = [=[
         The naga sorceress Zar'jira, known to the Darkspear tribe as the Sea Witch, was a supposed goddess that the Underworld Minions, including a band of murlocs, worshiped on the Darkspear islands in the Maelstrom until Thrall destroyed their cavern of worship. The murlocs' leader, the murloc sorcerer, referred to her as "the exalted one".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 73297,
@@ -3289,7 +3230,7 @@ NS.RegisterNamedMob(38306, {
 -- === END: 38306 ===
 
 -- === ENTRY: 3106 ===
--- generated: 0dd077bcc1a8
+-- generated: 057778a3f877
 NS.RegisterNamedMob(3106, {
     name = "Surf Crawler",
     subtitle = "Crab",
@@ -3302,7 +3243,6 @@ NS.RegisterNamedMob(3106, {
         { "Location", "Durotar" },
     },
     summary = [=[Surf Crawlers are small crabs found in on the southeastern shore of Durotar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78744,
@@ -3343,7 +3283,7 @@ NS.RegisterNamedMob(42859, {
 -- === END: 42859 ===
 
 -- === ENTRY: 3101 ===
--- generated: b75016e54e3e
+-- generated: a69a3933cbad
 NS.RegisterNamedMob(3101, {
     name = "Vile Familiar",
     subtitle = "Imp · Burning Blade",
@@ -3359,7 +3299,6 @@ NS.RegisterNamedMob(3101, {
     summary = [=[
         Vile Familiars are imps that are found in and outside the Burning Blade Coven in the Valley of Trials. They are spawns of the Burning Blade, commanded by Yarrog Baneshadow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11921,
@@ -3381,7 +3320,7 @@ NS.RegisterNamedMob(3101, {
 -- === END: 3101 ===
 
 -- === ENTRY: 38300 ===
--- generated: f03e7f5ee8eb
+-- generated: 761e3759520c
 NS.RegisterNamedMob(38300, {
     name = "Spitescale Wavethrasher",
     subtitle = "Naga · Spitescale",
@@ -3396,7 +3335,6 @@ NS.RegisterNamedMob(38300, {
         { "Status", "Killable" },
     },
     summary = [=[Spitescale Wavethrashers are naga located on the Echo Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Cleave",
@@ -3415,7 +3353,7 @@ NS.RegisterNamedMob(38300, {
 -- === END: 38300 ===
 
 -- === ENTRY: 39603 ===
--- generated: d7879059bcb4
+-- generated: decde220e967
 NS.RegisterNamedMob(39603, {
     name = "Swollen Voidwalker",
     subtitle = "Voidwalker",
@@ -3429,7 +3367,6 @@ NS.RegisterNamedMob(39603, {
         { "Status", "Killable" },
     },
     summary = [=[Swollen Voidwalkers are voidwalkers located in Thunder Ridge in Durotar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80132,
@@ -3443,7 +3380,7 @@ NS.RegisterNamedMob(39603, {
 -- === END: 39603 ===
 
 -- === ENTRY: 38046 ===
--- generated: 30cebfeb8e19
+-- generated: c88dfe35b145
 NS.RegisterNamedMob(38046, {
     name = "Wildmane Cat",
     subtitle = "Lynx",
@@ -3461,7 +3398,6 @@ NS.RegisterNamedMob(38046, {
 
         During the Fourth War, some of them were killed by Mindless Trolls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -3489,7 +3425,7 @@ NS.RegisterNamedMob(38046, {
 -- === END: 38046 ===
 
 -- === ENTRY: 210325 ===
--- generated: bb5ea11b9d47
+-- generated: c6316b8c9eab
 NS.RegisterNamedMob(210325, {
     name = "Unfinished Rush'kah",
     subtitle = "Enchanted tiki",
@@ -3505,7 +3441,6 @@ NS.RegisterNamedMob(210325, {
     summary = [=[
         Unfinished Rush'kah are enchanted tikis made from rush'kah located in the Darkspear Training Grounds on the Echo Isles during the Heritage of the Darkspear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54657,
@@ -3528,7 +3463,7 @@ NS.RegisterNamedMob(210325, {
 -- === END: 210325 ===
 
 -- === ENTRY: 213686 ===
--- generated: 6951dfc89f7b
+-- generated: 3d3dd179a301
 NS.RegisterNamedMob(213686, {
     name = "Summoned Visage",
     subtitle = "Projection",
@@ -3544,7 +3479,6 @@ NS.RegisterNamedMob(213686, {
     summary = [=[
         Summoned Visages are four Mueh'zala's projections located by the pillars in the Darkspear Training Grounds in Echo Isles. They guard the Tzadah's Empowerment totems.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446415,

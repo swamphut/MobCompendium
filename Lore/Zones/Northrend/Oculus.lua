@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 27650 ===
--- generated: 055a4ada3d0b
+-- generated: a20f1af9d0be
 NS.RegisterNamedMob(27650, {
     name = "Phantasmal Air",
     subtitle = "Air elemental",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(27650, {
         { "Location", "Band of Transmutation, The Oculus" },
     },
     summary = [=[Phantasmal Air are air elementals found at the Band of Transmutation in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "&nbsp;&nbsp;Lightning Shield",
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(27650, {
 -- === END: 27650 ===
 
 -- === ENTRY: 108472 ===
--- generated: 2d90994e1699
+-- generated: 825366acdb0c
 NS.RegisterNamedMob(108472, {
     name = "Fel Magus Mordriss",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -49,7 +48,6 @@ NS.RegisterNamedMob(108472, {
     summary = [=[
         Fel Magus Mordriss is a man'ari eredar located in the Band of Transmutation in the Oculus during Into the Oculus. He is keeping Archmage Vargoth imprisoned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202277,
@@ -80,7 +78,7 @@ NS.RegisterNamedMob(108472, {
 -- === END: 108472 ===
 
 -- === ENTRY: 27651 ===
--- generated: 7125749edc69
+-- generated: 17b8de9cffd8
 NS.RegisterNamedMob(27651, {
     name = "Phantasmal Fire",
     subtitle = "Fire elemental",
@@ -94,7 +92,6 @@ NS.RegisterNamedMob(27651, {
         { "Status", "Killable" },
     },
     summary = [=[Phantasmal Fire can be found in The Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50744,
@@ -108,7 +105,7 @@ NS.RegisterNamedMob(27651, {
 -- === END: 27651 ===
 
 -- === ENTRY: 27635 ===
--- generated: f72fcd2cceab
+-- generated: 5cfca3247981
 NS.RegisterNamedMob(27635, {
     name = "Azure Spellbinder",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -122,7 +119,6 @@ NS.RegisterNamedMob(27635, {
         { "Location", "Band of Variance, The Oculus" },
     },
     summary = [=[Azure Spellbinders are blue dragonspawn found in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50702,
@@ -148,7 +144,7 @@ NS.RegisterNamedMob(27635, {
 -- === END: 27635 ===
 
 -- === ENTRY: 28236 ===
--- generated: 7bfff13f05e4
+-- generated: a970d4cbc057
 NS.RegisterNamedMob(28236, {
     name = "Azure Ring Captain",
     subtitle = "Blue drake · Blue dragonflight",
@@ -165,7 +161,6 @@ NS.RegisterNamedMob(28236, {
     summary = [=[
         Azure Ring Captains are blue drakes found in the Oculus. They are summoned by Varos Cloudstrider during his encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Beam",
@@ -178,7 +173,7 @@ NS.RegisterNamedMob(28236, {
 -- === END: 28236 ===
 
 -- === ENTRY: 27636 ===
--- generated: 971b6dafd432
+-- generated: c04c03cb9bac
 NS.RegisterNamedMob(27636, {
     name = "Azure Ley-Whelp",
     subtitle = "Blue whelp · Blue dragonflight",
@@ -193,7 +188,6 @@ NS.RegisterNamedMob(27636, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Ley-Whelps are blue whelps found at the Band of Variance in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59210,
@@ -223,7 +217,7 @@ NS.RegisterNamedMob(27636, {
 -- === END: 27636 ===
 
 -- === ENTRY: 27654 ===
--- generated: 117d1aca5ce8
+-- generated: 05eb024f11da
 NS.RegisterNamedMob(27654, {
     name = "Drakos the Interrogator",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -240,7 +234,6 @@ NS.RegisterNamedMob(27654, {
     summary = [=[
         Drakos the Interrogator is the first boss located in the Oculus, a wing of the Coldarra instance, The Nexus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51336,
@@ -321,7 +314,7 @@ NS.RegisterNamedMob(27654, {
 -- === END: 27654 ===
 
 -- === ENTRY: 108604 ===
--- generated: 2b4ec5b5e6ef
+-- generated: 26b15e78a4a1
 NS.RegisterNamedMob(108604, {
     name = "Fel Magus Alyronia",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -338,7 +331,6 @@ NS.RegisterNamedMob(108604, {
     summary = [=[
         Fel Magus Alyronia is a man'ari eredar located in the Band of Transmutation in the Oculus during Into the Oculus. She is keeping Archmage Vargoth imprisoned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202277,
@@ -369,7 +361,7 @@ NS.RegisterNamedMob(108604, {
 -- === END: 108604 ===
 
 -- === ENTRY: 27656 ===
--- generated: 0d8ea9d9a8bc
+-- generated: 7adfe2543dde
 NS.RegisterNamedMob(27656, {
     name = "Ley-Guardian Eregos",
     subtitle = "Blue dragon · Blue dragonflight",
@@ -386,7 +378,6 @@ NS.RegisterNamedMob(27656, {
     summary = [=[
         Ley-Guardian Eregos is the last boss located in the Oculus. He is the supreme leader of the Oculus and the ley-line conduit operation. The battle against him involves the use of the drakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Barrage",
@@ -595,7 +586,7 @@ NS.RegisterNamedMob(27656, {
 -- === END: 27656 ===
 
 -- === ENTRY: 27633 ===
--- generated: 52946afad159
+-- generated: 3c571e36136b
 NS.RegisterNamedMob(27633, {
     name = "Azure Inquisitor",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -613,7 +604,6 @@ NS.RegisterNamedMob(27633, {
     summary = [=[
         Azure Inquisitor are blue dragonspawn found in the Oculus. They also appear there during Into the Oculus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50573,
@@ -639,7 +629,7 @@ NS.RegisterNamedMob(27633, {
 -- === END: 27633 ===
 
 -- === ENTRY: 27645 ===
--- generated: c338dfcfa33e
+-- generated: bf215521534d
 NS.RegisterNamedMob(27645, {
     name = "Phantasmal Cloudscraper",
     subtitle = "Wind serpent",
@@ -653,7 +643,6 @@ NS.RegisterNamedMob(27645, {
         { "Status", "Killable" },
     },
     summary = [=[Phantasmal Cloudscrapers are wind serpents found at the Band of Transmutation in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59220,
@@ -676,7 +665,7 @@ NS.RegisterNamedMob(27645, {
 -- === END: 27645 ===
 
 -- === ENTRY: 27447 ===
--- generated: ba9ca0d6af75
+-- generated: 3f7894dc25b7
 NS.RegisterNamedMob(27447, {
     name = "Varos Cloudstrider",
     subtitle = "Drakonid · Blue dragonflight",
@@ -693,7 +682,6 @@ NS.RegisterNamedMob(27447, {
     summary = [=[
         Varos Cloudstrider is the second boss located in the Oculus. He is one of the Azure-Lords of the blue dragonflight and captain of the forces there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Amplify Magic",
@@ -803,7 +791,7 @@ NS.RegisterNamedMob(27447, {
 -- === END: 27447 ===
 
 -- === ENTRY: 27641 ===
--- generated: 79d6c870505b
+-- generated: a89877867088
 NS.RegisterNamedMob(27641, {
     name = "Centrifuge Construct",
     subtitle = "Arcane golem",
@@ -816,7 +804,6 @@ NS.RegisterNamedMob(27641, {
         { "Location", "Oculus" },
     },
     summary = [=[Centrifuge Constructs are arcane golems found in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Empowering Blows",
@@ -837,7 +824,7 @@ NS.RegisterNamedMob(27641, {
 -- === END: 27641 ===
 
 -- === ENTRY: 27638 ===
--- generated: 1f73967b4104
+-- generated: a3d93d653780
 NS.RegisterNamedMob(27638, {
     name = "Azure Ring Guardian",
     subtitle = "Blue drake · Blue dragonflight",
@@ -852,7 +839,6 @@ NS.RegisterNamedMob(27638, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Ring Guardians are blue drakes located at the Band of Acceleration in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59211,
@@ -866,7 +852,7 @@ NS.RegisterNamedMob(27638, {
 -- === END: 27638 ===
 
 -- === ENTRY: 108457 ===
--- generated: 03efefc735dc
+-- generated: 88776a41db51
 NS.RegisterNamedMob(108457, {
     name = "Felfrozen Imp",
     subtitle = "Imp",
@@ -880,7 +866,6 @@ NS.RegisterNamedMob(108457, {
         { "Status", "Killable" },
     },
     summary = [=[Felfrozen Imps are imps located in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219341,
@@ -915,7 +900,7 @@ NS.RegisterNamedMob(108457, {
 -- === END: 108457 ===
 
 -- === ENTRY: 108608 ===
--- generated: cfa4dbcb8435
+-- generated: a3cfd1778e47
 NS.RegisterNamedMob(108608, {
     name = "Dread Shrieker",
     subtitle = "Felbat · Burning Legion",
@@ -930,7 +915,6 @@ NS.RegisterNamedMob(108608, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Shriekers are felbats located in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Charge",
@@ -949,7 +933,7 @@ NS.RegisterNamedMob(108608, {
 -- === END: 108608 ===
 
 -- === ENTRY: 28276 ===
--- generated: 5b32779b490c
+-- generated: d9a0c692219c
 NS.RegisterNamedMob(28276, {
     name = "Greater Ley-Whelp",
     subtitle = "Dragon whelp · Blue dragonflight",
@@ -963,7 +947,6 @@ NS.RegisterNamedMob(28276, {
         { "Location", "Band of Alignment, The Oculus" },
     },
     summary = [=[Greater Ley-Whelps are dragon whelps found in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -982,7 +965,7 @@ NS.RegisterNamedMob(28276, {
 -- === END: 28276 ===
 
 -- === ENTRY: kathranatir ===
--- generated: 1570ac6ac556
+-- generated: e12b33878d51
 NS.RegisterNamedMob("kathranatir", {
     name = "Kathra'natir",
     subtitle = "Nathrezim · Burning Legion",
@@ -999,7 +982,6 @@ NS.RegisterNamedMob("kathranatir", {
     summary = [=[
         Kathra'natir is a powerful nathrezim who has been archenemy of the Council of Tirisfal ever since the creation of the first Guardian. He was eventually tricked into possessing Meryl Felstorm, becoming imprisoned in Meryl's body, but during the Burning Legion's third invasion of Azeroth he broke free to threaten the Council once more, leading to the reforming of the Tirisgarde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211656,
@@ -1098,7 +1080,7 @@ NS.RegisterNamedMob("kathranatir", {
 -- === END: kathranatir ===
 
 -- === ENTRY: 27647 ===
--- generated: 23a197352464
+-- generated: e85ee43cecdb
 NS.RegisterNamedMob(27647, {
     name = "Phantasmal Ogre",
     subtitle = "Named Creature",
@@ -1109,7 +1091,6 @@ NS.RegisterNamedMob(27647, {
         { "Location", "Band of Transmutation, Oculus" },
     },
     summary = [=[Phantasmal Ogres are ogre ghosts found in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50730,
@@ -1128,7 +1109,7 @@ NS.RegisterNamedMob(27647, {
 -- === END: 27647 ===
 
 -- === ENTRY: 27649 ===
--- generated: b30ed374f485
+-- generated: 4dfe2dbc0fd6
 NS.RegisterNamedMob(27649, {
     name = "Phantasmal Murloc",
     subtitle = "Murloc",
@@ -1141,7 +1122,6 @@ NS.RegisterNamedMob(27649, {
         { "Location", "Band of Transmutation, Oculus" },
     },
     summary = [=[Phantasmal Murlocs can be found in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54074,
@@ -1155,7 +1135,7 @@ NS.RegisterNamedMob(27649, {
 -- === END: 27649 ===
 
 -- === ENTRY: 27642 ===
--- generated: a5d52778b9db
+-- generated: d8878cce65d1
 NS.RegisterNamedMob(27642, {
     name = "Phantasmal Mammoth",
     subtitle = "Mammoth",
@@ -1168,7 +1148,6 @@ NS.RegisterNamedMob(27642, {
         { "Location", "Band of Transmutation, Oculus" },
     },
     summary = [=[Phantasmal Mammoths are mammoths found on the Band of Transmutation in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge",
@@ -1185,7 +1164,7 @@ NS.RegisterNamedMob(27642, {
 -- === END: 27642 ===
 
 -- === ENTRY: 28153 ===
--- generated: db041a9750e0
+-- generated: 194a3f5a080e
 NS.RegisterNamedMob(28153, {
     name = "Snowflake",
     subtitle = "Gas cloud",
@@ -1198,7 +1177,6 @@ NS.RegisterNamedMob(28153, {
         { "Location", "Oculus" },
     },
     summary = [=[Snowflakes are summoned by Ring-Lord Conjurer in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44604,
@@ -1222,7 +1200,7 @@ NS.RegisterNamedMob(28153, {
 -- === END: 28153 ===
 
 -- === ENTRY: 30879 ===
--- generated: b42cac099b8f
+-- generated: 448da7007df2
 NS.RegisterNamedMob(30879, {
     name = "Planar Anomaly",
     subtitle = "Spark",
@@ -1235,7 +1213,6 @@ NS.RegisterNamedMob(30879, {
         { "Location", "The Oculus" },
     },
     summary = [=[Planar Anomaly is a spark located in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Planar Distortion",
@@ -1250,7 +1227,7 @@ NS.RegisterNamedMob(30879, {
 -- === END: 30879 ===
 
 -- === ENTRY: 108605 ===
--- generated: 755ef87fb875
+-- generated: 2a770eba0bd3
 NS.RegisterNamedMob(108605, {
     name = "Fel Magus Quorvir",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1267,7 +1244,6 @@ NS.RegisterNamedMob(108605, {
     summary = [=[
         Fel Magus Quorvir is a man'ari eredar located in the Band of Transmutation in the Oculus during Into the Oculus. He is keeping Archmage Vargoth imprisoned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202861,
@@ -1291,7 +1267,7 @@ NS.RegisterNamedMob(108605, {
 -- === END: 108605 ===
 
 -- === ENTRY: 27655 ===
--- generated: 687e51499c40
+-- generated: b4c983583067
 NS.RegisterNamedMob(27655, {
     name = "Mage-Lord Urom",
     subtitle = "Human · Blue dragonflight",
@@ -1308,7 +1284,6 @@ NS.RegisterNamedMob(27655, {
     summary = [=[
         Mage-Lord Urom is the third boss located in the Oculus. He was one of the Kirin Tor who sided with Malygos. The first three times Urom is engaged, he summons minions and teleports to the next platform. On the third encounter, he teleports to the center ring where the final battle begins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Empowered Arcane Explosion",
@@ -1428,7 +1403,7 @@ NS.RegisterNamedMob(27655, {
 -- === END: 27655 ===
 
 -- === ENTRY: 27639 ===
--- generated: 4a5117ad41f4
+-- generated: d7a207056bc3
 NS.RegisterNamedMob(27639, {
     name = "Ring-Lord Sorceress",
     subtitle = "Mage hunters",
@@ -1441,7 +1416,6 @@ NS.RegisterNamedMob(27639, {
         { "Status", "Killable" },
     },
     summary = [=[Ring-Lord Sorceress are located at the Band of Acceleration in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59278,
@@ -1464,7 +1438,7 @@ NS.RegisterNamedMob(27639, {
 -- === END: 27639 ===
 
 -- === ENTRY: 27640 ===
--- generated: ef022e2a0ac1
+-- generated: e102fdea8ae8
 NS.RegisterNamedMob(27640, {
     name = "Ring-Lord Conjurer",
     subtitle = "Mage hunters",
@@ -1477,7 +1451,6 @@ NS.RegisterNamedMob(27640, {
         { "Status", "Killable" },
     },
     summary = [=[Ring-Lord Conjurers are located at the Band of Acceleration in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50717,
@@ -1493,7 +1466,7 @@ NS.RegisterNamedMob(27640, {
 -- === END: 27640 ===
 
 -- === ENTRY: 27648 ===
--- generated: 7d5272d8d5b4
+-- generated: 72191b9e15db
 NS.RegisterNamedMob(27648, {
     name = "Phantasmal Naga",
     subtitle = "Naga",
@@ -1507,7 +1480,6 @@ NS.RegisterNamedMob(27648, {
         { "Status", "Killable" },
     },
     summary = [=[Phantasmal Naga can be found in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49711,
@@ -1528,7 +1500,7 @@ NS.RegisterNamedMob(27648, {
 -- === END: 27648 ===
 
 -- === ENTRY: 27644 ===
--- generated: b5ad176aac86
+-- generated: 20938aed5ff5
 NS.RegisterNamedMob(27644, {
     name = "Phantasmal Wolf",
     subtitle = "Wolf",
@@ -1541,7 +1513,6 @@ NS.RegisterNamedMob(27644, {
         { "Location", "Band of Transmutation, Oculus" },
     },
     summary = [=[Phantasmal Wolves are wolf ghosts found in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50729,
@@ -1560,7 +1531,7 @@ NS.RegisterNamedMob(27644, {
 -- === END: 27644 ===
 
 -- === ENTRY: 27653 ===
--- generated: 13b59e905f6b
+-- generated: 9b0f6589f190
 NS.RegisterNamedMob(27653, {
     name = "Phantasmal Water",
     subtitle = "Water elemental",
@@ -1574,7 +1545,6 @@ NS.RegisterNamedMob(27653, {
         { "Status", "Killable" },
     },
     summary = [=[Phantasmal Water is a water elemental found at the Band of Transmutation in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37924,
@@ -1588,7 +1558,7 @@ NS.RegisterNamedMob(27653, {
 -- === END: 27653 ===
 
 -- === ENTRY: 108611 ===
--- generated: 58ac971ff99d
+-- generated: 78fa21a3ef78
 NS.RegisterNamedMob(108611, {
     name = "Vicious Felhunter (Oculus)",
     subtitle = "Skeletal hound",
@@ -1602,7 +1572,6 @@ NS.RegisterNamedMob(108611, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Felhunters are skeletal hounds located in the Oculus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217138,

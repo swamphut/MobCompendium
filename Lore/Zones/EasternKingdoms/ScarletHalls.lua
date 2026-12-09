@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 4298 ===
--- generated: d8430cc5da79
+-- generated: 2a4ab8cada89
 NS.RegisterNamedMob(4298, {
     name = "Scarlet Defender",
     subtitle = "Human · Scarlet Crusade",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(4298, {
         { "Location", "Footman's Armory and Hall of Champions, Scarlet Halls" },
     },
     summary = [=[Scarlet Defenders are humans of the Scarlet Crusade that can be found inside the Scarlet Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Commanding Shout",
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(4298, {
 -- === END: 4298 ===
 
 -- === ENTRY: 59240 ===
--- generated: 54aa2fc9d54e
+-- generated: 73079aa57cfa
 NS.RegisterNamedMob(59240, {
     name = "Scarlet Hall Guardian",
     subtitle = "Human · Scarlet Crusade",
@@ -64,7 +63,6 @@ NS.RegisterNamedMob(59240, {
     summary = [=[
         Scarlet Hall Guardians are elite humans of the Scarlet Crusade that can be found at the Gallery of Treasures in the Scarlet Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114000,
@@ -89,7 +87,7 @@ NS.RegisterNamedMob(59240, {
 -- === END: 59240 ===
 
 -- === ENTRY: 59293 ===
--- generated: ced9c080b2d8
+-- generated: 7a9e12dbc818
 NS.RegisterNamedMob(59293, {
     name = "Scarlet Cannoneer",
     subtitle = "Human · Scarlet Crusade",
@@ -104,7 +102,6 @@ NS.RegisterNamedMob(59293, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Cannoneers are humans located in the Footman's Armory in Scarlet Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cannon Blast",
@@ -121,7 +118,7 @@ NS.RegisterNamedMob(59293, {
 -- === END: 59293 ===
 
 -- === ENTRY: 108844 ===
--- generated: ada39c1782b2
+-- generated: 7fc1f04c71a7
 NS.RegisterNamedMob(108844, {
     name = "Scarlet Evoker",
     subtitle = "Human · Scarlet Crusade",
@@ -141,7 +138,6 @@ NS.RegisterNamedMob(108844, {
 
         They were also encountered in the Scarlet Monastery when it was attacked by the Ebon Blade in order to raise Sally Whitemane during the Burning Legion's third invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 111601,
@@ -192,7 +188,7 @@ NS.RegisterNamedMob(108844, {
 -- === END: 108844 ===
 
 -- === ENTRY: 58674 ===
--- generated: e466b0791a78
+-- generated: 1a23c3e48d46
 NS.RegisterNamedMob(58674, {
     name = "Angry Hound",
     subtitle = "Mastiff · Scarlet Crusade",
@@ -209,7 +205,6 @@ NS.RegisterNamedMob(58674, {
     summary = [=[
         Angry Hounds are mastiffs that can be found inside the Scarlet Halls. They are leashed to a stake in the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 111353,
@@ -256,7 +251,7 @@ NS.RegisterNamedMob(59299, {
 -- === END: 59299 ===
 
 -- === ENTRY: 58632 ===
--- generated: 75f3f5da6d45
+-- generated: e9e1eabbfef3
 NS.RegisterNamedMob(58632, {
     name = "Armsmaster Harlan",
     subtitle = "Human · Scarlet Crusade",
@@ -273,7 +268,6 @@ NS.RegisterNamedMob(58632, {
     summary = [=[
         Armsmaster Harlan is a human located in the Scarlet Halls wing of the Scarlet Monastery. He serves as the second boss of the dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heroic Leap",
@@ -383,7 +377,7 @@ NS.RegisterNamedMob(59309, {
 -- === END: 59309 ===
 
 -- === ENTRY: 59303 ===
--- generated: 7241710f62b7
+-- generated: 4ba1d947923d
 NS.RegisterNamedMob(59303, {
     name = "Houndmaster Braun",
     subtitle = "Human · Scarlet Crusade",
@@ -400,7 +394,6 @@ NS.RegisterNamedMob(59303, {
     summary = [=[
         Houndmaster Braun is a human located in the Scarlet Halls wing of the Scarlet Monastery. He serves as the first boss of the dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114004,
@@ -510,7 +503,7 @@ NS.RegisterNamedMob(59303, {
 -- === END: 59303 ===
 
 -- === ENTRY: 59191 ===
--- generated: d26d6986cfbf
+-- generated: c2c54b3e00bd
 NS.RegisterNamedMob(59191, {
     name = "Commander Lindon",
     subtitle = "Human · Scarlet Crusade",
@@ -527,7 +520,6 @@ NS.RegisterNamedMob(59191, {
     summary = [=[
         Commander Lindon is an elite human mini-boss found behind a large number of s at the archery range of the Scarlet Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125506,
@@ -568,7 +560,7 @@ NS.RegisterNamedMob(59191, {
 -- === END: 59191 ===
 
 -- === ENTRY: 59175 ===
--- generated: 7729f998301a
+-- generated: b124c680d0bf
 NS.RegisterNamedMob(59175, {
     name = "Master Archer",
     subtitle = "Human · Scarlet Crusade",
@@ -585,7 +577,6 @@ NS.RegisterNamedMob(59175, {
     summary = [=[
         A large number of Master Archers can be found standing in front of in the archery range of the Scarlet Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 113855,
@@ -612,7 +603,7 @@ NS.RegisterNamedMob(59175, {
 -- === END: 59175 ===
 
 -- === ENTRY: 59150 ===
--- generated: 5ba76b42f62a
+-- generated: 23ed561ecde7
 NS.RegisterNamedMob(59150, {
     name = "Flameweaver Koegler",
     subtitle = "Human · Scarlet Crusade",
@@ -631,7 +622,6 @@ NS.RegisterNamedMob(59150, {
 
         Koegler was responsible for the destruction of many priceless artifacts, including almost all of the papers and books that told the real story about the Scarlet Crusade. He was killed by adventurers. Those who survived the encounter with him said that he was ashamed of what the Crusade had done.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Book Burner",
@@ -731,7 +721,7 @@ NS.RegisterNamedMob(59150, {
 -- === END: 59150 ===
 
 -- === ENTRY: 58685 ===
--- generated: e88bed907e2c
+-- generated: 258fed57c3ac
 NS.RegisterNamedMob(58685, {
     name = "Scarlet Evangelist",
     subtitle = "Human · Scarlet Crusade",
@@ -748,7 +738,6 @@ NS.RegisterNamedMob(58685, {
     summary = [=[
         Scarlet Evangelists are elite humans of the Scarlet Crusade that can be found in the Footman's Armory of the Scarlet Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 111376,
@@ -1052,7 +1041,7 @@ NS.RegisterNamedMob(238033, {
 -- === END: 238033 ===
 
 -- === ENTRY: 59373 ===
--- generated: e0ef35eb7d4c
+-- generated: 3aabf185ab22
 NS.RegisterNamedMob(59373, {
     name = "Scarlet Pupil",
     subtitle = "Human · Scarlet Crusade",
@@ -1069,7 +1058,6 @@ NS.RegisterNamedMob(59373, {
     summary = [=[
         Scarlet Pupils are elite humans of the Scarlet Crusade that can be found in the Athenaeum in the Scarlet Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114184,
@@ -1087,7 +1075,7 @@ NS.RegisterNamedMob(59373, {
 -- === END: 59373 ===
 
 -- === ENTRY: 58876 ===
--- generated: 8a830be4435a
+-- generated: 38227ba8f51e
 NS.RegisterNamedMob(58876, {
     name = "Starving Hound",
     subtitle = "Mastiff · Scarlet Crusade",
@@ -1102,7 +1090,6 @@ NS.RegisterNamedMob(58876, {
         { "Status", "Killable" },
     },
     summary = [=[Starving Hounds are mastiffs found inside the Scarlet Halls. They are typically found in a pack.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pack Instincts",
@@ -1126,7 +1113,7 @@ NS.RegisterNamedMob(58876, {
 -- === END: 58876 ===
 
 -- === ENTRY: 58684 ===
--- generated: 114893a4f7f9
+-- generated: abf4956aff5a
 NS.RegisterNamedMob(58684, {
     name = "Scarlet Scourge Hewer",
     subtitle = "Human · Scarlet Crusade",
@@ -1143,7 +1130,6 @@ NS.RegisterNamedMob(58684, {
     summary = [=[
         Scarlet Scourge Hewers are elite humans of the Scarlet Crusade that can be found inside the Footman's Armory of the Scarlet Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 111341,
@@ -1166,7 +1152,7 @@ NS.RegisterNamedMob(58684, {
 -- === END: 58684 ===
 
 -- === ENTRY: 59372 ===
--- generated: d55d7755490f
+-- generated: b9bdc06090c2
 NS.RegisterNamedMob(59372, {
     name = "Scarlet Scholar",
     subtitle = "Human · Scarlet Crusade",
@@ -1183,7 +1169,6 @@ NS.RegisterNamedMob(59372, {
     summary = [=[
         Scarlet Scholars are elite humans of the Scarlet Crusade that can be found in the Athenaeum in the Scarlet Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball",
@@ -1225,7 +1210,7 @@ NS.RegisterNamedMob(59372, {
 -- === END: 59372 ===
 
 -- === ENTRY: 59302 ===
--- generated: 0b1b49b9ac4c
+-- generated: 33e80b3cd5b4
 NS.RegisterNamedMob(59302, {
     name = "Sergeant Verdone",
     subtitle = "Human · Scarlet Crusade",
@@ -1242,7 +1227,6 @@ NS.RegisterNamedMob(59302, {
     summary = [=[
         Sergeant Verdone is a human found leading the Scarlet Guardians in the Huntsman's Cloister of the Scarlet Halls. They cannot be bypassed until Houndmaster Braun has been slain which triggers a group of dogs to swarm the guardsmen, clearing the way for the adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127352,
@@ -1266,7 +1250,7 @@ NS.RegisterNamedMob(59302, {
 -- === END: 59302 ===
 
 -- === ENTRY: 59241 ===
--- generated: 2fc6a42fa12c
+-- generated: f2bc351afb39
 NS.RegisterNamedMob(59241, {
     name = "Scarlet Treasurer",
     subtitle = "Human · Scarlet Crusade",
@@ -1285,7 +1269,6 @@ NS.RegisterNamedMob(59241, {
 
         On death, they drop a large pile of Gold Coins, which generally is worth around .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114022,
@@ -1340,7 +1323,7 @@ NS.RegisterNamedMob(58898, {
 -- === END: 58898 ===
 
 -- === ENTRY: 58683 ===
--- generated: 11e89b6e78c9
+-- generated: 83e84aa3fdf3
 NS.RegisterNamedMob(58683, {
     name = "Scarlet Myrmidon",
     subtitle = "Human · Scarlet Crusade",
@@ -1358,7 +1341,6 @@ NS.RegisterNamedMob(58683, {
     summary = [=[
         Scarlet Myrmidons are humans of the Scarlet Crusade that can be found inside the Scarlet Halls. They can also be found within the Cathedral and Armory wings of Scarlet Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128231,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 254176 ===
--- generated: 18689e9cee59
+-- generated: 0842235787c1
 NS.RegisterNamedMob(254176, {
     name = "Rotmire",
     subtitle = "Fungal giant",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(254176, {
         { "Status", "Killable" },
     },
     summary = [=[Rotmire is a boss in Sporefall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1222684,

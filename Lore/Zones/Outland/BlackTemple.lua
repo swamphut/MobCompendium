@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 22959 ===
--- generated: b204d5af7dc1
+-- generated: 3b0db2c046d6
 NS.RegisterNamedMob(22959, {
     name = "Ardent Host",
     subtitle = "Blood elf · Illidari",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(22959, {
         { "Status", "Killable" },
     },
     summary = [=[Ardent Hosts are blood elves found at the Den of Mortal Delights in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41395,
@@ -61,7 +60,7 @@ NS.RegisterNamedMob(23215, {
 -- === END: 23215 ===
 
 -- === ENTRY: 22846 ===
--- generated: 1d4fac77dcbf
+-- generated: 2198cc0989f5
 NS.RegisterNamedMob(22846, {
     name = "Ashtongue Stormcaller",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -79,7 +78,6 @@ NS.RegisterNamedMob(22846, {
 
         Killing Ashtongue Stormcaller will result in +15 reputation with Ashtongue Deathsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41183,
@@ -107,7 +105,7 @@ NS.RegisterNamedMob(22846, {
 -- === END: 22846 ===
 
 -- === ENTRY: 22883 ===
--- generated: a0b04f18bb5e
+-- generated: 8f56b8274e7c
 NS.RegisterNamedMob(22883, {
     name = "Aqueous Spawn",
     subtitle = "Water elemental",
@@ -121,7 +119,6 @@ NS.RegisterNamedMob(22883, {
         { "Status", "Killable" },
     },
     summary = [=[Aqueous Spawns are water elementals found in the Karabor Sewers in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40105,
@@ -147,7 +144,7 @@ NS.RegisterNamedMob(22883, {
 -- === END: 22883 ===
 
 -- === ENTRY: 23398 ===
--- generated: 6d5998f4fa26
+-- generated: 3eb0dc75c387
 NS.RegisterNamedMob(23398, {
     name = "Angered Soul Fragment",
     subtitle = "Wraith",
@@ -160,7 +157,6 @@ NS.RegisterNamedMob(23398, {
         { "Location", "Sanctuary of Shadows, Black Temple" },
     },
     summary = [=[Angered Soul Fragments are wraiths found in the Sanctuary of Shadows in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41986,
@@ -174,7 +170,7 @@ NS.RegisterNamedMob(23398, {
 -- === END: 23398 ===
 
 -- === ENTRY: 22847 ===
--- generated: fb374b3125c4
+-- generated: 6bb2d8818bcc
 NS.RegisterNamedMob(22847, {
     name = "Ashtongue Primalist",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -188,7 +184,6 @@ NS.RegisterNamedMob(22847, {
         { "Location", "Black Temple" },
     },
     summary = [=[Ashtongue Primalists are Broken found around the Sanctuary of Shadows in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41187,
@@ -230,7 +225,7 @@ NS.RegisterNamedMob(22847, {
 -- === END: 22847 ===
 
 -- === ENTRY: 23216 ===
--- generated: 7b111f28be42
+-- generated: 48b5880d405e
 NS.RegisterNamedMob(23216, {
     name = "Ashtongue Defender",
     subtitle = "Broken · Ashtongue tribe",
@@ -245,7 +240,6 @@ NS.RegisterNamedMob(23216, {
         { "Status", "Killable" },
     },
     summary = [=[Ashtongue Defenders are Broken found in Black Temple during the Shade of Akama encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41178,
@@ -273,7 +267,7 @@ NS.RegisterNamedMob(23216, {
 -- === END: 23216 ===
 
 -- === ENTRY: 23523 ===
--- generated: b2b39b965d5f
+-- generated: 5e6e3362b79a
 NS.RegisterNamedMob(23523, {
     name = "Ashtongue Elementalist",
     subtitle = "Broken · Ashtongue tribe",
@@ -288,7 +282,6 @@ NS.RegisterNamedMob(23523, {
         { "Status", "Killable" },
     },
     summary = [=[Ashtongue Elementalists are Broken found in Black Temple during the Shade of Akama encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42024,
@@ -334,7 +327,7 @@ NS.RegisterNamedMob(23421, {
 -- === END: 23421 ===
 
 -- === ENTRY: 23318 ===
--- generated: 7a0532b26eda
+-- generated: f060a2bb26e1
 NS.RegisterNamedMob(23318, {
     name = "Ashtongue Rogue",
     subtitle = "Broken · Ashtongue tribe",
@@ -349,7 +342,6 @@ NS.RegisterNamedMob(23318, {
         { "Status", "Killable" },
     },
     summary = [=[Ashtongue Rogues are Broken found in the Black Temple during the Shade of Akama encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41978,
@@ -374,7 +366,7 @@ NS.RegisterNamedMob(23318, {
 -- === END: 23318 ===
 
 -- === ENTRY: 23374 ===
--- generated: 5dfdb49f3244
+-- generated: 80582d956f93
 NS.RegisterNamedMob(23374, {
     name = "Ashtongue Stalker (Black Temple)",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -388,7 +380,6 @@ NS.RegisterNamedMob(23374, {
         { "Location", "Black Temple" },
     },
     summary = [=[Ashtongue Stalkers are Broken found in Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34654,
@@ -424,7 +415,7 @@ NS.RegisterNamedMob(23374, {
 -- === END: 23374 ===
 
 -- === ENTRY: 22844 ===
--- generated: 491edc0084c9
+-- generated: d476b4d1dc85
 NS.RegisterNamedMob(22844, {
     name = "Ashtongue Battlelord",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -443,7 +434,6 @@ NS.RegisterNamedMob(22844, {
 
         Killing him will result in +15 reputation with Ashtongue Deathsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -486,7 +476,7 @@ NS.RegisterNamedMob(22996, {
 -- === END: 22996 ===
 
 -- === ENTRY: 22878 ===
--- generated: 8d4c74fe5b87
+-- generated: 5f32f85ae6a2
 NS.RegisterNamedMob(22878, {
     name = "Aqueous Lord",
     subtitle = "Water elemental",
@@ -502,7 +492,6 @@ NS.RegisterNamedMob(22878, {
     summary = [=[
         Aqueous Lords are water elementals found in the Karabor Sewers in the Black Temple. They see through stealth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40100,
@@ -678,7 +667,7 @@ NS.RegisterNamedMob(22841, {
 -- === END: 22841 ===
 
 -- === ENTRY: 22845 ===
--- generated: 79a5fe3b1085
+-- generated: 398905d2601c
 NS.RegisterNamedMob(22845, {
     name = "Ashtongue Mystic (Black Temple)",
     subtitle = "Broken · Ashtongue Deathsworn",
@@ -699,7 +688,6 @@ NS.RegisterNamedMob(22845, {
 
         After Shade of Akama is defeated, they turn friendly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41185,
@@ -749,7 +737,7 @@ NS.RegisterNamedMob(22845, {
 -- === END: 22845 ===
 
 -- === ENTRY: 22881 ===
--- generated: e9a41d9dccb4
+-- generated: 4e91815e96a3
 NS.RegisterNamedMob(22881, {
     name = "Aqueous Surger",
     subtitle = "Water elemental",
@@ -763,7 +751,6 @@ NS.RegisterNamedMob(22881, {
         { "Status", "Killable" },
     },
     summary = [=[Aqueous Surgers are water elementals found in the Karabor Sewers in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40095,
@@ -777,7 +764,7 @@ NS.RegisterNamedMob(22881, {
 -- === END: 22881 ===
 
 -- === ENTRY: 23524 ===
--- generated: 10393ce812f3
+-- generated: 4440d8e78441
 NS.RegisterNamedMob(23524, {
     name = "Ashtongue Spiritbinder",
     subtitle = "Broken · Ashtongue tribe",
@@ -792,7 +779,6 @@ NS.RegisterNamedMob(23524, {
         { "Status", "Killable" },
     },
     summary = [=[Ashtongue Spiritbinders are Broken found in the Black Temple during the Shade of Akama encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42027,
@@ -866,7 +852,7 @@ NS.RegisterNamedMob(23319, {
 -- === END: 23319 ===
 
 -- === ENTRY: 22877 ===
--- generated: 54c23d192bc7
+-- generated: 43e378d8804a
 NS.RegisterNamedMob(22877, {
     name = "Coilskar Wrangler",
     subtitle = "Naga · Coilskar tribe",
@@ -885,7 +871,6 @@ NS.RegisterNamedMob(22877, {
 
         Coilskar Wranglers are naga found in the Karabor Sewers in the Black Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -936,7 +921,7 @@ NS.RegisterNamedMob(23239, {
 -- === END: 23239 ===
 
 -- === ENTRY: 22874 ===
--- generated: 98d1c1a356d7
+-- generated: 43455c168ed3
 NS.RegisterNamedMob(22874, {
     name = "Coilskar Harpooner (Black Temple)",
     subtitle = "Naga · Coilskar tribe",
@@ -951,7 +936,6 @@ NS.RegisterNamedMob(22874, {
         { "Status", "Killable" },
     },
     summary = [=[Coilskar Harpooners are naga found in the Karabor Sewers in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spear Throw (Physical)",
@@ -996,7 +980,7 @@ NS.RegisterNamedMob(22963, {
 -- === END: 22963 ===
 
 -- === ENTRY: 22876 ===
--- generated: 89c8fc35dac2
+-- generated: 4580c2861750
 NS.RegisterNamedMob(22876, {
     name = "Coilskar Soothsayer",
     subtitle = "Naga · Coilskar tribe",
@@ -1010,7 +994,6 @@ NS.RegisterNamedMob(22876, {
         { "Location", "Karabor Sewers, Black Temple" },
     },
     summary = [=[Coilskar Soothsayers are naga found in the Karabor Sewers in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Holy Nova",
@@ -1029,7 +1012,7 @@ NS.RegisterNamedMob(22876, {
 -- === END: 22876 ===
 
 -- === ENTRY: 23030 ===
--- generated: 445eebf6025a
+-- generated: 8df246fc60c0
 NS.RegisterNamedMob(23030, {
     name = "Dragonmaw Sky Stalker",
     subtitle = "Fel orc · Dragonmaw clan",
@@ -1043,7 +1026,6 @@ NS.RegisterNamedMob(23030, {
         { "Location", "Illidari Training Grounds, Black Temple" },
     },
     summary = [=[Dragonmaw Sky Stalkers are fel orcs found in the Illidari Training Grounds in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Immolation Arrow (Fire)",
@@ -1058,7 +1040,7 @@ NS.RegisterNamedMob(23030, {
 -- === END: 23030 ===
 
 -- === ENTRY: 22885 ===
--- generated: 724d38b04407
+-- generated: aa8b88e0753c
 NS.RegisterNamedMob(22885, {
     name = "Dragon Turtle (Black Temple)",
     subtitle = "Dragon turtle",
@@ -1072,7 +1054,6 @@ NS.RegisterNamedMob(22885, {
         { "Status", "Killable" },
     },
     summary = [=[Dragon Turtles are dragon turtles found in the Karabor Sewers in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40087,
@@ -1363,7 +1344,7 @@ NS.RegisterNamedMob(23235, {
 -- === END: 23235 ===
 
 -- === ENTRY: 22875 ===
--- generated: 9849100222b8
+-- generated: a5b6ec8dce3c
 NS.RegisterNamedMob(22875, {
     name = "Coilskar Sea-Caller (Black Temple)",
     subtitle = "Naga · Coilskar tribe",
@@ -1378,7 +1359,6 @@ NS.RegisterNamedMob(22875, {
         { "Status", "Killable" },
     },
     summary = [=[Coilskar Sea-Callers are naga found in the Karabor Sewers in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Forked Lightning",
@@ -1427,7 +1407,7 @@ NS.RegisterNamedMob(23222, {
 -- === END: 23222 ===
 
 -- === ENTRY: 22873 ===
--- generated: 2fb5fefe1439
+-- generated: 8dd0a3bde56c
 NS.RegisterNamedMob(22873, {
     name = "Coilskar General",
     subtitle = "Naga · Coilskar tribe",
@@ -1442,7 +1422,6 @@ NS.RegisterNamedMob(22873, {
         { "Status", "Killable" },
     },
     summary = [=[Coilskar Generals are naga found in the Karabor Sewers in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40080,
@@ -1463,7 +1442,7 @@ NS.RegisterNamedMob(22873, {
 -- === END: 22873 ===
 
 -- === ENTRY: 23196 ===
--- generated: 498476450742
+-- generated: 147b36632ca4
 NS.RegisterNamedMob(23196, {
     name = "Bonechewer Behemoth",
     subtitle = "Fel orc · Bonechewer clan",
@@ -1481,7 +1460,6 @@ NS.RegisterNamedMob(23196, {
 
         Bonechewer Behemoths are giant fel orcs found in the Halls of Anguish in the Black Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Behemoth Charge (Physical)",
@@ -1508,7 +1486,7 @@ NS.RegisterNamedMob(23196, {
 -- === END: 23196 ===
 
 -- === ENTRY: 22965 ===
--- generated: 44250398f91e
+-- generated: 312e755fd0ac
 NS.RegisterNamedMob(22965, {
     name = "Devoted Steward",
     subtitle = "Human · Illidari",
@@ -1523,7 +1501,6 @@ NS.RegisterNamedMob(22965, {
         { "Status", "Killable" },
     },
     summary = [=[Devoted Stewards are humans found in the Den of Mortal Delights in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41389,
@@ -1542,7 +1519,7 @@ NS.RegisterNamedMob(22965, {
 -- === END: 22965 ===
 
 -- === ENTRY: 22955 ===
--- generated: 96740a3cb52c
+-- generated: ec86fdef6070
 NS.RegisterNamedMob(22955, {
     name = "Charming Patron",
     subtitle = "Human",
@@ -1562,7 +1539,6 @@ NS.RegisterNamedMob(22955, {
 
         They are one of the few NPCs to reuse High Inquisitor Whitemane's unique skin texture.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41346,
@@ -1610,7 +1586,7 @@ NS.RegisterNamedMob(23223, {
 -- === END: 23223 ===
 
 -- === ENTRY: 22952 ===
--- generated: cdba9e12db27
+-- generated: 07784a35b378
 NS.RegisterNamedMob(22952, {
     name = "Veras Darkshadow",
     subtitle = "Blood elf · Illidari",
@@ -1627,7 +1603,6 @@ NS.RegisterNamedMob(22952, {
     summary = [=[
         Veras Darkshadow is a blood elf boss in the Black Temple in Shadowmoon Valley. He is the rogue classed member of the Illidari Council. He specializes in assassination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41341,
@@ -1685,7 +1660,7 @@ NS.RegisterNamedMob(22952, {
 -- === END: 22952 ===
 
 -- === ENTRY: 23028 ===
--- generated: a97282a610bb
+-- generated: 500000143eb8
 NS.RegisterNamedMob(23028, {
     name = "Bonechewer Taskmaster",
     subtitle = "Fel orc · Bonechewer clan",
@@ -1699,7 +1674,6 @@ NS.RegisterNamedMob(23028, {
         { "Location", "Illidari Training Grounds, Black Temple" },
     },
     summary = [=[Bonechewer Taskmasters are fel orcs found in the Illidari Training Grounds in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fury (Shadow)",
@@ -1720,7 +1694,7 @@ NS.RegisterNamedMob(23028, {
 -- === END: 23028 ===
 
 -- === ENTRY: 23236 ===
--- generated: 04923fba9a21
+-- generated: d021697cf77b
 NS.RegisterNamedMob(23236, {
     name = "Bonechewer Shield Disciple",
     subtitle = "Fel orc · Bonechewer clan",
@@ -1738,7 +1712,6 @@ NS.RegisterNamedMob(23236, {
 
         Bonechewer Shield Disciples are fel orcs found in the Halls of Anguish in the Black Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Intervene (Physical)",
@@ -1767,7 +1740,7 @@ NS.RegisterNamedMob(23236, {
 -- === END: 23236 ===
 
 -- === ENTRY: 22869 ===
--- generated: 23e8dbe21f85
+-- generated: 6c67821861e8
 NS.RegisterNamedMob(22869, {
     name = "Illidari Boneslicer",
     subtitle = "Satyr · Illidari",
@@ -1786,7 +1759,6 @@ NS.RegisterNamedMob(22869, {
 
         This mob can be trapped by hunters, but the amount of AOE and similar in the ensuing fight will usually cause it to break early. If trying to trap, pull it behind the wall leading to Supremus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cloak of Shadows",
@@ -1811,7 +1783,7 @@ NS.RegisterNamedMob(22869, {
 -- === END: 22869 ===
 
 -- === ENTRY: 23469 ===
--- generated: b09bb90232e2
+-- generated: ffc89746b0ed
 NS.RegisterNamedMob(23469, {
     name = "Enslaved Soul",
     subtitle = "Wraith",
@@ -1824,7 +1796,6 @@ NS.RegisterNamedMob(23469, {
         { "Location", "Sanctuary of Shadows, Black Temple" },
     },
     summary = [=[Enslaved Souls are wraiths located in the Sanctuary of Shadows in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41542,
@@ -1838,7 +1809,7 @@ NS.RegisterNamedMob(23469, {
 -- === END: 23469 ===
 
 -- === ENTRY: 22949 ===
--- generated: 742443cb12b5
+-- generated: 655dfd35ccbf
 NS.RegisterNamedMob(22949, {
     name = "Gathios the Shatterer",
     subtitle = "Blood elf · Illidari",
@@ -1855,7 +1826,6 @@ NS.RegisterNamedMob(22949, {
     summary = [=[
         Gathios the Shatterer is a boss in the Black Temple in Shadowmoon Valley. He is a paladin and also one of the four members of the high Illidari Council.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41341,
@@ -1973,7 +1943,7 @@ NS.RegisterNamedMob(23337, {
 -- === END: 23337 ===
 
 -- === ENTRY: 23330 ===
--- generated: 8c3cf06a74a0
+-- generated: f032b18c3530
 NS.RegisterNamedMob(23330, {
     name = "Dragonmaw Wind Reaver",
     subtitle = "Fel orc · Dragonmaw clan",
@@ -1987,7 +1957,6 @@ NS.RegisterNamedMob(23330, {
         { "Location", "Illidari Training Grounds, Black Temple" },
     },
     summary = [=[Dragonmaw Wind Reavers are fel orcs located in the Illidari Training Grounds in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40876,
@@ -2015,7 +1984,7 @@ NS.RegisterNamedMob(23330, {
 -- === END: 23330 ===
 
 -- === ENTRY: 22853 ===
--- generated: 01308453554e
+-- generated: 6c50660daa77
 NS.RegisterNamedMob(22853, {
     name = "Illidari Defiler",
     subtitle = "Satyr",
@@ -2033,7 +2002,6 @@ NS.RegisterNamedMob(22853, {
 
         This mob can be trapped by hunters, but the amount of AOE and similar in the ensuing fight will usually cause it to break early. If trying to trap, pull it behind the wall leading to Supremus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Banish",
@@ -2058,7 +2026,7 @@ NS.RegisterNamedMob(22853, {
 -- === END: 22853 ===
 
 -- === ENTRY: 22954 ===
--- generated: d06379c56108
+-- generated: 752e8dd13203
 NS.RegisterNamedMob(22954, {
     name = "Illidari Fearbringer",
     subtitle = "Terrorguard · Illidari",
@@ -2073,7 +2041,6 @@ NS.RegisterNamedMob(22954, {
         { "Status", "Killable" },
     },
     summary = [=[Illidari Fearbringers are terrorguards found in the Illidari Training Grounds in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Illidari Flames (Fire)",
@@ -2096,7 +2063,7 @@ NS.RegisterNamedMob(22954, {
 -- === END: 22954 ===
 
 -- === ENTRY: 22871 ===
--- generated: 3592ac78b4c1
+-- generated: 3452f091127e
 NS.RegisterNamedMob(22871, {
     name = "Teron Gorefiend (tactics)",
     subtitle = "Undead",
@@ -2114,7 +2081,6 @@ NS.RegisterNamedMob(22871, {
 
         Teron Gorefiend is a boss in the Black Temple. The fight is basically a DPS race, with a twist. Killing Gorefiend is a prerequisite for opening the door leading to Mother Shahraz. He's usually killed fourth when clearing BT.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow of Death",
@@ -2298,7 +2264,7 @@ NS.RegisterNamedMob(22871, {
 -- === END: 22871 ===
 
 -- === ENTRY: 23426 ===
--- generated: da27b688351c
+-- generated: 51a61a599a8d
 NS.RegisterNamedMob(23426, {
     name = "Illidari Council",
     subtitle = "Blood elf",
@@ -2314,7 +2280,6 @@ NS.RegisterNamedMob(23426, {
     summary = [=[
         The Illidari Council is a group of four blood elf bosses in the Black Temple. The fight is comparable to High King Maulgar since it sports a difficult pull and a rather chaotic battle for survival, which requires high situational awareness and fast reflexes from all raid members.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blessings",
@@ -2614,7 +2579,7 @@ NS.RegisterNamedMob(23426, {
 -- === END: 23426 ===
 
 -- === ENTRY: 23401 ===
--- generated: d83990bef1f2
+-- generated: c09a01429e27
 NS.RegisterNamedMob(23401, {
     name = "Hungering Soul Fragment",
     subtitle = "Wraith",
@@ -2628,7 +2593,6 @@ NS.RegisterNamedMob(23401, {
         { "Location", "Shrine of Lost Souls, Black Temple" },
     },
     summary = [=[Hungering Soul Fragments are wraiths located in the Sanctuary of Shadows in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41248,
@@ -2642,7 +2606,7 @@ NS.RegisterNamedMob(23401, {
 -- === END: 23401 ===
 
 -- === ENTRY: 23402 ===
--- generated: cce62101af90
+-- generated: 75502c41288e
 NS.RegisterNamedMob(23402, {
     name = "Illidari Battle-mage",
     subtitle = "Blood elf · Illidari",
@@ -2657,7 +2621,6 @@ NS.RegisterNamedMob(23402, {
         { "Status", "Killable" },
     },
     summary = [=[Illidari Battle-mages are blood elves found at the Grand Promenade in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball (Fire)",
@@ -2686,7 +2649,7 @@ NS.RegisterNamedMob(23402, {
 -- === END: 23402 ===
 
 -- === ENTRY: 22997 ===
--- generated: ccb4565759ec
+-- generated: ef43235ef1b5
 NS.RegisterNamedMob(22997, {
     name = "Flame of Azzinoth",
     subtitle = "Entropic elemental",
@@ -2703,7 +2666,6 @@ NS.RegisterNamedMob(22997, {
 
         It gives 15 reputation from the Ashtongue Deathsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Blast",
@@ -2722,7 +2684,7 @@ NS.RegisterNamedMob(22997, {
 -- === END: 22997 ===
 
 -- === ENTRY: 23400 ===
--- generated: 229eb4aefe25
+-- generated: 3f369ea791c7
 NS.RegisterNamedMob(23400, {
     name = "Illidari Archon",
     subtitle = "Blood elf · Illidari",
@@ -2738,7 +2700,6 @@ NS.RegisterNamedMob(23400, {
     summary = [=[
         Illidari Archons are Illidari blood elves that can be encountered on the Grand Promenade of the Black Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41372,
@@ -2785,7 +2746,7 @@ NS.RegisterNamedMob(23400, {
 -- === END: 23400 ===
 
 -- === ENTRY: 22960 ===
--- generated: 3b378329011b
+-- generated: 7cebd64e5426
 NS.RegisterNamedMob(22960, {
     name = "Dragonmaw Wyrmcaller",
     subtitle = "Orc · Dragonmaw clan",
@@ -2802,7 +2763,6 @@ NS.RegisterNamedMob(22960, {
     summary = [=[
         Dragonmaw Wyrmcallers are orcs found in the Illidari Training Grounds in the Black Temple. They can call for help from the surrounding dragon riders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave (Physical)",
@@ -2833,7 +2793,7 @@ NS.RegisterNamedMob(22960, {
 -- === END: 22960 ===
 
 -- === ENTRY: 23397 ===
--- generated: 84136aaa215a
+-- generated: 100d41da4ac3
 NS.RegisterNamedMob(23397, {
     name = "Illidari Blood Lord",
     subtitle = "Blood elf · Illidari",
@@ -2852,7 +2812,6 @@ NS.RegisterNamedMob(23397, {
 
         Illidari Blood Lords are blood elves found at the Grand Promenade in the Black Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41367,
@@ -2882,7 +2841,7 @@ NS.RegisterNamedMob(23397, {
 -- === END: 23397 ===
 
 -- === ENTRY: 23403 ===
--- generated: 353299c92c5d
+-- generated: d2e417b9bbca
 NS.RegisterNamedMob(23403, {
     name = "Illidari Assassin",
     subtitle = "Blood elf · Illidari",
@@ -2897,7 +2856,6 @@ NS.RegisterNamedMob(23403, {
         { "Status", "Killable" },
     },
     summary = [=[Illidari Assassins are blood elves found at the Grand Promenade in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Paralyzing Poison (Nature)",
@@ -3004,7 +2962,7 @@ NS.RegisterNamedMob(23389, {
 -- === END: 23389 ===
 
 -- === ENTRY: 22882 ===
--- generated: 26fe58551658
+-- generated: bd733c73082d
 NS.RegisterNamedMob(22882, {
     name = "Shadowmoon Deathshaper",
     subtitle = "Fel orc · Illidari, Shadowmoon clan",
@@ -3021,7 +2979,6 @@ NS.RegisterNamedMob(22882, {
     summary = [=[
         Shadowmoon Deathshapers are fel orcs located in Gorefiend's Vigil in the Black Temple. They can be found in groups with Shadowmoon Blood Mages, channeling beams of magic into skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41070,
@@ -3102,7 +3059,7 @@ NS.RegisterNamedMob(22880, {
 -- === END: 22880 ===
 
 -- === ENTRY: 22855 ===
--- generated: b2b389cac2f2
+-- generated: 256cbb335f6a
 NS.RegisterNamedMob(22855, {
     name = "Illidari Nightlord",
     subtitle = "Nathrezim · Illidari",
@@ -3119,7 +3076,6 @@ NS.RegisterNamedMob(22855, {
     summary = [=[
         Illidari Nightlords are nathrezim loyal to Illidan. They are located in the Black Temple. Killing them will grant 15 reputation with the Ashtongue Deathsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39647,
@@ -3154,7 +3110,7 @@ NS.RegisterNamedMob(22855, {
 -- === END: 22855 ===
 
 -- === ENTRY: 23375 ===
--- generated: 55bf4ddc3fcc
+-- generated: 6130317fb6fd
 NS.RegisterNamedMob(23375, {
     name = "Shadow Demon",
     subtitle = "Observer",
@@ -3170,7 +3126,6 @@ NS.RegisterNamedMob(23375, {
     summary = [=[
         Shadow Demons are observers that spawn during phase 4 of the fight against Illidan Stormrage at the Temple Summit in the Black Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41080,
@@ -3189,7 +3144,7 @@ NS.RegisterNamedMob(23375, {
 -- === END: 23375 ===
 
 -- === ENTRY: 22962 ===
--- generated: 676a813c3d89
+-- generated: c573755e7cc1
 NS.RegisterNamedMob(22962, {
     name = "Mistress of Woe",
     subtitle = "Shivarra · Illidari",
@@ -3204,7 +3159,6 @@ NS.RegisterNamedMob(22962, {
         { "Status", "Killable" },
     },
     summary = [=[Mistresses of Woe are shivarra found in the Den of Mortal Delights in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41351,
@@ -3239,7 +3193,7 @@ NS.RegisterNamedMob(23232, {
 -- === END: 23232 ===
 
 -- === ENTRY: 22945 ===
--- generated: 3c0deff71e13
+-- generated: 098f27aca280
 NS.RegisterNamedMob(22945, {
     name = "Shadowmoon Blood Mage",
     subtitle = "Fel orc",
@@ -3254,7 +3208,6 @@ NS.RegisterNamedMob(22945, {
     summary = [=[
         Shadowmoon Blood Mages are fel orcs found in the Black Temple. They use blood magic. Killing one will grant 15 reputation with Ashtongue Deathsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Siphon",
@@ -3271,7 +3224,7 @@ NS.RegisterNamedMob(22945, {
 -- === END: 22945 ===
 
 -- === ENTRY: 23498 ===
--- generated: c90b70d7463e
+-- generated: 2a474b6654d2
 NS.RegisterNamedMob(23498, {
     name = "Parasitic Shadowfiend",
     subtitle = "Fleshbeast",
@@ -3286,7 +3239,6 @@ NS.RegisterNamedMob(23498, {
     summary = [=[
         Parasitic Shadowfiends are fleshbeasts that spawn during the Illidan Stormrage encounter at the Temple Summit in the Black Temple. Illidan summoned them from the Twisting Nether.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41914,
@@ -3300,7 +3252,7 @@ NS.RegisterNamedMob(23498, {
 -- === END: 23498 ===
 
 -- === ENTRY: 23339 ===
--- generated: 9e04144c35c1
+-- generated: e121e3ad3818
 NS.RegisterNamedMob(23339, {
     name = "Illidari Heartseeker",
     subtitle = "Satyr · Illidari",
@@ -3319,7 +3271,6 @@ NS.RegisterNamedMob(23339, {
 
         This mob can be trapped by hunters, but the amount of AOE and similar in the ensuing fight will usually cause it to break early. If trying to trap, pull it behind the wall leading to Supremus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41170,
@@ -3352,7 +3303,7 @@ NS.RegisterNamedMob(23339, {
 -- === END: 23339 ===
 
 -- === ENTRY: 22951 ===
--- generated: 6662ea4ebeb3
+-- generated: 675bd757e84f
 NS.RegisterNamedMob(22951, {
     name = "Lady Malande",
     subtitle = "Blood elf · Illidari",
@@ -3369,7 +3320,6 @@ NS.RegisterNamedMob(22951, {
     summary = [=[
         Lady Malande is a blood elf priest and a boss located in Black Temple in Shadowmoon Valley. She is also a member of the Illidari Council.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41341,
@@ -3430,7 +3380,7 @@ NS.RegisterNamedMob(22951, {
 -- === END: 22951 ===
 
 -- === ENTRY: 22957 ===
--- generated: f32a258e0cca
+-- generated: c61ca7a013b1
 NS.RegisterNamedMob(22957, {
     name = "Mistress of Dementia",
     subtitle = "Shivarra · Illidari",
@@ -3447,7 +3397,6 @@ NS.RegisterNamedMob(22957, {
     summary = [=[
         Mistress of Dementia are shivarra found in the Den of Mortal Delights in the Black Temple. They spawn an Image of Dementia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41397,
@@ -3468,7 +3417,7 @@ NS.RegisterNamedMob(22957, {
 -- === END: 22957 ===
 
 -- === ENTRY: 22887 ===
--- generated: 98df5e1457d8
+-- generated: 3e778f408fea
 NS.RegisterNamedMob(22887, {
     name = "High Warlord Naj'entus",
     subtitle = "Naga lord · Illidan's Naga, Coilskar tribe, Illidari",
@@ -3489,7 +3438,6 @@ NS.RegisterNamedMob(22887, {
 
         The fight is a gear check, requiring high stamina on the whole raid and well-equipped healers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Impaling Spine",
@@ -3636,7 +3584,7 @@ NS.RegisterNamedMob(22887, {
 -- === END: 22887 ===
 
 -- === ENTRY: 22884 ===
--- generated: ffa57a1c496b
+-- generated: df09b66db348
 NS.RegisterNamedMob(22884, {
     name = "Leviathan",
     subtitle = "Hydra · Illidan's Naga, Illidan's forces",
@@ -3655,7 +3603,6 @@ NS.RegisterNamedMob(22884, {
 
         The dark green water in the Black Temple's sewer system gives these hydras their distinctive color.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40079,
@@ -3681,7 +3628,7 @@ NS.RegisterNamedMob(22884, {
 -- === END: 22884 ===
 
 -- === ENTRY: 22956 ===
--- generated: 54b4f75c4f59
+-- generated: 9e50d0bf8d51
 NS.RegisterNamedMob(22956, {
     name = "Priestess of Torment (Black Temple)",
     subtitle = "Sayaad · Illidari",
@@ -3700,7 +3647,6 @@ NS.RegisterNamedMob(22956, {
 
         Priestesses of Torment are sayaad found in the Den of Mortal Delights in the Black Temple. Brutal and unforgiving when it comes to bringing pain to their enemies, they can be found souly linked with a Priestess of Delight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lash of Pain",
@@ -3748,7 +3694,7 @@ NS.RegisterNamedMob(23086, {
 -- === END: 23086 ===
 
 -- === ENTRY: 22964 ===
--- generated: ab991849a914
+-- generated: 950198478c1b
 NS.RegisterNamedMob(22964, {
     name = "Priestess of Delight (Black Temple)",
     subtitle = "Sayaad · Illidari",
@@ -3767,7 +3713,6 @@ NS.RegisterNamedMob(22964, {
 
         Priestesses of Delight are sayaad found in the Den of Mortal Delights in the Black Temple. These succubi are always found walking among the temple in packs with the brutal Priestess of Torment.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41378,
@@ -3796,7 +3741,7 @@ NS.RegisterNamedMob(22964, {
 -- === END: 22964 ===
 
 -- === ENTRY: 23394 ===
--- generated: 2f43db5d7d46
+-- generated: 5cb0908430b0
 NS.RegisterNamedMob(23394, {
     name = "Promenade Sentinel",
     subtitle = "Arcane golem · Illidari",
@@ -3814,7 +3759,6 @@ NS.RegisterNamedMob(23394, {
 
         Promenade Sentinels are arcane golems found at the Grand Promenade in the Black Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "L1 Arcane Charge (Arcane)",
@@ -3839,7 +3783,7 @@ NS.RegisterNamedMob(23394, {
 -- === END: 23394 ===
 
 -- === ENTRY: 23436 ===
--- generated: 75ee1451f375
+-- generated: a150497c6086
 NS.RegisterNamedMob(23436, {
     name = "Image of Dementia",
     subtitle = "Shivarra",
@@ -3854,7 +3798,6 @@ NS.RegisterNamedMob(23436, {
     summary = [=[
         Images of Dementia are shivarra summoned by Mistresses of Dementia at the Den of Mortal Delights in the Black Temple. They will perform a Whirlwind attack for 15 seconds, and will then disappear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41399,
@@ -3980,7 +3923,7 @@ NS.RegisterNamedMob(22898, {
 -- === END: 22898 ===
 
 -- === ENTRY: 22947 ===
--- generated: 87ca9039f4b5
+-- generated: 69b7b3c13473
 NS.RegisterNamedMob(22947, {
     name = "Mother Shahraz",
     subtitle = "Shivarra",
@@ -3996,7 +3939,6 @@ NS.RegisterNamedMob(22947, {
     summary = [=[
         Mother Shahraz is a shivarra boss located in the Den of Mortal Delights in the Black Temple. Besides requiring high amounts of shadow resistance, the fight is rather basic tank and spank. All previous bosses (Shade of Akama, Teron Gorefiend, Reliquary of Souls, and Gurtogg Bloodboil) need to be killed before the door to Mother Shahraz opens. She must be killed before the raid can gain access to the Illidari Council. Given her location, quotes, and abilities, it can be surmised that she is the leader of the concubines in Black Temple and probably even a concubine herself.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fatal Attraction",
@@ -4150,7 +4092,7 @@ NS.RegisterNamedMob(22947, {
 -- === END: 22947 ===
 
 -- === ENTRY: 22950 ===
--- generated: 4321d675217b
+-- generated: 62e70efeb962
 NS.RegisterNamedMob(22950, {
     name = "High Nethermancer Zerevor",
     subtitle = "Blood elf · Illidari",
@@ -4167,7 +4109,6 @@ NS.RegisterNamedMob(22950, {
     summary = [=[
         High Nethermancer Zerevor is a blood elf boss located in the Chamber of Command in the Black Temple. He is also a member of the fearsome Illidari Council.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41483,
@@ -4227,7 +4168,7 @@ NS.RegisterNamedMob(22950, {
 -- === END: 22950 ===
 
 -- === ENTRY: 22953 ===
--- generated: d38b227db110
+-- generated: 4e271e1ac258
 NS.RegisterNamedMob(22953, {
     name = "Wrathbone Flayer",
     subtitle = "Skeleton",
@@ -4245,7 +4186,6 @@ NS.RegisterNamedMob(22953, {
 
         Killing them will reward 15 reputation with Ashtongue Deathsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -4309,7 +4249,7 @@ NS.RegisterNamedMob(22946, {
 -- === END: 22946 ===
 
 -- === ENTRY: 23018 ===
--- generated: 297c2e78cc1c
+-- generated: cb9cfabefca9
 NS.RegisterNamedMob(23018, {
     name = "Shadowmoon Houndmaster",
     subtitle = "Fel orc",
@@ -4322,7 +4262,6 @@ NS.RegisterNamedMob(23018, {
         { "Location", "Black Temple" },
     },
     summary = [=[Shadowmoon Houndmasters are fel orcs found in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flare",
@@ -4684,7 +4623,7 @@ NS.RegisterNamedMob(22917, {
 -- === END: 22917 ===
 
 -- === ENTRY: 23399 ===
--- generated: dfafb5fb58b4
+-- generated: 2575ebce2292
 NS.RegisterNamedMob(23399, {
     name = "Suffering Soul Fragment",
     subtitle = "Wraith",
@@ -4699,7 +4638,6 @@ NS.RegisterNamedMob(23399, {
         { "Status", "Killable" },
     },
     summary = [=[Suffering Soul Fragments are wraiths found at the Shrine of Lost Souls in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41245,
@@ -4723,7 +4661,7 @@ NS.RegisterNamedMob(23399, {
 -- === END: 23399 ===
 
 -- === ENTRY: 23083 ===
--- generated: 4740bfbaa891
+-- generated: 69cd1ef13ee3
 NS.RegisterNamedMob(23083, {
     name = "Shadowmoon Riding Hound",
     subtitle = "Wolf · Shadowmoon clan, Illidari",
@@ -4740,7 +4678,6 @@ NS.RegisterNamedMob(23083, {
     summary = [=[
         Shadowmoon Riding Hounds are wolves found at Gorefiend's Vigil in the Black Temple. They are ridden by Shadowmoon Houndmasters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41092,
@@ -4837,7 +4774,7 @@ NS.RegisterNamedMob(22879, {
 -- === END: 22879 ===
 
 -- === ENTRY: 22939 ===
--- generated: 9fe21f68e70d
+-- generated: fd123d262a65
 NS.RegisterNamedMob(22939, {
     name = "Temple Acolyte",
     subtitle = "Blood elf · Illidari",
@@ -4856,7 +4793,6 @@ NS.RegisterNamedMob(22939, {
 
         Temple Acolytes are blood elves located in the Den of Mortal Delights in the Black Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41338,
@@ -4903,7 +4839,7 @@ NS.RegisterNamedMob(22848, {
 -- === END: 22848 ===
 
 -- === ENTRY: 23109 ===
--- generated: 67ae58bc9d5e
+-- generated: b58d91c2fff4
 NS.RegisterNamedMob(23109, {
     name = "Vengeful Spirit",
     subtitle = "Wraith",
@@ -4916,7 +4852,6 @@ NS.RegisterNamedMob(23109, {
         { "Location", "Halls of Anguish, Black Temple" },
     },
     summary = [=[Vengeful Spirits are wraiths found in the Halls of Anguish in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spirit Strike",
@@ -4955,7 +4890,7 @@ NS.RegisterNamedMob(23109, {
 -- === END: 23109 ===
 
 -- === ENTRY: 23111 ===
--- generated: 1cf8c1819966
+-- generated: af2ff69a64c1
 NS.RegisterNamedMob(23111, {
     name = "Shadowy Construct",
     subtitle = "Bone golem",
@@ -4968,7 +4903,6 @@ NS.RegisterNamedMob(23111, {
         { "Location", "Halls of Anguish, Black Temple" },
     },
     summary = [=[Shadowy Constructs are bone golems found in the Halls of Anguish in the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40327,

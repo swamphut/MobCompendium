@@ -43,7 +43,7 @@ NS.RegisterNamedMob(17722, {
 -- === END: 17722 ===
 
 -- === ENTRY: 21696 ===
--- generated: c11ae813fd55
+-- generated: 7bf26a36bb8f
 NS.RegisterNamedMob(21696, {
     name = "Steam Surger",
     subtitle = "Water elemental",
@@ -56,7 +56,6 @@ NS.RegisterNamedMob(21696, {
         { "Location", "The Steamvault" },
     },
     summary = [=[Steam Surgers are water elementals found in the Steamvault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37252,
@@ -70,7 +69,7 @@ NS.RegisterNamedMob(21696, {
 -- === END: 21696 ===
 
 -- === ENTRY: 21338 ===
--- generated: 14662792b477
+-- generated: 6f888e3ff99d
 NS.RegisterNamedMob(21338, {
     name = "Coilfang Leper",
     subtitle = "Leper gnome · Coilfang tribe",
@@ -85,7 +84,6 @@ NS.RegisterNamedMob(21338, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Lepers are leper gnomes found in the Steamvault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -140,7 +138,7 @@ NS.RegisterNamedMob(21338, {
 -- === END: 21338 ===
 
 -- === ENTRY: 17797 ===
--- generated: 84c9e76976a1
+-- generated: 89e1156d8db8
 NS.RegisterNamedMob(17797, {
     name = "Hydromancer Thespia",
     subtitle = "Naga · Coilfang tribe",
@@ -155,7 +153,6 @@ NS.RegisterNamedMob(17797, {
         { "Status", "Killable" },
     },
     summary = [=[Hydromancer Thespia is the first boss of the Steamvault in Coilfang Reservoir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enveloping Winds",
@@ -244,7 +241,7 @@ NS.RegisterNamedMob(17797, {
 -- === END: 17797 ===
 
 -- === ENTRY: 17798 ===
--- generated: 3cfe5927b4a2
+-- generated: cdc89a571eaf
 NS.RegisterNamedMob(17798, {
     name = "Warlord Kalithresh",
     subtitle = "Naga · Illidan's Naga, Coilfang tribe, Illidari",
@@ -259,7 +256,6 @@ NS.RegisterNamedMob(17798, {
         { "Status", "Deceased (lore), killable (WoW)" },
     },
     summary = [=[Warlord Kalitresh is the third and final boss of the Steamvault in Coilfang Reservoir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Naga Distiller",
@@ -472,7 +468,7 @@ NS.RegisterNamedMob(17801, {
 -- === END: 17801 ===
 
 -- === ENTRY: 17721 ===
--- generated: 84940be80d30
+-- generated: 55d6c295e6d1
 NS.RegisterNamedMob(17721, {
     name = "Coilfang Engineer",
     subtitle = "Naga · Coilfang tribe",
@@ -487,7 +483,6 @@ NS.RegisterNamedMob(17721, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Engineers are naga found in the Steamvault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bomb",
@@ -514,7 +509,7 @@ NS.RegisterNamedMob(17721, {
 -- === END: 17721 ===
 
 -- === ENTRY: 17805 ===
--- generated: d57f667d8fbe
+-- generated: 1fdfd785b7b6
 NS.RegisterNamedMob(17805, {
     name = "Coilfang Slavemaster",
     subtitle = "Naga · Coilfang tribe",
@@ -529,7 +524,6 @@ NS.RegisterNamedMob(17805, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Slavemasters are naga located in the Steamvault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call Slaves",
@@ -552,7 +546,7 @@ NS.RegisterNamedMob(17805, {
 -- === END: 17805 ===
 
 -- === ENTRY: 17796 ===
--- generated: a1f6fb52ec7e
+-- generated: 9d8638027dd0
 NS.RegisterNamedMob(17796, {
     name = "Mekgineer Steamrigger",
     subtitle = "Leper gnome · Coilfang tribe (hired)",
@@ -569,7 +563,6 @@ NS.RegisterNamedMob(17796, {
     summary = [=[
         Mekgineer Steamrigger is the second boss in The Steamvault of Coilfang Reservoir. It is a large bipedal robot controlled by leper gnomes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35107,
@@ -694,7 +687,7 @@ NS.RegisterNamedMob(17917, {
 -- === END: 17917 ===
 
 -- === ENTRY: 17803 ===
--- generated: ecb1543868e9
+-- generated: e699728abefd
 NS.RegisterNamedMob(17803, {
     name = "Coilfang Oracle",
     subtitle = "Naga · Coilfang tribe",
@@ -709,7 +702,6 @@ NS.RegisterNamedMob(17803, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Oracles are naga located in the Steamvault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Shock",
@@ -747,7 +739,7 @@ NS.RegisterNamedMob(17803, {
 -- === END: 17803 ===
 
 -- === ENTRY: 21695 ===
--- generated: d4cb9bcb99cf
+-- generated: 7126468eebbd
 NS.RegisterNamedMob(21695, {
     name = "Tidal Surger",
     subtitle = "Water elemental",
@@ -760,7 +752,6 @@ NS.RegisterNamedMob(21695, {
         { "Location", "The Steamvault" },
     },
     summary = [=[Tidal Surgers are water elementals found in the Steamvault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15531,
@@ -781,7 +772,7 @@ NS.RegisterNamedMob(21695, {
 -- === END: 21695 ===
 
 -- === ENTRY: 17954 ===
--- generated: 972a935c5a53
+-- generated: 9d5bb49a982e
 NS.RegisterNamedMob(17954, {
     name = "Naga Distiller",
     subtitle = "Named Creature",
@@ -795,7 +786,6 @@ NS.RegisterNamedMob(17954, {
     summary = [=[
         Naga Distillers are located in the Steamvault. They are used by Warlord Kalithresh to empower himself and can be destroyed. Non-interactive versions are also found throughout Coilskar Point in Shadowmoon Valley
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Warlord's Rage",
@@ -810,7 +800,7 @@ NS.RegisterNamedMob(17954, {
 -- === END: 17954 ===
 
 -- === ENTRY: 21694 ===
--- generated: 3f5030a27faa
+-- generated: 49c33974fc87
 NS.RegisterNamedMob(21694, {
     name = "Bog Overlord",
     subtitle = "Fungal giant",
@@ -824,7 +814,6 @@ NS.RegisterNamedMob(21694, {
         { "Status", "Killable" },
     },
     summary = [=[Bog Overlords are fungal giants found in the Steamvault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37266,
@@ -895,7 +884,7 @@ NS.RegisterNamedMob(17802, {
 -- === END: 17802 ===
 
 -- === ENTRY: 17799 ===
--- generated: 0637201373c5
+-- generated: 84470245dc22
 NS.RegisterNamedMob(17799, {
     name = "Dreghood Slave",
     subtitle = "Broken · Dreghood tribe",
@@ -911,7 +900,6 @@ NS.RegisterNamedMob(17799, {
     summary = [=[
         Dreghood Slaves can be found in the Steamvault. These creatures will come to the aid of nearby Coilfang Slavemasters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -925,7 +913,7 @@ NS.RegisterNamedMob(17799, {
 -- === END: 17799 ===
 
 -- === ENTRY: 17800 ===
--- generated: 37e694839c93
+-- generated: e563a06ada82
 NS.RegisterNamedMob(17800, {
     name = "Coilfang Myrmidon",
     subtitle = "Naga · Coilfang tribe",
@@ -944,7 +932,6 @@ NS.RegisterNamedMob(17800, {
 
         Coilfang Myrmidons are naga found in the Steamvault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -986,7 +973,7 @@ NS.RegisterNamedMob(17800, {
 -- === END: 17800 ===
 
 -- === ENTRY: 17951 ===
--- generated: ba8479793c65
+-- generated: d2a59fe5b075
 NS.RegisterNamedMob(17951, {
     name = "Steamrigger Mechanic",
     subtitle = "Leper gnome",
@@ -999,7 +986,6 @@ NS.RegisterNamedMob(17951, {
         { "Location", "Steamvault" },
     },
     summary = [=[Steamrigger Mechanics are leper gnomes found in the Steamvault.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31532,

@@ -24,7 +24,7 @@ NS.RegisterNamedMob(60400, {
 -- === END: 60400 ===
 
 -- === ENTRY: 60396 ===
--- generated: 60e13413c6d0
+-- generated: 6912a2f74ad9
 NS.RegisterNamedMob(60396, {
     name = "Emperor's Rage",
     subtitle = "Mogu",
@@ -38,7 +38,6 @@ NS.RegisterNamedMob(60396, {
         { "Status", "Killable" },
     },
     summary = [=[The Emperor's Rage are mogu created from the Forge of the Endless in the Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116525,
@@ -56,7 +55,7 @@ NS.RegisterNamedMob(60396, {
 -- === END: 60396 ===
 
 -- === ENTRY: 60009 ===
--- generated: 0bf1a5f8505a
+-- generated: c753144a188e
 NS.RegisterNamedMob(60009, {
     name = "Feng the Accursed",
     subtitle = "Mogu",
@@ -72,7 +71,6 @@ NS.RegisterNamedMob(60009, {
     summary = [=[
         Feng the Accursed, formerly known as Feng Shri, is the second boss in Mogu'shan Vaults. He is a spirit awakened after the death of the Stone Guard, and will animate several mogu statue trash mobs on the route to his encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spirit Bolt",
@@ -320,7 +318,7 @@ NS.RegisterNamedMob(155723, {
 -- === END: 155723 ===
 
 -- === ENTRY: 60793 ===
--- generated: 7b0d64d30e6a
+-- generated: 407ef338505c
 NS.RegisterNamedMob(60793, {
     name = "Celestial Protector",
     subtitle = "Air elemental",
@@ -333,7 +331,6 @@ NS.RegisterNamedMob(60793, {
         { "Location", "Mogu'shan Vaults" },
     },
     summary = [=[]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Phasing",
@@ -398,7 +395,7 @@ NS.RegisterNamedMob(60793, {
 -- === END: 60793 ===
 
 -- === ENTRY: 163703 ===
--- generated: c1c56434f7c0
+-- generated: 429ad5f4a69c
 NS.RegisterNamedMob(163703, {
     name = "Deephive Soldier",
     subtitle = "Mantid · Deephive",
@@ -416,7 +413,6 @@ NS.RegisterNamedMob(163703, {
     summary = [=[
         Deephive Soldiers are mantid located in the Big Blossom Mine in the Vale of Eternal Blossoms. They are also found accompanying Depthcaller Xith'el in the Mogu'shan Vaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316439,
@@ -437,7 +433,7 @@ NS.RegisterNamedMob(163703, {
 -- === END: 163703 ===
 
 -- === ENTRY: 60398 ===
--- generated: 1bf652c6cfcc
+-- generated: 4c2ca845f635
 NS.RegisterNamedMob(60398, {
     name = "Emperor's Courage",
     subtitle = "Mogu",
@@ -450,7 +446,6 @@ NS.RegisterNamedMob(60398, {
         { "Location", "Forge of the Endless, Mogu'shan Vaults" },
     },
     summary = [=[The Emperor's Courage are mogu created from the Forge of the Endless in the Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116778,
@@ -500,7 +495,7 @@ NS.RegisterNamedMob(60708, {
 -- === END: 60708 ===
 
 -- === ENTRY: 61334 ===
--- generated: 3742e8ff2ed0
+-- generated: ddbbbf20e854
 NS.RegisterNamedMob(61334, {
     name = "Cursed Mogu Sculpture",
     subtitle = "Terracotta warrior",
@@ -513,7 +508,6 @@ NS.RegisterNamedMob(61334, {
         { "Location", "Mogu'shan Vaults" },
     },
     summary = [=[Cursed Mogu Sculptures are terracotta warriors found in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121087,
@@ -553,7 +547,7 @@ NS.RegisterNamedMob(62618, {
 -- === END: 62618 ===
 
 -- === ENTRY: 64183 ===
--- generated: c71eaae3b049
+-- generated: 4894ed1edb4f
 NS.RegisterNamedMob(64183, {
     name = "Enormous Stone Quilen",
     subtitle = "Quilen",
@@ -566,7 +560,6 @@ NS.RegisterNamedMob(64183, {
         { "Location", "Mogu'shan Vaults" },
     },
     summary = [=[Enormous Stone Quilen are quilen found in the Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125096,
@@ -587,7 +580,7 @@ NS.RegisterNamedMob(64183, {
 -- === END: 64183 ===
 
 -- === ENTRY: 155680 ===
--- generated: e13aff88dd09
+-- generated: 04af88a89b00
 NS.RegisterNamedMob(155680, {
     name = "Deephive Summoner",
     subtitle = "Mantid · Deephive",
@@ -608,7 +601,6 @@ NS.RegisterNamedMob(155680, {
         - Summoned Maw
         - Summoned Tentacle
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316216,
@@ -622,7 +614,7 @@ NS.RegisterNamedMob(155680, {
 -- === END: 155680 ===
 
 -- === ENTRY: 61345 ===
--- generated: 159ac67ef280
+-- generated: f466016ed36f
 NS.RegisterNamedMob(61345, {
     name = "Mogu Archer",
     subtitle = "Mogu",
@@ -637,7 +629,6 @@ NS.RegisterNamedMob(61345, {
         { "Status", "Killable" },
     },
     summary = [=[Mogu Archers are mogu located in the Repository in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119524,
@@ -651,7 +642,7 @@ NS.RegisterNamedMob(61345, {
 -- === END: 61345 ===
 
 -- === ENTRY: 60410 ===
--- generated: 5425bc06d230
+-- generated: 9e8a623218df
 NS.RegisterNamedMob(60410, {
     name = "Elegon",
     subtitle = "Celestial dragon",
@@ -665,7 +656,6 @@ NS.RegisterNamedMob(60410, {
         { "Status", "Killable" },
     },
     summary = [=[Elegon is the fifth boss in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energy Vortex",
@@ -884,7 +874,7 @@ NS.RegisterNamedMob(60833, {
 -- === END: 60833 ===
 
 -- === ENTRY: 60397 ===
--- generated: 288ba2214362
+-- generated: a52c25d9b2e3
 NS.RegisterNamedMob(60397, {
     name = "Emperor's Strength",
     subtitle = "Mogu",
@@ -897,7 +887,6 @@ NS.RegisterNamedMob(60397, {
         { "Location", "Forge of the Endless, Mogu'shan Vaults" },
     },
     summary = [=[The Emperor's Strength are mogu created from the Forge of the Endless in the Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energizing Smash",
@@ -935,7 +924,7 @@ NS.RegisterNamedMob(65343, {
 -- === END: 65343 ===
 
 -- === ENTRY: 153905 ===
--- generated: af2b6cc7c02f
+-- generated: 51f5eec4d9ce
 NS.RegisterNamedMob(153905, {
     name = "Deephive Chosen",
     subtitle = "Mantid · Deephive",
@@ -953,7 +942,6 @@ NS.RegisterNamedMob(153905, {
     summary = [=[
         Deephive Chosen are mantid located in the Vale of Eternal Blossoms. They are also found in the Mogu'shan Vaults during The Engine of Nalak'sha.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -994,7 +982,7 @@ NS.RegisterNamedMob(153905, {
 -- === END: 153905 ===
 
 -- === ENTRY: 61347 ===
--- generated: 09ff3df8efd1
+-- generated: e208eed9aae6
 NS.RegisterNamedMob(61347, {
     name = "Kingsguard",
     subtitle = "Mogu",
@@ -1008,7 +996,6 @@ NS.RegisterNamedMob(61347, {
         { "Status", "Killable" },
     },
     summary = [=[Kingsguards are mogu ghosts located in the Repository in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119629,
@@ -1027,7 +1014,7 @@ NS.RegisterNamedMob(61347, {
 -- === END: 61347 ===
 
 -- === ENTRY: 60143 ===
--- generated: 51bf42cbaa0e
+-- generated: b1bf491ac771
 NS.RegisterNamedMob(60143, {
     name = "Gara'jal the Spiritbinder (tactics)",
     subtitle = "Zandalari troll · Zandalar tribe",
@@ -1042,7 +1029,6 @@ NS.RegisterNamedMob(60143, {
         { "Status", "Killable" },
     },
     summary = [=[Gara'jal the Spiritbinder is the third boss in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spirit Totem",
@@ -1219,7 +1205,7 @@ NS.RegisterNamedMob(60143, {
 -- === END: 60143 ===
 
 -- === ENTRY: 66992 ===
--- generated: bd96ecf532f6
+-- generated: ff651880693a
 NS.RegisterNamedMob(66992, {
     name = "Severer of Souls",
     subtitle = "Wraith",
@@ -1233,7 +1219,6 @@ NS.RegisterNamedMob(66992, {
         { "Location", "Mogu'shan Vaults" },
     },
     summary = [=[Severer of Souls are found during Gara'jal's encounter in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116278,
@@ -1247,7 +1232,7 @@ NS.RegisterNamedMob(66992, {
 -- === END: 66992 ===
 
 -- === ENTRY: 61341 ===
--- generated: 3ade13515ab4
+-- generated: e9073f2e31b2
 NS.RegisterNamedMob(61341, {
     name = "Mounted Mogu",
     subtitle = "Mogu",
@@ -1261,7 +1246,6 @@ NS.RegisterNamedMob(61341, {
         { "Status", "Killable" },
     },
     summary = [=[Mounted Mogu are mogu ghosts located in the Repository in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119514,
@@ -1275,7 +1259,7 @@ NS.RegisterNamedMob(61341, {
 -- === END: 61341 ===
 
 -- === ENTRY: 64063 ===
--- generated: ee9c25595453
+-- generated: 7d9169c34636
 NS.RegisterNamedMob(64063, {
     name = "Mogu'shan Arcanist",
     subtitle = "Mogu",
@@ -1288,7 +1272,6 @@ NS.RegisterNamedMob(64063, {
         { "Location", "Hall of Shapers, Mogu'shan Vaults" },
     },
     summary = [=[Mogu'shan Arcanists are mogu ghosts located in the Hall of Shapers in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126973,
@@ -1302,7 +1285,7 @@ NS.RegisterNamedMob(64063, {
 -- === END: 64063 ===
 
 -- === ENTRY: 155706 ===
--- generated: 33c46f75b549
+-- generated: 3fbade731fe5
 NS.RegisterNamedMob(155706, {
     name = "Yox'ith",
     subtitle = "Eye stalk · Black Empire",
@@ -1319,7 +1302,6 @@ NS.RegisterNamedMob(155706, {
     summary = [=[
         Yox'ith is a massive eye stalk located at the Engine of Nalak'sha in the Mogu'shan Vaults. Yox'ith has four Tentacles that can be brought down as well. Each tentacle killed will deal 10% of Yox'ith's max health to it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304214,
@@ -1383,7 +1365,7 @@ NS.RegisterNamedMob(61139, {
 -- === END: 61139 ===
 
 -- === ENTRY: 61250 ===
--- generated: 1982db5dba0a
+-- generated: 6f78a67fd1d0
 NS.RegisterNamedMob(61250, {
     name = "Sorcerer Mogu",
     subtitle = "Mogu",
@@ -1397,7 +1379,6 @@ NS.RegisterNamedMob(61250, {
         { "Status", "Killable" },
     },
     summary = [=[Sorcerer Mogu are mogu in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119365,
@@ -1451,7 +1432,7 @@ NS.RegisterNamedMob(60240, {
 -- === END: 60240 ===
 
 -- === ENTRY: 61131 ===
--- generated: 5c92d9c4c70d
+-- generated: a1dac6a260a7
 NS.RegisterNamedMob(61131, {
     name = "Mogu'shan Secret-Keeper",
     subtitle = "Mogu",
@@ -1464,7 +1445,6 @@ NS.RegisterNamedMob(61131, {
         { "Location", "Hall of Shapers, Mogu'shan Vaults" },
     },
     summary = [=[Mogu'shan Secret-Keepers are mogu ghosts located in the Hall of Shapers in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118552,
@@ -1521,7 +1501,7 @@ NS.RegisterNamedMob(64068, {
 -- === END: 64068 ===
 
 -- === ENTRY: 155684 ===
--- generated: 2d610ac0e36a
+-- generated: a5490a6e6e6c
 NS.RegisterNamedMob(155684, {
     name = "Depthcaller Xith'el",
     subtitle = "Mantid · Deephive",
@@ -1538,7 +1518,6 @@ NS.RegisterNamedMob(155684, {
     summary = [=[
         Depthcaller Xith'el is a mantid located in the Repository in Mogu'shan Vaults during The Engine of Nalak'sha. Xith'el is accompanied by two Deephive Soldiers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299243,
@@ -1617,7 +1596,7 @@ NS.RegisterNamedMob(60576, {
 -- === END: 60576 ===
 
 -- === ENTRY: 60781 ===
--- generated: 098e6b6482f9
+-- generated: 1c971f278582
 NS.RegisterNamedMob(60781, {
     name = "Soul Fragment (Mogu'shan Vaults)",
     subtitle = "Soul",
@@ -1631,7 +1610,6 @@ NS.RegisterNamedMob(60781, {
         { "Location", "Mogu'shan Vaults" },
     },
     summary = [=[Soul Fragments are located in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115856,
@@ -1650,7 +1628,7 @@ NS.RegisterNamedMob(60781, {
 -- === END: 60781 ===
 
 -- === ENTRY: 60480 ===
--- generated: a7c84326b0ac
+-- generated: f918c95b9e8d
 NS.RegisterNamedMob(60480, {
     name = "Titan Spark",
     subtitle = "Spark",
@@ -1663,7 +1641,6 @@ NS.RegisterNamedMob(60480, {
         { "Location", "Forge of the Endless, Mogu'shan Vaults" },
     },
     summary = [=[Titan Sparks are sparks found in the Forge of the Endless in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116829,
@@ -1704,7 +1681,7 @@ NS.RegisterNamedMob(60184, {
 -- === END: 60184 ===
 
 -- === ENTRY: 60402 ===
--- generated: b8334477dfa7
+-- generated: f018d1b6b828
 NS.RegisterNamedMob(60402, {
     name = "Zandalari Fire-Dancer",
     subtitle = "Troll · Zandalari Invaders",
@@ -1718,7 +1695,6 @@ NS.RegisterNamedMob(60402, {
         { "Location", "Mogu'shan Vaults" },
     },
     summary = [=[Zandalari Fire-Dancers are trolls found in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116592,
@@ -1747,7 +1723,7 @@ NS.RegisterNamedMob(60402, {
 -- === END: 60402 ===
 
 -- === ENTRY: 60399 ===
--- generated: 3f3995e09907
+-- generated: dff65b278719
 NS.RegisterNamedMob(60399, {
     name = "Qin-xi",
     subtitle = "Mogu",
@@ -1761,7 +1737,6 @@ NS.RegisterNamedMob(60399, {
         { "Status", "Killable" },
     },
     summary = [=[Qin-xi is a mogu located in the Mogu'shan Vaults as part of the Will of the Emperor encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 132425,
@@ -1796,7 +1771,7 @@ NS.RegisterNamedMob(60559, {
 -- === END: 60559 ===
 
 -- === ENTRY: 60381 ===
--- generated: c3ec51582457
+-- generated: f06146fd7463
 NS.RegisterNamedMob(60381, {
     name = "Zandalari Infiltrator",
     subtitle = "Troll · Zandalari Invaders",
@@ -1811,7 +1786,6 @@ NS.RegisterNamedMob(60381, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Infiltrators are trolls found in Mogu'shan Vaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116595,
@@ -1827,7 +1801,7 @@ NS.RegisterNamedMob(60381, {
 -- === END: 60381 ===
 
 -- === ENTRY: 60375 ===
--- generated: 1ba26e9bcbcb
+-- generated: 2a82d079b3cc
 NS.RegisterNamedMob(60375, {
     name = "Zandalari Skullcharger",
     subtitle = "Forest troll · Zandalari Invaders",
@@ -1843,7 +1817,6 @@ NS.RegisterNamedMob(60375, {
     summary = [=[
         Zandalari Skullchargers are forest trolls found in Mogu'shan Vaults. They are a part of the Zandalari Invaders group.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116606,

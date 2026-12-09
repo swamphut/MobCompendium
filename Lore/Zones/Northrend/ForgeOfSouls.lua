@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 36666 ===
--- generated: 8353a073df78
+-- generated: a8354761ba29
 NS.RegisterNamedMob(36666, {
     name = "Spectral Warden",
     subtitle = "Wraith · Scourge",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(36666, {
     summary = [=[
         Spectral Wardens are wraiths found in the Forge of Souls, after Bronjahm and before the Devourer of Souls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69633,
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(36666, {
 -- === END: 36666 ===
 
 -- === ENTRY: 36497 ===
--- generated: 524470c547be
+-- generated: 773d4c138022
 NS.RegisterNamedMob(36497, {
     name = "Bronjahm",
     subtitle = "Human · Scourge, Cult of the Damned",
@@ -62,7 +61,6 @@ NS.RegisterNamedMob(36497, {
 
         During the Scourge resurgence, Bronjahm was one of the undead forces reanimated by Mawsworn kyrian in Sindragosa's Fall in Icecrown. Adventurers of both the Alliance and the Horde attacked him once again.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Magic's Bane",
@@ -156,7 +154,7 @@ NS.RegisterNamedMob(36497, {
 -- === END: 36497 ===
 
 -- === ENTRY: 36551 ===
--- generated: a1443ef41b60
+-- generated: 093a1a02895e
 NS.RegisterNamedMob(36551, {
     name = "Spiteful Apparition",
     subtitle = "Floating skull",
@@ -172,7 +170,6 @@ NS.RegisterNamedMob(36551, {
     summary = [=[
         Spiteful Apparitions can be found in the Forge of Souls. They appear out of thin air and attack a random party member, then disappear. It is very difficult to kill them before they use their attack and despawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68895,
@@ -186,7 +183,7 @@ NS.RegisterNamedMob(36551, {
 -- === END: 36551 ===
 
 -- === ENTRY: 36564 ===
--- generated: 5679fc3acd67
+-- generated: ab4bb5f914c6
 NS.RegisterNamedMob(36564, {
     name = "Soulguard Bonecaster",
     subtitle = "Skeletal mage · Cult of the Damned",
@@ -201,7 +198,6 @@ NS.RegisterNamedMob(36564, {
         { "Status", "Killable" },
     },
     summary = [=[Soulguard Bonecaster are skeletal mages found in the Forge of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69080,
@@ -222,7 +218,7 @@ NS.RegisterNamedMob(36564, {
 -- === END: 36564 ===
 
 -- === ENTRY: 36522 ===
--- generated: f17184e2ab92
+-- generated: 551ae347513a
 NS.RegisterNamedMob(36522, {
     name = "Soul Horror",
     subtitle = "Shade · Scourge",
@@ -237,7 +233,6 @@ NS.RegisterNamedMob(36522, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Horrors are shades found in the Forge of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69088,
@@ -251,7 +246,7 @@ NS.RegisterNamedMob(36522, {
 -- === END: 36522 ===
 
 -- === ENTRY: 36620 ===
--- generated: d5826aa28c1d
+-- generated: 8c1735d29b93
 NS.RegisterNamedMob(36620, {
     name = "Soulguard Adept",
     subtitle = "Cult of the Damned",
@@ -264,7 +259,6 @@ NS.RegisterNamedMob(36620, {
         { "Status", "Killable" },
     },
     summary = [=[Soulguard Adepts are night elves and humans found in the Forge of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69066,
@@ -313,7 +307,7 @@ NS.RegisterNamedMob(36535, {
 -- === END: 36535 ===
 
 -- === ENTRY: 36516 ===
--- generated: 997c5144460f
+-- generated: a29da73e6b32
 NS.RegisterNamedMob(36516, {
     name = "Soulguard Animator",
     subtitle = "Cult of the Damned",
@@ -326,7 +320,6 @@ NS.RegisterNamedMob(36516, {
         { "Status", "Killable" },
     },
     summary = [=[Soulguard Animators can be found in the Forge of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69562,
@@ -357,7 +350,7 @@ NS.RegisterNamedMob(36516, {
 -- === END: 36516 ===
 
 -- === ENTRY: 36499 ===
--- generated: 713a60f49504
+-- generated: 688598d3ade4
 NS.RegisterNamedMob(36499, {
     name = "Soulguard Reaper",
     subtitle = "Cult of the Damned",
@@ -370,7 +363,6 @@ NS.RegisterNamedMob(36499, {
         { "Status", "Killable" },
     },
     summary = [=[Soulguard Reapers are dwarves, gnomes, and blood elves found in the Forge of Souls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Lance",
@@ -388,7 +380,7 @@ NS.RegisterNamedMob(36499, {
 -- === END: 36499 ===
 
 -- === ENTRY: 36478 ===
--- generated: b8d5db463262
+-- generated: bcf1d89c61e7
 NS.RegisterNamedMob(36478, {
     name = "Soulguard Watchman",
     subtitle = "Skeleton · Cult of the Damned",
@@ -405,7 +397,6 @@ NS.RegisterNamedMob(36478, {
     summary = [=[
         Soulguard Watchmen can be found in groups of two in the Forge of Souls. These terrifying bone giants belonging to the Cult of the Damned serve as the first line of defense against those who would dare infiltrate the Forge of Souls. Their creators have granted them the runic ability to reflect spells at their attackers. When attacked, they may also fly into an unholy rage increasing their power and speed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shroud of Runes",

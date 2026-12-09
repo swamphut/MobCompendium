@@ -64,7 +64,7 @@ NS.RegisterNamedMob(31125, {
 -- === END: 31125 ===
 
 -- === ENTRY: 34015 ===
--- generated: 7f785e6e707b
+-- generated: 775c143306bb
 NS.RegisterNamedMob(34015, {
     name = "Tempest Warder",
     subtitle = "Lightning revenant",
@@ -78,7 +78,6 @@ NS.RegisterNamedMob(34015, {
         { "Status", "Killable" },
     },
     summary = [=[Tempest Warders are lightning revenants located in the Vault of Archavon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64379,
@@ -184,7 +183,7 @@ NS.RegisterNamedMob(35013, {
 -- === END: 35013 ===
 
 -- === ENTRY: 38433 ===
--- generated: d2fb638a3db4
+-- generated: be58b172a25c
 NS.RegisterNamedMob(38433, {
     name = "Toravon the Ice Watcher",
     subtitle = "Frost giant",
@@ -202,7 +201,6 @@ NS.RegisterNamedMob(38433, {
 
         When Wrathion came to the Vault to find a way to defeat the Old Gods, the giant brothers who made it their home were less than cordial when he arrived, still furious after their previous encounters with the adventurers from both factions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72122,
@@ -284,7 +282,7 @@ NS.RegisterNamedMob(38433, {
 -- === END: 38433 ===
 
 -- === ENTRY: 32353 ===
--- generated: 673d27e7fdb4
+-- generated: ec0c4ea30847
 NS.RegisterNamedMob(32353, {
     name = "Archavon Warder",
     subtitle = "Earth revenant",
@@ -298,7 +296,6 @@ NS.RegisterNamedMob(32353, {
         { "Status", "Killable" },
     },
     summary = [=[Archavon Warder is an earth revenant found in the Vault of Archavon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60916,
@@ -333,7 +330,7 @@ NS.RegisterNamedMob(32353, {
 -- === END: 32353 ===
 
 -- === ENTRY: 38482 ===
--- generated: 18c884b1c67f
+-- generated: 2308921bda43
 NS.RegisterNamedMob(38482, {
     name = "Frost Warder",
     subtitle = "Ice revenant",
@@ -346,7 +343,6 @@ NS.RegisterNamedMob(38482, {
         { "Location", "Vault of Archavon" },
     },
     summary = [=[Frost Warders are ice revenants found in the Vault of Archavon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72123,
@@ -498,7 +494,7 @@ NS.RegisterNamedMob(33993, {
 -- === END: 33993 ===
 
 -- === ENTRY: 33998 ===
--- generated: 84ce962a162b
+-- generated: 3fedca2b2535
 NS.RegisterNamedMob(33998, {
     name = "Tempest Minion",
     subtitle = "Air revenant",
@@ -512,7 +508,6 @@ NS.RegisterNamedMob(33998, {
         { "Status", "Killable" },
     },
     summary = [=[Tempest Minions are air revenants located in the Vault of Archavon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64217,
@@ -531,7 +526,7 @@ NS.RegisterNamedMob(33998, {
 -- === END: 33998 ===
 
 -- === ENTRY: 35143 ===
--- generated: c1fbb339960b
+-- generated: 0a226199f70a
 NS.RegisterNamedMob(35143, {
     name = "Flame Warder",
     subtitle = "Fire revenant",
@@ -545,7 +540,6 @@ NS.RegisterNamedMob(35143, {
         { "Status", "Killable" },
     },
     summary = [=[Flame Warders are fire revenants found in the Vault of Archavon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66813,

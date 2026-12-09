@@ -107,7 +107,7 @@ NS.RegisterNamedMob(219180, {
 -- === END: 219180 ===
 
 -- === ENTRY: 214924 ===
--- generated: 7266d47d7baa
+-- generated: 383b11255f97
 NS.RegisterNamedMob(214924, {
     name = "Enraged Magma Fury",
     subtitle = "Fire fury",
@@ -123,7 +123,6 @@ NS.RegisterNamedMob(214924, {
     summary = [=[
         Enraged Magma Fury is a fire fury that appears after picking up the Sizzling Magma Core in the Forgegrounds in Dornogal during The Market Reeve of the Forgegrounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383298,
@@ -164,7 +163,7 @@ NS.RegisterNamedMob(221519, {
 -- === END: 221519 ===
 
 -- === ENTRY: 214772 ===
--- generated: 22f4df24297e
+-- generated: 0b6ee79dbbfa
 NS.RegisterNamedMob(214772, {
     name = "Limestone Falcon",
     subtitle = "Falcon",
@@ -180,7 +179,6 @@ NS.RegisterNamedMob(214772, {
     summary = [=[
         Limestone Falcons are falcon located throughout Dornogal and around its eastern entrance on the Isle of Dorn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -238,7 +236,7 @@ NS.RegisterNamedMob(219208, {
 -- === END: 219208 ===
 
 -- === ENTRY: 220300 ===
--- generated: 00a88ee95f21
+-- generated: 68acd4301a5e
 NS.RegisterNamedMob(220300, {
     name = "Bandtail Kestrel",
     subtitle = "Falcon",
@@ -252,7 +250,6 @@ NS.RegisterNamedMob(220300, {
         { "Status", "Killable" },
     },
     summary = [=[Bandtail Kestrels are falcons found on the buildings in central Dornogal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456147,

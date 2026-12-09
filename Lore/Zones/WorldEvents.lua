@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 117087 ===
--- generated: e0dd1aa46122
+-- generated: 97d8933d29ec
 NS.RegisterNamedMob(117087, {
     name = "Animated Broom",
     subtitle = "Animated object",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(117087, {
     summary = [=[
         Animated Brooms are animated brooms summoned by Bill the Janitor in Bizmo's Brawlpub and Brawl'gar Arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233179,
@@ -77,7 +76,7 @@ NS.RegisterNamedMob(117077, {
 -- === END: 117077 ===
 
 -- === ENTRY: 70068 ===
--- generated: 529a78a84979
+-- generated: aec67306a839
 NS.RegisterNamedMob(70068, {
     name = "Ahoo'ru",
     subtitle = "Draenei",
@@ -91,7 +90,6 @@ NS.RegisterNamedMob(70068, {
         { "Status", "Killable" },
     },
     summary = [=[Ahoo'ru is the final Rank 3 encounter in the Brawler's Guild.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138901,
@@ -168,7 +166,7 @@ NS.RegisterNamedMob(70068, {
 -- === END: 70068 ===
 
 -- === ENTRY: 117207 ===
--- generated: 2cbb4653292b
+-- generated: de952e057b31
 NS.RegisterNamedMob(117207, {
     name = "A Seagull",
     subtitle = "Seagull",
@@ -184,7 +182,6 @@ NS.RegisterNamedMob(117207, {
     summary = [=[
         a Seagull is a seagull serving as a Challenge Card encounter in the Brawler's Guild during tww. To fight the seagull, purchase Challenge Card: A Seagull at Rank 8 with the guild.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233400,
@@ -205,7 +202,7 @@ NS.RegisterNamedMob(117207, {
 -- === END: 117207 ===
 
 -- === ENTRY: 70081 ===
--- generated: 88601f54347b
+-- generated: a24d09d22a3e
 NS.RegisterNamedMob(70081, {
     name = "Avenging Angel",
     subtitle = "Angel · Brawler's Guild",
@@ -221,7 +218,6 @@ NS.RegisterNamedMob(70081, {
     summary = [=[
         Avenging Angels are angels that take part in the Ahoo'ru encounter in Bizmo's Brawlpub and Brawl'gar Arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138845,
@@ -239,7 +235,7 @@ NS.RegisterNamedMob(70081, {
 -- === END: 70081 ===
 
 -- === ENTRY: 115398 ===
--- generated: ef4df6438265
+-- generated: 47bd232d8a2f
 NS.RegisterNamedMob(115398, {
     name = "Battle of the Brew",
     subtitle = "Pandaren · Brawler's Guild",
@@ -256,7 +252,6 @@ NS.RegisterNamedMob(115398, {
     summary = [=[
         The Battle of the Brew is a Brawler's Guild encounter comprised of Ban Lu, Karang, and Shui Huzin in Bizmo's Brawlpub and Brawl'gar Arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229497,
@@ -287,7 +282,7 @@ NS.RegisterNamedMob(115398, {
 -- === END: 115398 ===
 
 -- === ENTRY: 67424 ===
--- generated: 0e378066cce3
+-- generated: f47110c67207
 NS.RegisterNamedMob(67424, {
     name = "Battletron",
     subtitle = "Arcane golem",
@@ -301,7 +296,6 @@ NS.RegisterNamedMob(67424, {
         { "Status", "Killable" },
     },
     summary = [=[Battletron is the third encounter at Rank 7 of the Brawler's Guild.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133015,
@@ -356,7 +350,7 @@ NS.RegisterNamedMob(67424, {
 -- === END: 67424 ===
 
 -- === ENTRY: 70977 ===
--- generated: e82d1554afd9
+-- generated: c0c5499bf29c
 NS.RegisterNamedMob(70977, {
     name = "Anthracite",
     subtitle = "Bound earth elemental",
@@ -373,7 +367,6 @@ NS.RegisterNamedMob(70977, {
     summary = [=[
         Anthracite is a legacy encounter in the Brawler's Guild and requires the use of a challenge card to fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "On Fire",
@@ -437,7 +430,7 @@ NS.RegisterNamedMob(70977, {
 -- === END: 70977 ===
 
 -- === ENTRY: 116743 ===
--- generated: 8bd07aa1fac2
+-- generated: a78dadb8a848
 NS.RegisterNamedMob(116743, {
     name = "Shadowmaster Aameen",
     subtitle = "Human · Brawler's Guild",
@@ -454,7 +447,6 @@ NS.RegisterNamedMob(116743, {
     summary = [=[
         Shadowmaster Aameen is a human located in Bizmo's Brawlpub in Deeprun Tram and in Brawl'gar Arena. He is the third encounter of rank 3.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Blast",
@@ -582,7 +574,7 @@ NS.RegisterNamedMob(116855, {
 -- === END: 116855 ===
 
 -- === ENTRY: 115245 ===
--- generated: f02d0c21641b
+-- generated: 271d0d1858d5
 NS.RegisterNamedMob(115245, {
     name = "B3@7 B-0X",
     subtitle = "Blingtron · Brawler's Guild",
@@ -597,7 +589,6 @@ NS.RegisterNamedMob(115245, {
         { "Location", "Bizmo's Brawlpub; Brawl'gar Arena" },
     },
     summary = [=[B3@7 B-0X (Beat Box) is a Blingtron located in Bizmo's Brawlpub and Brawl'gar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229223,
@@ -683,7 +674,7 @@ NS.RegisterNamedMob(70735, {
 -- === END: 70735 ===
 
 -- === ENTRY: 70750 ===
--- generated: 56521a0e1999
+-- generated: efba5cefdc62
 NS.RegisterNamedMob(70750, {
     name = "Bear and the Lady Fair",
     subtitle = "Named Creature",
@@ -698,7 +689,6 @@ NS.RegisterNamedMob(70750, {
     summary = [=[
         Raaaargh and Argh are the Bear and the Lady Fair, one of the special Rank 7 Challenge Card encounters in the Brawler's Guild. To fight these gladiators, players must use Challenge Card: The Bear and the Lady Fair, purchased from the card trader in the arena. To unlock the ability to purchase the challenge card, players must kill Sargerei-affiliated draenei on Socrethar's Rise in alternate Shadowmoon Valley and in and around alternate Shattrath City in Talador until the quest-starting item The Bear and the Lady Fair (item) drops.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slap",
@@ -753,7 +743,7 @@ NS.RegisterNamedMob(70750, {
 -- === END: 70750 ===
 
 -- === ENTRY: 70694 ===
--- generated: 0c480bce5d70
+-- generated: 38a8d0862bfc
 NS.RegisterNamedMob(70694, {
     name = "Big Badda Boom",
     subtitle = "Bombling",
@@ -768,7 +758,6 @@ NS.RegisterNamedMob(70694, {
         { "Status", "Killable" },
     },
     summary = [=[Big Badda Boom is the first Rank 5 combatant in the Brawler's Guild.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explode",
@@ -977,7 +966,7 @@ NS.RegisterNamedMob(119094, {
 -- === END: 119094 ===
 
 -- === ENTRY: master_boom_boom ===
--- generated: 016442db299e
+-- generated: 5d2e96f72920
 NS.RegisterNamedMob("master_boom_boom", {
     name = "Master Boom Boom",
     subtitle = "Hozen",
@@ -997,7 +986,6 @@ NS.RegisterNamedMob("master_boom_boom", {
 
         He traveled to the Dragon Isles and can be found participating in Fight Night in the Dragon's Hoard in Valdrakken.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119691,
@@ -1379,7 +1367,7 @@ NS.RegisterNamedMob(54288, {
 -- === END: 54288 ===
 
 -- === ENTRY: 115023 ===
--- generated: 4e0f007b8077
+-- generated: 28852d193a16
 NS.RegisterNamedMob(115023, {
     name = "Burnstachio",
     subtitle = "Djinn",
@@ -1393,7 +1381,6 @@ NS.RegisterNamedMob(115023, {
         { "Status", "Killable" },
     },
     summary = [=[Burnstachio is a djinn located at the Bizmo's Brawlpub and Brawl'gar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229025,
@@ -1486,7 +1473,7 @@ NS.RegisterNamedMob(115233, {
 -- === END: 115233 ===
 
 -- === ENTRY: 70802 ===
--- generated: fbfbb6bc4f5f
+-- generated: f594d253058d
 NS.RegisterNamedMob(70802, {
     name = "Blingtron 2000",
     subtitle = "Blingtron",
@@ -1502,7 +1489,6 @@ NS.RegisterNamedMob(70802, {
     summary = [=[
         Blingtron 2000 are Blingtrons summoned during the Blingtron 3000 encounter at the Brawler's Guild. The Bling-Bons, tiny bits of chocolate coated with a thick layer of gold, are Blingtron 2000's greatest achievement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Overcharged!",
@@ -1515,7 +1501,7 @@ NS.RegisterNamedMob(70802, {
 -- === END: 70802 ===
 
 -- === ENTRY: 70616 ===
--- generated: cd3a23740274
+-- generated: c1e91a8ea79a
 NS.RegisterNamedMob(70616, {
     name = "Mingus Diggs",
     subtitle = "Dwarf",
@@ -1532,7 +1518,6 @@ NS.RegisterNamedMob(70616, {
     summary = [=[
         Mingus Diggs and his four statues (Remains of Ajassa, The Golden Ram of Nahom, The Untiring Watcher, The Obsidian Peregrine) comprise one of the special Rank 9 Challenge Card encounters in the Brawler's Guild. To fight him, players must use Challenge Card: Mingus Diggs, purchased from the card trader in the arena. To unlock the ability to purchase the challenge card, players must first find the Digmaster's Earthblade from Tol'vir dig sites in Uldum, or from inside a Crate of Tol'vir Archaeology Fragments.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Titan's Gaze",
@@ -1593,7 +1578,7 @@ NS.RegisterNamedMob(70616, {
 -- === END: 70616 ===
 
 -- === ENTRY: 67485 ===
--- generated: 2ab0acf4d760
+-- generated: 2ea016cc93e3
 NS.RegisterNamedMob(67485, {
     name = "Dominika the Illusionist",
     subtitle = "Draenei",
@@ -1610,7 +1595,6 @@ NS.RegisterNamedMob(67485, {
     summary = [=[
         Dominika the Illusionist is a draenei mage serving as a Challenge Card encounter in the Brawler's Guild during tww. To fight Dominika, purchase Challenge Card: Dominika after reaching Rank 8 with the guild.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133129,
@@ -1768,7 +1752,7 @@ NS.RegisterNamedMob(71438, {
 -- === END: 71438 ===
 
 -- === ENTRY: 115362 ===
--- generated: 6600d5192f27
+-- generated: 0c6f97234493
 NS.RegisterNamedMob(115362, {
     name = "Doug",
     subtitle = "Gronnling · Brawler's Guild",
@@ -1782,7 +1766,6 @@ NS.RegisterNamedMob(115362, {
         { "Location", "Brawl'gar Arena; Bizmo's Brawlpub" },
     },
     summary = [=[Doug is a gronnling located in Brawl'gar Arena and Bizmo's Brawlpub fighting with Senya.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229657,
@@ -1940,7 +1923,7 @@ NS.RegisterNamedMob(114955, {
 -- === END: 114955 ===
 
 -- === ENTRY: 67483 ===
--- generated: 177ce9523a87
+-- generated: ad057b57540b
 NS.RegisterNamedMob(67483, {
     name = "Disruptron Mk. 3R-Alpha",
     subtitle = "Mechagnome",
@@ -1957,7 +1940,6 @@ NS.RegisterNamedMob(67483, {
     summary = [=[
         Disruptron Mk. 3R-Alpha is a legacy encounter in the Brawler's Guild and requires the use of a challenge card to fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135621,
@@ -2021,7 +2003,7 @@ NS.RegisterNamedMob(67519, {
 -- === END: 67519 ===
 
 -- === ENTRY: 70739 ===
--- generated: f47743497720
+-- generated: 06b403039159
 NS.RegisterNamedMob(70739, {
     name = "Doctor FIST",
     subtitle = "Human",
@@ -2035,7 +2017,6 @@ NS.RegisterNamedMob(70739, {
         { "Status", "Killable" },
     },
     summary = [=[Doctor FIST is the second encounter at Rank 6 in the Brawler's Guild.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Left Hook",
@@ -2286,7 +2267,7 @@ NS.RegisterNamedMob(115292, {
 -- === END: 115292 ===
 
 -- === ENTRY: 70659 ===
--- generated: 980ad9ab9e85
+-- generated: 75e073ad1db7
 NS.RegisterNamedMob(70659, {
     name = "Hexos",
     subtitle = "Beholder",
@@ -2302,7 +2283,6 @@ NS.RegisterNamedMob(70659, {
     summary = [=[
         Hexos is a legacy encounter in the Brawler's Guild and requires the use of a challenge card to fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ocular Stasis",
@@ -2366,7 +2346,7 @@ NS.RegisterNamedMob(114951, {
 -- === END: 114951 ===
 
 -- === ENTRY: grandpa_grumplefloot ===
--- generated: 055b92c431c8
+-- generated: b03cd0436a54
 NS.RegisterNamedMob("grandpa_grumplefloot", {
     name = "Grandpa Grumplefloot",
     subtitle = "Grummle",
@@ -2384,7 +2364,6 @@ NS.RegisterNamedMob("grandpa_grumplefloot", {
 
         He is a juror during The Brawlpub Trial and The Brawl'gar Trial.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aria of Bad Luckydoo",
@@ -2475,7 +2454,7 @@ NS.RegisterNamedMob(68254, {
 -- === END: 68254 ===
 
 -- === ENTRY: 117102 ===
--- generated: df75b6c8beb1
+-- generated: 3cc9509a83f6
 NS.RegisterNamedMob(117102, {
     name = "Mindbreaker Gzzaj",
     subtitle = "C'Thrax · Brawler's Guild",
@@ -2489,7 +2468,6 @@ NS.RegisterNamedMob(117102, {
         { "Location", "Brawl'gar Arena; Bizmo's Brawlpub" },
     },
     summary = [=[Mindbreaker Gzzaj is a C'Thrax located in Brawl'gar Arena and Bizmo's Brawlpub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chill of the Twisting Nether",
@@ -2547,7 +2525,7 @@ NS.RegisterNamedMob(67705, {
 -- === END: 67705 ===
 
 -- === ENTRY: 115358 ===
--- generated: ed0ff21a1d25
+-- generated: 79b8ece9c6f2
 NS.RegisterNamedMob(115358, {
     name = "Hippo",
     subtitle = "Riverbeast · Brawler's Guild",
@@ -2564,7 +2542,6 @@ NS.RegisterNamedMob(115358, {
     summary = [=[
         Hippo is a riverbeast located in Bizmo's Brawlpub and Brawl'gar Arena as part of the Senya encounter. The beast carries Senya, Doug, and Tanner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229600,
@@ -2588,7 +2565,7 @@ NS.RegisterNamedMob(115358, {
 -- === END: 115358 ===
 
 -- === ENTRY: 114943 ===
--- generated: 7073a6fde7b6
+-- generated: 8d804b259c33
 NS.RegisterNamedMob(114943, {
     name = "Grief Warden",
     subtitle = "Moose · Brawler's Guild",
@@ -2603,7 +2580,6 @@ NS.RegisterNamedMob(114943, {
         { "Status", "Killable" },
     },
     summary = [=[Grief Warden is a moose located in Brawl'gar Arena and Bizmo's Brawlpub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228857,
@@ -2824,7 +2800,7 @@ NS.RegisterNamedMob(67488, {
 -- === END: 67488 ===
 
 -- === ENTRY: 68305 ===
--- generated: 0a032c9124ac
+-- generated: a9316b83bd9c
 NS.RegisterNamedMob(68305, {
     name = "Smash Hoofstomp",
     subtitle = "Tauren",
@@ -2840,7 +2816,6 @@ NS.RegisterNamedMob(68305, {
     summary = [=[
         Smash Hoofstomp and his two Good Luck Goblins comprise the third encounter at Rank 1 in the Brawler's Guild.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134650,
@@ -2928,7 +2903,7 @@ NS.RegisterNamedMob(68253, {
 -- === END: 68253 ===
 
 -- === ENTRY: 150227 ===
--- generated: 3cd72686cab0
+-- generated: ed1c7416f66b
 NS.RegisterNamedMob(150227, {
     name = "Hyper Mega-Mecha Seagull x9000",
     subtitle = "Seagull · Brawler's Guild",
@@ -2944,7 +2919,6 @@ NS.RegisterNamedMob(150227, {
     summary = [=[
         Hyper Mega-Mecha Seagull x9000 is a mechanized seagull located in Brawl'gar Arena and Bizmo's Brawlpub.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291399,
@@ -3164,7 +3138,7 @@ NS.RegisterNamedMob(117133, {
 -- === END: 117133 ===
 
 -- === ENTRY: 150256 ===
--- generated: d6b970e65b1e
+-- generated: f42617855422
 NS.RegisterNamedMob(150256, {
     name = "Ouroboros (worm)",
     subtitle = "Worm · Brawler's Guild",
@@ -3180,7 +3154,6 @@ NS.RegisterNamedMob(150256, {
         { "Status", "Killable" },
     },
     summary = [=[Ouroboros is a worm Rank 4 fight in the Brawler's Guild.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291380,
@@ -3288,7 +3261,7 @@ NS.RegisterNamedMob(46291, {
 -- === END: 46291 ===
 
 -- === ENTRY: 68251 ===
--- generated: 36a013ea5399
+-- generated: ce71d17c5c43
 NS.RegisterNamedMob(68251, {
     name = "Mazhareen",
     subtitle = "Spirit beast",
@@ -3302,7 +3275,6 @@ NS.RegisterNamedMob(68251, {
         { "Status", "Killable" },
     },
     summary = [=[Mazhareen is the fourth encounter at Rank 3 of the Brawler's Guild.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134534,
@@ -3662,7 +3634,7 @@ NS.RegisterNamedMob(70692, {
 -- === END: 70692 ===
 
 -- === ENTRY: 67571 ===
--- generated: ffcc9e03f6ad
+-- generated: 58d43f19e366
 NS.RegisterNamedMob(67571, {
     name = "Millhouse Manastorm (Brawler's Guild)",
     subtitle = "Gnome",
@@ -3677,7 +3649,6 @@ NS.RegisterNamedMob(67571, {
     summary = [=[
         Millhouse Manastorm is a legacy encounter in the Brawler's Guild and requires the use of a challenge card to fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133654,
@@ -3830,7 +3801,7 @@ NS.RegisterNamedMob(115185, {
 -- === END: 115185 ===
 
 -- === ENTRY: 67500 ===
--- generated: 78f755d82c1e
+-- generated: 57aaf0169999
 NS.RegisterNamedMob(67500, {
     name = "Shield Generator (Brawler's Guild)",
     subtitle = "Brawler's Guild",
@@ -3842,7 +3813,6 @@ NS.RegisterNamedMob(67500, {
         { "Location", "Brawl'gar Arena; Bizmo's Brawlpub" },
     },
     summary = [=[Shield Generator is located in Brawl'gar Arena and Bizmo's Brawlpub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133154,
@@ -3856,7 +3826,7 @@ NS.RegisterNamedMob(67500, {
 -- === END: 67500 ===
 
 -- === ENTRY: 115637 ===
--- generated: d5ef34f72ff9
+-- generated: bc8e02595cee
 NS.RegisterNamedMob(115637, {
     name = "Master Paku",
     subtitle = "Pandaren",
@@ -3875,7 +3845,6 @@ NS.RegisterNamedMob(115637, {
 
         He is a juror during The Brawlpub Trial and The Brawl'gar Trial.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229865,
@@ -3896,7 +3865,7 @@ NS.RegisterNamedMob(115637, {
 -- === END: 115637 ===
 
 -- === ENTRY: 144684 ===
--- generated: 03c04e191ee4
+-- generated: dbca87f9e147
 NS.RegisterNamedMob(144684, {
     name = "Tidemistress Shellbreaker",
     subtitle = "Naga · Brawler's Guild",
@@ -3910,7 +3879,6 @@ NS.RegisterNamedMob(144684, {
         { "Location", "Bizmo's Brawlpub; Brawl'gar Arena" },
     },
     summary = [=[Tidemistress Shellbreaker is a naga located in Bizmo's Brawlpub and Brawl'gar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15497,
@@ -3939,7 +3907,7 @@ NS.RegisterNamedMob(144684, {
 -- === END: 144684 ===
 
 -- === ENTRY: serpent_of_old ===
--- generated: 9e1263615b6f
+-- generated: fa9494d252b0
 NS.RegisterNamedMob("serpent_of_old", {
     name = "Serpent of Old",
     subtitle = "Saurok",
@@ -3953,7 +3921,6 @@ NS.RegisterNamedMob("serpent_of_old", {
         { "Status", "Killable" },
     },
     summary = [=[Serpent of Old is a saurok located at the Bizmo's Brawlpub and Brawl'gar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232383,
@@ -4060,7 +4027,7 @@ NS.RegisterNamedMob(114944, {
 -- === END: 114944 ===
 
 -- === ENTRY: 70736 ===
--- generated: a94ee9c4fe0a
+-- generated: d32f8e7ef1e9
 NS.RegisterNamedMob(70736, {
     name = "Splat",
     subtitle = "Ooze",
@@ -4077,7 +4044,6 @@ NS.RegisterNamedMob(70736, {
     summary = [=[
         Splat is one of the special Rank 5 Challenge Card encounters in the Brawler's Guild. To fight him, players must use Challenge Card: Splat, purchased from the card trader in the arena. To unlock the ability to purchase the challenge card, players must first run random scenarios until a Vial of Reddish Ooze appears in a Greater Cache of Treasures.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Split",
@@ -4105,7 +4071,7 @@ NS.RegisterNamedMob(70736, {
 -- === END: 70736 ===
 
 -- === ENTRY: 144739 ===
--- generated: ee4fd9c7afff
+-- generated: 01fc86fa1343
 NS.RegisterNamedMob(144739, {
     name = "Robe-Robber Robert",
     subtitle = "Human",
@@ -4118,7 +4084,6 @@ NS.RegisterNamedMob(144739, {
         { "Location", "Bizmo's Brawlpub; Brawl'gar Arena" },
     },
     summary = [=[Robe-Robber Robert is a human located in Bizmo's Brawlpub and Brawl'gar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 282081,
@@ -4169,7 +4134,7 @@ NS.RegisterNamedMob(144739, {
 -- === END: 144739 ===
 
 -- === ENTRY: 115357 ===
--- generated: 9c1b5cb5b0fc
+-- generated: 16991962060b
 NS.RegisterNamedMob(115357, {
     name = "Senya",
     subtitle = "Saberon · Brawler's Guild",
@@ -4185,7 +4150,6 @@ NS.RegisterNamedMob(115357, {
     summary = [=[
         Senya is a saberon participating in the arena fights of the Brawler's Guild alongside Doug and Tanner riding on a Hippo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229657,
@@ -4246,7 +4210,7 @@ NS.RegisterNamedMob(119354, {
 -- === END: 119354 ===
 
 -- === ENTRY: 70733 ===
--- generated: 2ed519ca857e
+-- generated: a410a11f45b5
 NS.RegisterNamedMob(70733, {
     name = "Tyson Sanders",
     subtitle = "Human",
@@ -4260,7 +4224,6 @@ NS.RegisterNamedMob(70733, {
         { "Status", "Killable" },
     },
     summary = [=[Tyson Sanders is the first encounter at Rank 4 in the Brawler's Guild.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Electric P.E.C.K.",
@@ -4377,7 +4340,7 @@ NS.RegisterNamedMob(68252, {
 -- === END: 68252 ===
 
 -- === ENTRY: 70749 ===
--- generated: 5b172bf46ed6
+-- generated: 4bd3160441f3
 NS.RegisterNamedMob(70749, {
     name = "Ro-Shambo",
     subtitle = "Crawling hand",
@@ -4394,7 +4357,6 @@ NS.RegisterNamedMob(70749, {
     summary = [=[
         Ro-Shambo is one of the special Rank 7 Challenge Card encounters in the Brawler's Guild. To fight him, players must use Challenge Card: Ro-Shambo, purchased from the card trader in the arena. To unlock the ability to purchase the challenge card, players must first gather crops at Sunsong Ranch in Valley of the Four Winds until a quest-starting item turns up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rock, Paper, Scissors!",
@@ -4559,7 +4521,7 @@ NS.RegisterNamedMob(252721, {
 -- === END: 252721 ===
 
 -- === ENTRY: 150243 ===
--- generated: 71226ac2dd2b
+-- generated: 73845d80cb2d
 NS.RegisterNamedMob(150243, {
     name = "Spymaster (Brawler's Guild)",
     subtitle = "Human · Brawler's Guild",
@@ -4573,7 +4535,6 @@ NS.RegisterNamedMob(150243, {
         { "Location", "Brawl'gar Arena; Bizmo's Brawlpub" },
     },
     summary = [=[Spymaster is a human located in Brawl'gar Arena and Bizmo's Brawlpub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291490,
@@ -4705,7 +4666,7 @@ NS.RegisterNamedMob(67664, {
 -- === END: 67664 ===
 
 -- === ENTRY: 145780 ===
--- generated: eb52f4ea31ae
+-- generated: 839a73ee6c8c
 NS.RegisterNamedMob(145780, {
     name = "Lord Sylysthrel",
     subtitle = "Nightborne · Brawler's Guild",
@@ -4721,7 +4682,6 @@ NS.RegisterNamedMob(145780, {
     summary = [=[
         Lord Sylysthrel is a nightborne who can be fought in Bizmo's Brawlpub and Brawl'gar Arena after using Challenge Card: Lord Sylysthrel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295151,
@@ -4821,7 +4781,7 @@ NS.RegisterNamedMob(114941, {
 -- === END: 114941 ===
 
 -- === ENTRY: stranglethorn_streak ===
--- generated: 25ef679ce3ce
+-- generated: 9e7a846ca8af
 NS.RegisterNamedMob("stranglethorn_streak", {
     name = "Stranglethorn Streak",
     subtitle = "Brawler's Guild",
@@ -4836,7 +4796,6 @@ NS.RegisterNamedMob("stranglethorn_streak", {
     summary = [=[
         The Stranglethorn Streak is a Brawler's Guild encounter comprised of an Elder Snapjaw Crocolisk, Lashtail Raptor, Mistvale Gorilla, Young Panther, and King Bangalash in Bizmo's Brawlpub and Brawl'gar Arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 230424,
@@ -4878,7 +4837,7 @@ NS.RegisterNamedMob("stranglethorn_streak", {
 -- === END: stranglethorn_streak ===
 
 -- === ENTRY: 115040 ===
--- generated: 46eccdb10940
+-- generated: 078eef305068
 NS.RegisterNamedMob(115040, {
     name = "Ray D. Tear",
     subtitle = "Wraith · Brawler's Guild",
@@ -4895,7 +4854,6 @@ NS.RegisterNamedMob(115040, {
     summary = [=[
         Ray D. Tear is a wraith who serves as the final boss of Brawler's Guild's Season 3. He is the fourth fight of Rank 7.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229013,
@@ -4993,7 +4951,7 @@ NS.RegisterNamedMob(117169, {
 -- === END: 117169 ===
 
 -- === ENTRY: 144665 ===
--- generated: 49edcb9bfd48
+-- generated: 9609b333346e
 NS.RegisterNamedMob(144665, {
     name = "Phillip Carter Tracey",
     subtitle = "Worgen · Brawler's Guild",
@@ -5009,7 +4967,6 @@ NS.RegisterNamedMob(144665, {
         { "Status", "Killable" },
     },
     summary = [=[Phillip Carter Tracey is a worgen located in Brawl'gar Arena and Bizmo's Brawlpub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 281949,
@@ -5070,7 +5027,7 @@ NS.RegisterNamedMob(144665, {
 -- === END: 144665 ===
 
 -- === ENTRY: 117179 ===
--- generated: 65d5625a2ff6
+-- generated: 3c8a713d1bfb
 NS.RegisterNamedMob(117179, {
     name = "Strange Thing",
     subtitle = "Human · Brawler's Guild",
@@ -5084,7 +5041,6 @@ NS.RegisterNamedMob(117179, {
         { "Location", "Bizmo's Brawlpub; Brawl'gar Arena" },
     },
     summary = [=[Strange Thing is a human located in Bizmo's Brawlpub and Brawl'gar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233527,
@@ -5153,7 +5109,7 @@ NS.RegisterNamedMob(116539, {
 -- === END: 116539 ===
 
 -- === ENTRY: 70666 ===
--- generated: 6fb63fe80373
+-- generated: 50d65b61ed60
 NS.RegisterNamedMob(70666, {
     name = "Ty'thar",
     subtitle = "Troll",
@@ -5172,7 +5128,6 @@ NS.RegisterNamedMob(70666, {
 
         He is a juror during The Brawlpub Trial and The Brawl'gar Trial.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Left Hook",
@@ -5278,7 +5233,7 @@ NS.RegisterNamedMob(70983, {
 -- === END: 70983 ===
 
 -- === ENTRY: 115363 ===
--- generated: 1b011da20921
+-- generated: 9f20aa6fd22e
 NS.RegisterNamedMob(115363, {
     name = "Tanner",
     subtitle = "Gronnling · Brawler's Guild",
@@ -5292,7 +5247,6 @@ NS.RegisterNamedMob(115363, {
         { "Location", "Brawl'gar Arena; Bizmo's Brawlpub" },
     },
     summary = [=[Tanner is a gronnling located in Brawl'gar Arena and Bizmo's Brawlpub fighting with Senya.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229657,
@@ -5313,7 +5267,7 @@ NS.RegisterNamedMob(115363, {
 -- === END: 115363 ===
 
 -- === ENTRY: 117206 ===
--- generated: 4271c7141e08
+-- generated: 6f063d03f439
 NS.RegisterNamedMob(117206, {
     name = "Strange Horse",
     subtitle = "Horse · Brawler's Guild",
@@ -5327,7 +5281,6 @@ NS.RegisterNamedMob(117206, {
         { "Location", "Bizmo's Brawlpub; Brawl'gar Arena" },
     },
     summary = [=[Strange Horse is a horse summoned by Strange Thing in Bizmo's Brawlpub and Brawl'gar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233511,
@@ -5612,7 +5565,7 @@ NS.RegisterNamedMob(67579, {
 -- === END: 67579 ===
 
 -- === ENTRY: 144670 ===
--- generated: 28f5f97ae011
+-- generated: c6dd60dedcf6
 NS.RegisterNamedMob(144670, {
     name = "Farmer Xiang-Su",
     subtitle = "Pandaren · Brawler's Guild",
@@ -5626,7 +5579,6 @@ NS.RegisterNamedMob(144670, {
         { "Location", "Bizmo's Brawlpub; Brawl'gar Arena" },
     },
     summary = [=[Farmer Xiang-Su is a pandaren located in Bizmo's Brawlpub and Brawl'gar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291275,
@@ -5769,7 +5721,7 @@ NS.RegisterNamedMob(67516, {
 -- === END: 67516 ===
 
 -- === ENTRY: 67518 ===
--- generated: 001870de9d86
+-- generated: 3431293a5af9
 NS.RegisterNamedMob(67518, {
     name = "Zen'shar",
     subtitle = "Eye",
@@ -5784,7 +5736,6 @@ NS.RegisterNamedMob(67518, {
     summary = [=[
         Zen'shar is a legacy encounter in the Brawler's Guild and requires the use of a challenge card to fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133208,
@@ -5856,7 +5807,7 @@ NS.RegisterNamedMob(68250, {
 -- === END: 68250 ===
 
 -- === ENTRY: 145782 ===
--- generated: 133fd8fd3837
+-- generated: 114383a2a69c
 NS.RegisterNamedMob(145782, {
     name = "Xan-Sallish",
     subtitle = "Void ethereal",
@@ -5873,7 +5824,6 @@ NS.RegisterNamedMob(145782, {
 
         Defeating him awards the Mysterious Satchel, which contains a Shadowscrawled Tome and some Brawler's Gold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294665,
@@ -5926,7 +5876,7 @@ NS.RegisterNamedMob(114945, {
 -- === END: 114945 ===
 
 -- === ENTRY: 137915 ===
--- generated: 20f1dbdf4d32
+-- generated: dabd4a053e80
 NS.RegisterNamedMob(137915, {
     name = "Goblin Shredder",
     subtitle = "Shredder",
@@ -5943,7 +5893,6 @@ NS.RegisterNamedMob(137915, {
     summary = [=[
         Goblin Shredders are shredders located in the Clearcut in Stormsong Valley. They are also present during Alliance War Campaign and Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261708,
@@ -5990,7 +5939,7 @@ NS.RegisterNamedMob(137915, {
 -- === END: 137915 ===
 
 -- === ENTRY: fractured_causality ===
--- generated: eb9b133b01ff
+-- generated: 9fb6512ce867
 NS.RegisterNamedMob("fractured_causality", {
     name = "Fractured Causality",
     subtitle = "Sandstorm elemental",
@@ -6006,7 +5955,6 @@ NS.RegisterNamedMob("fractured_causality", {
     summary = [=[
         Fractured Causality is a sandstorm elemental boss in the alternate worlds visited during Time Rifts. When approached by Soridormi and adventurers, it takes the form of a leader in that world. After the leader is defeated, it reverts back to its elemental form.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419087,
@@ -6088,7 +6036,7 @@ NS.RegisterNamedMob("fractured_causality", {
 -- === END: fractured_causality ===
 
 -- === ENTRY: 208670 ===
--- generated: 1a93fa0b423b
+-- generated: 0e969cca78d3
 NS.RegisterNamedMob(208670, {
     name = "Glorious Vanguard",
     subtitle = "Human · Great Glorious Alliance",
@@ -6103,7 +6051,6 @@ NS.RegisterNamedMob(208670, {
         { "Status", "Killable" },
     },
     summary = [=[Glorious Vanguards are humans located in the Warlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418180,
@@ -6117,7 +6064,7 @@ NS.RegisterNamedMob(208670, {
 -- === END: 208670 ===
 
 -- === ENTRY: 208525 ===
--- generated: a854fd6d4e29
+-- generated: b22b63f5ca19
 NS.RegisterNamedMob(208525, {
     name = "Mycelial Growth",
     subtitle = "Named Creature",
@@ -6129,7 +6076,6 @@ NS.RegisterNamedMob(208525, {
         { "Status", "Killable" },
     },
     summary = [=[Mycelial Growths are summoned by the Fury of N'zoth in Azq'roth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417735,
@@ -6145,7 +6091,7 @@ NS.RegisterNamedMob(208525, {
 -- === END: 208525 ===
 
 -- === ENTRY: 208380 ===
--- generated: 6f405b3c8a05
+-- generated: 4d1a1d401623
 NS.RegisterNamedMob(208380, {
     name = "Val'kyr Shadowguard (Time Rifts)",
     subtitle = "Val'kyr · Scourge",
@@ -6160,7 +6106,6 @@ NS.RegisterNamedMob(208380, {
         { "Status", "Killable" },
     },
     summary = [=[Val'kyr Shadowguards are Val'kyr summoned by the Lich King in Azmourne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417310,

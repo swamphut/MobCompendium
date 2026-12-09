@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 14269 ===
--- generated: 6802df7bcccf
+-- generated: e6ea4d18b382
 NS.RegisterNamedMob(14269, {
     name = "Seeker Aqualon",
     subtitle = "Water elemental",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(14269, {
     summary = [=[
         Seeker Aqualon is a rare mob water elemental found just below the waterfall in Stonewatch Falls. There is a row of Murloc Nightcrawlers on the shore, evidently worshiping the elemental.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -45,7 +44,7 @@ NS.RegisterNamedMob(14269, {
 -- === END: 14269 ===
 
 -- === ENTRY: 437 ===
--- generated: a74fcf49c953
+-- generated: 57084a9d14c6
 NS.RegisterNamedMob(437, {
     name = "Blackrock Renegade",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -60,7 +59,6 @@ NS.RegisterNamedMob(437, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Renegades are orcs found in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3019,
@@ -94,7 +92,7 @@ NS.RegisterNamedMob(437, {
 -- === END: 437 ===
 
 -- === ENTRY: 436 ===
--- generated: 01f510aa6cbb
+-- generated: 839708b16380
 NS.RegisterNamedMob(436, {
     name = "Blackrock Shadowcaster",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -109,7 +107,6 @@ NS.RegisterNamedMob(436, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Shadowcasters are orcs located in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8994,
@@ -160,7 +157,7 @@ NS.RegisterNamedMob(436, {
 -- === END: 436 ===
 
 -- === ENTRY: 4065 ===
--- generated: 93305772022c
+-- generated: 5ddfe3bc651f
 NS.RegisterNamedMob(4065, {
     name = "Blackrock Sentry",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -177,7 +174,6 @@ NS.RegisterNamedMob(4065, {
     summary = [=[
         Blackrock Sentry are orcs found in the Redridge Mountains. They are only present during Showdown at Stonewatch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3019,
@@ -209,7 +205,7 @@ NS.RegisterNamedMob(4065, {
 -- === END: 4065 ===
 
 -- === ENTRY: 7013 ===
--- generated: 4e0cf54d66ce
+-- generated: 78d08b247fda
 NS.RegisterNamedMob(7013, {
     name = "Blackrock Guard",
     subtitle = "Orc · Blackrock clan",
@@ -225,7 +221,6 @@ NS.RegisterNamedMob(7013, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Wardens are orcs located in Render's Valley in Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -254,7 +249,7 @@ NS.RegisterNamedMob(7013, {
 -- === END: 7013 ===
 
 -- === ENTRY: 4064 ===
--- generated: d169cbd00e1c
+-- generated: 87d3ea7f835c
 NS.RegisterNamedMob(4064, {
     name = "Blackrock Scout",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -269,7 +264,6 @@ NS.RegisterNamedMob(4064, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Scouts are orcs located in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3019,
@@ -334,7 +328,7 @@ NS.RegisterNamedMob(345, {
 -- === END: 345 ===
 
 -- === ENTRY: 43533 ===
--- generated: dc50c78ddc90
+-- generated: 9f9fc132ec50
 NS.RegisterNamedMob(43533, {
     name = "Blackrock Drake Rider",
     subtitle = "Orc · Blackrock clan",
@@ -350,7 +344,6 @@ NS.RegisterNamedMob(43533, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Drake Riders are orcs located in Render's Valley in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79868,
@@ -387,7 +380,7 @@ NS.RegisterNamedMob(43533, {
 -- === END: 43533 ===
 
 -- === ENTRY: 4464 ===
--- generated: ee1e1a8f0bdd
+-- generated: 3f08055dcb0e
 NS.RegisterNamedMob(4464, {
     name = "Blackrock Gladiator",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -402,7 +395,6 @@ NS.RegisterNamedMob(4464, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Gladiators are orcs found in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3019,
@@ -439,7 +431,7 @@ NS.RegisterNamedMob(4464, {
 -- === END: 4464 ===
 
 -- === ENTRY: 43341 ===
--- generated: a773a90eb148
+-- generated: 94ee5278ead0
 NS.RegisterNamedMob(43341, {
     name = "Blackrock Worg Captain",
     subtitle = "Orc · Blackrock clan",
@@ -456,7 +448,6 @@ NS.RegisterNamedMob(43341, {
     summary = [=[
         Blackrock Worg Captain is an elite orc mob that can be found patrolling in the worg enclosure at Alther's Mill in Redridge Mountains. Her mount resembles a Black Wolf.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shoot",
@@ -510,7 +501,7 @@ NS.RegisterNamedMob(146719, {
 -- === END: 146719 ===
 
 -- === ENTRY: 4462 ===
--- generated: eaf1daa7938a
+-- generated: a4eee43cd673
 NS.RegisterNamedMob(4462, {
     name = "Blackrock Hunter",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -525,7 +516,6 @@ NS.RegisterNamedMob(4462, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Hunters are orcs found in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80673,
@@ -561,7 +551,7 @@ NS.RegisterNamedMob(4462, {
 -- === END: 4462 ===
 
 -- === ENTRY: 43369 ===
--- generated: 56df98fd9a97
+-- generated: a6d56c0f0264
 NS.RegisterNamedMob(43369, {
     name = "Overlord Barbarius",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -578,7 +568,6 @@ NS.RegisterNamedMob(43369, {
     summary = [=[
         Overlord Barbarius is an orc found in one of the caves on Redridge Canyons in the Redridge Mountains. He's holding Danforth chained from wall to wall and is preparing to sacrifice him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -603,7 +592,7 @@ NS.RegisterNamedMob(43369, {
 -- === END: 43369 ===
 
 -- === ENTRY: 43535 ===
--- generated: 1563b6df67e6
+-- generated: 68eaff68bb5f
 NS.RegisterNamedMob(43535, {
     name = "Blackrock Warden",
     subtitle = "Orc · Blackrock clan",
@@ -618,7 +607,6 @@ NS.RegisterNamedMob(43535, {
         { "Location", "Render's Valley, Redridge Mountains" },
     },
     summary = [=[Blackrock Wardens are orcs located in Render's Valley in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79937,
@@ -651,7 +639,7 @@ NS.RegisterNamedMob(43535, {
 -- === END: 43535 ===
 
 -- === ENTRY: 4463 ===
--- generated: 6bb6b6403614
+-- generated: 168be8e26e3a
 NS.RegisterNamedMob(4463, {
     name = "Blackrock Summoner",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -666,7 +654,6 @@ NS.RegisterNamedMob(4463, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Summoners are orcs located in Render's Camp and Render's Rock in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184,
@@ -709,7 +696,7 @@ NS.RegisterNamedMob(4463, {
 -- === END: 4463 ===
 
 -- === ENTRY: 615 ===
--- generated: 8cacd023bb02
+-- generated: 6a7a450523ec
 NS.RegisterNamedMob(615, {
     name = "Blackrock Tracker",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -724,7 +711,6 @@ NS.RegisterNamedMob(615, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Trackers are orcs found in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82836,
@@ -767,7 +753,7 @@ NS.RegisterNamedMob(615, {
 -- === END: 615 ===
 
 -- === ENTRY: 435 ===
--- generated: 9fb205e8e092
+-- generated: 72360b4fe1e2
 NS.RegisterNamedMob(435, {
     name = "Blackrock Champion",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -782,7 +768,6 @@ NS.RegisterNamedMob(435, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Champions are orcs located in Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -890,7 +875,7 @@ NS.RegisterNamedMob(43775, {
 -- === END: 43775 ===
 
 -- === ENTRY: 43185 ===
--- generated: a80ab55badb0
+-- generated: 4a122ee37131
 NS.RegisterNamedMob(43185, {
     name = "Blackrock Overseer",
     subtitle = "Orc · Blackrock clan",
@@ -907,7 +892,6 @@ NS.RegisterNamedMob(43185, {
     summary = [=[
         Blackrock Overseers are orcs that can be found inside the Rethban Caverns in the Redridge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82836,
@@ -977,7 +961,7 @@ NS.RegisterNamedMob(43094, {
 -- === END: 43094 ===
 
 -- === ENTRY: 711 ===
--- generated: d09e25d55df9
+-- generated: 3e203627df0b
 NS.RegisterNamedMob(711, {
     name = "Ardo Dirtpaw",
     subtitle = "Gnoll · Redridge pack",
@@ -992,7 +976,6 @@ NS.RegisterNamedMob(711, {
         { "Status", "Killable" },
     },
     summary = [=[Ardo Dirtpaw is a gnoll found in the Rethban Caverns of the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3256,
@@ -1022,7 +1005,7 @@ NS.RegisterNamedMob(711, {
 -- === END: 711 ===
 
 -- === ENTRY: 397 ===
--- generated: 4506df2bedf5
+-- generated: 38a9b84e2bd7
 NS.RegisterNamedMob(397, {
     name = "Grand Magus Doane",
     subtitle = "Human",
@@ -1040,7 +1023,6 @@ NS.RegisterNamedMob(397, {
 
         Inside the tower, he will summon an abomination. Though he is not a tough fight, this should be kept in mind when engaging him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13787,
@@ -1112,7 +1094,7 @@ NS.RegisterNamedMob(43496, {
 -- === END: 43496 ===
 
 -- === ENTRY: 428 ===
--- generated: b1ebbad9be70
+-- generated: b62eeafb0311
 NS.RegisterNamedMob(428, {
     name = "Dire Condor",
     subtitle = "Dire condor",
@@ -1126,7 +1108,6 @@ NS.RegisterNamedMob(428, {
         { "Status", "Killable" },
     },
     summary = [=[Dire Condors are carrion birds found in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -1177,7 +1158,7 @@ NS.RegisterNamedMob(146721, {
 -- === END: 146721 ===
 
 -- === ENTRY: 52146 ===
--- generated: 1075b3029785
+-- generated: 79f838081243
 NS.RegisterNamedMob(52146, {
     name = "Chitter",
     subtitle = "Tarantula",
@@ -1190,7 +1171,6 @@ NS.RegisterNamedMob(52146, {
         { "Location", "Render's Valley, Redridge Mountains" },
     },
     summary = [=[Chitter is a rare tarantula found in Render's Valley in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3609,
@@ -1213,7 +1193,7 @@ NS.RegisterNamedMob(52146, {
 -- === END: 52146 ===
 
 -- === ENTRY: 43084 ===
--- generated: ee681c78ab88
+-- generated: 3a44933816e6
 NS.RegisterNamedMob(43084, {
     name = "Forest Stalker",
     subtitle = "Fox",
@@ -1227,7 +1207,6 @@ NS.RegisterNamedMob(43084, {
         { "Status", "Killable" },
     },
     summary = [=[Forest Stalkers are foxes found in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -1263,7 +1242,7 @@ NS.RegisterNamedMob(146718, {
 -- === END: 146718 ===
 
 -- === ENTRY: 43183 ===
--- generated: b1402194d595
+-- generated: d66ddc1c345a
 NS.RegisterNamedMob(43183, {
     name = "Freshwater Eel",
     subtitle = "Eel",
@@ -1276,7 +1255,6 @@ NS.RegisterNamedMob(43183, {
         { "Location", "Lake Everstill, Redridge Mountains" },
     },
     summary = [=[Freshwater Eels are eels located in the western part of Lake Everstill in Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83088,
@@ -1292,7 +1270,7 @@ NS.RegisterNamedMob(43183, {
 -- === END: 43183 ===
 
 -- === ENTRY: 703 ===
--- generated: 7f685c7fff07
+-- generated: a42b6924d732
 NS.RegisterNamedMob(703, {
     name = "General Fangore",
     subtitle = "Gnoll · Shadowhide",
@@ -1317,7 +1295,6 @@ NS.RegisterNamedMob(703, {
 
         Lieutenant Fangore is also completely immune to shadow damage, making this an extremely difficult quest for affliction warlocks and shadow priests to solo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -1377,7 +1354,7 @@ NS.RegisterNamedMob("fledgling_buzzard", {
 -- === END: fledgling_buzzard ===
 
 -- === ENTRY: 616 ===
--- generated: 231d5bf06898
+-- generated: e11c0aa32e00
 NS.RegisterNamedMob(616, {
     name = "Chatter",
     subtitle = "Tarantula",
@@ -1393,7 +1370,6 @@ NS.RegisterNamedMob(616, {
     summary = [=[
         Chatter is a rare mob tarantula found near Alther's Mill in Redridge Mountains. It is reddish-brown, and has a 4-6 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3609,
@@ -1442,7 +1418,7 @@ NS.RegisterNamedMob(14273, {
 -- === END: 14273 ===
 
 -- === ENTRY: 544 ===
--- generated: d060eb21a2b4
+-- generated: 9e13ff64f012
 NS.RegisterNamedMob(544, {
     name = "Murloc Nightcrawler",
     subtitle = "Murloc · Everstill murlocs",
@@ -1457,7 +1433,6 @@ NS.RegisterNamedMob(544, {
         { "Status", "Killable" },
     },
     summary = [=[Murloc Nightcrawlers are murlocs located at Stonewatch Falls in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7992,
@@ -1490,7 +1465,7 @@ NS.RegisterNamedMob(544, {
 -- === END: 544 ===
 
 -- === ENTRY: 548 ===
--- generated: dd7f5f5e96db
+-- generated: 63231c8b8d4a
 NS.RegisterNamedMob(548, {
     name = "Murloc Minor Tidecaller",
     subtitle = "Murloc · Everstill murlocs",
@@ -1507,7 +1482,6 @@ NS.RegisterNamedMob(548, {
     summary = [=[
         Murloc Minor Tidecallers are murlocs found by the lake's edge near Lakeridge Highway in the Redridge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -1558,7 +1532,7 @@ NS.RegisterNamedMob(422, {
 -- === END: 422 ===
 
 -- === ENTRY: 547 ===
--- generated: a219fb89eda0
+-- generated: 105d13076f7d
 NS.RegisterNamedMob(547, {
     name = "Great Goretusk",
     subtitle = "Boar",
@@ -1573,7 +1547,6 @@ NS.RegisterNamedMob(547, {
     summary = [=[
         Great Goretusks are boars found in the Redridge Mountains. Before the Cataclysm, they also inhabited eastern Westfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -1628,7 +1601,7 @@ NS.RegisterNamedMob(43329, {
 -- === END: 43329 ===
 
 -- === ENTRY: 1083 ===
--- generated: cff53e99d2f8
+-- generated: 8bd14c3e55b4
 NS.RegisterNamedMob(1083, {
     name = "Murloc Shorestriker",
     subtitle = "Murloc · Everstill murlocs",
@@ -1645,7 +1618,6 @@ NS.RegisterNamedMob(1083, {
     summary = [=[
         Murloc Shorestrikers are murlocs found by the lake's edge near Lakeridge Highway in Redridge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -1667,7 +1639,7 @@ NS.RegisterNamedMob(1083, {
 -- === END: 1083 ===
 
 -- === ENTRY: 43041 ===
--- generated: 2a07235fc856
+-- generated: b8e62fab465f
 NS.RegisterNamedMob(43041, {
     name = "Ol' Gummers",
     subtitle = "Great white shark",
@@ -1680,7 +1652,6 @@ NS.RegisterNamedMob(43041, {
         { "Location", "Lake Everstill, Redridge Mountains" },
     },
     summary = [=[Ol' Gummers is a great white shark found in Lake Everstill of the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -1694,7 +1665,7 @@ NS.RegisterNamedMob(43041, {
 -- === END: 43041 ===
 
 -- === ENTRY: 584 ===
--- generated: 73b06d85fd4b
+-- generated: 95deb81b2fa7
 NS.RegisterNamedMob(584, {
     name = "Kazon",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -1711,7 +1682,6 @@ NS.RegisterNamedMob(584, {
     summary = [=[
         Kazon is a rare orc found by the huts at Render's Camp in Redridge Mountains. He is on a 5-8 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -1732,7 +1702,7 @@ NS.RegisterNamedMob(584, {
 -- === END: 584 ===
 
 -- === ENTRY: 147222 ===
--- generated: b43ad716acd5
+-- generated: f83dd8e3887e
 NS.RegisterNamedMob(147222, {
     name = "Gnollfeaster",
     subtitle = "Tarantula",
@@ -1746,7 +1716,6 @@ NS.RegisterNamedMob(147222, {
         { "Status", "Killable" },
     },
     summary = [=[Gnollfeaster is a tarantula located in Lakeridge Highway of Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265725,
@@ -1805,7 +1774,7 @@ NS.RegisterNamedMob(578, {
 -- === END: 578 ===
 
 -- === ENTRY: 146716 ===
--- generated: 2495e7de04ff
+-- generated: 07bb7bc3ebac
 NS.RegisterNamedMob(146716, {
     name = "Injured Bristlequeen",
     subtitle = "Tarantula",
@@ -1821,7 +1790,6 @@ NS.RegisterNamedMob(146716, {
     summary = [=[
         Injured Bristlequeen is a tarantula located in Lakeridge Highway in Redridge Mountains. She and her broodlings encountered Varok Saurfang after he escaped from Stormwind. The orc killed her children and injured her. She retreated to into a crown of a tree. The next day, Dark Ranger Lyana and the Horde champion found her deceased children as well as her ichor, forcing Bristlequeen to attack both of them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286524,
@@ -1867,7 +1835,7 @@ NS.RegisterNamedMob(43532, {
 -- === END: 43532 ===
 
 -- === ENTRY: 146717 ===
--- generated: 3f9dc0089657
+-- generated: f0a140f03e96
 NS.RegisterNamedMob(146717, {
     name = "Hunter McAlister",
     subtitle = "Human",
@@ -1883,7 +1851,6 @@ NS.RegisterNamedMob(146717, {
     summary = [=[
         Hunter McAlister is a human located in Redridge Pass in Redridge Mountains. He was approached by Marion Sutton and Sophia who asked about an orc passing through here. His dogs started growling at Marion, and McAlister realized that they were Horde in disguise. Using his flare, he exposed them as Dark Ranger Lyana and a Horde adventurer, but they killed him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224953,
@@ -1905,7 +1872,7 @@ NS.RegisterNamedMob(146717, {
 -- === END: 146717 ===
 
 -- === ENTRY: 334 ===
--- generated: fb35a8b17e8f
+-- generated: 935f69fa0500
 NS.RegisterNamedMob(334, {
     name = "Gath'Ilzogg",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -1920,7 +1887,6 @@ NS.RegisterNamedMob(334, {
         { "Status", "Killable" },
     },
     summary = [=[Gath'Ilzogg is a named orc, and one of the Warlords of the Blackrock clan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79901,
@@ -2052,7 +2018,7 @@ NS.RegisterNamedMob(43327, {
 -- === END: 43327 ===
 
 -- === ENTRY: 445 ===
--- generated: cfce553a5a5d
+-- generated: f109e9f36183
 NS.RegisterNamedMob(445, {
     name = "Redridge Alpha",
     subtitle = "Gnoll · Redridge pack",
@@ -2067,7 +2033,6 @@ NS.RegisterNamedMob(445, {
         { "Status", "Killable" },
     },
     summary = [=[Redridge Alphas are Redridge gnolls located in Redridge Canyons in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -2106,7 +2071,7 @@ NS.RegisterNamedMob(445, {
 -- === END: 445 ===
 
 -- === ENTRY: 434 ===
--- generated: 0cf021da5e15
+-- generated: e97afb666c70
 NS.RegisterNamedMob(434, {
     name = "Rabid Shadowhide Gnoll",
     subtitle = "Gnoll · Shadowhide clan",
@@ -2121,7 +2086,6 @@ NS.RegisterNamedMob(434, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Shadowhide Gnolls are gnolls found in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2158,7 +2122,7 @@ NS.RegisterNamedMob(434, {
 -- === END: 434 ===
 
 -- === ENTRY: 423 ===
--- generated: 768a73cad3a0
+-- generated: d62ec7f8038a
 NS.RegisterNamedMob(423, {
     name = "Redridge Mongrel",
     subtitle = "Gnoll · Redridge pack",
@@ -2173,7 +2137,6 @@ NS.RegisterNamedMob(423, {
         { "Status", "Killable" },
     },
     summary = [=[Redridge Mongrels are gnolls located in southwestern Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -2248,7 +2211,7 @@ NS.RegisterNamedMob(163492, {
 -- === END: 163492 ===
 
 -- === ENTRY: 426 ===
--- generated: 22ad144a8b47
+-- generated: 15c4984fde8c
 NS.RegisterNamedMob(426, {
     name = "Redridge Brute",
     subtitle = "Gnoll · Redridge pack",
@@ -2263,7 +2226,6 @@ NS.RegisterNamedMob(426, {
         { "Status", "Killable" },
     },
     summary = [=[Redridge Brutes are Redridge gnolls located in Three Corners in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57846,
@@ -2297,7 +2259,7 @@ NS.RegisterNamedMob(426, {
 -- === END: 426 ===
 
 -- === ENTRY: 446 ===
--- generated: 4d2e18655b27
+-- generated: e60a87790e20
 NS.RegisterNamedMob(446, {
     name = "Redridge Basher",
     subtitle = "Gnoll · Redridge pack",
@@ -2312,7 +2274,6 @@ NS.RegisterNamedMob(446, {
         { "Status", "Killable" },
     },
     summary = [=[Redridge Bashers are Redridge gnolls located in Redridge Canyons in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11977,
@@ -2354,7 +2315,7 @@ NS.RegisterNamedMob(446, {
 -- === END: 446 ===
 
 -- === ENTRY: 430 ===
--- generated: 5d7b39b412e7
+-- generated: 93beb23a4b6f
 NS.RegisterNamedMob(430, {
     name = "Redridge Mystic",
     subtitle = "Gnoll · Redridge pack",
@@ -2369,7 +2330,6 @@ NS.RegisterNamedMob(430, {
         { "Status", "Killable" },
     },
     summary = [=[Redridge Mystics are Redridge gnolls located in Redridge Canyons in Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -2402,7 +2362,7 @@ NS.RegisterNamedMob(430, {
 -- === END: 430 ===
 
 -- === ENTRY: 712 ===
--- generated: 7a5ed7cef861
+-- generated: d0e254cb5245
 NS.RegisterNamedMob(712, {
     name = "Redridge Thrasher",
     subtitle = "Gnoll · Redridge pack",
@@ -2417,7 +2377,6 @@ NS.RegisterNamedMob(712, {
         { "Status", "Killable" },
     },
     summary = [=[Redridge Thrashers are Redridge gnolls located in Three Corners in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80182,
@@ -2446,7 +2405,7 @@ NS.RegisterNamedMob(712, {
 -- === END: 712 ===
 
 -- === ENTRY: 580 ===
--- generated: dea8fb362f0e
+-- generated: d0450015eb4d
 NS.RegisterNamedMob(580, {
     name = "Redridge Drudger",
     subtitle = "Gnoll · Redridge pack",
@@ -2461,7 +2420,6 @@ NS.RegisterNamedMob(580, {
         { "Status", "Killable" },
     },
     summary = [=[Redridge Drudgers are gnolls found in Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80512,
@@ -2500,7 +2458,7 @@ NS.RegisterNamedMob(580, {
 -- === END: 580 ===
 
 -- === ENTRY: 579 ===
--- generated: b9da49a21773
+-- generated: 14fd6969840b
 NS.RegisterNamedMob(579, {
     name = "Shadowhide Assassin",
     subtitle = "Gnoll · Shadowhide clan",
@@ -2515,7 +2473,6 @@ NS.RegisterNamedMob(579, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowhide Assassins are gnolls found in Galardell Valley in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2556,7 +2513,7 @@ NS.RegisterNamedMob(579, {
 -- === END: 579 ===
 
 -- === ENTRY: 14271 ===
--- generated: 95e6df2ed796
+-- generated: bef24bf03f9c
 NS.RegisterNamedMob(14271, {
     name = "Ribchaser",
     subtitle = "Gnoll · Redridge pack",
@@ -2573,7 +2530,6 @@ NS.RegisterNamedMob(14271, {
     summary = [=[
         Ribchaser is a rare mob gnoll found patrolling the gnoll camps by the Lakeridge Highway and the Three Corners in Redridge Mountains. He has a 2-3 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2591,7 +2547,7 @@ NS.RegisterNamedMob(14271, {
 -- === END: 14271 ===
 
 -- === ENTRY: 947 ===
--- generated: 9968dd2ad142
+-- generated: 582bde267023
 NS.RegisterNamedMob(947, {
     name = "Rohh the Silent",
     subtitle = "Gnoll · Shadowhide clan",
@@ -2608,7 +2564,6 @@ NS.RegisterNamedMob(947, {
     summary = [=[
         Rohh the Silent is a rare gnoll found in Galardell Valley, Stonewatch Falls, or the Tower of Ilgalar in Redridge Mountains. He is on a 10.5-16 hour respawn timer and is stealthed by default, only coming out of hiding when an enemy gets close.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2656,7 +2611,7 @@ NS.RegisterNamedMob(43106, {
 -- === END: 43106 ===
 
 -- === ENTRY: 43083 ===
--- generated: e05ef750fd0e
+-- generated: 871c31760faa
 NS.RegisterNamedMob(43083, {
     name = "Redridge Fox",
     subtitle = "Fox",
@@ -2670,7 +2625,6 @@ NS.RegisterNamedMob(43083, {
         { "Status", "Killable" },
     },
     summary = [=[Redridge Foxes are foxes found in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75533,
@@ -2710,7 +2664,7 @@ NS.RegisterNamedMob(163096, {
 -- === END: 163096 ===
 
 -- === ENTRY: 424 ===
--- generated: 9eb551b4f38f
+-- generated: 406a491ac900
 NS.RegisterNamedMob(424, {
     name = "Redridge Poacher",
     subtitle = "Gnoll · Redridge pack",
@@ -2725,7 +2679,6 @@ NS.RegisterNamedMob(424, {
         { "Status", "Killable" },
     },
     summary = [=[Redridge Poachers are gnolls found in Lakeridge Highway in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -2754,7 +2707,7 @@ NS.RegisterNamedMob(424, {
 -- === END: 424 ===
 
 -- === ENTRY: 442 ===
--- generated: 14cdcd3fb582
+-- generated: 7d962414050a
 NS.RegisterNamedMob(442, {
     name = "Tarantula",
     subtitle = "Tarantula",
@@ -2768,7 +2721,6 @@ NS.RegisterNamedMob(442, {
         { "Status", "Killable" },
     },
     summary = [=[Tarantulas are tarantulas found at Three Corners in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2790,7 +2742,7 @@ NS.RegisterNamedMob(442, {
 -- === END: 442 ===
 
 -- === ENTRY: 568 ===
--- generated: da723aa2df95
+-- generated: 2954452b2b35
 NS.RegisterNamedMob(568, {
     name = "Shadowhide Warrior",
     subtitle = "Gnoll · Shadowhide clan",
@@ -2805,7 +2757,6 @@ NS.RegisterNamedMob(568, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowhide Warriors are gnolls located near the Tower of Ilgalar in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11971,
@@ -2841,7 +2792,7 @@ NS.RegisterNamedMob(568, {
 -- === END: 568 ===
 
 -- === ENTRY: 43363 ===
--- generated: 1c985bcaa4a8
+-- generated: 2a8d7656c641
 NS.RegisterNamedMob(43363, {
     name = "Ritualist Tarak",
     subtitle = "Jungle troll · Gurubashi tribe, Dark Horde",
@@ -2858,7 +2809,6 @@ NS.RegisterNamedMob(43363, {
     summary = [=[
         Ritualist Tarak is an elite Gurubashi witch doctor brought in by the Dark Horde to sacrifice Krakauer in one of the caves in the Redridge Canyons in the Redridge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81071,
@@ -2910,7 +2860,7 @@ NS.RegisterNamedMob(43363, {
 -- === END: 43363 ===
 
 -- === ENTRY: 429 ===
--- generated: 0aa927c7c035
+-- generated: c525b78e0a7b
 NS.RegisterNamedMob(429, {
     name = "Shadowhide Darkweaver",
     subtitle = "Gnoll · Shadowhide clan",
@@ -2925,7 +2875,6 @@ NS.RegisterNamedMob(429, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowhide Darkweavers are gnolls found around the Tower of Ilgalar in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -2972,7 +2921,7 @@ NS.RegisterNamedMob(146720, {
 -- === END: 146720 ===
 
 -- === ENTRY: 486 ===
--- generated: 7f5f8ed50767
+-- generated: c4cae0afe322
 NS.RegisterNamedMob(486, {
     name = "Tharil'zun",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -2991,7 +2940,6 @@ NS.RegisterNamedMob(486, {
 
         After the Cataclysm, he became a death knight. Colonel Troteman sent Bravo Company to kill him and Gath'Ilzogg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79893,
@@ -3044,7 +2992,7 @@ NS.RegisterNamedMob(486, {
 -- === END: 486 ===
 
 -- === ENTRY: 431 ===
--- generated: 0292f045f7b8
+-- generated: 7b44b7f3f736
 NS.RegisterNamedMob(431, {
     name = "Shadowhide Slayer",
     subtitle = "Gnoll · Shadowhide clan",
@@ -3059,7 +3007,6 @@ NS.RegisterNamedMob(431, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowhide Slayers are gnolls located in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -3125,7 +3072,7 @@ NS.RegisterNamedMob(14270, {
 -- === END: 14270 ===
 
 -- === ENTRY: 14272 ===
--- generated: dd3e4329abef
+-- generated: e0459990acba
 NS.RegisterNamedMob(14272, {
     name = "Snarlflare",
     subtitle = "Black drake · Black dragonflight",
@@ -3142,7 +3089,6 @@ NS.RegisterNamedMob(14272, {
     summary = [=[
         Snarlflare is a rare black drake located on a hill at the southwestern edge of Lake Everstill in Redridge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8873,
@@ -3183,7 +3129,7 @@ NS.RegisterNamedMob(163260, {
 -- === END: 163260 ===
 
 -- === ENTRY: 43350 ===
--- generated: 354681033fd2
+-- generated: 539abbb489c1
 NS.RegisterNamedMob(43350, {
     name = "Utroka the Keymistress",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -3200,7 +3146,6 @@ NS.RegisterNamedMob(43350, {
     summary = [=[
         Utroka the Keymistress is an orc found on the edge of the Redridge Mountains. She holds the key to Jorgensen's cage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79930,
@@ -3218,7 +3163,7 @@ NS.RegisterNamedMob(43350, {
 -- === END: 43350 ===
 
 -- === ENTRY: 432 ===
--- generated: c7c377a3623c
+-- generated: 72baa8d95ee2
 NS.RegisterNamedMob(432, {
     name = "Shadowhide Brute",
     subtitle = "Gnoll · Shadowhide clan",
@@ -3233,7 +3178,6 @@ NS.RegisterNamedMob(432, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowhide Brutes are gnolls located near the Tower of Ilgalar in the Redridge Mountains.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,

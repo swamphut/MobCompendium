@@ -26,7 +26,7 @@ NS.RegisterNamedMob(32907, {
 -- === END: 32907 ===
 
 -- === ENTRY: 33203 ===
--- generated: 2e8f0359905f
+-- generated: 52905c78f33c
 NS.RegisterNamedMob(33203, {
     name = "Ancient Conservator",
     subtitle = "Ancient of War",
@@ -39,7 +39,6 @@ NS.RegisterNamedMob(33203, {
         { "Location", "Conservatory of Life, Ulduar" },
     },
     summary = [=[Ancient Conservators are Ancients of War located in the Conservatory of Life in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Conservator's Grip",
@@ -56,7 +55,7 @@ NS.RegisterNamedMob(33203, {
 -- === END: 33203 ===
 
 -- === ENTRY: 32915 ===
--- generated: b75e2c331f83
+-- generated: 7693b8d75854
 NS.RegisterNamedMob(32915, {
     name = "Elder Brightleaf",
     subtitle = "Ancient protector",
@@ -70,7 +69,6 @@ NS.RegisterNamedMob(32915, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Brightleaf is an ancient protector and one of Freya's Elders.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62239,
@@ -388,7 +386,7 @@ NS.RegisterNamedMob(32871, {
 -- === END: 32871 ===
 
 -- === ENTRY: assembly_of_iron ===
--- generated: a816c7492dac
+-- generated: 488857eadb68
 NS.RegisterNamedMob("assembly_of_iron", {
     name = "Assembly of Iron",
     subtitle = "Named Creature",
@@ -404,7 +402,6 @@ NS.RegisterNamedMob("assembly_of_iron", {
 
         The hard mode of this fight requires players to kill Steelbreaker last.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Lightning",
@@ -671,7 +668,7 @@ NS.RegisterNamedMob("assembly_of_iron", {
 -- === END: assembly_of_iron ===
 
 -- === ENTRY: 34197 ===
--- generated: f7034511db82
+-- generated: 2354a3ebad4c
 NS.RegisterNamedMob(34197, {
     name = "Chamber Overseer",
     subtitle = "Stone watcher",
@@ -686,7 +683,6 @@ NS.RegisterNamedMob(34197, {
         { "Status", "Killable" },
     },
     summary = [=[Chamber Overseer is a stone watcher found in the Antechamber of Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64942,
@@ -760,7 +756,7 @@ NS.RegisterNamedMob(32883, {
 -- === END: 32883 ===
 
 -- === ENTRY: 109703 ===
--- generated: 7b034def8e45
+-- generated: d86af99dae19
 NS.RegisterNamedMob(109703, {
     name = "Blazing Ravager",
     subtitle = "Hell hound",
@@ -775,7 +771,6 @@ NS.RegisterNamedMob(109703, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Ravagers are located in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Molten Bite",
@@ -809,7 +804,7 @@ NS.RegisterNamedMob(33836, {
 -- === END: 33836 ===
 
 -- === ENTRY: 33515 ===
--- generated: c28e5e312c96
+-- generated: 55c41eacdba2
 NS.RegisterNamedMob(33515, {
     name = "Auriaya",
     subtitle = "Titanic watcher",
@@ -829,7 +824,6 @@ NS.RegisterNamedMob(33515, {
 
         She has an enrage timer of 10 minutes on both difficulties.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sonic Screech",
@@ -1006,7 +1000,7 @@ NS.RegisterNamedMob(33515, {
 -- === END: 33515 ===
 
 -- === ENTRY: 33202 ===
--- generated: a23c006bddba
+-- generated: b8211d284a4a
 NS.RegisterNamedMob(33202, {
     name = "Ancient Water Spirit",
     subtitle = "Water revenant",
@@ -1020,7 +1014,6 @@ NS.RegisterNamedMob(33202, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Water Spirits are water revenants located in Ulduar as part of the Freya encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62935,
@@ -1034,7 +1027,7 @@ NS.RegisterNamedMob(33202, {
 -- === END: 33202 ===
 
 -- === ENTRY: 34183 ===
--- generated: 848262d4a899
+-- generated: 4aaa7356a6d3
 NS.RegisterNamedMob(34183, {
     name = "Arachnopod Destroyer",
     subtitle = "Mechano-tank",
@@ -1049,7 +1042,6 @@ NS.RegisterNamedMob(34183, {
     summary = [=[
         Arachnopod Destroyers are level 80 spider tanks with a mechagnome pilot that can be found in the Corridors of Ingenuity of Ulduar. When the Arachnopod Destroyers are reduced to 20% health, the pilot will then abandon the tank and begin fighting in person, leaving the vehicle available for a player to command.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64776,
@@ -1124,7 +1116,7 @@ NS.RegisterNamedMob(32885, {
 -- === END: 32885 ===
 
 -- === ENTRY: 34192 ===
--- generated: 46fe3817f59b
+-- generated: 03a24ec05e46
 NS.RegisterNamedMob(34192, {
     name = "Boomer XP-500",
     subtitle = "Bombling",
@@ -1142,7 +1134,6 @@ NS.RegisterNamedMob(34192, {
 
         They are also present during The Creator's Workshop.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explosion",
@@ -1155,7 +1146,7 @@ NS.RegisterNamedMob(34192, {
 -- === END: 34192 ===
 
 -- === ENTRY: 32878 ===
--- generated: fecd95d3c7aa
+-- generated: d1ceda504a8a
 NS.RegisterNamedMob(32878, {
     name = "Dark Rune Evoker",
     subtitle = "Iron dwarf",
@@ -1171,7 +1162,6 @@ NS.RegisterNamedMob(32878, {
     summary = [=[
         Dark Rune Evokers are iron dwarves located in the Clash of Thunder in Ulduar as part of the Thorim encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62445,
@@ -1197,7 +1187,7 @@ NS.RegisterNamedMob(32878, {
 -- === END: 32878 ===
 
 -- === ENTRY: 33354 ===
--- generated: 1f297837bfc6
+-- generated: 36bf955bf9d5
 NS.RegisterNamedMob(33354, {
     name = "Corrupted Servitor",
     subtitle = "Ancient protector",
@@ -1213,7 +1203,6 @@ NS.RegisterNamedMob(33354, {
     summary = [=[
         Corrupted Servitors are ancient protectors that roam the Conservatory of Life in Ulduar. They have been corrupted by Yogg-Saron's influence. When they are killed they can be herbalised.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63549,
@@ -1253,7 +1242,7 @@ NS.RegisterNamedMob(32955, {
 -- === END: 32955 ===
 
 -- === ENTRY: 33966 ===
--- generated: 7dc4bc15d7a3
+-- generated: 34ac620ad2cb
 NS.RegisterNamedMob(33966, {
     name = "Crusher Tentacle",
     subtitle = "Tentacle",
@@ -1266,7 +1255,6 @@ NS.RegisterNamedMob(33966, {
         { "Location", "Prison of Yogg-Saron, Ulduar" },
     },
     summary = [=[Crusher Tentacles are spawned during the Yogg-Saron encounter at the end of the Ulduar instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "&nbsp; Erupt",
@@ -1293,7 +1281,7 @@ NS.RegisterNamedMob(33966, {
 -- === END: 33966 ===
 
 -- === ENTRY: 32877 ===
--- generated: c477e305454c
+-- generated: 8b2bc884d87a
 NS.RegisterNamedMob(32877, {
     name = "Dark Rune Warbringer",
     subtitle = "Iron dwarf",
@@ -1306,7 +1294,6 @@ NS.RegisterNamedMob(32877, {
         { "Location", "Ulduar" },
     },
     summary = [=[Dark Rune Warbringers are iron dwarves located, as part of the Thorim encounter, in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aura of Celerity",
@@ -1352,7 +1339,7 @@ NS.RegisterNamedMob(33754, {
 -- === END: 33754 ===
 
 -- === ENTRY: 33983 ===
--- generated: 0e931554a5cd
+-- generated: 8c5e77d51158
 NS.RegisterNamedMob(33983, {
     name = "Constrictor Tentacle",
     subtitle = "Tentacle",
@@ -1367,7 +1354,6 @@ NS.RegisterNamedMob(33983, {
     summary = [=[
         Constrictor Tentacles are spawned during the Yogg-Saron encounter at the end of the Ulduar instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64145,
@@ -1390,7 +1376,7 @@ NS.RegisterNamedMob(33983, {
 -- === END: 33983 ===
 
 -- === ENTRY: 33846 ===
--- generated: 3cdd0acbc61f
+-- generated: 55dec7c98f97
 NS.RegisterNamedMob(33846, {
     name = "Dark Rune Sentinel",
     subtitle = "Iron vrykul",
@@ -1406,7 +1392,6 @@ NS.RegisterNamedMob(33846, {
     summary = [=[
         Dark Rune Sentinels are adds for the Ulduar boss Razorscale that spawn during the opening phases of the fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64062,
@@ -1499,7 +1484,7 @@ NS.RegisterNamedMob(33755, {
 -- === END: 33755 ===
 
 -- === ENTRY: 33388 ===
--- generated: 4b1e5b4a2c9b
+-- generated: 5b7b61d5cca0
 NS.RegisterNamedMob(33388, {
     name = "Dark Rune Guardian",
     subtitle = "Iron dwarf",
@@ -1513,7 +1498,6 @@ NS.RegisterNamedMob(33388, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Rune Guardians are iron dwarves found in Ulduar during the Razorscale encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64757,
@@ -1552,7 +1536,7 @@ NS.RegisterNamedMob(33089, {
 -- === END: 33089 ===
 
 -- === ENTRY: 34184 ===
--- generated: c4d3cde3282c
+-- generated: 36b6833ec0a3
 NS.RegisterNamedMob(34184, {
     name = "Clockwork Mechanic",
     subtitle = "Mechagnome",
@@ -1569,7 +1553,6 @@ NS.RegisterNamedMob(34184, {
     summary = [=[
         Clockwork Mechanics are mechagnome workers found sitting onboard the Arachnopod Destroyers in the Corridors of Ingenuity in Ulduar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ice Turret",
@@ -1586,7 +1569,7 @@ NS.RegisterNamedMob(34184, {
 -- === END: 34184 ===
 
 -- === ENTRY: 33715 ===
--- generated: ad6f996d353f
+-- generated: 5986b3cff23e
 NS.RegisterNamedMob(33715, {
     name = "Charged Sphere",
     subtitle = "Spark",
@@ -1599,7 +1582,6 @@ NS.RegisterNamedMob(33715, {
         { "Location", "Ulduar" },
     },
     summary = [=[Charged Spheres are sparks located in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Supercharged",
@@ -1614,7 +1596,7 @@ NS.RegisterNamedMob(33715, {
 -- === END: 33715 ===
 
 -- === ENTRY: 32904 ===
--- generated: 39bb2015cf98
+-- generated: e914f38f2ff0
 NS.RegisterNamedMob(32904, {
     name = "Dark Rune Commoner",
     subtitle = "Iron dwarf",
@@ -1627,7 +1609,6 @@ NS.RegisterNamedMob(32904, {
         { "Location", "Ulduar" },
     },
     summary = [=[Dark Rune Commoners are iron dwarves located, as part of the Thorim encounter, in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Low Blow",
@@ -1642,7 +1623,7 @@ NS.RegisterNamedMob(32904, {
 -- === END: 32904 ===
 
 -- === ENTRY: 34193 ===
--- generated: e3e953979672
+-- generated: cf0f93e73a68
 NS.RegisterNamedMob(34193, {
     name = "Clockwork Sapper",
     subtitle = "Mechagnome",
@@ -1656,7 +1637,6 @@ NS.RegisterNamedMob(34193, {
         { "Status", "Killable" },
     },
     summary = [=[Clockwork Sappers are mechagnome mobs stationed in the Corridors of Ingenuity inside Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energy Sap",
@@ -1700,7 +1680,7 @@ NS.RegisterNamedMob(32876, {
 -- === END: 32876 ===
 
 -- === ENTRY: 34133 ===
--- generated: 2ed1466d4fbc
+-- generated: a62765334e3b
 NS.RegisterNamedMob(34133, {
     name = "Champion of Hodir",
     subtitle = "Frost giant",
@@ -1718,7 +1698,6 @@ NS.RegisterNamedMob(34133, {
 
         By the time of the Burning Legion's third invasion of Azeroth, the Champions of Hodir have been integrated into Ulduar's defensive systems. When Odyn attempted to unify the titan-forged, some of them were defending Ulduar against the Burning Legion. During the battle, Dvalen Ironrune and the Battlelord assisted one of them in difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64649,
@@ -1743,7 +1722,7 @@ NS.RegisterNamedMob(34133, {
 -- === END: 34133 ===
 
 -- === ENTRY: 33985 ===
--- generated: 28f44dbbd083
+-- generated: 15dc0e60e103
 NS.RegisterNamedMob(33985, {
     name = "Corruptor Tentacle",
     subtitle = "Tentacle",
@@ -1757,7 +1736,6 @@ NS.RegisterNamedMob(33985, {
         { "Status", "Killable" },
     },
     summary = [=[Corruptor Tentacles are spawned during the Yogg-Saron encounter at the end of the Ulduar instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64157,
@@ -1788,7 +1766,7 @@ NS.RegisterNamedMob(33985, {
 -- === END: 33985 ===
 
 -- === ENTRY: 33453 ===
--- generated: 85aa48a6f564
+-- generated: 2ca59c020fb3
 NS.RegisterNamedMob(33453, {
     name = "Dark Rune Watcher",
     subtitle = "Iron dwarf",
@@ -1803,7 +1781,6 @@ NS.RegisterNamedMob(33453, {
     summary = [=[
         Dark Rune Watchers are adds for the Ulduar boss Razorscale that spawn during the opening phases of the fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64759,
@@ -1830,7 +1807,7 @@ NS.RegisterNamedMob(33453, {
 -- === END: 33453 ===
 
 -- === ENTRY: 33431 ===
--- generated: e35a7cdc62c0
+-- generated: fbaa797e3c36
 NS.RegisterNamedMob(33431, {
     name = "Forest Swarmer",
     subtitle = "Orchid",
@@ -1845,7 +1822,6 @@ NS.RegisterNamedMob(33431, {
     summary = [=[
         Forest Swarmers are orchids that thrive in the Conservatory of Life in Ulduar, they act as an assistant to the Guardian Lasher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pollinate",
@@ -1858,7 +1834,7 @@ NS.RegisterNamedMob(33431, {
 -- === END: 33431 ===
 
 -- === ENTRY: 109462 ===
--- generated: 823d9e042eab
+-- generated: 5c4d9f494fb0
 NS.RegisterNamedMob(109462, {
     name = "Faceless Echo",
     subtitle = "N'raqi",
@@ -1873,7 +1849,6 @@ NS.RegisterNamedMob(109462, {
     summary = [=[
         Faceless Echoes are n'raqi located in Ulduar. They attacked Khadgar, Brann Bronzebeard and the adventurer during The Diamond King.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206922,
@@ -2150,7 +2125,7 @@ NS.RegisterNamedMob(32906, {
 -- === END: 32906 ===
 
 -- === ENTRY: 33772 ===
--- generated: 0c4d872e0bbb
+-- generated: 5cfac973e8e9
 NS.RegisterNamedMob(33772, {
     name = "Faceless Horror",
     subtitle = "N'raqi",
@@ -2163,7 +2138,6 @@ NS.RegisterNamedMob(33772, {
         { "Location", "Ulduar" },
     },
     summary = [=[Faceless Horrors are faceless ones in Ulduar before General Vezax.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Crash",
@@ -2218,7 +2192,7 @@ NS.RegisterNamedMob(34035, {
 -- === END: 34035 ===
 
 -- === ENTRY: 109801 ===
--- generated: 1f51274391c8
+-- generated: 2dabb516119c
 NS.RegisterNamedMob(109801, {
     name = "Felwarden Elreth",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -2233,7 +2207,6 @@ NS.RegisterNamedMob(109801, {
         { "Status", "Killable / Defeated" },
     },
     summary = [=[Felwarden Elreth is a jailer located in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188818,
@@ -2263,7 +2236,7 @@ NS.RegisterNamedMob(109801, {
 -- === END: 109801 ===
 
 -- === ENTRY: 109697 ===
--- generated: 958133e7639a
+-- generated: 98b106f3e438
 NS.RegisterNamedMob(109697, {
     name = "Felsoul Tormentor",
     subtitle = "Inquisitor · Burning Legion",
@@ -2278,7 +2251,6 @@ NS.RegisterNamedMob(109697, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Tormentors are inquisitors located in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Expulse Shadows",
@@ -2308,7 +2280,7 @@ NS.RegisterNamedMob(109697, {
 -- === END: 109697 ===
 
 -- === ENTRY: 34085 ===
--- generated: 4bc4c3a6c86b
+-- generated: 40606589015d
 NS.RegisterNamedMob(34085, {
     name = "Forge Construct",
     subtitle = "Iron golem",
@@ -2322,7 +2294,6 @@ NS.RegisterNamedMob(34085, {
         { "Status", "Killable" },
     },
     summary = [=[Forge Constructs are iron golems roaming the Colossal Forge in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64719,
@@ -2368,7 +2339,7 @@ NS.RegisterNamedMob(33567, {
 -- === END: 33567 ===
 
 -- === ENTRY: 109516 ===
--- generated: d4c9f981f260
+-- generated: 21570824d94c
 NS.RegisterNamedMob(109516, {
     name = "Felblaze Imp (Ulduar)",
     subtitle = "Imp · Burning Legion",
@@ -2383,7 +2354,6 @@ NS.RegisterNamedMob(109516, {
         { "Status", "Killable" },
     },
     summary = [=[Felblaze Imps are imps located in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203368,
@@ -2420,7 +2390,7 @@ NS.RegisterNamedMob(33719, {
 -- === END: 33719 ===
 
 -- === ENTRY: 32918 ===
--- generated: 675e780718aa
+-- generated: 541946cae3f9
 NS.RegisterNamedMob(32918, {
     name = "Detonating Lasher",
     subtitle = "Lasher",
@@ -2433,7 +2403,6 @@ NS.RegisterNamedMob(32918, {
         { "Location", "Conservatory of Life, Ulduar" },
     },
     summary = [=[Detonating Lashers are lasher mobs found inside the Conservatory of Life in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Lash",
@@ -2450,7 +2419,7 @@ NS.RegisterNamedMob(32918, {
 -- === END: 32918 ===
 
 -- === ENTRY: 33838 ===
--- generated: 93ee7c4f1b76
+-- generated: 62c5b840eff1
 NS.RegisterNamedMob(33838, {
     name = "Enslaved Fire Elemental",
     subtitle = "Fire elemental · Twilight's Hammer",
@@ -2467,7 +2436,6 @@ NS.RegisterNamedMob(33838, {
     summary = [=[
         Enslaved Fire Elementals are fire elementals summoned by Twilight Pyromancers in the Descent into Madness in .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38064,
@@ -2483,7 +2451,7 @@ NS.RegisterNamedMob(33838, {
 -- === END: 33838 ===
 
 -- === ENTRY: 109517 ===
--- generated: 413a53d6323b
+-- generated: cca5df3b059c
 NS.RegisterNamedMob(109517, {
     name = "Felguard Marauder (Ulduar)",
     subtitle = "Felguard · Burning Legion",
@@ -2498,7 +2466,6 @@ NS.RegisterNamedMob(109517, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Marauders are felguard found in Ulduar during Ulduar's Oath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204114,
@@ -2527,7 +2494,7 @@ NS.RegisterNamedMob(109517, {
 -- === END: 109517 ===
 
 -- === ENTRY: 109800 ===
--- generated: 05515578bb24
+-- generated: 1b63d7539252
 NS.RegisterNamedMob(109800, {
     name = "Lieutenant Gom'tok",
     subtitle = "Fel lord · Burning Legion",
@@ -2542,7 +2509,6 @@ NS.RegisterNamedMob(109800, {
         { "Status", "Killable" },
     },
     summary = [=[Lieutenant Gom'tok is a fel lord found in Ulduar during Ulduar's Oath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185495,
@@ -2568,7 +2534,7 @@ NS.RegisterNamedMob(109800, {
 -- === END: 109800 ===
 
 -- === ENTRY: 110413 ===
--- generated: ad0620e3906d
+-- generated: 9d67a77f149c
 NS.RegisterNamedMob(110413, {
     name = "Felbite Broodling",
     subtitle = "Aranasi spiderling",
@@ -2582,7 +2548,6 @@ NS.RegisterNamedMob(110413, {
         { "Status", "Killable" },
     },
     summary = [=[Felbite Broodlings are aranasi spiderlings found in Ulduar during Ulduar's Oath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190616,
@@ -2640,7 +2605,7 @@ NS.RegisterNamedMob(110422, {
 -- === END: 110422 ===
 
 -- === ENTRY: 34190 ===
--- generated: 5a0453c66131
+-- generated: dcc7f3379f64
 NS.RegisterNamedMob(34190, {
     name = "Hardened Iron Golem",
     subtitle = "Iron golem",
@@ -2654,7 +2619,6 @@ NS.RegisterNamedMob(34190, {
         { "Status", "Killable" },
     },
     summary = [=[Hardened Iron Golems are iron golems located in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64877,
@@ -2677,7 +2641,7 @@ NS.RegisterNamedMob(34190, {
 -- === END: 34190 ===
 
 -- === ENTRY: 33264 ===
--- generated: 3bdde36f592d
+-- generated: e2e62b9fdcdd
 NS.RegisterNamedMob(33264, {
     name = "Ironwork Cannon",
     subtitle = "Cannon",
@@ -2690,7 +2654,6 @@ NS.RegisterNamedMob(33264, {
         { "Location", "Iron Concourse, Ulduar" },
     },
     summary = [=[Ironwork Cannons are cannons located on the four main towers in the Iron Concourse in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62395,
@@ -2704,7 +2667,7 @@ NS.RegisterNamedMob(33264, {
 -- === END: 33264 ===
 
 -- === ENTRY: 32845 ===
--- generated: e5a11d282668
+-- generated: f18c5f607348
 NS.RegisterNamedMob(32845, {
     name = "Hodir (tactics)",
     subtitle = "Titanic watcher",
@@ -2720,7 +2683,6 @@ NS.RegisterNamedMob(32845, {
     summary = [=[
         Hodir is one of the boss encounters in Ulduar. Players are able to defeat him, but not kill him. His loot is distributed through a frozen chest in his chamber.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Biting Cold",
@@ -2903,7 +2865,7 @@ NS.RegisterNamedMob(32845, {
 -- === END: 32845 ===
 
 -- === ENTRY: 33118 ===
--- generated: 39e80ca8c1dd
+-- generated: 0c04c2db3b65
 NS.RegisterNamedMob(33118, {
     name = "Ignis the Furnace Master (tactics)",
     subtitle = "Fire giant",
@@ -2918,7 +2880,6 @@ NS.RegisterNamedMob(33118, {
     summary = [=[
         Ignis the Furnace Master is an optional fire giant boss encounter in Ulduar and can be found in the Colossal Forge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Jets",
@@ -3074,7 +3035,7 @@ NS.RegisterNamedMob(33118, {
 -- === END: 33118 ===
 
 -- === ENTRY: 33121 ===
--- generated: cad5df49bbbf
+-- generated: af55619f9a8a
 NS.RegisterNamedMob(33121, {
     name = "Iron Construct",
     subtitle = "Iron golem",
@@ -3087,7 +3048,6 @@ NS.RegisterNamedMob(33121, {
         { "Location", "The Colossal Forge, Ulduar" },
     },
     summary = [=[Iron Constructs are iron golems located in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62382,
@@ -3124,7 +3084,7 @@ NS.RegisterNamedMob(33121, {
 -- === END: 33121 ===
 
 -- === ENTRY: 33943 ===
--- generated: a3d47e5887e2
+-- generated: f7324343ef06
 NS.RegisterNamedMob(33943, {
     name = "Influence Tentacle",
     subtitle = "Tentacle",
@@ -3141,7 +3101,6 @@ NS.RegisterNamedMob(33943, {
 
         After passing through the portals, players enter one of three possible illusions. Each of them is a circular room with a door to the brain room right at the spot where players enter. The door is blocked, in order to open it, the Influence Tentacles in the first room need all to be killed. Influence Tentacles are disguised as neutral mobs with the "Nondescript" buff and always stand along the outer wall around the room. All attackable mobs in the room are tentacles. Depending on the vision, the tentacles are disguised as Deathsworn Zealots; Suits of Armor; or Azure, Emerald, Obsidian, and Ruby Consorts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63305,
@@ -3194,7 +3153,7 @@ NS.RegisterNamedMob(34198, {
 -- === END: 34198 ===
 
 -- === ENTRY: 33430 ===
--- generated: ee96707e8c65
+-- generated: 2e46b2ac4f8e
 NS.RegisterNamedMob(33430, {
     name = "Guardian Lasher",
     subtitle = "Orchid",
@@ -3207,7 +3166,6 @@ NS.RegisterNamedMob(33430, {
         { "Location", "Conservatory of Life, Ulduar" },
     },
     summary = [=[Guardian Lashers are orchids that guard the Conservatory of Life inside Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Guardian Pheromones",
@@ -3257,7 +3215,7 @@ NS.RegisterNamedMob(109499, {
 -- === END: 109499 ===
 
 -- === ENTRY: 32913 ===
--- generated: 21c817e8f86c
+-- generated: 25329d454fe5
 NS.RegisterNamedMob(32913, {
     name = "Elder Ironbranch",
     subtitle = "Ancient of Lore",
@@ -3271,7 +3229,6 @@ NS.RegisterNamedMob(32913, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Ironbranch is an ancient of lore and one of Freya's Elders.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Impale",
@@ -3339,7 +3296,7 @@ NS.RegisterNamedMob(33329, {
 -- === END: 33329 ===
 
 -- === ENTRY: 33528 ===
--- generated: a13b07426cae
+-- generated: 543a951541e1
 NS.RegisterNamedMob(33528, {
     name = "Guardian of Life",
     subtitle = "Green drake · Green dragonflight",
@@ -3353,7 +3310,6 @@ NS.RegisterNamedMob(33528, {
         { "Location", "Conservatory of Life, Ulduar" },
     },
     summary = [=[Guardians of Life are green drakes that fly inside the halls of the Conservatory of Life in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poison Breath",
@@ -3368,7 +3324,7 @@ NS.RegisterNamedMob(33528, {
 -- === END: 33528 ===
 
 -- === ENTRY: 33988 ===
--- generated: ce032708a4c8
+-- generated: 5f632a593d57
 NS.RegisterNamedMob(33988, {
     name = "Immortal Guardian",
     subtitle = "N'raqi",
@@ -3381,7 +3337,6 @@ NS.RegisterNamedMob(33988, {
         { "Location", "Ulduar" },
     },
     summary = [=[Immortal Guardians are faceless ones that spawns during the Yogg-Saron encounter in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65294,
@@ -3416,7 +3371,7 @@ NS.RegisterNamedMob(33988, {
 -- === END: 33988 ===
 
 -- === ENTRY: 33136 ===
--- generated: b01ff64ce8e8
+-- generated: 7f1f70b2c172
 NS.RegisterNamedMob(33136, {
     name = "Guardian of Yogg-Saron",
     subtitle = "N'raqi",
@@ -3429,7 +3384,6 @@ NS.RegisterNamedMob(33136, {
         { "Location", "Ulduar" },
     },
     summary = [=[Guardians of Yogg-Saron are faceless ones that spawns during the Yogg-Saron encounter in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63038,
@@ -3464,7 +3418,7 @@ NS.RegisterNamedMob(33136, {
 -- === END: 33136 ===
 
 -- === ENTRY: 34224 ===
--- generated: ad197a7feb9d
+-- generated: 90abdd10f781
 NS.RegisterNamedMob(34224, {
     name = "Ice Turret",
     subtitle = "Turret",
@@ -3478,7 +3432,6 @@ NS.RegisterNamedMob(34224, {
     summary = [=[
         Ice Turrets are aggressive mechanical fixtures dropped by Clockwork Sappers in the Corridors of Ingenuity in Ulduar raid instance. Clockwork Sappers are the pilots of Arachnopod Destroyers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64919,
@@ -3498,7 +3451,7 @@ NS.RegisterNamedMob(34224, {
 -- === END: 34224 ===
 
 -- === ENTRY: 32874 ===
--- generated: 512690bbf149
+-- generated: 337d38efa4d3
 NS.RegisterNamedMob(32874, {
     name = "Iron Ring Guard",
     subtitle = "Iron dwarf",
@@ -3511,7 +3464,6 @@ NS.RegisterNamedMob(32874, {
         { "Location", "Ulduar" },
     },
     summary = [=[Iron Ring Guards are iron dwarves located, as part of the Thorim encounter, in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Impale",
@@ -3532,7 +3484,7 @@ NS.RegisterNamedMob(32874, {
 -- === END: 32874 ===
 
 -- === ENTRY: 33125 ===
--- generated: 92ceb0601b5e
+-- generated: 95ad4c97ce33
 NS.RegisterNamedMob(33125, {
     name = "Iron Honor Guard",
     subtitle = "Iron dwarf",
@@ -3545,7 +3497,6 @@ NS.RegisterNamedMob(33125, {
         { "Location", "Ulduar" },
     },
     summary = [=[Iron Honor Guards are iron dwarves located, as part of the Thorim encounter, in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shield Smash",
@@ -3558,7 +3509,7 @@ NS.RegisterNamedMob(33125, {
 -- === END: 33125 ===
 
 -- === ENTRY: 33526 ===
--- generated: e06094a349e5
+-- generated: 1d9667b8ef0a
 NS.RegisterNamedMob(33526, {
     name = "Ironroot Lasher",
     subtitle = "Lasher",
@@ -3571,7 +3522,6 @@ NS.RegisterNamedMob(33526, {
         { "Location", "Conservatory of Life, Ulduar" },
     },
     summary = [=[Ironroot Lashers are lasher mobs found inside the Conservatory of Life in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ironroot Thorns",
@@ -3586,7 +3536,7 @@ NS.RegisterNamedMob(33526, {
 -- === END: 33526 ===
 
 -- === ENTRY: 32882 ===
--- generated: 549f4c25ca0b
+-- generated: 244facfe76b9
 NS.RegisterNamedMob(32882, {
     name = "Jormungar Behemoth",
     subtitle = "Jormungar",
@@ -3603,7 +3553,6 @@ NS.RegisterNamedMob(32882, {
 
         Players attempting to defeat the Jormungar Behemoth should face it away from the raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acid Breath",
@@ -3624,7 +3573,7 @@ NS.RegisterNamedMob(32882, {
 -- === END: 32882 ===
 
 -- === ENTRY: 109540 ===
--- generated: 3eb33ea6ede8
+-- generated: 6c8cf9d47af4
 NS.RegisterNamedMob(109540, {
     name = "Hateful Doombringer",
     subtitle = "Doomguard · Burning Legion",
@@ -3639,7 +3588,6 @@ NS.RegisterNamedMob(109540, {
         { "Status", "Killable" },
     },
     summary = [=[Hateful Doombringers are doomguard found in Ulduar during Ulduar's Oath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185493,
@@ -4061,7 +4009,7 @@ NS.RegisterNamedMob(33052, {
 -- === END: 33052 ===
 
 -- === ENTRY: 145909 ===
--- generated: fce230973fe8
+-- generated: 81bad6ebc257
 NS.RegisterNamedMob(145909, {
     name = "Magmarion of the Furnace",
     subtitle = "Fire elemental",
@@ -4077,7 +4025,6 @@ NS.RegisterNamedMob(145909, {
     summary = [=[
         Magmarion of the Furnace is a fire elemental fighting Ignis the Furnace Master at the Colossal Forge in Ulduar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270285,
@@ -4132,7 +4079,7 @@ NS.RegisterNamedMob(34069, {
 -- === END: 34069 ===
 
 -- === ENTRY: 33355 ===
--- generated: 79b7c8c68a44
+-- generated: 485c5e118887
 NS.RegisterNamedMob(33355, {
     name = "Misguided Nymph",
     subtitle = "Frost nymph",
@@ -4145,7 +4092,6 @@ NS.RegisterNamedMob(33355, {
         { "Location", "Conservatory of Life, Ulduar" },
     },
     summary = [=[Misguided Nymphs are frost nymph mobs walking inside the Conservatory of Life in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bind Life",
@@ -4196,7 +4142,7 @@ NS.RegisterNamedMob(34199, {
 -- === END: 34199 ===
 
 -- === ENTRY: 110349 ===
--- generated: d734b4f887f0
+-- generated: 8f8d07be4ae5
 NS.RegisterNamedMob(110349, {
     name = "Brood Queen Morvaniss",
     subtitle = "Aranasi · Burning Legion",
@@ -4211,7 +4157,6 @@ NS.RegisterNamedMob(110349, {
         { "Status", "Killable" },
     },
     summary = [=[Brood Queen Morvaniss is an aranasi located in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Barbed Lunge",
@@ -4286,7 +4231,7 @@ NS.RegisterNamedMob(33142, {
 -- === END: 33142 ===
 
 -- === ENTRY: 34164 ===
--- generated: 3fece6427b34
+-- generated: 6736d297c81f
 NS.RegisterNamedMob(34164, {
     name = "Mechagnome Battletank",
     subtitle = "Mechano-tank",
@@ -4302,7 +4247,6 @@ NS.RegisterNamedMob(34164, {
     summary = [=[
         Mechagnome Battletanks are gigantic mechano-tanks found while fighting your way through the Formation Grounds in Ulduar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64692,
@@ -4344,7 +4288,7 @@ NS.RegisterNamedMob(32927, {
 -- === END: 32927 ===
 
 -- === ENTRY: 33525 ===
--- generated: 58365877b17d
+-- generated: 2eaebf30d227
 NS.RegisterNamedMob(33525, {
     name = "Mangrove Ent",
     subtitle = "Treant",
@@ -4358,7 +4302,6 @@ NS.RegisterNamedMob(33525, {
         { "Status", "Killable" },
     },
     summary = [=[Mangrove Ents are treants located in the Conservatory of Life in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63272,
@@ -4386,7 +4329,7 @@ NS.RegisterNamedMob(33525, {
 -- === END: 33525 ===
 
 -- === ENTRY: 34161 ===
--- generated: 67960f500445
+-- generated: e1df96e9a85a
 NS.RegisterNamedMob(34161, {
     name = "Mechanostriker 54-A",
     subtitle = "Named Creature",
@@ -4397,7 +4340,6 @@ NS.RegisterNamedMob(34161, {
         { "Location", "Formation Grounds, Ulduar" },
     },
     summary = [=[Mechanostrikers 54-A are flying machines piloted by mechagnomes in Formation Grounds in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64766,
@@ -4486,7 +4428,7 @@ NS.RegisterNamedMob(32958, {
 -- === END: 32958 ===
 
 -- === ENTRY: 34004 ===
--- generated: 7d2726ecc032
+-- generated: 4f42e8a3ab1e
 NS.RegisterNamedMob(34004, {
     name = "Life Spark",
     subtitle = "Spark",
@@ -4500,7 +4442,6 @@ NS.RegisterNamedMob(34004, {
         { "Status", "Killable" },
     },
     summary = [=[Life Sparks are sparks summoned during the XT-002 Deconstructor encounter in Ulduar on hard mode.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64230,
@@ -4519,7 +4460,7 @@ NS.RegisterNamedMob(34004, {
 -- === END: 34004 ===
 
 -- === ENTRY: 33768 ===
--- generated: a48ddad3520c
+-- generated: 598dbd0de4b0
 NS.RegisterNamedMob(33768, {
     name = "Rubble",
     subtitle = "Earth elemental",
@@ -4535,7 +4476,6 @@ NS.RegisterNamedMob(33768, {
     summary = [=[
         Rubbles are earth elementals appearing from the destruction of Kologarn's arms during his fight in Ulduar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63818,
@@ -4573,7 +4513,7 @@ NS.RegisterNamedMob(32934, {
 -- === END: 32934 ===
 
 -- === ENTRY: 32916 ===
--- generated: 47cefb87d6bf
+-- generated: 80aa67de40d5
 NS.RegisterNamedMob(32916, {
     name = "Snaplasher (Ulduar)",
     subtitle = "Lasher",
@@ -4586,7 +4526,6 @@ NS.RegisterNamedMob(32916, {
         { "Location", "Conservatory of Life, Ulduar" },
     },
     summary = [=[Snaplashers are lashers located in the Conservatory of Life in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hardened Bark",
@@ -4682,7 +4621,7 @@ NS.RegisterNamedMob(32867, {
 -- === END: 32867 ===
 
 -- === ENTRY: 34234 ===
--- generated: a867f75a9669
+-- generated: 603870789a87
 NS.RegisterNamedMob(34234, {
     name = "Runeforged Sentry",
     subtitle = "Iron golem",
@@ -4699,7 +4638,6 @@ NS.RegisterNamedMob(34234, {
     summary = [=[
         Runeforged Sentries are iron golems found while fighting your way through the Formation Grounds in Ulduar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64852,
@@ -4727,7 +4665,7 @@ NS.RegisterNamedMob(34234, {
 -- === END: 34234 ===
 
 -- === ENTRY: 32872 ===
--- generated: 0d866d37dda3
+-- generated: 6de596df478a
 NS.RegisterNamedMob(32872, {
     name = "Runic Colossus",
     subtitle = "Iron golem",
@@ -4742,7 +4680,6 @@ NS.RegisterNamedMob(32872, {
     summary = [=[
         The Runic Colossus is an iron golem located in Ulduar. It is fought during the encounter with Thorim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62613,
@@ -4775,7 +4712,7 @@ NS.RegisterNamedMob(32872, {
 -- === END: 32872 ===
 
 -- === ENTRY: 33572 ===
--- generated: fe19f7cb9e3e
+-- generated: 313338e7250d
 NS.RegisterNamedMob(33572, {
     name = "Steelforged Defender",
     subtitle = "Iron dwarf",
@@ -4790,7 +4727,6 @@ NS.RegisterNamedMob(33572, {
         { "Status", "Killable" },
     },
     summary = [=[Steelforged Defenders are iron dwarves located in the Flame Leviathan's gauntlet within Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62845,
@@ -4823,7 +4759,7 @@ NS.RegisterNamedMob(33572, {
 -- === END: 33572 ===
 
 -- === ENTRY: 32914 ===
--- generated: c12d7dc9b3c5
+-- generated: 6547f6789c71
 NS.RegisterNamedMob(32914, {
     name = "Elder Stonebark",
     subtitle = "Ancient protector",
@@ -4837,7 +4773,6 @@ NS.RegisterNamedMob(32914, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Stonebark is an ancient protector and one of Freya's Elders.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fists of Stone",
@@ -4921,7 +4856,7 @@ NS.RegisterNamedMob(33488, {
 -- === END: 33488 ===
 
 -- === ENTRY: 33134 ===
--- generated: 3e5a41e4fdf2
+-- generated: 979ddbe53612
 NS.RegisterNamedMob(33134, {
     name = "Sara",
     subtitle = "Vrykul",
@@ -4937,7 +4872,6 @@ NS.RegisterNamedMob(33134, {
     summary = [=[
         Sara is the vrykul avatar of Yogg-Saron who assists players during phase one of his encounter. After revealing her true form, she transforms into a Val'kyr, becoming hostile and attacking players for the remainder of the fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Psychosis",
@@ -5024,7 +4958,7 @@ NS.RegisterNamedMob(33720, {
 -- === END: 33720 ===
 
 -- === ENTRY: 111148 ===
--- generated: 6da15b037769
+-- generated: a2343527ec9e
 NS.RegisterNamedMob(111148, {
     name = "Lady Ran'zara",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -5044,7 +4978,6 @@ NS.RegisterNamedMob(111148, {
 
         She later invaded Ulduar where she battled against the titan watchers and the leader of the Valarjar. Near the end of the battle she opened a portal to flee to Niskara, which Hodir followed her through. She imprisoned and tried to corrupt the Keeper, but was eventually killed when the Battlelord led an assault to free Hodir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222186,
@@ -5103,7 +5036,7 @@ NS.RegisterNamedMob(33524, {
 -- === END: 33524 ===
 
 -- === ENTRY: 34267 ===
--- generated: 13644e26f765
+-- generated: 9ecc9c508b22
 NS.RegisterNamedMob(34267, {
     name = "Parts Recovery Technician",
     subtitle = "Mechagnome · Mimiron",
@@ -5122,7 +5055,6 @@ NS.RegisterNamedMob(34267, {
 
         Recovery Technicians are the most dangerous mobs. Destroy these first.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65070,
@@ -5138,7 +5070,7 @@ NS.RegisterNamedMob(34267, {
 -- === END: 34267 ===
 
 -- === ENTRY: 32919 ===
--- generated: 3bd42f124bcc
+-- generated: 58eb473f683f
 NS.RegisterNamedMob(32919, {
     name = "Storm Lasher",
     subtitle = "Lasher",
@@ -5151,7 +5083,6 @@ NS.RegisterNamedMob(32919, {
         { "Location", "Conservatory of Life, Ulduar" },
     },
     summary = [=[Storm Lashers are lashers located in the Conservatory of Life in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Lash",
@@ -5193,7 +5124,7 @@ NS.RegisterNamedMob(33716, {
 -- === END: 33716 ===
 
 -- === ENTRY: 34014 ===
--- generated: 43a07b0a2577
+-- generated: 804d2c47585a
 NS.RegisterNamedMob(34014, {
     name = "Sanctum Sentry",
     subtitle = "Panther",
@@ -5206,7 +5137,6 @@ NS.RegisterNamedMob(34014, {
         { "Location", "Ulduar" },
     },
     summary = [=[Sanctum Sentries are panthers found in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rip Flesh",
@@ -5233,7 +5163,7 @@ NS.RegisterNamedMob(34014, {
 -- === END: 34014 ===
 
 -- === ENTRY: 33722 ===
--- generated: 8fee3a29c96a
+-- generated: 0a8c7740451b
 NS.RegisterNamedMob(33722, {
     name = "Storm Tempered Keeper",
     subtitle = "Stone keeper",
@@ -5248,7 +5178,6 @@ NS.RegisterNamedMob(33722, {
     summary = [=[
         Storm Tempered Keepers are stone keepers in Ulduar. They are found in the Observation Ring where Auriaya patrols.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63541,
@@ -5290,7 +5219,7 @@ NS.RegisterNamedMob(33722, {
 -- === END: 33722 ===
 
 -- === ENTRY: 33818 ===
--- generated: ad6bd2ce5341
+-- generated: 203b19ee9782
 NS.RegisterNamedMob(33818, {
     name = "Twilight Adherent",
     subtitle = "Twilight's Hammer",
@@ -5305,7 +5234,6 @@ NS.RegisterNamedMob(33818, {
     summary = [=[
         Twilight Adherents are humans and Forsaken of the Twilight's Hammer found at the Descent into Madness in Ulduar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64663,
@@ -5601,7 +5529,7 @@ NS.RegisterNamedMob(32865, {
 -- === END: 32865 ===
 
 -- === ENTRY: 33806 ===
--- generated: 88db4109a328
+-- generated: 3f208d826d6b
 NS.RegisterNamedMob(33806, {
     name = "Void Beast (Ulduar)",
     subtitle = "Voidcaller",
@@ -5615,7 +5543,6 @@ NS.RegisterNamedMob(33806, {
         { "Status", "Killable" },
     },
     summary = [=[Void Beasts are voidcallers summoned by Faceless Horrors in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63723,
@@ -5629,7 +5556,7 @@ NS.RegisterNamedMob(33806, {
 -- === END: 33806 ===
 
 -- === ENTRY: 33819 ===
--- generated: 74640a3820c6
+-- generated: 914ef9b139d4
 NS.RegisterNamedMob(33819, {
     name = "Twilight Frost Mage",
     subtitle = "Twilight's Hammer",
@@ -5644,7 +5571,6 @@ NS.RegisterNamedMob(33819, {
     summary = [=[
         Twilight Frost Mages are frost mages of the Twilight's Hammer on the Descent into Madness in Ulduar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64663,
@@ -5678,7 +5604,7 @@ NS.RegisterNamedMob(33819, {
 -- === END: 33819 ===
 
 -- === ENTRY: 33820 ===
--- generated: 457525c6821c
+-- generated: b1552c428730
 NS.RegisterNamedMob(33820, {
     name = "Twilight Pyromancer",
     subtitle = "Twilight's Hammer",
@@ -5693,7 +5619,6 @@ NS.RegisterNamedMob(33820, {
     summary = [=[
         Twilight Pyromancers are pyromancers of the Twilight's Hammer on the Descent into Madness in Ulduar. They have fire elementals as pets and are immune to mind control.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64663,
@@ -5810,7 +5735,7 @@ NS.RegisterNamedMob(33433, {
 -- === END: 33433 ===
 
 -- === ENTRY: 33824 ===
--- generated: 48c46c3d75e4
+-- generated: b64c8757f575
 NS.RegisterNamedMob(33824, {
     name = "Twilight Shadowblade",
     subtitle = "Orc · Twilight's Hammer",
@@ -5825,7 +5750,6 @@ NS.RegisterNamedMob(33824, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Shadowblades are orcs found in the Hall of Memories in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63754,
@@ -5849,7 +5773,7 @@ NS.RegisterNamedMob(33824, {
 -- === END: 33824 ===
 
 -- === ENTRY: 33823 ===
--- generated: f03f0988e27c
+-- generated: 74db80bff99a
 NS.RegisterNamedMob(33823, {
     name = "Twilight Slayer",
     subtitle = "Vrykul · Twilight's Hammer",
@@ -5864,7 +5788,6 @@ NS.RegisterNamedMob(33823, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Slayers are vrykul of the Twilight's Hammer in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63784,
@@ -5948,7 +5871,7 @@ NS.RegisterNamedMob(33962, {
 -- === END: 33962 ===
 
 -- === ENTRY: 145905 ===
--- generated: fac14895b42c
+-- generated: c22ee6502a12
 NS.RegisterNamedMob(145905, {
     name = "Titan Flame",
     subtitle = "Fire elemental",
@@ -5962,7 +5885,6 @@ NS.RegisterNamedMob(145905, {
         { "Status", "Killable" },
     },
     summary = [=[Titan Flames are fire elementals located in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270248,
@@ -5987,7 +5909,7 @@ NS.RegisterNamedMob(145905, {
 -- === END: 145905 ===
 
 -- === ENTRY: 33822 ===
--- generated: cfd449d45c42
+-- generated: aa551d7ef92c
 NS.RegisterNamedMob(33822, {
     name = "Twilight Guardian",
     subtitle = "Twilight's Hammer",
@@ -6000,7 +5922,6 @@ NS.RegisterNamedMob(33822, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Guardians are found in the Descent into Madness in Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52719,
@@ -6080,7 +6001,7 @@ NS.RegisterNamedMob(34097, {
 -- === END: 34097 ===
 
 -- === ENTRY: 34275 ===
--- generated: b3157925e7c6
+-- generated: 2bd290dae450
 NS.RegisterNamedMob(34275, {
     name = "Ward of Life",
     subtitle = "Lasher",
@@ -6096,7 +6017,6 @@ NS.RegisterNamedMob(34275, {
     summary = [=[
         Wards of Life are lashers summoned during the Flame Leviathan encounter in Ulduar if the Tower of Life is left intact.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65062,
@@ -6384,7 +6304,7 @@ NS.RegisterNamedMob(33343, {
 -- === END: 33343 ===
 
 -- === ENTRY: 34135 ===
--- generated: 3101c98a903e
+-- generated: 56532d208353
 NS.RegisterNamedMob(34135, {
     name = "Winter Rumbler",
     subtitle = "Ice elemental",
@@ -6400,7 +6320,6 @@ NS.RegisterNamedMob(34135, {
     summary = [=[
         Winter Rumblers are ice elementals found in packs with a Winter Revenant in the Halls of Winter of Ulduar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64655,
@@ -6421,7 +6340,7 @@ NS.RegisterNamedMob(34135, {
 -- === END: 34135 ===
 
 -- === ENTRY: 34271 ===
--- generated: 81c0ab7d43b0
+-- generated: aef2c54d850b
 NS.RegisterNamedMob(34271, {
     name = "XD-175 Compactobot",
     subtitle = "Steam armor",
@@ -6435,7 +6354,6 @@ NS.RegisterNamedMob(34271, {
         { "Status", "Killable" },
     },
     summary = [=[XD-175 Compactobots are large gnomish machines found in the Scrapyard of Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Trash Compactor",
@@ -6473,7 +6391,7 @@ NS.RegisterNamedMob(33346, {
 -- === END: 33346 ===
 
 -- === ENTRY: 34134 ===
--- generated: 7fe7d038f642
+-- generated: 53b277258514
 NS.RegisterNamedMob(34134, {
     name = "Winter Revenant",
     subtitle = "Ice revenant",
@@ -6486,7 +6404,6 @@ NS.RegisterNamedMob(34134, {
         { "Location", "Ulduar" },
     },
     summary = [=[Winter Revenant is found in packs with a Winter Rumblers in the Halls of Winter of Ulduar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blizzard",
@@ -6988,7 +6905,7 @@ NS.RegisterNamedMob(33288, {
 -- === END: 33288 ===
 
 -- === ENTRY: 33387 ===
--- generated: 05d3c436eeec
+-- generated: 1c202a998c90
 NS.RegisterNamedMob(33387, {
     name = "Writhing Lasher",
     subtitle = "Lasher",
@@ -7004,7 +6921,6 @@ NS.RegisterNamedMob(33387, {
     summary = [=[
         Writhing Lashers are lashers summoned during the Flame Leviathan encounter in Ulduar if the Tower of Life is left intact.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 65062,

@@ -30,7 +30,7 @@ NS.RegisterNamedMob(78456, {
 -- === END: 78456 ===
 
 -- === ENTRY: 75290 ===
--- generated: 149df5040733
+-- generated: 7a6fbe16468b
 NS.RegisterNamedMob(75290, {
     name = "Adherent Squallbringer",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -45,7 +45,6 @@ NS.RegisterNamedMob(75290, {
         { "Status", "Killable" },
     },
     summary = [=[Adherent Squallbringers are arakkoa located in Aruuna in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158459,
@@ -131,7 +130,7 @@ NS.RegisterNamedMob(77352, {
 -- === END: 77352 ===
 
 -- === ENTRY: 77402 ===
--- generated: f03728de909a
+-- generated: 34a19e9d77e5
 NS.RegisterNamedMob(77402, {
     name = "Ango'rosh Hunter",
     subtitle = "Darkhound",
@@ -145,7 +144,6 @@ NS.RegisterNamedMob(77402, {
         { "Status", "Killable" },
     },
     summary = [=[Ango'rosh Hunters are darkhound located in Ango'rosh Ruins at Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163677,
@@ -168,7 +166,7 @@ NS.RegisterNamedMob(77402, {
 -- === END: 77402 ===
 
 -- === ENTRY: 78372 ===
--- generated: 43b8e70608b9
+-- generated: 5a2f7aa8f3a1
 NS.RegisterNamedMob(78372, {
     name = "An'dure the Awakened",
     subtitle = "Colossus",
@@ -184,7 +182,6 @@ NS.RegisterNamedMob(78372, {
     summary = [=[
         An'dure the Awakened is a colossus located in the Jorune Mine in Talador. He was given his name by the draenei and slept beneath the earth for ages, until he was awakened by the actions of Kaelynara Sunchaser. Archmage Elandra and Manduil Skycaller ask adventurers to retrieve An'dure's heart so it can be used to break through Kaelynara's magic shield.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173215,
@@ -243,7 +240,7 @@ NS.RegisterNamedMob(77362, {
 -- === END: 77362 ===
 
 -- === ENTRY: 75283 ===
--- generated: 77f40e1476df
+-- generated: 2fcb8ed7c7f5
 NS.RegisterNamedMob(75283, {
     name = "Adherent Wing-Guard",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -258,7 +255,6 @@ NS.RegisterNamedMob(75283, {
         { "Status", "Killable" },
     },
     summary = [=[Adherent Wing-Guards are arakkoa located in Aruuna in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158142,
@@ -320,7 +316,7 @@ NS.RegisterNamedMob(75283, {
 -- === END: 75283 ===
 
 -- === ENTRY: 76668 ===
--- generated: 0ed84ed0ce52
+-- generated: cc61c6e03a74
 NS.RegisterNamedMob(76668, {
     name = "Agitated Duskwing",
     subtitle = "Moth",
@@ -333,7 +329,6 @@ NS.RegisterNamedMob(76668, {
         { "Location", "Duskfall Island, Talador" },
     },
     summary = [=[Agitated Duskwingsare moths located on Duskfall Island in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173573,
@@ -351,7 +346,7 @@ NS.RegisterNamedMob(76668, {
 -- === END: 76668 ===
 
 -- === ENTRY: 78326 ===
--- generated: 9d6dbd916b87
+-- generated: 106d3674eb16
 NS.RegisterNamedMob(78326, {
     name = "Arcane Wraith (Talador)",
     subtitle = "Arcane elemental",
@@ -366,7 +361,6 @@ NS.RegisterNamedMob(78326, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Wraiths are arcane elementals located in Jorune Mine in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172060,
@@ -387,7 +381,7 @@ NS.RegisterNamedMob(78326, {
 -- === END: 78326 ===
 
 -- === ENTRY: 80081 ===
--- generated: 2e75f7bd4259
+-- generated: 6432c75b5b54
 NS.RegisterNamedMob(80081, {
     name = "Albino Cave Ambusher",
     subtitle = "Warp stalker",
@@ -401,7 +395,6 @@ NS.RegisterNamedMob(80081, {
         { "Status", "Killable" },
     },
     summary = [=[Albino Cave Ambushers are warp stalkers located in Kuuro's Claim in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29920,
@@ -420,7 +413,7 @@ NS.RegisterNamedMob(80081, {
 -- === END: 80081 ===
 
 -- === ENTRY: angorosh_spellweaver ===
--- generated: 1035f16ea987
+-- generated: 525f522e93e3
 NS.RegisterNamedMob("angorosh_spellweaver", {
     name = "Ango'rosh Spellweaver",
     subtitle = "Ogre · alternate Ango'rosh ogres",
@@ -435,7 +428,6 @@ NS.RegisterNamedMob("angorosh_spellweaver", {
         { "Status", "Killable" },
     },
     summary = [=[Ango'rosh Spellweavers are ogre ghosts located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15791,
@@ -476,7 +468,7 @@ NS.RegisterNamedMob("angorosh_spellweaver", {
 -- === END: angorosh_spellweaver ===
 
 -- === ENTRY: 85434 ===
--- generated: 11b6d40f6355
+-- generated: 2ffac2da2cc8
 NS.RegisterNamedMob(85434, {
     name = "Adherent Sun-Caller",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -493,7 +485,6 @@ NS.RegisterNamedMob(85434, {
     summary = [=[
         Adherent Sun-Callers are arakkoa located in Aruuna in Talador. They summon a Solar Familiar to fight along them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158429,
@@ -531,7 +522,7 @@ NS.RegisterNamedMob(85434, {
 -- === END: 85434 ===
 
 -- === ENTRY: 89823 ===
--- generated: ef2d93e7099a
+-- generated: 07ad775310a3
 NS.RegisterNamedMob(89823, {
     name = "Amethon",
     subtitle = "Earth fury",
@@ -546,7 +537,6 @@ NS.RegisterNamedMob(89823, {
         { "Status", "Killable" },
     },
     summary = [=[Amethon is an earth fury located at the Kuuro's Claim in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179373,
@@ -575,7 +565,7 @@ NS.RegisterNamedMob(89823, {
 -- === END: 89823 ===
 
 -- === ENTRY: 76824 ===
--- generated: 0dc4b1a039ae
+-- generated: 719a51f21c6a
 NS.RegisterNamedMob(76824, {
     name = "Aruumel",
     subtitle = "Draenei",
@@ -591,7 +581,6 @@ NS.RegisterNamedMob(76824, {
     summary = [=[
         Aruumel turned his back on the light and when he perished, Seer Malune, his mother could not stand the thought that his spirit might not be welcomed into alternate Auchindoun. She consequently trapped his spirit on Duskfall Island. The weapon he wielded in life, Lightbearer, can be found leaning against a nearby tree.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174988,
@@ -621,7 +610,7 @@ NS.RegisterNamedMob(76824, {
 -- === END: 76824 ===
 
 -- === ENTRY: 88071 ===
--- generated: 00f167de517c
+-- generated: 16afd6903768
 NS.RegisterNamedMob(88071, {
     name = "Strategist Ankor",
     subtitle = "Draenei · Sargerei",
@@ -636,7 +625,6 @@ NS.RegisterNamedMob(88071, {
         { "Status", "Killable" },
     },
     summary = [=[Strategist Ankor is a draenei located in alternate Shattrath City in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171466,
@@ -668,7 +656,7 @@ NS.RegisterNamedMob(88071, {
 -- === END: 88071 ===
 
 -- === ENTRY: 80467 ===
--- generated: 7a47f88ab08f
+-- generated: 419adffd0393
 NS.RegisterNamedMob(80467, {
     name = "Astral Protector",
     subtitle = "Arcane elemental",
@@ -682,7 +670,6 @@ NS.RegisterNamedMob(80467, {
         { "Status", "Killable" },
     },
     summary = [=[Astral Protectors are arcane elementals found at the Gordal Fortress in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167616,
@@ -698,7 +685,7 @@ NS.RegisterNamedMob(80467, {
 -- === END: 80467 ===
 
 -- === ENTRY: 77749 ===
--- generated: 8a744b3960aa
+-- generated: ad039d3f387f
 NS.RegisterNamedMob(77749, {
     name = "Arakkoa Raider",
     subtitle = "Arakkoa",
@@ -714,7 +701,6 @@ NS.RegisterNamedMob(77749, {
     summary = [=[
         Arakkoa Raiders are arakkoa found attacking Anchorite's Sojourn in Talador during the Saving Anchorite's Sojourn event. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158142,
@@ -744,7 +730,7 @@ NS.RegisterNamedMob(77749, {
 -- === END: 77749 ===
 
 -- === ENTRY: 77753 ===
--- generated: 5d3f46ebc104
+-- generated: c306070372c7
 NS.RegisterNamedMob(77753, {
     name = "Arakkoa Stinger",
     subtitle = "Arakkoa",
@@ -760,7 +746,6 @@ NS.RegisterNamedMob(77753, {
     summary = [=[
         Arakkoa Stingers are arakkoa found attacking Anchorite's Sojourn in Talador during the Saving Anchorite's Sojourn event. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165328,
@@ -783,7 +768,7 @@ NS.RegisterNamedMob(77753, {
 -- === END: 77753 ===
 
 -- === ENTRY: 77754 ===
--- generated: 03d8fdec6e7d
+-- generated: dfd20577fe5d
 NS.RegisterNamedMob(77754, {
     name = "Arakkoa Suntalon",
     subtitle = "Arakkoa",
@@ -799,7 +784,6 @@ NS.RegisterNamedMob(77754, {
     summary = [=[
         Arakkoa Suntalons are arakkoa found attacking Anchorite's Sojourn in Talador during the Saving Anchorite's Sojourn event. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158433,
@@ -820,7 +804,7 @@ NS.RegisterNamedMob(77754, {
 -- === END: 77754 ===
 
 -- === ENTRY: 91707 ===
--- generated: 9a52c5e1a5a0
+-- generated: 42a33eaf7722
 NS.RegisterNamedMob(91707, {
     name = "Burning Hound",
     subtitle = "Skeletal hound · Burning Legion",
@@ -835,7 +819,6 @@ NS.RegisterNamedMob(91707, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Hounds are skeletal hounds located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Molten Bite",
@@ -852,7 +835,7 @@ NS.RegisterNamedMob(91707, {
 -- === END: 91707 ===
 
 -- === ENTRY: 76981 ===
--- generated: 04de1af1d3ee
+-- generated: 00d239ba3b9f
 NS.RegisterNamedMob(76981, {
     name = "Blademaster Bralok",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -867,7 +850,6 @@ NS.RegisterNamedMob(76981, {
         { "Status", "Killable" },
     },
     summary = [=[Blademaster Bralok is an orc located in Archenon Siegeyard in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162078,
@@ -914,7 +896,7 @@ NS.RegisterNamedMob(85191, {
 -- === END: 85191 ===
 
 -- === ENTRY: 86530 ===
--- generated: a72dd2189b12
+-- generated: a708a4cd2b62
 NS.RegisterNamedMob(86530, {
     name = "Burning Fiend (Talador)",
     subtitle = "Imp · Burning Legion",
@@ -931,7 +913,6 @@ NS.RegisterNamedMob(86530, {
     summary = [=[
         Burning Fiends are imps found at the Shattrath City Center and Sha'tar Way Station in Talador. Some of them are minions of Sargerei Fiendmasters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169033,
@@ -977,7 +958,7 @@ NS.RegisterNamedMob(86139, {
 -- === END: 86139 ===
 
 -- === ENTRY: 87284 ===
--- generated: 01859b7659c7
+-- generated: 6d97503683ec
 NS.RegisterNamedMob(87284, {
     name = "Clearwater Clacker",
     subtitle = "Lobstrok · Clearwater",
@@ -992,7 +973,6 @@ NS.RegisterNamedMob(87284, {
         { "Status", "Killable" },
     },
     summary = [=[Clearwater Clackers are lobstrok located along the Sunset Shore in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165506,
@@ -1030,7 +1010,7 @@ NS.RegisterNamedMob(88994, {
 -- === END: 88994 ===
 
 -- === ENTRY: 84446 ===
--- generated: 0db1166bb558
+-- generated: c9fd8c319990
 NS.RegisterNamedMob(84446, {
     name = "Burning Familiar",
     subtitle = "Imp",
@@ -1047,7 +1027,6 @@ NS.RegisterNamedMob(84446, {
     summary = [=[
         Burning Familiars are imps summoned by Warlock Ritualists and Insidious Defilers in Talador and by Magril the Seer in Tanaan Jungle. They are also summoned by Imp Seers and Imp Charmers during the invasions of the Lunarfall and Frostwall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169012,
@@ -1092,7 +1071,7 @@ NS.RegisterNamedMob(78457, {
 -- === END: 78457 ===
 
 -- === ENTRY: 76876 ===
--- generated: e9df283c7af9
+-- generated: aff3df82cc6e
 NS.RegisterNamedMob(76876, {
     name = "O'mogg Blackheart",
     subtitle = "Ogre · alternate Shadow Council",
@@ -1109,7 +1088,6 @@ NS.RegisterNamedMob(76876, {
     summary = [=[
         O'mogg Blackheart is a member of the alternate Shadow Council and aided in stealing the Heart of Auchindoun. While the alternate Auchindoun defenders were able to save the Heart's core, they were only able to retain one of its pieces. To that adventurers are sent to slay O'mogg in order to recover Karab'uun, one of the stolen pieces of the Heart of Auchindoun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171064,
@@ -1149,7 +1127,7 @@ NS.RegisterNamedMob(76876, {
 -- === END: 76876 ===
 
 -- === ENTRY: 87294 ===
--- generated: cabdf52663c3
+-- generated: b60e72f9b2df
 NS.RegisterNamedMob(87294, {
     name = "Clearwater Behemoth",
     subtitle = "Lobstrok · Clearwater",
@@ -1166,7 +1144,6 @@ NS.RegisterNamedMob(87294, {
     summary = [=[
         The Clearwater Behemoth is a lobstrok located on a little island at the Sunset Shore in Talador. The island is found just south of Aarko's Estate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83504,
@@ -1185,7 +1162,7 @@ NS.RegisterNamedMob(87294, {
 -- === END: 87294 ===
 
 -- === ENTRY: 87261 ===
--- generated: c27da7c7cc24
+-- generated: 2e5406780273
 NS.RegisterNamedMob(87261, {
     name = "Clearwater Mistweaver",
     subtitle = "Lobstrok · Clearwater",
@@ -1200,7 +1177,6 @@ NS.RegisterNamedMob(87261, {
         { "Status", "Killable" },
     },
     summary = [=[Clearwater Mistweavers are lobstrok located along the Sunset Shore in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83504,
@@ -1224,7 +1200,7 @@ NS.RegisterNamedMob(87261, {
 -- === END: 87261 ===
 
 -- === ENTRY: 88043 ===
--- generated: 00ff3733a557
+-- generated: 9c7e859f679a
 NS.RegisterNamedMob(88043, {
     name = "Avatar of Socrethar",
     subtitle = "Man'ari eredar · alternate Shadow Council",
@@ -1239,7 +1215,6 @@ NS.RegisterNamedMob(88043, {
         { "Status", "Killable" },
     },
     summary = [=[Avatar of Socrethar is an eredar located at alternate Shattrath City in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75964,
@@ -1274,7 +1249,7 @@ NS.RegisterNamedMob(88043, {
 -- === END: 88043 ===
 
 -- === ENTRY: 87267 ===
--- generated: af2937de8142
+-- generated: eb37c073f6c8
 NS.RegisterNamedMob(87267, {
     name = "Burning Blade Initiate",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -1288,7 +1263,6 @@ NS.RegisterNamedMob(87267, {
         { "Location", "Talador" },
     },
     summary = [=[Burning Blade Initiates are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174604,
@@ -1302,7 +1276,7 @@ NS.RegisterNamedMob(87267, {
 -- === END: 87267 ===
 
 -- === ENTRY: 80082 ===
--- generated: 9cee0b45a694
+-- generated: 782d9c9cb1b6
 NS.RegisterNamedMob(80082, {
     name = "Cave Hunter",
     subtitle = "Warp stalker",
@@ -1316,7 +1290,6 @@ NS.RegisterNamedMob(80082, {
         { "Status", "Killable" },
     },
     summary = [=[Cave Hunters are warp stalkers located in Kuuro's Claim in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165687,
@@ -1330,7 +1303,7 @@ NS.RegisterNamedMob(80082, {
 -- === END: 80082 ===
 
 -- === ENTRY: 80524 ===
--- generated: cee8651da32a
+-- generated: 739723b987c2
 NS.RegisterNamedMob(80524, {
     name = "Underseer Bloodmane",
     subtitle = "Orc · Iron Horde",
@@ -1347,7 +1320,6 @@ NS.RegisterNamedMob(80524, {
     summary = [=[
         Underseer Bloodmane is an orc of the Iron Horde. His prize talbuk, Prize, is with him inside the building on Engineer Trak's rise northeast of Mor'gran Logworks in northeastern Talador. Try to keep Prize alive, as if the talbuk dies first, Bloodmane will Enrage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodthirst",
@@ -1392,7 +1364,7 @@ NS.RegisterNamedMob(80524, {
 -- === END: 80524 ===
 
 -- === ENTRY: 83460 ===
--- generated: c0c5684e5895
+-- generated: 204f0c32cb16
 NS.RegisterNamedMob(83460, {
     name = "Burning Blademaster",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -1411,7 +1383,6 @@ NS.RegisterNamedMob(83460, {
 
         They also attack the Frostwall and Lunarfall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166782,
@@ -1458,7 +1429,7 @@ NS.RegisterNamedMob(83460, {
 -- === END: 83460 ===
 
 -- === ENTRY: 80962 ===
--- generated: 40feab3af8f9
+-- generated: 7172c0a1227c
 NS.RegisterNamedMob(80962, {
     name = "Machinist B'randt",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -1473,7 +1444,6 @@ NS.RegisterNamedMob(80962, {
         { "Status", "Killable" },
     },
     summary = [=[Machinist B'randt is an orc during the alternate Shattrath City scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168367,
@@ -1508,7 +1478,7 @@ NS.RegisterNamedMob(80962, {
 -- === END: 80962 ===
 
 -- === ENTRY: 88048 ===
--- generated: 41409989e48b
+-- generated: aa6b07a1e26f
 NS.RegisterNamedMob(88048, {
     name = "Burning Scamp",
     subtitle = "Imp",
@@ -1522,7 +1492,6 @@ NS.RegisterNamedMob(88048, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Scamps are imps summoned by Gug'tol at the Shattrath Commons in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169012,
@@ -1536,7 +1505,7 @@ NS.RegisterNamedMob(88048, {
 -- === END: 88048 ===
 
 -- === ENTRY: 79961 ===
--- generated: 34c920705634
+-- generated: 3d53695e25cd
 NS.RegisterNamedMob(79961, {
     name = "Daggerjaw Pridelord",
     subtitle = "Saberon · Daggerjaw tribe",
@@ -1551,7 +1520,6 @@ NS.RegisterNamedMob(79961, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerjaw Pridelord is a saberon located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -1568,7 +1536,7 @@ NS.RegisterNamedMob(79961, {
 -- === END: 79961 ===
 
 -- === ENTRY: 79929 ===
--- generated: 6e7aadbddbcc
+-- generated: 0e01ff013999
 NS.RegisterNamedMob(79929, {
     name = "Daggerjaw Raider",
     subtitle = "Saberon · Daggerjaw tribe",
@@ -1583,7 +1551,6 @@ NS.RegisterNamedMob(79929, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerjaw Raiders are saberon located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -1600,7 +1567,7 @@ NS.RegisterNamedMob(79929, {
 -- === END: 79929 ===
 
 -- === ENTRY: 82981 ===
--- generated: 214c3961c562
+-- generated: 64357f34cfb3
 NS.RegisterNamedMob(82981, {
     name = "Conniving Deathblade",
     subtitle = "Orc · alternate Shadow Council",
@@ -1618,7 +1585,6 @@ NS.RegisterNamedMob(82981, {
     summary = [=[
         Conniving Deathblades are orcs located in Talador. They also participate in the Lunarfall and Frostwall garrison invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169059,
@@ -1648,7 +1614,7 @@ NS.RegisterNamedMob(82981, {
 -- === END: 82981 ===
 
 -- === ENTRY: 86553 ===
--- generated: 30ce16d22f33
+-- generated: 435c33d657af
 NS.RegisterNamedMob(86553, {
     name = "Council Felcaller",
     subtitle = "Ogre · alternate Shadow Council",
@@ -1663,7 +1629,6 @@ NS.RegisterNamedMob(86553, {
         { "Status", "Killable" },
     },
     summary = [=[Council Felcallers are ogres located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174843,
@@ -1688,7 +1653,7 @@ NS.RegisterNamedMob(86553, {
 -- === END: 86553 ===
 
 -- === ENTRY: 83023 ===
--- generated: 6528d1fd3440
+-- generated: 6cb1a9ec0875
 NS.RegisterNamedMob(83023, {
     name = "Council Soulspeaker",
     subtitle = "Orc · alternate Shadow Council",
@@ -1706,7 +1671,6 @@ NS.RegisterNamedMob(83023, {
     summary = [=[
         Council Soulspeakers are orcs located at the Beacon of Sha'tar in Talador. They also participate in the Lunarfall and Frostwall garrison invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168039,
@@ -1809,7 +1773,7 @@ NS.RegisterNamedMob(77677, {
 -- === END: 77677 ===
 
 -- === ENTRY: 79930 ===
--- generated: e3446c68fc1c
+-- generated: 9076fa53dc84
 NS.RegisterNamedMob(79930, {
     name = "Daggerjaw Hoarder",
     subtitle = "Saberon · Daggerjaw tribe",
@@ -1824,7 +1788,6 @@ NS.RegisterNamedMob(79930, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerjaw Hoarders are saberon located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hack and Slash",
@@ -1845,7 +1808,7 @@ NS.RegisterNamedMob(79930, {
 -- === END: 79930 ===
 
 -- === ENTRY: 82934 ===
--- generated: 974b1143183e
+-- generated: d3bbe584aa32
 NS.RegisterNamedMob(82934, {
     name = "Concubine of Sin",
     subtitle = "Sayaad · Burning Legion",
@@ -1863,7 +1826,6 @@ NS.RegisterNamedMob(82934, {
     summary = [=[
         Concubines of Sin are sayaad located at the Shattrath Port Authority in Talador. They also attack the Frostwall and Lunarfall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176185,
@@ -1924,7 +1886,7 @@ NS.RegisterNamedMob(95626, {
 -- === END: 95626 ===
 
 -- === ENTRY: 79970 ===
--- generated: d30af61a728c
+-- generated: 00cd689d0ab5
 NS.RegisterNamedMob(79970, {
     name = "Vindicator Dalu",
     subtitle = "Draenei · alternate Vindicators",
@@ -1939,7 +1901,6 @@ NS.RegisterNamedMob(79970, {
         { "Status", "Deceased" },
     },
     summary = [=[Vindicator Dalu is a draenei ghost located at Auchenai Precipice in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162221,
@@ -2015,7 +1976,7 @@ NS.RegisterNamedMob(74852, {
 -- === END: 74852 ===
 
 -- === ENTRY: 82960 ===
--- generated: fe9335ed594a
+-- generated: 3a2d97ca1cdf
 NS.RegisterNamedMob(82960, {
     name = "Conniving Shadowblade",
     subtitle = "Orc · alternate Shadow Council",
@@ -2033,7 +1994,6 @@ NS.RegisterNamedMob(82960, {
     summary = [=[
         Conniving Shadowblades are orcs located in Talador. They also participate in the Lunarfall and Frostwall garrison invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169059,
@@ -2067,7 +2027,7 @@ NS.RegisterNamedMob(82960, {
 -- === END: 82960 ===
 
 -- === ENTRY: 82940 ===
--- generated: 4ff74c44561a
+-- generated: 8e9e69370475
 NS.RegisterNamedMob(82940, {
     name = "Concubine of Lust",
     subtitle = "Sayaad · Burning Legion",
@@ -2082,7 +2042,6 @@ NS.RegisterNamedMob(82940, {
         { "Status", "Killable" },
     },
     summary = [=[Concubines of Lust are sayaad located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lash of Pain",
@@ -2107,7 +2066,7 @@ NS.RegisterNamedMob(82940, {
 -- === END: 82940 ===
 
 -- === ENTRY: 80295 ===
--- generated: a64286f4dcc8
+-- generated: 1f2d29f77f8e
 NS.RegisterNamedMob(80295, {
     name = "Vizier Cromaug",
     subtitle = "Ogre · alternate Gordunni clan, alternate Gorian Empire",
@@ -2122,7 +2081,6 @@ NS.RegisterNamedMob(80295, {
         { "Status", "Killable" },
     },
     summary = [=[Vizier Cromaug is an ogre located at Gordal Fortress in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164307,
@@ -2167,7 +2125,7 @@ NS.RegisterNamedMob(80295, {
 -- === END: 80295 ===
 
 -- === ENTRY: 89216 ===
--- generated: 3f42f52400c3
+-- generated: d11d04bb7306
 NS.RegisterNamedMob(89216, {
     name = "Clearwater Sandcrawler",
     subtitle = "Crab",
@@ -2181,7 +2139,6 @@ NS.RegisterNamedMob(89216, {
         { "Status", "Killable" },
     },
     summary = [=[Clearwater Sandcrawlers are crabs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117380,
@@ -2220,7 +2177,7 @@ NS.RegisterNamedMob(91102, {
 -- === END: 91102 ===
 
 -- === ENTRY: 77443 ===
--- generated: 7795b21f824b
+-- generated: 38886ae6ca37
 NS.RegisterNamedMob(77443, {
     name = "Darkwoods Stalker",
     subtitle = "Warp stalker",
@@ -2236,7 +2193,6 @@ NS.RegisterNamedMob(77443, {
     summary = [=[
         The Darkwoods Stalker is a warp stalker found webbed at the Deathweb Hollow in Talador. Upon approaching it, a Deathweb Egg Tender will move to it, encasing it in a cocoon before killing and eating it. This will not be triggered when already being near it when it respawns, or if that specific Egg Tender is already dead. Attacking it while it's in the cocoon will break it out, and it will attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163704,
@@ -2254,7 +2210,7 @@ NS.RegisterNamedMob(77443, {
 -- === END: 77443 ===
 
 -- === ENTRY: 77901 ===
--- generated: fd98d075f538
+-- generated: f8c56ccefe0d
 NS.RegisterNamedMob(77901, {
     name = "Demon Conjurer",
     subtitle = "Ogre · alternate Shadow Council",
@@ -2269,7 +2225,6 @@ NS.RegisterNamedMob(77901, {
         { "Status", "Killable" },
     },
     summary = [=[Demon Conjurers are ogres located in alternate Telmor in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170608,
@@ -2312,7 +2267,7 @@ NS.RegisterNamedMob(77901, {
 -- === END: 77901 ===
 
 -- === ENTRY: 82964 ===
--- generated: afc6986a925b
+-- generated: 75b3791d93a6
 NS.RegisterNamedMob(82964, {
     name = "Deceptive Shadowblade",
     subtitle = "Orc · alternate Shadow Council",
@@ -2327,7 +2282,6 @@ NS.RegisterNamedMob(82964, {
         { "Status", "Killable" },
     },
     summary = [=[Deceptive Shadowblades are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169059,
@@ -2347,7 +2301,7 @@ NS.RegisterNamedMob(82964, {
 -- === END: 82964 ===
 
 -- === ENTRY: 82942 ===
--- generated: 9b0b789c00fa
+-- generated: 8d27e966bb0b
 NS.RegisterNamedMob(82942, {
     name = "Lady Demlash",
     subtitle = "Man'ari eredar · alternate Shadow Council, Burning Legion",
@@ -2362,7 +2316,6 @@ NS.RegisterNamedMob(82942, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Demlash is an eredar located at alternate Shattrath City in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176339,
@@ -2403,7 +2356,7 @@ NS.RegisterNamedMob(82942, {
 -- === END: 82942 ===
 
 -- === ENTRY: 77331 ===
--- generated: 10f3c53e92d7
+-- generated: d8166daa2adf
 NS.RegisterNamedMob(77331, {
     name = "Duskwing Flutterer",
     subtitle = "Moth",
@@ -2418,7 +2371,6 @@ NS.RegisterNamedMob(77331, {
     summary = [=[
         Duskwing Flutterersare small moths located on Duskfall Island in Talador. They typically fly in groups.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173749,
@@ -2460,7 +2412,7 @@ NS.RegisterNamedMob(80103, {
 -- === END: 80103 ===
 
 -- === ENTRY: 75273 ===
--- generated: c492c2fd7c5a
+-- generated: 0c721157e308
 NS.RegisterNamedMob(75273, {
     name = "Deathweb Crawler",
     subtitle = "Fel spider",
@@ -2475,7 +2427,6 @@ NS.RegisterNamedMob(75273, {
         { "Status", "Killable" },
     },
     summary = [=[Deathweb Crawlers are fel spiders located in Deathweb Hollow in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Acid",
@@ -2533,7 +2484,7 @@ NS.RegisterNamedMob("deathweb_hatchling", {
 -- === END: deathweb_hatchling ===
 
 -- === ENTRY: 80576 ===
--- generated: 7dba7ac5f213
+-- generated: b738068797a9
 NS.RegisterNamedMob(80576, {
     name = "Dreadpiston",
     subtitle = "Siegemaker · Iron Horde",
@@ -2548,7 +2499,6 @@ NS.RegisterNamedMob(80576, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadpiston is a siegemaker located at the Archenon Siegeyard in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162710,
@@ -2580,7 +2530,7 @@ NS.RegisterNamedMob(80576, {
 -- === END: 80576 ===
 
 -- === ENTRY: doombringer_draenor ===
--- generated: 7d5edbbb67a1
+-- generated: b70587e856a4
 NS.RegisterNamedMob("doombringer_draenor", {
     name = "Doombringer (Draenor)",
     subtitle = "Terrorguard · Burning Legion",
@@ -2597,7 +2547,6 @@ NS.RegisterNamedMob("doombringer_draenor", {
     summary = [=[
         Doombringers are terrorguards located in Talador. They also attack Lunarfall and Frostwall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170802,
@@ -2639,7 +2588,7 @@ NS.RegisterNamedMob("doombringer_draenor", {
 -- === END: doombringer_draenor ===
 
 -- === ENTRY: 82928 ===
--- generated: 008f6fdb8064
+-- generated: b732f7f912d5
 NS.RegisterNamedMob(82928, {
     name = "Doomcrusher",
     subtitle = "Doomguard · Burning Legion",
@@ -2654,7 +2603,6 @@ NS.RegisterNamedMob(82928, {
         { "Status", "Killable" },
     },
     summary = [=[Doomcrushers are doomguards located at the Beacon of Sha'tar in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176859,
@@ -2679,7 +2627,7 @@ NS.RegisterNamedMob(82928, {
 -- === END: 82928 ===
 
 -- === ENTRY: 82988 ===
--- generated: aa5ba6e58a35
+-- generated: 0f3bf5c9a965
 NS.RegisterNamedMob(82988, {
     name = "Kurlosh Doomfang",
     subtitle = "Orc · alternate Shadow Council",
@@ -2694,7 +2642,6 @@ NS.RegisterNamedMob(82988, {
         { "Status", "Killable" },
     },
     summary = [=[Kurlosh Doomfang is an orc located in alternate Shattrath City in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175625,
@@ -2747,7 +2694,7 @@ NS.RegisterNamedMob(82988, {
 -- === END: 82988 ===
 
 -- === ENTRY: 86191 ===
--- generated: 4f09b08be2fa
+-- generated: 28160df278ef
 NS.RegisterNamedMob(86191, {
     name = "Draining Eye (Talador)",
     subtitle = "Observer · Burning Legion",
@@ -2764,7 +2711,6 @@ NS.RegisterNamedMob(86191, {
     summary = [=[
         Draining Eyes are observers located at the Sha'tari Skymesa and Sha'tar Way Station in Talador. At the way station, they can sometimes be seen channeling dark energy at deceased Shattrath Great Elekks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174740,
@@ -2778,7 +2724,7 @@ NS.RegisterNamedMob(86191, {
 -- === END: 86191 ===
 
 -- === ENTRY: 76791 ===
--- generated: d6c0d581feeb
+-- generated: 6207155c3ba8
 NS.RegisterNamedMob(76791, {
     name = "Engineer Draxen",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -2793,7 +2739,6 @@ NS.RegisterNamedMob(76791, {
         { "Status", "Killable" },
     },
     summary = [=[Engineer Draxen is an orc located at the Draxen's Workshop in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163501,
@@ -2811,7 +2756,7 @@ NS.RegisterNamedMob(76791, {
 -- === END: 76791 ===
 
 -- === ENTRY: 76947 ===
--- generated: 90a122cbee32
+-- generated: 4cdd40095a5a
 NS.RegisterNamedMob(76947, {
     name = "Deathweb Egg Tender",
     subtitle = "Fel spider",
@@ -2827,7 +2772,6 @@ NS.RegisterNamedMob(76947, {
     summary = [=[
         Deathweb Egg Tenders are fel spiders. Their venom twists the very form of their victims and so the alternate Shadow Council's warlocks were dispatched to infuse them with fel energy so that their venom transforms their victims into demonic minions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165669,
@@ -2876,7 +2820,7 @@ NS.RegisterNamedMob(76947, {
 -- === END: 76947 ===
 
 -- === ENTRY: 77349 ===
--- generated: 5db1e0ef02c6
+-- generated: 37bb5dcab005
 NS.RegisterNamedMob(77349, {
     name = "Dur'gol the Ruthless",
     subtitle = "Ogre · alternate Ango'rosh ogres",
@@ -2891,7 +2835,6 @@ NS.RegisterNamedMob(77349, {
         { "Status", "Killable" },
     },
     summary = [=[Dur'gol the Ruthless is an ogre ghost located at Ango'rosh Ruins in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164300,
@@ -2989,7 +2932,7 @@ NS.RegisterNamedMob(81700, {
 -- === END: 81700 ===
 
 -- === ENTRY: 82921 ===
--- generated: 414cad238200
+-- generated: b60452db2f22
 NS.RegisterNamedMob(82921, {
     name = "Demon Guard",
     subtitle = "Doomlord · Burning Legion",
@@ -3004,7 +2947,6 @@ NS.RegisterNamedMob(82921, {
         { "Status", "Killable" },
     },
     summary = [=[Demon Guards are doomlords found at the Shattrath City Center in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176852,
@@ -3030,7 +2972,7 @@ NS.RegisterNamedMob(82921, {
 -- === END: 82921 ===
 
 -- === ENTRY: 86807 ===
--- generated: 5ec83ec1a751
+-- generated: cfc420853dad
 NS.RegisterNamedMob(86807, {
     name = "Demon Raider",
     subtitle = "Felguard · Burning Legion",
@@ -3045,7 +2987,6 @@ NS.RegisterNamedMob(86807, {
         { "Status", "Killable" },
     },
     summary = [=[Demon Raiders are felguard found at the Shattrath Overlook and Sha'tari Skymesa in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174872,
@@ -3078,7 +3019,7 @@ NS.RegisterNamedMob(86807, {
 -- === END: 86807 ===
 
 -- === ENTRY: 84880 ===
--- generated: fdf6c00cae04
+-- generated: 568bc11696a1
 NS.RegisterNamedMob(84880, {
     name = "Fel Cannoneer",
     subtitle = "Ogre · alternate Shadow Council",
@@ -3093,7 +3034,6 @@ NS.RegisterNamedMob(84880, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Cannoneers are ogres located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Lava Burst",
@@ -3144,7 +3084,7 @@ NS.RegisterNamedMob(82992, {
 -- === END: 82992 ===
 
 -- === ENTRY: 84367 ===
--- generated: 2551252be8c9
+-- generated: 8fa67d7def9a
 NS.RegisterNamedMob(84367, {
     name = "Fel Legionnaire",
     subtitle = "Wrathguard · Burning Legion",
@@ -3162,7 +3102,6 @@ NS.RegisterNamedMob(84367, {
     summary = [=[
         Fel Legionnaires are wrathguard located in Talador. They also attack the Lunarfall and Frostwall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169918,
@@ -3198,7 +3137,7 @@ NS.RegisterNamedMob(84367, {
 -- === END: 84367 ===
 
 -- === ENTRY: 79909 ===
--- generated: aa7b33b85990
+-- generated: 76038712f82c
 NS.RegisterNamedMob(79909, {
     name = "Elder Ridge Prowler",
     subtitle = "Tiger",
@@ -3212,7 +3151,6 @@ NS.RegisterNamedMob(79909, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Ridge Prowlers are tigers located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pounce",
@@ -3237,7 +3175,7 @@ NS.RegisterNamedMob(79909, {
 -- === END: 79909 ===
 
 -- === ENTRY: 77441 ===
--- generated: 0ae2b9b48679
+-- generated: 1dd30026f912
 NS.RegisterNamedMob(77441, {
     name = "Dusky Teromoth",
     subtitle = "Moth",
@@ -3251,7 +3189,6 @@ NS.RegisterNamedMob(77441, {
         { "Status", "Killable" },
     },
     summary = [=[Dusky Teromoths are moths located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163710,
@@ -3275,7 +3212,7 @@ NS.RegisterNamedMob(77441, {
 -- === END: 77441 ===
 
 -- === ENTRY: 86745 ===
--- generated: 011ebf9b551b
+-- generated: 5b86b3b82216
 NS.RegisterNamedMob(86745, {
     name = "Fel Vanguard",
     subtitle = "Wrathguard · Burning Legion",
@@ -3290,7 +3227,6 @@ NS.RegisterNamedMob(86745, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Vanguards are wrathguard located at the Sha'tari Skymesa in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169918,
@@ -3317,7 +3253,7 @@ NS.RegisterNamedMob(86745, {
 -- === END: 86745 ===
 
 -- === ENTRY: eye_of_guldan_mob ===
--- generated: 2586d145d755
+-- generated: 6631d801a6ca
 NS.RegisterNamedMob("eye_of_guldan_mob", {
     name = "Eye of Gul'dan",
     subtitle = "Eye of Kilrogg",
@@ -3331,7 +3267,6 @@ NS.RegisterNamedMob("eye_of_guldan_mob", {
         { "Status", "Killable" },
     },
     summary = [=[Eyes of Gul'dan are demons located in Talador and the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Duplicate",
@@ -3361,7 +3296,7 @@ NS.RegisterNamedMob("eye_of_guldan_mob", {
 -- === END: eye_of_guldan_mob ===
 
 -- === ENTRY: 87283 ===
--- generated: c7708bc0d36d
+-- generated: 9ecf737bd291
 NS.RegisterNamedMob(87283, {
     name = "Elder Sunset Crawler",
     subtitle = "Crab",
@@ -3375,7 +3310,6 @@ NS.RegisterNamedMob(87283, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Sunset Crawlers are crabs located along the Sunset Shore in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120468,
@@ -3394,7 +3328,7 @@ NS.RegisterNamedMob(87283, {
 -- === END: 87283 ===
 
 -- === ENTRY: 88941 ===
--- generated: ca46a06c9fb1
+-- generated: 795a98effa93
 NS.RegisterNamedMob(88941, {
     name = "Fel Raider",
     subtitle = "Felguard · Burning Legion",
@@ -3409,7 +3343,6 @@ NS.RegisterNamedMob(88941, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Raiders are felguard located at the Sha'tari Skymesa in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174872,
@@ -3430,7 +3363,7 @@ NS.RegisterNamedMob(88941, {
 -- === END: 88941 ===
 
 -- === ENTRY: 80204 ===
--- generated: 7b0c964a2d0a
+-- generated: ab9323f4fd95
 NS.RegisterNamedMob(80204, {
     name = "Felbark",
     subtitle = "Draenor ancient",
@@ -3444,7 +3377,6 @@ NS.RegisterNamedMob(80204, {
         { "Status", "Killable" },
     },
     summary = [=[Felbark is a fel-corrupted Draenor ancient located in alternate Telmor in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161784,
@@ -3496,7 +3428,7 @@ NS.RegisterNamedMob(79333, {
 -- === END: 79333 ===
 
 -- === ENTRY: 77328 ===
--- generated: 57240833a2b3
+-- generated: 05be2bbde9ad
 NS.RegisterNamedMob(77328, {
     name = "Elder Duskwing",
     subtitle = "Moth",
@@ -3509,7 +3441,6 @@ NS.RegisterNamedMob(77328, {
         { "Location", "Duskfall Island, Talador" },
     },
     summary = [=[Elder Duskwings are large moths located on Duskfall Island in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173593,
@@ -3581,7 +3512,7 @@ NS.RegisterNamedMob("felfire_batrider", {
 -- === END: felfire_batrider ===
 
 -- === ENTRY: 84873 ===
--- generated: 75eb596dd1fd
+-- generated: 93e03908ca18
 NS.RegisterNamedMob(84873, {
     name = "Fel Seer",
     subtitle = "Ogre · alternate Shadow Council",
@@ -3596,7 +3527,6 @@ NS.RegisterNamedMob(84873, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Seers are ogres located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169846,
@@ -3632,7 +3562,7 @@ NS.RegisterNamedMob(84873, {
 -- === END: 84873 ===
 
 -- === ENTRY: 84142 ===
--- generated: 34d997c21c92
+-- generated: 1eed56bd57fa
 NS.RegisterNamedMob(84142, {
     name = "Felfire Batmaster",
     subtitle = "Orc · alternate Shadow Council",
@@ -3647,7 +3577,6 @@ NS.RegisterNamedMob(84142, {
         { "Status", "Killable" },
     },
     summary = [=[Felfire Batmasters are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Firebomb",
@@ -3670,7 +3599,7 @@ NS.RegisterNamedMob(84142, {
 -- === END: 84142 ===
 
 -- === ENTRY: 77795 ===
--- generated: 0d387c99ebd5
+-- generated: 612cd64141b4
 NS.RegisterNamedMob(77795, {
     name = "Echo of Murmur",
     subtitle = "Named Creature",
@@ -3685,7 +3614,6 @@ NS.RegisterNamedMob(77795, {
     summary = [=[
         Echo of Murmur is the echo of the destroyer of worlds being summoned by Shadow Council Summoners in Talador. After he is defeated, he shrinks and can be picked up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175781,
@@ -3721,7 +3649,7 @@ NS.RegisterNamedMob(77795, {
 -- === END: 77795 ===
 
 -- === ENTRY: 84442 ===
--- generated: 82d7faf875c9
+-- generated: f7d108a086b5
 NS.RegisterNamedMob(84442, {
     name = "Felfire Familiar",
     subtitle = "Imp",
@@ -3738,7 +3666,6 @@ NS.RegisterNamedMob(84442, {
     summary = [=[
         Felfire Familiars are imps summoned by Warlock Ritualists and Insidious Defilers in Talador and by Magril the Seer in Tanaan Jungle. They are also summoned by Imp Charmers to attack the Lunarfall and Frostwall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169017,
@@ -3758,7 +3685,7 @@ NS.RegisterNamedMob(84442, {
 -- === END: 84442 ===
 
 -- === ENTRY: 88049 ===
--- generated: 556bc83a8931
+-- generated: 452dc6b607d7
 NS.RegisterNamedMob(88049, {
     name = "Felfire Scamp",
     subtitle = "Imp",
@@ -3772,7 +3699,6 @@ NS.RegisterNamedMob(88049, {
         { "Status", "Killable" },
     },
     summary = [=[Felfire Scamps are imps summoned by Gug'tol at the Shattrath Commons in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169019,
@@ -3812,7 +3738,7 @@ NS.RegisterNamedMob(84283, {
 -- === END: 84283 ===
 
 -- === ENTRY: 86531 ===
--- generated: b211fb8b4ccf
+-- generated: 3bd453ba6c24
 NS.RegisterNamedMob(86531, {
     name = "Felfire Fiend",
     subtitle = "Imp · Burning Legion",
@@ -3829,7 +3755,6 @@ NS.RegisterNamedMob(86531, {
     summary = [=[
         Felfire Fiends are imps found at the Shattrath City Center and Sha'tar Way Station in Talador. Some of them are minions of Sargerei Fiendmasters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222571,
@@ -3850,7 +3775,7 @@ NS.RegisterNamedMob(86531, {
 -- === END: 86531 ===
 
 -- === ENTRY: 79745 ===
--- generated: 2b5cba53bee3
+-- generated: b736786b34a3
 NS.RegisterNamedMob(79745, {
     name = "Forest Stalker (warp stalker)",
     subtitle = "Warp stalker",
@@ -3864,7 +3789,6 @@ NS.RegisterNamedMob(79745, {
         { "Status", "Killable" },
     },
     summary = [=[Forest Stalkers are warp stalkers located throughout Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165687,
@@ -3906,7 +3830,7 @@ NS.RegisterNamedMob(84447, {
 -- === END: 84447 ===
 
 -- === ENTRY: 77528 ===
--- generated: 3866b22db7c5
+-- generated: f1832dd05031
 NS.RegisterNamedMob(77528, {
     name = "Felwrought Annihilator",
     subtitle = "Abyssal · Burning Legion",
@@ -3921,7 +3845,6 @@ NS.RegisterNamedMob(77528, {
         { "Status", "Killable" },
     },
     summary = [=[Felwrought Annihilators are abyssals located in Gul'rok in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enflame",
@@ -4020,7 +3943,7 @@ NS.RegisterNamedMob(78390, {
 -- === END: 78390 ===
 
 -- === ENTRY: 80345 ===
--- generated: a4c083be0955
+-- generated: b79ebbec7348
 NS.RegisterNamedMob(80345, {
     name = "Furious Glowgullet",
     subtitle = "Goren",
@@ -4036,7 +3959,6 @@ NS.RegisterNamedMob(80345, {
     summary = [=[
         Furious Glowgullets are goren located in Kuuro's Claim in Talador. They come charging out of the mine, attacking any Claim Miners in their path.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -4059,7 +3981,7 @@ NS.RegisterNamedMob(80345, {
 -- === END: 80345 ===
 
 -- === ENTRY: 77719 ===
--- generated: 52fdf2cbb7e0
+-- generated: ef176b9a72bb
 NS.RegisterNamedMob(77719, {
     name = "Glimmerwing",
     subtitle = "Moth",
@@ -4075,7 +3997,6 @@ NS.RegisterNamedMob(77719, {
     summary = [=[
         Glimmerwing spawns at in the woods north of Gul'rok and south of the road to alternate Nagrand in southwestern Talador. It drops Breath of Talador and 20-30 Garrison Resources.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173684,
@@ -4094,7 +4015,7 @@ NS.RegisterNamedMob(77719, {
 -- === END: 77719 ===
 
 -- === ENTRY: 78639 ===
--- generated: bb69293f509e
+-- generated: 62836c3f22c3
 NS.RegisterNamedMob(78639, {
     name = "Felguard Protector",
     subtitle = "Felguard",
@@ -4110,7 +4031,6 @@ NS.RegisterNamedMob(78639, {
     summary = [=[
         Felguard Protectors are felguard summoned by alternate Tagar Spinebreaker upon entering his chamber in the alternate Tomb of Lights in Talador.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Crash",
@@ -4140,7 +4060,7 @@ NS.RegisterNamedMob(78639, {
 -- === END: 78639 ===
 
 -- === ENTRY: 79409 ===
--- generated: 2a18c2c45ada
+-- generated: 424bb35f9162
 NS.RegisterNamedMob(79409, {
     name = "Frenzied Ancient",
     subtitle = "Draenor ancient",
@@ -4154,7 +4074,6 @@ NS.RegisterNamedMob(79409, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Ancients are Draenor ancients located in Aruuna's Desolation in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175302,
@@ -4172,7 +4091,7 @@ NS.RegisterNamedMob(79409, {
 -- === END: 79409 ===
 
 -- === ENTRY: 80471 ===
--- generated: d67c322775be
+-- generated: 52135de39b60
 NS.RegisterNamedMob(80471, {
     name = "Gennadian",
     subtitle = "Hydra",
@@ -4188,7 +4107,6 @@ NS.RegisterNamedMob(80471, {
     summary = [=[
         Gennadian is a hydra found inside a small pit in the Gordal Fortress of southeastern Talador. Dodge the fire beams and the pools of fire!
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164764,
@@ -4276,7 +4194,7 @@ NS.RegisterNamedMob(81515, {
 -- === END: 81515 ===
 
 -- === ENTRY: 77072 ===
--- generated: 682e4d31d630
+-- generated: 7816b203546d
 NS.RegisterNamedMob(77072, {
     name = "Fervid Adherent",
     subtitle = "Orc · alternate Shadow Council",
@@ -4291,7 +4209,6 @@ NS.RegisterNamedMob(77072, {
         { "Status", "Killable" },
     },
     summary = [=[Fervid Adherents are orcs located in alternate Telmor in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169059,
@@ -4321,7 +4238,7 @@ NS.RegisterNamedMob(77072, {
 -- === END: 77072 ===
 
 -- === ENTRY: 77614 ===
--- generated: 12c391e3041b
+-- generated: d4270098cb59
 NS.RegisterNamedMob(77614, {
     name = "Frenzied Golem",
     subtitle = "Blood golem",
@@ -4337,7 +4254,6 @@ NS.RegisterNamedMob(77614, {
     summary = [=[
         The Frenzied Golem is found at in Liadrin's Watch, between alternate Shattrath City and alternate Auchindoun in central Talador. Having already killed several Sunsworn Defenders, it is kept at bay by the remaining blood elves stationed at the camp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161035,
@@ -4384,7 +4300,7 @@ NS.RegisterNamedMob(77614, {
 -- === END: 77614 ===
 
 -- === ENTRY: fireblade_invoker ===
--- generated: da5f1259908c
+-- generated: 8baa70180925
 NS.RegisterNamedMob("fireblade_invoker", {
     name = "Fireblade Invoker",
     subtitle = "Orc · Iron Horde, alternate Burning Blade clan",
@@ -4399,7 +4315,6 @@ NS.RegisterNamedMob("fireblade_invoker", {
         { "Status", "Killable" },
     },
     summary = [=[Fireblade Invokers are orcs located in Archenon Siegeyard in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166727,
@@ -4437,7 +4352,7 @@ NS.RegisterNamedMob("fireblade_invoker", {
 -- === END: fireblade_invoker ===
 
 -- === ENTRY: 77620 ===
--- generated: 65c0036a2be1
+-- generated: 862a08b73ab0
 NS.RegisterNamedMob(77620, {
     name = "Cro Fleshrender",
     subtitle = "Orc · Shadow Council",
@@ -4452,7 +4367,6 @@ NS.RegisterNamedMob(77620, {
         { "Status", "Killable" },
     },
     summary = [=[Cro Fleshrender is an orc found in a pit to the northeast of Gul'rok in southwestern Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157858,
@@ -4487,7 +4401,7 @@ NS.RegisterNamedMob(77620, {
 -- === END: 77620 ===
 
 -- === ENTRY: 87086 ===
--- generated: f8da8dd5019b
+-- generated: 53156c9a3e2c
 NS.RegisterNamedMob(87086, {
     name = "Gezz'ran",
     subtitle = "Warp Stalker",
@@ -4501,7 +4415,6 @@ NS.RegisterNamedMob(87086, {
         { "Status", "Killable" },
     },
     summary = [=[Gezz'ran is a warp stalker located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165687,
@@ -4524,7 +4437,7 @@ NS.RegisterNamedMob(87086, {
 -- === END: 87086 ===
 
 -- === ENTRY: 79595 ===
--- generated: 88d48a4d1b7e
+-- generated: ad7afe8330e1
 NS.RegisterNamedMob(79595, {
     name = "Fluttering Teromoth",
     subtitle = "Moth",
@@ -4538,7 +4451,6 @@ NS.RegisterNamedMob(79595, {
         { "Status", "Killable" },
     },
     summary = [=[Fluttering Teromoths are moths located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173573,
@@ -4574,7 +4486,7 @@ NS.RegisterNamedMob(80095, {
 -- === END: 80095 ===
 
 -- === ENTRY: 85042 ===
--- generated: 6b2387429c51
+-- generated: 1ca5bb64afcb
 NS.RegisterNamedMob(85042, {
     name = "Gorgorek",
     subtitle = "Magnaron",
@@ -4588,7 +4500,6 @@ NS.RegisterNamedMob(85042, {
         { "Status", "Killable" },
     },
     summary = [=[Gorgorek is an ancient magnaron of alternate Draenor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176237,
@@ -4619,7 +4530,7 @@ NS.RegisterNamedMob(85042, {
 -- === END: 85042 ===
 
 -- === ENTRY: gromkar_blademaster ===
--- generated: e71c7471ec8c
+-- generated: 1750b4ce0c38
 NS.RegisterNamedMob("gromkar_blademaster", {
     name = "Grom'kar Blademaster",
     subtitle = "Orc · Grom'kar, alternate Burning Blade clan",
@@ -4634,7 +4545,6 @@ NS.RegisterNamedMob("gromkar_blademaster", {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Blademasters are orcs located at the alternate Path of Glory in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Coil",
@@ -4659,7 +4569,7 @@ NS.RegisterNamedMob("gromkar_blademaster", {
 -- === END: gromkar_blademaster ===
 
 -- === ENTRY: gorebound_insurgent ===
--- generated: e38ea9fb15e0
+-- generated: ed2bcd2e2f6f
 NS.RegisterNamedMob("gorebound_insurgent", {
     name = "Gorebound Insurgent",
     subtitle = "Orc · Gorebound, alternate Shadow Council",
@@ -4676,7 +4586,6 @@ NS.RegisterNamedMob("gorebound_insurgent", {
     summary = [=[
         Gorebound Insurgents are orcs located in Talador. They also attack the Frostwall and Lunarfall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slash",
@@ -4733,7 +4642,7 @@ NS.RegisterNamedMob(90338, {
 -- === END: 90338 ===
 
 -- === ENTRY: 77490 ===
--- generated: 643f4a5c598d
+-- generated: 54252243f9a6
 NS.RegisterNamedMob(77490, {
     name = "Gorebound Legionnaire",
     subtitle = "Orc · Gorebound, alternate Shadow Council",
@@ -4749,7 +4658,6 @@ NS.RegisterNamedMob(77490, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Legionnaires are orcs located in Gul'rok in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Charge",
@@ -4862,7 +4770,7 @@ NS.RegisterNamedMob(79234, {
 -- === END: 79234 ===
 
 -- === ENTRY: 79926 ===
--- generated: 9a5c02ee94dd
+-- generated: 1f86ee961949
 NS.RegisterNamedMob(79926, {
     name = "Glowing Draenite Crystal",
     subtitle = "Geode",
@@ -4876,7 +4784,6 @@ NS.RegisterNamedMob(79926, {
         { "Status", "Killable" },
     },
     summary = [=[Glowing Draenite Crystals are geodes found in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162992,
@@ -4890,7 +4797,7 @@ NS.RegisterNamedMob(79926, {
 -- === END: 79926 ===
 
 -- === ENTRY: gromkar_bulwark ===
--- generated: 3bb50db8c475
+-- generated: 035b85b5da54
 NS.RegisterNamedMob("gromkar_bulwark", {
     name = "Grom'kar Bulwark",
     subtitle = "Orc · Grom'kar",
@@ -4905,7 +4812,6 @@ NS.RegisterNamedMob("gromkar_bulwark", {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Bulwarks are orcs located in Talador and Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bulwark",
@@ -4955,7 +4861,7 @@ NS.RegisterNamedMob("gromkar_bulwark", {
 -- === END: gromkar_bulwark ===
 
 -- === ENTRY: 79125 ===
--- generated: fa25db60a322
+-- generated: 714b48961170
 NS.RegisterNamedMob(79125, {
     name = "Gorebound Vessel",
     subtitle = "Orc · Gorebound, alternate Shadow Council",
@@ -4971,7 +4877,6 @@ NS.RegisterNamedMob(79125, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Vessels are orcs located in Gul'rok in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170091,
@@ -5007,7 +4912,7 @@ NS.RegisterNamedMob(79125, {
 -- === END: 79125 ===
 
 -- === ENTRY: 77541 ===
--- generated: 4f58b44659c9
+-- generated: 922e182f3f71
 NS.RegisterNamedMob(77541, {
     name = "Gorebound Demonguard",
     subtitle = "Felguard · Gorebound",
@@ -5022,7 +4927,6 @@ NS.RegisterNamedMob(77541, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Demonguards are felguard found in Gul'rok in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Crash",
@@ -5056,7 +4960,7 @@ NS.RegisterNamedMob(77541, {
 -- === END: 77541 ===
 
 -- === ENTRY: 77574 ===
--- generated: 354863abd6eb
+-- generated: 1d6e5dfade79
 NS.RegisterNamedMob(77574, {
     name = "Gorebound Beast-Tamer",
     subtitle = "Orc · Gorebound, alternate Shadow Council",
@@ -5072,7 +4976,6 @@ NS.RegisterNamedMob(77574, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Beast-Tamers are orcs located in Gul'rok in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171331,
@@ -5104,7 +5007,7 @@ NS.RegisterNamedMob(77574, {
 -- === END: 77574 ===
 
 -- === ENTRY: 79190 ===
--- generated: 1818484eb729
+-- generated: 6204be5f6488
 NS.RegisterNamedMob(79190, {
     name = "Glowgullet Devourer",
     subtitle = "Goren",
@@ -5120,7 +5023,6 @@ NS.RegisterNamedMob(79190, {
     summary = [=[
         Glowgullet Devourers are goren located in Kuuro's Claim in Talador. They can be found feasting on slain Claim Miners.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -5141,7 +5043,7 @@ NS.RegisterNamedMob(79190, {
 -- === END: 79190 ===
 
 -- === ENTRY: 79231 ===
--- generated: 9404e612835a
+-- generated: 435dff41b329
 NS.RegisterNamedMob(79231, {
     name = "Gordunni Basher",
     subtitle = "Ogre · Gordunni clan",
@@ -5156,7 +5058,6 @@ NS.RegisterNamedMob(79231, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Bashers are ogres located in Gordal Foothills in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Big Foot Kick",
@@ -5204,7 +5105,7 @@ NS.RegisterNamedMob(79231, {
 -- === END: 79231 ===
 
 -- === ENTRY: 77561 ===
--- generated: 730d6f70f97c
+-- generated: 3ed89966791f
 NS.RegisterNamedMob(77561, {
     name = "Dr. Gloom",
     subtitle = "Goblin · Iron Horde",
@@ -5221,7 +5122,6 @@ NS.RegisterNamedMob(77561, {
     summary = [=[
         Dr. Gloom is a goblin found on a ridge overlooking the main north-south road northwest of Fort Wrynn in northeastern Talador.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175653,
@@ -5283,7 +5183,7 @@ NS.RegisterNamedMob(80013, {
 -- === END: 80013 ===
 
 -- === ENTRY: 81764 ===
--- generated: 9acb5c810c1b
+-- generated: 78587067e982
 NS.RegisterNamedMob(81764, {
     name = "Gordunni Warcrier",
     subtitle = "Ogre · alternate Gordunni clan, alternate Gorian Empire",
@@ -5298,7 +5198,6 @@ NS.RegisterNamedMob(81764, {
         { "Status", "Killable" },
     },
     summary = [=[Gordunni Warcriers are ogres located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164324,
@@ -5365,7 +5264,7 @@ NS.RegisterNamedMob(90329, {
 -- === END: 90329 ===
 
 -- === ENTRY: 77715 ===
--- generated: 66203ffec6eb
+-- generated: 14c3668c5038
 NS.RegisterNamedMob(77715, {
     name = "Hammertooth",
     subtitle = "Riverbeast",
@@ -5379,7 +5278,6 @@ NS.RegisterNamedMob(77715, {
         { "Status", "Killable" },
     },
     summary = [=[Hammertooth is a riverbeast found swimming in the waters north of Duskfall Island in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -5404,7 +5302,7 @@ NS.RegisterNamedMob(77715, {
 -- === END: 77715 ===
 
 -- === ENTRY: 87601 ===
--- generated: 93d2f4af550c
+-- generated: 1ac6a4d4a8c1
 NS.RegisterNamedMob(87601, {
     name = "Gronnling Mount",
     subtitle = "Gronnling",
@@ -5418,7 +5316,6 @@ NS.RegisterNamedMob(87601, {
         { "Status", "Killable" },
     },
     summary = [=[Gronnling Mounts are gronnlings located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cannon Barrage",
@@ -5435,7 +5332,7 @@ NS.RegisterNamedMob(87601, {
 -- === END: 87601 ===
 
 -- === ENTRY: gromkar_shadowblade ===
--- generated: ec99245c1af2
+-- generated: 09badc1862d1
 NS.RegisterNamedMob("gromkar_shadowblade", {
     name = "Grom'kar Shadowblade",
     subtitle = "Orc · Grom'kar",
@@ -5452,7 +5349,6 @@ NS.RegisterNamedMob("gromkar_shadowblade", {
     summary = [=[
         Grom'kar Shadowblades are orcs located in Mor'gran Logworks, Tuurem, and alternate Shattrath City in Talador.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Debilitating Vial",
@@ -5504,7 +5400,7 @@ NS.RegisterNamedMob("gromkar_shadowblade", {
 -- === END: gromkar_shadowblade ===
 
 -- === ENTRY: 83008 ===
--- generated: 43621ee5c657
+-- generated: 93891fb266a8
 NS.RegisterNamedMob(83008, {
     name = "Haakun the All-Consuming",
     subtitle = "Draenei",
@@ -5518,7 +5414,6 @@ NS.RegisterNamedMob(83008, {
         { "Status", "Killable" },
     },
     summary = [=[Haakun the All-Consuming is a draenei located at alternate Shattrath City in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168532,
@@ -5699,7 +5594,7 @@ NS.RegisterNamedMob(85503, {
 -- === END: 85503 ===
 
 -- === ENTRY: 77626 ===
--- generated: 10c1b771f7c5
+-- generated: 867e79ffdaeb
 NS.RegisterNamedMob(77626, {
     name = "Hen-Mother Hami",
     subtitle = "Teroclaw",
@@ -5717,7 +5612,6 @@ NS.RegisterNamedMob(77626, {
 
         The first time you defeat her, she'll drop some Garrison Resources and the "previously worn" Hami Down Cloak. The name being a word play on the term hand-me-down clothes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161191,
@@ -5735,7 +5629,7 @@ NS.RegisterNamedMob(77626, {
 -- === END: 77626 ===
 
 -- === ENTRY: 79977 ===
--- generated: 311830d689c5
+-- generated: 40a8aa100944
 NS.RegisterNamedMob(79977, {
     name = "Soulbinder Halaari",
     subtitle = "Draenei",
@@ -5748,7 +5642,6 @@ NS.RegisterNamedMob(79977, {
         { "Location", "Auchenai Precipice, Talador" },
     },
     summary = [=[Soulbinder Halaari is a draenei ghost located at Auchenai Precipice in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175812,
@@ -5797,7 +5690,7 @@ NS.RegisterNamedMob(79977, {
 -- === END: 79977 ===
 
 -- === ENTRY: 81704 ===
--- generated: 90bfb9c35c52
+-- generated: d039679bad2e
 NS.RegisterNamedMob(81704, {
     name = "Grom'kar Lieutenant",
     subtitle = "Orc · Grom'kar",
@@ -5812,7 +5705,6 @@ NS.RegisterNamedMob(81704, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Lieutenant is an orc located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bulwark",
@@ -5833,7 +5725,7 @@ NS.RegisterNamedMob(81704, {
 -- === END: 81704 ===
 
 -- === ENTRY: 90305 ===
--- generated: 67edb6e02c65
+-- generated: a51fb96326a6
 NS.RegisterNamedMob(90305, {
     name = "Grom'kar Skirmisher",
     subtitle = "Orc · Grom'kar, alternate Warsong clan",
@@ -5848,7 +5740,6 @@ NS.RegisterNamedMob(90305, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Skirmishers are orcs located in Path of Glory in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Howling Blade",
@@ -5915,7 +5806,7 @@ NS.RegisterNamedMob(87597, {
 -- === END: 87597 ===
 
 -- === ENTRY: 85572 ===
--- generated: 9f304067061d
+-- generated: ab21139c6cb4
 NS.RegisterNamedMob(85572, {
     name = "Grrbrrgle",
     subtitle = "Deep sea murloc",
@@ -5933,7 +5824,6 @@ NS.RegisterNamedMob(85572, {
 
         Not that players are known for heeding warnings, interact with the crate anyway to release Grrbrrgle, a rare deep sea murloc. The murloc drops Mrglrgirdle and 10-20 Garrison Resources.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175747,
@@ -5954,7 +5844,7 @@ NS.RegisterNamedMob(85572, {
 -- === END: 85572 ===
 
 -- === ENTRY: gromkar_vanguard ===
--- generated: 5d899af61466
+-- generated: 863affc98352
 NS.RegisterNamedMob("gromkar_vanguard", {
     name = "Grom'kar Vanguard",
     subtitle = "Orc · Grom'kar",
@@ -5973,7 +5863,6 @@ NS.RegisterNamedMob("gromkar_vanguard", {
 
         They also attack the Lunarfall and Frostwall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -6030,7 +5919,7 @@ NS.RegisterNamedMob("gromkar_vanguard", {
 -- === END: gromkar_vanguard ===
 
 -- === ENTRY: 80552 ===
--- generated: b7c74946e3fe
+-- generated: d0c056769cf9
 NS.RegisterNamedMob(80552, {
     name = "Grom'kar Siegesmith",
     subtitle = "Orc · Grom'kar",
@@ -6046,7 +5935,6 @@ NS.RegisterNamedMob(80552, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Siegesmiths are orcs located in Archenon Siegeyard in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge",
@@ -6067,7 +5955,7 @@ NS.RegisterNamedMob(80552, {
 -- === END: 80552 ===
 
 -- === ENTRY: 83019 ===
--- generated: e5d49360f87a
+-- generated: 3270099c40ba
 NS.RegisterNamedMob(83019, {
     name = "Gug'tol",
     subtitle = "Ogre · alternate Shadow Council",
@@ -6084,7 +5972,6 @@ NS.RegisterNamedMob(83019, {
     summary = [=[
         Gug'tol is an ogre located at alternate Shattrath City in Talador. He has a Felfire Trickster minion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169030,
@@ -6132,7 +6019,7 @@ NS.RegisterNamedMob(83019, {
 -- === END: 83019 ===
 
 -- === ENTRY: 85455 ===
--- generated: c54f12e4cd96
+-- generated: 3276614effae
 NS.RegisterNamedMob(85455, {
     name = "Grom'kar Punisher",
     subtitle = "Orc · Grom'kar",
@@ -6149,7 +6036,6 @@ NS.RegisterNamedMob(85455, {
     summary = [=[
         Grom'kar Punishers are orcs located in alternate Path of Glory in Talador. They later appeared in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Hardened",
@@ -6223,7 +6109,7 @@ NS.RegisterNamedMob(78710, {
 -- === END: 78710 ===
 
 -- === ENTRY: 75815 ===
--- generated: 7fb59c50472f
+-- generated: 10de3c0f3737
 NS.RegisterNamedMob(75815, {
     name = "Iron Shredder",
     subtitle = "Shredder · Iron Horde",
@@ -6239,7 +6125,6 @@ NS.RegisterNamedMob(75815, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Shredders are shredders located in Mor'gran Logworks in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152769,
@@ -6338,7 +6223,7 @@ NS.RegisterNamedMob(88978, {
 -- === END: 88978 ===
 
 -- === ENTRY: 75302 ===
--- generated: ffff3db06834
+-- generated: 6214a7a1a465
 NS.RegisterNamedMob(75302, {
     name = "Sun-Sage Kairyx",
     subtitle = "Arakkoa",
@@ -6352,7 +6237,6 @@ NS.RegisterNamedMob(75302, {
         { "Status", "Killable" },
     },
     summary = [=[Sun-Sage Kairyx is an arakkoa located in Aruuna in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158431,
@@ -6389,7 +6273,7 @@ NS.RegisterNamedMob(75302, {
 -- === END: 75302 ===
 
 -- === ENTRY: 83017 ===
--- generated: 8b87ebcb6468
+-- generated: 49167c4a52b2
 NS.RegisterNamedMob(83017, {
     name = "Imp Charmer",
     subtitle = "Ogre · alternate Shadow Council",
@@ -6407,7 +6291,6 @@ NS.RegisterNamedMob(83017, {
     summary = [=[
         Imp Charmers are ogres located at the Beacon of Sha'tar in Talador. They also participate in the Lunarfall and Frostwall garrison invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178576,
@@ -6447,7 +6330,7 @@ NS.RegisterNamedMob(83017, {
 -- === END: 83017 ===
 
 -- === ENTRY: 77750 ===
--- generated: e7c853472bb2
+-- generated: 89f21b03ec18
 NS.RegisterNamedMob(77750, {
     name = "Kaavu the Crimson Claw",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -6464,7 +6347,6 @@ NS.RegisterNamedMob(77750, {
     summary = [=[
         Kaavu the Crimson Claw is an arakkoa found attacking Anchorite's Sojourn in Talador during the Saving Anchorite's Sojourn event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158099,
@@ -6508,7 +6390,7 @@ NS.RegisterNamedMob(77750, {
 -- === END: 77750 ===
 
 -- === ENTRY: 79335 ===
--- generated: 6b547684a113
+-- generated: 1d633b9ba78c
 NS.RegisterNamedMob(79335, {
     name = "Invasive Shambler",
     subtitle = "Bog beast",
@@ -6522,7 +6404,6 @@ NS.RegisterNamedMob(79335, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Shamblers are bog beasts found in Zangarra in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17285,
@@ -6543,7 +6424,7 @@ NS.RegisterNamedMob(79335, {
 -- === END: 79335 ===
 
 -- === ENTRY: 83018 ===
--- generated: 0dbfd7727267
+-- generated: ece10e65d614
 NS.RegisterNamedMob(83018, {
     name = "Imp Seer",
     subtitle = "Ogre · alternate Shadow Council",
@@ -6561,7 +6442,6 @@ NS.RegisterNamedMob(83018, {
     summary = [=[
         Imp Seers are ogres located at the Beacon of Sha'tar in Talador, as well as in the Frostwall and Lunarfall garrisons during invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169030,
@@ -6597,7 +6477,7 @@ NS.RegisterNamedMob(83018, {
 -- === END: 83018 ===
 
 -- === ENTRY: 77627 ===
--- generated: 12c00fe68a1b
+-- generated: 5607a58b04a7
 NS.RegisterNamedMob(77627, {
     name = "Hen Chick",
     subtitle = "Teroclaw",
@@ -6611,7 +6491,6 @@ NS.RegisterNamedMob(77627, {
         { "Status", "Killable" },
     },
     summary = [=[Hen Chicks are teroclaws located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162921,
@@ -6634,7 +6513,7 @@ NS.RegisterNamedMob(77627, {
 -- === END: 77627 ===
 
 -- === ENTRY: 77784 ===
--- generated: a46370f0cd49
+-- generated: 4f54d864f434
 NS.RegisterNamedMob(77784, {
     name = "Lo'marg Jawcrusher",
     subtitle = "Orc · alternate Shadow Council",
@@ -6651,7 +6530,6 @@ NS.RegisterNamedMob(77784, {
     summary = [=[
         Lo'marg Jawcrusher is found on the southern upper platform of alternate Telmor in southern Talador. Look for an elevator to access the upper platform, to find Lo'marg standing outside a building staring down Jenaa and a dozen draenei children. He is possessed by a nathrezim called Tezzakel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169797,
@@ -6708,7 +6586,7 @@ NS.RegisterNamedMob(77784, {
 -- === END: 77784 ===
 
 -- === ENTRY: 77431 ===
--- generated: 8b8cb28b4275
+-- generated: 53f842592f15
 NS.RegisterNamedMob(77431, {
     name = "Hilaani",
     subtitle = "Riverbeast",
@@ -6722,7 +6600,6 @@ NS.RegisterNamedMob(77431, {
         { "Status", "Killable" },
     },
     summary = [=[Hilaani is a riverbeast located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -6750,7 +6627,7 @@ NS.RegisterNamedMob(77431, {
 -- === END: 77431 ===
 
 -- === ENTRY: 76969 ===
--- generated: 882a8cc61bab
+-- generated: dcdf4ec45897
 NS.RegisterNamedMob(76969, {
     name = "Insidious Defiler",
     subtitle = "Orc · alternate Shadow Council",
@@ -6765,7 +6642,6 @@ NS.RegisterNamedMob(76969, {
         { "Status", "Killable" },
     },
     summary = [=[Insidious Defilers are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157326,
@@ -6799,7 +6675,7 @@ NS.RegisterNamedMob(76969, {
 -- === END: 76969 ===
 
 -- === ENTRY: 84180 ===
--- generated: 7e6b8725db88
+-- generated: 043dca6244af
 NS.RegisterNamedMob(84180, {
     name = "Marauding Warder",
     subtitle = "Felguard · Burning Legion",
@@ -6814,7 +6690,6 @@ NS.RegisterNamedMob(84180, {
         { "Status", "Killable" },
     },
     summary = [=[Marauding Warders are felguard located at the Shattrath Port Authority in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168350,
@@ -6845,7 +6720,7 @@ NS.RegisterNamedMob(84180, {
 -- === END: 84180 ===
 
 -- === ENTRY: 79924 ===
--- generated: bb07c1d7d7e9
+-- generated: 7ddd3c3e2cdc
 NS.RegisterNamedMob(79924, {
     name = "Living Apexis Shard",
     subtitle = "Geode",
@@ -6859,7 +6734,6 @@ NS.RegisterNamedMob(79924, {
         { "Status", "Killable" },
     },
     summary = [=[Living Apexis Shards are geodes found in the hills of Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163686,
@@ -6880,7 +6754,7 @@ NS.RegisterNamedMob(79924, {
 -- === END: 79924 ===
 
 -- === ENTRY: 82990 ===
--- generated: 7bc242472db8
+-- generated: 7f26ad3b9fa1
 NS.RegisterNamedMob(82990, {
     name = "Nefarious Consort",
     subtitle = "Shivarra · Burning Legion",
@@ -6898,7 +6772,6 @@ NS.RegisterNamedMob(82990, {
     summary = [=[
         Nefarious Consorts are shivarra located at the Shattrath Port Authority in Talador. They also attack Lunarfall and Frostwall during Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168948,
@@ -6957,7 +6830,7 @@ NS.RegisterNamedMob(82990, {
 -- === END: 82990 ===
 
 -- === ENTRY: 80335 ===
--- generated: a10fdbd5979f
+-- generated: 17e2d7bc0af0
 NS.RegisterNamedMob(80335, {
     name = "Witch Lord Morkurk",
     subtitle = "Ogre · alternate Gordunni clan, alternate Gorian Empire",
@@ -6972,7 +6845,6 @@ NS.RegisterNamedMob(80335, {
         { "Status", "Killable" },
     },
     summary = [=[Witch Lord Morkurk is an ogre found at the Throne of the Witch Lord in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168636,
@@ -7016,7 +6888,7 @@ NS.RegisterNamedMob(80335, {
 -- === END: 80335 ===
 
 -- === ENTRY: 79636 ===
--- generated: 95cecfe46410
+-- generated: dfd0572ea8cc
 NS.RegisterNamedMob(79636, {
     name = "Lakebottom Zapper",
     subtitle = "Eel",
@@ -7030,7 +6902,6 @@ NS.RegisterNamedMob(79636, {
         { "Status", "Killable" },
     },
     summary = [=[Lakebottom Zappers are eels located in the lakes of eastern Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161673,
@@ -7058,7 +6929,7 @@ NS.RegisterNamedMob(79636, {
 -- === END: 79636 ===
 
 -- === ENTRY: 77350 ===
--- generated: ebcb20987d89
+-- generated: 6b8756d215ce
 NS.RegisterNamedMob(77350, {
     name = "Mok'war the Terrible",
     subtitle = "Ogre · alternate Ango'rosh ogres",
@@ -7073,7 +6944,6 @@ NS.RegisterNamedMob(77350, {
         { "Status", "Killable" },
     },
     summary = [=[Mok'war the Terrible is an ogre ghost located at Ango'rosh Ruins in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164304,
@@ -7104,7 +6974,7 @@ NS.RegisterNamedMob(77350, {
 -- === END: 77350 ===
 
 -- === ENTRY: 82996 ===
--- generated: 9e506253821f
+-- generated: bfda0a592b8f
 NS.RegisterNamedMob(82996, {
     name = "Nefarious Madame",
     subtitle = "Shivarra · Burning Legion",
@@ -7120,7 +6990,6 @@ NS.RegisterNamedMob(82996, {
         { "Status", "Killable" },
     },
     summary = [=[Nefarious Madames are shivarra located Shattrath's Residental District in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168986,
@@ -7165,7 +7034,7 @@ NS.RegisterNamedMob(82996, {
 -- === END: 82996 ===
 
 -- === ENTRY: 82998 ===
--- generated: bab543be90b9
+-- generated: 1a567078cf64
 NS.RegisterNamedMob(82998, {
     name = "Matron of Sin",
     subtitle = "Shivarra · alternate Shadow Council, Burning Legion",
@@ -7180,7 +7049,6 @@ NS.RegisterNamedMob(82998, {
         { "Status", "Killable" },
     },
     summary = [=[Matron of Sin is a shivarra located in alternate Shattrath City in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175892,
@@ -7251,7 +7119,7 @@ NS.RegisterNamedMob(82920, {
 -- === END: 82920 ===
 
 -- === ENTRY: 75353 ===
--- generated: ac30286afc99
+-- generated: a54054a0e572
 NS.RegisterNamedMob(75353, {
     name = "Wing-Guard Kuuan",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -7268,7 +7136,6 @@ NS.RegisterNamedMob(75353, {
     summary = [=[
         Wing-Guard Kuuan is a arakkoa wing-guard that serves the Adherents of Rukhmar at Veil Shadar in Talador. Kura the Blind was once a comrade of his, but when Kura abandoned his post, Kuuan informed their superior and had him cast down. Now he is participating in a purge of Veil Shadar's Arakkoa Outcasts for morale and fun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165328,
@@ -7300,7 +7167,7 @@ NS.RegisterNamedMob(75353, {
 -- === END: 75353 ===
 
 -- === ENTRY: 77408 ===
--- generated: d39f944e7e01
+-- generated: 4dd94b72cea4
 NS.RegisterNamedMob(77408, {
     name = "Lost Soul (Talador)",
     subtitle = "Voidwraith",
@@ -7317,7 +7184,6 @@ NS.RegisterNamedMob(77408, {
     summary = [=[
         Lost Souls are voidwraiths found while inside the spirit realm on Duskfall Island in Talador during Aruumel's Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175175,
@@ -7331,7 +7197,7 @@ NS.RegisterNamedMob(77408, {
 -- === END: 77408 ===
 
 -- === ENTRY: 86543 ===
--- generated: 67f3afaf9266
+-- generated: 9f1ff10c3720
 NS.RegisterNamedMob(86543, {
     name = "Murdor the Drunk",
     subtitle = "Orc · Iron Horde",
@@ -7348,7 +7214,6 @@ NS.RegisterNamedMob(86543, {
     summary = [=[
         Murdor the Drunk is an orc found in a cave at the southern end of the Orunai Delta beneath the Frostwolf Overlook in northeastern Talador. He is in an animated conversation with a skeleton. Behind him is a Jug of Aged Ironwine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173037,
@@ -7369,7 +7234,7 @@ NS.RegisterNamedMob(86543, {
 -- === END: 86543 ===
 
 -- === ENTRY: 88083 ===
--- generated: 4830c8e8e2b0
+-- generated: 6838cdbb62bb
 NS.RegisterNamedMob(88083, {
     name = "Soulbinder Naylana",
     subtitle = "Draenei · Sargerei",
@@ -7384,7 +7249,6 @@ NS.RegisterNamedMob(88083, {
         { "Status", "Killable" },
     },
     summary = [=[Soulbinder Naylana is a draenei located at the alternate Shattrath City in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Word",
@@ -7432,7 +7296,7 @@ NS.RegisterNamedMob(78455, {
 -- === END: 78455 ===
 
 -- === ENTRY: 78872 ===
--- generated: 696924ddaf62
+-- generated: 7ddf81dd28ba
 NS.RegisterNamedMob(78872, {
     name = "Klikixx",
     subtitle = "Bone spider",
@@ -7453,7 +7317,6 @@ NS.RegisterNamedMob(78872, {
         - Rusted Lockbox, which contains a randomly-enchanted item level 463 item, at on the bottom of the northern pool of water
         - Webbed Sac, which contains a Desiccated Orc's Coin Pouch at in the entry tunnel of the cave
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172873,
@@ -7479,7 +7342,7 @@ NS.RegisterNamedMob(78872, {
 -- === END: 78872 ===
 
 -- === ENTRY: 88494 ===
--- generated: 91eab56c4dbb
+-- generated: 45a70a0c712a
 NS.RegisterNamedMob(88494, {
     name = "Legion Vanguard (Talador)",
     subtitle = "Felguard",
@@ -7493,7 +7356,6 @@ NS.RegisterNamedMob(88494, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Vanguard is a felguard located at the Shattrath Port Authority in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176800,
@@ -7522,7 +7384,7 @@ NS.RegisterNamedMob(88494, {
 -- === END: 88494 ===
 
 -- === ENTRY: 84181 ===
--- generated: 40e75d280c2d
+-- generated: 6c62cf0df33b
 NS.RegisterNamedMob(84181, {
     name = "Marauding Destroyer",
     subtitle = "Felguard · Burning Legion",
@@ -7537,7 +7399,6 @@ NS.RegisterNamedMob(84181, {
         { "Status", "Killable" },
     },
     summary = [=[Marauding Destroyers are felguard found at the Sha'tari Anchorage in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170068,
@@ -7565,7 +7426,7 @@ NS.RegisterNamedMob(84181, {
 -- === END: 84181 ===
 
 -- === ENTRY: 79587 ===
--- generated: dc15eb83156c
+-- generated: fbe10d95870a
 NS.RegisterNamedMob(79587, {
     name = "Massive Riverwallow",
     subtitle = "Riverbeast",
@@ -7579,7 +7440,6 @@ NS.RegisterNamedMob(79587, {
         { "Status", "Killable" },
     },
     summary = [=[Massive Riverwallows are riverbeasts found in southeastern Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -7602,7 +7462,7 @@ NS.RegisterNamedMob(79587, {
 -- === END: 79587 ===
 
 -- === ENTRY: 78271 ===
--- generated: c0e7f9f8b648
+-- generated: 2557f4c7f6e9
 NS.RegisterNamedMob(78271, {
     name = "Nathrezim Helot",
     subtitle = "Terrorguard · Burning Legion",
@@ -7617,7 +7477,6 @@ NS.RegisterNamedMob(78271, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrezim Helots are terrorguards found inside the cave at Deathweb Hollow in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170802,
@@ -7652,7 +7511,7 @@ NS.RegisterNamedMob(78271, {
 -- === END: 78271 ===
 
 -- === ENTRY: 88436 ===
--- generated: 28ba35f36f50
+-- generated: 53dd19824453
 NS.RegisterNamedMob(88436, {
     name = "Vigilant Paarthos",
     subtitle = "Vigilant",
@@ -7666,7 +7525,6 @@ NS.RegisterNamedMob(88436, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Paarthos is a rare vigilant roaming the Shattrath City Center in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176637,
@@ -7689,7 +7547,7 @@ NS.RegisterNamedMob(88436, {
 -- === END: 88436 ===
 
 -- === ENTRY: 80213 ===
--- generated: 1f89812b9528
+-- generated: 22b2f1f4ccb1
 NS.RegisterNamedMob(80213, {
     name = "Pesky Imp",
     subtitle = "Imp · Burning Legion",
@@ -7706,7 +7564,6 @@ NS.RegisterNamedMob(80213, {
     summary = [=[
         Pesky Imps are imps located between alternate Auchindoun and alternate Telmor in Talador. They can be found setting fire to the trees where Felbark patrols.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -7728,7 +7585,7 @@ NS.RegisterNamedMob(80213, {
 -- === END: 80213 ===
 
 -- === ENTRY: 79703 ===
--- generated: 37d3427a3f3e
+-- generated: b5323894c8f5
 NS.RegisterNamedMob(79703, {
     name = "Ridge Prowler",
     subtitle = "Tiger",
@@ -7744,7 +7601,6 @@ NS.RegisterNamedMob(79703, {
     summary = [=[
         Ridge Prowlers are tigers located in the hills near Fort Wrynn and the alternate Tomb of Lights in Talador.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162244,
@@ -7772,7 +7628,7 @@ NS.RegisterNamedMob(79703, {
 -- === END: 79703 ===
 
 -- === ENTRY: 78671 ===
--- generated: 70a51cea074e
+-- generated: d2dda7cd2244
 NS.RegisterNamedMob(78671, {
     name = "Palebelly Croaker",
     subtitle = "Frog",
@@ -7788,7 +7644,6 @@ NS.RegisterNamedMob(78671, {
     summary = [=[
         Palebelly Croakers are frogs located most commonly at the lakes of eastern Talador. They can be found at smaller ponds throughout the zone as well however.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158537,
@@ -7825,7 +7680,7 @@ NS.RegisterNamedMob(78671, {
 -- === END: 78671 ===
 
 -- === ENTRY: 87668 ===
--- generated: 42ecb3cfd225
+-- generated: 46d64e03238f
 NS.RegisterNamedMob(87668, {
     name = "Orumo the Observer",
     subtitle = "Beholder",
@@ -7841,7 +7696,6 @@ NS.RegisterNamedMob(87668, {
     summary = [=[
         Orumo the Observer is a beholder located at the Shattrath City in Talador. It requires five players, each to stand on a rune.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175212,
@@ -7879,7 +7733,7 @@ NS.RegisterNamedMob(87668, {
 -- === END: 87668 ===
 
 -- === ENTRY: 77741 ===
--- generated: 11af9ea1e788
+-- generated: e401a87489ec
 NS.RegisterNamedMob(77741, {
     name = "Ra'kahn",
     subtitle = "Tiger",
@@ -7895,7 +7749,6 @@ NS.RegisterNamedMob(77741, {
     summary = [=[
         Ra'kahn is a tiger found asleep inside a small cave on the north side of the mountain south of the Auchenai Precipice and north of the alternate Tomb of Lights in southern Talador. Side-step the Bounding Swipe to avoid getting stunned for 2 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162227,
@@ -7928,7 +7781,7 @@ NS.RegisterNamedMob(77741, {
 -- === END: 77741 ===
 
 -- === ENTRY: 80058 ===
--- generated: 7484f2d6c4f2
+-- generated: 8dbe054ba45c
 NS.RegisterNamedMob(80058, {
     name = "Ripgut",
     subtitle = "Saberon · Daggerjaw tribe",
@@ -7945,7 +7798,6 @@ NS.RegisterNamedMob(80058, {
     summary = [=[
         Ripgut is saberon found outside Fort Wrynn in Talador. He has a Fort Wrynn Laborer in his left hand, who will run back to the fort when saved.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177065,
@@ -7968,7 +7820,7 @@ NS.RegisterNamedMob(80058, {
 -- === END: 80058 ===
 
 -- === ENTRY: 78673 ===
--- generated: 53b73723f798
+-- generated: 0f3243c0e157
 NS.RegisterNamedMob(78673, {
     name = "Noxious Riverhopper",
     subtitle = "Frog",
@@ -7982,7 +7834,6 @@ NS.RegisterNamedMob(78673, {
         { "Status", "Killable" },
     },
     summary = [=[Noxious Riverhoppers are frogs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158806,
@@ -8019,7 +7870,7 @@ NS.RegisterNamedMob(78673, {
 -- === END: 78673 ===
 
 -- === ENTRY: 77051 ===
--- generated: 9083dc9be353
+-- generated: 2595da631103
 NS.RegisterNamedMob(77051, {
     name = "Vorpil Ribcleaver",
     subtitle = "Orc · alternate Shadow Council",
@@ -8037,7 +7888,6 @@ NS.RegisterNamedMob(77051, {
     summary = [=[
         Vorpil Ribcleaver is a member of the alternate Shadow Council. When aggroed, he transforms from a brown-skinned orc to a corrupted fel one, complete with demon wings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demonic Leap",
@@ -8107,7 +7957,7 @@ NS.RegisterNamedMob(79334, {
 -- === END: 79334 ===
 
 -- === ENTRY: 77684 ===
--- generated: c4e64de38b3d
+-- generated: 31fc93586c57
 NS.RegisterNamedMob(77684, {
     name = "Ra'tok the Hammer",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -8122,7 +7972,6 @@ NS.RegisterNamedMob(77684, {
         { "Status", "Killable" },
     },
     summary = [=[Ra'tok the Hammer is an orc located at the Orunai Coast in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158240,
@@ -8180,7 +8029,7 @@ NS.RegisterNamedMob(80532, {
 -- === END: 80532 ===
 
 -- === ENTRY: 77442 ===
--- generated: d1851127be28
+-- generated: 3b20f1cc65d1
 NS.RegisterNamedMob(77442, {
     name = "Nightslash Owl",
     subtitle = "Owl",
@@ -8194,7 +8043,6 @@ NS.RegisterNamedMob(77442, {
         { "Status", "Killable" },
     },
     summary = [=[Nightslash Owls are owls located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171180,
@@ -8218,7 +8066,7 @@ NS.RegisterNamedMob(77442, {
 -- === END: 77442 ===
 
 -- === ENTRY: 80313 ===
--- generated: 1bca4722e173
+-- generated: f110c4cf9d9d
 NS.RegisterNamedMob(80313, {
     name = "Peon (Mor'gran Logworks)",
     subtitle = "Orc · Iron Horde",
@@ -8233,7 +8081,6 @@ NS.RegisterNamedMob(80313, {
         { "Status", "Killable" },
     },
     summary = [=[Peons are located in Mor'gran Logworks in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31553,
@@ -8258,7 +8105,7 @@ NS.RegisterNamedMob(80313, {
 -- === END: 80313 ===
 
 -- === ENTRY: 86810 ===
--- generated: 9129fe8b6d31
+-- generated: 64040e5f05c7
 NS.RegisterNamedMob(86810, {
     name = "Protective Shimmerwing Moth",
     subtitle = "Moth",
@@ -8274,7 +8121,6 @@ NS.RegisterNamedMob(86810, {
     summary = [=[
         Protective Shimmerwing Moths are moths located in Talador. They hatch from Chrysalis spawned by Glimmerwing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163710,
@@ -8288,7 +8134,7 @@ NS.RegisterNamedMob(86810, {
 -- === END: 86810 ===
 
 -- === ENTRY: 79110 ===
--- generated: 4edd2a1ee8e4
+-- generated: 52cac74709cd
 NS.RegisterNamedMob(79110, {
     name = "Ravenous Mongrel",
     subtitle = "Skeletal hound · alternate Shadow Council",
@@ -8303,7 +8149,6 @@ NS.RegisterNamedMob(79110, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Mongrels are skeletal hounds located in Gul'rok in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171444,
@@ -8324,7 +8169,7 @@ NS.RegisterNamedMob(79110, {
 -- === END: 79110 ===
 
 -- === ENTRY: 79662 ===
--- generated: ebb1d737e81b
+-- generated: 5e0267dca813
 NS.RegisterNamedMob(79662, {
     name = "Riverwallow Calfling",
     subtitle = "Riverbeast",
@@ -8338,7 +8183,6 @@ NS.RegisterNamedMob(79662, {
         { "Status", "Killable" },
     },
     summary = [=[Riverwallow Calflings are riverbeasts found in eastern Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -8352,7 +8196,7 @@ NS.RegisterNamedMob(79662, {
 -- === END: 79662 ===
 
 -- === ENTRY: 84055 ===
--- generated: c41b7fcb2fea
+-- generated: 8f77be098089
 NS.RegisterNamedMob(84055, {
     name = "Sargerei Huntsman",
     subtitle = "Draenei · Sargerei",
@@ -8368,7 +8212,6 @@ NS.RegisterNamedMob(84055, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Huntsmen are draenei located at the Shattrath Port Authority in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82707,
@@ -8399,7 +8242,7 @@ NS.RegisterNamedMob(84055, {
 -- === END: 84055 ===
 
 -- === ENTRY: 84094 ===
--- generated: 30ecce8d199e
+-- generated: f6fede4591ba
 NS.RegisterNamedMob(84094, {
     name = "Sargerei Summoner (Talador)",
     subtitle = "Draenei · Sargerei, Burning Legion",
@@ -8418,7 +8261,6 @@ NS.RegisterNamedMob(84094, {
 
         They are accompanied by Vicious Felhunters, Vicious Observers, and Vicious Voidwalkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Summon Felhunter",
@@ -8455,7 +8297,7 @@ NS.RegisterNamedMob(84094, {
 -- === END: 84094 ===
 
 -- === ENTRY: 87250 ===
--- generated: ea8429fa659c
+-- generated: ee688f283321
 NS.RegisterNamedMob(87250, {
     name = "Sandreaver Matriarch",
     subtitle = "Sand reaver",
@@ -8468,7 +8310,6 @@ NS.RegisterNamedMob(87250, {
         { "Location", "Sunset Shore, Talador" },
     },
     summary = [=[Sandreaver Matriarchs are sand reavers located on the Sunset Shore in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163035,
@@ -8482,7 +8323,7 @@ NS.RegisterNamedMob(87250, {
 -- === END: 87250 ===
 
 -- === ENTRY: 91687 ===
--- generated: c4f8aa042073
+-- generated: 84f53a9634fa
 NS.RegisterNamedMob(91687, {
     name = "Sargerei Ravener",
     subtitle = "Draenei · Sargerei",
@@ -8497,7 +8338,6 @@ NS.RegisterNamedMob(91687, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Raveners are draenei located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Strikes",
@@ -8514,7 +8354,7 @@ NS.RegisterNamedMob(91687, {
 -- === END: 91687 ===
 
 -- === ENTRY: 86591 ===
--- generated: 6a3bad92207d
+-- generated: 6567c51de43e
 NS.RegisterNamedMob(86591, {
     name = "Rune Ritualist",
     subtitle = "Orc · alternate Shadow Council",
@@ -8530,7 +8370,6 @@ NS.RegisterNamedMob(86591, {
         { "Status", "Killable" },
     },
     summary = [=[Rune Ritualists are orcs located at the Sha'tari Skymesa in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176725,
@@ -8568,7 +8407,7 @@ NS.RegisterNamedMob(86591, {
 -- === END: 86591 ===
 
 -- === ENTRY: 91685 ===
--- generated: 2907c9823dd5
+-- generated: adc0785e2344
 NS.RegisterNamedMob(91685, {
     name = "Sargerei Punisher",
     subtitle = "Draenei · Sargerei",
@@ -8583,7 +8422,6 @@ NS.RegisterNamedMob(91685, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Punishers are draenei located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Felfire Slam",
@@ -8633,7 +8471,7 @@ NS.RegisterNamedMob(79506, {
 -- === END: 79506 ===
 
 -- === ENTRY: 83021 ===
--- generated: 3a1df7d03f42
+-- generated: 27e680a1216a
 NS.RegisterNamedMob(83021, {
     name = "Sargerei Fiendmaster",
     subtitle = "Draenei · Sargerei",
@@ -8648,7 +8486,6 @@ NS.RegisterNamedMob(83021, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Fiendmasters are draenei located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charm",
@@ -8673,7 +8510,7 @@ NS.RegisterNamedMob(83021, {
 -- === END: 83021 ===
 
 -- === ENTRY: 83011 ===
--- generated: 84db10225c2a
+-- generated: ee7ef125ad00
 NS.RegisterNamedMob(83011, {
     name = "Sargerei Soulspewer",
     subtitle = "Draenei · Sargerei",
@@ -8688,7 +8525,6 @@ NS.RegisterNamedMob(83011, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Soulspewers are draenei located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Funnel",
@@ -8782,7 +8618,7 @@ NS.RegisterNamedMob(84337, {
 -- === END: 84337 ===
 
 -- === ENTRY: 91686 ===
--- generated: e36ed386966b
+-- generated: d51ecc436214
 NS.RegisterNamedMob(91686, {
     name = "Sargerei Souldrainer",
     subtitle = "Draenei · Sargerei",
@@ -8797,7 +8633,6 @@ NS.RegisterNamedMob(91686, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Souldrainers are draenei located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Funnel",
@@ -8818,7 +8653,7 @@ NS.RegisterNamedMob(91686, {
 -- === END: 91686 ===
 
 -- === ENTRY: 83004 ===
--- generated: 45afa93f4f50
+-- generated: e837aecb2aea
 NS.RegisterNamedMob(83004, {
     name = "Sargerei Soul-Twister",
     subtitle = "Draenei · Sargerei",
@@ -8833,7 +8668,6 @@ NS.RegisterNamedMob(83004, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Soul-Twisters are draenei located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Draw Soul",
@@ -8958,7 +8792,7 @@ NS.RegisterNamedMob(86190, {
 -- === END: 86190 ===
 
 -- === ENTRY: 84334 ===
--- generated: 7165a6006fc2
+-- generated: b2a75e5a2870
 NS.RegisterNamedMob(84334, {
     name = "Sargerei Felbringer",
     subtitle = "Draenei · Sargerei",
@@ -8976,7 +8810,6 @@ NS.RegisterNamedMob(84334, {
     summary = [=[
         Sargerei Felbringers are draenei located in Talador. They also attack the Lunarfall and Frostwall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demonic Breath",
@@ -9026,7 +8859,7 @@ NS.RegisterNamedMob(84334, {
 -- === END: 84334 ===
 
 -- === ENTRY: 83020 ===
--- generated: 334c00804e8a
+-- generated: 87ae67634b62
 NS.RegisterNamedMob(83020, {
     name = "Sargerei Fiendspeaker",
     subtitle = "Draenei · Sargerei",
@@ -9041,7 +8874,6 @@ NS.RegisterNamedMob(83020, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Fiendspeakers are draenei located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Touch of Chaos",
@@ -9067,7 +8899,7 @@ NS.RegisterNamedMob(83020, {
 -- === END: 83020 ===
 
 -- === ENTRY: 87251 ===
--- generated: ccde99212cdb
+-- generated: cf344acddb3a
 NS.RegisterNamedMob(87251, {
     name = "Sandreaver",
     subtitle = "Sand reaver",
@@ -9081,7 +8913,6 @@ NS.RegisterNamedMob(87251, {
         { "Status", "Killable" },
     },
     summary = [=[Sandreavers are sand reavers located on the Sunset Shore in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163035,
@@ -9095,7 +8926,7 @@ NS.RegisterNamedMob(87251, {
 -- === END: 87251 ===
 
 -- === ENTRY: 79577 ===
--- generated: 372af3f1c3ce
+-- generated: 6eb450ee8e94
 NS.RegisterNamedMob(79577, {
     name = "Riverwallower",
     subtitle = "Riverbeast",
@@ -9109,7 +8940,6 @@ NS.RegisterNamedMob(79577, {
         { "Status", "Killable" },
     },
     summary = [=[Riverwallowers are riverbeasts found in eastern Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -9127,7 +8957,7 @@ NS.RegisterNamedMob(79577, {
 -- === END: 79577 ===
 
 -- === ENTRY: 78319 ===
--- generated: f070cf4a9270
+-- generated: 6825b0cc4aa2
 NS.RegisterNamedMob(78319, {
     name = "Shadow Militant",
     subtitle = "Orc · alternate Shadow Council",
@@ -9142,7 +8972,6 @@ NS.RegisterNamedMob(78319, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Militants are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171466,
@@ -9161,7 +8990,7 @@ NS.RegisterNamedMob(78319, {
 -- === END: 78319 ===
 
 -- === ENTRY: 84871 ===
--- generated: 15caae548019
+-- generated: 1c35e1cd5fd7
 NS.RegisterNamedMob(84871, {
     name = "Shadowbourne Felcaster",
     subtitle = "Orc · alternate Shadow Council",
@@ -9177,7 +9006,6 @@ NS.RegisterNamedMob(84871, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowbourne Felcasters are orcs located in alternate Shattrath City in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174729,
@@ -9228,7 +9056,7 @@ NS.RegisterNamedMob(84871, {
 -- === END: 84871 ===
 
 -- === ENTRY: 77426 ===
--- generated: 2dcff017f5de
+-- generated: d8548c6172b5
 NS.RegisterNamedMob(77426, {
     name = "Shadowborne Reverend",
     subtitle = "Orc · alternate Shadow Council",
@@ -9243,7 +9071,6 @@ NS.RegisterNamedMob(77426, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowborne Reverends are orcs located in Telmor in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Agony",
@@ -9286,7 +9113,7 @@ NS.RegisterNamedMob(77426, {
 -- === END: 77426 ===
 
 -- === ENTRY: shadow_pillager_talador ===
--- generated: 41d35a99ddcf
+-- generated: 91f7ca4f6ad6
 NS.RegisterNamedMob("shadow_pillager_talador", {
     name = "Shadow Pillager (Talador)",
     subtitle = "Orc · alternate Shadow Council",
@@ -9301,7 +9128,6 @@ NS.RegisterNamedMob("shadow_pillager_talador", {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Pillagers are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pillaging Flames",
@@ -9330,7 +9156,7 @@ NS.RegisterNamedMob("shadow_pillager_talador", {
 -- === END: shadow_pillager_talador ===
 
 -- === ENTRY: 77548 ===
--- generated: e33932bd2a30
+-- generated: bbd140c96370
 NS.RegisterNamedMob(77548, {
     name = "Shadowborne Dementor",
     subtitle = "Orc · alternate Shadow Council",
@@ -9346,7 +9172,6 @@ NS.RegisterNamedMob(77548, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowborne Dementors are orcs located in Gul'rok in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170825,
@@ -9411,7 +9236,7 @@ NS.RegisterNamedMob(79514, {
 -- === END: 79514 ===
 
 -- === ENTRY: 77794 ===
--- generated: bcb494e8e838
+-- generated: 8c15a5c2ac3f
 NS.RegisterNamedMob(77794, {
     name = "Shadow Council Summoner",
     subtitle = "Orc · alternate Shadow Council",
@@ -9426,7 +9251,6 @@ NS.RegisterNamedMob(77794, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Council Summoners are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170825,
@@ -9445,7 +9269,7 @@ NS.RegisterNamedMob(77794, {
 -- === END: 77794 ===
 
 -- === ENTRY: 84445 ===
--- generated: fc00aef5d766
+-- generated: fa5da6582fef
 NS.RegisterNamedMob(84445, {
     name = "Shadowflame Familiar",
     subtitle = "Imp",
@@ -9462,7 +9286,6 @@ NS.RegisterNamedMob(84445, {
     summary = [=[
         Shadowflame Familiars are imps summoned by Warlock Ritualists and Insidious Defilers in Talador and by Magril the Seer in Tanaan Jungle. They are also summoned by Imp Seers and Imp Charmers during the invasions of the Lunarfall and Frostwall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169020,
@@ -9482,7 +9305,7 @@ NS.RegisterNamedMob(84445, {
 -- === END: 84445 ===
 
 -- === ENTRY: 79558 ===
--- generated: 96f8fdf6fe3f
+-- generated: 4dc1075218ec
 NS.RegisterNamedMob(79558, {
     name = "Shattered Hand Captain (Talador)",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -9497,7 +9320,6 @@ NS.RegisterNamedMob(79558, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Captains are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175098,
@@ -9516,7 +9338,7 @@ NS.RegisterNamedMob(79558, {
 -- === END: 79558 ===
 
 -- === ENTRY: 78202 ===
--- generated: 538a240325e6
+-- generated: 1df0187a3c23
 NS.RegisterNamedMob(78202, {
     name = "Shadow Council Pyromancer",
     subtitle = "Orc · alternate Shadow Council",
@@ -9533,7 +9355,6 @@ NS.RegisterNamedMob(78202, {
     summary = [=[
         Shadow Council Pyromancers are orcs found within the Burning Front of Talador. They have been tasked with invading alternate Auchindoun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169159,
@@ -9603,7 +9424,7 @@ NS.RegisterNamedMob(84448, {
 -- === END: 84448 ===
 
 -- === ENTRY: 76685 ===
--- generated: 261802edcaad
+-- generated: d9449b5686d4
 NS.RegisterNamedMob(76685, {
     name = "Sharpfang Stalker",
     subtitle = "Tiger",
@@ -9617,7 +9438,6 @@ NS.RegisterNamedMob(76685, {
         { "Status", "Killable" },
     },
     summary = [=[Sharpfang Stalkers are tigers located between Gul'rok and Court of Souls in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162244,
@@ -9640,7 +9460,7 @@ NS.RegisterNamedMob(76685, {
 -- === END: 76685 ===
 
 -- === ENTRY: 76663 ===
--- generated: 264370690347
+-- generated: 284d8da8e01f
 NS.RegisterNamedMob(76663, {
     name = "Shadow Infiltrator",
     subtitle = "Orc · alternate Shadow Council",
@@ -9655,7 +9475,6 @@ NS.RegisterNamedMob(76663, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Infiltrator is an orc located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Strikes",
@@ -9700,7 +9519,7 @@ NS.RegisterNamedMob(82930, {
 -- === END: 82930 ===
 
 -- === ENTRY: 77973 ===
--- generated: 92552f74fd56
+-- generated: d7e6909672f2
 NS.RegisterNamedMob(77973, {
     name = "Shadow Guardian",
     subtitle = "Orc · alternate Shadow Council",
@@ -9715,7 +9534,6 @@ NS.RegisterNamedMob(77973, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Guardians are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170371,
@@ -9763,7 +9581,7 @@ NS.RegisterNamedMob(88996, {
 -- === END: 88996 ===
 
 -- === ENTRY: 77673 ===
--- generated: fb902cce5c33
+-- generated: e31f1b428fee
 NS.RegisterNamedMob(77673, {
     name = "Shadow Raider",
     subtitle = "Orc · alternate Shadow Council",
@@ -9778,7 +9596,6 @@ NS.RegisterNamedMob(77673, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Raiders are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171459,
@@ -9797,7 +9614,7 @@ NS.RegisterNamedMob(77673, {
 -- === END: 77673 ===
 
 -- === ENTRY: 88047 ===
--- generated: b46b45003f06
+-- generated: 832f454d60fe
 NS.RegisterNamedMob(88047, {
     name = "Shadowflame Scamp",
     subtitle = "Imp",
@@ -9811,7 +9628,6 @@ NS.RegisterNamedMob(88047, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowflame Scamps are imps summoned by Gug'tol at the Shattrath Commons in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169020,
@@ -9827,7 +9643,7 @@ NS.RegisterNamedMob(88047, {
 -- === END: 88047 ===
 
 -- === ENTRY: 86529 ===
--- generated: 2c6015b38aea
+-- generated: 3e494f950630
 NS.RegisterNamedMob(86529, {
     name = "Shadowflame Fiend",
     subtitle = "Imp · Burning Legion",
@@ -9844,7 +9660,6 @@ NS.RegisterNamedMob(86529, {
     summary = [=[
         Shadowflame Fiends are imps found at the Shattrath City Center and Sha'tar Way Station in Talador. Some of them are minions of Sargerei Fiendmasters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169009,
@@ -9865,7 +9680,7 @@ NS.RegisterNamedMob(86529, {
 -- === END: 86529 ===
 
 -- === ENTRY: 79543 ===
--- generated: dad5921a1be1
+-- generated: db8f3ef9729a
 NS.RegisterNamedMob(79543, {
     name = "Shirzir",
     subtitle = "Observer · Burning Legion",
@@ -9880,7 +9695,6 @@ NS.RegisterNamedMob(79543, {
         { "Status", "Killable" },
     },
     summary = [=[Shirzir is an observer located in the Tomb of Souls in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169902,
@@ -9921,7 +9735,7 @@ NS.RegisterNamedMob(79543, {
 -- === END: 79543 ===
 
 -- === ENTRY: 86549 ===
--- generated: 0d68d31417fe
+-- generated: a130dcce9b4a
 NS.RegisterNamedMob(86549, {
     name = "Steeltusk",
     subtitle = "Elekk · Iron Horde",
@@ -9939,7 +9753,6 @@ NS.RegisterNamedMob(86549, {
     summary = [=[
         Steeltusk is an elekk found at a ruined Frostwolf clan camp southeast of the Mor'gran Logworks in northeastern Talador. With the armored elekk is Gokrum Wolfgrinder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175626,
@@ -9975,7 +9788,7 @@ NS.RegisterNamedMob(86549, {
 -- === END: 86549 ===
 
 -- === ENTRY: 78346 ===
--- generated: d5b3a4f95522
+-- generated: b89daf84e87a
 NS.RegisterNamedMob(78346, {
     name = "Kaelynara Sunchaser",
     subtitle = "Blood elf",
@@ -9994,7 +9807,6 @@ NS.RegisterNamedMob(78346, {
 
         Astalor sent Kaelynara back to Azeroth with a coldly-worded letter, but she instead took over the Jorune Mine with the intention of absorbing the great magical power there. Archmage Elandra of the Kirin Tor and Manduil Skycaller of the Sunsworn both arrived to stop her, the latter to ensure her actions don't cost the Sunsworn the trust of the Auchenai.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170365,
@@ -10024,7 +9836,7 @@ NS.RegisterNamedMob(78346, {
 -- === END: 78346 ===
 
 -- === ENTRY: 75986 ===
--- generated: b0b1273099bf
+-- generated: ca9f1ba55438
 NS.RegisterNamedMob(75986, {
     name = "Ketya Shrediron",
     subtitle = "Goblin · Blackfuse Company, Iron Horde",
@@ -10043,7 +9855,6 @@ NS.RegisterNamedMob(75986, {
 
         She made new iron shredders, but they became a menace to Iron Horde soldiers. alternate Orgrim Doomhammer ordered her to decommission the prototype and store it out of the way until she had worked out the kinks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160189,
@@ -10095,7 +9906,7 @@ NS.RegisterNamedMob(86507, {
 -- === END: 86507 ===
 
 -- === ENTRY: 79923 ===
--- generated: 0c1caa7ed45e
+-- generated: 12066b62f178
 NS.RegisterNamedMob(79923, {
     name = "Shimmerwing Mothling",
     subtitle = "Moth",
@@ -10111,7 +9922,6 @@ NS.RegisterNamedMob(79923, {
     summary = [=[
         Shimmerwing Mothlings are moths found most commonly in northeastern Talador. They are often found flying in groups.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163710,
@@ -10148,7 +9958,7 @@ NS.RegisterNamedMob(51015, {
 -- === END: 51015 ===
 
 -- === ENTRY: 82997 ===
--- generated: c437a5a262f2
+-- generated: eaae55471a2d
 NS.RegisterNamedMob(82997, {
     name = "Sinful Madame",
     subtitle = "Shivarra · Burning Legion",
@@ -10163,7 +9973,6 @@ NS.RegisterNamedMob(82997, {
         { "Status", "Killable" },
     },
     summary = [=[Sinful Madames are shivarra located at the Sha'tari Skymesa in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168986,
@@ -10189,7 +9998,7 @@ NS.RegisterNamedMob(82997, {
 -- === END: 82997 ===
 
 -- === ENTRY: 88072 ===
--- generated: fd83f1c5085b
+-- generated: aa647b3f0f1c
 NS.RegisterNamedMob(88072, {
     name = "Archmagus Tekar",
     subtitle = "Draenei",
@@ -10203,7 +10012,6 @@ NS.RegisterNamedMob(88072, {
         { "Status", "Killable" },
     },
     summary = [=[Archmagus Tekar is a draenei located at alternate Shattrath City in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170365,
@@ -10275,7 +10083,7 @@ NS.RegisterNamedMob(79330, {
 -- === END: 79330 ===
 
 -- === ENTRY: 87268 ===
--- generated: 16d761065355
+-- generated: 0dac490e2230
 NS.RegisterNamedMob(87268, {
     name = "Sunset Crawler",
     subtitle = "Crab",
@@ -10289,7 +10097,6 @@ NS.RegisterNamedMob(87268, {
         { "Status", "Killable" },
     },
     summary = [=[Sunset Crawlers are crabs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120468,
@@ -10328,7 +10135,7 @@ NS.RegisterNamedMob(78873, {
 -- === END: 78873 ===
 
 -- === ENTRY: 77634 ===
--- generated: 1c34e2efa862
+-- generated: fcdde1b26a9a
 NS.RegisterNamedMob(77634, {
     name = "Taladorantula",
     subtitle = "Bone spider",
@@ -10342,7 +10149,6 @@ NS.RegisterNamedMob(77634, {
         { "Status", "Killable" },
     },
     summary = [=[Taladorantula is a bone spider located at Deathweb Hollow in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172913,
@@ -10367,7 +10173,7 @@ NS.RegisterNamedMob(77634, {
 -- === END: 77634 ===
 
 -- === ENTRY: 76745 ===
--- generated: 524de9ffec67
+-- generated: 78f475c46366
 NS.RegisterNamedMob(76745, {
     name = "Tagar Spinebreaker (alternate universe)",
     subtitle = "Orc · alternate Shadow Council",
@@ -10384,7 +10190,6 @@ NS.RegisterNamedMob(76745, {
     summary = [=[
         Tagar Spinebreaker is an orc member of the alternate Shadow Council, who accompanied Teron'gor into the alternate Tomb of Lights. He is killed while defending Teron'gor against the adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155513,
@@ -10416,7 +10221,7 @@ NS.RegisterNamedMob(76745, {
 -- === END: 76745 ===
 
 -- === ENTRY: 79910 ===
--- generated: 12e914be9551
+-- generated: 4436d697d555
 NS.RegisterNamedMob(79910, {
     name = "Shimmerwing Moth (Talador)",
     subtitle = "Moth",
@@ -10430,7 +10235,6 @@ NS.RegisterNamedMob(79910, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmerwing Moths are moths found most commonly in northeastern Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163710,
@@ -10444,7 +10248,7 @@ NS.RegisterNamedMob(79910, {
 -- === END: 79910 ===
 
 -- === ENTRY: 76687 ===
--- generated: 4044df538dac
+-- generated: cf5c7c3d489c
 NS.RegisterNamedMob(76687, {
     name = "Sher'khaan",
     subtitle = "Tiger",
@@ -10458,7 +10262,6 @@ NS.RegisterNamedMob(76687, {
         { "Status", "Killable" },
     },
     summary = [=[Sher'khaan is a tiger located at upper Gul'rok in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161222,
@@ -10486,7 +10289,7 @@ NS.RegisterNamedMob(76687, {
 -- === END: 76687 ===
 
 -- === ENTRY: 79746 ===
--- generated: ad054f0c48a5
+-- generated: 4bac7a991be8
 NS.RegisterNamedMob(79746, {
     name = "Teroclaw",
     subtitle = "Teroclaw",
@@ -10500,7 +10303,6 @@ NS.RegisterNamedMob(79746, {
         { "Status", "Killable" },
     },
     summary = [=[Teroclaws are teroclaws located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162922,
@@ -10526,7 +10328,7 @@ NS.RegisterNamedMob(79746, {
 -- === END: 79746 ===
 
 -- === ENTRY: 86600 ===
--- generated: 72ece403047a
+-- generated: 590b8550aa96
 NS.RegisterNamedMob(86600, {
     name = "Soul Guardian",
     subtitle = "Orc · alternate Shadow Council",
@@ -10541,7 +10343,6 @@ NS.RegisterNamedMob(86600, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Guardians are orcs located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173548,
@@ -10571,7 +10372,7 @@ NS.RegisterNamedMob(86600, {
 -- === END: 86600 ===
 
 -- === ENTRY: 76968 ===
--- generated: 12ce21600a0d
+-- generated: d1ff00efa8e2
 NS.RegisterNamedMob(76968, {
     name = "Sultry Desecrator",
     subtitle = "Shivarra · Burning Legion",
@@ -10586,7 +10387,6 @@ NS.RegisterNamedMob(76968, {
         { "Status", "Killable" },
     },
     summary = [=[Sultry Desecrators are shivarra found inside the cave at Deathweb Hollow in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168985,
@@ -10640,7 +10440,7 @@ NS.RegisterNamedMob(84099, {
 -- === END: 84099 ===
 
 -- === ENTRY: 77776 ===
--- generated: 9046355e4922
+-- generated: c145be40dcd0
 NS.RegisterNamedMob(77776, {
     name = "Wandering Vindicator",
     subtitle = "Draenei · alternate Vindicators",
@@ -10657,7 +10457,6 @@ NS.RegisterNamedMob(77776, {
     summary = [=[
         The Wandering Vindicator is a draenei ghost found in northeastern Talador, circling the path southwest of Vol'jin's Pride.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161479,
@@ -10699,7 +10498,7 @@ NS.RegisterNamedMob(77776, {
 -- === END: 77776 ===
 
 -- === ENTRY: 80294 ===
--- generated: e740002f6d52
+-- generated: 98cb47e6c8ec
 NS.RegisterNamedMob(80294, {
     name = "Vizier Vorgorsh",
     subtitle = "Ogre · alternate Gordunni clan, alternate Gorian Empire",
@@ -10714,7 +10513,6 @@ NS.RegisterNamedMob(80294, {
         { "Status", "Killable" },
     },
     summary = [=[Vizier Vorgorsh is an ogre located at Gordal Fortress in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164307,
@@ -10757,7 +10555,7 @@ NS.RegisterNamedMob(80294, {
 -- === END: 80294 ===
 
 -- === ENTRY: 84027 ===
--- generated: 7c9d52efe5a9
+-- generated: 5bb22c48183b
 NS.RegisterNamedMob(84027, {
     name = "Vicious Felhound",
     subtitle = "Skeletal hound",
@@ -10771,7 +10569,6 @@ NS.RegisterNamedMob(84027, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Felhounds are skeletal hounds located at the Shattrath Port Authority in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171444,
@@ -10789,7 +10586,7 @@ NS.RegisterNamedMob(84027, {
 -- === END: 84027 ===
 
 -- === ENTRY: 77387 ===
--- generated: a158319447d9
+-- generated: cc816f29409c
 NS.RegisterNamedMob(77387, {
     name = "Engineer Trak",
     subtitle = "Orc · alternate Blackrock clan, Iron Horde",
@@ -10804,7 +10601,6 @@ NS.RegisterNamedMob(77387, {
         { "Status", "Killable" },
     },
     summary = [=[Engineer Trak is an orc found in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163501,
@@ -10842,7 +10638,7 @@ NS.RegisterNamedMob(84095, {
 -- === END: 84095 ===
 
 -- === ENTRY: 86515 ===
--- generated: 2aaa09dfc387
+-- generated: e32d18d2764f
 NS.RegisterNamedMob(86515, {
     name = "Terrorwing Rider",
     subtitle = "Orc · alternate Shadow Council",
@@ -10857,7 +10653,6 @@ NS.RegisterNamedMob(86515, {
         { "Status", "Killable" },
     },
     summary = [=[Terrorwing Riders are orcs located at the Sha'tari Skymesa in Talador. They ride giant bats.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174880,
@@ -10892,7 +10687,7 @@ NS.RegisterNamedMob(86515, {
 -- === END: 86515 ===
 
 -- === ENTRY: 79920 ===
--- generated: 86c987eeeab6
+-- generated: 049e528f1d45
 NS.RegisterNamedMob(79920, {
     name = "Teroclaw Hen-Mother",
     subtitle = "Teroclaw",
@@ -10908,7 +10703,6 @@ NS.RegisterNamedMob(79920, {
     summary = [=[
         The Teroclaw Hen-Mother is a teroclaw located just west of alternate Auchindoun in Talador. She maintains several Teroclaw Nests while caring for the Teroclaw Chicks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161191,
@@ -10922,7 +10716,7 @@ NS.RegisterNamedMob(79920, {
 -- === END: 79920 ===
 
 -- === ENTRY: 91740 ===
--- generated: 71c99e9bc22b
+-- generated: 6f78f84f9f38
 NS.RegisterNamedMob(91740, {
     name = "Adept Vatrusta",
     subtitle = "Man'ari eredar · Sargerei",
@@ -10939,7 +10733,6 @@ NS.RegisterNamedMob(91740, {
     summary = [=[
         Adept Vatrusta is an eredar of the Sargerei defending the Desolation of Gorefiend in Talador. She and the Sargerei there accompanied Tyrant Velhari to retrieve Teron'gor-turned-Gorefiend from the depths of alternate Auchindoun for alternate Gul'dan, seeking to bring him back to alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrupted Touch",
@@ -10971,7 +10764,7 @@ NS.RegisterNamedMob(91740, {
 -- === END: 91740 ===
 
 -- === ENTRY: 79540 ===
--- generated: abd3f42f497c
+-- generated: dbb25a4183f1
 NS.RegisterNamedMob(79540, {
     name = "Tormenting Concubine",
     subtitle = "Sayaad · Burning Legion",
@@ -10986,7 +10779,6 @@ NS.RegisterNamedMob(79540, {
         { "Status", "Killable" },
     },
     summary = [=[Tormenting Concubines are sayaad located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Jealous Kiss",
@@ -11017,7 +10809,7 @@ NS.RegisterNamedMob(79540, {
 -- === END: 79540 ===
 
 -- === ENTRY: 77564 ===
--- generated: 87d7e4238e4d
+-- generated: 614f81259dc3
 NS.RegisterNamedMob(77564, {
     name = "Viperlash",
     subtitle = "Warp stalker",
@@ -11035,7 +10827,6 @@ NS.RegisterNamedMob(77564, {
         "Gorebound Beast-Tamer"
         Heedless of the beast-tamer's concerns, walk on in anyway (after killing the two beast-tamers for good measure), kill Viperlash, and the Bonechewer Spear will appear. Loot it to getthe Warpstalker-Scale Grips and 20-30 Garrison Resources.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174820,
@@ -11061,7 +10852,7 @@ NS.RegisterNamedMob(77564, {
 -- === END: 77564 ===
 
 -- === ENTRY: 77902 ===
--- generated: f16482b1c0b1
+-- generated: 1ad2f5c11888
 NS.RegisterNamedMob(77902, {
     name = "Tol'ressa",
     subtitle = "Shivarra · Shadow Council, Burning Legion",
@@ -11076,7 +10867,6 @@ NS.RegisterNamedMob(77902, {
         { "Status", "Killable" },
     },
     summary = [=[Tol'ressa is a shivarra in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demonic Blast",
@@ -11110,7 +10900,7 @@ NS.RegisterNamedMob(77902, {
 -- === END: 77902 ===
 
 -- === ENTRY: 80053 ===
--- generated: 760602cf02aa
+-- generated: 3e2e3831f7ee
 NS.RegisterNamedMob(80053, {
     name = "Vicegnaw",
     subtitle = "Saberon",
@@ -11124,7 +10914,6 @@ NS.RegisterNamedMob(80053, {
         { "Status", "Killable" },
     },
     summary = [=[Vicegnaw is saberon found outside Daggerjaw Intrusion in the Talador. He has kidnapped a peon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -11145,7 +10934,7 @@ NS.RegisterNamedMob(80053, {
 -- === END: 80053 ===
 
 -- === ENTRY: 86838 ===
--- generated: e597b1f19a36
+-- generated: 4c6c746fd0e7
 NS.RegisterNamedMob(86838, {
     name = "Terrorwing Commander",
     subtitle = "Orc · alternate Shadow Council",
@@ -11161,7 +10950,6 @@ NS.RegisterNamedMob(86838, {
         { "Status", "Killable" },
     },
     summary = [=[Terrorwing Commanders are orcs located at the Sha'tari Skymesa in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174880,
@@ -11186,7 +10974,7 @@ NS.RegisterNamedMob(86838, {
 -- === END: 86838 ===
 
 -- === ENTRY: 86192 ===
--- generated: a72335df7d14
+-- generated: 60b60e28d7f4
 NS.RegisterNamedMob(86192, {
     name = "Wandering Eye (observer)",
     subtitle = "Observer · Burning Legion",
@@ -11201,7 +10989,6 @@ NS.RegisterNamedMob(86192, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Eyes are observers located at the Sha'tar Way Station in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169902,
@@ -11243,7 +11030,7 @@ NS.RegisterNamedMob(84982, {
 -- === END: 84982 ===
 
 -- === ENTRY: 79752 ===
--- generated: 80b36e954a3a
+-- generated: 2733ce11757d
 NS.RegisterNamedMob(79752, {
     name = "Teroclaw Chick",
     subtitle = "Teroclaw",
@@ -11258,7 +11045,6 @@ NS.RegisterNamedMob(79752, {
         { "Status", "Killable" },
     },
     summary = [=[Teroclaw Chicks are teroclaws located throughout Talador. They are often found near Teroclaw Nests.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162921,
@@ -11274,7 +11060,7 @@ NS.RegisterNamedMob(79752, {
 -- === END: 79752 ===
 
 -- === ENTRY: 77407 ===
--- generated: 81892f2c0da0
+-- generated: 0cff034d72ce
 NS.RegisterNamedMob(77407, {
     name = "Twisted Memory",
     subtitle = "Voidlord",
@@ -11291,7 +11077,6 @@ NS.RegisterNamedMob(77407, {
     summary = [=[
         Twisted Memories are voidlords found while inside the spirit realm on Duskfall Island in Talador during Aruumel's Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157176,
@@ -11307,7 +11092,7 @@ NS.RegisterNamedMob(77407, {
 -- === END: 77407 ===
 
 -- === ENTRY: 79541 ===
--- generated: 9667f741bc23
+-- generated: 9f7b14192d12
 NS.RegisterNamedMob(79541, {
     name = "Voidspawned Phantasm",
     subtitle = "Arakkoa",
@@ -11323,7 +11108,6 @@ NS.RegisterNamedMob(79541, {
     summary = [=[
         Voidspawned Phantasms are ghostly arakkoa found near Zorka's Void Gates at Zorkra's Fall in Talador. They attack nearby Shattered Hand Grunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160698,
@@ -11337,7 +11121,7 @@ NS.RegisterNamedMob(79541, {
 -- === END: 79541 ===
 
 -- === ENTRY: 77434 ===
--- generated: 3139d980e412
+-- generated: f36bddbd81a4
 NS.RegisterNamedMob(77434, {
     name = "Zealous Fanatic",
     subtitle = "Orc · alternate Shadow Council",
@@ -11352,7 +11136,6 @@ NS.RegisterNamedMob(77434, {
         { "Status", "Killable" },
     },
     summary = [=[Zealous Fanatics are orcs located at alternate Telmor in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171331,
@@ -11412,7 +11195,7 @@ NS.RegisterNamedMob(86551, {
 -- === END: 86551 ===
 
 -- === ENTRY: 77529 ===
--- generated: 7ec35a5c303e
+-- generated: eb7c07b9f102
 NS.RegisterNamedMob(77529, {
     name = "Yazheera the Incinerator",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -11429,7 +11212,6 @@ NS.RegisterNamedMob(77529, {
     summary = [=[
         Yazheera the Incinerator is an orc found at the Archenon Siegeyard (on the rise, not down at sea level) in north-central Talador.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162078,
@@ -11465,7 +11247,7 @@ NS.RegisterNamedMob(77529, {
 -- === END: 77529 ===
 
 -- === ENTRY: 86140 ===
--- generated: 4adbff80cc15
+-- generated: 89d0fbcedb41
 NS.RegisterNamedMob(86140, {
     name = "Watchful Eye (Talador)",
     subtitle = "Observer · Burning Legion",
@@ -11480,7 +11262,6 @@ NS.RegisterNamedMob(86140, {
         { "Status", "Killable" },
     },
     summary = [=[Watchful Eyes are observers located in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Debilitation",
@@ -11575,7 +11356,7 @@ NS.RegisterNamedMob(79332, {
 -- === END: 79332 ===
 
 -- === ENTRY: 80292 ===
--- generated: 01b6114fa8f0
+-- generated: fcbf177647a0
 NS.RegisterNamedMob(80292, {
     name = "Vizier Zulmork",
     subtitle = "Ogre · alternate Gordunni clan, alternate Gorian Empire",
@@ -11590,7 +11371,6 @@ NS.RegisterNamedMob(80292, {
         { "Status", "Killable" },
     },
     summary = [=[Vizier Zulmork is an ogre located at Gordal Fortress in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164307,
@@ -11689,7 +11469,7 @@ NS.RegisterNamedMob(79705, {
 -- === END: 79705 ===
 
 -- === ENTRY: 82922 ===
--- generated: 0affea0adb75
+-- generated: b030ad6a64ee
 NS.RegisterNamedMob(82922, {
     name = "Xothear, the Destroyer",
     subtitle = "Wrathguard",
@@ -11703,7 +11483,6 @@ NS.RegisterNamedMob(82922, {
         { "Status", "Killable" },
     },
     summary = [=[Xothear, the Destroyer is a wrathguard located at the Beacon of Sha'tar in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177120,
@@ -11757,7 +11536,7 @@ NS.RegisterNamedMob(82922, {
 -- === END: 82922 ===
 
 -- === ENTRY: 79485 ===
--- generated: 9d129a785286
+-- generated: 329eb3a3fa75
 NS.RegisterNamedMob(79485, {
     name = "Talonpriest Zorkra",
     subtitle = "Arakkoa",
@@ -11773,7 +11552,6 @@ NS.RegisterNamedMob(79485, {
     summary = [=[
         Talonpriest Zorkra is an arakkoa located at Zorkra's Fall in Talador. She was apparently killed by the orcs just as she and her followers made it into Talador.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158830,
@@ -11845,7 +11623,7 @@ NS.RegisterNamedMob(80077, {
 -- === END: 80077 ===
 
 -- === ENTRY: 75294 ===
--- generated: 869309f54ff6
+-- generated: 7229c0d5ce8a
 NS.RegisterNamedMob(75294, {
     name = "Xanatos the Defiler",
     subtitle = "Nathrezim · Burning Legion",
@@ -11860,7 +11638,6 @@ NS.RegisterNamedMob(75294, {
         { "Status", "Killable" },
     },
     summary = [=[Xanatos the Defiler is a nathrezim located in Deathweb Hollow in Talador. He took Sha'tari (item).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175402,
@@ -11894,7 +11671,7 @@ NS.RegisterNamedMob(75294, {
 -- === END: 75294 ===
 
 -- === ENTRY: 75382 ===
--- generated: 3421adece144
+-- generated: 40d6240c4ad8
 NS.RegisterNamedMob(75382, {
     name = "Wrathguard Destroyer",
     subtitle = "Wrathguard · alternate Shadow Council, Burning Legion",
@@ -11909,7 +11686,6 @@ NS.RegisterNamedMob(75382, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Destroyers are wrathguard located in alternate Telmor in Talador.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Slam",
@@ -11970,7 +11746,7 @@ NS.RegisterNamedMob(86848, {
 -- === END: 86848 ===
 
 -- === ENTRY: 75745 ===
--- generated: 9f28950d8c20
+-- generated: 7cfc980b4dfb
 NS.RegisterNamedMob(75745, {
     name = "Warsong Overseer",
     subtitle = "Orc · alternate Warsong clan, Iron Horde",
@@ -11987,7 +11763,6 @@ NS.RegisterNamedMob(75745, {
     summary = [=[
         Warsong Overseers are orcs found riding on wolves at the Mor'gran Logworks and Orunai Coast in Talador.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166815,

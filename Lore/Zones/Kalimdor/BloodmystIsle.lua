@@ -61,7 +61,7 @@ NS.RegisterNamedMob(17713, {
 -- === END: 17713 ===
 
 -- === ENTRY: 17330 ===
--- generated: 602793a24896
+-- generated: 56610e540628
 NS.RegisterNamedMob(17330, {
     name = "Blacksilt Seer",
     subtitle = "Murloc · Blacksilt tribe",
@@ -76,7 +76,6 @@ NS.RegisterNamedMob(17330, {
         { "Status", "Killable" },
     },
     summary = [=[Blacksilt Seers are murlocs found in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12160,
@@ -130,7 +129,7 @@ NS.RegisterNamedMob(17329, {
 -- === END: 17329 ===
 
 -- === ENTRY: 17328 ===
--- generated: 469292711a37
+-- generated: e10495f2453d
 NS.RegisterNamedMob(17328, {
     name = "Blacksilt Shorestriker",
     subtitle = "Murloc · Blacksilt tribe",
@@ -144,7 +143,6 @@ NS.RegisterNamedMob(17328, {
         { "Location", "Bloodmyst Isle" },
     },
     summary = [=[Blacksilt Shorestrikers are murlocs found in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31290,
@@ -165,7 +163,7 @@ NS.RegisterNamedMob(17328, {
 -- === END: 17328 ===
 
 -- === ENTRY: 17320 ===
--- generated: c724f0e32250
+-- generated: 415034a5c4b9
 NS.RegisterNamedMob(17320, {
     name = "Bristlelimb Shaman",
     subtitle = "Furbolg · Bristlelimb tribe",
@@ -180,7 +178,6 @@ NS.RegisterNamedMob(17320, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlelimb Shaman are furbolgs found on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32967,
@@ -252,7 +249,7 @@ NS.RegisterNamedMob(17715, {
 -- === END: 17715 ===
 
 -- === ENTRY: 17702 ===
--- generated: e0336f7fb23f
+-- generated: 405e561dbb91
 NS.RegisterNamedMob(17702, {
     name = "High Chief Bristlelimb",
     subtitle = "Furbolg · Bristlelimb tribe",
@@ -269,7 +266,6 @@ NS.RegisterNamedMob(17702, {
     summary = [=[
         High Chief Bristlelimb is a furbolg found on Bloodmyst Isle, in the northern-most camp of the Bristlelimb Enclave. He will only appear after you have killed a few of the furbolgs in that camp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20753,
@@ -344,7 +340,7 @@ NS.RegisterNamedMob(17326, {
 -- === END: 17326 ===
 
 -- === ENTRY: 17327 ===
--- generated: 19c7ff5d88a8
+-- generated: 3259e947fb41
 NS.RegisterNamedMob(17327, {
     name = "Blacksilt Tidecaller",
     subtitle = "Murloc · Blacksilt tribe",
@@ -358,7 +354,6 @@ NS.RegisterNamedMob(17327, {
         { "Location", "Blacksilt Shore, Bloodmyst Isle" },
     },
     summary = [=[Blacksilt Tidecallers are murlocs found at Blacksilt Shore on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12550,
@@ -379,7 +374,7 @@ NS.RegisterNamedMob(17327, {
 -- === END: 17327 ===
 
 -- === ENTRY: 17321 ===
--- generated: 8a575875e58a
+-- generated: fb190dcdfe4b
 NS.RegisterNamedMob(17321, {
     name = "Bristlelimb Warrior",
     subtitle = "Furbolg · Bristlelimb tribe",
@@ -394,7 +389,6 @@ NS.RegisterNamedMob(17321, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlelimb Warriors are furbolgs found in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -480,7 +474,7 @@ NS.RegisterNamedMob(17525, {
 -- === END: 17525 ===
 
 -- === ENTRY: 17340 ===
--- generated: 3008949608bf
+-- generated: d5fc1ccd5e65
 NS.RegisterNamedMob(17340, {
     name = "Axxarien Shadowstalker",
     subtitle = "Satyr · Axxarien",
@@ -495,7 +489,6 @@ NS.RegisterNamedMob(17340, {
         { "Status", "Killable" },
     },
     summary = [=[Axxarien Shadowstalkers are satyrs found on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21068,
@@ -517,7 +510,7 @@ NS.RegisterNamedMob(17340, {
 -- === END: 17340 ===
 
 -- === ENTRY: 17342 ===
--- generated: 59ec9e629903
+-- generated: 554b74ca2a25
 NS.RegisterNamedMob(17342, {
     name = "Axxarien Hellcaller",
     subtitle = "Satyr · Axxarien",
@@ -532,7 +525,6 @@ NS.RegisterNamedMob(17342, {
         { "Status", "Killable" },
     },
     summary = [=[Axxarien Hellcallers are satyrs located in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11990,
@@ -556,7 +548,7 @@ NS.RegisterNamedMob(17342, {
 -- === END: 17342 ===
 
 -- === ENTRY: 210602 ===
--- generated: 83123d6f9307
+-- generated: 5adfb3f3a8bc
 NS.RegisterNamedMob(210602, {
     name = "Axxarien Fleshrender",
     subtitle = "Satyr · Axxarien",
@@ -571,7 +563,6 @@ NS.RegisterNamedMob(210602, {
         { "Status", "Killable" },
     },
     summary = [=[Axxarien Fleshrenders are satyrs located in Axxarien on Bloodmyst Isle before the Tishamaat.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432774,
@@ -596,7 +587,7 @@ NS.RegisterNamedMob(210602, {
 -- === END: 210602 ===
 
 -- === ENTRY: 210603 ===
--- generated: 623bdde17ad2
+-- generated: d089b0e7b7f9
 NS.RegisterNamedMob(210603, {
     name = "Axxarien Ragehide",
     subtitle = "Satyr · Axxarien",
@@ -611,7 +602,6 @@ NS.RegisterNamedMob(210603, {
         { "Status", "Killable" },
     },
     summary = [=[Axxarien Ragehides are satyrs located in Axxarien on Bloodmyst Isle before the Tishamaat.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432671,
@@ -645,7 +635,7 @@ NS.RegisterNamedMob(210603, {
 -- === END: 210603 ===
 
 -- === ENTRY: 17661 ===
--- generated: 7a58bd22a799
+-- generated: 2ed3b99a3981
 NS.RegisterNamedMob(17661, {
     name = "Deathclaw",
     subtitle = "Plagued bear",
@@ -661,7 +651,6 @@ NS.RegisterNamedMob(17661, {
     summary = [=[
         Deathclaw is a plagued bear located on Bloodmyst Isle. He is the first possible tameable plagued bear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31279,
@@ -706,7 +695,7 @@ NS.RegisterNamedMob(17527, {
 -- === END: 17527 ===
 
 -- === ENTRY: 17352 ===
--- generated: fee2f23dba66
+-- generated: 4c36ef6c6b6a
 NS.RegisterNamedMob(17352, {
     name = "Corrupted Treant",
     subtitle = "Corrupted treant",
@@ -720,7 +709,6 @@ NS.RegisterNamedMob(17352, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Treants can be found on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5810,
@@ -749,7 +737,7 @@ NS.RegisterNamedMob(17352, {
 -- === END: 17352 ===
 
 -- === ENTRY: 17348 ===
--- generated: b75789bc23b4
+-- generated: e02b5144eda8
 NS.RegisterNamedMob(17348, {
     name = "Elder Brown Bear",
     subtitle = "Brown bear",
@@ -763,7 +751,6 @@ NS.RegisterNamedMob(17348, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Brown Bears are brown bears found throughout Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31279,
@@ -781,7 +768,7 @@ NS.RegisterNamedMob(17348, {
 -- === END: 17348 ===
 
 -- === ENTRY: 17322 ===
--- generated: 542a247ed9e7
+-- generated: 2c2ad3572d0f
 NS.RegisterNamedMob(17322, {
     name = "Infected Wildkin",
     subtitle = "Wildkin",
@@ -794,7 +781,6 @@ NS.RegisterNamedMob(17322, {
         { "Location", "Ragefeather Ridge, Bloodmyst Isle" },
     },
     summary = [=[Infected Wildkin are wildkin found at Ragefeather Ridge in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31282,
@@ -808,7 +794,7 @@ NS.RegisterNamedMob(17322, {
 -- === END: 17322 ===
 
 -- === ENTRY: 17496 ===
--- generated: 01fabc0219c1
+-- generated: f705b76963e7
 NS.RegisterNamedMob(17496, {
     name = "Cruelfin",
     subtitle = "Murloc · Blacksilt",
@@ -823,7 +809,6 @@ NS.RegisterNamedMob(17496, {
         { "Status", "Killable" },
     },
     summary = [=[Cruelfin is a murloc located in Blacksilt Shore on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32971,
@@ -853,7 +838,7 @@ NS.RegisterNamedMob(17496, {
 -- === END: 17496 ===
 
 -- === ENTRY: 17353 ===
--- generated: 89647d790c32
+-- generated: ec0e3301a3a9
 NS.RegisterNamedMob(17353, {
     name = "Corrupted Stomper",
     subtitle = "Corrupted treant",
@@ -867,7 +852,6 @@ NS.RegisterNamedMob(17353, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Stompers are corrupted treants that roam around Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31277,
@@ -900,7 +884,7 @@ NS.RegisterNamedMob(17324, {
 -- === END: 17324 ===
 
 -- === ENTRY: 22060 ===
--- generated: 7f759f6d679f
+-- generated: 9ac29d91e644
 NS.RegisterNamedMob(22060, {
     name = "Fenissa the Assassin",
     subtitle = "Blood elf · Sunhawk",
@@ -916,7 +900,6 @@ NS.RegisterNamedMob(22060, {
     summary = [=[
         Fenissa the Assassin is a rare mob blood elf found patrolling in the Cryo-Core and Vector Coil regions of Bloodmyst Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30981,
@@ -993,7 +976,7 @@ NS.RegisterNamedMob(17664, {
 -- === END: 17664 ===
 
 -- === ENTRY: 17347 ===
--- generated: 007c2e4c3f92
+-- generated: 0b0c8aa87228
 NS.RegisterNamedMob(17347, {
     name = "Grizzled Brown Bear",
     subtitle = "Brown bear",
@@ -1012,7 +995,6 @@ NS.RegisterNamedMob(17347, {
 
         One can be seen as a trophy next to Izaik Kadarov outside the Caverns of Time in Tanaris during the Bronze Celebration.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31279,
@@ -1026,7 +1008,7 @@ NS.RegisterNamedMob(17347, {
 -- === END: 17347 ===
 
 -- === ENTRY: 17358 ===
--- generated: c578baf2df19
+-- generated: 48151ab6a040
 NS.RegisterNamedMob(17358, {
     name = "Fouled Water Spirit",
     subtitle = "Water elemental",
@@ -1040,7 +1022,6 @@ NS.RegisterNamedMob(17358, {
         { "Status", "Killable" },
     },
     summary = [=[Fouled Water Spirits are water elementals found on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31281,
@@ -1082,7 +1063,7 @@ NS.RegisterNamedMob(17323, {
 -- === END: 17323 ===
 
 -- === ENTRY: 210395 ===
--- generated: 05079a64eeb4
+-- generated: be617a6cf03c
 NS.RegisterNamedMob(210395, {
     name = "Corrupted Grizzly",
     subtitle = "Bear",
@@ -1098,7 +1079,6 @@ NS.RegisterNamedMob(210395, {
     summary = [=[
         Corrupted Grizzlies are bears located in and around Middenvale on Bloodmyst Isle during the draenei heritage questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432549,
@@ -1125,7 +1105,7 @@ NS.RegisterNamedMob(210395, {
 -- === END: 210395 ===
 
 -- === ENTRY: 210397 ===
--- generated: 7a00e2c36c8e
+-- generated: 58e16aba4657
 NS.RegisterNamedMob(210397, {
     name = "Infected Nightsaber",
     subtitle = "Nightsaber",
@@ -1141,7 +1121,6 @@ NS.RegisterNamedMob(210397, {
     summary = [=[
         Infected Nightsabers are nightsabers located in and around Middenvale on Bloodmyst Isle during the draenei heritage questline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432551,
@@ -1189,7 +1168,7 @@ NS.RegisterNamedMob(221598, {
 -- === END: 221598 ===
 
 -- === ENTRY: 213537 ===
--- generated: fe9d147f0cc3
+-- generated: 4abfa97f54b9
 NS.RegisterNamedMob(213537, {
     name = "Corrupting Servant",
     subtitle = "Imp · Nazzivus",
@@ -1204,7 +1183,6 @@ NS.RegisterNamedMob(213537, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupting Servants are imps located in Nazzivian on Bloodmyst Isle before the Tishamaat.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449756,
@@ -1218,7 +1196,7 @@ NS.RegisterNamedMob(213537, {
 -- === END: 213537 ===
 
 -- === ENTRY: 17592 ===
--- generated: b8674b0e6733
+-- generated: 460f6e4acaaa
 NS.RegisterNamedMob(17592, {
     name = "Razormaw",
     subtitle = "Ghost · Black dragonflight",
@@ -1237,7 +1215,6 @@ NS.RegisterNamedMob(17592, {
 
         He is summoned by using the Bundle of Dragon Bones, provided by Prince Toreth, on the Ever-burning Pyre.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8873,
@@ -1277,7 +1254,7 @@ NS.RegisterNamedMob(17592, {
 -- === END: 17592 ===
 
 -- === ENTRY: 17610 ===
--- generated: a043b68b3924
+-- generated: d0dda29ab7e8
 NS.RegisterNamedMob(17610, {
     name = "Sunhawk Agent",
     subtitle = "Blood elf",
@@ -1291,7 +1268,6 @@ NS.RegisterNamedMob(17610, {
         { "Status", "Killable" },
     },
     summary = [=[Sunhawk Agent are blood elves found around the Vector Coil on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -1328,7 +1304,7 @@ NS.RegisterNamedMob(17610, {
 -- === END: 17610 ===
 
 -- === ENTRY: 17523 ===
--- generated: 0815c895f7c4
+-- generated: 905bcbf964e5
 NS.RegisterNamedMob(17523, {
     name = "Myst Leecher",
     subtitle = "Spider",
@@ -1341,7 +1317,6 @@ NS.RegisterNamedMob(17523, {
         { "Location", "Amberweb Pass, Bloodmyst Isle" },
     },
     summary = [=[Myst Leechers are spiders found in Amberweb Pass in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31288,
@@ -1361,7 +1336,7 @@ NS.RegisterNamedMob(17523, {
 -- === END: 17523 ===
 
 -- === ENTRY: 17346 ===
--- generated: 45a26248747f
+-- generated: b5919983a7d3
 NS.RegisterNamedMob(17346, {
     name = "Mutated Tangler",
     subtitle = "Orchid",
@@ -1375,7 +1350,6 @@ NS.RegisterNamedMob(17346, {
         { "Status", "Killable" },
     },
     summary = [=[Mutated Tanglers are orchids found on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31287,
@@ -1461,7 +1435,7 @@ NS.RegisterNamedMob(17337, {
 -- === END: 17337 ===
 
 -- === ENTRY: 17678 ===
--- generated: 87f9d4774a22
+-- generated: c1ecdf8e4f06
 NS.RegisterNamedMob(17678, {
     name = "Sironas",
     subtitle = "Burning Legion",
@@ -1477,7 +1451,6 @@ NS.RegisterNamedMob(17678, {
     summary = [=[
         Sironas is a man'ari eredar who was responsible for the crash of the Exodar. As the leader of the Sunhawk blood elves, she led a campaign across Azuremyst Isles to capture the Exodar, enslave the naaru O'ros, and transform the draenei into demons. After her defeat at the Vector Coil, she returned from the Twisting Nether years later, now as a doommaiden, and attempted once more to corrupt Bloodmyst Isle and claim the souls of her former kin. She was ultimately defeated at the hand of Prophet Velen and his allies before she could assault the Exodar during the Tishamaat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8282,
@@ -1545,7 +1518,7 @@ NS.RegisterNamedMob(17678, {
 -- === END: 17678 ===
 
 -- === ENTRY: 17350 ===
--- generated: 0cf5af247e49
+-- generated: 21d571672cd4
 NS.RegisterNamedMob(17350, {
     name = "Royal Blue Flutterer",
     subtitle = "Moth",
@@ -1559,7 +1532,6 @@ NS.RegisterNamedMob(17350, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Blue Flutterers are moths found on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36332,
@@ -1577,7 +1549,7 @@ NS.RegisterNamedMob(17350, {
 -- === END: 17350 ===
 
 -- === ENTRY: 17339 ===
--- generated: 3d73f695843f
+-- generated: cd2166a017d8
 NS.RegisterNamedMob(17339, {
     name = "Nazzivus Felsworn",
     subtitle = "Satyr · Nazzivus",
@@ -1592,7 +1564,6 @@ NS.RegisterNamedMob(17339, {
         { "Status", "Killable" },
     },
     summary = [=[Nazzivus Felsworns are satyrs found in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11962,
@@ -1669,7 +1640,7 @@ NS.RegisterNamedMob(17524, {
 -- === END: 17524 ===
 
 -- === ENTRY: 17522 ===
--- generated: 85775fafbea6
+-- generated: 12ba9b79e595
 NS.RegisterNamedMob(17522, {
     name = "Myst Spinner",
     subtitle = "Spider",
@@ -1683,7 +1654,6 @@ NS.RegisterNamedMob(17522, {
         { "Status", "Killable" },
     },
     summary = [=[Myst Spinners are spiders located in Amberweb Pass in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31288,
@@ -1818,7 +1788,7 @@ NS.RegisterNamedMob("ravager_hatchling", {
 -- === END: ravager_hatchling ===
 
 -- === ENTRY: 210590 ===
--- generated: 4713102a9495
+-- generated: e2265ba7e0ab
 NS.RegisterNamedMob(210590, {
     name = "Nazzivus Felcaller",
     subtitle = "Satyr · Nazzivus",
@@ -1833,7 +1803,6 @@ NS.RegisterNamedMob(210590, {
         { "Status", "Killable" },
     },
     summary = [=[Nazzivus Felcallers are satyrs located in Nazzivian on Bloodmyst Isle before the Tishamaat.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423413,
@@ -1861,7 +1830,7 @@ NS.RegisterNamedMob(210590, {
 -- === END: 210590 ===
 
 -- === ENTRY: 210589 ===
--- generated: 3da49a9a31df
+-- generated: cd39f4ea190a
 NS.RegisterNamedMob(210589, {
     name = "Nazzivus Darkblade",
     subtitle = "Satyr · Nazzivus",
@@ -1876,7 +1845,6 @@ NS.RegisterNamedMob(210589, {
         { "Status", "Killable" },
     },
     summary = [=[Nazzivus Darkblades are satyrs located in Nazzivian on Bloodmyst Isle before the Tishamaat.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432597,
@@ -2014,7 +1982,7 @@ NS.RegisterNamedMob(17331, {
 -- === END: 17331 ===
 
 -- === ENTRY: 17604 ===
--- generated: 43e6ea09f976
+-- generated: b37ee3e35c45
 NS.RegisterNamedMob(17604, {
     name = "Sunhawk Spy",
     subtitle = "Blood elf · Sunhawk",
@@ -2029,7 +1997,6 @@ NS.RegisterNamedMob(17604, {
         { "Status", "Killable" },
     },
     summary = [=[Sunhawk Spies are blood elves found in Bladewood on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -2057,7 +2024,7 @@ NS.RegisterNamedMob(17604, {
 -- === END: 17604 ===
 
 -- === ENTRY: 17494 ===
--- generated: eb2cc542ef86
+-- generated: f27e74039743
 NS.RegisterNamedMob(17494, {
     name = "Zevrax",
     subtitle = "Satyr · Axxarien",
@@ -2072,7 +2039,6 @@ NS.RegisterNamedMob(17494, {
         { "Status", "Killable" },
     },
     summary = [=[Zevrax is a satyr found at Axxarien on Bloodmyst Isle, leading the Axxarien satyrs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21068,
@@ -2111,7 +2077,7 @@ NS.RegisterNamedMob(17494, {
 -- === END: 17494 ===
 
 -- === ENTRY: 17589 ===
--- generated: ae4909c3059e
+-- generated: ba30bc13acf2
 NS.RegisterNamedMob(17589, {
     name = "Veridian Broodling",
     subtitle = "Dragonkin · Green dragonflight",
@@ -2126,7 +2092,6 @@ NS.RegisterNamedMob(17589, {
         { "Status", "Killable" },
     },
     summary = [=[Veridian Broodlings are undead green whelps that can be found at Wyrmscar Island in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -2146,7 +2111,7 @@ NS.RegisterNamedMob(17589, {
 -- === END: 17589 ===
 
 -- === ENTRY: 17606 ===
--- generated: e5ef7001b53e
+-- generated: 3819354fde14
 NS.RegisterNamedMob(17606, {
     name = "Sunhawk Reclaimer",
     subtitle = "Blood elf · Sunhawk",
@@ -2161,7 +2126,6 @@ NS.RegisterNamedMob(17606, {
         { "Status", "Killable" },
     },
     summary = [=[Sunhawk Reclaimers are blood elves located at the Cryo-Core on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6595,
@@ -2196,7 +2160,7 @@ NS.RegisterNamedMob(17606, {
 -- === END: 17606 ===
 
 -- === ENTRY: 17333 ===
--- generated: 77b3daf007b3
+-- generated: 5eb7b413bd4a
 NS.RegisterNamedMob(17333, {
     name = "Wrathscale Screamer",
     subtitle = "Naga · Wrathscale",
@@ -2211,7 +2175,6 @@ NS.RegisterNamedMob(17333, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathscale Screamers are naga found at Wrathscale Lair in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Scream",
@@ -2283,7 +2246,7 @@ NS.RegisterNamedMob(17334, {
 -- === END: 17334 ===
 
 -- === ENTRY: 17683 ===
--- generated: 54cbb0abcd50
+-- generated: 282bd73d1efe
 NS.RegisterNamedMob(17683, {
     name = "Zarakh",
     subtitle = "Spider",
@@ -2297,7 +2260,6 @@ NS.RegisterNamedMob(17683, {
         { "Status", "Killable" },
     },
     summary = [=[Zarakh is the matriarch of the spiders found in Amberweb Pass on Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2406,7 +2368,7 @@ NS.RegisterNamedMob(17701, {
 -- === END: 17701 ===
 
 -- === ENTRY: 17588 ===
--- generated: 1b0b2e322f43
+-- generated: 87ddc5fdfd5c
 NS.RegisterNamedMob(17588, {
     name = "Veridian Whelp",
     subtitle = "Dragonkin · Green dragonflight",
@@ -2421,7 +2383,6 @@ NS.RegisterNamedMob(17588, {
         { "Status", "Killable" },
     },
     summary = [=[Veridian Whelps are undead green whelps that can be found at Wyrmscar Island in Bloodmyst Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31292,

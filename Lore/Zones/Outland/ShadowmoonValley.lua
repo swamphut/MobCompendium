@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 21453 ===
--- generated: 5b4d887c4b0b
+-- generated: b4a2335aec18
 NS.RegisterNamedMob(21453, {
     name = "Ashtongue Shaman",
     subtitle = "Broken · Ashtongue tribe, Servants of Illidan",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(21453, {
         { "Status", "Killable" },
     },
     summary = [=[Ashtongue Shaman are Broken found at the Ruins of Baa'ri in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37067,
@@ -55,7 +54,7 @@ NS.RegisterNamedMob(21453, {
 -- === END: 21453 ===
 
 -- === ENTRY: 21506 ===
--- generated: 7d18e4612563
+-- generated: dde7a469e4ba
 NS.RegisterNamedMob(21506, {
     name = "Azaloth",
     subtitle = "Pit lord · Burning Legion",
@@ -74,7 +73,6 @@ NS.RegisterNamedMob(21506, {
 
         Players free him by using a Scroll of Demonic Unbanishing, which drops from the nearby Sunfury Warlocks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -134,7 +132,7 @@ NS.RegisterNamedMob(22338, {
 -- === END: 22338 ===
 
 -- === ENTRY: 22012 ===
--- generated: 2eda9d980bc1
+-- generated: 03604953bd68
 NS.RegisterNamedMob(22012, {
     name = "Chancellor Bloodleaf",
     subtitle = "Blood elf · Illidari, Eclipsion",
@@ -153,7 +151,6 @@ NS.RegisterNamedMob(22012, {
 
         She appears to be successful in doing so, as a fair number of giants have joined forces with the Eclipsion fighters. However, both Horde and Alliance forces in the area will do anything to disrupt this fragile bond. Agents of both factions seek to kill the Chancellor and her Giant counterpart, Corok the Mighty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34517,
@@ -189,7 +186,7 @@ NS.RegisterNamedMob(22012, {
 -- === END: 22012 ===
 
 -- === ENTRY: 22025 ===
--- generated: d537dec5f54a
+-- generated: 5bd08eb98d4e
 NS.RegisterNamedMob(22025, {
     name = "Asghar",
     subtitle = "Arakkoa · Dark Conclave",
@@ -204,7 +201,6 @@ NS.RegisterNamedMob(22025, {
         { "Status", "Killable" },
     },
     summary = [=[Asghar is an arakkoa ghost located at the Sketh'lon Wreckage in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -227,7 +223,7 @@ NS.RegisterNamedMob(22025, {
 -- === END: 22025 ===
 
 -- === ENTRY: 23286 ===
--- generated: c1fd16c14bd1
+-- generated: 09f828890dc4
 NS.RegisterNamedMob(23286, {
     name = "Black Blood of Draenor",
     subtitle = "Ooze",
@@ -242,7 +238,6 @@ NS.RegisterNamedMob(23286, {
     summary = [=[
         Black Blood of Draenor are oozelings found in the Netherwing Mines in Shadowmoon Valley. Two can fuse into a Draenor Blood Terror.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7279,
@@ -297,7 +292,7 @@ NS.RegisterNamedMob(21454, {
 -- === END: 21454 ===
 
 -- === ENTRY: 21171 ===
--- generated: 02a0466dee17
+-- generated: be6eebeeee62
 NS.RegisterNamedMob(21171, {
     name = "Alandien",
     subtitle = "Night elf · Illidari",
@@ -316,7 +311,6 @@ NS.RegisterNamedMob(21171, {
 
         Her fellow demon hunter Kayn Sunfury mourns her passing, and holds Altruis the Sufferer responsible for her death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39262,
@@ -416,7 +410,7 @@ NS.RegisterNamedMob(21044, {
 -- === END: 21044 ===
 
 -- === ENTRY: 20683 ===
--- generated: 3ea2305dd99c
+-- generated: e1b4fe625e66
 NS.RegisterNamedMob(20683, {
     name = "Prophetess Cavrylin",
     subtitle = "Shivarra · Burning Legion",
@@ -433,7 +427,6 @@ NS.RegisterNamedMob(20683, {
     summary = [=[
         Prophetess Cavrylin is a shivarra who defends Legion Hold in Shadowmoon Valley along with the pit lords, Makazradon and Morgroron, and the man'ari eredar Deathbringer Jovaan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37997,
@@ -492,7 +485,7 @@ NS.RegisterNamedMob(21815, {
 -- === END: 21815 ===
 
 -- === ENTRY: 21455 ===
--- generated: 26f7a563dc64
+-- generated: 5ed1de999773
 NS.RegisterNamedMob(21455, {
     name = "Ashtongue Worker",
     subtitle = "Broken · Ashtongue tribe, Servants of Illidan",
@@ -507,7 +500,6 @@ NS.RegisterNamedMob(21455, {
         { "Status", "Killable" },
     },
     summary = [=[Ashtongue Workers are Broken found in the Ruins of Baa'ri in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -591,7 +583,7 @@ NS.RegisterNamedMob(23269, {
 -- === END: 23269 ===
 
 -- === ENTRY: 23267 ===
--- generated: 9ae475952c8e
+-- generated: 068fae113595
 NS.RegisterNamedMob(23267, {
     name = "Arvoar the Rapacious",
     subtitle = "Rock flayer · Overmine flayers",
@@ -608,7 +600,6 @@ NS.RegisterNamedMob(23267, {
     summary = [=[
         Arvoar the Rapacious is a rock flayer found on the surface of Netherwing Ledge in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40636,
@@ -647,7 +638,7 @@ NS.RegisterNamedMob(23267, {
 -- === END: 23267 ===
 
 -- === ENTRY: 21876 ===
--- generated: 49bd763ba2c8
+-- generated: 38cfada5760e
 NS.RegisterNamedMob(21876, {
     name = "Chain of Shadows",
     subtitle = "Draenei",
@@ -662,7 +653,6 @@ NS.RegisterNamedMob(21876, {
     summary = [=[
         Chains of Shadows are a number of draenei ghosts that appear alongside Karsius the Ancient Watcher during Teron Gorefiend, I am... to subdue Teron Gorefiend at the Altar of Shadows in Shadowmoon Valley. During the battle, they collectively and periodically deal damage to Gorefiend by casting Enforced Submission. They disappear when Karsius is defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37784,
@@ -699,7 +689,7 @@ NS.RegisterNamedMob(21961, {
 -- === END: 21961 ===
 
 -- === ENTRY: 21244 ===
--- generated: 0ecdda964cb1
+-- generated: b2c9da2a7d44
 NS.RegisterNamedMob(21244, {
     name = "Bonechewer Messenger",
     subtitle = "Fel orc · Bonechewer clan",
@@ -716,7 +706,6 @@ NS.RegisterNamedMob(21244, {
     summary = [=[
         The Bonechewer Messenger is a fel orc who spawns at the Bonechewer Ruins in Terokkar Forest along with four Bonechewer Marauders. They will ride on wolves towards Legion Hold in Shadowmoon Valley, where Wrathstalkers will spawn to attack them. In the event that they are not killed there, they will continue riding to Illidari Point, where they will despawn. He drops no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35570,
@@ -730,7 +719,7 @@ NS.RegisterNamedMob(21244, {
 -- === END: 21244 ===
 
 -- === ENTRY: 21245 ===
--- generated: c980c0c4fa7a
+-- generated: efd81c373f9b
 NS.RegisterNamedMob(21245, {
     name = "Bonechewer Marauder",
     subtitle = "Fel orc · Bonechewer clan",
@@ -747,7 +736,6 @@ NS.RegisterNamedMob(21245, {
     summary = [=[
         Bonechewer Marauders are four fel orcs who spawn at the Bonechewer Ruins in Terokkar Forest along with the Bonechewer Messenger. They will ride on wolves towards Legion Hold in Shadowmoon Valley, where Wrathstalkers will spawn to attack them. In the event that they are not killed there, they will continue riding to Illidari Point, where they will despawn. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8646,
@@ -761,7 +749,7 @@ NS.RegisterNamedMob(21245, {
 -- === END: 21245 ===
 
 -- === ENTRY: 19784 ===
--- generated: 3b863623419e
+-- generated: 38860bbff2d9
 NS.RegisterNamedMob(19784, {
     name = "Coilskar Cobra",
     subtitle = "Snake · Coilskar tribe",
@@ -776,7 +764,6 @@ NS.RegisterNamedMob(19784, {
         { "Status", "Killable" },
     },
     summary = [=[Coilskar Cobras are snakes found at Coilskar Point in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38030,
@@ -792,7 +779,7 @@ NS.RegisterNamedMob(19784, {
 -- === END: 19784 ===
 
 -- === ENTRY: 19768 ===
--- generated: b4ff0af2566b
+-- generated: f2b4ef295e98
 NS.RegisterNamedMob(19768, {
     name = "Coilskar Siren",
     subtitle = "Naga · Coilskar tribe",
@@ -807,7 +794,6 @@ NS.RegisterNamedMob(19768, {
         { "Status", "Killable" },
     },
     summary = [=[Coilskar Sirens are naga found in Coilskar Point in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38026,
@@ -862,7 +848,7 @@ NS.RegisterNamedMob(19788, {
 -- === END: 19788 ===
 
 -- === ENTRY: 19762 ===
--- generated: fdf6d81e0966
+-- generated: a37ea8609827
 NS.RegisterNamedMob(19762, {
     name = "Coilskar Defender",
     subtitle = "Naga · Coilskar tribe",
@@ -877,7 +863,6 @@ NS.RegisterNamedMob(19762, {
         { "Status", "Killable" },
     },
     summary = [=[Coilskar Defenders are naga found in Coilskar Point in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38233,
@@ -989,7 +974,7 @@ NS.RegisterNamedMob(19789, {
 -- === END: 19789 ===
 
 -- === ENTRY: 18694 ===
--- generated: c79aaccb164c
+-- generated: 1cc6ce673328
 NS.RegisterNamedMob(18694, {
     name = "Collidus the Warp-Watcher",
     subtitle = "Observer",
@@ -1009,7 +994,6 @@ NS.RegisterNamedMob(18694, {
 
         Its primary abilities include a melee for approximately 2K on plate, a random AoE fear (which is very likely to cause adds in a populated zone), and a channeled beam that inflicts 400-500 damage per second of random types.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38932,
@@ -1043,7 +1027,7 @@ NS.RegisterNamedMob(18694, {
 -- === END: 18694 ===
 
 -- === ENTRY: 21428 ===
--- generated: 49f33fa57435
+-- generated: 59c1c0fc1934
 NS.RegisterNamedMob(21428, {
     name = "Corrupted Water Elemental",
     subtitle = "Water elemental",
@@ -1059,7 +1043,6 @@ NS.RegisterNamedMob(21428, {
     summary = [=[
         Corrupted Water Elementals are water elementals that spawn upon destroying Lakaan's Corrupt Water Totems just east of Coilskar Point in Shadowmoon Valley. Two of them spawn each time one of the totems is destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -1080,7 +1063,7 @@ NS.RegisterNamedMob(21428, {
 -- === END: 21428 ===
 
 -- === ENTRY: 23305 ===
--- generated: 6359525ba18e
+-- generated: 7fb67649b2f2
 NS.RegisterNamedMob(23305, {
     name = "Crazed Murkblood Foreman",
     subtitle = "Broken · Murkblood tribe",
@@ -1095,7 +1078,6 @@ NS.RegisterNamedMob(23305, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Murkblood Foremen are Broken found in the Netherwing Mines in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40743,
@@ -1113,7 +1095,7 @@ NS.RegisterNamedMob(23305, {
 -- === END: 23305 ===
 
 -- === ENTRY: 19767 ===
--- generated: 1366203b1bf6
+-- generated: f3591730a904
 NS.RegisterNamedMob(19767, {
     name = "Coilskar Sorceress",
     subtitle = "Naga · Coilskar tribe",
@@ -1128,7 +1110,6 @@ NS.RegisterNamedMob(19767, {
         { "Status", "Killable" },
     },
     summary = [=[Coilskar Sorceresses are naga found in Coilskar Cistern in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Viscous Shield",
@@ -1145,7 +1126,7 @@ NS.RegisterNamedMob(19767, {
 -- === END: 19767 ===
 
 -- === ENTRY: 19760 ===
--- generated: 60c5f2604085
+-- generated: eaf2710287a1
 NS.RegisterNamedMob(19760, {
     name = "Cooling Infernal",
     subtitle = "Infernal",
@@ -1158,7 +1139,6 @@ NS.RegisterNamedMob(19760, {
         { "Location", "Deathforge, Shadowmoon Valley" },
     },
     summary = [=[Cooling Infernals are infernals found in the Deathforge in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12743,
@@ -1200,7 +1180,7 @@ NS.RegisterNamedMob(19823, {
 -- === END: 19823 ===
 
 -- === ENTRY: 21707 ===
--- generated: f352d891739a
+-- generated: 947cf1b63892
 NS.RegisterNamedMob(21707, {
     name = "Corrupted Air Elemental",
     subtitle = "Air elemental",
@@ -1216,7 +1196,6 @@ NS.RegisterNamedMob(21707, {
     summary = [=[
         Corrupted Air Elementals are air elementals that spawn upon destroying Haalum's Corrupt Air Totems at the Netherwing Pass in Shadowmoon Valley. Three of them spawn each time one of the totems is destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -1259,7 +1238,7 @@ NS.RegisterNamedMob(21708, {
 -- === END: 21708 ===
 
 -- === ENTRY: 21706 ===
--- generated: 255934d08741
+-- generated: b1fa3906ac23
 NS.RegisterNamedMob(21706, {
     name = "Corrupted Fire Elemental",
     subtitle = "Fire elemental",
@@ -1275,7 +1254,6 @@ NS.RegisterNamedMob(21706, {
     summary = [=[
         Corrupted Fire Elementals are fire elementals that spawn upon destroying Uylaru's Corrupt Fire Totems at the Fel Pits in Shadowmoon Valley. Two of them spawn each time one of the totems is destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -1296,7 +1274,7 @@ NS.RegisterNamedMob(21706, {
 -- === END: 21706 ===
 
 -- === ENTRY: 21705 ===
--- generated: f0965eaa4330
+-- generated: b8b051279cf1
 NS.RegisterNamedMob(21705, {
     name = "Corrupt Air Totem",
     subtitle = "Totem",
@@ -1312,7 +1290,6 @@ NS.RegisterNamedMob(21705, {
     summary = [=[
         Corrupt Air Totems are three totems that channel into Haalum at the Netherwing Pass in Shadowmoon Valley, causing him to be immune to damage until all three totems are destroyed. Upon destroying one of these, three Corrupted Air Elementals will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37202,
@@ -1326,7 +1303,7 @@ NS.RegisterNamedMob(21705, {
 -- === END: 21705 ===
 
 -- === ENTRY: 21704 ===
--- generated: e2257eba9188
+-- generated: 65528b4deaea
 NS.RegisterNamedMob(21704, {
     name = "Corrupt Earth Totem",
     subtitle = "Totem",
@@ -1342,7 +1319,6 @@ NS.RegisterNamedMob(21704, {
     summary = [=[
         Corrupt Earth Totems are three totems that channel into Eykenen at the Fel Pits in Shadowmoon Valley, causing him to be immune to damage until all three totems are destroyed. Upon destroying one of these, three Corrupted Earth Elementals will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37203,
@@ -1356,7 +1332,7 @@ NS.RegisterNamedMob(21704, {
 -- === END: 21704 ===
 
 -- === ENTRY: 21703 ===
--- generated: cd03c9e606ce
+-- generated: 3d106bd394b9
 NS.RegisterNamedMob(21703, {
     name = "Corrupt Fire Totem",
     subtitle = "Totem",
@@ -1372,7 +1348,6 @@ NS.RegisterNamedMob(21703, {
     summary = [=[
         Corrupt Fire Totems are three totems that channel into Uylaru at the Fel Pits in Shadowmoon Valley, causing him to be immune to damage until all three totems are destroyed. Upon destroying one of these, two Corrupted Fire Elementals will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11969,
@@ -1391,7 +1366,7 @@ NS.RegisterNamedMob(21703, {
 -- === END: 21703 ===
 
 -- === ENTRY: 21420 ===
--- generated: 6f817f1a94b0
+-- generated: f9cb5c64f7ca
 NS.RegisterNamedMob(21420, {
     name = "Corrupt Water Totem",
     subtitle = "Totem",
@@ -1407,7 +1382,6 @@ NS.RegisterNamedMob(21420, {
     summary = [=[
         Corrupt Water Totems are three totems that channel into Lakaan just east of Coilskar Point in Shadowmoon Valley, causing him to be immune to damage until all three totems are destroyed. Upon destroying one of these, two Corrupted Water Elementals will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15063,
@@ -1426,7 +1400,7 @@ NS.RegisterNamedMob(21420, {
 -- === END: 21420 ===
 
 -- === ENTRY: 22315 ===
--- generated: 99db05b9efcf
+-- generated: f8b63936f7bf
 NS.RegisterNamedMob(22315, {
     name = "Deathforge Mine",
     subtitle = "Land mine · Shadow Council",
@@ -1442,7 +1416,6 @@ NS.RegisterNamedMob(22315, {
     summary = [=[
         Deathforge Mines are land mines summoned by Deathforge Tinkerers in the Deathforge in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38108,
@@ -1456,7 +1429,7 @@ NS.RegisterNamedMob(22315, {
 -- === END: 22315 ===
 
 -- === ENTRY: 21386 ===
--- generated: fa370214e488
+-- generated: 679b323aae0a
 NS.RegisterNamedMob(21386, {
     name = "Dark Conclave Hawkeye",
     subtitle = "Arakkoa · Dark Conclave",
@@ -1471,7 +1444,6 @@ NS.RegisterNamedMob(21386, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Conclave Hawkeyes are arakkoa ghosts found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37975,
@@ -1498,7 +1470,7 @@ NS.RegisterNamedMob(21386, {
 -- === END: 21386 ===
 
 -- === ENTRY: 21385 ===
--- generated: d706493e93dd
+-- generated: e2efcb6e2c96
 NS.RegisterNamedMob(21385, {
     name = "Dark Conclave Scorncrow",
     subtitle = "Ghost · Dark Conclave",
@@ -1512,7 +1484,6 @@ NS.RegisterNamedMob(21385, {
         { "Location", "Shadowmoon Valley" },
     },
     summary = [=[Dark Conclave Scorncrows are arakkoa ghosts found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -1531,7 +1502,7 @@ NS.RegisterNamedMob(21385, {
 -- === END: 21385 ===
 
 -- === ENTRY: 22006 ===
--- generated: f6eed4c6e344
+-- generated: e0008032e474
 NS.RegisterNamedMob(22006, {
     name = "Shadowlord Deathwail",
     subtitle = "Fel orc",
@@ -1546,7 +1517,6 @@ NS.RegisterNamedMob(22006, {
     summary = [=[
         Shadowlord Deathwail is a fel orc found at the Ata'mal Terrace in Shadowmoon Valley. He drops Heart of Fury (quest item) for the quest The Ata'mal Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27641,
@@ -1608,7 +1578,7 @@ NS.RegisterNamedMob(21195, {
 -- === END: 21195 ===
 
 -- === ENTRY: 19825 ===
--- generated: 44f633609edb
+-- generated: 405ac166f7aa
 NS.RegisterNamedMob(19825, {
     name = "Dark Conclave Talonite",
     subtitle = "Ghost · Dark Conclave",
@@ -1623,7 +1593,6 @@ NS.RegisterNamedMob(19825, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Conclave Talonites are arakkoa ghosts found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39230,
@@ -1642,7 +1611,7 @@ NS.RegisterNamedMob(19825, {
 -- === END: 19825 ===
 
 -- === ENTRY: 20872 ===
--- generated: defbc78ef444
+-- generated: 18c9f2f57847
 NS.RegisterNamedMob(20872, {
     name = "Deathforge Summoner",
     subtitle = "Orc · Shadow Council",
@@ -1659,7 +1628,6 @@ NS.RegisterNamedMob(20872, {
     summary = [=[
         Deathforge Summoners are orc warlocks found in the Deathforge in Shadowmoon Valley. They are accompanied by Deathforge Imps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37628,
@@ -1682,7 +1650,7 @@ NS.RegisterNamedMob(20872, {
 -- === END: 20872 ===
 
 -- === ENTRY: 23324 ===
--- generated: 8626b5a63a48
+-- generated: 2b4b840500bd
 NS.RegisterNamedMob(23324, {
     name = "Crazed Murkblood Miner",
     subtitle = "Broken · Murkblood tribe",
@@ -1696,7 +1664,6 @@ NS.RegisterNamedMob(23324, {
         { "Location", "Netherwing Mines, Shadowmoon Valley" },
     },
     summary = [=[Crazed Murkblood Miners are Broken found in the Netherwing Mines in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40743,
@@ -1765,7 +1732,7 @@ NS.RegisterNamedMob(22138, {
 -- === END: 22138 ===
 
 -- === ENTRY: 19754 ===
--- generated: 7ea3d50d04ec
+-- generated: 5d54fab8a179
 NS.RegisterNamedMob(19754, {
     name = "Deathforge Tinkerer",
     subtitle = "Gan'arg · Shadow Council",
@@ -1781,7 +1748,6 @@ NS.RegisterNamedMob(19754, {
     summary = [=[
         Deathforge Tinkerers are gan'arg found accompanying Infernal Souls in the Deathforge in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38107,
@@ -1806,7 +1772,7 @@ NS.RegisterNamedMob(19754, {
 -- === END: 19754 ===
 
 -- === ENTRY: 19827 ===
--- generated: 01ca8e982b22
+-- generated: c60021d6fe50
 NS.RegisterNamedMob(19827, {
     name = "Dark Conclave Ravenguard",
     subtitle = "Arakkoa · Dark Conclave",
@@ -1821,7 +1787,6 @@ NS.RegisterNamedMob(19827, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Conclave Ravenguard are arakkoa ghosts found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1846,7 +1811,7 @@ NS.RegisterNamedMob(19827, {
 -- === END: 19827 ===
 
 -- === ENTRY: 19826 ===
--- generated: ab0a2147b15c
+-- generated: a23c16c4a3c4
 NS.RegisterNamedMob(19826, {
     name = "Dark Conclave Shadowmancer",
     subtitle = "Ghost · Dark Conclave",
@@ -1861,7 +1826,6 @@ NS.RegisterNamedMob(19826, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Conclave Shadowmancers are arakkoa ghosts found at Sketh'lon Wreckage in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16588,
@@ -1895,7 +1859,7 @@ NS.RegisterNamedMob(19826, {
 -- === END: 19826 ===
 
 -- === ENTRY: 21180 ===
--- generated: 2712a6e59d1f
+-- generated: 2822ca9ad5cb
 NS.RegisterNamedMob(21180, {
     name = "Demon Hunter Initiate",
     subtitle = "Blood elf · Illidari",
@@ -1912,7 +1876,6 @@ NS.RegisterNamedMob(21180, {
     summary = [=[
         Demon Hunter Initiates are blood elves training to become demon hunters at the Ruins of Karabor in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38009,
@@ -1935,7 +1898,7 @@ NS.RegisterNamedMob(21180, {
 -- === END: 21180 ===
 
 -- === ENTRY: 21181 ===
--- generated: 5ca3fc105574
+-- generated: aae0d7fab84b
 NS.RegisterNamedMob(21181, {
     name = "Cyrukh the Firelord",
     subtitle = "Elemental fury",
@@ -1951,7 +1914,6 @@ NS.RegisterNamedMob(21181, {
     summary = [=[
         Cyrukh the Firelord is an elemental fury found in the Altar of Damnation in Shadowmoon Valley. He is referred to as an elemental lord, which could make him near Ragnaros in power, as well as sharing a title ("Firelord") with him. He is also called "The Dirge of Karabor".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39429,
@@ -2008,7 +1970,7 @@ NS.RegisterNamedMob(21181, {
 -- === END: 21181 ===
 
 -- === ENTRY: 20878 ===
--- generated: 5a7f1cd9471a
+-- generated: 298e337deba0
 NS.RegisterNamedMob(20878, {
     name = "Deathforge Guardian",
     subtitle = "Orc · Shadow Council",
@@ -2023,7 +1985,6 @@ NS.RegisterNamedMob(20878, {
         { "Status", "Killable" },
     },
     summary = [=[Deathforge Guardians are orcs found around the Deathforge in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37998,
@@ -2050,7 +2011,7 @@ NS.RegisterNamedMob(20878, {
 -- === END: 20878 ===
 
 -- === ENTRY: 21384 ===
--- generated: 0c29caaf719a
+-- generated: d4827d717b73
 NS.RegisterNamedMob(21384, {
     name = "Dark Conclave Harbinger",
     subtitle = "Ghost · Dark Conclave",
@@ -2064,7 +2025,6 @@ NS.RegisterNamedMob(21384, {
         { "Location", "Shadowmoon Valley" },
     },
     summary = [=[Dark Conclave Harbingers are arakkoa ghosts found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2083,7 +2043,7 @@ NS.RegisterNamedMob(21384, {
 -- === END: 21384 ===
 
 -- === ENTRY: 20887 ===
--- generated: b4e1a2c0eee3
+-- generated: 7b429fd84e6e
 NS.RegisterNamedMob(20887, {
     name = "Deathforge Imp",
     subtitle = "Fel imp · Shadow Council",
@@ -2100,7 +2060,6 @@ NS.RegisterNamedMob(20887, {
     summary = [=[
         Deathforge Imps are fel imps found in the Deathforge in Shadowmoon Valley. They accompany Deathforge Summoners.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36227,
@@ -2141,7 +2100,7 @@ NS.RegisterNamedMob(21179, {
 -- === END: 21179 ===
 
 -- === ENTRY: 21936 ===
--- generated: f89c0fc9559a
+-- generated: 35b3297f35d3
 NS.RegisterNamedMob(21936, {
     name = "Crazed Shardling",
     subtitle = "Colossus",
@@ -2157,7 +2116,6 @@ NS.RegisterNamedMob(21936, {
     summary = [=[
         Crazed Shardlings are colossi that spawn from Crazed Colossi at the Eclipsion Fields in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34970,
@@ -2233,7 +2191,7 @@ NS.RegisterNamedMob(22018, {
 -- === END: 22018 ===
 
 -- === ENTRY: 19796 ===
--- generated: f9de246316b3
+-- generated: 061c0238f670
 NS.RegisterNamedMob(19796, {
     name = "Eclipsion Archmage",
     subtitle = "Blood elf · Eclipsion",
@@ -2248,7 +2206,6 @@ NS.RegisterNamedMob(19796, {
         { "Status", "Killable" },
     },
     summary = [=[Eclipsion Archmages are blood elves found at Eclipse Point in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37986,
@@ -2402,7 +2359,7 @@ NS.RegisterNamedMob(19744, {
 -- === END: 19744 ===
 
 -- === ENTRY: 21080 ===
--- generated: 8782c6850cc7
+-- generated: 917d69bac119
 NS.RegisterNamedMob(21080, {
     name = "Dormant Infernal",
     subtitle = "Infernal",
@@ -2415,7 +2372,6 @@ NS.RegisterNamedMob(21080, {
         { "Location", "Deathforge, Shadowmoon Valley" },
     },
     summary = [=[Dormant Infernals can be found in the Deathforge in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12743,
@@ -2481,7 +2437,7 @@ NS.RegisterNamedMob(23146, {
 -- === END: 23146 ===
 
 -- === ENTRY: 19806 ===
--- generated: 0f38ac9de16d
+-- generated: f420d807acb5
 NS.RegisterNamedMob(19806, {
     name = "Eclipsion Bloodwarder",
     subtitle = "Blood elf · Eclipsion",
@@ -2498,7 +2454,6 @@ NS.RegisterNamedMob(19806, {
     summary = [=[
         Eclipsion Bloodwarders are blood elves found at Eclipse Point in Shadowmoon Valley. When killed, their Eclipsion Hawkstriders will attack the ones who killed their masters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37838,
@@ -2524,7 +2479,7 @@ NS.RegisterNamedMob(19806, {
 -- === END: 19806 ===
 
 -- === ENTRY: 22253 ===
--- generated: a6030bcd4ac2
+-- generated: cb9d21e2918b
 NS.RegisterNamedMob(22253, {
     name = "Dragonmaw Ascendant",
     subtitle = "Drakonid · Dragonmaw clan",
@@ -2541,7 +2496,6 @@ NS.RegisterNamedMob(22253, {
     summary = [=[
         Dragonmaw Ascendants are drakonid ascendants found on Netherwing Ledge in Shadowmoon Valley. They are powerful fighters and should generally be avoided. According to Taskmaster Varkule Dragonbreath, the ascendants started out as peons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2567,7 +2521,7 @@ NS.RegisterNamedMob(22253, {
 -- === END: 22253 ===
 
 -- === ENTRY: 21717 ===
--- generated: a1ade49d51e2
+-- generated: 9d1de97331cc
 NS.RegisterNamedMob(21717, {
     name = "Dragonmaw Wrangler",
     subtitle = "Fel orc · Dragonmaw clan, Illidari",
@@ -2582,7 +2536,6 @@ NS.RegisterNamedMob(21717, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonmaw Wranglers are fel orcs located in Dragonmaw Fortress in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2613,7 +2566,7 @@ NS.RegisterNamedMob(21717, {
 -- === END: 21717 ===
 
 -- === ENTRY: 22000 ===
--- generated: b2676074c605
+-- generated: ef180fa56ada
 NS.RegisterNamedMob(22000, {
     name = "Dragonmaw Nether Drake",
     subtitle = "Nether drake · Dragonmaw Clan",
@@ -2629,7 +2582,6 @@ NS.RegisterNamedMob(22000, {
     summary = [=[
         Dragonmaw Nether Drake are nether drakes found at Dragonmaw Fortress in Shadowmoon Valley. They are "summoned" upon killing a Dragonmaw Drake-Rider.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38344,
@@ -2668,7 +2620,7 @@ NS.RegisterNamedMob(23188, {
 -- === END: 23188 ===
 
 -- === ENTRY: 21720 ===
--- generated: a1e3d27ed85a
+-- generated: 2d450e9d9584
 NS.RegisterNamedMob(21720, {
     name = "Dragonmaw Shaman (Shadowmoon Valley)",
     subtitle = "Fel orc · Dragonmaw clan, Illidari",
@@ -2683,7 +2635,6 @@ NS.RegisterNamedMob(21720, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonmaw Shaman are fel orcs located in Dragonmaw Fortress in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -2723,7 +2674,7 @@ NS.RegisterNamedMob(21720, {
 -- === END: 21720 ===
 
 -- === ENTRY: 17711 ===
--- generated: 711bba3d46b6
+-- generated: 2b7cd3c3eeaa
 NS.RegisterNamedMob(17711, {
     name = "Doomwalker",
     subtitle = "Fel reaver · Burning Legion",
@@ -2742,7 +2693,6 @@ NS.RegisterNamedMob(17711, {
 
         It is an ?? Elite (Boss), and has exactly the same abilities as the normal Fel Reaver except from the overrun ability that is described below. It is much stronger and hurts a lot more. He can crit tanks for 15k. It is interesting to note that this boss used to patrol the zone in the Burning Crusade Beta and for a short while during retail, but this function was later removed due to complaints.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32686,
@@ -2859,7 +2809,7 @@ NS.RegisterNamedMob(20502, {
 -- === END: 20502 ===
 
 -- === ENTRY: 21718 ===
--- generated: 717b9134b77f
+-- generated: 4fdb1b64b690
 NS.RegisterNamedMob(21718, {
     name = "Dragonmaw Subjugator",
     subtitle = "Fel orc · Dragonmaw clan, Illidari",
@@ -2874,7 +2824,6 @@ NS.RegisterNamedMob(21718, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonmaw Subjugators are fel orcs located in Dragonmaw Fortress in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -2907,7 +2856,7 @@ NS.RegisterNamedMob(21718, {
 -- === END: 21718 ===
 
 -- === ENTRY: 22331 ===
--- generated: c95abcac0847
+-- generated: 1596e5ed78c6
 NS.RegisterNamedMob(22331, {
     name = "Dragonmaw Elite",
     subtitle = "Fel orc · Dragonmaw clan",
@@ -2924,7 +2873,6 @@ NS.RegisterNamedMob(22331, {
     summary = [=[
         Dragonmaw Elites are fel orcs who spawn at the Dragonmaw Fortress in Shadowmoon Valley during Zuluhed the Whacked (quest). They will stand on top of the walls and shoot at the players from a distance. Neltharaku will summon Brood of Neltharaku to attack these orcs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38861,
@@ -2950,7 +2898,7 @@ NS.RegisterNamedMob(22331, {
 -- === END: 22331 ===
 
 -- === ENTRY: 21802 ===
--- generated: 2ea8c3d7e0fd
+-- generated: ab0a245c61c9
 NS.RegisterNamedMob(21802, {
     name = "Elekk Demolisher",
     subtitle = "Elekk",
@@ -2966,7 +2914,6 @@ NS.RegisterNamedMob(21802, {
     summary = [=[
         Elekk Demolishers are elekks being handled by Ashtongue Handler in the Ruins of Baa'ri in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38045,
@@ -3001,7 +2948,7 @@ NS.RegisterNamedMob(22115, {
 -- === END: 22115 ===
 
 -- === ENTRY: 21050 ===
--- generated: 9c220b8ebcc0
+-- generated: f7d9a8c71c43
 NS.RegisterNamedMob(21050, {
     name = "Enraged Earth Spirit",
     subtitle = "Elemental spirit",
@@ -3016,7 +2963,6 @@ NS.RegisterNamedMob(21050, {
     summary = [=[
         Enraged Earth Spirits can be found in Shadowmoon Valley. When slain, they break apart into an Enraged Earth Shard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36006,
@@ -3063,7 +3009,7 @@ NS.RegisterNamedMob(21721, {
 -- === END: 21721 ===
 
 -- === ENTRY: 21060 ===
--- generated: d76f5300fb7e
+-- generated: e63e28a03112
 NS.RegisterNamedMob(21060, {
     name = "Enraged Air Spirit",
     subtitle = "Air elemental",
@@ -3078,7 +3024,6 @@ NS.RegisterNamedMob(21060, {
     summary = [=[
         Enraged Air Spirits can be found on the Northern and South-Eastern ledges of Shadowmoon Valley. They are a source for Mote of Air.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -3105,7 +3050,7 @@ NS.RegisterNamedMob(21060, {
 -- === END: 21060 ===
 
 -- === ENTRY: 22017 ===
--- generated: d5226752157c
+-- generated: d2bdef943574
 NS.RegisterNamedMob(22017, {
     name = "Eclipsion Spellbinder",
     subtitle = "Blood elf · Eclipsion",
@@ -3120,7 +3065,6 @@ NS.RegisterNamedMob(22017, {
         { "Status", "Killable" },
     },
     summary = [=[Eclipsion Spellbinders are blood elves found at the Path of Conquest in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -3190,7 +3134,7 @@ NS.RegisterNamedMob("fel_flame", {
 -- === END: fel_flame ===
 
 -- === ENTRY: 21709 ===
--- generated: 77c99b6d52d6
+-- generated: c3a85066cd55
 NS.RegisterNamedMob(21709, {
     name = "Eykenen",
     subtitle = "Broken",
@@ -3206,7 +3150,6 @@ NS.RegisterNamedMob(21709, {
     summary = [=[
         Eykenen is a Broken located at the Fel Pits in Shadowmoon Valley. He holds a medallion fragment. He is immune to damage until his three Corrupt Earth Totems are destroyed. Each of these totems summons three Corrupted Earth Elementals when it is destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32734,
@@ -3255,7 +3198,7 @@ NS.RegisterNamedMob(21627, {
 -- === END: 21627 ===
 
 -- === ENTRY: 21878 ===
--- generated: 8289a185d20f
+-- generated: 24a90d1f73a1
 NS.RegisterNamedMob(21878, {
     name = "Felboar",
     subtitle = "Helboar",
@@ -3272,7 +3215,6 @@ NS.RegisterNamedMob(21878, {
 
         Oronok Torn-heart has managed to domesticate a few to help him farm for tubers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35570,
@@ -3293,7 +3235,7 @@ NS.RegisterNamedMob(21878, {
 -- === END: 21878 ===
 
 -- === ENTRY: 21059 ===
--- generated: 06538abd557d
+-- generated: 9296e303196e
 NS.RegisterNamedMob(21059, {
     name = "Enraged Water Spirit",
     subtitle = "Water elemental",
@@ -3306,7 +3248,6 @@ NS.RegisterNamedMob(21059, {
         { "Location", "Coilskar Point, Shadowmoon Valley" },
     },
     summary = [=[Enraged Water Spirits are water elementals found near Coilskar Point in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38032,
@@ -3324,7 +3265,7 @@ NS.RegisterNamedMob(21059, {
 -- === END: 21059 ===
 
 -- === ENTRY: 21897 ===
--- generated: 1e5accc82a89
+-- generated: a4a3b3c76a97
 NS.RegisterNamedMob(21897, {
     name = "Felspine the Greater",
     subtitle = "Diemetradon",
@@ -3340,7 +3281,6 @@ NS.RegisterNamedMob(21897, {
     summary = [=[
         Felspine the Greater can be found in Shadowmoon Valley. Gnomus and Researcher Tiorus want its hide for different reasons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36006,
@@ -3395,7 +3335,7 @@ NS.RegisterNamedMob(21784, {
 -- === END: 21784 ===
 
 -- === ENTRY: 21722 ===
--- generated: 4931d90556b3
+-- generated: 331b947b3bd0
 NS.RegisterNamedMob(21722, {
     name = "Enslaved Netherwing Drake",
     subtitle = "Nether drake",
@@ -3409,7 +3349,6 @@ NS.RegisterNamedMob(21722, {
         { "Location", "Dragonmaw Fortress, Shadowmoon Valley" },
     },
     summary = [=[Enslaved Nether Drake are nether drakes found in Dragonmaw Fortress in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38775,
@@ -3423,7 +3362,7 @@ NS.RegisterNamedMob(21722, {
 -- === END: 21722 ===
 
 -- === ENTRY: 22016 ===
--- generated: 44003bfa834a
+-- generated: a2b4b6f968b6
 NS.RegisterNamedMob(22016, {
     name = "Eclipsion Soldier",
     subtitle = "Blood elf · Eclipsion",
@@ -3438,7 +3377,6 @@ NS.RegisterNamedMob(22016, {
         { "Status", "Killable" },
     },
     summary = [=[Eclipsion Soldiers are blood elves found at the Path of Conquest in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Heal",
@@ -3462,7 +3400,7 @@ NS.RegisterNamedMob(22016, {
 -- === END: 22016 ===
 
 -- === ENTRY: 21061 ===
--- generated: ff8e7f5ab8bf
+-- generated: e3f0750b2394
 NS.RegisterNamedMob(21061, {
     name = "Enraged Fire Spirit",
     subtitle = "Entropic elemental",
@@ -3477,7 +3415,6 @@ NS.RegisterNamedMob(21061, {
     summary = [=[
         Enraged Fire Spirits are found roaming the areas between the Deathforge and the Hand of Gul'dan in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -3505,7 +3442,7 @@ NS.RegisterNamedMob(21061, {
 -- === END: 21061 ===
 
 -- === ENTRY: 21408 ===
--- generated: 72fdd4b86d56
+-- generated: ffa3fbe33597
 NS.RegisterNamedMob(21408, {
     name = "Felfire Diemetradon",
     subtitle = "Diemetradon",
@@ -3519,7 +3456,6 @@ NS.RegisterNamedMob(21408, {
         { "Status", "Killable" },
     },
     summary = [=[Felfire Diemetradons are diemetradons found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37941,
@@ -3542,7 +3478,7 @@ NS.RegisterNamedMob(21408, {
 -- === END: 21408 ===
 
 -- === ENTRY: 21309 ===
--- generated: 98240f0ec438
+-- generated: 6307a3a47f44
 NS.RegisterNamedMob(21309, {
     name = "Painmistress Gabrissa",
     subtitle = "Sayaad · Illidari",
@@ -3559,7 +3495,6 @@ NS.RegisterNamedMob(21309, {
     summary = [=[
         Painmistress Gabrissa is a succubus found at Illidari Point in Shadowmoon Valley. She is involved in the quest Demonic Crystal Prisons, dropping the Crystalline Key to free Ar'tor, Son of Oronok.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38048,
@@ -3605,7 +3540,7 @@ NS.RegisterNamedMob(21960, {
 -- === END: 21960 ===
 
 -- === ENTRY: varedis_felsoul ===
--- generated: ec4415caac64
+-- generated: 377aae6c702e
 NS.RegisterNamedMob("varedis_felsoul", {
     name = "Varedis Felsoul",
     subtitle = "Burning Legion",
@@ -3620,7 +3555,6 @@ NS.RegisterNamedMob("varedis_felsoul", {
     summary = [=[
         Varedis Felsoul was a former Illidari demon hunter who used to run the training grounds for demon hunter initiates, teaching them about demons and overseeing training duels as master tutor inside the Ruins of Karabor in Shadowmoon Valley. After his death, Varedis was revived by Kil'jaeden and convinced to join the Burning Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38010,
@@ -3723,7 +3657,7 @@ NS.RegisterNamedMob("varedis_felsoul", {
 -- === END: varedis_felsoul ===
 
 -- === ENTRY: 21166 ===
--- generated: d53ed51aadcd
+-- generated: 52a51118b65a
 NS.RegisterNamedMob(21166, {
     name = "Illidari Dreadlord",
     subtitle = "Nathrezim",
@@ -3738,7 +3672,6 @@ NS.RegisterNamedMob(21166, {
     summary = [=[
         Illidari Dreadlords are nathrezim loyal to Illidan. They dwell on the path to the Black Temple in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17287,
@@ -3764,7 +3697,7 @@ NS.RegisterNamedMob(21166, {
 -- === END: 21166 ===
 
 -- === ENTRY: 19801 ===
--- generated: 3a04e2189cc6
+-- generated: 3cd566d74cc4
 NS.RegisterNamedMob(19801, {
     name = "Illidari Agonizer",
     subtitle = "Fel imp · Servants of Illidan",
@@ -3781,7 +3714,6 @@ NS.RegisterNamedMob(19801, {
     summary = [=[
         Illidari Agonizers are fel imps loyal to Illidan. They are found at the Warden's Cage in Shadowmoon Valley, accompanying Illidari Jailors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36227,
@@ -3795,7 +3727,7 @@ NS.RegisterNamedMob(19801, {
 -- === END: 19801 ===
 
 -- === ENTRY: 22857 ===
--- generated: 1d6fad5c4d48
+-- generated: c167e7d3d2fc
 NS.RegisterNamedMob(22857, {
     name = "Illidari Ravager",
     subtitle = "Felguard · Servants of Illidan",
@@ -3810,7 +3742,6 @@ NS.RegisterNamedMob(22857, {
         { "Status", "Killable" },
     },
     summary = [=[Illidari Ravagers are felguard found on the stairs to the Black Temple in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -3829,7 +3760,7 @@ NS.RegisterNamedMob(22857, {
 -- === END: 22857 ===
 
 -- === ENTRY: 19800 ===
--- generated: 9b002f4ce498
+-- generated: a0e9651c2794
 NS.RegisterNamedMob(19800, {
     name = "Illidari Painlasher",
     subtitle = "Sayaad · Servants of Illidan",
@@ -3846,7 +3777,6 @@ NS.RegisterNamedMob(19800, {
     summary = [=[
         Illidari Painlashers are succubi loyal to Illidan. They are found at Illidari Point in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15968,
@@ -3860,7 +3790,7 @@ NS.RegisterNamedMob(19800, {
 -- === END: 19800 ===
 
 -- === ENTRY: 22037 ===
--- generated: 42fb5d4f8d28
+-- generated: 1ac3bd5d7d8a
 NS.RegisterNamedMob(22037, {
     name = "Smith Gorlunk",
     subtitle = "Fel orc · Illidari",
@@ -3875,7 +3805,6 @@ NS.RegisterNamedMob(22037, {
         { "Status", "Killable" },
     },
     summary = [=[Smith Gorlunk is a fel orc found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13444,
@@ -3895,7 +3824,7 @@ NS.RegisterNamedMob(22037, {
 -- === END: 22037 ===
 
 -- === ENTRY: 21639 ===
--- generated: 3f48686d6765
+-- generated: 0813427fd92f
 NS.RegisterNamedMob(21639, {
     name = "Illidari Slayer (fel orc)",
     subtitle = "Fel orc · Illidari",
@@ -3909,7 +3838,6 @@ NS.RegisterNamedMob(21639, {
         { "Location", "Eclipse Point, Shadowmoon Valley" },
     },
     summary = [=[Illidari Slayers can be found guarding Grand Commander Ruusk at Eclipse Point in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35570,
@@ -3928,7 +3856,7 @@ NS.RegisterNamedMob(21639, {
 -- === END: 21639 ===
 
 -- === ENTRY: 19802 ===
--- generated: 5e95fc122659
+-- generated: 6326bb3d7f9e
 NS.RegisterNamedMob(19802, {
     name = "Illidari Shocktrooper",
     subtitle = "Felguard · Servants of Illidan",
@@ -3945,7 +3873,6 @@ NS.RegisterNamedMob(19802, {
     summary = [=[
         Illidari Shocktroopers are felguard loyal to Illidan. They are found at Illidari Point in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -3964,7 +3891,7 @@ NS.RegisterNamedMob(19802, {
 -- === END: 19802 ===
 
 -- === ENTRY: 21520 ===
--- generated: 2ded71c3a6ff
+-- generated: b23ce530de66
 NS.RegisterNamedMob(21520, {
     name = "Illidari Jailor",
     subtitle = "Satyr · Servants of Illidan",
@@ -3981,7 +3908,6 @@ NS.RegisterNamedMob(21520, {
     summary = [=[
         Illidari Jailors are satyrs loyal to Illidan. They are found at the Warden's Cage in Shadowmoon Valley, accompanied by a pair of Illidari Agonizers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38051,
@@ -3995,7 +3921,7 @@ NS.RegisterNamedMob(21520, {
 -- === END: 21520 ===
 
 -- === ENTRY: 21656 ===
--- generated: 9d6c35c1e13e
+-- generated: 59c490ed1dfc
 NS.RegisterNamedMob(21656, {
     name = "Illidari Satyr",
     subtitle = "Satyr · Servants of Illidan",
@@ -4010,7 +3936,6 @@ NS.RegisterNamedMob(21656, {
         { "Status", "Killable" },
     },
     summary = [=[Illidari Satyrs are satyrs loyal to Illidan. They are found at Illidari Point in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38048,
@@ -4026,7 +3951,7 @@ NS.RegisterNamedMob(21656, {
 -- === END: 21656 ===
 
 -- === ENTRY: 21462 ===
--- generated: 4f1866b1b157
+-- generated: 06cac25236ee
 NS.RegisterNamedMob(21462, {
     name = "Greater Felfire Diemetradon",
     subtitle = "Diemetradon",
@@ -4040,7 +3965,6 @@ NS.RegisterNamedMob(21462, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Felfire Diemetradons are diemetradons found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37945,
@@ -4068,7 +3992,7 @@ NS.RegisterNamedMob(21462, {
 -- === END: 21462 ===
 
 -- === ENTRY: 22074 ===
--- generated: 0a6422b7af40
+-- generated: eacf26c63b53
 NS.RegisterNamedMob(22074, {
     name = "Illidari Mind Breaker",
     subtitle = "Observer · Crimson Sigil, Illidari",
@@ -4085,7 +4009,6 @@ NS.RegisterNamedMob(22074, {
     summary = [=[
         Illidari Mind Breakers are observers that can be found in Shadowmoon Valley. They spawn during Battle of the Crimson Watch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38985,
@@ -4116,7 +4039,7 @@ NS.RegisterNamedMob(22074, {
 -- === END: 22074 ===
 
 -- === ENTRY: 19797 ===
--- generated: f413d77f4f69
+-- generated: c93e58c10406
 NS.RegisterNamedMob(19797, {
     name = "Illidari Highlord",
     subtitle = "Blood elf · Crimson Sigil, Illidari",
@@ -4133,7 +4056,6 @@ NS.RegisterNamedMob(19797, {
     summary = [=[
         Illidari Highlords are blood elves found in Shadowmoon Valley. They spawn during Battle of the Crimson Watch. They seem to be undead or corrupted, having the same texture as Dar'Khan Drathir, and are wearing blindfolds similar to those of the demon hunters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38010,
@@ -4161,7 +4083,7 @@ NS.RegisterNamedMob(19797, {
 -- === END: 19797 ===
 
 -- === ENTRY: 21711 ===
--- generated: d73234b05fd1
+-- generated: 95f725afad55
 NS.RegisterNamedMob(21711, {
     name = "Haalum",
     subtitle = "Broken",
@@ -4177,7 +4099,6 @@ NS.RegisterNamedMob(21711, {
     summary = [=[
         Haalum is a Broken located at the Netherwing Pass in Shadowmoon Valley. He holds a medallion fragment. He is immune to damage until his three Corrupt Air Totems are destroyed. Each of these totems summons three Corrupted Air Elementals when it is destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -4202,7 +4123,7 @@ NS.RegisterNamedMob(21711, {
 -- === END: 21711 ===
 
 -- === ENTRY: 21337 ===
--- generated: 63909ca7d055
+-- generated: d207426adf48
 NS.RegisterNamedMob(21337, {
     name = "Illidari Shadowstalker",
     subtitle = "Satyr · Servants of Illidan",
@@ -4219,7 +4140,6 @@ NS.RegisterNamedMob(21337, {
     summary = [=[
         Illidari Shadowstalkers are satyrs loyal to Illidan. They are found at Illidari Point in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -4275,7 +4195,7 @@ NS.RegisterNamedMob(21409, {
 -- === END: 21409 ===
 
 -- === ENTRY: 19799 ===
--- generated: faf3131d4aae
+-- generated: 0aeac30539a3
 NS.RegisterNamedMob(19799, {
     name = "Illidari Dreadbringer",
     subtitle = "Nathrezim · Servants of Illidan",
@@ -4292,7 +4212,6 @@ NS.RegisterNamedMob(19799, {
     summary = [=[
         Illidari Dreadbringers are nathrezim loyal to Illidan. They are found at Illidari Point in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38167,
@@ -4311,7 +4230,7 @@ NS.RegisterNamedMob(19799, {
 -- === END: 19799 ===
 
 -- === ENTRY: 21808 ===
--- generated: 927f6e645aaf
+-- generated: 6a1f5b472b5c
 NS.RegisterNamedMob(21808, {
     name = "Illidari Overseer",
     subtitle = "Satyr · Servants of Illidan",
@@ -4328,7 +4247,6 @@ NS.RegisterNamedMob(21808, {
     summary = [=[
         Illidari Overseers are satyrs loyal to Illidan. They are found at the Ruins of Baa'ri in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -4374,7 +4292,7 @@ NS.RegisterNamedMob(21778, {
 -- === END: 21778 ===
 
 -- === ENTRY: 22988 ===
--- generated: 28714af9689b
+-- generated: 14d866e02081
 NS.RegisterNamedMob(22988, {
     name = "Illidari Shadowlord",
     subtitle = "Nathrezim · Illidari",
@@ -4391,7 +4309,6 @@ NS.RegisterNamedMob(22988, {
     summary = [=[
         Illidari Shadowlords are nathrezim accompanying Vagath at the gates of the Black Temple in Shadowmoon Valley during A Distraction for Akama.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39942,
@@ -4421,7 +4338,7 @@ NS.RegisterNamedMob(22988, {
 -- === END: 22988 ===
 
 -- === ENTRY: 22075 ===
--- generated: 11a4423cb501
+-- generated: 5c99b1cc30df
 NS.RegisterNamedMob(22075, {
     name = "Illidari Soldier",
     subtitle = "Crimson Sigil, Illidari",
@@ -4434,7 +4351,6 @@ NS.RegisterNamedMob(22075, {
         { "Status", "Killable" },
     },
     summary = [=[Illidari Soldiers are found in Shadowmoon Valley. They spawn during Battle of the Crimson Watch.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35871,
@@ -4457,7 +4373,7 @@ NS.RegisterNamedMob(22075, {
 -- === END: 22075 ===
 
 -- === ENTRY: 21501 ===
--- generated: 406890e0bcb6
+-- generated: f3bcb924ec03
 NS.RegisterNamedMob(21501, {
     name = "Makazradon",
     subtitle = "Annihilan · Burning Legion",
@@ -4474,7 +4390,6 @@ NS.RegisterNamedMob(21501, {
     summary = [=[
         Makazradon is one of two massive pit lords found at Legion Hold in Shadowmoon Valley. He and his companion, Morgroron, wield weapons crafted with powerful anti-demon enchantments intended for use against Illidan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -4607,7 +4522,7 @@ NS.RegisterNamedMob(23309, {
 -- === END: 23309 ===
 
 -- === ENTRY: 22860 ===
--- generated: 99be041ae5ee
+-- generated: 8c45da33bcef
 NS.RegisterNamedMob(22860, {
     name = "Illidari Succubus",
     subtitle = "Sayaad · Servants of Illidan",
@@ -4622,7 +4537,6 @@ NS.RegisterNamedMob(22860, {
         { "Status", "Killable" },
     },
     summary = [=[Illidari Succubi are sayaad found on the stairs to the Black Temple in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32202,
@@ -4662,7 +4576,7 @@ NS.RegisterNamedMob(21735, {
 -- === END: 21735 ===
 
 -- === ENTRY: 21164 ===
--- generated: b466aa0435dd
+-- generated: 982bca2bec79
 NS.RegisterNamedMob(21164, {
     name = "Netharel",
     subtitle = "Night elf · Illidari",
@@ -4681,7 +4595,6 @@ NS.RegisterNamedMob(21164, {
 
         His fellow demon hunter Kayn Sunfury mourns his passing, and holds Altruis the Sufferer responsible for his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39135,
@@ -4746,7 +4659,7 @@ NS.RegisterNamedMob(21419, {
 -- === END: 21419 ===
 
 -- === ENTRY: 18695 ===
--- generated: 930af01521a4
+-- generated: 6f9f22dcdb53
 NS.RegisterNamedMob(18695, {
     name = "Ambassador Jerrikar",
     subtitle = "Satyr · Servants of Illidan",
@@ -4763,7 +4676,6 @@ NS.RegisterNamedMob(18695, {
     summary = [=[
         Ambassador Jerrikar is rare mob satyr found in Shadowmoon Valley. He can spawn at Coilskar Point, Illidari Point, Eclipse Point, Ruins of Baa'ri or Dragonmaw Fortress.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38926,
@@ -4810,7 +4722,7 @@ NS.RegisterNamedMob(18695, {
 -- === END: 18695 ===
 
 -- === ENTRY: 21416 ===
--- generated: 8e6b64d4f063
+-- generated: 9a048683b8a5
 NS.RegisterNamedMob(21416, {
     name = "Lakaan",
     subtitle = "Broken",
@@ -4826,7 +4738,6 @@ NS.RegisterNamedMob(21416, {
     summary = [=[
         Lakaan is a Broken located just east of Coilskar Point in Shadowmoon Valley. He holds a medallion fragment. He is immune to damage until his three Corrupt Water Totems are destroyed. Each of these totems summons two Corrupted Water Elementals when it is destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -4844,7 +4755,7 @@ NS.RegisterNamedMob(21416, {
 -- === END: 21416 ===
 
 -- === ENTRY: 21928 ===
--- generated: 5926c7e018c2
+-- generated: 38e45f218905
 NS.RegisterNamedMob(21928, {
     name = "Lothros",
     subtitle = "Nathrezim · Servants of Illidan",
@@ -4862,7 +4773,6 @@ NS.RegisterNamedMob(21928, {
     summary = [=[
         Lothros, Servant of Illidan, is an Illidari nathrezim found wandering around Illidari Point in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38167,
@@ -4901,7 +4811,7 @@ NS.RegisterNamedMob(21928, {
 -- === END: 21928 ===
 
 -- === ENTRY: 19755 ===
--- generated: 2623991a14c2
+-- generated: ada1ac1e2da0
 NS.RegisterNamedMob(19755, {
     name = "Mo'arg Weaponsmith",
     subtitle = "Mo'arg · Burning Legion",
@@ -4916,7 +4826,6 @@ NS.RegisterNamedMob(19755, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Weaponsmiths are mo'arg found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36253,
@@ -4943,7 +4852,7 @@ NS.RegisterNamedMob(19755, {
 -- === END: 19755 ===
 
 -- === ENTRY: 22093 ===
--- generated: aa28fad6924c
+-- generated: 497c4e9ad03d
 NS.RegisterNamedMob(22093, {
     name = "Illidari Watcher",
     subtitle = "Blood elf · Crimson Sigil, Illidari",
@@ -4958,7 +4867,6 @@ NS.RegisterNamedMob(22093, {
         { "Status", "Killable" },
     },
     summary = [=[Illidari Watchers are blood elves found at the Path of Conquest in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -4981,7 +4889,7 @@ NS.RegisterNamedMob(22093, {
 -- === END: 22093 ===
 
 -- === ENTRY: 21305 ===
--- generated: 8be2d393841c
+-- generated: a834f99a478f
 NS.RegisterNamedMob(21305, {
     name = "Mutant Horror",
     subtitle = "Fleshbeast",
@@ -4995,7 +4903,6 @@ NS.RegisterNamedMob(21305, {
         { "Status", "Killable" },
     },
     summary = [=[Mutant Horrors are fleshbeasts found in Shadowmoon Valley. They were mutated by fel energy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -5036,7 +4943,7 @@ NS.RegisterNamedMob(23287, {
 -- === END: 23287 ===
 
 -- === ENTRY: 19757 ===
--- generated: 991a1b074cf9
+-- generated: 9a6672a3a76b
 NS.RegisterNamedMob(19757, {
     name = "Infernal Soul",
     subtitle = "Entropic elemental",
@@ -5052,7 +4959,6 @@ NS.RegisterNamedMob(19757, {
     summary = [=[
         Infernal Souls can be found in Shadowmoon Valley inside of the Deathforge, summoned forth by Summoner Skartax.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11969,
@@ -5066,7 +4972,7 @@ NS.RegisterNamedMob(19757, {
 -- === END: 19757 ===
 
 -- === ENTRY: 18696 ===
--- generated: 438ae5186157
+-- generated: 20abec5227a3
 NS.RegisterNamedMob(18696, {
     name = "Kraator",
     subtitle = "Abyssal",
@@ -5080,7 +4986,6 @@ NS.RegisterNamedMob(18696, {
         { "Status", "Killable" },
     },
     summary = [=[Kraator is an elite rare mob abyssal in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12743,
@@ -5111,7 +5016,7 @@ NS.RegisterNamedMob(18696, {
 -- === END: 18696 ===
 
 -- === ENTRY: 21500 ===
--- generated: b35a2deae25c
+-- generated: ab3f16e4b073
 NS.RegisterNamedMob(21500, {
     name = "Morgroron",
     subtitle = "Annihilan · Burning Legion",
@@ -5128,7 +5033,6 @@ NS.RegisterNamedMob(21500, {
     summary = [=[
         Morgroron is one of two massive pit lords found at Legion Hold in Shadowmoon Valley. He and his companion, Makazradon, wield weapons crafted with powerful anti-demon enchantments intended for use against Illidan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22859,
@@ -5198,7 +5102,7 @@ NS.RegisterNamedMob(21779, {
 -- === END: 21779 ===
 
 -- === ENTRY: 23044 ===
--- generated: b075d91dd7f6
+-- generated: 872232c6c5f1
 NS.RegisterNamedMob(23044, {
     name = "Karabor Infernal",
     subtitle = "Infernal",
@@ -5214,7 +5118,6 @@ NS.RegisterNamedMob(23044, {
     summary = [=[
         Karabor Infernals are infernals summoned by Illidari Shadowlords at the gates of the Black Temple in Shadowmoon Valley during A Distraction for Akama.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12743,
@@ -5299,7 +5202,7 @@ NS.RegisterNamedMob(21477, {
 -- === END: 21477 ===
 
 -- === ENTRY: 21315 ===
--- generated: 2ef152c6fdb3
+-- generated: e542c5ac176f
 NS.RegisterNamedMob(21315, {
     name = "Ruul the Darkener",
     subtitle = "Blood elf · Eclipsion, Illidari",
@@ -5318,7 +5221,6 @@ NS.RegisterNamedMob(21315, {
 
         He appears to be wielding two Thunderfury weapons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -5358,7 +5260,7 @@ NS.RegisterNamedMob(21315, {
 -- === END: 21315 ===
 
 -- === ENTRY: 23168 ===
--- generated: f08833dae878
+-- generated: 09afcef63092
 NS.RegisterNamedMob(23168, {
     name = "Or'kaos the Insane",
     subtitle = "Drakonid",
@@ -5374,7 +5276,6 @@ NS.RegisterNamedMob(23168, {
     summary = [=[
         Or'kaos the Insane is a nether drakonid patrolling a floating island on the southeastern edge of Netherwing Ledge in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -5400,7 +5301,7 @@ NS.RegisterNamedMob(23168, {
 -- === END: 23168 ===
 
 -- === ENTRY: 21196 ===
--- generated: 275c74740ca3
+-- generated: a55058fff894
 NS.RegisterNamedMob(21196, {
     name = "Ravenous Flayer",
     subtitle = "Rock flayer · Ravenous flayers",
@@ -5415,7 +5316,6 @@ NS.RegisterNamedMob(21196, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Flayers are rock flayers found in the Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37933,
@@ -5429,7 +5329,7 @@ NS.RegisterNamedMob(21196, {
 -- === END: 21196 ===
 
 -- === ENTRY: 20563 ===
--- generated: dcd4919145e7
+-- generated: a5d9dc93a890
 NS.RegisterNamedMob(20563, {
     name = "Grand Commander Ruusk",
     subtitle = "Blood elf · Eclipsion, Illidari",
@@ -5448,7 +5348,6 @@ NS.RegisterNamedMob(20563, {
 
         He is involved in the quest What Illidan Wants, Illidan Gets.... While he is normally hostile and can be killed, there is no quest to do so.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16856,
@@ -5524,7 +5423,7 @@ NS.RegisterNamedMob(23326, {
 -- === END: 23326 ===
 
 -- === ENTRY: 21478 ===
--- generated: cc791621d451
+-- generated: 9069821af36e
 NS.RegisterNamedMob(21478, {
     name = "Rocknail Ripper",
     subtitle = "Rock flayer · Rocknail flayers",
@@ -5539,7 +5438,6 @@ NS.RegisterNamedMob(21478, {
         { "Status", "Killable" },
     },
     summary = [=[Rocknail Rippers are rock flayers found at the Netherwing Fields in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33912,
@@ -5557,7 +5455,7 @@ NS.RegisterNamedMob(21478, {
 -- === END: 21478 ===
 
 -- === ENTRY: 22106 ===
--- generated: ec92f102252e
+-- generated: f61ad28226d1
 NS.RegisterNamedMob(22106, {
     name = "Ruul's Netherdrake",
     subtitle = "Nether drake",
@@ -5572,7 +5470,6 @@ NS.RegisterNamedMob(22106, {
     summary = [=[
         Ruul's Netherdrake is a nether drake that spawns when players kill Ruul the Darkener at the Netherwing Fields in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38344,
@@ -5591,7 +5488,7 @@ NS.RegisterNamedMob(22106, {
 -- === END: 22106 ===
 
 -- === ENTRY: 19759 ===
--- generated: f6e9f4854f47
+-- generated: 99db65ea3753
 NS.RegisterNamedMob(19759, {
     name = "Newly Crafted Infernal",
     subtitle = "Infernal",
@@ -5604,7 +5501,6 @@ NS.RegisterNamedMob(19759, {
         { "Location", "Deathforge, Shadowmoon Valley" },
     },
     summary = [=[Newly Crafted Infernals can be found in the Deathforge in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12743,
@@ -5618,7 +5514,7 @@ NS.RegisterNamedMob(19759, {
 -- === END: 19759 ===
 
 -- === ENTRY: 23169 ===
--- generated: 18493ae12c34
+-- generated: cc5b44490da5
 NS.RegisterNamedMob(23169, {
     name = "Nethermine Flayer",
     subtitle = "Rock flayer · Nethermine flayers",
@@ -5633,7 +5529,6 @@ NS.RegisterNamedMob(23169, {
         { "Status", "Killable" },
     },
     summary = [=[Nethermine Flayers are rock flayers located in the Netherwing Mines in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -5660,7 +5555,7 @@ NS.RegisterNamedMob(23169, {
 -- === END: 23169 ===
 
 -- === ENTRY: 21287 ===
--- generated: ee9be260d236
+-- generated: deaa194d53bf
 NS.RegisterNamedMob(21287, {
     name = "Warbringer Razuun",
     subtitle = "Man'ari eredar · Shadow Council, Burning Legion",
@@ -5677,7 +5572,6 @@ NS.RegisterNamedMob(21287, {
     summary = [=[
         Warbringer Razuun is the leader of the Shadow Council creating infernals at the Deathforge in Shadowmoon Valley. He was once a draenei, but at some point betrayed his people and became a man'ari.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -5721,7 +5615,7 @@ NS.RegisterNamedMob(21499, {
 -- === END: 21499 ===
 
 -- === ENTRY: 21901 ===
--- generated: d7e3c0fe882f
+-- generated: 376ca6d07ef1
 NS.RegisterNamedMob(21901, {
     name = "Netherskate",
     subtitle = "Nether ray",
@@ -5739,7 +5633,6 @@ NS.RegisterNamedMob(21901, {
 
         Like the Netherwing Ray, they have no mana of their own, but will steal it from foes, and if they drain enough will cast Nether Shock.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17008,
@@ -5764,7 +5657,7 @@ NS.RegisterNamedMob(21901, {
 -- === END: 21901 ===
 
 -- === ENTRY: 23264 ===
--- generated: aea1a70eeaf6
+-- generated: d37d87e482fa
 NS.RegisterNamedMob(23264, {
     name = "Overmine Flayer",
     subtitle = "Rock flayer · Overmine flayers",
@@ -5779,7 +5672,6 @@ NS.RegisterNamedMob(23264, {
         { "Status", "Killable" },
     },
     summary = [=[Overmine Flayers are rock flayers located on Netherwing Ledge in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33811,
@@ -5816,7 +5708,7 @@ NS.RegisterNamedMob(23264, {
 -- === END: 23264 ===
 
 -- === ENTRY: 21663 ===
--- generated: 70d7f3385782
+-- generated: 3fbe41174ca5
 NS.RegisterNamedMob(21663, {
     name = "Oronu the Elder",
     subtitle = "Broken · Ashtongue tribe",
@@ -5831,7 +5723,6 @@ NS.RegisterNamedMob(21663, {
         { "Status", "Killable" },
     },
     summary = [=[Oronu the Elder is a Broken shaman found at the Ruins of Baa'ri in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11986,
@@ -5908,7 +5799,7 @@ NS.RegisterNamedMob(23501, {
 -- === END: 23501 ===
 
 -- === ENTRY: 23285 ===
--- generated: cfd65e6c7ad7
+-- generated: 304662d736c6
 NS.RegisterNamedMob(23285, {
     name = "Nethermine Burster",
     subtitle = "Sand worm",
@@ -5924,7 +5815,6 @@ NS.RegisterNamedMob(23285, {
     summary = [=[
         Nethermine Bursters are sand worms that can be found inside the Netherwing Mines in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32738,
@@ -5956,7 +5846,7 @@ NS.RegisterNamedMob(23285, {
 -- === END: 23285 ===
 
 -- === ENTRY: 22072 ===
--- generated: 42d48d86fc3e
+-- generated: 61849b098228
 NS.RegisterNamedMob(22072, {
     name = "Shadowsworn Drakonid",
     subtitle = "Drakonid · Servants of Illidan",
@@ -5973,7 +5863,6 @@ NS.RegisterNamedMob(22072, {
     summary = [=[
         Shadowsworn Drakonid are drakonid found at the Ata'mal Terrace of Black Temple in Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -6022,7 +5911,7 @@ NS.RegisterNamedMob(22102, {
 -- === END: 22102 ===
 
 -- === ENTRY: 21207 ===
--- generated: f3b9991e8408
+-- generated: b7edd6499c2a
 NS.RegisterNamedMob(21207, {
     name = "Summoner Skartax",
     subtitle = "Orc · Shadow Council",
@@ -6039,7 +5928,6 @@ NS.RegisterNamedMob(21207, {
     summary = [=[
         Summoner Skartax is an orc found in the Deathforge in Shadowmoon Valley. He occasionally summons in Infernal Souls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12471,
@@ -6104,7 +5992,7 @@ NS.RegisterNamedMob(19824, {
 -- === END: 19824 ===
 
 -- === ENTRY: 22858 ===
--- generated: 1e9536ab3897
+-- generated: bc43978ad4b8
 NS.RegisterNamedMob(22858, {
     name = "Shadowhoof Assassin",
     subtitle = "Satyr · Shadowhoof, Servants of Illidan",
@@ -6119,7 +6007,6 @@ NS.RegisterNamedMob(22858, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowhoof Assassins are satyr found on the stairs to the Black Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14873,
@@ -6172,7 +6059,7 @@ NS.RegisterNamedMob(20684, {
 -- === END: 20684 ===
 
 -- === ENTRY: 21108 ===
--- generated: ded9b3f5bf9e
+-- generated: 7160344ae2d3
 NS.RegisterNamedMob(21108, {
     name = "Spawn of Uvuros",
     subtitle = "Fel beast",
@@ -6188,7 +6075,6 @@ NS.RegisterNamedMob(21108, {
     summary = [=[
         Spawn of Uvuros are hostile fel beasts found in Shadowmoon Valley's Hand of Gul'dan. These hounds are the offspring of the patriarch Uvuros, who overlooks the valley from his favorite cliff.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36406,
@@ -6279,7 +6165,7 @@ NS.RegisterNamedMob(22082, {
 -- === END: 22082 ===
 
 -- === ENTRY: 21450 ===
--- generated: a7fac420ad17
+-- generated: ed0bf4795db7
 NS.RegisterNamedMob(21450, {
     name = "Skethyl Owl",
     subtitle = "Kaliri",
@@ -6293,7 +6179,6 @@ NS.RegisterNamedMob(21450, {
         { "Status", "Killable" },
     },
     summary = [=[Skethyl Owls are undead kaliri found flying around Sketh'lon in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38254,
@@ -6367,7 +6252,7 @@ NS.RegisterNamedMob(22265, {
 -- === END: 22265 ===
 
 -- === ENTRY: 21302 ===
--- generated: 2095a578f556
+-- generated: 57fa5fb66631
 NS.RegisterNamedMob(21302, {
     name = "Shadow Council Warlock",
     subtitle = "Orc · Shadow Council",
@@ -6382,7 +6267,6 @@ NS.RegisterNamedMob(21302, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Council Warlocks are orcs found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37992,
@@ -6446,7 +6330,7 @@ NS.RegisterNamedMob(21788, {
 -- === END: 21788 ===
 
 -- === ENTRY: 22859 ===
--- generated: 72fdb7bb2e2f
+-- generated: 4ca697585d30
 NS.RegisterNamedMob(22859, {
     name = "Shadowhoof Summoner",
     subtitle = "Satyr · Shadowhoof, Servants of Illidan",
@@ -6461,7 +6345,6 @@ NS.RegisterNamedMob(22859, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowhoof Summoners are satyrs found on the stairs to the Black Temple in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -6525,7 +6408,7 @@ NS.RegisterNamedMob(22134, {
 -- === END: 22134 ===
 
 -- === ENTRY: 22081 ===
--- generated: c3c65c24b4cc
+-- generated: aa7a12c59737
 NS.RegisterNamedMob(22081, {
     name = "Shadowmoon Darkweaver",
     subtitle = "Fel orc · Shadowmoon clan, Servants of Illidan",
@@ -6540,7 +6423,6 @@ NS.RegisterNamedMob(22081, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Darkweavers are fel orcs found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Summoning",
@@ -6584,7 +6466,7 @@ NS.RegisterNamedMob(21754, {
 -- === END: 21754 ===
 
 -- === ENTRY: 21742 ===
--- generated: 13a0e934d441
+-- generated: 72271a465d12
 NS.RegisterNamedMob(21742, {
     name = "Sunfury Eradicator",
     subtitle = "Blood elf · Sunfury",
@@ -6599,7 +6481,6 @@ NS.RegisterNamedMob(21742, {
         { "Status", "Killable" },
     },
     summary = [=[Sunfury Eradicators are blood elves found at the Ruins of Karabor in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17137,
@@ -6627,7 +6508,7 @@ NS.RegisterNamedMob(21742, {
 -- === END: 21742 ===
 
 -- === ENTRY: 21102 ===
--- generated: 2795d4868fd1
+-- generated: a0c828d1f8aa
 NS.RegisterNamedMob(21102, {
     name = "Uvuros",
     subtitle = "Fel beast",
@@ -6642,7 +6523,6 @@ NS.RegisterNamedMob(21102, {
     summary = [=[
         Uvuros can be found in Shadowmoon Valley. He is also the patriarch of the core hounds that live around the volcano. His moves are Terrifying Roar and Double Breath. Although it is possible for hunters with the 31 point Exotic Beasts to catch him, it is also required that he be demolished for a quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38361,
@@ -6706,7 +6586,7 @@ NS.RegisterNamedMob(20427, {
 -- === END: 20427 ===
 
 -- === ENTRY: 22076 ===
--- generated: 571c83b8f04f
+-- generated: 4aa4bac00cdf
 NS.RegisterNamedMob(22076, {
     name = "Torloth the Magnificent",
     subtitle = "Blood elf · Crimson Sigil, Illidari",
@@ -6723,7 +6603,6 @@ NS.RegisterNamedMob(22076, {
     summary = [=[
         Torloth the Magnificent can be found at Crimson Watch in Shadowmoon Valley. He is a powerful warrior of the Crimson Sigil and spawns only during Battle of the Crimson Watch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -6749,7 +6628,7 @@ NS.RegisterNamedMob(22076, {
 -- === END: 22076 ===
 
 -- === ENTRY: 21503 ===
--- generated: 40eb3b511908
+-- generated: 4d0658514d73
 NS.RegisterNamedMob(21503, {
     name = "Sunfury Warlock",
     subtitle = "Blood elf · Sunfury",
@@ -6766,7 +6645,6 @@ NS.RegisterNamedMob(21503, {
     summary = [=[
         Sunfury Warlocks are blood elves found at the Ruins of Karabor in Shadowmoon Valley. They keep terrorguards as pets. Some of them are keeping the pit lord Azaloth banished, as he has proven too strong for simple training.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32707,
@@ -6792,7 +6670,7 @@ NS.RegisterNamedMob(21503, {
 -- === END: 21503 ===
 
 -- === ENTRY: 21979 ===
--- generated: 3c77a4f5e06e
+-- generated: b53bdfcf110b
 NS.RegisterNamedMob(21979, {
     name = "Val'zareq the Conqueror",
     subtitle = "Blood elf · Crimson Sigil, Illidari",
@@ -6809,7 +6687,6 @@ NS.RegisterNamedMob(21979, {
     summary = [=[
         Val'zareq the Conqueror is a blood elf found in Shadowmoon Valley, east of Eclipse Point. He is the head of the Crimson Sigil and is one of Illidan's greatest of followers outside of the Black Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38094,
@@ -6859,7 +6736,7 @@ NS.RegisterNamedMob(21801, {
 -- === END: 21801 ===
 
 -- === ENTRY: 21710 ===
--- generated: e8b1cccc9b4d
+-- generated: 133fcb823afe
 NS.RegisterNamedMob(21710, {
     name = "Uylaru",
     subtitle = "Broken",
@@ -6875,7 +6752,6 @@ NS.RegisterNamedMob(21710, {
     summary = [=[
         Uylaru is a Broken located at the Fel Pits in Shadowmoon Valley. He holds a medallion fragment. He is immune to damage until his three Corrupt Fire Totems are destroyed. Each of these totems summons two Corrupted Fire Elementals when it is destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38581,
@@ -6900,7 +6776,7 @@ NS.RegisterNamedMob(21710, {
 -- === END: 21710 ===
 
 -- === ENTRY: 21743 ===
--- generated: 5404ca236a2f
+-- generated: ecc6b32d2abd
 NS.RegisterNamedMob(21743, {
     name = "Sunfury Blood Lord",
     subtitle = "Blood elf · Sunfury",
@@ -6915,7 +6791,6 @@ NS.RegisterNamedMob(21743, {
         { "Status", "Killable" },
     },
     summary = [=[Sunfury Blood Lords are blood elves found at the Ruins of Karabor in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37577,
@@ -6993,7 +6868,7 @@ NS.RegisterNamedMob(21410, {
 -- === END: 21410 ===
 
 -- === ENTRY: 21505 ===
--- generated: a586384f33bf
+-- generated: d1718390237e
 NS.RegisterNamedMob(21505, {
     name = "Sunfury Summoner",
     subtitle = "Blood elf · Sunfury",
@@ -7010,7 +6885,6 @@ NS.RegisterNamedMob(21505, {
     summary = [=[
         Sunfury Summoners are blood elves found at Ruins of Karabor in Shadowmoon Valley. They summon terrorguards for initiates and supplicants to train on.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -7115,7 +6989,7 @@ NS.RegisterNamedMob("vagath", {
 -- === END: vagath ===
 
 -- === ENTRY: 21827 ===
--- generated: 6c259577de44
+-- generated: 909ae7b7c806
 NS.RegisterNamedMob(21827, {
     name = "Zandras",
     subtitle = "Satyr · Servants of Illidan",
@@ -7130,7 +7004,6 @@ NS.RegisterNamedMob(21827, {
         { "Status", "Killable" },
     },
     summary = [=[Zandras is a satyr found at the Warden's Cage in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38051,
@@ -7148,7 +7021,7 @@ NS.RegisterNamedMob(21827, {
 -- === END: 21827 ===
 
 -- === ENTRY: 21168 ===
--- generated: 5ad5f132dd0a
+-- generated: 56bb54a310b3
 NS.RegisterNamedMob(21168, {
     name = "Theras",
     subtitle = "Night elf · Illidari",
@@ -7167,7 +7040,6 @@ NS.RegisterNamedMob(21168, {
 
         His fellow demon hunter Kayn Sunfury mourns his passing and holds Altruis the Sufferer responsible for his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39262,
@@ -7202,7 +7074,7 @@ NS.RegisterNamedMob(21168, {
 -- === END: 21168 ===
 
 -- === ENTRY: 11980 ===
--- generated: 0e1861583cb3
+-- generated: 8d62f81771be
 NS.RegisterNamedMob(11980, {
     name = "Zuluhed the Whacked",
     subtitle = "Dragonmaw clan, Illidari, Fel Horde",
@@ -7218,7 +7090,6 @@ NS.RegisterNamedMob(11980, {
     summary = [=[
         Zuluhed the Whacked was one of the few remaining orc shamans within the Old Horde in Azeroth. Due to his consumption of the blood of Mannoroth, he did not embrace his true heritage and eventually began to practice the dark magics prescribed by Gul'dan and the Shadow Council. Unlike his fellow Dragonmaw, he did not become a fel orc.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19717,
@@ -7292,7 +7163,7 @@ NS.RegisterNamedMob(11980, {
 -- === END: 11980 ===
 
 -- === ENTRY: 21908 ===
--- generated: db1b92710b7d
+-- generated: f2b7919eb12a
 NS.RegisterNamedMob(21908, {
     name = "Spellbound Terrorguard",
     subtitle = "Terrorguard · Burning Legion",
@@ -7309,7 +7180,6 @@ NS.RegisterNamedMob(21908, {
     summary = [=[
         Spellbound Terrorguards are terrorguards found at the Ruins of Karabor in Shadowmoon Valley. They are summoned by Sunfury Summoners to train Demon Hunter Initiates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37488,
@@ -7338,7 +7208,7 @@ NS.RegisterNamedMob(21908, {
 -- === END: 21908 ===
 
 -- === ENTRY: 21314 ===
--- generated: dcec772d2e0e
+-- generated: cfd03fa56e7a
 NS.RegisterNamedMob(21314, {
     name = "Terrormaster",
     subtitle = "Terrorguard · Burning Legion",
@@ -7353,7 +7223,6 @@ NS.RegisterNamedMob(21314, {
         { "Status", "Killable" },
     },
     summary = [=[Terrormasters are terrorguards found in Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -7405,7 +7274,7 @@ NS.RegisterNamedMob(19740, {
 -- === END: 19740 ===
 
 -- === ENTRY: 21249 ===
--- generated: 3c47bac08192
+-- generated: 53c47ab24141
 NS.RegisterNamedMob(21249, {
     name = "Wrathstalker",
     subtitle = "Wrathguard · Burning Legion",
@@ -7422,7 +7291,6 @@ NS.RegisterNamedMob(21249, {
     summary = [=[
         Wrathstalkers are wrathguard that periodically spawn on the road near Legion Hold in Shadowmoon Valley, where they will attack a group of fel orcs consisting of the Bonechewer Messenger and 4 Bonechewer Marauders that periodically rides there from Terokkar Forest. After a short while, they will despawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,

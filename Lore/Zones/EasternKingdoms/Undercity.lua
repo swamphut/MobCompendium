@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 108798 ===
--- generated: a1e7d4cddec0
+-- generated: 5d030066e885
 NS.RegisterNamedMob(108798, {
     name = "Sewer Sludge",
     subtitle = "Sludge beast",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(108798, {
 
         Others were encountered by the Black Harvest champions in Dalaran's Underbelly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224798,
@@ -42,7 +41,7 @@ NS.RegisterNamedMob(108798, {
 -- === END: 108798 ===
 
 -- === ENTRY: 108719 ===
--- generated: 1fb406f9eb19
+-- generated: ca6a8d8df16f
 NS.RegisterNamedMob(108719, {
     name = "Gurgoth",
     subtitle = "Plague eruptor · Horde (Forsaken)",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob(108719, {
     summary = [=[
         Gurgoth is a plague eruptor located in The Apothecarium in Undercity. He is the pet of Doctor Martin Felben. Gurgoth is killed by Thassarian and the Deathlord of the Ebon Blade who had infiltrated the city in order to rescue Koltira Deathweaver.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224817,

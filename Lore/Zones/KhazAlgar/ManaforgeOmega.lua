@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 236549 ===
--- generated: 3f732e39da62
+-- generated: 848e4da5f775
 NS.RegisterNamedMob(236549, {
     name = "Crystalline Golem",
     subtitle = "Crystal elemental",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(236549, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Golems are crystal elementals located in the Wastes of K'aresh in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216204,
@@ -58,7 +57,7 @@ NS.RegisterNamedMob(236549, {
 -- === END: 236549 ===
 
 -- === ENTRY: 237861 ===
--- generated: b981a1e26e3f
+-- generated: 19a8383df6ba
 NS.RegisterNamedMob(237861, {
     name = "Fractillus",
     subtitle = "Elemental",
@@ -72,7 +71,6 @@ NS.RegisterNamedMob(237861, {
         { "Status", "Killable" },
     },
     summary = [=[Fractillus is a boss in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1233657,
@@ -898,7 +896,7 @@ NS.RegisterNamedMob(247989, {
 -- === END: 247989 ===
 
 -- === ENTRY: 233816 ===
--- generated: 5f8bbe2f4a6f
+-- generated: 0cbae3d927cf
 NS.RegisterNamedMob(233816, {
     name = "Soulbinder Naazindhri",
     subtitle = "Void ethereal · Shadowguard",
@@ -913,7 +911,6 @@ NS.RegisterNamedMob(233816, {
         { "Status", "Killable" },
     },
     summary = [=[Soulbinder Naazindhri is a boss in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1225582,
@@ -1115,7 +1112,7 @@ NS.RegisterNamedMob(233816, {
 -- === END: 233816 ===
 
 -- === ENTRY: 241803 ===
--- generated: 3efa31c6a2fa
+-- generated: 2d26039abef8
 NS.RegisterNamedMob(241803, {
     name = "Nexus-Prince Ky'vor",
     subtitle = "Ethereal · Shadowguard",
@@ -1131,7 +1128,6 @@ NS.RegisterNamedMob(241803, {
     summary = [=[
         Nexus-Prince Ky'vor is an ethereal located in the Shadow Docks in the Manaforge Omega. He is one of shadowguards summoned by Nexus-King Salhadaar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1230263,
@@ -1204,7 +1200,7 @@ NS.RegisterNamedMob(237662, {
 -- === END: 237662 ===
 
 -- === ENTRY: 245255 ===
--- generated: 653119257891
+-- generated: 1823329b1096
 NS.RegisterNamedMob(245255, {
     name = "Artoshion",
     subtitle = "Voidlord",
@@ -1219,7 +1215,6 @@ NS.RegisterNamedMob(245255, {
     summary = [=[
         Artoshion is a Voidlord located in the Dark Heart in the Manaforge Omega. He is summoned by Dimensius.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239262,
@@ -1273,7 +1268,7 @@ NS.RegisterNamedMob(245255, {
 -- === END: 245255 ===
 
 -- === ENTRY: 241800 ===
--- generated: 114c215d4a38
+-- generated: 9ecf3bc86588
 NS.RegisterNamedMob(241800, {
     name = "Manaforged Titan",
     subtitle = "K'areshi automaton · Shadowguard",
@@ -1288,7 +1283,6 @@ NS.RegisterNamedMob(241800, {
         { "Status", "Killable" },
     },
     summary = [=[Manaforged Titans are K'areshi automatons located in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232399,
@@ -1311,7 +1305,7 @@ NS.RegisterNamedMob(241800, {
 -- === END: 241800 ===
 
 -- === ENTRY: 242587 ===
--- generated: d78923745309
+-- generated: 4291af7c9333
 NS.RegisterNamedMob(242587, {
     name = "Living Mass",
     subtitle = "Voidwraith",
@@ -1325,7 +1319,6 @@ NS.RegisterNamedMob(242587, {
         { "Status", "Killable" },
     },
     summary = [=[Living Masses are voidwraiths located in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231005,
@@ -1368,7 +1361,7 @@ NS.RegisterNamedMob(241240, {
 -- === END: 241240 ===
 
 -- === ENTRY: 236947 ===
--- generated: 65a3ba779b6d
+-- generated: 453e3ce32806
 NS.RegisterNamedMob(236947, {
     name = "Burrowing Creeper",
     subtitle = "Creeper",
@@ -1381,7 +1374,6 @@ NS.RegisterNamedMob(236947, {
         { "Status", "Killable" },
     },
     summary = [=[Burrowing Creepers are creepers located in the Wastes of K'aresh in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1224094,
@@ -1416,7 +1408,7 @@ NS.RegisterNamedMob(236947, {
 -- === END: 236947 ===
 
 -- === ENTRY: 245601 ===
--- generated: e6685ac47a8d
+-- generated: fd01de4bac95
 NS.RegisterNamedMob(245601, {
     name = "Enforcer Jak'tull",
     subtitle = "Void ethereal · Shadowguard",
@@ -1431,7 +1423,6 @@ NS.RegisterNamedMob(245601, {
         { "Status", "Killable" },
     },
     summary = [=[Enforcer Jak'tull is a void ethereal located at the Shadow Docks in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227704,
@@ -1466,7 +1457,7 @@ NS.RegisterNamedMob(245601, {
 -- === END: 245601 ===
 
 -- === ENTRY: 234041 ===
--- generated: 80b15f5da927
+-- generated: b91922fbebbf
 NS.RegisterNamedMob(234041, {
     name = "Forge Sentinel",
     subtitle = "K'areshi automaton",
@@ -1483,7 +1474,6 @@ NS.RegisterNamedMob(234041, {
     summary = [=[
         Forge Sentinels are K'areshi automatons located in the Forge Core and at the Shadow Docks in Manaforge Omega.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1224760,
@@ -1513,7 +1503,7 @@ NS.RegisterNamedMob(234041, {
 -- === END: 234041 ===
 
 -- === ENTRY: 246874 ===
--- generated: 5bd9e66d7968
+-- generated: 8e3935936a1e
 NS.RegisterNamedMob(246874, {
     name = "Influx Warden",
     subtitle = "K'areshi automaton",
@@ -1527,7 +1517,6 @@ NS.RegisterNamedMob(246874, {
         { "Status", "Killable" },
     },
     summary = [=[Influx Wardens are K'areshi automatons located in the Forge Core in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1245611,
@@ -1550,7 +1539,7 @@ NS.RegisterNamedMob(246874, {
 -- === END: 246874 ===
 
 -- === ENTRY: 242649 ===
--- generated: 2c78f734e19c
+-- generated: a65a60e4b3d4
 NS.RegisterNamedMob(242649, {
     name = "Nascent Acolyte",
     subtitle = "Void ethereal · Shadowguard",
@@ -1565,7 +1554,6 @@ NS.RegisterNamedMob(242649, {
         { "Status", "Killable" },
     },
     summary = [=[Nascent Acolytes are void ethereals located in the Unbound Vault in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231059,
@@ -1586,7 +1574,7 @@ NS.RegisterNamedMob(242649, {
 -- === END: 242649 ===
 
 -- === ENTRY: 248626 ===
--- generated: 5baaba0a7558
+-- generated: 4e231053f6e5
 NS.RegisterNamedMob(248626, {
     name = "Nascent Darkmage",
     subtitle = "Void ethereal · Shadowguard",
@@ -1601,7 +1589,6 @@ NS.RegisterNamedMob(248626, {
         { "Status", "Killable" },
     },
     summary = [=[Nascent Darkmages are void ethereals located in the Unbound Vault in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231059,
@@ -1629,7 +1616,7 @@ NS.RegisterNamedMob(248626, {
 -- === END: 248626 ===
 
 -- === ENTRY: 242648 ===
--- generated: be7591030c80
+-- generated: 1ce953f98211
 NS.RegisterNamedMob(242648, {
     name = "Nascent Shadowguard",
     subtitle = "Void ethereal · Shadowguard",
@@ -1645,7 +1632,6 @@ NS.RegisterNamedMob(242648, {
         { "Status", "Killable" },
     },
     summary = [=[Nascent Shadowguards are void ethereals located in the Unbound Vault in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1215278,
@@ -1666,7 +1652,7 @@ NS.RegisterNamedMob(242648, {
 -- === END: 242648 ===
 
 -- === ENTRY: 233814 ===
--- generated: d1bd7d6f8bb2
+-- generated: b03621a8502a
 NS.RegisterNamedMob(233814, {
     name = "Plexus Sentinel",
     subtitle = "K'areshi automaton",
@@ -1680,7 +1666,6 @@ NS.RegisterNamedMob(233814, {
         { "Status", "Destroyable" },
     },
     summary = [=[Plexus Sentinel is a K'areshi automaton boss in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1218148,
@@ -2066,7 +2051,7 @@ NS.RegisterNamedMob(245826, {
 -- === END: 245826 ===
 
 -- === ENTRY: 245222 ===
--- generated: d683d018c7fd
+-- generated: d66c5e8ef803
 NS.RegisterNamedMob(245222, {
     name = "Pargoth",
     subtitle = "Voidlord",
@@ -2081,7 +2066,6 @@ NS.RegisterNamedMob(245222, {
     summary = [=[
         Pargoth is a Voidlord located in the Dark Heart in the Manaforge Omega. He is summoned by Dimensius.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239262,
@@ -2149,7 +2133,7 @@ NS.RegisterNamedMob(245222, {
 -- === END: 245222 ===
 
 -- === ENTRY: 237981 ===
--- generated: 51122a8cd89f
+-- generated: d0a4c25e0dad
 NS.RegisterNamedMob(237981, {
     name = "Shadowguard Mage",
     subtitle = "Void ethereal · Shadowguard",
@@ -2164,7 +2148,6 @@ NS.RegisterNamedMob(237981, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Mages are void ethereals located in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252952,
@@ -2180,7 +2163,7 @@ NS.RegisterNamedMob(237981, {
 -- === END: 237981 ===
 
 -- === ENTRY: 237897 ===
--- generated: 196f1ae2a559
+-- generated: 8939a0ae6574
 NS.RegisterNamedMob(237897, {
     name = "Shadowguard Assassin (Manaforge Omega)",
     subtitle = "Void ethereal · Shadowguard",
@@ -2195,7 +2178,6 @@ NS.RegisterNamedMob(237897, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Assassins are void ethereals located in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1248979,
@@ -2211,7 +2193,7 @@ NS.RegisterNamedMob(237897, {
 -- === END: 237897 ===
 
 -- === ENTRY: 244922 ===
--- generated: dd067e36b729
+-- generated: e66db2c5be99
 NS.RegisterNamedMob(244922, {
     name = "Shadowguard Phaseblade (Manaforge Omega)",
     subtitle = "Void ethereal · Shadowguard",
@@ -2226,7 +2208,6 @@ NS.RegisterNamedMob(244922, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Phaseblades are void ethereals located in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1235576,
@@ -2247,7 +2228,7 @@ NS.RegisterNamedMob(244922, {
 -- === END: 244922 ===
 
 -- === ENTRY: 241801 ===
--- generated: bb5a6fef84a8
+-- generated: 1bf31eabc8af
 NS.RegisterNamedMob(241801, {
     name = "Shadowguard Reaper",
     subtitle = "Void ethereal · Shadowguard",
@@ -2262,7 +2243,6 @@ NS.RegisterNamedMob(241801, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Reapers are void ethereals located in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1228053,
@@ -2290,7 +2270,7 @@ NS.RegisterNamedMob(241801, {
 -- === END: 241801 ===
 
 -- === ENTRY: 248589 ===
--- generated: d732efb2d61b
+-- generated: 436e9105eaba
 NS.RegisterNamedMob(248589, {
     name = "Nullbinder",
     subtitle = "Voidwalker",
@@ -2304,7 +2284,6 @@ NS.RegisterNamedMob(248589, {
         { "Status", "Killable" },
     },
     summary = [=[Nullbinders are voidwalkers located in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1249248,
@@ -2325,7 +2304,7 @@ NS.RegisterNamedMob(248589, {
 -- === END: 248589 ===
 
 -- === ENTRY: 234051 ===
--- generated: 22bc94340b48
+-- generated: c8a5b6cf272b
 NS.RegisterNamedMob(234051, {
     name = "Netherfang Soulbarker",
     subtitle = "Void hound",
@@ -2339,7 +2318,6 @@ NS.RegisterNamedMob(234051, {
         { "Status", "Killable" },
     },
     summary = [=[Netherfang Soulbarkers are void hounds located in the Unbound Vault in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1226277,
@@ -2365,7 +2343,7 @@ NS.RegisterNamedMob(234051, {
 -- === END: 234051 ===
 
 -- === ENTRY: 234843 ===
--- generated: 69aac3bc15e3
+-- generated: 37070d79b159
 NS.RegisterNamedMob(234843, {
     name = "Phase Stalker",
     subtitle = "Warp stalker",
@@ -2379,7 +2357,6 @@ NS.RegisterNamedMob(234843, {
         { "Status", "Killable" },
     },
     summary = [=[Phase Stalkers are warp stalkers located in the Wastes of K'aresh in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1223944,
@@ -2395,7 +2372,7 @@ NS.RegisterNamedMob(234843, {
 -- === END: 234843 ===
 
 -- === ENTRY: 235807 ===
--- generated: 50604513a975
+-- generated: 03f1fa492933
 NS.RegisterNamedMob(235807, {
     name = "Shadowguard Acolyte",
     subtitle = "Void ethereal · Shadowguard",
@@ -2411,7 +2388,6 @@ NS.RegisterNamedMob(235807, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Acolytes are void ethereals located in the Forge Core in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1215227,
@@ -2425,7 +2401,7 @@ NS.RegisterNamedMob(235807, {
 -- === END: 235807 ===
 
 -- === ENTRY: 235805 ===
--- generated: e7401f5bbac8
+-- generated: 557781603bba
 NS.RegisterNamedMob(235805, {
     name = "Shadowguard Darkmage",
     subtitle = "Void ethereal · Shadowguard",
@@ -2440,7 +2416,6 @@ NS.RegisterNamedMob(235805, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Darkmages are void ethereals located in the Forge Core in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1223211,
@@ -2461,7 +2436,7 @@ NS.RegisterNamedMob(235805, {
 -- === END: 235805 ===
 
 -- === ENTRY: 241242 ===
--- generated: c8cade248fae
+-- generated: a4dd67733b6d
 NS.RegisterNamedMob(241242, {
     name = "Shadowguard Harvester",
     subtitle = "Void ethereal · Shadowguard",
@@ -2476,7 +2451,6 @@ NS.RegisterNamedMob(241242, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Harvesters are void ethereals located in the Cultivation Chambers in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1226903,
@@ -2492,7 +2466,7 @@ NS.RegisterNamedMob(241242, {
 -- === END: 241242 ===
 
 -- === ENTRY: 241304 ===
--- generated: 0d3faab3eb59
+-- generated: 21521c9e35f8
 NS.RegisterNamedMob(241304, {
     name = "Shadowguard Infuser",
     subtitle = "Void ethereal · Shadowguard",
@@ -2508,7 +2482,6 @@ NS.RegisterNamedMob(241304, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Infusers are void ethereals located in the Cultivation Chambers in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1226950,
@@ -2538,7 +2511,7 @@ NS.RegisterNamedMob(241304, {
 -- === END: 241304 ===
 
 -- === ENTRY: 241666 ===
--- generated: 7f86f2fea36f
+-- generated: eb88729fa985
 NS.RegisterNamedMob(241666, {
     name = "Shadowguard Juggernaut",
     subtitle = "Void ethereal · Shadowguard",
@@ -2553,7 +2526,6 @@ NS.RegisterNamedMob(241666, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Juggernauts are void ethereals located at the Shadow Docks in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227704,
@@ -2581,7 +2553,7 @@ NS.RegisterNamedMob(241666, {
 -- === END: 241666 ===
 
 -- === ENTRY: 246374 ===
--- generated: ab937188f3ff
+-- generated: a5f1dce3b9ec
 NS.RegisterNamedMob(246374, {
     name = "Shadowguard Soldier",
     subtitle = "Void ethereal · Shadowguard",
@@ -2597,7 +2569,6 @@ NS.RegisterNamedMob(246374, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Soldiers are void ethereals located at the Shadow Docks in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1215278,
@@ -2611,7 +2582,7 @@ NS.RegisterNamedMob(246374, {
 -- === END: 246374 ===
 
 -- === ENTRY: 237132 ===
--- generated: 6654f8bde84f
+-- generated: ca1edd9bb36c
 NS.RegisterNamedMob(237132, {
     name = "Shadowguard Technomancer",
     subtitle = "Void ethereal · Shadowguard",
@@ -2628,7 +2599,6 @@ NS.RegisterNamedMob(237132, {
     summary = [=[
         Shadowguard Technomancer are void ethereals located in the Technomancers' Terrace in Manaforge Omega.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1224980,
@@ -2649,7 +2619,7 @@ NS.RegisterNamedMob(237132, {
 -- === END: 237132 ===
 
 -- === ENTRY: 240974 ===
--- generated: f86630dbce87
+-- generated: 03745afc4fc2
 NS.RegisterNamedMob(240974, {
     name = "Shadowguard Weavemaster",
     subtitle = "Void ethereal · Shadowguard",
@@ -2664,7 +2634,6 @@ NS.RegisterNamedMob(240974, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Weavemasters are void ethereals located in the Unbound Vault in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1226401,
@@ -2690,7 +2659,7 @@ NS.RegisterNamedMob(240974, {
 -- === END: 240974 ===
 
 -- === ENTRY: 245617 ===
--- generated: 601d4e9c9a1e
+-- generated: 25016cb3cbe0
 NS.RegisterNamedMob(245617, {
     name = "The Bone Melter",
     subtitle = "Creeper",
@@ -2705,7 +2674,6 @@ NS.RegisterNamedMob(245617, {
     summary = [=[
         The Bone Melter is a creeper located in the Wastes of K'aresh in Manaforge Omega. It defeated and drove The Bone Freezer from their lair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238954,
@@ -2943,7 +2911,7 @@ NS.RegisterNamedMob(246325, {
 -- === END: 246325 ===
 
 -- === ENTRY: 241798 ===
--- generated: 263989fafab6
+-- generated: 429f114f1d14
 NS.RegisterNamedMob(241798, {
     name = "Nexus-Prince Xevvos",
     subtitle = "Ethereal · Shadowguard",
@@ -2959,7 +2927,6 @@ NS.RegisterNamedMob(241798, {
     summary = [=[
         Nexus-Prince Xevvos is an ethereal located in the Shadow Docks in the Manaforge Omega. He is one of shadowguard summoned by Nexus-King Salhadaar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1230263,
@@ -2985,7 +2952,7 @@ NS.RegisterNamedMob(241798, {
 -- === END: 241798 ===
 
 -- === ENTRY: 243241 ===
--- generated: 18052b5a2830
+-- generated: 1076640045cd
 NS.RegisterNamedMob(243241, {
     name = "Volatile Manifestation",
     subtitle = "Arcane elemental",
@@ -2999,7 +2966,6 @@ NS.RegisterNamedMob(243241, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Manifestations are arcane elementals located in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1235816,
@@ -3015,7 +2981,7 @@ NS.RegisterNamedMob(243241, {
 -- === END: 243241 ===
 
 -- === ENTRY: 245705 ===
--- generated: de317be5a1a1
+-- generated: 3ceb268ee57f
 NS.RegisterNamedMob(245705, {
     name = "Voidwarden",
     subtitle = "Voidwalker",
@@ -3030,7 +2996,6 @@ NS.RegisterNamedMob(245705, {
         { "Status", "Killable" },
     },
     summary = [=[Voidwardens are voidwalkers located in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1246537,
@@ -3053,7 +3018,7 @@ NS.RegisterNamedMob(245705, {
 -- === END: 245705 ===
 
 -- === ENTRY: 239454 ===
--- generated: 6e2a6437191c
+-- generated: 074f55a198b6
 NS.RegisterNamedMob(239454, {
     name = "Darkmage Zadus",
     subtitle = "Void ethereal · Shadowguard",
@@ -3068,7 +3033,6 @@ NS.RegisterNamedMob(239454, {
         { "Status", "Killable" },
     },
     summary = [=[Darkmage Zadus is a void ethereal located in the Forge Core in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1223222,
@@ -3112,7 +3076,7 @@ NS.RegisterNamedMob(239454, {
 -- === END: 239454 ===
 
 -- === ENTRY: 237871 ===
--- generated: 0e0720cd8987
+-- generated: 25720b14b784
 NS.RegisterNamedMob(237871, {
     name = "Unbound Assassin",
     subtitle = "Void ethereal · Shadowguard",
@@ -3129,7 +3093,6 @@ NS.RegisterNamedMob(237871, {
     summary = [=[
         Unbound Assassins are void ethereals located in the Unbound Vault in Manaforge Omega. They look like souls in their containers but if they are allowed to finish their cast, they become Shadowguard Assassins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1219053,
@@ -3143,7 +3106,7 @@ NS.RegisterNamedMob(237871, {
 -- === END: 237871 ===
 
 -- === ENTRY: 237872 ===
--- generated: d1a065e8731f
+-- generated: 22b1dff4aef6
 NS.RegisterNamedMob(237872, {
     name = "Unbound Mage",
     subtitle = "Void ethereal · Shadowguard",
@@ -3160,7 +3123,6 @@ NS.RegisterNamedMob(237872, {
     summary = [=[
         Unbound Mages are void ethereals located in the Unbound Vault in Manaforge Omega. They look like souls in their containers but if they are allowed to finish their cast, they become Shadowguard Mages.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1219053,
@@ -3174,7 +3136,7 @@ NS.RegisterNamedMob(237872, {
 -- === END: 237872 ===
 
 -- === ENTRY: 245008 ===
--- generated: 0f957f889ed8
+-- generated: bfced7ff2bb4
 NS.RegisterNamedMob(245008, {
     name = "Unbound Phaseblade",
     subtitle = "Void ethereal · Shadowguard",
@@ -3191,7 +3153,6 @@ NS.RegisterNamedMob(245008, {
     summary = [=[
         Unbound Phaseblades are void ethereals located in the Unbound Vault in Manaforge Omega. They look like souls in their containers but if they are allowed to finish their cast, they become Shadowguard Phaseblades.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1219053,
@@ -3205,7 +3166,7 @@ NS.RegisterNamedMob(245008, {
 -- === END: 245008 ===
 
 -- === ENTRY: 236072 ===
--- generated: 7186cd65bb1e
+-- generated: f8c37ddf4625
 NS.RegisterNamedMob(236072, {
     name = "Unbound Entity",
     subtitle = "Void ethereal",
@@ -3220,7 +3181,6 @@ NS.RegisterNamedMob(236072, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Entities are void ethereals located in the Unbound Vault in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1226783,
@@ -3234,7 +3194,7 @@ NS.RegisterNamedMob(236072, {
 -- === END: 236072 ===
 
 -- === ENTRY: 234842 ===
--- generated: 7f9312229190
+-- generated: d05b8eea84ee
 NS.RegisterNamedMob(234842, {
     name = "Voidveil Manta",
     subtitle = "Nether ray",
@@ -3249,7 +3209,6 @@ NS.RegisterNamedMob(234842, {
         { "Status", "Killable" },
     },
     summary = [=[Voidveil Mantas are nether rays located in the Wastes of K'aresh in Manaforge Omega.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216967,

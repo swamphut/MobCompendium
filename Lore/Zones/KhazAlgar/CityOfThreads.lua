@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 216648 ===
--- generated: 097fde6fbb19
+-- generated: b3bef8ee96d7
 NS.RegisterNamedMob(216648, {
     name = "Fangs of the Queen",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(216648, {
         { "Status", "Killable" },
     },
     summary = [=[Fangs of the Queen is a boss encounter consisting of Nx and Vx in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439518,
@@ -108,7 +107,7 @@ NS.RegisterNamedMob(216648, {
 -- === END: 216648 ===
 
 -- === ENTRY: 217356 ===
--- generated: e1ebb022132d
+-- generated: 3df02ea9f0a9
 NS.RegisterNamedMob(217356, {
     name = "Arax'ne",
     subtitle = "Nerubian",
@@ -122,7 +121,6 @@ NS.RegisterNamedMob(217356, {
         { "Location", "Umbral Bazaar, City of Threads" },
     },
     summary = [=[Arax'ne is a nerubian located in the Umbral Bazaar in City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455065,
@@ -156,7 +154,7 @@ NS.RegisterNamedMob(217356, {
 -- === END: 217356 ===
 
 -- === ENTRY: 222836 ===
--- generated: 4e82bbc31ed3
+-- generated: 79a5a5409e16
 NS.RegisterNamedMob(222836, {
     name = "Abductor Arzda",
     subtitle = "Void ethereal",
@@ -172,7 +170,6 @@ NS.RegisterNamedMob(222836, {
     summary = [=[
         Abductor Arzda is a void ethereal located at the Sureki Command in the City of Threads in Azj-Kahet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455098,
@@ -217,7 +214,7 @@ NS.RegisterNamedMob(220199, {
 -- === END: 220199 ===
 
 -- === ENTRY: 220196 ===
--- generated: 59af94245cf3
+-- generated: ff5e4aa2a617
 NS.RegisterNamedMob(220196, {
     name = "Herald of Ansurek",
     subtitle = "Nerubian sage · Azj-Kahet",
@@ -232,7 +229,6 @@ NS.RegisterNamedMob(220196, {
         { "Status", "Killable" },
     },
     summary = [=[Heralds of Ansurek are nerubian sages located in the Umbral Bazaar in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443436,
@@ -277,7 +273,7 @@ NS.RegisterNamedMob(220793, {
 -- === END: 220793 ===
 
 -- === ENTRY: 220003 ===
--- generated: ff5093f46036
+-- generated: c28909807487
 NS.RegisterNamedMob(220003, {
     name = "Hollows Resident",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -295,7 +291,6 @@ NS.RegisterNamedMob(220003, {
     summary = [=[
         Hollows Residents are ascended nerubians located at the High Hollows in the City of Threads. Some of them are actually spies for the queen and become Eyes of the Queen when revealed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451309,
@@ -365,7 +360,7 @@ NS.RegisterNamedMob(220012, {
 -- === END: 220012 ===
 
 -- === ENTRY: 224898 ===
--- generated: 2143900fa87d
+-- generated: 46beb670b14c
 NS.RegisterNamedMob(224898, {
     name = "Dark Proselytizer",
     subtitle = "Nerubian sage · Azj-Kahet",
@@ -381,7 +376,6 @@ NS.RegisterNamedMob(224898, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Proselytizers are nerubian sages located at the High Hollows in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456748,
@@ -397,7 +391,7 @@ NS.RegisterNamedMob(224898, {
 -- === END: 224898 ===
 
 -- === ENTRY: 228361 ===
--- generated: be8d5f42ff6b
+-- generated: 9612b60caf4a
 NS.RegisterNamedMob(228361, {
     name = "Agile Pursuer",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -413,7 +407,6 @@ NS.RegisterNamedMob(228361, {
         { "Status", "Killable" },
     },
     summary = [=[Agile Pursuers are ascended nerubians located at the High Hollows in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448030,
@@ -448,7 +441,7 @@ NS.RegisterNamedMob(223208, {
 -- === END: 223208 ===
 
 -- === ENTRY: 223844 ===
--- generated: 3ebb1309105a
+-- generated: 4d81ba359e13
 NS.RegisterNamedMob(223844, {
     name = "Covert Webmancer",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -464,7 +457,6 @@ NS.RegisterNamedMob(223844, {
         { "Status", "Killable" },
     },
     summary = [=[Covert Webmancers are ascended nerubians located at the High Hollows in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442536,
@@ -487,7 +479,7 @@ NS.RegisterNamedMob(223844, {
 -- === END: 223844 ===
 
 -- === ENTRY: ascended_neophyte ===
--- generated: 7248cefd84a1
+-- generated: 42804c5be5e0
 NS.RegisterNamedMob("ascended_neophyte", {
     name = "Ascended Neophyte",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -504,7 +496,6 @@ NS.RegisterNamedMob("ascended_neophyte", {
     summary = [=[
         Ascended Neophytes are ascended nerubians located in the Transformatory in the City of Threads. They are inside of the squirming cocoons in the hallways and can't be seen or targeted until their cocoons are disturbed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 434122,
@@ -518,7 +509,7 @@ NS.RegisterNamedMob("ascended_neophyte", {
 -- === END: ascended_neophyte ===
 
 -- === ENTRY: 221102 ===
--- generated: 907625acd704
+-- generated: 6ea48a378d32
 NS.RegisterNamedMob(221102, {
     name = "Elder Shadeweaver",
     subtitle = "Azj-Kahet",
@@ -533,7 +524,6 @@ NS.RegisterNamedMob(221102, {
     summary = [=[
         Elder Shadeweaver is a nerubian sage located in the Transformatory in the City of Threads. At first, they are a regular nerubian named Honored Citizen. Upon being approached, Izo, the Grand Splicer transforms them into a sage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446726,
@@ -561,7 +551,7 @@ NS.RegisterNamedMob(221102, {
 -- === END: 221102 ===
 
 -- === ENTRY: 221103 ===
--- generated: fa2f41a85f90
+-- generated: 4330f79211ea
 NS.RegisterNamedMob(221103, {
     name = "Hulking Warshell",
     subtitle = "Azj-Kahet",
@@ -576,7 +566,6 @@ NS.RegisterNamedMob(221103, {
     summary = [=[
         Hulking Warshell is nerubian spiderlord located in the Transformatory in the City of Threads. At first, they are a regular nerubian named Honored Citizen. Upon being approached, Izo, the Grand Splicer transforms them into a spiderlord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443507,
@@ -619,7 +608,7 @@ NS.RegisterNamedMob(226241, {
 -- === END: 226241 ===
 
 -- === ENTRY: 226234 ===
--- generated: 51f0053bceb2
+-- generated: 1b2d4ec90cfb
 NS.RegisterNamedMob(226234, {
     name = "Royal Journalist Ist'iix",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -636,7 +625,6 @@ NS.RegisterNamedMob(226234, {
     summary = [=[
         Royal Journalist Ist'iix is an ascended nerubian located in the High Hollows in the City of Threads.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442418,
@@ -684,7 +672,7 @@ NS.RegisterNamedMob(226231, {
 -- === END: 226231 ===
 
 -- === ENTRY: 216658 ===
--- generated: c2425db4d529
+-- generated: 4666c60c2884
 NS.RegisterNamedMob(216658, {
     name = "Izo, the Grand Splicer",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -699,7 +687,6 @@ NS.RegisterNamedMob(216658, {
         { "Status", "Killable" },
     },
     summary = [=[Izo, the Grand Splicer is a boss in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439401,
@@ -808,7 +795,7 @@ NS.RegisterNamedMob(216658, {
 -- === END: 216658 ===
 
 -- === ENTRY: 220721 ===
--- generated: 1d29a99d63ef
+-- generated: d86cf9bcfff9
 NS.RegisterNamedMob(220721, {
     name = "Mix'ni",
     subtitle = "Nerubian",
@@ -821,7 +808,6 @@ NS.RegisterNamedMob(220721, {
         { "Location", "City of Threads" },
     },
     summary = [=[Mix'ni is a nerubian located in the Umbral Bazaar in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431552,
@@ -841,7 +827,7 @@ NS.RegisterNamedMob(220721, {
 -- === END: 220721 ===
 
 -- === ENTRY: 220722 ===
--- generated: a5f41ea97ce3
+-- generated: b063cce894ba
 NS.RegisterNamedMob(220722, {
     name = "Rakva",
     subtitle = "Nerubian",
@@ -857,7 +843,6 @@ NS.RegisterNamedMob(220722, {
     summary = [=[
         Rakva is a nerubian located in the Umbral Bazaar in the City of Threads. She considers Arax'ne and her family as traditionalists. She was invited to the Vizier's announcement and was glad for having him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431552,
@@ -877,7 +862,7 @@ NS.RegisterNamedMob(220722, {
 -- === END: 220722 ===
 
 -- === ENTRY: 220724 ===
--- generated: c8edca46676c
+-- generated: 3a9fc7fcc9f9
 NS.RegisterNamedMob(220724, {
     name = "Plinkni",
     subtitle = "Nerubian",
@@ -890,7 +875,6 @@ NS.RegisterNamedMob(220724, {
         { "Location", "City of Threads" },
     },
     summary = [=[Plinkni is a nerubian located in the Umbral Bazaar in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431552,
@@ -906,7 +890,7 @@ NS.RegisterNamedMob(220724, {
 -- === END: 220724 ===
 
 -- === ENTRY: 225861 ===
--- generated: 2961f43a79a7
+-- generated: 541a603a3b6b
 NS.RegisterNamedMob(225861, {
     name = "Unseen Blade Kesi'zir",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -923,7 +907,6 @@ NS.RegisterNamedMob(225861, {
     summary = [=[
         Unseen Blade Kesi'zir is an ascended nerubian who attacks the adventurer in the name of Queen Ansurek in the Royal Apothecary in the City of Threads.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443981,
@@ -950,7 +933,7 @@ NS.RegisterNamedMob(225861, {
 -- === END: 225861 ===
 
 -- === ENTRY: 224308 ===
--- generated: 94b82674add5
+-- generated: 1a0da5966983
 NS.RegisterNamedMob(224308, {
     name = "Kib'kur",
     subtitle = "Skitterling",
@@ -964,7 +947,6 @@ NS.RegisterNamedMob(224308, {
         { "Status", "Killable" },
     },
     summary = [=[Kib'kur is a skitterling found in the Skeins in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431674,
@@ -991,7 +973,7 @@ NS.RegisterNamedMob(224308, {
 -- === END: 224308 ===
 
 -- === ENTRY: 217693 ===
--- generated: 72f54541d2f6
+-- generated: 77f6ae74c0c4
 NS.RegisterNamedMob(217693, {
     name = "Royal Broker Rez'kal",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -1008,7 +990,6 @@ NS.RegisterNamedMob(217693, {
     summary = [=[
         Royal Broker Rez'kal is a nerubian spiderlord located in the Royal Preservatorium in the City of Threads.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454821,
@@ -1035,7 +1016,7 @@ NS.RegisterNamedMob(217693, {
 -- === END: 217693 ===
 
 -- === ENTRY: 225211 ===
--- generated: 268567fb098f
+-- generated: 0fbfd48dd89e
 NS.RegisterNamedMob(225211, {
     name = "Unseen Blade Kixaal",
     subtitle = "Ascended nerubian · Sureki",
@@ -1050,7 +1031,6 @@ NS.RegisterNamedMob(225211, {
         { "Status", "Killable" },
     },
     summary = [=[Unseen Blade Kixaal is an ascended nerubian located in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443926,
@@ -1070,7 +1050,7 @@ NS.RegisterNamedMob(225211, {
 -- === END: 225211 ===
 
 -- === ENTRY: 225212 ===
--- generated: 9f60db7ffc1b
+-- generated: ddfe0d18f94f
 NS.RegisterNamedMob(225212, {
     name = "Unseen Blade Oritex",
     subtitle = "Ascended nerubian · Sureki",
@@ -1085,7 +1065,6 @@ NS.RegisterNamedMob(225212, {
         { "Status", "Killable" },
     },
     summary = [=[Unseen Blade Oritex is an ascended nerubian located in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443926,
@@ -1105,7 +1084,7 @@ NS.RegisterNamedMob(225212, {
 -- === END: 225212 ===
 
 -- === ENTRY: 225213 ===
--- generated: dada90a07a42
+-- generated: cc6c8ea20a08
 NS.RegisterNamedMob(225213, {
     name = "Unseen Blade Pali'zir",
     subtitle = "Ascended nerubian · Sureki",
@@ -1120,7 +1099,6 @@ NS.RegisterNamedMob(225213, {
         { "Status", "Killable" },
     },
     summary = [=[Unseen Blade Pali'zir is an ascended nerubian located in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443926,
@@ -1140,7 +1118,7 @@ NS.RegisterNamedMob(225213, {
 -- === END: 225213 ===
 
 -- === ENTRY: 220197 ===
--- generated: 428511567668
+-- generated: 965424871261
 NS.RegisterNamedMob(220197, {
     name = "Royal Swarmguard",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -1155,7 +1133,6 @@ NS.RegisterNamedMob(220197, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Swarmguards are nerubian spiderlords located in the Umbral Bazaar in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443500,
@@ -1176,7 +1153,7 @@ NS.RegisterNamedMob(220197, {
 -- === END: 220197 ===
 
 -- === ENTRY: pale_priest ===
--- generated: a206ed52ceb5
+-- generated: f6b20aec33d7
 NS.RegisterNamedMob("pale_priest", {
     name = "Pale Priest",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -1191,7 +1168,6 @@ NS.RegisterNamedMob("pale_priest", {
         { "Status", "Killable" },
     },
     summary = [=[Pale Priests are ascended nerubians located at the High Hollows in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441951,
@@ -1295,7 +1271,7 @@ NS.RegisterNamedMob("royal_acolyte", {
 -- === END: royal_acolyte ===
 
 -- === ENTRY: 220730 ===
--- generated: 37e4928b5f7d
+-- generated: 67b20ee51214
 NS.RegisterNamedMob(220730, {
     name = "Royal Venomshell",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -1310,7 +1286,6 @@ NS.RegisterNamedMob(220730, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Venomshells are nerubian spiderlords located at the High Hollows in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443500,
@@ -1333,7 +1308,7 @@ NS.RegisterNamedMob(220730, {
 -- === END: 220730 ===
 
 -- === ENTRY: 226239 ===
--- generated: 5820da5bba3f
+-- generated: 9fd833e25a06
 NS.RegisterNamedMob(226239, {
     name = "Q'ilax",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -1349,7 +1324,6 @@ NS.RegisterNamedMob(226239, {
         { "Status", "Killable" },
     },
     summary = [=[Q'ilax is an ascended nerubian located in the High Hollows in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443027,
@@ -1365,7 +1339,7 @@ NS.RegisterNamedMob(226239, {
 -- === END: 226239 ===
 
 -- === ENTRY: 216320 ===
--- generated: ed8b7289097f
+-- generated: afc31ce84f36
 NS.RegisterNamedMob(216320, {
     name = "The Coaglamation",
     subtitle = "Slime giant",
@@ -1379,7 +1353,6 @@ NS.RegisterNamedMob(216320, {
         { "Status", "Killable" },
     },
     summary = [=[The Coaglamation is a boss in City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441216,
@@ -1470,7 +1443,7 @@ NS.RegisterNamedMob(216320, {
 -- === END: 216320 ===
 
 -- === ENTRY: 220723 ===
--- generated: c97edd9d47db
+-- generated: 7efa91332093
 NS.RegisterNamedMob(220723, {
     name = "Trex'na",
     subtitle = "Nerubian",
@@ -1483,7 +1456,6 @@ NS.RegisterNamedMob(220723, {
         { "Location", "City of Threads" },
     },
     summary = [=[Trex'na is a nerubian located in the Umbral Bazaar in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431552,
@@ -1503,7 +1475,7 @@ NS.RegisterNamedMob(220723, {
 -- === END: 220723 ===
 
 -- === ENTRY: 225425 ===
--- generated: 69db6901aee6
+-- generated: cb7015b0a53b
 NS.RegisterNamedMob(225425, {
     name = "Vek'kix",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -1518,7 +1490,6 @@ NS.RegisterNamedMob(225425, {
         { "Status", "Killable" },
     },
     summary = [=[Vek'kix is an Ascended nerubian located in the Ichor Loom in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457948,
@@ -1560,7 +1531,7 @@ NS.RegisterNamedMob(216649, {
 -- === END: 216649 ===
 
 -- === ENTRY: 220147 ===
--- generated: 406aaa2b0be9
+-- generated: 127f8819f252
 NS.RegisterNamedMob(220147, {
     name = "Sureki Hulk",
     subtitle = "Nerubian spiderlord · Sureki",
@@ -1575,7 +1546,6 @@ NS.RegisterNamedMob(220147, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Hulks are nerubian spiderlords located at the City of Threads in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432127,
@@ -1602,7 +1572,7 @@ NS.RegisterNamedMob(220147, {
 -- === END: 220147 ===
 
 -- === ENTRY: 220152 ===
--- generated: 6635202cc2c5
+-- generated: 0eb2fabe1009
 NS.RegisterNamedMob(220152, {
     name = "Sureki Sycophant",
     subtitle = "Nerubian · Sureki",
@@ -1617,7 +1587,6 @@ NS.RegisterNamedMob(220152, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Sycophants are nerubians located at the City of Threads in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432142,
@@ -1642,7 +1611,7 @@ NS.RegisterNamedMob(220152, {
 -- === END: 220152 ===
 
 -- === ENTRY: 220153 ===
--- generated: 4672513bbd66
+-- generated: c7c595c44426
 NS.RegisterNamedMob(220153, {
     name = "Sureki Threadmancer",
     subtitle = "Nerubian · Sureki",
@@ -1657,7 +1626,6 @@ NS.RegisterNamedMob(220153, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Threadmancers are Nerubians located at the City of Threads in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432142,
@@ -1684,7 +1652,7 @@ NS.RegisterNamedMob(220153, {
 -- === END: 220153 ===
 
 -- === ENTRY: 220193 ===
--- generated: cc20d4ad20b7
+-- generated: 8d7006cfabb0
 NS.RegisterNamedMob(220193, {
     name = "Sureki Venomblade",
     subtitle = "Nerubian · Sureki, Azj-Kahet",
@@ -1700,7 +1668,6 @@ NS.RegisterNamedMob(220193, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Venomblades are nerubians located in the Umbral Bazaar in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443397,
@@ -1716,7 +1683,7 @@ NS.RegisterNamedMob(220193, {
 -- === END: 220193 ===
 
 -- === ENTRY: 220195 ===
--- generated: d070401eea87
+-- generated: f4e0424c85b5
 NS.RegisterNamedMob(220195, {
     name = "Sureki Silkbinder",
     subtitle = "Nerubian · Sureki, Azj-Kahet",
@@ -1731,7 +1698,6 @@ NS.RegisterNamedMob(220195, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Silkbinders are nerubians located in the Umbral Bazaar in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443430,
@@ -1752,7 +1718,7 @@ NS.RegisterNamedMob(220195, {
 -- === END: 220195 ===
 
 -- === ENTRY: 220423 ===
--- generated: bae44ccf5a65
+-- generated: 1d8d701426c2
 NS.RegisterNamedMob(220423, {
     name = "Retired Lord Vul'azak",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -1769,7 +1735,6 @@ NS.RegisterNamedMob(220423, {
     summary = [=[
         Retired Lord Vul'azak is a nerubian spiderlord that wanders the High Hollows with his stagshells in the City of Threads.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443500,
@@ -1810,7 +1775,7 @@ NS.RegisterNamedMob(220407, {
 -- === END: 220407 ===
 
 -- === ENTRY: 223182 ===
--- generated: 2f324f35d2cc
+-- generated: 3ccc300b49a0
 NS.RegisterNamedMob(223182, {
     name = "Web Marauder",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -1826,7 +1791,6 @@ NS.RegisterNamedMob(223182, {
         { "Status", "Killable" },
     },
     summary = [=[Web Marauders are ascended nerubians located at the High Hollows in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452151,
@@ -1842,7 +1806,7 @@ NS.RegisterNamedMob(223182, {
 -- === END: 223182 ===
 
 -- === ENTRY: 223357 ===
--- generated: 207a38e7b068
+-- generated: 47d1f3a960c5
 NS.RegisterNamedMob(223357, {
     name = "Sureki Conscript",
     subtitle = "Nerubian · Sureki, Azj-Kahet",
@@ -1857,7 +1821,6 @@ NS.RegisterNamedMob(223357, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Conscripts are nerubians located at the High Hollows in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451238,
@@ -1873,7 +1836,7 @@ NS.RegisterNamedMob(223357, {
 -- === END: 223357 ===
 
 -- === ENTRY: 216328 ===
--- generated: 9dbdeda26266
+-- generated: 8a670ea2cfe0
 NS.RegisterNamedMob(216328, {
     name = "Unstable Test Subject",
     subtitle = "Nerubian hulk · Azj-Kahet",
@@ -1888,7 +1851,6 @@ NS.RegisterNamedMob(216328, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Test Subjects are nerubian hulks located in the Transformatory in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445813,
@@ -1911,7 +1873,7 @@ NS.RegisterNamedMob(216328, {
 -- === END: 216328 ===
 
 -- === ENTRY: 216339 ===
--- generated: 905934023184
+-- generated: 3722e352bb1e
 NS.RegisterNamedMob(216339, {
     name = "Sureki Unnaturaler",
     subtitle = "Skitterling · Sureki, Azj-Kahet",
@@ -1926,7 +1888,6 @@ NS.RegisterNamedMob(216339, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Unnaturalers are skitterlings located in the Transformatory in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446086,
@@ -1942,7 +1903,7 @@ NS.RegisterNamedMob(216339, {
 -- === END: 216339 ===
 
 -- === ENTRY: 216342 ===
--- generated: efcfd475d9d8
+-- generated: b92d60237d7f
 NS.RegisterNamedMob(216342, {
     name = "Skittering Assistant",
     subtitle = "Skitterling · Azj-Kahet",
@@ -1957,7 +1918,6 @@ NS.RegisterNamedMob(216342, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Assistants are skitterlings located in the Transformatory in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453583,
@@ -1971,7 +1931,7 @@ NS.RegisterNamedMob(216342, {
 -- === END: 216342 ===
 
 -- === ENTRY: 226240 ===
--- generated: 41cfea431212
+-- generated: d13d53d5bf2d
 NS.RegisterNamedMob(226240, {
     name = "Assistant Ven'ik",
     subtitle = "Nerubian · Azj-Kahet",
@@ -1987,7 +1947,6 @@ NS.RegisterNamedMob(226240, {
         { "Status", "Killable" },
     },
     summary = [=[Assistant Ven'ik is a nerubian located in the High Hollows in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431639,
@@ -2049,7 +2008,7 @@ NS.RegisterNamedMob(226226, {
 -- === END: 226226 ===
 
 -- === ENTRY: ytekhi ===
--- generated: 15feddb7297a
+-- generated: 4d91716e2c52
 NS.RegisterNamedMob("ytekhi", {
     name = "Y'tekhi",
     subtitle = "Ascended nerubian · Severed Threads",
@@ -2064,7 +2023,6 @@ NS.RegisterNamedMob("ytekhi", {
         { "Status", "Alive" },
     },
     summary = [=[Y'tekhi is the quartermaster for the Severed Threads, located in the Weaver's Lair in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443981,
@@ -2142,7 +2100,7 @@ NS.RegisterNamedMob("ytekhi", {
 -- === END: ytekhi ===
 
 -- === ENTRY: 220726 ===
--- generated: d32553d1e4c9
+-- generated: 774bcb491c6c
 NS.RegisterNamedMob(220726, {
     name = "Zalnax",
     subtitle = "Nerubian",
@@ -2155,7 +2113,6 @@ NS.RegisterNamedMob(220726, {
         { "Location", "Klaskin's Hollow, City of Threads" },
     },
     summary = [=[Zalnax is a nerubian located in Klaskin's Hollow in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431552,
@@ -2171,7 +2128,7 @@ NS.RegisterNamedMob(220726, {
 -- === END: 220726 ===
 
 -- === ENTRY: 220725 ===
--- generated: 82cc02022218
+-- generated: 967f7b09e1ec
 NS.RegisterNamedMob(220725, {
     name = "Xal'in",
     subtitle = "Nerubian",
@@ -2184,7 +2141,6 @@ NS.RegisterNamedMob(220725, {
         { "Location", "City of Threads" },
     },
     summary = [=[Xal'in is a nerubian located in Klaskin's Hollow in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431552,
@@ -2200,7 +2156,7 @@ NS.RegisterNamedMob(220725, {
 -- === END: 220725 ===
 
 -- === ENTRY: 219984 ===
--- generated: e8d001557313
+-- generated: b0a42fb287f4
 NS.RegisterNamedMob(219984, {
     name = "Xeph'itik",
     subtitle = "Nerubian sage · Azj-Kahet",
@@ -2214,7 +2170,6 @@ NS.RegisterNamedMob(219984, {
         { "Location", "City of Threads" },
     },
     summary = [=[Xeph'itik is a nerubian sage located in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451426,
@@ -2242,7 +2197,7 @@ NS.RegisterNamedMob(219984, {
 -- === END: 219984 ===
 
 -- === ENTRY: 216039 ===
--- generated: 9c968ad249db
+-- generated: a49a97cea7f4
 NS.RegisterNamedMob(216039, {
     name = "Xishorr",
     subtitle = "Undercrawler",
@@ -2258,7 +2213,6 @@ NS.RegisterNamedMob(216039, {
     summary = [=[
         Xishorr is the broodmother of the undercrawlers located in Pillar-nest Xesh in the City of Threads in Azj-Kahet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440372,
@@ -2282,7 +2236,7 @@ NS.RegisterNamedMob(216039, {
 -- === END: 216039 ===
 
 -- === ENTRY: 226225 ===
--- generated: d514f5d04f18
+-- generated: 2da330f88b31
 NS.RegisterNamedMob(226225, {
     name = "Xir'ra",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -2302,7 +2256,6 @@ NS.RegisterNamedMob(226225, {
 
         The book that Xir'ra is reading appears to be upside-down based on its text and the orientation of its bookmark.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443001,
@@ -2318,7 +2271,7 @@ NS.RegisterNamedMob(226225, {
 -- === END: 226225 ===
 
 -- === ENTRY: 225209 ===
--- generated: af2a38213a06
+-- generated: f7bf848a1ec5
 NS.RegisterNamedMob(225209, {
     name = "Unseen Blade Zek",
     subtitle = "Ascended nerubian · Sureki",
@@ -2333,7 +2286,6 @@ NS.RegisterNamedMob(225209, {
         { "Status", "Killable" },
     },
     summary = [=[Unseen Blade Zek is an ascended nerubian located in the City of Threads.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443981,

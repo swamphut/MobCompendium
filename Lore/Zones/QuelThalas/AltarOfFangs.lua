@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 259445 ===
--- generated: 3d6301c62fb5
+-- generated: f253e1680b0a
 NS.RegisterNamedMob(259445, {
     name = "Rav'i",
     subtitle = "Hydra",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(259445, {
         { "Location", "Altar of Fangs" },
     },
     summary = [=[Rav'i is a boss in Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1298221,
@@ -248,7 +247,7 @@ NS.RegisterNamedMob("the_writhing_coil", {
 -- === END: the_writhing_coil ===
 
 -- === ENTRY: 259447 ===
--- generated: bf131dbcf005
+-- generated: 2e397e4423db
 NS.RegisterNamedMob(259447, {
     name = "Zul'jan (tactics)",
     subtitle = "Forest troll",
@@ -261,7 +260,6 @@ NS.RegisterNamedMob(259447, {
         { "Location", "Altar of Fangs" },
     },
     summary = [=[Zul'jan is a boss in Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1300876,
@@ -370,7 +368,7 @@ NS.RegisterNamedMob(259447, {
 -- === END: 259447 ===
 
 -- === ENTRY: 262398 ===
--- generated: cc61397f0977
+-- generated: e76a525a6b91
 NS.RegisterNamedMob(262398, {
     name = "Uncoiled Writhe",
     subtitle = "Writhe",
@@ -384,7 +382,6 @@ NS.RegisterNamedMob(262398, {
         { "Status", "Killable" },
     },
     summary = [=[Uncoiled Writhe can be found in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1300698,
@@ -410,7 +407,7 @@ NS.RegisterNamedMob(262398, {
 -- === END: 262398 ===
 
 -- === ENTRY: 261552 ===
--- generated: 333c74ee752c
+-- generated: bda9a2dd769e
 NS.RegisterNamedMob(261552, {
     name = "Bloodletter (snake)",
     subtitle = "Cobra · Children of Ula'tek",
@@ -425,7 +422,6 @@ NS.RegisterNamedMob(261552, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodletters are cobras found in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1307526,
@@ -439,7 +435,7 @@ NS.RegisterNamedMob(261552, {
 -- === END: 261552 ===
 
 -- === ENTRY: 261553 ===
--- generated: f8094c28cba7
+-- generated: 7293bc477a1d
 NS.RegisterNamedMob(261553, {
     name = "Ravenous Descendant",
     subtitle = "Snakeoid · Children of Ula'tek",
@@ -453,7 +449,6 @@ NS.RegisterNamedMob(261553, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Descendants are snakeoids found in the Sacrificial Approach in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1306308,
@@ -472,7 +467,7 @@ NS.RegisterNamedMob(261553, {
 -- === END: 261553 ===
 
 -- === ENTRY: 261554 ===
--- generated: 1c3284284f47
+-- generated: 7c33a91fa1bc
 NS.RegisterNamedMob(261554, {
     name = "Twinfang Harrower",
     subtitle = "Skyfiend · Children of Ula'tek",
@@ -487,7 +482,6 @@ NS.RegisterNamedMob(261554, {
         { "Status", "Killable" },
     },
     summary = [=[Twinfang Harrowers are skyfiends found in the Sacrificial Approach in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1294572,
@@ -515,7 +509,7 @@ NS.RegisterNamedMob(261554, {
 -- === END: 261554 ===
 
 -- === ENTRY: 261550 ===
--- generated: ea38620ea95b
+-- generated: 30d3fb41069b
 NS.RegisterNamedMob(261550, {
     name = "Venom Leech",
     subtitle = "Mukleech · Children of Ula'tek",
@@ -530,7 +524,6 @@ NS.RegisterNamedMob(261550, {
         { "Status", "Killable" },
     },
     summary = [=[Venom Leeches are mukleeches found in the Sacrificial Approach in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1307098,
@@ -551,7 +544,7 @@ NS.RegisterNamedMob(261550, {
 -- === END: 261550 ===
 
 -- === ENTRY: 270306 ===
--- generated: e40730fa3577
+-- generated: c830e0792f14
 NS.RegisterNamedMob(270306, {
     name = "Ritual Chieftain",
     subtitle = "Snakeoid · Children of Ula'tek",
@@ -565,7 +558,6 @@ NS.RegisterNamedMob(270306, {
         { "Status", "Killable" },
     },
     summary = [=[Ritual Chieftains are snakeoids found in the Sacrificial Approach in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1306550,
@@ -598,7 +590,7 @@ NS.RegisterNamedMob(270306, {
 -- === END: 270306 ===
 
 -- === ENTRY: 261557 ===
--- generated: 6f37e8269ef6
+-- generated: fe2bebd715a5
 NS.RegisterNamedMob(261557, {
     name = "High Evolutionist",
     subtitle = "Snakeoid · Children of Ula'tek",
@@ -612,7 +604,6 @@ NS.RegisterNamedMob(261557, {
         { "Status", "Killable" },
     },
     summary = [=[High Evolutionists are snakeoids found in the Mutation Chambers in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1307571,
@@ -643,7 +634,7 @@ NS.RegisterNamedMob(261557, {
 -- === END: 261557 ===
 
 -- === ENTRY: 261573 ===
--- generated: d6741e5476e7
+-- generated: 87fa4c92953a
 NS.RegisterNamedMob(261573, {
     name = "Ascendant Serpent",
     subtitle = "Snake · Children of Ula'tek",
@@ -658,7 +649,6 @@ NS.RegisterNamedMob(261573, {
         { "Status", "Killable" },
     },
     summary = [=[Ascendant Serpents are snakes found in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Evolution Ritual",
@@ -687,7 +677,7 @@ NS.RegisterNamedMob(261573, {
 -- === END: 261573 ===
 
 -- === ENTRY: 271453 ===
--- generated: 1ba4f7e310a8
+-- generated: fce64c244f99
 NS.RegisterNamedMob(271453, {
     name = "Blade of the Altar",
     subtitle = "Snakeoid",
@@ -700,7 +690,6 @@ NS.RegisterNamedMob(271453, {
         { "Status", "Killable" },
     },
     summary = [=[Blades of the Altar are snakeoids located in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1308518,
@@ -716,7 +705,7 @@ NS.RegisterNamedMob(271453, {
 -- === END: 271453 ===
 
 -- === ENTRY: 261560 ===
--- generated: a050598a2f01
+-- generated: 97a28098be37
 NS.RegisterNamedMob(261560, {
     name = "Primal Serpent",
     subtitle = "Wind serpent · Children of Ula'tek",
@@ -731,7 +720,6 @@ NS.RegisterNamedMob(261560, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Serpents are wind serpents found in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1306381,
@@ -750,7 +738,7 @@ NS.RegisterNamedMob(261560, {
 -- === END: 261560 ===
 
 -- === ENTRY: 262011 ===
--- generated: ebd67d8e9621
+-- generated: 2761889b4e4a
 NS.RegisterNamedMob(262011, {
     name = "Rattling Writhe",
     subtitle = "Writhe",
@@ -763,7 +751,6 @@ NS.RegisterNamedMob(262011, {
         { "Status", "Killable" },
     },
     summary = [=[Rattling Writhes can be found in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1294845,
@@ -786,7 +773,7 @@ NS.RegisterNamedMob(262011, {
 -- === END: 262011 ===
 
 -- === ENTRY: 263112 ===
--- generated: 48c9a9870cb4
+-- generated: 99afc8597ee2
 NS.RegisterNamedMob(263112, {
     name = "Living Venom",
     subtitle = "Named Creature",
@@ -798,7 +785,6 @@ NS.RegisterNamedMob(263112, {
         { "Status", "Killable" },
     },
     summary = [=[Living Venom can be found found in the Altar of Fangs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1303366,

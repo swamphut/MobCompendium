@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 115401 ===
--- generated: ae7845141187
+-- generated: b3a9d02f6a4f
 NS.RegisterNamedMob(115401, {
     name = "Bishop (Return to Karazhan)",
     subtitle = "Named Creature",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(115401, {
         { "Status", "Killable" },
     },
     summary = [=[Bishops are chess pieces located in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229544,
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(115401, {
 -- === END: 115401 ===
 
 -- === ENTRY: 116549 ===
--- generated: caa28aafbde8
+-- generated: 858ec61b8375
 NS.RegisterNamedMob(116549, {
     name = "Backup Singer",
     subtitle = "Human · Medivas",
@@ -55,7 +54,6 @@ NS.RegisterNamedMob(116549, {
         { "Status", "Killable" },
     },
     summary = [=[Backup Singers are human ghosts located in the Opera Hall in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232115,
@@ -94,7 +92,7 @@ NS.RegisterNamedMob(116549, {
 -- === END: 116549 ===
 
 -- === ENTRY: 116563 ===
--- generated: b5089f081ab4
+-- generated: 931d59f9a89e
 NS.RegisterNamedMob(116563, {
     name = "Ancient Core Hound (Return to Karazhan)",
     subtitle = "Core hound",
@@ -108,7 +106,6 @@ NS.RegisterNamedMob(116563, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Core Hounds are core hounds located in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dinner Time",
@@ -248,7 +245,7 @@ NS.RegisterNamedMob(114262, {
 -- === END: 114262 ===
 
 -- === ENTRY: 115020 ===
--- generated: f4ecaaea8c0d
+-- generated: f9d068a38d92
 NS.RegisterNamedMob(115020, {
     name = "Arcanid",
     subtitle = "Spider",
@@ -262,7 +259,6 @@ NS.RegisterNamedMob(115020, {
         { "Status", "Killable" },
     },
     summary = [=[Arcanids are spiders located in the Servants' Quarters in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229005,
@@ -282,7 +278,7 @@ NS.RegisterNamedMob(115020, {
 -- === END: 115020 ===
 
 -- === ENTRY: 114334 ===
--- generated: 4e168ee44b50
+-- generated: bbb42d44eec5
 NS.RegisterNamedMob(114334, {
     name = "Damaged Golem",
     subtitle = "Arcane golem",
@@ -296,7 +292,6 @@ NS.RegisterNamedMob(114334, {
         { "Status", "Killable" },
     },
     summary = [=[Damaged Golems are arcane golems located in the Menagerie in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 227529,
@@ -312,7 +307,7 @@ NS.RegisterNamedMob(114334, {
 -- === END: 114334 ===
 
 -- === ENTRY: 115486 ===
--- generated: eb90b0c7eea3
+-- generated: 6bd11273d1f1
 NS.RegisterNamedMob(115486, {
     name = "Erudite Slayer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -327,7 +322,6 @@ NS.RegisterNamedMob(115486, {
         { "Status", "Killable" },
     },
     summary = [=[Erudite Slayers are man'ari eredar located in the Guardian's Library in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229611,
@@ -350,7 +344,7 @@ NS.RegisterNamedMob(115486, {
 -- === END: 115486 ===
 
 -- === ENTRY: 115419 ===
--- generated: 93d9bc752d3a
+-- generated: 55e03af13085
 NS.RegisterNamedMob(115419, {
     name = "Ancient Tome (Return to Karazhan)",
     subtitle = "Flying tome",
@@ -364,7 +358,6 @@ NS.RegisterNamedMob(115419, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Tomes are flying tomes located in the Guardian's Library in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229711,
@@ -416,7 +409,7 @@ NS.RegisterNamedMob(114284, {
 -- === END: 114284 ===
 
 -- === ENTRY: 114328 ===
--- generated: 79fe8e88ba68
+-- generated: 4c468a1d9ef5
 NS.RegisterNamedMob(114328, {
     name = "Coggleston",
     subtitle = "Cook-o-tron",
@@ -429,7 +422,6 @@ NS.RegisterNamedMob(114328, {
         { "Location", "Return to Karazhan" },
     },
     summary = [=[Coggleston is located in Return to Karazhan as a part of the Opera Hall: Beautiful Beast encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dent Armor",
@@ -474,7 +466,7 @@ NS.RegisterNamedMob(114328, {
 -- === END: 114328 ===
 
 -- === ENTRY: 114624 ===
--- generated: f40c3915d239
+-- generated: 3aae05eb2197
 NS.RegisterNamedMob(114624, {
     name = "Arcane Warden (Return to Karazhan)",
     subtitle = "Arcane elemental",
@@ -488,7 +480,6 @@ NS.RegisterNamedMob(114624, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Wardens are arcane elementals located in the Banquet Hall in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238606,
@@ -516,7 +507,7 @@ NS.RegisterNamedMob(114624, {
 -- === END: 114624 ===
 
 -- === ENTRY: 116562 ===
--- generated: 79c519437153
+-- generated: e0f07c30dc50
 NS.RegisterNamedMob(116562, {
     name = "Flamewaker Centurion (Return to Karazhan)",
     subtitle = "Flamewaker",
@@ -530,7 +521,6 @@ NS.RegisterNamedMob(116562, {
         { "Status", "Killable" },
     },
     summary = [=[Flamewaker Centurion is a flamewaker located in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16856,
@@ -546,7 +536,7 @@ NS.RegisterNamedMob(116562, {
 -- === END: 116562 ===
 
 -- === ENTRY: 114330 ===
--- generated: 35a751205bd5
+-- generated: 3cee6ccf4f45
 NS.RegisterNamedMob(114330, {
     name = "Babblet",
     subtitle = "Animated object",
@@ -559,7 +549,6 @@ NS.RegisterNamedMob(114330, {
         { "Location", "Return to Karazhan" },
     },
     summary = [=[Babblet is an animated broom in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228729,
@@ -598,7 +587,7 @@ NS.RegisterNamedMob(114330, {
 -- === END: 114330 ===
 
 -- === ENTRY: 115730 ===
--- generated: 5db7c6350591
+-- generated: 2b9d55421cc9
 NS.RegisterNamedMob(115730, {
     name = "Felguard Sentry (Return to Karazhan)",
     subtitle = "Felguard · Burning Legion",
@@ -613,7 +602,6 @@ NS.RegisterNamedMob(115730, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Sentries are felguard located in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Hamstring",
@@ -628,7 +616,7 @@ NS.RegisterNamedMob(115730, {
 -- === END: 115730 ===
 
 -- === ENTRY: 115765 ===
--- generated: 730b35ac497d
+-- generated: ee0756135e8a
 NS.RegisterNamedMob(115765, {
     name = "Abstract Nullifier",
     subtitle = "Vigilant",
@@ -642,7 +630,6 @@ NS.RegisterNamedMob(115765, {
         { "Status", "Killable" },
     },
     summary = [=[The Abstract Nullifier is a vigilant located in the Menagerie in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 230161,
@@ -675,7 +662,7 @@ NS.RegisterNamedMob(115765, {
 -- === END: 115765 ===
 
 -- === ENTRY: 115019 ===
--- generated: ff5bdac558f7
+-- generated: 80dba21afa93
 NS.RegisterNamedMob(115019, {
     name = "Coldmist Widow (Return to Karazhan)",
     subtitle = "Crystal spider",
@@ -689,7 +676,6 @@ NS.RegisterNamedMob(115019, {
         { "Status", "Killable" },
     },
     summary = [=[Coldmist Widows are crystal spiders located in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228993,
@@ -721,7 +707,7 @@ NS.RegisterNamedMob(115019, {
 -- === END: 115019 ===
 
 -- === ENTRY: 115115 ===
--- generated: 7dca604841e3
+-- generated: f47ceb7ec54f
 NS.RegisterNamedMob(115115, {
     name = "Coldmist Stalker (Return to Karazhan)",
     subtitle = "Crystal spider",
@@ -735,7 +721,6 @@ NS.RegisterNamedMob(115115, {
         { "Status", "Killable" },
     },
     summary = [=[Coldmist Stalkers are crystal spiders located in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228993,
@@ -767,7 +752,7 @@ NS.RegisterNamedMob(115115, {
 -- === END: 115115 ===
 
 -- === ENTRY: 114903 ===
--- generated: 986b44ab44e5
+-- generated: c667715996b4
 NS.RegisterNamedMob(114903, {
     name = "Bonecurse",
     subtitle = "Bone golem",
@@ -783,7 +768,6 @@ NS.RegisterNamedMob(114903, {
     summary = [=[
         Bonecurse is a bone golem summoned during the Nightbane encounter at the Master's Terrace in Return to Karazhan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228835,
@@ -799,7 +783,7 @@ NS.RegisterNamedMob(114903, {
 -- === END: 114903 ===
 
 -- === ENTRY: 115484 ===
--- generated: 792a33b44f42
+-- generated: 8578aafbaa2d
 NS.RegisterNamedMob(115484, {
     name = "Fel Bat (Return to Karazhan)",
     subtitle = "Burning Legion",
@@ -812,7 +796,6 @@ NS.RegisterNamedMob(115484, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Bats are felbats found at the Guardian's Library in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229622,
@@ -840,7 +823,7 @@ NS.RegisterNamedMob(115484, {
 -- === END: 115484 ===
 
 -- === ENTRY: 114329 ===
--- generated: b886618da7cc
+-- generated: 30e73ee1761b
 NS.RegisterNamedMob(114329, {
     name = "Luminore",
     subtitle = "Kobold",
@@ -855,7 +838,6 @@ NS.RegisterNamedMob(114329, {
     summary = [=[
         Luminore is a kobold located in Return to Karazhan as a part of the Opera Hall: Beautiful Beast encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228200,
@@ -893,7 +875,7 @@ NS.RegisterNamedMob(114329, {
 -- === END: 114329 ===
 
 -- === ENTRY: 115388 ===
--- generated: 7cf023dcfd82
+-- generated: 82bda4d5d7ea
 NS.RegisterNamedMob(115388, {
     name = "King (Return to Karazhan)",
     subtitle = "Human",
@@ -907,7 +889,6 @@ NS.RegisterNamedMob(115388, {
         { "Status", "Killable" },
     },
     summary = [=[King is a human located in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229468,
@@ -935,7 +916,7 @@ NS.RegisterNamedMob(115388, {
 -- === END: 115388 ===
 
 -- === ENTRY: 114626 ===
--- generated: fdfc45e59e8c
+-- generated: 5ffc8097dac2
 NS.RegisterNamedMob(114626, {
     name = "Forlorn Spirit (Return to Karazhan)",
     subtitle = "Banshee",
@@ -949,7 +930,6 @@ NS.RegisterNamedMob(114626, {
         { "Status", "Killable" },
     },
     summary = [=[Forlorn Spirits are banshees located at the Broken Stair in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228014,
@@ -1009,7 +989,7 @@ NS.RegisterNamedMob(114251, {
 -- === END: 114251 ===
 
 -- === ENTRY: 115488 ===
--- generated: 6d86b3060948
+-- generated: 8063c7e45617
 NS.RegisterNamedMob(115488, {
     name = "Infused Pyromancer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1024,7 +1004,6 @@ NS.RegisterNamedMob(115488, {
         { "Status", "Killable" },
     },
     summary = [=[Infused Pyromancers are eredar located in the Guardian's Library in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36247,
@@ -1038,7 +1017,7 @@ NS.RegisterNamedMob(115488, {
 -- === END: 115488 ===
 
 -- === ENTRY: 116494 ===
--- generated: 1c766036dca2
+-- generated: 69447ff761cf
 NS.RegisterNamedMob(116494, {
     name = "Mana Devourer",
     subtitle = "Mana wyrm",
@@ -1052,7 +1031,6 @@ NS.RegisterNamedMob(116494, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Devourer is the seventh boss in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Decimating Essence",
@@ -1134,7 +1112,7 @@ NS.RegisterNamedMob(116494, {
 -- === END: 116494 ===
 
 -- === ENTRY: 190174 ===
--- generated: 182838167a67
+-- generated: aa27e43af5a7
 NS.RegisterNamedMob(190174, {
     name = "Hypnosis Bat",
     subtitle = "Bat",
@@ -1148,7 +1126,6 @@ NS.RegisterNamedMob(190174, {
         { "Status", "Killable" },
     },
     summary = [=[Hypnosis Bats are bats located in Mythic+ dungeons.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373618,
@@ -1171,7 +1148,7 @@ NS.RegisterNamedMob(190174, {
 -- === END: 190174 ===
 
 -- === ENTRY: 113971 ===
--- generated: 0f3d86c85931
+-- generated: a7df9f4d32d6
 NS.RegisterNamedMob(113971, {
     name = "Maiden of Virtue (Return to Karazhan tactics)",
     subtitle = "Titanic watcher",
@@ -1185,7 +1162,6 @@ NS.RegisterNamedMob(113971, {
         { "Status", "Active (lore) Killable" },
     },
     summary = [=[Maiden of Virtue is the second boss in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Holy Bolt",
@@ -1336,7 +1312,7 @@ NS.RegisterNamedMob(115533, {
 -- === END: 115533 ===
 
 -- === ENTRY: 115406 ===
--- generated: a7dd5eee6bfe
+-- generated: f093c26f163c
 NS.RegisterNamedMob(115406, {
     name = "Knight (Return to Karazhan)",
     subtitle = "Human",
@@ -1350,7 +1326,6 @@ NS.RegisterNamedMob(115406, {
         { "Status", "Killable" },
     },
     summary = [=[Knight is a human located in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "King's Court",
@@ -1377,7 +1352,7 @@ NS.RegisterNamedMob(115406, {
 -- === END: 115406 ===
 
 -- === ENTRY: 114265 ===
--- generated: a661e9f7ce06
+-- generated: fc3d41342b43
 NS.RegisterNamedMob(114265, {
     name = "Gang Ruffian",
     subtitle = "Human · Defias Brotherhood",
@@ -1393,7 +1368,6 @@ NS.RegisterNamedMob(114265, {
     summary = [=[
         Gang Ruffians are humans located in the Opera Hall in Return to Karazhan as part of the Opera Hall: Westfall Story encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dead Broke",
@@ -1416,7 +1390,7 @@ NS.RegisterNamedMob(114265, {
 -- === END: 114265 ===
 
 -- === ENTRY: 114526 ===
--- generated: 5c0f2bb2a090
+-- generated: f965a3ea46e7
 NS.RegisterNamedMob(114526, {
     name = "Ghostly Understudy",
     subtitle = "Named Creature",
@@ -1428,7 +1402,6 @@ NS.RegisterNamedMob(114526, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostly Understudies are human ghosts located in the Opera Hall in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228014,
@@ -1459,7 +1432,7 @@ NS.RegisterNamedMob(114526, {
 -- === END: 114526 ===
 
 -- === ENTRY: 114715 ===
--- generated: a1eb49fca35c
+-- generated: 205fe8754166
 NS.RegisterNamedMob(114715, {
     name = "Ghostly Chef",
     subtitle = "Named Creature",
@@ -1471,7 +1444,6 @@ NS.RegisterNamedMob(114715, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostly Chefs are human ghosts found at the Scullery in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29665,
@@ -1501,7 +1473,7 @@ NS.RegisterNamedMob(114715, {
 -- === END: 114715 ===
 
 -- === ENTRY: 114338 ===
--- generated: b6a98cbda3d4
+-- generated: 61be6fa0508a
 NS.RegisterNamedMob(114338, {
     name = "Mana Confluence",
     subtitle = "Arcane elemental",
@@ -1515,7 +1487,6 @@ NS.RegisterNamedMob(114338, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Confluences are arcane elementals found at the Menagerie in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 227548,
@@ -1536,7 +1507,7 @@ NS.RegisterNamedMob(114338, {
 -- === END: 114338 ===
 
 -- === ENTRY: 114675 ===
--- generated: 1f718e046dd0
+-- generated: 94dc6440fba4
 NS.RegisterNamedMob(114675, {
     name = "Guardian's Image",
     subtitle = "Raven",
@@ -1552,7 +1523,6 @@ NS.RegisterNamedMob(114675, {
     summary = [=[
         Guardian's Images are arcane ravens summoned during the Shade of Medivh encounter at the Guardian's Library in Return to Karazhan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228991,
@@ -1573,7 +1543,7 @@ NS.RegisterNamedMob(114675, {
 -- === END: 114675 ===
 
 -- === ENTRY: 115831 ===
--- generated: 37eaf54c2d62
+-- generated: 58ce3efc8a85
 NS.RegisterNamedMob(115831, {
     name = "Mana Devourer",
     subtitle = "Named Creature",
@@ -1585,7 +1555,6 @@ NS.RegisterNamedMob(115831, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Devourers are mana wyrms found at the Guardian's Study in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 230218,
@@ -1615,7 +1584,7 @@ NS.RegisterNamedMob(115831, {
 -- === END: 115831 ===
 
 -- === ENTRY: 114584 ===
--- generated: 0b7ff3a88b11
+-- generated: ce97ef95e6d2
 NS.RegisterNamedMob(114584, {
     name = "Phantom Crew",
     subtitle = "Human",
@@ -1629,7 +1598,6 @@ NS.RegisterNamedMob(114584, {
         { "Status", "Killable" },
     },
     summary = [=[Phantom Crews are phantom humans found in the Opera Hall of the Return to Karazhan dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228164,
@@ -1663,7 +1631,7 @@ NS.RegisterNamedMob(114584, {
 -- === END: 114584 ===
 
 -- === ENTRY: 114264 ===
--- generated: ca7153dd659b
+-- generated: 5269229fdc50
 NS.RegisterNamedMob(114264, {
     name = "Midnight (Return to Karazhan)",
     subtitle = "Horse",
@@ -1677,7 +1645,6 @@ NS.RegisterNamedMob(114264, {
         { "Status", "Killable" },
     },
     summary = [=[Midnight is a horse located in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228895,
@@ -1826,7 +1793,7 @@ NS.RegisterNamedMob(114261, {
 -- === END: 114261 ===
 
 -- === ENTRY: 189878 ===
--- generated: 48647546c558
+-- generated: f49d3584ceab
 NS.RegisterNamedMob(189878, {
     name = "Nathrezim Infiltrator (affix)",
     subtitle = "Nathrezim",
@@ -1840,7 +1807,6 @@ NS.RegisterNamedMob(189878, {
         { "Status", "Killable" },
     },
     summary = [=[Nathrezim Infiltrators are nathrezim located in Mythic+ dungeons as part of the Shrouded affix.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373429,
@@ -1873,7 +1839,7 @@ NS.RegisterNamedMob(189878, {
 -- === END: 189878 ===
 
 -- === ENTRY: 183423 ===
--- generated: 2e9a63bac32d
+-- generated: 15055ee036ce
 NS.RegisterNamedMob(183423, {
     name = "Reformed Bachelor",
     subtitle = "Satyr",
@@ -1889,7 +1855,6 @@ NS.RegisterNamedMob(183423, {
     summary = [=[
         Reformed Bachelors are satyr disguised as male humans in the Guest Chambers in the Return to Karazhan. When they are hurt enough, they reveal their true form.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228526,
@@ -2054,7 +2019,7 @@ NS.RegisterNamedMob(114895, {
 -- === END: 114895 ===
 
 -- === ENTRY: 114312 ===
--- generated: 7a5c7ffad3f8
+-- generated: b6a29cb80e07
 NS.RegisterNamedMob(114312, {
     name = "Moroes (Return to Karazhan tactics)",
     subtitle = "Human",
@@ -2068,7 +2033,6 @@ NS.RegisterNamedMob(114312, {
         { "Status", "Killable" },
     },
     summary = [=[Moroes is the third boss in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ghost Trap",
@@ -2206,7 +2170,7 @@ NS.RegisterNamedMob(114312, {
 -- === END: 114312 ===
 
 -- === ENTRY: 114350 ===
--- generated: 297ac3882d8d
+-- generated: b03c7717acc4
 NS.RegisterNamedMob(114350, {
     name = "Shade of Medivh",
     subtitle = "Human",
@@ -2220,7 +2184,6 @@ NS.RegisterNamedMob(114350, {
         { "Status", "Active (lore) Killable" },
     },
     summary = [=[Shade of Medivh is the sixth boss in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Piercing Missiles",
@@ -2342,7 +2305,7 @@ NS.RegisterNamedMob(114350, {
 -- === END: 114350 ===
 
 -- === ENTRY: 114522 ===
--- generated: a33481f76efa
+-- generated: 1bc0abb2f2b5
 NS.RegisterNamedMob(114522, {
     name = "Mrs. Cauldrons",
     subtitle = "Mechanical",
@@ -2357,7 +2320,6 @@ NS.RegisterNamedMob(114522, {
     summary = [=[
         Mrs. Cauldrons is located in Return to Karazhan as a part of the Opera Hall: Beautiful Beast encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drenched",
@@ -2396,7 +2358,7 @@ NS.RegisterNamedMob(114522, {
 -- === END: 114522 ===
 
 -- === ENTRY: 114783 ===
--- generated: 4b31fd8eb28f
+-- generated: 271a6dde5a9d
 NS.RegisterNamedMob(114783, {
     name = "Reformed Maiden",
     subtitle = "Sayaad",
@@ -2409,7 +2371,6 @@ NS.RegisterNamedMob(114783, {
         { "Location", "Guest Chambers, Return to Karazhan" },
     },
     summary = [=[Reformed Maidens are sayaad located in the Guest Chambers in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flirt",
@@ -2463,7 +2424,7 @@ NS.RegisterNamedMob(114783, {
 -- === END: 114783 ===
 
 -- === ENTRY: 116495 ===
--- generated: 35d7a7db19d3
+-- generated: 53ac88d69e25
 NS.RegisterNamedMob(116495, {
     name = "Rat (Return to Karazhan)",
     subtitle = "Rat",
@@ -2480,7 +2441,6 @@ NS.RegisterNamedMob(116495, {
     summary = [=[
         Rats are rats located in Guardian's Library in the Return to Karazhan. They come in two versions - small critters and gigantic beasts. The former are lootable containing Rodent of Usual Size.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229693,
@@ -2503,7 +2463,7 @@ NS.RegisterNamedMob(116495, {
 -- === END: 116495 ===
 
 -- === ENTRY: 114906 ===
--- generated: c6b9b9f2e62e
+-- generated: 57484279c730
 NS.RegisterNamedMob(114906, {
     name = "Restless Bones (Return to Karazhan)",
     subtitle = "Skeleton",
@@ -2519,7 +2479,6 @@ NS.RegisterNamedMob(114906, {
     summary = [=[
         Restless Bones are skeletons summoned during the Nightbane encounter at the Master's Terrace in Return to Karazhan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228833,
@@ -2535,7 +2494,7 @@ NS.RegisterNamedMob(114906, {
 -- === END: 114906 ===
 
 -- === ENTRY: 114364 ===
--- generated: 43f856afc476
+-- generated: 132cf2e84cf9
 NS.RegisterNamedMob(114364, {
     name = "Mana-Gorged Wyrm",
     subtitle = "Named Creature",
@@ -2547,7 +2506,6 @@ NS.RegisterNamedMob(114364, {
         { "Status", "Killable" },
     },
     summary = [=[Mana-Gorged Wyrms are mana wyrms found at the Menagerie in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232271,
@@ -2566,7 +2524,7 @@ NS.RegisterNamedMob(114364, {
 -- === END: 114364 ===
 
 -- === ENTRY: 115395 ===
--- generated: cd30365fa3aa
+-- generated: e8d99b568adf
 NS.RegisterNamedMob(115395, {
     name = "Queen (Return to Karazhan)",
     subtitle = "Named Creature",
@@ -2578,7 +2536,6 @@ NS.RegisterNamedMob(115395, {
         { "Status", "Killable" },
     },
     summary = [=[The Queen is a human found at Gamesman's Hall in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229490,
@@ -2601,7 +2558,7 @@ NS.RegisterNamedMob(115395, {
 -- === END: 115395 ===
 
 -- === ENTRY: 116574 ===
--- generated: d490e37dd1bd
+-- generated: 2229e335f0d3
 NS.RegisterNamedMob(116574, {
     name = "Silver Forks",
     subtitle = "Animated object",
@@ -2614,7 +2571,6 @@ NS.RegisterNamedMob(116574, {
         { "Location", "Return to Karazhan" },
     },
     summary = [=[Silver Forks are located in Return to Karazhan as a part of the Opera Hall: Beautiful Beast.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloody Jab",
@@ -2635,7 +2591,7 @@ NS.RegisterNamedMob(116574, {
 -- === END: 116574 ===
 
 -- === ENTRY: 114632 ===
--- generated: 17522dbdef79
+-- generated: 3a42f8c1bf28
 NS.RegisterNamedMob(114632, {
     name = "Spectral Attendant",
     subtitle = "Human",
@@ -2648,7 +2604,6 @@ NS.RegisterNamedMob(114632, {
         { "Location", "Return to Karazhan" },
     },
     summary = [=[Spectral Attendants are human ghosts located in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Blast",
@@ -2676,7 +2631,7 @@ NS.RegisterNamedMob(114632, {
 -- === END: 114632 ===
 
 -- === ENTRY: 114627 ===
--- generated: ce93dbd270c1
+-- generated: 8452de7837b5
 NS.RegisterNamedMob(114627, {
     name = "Shrieking Terror",
     subtitle = "Banshee",
@@ -2690,7 +2645,6 @@ NS.RegisterNamedMob(114627, {
         { "Status", "Killable" },
     },
     summary = [=[Shrieking Terrors are banshees located in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228241,
@@ -2878,7 +2832,7 @@ NS.RegisterNamedMob(114247, {
 -- === END: 114247 ===
 
 -- === ENTRY: 114544 ===
--- generated: 62e454437d0f
+-- generated: 7c645ed40804
 NS.RegisterNamedMob(114544, {
     name = "Skeletal Usher (Return to Karazhan)",
     subtitle = "Undead",
@@ -2892,7 +2846,6 @@ NS.RegisterNamedMob(114544, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Ushers are undead located in Opera Hall in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228014,
@@ -2939,7 +2892,7 @@ NS.RegisterNamedMob(114544, {
 -- === END: 114544 ===
 
 -- === ENTRY: 115418 ===
--- generated: a19d49bd75d8
+-- generated: 6c4067269538
 NS.RegisterNamedMob(115418, {
     name = "Spider (Return to Karazhan)",
     subtitle = "Spider",
@@ -2954,7 +2907,6 @@ NS.RegisterNamedMob(115418, {
         { "Status", "Killable" },
     },
     summary = [=[Spiders are spiders located in the Guardian's Library in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229706,
@@ -3010,7 +2962,7 @@ NS.RegisterNamedMob(114802, {
 -- === END: 114802 ===
 
 -- === ENTRY: 116561 ===
--- generated: 62c044e66319
+-- generated: 0ad7a10477ef
 NS.RegisterNamedMob(116561, {
     name = "Unbound Pyrelord (Return to Karazhan)",
     subtitle = "Unbound fire elemental",
@@ -3026,7 +2978,6 @@ NS.RegisterNamedMob(116561, {
     summary = [=[
         Unbound Pyrelords are unbound fire elementals summoned by Backup Singers at the Opera Hall in Return to Karazhan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101166,
@@ -3040,7 +2991,7 @@ NS.RegisterNamedMob(116561, {
 -- === END: 116561 ===
 
 -- === ENTRY: 115407 ===
--- generated: 50e63d6e4643
+-- generated: 0032647b18a3
 NS.RegisterNamedMob(115407, {
     name = "Rook (Return to Karazhan)",
     subtitle = "Arcane elemental",
@@ -3054,7 +3005,6 @@ NS.RegisterNamedMob(115407, {
         { "Status", "Killable" },
     },
     summary = [=[The Rook is a arcane elemental found at Gamesman's Hall in Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229490,
@@ -3077,7 +3027,7 @@ NS.RegisterNamedMob(115407, {
 -- === END: 115407 ===
 
 -- === ENTRY: 115734 ===
--- generated: b4632ccd4b94
+-- generated: 245182ba6c3b
 NS.RegisterNamedMob(115734, {
     name = "Shadow Spitter",
     subtitle = "Named Creature",
@@ -3091,7 +3041,6 @@ NS.RegisterNamedMob(115734, {
     summary = [=[
         Shadow Spitters are felbats that spawn during the Viz'aduum the Watcher encounter at the Netherspace in Return to Karazhan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 230066,
@@ -3107,7 +3056,7 @@ NS.RegisterNamedMob(115734, {
 -- === END: 115734 ===
 
 -- === ENTRY: 114796 ===
--- generated: cb4473f62759
+-- generated: e5e9d69c7286
 NS.RegisterNamedMob(114796, {
     name = "Wholesome Hostess",
     subtitle = "Banshee",
@@ -3122,7 +3071,6 @@ NS.RegisterNamedMob(114796, {
     summary = [=[
         Wholesome Hostesses are banshees located in the Guest Chambers in the Return to Karazhan. They are disguised as blood elves, but their real appearance is revealed when they are hurt enough.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Allured",
@@ -3341,7 +3289,7 @@ NS.RegisterNamedMob(114790, {
 -- === END: 114790 ===
 
 -- === ENTRY: 183424 ===
--- generated: 6b38512c9916
+-- generated: 433912925074
 NS.RegisterNamedMob(183424, {
     name = "Virtuous Gentleman",
     subtitle = "Undead",
@@ -3357,7 +3305,6 @@ NS.RegisterNamedMob(183424, {
     summary = [=[
         Virtuous Gentlemen are undead disguised as male humans in the Guest Chambers in the Return to Karazhan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228559,
@@ -3395,7 +3342,7 @@ NS.RegisterNamedMob(183424, {
 -- === END: 183424 ===
 
 -- === ENTRY: 183425 ===
--- generated: f8569968b7f4
+-- generated: 8ffe56b53d6c
 NS.RegisterNamedMob(183425, {
     name = "Wholesome Host",
     subtitle = "Wraith",
@@ -3411,7 +3358,6 @@ NS.RegisterNamedMob(183425, {
     summary = [=[
         Wholesome Hosts are wraiths disguised as male blood elves in the Guest Chambers in the Return to Karazhan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228576,
@@ -3458,7 +3404,7 @@ NS.RegisterNamedMob(183425, {
 -- === END: 183425 ===
 
 -- === ENTRY: 115757 ===
--- generated: 7c4957ed525b
+-- generated: 1fdee9b5dd0c
 NS.RegisterNamedMob(115757, {
     name = "Wrathguard Flamebringer",
     subtitle = "Wrathguard · Burning Legion",
@@ -3475,7 +3421,6 @@ NS.RegisterNamedMob(115757, {
     summary = [=[
         Wrathguard Flamebringers are wrathguard located in the Guardian's Library in the Return to Karazhan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 230043,
@@ -3489,7 +3434,7 @@ NS.RegisterNamedMob(115757, {
 -- === END: 115757 ===
 
 -- === ENTRY: 114634 ===
--- generated: bc6f32fbf6b4
+-- generated: 878c58813a13
 NS.RegisterNamedMob(114634, {
     name = "Undying Servant",
     subtitle = "Undead",
@@ -3503,7 +3448,6 @@ NS.RegisterNamedMob(114634, {
         { "Status", "Killable" },
     },
     summary = [=[Undying Servants are undead located in the Return to Karazhan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228277,
@@ -3529,7 +3473,7 @@ NS.RegisterNamedMob(114634, {
 -- === END: 114634 ===
 
 -- === ENTRY: 114792 ===
--- generated: c47bdfe018a1
+-- generated: 6a1bae39d8eb
 NS.RegisterNamedMob(114792, {
     name = "Virtuous Lady",
     subtitle = "Undead",
@@ -3545,7 +3489,6 @@ NS.RegisterNamedMob(114792, {
     summary = [=[
         Virtuous Ladies are undead located in the Guest Chambers in the Return to Karazhan. They are disguised as humans, but their real appearance is revealed when they are hurt enough.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228559,

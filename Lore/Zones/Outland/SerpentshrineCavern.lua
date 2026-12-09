@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 22056 ===
--- generated: aa5a1dfc97f0
+-- generated: a1cef020ca5c
 NS.RegisterNamedMob(22056, {
     name = "Coilfang Strider",
     subtitle = "Spore walker",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(22056, {
     summary = [=[
         Coilfang Striders are spore walkers that spawn during the encounter with Lady Vashj in Serpentshrine Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38259,
@@ -39,7 +38,7 @@ NS.RegisterNamedMob(22056, {
 -- === END: 22056 ===
 
 -- === ENTRY: 21220 ===
--- generated: 9235fc5797e1
+-- generated: f9619632eb8d
 NS.RegisterNamedMob(21220, {
     name = "Coilfang Priestess",
     subtitle = "Naga",
@@ -53,7 +52,6 @@ NS.RegisterNamedMob(21220, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Priestesses are naga found in Serpentshrine Cavern in Coilfang Reservoir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38580,
@@ -93,7 +91,7 @@ NS.RegisterNamedMob(21220, {
 -- === END: 21220 ===
 
 -- === ENTRY: 21865 ===
--- generated: 253e2fbbf699
+-- generated: e1f4884baeef
 NS.RegisterNamedMob(21865, {
     name = "Coilfang Ambusher",
     subtitle = "Naga",
@@ -107,7 +105,6 @@ NS.RegisterNamedMob(21865, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Ambushers are naga found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spread Shot",
@@ -162,7 +159,7 @@ NS.RegisterNamedMob(22055, {
 -- === END: 22055 ===
 
 -- === ENTRY: 21873 ===
--- generated: f32eb5f026c7
+-- generated: df4a9ef08008
 NS.RegisterNamedMob(21873, {
     name = "Coilfang Guardian",
     subtitle = "Naga",
@@ -176,7 +173,6 @@ NS.RegisterNamedMob(21873, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Guardians are naga found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcing Smash",
@@ -211,7 +207,7 @@ NS.RegisterNamedMob(21873, {
 -- === END: 21873 ===
 
 -- === ENTRY: 21964 ===
--- generated: 6d8ea8790701
+-- generated: 479a7324c63a
 NS.RegisterNamedMob(21964, {
     name = "Fathom-Guard Caribdis",
     subtitle = "Naga · Coilfang tribe",
@@ -228,7 +224,6 @@ NS.RegisterNamedMob(21964, {
     summary = [=[
         Fathom-Guard Caribdis is a naga found in Serpentshrine Cavern. She is part of the Fathom-Lord Karathress encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38449,
@@ -337,7 +332,7 @@ NS.RegisterNamedMob(21508, {
 -- === END: 21508 ===
 
 -- === ENTRY: 21231 ===
--- generated: cf7b6cea7fcd
+-- generated: bf9bfb1acc7e
 NS.RegisterNamedMob(21231, {
     name = "Greyheart Shield-Bearer",
     subtitle = "Broken",
@@ -351,7 +346,6 @@ NS.RegisterNamedMob(21231, {
         { "Status", "Killable" },
     },
     summary = [=[Greyheart Shield-Bearers are Broken found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38631,
@@ -391,7 +385,7 @@ NS.RegisterNamedMob(21958, {
 -- === END: 21958 ===
 
 -- === ENTRY: 21339 ===
--- generated: 3bc161552009
+-- generated: 701922dc74f3
 NS.RegisterNamedMob(21339, {
     name = "Coilfang Hate-Screamer",
     subtitle = "Naga · Coilfang tribe",
@@ -406,7 +400,6 @@ NS.RegisterNamedMob(21339, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Hate-Screamers are naga found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38491,
@@ -433,7 +426,7 @@ NS.RegisterNamedMob(21339, {
 -- === END: 21339 ===
 
 -- === ENTRY: 21232 ===
--- generated: 00b0c25630ab
+-- generated: 8016fb3c60e7
 NS.RegisterNamedMob(21232, {
     name = "Greyheart Skulker",
     subtitle = "Broken · Greyheart tribe",
@@ -448,7 +441,6 @@ NS.RegisterNamedMob(21232, {
         { "Status", "Killable" },
     },
     summary = [=[Greyheart Skulkers are Broken found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38625,
@@ -462,7 +454,7 @@ NS.RegisterNamedMob(21232, {
 -- === END: 21232 ===
 
 -- === ENTRY: 21301 ===
--- generated: e924a9854f16
+-- generated: e5639c857ac1
 NS.RegisterNamedMob(21301, {
     name = "Coilfang Shatterer",
     subtitle = "Naga",
@@ -476,7 +468,6 @@ NS.RegisterNamedMob(21301, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Shatterers are naga found in Serpentshrine Cavern in Coilfang Reservoir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38591,
@@ -525,7 +516,7 @@ NS.RegisterNamedMob(22352, {
 -- === END: 22352 ===
 
 -- === ENTRY: 21298 ===
--- generated: bb4f94f4434b
+-- generated: adb62a432b0d
 NS.RegisterNamedMob(21298, {
     name = "Coilfang Serpentguard",
     subtitle = "Naga",
@@ -539,7 +530,6 @@ NS.RegisterNamedMob(21298, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Serpentguards are naga found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38603,
@@ -575,7 +565,7 @@ NS.RegisterNamedMob(21298, {
 -- === END: 21298 ===
 
 -- === ENTRY: 21230 ===
--- generated: 41d31040cd2d
+-- generated: 8eb5623d94cf
 NS.RegisterNamedMob(21230, {
     name = "Greyheart Nether-Mage",
     subtitle = "Broken · Greyheart tribe",
@@ -590,7 +580,6 @@ NS.RegisterNamedMob(21230, {
         { "Status", "Killable" },
     },
     summary = [=[Greyheart Nether-Mages are Broken located in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38647,
@@ -677,7 +666,7 @@ NS.RegisterNamedMob(21230, {
 -- === END: 21230 ===
 
 -- === ENTRY: 21299 ===
--- generated: ae3e11c9f3b3
+-- generated: 83064d688050
 NS.RegisterNamedMob(21299, {
     name = "Coilfang Fathom-Witch",
     subtitle = "Naga · Coilfang tribe",
@@ -692,7 +681,6 @@ NS.RegisterNamedMob(21299, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Fathom-Witches are naga found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38626,
@@ -751,7 +739,7 @@ NS.RegisterNamedMob(22119, {
 -- === END: 22119 ===
 
 -- === ENTRY: 22120 ===
--- generated: 6a8339dae241
+-- generated: ada3d790a357
 NS.RegisterNamedMob(22120, {
     name = "Fathom Sporebat",
     subtitle = "Sporebat",
@@ -764,7 +752,6 @@ NS.RegisterNamedMob(22120, {
         { "Location", "Serpentshrine Cavern" },
     },
     summary = [=[Fathom Sporebats can be found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25778,
@@ -778,7 +765,7 @@ NS.RegisterNamedMob(22120, {
 -- === END: 22120 ===
 
 -- === ENTRY: 21221 ===
--- generated: e0659d2f42e1
+-- generated: 4a635f21c927
 NS.RegisterNamedMob(21221, {
     name = "Coilfang Beast-Tamer",
     subtitle = "Naga",
@@ -792,7 +779,6 @@ NS.RegisterNamedMob(21221, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Beast-Tamers are naga found in Serpentshrine Cavern in Coilfang Reservoir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38484,
@@ -1058,7 +1044,7 @@ NS.RegisterNamedMob(21253, {
 -- === END: 21253 ===
 
 -- === ENTRY: 21966 ===
--- generated: 453f5790923a
+-- generated: 66f6784c09e0
 NS.RegisterNamedMob(21966, {
     name = "Fathom-Guard Sharkkis",
     subtitle = "Naga · Coilfang tribe",
@@ -1075,7 +1061,6 @@ NS.RegisterNamedMob(21966, {
     summary = [=[
         Fathom-Guard Sharkkis can be found in Serpentshrine Cavern. He is part of the Fathom-Lord Karathress encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38371,
@@ -1149,7 +1134,7 @@ NS.RegisterNamedMob(21966, {
 -- === END: 21966 ===
 
 -- === ENTRY: leotheras_the_blind ===
--- generated: cc73af4c2902
+-- generated: 2f71aa5a2505
 NS.RegisterNamedMob("leotheras_the_blind", {
     name = "Leotheras the Blind",
     subtitle = "Blood elf",
@@ -1165,7 +1150,6 @@ NS.RegisterNamedMob("leotheras_the_blind", {
     summary = [=[
         Leotheras the Blind, a blood elf demon hunter is the third boss of Serpentshrine Cavern in Coilfang Reservoir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Berserk",
@@ -1343,7 +1327,7 @@ NS.RegisterNamedMob("leotheras_the_blind", {
 -- === END: leotheras_the_blind ===
 
 -- === ENTRY: 21263 ===
--- generated: 47c83db938c8
+-- generated: 24739bfa90f0
 NS.RegisterNamedMob(21263, {
     name = "Greyheart Technician",
     subtitle = "Broken · Greyheart tribe",
@@ -1360,7 +1344,6 @@ NS.RegisterNamedMob(21263, {
     summary = [=[
         Greyheart Technicians are Broken found in Serpentshrine Cavern in Coilfang Reservoir. They are vulnerable to all forms of Crowd control.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38995,
@@ -1380,7 +1363,7 @@ NS.RegisterNamedMob(21263, {
 -- === END: 21263 ===
 
 -- === ENTRY: 21965 ===
--- generated: 4ecc621d1d68
+-- generated: 8341cda4898a
 NS.RegisterNamedMob(21965, {
     name = "Fathom-Guard Tidalvess",
     subtitle = "Broken · Coilfang tribe",
@@ -1397,7 +1380,6 @@ NS.RegisterNamedMob(21965, {
     summary = [=[
         Fathom-Guard Tidalvess can be found in Serpentshrine Cavern. He is part of the Fathom-Lord Karathress encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38449,
@@ -1519,7 +1501,7 @@ NS.RegisterNamedMob(22035, {
 -- === END: 22035 ===
 
 -- === ENTRY: 21216 ===
--- generated: 638e916ad139
+-- generated: 8736482074f5
 NS.RegisterNamedMob(21216, {
     name = "Hydross the Unstable",
     subtitle = "Water elemental",
@@ -1537,7 +1519,6 @@ NS.RegisterNamedMob(21216, {
 
         Although being the first boss raids meet when entering the instance, The Lurker Below is an easier kill, and it is possible to sneak past Hydross. Therefore, new raids will usually try to defeat Hydross after vanquishing The Lurker Below.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Summon elementals",
@@ -1688,7 +1669,7 @@ NS.RegisterNamedMob(21260, {
 -- === END: 21260 ===
 
 -- === ENTRY: 21806 ===
--- generated: 19476facf146
+-- generated: 754ecc9b53cd
 NS.RegisterNamedMob(21806, {
     name = "Greyheart Spellbinder",
     subtitle = "Broken · Greyheart tribe",
@@ -1705,7 +1686,6 @@ NS.RegisterNamedMob(21806, {
     summary = [=[
         Greyheart Spellbinders are Broken found in Serpentshrine Cavern, using powerful magic to hold Leotheras the Blind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37527,
@@ -1752,7 +1732,7 @@ NS.RegisterNamedMob(22379, {
 -- === END: 22379 ===
 
 -- === ENTRY: 21246 ===
--- generated: 25081321602b
+-- generated: c63ac5c92a24
 NS.RegisterNamedMob(21246, {
     name = "Serpentshrine Sporebat",
     subtitle = "Sporebat",
@@ -1765,7 +1745,6 @@ NS.RegisterNamedMob(21246, {
         { "Location", "Serpentshrine Cavern" },
     },
     summary = [=[Serpentshrine Sporebats are sporebats located in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38461,
@@ -1798,7 +1777,7 @@ NS.RegisterNamedMob(21246, {
 -- === END: 21246 ===
 
 -- === ENTRY: 22238 ===
--- generated: fc7a789fa55c
+-- generated: 0abe4f8869a3
 NS.RegisterNamedMob(22238, {
     name = "Serpentshrine Tidecaller",
     subtitle = "Water elemental",
@@ -1812,7 +1791,6 @@ NS.RegisterNamedMob(22238, {
         { "Status", "Killable" },
     },
     summary = [=[Serpentshrine Tidecallers are water elementals found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39035,
@@ -1831,7 +1809,7 @@ NS.RegisterNamedMob(22238, {
 -- === END: 22238 ===
 
 -- === ENTRY: 21229 ===
--- generated: c1dfb0ebdf85
+-- generated: 483829b6b7dc
 NS.RegisterNamedMob(21229, {
     name = "Greyheart Tidecaller",
     subtitle = "Broken",
@@ -1845,7 +1823,6 @@ NS.RegisterNamedMob(21229, {
         { "Status", "Killable" },
     },
     summary = [=[Greyheart Tidecallers are Broken found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38617,
@@ -1878,7 +1855,7 @@ NS.RegisterNamedMob(21229, {
 -- === END: 21229 ===
 
 -- === ENTRY: 22009 ===
--- generated: 06332d8368af
+-- generated: 744567d282ca
 NS.RegisterNamedMob(22009, {
     name = "Tainted Elemental",
     subtitle = "Water elemental",
@@ -1896,7 +1873,6 @@ NS.RegisterNamedMob(22009, {
 
         Every 50 seconds, one Tainted Elemental spawns instead of an Enchanted Elemental.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38253,
@@ -1910,7 +1886,7 @@ NS.RegisterNamedMob(22009, {
 -- === END: 22009 ===
 
 -- === ENTRY: 21863 ===
--- generated: fc861128600d
+-- generated: be7a1ec83476
 NS.RegisterNamedMob(21863, {
     name = "Serpentshrine Lurker",
     subtitle = "Bog beast",
@@ -1925,7 +1901,6 @@ NS.RegisterNamedMob(21863, {
     summary = [=[
         Serpentshrine Lurkers are bog beasts located in Serpentshrine Cavern. They are similar to the first boss of Underbog, in that they spawn mushrooms you have to stay away from. Don't stand near those when they're blowing up. Note that they can be banished.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38655,
@@ -1944,7 +1919,7 @@ NS.RegisterNamedMob(21863, {
 -- === END: 21863 ===
 
 -- === ENTRY: 21251 ===
--- generated: 61df6ab1fd73
+-- generated: df7bc5b633b7
 NS.RegisterNamedMob(21251, {
     name = "Underbog Colossus",
     subtitle = "Fungal giant",
@@ -1958,7 +1933,6 @@ NS.RegisterNamedMob(21251, {
         { "Status", "Killable" },
     },
     summary = [=[Underbog Colossi are fungal giants located in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38971,
@@ -2051,7 +2025,7 @@ NS.RegisterNamedMob(21251, {
 -- === END: 21251 ===
 
 -- === ENTRY: 21224 ===
--- generated: eb5423a59e21
+-- generated: 41a205c2caef
 NS.RegisterNamedMob(21224, {
     name = "Tidewalker Depth-Seer",
     subtitle = "Murloc · Tidewalker tribe",
@@ -2065,7 +2039,6 @@ NS.RegisterNamedMob(21224, {
         { "Location", "Serpentshrine Cavern" },
     },
     summary = [=[Tidewalker Depth-Seers are murlocs found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38658,
@@ -2102,7 +2075,7 @@ NS.RegisterNamedMob(21224, {
 -- === END: 21224 ===
 
 -- === ENTRY: 21226 ===
--- generated: e5d20413a581
+-- generated: eef431d36ce1
 NS.RegisterNamedMob(21226, {
     name = "Tidewalker Shaman",
     subtitle = "Murloc · Tidewalker tribe",
@@ -2117,7 +2090,6 @@ NS.RegisterNamedMob(21226, {
         { "Status", "Killable" },
     },
     summary = [=[Tidewalker Shaman are murlocs found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39066,
@@ -2153,7 +2125,7 @@ NS.RegisterNamedMob(21226, {
 -- === END: 21226 ===
 
 -- === ENTRY: 21228 ===
--- generated: 03093cd61310
+-- generated: c12d4eb1f337
 NS.RegisterNamedMob(21228, {
     name = "Tidewalker Hydromancer",
     subtitle = "Murloc · Tidewalker tribe",
@@ -2167,7 +2139,6 @@ NS.RegisterNamedMob(21228, {
         { "Location", "Serpentshrine Cavern" },
     },
     summary = [=[Tidewalker Hydromancers are murlocs found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39063,
@@ -2633,7 +2604,7 @@ NS.RegisterNamedMob(21212, {
 -- === END: 21212 ===
 
 -- === ENTRY: 21227 ===
--- generated: 6b501f16bd95
+-- generated: 5668d7993f84
 NS.RegisterNamedMob(21227, {
     name = "Tidewalker Harpooner",
     subtitle = "murloc · Tidewalker tribe",
@@ -2647,7 +2618,6 @@ NS.RegisterNamedMob(21227, {
         { "Location", "Serpentshrine Cavern" },
     },
     summary = [=[Tidewalker Harpooners are murlocs found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39061,
@@ -2674,7 +2644,7 @@ NS.RegisterNamedMob(21227, {
 -- === END: 21227 ===
 
 -- === ENTRY: 21225 ===
--- generated: e8c3cac2fcc3
+-- generated: 4dbc258d9df9
 NS.RegisterNamedMob(21225, {
     name = "Tidewalker Warrior",
     subtitle = "murloc · Tidewalker tribe",
@@ -2688,7 +2658,6 @@ NS.RegisterNamedMob(21225, {
         { "Location", "Serpentshrine Cavern" },
     },
     summary = [=[Tidewalker Warriors are murlocs found in Serpentshrine Cavern.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39070,
@@ -2726,7 +2695,7 @@ NS.RegisterNamedMob(21225, {
 -- === END: 21225 ===
 
 -- === ENTRY: 21218 ===
--- generated: c72a7b213daa
+-- generated: c8aaf9f2b5cd
 NS.RegisterNamedMob(21218, {
     name = "Vashj'ir Honor Guard",
     subtitle = "Naga · Coilfang tribe",
@@ -2741,7 +2710,6 @@ NS.RegisterNamedMob(21218, {
         { "Status", "Killable" },
     },
     summary = [=[Vashj'ir Honor Guards are naga found in Serpentshrine Cavern in Coilfang Reservoir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38959,
@@ -2796,7 +2764,7 @@ NS.RegisterNamedMob(21218, {
 -- === END: 21218 ===
 
 -- === ENTRY: 21920 ===
--- generated: 00b16bca3847
+-- generated: c88288181feb
 NS.RegisterNamedMob(21920, {
     name = "Tidewalker Lurker",
     subtitle = "murloc · Tidewalker tribe",
@@ -2813,7 +2781,6 @@ NS.RegisterNamedMob(21920, {
     summary = [=[
         Tidewalker Lurkers are murlocs found in Serpentshrine Cavern. They are summoned adds and part of the Morogrim Tidewalker encounter, and not encountered elsewhere.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41932,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 199659 ===
--- generated: 9d2bb432ac69
+-- generated: cdc3fb8922e0
 NS.RegisterNamedMob(199659, {
     name = "Assault of the Zaqali",
     subtitle = "Djaradin · Zaqali tribe",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(199659, {
         { "Status", "Killable" },
     },
     summary = [=[Assault of the Zaqali is a boss in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404687,
@@ -139,7 +138,7 @@ NS.RegisterNamedMob(199659, {
 -- === END: 199659 ===
 
 -- === ENTRY: 203831 ===
--- generated: 9d0e43f99375
+-- generated: 4b78cd5151c7
 NS.RegisterNamedMob(203831, {
     name = "Crystalline Guardian (Aberrus, the Shadowed Crucible)",
     subtitle = "Crystal elemental",
@@ -153,7 +152,6 @@ NS.RegisterNamedMob(203831, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Guardians are crystal elementals located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409398,
@@ -167,7 +165,7 @@ NS.RegisterNamedMob(203831, {
 -- === END: 203831 ===
 
 -- === ENTRY: 202108 ===
--- generated: de64df7cf65e
+-- generated: addf81d7df12
 NS.RegisterNamedMob(202108, {
     name = "Djaradin Dragonhunter",
     subtitle = "Djaradin · Zaqali",
@@ -182,7 +180,6 @@ NS.RegisterNamedMob(202108, {
         { "Status", "Killable" },
     },
     summary = [=[Djaradin Dragonhunters are djaradin located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 410978,
@@ -205,7 +202,7 @@ NS.RegisterNamedMob(202108, {
 -- === END: 202108 ===
 
 -- === ENTRY: 202258 ===
--- generated: 1b5d3250a4df
+-- generated: e75678144ee2
 NS.RegisterNamedMob(202258, {
     name = "Djaradin Skullcrusher",
     subtitle = "Djaradin · Zaqali tribe",
@@ -220,7 +217,6 @@ NS.RegisterNamedMob(202258, {
         { "Status", "Killable" },
     },
     summary = [=[Djaradin Skullcrushers are djaradin located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407285,
@@ -261,7 +257,7 @@ NS.RegisterNamedMob("djaradin_wallclimber", {
 -- === END: djaradin_wallclimber ===
 
 -- === ENTRY: 202257 ===
--- generated: 9c42821f4151
+-- generated: 254b24d17443
 NS.RegisterNamedMob(202257, {
     name = "Djaradin Magmashaper",
     subtitle = "Djaradin · Zaqali tribe",
@@ -276,7 +272,6 @@ NS.RegisterNamedMob(202257, {
         { "Status", "Killable" },
     },
     summary = [=[Djaradin Magmashaper are djaradin located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406686,
@@ -295,7 +290,7 @@ NS.RegisterNamedMob(202257, {
 -- === END: 202257 ===
 
 -- === ENTRY: 202262 ===
--- generated: 3aba362b034c
+-- generated: 83d2bb38f433
 NS.RegisterNamedMob(202262, {
     name = "Blazing Dreadsquall (Aberrus)",
     subtitle = "Dread raven",
@@ -309,7 +304,6 @@ NS.RegisterNamedMob(202262, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Dreadsqualls are dread ravens located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409307,
@@ -330,7 +324,7 @@ NS.RegisterNamedMob(202262, {
 -- === END: 202262 ===
 
 -- === ENTRY: 202256 ===
--- generated: 3a1c7cba4ff9
+-- generated: 90248887da76
 NS.RegisterNamedMob(202256, {
     name = "Djaradin Lavamancer",
     subtitle = "Djaradin · Zaqali tribe",
@@ -346,7 +340,6 @@ NS.RegisterNamedMob(202256, {
         { "Status", "Killable" },
     },
     summary = [=[Djaradin Lavamancer are djaradin located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406934,
@@ -367,7 +360,7 @@ NS.RegisterNamedMob(202256, {
 -- === END: 202256 ===
 
 -- === ENTRY: 202109 ===
--- generated: fefde2f6eaf2
+-- generated: cbf1cb78c2e1
 NS.RegisterNamedMob(202109, {
     name = "Djaradin Commander",
     subtitle = "Djaradin · Zaqali tribe",
@@ -382,7 +375,6 @@ NS.RegisterNamedMob(202109, {
         { "Status", "Killable" },
     },
     summary = [=[Djaradin Commander is a djaradin located on the Defiant Ramparts in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409931,
@@ -416,7 +408,7 @@ NS.RegisterNamedMob(202109, {
 -- === END: 202109 ===
 
 -- === ENTRY: 205478 ===
--- generated: f3cddcd52478
+-- generated: 4c3db7d2c7a5
 NS.RegisterNamedMob(205478, {
     name = "Conduit Guardian",
     subtitle = "Golem",
@@ -432,7 +424,6 @@ NS.RegisterNamedMob(205478, {
     summary = [=[
         Conduit Guardians are golems slocated in Elder's Conduit in Aberrus, the Shadowed Crucible. They are keeping Rashok, the Elder captive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411520,
@@ -458,7 +449,7 @@ NS.RegisterNamedMob(205478, {
 -- === END: 205478 ===
 
 -- === ENTRY: 203939 ===
--- generated: 5823143b8a26
+-- generated: 0168dc560691
 NS.RegisterNamedMob(203939, {
     name = "Animation Fluid",
     subtitle = "Ooze",
@@ -472,7 +463,6 @@ NS.RegisterNamedMob(203939, {
         { "Status", "Killable" },
     },
     summary = [=[Animation Fluids are oozes located in the Onyx Laboratory in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411862,
@@ -488,7 +478,7 @@ NS.RegisterNamedMob(203939, {
 -- === END: 203939 ===
 
 -- === ENTRY: 205820 ===
--- generated: b665e5655a68
+-- generated: b4985a55d5fd
 NS.RegisterNamedMob(205820, {
     name = "Crawling Goo",
     subtitle = "Ooze",
@@ -502,7 +492,6 @@ NS.RegisterNamedMob(205820, {
         { "Status", "Killable" },
     },
     summary = [=[Crawling Goos are oozes located in the Onyx Laboratory in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412488,
@@ -518,7 +507,7 @@ NS.RegisterNamedMob(205820, {
 -- === END: 205820 ===
 
 -- === ENTRY: 205651 ===
--- generated: a994c1114a96
+-- generated: 01d72018f380
 NS.RegisterNamedMob(205651, {
     name = "Bubbling Slime",
     subtitle = "Ooze",
@@ -532,7 +521,6 @@ NS.RegisterNamedMob(205651, {
         { "Status", "Killable" },
     },
     summary = [=[Bubbling Slime is an ooze located in the Onyx Laboratory in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411808,
@@ -548,7 +536,7 @@ NS.RegisterNamedMob(205651, {
 -- === END: 205651 ===
 
 -- === ENTRY: 203826 ===
--- generated: 129b70e17b72
+-- generated: 089d51c620e3
 NS.RegisterNamedMob(203826, {
     name = "Colossal Draconic Golem",
     subtitle = "Golem",
@@ -564,7 +552,6 @@ NS.RegisterNamedMob(203826, {
     summary = [=[
         Colossal Draconic Golem is a golem located in the Onyx Laboratory in Aberrus, the Shadowed Crucible. It guards the way to Zskarn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412081,
@@ -592,7 +579,7 @@ NS.RegisterNamedMob(203826, {
 -- === END: 203826 ===
 
 -- === ENTRY: 205619 ===
--- generated: 430412eed761
+-- generated: 238a1dcbcebe
 NS.RegisterNamedMob(205619, {
     name = "Sarek Cinderbreath",
     subtitle = "Red drakonid · Sundered Flame",
@@ -609,7 +596,6 @@ NS.RegisterNamedMob(205619, {
     summary = [=[
         Sarek Cinderbreath is a red drakonid located in the Neltharion's Sanctum in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406911,
@@ -634,7 +620,7 @@ NS.RegisterNamedMob(205619, {
 -- === END: 205619 ===
 
 -- === ENTRY: 205623 ===
--- generated: ea42c0f9bc30
+-- generated: 93c3813c1761
 NS.RegisterNamedMob(205623, {
     name = "Drazos Blackwing",
     subtitle = "Black drakonid · Sundered Flame",
@@ -651,7 +637,6 @@ NS.RegisterNamedMob(205623, {
     summary = [=[
         Drazos Blackwing is a black drakonid located in the Neltharion's Sanctum in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405668,
@@ -678,7 +663,7 @@ NS.RegisterNamedMob(205623, {
 -- === END: 205623 ===
 
 -- === ENTRY: 201261 ===
--- generated: 79db2e964280
+-- generated: 0f77ef89ba2f
 NS.RegisterNamedMob(201261, {
     name = "Kazzara, the Hellforged",
     subtitle = "Black dragonflight",
@@ -691,7 +676,6 @@ NS.RegisterNamedMob(201261, {
         { "Status", "Killable" },
     },
     summary = [=[Kazzara, the Hellforged is a boss in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401319,
@@ -880,7 +864,7 @@ NS.RegisterNamedMob(201261, {
 -- === END: 201261 ===
 
 -- === ENTRY: 201579 ===
--- generated: 5b1a003489ce
+-- generated: ebb41851dafa
 NS.RegisterNamedMob(201579, {
     name = "Magmorax",
     subtitle = "Hydra",
@@ -894,7 +878,6 @@ NS.RegisterNamedMob(201579, {
         { "Status", "Killable" },
     },
     summary = [=[Magmorax is a boss in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 408358,
@@ -1216,7 +1199,7 @@ NS.RegisterNamedMob(201668, {
 -- === END: 201668 ===
 
 -- === ENTRY: 203811 ===
--- generated: 0875d7b7a77b
+-- generated: 9b536def64fb
 NS.RegisterNamedMob(203811, {
     name = "Incarnation of Entropy",
     subtitle = "Voidwraith",
@@ -1232,7 +1215,6 @@ NS.RegisterNamedMob(203811, {
     summary = [=[
         Incarnation of Entropy are voidwraiths located in the Edge of Oblivion in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409174,
@@ -1246,7 +1228,7 @@ NS.RegisterNamedMob(203811, {
 -- === END: 203811 ===
 
 -- === ENTRY: 205968 ===
--- generated: c693b6bb323b
+-- generated: 8df863e582ce
 NS.RegisterNamedMob(205968, {
     name = "Fragment of Shadow",
     subtitle = "Voidwalker",
@@ -1260,7 +1242,6 @@ NS.RegisterNamedMob(205968, {
         { "Status", "Killable" },
     },
     summary = [=[Fragments of Shadow are voidwalkers located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412914,
@@ -1274,7 +1255,7 @@ NS.RegisterNamedMob(205968, {
 -- === END: 205968 ===
 
 -- === ENTRY: 203809 ===
--- generated: c4603e8e65f8
+-- generated: b14d62ecd12c
 NS.RegisterNamedMob(203809, {
     name = "Entropic Hatred",
     subtitle = "Voidwalker",
@@ -1288,7 +1269,6 @@ NS.RegisterNamedMob(203809, {
         { "Status", "Killable" },
     },
     summary = [=[Entropic Hatred are voidwalkers located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409177,
@@ -1309,7 +1289,7 @@ NS.RegisterNamedMob(203809, {
 -- === END: 203809 ===
 
 -- === ENTRY: 201742 ===
--- generated: 5e7053799e07
+-- generated: 107b88d36de3
 NS.RegisterNamedMob(201742, {
     name = "Obsidian Magus",
     subtitle = "Dracthyr",
@@ -1323,7 +1303,6 @@ NS.RegisterNamedMob(201742, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Magi are dracthyr located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387388,
@@ -1341,7 +1320,7 @@ NS.RegisterNamedMob(201742, {
 -- === END: 201742 ===
 
 -- === ENTRY: 205611 ===
--- generated: e79c84bd797d
+-- generated: 0aca1a21fe1b
 NS.RegisterNamedMob(205611, {
     name = "Molten Hound (Aberrus)",
     subtitle = "Core hound",
@@ -1355,7 +1334,6 @@ NS.RegisterNamedMob(205611, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Hounds are core hounds located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411730,
@@ -1371,7 +1349,7 @@ NS.RegisterNamedMob(205611, {
 -- === END: 205611 ===
 
 -- === ENTRY: 205971 ===
--- generated: 3d2b7b9722c0
+-- generated: 0d1c850a4a57
 NS.RegisterNamedMob(205971, {
     name = "Fragment of Fire",
     subtitle = "Fire elemental",
@@ -1387,7 +1365,6 @@ NS.RegisterNamedMob(205971, {
     summary = [=[
         Fragments of Fire are fire elementals located in the Onyx Laboratory in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411837,
@@ -1403,7 +1380,7 @@ NS.RegisterNamedMob(205971, {
 -- === END: 205971 ===
 
 -- === ENTRY: 203927 ===
--- generated: 849aef4d94b5
+-- generated: c11f707f9fd3
 NS.RegisterNamedMob(203927, {
     name = "Failed Prototype",
     subtitle = "Slime giant",
@@ -1419,7 +1396,6 @@ NS.RegisterNamedMob(203927, {
     summary = [=[
         Failed Prototypes are slime giants located in the Onyx Laboratory in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409041,
@@ -1442,7 +1418,7 @@ NS.RegisterNamedMob(203927, {
 -- === END: 203927 ===
 
 -- === ENTRY: 200912 ===
--- generated: 153c15971b48
+-- generated: 59c42f599f5e
 NS.RegisterNamedMob(200912, {
     name = "Neldris",
     subtitle = "Black drakonid",
@@ -1458,7 +1434,6 @@ NS.RegisterNamedMob(200912, {
     summary = [=[
         Neldris is a black drakonid located in the Onyx Laboratory in Aberrus, the Shadowed Crucible. She is one of The Forgotten Experiments, created by Neltharion 20,000 years ago in his attempts to create ideal soldiers for the War of the Scaleborn. Neldris closely resembles an ordinary drakonid aside from some exposed flesh and an arcane glow, and primarily fights with physical attacks. Still, she was deemed unsatisfactory for lacking the "desired strength". However, she was also deemed too dangerous to destroy, and was sealed in stasis until being released by the Echo of Neltharion to test several intruders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406358,
@@ -1523,7 +1498,7 @@ NS.RegisterNamedMob(200912, {
 -- === END: 200912 ===
 
 -- === ENTRY: 205618 ===
--- generated: ff4f7398d865
+-- generated: 0beb543380cd
 NS.RegisterNamedMob(205618, {
     name = "Thorak Greenscale",
     subtitle = "Green drakonid · Sundered Flame",
@@ -1540,7 +1515,6 @@ NS.RegisterNamedMob(205618, {
     summary = [=[
         Thorak Greenscale is a green drakonid located in the Neltharion's Sanctum in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406282,
@@ -1567,7 +1541,7 @@ NS.RegisterNamedMob(205618, {
 -- === END: 205618 ===
 
 -- === ENTRY: 200840 ===
--- generated: 1dd1ae89fbbf
+-- generated: 68d016ee36c7
 NS.RegisterNamedMob(200840, {
     name = "Flamebound Huntsman",
     subtitle = "Djaradin · Zaqali tribe",
@@ -1582,7 +1556,6 @@ NS.RegisterNamedMob(200840, {
         { "Status", "Killable" },
     },
     summary = [=[Flamebound Huntsman are djaradin located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401401,
@@ -1602,7 +1575,7 @@ NS.RegisterNamedMob(200840, {
 -- === END: 200840 ===
 
 -- === ENTRY: 199703 ===
--- generated: 831debacdf62
+-- generated: 08fe935a2ef7
 NS.RegisterNamedMob(199703, {
     name = "Magma Mystic",
     subtitle = "Djaradin · Zaqali tribe",
@@ -1617,7 +1590,6 @@ NS.RegisterNamedMob(199703, {
         { "Status", "Killable" },
     },
     summary = [=[Magma Mystics are djaradin located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397386,
@@ -1657,7 +1629,7 @@ NS.RegisterNamedMob(199703, {
 -- === END: 199703 ===
 
 -- === ENTRY: 200836 ===
--- generated: d656e4f70fd2
+-- generated: d43cfbf22855
 NS.RegisterNamedMob(200836, {
     name = "Obsidian Guard",
     subtitle = "Djaradin · Zaqali tribe",
@@ -1672,7 +1644,6 @@ NS.RegisterNamedMob(200836, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Guards are djaradin located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 408620,
@@ -1699,7 +1670,7 @@ NS.RegisterNamedMob(200836, {
 -- === END: 200836 ===
 
 -- === ENTRY: 203230 ===
--- generated: d48b514a3e44
+-- generated: 4ba03423635d
 NS.RegisterNamedMob(203230, {
     name = "Dragonfire Golem",
     subtitle = "Golem",
@@ -1713,7 +1684,6 @@ NS.RegisterNamedMob(203230, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonfire Golems are golems summoned by Zskarn in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405886,
@@ -1736,7 +1706,7 @@ NS.RegisterNamedMob(203230, {
 -- === END: 203230 ===
 
 -- === ENTRY: 202969 ===
--- generated: f33a0de73d98
+-- generated: 90012e2e46a9
 NS.RegisterNamedMob(202969, {
     name = "Empty Recollection",
     subtitle = "Dracthyr",
@@ -1752,7 +1722,6 @@ NS.RegisterNamedMob(202969, {
     summary = [=[
         Empty Recollections are dracthyr projections summoned by the Scalecommander Sarkareth in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411302,
@@ -1778,7 +1747,7 @@ NS.RegisterNamedMob(202969, {
 -- === END: 202969 ===
 
 -- === ENTRY: 202971 ===
--- generated: b91408fc404c
+-- generated: 17e07d662ee8
 NS.RegisterNamedMob(202971, {
     name = "Null Glimmer",
     subtitle = "Dracthyr",
@@ -1794,7 +1763,6 @@ NS.RegisterNamedMob(202971, {
     summary = [=[
         Null Glimmers are dracthyr projections summoned by the Scalecommander Sarkareth in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404754,
@@ -1815,7 +1783,7 @@ NS.RegisterNamedMob(202971, {
 -- === END: 202971 ===
 
 -- === ENTRY: 205656 ===
--- generated: bbd858342cf2
+-- generated: 145a8bd4e4b5
 NS.RegisterNamedMob(205656, {
     name = "Sundered Chemist",
     subtitle = "Black dragonspawn · Sundered Flame",
@@ -1830,7 +1798,6 @@ NS.RegisterNamedMob(205656, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Chemists are black dragonspawn located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411909,
@@ -1853,7 +1820,7 @@ NS.RegisterNamedMob(205656, {
 -- === END: 205656 ===
 
 -- === ENTRY: 201736 ===
--- generated: 4e28cf2ecdee
+-- generated: ff27d5fff3a2
 NS.RegisterNamedMob(201736, {
     name = "Sundered Arcanist",
     subtitle = "Blue drakonid · Sundered Flame",
@@ -1870,7 +1837,6 @@ NS.RegisterNamedMob(201736, {
     summary = [=[
         Sundered Arcanist is a blue drakonid located at the Blazing Bulwark in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406854,
@@ -1893,7 +1859,7 @@ NS.RegisterNamedMob(201736, {
 -- === END: 201736 ===
 
 -- === ENTRY: 205735 ===
--- generated: 2d659cfd163a
+-- generated: a4df10f0f299
 NS.RegisterNamedMob(205735, {
     name = "Sundered Preserver",
     subtitle = "Dracthyr · Sundered Flame",
@@ -1909,7 +1875,6 @@ NS.RegisterNamedMob(205735, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Preservers are dracthyr located at the Blazing Bulwark in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 408946,
@@ -1935,7 +1900,7 @@ NS.RegisterNamedMob(205735, {
 -- === END: 205735 ===
 
 -- === ENTRY: 205736 ===
--- generated: 86dd859cc3b1
+-- generated: 8eb78fda58ea
 NS.RegisterNamedMob(205736, {
     name = "Sundered Siegemaster",
     subtitle = "Black drakonid · Sundered Flame",
@@ -1953,7 +1918,6 @@ NS.RegisterNamedMob(205736, {
     summary = [=[
         Sundered Siegemasters are black drakonid located at the Blazing Bulwark in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411437,
@@ -1993,7 +1957,7 @@ NS.RegisterNamedMob(205736, {
 -- === END: 205736 ===
 
 -- === ENTRY: 198871 ===
--- generated: 3d1acab2d292
+-- generated: be4e0ba1b428
 NS.RegisterNamedMob(198871, {
     name = "Sundered Scaleguard",
     subtitle = "Green dragonspawn · Sundered Flame",
@@ -2010,7 +1974,6 @@ NS.RegisterNamedMob(198871, {
     summary = [=[
         Sundered Scaleguards are green dragonspawn located at the Blazing Bulwark in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 408677,
@@ -2026,7 +1989,7 @@ NS.RegisterNamedMob(198871, {
 -- === END: 198871 ===
 
 -- === ENTRY: 205737 ===
--- generated: 143caa4c1c2b
+-- generated: c779a97056af
 NS.RegisterNamedMob(205737, {
     name = "Sundered Manaweaver",
     subtitle = "Blue dragonspawn · Sundered Flame",
@@ -2044,7 +2007,6 @@ NS.RegisterNamedMob(205737, {
     summary = [=[
         Sundered Manaweavers are blue dragonspawn located at the Blazing Bulwark in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409216,
@@ -2068,7 +2030,7 @@ NS.RegisterNamedMob(205737, {
 -- === END: 205737 ===
 
 -- === ENTRY: 205734 ===
--- generated: fce1efc74712
+-- generated: ca61f56399bc
 NS.RegisterNamedMob(205734, {
     name = "Sundered Edgelord",
     subtitle = "Red drakonid · Sundered Flame",
@@ -2086,7 +2048,6 @@ NS.RegisterNamedMob(205734, {
     summary = [=[
         Sundered Edgelords are red drakonid located at the Blazing Bulwark in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 408975,
@@ -2107,7 +2068,7 @@ NS.RegisterNamedMob(205734, {
 -- === END: 205734 ===
 
 -- === ENTRY: 205620 ===
--- generated: d32601bc4139
+-- generated: 13405a597212
 NS.RegisterNamedMob(205620, {
     name = "Malgosa Spellbinder",
     subtitle = "Blue drakonid · Sundered Flame",
@@ -2124,7 +2085,6 @@ NS.RegisterNamedMob(205620, {
     summary = [=[
         Malgosa Spellbinder is a blue drakonid located in Neltharion's Sanctum in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406854,
@@ -2154,7 +2114,7 @@ NS.RegisterNamedMob(205620, {
 -- === END: 205620 ===
 
 -- === ENTRY: 205622 ===
--- generated: 606977c868b3
+-- generated: d544ee4f85c8
 NS.RegisterNamedMob(205622, {
     name = "Krono Sandtongue",
     subtitle = "Bronze drakonid · Sundered Flame",
@@ -2171,7 +2131,6 @@ NS.RegisterNamedMob(205622, {
     summary = [=[
         Krono Sandtongue is a bronze drakonid located in Neltharion's Sanctum in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405924,
@@ -2201,7 +2160,7 @@ NS.RegisterNamedMob(205622, {
 -- === END: 205622 ===
 
 -- === ENTRY: 198869 ===
--- generated: 3961b778f4fe
+-- generated: 09f9b8712502
 NS.RegisterNamedMob(198869, {
     name = "Sundered Devastator",
     subtitle = "Dracthyr · Sundered Flame",
@@ -2216,7 +2175,6 @@ NS.RegisterNamedMob(198869, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Devastators are dracthyr located at the Blazing Bulwark in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 408614,
@@ -2237,7 +2195,7 @@ NS.RegisterNamedMob(198869, {
 -- === END: 198869 ===
 
 -- === ENTRY: 201320 ===
--- generated: 74ad5101b0c8
+-- generated: 8294ce458f8e
 NS.RegisterNamedMob(201320, {
     name = "Rashok, the Elder",
     subtitle = "Djaradin · Zaqali tribe",
@@ -2254,7 +2212,6 @@ NS.RegisterNamedMob(201320, {
     summary = [=[
         Rashok, the Elder is a boss in Aberrus, the Shadowed Crucible. He is one of the four Zaqali djaradin elders, who traveled deep into the earth and emerged with mastery over fire. Using their power, they slew countless dragons before being stopped by the "honorless guile and trickery" of Neltharion and forced to retreat underground. During the build-up to the War of the Scaleborn, Neltharion would find and capture Rashok, initially to remove him as a threat, but then as a source of living flame to fuel the crucible. For 20,000 years, Rashok would be drained of flame, until his fellow djaradin launched an assault on Aberrus to free him. The attack was routed by adventurers, who killed Rashok soon after.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405316,
@@ -2477,7 +2434,7 @@ NS.RegisterNamedMob(201320, {
 -- === END: 201320 ===
 
 -- === ENTRY: 201754 ===
--- generated: d84df2f5ac4f
+-- generated: 65c1589c02be
 NS.RegisterNamedMob(201754, {
     name = "Scalecommander Sarkareth (tactics)",
     subtitle = "Dracthyr · Sundered Flame",
@@ -2493,7 +2450,6 @@ NS.RegisterNamedMob(201754, {
         { "Status", "Killable" },
     },
     summary = [=[Scalecommander Sarkareth is a boss in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401951,
@@ -2711,7 +2667,7 @@ NS.RegisterNamedMob(201754, {
 -- === END: 201754 ===
 
 -- === ENTRY: 201288 ===
--- generated: 8ee1bc6bf2cd
+-- generated: 1c50787112bc
 NS.RegisterNamedMob(201288, {
     name = "Sundered Champion",
     subtitle = "Red drakonid · Sundered Flame",
@@ -2726,7 +2682,6 @@ NS.RegisterNamedMob(201288, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Champions are red drakonid located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406911,
@@ -2747,7 +2702,7 @@ NS.RegisterNamedMob(201288, {
 -- === END: 201288 ===
 
 -- === ENTRY: 201753 ===
--- generated: a86f3c0f6a57
+-- generated: a2e49d43f8e3
 NS.RegisterNamedMob(201753, {
     name = "Sundered Destroyer",
     subtitle = "Black drakonid · Sundered Flame",
@@ -2762,7 +2717,6 @@ NS.RegisterNamedMob(201753, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Destroyers are black drakonid located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405668,
@@ -2785,7 +2739,7 @@ NS.RegisterNamedMob(201753, {
 -- === END: 201753 ===
 
 -- === ENTRY: 202264 ===
--- generated: 35abe0c0dee4
+-- generated: aed522967b0a
 NS.RegisterNamedMob(202264, {
     name = "Primal Lava Elemental (Aberrus)",
     subtitle = "Lava elemental",
@@ -2799,7 +2753,6 @@ NS.RegisterNamedMob(202264, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Lava Elementals are lava elementals located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406566,
@@ -2818,7 +2771,7 @@ NS.RegisterNamedMob(202264, {
 -- === END: 202264 ===
 
 -- === ENTRY: 201746 ===
--- generated: 8fe8f5878452
+-- generated: 91507ec6e1c4
 NS.RegisterNamedMob(201746, {
     name = "Sundered Naturalist",
     subtitle = "Green drakonid · Sundered Flame",
@@ -2833,7 +2786,6 @@ NS.RegisterNamedMob(201746, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Naturalists are green drakonid located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406282,
@@ -2856,7 +2808,7 @@ NS.RegisterNamedMob(201746, {
 -- === END: 201746 ===
 
 -- === ENTRY: 205673 ===
--- generated: e8a86ed73441
+-- generated: 2413b73b9c69
 NS.RegisterNamedMob(205673, {
     name = "Sundered Devourer",
     subtitle = "Black drakonid · Sundered Flame",
@@ -2873,7 +2825,6 @@ NS.RegisterNamedMob(205673, {
     summary = [=[
         Sundered Devourers are black drakonid located in the Onyx Laboratory in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411912,
@@ -2896,7 +2847,7 @@ NS.RegisterNamedMob(205673, {
 -- === END: 205673 ===
 
 -- === ENTRY: 205644 ===
--- generated: ea9b44921598
+-- generated: 79f68767a440
 NS.RegisterNamedMob(205644, {
     name = "Oozing Sludge",
     subtitle = "Ooze",
@@ -2910,7 +2861,6 @@ NS.RegisterNamedMob(205644, {
         { "Status", "Killable" },
     },
     summary = [=[Oozing Sludge is an ooze located in the Onyx Laboratory in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411798,
@@ -2926,7 +2876,7 @@ NS.RegisterNamedMob(205644, {
 -- === END: 205644 ===
 
 -- === ENTRY: 200918 ===
--- generated: 3440f23381b7
+-- generated: e126097a946f
 NS.RegisterNamedMob(200918, {
     name = "Rionthus",
     subtitle = "Dracthyr",
@@ -2942,7 +2892,6 @@ NS.RegisterNamedMob(200918, {
     summary = [=[
         Rionthus is a dracthyr located in the Onyx Laboratory in Aberrus, the Shadowed Crucible. He is one of The Forgotten Experiments, created by Neltharion 20,000 years ago in his attempts to create ideal soldiers for the War of the Scaleborn. He was the 328th prototype created and was the result of a refined arcane infusion process. He appears as a dracthyr with visible patches of arcane energy, and despite considering himself a perfect creation, was declared unsatisfactory. But he was also deemed too dangerous to destroy, and was sealed in stasis until being released by the Echo of Neltharion to test several intruders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406227,
@@ -3014,7 +2963,7 @@ NS.RegisterNamedMob(200918, {
 -- === END: 200918 ===
 
 -- === ENTRY: 202637 ===
--- generated: 32d96d762665
+-- generated: 9ae1da5817a3
 NS.RegisterNamedMob(202637, {
     name = "Zskarn",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -3032,7 +2981,6 @@ NS.RegisterNamedMob(202637, {
     summary = [=[
         Zskarn is a boss in Aberrus, the Shadowed Crucible. He managed Neltharion's experiments for over 20,000 years and was responsible for testing and evaluating the newly created dracthyr. He also assisted Neltharion in the creation of Kazzara, the Hellforged, as well as numerous other experiments. When the Sundered Flame claimed Aberrus, he allied himself with them against the black dragonflight and their allies. He was slain by their forces soon after.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405462,
@@ -3370,7 +3318,7 @@ NS.RegisterNamedMob(201774, {
 -- === END: 201774 ===
 
 -- === ENTRY: 203806 ===
--- generated: 83f058fb5a6c
+-- generated: 690ca80a46ee
 NS.RegisterNamedMob(203806, {
     name = "Whisper in the Dark",
     subtitle = "Void revenant · Demon",
@@ -3385,7 +3333,6 @@ NS.RegisterNamedMob(203806, {
         { "Status", "Killable" },
     },
     summary = [=[Whispers in the Dark are void revenants located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409576,
@@ -3460,7 +3407,7 @@ NS.RegisterNamedMob(199812, {
 -- === END: 199812 ===
 
 -- === ENTRY: 205628 ===
--- generated: 21a590d68d43
+-- generated: 66bcad328caa
 NS.RegisterNamedMob(205628, {
     name = "Twisted Elementium",
     subtitle = "Bound fire elemental",
@@ -3474,7 +3421,6 @@ NS.RegisterNamedMob(205628, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Elementiums are bound fire elementals located in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411747,
@@ -3490,7 +3436,7 @@ NS.RegisterNamedMob(205628, {
 -- === END: 205628 ===
 
 -- === ENTRY: 200913 ===
--- generated: b8d0406676b1
+-- generated: e3f2b5eda5d3
 NS.RegisterNamedMob(200913, {
     name = "Thadrion",
     subtitle = "Black drakonid",
@@ -3506,7 +3452,6 @@ NS.RegisterNamedMob(200913, {
     summary = [=[
         Thadrion is a black drakonid located in the Onyx Laboratory in Aberrus, the Shadowed Crucible. He is one of The Forgotten Experiments, created by Neltharion 20,000 years ago in his attempts to create ideal soldiers for the War of the Scaleborn. He was the 147th prototype created and was imbued with excess arcane power that earlier attempts lacked. However, this led to unstable arcane surges that rendered him "useless". Additionally, he appears highly mutated, with large stretches of exposed flesh and notably erratic behavior. But he was also deemed too dangerous to destroy, and was sealed in stasis until being released by the Echo of Neltharion to test several intruders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405042,
@@ -3578,7 +3523,7 @@ NS.RegisterNamedMob(200913, {
 -- === END: 200913 ===
 
 -- === ENTRY: 203825 ===
--- generated: 406ca67537c5
+-- generated: 613813900334
 NS.RegisterNamedMob(203825, {
     name = "Voracious Magma Worm",
     subtitle = "Magma serpent",
@@ -3594,7 +3539,6 @@ NS.RegisterNamedMob(203825, {
     summary = [=[
         Voracious Magma Worms are magma serpents located in the Molten Crucible in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409473,
@@ -3620,7 +3564,7 @@ NS.RegisterNamedMob(203825, {
 -- === END: 203825 ===
 
 -- === ENTRY: 203812 ===
--- generated: 159e25e4386e
+-- generated: 002994748303
 NS.RegisterNamedMob(203812, {
     name = "Voice From Beyond",
     subtitle = "N'raqi",
@@ -3634,7 +3578,6 @@ NS.RegisterNamedMob(203812, {
         { "Status", "Killable" },
     },
     summary = [=[Voices From Beyond are n'raqi summoned by the Echo of Neltharion in Aberrus, the Shadowed Crucible.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407039,
@@ -3664,7 +3607,7 @@ NS.RegisterNamedMob(203812, {
 -- === END: 203812 ===
 
 -- === ENTRY: 202814 ===
--- generated: a9fcc20e9932
+-- generated: f9d0fab354a2
 NS.RegisterNamedMob(202814, {
     name = "Twisted Aberration",
     subtitle = "Fleshbeast",
@@ -3680,7 +3623,6 @@ NS.RegisterNamedMob(202814, {
     summary = [=[
         Twisted Aberrations are fleshbeasts summoned by the Echo of Neltharion in Aberrus, the Shadowed Crucible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409876,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 255911 ===
--- generated: b16cda013420
+-- generated: b44707f22060
 NS.RegisterNamedMob(255911, {
     name = "Sawtail Thresher",
     subtitle = "Thresher shark",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(255911, {
         { "Status", "Killable" },
     },
     summary = [=[Sawtail Threshers are thresher sharks found in Razorwind Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -36,7 +35,7 @@ NS.RegisterNamedMob(255911, {
 -- === END: 255911 ===
 
 -- === ENTRY: 255919 ===
--- generated: a6f8b5854e2d
+-- generated: 0d134d55649e
 NS.RegisterNamedMob(255919, {
     name = "Spike Fish",
     subtitle = "Frillfish",
@@ -50,7 +49,6 @@ NS.RegisterNamedMob(255919, {
         { "Status", "Killable" },
     },
     summary = [=[Spike Fish are frillfish found in Razorwind Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385145,
@@ -150,7 +148,7 @@ NS.RegisterNamedMob(234999, {
 -- === END: 234999 ===
 
 -- === ENTRY: 255915 ===
--- generated: c8e3d2f01b72
+-- generated: 90cbc6d8db1a
 NS.RegisterNamedMob(255915, {
     name = "Coastal Eel (Razorwind Shores)",
     subtitle = "Eel",
@@ -164,7 +162,6 @@ NS.RegisterNamedMob(255915, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Eels are eels found in Saltfang Shoals in Razorwind Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385258,

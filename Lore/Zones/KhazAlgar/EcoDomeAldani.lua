@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 234893 ===
--- generated: f21e091a0f21
+-- generated: bfa908078cbd
 NS.RegisterNamedMob(234893, {
     name = "Azhiccar",
     subtitle = "Devourer",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(234893, {
         { "Status", "Killable" },
     },
     summary = [=[Azhiccar is a boss in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1217232,
@@ -130,7 +129,7 @@ NS.RegisterNamedMob(234893, {
 -- === END: 234893 ===
 
 -- === ENTRY: 234933 ===
--- generated: 1a1147db24a6
+-- generated: 833881a27657
 NS.RegisterNamedMob(234933, {
     name = "Taah'bat and A'wazj",
     subtitle = "Wastelanders",
@@ -144,7 +143,6 @@ NS.RegisterNamedMob(234933, {
         { "Status", "Killable" },
     },
     summary = [=[Taah'bat and A'wazj is a council encounter in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1219417,
@@ -285,7 +283,7 @@ NS.RegisterNamedMob(234933, {
 -- === END: 234933 ===
 
 -- === ENTRY: 249507 ===
--- generated: 13335a83aa65
+-- generated: ebbb7a523f38
 NS.RegisterNamedMob(249507, {
     name = "Soul-Scribe (tactics)",
     subtitle = "Ethereal · Wastelanders",
@@ -301,7 +299,6 @@ NS.RegisterNamedMob(249507, {
         { "Status", "Defeatable" },
     },
     summary = [=[Soul-Scribe is a boss in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1224793,
@@ -448,7 +445,7 @@ NS.RegisterNamedMob(249507, {
 -- === END: 249507 ===
 
 -- === ENTRY: 234912 ===
--- generated: 044c3ec86c79
+-- generated: b8c0598270a7
 NS.RegisterNamedMob(234912, {
     name = "Ravaging Scavenger",
     subtitle = "Devourer",
@@ -463,7 +460,6 @@ NS.RegisterNamedMob(234912, {
         { "Status", "Killable" },
     },
     summary = [=[Ravaging Scavengers are devourers located in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221130,
@@ -484,7 +480,7 @@ NS.RegisterNamedMob(234912, {
 -- === END: 234912 ===
 
 -- === ENTRY: 242209 ===
--- generated: 372a70a1f66a
+-- generated: 5d5b0fad0e39
 NS.RegisterNamedMob(242209, {
     name = "Overgorged Mite",
     subtitle = "Devourer",
@@ -498,7 +494,6 @@ NS.RegisterNamedMob(242209, {
         { "Status", "Killable" },
     },
     summary = [=[Overgorged Mites are devourers located in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1229474,
@@ -519,7 +514,7 @@ NS.RegisterNamedMob(242209, {
 -- === END: 242209 ===
 
 -- === ENTRY: 234883 ===
--- generated: c0bd051956c7
+-- generated: 57424455578d
 NS.RegisterNamedMob(234883, {
     name = "Voracious Gorger (Eco-Dome Aldani)",
     subtitle = "Devourer",
@@ -534,7 +529,6 @@ NS.RegisterNamedMob(234883, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Gorgers are devourers located in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221130,
@@ -557,7 +551,7 @@ NS.RegisterNamedMob(234883, {
 -- === END: 234883 ===
 
 -- === ENTRY: 234870 ===
--- generated: 3f886289622d
+-- generated: c32b06e01b11
 NS.RegisterNamedMob(234870, {
     name = "Invading Mite (Eco-Dome Aldani)",
     subtitle = "Devourer",
@@ -572,7 +566,6 @@ NS.RegisterNamedMob(234870, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Mites are devourers located in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1220890,
@@ -586,7 +579,7 @@ NS.RegisterNamedMob(234870, {
 -- === END: 234870 ===
 
 -- === ENTRY: 236995 ===
--- generated: 29a2a789c27d
+-- generated: 14bf17888002
 NS.RegisterNamedMob(236995, {
     name = "Ravenous Destroyer (Eco-Dome Al'dani)",
     subtitle = "Devourer",
@@ -600,7 +593,6 @@ NS.RegisterNamedMob(236995, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Destroyers are devourers located in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221190,
@@ -623,7 +615,7 @@ NS.RegisterNamedMob(236995, {
 -- === END: 236995 ===
 
 -- === ENTRY: 234872 ===
--- generated: 881efc9aafce
+-- generated: e8c892da5cc0
 NS.RegisterNamedMob(234872, {
     name = "Wastelander Phaseblade",
     subtitle = "Ethereal · Wastelanders",
@@ -638,7 +630,6 @@ NS.RegisterNamedMob(234872, {
         { "Status", "Killable" },
     },
     summary = [=[Wastelander Phaseblades are ethereals located in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231608,
@@ -657,7 +648,7 @@ NS.RegisterNamedMob(234872, {
 -- === END: 234872 ===
 
 -- === ENTRY: 234957 ===
--- generated: d262658cb810
+-- generated: 3977f252cf96
 NS.RegisterNamedMob(234957, {
     name = "Wastelander Ritualist",
     subtitle = "Ethereal · Wastelanders",
@@ -672,7 +663,6 @@ NS.RegisterNamedMob(234957, {
         { "Status", "Killable" },
     },
     summary = [=[Wastelander Ritualists are ethereals located in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1222815,
@@ -693,7 +683,7 @@ NS.RegisterNamedMob(234957, {
 -- === END: 234957 ===
 
 -- === ENTRY: 234962 ===
--- generated: 4b7c0db3fd2f
+-- generated: ec47b8b86805
 NS.RegisterNamedMob(234962, {
     name = "Wastelander Farstalker (Eco-Dome Al'dani)",
     subtitle = "Ethereal · Wastelanders",
@@ -708,7 +698,6 @@ NS.RegisterNamedMob(234962, {
         { "Status", "Killable" },
     },
     summary = [=[Wastelander Farstalkers are ethereals located in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1229510,
@@ -731,7 +720,7 @@ NS.RegisterNamedMob(234962, {
 -- === END: 234962 ===
 
 -- === ENTRY: 234960 ===
--- generated: a48f92c68d5c
+-- generated: e6c7a9082ca0
 NS.RegisterNamedMob(234960, {
     name = "Tamed Ruinstalker",
     subtitle = "Warp stalker · Wastelanders",
@@ -746,7 +735,6 @@ NS.RegisterNamedMob(234960, {
         { "Status", "Killable" },
     },
     summary = [=[Tamed Ruinstalkers are warp stalkers located in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1222356,
@@ -760,7 +748,7 @@ NS.RegisterNamedMob(234960, {
 -- === END: 234960 ===
 
 -- === ENTRY: 234955 ===
--- generated: 904a539f9037
+-- generated: 81634e0d657e
 NS.RegisterNamedMob(234955, {
     name = "Wastelander Pactspeaker",
     subtitle = "Ethereal · Wastelanders",
@@ -775,7 +763,6 @@ NS.RegisterNamedMob(234955, {
         { "Status", "Killable" },
     },
     summary = [=[Wastelander Pactspeakers are ethereals located in the Al'dani Sands in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1222815,
@@ -816,7 +803,7 @@ NS.RegisterNamedMob("unbound_ethereal_eco_dome_aldani", {
 -- === END: unbound_ethereal_eco_dome_aldani ===
 
 -- === ENTRY: 234918 ===
--- generated: a47e11b3fbdf
+-- generated: 8c3485b4d30c
 NS.RegisterNamedMob(234918, {
     name = "Wastes Creeper",
     subtitle = "Creeper",
@@ -829,7 +816,6 @@ NS.RegisterNamedMob(234918, {
         { "Status", "Killable" },
     },
     summary = [=[Wastes Creepers are creepers located in the Al'dani Sands in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1223007,
@@ -852,7 +838,7 @@ NS.RegisterNamedMob(234918, {
 -- === END: 234918 ===
 
 -- === ENTRY: 235151 ===
--- generated: b57683a1a03f
+-- generated: 1f97e9a8edc1
 NS.RegisterNamedMob(235151, {
     name = "K'aresh Elemental",
     subtitle = "K'aresh elemental",
@@ -866,7 +852,6 @@ NS.RegisterNamedMob(235151, {
         { "Status", "Killable" },
     },
     summary = [=[K'aresh Elementals are sand elementals located in the Al'dani Sands in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1223000,
@@ -880,7 +865,7 @@ NS.RegisterNamedMob(235151, {
 -- === END: 235151 ===
 
 -- === ENTRY: 242631 ===
--- generated: 0529d7c7a1ab
+-- generated: f4b38bfdfb07
 NS.RegisterNamedMob(242631, {
     name = "Overcharged Sentinel",
     subtitle = "K'areshi automaton",
@@ -894,7 +879,6 @@ NS.RegisterNamedMob(242631, {
         { "Status", "Killable" },
     },
     summary = [=[Overcharged Sentinels are K'areshi automatons located in Eco-Dome Al'dani.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1222202,

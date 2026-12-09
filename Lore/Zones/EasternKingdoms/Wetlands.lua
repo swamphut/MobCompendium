@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 41426 ===
--- generated: d1340668a685
+-- generated: b5a3ef50568a
 NS.RegisterNamedMob(41426, {
     name = "Bluegill Oracle",
     subtitle = "Murloc · Bluegill tribe",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(41426, {
         { "Status", "Killable" },
     },
     summary = [=[Bluegill Oracles are murlocs located in Bluegill Marsh in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6274,
@@ -55,7 +54,7 @@ NS.RegisterNamedMob(41426, {
 -- === END: 41426 ===
 
 -- === ENTRY: 41394 ===
--- generated: 658c3d0f6b55
+-- generated: 820a0f7e6f38
 NS.RegisterNamedMob(41394, {
     name = "Dark Iron Holdout",
     subtitle = "Dark Iron dwarf",
@@ -69,7 +68,6 @@ NS.RegisterNamedMob(41394, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Holdouts are Dark Iron dwarves located southeast of Slabchisel's Survey in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12169,
@@ -88,7 +86,7 @@ NS.RegisterNamedMob(41394, {
 -- === END: 41394 ===
 
 -- === ENTRY: 41409 ===
--- generated: b4db70a2ae89
+-- generated: 84af82befce3
 NS.RegisterNamedMob(41409, {
     name = "Dark Iron Trapper",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -105,7 +103,6 @@ NS.RegisterNamedMob(41409, {
     summary = [=[
         Dark Iron Trappers are Dark Iron dwarven hunters located in central Wetlands. They are fighting Mosshide Gnolls and Mosshide Mystics.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79721,
@@ -142,7 +139,7 @@ NS.RegisterNamedMob(41409, {
 -- === END: 41409 ===
 
 -- === ENTRY: 41427 ===
--- generated: d7ce05939271
+-- generated: 87c51d170821
 NS.RegisterNamedMob(41427, {
     name = "Cursed Marine",
     subtitle = "Human",
@@ -156,7 +153,6 @@ NS.RegisterNamedMob(41427, {
         { "Location", "Lost Fleet, Wetlands" },
     },
     summary = [=[Cursed Marines can be found in the wreckage of the Lost Fleet in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10651,
@@ -191,7 +187,7 @@ NS.RegisterNamedMob(41427, {
 -- === END: 41427 ===
 
 -- === ENTRY: 41272 ===
--- generated: 67beb8912166
+-- generated: 8fbd1283002e
 NS.RegisterNamedMob(41272, {
     name = "Dark Iron Smouldermage",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -208,7 +204,6 @@ NS.RegisterNamedMob(41272, {
     summary = [=[
         Dark Iron Smouldermagi are Dark Iron dwarves who have taken over Menethil Harbor's keep in the Wetlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -234,7 +229,7 @@ NS.RegisterNamedMob(41272, {
 -- === END: 41272 ===
 
 -- === ENTRY: 41428 ===
--- generated: ccdb9a185f86
+-- generated: 6b4d43466819
 NS.RegisterNamedMob(41428, {
     name = "Cursed Sailor",
     subtitle = "Ghost",
@@ -249,7 +244,6 @@ NS.RegisterNamedMob(41428, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Sailors can be found in the wreckage of the Lost Fleet in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10653,
@@ -275,7 +269,7 @@ NS.RegisterNamedMob(41428, {
 -- === END: 41428 ===
 
 -- === ENTRY: gorfax_angerfang ===
--- generated: dc74c51bc9ff
+-- generated: 32d9bb562ddd
 NS.RegisterNamedMob("gorfax_angerfang", {
     name = "Gorfax Angerfang",
     subtitle = "Orc · Dragonmaw clan, Angerfang, Orgrimmar",
@@ -294,7 +288,6 @@ NS.RegisterNamedMob("gorfax_angerfang", {
 
         He later took control of the clan after the death of Warlord Zaela, as he represented the Dragonmaw at the prestige ceremony in the Undercity. This is later repeated at the Kosh'harg festival, where he was definitively stated as the clan's chieftain. Unlike those that came before him, he seeks to bring the Dragonmaw back to an honorable future; rather than one laiden with subjugation and slavery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83639,
@@ -352,7 +345,7 @@ NS.RegisterNamedMob("gorfax_angerfang", {
 -- === END: gorfax_angerfang ===
 
 -- === ENTRY: 42111 ===
--- generated: 1ef4ffcdba56
+-- generated: e01a3be95019
 NS.RegisterNamedMob(42111, {
     name = "Bluegill Forager",
     subtitle = "Murloc · Bluegill tribe",
@@ -368,7 +361,6 @@ NS.RegisterNamedMob(42111, {
         { "Status", "Killable" },
     },
     summary = [=[Bluegill Foragers are murlocs located in Bluegill Marsh in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -426,7 +418,7 @@ NS.RegisterNamedMob(1032, {
 -- === END: 1032 ===
 
 -- === ENTRY: 2108 ===
--- generated: 6c4c1523ae97
+-- generated: 0c4622b8a6e9
 NS.RegisterNamedMob(2108, {
     name = "Garneg Charskull",
     subtitle = "Orc · Dragonmaw clan, Angerfang",
@@ -443,7 +435,6 @@ NS.RegisterNamedMob(2108, {
     summary = [=[
         Garneg Charskull is a rare mob orc found in the Wetlands between the Angerfang Encampment and Whelgar's Excavation Site.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79886,
@@ -495,7 +486,7 @@ NS.RegisterNamedMob(2108, {
 -- === END: 2108 ===
 
 -- === ENTRY: 41522 ===
--- generated: 8acac2424fed
+-- generated: 8773176d5ddc
 NS.RegisterNamedMob(41522, {
     name = "Calamoth Ashbeard",
     subtitle = "Dark Iron dwarf · Dark Iron clan, Twilight's Hammer",
@@ -512,7 +503,6 @@ NS.RegisterNamedMob(41522, {
     summary = [=[
         Calamoth Ashbeard is a Dark Iron dwarf who appears during the Battle of Thandol Span in the Wetlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82723,
@@ -539,7 +529,7 @@ NS.RegisterNamedMob(41522, {
 -- === END: 41522 ===
 
 -- === ENTRY: 50964 ===
--- generated: 6409f4e03495
+-- generated: 45a4ac9066c2
 NS.RegisterNamedMob(50964, {
     name = "Chops",
     subtitle = "Crocolisk",
@@ -554,7 +544,6 @@ NS.RegisterNamedMob(50964, {
     summary = [=[
         Chops is a rare crocolisk swimming east of the Thandol Span in the body of water between the Wetlands and Arathi Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -568,7 +557,7 @@ NS.RegisterNamedMob(50964, {
 -- === END: 50964 ===
 
 -- === ENTRY: 42110 ===
--- generated: adb5b7949f41
+-- generated: c3b29b13ab19
 NS.RegisterNamedMob(42110, {
     name = "Bluegill Puddlejumper",
     subtitle = "Murloc · Bluegill tribe",
@@ -584,7 +573,6 @@ NS.RegisterNamedMob(42110, {
         { "Status", "Killable" },
     },
     summary = [=[Bluegill Puddlejumpers are murlocs located in Bluegill Marsh in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -613,7 +601,7 @@ NS.RegisterNamedMob(42110, {
 -- === END: 42110 ===
 
 -- === ENTRY: 41556 ===
--- generated: 828cf4710696
+-- generated: 30ed1828318a
 NS.RegisterNamedMob(41556, {
     name = "Balgaras the Foul",
     subtitle = "Dark Iron dwarf · Dark Iron clan, Twilight's Hammer",
@@ -629,7 +617,6 @@ NS.RegisterNamedMob(41556, {
         { "Status", "Unknown" },
     },
     summary = [=[Balgaras the Foul is a Dark Iron dwarf warlock who appears during the Battle of Thandol Span.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16568,
@@ -692,7 +679,7 @@ NS.RegisterNamedMob(41556, {
 -- === END: 41556 ===
 
 -- === ENTRY: 4040 ===
--- generated: 34d27b902cdc
+-- generated: 36d787cdc444
 NS.RegisterNamedMob(4040, {
     name = "Cave Stalker",
     subtitle = "Spider",
@@ -706,7 +693,6 @@ NS.RegisterNamedMob(4040, {
         { "Status", "Killable" },
     },
     summary = [=[Cave Stalkers are spiders found in Thelgen Rock in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82715,
@@ -729,7 +715,7 @@ NS.RegisterNamedMob(4040, {
 -- === END: 4040 ===
 
 -- === ENTRY: 41425 ===
--- generated: 1f88987248cc
+-- generated: 1cfa031fd9cd
 NS.RegisterNamedMob(41425, {
     name = "Bluegill Murloc",
     subtitle = "Murloc · Bluegill tribe",
@@ -745,7 +731,6 @@ NS.RegisterNamedMob(41425, {
         { "Status", "Killable" },
     },
     summary = [=[Bluegill Murlocs are murlocs found in Bluegill Marsh in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -774,7 +759,7 @@ NS.RegisterNamedMob(41425, {
 -- === END: 41425 ===
 
 -- === ENTRY: 1036 ===
--- generated: 3fed2b986c60
+-- generated: dfc7d8cdc732
 NS.RegisterNamedMob(1036, {
     name = "Dragonmaw Centurion",
     subtitle = "Orc · Dragonmaw clan, Angerfang",
@@ -790,7 +775,6 @@ NS.RegisterNamedMob(1036, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonmaw Centurions are orcs found in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78660,
@@ -853,7 +837,7 @@ NS.RegisterNamedMob(1036, {
 -- === END: 1036 ===
 
 -- === ENTRY: 42043 ===
--- generated: 15c2ed5c5497
+-- generated: ce76b6f46c5d
 NS.RegisterNamedMob(42043, {
     name = "Ebon Slavehunter",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -871,7 +855,6 @@ NS.RegisterNamedMob(42043, {
     summary = [=[
         Ebon Slavehunters are dragonspawn found across the Green Belt in the Wetlands. They can frequently be seen fighting Dragonmaw Whelpstealers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75068,
@@ -894,7 +877,7 @@ NS.RegisterNamedMob(42043, {
 -- === END: 42043 ===
 
 -- === ENTRY: 1035 ===
--- generated: 7878afcf7189
+-- generated: 4020f59d7af9
 NS.RegisterNamedMob(1035, {
     name = "Dragonmaw Swamprunner",
     subtitle = "Orc · Dragonmaw clan, Angerfang",
@@ -909,7 +892,6 @@ NS.RegisterNamedMob(1035, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonmaw Swamprunners are orcs located in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -936,7 +918,7 @@ NS.RegisterNamedMob(1035, {
 -- === END: 1035 ===
 
 -- === ENTRY: 42041 ===
--- generated: b443ec19d0f1
+-- generated: db23558ec25b
 NS.RegisterNamedMob(42041, {
     name = "Dragonmaw Whelpstealer",
     subtitle = "Orc · Dragonmaw clan",
@@ -954,7 +936,6 @@ NS.RegisterNamedMob(42041, {
     summary = [=[
         Dragonmaw Whelpstealers are orcs of the Dragonmaw clan found across the Green Belt in the Wetlands. They are attempting to revive their old dragon-taming traditions by rounding up Ebon Whelps in nets, and can also be seen fighting Ebon Slavehunters. Huntress Iczelia wants them killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78397,
@@ -979,7 +960,7 @@ NS.RegisterNamedMob(42041, {
 -- === END: 42041 ===
 
 -- === ENTRY: 41416 ===
--- generated: 257a65d98b86
+-- generated: e4104fc5bbe5
 NS.RegisterNamedMob(41416, {
     name = "Yorla Darksnare",
     subtitle = "Dark Iron dwarf · Dark Iron clan, Twilight's Hammer",
@@ -997,7 +978,6 @@ NS.RegisterNamedMob(41416, {
     summary = [=[
         Yorla Darksnare is a Dark Iron dwarf hunter located north of Ironbeard's Tomb. She is first seen when a group of Dark iron dwarves kidnap young gnolls to enslave them. After taking out her trappers, she was taken out next. For something she was believed it be gone for good, but appearances can be deceiving. Yorla Darksnare returns from the dead and makes an appearance in The Battle of Thandol Span. Not wanting to be ruled under Moira, she swore loyalty to the Twilight's Hammer. After Calamoth Ashbeard is killed, Yorla and the others turn into purple-blueish smoke. Whether it means that they could only stay alive because of Calamoth Ashbeard or they retreated remains unclear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82707,
@@ -1032,7 +1012,7 @@ NS.RegisterNamedMob(41416, {
 -- === END: 41416 ===
 
 -- === ENTRY: 44225 ===
--- generated: efa723872227
+-- generated: 20de7a694453
 NS.RegisterNamedMob(44225, {
     name = "Rufus Darkshot",
     subtitle = "Dark Iron dwarf · Dark Iron clan, Twilight's Hammer",
@@ -1049,7 +1029,6 @@ NS.RegisterNamedMob(44225, {
     summary = [=[
         Rufus Darkshot is a rare Dark Iron dwarf hunter located south of Ironbeard's Tomb in the Wetlands. He appears to be Yorla's second in command and is one of the Dark Iron Trappers in the region.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79721,
@@ -1079,7 +1058,7 @@ NS.RegisterNamedMob(44225, {
 -- === END: 44225 ===
 
 -- === ENTRY: 1034 ===
--- generated: 073c348880ac
+-- generated: 6cdbdef1e793
 NS.RegisterNamedMob(1034, {
     name = "Dragonmaw Raider",
     subtitle = "Orc · Dragonmaw clan, Angerfang",
@@ -1095,7 +1074,6 @@ NS.RegisterNamedMob(1034, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonmaw Raiders are orcs found in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78622,
@@ -1146,7 +1124,7 @@ NS.RegisterNamedMob(1034, {
 -- === END: 1034 ===
 
 -- === ENTRY: 42042 ===
--- generated: 1835dd1f7d7d
+-- generated: 0f497e95cf9c
 NS.RegisterNamedMob(42042, {
     name = "Ebon Whelp",
     subtitle = "Black whelp · Black dragonflight",
@@ -1164,7 +1142,6 @@ NS.RegisterNamedMob(42042, {
     summary = [=[
         Ebon Whelps are black whelps found throughout the Green Belt in the Wetlands. They are frequently rounded up in nets by Dragonmaw Whelpstealers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78472,
@@ -1186,7 +1163,7 @@ NS.RegisterNamedMob(42042, {
 -- === END: 42042 ===
 
 -- === ENTRY: 41137 ===
--- generated: 61af16cf4ca6
+-- generated: b044b5998e10
 NS.RegisterNamedMob(41137, {
     name = "Displaced Threshadon",
     subtitle = "Threshadon",
@@ -1200,7 +1177,6 @@ NS.RegisterNamedMob(41137, {
         { "Status", "Killable" },
     },
     summary = [=[Displaced Threshadons are threshadons found in the south-eastern Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82704,
@@ -1235,7 +1211,7 @@ NS.RegisterNamedMob(1019, {
 -- === END: 1019 ===
 
 -- === ENTRY: 1038 ===
--- generated: ab4f45353647
+-- generated: 86f7286303e0
 NS.RegisterNamedMob(1038, {
     name = "Dragonmaw Shadowwarder",
     subtitle = "Orc · Dragonmaw clan, Angerfang",
@@ -1253,7 +1229,6 @@ NS.RegisterNamedMob(1038, {
     summary = [=[
         Dragonmaw Shadowwarders are Dragonmaw orcs found in the Wetlands. They used to use warlock abilities, but now only summon totems.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78648,
@@ -1297,7 +1272,7 @@ NS.RegisterNamedMob(1038, {
 -- === END: 1038 ===
 
 -- === ENTRY: 41072 ===
--- generated: 7c3130efdb21
+-- generated: 71b17dfca416
 NS.RegisterNamedMob(41072, {
     name = "Dragonmaw Grunt",
     subtitle = "Orc · Dragonmaw clan",
@@ -1315,7 +1290,6 @@ NS.RegisterNamedMob(41072, {
     summary = [=[
         Dragonmaw Grunts are orcs found in Dun Algaz in the Wetlands. The Battle of Grim Batol-era of them is seen during A Mislaid Egg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78521,
@@ -1368,7 +1342,7 @@ NS.RegisterNamedMob(41072, {
 -- === END: 41072 ===
 
 -- === ENTRY: 41080 ===
--- generated: 52dd56fffbdf
+-- generated: 6194db698a7a
 NS.RegisterNamedMob(41080, {
     name = "Dragonmaw Scout",
     subtitle = "Orc · Dragonmaw clan",
@@ -1384,7 +1358,6 @@ NS.RegisterNamedMob(41080, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonmaw Scouts are orcs found in Dun Algaz in Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78508,
@@ -1411,7 +1384,7 @@ NS.RegisterNamedMob(41080, {
 -- === END: 41080 ===
 
 -- === ENTRY: 1057 ===
--- generated: ed834d779d8f
+-- generated: c13e4e9623e3
 NS.RegisterNamedMob(1057, {
     name = "Dragonmaw Bonewarder",
     subtitle = "Orc · Dragonmaw clan, Angerfang",
@@ -1427,7 +1400,6 @@ NS.RegisterNamedMob(1057, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonmaw Bonewarders are orcs found in the Wetlands. They can summon skeletons.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78646,
@@ -1518,7 +1490,7 @@ NS.RegisterNamedMob(41293, {
 -- === END: 41293 ===
 
 -- === ENTRY: 41132 ===
--- generated: 102da4bbaaac
+-- generated: 89fcdc3665ee
 NS.RegisterNamedMob(41132, {
     name = "Flood Elemental",
     subtitle = "Water elemental",
@@ -1532,7 +1504,6 @@ NS.RegisterNamedMob(41132, {
         { "Status", "Killable" },
     },
     summary = [=[Flood Elementals are water elementals located in Mosshide Fen in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82703,
@@ -1555,7 +1526,7 @@ NS.RegisterNamedMob(41132, {
 -- === END: 41132 ===
 
 -- === ENTRY: 44227 ===
--- generated: 4ad8852a7d26
+-- generated: 27d718ee7117
 NS.RegisterNamedMob(44227, {
     name = "Gazz the Loch-Hunter",
     subtitle = "Gnoll · Mosshide tribe",
@@ -1570,7 +1541,6 @@ NS.RegisterNamedMob(44227, {
         { "Status", "Killable" },
     },
     summary = [=[Gazz the Loch-Hunter is a rare gnoll found in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82742,
@@ -1603,7 +1573,7 @@ NS.RegisterNamedMob(44227, {
 -- === END: 44227 ===
 
 -- === ENTRY: 41429 ===
--- generated: ad3ff135d846
+-- generated: fe3678febcaa
 NS.RegisterNamedMob(41429, {
     name = "Captain Halyndor",
     subtitle = "Undead",
@@ -1622,7 +1592,6 @@ NS.RegisterNamedMob(41429, {
 
         He holds the key to the Intrepids strongbox, which contains the Cursed Eye of Paleth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3360,
@@ -1654,7 +1623,7 @@ NS.RegisterNamedMob(41429, {
 -- === END: 41429 ===
 
 -- === ENTRY: 41400 ===
--- generated: 8689be323ab6
+-- generated: fedd9503d95b
 NS.RegisterNamedMob(41400, {
     name = "Highland Razormaw",
     subtitle = "Raptor",
@@ -1669,7 +1638,6 @@ NS.RegisterNamedMob(41400, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Razormaws are raptors found in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -1687,7 +1655,7 @@ NS.RegisterNamedMob(41400, {
 -- === END: 41400 ===
 
 -- === ENTRY: 1259 ===
--- generated: e4c21d27e3d5
+-- generated: 3adb6410fc72
 NS.RegisterNamedMob(1259, {
     name = "Gobbler",
     subtitle = "Murloc · Bluegill tribe",
@@ -1702,7 +1670,6 @@ NS.RegisterNamedMob(1259, {
         { "Status", "Killable" },
     },
     summary = [=[Gobbler is a murloc found in the Bluegill Marsh of the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1739,7 +1706,7 @@ NS.RegisterNamedMob(1259, {
 -- === END: 1259 ===
 
 -- === ENTRY: 41151 ===
--- generated: 9c2df59999fb
+-- generated: 35c707bf6875
 NS.RegisterNamedMob(41151, {
     name = "Drungeld Glowerglare",
     subtitle = "Dark Iron dwarf · Dark Iron clan, Twilight's Hammer",
@@ -1757,7 +1724,6 @@ NS.RegisterNamedMob(41151, {
     summary = [=[
         Drungeld Glowerglare is first seen when he is ordered dead by Forba Slabchisel for raiding her camp site. After an adventurer brings his beard, it was believed that he was gone for good. After some time, Drungeld Glowerglare returns from the dead and makes an appearance in The Battle of Thandol Span. Not wanting to be ruled under Moira, he swore loyalty to the Twilight's Hammer. After Calamoth Ashbeard is killed, Drungeld and the others turn into purple-blueish smoke. Whether it means that they could only stay alive because of Calamoth Ashbeard or they retreated remains unclear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17277,
@@ -1802,7 +1768,7 @@ NS.RegisterNamedMob(41151, {
 -- === END: 41151 ===
 
 -- === ENTRY: 1016 ===
--- generated: 80081e249d36
+-- generated: e9a6b76e3b18
 NS.RegisterNamedMob(1016, {
     name = "Highland Lashtail",
     subtitle = "Raptor",
@@ -1816,7 +1782,6 @@ NS.RegisterNamedMob(1016, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Lashtails are raptors found in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6607,
@@ -1830,7 +1795,7 @@ NS.RegisterNamedMob(1016, {
 -- === END: 1016 ===
 
 -- === ENTRY: 41401 ===
--- generated: c000cedd33f1
+-- generated: 88b1e93d1d57
 NS.RegisterNamedMob(41401, {
     name = "Highland Scytheclaw",
     subtitle = "Raptor",
@@ -1845,7 +1810,6 @@ NS.RegisterNamedMob(41401, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Scytheclaws are raptors found in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3147,
@@ -1863,7 +1827,7 @@ NS.RegisterNamedMob(41401, {
 -- === END: 41401 ===
 
 -- === ENTRY: 41273 ===
--- generated: 88394cdd410e
+-- generated: 2f6798a8e2fc
 NS.RegisterNamedMob(41273, {
     name = "Horghast Flarecrazed",
     subtitle = "Dark Iron dwarf",
@@ -1880,7 +1844,6 @@ NS.RegisterNamedMob(41273, {
     summary = [=[
         Horghast Flarecrazed is Dark Iron dwarf and leader of the invasion force that seized control over Menethil Keep. Captain Stoutfist wants him dead. After some time, Horghast Flarecrazed returns from the dead and makes an appearance in The Battle of Thandol Span. Not wanting to be ruled under Moira, he swore loyalty to the Twilight's Hammer. After Calamoth Ashbeard is killed, Horghast and the others turn into purple-blueish smoke. Whether it means that they could only stay alive because of Calamoth Ashbeard or they retreated remains unclear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80576,
@@ -1973,7 +1936,7 @@ NS.RegisterNamedMob(3844, {
 -- === END: 3844 ===
 
 -- === ENTRY: 14425 ===
--- generated: 792ede3ced26
+-- generated: fbdb574d05bf
 NS.RegisterNamedMob(14425, {
     name = "Gnawbone",
     subtitle = "Gnoll · Mosshide tribe",
@@ -1988,7 +1951,6 @@ NS.RegisterNamedMob(14425, {
         { "Status", "Killable" },
     },
     summary = [=[Gnawbone is a rare gnoll found in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3288,
@@ -2011,7 +1973,7 @@ NS.RegisterNamedMob(14425, {
 -- === END: 14425 ===
 
 -- === ENTRY: 14424 ===
--- generated: 4c0cdcc2c4b1
+-- generated: 9de5546c921b
 NS.RegisterNamedMob(14424, {
     name = "Mirelow",
     subtitle = "Bog beast",
@@ -2025,7 +1987,6 @@ NS.RegisterNamedMob(14424, {
         { "Status", "Killable" },
     },
     summary = [=[Mirelow is a rare bog beast found in the Sundown Marsh in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31287,
@@ -2050,7 +2011,7 @@ NS.RegisterNamedMob(14424, {
 -- === END: 14424 ===
 
 -- === ENTRY: 1111 ===
--- generated: cab0863f1373
+-- generated: 99422e501911
 NS.RegisterNamedMob(1111, {
     name = "Leech Stalker",
     subtitle = "Spider",
@@ -2063,7 +2024,6 @@ NS.RegisterNamedMob(1111, {
         { "Location", "Thelgen Rock, Wetlands" },
     },
     summary = [=[Leech Stalkers are spiders found in Thelgen Rock in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3358,
@@ -2104,7 +2064,7 @@ NS.RegisterNamedMob(41295, {
 -- === END: 41295 ===
 
 -- === ENTRY: 41496 ===
--- generated: bb57390ed806
+-- generated: e46647192641
 NS.RegisterNamedMob(41496, {
     name = "Marsh Lasher",
     subtitle = "Lasher",
@@ -2118,7 +2078,6 @@ NS.RegisterNamedMob(41496, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Lashers are lashers located in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77603,
@@ -2136,7 +2095,7 @@ NS.RegisterNamedMob(41496, {
 -- === END: 41496 ===
 
 -- === ENTRY: 41342 ===
--- generated: 92156ab15f17
+-- generated: dd6256cedf92
 NS.RegisterNamedMob(41342, {
     name = "Mottled Screecher",
     subtitle = "Raptor",
@@ -2153,7 +2112,6 @@ NS.RegisterNamedMob(41342, {
     summary = [=[
         Mottled Screechers are raptors native to the Wetlands which can be found along the base of the western mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82608,
@@ -2176,7 +2134,7 @@ NS.RegisterNamedMob(41342, {
 -- === END: 41342 ===
 
 -- === ENTRY: 41420 ===
--- generated: 5780e1dfa80d
+-- generated: af19be3d3472
 NS.RegisterNamedMob(41420, {
     name = "Horrorjaw",
     subtitle = "Crocolisk",
@@ -2192,7 +2150,6 @@ NS.RegisterNamedMob(41420, {
     summary = [=[
         Horrorjaw is the biggest and most dangerous crocolisk found in the Wetlands. James Halloran wants his hide so that he could buy a new house for his family to dwell in.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82604,
@@ -2222,7 +2179,7 @@ NS.RegisterNamedMob(41420, {
 -- === END: 41420 ===
 
 -- === ENTRY: 41388 ===
--- generated: b922d91254a1
+-- generated: a1980b89c177
 NS.RegisterNamedMob(41388, {
     name = "Living Fossil",
     subtitle = "Skeletal raptor",
@@ -2236,7 +2193,6 @@ NS.RegisterNamedMob(41388, {
         { "Status", "Killable" },
     },
     summary = [=[Living Fossils are skeletal raptors located in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82625,
@@ -2254,7 +2210,7 @@ NS.RegisterNamedMob(41388, {
 -- === END: 41388 ===
 
 -- === ENTRY: 41424 ===
--- generated: 82439239308b
+-- generated: 315b3baf2ba2
 NS.RegisterNamedMob(41424, {
     name = "Mouldering Mirebeast",
     subtitle = "Bog beast",
@@ -2270,7 +2226,6 @@ NS.RegisterNamedMob(41424, {
     summary = [=[
         Mouldering Mirebeasts are creatures located in the Green Belt in the Wetlands. According to Rethiel the Greenwarden, they are symptoms of the earth's disturbance, a foulness of rot given form. They take the shape of bog beasts, infested within with decaying spores, forcing out flourished life in the swamp taking all and leaving only rot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79825,
@@ -2288,7 +2243,7 @@ NS.RegisterNamedMob(41424, {
 -- === END: 41424 ===
 
 -- === ENTRY: 41390 ===
--- generated: 91cede9fd512
+-- generated: cb013e91bda2
 NS.RegisterNamedMob(41390, {
     name = "Mosshide Gnoll",
     subtitle = "Gnoll · Mosshide tribe",
@@ -2306,7 +2261,6 @@ NS.RegisterNamedMob(41390, {
     summary = [=[
         Mosshide Gnolls are part of the Mosshide tribe of gnolls found in central Wetlands. They are fighting Dark Iron Trappers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3288,
@@ -2374,7 +2328,7 @@ NS.RegisterNamedMob(31890, {
 -- === END: 31890 ===
 
 -- === ENTRY: 1112 ===
--- generated: f4391e6b3fb0
+-- generated: 0c0ebc578908
 NS.RegisterNamedMob(1112, {
     name = "Leech Widow",
     subtitle = "Spider",
@@ -2388,7 +2342,6 @@ NS.RegisterNamedMob(1112, {
         { "Status", "Killable" },
     },
     summary = [=[Leech Widow is a rare spider found at Thelgen Rock in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82715,
@@ -2417,7 +2370,7 @@ NS.RegisterNamedMob(1112, {
 -- === END: 1112 ===
 
 -- === ENTRY: 41343 ===
--- generated: 89e7bbf8555b
+-- generated: 58f5934aaaf0
 NS.RegisterNamedMob(41343, {
     name = "Mottled Raptor",
     subtitle = "Raptor",
@@ -2432,7 +2385,6 @@ NS.RegisterNamedMob(41343, {
         { "Status", "Killable" },
     },
     summary = [=[Mottled Raptors are raptors found in to the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -2457,7 +2409,7 @@ NS.RegisterNamedMob(41343, {
 -- === END: 41343 ===
 
 -- === ENTRY: 41391 ===
--- generated: f68b8d895640
+-- generated: a96e975270a7
 NS.RegisterNamedMob(41391, {
     name = "Mosshide Mystic",
     subtitle = "Gnoll · Mosshide tribe",
@@ -2473,7 +2425,6 @@ NS.RegisterNamedMob(41391, {
         { "Status", "Killable" },
     },
     summary = [=[Mosshide Mystics are gnolls located at Sundown Marsh in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3288,
@@ -2554,7 +2505,7 @@ NS.RegisterNamedMob("tiny_bog_beast", {
 -- === END: tiny_bog_beast ===
 
 -- === ENTRY: 41453 ===
--- generated: fbe7a3df9f0b
+-- generated: fc3a7243c6a8
 NS.RegisterNamedMob(41453, {
     name = "Smouldering Ooze",
     subtitle = "Ooze",
@@ -2568,7 +2519,6 @@ NS.RegisterNamedMob(41453, {
         { "Status", "Killable" },
     },
     summary = [=[Smouldering Oozes are oozes located at Direforge Hill in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82644,
@@ -2602,7 +2552,7 @@ NS.RegisterNamedMob(42162, {
 -- === END: 42162 ===
 
 -- === ENTRY: 41167 ===
--- generated: f90600919fa6
+-- generated: bd1b8f6ff7a3
 NS.RegisterNamedMob(41167, {
     name = "Torrention",
     subtitle = "Water elemental",
@@ -2617,7 +2567,6 @@ NS.RegisterNamedMob(41167, {
     summary = [=[
         Torrention is a water elemental found inside Thelgen Rock of the Wetlands after collecting Thelgen Seismic Record.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10987,
@@ -2644,7 +2593,7 @@ NS.RegisterNamedMob(41167, {
 -- === END: 41167 ===
 
 -- === ENTRY: 14433 ===
--- generated: 7ff34031ed5c
+-- generated: 35c47178f9d3
 NS.RegisterNamedMob(14433, {
     name = "Sludginn",
     subtitle = "Ooze",
@@ -2658,7 +2607,6 @@ NS.RegisterNamedMob(14433, {
         { "Status", "Killable" },
     },
     summary = [=[Sludginn is a rare ooze found in Ironbeard's Tomb in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3335,
@@ -2686,7 +2634,7 @@ NS.RegisterNamedMob(14433, {
 -- === END: 14433 ===
 
 -- === ENTRY: 42155 ===
--- generated: 4886e0310bda
+-- generated: b3296068c32a
 NS.RegisterNamedMob(42155, {
     name = "Twilight Rifleman",
     subtitle = "Dark Iron dwarf · Twilight's Hammer, Dark Iron clan",
@@ -2704,7 +2652,6 @@ NS.RegisterNamedMob(42155, {
     summary = [=[
         Twilight Riflemen are Dark Iron members of the Twilight's Hammer located in Dun Modr in the Wetlands. Most of them are standing on the outskirts of the city, firing at the nearby mountaineers. Several of them seem to have tried attacking Thargas Anvilmar, as their corpses can be seen strewn around him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -2725,7 +2672,7 @@ NS.RegisterNamedMob(42155, {
 -- === END: 42155 ===
 
 -- === ENTRY: 44224 ===
--- generated: f46d8f89849c
+-- generated: 02625149f351
 NS.RegisterNamedMob(44224, {
     name = "Two-Toes",
     subtitle = "Murloc · Bluegill tribe",
@@ -2739,7 +2686,6 @@ NS.RegisterNamedMob(44224, {
         { "Location", "Bluegill Marsh, Wetlands" },
     },
     summary = [=[Two-Toes is a rare murloc found in the Bluegill Marsh of the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -2776,7 +2722,7 @@ NS.RegisterNamedMob(44224, {
 -- === END: 44224 ===
 
 -- === ENTRY: 42154 ===
--- generated: 9191ac94d265
+-- generated: 41e5b9a96fe1
 NS.RegisterNamedMob(42154, {
     name = "Twilight Convert",
     subtitle = "Dark Iron dwarf · Twilight's Hammer, Dark Iron clan",
@@ -2794,7 +2740,6 @@ NS.RegisterNamedMob(42154, {
     summary = [=[
         Twilight Converts are Dark Iron members of the Twilight's Hammer located in Dun Modr and the interior of the Thandol Span in the Wetlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78129,
@@ -2846,7 +2791,7 @@ NS.RegisterNamedMob(42044, {
 -- === END: 42044 ===
 
 -- === ENTRY: 41389 ===
--- generated: 3580f8a59c96
+-- generated: 1b0e023f4942
 NS.RegisterNamedMob(41389, {
     name = "Paleolithic Elemental",
     subtitle = "Earth elemental",
@@ -2860,7 +2805,6 @@ NS.RegisterNamedMob(41389, {
         { "Status", "Killable" },
     },
     summary = [=[Paleolithic Elementals are earth elementals located at Whelgar's Excavation Site in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81305,
@@ -2878,7 +2822,7 @@ NS.RegisterNamedMob(41389, {
 -- === END: 41389 ===
 
 -- === ENTRY: 41147 ===
--- generated: 38ed4c3d28c8
+-- generated: ed89c9c77e13
 NS.RegisterNamedMob(41147, {
     name = "Slavering Ooze",
     subtitle = "Ooze",
@@ -2892,7 +2836,6 @@ NS.RegisterNamedMob(41147, {
         { "Status", "Killable" },
     },
     summary = [=[Slavering Oozes are oozes located at and near Thelgen Rock in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79607,
@@ -2929,7 +2872,7 @@ NS.RegisterNamedMob(44110, {
 -- === END: 44110 ===
 
 -- === ENTRY: 1140 ===
--- generated: 2e78f282da38
+-- generated: d19aa5ec459a
 NS.RegisterNamedMob(1140, {
     name = "Razormaw Matriarch",
     subtitle = "Raptor",
@@ -2945,7 +2888,6 @@ NS.RegisterNamedMob(1140, {
     summary = [=[
         The Razormaw Matriarch is a rare yellow raptor in the Wetlands. She watches over her brood from within Raptor Ridge cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3147,
@@ -2959,7 +2901,7 @@ NS.RegisterNamedMob(1140, {
 -- === END: 1140 ===
 
 -- === ENTRY: 41145 ===
--- generated: 8f6e3a68f2a3
+-- generated: f2ad5d9ffdf8
 NS.RegisterNamedMob(41145, {
     name = "Silty Oozeling",
     subtitle = "Ooze",
@@ -2973,7 +2915,6 @@ NS.RegisterNamedMob(41145, {
         { "Status", "Killable" },
     },
     summary = [=[Silty Oozelings are oozes found in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82710,
@@ -2991,7 +2932,7 @@ NS.RegisterNamedMob(41145, {
 -- === END: 41145 ===
 
 -- === ENTRY: 41449 ===
--- generated: 4f58604c0346
+-- generated: 178dd2b5ecd1
 NS.RegisterNamedMob(41449, {
     name = "Rampant Fire Elemental",
     subtitle = "Fire elemental",
@@ -3005,7 +2946,6 @@ NS.RegisterNamedMob(41449, {
         { "Status", "Killable" },
     },
     summary = [=[Rampant Fire Elementals are fire elementals located at Direforge Hill in the Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82664,
@@ -3023,7 +2963,7 @@ NS.RegisterNamedMob(41449, {
 -- === END: 41449 ===
 
 -- === ENTRY: 44226 ===
--- generated: 7bb32fec021f
+-- generated: cd5a7e28e558
 NS.RegisterNamedMob(44226, {
     name = "Sarltooth",
     subtitle = "Skeletal raptor",
@@ -3042,7 +2982,6 @@ NS.RegisterNamedMob(44226, {
 
         Prior to Cataclysm, he was a level 29 blue raptor who could usually be found in his nest at the top of the western wall of the excavation. The path up to him was in the southwest corner of the excavation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78646,
@@ -3072,7 +3011,7 @@ NS.RegisterNamedMob(44226, {
 -- === END: 44226 ===
 
 -- === ENTRY: 2090 ===
--- generated: 74168969aa3a
+-- generated: 5f4c0a62e67e
 NS.RegisterNamedMob(2090, {
     name = "Ma'ruk Wyrmscale",
     subtitle = "Orc · Dragonmaw clan, Dark Horde",
@@ -3087,7 +3026,6 @@ NS.RegisterNamedMob(2090, {
         { "Status", "Killable" },
     },
     summary = [=[Ma'ruk Wyrmscale is a rare mob orc found in the dwarven bunker in Dun Algaz near Wetlands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78521,
@@ -3154,7 +3092,7 @@ NS.RegisterNamedMob(41483, {
 -- === END: 41483 ===
 
 -- === ENTRY: 41419 ===
--- generated: b239a970880b
+-- generated: 43545d3b9330
 NS.RegisterNamedMob(41419, {
     name = "Wetlands Crocolisk",
     subtitle = "Crocolisk",
@@ -3169,7 +3107,6 @@ NS.RegisterNamedMob(41419, {
         { "Status", "Killable" },
     },
     summary = [=[Wetlands Crocolisks are crocolisks found in the Wetlands. Colored blue-green.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,

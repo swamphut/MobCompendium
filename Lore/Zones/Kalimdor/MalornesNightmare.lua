@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 107147 ===
--- generated: 861ce10aa144
+-- generated: d060475ca923
 NS.RegisterNamedMob(107147, {
     name = "Pit Lord (Malorne's Nightmare)",
     subtitle = "Annihilan · Burning Legion",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(107147, {
         { "Location", "Malorne's Nightmare" },
     },
     summary = [=[Pit Lords are found in Malorne's Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(107147, {
 -- === END: 107147 ===
 
 -- === ENTRY: 107142 ===
--- generated: 0d29c8a0587e
+-- generated: 45cef34aee61
 NS.RegisterNamedMob(107142, {
     name = "Felguard Legionnaire (Malorne's Nightmare)",
     subtitle = "Fel lord · Burning Legion",
@@ -49,7 +48,6 @@ NS.RegisterNamedMob(107142, {
         { "Location", "Malorne's Nightmare" },
     },
     summary = [=[Felguard Legionnaires are fel lords found in Malorne's Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Stomp",
@@ -64,7 +62,7 @@ NS.RegisterNamedMob(107142, {
 -- === END: 107142 ===
 
 -- === ENTRY: 107161 ===
--- generated: 9196526ccc58
+-- generated: 8554e660b4a0
 NS.RegisterNamedMob(107161, {
     name = "Felhound (Malorne's Nightmare)",
     subtitle = "Felhound · Burning Legion",
@@ -78,7 +76,6 @@ NS.RegisterNamedMob(107161, {
         { "Location", "Malorne's Nightmare" },
     },
     summary = [=[Felhounds are found in Malorne's Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devour Magic",
@@ -128,7 +125,7 @@ NS.RegisterNamedMob(107143, {
 -- === END: 107143 ===
 
 -- === ENTRY: 204082 ===
--- generated: 42dd0b8496ab
+-- generated: 687ff182b30f
 NS.RegisterNamedMob(204082, {
     name = "Wrathguard (Malorne's Nightmare)",
     subtitle = "Wrathguard · Burning Legion",
@@ -143,7 +140,6 @@ NS.RegisterNamedMob(204082, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard are found in Malorne's Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,

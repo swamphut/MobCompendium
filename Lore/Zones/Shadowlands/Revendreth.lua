@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: abandoned_ash_ghoul ===
--- generated: 3c2fb6227875
+-- generated: 364d3ccb4dfe
 NS.RegisterNamedMob("abandoned_ash_ghoul", {
     name = "Abandoned Ash Ghoul",
     subtitle = "Ash ghoul",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob("abandoned_ash_ghoul", {
     summary = [=[
         Abandoned Ash Ghouls are ash ghouls located in the Ember Ward in Revendreth. Some are captured in cages, which contain Dusty Books.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330399,
@@ -53,7 +52,7 @@ NS.RegisterNamedMob("abandoned_ash_ghoul", {
 -- === END: abandoned_ash_ghoul ===
 
 -- === ENTRY: 160006 ===
--- generated: 03be6ab91b6c
+-- generated: 2b8781571e5f
 NS.RegisterNamedMob(160006, {
     name = "Lady Andrada",
     subtitle = "Venthyr · House Redelav",
@@ -69,7 +68,6 @@ NS.RegisterNamedMob(160006, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Andrada is a venthyr located in the Redelav Hall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -102,7 +100,7 @@ NS.RegisterNamedMob(160006, {
 -- === END: 160006 ===
 
 -- === ENTRY: 161310 ===
--- generated: 2d0633ce7247
+-- generated: 6c453bfe9737
 NS.RegisterNamedMob(161310, {
     name = "Executioner Adrastia",
     subtitle = "Stoneborn",
@@ -118,7 +116,6 @@ NS.RegisterNamedMob(161310, {
     summary = [=[
         Executioner Adrastia is a stoneborn located at Darkwall Tower in Revendreth. She appears once 50 Darkwall Captives have been rescued.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317958,
@@ -177,7 +174,7 @@ NS.RegisterNamedMob(161310, {
 -- === END: 161310 ===
 
 -- === ENTRY: 172812 ===
--- generated: 4f33705fe839
+-- generated: 90d29bd7048f
 NS.RegisterNamedMob(172812, {
     name = "Animus Mite",
     subtitle = "Devourer",
@@ -192,7 +189,6 @@ NS.RegisterNamedMob(172812, {
         { "Status", "Killable" },
     },
     summary = [=[Animus Mites are devourers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311190,
@@ -214,7 +210,7 @@ NS.RegisterNamedMob(172812, {
 -- === END: 172812 ===
 
 -- === ENTRY: 161647 ===
--- generated: a6f60580f646
+-- generated: a30b08aa9aea
 NS.RegisterNamedMob(161647, {
     name = "Duke Anton",
     subtitle = "Venthyr · House Briarbane",
@@ -229,7 +225,6 @@ NS.RegisterNamedMob(161647, {
         { "Status", "Killable" },
     },
     summary = [=[Duke Anton is a venthyr located at the Briarbane Stables in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329310,
@@ -267,7 +262,7 @@ NS.RegisterNamedMob(161647, {
 -- === END: 161647 ===
 
 -- === ENTRY: 164388 ===
--- generated: 3ffcba1f7428
+-- generated: 4925d826f238
 NS.RegisterNamedMob(164388, {
     name = "Amalgamation of Light",
     subtitle = "Lightspawn",
@@ -283,7 +278,6 @@ NS.RegisterNamedMob(164388, {
     summary = [=[
         The Amalgamation of Light is a rare Lightspawn located in the Ember Ward in Revendreth. For one to spawn it, one have to interact with the three mirrors located near where Laurent is first found.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331813,
@@ -329,7 +323,7 @@ NS.RegisterNamedMob(164388, {
 -- === END: 164388 ===
 
 -- === ENTRY: 166393 ===
--- generated: 717586ac3820
+-- generated: f4ee7d31dfd9
 NS.RegisterNamedMob(166393, {
     name = "Amalgamation of Filth",
     subtitle = "Ooze",
@@ -344,7 +338,6 @@ NS.RegisterNamedMob(166393, {
         { "Status", "Killable" },
     },
     summary = [=[Amalgamation of Filth is a humanoid-shaped ooze, similar to a slime giant, located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339168,
@@ -382,7 +375,7 @@ NS.RegisterNamedMob(166393, {
 -- === END: 166393 ===
 
 -- === ENTRY: 166710 ===
--- generated: 6d712395f709
+-- generated: 127982309214
 NS.RegisterNamedMob(166710, {
     name = "Executioner Aatron",
     subtitle = "Stoneborn",
@@ -400,7 +393,6 @@ NS.RegisterNamedMob(166710, {
 
         He is surrounded by a shield that can only be broken by killing the three nearby Stone Legion Punishers and saving the Sinfall Condemned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316859,
@@ -481,7 +473,7 @@ NS.RegisterNamedMob(160844, {
 -- === END: 160844 ===
 
 -- === ENTRY: 170977 ===
--- generated: f5335a2c4f6c
+-- generated: 3a169e4ffa86
 NS.RegisterNamedMob(170977, {
     name = "Aggressive Assailant",
     subtitle = "Venthyr",
@@ -497,7 +489,6 @@ NS.RegisterNamedMob(170977, {
     summary = [=[
         The Aggressive Assailant is a venthyr found among the various mobs surrounding the Pugilist's Prize at the Pridefall Hamlet in Revendreth. Initially appearing "friendly", upon approaching the treasure, he will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -520,7 +511,7 @@ NS.RegisterNamedMob(170977, {
 -- === END: 170977 ===
 
 -- === ENTRY: 173387 ===
--- generated: 06047fd248ad
+-- generated: 087f973c19cf
 NS.RegisterNamedMob(173387, {
     name = "Ancient Tome (Revendreth)",
     subtitle = "Flying tome",
@@ -534,7 +525,6 @@ NS.RegisterNamedMob(173387, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Tome is a flying tome located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342936,
@@ -556,7 +546,7 @@ NS.RegisterNamedMob(173387, {
 -- === END: 173387 ===
 
 -- === ENTRY: 169760 ===
--- generated: 5204aa3b1c88
+-- generated: a1649580ac43
 NS.RegisterNamedMob(169760, {
     name = "Archivam Assassin",
     subtitle = "Venthyr",
@@ -571,7 +561,6 @@ NS.RegisterNamedMob(169760, {
         { "Status", "Killable" },
     },
     summary = [=[Archivam Assassins are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328286,
@@ -590,7 +579,7 @@ NS.RegisterNamedMob(169760, {
 -- === END: 169760 ===
 
 -- === ENTRY: 164184 ===
--- generated: 240e4284c62d
+-- generated: fd5005532bbc
 NS.RegisterNamedMob(164184, {
     name = "Ambitious Duelist",
     subtitle = "Venthyr",
@@ -604,7 +593,6 @@ NS.RegisterNamedMob(164184, {
         { "Status", "Killable" },
     },
     summary = [=[Ambitious Duelists are venthyr located in the Menagerie of the Master in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318813,
@@ -623,7 +611,7 @@ NS.RegisterNamedMob(164184, {
 -- === END: 164184 ===
 
 -- === ENTRY: 166636 ===
--- generated: 87e3ed88e42d
+-- generated: a523dc751995
 NS.RegisterNamedMob(166636, {
     name = "Adjudicator of Guilt",
     subtitle = "Stoneborn",
@@ -638,7 +626,6 @@ NS.RegisterNamedMob(166636, {
     summary = [=[
         The Adjudicators of Guilt are a pair of stoneborn located in Pridefall Hamlet in Revendreth where they can be found guarding Filcher's Prize containing the Orb of Burgeoning Ambition.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330455,
@@ -657,7 +644,7 @@ NS.RegisterNamedMob(166636, {
 -- === END: 166636 ===
 
 -- === ENTRY: 159664 ===
--- generated: 2d19928f79a8
+-- generated: 2c18f1848915
 NS.RegisterNamedMob(159664, {
     name = "Lord Andrei",
     subtitle = "Venthyr · House Iremoore",
@@ -672,7 +659,6 @@ NS.RegisterNamedMob(159664, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Andrei is a venthyr located in the Iremoore Estate in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -712,7 +698,7 @@ NS.RegisterNamedMob(159664, {
 -- === END: 159664 ===
 
 -- === ENTRY: 165706 ===
--- generated: daee36f01023
+-- generated: e0a5c776f2a8
 NS.RegisterNamedMob(165706, {
     name = "Aggregate of Doom",
     subtitle = "Sinstone golem",
@@ -726,7 +712,6 @@ NS.RegisterNamedMob(165706, {
         { "Status", "Killable" },
     },
     summary = [=[Aggregate of Doom is a sinstone golem located in Feeders' Thicket in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319383,
@@ -751,7 +736,7 @@ NS.RegisterNamedMob(165706, {
 -- === END: 165706 ===
 
 -- === ENTRY: amalgamation_of_sin ===
--- generated: c3c34bd8188d
+-- generated: 5509a7956923
 NS.RegisterNamedMob("amalgamation_of_sin", {
     name = "Amalgamation of Sin",
     subtitle = "Sinstone golem",
@@ -767,7 +752,6 @@ NS.RegisterNamedMob("amalgamation_of_sin", {
     summary = [=[
         Amalgamation of Sin is a sinstone golem summoned by using an Amalgamation of Sin (item)#Rare. The item must be quality; the common version summons a friendly amalgamation instead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319409,
@@ -842,7 +826,7 @@ NS.RegisterNamedMob(159459, {
 -- === END: 159459 ===
 
 -- === ENTRY: 161628 ===
--- generated: f1b92d3955d9
+-- generated: 60c511948855
 NS.RegisterNamedMob(161628, {
     name = "Sir Andru",
     subtitle = "Venthyr · House Primrose",
@@ -857,7 +841,6 @@ NS.RegisterNamedMob(161628, {
         { "Status", "Killable" },
     },
     summary = [=[Sir Andru is a venthyr located in the Primrose Residence in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -871,7 +854,7 @@ NS.RegisterNamedMob(161628, {
 -- === END: 161628 ===
 
 -- === ENTRY: 162909 ===
--- generated: f383d61f05c4
+-- generated: 183a68ecb959
 NS.RegisterNamedMob(162909, {
     name = "Aggressive Bonemauler",
     subtitle = "Darkhound",
@@ -885,7 +868,6 @@ NS.RegisterNamedMob(162909, {
         { "Status", "Killable" },
     },
     summary = [=[Aggressive Bonemaulers are darkhounds found at the Grove of Terror in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330616,
@@ -899,7 +881,7 @@ NS.RegisterNamedMob(162909, {
 -- === END: 162909 ===
 
 -- === ENTRY: 164235 ===
--- generated: faa3984101d7
+-- generated: 2e1e3df54acd
 NS.RegisterNamedMob(164235, {
     name = "Avowed Avenger",
     subtitle = "Stoneborn · Avowed",
@@ -914,7 +896,6 @@ NS.RegisterNamedMob(164235, {
         { "Status", "Killable" },
     },
     summary = [=[Avowed Avengers are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319275,
@@ -946,7 +927,7 @@ NS.RegisterNamedMob(164235, {
 -- === END: 164235 ===
 
 -- === ENTRY: 168653 ===
--- generated: 7733bb6f36ea
+-- generated: 0a6827c778dc
 NS.RegisterNamedMob(168653, {
     name = "Avowed Cryptkeeper",
     subtitle = "Venthyr · Avowed",
@@ -962,7 +943,6 @@ NS.RegisterNamedMob(168653, {
         { "Status", "Killable" },
     },
     summary = [=[Avowed Cryptkeepers are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331923,
@@ -993,7 +973,7 @@ NS.RegisterNamedMob(168653, {
 -- === END: 168653 ===
 
 -- === ENTRY: 161664 ===
--- generated: 176ce6279e95
+-- generated: 0055255f61ca
 NS.RegisterNamedMob(161664, {
     name = "Lord Aurel",
     subtitle = "Venthyr · House Darkvein",
@@ -1008,7 +988,6 @@ NS.RegisterNamedMob(161664, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Aurel is a venthyr located in the Darkvein Villa in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328286,
@@ -1035,7 +1014,7 @@ NS.RegisterNamedMob(161664, {
 -- === END: 161664 ===
 
 -- === ENTRY: ash_crawler ===
--- generated: 5cbe9fe2252b
+-- generated: 80c9928acd46
 NS.RegisterNamedMob("ash_crawler", {
     name = "Ash Crawler",
     subtitle = "Ashen elemental",
@@ -1051,7 +1030,6 @@ NS.RegisterNamedMob("ash_crawler", {
     summary = [=[
         Ash Crawlers are ashen elementals located in Cinderwall in Revendreth. Sone are summoned by Summoner Marcelis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318255,
@@ -1073,7 +1051,7 @@ NS.RegisterNamedMob("ash_crawler", {
 -- === END: ash_crawler ===
 
 -- === ENTRY: 170988 ===
--- generated: 514d98f30506
+-- generated: 18c5cad4f8ed
 NS.RegisterNamedMob(170988, {
     name = "Ash Ghoul Scratcher",
     subtitle = "Ash ghoul",
@@ -1089,7 +1067,6 @@ NS.RegisterNamedMob(170988, {
     summary = [=[
         The Ash Ghoul Scratcher is an ash ghoul found among the various mobs surrounding the Pugilist's Prize at the Pridefall Hamlet in Revendreth. Initially appearing "friendly", upon approaching the treasure, it will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330400,
@@ -1110,7 +1087,7 @@ NS.RegisterNamedMob(170988, {
 -- === END: 170988 ===
 
 -- === ENTRY: 161002 ===
--- generated: edcfd35aaa1f
+-- generated: 43b159e44e0c
 NS.RegisterNamedMob(161002, {
     name = "Armed Protector",
     subtitle = "Stoneborn",
@@ -1126,7 +1103,6 @@ NS.RegisterNamedMob(161002, {
     summary = [=[
         Armed Protectors are two stoneborn who accompany Sinkeeper Mateo in the Catacombs of Regret in Revendreth during Lead the Way.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317877,
@@ -1140,7 +1116,7 @@ NS.RegisterNamedMob(161002, {
 -- === END: 161002 ===
 
 -- === ENTRY: 168214 ===
--- generated: 802c6723bcca
+-- generated: aef64186565d
 NS.RegisterNamedMob(168214, {
     name = "Ardent Loyalist",
     subtitle = "Venthyr",
@@ -1154,7 +1130,6 @@ NS.RegisterNamedMob(168214, {
         { "Status", "Killable" },
     },
     summary = [=[Ardent Loyalists are venthyr located at Briar Gate in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -1168,7 +1143,7 @@ NS.RegisterNamedMob(168214, {
 -- === END: 168214 ===
 
 -- === ENTRY: 160535 ===
--- generated: d353a0edd2b4
+-- generated: 061b3cdba5d6
 NS.RegisterNamedMob(160535, {
     name = "Ashen Vagrant",
     subtitle = "Ash ghoul",
@@ -1182,7 +1157,6 @@ NS.RegisterNamedMob(160535, {
         { "Status", "Killable" },
     },
     summary = [=[Ashen Vagrants are ash ghouls located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330399,
@@ -1207,7 +1181,7 @@ NS.RegisterNamedMob(160535, {
 -- === END: 160535 ===
 
 -- === ENTRY: 156746 ===
--- generated: 4b6a42eeffcc
+-- generated: 5548339dfc7c
 NS.RegisterNamedMob(156746, {
     name = "Avowed Stalker",
     subtitle = "Venthyr · Avowed",
@@ -1223,7 +1197,6 @@ NS.RegisterNamedMob(156746, {
         { "Status", "Killable / Alive" },
     },
     summary = [=[Avowed Stalkers are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -1257,7 +1230,7 @@ NS.RegisterNamedMob(156746, {
 -- === END: 156746 ===
 
 -- === ENTRY: 163581 ===
--- generated: 7821e964f998
+-- generated: 8395e711874b
 NS.RegisterNamedMob(163581, {
     name = "Avowed Usher",
     subtitle = "Venthyr · Avowed",
@@ -1273,7 +1246,6 @@ NS.RegisterNamedMob(163581, {
         { "Status", "Killable" },
     },
     summary = [=[Avowed Ushers are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -1310,7 +1282,7 @@ NS.RegisterNamedMob(163581, {
 -- === END: 163581 ===
 
 -- === ENTRY: 163600 ===
--- generated: 9326e72cd650
+-- generated: 9a5be6626e73
 NS.RegisterNamedMob(163600, {
     name = "Avowed Caretaker",
     subtitle = "Venthyr · Avowed",
@@ -1325,7 +1297,6 @@ NS.RegisterNamedMob(163600, {
         { "Status", "Killable" },
     },
     summary = [=[Avowed Caretakers are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -1356,7 +1327,7 @@ NS.RegisterNamedMob(163600, {
 -- === END: 163600 ===
 
 -- === ENTRY: 158420 ===
--- generated: 227ffa7f4d71
+-- generated: 90be68479903
 NS.RegisterNamedMob(158420, {
     name = "Ashen Ravager",
     subtitle = "Ash ghoul",
@@ -1371,7 +1342,6 @@ NS.RegisterNamedMob(158420, {
         { "Status", "Killable" },
     },
     summary = [=[Ashen Ravagers are ash ghouls located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330398,
@@ -1409,7 +1379,7 @@ NS.RegisterNamedMob(158420, {
 -- === END: 158420 ===
 
 -- === ENTRY: 159157 ===
--- generated: 827ff2d68288
+-- generated: 409a1eeee077
 NS.RegisterNamedMob(159157, {
     name = "Grand Inquisitor Aurica",
     subtitle = "Venthyr",
@@ -1427,7 +1397,6 @@ NS.RegisterNamedMob(159157, {
 
         To attack her, Grand Inquisitor Aurica's Sinstone is needed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342046,
@@ -1527,7 +1496,7 @@ NS.RegisterNamedMob(159157, {
 -- === END: 159157 ===
 
 -- === ENTRY: 169086 ===
--- generated: 62b28038a266
+-- generated: 80e7b2961cce
 NS.RegisterNamedMob(169086, {
     name = "Armory Bookie",
     subtitle = "Venthyr",
@@ -1541,7 +1510,6 @@ NS.RegisterNamedMob(169086, {
         { "Status", "Killable" },
     },
     summary = [=[Armory Bookies are venthyr found at Castle Nathria in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -1560,7 +1528,7 @@ NS.RegisterNamedMob(169086, {
 -- === END: 169086 ===
 
 -- === ENTRY: 169089 ===
--- generated: a4417b56a0ff
+-- generated: a6273815446b
 NS.RegisterNamedMob(169089, {
     name = "Armory Sentinel",
     subtitle = "Stoneborn",
@@ -1574,7 +1542,6 @@ NS.RegisterNamedMob(169089, {
         { "Status", "Killable" },
     },
     summary = [=[Armory Sentinels are stoneborn found at Castle Nathria in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316859,
@@ -1597,7 +1564,7 @@ NS.RegisterNamedMob(169089, {
 -- === END: 169089 ===
 
 -- === ENTRY: 169090 ===
--- generated: 94a032dabbda
+-- generated: 869ba9dac886
 NS.RegisterNamedMob(169090, {
     name = "Armory Sentry",
     subtitle = "Stoneborn",
@@ -1611,7 +1578,6 @@ NS.RegisterNamedMob(169090, {
         { "Status", "Killable" },
     },
     summary = [=[Armory Sentries are stoneborn found at Castle Nathria in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317905,
@@ -1625,7 +1591,7 @@ NS.RegisterNamedMob(169090, {
 -- === END: 169090 ===
 
 -- === ENTRY: 169091 ===
--- generated: ac9316e3d59c
+-- generated: 9f96b9dccb56
 NS.RegisterNamedMob(169091, {
     name = "Armory Warden",
     subtitle = "Stoneborn",
@@ -1639,7 +1605,6 @@ NS.RegisterNamedMob(169091, {
         { "Status", "Killable" },
     },
     summary = [=[Armory Wardens are stoneborn found at Castle Nathria in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -1663,7 +1628,7 @@ NS.RegisterNamedMob(169091, {
 -- === END: 169091 ===
 
 -- === ENTRY: 169111 ===
--- generated: f51fc1f47575
+-- generated: 8d509041f408
 NS.RegisterNamedMob(169111, {
     name = "Arsenal Drudger",
     subtitle = "Dredger",
@@ -1677,7 +1642,6 @@ NS.RegisterNamedMob(169111, {
         { "Status", "Killable" },
     },
     summary = [=[Arsenal Drudgers are dredgers found at Castle Nathria in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -1696,7 +1660,7 @@ NS.RegisterNamedMob(169111, {
 -- === END: 169111 ===
 
 -- === ENTRY: 156511 ===
--- generated: 2cabffeeee38
+-- generated: f4d5b6d5df12
 NS.RegisterNamedMob(156511, {
     name = "Avowed Abductor",
     subtitle = "Stoneborn",
@@ -1712,7 +1676,6 @@ NS.RegisterNamedMob(156511, {
     summary = [=[
         Avowed Abductors are stoneborn found at the Penance Bridge in Revendreth during I Don't Get My Hands Dirty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -1735,7 +1698,7 @@ NS.RegisterNamedMob(156511, {
 -- === END: 156511 ===
 
 -- === ENTRY: 156740 ===
--- generated: 14f7b5ea7705
+-- generated: 8635b4c64694
 NS.RegisterNamedMob(156740, {
     name = "Avowed Absolutist",
     subtitle = "Venthyr",
@@ -1752,7 +1715,6 @@ NS.RegisterNamedMob(156740, {
     summary = [=[
         Avowed Absolutists are venthyr found at the Grand Palisade and Penance Bridge in Revendreth during I Don't Get My Hands Dirty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -1775,7 +1737,7 @@ NS.RegisterNamedMob(156740, {
 -- === END: 156740 ===
 
 -- === ENTRY: 161480 ===
--- generated: 52961b5ea65d
+-- generated: e2d4aded3c79
 NS.RegisterNamedMob(161480, {
     name = "Blackbale Extortionist",
     subtitle = "Venthyr · House Blackbale",
@@ -1790,7 +1752,6 @@ NS.RegisterNamedMob(161480, {
         { "Status", "Killable" },
     },
     summary = [=[Blackbale Extortionists are venthyr located at Briar Gate and Chalice District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -1831,7 +1792,7 @@ NS.RegisterNamedMob(161480, {
 -- === END: 161480 ===
 
 -- === ENTRY: 159960 ===
--- generated: 9841232e3a1f
+-- generated: 5ce38c2c0133
 NS.RegisterNamedMob(159960, {
     name = "Duke Avram",
     subtitle = "Venthyr · House Briarbane",
@@ -1849,7 +1810,6 @@ NS.RegisterNamedMob(159960, {
     summary = [=[
         Duke Avram is a venthyr located at the Briarbane Stables in Revendreth. He can be found talking with Duchess Rodica.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329310,
@@ -1874,7 +1834,7 @@ NS.RegisterNamedMob(159960, {
 -- === END: 159960 ===
 
 -- === ENTRY: 161490 ===
--- generated: 60057d6cdebb
+-- generated: 35daef93aa0d
 NS.RegisterNamedMob(161490, {
     name = "Blackbale Flunky",
     subtitle = "Dredger · House Blackbale",
@@ -1889,7 +1849,6 @@ NS.RegisterNamedMob(161490, {
         { "Status", "Killable" },
     },
     summary = [=[Blackbale Flunkies are dredgers located at Briar Gate and Chalice District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -1925,7 +1884,7 @@ NS.RegisterNamedMob(161490, {
 -- === END: 161490 ===
 
 -- === ENTRY: 160537 ===
--- generated: eb6e69d769ef
+-- generated: f8913def3612
 NS.RegisterNamedMob(160537, {
     name = "Blistered Vagrant",
     subtitle = "Ash ghoul",
@@ -1939,7 +1898,6 @@ NS.RegisterNamedMob(160537, {
         { "Status", "Killable" },
     },
     summary = [=[Blistered Vagrants are ash ghouls located in the Ashen Traverse in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330397,
@@ -1953,7 +1911,7 @@ NS.RegisterNamedMob(160537, {
 -- === END: 160537 ===
 
 -- === ENTRY: 160345 ===
--- generated: 6b01b9b81300
+-- generated: cd62032da2aa
 NS.RegisterNamedMob(160345, {
     name = "Blistering Inquisitor",
     subtitle = "Ash ghoul",
@@ -1967,7 +1925,6 @@ NS.RegisterNamedMob(160345, {
         { "Status", "Killable" },
     },
     summary = [=[Blistering Inquisitors are ash ghouls located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330397,
@@ -1997,7 +1954,7 @@ NS.RegisterNamedMob(160345, {
 -- === END: 160345 ===
 
 -- === ENTRY: blistering_ash_ghoul ===
--- generated: 5aacda3d1b69
+-- generated: 2f6e0423b231
 NS.RegisterNamedMob("blistering_ash_ghoul", {
     name = "Blistering Ash Ghoul",
     subtitle = "Ash ghoul",
@@ -2010,7 +1967,6 @@ NS.RegisterNamedMob("blistering_ash_ghoul", {
         { "Location", "Ember Ward, Revendreth" },
     },
     summary = [=[Blistering Ash Ghoul are ash ghouls located in the Ember Ward in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330397,
@@ -2048,7 +2004,7 @@ NS.RegisterNamedMob("blistering_ash_ghoul", {
 -- === END: blistering_ash_ghoul ===
 
 -- === ENTRY: 161488 ===
--- generated: 6a6fd80284f8
+-- generated: 4fa2f00c4c32
 NS.RegisterNamedMob(161488, {
     name = "Blackbale Overseer",
     subtitle = "Stoneborn · House Blackbale",
@@ -2063,7 +2019,6 @@ NS.RegisterNamedMob(161488, {
         { "Status", "Killable" },
     },
     summary = [=[Blackbale Overseers are stoneborn located at Briar Gate and Chalice District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317894,
@@ -2110,7 +2065,7 @@ NS.RegisterNamedMob(161488, {
 -- === END: 161488 ===
 
 -- === ENTRY: 166292 ===
--- generated: 5f7abef2a612
+-- generated: 09f310b5e51a
 NS.RegisterNamedMob(166292, {
     name = "Bog Beast",
     subtitle = "slime giant",
@@ -2125,7 +2080,6 @@ NS.RegisterNamedMob(166292, {
     summary = [=[
         The Bog Beast is a slime giant that can appear at the Blistering Bog in Revendreth. It has a chance to spawn when you toss Primordial Muck back into the bog during Muck It Up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336255,
@@ -2164,7 +2118,7 @@ NS.RegisterNamedMob(166292, {
 -- === END: 166292 ===
 
 -- === ENTRY: 161511 ===
--- generated: 9a876e3b84ab
+-- generated: 44ab1ea8fbdb
 NS.RegisterNamedMob(161511, {
     name = "Lord Blackbale",
     subtitle = "Venthyr · House Blackbale",
@@ -2181,7 +2135,6 @@ NS.RegisterNamedMob(161511, {
     summary = [=[
         Lord Blackbale is a venthyr located at Chalice District in Revendreth, standing next to Bolt. He is a treasonous leader of the Blackbale house, in league with Maldraxxi forces.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -2214,7 +2167,7 @@ NS.RegisterNamedMob(161511, {
 -- === END: 161511 ===
 
 -- === ENTRY: 161469 ===
--- generated: 0972b3d1c5f7
+-- generated: 76f7ca11b18f
 NS.RegisterNamedMob(161469, {
     name = "Blackbale Racketeer",
     subtitle = "Venthyr · House Blackbale",
@@ -2229,7 +2182,6 @@ NS.RegisterNamedMob(161469, {
         { "Status", "Killable" },
     },
     summary = [=[Blackbale Racketeers are venthyr located at Briar Gate and Chalice District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328970,
@@ -2268,7 +2220,7 @@ NS.RegisterNamedMob(161469, {
 -- === END: 161469 ===
 
 -- === ENTRY: 157504 ===
--- generated: f054e2a33b10
+-- generated: 884ae9c761d1
 NS.RegisterNamedMob(157504, {
     name = "Begrudging Stonewhacker",
     subtitle = "Dredger",
@@ -2282,7 +2234,6 @@ NS.RegisterNamedMob(157504, {
         { "Status", "Killable" },
     },
     summary = [=[Begrudging Stonewhackers are dredgers located at Stalker's Lodge in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316068,
@@ -2313,7 +2264,7 @@ NS.RegisterNamedMob(157504, {
 -- === END: 157504 ===
 
 -- === ENTRY: 161448 ===
--- generated: 37263f1389f3
+-- generated: b3822754a6b9
 NS.RegisterNamedMob(161448, {
     name = "Blackbale Lookout",
     subtitle = "Venthyr · House Blackbale",
@@ -2328,7 +2279,6 @@ NS.RegisterNamedMob(161448, {
         { "Status", "Killable" },
     },
     summary = [=[Blackbale Lookouts are venthyr located at Briar Gate and Chalice District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -2363,7 +2313,7 @@ NS.RegisterNamedMob(161448, {
 -- === END: 161448 ===
 
 -- === ENTRY: 173416 ===
--- generated: 079039c29018
+-- generated: 5ee240a305e7
 NS.RegisterNamedMob(173416, {
     name = "Blistered Hoarder",
     subtitle = "Ash ghoul",
@@ -2379,7 +2329,6 @@ NS.RegisterNamedMob(173416, {
     summary = [=[
         Blistered Hoarder is an ash ghoul located in the Ember Ward's Desiccation in Revendreth. It spawns when a player loots the Smuggled Cache.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330400,
@@ -2399,7 +2348,7 @@ NS.RegisterNamedMob(173416, {
 -- === END: 173416 ===
 
 -- === ENTRY: 170876 ===
--- generated: fdcddaf6fe8a
+-- generated: 8c9d9c334aa4
 NS.RegisterNamedMob(170876, {
     name = "Balthazar",
     subtitle = "Sinrunner · House Briarbane",
@@ -2413,7 +2362,6 @@ NS.RegisterNamedMob(170876, {
         { "Location", "Revendreth" },
     },
     summary = [=[Balthazar is a sinrunner located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333276,
@@ -2427,7 +2375,7 @@ NS.RegisterNamedMob(170876, {
 -- === END: 170876 ===
 
 -- === ENTRY: 164209 ===
--- generated: 8711583c17d4
+-- generated: 62c643b5a4c5
 NS.RegisterNamedMob(164209, {
     name = "Avowed Witness",
     subtitle = "Venthyr · Avowed",
@@ -2442,7 +2390,6 @@ NS.RegisterNamedMob(164209, {
         { "Status", "Killable" },
     },
     summary = [=[Avowed Witnesses are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -2478,7 +2425,7 @@ NS.RegisterNamedMob(164209, {
 -- === END: 164209 ===
 
 -- === ENTRY: 161248 ===
--- generated: a05ee36f9b41
+-- generated: 30f84a654a52
 NS.RegisterNamedMob(161248, {
     name = "Big Shiny",
     subtitle = "Biggun",
@@ -2495,7 +2442,6 @@ NS.RegisterNamedMob(161248, {
     summary = [=[
         Big Shiny is one of the bigguns assisting in the transportation of anima crystals at Death's End in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322978,
@@ -2549,7 +2495,7 @@ NS.RegisterNamedMob(161248, {
 -- === END: 161248 ===
 
 -- === ENTRY: 166651 ===
--- generated: d9866dde4838
+-- generated: 80877dfede94
 NS.RegisterNamedMob(166651, {
     name = "Bladewing Guard",
     subtitle = "Stoneborn",
@@ -2564,7 +2510,6 @@ NS.RegisterNamedMob(166651, {
         { "Status", "Killable" },
     },
     summary = [=[Bladewing Guards are stoneborn located at Witherfall Ruins in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -2585,7 +2530,7 @@ NS.RegisterNamedMob(166651, {
 -- === END: 166651 ===
 
 -- === ENTRY: 166576 ===
--- generated: cf279429d3f5
+-- generated: ec9ae74d45b9
 NS.RegisterNamedMob(166576, {
     name = "Azgar",
     subtitle = "Ashen elemental",
@@ -2603,7 +2548,6 @@ NS.RegisterNamedMob(166576, {
 
         During combat, Azgar will sometimes pop its Smoldering Ward ability, run away, then stop and cast Torrent of Ash.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318255,
@@ -2663,7 +2607,7 @@ NS.RegisterNamedMob(166576, {
 -- === END: 166576 ===
 
 -- === ENTRY: 160846 ===
--- generated: ed8745605770
+-- generated: 85487c3249bf
 NS.RegisterNamedMob(160846, {
     name = "Beleaguered Excavator",
     subtitle = "Dredger",
@@ -2677,7 +2621,6 @@ NS.RegisterNamedMob(160846, {
         { "Status", "Killable" },
     },
     summary = [=[Beleaguered Excavators are dredgers located at Archivam in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313351,
@@ -2691,7 +2634,7 @@ NS.RegisterNamedMob(160846, {
 -- === END: 160846 ===
 
 -- === ENTRY: 170987 ===
--- generated: 6991aae9e64a
+-- generated: 938dcca87387
 NS.RegisterNamedMob(170987, {
     name = "Biting Fiend",
     subtitle = "Stone fiend",
@@ -2707,7 +2650,6 @@ NS.RegisterNamedMob(170987, {
     summary = [=[
         The Biting Fiend is a stone fiend found as one of the various mobs surrounding the Pugilist's Prize at the Blistering Bog in Revendreth. Initially appearing "friendly", upon approaching the treasure, it will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -2721,7 +2663,7 @@ NS.RegisterNamedMob(170987, {
 -- === END: 170987 ===
 
 -- === ENTRY: 166654 ===
--- generated: 11ffc2807c43
+-- generated: cd4663a492c7
 NS.RegisterNamedMob(166654, {
     name = "Briarbane Cavalier",
     subtitle = "Venthyr · House Briarbane",
@@ -2737,7 +2679,6 @@ NS.RegisterNamedMob(166654, {
         { "Status", "Killable" },
     },
     summary = [=[Briarbane Cavaliers are venthyr located at Witherfall Ruins in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -2784,7 +2725,7 @@ NS.RegisterNamedMob(166654, {
 -- === END: 166654 ===
 
 -- === ENTRY: 160847 ===
--- generated: e5fe31a0bbea
+-- generated: 452e15c69c30
 NS.RegisterNamedMob(160847, {
     name = "Examiner Boian",
     subtitle = "Venthyr",
@@ -2798,7 +2739,6 @@ NS.RegisterNamedMob(160847, {
         { "Status", "Killable" },
     },
     summary = [=[Examiner Boian is a venthyr located at Archivam in Revendreth. He works for Sinkeeper Mateo.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328286,
@@ -2831,7 +2771,7 @@ NS.RegisterNamedMob(160847, {
 -- === END: 160847 ===
 
 -- === ENTRY: 165830 ===
--- generated: 2e1401087ce9
+-- generated: ab476a5d55d0
 NS.RegisterNamedMob(165830, {
     name = "Callous Peacekeeper",
     subtitle = "Stoneborn",
@@ -2846,7 +2786,6 @@ NS.RegisterNamedMob(165830, {
         { "Status", "Killable" },
     },
     summary = [=[Callous Peacekeepers are stoneborn located in Caretaker's Manor in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330457,
@@ -2867,7 +2806,7 @@ NS.RegisterNamedMob(165830, {
 -- === END: 165830 ===
 
 -- === ENTRY: carved_cataloger ===
--- generated: 79192b1c6e6a
+-- generated: 760145c70fa5
 NS.RegisterNamedMob("carved_cataloger", {
     name = "Carved Cataloger",
     subtitle = "Stone fiend",
@@ -2880,7 +2819,6 @@ NS.RegisterNamedMob("carved_cataloger", {
         { "Location", "Halls of Atonement, Revendreth" },
     },
     summary = [=[Carved Catalogers are stone fiends located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -2922,7 +2860,7 @@ NS.RegisterNamedMob("carved_cataloger", {
 -- === END: carved_cataloger ===
 
 -- === ENTRY: 166320 ===
--- generated: 6557abb18f11
+-- generated: a6ea59040c6e
 NS.RegisterNamedMob(166320, {
     name = "Bog Dredger",
     subtitle = "Dredger",
@@ -2939,7 +2877,6 @@ NS.RegisterNamedMob(166320, {
     summary = [=[
         Bog Dredgers are dredgers located in the Blistering Bog in Revendreth. They may appear after tossing Primordial Mucks into a pool there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334882,
@@ -3058,7 +2995,7 @@ NS.RegisterNamedMob(169061, {
 -- === END: 169061 ===
 
 -- === ENTRY: 157194 ===
--- generated: 052e6b10f5a7
+-- generated: 74aad4ef0791
 NS.RegisterNamedMob(157194, {
     name = "Boulderfoot",
     subtitle = "Biggun",
@@ -3072,7 +3009,6 @@ NS.RegisterNamedMob(157194, {
         { "Status", "Killable" },
     },
     summary = [=[Boulderfoot is a biggun located at Ember Ward in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322978,
@@ -3119,7 +3055,7 @@ NS.RegisterNamedMob(157194, {
 -- === END: 157194 ===
 
 -- === ENTRY: 161512 ===
--- generated: 87f44479a0d6
+-- generated: ee2de07df635
 NS.RegisterNamedMob(161512, {
     name = "Bolt (biggun)",
     subtitle = "Biggun",
@@ -3133,7 +3069,6 @@ NS.RegisterNamedMob(161512, {
         { "Status", "Killable" },
     },
     summary = [=[Bolt is a biggun located at Chalice District in Revendreth. He is found next to Lord Blackbale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322978,
@@ -3188,7 +3123,7 @@ NS.RegisterNamedMob(161385, {
 -- === END: 161385 ===
 
 -- === ENTRY: 170989 ===
--- generated: b7c0a84e333e
+-- generated: a25938819c3f
 NS.RegisterNamedMob(170989, {
     name = "Bruised Ash Ghoul",
     subtitle = "Ash ghoul",
@@ -3204,7 +3139,6 @@ NS.RegisterNamedMob(170989, {
     summary = [=[
         The Bruised Ash Ghoul is an ash ghoul found as one of the various mobs surrounding the Pugilist's Prize at the Banewood in Revendreth. Initially appearing "friendly", upon approaching the treasure, it will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330399,
@@ -3218,7 +3152,7 @@ NS.RegisterNamedMob(170989, {
 -- === END: 170989 ===
 
 -- === ENTRY: 158895 ===
--- generated: 96bdbf5d74d5
+-- generated: 25dd8f6a3c91
 NS.RegisterNamedMob(158895, {
     name = "Carved Assessor",
     subtitle = "Stone fiend",
@@ -3232,7 +3166,6 @@ NS.RegisterNamedMob(158895, {
         { "Status", "Killable" },
     },
     summary = [=[Carved Assessors are stone fiends located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -3250,7 +3183,7 @@ NS.RegisterNamedMob(158895, {
 -- === END: 158895 ===
 
 -- === ENTRY: 166653 ===
--- generated: 9fd9935dd7ea
+-- generated: 0426f1e201dd
 NS.RegisterNamedMob(166653, {
     name = "Briarbane Footman",
     subtitle = "Venthyr · House Briarbane",
@@ -3266,7 +3199,6 @@ NS.RegisterNamedMob(166653, {
         { "Status", "Killable" },
     },
     summary = [=[Briarbane Footmen are venthyr located at Witherfall Ruins in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328291,
@@ -3313,7 +3245,7 @@ NS.RegisterNamedMob(166653, {
 -- === END: 166653 ===
 
 -- === ENTRY: 166432 ===
--- generated: 71c7111a0ea4
+-- generated: a6ec86ef76e1
 NS.RegisterNamedMob(166432, {
     name = "Briarbane Sentinel",
     subtitle = "Stoneborn · House Briarbane",
@@ -3328,7 +3260,6 @@ NS.RegisterNamedMob(166432, {
         { "Status", "Killable" },
     },
     summary = [=[Briarbane Sentinels are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -3363,7 +3294,7 @@ NS.RegisterNamedMob(166432, {
 -- === END: 166432 ===
 
 -- === ENTRY: bonemauler_alpha ===
--- generated: 236c06ca94fb
+-- generated: 96b87e6468e5
 NS.RegisterNamedMob("bonemauler_alpha", {
     name = "Bonemauler Alpha",
     subtitle = "Darkhound",
@@ -3377,7 +3308,6 @@ NS.RegisterNamedMob("bonemauler_alpha", {
         { "Status", "Killable" },
     },
     summary = [=[Bonemauler Alphas are darkhounds located in the woods of Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330616,
@@ -3422,7 +3352,7 @@ NS.RegisterNamedMob(177555, {
 -- === END: 177555 ===
 
 -- === ENTRY: 179406 ===
--- generated: de5da667739e
+-- generated: e38ceff2a3e1
 NS.RegisterNamedMob(179406, {
     name = "Burden of Wrath",
     subtitle = "Manifestation",
@@ -3438,7 +3368,6 @@ NS.RegisterNamedMob(179406, {
     summary = [=[
         Burdens of Wrath are manifestations that spawn at Dominance Keep in Revendreth during The Big Squeeze.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325846,
@@ -3459,7 +3388,7 @@ NS.RegisterNamedMob(179406, {
 -- === END: 179406 ===
 
 -- === ENTRY: 170976 ===
--- generated: a527ad15c67c
+-- generated: 5298978a3563
 NS.RegisterNamedMob(170976, {
     name = "Carved Courier",
     subtitle = "Stone fiend",
@@ -3473,7 +3402,6 @@ NS.RegisterNamedMob(170976, {
         { "Status", "Killable" },
     },
     summary = [=[Carved Couriers are stone fiends found guarding Stoneborn Satchels in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -3494,7 +3422,7 @@ NS.RegisterNamedMob(170976, {
 -- === END: 170976 ===
 
 -- === ENTRY: 156925 ===
--- generated: 4e9f891e6d76
+-- generated: ce51e89fadb4
 NS.RegisterNamedMob(156925, {
     name = "Carved Curator",
     subtitle = "Stone fiend",
@@ -3508,7 +3436,6 @@ NS.RegisterNamedMob(156925, {
         { "Status", "Killable" },
     },
     summary = [=[Carved Curators are stone fiends found at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -3522,7 +3449,7 @@ NS.RegisterNamedMob(156925, {
 -- === END: 156925 ===
 
 -- === ENTRY: 159458 ===
--- generated: dc14e0001e1a
+-- generated: c1ee7fcd3deb
 NS.RegisterNamedMob(159458, {
     name = "Carved Servant",
     subtitle = "Stone fiend",
@@ -3536,7 +3463,6 @@ NS.RegisterNamedMob(159458, {
         { "Status", "Killable" },
     },
     summary = [=[Carved Servants are stone fiends located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316244,
@@ -3581,7 +3507,7 @@ NS.RegisterNamedMob(159458, {
 -- === END: 159458 ===
 
 -- === ENTRY: 161294 ===
--- generated: 3f23c7f7531d
+-- generated: c2f470043d43
 NS.RegisterNamedMob(161294, {
     name = "Carved Sniffer",
     subtitle = "Gargon",
@@ -3595,7 +3521,6 @@ NS.RegisterNamedMob(161294, {
         { "Status", "Killable" },
     },
     summary = [=[Carved Sniffers are gargon located at Death's End in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -3616,7 +3541,7 @@ NS.RegisterNamedMob(161294, {
 -- === END: 161294 ===
 
 -- === ENTRY: 156263 ===
--- generated: e5ca5c403b82
+-- generated: 7c4e7f1bdcd3
 NS.RegisterNamedMob(156263, {
     name = "Carved Sycophant",
     subtitle = "Stone fiend",
@@ -3631,7 +3556,6 @@ NS.RegisterNamedMob(156263, {
         { "Status", "Killable" },
     },
     summary = [=[Carved Sycophants are stone fiends located in the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -3662,7 +3586,7 @@ NS.RegisterNamedMob(156263, {
 -- === END: 156263 ===
 
 -- === ENTRY: 167497 ===
--- generated: 355bdaaa7aa6
+-- generated: c409fb3273ab
 NS.RegisterNamedMob(167497, {
     name = "Carved Intimidator",
     subtitle = "Gargon",
@@ -3677,7 +3601,6 @@ NS.RegisterNamedMob(167497, {
         { "Status", "Killable" },
     },
     summary = [=[Carved Intimidators are gargon located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -3695,7 +3618,7 @@ NS.RegisterNamedMob(167497, {
 -- === END: 167497 ===
 
 -- === ENTRY: 161621 ===
--- generated: 1c5a395a5b6b
+-- generated: b4086a8db706
 NS.RegisterNamedMob(161621, {
     name = "Chalice Courier",
     subtitle = "Stone fiend",
@@ -3709,7 +3632,6 @@ NS.RegisterNamedMob(161621, {
         { "Status", "Killable" },
     },
     summary = [=[Chalice Couriers are stone fiends located in the Chalice District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -3745,7 +3667,7 @@ NS.RegisterNamedMob(161621, {
 -- === END: 161621 ===
 
 -- === ENTRY: carved_tracker ===
--- generated: 7e148c150e9e
+-- generated: 865bb0447fb0
 NS.RegisterNamedMob("carved_tracker", {
     name = "Carved Tracker",
     subtitle = "Gargon",
@@ -3759,7 +3681,6 @@ NS.RegisterNamedMob("carved_tracker", {
         { "Status", "Killable" },
     },
     summary = [=[Carved Trackers are gargon located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -3781,7 +3702,7 @@ NS.RegisterNamedMob("carved_tracker", {
 -- === END: carved_tracker ===
 
 -- === ENTRY: 159883 ===
--- generated: 686e3586c4bc
+-- generated: fde44981769e
 NS.RegisterNamedMob(159883, {
     name = "Chancellor Codrin",
     subtitle = "Venthyr · House Darkvein",
@@ -3796,7 +3717,6 @@ NS.RegisterNamedMob(159883, {
         { "Status", "Killable" },
     },
     summary = [=[Chancellor Codrin is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -3831,7 +3751,7 @@ NS.RegisterNamedMob(159883, {
 -- === END: 159883 ===
 
 -- === ENTRY: 160658 ===
--- generated: 0f08e8266d8d
+-- generated: dee05279cb29
 NS.RegisterNamedMob(160658, {
     name = "Duchess Catina",
     subtitle = "Venthyr · Court of Harvesters, House Sinfang",
@@ -3844,7 +3764,6 @@ NS.RegisterNamedMob(160658, {
         { "Affiliation", "Court of Harvesters, House Sinfang" },
     },
     summary = [=[Duchess Catina is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -3949,7 +3868,7 @@ NS.RegisterNamedMob("chalice_dredger", {
 -- === END: chalice_dredger ===
 
 -- === ENTRY: 169104 ===
--- generated: db3282effb85
+-- generated: cabec61af0db
 NS.RegisterNamedMob(169104, {
     name = "Chiseled Bandog",
     subtitle = "Gargon",
@@ -3963,7 +3882,6 @@ NS.RegisterNamedMob(169104, {
         { "Status", "Killable" },
     },
     summary = [=[Chiseled Bandogs are gargon located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -3977,7 +3895,7 @@ NS.RegisterNamedMob(169104, {
 -- === END: 169104 ===
 
 -- === ENTRY: 157869 ===
--- generated: 9c8a768e9dde
+-- generated: 35846660e056
 NS.RegisterNamedMob(157869, {
     name = "Charthox",
     subtitle = "Devourer",
@@ -3992,7 +3910,6 @@ NS.RegisterNamedMob(157869, {
         { "Status", "Killable" },
     },
     summary = [=[Charthox is a devourer located in Dredgewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -4051,7 +3968,7 @@ NS.RegisterNamedMob(161064, {
 -- === END: 161064 ===
 
 -- === ENTRY: 161195 ===
--- generated: 3a2c17a9b7c7
+-- generated: 45284f378fbd
 NS.RegisterNamedMob(161195, {
     name = "Chalice Resident",
     subtitle = "Venthyr",
@@ -4066,7 +3983,6 @@ NS.RegisterNamedMob(161195, {
         { "Status", "Killable" },
     },
     summary = [=[Chalice Residents are venthyr located in the Chalice District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338796,
@@ -4151,7 +4067,7 @@ NS.RegisterNamedMob(161195, {
 -- === END: 161195 ===
 
 -- === ENTRY: 170985 ===
--- generated: 1c1afb54b829
+-- generated: 5168ab81fc15
 NS.RegisterNamedMob(170985, {
     name = "Carved Hooligan",
     subtitle = "Stone fiend",
@@ -4167,7 +4083,6 @@ NS.RegisterNamedMob(170985, {
     summary = [=[
         Carved Hooligans are stone fiends found among the various mobs surrounding the Pugilist's Prizes at the Catacombs of Regret and Pridefall Hamlet in Revendreth. Initially appearing "friendly", upon approaching the treasures, they will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -4188,7 +4103,7 @@ NS.RegisterNamedMob(170985, {
 -- === END: 170985 ===
 
 -- === ENTRY: 156750 ===
--- generated: ac31b96f89c5
+-- generated: 66eb79171327
 NS.RegisterNamedMob(156750, {
     name = "Carved Lookout",
     subtitle = "Stone fiend",
@@ -4204,7 +4119,6 @@ NS.RegisterNamedMob(156750, {
     summary = [=[
         Carved Lookouts are stone fiends found at the Grand Palisade and Penance Bridge in Revendreth during I Don't Get My Hands Dirty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -4222,7 +4136,7 @@ NS.RegisterNamedMob(156750, {
 -- === END: 156750 ===
 
 -- === ENTRY: 168296 ===
--- generated: a5383a3cac5a
+-- generated: bd034e93cc62
 NS.RegisterNamedMob(168296, {
     name = "Carved Fiend",
     subtitle = "Stone fiend",
@@ -4239,7 +4153,6 @@ NS.RegisterNamedMob(168296, {
     summary = [=[
         Carved Fiends are stone fiends found at the Briar Gate, Chalice District, and Grand Palisade in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -4253,7 +4166,7 @@ NS.RegisterNamedMob(168296, {
 -- === END: 168296 ===
 
 -- === ENTRY: 157562 ===
--- generated: e405c61fc29f
+-- generated: ac5ff6736eba
 NS.RegisterNamedMob(157562, {
     name = "Carved Messenger",
     subtitle = "Stone fiend",
@@ -4269,7 +4182,6 @@ NS.RegisterNamedMob(157562, {
     summary = [=[
         Carved Messenger are stone fiends found flying in groups of three at the Banewood in Revendreth. After reaching the end of their path, they will despawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -4287,7 +4199,7 @@ NS.RegisterNamedMob(157562, {
 -- === END: 157562 ===
 
 -- === ENTRY: 157195 ===
--- generated: 9e7914c48e03
+-- generated: 25db4eae003a
 NS.RegisterNamedMob(157195, {
     name = "Carved Taunter",
     subtitle = "Stone fiend",
@@ -4303,7 +4215,6 @@ NS.RegisterNamedMob(157195, {
     summary = [=[
         Carved Taunters are stone fiends found flying underneath the gate at at the Ember Ward in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -4317,7 +4228,7 @@ NS.RegisterNamedMob(157195, {
 -- === END: 157195 ===
 
 -- === ENTRY: 161340 ===
--- generated: dfa47fb23713
+-- generated: 46bbaffc825b
 NS.RegisterNamedMob(161340, {
     name = "Confined Repenter",
     subtitle = "Wraith",
@@ -4331,7 +4242,6 @@ NS.RegisterNamedMob(161340, {
         { "Status", "Killable" },
     },
     summary = [=[Confined Repenters are wraiths found inside the Curator's Crypt in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321525,
@@ -4371,7 +4281,7 @@ NS.RegisterNamedMob(173544, {
 -- === END: 173544 ===
 
 -- === ENTRY: 165831 ===
--- generated: 1078460982c3
+-- generated: be4c9e533ce5
 NS.RegisterNamedMob(165831, {
     name = "Cruel Collector",
     subtitle = "Stoneborn",
@@ -4386,7 +4296,6 @@ NS.RegisterNamedMob(165831, {
         { "Status", "Killable" },
     },
     summary = [=[Cruel Collectors are stoneborn located at the Caretaker's Manor in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316954,
@@ -4449,7 +4358,7 @@ NS.RegisterNamedMob(162301, {
 -- === END: 162301 ===
 
 -- === ENTRY: 161348 ===
--- generated: 66446666b7d2
+-- generated: 27ee82d1d3ea
 NS.RegisterNamedMob(161348, {
     name = "Darkwall Suppresser",
     subtitle = "Gargon",
@@ -4464,7 +4373,6 @@ NS.RegisterNamedMob(161348, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwall Suppressers are gargon located at Darkwall Tower in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -4482,7 +4390,7 @@ NS.RegisterNamedMob(161348, {
 -- === END: 161348 ===
 
 -- === ENTRY: 161646 ===
--- generated: f0f7962f631d
+-- generated: df70d2e65d3d
 NS.RegisterNamedMob(161646, {
     name = "Lady Daniela",
     subtitle = "Venthyr · House Briarbane",
@@ -4499,7 +4407,6 @@ NS.RegisterNamedMob(161646, {
     summary = [=[
         Lady Daniela is a venthyr located at the Briarbane Stables in Revendreth. She can be found talking with Lord Silviu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -4513,7 +4420,7 @@ NS.RegisterNamedMob(161646, {
 -- === END: 161646 ===
 
 -- === ENTRY: 161333 ===
--- generated: 1f02df27841d
+-- generated: c954d9314c07
 NS.RegisterNamedMob(161333, {
     name = "Darkwall Betrayer",
     subtitle = "Venthyr",
@@ -4527,7 +4434,6 @@ NS.RegisterNamedMob(161333, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwall Betrayers are venthyr located at Darkwall Tower in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331923,
@@ -4569,7 +4475,7 @@ NS.RegisterNamedMob(161333, {
 -- === END: 161333 ===
 
 -- === ENTRY: 161620 ===
--- generated: 48a34b9b241c
+-- generated: 71aab1f8f711
 NS.RegisterNamedMob(161620, {
     name = "Lord Darion",
     subtitle = "Venthyr · House Redelav",
@@ -4584,7 +4490,6 @@ NS.RegisterNamedMob(161620, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Darion is a venthyr located in the Redelav Hall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -4612,7 +4517,7 @@ NS.RegisterNamedMob(161620, {
 -- === END: 161620 ===
 
 -- === ENTRY: craven_corinth ===
--- generated: 065c86d4e041
+-- generated: 76ea472d6107
 NS.RegisterNamedMob("craven_corinth", {
     name = "Craven Corinth",
     subtitle = "Ash ghoul · The Ascended",
@@ -4626,7 +4531,6 @@ NS.RegisterNamedMob("craven_corinth", {
         { "Location", "Revendreth" },
     },
     summary = [=[Craven Corinth is an ash ghoul located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339708,
@@ -4680,7 +4584,7 @@ NS.RegisterNamedMob("craven_corinth", {
 -- === END: craven_corinth ===
 
 -- === ENTRY: 173390 ===
--- generated: 466c5cfa1dfa
+-- generated: 2fa16fd56463
 NS.RegisterNamedMob(173390, {
     name = "Decaying Skeleton",
     subtitle = "Skeleton",
@@ -4695,7 +4599,6 @@ NS.RegisterNamedMob(173390, {
     summary = [=[
         Decaying Skeletons can be found all over the floor of a Forgotten Chamber in Revendreth. Each of the nearby Bonebind Traps will bring up to two skeletons to life when stepped on.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318773,
@@ -4730,7 +4633,7 @@ NS.RegisterNamedMob(168909, {
 -- === END: 168909 ===
 
 -- === ENTRY: 158165 ===
--- generated: e6271e938a54
+-- generated: 431c27ee4c59
 NS.RegisterNamedMob(158165, {
     name = "Costel",
     subtitle = "Venthyr",
@@ -4744,7 +4647,6 @@ NS.RegisterNamedMob(158165, {
         { "Status", "Killable" },
     },
     summary = [=[Costel is a venthyr located in Costel's Hideout in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -4777,7 +4679,7 @@ NS.RegisterNamedMob(158165, {
 -- === END: 158165 ===
 
 -- === ENTRY: 160848 ===
--- generated: 1dd8d88a1adf
+-- generated: ab2a011d4de3
 NS.RegisterNamedMob(160848, {
     name = "Examiner Daciana",
     subtitle = "Venthyr",
@@ -4790,7 +4692,6 @@ NS.RegisterNamedMob(160848, {
         { "Location", "Archivam, Revendreth" },
     },
     summary = [=[Examiner Daciana is a venthyr located at Archivam in Revendreth. She works for Sinkeeper Mateo.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -4823,7 +4724,7 @@ NS.RegisterNamedMob(160848, {
 -- === END: 160848 ===
 
 -- === ENTRY: 161345 ===
--- generated: 71ab42691429
+-- generated: 3a4362d7f38b
 NS.RegisterNamedMob(161345, {
     name = "Darkwall Demolisher",
     subtitle = "Venthyr",
@@ -4837,7 +4738,6 @@ NS.RegisterNamedMob(161345, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwall Demolishers are venthyr located at Darkwall Tower in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329415,
@@ -4868,7 +4768,7 @@ NS.RegisterNamedMob(161345, {
 -- === END: 161345 ===
 
 -- === ENTRY: 161344 ===
--- generated: 6bf52b99d89e
+-- generated: 2e54cddf0246
 NS.RegisterNamedMob(161344, {
     name = "Darkwall Vandal",
     subtitle = "Venthyr",
@@ -4882,7 +4782,6 @@ NS.RegisterNamedMob(161344, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwall Vandals are venthyr located at Darkwall Tower in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -4921,7 +4820,7 @@ NS.RegisterNamedMob(161344, {
 -- === END: 161344 ===
 
 -- === ENTRY: 159155 ===
--- generated: 7924db0c4cd6
+-- generated: df35cc524917
 NS.RegisterNamedMob(159155, {
     name = "High Inquisitor Dacian",
     subtitle = "Venthyr",
@@ -4939,7 +4838,6 @@ NS.RegisterNamedMob(159155, {
 
         To fight him, High Inquisitor Dacian's Sinstone is needed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339905,
@@ -5023,7 +4921,7 @@ NS.RegisterNamedMob(159155, {
 -- === END: 159155 ===
 
 -- === ENTRY: 175094 ===
--- generated: c84536c08cc6
+-- generated: 0ddfe8bd41ee
 NS.RegisterNamedMob(175094, {
     name = "Congealed Ash",
     subtitle = "Ooze",
@@ -5037,7 +4935,6 @@ NS.RegisterNamedMob(175094, {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Ash is an ooze located in Cinderwall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340294,
@@ -5062,7 +4959,7 @@ NS.RegisterNamedMob(175094, {
 -- === END: 175094 ===
 
 -- === ENTRY: confirmed_dredger ===
--- generated: dc6234affa8d
+-- generated: fe6e81a05e72
 NS.RegisterNamedMob("confirmed_dredger", {
     name = "Confirmed Dredger",
     subtitle = "Dredger",
@@ -5076,7 +4973,6 @@ NS.RegisterNamedMob("confirmed_dredger", {
         { "Status", "Killable" },
     },
     summary = [=[Confirmed Dredgers are dredgers located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -5135,7 +5031,7 @@ NS.RegisterNamedMob(168212, {
 -- === END: 168212 ===
 
 -- === ENTRY: crazed_ash_ghoul ===
--- generated: 8ba4b17df6be
+-- generated: d3a34474e683
 NS.RegisterNamedMob("crazed_ash_ghoul", {
     name = "Crazed Ash Ghoul",
     subtitle = "Ash ghoul",
@@ -5148,7 +5044,6 @@ NS.RegisterNamedMob("crazed_ash_ghoul", {
         { "Location", "Ember Ward, Revendreth" },
     },
     summary = [=[Crazed Ash Ghoul are ash ghouls located in the Ember Ward in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330398,
@@ -5227,7 +5122,7 @@ NS.RegisterNamedMob(179549, {
 -- === END: 179549 ===
 
 -- === ENTRY: depraved_soulflayer ===
--- generated: 1dc724868eca
+-- generated: a9995d5ba3bf
 NS.RegisterNamedMob("depraved_soulflayer", {
     name = "Depraved Soulflayer",
     subtitle = "Venthyr",
@@ -5243,7 +5138,6 @@ NS.RegisterNamedMob("depraved_soulflayer", {
     summary = [=[
         Depraved Soulflayers are venthyr located at the Halls of Atonement in Revendreth. They can be found draining anima from Abused Souls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310765,
@@ -5292,7 +5186,7 @@ NS.RegisterNamedMob("depraved_soulflayer", {
 -- === END: depraved_soulflayer ===
 
 -- === ENTRY: devourer_mite ===
--- generated: d47710cdc9ad
+-- generated: e0cb83492c9e
 NS.RegisterNamedMob("devourer_mite", {
     name = "Devourer Mite",
     subtitle = "Devourer",
@@ -5308,7 +5202,6 @@ NS.RegisterNamedMob("devourer_mite", {
     summary = [=[
         Devourer Mites are devourers located in the Endmire in Revendreth. They are also seen in Tazavesh, the Veiled Market.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -5333,7 +5226,7 @@ NS.RegisterNamedMob("devourer_mite", {
 -- === END: devourer_mite ===
 
 -- === ENTRY: 156909 ===
--- generated: 9cb920380e09
+-- generated: efb02f4620f3
 NS.RegisterNamedMob(156909, {
     name = "Depraved Guarantor",
     subtitle = "Venthyr",
@@ -5348,7 +5241,6 @@ NS.RegisterNamedMob(156909, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Guarantors are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346992,
@@ -5404,7 +5296,7 @@ NS.RegisterNamedMob(156909, {
 -- === END: 156909 ===
 
 -- === ENTRY: 158893 ===
--- generated: 45b134a7f393
+-- generated: 8a446e3a34bd
 NS.RegisterNamedMob(158893, {
     name = "Depraved Tutor",
     subtitle = "Venthyr",
@@ -5419,7 +5311,6 @@ NS.RegisterNamedMob(158893, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Tutors are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -5453,7 +5344,7 @@ NS.RegisterNamedMob(158893, {
 -- === END: 158893 ===
 
 -- === ENTRY: 160297 ===
--- generated: 11013124af28
+-- generated: 04cbd351cd3b
 NS.RegisterNamedMob(160297, {
     name = "Depraved Soulcollector",
     subtitle = "Venthyr",
@@ -5468,7 +5359,6 @@ NS.RegisterNamedMob(160297, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Soulcollectors are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -5493,7 +5383,7 @@ NS.RegisterNamedMob(160297, {
 -- === END: 160297 ===
 
 -- === ENTRY: depraved_cryptkeeper ===
--- generated: b85eb0929697
+-- generated: a941441ae42b
 NS.RegisterNamedMob("depraved_cryptkeeper", {
     name = "Depraved Cryptkeeper",
     subtitle = "Venthyr",
@@ -5507,7 +5397,6 @@ NS.RegisterNamedMob("depraved_cryptkeeper", {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Cryptkeepers are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346992,
@@ -5561,7 +5450,7 @@ NS.RegisterNamedMob("depraved_cryptkeeper", {
 -- === END: depraved_cryptkeeper ===
 
 -- === ENTRY: 156261 ===
--- generated: c0abbdf31a14
+-- generated: a28ca8248c7d
 NS.RegisterNamedMob(156261, {
     name = "Depraved Interrogator",
     subtitle = "Venthyr",
@@ -5576,7 +5465,6 @@ NS.RegisterNamedMob(156261, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Interrogators are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328970,
@@ -5619,7 +5507,7 @@ NS.RegisterNamedMob(156261, {
 -- === END: 156261 ===
 
 -- === ENTRY: 158928 ===
--- generated: 9c61898fe942
+-- generated: 8e2c4bdf087e
 NS.RegisterNamedMob(158928, {
     name = "Depraved Witness",
     subtitle = "Venthyr",
@@ -5634,7 +5522,6 @@ NS.RegisterNamedMob(158928, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Witnesses are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -5668,7 +5555,7 @@ NS.RegisterNamedMob(158928, {
 -- === END: 158928 ===
 
 -- === ENTRY: 159027 ===
--- generated: 30338ea4dc73
+-- generated: 3cff5ac676d9
 NS.RegisterNamedMob(159027, {
     name = "Depraved Stalker",
     subtitle = "Venthyr",
@@ -5682,7 +5569,6 @@ NS.RegisterNamedMob(159027, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Stalkers are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329299,
@@ -5729,7 +5615,7 @@ NS.RegisterNamedMob(159027, {
 -- === END: 159027 ===
 
 -- === ENTRY: 156910 ===
--- generated: 9ccb0c467b4e
+-- generated: 60aacf1accb6
 NS.RegisterNamedMob(156910, {
     name = "Depraved Seer",
     subtitle = "Venthyr",
@@ -5744,7 +5630,6 @@ NS.RegisterNamedMob(156910, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Seers are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -5796,7 +5681,7 @@ NS.RegisterNamedMob(156910, {
 -- === END: 156910 ===
 
 -- === ENTRY: 158908 ===
--- generated: 21d8e920f95e
+-- generated: 251508656da8
 NS.RegisterNamedMob(158908, {
     name = "Depraved Usher",
     subtitle = "Venthyr",
@@ -5810,7 +5695,6 @@ NS.RegisterNamedMob(158908, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Ushers are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328970,
@@ -5849,7 +5733,7 @@ NS.RegisterNamedMob(158908, {
 -- === END: 158908 ===
 
 -- === ENTRY: 156911 ===
--- generated: 675a9789a411
+-- generated: c985a73d5f22
 NS.RegisterNamedMob(156911, {
     name = "Depraved Carver",
     subtitle = "Venthyr",
@@ -5866,7 +5750,6 @@ NS.RegisterNamedMob(156911, {
     summary = [=[
         Depraved Carvers are venthyr located at the Halls of Atonement in Revendreth. Some are accompanied by Carved Intimidators.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -5921,7 +5804,7 @@ NS.RegisterNamedMob(156911, {
 -- === END: 156911 ===
 
 -- === ENTRY: 156255 ===
--- generated: 7d31eaa15f1d
+-- generated: 4175495560ae
 NS.RegisterNamedMob(156255, {
     name = "Depraved Archivist",
     subtitle = "Venthyr",
@@ -5936,7 +5819,6 @@ NS.RegisterNamedMob(156255, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Archivists are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346992,
@@ -5979,7 +5861,7 @@ NS.RegisterNamedMob(156255, {
 -- === END: 156255 ===
 
 -- === ENTRY: 158902 ===
--- generated: ad9a2c376262
+-- generated: a1dbec46d02a
 NS.RegisterNamedMob(158902, {
     name = "Depraved Absolutist",
     subtitle = "Venthyr",
@@ -5993,7 +5875,6 @@ NS.RegisterNamedMob(158902, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Absolutists are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -6043,7 +5924,7 @@ NS.RegisterNamedMob(158902, {
 -- === END: 158902 ===
 
 -- === ENTRY: 159070 ===
--- generated: 3f4d7fdde5e4
+-- generated: d6c53300b28e
 NS.RegisterNamedMob(159070, {
     name = "Depraved Soul",
     subtitle = "Wraith",
@@ -6058,7 +5939,6 @@ NS.RegisterNamedMob(159070, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Souls are wraiths located in the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321525,
@@ -6107,7 +5987,7 @@ NS.RegisterNamedMob(158927, {
 -- === END: 158927 ===
 
 -- === ENTRY: 176125 ===
--- generated: c550f71b7a57
+-- generated: 29479cadea75
 NS.RegisterNamedMob(176125, {
     name = "Depraved Tormentor",
     subtitle = "Venthyr",
@@ -6122,7 +6002,6 @@ NS.RegisterNamedMob(176125, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Tormentors are venthyr located in the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -6178,7 +6057,7 @@ NS.RegisterNamedMob(176125, {
 -- === END: 176125 ===
 
 -- === ENTRY: 156264 ===
--- generated: 940ec3f2b260
+-- generated: c1b74e7e214d
 NS.RegisterNamedMob(156264, {
     name = "Depraved Epicure",
     subtitle = "Venthyr",
@@ -6193,7 +6072,6 @@ NS.RegisterNamedMob(156264, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Epicures are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -6225,7 +6103,7 @@ NS.RegisterNamedMob(156264, {
 -- === END: 156264 ===
 
 -- === ENTRY: 156256 ===
--- generated: 99ce411628a3
+-- generated: 50db2d2ad6a5
 NS.RegisterNamedMob(156256, {
     name = "Depraved Notary",
     subtitle = "Venthyr",
@@ -6240,7 +6118,6 @@ NS.RegisterNamedMob(156256, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Notaries are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328414,
@@ -6278,7 +6155,7 @@ NS.RegisterNamedMob(156256, {
 -- === END: 156256 ===
 
 -- === ENTRY: depraved_caregiver ===
--- generated: 86faf32bdc8d
+-- generated: 694a72653acb
 NS.RegisterNamedMob("depraved_caregiver", {
     name = "Depraved Caregiver",
     subtitle = "Venthyr",
@@ -6292,7 +6169,6 @@ NS.RegisterNamedMob("depraved_caregiver", {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Caregivers are venthyr located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346992,
@@ -6350,7 +6226,7 @@ NS.RegisterNamedMob("depraved_caregiver", {
 -- === END: depraved_caregiver ===
 
 -- === ENTRY: 159104 ===
--- generated: 8e8de7c11bd9
+-- generated: 15bffea14832
 NS.RegisterNamedMob(159104, {
     name = "Dominance Dreadblade",
     subtitle = "Venthyr",
@@ -6366,7 +6242,6 @@ NS.RegisterNamedMob(159104, {
     summary = [=[
         Dominance Dreadblades are venthyr located in Dominance Keep in Revendreth. Some are disguised Dreadlord Infiltrators.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329395,
@@ -6418,7 +6293,7 @@ NS.RegisterNamedMob(159104, {
 -- === END: 159104 ===
 
 -- === ENTRY: 158583 ===
--- generated: 05846239a696
+-- generated: 2604c818b02d
 NS.RegisterNamedMob(158583, {
     name = "Dominated Citizen",
     subtitle = "Venthyr",
@@ -6432,7 +6307,6 @@ NS.RegisterNamedMob(158583, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Citizens are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -6451,7 +6325,7 @@ NS.RegisterNamedMob(158583, {
 -- === END: 158583 ===
 
 -- === ENTRY: 159178 ===
--- generated: ed2673d99100
+-- generated: b0f34f51d8e2
 NS.RegisterNamedMob(159178, {
     name = "Dire Evedweller",
     subtitle = "Dredbat",
@@ -6465,7 +6339,6 @@ NS.RegisterNamedMob(159178, {
         { "Status", "Killable" },
     },
     summary = [=[Dire Evedwellers are dredbats flying above Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330391,
@@ -6498,7 +6371,7 @@ NS.RegisterNamedMob(159178, {
 -- === END: 159178 ===
 
 -- === ENTRY: dreadlord_infiltrator ===
--- generated: 1bf08c5c62cb
+-- generated: 4b60e32de1b8
 NS.RegisterNamedMob("dreadlord_infiltrator", {
     name = "Dreadlord Infiltrator",
     subtitle = "Nathrezim",
@@ -6514,7 +6387,6 @@ NS.RegisterNamedMob("dreadlord_infiltrator", {
     summary = [=[
         Dreadlord Infiltrators are disguised nathrezim located in Dominance Keep of Revendreth during the Chains of Domination campaign. Baroness Vashj tasks the Maw Walker with finding and defeating the dreadlords masquerading as Dominance Soulbenders and Dominance Dreadblades by using the Orb of Revelation during Spy vs Spy, and Prince Renathal inside the Sinfall asks the same in The "Unwelcome" Guests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353573,
@@ -6534,7 +6406,7 @@ NS.RegisterNamedMob("dreadlord_infiltrator", {
 -- === END: dreadlord_infiltrator ===
 
 -- === ENTRY: 167464 ===
--- generated: ecdaff686775
+-- generated: de02e429678a
 NS.RegisterNamedMob(167464, {
     name = "Grand Arcanist Dimitri",
     subtitle = "Venthyr",
@@ -6550,7 +6422,6 @@ NS.RegisterNamedMob(167464, {
     summary = [=[
         Grand Arcanist Dimitri is a venthyr located in a building in the Shrouded Asylum in Revendreth. The four nearby Shrouded Ritualists have to be killed to make Dimitri attackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -6607,7 +6478,7 @@ NS.RegisterNamedMob(167464, {
 -- === END: 167464 ===
 
 -- === ENTRY: 160385 ===
--- generated: 9b17bd4b7288
+-- generated: d52934fc1af4
 NS.RegisterNamedMob(160385, {
     name = "Soulstalker Doina",
     subtitle = "Venthyr",
@@ -6624,7 +6495,6 @@ NS.RegisterNamedMob(160385, {
     summary = [=[
         Soulstalker Doina is a venthyr located in the Chalice District in Revendreth. She is fought three times. Each time she is damaged to a certain point, she will escape through an Obscured Mirror. When fought in the Endmire, she will appear with a Shackled Gorger.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329825,
@@ -6675,7 +6545,7 @@ NS.RegisterNamedMob(160385, {
 -- === END: 160385 ===
 
 -- === ENTRY: 164198 ===
--- generated: 9718ccb47d59
+-- generated: 0fa806d0bd24
 NS.RegisterNamedMob(164198, {
     name = "Doom (gargon)",
     subtitle = "Gargon",
@@ -6689,7 +6559,6 @@ NS.RegisterNamedMob(164198, {
         { "Status", "Killable" },
     },
     summary = [=[Doom is a gargon located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329987,
@@ -6717,7 +6586,7 @@ NS.RegisterNamedMob(164198, {
 -- === END: 164198 ===
 
 -- === ENTRY: 173820 ===
--- generated: ad0b6aafdd1e
+-- generated: e00cf0b43b02
 NS.RegisterNamedMob(173820, {
     name = "Disturbed Mite",
     subtitle = "Devourer",
@@ -6731,7 +6600,6 @@ NS.RegisterNamedMob(173820, {
         { "Status", "Killable" },
     },
     summary = [=[Disturbed Mites are devourers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -6761,7 +6629,7 @@ NS.RegisterNamedMob(173820, {
 -- === END: 173820 ===
 
 -- === ENTRY: 159106 ===
--- generated: 9b273534f651
+-- generated: e19e1109e487
 NS.RegisterNamedMob(159106, {
     name = "Dominance Soulbender",
     subtitle = "Venthyr",
@@ -6777,7 +6645,6 @@ NS.RegisterNamedMob(159106, {
     summary = [=[
         Dominance Soulbenders are venthyr located at Dominance Keep in Revendreth. Some are disguised Dreadlord Infiltrators.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -6820,7 +6687,7 @@ NS.RegisterNamedMob(159106, {
 -- === END: 159106 ===
 
 -- === ENTRY: 170950 ===
--- generated: fd960316581b
+-- generated: 7f9e8f252201
 NS.RegisterNamedMob(170950, {
     name = "Dredger Clubfighter",
     subtitle = "Dredger",
@@ -6836,7 +6703,6 @@ NS.RegisterNamedMob(170950, {
     summary = [=[
         Dredger Clubfighters are dredgers found among the various mobs surrounding the Pugilist's Prizes at the Catacombs of Regret and Pridefall Hamlet in Revendreth. Initially appearing "friendly", upon approaching the treasures, they will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -6855,7 +6721,7 @@ NS.RegisterNamedMob(170950, {
 -- === END: 170950 ===
 
 -- === ENTRY: 155795 ===
--- generated: 6d33c7f5fc71
+-- generated: 7aa0a5f5c066
 NS.RegisterNamedMob(155795, {
     name = "Dread Crawler",
     subtitle = "Spider",
@@ -6870,7 +6736,6 @@ NS.RegisterNamedMob(155795, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Crawlers are spiders located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330595,
@@ -6897,7 +6762,7 @@ NS.RegisterNamedMob(155795, {
 -- === END: 155795 ===
 
 -- === ENTRY: 169840 ===
--- generated: c625f7ce1035
+-- generated: 70891b82b13c
 NS.RegisterNamedMob(169840, {
     name = "Dread Spinner",
     subtitle = "Spider",
@@ -6911,7 +6776,6 @@ NS.RegisterNamedMob(169840, {
         { "Status", "Killable" },
     },
     summary = [=[The Dread Spinner is a spider found inside a Forgotten Chamber in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330595,
@@ -6930,7 +6794,7 @@ NS.RegisterNamedMob(169840, {
 -- === END: 169840 ===
 
 -- === ENTRY: 155589 ===
--- generated: da0dde2f037f
+-- generated: 6974a0c3ce9d
 NS.RegisterNamedMob(155589, {
     name = "Dread Gorger",
     subtitle = "Devourer",
@@ -6945,7 +6809,6 @@ NS.RegisterNamedMob(155589, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Gorgers are devourers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -6986,7 +6849,7 @@ NS.RegisterNamedMob(155589, {
 -- === END: 155589 ===
 
 -- === ENTRY: 161274 ===
--- generated: bb6b9e0cc88f
+-- generated: 6ecfee58fbd6
 NS.RegisterNamedMob(161274, {
     name = "District Aristocrat",
     subtitle = "Venthyr",
@@ -7000,7 +6863,6 @@ NS.RegisterNamedMob(161274, {
         { "Status", "Killable" },
     },
     summary = [=[District Aristocrats are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338796,
@@ -7066,7 +6928,7 @@ NS.RegisterNamedMob(161274, {
 -- === END: 161274 ===
 
 -- === ENTRY: 164576 ===
--- generated: d803b3900d76
+-- generated: e53703d665a2
 NS.RegisterNamedMob(164576, {
     name = "Dorian",
     subtitle = "Venthyr",
@@ -7080,7 +6942,6 @@ NS.RegisterNamedMob(164576, {
         { "Status", "Killable" },
     },
     summary = [=[Dorian is a venthyr located in Costel's Hideout in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -7102,7 +6963,7 @@ NS.RegisterNamedMob(164576, {
 -- === END: 164576 ===
 
 -- === ENTRY: 163966 ===
--- generated: 0f205a607e1e
+-- generated: 07773e740374
 NS.RegisterNamedMob(163966, {
     name = "Dread Siphonist",
     subtitle = "Venthyr",
@@ -7118,7 +6979,6 @@ NS.RegisterNamedMob(163966, {
     summary = [=[
         Honored Siphonists are venthyr located in the Menagerie of the Master in Revendreth during The Master of Lies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318344,
@@ -7199,7 +7059,7 @@ NS.RegisterNamedMob(169841, {
 -- === END: 169841 ===
 
 -- === ENTRY: 170079 ===
--- generated: 15c7e9f213e8
+-- generated: b14b157ba751
 NS.RegisterNamedMob(170079, {
     name = "Edgar the Collector",
     subtitle = "Venthyr",
@@ -7213,7 +7073,6 @@ NS.RegisterNamedMob(170079, {
         { "Status", "Killable" },
     },
     summary = [=[Edgar the Collector is a venthyr located in the Chalice District in Revendreth. He is holding Chip.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338002,
@@ -7246,7 +7105,7 @@ NS.RegisterNamedMob(170079, {
 -- === END: 170079 ===
 
 -- === ENTRY: 159114 ===
--- generated: 12d47cae6bd3
+-- generated: eb8018018ca3
 NS.RegisterNamedMob(159114, {
     name = "Dutiful Laborer",
     subtitle = "Dredger",
@@ -7262,7 +7121,6 @@ NS.RegisterNamedMob(159114, {
     summary = [=[
         Dutiful Laborers are dredgers located in Dominance Keep in Revendreth. Some of them are Dreadlord Infiltrators.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316068,
@@ -7312,7 +7170,7 @@ NS.RegisterNamedMob(159114, {
 -- === END: 159114 ===
 
 -- === ENTRY: 170952 ===
--- generated: dfec0155ed3f
+-- generated: 445597f1d15b
 NS.RegisterNamedMob(170952, {
     name = "Dripping Dredger",
     subtitle = "Dredger",
@@ -7328,7 +7186,6 @@ NS.RegisterNamedMob(170952, {
     summary = [=[
         Dripping Dredgers are dredgers who are among the various mobs surrounding the Pugilist's Prizes at the Blistering Bog and Ember Ward in Revendreth. Initially appearing "friendly", upon approaching the treasures, they will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -7350,7 +7207,7 @@ NS.RegisterNamedMob(170952, {
 -- === END: 170952 ===
 
 -- === ENTRY: 160815 ===
--- generated: ed489f29bb2b
+-- generated: e4980381fe2b
 NS.RegisterNamedMob(160815, {
     name = "Encroaching Gorger",
     subtitle = "Devourer",
@@ -7364,7 +7221,6 @@ NS.RegisterNamedMob(160815, {
         { "Status", "Killable" },
     },
     summary = [=[Encroaching Gorgers are devourers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -7387,7 +7243,7 @@ NS.RegisterNamedMob(160815, {
 -- === END: 160815 ===
 
 -- === ENTRY: 168515 ===
--- generated: 44ffa8b4e307
+-- generated: 55bdc7251383
 NS.RegisterNamedMob(168515, {
     name = "Ember Worm",
     subtitle = "Jormungar",
@@ -7401,7 +7257,6 @@ NS.RegisterNamedMob(168515, {
         { "Status", "Killable" },
     },
     summary = [=[Ember Worms are jormungar located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336964,
@@ -7438,7 +7293,7 @@ NS.RegisterNamedMob("dusky_dredwing_pup", {
 -- === END: dusky_dredwing_pup ===
 
 -- === ENTRY: 173323 ===
--- generated: ebd33e69294e
+-- generated: 2e1f33d36ffb
 NS.RegisterNamedMob(173323, {
     name = "Edvard",
     subtitle = "Venthyr",
@@ -7452,7 +7307,6 @@ NS.RegisterNamedMob(173323, {
         { "Status", "Killable" },
     },
     summary = [=[Edvard is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -7488,7 +7342,7 @@ NS.RegisterNamedMob(173323, {
 -- === END: 173323 ===
 
 -- === ENTRY: 156296 ===
--- generated: 2fc7882a5bc7
+-- generated: c60598c3dacd
 NS.RegisterNamedMob(156296, {
     name = "Ember Warden",
     subtitle = "Gravewing",
@@ -7501,7 +7355,6 @@ NS.RegisterNamedMob(156296, {
         { "Location", "Revendreth" },
     },
     summary = [=[Ember Wardens are massive gravewings located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330461,
@@ -7534,7 +7387,7 @@ NS.RegisterNamedMob(156296, {
 -- === END: 156296 ===
 
 -- === ENTRY: 160811 ===
--- generated: 2020a8e83c3c
+-- generated: 27e578d2b366
 NS.RegisterNamedMob(160811, {
     name = "Encroaching Mite",
     subtitle = "Devourer",
@@ -7549,7 +7402,6 @@ NS.RegisterNamedMob(160811, {
         { "Status", "Killable" },
     },
     summary = [=[Encroaching Mites are devourers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -7577,7 +7429,7 @@ NS.RegisterNamedMob(160811, {
 -- === END: 160811 ===
 
 -- === ENTRY: 166487 ===
--- generated: 0ae2e138e5a1
+-- generated: 740469139206
 NS.RegisterNamedMob(166487, {
     name = "End Gorger",
     subtitle = "Devourer",
@@ -7591,7 +7443,6 @@ NS.RegisterNamedMob(166487, {
         { "Status", "Killable" },
     },
     summary = [=[End Gorgers are devourers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -7642,7 +7493,7 @@ NS.RegisterNamedMob(166005, {
 -- === END: 166005 ===
 
 -- === ENTRY: 168724 ===
--- generated: 2f21ec47571c
+-- generated: 0bad303f5076
 NS.RegisterNamedMob(168724, {
     name = "Engorged Fearspinner",
     subtitle = "Tarantula",
@@ -7656,7 +7507,6 @@ NS.RegisterNamedMob(168724, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Fearspinners are tarantulas located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330604,
@@ -7678,7 +7528,7 @@ NS.RegisterNamedMob(168724, {
 -- === END: 168724 ===
 
 -- === ENTRY: 165989 ===
--- generated: 33dfe4c2a886
+-- generated: fb57c57fd170
 NS.RegisterNamedMob(165989, {
     name = "Ebon Crawler",
     subtitle = "Spider",
@@ -7692,7 +7542,6 @@ NS.RegisterNamedMob(165989, {
         { "Status", "Killable" },
     },
     summary = [=[Ebon Crawlers are spiders located in the Endmire in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330595,
@@ -7715,7 +7564,7 @@ NS.RegisterNamedMob(165989, {
 -- === END: 165989 ===
 
 -- === ENTRY: 168157 ===
--- generated: 1140e34bef32
+-- generated: 6070a00cc805
 NS.RegisterNamedMob(168157, {
     name = "Dutiful Servant",
     subtitle = "Dredger",
@@ -7729,7 +7578,6 @@ NS.RegisterNamedMob(168157, {
         { "Status", "Killable" },
     },
     summary = [=[Dutiful Servants are dredgers located at the Grand Palisade in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -7748,7 +7596,7 @@ NS.RegisterNamedMob(168157, {
 -- === END: 168157 ===
 
 -- === ENTRY: 163059 ===
--- generated: 741c755b6e77
+-- generated: 933a7f6d30a3
 NS.RegisterNamedMob(163059, {
     name = "Duskterror",
     subtitle = "Dredbat",
@@ -7763,7 +7611,6 @@ NS.RegisterNamedMob(163059, {
     summary = [=[
         Duskterror is a dredbat located in the Grove of Terror in Revendreth. She wreaked havoc in the area, and Flockmaster Sergio wants her captured to use for his own purposes. The Maw Walker lures her with Houndmaster Loksey and when she is defeated, Sergio chains the bat and flies with her away to put her to work.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330391,
@@ -7796,7 +7643,7 @@ NS.RegisterNamedMob(163059, {
 -- === END: 163059 ===
 
 -- === ENTRY: 165206 ===
--- generated: 059c12ce6fa2
+-- generated: 47249556309b
 NS.RegisterNamedMob(165206, {
     name = "Endlurker",
     subtitle = "Devourer",
@@ -7812,7 +7659,6 @@ NS.RegisterNamedMob(165206, {
     summary = [=[
         Endlurker is a devourer located in the Endmire in Revendreth. To summon it, pick up Anima Stake next to the Darkhaven Outcast at and use the extra action button Anima Stake near the Shimmering Rift at .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333939,
@@ -7853,7 +7699,7 @@ NS.RegisterNamedMob(165206, {
 -- === END: 165206 ===
 
 -- === ENTRY: 159971 ===
--- generated: 71aa85782944
+-- generated: 61ceba1611b5
 NS.RegisterNamedMob(159971, {
     name = "Madame Elenuta",
     subtitle = "Venthyr · House Iremoore",
@@ -7868,7 +7714,6 @@ NS.RegisterNamedMob(159971, {
         { "Status", "Killable" },
     },
     summary = [=[Madame Elenuta is a venthyr located in the Eternal Terrace in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -7925,7 +7770,7 @@ NS.RegisterNamedMob(170982, {
 -- === END: 170982 ===
 
 -- === ENTRY: 170951 ===
--- generated: ae8cbca7419b
+-- generated: d99f65dff463
 NS.RegisterNamedMob(170951, {
     name = "Dredger Muckfist",
     subtitle = "Dredger",
@@ -7941,7 +7786,6 @@ NS.RegisterNamedMob(170951, {
     summary = [=[
         Dredger Muckfists are dredgers found among the various mobs surrounding the Pugilist's Prizes at the Banewood, Catacombs of Regret, and Ember Ward in Revendreth. Initially appearing "friendly", upon approaching the treasures, they will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -7980,7 +7824,7 @@ NS.RegisterNamedMob(165767, {
 -- === END: 165767 ===
 
 -- === ENTRY: 160845 ===
--- generated: 684dca6dfafe
+-- generated: f79701767c9b
 NS.RegisterNamedMob(160845, {
     name = "Excavation Enforcer",
     subtitle = "Stoneborn",
@@ -7994,7 +7838,6 @@ NS.RegisterNamedMob(160845, {
         { "Status", "Killable" },
     },
     summary = [=[Excavation Enforcers are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316954,
@@ -8039,7 +7882,7 @@ NS.RegisterNamedMob(160845, {
 -- === END: 160845 ===
 
 -- === ENTRY: 159112 ===
--- generated: be56f85a94de
+-- generated: e65d5234d773
 NS.RegisterNamedMob(159112, {
     name = "Second Talon Eviscera",
     subtitle = "Stoneborn",
@@ -8053,7 +7896,6 @@ NS.RegisterNamedMob(159112, {
         { "Status", "Killable" },
     },
     summary = [=[Second Talon Eviscera is a stoneborn located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317905,
@@ -8096,7 +7938,7 @@ NS.RegisterNamedMob(159112, {
 -- === END: 159112 ===
 
 -- === ENTRY: 165039 ===
--- generated: 02b48e7f93fe
+-- generated: 3482c6eec6b3
 NS.RegisterNamedMob(165039, {
     name = "Evaala the All-Seeing",
     subtitle = "Stoneborn",
@@ -8110,7 +7952,6 @@ NS.RegisterNamedMob(165039, {
         { "Status", "Killable" },
     },
     summary = [=[Evaala the All-Seeing is a stoneborn located in the Chalice District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317908,
@@ -8140,7 +7981,7 @@ NS.RegisterNamedMob(165039, {
 -- === END: 165039 ===
 
 -- === ENTRY: 161259 ===
--- generated: e5c4591e112b
+-- generated: c3753ff179c2
 NS.RegisterNamedMob(161259, {
     name = "Entombed Venthyr",
     subtitle = "Venthyr",
@@ -8156,7 +7997,6 @@ NS.RegisterNamedMob(161259, {
     summary = [=[
         Entombed Venthyr are venthyr who spawn upon destroying crypt doors at the Archivam in Revendreth during Crypt Crashers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328291,
@@ -8174,7 +8014,7 @@ NS.RegisterNamedMob(161259, {
 -- === END: 161259 ===
 
 -- === ENTRY: 161947 ===
--- generated: 4875b59b3b82
+-- generated: de1d1b4ed795
 NS.RegisterNamedMob(161947, {
     name = "Warden Eriken",
     subtitle = "Stoneborn",
@@ -8188,7 +8028,6 @@ NS.RegisterNamedMob(161947, {
         { "Status", "Killable" },
     },
     summary = [=[Warden Eriken is a stoneborn located in the Curator's Crypt in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -8221,7 +8060,7 @@ NS.RegisterNamedMob(161947, {
 -- === END: 161947 ===
 
 -- === ENTRY: 166521 ===
--- generated: 4f867224af0f
+-- generated: c915bc168111
 NS.RegisterNamedMob(166521, {
     name = "Famu the Infinite",
     subtitle = "Devourer",
@@ -8237,7 +8076,6 @@ NS.RegisterNamedMob(166521, {
     summary = [=[
         Famu the Infinite is a devourer that appears in the Endmire in Revendreth after speaking to Seeker Hilda.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -8308,7 +8146,7 @@ NS.RegisterNamedMob(166521, {
 -- === END: 166521 ===
 
 -- === ENTRY: 159080 ===
--- generated: f8470f16b4fc
+-- generated: 339b5d8d4ecb
 NS.RegisterNamedMob(159080, {
     name = "Fangling",
     subtitle = "Dredbat",
@@ -8323,7 +8161,6 @@ NS.RegisterNamedMob(159080, {
         { "Status", "Killable" },
     },
     summary = [=[Fanglings are dredbats located in the Chalice District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330385,
@@ -8341,7 +8178,7 @@ NS.RegisterNamedMob(159080, {
 -- === END: 159080 ===
 
 -- === ENTRY: 160375 ===
--- generated: 513183f876bc
+-- generated: 697da2e5bd0f
 NS.RegisterNamedMob(160375, {
     name = "Feral Ritualist",
     subtitle = "Ash ghoul",
@@ -8355,7 +8192,6 @@ NS.RegisterNamedMob(160375, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Ritualists are ash ghouls located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323069,
@@ -8399,7 +8235,7 @@ NS.RegisterNamedMob(160375, {
 -- === END: 160375 ===
 
 -- === ENTRY: 160719 ===
--- generated: 7506b7294120
+-- generated: 76485b081486
 NS.RegisterNamedMob(160719, {
     name = "Escaped Captive",
     subtitle = "Soul",
@@ -8417,7 +8253,6 @@ NS.RegisterNamedMob(160719, {
 
         Using Chains of Regret on an Escaped Captive will turn it into a friendly Captured Soul. It will then follow you until it's returned to an intact Catacombs Cage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329867,
@@ -8455,7 +8290,7 @@ NS.RegisterNamedMob(160719, {
 -- === END: 160719 ===
 
 -- === ENTRY: 169154 ===
--- generated: efd02f34f1af
+-- generated: df04159e29fa
 NS.RegisterNamedMob(169154, {
     name = "Famished Fangling",
     subtitle = "Dredbat",
@@ -8471,7 +8306,6 @@ NS.RegisterNamedMob(169154, {
     summary = [=[
         Famished Fanglings are dredbats located in the Grove of Terror in Revendreth. They can be found feasting on the remains of Humbling Soulwatchers and Drained Soulstalkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330385,
@@ -8492,7 +8326,7 @@ NS.RegisterNamedMob(169154, {
 -- === END: 169154 ===
 
 -- === ENTRY: 158924 ===
--- generated: 21dce47c7441
+-- generated: 25cdb56dbbbd
 NS.RegisterNamedMob(158924, {
     name = "Essence of Desperation",
     subtitle = "Manifestation",
@@ -8506,7 +8340,6 @@ NS.RegisterNamedMob(158924, {
         { "Status", "Killable" },
     },
     summary = [=[Essences of Desperation are manifestations located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337648,
@@ -8558,7 +8391,7 @@ NS.RegisterNamedMob(168850, {
 -- === END: 168850 ===
 
 -- === ENTRY: 156499 ===
--- generated: b9dd3d7dd92b
+-- generated: 6bcdf6bd7114
 NS.RegisterNamedMob(156499, {
     name = "The Fearstalker",
     subtitle = "Venthyr · Court of Harvesters",
@@ -8577,7 +8410,6 @@ NS.RegisterNamedMob(156499, {
 
         After the Accuser was captured by the Lord Chamberlain, Denathrius ordered her to be hunted by the Fearstalker and her Hopebreakers. The Fearstalker introduced the Maw Walker to the hunt, entrusting them with the soul of Houndmaster Loksey. Once they dealt with him, she turned her attention to the Accuser but was caught in a trap and sent through one of Revendreth's mirrors. When the Fearstalker returned to Dredhollow to kill the Accuser and the Maw Walker, she once again fell prey to one of their traps and was set upon by a powerful devourer. Though she defeated it, the battle left her weakened enough for the Accuser and the Maw Walker to slay her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -8664,7 +8496,7 @@ NS.RegisterNamedMob(156499, {
 -- === END: 156499 ===
 
 -- === ENTRY: 159677 ===
--- generated: 726ee30ff31d
+-- generated: fda1fbb96623
 NS.RegisterNamedMob(159677, {
     name = "Fata the Soulflayer",
     subtitle = "Venthyr",
@@ -8680,7 +8512,6 @@ NS.RegisterNamedMob(159677, {
     summary = [=[
         Fata the Soulflayer is a venthyr located at the Halls of Atonement in Revendreth. He is draining anima from Abused Souls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329652,
@@ -8750,7 +8581,7 @@ NS.RegisterNamedMob(168851, {
 -- === END: 168851 ===
 
 -- === ENTRY: fanged_dredbat ===
--- generated: a99bfc6db223
+-- generated: 8d1e6582e483
 NS.RegisterNamedMob("fanged_dredbat", {
     name = "Fanged Dredbat",
     subtitle = "Dredbat",
@@ -8764,7 +8595,6 @@ NS.RegisterNamedMob("fanged_dredbat", {
         { "Status", "Killable" },
     },
     summary = [=[Fanged Dredbats are dredbats located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330385,
@@ -8804,7 +8634,7 @@ NS.RegisterNamedMob(160758, {
 -- === END: 160758 ===
 
 -- === ENTRY: 161252 ===
--- generated: a90772582353
+-- generated: 4009daa77fa2
 NS.RegisterNamedMob(161252, {
     name = "Entombed Soul",
     subtitle = "Wraith",
@@ -8820,7 +8650,6 @@ NS.RegisterNamedMob(161252, {
     summary = [=[
         Entombed Souls are wraiths that spawn upon destroying crypt doors at the Archivam in Revendreth during Crypt Crashers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321525,
@@ -8834,7 +8663,7 @@ NS.RegisterNamedMob(161252, {
 -- === END: 161252 ===
 
 -- === ENTRY: 158203 ===
--- generated: 1bd73503cf5e
+-- generated: 45b0418f4a5b
 NS.RegisterNamedMob(158203, {
     name = "Estate Guardian",
     subtitle = "Stoneborn",
@@ -8850,7 +8679,6 @@ NS.RegisterNamedMob(158203, {
     summary = [=[
         The Estate Guardian is a stoneborn found at the Caretaker's Manor in Revendreth during The Tithelord (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316836,
@@ -8864,7 +8692,7 @@ NS.RegisterNamedMob(158203, {
 -- === END: 158203 ===
 
 -- === ENTRY: 156077 ===
--- generated: b162f3c31dfb
+-- generated: b56286d88243
 NS.RegisterNamedMob(156077, {
     name = "Fiendish Terrorwing",
     subtitle = "Dredbat",
@@ -8879,7 +8707,6 @@ NS.RegisterNamedMob(156077, {
         { "Status", "Killable" },
     },
     summary = [=[Fiendish Terrorwings are dredbats located throughout southern Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330391,
@@ -8906,7 +8733,7 @@ NS.RegisterNamedMob(156077, {
 -- === END: 156077 ===
 
 -- === ENTRY: 167722 ===
--- generated: e6168f98a426
+-- generated: 590fbfbf11d3
 NS.RegisterNamedMob(167722, {
     name = "Forgotten Guardian",
     subtitle = "Stoneborn",
@@ -8920,7 +8747,6 @@ NS.RegisterNamedMob(167722, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Guardians are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -8952,7 +8778,7 @@ NS.RegisterNamedMob(167722, {
 -- === END: 167722 ===
 
 -- === ENTRY: 157579 ===
--- generated: d1298373f11d
+-- generated: dac2603a3e64
 NS.RegisterNamedMob(157579, {
     name = "Forbidden Researcher",
     subtitle = "Venthyr",
@@ -8966,7 +8792,6 @@ NS.RegisterNamedMob(157579, {
         { "Status", "Killable" },
     },
     summary = [=[Forbidden Researchers are venthyr located in the Banewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -9030,7 +8855,7 @@ NS.RegisterNamedMob(169464, {
 -- === END: 169464 ===
 
 -- === ENTRY: 162278 ===
--- generated: a5347782dc91
+-- generated: df0052aece30
 NS.RegisterNamedMob(162278, {
     name = "Floki",
     subtitle = "Gargon",
@@ -9044,7 +8869,6 @@ NS.RegisterNamedMob(162278, {
         { "Status", "Killable" },
     },
     summary = [=[Floki is a gargon summoned by Sara Wight at Stalker's Lodge in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329989,
@@ -9063,7 +8887,7 @@ NS.RegisterNamedMob(162278, {
 -- === END: 162278 ===
 
 -- === ENTRY: 157576 ===
--- generated: a7b17c5f627a
+-- generated: 67e75957c653
 NS.RegisterNamedMob(157576, {
     name = "Forbidden Trapper",
     subtitle = "Venthyr",
@@ -9077,7 +8901,6 @@ NS.RegisterNamedMob(157576, {
         { "Status", "Killable" },
     },
     summary = [=[Forbidden Trappers are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329392,
@@ -9120,7 +8943,7 @@ NS.RegisterNamedMob(157576, {
 -- === END: 157576 ===
 
 -- === ENTRY: 159152 ===
--- generated: 3200fd2b9006
+-- generated: de6b5d61dec0
 NS.RegisterNamedMob(159152, {
     name = "High Inquisitor Gabi",
     subtitle = "Venthyr",
@@ -9138,7 +8961,6 @@ NS.RegisterNamedMob(159152, {
 
         To attack her, High Inquisitor Gabi's Sinstone is needed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339913,
@@ -9224,7 +9046,7 @@ NS.RegisterNamedMob(159152, {
 -- === END: 159152 ===
 
 -- === ENTRY: 167723 ===
--- generated: d8061eaa5b55
+-- generated: 63785b9398c8
 NS.RegisterNamedMob(167723, {
     name = "Forgotten Lurker",
     subtitle = "Stoneborn",
@@ -9238,7 +9060,6 @@ NS.RegisterNamedMob(167723, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Lurkers are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317890,
@@ -9256,7 +9077,7 @@ NS.RegisterNamedMob(167723, {
 -- === END: 167723 ===
 
 -- === ENTRY: 167719 ===
--- generated: 1260fca30856
+-- generated: 4f451c0e0f8a
 NS.RegisterNamedMob(167719, {
     name = "Forgotten Watcher",
     subtitle = "Gargon",
@@ -9270,7 +9091,6 @@ NS.RegisterNamedMob(167719, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Watchers are gargon located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -9284,7 +9104,7 @@ NS.RegisterNamedMob(167719, {
 -- === END: 167719 ===
 
 -- === ENTRY: 158797 ===
--- generated: 2bc085e22e83
+-- generated: 192e23e95f12
 NS.RegisterNamedMob(158797, {
     name = "Gargon Oppressor",
     subtitle = "Gargon",
@@ -9298,7 +9118,6 @@ NS.RegisterNamedMob(158797, {
         { "Status", "Killable" },
     },
     summary = [=[Gargon Oppressors are gargon located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329987,
@@ -9316,7 +9135,7 @@ NS.RegisterNamedMob(158797, {
 -- === END: 158797 ===
 
 -- === ENTRY: 157577 ===
--- generated: cffbf712d1e0
+-- generated: 92c47c0b1860
 NS.RegisterNamedMob(157577, {
     name = "Forbidden Dissector",
     subtitle = "Venthyr",
@@ -9330,7 +9149,6 @@ NS.RegisterNamedMob(157577, {
         { "Status", "Killable" },
     },
     summary = [=[Forbidden Dissectors are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -9376,7 +9194,7 @@ NS.RegisterNamedMob(157577, {
 -- === END: 157577 ===
 
 -- === ENTRY: 163052 ===
--- generated: a0eafd914e33
+-- generated: 08b5be86ca5e
 NS.RegisterNamedMob(163052, {
     name = "Frantic Mason",
     subtitle = "Dredger",
@@ -9391,7 +9209,6 @@ NS.RegisterNamedMob(163052, {
         { "Status", "Killable" },
     },
     summary = [=[Frantic Masons are dredgers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -9433,7 +9250,7 @@ NS.RegisterNamedMob(163052, {
 -- === END: 163052 ===
 
 -- === ENTRY: 166819 ===
--- generated: 498f04ad7abc
+-- generated: cb29e50d82c6
 NS.RegisterNamedMob(166819, {
     name = "Smug Francise",
     subtitle = "Venthyr",
@@ -9447,7 +9264,6 @@ NS.RegisterNamedMob(166819, {
         { "Status", "Killable" },
     },
     summary = [=[Smug Francise is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -9513,7 +9329,7 @@ NS.RegisterNamedMob(158795, {
 -- === END: 158795 ===
 
 -- === ENTRY: 158479 ===
--- generated: e8bde75b1fb5
+-- generated: bceee0b23984
 NS.RegisterNamedMob(158479, {
     name = "Fiendish Lookout",
     subtitle = "Stone fiend",
@@ -9529,7 +9345,6 @@ NS.RegisterNamedMob(158479, {
     summary = [=[
         Fiendish Lookouts are stone fiends found at the Shrouded Asylum in Revendreth. They are normally unattackable, but will become attackable during Mirror Making, Not Breaking.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316244,
@@ -9554,7 +9369,7 @@ NS.RegisterNamedMob(158479, {
 -- === END: 158479 ===
 
 -- === ENTRY: 175906 ===
--- generated: 1cc88ac6c9fe
+-- generated: 514378d817b3
 NS.RegisterNamedMob(175906, {
     name = "Fiendish Minion",
     subtitle = "Stone fiend",
@@ -9570,7 +9385,6 @@ NS.RegisterNamedMob(175906, {
     summary = [=[
         Fiendish Minions are stone fiends found at the Shrouded Asylum in Revendreth. They are normally unattackable, but will become attackable during Mirror Making, Not Breaking.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -9588,7 +9402,7 @@ NS.RegisterNamedMob(175906, {
 -- === END: 175906 ===
 
 -- === ENTRY: 157465 ===
--- generated: 77bcbc7213fd
+-- generated: 00d5fc9a89b7
 NS.RegisterNamedMob(157465, {
     name = "Fiendish Stonestalker",
     subtitle = "Gargon",
@@ -9604,7 +9418,6 @@ NS.RegisterNamedMob(157465, {
     summary = [=[
         Fiendish Stonestalkers are gargons found as pets of Malevolent Stonekeepers at the Stalker's Lodge in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -9638,7 +9451,7 @@ NS.RegisterNamedMob(165783, {
 -- === END: 165783 ===
 
 -- === ENTRY: 174438 ===
--- generated: 788b504019f9
+-- generated: db95d2d1fd66
 NS.RegisterNamedMob(174438, {
     name = "Frantic Soul",
     subtitle = "Soul",
@@ -9654,7 +9467,6 @@ NS.RegisterNamedMob(174438, {
     summary = [=[
         Frantic Souls are souls that have a chance to spawn upon looting a Candle Wax Chunk at Darkhaven in Revendreth during Ember Court: Traditional.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87081,
@@ -9717,7 +9529,7 @@ NS.RegisterNamedMob(166680, {
 -- === END: 166680 ===
 
 -- === ENTRY: 161246 ===
--- generated: 7a1a82c3764d
+-- generated: e3b8ada6d97b
 NS.RegisterNamedMob(161246, {
     name = "Heftor",
     subtitle = "Biggun",
@@ -9733,7 +9545,6 @@ NS.RegisterNamedMob(161246, {
     summary = [=[
         Heftor is one of the bigguns assisting in the transportation of anima crystals at Death's End in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322978,
@@ -9782,7 +9593,7 @@ NS.RegisterNamedMob(161246, {
 -- === END: 161246 ===
 
 -- === ENTRY: 160402 ===
--- generated: fa85f6fe5d6d
+-- generated: 254ae05e7b0d
 NS.RegisterNamedMob(160402, {
     name = "Grond (Revendreth)",
     subtitle = "Gargon",
@@ -9796,7 +9607,6 @@ NS.RegisterNamedMob(160402, {
         { "Status", "Killable" },
     },
     summary = [=[Grond is a gargon located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -9810,7 +9620,7 @@ NS.RegisterNamedMob(160402, {
 -- === END: 160402 ===
 
 -- === ENTRY: 179401 ===
--- generated: a70c98e97852
+-- generated: dfab8da5445b
 NS.RegisterNamedMob(179401, {
     name = "Greedy Grove-killing Drust",
     subtitle = "Drust",
@@ -9824,7 +9634,6 @@ NS.RegisterNamedMob(179401, {
         { "Status", "Killable" },
     },
     summary = [=[Greedy Grove-killing Drust is a Drust located in Dominance Keep of Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341084,
@@ -9842,7 +9651,7 @@ NS.RegisterNamedMob(179401, {
 -- === END: 179401 ===
 
 -- === ENTRY: 160401 ===
--- generated: a7e1d72b734b
+-- generated: 9cce3a55bccd
 NS.RegisterNamedMob(160401, {
     name = "Grenich",
     subtitle = "Gargon",
@@ -9856,7 +9665,6 @@ NS.RegisterNamedMob(160401, {
         { "Status", "Killable" },
     },
     summary = [=[Grenich is a gargon located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -9914,7 +9722,7 @@ NS.RegisterNamedMob(165290, {
 -- === END: 165290 ===
 
 -- === ENTRY: 159966 ===
--- generated: a574d5f14812
+-- generated: 3f47be81057c
 NS.RegisterNamedMob(159966, {
     name = "Duke Grigore",
     subtitle = "Venthyr · House Primrose",
@@ -9932,7 +9740,6 @@ NS.RegisterNamedMob(159966, {
     summary = [=[
         Duke Grigore is a venthyr located in the Primrose Residence in Revendreth. He can be found talking with Madame Relia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -9987,7 +9794,7 @@ NS.RegisterNamedMob(174599, {
 -- === END: 174599 ===
 
 -- === ENTRY: 170953 ===
--- generated: dcd8c65ced5f
+-- generated: 5861d554f5f4
 NS.RegisterNamedMob(170953, {
     name = "Head Pugilist",
     subtitle = "Dredger",
@@ -10003,7 +9810,6 @@ NS.RegisterNamedMob(170953, {
     summary = [=[
         Head Pugilists are dredgers who are among the various mobs surrounding Pugilist's Prizes in Revendreth. Initially appearing "friendly", upon approaching the treasures, they will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -10035,7 +9841,7 @@ NS.RegisterNamedMob(170953, {
 -- === END: 170953 ===
 
 -- === ENTRY: 158930 ===
--- generated: 5698f8ac5401
+-- generated: afebda6a7989
 NS.RegisterNamedMob(158930, {
     name = "Gor'vul",
     subtitle = "Stoneborn",
@@ -10049,7 +9855,6 @@ NS.RegisterNamedMob(158930, {
         { "Status", "Killable" },
     },
     summary = [=[Gor'vul is a stoneborn located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330461,
@@ -10099,7 +9904,7 @@ NS.RegisterNamedMob(158930, {
 -- === END: 158930 ===
 
 -- === ENTRY: 161636 ===
--- generated: c3b618f672d3
+-- generated: e038a0ac0923
 NS.RegisterNamedMob(161636, {
     name = "Sir Geofri",
     subtitle = "Venthyr · House Darkvein",
@@ -10115,7 +9920,6 @@ NS.RegisterNamedMob(161636, {
         { "Status", "Killable" },
     },
     summary = [=[Sir Geofri is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328286,
@@ -10146,7 +9950,7 @@ NS.RegisterNamedMob(161636, {
 -- === END: 161636 ===
 
 -- === ENTRY: 165980 ===
--- generated: ff2bd080298b
+-- generated: 55ca3707c0ea
 NS.RegisterNamedMob(165980, {
     name = "Geza",
     subtitle = "Gargon · House Briarbane",
@@ -10162,7 +9966,6 @@ NS.RegisterNamedMob(165980, {
         { "Status", "Killable" },
     },
     summary = [=[Geza is a gargon located at Witherfall Ruins in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325022,
@@ -10186,7 +9989,7 @@ NS.RegisterNamedMob(165980, {
 -- === END: 165980 ===
 
 -- === ENTRY: 158978 ===
--- generated: ab07f0832948
+-- generated: 5d5fe8f48151
 NS.RegisterNamedMob(158978, {
     name = "Great Granitefur",
     subtitle = "Gargon",
@@ -10201,7 +10004,6 @@ NS.RegisterNamedMob(158978, {
         { "Status", "Killable" },
     },
     summary = [=[Great Granitefurs are gargon located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329990,
@@ -10234,7 +10036,7 @@ NS.RegisterNamedMob(158978, {
 -- === END: 158978 ===
 
 -- === ENTRY: 163816 ===
--- generated: c07943accb8f
+-- generated: 87e9f1aaeb61
 NS.RegisterNamedMob(163816, {
     name = "Greater Ash Crawler",
     subtitle = "Ashen elemental",
@@ -10248,7 +10050,6 @@ NS.RegisterNamedMob(163816, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Ash Crawlers are ashen elementals located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318255,
@@ -10279,7 +10080,7 @@ NS.RegisterNamedMob(163816, {
 -- === END: 163816 ===
 
 -- === ENTRY: 170981 ===
--- generated: 3a1d835dff9e
+-- generated: 92727ee74cf5
 NS.RegisterNamedMob(170981, {
     name = "Haughty Rival",
     subtitle = "Venthyr",
@@ -10295,7 +10096,6 @@ NS.RegisterNamedMob(170981, {
     summary = [=[
         Haughty Rivals are venthyr found among the various mobs surrounding the Pugilist's Prizes at the Banewood and Ember Ward in Revendreth. Initially appearing "friendly", upon approaching the treasures, they will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -10309,7 +10109,7 @@ NS.RegisterNamedMob(170981, {
 -- === END: 170981 ===
 
 -- === ENTRY: 179524 ===
--- generated: 9fbe16300013
+-- generated: 2649509590d9
 NS.RegisterNamedMob(179524, {
     name = "Greater Burden of Wrath",
     subtitle = "Manifestation",
@@ -10325,7 +10125,6 @@ NS.RegisterNamedMob(179524, {
     summary = [=[
         The Greater Burden of Wrath is a manifestation that spawns at Dominance Keep in Revendreth during The Big Squeeze.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325932,
@@ -10363,7 +10162,7 @@ NS.RegisterNamedMob(174647, {
 -- === END: 174647 ===
 
 -- === ENTRY: 165922 ===
--- generated: 522874f02e04
+-- generated: 1347ebfc8c63
 NS.RegisterNamedMob(165922, {
     name = "Guardian of Wrath",
     subtitle = "Stoneborn",
@@ -10379,7 +10178,6 @@ NS.RegisterNamedMob(165922, {
     summary = [=[
         Guardians of Wrath are stoneborn found at the Bridge of Defiance in Revendreth during Harvester of Wrath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330455,
@@ -10398,7 +10196,7 @@ NS.RegisterNamedMob(165922, {
 -- === END: 165922 ===
 
 -- === ENTRY: 164243 ===
--- generated: 0d21705c4d5d
+-- generated: 8e39dcfef7bf
 NS.RegisterNamedMob(164243, {
     name = "Hate Siphoner",
     subtitle = "Venthyr",
@@ -10412,7 +10210,6 @@ NS.RegisterNamedMob(164243, {
         { "Status", "Killable" },
     },
     summary = [=[Hate Siphoners are venthyr found at the Menagerie of the Master in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -10431,7 +10228,7 @@ NS.RegisterNamedMob(164243, {
 -- === END: 164243 ===
 
 -- === ENTRY: 161654 ===
--- generated: 84e48bb5b926
+-- generated: 26a9405f11f4
 NS.RegisterNamedMob(161654, {
     name = "Duchess Ileana",
     subtitle = "Venthyr · House Sinfang",
@@ -10448,7 +10245,6 @@ NS.RegisterNamedMob(161654, {
     summary = [=[
         Duchess Ileana is a venthyr located in the Redelav District in Revendreth. She can be found talking with Sir Luca.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -10462,7 +10258,7 @@ NS.RegisterNamedMob(161654, {
 -- === END: 161654 ===
 
 -- === ENTRY: 159972 ===
--- generated: e17c056ebc5c
+-- generated: dfb0351c2901
 NS.RegisterNamedMob(159972, {
     name = "Lord Ionel",
     subtitle = "Venthyr · House Iremoore",
@@ -10480,7 +10276,6 @@ NS.RegisterNamedMob(159972, {
     summary = [=[
         Lord Ionel is a venthyr located behind the Iremoore Estate in Revendreth. He is found talking with Lady Zina.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -10505,7 +10300,7 @@ NS.RegisterNamedMob(159972, {
 -- === END: 159972 ===
 
 -- === ENTRY: 166844 ===
--- generated: a8c2c102175e
+-- generated: ad43cb98dda4
 NS.RegisterNamedMob(166844, {
     name = "Invading Riftkeeper",
     subtitle = "Devourer",
@@ -10522,7 +10317,6 @@ NS.RegisterNamedMob(166844, {
     summary = [=[
         Invading Riftkeepers are devourers located in Dredgewood in Revendreth. They maintain Shimmering Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -10559,7 +10353,7 @@ NS.RegisterNamedMob(166844, {
 -- === END: 166844 ===
 
 -- === ENTRY: 169638 ===
--- generated: e27d68a21f09
+-- generated: 69eb61f40ddf
 NS.RegisterNamedMob(169638, {
     name = "Hired Stealthblade",
     subtitle = "Venthyr",
@@ -10575,7 +10369,6 @@ NS.RegisterNamedMob(169638, {
     summary = [=[
         A Hired Stealthblade appears when you approach Watcher Emil's location in the Catacombs of Regret in Revendreth during Watcher Emil (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328291,
@@ -10599,7 +10392,7 @@ NS.RegisterNamedMob(169638, {
 -- === END: 169638 ===
 
 -- === ENTRY: 166515 ===
--- generated: aa2e51122abb
+-- generated: d6b06c7d3b57
 NS.RegisterNamedMob(166515, {
     name = "Invading Gorger",
     subtitle = "Devourer",
@@ -10615,7 +10408,6 @@ NS.RegisterNamedMob(166515, {
     summary = [=[
         The Invading Gorger is a devourer that appears in the Endmire in Revendreth after speaking to Seeker Hilda.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -10642,7 +10434,7 @@ NS.RegisterNamedMob(166515, {
 -- === END: 166515 ===
 
 -- === ENTRY: 168862 ===
--- generated: e67e11c28e04
+-- generated: 000a09c458e3
 NS.RegisterNamedMob(168862, {
     name = "Hulking Doomfang",
     subtitle = "Helhound",
@@ -10655,7 +10447,6 @@ NS.RegisterNamedMob(168862, {
         { "Location", "Banewood, Revendreth" },
     },
     summary = [=[Hulking Doomfangs are helhounds roaming the Banewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330678,
@@ -10676,7 +10467,7 @@ NS.RegisterNamedMob(168862, {
 -- === END: 168862 ===
 
 -- === ENTRY: 163961 ===
--- generated: 28828f7e2269
+-- generated: c24784e28837
 NS.RegisterNamedMob(163961, {
     name = "Invasive Mite",
     subtitle = "Devourer",
@@ -10693,7 +10484,6 @@ NS.RegisterNamedMob(163961, {
     summary = [=[
         Invasive Mites are devourers located in the Endmire in Revendreth. Some can be found feasting on Consumed Hopebreakers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -10729,7 +10519,7 @@ NS.RegisterNamedMob(163961, {
 -- === END: 163961 ===
 
 -- === ENTRY: 160005 ===
--- generated: 1782ec387f18
+-- generated: b67b73a6c5a7
 NS.RegisterNamedMob(160005, {
     name = "Madame Irini",
     subtitle = "Venthyr · House Redelav",
@@ -10745,7 +10535,6 @@ NS.RegisterNamedMob(160005, {
         { "Status", "Killable" },
     },
     summary = [=[Madame Irini is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -10773,7 +10562,7 @@ NS.RegisterNamedMob(160005, {
 -- === END: 160005 ===
 
 -- === ENTRY: 160640 ===
--- generated: e3417786b2b1
+-- generated: 56708e696820
 NS.RegisterNamedMob(160640, {
     name = "Innervus",
     subtitle = "Venthyr",
@@ -10789,7 +10578,6 @@ NS.RegisterNamedMob(160640, {
     summary = [=[
         Innervus is a venthyr located in the Scorched Crypt in Revendreth. Entry requires a Scorched Crypt Key, which drops from the Feral Ritualists outside.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -10843,7 +10631,7 @@ NS.RegisterNamedMob(160640, {
 -- === END: 160640 ===
 
 -- === ENTRY: honored_duelist ===
--- generated: fc65f8bd9c3e
+-- generated: ec7a01452445
 NS.RegisterNamedMob("honored_duelist", {
     name = "Honored Duelist",
     subtitle = "Venthyr",
@@ -10857,7 +10645,6 @@ NS.RegisterNamedMob("honored_duelist", {
         { "Status", "Killable" },
     },
     summary = [=[Honored Duelists are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338833,
@@ -10909,7 +10696,7 @@ NS.RegisterNamedMob("honored_duelist", {
 -- === END: honored_duelist ===
 
 -- === ENTRY: 159575 ===
--- generated: be96422d7a58
+-- generated: 47b5bb236150
 NS.RegisterNamedMob(159575, {
     name = "Hewn Protector",
     subtitle = "Stoneborn",
@@ -10925,7 +10712,6 @@ NS.RegisterNamedMob(159575, {
     summary = [=[
         Hewn Protectors are stoneborn located in Dominance Keep in Revendreth. Some are disguised Dreadlord Infiltrators.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330443,
@@ -10984,7 +10770,7 @@ NS.RegisterNamedMob(170990, {
 -- === END: 170990 ===
 
 -- === ENTRY: 159407 ===
--- generated: cfc3f9cf34f4
+-- generated: 3670cf5a04f2
 NS.RegisterNamedMob(159407, {
     name = "Iryna the Disciplined",
     subtitle = "Venthyr",
@@ -10998,7 +10784,6 @@ NS.RegisterNamedMob(159407, {
         { "Status", "Killable" },
     },
     summary = [=[Iryna the Disciplined is a venthyr located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -11040,7 +10825,7 @@ NS.RegisterNamedMob(159407, {
 -- === END: 159407 ===
 
 -- === ENTRY: 166498 ===
--- generated: d10243f6154c
+-- generated: 7f08c5065d10
 NS.RegisterNamedMob(166498, {
     name = "Invading Mite",
     subtitle = "Devourer",
@@ -11056,7 +10841,6 @@ NS.RegisterNamedMob(166498, {
     summary = [=[
         Invading Mites are devourers that appears in the Endmire in Revendreth after speaking to Seeker Hilda.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -11081,7 +10865,7 @@ NS.RegisterNamedMob(166498, {
 -- === END: 166498 ===
 
 -- === ENTRY: 159979 ===
--- generated: cab675351706
+-- generated: c6b450a161bf
 NS.RegisterNamedMob(159979, {
     name = "Duchess Ioana",
     subtitle = "Venthyr · House Darkvein",
@@ -11097,7 +10881,6 @@ NS.RegisterNamedMob(159979, {
         { "Status", "Killable" },
     },
     summary = [=[Duchess Ioana is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -11130,7 +10913,7 @@ NS.RegisterNamedMob(159979, {
 -- === END: 159979 ===
 
 -- === ENTRY: horrific_bonemauler ===
--- generated: ebccfd44532c
+-- generated: e8418f17306f
 NS.RegisterNamedMob("horrific_bonemauler", {
     name = "Horrific Bonemauler",
     subtitle = "Darkhound",
@@ -11144,7 +10927,6 @@ NS.RegisterNamedMob("horrific_bonemauler", {
         { "Status", "Killable" },
     },
     summary = [=[Horrific Bonemaulers are darkhounds located in the woods of Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330616,
@@ -11175,7 +10957,7 @@ NS.RegisterNamedMob("horrific_bonemauler", {
 -- === END: horrific_bonemauler ===
 
 -- === ENTRY: 166679 ===
--- generated: 03de3549758e
+-- generated: 364be430a74a
 NS.RegisterNamedMob(166679, {
     name = "Hopecrusher",
     subtitle = "Gargon",
@@ -11191,7 +10973,6 @@ NS.RegisterNamedMob(166679, {
     summary = [=[
         Hopecrusher is a gargon located in the Chalice District in Revendreth. It appears upon interacting with the deceased Large Prey on the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339623,
@@ -11226,7 +11007,7 @@ NS.RegisterNamedMob(166679, {
 -- === END: 166679 ===
 
 -- === ENTRY: 159978 ===
--- generated: 7af1bc647010
+-- generated: 91fde889d3c6
 NS.RegisterNamedMob(159978, {
     name = "Lady Ihrin",
     subtitle = "Venthyr · House Darkvein",
@@ -11244,7 +11025,6 @@ NS.RegisterNamedMob(159978, {
     summary = [=[
         Lady Ihrin is a venthyr located in Redelav District in Revendreth. She can be seen speaking with Duchess Ioana.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -11276,7 +11056,7 @@ NS.RegisterNamedMob(159978, {
 -- === END: 159978 ===
 
 -- === ENTRY: 160849 ===
--- generated: 2be8d7f8befa
+-- generated: 47e09fdeb4ee
 NS.RegisterNamedMob(160849, {
     name = "Examiner Ionata",
     subtitle = "Venthyr",
@@ -11290,7 +11070,6 @@ NS.RegisterNamedMob(160849, {
         { "Status", "Killable" },
     },
     summary = [=[Examiner Ionata is a venthyr located at Archivam in Revendreth. She works for Sinkeeper Mateo.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -11335,7 +11114,7 @@ NS.RegisterNamedMob(160849, {
 -- === END: 160849 ===
 
 -- === ENTRY: 169476 ===
--- generated: 67b6d54b46da
+-- generated: a8b202afb5d0
 NS.RegisterNamedMob(169476, {
     name = "Highway Serf",
     subtitle = "Dredger",
@@ -11349,7 +11128,6 @@ NS.RegisterNamedMob(169476, {
         { "Status", "Killable" },
     },
     summary = [=[Highway Serfs are dredgers found at the Edge of Sin in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -11368,7 +11146,7 @@ NS.RegisterNamedMob(169476, {
 -- === END: 169476 ===
 
 -- === ENTRY: 161271 ===
--- generated: d7eabba985f2
+-- generated: 7e69bca44e4a
 NS.RegisterNamedMob(161271, {
     name = "Jovraal",
     subtitle = "Stoneborn",
@@ -11384,7 +11162,6 @@ NS.RegisterNamedMob(161271, {
     summary = [=[
         Jovraal is a stoneborn located at the Decimated Crossroad in Revendreth during Anima Attrition. It'll land if the Anima Canister (item) is looted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330455,
@@ -11403,7 +11180,7 @@ NS.RegisterNamedMob(161271, {
 -- === END: 161271 ===
 
 -- === ENTRY: 159980 ===
--- generated: cd3414173a99
+-- generated: 98740dbec6c7
 NS.RegisterNamedMob(159980, {
     name = "Madame Lenuta",
     subtitle = "Venthyr · House Darkvein",
@@ -11419,7 +11196,6 @@ NS.RegisterNamedMob(159980, {
         { "Status", "Killable" },
     },
     summary = [=[Madame Lenuta is a venthyr located in Darkvein Villa and Eternal Terrace in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -11455,7 +11231,7 @@ NS.RegisterNamedMob(159980, {
 -- === END: 159980 ===
 
 -- === ENTRY: 160675 ===
--- generated: 21257591b02e
+-- generated: 96c8a1a88dde
 NS.RegisterNamedMob(160675, {
     name = "Scrivener Lenua",
     subtitle = "Venthyr",
@@ -11470,7 +11246,6 @@ NS.RegisterNamedMob(160675, {
     summary = [=[
         Scrivener Lenua is a venthyr who sometimes appears high above the Forbidden Library in Revendreth. When she spawns, Forbidden Tomes are scattered throughout the area and must be returned to the library. Lenua will come down and become attackable after four Forbidden Tomes are returned; the current count can be seen at the top of the screen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -11534,7 +11309,7 @@ NS.RegisterNamedMob(160675, {
 -- === END: 160675 ===
 
 -- === ENTRY: 160000 ===
--- generated: 6f1a336c857a
+-- generated: 266fb5cdb06b
 NS.RegisterNamedMob(160000, {
     name = "Lady Lerae",
     subtitle = "Venthyr · House Duskmire",
@@ -11550,7 +11325,6 @@ NS.RegisterNamedMob(160000, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Lerae is a venthyr located in the Duskmire Domain in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -11564,7 +11338,7 @@ NS.RegisterNamedMob(160000, {
 -- === END: 160000 ===
 
 -- === ENTRY: 160857 ===
--- generated: 28dd3a4de678
+-- generated: cbdf4bb4b2c0
 NS.RegisterNamedMob(160857, {
     name = "Sire Ladinas",
     subtitle = "Ash ghoul",
@@ -11582,7 +11356,6 @@ NS.RegisterNamedMob(160857, {
 
         To summon the rare, pick up a Remnant of Light from the ground to get the Carrying Remnant of Light buff and extra action button spell Light Impalement. Use the extra action button spell on Crazed Ash Ghoul, Blistering Ash Ghoul, Scorched Outcast, or Scorched Scavenger mobs in the area. Throwing the Light Impalement has a small chance to trigger: "The Light... buuurns!" The rare will now come down to the area in the middle of the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330397,
@@ -11644,7 +11417,7 @@ NS.RegisterNamedMob(160857, {
 -- === END: 160857 ===
 
 -- === ENTRY: 168118 ===
--- generated: 9c75f6edd485
+-- generated: 1216f5a71a81
 NS.RegisterNamedMob(168118, {
     name = "Enforcer Kristof",
     subtitle = "Venthyr · Shrouded",
@@ -11659,7 +11432,6 @@ NS.RegisterNamedMob(168118, {
         { "Status", "Killable" },
     },
     summary = [=[Enforcer Kristof is a venthyr located in the Shrouded Asylum in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336971,
@@ -11706,7 +11478,7 @@ NS.RegisterNamedMob(168118, {
 -- === END: 168118 ===
 
 -- === ENTRY: 173014 ===
--- generated: e38c68083ebb
+-- generated: 9e9e25648a41
 NS.RegisterNamedMob(173014, {
     name = "Lichsworn Defender",
     subtitle = "Maldraxxi skeleton · Lichsworn",
@@ -11721,7 +11493,6 @@ NS.RegisterNamedMob(173014, {
         { "Status", "Killable" },
     },
     summary = [=[Lichsworn Defenders are Maldraxxi skeletons located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -11740,7 +11511,7 @@ NS.RegisterNamedMob(173014, {
 -- === END: 173014 ===
 
 -- === ENTRY: 165056 ===
--- generated: 98dda4fbbb0a
+-- generated: bb331377a918
 NS.RegisterNamedMob(165056, {
     name = "Keraal the Ripper",
     subtitle = "Stoneborn",
@@ -11754,7 +11525,6 @@ NS.RegisterNamedMob(165056, {
         { "Status", "Killable" },
     },
     summary = [=[Keraal the Ripper is a stoneborn located in the Chalice District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -11786,7 +11556,7 @@ NS.RegisterNamedMob(165056, {
 -- === END: 165056 ===
 
 -- === ENTRY: 167550 ===
--- generated: 11a7c894a585
+-- generated: 89382c7448eb
 NS.RegisterNamedMob(167550, {
     name = "Provisioner Kraus",
     subtitle = "Venthyr",
@@ -11800,7 +11570,6 @@ NS.RegisterNamedMob(167550, {
         { "Status", "Killable" },
     },
     summary = [=[Provisioner Kraus is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -11818,7 +11587,7 @@ NS.RegisterNamedMob(167550, {
 -- === END: 167550 ===
 
 -- === ENTRY: 163921 ===
--- generated: 7f263ac3eceb
+-- generated: 86243e8238bb
 NS.RegisterNamedMob(163921, {
     name = "Krengaath",
     subtitle = "Stoneborn",
@@ -11832,7 +11601,6 @@ NS.RegisterNamedMob(163921, {
         { "Status", "Killable" },
     },
     summary = [=[Krengaath is a stoneborn found in Cinderwall Spire in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330440,
@@ -11864,7 +11632,7 @@ NS.RegisterNamedMob(163921, {
 -- === END: 163921 ===
 
 -- === ENTRY: 164197 ===
--- generated: 45882a95283b
+-- generated: cf20d601da82
 NS.RegisterNamedMob(164197, {
     name = "Justice (gargon)",
     subtitle = "Gargon",
@@ -11878,7 +11646,6 @@ NS.RegisterNamedMob(164197, {
         { "Status", "Killable" },
     },
     summary = [=[Justice is a gargon located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325022,
@@ -11896,7 +11663,7 @@ NS.RegisterNamedMob(164197, {
 -- === END: 164197 ===
 
 -- === ENTRY: 161619 ===
--- generated: 9ae130e19a27
+-- generated: e10619667bf7
 NS.RegisterNamedMob(161619, {
     name = "Duchess Leona",
     subtitle = "Venthyr · House Redelav",
@@ -11911,7 +11678,6 @@ NS.RegisterNamedMob(161619, {
         { "Status", "Killable" },
     },
     summary = [=[Duchess Leona is a venthyr located in the Redelav Hall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -11930,7 +11696,7 @@ NS.RegisterNamedMob(161619, {
 -- === END: 161619 ===
 
 -- === ENTRY: 160660 ===
--- generated: 23cd22ca188b
+-- generated: fa27fa1d42c6
 NS.RegisterNamedMob(160660, {
     name = "Duke Kronid",
     subtitle = "Venthyr · Court of Harvesters, House Duskmire",
@@ -11945,7 +11711,6 @@ NS.RegisterNamedMob(160660, {
         { "Location", "Revendreth" },
     },
     summary = [=[Duke Kronid is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -11971,7 +11736,7 @@ NS.RegisterNamedMob(160660, {
 -- === END: 160660 ===
 
 -- === ENTRY: 159981 ===
--- generated: 2baefd47d657
+-- generated: 325170cc2d4d
 NS.RegisterNamedMob(159981, {
     name = "Lady Ivona",
     subtitle = "Venthyr · House Sourwine",
@@ -11987,7 +11752,6 @@ NS.RegisterNamedMob(159981, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Ivona is a venthyr located in the Sourwine Estate and Eternal Terrace in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -12006,7 +11770,7 @@ NS.RegisterNamedMob(159981, {
 -- === END: 159981 ===
 
 -- === ENTRY: 164575 ===
--- generated: 74e6779d6e67
+-- generated: 7c2f41bfbe91
 NS.RegisterNamedMob(164575, {
     name = "Katia",
     subtitle = "Venthyr",
@@ -12020,7 +11784,6 @@ NS.RegisterNamedMob(164575, {
         { "Status", "Killable" },
     },
     summary = [=[Katia is a venthyr located in Costel's Hideout in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -12042,7 +11805,7 @@ NS.RegisterNamedMob(164575, {
 -- === END: 164575 ===
 
 -- === ENTRY: duchess_lacrima ===
--- generated: 361ea3aaa2af
+-- generated: ef37501b50cf
 NS.RegisterNamedMob("duchess_lacrima", {
     name = "Duchess Lacrima",
     subtitle = "Venthyr · Court of Harvesters, House Briarbane",
@@ -12059,7 +11822,6 @@ NS.RegisterNamedMob("duchess_lacrima", {
     summary = [=[
         Duchess Lacrima is a venthyr located in the Grand Pallisade and at the Briarbane Stables in Revendreth. She may also appear in the Eternal Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -12077,7 +11839,7 @@ NS.RegisterNamedMob("duchess_lacrima", {
 -- === END: duchess_lacrima ===
 
 -- === ENTRY: 159884 ===
--- generated: fb2f79be7165
+-- generated: ea505f18a9e4
 NS.RegisterNamedMob(159884, {
     name = "Chancellor Ladris",
     subtitle = "Venthyr · House Primrose",
@@ -12094,7 +11856,6 @@ NS.RegisterNamedMob(159884, {
     summary = [=[
         Chancellor Ladris is a venthyr located in the Eternal Terrace in Revendreth. He is the leader of House Primrose.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -12151,7 +11912,7 @@ NS.RegisterNamedMob(178409, {
 -- === END: 178409 ===
 
 -- === ENTRY: 178102 ===
--- generated: 8b2a18cc8fbf
+-- generated: 7482f55e210d
 NS.RegisterNamedMob(178102, {
     name = "Keeneyed Eviscerator",
     subtitle = "Stoneborn",
@@ -12167,7 +11928,6 @@ NS.RegisterNamedMob(178102, {
     summary = [=[
         Keeneyed Eviscerators are stoneborn found at Dominance Keep in Revendreth during Hunting Huln. They can see through the disguise used during that quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351410,
@@ -12186,7 +11946,7 @@ NS.RegisterNamedMob(178102, {
 -- === END: 178102 ===
 
 -- === ENTRY: 178090 ===
--- generated: 03962af9b4ca
+-- generated: 0cff5d699c8a
 NS.RegisterNamedMob(178090, {
     name = "Keeneyed Guardian",
     subtitle = "Stoneborn",
@@ -12202,7 +11962,6 @@ NS.RegisterNamedMob(178090, {
     summary = [=[
         Keeneyed Guardians are stoneborn found at Dominance Keep in Revendreth during Hunting Huln. They can see through the disguise used during that quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351410,
@@ -12221,7 +11980,7 @@ NS.RegisterNamedMob(178090, {
 -- === END: 178090 ===
 
 -- === ENTRY: 160012 ===
--- generated: ac88debd67bd
+-- generated: aab0fafe4023
 NS.RegisterNamedMob(160012, {
     name = "Sir Luca",
     subtitle = "Venthyr · House Sinfang",
@@ -12239,7 +11998,6 @@ NS.RegisterNamedMob(160012, {
     summary = [=[
         Sir Luca is a venthyr located in the Redelav District in Revendreth. He can be found talking with Duchess Ileana.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -12265,7 +12023,7 @@ NS.RegisterNamedMob(160012, {
 -- === END: 160012 ===
 
 -- === ENTRY: 157444 ===
--- generated: ac74fc57053c
+-- generated: 7a4d39c5eb9d
 NS.RegisterNamedMob(157444, {
     name = "Lodge Watcher",
     subtitle = "Stoneborn",
@@ -12279,7 +12037,6 @@ NS.RegisterNamedMob(157444, {
         { "Status", "Killable" },
     },
     summary = [=[Lodge Watchers are stoneborn located at Stalker's Lodge in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317905,
@@ -12297,7 +12054,7 @@ NS.RegisterNamedMob(157444, {
 -- === END: 157444 ===
 
 -- === ENTRY: 178285 ===
--- generated: b42effac5852
+-- generated: dfe01ece2e72
 NS.RegisterNamedMob(178285, {
     name = "Lost Gorger",
     subtitle = "Devourer",
@@ -12311,7 +12068,6 @@ NS.RegisterNamedMob(178285, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Gorgers are devourers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -12334,7 +12090,7 @@ NS.RegisterNamedMob(178285, {
 -- === END: 178285 ===
 
 -- === ENTRY: 156636 ===
--- generated: ea586e326de2
+-- generated: 73221257b29a
 NS.RegisterNamedMob(156636, {
     name = "Lurking Fearspinner",
     subtitle = "Spider",
@@ -12348,7 +12104,6 @@ NS.RegisterNamedMob(156636, {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Fearspinners are spiders located in the Banewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330595,
@@ -12402,7 +12157,7 @@ NS.RegisterNamedMob(169411, {
 -- === END: 169411 ===
 
 -- === ENTRY: 157463 ===
--- generated: 5fa46eefa610
+-- generated: e68d016052d3
 NS.RegisterNamedMob(157463, {
     name = "Loyalist Fearleacher",
     subtitle = "Venthyr",
@@ -12416,7 +12171,6 @@ NS.RegisterNamedMob(157463, {
         { "Status", "Killable" },
     },
     summary = [=[Loyalist Fearleachers are venthyr located at Stalker's Lodge in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -12434,7 +12188,7 @@ NS.RegisterNamedMob(157463, {
 -- === END: 157463 ===
 
 -- === ENTRY: 158989 ===
--- generated: 53abc77a3f03
+-- generated: a8688a5a5452
 NS.RegisterNamedMob(158989, {
     name = "Living Scepter",
     subtitle = "Animated object",
@@ -12448,7 +12202,6 @@ NS.RegisterNamedMob(158989, {
         { "Status", "Killable" },
     },
     summary = [=[Living Scepters are animated objects located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337616,
@@ -12517,7 +12270,7 @@ NS.RegisterNamedMob(160727, {
 -- === END: 160727 ===
 
 -- === ENTRY: 158985 ===
--- generated: 6a4efa5a1186
+-- generated: ed15c3e4a649
 NS.RegisterNamedMob(158985, {
     name = "Living Bulwark",
     subtitle = "Animated object",
@@ -12532,7 +12285,6 @@ NS.RegisterNamedMob(158985, {
         { "Status", "Killable" },
     },
     summary = [=[Living Bulwarks are animated objects located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337629,
@@ -12552,7 +12304,7 @@ NS.RegisterNamedMob(158985, {
 -- === END: 158985 ===
 
 -- === ENTRY: 173013 ===
--- generated: 054b02176626
+-- generated: 06a5434f5494
 NS.RegisterNamedMob(173013, {
     name = "Lichsworn Necromancer",
     subtitle = "Maldraxxi necromancer · Lichsworn",
@@ -12567,7 +12319,6 @@ NS.RegisterNamedMob(173013, {
         { "Status", "Killable" },
     },
     summary = [=[Lichsworn Necromancers are Maldraxxi necromancers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -12604,7 +12355,7 @@ NS.RegisterNamedMob("lost_soul_pet", {
 -- === END: lost_soul_pet ===
 
 -- === ENTRY: 169916 ===
--- generated: 353f2e6bfe10
+-- generated: 96ab1e56e55e
 NS.RegisterNamedMob(169916, {
     name = "Lost Soul (Revendreth)",
     subtitle = "Soul",
@@ -12621,7 +12372,6 @@ NS.RegisterNamedMob(169916, {
     summary = [=[
         Lost Souls are souls located in the Menagerie of the Master and in a secret crypt in the Halls of Atonement in Revendreth. To summon Manifestation of Wrath, deliver 10 Lost Souls to a Avowed Ritualist.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310703,
@@ -12666,7 +12416,7 @@ NS.RegisterNamedMob(169916, {
 -- === END: 169916 ===
 
 -- === ENTRY: 165687 ===
--- generated: 9458f4469946
+-- generated: fc96454bd0b5
 NS.RegisterNamedMob(165687, {
     name = "Lightbound Scorcher",
     subtitle = "Lightspawn",
@@ -12680,7 +12430,6 @@ NS.RegisterNamedMob(165687, {
         { "Status", "Killable" },
     },
     summary = [=[Lightbound Scorchers are Lightspawn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323062,
@@ -12737,7 +12486,7 @@ NS.RegisterNamedMob(158988, {
 -- === END: 158988 ===
 
 -- === ENTRY: 159177 ===
--- generated: 3a3c8bd1ce1c
+-- generated: 62fb4c730e54
 NS.RegisterNamedMob(159177, {
     name = "Loyal Granitefur",
     subtitle = "Gargon",
@@ -12751,7 +12500,6 @@ NS.RegisterNamedMob(159177, {
         { "Status", "Killable" },
     },
     summary = [=[Loyal Granitefurs are gargon located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329987,
@@ -12777,7 +12525,7 @@ NS.RegisterNamedMob(159177, {
 -- === END: 159177 ===
 
 -- === ENTRY: 158708 ===
--- generated: 491b86168503
+-- generated: 10a5aa8b3428
 NS.RegisterNamedMob(158708, {
     name = "Lingering Monitor",
     subtitle = "Stone fiend",
@@ -12792,7 +12540,6 @@ NS.RegisterNamedMob(158708, {
         { "Status", "Killable" },
     },
     summary = [=[Lingering Monitors are stone fiends found at Sinfall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -12814,7 +12561,7 @@ NS.RegisterNamedMob(158708, {
 -- === END: 158708 ===
 
 -- === ENTRY: 166132 ===
--- generated: 0731272bdb85
+-- generated: fc79c0b4623a
 NS.RegisterNamedMob(166132, {
     name = "Lowly Debtor",
     subtitle = "Venthyr",
@@ -12828,7 +12575,6 @@ NS.RegisterNamedMob(166132, {
         { "Status", "Killable" },
     },
     summary = [=[Lowly Debtors are venthyr found at the Caretaker's Manor in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328291,
@@ -12842,7 +12588,7 @@ NS.RegisterNamedMob(166132, {
 -- === END: 166132 ===
 
 -- === ENTRY: 172888 ===
--- generated: 2f3139325a5f
+-- generated: 23b0dc02baea
 NS.RegisterNamedMob(172888, {
     name = "Lurking Alpha",
     subtitle = "Darkhound",
@@ -12856,7 +12602,6 @@ NS.RegisterNamedMob(172888, {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Alphas are darkhounds found at Muck Pool: Banewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330616,
@@ -12879,7 +12624,7 @@ NS.RegisterNamedMob(172888, {
 -- === END: 172888 ===
 
 -- === ENTRY: 157695 ===
--- generated: a6bbe4218fd5
+-- generated: 44150aa17813
 NS.RegisterNamedMob(157695, {
     name = "Lurking Bonemauler",
     subtitle = "Darkhound",
@@ -12893,7 +12638,6 @@ NS.RegisterNamedMob(157695, {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Bonemaulers are darkhounds found at Muck Pool: Banewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330616,
@@ -12911,7 +12655,7 @@ NS.RegisterNamedMob(157695, {
 -- === END: 157695 ===
 
 -- === ENTRY: 159496 ===
--- generated: 9a0bfb3b9b3e
+-- generated: 3f5afb727456
 NS.RegisterNamedMob(159496, {
     name = "Forgemaster Madalav",
     subtitle = "Venthyr",
@@ -12927,7 +12671,6 @@ NS.RegisterNamedMob(159496, {
     summary = [=[
         Forgemaster Madalav is a venthyr located at Dominance Keep in Revendreth. He can be summoned by members of the Venthyr Covenant after activating the Dominance Keep Anima Conductor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338157,
@@ -12987,7 +12730,7 @@ NS.RegisterNamedMob(159496, {
 -- === END: 159496 ===
 
 -- === ENTRY: 159154 ===
--- generated: df75ed489288
+-- generated: a740b7f372cf
 NS.RegisterNamedMob(159154, {
     name = "High Inquisitor Magda",
     subtitle = "Venthyr",
@@ -13005,7 +12748,6 @@ NS.RegisterNamedMob(159154, {
 
         To attack her, High Inquisitor Magda's Sinstone is needed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339913,
@@ -13097,7 +12839,7 @@ NS.RegisterNamedMob(159154, {
 -- === END: 159154 ===
 
 -- === ENTRY: maldraxxi_defector ===
--- generated: 4d1d713f98e0
+-- generated: dbbfdd4ed7d1
 NS.RegisterNamedMob("maldraxxi_defector", {
     name = "Maldraxxi Defector",
     subtitle = "Maldraxxi necromancer",
@@ -13111,7 +12853,6 @@ NS.RegisterNamedMob("maldraxxi_defector", {
         { "Status", "Killable" },
     },
     summary = [=[Maldraxxi Defectors are necromancers located at Death's End in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -13154,7 +12895,7 @@ NS.RegisterNamedMob("maldraxxi_defector", {
 -- === END: maldraxxi_defector ===
 
 -- === ENTRY: 169981 ===
--- generated: e883ad02d739
+-- generated: 28ad0644e6d5
 NS.RegisterNamedMob(169981, {
     name = "Manifestation of Dread",
     subtitle = "Manifestation",
@@ -13168,7 +12909,6 @@ NS.RegisterNamedMob(169981, {
         { "Status", "Killable" },
     },
     summary = [=[Manifestations of Dread are manifestations located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325846,
@@ -13198,7 +12938,7 @@ NS.RegisterNamedMob(169981, {
 -- === END: 169981 ===
 
 -- === ENTRY: 167543 ===
--- generated: bbfc9b4038dc
+-- generated: a0ecad3f93e0
 NS.RegisterNamedMob(167543, {
     name = "Manifestation of Fear",
     subtitle = "Manifestation",
@@ -13212,7 +12952,6 @@ NS.RegisterNamedMob(167543, {
         { "Status", "Killable" },
     },
     summary = [=[Manifestations of Fear are manifestations located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325851,
@@ -13232,7 +12971,7 @@ NS.RegisterNamedMob(167543, {
 -- === END: 167543 ===
 
 -- === ENTRY: 160455 ===
--- generated: 2425f366f2ed
+-- generated: 63193dc719c1
 NS.RegisterNamedMob(160455, {
     name = "Manifestation of Gluttony",
     subtitle = "Manifestation",
@@ -13248,7 +12987,6 @@ NS.RegisterNamedMob(160455, {
     summary = [=[
         Manifestations of Gluttony are manifestations located in the Endmire in Revendreth. They are being attacked by Ravenous Animites.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326032,
@@ -13270,7 +13008,7 @@ NS.RegisterNamedMob(160455, {
 -- === END: 160455 ===
 
 -- === ENTRY: 170048 ===
--- generated: 1d2c6248c290
+-- generated: 9d08550ce8bf
 NS.RegisterNamedMob(170048, {
     name = "Manifestation of Wrath",
     subtitle = "Manifestation",
@@ -13284,7 +13022,6 @@ NS.RegisterNamedMob(170048, {
         { "Status", "Killable" },
     },
     summary = [=[Manifestation of Wrath is a manifestation located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337996,
@@ -13316,7 +13053,7 @@ NS.RegisterNamedMob(170048, {
 -- === END: 170048 ===
 
 -- === ENTRY: 160476 ===
--- generated: 94eb8b384b2b
+-- generated: 8a6cf7397e23
 NS.RegisterNamedMob(160476, {
     name = "Manifestation of Pride (Revendreth)",
     subtitle = "Manifestation",
@@ -13331,7 +13068,6 @@ NS.RegisterNamedMob(160476, {
         { "Status", "Killable" },
     },
     summary = [=[Manifestations of Pride are manifestations located in the Endmire in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325932,
@@ -13371,7 +13107,7 @@ NS.RegisterNamedMob(160476, {
 -- === END: 160476 ===
 
 -- === ENTRY: 165979 ===
--- generated: 126b878ffaa1
+-- generated: f3ec02c3eca3
 NS.RegisterNamedMob(165979, {
     name = "Manifestation of Sin",
     subtitle = "Manifestation",
@@ -13387,7 +13123,6 @@ NS.RegisterNamedMob(165979, {
     summary = [=[
         Manifestations of Sin are manifestations that appear when the Sinstone Hoarder at the Catacombs of Regret is slain. They automatically die after 20 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325866,
@@ -13406,7 +13141,7 @@ NS.RegisterNamedMob(165979, {
 -- === END: 165979 ===
 
 -- === ENTRY: 158702 ===
--- generated: 5b70cd6f8ecd
+-- generated: 7e5790c6dfca
 NS.RegisterNamedMob(158702, {
     name = "Lurking Monitor",
     subtitle = "Gargon",
@@ -13420,7 +13155,6 @@ NS.RegisterNamedMob(158702, {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Monitors are gargon located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325022,
@@ -13438,7 +13172,7 @@ NS.RegisterNamedMob(158702, {
 -- === END: 158702 ===
 
 -- === ENTRY: manifestation_of_envy ===
--- generated: de9135d40ba2
+-- generated: 042c64b5f141
 NS.RegisterNamedMob("manifestation_of_envy", {
     name = "Manifestation of Envy",
     subtitle = "Manifestation",
@@ -13454,7 +13188,6 @@ NS.RegisterNamedMob("manifestation_of_envy", {
     summary = [=[
         Manifestations of Envy are manifestations located in the Endmire and Pridefall Hamlet in Revendreth and the Halls of Atonement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325846,
@@ -13489,7 +13222,7 @@ NS.RegisterNamedMob("manifestation_of_envy", {
 -- === END: manifestation_of_envy ===
 
 -- === ENTRY: 169502 ===
--- generated: 767e627d9b3c
+-- generated: de67956633de
 NS.RegisterNamedMob(169502, {
     name = "Manifestation of Fatigue",
     subtitle = "Manifestation",
@@ -13503,7 +13236,6 @@ NS.RegisterNamedMob(169502, {
         { "Status", "Killable" },
     },
     summary = [=[Manifestation of Fatigue are manifestations located in the Catacombs of Regret in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335474,
@@ -13526,7 +13258,7 @@ NS.RegisterNamedMob(169502, {
 -- === END: 169502 ===
 
 -- === ENTRY: 157464 ===
--- generated: 1c80dba34e14
+-- generated: 8727243ff148
 NS.RegisterNamedMob(157464, {
     name = "Malevolent Stonekeeper",
     subtitle = "Venthyr",
@@ -13540,7 +13272,6 @@ NS.RegisterNamedMob(157464, {
         { "Status", "Killable" },
     },
     summary = [=[Malevolent Stonekeepers are venthyr located at Stalker's Lodge in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329299,
@@ -13558,7 +13289,7 @@ NS.RegisterNamedMob(157464, {
 -- === END: 157464 ===
 
 -- === ENTRY: 160477 ===
--- generated: 30696f715b2a
+-- generated: d3124ffa999d
 NS.RegisterNamedMob(160477, {
     name = "Manifestation of Rage",
     subtitle = "Manifestation",
@@ -13575,7 +13306,6 @@ NS.RegisterNamedMob(160477, {
     summary = [=[
         Manifestations of Rage are manifestations located in the Endmire and Menagerie of the Master in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325846,
@@ -13651,7 +13381,7 @@ NS.RegisterNamedMob(166685, {
 -- === END: 166685 ===
 
 -- === ENTRY: 157493 ===
--- generated: 4d0846bb55d7
+-- generated: 1ccdd68c3805
 NS.RegisterNamedMob(157493, {
     name = "Malicious Hopebreaker",
     subtitle = "Venthyr",
@@ -13665,7 +13395,6 @@ NS.RegisterNamedMob(157493, {
         { "Status", "Killable" },
     },
     summary = [=[Malicious Hopebreakers are venthyr located at Stalker's Lodge in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -13704,7 +13433,7 @@ NS.RegisterNamedMob(157493, {
 -- === END: 157493 ===
 
 -- === ENTRY: 164232 ===
--- generated: 0ca183174cc2
+-- generated: f317457e2367
 NS.RegisterNamedMob(164232, {
     name = "Manifestation of Hate",
     subtitle = "Manifestation",
@@ -13718,7 +13447,6 @@ NS.RegisterNamedMob(164232, {
         { "Status", "Killable" },
     },
     summary = [=[Manifestations of Hate are manifestations located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336763,
@@ -13739,7 +13467,7 @@ NS.RegisterNamedMob(164232, {
 -- === END: 164232 ===
 
 -- === ENTRY: 159577 ===
--- generated: dc2a24f45084
+-- generated: d8a524e36dde
 NS.RegisterNamedMob(159577, {
     name = "Malevolent Minion",
     subtitle = "Stone fiend",
@@ -13753,7 +13481,6 @@ NS.RegisterNamedMob(159577, {
         { "Status", "Killable" },
     },
     summary = [=[Malevolent Minions are stone fiends located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -13774,7 +13501,7 @@ NS.RegisterNamedMob(159577, {
 -- === END: 159577 ===
 
 -- === ENTRY: 163819 ===
--- generated: 9cf6d2762065
+-- generated: 04495c91b962
 NS.RegisterNamedMob(163819, {
     name = "Maddened Summoner",
     subtitle = "Venthyr",
@@ -13788,7 +13515,6 @@ NS.RegisterNamedMob(163819, {
         { "Status", "Killable" },
     },
     summary = [=[Maddened Summoners are venthyr found at the Cinderwall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328291,
@@ -13807,7 +13533,7 @@ NS.RegisterNamedMob(163819, {
 -- === END: 163819 ===
 
 -- === ENTRY: 159495 ===
--- generated: e8522cf46db8
+-- generated: a42c867c49bc
 NS.RegisterNamedMob(159495, {
     name = "Mire Dredger",
     subtitle = "Dredger",
@@ -13823,7 +13549,6 @@ NS.RegisterNamedMob(159495, {
     summary = [=[
         Mire Dredgers are dredgers located in Dominance Keep in Revendreth. Some of them are disguised Dreadlord Infiltrators.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -13846,7 +13571,7 @@ NS.RegisterNamedMob(159495, {
 -- === END: 159495 ===
 
 -- === ENTRY: 168093 ===
--- generated: 6ccdacf7f579
+-- generated: bb612b6470d0
 NS.RegisterNamedMob(168093, {
     name = "Summoner Marcelis",
     subtitle = "Venthyr",
@@ -13860,7 +13585,6 @@ NS.RegisterNamedMob(168093, {
         { "Status", "Killable" },
     },
     summary = [=[Summoner Marcelis is a venthyr located in Cinderwall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -13893,7 +13617,7 @@ NS.RegisterNamedMob(168093, {
 -- === END: 168093 ===
 
 -- === ENTRY: 165821 ===
--- generated: 5be437415458
+-- generated: 39e6bedc71c7
 NS.RegisterNamedMob(165821, {
     name = "Manor Leecher",
     subtitle = "Venthyr",
@@ -13907,7 +13631,6 @@ NS.RegisterNamedMob(165821, {
         { "Status", "Killable" },
     },
     summary = [=[Manor Leechers are venthyr located at the Caretaker's Manor in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -13930,7 +13653,7 @@ NS.RegisterNamedMob(165821, {
 -- === END: 165821 ===
 
 -- === ENTRY: 161623 ===
--- generated: bf0ac24ac4e2
+-- generated: 5a1e18f3529a
 NS.RegisterNamedMob(161623, {
     name = "Sir Marius",
     subtitle = "Venthyr · House Redelav",
@@ -13945,7 +13668,6 @@ NS.RegisterNamedMob(161623, {
         { "Status", "Killable" },
     },
     summary = [=[Sir Marius is a venthyr located in the Redelav Hall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329310,
@@ -13964,7 +13686,7 @@ NS.RegisterNamedMob(161623, {
 -- === END: 161623 ===
 
 -- === ENTRY: 159967 ===
--- generated: ff4c2662275d
+-- generated: fb5119013f38
 NS.RegisterNamedMob(159967, {
     name = "Duchess Minodora",
     subtitle = "Venthyr · House Primrose",
@@ -13980,7 +13702,6 @@ NS.RegisterNamedMob(159967, {
         { "Status", "Killable" },
     },
     summary = [=[Duchess Minodora is a venthyr located in the Primrose Residence in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -14030,7 +13751,7 @@ NS.RegisterNamedMob(163861, {
 -- === END: 163861 ===
 
 -- === ENTRY: 163476 ===
--- generated: e36833c3d484
+-- generated: 7d2f685bd0ad
 NS.RegisterNamedMob(163476, {
     name = "Militant Stonecaller",
     subtitle = "Venthyr",
@@ -14044,7 +13765,6 @@ NS.RegisterNamedMob(163476, {
         { "Status", "Killable" },
     },
     summary = [=[Militant Stonecallers are venthyr located in the Menagerie of the Master in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318879,
@@ -14058,7 +13778,7 @@ NS.RegisterNamedMob(163476, {
 -- === END: 163476 ===
 
 -- === ENTRY: 168287 ===
--- generated: c50db0ffdfad
+-- generated: 41e391459d96
 NS.RegisterNamedMob(168287, {
     name = "Hopebreaker Marku",
     subtitle = "Venthyr",
@@ -14072,7 +13792,6 @@ NS.RegisterNamedMob(168287, {
         { "Status", "Killable" },
     },
     summary = [=[Hopebreaker Marku is a venthyr located in Dredhollow in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -14117,7 +13836,7 @@ NS.RegisterNamedMob(168287, {
 -- === END: 168287 ===
 
 -- === ENTRY: 161891 ===
--- generated: 7e6d3efaf800
+-- generated: 6dd815b2e1ef
 NS.RegisterNamedMob(161891, {
     name = "Lord Mortegore",
     subtitle = "Boneguard",
@@ -14134,7 +13853,6 @@ NS.RegisterNamedMob(161891, {
     summary = [=[
         Lord Mortegore is a boneguard located at Death's End in Revendreth. To summon him, kill Maldraxxi Defectors to loot Mortegore Scroll, needed to activate four Mortegore Sigils.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339663,
@@ -14206,7 +13924,7 @@ NS.RegisterNamedMob(161891, {
 -- === END: 161891 ===
 
 -- === ENTRY: 165041 ===
--- generated: 1b0283527595
+-- generated: a63244655e06
 NS.RegisterNamedMob(165041, {
     name = "Guardian Mastrus",
     subtitle = "Stoneborn",
@@ -14220,7 +13938,6 @@ NS.RegisterNamedMob(165041, {
         { "Status", "Killable" },
     },
     summary = [=[Guardian Mastrus is a stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317877,
@@ -14255,7 +13972,7 @@ NS.RegisterNamedMob(165041, {
 -- === END: 165041 ===
 
 -- === ENTRY: 159999 ===
--- generated: c89a8fece84f
+-- generated: 94f3f938a819
 NS.RegisterNamedMob(159999, {
     name = "Madame Miriana",
     subtitle = "Venthyr · House Duskmire",
@@ -14273,7 +13990,6 @@ NS.RegisterNamedMob(159999, {
     summary = [=[
         Madame Miriana is a venthyr located in the Redelav District in Revendreth. She walks between the Duskmire Domain and the Sinfang Parlor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -14291,7 +14007,7 @@ NS.RegisterNamedMob(159999, {
 -- === END: 159999 ===
 
 -- === ENTRY: taskmaster_matyas ===
--- generated: fa41461447b2
+-- generated: 4b5c6d86a4f6
 NS.RegisterNamedMob("taskmaster_matyas", {
     name = "Taskmaster Matyas",
     subtitle = "Venthyr · House Briarbane",
@@ -14312,7 +14028,6 @@ NS.RegisterNamedMob("taskmaster_matyas", {
 
         To finish him off Nadjia and the Maw Walker continued to Witherfall Ruin where Matyas and his followers were garrisoned and believed to have run to. As the Maw Walker was killing his followers and freeing the compelled ones, Nadjia found Matyas in the upper area of the tower. As she named the Maw Walker her second, they engaged with Matyas and helped her kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329151,
@@ -14376,7 +14091,7 @@ NS.RegisterNamedMob(167934, {
 -- === END: 167934 ===
 
 -- === ENTRY: 160850 ===
--- generated: 4592a5bae326
+-- generated: 588fb627f023
 NS.RegisterNamedMob(160850, {
     name = "Sinkeeper Mateo",
     subtitle = "Venthyr",
@@ -14391,7 +14106,6 @@ NS.RegisterNamedMob(160850, {
         { "Status", "Killable" },
     },
     summary = [=[Sinkeeper Mateo is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -14421,7 +14135,7 @@ NS.RegisterNamedMob(160850, {
 -- === END: 160850 ===
 
 -- === ENTRY: 159988 ===
--- generated: f1662ca74815
+-- generated: 1f009b0b8a0a
 NS.RegisterNamedMob(159988, {
     name = "Duke Mihas",
     subtitle = "Venthyr · House Sourwine",
@@ -14439,7 +14153,6 @@ NS.RegisterNamedMob(159988, {
     summary = [=[
         Duke Mihas is a venthyr located in the Redelav District in Revendreth. He can be found talking with Madame Sorina outside the Sourwine Estate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -14465,7 +14178,7 @@ NS.RegisterNamedMob(159988, {
 -- === END: 159988 ===
 
 -- === ENTRY: 158193 ===
--- generated: df1b67a487ec
+-- generated: c03af87f177e
 NS.RegisterNamedMob(158193, {
     name = "Manor Servant",
     subtitle = "Dredger",
@@ -14479,7 +14192,6 @@ NS.RegisterNamedMob(158193, {
         { "Status", "Killable" },
     },
     summary = [=[Manor Servants are dredgers located at the Caretaker's Manor in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -14493,7 +14205,7 @@ NS.RegisterNamedMob(158193, {
 -- === END: 158193 ===
 
 -- === ENTRY: 162276 ===
--- generated: 71c8e515c737
+-- generated: 479496308476
 NS.RegisterNamedMob(162276, {
     name = "Maximus",
     subtitle = "Gargon",
@@ -14507,7 +14219,6 @@ NS.RegisterNamedMob(162276, {
         { "Status", "Killable" },
     },
     summary = [=[Maximus is a gargon summoned by Sara Wight at Stalker's Lodge in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329989,
@@ -14526,7 +14237,7 @@ NS.RegisterNamedMob(162276, {
 -- === END: 162276 ===
 
 -- === ENTRY: 168215 ===
--- generated: 9655600e6713
+-- generated: a50a80239850
 NS.RegisterNamedMob(168215, {
     name = "Merciless Tormentor",
     subtitle = "Venthyr",
@@ -14540,7 +14251,6 @@ NS.RegisterNamedMob(168215, {
         { "Status", "Killable" },
     },
     summary = [=[Merciless Tormentors are venthyr located at the Grand Palisade in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -14554,7 +14264,7 @@ NS.RegisterNamedMob(168215, {
 -- === END: 168215 ===
 
 -- === ENTRY: 159973 ===
--- generated: 98c7fb93031b
+-- generated: ea58d63a841b
 NS.RegisterNamedMob(159973, {
     name = "Duke Mitica",
     subtitle = "Venthyr · House Iremoore",
@@ -14569,7 +14279,6 @@ NS.RegisterNamedMob(159973, {
         { "Status", "Killable" },
     },
     summary = [=[Duke Mitica is a venthyr located in the Eternal Terrace in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -14621,7 +14330,7 @@ NS.RegisterNamedMob(173493, {
 -- === END: 173493 ===
 
 -- === ENTRY: 159657 ===
--- generated: a82fb67aa823
+-- generated: 94eb3b68474d
 NS.RegisterNamedMob(159657, {
     name = "Viscount Nicolae",
     subtitle = "Venthyr · House Thornhill",
@@ -14638,7 +14347,6 @@ NS.RegisterNamedMob(159657, {
     summary = [=[
         Viscount Nicolae is a venthyr located in the Old Gate in Revendreth. He is the new owner of Thornhill Manor, and Bogdan sent the Maw Walker to kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -14671,7 +14379,7 @@ NS.RegisterNamedMob(159657, {
 -- === END: 159657 ===
 
 -- === ENTRY: 160011 ===
--- generated: 71dafc80f7a0
+-- generated: c4df58dbe056
 NS.RegisterNamedMob(160011, {
     name = "Lord Neculai",
     subtitle = "Venthyr · House Sinfang",
@@ -14687,7 +14395,6 @@ NS.RegisterNamedMob(160011, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Neculai is a venthyr located in the Sinfang Parlor in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -14706,7 +14413,7 @@ NS.RegisterNamedMob(160011, {
 -- === END: 160011 ===
 
 -- === ENTRY: 169330 ===
--- generated: 12f2467faf31
+-- generated: fc4b971233d2
 NS.RegisterNamedMob(169330, {
     name = "Mucky Grunt",
     subtitle = "Dredger",
@@ -14728,7 +14435,6 @@ NS.RegisterNamedMob(169330, {
         - Viscount Nicolae
         - Theotar
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -14747,7 +14453,7 @@ NS.RegisterNamedMob(169330, {
 -- === END: 169330 ===
 
 -- === ENTRY: 175566 ===
--- generated: ed359aa542c5
+-- generated: ba2e2b6a420e
 NS.RegisterNamedMob(175566, {
     name = "Needler Swarm",
     subtitle = "Firefly",
@@ -14761,7 +14467,6 @@ NS.RegisterNamedMob(175566, {
         { "Status", "Killable" },
     },
     summary = [=[Needler Swarms are swarms of fireflies located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320592,
@@ -14779,7 +14484,7 @@ NS.RegisterNamedMob(175566, {
 -- === END: 175566 ===
 
 -- === ENTRY: 172715 ===
--- generated: e7d1e8729de5
+-- generated: 68a2d56f5474
 NS.RegisterNamedMob(172715, {
     name = "Muckpool Investigator",
     subtitle = "Venthyr",
@@ -14793,7 +14498,6 @@ NS.RegisterNamedMob(172715, {
         { "Status", "Killable" },
     },
     summary = [=[Muckpool Investigators are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328414,
@@ -14828,7 +14532,7 @@ NS.RegisterNamedMob(172715, {
 -- === END: 172715 ===
 
 -- === ENTRY: 159156 ===
--- generated: 475223dfd1fc
+-- generated: ce8b7bb4b74f
 NS.RegisterNamedMob(159156, {
     name = "Grand Inquisitor Nicu",
     subtitle = "Venthyr",
@@ -14846,7 +14550,6 @@ NS.RegisterNamedMob(159156, {
 
         To attack him, Grand Inquisitor Nicu's Sinstone is needed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -14978,7 +14681,7 @@ NS.RegisterNamedMob(166042, {
 -- === END: 166042 ===
 
 -- === ENTRY: 168392 ===
--- generated: c926465280be
+-- generated: ee8db4e5cf4f
 NS.RegisterNamedMob(168392, {
     name = "Hopebreaker Mursa",
     subtitle = "Venthyr",
@@ -14994,7 +14697,6 @@ NS.RegisterNamedMob(168392, {
     summary = [=[
         Hopebreaker Mursa is a venthyr located in Dredhollow in Revendreth. She walks back and forth between cages containing Abandoned Souls, draining the souls while questioning them about the Maw Walker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -15037,7 +14739,7 @@ NS.RegisterNamedMob(168392, {
 -- === END: 168392 ===
 
 -- === ENTRY: 177521 ===
--- generated: a52ec7409b09
+-- generated: fb85b6da32fe
 NS.RegisterNamedMob(177521, {
     name = "Nal'ragas",
     subtitle = "Nathrezim",
@@ -15054,7 +14756,6 @@ NS.RegisterNamedMob(177521, {
     summary = [=[
         Nal'ragas is a dreadlord who impersonated Chelra the Bladewall ever since she was beheaded for helping in Prince Renathal's rebellion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353621,
@@ -15074,7 +14775,7 @@ NS.RegisterNamedMob(177521, {
 -- === END: 177521 ===
 
 -- === ENTRY: 173634 ===
--- generated: 0cbc241a35c9
+-- generated: 749d2cfbb557
 NS.RegisterNamedMob(173634, {
     name = "Muckribbon",
     subtitle = "Sea serpent",
@@ -15090,7 +14791,6 @@ NS.RegisterNamedMob(173634, {
     summary = [=[
         Muckribbon is a sea serpent located in Revendreth. They can be summoned by interacting with the Forgotten Angler's Rod.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342948,
@@ -15120,7 +14820,7 @@ NS.RegisterNamedMob(173634, {
 -- === END: 173634 ===
 
 -- === ENTRY: 169623 ===
--- generated: 2bfb11d93105
+-- generated: 83cc1b027aec
 NS.RegisterNamedMob(169623, {
     name = "Muck Rat",
     subtitle = "Rat",
@@ -15135,7 +14835,6 @@ NS.RegisterNamedMob(169623, {
         { "Status", "Killable" },
     },
     summary = [=[Muck Rats are rats located in the Eternal Terrace in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330616,
@@ -15149,7 +14848,7 @@ NS.RegisterNamedMob(169623, {
 -- === END: 169623 ===
 
 -- === ENTRY: 160842 ===
--- generated: 0eb0449148a9
+-- generated: bbe107614e47
 NS.RegisterNamedMob(160842, {
     name = "Nefarious Collector",
     subtitle = "Venthyr",
@@ -15163,7 +14862,6 @@ NS.RegisterNamedMob(160842, {
         { "Status", "Killable" },
     },
     summary = [=[Nefarious Collectors are venthyr located in Archivam in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328414,
@@ -15199,7 +14897,7 @@ NS.RegisterNamedMob(160842, {
 -- === END: 160842 ===
 
 -- === ENTRY: 159460 ===
--- generated: 78125f71eb16
+-- generated: eafab890c3d1
 NS.RegisterNamedMob(159460, {
     name = "Nightwidow Horror",
     subtitle = "Spider",
@@ -15213,7 +14911,6 @@ NS.RegisterNamedMob(159460, {
         { "Status", "Killable" },
     },
     summary = [=[Nightwidow Horrors are spiders located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328772,
@@ -15251,7 +14948,7 @@ NS.RegisterNamedMob(159460, {
 -- === END: 159460 ===
 
 -- === ENTRY: 164021 ===
--- generated: 544a04da821d
+-- generated: 29d07b46be91
 NS.RegisterNamedMob(164021, {
     name = "Nightcloak Fencer",
     subtitle = "Venthyr",
@@ -15265,7 +14962,6 @@ NS.RegisterNamedMob(164021, {
         { "Status", "Killable" },
     },
     summary = [=[Nightcloak Fencers are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318892,
@@ -15289,7 +14985,7 @@ NS.RegisterNamedMob(164021, {
 -- === END: 164021 ===
 
 -- === ENTRY: 172713 ===
--- generated: dd4a78a669fb
+-- generated: 26ea52a4c1e0
 NS.RegisterNamedMob(172713, {
     name = "Muckpool Vandal",
     subtitle = "Venthyr",
@@ -15303,7 +14999,6 @@ NS.RegisterNamedMob(172713, {
         { "Status", "Killable" },
     },
     summary = [=[Muckpool Vandals are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -15390,7 +15085,7 @@ NS.RegisterNamedMob(167189, {
 -- === END: 167189 ===
 
 -- === ENTRY: 166993 ===
--- generated: 4007cf92aba6
+-- generated: e8feaff8addf
 NS.RegisterNamedMob(166993, {
     name = "Huntmaster Petrus",
     subtitle = "Venthyr · House Briarbane",
@@ -15405,7 +15100,6 @@ NS.RegisterNamedMob(166993, {
         { "Status", "Killable" },
     },
     summary = [=[Huntmaster Petrus is a venthyr located at Witherfall Ruins in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336659,
@@ -15455,7 +15149,7 @@ NS.RegisterNamedMob(166993, {
 -- === END: 166993 ===
 
 -- === ENTRY: 156919 ===
--- generated: c6acc566a8f1
+-- generated: fe7e19217bf3
 NS.RegisterNamedMob(156919, {
     name = "Inquisitor Petre",
     subtitle = "Venthyr",
@@ -15473,7 +15167,6 @@ NS.RegisterNamedMob(156919, {
 
         Inquisitor Petre's Sinstone is needed to attack him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329401,
@@ -15553,7 +15246,7 @@ NS.RegisterNamedMob(156919, {
 -- === END: 156919 ===
 
 -- === ENTRY: 168395 ===
--- generated: 90821f0666fb
+-- generated: ad0e9c8d0ea0
 NS.RegisterNamedMob(168395, {
     name = "Pain (gargon)",
     subtitle = "Gargon",
@@ -15567,7 +15260,6 @@ NS.RegisterNamedMob(168395, {
         { "Status", "Killable" },
     },
     summary = [=[Pain is a gargon located at Dredhollow in Revendreth. It is the pet of Hopebreaker Vilstav.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325022,
@@ -15581,7 +15273,7 @@ NS.RegisterNamedMob(168395, {
 -- === END: 168395 ===
 
 -- === ENTRY: noble_courtier ===
--- generated: dd30127555c9
+-- generated: 7fdfe3745f6b
 NS.RegisterNamedMob("noble_courtier", {
     name = "Noble Courtier",
     subtitle = "Venthyr",
@@ -15595,7 +15287,6 @@ NS.RegisterNamedMob("noble_courtier", {
         { "Status", "Killable" },
     },
     summary = [=[Noble Courtiers are venthyr located in the Court of the Harvesters in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318344,
@@ -15643,7 +15334,7 @@ NS.RegisterNamedMob("noble_courtier", {
 -- === END: noble_courtier ===
 
 -- === ENTRY: 163149 ===
--- generated: 460763e20d17
+-- generated: 540c46011a87
 NS.RegisterNamedMob(163149, {
     name = "Old Gate Dredger",
     subtitle = "Dredger",
@@ -15658,7 +15349,6 @@ NS.RegisterNamedMob(163149, {
         { "Status", "Killable" },
     },
     summary = [=[Old Gate Dredgers are dredgers located at the Old Gate in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317747,
@@ -15677,7 +15367,7 @@ NS.RegisterNamedMob(163149, {
 -- === END: 163149 ===
 
 -- === ENTRY: 165175 ===
--- generated: 0b1909840713
+-- generated: 7e9a0b0aefef
 NS.RegisterNamedMob(165175, {
     name = "Prideful Hulk",
     subtitle = "Manifestation",
@@ -15691,7 +15381,6 @@ NS.RegisterNamedMob(165175, {
         { "Status", "Killable" },
     },
     summary = [=[Prideful Hulk is a manifestation located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333427,
@@ -15721,7 +15410,7 @@ NS.RegisterNamedMob(165175, {
 -- === END: 165175 ===
 
 -- === ENTRY: 163624 ===
--- generated: d272f0a670d6
+-- generated: 18364967676d
 NS.RegisterNamedMob(163624, {
     name = "The Pale Doom",
     subtitle = "Devourer",
@@ -15735,7 +15424,6 @@ NS.RegisterNamedMob(163624, {
         { "Status", "Killable" },
     },
     summary = [=[The Pale Doom is a devourer located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -15769,7 +15457,7 @@ NS.RegisterNamedMob(163624, {
 -- === END: 163624 ===
 
 -- === ENTRY: 168345 ===
--- generated: 28dfd48639da
+-- generated: 2765ddbe3798
 NS.RegisterNamedMob(168345, {
     name = "Parched Gorger",
     subtitle = "Devourer",
@@ -15784,7 +15472,6 @@ NS.RegisterNamedMob(168345, {
         { "Status", "Killable" },
     },
     summary = [=[Parched Gorgers are devourers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -15897,7 +15584,7 @@ NS.RegisterNamedMob(166669, {
 -- === END: 166669 ===
 
 -- === ENTRY: 156918 ===
--- generated: 5c7a32058471
+-- generated: 466f1332a3a1
 NS.RegisterNamedMob(156918, {
     name = "Inquisitor Otilia",
     subtitle = "Venthyr",
@@ -15915,7 +15602,6 @@ NS.RegisterNamedMob(156918, {
 
         To attack her, Inquisitor Otilia's Sinstone is needed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329401,
@@ -15997,7 +15683,7 @@ NS.RegisterNamedMob(156918, {
 -- === END: 156918 ===
 
 -- === ENTRY: 159964 ===
--- generated: 00a85a0f3d10
+-- generated: b76e702c8b98
 NS.RegisterNamedMob(159964, {
     name = "Lady Oana",
     subtitle = "Venthyr · House Primrose",
@@ -16015,7 +15701,6 @@ NS.RegisterNamedMob(159964, {
     summary = [=[
         Lady Oana is a venthyr located outside the Primrose Residence in the Redelav District in Revendreth. She can be found absolving an Abject Soul of its past sins, occasionally spawning various memories.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -16035,7 +15720,7 @@ NS.RegisterNamedMob(159964, {
 -- === END: 159964 ===
 
 -- === ENTRY: 167902 ===
--- generated: 18fbb99d2ba0
+-- generated: 0fac0950d457
 NS.RegisterNamedMob(167902, {
     name = "Old Gate Merchant",
     subtitle = "Venthyr",
@@ -16049,7 +15734,6 @@ NS.RegisterNamedMob(167902, {
         { "Status", "Killable" },
     },
     summary = [=[Old Gate Merchants are venthyr located at the Old Gate in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -16081,7 +15765,7 @@ NS.RegisterNamedMob(167902, {
 -- === END: 167902 ===
 
 -- === ENTRY: 160003 ===
--- generated: 69f2ec244d26
+-- generated: 6b369e36d5c1
 NS.RegisterNamedMob(160003, {
     name = "Duke Omor",
     subtitle = "Venthyr · House Redelav",
@@ -16099,7 +15783,6 @@ NS.RegisterNamedMob(160003, {
     summary = [=[
         Duke Omor is a venthyr located in the Redelav District in Revendreth. He can be found talking to Sir Vilhelm outside the Redelav Hall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329310,
@@ -16122,7 +15805,7 @@ NS.RegisterNamedMob(160003, {
 -- === END: 160003 ===
 
 -- === ENTRY: 167190 ===
--- generated: 2bca8e135cd8
+-- generated: a5beb9318b75
 NS.RegisterNamedMob(167190, {
     name = "Pestering Mite",
     subtitle = "Devourer",
@@ -16138,7 +15821,6 @@ NS.RegisterNamedMob(167190, {
     summary = [=[
         Pestering Mites are devourers that spawn at the Dredgewood in Revendreth during Dirty Job: Wood Work.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333612,
@@ -16152,7 +15834,7 @@ NS.RegisterNamedMob(167190, {
 -- === END: 167190 ===
 
 -- === ENTRY: 159970 ===
--- generated: 18a6544f9924
+-- generated: 384f04ddc3c0
 NS.RegisterNamedMob(159970, {
     name = "Duchess Odeta",
     subtitle = "Venthyr · House Iremoore",
@@ -16167,7 +15849,6 @@ NS.RegisterNamedMob(159970, {
         { "Status", "Killable" },
     },
     summary = [=[Duchess Odeta is a venthyr located in the Eternal Terrace in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -16198,7 +15879,7 @@ NS.RegisterNamedMob(159970, {
 -- === END: 159970 ===
 
 -- === ENTRY: 161770 ===
--- generated: d546f6053f74
+-- generated: a3113bb62011
 NS.RegisterNamedMob(161770, {
     name = "Lady Ouix'Ara",
     subtitle = "Lich · House of Rituals",
@@ -16216,7 +15897,6 @@ NS.RegisterNamedMob(161770, {
     summary = [=[
         Lady Ouix'Ara is a lich of the House of Rituals who oversees Death's End in Revendreth from a platform in the southeastern part of the camp. She is a servant of Kel'Thuzad and the hand of Margrave Sin'dane in Revendreth, and hopes to ascend to the rank of baroness. Ouix'Ara has entered an agreement with the Tithelord, in which he supplies her with anima that she sends to Kel'Thuzad's allies in Maldraxxus, while she in turn provides the Tithelord and his venthyr allies with Maldraxxian weapons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -16261,7 +15941,7 @@ NS.RegisterNamedMob(161770, {
 -- === END: 161770 ===
 
 -- === ENTRY: 172786 ===
--- generated: 3ff6a22c25e8
+-- generated: 8d8468a3255c
 NS.RegisterNamedMob(172786, {
     name = "Petrified Servant",
     subtitle = "Stone fiend",
@@ -16275,7 +15955,6 @@ NS.RegisterNamedMob(172786, {
         { "Status", "Killable" },
     },
     summary = [=[Petrified Servants are stone fiends located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316244,
@@ -16300,7 +15979,7 @@ NS.RegisterNamedMob(172786, {
 -- === END: 172786 ===
 
 -- === ENTRY: 170973 ===
--- generated: 4b95c2700871
+-- generated: 8e10de2b309b
 NS.RegisterNamedMob(170973, {
     name = "Package-Snatcher",
     subtitle = "Stone fiend",
@@ -16314,7 +15993,6 @@ NS.RegisterNamedMob(170973, {
         { "Status", "Killable" },
     },
     summary = [=[Package-Snatchers are stone fiends found guarding Stoneborn Satchels in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316511,
@@ -16330,7 +16008,7 @@ NS.RegisterNamedMob(170973, {
 -- === END: 170973 ===
 
 -- === ENTRY: 169006 ===
--- generated: 9221d521f3ca
+-- generated: eae0d5c9205f
 NS.RegisterNamedMob(169006, {
     name = "Noble Patron",
     subtitle = "Venthyr",
@@ -16344,7 +16022,6 @@ NS.RegisterNamedMob(169006, {
         { "Status", "Killable" },
     },
     summary = [=[Noble Patrons are venthyr found at Castle Nathria in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -16363,7 +16040,7 @@ NS.RegisterNamedMob(169006, {
 -- === END: 169006 ===
 
 -- === ENTRY: 159153 ===
--- generated: d0513f6cd2a8
+-- generated: 22fc4c33c01d
 NS.RegisterNamedMob(159153, {
     name = "High Inquisitor Radu",
     subtitle = "Venthyr",
@@ -16381,7 +16058,6 @@ NS.RegisterNamedMob(159153, {
 
         To attack her, High Inquisitor Radu's Sinstone is needed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339905,
@@ -16468,7 +16144,7 @@ NS.RegisterNamedMob(159153, {
 -- === END: 159153 ===
 
 -- === ENTRY: 166206 ===
--- generated: 04b2c792d34e
+-- generated: e1cf44660012
 NS.RegisterNamedMob(166206, {
     name = "Primordial Sludge",
     subtitle = "Ooze",
@@ -16483,7 +16159,6 @@ NS.RegisterNamedMob(166206, {
         { "Status", "Killable" },
     },
     summary = [=[Primordial Sludges are oozes located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338011,
@@ -16515,7 +16190,7 @@ NS.RegisterNamedMob(166206, {
 -- === END: 166206 ===
 
 -- === ENTRY: 157892 ===
--- generated: 0bed14d910d8
+-- generated: 13dadf78eecf
 NS.RegisterNamedMob(157892, {
     name = "Ravaging Devourer",
     subtitle = "Devourer",
@@ -16528,7 +16203,6 @@ NS.RegisterNamedMob(157892, {
         { "Location", "Dredgewood, Revendreth" },
     },
     summary = [=[Ravaging Devourers are devourers located in Dredgewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -16559,7 +16233,7 @@ NS.RegisterNamedMob(157892, {
 -- === END: 157892 ===
 
 -- === ENTRY: 173603 ===
--- generated: cfe0edc96fe7
+-- generated: a854d5193572
 NS.RegisterNamedMob(173603, {
     name = "Rapier of the Fearless",
     subtitle = "Animated object",
@@ -16574,7 +16248,6 @@ NS.RegisterNamedMob(173603, {
     summary = [=[
         Rapier of the Fearless is an animated weapon located atop a building in Archivam in Revendreth. It initially appears to be a regular sword stuck in the rubble, but attempting to pick it up causes it to attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337625,
@@ -16592,7 +16265,7 @@ NS.RegisterNamedMob(173603, {
 -- === END: 173603 ===
 
 -- === ENTRY: 157740 ===
--- generated: 62e078ab022e
+-- generated: 1d92ff56d8a3
 NS.RegisterNamedMob(157740, {
     name = "Marquis Pummeler",
     subtitle = "Venthyr",
@@ -16606,7 +16279,6 @@ NS.RegisterNamedMob(157740, {
         { "Status", "Killable" },
     },
     summary = [=[Marquis Pummeler is a venthyr located in the Desiccation in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -16632,7 +16304,7 @@ NS.RegisterNamedMob(157740, {
 -- === END: 157740 ===
 
 -- === ENTRY: 166852 ===
--- generated: ec27954cb0e3
+-- generated: ed8d32aff739
 NS.RegisterNamedMob(166852, {
     name = "Rampaging Mite",
     subtitle = "Devourer",
@@ -16647,7 +16319,6 @@ NS.RegisterNamedMob(166852, {
         { "Status", "Killable" },
     },
     summary = [=[Rampaging Mites are devourers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -16672,7 +16343,7 @@ NS.RegisterNamedMob(166852, {
 -- === END: 166852 ===
 
 -- === ENTRY: 159113 ===
--- generated: 1c059adb1343
+-- generated: fc5d3be399fd
 NS.RegisterNamedMob(159113, {
     name = "Harbinger Raan'kul",
     subtitle = "Stoneborn",
@@ -16686,7 +16357,6 @@ NS.RegisterNamedMob(159113, {
         { "Status", "Killable" },
     },
     summary = [=[Harbinger Raan'kul is a stoneborn located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316517,
@@ -16734,7 +16404,7 @@ NS.RegisterNamedMob(159113, {
 -- === END: 159113 ===
 
 -- === ENTRY: 172483 ===
--- generated: ecf0e4c2b9be
+-- generated: fcd05bd1e421
 NS.RegisterNamedMob(172483, {
     name = "Ravenous Devourer",
     subtitle = "Devourer",
@@ -16748,7 +16418,6 @@ NS.RegisterNamedMob(172483, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Devourers are devourers located in the Endmire in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -16785,7 +16454,7 @@ NS.RegisterNamedMob(172483, {
 -- === END: 172483 ===
 
 -- === ENTRY: 160614 ===
--- generated: ab90126ae8e7
+-- generated: b12b4bfd3d9d
 NS.RegisterNamedMob(160614, {
     name = "Ravenous Swarm",
     subtitle = "Firefly",
@@ -16802,7 +16471,6 @@ NS.RegisterNamedMob(160614, {
     summary = [=[
         Ravenous Swarms are swarms of fireflies located in the Ember Ward in Revendreth. The individual insects are called Ravenous Swarmers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320592,
@@ -16852,7 +16520,7 @@ NS.RegisterNamedMob(158830, {
 -- === END: 158830 ===
 
 -- === ENTRY: 163979 ===
--- generated: 5b74dc9c6411
+-- generated: fe249a2065a3
 NS.RegisterNamedMob(163979, {
     name = "Profane Invoker",
     subtitle = "Venthyr",
@@ -16868,7 +16536,6 @@ NS.RegisterNamedMob(163979, {
     summary = [=[
         Profane Invokers are venthyr located in the Menagerie of the Master in Revendreth. They are draining anima from Repentant Souls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318844,
@@ -16882,7 +16549,7 @@ NS.RegisterNamedMob(163979, {
 -- === END: 163979 ===
 
 -- === ENTRY: 166087 ===
--- generated: d3c2af0f53e8
+-- generated: 15716209d654
 NS.RegisterNamedMob(166087, {
     name = "Privileged Contributor",
     subtitle = "Venthyr",
@@ -16897,7 +16564,6 @@ NS.RegisterNamedMob(166087, {
         { "Status", "Killable" },
     },
     summary = [=[Privileged Contributors are venthyr located at the Caretaker's Manor in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328286,
@@ -16924,7 +16590,7 @@ NS.RegisterNamedMob(166087, {
 -- === END: 166087 ===
 
 -- === ENTRY: 165176 ===
--- generated: 85afe6879199
+-- generated: 35801aa3a0cd
 NS.RegisterNamedMob(165176, {
     name = "Prideful Leecher",
     subtitle = "Manifestation",
@@ -16938,7 +16604,6 @@ NS.RegisterNamedMob(165176, {
         { "Status", "Killable" },
     },
     summary = [=[Prideful Leechers are manifestations located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333431,
@@ -16956,7 +16621,7 @@ NS.RegisterNamedMob(165176, {
 -- === END: 165176 ===
 
 -- === ENTRY: 163960 ===
--- generated: 4cf68ec07472
+-- generated: 513e891d77c2
 NS.RegisterNamedMob(163960, {
     name = "Ravenous Thirstlurker",
     subtitle = "Devourer",
@@ -16969,7 +16634,6 @@ NS.RegisterNamedMob(163960, {
         { "Location", "Banewood, Revendreth" },
     },
     summary = [=[Ravenous Thirstlurkers are devourers located in the Banewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -17007,7 +16671,7 @@ NS.RegisterNamedMob(163960, {
 -- === END: 163960 ===
 
 -- === ENTRY: 165942 ===
--- generated: 01dfcf536bc8
+-- generated: 4d3a2930e98e
 NS.RegisterNamedMob(165942, {
     name = "Rageback Gargon",
     subtitle = "Gargon",
@@ -17021,7 +16685,6 @@ NS.RegisterNamedMob(165942, {
         { "Status", "Killable" },
     },
     summary = [=[Rageback Gargons are gargons found at Dominance Keep in Revendreth during Harvester of Wrath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -17035,7 +16698,7 @@ NS.RegisterNamedMob(165942, {
 -- === END: 165942 ===
 
 -- === ENTRY: 164049 ===
--- generated: 7d1ea3c12a6c
+-- generated: e7f85c4af3d8
 NS.RegisterNamedMob(164049, {
     name = "Rage Siphoner",
     subtitle = "Venthyr",
@@ -17049,7 +16712,6 @@ NS.RegisterNamedMob(164049, {
         { "Status", "Killable" },
     },
     summary = [=[Rage Siphoners are venthyr found at the Menagerie of the Master in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319251,
@@ -17063,7 +16725,7 @@ NS.RegisterNamedMob(164049, {
 -- === END: 164049 ===
 
 -- === ENTRY: 157955 ===
--- generated: 9eb625eeed36
+-- generated: e3d8b2729226
 NS.RegisterNamedMob(157955, {
     name = "Rampaging Devourer",
     subtitle = "Devourer",
@@ -17077,7 +16739,6 @@ NS.RegisterNamedMob(157955, {
         { "Status", "Killable" },
     },
     summary = [=[Rampaging Devourers are devourers found at the Dredgewood in Revendreth during Running a Muck.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -17104,7 +16765,7 @@ NS.RegisterNamedMob(157955, {
 -- === END: 157955 ===
 
 -- === ENTRY: 159441 ===
--- generated: 23d608fca950
+-- generated: 083892f0178f
 NS.RegisterNamedMob(159441, {
     name = "Rockbreaker",
     subtitle = "Gargon",
@@ -17118,7 +16779,6 @@ NS.RegisterNamedMob(159441, {
         { "Status", "Killable" },
     },
     summary = [=[Rockbreaker is a gargon located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325022,
@@ -17154,7 +16814,7 @@ NS.RegisterNamedMob(159441, {
 -- === END: 159441 ===
 
 -- === ENTRY: 159731 ===
--- generated: aacef9a23541
+-- generated: 1cc6164c4ee2
 NS.RegisterNamedMob(159731, {
     name = "Redelav Courier",
     subtitle = "Venthyr · House Redelav",
@@ -17169,7 +16829,6 @@ NS.RegisterNamedMob(159731, {
         { "Status", "Killable" },
     },
     summary = [=[Redelav Courier is a venthyr running around the Old Gate in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328286,
@@ -17202,7 +16861,7 @@ NS.RegisterNamedMob(159731, {
 -- === END: 159731 ===
 
 -- === ENTRY: 169876 ===
--- generated: c9e5aaa35858
+-- generated: c87d884b6ebe
 NS.RegisterNamedMob(169876, {
     name = "Retained Lookout",
     subtitle = "Venthyr",
@@ -17216,7 +16875,6 @@ NS.RegisterNamedMob(169876, {
         { "Status", "Killable" },
     },
     summary = [=[Retained Lookouts are venthyr located at Death's End in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329299,
@@ -17237,7 +16895,7 @@ NS.RegisterNamedMob(169876, {
 -- === END: 169876 ===
 
 -- === ENTRY: 165981 ===
--- generated: d8e07b11caf2
+-- generated: 89ef155c0d68
 NS.RegisterNamedMob(165981, {
     name = "Reza",
     subtitle = "Gargon · House Briarbane",
@@ -17253,7 +16911,6 @@ NS.RegisterNamedMob(165981, {
         { "Status", "Killable" },
     },
     summary = [=[Reza is a gargon located at Witherfall Ruins in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325022,
@@ -17277,7 +16934,7 @@ NS.RegisterNamedMob(165981, {
 -- === END: 165981 ===
 
 -- === ENTRY: 159727 ===
--- generated: ec51111ae9e1
+-- generated: db0e82d7952f
 NS.RegisterNamedMob(159727, {
     name = "Redelav Steward",
     subtitle = "Venthyr · House Redelav",
@@ -17295,7 +16952,6 @@ NS.RegisterNamedMob(159727, {
     summary = [=[
         Redelav Stewards are venthyr patroling Redelav District and the Old Gate in Revendreth. They are accompanied by Tamed Gargon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328291,
@@ -17329,7 +16985,7 @@ NS.RegisterNamedMob(159727, {
 -- === END: 159727 ===
 
 -- === ENTRY: 160384 ===
--- generated: fb6f0fa820c6
+-- generated: fe2010f142fb
 NS.RegisterNamedMob(160384, {
     name = "Redelav Dredger",
     subtitle = "Dredger · House Redelav",
@@ -17344,7 +17000,6 @@ NS.RegisterNamedMob(160384, {
         { "Status", "Killable" },
     },
     summary = [=[Redelav Dredgers are dredgers located in the Redelav District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -17358,7 +17013,7 @@ NS.RegisterNamedMob(160384, {
 -- === END: 160384 ===
 
 -- === ENTRY: 159963 ===
--- generated: 32419dcf8ae3
+-- generated: fec149146d0d
 NS.RegisterNamedMob(159963, {
     name = "Madame Relia",
     subtitle = "Venthyr · House Primrose",
@@ -17376,7 +17031,6 @@ NS.RegisterNamedMob(159963, {
     summary = [=[
         Madame Relia is a venthyr located in the Primrose Residence in Revendreth. She can be found talking with Duke Grigore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -17390,7 +17044,7 @@ NS.RegisterNamedMob(159963, {
 -- === END: 159963 ===
 
 -- === ENTRY: 159729 ===
--- generated: 557e3af01307
+-- generated: 1555adbfe424
 NS.RegisterNamedMob(159729, {
     name = "Redelav Attendant",
     subtitle = "Venthyr · House Redelav",
@@ -17408,7 +17062,6 @@ NS.RegisterNamedMob(159729, {
     summary = [=[
         Redelav Attendants are venthyr located at the Old Gate and the Eternal Terrace in Revendreth. When disguised as a Dredger Servant during Secret Service, they are .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -17467,7 +17120,7 @@ NS.RegisterNamedMob(169366, {
 -- === END: 169366 ===
 
 -- === ENTRY: 161179 ===
--- generated: 14dfe154f018
+-- generated: 9a7cf2b7883b
 NS.RegisterNamedMob(161179, {
     name = "Retained Supplier",
     subtitle = "Venthyr",
@@ -17481,7 +17134,6 @@ NS.RegisterNamedMob(161179, {
         { "Status", "Killable" },
     },
     summary = [=[Retained Suppliers are venthyr located in Death's End in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -17509,7 +17161,7 @@ NS.RegisterNamedMob(161179, {
 -- === END: 161179 ===
 
 -- === ENTRY: 160289 ===
--- generated: 235de4a3c57b
+-- generated: 31087ed33723
 NS.RegisterNamedMob(160289, {
     name = "Redelav Groundskeeper",
     subtitle = "Venthyr · House Redelav",
@@ -17524,7 +17176,6 @@ NS.RegisterNamedMob(160289, {
         { "Status", "Killable" },
     },
     summary = [=[Redelav Groundskeepers are venthyr located at the Redelav District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328291,
@@ -17554,7 +17205,7 @@ NS.RegisterNamedMob(160289, {
 -- === END: 160289 ===
 
 -- === ENTRY: 159730 ===
--- generated: 7db4597e1e5a
+-- generated: 18adad09d32d
 NS.RegisterNamedMob(159730, {
     name = "Redelav Footman",
     subtitle = "Venthyr · House Redelav",
@@ -17569,7 +17220,6 @@ NS.RegisterNamedMob(159730, {
         { "Status", "Killable" },
     },
     summary = [=[Redelav Footmen are venthyr located at the Old Gate in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -17603,7 +17253,7 @@ NS.RegisterNamedMob(159730, {
 -- === END: 159730 ===
 
 -- === ENTRY: 159997 ===
--- generated: b3cbe2c1ad5b
+-- generated: d35fdbedb8ea
 NS.RegisterNamedMob(159997, {
     name = "Lord Razvan",
     subtitle = "Venthyr · House Duskmire",
@@ -17619,7 +17269,6 @@ NS.RegisterNamedMob(159997, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Razvan is a venthyr located in the Duskmire Domain and Eternal Terrace in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -17633,7 +17282,7 @@ NS.RegisterNamedMob(159997, {
 -- === END: 159997 ===
 
 -- === ENTRY: 159766 ===
--- generated: 6e014e47d224
+-- generated: b46dc3c120c8
 NS.RegisterNamedMob(159766, {
     name = "Redelav Merchant",
     subtitle = "Venthyr · House Redelav",
@@ -17648,7 +17297,6 @@ NS.RegisterNamedMob(159766, {
         { "Status", "Killable" },
     },
     summary = [=[Redelav Merchants are venthyr located at the Old Gate in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -17682,7 +17330,7 @@ NS.RegisterNamedMob(159766, {
 -- === END: 159766 ===
 
 -- === ENTRY: redelav_servant ===
--- generated: 8d608cd061df
+-- generated: 01eea6595379
 NS.RegisterNamedMob("redelav_servant", {
     name = "Redelav Servant",
     subtitle = "Dredger · Court of Harvesters, House Redelav",
@@ -17696,7 +17344,6 @@ NS.RegisterNamedMob("redelav_servant", {
         { "Location", "Grand Palisade & Catacombs of Regret, Revendreth" },
     },
     summary = [=[Redelav Servants are dredgers located at the Grand Palisade and Catacombs of Regret in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -17710,7 +17357,7 @@ NS.RegisterNamedMob("redelav_servant", {
 -- === END: redelav_servant ===
 
 -- === ENTRY: 161178 ===
--- generated: b2ae0c54a71f
+-- generated: c1048c41aa27
 NS.RegisterNamedMob(161178, {
     name = "Retained Trafficker",
     subtitle = "Venthyr",
@@ -17724,7 +17371,6 @@ NS.RegisterNamedMob(161178, {
         { "Status", "Killable" },
     },
     summary = [=[Retained Traffickers are venthyr located at Death's End in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -17767,7 +17413,7 @@ NS.RegisterNamedMob(156786, {
 -- === END: 156786 ===
 
 -- === ENTRY: 160641 ===
--- generated: 9f9753ef2c86
+-- generated: ca72df42b64a
 NS.RegisterNamedMob(160641, {
     name = "Reckless Ritualist",
     subtitle = "Venthyr",
@@ -17783,7 +17429,6 @@ NS.RegisterNamedMob(160641, {
     summary = [=[
         Reckless Ritualists are venthyr found inside the Scorched Crypt in Revendreth. They are harvesting anima from Neglected Souls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -17807,7 +17452,7 @@ NS.RegisterNamedMob(160641, {
 -- === END: 160641 ===
 
 -- === ENTRY: 165255 ===
--- generated: d367f0b7b659
+-- generated: 738dc36ec212
 NS.RegisterNamedMob(165255, {
     name = "Renegade Collector",
     subtitle = "Venthyr",
@@ -17823,7 +17468,6 @@ NS.RegisterNamedMob(165255, {
     summary = [=[
         Renegade Collectors are venthyr found inside a house northwest of the Pridefall Hamlet in Revendreth. They are harvesting anima from dead Darkhaven Debtors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328414,
@@ -17837,7 +17481,7 @@ NS.RegisterNamedMob(165255, {
 -- === END: 165255 ===
 
 -- === ENTRY: 158710 ===
--- generated: aacbd1972312
+-- generated: 90db0165cb81
 NS.RegisterNamedMob(158710, {
     name = "Restless Monitor",
     subtitle = "Stoneborn",
@@ -17854,7 +17498,6 @@ NS.RegisterNamedMob(158710, {
     summary = [=[
         Restless Monitors are stoneborn found at Sinfall in Revendreth. A dead one is lying in front of Breakfist.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316954,
@@ -17902,7 +17545,7 @@ NS.RegisterNamedMob("rosetipped_spiderling", {
 -- === END: rosetipped_spiderling ===
 
 -- === ENTRY: 163559 ===
--- generated: b614acc8ee2f
+-- generated: 6123c9ef298c
 NS.RegisterNamedMob(163559, {
     name = "Royal Servant",
     subtitle = "Dredger",
@@ -17917,7 +17560,6 @@ NS.RegisterNamedMob(163559, {
         { "Status", "Killable / Alive" },
     },
     summary = [=[Royal Servants are dredgers located in Revendreth. Friendly versions appear in Redelav Tower.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316068,
@@ -17936,7 +17578,7 @@ NS.RegisterNamedMob(163559, {
 -- === END: 163559 ===
 
 -- === ENTRY: 160181 ===
--- generated: a630d7db8937
+-- generated: 949f20d4e60c
 NS.RegisterNamedMob(160181, {
     name = "Royal Arcanist",
     subtitle = "Venthyr",
@@ -17951,7 +17593,6 @@ NS.RegisterNamedMob(160181, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Arcanists are venthyr located in the Court of the Harvesters in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318344,
@@ -17998,7 +17639,7 @@ NS.RegisterNamedMob(160181, {
 -- === END: 160181 ===
 
 -- === ENTRY: 162044 ===
--- generated: b06f248b415a
+-- generated: 3b0427cf8efe
 NS.RegisterNamedMob(162044, {
     name = "Scorched Sorcerer",
     subtitle = "Venthyr",
@@ -18012,7 +17653,6 @@ NS.RegisterNamedMob(162044, {
         { "Status", "Killable" },
     },
     summary = [=[Scorched Sorcerers are venthyr located in the Ashen Traverse in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -18044,7 +17684,7 @@ NS.RegisterNamedMob(162044, {
 -- === END: 162044 ===
 
 -- === ENTRY: 168855 ===
--- generated: beb890c055aa
+-- generated: 0cd5c2ef0b68
 NS.RegisterNamedMob(168855, {
     name = "Rotting Deathwalker",
     subtitle = "Bear",
@@ -18058,7 +17698,6 @@ NS.RegisterNamedMob(168855, {
         { "Status", "Killable" },
     },
     summary = [=[Rotting Deathwalkers are bears located in the Banewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330632,
@@ -18082,7 +17721,7 @@ NS.RegisterNamedMob(168855, {
 -- === END: 168855 ===
 
 -- === ENTRY: 156957 ===
--- generated: 27c0fe19c90e
+-- generated: a169635a23f1
 NS.RegisterNamedMob(156957, {
     name = "Royal Nightcloak",
     subtitle = "Venthyr",
@@ -18097,7 +17736,6 @@ NS.RegisterNamedMob(156957, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Nightcloaks are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318344,
@@ -18121,7 +17759,7 @@ NS.RegisterNamedMob(156957, {
 -- === END: 156957 ===
 
 -- === ENTRY: 157727 ===
--- generated: 119cfd8a0b3d
+-- generated: c7229b24b95f
 NS.RegisterNamedMob(157727, {
     name = "Scorched Outcast",
     subtitle = "Venthyr",
@@ -18135,7 +17773,6 @@ NS.RegisterNamedMob(157727, {
         { "Status", "Killable" },
     },
     summary = [=[Scorched Outcasts are venthyr located in the Ember Ward in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -18168,7 +17805,7 @@ NS.RegisterNamedMob(157727, {
 -- === END: 157727 ===
 
 -- === ENTRY: scorched_bandit ===
--- generated: 9af222f2f3b5
+-- generated: c4031fe4fdc5
 NS.RegisterNamedMob("scorched_bandit", {
     name = "Scorched Bandit",
     subtitle = "Venthyr",
@@ -18182,7 +17819,6 @@ NS.RegisterNamedMob("scorched_bandit", {
         { "Status", "Killable" },
     },
     summary = [=[Scorched Bandits are venthyr located in the Ember Ward in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331923,
@@ -18223,7 +17859,7 @@ NS.RegisterNamedMob("scorched_bandit", {
 -- === END: scorched_bandit ===
 
 -- === ENTRY: 168321 ===
--- generated: 4a2a0493947b
+-- generated: 3bcfc1de1a8f
 NS.RegisterNamedMob(168321, {
     name = "Scavenging Alpha",
     subtitle = "Darkhound",
@@ -18237,7 +17873,6 @@ NS.RegisterNamedMob(168321, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Alphas are darkhounds located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330616,
@@ -18264,7 +17899,7 @@ NS.RegisterNamedMob(168321, {
 -- === END: 168321 ===
 
 -- === ENTRY: 157726 ===
--- generated: 2f81e879456f
+-- generated: 04a6979e9d58
 NS.RegisterNamedMob(157726, {
     name = "Scorched Scavenger",
     subtitle = "Venthyr",
@@ -18279,7 +17914,6 @@ NS.RegisterNamedMob(157726, {
         { "Status", "Killable" },
     },
     summary = [=[Scorched Scavengers are venthyr located in the Ember Ward in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331923,
@@ -18322,7 +17956,7 @@ NS.RegisterNamedMob(157726, {
 -- === END: 157726 ===
 
 -- === ENTRY: 158701 ===
--- generated: 7738b4e78e73
+-- generated: 5f7183c87990
 NS.RegisterNamedMob(158701, {
     name = "Grand Monitor Rorok",
     subtitle = "Stoneborn",
@@ -18338,7 +17972,6 @@ NS.RegisterNamedMob(158701, {
     summary = [=[
         Grand Monitor Rorok is a stoneborn located at the base of the Spire of the Unseen Guests in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330443,
@@ -18399,7 +18032,7 @@ NS.RegisterNamedMob(160008, {
 -- === END: 160008 ===
 
 -- === ENTRY: 178283 ===
--- generated: 17a10950d208
+-- generated: af26f61b9558
 NS.RegisterNamedMob(178283, {
     name = "Scorched Dredbat",
     subtitle = "Dredbat",
@@ -18413,7 +18046,6 @@ NS.RegisterNamedMob(178283, {
         { "Status", "Killable" },
     },
     summary = [=[Scorched Dredbats are dredbats located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330385,
@@ -18427,7 +18059,7 @@ NS.RegisterNamedMob(178283, {
 -- === END: 178283 ===
 
 -- === ENTRY: 179400 ===
--- generated: ef64c239be23
+-- generated: 91df3a0b2f20
 NS.RegisterNamedMob(179400, {
     name = "Sassy Spriggan",
     subtitle = "Spriggan",
@@ -18441,7 +18073,6 @@ NS.RegisterNamedMob(179400, {
         { "Status", "Killable" },
     },
     summary = [=[The Sassy Spriggan is a spriggan located in Dominance Keep of Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -18469,7 +18100,7 @@ NS.RegisterNamedMob(179400, {
 -- === END: 179400 ===
 
 -- === ENTRY: 166457 ===
--- generated: 2ec07e837a63
+-- generated: da2afae43fc5
 NS.RegisterNamedMob(166457, {
     name = "Royal Squire",
     subtitle = "Dredger",
@@ -18483,7 +18114,6 @@ NS.RegisterNamedMob(166457, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Squires are dredgers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316218,
@@ -18501,7 +18131,7 @@ NS.RegisterNamedMob(166457, {
 -- === END: 166457 ===
 
 -- === ENTRY: 179405 ===
--- generated: 50559838a12c
+-- generated: 1dca0124e871
 NS.RegisterNamedMob(179405, {
     name = "Scenery Chewing Gorm",
     subtitle = "Gorm",
@@ -18515,7 +18145,6 @@ NS.RegisterNamedMob(179405, {
         { "Status", "Killable" },
     },
     summary = [=[The Scenery Chewing Gorm is a gorm located in Dominance Keep of Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -18560,7 +18189,7 @@ NS.RegisterNamedMob(161648, {
 -- === END: 161648 ===
 
 -- === ENTRY: 168319 ===
--- generated: 2ebce7403624
+-- generated: 0f8a57535452
 NS.RegisterNamedMob(168319, {
     name = "Scavenging Bonemauler",
     subtitle = "Darkhound",
@@ -18574,7 +18203,6 @@ NS.RegisterNamedMob(168319, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Bonemaulers are darkhounds located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330616,
@@ -18601,7 +18229,7 @@ NS.RegisterNamedMob(168319, {
 -- === END: 168319 ===
 
 -- === ENTRY: 169048 ===
--- generated: a43503cc0ea7
+-- generated: a4fbedb23c9b
 NS.RegisterNamedMob(169048, {
     name = "Royal Groundskeeper",
     subtitle = "Dredger",
@@ -18615,7 +18243,6 @@ NS.RegisterNamedMob(169048, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Groundskeepers are dredgers found at Castle Nathria in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316068,
@@ -18634,7 +18261,7 @@ NS.RegisterNamedMob(169048, {
 -- === END: 169048 ===
 
 -- === ENTRY: 157828 ===
--- generated: d6bb923b615e
+-- generated: 17912184a3fb
 NS.RegisterNamedMob(157828, {
     name = "Ruinous Dredbat",
     subtitle = "Dredbat",
@@ -18648,7 +18275,6 @@ NS.RegisterNamedMob(157828, {
         { "Status", "Killable" },
     },
     summary = [=[Ruinous Dredbats are dredbats found at Muck Pool: Banewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330391,
@@ -18668,7 +18294,7 @@ NS.RegisterNamedMob(157828, {
 -- === END: 157828 ===
 
 -- === ENTRY: 158617 ===
--- generated: b5cab53f370c
+-- generated: 816959c08c36
 NS.RegisterNamedMob(158617, {
     name = "Shrouded Marauder",
     subtitle = "Venthyr · Shrouded",
@@ -18684,7 +18310,6 @@ NS.RegisterNamedMob(158617, {
         { "Status", "Killable" },
     },
     summary = [=[Shrouded Marauders are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331923,
@@ -18722,7 +18347,7 @@ NS.RegisterNamedMob(158617, {
 -- === END: 158617 ===
 
 -- === ENTRY: 160120 ===
--- generated: 3d47c01df67e
+-- generated: 4f914fa5aca9
 NS.RegisterNamedMob(160120, {
     name = "Shattered Soul",
     subtitle = "Orc",
@@ -18738,7 +18363,6 @@ NS.RegisterNamedMob(160120, {
     summary = [=[
         The Shattered Soul is an orc ghost that spawns after subjugating an Abused Soul inside the Absolution Crypt in Revendreth during An Abuse of Power.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337348,
@@ -18760,7 +18384,7 @@ NS.RegisterNamedMob(160120, {
 -- === END: 160120 ===
 
 -- === ENTRY: 162035 ===
--- generated: 27ea552022c0
+-- generated: 6644150d862e
 NS.RegisterNamedMob(162035, {
     name = "Scorched Thug",
     subtitle = "Venthyr",
@@ -18774,7 +18398,6 @@ NS.RegisterNamedMob(162035, {
         { "Status", "Killable" },
     },
     summary = [=[Scorched Thugs are venthyr located in the Ashen Traverse in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331923,
@@ -18806,7 +18429,7 @@ NS.RegisterNamedMob(162035, {
 -- === END: 162035 ===
 
 -- === ENTRY: 170980 ===
--- generated: a61e106f0727
+-- generated: 2b91d6d14b25
 NS.RegisterNamedMob(170980, {
     name = "Scornful Duelist",
     subtitle = "Venthyr",
@@ -18822,7 +18445,6 @@ NS.RegisterNamedMob(170980, {
     summary = [=[
         Scornful Duelists are venthyr found among the various mobs surrounding the Pugilist's Prizes at the Catacombs of Regret and Pridefall Hamlet in Revendreth. Initially appearing "friendly", upon approaching the treasures, they will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -18841,7 +18463,7 @@ NS.RegisterNamedMob(170980, {
 -- === END: 170980 ===
 
 -- === ENTRY: 164533 ===
--- generated: 409cfc3782f5
+-- generated: 7a49a000931c
 NS.RegisterNamedMob(164533, {
     name = "Shrouded Outcast",
     subtitle = "Venthyr · Shrouded",
@@ -18856,7 +18478,6 @@ NS.RegisterNamedMob(164533, {
         { "Status", "Killable" },
     },
     summary = [=[Shrouded Outcasts are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -18884,7 +18505,7 @@ NS.RegisterNamedMob(164533, {
 -- === END: 164533 ===
 
 -- === ENTRY: 158687 ===
--- generated: 8b3543db3960
+-- generated: 9dd4fca438ee
 NS.RegisterNamedMob(158687, {
     name = "Shrouded Shardstabber",
     subtitle = "Venthyr · Shrouded",
@@ -18899,7 +18520,6 @@ NS.RegisterNamedMob(158687, {
         { "Status", "Killable" },
     },
     summary = [=[Shrouded Shardstabbers are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -18928,7 +18548,7 @@ NS.RegisterNamedMob(158687, {
 -- === END: 158687 ===
 
 -- === ENTRY: 167467 ===
--- generated: baa514463271
+-- generated: ededaf5d6883
 NS.RegisterNamedMob(167467, {
     name = "Shrouded Ritualist",
     subtitle = "Venthyr · Shrouded",
@@ -18943,7 +18563,6 @@ NS.RegisterNamedMob(167467, {
         { "Status", "Killable" },
     },
     summary = [=[Shrouded Ritualists are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -18981,7 +18600,7 @@ NS.RegisterNamedMob(167467, {
 -- === END: 167467 ===
 
 -- === ENTRY: 160436 ===
--- generated: c6a0d0e4cda3
+-- generated: adae3426a4fc
 NS.RegisterNamedMob(160436, {
     name = "Shackled Gorger",
     subtitle = "Devourer",
@@ -18997,7 +18616,6 @@ NS.RegisterNamedMob(160436, {
     summary = [=[
         The Shackled Gorger is a devourer located in the Endmire in Revendreth. The devourer was caught by Soulstalker Doina and will assist her in combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -19024,7 +18642,7 @@ NS.RegisterNamedMob(160436, {
 -- === END: 160436 ===
 
 -- === ENTRY: 159961 ===
--- generated: d072ce978dfa
+-- generated: fcedb9bf880f
 NS.RegisterNamedMob(159961, {
     name = "Lord Silviu",
     subtitle = "Venthyr · House Briarbane",
@@ -19042,7 +18660,6 @@ NS.RegisterNamedMob(159961, {
     summary = [=[
         Lord Silviu is a venthyr located at the Briarbane Stables in Revendreth. He can be found talking with Lady Daniela.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329310,
@@ -19061,7 +18678,7 @@ NS.RegisterNamedMob(159961, {
 -- === END: 159961 ===
 
 -- === ENTRY: 158473 ===
--- generated: feadb1d39d85
+-- generated: eb37aa630805
 NS.RegisterNamedMob(158473, {
     name = "Shrouded Shardsetter",
     subtitle = "Venthyr · Shrouded",
@@ -19077,7 +18694,6 @@ NS.RegisterNamedMob(158473, {
         { "Status", "Killable" },
     },
     summary = [=[Shrouded Shardsetters are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -19115,7 +18731,7 @@ NS.RegisterNamedMob(158473, {
 -- === END: 158473 ===
 
 -- === ENTRY: 160007 ===
--- generated: b402bc0cd42d
+-- generated: f2f98e43a00f
 NS.RegisterNamedMob(160007, {
     name = "Duchess Silviana",
     subtitle = "Venthyr · House Redelav",
@@ -19131,7 +18747,6 @@ NS.RegisterNamedMob(160007, {
         { "Status", "Killable" },
     },
     summary = [=[Duchess Silviana is a venthyr located in the Redelav Hall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -19154,7 +18769,7 @@ NS.RegisterNamedMob(160007, {
 -- === END: 160007 ===
 
 -- === ENTRY: 158979 ===
--- generated: 5089e7024e9a
+-- generated: efce340c2cf4
 NS.RegisterNamedMob(158979, {
     name = "Silent Proctor",
     subtitle = "Gargon",
@@ -19169,7 +18784,6 @@ NS.RegisterNamedMob(158979, {
         { "Status", "Killable" },
     },
     summary = [=[Silent Proctors are gargon located at the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -19190,7 +18804,7 @@ NS.RegisterNamedMob(158979, {
 -- === END: 158979 ===
 
 -- === ENTRY: shrouded_arcanist ===
--- generated: 064245703e81
+-- generated: e6606b9e159d
 NS.RegisterNamedMob("shrouded_arcanist", {
     name = "Shrouded Arcanist",
     subtitle = "Venthyr · Shrouded",
@@ -19205,7 +18819,6 @@ NS.RegisterNamedMob("shrouded_arcanist", {
         { "Status", "Killable" },
     },
     summary = [=[Shrouded Arcanists are venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328414,
@@ -19243,7 +18856,7 @@ NS.RegisterNamedMob("shrouded_arcanist", {
 -- === END: shrouded_arcanist ===
 
 -- === ENTRY: 158976 ===
--- generated: 109428e62dd8
+-- generated: df8cd80d9dcc
 NS.RegisterNamedMob(158976, {
     name = "Shrieking Evedweller",
     subtitle = "Dredbat",
@@ -19257,7 +18870,6 @@ NS.RegisterNamedMob(158976, {
         { "Status", "Killable" },
     },
     summary = [=[Shrieking Evedwellers are dredbats located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330385,
@@ -19283,7 +18895,7 @@ NS.RegisterNamedMob(158976, {
 -- === END: 158976 ===
 
 -- === ENTRY: 158692 ===
--- generated: 42e89df2af2d
+-- generated: e7762e1277a4
 NS.RegisterNamedMob(158692, {
     name = "Marquis Shattereye",
     subtitle = "Venthyr",
@@ -19297,7 +18909,6 @@ NS.RegisterNamedMob(158692, {
         { "Status", "Killable" },
     },
     summary = [=[Marquis Shattereye is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328970,
@@ -19322,7 +18933,7 @@ NS.RegisterNamedMob(158692, {
 -- === END: 158692 ===
 
 -- === ENTRY: 170974 ===
--- generated: 0aefb93cff0d
+-- generated: fa1764142822
 NS.RegisterNamedMob(170974, {
     name = "Scrabbling Servant",
     subtitle = "Stone fiend",
@@ -19336,7 +18947,6 @@ NS.RegisterNamedMob(170974, {
         { "Status", "Killable" },
     },
     summary = [=[Scrabbling Servants are stone fiends found guarding Stoneborn Satchels in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -19350,7 +18960,7 @@ NS.RegisterNamedMob(170974, {
 -- === END: 170974 ===
 
 -- === ENTRY: 174299 ===
--- generated: b9558c5653b2
+-- generated: f65beca79ceb
 NS.RegisterNamedMob(174299, {
     name = "Shadow Clone Aurica",
     subtitle = "Projection",
@@ -19366,7 +18976,6 @@ NS.RegisterNamedMob(174299, {
     summary = [=[
         Shadow Clone Auricas are projections summoned by Grand Inquisitor Aurica at the Halls of Atonement in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342138,
@@ -19435,7 +19044,7 @@ NS.RegisterNamedMob(174844, {
 -- === END: 174844 ===
 
 -- === ENTRY: 169115 ===
--- generated: 2f558a774581
+-- generated: 853e778083eb
 NS.RegisterNamedMob(169115, {
     name = "Silent Monitor",
     subtitle = "Stoneborn",
@@ -19449,7 +19058,6 @@ NS.RegisterNamedMob(169115, {
         { "Status", "Killable" },
     },
     summary = [=[Silent Monitors are stoneborn found at Sinfall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319275,
@@ -19474,7 +19082,7 @@ NS.RegisterNamedMob(169115, {
 -- === END: 169115 ===
 
 -- === ENTRY: 164208 ===
--- generated: 81fb258d9bb8
+-- generated: c7756c960f8d
 NS.RegisterNamedMob(164208, {
     name = "Soul Monitor",
     subtitle = "Gargon",
@@ -19489,7 +19097,6 @@ NS.RegisterNamedMob(164208, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Monitors are gargon located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325024,
@@ -19510,7 +19117,7 @@ NS.RegisterNamedMob(164208, {
 -- === END: 164208 ===
 
 -- === ENTRY: duke_simion ===
--- generated: 23816173beb2
+-- generated: 0886b0e26d4f
 NS.RegisterNamedMob("duke_simion", {
     name = "Duke Simion",
     subtitle = "Venthyr · House Darkvein, Court of Harvesters",
@@ -19527,7 +19134,6 @@ NS.RegisterNamedMob("duke_simion", {
     summary = [=[
         Duke Simion is a venthyr located in the Redelav District in Revendreth. He can be found walking between the Briarbane Stables and the Darkvein Villa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328286,
@@ -19550,7 +19156,7 @@ NS.RegisterNamedMob("duke_simion", {
 -- === END: duke_simion ===
 
 -- === ENTRY: sinfall_guarantor ===
--- generated: 8b5b72764b30
+-- generated: 0e5767f1ed39
 NS.RegisterNamedMob("sinfall_guarantor", {
     name = "Sinfall Guarantor",
     subtitle = "Venthyr",
@@ -19563,7 +19169,6 @@ NS.RegisterNamedMob("sinfall_guarantor", {
         { "Location", "Sinfall, Revendreth; Maw" },
     },
     summary = [=[Sinfall Guarantors are venthyr located in Revendreth, Sinfall, and the Maw.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329825,
@@ -19639,7 +19244,7 @@ NS.RegisterNamedMob(163282, {
 -- === END: 163282 ===
 
 -- === ENTRY: 160716 ===
--- generated: dcd3fe0f628d
+-- generated: 90b27fa1d361
 NS.RegisterNamedMob(160716, {
     name = "Sinstone Rampager",
     subtitle = "Sinstone golem",
@@ -19652,7 +19257,6 @@ NS.RegisterNamedMob(160716, {
         { "Location", "Catacombs of Regret, Revendreth" },
     },
     summary = [=[Sinstone Rampagers are sinstone golems located at the Catacombs of Regret in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319380,
@@ -19678,7 +19282,7 @@ NS.RegisterNamedMob(160716, {
 -- === END: 160716 ===
 
 -- === ENTRY: 159134 ===
--- generated: c3b68bd332f6
+-- generated: 852ccee7e28e
 NS.RegisterNamedMob(159134, {
     name = "Voryis Soulbreaker",
     subtitle = "Venthyr",
@@ -19692,7 +19296,6 @@ NS.RegisterNamedMob(159134, {
         { "Status", "Killable" },
     },
     summary = [=[Voryis Soulbreaker is a venthyr located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329395,
@@ -19742,7 +19345,7 @@ NS.RegisterNamedMob(159134, {
 -- === END: 159134 ===
 
 -- === ENTRY: 156916 ===
--- generated: 00aa74ca6b2a
+-- generated: 41ce5e5fe6bc
 NS.RegisterNamedMob(156916, {
     name = "Inquisitor Sorin",
     subtitle = "Venthyr",
@@ -19760,7 +19363,6 @@ NS.RegisterNamedMob(156916, {
 
         To fight him, Inquisitor Sorin's Sinstone is needed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329401,
@@ -19842,7 +19444,7 @@ NS.RegisterNamedMob(156916, {
 -- === END: 156916 ===
 
 -- === ENTRY: 169763 ===
--- generated: 50b050f315bd
+-- generated: 0119da0a67ea
 NS.RegisterNamedMob(169763, {
     name = "Sinstone Glutton",
     subtitle = "Sinstone golem",
@@ -19856,7 +19458,6 @@ NS.RegisterNamedMob(169763, {
         { "Status", "Killable" },
     },
     summary = [=[Sinstone Gluttons are sinstone golems located at Witherfall Ruins in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319380,
@@ -19875,7 +19476,7 @@ NS.RegisterNamedMob(169763, {
 -- === END: 169763 ===
 
 -- === ENTRY: 162481 ===
--- generated: cd2473d64fda
+-- generated: cdb3a613bb51
 NS.RegisterNamedMob(162481, {
     name = "Sinstone Hoarder",
     subtitle = "Sinstone golem",
@@ -19892,7 +19493,6 @@ NS.RegisterNamedMob(162481, {
     summary = [=[
         The Sinstone Hoarder is a rare sinstone golem located at the Catacombs of Regret in Revendreth. In the center of its body is a Catacombs Cache that appears on the minimap as a vignette. Attempting to take the cache causes the Sinstone Hoarder to activate and attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319375,
@@ -19932,7 +19532,7 @@ NS.RegisterNamedMob(162481, {
 -- === END: 162481 ===
 
 -- === ENTRY: 161240 ===
--- generated: b940c82fd9c8
+-- generated: f2314e521b3c
 NS.RegisterNamedMob(161240, {
     name = "Usurper Simona",
     subtitle = "Venthyr",
@@ -19947,7 +19547,6 @@ NS.RegisterNamedMob(161240, {
     summary = [=[
         Usurper Simona is a venthyr located at Darkwall Tower in Revendreth. She was appointed to rule over Darkwall Tower after Prince Renathal was deposed by Denathrius.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -19984,7 +19583,7 @@ NS.RegisterNamedMob(161240, {
 -- === END: 161240 ===
 
 -- === ENTRY: 159233 ===
--- generated: 68339907eb73
+-- generated: c1a0b0dfaebe
 NS.RegisterNamedMob(159233, {
     name = "Sinstone Construct",
     subtitle = "Sinstone golem",
@@ -19998,7 +19597,6 @@ NS.RegisterNamedMob(159233, {
         { "Status", "Killable" },
     },
     summary = [=[Sinstone Constructs are sinstone golems located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319409,
@@ -20079,7 +19677,7 @@ NS.RegisterNamedMob(170293, {
 -- === END: 170293 ===
 
 -- === ENTRY: 159965 ===
--- generated: 1d683dbb95ce
+-- generated: dda0624f4494
 NS.RegisterNamedMob(159965, {
     name = "Lord Sorin",
     subtitle = "Venthyr · House Primrose",
@@ -20097,7 +19695,6 @@ NS.RegisterNamedMob(159965, {
     summary = [=[
         Lord Sorin is a venthyr located outside the Primrose Residence in the Redelav District in Revendreth. He can be found absolving an Abject Soul of its past sins, occasionally spawning various memories.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -20116,7 +19713,7 @@ NS.RegisterNamedMob(159965, {
 -- === END: 159965 ===
 
 -- === ENTRY: 156284 ===
--- generated: 4f6fccad857a
+-- generated: 74010a37f4d9
 NS.RegisterNamedMob(156284, {
     name = "Sinrunner",
     subtitle = "Sinrunner",
@@ -20132,7 +19729,6 @@ NS.RegisterNamedMob(156284, {
     summary = [=[
         Sinrunners are located throughout the Banewood in Revendreth. They are mostly seen roaming in pairs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330392,
@@ -20166,7 +19762,7 @@ NS.RegisterNamedMob(174645, {
 -- === END: 174645 ===
 
 -- === ENTRY: 164029 ===
--- generated: da08e64a43f2
+-- generated: 516bfbea4f7e
 NS.RegisterNamedMob(164029, {
     name = "Sinsayer",
     subtitle = "Venthyr",
@@ -20180,7 +19776,6 @@ NS.RegisterNamedMob(164029, {
         { "Status", "Killable" },
     },
     summary = [=[The Sinsayer is a venthyr found at the Menagerie of the Master in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318844,
@@ -20199,7 +19794,7 @@ NS.RegisterNamedMob(164029, {
 -- === END: 164029 ===
 
 -- === ENTRY: 160570 ===
--- generated: cb457fde3457
+-- generated: 5e543a73f552
 NS.RegisterNamedMob(160570, {
     name = "Smoldering Alpha",
     subtitle = "Darkhound",
@@ -20213,7 +19808,6 @@ NS.RegisterNamedMob(160570, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldering Alphas are darkhounds found at the Ember Ward to the northwest of Sinfall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330624,
@@ -20227,7 +19821,7 @@ NS.RegisterNamedMob(160570, {
 -- === END: 160570 ===
 
 -- === ENTRY: 160425 ===
--- generated: cc81d36d2f24
+-- generated: 8c67cd44ba8d
 NS.RegisterNamedMob(160425, {
     name = "Smoldering Bonemauler",
     subtitle = "Darkhound",
@@ -20243,7 +19837,6 @@ NS.RegisterNamedMob(160425, {
     summary = [=[
         Smoldering Bonemaulers are darkhounds found at the Ember Ward to the northwest of Sinfall in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330624,
@@ -20257,7 +19850,7 @@ NS.RegisterNamedMob(160425, {
 -- === END: 160425 ===
 
 -- === ENTRY: stone_legion_warden ===
--- generated: 4a20f482bb6b
+-- generated: 0e6feadecd91
 NS.RegisterNamedMob("stone_legion_warden", {
     name = "Stone Legion Warden",
     subtitle = "Stoneborn · Stone Legion",
@@ -20272,7 +19865,6 @@ NS.RegisterNamedMob("stone_legion_warden", {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Wardens are stoneborn located at the Grand Palisade in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342396,
@@ -20327,7 +19919,7 @@ NS.RegisterNamedMob("stone_legion_warden", {
 -- === END: stone_legion_warden ===
 
 -- === ENTRY: stone_fiend ===
--- generated: 22fa75f0c5ff
+-- generated: 968927cec183
 NS.RegisterNamedMob("stone_fiend", {
     name = "Stone Fiend",
     subtitle = "Stone fiend",
@@ -20340,7 +19932,6 @@ NS.RegisterNamedMob("stone_fiend", {
         { "Location", "Grand Palisade, Revendreth" },
     },
     summary = [=[Stone Fiends are stone fiends located at the Grand Palisade in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -20381,7 +19972,7 @@ NS.RegisterNamedMob("stone_fiend", {
 -- === END: stone_fiend ===
 
 -- === ENTRY: 161257 ===
--- generated: 21c512e61a6d
+-- generated: 0a5e1b5c239a
 NS.RegisterNamedMob(161257, {
     name = "Stacka",
     subtitle = "Biggun",
@@ -20398,7 +19989,6 @@ NS.RegisterNamedMob(161257, {
     summary = [=[
         Stacka is one of the bigguns assisting in the transportation of anima crystals at Death's End in Revendreth. He is located on the eastern edge of the camp, in front of an anima device that he seems to be having some trouble with.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322978,
@@ -20448,7 +20038,7 @@ NS.RegisterNamedMob(161257, {
 -- === END: 161257 ===
 
 -- === ENTRY: 156395 ===
--- generated: ee24a77680b9
+-- generated: f9d4d5f59a37
 NS.RegisterNamedMob(156395, {
     name = "Starving Dredbat",
     subtitle = "Dredbat",
@@ -20464,7 +20054,6 @@ NS.RegisterNamedMob(156395, {
     summary = [=[
         Starving Dredbats are dredbats located in the Grove of Terror and the Banewood in Revendreth. They can be seen drawing anima from Drained Soulstalkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330385,
@@ -20485,7 +20074,7 @@ NS.RegisterNamedMob(156395, {
 -- === END: 156395 ===
 
 -- === ENTRY: 169372 ===
--- generated: 9f09ea8b31f4
+-- generated: adb22ecf8749
 NS.RegisterNamedMob(169372, {
     name = "Stone Legion Commander",
     subtitle = "Stoneborn · Stone Legion",
@@ -20500,7 +20089,6 @@ NS.RegisterNamedMob(169372, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Commanders are stoneborn located at the Grand Palisade in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342396,
@@ -20560,7 +20148,7 @@ NS.RegisterNamedMob(169372, {
 -- === END: 169372 ===
 
 -- === ENTRY: 159987 ===
--- generated: 2888db24c39b
+-- generated: 574d97207dfd
 NS.RegisterNamedMob(159987, {
     name = "Lord Stefan",
     subtitle = "Venthyr · House Sourwine",
@@ -20576,7 +20164,6 @@ NS.RegisterNamedMob(159987, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Stefan is a venthyr located in the Sourwine Estate in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -20634,7 +20221,7 @@ NS.RegisterNamedMob(163971, {
 -- === END: 163971 ===
 
 -- === ENTRY: 169657 ===
--- generated: 71d3c24f57ff
+-- generated: 9bf3376858c9
 NS.RegisterNamedMob(169657, {
     name = "Stone Legion Security",
     subtitle = "Stoneborn",
@@ -20649,7 +20236,6 @@ NS.RegisterNamedMob(169657, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Security are stoneborn located in the Eternal Terrace in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317905,
@@ -20697,7 +20283,7 @@ NS.RegisterNamedMob(159183, {
 -- === END: 159183 ===
 
 -- === ENTRY: stone_legion_lookout ===
--- generated: 22239333d6f2
+-- generated: 02a61274af48
 NS.RegisterNamedMob("stone_legion_lookout", {
     name = "Stone Legion Lookout",
     subtitle = "Stoneborn · Stone Legion",
@@ -20712,7 +20298,6 @@ NS.RegisterNamedMob("stone_legion_lookout", {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Lookouts are stoneborn located at the Grand Palisade and Old Gate in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342396,
@@ -20761,7 +20346,7 @@ NS.RegisterNamedMob("stone_legion_lookout", {
 -- === END: stone_legion_lookout ===
 
 -- === ENTRY: stone_legion_destroyer ===
--- generated: bd82023599bf
+-- generated: a84812b0dfd9
 NS.RegisterNamedMob("stone_legion_destroyer", {
     name = "Stone Legion Destroyer",
     subtitle = "Stoneborn · Stone Legion",
@@ -20778,7 +20363,6 @@ NS.RegisterNamedMob("stone_legion_destroyer", {
     summary = [=[
         Stone Legion Destroyers are stoneborn located at the Grand Palisade and Chalice District in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342396,
@@ -20831,7 +20415,7 @@ NS.RegisterNamedMob("stone_legion_destroyer", {
 -- === END: stone_legion_destroyer ===
 
 -- === ENTRY: 160478 ===
--- generated: 03332766b820
+-- generated: 7b9f82bd5abe
 NS.RegisterNamedMob(160478, {
     name = "Stone Legion Protector",
     subtitle = "Stoneborn · Stone Legion",
@@ -20846,7 +20430,6 @@ NS.RegisterNamedMob(160478, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Protectors are stoneborn located in Redelav District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316836,
@@ -20874,7 +20457,7 @@ NS.RegisterNamedMob(160478, {
 -- === END: 160478 ===
 
 -- === ENTRY: 158631 ===
--- generated: 4631e03bcf4c
+-- generated: c7fc2e060c2b
 NS.RegisterNamedMob(158631, {
     name = "Stone Legion Enforcer",
     subtitle = "Stoneborn · Stone Legion",
@@ -20890,7 +20473,6 @@ NS.RegisterNamedMob(158631, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Enforcers are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -20932,7 +20514,7 @@ NS.RegisterNamedMob(158631, {
 -- === END: 158631 ===
 
 -- === ENTRY: 163331 ===
--- generated: 9d2e93a98b50
+-- generated: 9e1230bbfd56
 NS.RegisterNamedMob(163331, {
     name = "Stone Legion Nightblade",
     subtitle = "Stoneborn · Stone Legion",
@@ -20948,7 +20530,6 @@ NS.RegisterNamedMob(163331, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Nightblades are stoneborn located in Revendreth during The Master of Lies.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311767,
@@ -20993,7 +20574,7 @@ NS.RegisterNamedMob(163331, {
 -- === END: 163331 ===
 
 -- === ENTRY: 166715 ===
--- generated: fca07e03bdc9
+-- generated: 1d60e97f481f
 NS.RegisterNamedMob(166715, {
     name = "Stone Legion Punisher",
     subtitle = "Stoneborn · Stone Legion",
@@ -21009,7 +20590,6 @@ NS.RegisterNamedMob(166715, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Punishers are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -21061,7 +20641,7 @@ NS.RegisterNamedMob(168796, {
 -- === END: 168796 ===
 
 -- === ENTRY: 172662 ===
--- generated: 2f39b3313365
+-- generated: 6bd3a208b3e6
 NS.RegisterNamedMob(172662, {
     name = "Stone Legion Watcher",
     subtitle = "Stoneborn · Stone Legion",
@@ -21077,7 +20657,6 @@ NS.RegisterNamedMob(172662, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Legion Watchers are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316954,
@@ -21105,7 +20684,7 @@ NS.RegisterNamedMob(172662, {
 -- === END: 172662 ===
 
 -- === ENTRY: 170986 ===
--- generated: 4308de225d56
+-- generated: 917cdf453031
 NS.RegisterNamedMob(170986, {
     name = "Stone Scrapper",
     subtitle = "Stone fiend",
@@ -21121,7 +20700,6 @@ NS.RegisterNamedMob(170986, {
     summary = [=[
         Stone Scrappers are stone fiends found among the various mobs surrounding the Pugilist's Prizes at the Banewood and Ember Ward in Revendreth. Initially appearing "friendly", upon approaching the treasures, they will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -21135,7 +20713,7 @@ NS.RegisterNamedMob(170986, {
 -- === END: 170986 ===
 
 -- === ENTRY: 170975 ===
--- generated: 7a372ffbfbd1
+-- generated: a6d96e4234ff
 NS.RegisterNamedMob(170975, {
     name = "Stone Messenger",
     subtitle = "Stone fiend",
@@ -21149,7 +20727,6 @@ NS.RegisterNamedMob(170975, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Messengers are stone fiends found guarding Stoneborn Satchels in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -21163,7 +20740,7 @@ NS.RegisterNamedMob(170975, {
 -- === END: 170975 ===
 
 -- === ENTRY: 165373 ===
--- generated: 9fe90a2fc714
+-- generated: 96041358cd38
 NS.RegisterNamedMob(165373, {
     name = "Stone Fiend Saboteur",
     subtitle = "Stone fiend",
@@ -21177,7 +20754,6 @@ NS.RegisterNamedMob(165373, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Fiend Saboteurs are stone fiends flying in groups around the Redelav District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316509,
@@ -21195,7 +20771,7 @@ NS.RegisterNamedMob(165373, {
 -- === END: 165373 ===
 
 -- === ENTRY: 159601 ===
--- generated: 8f3d77259a47
+-- generated: 2f19e01472e9
 NS.RegisterNamedMob(159601, {
     name = "Stoneborn Skystalker",
     subtitle = "Stoneborn",
@@ -21209,7 +20785,6 @@ NS.RegisterNamedMob(159601, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneborn Skystalkers are stoneborn located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317905,
@@ -21268,7 +20843,7 @@ NS.RegisterNamedMob(159601, {
 -- === END: 159601 ===
 
 -- === ENTRY: 165928 ===
--- generated: cbe205a739b8
+-- generated: 99e95ee00c46
 NS.RegisterNamedMob(165928, {
     name = "First Talon Syndaal",
     subtitle = "Stoneborn",
@@ -21282,7 +20857,6 @@ NS.RegisterNamedMob(165928, {
         { "Location", "Revendreth" },
     },
     summary = [=[First Talon Syndaal is a stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318137,
@@ -21321,7 +20895,7 @@ NS.RegisterNamedMob(165928, {
 -- === END: 165928 ===
 
 -- === ENTRY: 157007 ===
--- generated: 288e9f21437d
+-- generated: e0e24a3e26cf
 NS.RegisterNamedMob(157007, {
     name = "Stoneborn Executor",
     subtitle = "Stoneborn",
@@ -21336,7 +20910,6 @@ NS.RegisterNamedMob(157007, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneborn Executors are stoneborn located in the Halls of Atonement in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317846,
@@ -21386,7 +20959,7 @@ NS.RegisterNamedMob(157007, {
 -- === END: 157007 ===
 
 -- === ENTRY: 169652 ===
--- generated: c2f670e61494
+-- generated: 91b3c7bc3dac
 NS.RegisterNamedMob(169652, {
     name = "Stoneguard Centurion",
     subtitle = "Stoneborn",
@@ -21400,7 +20973,6 @@ NS.RegisterNamedMob(169652, {
         { "Location", "Revendreth" },
     },
     summary = [=[Stoneguard Centurions are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316856,
@@ -21441,7 +21013,7 @@ NS.RegisterNamedMob(164113, {
 -- === END: 164113 ===
 
 -- === ENTRY: 158992 ===
--- generated: ce8962e71d85
+-- generated: 9e38a816810c
 NS.RegisterNamedMob(158992, {
     name = "Stoneborn Steelwing",
     subtitle = "Stoneborn",
@@ -21458,7 +21030,6 @@ NS.RegisterNamedMob(158992, {
     summary = [=[
         Stoneborn Steelwings are stoneborn located in Dominance Keep in Revendreth. Some are disguised Dreadlord Infiltrators.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317880,
@@ -21513,7 +21084,7 @@ NS.RegisterNamedMob(158992, {
 -- === END: 158992 ===
 
 -- === ENTRY: 156084 ===
--- generated: 02a785a826df
+-- generated: 615d226d8254
 NS.RegisterNamedMob(156084, {
     name = "Stoneborn Rebel",
     subtitle = "Stoneborn",
@@ -21528,7 +21099,6 @@ NS.RegisterNamedMob(156084, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneborn Rebels are stoneborn located in the Decimated Crossroad in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316935,
@@ -21565,7 +21135,7 @@ NS.RegisterNamedMob(156084, {
 -- === END: 156084 ===
 
 -- === ENTRY: 158796 ===
--- generated: 9a857ff8af68
+-- generated: bee94496121b
 NS.RegisterNamedMob(158796, {
     name = "Stonevigil Collector",
     subtitle = "Stoneborn",
@@ -21580,7 +21150,6 @@ NS.RegisterNamedMob(158796, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevigil Collectors are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316935,
@@ -21625,7 +21194,7 @@ NS.RegisterNamedMob(158796, {
 -- === END: 158796 ===
 
 -- === ENTRY: tamed_gargon ===
--- generated: b4ddbf093bbb
+-- generated: 1afac1e24014
 NS.RegisterNamedMob("tamed_gargon", {
     name = "Tamed Gargon",
     subtitle = "Gargon · Court of Harvesters",
@@ -21639,7 +21208,6 @@ NS.RegisterNamedMob("tamed_gargon", {
         { "Location", "Revendreth" },
     },
     summary = [=[Tamed Gargon are gargon located in Revendreth and Sinfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329987,
@@ -21657,7 +21225,7 @@ NS.RegisterNamedMob("tamed_gargon", {
 -- === END: tamed_gargon ===
 
 -- === ENTRY: 168083 ===
--- generated: 9c5cb8fc4f43
+-- generated: c8394c1991dd
 NS.RegisterNamedMob(168083, {
     name = "Swollen Soul",
     subtitle = "Soul",
@@ -21673,7 +21241,6 @@ NS.RegisterNamedMob(168083, {
     summary = [=[
         Swollen Souls are souls located at the Halls of Atonement in Revendreth. They can be found having their anima drained by Grand Inquisitor Nicu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338468,
@@ -21702,7 +21269,7 @@ NS.RegisterNamedMob(168083, {
 -- === END: 168083 ===
 
 -- === ENTRY: stoneborn_eviscerator ===
--- generated: df401e786d17
+-- generated: 09f6f029e6ef
 NS.RegisterNamedMob("stoneborn_eviscerator", {
     name = "Stoneborn Eviscerator",
     subtitle = "Stoneborn",
@@ -21715,7 +21282,6 @@ NS.RegisterNamedMob("stoneborn_eviscerator", {
         { "Location", "Revendreth" },
     },
     summary = [=[Stoneborn Eviscerators are stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317958,
@@ -21750,7 +21316,7 @@ NS.RegisterNamedMob("stoneborn_eviscerator", {
 -- === END: stoneborn_eviscerator ===
 
 -- === ENTRY: 159503 ===
--- generated: fa520f3a468b
+-- generated: 11c4802155b0
 NS.RegisterNamedMob(159503, {
     name = "Stonefist",
     subtitle = "Biggun",
@@ -21764,7 +21330,6 @@ NS.RegisterNamedMob(159503, {
         { "Status", "Killable" },
     },
     summary = [=[Stonefist is a biggun located at Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339604,
@@ -21794,7 +21359,7 @@ NS.RegisterNamedMob(159503, {
 -- === END: 159503 ===
 
 -- === ENTRY: 173393 ===
--- generated: edaa1dfaafbb
+-- generated: 49762c5b1214
 NS.RegisterNamedMob(173393, {
     name = "Stonehide Mauler",
     subtitle = "Gargon",
@@ -21808,7 +21373,6 @@ NS.RegisterNamedMob(173393, {
         { "Status", "Killable" },
     },
     summary = [=[Stonehide Maulers are gargon located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325022,
@@ -21822,7 +21386,7 @@ NS.RegisterNamedMob(173393, {
 -- === END: 173393 ===
 
 -- === ENTRY: 156259 ===
--- generated: 9d7bf7e9995f
+-- generated: c22ac45e58b1
 NS.RegisterNamedMob(156259, {
     name = "Stoneborn Abductor",
     subtitle = "Stoneborn",
@@ -21839,7 +21403,6 @@ NS.RegisterNamedMob(156259, {
     summary = [=[
         Stoneborn Abducters are stoneborn located in Revendreth. They can be found abducting souls and bringing them back to the Halls of Atonement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -21858,7 +21421,7 @@ NS.RegisterNamedMob(156259, {
 -- === END: 156259 ===
 
 -- === ENTRY: 170983 ===
--- generated: cfd202ebc18b
+-- generated: 99e330d67079
 NS.RegisterNamedMob(170983, {
     name = "Stoneborn Contender",
     subtitle = "Stoneborn",
@@ -21874,7 +21437,6 @@ NS.RegisterNamedMob(170983, {
     summary = [=[
         The Stoneborn Contender is a stoneborn found among the various mobs surrounding the Pugilist's Prize at the Pridefall Hamlet in Revendreth. Initially appearing "friendly", upon approaching the treasure, he will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -21888,7 +21450,7 @@ NS.RegisterNamedMob(170983, {
 -- === END: 170983 ===
 
 -- === ENTRY: 165940 ===
--- generated: 230eb181dabf
+-- generated: d7fc80d0e419
 NS.RegisterNamedMob(165940, {
     name = "Stonewright Honorguard",
     subtitle = "Stoneborn",
@@ -21905,7 +21467,6 @@ NS.RegisterNamedMob(165940, {
     summary = [=[
         Stonewright Honorguards are stoneborn found guarding The Stonewright at Dominance Keep in Revendreth during Harvester of Wrath and The Unseen Guests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316517,
@@ -21978,7 +21539,7 @@ NS.RegisterNamedMob(155704, {
 -- === END: 155704 ===
 
 -- === ENTRY: 163512 ===
--- generated: 43d0b8474484
+-- generated: ff870dfde530
 NS.RegisterNamedMob(163512, {
     name = "Stoneborn Keeper",
     subtitle = "Stoneborn",
@@ -21993,7 +21554,6 @@ NS.RegisterNamedMob(163512, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneborn Keepers are stoneborn found at the Menagerie of the Master in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319371,
@@ -22007,7 +21567,7 @@ NS.RegisterNamedMob(163512, {
 -- === END: 163512 ===
 
 -- === ENTRY: 163896 ===
--- generated: 18305b852529
+-- generated: 492cba6c043d
 NS.RegisterNamedMob(163896, {
     name = "Stonebound Guardian (Revendreth)",
     subtitle = "Stoneborn",
@@ -22023,7 +21583,6 @@ NS.RegisterNamedMob(163896, {
     summary = [=[
         Stonebound Guardians are stoneborn summoned by Taskmaster Matyas at the Witherfall Ruin in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316942,
@@ -22037,7 +21596,7 @@ NS.RegisterNamedMob(163896, {
 -- === END: 163896 ===
 
 -- === ENTRY: 157698 ===
--- generated: b1132ea652ec
+-- generated: 1ffe7cafcb5e
 NS.RegisterNamedMob(157698, {
     name = "Unbidden Worldeater",
     subtitle = "Devourer",
@@ -22051,7 +21610,6 @@ NS.RegisterNamedMob(157698, {
         { "Location", "Endmire, Revendreth" },
     },
     summary = [=[Unbidden Worldeaters are devourers located in the Endmire in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -22090,7 +21648,7 @@ NS.RegisterNamedMob(157698, {
 -- === END: 157698 ===
 
 -- === ENTRY: 178410 ===
--- generated: d297a62d0b8e
+-- generated: 10b4be47b0e2
 NS.RegisterNamedMob(178410, {
     name = "Terravangelous",
     subtitle = "Nathrezim",
@@ -22106,7 +21664,6 @@ NS.RegisterNamedMob(178410, {
     summary = [=[
         Terravangelous is a nathrezim located in the Dawnkeep of Revendreth during The Nathrezim. During the encounter, Baroness Vashj engages her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353588,
@@ -22178,7 +21735,7 @@ NS.RegisterNamedMob(160604, {
 -- === END: 160604 ===
 
 -- === ENTRY: 168374 ===
--- generated: f395bc7ae784
+-- generated: 28d2252b0b2d
 NS.RegisterNamedMob(168374, {
     name = "Thirsting Mite",
     subtitle = "Devourer",
@@ -22193,7 +21750,6 @@ NS.RegisterNamedMob(168374, {
         { "Status", "Killable" },
     },
     summary = [=[Thirsting Mites are devourers located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333612,
@@ -22217,7 +21773,7 @@ NS.RegisterNamedMob(168374, {
 -- === END: 168374 ===
 
 -- === ENTRY: 155779 ===
--- generated: 528c223b8fa7
+-- generated: 8dd782800902
 NS.RegisterNamedMob(155779, {
     name = "Tomb Burster",
     subtitle = "Spider",
@@ -22235,7 +21791,6 @@ NS.RegisterNamedMob(155779, {
 
         After Tomb Burster has been slain, Funguss can be freed from the webs he's trapped in.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334089,
@@ -22273,7 +21828,7 @@ NS.RegisterNamedMob(155779, {
 -- === END: 155779 ===
 
 -- === ENTRY: 169885 ===
--- generated: 551a88103f9a
+-- generated: cfd976d45d9c
 NS.RegisterNamedMob(169885, {
     name = "Torval",
     subtitle = "Venthyr · Shrouded",
@@ -22288,7 +21843,6 @@ NS.RegisterNamedMob(169885, {
         { "Status", "Killable" },
     },
     summary = [=[Torval is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -22332,7 +21886,7 @@ NS.RegisterNamedMob(169885, {
 -- === END: 169885 ===
 
 -- === ENTRY: 161256 ===
--- generated: f4bec381a7d5
+-- generated: a6ead67dd140
 NS.RegisterNamedMob(161256, {
     name = "Tomb Lurker",
     subtitle = "Spider",
@@ -22348,7 +21902,6 @@ NS.RegisterNamedMob(161256, {
     summary = [=[
         Tomb Lurkers are spiders that spawn upon destroying crypt doors at the Archivam in Revendreth during Crypt Crashers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330595,
@@ -22367,7 +21920,7 @@ NS.RegisterNamedMob(161256, {
 -- === END: 161256 ===
 
 -- === ENTRY: 159442 ===
--- generated: 852c3618551a
+-- generated: 7626a378ab54
 NS.RegisterNamedMob(159442, {
     name = "Unleashed Hatred",
     subtitle = "Manifestation",
@@ -22385,7 +21938,6 @@ NS.RegisterNamedMob(159442, {
 
         They also appear in Sinfall when the Court of Harvesters begins a ritual to find the Medallion of Wrath. In this case, the manifestations are drawn to the Medallion of Wrath's location in Dawnkeep and will not attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325846,
@@ -22445,7 +21997,7 @@ NS.RegisterNamedMob(175228, {
 -- === END: 175228 ===
 
 -- === ENTRY: 178287 ===
--- generated: b8ba3f46b9d7
+-- generated: c1f10ab69ba1
 NS.RegisterNamedMob(178287, {
     name = "Lightbreaker Valeri",
     subtitle = "Venthyr",
@@ -22459,7 +22011,6 @@ NS.RegisterNamedMob(178287, {
         { "Status", "Killable" },
     },
     summary = [=[Lightbreaker Valeri is a venthyr located in Dawnkeep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -22490,7 +22041,7 @@ NS.RegisterNamedMob(178287, {
 -- === END: 178287 ===
 
 -- === ENTRY: 160222 ===
--- generated: 84bf60d2afee
+-- generated: 6baa196dba0a
 NS.RegisterNamedMob(160222, {
     name = "Inquisitor Traian",
     subtitle = "Venthyr",
@@ -22509,7 +22060,6 @@ NS.RegisterNamedMob(160222, {
 
         To attack him, Inquisitor Traian's Sinstone is needed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329401,
@@ -22601,7 +22151,7 @@ NS.RegisterNamedMob(160222, {
 -- === END: 160222 ===
 
 -- === ENTRY: 169456 ===
--- generated: 00eb9b861f54
+-- generated: 627bc9e4a10d
 NS.RegisterNamedMob(169456, {
     name = "Trickster Fiend",
     subtitle = "Stone fiend",
@@ -22615,7 +22165,6 @@ NS.RegisterNamedMob(169456, {
         { "Status", "Killable" },
     },
     summary = [=[Trickster Fiends are stone fiends located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316244,
@@ -22629,7 +22178,7 @@ NS.RegisterNamedMob(169456, {
 -- === END: 169456 ===
 
 -- === ENTRY: 159974 ===
--- generated: 5a5a486c1fd8
+-- generated: 05cebd096ed9
 NS.RegisterNamedMob(159974, {
     name = "Sir Toma",
     subtitle = "Venthyr · House Iremoore",
@@ -22644,7 +22193,6 @@ NS.RegisterNamedMob(159974, {
         { "Status", "Killable" },
     },
     summary = [=[Sir Toma is a venthyr located in the Eternal Terrace in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -22665,7 +22213,7 @@ NS.RegisterNamedMob(159974, {
 -- === END: 159974 ===
 
 -- === ENTRY: 160009 ===
--- generated: e4c662426df6
+-- generated: 2d30dc809aa9
 NS.RegisterNamedMob(160009, {
     name = "Madame Tassa",
     subtitle = "Venthyr · House Sinfang",
@@ -22681,7 +22229,6 @@ NS.RegisterNamedMob(160009, {
         { "Status", "Killable" },
     },
     summary = [=[Madame Tassa is a venthyr located in the Redelav District in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -22695,7 +22242,7 @@ NS.RegisterNamedMob(160009, {
 -- === END: 160009 ===
 
 -- === ENTRY: 159265 ===
--- generated: 6a64e8de2859
+-- generated: 7c7e9f035c71
 NS.RegisterNamedMob(159265, {
     name = "Tower Creeper",
     subtitle = "Spider",
@@ -22709,7 +22256,6 @@ NS.RegisterNamedMob(159265, {
         { "Status", "Killable" },
     },
     summary = [=[Tower Creeper is a spiders located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330595,
@@ -22732,7 +22278,7 @@ NS.RegisterNamedMob(159265, {
 -- === END: 159265 ===
 
 -- === ENTRY: 159174 ===
--- generated: 773a592171ee
+-- generated: ec4f85db47e4
 NS.RegisterNamedMob(159174, {
     name = "Towering Tombcarver",
     subtitle = "Biggun",
@@ -22746,7 +22292,6 @@ NS.RegisterNamedMob(159174, {
         { "Status", "Killable" },
     },
     summary = [=[Towering Tombcarvers are bigguns located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322978,
@@ -22794,7 +22339,7 @@ NS.RegisterNamedMob(159174, {
 -- === END: 159174 ===
 
 -- === ENTRY: 172785 ===
--- generated: 39f66d3942fb
+-- generated: e67c067c175f
 NS.RegisterNamedMob(172785, {
     name = "Unfinished Granitefur",
     subtitle = "Gargon",
@@ -22808,7 +22353,6 @@ NS.RegisterNamedMob(172785, {
         { "Status", "Killable" },
     },
     summary = [=[Unfinished Granitefurs are gargon located in Dominance Keep in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325022,
@@ -22826,7 +22370,7 @@ NS.RegisterNamedMob(172785, {
 -- === END: 172785 ===
 
 -- === ENTRY: 164048 ===
--- generated: bdba41c53519
+-- generated: 9aeb9ef86fa6
 NS.RegisterNamedMob(164048, {
     name = "Truulax",
     subtitle = "Devourer",
@@ -22840,7 +22384,6 @@ NS.RegisterNamedMob(164048, {
         { "Status", "Killable" },
     },
     summary = [=[Truulax is a devourer located in the Banewood in Revendreth. He is tormenting Houndmaster Loksey.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -22867,7 +22410,7 @@ NS.RegisterNamedMob(164048, {
 -- === END: 164048 ===
 
 -- === ENTRY: 157847 ===
--- generated: b46e99559c37
+-- generated: 485b29d6e135
 NS.RegisterNamedMob(157847, {
     name = "Unstable Muck",
     subtitle = "Ooze",
@@ -22881,7 +22424,6 @@ NS.RegisterNamedMob(157847, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Mucks are oozes located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331906,
@@ -22899,7 +22441,7 @@ NS.RegisterNamedMob(157847, {
 -- === END: 157847 ===
 
 -- === ENTRY: 166318 ===
--- generated: bf190293d5ae
+-- generated: 8ca38e43ef2b
 NS.RegisterNamedMob(166318, {
     name = "Violent Muckmare",
     subtitle = "Ooze",
@@ -22913,7 +22455,6 @@ NS.RegisterNamedMob(166318, {
         { "Status", "Killable" },
     },
     summary = [=[Violent Muckmares are oozelings located at Muck Pool: Banewood in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338011,
@@ -22927,7 +22468,7 @@ NS.RegisterNamedMob(166318, {
 -- === END: 166318 ===
 
 -- === ENTRY: 159986 ===
--- generated: 5c5044be929c
+-- generated: 14660fae59d4
 NS.RegisterNamedMob(159986, {
     name = "Sir Vali",
     subtitle = "Venthyr · House Sourwine",
@@ -22943,7 +22484,6 @@ NS.RegisterNamedMob(159986, {
         { "Status", "Killable" },
     },
     summary = [=[Sir Vali is a venthyr located in the Sourwine Estate in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -22982,7 +22522,7 @@ NS.RegisterNamedMob(174409, {
 -- === END: 174409 ===
 
 -- === ENTRY: 159959 ===
--- generated: ab53ab9661b7
+-- generated: 1957cde1c27b
 NS.RegisterNamedMob(159959, {
     name = "Sir Viorel",
     subtitle = "Venthyr · House Briarbane",
@@ -23000,7 +22540,6 @@ NS.RegisterNamedMob(159959, {
     summary = [=[
         Sir Viorel is a venthyr located in the Redelav District in Revendreth. He can be found, escorted by two Stone Legion Protectors, walking between the Briarbane Stables the and the stairs leading up to the Menagerie of the Master.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329310,
@@ -23019,7 +22558,7 @@ NS.RegisterNamedMob(159959, {
 -- === END: 159959 ===
 
 -- === ENTRY: 165253 ===
--- generated: ba3c5c35d7af
+-- generated: 35f54d1cc8c1
 NS.RegisterNamedMob(165253, {
     name = "Tollkeeper Varaboss",
     subtitle = "Venthyr",
@@ -23035,7 +22574,6 @@ NS.RegisterNamedMob(165253, {
     summary = [=[
         Tollkeeper Varaboss is a venthyr located in a building in Pridefall Hamlet, accessed from the Decimated Crossroad, in Revendreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333435,
@@ -23074,7 +22612,7 @@ NS.RegisterNamedMob(165253, {
 -- === END: 165253 ===
 
 -- === ENTRY: 169988 ===
--- generated: 3ec58ed82c7a
+-- generated: 49d88645cecb
 NS.RegisterNamedMob(169988, {
     name = "Volatile Sinner",
     subtitle = "Wraith",
@@ -23088,7 +22626,6 @@ NS.RegisterNamedMob(169988, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Sinners are wraith summoned by Sinkeeper Mateo in Revendreth during The Traitor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331026,
@@ -23102,7 +22639,7 @@ NS.RegisterNamedMob(169988, {
 -- === END: 169988 ===
 
 -- === ENTRY: 168390 ===
--- generated: 7fba7c374f82
+-- generated: f4be829a3b74
 NS.RegisterNamedMob(168390, {
     name = "Hopebreaker Vilstav",
     subtitle = "Venthyr",
@@ -23116,7 +22653,6 @@ NS.RegisterNamedMob(168390, {
         { "Status", "Killable" },
     },
     summary = [=[Hopebreaker Vilstav is a venthyr located in Dredhollow in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -23139,7 +22675,7 @@ NS.RegisterNamedMob(168390, {
 -- === END: 168390 ===
 
 -- === ENTRY: 162109 ===
--- generated: 7458ac82a853
+-- generated: 2131d8365b3b
 NS.RegisterNamedMob(162109, {
     name = "Duke Vielle",
     subtitle = "Venthyr",
@@ -23153,7 +22689,6 @@ NS.RegisterNamedMob(162109, {
         { "Status", "Killable" },
     },
     summary = [=[Duke Vielle is a venthyr located at the Charred Ramparts in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341962,
@@ -23173,7 +22708,7 @@ NS.RegisterNamedMob(162109, {
 -- === END: 162109 ===
 
 -- === ENTRY: 160010 ===
--- generated: d70defb2f1c5
+-- generated: 5ff725cf0d76
 NS.RegisterNamedMob(160010, {
     name = "Duke Vlad",
     subtitle = "Venthyr · House Sinfang",
@@ -23191,7 +22726,6 @@ NS.RegisterNamedMob(160010, {
     summary = [=[
         Duke Vlad is a venthyr located behind the Sinfang Parlor in the Redelav District in Revendreth. He can be found absolving an Abject Soul of its past sins, occasionally spawning various memories.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -23210,7 +22744,7 @@ NS.RegisterNamedMob(160010, {
 -- === END: 160010 ===
 
 -- === ENTRY: 159958 ===
--- generated: 490186dc4357
+-- generated: 086e7ab3f583
 NS.RegisterNamedMob(159958, {
     name = "Madame Viviana",
     subtitle = "Venthyr · House Briarbane",
@@ -23228,7 +22762,6 @@ NS.RegisterNamedMob(159958, {
     summary = [=[
         Madame Viviana is a venthyr located in the Redelav District in Revendreth. She is escorted by two Stone Legion Protectors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328413,
@@ -23242,7 +22775,7 @@ NS.RegisterNamedMob(159958, {
 -- === END: 159958 ===
 
 -- === ENTRY: 158361 ===
--- generated: 959fde8bb789
+-- generated: fae73766d201
 NS.RegisterNamedMob(158361, {
     name = "Third Talon Vartox",
     subtitle = "Stoneborn",
@@ -23256,7 +22789,6 @@ NS.RegisterNamedMob(158361, {
         { "Status", "Killable (WoW), Deceased (lore)" },
     },
     summary = [=[Third Talon Vartox is a stoneborn located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317958,
@@ -23288,7 +22820,7 @@ NS.RegisterNamedMob(158361, {
 -- === END: 158361 ===
 
 -- === ENTRY: 168213 ===
--- generated: 054324d3bc51
+-- generated: 42dfd5e25276
 NS.RegisterNamedMob(168213, {
     name = "Venerable Denizen",
     subtitle = "Venthyr",
@@ -23302,7 +22834,6 @@ NS.RegisterNamedMob(168213, {
         { "Status", "Killable" },
     },
     summary = [=[Venerable Denizens are venthyr located at the Grand Palisade in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328969,
@@ -23329,7 +22860,7 @@ NS.RegisterNamedMob(168213, {
 -- === END: 168213 ===
 
 -- === ENTRY: 161618 ===
--- generated: b19b6617399d
+-- generated: 4460c1967666
 NS.RegisterNamedMob(161618, {
     name = "Lady Viorica",
     subtitle = "Venthyr · House Redelav",
@@ -23344,7 +22875,6 @@ NS.RegisterNamedMob(161618, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Viorica is a venthyr located in the Redelav Hall in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -23363,7 +22893,7 @@ NS.RegisterNamedMob(161618, {
 -- === END: 161618 ===
 
 -- === ENTRY: 159982 ===
--- generated: 087007b73d45
+-- generated: f34c7db71bb0
 NS.RegisterNamedMob(159982, {
     name = "Duchess Vanda",
     subtitle = "Venthyr · House Sourwine",
@@ -23381,7 +22911,6 @@ NS.RegisterNamedMob(159982, {
     summary = [=[
         Duchess Vanda is a venthyr located in the Redelav District in Revendreth. She can be found outside the Sourwine Estate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -23423,7 +22952,7 @@ NS.RegisterNamedMob(160004, {
 -- === END: 160004 ===
 
 -- === ENTRY: 160002 ===
--- generated: 895ad790d915
+-- generated: 77fe98ff3e1e
 NS.RegisterNamedMob(160002, {
     name = "Lord Vasile",
     subtitle = "Venthyr · House Redelav",
@@ -23441,7 +22970,6 @@ NS.RegisterNamedMob(160002, {
     summary = [=[
         Lord Vasile is a venthyr located in the Redelav District in Revendreth. He can be found walking back and forth with a Redelav Dredger between the Sinfang Parlor and the Redelav Hall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329310,
@@ -23460,7 +22988,7 @@ NS.RegisterNamedMob(160002, {
 -- === END: 160002 ===
 
 -- === ENTRY: 163973 ===
--- generated: f40cda5284b9
+-- generated: 8a0980ce6c01
 NS.RegisterNamedMob(163973, {
     name = "Inquisitor Vilhelm",
     subtitle = "Venthyr",
@@ -23475,7 +23003,6 @@ NS.RegisterNamedMob(163973, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Vilhelm (known as Moongo the Sun King in life) is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328287,
@@ -23501,7 +23028,7 @@ NS.RegisterNamedMob(163973, {
 -- === END: 163973 ===
 
 -- === ENTRY: 170978 ===
--- generated: 88cc24a003c9
+-- generated: 90756ff4acc2
 NS.RegisterNamedMob(170978, {
     name = "Venthyr Brawler",
     subtitle = "Venthyr",
@@ -23517,7 +23044,6 @@ NS.RegisterNamedMob(170978, {
     summary = [=[
         Venthyr Brawlers are venthyr found among the various mobs surrounding the Pugilist's Prizes at the Banewood and Catacombs of Regret in Revendreth. Initially appearing "friendly", upon approaching the treasures, they will turn "hostile" along with the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328291,
@@ -23531,7 +23057,7 @@ NS.RegisterNamedMob(170978, {
 -- === END: 170978 ===
 
 -- === ENTRY: 166622 ===
--- generated: f78073481d2f
+-- generated: b948ab42d608
 NS.RegisterNamedMob(166622, {
     name = "Very Rude Ruffian",
     subtitle = "Venthyr",
@@ -23548,7 +23074,6 @@ NS.RegisterNamedMob(166622, {
     summary = [=[
         Very Rude Ruffians are venthyr who spawn at the Desiccation in Revendreth during Tea Tales: Theotar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328285,
@@ -23566,7 +23091,7 @@ NS.RegisterNamedMob(166622, {
 -- === END: 166622 ===
 
 -- === ENTRY: 157405 ===
--- generated: 57d63c6ad41d
+-- generated: ff01c8da834a
 NS.RegisterNamedMob(157405, {
     name = "Sara Wight",
     subtitle = "Venthyr",
@@ -23582,7 +23107,6 @@ NS.RegisterNamedMob(157405, {
     summary = [=[
         Sara Wight is a female venthyr located underground at the Stalker's Lodge in Revendreth. She is guarded by two loyal gargon companions, Floki and Maximus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329013,
@@ -23624,7 +23148,7 @@ NS.RegisterNamedMob(157405, {
 -- === END: 157405 ===
 
 -- === ENTRY: 159880 ===
--- generated: 9225e75550ed
+-- generated: 133476665f60
 NS.RegisterNamedMob(159880, {
     name = "Chancellor Zelma",
     subtitle = "Venthyr · House Sourwine",
@@ -23639,7 +23163,6 @@ NS.RegisterNamedMob(159880, {
         { "Status", "Killable" },
     },
     summary = [=[Chancellor Zelma is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -23675,7 +23198,7 @@ NS.RegisterNamedMob(159880, {
 -- === END: 159880 ===
 
 -- === ENTRY: 159968 ===
--- generated: 6e724cd48bc3
+-- generated: cc26db909b98
 NS.RegisterNamedMob(159968, {
     name = "Lady Zina",
     subtitle = "Venthyr · House Iremoore",
@@ -23693,7 +23216,6 @@ NS.RegisterNamedMob(159968, {
     summary = [=[
         Lady Zina is a venthyr located behind the Iremoore Estate in Revendreth. She is found talking with Lord Ionel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -23722,7 +23244,7 @@ NS.RegisterNamedMob(159968, {
 -- === END: 159968 ===
 
 -- === ENTRY: 160821 ===
--- generated: 3383c10cfd8d
+-- generated: bd0a0cf90dcd
 NS.RegisterNamedMob(160821, {
     name = "Worldedge Gorger",
     subtitle = "Devourer",
@@ -23738,7 +23260,6 @@ NS.RegisterNamedMob(160821, {
     summary = [=[
         Worldedge Gorger is a devourer located in the Banewood in Revendreth. Enticing Anima needs to be used at Worldedge Braziers to summon it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -23787,7 +23308,7 @@ NS.RegisterNamedMob(160821, {
 -- === END: 160821 ===
 
 -- === ENTRY: 159879 ===
--- generated: 553a68be5034
+-- generated: f3b1ba458813
 NS.RegisterNamedMob(159879, {
     name = "Chancellor Ylenia",
     subtitle = "Venthyr · House Briarbane",
@@ -23802,7 +23323,6 @@ NS.RegisterNamedMob(159879, {
         { "Status", "Killable" },
     },
     summary = [=[Chancellor Ylenia is a venthyr located in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -23837,7 +23357,7 @@ NS.RegisterNamedMob(159879, {
 -- === END: 159879 ===
 
 -- === ENTRY: 160001 ===
--- generated: b70eaf54bed6
+-- generated: d7fc3e56ffd9
 NS.RegisterNamedMob(160001, {
     name = "Duchess Yetta",
     subtitle = "Venthyr · House Duskmire",
@@ -23853,7 +23373,6 @@ NS.RegisterNamedMob(160001, {
         { "Status", "Killable" },
     },
     summary = [=[Duchess Yetta is a venthyr located in the Duskmire Domain in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328411,
@@ -23938,7 +23457,7 @@ NS.RegisterNamedMob(179548, {
 -- === END: 179548 ===
 
 -- === ENTRY: 163579 ===
--- generated: 9d155c4ff4ce
+-- generated: 2ba53a4f3b22
 NS.RegisterNamedMob(163579, {
     name = "Wretched Skirmisher",
     subtitle = "Venthyr",
@@ -23952,7 +23471,6 @@ NS.RegisterNamedMob(163579, {
         { "Status", "Killable" },
     },
     summary = [=[The Wretched Skirmisher is a venthyr found at the Menagerie of the Master in Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318892,

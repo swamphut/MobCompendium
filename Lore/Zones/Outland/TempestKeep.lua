@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 20049 ===
--- generated: c6f7740832fd
+-- generated: 36c6b76d3265
 NS.RegisterNamedMob(20049, {
     name = "Crimson Hand Blood Knight",
     subtitle = "Blood elf · Crimson Hand",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(20049, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Hand Blood Knights are blood elves found in the Tempest Bridge of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleanse",
@@ -48,7 +47,7 @@ NS.RegisterNamedMob(20049, {
 -- === END: 20049 ===
 
 -- === ENTRY: 20032 ===
--- generated: 63c1175761d4
+-- generated: 33db85ef1641
 NS.RegisterNamedMob(20032, {
     name = "Bloodwarder Vindicator",
     subtitle = "Blood elf · Bloodwarders",
@@ -65,7 +64,6 @@ NS.RegisterNamedMob(20032, {
     summary = [=[
         Bloodwarder Vindicators are blood elves found in the Phoenix Hall of the Eye. They are Blood Knights.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39078,
@@ -96,7 +94,7 @@ NS.RegisterNamedMob(20032, {
 -- === END: 20032 ===
 
 -- === ENTRY: 21270 ===
--- generated: d4b62d62a6c3
+-- generated: 74ef13a146d0
 NS.RegisterNamedMob(21270, {
     name = "Cosmic Infuser",
     subtitle = "Animated object",
@@ -112,7 +110,6 @@ NS.RegisterNamedMob(21270, {
     summary = [=[
         Cosmic Infuser is located at the Tempest Bridge in The Eye. The mace is fought during the second phase of Kael'thas Sunstrider's encounter and can subsequently be looted for a temporary weapon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36983,
@@ -137,7 +134,7 @@ NS.RegisterNamedMob(21270, {
 -- === END: 21270 ===
 
 -- === ENTRY: 21271 ===
--- generated: b64b0b3ae41d
+-- generated: 85332b021690
 NS.RegisterNamedMob(21271, {
     name = "Infinity Blades",
     subtitle = "Animated object",
@@ -153,7 +150,6 @@ NS.RegisterNamedMob(21271, {
     summary = [=[
         Infinity Blades are located at the Tempest Bridge in The Eye. The blades are fought during the second phase of Kael'thas Sunstrider's encounter and can subsequently be looted for a temporary weapon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -171,7 +167,7 @@ NS.RegisterNamedMob(21271, {
 -- === END: 21271 ===
 
 -- === ENTRY: 20062 ===
--- generated: 674a1463d3a1
+-- generated: c24cd74a1dc5
 NS.RegisterNamedMob(20062, {
     name = "Grand Astromancer Capernian",
     subtitle = "Blood elf · Sunfury",
@@ -188,7 +184,6 @@ NS.RegisterNamedMob(20062, {
     summary = [=[
         Grand Astromancer Capernian is one of the four blood elf advisors that aid Kael'thas Sunstrider during the boss encounter in the Eye. She appears to be a mage and uses the Staff of Disintegration.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36970,
@@ -226,7 +221,7 @@ NS.RegisterNamedMob(20062, {
 -- === END: 20062 ===
 
 -- === ENTRY: 20046 ===
--- generated: 7f2467dda282
+-- generated: 8b1a4fdaf4d8
 NS.RegisterNamedMob(20046, {
     name = "Astromancer Lord",
     subtitle = "Blood elf · Sunfury",
@@ -241,7 +236,6 @@ NS.RegisterNamedMob(20046, {
         { "Status", "Killable" },
     },
     summary = [=[Astromancer Lords are blood elves found in the Solarium of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37110,
@@ -267,7 +261,7 @@ NS.RegisterNamedMob(20046, {
 -- === END: 20046 ===
 
 -- === ENTRY: 20043 ===
--- generated: 527143eb272b
+-- generated: 384956475e67
 NS.RegisterNamedMob(20043, {
     name = "Apprentice Star Scryer",
     subtitle = "Blood elf · Sunfury",
@@ -282,7 +276,6 @@ NS.RegisterNamedMob(20043, {
         { "Status", "Killable" },
     },
     summary = [=[Apprentice Star Scryers are blood elves found in the Solarium of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37133,
@@ -313,7 +306,7 @@ NS.RegisterNamedMob(20043, {
 -- === END: 20043 ===
 
 -- === ENTRY: 20048 ===
--- generated: cb7551e2e3ac
+-- generated: e6c3995a3948
 NS.RegisterNamedMob(20048, {
     name = "Crimson Hand Centurion",
     subtitle = "Blood elf · Crimson Hand",
@@ -330,7 +323,6 @@ NS.RegisterNamedMob(20048, {
     summary = [=[
         Crimson Hand Centurions are blood elves found in The Eye of Tempest Keep. They are armed with Blood-Tempered Ranseur.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37268,
@@ -344,7 +336,7 @@ NS.RegisterNamedMob(20048, {
 -- === END: 20048 ===
 
 -- === ENTRY: 21269 ===
--- generated: c668db41bacf
+-- generated: 6e3a6f0ab45d
 NS.RegisterNamedMob(21269, {
     name = "Devastation",
     subtitle = "Animated object",
@@ -360,7 +352,6 @@ NS.RegisterNamedMob(21269, {
     summary = [=[
         Devastation is located at the Tempest Bridge in The Eye. The axe is fought during the second phase of Kael'thas Sunstrider's encounter and can subsequently be looted for a temporary weapon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36981,
@@ -420,7 +411,7 @@ NS.RegisterNamedMob(20040, {
 -- === END: 20040 ===
 
 -- === ENTRY: 20050 ===
--- generated: b8fb53f91b22
+-- generated: 278c91d0a9ed
 NS.RegisterNamedMob(20050, {
     name = "Crimson Hand Inquisitor",
     subtitle = "Blood elf · Crimson Hand, Thalassian priesthood, Sunfury",
@@ -435,7 +426,6 @@ NS.RegisterNamedMob(20050, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Hand Inquisitors are blood elves found in the Tempest Bridge of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mind Flay",
@@ -456,7 +446,7 @@ NS.RegisterNamedMob(20050, {
 -- === END: 20050 ===
 
 -- === ENTRY: 20036 ===
--- generated: 9d1671785948
+-- generated: e29cd8d9f3f7
 NS.RegisterNamedMob(20036, {
     name = "Bloodwarder Squire",
     subtitle = "Blood elf · Bloodwarders",
@@ -471,7 +461,6 @@ NS.RegisterNamedMob(20036, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwarder Squires are blood elves found in in the Phoenix Hall and the Solarium of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39078,
@@ -502,7 +491,7 @@ NS.RegisterNamedMob(20036, {
 -- === END: 20036 ===
 
 -- === ENTRY: 20033 ===
--- generated: 7231366f3377
+-- generated: 6251722e3bf7
 NS.RegisterNamedMob(20033, {
     name = "Astromancer",
     subtitle = "Blood elf · Sunfury",
@@ -517,7 +506,6 @@ NS.RegisterNamedMob(20033, {
         { "Status", "Killable" },
     },
     summary = [=[Astromancers are blood elves found in the Phoenix Hall of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37110,
@@ -571,7 +559,7 @@ NS.RegisterNamedMob(20052, {
 -- === END: 20052 ===
 
 -- === ENTRY: 20047 ===
--- generated: 8b6c61df499a
+-- generated: 3e9d30fe6561
 NS.RegisterNamedMob(20047, {
     name = "Crimson Hand Battle Mage",
     subtitle = "Blood elf · Crimson Hand",
@@ -586,7 +574,6 @@ NS.RegisterNamedMob(20047, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Hand Battle Mages are blood elves found in the Tempest Bridge of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blizzard",
@@ -779,7 +766,7 @@ NS.RegisterNamedMob(19514, {
 -- === END: 19514 ===
 
 -- === ENTRY: 20035 ===
--- generated: c5d93331f7a2
+-- generated: 0e94f36b8931
 NS.RegisterNamedMob(20035, {
     name = "Bloodwarder Marshal",
     subtitle = "Blood elf · Bloodwarders",
@@ -794,7 +781,6 @@ NS.RegisterNamedMob(20035, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwarder Marshals are blood elves found in the Phoenix Hall and Tempest Bridge of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35948,
@@ -882,7 +868,7 @@ NS.RegisterNamedMob(20041, {
 -- === END: 20041 ===
 
 -- === ENTRY: 20031 ===
--- generated: 87cbc3cd17ea
+-- generated: 9b596b9e9e89
 NS.RegisterNamedMob(20031, {
     name = "Bloodwarder Legionnaire",
     subtitle = "Blood elf · Bloodwarders",
@@ -897,7 +883,6 @@ NS.RegisterNamedMob(20031, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwarder Legionnaires are blood elves found in the Phoenix Hall and Solarium of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35948,
@@ -975,7 +960,7 @@ NS.RegisterNamedMob(20045, {
 -- === END: 20045 ===
 
 -- === ENTRY: 20039 ===
--- generated: 03b16a427314
+-- generated: c3369891e102
 NS.RegisterNamedMob(20039, {
     name = "Phoenix-Hawk",
     subtitle = "Dragonhawk · Sunfury",
@@ -990,7 +975,6 @@ NS.RegisterNamedMob(20039, {
         { "Status", "Killable" },
     },
     summary = [=[Pheonix Hawks are dragonhawks found in the Phoenix Hall of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37156,
@@ -1055,7 +1039,7 @@ NS.RegisterNamedMob(21273, {
 -- === END: 21273 ===
 
 -- === ENTRY: 20064 ===
--- generated: 245f9ab8393d
+-- generated: c7690a2edf32
 NS.RegisterNamedMob(20064, {
     name = "Thaladred the Darkener",
     subtitle = "Blood elf · Sunfury",
@@ -1072,7 +1056,6 @@ NS.RegisterNamedMob(20064, {
     summary = [=[
         Thaladred the Darkener is one of the four blood elf advisors that aid Kael'thas during the boss encounter in the Eye. He appears to be a Warrior.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36966,
@@ -1494,7 +1477,7 @@ NS.RegisterNamedMob(19622, {
 -- === END: 19622 ===
 
 -- === ENTRY: 21274 ===
--- generated: 9f7f230a64b3
+-- generated: 21d68e7d9cdb
 NS.RegisterNamedMob(21274, {
     name = "Staff of Disintegration",
     subtitle = "Animated object",
@@ -1510,7 +1493,6 @@ NS.RegisterNamedMob(21274, {
     summary = [=[
         The Staff of Disintegration is located at the Tempest Bridge in The Eye. The staff is fought during the second phase of Kael'thas Sunstrider's encounter and can subsequently be looted for a temporary weapon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36989,
@@ -1533,7 +1515,7 @@ NS.RegisterNamedMob(21274, {
 -- === END: 21274 ===
 
 -- === ENTRY: 20038 ===
--- generated: e8463c003fe4
+-- generated: 662207d85288
 NS.RegisterNamedMob(20038, {
     name = "Phoenix-Hawk Hatchling",
     subtitle = "Dragonhawk · Sunfury",
@@ -1548,7 +1530,6 @@ NS.RegisterNamedMob(20038, {
         { "Status", "Killable" },
     },
     summary = [=[Phoenix-Hawk Hatchling are dragonhawks found in the Phoenix Hall of the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37160,
@@ -1567,7 +1548,7 @@ NS.RegisterNamedMob(20038, {
 -- === END: 20038 ===
 
 -- === ENTRY: 21362 ===
--- generated: 084a2e3928de
+-- generated: ae747d831639
 NS.RegisterNamedMob(21362, {
     name = "Phoenix (Tempest Keep)",
     subtitle = "Phoenix",
@@ -1582,7 +1563,6 @@ NS.RegisterNamedMob(21362, {
     summary = [=[
         The Phoenix is summoned by Kael'thas in The Eye of Tempest Keep. When killed, it will spawn a Phoenix Egg, which must be destroyed quickly, or else the Phoenix will be reborn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34341,
@@ -1606,7 +1586,7 @@ NS.RegisterNamedMob(21362, {
 -- === END: 21362 ===
 
 -- === ENTRY: 20044 ===
--- generated: 30545906ae62
+-- generated: fe1d1bd3d1c3
 NS.RegisterNamedMob(20044, {
     name = "Novice Astromancer",
     subtitle = "Blood elf · Sunfury",
@@ -1621,7 +1601,6 @@ NS.RegisterNamedMob(20044, {
         { "Status", "Killable" },
     },
     summary = [=[Novice Astromancers are blood elves found in the Solarium in the Eye.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "They randomly have one of those abilities",
@@ -1634,7 +1613,7 @@ NS.RegisterNamedMob(20044, {
 -- === END: 20044 ===
 
 -- === ENTRY: 21268 ===
--- generated: 1f42893ca616
+-- generated: 98350369c291
 NS.RegisterNamedMob(21268, {
     name = "Netherstrand Longbow",
     subtitle = "Animated object",
@@ -1650,7 +1629,6 @@ NS.RegisterNamedMob(21268, {
     summary = [=[
         Netherstrand Longbow is located at the Tempest Bridge in The Eye. The bow is fought during the second phase of Kael'thas Sunstrider's encounter and can subsequently be looted for a temporary weapon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36979,
@@ -1675,7 +1653,7 @@ NS.RegisterNamedMob(21268, {
 -- === END: 21268 ===
 
 -- === ENTRY: 19516 ===
--- generated: d93f06cbed95
+-- generated: 662cbb3de36d
 NS.RegisterNamedMob(19516, {
     name = "Void Reaver",
     subtitle = "Fel reaver",
@@ -1691,7 +1669,6 @@ NS.RegisterNamedMob(19516, {
     summary = [=[
         Void Reaver is the second boss of Tempest Keep. It is a fel reaver built by the Burning Legion and taken by Kael'thas Sunstrider as a guardian for his palace, residing in the Eye.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee",
@@ -1813,7 +1790,7 @@ NS.RegisterNamedMob(19516, {
 -- === END: 19516 ===
 
 -- === ENTRY: 20063 ===
--- generated: 551252bf4904
+-- generated: 501e1671eb96
 NS.RegisterNamedMob(20063, {
     name = "Master Engineer Telonicus",
     subtitle = "Blood elf · Sunfury",
@@ -1830,7 +1807,6 @@ NS.RegisterNamedMob(20063, {
     summary = [=[
         Master Engineer Telonicus is one of the four blood elf advisors that aid Kael'thas during the boss encounter in the Eye. He appears to be a Hunter. It is possible that he oversaw the construction of Void Reaver and other construction from Mechanar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37036,
@@ -1874,7 +1850,7 @@ NS.RegisterNamedMob(20063, {
 -- === END: 20063 ===
 
 -- === ENTRY: 20037 ===
--- generated: 24e8b407fa74
+-- generated: ad6645bcf2d7
 NS.RegisterNamedMob(20037, {
     name = "Tempest Falconer",
     subtitle = "Blood elf · Sunfury",
@@ -1891,7 +1867,6 @@ NS.RegisterNamedMob(20037, {
     summary = [=[
         Tempest Falconers are blood elves found in the Phoenix Hall of the Eye. They take care of Phoenix-Hawk Hatchlings and are as such protected by a fire shield.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37318,
@@ -1924,7 +1899,7 @@ NS.RegisterNamedMob(20037, {
 -- === END: 20037 ===
 
 -- === ENTRY: 20060 ===
--- generated: c0225e8a8a55
+-- generated: 04d63c727825
 NS.RegisterNamedMob(20060, {
     name = "Lord Sanguinar",
     subtitle = "Blood elf · Sunfury",
@@ -1941,7 +1916,6 @@ NS.RegisterNamedMob(20060, {
     summary = [=[
         Lord Sanguinar is one of the four blood elf advisors that aid Kael'thas during the boss encounter in the Eye. He appears to be a paladin. Kael'thas refers to him by the title "The Blood Hammer".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -2034,7 +2008,7 @@ NS.RegisterNamedMob(18925, {
 -- === END: 18925 ===
 
 -- === ENTRY: 18806 ===
--- generated: f3f330222a6b
+-- generated: 3a609e938eca
 NS.RegisterNamedMob(18806, {
     name = "Solarium Priest",
     subtitle = "Blood elf · Sunfury, Thalassian priesthood",
@@ -2051,7 +2025,6 @@ NS.RegisterNamedMob(18806, {
     summary = [=[
         Solarium Priests are blood elves who spawn during phase two of the High Astromancer Solarian encounter at the Solarium in Tempest Keep. After 15 seconds of phase two, two of them will spawn from beams of light that will appear in the center of the room.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33390,
@@ -2075,7 +2048,7 @@ NS.RegisterNamedMob(18806, {
 -- === END: 18806 ===
 
 -- === ENTRY: 21272 ===
--- generated: b3d87b5167db
+-- generated: 9527011f8fd5
 NS.RegisterNamedMob(21272, {
     name = "Warp Slicer",
     subtitle = "Animated object",
@@ -2091,7 +2064,6 @@ NS.RegisterNamedMob(21272, {
     summary = [=[
         Warp Slicer is located at the Tempest Bridge in The Eye. The sword is fought during the second phase of Kael'thas Sunstrider's encounter and can subsequently be looted for a temporary weapon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36991,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 158110 ===
--- generated: f23d0547f869
+-- generated: 83d66b2e93b8
 NS.RegisterNamedMob(158110, {
     name = "Anima-Starved Cloudfeather",
     subtitle = "Cloudfeather",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(158110, {
     summary = [=[
         Anima-Starved Cloudfeathers are cloudfeathers located in Garden of Respite in Bastion. Three of them enter Korinna's Reliquary after the Vesper of Remembrance has been rung.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259597,
@@ -42,7 +41,7 @@ NS.RegisterNamedMob(158110, {
 -- === END: 158110 ===
 
 -- === ENTRY: animated_prowler ===
--- generated: a126855f213b
+-- generated: 4bd4ce5f87f3
 NS.RegisterNamedMob("animated_prowler", {
     name = "Animated Prowler",
     subtitle = "Phalynx · Forsworn",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob("animated_prowler", {
     summary = [=[
         Animated Prowlers are phalynx located at the Court of Elation in Bastion. They are also found in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319775,
@@ -98,7 +96,7 @@ NS.RegisterNamedMob("animated_prowler", {
 -- === END: animated_prowler ===
 
 -- === ENTRY: 171009 ===
--- generated: 3dd1579d57d9
+-- generated: e92d550eb023
 NS.RegisterNamedMob(171009, {
     name = "Enforcer Aegeon",
     subtitle = "Centurion",
@@ -112,7 +110,6 @@ NS.RegisterNamedMob(171009, {
         { "Status", "Killable" },
     },
     summary = [=[Enforcer Aegeon is a centurion goliath located in the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340146,
@@ -173,7 +170,7 @@ NS.RegisterNamedMob(171009, {
 -- === END: 171009 ===
 
 -- === ENTRY: 163480 ===
--- generated: cf15d329a330
+-- generated: 7610e7e3602b
 NS.RegisterNamedMob(163480, {
     name = "Agitated Glimmerfly",
     subtitle = "Glimmerfly",
@@ -187,7 +184,6 @@ NS.RegisterNamedMob(163480, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Glimmerflies are glimmerflies located at the Small Shrine in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320188,
@@ -203,7 +199,7 @@ NS.RegisterNamedMob(163480, {
 -- === END: 163480 ===
 
 -- === ENTRY: 158054 ===
--- generated: 9e4cddb83d31
+-- generated: 288faf903c9c
 NS.RegisterNamedMob(158054, {
     name = "Anima-Starved Wyrm",
     subtitle = "Etherwyrm",
@@ -219,7 +215,6 @@ NS.RegisterNamedMob(158054, {
     summary = [=[
         Anima-Starved Wyrms are etherwyrms located in Garden of Respite in Bastion. Two of them enter Korinna's Reliquary after the Vesper of Remembrance has been rung.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319560,
@@ -242,7 +237,7 @@ NS.RegisterNamedMob(158054, {
 -- === END: 158054 ===
 
 -- === ENTRY: anima_gorger ===
--- generated: b3e9aa901c06
+-- generated: 4bd95075af2e
 NS.RegisterNamedMob("anima_gorger", {
     name = "Anima Gorger",
     subtitle = "Devourer",
@@ -256,7 +251,6 @@ NS.RegisterNamedMob("anima_gorger", {
         { "Status", "Killable" },
     },
     summary = [=[Anima Gorgers are devourers located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -283,7 +277,7 @@ NS.RegisterNamedMob("anima_gorger", {
 -- === END: anima_gorger ===
 
 -- === ENTRY: 168244 ===
--- generated: aaac8f63d815
+-- generated: 9377a3bf2a3b
 NS.RegisterNamedMob(168244, {
     name = "Altered Sentinel",
     subtitle = "Centurion · Forsworn",
@@ -298,7 +292,6 @@ NS.RegisterNamedMob(168244, {
         { "Status", "Destroyable" },
     },
     summary = [=[The Altered Sentinel is a centurion located in Bastion. It can be found near two Frantic Stewards.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330940,
@@ -316,7 +309,7 @@ NS.RegisterNamedMob(168244, {
 -- === END: 168244 ===
 
 -- === ENTRY: 161528 ===
--- generated: 1ab733856477
+-- generated: 3f9bde1a829c
 NS.RegisterNamedMob(161528, {
     name = "Aethon",
     subtitle = "Cloudrunner",
@@ -332,7 +325,6 @@ NS.RegisterNamedMob(161528, {
     summary = [=[
         Aethon is a cloudrunner located at the Aspirant's Crucible in Bastion. Initially seen as a projection, Orator Kloe will animate the Horned Horse for adventurers to fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340207,
@@ -357,7 +349,7 @@ NS.RegisterNamedMob(161528, {
 -- === END: 161528 ===
 
 -- === ENTRY: 174291 ===
--- generated: 68f4f127020e
+-- generated: d63a06d9424a
 NS.RegisterNamedMob(174291, {
     name = "Andromede, Herald of the Forsworn",
     subtitle = "Kyrian · Forsworn",
@@ -373,7 +365,6 @@ NS.RegisterNamedMob(174291, {
         { "Status", "Killable" },
     },
     summary = [=[Andromede, Herald of the Forsworn is a Forsworn kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325385,
@@ -420,7 +411,7 @@ NS.RegisterNamedMob(174291, {
 -- === END: 174291 ===
 
 -- === ENTRY: 162267 ===
--- generated: e0044b67a203
+-- generated: 916a345e7f4f
 NS.RegisterNamedMob(162267, {
     name = "Animite Swarmer",
     subtitle = "Devourer",
@@ -435,7 +426,6 @@ NS.RegisterNamedMob(162267, {
         { "Status", "Killable" },
     },
     summary = [=[Animite Swarmers are devourers located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -455,7 +445,7 @@ NS.RegisterNamedMob(162267, {
 -- === END: 162267 ===
 
 -- === ENTRY: 165664 ===
--- generated: cdb894f1efee
+-- generated: c4c180db2fdc
 NS.RegisterNamedMob(165664, {
     name = "Befouler Ahnqat",
     subtitle = "Maldraxxi necromancer · House of Constructs",
@@ -473,7 +463,6 @@ NS.RegisterNamedMob(165664, {
     summary = [=[
         Befouler Ahnqat is one of three necromancers of the House of Constructs polluting the air above the uninstanced Necrotic Wake in Bastion during the Necrolords Campaign. She is located in the southwestern part of the area corresponding to the Final Toll in the instanced Necrotic Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333618,
@@ -511,7 +500,7 @@ NS.RegisterNamedMob(165664, {
 -- === END: 165664 ===
 
 -- === ENTRY: 159610 ===
--- generated: 1e52e5304a20
+-- generated: 4bcb62cc40cc
 NS.RegisterNamedMob(159610, {
     name = "Agitated Etherwyrm",
     subtitle = "Etherwyrm",
@@ -527,7 +516,6 @@ NS.RegisterNamedMob(159610, {
     summary = [=[
         Agitated Etherwyrms are etherwyrms located at the entrance to, and inside of the Hall of Beasts in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -548,7 +536,7 @@ NS.RegisterNamedMob(159610, {
 -- === END: 159610 ===
 
 -- === ENTRY: 171493 ===
--- generated: 8f8d2be07b5e
+-- generated: 205e495b7e58
 NS.RegisterNamedMob(171493, {
     name = "Animite Broodmother",
     subtitle = "Devourer",
@@ -563,7 +551,6 @@ NS.RegisterNamedMob(171493, {
         { "Status", "Killable" },
     },
     summary = [=[Animite Broodmothers are devourers located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333703,
@@ -588,7 +575,7 @@ NS.RegisterNamedMob(171493, {
 -- === END: 171493 ===
 
 -- === ENTRY: 166169 ===
--- generated: 0ffd833ce623
+-- generated: 022e093f2212
 NS.RegisterNamedMob(166169, {
     name = "Adonias",
     subtitle = "Kyrian · Forsworn",
@@ -605,7 +592,6 @@ NS.RegisterNamedMob(166169, {
     summary = [=[
         Adonias is a Forsworn kyrian encountered at the Temple of Loyalty in Bastion during The Greater Good.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335251,
@@ -629,7 +615,7 @@ NS.RegisterNamedMob(166169, {
 -- === END: 166169 ===
 
 -- === ENTRY: 159665 ===
--- generated: 35a71e6ab43b
+-- generated: 8fd5e40ede3e
 NS.RegisterNamedMob(159665, {
     name = "Anguished Memory",
     subtitle = "Manifestation",
@@ -643,7 +629,6 @@ NS.RegisterNamedMob(159665, {
         { "Status", "Killable" },
     },
     summary = [=[Anguished Memories are manifestations located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326227,
@@ -675,7 +660,7 @@ NS.RegisterNamedMob(159665, {
 -- === END: 159665 ===
 
 -- === ENTRY: 166750 ===
--- generated: 2152a40ac3b5
+-- generated: a15450ff2fb3
 NS.RegisterNamedMob(166750, {
     name = "Alexandros's Burden",
     subtitle = "Manifestation",
@@ -697,7 +682,6 @@ NS.RegisterNamedMob(166750, {
 
         Reflecting at the third scroll summons a burden depicting Darion, Alexandros' younger son, which then disappears in favor of a large burden which attacks the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325846,
@@ -731,7 +715,7 @@ NS.RegisterNamedMob(166750, {
 -- === END: 166750 ===
 
 -- === ENTRY: 172988 ===
--- generated: 5dfefe050b37
+-- generated: a9a6bf983228
 NS.RegisterNamedMob(172988, {
     name = "Abandoned Memory",
     subtitle = "Manifestation",
@@ -747,7 +731,6 @@ NS.RegisterNamedMob(172988, {
     summary = [=[
         The Abandoned Memory is a manifestation spawned from Olyssion the Reclaimer at the Path of Wisdom in Bastion during A Crisis of Memory (2).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326227,
@@ -779,7 +762,7 @@ NS.RegisterNamedMob(172988, {
 -- === END: 172988 ===
 
 -- === ENTRY: 170381 ===
--- generated: 2a36bbb16ff9
+-- generated: 520d6b8b7f10
 NS.RegisterNamedMob(170381, {
     name = "Aberrant Worldeater",
     subtitle = "Devourer",
@@ -795,7 +778,6 @@ NS.RegisterNamedMob(170381, {
     summary = [=[
         Aberrant Worldeaters are devourers found just north of the Eternal Forge and just south of the Seat of Eternal Hymns in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -825,7 +807,7 @@ NS.RegisterNamedMob(170381, {
 -- === END: 170381 ===
 
 -- === ENTRY: 170062 ===
--- generated: 211d95bb57e9
+-- generated: 33aef7f57e87
 NS.RegisterNamedMob(170062, {
     name = "Animite Invader",
     subtitle = "Devourer",
@@ -839,7 +821,6 @@ NS.RegisterNamedMob(170062, {
         { "Status", "Killable" },
     },
     summary = [=[Animite Invaders are devourers found just north of the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -855,7 +836,7 @@ NS.RegisterNamedMob(170062, {
 -- === END: 170062 ===
 
 -- === ENTRY: 170337 ===
--- generated: 980d759d4673
+-- generated: ee877e8eb1f5
 NS.RegisterNamedMob(170337, {
     name = "Animite Scavenger",
     subtitle = "Devourer",
@@ -869,7 +850,6 @@ NS.RegisterNamedMob(170337, {
         { "Status", "Killable" },
     },
     summary = [=[Animite Scavengers are devourers found just south of the Seat of Eternal Hymns in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -967,7 +947,7 @@ NS.RegisterNamedMob(156561, {
 -- === END: 156561 ===
 
 -- === ENTRY: 165675 ===
--- generated: 3c18ad4c9dbd
+-- generated: 0372de59935b
 NS.RegisterNamedMob(165675, {
     name = "Baroness Antolyte",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -984,7 +964,6 @@ NS.RegisterNamedMob(165675, {
     summary = [=[
         Baroness Antolyte is a baroness of the House of Constructs who commands the Construct reinforcements to the Necrotic Wake in Bastion during the Necrolords Campaign. She is an old rival of Alexandros Mograine; according to Mograine, Antolyte was never able to defeat him in the arena. Xandria, Mograine, and the Necrolord Maw Walkers confront and kill Antolyte within Zolramus in order to defeat the Construct occupiers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340727,
@@ -1019,7 +998,7 @@ NS.RegisterNamedMob(165675, {
 -- === END: 165675 ===
 
 -- === ENTRY: 168613 ===
--- generated: 20c408cdb93d
+-- generated: fd74505711c5
 NS.RegisterNamedMob(168613, {
     name = "Aurumane Larion",
     subtitle = "Larion",
@@ -1033,7 +1012,6 @@ NS.RegisterNamedMob(168613, {
         { "Status", "Killable" },
     },
     summary = [=[Aurumane Larions are larions located at the Gleaming Overlook in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -1069,7 +1047,7 @@ NS.RegisterNamedMob(168410, {
 -- === END: 168410 ===
 
 -- === ENTRY: 169504 ===
--- generated: fa694cfa534c
+-- generated: 346e61b02e35
 NS.RegisterNamedMob(169504, {
     name = "Argentwing Patriarch",
     subtitle = "Larion",
@@ -1083,7 +1061,6 @@ NS.RegisterNamedMob(169504, {
         { "Status", "Killable" },
     },
     summary = [=[Argentwing Patriarchs are larions located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319727,
@@ -1107,7 +1084,7 @@ NS.RegisterNamedMob(169504, {
 -- === END: 169504 ===
 
 -- === ENTRY: 158867 ===
--- generated: 2e0e7d69a3ff
+-- generated: 1540f3b71c4f
 NS.RegisterNamedMob(158867, {
     name = "Archilon",
     subtitle = "Centurion",
@@ -1121,7 +1098,6 @@ NS.RegisterNamedMob(158867, {
         { "Status", "Defeatable" },
     },
     summary = [=[Archilon is a centurion located at the Aspirant's Crucible in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321043,
@@ -1153,7 +1129,7 @@ NS.RegisterNamedMob(158867, {
 -- === END: 158867 ===
 
 -- === ENTRY: 171014 ===
--- generated: 22764d5808c7
+-- generated: a86cc5c18663
 NS.RegisterNamedMob(171014, {
     name = "Collector Astorestes",
     subtitle = "Kyrian · Forsworn",
@@ -1168,7 +1144,6 @@ NS.RegisterNamedMob(171014, {
         { "Status", "Killable" },
     },
     summary = [=[Collector Astorestes is a kyrian located in the Terrace of Inner Grace in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325385,
@@ -1227,7 +1202,7 @@ NS.RegisterNamedMob(171014, {
 -- === END: 171014 ===
 
 -- === ENTRY: 160409 ===
--- generated: 4551d1dd82d5
+-- generated: 598fea9b7936
 NS.RegisterNamedMob(160409, {
     name = "Overseer Atticus",
     subtitle = "Kyrian · Forsworn",
@@ -1242,7 +1217,6 @@ NS.RegisterNamedMob(160409, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Atticus is a Forsworn kyrian located at the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314935,
@@ -1263,7 +1237,7 @@ NS.RegisterNamedMob(160409, {
 -- === END: 160409 ===
 
 -- === ENTRY: 170326 ===
--- generated: 4ed8dd2d457f
+-- generated: 511bea265889
 NS.RegisterNamedMob(170326, {
     name = "Argentwing Hunter",
     subtitle = "Larion",
@@ -1277,7 +1251,6 @@ NS.RegisterNamedMob(170326, {
         { "Status", "Killable" },
     },
     summary = [=[Argentwing Hunters are larions located north of Hero's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -1297,7 +1270,7 @@ NS.RegisterNamedMob(170326, {
 -- === END: 170326 ===
 
 -- === ENTRY: 178280 ===
--- generated: 30baeae287fb
+-- generated: a09e43070f25
 NS.RegisterNamedMob(178280, {
     name = "Arso'un the Caged",
     subtitle = "Maw caster · Mawsworn",
@@ -1312,7 +1285,6 @@ NS.RegisterNamedMob(178280, {
         { "Status", "Killable" },
     },
     summary = [=[Arso'un the Caged is a Maw caster located in the Citadel of Loyalty of Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356853,
@@ -1346,7 +1318,7 @@ NS.RegisterNamedMob(178280, {
 -- === END: 178280 ===
 
 -- === ENTRY: 170325 ===
--- generated: 55e9de3ba341
+-- generated: d956b56b0bf7
 NS.RegisterNamedMob(170325, {
     name = "Argentwing Larion",
     subtitle = "Larion",
@@ -1360,7 +1332,6 @@ NS.RegisterNamedMob(170325, {
         { "Status", "Killable" },
     },
     summary = [=[Argentwing Larions are larions located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -1410,7 +1381,7 @@ NS.RegisterNamedMob(157212, {
 -- === END: 157212 ===
 
 -- === ENTRY: 169471 ===
--- generated: 6bc938df8bfa
+-- generated: ff30309f8f5c
 NS.RegisterNamedMob(169471, {
     name = "Aurumane Hunter",
     subtitle = "Larion",
@@ -1424,7 +1395,6 @@ NS.RegisterNamedMob(169471, {
         { "Status", "Killable" },
     },
     summary = [=[Aurumane Hunters are larions located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -1440,7 +1410,7 @@ NS.RegisterNamedMob(169471, {
 -- === END: 169471 ===
 
 -- === ENTRY: 164819 ===
--- generated: a0c8f51961b5
+-- generated: d4fcd77b2470
 NS.RegisterNamedMob(164819, {
     name = "Ariella",
     subtitle = "Larion",
@@ -1454,7 +1424,6 @@ NS.RegisterNamedMob(164819, {
         { "Status", "Killable" },
     },
     summary = [=[Ariella is a larion located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319821,
@@ -1472,7 +1441,7 @@ NS.RegisterNamedMob(164819, {
 -- === END: 164819 ===
 
 -- === ENTRY: 181212 ===
--- generated: 5cf2176b9fb4
+-- generated: efdc55c341ac
 NS.RegisterNamedMob(181212, {
     name = "Aquilon Hunter",
     subtitle = "Aquilon · Forsworn",
@@ -1486,7 +1455,6 @@ NS.RegisterNamedMob(181212, {
         { "Location", "Temple of Devotion, Bastion" },
     },
     summary = [=[Aquilon Hunters are Forsworn aquilons located in the Temple of Devotion in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Anima Discharge",
@@ -1501,7 +1469,7 @@ NS.RegisterNamedMob(181212, {
 -- === END: 181212 ===
 
 -- === ENTRY: 168617 ===
--- generated: 878568d1c11f
+-- generated: 05d280438220
 NS.RegisterNamedMob(168617, {
     name = "Aurumane Patriarch",
     subtitle = "Larion",
@@ -1515,7 +1483,6 @@ NS.RegisterNamedMob(168617, {
         { "Status", "Killable" },
     },
     summary = [=[Aurumane Patriarchs are larions located at the Gleaming Overlook in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319727,
@@ -1539,7 +1506,7 @@ NS.RegisterNamedMob(168617, {
 -- === END: 168617 ===
 
 -- === ENTRY: 174289 ===
--- generated: 5c1b1da6bd53
+-- generated: da25a60d0b27
 NS.RegisterNamedMob(174289, {
     name = "Argentwing Packmate",
     subtitle = "Larion",
@@ -1553,7 +1520,6 @@ NS.RegisterNamedMob(174289, {
         { "Status", "Killable" },
     },
     summary = [=[Argentwing Packmates are larions summoned by Basilofos, King of the Hill at in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319775,
@@ -1567,7 +1533,7 @@ NS.RegisterNamedMob(174289, {
 -- === END: 174289 ===
 
 -- === ENTRY: 165279 ===
--- generated: e29839e55758
+-- generated: 2b594387c7a5
 NS.RegisterNamedMob(165279, {
     name = "Avowed Soulbinder",
     subtitle = "Kyrian · Forsworn",
@@ -1583,7 +1549,6 @@ NS.RegisterNamedMob(165279, {
         { "Status", "Killable" },
     },
     summary = [=[Avowed Soulbinders are kyrian found at the Citadel of Loyalty in Bastion during The Greater Good.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325143,
@@ -1614,7 +1579,7 @@ NS.RegisterNamedMob(165279, {
 -- === END: 165279 ===
 
 -- === ENTRY: 167022 ===
--- generated: 3502d9aa5637
+-- generated: 02eeb212787e
 NS.RegisterNamedMob(167022, {
     name = "Battlesewn Render",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -1629,7 +1594,6 @@ NS.RegisterNamedMob(167022, {
         { "Status", "Killable" },
     },
     summary = [=[Battlesewn Renders are abominations located at the Temple of Courage in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319935,
@@ -1704,7 +1668,7 @@ NS.RegisterNamedMob(170388, {
 -- === END: 170388 ===
 
 -- === ENTRY: 165138 ===
--- generated: 3aa59c52702a
+-- generated: 375775d4df08
 NS.RegisterNamedMob(165138, {
     name = "Blight Bag",
     subtitle = "Abomination leftover",
@@ -1719,7 +1683,6 @@ NS.RegisterNamedMob(165138, {
         { "Status", "Killable" },
     },
     summary = [=[Blight Bags are abomination leftovers located in Bastion and inside the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335164,
@@ -1740,7 +1703,7 @@ NS.RegisterNamedMob(165138, {
 -- === END: 165138 ===
 
 -- === ENTRY: 170183 ===
--- generated: 61ccdf57d623
+-- generated: 17a39c72817e
 NS.RegisterNamedMob(170183, {
     name = "Burdened Stratosmare",
     subtitle = "Cloudrunner",
@@ -1754,7 +1717,6 @@ NS.RegisterNamedMob(170183, {
         { "Status", "Killable" },
     },
     summary = [=[Burdened Stratosmares are cloudrunners located in northern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -1768,7 +1730,7 @@ NS.RegisterNamedMob(170183, {
 -- === END: 170183 ===
 
 -- === ENTRY: 166931 ===
--- generated: 2c76766cd9a7
+-- generated: c67052d6d67d
 NS.RegisterNamedMob(166931, {
     name = "Bonewrought Thrasher",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -1786,7 +1748,6 @@ NS.RegisterNamedMob(166931, {
     summary = [=[
         Bonewrought Thrashers are abominations sent from the House of Constructs in Maldraxxus to the Temple of Courage in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319266,
@@ -1850,7 +1811,7 @@ NS.RegisterNamedMob(169193, {
 -- === END: 169193 ===
 
 -- === ENTRY: 158629 ===
--- generated: a628e4d799eb
+-- generated: 7a0bd4369823
 NS.RegisterNamedMob(158629, {
     name = "Bitter Memory",
     subtitle = "Manifestation",
@@ -1865,7 +1826,6 @@ NS.RegisterNamedMob(158629, {
         { "Status", "Killable" },
     },
     summary = [=[Bitter Memories are manifestations located in Aspirant's Quarters in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325790,
@@ -1904,7 +1864,7 @@ NS.RegisterNamedMob(158629, {
 -- === END: 158629 ===
 
 -- === ENTRY: 362151 ===
--- generated: cf68ad62842c
+-- generated: f3d22786573c
 NS.RegisterNamedMob(362151, {
     name = "Bloodbound Memory",
     subtitle = "Memory",
@@ -1919,7 +1879,6 @@ NS.RegisterNamedMob(362151, {
     summary = [=[
         The Bloodbound Memories are three memories that spawn from Highlord Darion Mograine in Bastion's Chamber of First Reflection during What We Wish to Forget.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362151,
@@ -1937,7 +1896,7 @@ NS.RegisterNamedMob(362151, {
 -- === END: 362151 ===
 
 -- === ENTRY: 160629 ===
--- generated: 1006aeba0c6b
+-- generated: 3e30190b79c7
 NS.RegisterNamedMob(160629, {
     name = "Baedos",
     subtitle = "Terrapin",
@@ -1954,7 +1913,6 @@ NS.RegisterNamedMob(160629, {
     summary = [=[
         Baedos is a large terrapin located in Firstborne's Bounty in Bastion. Its event is started at Baedos' Fruit Barrel. When enough Cask of Fermenting Purian Fruit are placed before it, the turtle will eat the fruits and get indigestion. After being beaten to around 30% health, it will regugitate a treasure chest and go to sleep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340625,
@@ -1992,7 +1950,7 @@ NS.RegisterNamedMob(160629, {
 -- === END: 160629 ===
 
 -- === ENTRY: 160089 ===
--- generated: d62c8853606f
+-- generated: 1047d3fb57ee
 NS.RegisterNamedMob(160089, {
     name = "Chamber Guardian",
     subtitle = "Phalynx",
@@ -2008,7 +1966,6 @@ NS.RegisterNamedMob(160089, {
     summary = [=[
         Chamber Guardians are phalynxes located inside the Third Chamber of Kalliope in Bastion. They are encountered during You Go First, when the adventurer activates the Chamber Incense Burner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -2024,7 +1981,7 @@ NS.RegisterNamedMob(160089, {
 -- === END: 160089 ===
 
 -- === ENTRY: 167119 ===
--- generated: c7a13fad356f
+-- generated: 8b33a54067ae
 NS.RegisterNamedMob(167119, {
     name = "Beckoned Wraith",
     subtitle = "Death elemental",
@@ -2038,7 +1995,6 @@ NS.RegisterNamedMob(167119, {
         { "Status", "Killable" },
     },
     summary = [=[Beckoned Wraiths are death elementals located in Xandria's Vigil in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325386,
@@ -2072,7 +2028,7 @@ NS.RegisterNamedMob(167119, {
 -- === END: 167119 ===
 
 -- === ENTRY: 170659 ===
--- generated: 6bfc4cf9bfc8
+-- generated: 0d97d3ae0254
 NS.RegisterNamedMob(170659, {
     name = "Basilofos, King of the Hill",
     subtitle = "Larion · Argentwing",
@@ -2094,7 +2050,6 @@ NS.RegisterNamedMob(170659, {
 
         With the final emote Basilofos will appear in the sky, fly in a wide circle above the hill, and land in the grass amidst the four Spirited Cloudracer corpses. He can't be attacked until he lands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342100,
@@ -2130,7 +2085,7 @@ NS.RegisterNamedMob(170659, {
 -- === END: 170659 ===
 
 -- === ENTRY: 166225 ===
--- generated: 40f80cd772fd
+-- generated: ff7173c197d7
 NS.RegisterNamedMob(166225, {
     name = "Beckoned Doubt",
     subtitle = "Manifestation",
@@ -2144,7 +2099,6 @@ NS.RegisterNamedMob(166225, {
         { "Status", "Killable" },
     },
     summary = [=[Beckoned Doubts are manifestations located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325790,
@@ -2158,7 +2112,7 @@ NS.RegisterNamedMob(166225, {
 -- === END: 166225 ===
 
 -- === ENTRY: 160882 ===
--- generated: 0ecb417e90fb
+-- generated: b484bda6d940
 NS.RegisterNamedMob(160882, {
     name = "Nikara Blackheart",
     subtitle = "Kyrian · Forsworn",
@@ -2175,7 +2129,6 @@ NS.RegisterNamedMob(160882, {
     summary = [=[
         Nikara Blackheart is a Forsworn kyrian located in Bastion. She is summoned during the Vesper Repair: Sophia's Aria event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325143,
@@ -2206,7 +2159,7 @@ NS.RegisterNamedMob(160882, {
 -- === END: 160882 ===
 
 -- === ENTRY: 171189 ===
--- generated: 719079440a63
+-- generated: 4bcd329019b6
 NS.RegisterNamedMob(171189, {
     name = "Bookkeeper Mnemis",
     subtitle = "Centurion",
@@ -2220,7 +2173,6 @@ NS.RegisterNamedMob(171189, {
         { "Status", "Destroyable" },
     },
     summary = [=[Bookkeeper Mnemis is a centurion located in Mnemonic Locus in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342878,
@@ -2253,7 +2205,7 @@ NS.RegisterNamedMob(171189, {
 -- === END: 171189 ===
 
 -- === ENTRY: 163122 ===
--- generated: 538faeb09183
+-- generated: 46f2e8233791
 NS.RegisterNamedMob(163122, {
     name = "Brittlebone Warrior",
     subtitle = "Maldraxxi skeleton",
@@ -2268,7 +2220,6 @@ NS.RegisterNamedMob(163122, {
         { "Status", "Killable" },
     },
     summary = [=[Brittlebone Warriors are Maldraxxi skeletons located at the Necrotic Wake in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -2289,7 +2240,7 @@ NS.RegisterNamedMob(163122, {
 -- === END: 163122 ===
 
 -- === ENTRY: 170821 ===
--- generated: f87735a0fdd9
+-- generated: 6a8836987a30
 NS.RegisterNamedMob(170821, {
     name = "Cackling Stitchsurgeon",
     subtitle = "Mad scientist · House of Constructs",
@@ -2306,7 +2257,6 @@ NS.RegisterNamedMob(170821, {
     summary = [=[
         Cackling Stitchsurgeons are members of the House of Constructs located in the Temple of Courage in Bastion. They can be seen on top of Flayedwing Wraiths flying above the temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315079,
@@ -2347,7 +2297,7 @@ NS.RegisterNamedMob(170821, {
 -- === END: 170821 ===
 
 -- === ENTRY: 165507 ===
--- generated: f59adec48bb2
+-- generated: 53b100e2269a
 NS.RegisterNamedMob(165507, {
     name = "Bolstered Remnants",
     subtitle = "Abomination leftover",
@@ -2364,7 +2314,6 @@ NS.RegisterNamedMob(165507, {
     summary = [=[
         Bolstered Remnants are abomination leftovers found at the Temple of Courage and the Necrotic Wake in Bastion during Death Rains and Wipe the Slate Clean respectively.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -2413,7 +2362,7 @@ NS.RegisterNamedMob(175098, {
 -- === END: 175098 ===
 
 -- === ENTRY: 165953 ===
--- generated: 1c0794119c86
+-- generated: d58be5a87f72
 NS.RegisterNamedMob(165953, {
     name = "Callused Monstrosity",
     subtitle = "Maldraxxi abomination",
@@ -2429,7 +2378,6 @@ NS.RegisterNamedMob(165953, {
     summary = [=[
         Callused Monstrosities are Maldraxxi abominations found at the Necrotic Wake in Bastion during Aerial Absolution and Sustain, In Vain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319266,
@@ -2448,7 +2396,7 @@ NS.RegisterNamedMob(165953, {
 -- === END: 165953 ===
 
 -- === ENTRY: 159192 ===
--- generated: 8149abe2c7c3
+-- generated: f86c8f061aff
 NS.RegisterNamedMob(159192, {
     name = "Cloudfeather Greatwing",
     subtitle = "Cloudfeather",
@@ -2463,7 +2411,6 @@ NS.RegisterNamedMob(159192, {
         { "Status", "Killable" },
     },
     summary = [=[Cloudfeather Greatwing are cloudfeathers located at the Greatwing Roost in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331044,
@@ -2491,7 +2438,7 @@ NS.RegisterNamedMob(159192, {
 -- === END: 159192 ===
 
 -- === ENTRY: 157973 ===
--- generated: 273696bf783d
+-- generated: 23ab3ab2483d
 NS.RegisterNamedMob(157973, {
     name = "Cloudrift Runner",
     subtitle = "Cloudrunner",
@@ -2505,7 +2452,6 @@ NS.RegisterNamedMob(157973, {
         { "Status", "Killable" },
     },
     summary = [=[Cloudrift Runners are cloudrunners located in the Garden of Respite in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -2547,7 +2493,7 @@ NS.RegisterNamedMob(168733, {
 -- === END: 168733 ===
 
 -- === ENTRY: congealed_doubt ===
--- generated: bcd09e285d46
+-- generated: 5d07cdaa4456
 NS.RegisterNamedMob("congealed_doubt", {
     name = "Congealed Doubt",
     subtitle = "Manifestation",
@@ -2561,7 +2507,6 @@ NS.RegisterNamedMob("congealed_doubt", {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Doubts are manifestations located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329438,
@@ -2591,7 +2536,7 @@ NS.RegisterNamedMob("congealed_doubt", {
 -- === END: congealed_doubt ===
 
 -- === ENTRY: 168731 ===
--- generated: 67a2e58479b2
+-- generated: c92676b69e34
 NS.RegisterNamedMob(168731, {
     name = "Copperfur Lurker",
     subtitle = "Vulpin",
@@ -2606,7 +2551,6 @@ NS.RegisterNamedMob(168731, {
         { "Status", "Killable" },
     },
     summary = [=[Copperfur Lurkers are vulpin located in Gleaming Overlook in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -2632,7 +2576,7 @@ NS.RegisterNamedMob(168731, {
 -- === END: 168731 ===
 
 -- === ENTRY: 170932 ===
--- generated: dfaea4eefa04
+-- generated: e902a159629b
 NS.RegisterNamedMob(170932, {
     name = "Cloudfeather Guardian",
     subtitle = "Cloudfeather",
@@ -2647,7 +2591,6 @@ NS.RegisterNamedMob(170932, {
         { "Status", "Killable" },
     },
     summary = [=[Cloudfeather Guardian is a cloudfeather located in Garden of Respite in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331045,
@@ -2685,7 +2628,7 @@ NS.RegisterNamedMob(170932, {
 -- === END: 170932 ===
 
 -- === ENTRY: 166867 ===
--- generated: 6fe21075a941
+-- generated: 4219d704c329
 NS.RegisterNamedMob(166867, {
     name = "Converted Praetor",
     subtitle = "Centurion · Forsworn",
@@ -2700,7 +2643,6 @@ NS.RegisterNamedMob(166867, {
         { "Status", "Destroyable" },
     },
     summary = [=[Converted Praetors are centurions located at the Mnemonic Locus in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320805,
@@ -2743,7 +2685,7 @@ NS.RegisterNamedMob(166867, {
 -- === END: 166867 ===
 
 -- === ENTRY: 171041 ===
--- generated: 93c46ede24f3
+-- generated: feefbf92b250
 NS.RegisterNamedMob(171041, {
     name = "Worldfeaster Chronn",
     subtitle = "Devourer",
@@ -2757,7 +2699,6 @@ NS.RegisterNamedMob(171041, {
         { "Status", "Killable" },
     },
     summary = [=[Worldfeaster Chronn is a devourer that spawns from a Swelling Tear in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -2798,7 +2739,7 @@ NS.RegisterNamedMob(171041, {
 -- === END: 171041 ===
 
 -- === ENTRY: 158628 ===
--- generated: c957534e2db5
+-- generated: 47f94660163d
 NS.RegisterNamedMob(158628, {
     name = "Clinging Memory",
     subtitle = "Manifestation",
@@ -2812,7 +2753,6 @@ NS.RegisterNamedMob(158628, {
         { "Status", "Killable" },
     },
     summary = [=[Clinging Memories are manifestation located in Aspirant's Quarters in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329438,
@@ -2838,7 +2778,7 @@ NS.RegisterNamedMob(158628, {
 -- === END: 158628 ===
 
 -- === ENTRY: 165720 ===
--- generated: 25c617d634fc
+-- generated: 4a684699f62d
 NS.RegisterNamedMob(165720, {
     name = "Coalesced Fury",
     subtitle = "Manifestation",
@@ -2851,7 +2791,6 @@ NS.RegisterNamedMob(165720, {
         { "Location", "Purity's Pinnacle, Bastion" },
     },
     summary = [=[The Coalesced Fury is a manifestation located at the Purity's Pinnacle in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340681,
@@ -2876,7 +2815,7 @@ NS.RegisterNamedMob(165720, {
 -- === END: 165720 ===
 
 -- === ENTRY: 156364 ===
--- generated: eb2f9eafc7c6
+-- generated: 26fb5b094de9
 NS.RegisterNamedMob(156364, {
     name = "Congealed Pride",
     subtitle = "Manifestation",
@@ -2890,7 +2829,6 @@ NS.RegisterNamedMob(156364, {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Prides are manifestations located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329438,
@@ -2916,7 +2854,7 @@ NS.RegisterNamedMob(156364, {
 -- === END: 156364 ===
 
 -- === ENTRY: 160355 ===
--- generated: ad4f1a4395af
+-- generated: ad8dd7eeb8f0
 NS.RegisterNamedMob(160355, {
     name = "Converted Clawguard",
     subtitle = "Phalynx · Forsworn",
@@ -2932,7 +2870,6 @@ NS.RegisterNamedMob(160355, {
         { "Status", "Destroyable" },
     },
     summary = [=[Converted Clawguards are phalynx located at the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -2960,7 +2897,7 @@ NS.RegisterNamedMob(160355, {
 -- === END: 160355 ===
 
 -- === ENTRY: 161530 ===
--- generated: 5a0524264af2
+-- generated: 236ec4cbeb80
 NS.RegisterNamedMob(161530, {
     name = "Cloudtail",
     subtitle = "Vulpin",
@@ -2976,7 +2913,6 @@ NS.RegisterNamedMob(161530, {
     summary = [=[
         Cloudtail is a vulpin located at the Aspirant's Crucible in Bastion. Initially seen as a projection, Orator Kloe will animate the Vulpin for adventurers to fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319010,
@@ -2999,7 +2935,7 @@ NS.RegisterNamedMob(161530, {
 -- === END: 161530 ===
 
 -- === ENTRY: 168442 ===
--- generated: 25359015d989
+-- generated: 8770960b43be
 NS.RegisterNamedMob(168442, {
     name = "Cloudstrider Grazer",
     subtitle = "Cloudstrider",
@@ -3013,7 +2949,6 @@ NS.RegisterNamedMob(168442, {
         { "Status", "Killable" },
     },
     summary = [=[Cloudstrider Grazers are cloudstriders located near Aspirant's Rest and Sophia's Aria in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -3036,7 +2971,7 @@ NS.RegisterNamedMob(168442, {
 -- === END: 168442 ===
 
 -- === ENTRY: 170605 ===
--- generated: 23a4eaf4a273
+-- generated: 7414c4c60b79
 NS.RegisterNamedMob(170605, {
     name = "Cloudfeather Screecher",
     subtitle = "Cloudfeather",
@@ -3051,7 +2986,6 @@ NS.RegisterNamedMob(170605, {
         { "Status", "Killable" },
     },
     summary = [=[Cloudfeather Screecher is a cloudfeather located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331046,
@@ -3160,7 +3094,7 @@ NS.RegisterNamedMob(158993, {
 -- === END: 158993 ===
 
 -- === ENTRY: 165954 ===
--- generated: e4307ca7aa64
+-- generated: 621d703d88fa
 NS.RegisterNamedMob(165954, {
     name = "Composed Defender",
     subtitle = "Maldraxxi abomination",
@@ -3176,7 +3110,6 @@ NS.RegisterNamedMob(165954, {
     summary = [=[
         Composed Defenders are Maldraxxi abominations found at the Necrotic Wake in Bastion during Aerial Absolution and Sustain, In Vain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -3202,7 +3135,7 @@ NS.RegisterNamedMob(165954, {
 -- === END: 165954 ===
 
 -- === ENTRY: 169965 ===
--- generated: 3675f7f4a7a8
+-- generated: 3ec1af5815b3
 NS.RegisterNamedMob(169965, {
     name = "Darkfeather Juvenile",
     subtitle = "Cloudfeather",
@@ -3216,7 +3149,6 @@ NS.RegisterNamedMob(169965, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfeather Juveniles are cloudfeathers located in northern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331046,
@@ -3230,7 +3162,7 @@ NS.RegisterNamedMob(169965, {
 -- === END: 169965 ===
 
 -- === ENTRY: 166452 ===
--- generated: d5a2bce78684
+-- generated: c3689999d35f
 NS.RegisterNamedMob(166452, {
     name = "Darkturned Crusher",
     subtitle = "Goliath · Forsworn",
@@ -3246,7 +3178,6 @@ NS.RegisterNamedMob(166452, {
         { "Status", "Destroyable" },
     },
     summary = [=[Darkturned Crushers are Forsworn centurion goliaths located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326562,
@@ -3291,7 +3222,7 @@ NS.RegisterNamedMob(166452, {
 -- === END: 166452 ===
 
 -- === ENTRY: 156434 ===
--- generated: b55e79e05fea
+-- generated: ac0ebc6619e3
 NS.RegisterNamedMob(156434, {
     name = "Crippling Pride",
     subtitle = "Manifestation · Forsworn",
@@ -3307,7 +3238,6 @@ NS.RegisterNamedMob(156434, {
         { "Status", "Killable" },
     },
     summary = [=[Crippling Pride are manifestations located at the Temple of Humility in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335019,
@@ -3332,7 +3262,7 @@ NS.RegisterNamedMob(156434, {
 -- === END: 156434 ===
 
 -- === ENTRY: 166869 ===
--- generated: d43a64ed068d
+-- generated: 5f0b125676b8
 NS.RegisterNamedMob(166869, {
     name = "Dark Goliath",
     subtitle = "Centurion · Forsworn",
@@ -3348,7 +3278,6 @@ NS.RegisterNamedMob(166869, {
         { "Status", "Destroyable" },
     },
     summary = [=[Dark Goliaths are centurions located at the Mnemonic Locus in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314942,
@@ -3395,7 +3324,7 @@ NS.RegisterNamedMob(166869, {
 -- === END: 166869 ===
 
 -- === ENTRY: 158256 ===
--- generated: 62370b031f81
+-- generated: cebc84d01579
 NS.RegisterNamedMob(158256, {
     name = "Corrupted Cloudfeather",
     subtitle = "Cloudfeather",
@@ -3411,7 +3340,6 @@ NS.RegisterNamedMob(158256, {
     summary = [=[
         Corrupted Cloudfeathers are void-corrupted cloudfeathers located at Agthia's Repose in Bastion. They are only found when visiting the past. Seething Voidrippers are channeling void energies into them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329635,
@@ -3441,7 +3369,7 @@ NS.RegisterNamedMob(158256, {
 -- === END: 158256 ===
 
 -- === ENTRY: danysias_burden ===
--- generated: f1cdd113aefd
+-- generated: c790a5455866
 NS.RegisterNamedMob("danysias_burden", {
     name = "Danysia's Burden",
     subtitle = "Memory",
@@ -3457,7 +3385,6 @@ NS.RegisterNamedMob("danysias_burden", {
     summary = [=[
         Danysia's Burdens are manifestations and projections of a male and female humans belonging to Acolyte Danysia in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326460,
@@ -3475,7 +3402,7 @@ NS.RegisterNamedMob("danysias_burden", {
 -- === END: danysias_burden ===
 
 -- === ENTRY: 168464 ===
--- generated: e51589cd7adf
+-- generated: ce838242dc37
 NS.RegisterNamedMob(168464, {
     name = "Copperfur Prowler",
     subtitle = "Vulpin",
@@ -3491,7 +3418,6 @@ NS.RegisterNamedMob(168464, {
     summary = [=[
         Copperfur Prowlers are vulpin found in the shade of a group of trees near the road leading to the Temple of Humility in Bastion. Copperfur Kits can be found nearby. The brokers at Transfer Station Ta have one prowler collected in a cage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319010,
@@ -3514,7 +3440,7 @@ NS.RegisterNamedMob(168464, {
 -- === END: 168464 ===
 
 -- === ENTRY: 157754 ===
--- generated: 638a34e55b8d
+-- generated: 945b3c1afd3d
 NS.RegisterNamedMob(157754, {
     name = "Darksworn Mechanic",
     subtitle = "Steward · Forsworn",
@@ -3529,7 +3455,6 @@ NS.RegisterNamedMob(157754, {
         { "Status", "Killable" },
     },
     summary = [=[Darksworn Mechanics are Forsworn stewards located at the Citadel of Loyalty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31553,
@@ -3572,7 +3497,7 @@ NS.RegisterNamedMob(157754, {
 -- === END: 157754 ===
 
 -- === ENTRY: 166875 ===
--- generated: 480b554e705d
+-- generated: fe1265cf0801
 NS.RegisterNamedMob(166875, {
     name = "Dark Vault-Seeker",
     subtitle = "Kyrian · Forsworn",
@@ -3588,7 +3513,6 @@ NS.RegisterNamedMob(166875, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Vault-Seekers are Forsworn kyrian located at the Walk of Recollection in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328318,
@@ -3633,7 +3557,7 @@ NS.RegisterNamedMob(166875, {
 -- === END: 166875 ===
 
 -- === ENTRY: 156333 ===
--- generated: 43c26e8277df
+-- generated: 0d7abe2fd782
 NS.RegisterNamedMob(156333, {
     name = "Darkturned Pupil",
     subtitle = "Kyrian · Forsworn",
@@ -3648,7 +3572,6 @@ NS.RegisterNamedMob(156333, {
         { "Status", "Killable" },
     },
     summary = [=[Darkturned Pupils are Forsworn kyrian located at the Temple of Humility in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332610,
@@ -3689,7 +3612,7 @@ NS.RegisterNamedMob(156333, {
 -- === END: 156333 ===
 
 -- === ENTRY: 160358 ===
--- generated: 0257eca43c1f
+-- generated: e0a5faf2fb17
 NS.RegisterNamedMob(160358, {
     name = "Darksworn Forgehand",
     subtitle = "Steward · Forsworn",
@@ -3705,7 +3628,6 @@ NS.RegisterNamedMob(160358, {
         { "Status", "Killable" },
     },
     summary = [=[Darksworn Forgehands are stewards located at the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321025,
@@ -3780,7 +3702,7 @@ NS.RegisterNamedMob(170006, {
 -- === END: 170006 ===
 
 -- === ENTRY: 156562 ===
--- generated: 617b4b873a50
+-- generated: 530d685edde1
 NS.RegisterNamedMob(156562, {
     name = "Dark Sentinel",
     subtitle = "Centurion · Forsworn",
@@ -3795,7 +3717,6 @@ NS.RegisterNamedMob(156562, {
         { "Status", "Destroyable" },
     },
     summary = [=[Dark Sentinels are centurions located at the Citadel of Loyalty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321141,
@@ -3836,7 +3757,7 @@ NS.RegisterNamedMob(156562, {
 -- === END: 156562 ===
 
 -- === ENTRY: 166453 ===
--- generated: ac47109d0957
+-- generated: 4e2c7c48a8d3
 NS.RegisterNamedMob(166453, {
     name = "Darkturned Clawguard",
     subtitle = "Phalynx · Forsworn",
@@ -3852,7 +3773,6 @@ NS.RegisterNamedMob(166453, {
         { "Status", "Destroyable" },
     },
     summary = [=[Darkturned Clawguard is a Forsworn phalynx located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -3881,7 +3801,7 @@ NS.RegisterNamedMob(166453, {
 -- === END: 166453 ===
 
 -- === ENTRY: 169390 ===
--- generated: 2cd08acdda00
+-- generated: 88e6b5009786
 NS.RegisterNamedMob(169390, {
     name = "Copperfur Vulpin",
     subtitle = "Vulpin",
@@ -3895,7 +3815,6 @@ NS.RegisterNamedMob(169390, {
         { "Status", "Killable" },
     },
     summary = [=[Copperfur Vulpin are vulpin located on the hill just south of the Temple of Courage in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -3918,7 +3837,7 @@ NS.RegisterNamedMob(169390, {
 -- === END: 169390 ===
 
 -- === ENTRY: 170623 ===
--- generated: db012cbb9540
+-- generated: 9d4ef009644b
 NS.RegisterNamedMob(170623, {
     name = "Dark Watcher",
     subtitle = "Kyrian · Forsworn",
@@ -3935,7 +3854,6 @@ NS.RegisterNamedMob(170623, {
     summary = [=[
         The Dark Watcher is a kyrian located just outside the Citadel of Loyalty in Bastion. She can only be seen while dead. If you speak to her, she will restore you to life to do battle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341078,
@@ -3992,7 +3910,7 @@ NS.RegisterNamedMob(170623, {
 -- === END: 170623 ===
 
 -- === ENTRY: 169983 ===
--- generated: 1e712fefe2ef
+-- generated: c571f04c2a88
 NS.RegisterNamedMob(169983, {
     name = "Darkfeather Hunter",
     subtitle = "Cloudfeather",
@@ -4006,7 +3924,6 @@ NS.RegisterNamedMob(169983, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfeather Hunters are cloudfeathers located in northern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331044,
@@ -4025,7 +3942,7 @@ NS.RegisterNamedMob(169983, {
 -- === END: 169983 ===
 
 -- === ENTRY: 169987 ===
--- generated: 2f900aa37248
+-- generated: df75ed046224
 NS.RegisterNamedMob(169987, {
     name = "Darksworn Bulwark",
     subtitle = "Centurion · Forsworn",
@@ -4040,7 +3957,6 @@ NS.RegisterNamedMob(169987, {
         { "Status", "Killable" },
     },
     summary = [=[Darksworn Bulwarks are centurions located at the Temple of Humility in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326562,
@@ -4082,7 +3998,7 @@ NS.RegisterNamedMob(169987, {
 -- === END: 169987 ===
 
 -- === ENTRY: 165310 ===
--- generated: 47d7dc5508c9
+-- generated: 34eefe1b5276
 NS.RegisterNamedMob(165310, {
     name = "Dark Juggernaut",
     subtitle = "Centurion · Forsworn",
@@ -4100,7 +4016,6 @@ NS.RegisterNamedMob(165310, {
     summary = [=[
         Dark Juggernauts are centurions found at the Vestibule of Eternity in Bastion during Assault on the Vestibule, and attacking Heraclor in eastern Bastion during March of the Eternal Protector.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326562,
@@ -4133,7 +4048,7 @@ NS.RegisterNamedMob(165310, {
 -- === END: 165310 ===
 
 -- === ENTRY: 165315 ===
--- generated: a54559de66f0
+-- generated: a9cb0a5cb2e4
 NS.RegisterNamedMob(165315, {
     name = "Darkvowed Hoplite",
     subtitle = "Kyrian · Forsworn",
@@ -4150,7 +4065,6 @@ NS.RegisterNamedMob(165315, {
     summary = [=[
         Darkvowed Hoplites are kyrian found at the Vestibule of Eternity in Bastion during Assault on the Vestibule.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325272,
@@ -4180,7 +4094,7 @@ NS.RegisterNamedMob(165315, {
 -- === END: 165315 ===
 
 -- === ENTRY: 167404 ===
--- generated: 6cc957875ce1
+-- generated: bc6529883eb4
 NS.RegisterNamedMob(167404, {
     name = "Dauntless Champion",
     subtitle = "Maldraxxi skeleton · House of Constructs",
@@ -4196,7 +4110,6 @@ NS.RegisterNamedMob(167404, {
         { "Status", "Killable" },
     },
     summary = [=[Dauntless Champions are Maldraxxi skeletons located at the Temple of Courage in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328846,
@@ -4246,7 +4159,7 @@ NS.RegisterNamedMob(167404, {
 -- === END: 167404 ===
 
 -- === ENTRY: 162611 ===
--- generated: f96e8d70f14e
+-- generated: f186e27ed8b0
 NS.RegisterNamedMob(162611, {
     name = "Darkvowed Recruit",
     subtitle = "Kyrian · Forsworn",
@@ -4261,7 +4174,6 @@ NS.RegisterNamedMob(162611, {
         { "Status", "Killable" },
     },
     summary = [=[Darkvowed Recruits are Forsworn kyrian located at the Court of Elation in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322143,
@@ -4298,7 +4210,7 @@ NS.RegisterNamedMob(162611, {
 -- === END: 162611 ===
 
 -- === ENTRY: 158509 ===
--- generated: 91514026ac9e
+-- generated: 050e01c5849d
 NS.RegisterNamedMob(158509, {
     name = "Effervescent Glimmerfly",
     subtitle = "Glimmerfly",
@@ -4312,7 +4224,6 @@ NS.RegisterNamedMob(158509, {
         { "Status", "Killable" },
     },
     summary = [=[Effervescent Glimmerflies are glimmerflies flying around the Vestibule of Eternity in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320322,
@@ -4326,7 +4237,7 @@ NS.RegisterNamedMob(158509, {
 -- === END: 158509 ===
 
 -- === ENTRY: 163460 ===
--- generated: d94d7627748d
+-- generated: 7dd66ef4703d
 NS.RegisterNamedMob(163460, {
     name = "Dionae",
     subtitle = "Kyrian · Forsworn",
@@ -4341,7 +4252,6 @@ NS.RegisterNamedMob(163460, {
         { "Status", "Killable" },
     },
     summary = [=[Dionae is a Forsworn kyrian located at the Small Shrine in Bastion. She is harassing Stewart.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318577,
@@ -4390,7 +4300,7 @@ NS.RegisterNamedMob(163460, {
 -- === END: 163460 ===
 
 -- === ENTRY: 168402 ===
--- generated: e344da8cceac
+-- generated: 206430d92e5a
 NS.RegisterNamedMob(168402, {
     name = "Darkwing (Bastion)",
     subtitle = "Cloudfeather",
@@ -4406,7 +4316,6 @@ NS.RegisterNamedMob(168402, {
     summary = [=[
         Darkwing is a cloudfeather located at Greatwing Roost in Bastion. She is summoned at her nest with the Carved Cloudfeather Call.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331045,
@@ -4424,7 +4333,7 @@ NS.RegisterNamedMob(168402, {
 -- === END: 168402 ===
 
 -- === ENTRY: 169673 ===
--- generated: 5d6d32dcbf86
+-- generated: 15e1ec5cec81
 NS.RegisterNamedMob(169673, {
     name = "Deprived Etherwyrm",
     subtitle = "Etherwyrm",
@@ -4438,7 +4347,6 @@ NS.RegisterNamedMob(169673, {
         { "Status", "Killable" },
     },
     summary = [=[Deprived Etherwyrms are etherwyrms located in southeastern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -4474,7 +4382,7 @@ NS.RegisterNamedMob(171011, {
 -- === END: 171011 ===
 
 -- === ENTRY: 166928 ===
--- generated: 3b7fae7dabb8
+-- generated: d4b68af8f532
 NS.RegisterNamedMob(166928, {
     name = "Decrepit Bilespawn",
     subtitle = "Abomination leftover · House of Constructs",
@@ -4492,7 +4400,6 @@ NS.RegisterNamedMob(166928, {
     summary = [=[
         Decrepit Bilespawn are abomination leftovers sent from the House of Constructs in Maldraxxus to the Temple of Courage in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319956,
@@ -4541,7 +4448,7 @@ NS.RegisterNamedMob(166928, {
 -- === END: 166928 ===
 
 -- === ENTRY: 169980 ===
--- generated: 8a2bee53a931
+-- generated: 817447b08152
 NS.RegisterNamedMob(169980, {
     name = "Dusksteel Phalynx",
     subtitle = "Phalynx · Forsworn",
@@ -4556,7 +4463,6 @@ NS.RegisterNamedMob(169980, {
         { "Status", "Killable" },
     },
     summary = [=[Dusksteel Phalynx are phalynx located at Temple of Humility in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -4596,7 +4502,7 @@ NS.RegisterNamedMob(170241, {
 -- === END: 170241 ===
 
 -- === ENTRY: 181213 ===
--- generated: 40a4207c75f9
+-- generated: f1ef65380f21
 NS.RegisterNamedMob(181213, {
     name = "Depleted Aquilon",
     subtitle = "Aquilon",
@@ -4609,7 +4515,6 @@ NS.RegisterNamedMob(181213, {
         { "Location", "Eternal Forge, Bastion" },
     },
     summary = [=[Depleted Aquilon are aquilons located at the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Anima Discharge",
@@ -4703,7 +4608,7 @@ NS.RegisterNamedMob(172872, {
 -- === END: 172872 ===
 
 -- === ENTRY: 163281 ===
--- generated: 41217576cb29
+-- generated: 210ca6c72fd3
 NS.RegisterNamedMob(163281, {
     name = "Darkvowed Scryer",
     subtitle = "Kyrian · Forsworn",
@@ -4718,7 +4623,6 @@ NS.RegisterNamedMob(163281, {
         { "Status", "Killable" },
     },
     summary = [=[Darkvowed Scryers are Forsworn kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325591,
@@ -4736,7 +4640,7 @@ NS.RegisterNamedMob(163281, {
 -- === END: 163281 ===
 
 -- === ENTRY: 170007 ===
--- generated: e0cfed6e156b
+-- generated: 08c0936b3574
 NS.RegisterNamedMob(170007, {
     name = "Disturbed Etherwyrm",
     subtitle = "Etherwyrm",
@@ -4750,7 +4654,6 @@ NS.RegisterNamedMob(170007, {
         { "Status", "Killable" },
     },
     summary = [=[Disturbed Etherwyrms are etherwyrms located near Shimmering Pools in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -4764,7 +4667,7 @@ NS.RegisterNamedMob(170007, {
 -- === END: 170007 ===
 
 -- === ENTRY: 171160 ===
--- generated: 87607a977385
+-- generated: c807db10e3a0
 NS.RegisterNamedMob(171160, {
     name = "Echo of Denathrius",
     subtitle = "Projection",
@@ -4779,7 +4682,6 @@ NS.RegisterNamedMob(171160, {
     summary = [=[
         The Echo of Denathrius is the embodiment of Denathrius's influence on the Harvesters' medallions. Its presence made the Crown of the Harvesters dangerous to use, causing it to feed off of a wearer's soul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337780,
@@ -4818,7 +4720,7 @@ NS.RegisterNamedMob(171160, {
 -- === END: 171160 ===
 
 -- === ENTRY: 156867 ===
--- generated: 67692374a387
+-- generated: ad3843ce4ac9
 NS.RegisterNamedMob(156867, {
     name = "Soteria Eldenwing",
     subtitle = "Kyrian · Forsworn",
@@ -4833,7 +4735,6 @@ NS.RegisterNamedMob(156867, {
         { "Status", "Killable" },
     },
     summary = [=[Soteria Eldenwing is a Forsworn kyrian located in the Citadel of Loyalty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342912,
@@ -4892,7 +4793,7 @@ NS.RegisterNamedMob(175654, {
 -- === END: 175654 ===
 
 -- === ENTRY: 165314 ===
--- generated: e9d55c15bb59
+-- generated: d3a421e034b4
 NS.RegisterNamedMob(165314, {
     name = "Darkvowed Purifier",
     subtitle = "Kyrian · Forsworn",
@@ -4909,7 +4810,6 @@ NS.RegisterNamedMob(165314, {
     summary = [=[
         Darkvowed Purifiers are kyrian found at the Vestibule of Eternity in Bastion during Assault on the Vestibule.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326392,
@@ -4937,7 +4837,7 @@ NS.RegisterNamedMob(165314, {
 -- === END: 165314 ===
 
 -- === ENTRY: 172196 ===
--- generated: 8e405149cd74
+-- generated: c842ca0b383e
 NS.RegisterNamedMob(172196, {
     name = "Diminished Etherwyrm",
     subtitle = "Etherwyrm",
@@ -4951,7 +4851,6 @@ NS.RegisterNamedMob(172196, {
         { "Status", "Killable" },
     },
     summary = [=[Diminished Etherwyrms are etherwyrms found in northern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -4995,7 +4894,7 @@ NS.RegisterNamedMob(175653, {
 -- === END: 175653 ===
 
 -- === ENTRY: 172703 ===
--- generated: 0b295823a853
+-- generated: 3952e3caaf83
 NS.RegisterNamedMob(172703, {
     name = "Emaciated Etherwyrm",
     subtitle = "Etherwyrm",
@@ -5010,7 +4909,6 @@ NS.RegisterNamedMob(172703, {
         { "Status", "Killable" },
     },
     summary = [=[Emaciated Etherwyrms are etherwyrms located in Firstborne's Bounty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319560,
@@ -5033,7 +4931,7 @@ NS.RegisterNamedMob(172703, {
 -- === END: 172703 ===
 
 -- === ENTRY: 160721 ===
--- generated: fdfe872c38f8
+-- generated: 9402b1ca09fc
 NS.RegisterNamedMob(160721, {
     name = "Fallen Acolyte Erisne",
     subtitle = "Kyrian · Forsworn",
@@ -5051,7 +4949,6 @@ NS.RegisterNamedMob(160721, {
     summary = [=[
         Fallen Acolyte Erisne is a Forsworn kyrian located at the Temple of Purity in Bastion. In life she was tormented by a man'ari eredar, and these memories caused her to fail the rite of passage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326298,
@@ -5120,7 +5017,7 @@ NS.RegisterNamedMob(160721, {
 -- === END: 160721 ===
 
 -- === ENTRY: 158869 ===
--- generated: 67a83764f119
+-- generated: aa65c94ebf94
 NS.RegisterNamedMob(158869, {
     name = "Epilon",
     subtitle = "Centurion",
@@ -5133,7 +5030,6 @@ NS.RegisterNamedMob(158869, {
         { "Location", "Aspirant's Crucible, Bastion" },
     },
     summary = [=[Epilon is a centurion located at the Aspirant's Crucible in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320805,
@@ -5177,7 +5073,7 @@ NS.RegisterNamedMob(158869, {
 -- === END: 158869 ===
 
 -- === ENTRY: 158772 ===
--- generated: 252a65499211
+-- generated: 1ecf850d5649
 NS.RegisterNamedMob(158772, {
     name = "Eternal Terrapin",
     subtitle = "Terrapin",
@@ -5191,7 +5087,6 @@ NS.RegisterNamedMob(158772, {
         { "Status", "Killable" },
     },
     summary = [=[Eternal Terrapins are terrapins located at Aspirant's Crucible in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -5268,7 +5163,7 @@ NS.RegisterNamedMob(160709, {
 -- === END: 160709 ===
 
 -- === ENTRY: 163568 ===
--- generated: 88a7b9cefb2e
+-- generated: 2844eb198ce0
 NS.RegisterNamedMob(163568, {
     name = "Etherwyrm Patriarch",
     subtitle = "Etherwyrm",
@@ -5282,7 +5177,6 @@ NS.RegisterNamedMob(163568, {
         { "Status", "Killable" },
     },
     summary = [=[The Etherwyrm Patriarch is an etherwyrm located at the Small Shrine in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -5303,7 +5197,7 @@ NS.RegisterNamedMob(163568, {
 -- === END: 163568 ===
 
 -- === ENTRY: 170232 ===
--- generated: d2e9dc18165d
+-- generated: 49caeffecc16
 NS.RegisterNamedMob(170232, {
     name = "Etherwyrm Shadewing",
     subtitle = "Etherwyrm",
@@ -5317,7 +5211,6 @@ NS.RegisterNamedMob(170232, {
         { "Status", "Killable" },
     },
     summary = [=[Spirited Skymanes are etherwyrms located at the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -5358,7 +5251,7 @@ NS.RegisterNamedMob(168919, {
 -- === END: 168919 ===
 
 -- === ENTRY: 171013 ===
--- generated: c1e8709bd1e3
+-- generated: 0a7ce9e218d7
 NS.RegisterNamedMob(171013, {
     name = "Embodied Hunger",
     subtitle = "Devourer",
@@ -5372,7 +5265,6 @@ NS.RegisterNamedMob(171013, {
         { "Status", "Killable" },
     },
     summary = [=[Embodied Hunger is a devourer that spawns from a Swelling Tear in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -5417,7 +5309,7 @@ NS.RegisterNamedMob(171013, {
 -- === END: 171013 ===
 
 -- === ENTRY: 170399 ===
--- generated: 42aa34eaf6ca
+-- generated: beb61f2369a3
 NS.RegisterNamedMob(170399, {
     name = "Eternal Flutterer",
     subtitle = "Glimmerfly",
@@ -5431,7 +5323,6 @@ NS.RegisterNamedMob(170399, {
         { "Status", "Killable" },
     },
     summary = [=[Eternal Flutterers are glimmerflies flying around the Walk of Recollection in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320322,
@@ -5445,7 +5336,7 @@ NS.RegisterNamedMob(170399, {
 -- === END: 170399 ===
 
 -- === ENTRY: 158999 ===
--- generated: 13862e3de423
+-- generated: 693465d411a9
 NS.RegisterNamedMob(158999, {
     name = "Eternal Jailor",
     subtitle = "Shade",
@@ -5459,7 +5350,6 @@ NS.RegisterNamedMob(158999, {
         { "Status", "Killable" },
     },
     summary = [=[The Eternal Jailor is a shade located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329383,
@@ -5477,7 +5367,7 @@ NS.RegisterNamedMob(158999, {
 -- === END: 158999 ===
 
 -- === ENTRY: 161308 ===
--- generated: 2fcc87aae8cc
+-- generated: bcaf69be9ce6
 NS.RegisterNamedMob(161308, {
     name = "Endless Scourge",
     subtitle = "Named Creature",
@@ -5490,7 +5380,6 @@ NS.RegisterNamedMob(161308, {
         { "Status", "Killable" },
     },
     summary = [=[The Endless Scourge are an abomination, a geist, a ghoul, and a skeletal hound located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -5522,7 +5411,7 @@ NS.RegisterNamedMob(161308, {
 -- === END: 161308 ===
 
 -- === ENTRY: 170329 ===
--- generated: 609ada51209f
+-- generated: a4980e49c036
 NS.RegisterNamedMob(170329, {
     name = "Enamored Darter",
     subtitle = "Glimmerfly",
@@ -5536,7 +5425,6 @@ NS.RegisterNamedMob(170329, {
         { "Status", "Killable" },
     },
     summary = [=[Enamored Darters are glimmerflies found just north of the Seat of Eternal Hymns in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320322,
@@ -5557,7 +5445,7 @@ NS.RegisterNamedMob(170329, {
 -- === END: 170329 ===
 
 -- === ENTRY: 170330 ===
--- generated: 5009e8544672
+-- generated: 88b5db595484
 NS.RegisterNamedMob(170330, {
     name = "Enamored Glimmerfly",
     subtitle = "Glimmerfly",
@@ -5571,7 +5459,6 @@ NS.RegisterNamedMob(170330, {
         { "Status", "Killable" },
     },
     summary = [=[Enamored Glimmerflies are glimmerflies found just north of the Seat of Eternal Hymns in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -5594,7 +5481,7 @@ NS.RegisterNamedMob(170330, {
 -- === END: 170330 ===
 
 -- === ENTRY: 170332 ===
--- generated: 3cda43b13c54
+-- generated: 4bd7fe2502b1
 NS.RegisterNamedMob(170332, {
     name = "Enamored Soulwing",
     subtitle = "Glimmerfly",
@@ -5608,7 +5495,6 @@ NS.RegisterNamedMob(170332, {
         { "Status", "Killable" },
     },
     summary = [=[The Enamored Soulwing is a glimmerfly found just north of the Seat of Eternal Hymns in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -5638,7 +5524,7 @@ NS.RegisterNamedMob(170332, {
 -- === END: 170332 ===
 
 -- === ENTRY: 170331 ===
--- generated: 17b13deda6df
+-- generated: 105424cdf897
 NS.RegisterNamedMob(170331, {
     name = "Enamored Spiritwing",
     subtitle = "Glimmerfly",
@@ -5652,7 +5538,6 @@ NS.RegisterNamedMob(170331, {
         { "Status", "Killable" },
     },
     summary = [=[The Enamored Spiritwing is a glimmerfly found just north of the Seat of Eternal Hymns in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -5682,7 +5567,7 @@ NS.RegisterNamedMob(170331, {
 -- === END: 170331 ===
 
 -- === ENTRY: 169513 ===
--- generated: 2acec5286e6b
+-- generated: e1a5037d5e2d
 NS.RegisterNamedMob(169513, {
     name = "Etherwyrm Scavenger",
     subtitle = "Etherwyrm",
@@ -5696,7 +5581,6 @@ NS.RegisterNamedMob(169513, {
         { "Status", "Killable" },
     },
     summary = [=[Etherwyrm Scavengers are etherwyrms found at Sophia's Sonata in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -5721,7 +5605,7 @@ NS.RegisterNamedMob(169513, {
 -- === END: 169513 ===
 
 -- === ENTRY: 156779 ===
--- generated: 5187b3092a22
+-- generated: 0143a6d6353d
 NS.RegisterNamedMob(156779, {
     name = "Fallen Knowledge-Seeker",
     subtitle = "Kyrian · Forsworn",
@@ -5736,7 +5620,6 @@ NS.RegisterNamedMob(156779, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Knowledge-Seekers are Forsworn kyrian located at the Temple of Humility in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335031,
@@ -5777,7 +5660,7 @@ NS.RegisterNamedMob(156779, {
 -- === END: 156779 ===
 
 -- === ENTRY: 165634 ===
--- generated: 5f55612a90df
+-- generated: 38383f88230c
 NS.RegisterNamedMob(165634, {
     name = "Flayedwing Transporter (Bastion)",
     subtitle = "Flayedwing",
@@ -5791,7 +5674,6 @@ NS.RegisterNamedMob(165634, {
         { "Status", "Killable" },
     },
     summary = [=[Flayedwing Transporters are flayedwings located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319994,
@@ -5860,7 +5742,7 @@ NS.RegisterNamedMob("fledgling_teroclaw", {
 -- === END: fledgling_teroclaw ===
 
 -- === ENTRY: 181365 ===
--- generated: ac3fe8ffe9df
+-- generated: 31c346cb9ea0
 NS.RegisterNamedMob(181365, {
     name = "Firebound Memory",
     subtitle = "Memory",
@@ -5875,7 +5757,6 @@ NS.RegisterNamedMob(181365, {
     summary = [=[
         The Firebound Memories are three burning memories that spawn from Highlord Bolvar Fordragon in Bastion's Chamber of First Reflection during What We Wish to Forget.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360673,
@@ -5898,7 +5779,7 @@ NS.RegisterNamedMob(181365, {
 -- === END: 181365 ===
 
 -- === ENTRY: 160110 ===
--- generated: ee93f2a79588
+-- generated: 550ddd7f053b
 NS.RegisterNamedMob(160110, {
     name = "First Guardian of Kalliope",
     subtitle = "Phalynx",
@@ -5912,7 +5793,6 @@ NS.RegisterNamedMob(160110, {
         { "Status", "Destroyable" },
     },
     summary = [=[First Guardian of Kalliope is a phalynx located inside the Third Chamber of Kalliope in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -5980,7 +5860,7 @@ NS.RegisterNamedMob(161861, {
 -- === END: 161861 ===
 
 -- === ENTRY: 168892 ===
--- generated: ac8cdb9818d7
+-- generated: 1b6128d00771
 NS.RegisterNamedMob(168892, {
     name = "Famished Etherwyrm",
     subtitle = "Etherwyrm",
@@ -5995,7 +5875,6 @@ NS.RegisterNamedMob(168892, {
         { "Status", "Killable" },
     },
     summary = [=[Famished Etherwyrms are etherwyrms located in southern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319560,
@@ -6015,7 +5894,7 @@ NS.RegisterNamedMob(168892, {
 -- === END: 168892 ===
 
 -- === ENTRY: 165957 ===
--- generated: 859442cb9f05
+-- generated: 1a027ce04678
 NS.RegisterNamedMob(165957, {
     name = "Flayedwing Overwatch",
     subtitle = "Flayedwing",
@@ -6031,7 +5910,6 @@ NS.RegisterNamedMob(165957, {
     summary = [=[
         Flayedwing Overwatches are flayedwings found at the Necrotic Wake in Bastion during Aerial Absolution and Sustain, In Vain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319994,
@@ -6050,7 +5928,7 @@ NS.RegisterNamedMob(165957, {
 -- === END: 165957 ===
 
 -- === ENTRY: 170184 ===
--- generated: 5b23790ca997
+-- generated: 353814a30b74
 NS.RegisterNamedMob(170184, {
     name = "Evenfall Larion",
     subtitle = "Larion",
@@ -6064,7 +5942,6 @@ NS.RegisterNamedMob(170184, {
         { "Status", "Killable" },
     },
     summary = [=[Evenfall Larions are larions located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -6080,7 +5957,7 @@ NS.RegisterNamedMob(170184, {
 -- === END: 170184 ===
 
 -- === ENTRY: 158630 ===
--- generated: a19e965ec181
+-- generated: ab73928a2494
 NS.RegisterNamedMob(158630, {
     name = "Excruciating Memory",
     subtitle = "Manifestation",
@@ -6095,7 +5972,6 @@ NS.RegisterNamedMob(158630, {
         { "Status", "Killable" },
     },
     summary = [=[Excruciating Memory is a manifestation located in the Aspirant's Quarters in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326227,
@@ -6123,7 +5999,7 @@ NS.RegisterNamedMob(158630, {
 -- === END: 158630 ===
 
 -- === ENTRY: 166942 ===
--- generated: c6006bb2f8e9
+-- generated: 5fbbe77dcc5b
 NS.RegisterNamedMob(166942, {
     name = "Eye of Zolramus",
     subtitle = "Shade · House of Constructs",
@@ -6138,7 +6014,6 @@ NS.RegisterNamedMob(166942, {
         { "Status", "Killable" },
     },
     summary = [=[Eyes of Zolramus are shades located at the Temple of Courage in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325850,
@@ -6159,7 +6034,7 @@ NS.RegisterNamedMob(166942, {
 -- === END: 166942 ===
 
 -- === ENTRY: 161704 ===
--- generated: 891341a2b58a
+-- generated: d5f55e7de5c2
 NS.RegisterNamedMob(161704, {
     name = "Famos",
     subtitle = "Steward · Forsworn",
@@ -6176,7 +6051,6 @@ NS.RegisterNamedMob(161704, {
     summary = [=[
         Famos is a steward located at the Eternal Forge in Bastion. She was once Forgelite Prime Mikanikos's apprentice, before she stole his tools and defected to the Forsworn. Famos is found working on the Experimental Clawguard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339009,
@@ -6241,7 +6115,7 @@ NS.RegisterNamedMob(170822, {
 -- === END: 170822 ===
 
 -- === ENTRY: 164511 ===
--- generated: e0b7a50a81be
+-- generated: 8687f3759ce2
 NS.RegisterNamedMob(164511, {
     name = "Experimental Punisher",
     subtitle = "Centurion",
@@ -6257,7 +6131,6 @@ NS.RegisterNamedMob(164511, {
     summary = [=[
         The Experimental Punisher is a centurion found next to Famos at the Eternal Forge in Bastion. It is initially inactive, but when Famos reaches 50 % health, she will jump into the centurion and it will become attackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326562,
@@ -6276,7 +6149,7 @@ NS.RegisterNamedMob(164511, {
 -- === END: 164511 ===
 
 -- === ENTRY: 163278 ===
--- generated: 870533df7539
+-- generated: 459c9b3fd518
 NS.RegisterNamedMob(163278, {
     name = "Fallen Battle-Medic",
     subtitle = "Kyrian · Forsworn",
@@ -6291,7 +6164,6 @@ NS.RegisterNamedMob(163278, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Battle-Medics are kyrian found at Elysian Hold in Bastion during The Forsworn Onslaught.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325143,
@@ -6314,7 +6186,7 @@ NS.RegisterNamedMob(163278, {
 -- === END: 163278 ===
 
 -- === ENTRY: 172041 ===
--- generated: 8fdfaf92ba26
+-- generated: cc220c0e1901
 NS.RegisterNamedMob(172041, {
     name = "Fallen Disciple",
     subtitle = "Kyrian · Forsworn",
@@ -6331,7 +6203,6 @@ NS.RegisterNamedMob(172041, {
     summary = [=[
         Fallen Disciples are kyrian found attacking Heraclor in eastern Bastion during March of the Eternal Protector.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326392,
@@ -6349,7 +6220,7 @@ NS.RegisterNamedMob(172041, {
 -- === END: 172041 ===
 
 -- === ENTRY: fallen_legionnaire ===
--- generated: d025877013e2
+-- generated: 8c8f1c280b8b
 NS.RegisterNamedMob("fallen_legionnaire", {
     name = "Fallen Legionnaire",
     subtitle = "Kyrian · Forsworn",
@@ -6366,7 +6237,6 @@ NS.RegisterNamedMob("fallen_legionnaire", {
     summary = [=[
         Fallen Legionnaires are kyrian found at the Citadel of Loyalty and Elysian Hold in Bastion during The Greater Good.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325272,
@@ -6392,7 +6262,7 @@ NS.RegisterNamedMob("fallen_legionnaire", {
 -- === END: fallen_legionnaire ===
 
 -- === ENTRY: 179940 ===
--- generated: 94f8147401b4
+-- generated: b2b5d689a557
 NS.RegisterNamedMob(179940, {
     name = "Explosive Mawsphere",
     subtitle = "Orb",
@@ -6406,7 +6276,6 @@ NS.RegisterNamedMob(179940, {
         { "Status", "Destroyable" },
     },
     summary = [=[Explosive Mawspheres are summoned by various mobs in Bastion, Korthia, the Maw, and Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355945,
@@ -6420,7 +6289,7 @@ NS.RegisterNamedMob(179940, {
 -- === END: 179940 ===
 
 -- === ENTRY: 174605 ===
--- generated: a31b28aaddc7
+-- generated: db2845d3c8df
 NS.RegisterNamedMob(174605, {
     name = "Forsworn Anima-Weaver",
     subtitle = "Kyrian · Forsworn",
@@ -6436,7 +6305,6 @@ NS.RegisterNamedMob(174605, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Anima-Weavers are kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325591,
@@ -6478,7 +6346,7 @@ NS.RegisterNamedMob(174605, {
 -- === END: 174605 ===
 
 -- === ENTRY: 170602 ===
--- generated: 80ce34295ef1
+-- generated: cb1dd6365ef1
 NS.RegisterNamedMob(170602, {
     name = "Forsworn Goliath",
     subtitle = "Centurion · Forsworn",
@@ -6494,7 +6362,6 @@ NS.RegisterNamedMob(170602, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Goliath is a centurion located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314942,
@@ -6510,7 +6377,7 @@ NS.RegisterNamedMob(170602, {
 -- === END: 170602 ===
 
 -- === ENTRY: forsworn_aspirant ===
--- generated: ce92c9209521
+-- generated: 42c6bc86d153
 NS.RegisterNamedMob("forsworn_aspirant", {
     name = "Forsworn Aspirant",
     subtitle = "Kyrian · Forsworn",
@@ -6525,7 +6392,6 @@ NS.RegisterNamedMob("forsworn_aspirant", {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Aspirants are kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322281,
@@ -6562,7 +6428,7 @@ NS.RegisterNamedMob("forsworn_aspirant", {
 -- === END: forsworn_aspirant ===
 
 -- === ENTRY: 170600 ===
--- generated: 056a94d6a2f6
+-- generated: 0776a97e4f03
 NS.RegisterNamedMob(170600, {
     name = "Forsworn Avenger",
     subtitle = "Centurion · Forsworn",
@@ -6578,7 +6444,6 @@ NS.RegisterNamedMob(170600, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Avenger is a centurion located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320805,
@@ -6597,7 +6462,7 @@ NS.RegisterNamedMob(170600, {
 -- === END: 170600 ===
 
 -- === ENTRY: forsworn_ascended ===
--- generated: 91c8501c0987
+-- generated: d6ae8d6eebfc
 NS.RegisterNamedMob("forsworn_ascended", {
     name = "Forsworn Ascended",
     subtitle = "Kyrian · Forsworn",
@@ -6614,7 +6479,6 @@ NS.RegisterNamedMob("forsworn_ascended", {
     summary = [=[
         Forsworn Ascended are Forsworn kyrian found in the Temple of Purity in Bastion after it is taken over by the Forsworn. Several more also appear in Purity's Pinnacle during The Enemy You Know.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325385,
@@ -6648,7 +6512,7 @@ NS.RegisterNamedMob("forsworn_ascended", {
 -- === END: forsworn_ascended ===
 
 -- === ENTRY: 167662 ===
--- generated: 4855f2d18821
+-- generated: b52eac608266
 NS.RegisterNamedMob(167662, {
     name = "Flesh Construct",
     subtitle = "Maldraxxi abomination",
@@ -6663,7 +6527,6 @@ NS.RegisterNamedMob(167662, {
         { "Status", "Killable" },
     },
     summary = [=[Flesh Constructs are abominations located at the Necrotic Wake in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338456,
@@ -6684,7 +6547,7 @@ NS.RegisterNamedMob(167662, {
 -- === END: 167662 ===
 
 -- === ENTRY: 172052 ===
--- generated: 24f361b6fd39
+-- generated: 61f9e71c88c2
 NS.RegisterNamedMob(172052, {
     name = "Forsworn Caller",
     subtitle = "Kyrian · Forsworn",
@@ -6700,7 +6563,6 @@ NS.RegisterNamedMob(172052, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Callers are kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325591,
@@ -6747,7 +6609,7 @@ NS.RegisterNamedMob(172052, {
 -- === END: 172052 ===
 
 -- === ENTRY: 166178 ===
--- generated: d494c2b5e59b
+-- generated: 8a71f974aeda
 NS.RegisterNamedMob(166178, {
     name = "Forsworn Doubtguard",
     subtitle = "Kyrian · Forsworn",
@@ -6763,7 +6625,6 @@ NS.RegisterNamedMob(166178, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Doubtguard is a kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325272,
@@ -6849,7 +6710,7 @@ NS.RegisterNamedMob(163286, {
 -- === END: 163286 ===
 
 -- === ENTRY: 164206 ===
--- generated: a43d2c3c7dd8
+-- generated: 6a051b80da1d
 NS.RegisterNamedMob(164206, {
     name = "Forsworn Disciple",
     subtitle = "Kyrian · Forsworn",
@@ -6865,7 +6726,6 @@ NS.RegisterNamedMob(164206, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Disciples are kyrian located in Purity's Pinnacle and Walk of Recollection in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325591,
@@ -6911,7 +6771,7 @@ NS.RegisterNamedMob(160408, {
 -- === END: 160408 ===
 
 -- === ENTRY: 170599 ===
--- generated: 60e8dc6a3818
+-- generated: ffb9677736b5
 NS.RegisterNamedMob(170599, {
     name = "Forsworn Defender",
     subtitle = "Kyrian · Forsworn",
@@ -6927,7 +6787,6 @@ NS.RegisterNamedMob(170599, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Defender is a kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325385,
@@ -6952,7 +6811,7 @@ NS.RegisterNamedMob(170599, {
 -- === END: 170599 ===
 
 -- === ENTRY: 159253 ===
--- generated: e6d8e04c25b8
+-- generated: 3615ba7ae4ca
 NS.RegisterNamedMob(159253, {
     name = "Forsworn Enforcer",
     subtitle = "Kyrian · Forsworn",
@@ -6967,7 +6826,6 @@ NS.RegisterNamedMob(159253, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Enforcers are Forsworn kyrian located at Kalliope's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325272,
@@ -7000,7 +6858,7 @@ NS.RegisterNamedMob(159253, {
 -- === END: 159253 ===
 
 -- === ENTRY: 160879 ===
--- generated: 40e3c7d122a6
+-- generated: a7502a62ee85
 NS.RegisterNamedMob(160879, {
     name = "Forsworn Guardsman",
     subtitle = "Kyrian · Forsworn",
@@ -7015,7 +6873,6 @@ NS.RegisterNamedMob(160879, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Guardsman is a kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328318,
@@ -7034,7 +6891,7 @@ NS.RegisterNamedMob(160879, {
 -- === END: 160879 ===
 
 -- === ENTRY: 157599 ===
--- generated: a47218dc180e
+-- generated: a5bd471af77a
 NS.RegisterNamedMob(157599, {
     name = "Forsworn Acolyte",
     subtitle = "Kyrian · Forsworn",
@@ -7050,7 +6907,6 @@ NS.RegisterNamedMob(157599, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Acolytes are kyrian located in at the Temple of Purity in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315454,
@@ -7084,7 +6940,7 @@ NS.RegisterNamedMob(157599, {
 -- === END: 157599 ===
 
 -- === ENTRY: 164714 ===
--- generated: 7698e3e6327a
+-- generated: 0a1be8b92374
 NS.RegisterNamedMob(164714, {
     name = "Forsworn Appraiser",
     subtitle = "Steward · Forsworn",
@@ -7099,7 +6955,6 @@ NS.RegisterNamedMob(164714, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Appraisers are stewards located at Kalliope's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332272,
@@ -7142,7 +6997,7 @@ NS.RegisterNamedMob(171664, {
 -- === END: 171664 ===
 
 -- === ENTRY: 172053 ===
--- generated: 6d79eb8e5758
+-- generated: 9a5d29203ea7
 NS.RegisterNamedMob(172053, {
     name = "Forsworn Clawguard",
     subtitle = "Phalynx · Forsworn",
@@ -7159,7 +7014,6 @@ NS.RegisterNamedMob(172053, {
     summary = [=[
         Forsworn Clawguards are phalynx found attacking Heraclor in eastern Bastion during March of the Eternal Protector.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -7179,7 +7033,7 @@ NS.RegisterNamedMob(172053, {
 -- === END: 172053 ===
 
 -- === ENTRY: 170547 ===
--- generated: 93944ee62637
+-- generated: 7ae9b6f722fe
 NS.RegisterNamedMob(170547, {
     name = "Forsworn Forgehand",
     subtitle = "Steward · Forsworn",
@@ -7196,7 +7050,6 @@ NS.RegisterNamedMob(170547, {
     summary = [=[
         The Forsworn Forgehand is a steward who spawns at the Eternal Forge in Bastion during A Perfect Circle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332272,
@@ -7219,7 +7072,7 @@ NS.RegisterNamedMob(170547, {
 -- === END: 170547 ===
 
 -- === ENTRY: 157962 ===
--- generated: 7eabf1df6150
+-- generated: 4c2562ea88c2
 NS.RegisterNamedMob(157962, {
     name = "Fluttering Glimmerfly",
     subtitle = "Glimmerfly",
@@ -7233,7 +7086,6 @@ NS.RegisterNamedMob(157962, {
         { "Status", "Killable" },
     },
     summary = [=[Fluttering Glimmerflies are glimmerflies located in Firstborne's Bounty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -7256,7 +7108,7 @@ NS.RegisterNamedMob(157962, {
 -- === END: 157962 ===
 
 -- === ENTRY: forsworn_javelineer ===
--- generated: 84ce4aef7b01
+-- generated: 4431ff0f3a0d
 NS.RegisterNamedMob("forsworn_javelineer", {
     name = "Forsworn Javelineer",
     subtitle = "Kyrian · Forsworn",
@@ -7271,7 +7123,6 @@ NS.RegisterNamedMob("forsworn_javelineer", {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Javelineers are kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325359,
@@ -7312,7 +7163,7 @@ NS.RegisterNamedMob("forsworn_javelineer", {
 -- === END: forsworn_javelineer ===
 
 -- === ENTRY: 166863 ===
--- generated: 708e02a92eae
+-- generated: ffa8defa0f4f
 NS.RegisterNamedMob(166863, {
     name = "Forsworn Investigator",
     subtitle = "Kyrian · Forsworn",
@@ -7327,7 +7178,6 @@ NS.RegisterNamedMob(166863, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Investigators are Forsworn kyrian located at the Walk of Recollection in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325544,
@@ -7369,7 +7219,7 @@ NS.RegisterNamedMob(166863, {
 -- === END: 166863 ===
 
 -- === ENTRY: forsworn_punisher ===
--- generated: 31df9cc3ad61
+-- generated: 58df2b1ae0e5
 NS.RegisterNamedMob("forsworn_punisher", {
     name = "Forsworn Punisher",
     subtitle = "Centurion · Forsworn",
@@ -7384,7 +7234,6 @@ NS.RegisterNamedMob("forsworn_punisher", {
         { "Status", "Destroyable" },
     },
     summary = [=[Forsworn Punishers are centurions located at the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321355,
@@ -7444,7 +7293,7 @@ NS.RegisterNamedMob("forsworn_punisher", {
 -- === END: forsworn_punisher ===
 
 -- === ENTRY: 160359 ===
--- generated: ca55ebf54cdd
+-- generated: 7f43ac197a80
 NS.RegisterNamedMob(160359, {
     name = "Forsworn Overseer",
     subtitle = "Kyrian · Forsworn",
@@ -7460,7 +7309,6 @@ NS.RegisterNamedMob(160359, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Overseers are Forsworn kyrian located at the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325591,
@@ -7515,7 +7363,7 @@ NS.RegisterNamedMob(160359, {
 -- === END: 160359 ===
 
 -- === ENTRY: 170593 ===
--- generated: 97dbdaf833f2
+-- generated: 9fb77bd3d6ad
 NS.RegisterNamedMob(170593, {
     name = "Forsworn Keeper",
     subtitle = "Steward · Forsworn",
@@ -7530,7 +7378,6 @@ NS.RegisterNamedMob(170593, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Keepers are stewards located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331414,
@@ -7565,7 +7412,7 @@ NS.RegisterNamedMob(170593, {
 -- === END: 170593 ===
 
 -- === ENTRY: 162612 ===
--- generated: 2cc555192d22
+-- generated: 8bee5cfc2e20
 NS.RegisterNamedMob(162612, {
     name = "Forsworn War-Captain",
     subtitle = "Kyrian · Forsworn",
@@ -7580,7 +7427,6 @@ NS.RegisterNamedMob(162612, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn War-Captains are Forsworn kyrian located at the Court of Elation in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326298,
@@ -7619,7 +7465,7 @@ NS.RegisterNamedMob(162612, {
 -- === END: 162612 ===
 
 -- === ENTRY: 165312 ===
--- generated: 607416a2d966
+-- generated: 8921e87114ff
 NS.RegisterNamedMob(165312, {
     name = "Forsworn Phalynx",
     subtitle = "Phalynx · Forsworn",
@@ -7635,7 +7481,6 @@ NS.RegisterNamedMob(165312, {
         { "Status", "Destroyable" },
     },
     summary = [=[Forsworn Phalynx are Forsworn phalynx located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -7655,7 +7500,7 @@ NS.RegisterNamedMob(165312, {
 -- === END: 165312 ===
 
 -- === ENTRY: forsworn_researcher ===
--- generated: 045e227b1333
+-- generated: 78f1bc706cc7
 NS.RegisterNamedMob("forsworn_researcher", {
     name = "Forsworn Researcher",
     subtitle = "Kyrian · Forsworn",
@@ -7672,7 +7517,6 @@ NS.RegisterNamedMob("forsworn_researcher", {
     summary = [=[
         Forsworn Researchers are Forsworn kyrian located at the Walk of Recollection and Vault of the Archon in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326619,
@@ -7730,7 +7574,7 @@ NS.RegisterNamedMob("forsworn_researcher", {
 -- === END: forsworn_researcher ===
 
 -- === ENTRY: forsworn_praetor ===
--- generated: 543d6282e95c
+-- generated: 7437df8beaee
 NS.RegisterNamedMob("forsworn_praetor", {
     name = "Forsworn Praetor",
     subtitle = "Centurion · Forsworn",
@@ -7745,7 +7589,6 @@ NS.RegisterNamedMob("forsworn_praetor", {
         { "Status", "Destroyable" },
     },
     summary = [=[Forsworn Praetors are centurions located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320805,
@@ -7789,7 +7632,7 @@ NS.RegisterNamedMob("forsworn_praetor", {
 -- === END: forsworn_praetor ===
 
 -- === ENTRY: 163277 ===
--- generated: c0e379757826
+-- generated: dbd46abecd09
 NS.RegisterNamedMob(163277, {
     name = "Forsworn Invader",
     subtitle = "Kyrian · Forsworn",
@@ -7804,7 +7647,6 @@ NS.RegisterNamedMob(163277, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Invaders are kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326298,
@@ -7864,7 +7706,7 @@ NS.RegisterNamedMob(160877, {
 -- === END: 160877 ===
 
 -- === ENTRY: forsworn_oracle ===
--- generated: d3eaf092667d
+-- generated: 66286b46ea6b
 NS.RegisterNamedMob("forsworn_oracle", {
     name = "Forsworn Oracle",
     subtitle = "Kyrian · Forsworn",
@@ -7879,7 +7721,6 @@ NS.RegisterNamedMob("forsworn_oracle", {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Oracles are kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326392,
@@ -7927,7 +7768,7 @@ NS.RegisterNamedMob("forsworn_oracle", {
 -- === END: forsworn_oracle ===
 
 -- === ENTRY: 160892 ===
--- generated: 0c41fbd20800
+-- generated: 9dada826f614
 NS.RegisterNamedMob(160892, {
     name = "Forsworn Heartpiercer",
     subtitle = "Kyrian · Forsworn",
@@ -7942,7 +7783,6 @@ NS.RegisterNamedMob(160892, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Heartpiercers are kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322143,
@@ -7963,7 +7803,7 @@ NS.RegisterNamedMob(160892, {
 -- === END: 160892 ===
 
 -- === ENTRY: 164380 ===
--- generated: 5d75108b3173
+-- generated: af17f6f05b48
 NS.RegisterNamedMob(164380, {
     name = "Forsworn Vandal",
     subtitle = "Kyrian · Forsworn",
@@ -7978,7 +7818,6 @@ NS.RegisterNamedMob(164380, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Vandals are Forsworn kyrian located at Kalliope's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315454,
@@ -8005,7 +7844,7 @@ NS.RegisterNamedMob(164380, {
 -- === END: 164380 ===
 
 -- === ENTRY: 170592 ===
--- generated: 81b736bb3217
+-- generated: b9c2d7257290
 NS.RegisterNamedMob(170592, {
     name = "Forsworn Steward",
     subtitle = "Steward · Forsworn",
@@ -8021,7 +7860,6 @@ NS.RegisterNamedMob(170592, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Steward is a steward located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331344,
@@ -8055,7 +7893,7 @@ NS.RegisterNamedMob(170592, {
 -- === END: 170592 ===
 
 -- === ENTRY: 164371 ===
--- generated: e774931e829e
+-- generated: 7091ab80bc57
 NS.RegisterNamedMob(164371, {
     name = "Forsworn Looter",
     subtitle = "Kyrian · Forsworn",
@@ -8070,7 +7908,6 @@ NS.RegisterNamedMob(164371, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Looters are Forsworn kyrian located at Kalliope's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322370,
@@ -8097,7 +7934,7 @@ NS.RegisterNamedMob(164371, {
 -- === END: 164371 ===
 
 -- === ENTRY: 157557 ===
--- generated: 05147c14e299
+-- generated: ae701887b1cf
 NS.RegisterNamedMob(157557, {
     name = "Forsworn Recruit",
     subtitle = "Kyrian · Forsworn",
@@ -8113,7 +7950,6 @@ NS.RegisterNamedMob(157557, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Recruits are kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322370,
@@ -8146,7 +7982,7 @@ NS.RegisterNamedMob(157557, {
 -- === END: 157557 ===
 
 -- === ENTRY: 162492 ===
--- generated: 43600ec11649
+-- generated: 484bf8a98b54
 NS.RegisterNamedMob(162492, {
     name = "Forsworn Memory Fragment",
     subtitle = "Manifestation",
@@ -8162,7 +7998,6 @@ NS.RegisterNamedMob(162492, {
     summary = [=[
         Forsworn Memory Fragments are manifestations that spawn at the Mnemonic Locus in Bastion during What's In a Memory?.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326146,
@@ -8203,7 +8038,7 @@ NS.RegisterNamedMob(175424, {
 -- === END: 175424 ===
 
 -- === ENTRY: 166451 ===
--- generated: a3541a6822ba
+-- generated: 93e961a2a49d
 NS.RegisterNamedMob(166451, {
     name = "Forsworn Swiftblade",
     subtitle = "Centurion · Forsworn",
@@ -8221,7 +8056,6 @@ NS.RegisterNamedMob(166451, {
     summary = [=[
         Forsworn Swiftblades are centurions found at the Citadel of Loyalty in Bastion during The Greater Good.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320805,
@@ -8247,7 +8081,7 @@ NS.RegisterNamedMob(166451, {
 -- === END: 166451 ===
 
 -- === ENTRY: 172060 ===
--- generated: 81704c4142a6
+-- generated: 3572a8e6a89c
 NS.RegisterNamedMob(172060, {
     name = "Gildfur Roamer",
     subtitle = "Ram",
@@ -8261,7 +8095,6 @@ NS.RegisterNamedMob(172060, {
         { "Status", "Killable" },
     },
     summary = [=[Gildfur Roamers are rams located on the slope leading up to Agthia's Repose in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81363,
@@ -8345,7 +8178,7 @@ NS.RegisterNamedMob("galistos_burden", {
 -- === END: galistos_burden ===
 
 -- === ENTRY: 160581 ===
--- generated: 86500239f2d9
+-- generated: 9e6f38d1c582
 NS.RegisterNamedMob(160581, {
     name = "Giant Glimmerfly",
     subtitle = "Glimmerfly",
@@ -8362,7 +8195,6 @@ NS.RegisterNamedMob(160581, {
     summary = [=[
         Giant Glimmerflies are glimmerflies located in the Firstborne's Bounty in Bastion. A tame one can be found up above in Hero's Rest near Eumelia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320041,
@@ -8390,7 +8222,7 @@ NS.RegisterNamedMob(160581, {
 -- === END: 160581 ===
 
 -- === ENTRY: 165313 ===
--- generated: 92153e407e51
+-- generated: d52724ccd86a
 NS.RegisterNamedMob(165313, {
     name = "Forsworn Watcher",
     subtitle = "Kyrian · Forsworn",
@@ -8405,7 +8237,6 @@ NS.RegisterNamedMob(165313, {
         { "Status", "Killable" },
     },
     summary = [=[Forsworn Watchers are kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315454,
@@ -8442,7 +8273,7 @@ NS.RegisterNamedMob(165313, {
 -- === END: 165313 ===
 
 -- === ENTRY: 172061 ===
--- generated: b356e345f1cd
+-- generated: 194fa2106d91
 NS.RegisterNamedMob(172061, {
     name = "Gildfur Charger",
     subtitle = "Ram",
@@ -8456,7 +8287,6 @@ NS.RegisterNamedMob(172061, {
         { "Status", "Killable" },
     },
     summary = [=[Gildfur Chargers are rams located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -8470,7 +8300,7 @@ NS.RegisterNamedMob(172061, {
 -- === END: 172061 ===
 
 -- === ENTRY: 169921 ===
--- generated: 790ea1a54b2d
+-- generated: 65479eaa9e3b
 NS.RegisterNamedMob(169921, {
     name = "Ghostpelt Vulpin",
     subtitle = "Vulpin",
@@ -8486,7 +8316,6 @@ NS.RegisterNamedMob(169921, {
     summary = [=[
         Ghostpelt Vulpin are vulpin located at Haetio's Solace in Bastion. Some are found in the company of Ghostpelt Kits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -8509,7 +8338,7 @@ NS.RegisterNamedMob(169921, {
 -- === END: 169921 ===
 
 -- === ENTRY: 165665 ===
--- generated: c84c1f8e38a2
+-- generated: a1d1138d5955
 NS.RegisterNamedMob(165665, {
     name = "Befouler Ghorout",
     subtitle = "Maldraxxi necromancer · House of Constructs",
@@ -8526,7 +8355,6 @@ NS.RegisterNamedMob(165665, {
     summary = [=[
         Befouler Ghorout is one of three necromancers of the House of Constructs polluting the air above the uninstanced Necrotic Wake in Bastion during the Necrolords Campaign. He is located on the eastern edge of the area corresponding to the Fall of Courage in the instanced Necrotic Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318243,
@@ -8561,7 +8389,7 @@ NS.RegisterNamedMob(165665, {
 -- === END: 165665 ===
 
 -- === ENTRY: 159298 ===
--- generated: 6988b616292b
+-- generated: bf673008e5d6
 NS.RegisterNamedMob(159298, {
     name = "Gilded Cloudstrider",
     subtitle = "Cloudstrider",
@@ -8576,7 +8404,6 @@ NS.RegisterNamedMob(159298, {
         { "Status", "Killable" },
     },
     summary = [=[Gilded Cloudstriders are cloudstriders located in the Golden Pasture in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -8597,7 +8424,7 @@ NS.RegisterNamedMob(159298, {
 -- === END: 159298 ===
 
 -- === ENTRY: 169191 ===
--- generated: 2b1861be0281
+-- generated: bdf5031e2442
 NS.RegisterNamedMob(169191, {
     name = "Frenzied Glimmerfly",
     subtitle = "Glimmerfly",
@@ -8612,7 +8439,6 @@ NS.RegisterNamedMob(169191, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Glimmerflies are glimmerflies located at Sophia's Overture in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -8646,7 +8472,7 @@ NS.RegisterNamedMob(169191, {
 -- === END: 169191 ===
 
 -- === ENTRY: 160606 ===
--- generated: cecf2488fb31
+-- generated: 0c7dcf49032e
 NS.RegisterNamedMob(160606, {
     name = "Glimmerhoof Cloudstrider",
     subtitle = "Cloudstrider",
@@ -8661,7 +8487,6 @@ NS.RegisterNamedMob(160606, {
         { "Status", "Killable" },
     },
     summary = [=[Glimmerhoof Cloudstriders are cloudstriders located at Kalliope's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -8684,7 +8509,7 @@ NS.RegisterNamedMob(160606, {
 -- === END: 160606 ===
 
 -- === ENTRY: 167151 ===
--- generated: 46e528391a17
+-- generated: 8169fad19250
 NS.RegisterNamedMob(167151, {
     name = "Frail Spotter",
     subtitle = "Maldraxxi skeleton · House of Constructs",
@@ -8701,7 +8526,6 @@ NS.RegisterNamedMob(167151, {
     summary = [=[
         Frail Spotters are Maldraxxi skeletons sent from the House of Constructs in Maldraxxus to the Temple of Courage in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -8745,7 +8569,7 @@ NS.RegisterNamedMob(167151, {
 -- === END: 167151 ===
 
 -- === ENTRY: 165955 ===
--- generated: fac827f01769
+-- generated: 5feb699c9219
 NS.RegisterNamedMob(165955, {
     name = "Fraying Remnants",
     subtitle = "Abomination leftover",
@@ -8761,7 +8585,6 @@ NS.RegisterNamedMob(165955, {
     summary = [=[
         Fraying Remnants are abomination leftovers found at the Necrotic Wake in Bastion during Aerial Absolution and Sustain, In Vain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -8775,7 +8598,7 @@ NS.RegisterNamedMob(165955, {
 -- === END: 165955 ===
 
 -- === ENTRY: 170598 ===
--- generated: 5ad6bc479c3b
+-- generated: cb9025a5a46a
 NS.RegisterNamedMob(170598, {
     name = "Forsworn Whisperer",
     subtitle = "Kyrian · Forsworn",
@@ -8792,7 +8615,6 @@ NS.RegisterNamedMob(170598, {
     summary = [=[
         Forsworn Whisperers are kyrian found inside a small cave with the entrance at in Bastion when the Hidden Hoard is up there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328318,
@@ -8841,7 +8663,7 @@ NS.RegisterNamedMob(160891, {
 -- === END: 160891 ===
 
 -- === ENTRY: 169158 ===
--- generated: 7623bf1ea0dc
+-- generated: 2b8b7a238bdb
 NS.RegisterNamedMob(169158, {
     name = "Glimmerfly Darter",
     subtitle = "Glimmerfly",
@@ -8855,7 +8677,6 @@ NS.RegisterNamedMob(169158, {
         { "Status", "Killable" },
     },
     summary = [=[Glimmerfly Darters are glimmerflies found just south of Hero's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320322,
@@ -8876,7 +8697,7 @@ NS.RegisterNamedMob(169158, {
 -- === END: 169158 ===
 
 -- === ENTRY: 169555 ===
--- generated: e2d4cdf63d60
+-- generated: 9257e6801757
 NS.RegisterNamedMob(169555, {
     name = "Glimmerfly Duster",
     subtitle = "Glimmerfly",
@@ -8890,7 +8711,6 @@ NS.RegisterNamedMob(169555, {
         { "Status", "Killable" },
     },
     summary = [=[Glimmerfly Dusters are glimmerflies found just northwest of Hero's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -8913,7 +8733,7 @@ NS.RegisterNamedMob(169555, {
 -- === END: 169555 ===
 
 -- === ENTRY: 169692 ===
--- generated: 32590697f4b8
+-- generated: fa0cf098cad3
 NS.RegisterNamedMob(169692, {
     name = "Glimmerfly Flutterer",
     subtitle = "Glimmerfly",
@@ -8927,7 +8747,6 @@ NS.RegisterNamedMob(169692, {
         { "Status", "Killable" },
     },
     summary = [=[Glimmerfly Flutterers are glimmerflies found just northeast of the Temple of Courage in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -8972,7 +8791,7 @@ NS.RegisterNamedMob(164546, {
 -- === END: 164546 ===
 
 -- === ENTRY: 169163 ===
--- generated: 3e0c8b1c0973
+-- generated: a51b2a2b7364
 NS.RegisterNamedMob(169163, {
     name = "Goldenplume Hunter",
     subtitle = "Cloudfeather",
@@ -8986,7 +8805,6 @@ NS.RegisterNamedMob(169163, {
         { "Status", "Killable" },
     },
     summary = [=[Goldenplume Hunters are cloudfeathers located above the Garden of Respite in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331044,
@@ -9024,7 +8842,7 @@ NS.RegisterNamedMob(169174, {
 -- === END: 169174 ===
 
 -- === ENTRY: 169114 ===
--- generated: 634ba72cccef
+-- generated: bd65127f5e0c
 NS.RegisterNamedMob(169114, {
     name = "Goldenpaw Lurker",
     subtitle = "Vulpin",
@@ -9038,7 +8856,6 @@ NS.RegisterNamedMob(169114, {
         { "Status", "Killable" },
     },
     summary = [=[Goldenpaw Lurkers are vulpin located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319010,
@@ -9086,7 +8903,7 @@ NS.RegisterNamedMob(169126, {
 -- === END: 169126 ===
 
 -- === ENTRY: 170383 ===
--- generated: 4448cf54c7f4
+-- generated: dd9c000dfa21
 NS.RegisterNamedMob(170383, {
     name = "Goldenback Drifter",
     subtitle = "Cloudstrider",
@@ -9100,7 +8917,6 @@ NS.RegisterNamedMob(170383, {
         { "Status", "Killable" },
     },
     summary = [=[Goldenback Drifters are cloudstriders located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -9134,7 +8950,7 @@ NS.RegisterNamedMob(160609, {
 -- === END: 160609 ===
 
 -- === ENTRY: 170008 ===
--- generated: 5b4c0ae65911
+-- generated: 3e5760f503dd
 NS.RegisterNamedMob(170008, {
     name = "Goldenback Roamer",
     subtitle = "Cloudstrider",
@@ -9148,7 +8964,6 @@ NS.RegisterNamedMob(170008, {
         { "Status", "Killable" },
     },
     summary = [=[Goldenback Roamers are cloudstriders located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -9162,7 +8977,7 @@ NS.RegisterNamedMob(170008, {
 -- === END: 170008 ===
 
 -- === ENTRY: 169675 ===
--- generated: be34917ad766
+-- generated: eebc5b82bd1c
 NS.RegisterNamedMob(169675, {
     name = "Gluttonous Etherwyrm",
     subtitle = "Etherwyrm",
@@ -9176,7 +8991,6 @@ NS.RegisterNamedMob(169675, {
         { "Status", "Killable" },
     },
     summary = [=[Gluttonous Etherwyrm is an etherwyrm located east of Aspirant's Crucible in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319910,
@@ -9222,7 +9036,7 @@ NS.RegisterNamedMob(169829, {
 -- === END: 169829 ===
 
 -- === ENTRY: 168436 ===
--- generated: 72364b6badf5
+-- generated: afd969331cdf
 NS.RegisterNamedMob(168436, {
     name = "Goldenpaw Vulpin",
     subtitle = "Vulpin",
@@ -9236,7 +9050,6 @@ NS.RegisterNamedMob(168436, {
         { "Status", "Killable" },
     },
     summary = [=[Goldenpaw Vulpin are vulpin located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -9259,7 +9072,7 @@ NS.RegisterNamedMob(168436, {
 -- === END: 168436 ===
 
 -- === ENTRY: 168890 ===
--- generated: 349e289a21df
+-- generated: 553ca3b29027
 NS.RegisterNamedMob(168890, {
     name = "Goldenback Stag",
     subtitle = "Cloudstrider",
@@ -9275,7 +9088,6 @@ NS.RegisterNamedMob(168890, {
     summary = [=[
         Goldenback Stags are cloudstriders located in the southeast of Hero's Rest and west of Agthia's Repose in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -9294,7 +9106,7 @@ NS.RegisterNamedMob(168890, {
 -- === END: 168890 ===
 
 -- === ENTRY: 168943 ===
--- generated: 2e58aacedd2b
+-- generated: 46efe09b7152
 NS.RegisterNamedMob(168943, {
     name = "Goldenpaw Stalker",
     subtitle = "Vulpin",
@@ -9308,7 +9120,6 @@ NS.RegisterNamedMob(168943, {
         { "Status", "Killable" },
     },
     summary = [=[Goldenpaw Stalkers are vulpin located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -9331,7 +9142,7 @@ NS.RegisterNamedMob(168943, {
 -- === END: 168943 ===
 
 -- === ENTRY: 170005 ===
--- generated: d9ec38945549
+-- generated: 351fe14bf8bd
 NS.RegisterNamedMob(170005, {
     name = "Glimmerpool Crystalback",
     subtitle = "Terrapin",
@@ -9347,7 +9158,6 @@ NS.RegisterNamedMob(170005, {
     summary = [=[
         The Glimmerpool Crystalback is an elite terrapin sleeping inside its shell in a small lake in Steward's Rest in Bastion. It only emerges from the shell while in combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320617,
@@ -9361,7 +9171,7 @@ NS.RegisterNamedMob(170005, {
 -- === END: 170005 ===
 
 -- === ENTRY: 170333 ===
--- generated: f3a04100d639
+-- generated: 49292b031031
 NS.RegisterNamedMob(170333, {
     name = "Goldenpaw Prowler",
     subtitle = "Vulpin",
@@ -9375,7 +9185,6 @@ NS.RegisterNamedMob(170333, {
         { "Status", "Killable" },
     },
     summary = [=[Goldenpaw Prowlers are vulpin located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319010,
@@ -9398,7 +9207,7 @@ NS.RegisterNamedMob(170333, {
 -- === END: 170333 ===
 
 -- === ENTRY: 170334 ===
--- generated: 31406898d602
+-- generated: 78172d17de67
 NS.RegisterNamedMob(170334, {
     name = "Glimmerpool Snapper",
     subtitle = "Terrapin",
@@ -9412,7 +9221,6 @@ NS.RegisterNamedMob(170334, {
         { "Status", "Killable" },
     },
     summary = [=[Glimmerpool Snappers are terrapins located in northern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -9471,7 +9279,7 @@ NS.RegisterNamedMob(169123, {
 -- === END: 169123 ===
 
 -- === ENTRY: 169179 ===
--- generated: ef89bcf6ea06
+-- generated: 55d19456d5f2
 NS.RegisterNamedMob(169179, {
     name = "Goldenplume Juvenile",
     subtitle = "Cloudfeather",
@@ -9487,7 +9295,6 @@ NS.RegisterNamedMob(169179, {
     summary = [=[
         Goldenplume Juveniles are cloudfeathers located above the Garden of Respite in Bastion. They can be found chasing, and being chased by Glimmerfly Darters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331046,
@@ -9580,7 +9387,7 @@ NS.RegisterNamedMob(160325, {
 -- === END: 160325 ===
 
 -- === ENTRY: 168240 ===
--- generated: 55cca0569d78
+-- generated: a4027ac2af39
 NS.RegisterNamedMob(168240, {
     name = "Gorgebeak",
     subtitle = "Crane",
@@ -9594,7 +9401,6 @@ NS.RegisterNamedMob(168240, {
         { "Status", "Killable" },
     },
     summary = [=[Gorgebeak is a crane located at Firstborne's Bounty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328069,
@@ -9614,7 +9420,7 @@ NS.RegisterNamedMob(168240, {
 -- === END: 168240 ===
 
 -- === ENTRY: 165503 ===
--- generated: 401b90e0da87
+-- generated: 4d752499bb94
 NS.RegisterNamedMob(165503, {
     name = "Guarded Defiler",
     subtitle = "Maldraxxi necromancer",
@@ -9629,7 +9435,6 @@ NS.RegisterNamedMob(165503, {
         { "Status", "Killable" },
     },
     summary = [=[Guarded Defilers are Maldraxxi necromancers located in Bastion and Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -9673,7 +9478,7 @@ NS.RegisterNamedMob(165503, {
 -- === END: 165503 ===
 
 -- === ENTRY: 163392 ===
--- generated: 52c1bf99ae80
+-- generated: f9427ae69f2a
 NS.RegisterNamedMob(163392, {
     name = "Gracefallen Tactician",
     subtitle = "Kyrian · Forsworn",
@@ -9689,7 +9494,6 @@ NS.RegisterNamedMob(163392, {
         { "Status", "Killable" },
     },
     summary = [=[Gracefallen Tacticians are Forsworn kyrian located at the Court of Elation in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325544,
@@ -9743,7 +9547,7 @@ NS.RegisterNamedMob(169690, {
 -- === END: 169690 ===
 
 -- === ENTRY: 172913 ===
--- generated: 277106b3533b
+-- generated: 575ff9c21351
 NS.RegisterNamedMob(172913, {
     name = "Iristia the Unburdened",
     subtitle = "Kyrian · Forsworn",
@@ -9758,7 +9562,6 @@ NS.RegisterNamedMob(172913, {
         { "Status", "Killable" },
     },
     summary = [=[Iristia the Unburdened is a kyrian located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325143,
@@ -9843,7 +9646,7 @@ NS.RegisterNamedMob(158659, {
 -- === END: 158659 ===
 
 -- === ENTRY: 166932 ===
--- generated: 0d053477a353
+-- generated: 9511478e52a4
 NS.RegisterNamedMob(166932, {
     name = "Hulking Warflesh",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -9861,7 +9664,6 @@ NS.RegisterNamedMob(166932, {
     summary = [=[
         Hulking Warflesh are abominations sent from the House of Constructs in Maldraxxus to the Temple of Courage in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320028,
@@ -9905,7 +9707,7 @@ NS.RegisterNamedMob(166932, {
 -- === END: 166932 ===
 
 -- === ENTRY: 168309 ===
--- generated: 7f8d43faea32
+-- generated: 3c3a544f9bc3
 NS.RegisterNamedMob(168309, {
     name = "Hungering Etherwyrm",
     subtitle = "Etherwyrm",
@@ -9923,7 +9725,6 @@ NS.RegisterNamedMob(168309, {
 
         The brokers at Transfer Station Ta have "collected" a Hungering Etherwyrm in one of their cages.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -9937,7 +9738,7 @@ NS.RegisterNamedMob(168309, {
 -- === END: 168309 ===
 
 -- === ENTRY: 164294 ===
--- generated: 56064c580a1b
+-- generated: 96eed31f4ee0
 NS.RegisterNamedMob(164294, {
     name = "Goliath Shieldguard",
     subtitle = "Centurion · Forsworn",
@@ -9952,7 +9753,6 @@ NS.RegisterNamedMob(164294, {
         { "Status", "Destroyable" },
     },
     summary = [=[Goliath Shieldguards are centurions located at Kalliope's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326562,
@@ -9982,7 +9782,7 @@ NS.RegisterNamedMob(164294, {
 -- === END: 164294 ===
 
 -- === ENTRY: 162614 ===
--- generated: be41cbbcba19
+-- generated: 62ef931b58f4
 NS.RegisterNamedMob(162614, {
     name = "Instructor Herus",
     subtitle = "Kyrian · Forsworn",
@@ -9997,7 +9797,6 @@ NS.RegisterNamedMob(162614, {
         { "Status", "Killable" },
     },
     summary = [=[Instructor Herus is a Forsworn kyrian located at the Court of Elation in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325272,
@@ -10020,7 +9819,7 @@ NS.RegisterNamedMob(162614, {
 -- === END: 162614 ===
 
 -- === ENTRY: 172045 ===
--- generated: e13198e98e59
+-- generated: bf86fe8e3ed0
 NS.RegisterNamedMob(172045, {
     name = "Highwind Larion",
     subtitle = "Larion",
@@ -10035,7 +9834,6 @@ NS.RegisterNamedMob(172045, {
         { "Status", "Killable" },
     },
     summary = [=[Highwind Larions are larions located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319775,
@@ -10061,7 +9859,7 @@ NS.RegisterNamedMob(172045, {
 -- === END: 172045 ===
 
 -- === ENTRY: 172909 ===
--- generated: 8fcf0234533e
+-- generated: f4b1f59bed2a
 NS.RegisterNamedMob(172909, {
     name = "Horrible Recollection",
     subtitle = "Manifestation",
@@ -10075,7 +9873,6 @@ NS.RegisterNamedMob(172909, {
         { "Status", "Killable" },
     },
     summary = [=[Horrible Recollections are manifestations located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325790,
@@ -10093,7 +9890,7 @@ NS.RegisterNamedMob(172909, {
 -- === END: 172909 ===
 
 -- === ENTRY: 159020 ===
--- generated: c3dfc70e5a7c
+-- generated: 97075dcf33c0
 NS.RegisterNamedMob(159020, {
     name = "Iron Horde Assailant",
     subtitle = "Orc · Iron Horde",
@@ -10108,7 +9905,6 @@ NS.RegisterNamedMob(159020, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Horde Assailants are orcs located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159966,
@@ -10126,7 +9922,7 @@ NS.RegisterNamedMob(159020, {
 -- === END: 159020 ===
 
 -- === ENTRY: 170603 ===
--- generated: 58767ad2266b
+-- generated: ad45f30f53ac
 NS.RegisterNamedMob(170603, {
     name = "Goliath Crusher",
     subtitle = "Centurion · Forsworn",
@@ -10143,7 +9939,6 @@ NS.RegisterNamedMob(170603, {
     summary = [=[
         The Goliath Crusher is a centurion found inside a small cave with the entrance at in Bastion when the Hidden Hoard is up there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321355,
@@ -10164,7 +9959,7 @@ NS.RegisterNamedMob(170603, {
 -- === END: 170603 ===
 
 -- === ENTRY: 172017 ===
--- generated: bff38856e5be
+-- generated: 5129622e22fe
 NS.RegisterNamedMob(172017, {
     name = "Highloft Etherwyrm",
     subtitle = "Etherwyrm",
@@ -10178,7 +9973,6 @@ NS.RegisterNamedMob(172017, {
         { "Status", "Killable" },
     },
     summary = [=[Highloft Etherwyrms are etherwyrms found in northwestern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -10206,7 +10000,7 @@ NS.RegisterNamedMob(172017, {
 -- === END: 172017 ===
 
 -- === ENTRY: 170134 ===
--- generated: 1c168475ce03
+-- generated: b417d0ec7b37
 NS.RegisterNamedMob(170134, {
     name = "Hungering Invader",
     subtitle = "Devourer",
@@ -10222,7 +10016,6 @@ NS.RegisterNamedMob(170134, {
     summary = [=[
         Hungering Invaders are devourers found feeding on Soulwing Monarchs just south of the Seat of Eternal Hymns in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -10245,7 +10038,7 @@ NS.RegisterNamedMob(170134, {
 -- === END: 170134 ===
 
 -- === ENTRY: 172704 ===
--- generated: da3cd0cb78ed
+-- generated: 29805e1d658b
 NS.RegisterNamedMob(172704, {
     name = "Insatiable Etherwyrm",
     subtitle = "Etherwyrm",
@@ -10261,7 +10054,6 @@ NS.RegisterNamedMob(172704, {
     summary = [=[
         Insatiable Etherwyrms are etherwyrms found at the Firstborne's Bounty in Bastion when Drought Conditions is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -10286,7 +10078,7 @@ NS.RegisterNamedMob(172704, {
 -- === END: 172704 ===
 
 -- === ENTRY: 182791 ===
--- generated: a76401b6a8a8
+-- generated: c5bf91ce7410
 NS.RegisterNamedMob(182791, {
     name = "Mawbound Memory",
     subtitle = "Memory",
@@ -10301,7 +10093,6 @@ NS.RegisterNamedMob(182791, {
     summary = [=[
         The Mawbound Memories are memories that spawn from Anduin Wrynn in Bastion's Chamber of First Reflection during What Makes Us Strong (quest). At first only three of them spawn, but then more of them begin spawning faster and faster until Anduin is forced to interrupt the ritual and Jaina Proudmoore kills all of the memories with a Frost Nova. Luckily, they deal next to no damage to the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329435,
@@ -10324,7 +10115,7 @@ NS.RegisterNamedMob(182791, {
 -- === END: 182791 ===
 
 -- === ENTRY: 172058 ===
--- generated: b68dca01cc86
+-- generated: 6b95bc97627b
 NS.RegisterNamedMob(172058, {
     name = "Malnourished Etherwyrm",
     subtitle = "Etherwyrm",
@@ -10338,7 +10129,6 @@ NS.RegisterNamedMob(172058, {
         { "Status", "Killable" },
     },
     summary = [=[Malnourished Etherwyrms are etherwyrms located throughout large parts of Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319560,
@@ -10354,7 +10144,7 @@ NS.RegisterNamedMob(172058, {
 -- === END: 172058 ===
 
 -- === ENTRY: 172187 ===
--- generated: 2b9b4455822f
+-- generated: cf5b539b6156
 NS.RegisterNamedMob(172187, {
     name = "Lealfin",
     subtitle = "Carp",
@@ -10368,7 +10158,6 @@ NS.RegisterNamedMob(172187, {
         { "Status", "Killable" },
     },
     summary = [=[Lealfins are carp located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131226,
@@ -10382,7 +10171,7 @@ NS.RegisterNamedMob(172187, {
 -- === END: 172187 ===
 
 -- === ENTRY: 167433 ===
--- generated: 403c6efe2380
+-- generated: 4e41884c960b
 NS.RegisterNamedMob(167433, {
     name = "Marrowmaw",
     subtitle = "Flayedwing",
@@ -10398,7 +10187,6 @@ NS.RegisterNamedMob(167433, {
     summary = [=[
         Marrowmaw, Son of Bonefang, is a flayedwing who spawns on the Shattered Span in Bastion during The Final Countdown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319831,
@@ -10428,7 +10216,7 @@ NS.RegisterNamedMob(167433, {
 -- === END: 167433 ===
 
 -- === ENTRY: lysonia ===
--- generated: bd29903564e6
+-- generated: bb124f2f795c
 NS.RegisterNamedMob("lysonia", {
     name = "Lysonia",
     subtitle = "Kyrian · Forsworn, Mawsworn",
@@ -10447,7 +10235,6 @@ NS.RegisterNamedMob("lysonia", {
 
         Before joining the Forsworn, Lysonia used to be the Hand of Loyalty, serving as the second in command to Devos, the Paragon of Loyalty. She was also the soulbind of Eridia, the Hand of Purity. Lysonia led the Forsworn assault against the Temple of Purity where they sought to take down Vesiphone, the Paragon of Purity, and take control of the temple. There she faced off against Eridia who organized the defense of the temple. While she defeated Eridia, she was forced to flee after facing off against Disciple Kosmas, a Maw Walker, and then also against Vesiphone herself. In the battle she left an echo of her memories behind which Vesiphone tasked the Maw Walker to deliver to the Mnemonic Locus where it could be studied in order to find the answer behind the Forsworn attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339801,
@@ -10504,7 +10291,7 @@ NS.RegisterNamedMob("lysonia", {
 -- === END: lysonia ===
 
 -- === ENTRY: 166936 ===
--- generated: 0b9d1228bd27
+-- generated: 662ec7e5982b
 NS.RegisterNamedMob(166936, {
     name = "Keeneye Bowman",
     subtitle = "Maldraxxi skeleton · House of Constructs",
@@ -10521,7 +10308,6 @@ NS.RegisterNamedMob(166936, {
     summary = [=[
         Keeneye Bowmen are Maldraxxi skeletons sent from the House of Constructs in Maldraxxus to the Temple of Courage in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325205,
@@ -10574,7 +10360,7 @@ NS.RegisterNamedMob(166755, {
 -- === END: 166755 ===
 
 -- === ENTRY: 157761 ===
--- generated: 937d62693fc3
+-- generated: d5444591fa5d
 NS.RegisterNamedMob(157761, {
     name = "Larion Sire",
     subtitle = "Larion",
@@ -10589,7 +10375,6 @@ NS.RegisterNamedMob(157761, {
         { "Status", "Killable" },
     },
     summary = [=[Larion Sires are larions located near Aspirant's Rest and Sophia's Aria in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319628,
@@ -10612,7 +10397,7 @@ NS.RegisterNamedMob(157761, {
 -- === END: 157761 ===
 
 -- === ENTRY: 157728 ===
--- generated: 789029ec8b2b
+-- generated: 759efede6034
 NS.RegisterNamedMob(157728, {
     name = "Lighthoof Roamer",
     subtitle = "Cloudstrider",
@@ -10626,7 +10411,6 @@ NS.RegisterNamedMob(157728, {
         { "Status", "Killable" },
     },
     summary = [=[Lighthoof Roamers are cloudstriders located in southern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -10645,7 +10429,7 @@ NS.RegisterNamedMob(157728, {
 -- === END: 157728 ===
 
 -- === ENTRY: 157274 ===
--- generated: 47e162571d51
+-- generated: 13ea532d6183
 NS.RegisterNamedMob(157274, {
     name = "Languishing Etherwyrm",
     subtitle = "Etherwyrm",
@@ -10659,7 +10443,6 @@ NS.RegisterNamedMob(157274, {
         { "Status", "Killable" },
     },
     summary = [=[Languishing Etherwyrms are etherwyrms located just outside of Aspirant's Crucible in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -10681,7 +10464,7 @@ NS.RegisterNamedMob(157274, {
 -- === END: 157274 ===
 
 -- === ENTRY: 159289 ===
--- generated: 883db6b7cde1
+-- generated: 195d70ce6feb
 NS.RegisterNamedMob(159289, {
     name = "Juvenile Cloudfeather",
     subtitle = "Cloudfeather",
@@ -10696,7 +10479,6 @@ NS.RegisterNamedMob(159289, {
         { "Status", "Killable" },
     },
     summary = [=[Juvenile Cloudfeathers are cloudfeathers located at the Greatwing Roost in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331046,
@@ -10761,7 +10543,7 @@ NS.RegisterNamedMob(170849, {
 -- === END: 170849 ===
 
 -- === ENTRY: 159612 ===
--- generated: 25faee52b591
+-- generated: 0378e9290064
 NS.RegisterNamedMob(159612, {
     name = "Leonid",
     subtitle = "Larion",
@@ -10777,7 +10559,6 @@ NS.RegisterNamedMob(159612, {
     summary = [=[
         Leonid is a larion located in the Hall of Beasts in Bastion. He's been said to chase and eat stewards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319821,
@@ -10795,7 +10576,7 @@ NS.RegisterNamedMob(159612, {
 -- === END: 159612 ===
 
 -- === ENTRY: 182879 ===
--- generated: 4cb5988b6c0e
+-- generated: 9aeef3741489
 NS.RegisterNamedMob(182879, {
     name = "Mawbound Monstrosity",
     subtitle = "Memory",
@@ -10810,7 +10591,6 @@ NS.RegisterNamedMob(182879, {
     summary = [=[
         The Mawbound Monstrosity is a large memory that spawns from Anduin Wrynn in Bastion's Chamber of First Reflection during What We Overcome.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362157,
@@ -10858,7 +10638,7 @@ NS.RegisterNamedMob(158995, {
 -- === END: 158995 ===
 
 -- === ENTRY: 159019 ===
--- generated: c156e11ec74f
+-- generated: 136da28fc4ce
 NS.RegisterNamedMob(159019, {
     name = "Legion Invader (Bastion)",
     subtitle = "Named Creature",
@@ -10870,7 +10650,6 @@ NS.RegisterNamedMob(159019, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Invaders are felhounds, felstalkers, and imps located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326466,
@@ -10888,7 +10667,7 @@ NS.RegisterNamedMob(159019, {
 -- === END: 159019 ===
 
 -- === ENTRY: 165508 ===
--- generated: 09b0ff614400
+-- generated: b44b81cf0dae
 NS.RegisterNamedMob(165508, {
     name = "Maldraxxi Shieldguard",
     subtitle = "Maldraxxi abomination",
@@ -10904,7 +10683,6 @@ NS.RegisterNamedMob(165508, {
     summary = [=[
         Maldraxxi Shieldguards are Maldraxxi abominations found guarding the Necrotic Bulwarks at the Temple of Courage in Bastion during Death Rains, No Hesitation, No Surrender, and Peace by Piece.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338959,
@@ -10936,7 +10714,7 @@ NS.RegisterNamedMob(165508, {
 -- === END: 165508 ===
 
 -- === ENTRY: 178272 ===
--- generated: 958f06b767ea
+-- generated: 515c39fc6f7c
 NS.RegisterNamedMob(178272, {
     name = "Mawsworn Proselytizer",
     subtitle = "Kyrian · Mawsworn",
@@ -10953,7 +10731,6 @@ NS.RegisterNamedMob(178272, {
     summary = [=[
         Mawsworn Proselytizers are Mawsworn kyrian who spawn at the Citadel of Loyalty in Bastion during The Vesper Rings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -10972,7 +10749,7 @@ NS.RegisterNamedMob(178272, {
 -- === END: 178272 ===
 
 -- === ENTRY: 156889 ===
--- generated: 62d145c45b17
+-- generated: 566d6fac9de0
 NS.RegisterNamedMob(156889, {
     name = "Rector Kalliope",
     subtitle = "Kyrian · Forsworn",
@@ -10987,7 +10764,6 @@ NS.RegisterNamedMob(156889, {
         { "Status", "Killable" },
     },
     summary = [=[Rector Kalliope is a kyrian found at the Citadel of Loyalty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341078,
@@ -11022,7 +10798,7 @@ NS.RegisterNamedMob(156889, {
 -- === END: 156889 ===
 
 -- === ENTRY: 172910 ===
--- generated: cb8534a94366
+-- generated: aad101911a52
 NS.RegisterNamedMob(172910, {
     name = "Orphaned Memory",
     subtitle = "Manifestation",
@@ -11037,7 +10813,6 @@ NS.RegisterNamedMob(172910, {
         { "Status", "Killable" },
     },
     summary = [=[Orphaned Memories are manifestations located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329438,
@@ -11058,7 +10833,7 @@ NS.RegisterNamedMob(172910, {
 -- === END: 172910 ===
 
 -- === ENTRY: 166866 ===
--- generated: b7502d195736
+-- generated: e972243c0b16
 NS.RegisterNamedMob(166866, {
     name = "Misled Steward",
     subtitle = "Steward · Forsworn",
@@ -11074,7 +10849,6 @@ NS.RegisterNamedMob(166866, {
         { "Status", "Killable" },
     },
     summary = [=[Misled Stewards are stewards located at the Walk of Recollection and Steward's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321024,
@@ -11121,7 +10895,7 @@ NS.RegisterNamedMob(166866, {
 -- === END: 166866 ===
 
 -- === ENTRY: 160051 ===
--- generated: e22bda475f23
+-- generated: e61f94a1bfe8
 NS.RegisterNamedMob(160051, {
     name = "Nemaeus",
     subtitle = "Larion",
@@ -11138,7 +10912,6 @@ NS.RegisterNamedMob(160051, {
     summary = [=[
         Nemaeus is a larion located at the Aspirant's Crucible in Bastion. Initially seen as a projection, Orator Kloe will animate the larion for adventurers to fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319644,
@@ -11168,7 +10941,7 @@ NS.RegisterNamedMob(160051, {
 -- === END: 160051 ===
 
 -- === ENTRY: 166926 ===
--- generated: d11d37f9224e
+-- generated: 20499d680e65
 NS.RegisterNamedMob(166926, {
     name = "Necrotic Summoner",
     subtitle = "Maldraxxi necromancer",
@@ -11182,7 +10955,6 @@ NS.RegisterNamedMob(166926, {
         { "Status", "Killable" },
     },
     summary = [=[Necrotic Summoners are Maldraxxi necromancers located at the Temple of Courage in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321520,
@@ -11225,7 +10997,7 @@ NS.RegisterNamedMob(166926, {
 -- === END: 166926 ===
 
 -- === ENTRY: 156340 ===
--- generated: 487d6a56e4e0
+-- generated: baf3a75d71a5
 NS.RegisterNamedMob(156340, {
     name = "Larionrider Orstus",
     subtitle = "Kyrian · Forsworn",
@@ -11242,7 +11014,6 @@ NS.RegisterNamedMob(156340, {
     summary = [=[
         Larionrider Orstus is a Forsworn kyrian summoned by ringing the Black Bell in the Citadel of Loyalty in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325385,
@@ -11279,7 +11050,7 @@ NS.RegisterNamedMob(156340, {
 -- === END: 156340 ===
 
 -- === ENTRY: 165636 ===
--- generated: 7c5747aea39e
+-- generated: d27cca8ecfa8
 NS.RegisterNamedMob(165636, {
     name = "Befouler Naux",
     subtitle = "Maldraxxi necromancer · House of Constructs",
@@ -11296,7 +11067,6 @@ NS.RegisterNamedMob(165636, {
     summary = [=[
         Befouler Naux is one of three necromancers of the House of Constructs polluting the air above the uninstanced Necrotic Wake in Bastion during the Necrolords Campaign. She is located at the western end of the area corresponding to the Grim Harvest in the instanced Necrotic Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321399,
@@ -11326,7 +11096,7 @@ NS.RegisterNamedMob(165636, {
 -- === END: 165636 ===
 
 -- === ENTRY: 159908 ===
--- generated: 27788f4c94b9
+-- generated: ee0e720c8a76
 NS.RegisterNamedMob(159908, {
     name = "Nikolon's Uncertainty",
     subtitle = "Manifestation",
@@ -11342,7 +11112,6 @@ NS.RegisterNamedMob(159908, {
     summary = [=[
         Nikolon's Uncertainty is a manifestation located in Bastion during Step Back From That Ledge, My Friend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329438,
@@ -11361,7 +11130,7 @@ NS.RegisterNamedMob(159908, {
 -- === END: 159908 ===
 
 -- === ENTRY: 159909 ===
--- generated: 0c97a370d0c3
+-- generated: 17ef46ebe38c
 NS.RegisterNamedMob(159909, {
     name = "Nikolon's Distrust",
     subtitle = "Manifestation",
@@ -11377,7 +11146,6 @@ NS.RegisterNamedMob(159909, {
     summary = [=[
         Nikolon's Distrust is a manifestation located in Bastion during Step Back From That Ledge, My Friend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325790,
@@ -11391,7 +11159,7 @@ NS.RegisterNamedMob(159909, {
 -- === END: 159909 ===
 
 -- === ENTRY: 331871 ===
--- generated: bdc46b484d14
+-- generated: 79cf92ead400
 NS.RegisterNamedMob(331871, {
     name = "Necrotic Droplet",
     subtitle = "Ooze",
@@ -11405,7 +11173,6 @@ NS.RegisterNamedMob(331871, {
         { "Status", "Killable" },
     },
     summary = [=[Necrotic Droplets are oozes located in the Temple of Courage and Shattered Span in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331069,
@@ -11470,7 +11237,7 @@ NS.RegisterNamedMob(169804, {
 -- === END: 169804 ===
 
 -- === ENTRY: 159911 ===
--- generated: b3dcafb4316b
+-- generated: 3704082e250a
 NS.RegisterNamedMob(159911, {
     name = "Nikolon's Despair",
     subtitle = "Manifestation",
@@ -11484,7 +11251,6 @@ NS.RegisterNamedMob(159911, {
         { "Status", "Killable" },
     },
     summary = [=[Nikolon's Despair is a manifestation located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326227,
@@ -11509,7 +11275,7 @@ NS.RegisterNamedMob(159911, {
 -- === END: 159911 ===
 
 -- === ENTRY: 167920 ===
--- generated: 94410ecd48c1
+-- generated: 84523a51b9a1
 NS.RegisterNamedMob(167920, {
     name = "Necromancer Warcaster",
     subtitle = "Maldraxxi necromancer",
@@ -11524,7 +11290,6 @@ NS.RegisterNamedMob(167920, {
         { "Status", "Killable" },
     },
     summary = [=[Necromancer Warcasters are Maldraxxi necromancers located at Xandria's Vigil in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -11547,7 +11312,7 @@ NS.RegisterNamedMob(167920, {
 -- === END: 167920 ===
 
 -- === ENTRY: 165843 ===
--- generated: 5129a4ba9595
+-- generated: b49a686dfede
 NS.RegisterNamedMob(165843, {
     name = "Shieldguard Okineda",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -11564,7 +11329,6 @@ NS.RegisterNamedMob(165843, {
     summary = [=[
         Shieldguard Okineda is an abomination who spawns to defend the northern Necrotic Bulwark in Bastion's Temple of Courage during No Hesitation, No Surrender.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 327461,
@@ -11623,7 +11387,7 @@ NS.RegisterNamedMob(165116, {
 -- === END: 165116 ===
 
 -- === ENTRY: 159910 ===
--- generated: 678d3f59c5cb
+-- generated: a1d63f1ce0e4
 NS.RegisterNamedMob(159910, {
     name = "Nikolon's Doubt",
     subtitle = "Manifestation",
@@ -11637,7 +11401,6 @@ NS.RegisterNamedMob(159910, {
         { "Status", "Killable" },
     },
     summary = [=[Nikolon's Doubt is a manifestation located in Bastion during Step Back From That Ledge, My Friend.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325790,
@@ -11651,7 +11414,7 @@ NS.RegisterNamedMob(159910, {
 -- === END: 159910 ===
 
 -- === ENTRY: 170820 ===
--- generated: 1797bc73b441
+-- generated: 6136108b4036
 NS.RegisterNamedMob(170820, {
     name = "Ossein Champion",
     subtitle = "Maldraxxi skeleton · House of Rituals",
@@ -11668,7 +11431,6 @@ NS.RegisterNamedMob(170820, {
     summary = [=[
         Ossein Champions are Maldraxxi skeletons located at the Temple of Courage in Bastion. They can be seen on top of Flayedwing Wraiths flying above the temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -11686,7 +11448,7 @@ NS.RegisterNamedMob(170820, {
 -- === END: 170820 ===
 
 -- === ENTRY: 164621 ===
--- generated: 70286dd3ed14
+-- generated: b983ada8a95b
 NS.RegisterNamedMob(164621, {
     name = "Oozing Slime",
     subtitle = "Ooze",
@@ -11702,7 +11464,6 @@ NS.RegisterNamedMob(164621, {
     summary = [=[
         Oozing Slimes are oozes summoned by various mobs in Bastion, Maldraxxus, and Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320778,
@@ -11716,7 +11477,7 @@ NS.RegisterNamedMob(164621, {
 -- === END: 164621 ===
 
 -- === ENTRY: 178273 ===
--- generated: 7bb1de2e9d93
+-- generated: 793248b0d4ad
 NS.RegisterNamedMob(178273, {
     name = "Mawsworn Reclaimer",
     subtitle = "Kyrian · Mawsworn",
@@ -11733,7 +11494,6 @@ NS.RegisterNamedMob(178273, {
     summary = [=[
         Mawsworn Reclaimers are Mawsworn kyrian who spawn at the Citadel of Loyalty in Bastion during The Vesper Rings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304946,
@@ -11749,7 +11509,7 @@ NS.RegisterNamedMob(178273, {
 -- === END: 178273 ===
 
 -- === ENTRY: 162123 ===
--- generated: b6c3d620731b
+-- generated: 1f72a8e00dc6
 NS.RegisterNamedMob(162123, {
     name = "Operational Colossus",
     subtitle = "Centurion · Forsworn",
@@ -11767,7 +11527,6 @@ NS.RegisterNamedMob(162123, {
     summary = [=[
         Operational Colossi are centurions found at the Eternal Forge in Bastion during Heavy is the Head....
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342911,
@@ -11790,7 +11549,7 @@ NS.RegisterNamedMob(162123, {
 -- === END: 162123 ===
 
 -- === ENTRY: 178937 ===
--- generated: be4219168a42
+-- generated: e540e99b446d
 NS.RegisterNamedMob(178937, {
     name = "Prototype Aquilon",
     subtitle = "aquilon",
@@ -11805,7 +11564,6 @@ NS.RegisterNamedMob(178937, {
     summary = [=[
         Prototype Aquilon is an aquilon located in the Ta Repository in Bastion. Bounty Hunter Ta'oku has tasked the Maw Walker with retrieving the aquilon in Dead Drop (quest), part of the Tazavesh, the Veiled Market intro quest chain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358604,
@@ -11821,7 +11579,7 @@ NS.RegisterNamedMob(178937, {
 -- === END: 178937 ===
 
 -- === ENTRY: patchwerk_soldier ===
--- generated: df1e1d7ec9ff
+-- generated: 2f30b91058da
 NS.RegisterNamedMob("patchwerk_soldier", {
     name = "Patchwerk Soldier",
     subtitle = "Abomination leftover",
@@ -11835,7 +11593,6 @@ NS.RegisterNamedMob("patchwerk_soldier", {
         { "Status", "Killable" },
     },
     summary = [=[Patchwerk Soldiers are abomination leftovers located in Bastion and the Necrotic Wake.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338022,
@@ -11849,7 +11606,7 @@ NS.RegisterNamedMob("patchwerk_soldier", {
 -- === END: patchwerk_soldier ===
 
 -- === ENTRY: 165952 ===
--- generated: e3998c66ba6b
+-- generated: 71c1a0ae3424
 NS.RegisterNamedMob(165952, {
     name = "Primed Defiler",
     subtitle = "Maldraxxi necromancer · House of Constructs",
@@ -11866,7 +11623,6 @@ NS.RegisterNamedMob(165952, {
     summary = [=[
         Primed Defilers are Maldraxxi necromancers found at the Necrotic Wake in Bastion during Aerial Absolution and Sustain, In Vain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321520,
@@ -11902,7 +11658,7 @@ NS.RegisterNamedMob(165952, {
 -- === END: 165952 ===
 
 -- === ENTRY: 169955 ===
--- generated: 36d83695fad1
+-- generated: 26541b62bd5e
 NS.RegisterNamedMob(169955, {
     name = "Prideful Hoplite",
     subtitle = "Kyrian · Forsworn",
@@ -11917,7 +11673,6 @@ NS.RegisterNamedMob(169955, {
         { "Status", "Killable" },
     },
     summary = [=[Prideful Hoplites are Forsworn kyrian located at the Temple of Humility in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328318,
@@ -11953,7 +11708,7 @@ NS.RegisterNamedMob(169955, {
 -- === END: 169955 ===
 
 -- === ENTRY: 167921 ===
--- generated: 64ed5251e670
+-- generated: fdfda09c8094
 NS.RegisterNamedMob(167921, {
     name = "Putrid Shambler",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -11969,7 +11724,6 @@ NS.RegisterNamedMob(167921, {
         { "Status", "Killable" },
     },
     summary = [=[Putrid Shamblers are abominations located in Xandria's Vigil in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319266,
@@ -12017,7 +11771,7 @@ NS.RegisterNamedMob(167921, {
 -- === END: 167921 ===
 
 -- === ENTRY: 162613 ===
--- generated: dfed0dc874a6
+-- generated: 1da617a9e285
 NS.RegisterNamedMob(162613, {
     name = "Strategist Palladia",
     subtitle = "Kyrian · Forsworn",
@@ -12032,7 +11786,6 @@ NS.RegisterNamedMob(162613, {
         { "Status", "Killable" },
     },
     summary = [=[Strategist Palladia is a Forsworn kyrian located at the Court of Elation in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325143,
@@ -12091,7 +11844,7 @@ NS.RegisterNamedMob(154567, {
 -- === END: 154567 ===
 
 -- === ENTRY: 158771 ===
--- generated: 9d0f40aa64ff
+-- generated: 8069c4858a4c
 NS.RegisterNamedMob(158771, {
     name = "Ravenous Etherwyrm",
     subtitle = "Etherwyrm",
@@ -12107,7 +11860,6 @@ NS.RegisterNamedMob(158771, {
     summary = [=[
         Ravenous Etherwyrms are etherwyrms located at Aspirant's Crucible in Bastion during The Cycle of Anima: Drought Conditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319910,
@@ -12157,7 +11909,7 @@ NS.RegisterNamedMob(158150, {
 -- === END: 158150 ===
 
 -- === ENTRY: 171017 ===
--- generated: a9ea8a0c1156
+-- generated: 37d1125a4659
 NS.RegisterNamedMob(171017, {
     name = "Reclusive Etherwyrm",
     subtitle = "Etherwyrm",
@@ -12173,7 +11925,6 @@ NS.RegisterNamedMob(171017, {
     summary = [=[
         Reclusive Etherwyrms are etherwyrms located in hidden cave in Bastion. The Abandoned Stockpile is also found here.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319560,
@@ -12189,7 +11940,7 @@ NS.RegisterNamedMob(171017, {
 -- === END: 171017 ===
 
 -- === ENTRY: 156564 ===
--- generated: 0a4579009cae
+-- generated: 4d0ef7afffea
 NS.RegisterNamedMob(156564, {
     name = "Ravening Guardian",
     subtitle = "Phalynx · Forsworn",
@@ -12204,7 +11955,6 @@ NS.RegisterNamedMob(156564, {
         { "Status", "Destroyable" },
     },
     summary = [=[Ravening Guardians are phalynx located at the Citadel of Loyalty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321336,
@@ -12282,7 +12032,7 @@ NS.RegisterNamedMob(154580, {
 -- === END: 154580 ===
 
 -- === ENTRY: 160356 ===
--- generated: 156d3af8b48f
+-- generated: 7eeea6773f12
 NS.RegisterNamedMob(160356, {
     name = "Praetorian Artificer",
     subtitle = "Centurion · Forsworn",
@@ -12298,7 +12048,6 @@ NS.RegisterNamedMob(160356, {
         { "Status", "Destroyable" },
     },
     summary = [=[Praetorian Artificers are centurions located at the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320805,
@@ -12353,7 +12102,7 @@ NS.RegisterNamedMob(160356, {
 -- === END: 160356 ===
 
 -- === ENTRY: 166170 ===
--- generated: a4abd0425fca
+-- generated: daf4df1bd933
 NS.RegisterNamedMob(166170, {
     name = "Phaedra (kyrian)",
     subtitle = "Kyrian · Forsworn",
@@ -12370,7 +12119,6 @@ NS.RegisterNamedMob(166170, {
     summary = [=[
         Phaedra is a Forsworn kyrian encountered at the Temple of Loyalty in Bastion during The Greater Good.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 327474,
@@ -12396,7 +12144,7 @@ NS.RegisterNamedMob(166170, {
 -- === END: 166170 ===
 
 -- === ENTRY: 165055 ===
--- generated: 0f85d60df9cb
+-- generated: abe8f19752f5
 NS.RegisterNamedMob(165055, {
     name = "Rapacious Etherwyrm",
     subtitle = "Etherwyrm",
@@ -12410,7 +12158,6 @@ NS.RegisterNamedMob(165055, {
         { "Status", "Killable" },
     },
     summary = [=[Rapacious Etherwyrms are etherwyrms located in the Firstborne's Bounty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -12424,7 +12171,7 @@ NS.RegisterNamedMob(165055, {
 -- === END: 165055 ===
 
 -- === ENTRY: 165639 ===
--- generated: 2a3650848961
+-- generated: c06496b3a20f
 NS.RegisterNamedMob(165639, {
     name = "Osseous Fleshclotter",
     subtitle = "Maldraxxi skeleton",
@@ -12440,7 +12187,6 @@ NS.RegisterNamedMob(165639, {
     summary = [=[
         Osseous Fleshclotters are Maldraxxi skeletons that spawn to protect the northern Necrotic Bulwark at the Temple of Courage in Bastion during No Hesitation, No Surrender.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -12463,7 +12209,7 @@ NS.RegisterNamedMob(165639, {
 -- === END: 165639 ===
 
 -- === ENTRY: 173575 ===
--- generated: eaeb75383ce6
+-- generated: a6eaf527e05e
 NS.RegisterNamedMob(173575, {
     name = "Overseer Phoneira",
     subtitle = "Kyrian · Forsworn",
@@ -12478,7 +12224,6 @@ NS.RegisterNamedMob(173575, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Phoneira is a kyrian found at the Eternal Forge in Bastion during Centurions, Assemble!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343138,
@@ -12501,7 +12246,7 @@ NS.RegisterNamedMob(173575, {
 -- === END: 173575 ===
 
 -- === ENTRY: 170338 ===
--- generated: bcee0010f926
+-- generated: eabc50333c05
 NS.RegisterNamedMob(170338, {
     name = "Ravenous Invader",
     subtitle = "Devourer",
@@ -12515,7 +12260,6 @@ NS.RegisterNamedMob(170338, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Invaders are devourers found just south of the Seat of Eternal Hymns in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -12538,7 +12282,7 @@ NS.RegisterNamedMob(170338, {
 -- === END: 170338 ===
 
 -- === ENTRY: 166177 ===
--- generated: 9f75a0b58b01
+-- generated: 7cdd7898183b
 NS.RegisterNamedMob(166177, {
     name = "Reinforced Pouncer",
     subtitle = "Phalynx · Forsworn",
@@ -12554,7 +12298,6 @@ NS.RegisterNamedMob(166177, {
         { "Status", "Destroyable" },
     },
     summary = [=[Reinforced Pouncers are phalynx found at the Citadel of Loyalty in Bastion during The Greater Good.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321734,
@@ -12659,7 +12402,7 @@ NS.RegisterNamedMob(160863, {
 -- === END: 160863 ===
 
 -- === ENTRY: 169858 ===
--- generated: 1fccd4a12b50
+-- generated: 222cebfcd9b0
 NS.RegisterNamedMob(169858, {
     name = "Restless Etherwyrm",
     subtitle = "Etherwyrm",
@@ -12673,7 +12416,6 @@ NS.RegisterNamedMob(169858, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Etherwyrms are etherwyrms located in northern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -12687,7 +12429,7 @@ NS.RegisterNamedMob(169858, {
 -- === END: 169858 ===
 
 -- === ENTRY: 167432 ===
--- generated: 4955a2f014a3
+-- generated: e6b6d9ad1c08
 NS.RegisterNamedMob(167432, {
     name = "Risen Champion",
     subtitle = "Maldraxxi skeleton · House of Constructs",
@@ -12702,7 +12444,6 @@ NS.RegisterNamedMob(167432, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Champions are Maldraxxi skeletons located in the Shattered Span in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -12742,7 +12483,7 @@ NS.RegisterNamedMob(167432, {
 -- === END: 167432 ===
 
 -- === ENTRY: rising_despair ===
--- generated: c0e822f76965
+-- generated: 908b3ca96749
 NS.RegisterNamedMob("rising_despair", {
     name = "Rising Despair",
     subtitle = "Manifestation",
@@ -12756,7 +12497,6 @@ NS.RegisterNamedMob("rising_despair", {
         { "Status", "Killable" },
     },
     summary = [=[Rising Despairs are manifestations located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326227,
@@ -12787,7 +12527,7 @@ NS.RegisterNamedMob("rising_despair", {
 -- === END: rising_despair ===
 
 -- === ENTRY: 160602 ===
--- generated: 2313ad8ccbd9
+-- generated: dea3597b3d97
 NS.RegisterNamedMob(160602, {
     name = "Rock Lord",
     subtitle = "Mountain giant",
@@ -12801,7 +12541,6 @@ NS.RegisterNamedMob(160602, {
         { "Location", "Firstborne's Bounty, Bastion" },
     },
     summary = [=[Rock Lords are mountain giants located in the Firstborne's Bounty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81147,
@@ -12820,7 +12559,7 @@ NS.RegisterNamedMob(160602, {
 -- === END: 160602 ===
 
 -- === ENTRY: 169195 ===
--- generated: 7d5f1a0c0bc1
+-- generated: c4f404c74c92
 NS.RegisterNamedMob(169195, {
     name = "Roaming Cloudracer",
     subtitle = "Cloudrunner",
@@ -12834,7 +12573,6 @@ NS.RegisterNamedMob(169195, {
         { "Status", "Killable" },
     },
     summary = [=[Roaming Cloudracers are cloudrunners located in the plains east of Hero's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -12870,7 +12608,7 @@ NS.RegisterNamedMob(168438, {
 -- === END: 168438 ===
 
 -- === ENTRY: 168502 ===
--- generated: 77505773d30a
+-- generated: 68f9dfd18279
 NS.RegisterNamedMob(168502, {
     name = "Riverfall Snapper",
     subtitle = "Terrapin",
@@ -12884,7 +12622,6 @@ NS.RegisterNamedMob(168502, {
         { "Status", "Killable" },
     },
     summary = [=[Riverfall Snappers are terrapins located in the Walk of Recollection and in southern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -12898,7 +12635,7 @@ NS.RegisterNamedMob(168502, {
 -- === END: 168502 ===
 
 -- === ENTRY: river_terrapin ===
--- generated: b335fb49226c
+-- generated: 390585181600
 NS.RegisterNamedMob("river_terrapin", {
     name = "River Terrapin",
     subtitle = "Terrapin · Ascended",
@@ -12913,7 +12650,6 @@ NS.RegisterNamedMob("river_terrapin", {
         { "Status", "Killable" },
     },
     summary = [=[River Terrapins are terrapins located at the Garden of Respite in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -12931,7 +12667,7 @@ NS.RegisterNamedMob("river_terrapin", {
 -- === END: river_terrapin ===
 
 -- === ENTRY: 168428 ===
--- generated: 842de044caf6
+-- generated: d794c8a992fd
 NS.RegisterNamedMob(168428, {
     name = "Riverfall Terrapin",
     subtitle = "Terrapin",
@@ -12945,7 +12681,6 @@ NS.RegisterNamedMob(168428, {
         { "Status", "Killable" },
     },
     summary = [=[Riverfall Terrapins are terrapins located north of the Vestibule of Eternity in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -12981,7 +12716,7 @@ NS.RegisterNamedMob(168437, {
 -- === END: 168437 ===
 
 -- === ENTRY: rot_flinger ===
--- generated: d7699dc05145
+-- generated: 6d00dc295075
 NS.RegisterNamedMob("rot_flinger", {
     name = "Rot Flinger",
     subtitle = "Abomination leftover · House of Constructs",
@@ -12996,7 +12731,6 @@ NS.RegisterNamedMob("rot_flinger", {
         { "Status", "Killable" },
     },
     summary = [=[Rot Flingers are abomination leftovers located in Xandria's Vigil in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319956,
@@ -13051,7 +12785,7 @@ NS.RegisterNamedMob("rot_flinger", {
 -- === END: rot_flinger ===
 
 -- === ENTRY: 166925 ===
--- generated: f08230e99ee5
+-- generated: 36aa1dd09463
 NS.RegisterNamedMob(166925, {
     name = "Rotting Discard",
     subtitle = "Abomination leftover · House of Constructs",
@@ -13068,7 +12802,6 @@ NS.RegisterNamedMob(166925, {
     summary = [=[
         Rotting Discards are abomination leftovers sent from the House of Constructs in Maldraxxus to the Temple of Courage in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -13112,7 +12845,7 @@ NS.RegisterNamedMob(166925, {
 -- === END: 166925 ===
 
 -- === ENTRY: 167426 ===
--- generated: fc63a167de53
+-- generated: 66ad5ecc9b18
 NS.RegisterNamedMob(167426, {
     name = "Risen Valiant",
     subtitle = "Maldraxxi skeleton",
@@ -13126,7 +12859,6 @@ NS.RegisterNamedMob(167426, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Valiants are Maldraxxi skeletons located in the Shattered Span in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -13162,7 +12894,7 @@ NS.RegisterNamedMob(167426, {
 -- === END: 167426 ===
 
 -- === ENTRY: 165504 ===
--- generated: e1fc15c786d6
+-- generated: 3107d3529897
 NS.RegisterNamedMob(165504, {
     name = "Resilient Monstrosity",
     subtitle = "Maldraxxi abomination",
@@ -13177,7 +12909,6 @@ NS.RegisterNamedMob(165504, {
         { "Status", "Killable" },
     },
     summary = [=[Resilient Monstrosities are abominations located in Bastion and Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319889,
@@ -13224,7 +12955,7 @@ NS.RegisterNamedMob(165504, {
 -- === END: 165504 ===
 
 -- === ENTRY: 167431 ===
--- generated: 695001148e2c
+-- generated: b9a858ff43ec
 NS.RegisterNamedMob(167431, {
     name = "Risen Magus",
     subtitle = "Maldraxxi skeleton · House of Constructs",
@@ -13239,7 +12970,6 @@ NS.RegisterNamedMob(167431, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Magi are Maldraxxi skeletons located in the Shattered Span in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318773,
@@ -13300,7 +13030,7 @@ NS.RegisterNamedMob(171703, {
 -- === END: 171703 ===
 
 -- === ENTRY: 167919 ===
--- generated: 32bc77aa3ce2
+-- generated: c9b317e41bfa
 NS.RegisterNamedMob(167919, {
     name = "Skeletal Vanguard",
     subtitle = "Maldraxxi skeleton · House of Constructs",
@@ -13316,7 +13046,6 @@ NS.RegisterNamedMob(167919, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Vanguards are Maldraxxi skeletons located in Xandria's Vigil in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -13378,7 +13107,7 @@ NS.RegisterNamedMob(170335, {
 -- === END: 170335 ===
 
 -- === ENTRY: 166930 ===
--- generated: 3fcf406f3a56
+-- generated: de3cc66581f4
 NS.RegisterNamedMob(166930, {
     name = "Skullboar Spinebreaker",
     subtitle = "Bloodtusk · House of Constructs",
@@ -13395,7 +13124,6 @@ NS.RegisterNamedMob(166930, {
     summary = [=[
         Skullboar Spinebreakers are bloodtusks sent from the House of Constructs in Maldraxxus to the Temple of Courage in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322930,
@@ -13437,7 +13165,7 @@ NS.RegisterNamedMob(172124, {
 -- === END: 172124 ===
 
 -- === ENTRY: 161527 ===
--- generated: 421b734ca355
+-- generated: faf591f62d40
 NS.RegisterNamedMob(161527, {
     name = "Sigilback",
     subtitle = "Terrapin",
@@ -13453,7 +13181,6 @@ NS.RegisterNamedMob(161527, {
     summary = [=[
         Sigilback is a terrapin located at the Aspirant's Crucible in Bastion. Initially seen as a projection, Orator Kloe will animate the terrapin for adventurers to fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340165,
@@ -13507,7 +13234,7 @@ NS.RegisterNamedMob(172200, {
 -- === END: 172200 ===
 
 -- === ENTRY: 170047 ===
--- generated: 6dd7012cf598
+-- generated: bf32822c4bed
 NS.RegisterNamedMob(170047, {
     name = "Silverplume Roamer",
     subtitle = "Cloudstrider",
@@ -13521,7 +13248,6 @@ NS.RegisterNamedMob(170047, {
         { "Status", "Killable" },
     },
     summary = [=[Silverplume Roamers are cloudstriders located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -13535,7 +13261,7 @@ NS.RegisterNamedMob(170047, {
 -- === END: 170047 ===
 
 -- === ENTRY: 169755 ===
--- generated: 60759c5a48c3
+-- generated: 47a77c3ed519
 NS.RegisterNamedMob(169755, {
     name = "Shimmering Cloudstrider",
     subtitle = "Cloudstrider",
@@ -13549,7 +13275,6 @@ NS.RegisterNamedMob(169755, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmering Cloudstriders are cloudstriders located in western Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -13563,7 +13288,7 @@ NS.RegisterNamedMob(169755, {
 -- === END: 169755 ===
 
 -- === ENTRY: 162268 ===
--- generated: 76362cc64bfa
+-- generated: b858e12b2825
 NS.RegisterNamedMob(162268, {
     name = "Skittering Animite",
     subtitle = "Devourer",
@@ -13578,7 +13303,6 @@ NS.RegisterNamedMob(162268, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Animites are devourers located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -13622,7 +13346,7 @@ NS.RegisterNamedMob(169572, {
 -- === END: 169572 ===
 
 -- === ENTRY: 169757 ===
--- generated: 41f2f19bed27
+-- generated: d2daa12fac9f
 NS.RegisterNamedMob(169757, {
     name = "Silverplume Stag",
     subtitle = "Cloudstrider",
@@ -13636,7 +13360,6 @@ NS.RegisterNamedMob(169757, {
         { "Status", "Killable" },
     },
     summary = [=[Silverplume Stags are cloudstriders located in western Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -13655,7 +13378,7 @@ NS.RegisterNamedMob(169757, {
 -- === END: 169757 ===
 
 -- === ENTRY: 161372 ===
--- generated: d162a3e00689
+-- generated: a87a06725322
 NS.RegisterNamedMob(161372, {
     name = "Servant of the Lich King",
     subtitle = "Human · Scourge",
@@ -13670,7 +13393,6 @@ NS.RegisterNamedMob(161372, {
         { "Status", "Killable" },
     },
     summary = [=[The Servant of the Lich King is a human located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79901,
@@ -13702,7 +13424,7 @@ NS.RegisterNamedMob(161372, {
 -- === END: 161372 ===
 
 -- === ENTRY: 165958 ===
--- generated: 7ecb857b41e4
+-- generated: e788254cad66
 NS.RegisterNamedMob(165958, {
     name = "Skeletal Scrounger",
     subtitle = "Maldraxxi skeleton",
@@ -13718,7 +13440,6 @@ NS.RegisterNamedMob(165958, {
     summary = [=[
         Skeletal Scroungers are Maldraxxi skeletons found at the Necrotic Wake in Bastion during Aerial Absolution and Sustain, In Vain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -13737,7 +13458,7 @@ NS.RegisterNamedMob(165958, {
 -- === END: 165958 ===
 
 -- === ENTRY: 165635 ===
--- generated: c970c129581e
+-- generated: c7dce4bd83f4
 NS.RegisterNamedMob(165635, {
     name = "Skeletal Fleshclotter",
     subtitle = "Maldraxxi skeleton",
@@ -13754,7 +13475,6 @@ NS.RegisterNamedMob(165635, {
     summary = [=[
         Skeletal Fleshclotters are Maldraxxi skeletons found at the Temple of Courage and the Necrotic Wake in Bastion during Death Rains and Wipe the Slate Clean respectively.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -13780,7 +13500,7 @@ NS.RegisterNamedMob(165635, {
 -- === END: 165635 ===
 
 -- === ENTRY: 160985 ===
--- generated: 42431361f567
+-- generated: 88591183ac3e
 NS.RegisterNamedMob(160985, {
     name = "Selena the Reborn",
     subtitle = "Kyrian · Forsworn",
@@ -13797,7 +13517,6 @@ NS.RegisterNamedMob(160985, {
     summary = [=[
         Selena the Reborn is a kyrian who spawns at Sophia's Overture in Bastion during the Vesper Repair: Sophia's Overture event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340867,
@@ -13818,7 +13537,7 @@ NS.RegisterNamedMob(160985, {
 -- === END: 160985 ===
 
 -- === ENTRY: 170384 ===
--- generated: aa9f61a1f7d1
+-- generated: a5d514f00002
 NS.RegisterNamedMob(170384, {
     name = "Silverwing Adolescent",
     subtitle = "Cloudfeather",
@@ -13834,7 +13553,6 @@ NS.RegisterNamedMob(170384, {
     summary = [=[
         Silverwing Adolescents are small cloudfeathers found just west and south of the Everdawn Commons in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331046,
@@ -13852,7 +13570,7 @@ NS.RegisterNamedMob(170384, {
 -- === END: 170384 ===
 
 -- === ENTRY: 169313 ===
--- generated: 64886a434b72
+-- generated: 8673e88fdc21
 NS.RegisterNamedMob(169313, {
     name = "Silverwing Hunter",
     subtitle = "Cloudfeather",
@@ -13866,7 +13584,6 @@ NS.RegisterNamedMob(169313, {
         { "Status", "Killable" },
     },
     summary = [=[Silverwing Hunters are cloudfeathers found just southeast of Xandria's Vigil in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331044,
@@ -13884,7 +13601,7 @@ NS.RegisterNamedMob(169313, {
 -- === END: 169313 ===
 
 -- === ENTRY: 169382 ===
--- generated: aebf8d76501d
+-- generated: a74f7fef4190
 NS.RegisterNamedMob(169382, {
     name = "Silverwing Juvenile",
     subtitle = "Cloudfeather",
@@ -13898,7 +13615,6 @@ NS.RegisterNamedMob(169382, {
         { "Status", "Killable" },
     },
     summary = [=[Silverwing Juveniles are small cloudfeathers found just southeast of Xandria's Vigil in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331046,
@@ -13916,7 +13632,7 @@ NS.RegisterNamedMob(169382, {
 -- === END: 169382 ===
 
 -- === ENTRY: 170386 ===
--- generated: f3d107acaa5a
+-- generated: a691e3a6913e
 NS.RegisterNamedMob(170386, {
     name = "Silverwing Matron",
     subtitle = "Cloudfeather",
@@ -13930,7 +13646,6 @@ NS.RegisterNamedMob(170386, {
         { "Status", "Killable" },
     },
     summary = [=[Silverwing Matrons are cloudfeathers found just west and south of the Everdawn Commons in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331044,
@@ -13972,7 +13687,7 @@ NS.RegisterNamedMob(169308, {
 -- === END: 169308 ===
 
 -- === ENTRY: 157277 ===
--- generated: 94e2139d059b
+-- generated: 2b4c6a393fa5
 NS.RegisterNamedMob(157277, {
     name = "Starved Etherwyrm",
     subtitle = "Etherwyrm",
@@ -13987,7 +13702,6 @@ NS.RegisterNamedMob(157277, {
         { "Status", "Killable" },
     },
     summary = [=[Starved Etherwyrms are etherwyrms located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -14010,7 +13724,7 @@ NS.RegisterNamedMob(157277, {
 -- === END: 157277 ===
 
 -- === ENTRY: 163500 ===
--- generated: f3e2bf679b4d
+-- generated: 6389230b2e2d
 NS.RegisterNamedMob(163500, {
     name = "Spineshell Terrapin",
     subtitle = "Terrapin",
@@ -14025,7 +13739,6 @@ NS.RegisterNamedMob(163500, {
         { "Status", "Killable" },
     },
     summary = [=[Spineshell Terrapins are terrapins located in the Garden of Edenia in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -14046,7 +13759,7 @@ NS.RegisterNamedMob(163500, {
 -- === END: 163500 ===
 
 -- === ENTRY: 168397 ===
--- generated: 626372f1ad6b
+-- generated: cd8ac89df0e3
 NS.RegisterNamedMob(168397, {
     name = "Soulwing Flitter",
     subtitle = "Glimmerfly",
@@ -14060,7 +13773,6 @@ NS.RegisterNamedMob(168397, {
         { "Status", "Killable" },
     },
     summary = [=[Soulwing Flitters are glimmerflies located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320322,
@@ -14074,7 +13786,7 @@ NS.RegisterNamedMob(168397, {
 -- === END: 168397 ===
 
 -- === ENTRY: 170247 ===
--- generated: 51b34feba2ed
+-- generated: 65567c1b72cc
 NS.RegisterNamedMob(170247, {
     name = "Spirited Skymane",
     subtitle = "Cloudrunner",
@@ -14088,7 +13800,6 @@ NS.RegisterNamedMob(170247, {
         { "Status", "Killable" },
     },
     summary = [=[Spirited Skymanes are cloudrunners located in northern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -14102,7 +13813,7 @@ NS.RegisterNamedMob(170247, {
 -- === END: 170247 ===
 
 -- === ENTRY: 170244 ===
--- generated: 64f4e7e720ef
+-- generated: 977c0f15edec
 NS.RegisterNamedMob(170244, {
     name = "Spiritwing Monarch",
     subtitle = "Glimmerfly",
@@ -14116,7 +13827,6 @@ NS.RegisterNamedMob(170244, {
         { "Status", "Killable" },
     },
     summary = [=[Spiritwing Monarchs are glimmerflies located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -14146,7 +13856,7 @@ NS.RegisterNamedMob(170244, {
 -- === END: 170244 ===
 
 -- === ENTRY: 168268 ===
--- generated: 898c803e2756
+-- generated: ce833a1a3138
 NS.RegisterNamedMob(168268, {
     name = "Spiritwing Glimmerfly",
     subtitle = "Glimmerfly",
@@ -14160,7 +13870,6 @@ NS.RegisterNamedMob(168268, {
         { "Status", "Killable" },
     },
     summary = [=[Spiritwing Glimmerflies are glimmerflies located west of Aspirant's Rest in southern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -14183,7 +13892,7 @@ NS.RegisterNamedMob(168268, {
 -- === END: 168268 ===
 
 -- === ENTRY: 157725 ===
--- generated: e4d7f1771a8a
+-- generated: d85f80843c8d
 NS.RegisterNamedMob(157725, {
     name = "Spritely Glimmerfly",
     subtitle = "Glimmerfly",
@@ -14197,7 +13906,6 @@ NS.RegisterNamedMob(157725, {
         { "Status", "Killable" },
     },
     summary = [=[Spritely Glimmerflies are glimmerflies located in southern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319400,
@@ -14213,7 +13921,7 @@ NS.RegisterNamedMob(157725, {
 -- === END: 157725 ===
 
 -- === ENTRY: 169509 ===
--- generated: 99c0356eacad
+-- generated: c1f3e5742241
 NS.RegisterNamedMob(169509, {
     name = "Spirited Cloudracer",
     subtitle = "Cloudrunner",
@@ -14227,7 +13935,6 @@ NS.RegisterNamedMob(169509, {
         { "Status", "Killable" },
     },
     summary = [=[Spirited Cloudracer are cloudrunners located near central Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -14281,7 +13988,7 @@ NS.RegisterNamedMob(168624, {
 -- === END: 168624 ===
 
 -- === ENTRY: 170336 ===
--- generated: a77e61b783ef
+-- generated: 34c100ae4e6b
 NS.RegisterNamedMob(170336, {
     name = "Soulwing Monarch",
     subtitle = "Glimmerfly",
@@ -14295,7 +14002,6 @@ NS.RegisterNamedMob(170336, {
         { "Status", "Killable" },
     },
     summary = [=[Soulwing Monarchs are glimmerflies located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -14325,7 +14031,7 @@ NS.RegisterNamedMob(170336, {
 -- === END: 170336 ===
 
 -- === ENTRY: 156339 ===
--- generated: f7cd51dc8e1d
+-- generated: 52d0441a37f3
 NS.RegisterNamedMob(156339, {
     name = "Eliminator Sotiros",
     subtitle = "Kyrian · Forsworn",
@@ -14340,7 +14046,6 @@ NS.RegisterNamedMob(156339, {
         { "Status", "Killable" },
     },
     summary = [=[Eliminator Sotiros is a Forsworn kyrian located in the Citadel of Loyalty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325385,
@@ -14394,7 +14099,7 @@ NS.RegisterNamedMob(156339, {
 -- === END: 156339 ===
 
 -- === ENTRY: 168634 ===
--- generated: e18e9a4d865e
+-- generated: 2958052fa748
 NS.RegisterNamedMob(168634, {
     name = "Soulwing Glimmerfly",
     subtitle = "Glimmerfly",
@@ -14408,7 +14113,6 @@ NS.RegisterNamedMob(168634, {
         { "Status", "Killable" },
     },
     summary = [=[Soulwing Glimmerflies are glimmerflies located in southern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -14424,7 +14128,7 @@ NS.RegisterNamedMob(168634, {
 -- === END: 168634 ===
 
 -- === ENTRY: 170803 ===
--- generated: 337acf43c4dc
+-- generated: d7a4b5e00a29
 NS.RegisterNamedMob(170803, {
     name = "Spectral Hateweaver",
     subtitle = "Maldraxxi necromancer",
@@ -14440,7 +14144,6 @@ NS.RegisterNamedMob(170803, {
     summary = [=[
         Spectral Hateweavers are Maldraxxi necromancers located at the Temple of Courage in Bastion. They can be seen on top of Flayedwing Wraiths flying above the temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -14463,7 +14166,7 @@ NS.RegisterNamedMob(170803, {
 -- === END: 170803 ===
 
 -- === ENTRY: 159021 ===
--- generated: 7d0982131686
+-- generated: ad8c9aa6acfb
 NS.RegisterNamedMob(159021, {
     name = "Spawn of Deathwing",
     subtitle = "Black dragonflight",
@@ -14476,7 +14179,6 @@ NS.RegisterNamedMob(159021, {
         { "Status", "Killable" },
     },
     summary = [=[The Spawn of Deathwing is a black dragon located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270348,
@@ -14519,7 +14221,7 @@ NS.RegisterNamedMob(168984, {
 -- === END: 168984 ===
 
 -- === ENTRY: 170392 ===
--- generated: ea9b701c6747
+-- generated: 1b5e3bd3006d
 NS.RegisterNamedMob(170392, {
     name = "Soulwing Flutterer",
     subtitle = "Glimmerfly",
@@ -14533,7 +14235,6 @@ NS.RegisterNamedMob(170392, {
         { "Status", "Killable" },
     },
     summary = [=[Soulwing Flutterers are glimmerflies found just north of the Seat of Eternal Hymns in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -14556,7 +14257,7 @@ NS.RegisterNamedMob(170392, {
 -- === END: 170392 ===
 
 -- === ENTRY: 169263 ===
--- generated: 7b38a67fbd0c
+-- generated: 61e5b3c3cb1c
 NS.RegisterNamedMob(169263, {
     name = "Spiritwing Duster",
     subtitle = "Glimmerfly",
@@ -14572,7 +14273,6 @@ NS.RegisterNamedMob(169263, {
     summary = [=[
         Spiritwing Dusters are glimmerflies found west of Hero's Rest and just west of the Temple of Humility in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -14595,7 +14295,7 @@ NS.RegisterNamedMob(169263, {
 -- === END: 169263 ===
 
 -- === ENTRY: 170397 ===
--- generated: 09e4341b6e17
+-- generated: c06aa69709c9
 NS.RegisterNamedMob(170397, {
     name = "Spiritwing Emperor",
     subtitle = "Glimmerfly",
@@ -14609,7 +14309,6 @@ NS.RegisterNamedMob(170397, {
         { "Status", "Killable" },
     },
     summary = [=[The Spiritwing Emperor is a big glimmerfly found just northwest of Ithys' Basin in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319536,
@@ -14644,7 +14343,7 @@ NS.RegisterNamedMob(170397, {
 -- === END: 170397 ===
 
 -- === ENTRY: 163474 ===
--- generated: 7fd929a63905
+-- generated: 6a0db9da0d66
 NS.RegisterNamedMob(163474, {
     name = "Summerfly",
     subtitle = "Glimmerfly",
@@ -14659,7 +14358,6 @@ NS.RegisterNamedMob(163474, {
         { "Status", "Killable" },
     },
     summary = [=[Summerflies are glimmerflies located at the Small Shrine in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320322,
@@ -14673,7 +14371,7 @@ NS.RegisterNamedMob(163474, {
 -- === END: 163474 ===
 
 -- === ENTRY: 168359 ===
--- generated: f65053314036
+-- generated: 04332c677225
 NS.RegisterNamedMob(168359, {
     name = "Swift Skymane",
     subtitle = "Cloudrunner",
@@ -14690,7 +14388,6 @@ NS.RegisterNamedMob(168359, {
     summary = [=[
         Swift Skymanes are cloudrunners located in Gleaming Overlook in Bastion and southeast of the Citadel of Loyalty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -14708,7 +14405,7 @@ NS.RegisterNamedMob(168359, {
 -- === END: 168359 ===
 
 -- === ENTRY: 168387 ===
--- generated: b02f9efded8f
+-- generated: 671c148b3782
 NS.RegisterNamedMob(168387, {
     name = "Steelfur Bighorn",
     subtitle = "Ram",
@@ -14722,7 +14419,6 @@ NS.RegisterNamedMob(168387, {
         { "Status", "Killable" },
     },
     summary = [=[Steelfur Bighorns are rams located around the Temple of Purity in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81363,
@@ -14756,7 +14452,7 @@ NS.RegisterNamedMob(163552, {
 -- === END: 163552 ===
 
 -- === ENTRY: 171306 ===
--- generated: 40c7369591b5
+-- generated: 2baaf8ffc509
 NS.RegisterNamedMob(171306, {
     name = "Stitched Vanguard",
     subtitle = "Maldraxxi abomination",
@@ -14771,7 +14467,6 @@ NS.RegisterNamedMob(171306, {
         { "Status", "Killable" },
     },
     summary = [=[Stitched Vanguards are abominations located at the Necrotic Wake in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320696,
@@ -14801,7 +14496,7 @@ NS.RegisterNamedMob(171306, {
 -- === END: 171306 ===
 
 -- === ENTRY: 159319 ===
--- generated: e6f93164f1a0
+-- generated: a86a439f0047
 NS.RegisterNamedMob(159319, {
     name = "Quartermaster Taelica",
     subtitle = "Kyrian · Forsworn",
@@ -14816,7 +14511,6 @@ NS.RegisterNamedMob(159319, {
         { "Status", "Killable" },
     },
     summary = [=[Quartermaster Taelica is a Forsworn kyrian located at Kalliope's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332524,
@@ -14856,7 +14550,7 @@ NS.RegisterNamedMob(159319, {
 -- === END: 159319 ===
 
 -- === ENTRY: 160569 ===
--- generated: edd42dd999e1
+-- generated: 4dbbe596de09
 NS.RegisterNamedMob(160569, {
     name = "Swiftwing Larion",
     subtitle = "Larion",
@@ -14871,7 +14565,6 @@ NS.RegisterNamedMob(160569, {
         { "Status", "Killable" },
     },
     summary = [=[Swiftwing Larions are larions located in Firstborne's Bounty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319775,
@@ -14899,7 +14592,7 @@ NS.RegisterNamedMob(160569, {
 -- === END: 160569 ===
 
 -- === ENTRY: 170248 ===
--- generated: 8622ec58976d
+-- generated: 65ece7f6f0b0
 NS.RegisterNamedMob(170248, {
     name = "Swift Cloudracer",
     subtitle = "Cloudrunner",
@@ -14913,7 +14606,6 @@ NS.RegisterNamedMob(170248, {
         { "Status", "Killable" },
     },
     summary = [=[Swift Cloudracers are cloudrunners located in northern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -15001,7 +14693,7 @@ NS.RegisterNamedMob(165077, {
 -- === END: 165077 ===
 
 -- === ENTRY: 158870 ===
--- generated: 6ad2d10299ee
+-- generated: 7ea73f145419
 NS.RegisterNamedMob(158870, {
     name = "Straticus",
     subtitle = "Centurion",
@@ -15014,7 +14706,6 @@ NS.RegisterNamedMob(158870, {
         { "Location", "Aspirant's Crucible, Bastion" },
     },
     summary = [=[Straticus is a centurion located at the Aspirant's Crucible in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320805,
@@ -15068,7 +14759,7 @@ NS.RegisterNamedMob(158870, {
 -- === END: 158870 ===
 
 -- === ENTRY: 168407 ===
--- generated: 193aa0b677e4
+-- generated: 0f816d74a61c
 NS.RegisterNamedMob(168407, {
     name = "Stray Cloudracer",
     subtitle = "Cloudrunner",
@@ -15082,7 +14773,6 @@ NS.RegisterNamedMob(168407, {
         { "Status", "Killable" },
     },
     summary = [=[Stray Cloudracers are cloudrunners located in southern Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -15096,7 +14786,7 @@ NS.RegisterNamedMob(168407, {
 -- === END: 168407 ===
 
 -- === ENTRY: 170610 ===
--- generated: cb13ef9b3fe1
+-- generated: 8636b229c997
 NS.RegisterNamedMob(170610, {
     name = "Storage Warden",
     subtitle = "Centurion · Forsworn",
@@ -15112,7 +14802,6 @@ NS.RegisterNamedMob(170610, {
     summary = [=[
         The Storage Warden is a centurion located at the Eternal Forge in Bastion. It's supposed to be standing guard over some chests of Forge Materials, but it initially appears Deactivated. It activates after a few of the chests have been rummaged through.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321141,
@@ -15154,7 +14843,7 @@ NS.RegisterNamedMob(175651, {
 -- === END: 175651 ===
 
 -- === ENTRY: 165506 ===
--- generated: 076d16a1517a
+-- generated: 22bb73f0fdb2
 NS.RegisterNamedMob(165506, {
     name = "Stitched Defender",
     subtitle = "Maldraxxi abomination",
@@ -15169,7 +14858,6 @@ NS.RegisterNamedMob(165506, {
         { "Status", "Killable" },
     },
     summary = [=[Stitched Defenders are abominations located in Bastion and Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320463,
@@ -15212,7 +14900,7 @@ NS.RegisterNamedMob(165506, {
 -- === END: 165506 ===
 
 -- === ENTRY: 172206 ===
--- generated: c42ecd4794cb
+-- generated: e46ded2d6cd7
 NS.RegisterNamedMob(172206, {
     name = "Sullen Cloudstrider",
     subtitle = "Cloudstrider",
@@ -15228,7 +14916,6 @@ NS.RegisterNamedMob(172206, {
     summary = [=[
         The Sullen Cloudstrider is a cloudstrider found on a floating island underneath Hero's Rest in Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -15242,7 +14929,7 @@ NS.RegisterNamedMob(172206, {
 -- === END: 172206 ===
 
 -- === ENTRY: 172914 ===
--- generated: e1b77554bd05
+-- generated: e46553da6cf7
 NS.RegisterNamedMob(172914, {
     name = "Sybigone the Awakened",
     subtitle = "Kyrian · Forsworn",
@@ -15259,7 +14946,6 @@ NS.RegisterNamedMob(172914, {
     summary = [=[
         Sybigone the Awakened is a kyrian found at the Path of Wisdom in Bastion when A Crisis of Memory (2) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325591,
@@ -15288,7 +14974,7 @@ NS.RegisterNamedMob(172914, {
 -- === END: 172914 ===
 
 -- === ENTRY: 171008 ===
--- generated: e762e780c8e4
+-- generated: dc681cf81c97
 NS.RegisterNamedMob(171008, {
     name = "Unstable Memory",
     subtitle = "Memory",
@@ -15302,7 +14988,6 @@ NS.RegisterNamedMob(171008, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Memory is a memory located in Path of Wisdom in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313189,
@@ -15406,7 +15091,7 @@ NS.RegisterNamedMob(170390, {
 -- === END: 170390 ===
 
 -- === ENTRY: 166872 ===
--- generated: 353205e552d3
+-- generated: b0e7cf55a292
 NS.RegisterNamedMob(166872, {
     name = "Umbral Phalynx",
     subtitle = "Phalynx · Forsworn",
@@ -15422,7 +15107,6 @@ NS.RegisterNamedMob(166872, {
         { "Status", "Destroyable" },
     },
     summary = [=[Umbral Phalynx are phalynx located at the Walk of Recollection in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319775,
@@ -15526,7 +15210,7 @@ NS.RegisterNamedMob(171018, {
 -- === END: 171018 ===
 
 -- === ENTRY: 158290 ===
--- generated: 873de3f89a44
+-- generated: 901b5876a3fe
 NS.RegisterNamedMob(158290, {
     name = "Tezulat the Annihilator",
     subtitle = "Void revenant",
@@ -15544,7 +15228,6 @@ NS.RegisterNamedMob(158290, {
 
         He can only be found when visiting the past.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329710,
@@ -15606,7 +15289,7 @@ NS.RegisterNamedMob(166043, {
 -- === END: 166043 ===
 
 -- === ENTRY: 166935 ===
--- generated: 3464b1136e18
+-- generated: 13392df50de3
 NS.RegisterNamedMob(166935, {
     name = "Undying Soldier",
     subtitle = "Maldraxxi skeleton",
@@ -15621,7 +15304,6 @@ NS.RegisterNamedMob(166935, {
         { "Status", "Killable" },
     },
     summary = [=[Undying Soldiers are Maldraxxi skeletons located at the Temple of Courage in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -15664,7 +15346,7 @@ NS.RegisterNamedMob(166935, {
 -- === END: 166935 ===
 
 -- === ENTRY: 169914 ===
--- generated: ded9e6f7ebf8
+-- generated: 457ba16c5c80
 NS.RegisterNamedMob(169914, {
     name = "Umbrawing Monarch",
     subtitle = "Glimmerfly",
@@ -15680,7 +15362,6 @@ NS.RegisterNamedMob(169914, {
     summary = [=[
         Umbrawing Monarchs are glimmerfliess located in northwestern Bastion, near Transfer Station Ta and at Shrine of the Silver Wind, Terrace of the Collectors, and Steward's Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -15736,7 +15417,7 @@ NS.RegisterNamedMob(167484, {
 -- === END: 167484 ===
 
 -- === ENTRY: 166319 ===
--- generated: 9a20089e1320
+-- generated: c48efa03d908
 NS.RegisterNamedMob(166319, {
     name = "Twisted Voidcaller",
     subtitle = "Voidcaller",
@@ -15752,7 +15433,6 @@ NS.RegisterNamedMob(166319, {
     summary = [=[
         Twisted Voidcallers are voidcallers located in Agthia's Repose in Bastion during the vision of the past.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308172,
@@ -15780,7 +15460,7 @@ NS.RegisterNamedMob(166319, {
 -- === END: 166319 ===
 
 -- === ENTRY: 156331 ===
--- generated: a8eefa7ff598
+-- generated: 91b328b45205
 NS.RegisterNamedMob(156331, {
     name = "Pontifex Tratus",
     subtitle = "Kyrian · Forsworn",
@@ -15795,7 +15475,6 @@ NS.RegisterNamedMob(156331, {
         { "Status", "Killable" },
     },
     summary = [=[Pontifex Tratus is a kyrian found at the Citadel of Loyalty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335030,
@@ -15837,7 +15516,7 @@ NS.RegisterNamedMob(156331, {
 -- === END: 156331 ===
 
 -- === ENTRY: 160881 ===
--- generated: d45ff08eb185
+-- generated: 9425c5594009
 NS.RegisterNamedMob(160881, {
     name = "Trueshot Hurler",
     subtitle = "Kyrian · Forsworn",
@@ -15854,7 +15533,6 @@ NS.RegisterNamedMob(160881, {
     summary = [=[
         Trueshot Hurlers are kyrian who spawn at Sophia's Aria in Bastion during the Vesper Repair: Sophia's Aria event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322193,
@@ -15893,7 +15571,7 @@ NS.RegisterNamedMob(170243, {
 -- === END: 170243 ===
 
 -- === ENTRY: 169618 ===
--- generated: e54e1fc68f9e
+-- generated: f5010c189c2e
 NS.RegisterNamedMob(169618, {
     name = "Umbrawing Glimmerfly",
     subtitle = "Glimmerfly",
@@ -15907,7 +15585,6 @@ NS.RegisterNamedMob(169618, {
         { "Status", "Killable" },
     },
     summary = [=[Umbrawing Glimmerflies are glimmerflies found just west of the Eternal Forge in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319224,
@@ -15930,7 +15607,7 @@ NS.RegisterNamedMob(169618, {
 -- === END: 169618 ===
 
 -- === ENTRY: 170009 ===
--- generated: 1a127e851747
+-- generated: 185552a229b7
 NS.RegisterNamedMob(170009, {
     name = "Unsettled Etherwyrm",
     subtitle = "Etherwyrm",
@@ -15944,7 +15621,6 @@ NS.RegisterNamedMob(170009, {
         { "Status", "Killable" },
     },
     summary = [=[Unsettled Etherwyrms are etherwyrms found at the Forge of the Zephyr in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -15969,7 +15645,7 @@ NS.RegisterNamedMob(170009, {
 -- === END: 170009 ===
 
 -- === ENTRY: 160632 ===
--- generated: 81b4823a73bf
+-- generated: c7d439d563ed
 NS.RegisterNamedMob(160632, {
     name = "Vulpin Stalker",
     subtitle = "Vulpin",
@@ -15984,7 +15660,6 @@ NS.RegisterNamedMob(160632, {
         { "Status", "Killable" },
     },
     summary = [=[Vulpin Stalkers are vulpin located at Kalliope's Rest and the Firstborne's Bounty in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -16003,7 +15678,7 @@ NS.RegisterNamedMob(160632, {
 -- === END: 160632 ===
 
 -- === ENTRY: 166941 ===
--- generated: aac9cb469e85
+-- generated: f00c2d90f5be
 NS.RegisterNamedMob(166941, {
     name = "War Wraith",
     subtitle = "Death elemental · House of Constructs",
@@ -16023,7 +15698,6 @@ NS.RegisterNamedMob(166941, {
 
         Others are encountered by adventure companions in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325832,
@@ -16081,7 +15755,7 @@ NS.RegisterNamedMob(167203, {
 -- === END: 167203 ===
 
 -- === ENTRY: 166317 ===
--- generated: fc246e3b95ee
+-- generated: 6c198769be29
 NS.RegisterNamedMob(166317, {
     name = "Voidbound Commander",
     subtitle = "Voidlord",
@@ -16097,7 +15771,6 @@ NS.RegisterNamedMob(166317, {
     summary = [=[
         Voidbound Commanders are voidlords located in Agthia's Repose in Bastion during the vision of the past.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341208,
@@ -16134,7 +15807,7 @@ NS.RegisterNamedMob(166317, {
 -- === END: 166317 ===
 
 -- === ENTRY: 167078 ===
--- generated: 70d03df56a6f
+-- generated: e6e6653b9e48
 NS.RegisterNamedMob(167078, {
     name = "Wingflayer the Cruel",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -16149,7 +15822,6 @@ NS.RegisterNamedMob(167078, {
         { "Status", "Killable" },
     },
     summary = [=[Wingflayer the Cruel is an abomination located at the Temple of Courage in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -16213,7 +15885,7 @@ NS.RegisterNamedMob(167078, {
 -- === END: 167078 ===
 
 -- === ENTRY: 168638 ===
--- generated: b9da80078b32
+-- generated: 399f20e72e24
 NS.RegisterNamedMob(168638, {
     name = "Wild Cloudracer",
     subtitle = "Cloudrunner",
@@ -16227,7 +15899,6 @@ NS.RegisterNamedMob(168638, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Cloudracers are cloudrunners located in Gleaming Overlook in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -16264,7 +15935,7 @@ NS.RegisterNamedMob(154564, {
 -- === END: 154564 ===
 
 -- === ENTRY: 158179 ===
--- generated: 64fcb1b67c79
+-- generated: 3584ea91311d
 NS.RegisterNamedMob(158179, {
     name = "Vyrm the Ravenous",
     subtitle = "Etherwyrm",
@@ -16281,7 +15952,6 @@ NS.RegisterNamedMob(158179, {
     summary = [=[
         Vyrm the Ravenous is a etherwyrm located in Korinna's Reliquary in Bastion. It appears after the Vesper of Remembrance has been rung.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -16310,7 +15980,7 @@ NS.RegisterNamedMob(158179, {
 -- === END: 158179 ===
 
 -- === ENTRY: 167524 ===
--- generated: a8ae0141efcb
+-- generated: 6068729c8645
 NS.RegisterNamedMob(167524, {
     name = "Valinor",
     subtitle = "Centurion · Forsworn",
@@ -16327,7 +15997,6 @@ NS.RegisterNamedMob(167524, {
     summary = [=[
         Valinor is a colossus world boss located at the Citadel of Loyalty in Bastion while the world quest Valinor, the Light of Eons is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Vent Anima",
@@ -16407,7 +16076,7 @@ NS.RegisterNamedMob(167524, {
 -- === END: 167524 ===
 
 -- === ENTRY: 169099 ===
--- generated: 4418255e1c29
+-- generated: 622a7b02ee57
 NS.RegisterNamedMob(169099, {
     name = "Wild Skymane",
     subtitle = "Cloudrunner",
@@ -16421,7 +16090,6 @@ NS.RegisterNamedMob(169099, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Skymanes are cloudrunners located in central Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -16435,7 +16103,7 @@ NS.RegisterNamedMob(169099, {
 -- === END: 169099 ===
 
 -- === ENTRY: 169966 ===
--- generated: 5a9db005a7a0
+-- generated: 67caeaea3c02
 NS.RegisterNamedMob(169966, {
     name = "Vicebound Peltast",
     subtitle = "Kyrian · Forsworn",
@@ -16450,7 +16118,6 @@ NS.RegisterNamedMob(169966, {
         { "Status", "Killable" },
     },
     summary = [=[Vicebound Peltasts are Forsworn kyrian located at the Temple of Humility in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322143,
@@ -16527,7 +16194,7 @@ NS.RegisterNamedMob(154585, {
 -- === END: 154585 ===
 
 -- === ENTRY: 171513 ===
--- generated: 2f31fcedf18a
+-- generated: ac06260172eb
 NS.RegisterNamedMob(171513, {
     name = "Visk the All-Consuming",
     subtitle = "Devourer",
@@ -16541,7 +16208,6 @@ NS.RegisterNamedMob(171513, {
         { "Status", "Killable" },
     },
     summary = [=[Visk the All-Consuming is a devourer located within a rift at the Temple of Humility in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335370,
@@ -16561,7 +16227,7 @@ NS.RegisterNamedMob(171513, {
 -- === END: 171513 ===
 
 -- === ENTRY: 165068 ===
--- generated: 3309e561e802
+-- generated: cc5c86ef4f6b
 NS.RegisterNamedMob(165068, {
     name = "Withering Etherwyrm",
     subtitle = "Etherwyrm",
@@ -16575,7 +16241,6 @@ NS.RegisterNamedMob(165068, {
         { "Status", "Killable" },
     },
     summary = [=[Withering Etherwyrms are etherwyrms located south of Hero's Rest in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -16589,7 +16254,7 @@ NS.RegisterNamedMob(165068, {
 -- === END: 165068 ===
 
 -- === ENTRY: 158162 ===
--- generated: 4410cd6dd17c
+-- generated: 35673ff93946
 NS.RegisterNamedMob(158162, {
     name = "Vile Oozeling",
     subtitle = "Ooze",
@@ -16605,7 +16270,6 @@ NS.RegisterNamedMob(158162, {
     summary = [=[
         Vile Oozelings are oozelings located at Agthia's Repose in Bastion. They are only found when visiting the past.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329575,
@@ -16648,7 +16312,7 @@ NS.RegisterNamedMob(171668, {
 -- === END: 171668 ===
 
 -- === ENTRY: 160880 ===
--- generated: 1e16537f3f0f
+-- generated: 56b674b9b17a
 NS.RegisterNamedMob(160880, {
     name = "Veiled Soul-Breaker",
     subtitle = "Kyrian · Forsworn",
@@ -16665,7 +16329,6 @@ NS.RegisterNamedMob(160880, {
     summary = [=[
         Veiled Soul-Breakers are kyrian who spawn at Sophia's Overture in Bastion during the Vesper Repair: Sophia's Overture event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Faithful Javelins",
@@ -16678,7 +16341,7 @@ NS.RegisterNamedMob(160880, {
 -- === END: 160880 ===
 
 -- === ENTRY: 170387 ===
--- generated: d70208331c46
+-- generated: 48b51a7b536b
 NS.RegisterNamedMob(170387, {
     name = "Vigilant Etherwyrm",
     subtitle = "Etherwyrm",
@@ -16692,7 +16355,6 @@ NS.RegisterNamedMob(170387, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Etherwyrms are etherwyrms found just south of the Everdawn Commons in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,
@@ -16717,7 +16379,7 @@ NS.RegisterNamedMob(170387, {
 -- === END: 170387 ===
 
 -- === ENTRY: 166120 ===
--- generated: 952ba261d071
+-- generated: 82910b165539
 NS.RegisterNamedMob(166120, {
     name = "Voidbound Defender",
     subtitle = "Kyrian",
@@ -16733,7 +16395,6 @@ NS.RegisterNamedMob(166120, {
     summary = [=[
         Voidbound Defenders are kyrian found at Agthia's Repose in Bastion after ringing the Vesper of History when History of Corruption is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341274,
@@ -16751,7 +16412,7 @@ NS.RegisterNamedMob(166120, {
 -- === END: 166120 ===
 
 -- === ENTRY: 171325 ===
--- generated: 2c487bfc4f9b
+-- generated: 40fe21256ab5
 NS.RegisterNamedMob(171325, {
     name = "Zolramus Sorcerer",
     subtitle = "Maldraxxi necromancer",
@@ -16768,7 +16429,6 @@ NS.RegisterNamedMob(171325, {
     summary = [=[
         Zolramus Sorcerers are Maldraxxi necromancers located in the Temple of Courage in Bastion and the Necrotic Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -16799,7 +16459,7 @@ NS.RegisterNamedMob(171325, {
 -- === END: 171325 ===
 
 -- === ENTRY: 172189 ===
--- generated: f75c59782a8d
+-- generated: 43a0e2dade1f
 NS.RegisterNamedMob(172189, {
     name = "Zealfin",
     subtitle = "Grouper",
@@ -16813,7 +16473,6 @@ NS.RegisterNamedMob(172189, {
         { "Status", "Killable" },
     },
     summary = [=[Zealfins are groupers located in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297837,
@@ -16832,7 +16491,7 @@ NS.RegisterNamedMob(172189, {
 -- === END: 172189 ===
 
 -- === ENTRY: 175914 ===
--- generated: f92a5e9154a0
+-- generated: dee7e96ddc1e
 NS.RegisterNamedMob(175914, {
     name = "Zolramus Gatekeeper",
     subtitle = "Maldraxxi necromancer",
@@ -16846,7 +16505,6 @@ NS.RegisterNamedMob(175914, {
         { "Status", "Killable" },
     },
     summary = [=[Zolramus Gatekeepers are Maldraxxi necromancers located in the Necrotic Wake and Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323347,
@@ -16888,7 +16546,7 @@ NS.RegisterNamedMob(175914, {
 -- === END: 175914 ===
 
 -- === ENTRY: 171040 ===
--- generated: b8f8495aa404
+-- generated: 41379f5855d1
 NS.RegisterNamedMob(171040, {
     name = "Xixin the Ravening",
     subtitle = "Devourer",
@@ -16902,7 +16560,6 @@ NS.RegisterNamedMob(171040, {
         { "Status", "Killable" },
     },
     summary = [=[Xixin the Ravening is a devourer that spawns from a Swelling Tear in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -16936,7 +16593,7 @@ NS.RegisterNamedMob(171040, {
 -- === END: 171040 ===
 
 -- === ENTRY: 160591 ===
--- generated: 98f5e30a2608
+-- generated: f6514a17a01f
 NS.RegisterNamedMob(160591, {
     name = "Young Etherwyrm",
     subtitle = "Etherwyrm",
@@ -16951,7 +16608,6 @@ NS.RegisterNamedMob(160591, {
         { "Status", "Killable" },
     },
     summary = [=[Young Etherwyrms are etherwyrms located at the Small Shrine in Bastion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318181,

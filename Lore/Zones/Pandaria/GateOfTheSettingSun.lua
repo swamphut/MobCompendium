@@ -66,7 +66,7 @@ NS.RegisterNamedMob(56879, {
 -- === END: 56879 ===
 
 -- === ENTRY: 60447 ===
--- generated: 34d8e0258a86
+-- generated: bdacadbc0991
 NS.RegisterNamedMob(60447, {
     name = "Krik'thik Saboteur",
     subtitle = "Mantid · Krik'thik",
@@ -82,7 +82,6 @@ NS.RegisterNamedMob(60447, {
     summary = [=[
         Krik'thik Saboteurs are mantid who are part of the Commander Ri'mok encounter in the Gate of the Setting Sun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bombard",
@@ -97,7 +96,7 @@ NS.RegisterNamedMob(60447, {
 -- === END: 60447 ===
 
 -- === ENTRY: 59794 ===
--- generated: cbdd8fe48a37
+-- generated: 9bb1214df8f7
 NS.RegisterNamedMob(59794, {
     name = "Krik'thik Disruptor",
     subtitle = "Mantid · Krik'thik",
@@ -113,7 +112,6 @@ NS.RegisterNamedMob(59794, {
     summary = [=[
         Krik'thik Disruptors are mantid who are part of the Striker Ga'dok encounter in the Gate of the Setting Sun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acid Bomb",
@@ -170,7 +168,7 @@ NS.RegisterNamedMob(59835, {
 -- === END: 59835 ===
 
 -- === ENTRY: 56589 ===
--- generated: 8adf31b48e0c
+-- generated: 6882f96f6046
 NS.RegisterNamedMob(56589, {
     name = "Striker Ga'dok",
     subtitle = "Mantid",
@@ -184,7 +182,6 @@ NS.RegisterNamedMob(56589, {
         { "Status", "Killable" },
     },
     summary = [=[Striker Ga'dok is the second boss of Gate of the Setting Sun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Prey Time",
@@ -251,7 +248,7 @@ NS.RegisterNamedMob(56589, {
 -- === END: 56589 ===
 
 -- === ENTRY: 56929 ===
--- generated: 533ede5f7d80
+-- generated: 7078e21db864
 NS.RegisterNamedMob(56929, {
     name = "Krik'thik Protectorate",
     subtitle = "Mantid · Krik'thik",
@@ -267,7 +264,6 @@ NS.RegisterNamedMob(56929, {
     summary = [=[
         Krik'thik Protectorates are mantid who are part of the Raigonn encounter in the Gate of the Setting Sun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hive Mind",
@@ -282,7 +278,7 @@ NS.RegisterNamedMob(56929, {
 -- === END: 56929 ===
 
 -- === ENTRY: 56906 ===
--- generated: 0c3cc2a5147a
+-- generated: bdabff028501
 NS.RegisterNamedMob(56906, {
     name = "Saboteur Kip'tilak",
     subtitle = "Mantid",
@@ -296,7 +292,6 @@ NS.RegisterNamedMob(56906, {
         { "Status", "Killable" },
     },
     summary = [=[Saboteur Kip'tilak is the first boss of Gate of the Setting Sun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Explosives",
@@ -392,7 +387,7 @@ NS.RegisterNamedMob(56875, {
 -- === END: 56875 ===
 
 -- === ENTRY: 56636 ===
--- generated: 8e0a18f94eaa
+-- generated: 9701aac5c6bf
 NS.RegisterNamedMob(56636, {
     name = "Commander Ri'mok",
     subtitle = "Mantid",
@@ -406,7 +401,6 @@ NS.RegisterNamedMob(56636, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Ri'mok is the third boss of Gate of the Setting Sun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Viscos Fluid",
@@ -469,7 +463,7 @@ NS.RegisterNamedMob(56636, {
 -- === END: 56636 ===
 
 -- === ENTRY: 56930 ===
--- generated: c3904d868149
+-- generated: 0aacbd2326c6
 NS.RegisterNamedMob(56930, {
     name = "Krik'thik Swarm Bringer",
     subtitle = "Mantid · Krik'thik",
@@ -485,7 +479,6 @@ NS.RegisterNamedMob(56930, {
     summary = [=[
         Krik'thik Swarm Bringers are mantid who take part in the Raigonn encounter in the Gate of the Setting Sun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screeching Swarm",
@@ -500,7 +493,7 @@ NS.RegisterNamedMob(56930, {
 -- === END: 56930 ===
 
 -- === ENTRY: 56912 ===
--- generated: 78a0e50f89e8
+-- generated: e765361427d1
 NS.RegisterNamedMob(56912, {
     name = "Krik'thik Engulfer",
     subtitle = "Mantid · Krik'thik",
@@ -516,7 +509,6 @@ NS.RegisterNamedMob(56912, {
     summary = [=[
         Krik'thik Engulfers are mantid who are part of the Raigonn encounter in the Gate of the Setting Sun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Engulfing Winds",
@@ -531,7 +523,7 @@ NS.RegisterNamedMob(56912, {
 -- === END: 56912 ===
 
 -- === ENTRY: 59801 ===
--- generated: 6bb924dfcabf
+-- generated: 3431f908e2a3
 NS.RegisterNamedMob(59801, {
     name = "Krik'thik Wind Shaper",
     subtitle = "Mantid · Krik'thik",
@@ -546,7 +538,6 @@ NS.RegisterNamedMob(59801, {
         { "Status", "Killable" },
     },
     summary = [=[Krik'thik Wind Shapers are mantid located in the Gate of the Setting Sun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115421,
@@ -565,7 +556,7 @@ NS.RegisterNamedMob(59801, {
 -- === END: 59801 ===
 
 -- === ENTRY: 56876 ===
--- generated: b6736aac0780
+-- generated: 433013a0f8a5
 NS.RegisterNamedMob(56876, {
     name = "Krik'thik Sapper",
     subtitle = "Mantid · Krik'thik",
@@ -580,7 +571,6 @@ NS.RegisterNamedMob(56876, {
         { "Status", "Killable" },
     },
     summary = [=[Krik'thik Sappers are mantid in Gate of the Setting Sun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107094,
@@ -621,7 +611,7 @@ NS.RegisterNamedMob(56890, {
 -- === END: 56890 ===
 
 -- === ENTRY: 59800 ===
--- generated: dfb47e83cb0d
+-- generated: ab52a804f8bc
 NS.RegisterNamedMob(59800, {
     name = "Krik'thik Rager",
     subtitle = "Mantid · Krik'thik",
@@ -636,7 +626,6 @@ NS.RegisterNamedMob(59800, {
         { "Status", "Killable" },
     },
     summary = [=[Krik'thik Ragers are mantid in Gate of the Setting Sun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115430,
@@ -729,7 +718,7 @@ NS.RegisterNamedMob(56877, {
 -- === END: 56877 ===
 
 -- === ENTRY: 56706 ===
--- generated: d8e85ab9774e
+-- generated: 633947a4776f
 NS.RegisterNamedMob(56706, {
     name = "Krik'thik Bombardier",
     subtitle = "Mantid · Krik'thik",
@@ -745,7 +734,6 @@ NS.RegisterNamedMob(56706, {
         { "Status", "Killable" },
     },
     summary = [=[Krik'thik Bombardiers are mantid in Gate of the Setting Sun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106866,

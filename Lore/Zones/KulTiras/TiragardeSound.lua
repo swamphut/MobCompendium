@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 128062 ===
--- generated: fbddf8597b0e
+-- generated: 663b9883b76a
 NS.RegisterNamedMob(128062, {
     name = "Agitated Ice Shardling",
     subtitle = "Unbound elemental",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(128062, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Ice Shardlings are unbound water elementals located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ice Shard",
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(128062, {
 -- === END: 128062 ===
 
 -- === ENTRY: 150465 ===
--- generated: ba44072f12f2
+-- generated: 4d42a19c0f5c
 NS.RegisterNamedMob(150465, {
     name = "Ashvane Worker",
     subtitle = "Human · Ashvane Trading Company",
@@ -50,7 +49,6 @@ NS.RegisterNamedMob(150465, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Workers are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274377,
@@ -101,7 +99,7 @@ NS.RegisterNamedMob(138310, {
 -- === END: 138310 ===
 
 -- === ENTRY: 145555 ===
--- generated: b6beab34f8f5
+-- generated: c8fcb2122170
 NS.RegisterNamedMob(145555, {
     name = "Alliance Footsoldier",
     subtitle = "Human · Stormwind Army",
@@ -117,7 +115,6 @@ NS.RegisterNamedMob(145555, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Footsoldiers are humans located at the Norwington Estate in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273767,
@@ -180,7 +177,7 @@ NS.RegisterNamedMob(145834, {
 -- === END: 145834 ===
 
 -- === ENTRY: 130360 ===
--- generated: cdc306472786
+-- generated: 16a3549cee11
 NS.RegisterNamedMob(130360, {
     name = "Anthemusa",
     subtitle = "Siren",
@@ -196,7 +193,6 @@ NS.RegisterNamedMob(130360, {
     summary = [=[
         Anthemusa is a siren located inside Amora Grotto in Fogcliff Strand in Tiragarde Sound, singing to a trio of Anthemusa's Thralls. The thralls are hostile and will attack the player alongside the siren, but are freed upon her death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263785,
@@ -231,7 +227,7 @@ NS.RegisterNamedMob(130360, {
 -- === END: 130360 ===
 
 -- === ENTRY: 131262 ===
--- generated: b0e89f5d9fa9
+-- generated: df66871604e4
 NS.RegisterNamedMob(131262, {
     name = "Pack Leader Asenya",
     subtitle = "Wolf",
@@ -245,7 +241,6 @@ NS.RegisterNamedMob(131262, {
         { "Status", "Killable" },
     },
     summary = [=[Pack Leader Asenya is a wolf located in the Snowpelt Den in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259880,
@@ -280,7 +275,7 @@ NS.RegisterNamedMob(131262, {
 -- === END: 131262 ===
 
 -- === ENTRY: 7th_legion_gyrocopter ===
--- generated: 8c0fa32d7ff4
+-- generated: 7c6117b854a8
 NS.RegisterNamedMob("7th_legion_gyrocopter", {
     name = "7th Legion Gyrocopter",
     subtitle = "Gyrocopter · 7th Legion",
@@ -296,7 +291,6 @@ NS.RegisterNamedMob("7th_legion_gyrocopter", {
     summary = [=[
         7th Legion Gyrocopters are gyrocopters located in Vol'dun, Nazmir, Stormsong Valley, Zuldazar, and Tiragarde Sound during the Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 290011,
@@ -364,7 +358,7 @@ NS.RegisterNamedMob(145833, {
 -- === END: 145833 ===
 
 -- === ENTRY: 136386 ===
--- generated: 726d728850cf
+-- generated: 14f1b2a2d568
 NS.RegisterNamedMob(136386, {
     name = "Anthemusa's Thrall",
     subtitle = "Human",
@@ -380,7 +374,6 @@ NS.RegisterNamedMob(136386, {
     summary = [=[
         Anthemusa's Thralls are humans located inside Amora Grotto in Tiragarde Sound. Members of Henry Hardwick's crew, they are kept in thrall by Anthemusa. Killing the siren or bringing one of the thralls to 40% health frees them from the enchantment, causing them to turn friendly, run out of the grotto, and despawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245526,
@@ -443,7 +436,7 @@ NS.RegisterNamedMob(145831, {
 -- === END: 145831 ===
 
 -- === ENTRY: 134178 ===
--- generated: c9bfb68db4c4
+-- generated: 709ab4d0c8ba
 NS.RegisterNamedMob(134178, {
     name = "Animated Azerite",
     subtitle = "Azerite elemental",
@@ -458,7 +451,6 @@ NS.RegisterNamedMob(134178, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Azerite are Azerite elementals located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272343,
@@ -483,7 +475,7 @@ NS.RegisterNamedMob(134178, {
 -- === END: 134178 ===
 
 -- === ENTRY: 123192 ===
--- generated: 51a50536b6eb
+-- generated: 2fa6be7b8eb6
 NS.RegisterNamedMob(123192, {
     name = "Alluring Siren",
     subtitle = "Siren",
@@ -499,7 +491,6 @@ NS.RegisterNamedMob(123192, {
     summary = [=[
         Alluring Sirens are sirens located in Fogcliff Strand in Tiragarde Sound, either flying around the area or hovering in place and singing to Enthralled Sailors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255597,
@@ -522,7 +513,7 @@ NS.RegisterNamedMob(123192, {
 -- === END: 123192 ===
 
 -- === ENTRY: 128591 ===
--- generated: f048d2d43cc2
+-- generated: 9260b70b570e
 NS.RegisterNamedMob(128591, {
     name = "Angered Revenant",
     subtitle = "Drust construct",
@@ -536,7 +527,6 @@ NS.RegisterNamedMob(128591, {
         { "Status", "Killable" },
     },
     summary = [=[Angered Revenants are Drust constructs located in Gol Thovas in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258155,
@@ -555,7 +545,7 @@ NS.RegisterNamedMob(128591, {
 -- === END: 128591 ===
 
 -- === ENTRY: 128285 ===
--- generated: 78c7243d1ba6
+-- generated: 1fba91a209e5
 NS.RegisterNamedMob(128285, {
     name = "Ancient Protector (Tiragarde Sound)",
     subtitle = "Drust construct",
@@ -569,7 +559,6 @@ NS.RegisterNamedMob(128285, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Protectors are Drust constructs located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258155,
@@ -587,7 +576,7 @@ NS.RegisterNamedMob(128285, {
 -- === END: 128285 ===
 
 -- === ENTRY: 136385 ===
--- generated: 9e20d2d53231
+-- generated: 41fbcfb3d7d9
 NS.RegisterNamedMob(136385, {
     name = "Azurethos",
     subtitle = "Teroclaw",
@@ -603,7 +592,6 @@ NS.RegisterNamedMob(136385, {
     summary = [=[
         Azurethos ( ) is a teroclaw world boss located at the top of the Splinterbark Roost in Tiragarde Sound while the world quest The Winged Typhoon is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274840,
@@ -656,7 +644,7 @@ NS.RegisterNamedMob(136385, {
 -- === END: 136385 ===
 
 -- === ENTRY: 125960 ===
--- generated: d16ed3b91908
+-- generated: 2b7cfc4fff36
 NS.RegisterNamedMob(125960, {
     name = "Overseer Bates",
     subtitle = "Human",
@@ -670,7 +658,6 @@ NS.RegisterNamedMob(125960, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Bates is a human located at Anglepoint Packing District in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260273,
@@ -694,7 +681,7 @@ NS.RegisterNamedMob(125960, {
 -- === END: 125960 ===
 
 -- === ENTRY: 139145 ===
--- generated: d9e3c3fb525f
+-- generated: e4ef18a0fec3
 NS.RegisterNamedMob(139145, {
     name = "Blackthorne",
     subtitle = "Ravager wasp",
@@ -708,7 +695,6 @@ NS.RegisterNamedMob(139145, {
         { "Status", "Killable" },
     },
     summary = [=[Blackthorne is a ravager wasp vignette located in Deathmist Hills in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167130,
@@ -764,7 +750,7 @@ NS.RegisterNamedMob(126640, {
 -- === END: 126640 ===
 
 -- === ENTRY: 132104 ===
--- generated: e472945a250e
+-- generated: 24f3958bf4ee
 NS.RegisterNamedMob(132104, {
     name = "Blackpowder Smuggler",
     subtitle = "Human",
@@ -780,7 +766,6 @@ NS.RegisterNamedMob(132104, {
     summary = [=[
         Blackpowder Smuggler is a human who appears after interacting with Smuggler's Cache alongside Captain Wintersail and a Wavecaller Smuggler in a cave in Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255627,
@@ -801,7 +786,7 @@ NS.RegisterNamedMob(132104, {
 -- === END: 132104 ===
 
 -- === ENTRY: 128302 ===
--- generated: 0bce73f17473
+-- generated: 4fdc514b43d3
 NS.RegisterNamedMob(128302, {
     name = "Awakened Guardian",
     subtitle = "Drust construct",
@@ -815,7 +800,6 @@ NS.RegisterNamedMob(128302, {
         { "Status", "Killable" },
     },
     summary = [=[Awakened Guardians are Drust constructs located in Gol Thovas in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258188,
@@ -838,7 +822,7 @@ NS.RegisterNamedMob(128302, {
 -- === END: 128302 ===
 
 -- === ENTRY: 132086 ===
--- generated: 46888346e8f4
+-- generated: 6254a3a0ec8d
 NS.RegisterNamedMob(132086, {
     name = "Black-Eyed Bart",
     subtitle = "Human",
@@ -854,7 +838,6 @@ NS.RegisterNamedMob(132086, {
     summary = [=[
         Black-Eyed Bart is a human located at Daelin's Gate in Tiragarde Sound. He imprisoned several individuals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277491,
@@ -891,7 +874,7 @@ NS.RegisterNamedMob(132086, {
 -- === END: 132086 ===
 
 -- === ENTRY: blacktooth_brute ===
--- generated: 0677585e9401
+-- generated: f318c5d06e3a
 NS.RegisterNamedMob("blacktooth_brute", {
     name = "Blacktooth Brute",
     subtitle = "Human · Blacktooth Brawlers",
@@ -906,7 +889,6 @@ NS.RegisterNamedMob("blacktooth_brute", {
         { "Status", "Killable" },
     },
     summary = [=[Blacktooth Brutes are humans located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272098,
@@ -939,7 +921,7 @@ NS.RegisterNamedMob("blacktooth_brute", {
 -- === END: blacktooth_brute ===
 
 -- === ENTRY: 128676 ===
--- generated: cb9c8232a3c0
+-- generated: c4abd4265487
 NS.RegisterNamedMob(128676, {
     name = "Barbtail Stingray",
     subtitle = "Ray",
@@ -953,7 +935,6 @@ NS.RegisterNamedMob(128676, {
         { "Status", "Killable" },
     },
     summary = [=[Barbtail Stingrays are rays located at Anglepoint Wharf in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277248,
@@ -971,7 +952,7 @@ NS.RegisterNamedMob(128676, {
 -- === END: 128676 ===
 
 -- === ENTRY: 132068 ===
--- generated: c53d9b97b8cd
+-- generated: 58c3c3f5cdbc
 NS.RegisterNamedMob(132068, {
     name = "Bashmu",
     subtitle = "Hydra",
@@ -987,7 +968,6 @@ NS.RegisterNamedMob(132068, {
     summary = [=[
         Bashmu is a hydra located in the Krakenbane Cove in Tiragarde Sound. The hydra is cornered by two Outrigger Hunters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164913,
@@ -1050,7 +1030,7 @@ NS.RegisterNamedMob(132068, {
 -- === END: 132068 ===
 
 -- === ENTRY: 123712 ===
--- generated: bc3c168a7fdd
+-- generated: f4e2fbb1590d
 NS.RegisterNamedMob(123712, {
     name = "Azerite Gorger",
     subtitle = "Shale spider",
@@ -1064,7 +1044,6 @@ NS.RegisterNamedMob(123712, {
         { "Status", "Killable" },
     },
     summary = [=[Azerite Gorgers are Azerite shale spiders located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -1085,7 +1064,7 @@ NS.RegisterNamedMob(123712, {
 -- === END: 123712 ===
 
 -- === ENTRY: 145923 ===
--- generated: d5d9b340b0f8
+-- generated: db0220d3bca5
 NS.RegisterNamedMob(145923, {
     name = "Azerite Tank",
     subtitle = "War machine",
@@ -1102,7 +1081,6 @@ NS.RegisterNamedMob(145923, {
     summary = [=[
         Azerite Tank is an Alliance war machine operated by Lieutenant Cole at the Norwington Estate in Tiragarde Sound. It was destroyed by the Horde when they invaded the estate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286388,
@@ -1118,7 +1096,7 @@ NS.RegisterNamedMob(145923, {
 -- === END: 145923 ===
 
 -- === ENTRY: 129857 ===
--- generated: e7124a9a9968
+-- generated: 7f75ef499cd9
 NS.RegisterNamedMob(129857, {
     name = "Blacktooth Bloodhound",
     subtitle = "Mastiff · Blacktooth Brawlers",
@@ -1133,7 +1111,6 @@ NS.RegisterNamedMob(129857, {
         { "Status", "Killable" },
     },
     summary = [=[Blacktooth Bloodhounds are mastiffs located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -1147,7 +1124,7 @@ NS.RegisterNamedMob(129857, {
 -- === END: 129857 ===
 
 -- === ENTRY: 138226 ===
--- generated: 1e0fae3e2a0b
+-- generated: c86a99a58205
 NS.RegisterNamedMob(138226, {
     name = "Tidesage Bankson",
     subtitle = "Human · Tidesages",
@@ -1162,7 +1139,6 @@ NS.RegisterNamedMob(138226, {
         { "Status", "Killable" },
     },
     summary = [=[Tidesage Bankson is a human located in the Umber Shore in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277608,
@@ -1192,7 +1168,7 @@ NS.RegisterNamedMob(138226, {
 -- === END: 138226 ===
 
 -- === ENTRY: 129181 ===
--- generated: 3219ade7d679
+-- generated: d2f8f6ce2d2e
 NS.RegisterNamedMob(129181, {
     name = "Barman Bill",
     subtitle = "Human",
@@ -1206,7 +1182,6 @@ NS.RegisterNamedMob(129181, {
         { "Status", "Killable" },
     },
     summary = [=[Barman Bill is a human located in Freehold in Tiragarde Sound. He runs the Parrley Pub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264401,
@@ -1266,7 +1241,7 @@ NS.RegisterNamedMob(129052, {
 -- === END: 129052 ===
 
 -- === ENTRY: 139161 ===
--- generated: b694401600ed
+-- generated: 222327c10ce5
 NS.RegisterNamedMob(139161, {
     name = "Brinefang Tidestalker",
     subtitle = "Saurolisk",
@@ -1281,7 +1256,6 @@ NS.RegisterNamedMob(139161, {
     summary = [=[
         Brinefang Tidestalkers are saurolisks located at Umber Shore in Tiragarde Sound. Here they feast on Scuttlestep Crabs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219167,
@@ -1297,7 +1271,7 @@ NS.RegisterNamedMob(139161, {
 -- === END: 139161 ===
 
 -- === ENTRY: 131462 ===
--- generated: 1dbed59524e1
+-- generated: 24ac2758b3b7
 NS.RegisterNamedMob(131462, {
     name = "Blacktooth Guzzler",
     subtitle = "Dwarf · Blacktooth Brawlers",
@@ -1312,7 +1286,6 @@ NS.RegisterNamedMob(131462, {
         { "Status", "Killable" },
     },
     summary = [=[Blacktooth Guzzlers are dwarves located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279060,
@@ -1333,7 +1306,7 @@ NS.RegisterNamedMob(131462, {
 -- === END: 131462 ===
 
 -- === ENTRY: 129398 ===
--- generated: 2ae60f62fcdd
+-- generated: cc15ae75bcfb
 NS.RegisterNamedMob(129398, {
     name = "Brawr",
     subtitle = "Drust construct",
@@ -1347,7 +1320,6 @@ NS.RegisterNamedMob(129398, {
         { "Status", "Killable" },
     },
     summary = [=[Brawr is a Drust construct located in the Westwind Weald in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258188,
@@ -1365,7 +1337,7 @@ NS.RegisterNamedMob(129398, {
 -- === END: 129398 ===
 
 -- === ENTRY: 129097 ===
--- generated: c4103bbfbed8
+-- generated: f21de7701719
 NS.RegisterNamedMob(129097, {
     name = "Blacktooth Scrapper",
     subtitle = "Dwarf · Blacktooth Brawlers",
@@ -1381,7 +1353,6 @@ NS.RegisterNamedMob(129097, {
         { "Status", "Killable" },
     },
     summary = [=[Blacktooth Scrappers are dwarves located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271291,
@@ -1421,7 +1392,7 @@ NS.RegisterNamedMob(139162, {
 -- === END: 139162 ===
 
 -- === ENTRY: 129252 ===
--- generated: 413387aece5b
+-- generated: 27d43e896128
 NS.RegisterNamedMob(129252, {
     name = "Brinescale Gladiator",
     subtitle = "Saurok · Bilge Rats, Brinescale",
@@ -1437,7 +1408,6 @@ NS.RegisterNamedMob(129252, {
         { "Status", "Killable" },
     },
     summary = [=[Brinescale Gladiators are saurok located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -1483,7 +1453,7 @@ NS.RegisterNamedMob(136948, {
 -- === END: 136948 ===
 
 -- === ENTRY: 131229 ===
--- generated: 66d4278006d6
+-- generated: 59dffdcfd988
 NS.RegisterNamedMob(131229, {
     name = "Bonescrape Scavenger",
     subtitle = "Vulture",
@@ -1499,7 +1469,6 @@ NS.RegisterNamedMob(131229, {
     summary = [=[
         Bonescrape Scavengers are vultures located at Westwind Weald and northeast of Boralus in Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259873,
@@ -1537,7 +1506,7 @@ NS.RegisterNamedMob(137369, {
 -- === END: 137369 ===
 
 -- === ENTRY: 142892 ===
--- generated: 95980beb7cce
+-- generated: ee3493205a9e
 NS.RegisterNamedMob(142892, {
     name = "Blacktooth Knuckleduster",
     subtitle = "Human · Blacktooth Brawlers",
@@ -1553,7 +1522,6 @@ NS.RegisterNamedMob(142892, {
         { "Status", "Killable" },
     },
     summary = [=[Blacktooth Knuckledusters are humans located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277295,
@@ -1592,7 +1560,7 @@ NS.RegisterNamedMob(142892, {
 -- === END: 142892 ===
 
 -- === ENTRY: 125475 ===
--- generated: e6705a058164
+-- generated: 22fae6d7ea74
 NS.RegisterNamedMob(125475, {
     name = "Boneface the Giant",
     subtitle = "Trogg",
@@ -1606,7 +1574,6 @@ NS.RegisterNamedMob(125475, {
         { "Status", "Killable" },
     },
     summary = [=[Boneface the Giant is a trogg located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259532,
@@ -1639,7 +1606,7 @@ NS.RegisterNamedMob(125475, {
 -- === END: 125475 ===
 
 -- === ENTRY: 136901 ===
--- generated: 19350c47320b
+-- generated: 6321fc1af496
 NS.RegisterNamedMob(136901, {
     name = "Brinefang Saurolisk",
     subtitle = "Saurolisk",
@@ -1653,7 +1620,6 @@ NS.RegisterNamedMob(136901, {
         { "Status", "Killable" },
     },
     summary = [=[Brinefang Saurolisks are saurolisks located at Greystone Relief in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259519,
@@ -1695,7 +1661,7 @@ NS.RegisterNamedMob(140612, {
 -- === END: 140612 ===
 
 -- === ENTRY: 137157 ===
--- generated: 546d95c2cbb6
+-- generated: f0b517f8de7d
 NS.RegisterNamedMob(137157, {
     name = "Bound Elemental (Tiragarde Sound)",
     subtitle = "Water elemental",
@@ -1709,7 +1675,6 @@ NS.RegisterNamedMob(137157, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Elemental is a water elemental located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277218,
@@ -1725,7 +1690,7 @@ NS.RegisterNamedMob(137157, {
 -- === END: 137157 ===
 
 -- === ENTRY: 128994 ===
--- generated: 240377d03741
+-- generated: 891e6e3f0159
 NS.RegisterNamedMob(128994, {
     name = "Bristleback Horker",
     subtitle = "Quilboar · Bilge Rats, Bristleback tribe",
@@ -1741,7 +1706,6 @@ NS.RegisterNamedMob(128994, {
         { "Status", "Killable" },
     },
     summary = [=[Bristleback Horkers are quilboar located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270295,
@@ -1771,7 +1735,7 @@ NS.RegisterNamedMob(128994, {
 -- === END: 128994 ===
 
 -- === ENTRY: 138299 ===
--- generated: c2ccaf052a75
+-- generated: 716321caae31
 NS.RegisterNamedMob(138299, {
     name = "Bloodmaw",
     subtitle = "Hydra",
@@ -1785,7 +1749,6 @@ NS.RegisterNamedMob(138299, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaw is a hydra located in Driftwood Shore in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164783,
@@ -1831,7 +1794,7 @@ NS.RegisterNamedMob(138299, {
 -- === END: 138299 ===
 
 -- === ENTRY: 145203 ===
--- generated: 5e0b187d951e
+-- generated: e12725d91c28
 NS.RegisterNamedMob(145203, {
     name = "Blighted Lichenjaw",
     subtitle = "Saurolisk",
@@ -1845,7 +1808,6 @@ NS.RegisterNamedMob(145203, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Lichenjaws are saurolisks located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219167,
@@ -1865,7 +1827,7 @@ NS.RegisterNamedMob(145203, {
 -- === END: 145203 ===
 
 -- === ENTRY: 145159 ===
--- generated: 941ab2bb3913
+-- generated: a40aa92316f7
 NS.RegisterNamedMob(145159, {
     name = "Blight Horror",
     subtitle = "Plague eruptor",
@@ -1881,7 +1843,6 @@ NS.RegisterNamedMob(145159, {
     summary = [=[
         Blight Horrors are plague eruptors found just west of the Ashvane Foundry in Tiragarde Sound during Faction Assaults when Blight and Sound is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279370,
@@ -1905,7 +1866,7 @@ NS.RegisterNamedMob(145159, {
 -- === END: 145159 ===
 
 -- === ENTRY: 127800 ===
--- generated: b7f850be42d4
+-- generated: 0c28537663a5
 NS.RegisterNamedMob(127800, {
     name = "Chartusk",
     subtitle = "Boar",
@@ -1919,7 +1880,6 @@ NS.RegisterNamedMob(127800, {
         { "Status", "Killable" },
     },
     summary = [=[Chartusk is a boar located in Splinterbark Roost in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259160,
@@ -1944,7 +1904,7 @@ NS.RegisterNamedMob(127800, {
 -- === END: 127800 ===
 
 -- === ENTRY: 141808 ===
--- generated: 16429f5f541a
+-- generated: c18d24495bb1
 NS.RegisterNamedMob(141808, {
     name = "General Cadarin",
     subtitle = "Human",
@@ -1960,7 +1920,6 @@ NS.RegisterNamedMob(141808, {
     summary = [=[
         General Cadarin is a human that arrived to the Horde-allied Plunder Harbor in Tiragarde Sound to demand the body of Derek Proudmoore. He caught Marshal M. Valentine and demanded an exchange of Derek for Valentine which Nathanos Blightcaller refused. Cadarin thus executed Valentine and Nathanos sent the Horde adventurer to kill the general. Lilian Voss also assisted in the attack against Cadarin, killing him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280320,
@@ -1997,7 +1956,7 @@ NS.RegisterNamedMob(141808, {
 -- === END: 141808 ===
 
 -- === ENTRY: 140604 ===
--- generated: ab9d6652f021
+-- generated: 31dac8e56ab3
 NS.RegisterNamedMob(140604, {
     name = "Coastal Trapfang",
     subtitle = "Eel",
@@ -2010,7 +1969,6 @@ NS.RegisterNamedMob(140604, {
         { "Location", "Umber Shore, Tiragarde Sound" },
     },
     summary = [=[Coastal Trapfangs are eels located on the Umber Shore in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -2034,7 +1992,7 @@ NS.RegisterNamedMob(140604, {
 -- === END: 140604 ===
 
 -- === ENTRY: 133399 ===
--- generated: 6cc7483fca2e
+-- generated: fd6684220f33
 NS.RegisterNamedMob(133399, {
     name = "Company Fusilier",
     subtitle = "Human · Ashvane Trading Company",
@@ -2050,7 +2008,6 @@ NS.RegisterNamedMob(133399, {
         { "Status", "Killable" },
     },
     summary = [=[Foundry Fusiliers are humans located in Ashvane Foundry in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hand Cannon",
@@ -2094,7 +2051,7 @@ NS.RegisterNamedMob(133399, {
 -- === END: 133399 ===
 
 -- === ENTRY: 133406 ===
--- generated: 92955036a24f
+-- generated: fd70ee3c628d
 NS.RegisterNamedMob(133406, {
     name = "Bubbling Azerite (Tiragarde Sound)",
     subtitle = "Azerite elemental",
@@ -2108,7 +2065,6 @@ NS.RegisterNamedMob(133406, {
         { "Status", "Killable" },
     },
     summary = [=[Bubbling Azerite are Azerite elemental oozelings located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272342,
@@ -2126,7 +2082,7 @@ NS.RegisterNamedMob(133406, {
 -- === END: 133406 ===
 
 -- === ENTRY: 150454 ===
--- generated: c03009d5cdc5
+-- generated: 4f1f99f0a9e8
 NS.RegisterNamedMob(150454, {
     name = "Apothecary Burch",
     subtitle = "Forsaken · Forsaken navy, Forsaken kingdom",
@@ -2141,7 +2097,6 @@ NS.RegisterNamedMob(150454, {
         { "Status", "Killable" },
     },
     summary = [=[Apothecary Burch is a Forsaken located on the Swift Vengeance in Tiragarde Sound. He has a journal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294872,
@@ -2197,7 +2152,7 @@ NS.RegisterNamedMob(126434, {
 -- === END: 126434 ===
 
 -- === ENTRY: 131447 ===
--- generated: 5823c82119b8
+-- generated: 97916294ebf3
 NS.RegisterNamedMob(131447, {
     name = "Bristleback Pounder",
     subtitle = "Quilboar · Bilge Rats, Bristleback tribe",
@@ -2212,7 +2167,6 @@ NS.RegisterNamedMob(131447, {
         { "Status", "Killable" },
     },
     summary = [=[Bristleback Pounders are quilboar located in Daelin's Gate in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -2260,7 +2214,7 @@ NS.RegisterNamedMob(141873, {
 -- === END: 141873 ===
 
 -- === ENTRY: 133327 ===
--- generated: b0b218c9601a
+-- generated: 7d029282f240
 NS.RegisterNamedMob(133327, {
     name = "Company Enforcer",
     subtitle = "Human · Ashvane Trading Company",
@@ -2276,7 +2230,6 @@ NS.RegisterNamedMob(133327, {
         { "Status", "Killable" },
     },
     summary = [=[Foundry Workers are humans located in Ashvane Foundry in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enforcing Strike",
@@ -2320,7 +2273,7 @@ NS.RegisterNamedMob(133327, {
 -- === END: 133327 ===
 
 -- === ENTRY: 126438 ===
--- generated: 956241192dc0
+-- generated: dbe2d750d893
 NS.RegisterNamedMob(126438, {
     name = "Charmed Sailor",
     subtitle = "Human",
@@ -2337,7 +2290,6 @@ NS.RegisterNamedMob(126438, {
     summary = [=[
         Charmed Sailors are humans located in the Wailing Tideway in Tiragarde Sound. They are kept in thrall by the song of the Wailing Sirens—some sirens sing to a single sailor in place, while others lead groups of them around the area. During Lured and Allured, a small group is held in thrall by Lugeia alongside Flynn Fairwind. Killing the controlling siren frees the sailor(s), causing them to turn friendly, run away, and despawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264010,
@@ -2366,7 +2318,7 @@ NS.RegisterNamedMob(126438, {
 -- === END: 126438 ===
 
 -- === ENTRY: lieutenant_cole ===
--- generated: 7a7497d006ae
+-- generated: 1a0639c653c5
 NS.RegisterNamedMob("lieutenant_cole", {
     name = "Lieutenant Cole",
     subtitle = "Human · Kul Tiras",
@@ -2383,7 +2335,6 @@ NS.RegisterNamedMob("lieutenant_cole", {
     summary = [=[
         Lieutenant Cole is a human operating the Azerite Tank at the Norwington Estate in Tiragarde Sound. He was killed by Rexxar, Thomas Zelling, and the Horde adventurer when they invaded the estate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97933,
@@ -2432,7 +2383,7 @@ NS.RegisterNamedMob("lieutenant_cole", {
 -- === END: lieutenant_cole ===
 
 -- === ENTRY: 134212 ===
--- generated: 286eb0d66e72
+-- generated: c4ad46fd39f4
 NS.RegisterNamedMob(134212, {
     name = "Earthshaper Brugaw",
     subtitle = "Trogg · Grimestone",
@@ -2447,7 +2398,6 @@ NS.RegisterNamedMob(134212, {
         { "Status", "Killable" },
     },
     summary = [=[Earthshaper Brugaw is a trogg located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257181,
@@ -2483,7 +2433,7 @@ NS.RegisterNamedMob(134212, {
 -- === END: 134212 ===
 
 -- === ENTRY: 141107 ===
--- generated: 3e26e0054087
+-- generated: 581e51da88c1
 NS.RegisterNamedMob(141107, {
     name = "Burnsy the Blade",
     subtitle = "Human · Cutwater Corsairs",
@@ -2500,7 +2450,6 @@ NS.RegisterNamedMob(141107, {
     summary = [=[
         Burnsy the Blade is a human located just south of the Thirsty Otter by the Old Drust Road in Tiragarde Sound. He is dropped off at the landing by a Landing Boat sailed by Irontide Pillagers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274421,
@@ -2523,7 +2472,7 @@ NS.RegisterNamedMob(141107, {
 -- === END: 141107 ===
 
 -- === ENTRY: 143190 ===
--- generated: 95a442659f16
+-- generated: 90fe7de8c587
 NS.RegisterNamedMob(143190, {
     name = "Cannonball Jelly",
     subtitle = "Helsquid",
@@ -2537,7 +2486,6 @@ NS.RegisterNamedMob(143190, {
         { "Status", "Killable" },
     },
     summary = [=[Cannonball Jellies are helsquids located in the central waters of Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270005,
@@ -2551,7 +2499,7 @@ NS.RegisterNamedMob(143190, {
 -- === END: 143190 ===
 
 -- === ENTRY: 123268 ===
--- generated: c4cd78af6d72
+-- generated: c24396e6ab6f
 NS.RegisterNamedMob(123268, {
     name = "Coastal Thrashneck",
     subtitle = "Threshadon",
@@ -2565,7 +2513,6 @@ NS.RegisterNamedMob(123268, {
         { "Status", "Killable" },
     },
     summary = [=[The Coastal Thrashneck is a threshadon found off the coast in far northwestern Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270598,
@@ -2579,7 +2526,7 @@ NS.RegisterNamedMob(123268, {
 -- === END: 123268 ===
 
 -- === ENTRY: 128286 ===
--- generated: c8feaa297b6d
+-- generated: d4d4bf680a42
 NS.RegisterNamedMob(128286, {
     name = "Cursed Raider",
     subtitle = "Skeleton",
@@ -2595,7 +2542,6 @@ NS.RegisterNamedMob(128286, {
     summary = [=[
         Cursed Raiders are skeletons located in Gol Thovas in Tiragarde Sound. After using the Repurposed Gilnean Staff on them, they turn into Purified Raiders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258162,
@@ -2617,7 +2563,7 @@ NS.RegisterNamedMob(128286, {
 -- === END: 128286 ===
 
 -- === ENTRY: 138171 ===
--- generated: a18283077195
+-- generated: 5b692a5b3f49
 NS.RegisterNamedMob(138171, {
     name = "Company Worker",
     subtitle = "Human · Ashvane Trading Company",
@@ -2632,7 +2578,6 @@ NS.RegisterNamedMob(138171, {
         { "Status", "Killable" },
     },
     summary = [=[Company Workers are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spellstrike",
@@ -2700,7 +2645,7 @@ NS.RegisterNamedMob(126285, {
 -- === END: 126285 ===
 
 -- === ENTRY: 129067 ===
--- generated: 50648fc2fc67
+-- generated: 2cb169fa5048
 NS.RegisterNamedMob(129067, {
     name = "Cutwater Card Shark",
     subtitle = "Human · Cutwater Corsairs",
@@ -2717,7 +2662,6 @@ NS.RegisterNamedMob(129067, {
     summary = [=[
         Cutwater Card Sharks are humans located in Freehold in Tiragarde Sound. They are playing Hearthstone. One of them has three cards on their side of the board: Patches the Pirate, One-Eyed Cheat and a face down Trap Card. Another sits with a Stacked Deck.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280487,
@@ -2738,7 +2682,7 @@ NS.RegisterNamedMob(129067, {
 -- === END: 129067 ===
 
 -- === ENTRY: 137152 ===
--- generated: 51f67d158a6e
+-- generated: 8b466d8f4244
 NS.RegisterNamedMob(137152, {
     name = "Company Watchdog",
     subtitle = "Mastiff · Ashvane Trading Company",
@@ -2753,7 +2697,6 @@ NS.RegisterNamedMob(137152, {
         { "Status", "Killable" },
     },
     summary = [=[Company Watchdogs are mastiffs located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33912,
@@ -2775,7 +2718,7 @@ NS.RegisterNamedMob(137152, {
 -- === END: 137152 ===
 
 -- === ENTRY: 129030 ===
--- generated: 056a777c1ac0
+-- generated: f1180e6cb31a
 NS.RegisterNamedMob(129030, {
     name = "Cutwater Scoundrel",
     subtitle = "Human · Cutwater Corsairs",
@@ -2790,7 +2733,6 @@ NS.RegisterNamedMob(129030, {
         { "Status", "Killable" },
     },
     summary = [=[Cutwater Scoundrels are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274377,
@@ -2816,7 +2758,7 @@ NS.RegisterNamedMob(129030, {
 -- === END: 129030 ===
 
 -- === ENTRY: 125961 ===
--- generated: 8e8ac63027b9
+-- generated: 37fa9d3f5ad5
 NS.RegisterNamedMob(125961, {
     name = "Brother Conway",
     subtitle = "Human · Tidesages",
@@ -2832,7 +2774,6 @@ NS.RegisterNamedMob(125961, {
         { "Status", "Killable" },
     },
     summary = [=[Brother Conway is a human located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nether Storm",
@@ -2853,7 +2794,7 @@ NS.RegisterNamedMob(125961, {
 -- === END: 125961 ===
 
 -- === ENTRY: 133600 ===
--- generated: 85b42d13701a
+-- generated: 3375ea8f2747
 NS.RegisterNamedMob(133600, {
     name = "Cutwater Sharpeye",
     subtitle = "Human · Cutwater Corsairs",
@@ -2870,7 +2811,6 @@ NS.RegisterNamedMob(133600, {
     summary = [=[
         Cutwater Sharpeyes are humans located at Winterdeep Basin in Tiragarde Sound. They can see through stealth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Experienced Lookout",
@@ -2883,7 +2823,7 @@ NS.RegisterNamedMob(133600, {
 -- === END: 133600 ===
 
 -- === ENTRY: 131365 ===
--- generated: db256f0f1132
+-- generated: d2febe725d04
 NS.RegisterNamedMob(131365, {
     name = "Coppertooth Prowler",
     subtitle = "Wolf",
@@ -2897,7 +2837,6 @@ NS.RegisterNamedMob(131365, {
         { "Status", "Killable" },
     },
     summary = [=[Coppertooth Prowlers are wolves located in the Rockskip Woodlands in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258147,
@@ -2913,7 +2852,7 @@ NS.RegisterNamedMob(131365, {
 -- === END: 131365 ===
 
 -- === ENTRY: 133851 ===
--- generated: 898f12b88660
+-- generated: 050c436c427d
 NS.RegisterNamedMob(133851, {
     name = "Cutwater Knife Juggler",
     subtitle = "Gnome · Cutwater Corsairs",
@@ -2931,7 +2870,6 @@ NS.RegisterNamedMob(133851, {
     summary = [=[
         Cutwater Knife Jugglers are gnomes located at Winterdeep Basin and in Freehold in Tiragarde Sound. Some of them can be seen playing dice.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278092,
@@ -2973,7 +2911,7 @@ NS.RegisterNamedMob(133851, {
 -- === END: 133851 ===
 
 -- === ENTRY: cutwater_reaver ===
--- generated: c0ae919e548d
+-- generated: 60826092f897
 NS.RegisterNamedMob("cutwater_reaver", {
     name = "Cutwater Reaver",
     subtitle = "Human · Cutwater Corsairs",
@@ -2988,7 +2926,6 @@ NS.RegisterNamedMob("cutwater_reaver", {
         { "Status", "Killable" },
     },
     summary = [=[Cutwater Reavers are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270697,
@@ -3027,7 +2964,7 @@ NS.RegisterNamedMob("cutwater_reaver", {
 -- === END: cutwater_reaver ===
 
 -- === ENTRY: 143928 ===
--- generated: fe7ae95cfaba
+-- generated: 0a91ad13f716
 NS.RegisterNamedMob(143928, {
     name = "Cursed Snapclaw",
     subtitle = "Crab",
@@ -3043,7 +2980,6 @@ NS.RegisterNamedMob(143928, {
     summary = [=[
         Cursed Snapclaws are cursed crabs located on the western shore of Daelin's Gate in Tiragarde Sound, next to the border with Drustvar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256069,
@@ -3062,7 +2998,7 @@ NS.RegisterNamedMob(143928, {
 -- === END: 143928 ===
 
 -- === ENTRY: 129025 ===
--- generated: 03108e0b2287
+-- generated: 52ffae14e689
 NS.RegisterNamedMob(129025, {
     name = "Cutwater Duelist",
     subtitle = "Human · Cutwater Corsairs",
@@ -3078,7 +3014,6 @@ NS.RegisterNamedMob(129025, {
         { "Status", "Killable" },
     },
     summary = [=[Cutwater Duelists are humans located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269996,
@@ -3114,7 +3049,7 @@ NS.RegisterNamedMob(129025, {
 -- === END: 129025 ===
 
 -- === ENTRY: 141113 ===
--- generated: bb94bf12709e
+-- generated: 80ff8e615aea
 NS.RegisterNamedMob(141113, {
     name = "Skullcrusher Cotner",
     subtitle = "Human · Blacktooth Brawlers",
@@ -3129,7 +3064,6 @@ NS.RegisterNamedMob(141113, {
         { "Status", "Killable" },
     },
     summary = [=[Skullcrusher Cotner is a human located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257517,
@@ -3152,7 +3086,7 @@ NS.RegisterNamedMob(141113, {
 -- === END: 141113 ===
 
 -- === ENTRY: 126455 ===
--- generated: a9d0ae031489
+-- generated: f4b327fbf7c3
 NS.RegisterNamedMob(126455, {
     name = "Cragbound Fox",
     subtitle = "Fox",
@@ -3166,7 +3100,6 @@ NS.RegisterNamedMob(126455, {
         { "Status", "Killable" },
     },
     summary = [=[Cragbound Foxes are foxes located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75529,
@@ -3205,7 +3138,7 @@ NS.RegisterNamedMob(141275, {
 -- === END: 141275 ===
 
 -- === ENTRY: 144494 ===
--- generated: 3519e72ac672
+-- generated: af972b48b54c
 NS.RegisterNamedMob(144494, {
     name = "Coppertooth Pup",
     subtitle = "Wolf",
@@ -3219,7 +3152,6 @@ NS.RegisterNamedMob(144494, {
         { "Status", "Killable" },
     },
     summary = [=[Coppertooth Pups are small wolves found on the mountain in northeastern Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -3238,7 +3170,7 @@ NS.RegisterNamedMob(144494, {
 -- === END: 144494 ===
 
 -- === ENTRY: 126656 ===
--- generated: e3ba164aaff7
+-- generated: 35506d65991e
 NS.RegisterNamedMob(126656, {
     name = "Distorted Scaleterror",
     subtitle = "Kraken",
@@ -3252,7 +3184,6 @@ NS.RegisterNamedMob(126656, {
         { "Status", "Killable" },
     },
     summary = [=[Distorted Scaleterrors are kraken located in Krakenbane Cove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260216,
@@ -3298,7 +3229,7 @@ NS.RegisterNamedMob(146688, {
 -- === END: 146688 ===
 
 -- === ENTRY: 133024 ===
--- generated: d862f2a79e79
+-- generated: 68dc503f177b
 NS.RegisterNamedMob(133024, {
     name = "Stablemaster Diana",
     subtitle = "Human",
@@ -3314,7 +3245,6 @@ NS.RegisterNamedMob(133024, {
     summary = [=[
         Stablemaster Diana is a human located in Southport Watch in Tiragarde Sound. She is one of Fernn's mutineers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277491,
@@ -3354,7 +3284,7 @@ NS.RegisterNamedMob(133024, {
 -- === END: 133024 ===
 
 -- === ENTRY: 137741 ===
--- generated: 75a166500e46
+-- generated: 2cd6a47112b4
 NS.RegisterNamedMob(137741, {
     name = "Energized Grease",
     subtitle = "Ooze",
@@ -3368,7 +3298,6 @@ NS.RegisterNamedMob(137741, {
         { "Status", "Killable" },
     },
     summary = [=[Energized Greases are oozelings located at the Abandoned Junkheap in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167594,
@@ -3405,7 +3334,7 @@ NS.RegisterNamedMob(135233, {
 -- === END: 135233 ===
 
 -- === ENTRY: 130776 ===
--- generated: 094edb8466e4
+-- generated: 5c70328ee7db
 NS.RegisterNamedMob(130776, {
     name = "Enriched Rockshell",
     subtitle = "Dragon turtle",
@@ -3419,7 +3348,6 @@ NS.RegisterNamedMob(130776, {
         { "Status", "Killable" },
     },
     summary = [=[Enriched Rockshells are dragon turtles located at Fizzsprings Resort in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265169,
@@ -3442,7 +3370,7 @@ NS.RegisterNamedMob(130776, {
 -- === END: 130776 ===
 
 -- === ENTRY: 129626 ===
--- generated: 1ad613f723ac
+-- generated: 36a9d9fd79ec
 NS.RegisterNamedMob(129626, {
     name = "Enthralled Mossfang",
     subtitle = "Spider",
@@ -3456,7 +3384,6 @@ NS.RegisterNamedMob(129626, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Mossfangs are spiders located at Fernwood Ridge in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -3482,7 +3409,7 @@ NS.RegisterNamedMob(129626, {
 -- === END: 129626 ===
 
 -- === ENTRY: 148509 ===
--- generated: 481c4ae0e93a
+-- generated: 2ce871185f90
 NS.RegisterNamedMob(148509, {
     name = "Maurizio Deaththrill",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -3497,7 +3424,6 @@ NS.RegisterNamedMob(148509, {
         { "Status", "Killable" },
     },
     summary = [=[Maurizio Deaththrill is a Forsaken located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261488,
@@ -3560,7 +3486,7 @@ NS.RegisterNamedMob(131128, {
 -- === END: 131128 ===
 
 -- === ENTRY: 130085 ===
--- generated: 8fe92fa5bc89
+-- generated: e033ce91fbfe
 NS.RegisterNamedMob(130085, {
     name = "Enthralled Ashclaw",
     subtitle = "Bear",
@@ -3574,7 +3500,6 @@ NS.RegisterNamedMob(130085, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Ashclaws are bears located at Fernwood Ridge in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212207,
@@ -3615,7 +3540,7 @@ NS.RegisterNamedMob(142601, {
 -- === END: 142601 ===
 
 -- === ENTRY: 123399 ===
--- generated: b4cb88153c17
+-- generated: 060fd9e14922
 NS.RegisterNamedMob(123399, {
     name = "Enthralled Sailor (Tiragarde Sound)",
     subtitle = "Human",
@@ -3631,7 +3556,6 @@ NS.RegisterNamedMob(123399, {
     summary = [=[
         Enthralled Sailors are humans located in Fogcliff Strand in Tiragarde Sound. Members of Henry Hardwick's crew, they are kept in thrall by the song of the Alluring Sirens and can be seen dancing, flexing, flirting, or blowing kisses to them. Even if all nearby sirens are killed, the sailors remain enchanted and hostile until killed. Henry asks adventurers to clear the sailors' minds with a Stein of Grog in Captured and Enraptured; using the grog causes the sailors to turn friendly and run away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245526,
@@ -3705,7 +3629,7 @@ NS.RegisterNamedMob(134521, {
 -- === END: 134521 ===
 
 -- === ENTRY: 132182 ===
--- generated: 3f5b3ef89f6a
+-- generated: d34b89c12a0c
 NS.RegisterNamedMob(132182, {
     name = "Auditor Dolp",
     subtitle = "Hobgoblin · Irontide Raiders",
@@ -3720,7 +3644,6 @@ NS.RegisterNamedMob(132182, {
         { "Status", "Killable" },
     },
     summary = [=[Auditor Dolp is a rare hobgoblin located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264893,
@@ -3761,7 +3684,7 @@ NS.RegisterNamedMob(132182, {
 -- === END: 132182 ===
 
 -- === ENTRY: 149963 ===
--- generated: 7899fa2ba8b8
+-- generated: c6c8e2d0f1d9
 NS.RegisterNamedMob(149963, {
     name = "Dark Ranger (Swift Vengeance)",
     subtitle = "Darkfallen · Forsaken kingdom",
@@ -3778,7 +3701,6 @@ NS.RegisterNamedMob(149963, {
     summary = [=[
         Dark Rangers are Darkfallen dark rangers found on the The Swift Vengeance in Tiragarde Sound during the Horde War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225289,
@@ -3824,7 +3746,7 @@ NS.RegisterNamedMob(149963, {
 -- === END: 149963 ===
 
 -- === ENTRY: 126184 ===
--- generated: c2bea6c8dd47
+-- generated: 25e939e0e014
 NS.RegisterNamedMob(126184, {
     name = "Director Deepwarden",
     subtitle = "K'thir · Deepwarden Followers",
@@ -3841,7 +3763,6 @@ NS.RegisterNamedMob(126184, {
     summary = [=[
         Director Deepwarden is located in an underwater cave in Krakenbane Cove in Tiragarde Sound. His death calls a beast from the sea that was swayed by his dark masters to attack the wall defending Anglepoint Wharf.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260354,
@@ -3868,7 +3789,7 @@ NS.RegisterNamedMob(126184, {
 -- === END: 126184 ===
 
 -- === ENTRY: 141981 ===
--- generated: c7b7e83765dc
+-- generated: 89de88891388
 NS.RegisterNamedMob(141981, {
     name = "Damplight Skitterer",
     subtitle = "Spider",
@@ -3884,7 +3805,6 @@ NS.RegisterNamedMob(141981, {
     summary = [=[
         Damplight Skitterers are spiders located in an unnamed cave with Forgotten Smuggler's Stash near Old Drust Road in Tiragarde Sound. They appear after approaching webs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261798,
@@ -3918,7 +3838,7 @@ NS.RegisterNamedMob(138284, {
 -- === END: 138284 ===
 
 -- === ENTRY: 140913 ===
--- generated: 4701d080f953
+-- generated: b1149113c396
 NS.RegisterNamedMob(140913, {
     name = "Reed 'The Flirt' Fisc",
     subtitle = "Human · Irontide Raiders",
@@ -3935,7 +3855,6 @@ NS.RegisterNamedMob(140913, {
     summary = [=[
         Reed 'The Flirt' Fisc is a human located at the Ring of Booty in Tiragarde Sound. He is dancing on a table, surrounded by Adoring Freebooters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269996,
@@ -3984,7 +3903,7 @@ NS.RegisterNamedMob(140913, {
 -- === END: 140913 ===
 
 -- === ENTRY: 174412 ===
--- generated: f7673a985f9d
+-- generated: 380061d58dc0
 NS.RegisterNamedMob(174412, {
     name = "Freckles",
     subtitle = "Horse",
@@ -4000,7 +3919,6 @@ NS.RegisterNamedMob(174412, {
     summary = [=[
         Freckles is a horse running about erratically on an islet in the Rockskip Falls in Tiragarde Sound. It can spawn with several different appearances (see below), and its purpose is to give Alliance hunters access to courser appearances which are otherwise only found on NPCs tamable by Horde hunters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342449,
@@ -4064,7 +3982,7 @@ NS.RegisterNamedMob("foundry_worker", {
 -- === END: foundry_worker ===
 
 -- === ENTRY: 132127 ===
--- generated: 33db697ff80d
+-- generated: 61054860c031
 NS.RegisterNamedMob(132127, {
     name = "Foxhollow Skyterror",
     subtitle = "Hawk",
@@ -4078,7 +3996,6 @@ NS.RegisterNamedMob(132127, {
         { "Status", "Killable" },
     },
     summary = [=[Foxhollow Skyterror is a hawk located in Foxhollow Woods in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171180,
@@ -4111,7 +4028,7 @@ NS.RegisterNamedMob(132127, {
 -- === END: 132127 ===
 
 -- === ENTRY: 129254 ===
--- generated: df4388187279
+-- generated: c66d1cdf634d
 NS.RegisterNamedMob(129254, {
     name = "Freehold Blacksmith",
     subtitle = "Human",
@@ -4125,7 +4042,6 @@ NS.RegisterNamedMob(129254, {
         { "Status", "Killable" },
     },
     summary = [=[The Freehold Blacksmiths is a human located at the "Free" Forge in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273614,
@@ -4180,7 +4096,7 @@ NS.RegisterNamedMob(129139, {
 -- === END: 129139 ===
 
 -- === ENTRY: 137782 ===
--- generated: 13ead7541c2f
+-- generated: c72baa4d0020
 NS.RegisterNamedMob(137782, {
     name = "Fogsail Cannoneer",
     subtitle = "Human · Fogsail Freebooters",
@@ -4196,7 +4112,6 @@ NS.RegisterNamedMob(137782, {
         { "Status", "Killable" },
     },
     summary = [=[Fogsail Cannoneers are human pirates located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cannon Barrage",
@@ -4321,7 +4236,7 @@ NS.RegisterNamedMob(138135, {
 -- === END: 138135 ===
 
 -- === ENTRY: 128608 ===
--- generated: d74aa5354412
+-- generated: 70d6d45ba7b1
 NS.RegisterNamedMob(128608, {
     name = "Fallen Keeper",
     subtitle = "Skeleton",
@@ -4337,7 +4252,6 @@ NS.RegisterNamedMob(128608, {
     summary = [=[
         Fallen Keepers are Drust skeletons located in Gol Thovas in Tiragarde Sound during Backup While I Pack Up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257517,
@@ -4386,7 +4300,7 @@ NS.RegisterNamedMob(123212, {
 -- === END: 123212 ===
 
 -- === ENTRY: 132211 ===
--- generated: afc7904ed727
+-- generated: 26ec7a793ab6
 NS.RegisterNamedMob(132211, {
     name = "Fowlmouth",
     subtitle = "Parrot",
@@ -4400,7 +4314,6 @@ NS.RegisterNamedMob(132211, {
         { "Status", "Killable" },
     },
     summary = [=[Fowlmouth is a parrot located in Wailing Tideway in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264572,
@@ -4480,7 +4393,7 @@ NS.RegisterNamedMob(125327, {
 -- === END: 125327 ===
 
 -- === ENTRY: 130369 ===
--- generated: a871fe1639ee
+-- generated: b60a51ebc5e3
 NS.RegisterNamedMob(130369, {
     name = "Fernn the Turncoat",
     subtitle = "Human",
@@ -4496,7 +4409,6 @@ NS.RegisterNamedMob(130369, {
     summary = [=[
         Fernn the Turncoat is a human located in Greystone Keep in Tiragarde Sound. He had always shown discontent with House Proudmoore and his position in Greystone, and eventually led several mutineers, including Tallis Skyheart, Overseer Howling, Stablemaster Diana and Hayden the Madshot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247546,
@@ -4544,7 +4456,7 @@ NS.RegisterNamedMob(130369, {
 -- === END: 130369 ===
 
 -- === ENTRY: 150452 ===
--- generated: 0da4841aaa67
+-- generated: 84b0713247c3
 NS.RegisterNamedMob(150452, {
     name = "Haughton Francis",
     subtitle = "Human · Ashvane Trading Company",
@@ -4561,7 +4473,6 @@ NS.RegisterNamedMob(150452, {
     summary = [=[
         Haughton Francis is a human located in Freehold in Tiragarde Sound during the Alliance War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295009,
@@ -4629,7 +4540,7 @@ NS.RegisterNamedMob(138326, {
 -- === END: 138326 ===
 
 -- === ENTRY: 152171 ===
--- generated: 12b4da909b34
+-- generated: 0a462b717257
 NS.RegisterNamedMob(152171, {
     name = "Freehold Enforcer",
     subtitle = "Human",
@@ -4643,7 +4554,6 @@ NS.RegisterNamedMob(152171, {
         { "Status", "Killable" },
     },
     summary = [=[Freehold Enforcers are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189869,
@@ -4662,7 +4572,7 @@ NS.RegisterNamedMob(152171, {
 -- === END: 152171 ===
 
 -- === ENTRY: 127626 ===
--- generated: 66c269747ec5
+-- generated: 4d1078fbf140
 NS.RegisterNamedMob(127626, {
     name = "Freshwater Snapper",
     subtitle = "Dragon turtle",
@@ -4678,7 +4588,6 @@ NS.RegisterNamedMob(127626, {
     summary = [=[
         Freshwater Snappers are dragon turtles located in the Rockskip Woodlands and Blushwater Brook in Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271295,
@@ -4745,7 +4654,7 @@ NS.RegisterNamedMob(129988, {
 -- === END: 129988 ===
 
 -- === ENTRY: 146144 ===
--- generated: a2c605a7dfcb
+-- generated: 58ec89c49ad2
 NS.RegisterNamedMob(146144, {
     name = "Gnomish Engineer (Tiragarde Sound)",
     subtitle = "Gnome · Gnomeregan Army, Kingdom of Gnomeregan",
@@ -4765,7 +4674,6 @@ NS.RegisterNamedMob(146144, {
 
         They can also be found aboard a gunship that is sabotaged by Horde adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194951,
@@ -4799,7 +4707,7 @@ NS.RegisterNamedMob(146144, {
 -- === END: 146144 ===
 
 -- === ENTRY: 129110 ===
--- generated: 4a362409f298
+-- generated: 98b58424f65b
 NS.RegisterNamedMob(129110, {
     name = "Gentle Goat",
     subtitle = "Goat",
@@ -4813,7 +4721,6 @@ NS.RegisterNamedMob(129110, {
         { "Status", "Killable" },
     },
     summary = [=[Gentle Goats are goats located in the Westwind Weald in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256222,
@@ -4844,7 +4751,7 @@ NS.RegisterNamedMob(129110, {
 -- === END: 129110 ===
 
 -- === ENTRY: 146149 ===
--- generated: 5c3b08a9c448
+-- generated: a7e4371b4d90
 NS.RegisterNamedMob(146149, {
     name = "Gnomish Spider Tank",
     subtitle = "Mechano-tank · Gnomeregan Army, Kingdom of Gnomeregan",
@@ -4859,7 +4766,6 @@ NS.RegisterNamedMob(146149, {
         { "Status", "Destroyable" },
     },
     summary = [=[Gnomish Spider Tanks are mechano-tanks located in Vigil Hill in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286333,
@@ -4888,7 +4794,7 @@ NS.RegisterNamedMob(146149, {
 -- === END: 146149 ===
 
 -- === ENTRY: 148594 ===
--- generated: 375e59bf1c5e
+-- generated: 422a8b899a55
 NS.RegisterNamedMob(148594, {
     name = "Tidelord Giganthor",
     subtitle = "Sea giant · Darktide",
@@ -4903,7 +4809,6 @@ NS.RegisterNamedMob(148594, {
         { "Status", "Killable" },
     },
     summary = [=[Tidelord Giganthor is a sea giant located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -4928,7 +4833,7 @@ NS.RegisterNamedMob(148594, {
 -- === END: 148594 ===
 
 -- === ENTRY: 138288 ===
--- generated: 0d8a9a5d3038
+-- generated: 5313393a6a49
 NS.RegisterNamedMob(138288, {
     name = "Ghost of the Deep",
     subtitle = "Krolusk",
@@ -4942,7 +4847,6 @@ NS.RegisterNamedMob(138288, {
         { "Status", "Killable" },
     },
     summary = [=[The Ghost of the Deep is a krolusk located on Umber Shore in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261712,
@@ -4974,7 +4878,7 @@ NS.RegisterNamedMob(138288, {
 -- === END: 138288 ===
 
 -- === ENTRY: 145895 ===
--- generated: 70d37f82c762
+-- generated: 91a93177c08b
 NS.RegisterNamedMob(145895, {
     name = "Zanda Frostsong",
     subtitle = "Orc",
@@ -4990,7 +4894,6 @@ NS.RegisterNamedMob(145895, {
     summary = [=[
         Zanda Frostsong is an orc located in Anglepoint Wharf in Tiragarde Sound during the Alliance War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mortal Cleave",
@@ -5009,7 +4912,7 @@ NS.RegisterNamedMob(145895, {
 -- === END: 145895 ===
 
 -- === ENTRY: 141065 ===
--- generated: ab7432a77eb3
+-- generated: f469f0997dc1
 NS.RegisterNamedMob(141065, {
     name = "Captain Gastrod",
     subtitle = "Human · Kul Tiran fleet, Admiralty of Kul Tiras",
@@ -5026,7 +4929,6 @@ NS.RegisterNamedMob(141065, {
     summary = [=[
         Captain Gastrod is the human captain of The Siren's Daughter in the Kul Tiran fleet, located in Tiragarde Sound where he attempts to retrieve the corpse of Derek Proudmoore. He is an old colleague of Captain Amalia Stone who, in undeath, claims that Gastrod achieved his rank through deception and blackmail. Thus Stone's first act after she joined the Forsaken was to send Horde adventurers to get rid of her old colleagues.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261893,
@@ -5122,7 +5024,7 @@ NS.RegisterNamedMob(135769, {
 -- === END: 135769 ===
 
 -- === ENTRY: 145634 ===
--- generated: 11bbe172a3ee
+-- generated: aeb4db0c52fe
 NS.RegisterNamedMob(145634, {
     name = "Goblin Sapper (War Campaign)",
     subtitle = "Goblin",
@@ -5138,7 +5040,6 @@ NS.RegisterNamedMob(145634, {
     summary = [=[
         Goblin Sappers are goblins located in Outrigger Post in Tiragarde Sound during the Alliance War Campaign. Some of them are by Large Azerite Bombs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279185,
@@ -5152,7 +5053,7 @@ NS.RegisterNamedMob(145634, {
 -- === END: 145634 ===
 
 -- === ENTRY: 128093 ===
--- generated: 6e5108360314
+-- generated: 669e79c1c0b9
 NS.RegisterNamedMob(128093, {
     name = "Old Frostclaw",
     subtitle = "Polar bear",
@@ -5166,7 +5067,6 @@ NS.RegisterNamedMob(128093, {
         { "Status", "Killable" },
     },
     summary = [=[Old Frostclaw is a polar bear located in Clearspring Pass in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258078,
@@ -5209,7 +5109,7 @@ NS.RegisterNamedMob(126037, {
 -- === END: 126037 ===
 
 -- === ENTRY: 129524 ===
--- generated: 0a4cf755f59e
+-- generated: 215b28dbf927
 NS.RegisterNamedMob(129524, {
     name = "Glacial Wendigo",
     subtitle = "Wendigo",
@@ -5223,7 +5123,6 @@ NS.RegisterNamedMob(129524, {
         { "Status", "Killable" },
     },
     summary = [=[Glacial Wendigo are wendigo located in the Waning Glacier in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259836,
@@ -5247,7 +5146,7 @@ NS.RegisterNamedMob(129524, {
 -- === END: 129524 ===
 
 -- === ENTRY: 127259 ===
--- generated: 73d9f3d742be
+-- generated: d9eebc098c43
 NS.RegisterNamedMob(127259, {
     name = "Furious Scuttler",
     subtitle = "Crab",
@@ -5263,7 +5162,6 @@ NS.RegisterNamedMob(127259, {
     summary = [=[
         Furious Scuttlers are crabs that have a chance to spawn at northern Freehold in Tiragarde Sound during Rig Robbing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256069,
@@ -5282,7 +5180,7 @@ NS.RegisterNamedMob(127259, {
 -- === END: 127259 ===
 
 -- === ENTRY: 138316 ===
--- generated: e655852f6532
+-- generated: 4070f8f2efbb
 NS.RegisterNamedMob(138316, {
     name = "Highland Goat",
     subtitle = "Goat",
@@ -5296,7 +5194,6 @@ NS.RegisterNamedMob(138316, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Goats are goats located throughout southern Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256222,
@@ -5315,7 +5212,7 @@ NS.RegisterNamedMob(138316, {
 -- === END: 138316 ===
 
 -- === ENTRY: 140404 ===
--- generated: d566bd9dcedb
+-- generated: 70b759cafdee
 NS.RegisterNamedMob(140404, {
     name = "Gore Horn",
     subtitle = "Wendigo",
@@ -5329,7 +5226,6 @@ NS.RegisterNamedMob(140404, {
         { "Status", "Killable" },
     },
     summary = [=[Gore Horn is a wendigo located at the Waning Glacier in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259854,
@@ -5410,7 +5306,7 @@ NS.RegisterNamedMob(133353, {
 -- === END: 133353 ===
 
 -- === ENTRY: 128705 ===
--- generated: 005a945676e9
+-- generated: 5d313bc4585c
 NS.RegisterNamedMob(128705, {
     name = "Great Sea Privateer",
     subtitle = "Human",
@@ -5427,7 +5323,6 @@ NS.RegisterNamedMob(128705, {
     summary = [=[
         Great Sea Privateers are humans located in Freehold in Tiragarde Sound. They can also be seen crewing the Ashvane invasion fleet after Siege of Boralus: Lady Ashvane's Return is accepted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246021,
@@ -5458,7 +5353,7 @@ NS.RegisterNamedMob(128705, {
 -- === END: 128705 ===
 
 -- === ENTRY: 132272 ===
--- generated: a8d351270da4
+-- generated: b0053b93a599
 NS.RegisterNamedMob(132272, {
     name = "Great Sea Bird Trainer",
     subtitle = "Human",
@@ -5472,7 +5367,6 @@ NS.RegisterNamedMob(132272, {
         { "Status", "Killable" },
     },
     summary = [=[Great Sea Bird Trainers are humans located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264302,
@@ -5491,7 +5385,7 @@ NS.RegisterNamedMob(132272, {
 -- === END: 132272 ===
 
 -- === ENTRY: 127150 ===
--- generated: 562a23025e4f
+-- generated: def6f17e9f90
 NS.RegisterNamedMob(127150, {
     name = "Grimestone Chef",
     subtitle = "Trogg · Grimestone",
@@ -5506,7 +5400,6 @@ NS.RegisterNamedMob(127150, {
         { "Status", "Killable" },
     },
     summary = [=[Grimestone Chefs are troggs located in Mistfall Cleft in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259500,
@@ -5557,7 +5450,7 @@ NS.RegisterNamedMob(126991, {
 -- === END: 126991 ===
 
 -- === ENTRY: 125469 ===
--- generated: 90f12db64705
+-- generated: 84cbd218f53a
 NS.RegisterNamedMob(125469, {
     name = "Grimestone Thrower",
     subtitle = "Trogg · Grimestone",
@@ -5572,7 +5465,6 @@ NS.RegisterNamedMob(125469, {
         { "Status", "Killable" },
     },
     summary = [=[Grimestone Throwers are troggs located at Mistfall Cleft in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259479,
@@ -5594,7 +5486,7 @@ NS.RegisterNamedMob(125469, {
 -- === END: 125469 ===
 
 -- === ENTRY: 127203 ===
--- generated: 29c9982a61d2
+-- generated: 815e5529a4b7
 NS.RegisterNamedMob(127203, {
     name = "Grimestone Handler",
     subtitle = "Grimestone",
@@ -5608,7 +5500,6 @@ NS.RegisterNamedMob(127203, {
         { "Status", "Killable" },
     },
     summary = [=[Grimestone Handlers are troggs riding on saurolisks located in Mistfall Cleft in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259519,
@@ -5630,7 +5521,7 @@ NS.RegisterNamedMob(127203, {
 -- === END: 127203 ===
 
 -- === ENTRY: 150516 ===
--- generated: fd903315ae8c
+-- generated: 5290512c6de7
 NS.RegisterNamedMob(150516, {
     name = "Jailer Hatewell",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -5645,7 +5536,6 @@ NS.RegisterNamedMob(150516, {
         { "Status", "Killable" },
     },
     summary = [=[Jailer Hatewell is a Forsaken located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294745,
@@ -5678,7 +5568,7 @@ NS.RegisterNamedMob(150516, {
 -- === END: 150516 ===
 
 -- === ENTRY: 125467 ===
--- generated: aaa8168bb311
+-- generated: a1f7fbd975f0
 NS.RegisterNamedMob(125467, {
     name = "Grimestone Bully",
     subtitle = "Trogg · Grimestone",
@@ -5693,7 +5583,6 @@ NS.RegisterNamedMob(125467, {
         { "Status", "Killable" },
     },
     summary = [=[Grimestone Bullies are troggs located in Mistfall Cleft in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259478,
@@ -5715,7 +5604,7 @@ NS.RegisterNamedMob(125467, {
 -- === END: 125467 ===
 
 -- === ENTRY: 133028 ===
--- generated: 5085037ed1e2
+-- generated: 2e248399e722
 NS.RegisterNamedMob(133028, {
     name = "Hayden the Madshot",
     subtitle = "Human",
@@ -5731,7 +5620,6 @@ NS.RegisterNamedMob(133028, {
     summary = [=[
         Hayden the Madshot is a human located in Southport Watch in Tiragarde Sound. He is one of Fernn's mutineers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277544,
@@ -5790,7 +5678,7 @@ NS.RegisterNamedMob(123226, {
 -- === END: 123226 ===
 
 -- === ENTRY: 127574 ===
--- generated: 2b67a616431a
+-- generated: 3212c55fad88
 NS.RegisterNamedMob(127574, {
     name = "Grimestone Raider",
     subtitle = "Grimestone",
@@ -5804,7 +5692,6 @@ NS.RegisterNamedMob(127574, {
         { "Status", "Killable" },
     },
     summary = [=[Grimestone Raiders are troggs riding on saurolisks located in Norwington Estate in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259708,
@@ -5832,7 +5719,7 @@ NS.RegisterNamedMob(127574, {
 -- === END: 127574 ===
 
 -- === ENTRY: 139233 ===
--- generated: 545780dd276a
+-- generated: dc0b06b35525
 NS.RegisterNamedMob(139233, {
     name = "Gulliver",
     subtitle = "Seagull",
@@ -5846,7 +5733,6 @@ NS.RegisterNamedMob(139233, {
         { "Status", "Killable" },
     },
     summary = [=[Gulliver is a seagull located in Umber Shore in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275110,
@@ -5879,7 +5765,7 @@ NS.RegisterNamedMob(139233, {
 -- === END: 139233 ===
 
 -- === ENTRY: 130363 ===
--- generated: 841b77600314
+-- generated: a3641c1bc8af
 NS.RegisterNamedMob(130363, {
     name = "Hardened Mutineer",
     subtitle = "Human",
@@ -5894,7 +5780,6 @@ NS.RegisterNamedMob(130363, {
         { "Status", "Killable" },
     },
     summary = [=[Hardened Mutineers are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276109,
@@ -5940,7 +5825,7 @@ NS.RegisterNamedMob(130363, {
 -- === END: 130363 ===
 
 -- === ENTRY: 125381 ===
--- generated: 728aad5bfb8f
+-- generated: 86454ac7108b
 NS.RegisterNamedMob(125381, {
     name = "Grimestone Invader",
     subtitle = "Trogg · Grimestone",
@@ -5955,7 +5840,6 @@ NS.RegisterNamedMob(125381, {
         { "Status", "Killable" },
     },
     summary = [=[Grimestone Invaders are troggs located in Norwington Estate in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259625,
@@ -5986,7 +5870,7 @@ NS.RegisterNamedMob(125381, {
 -- === END: 125381 ===
 
 -- === ENTRY: 129068 ===
--- generated: 608b8a78243d
+-- generated: c11e43de8b8f
 NS.RegisterNamedMob(129068, {
     name = "Infesting Mindeater",
     subtitle = "Merciless one",
@@ -6000,7 +5884,6 @@ NS.RegisterNamedMob(129068, {
         { "Status", "Killable" },
     },
     summary = [=[Infesting Mindeaters are merciless ones located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260145,
@@ -6014,7 +5897,7 @@ NS.RegisterNamedMob(129068, {
 -- === END: 129068 ===
 
 -- === ENTRY: 133021 ===
--- generated: 8a549619007e
+-- generated: a28f5873618c
 NS.RegisterNamedMob(133021, {
     name = "Overseer Howling",
     subtitle = "Human",
@@ -6028,7 +5911,6 @@ NS.RegisterNamedMob(133021, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Howling is a human located in Tiragarde Sound. She is one of Fernn's mutineers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276109,
@@ -6064,7 +5946,7 @@ NS.RegisterNamedMob(133021, {
 -- === END: 133021 ===
 
 -- === ENTRY: 126135 ===
--- generated: 718989bf2963
+-- generated: 298495ec2954
 NS.RegisterNamedMob(126135, {
     name = "Infesting Brainworm",
     subtitle = "Caterpillar",
@@ -6078,7 +5960,6 @@ NS.RegisterNamedMob(126135, {
         { "Status", "Killable" },
     },
     summary = [=[Infesting Brainworms are caterpillars located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260143,
@@ -6137,7 +6018,7 @@ NS.RegisterNamedMob(138528, {
 -- === END: 138528 ===
 
 -- === ENTRY: 145800 ===
--- generated: b9297b85ec0d
+-- generated: 42f1f5e253fa
 NS.RegisterNamedMob(145800, {
     name = "Horde Bombardier",
     subtitle = "Zeppelin",
@@ -6154,7 +6035,6 @@ NS.RegisterNamedMob(145800, {
     summary = [=[
         Horde Bombardiers are zeppelins located in Anglepoint Wharf in Tiragarde Sound during the Alliance War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280690,
@@ -6172,7 +6052,7 @@ NS.RegisterNamedMob(145800, {
 -- === END: 145800 ===
 
 -- === ENTRY: 137183 ===
--- generated: 63f32f55dd29
+-- generated: 554fed5d645b
 NS.RegisterNamedMob(137183, {
     name = "Honey-Coated Slitherer",
     subtitle = "Eel",
@@ -6188,7 +6068,6 @@ NS.RegisterNamedMob(137183, {
     summary = [=[
         Honey-Coated Slitherer is an eel located at Blushwater Brook in Tiragarde Sound. It appears after speaking to Walter Ferrel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259798,
@@ -6267,7 +6146,7 @@ NS.RegisterNamedMob(138286, {
 -- === END: 138286 ===
 
 -- === ENTRY: 137182 ===
--- generated: f40ff7c9772d
+-- generated: 151d7091b23c
 NS.RegisterNamedMob(137182, {
     name = "Honey-Crazed Gull",
     subtitle = "Seagull",
@@ -6283,7 +6162,6 @@ NS.RegisterNamedMob(137182, {
     summary = [=[
         Honey-Crazed Gulls are seagulls located at Blushwater Brook in Tiragarde Sound. They attack after speaking with Walter Ferrel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258822,
@@ -6307,7 +6185,7 @@ NS.RegisterNamedMob(137182, {
 -- === END: 137182 ===
 
 -- === ENTRY: 128768 ===
--- generated: 54520b0b7322
+-- generated: 6e04e5241f6c
 NS.RegisterNamedMob(128768, {
     name = "Hissing Swell",
     subtitle = "Unbound water elemental",
@@ -6321,7 +6199,6 @@ NS.RegisterNamedMob(128768, {
         { "Status", "Killable" },
     },
     summary = [=[Hissing Swells are unbound water elementals located at Fizzsprings Resort in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264971,
@@ -6349,7 +6226,7 @@ NS.RegisterNamedMob(128768, {
 -- === END: 128768 ===
 
 -- === ENTRY: 130668 ===
--- generated: 8775b28d407c
+-- generated: 3e0dc2afb6f6
 NS.RegisterNamedMob(130668, {
     name = "Hungry Dewscale",
     subtitle = "Saurolisk",
@@ -6363,7 +6240,6 @@ NS.RegisterNamedMob(130668, {
         { "Status", "Killable" },
     },
     summary = [=[Hungry Dewscales are saurolisks located at Westwind Weald in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256355,
@@ -6423,7 +6299,7 @@ NS.RegisterNamedMob(133356, {
 -- === END: 133356 ===
 
 -- === ENTRY: 141824 ===
--- generated: afbbc330ea25
+-- generated: 684707a9d4ac
 NS.RegisterNamedMob(141824, {
     name = "Hunting Bloodseeker",
     subtitle = "Shark",
@@ -6437,7 +6313,6 @@ NS.RegisterNamedMob(141824, {
         { "Status", "Killable" },
     },
     summary = [=[Hunting Bloodseekers are sharks located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255593,
@@ -6469,7 +6344,7 @@ NS.RegisterNamedMob(141824, {
 -- === END: 141824 ===
 
 -- === ENTRY: 129046 ===
--- generated: 9cbc3914e2ee
+-- generated: 0f1ae563104f
 NS.RegisterNamedMob(129046, {
     name = "Infectious Gutworm",
     subtitle = "Caterpillar",
@@ -6483,7 +6358,6 @@ NS.RegisterNamedMob(129046, {
         { "Status", "Killable" },
     },
     summary = [=[Infectious Gutworms are caterpillars located at Anglepoint Wharf in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260138,
@@ -6497,7 +6371,7 @@ NS.RegisterNamedMob(129046, {
 -- === END: 129046 ===
 
 -- === ENTRY: 126006 ===
--- generated: ae9778f517d7
+-- generated: c835c7682a99
 NS.RegisterNamedMob(126006, {
     name = "Invading Dreadmaw",
     subtitle = "Thresher shark",
@@ -6511,7 +6385,6 @@ NS.RegisterNamedMob(126006, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Dreadmaws are thresher sharks located at Anglepoint Wharf in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126062,
@@ -6534,7 +6407,7 @@ NS.RegisterNamedMob(126006, {
 -- === END: 126006 ===
 
 -- === ENTRY: 141485 ===
--- generated: f7ca61b6b17f
+-- generated: e6d21e017079
 NS.RegisterNamedMob(141485, {
     name = "Irontide Skyrider",
     subtitle = "Human · Irontide Raiders",
@@ -6550,7 +6423,6 @@ NS.RegisterNamedMob(141485, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Skyriders are humans located in Tiragarde Sound. They are mounted on giant parrots.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276441,
@@ -6568,7 +6440,7 @@ NS.RegisterNamedMob(141485, {
 -- === END: 141485 ===
 
 -- === ENTRY: 126719 ===
--- generated: f9b443104a2f
+-- generated: 6d29f47a8ee6
 NS.RegisterNamedMob(126719, {
     name = "Irontide Cutthroat",
     subtitle = "Human · Irontide Raiders",
@@ -6584,7 +6456,6 @@ NS.RegisterNamedMob(126719, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Cutthroats are humans located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274377,
@@ -6635,7 +6506,7 @@ NS.RegisterNamedMob(126719, {
 -- === END: 126719 ===
 
 -- === ENTRY: 131382 ===
--- generated: 5be31656e4d7
+-- generated: e461f1891969
 NS.RegisterNamedMob(131382, {
     name = "Isolated Siren",
     subtitle = "Siren",
@@ -6649,7 +6520,6 @@ NS.RegisterNamedMob(131382, {
         { "Status", "Killable" },
     },
     summary = [=[Isolated Sirens are sirens located at the Wanderer's Cove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255597,
@@ -6663,7 +6533,7 @@ NS.RegisterNamedMob(131382, {
 -- === END: 131382 ===
 
 -- === ENTRY: irontide_brinecaster ===
--- generated: 4752c8a9bb9c
+-- generated: b13a1062d9fe
 NS.RegisterNamedMob("irontide_brinecaster", {
     name = "Irontide Brinecaster",
     subtitle = "Human · Irontide Raiders",
@@ -6678,7 +6548,6 @@ NS.RegisterNamedMob("irontide_brinecaster", {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Brinecasters are humans located at Daelin's Gate and in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225514,
@@ -6721,7 +6590,7 @@ NS.RegisterNamedMob("irontide_brinecaster", {
 -- === END: irontide_brinecaster ===
 
 -- === ENTRY: 146158 ===
--- generated: f9d05a00870e
+-- generated: a89325f443c2
 NS.RegisterNamedMob(146158, {
     name = "Invading Warrior",
     subtitle = "Orc",
@@ -6735,7 +6604,6 @@ NS.RegisterNamedMob(146158, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Warriors are orcs located in Anglepoint Wharf in Tiragarde Sound during Stand Fast.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -6751,7 +6619,7 @@ NS.RegisterNamedMob(146158, {
 -- === END: 146158 ===
 
 -- === ENTRY: 132043 ===
--- generated: 4b975d66f6b9
+-- generated: ebac2e787bd4
 NS.RegisterNamedMob(132043, {
     name = "Irontide Cannoneer",
     subtitle = "Human · Irontide Raiders",
@@ -6766,7 +6634,6 @@ NS.RegisterNamedMob(132043, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Cannoneers are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -6819,7 +6686,7 @@ NS.RegisterNamedMob(126569, {
 -- === END: 126569 ===
 
 -- === ENTRY: 126770 ===
--- generated: 54becc80c116
+-- generated: 34fd41c566f9
 NS.RegisterNamedMob(126770, {
     name = "Irontide Overseer",
     subtitle = "Human · Irontide Raiders",
@@ -6834,7 +6701,6 @@ NS.RegisterNamedMob(126770, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Overseers are humans located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271449,
@@ -6865,7 +6731,7 @@ NS.RegisterNamedMob(126770, {
 -- === END: 126770 ===
 
 -- === ENTRY: 138189 ===
--- generated: 436498ee2694
+-- generated: c9737176ba10
 NS.RegisterNamedMob(138189, {
     name = "Infused Elemental",
     subtitle = "Water elemental",
@@ -6879,7 +6745,6 @@ NS.RegisterNamedMob(138189, {
         { "Status", "Killable" },
     },
     summary = [=[Infused Elemental is a water elemental located in Umber Shore in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277603,
@@ -6898,7 +6763,7 @@ NS.RegisterNamedMob(138189, {
 -- === END: 138189 ===
 
 -- === ENTRY: 132180 ===
--- generated: 02a8c04828f4
+-- generated: 2710256872e5
 NS.RegisterNamedMob(132180, {
     name = "Irontide Treasure Counter",
     subtitle = "Human · Irontide Raiders",
@@ -6913,7 +6778,6 @@ NS.RegisterNamedMob(132180, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Treasure Counters are humans located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264311,
@@ -6934,7 +6798,7 @@ NS.RegisterNamedMob(132180, {
 -- === END: 132180 ===
 
 -- === ENTRY: invading_shaman ===
--- generated: 38f046d27730
+-- generated: f8ca23f61371
 NS.RegisterNamedMob("invading_shaman", {
     name = "Invading Shaman",
     subtitle = "Tauren · United tauren tribes",
@@ -6949,7 +6813,6 @@ NS.RegisterNamedMob("invading_shaman", {
         { "Status", "Killable" },
     },
     summary = [=[Invading Shaman are tauren located in Tiragarde Sound during the Alliance War Campaign.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256636,
@@ -7001,7 +6864,7 @@ NS.RegisterNamedMob("invading_shaman", {
 -- === END: invading_shaman ===
 
 -- === ENTRY: 126720 ===
--- generated: d83d62e78fab
+-- generated: e714bfa2312f
 NS.RegisterNamedMob(126720, {
     name = "Irontide Ruffian",
     subtitle = "Human",
@@ -7016,7 +6879,6 @@ NS.RegisterNamedMob(126720, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Ruffians are humans located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269890,
@@ -7054,7 +6916,7 @@ NS.RegisterNamedMob(126720, {
 -- === END: 126720 ===
 
 -- === ENTRY: 145638 ===
--- generated: 4eccc6559f91
+-- generated: 5af47e99670f
 NS.RegisterNamedMob(145638, {
     name = "Invading Blight Specialist",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -7069,7 +6931,6 @@ NS.RegisterNamedMob(145638, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Blight Specialists are Forsaken located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286267,
@@ -7089,7 +6950,7 @@ NS.RegisterNamedMob(145638, {
 -- === END: 145638 ===
 
 -- === ENTRY: 132177 ===
--- generated: 9d794a5cafb1
+-- generated: 360c8d363e56
 NS.RegisterNamedMob(132177, {
     name = "Irontide Treasure Guard",
     subtitle = "Human · Irontide Raiders",
@@ -7104,7 +6965,6 @@ NS.RegisterNamedMob(132177, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Treasure Guards are humans located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264305,
@@ -7132,7 +6992,7 @@ NS.RegisterNamedMob(132177, {
 -- === END: 132177 ===
 
 -- === ENTRY: 145635 ===
--- generated: 3091cbfdb170
+-- generated: a5d26dbda277
 NS.RegisterNamedMob(145635, {
     name = "Invading Axe Thrower",
     subtitle = "Named Creature",
@@ -7146,7 +7006,6 @@ NS.RegisterNamedMob(145635, {
     summary = [=[
         Invading Axe Throwers are jungle troll and Zandalari trolls located in Tiragarde Sound during the Alliance War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262154,
@@ -7204,7 +7063,7 @@ NS.RegisterNamedMob(146159, {
 -- === END: 146159 ===
 
 -- === ENTRY: 145637 ===
--- generated: fe4c3a5956cb
+-- generated: 69de02649b2e
 NS.RegisterNamedMob(145637, {
     name = "Invading Berserker",
     subtitle = "Orc",
@@ -7219,7 +7078,6 @@ NS.RegisterNamedMob(145637, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Berserkers are orcs located in Tiragarde Sound during the Alliance War Campaign.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 289976,
@@ -7244,7 +7102,7 @@ NS.RegisterNamedMob(145637, {
 -- === END: 145637 ===
 
 -- === ENTRY: lightforged_paladin ===
--- generated: 7a4a528927b5
+-- generated: 3164bef9c6d1
 NS.RegisterNamedMob("lightforged_paladin", {
     name = "Lightforged Paladin",
     subtitle = "Lightforged draenei · Army of the Light",
@@ -7259,7 +7117,6 @@ NS.RegisterNamedMob("lightforged_paladin", {
         { "Status", "Killable" },
     },
     summary = [=[Lightforged Paladins are Lightforged draenei located at the Norwington Estate in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263682,
@@ -7296,7 +7153,7 @@ NS.RegisterNamedMob("lightforged_paladin", {
 -- === END: lightforged_paladin ===
 
 -- === ENTRY: 149976 ===
--- generated: 3fe22fb386d7
+-- generated: 0a407007dbb7
 NS.RegisterNamedMob(149976, {
     name = "Captain Lightpast",
     subtitle = "Forsaken · Forsaken navy, Forsaken kingdom",
@@ -7311,7 +7168,6 @@ NS.RegisterNamedMob(149976, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Lightpast is a Forsaken located on the Swift Vengeance in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294864,
@@ -7339,7 +7195,7 @@ NS.RegisterNamedMob(149976, {
 -- === END: 149976 ===
 
 -- === ENTRY: 130600 ===
--- generated: d041c4a4c1d0
+-- generated: 2e1f3cd86000
 NS.RegisterNamedMob(130600, {
     name = "Lucktail",
     subtitle = "Fox",
@@ -7354,7 +7210,6 @@ NS.RegisterNamedMob(130600, {
         { "Status", "Killable" },
     },
     summary = [=[Lucktail is a fox located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259630,
@@ -7377,7 +7232,7 @@ NS.RegisterNamedMob(130600, {
 -- === END: 130600 ===
 
 -- === ENTRY: 128405 ===
--- generated: 47c2956d14b2
+-- generated: 5564352419f8
 NS.RegisterNamedMob(128405, {
     name = "Living Artifact",
     subtitle = "Geode",
@@ -7391,7 +7246,6 @@ NS.RegisterNamedMob(128405, {
         { "Status", "Killable" },
     },
     summary = [=[Living Artifacts are geodes located in Gol Thovas in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258220,
@@ -7440,7 +7294,7 @@ NS.RegisterNamedMob(137367, {
 -- === END: 137367 ===
 
 -- === ENTRY: 123868 ===
--- generated: 465cd2ef3793
+-- generated: 8d5cca2bc408
 NS.RegisterNamedMob(123868, {
     name = "Lichenjaw Saurolisk",
     subtitle = "Saurolisk",
@@ -7454,7 +7308,6 @@ NS.RegisterNamedMob(123868, {
         { "Status", "Killable" },
     },
     summary = [=[Lichenjaw Saurolisks are saurolisks located in the Fogcliff Strand in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219167,
@@ -7507,7 +7360,7 @@ NS.RegisterNamedMob(150417, {
 -- === END: 150417 ===
 
 -- === ENTRY: 126157 ===
--- generated: cfabd0669d67
+-- generated: 8c420dcfcef9
 NS.RegisterNamedMob(126157, {
     name = "Lugeia",
     subtitle = "Siren",
@@ -7521,7 +7374,6 @@ NS.RegisterNamedMob(126157, {
         { "Status", "Killable" },
     },
     summary = [=[Lugeia is a siren located in the Wailing Tideways in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255832,
@@ -7549,7 +7401,7 @@ NS.RegisterNamedMob(126157, {
 -- === END: 126157 ===
 
 -- === ENTRY: 146484 ===
--- generated: 6ed66d429b46
+-- generated: af9a33ff9468
 NS.RegisterNamedMob(146484, {
     name = "Lightforged Warframe (Tiragarde Sound)",
     subtitle = "Warframe",
@@ -7566,7 +7418,6 @@ NS.RegisterNamedMob(146484, {
     summary = [=[
         Lightforged Warframes are warframes piloted by Lightforged draenei at the Norwington Estate in Tiragarde Sound during the Horde War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269919,
@@ -7594,7 +7445,7 @@ NS.RegisterNamedMob(146484, {
 -- === END: 146484 ===
 
 -- === ENTRY: 141037 ===
--- generated: 8d8e82639029
+-- generated: 546840f7fa15
 NS.RegisterNamedMob(141037, {
     name = "Kul Tiran Crewman",
     subtitle = "Human · Kul Tiras",
@@ -7611,7 +7462,6 @@ NS.RegisterNamedMob(141037, {
     summary = [=[
         Kul Tiran Crewmen are humans located on the Siren's Daughter and the Valorous Rose in Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206636,
@@ -7645,7 +7495,7 @@ NS.RegisterNamedMob(141037, {
 -- === END: 141037 ===
 
 -- === ENTRY: 131520 ===
--- generated: 774eec31339e
+-- generated: 42fbb7011636
 NS.RegisterNamedMob(131520, {
     name = "Kulett the Ornery",
     subtitle = "Dragon turtle",
@@ -7659,7 +7509,6 @@ NS.RegisterNamedMob(131520, {
         { "Status", "Killable" },
     },
     summary = [=[Kulett the Ornery is a dragon turtle located in the Rockskip Falls in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139184,
@@ -7694,7 +7543,7 @@ NS.RegisterNamedMob(131520, {
 -- === END: 131520 ===
 
 -- === ENTRY: 150415 ===
--- generated: b46bd0bfed4a
+-- generated: ce39d0428990
 NS.RegisterNamedMob(150415, {
     name = "Loyalist Pistoleer",
     subtitle = "Human · Ashvane Trading Company",
@@ -7709,7 +7558,6 @@ NS.RegisterNamedMob(150415, {
         { "Status", "Killable" },
     },
     summary = [=[Loyalist Pistoleers are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294927,
@@ -7754,7 +7602,7 @@ NS.RegisterNamedMob(197826, {
 -- === END: 197826 ===
 
 -- === ENTRY: 126020 ===
--- generated: 78093de3139a
+-- generated: 5fc980bf7f62
 NS.RegisterNamedMob(126020, {
     name = "K'thir Harbinger",
     subtitle = "K'thir · Deepwarden Followers",
@@ -7769,7 +7617,6 @@ NS.RegisterNamedMob(126020, {
         { "Status", "Killable" },
     },
     summary = [=[K'thir Harbingers are located in underwater caves in Krakenbane Cove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Mend",
@@ -7825,7 +7672,7 @@ NS.RegisterNamedMob(133691, {
 -- === END: 133691 ===
 
 -- === ENTRY: 150416 ===
--- generated: df90d27ae2b3
+-- generated: df6c9831226e
 NS.RegisterNamedMob(150416, {
     name = "Loyalist Enforcer",
     subtitle = "Human · Ashvane Trading Company",
@@ -7840,7 +7687,6 @@ NS.RegisterNamedMob(150416, {
         { "Status", "Killable" },
     },
     summary = [=[Loyalist Enforcers are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294339,
@@ -7865,7 +7711,7 @@ NS.RegisterNamedMob(150416, {
 -- === END: 150416 ===
 
 -- === ENTRY: 141108 ===
--- generated: c6a8540fb901
+-- generated: ed0c36c99e3b
 NS.RegisterNamedMob(141108, {
     name = "Wiley Jaki",
     subtitle = "Vulpera · Bilge Rats",
@@ -7880,7 +7726,6 @@ NS.RegisterNamedMob(141108, {
         { "Status", "Killable" },
     },
     summary = [=[Wiley Jaki is a vulpera located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Double Strike",
@@ -7903,7 +7748,7 @@ NS.RegisterNamedMob(141108, {
 -- === END: 141108 ===
 
 -- === ENTRY: 127413 ===
--- generated: eb0d9c9c4164
+-- generated: eda9ff9a45e4
 NS.RegisterNamedMob(127413, {
     name = "Kurek the Lost",
     subtitle = "Wendigo",
@@ -7917,7 +7762,6 @@ NS.RegisterNamedMob(127413, {
         { "Status", "Killable" },
     },
     summary = [=[Kurek the Lost is a wendigo located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Avalanche",
@@ -7984,7 +7828,7 @@ NS.RegisterNamedMob(126783, {
 -- === END: 126783 ===
 
 -- === ENTRY: 139290 ===
--- generated: c9da9f822028
+-- generated: 505cc332aebd
 NS.RegisterNamedMob(139290, {
     name = "Maison the Portable",
     subtitle = "Hermit crab",
@@ -7998,7 +7842,6 @@ NS.RegisterNamedMob(139290, {
         { "Status", "Killable" },
     },
     summary = [=[Maison the Portable is a hermit crab located on the Umber Shore in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244776,
@@ -8028,7 +7871,7 @@ NS.RegisterNamedMob(139290, {
 -- === END: 139290 ===
 
 -- === ENTRY: 145639 ===
--- generated: 77b63b1e10cf
+-- generated: 87b3e54f26c3
 NS.RegisterNamedMob(145639, {
     name = "Nebbik Megafuel",
     subtitle = "Named Creature",
@@ -8041,7 +7884,6 @@ NS.RegisterNamedMob(145639, {
         { "Status", "Killable" },
     },
     summary = [=[Nebbik Megafuel is a goblin operating a shredder in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288949,
@@ -8064,7 +7906,7 @@ NS.RegisterNamedMob(145639, {
 -- === END: 145639 ===
 
 -- === ENTRY: 141099 ===
--- generated: 16ca02c89800
+-- generated: 4d2ff153294f
 NS.RegisterNamedMob(141099, {
     name = "Helmsman Miria",
     subtitle = "Human · Kul Tiras",
@@ -8079,7 +7921,6 @@ NS.RegisterNamedMob(141099, {
         { "Status", "Killable" },
     },
     summary = [=[Helmsman Miria is a human located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271310,
@@ -8112,7 +7953,7 @@ NS.RegisterNamedMob(141099, {
 -- === END: 141099 ===
 
 -- === ENTRY: 126966 ===
--- generated: 75718b98eeb4
+-- generated: 9ef708b6c82e
 NS.RegisterNamedMob(126966, {
     name = "Midland Doe",
     subtitle = "Deer",
@@ -8126,7 +7967,6 @@ NS.RegisterNamedMob(126966, {
         { "Status", "Killable" },
     },
     summary = [=[Midland Does are deer located at Fizzsprings Resort in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256382,
@@ -8140,7 +7980,7 @@ NS.RegisterNamedMob(126966, {
 -- === END: 126966 ===
 
 -- === ENTRY: 126170 ===
--- generated: 24e21de0493a
+-- generated: 1a685cde78d6
 NS.RegisterNamedMob(126170, {
     name = "Mind-addled Enforcer",
     subtitle = "Human",
@@ -8154,7 +7994,6 @@ NS.RegisterNamedMob(126170, {
         { "Status", "Killable" },
     },
     summary = [=[Mind-addled Enforcers are humans located at Anglepoint Packing District in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260191,
@@ -8205,7 +8044,7 @@ NS.RegisterNamedMob(126929, {
 -- === END: 126929 ===
 
 -- === ENTRY: 129833 ===
--- generated: 696739dfb908
+-- generated: 524573bd88a0
 NS.RegisterNamedMob(129833, {
     name = "Mossfang Matriarch",
     subtitle = "Spider",
@@ -8219,7 +8058,6 @@ NS.RegisterNamedMob(129833, {
         { "Status", "Killable" },
     },
     summary = [=[Mossfang Matriarch is a spider located in Fernwood Ridge in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Venom Wave",
@@ -8266,7 +8104,7 @@ NS.RegisterNamedMob(126369, {
 -- === END: 126369 ===
 
 -- === ENTRY: 126967 ===
--- generated: a236d143fdc4
+-- generated: 17bf720f6855
 NS.RegisterNamedMob(126967, {
     name = "Midland Stag",
     subtitle = "Stag",
@@ -8280,7 +8118,6 @@ NS.RegisterNamedMob(126967, {
         { "Status", "Killable" },
     },
     summary = [=[Midland Stags are stags located at Fizzsprings Resort in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265165,
@@ -8294,7 +8131,7 @@ NS.RegisterNamedMob(126967, {
 -- === END: 126967 ===
 
 -- === ENTRY: 126189 ===
--- generated: f8b1f0388942
+-- generated: 5e37141304a4
 NS.RegisterNamedMob(126189, {
     name = "Mindbent Thrashneck",
     subtitle = "Threshadon",
@@ -8308,7 +8145,6 @@ NS.RegisterNamedMob(126189, {
         { "Status", "Killable" },
     },
     summary = [=[Mindbent Thrashnecks are threshadons located at Krakenbane Cove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260199,
@@ -8330,7 +8166,7 @@ NS.RegisterNamedMob(126189, {
 -- === END: 126189 ===
 
 -- === ENTRY: 134106 ===
--- generated: 48902de2b78a
+-- generated: 986dea408d12
 NS.RegisterNamedMob(134106, {
     name = "Lumbergrasp Sentinel",
     subtitle = "Wicker brute",
@@ -8344,7 +8180,6 @@ NS.RegisterNamedMob(134106, {
         { "Status", "Killable" },
     },
     summary = [=[The Lumbergrasp Sentinel is a wicker brute located at Algerson Lumber Yard in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263932,
@@ -8381,7 +8216,7 @@ NS.RegisterNamedMob(134106, {
 -- === END: 134106 ===
 
 -- === ENTRY: 126681 ===
--- generated: 462740216660
+-- generated: 5fc0a3071be6
 NS.RegisterNamedMob(126681, {
     name = "Merciless Aberration",
     subtitle = "Merciless one · Deepwarden Followers",
@@ -8396,7 +8231,6 @@ NS.RegisterNamedMob(126681, {
         { "Status", "Killable" },
     },
     summary = [=[Merciless Aberrations are merciless ones located in Krakenbane Cove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260237,
@@ -8419,7 +8253,7 @@ NS.RegisterNamedMob(126681, {
 -- === END: 126681 ===
 
 -- === ENTRY: 127143 ===
--- generated: 0b04e7fd1dc4
+-- generated: 713e1759f4fa
 NS.RegisterNamedMob(127143, {
     name = "Dockmaster Marl",
     subtitle = "Human · Irontide Raiders",
@@ -8436,7 +8270,6 @@ NS.RegisterNamedMob(127143, {
     summary = [=[
         Dockmaster Marl is a human located in Freehold in Tiragarde Sound. The Dockmaster's Strongbox and the Irontide Attack Plans are found next to him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271842,
@@ -8479,7 +8312,7 @@ NS.RegisterNamedMob(128896, {
 -- === END: 128896 ===
 
 -- === ENTRY: 136938 ===
--- generated: a31908f80b3f
+-- generated: 5e1c7ce8b5f4
 NS.RegisterNamedMob(136938, {
     name = "Merciless Mindeater",
     subtitle = "Merciless one",
@@ -8493,7 +8326,6 @@ NS.RegisterNamedMob(136938, {
         { "Status", "Killable" },
     },
     summary = [=[Merciless Mindeaters are merciless ones located at Anglepoint Wharf in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260145,
@@ -8533,7 +8365,7 @@ NS.RegisterNamedMob(129842, {
 -- === END: 129842 ===
 
 -- === ENTRY: 131252 ===
--- generated: 11870d5a69b0
+-- generated: 9042e897e408
 NS.RegisterNamedMob(131252, {
     name = "Merianae",
     subtitle = "Saurolisk",
@@ -8547,7 +8379,6 @@ NS.RegisterNamedMob(131252, {
         { "Status", "Killable" },
     },
     summary = [=[Merianae is a saurolisk located in the Dewscale Grotto in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259994,
@@ -8580,7 +8411,7 @@ NS.RegisterNamedMob(131252, {
 -- === END: 131252 ===
 
 -- === ENTRY: 137181 ===
--- generated: 4abc69dde99d
+-- generated: 89b62cbab90b
 NS.RegisterNamedMob(137181, {
     name = "Mead-Craving Crane",
     subtitle = "Crane",
@@ -8596,7 +8427,6 @@ NS.RegisterNamedMob(137181, {
     summary = [=[
         Mead-Craving Cranes are cranes located in Blushwater Brook in Tiragarde Sound. They attack after speaking with Walter Ferrel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -8610,7 +8440,7 @@ NS.RegisterNamedMob(137181, {
 -- === END: 137181 ===
 
 -- === ENTRY: 142599 ===
--- generated: 3510e939419b
+-- generated: 7da9adee3c38
 NS.RegisterNamedMob(142599, {
     name = "Murloc (Tiragarde Sound)",
     subtitle = "Murloc",
@@ -8627,7 +8457,6 @@ NS.RegisterNamedMob(142599, {
     summary = [=[
         Murloc is a murloc located in Fogcliff Strand in Tiragarde Sound as part of the Squirgle of the Depths fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235857,
@@ -8665,7 +8494,7 @@ NS.RegisterNamedMob(125347, {
 -- === END: 125347 ===
 
 -- === ENTRY: 145509 ===
--- generated: be3a20b1afc4
+-- generated: 9c00e336d0cd
 NS.RegisterNamedMob(145509, {
     name = "Norwington Honor Guard",
     subtitle = "Human · Kul Tiras",
@@ -8681,7 +8510,6 @@ NS.RegisterNamedMob(145509, {
         { "Status", "Killable" },
     },
     summary = [=[Norwington Honor Guards are humans located at the Norwington Estate in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261488,
@@ -8741,7 +8569,7 @@ NS.RegisterNamedMob(126659, {
 -- === END: 126659 ===
 
 -- === ENTRY: 128408 ===
--- generated: 6d90eba2b86d
+-- generated: 16963b341e15
 NS.RegisterNamedMob(128408, {
     name = "Nolpe",
     subtitle = "Siren",
@@ -8755,7 +8583,6 @@ NS.RegisterNamedMob(128408, {
         { "Status", "Killable" },
     },
     summary = [=[Nolpe is a siren located in the Wailing Tideways in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255597,
@@ -8780,7 +8607,7 @@ NS.RegisterNamedMob(128408, {
 -- === END: 128408 ===
 
 -- === ENTRY: 126709 ===
--- generated: bcdfa3b1bc6c
+-- generated: 1a3ac6c384f2
 NS.RegisterNamedMob(126709, {
     name = "Noblehoof Doe",
     subtitle = "Deer",
@@ -8794,7 +8621,6 @@ NS.RegisterNamedMob(126709, {
         { "Status", "Killable" },
     },
     summary = [=[Noblehoof Does are deer located in the Rockskip Woodlands in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256382,
@@ -8812,7 +8638,7 @@ NS.RegisterNamedMob(126709, {
 -- === END: 126709 ===
 
 -- === ENTRY: 128995 ===
--- generated: d04e2d36cce4
+-- generated: 94ae76d88cc3
 NS.RegisterNamedMob(128995, {
     name = "Ookin Swabby",
     subtitle = "Hozen · Bilge Rats, Ookin tribe",
@@ -8829,7 +8655,6 @@ NS.RegisterNamedMob(128995, {
     summary = [=[
         The Ookin Swabbies are a pair of hozen located beneath the entrance to Blacktooth's Grin in Freehold in Tiragarde Sound. The book Every Pirate Swabs the Poop Deck can be found by a chair nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115006,
@@ -8848,7 +8673,7 @@ NS.RegisterNamedMob(128995, {
 -- === END: 128995 ===
 
 -- === ENTRY: 140914 ===
--- generated: 7e760776cb58
+-- generated: d5bc6467ca86
 NS.RegisterNamedMob(140914, {
     name = "Beckett 'Salty Dog' Ogden",
     subtitle = "Human · Irontide Raiders",
@@ -8863,7 +8688,6 @@ NS.RegisterNamedMob(140914, {
         { "Status", "Killable" },
     },
     summary = [=[Beckett 'Salty Dog' Ogden is a human located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270132,
@@ -8923,7 +8747,7 @@ NS.RegisterNamedMob(126625, {
 -- === END: 126625 ===
 
 -- === ENTRY: 130364 ===
--- generated: eec1c4344ff2
+-- generated: 2731fe3314ce
 NS.RegisterNamedMob(130364, {
     name = "Mutinous Falconer",
     subtitle = "Human",
@@ -8938,7 +8762,6 @@ NS.RegisterNamedMob(130364, {
         { "Status", "Killable" },
     },
     summary = [=[Mutinous Falconers are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277517,
@@ -8972,7 +8795,7 @@ NS.RegisterNamedMob(130364, {
 -- === END: 130364 ===
 
 -- === ENTRY: 130410 ===
--- generated: 55d71590f200
+-- generated: 79d063e75b43
 NS.RegisterNamedMob(130410, {
     name = "Mutinous Halberdier",
     subtitle = "Human",
@@ -8986,7 +8809,6 @@ NS.RegisterNamedMob(130410, {
         { "Status", "Killable" },
     },
     summary = [=[Mutinous Halberdiers are humans located in Greystone Keep in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277491,
@@ -9023,7 +8845,7 @@ NS.RegisterNamedMob(130410, {
 -- === END: 130410 ===
 
 -- === ENTRY: 139205 ===
--- generated: 174a457d77c7
+-- generated: 1c2d142d2d4e
 NS.RegisterNamedMob(139205, {
     name = "P4-N73R4",
     subtitle = "Mechanized animal",
@@ -9037,7 +8859,6 @@ NS.RegisterNamedMob(139205, {
         { "Status", "Killable" },
     },
     summary = [=[P4-N73R4 is a mechanical tiger located at Abandoned Junkheap in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278115,
@@ -9101,7 +8922,7 @@ NS.RegisterNamedMob(126708, {
 -- === END: 126708 ===
 
 -- === ENTRY: 141552 ===
--- generated: da9293ff2fca
+-- generated: c2712a3cbaeb
 NS.RegisterNamedMob(141552, {
     name = "Ookin Pillager",
     subtitle = "Hozen · Bilge Rats, Ookin tribe",
@@ -9116,7 +8937,6 @@ NS.RegisterNamedMob(141552, {
         { "Status", "Killable" },
     },
     summary = [=[Ookin Pillagers are hozen located in Vigil Hill in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -9155,7 +8975,7 @@ NS.RegisterNamedMob(127289, {
 -- === END: 127289 ===
 
 -- === ENTRY: 127290 ===
--- generated: 651e53361efe
+-- generated: 060c0ca7f92b
 NS.RegisterNamedMob(127290, {
     name = "Mugg",
     subtitle = "Saurolisk · Grimestone",
@@ -9170,7 +8990,6 @@ NS.RegisterNamedMob(127290, {
         { "Status", "Killable" },
     },
     summary = [=[Mugg is a saurolisk located in Mistfall Cleft in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259579,
@@ -9211,7 +9030,7 @@ NS.RegisterNamedMob(127290, {
 -- === END: 127290 ===
 
 -- === ENTRY: 130497 ===
--- generated: bb51d10ac588
+-- generated: 2852aac44119
 NS.RegisterNamedMob(130497, {
     name = "Overlook Seahawk",
     subtitle = "Hawk",
@@ -9227,7 +9046,6 @@ NS.RegisterNamedMob(130497, {
     summary = [=[
         Overlook Seahawks are hawks found at Greystone Keep in Tiragarde Sound. Some of them are pets of Mutinous Falconers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163716,
@@ -9241,7 +9059,7 @@ NS.RegisterNamedMob(130497, {
 -- === END: 130497 ===
 
 -- === ENTRY: 129590 ===
--- generated: 79ff2c9c6a5f
+-- generated: 5c49b8a49a45
 NS.RegisterNamedMob(129590, {
     name = "Prince Rathaw",
     subtitle = "Fire elemental",
@@ -9255,7 +9073,6 @@ NS.RegisterNamedMob(129590, {
         { "Status", "Killable" },
     },
     summary = [=[Prince Rathaw is a fire elemental located in the Longdrop Hot Springs in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259978,
@@ -9377,7 +9194,7 @@ NS.RegisterNamedMob("proudmoore_guard_npc", {
 -- === END: proudmoore_guard_npc ===
 
 -- === ENTRY: 128407 ===
--- generated: 48f0dad85800
+-- generated: 8a5dee86ff62
 NS.RegisterNamedMob(128407, {
     name = "Patheope",
     subtitle = "Siren",
@@ -9391,7 +9208,6 @@ NS.RegisterNamedMob(128407, {
         { "Status", "Killable" },
     },
     summary = [=[Patheope is a siren located in the Wailing Tideways in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255597,
@@ -9414,7 +9230,7 @@ NS.RegisterNamedMob(128407, {
 -- === END: 128407 ===
 
 -- === ENTRY: 147059 ===
--- generated: d9f9aaff25c0
+-- generated: dbefe503396b
 NS.RegisterNamedMob(147059, {
     name = "Proudmoore Infantry",
     subtitle = "Human · Proudmoore Admiralty",
@@ -9432,7 +9248,6 @@ NS.RegisterNamedMob(147059, {
     summary = [=[
         Proudmoore Infantry are humans riding horses in Ashvane Foundry in Tiragarde Sound and are present in Tol Dagor during the extraction of Priscilla Ashvane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -9465,7 +9280,7 @@ NS.RegisterNamedMob(147059, {
 -- === END: 147059 ===
 
 -- === ENTRY: 137779 ===
--- generated: c7ab268b837e
+-- generated: 4860f68bd131
 NS.RegisterNamedMob(137779, {
     name = "Rhenik Loyalist",
     subtitle = "Human · Fogsail Freebooters",
@@ -9480,7 +9295,6 @@ NS.RegisterNamedMob(137779, {
         { "Status", "Killable" },
     },
     summary = [=[Rhenik Loyalists are human pirates loyal to Captain Rhenik located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274377,
@@ -9499,7 +9313,7 @@ NS.RegisterNamedMob(137779, {
 -- === END: 137779 ===
 
 -- === ENTRY: 137776 ===
--- generated: fdbf930cd574
+-- generated: 1776721c22f8
 NS.RegisterNamedMob(137776, {
     name = "Captain Rhenik",
     subtitle = "Human · Fogsail Freebooters",
@@ -9518,7 +9332,6 @@ NS.RegisterNamedMob(137776, {
 
         With his death Owings became Captain Owings and the Fogsail Freebooters rejected Ashvane and instead opened up their port to the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274680,
@@ -9553,7 +9366,7 @@ NS.RegisterNamedMob(137776, {
 -- === END: 137776 ===
 
 -- === ENTRY: 125957 ===
--- generated: fdf328b8e3c6
+-- generated: 2a6d322017ce
 NS.RegisterNamedMob(125957, {
     name = "Possessed Dockworker",
     subtitle = "Human",
@@ -9569,7 +9382,6 @@ NS.RegisterNamedMob(125957, {
     summary = [=[
         Possessed Dockworkers are humans located at Anglepoint Packing District in Tiragarde Sound. Bringing them to low health will cause the Parasitic Mindstealers to let go of their victims.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260163,
@@ -9592,7 +9404,7 @@ NS.RegisterNamedMob(125957, {
 -- === END: 125957 ===
 
 -- === ENTRY: 139278 ===
--- generated: cce5aa698203
+-- generated: 88fae218485f
 NS.RegisterNamedMob(139278, {
     name = "Ranja",
     subtitle = "Polar bear",
@@ -9606,7 +9418,6 @@ NS.RegisterNamedMob(139278, {
         { "Status", "Killable" },
     },
     summary = [=[Ranja is a polar bear located in the Stagheart Cliffs in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54632,
@@ -9644,7 +9455,7 @@ NS.RegisterNamedMob(139278, {
 -- === END: 139278 ===
 
 -- === ENTRY: 147073 ===
--- generated: 8f965b573347
+-- generated: a36348e86332
 NS.RegisterNamedMob(147073, {
     name = "Proudmoore Sentry",
     subtitle = "Human · Proudmoore Admiralty",
@@ -9662,7 +9473,6 @@ NS.RegisterNamedMob(147073, {
     summary = [=[
         Proudmoore Sentries are humans located in Ashvane Foundry in Tiragarde Sound and in Tol Dagor during the extraction of Priscilla Ashvane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274377,
@@ -9694,7 +9504,7 @@ NS.RegisterNamedMob(147073, {
 -- === END: 147073 ===
 
 -- === ENTRY: 141503 ===
--- generated: 3a7c19ada321
+-- generated: 4ea027e41d70
 NS.RegisterNamedMob(141503, {
     name = "Proudmoore Marine",
     subtitle = "Human · Proudmoore Admiralty",
@@ -9711,7 +9521,6 @@ NS.RegisterNamedMob(141503, {
     summary = [=[
         Proudmoore Marines are humans attacking Plunder Harbor in Tiragarde Sound during the Horde War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269882,
@@ -9727,7 +9536,7 @@ NS.RegisterNamedMob(141503, {
 -- === END: 141503 ===
 
 -- === ENTRY: 132179 ===
--- generated: e17855dcd4b9
+-- generated: 79aa88897d94
 NS.RegisterNamedMob(132179, {
     name = "Raging Swell",
     subtitle = "Water elemental",
@@ -9741,7 +9550,6 @@ NS.RegisterNamedMob(132179, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Swell is a water elemental located in the Fizzsprings Resort in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265045,
@@ -9776,7 +9584,7 @@ NS.RegisterNamedMob(132179, {
 -- === END: 132179 ===
 
 -- === ENTRY: 140421 ===
--- generated: 4be3204a4076
+-- generated: 55d5bcf7845b
 NS.RegisterNamedMob(140421, {
     name = "Parrot-in-Training",
     subtitle = "Parrot",
@@ -9790,7 +9598,6 @@ NS.RegisterNamedMob(140421, {
         { "Location", "Loose Cannon, Boralus; Tiragarde Sound" },
     },
     summary = [=[Parrots-in-Training are parrots located in the Loose Cannon in Boralus and in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Swoop",
@@ -9823,7 +9630,7 @@ NS.RegisterNamedMob(126824, {
 -- === END: 126824 ===
 
 -- === ENTRY: 137426 ===
--- generated: ce2bf3576a31
+-- generated: d844aad076e7
 NS.RegisterNamedMob(137426, {
     name = "Raging Earthguard",
     subtitle = "Earth revenant",
@@ -9837,7 +9644,6 @@ NS.RegisterNamedMob(137426, {
         { "Status", "Killable" },
     },
     summary = [=[The Raging Earthguard is an earth revenant located in the Rockskip Woodlands in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257552,
@@ -9860,7 +9666,7 @@ NS.RegisterNamedMob(137426, {
 -- === END: 137426 ===
 
 -- === ENTRY: 141980 ===
--- generated: 1eabac503e82
+-- generated: 3a7eab234d2d
 NS.RegisterNamedMob(141980, {
     name = "Alchemist Pitts",
     subtitle = "Human · Ashvane Trading Company",
@@ -9875,7 +9681,6 @@ NS.RegisterNamedMob(141980, {
         { "Status", "Killable" },
     },
     summary = [=[Alchemist Pitts is a human located in a cave in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277218,
@@ -9916,7 +9721,7 @@ NS.RegisterNamedMob(141980, {
 -- === END: 141980 ===
 
 -- === ENTRY: 125959 ===
--- generated: 5c116c7dc978
+-- generated: 103540bba3a4
 NS.RegisterNamedMob(125959, {
     name = "Parasitic Mindstealer",
     subtitle = "Merciless one",
@@ -9932,7 +9737,6 @@ NS.RegisterNamedMob(125959, {
     summary = [=[
         Parasitic Mindstealers are merciless ones located at Anglepoint Packing District in Tiragarde Sound. They warp the minds of Possessed Dockworkers, but will let go when their victims are brought to low health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260182,
@@ -9953,7 +9757,7 @@ NS.RegisterNamedMob(125959, {
 -- === END: 125959 ===
 
 -- === ENTRY: 130508 ===
--- generated: 65738ccca0dd
+-- generated: 45f2c9b0ac14
 NS.RegisterNamedMob(130508, {
     name = "Broodmother Razora",
     subtitle = "Saurolisk",
@@ -9967,7 +9771,6 @@ NS.RegisterNamedMob(130508, {
         { "Status", "Killable" },
     },
     summary = [=[Broodmother Razora is a saurolisk located at Greystone Relief in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256916,
@@ -10049,7 +9852,7 @@ NS.RegisterNamedMob(143040, {
 -- === END: 143040 ===
 
 -- === ENTRY: 147044 ===
--- generated: 04d0da2c58d3
+-- generated: a993d09d58dc
 NS.RegisterNamedMob(147044, {
     name = "Captain Serafina",
     subtitle = "Human · Kul Tiras",
@@ -10068,7 +9871,6 @@ NS.RegisterNamedMob(147044, {
 
         She was killed when the Horde planned to free Priscilla Ashvane and needed a guise to get to Tol Dagor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269890,
@@ -10096,7 +9898,7 @@ NS.RegisterNamedMob(147044, {
 -- === END: 147044 ===
 
 -- === ENTRY: 133285 ===
--- generated: adb0072bd198
+-- generated: 5a1ce43814b3
 NS.RegisterNamedMob(133285, {
     name = "Riverbottom Hunter",
     subtitle = "Crane",
@@ -10110,7 +9912,6 @@ NS.RegisterNamedMob(133285, {
         { "Status", "Killable" },
     },
     summary = [=[Riverbottom Hunters are cranes located in Blushwater Brook in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -10124,7 +9925,7 @@ NS.RegisterNamedMob(133285, {
 -- === END: 133285 ===
 
 -- === ENTRY: 129571 ===
--- generated: 19df013ebd5f
+-- generated: a08a9d1a1c2d
 NS.RegisterNamedMob(129571, {
     name = "Savage Wendigo",
     subtitle = "Wendigo",
@@ -10138,7 +9939,6 @@ NS.RegisterNamedMob(129571, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Wendigo are wendigo located in the Waning Glacier in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259854,
@@ -10209,7 +10009,7 @@ NS.RegisterNamedMob(138302, {
 -- === END: 138302 ===
 
 -- === ENTRY: 140915 ===
--- generated: 5088410f3227
+-- generated: 28f81db6ba12
 NS.RegisterNamedMob(140915, {
     name = "Luna 'Stabby' Roscoe",
     subtitle = "Human · Irontide Raiders",
@@ -10224,7 +10024,6 @@ NS.RegisterNamedMob(140915, {
         { "Status", "Killable" },
     },
     summary = [=[Luna 'Stabby' Roscoe is a human located in the Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271310,
@@ -10264,7 +10063,7 @@ NS.RegisterNamedMob(140915, {
 -- === END: 140915 ===
 
 -- === ENTRY: 138303 ===
--- generated: 9c1bb6550f32
+-- generated: 1c9ec3848360
 NS.RegisterNamedMob(138303, {
     name = "Roughneck Goon",
     subtitle = "Human · Roughnecks",
@@ -10279,7 +10078,6 @@ NS.RegisterNamedMob(138303, {
         { "Status", "Killable" },
     },
     summary = [=[Roughneck Goons are humans located at Timberfell Outpost in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Backhand",
@@ -10337,7 +10135,7 @@ NS.RegisterNamedMob(126530, {
 -- === END: 126530 ===
 
 -- === ENTRY: 141051 ===
--- generated: b4e8ab957a39
+-- generated: 07d6ef4a6fd8
 NS.RegisterNamedMob(141051, {
     name = "Rustfur Matriarch",
     subtitle = "Wolf",
@@ -10351,7 +10149,6 @@ NS.RegisterNamedMob(141051, {
         { "Status", "Killable" },
     },
     summary = [=[Rustfur Matriarch is a wolf located in Kennings Lodge in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259880,
@@ -10376,7 +10173,7 @@ NS.RegisterNamedMob(141051, {
 -- === END: 141051 ===
 
 -- === ENTRY: 123236 ===
--- generated: 72d0c7e8c2a5
+-- generated: 6b549a26d485
 NS.RegisterNamedMob(123236, {
     name = "Scuttlestep Crab",
     subtitle = "Crab",
@@ -10392,7 +10189,6 @@ NS.RegisterNamedMob(123236, {
     summary = [=[
         Scuttlestep Crabs are crabs located at the Umber Shore in Tiragarde Sound. They are hunted by the nearby Brinefang Tidestalkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79174,
@@ -10433,7 +10229,7 @@ NS.RegisterNamedMob(131221, {
 -- === END: 131221 ===
 
 -- === ENTRY: 129002 ===
--- generated: 3b0975f2865f
+-- generated: c6447df39ade
 NS.RegisterNamedMob(129002, {
     name = "Scruffhide Bear",
     subtitle = "Bear",
@@ -10447,7 +10243,6 @@ NS.RegisterNamedMob(129002, {
         { "Status", "Killable" },
     },
     summary = [=[Scruffhide Bears are bears located in the Westwind Weald in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212207,
@@ -10465,7 +10260,7 @@ NS.RegisterNamedMob(129002, {
 -- === END: 129002 ===
 
 -- === ENTRY: 126463 ===
--- generated: f97f18dbad03
+-- generated: e6ad673cc811
 NS.RegisterNamedMob(126463, {
     name = "Saltfeather Eagle",
     subtitle = "Hawk",
@@ -10479,7 +10274,6 @@ NS.RegisterNamedMob(126463, {
         { "Status", "Killable" },
     },
     summary = [=[Saltfeather Eagles are hawks found at the Deathmist Hills and Eastpoint Station in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -10515,7 +10309,7 @@ NS.RegisterNamedMob(129866, {
 -- === END: 129866 ===
 
 -- === ENTRY: 123352 ===
--- generated: 8b9285e9799a
+-- generated: 74b31039dd57
 NS.RegisterNamedMob(123352, {
     name = "Snowpelt Howler",
     subtitle = "Wolf",
@@ -10529,7 +10323,6 @@ NS.RegisterNamedMob(123352, {
         { "Status", "Killable" },
     },
     summary = [=[Snowpelt Howlers are wolves located in the Waning Glacier in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258147,
@@ -10565,7 +10358,7 @@ NS.RegisterNamedMob(127600, {
 -- === END: 127600 ===
 
 -- === ENTRY: captain_amalia_stone ===
--- generated: d03d135721c6
+-- generated: 778965c3f18d
 NS.RegisterNamedMob("captain_amalia_stone", {
     name = "Captain Amalia Stone",
     subtitle = "Forsaken, Undercity, Horde",
@@ -10580,7 +10373,6 @@ NS.RegisterNamedMob("captain_amalia_stone", {
     summary = [=[
         Captain Amalia Stone is a former human soldier of Kul Tiras tasked with defending Bridgeport in Tiragarde Sound. She died doing her duty and was raised as a Forsaken during the Fourth War. Despite difficulties in betraying her own, she decided to collaborate with the Horde and accompanied them throughout the their war campaign and stayed with the Forsaken after the war.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272482,
@@ -10644,7 +10436,7 @@ NS.RegisterNamedMob("captain_amalia_stone", {
 -- === END: captain_amalia_stone ===
 
 -- === ENTRY: 137519 ===
--- generated: eb390e7b78e6
+-- generated: 5bd31306cbec
 NS.RegisterNamedMob(137519, {
     name = "Quartermaster Ssylis",
     subtitle = "Saurok · Bilge Rats, Brinescale",
@@ -10659,7 +10451,6 @@ NS.RegisterNamedMob(137519, {
         { "Status", "Killable" },
     },
     summary = [=[Quartermaster Ssylis is a saurok located in a cave in Krakenbane Cove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -10712,7 +10503,7 @@ NS.RegisterNamedMob(123231, {
 -- === END: 123231 ===
 
 -- === ENTRY: 139285 ===
--- generated: 50b8cad2d1a9
+-- generated: 1070a1e91d50
 NS.RegisterNamedMob(139285, {
     name = "Shiverscale the Toxic",
     subtitle = "Eel",
@@ -10726,7 +10517,6 @@ NS.RegisterNamedMob(139285, {
         { "Status", "Killable" },
     },
     summary = [=[Shiverscale the Toxic is an eel located in Fogcliff Strand in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79560,
@@ -10783,7 +10573,7 @@ NS.RegisterNamedMob(126677, {
 -- === END: 126677 ===
 
 -- === ENTRY: 139135 ===
--- generated: 80b926c97a73
+-- generated: 67f3d5df89d3
 NS.RegisterNamedMob(139135, {
     name = "Squirgle of the Depths",
     subtitle = "Deep sea murloc",
@@ -10799,7 +10589,6 @@ NS.RegisterNamedMob(139135, {
     summary = [=[
         Squirgle of the Depths is a deep sea murloc located in Fogcliff Strand in Tiragarde Sound. During the fight, Murlocs and Water Bubbles appear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278465,
@@ -10836,7 +10625,7 @@ NS.RegisterNamedMob(139135, {
 -- === END: 139135 ===
 
 -- === ENTRY: 139152 ===
--- generated: 00d3a5fbb5ca
+-- generated: dc9549f10069
 NS.RegisterNamedMob(139152, {
     name = "Carla Smirk",
     subtitle = "Human · Irontide Raiders",
@@ -10851,7 +10640,6 @@ NS.RegisterNamedMob(139152, {
         { "Status", "Killable" },
     },
     summary = [=[Carla Smirk is a human located on a ship in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278433,
@@ -10896,7 +10684,7 @@ NS.RegisterNamedMob(139152, {
 -- === END: 139152 ===
 
 -- === ENTRY: 132280 ===
--- generated: 0984d322c194
+-- generated: 0fdd1bd2b999
 NS.RegisterNamedMob(132280, {
     name = "Squacks",
     subtitle = "Parrot",
@@ -10910,7 +10698,6 @@ NS.RegisterNamedMob(132280, {
         { "Status", "Killable" },
     },
     summary = [=[Squacks is a parrot located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264572,
@@ -10965,7 +10752,7 @@ NS.RegisterNamedMob(126583, {
 -- === END: 126583 ===
 
 -- === ENTRY: 129484 ===
--- generated: 7b7cf5aef3ba
+-- generated: fa59bd83fa9e
 NS.RegisterNamedMob(129484, {
     name = "Steam Elemental (Tiragarde Sound)",
     subtitle = "Steam elemental",
@@ -10979,7 +10766,6 @@ NS.RegisterNamedMob(129484, {
         { "Status", "Killable" },
     },
     summary = [=[Steam Elementals are steam elementals located in the Longdrop Hot Springs in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260089,
@@ -11046,7 +10832,7 @@ NS.RegisterNamedMob(136927, {
 -- === END: 136927 ===
 
 -- === ENTRY: 128710 ===
--- generated: 67514bc5d845
+-- generated: 11b366bd5546
 NS.RegisterNamedMob(128710, {
     name = "Shattered Hydra",
     subtitle = "Hydra",
@@ -11062,7 +10848,6 @@ NS.RegisterNamedMob(128710, {
     summary = [=[
         Shattered Hydras are hydras found off the coasts of southeastern Nazmir and northeastern Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254920,
@@ -11076,7 +10861,7 @@ NS.RegisterNamedMob(128710, {
 -- === END: 128710 ===
 
 -- === ENTRY: 126237 ===
--- generated: f4f046294b75
+-- generated: 6ae1835fa0ab
 NS.RegisterNamedMob(126237, {
     name = "Tide Lurker",
     subtitle = "Krolusk",
@@ -11090,7 +10875,6 @@ NS.RegisterNamedMob(126237, {
         { "Status", "Killable" },
     },
     summary = [=[Tide Lurkers are krolusks located at the Wailing Tideway in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255595,
@@ -11110,7 +10894,7 @@ NS.RegisterNamedMob(126237, {
 -- === END: 126237 ===
 
 -- === ENTRY: 139080 ===
--- generated: 2d0a6ea6991b
+-- generated: 954c5148b91d
 NS.RegisterNamedMob(139080, {
     name = "Timbershore Fox",
     subtitle = "Fox",
@@ -11126,7 +10910,6 @@ NS.RegisterNamedMob(139080, {
     summary = [=[
         Timbershore Foxes are foxes found mainly near Vigil Hill in Tiragarde Sound. They are often found watching over Timbershore Kits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75529,
@@ -11145,7 +10928,7 @@ NS.RegisterNamedMob(139080, {
 -- === END: 139080 ===
 
 -- === ENTRY: 137807 ===
--- generated: 6cc55a11e0c3
+-- generated: 9e4e62560c2e
 NS.RegisterNamedMob(137807, {
     name = "Navigator Swink",
     subtitle = "Human · Fogsail Freebooters",
@@ -11162,7 +10945,6 @@ NS.RegisterNamedMob(137807, {
     summary = [=[
         Navigator Swink is a human located in Plunder Harbor within Tiragarde Sound. Originally a member of the Alliance, Swing would defect and join the Fogsail Freebooters under the command of Captain Rhenik. During First Mate Owings mutiny, Swink was approached by an adventurer of the Horde, who gave him false orders that Captain Rhenik wanted to open the harbor to the Horde. Outraged over this Swink attacked and in the subsequently battle lost his life with his dying words expressing glory to the Alliance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214794,
@@ -11206,7 +10988,7 @@ NS.RegisterNamedMob(139107, {
 -- === END: 139107 ===
 
 -- === ENTRY: 139289 ===
--- generated: 2d00db13d2e0
+-- generated: a13d379580fc
 NS.RegisterNamedMob(139289, {
     name = "Tentulos the Drifter",
     subtitle = "Helsquid",
@@ -11220,7 +11002,6 @@ NS.RegisterNamedMob(139289, {
         { "Status", "Killable" },
     },
     summary = [=[Tentulos the Drifter is a helsquid located north of Old Drust Road in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270005,
@@ -11245,7 +11026,7 @@ NS.RegisterNamedMob(139289, {
 -- === END: 139289 ===
 
 -- === ENTRY: 128999 ===
--- generated: 52c5aa2fad18
+-- generated: 52570e839329
 NS.RegisterNamedMob(128999, {
     name = "Harlan Sweete",
     subtitle = "Human · Irontide Raiders",
@@ -11269,7 +11050,6 @@ NS.RegisterNamedMob(128999, {
 
         He is the last boss of the Freehold dungeon and is killed by adventurers, with his death acknowledged in a later quest by Flynn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Loaded Dice: All Hands!",
@@ -11384,7 +11164,7 @@ NS.RegisterNamedMob(128999, {
 -- === END: 128999 ===
 
 -- === ENTRY: 129768 ===
--- generated: 9ae336e78a13
+-- generated: 3db6afacd354
 NS.RegisterNamedMob(129768, {
     name = "Timberbough Invader",
     subtitle = "Wicker man",
@@ -11398,7 +11178,6 @@ NS.RegisterNamedMob(129768, {
         { "Status", "Killable" },
     },
     summary = [=[Timberbough Invaders are wicker men located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257258,
@@ -11420,7 +11199,7 @@ NS.RegisterNamedMob(129768, {
 -- === END: 129768 ===
 
 -- === ENTRY: 129624 ===
--- generated: d101dd20c94f
+-- generated: de81565e0092
 NS.RegisterNamedMob(129624, {
     name = "Timberfang Lurker",
     subtitle = "Wicker beast",
@@ -11434,7 +11213,6 @@ NS.RegisterNamedMob(129624, {
         { "Status", "Killable" },
     },
     summary = [=[Timberfang Lurkers are wicker beasts located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257223,
@@ -11482,7 +11260,7 @@ NS.RegisterNamedMob(148353, {
 -- === END: 148353 ===
 
 -- === ENTRY: 139280 ===
--- generated: 2195675c0088
+-- generated: 1deb927637d0
 NS.RegisterNamedMob(139280, {
     name = "Sythian the Swift",
     subtitle = "Stag",
@@ -11496,7 +11274,6 @@ NS.RegisterNamedMob(139280, {
         { "Status", "Killable" },
     },
     summary = [=[Sythian the Swift is a stag located in Evergreen Grove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81087,
@@ -11553,7 +11330,7 @@ NS.RegisterNamedMob(137450, {
 -- === END: 137450 ===
 
 -- === ENTRY: 149964 ===
--- generated: 54dba252a0e6
+-- generated: d190b7acd8f3
 NS.RegisterNamedMob(149964, {
     name = "Swift Vengeance Crewman",
     subtitle = "Forsaken · Forsaken navy, Forsaken kingdom",
@@ -11571,7 +11348,6 @@ NS.RegisterNamedMob(149964, {
     summary = [=[
         Swift Vengeance Crewmen are Forsaken located on the Swift Vengeance in Tiragarde Sound. After being defeated, they turn , surrender, and despawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294741,
@@ -11601,7 +11377,7 @@ NS.RegisterNamedMob(149964, {
 -- === END: 149964 ===
 
 -- === ENTRY: 133434 ===
--- generated: afd481cb710c
+-- generated: 785a3074b3c8
 NS.RegisterNamedMob(133434, {
     name = "Sulfurous Fury",
     subtitle = "Steam elemental",
@@ -11617,7 +11393,6 @@ NS.RegisterNamedMob(133434, {
     summary = [=[
         Sulfurous Furies are steam elementals that appear at Fizzsprings Resort in Tiragarde Sound. They only spawn during Not On the Itinerary.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269901,
@@ -11635,7 +11410,7 @@ NS.RegisterNamedMob(133434, {
 -- === END: 133434 ===
 
 -- === ENTRY: 129340 ===
--- generated: 7a06568932a1
+-- generated: 9b276c5e0c60
 NS.RegisterNamedMob(129340, {
     name = "Surly Seal",
     subtitle = "Lion seal",
@@ -11649,7 +11424,6 @@ NS.RegisterNamedMob(129340, {
         { "Status", "Killable" },
     },
     summary = [=[Surly Seals are lion seals located ot the Umber Shore in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185729,
@@ -11670,7 +11444,7 @@ NS.RegisterNamedMob(129340, {
 -- === END: 129340 ===
 
 -- === ENTRY: 131389 ===
--- generated: 735ca0a86302
+-- generated: 6d0bc7420112
 NS.RegisterNamedMob(131389, {
     name = "Teres",
     subtitle = "Siren",
@@ -11684,7 +11458,6 @@ NS.RegisterNamedMob(131389, {
         { "Status", "Killable" },
     },
     summary = [=[Teres is a siren located at the Wanderer's Cove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255597,
@@ -11744,7 +11517,7 @@ NS.RegisterNamedMob(134029, {
 -- === END: 134029 ===
 
 -- === ENTRY: 132076 ===
--- generated: c5ebccea3f00
+-- generated: f7670d4c9f5f
 NS.RegisterNamedMob(132076, {
     name = "Totes",
     subtitle = "Goat",
@@ -11758,7 +11531,6 @@ NS.RegisterNamedMob(132076, {
         { "Status", "Killable" },
     },
     summary = [=[Totes the goat can be found inside a rock outcrop in the Westwind Weald of Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158045,
@@ -11795,7 +11567,7 @@ NS.RegisterNamedMob(132076, {
 -- === END: 132076 ===
 
 -- === ENTRY: 127636 ===
--- generated: 587f3cd961ee
+-- generated: 281622a16bb5
 NS.RegisterNamedMob(127636, {
     name = "Tiragarde Owl",
     subtitle = "Owl",
@@ -11811,7 +11583,6 @@ NS.RegisterNamedMob(127636, {
     summary = [=[
         Tiragarde Owls are owls located in the Rockskip Falls and Blushwater Brook and around Greystone and Bridgeport in Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -11825,7 +11596,7 @@ NS.RegisterNamedMob(127636, {
 -- === END: 127636 ===
 
 -- === ENTRY: 126953 ===
--- generated: 466ee558e5bf
+-- generated: 96f62313c8dd
 NS.RegisterNamedMob(126953, {
     name = "Tiragarde Skyraptor",
     subtitle = "Falcon",
@@ -11839,7 +11610,6 @@ NS.RegisterNamedMob(126953, {
         { "Status", "Killable" },
     },
     summary = [=[Tiragarde Skyraptors are falcons located throughout Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258143,
@@ -11855,7 +11625,7 @@ NS.RegisterNamedMob(126953, {
 -- === END: 126953 ===
 
 -- === ENTRY: 145209 ===
--- generated: 14c6786c10cd
+-- generated: 43d9cf18367f
 NS.RegisterNamedMob(145209, {
     name = "Treasure Seeker",
     subtitle = "Human · Blacktooth Brawlers",
@@ -11870,7 +11640,6 @@ NS.RegisterNamedMob(145209, {
         { "Status", "Killable" },
     },
     summary = [=[Treasure Seekers are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264311,
@@ -11884,7 +11653,7 @@ NS.RegisterNamedMob(145209, {
 -- === END: 145209 ===
 
 -- === ENTRY: 145199 ===
--- generated: 054e3875bec9
+-- generated: 791473af1894
 NS.RegisterNamedMob(145199, {
     name = "Treasure Guard",
     subtitle = "Human · Blacktooth Brawlers",
@@ -11899,7 +11668,6 @@ NS.RegisterNamedMob(145199, {
         { "Status", "Killable" },
     },
     summary = [=[Treasure Guards are humans located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264305,
@@ -11913,7 +11681,7 @@ NS.RegisterNamedMob(145199, {
 -- === END: 145199 ===
 
 -- === ENTRY: 146618 ===
--- generated: 355df0c7ca76
+-- generated: 363b2635cd04
 NS.RegisterNamedMob(146618, {
     name = "Ultra Magnetizor",
     subtitle = "Named Creature",
@@ -11927,7 +11695,6 @@ NS.RegisterNamedMob(146618, {
     summary = [=[
         Ultra Magnetizor is placed by Gelbin Mekkatorque on the G.M.O.D on the Strider in Tiragarde Sound during the Horde War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 284753,
@@ -11945,7 +11712,7 @@ NS.RegisterNamedMob(146618, {
 -- === END: 146618 ===
 
 -- === ENTRY: 131984 ===
--- generated: 9e8633fe517e
+-- generated: bff8c3a19107
 NS.RegisterNamedMob(131984, {
     name = "Twin-hearted Construct",
     subtitle = "Wicker man",
@@ -11961,7 +11728,6 @@ NS.RegisterNamedMob(131984, {
     summary = [=[
         Twin-hearted Construct is a wicker man summoned by interacting with the Ritual Effigy in a cave behind the Witch of the Woods's house at Fernwood Ridge in Tiragarde Sound. It's bound to Gaius Duffy and Lady Martisha, whose bodies also lie in the cave. When the construct is activated, they float into the air and express betrayal and horror at what they've become; they were apparently misled by someone, presumably the Witch of the Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257254,
@@ -12001,7 +11767,7 @@ NS.RegisterNamedMob(131984, {
 -- === END: 131984 ===
 
 -- === ENTRY: 139235 ===
--- generated: 4611d3d2c25f
+-- generated: f8f071752bda
 NS.RegisterNamedMob(139235, {
     name = "Tort Jaw",
     subtitle = "Dragon turtle",
@@ -12015,7 +11781,6 @@ NS.RegisterNamedMob(139235, {
         { "Status", "Killable" },
     },
     summary = [=[Tort Jaw is a dragon turtle located at Fizzsprings Resort in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250213,
@@ -12048,7 +11813,7 @@ NS.RegisterNamedMob(139235, {
 -- === END: 139235 ===
 
 -- === ENTRY: 141122 ===
--- generated: 00dc1937d5c0
+-- generated: e0ab7c1e481b
 NS.RegisterNamedMob(141122, {
     name = "Guard-Commander Trunksal",
     subtitle = "Human · Kul Tiras",
@@ -12063,7 +11828,6 @@ NS.RegisterNamedMob(141122, {
         { "Status", "Killable" },
     },
     summary = [=[Guard-Commander Trunksal is a human located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271842,
@@ -12096,7 +11860,7 @@ NS.RegisterNamedMob(141122, {
 -- === END: 141122 ===
 
 -- === ENTRY: 140585 ===
--- generated: 92b52cc60f1e
+-- generated: 37452f0c190b
 NS.RegisterNamedMob(140585, {
     name = "Umber Lurker",
     subtitle = "Krolusk",
@@ -12110,7 +11874,6 @@ NS.RegisterNamedMob(140585, {
         { "Status", "Killable" },
     },
     summary = [=[Umber Lurkers are krolusks located on the Umber Shore in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255595,
@@ -12126,7 +11889,7 @@ NS.RegisterNamedMob(140585, {
 -- === END: 140585 ===
 
 -- === ENTRY: 129887 ===
--- generated: 3475bf393b96
+-- generated: 435421edf01b
 NS.RegisterNamedMob(129887, {
     name = "First Mate Trixie Tornsail",
     subtitle = "Human · Irontide Raiders",
@@ -12141,7 +11904,6 @@ NS.RegisterNamedMob(129887, {
         { "Status", "Killable" },
     },
     summary = [=[First Mate Trixie Tornsail is a human located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -12195,7 +11957,7 @@ NS.RegisterNamedMob(126519, {
 -- === END: 126519 ===
 
 -- === ENTRY: 137743 ===
--- generated: fc702850cec7
+-- generated: 38ce6801bf02
 NS.RegisterNamedMob(137743, {
     name = "V-300 SENTRY",
     subtitle = "Mechanical wolf",
@@ -12209,7 +11971,6 @@ NS.RegisterNamedMob(137743, {
         { "Status", "Killable" },
     },
     summary = [=[V-300 SENTRIES are mechanical wolves located at Abandoned Junkheap in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 281900,
@@ -12234,7 +11995,7 @@ NS.RegisterNamedMob(137743, {
 -- === END: 137743 ===
 
 -- === ENTRY: 126243 ===
--- generated: 4e787d540c17
+-- generated: 536f0294e578
 NS.RegisterNamedMob(126243, {
     name = "Venomspine Saurolisk",
     subtitle = "Saurolisk",
@@ -12248,7 +12009,6 @@ NS.RegisterNamedMob(126243, {
         { "Status", "Killable" },
     },
     summary = [=[Venomspine Saurolisks are saurolisks located in Deathmist Hills in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255599,
@@ -12268,7 +12028,7 @@ NS.RegisterNamedMob(126243, {
 -- === END: 126243 ===
 
 -- === ENTRY: 145202 ===
--- generated: 121f4f4026ec
+-- generated: 1934b77c5885
 NS.RegisterNamedMob(145202, {
     name = "Treasure Counter",
     subtitle = "Human · Blacktooth Brawlers",
@@ -12283,7 +12043,6 @@ NS.RegisterNamedMob(145202, {
         { "Status", "Killable" },
     },
     summary = [=[Treasure Counters are humans located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264311,
@@ -12297,7 +12056,7 @@ NS.RegisterNamedMob(145202, {
 -- === END: 145202 ===
 
 -- === ENTRY: 141049 ===
--- generated: ab94ca20f163
+-- generated: a735b4f2cdce
 NS.RegisterNamedMob(141049, {
     name = "Tiragarde Skyhunter",
     subtitle = "Hawk",
@@ -12311,7 +12070,6 @@ NS.RegisterNamedMob(141049, {
         { "Status", "Killable" },
     },
     summary = [=[Tiragarde Skyhunters are hawks located around Kennings Lodge in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258143,
@@ -12331,7 +12089,7 @@ NS.RegisterNamedMob(141049, {
 -- === END: 141049 ===
 
 -- === ENTRY: 129625 ===
--- generated: f4eb64e814fa
+-- generated: 6e90b4f7757d
 NS.RegisterNamedMob(129625, {
     name = "Witch of the Woods",
     subtitle = "Witch",
@@ -12349,7 +12107,6 @@ NS.RegisterNamedMob(129625, {
 
         Following her death, she was buried at Hatherford. Her daughter sometimes goes to visit her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264033,
@@ -12383,7 +12140,7 @@ NS.RegisterNamedMob(129625, {
 -- === END: 129625 ===
 
 -- === ENTRY: 129229 ===
--- generated: d039939696f9
+-- generated: 9c4ad2a89802
 NS.RegisterNamedMob(129229, {
     name = "Voidtouched Bloodseeker",
     subtitle = "Shark",
@@ -12397,7 +12154,6 @@ NS.RegisterNamedMob(129229, {
         { "Status", "Killable" },
     },
     summary = [=[Voidtouched Bloodseekers are sharks located in Krakenbane Cove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126063,
@@ -12424,7 +12180,7 @@ NS.RegisterNamedMob(129229, {
 -- === END: 129229 ===
 
 -- === ENTRY: vulpera_padfoot ===
--- generated: 8c3dff565c54
+-- generated: 580ec9634eb1
 NS.RegisterNamedMob("vulpera_padfoot", {
     name = "Vulpera Padfoot",
     subtitle = "Vulpera · Bilge Rats",
@@ -12439,7 +12195,6 @@ NS.RegisterNamedMob("vulpera_padfoot", {
         { "Status", "Killable" },
     },
     summary = [=[Vulpera Padfoots are vulpera located at Daelin's Gate and Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Double Strike",
@@ -12486,7 +12241,7 @@ NS.RegisterNamedMob("vulpera_padfoot", {
 -- === END: vulpera_padfoot ===
 
 -- === ENTRY: 129570 ===
--- generated: c255dc61d84e
+-- generated: 6740a4efce83
 NS.RegisterNamedMob(129570, {
     name = "Whompus",
     subtitle = "Yeti",
@@ -12500,7 +12255,6 @@ NS.RegisterNamedMob(129570, {
         { "Status", "Killable" },
     },
     summary = [=[Whompus is a yeti located in Whompus' Lair in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259959,
@@ -12525,7 +12279,7 @@ NS.RegisterNamedMob(129570, {
 -- === END: 129570 ===
 
 -- === ENTRY: 145230 ===
--- generated: 72544150bded
+-- generated: 7040a2d06743
 NS.RegisterNamedMob(145230, {
     name = "Lieutenant Elsbeth Wavecutter",
     subtitle = "Human · Blacktooth Brawlers",
@@ -12540,7 +12294,6 @@ NS.RegisterNamedMob(145230, {
         { "Status", "Killable" },
     },
     summary = [=[Lieutenant Elsbeth Wavecutter is a human located at Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 283019,
@@ -12574,7 +12327,7 @@ NS.RegisterNamedMob(145230, {
 -- === END: 145230 ===
 
 -- === ENTRY: 129009 ===
--- generated: ca77bad76330
+-- generated: 12ec1f6abfa9
 NS.RegisterNamedMob(129009, {
     name = "Vulpera Mixologist",
     subtitle = "Vulpera · Bilge Rats",
@@ -12590,7 +12343,6 @@ NS.RegisterNamedMob(129009, {
         { "Status", "Killable" },
     },
     summary = [=[Vulpera Mixologists are vulpera located in Freehold in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Piercing Strike",
@@ -12628,7 +12380,7 @@ NS.RegisterNamedMob(129009, {
 -- === END: 129009 ===
 
 -- === ENTRY: 129070 ===
--- generated: 6c8887f40fe5
+-- generated: 4f895dfb3580
 NS.RegisterNamedMob(129070, {
     name = "Wild Dog",
     subtitle = "Mastiff",
@@ -12642,7 +12394,6 @@ NS.RegisterNamedMob(129070, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Dogs are mastiffs located at Freehold in Tiragarde Sound. Some are chasing Wandering Mousers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271273,
@@ -12656,7 +12407,7 @@ NS.RegisterNamedMob(129070, {
 -- === END: 129070 ===
 
 -- === ENTRY: 137151 ===
--- generated: 0c038862bbd1
+-- generated: 13509fdb0d89
 NS.RegisterNamedMob(137151, {
     name = "Taskmaster Zaleev",
     subtitle = "Human · Ashvane Trading Company",
@@ -12671,7 +12422,6 @@ NS.RegisterNamedMob(137151, {
         { "Status", "Killable" },
     },
     summary = [=[Taskmaster Zaleev is a human located in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277441,
@@ -12703,7 +12453,7 @@ NS.RegisterNamedMob(137151, {
 -- === END: 137151 ===
 
 -- === ENTRY: wild_gryphon_tiragarde_sound ===
--- generated: b03043ef63dc
+-- generated: 7f87dee00a53
 NS.RegisterNamedMob("wild_gryphon_tiragarde_sound", {
     name = "Wild Gryphon (Tiragarde Sound)",
     subtitle = "Gryphon",
@@ -12719,7 +12469,6 @@ NS.RegisterNamedMob("wild_gryphon_tiragarde_sound", {
     summary = [=[
         Wild Gryphons are gryphons located in Splinterbark Roost, Rockskip Falls, Westwind Weald, and the Placid Spring in Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259825,
@@ -12742,7 +12491,7 @@ NS.RegisterNamedMob("wild_gryphon_tiragarde_sound", {
 -- === END: wild_gryphon_tiragarde_sound ===
 
 -- === ENTRY: 126440 ===
--- generated: 22f74538275d
+-- generated: 69a73540ef60
 NS.RegisterNamedMob(126440, {
     name = "Wailing Siren",
     subtitle = "Siren",
@@ -12758,7 +12507,6 @@ NS.RegisterNamedMob(126440, {
     summary = [=[
         Wailing Sirens are sirens located in the Wailing Tideway in Tiragarde Sound. Many are keeping Charmed Sailors in thrall, either by singing to a single sailor in place or by leading small groups of them around the area. Killing the controlling siren frees the sailor(s).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255597,
@@ -12781,7 +12529,7 @@ NS.RegisterNamedMob(126440, {
 -- === END: 126440 ===
 
 -- === ENTRY: 137527 ===
--- generated: cb745331e429
+-- generated: 615d3952d7c6
 NS.RegisterNamedMob(137527, {
     name = "Vulpera Gunner",
     subtitle = "Vulpera · Bilge Rats",
@@ -12796,7 +12544,6 @@ NS.RegisterNamedMob(137527, {
         { "Status", "Killable" },
     },
     summary = [=[Vulpera Gunners are vulpera located in Krakenbane Cove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134058,
@@ -12815,7 +12562,7 @@ NS.RegisterNamedMob(137527, {
 -- === END: 137527 ===
 
 -- === ENTRY: 132088 ===
--- generated: 0bc552a5f793
+-- generated: 26b27e36f092
 NS.RegisterNamedMob(132088, {
     name = "Captain Wintersail",
     subtitle = "Human",
@@ -12831,7 +12578,6 @@ NS.RegisterNamedMob(132088, {
     summary = [=[
         Captain Wintersail is a human that appears after interacting with Smuggler's Cache in a cave north of Anglepoint Wharf and near Westwind Weald in Tiragarde Sound. He is accompanied by a Blackpowder Smuggler and a Wavecaller Smuggler. After the two smugglers are killed, Wintersail becomes attackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222501,
@@ -12874,7 +12620,7 @@ NS.RegisterNamedMob(132088, {
 -- === END: 132088 ===
 
 -- === ENTRY: 138279 ===
--- generated: 4625b598eb0d
+-- generated: fde2d4414701
 NS.RegisterNamedMob(138279, {
     name = "Adhara White",
     subtitle = "Human",
@@ -12890,7 +12636,6 @@ NS.RegisterNamedMob(138279, {
     summary = [=[
         Adhara White is a human located in Tiragarde Sound. He's a powerful mage who escaped from Tol Dagor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277980,
@@ -12938,7 +12683,7 @@ NS.RegisterNamedMob(138279, {
 -- === END: 138279 ===
 
 -- === ENTRY: 132093 ===
--- generated: 8c66cacb7cb8
+-- generated: bb64a226ee9c
 NS.RegisterNamedMob(132093, {
     name = "Wavecaller Smuggler",
     subtitle = "Saurok",
@@ -12954,7 +12699,6 @@ NS.RegisterNamedMob(132093, {
     summary = [=[
         Wavecaller Smuggler is a saurok who appears after interacting with Smuggler's Cache alongside Captain Wintersail and a Blackpowder Smuggler in a cave in Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233421,
@@ -12973,7 +12717,7 @@ NS.RegisterNamedMob(132093, {
 -- === END: 132093 ===
 
 -- === ENTRY: 131770 ===
--- generated: a63762376b48
+-- generated: 29752291fd25
 NS.RegisterNamedMob(131770, {
     name = "Vulpera Firefox",
     subtitle = "Vulpera · Bilge Rats",
@@ -12988,7 +12732,6 @@ NS.RegisterNamedMob(131770, {
         { "Status", "Killable" },
     },
     summary = [=[Vulpera Firefoxes are vulpera pirates found at Daelin's Gate in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134058,
@@ -13018,7 +12761,7 @@ NS.RegisterNamedMob(131770, {
 -- === END: 131770 ===
 
 -- === ENTRY: 126209 ===
--- generated: e6bc06673ab5
+-- generated: 699922f2639f
 NS.RegisterNamedMob(126209, {
     name = "Willing Cultist",
     subtitle = "Human · Deepwarden Followers",
@@ -13033,7 +12776,6 @@ NS.RegisterNamedMob(126209, {
         { "Status", "Killable" },
     },
     summary = [=[Willing Cultists are humans located in underwater caves in Krakenbane Cove in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260276,
@@ -13061,7 +12803,7 @@ NS.RegisterNamedMob(126209, {
 -- === END: 126209 ===
 
 -- === ENTRY: 123264 ===
--- generated: 8723297c988f
+-- generated: 951b95efc609
 NS.RegisterNamedMob(123264, {
     name = "Taskmaster Williams",
     subtitle = "Human · Ashvane Trading Company",
@@ -13076,7 +12818,6 @@ NS.RegisterNamedMob(123264, {
         { "Status", "Killable" },
     },
     summary = [=[Taskmaster Williams is a human located at the Ashvane Foundry in Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276878,
@@ -13111,7 +12852,7 @@ NS.RegisterNamedMob(123264, {
 -- === END: 123264 ===
 
 -- === ENTRY: 128652 ===
--- generated: f5da59882c35
+-- generated: ec20eb150448
 NS.RegisterNamedMob(128652, {
     name = "Viq'Goth",
     subtitle = "Kraken",
@@ -13128,7 +12869,6 @@ NS.RegisterNamedMob(128652, {
     summary = [=[
         Viq'Goth is a kraken first encountered at Anglepoint Wharf, where Director Deepwarden and his followers summoned it in order to attack the seagate. With the help of the Outriggers, an Alliance adventurer managed to repel Viq'Goth back into the sea before it could cause any significant damage to the gate. It was called forth again by Priscilla Ashvane during her Siege of Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Putrid Waters",
@@ -13252,7 +12992,7 @@ NS.RegisterNamedMob(126649, {
 -- === END: 126649 ===
 
 -- === ENTRY: 150455 ===
--- generated: f90f4c833a7a
+-- generated: bfbc539baf1e
 NS.RegisterNamedMob(150455, {
     name = "Navigator Zem",
     subtitle = "Forsaken · Forsaken navy, Forsaken kingdom",
@@ -13267,7 +13007,6 @@ NS.RegisterNamedMob(150455, {
         { "Status", "Killable" },
     },
     summary = [=[Navigator Zem is a Forsaken located on the Swift Vengeance in Tiragarde Sound. She has a keyring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294868,

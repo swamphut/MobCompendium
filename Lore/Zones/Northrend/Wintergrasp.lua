@@ -30,7 +30,7 @@ NS.RegisterNamedMob(30876, {
 -- === END: 30876 ===
 
 -- === ENTRY: 30872 ===
--- generated: 880c7274f1cc
+-- generated: 9da65f1b0056
 NS.RegisterNamedMob(30872, {
     name = "Shadow Revenant",
     subtitle = "Death revenant",
@@ -44,7 +44,6 @@ NS.RegisterNamedMob(30872, {
         { "Status", "Killable" },
     },
     summary = [=[Shadows Revenants are death revenants found in Wintergrasp.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51131,
@@ -215,7 +214,7 @@ NS.RegisterNamedMob(30877, {
 -- === END: 30877 ===
 
 -- === ENTRY: 30845 ===
--- generated: a5613bde4d04
+-- generated: 0fdd01cb9e8d
 NS.RegisterNamedMob(30845, {
     name = "Living Lasher",
     subtitle = "Orchid",
@@ -229,7 +228,6 @@ NS.RegisterNamedMob(30845, {
         { "Status", "Killable" },
     },
     summary = [=[Living Lashers are orchids found at the Steppe of Life in Wintergrasp.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51901,
@@ -277,7 +275,7 @@ NS.RegisterNamedMob(30846, {
 -- === END: 30846 ===
 
 -- === ENTRY: 30849 ===
--- generated: 25feca11768d
+-- generated: 8c61abaa4db9
 NS.RegisterNamedMob(30849, {
     name = "Chilled Earth Elemental",
     subtitle = "Earth elemental",
@@ -292,7 +290,6 @@ NS.RegisterNamedMob(30849, {
     summary = [=[
         Chilled Earth Elementals are typically found in the middle of Wintergrasp, roaming nearby the icy lakes. They are a notable source of Crystallized Earth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43543,
@@ -306,7 +303,7 @@ NS.RegisterNamedMob(30849, {
 -- === END: 30849 ===
 
 -- === ENTRY: 30875 ===
--- generated: 548c4fb74afc
+-- generated: 6a188289c333
 NS.RegisterNamedMob(30875, {
     name = "Tempest Revenant",
     subtitle = "Lightning revenant",
@@ -320,7 +317,6 @@ NS.RegisterNamedMob(30875, {
         { "Status", "Killable" },
     },
     summary = [=[Tempest Revenants are lightning revenants found on the south and south-western edge in Wintergrasp.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56620,

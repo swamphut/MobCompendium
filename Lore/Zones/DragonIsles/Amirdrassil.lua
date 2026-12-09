@@ -25,7 +25,7 @@ NS.RegisterNamedMob(212497, {
 -- === END: 212497 ===
 
 -- === ENTRY: 212484 ===
--- generated: f5f95e50dc06
+-- generated: e7a56de8bcf6
 NS.RegisterNamedMob(212484, {
     name = "Brushwalker Bruffalon",
     subtitle = "Bruffalon",
@@ -39,7 +39,6 @@ NS.RegisterNamedMob(212484, {
         { "Status", "Killable" },
     },
     summary = [=[Brushwalker Bruffalons are bruffalon located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -74,7 +73,7 @@ NS.RegisterNamedMob(212491, {
 -- === END: 212491 ===
 
 -- === ENTRY: 212490 ===
--- generated: cba4ecaf167e
+-- generated: 60e27a0e3ed9
 NS.RegisterNamedMob(212490, {
     name = "Coastwinged Slyvern",
     subtitle = "Slyvern",
@@ -88,7 +87,6 @@ NS.RegisterNamedMob(212490, {
         { "Status", "Killable" },
     },
     summary = [=[Coastwinged Slyverns are slyverns located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377421,
@@ -107,7 +105,7 @@ NS.RegisterNamedMob(212490, {
 -- === END: 212490 ===
 
 -- === ENTRY: 212499 ===
--- generated: efb80b21cd0e
+-- generated: 9325ff338df0
 NS.RegisterNamedMob(212499, {
     name = "Dapplecoat Bear",
     subtitle = "Bear",
@@ -121,7 +119,6 @@ NS.RegisterNamedMob(212499, {
         { "Status", "Killable" },
     },
     summary = [=[Dapplecoat Bears are bears located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -195,7 +192,7 @@ NS.RegisterNamedMob(212493, {
 -- === END: 212493 ===
 
 -- === ENTRY: 212503 ===
--- generated: 19f931a33e3d
+-- generated: a4270d92693c
 NS.RegisterNamedMob(212503, {
     name = "Earth-Plumed Eagle",
     subtitle = "Ohuna",
@@ -209,7 +206,6 @@ NS.RegisterNamedMob(212503, {
         { "Status", "Killable" },
     },
     summary = [=[Earth-Plumed Eagles are ohuna located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -243,7 +239,7 @@ NS.RegisterNamedMob(214195, {
 -- === END: 214195 ===
 
 -- === ENTRY: 214229 ===
--- generated: b01b14f97b58
+-- generated: 24349318a4bc
 NS.RegisterNamedMob(214229, {
     name = "Barkhoof Stag",
     subtitle = "Stag",
@@ -257,7 +253,6 @@ NS.RegisterNamedMob(214229, {
         { "Status", "Killable" },
     },
     summary = [=[Barkhoof Stags are stags located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -271,7 +266,7 @@ NS.RegisterNamedMob(214229, {
 -- === END: 214229 ===
 
 -- === ENTRY: 212492 ===
--- generated: af44d5819f6d
+-- generated: 51b298e4cec1
 NS.RegisterNamedMob(212492, {
     name = "Dormant Lasher",
     subtitle = "Lasher",
@@ -285,7 +280,6 @@ NS.RegisterNamedMob(212492, {
         { "Status", "Killable" },
     },
     summary = [=[Dormant Lashers are lashers located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389253,
@@ -299,7 +293,7 @@ NS.RegisterNamedMob(212492, {
 -- === END: 212492 ===
 
 -- === ENTRY: 214228 ===
--- generated: 1c64147c9ce6
+-- generated: afa3dc6fed0f
 NS.RegisterNamedMob(214228, {
     name = "Barkhoof Doe",
     subtitle = "Deer",
@@ -313,7 +307,6 @@ NS.RegisterNamedMob(214228, {
         { "Status", "Killable" },
     },
     summary = [=[Barkhoof Does are deer located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -327,7 +320,7 @@ NS.RegisterNamedMob(214228, {
 -- === END: 214228 ===
 
 -- === ENTRY: 216710 ===
--- generated: 1452556eb4a8
+-- generated: 917e617983fc
 NS.RegisterNamedMob(216710, {
     name = "Bel'ameth Watcher",
     subtitle = "Owl",
@@ -341,7 +334,6 @@ NS.RegisterNamedMob(216710, {
         { "Status", "Killable" },
     },
     summary = [=[Bel'ameth Watchers are owls located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -355,7 +347,7 @@ NS.RegisterNamedMob(216710, {
 -- === END: 216710 ===
 
 -- === ENTRY: 216843 ===
--- generated: 913adb1d4faa
+-- generated: f60da57bcfe1
 NS.RegisterNamedMob(216843, {
     name = "Awakened Dreamsaber",
     subtitle = "Dreamsaber",
@@ -369,7 +361,6 @@ NS.RegisterNamedMob(216843, {
         { "Status", "Killable" },
     },
     summary = [=[Awakened Dreamsabers are dreamsabers located west of Bel'ameth in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275428,
@@ -388,7 +379,7 @@ NS.RegisterNamedMob(216843, {
 -- === END: 216843 ===
 
 -- === ENTRY: 216711 ===
--- generated: cd38cf8cfc71
+-- generated: c6702339c69d
 NS.RegisterNamedMob(216711, {
     name = "Awakened Dreamshell",
     subtitle = "Rock snail",
@@ -402,7 +393,6 @@ NS.RegisterNamedMob(216711, {
         { "Status", "Killable" },
     },
     summary = [=[Awakened Dreamshells are rock snails located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398643,
@@ -458,7 +448,7 @@ NS.RegisterNamedMob(216714, {
 -- === END: 216714 ===
 
 -- === ENTRY: 216712 ===
--- generated: 984cbd1f6ab2
+-- generated: bac701e139c4
 NS.RegisterNamedMob(216712, {
     name = "Awakened Umbraclaw",
     subtitle = "Umbraclaw",
@@ -472,7 +462,6 @@ NS.RegisterNamedMob(216712, {
         { "Status", "Killable" },
     },
     summary = [=[Awakened Umbraclaws are umbraclaws located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -512,7 +501,7 @@ NS.RegisterNamedMob(216690, {
 -- === END: 216690 ===
 
 -- === ENTRY: 212504 ===
--- generated: 862c0062109a
+-- generated: ae275d372e1f
 NS.RegisterNamedMob(212504, {
     name = "Keen-Eye Ohuna",
     subtitle = "Ohuna",
@@ -526,7 +515,6 @@ NS.RegisterNamedMob(212504, {
         { "Status", "Killable" },
     },
     summary = [=[Keen-Eye Ohuna are ohuna located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -547,7 +535,7 @@ NS.RegisterNamedMob(212504, {
 -- === END: 212504 ===
 
 -- === ENTRY: 212485 ===
--- generated: e732614773fb
+-- generated: f26b2bed2d0d
 NS.RegisterNamedMob(212485, {
     name = "Leafcrusher Bruffalon",
     subtitle = "Bruffalon",
@@ -561,7 +549,6 @@ NS.RegisterNamedMob(212485, {
         { "Status", "Killable" },
     },
     summary = [=[Leafcrusher Bruffalon are bruffalon located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -575,7 +562,7 @@ NS.RegisterNamedMob(212485, {
 -- === END: 212485 ===
 
 -- === ENTRY: 214219 ===
--- generated: 6fc283466d4b
+-- generated: cc87a9ebcf64
 NS.RegisterNamedMob(214219, {
     name = "Loamheart Doe",
     subtitle = "Deer",
@@ -589,7 +576,6 @@ NS.RegisterNamedMob(214219, {
         { "Status", "Killable" },
     },
     summary = [=[Loamheart Does are deer located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -603,7 +589,7 @@ NS.RegisterNamedMob(214219, {
 -- === END: 214219 ===
 
 -- === ENTRY: 214221 ===
--- generated: 10a0e84a8ffa
+-- generated: b90c32354c48
 NS.RegisterNamedMob(214221, {
     name = "Loamheart Stag",
     subtitle = "Stag",
@@ -617,7 +603,6 @@ NS.RegisterNamedMob(214221, {
         { "Status", "Killable" },
     },
     summary = [=[Loamheart Stags are stags located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -631,7 +616,7 @@ NS.RegisterNamedMob(214221, {
 -- === END: 214221 ===
 
 -- === ENTRY: 214222 ===
--- generated: dd65ab9ccf6b
+-- generated: 774fb52e78c5
 NS.RegisterNamedMob(214222, {
     name = "Golddown Argali",
     subtitle = "Argali",
@@ -645,7 +630,6 @@ NS.RegisterNamedMob(214222, {
         { "Status", "Killable" },
     },
     summary = [=[Golddown Argali are argali located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -681,7 +665,7 @@ NS.RegisterNamedMob(212494, {
 -- === END: 212494 ===
 
 -- === ENTRY: 216706 ===
--- generated: 6e440650b62d
+-- generated: 70888614bfe6
 NS.RegisterNamedMob(216706, {
     name = "Hyjal Stagbeak",
     subtitle = "Hippogryph",
@@ -697,7 +681,6 @@ NS.RegisterNamedMob(216706, {
     summary = [=[
         Hyjal Stagbeaks are hippogryphs located in northwestern Amirdrassil. Judging by their name, they were seemingly transported from Mount Hyjal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387205,
@@ -733,7 +716,7 @@ NS.RegisterNamedMob(216697, {
 -- === END: 216697 ===
 
 -- === ENTRY: 216691 ===
--- generated: f1a4aa9f0bf5
+-- generated: 074b91ca54b3
 NS.RegisterNamedMob(216691, {
     name = "Efflorescent Dreamsaber",
     subtitle = "Dreamsaber",
@@ -747,7 +730,6 @@ NS.RegisterNamedMob(216691, {
         { "Status", "Killable" },
     },
     summary = [=[Efflorescent Dreamsabers are dreamsabers located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -786,7 +768,7 @@ NS.RegisterNamedMob(216700, {
 -- === END: 216700 ===
 
 -- === ENTRY: 216699 ===
--- generated: 0afb58f7d777
+-- generated: 3f18ced31508
 NS.RegisterNamedMob(216699, {
     name = "Efflorescent Gladehart",
     subtitle = "Dreamstag",
@@ -800,7 +782,6 @@ NS.RegisterNamedMob(216699, {
         { "Status", "Killable" },
     },
     summary = [=[Efflorescent Gladeharts are dreamstags located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417860,
@@ -856,7 +837,7 @@ NS.RegisterNamedMob(216694, {
 -- === END: 216694 ===
 
 -- === ENTRY: 216693 ===
--- generated: 7081cd32cfb8
+-- generated: bf664328d6fa
 NS.RegisterNamedMob(216693, {
     name = "Efflorescent Taloncub",
     subtitle = "Umbraclaw",
@@ -870,7 +851,6 @@ NS.RegisterNamedMob(216693, {
         { "Status", "Killable" },
     },
     summary = [=[Efflorescent Taloncubs are umbraclaws located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417868,
@@ -884,7 +864,7 @@ NS.RegisterNamedMob(216693, {
 -- === END: 216693 ===
 
 -- === ENTRY: 216695 ===
--- generated: 0e167a8b05e4
+-- generated: a0437245f5f6
 NS.RegisterNamedMob(216695, {
     name = "Efflorescent Umbraclaw",
     subtitle = "Umbraclaw",
@@ -898,7 +878,6 @@ NS.RegisterNamedMob(216695, {
         { "Status", "Killable" },
     },
     summary = [=[Efflorescent Umbraclaws are umbraclaws located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -977,7 +956,7 @@ NS.RegisterNamedMob(216704, {
 -- === END: 216704 ===
 
 -- === ENTRY: 212502 ===
--- generated: 46072c7ff8a9
+-- generated: 5fbeffc6c55a
 NS.RegisterNamedMob(212502, {
     name = "Petaldancer Salamanther",
     subtitle = "Salamanther",
@@ -991,7 +970,6 @@ NS.RegisterNamedMob(212502, {
         { "Status", "Killable" },
     },
     summary = [=[Petaldancer Salamanthers are salamanthers located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -1007,7 +985,7 @@ NS.RegisterNamedMob(212502, {
 -- === END: 212502 ===
 
 -- === ENTRY: 212488 ===
--- generated: 0a0f6809395a
+-- generated: a6179ad77b97
 NS.RegisterNamedMob(212488, {
     name = "Poolcrash Hornstrider",
     subtitle = "Hornstrider",
@@ -1021,7 +999,6 @@ NS.RegisterNamedMob(212488, {
         { "Status", "Killable" },
     },
     summary = [=[Poolcrash Hornstriders are hornstriders located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375094,
@@ -1060,7 +1037,7 @@ NS.RegisterNamedMob(212487, {
 -- === END: 212487 ===
 
 -- === ENTRY: 214200 ===
--- generated: 06a4e42c981f
+-- generated: 758a385d9bba
 NS.RegisterNamedMob(214200, {
     name = "Shadehewn Bull",
     subtitle = "Bruffalon",
@@ -1074,7 +1051,6 @@ NS.RegisterNamedMob(214200, {
         { "Status", "Killable" },
     },
     summary = [=[Shadehewn Bulls are bruffalon located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -1088,7 +1064,7 @@ NS.RegisterNamedMob(214200, {
 -- === END: 214200 ===
 
 -- === ENTRY: 212501 ===
--- generated: 84b8a437fc75
+-- generated: c6b57f382b3b
 NS.RegisterNamedMob(212501, {
     name = "Rockfang Prowler",
     subtitle = "Rockfang",
@@ -1102,7 +1078,6 @@ NS.RegisterNamedMob(212501, {
         { "Status", "Killable" },
     },
     summary = [=[Rockfang Prowlers are rockfangs located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373947,
@@ -1116,7 +1091,7 @@ NS.RegisterNamedMob(212501, {
 -- === END: 212501 ===
 
 -- === ENTRY: 214231 ===
--- generated: 9c52da353f39
+-- generated: 06f6511fd525
 NS.RegisterNamedMob(214231, {
     name = "Rockhorn Argali",
     subtitle = "Argali",
@@ -1130,7 +1105,6 @@ NS.RegisterNamedMob(214231, {
         { "Status", "Killable" },
     },
     summary = [=[Rockhorn Argali are argali located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -1146,7 +1120,7 @@ NS.RegisterNamedMob(214231, {
 -- === END: 214231 ===
 
 -- === ENTRY: 212480 ===
--- generated: bb24f7c3991d
+-- generated: af0940f2492e
 NS.RegisterNamedMob(212480, {
     name = "Murkfur Bakar",
     subtitle = "Bakar",
@@ -1160,7 +1134,6 @@ NS.RegisterNamedMob(212480, {
         { "Status", "Killable" },
     },
     summary = [=[Murkfur Bakar are bakar located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -1214,7 +1187,7 @@ NS.RegisterNamedMob(214218, {
 -- === END: 214218 ===
 
 -- === ENTRY: 212481 ===
--- generated: 9d7cc2605b1b
+-- generated: 86d82f19308b
 NS.RegisterNamedMob(212481, {
     name = "Murkfur Alpha",
     subtitle = "Bakar",
@@ -1228,7 +1201,6 @@ NS.RegisterNamedMob(212481, {
         { "Status", "Killable" },
     },
     summary = [=[Murkfur Alpha are bakar located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383452,
@@ -1309,7 +1281,7 @@ NS.RegisterNamedMob(214198, {
 -- === END: 214198 ===
 
 -- === ENTRY: 214226 ===
--- generated: 3332e9e1108e
+-- generated: cd64995dbecf
 NS.RegisterNamedMob(214226, {
     name = "Shadechaser Snapper",
     subtitle = "Turtle",
@@ -1323,7 +1295,6 @@ NS.RegisterNamedMob(214226, {
         { "Status", "Killable" },
     },
     summary = [=[Shadechaser Snappers are turtles located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389271,
@@ -1342,7 +1313,7 @@ NS.RegisterNamedMob(214226, {
 -- === END: 214226 ===
 
 -- === ENTRY: 214227 ===
--- generated: 90f29dbb08ab
+-- generated: e09d430f995f
 NS.RegisterNamedMob(214227, {
     name = "Shadechaser Turtle",
     subtitle = "Turtle",
@@ -1356,7 +1327,6 @@ NS.RegisterNamedMob(214227, {
         { "Status", "Killable" },
     },
     summary = [=[Shadechaser Turtles are turtles located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -1370,7 +1340,7 @@ NS.RegisterNamedMob(214227, {
 -- === END: 214227 ===
 
 -- === ENTRY: 214201 ===
--- generated: a3d370300d2a
+-- generated: 5f9ad056df2d
 NS.RegisterNamedMob(214201, {
     name = "Shadehewn Bruffalon",
     subtitle = "Bruffalon",
@@ -1384,7 +1354,6 @@ NS.RegisterNamedMob(214201, {
         { "Status", "Killable" },
     },
     summary = [=[Shadehewn Bruffalon are bruffalon located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -1398,7 +1367,7 @@ NS.RegisterNamedMob(214201, {
 -- === END: 214201 ===
 
 -- === ENTRY: 214225 ===
--- generated: 8a99729ba768
+-- generated: 17412beb0cf7
 NS.RegisterNamedMob(214225, {
     name = "Opportunistic Timbertooth",
     subtitle = "Timbertooth",
@@ -1412,7 +1381,6 @@ NS.RegisterNamedMob(214225, {
         { "Status", "Killable" },
     },
     summary = [=[Opportunistic Timberteeth are timbertooths located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375420,
@@ -1488,7 +1456,7 @@ NS.RegisterNamedMob(216701, {
 -- === END: 216701 ===
 
 -- === ENTRY: 207617 ===
--- generated: 8c74cbc17c42
+-- generated: 657d238aca08
 NS.RegisterNamedMob(207617, {
     name = "Sprite Dreamer",
     subtitle = "Faerie dragon",
@@ -1506,7 +1474,6 @@ NS.RegisterNamedMob(207617, {
 
         They also appear at the islet north of Amirdrassil on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373573,
@@ -1547,7 +1514,7 @@ NS.RegisterNamedMob(212495, {
 -- === END: 212495 ===
 
 -- === ENTRY: 212486 ===
--- generated: 68e6135f48c6
+-- generated: e7e6abdac243
 NS.RegisterNamedMob(212486, {
     name = "Shallows Hornstrider",
     subtitle = "Hornstrider",
@@ -1561,7 +1528,6 @@ NS.RegisterNamedMob(212486, {
         { "Status", "Killable" },
     },
     summary = [=[Shallows Hornstriders are hornstriders located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375094,
@@ -1640,7 +1606,7 @@ NS.RegisterNamedMob(212005, {
 -- === END: 212005 ===
 
 -- === ENTRY: 214223 ===
--- generated: b41bfa8f103b
+-- generated: 6cbeee3b189a
 NS.RegisterNamedMob(214223, {
     name = "Sun-Crested Doe",
     subtitle = "Deer",
@@ -1654,7 +1620,6 @@ NS.RegisterNamedMob(214223, {
         { "Status", "Killable" },
     },
     summary = [=[Sun-Crested Does are deer located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -1668,7 +1633,7 @@ NS.RegisterNamedMob(214223, {
 -- === END: 214223 ===
 
 -- === ENTRY: 214202 ===
--- generated: c48d668fea59
+-- generated: 6ee72fb2ffb2
 NS.RegisterNamedMob(214202, {
     name = "Thicketclaw Bear",
     subtitle = "Bear",
@@ -1682,7 +1647,6 @@ NS.RegisterNamedMob(214202, {
         { "Status", "Killable" },
     },
     summary = [=[Thicketclaw Bears are bears located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -1696,7 +1660,7 @@ NS.RegisterNamedMob(214202, {
 -- === END: 214202 ===
 
 -- === ENTRY: 214215 ===
--- generated: 8cfa549c4231
+-- generated: 7cbd64697658
 NS.RegisterNamedMob(214215, {
     name = "Vigilant Snapper",
     subtitle = "Turtle",
@@ -1710,7 +1674,6 @@ NS.RegisterNamedMob(214215, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Snappers are turtles located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389271,
@@ -1729,7 +1692,7 @@ NS.RegisterNamedMob(214215, {
 -- === END: 214215 ===
 
 -- === ENTRY: 214214 ===
--- generated: 6d3283fee89b
+-- generated: 57fc210d1521
 NS.RegisterNamedMob(214214, {
     name = "Vigilant Turtle",
     subtitle = "Turtle",
@@ -1743,7 +1706,6 @@ NS.RegisterNamedMob(214214, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Turtles are turtles located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -1798,7 +1760,7 @@ NS.RegisterNamedMob(214203, {
 -- === END: 214203 ===
 
 -- === ENTRY: 214224 ===
--- generated: b0d37118d447
+-- generated: cebf846dc514
 NS.RegisterNamedMob(214224, {
     name = "Sun-Crested Stag",
     subtitle = "Stag",
@@ -1812,7 +1774,6 @@ NS.RegisterNamedMob(214224, {
         { "Status", "Killable" },
     },
     summary = [=[Sun-Crested Stags are stags located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374135,
@@ -1826,7 +1787,7 @@ NS.RegisterNamedMob(214224, {
 -- === END: 214224 ===
 
 -- === ENTRY: 214213 ===
--- generated: 299352d63a1d
+-- generated: e16b8a9788bd
 NS.RegisterNamedMob(214213, {
     name = "Violent Lasher",
     subtitle = "Lasher",
@@ -1840,7 +1801,6 @@ NS.RegisterNamedMob(214213, {
         { "Status", "Killable" },
     },
     summary = [=[Violent Lashers are lashers located in Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389253,
@@ -1874,7 +1834,7 @@ NS.RegisterNamedMob(212506, {
 -- === END: 212506 ===
 
 -- === ENTRY: 213545 ===
--- generated: 5b3720969601
+-- generated: c08980b3c5d1
 NS.RegisterNamedMob(213545, {
     name = "Watchful Somnowl",
     subtitle = "Somnowl",
@@ -1889,7 +1849,6 @@ NS.RegisterNamedMob(213545, {
         { "Status", "Killable" },
     },
     summary = [=[Watchful Somnowls are somnowls located in the Emerald Dream and Amirdrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -1905,7 +1864,7 @@ NS.RegisterNamedMob(213545, {
 -- === END: 213545 ===
 
 -- === ENTRY: 223124 ===
--- generated: 6eb3dca1eb18
+-- generated: e369ff5f2d66
 NS.RegisterNamedMob(223124, {
     name = "Stormbound Revenant",
     subtitle = "Air revenant",
@@ -1921,7 +1880,6 @@ NS.RegisterNamedMob(223124, {
     summary = [=[
         Stormbound Revenant is an air revenant located in Ancient Bough in Amirdrassil during Bones of a Bygone Battle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386745,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: karam_magespear ===
--- generated: 5a6b57e20bb0
+-- generated: 631e94840a52
 NS.RegisterNamedMob("karam_magespear", {
     name = "Karam Magespear",
     subtitle = "Blood elf",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob("karam_magespear", {
         { "Status", "Deceased" },
     },
     summary = [=[Karam Magespear is a blood elf located at the Legerdemain Lounge in Dalaran.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80983,
@@ -92,7 +91,7 @@ NS.RegisterNamedMob("karam_magespear", {
 -- === END: karam_magespear ===
 
 -- === ENTRY: 117933 ===
--- generated: 92791b67eeec
+-- generated: c37d97f24a5c
 NS.RegisterNamedMob(117933, {
     name = "Inquisitor Variss",
     subtitle = "Inquisitor · Burning Legion",
@@ -109,7 +108,6 @@ NS.RegisterNamedMob(117933, {
     summary = [=[
         Inquisitor Variss is an inquisitor located in the Twisting Nether. He is killed during The Highlord's Return.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aura of Decay",
@@ -144,7 +142,7 @@ NS.RegisterNamedMob(117933, {
 -- === END: 117933 ===
 
 -- === ENTRY: highlord_kruul ===
--- generated: 5e37ff60c091
+-- generated: cd9977289ca6
 NS.RegisterNamedMob("highlord_kruul", {
     name = "Highlord Kruul",
     subtitle = "Doomguard · Burning Legion",
@@ -161,7 +159,6 @@ NS.RegisterNamedMob("highlord_kruul", {
     summary = [=[
         Highlord Kruul was a doomguard and one of Kil'jaeden’s most trusted lieutenants. He served as a boss who appeared in various parts of Azeroth during the Dark Portal Opens event. After the Dark Portal reopened, he replaced Lord Kazzak as the Burning Legion's field commander on Azeroth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236572,
@@ -297,7 +294,7 @@ NS.RegisterNamedMob("highlord_kruul", {
 -- === END: highlord_kruul ===
 
 -- === ENTRY: 118044 ===
--- generated: cd1b3753ad4e
+-- generated: 4881ddddb502
 NS.RegisterNamedMob(118044, {
     name = "Nether Horror",
     subtitle = "Psyfiend",
@@ -310,7 +307,6 @@ NS.RegisterNamedMob(118044, {
         { "Location", "Twisting Nether" },
     },
     summary = [=[Nether Horror is located in the Twisting Nether.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240763,

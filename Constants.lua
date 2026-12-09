@@ -356,10 +356,10 @@ NS.RANK_CONFIG = {
         color = { 1, 1, 1 }
     },
     unknown = {
-        text = "Unknown",
-        icon = "Interface\\Icons\\INV_Misc_QuestionMark",
+        text = "Unidentified",
+        icon = "Interface\\Icons\\Ability_Vanish",
         coords = { 0, 1, 0, 1 },
-        color = { 0.7, 0.7, 0.7 }
+        color = { 1, 1, 1 }
     }
 }
 

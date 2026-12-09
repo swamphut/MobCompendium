@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 19422 ===
--- generated: d8fd6fce04ed
+-- generated: 1f37d51a5cfc
 NS.RegisterNamedMob(19422, {
     name = "Bleeding Hollow Necrolyte",
     subtitle = "Fel orc · Bleeding Hollow clan",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(19422, {
         { "Status", "Killable" },
     },
     summary = [=[Bleeding Hollow Necrolytes are fel orcs found in Zeth'Gor in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34073,
@@ -57,7 +56,7 @@ NS.RegisterNamedMob(19422, {
 -- === END: 19422 ===
 
 -- === ENTRY: 19701 ===
--- generated: 4e635cfb6f49
+-- generated: 7335727b3a1d
 NS.RegisterNamedMob(19701, {
     name = "Bonechewer Evoker",
     subtitle = "Fel orc · Bonechewer clan",
@@ -72,7 +71,6 @@ NS.RegisterNamedMob(19701, {
         { "Status", "Killable" },
     },
     summary = [=[Bonechewer Evokers are fel orcs found on the hills around the Path of Glory in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -93,7 +91,7 @@ NS.RegisterNamedMob(19701, {
 -- === END: 19701 ===
 
 -- === ENTRY: 19424 ===
--- generated: 9da7fc8861fe
+-- generated: e367b0eaf08a
 NS.RegisterNamedMob(19424, {
     name = "Bleeding Hollow Tormentor",
     subtitle = "Fel orc · Bleeding Hollow clan",
@@ -110,7 +108,6 @@ NS.RegisterNamedMob(19424, {
     summary = [=[
         Bleeding Hollow Tormentor are fel orcs found at Zeth'Gor in Hellfire Peninsula. The Bleeding Hollow Tormentor will be seen riding a Bleeding Hollow Worg mount.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33924,
@@ -217,7 +214,7 @@ NS.RegisterNamedMob(19460, {
 -- === END: 19460 ===
 
 -- === ENTRY: 19191 ===
--- generated: 2a04a3d1f744
+-- generated: 71a729fe5c3a
 NS.RegisterNamedMob(19191, {
     name = "Arazzius the Cruel",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -234,7 +231,6 @@ NS.RegisterNamedMob(19191, {
     summary = [=[
         Arazzius the Cruel is an eredar warlock and a lieutenant of Kazzak, the Legion's overlord over the Hellfire Peninsula. Arazzius the Cruel resides at his throne protected by many demons on the top of the mountain at the Pools of Aggonar. Warbringer Arix'Amal worked for him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34087,
@@ -356,7 +352,7 @@ NS.RegisterNamedMob(16907, {
 -- === END: 16907 ===
 
 -- === ENTRY: 17084 ===
--- generated: a23ba4213785
+-- generated: 5c791a9314e4
 NS.RegisterNamedMob(17084, {
     name = "Avruu",
     subtitle = "Arakkoa · Haal'eshi",
@@ -373,7 +369,6 @@ NS.RegisterNamedMob(17084, {
     summary = [=[
         Avruu is an arakkoa found in the Den of Haal'esh in Hellfire Peninsula. He has trapped Aeranas inside his orb.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16588,
@@ -428,7 +423,7 @@ NS.RegisterNamedMob(3300, {
 -- === END: 3300 ===
 
 -- === ENTRY: 16876 ===
--- generated: 28b04614f397
+-- generated: 66af8f179bd6
 NS.RegisterNamedMob(16876, {
     name = "Bonechewer Mutant",
     subtitle = "Fel orc · Bonechewer clan",
@@ -443,7 +438,6 @@ NS.RegisterNamedMob(16876, {
         { "Status", "Killable" },
     },
     summary = [=[Bonechewer Mutants are fel orcs found on the hills around the Path of Glory in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34113,
@@ -483,7 +477,7 @@ NS.RegisterNamedMob(16876, {
 -- === END: 16876 ===
 
 -- === ENTRY: 17000 ===
--- generated: daf5393be8a3
+-- generated: c38a382380bb
 NS.RegisterNamedMob(17000, {
     name = "Aggonis",
     subtitle = "Felguard · Burning Legion",
@@ -500,7 +494,6 @@ NS.RegisterNamedMob(17000, {
     summary = [=[
         Aggonis is a felguard located at the Pools of Aggonar in Hellfire Peninsula. He calls the annihilan Aggonar his father.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21068,
@@ -529,7 +522,7 @@ NS.RegisterNamedMob(17000, {
 -- === END: 17000 ===
 
 -- === ENTRY: 16871 ===
--- generated: a81c6dbaa0f6
+-- generated: 8def5c418f6f
 NS.RegisterNamedMob(16871, {
     name = "Bleeding Hollow Grunt",
     subtitle = "Fel orc · Bleeding Hollow clan",
@@ -544,7 +537,6 @@ NS.RegisterNamedMob(16871, {
         { "Status", "Killable" },
     },
     summary = [=[Bleeding Hollow Grunts are fel orcs found in Zeth'Gor in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -572,7 +564,7 @@ NS.RegisterNamedMob(16871, {
 -- === END: 16871 ===
 
 -- === ENTRY: 19298 ===
--- generated: f194c1052766
+-- generated: 04611af51d68
 NS.RegisterNamedMob(19298, {
     name = "Warbringer Arix'Amal",
     subtitle = "Wrathguard · Burning Legion",
@@ -589,7 +581,6 @@ NS.RegisterNamedMob(19298, {
     summary = [=[
         Warbringer Arix'Amal is the overlord of Invasion Point: Annihilator and under the command of the Legionlord Arazzius the Cruel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -620,7 +611,7 @@ NS.RegisterNamedMob(19298, {
 -- === END: 19298 ===
 
 -- === ENTRY: 16873 ===
--- generated: 647b31c493c6
+-- generated: d0330eb93888
 NS.RegisterNamedMob(16873, {
     name = "Bleeding Hollow Dark Shaman",
     subtitle = "Fel orc · Bleeding Hollow clan",
@@ -637,7 +628,6 @@ NS.RegisterNamedMob(16873, {
     summary = [=[
         Bleeding Hollow Dark Shaman are fel orc dark shaman belonging to the Bleeding Hollow clan who can be found in Zeth'Gor in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -677,7 +667,7 @@ NS.RegisterNamedMob(16873, {
 -- === END: 16873 ===
 
 -- === ENTRY: 16901 ===
--- generated: f767463270a4
+-- generated: 84ce3bf524f9
 NS.RegisterNamedMob(16901, {
     name = "Blistering Rot",
     subtitle = "Ooze",
@@ -693,7 +683,6 @@ NS.RegisterNamedMob(16901, {
     summary = [=[
         Blistering Rots are oozes found in the Pools of Aggonar in the Hellfire Peninsula. They are spawned by Aggonar's fel-tainted life-energy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32722,
@@ -749,7 +738,7 @@ NS.RegisterNamedMob(17057, {
 -- === END: 17057 ===
 
 -- === ENTRY: 19354 ===
--- generated: 2a2b75617e00
+-- generated: 76fd32067405
 NS.RegisterNamedMob(19354, {
     name = "Arzeth the Merciless",
     subtitle = "Terrorguard · Illidari",
@@ -767,7 +756,6 @@ NS.RegisterNamedMob(19354, {
     summary = [=[
         Arzeth the Merciless can be found in the Ruins of Sha'naar in Hellfire Peninsula. Arzeth was bestowed great power by his Master Illidan, and relished in his work as the cruel overseer of the Illidari Taskmasters and their Dreghood slaves. He was sent to Sha'naar to find an Ata'mal crystal that may be hidden in the ruins for Illidan. He falsely promised the elder Naladu power in exchange for his tribe, a promise Naladu readily and foolishly accepted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16856,
@@ -805,7 +793,7 @@ NS.RegisterNamedMob(19354, {
 -- === END: 19354 ===
 
 -- === ENTRY: 16925 ===
--- generated: d7c7e7e11287
+-- generated: 4ae780ac00e2
 NS.RegisterNamedMob(16925, {
     name = "Bonechewer Raider",
     subtitle = "Fel orc · Bonechewer clan",
@@ -822,7 +810,6 @@ NS.RegisterNamedMob(16925, {
     summary = [=[
         Bonechewer Raiders are fel orcs found on the hills around the Path of Glory in Hellfire Peninsula. When attacked, they'll jump off their wolves and both will attack the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32723,
@@ -853,7 +840,7 @@ NS.RegisterNamedMob(16925, {
 -- === END: 16925 ===
 
 -- === ENTRY: 19464 ===
--- generated: 13fa33a9e162
+-- generated: e8bc52f034af
 NS.RegisterNamedMob(19464, {
     name = "Bleeding Hollow Soul",
     subtitle = "Wraith · Bleeding Hollow clan",
@@ -870,7 +857,6 @@ NS.RegisterNamedMob(19464, {
     summary = [=[
         Bleeding Hollow Souls are wraiths located in Zeth'Gor in Hellfire Peninsula. They are raised from corpses by Bleeding Hollow Dark Shaman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34020,
@@ -884,7 +870,7 @@ NS.RegisterNamedMob(19464, {
 -- === END: 19464 ===
 
 -- === ENTRY: 16863 ===
--- generated: 19a441f4c211
+-- generated: 83630890c924
 NS.RegisterNamedMob(16863, {
     name = "Deranged Helboar",
     subtitle = "Helboar",
@@ -898,7 +884,6 @@ NS.RegisterNamedMob(16863, {
         { "Status", "Killable" },
     },
     summary = [=[Deranged Helboars are helboars found in central Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33908,
@@ -931,7 +916,7 @@ NS.RegisterNamedMob(16863, {
 -- === END: 16863 ===
 
 -- === ENTRY: 16844 ===
--- generated: 4a3f62e55eea
+-- generated: 84221008f972
 NS.RegisterNamedMob(16844, {
     name = "Crust Burster",
     subtitle = "Sand worm",
@@ -944,7 +929,6 @@ NS.RegisterNamedMob(16844, {
         { "Location", "Hellfire Peninsula" },
     },
     summary = [=[Crust Bursters are sand worms found in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32738,
@@ -963,7 +947,7 @@ NS.RegisterNamedMob(16844, {
 -- === END: 16844 ===
 
 -- === ENTRY: 18981 ===
--- generated: 3ca27d34bd14
+-- generated: d1fd2d247101
 NS.RegisterNamedMob(18981, {
     name = "Doomwhisperer",
     subtitle = "Shivarra · Burning Legion",
@@ -978,7 +962,6 @@ NS.RegisterNamedMob(18981, {
         { "Status", "Killable" },
     },
     summary = [=[Doomwhisperers are shivarra found at the Legion Front in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33969,
@@ -996,7 +979,7 @@ NS.RegisterNamedMob(18981, {
 -- === END: 18981 ===
 
 -- === ENTRY: 18706 ===
--- generated: 583a589b4358
+-- generated: cc3a7a76ee53
 NS.RegisterNamedMob(18706, {
     name = "Bonechewer Riding Wolf",
     subtitle = "Worg · Bonechewer clan",
@@ -1012,7 +995,6 @@ NS.RegisterNamedMob(18706, {
     summary = [=[
         Bonechewer Riding Wolves are worgs summoned by Bonechewer Raiders on the hills around the Path of Glory in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16460,
@@ -1031,7 +1013,7 @@ NS.RegisterNamedMob(18706, {
 -- === END: 18706 ===
 
 -- === ENTRY: 16996 ===
--- generated: d334e6fafe14
+-- generated: ba0b44a59f7a
 NS.RegisterNamedMob(16996, {
     name = "Draenei Vindicator",
     subtitle = "Draenei",
@@ -1049,7 +1031,6 @@ NS.RegisterNamedMob(16996, {
 
         Ryathen the Somber wants it stopped, as he doesn't want to lose his supply of felblood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13874,
@@ -1084,7 +1065,7 @@ NS.RegisterNamedMob(16996, {
 -- === END: 16996 ===
 
 -- === ENTRY: 16973 ===
--- generated: 9db6cb5f5204
+-- generated: 25727e1e06fd
 NS.RegisterNamedMob(16973, {
     name = "Bonestripper Vulture",
     subtitle = "Vulture",
@@ -1098,7 +1079,6 @@ NS.RegisterNamedMob(16973, {
         { "Status", "Killable" },
     },
     summary = [=[Bonestripper Vultures are two-headed vultures found in the western part of the Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32022,
@@ -1129,7 +1109,7 @@ NS.RegisterNamedMob(16973, {
 -- === END: 16973 ===
 
 -- === ENTRY: 17014 ===
--- generated: 58714c47e529
+-- generated: 8170ccf327c6
 NS.RegisterNamedMob(17014, {
     name = "Collapsing Voidwalker",
     subtitle = "Voidwalker",
@@ -1143,7 +1123,6 @@ NS.RegisterNamedMob(17014, {
         { "Status", "Killable" },
     },
     summary = [=[Collapsing Voidwalkers are voidwalkers found at the Void Ridge in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34302,
@@ -1195,7 +1174,7 @@ NS.RegisterNamedMob(17014, {
 -- === END: 17014 ===
 
 -- === ENTRY: 16994 ===
--- generated: 9e9623e859f3
+-- generated: b56c090aa8c5
 NS.RegisterNamedMob(16994, {
     name = "Draenei Anchorite",
     subtitle = "Draenei",
@@ -1211,7 +1190,6 @@ NS.RegisterNamedMob(16994, {
     summary = [=[
         Draenei Anchorite is a draenei priest that along with two Draenei Vindicators, is trying to cleanse the Pools of Aggonar of the corruption that inhabits it. Ryathen the Somber wants it stopped, as he doesn't want to lose his supply of felblood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17140,
@@ -1235,7 +1213,7 @@ NS.RegisterNamedMob(16994, {
 -- === END: 16994 ===
 
 -- === ENTRY: 19299 ===
--- generated: 1ec351de72e7
+-- generated: bf6bb966857d
 NS.RegisterNamedMob(19299, {
     name = "Deathwhisperer",
     subtitle = "Shivarra · Burning Legion",
@@ -1252,7 +1230,6 @@ NS.RegisterNamedMob(19299, {
     summary = [=[
         Deathwhisperers are shivarra found near Gateway Murketh and Gateway Shaadraz, just west of the Dark Portal in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15088,
@@ -1271,7 +1248,7 @@ NS.RegisterNamedMob(19299, {
 -- === END: 19299 ===
 
 -- === ENTRY: 19434 ===
--- generated: 76fa839339b8
+-- generated: bceb5f58ad65
 NS.RegisterNamedMob(19434, {
     name = "Dreadcaller",
     subtitle = "Nathrezim · Burning Legion",
@@ -1288,7 +1265,6 @@ NS.RegisterNamedMob(19434, {
     summary = [=[
         Dreadcallers are nathrezim found at Felspark Ravine and the Path of Anguish which send Infernal Invaders to attack Thrallmar in the Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -1316,7 +1292,7 @@ NS.RegisterNamedMob(19434, {
 -- === END: 19434 ===
 
 -- === ENTRY: 16972 ===
--- generated: 39203b032cd1
+-- generated: 74dc16b0f943
 NS.RegisterNamedMob(16972, {
     name = "Bonestripper Buzzard",
     subtitle = "Vulture",
@@ -1332,7 +1308,6 @@ NS.RegisterNamedMob(16972, {
     summary = [=[
         Bonestripper Buzzards are two-headed vultures found at the Valley of Bones in the Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37012,
@@ -1363,7 +1338,7 @@ NS.RegisterNamedMob(16972, {
 -- === END: 16972 ===
 
 -- === ENTRY: 117160 ===
--- generated: bc34363e26cd
+-- generated: 6460956c7b3c
 NS.RegisterNamedMob(117160, {
     name = "Doomherald",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1380,7 +1355,6 @@ NS.RegisterNamedMob(117160, {
     summary = [=[
         Doomheralds are eredar located at the Stair of Destiny in Hellfire Peninsula. They will open portals in order to summon Nether Swarmers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202861,
@@ -1413,7 +1387,7 @@ NS.RegisterNamedMob(117160, {
 -- === END: 117160 ===
 
 -- === ENTRY: 18679 ===
--- generated: 6be7d5f12714
+-- generated: 67e2419da9d4
 NS.RegisterNamedMob(18679, {
     name = "Vorakem Doomspeaker",
     subtitle = "Wrathguard · Burning Legion",
@@ -1430,7 +1404,6 @@ NS.RegisterNamedMob(18679, {
     summary = [=[
         Vorakem Doomspeaker is a rare wrathguard found wandering around the Pools of Aggonar, the Legion Front, and directly south of the Throne of Kil'jaeden in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1457,7 +1430,7 @@ NS.RegisterNamedMob(18679, {
 -- === END: 18679 ===
 
 -- === ENTRY: 18952 ===
--- generated: 71af9b5c2a5f
+-- generated: d6db69f39d63
 NS.RegisterNamedMob(18952, {
     name = "Bonechewer Scavenger",
     subtitle = "Fel orc · Bonechewer clan",
@@ -1474,7 +1447,6 @@ NS.RegisterNamedMob(18952, {
     summary = [=[
         Bonechewer Scavengers are fel orcs found on the hills around the Path of Glory in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34113,
@@ -1514,7 +1486,7 @@ NS.RegisterNamedMob(18952, {
 -- === END: 18952 ===
 
 -- === ENTRY: 19457 ===
--- generated: c60cf399a2b7
+-- generated: 86b6f8bc83c5
 NS.RegisterNamedMob(19457, {
     name = "Grillok \"Darkeye\"",
     subtitle = "Fel orc · Bleeding Hollow clan, Fel Horde, Illidari",
@@ -1533,7 +1505,6 @@ NS.RegisterNamedMob(19457, {
 
         He is said to be their 'darkest witch'. Like Kilrogg Deadeye before him, Grillok also lost one of his eyes and now wears a patch over the empty hole; which is said to hold dark secrets itself. Prior to losing the eye, Grillok Darkeye wagered a piece of himself to a dark power, and gained great magic for it. His lost eye burns deep in some hellish pit, now a demon's trinket. Zezzak asks Horde adventurers to kill Grillok and obtain his eyepatch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -1602,7 +1573,7 @@ NS.RegisterNamedMob(22507, {
 -- === END: 22507 ===
 
 -- === ENTRY: 16959 ===
--- generated: 39d7ee4391da
+-- generated: 147ec0250bad
 NS.RegisterNamedMob(16959, {
     name = "Dread Tactician",
     subtitle = "Nathrezim · Burning Legion",
@@ -1619,7 +1590,6 @@ NS.RegisterNamedMob(16959, {
     summary = [=[
         Dread Tacticians are nathrezim found near Gateway Murketh and Gateway Shaadraz, just west of the Dark Portal in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33678,
@@ -1654,7 +1624,7 @@ NS.RegisterNamedMob(16959, {
 -- === END: 16959 ===
 
 -- === ENTRY: 21306 ===
--- generated: e62bace711f0
+-- generated: 9006bc14fc15
 NS.RegisterNamedMob(21306, {
     name = "Cursed Scarab",
     subtitle = "Scarab",
@@ -1672,7 +1642,6 @@ NS.RegisterNamedMob(21306, {
 
         Some will turn hostile, most stay neutral, and all of them will despawn after about 20 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3256,
@@ -1686,7 +1655,7 @@ NS.RegisterNamedMob(21306, {
 -- === END: 21306 ===
 
 -- === ENTRY: 117143 ===
--- generated: d58272ab73f4
+-- generated: 9ad416649163
 NS.RegisterNamedMob(117143, {
     name = "Darkblade Champion",
     subtitle = "Felguard · Burning Legion",
@@ -1703,7 +1672,6 @@ NS.RegisterNamedMob(117143, {
     summary = [=[
         Darkblade Champions are felguard found at the Stair of Destiny in Hellfire Peninsula during Between Worlds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226386,
@@ -1729,7 +1697,7 @@ NS.RegisterNamedMob(117143, {
 -- === END: 117143 ===
 
 -- === ENTRY: 117151 ===
--- generated: fd8755a36fcc
+-- generated: f7334a4d5a23
 NS.RegisterNamedMob(117151, {
     name = "Darkstalker (Hellfire Peninsula)",
     subtitle = "Felstalker · Burning Legion",
@@ -1746,7 +1714,6 @@ NS.RegisterNamedMob(117151, {
     summary = [=[
         Darkstalkers are felstalkers found at the Stair of Destiny in Hellfire Peninsula during Between Worlds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201681,
@@ -1795,7 +1762,7 @@ NS.RegisterNamedMob(22454, {
 -- === END: 22454 ===
 
 -- === ENTRY: 19440 ===
--- generated: 772a23494ccb
+-- generated: 3d566078978d
 NS.RegisterNamedMob(19440, {
     name = "Eye of Grillok",
     subtitle = "Eye of Kilrogg",
@@ -1811,7 +1778,6 @@ NS.RegisterNamedMob(19440, {
     summary = [=[
         Eyes of Grillok can be found at Zeth'Gor in Hellfire Peninsula. When they are within melee range, they'll signal other mobs to attack you, so it's best to kill them from afar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38495,
@@ -1859,7 +1825,7 @@ NS.RegisterNamedMob(16992, {
 -- === END: 16992 ===
 
 -- === ENTRY: 18733 ===
--- generated: 69ed83be6a0b
+-- generated: 73de083f3df9
 NS.RegisterNamedMob(18733, {
     name = "Fel Reaver (Hellfire Peninsula)",
     subtitle = "Fel reaver · Burning Legion",
@@ -1878,7 +1844,6 @@ NS.RegisterNamedMob(18733, {
 
         While questing in Hellfire Peninsula, it's quite common to have one of these giant engines of destruction sneak up behind you. If your screen starts shaking and you hear a noise somewhere between a steam engine and a roaring beast, find shelter! These towering behemoths, luckily, have a small aggro radius for a Lv. 70 elite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41534,
@@ -1927,7 +1892,7 @@ NS.RegisterNamedMob(19400, {
 -- === END: 19400 ===
 
 -- === ENTRY: 16938 ===
--- generated: c837b372f925
+-- generated: 37c60715ddd6
 NS.RegisterNamedMob(16938, {
     name = "Dreghood Brute",
     subtitle = "Broken · Dreghood tribe",
@@ -1945,7 +1910,6 @@ NS.RegisterNamedMob(16938, {
     summary = [=[
         Dreghood Brutes are Broken located at the Sha'naari Wastes and the Ruins of Sha'naar in the Hellfire Peninsula. When a nearby Illidari Taskmaster is killed, they turn into Fleeing Dreghood Warriors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31553,
@@ -1973,7 +1937,7 @@ NS.RegisterNamedMob(16938, {
 -- === END: 16938 ===
 
 -- === ENTRY: 18944 ===
--- generated: 128e7c827e5b
+-- generated: dde04135da76
 NS.RegisterNamedMob(18944, {
     name = "Fel Soldier",
     subtitle = "Felguard · Burning Legion",
@@ -1990,7 +1954,6 @@ NS.RegisterNamedMob(18944, {
     summary = [=[
         Fel Soldiers are felguard found at the Stair of Destiny in Hellfire Peninsula, where they are commanded by the Pit Commander to invade Azeroth. They are part of the "Marauding Agents of Evil".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2009,7 +1972,7 @@ NS.RegisterNamedMob(18944, {
 -- === END: 18944 ===
 
 -- === ENTRY: 22461 ===
--- generated: 733d299b4cd2
+-- generated: dc779bd4cbcd
 NS.RegisterNamedMob(22461, {
     name = "Fel Cannon MKI",
     subtitle = "Fel cannon · Burning Legion",
@@ -2026,7 +1989,6 @@ NS.RegisterNamedMob(22461, {
     summary = [=[
         Fel Cannon MKIs are found defending Burning Legion camps in the northern area of the Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36238,
@@ -2083,7 +2045,7 @@ NS.RegisterNamedMob(24955, {
 -- === END: 24955 ===
 
 -- === ENTRY: 19190 ===
--- generated: ccc657318a8a
+-- generated: d968d040cd37
 NS.RegisterNamedMob(19190, {
     name = "Fel Handler",
     subtitle = "Felguard · Burning Legion",
@@ -2098,7 +2060,6 @@ NS.RegisterNamedMob(19190, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Handlers are felguard found along with Netherhounds at the Legion Front in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -2142,7 +2103,7 @@ NS.RegisterNamedMob(19459, {
 -- === END: 19459 ===
 
 -- === ENTRY: 19136 ===
--- generated: 98a6e9c39750
+-- generated: 902d64cb14a8
 NS.RegisterNamedMob(19136, {
     name = "Flamewaker Imp",
     subtitle = "Fel imp",
@@ -2158,7 +2119,6 @@ NS.RegisterNamedMob(19136, {
     summary = [=[
         Flamewaker Imps are fel imps found at the Felspark Ravine and Path of Anguish in Hellfire Peninsula. They are guarded by Heckling Fel Sprites.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -2179,7 +2139,7 @@ NS.RegisterNamedMob(19136, {
 -- === END: 19136 ===
 
 -- === ENTRY: 22273 ===
--- generated: 0d14068c0148
+-- generated: c95ad5ab2933
 NS.RegisterNamedMob(22273, {
     name = "Fel Warden",
     subtitle = "Fel orc",
@@ -2195,7 +2155,6 @@ NS.RegisterNamedMob(22273, {
     summary = [=[
         The Fel Warden is a fel orc who spawns during The Demoniac Scryer at the Hellfire Basin in the Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14034,
@@ -2236,7 +2195,7 @@ NS.RegisterNamedMob(22506, {
 -- === END: 22506 ===
 
 -- === ENTRY: 24918 ===
--- generated: 2dbc6be14f71
+-- generated: 955e81132e73
 NS.RegisterNamedMob(24918, {
     name = "Felblood Initiate",
     subtitle = "Felblood elf · Kael'thas Sunstrider",
@@ -2253,7 +2212,6 @@ NS.RegisterNamedMob(24918, {
     summary = [=[
         Felblood Initiates were once the most loyal servants of Kael'thas, according to Magistrix Seyla. When Kael's forces retreated through the portal at the Throne of Kil'jaeden, these elves stayed behind, consuming demon blood for several days, transforming them into felblood elves. They now remain there, draining the energy of Suspended Terrorguards. Magistrix Seyla of the Shattered Sun Offensive charges adventurers with the task of slaying them, during the process of which they transform into Emaciated Felbloods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29098,
@@ -2296,7 +2254,7 @@ NS.RegisterNamedMob(24918, {
 -- === END: 24918 ===
 
 -- === ENTRY: 16954 ===
--- generated: 2a0a7935309f
+-- generated: 763a6d9595bc
 NS.RegisterNamedMob(16954, {
     name = "Forge Camp Legionnaire",
     subtitle = "Felguard · Burning Legion",
@@ -2313,7 +2271,6 @@ NS.RegisterNamedMob(16954, {
     summary = [=[
         Forge Camp Legionnaires are felguard found at Forge Camp: Rage and Invasion Point: Annihilator in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -2343,7 +2300,7 @@ NS.RegisterNamedMob(16954, {
 -- === END: 16954 ===
 
 -- === ENTRY: 18977 ===
--- generated: 0e89f4221e36
+-- generated: cc10d6ee9ac2
 NS.RegisterNamedMob(18977, {
     name = "Felguard Destroyer",
     subtitle = "Felguard · Burning Legion",
@@ -2358,7 +2315,6 @@ NS.RegisterNamedMob(18977, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Destroyers are felguard found at the Legion Front in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33971,
@@ -2374,7 +2330,7 @@ NS.RegisterNamedMob(18977, {
 -- === END: 18977 ===
 
 -- === ENTRY: 16937 ===
--- generated: 76c651e99bcd
+-- generated: efe8b3f0d70a
 NS.RegisterNamedMob(16937, {
     name = "Dreghood Geomancer",
     subtitle = "Broken · Dreghood tribe",
@@ -2392,7 +2348,6 @@ NS.RegisterNamedMob(16937, {
     summary = [=[
         Dreghood Geomancers are Broken located at the Sha'naari Wastes and the Ruins of Sha'naar in the Hellfire Peninsula. After a nearby Illidari Taskmaster is killed, they turn into Fleeing Dreghood Geomancers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32734,
@@ -2421,7 +2376,7 @@ NS.RegisterNamedMob(16937, {
 -- === END: 16937 ===
 
 -- === ENTRY: 17034 ===
--- generated: c5cd00678d87
+-- generated: adcd2c2ecc62
 NS.RegisterNamedMob(17034, {
     name = "Female Kaliri Hatchling",
     subtitle = "Kaliri · Haal'eshi",
@@ -2438,7 +2393,6 @@ NS.RegisterNamedMob(17034, {
     summary = [=[
         Female Kaliri Hatchlings are kaliri that sometimes spawn upon interacting with Kaliri Nests at the Den of Haal'esh in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5708,
@@ -2480,7 +2434,7 @@ NS.RegisterNamedMob(2, {
 -- === END: 2 ===
 
 -- === ENTRY: 19305 ===
--- generated: 5d9f0f502966
+-- generated: fa6ce8e67fda
 NS.RegisterNamedMob(19305, {
     name = "Goliathon",
     subtitle = "Colossus",
@@ -2496,7 +2450,6 @@ NS.RegisterNamedMob(19305, {
     summary = [=[
         Goliathon is a colossus summoned by Pathaleon the Calculator in Fallen Sky Ridge in the Hellfire Peninsula during Natural Remedies. During combat, it spawns Goliathon Shardlings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33688,
@@ -2525,7 +2478,7 @@ NS.RegisterNamedMob(19305, {
 -- === END: 19305 ===
 
 -- === ENTRY: 19264 ===
--- generated: 1ae780c7266d
+-- generated: 8d069f64e784
 NS.RegisterNamedMob(19264, {
     name = "Force-Commander Gorax",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -2540,7 +2493,6 @@ NS.RegisterNamedMob(19264, {
         { "Status", "Killable" },
     },
     summary = [=[Force-Commander Gorax is a fel orc found at the foot of Hellfire Citadel in the Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33735,
@@ -2601,7 +2553,7 @@ NS.RegisterNamedMob(22259, {
 -- === END: 22259 ===
 
 -- === ENTRY: 17058 ===
--- generated: 522d9269f481
+-- generated: ec5f35956b5c
 NS.RegisterNamedMob(17058, {
     name = "Illidari Taskmaster",
     subtitle = "Doomguard",
@@ -2615,7 +2567,6 @@ NS.RegisterNamedMob(17058, {
         { "Status", "Killable" },
     },
     summary = [=[Illidari Taskmasters are doomguard found at the Ruins of Sha'naar in the Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16244,
@@ -2653,7 +2604,7 @@ NS.RegisterNamedMob(17058, {
 -- === END: 17058 ===
 
 -- === ENTRY: 16966 ===
--- generated: f3e4f51448ee
+-- generated: 454a4b161bb7
 NS.RegisterNamedMob(16966, {
     name = "Haal'eshi Windwalker",
     subtitle = "Arakkoa · Haal'eshi",
@@ -2670,7 +2621,6 @@ NS.RegisterNamedMob(16966, {
     summary = [=[
         Haal'eshi Windwalkers are arakkoa found at the Den of Haal'esh and Haal'eshi Gorge in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32717,
@@ -2698,7 +2648,7 @@ NS.RegisterNamedMob(16966, {
 -- === END: 16966 ===
 
 -- === ENTRY: 22374 ===
--- generated: 14cf1941665d
+-- generated: 58dd68a36275
 NS.RegisterNamedMob(22374, {
     name = "Hand of Kargath",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -2715,7 +2665,6 @@ NS.RegisterNamedMob(22374, {
     summary = [=[
         The Hand of Kargath is a fel orc who appears with bodyguards when Challenge From the Horde is placed on Force-Commander Gorax's corpse at the foot of Hellfire Citadel in the Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33735,
@@ -2754,7 +2703,7 @@ NS.RegisterNamedMob(22374, {
 -- === END: 22374 ===
 
 -- === ENTRY: 22323 ===
--- generated: 594dcb88b6b0
+-- generated: 66d536525303
 NS.RegisterNamedMob(22323, {
     name = "Incandescent Fel Spark",
     subtitle = "Entropic elemental",
@@ -2770,7 +2719,6 @@ NS.RegisterNamedMob(22323, {
     summary = [=[
         Incandescent Fel Sparks are entropic elementals found at the Throne of Kil'jaeden in the Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36247,
@@ -2842,7 +2790,7 @@ NS.RegisterNamedMob(18978, {
 -- === END: 18978 ===
 
 -- === ENTRY: 19259 ===
--- generated: fe6e04624d5f
+-- generated: 69d4ee472dc0
 NS.RegisterNamedMob(19259, {
     name = "Infernal Invader (Hellfire Peninsula)",
     subtitle = "Infernal · Burning Legion",
@@ -2859,7 +2807,6 @@ NS.RegisterNamedMob(19259, {
     summary = [=[
         Infernal Invaders are infernals found in Hellfire Peninsula. A battalion of bloodmages led by Arcanist Torseldori defend the supply caravan outside of Thrallmar. The infernals constantly attack the caravan, but the bloodmages and Arcanist Torseldori never cease to defeat them. The infernals are summoned by Dreadcallers in Felspark Ravine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12743,
@@ -2873,7 +2820,7 @@ NS.RegisterNamedMob(19259, {
 -- === END: 19259 ===
 
 -- === ENTRY: 18678 ===
--- generated: 5158592644e7
+-- generated: 8482637164bf
 NS.RegisterNamedMob(18678, {
     name = "Fulgorge",
     subtitle = "Sand Worm",
@@ -2897,7 +2844,6 @@ NS.RegisterNamedMob(18678, {
 
         It can move to an underground position (reappears usually behind the MT and starts to cast venom), volley DoT, and mortal strike.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32330,
@@ -2921,7 +2867,7 @@ NS.RegisterNamedMob(18678, {
 -- === END: 18678 ===
 
 -- === ENTRY: 16880 ===
--- generated: 233b6b0a41a3
+-- generated: a13be4bf31ce
 NS.RegisterNamedMob(16880, {
     name = "Hulking Helboar",
     subtitle = "Helboar",
@@ -2939,7 +2885,6 @@ NS.RegisterNamedMob(16880, {
 
         At roughly 50% health, they enrage with an emote, "Hulking Helboar begins to grow stronger." Their size enlarges and their damage increases.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33908,
@@ -2971,7 +2916,7 @@ NS.RegisterNamedMob(16880, {
 -- === END: 16880 ===
 
 -- === ENTRY: 18827 ===
--- generated: 38bd3a340406
+-- generated: e3a555ce45fa
 NS.RegisterNamedMob(18827, {
     name = "Gan'arg Sapper",
     subtitle = "Gan'arg · Burning Legion",
@@ -2988,7 +2933,6 @@ NS.RegisterNamedMob(18827, {
     summary = [=[
         Gan'arg Sappers are gan'arg found inside the Honor Hold Mine and Thrallmar Mine in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33974,
@@ -3017,7 +2961,7 @@ NS.RegisterNamedMob(18827, {
 -- === END: 18827 ===
 
 -- === ENTRY: 16947 ===
--- generated: 6e710357de3c
+-- generated: 17487473db41
 NS.RegisterNamedMob(16947, {
     name = "Gan'arg Servant",
     subtitle = "Gan'arg · Burning Legion",
@@ -3034,7 +2978,6 @@ NS.RegisterNamedMob(16947, {
     summary = [=[
         Gan'arg Servants are gan'arg found at the three Burning Legion camps just north of Thrallmar in the Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32003,
@@ -3059,7 +3002,7 @@ NS.RegisterNamedMob(16947, {
 -- === END: 16947 ===
 
 -- === ENTRY: 16939 ===
--- generated: ee335fb11bc8
+-- generated: 98f22fcbe64a
 NS.RegisterNamedMob(16939, {
     name = "Void Baron Galaxis",
     subtitle = "Voidlord",
@@ -3077,7 +3020,6 @@ NS.RegisterNamedMob(16939, {
 
         Galaxis spawns along with two weaker voidwalkers. When Galaxis gets low on health, he will absorb one of the voidwalkers, destroying it but healing himself. Killing his minions prior to attacking Galaxis removes his ability to use them to heal himself.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34239,
@@ -3105,7 +3047,7 @@ NS.RegisterNamedMob(16939, {
 -- === END: 16939 ===
 
 -- === ENTRY: 20160 ===
--- generated: 180496f3d6b3
+-- generated: 292bfcfd4b23
 NS.RegisterNamedMob(20160, {
     name = "Infernal Defender",
     subtitle = "Infernal · Burning Legion",
@@ -3122,7 +3064,6 @@ NS.RegisterNamedMob(20160, {
     summary = [=[
         Infernal Defender are infernals summoned by Arazzius the Cruel at the Pools of Aggonar in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12743,
@@ -3136,7 +3077,7 @@ NS.RegisterNamedMob(20160, {
 -- === END: 20160 ===
 
 -- === ENTRY: 26216 ===
--- generated: 2ef6a9589211
+-- generated: ae5031a823a2
 NS.RegisterNamedMob(26216, {
     name = "Glacial Templar",
     subtitle = "Ice elemental",
@@ -3152,7 +3093,6 @@ NS.RegisterNamedMob(26216, {
     summary = [=[
         The Glacial Templar is a summoned ice elemental (in the form of a colossus) located just southwest of the Stair of Destiny in Hellfire Peninsula. He can be summoned by touching an Ice Stone as part of the Midsummer Fire Festival. As a water elemental, it is intrinsically immune to spells in the frost school.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14907,
@@ -3217,7 +3157,7 @@ NS.RegisterNamedMob(19398, {
 -- === END: 19398 ===
 
 -- === ENTRY: 16967 ===
--- generated: 4f7a99e3a05a
+-- generated: a9cfb1df9f08
 NS.RegisterNamedMob(16967, {
     name = "Haal'eshi Talonguard",
     subtitle = "Arakkoa · Haal'eshi",
@@ -3234,7 +3174,6 @@ NS.RegisterNamedMob(16967, {
     summary = [=[
         Haal'eshi Talonguards are arakkoa found at the Den of Haal'esh and Haal'eshi Gorge in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32720,
@@ -3255,7 +3194,7 @@ NS.RegisterNamedMob(16967, {
 -- === END: 16967 ===
 
 -- === ENTRY: 19263 ===
--- generated: 2d0fc2f29089
+-- generated: 3bda10647980
 NS.RegisterNamedMob(19263, {
     name = "Warboss Nekrogg",
     subtitle = "Fel orc · Fel Horde, Bonechewer clan",
@@ -3270,7 +3209,6 @@ NS.RegisterNamedMob(19263, {
         { "Status", "Killable" },
     },
     summary = [=[Warboss Nekrogg is a fel orc found on top of a wall next to Gor'gaz Outpost in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34113,
@@ -3293,7 +3231,7 @@ NS.RegisterNamedMob(19263, {
 -- === END: 19263 ===
 
 -- === ENTRY: 16964 ===
--- generated: 21c3a82dcced
+-- generated: dbd7af22943e
 NS.RegisterNamedMob(16964, {
     name = "Warlord Morkh",
     subtitle = "Fel orc · Bleeding Hollow clan, Fel Horde, Illidari",
@@ -3312,7 +3250,6 @@ NS.RegisterNamedMob(16964, {
 
         After killing him, the Eye of the Citadel briefly appears, lambasting the adventurers for killing him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -3351,7 +3288,7 @@ NS.RegisterNamedMob(16964, {
 -- === END: 16964 ===
 
 -- === ENTRY: 17053 ===
--- generated: 00c25b965e99
+-- generated: 1ec969bba09f
 NS.RegisterNamedMob(17053, {
     name = "Kaliri Swooper",
     subtitle = "Kaliri · Haal'eshi",
@@ -3366,7 +3303,6 @@ NS.RegisterNamedMob(17053, {
         { "Status", "Killable" },
     },
     summary = [=[Kaliri Swoopers are kaliri found at the Den of Haal'esh and Haal'eshi Gorge in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5708,
@@ -3384,7 +3320,7 @@ NS.RegisterNamedMob(17053, {
 -- === END: 17053 ===
 
 -- === ENTRY: 16950 ===
--- generated: 9cacd970dbe6
+-- generated: 4705643568d5
 NS.RegisterNamedMob(16950, {
     name = "Netherhound",
     subtitle = "Felhound · Burning Legion",
@@ -3399,7 +3335,6 @@ NS.RegisterNamedMob(16950, {
         { "Status", "Killable" },
     },
     summary = [=[Netherhounds are felhounds found alongside Fel Handlers at the Legion Front in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11981,
@@ -3419,7 +3354,7 @@ NS.RegisterNamedMob(16950, {
 -- === END: 16950 ===
 
 -- === ENTRY: 19408 ===
--- generated: eebdf5c47870
+-- generated: 62b557344a48
 NS.RegisterNamedMob(19408, {
     name = "Maiden of Pain",
     subtitle = "Sayaad · Burning legion",
@@ -3436,7 +3371,6 @@ NS.RegisterNamedMob(19408, {
     summary = [=[
         Maidens of Pain are sayaad located inside the Honor Hold Mine and Thrallmar Mine in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15968,
@@ -3455,7 +3389,7 @@ NS.RegisterNamedMob(19408, {
 -- === END: 19408 ===
 
 -- === ENTRY: 18728 ===
--- generated: 59a187138b16
+-- generated: 719fc94e593a
 NS.RegisterNamedMob(18728, {
     name = "Doom Lord Kazzak",
     subtitle = "Ered'ruin",
@@ -3471,7 +3405,6 @@ NS.RegisterNamedMob(18728, {
     summary = [=[
         Doom Lord Kazzak is a boss elite demon located at the Throne of Kil'jaeden, a mountain on the northern edge of Hellfire Peninsula in Outland. Originally known just as Lord Kazzak, he was once located in the Tainted Scar in the Blasted Lands. Following the reopening of the Dark Portal, Kazzak traveled through the Portal to Outland and commanded the Burning Legion's war effort on Outland in the name of his master, Kil'jaeden.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29924,
@@ -3571,7 +3504,7 @@ NS.RegisterNamedMob(18728, {
 -- === END: 18728 ===
 
 -- === ENTRY: 17035 ===
--- generated: 314b9df47fd1
+-- generated: c3ddfe5aa3a0
 NS.RegisterNamedMob(17035, {
     name = "Kaliri Matriarch",
     subtitle = "Kaliri · Haal'eshi",
@@ -3588,7 +3521,6 @@ NS.RegisterNamedMob(17035, {
     summary = [=[
         Kaliri Matriarchs are kaliri found at the Den of Haal'esh and Haal'eshi Gorge in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32914,
@@ -3606,7 +3538,7 @@ NS.RegisterNamedMob(17035, {
 -- === END: 17035 ===
 
 -- === ENTRY: 17039 ===
--- generated: 436315b23c09
+-- generated: f4aa8559e773
 NS.RegisterNamedMob(17039, {
     name = "Male Kaliri Hatchling",
     subtitle = "Kaliri · Haal'eshi",
@@ -3623,7 +3555,6 @@ NS.RegisterNamedMob(17039, {
     summary = [=[
         Male Kaliri Hatchlings are kaliri that spawn upon interacting with Kaliri Nests at the Den of Haal'esh in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5708,
@@ -3641,7 +3572,7 @@ NS.RegisterNamedMob(17039, {
 -- === END: 17039 ===
 
 -- === ENTRY: 19192 ===
--- generated: 4ebb7a330b45
+-- generated: 1cff3cb6c4a2
 NS.RegisterNamedMob(19192, {
     name = "Mistress of Doom",
     subtitle = "Shivarra · Burning Legion",
@@ -3656,7 +3587,6 @@ NS.RegisterNamedMob(19192, {
         { "Status", "Killable" },
     },
     summary = [=[Mistresses of Doom are shivarra found at the Pools of Aggonar in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34017,
@@ -3705,7 +3635,7 @@ NS.RegisterNamedMob(19397, {
 -- === END: 19397 ===
 
 -- === ENTRY: 16946 ===
--- generated: a654188c396f
+-- generated: aa257fe828ac
 NS.RegisterNamedMob(16946, {
     name = "Mo'arg Forgefiend",
     subtitle = "Mo'arg · Burning Legion",
@@ -3722,7 +3652,6 @@ NS.RegisterNamedMob(16946, {
     summary = [=[
         Mo'arg Forgefiend are mo'arg found at the Burning Legion camps just north of Thrallmar in the Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32735,
@@ -3741,7 +3670,7 @@ NS.RegisterNamedMob(16946, {
 -- === END: 16946 ===
 
 -- === ENTRY: 117163 ===
--- generated: eca5452aade3
+-- generated: e55d4bd36f24
 NS.RegisterNamedMob(117163, {
     name = "Nether Swarmer",
     subtitle = "Imp · Burning Legion",
@@ -3758,7 +3687,6 @@ NS.RegisterNamedMob(117163, {
     summary = [=[
         Nether Swarmer are imps located at the Stair of Destiny in Hellfire Peninsula. They are summoned by Doomheralds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203625,
@@ -3781,7 +3709,7 @@ NS.RegisterNamedMob(117163, {
 -- === END: 117163 ===
 
 -- === ENTRY: 19261 ===
--- generated: cc2b4f157d6e
+-- generated: ae05bf692623
 NS.RegisterNamedMob(19261, {
     name = "Infernal Warbringer",
     subtitle = "Infernal · Burning Legion",
@@ -3798,7 +3726,6 @@ NS.RegisterNamedMob(19261, {
     summary = [=[
         Infernal Warbringers are infernals found at the Felspark Ravine and Path of Anguish in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12743,
@@ -3819,7 +3746,7 @@ NS.RegisterNamedMob(19261, {
 -- === END: 19261 ===
 
 -- === ENTRY: 19442 ===
--- generated: 4220dd17eee5
+-- generated: 9aeae0588c11
 NS.RegisterNamedMob(19442, {
     name = "Worg Master Kruush",
     subtitle = "Fel orc · Bleeding Hollow clan",
@@ -3836,7 +3763,6 @@ NS.RegisterNamedMob(19442, {
     summary = [=[
         Worg Master Kruush is a fel orc found in the kennel of Zeth'Gor in Hellfire Peninsula. He leads the wolf riders of the Bleeding Hollow clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -3872,7 +3798,7 @@ NS.RegisterNamedMob(19442, {
 -- === END: 19442 ===
 
 -- === ENTRY: 16934 ===
--- generated: d05d014cede9
+-- generated: 446c05e9de69
 NS.RegisterNamedMob(16934, {
     name = "Quillfang Ravager",
     subtitle = "Ravager",
@@ -3886,7 +3812,6 @@ NS.RegisterNamedMob(16934, {
         { "Status", "Killable" },
     },
     summary = [=[Quillfang Ravagers are ravagers found at Dustquill Ravine in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33968,
@@ -3913,7 +3838,7 @@ NS.RegisterNamedMob(16934, {
 -- === END: 16934 ===
 
 -- === ENTRY: 16857 ===
--- generated: b691135d9adc
+-- generated: d1afac027fab
 NS.RegisterNamedMob(16857, {
     name = "Marauding Crust Burster",
     subtitle = "Sand worm",
@@ -3929,7 +3854,6 @@ NS.RegisterNamedMob(16857, {
     summary = [=[
         Marauding Crust Bursters are sand worms found just west of Honor Hold, and just west of Thrallmar in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29158,
@@ -4005,7 +3929,7 @@ NS.RegisterNamedMob(18946, {
 -- === END: 18946 ===
 
 -- === ENTRY: 18677 ===
--- generated: c1ea8b73f45c
+-- generated: 6cbb28598e8b
 NS.RegisterNamedMob(18677, {
     name = "Mekthorg the Wild",
     subtitle = "Fel orc",
@@ -4021,7 +3945,6 @@ NS.RegisterNamedMob(18677, {
     summary = [=[
         Mekthorg the Wild is a fel orc rare mob found in traveling around in Hellfire Peninsula. He can perform a large knockback whirlwind-like ability.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -4076,7 +3999,7 @@ NS.RegisterNamedMob(18677, {
 -- === END: 18677 ===
 
 -- === ENTRY: 16933 ===
--- generated: a6e4c4c48759
+-- generated: 0d7588b9298f
 NS.RegisterNamedMob(16933, {
     name = "Razorfang Ravager",
     subtitle = "Ravager",
@@ -4090,7 +4013,6 @@ NS.RegisterNamedMob(16933, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfang Ravagers are ravagers found at the Razorthorn Trail in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3242,
@@ -4112,7 +4034,7 @@ NS.RegisterNamedMob(16933, {
 -- === END: 16933 ===
 
 -- === ENTRY: 16960 ===
--- generated: d222d05493de
+-- generated: 22ebf177cb12
 NS.RegisterNamedMob(16960, {
     name = "Sister of Grief",
     subtitle = "Sayaad · Burning Legion",
@@ -4129,7 +4051,6 @@ NS.RegisterNamedMob(16960, {
     summary = [=[
         Sisters of Grief are sayaad found at Forge Camp: Mageddon and Invasion Point: Annihilator in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21987,
@@ -4157,7 +4078,7 @@ NS.RegisterNamedMob(16960, {
 -- === END: 16960 ===
 
 -- === ENTRY: 19443 ===
--- generated: 680eae568017
+-- generated: 3fd86e1d80a3
 NS.RegisterNamedMob(19443, {
     name = "Tagar Spinebreaker",
     subtitle = "Fel orc · Bonechewer clan, Fel Horde (Illidari)",
@@ -4174,7 +4095,6 @@ NS.RegisterNamedMob(19443, {
     summary = [=[
         Tagar Spinebreaker is the leader of the cannibalistic Bonechewer clan in Outland. He patrols on the hills along the Path of Glory just east of Hellfire Citadel in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34108,
@@ -4209,7 +4129,7 @@ NS.RegisterNamedMob(19443, {
 -- === END: 19443 ===
 
 -- === ENTRY: 19189 ===
--- generated: 966f9860fdc5
+-- generated: e32174faf2ac
 NS.RegisterNamedMob(19189, {
     name = "Quillfang Skitterer",
     subtitle = "Ravager",
@@ -4223,7 +4143,6 @@ NS.RegisterNamedMob(19189, {
         { "Status", "Killable" },
     },
     summary = [=[Quillfang Skitterers are ravagers found at Dustquill Ravine in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33781,
@@ -4248,7 +4167,7 @@ NS.RegisterNamedMob(19189, {
 -- === END: 19189 ===
 
 -- === ENTRY: 19411 ===
--- generated: e3a5aa45147b
+-- generated: 7203b8102345
 NS.RegisterNamedMob(19411, {
     name = "Shattered Hand Warlock",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -4265,7 +4184,6 @@ NS.RegisterNamedMob(19411, {
     summary = [=[
         Shattered Hand Warlocks are fel orcs found along the Path of Glory just east of Hellfire Citadel in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13787,
@@ -4304,7 +4222,7 @@ NS.RegisterNamedMob(19411, {
 -- === END: 19411 ===
 
 -- === ENTRY: 16867 ===
--- generated: a6d941d43b72
+-- generated: edc29c98d3e8
 NS.RegisterNamedMob(16867, {
     name = "Shattered Hand Grunt",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -4321,7 +4239,6 @@ NS.RegisterNamedMob(16867, {
     summary = [=[
         Shattered Hand Grunts are fel orcs found along the Path of Glory just east of Hellfire Citadel in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -4353,7 +4270,7 @@ NS.RegisterNamedMob(16867, {
 -- === END: 16867 ===
 
 -- === ENTRY: 16974 ===
--- generated: 6c982dcbf8a4
+-- generated: 3137c412229b
 NS.RegisterNamedMob(16974, {
     name = "Rogue Voidwalker",
     subtitle = "Voidwalker",
@@ -4367,7 +4284,6 @@ NS.RegisterNamedMob(16974, {
         { "Status", "Killable" },
     },
     summary = [=[Rogue Voidwalkers can be found at the Warp Fields in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34302,
@@ -4399,7 +4315,7 @@ NS.RegisterNamedMob(16974, {
 -- === END: 16974 ===
 
 -- === ENTRY: 19188 ===
--- generated: 0ee2a3efd53c
+-- generated: f9ea9a8eca31
 NS.RegisterNamedMob(19188, {
     name = "Raging Colossus",
     subtitle = "Colossus",
@@ -4418,7 +4334,6 @@ NS.RegisterNamedMob(19188, {
 
         One is found caged in the Grand Menagerie in Tazavesh, the Veiled Market.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33688,
@@ -4450,7 +4365,7 @@ NS.RegisterNamedMob(19188, {
 -- === END: 19188 ===
 
 -- === ENTRY: 19419 ===
--- generated: a5276af7f6b9
+-- generated: 0eb95fb8b813
 NS.RegisterNamedMob(19419, {
     name = "Raging Shardling",
     subtitle = "Colossus",
@@ -4466,7 +4381,6 @@ NS.RegisterNamedMob(19419, {
     summary = [=[
         Raging Shardling are colossi found at Fallen Sky Ridge in Hellfire Peninsula. They spawn from a wounded Raging Colossus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -4485,7 +4399,7 @@ NS.RegisterNamedMob(19419, {
 -- === END: 19419 ===
 
 -- === ENTRY: 19413 ===
--- generated: a34a8c142736
+-- generated: c1f3446f1c2e
 NS.RegisterNamedMob(19413, {
     name = "Shattered Hand Mage",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -4502,7 +4416,6 @@ NS.RegisterNamedMob(19413, {
     summary = [=[
         Shattered Hand Guards are fel orcs found along the Northern Rampart and Southern Rampart in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -4530,7 +4443,7 @@ NS.RegisterNamedMob(19413, {
 -- === END: 19413 ===
 
 -- === ENTRY: 19414 ===
--- generated: f39b1dd42f2e
+-- generated: 70374083e8bb
 NS.RegisterNamedMob(19414, {
     name = "Shattered Hand Guard",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -4547,7 +4460,6 @@ NS.RegisterNamedMob(19414, {
     summary = [=[
         Shattered Hand Guards are fel orcs found along the Northern Rampart and Southern Rampart in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33960,
@@ -4579,7 +4491,7 @@ NS.RegisterNamedMob(19414, {
 -- === END: 19414 ===
 
 -- === ENTRY: 19295 ===
--- generated: 819327ba698d
+-- generated: f17d1e8f4fb0
 NS.RegisterNamedMob(19295, {
     name = "Shattered Hand Grenadier",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -4594,7 +4506,6 @@ NS.RegisterNamedMob(19295, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Grenadiers are fel orcs found along the Southern Rampart in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38879,
@@ -4621,7 +4532,7 @@ NS.RegisterNamedMob(19295, {
 -- === END: 19295 ===
 
 -- === ENTRY: 19282 ===
--- generated: f21ef942a510
+-- generated: 70eb573f4b9d
 NS.RegisterNamedMob(19282, {
     name = "Subjugator Shi'aziv",
     subtitle = "Shivarra · Burning Legion",
@@ -4638,7 +4549,6 @@ NS.RegisterNamedMob(19282, {
     summary = [=[
         Subjugator Shi'aziv is a shivarra found at the northern part of the Legion Front in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32000,
@@ -4667,7 +4577,7 @@ NS.RegisterNamedMob(19282, {
 -- === END: 19282 ===
 
 -- === ENTRY: 20798 ===
--- generated: 48a5cad0c81b
+-- generated: 3d989babd2a9
 NS.RegisterNamedMob(20798, {
     name = "Razorsaw",
     subtitle = "Mo'arg · Burning Legion",
@@ -4686,7 +4596,6 @@ NS.RegisterNamedMob(20798, {
 
         Razorsaw is a mo'arg found wandering around Forge Camp: Mageddon in the Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32735,
@@ -4736,7 +4645,7 @@ NS.RegisterNamedMob(19458, {
 -- === END: 19458 ===
 
 -- === ENTRY: 16878 ===
--- generated: 225c33d4b2ef
+-- generated: d86caa4ed9d3
 NS.RegisterNamedMob(16878, {
     name = "Shattered Hand Berserker",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -4753,7 +4662,6 @@ NS.RegisterNamedMob(16878, {
     summary = [=[
         Shattered Hand Berserkers are fel orcs found at Gor'gaz Outpost and near Hellfire Citadel in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35570,
@@ -4786,7 +4694,7 @@ NS.RegisterNamedMob(16878, {
 -- === END: 16878 ===
 
 -- === ENTRY: 19410 ===
--- generated: d8152a6cebd7
+-- generated: f48639f886bd
 NS.RegisterNamedMob(19410, {
     name = "Shattered Hand Neophyte",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -4803,7 +4711,6 @@ NS.RegisterNamedMob(19410, {
     summary = [=[
         Shattered Hand Neophytes are fel orcs found along the Path of Glory just east of Hellfire Citadel in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -4836,7 +4743,7 @@ NS.RegisterNamedMob(19410, {
 -- === END: 19410 ===
 
 -- === ENTRY: 16932 ===
--- generated: 129c80ef353b
+-- generated: 400bdd89e4a4
 NS.RegisterNamedMob(16932, {
     name = "Razorfang Hatchling",
     subtitle = "Ravager",
@@ -4850,7 +4757,6 @@ NS.RegisterNamedMob(16932, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfang Hatchlings are ravagers found at the Razorthorn Trail in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33781,
@@ -4872,7 +4778,7 @@ NS.RegisterNamedMob(16932, {
 -- === END: 16932 ===
 
 -- === ENTRY: 19415 ===
--- generated: 17925d70a70a
+-- generated: bab324adc053
 NS.RegisterNamedMob(19415, {
     name = "Shattered Hand Acolyte",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -4889,7 +4795,6 @@ NS.RegisterNamedMob(19415, {
     summary = [=[
         Shattered Hand Acolytes are fel orcs found along the ramparts just north and south of Hellfire Citadel in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11642,
@@ -4928,7 +4833,7 @@ NS.RegisterNamedMob(19415, {
 -- === END: 19415 ===
 
 -- === ENTRY: 16870 ===
--- generated: 4cb554462a43
+-- generated: 0e89311fb79c
 NS.RegisterNamedMob(16870, {
     name = "Shattered Hand Captain",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -4945,7 +4850,6 @@ NS.RegisterNamedMob(16870, {
     summary = [=[
         Shattered Hand Captains are fel orc captains of the Shattered Hand clan found along the Path of Glory just east of Hellfire Citadel in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -4973,7 +4877,7 @@ NS.RegisterNamedMob(16870, {
 -- === END: 16870 ===
 
 -- === ENTRY: 16879 ===
--- generated: 884bcac6d6c5
+-- generated: 72a589f80f8d
 NS.RegisterNamedMob(16879, {
     name = "Starving Helboar",
     subtitle = "Helboar",
@@ -4987,7 +4891,6 @@ NS.RegisterNamedMob(16879, {
         { "Status", "Killable" },
     },
     summary = [=[Starving Helboars are helboars found in eastern Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33908,
@@ -5011,7 +4914,7 @@ NS.RegisterNamedMob(16879, {
 -- === END: 16879 ===
 
 -- === ENTRY: 16968 ===
--- generated: d6da6971dfe6
+-- generated: 557bbba03af5
 NS.RegisterNamedMob(16968, {
     name = "Tunneler",
     subtitle = "Sand worm",
@@ -5025,7 +4928,6 @@ NS.RegisterNamedMob(16968, {
         { "Status", "Killable" },
     },
     summary = [=[Tunnelers are sand worms found at the Great Fissure in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32738,
@@ -5053,7 +4955,7 @@ NS.RegisterNamedMob(16968, {
 -- === END: 16968 ===
 
 -- === ENTRY: 117126 ===
--- generated: 7b4a1ab6ab33
+-- generated: 55eeb955c8bc
 NS.RegisterNamedMob(117126, {
     name = "Lord Vazuun",
     subtitle = "Fel lord · Burning Legion",
@@ -5070,7 +4972,6 @@ NS.RegisterNamedMob(117126, {
     summary = [=[
         Lord Vazuun is a fel lord located at the Stair of Destiny in Hellfire Peninsula during Between Worlds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223433,
@@ -5134,7 +5035,7 @@ NS.RegisterNamedMob(19862, {
 -- === END: 19862 ===
 
 -- === ENTRY: 16927 ===
--- generated: 9b36239bf95d
+-- generated: 6da2c2e0fa1d
 NS.RegisterNamedMob(16927, {
     name = "Stonescythe Whelp",
     subtitle = "Rock flayer · Stonescythe flayers",
@@ -5149,7 +5050,6 @@ NS.RegisterNamedMob(16927, {
         { "Status", "Killable" },
     },
     summary = [=[Stonescythe Whelps are rock flayers found at the Great Fissure in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33896,
@@ -5181,7 +5081,7 @@ NS.RegisterNamedMob(16927, {
 -- === END: 16927 ===
 
 -- === ENTRY: 19350 ===
--- generated: ea9878eb15a2
+-- generated: 69a62f087695
 NS.RegisterNamedMob(19350, {
     name = "Thornfang Venomspitter",
     subtitle = "Ravager",
@@ -5195,7 +5095,6 @@ NS.RegisterNamedMob(19350, {
         { "Status", "Killable" },
     },
     summary = [=[Thornfang Venomspitters are ravagers found at Thornfang Hill in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33781,
@@ -5218,7 +5117,7 @@ NS.RegisterNamedMob(19350, {
 -- === END: 19350 ===
 
 -- === ENTRY: 16905 ===
--- generated: d8a5f787c3d2
+-- generated: 48a342a7c164
 NS.RegisterNamedMob(16905, {
     name = "Unyielding Sorcerer",
     subtitle = "Human · Unyielding",
@@ -5233,7 +5132,6 @@ NS.RegisterNamedMob(16905, {
         { "Status", "Killable" },
     },
     summary = [=[Unyielding Sorcerers are human ghosts located at the Expedition Armory in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -5268,7 +5166,7 @@ NS.RegisterNamedMob(16905, {
 -- === END: 16905 ===
 
 -- === ENTRY: 16978 ===
--- generated: cb9e9af52ee9
+-- generated: 038175014b32
 NS.RegisterNamedMob(16978, {
     name = "Lieutenant Commander Thalvos",
     subtitle = "Dwarf · Unyielding",
@@ -5287,7 +5185,6 @@ NS.RegisterNamedMob(16978, {
 
         Occasionally, he can be seen speaking with Ghostly Denizens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8242,
@@ -5315,7 +5212,7 @@ NS.RegisterNamedMob(16978, {
 -- === END: 16978 ===
 
 -- === ENTRY: 18976 ===
--- generated: d5110a2bdbdd
+-- generated: 50bf0c4f0da4
 NS.RegisterNamedMob(18976, {
     name = "Urga'zz",
     subtitle = "Mo'arg · Burning Legion",
@@ -5332,7 +5229,6 @@ NS.RegisterNamedMob(18976, {
     summary = [=[
         Urga'zz is the leader of a gang of gan'arg found in the Thrallmar Mine in Hellfire Peninsula. Foreman Razelcraz wants him dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32004,
@@ -5373,7 +5269,7 @@ NS.RegisterNamedMob(18976, {
 -- === END: 18976 ===
 
 -- === ENTRY: 19349 ===
--- generated: b316c29a3a66
+-- generated: 7f0d7b0095b7
 NS.RegisterNamedMob(19349, {
     name = "Thornfang Ravager",
     subtitle = "Ravager",
@@ -5387,7 +5283,6 @@ NS.RegisterNamedMob(19349, {
         { "Status", "Killable" },
     },
     summary = [=[Thornfang Ravagers are ravagers found at Thornfang Hill in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3242,
@@ -5409,7 +5304,7 @@ NS.RegisterNamedMob(19349, {
 -- === END: 19349 ===
 
 -- === ENTRY: 26223 ===
--- generated: cee42708bed1
+-- generated: 7a4d8dabd040
 NS.RegisterNamedMob(26223, {
     name = "Twilight Frostblade",
     subtitle = "Twilight's Hammer",
@@ -5427,7 +5322,6 @@ NS.RegisterNamedMob(26223, {
         They are (indirectly) involved in the following quest:
         - Striking Back (Hellfire Peninsula)
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22911,
@@ -5451,7 +5345,7 @@ NS.RegisterNamedMob(26223, {
 -- === END: 26223 ===
 
 -- === ENTRY: 20145 ===
--- generated: 3bcd060c4b54
+-- generated: 15b53ad73d93
 NS.RegisterNamedMob(20145, {
     name = "Unstable Voidwalker",
     subtitle = "Voidwalker",
@@ -5467,7 +5361,6 @@ NS.RegisterNamedMob(20145, {
     summary = [=[
         Unstable Voidwalkers are voidwalkers that spawn upon using the Unstable Warp Rift Generator at the Warp Fields in Hellfire Peninsula during The Warp Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34302,
@@ -5490,7 +5383,7 @@ NS.RegisterNamedMob(20145, {
 -- === END: 20145 ===
 
 -- === ENTRY: 16928 ===
--- generated: 4436d88463e0
+-- generated: a32b28cd6738
 NS.RegisterNamedMob(16928, {
     name = "Stonescythe Ambusher",
     subtitle = "Rock flayer · Stonescythe flayers",
@@ -5505,7 +5398,6 @@ NS.RegisterNamedMob(16928, {
         { "Status", "Killable" },
     },
     summary = [=[Stonescythe Ambushers are rock flayers found at the Great Fissure in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33896,
@@ -5535,7 +5427,7 @@ NS.RegisterNamedMob(16928, {
 -- === END: 16928 ===
 
 -- === ENTRY: 16975 ===
--- generated: 47c163da41be
+-- generated: e09a9df64811
 NS.RegisterNamedMob(16975, {
     name = "Uncontrolled Voidwalker",
     subtitle = "Voidwalker",
@@ -5549,7 +5441,6 @@ NS.RegisterNamedMob(16975, {
         { "Status", "Killable" },
     },
     summary = [=[Uncontrolled Voidwalkers are voidwalkers found at the Warp Fields in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34302,
@@ -5586,7 +5477,7 @@ NS.RegisterNamedMob(16975, {
 -- === END: 16975 ===
 
 -- === ENTRY: 16951 ===
--- generated: 654ed47e311e
+-- generated: 7c50655ce911
 NS.RegisterNamedMob(16951, {
     name = "Terrorfiend",
     subtitle = "Terrorguard · Burning Legion",
@@ -5603,7 +5494,6 @@ NS.RegisterNamedMob(16951, {
     summary = [=[
         Terrorfiends are terrorguards of the Burning Legion found at the Pools of Aggonar in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37488,
@@ -5633,7 +5523,7 @@ NS.RegisterNamedMob(16951, {
 -- === END: 16951 ===
 
 -- === ENTRY: 16906 ===
--- generated: ebef881ab6d7
+-- generated: fa49297d7ad7
 NS.RegisterNamedMob(16906, {
     name = "Unyielding Knight",
     subtitle = "Human · Unyielding",
@@ -5648,7 +5538,6 @@ NS.RegisterNamedMob(16906, {
         { "Status", "Killable" },
     },
     summary = [=[Unyielding Knights are human ghosts located at the Expedition Armory in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22911,
@@ -5684,7 +5573,7 @@ NS.RegisterNamedMob(16906, {
 -- === END: 16906 ===
 
 -- === ENTRY: 16929 ===
--- generated: 9a0a1fd63f25
+-- generated: 3f7feca73ae2
 NS.RegisterNamedMob(16929, {
     name = "Stonescythe Alpha",
     subtitle = "Rock flayer · Stonescythe flayers",
@@ -5699,7 +5588,6 @@ NS.RegisterNamedMob(16929, {
         { "Status", "Killable" },
     },
     summary = [=[Stonescythe Alphas are rock flayers found at the Great Fissure in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33896,
@@ -5738,7 +5626,7 @@ NS.RegisterNamedMob(16929, {
 -- === END: 16929 ===
 
 -- === ENTRY: 19527 ===
--- generated: c9d8edb7fbbc
+-- generated: 0beb38a7474c
 NS.RegisterNamedMob(19527, {
     name = "Vacillating Voidcaller",
     subtitle = "Voidcaller",
@@ -5752,7 +5640,6 @@ NS.RegisterNamedMob(19527, {
         { "Status", "Killable" },
     },
     summary = [=[Vacillating Voidcallers are voidcallers found at the Void Ridge in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -5839,7 +5726,7 @@ NS.RegisterNamedMob(19527, {
 -- === END: 19527 ===
 
 -- === ENTRY: 16904 ===
--- generated: a6e38c932ba7
+-- generated: 05ac876f9187
 NS.RegisterNamedMob(16904, {
     name = "Unyielding Footman",
     subtitle = "Unyielding",
@@ -5854,7 +5741,6 @@ NS.RegisterNamedMob(16904, {
     summary = [=[
         Unyielding Footmen are human and dwarven ghosts found at the Expedition Armory in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11972,
@@ -5884,7 +5770,7 @@ NS.RegisterNamedMob(16904, {
 -- === END: 16904 ===
 
 -- === ENTRY: 26222 ===
--- generated: 304b16be89f2
+-- generated: aabf03b0edbc
 NS.RegisterNamedMob(26222, {
     name = "Twilight Cryomancer",
     subtitle = "Twilight's Hammer",
@@ -5902,7 +5788,6 @@ NS.RegisterNamedMob(26222, {
         They are (indirectly) involved in the following quest:
         - Striking Back (Hellfire Peninsula)
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -5935,7 +5820,7 @@ NS.RegisterNamedMob(26222, {
 -- === END: 26222 ===
 
 -- === ENTRY: 18975 ===
--- generated: 88c6ff53f816
+-- generated: 3077ee95e10e
 NS.RegisterNamedMob(18975, {
     name = "Wrathguard",
     subtitle = "Wrathguard · Burning Legion",
@@ -5950,7 +5835,6 @@ NS.RegisterNamedMob(18975, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard are wrathguard found at the Legion Front in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33804,
@@ -5977,7 +5861,7 @@ NS.RegisterNamedMob(18975, {
 -- === END: 18975 ===
 
 -- === ENTRY: 19312 ===
--- generated: 3197666b157e
+-- generated: 571e396e2ece
 NS.RegisterNamedMob(19312, {
     name = "Drillmaster Zurok",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -5994,7 +5878,6 @@ NS.RegisterNamedMob(19312, {
     summary = [=[
         Drillmaster Zurok is a fel orc found on the ground near Hellfire Citadel in Hellfire Peninsula. He is responsible for giving orders to the surrounding Shattered Hand orcs in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18813,
@@ -6050,7 +5933,7 @@ NS.RegisterNamedMob(19005, {
 -- === END: 19005 ===
 
 -- === ENTRY: 16977 ===
--- generated: f15b233dbc25
+-- generated: d693ceca0f45
 NS.RegisterNamedMob(16977, {
     name = "Arch Mage Xintor",
     subtitle = "Human · Unyielding",
@@ -6065,7 +5948,6 @@ NS.RegisterNamedMob(16977, {
         { "Status", "Killable" },
     },
     summary = [=[Arch Mage Xintor is a human ghost located at the Expedition Armory in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15736,
@@ -6131,7 +6013,7 @@ NS.RegisterNamedMob(16977, {
 -- === END: 16977 ===
 
 -- === ENTRY: 18974 ===
--- generated: fed2e9f2f4d2
+-- generated: 41cba8096225
 NS.RegisterNamedMob(18974, {
     name = "Z'kral",
     subtitle = "Mo'arg · Burning Legion",
@@ -6146,7 +6028,6 @@ NS.RegisterNamedMob(18974, {
         { "Status", "Killable" },
     },
     summary = [=[Z'kral is a mo'arg found in the Honor Hold Mine in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32003,
@@ -6188,7 +6069,7 @@ NS.RegisterNamedMob(19599, {
 -- === END: 19599 ===
 
 -- === ENTRY: 19335 ===
--- generated: 70a03080bdf4
+-- generated: 605adaf4ea6b
 NS.RegisterNamedMob(19335, {
     name = "Subjugator Yalqiz",
     subtitle = "Shivarra · Burning Legion",
@@ -6205,7 +6086,6 @@ NS.RegisterNamedMob(19335, {
     summary = [=[
         Subjugator Yalqiz is a shivarra found just east of Portal Kaalez at the Legion Front in Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32000,
@@ -6230,7 +6110,7 @@ NS.RegisterNamedMob(19335, {
 -- === END: 19335 ===
 
 -- === ENTRY: 24919 ===
--- generated: 37098768cb00
+-- generated: ee0f2e5bd2fe
 NS.RegisterNamedMob(24919, {
     name = "Wrath Herald",
     subtitle = "Wrathguard · Burning Legion",
@@ -6245,7 +6125,6 @@ NS.RegisterNamedMob(24919, {
         { "Status", "Killable" },
     },
     summary = [=[Wrath Heralds are wrathguard found at the Throne of Kil'jaeden in Hellfire Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33804,

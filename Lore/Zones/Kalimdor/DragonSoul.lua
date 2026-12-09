@@ -28,7 +28,7 @@ NS.RegisterNamedMob(57384, {
 -- === END: 57384 ===
 
 -- === ENTRY: 53889 ===
--- generated: 2f4ba57383dd
+-- generated: a1eadfd098a2
 NS.RegisterNamedMob(53889, {
     name = "Corrupted Blood",
     subtitle = "Ooze",
@@ -44,7 +44,6 @@ NS.RegisterNamedMob(53889, {
     summary = [=[
         Corrupted Bloods are oozelings that appear from Deathwing during the Spine of Deathwing encounter in the Dragon Soul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burst",
@@ -90,7 +89,7 @@ NS.RegisterNamedMob(57333, {
 -- === END: 57333 ===
 
 -- === ENTRY: 56846 ===
--- generated: 55d1e9c6da7f
+-- generated: 75d7417c958c
 NS.RegisterNamedMob(56846, {
     name = "Arm Tentacle",
     subtitle = "Tentacle",
@@ -103,7 +102,6 @@ NS.RegisterNamedMob(56846, {
         { "Location", "Maelstrom, Dragon Soul" },
     },
     summary = [=[Two Arm Tentacles are spawned during the Madness of Deathwing encounter grasping onto a platform.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 109616,
@@ -126,7 +124,7 @@ NS.RegisterNamedMob(56846, {
 -- === END: 56846 ===
 
 -- === ENTRY: 56575 ===
--- generated: c06d4840ba97
+-- generated: 9719c3a53b91
 NS.RegisterNamedMob(56575, {
     name = "Burning Tendons",
     subtitle = "Named Creature",
@@ -141,7 +139,6 @@ NS.RegisterNamedMob(56575, {
     summary = [=[
         Burning Tendons are tendons holding the armor plates to the Spine of Deathwing in the Dragon Soul. They only appear when Hideous Amalgamations explode near the armor plate they're holding. Each one killed releases an armor plate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Seal Armor Breach",
@@ -156,7 +153,7 @@ NS.RegisterNamedMob(56575, {
 -- === END: 56575 ===
 
 -- === ENTRY: 56188 ===
--- generated: d2570f2b7b26
+-- generated: 2d6e8ee8fbab
 NS.RegisterNamedMob(56188, {
     name = "Blistering Tentacle",
     subtitle = "Tentacle",
@@ -171,7 +168,6 @@ NS.RegisterNamedMob(56188, {
     summary = [=[
         Blistering Tentacles are tentacles that appear on the Arm and Wing Tentacles during the Madness of Deathwing encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blistering Heat",
@@ -364,7 +360,7 @@ NS.RegisterNamedMob(56427, {
 -- === END: 56427 ===
 
 -- === ENTRY: 57890 ===
--- generated: e102ae4404e3
+-- generated: 0576239166c4
 NS.RegisterNamedMob(57890, {
     name = "Claw of Go'rath",
     subtitle = "Tentacle",
@@ -383,7 +379,6 @@ NS.RegisterNamedMob(57890, {
 
         In Heroic Difficulty, the awakening of the Maw of Go'rath causes many different types of tentacles to emerge and attack the players. When not tanked the Claw of Go'rath spits ooze at a random target, inflicting Shadow damage to the target and any allies within 4 yards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 109396,
@@ -399,7 +394,7 @@ NS.RegisterNamedMob(57890, {
 -- === END: 57890 ===
 
 -- === ENTRY: 56262 ===
--- generated: 3f1c5a716d78
+-- generated: 3d240755b342
 NS.RegisterNamedMob(56262, {
     name = "Elementium Bolt",
     subtitle = "Elementium",
@@ -414,7 +409,6 @@ NS.RegisterNamedMob(56262, {
     summary = [=[
         Elementium Bolts are bolts which Deathwing shoot at adventurers which fight him at the Madness of Deathwing encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 105723,
@@ -437,7 +431,7 @@ NS.RegisterNamedMob(56262, {
 -- === END: 56262 ===
 
 -- === ENTRY: 57479 ===
--- generated: b9466ad7aa10
+-- generated: d61a72721c87
 NS.RegisterNamedMob(57479, {
     name = "Corrupting Parasite",
     subtitle = "Ooze",
@@ -452,7 +446,6 @@ NS.RegisterNamedMob(57479, {
     summary = [=[
         During the second phase of the Deathwing encounter, Deathwing begins to Hemorrhage, creating several Corrupting Parasites at a nearby location. The parasites then move towards Deathwing. They only appears during Heroic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 108813,
@@ -487,7 +480,7 @@ NS.RegisterNamedMob(57819, {
 -- === END: 57819 ===
 
 -- === ENTRY: 57159 ===
--- generated: 72076129b9b2
+-- generated: 33adaf970a7f
 NS.RegisterNamedMob(57159, {
     name = "Earthen Soldier (Dragon Soul)",
     subtitle = "Bound earth elemental · Twilight's Hammer",
@@ -502,7 +495,6 @@ NS.RegisterNamedMob(57159, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Soldiers are bound earth elementals found in the Dragon Soul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -544,7 +536,7 @@ NS.RegisterNamedMob(56700, {
 -- === END: 56700 ===
 
 -- === ENTRY: 53879 ===
--- generated: a8c7b0d3a216
+-- generated: cbc7086817a4
 NS.RegisterNamedMob(53879, {
     name = "Spine of Deathwing",
     subtitle = "Black dragon",
@@ -560,7 +552,6 @@ NS.RegisterNamedMob(53879, {
     summary = [=[
         The Spine of Deathwing is the first of two confrontations with Deathwing in the Dragon Soul raid. The battle begins on The Skyfire as players leap onto the Destroyer's back, attempting to weaken his armor enough for their allies to attack, and ends when he is defeated and crashes into the Maelstrom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Barrel Roll",
@@ -784,7 +775,7 @@ NS.RegisterNamedMob(53879, {
 -- === END: 53879 ===
 
 -- === ENTRY: 57160 ===
--- generated: 26a81971db38
+-- generated: 3ea1c7f30014
 NS.RegisterNamedMob(57160, {
     name = "Ancient Water Lord",
     subtitle = "Bound water elemental",
@@ -797,7 +788,6 @@ NS.RegisterNamedMob(57160, {
         { "Location", "Dragon Soul" },
     },
     summary = [=[Ancient Water Lords are bound water elementals found in Dragon Soul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107801,
@@ -846,7 +836,7 @@ NS.RegisterNamedMob(57158, {
 -- === END: 57158 ===
 
 -- === ENTRY: 56161 ===
--- generated: 4d631317c4c7
+-- generated: f4688eafe609
 NS.RegisterNamedMob(56161, {
     name = "Corruption",
     subtitle = "Tentacle",
@@ -860,7 +850,6 @@ NS.RegisterNamedMob(56161, {
         { "Location", "Deathwing, Dragon Soul" },
     },
     summary = [=[Corruptions are tentacles found along the Spine of Deathwing in Dragon Soul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Searing Plasma",
@@ -905,7 +894,7 @@ NS.RegisterNamedMob(57386, {
 -- === END: 57386 ===
 
 -- === ENTRY: 57382 ===
--- generated: 6ca335f550c8
+-- generated: 9cb03109dd0f
 NS.RegisterNamedMob(57382, {
     name = "Dark Globule",
     subtitle = "Ooze",
@@ -923,7 +912,6 @@ NS.RegisterNamedMob(57382, {
 
         When a Dark Globule reaches Yor'sahj, the corruption of the blood seeps out into the Maw of Shu'ma. This vile corruption then periodically creates Forgotten Ones that attack the players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 110746,
@@ -937,7 +925,7 @@ NS.RegisterNamedMob(57382, {
 -- === END: 57382 ===
 
 -- === ENTRY: 57798 ===
--- generated: f5b4dc27d355
+-- generated: aabff103a996
 NS.RegisterNamedMob(57798, {
     name = "Congealing Blood",
     subtitle = "Ooze",
@@ -953,7 +941,6 @@ NS.RegisterNamedMob(57798, {
     summary = [=[
         During the second phase of the Deathwing encounter, Deathwing begins to Hemorrhage, creating several Congealing Bloods at a nearby location. The bloods then move towards Deathwing. They only appears during Heroic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 109102,
@@ -967,7 +954,7 @@ NS.RegisterNamedMob(57798, {
 -- === END: 57798 ===
 
 -- === ENTRY: 56710 ===
--- generated: 7c87ccd3e7e3
+-- generated: 39632bb6269d
 NS.RegisterNamedMob(56710, {
     name = "Elementium Terror",
     subtitle = "Bound fire elemental",
@@ -982,7 +969,6 @@ NS.RegisterNamedMob(56710, {
     summary = [=[
         The Elementium Terrors spawn in the second phase of the Deathwing encounter. Pieces of Deathwing's armor chip off, forming two Elementium Terrors nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tetanus",
@@ -1016,7 +1002,7 @@ NS.RegisterNamedMob(56136, {
 -- === END: 56136 ===
 
 -- === ENTRY: 56724 ===
--- generated: b4f9b8525841
+-- generated: 6534f276b1ec
 NS.RegisterNamedMob(56724, {
     name = "Elementium Fragment",
     subtitle = "Tentacle",
@@ -1029,7 +1015,6 @@ NS.RegisterNamedMob(56724, {
         { "Location", "Maelstrom, Dragon Soul" },
     },
     summary = [=[Elementium Fragments are tentacles found in the Maelstrom in the Dragon Soul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shrapnel",
@@ -1067,7 +1052,7 @@ NS.RegisterNamedMob(57875, {
 -- === END: 57875 ===
 
 -- === ENTRY: 56781 ===
--- generated: 4996eccc60e1
+-- generated: 7f07136e9e44
 NS.RegisterNamedMob(56781, {
     name = "Goriona",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -1090,7 +1075,6 @@ NS.RegisterNamedMob(56781, {
 
         Though there have been no recent sightings, most believe that Goriona survived the siege of Wyrmrest and remains one of the few twilight dragons still in existence.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Twilight Onslaught",
@@ -1447,7 +1431,7 @@ NS.RegisterNamedMob(56173, {
 -- === END: 56173 ===
 
 -- === ENTRY: 57877 ===
--- generated: 2d2be0d7a49c
+-- generated: 4c079be1cf4b
 NS.RegisterNamedMob(57877, {
     name = "Flail of Go'rath",
     subtitle = "Tentacle",
@@ -1464,7 +1448,6 @@ NS.RegisterNamedMob(57877, {
 
         In Heroic Difficulty, the awakening of the Maw of Go'rath causes many different types of tentacles to emerge and attack the players. The Flail of Go'rath whips about wildly, inflicting Physical damage and knocking back nearby units. The Flail of Go'rath spews also sludge at a random player in heroic mode, inflicting Shadow damage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 110102,
@@ -1580,7 +1563,7 @@ NS.RegisterNamedMob(57388, {
 -- === END: 57388 ===
 
 -- === ENTRY: 53890 ===
--- generated: c28159be7a3a
+-- generated: 3c0c07d4a572
 NS.RegisterNamedMob(53890, {
     name = "Hideous Amalgamation",
     subtitle = "Bound fire elemental",
@@ -1595,7 +1578,6 @@ NS.RegisterNamedMob(53890, {
     summary = [=[
         Hideous Amalgamations are bound fire elementals that are spawned by killing the Corruption during the Spine of Deathwing encounter in the Dragon Soul. These unstable creatures are a patchwork of Elementium Armor fragments and pieces of the former Dragon's body held together by his molten blood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Absorb Blood",
@@ -1848,7 +1830,7 @@ NS.RegisterNamedMob(55265, {
 -- === END: 55265 ===
 
 -- === ENTRY: 55689 ===
--- generated: c10bd89d105c
+-- generated: bef145a9a1db
 NS.RegisterNamedMob(55689, {
     name = "Hagara the Stormbinder",
     subtitle = "Orc · Twilight's Hammer",
@@ -1867,7 +1849,6 @@ NS.RegisterNamedMob(55689, {
 
         World first heroic kill on 25-man achieved 7.12.2011 by Blood Legion - US-Illidan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 105313,
@@ -2129,7 +2110,7 @@ NS.RegisterNamedMob(55689, {
 -- === END: 55689 ===
 
 -- === ENTRY: 57749 ===
--- generated: 050d069c1e92
+-- generated: 57917cfbb437
 NS.RegisterNamedMob(57749, {
     name = "Faceless Corruptor (Dragon Soul)",
     subtitle = "N'raqi",
@@ -2142,7 +2123,6 @@ NS.RegisterNamedMob(57749, {
         { "Location", "Dragon Soul" },
     },
     summary = [=[Faceless Corruptors are n'raqi attacking Wyrmrest Temple in Dragon Soul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96516,
@@ -2180,7 +2160,7 @@ NS.RegisterNamedMob(57387, {
 -- === END: 57387 ===
 
 -- === ENTRY: 57821 ===
--- generated: 927107d60e2a
+-- generated: 41518026711e
 NS.RegisterNamedMob(57821, {
     name = "Lieutenant Shara",
     subtitle = "Tauren · Twilight's Hammer",
@@ -2197,7 +2177,6 @@ NS.RegisterNamedMob(57821, {
     summary = [=[
         Lieutenant Shara is one of the commanders of the Twilight's Hammer forces within the Eye of Eternity waiting to ambush the heroes planning on using the Focusing Iris.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 109333,
@@ -2225,7 +2204,7 @@ NS.RegisterNamedMob(57821, {
 -- === END: 57821 ===
 
 -- === ENTRY: 56265 ===
--- generated: 3ed52a6e3577
+-- generated: fc58d5da3fd3
 NS.RegisterNamedMob(56265, {
     name = "Forgotten One (Dragon Soul)",
     subtitle = "N'raqi",
@@ -2240,7 +2219,6 @@ NS.RegisterNamedMob(56265, {
     summary = [=[
         When a Dark Globule reaches Yor'sahj the Unsleeping, the corruption of the blood seeps out into the Maw of Shu'ma. This vile corruption then periodically creates Forgotten Ones that attack the players. The Forgotten One emits a wave of psychic force at its current target, dealing Shadow damage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 108922,
@@ -2256,7 +2234,7 @@ NS.RegisterNamedMob(56265, {
 -- === END: 56265 ===
 
 -- === ENTRY: 55294 ===
--- generated: fb010ffeaccc
+-- generated: 304dcd0d8450
 NS.RegisterNamedMob(55294, {
     name = "Ultraxion",
     subtitle = "Twilight dragon",
@@ -2272,7 +2250,6 @@ NS.RegisterNamedMob(55294, {
     summary = [=[
         Ultraxion is the fifth boss to appear in the Dragon Soul raid. He is so monstrous that he cannot land atop Wyrmrest Temple, so players must stand on the ledge and battle him as he flies next to the temple. The damage in the fight is reminiscent of Patchwerk in Naxxramas with just ridiculous amounts of damage; a gear check boss. However, while Patchwerk was a simple tank and spank, Ultraxion has mechanics which can tax the coordination abilities of the raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106372,
@@ -2524,7 +2501,7 @@ NS.RegisterNamedMob(55294, {
 -- === END: 55294 ===
 
 -- === ENTRY: 56848 ===
--- generated: 574f7e7a22ce
+-- generated: cd3ae07bd45e
 NS.RegisterNamedMob(56848, {
     name = "Twilight Elite Slayer",
     subtitle = "Vrykul · Twilight's Hammer",
@@ -2540,7 +2517,6 @@ NS.RegisterNamedMob(56848, {
     summary = [=[
         Twilight Elite Slayers are vrykul who spawn in the first phase of the Warmaster Blackhorn encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade Rush",
@@ -2562,7 +2538,7 @@ NS.RegisterNamedMob(56848, {
 -- === END: 56848 ===
 
 -- === ENTRY: 55312 ===
--- generated: a818264e530c
+-- generated: c946b0046f45
 NS.RegisterNamedMob(55312, {
     name = "Yor'sahj the Unsleeping",
     subtitle = "N'raqi",
@@ -2580,7 +2556,6 @@ NS.RegisterNamedMob(55312, {
 
         World first heroic kill on 25-man achieved 7.12.2011 by Blood Legion - US-Illidan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26662,
@@ -2816,7 +2791,7 @@ NS.RegisterNamedMob(55312, {
 -- === END: 55312 ===
 
 -- === ENTRY: 56168 ===
--- generated: 81f924cd9bc7
+-- generated: 3bfefb3d6f7c
 NS.RegisterNamedMob(56168, {
     name = "Wing Tentacle",
     subtitle = "Tentacle",
@@ -2829,7 +2804,6 @@ NS.RegisterNamedMob(56168, {
         { "Location", "Maelstrom, Dragon Soul" },
     },
     summary = [=[Two Wing Tentacles are spawned during the Madness of Deathwing encounter grasping onto a platform.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 109616,
@@ -2852,7 +2826,7 @@ NS.RegisterNamedMob(56168, {
 -- === END: 56168 ===
 
 -- === ENTRY: 56854 ===
--- generated: 0855f9635c0f
+-- generated: d602798003d6
 NS.RegisterNamedMob(56854, {
     name = "Twilight Elite Dreadblade",
     subtitle = "Vrykul · Twilight's Hammer",
@@ -2868,7 +2842,6 @@ NS.RegisterNamedMob(56854, {
     summary = [=[
         The Twilight Elite Dreadblades are vrykul who spawn in the first phase of the Warmaster Blackhorn encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade Rush",
@@ -2890,7 +2863,7 @@ NS.RegisterNamedMob(56854, {
 -- === END: 56854 ===
 
 -- === ENTRY: 57807 ===
--- generated: 70f7e4a3d559
+-- generated: 56e68308aa00
 NS.RegisterNamedMob(57807, {
     name = "Twilight Frost Evoker",
     subtitle = "Human · Twilight's Hammer",
@@ -2905,7 +2878,6 @@ NS.RegisterNamedMob(57807, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Frost Evokers are humans found in the Eye of Eternity in the Dragon Soul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 109360,
@@ -2931,7 +2903,7 @@ NS.RegisterNamedMob(57807, {
 -- === END: 57807 ===
 
 -- === ENTRY: 56923 ===
--- generated: e5f3136ab5b1
+-- generated: 3acd42b7a003
 NS.RegisterNamedMob(56923, {
     name = "Twilight Sapper",
     subtitle = "Goblin · Twilight's Hammer",
@@ -2949,7 +2921,6 @@ NS.RegisterNamedMob(56923, {
 
         These Sappers rush to breach the gunship bridge and detonate their destructive payload. Upon reaching The Skyfire 's bridge, the Sapper detonates his explosives. The blast inflicts damage to players within 8 yards, damages the Skyfire for 20% of its total durability, and kills the Sapper.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107518,
@@ -2970,7 +2941,7 @@ NS.RegisterNamedMob(56923, {
 -- === END: 56923 ===
 
 -- === ENTRY: 55308 ===
--- generated: 63885b4e920a
+-- generated: b2367d898658
 NS.RegisterNamedMob(55308, {
     name = "Warlord Zon'ozz",
     subtitle = "C'Thrax · N'Zoth",
@@ -2989,7 +2960,6 @@ NS.RegisterNamedMob(55308, {
 
         World first heroic kill on 25-man achieved 6.12.2011 by Blood Legion - US-Illidan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 104543,
@@ -3176,7 +3146,7 @@ NS.RegisterNamedMob(55308, {
 -- === END: 55308 ===
 
 -- === ENTRY: 55334 ===
--- generated: 6beb8fea47fd
+-- generated: 8a142f9a36ca
 NS.RegisterNamedMob(55334, {
     name = "Void of the Unmaking",
     subtitle = "Spark",
@@ -3191,7 +3161,6 @@ NS.RegisterNamedMob(55334, {
     summary = [=[
         Warlord Zon'ozz summons a Void of the Unmaking and sends it towards the wall. If raiders fail to bounce it away from the wall, the raid will get launched up into the air. When the Void touches Zon'ozz, phase two of the encounter is triggered.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 103527,
@@ -3220,7 +3189,7 @@ NS.RegisterNamedMob(55334, {
 -- === END: 55334 ===
 
 -- === ENTRY: 57280 ===
--- generated: ba16d9d59971
+-- generated: eb3e92f042cf
 NS.RegisterNamedMob(57280, {
     name = "Twilight Siege Captain",
     subtitle = "Human · Twilight's Hammer",
@@ -3237,7 +3206,6 @@ NS.RegisterNamedMob(57280, {
     summary = [=[
         Twilight Siege Captains are human captains of the Twilight's Hammer found in Dragon Soul, they can be seen in groups of four creating a portal summoning elementals to attack Wyrmrest Temple. After Morchok is killed, they leave as the Twilights Hammer retreats.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 108183,
@@ -3278,7 +3246,7 @@ NS.RegisterNamedMob("twilight_assaulter", {
 -- === END: twilight_assaulter ===
 
 -- === ENTRY: 57823 ===
--- generated: f3381d538fac
+-- generated: 907e8f8d526c
 NS.RegisterNamedMob(57823, {
     name = "Stormbinder Adept",
     subtitle = "Orc · Twilight's Hammer",
@@ -3293,7 +3261,6 @@ NS.RegisterNamedMob(57823, {
         { "Status", "Killable" },
     },
     summary = [=[Stormbinder Adepts are orcs located in Dragon Soul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 109443,
@@ -3348,7 +3315,7 @@ NS.RegisterNamedMob(56922, {
 -- === END: 56922 ===
 
 -- === ENTRY: 56855 ===
--- generated: d12cf938277a
+-- generated: 71d03dd4087f
 NS.RegisterNamedMob(56855, {
     name = "Twilight Assault Drake",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -3365,7 +3332,6 @@ NS.RegisterNamedMob(56855, {
     summary = [=[
         Twilight Assault Drakes are twilight drakes that spawn in the first phase of the Warmaster Blackhorn encounter. They will be harpooned by Skyfire Harpoon Guns and reeled in to the side of the ship to bring them into melee range. Phase 2 of the fight begins when all of the drakes have been killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107439,
@@ -3381,7 +3347,7 @@ NS.RegisterNamedMob(56855, {
 -- === END: 56855 ===
 
 -- === ENTRY: 57817 ===
--- generated: a81ccb5f3e4b
+-- generated: 51207c28c886
 NS.RegisterNamedMob(57817, {
     name = "Stormborn Myrmidon",
     subtitle = "Orc · Twilight's Hammer",
@@ -3396,7 +3362,6 @@ NS.RegisterNamedMob(57817, {
         { "Status", "Killable" },
     },
     summary = [=[Stormborn Myrmidons are orcs found in the Eye of Eternity in Dragon Soul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 109348,

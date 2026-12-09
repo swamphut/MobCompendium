@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 77700 ===
--- generated: 13481c0e1a7a
+-- generated: be4771b56a47
 NS.RegisterNamedMob(77700, {
     name = "Shadowmoon Exhumer",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(77700, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Exhumers are orcs located in Shadowmoon Burial Grounds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153268,
@@ -42,7 +41,7 @@ NS.RegisterNamedMob(77700, {
 -- === END: 77700 ===
 
 -- === ENTRY: sadana_bloodfury ===
--- generated: 0957aab564ea
+-- generated: 0357ac402516
 NS.RegisterNamedMob("sadana_bloodfury", {
     name = "Sadana Bloodfury",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob("sadana_bloodfury", {
     summary = [=[
         Sadana Bloodfury is an orc shaman of the alternate Shadowmoon clan and the first boss in the Shadowmoon Burial Grounds dungeon. She is first seen in conversation with Arnokk the Burner at Shaz'gul, discussing supplies headed for Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Deathspike",
@@ -177,7 +175,7 @@ NS.RegisterNamedMob("sadana_bloodfury", {
 -- === END: sadana_bloodfury ===
 
 -- === ENTRY: 75452 ===
--- generated: 170ece44998d
+-- generated: 7979913abe23
 NS.RegisterNamedMob(75452, {
     name = "Bonemaw",
     subtitle = "Carrion worm",
@@ -191,7 +189,6 @@ NS.RegisterNamedMob(75452, {
         { "Status", "Killable" },
     },
     summary = [=[Bonemaw is a carrion worm and the third boss encounter in the Shadowmoon Burial Grounds dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Necrotic Pitch",
@@ -278,7 +275,7 @@ NS.RegisterNamedMob(75452, {
 -- === END: 75452 ===
 
 -- === ENTRY: 76446 ===
--- generated: bd8363e15bc3
+-- generated: 45499400a2f0
 NS.RegisterNamedMob(76446, {
     name = "Shadowmoon Dominator",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -293,7 +290,6 @@ NS.RegisterNamedMob(76446, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Dominators are orcs located in Shadowmoon Burial Grounds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154327,
@@ -343,7 +339,7 @@ NS.RegisterNamedMob(77006, {
 -- === END: 77006 ===
 
 -- === ENTRY: 75899 ===
--- generated: d4bbe7a39a26
+-- generated: 09819145f6f2
 NS.RegisterNamedMob(75899, {
     name = "Possessed Soul",
     subtitle = "Soul · alternate Shadowmoon clan",
@@ -358,7 +354,6 @@ NS.RegisterNamedMob(75899, {
         { "Status", "Killable" },
     },
     summary = [=[Possessed Souls are souls located in Shadowmoon Burial Grounds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153033,
@@ -409,7 +404,7 @@ NS.RegisterNamedMob(76444, {
 -- === END: 76444 ===
 
 -- === ENTRY: 75652 ===
--- generated: 0531fe8d5be5
+-- generated: 16a0b5113fe3
 NS.RegisterNamedMob(75652, {
     name = "Void Spawn (Shadowmoon Burial Grounds)",
     subtitle = "Voidwalker",
@@ -425,7 +420,6 @@ NS.RegisterNamedMob(75652, {
     summary = [=[
         Void Spawns are voidwalkers located in the Crypt of the Ancients and Altar of Shadow in Shadowmoon Burial Grounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394512,
@@ -451,7 +445,7 @@ NS.RegisterNamedMob(75652, {
 -- === END: 75652 ===
 
 -- === ENTRY: 75713 ===
--- generated: 34883ad45f5c
+-- generated: e27466fb0503
 NS.RegisterNamedMob(75713, {
     name = "Shadowmoon Bone-Mender",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -466,7 +460,6 @@ NS.RegisterNamedMob(75713, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Bone-Menders are orcs located in Shadowmoon Burial Grounds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152814,
@@ -512,7 +505,7 @@ NS.RegisterNamedMob(76518, {
 -- === END: 76518 ===
 
 -- === ENTRY: 75506 ===
--- generated: 9aea85aa7de0
+-- generated: 24a24b58283b
 NS.RegisterNamedMob(75506, {
     name = "Shadowmoon Loyalist",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -527,7 +520,6 @@ NS.RegisterNamedMob(75506, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Loyalists are orcs located in Shadowmoon Burial Grounds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398151,
@@ -552,7 +544,7 @@ NS.RegisterNamedMob(75506, {
 -- === END: 75506 ===
 
 -- === ENTRY: 75451 ===
--- generated: 2c2d4c74d846
+-- generated: 0930a8dde190
 NS.RegisterNamedMob(75451, {
     name = "Defiled Spirit (Shadowmoon Burial Grounds)",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -568,7 +560,6 @@ NS.RegisterNamedMob(75451, {
         { "Status", "Killable" },
     },
     summary = [=[Defiled Spirits are orc ghosts located in Shadowmoon Burial Grounds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398154,
@@ -589,7 +580,7 @@ NS.RegisterNamedMob(75451, {
 -- === END: 75451 ===
 
 -- === ENTRY: 75979 ===
--- generated: 9c722b2bb402
+-- generated: eb00721b6413
 NS.RegisterNamedMob(75979, {
     name = "Exhumed Spirit",
     subtitle = "Orc",
@@ -603,7 +594,6 @@ NS.RegisterNamedMob(75979, {
         { "Status", "Killable" },
     },
     summary = [=[Exhumed Spirits are orc ghosts located in Shadowmoon Burial Grounds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398206,
@@ -622,7 +612,7 @@ NS.RegisterNamedMob(75979, {
 -- === END: 75979 ===
 
 -- === ENTRY: 75459 ===
--- generated: 64e3f39292fc
+-- generated: e6d5176444b4
 NS.RegisterNamedMob(75459, {
     name = "Plagued Bat (Shadowmoon Burial Grounds)",
     subtitle = "Bat",
@@ -636,7 +626,6 @@ NS.RegisterNamedMob(75459, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Bats are bats located in Shadowmoon Burial Grounds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153524,
@@ -652,7 +641,7 @@ NS.RegisterNamedMob(75459, {
 -- === END: 75459 ===
 
 -- === ENTRY: 76057 ===
--- generated: 57f2d38e343e
+-- generated: 6e22cfea0410
 NS.RegisterNamedMob(76057, {
     name = "Carrion Worm (Shadowmoon Burial Grounds)",
     subtitle = "Carrion worm",
@@ -669,7 +658,6 @@ NS.RegisterNamedMob(76057, {
     summary = [=[
         Carrion Worms are carrion worms located at the Pools of Reflection in the Shadowmoon Burial Grounds. Some are involved in Bonemaw's boss encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153395,
@@ -688,7 +676,7 @@ NS.RegisterNamedMob(76057, {
 -- === END: 76057 ===
 
 -- === ENTRY: 76407 ===
--- generated: 878a5779a151
+-- generated: 5c8af8d40784
 NS.RegisterNamedMob(76407, {
     name = "Ner'zhul (tactics)",
     subtitle = "Orc",
@@ -704,7 +692,6 @@ NS.RegisterNamedMob(76407, {
     summary = [=[
         Ner'zhul is the final boss of the Shadowmoon Burial Grounds. Following his defeat during Darkness Falls, the Shadowmoon chieftain uses what power he retained from the Dark Star to make his last stand in the Edge of Reality.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Malevolence",
@@ -833,7 +820,7 @@ NS.RegisterNamedMob(76190, {
 -- === END: 76190 ===
 
 -- === ENTRY: 75715 ===
--- generated: f484dcf0cfc7
+-- generated: 316f54aec89f
 NS.RegisterNamedMob(75715, {
     name = "Reanimated Ritual Bones",
     subtitle = "Skeletal orc · alternate Shadowmoon clan",
@@ -848,7 +835,6 @@ NS.RegisterNamedMob(75715, {
         { "Status", "Killable" },
     },
     summary = [=[Reanimated Ritual Bones are skeletal orcs located in Shadowmoon Burial Grounds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164907,
@@ -862,7 +848,7 @@ NS.RegisterNamedMob(75715, {
 -- === END: 75715 ===
 
 -- === ENTRY: 75829 ===
--- generated: 2c29179f4a54
+-- generated: c0b307fa5920
 NS.RegisterNamedMob(75829, {
     name = "Nhallish",
     subtitle = "Void revenant",
@@ -876,7 +862,6 @@ NS.RegisterNamedMob(75829, {
         { "Status", "Killable" },
     },
     summary = [=[Nhallish is a void revenant and the second boss encounter in the Shadowmoon Burial Grounds dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Planar Shift",
@@ -1004,7 +989,7 @@ NS.RegisterNamedMob(75829, {
 -- === END: 75829 ===
 
 -- === ENTRY: 76104 ===
--- generated: b8287879b7ee
+-- generated: 527714d0d8e4
 NS.RegisterNamedMob(76104, {
     name = "Monstrous Corpse Spider",
     subtitle = "Spider",
@@ -1020,7 +1005,6 @@ NS.RegisterNamedMob(76104, {
     summary = [=[
         Monstrous Corpse Spiders are spiders located in the Pools of Reflection in Shadowmoon Burial Grounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 156718,

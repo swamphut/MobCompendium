@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 37511 ===
--- generated: 946e5006fb66
+-- generated: 26e37d79f52a
 NS.RegisterNamedMob(37511, {
     name = "Bristleback Bladewarden",
     subtitle = "Quilboar · Bristleback tribe",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(37511, {
     summary = [=[
         Bristleback Bladewardens are quilboar located near and at the Overgrowth in the Southern Barrens. Some are seen using drums.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82610,
@@ -110,7 +109,7 @@ NS.RegisterNamedMob(3444, {
 -- === END: 3444 ===
 
 -- === ENTRY: 37090 ===
--- generated: a31315a7cfd8
+-- generated: 064b6385bee0
 NS.RegisterNamedMob(37090, {
     name = "Deviate Terrortooth",
     subtitle = "Raptor · Deviate",
@@ -125,7 +124,6 @@ NS.RegisterNamedMob(37090, {
         { "Status", "Killable" },
     },
     summary = [=[Deviate Terrortooths are raptors found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82608,
@@ -153,7 +151,7 @@ NS.RegisterNamedMob(37090, {
 -- === END: 37090 ===
 
 -- === ENTRY: 37091 ===
--- generated: 2def59a30c88
+-- generated: f42b4ce4d860
 NS.RegisterNamedMob(37091, {
     name = "Deviate Plainstrider",
     subtitle = "Tallstrider · Deviate",
@@ -168,7 +166,6 @@ NS.RegisterNamedMob(37091, {
         { "Status", "Killable" },
     },
     summary = [=[Deviate Plainstriders are tallstriders found in the Overgrowth in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82807,
@@ -189,7 +186,7 @@ NS.RegisterNamedMob(37091, {
 -- === END: 37091 ===
 
 -- === ENTRY: 38884 ===
--- generated: d8745f332d6e
+-- generated: 89e81e5a7d87
 NS.RegisterNamedMob(38884, {
     name = "Deviate Thornweaver",
     subtitle = "Quilboar · Bristleback tribe",
@@ -204,7 +201,6 @@ NS.RegisterNamedMob(38884, {
         { "Status", "Killable" },
     },
     summary = [=[Deviate Thornweavers are quilboar located in the Overgrowth in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12747,
@@ -232,7 +228,7 @@ NS.RegisterNamedMob(38884, {
 -- === END: 38884 ===
 
 -- === ENTRY: 37536 ===
--- generated: 4cbc89b123cc
+-- generated: 59e77bf13eab
 NS.RegisterNamedMob(37536, {
     name = "Bristleback Assault Boar",
     subtitle = "Boar · Bristleback tribe",
@@ -249,7 +245,6 @@ NS.RegisterNamedMob(37536, {
     summary = [=[
         Bristleback Assault Boars are boars summoned by Sabersnout in the Bristleback Challenge Ring in the Southern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44531,
@@ -263,7 +258,7 @@ NS.RegisterNamedMob(37536, {
 -- === END: 37536 ===
 
 -- === ENTRY: 3261 ===
--- generated: 284b89548368
+-- generated: 34f2b66eee85
 NS.RegisterNamedMob(3261, {
     name = "Bristleback Thornweaver",
     subtitle = "Quilboar · Bristleback tribe",
@@ -280,7 +275,6 @@ NS.RegisterNamedMob(3261, {
     summary = [=[
         Bristleback Thornweavers are quilboar found near Vendetta Point and Forward Command in the Southern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12747,
@@ -308,7 +302,7 @@ NS.RegisterNamedMob(3261, {
 -- === END: 3261 ===
 
 -- === ENTRY: 5834 ===
--- generated: 5be1c91b4988
+-- generated: 29baf646f53d
 NS.RegisterNamedMob(5834, {
     name = "Azzere the Skyblade",
     subtitle = "Wind serpent",
@@ -324,7 +318,6 @@ NS.RegisterNamedMob(5834, {
     summary = [=[
         Azzere the Skyblade is a rare wind serpent found patrolling the area south of Ruins of Taurajo in the Southern Barrens. It is on a 4-6 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13375,
@@ -349,7 +342,7 @@ NS.RegisterNamedMob(5834, {
 -- === END: 5834 ===
 
 -- === ENTRY: 37553 ===
--- generated: 10d76fb529d7
+-- generated: 0d9920c2840a
 NS.RegisterNamedMob(37553, {
     name = "Disturbed Earth Elemental",
     subtitle = "Earth elemental",
@@ -363,7 +356,6 @@ NS.RegisterNamedMob(37553, {
         { "Status", "Killable" },
     },
     summary = [=[Disturbed Earth Elementals are earth elementals located in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82839,
@@ -416,7 +408,7 @@ NS.RegisterNamedMob(37738, {
 -- === END: 37738 ===
 
 -- === ENTRY: 38940 ===
--- generated: c31cd76435d5
+-- generated: fdf3e6b2d632
 NS.RegisterNamedMob(38940, {
     name = "Deviate Crone",
     subtitle = "Quilboar · Bristleback tribe",
@@ -431,7 +423,6 @@ NS.RegisterNamedMob(38940, {
         { "Status", "Killable" },
     },
     summary = [=[Deviate Crones are two quilboar located in the Southern Barrens. They are accompanying Three-Tooth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12747,
@@ -461,7 +452,7 @@ NS.RegisterNamedMob(38940, {
 -- === END: 38940 ===
 
 -- === ENTRY: 37088 ===
--- generated: fc4ad7d1868d
+-- generated: a4ada11fbbbb
 NS.RegisterNamedMob(37088, {
     name = "Elder Zhevra",
     subtitle = "Zhevra",
@@ -474,7 +465,6 @@ NS.RegisterNamedMob(37088, {
         { "Location", "Southern Barrens" },
     },
     summary = [=[Elder Zhevras are zhevras found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32023,
@@ -488,7 +478,7 @@ NS.RegisterNamedMob(37088, {
 -- === END: 37088 ===
 
 -- === ENTRY: 39174 ===
--- generated: ca0a5954e328
+-- generated: 0a744d722938
 NS.RegisterNamedMob(39174, {
     name = "Feegly the Exiled",
     subtitle = "Trogg",
@@ -503,7 +493,6 @@ NS.RegisterNamedMob(39174, {
         { "Status", "Killable" },
     },
     summary = [=[Feegly the Exiled is a trogg found around Bael Modan Excavation in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 73562,
@@ -548,7 +537,7 @@ NS.RegisterNamedMob(39174, {
 -- === END: 39174 ===
 
 -- === ENTRY: 37207 ===
--- generated: 0ce7cca95e48
+-- generated: 02a8432e064f
 NS.RegisterNamedMob(37207, {
     name = "Plains Pridemane",
     subtitle = "Lion",
@@ -562,7 +551,6 @@ NS.RegisterNamedMob(37207, {
         { "Status", "Killable" },
     },
     summary = [=[Plains Pridemane are lions found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44531,
@@ -590,7 +578,7 @@ NS.RegisterNamedMob(37207, {
 -- === END: 37207 ===
 
 -- === ENTRY: 37753 ===
--- generated: b5593d9b6f94
+-- generated: 903b1768271f
 NS.RegisterNamedMob(37753, {
     name = "Nightmare Mass",
     subtitle = "Observer · Emerald Nightmare",
@@ -608,7 +596,6 @@ NS.RegisterNamedMob(37753, {
     summary = [=[
         Nightmare Mass is a Nightmare observer located in the Southern Barrens during The Nightmare Scar (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82812,
@@ -626,7 +613,7 @@ NS.RegisterNamedMob(37753, {
 -- === END: 37753 ===
 
 -- === ENTRY: 37736 ===
--- generated: 0f99435c26c4
+-- generated: b53cae20217d
 NS.RegisterNamedMob(37736, {
     name = "Nightmare Stalker",
     subtitle = "Fungal giant · Emerald Nightmare",
@@ -643,7 +630,6 @@ NS.RegisterNamedMob(37736, {
     summary = [=[
         Nightmare Stalkers are two Nightmare fungal giants found in the Nightmare Scar in the Southern Barrens during The Nightmare Scar (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82811,
@@ -657,7 +643,7 @@ NS.RegisterNamedMob(37736, {
 -- === END: 37736 ===
 
 -- === ENTRY: 37206 ===
--- generated: 5b8a4084d23b
+-- generated: b652e8eb62a0
 NS.RegisterNamedMob(37206, {
     name = "Plains Prowler",
     subtitle = "Lion",
@@ -671,7 +657,6 @@ NS.RegisterNamedMob(37206, {
         { "Status", "Killable" },
     },
     summary = [=[Plains Prowler are lions found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24331,
@@ -712,7 +697,7 @@ NS.RegisterNamedMob(37791, {
 -- === END: 37791 ===
 
 -- === ENTRY: 37940 ===
--- generated: 75c904f293ec
+-- generated: 7fad75dd04ae
 NS.RegisterNamedMob(37940, {
     name = "Mangletooth",
     subtitle = "Quilboar · Razormane tribe",
@@ -730,7 +715,6 @@ NS.RegisterNamedMob(37940, {
     summary = [=[
         Mangletooth is a quilboar and the new leader of the Razormane tribe in the Southern Barrens. Before escaping Camp Taurajo, he was a quest giver tasking Horde adventurers with killing of the other quilboar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79890,
@@ -874,7 +858,7 @@ NS.RegisterNamedMob(6132, {
 -- === END: 6132 ===
 
 -- === ENTRY: 5863 ===
--- generated: 83c99cc6fb03
+-- generated: 914e0c3f782c
 NS.RegisterNamedMob(5863, {
     name = "Geopriest Gukk'rok",
     subtitle = "Quilboar · Bristleback tribe",
@@ -891,7 +875,6 @@ NS.RegisterNamedMob(5863, {
     summary = [=[
         Geopriest Gukk'rok is a rare quilboar found guarding a Bristleback den just north of Vendetta Point in the Southern Barrens. Gukk'rok is on a 2-3 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79927,
@@ -963,7 +946,7 @@ NS.RegisterNamedMob(37573, {
 -- === END: 37573 ===
 
 -- === ENTRY: 37092 ===
--- generated: 6852667e7e77
+-- generated: 8a95a1b0055e
 NS.RegisterNamedMob(37092, {
     name = "Outgrowth",
     subtitle = "Bog beast",
@@ -977,7 +960,6 @@ NS.RegisterNamedMob(37092, {
         { "Status", "Killable" },
     },
     summary = [=[Outgrowths are bog beasts located in the Overgrowth in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82810,
@@ -1003,7 +985,7 @@ NS.RegisterNamedMob(37092, {
 -- === END: 37092 ===
 
 -- === ENTRY: 37093 ===
--- generated: 80f298364bed
+-- generated: 58ba3436bfae
 NS.RegisterNamedMob(37093, {
     name = "Lashvine",
     subtitle = "Lasher",
@@ -1017,7 +999,6 @@ NS.RegisterNamedMob(37093, {
         { "Status", "Killable" },
     },
     summary = [=[Lashvines are lashers located in the Overgrowth in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69867,
@@ -1094,7 +1075,7 @@ NS.RegisterNamedMob(37548, {
 -- === END: 37548 ===
 
 -- === ENTRY: 37086 ===
--- generated: 024ac417f4ca
+-- generated: 20b1f1de3c7a
 NS.RegisterNamedMob(37086, {
     name = "Hecklefang Scavenger",
     subtitle = "Hyena",
@@ -1108,7 +1089,6 @@ NS.RegisterNamedMob(37086, {
         { "Status", "Killable" },
     },
     summary = [=[Hecklefang Scavengers are hyenas found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72294,
@@ -1131,7 +1111,7 @@ NS.RegisterNamedMob(37086, {
 -- === END: 37086 ===
 
 -- === ENTRY: 37555 ===
--- generated: 9a13b015f3dd
+-- generated: 90fdef36da09
 NS.RegisterNamedMob(37555, {
     name = "Landquaker Kodo",
     subtitle = "Kodo",
@@ -1145,7 +1125,6 @@ NS.RegisterNamedMob(37555, {
         { "Status", "Killable" },
     },
     summary = [=[Landquaker Kodos are kodos found in the southernmost Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6266,
@@ -1163,7 +1142,7 @@ NS.RegisterNamedMob(37555, {
 -- === END: 37555 ===
 
 -- === ENTRY: 37556 ===
--- generated: 44de41bfd00c
+-- generated: 8af889a40ab3
 NS.RegisterNamedMob(37556, {
     name = "Landquaker Bull",
     subtitle = "Kodo",
@@ -1177,7 +1156,6 @@ NS.RegisterNamedMob(37556, {
         { "Status", "Killable" },
     },
     summary = [=[Landquaker Bulls are kodos found in the far south of the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33840,
@@ -1198,7 +1176,7 @@ NS.RegisterNamedMob(37556, {
 -- === END: 37556 ===
 
 -- === ENTRY: 3240 ===
--- generated: b816c6872012
+-- generated: 4756d1099bf6
 NS.RegisterNamedMob(3240, {
     name = "Stormsnout",
     subtitle = "Thunder lizard",
@@ -1212,7 +1190,6 @@ NS.RegisterNamedMob(3240, {
         { "Status", "Killable" },
     },
     summary = [=[Stormsnouts are thunder lizards found roaming the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15611,
@@ -1235,7 +1212,7 @@ NS.RegisterNamedMob(3240, {
 -- === END: 3240 ===
 
 -- === ENTRY: 37083 ===
--- generated: 2d524db846de
+-- generated: 28b151e468d5
 NS.RegisterNamedMob(37083, {
     name = "Terrortooth Runner",
     subtitle = "Raptor",
@@ -1249,7 +1226,6 @@ NS.RegisterNamedMob(37083, {
         { "Status", "Killable" },
     },
     summary = [=[Terrortooth Runners are raptors found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -1267,7 +1243,7 @@ NS.RegisterNamedMob(37083, {
 -- === END: 37083 ===
 
 -- === ENTRY: 5832 ===
--- generated: dd762d40f546
+-- generated: 927aca79390d
 NS.RegisterNamedMob(5832, {
     name = "Thunderstomp",
     subtitle = "Thunder lizard",
@@ -1283,7 +1259,6 @@ NS.RegisterNamedMob(5832, {
     summary = [=[
         Thunderstomp is a rare thunder lizard found roaming the clearing near the Dustwallow Marsh border in the Southern Barrens. It is on a 4-5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6254,
@@ -1334,7 +1309,7 @@ NS.RegisterNamedMob(37103, {
 -- === END: 37103 ===
 
 -- === ENTRY: 37660 ===
--- generated: c972d23a1d34
+-- generated: 72735634b299
 NS.RegisterNamedMob(37660, {
     name = "Razormane Warfrenzy",
     subtitle = "Quilboar · Razormane tribe",
@@ -1350,7 +1325,6 @@ NS.RegisterNamedMob(37660, {
         { "Status", "Killable" },
     },
     summary = [=[Razormane Warfrenzies are quilboar found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -1382,7 +1356,7 @@ NS.RegisterNamedMob(37660, {
 -- === END: 37660 ===
 
 -- === ENTRY: 5859 ===
--- generated: 57b27971e409
+-- generated: e04ad69e1104
 NS.RegisterNamedMob(5859, {
     name = "Hagg Taurenbane",
     subtitle = "Quilboar · Razormane tribe",
@@ -1399,7 +1373,6 @@ NS.RegisterNamedMob(5859, {
     summary = [=[
         Hagg Taurenbane is a rare quilboar found in Blackthorn Ridge in the Southern Barrens. He is on a 5-8 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7165,
@@ -1434,7 +1407,7 @@ NS.RegisterNamedMob(5859, {
 -- === END: 5859 ===
 
 -- === ENTRY: 37084 ===
--- generated: 50fa46730595
+-- generated: 2e5901f76c83
 NS.RegisterNamedMob(37084, {
     name = "Terrortooth Scytheclaw",
     subtitle = "Raptor",
@@ -1448,7 +1421,6 @@ NS.RegisterNamedMob(37084, {
         { "Status", "Killable" },
     },
     summary = [=[Terrortooth Scytheclaws are raptors found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82796,
@@ -1466,7 +1438,7 @@ NS.RegisterNamedMob(37084, {
 -- === END: 37084 ===
 
 -- === ENTRY: 37208 ===
--- generated: 22be1774e2ee
+-- generated: d18944cc78de
 NS.RegisterNamedMob(37208, {
     name = "Thunderhead",
     subtitle = "Thunder lizard",
@@ -1481,7 +1453,6 @@ NS.RegisterNamedMob(37208, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderheads are thunder lizards located in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15611,
@@ -1504,7 +1475,7 @@ NS.RegisterNamedMob(37208, {
 -- === END: 37208 ===
 
 -- === ENTRY: 5864 ===
--- generated: 4ff40c38029f
+-- generated: 74f200620629
 NS.RegisterNamedMob(5864, {
     name = "Swinegart Spearhide",
     subtitle = "Quilboar · Bristleback tribe",
@@ -1519,7 +1490,6 @@ NS.RegisterNamedMob(5864, {
         { "Status", "Killable" },
     },
     summary = [=[Swinegart Spearhide is a rare quilboar located in Agama'gor in Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7165,
@@ -1544,7 +1514,7 @@ NS.RegisterNamedMob(5864, {
 -- === END: 5864 ===
 
 -- === ENTRY: 37513 ===
--- generated: a243b8b8ec1d
+-- generated: ebfaf640ca3a
 NS.RegisterNamedMob(37513, {
     name = "Sabersnout",
     subtitle = "Quilboar · Bristleback tribe",
@@ -1559,7 +1529,6 @@ NS.RegisterNamedMob(37513, {
         { "Status", "Killable" },
     },
     summary = [=[Sabersnout is a quilboar champion of the Bristleback tribe found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1615,7 +1584,7 @@ NS.RegisterNamedMob(37513, {
 -- === END: 37513 ===
 
 -- === ENTRY: 37661 ===
--- generated: 7d7886a8821c
+-- generated: 10cb9f360c68
 NS.RegisterNamedMob(37661, {
     name = "Razormane Seer",
     subtitle = "Quilboar · Razormane tribe",
@@ -1631,7 +1600,6 @@ NS.RegisterNamedMob(37661, {
         { "Status", "Killable" },
     },
     summary = [=[Razormane Seers are quilboar found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57780,
@@ -1682,7 +1650,7 @@ NS.RegisterNamedMob(37661, {
 -- === END: 37661 ===
 
 -- === ENTRY: 38941 ===
--- generated: a262247bece5
+-- generated: 404f95348505
 NS.RegisterNamedMob(38941, {
     name = "Three-Tooth",
     subtitle = "Quilboar · Bristleback tribe",
@@ -1699,7 +1667,6 @@ NS.RegisterNamedMob(38941, {
     summary = [=[
         Three-Tooth is what the Bristleback quilboar call their matriarch. She's been twisting the thorns of this crazy jungle to her own ends, and it was her orders that Ambassador Gaines be "torn apart and fed to the overgrowth." Corporal Teegan orders to kill her and the Deviate Crones she's been training, to ensure nobody else can take her place. Using a Bramblestaff on her summons a Merciless Jungle Vine that grabs and squishes her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12747,
@@ -1741,7 +1708,7 @@ NS.RegisterNamedMob(38941, {
 -- === END: 38941 ===
 
 -- === ENTRY: 5829 ===
--- generated: 19671af7bf53
+-- generated: 6e0eace10e2b
 NS.RegisterNamedMob(5829, {
     name = "Snort the Heckler",
     subtitle = "Hyena",
@@ -1757,7 +1724,6 @@ NS.RegisterNamedMob(5829, {
     summary = [=[
         Snort the Heckler is a rare purple hyena found roaming east of Vendetta Point in the Southern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -1780,7 +1746,7 @@ NS.RegisterNamedMob(5829, {
 -- === END: 5829 ===
 
 -- === ENTRY: 37557 ===
--- generated: b321ab2c4d5b
+-- generated: f777b3672b16
 NS.RegisterNamedMob(37557, {
     name = "Thunderhawk Cloudscraper",
     subtitle = "Wind serpent",
@@ -1795,7 +1761,6 @@ NS.RegisterNamedMob(37557, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderhawk Cloudscrapers are wind serpents found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36594,
@@ -1813,7 +1778,7 @@ NS.RegisterNamedMob(37557, {
 -- === END: 37557 ===
 
 -- === ENTRY: 3253 ===
--- generated: 7a063aa326b8
+-- generated: f14e9fad8fea
 NS.RegisterNamedMob(3253, {
     name = "Silithid Harvester",
     subtitle = "Silithid scarab",
@@ -1829,7 +1794,6 @@ NS.RegisterNamedMob(3253, {
     summary = [=[
         The Silithid Harvester is a rare silithid scarab found outside Desolation Hold in the Southern Barrens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7278,
@@ -1852,7 +1816,7 @@ NS.RegisterNamedMob(3253, {
 -- === END: 3253 ===
 
 -- === ENTRY: 37085 ===
--- generated: beff127381d4
+-- generated: f954f4876dd9
 NS.RegisterNamedMob(37085, {
     name = "Towering Plainstrider",
     subtitle = "Tallstrider",
@@ -1866,7 +1830,6 @@ NS.RegisterNamedMob(37085, {
         { "Status", "Killable" },
     },
     summary = [=[Towering Plainstriders are tallstriders found in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81678,
@@ -1885,7 +1848,7 @@ NS.RegisterNamedMob(37085, {
 -- === END: 37085 ===
 
 -- === ENTRY: 37560 ===
--- generated: fc19c166a081
+-- generated: ed658361e116
 NS.RegisterNamedMob(37560, {
     name = "Razormane Pathfinder",
     subtitle = "Quilboar · Razormane tribe",
@@ -1903,7 +1866,6 @@ NS.RegisterNamedMob(37560, {
     summary = [=[
         Razormane Pathfinders are quilboar found in the Southern Barrens. They can be seen taming Savannah Boars into Razormane Boars.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70218,
@@ -1954,7 +1916,7 @@ NS.RegisterNamedMob(37560, {
 -- === END: 37560 ===
 
 -- === ENTRY: 37559 ===
--- generated: 77d017c3403d
+-- generated: 6e0df648e79d
 NS.RegisterNamedMob(37559, {
     name = "Savannah Boar",
     subtitle = "Boar",
@@ -1970,7 +1932,6 @@ NS.RegisterNamedMob(37559, {
     summary = [=[
         Savannah Boars are boars located in the Southern Barrens. Razormane Pathfinders can be seen taming them into Razormane Boars.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44530,
@@ -1984,7 +1945,7 @@ NS.RegisterNamedMob(37559, {
 -- === END: 37559 ===
 
 -- === ENTRY: 37977 ===
--- generated: 2814f01ab2e9
+-- generated: bda5a3d6731a
 NS.RegisterNamedMob(37977, {
     name = "Wildhammer Mercenary",
     subtitle = "Wildhammer dwarf · Wildhammer clan",
@@ -2003,7 +1964,6 @@ NS.RegisterNamedMob(37977, {
 
         Horde adventurers use a hook to pull them off their mounts and kill them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -2031,7 +1991,7 @@ NS.RegisterNamedMob(37977, {
 -- === END: 37977 ===
 
 -- === ENTRY: 44265 ===
--- generated: a7e93bfd5a20
+-- generated: c695b458cf73
 NS.RegisterNamedMob(44265, {
     name = "Unstable Spore",
     subtitle = "Spore",
@@ -2045,7 +2005,6 @@ NS.RegisterNamedMob(44265, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Spores are spores summoned by Outgrowths in the Overgrowth in the Southern Barrens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79826,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 20199 ===
--- generated: 9d72dc83aa46
+-- generated: 377394427938
 NS.RegisterNamedMob(20199, {
     name = "Ambassador's Honor Guard",
     subtitle = "Blood elf · Sunfury",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(20199, {
     summary = [=[
         Ambassador's Honor Guards are two blood elves who accompany Ambassador Solannas at the Stormspire in Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(20199, {
 -- === END: 20199 ===
 
 -- === ENTRY: 21005 ===
--- generated: 9d18ccd526db
+-- generated: 9e76eb587639
 NS.RegisterNamedMob(21005, {
     name = "Azurebeak",
     subtitle = "Hawkstrider · Sunfury",
@@ -52,7 +51,6 @@ NS.RegisterNamedMob(21005, {
     summary = [=[
         Azurebeak is the hawkstrider mount of Captain Arathyn, and attacks alongside his master, in Manaforge B'naar in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31273,
@@ -66,7 +64,7 @@ NS.RegisterNamedMob(21005, {
 -- === END: 21005 ===
 
 -- === ENTRY: 19546 ===
--- generated: 70df4259ff62
+-- generated: 803fe78bddf4
 NS.RegisterNamedMob(19546, {
     name = "Abjurist Belmara",
     subtitle = "Human · Kirin Tor, Sons of Lothar, Magocracy of Dalaran",
@@ -83,7 +81,6 @@ NS.RegisterNamedMob(19546, {
     summary = [=[
         Abjurist Belmara is a human ghost mage of the Kirin Tor found in Kirin'Var Village in Netherstorm. She died when the village was destroyed by Kael'thas' forces. Belmara's Tome is a book that she read every night before going to bed. It is required to put her to rest, upon which her spirit becomes .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34447,
@@ -115,7 +112,7 @@ NS.RegisterNamedMob(19546, {
 -- === END: 19546 ===
 
 -- === ENTRY: 19940 ===
--- generated: 0684ce9cd8f5
+-- generated: c1720019919c
 NS.RegisterNamedMob(19940, {
     name = "Apex",
     subtitle = "Colossus",
@@ -129,7 +126,6 @@ NS.RegisterNamedMob(19940, {
         { "Status", "Killable" },
     },
     summary = [=[Apex is a colossus found in the Vortex Fields in the Netherstorm. He spawns Apex Crumblers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8078,
@@ -149,7 +145,7 @@ NS.RegisterNamedMob(19940, {
 -- === END: 19940 ===
 
 -- === ENTRY: 20435 ===
--- generated: e712bd94b9d7
+-- generated: efe767a6c7c8
 NS.RegisterNamedMob(20435, {
     name = "Overseer Athanel",
     subtitle = "Blood elf · Sunfury",
@@ -166,7 +162,6 @@ NS.RegisterNamedMob(20435, {
     summary = [=[
         Overseer Athanel is an authority at Manaforge Duro in Netherstorm. Athanel holds the Duro Access Crystal needed to access the Manaforge's Control Console for the quest Shutting Down Manaforge Duro.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -180,7 +175,7 @@ NS.RegisterNamedMob(20435, {
 -- === END: 20435 ===
 
 -- === ENTRY: 20554 ===
--- generated: d4601a553feb
+-- generated: 6dd9c0c515e3
 NS.RegisterNamedMob(20554, {
     name = "Arconus the Insatiable",
     subtitle = "Voidlord",
@@ -196,7 +191,6 @@ NS.RegisterNamedMob(20554, {
     summary = [=[
         Arconus the Insatiable is voidlord that Agent Ya-six wants dead. He can be found in the caverns under Manaforge Ultris in Netherstorm. In his hunger, he sucked blood elves dry, leaving nothing more than a Withered Corpse with a Parasitic Fleshbeast in them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36472,
@@ -221,7 +215,7 @@ NS.RegisterNamedMob(20554, {
 -- === END: 20554 ===
 
 -- === ENTRY: 19635 ===
--- generated: 27b19e8ae9f3
+-- generated: 8e8e842298ba
 NS.RegisterNamedMob(19635, {
     name = "Captain Arathyn",
     subtitle = "Blood elf · Sunfury",
@@ -236,7 +230,6 @@ NS.RegisterNamedMob(19635, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Arathyn is a blood elf patrolling outside Manaforge B'naar in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35882,
@@ -290,7 +283,7 @@ NS.RegisterNamedMob(20438, {
 -- === END: 20438 ===
 
 -- === ENTRY: 19494 ===
--- generated: e4d6689b2420
+-- generated: 65971946aed4
 NS.RegisterNamedMob(19494, {
     name = "Ar'kelos",
     subtitle = "Arcane guardian",
@@ -307,7 +300,6 @@ NS.RegisterNamedMob(19494, {
 
         Ar'kelos seems to be giving off a dampening field that prevents from using his magic, which is why Vargoth can't simply just kill the golem himself.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11975,
@@ -325,7 +317,7 @@ NS.RegisterNamedMob(19494, {
 -- === END: 19494 ===
 
 -- === ENTRY: 20685 ===
--- generated: 38a08261387c
+-- generated: 81e9a1960bea
 NS.RegisterNamedMob(20685, {
     name = "Overseer Azarad",
     subtitle = "Wrathguard · Sunfury",
@@ -344,7 +336,6 @@ NS.RegisterNamedMob(20685, {
 
         Spymaster Thalodien, upon reading the name, wonders, "Hmm... Azarad. What an odd name for a sin'dorei." It all becomes clear when he finds out that Kael'thas has allied with the Burning Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35491,
@@ -382,7 +373,7 @@ NS.RegisterNamedMob(20779, {
 -- === END: 20779 ===
 
 -- === ENTRY: 20773 ===
--- generated: 5abf889ac79c
+-- generated: 89f8094fdeae
 NS.RegisterNamedMob(20773, {
     name = "Barbscale Crocolisk",
     subtitle = "Crocolisk",
@@ -396,7 +387,6 @@ NS.RegisterNamedMob(20773, {
         { "Status", "Killable" },
     },
     summary = [=[Barbscale Crocolisks are crocolisks located in Eco-Dome Midrealm in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -414,7 +404,7 @@ NS.RegisterNamedMob(20773, {
 -- === END: 20773 ===
 
 -- === ENTRY: 19852 ===
--- generated: 8fe917ed19c2
+-- generated: 6bde97a347b0
 NS.RegisterNamedMob(19852, {
     name = "Artifact Seeker",
     subtitle = "Felhound · Burning Legion",
@@ -429,7 +419,6 @@ NS.RegisterNamedMob(19852, {
         { "Status", "Killable" },
     },
     summary = [=[Artifact Seekers are felhounds located in Arklon Ruins in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11981,
@@ -509,7 +498,7 @@ NS.RegisterNamedMob(19692, {
 -- === END: 19692 ===
 
 -- === ENTRY: 18856 ===
--- generated: efc89569bd64
+-- generated: 8217d19aca7e
 NS.RegisterNamedMob(18856, {
     name = "Arcane Annihilator",
     subtitle = "Arcane guardian",
@@ -524,7 +513,6 @@ NS.RegisterNamedMob(18856, {
     summary = [=[
         Arcane Annihilators are arcane guardians wandering around Manaforge B'naar and Manaforge Coruu among the blood elves in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33860,
@@ -590,7 +578,7 @@ NS.RegisterNamedMob(21328, {
 -- === END: 21328 ===
 
 -- === ENTRY: 16943 ===
--- generated: 5f4d3efaed61
+-- generated: 7e1b8d3c005c
 NS.RegisterNamedMob(16943, {
     name = "Cyber-Rage Forgelord",
     subtitle = "Mo'arg · Burning Legion",
@@ -607,7 +595,6 @@ NS.RegisterNamedMob(16943, {
     summary = [=[
         Cyber-Rage Forgelords are mo'arg found around Forge Base: Gehenna and Forge Base: Oblivion in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36255,
@@ -635,7 +622,7 @@ NS.RegisterNamedMob(16943, {
 -- === END: 16943 ===
 
 -- === ENTRY: 19493 ===
--- generated: dc99bae16bf9
+-- generated: 23c5679d67f5
 NS.RegisterNamedMob(19493, {
     name = "Ekkorash the Inquisitor",
     subtitle = "Shivarra · Burning Legion",
@@ -652,7 +639,6 @@ NS.RegisterNamedMob(19493, {
     summary = [=[
         Ekkorash the Inquisitor is a shivarra summoned by adventurers using Conjuring Powder on an Arklon Brazier. The powder is provided by Ravandwyr who wish his mentors staff which she carries returned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -686,7 +672,7 @@ NS.RegisterNamedMob(19493, {
 -- === END: 19493 ===
 
 -- === ENTRY: 21058 ===
--- generated: 7eea530621df
+-- generated: 1648e9cd7b4f
 NS.RegisterNamedMob(21058, {
     name = "Disembodied Exarch",
     subtitle = "Ghost",
@@ -702,7 +688,6 @@ NS.RegisterNamedMob(21058, {
     summary = [=[
         Disembodied Exarchs are draenei ghosts found within and around the Ruins of Enkaat in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8258,
@@ -730,7 +715,7 @@ NS.RegisterNamedMob(21058, {
 -- === END: 21058 ===
 
 -- === ENTRY: 20202 ===
--- generated: fe406d27023e
+-- generated: ec735c7d5d1d
 NS.RegisterNamedMob(20202, {
     name = "Cragskaar",
     subtitle = "Colossus",
@@ -746,7 +731,6 @@ NS.RegisterNamedMob(20202, {
     summary = [=[
         Cragskaar is a colossus found at Netherstone in the Netherstorm. He is the patriarch of the Farahlon Giants. He spawns Cragskaar Shardlings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32959,
@@ -767,7 +751,7 @@ NS.RegisterNamedMob(20202, {
 -- === END: 20202 ===
 
 -- === ENTRY: 18872 ===
--- generated: f7f3e92ac647
+-- generated: 0766c56f08d0
 NS.RegisterNamedMob(18872, {
     name = "Disembodied Vindicator",
     subtitle = "Draenei",
@@ -781,7 +765,6 @@ NS.RegisterNamedMob(18872, {
         { "Status", "Killable" },
     },
     summary = [=[Disembodied Vindicators are draenei ghosts found in the Ruins of Enkaat in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36003,
@@ -804,7 +787,7 @@ NS.RegisterNamedMob(18872, {
 -- === END: 18872 ===
 
 -- === ENTRY: 19831 ===
--- generated: 2a0b848c6927
+-- generated: c6b56bf4c5fb
 NS.RegisterNamedMob(19831, {
     name = "Commander Dawnforge",
     subtitle = "Blood elf · Sunfury",
@@ -818,7 +801,6 @@ NS.RegisterNamedMob(19831, {
         { "Location", "Manaforge Coruu, Netherstorm" },
     },
     summary = [=[Commander Dawnforge is a blood elf located at Manaforge Coruu in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35473,
@@ -858,7 +840,7 @@ NS.RegisterNamedMob(19831, {
 -- === END: 19831 ===
 
 -- === ENTRY: 19543 ===
--- generated: d90fa7dce432
+-- generated: f9676aa25fe3
 NS.RegisterNamedMob(19543, {
     name = "Battle-Mage Dathric",
     subtitle = "Human · Kirin Tor, Sons of Lothar, Magocracy of Dalaran",
@@ -877,7 +859,6 @@ NS.RegisterNamedMob(19543, {
 
         His spirit is anchored to the world by his sword. Putting his soul to rest will make the spirit neutral towards you.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17273,
@@ -906,7 +887,7 @@ NS.RegisterNamedMob(19543, {
 -- === END: 19543 ===
 
 -- === ENTRY: 20854 ===
--- generated: 073591a4ad5f
+-- generated: 22726284b971
 NS.RegisterNamedMob(20854, {
     name = "Ethereum Gladiator",
     subtitle = "Ethereal · Ethereum",
@@ -923,7 +904,6 @@ NS.RegisterNamedMob(20854, {
     summary = [=[
         Ethereum Gladiators are ethereals located in Netherstorm. They spawn before or during Escape from the Staging Grounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -957,7 +937,7 @@ NS.RegisterNamedMob(20854, {
 -- === END: 20854 ===
 
 -- === ENTRY: 18860 ===
--- generated: f0a99cccdf08
+-- generated: 09f6469d3fee
 NS.RegisterNamedMob(18860, {
     name = "Daughter of Destiny",
     subtitle = "Shivarra · Burning Legion",
@@ -974,7 +954,6 @@ NS.RegisterNamedMob(18860, {
     summary = [=[
         Daughters of Destiny are shivarra patrolling Legion-controlled areas in the Netherstorm. They are hunted by the Aldor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36225,
@@ -1000,7 +979,7 @@ NS.RegisterNamedMob(18860, {
 -- === END: 18860 ===
 
 -- === ENTRY: 20458 ===
--- generated: 16a77f143aff
+-- generated: fe690b1c716f
 NS.RegisterNamedMob(20458, {
     name = "Ethereum Archon",
     subtitle = "Ethereal · Ethereum",
@@ -1015,7 +994,6 @@ NS.RegisterNamedMob(20458, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereum Archons are ethereals located in Ethereum Staging Grounds in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35924,
@@ -1039,7 +1017,7 @@ NS.RegisterNamedMob(20458, {
 -- === END: 20458 ===
 
 -- === ENTRY: 19738 ===
--- generated: a6837324c81d
+-- generated: e4b1b22f2c00
 NS.RegisterNamedMob(19738, {
     name = "Doomclaw",
     subtitle = "Mo'arg · Burning Legion",
@@ -1054,7 +1032,6 @@ NS.RegisterNamedMob(19738, {
         { "Status", "Killable" },
     },
     summary = [=[Doomclaw is a mo'arg found in the Scrap Field in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36996,
@@ -1079,7 +1056,7 @@ NS.RegisterNamedMob(19738, {
 -- === END: 19738 ===
 
 -- === ENTRY: 18873 ===
--- generated: eef424c8325d
+-- generated: 1ea95bd8e875
 NS.RegisterNamedMob(18873, {
     name = "Disembodied Protector",
     subtitle = "Ghost",
@@ -1093,7 +1070,6 @@ NS.RegisterNamedMob(18873, {
         { "Status", "Killable" },
     },
     summary = [=[Disembodied Protectors are draenei ghosts found in the Ruins of Enkaat in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36647,
@@ -1118,7 +1094,7 @@ NS.RegisterNamedMob(18873, {
 -- === END: 18873 ===
 
 -- === ENTRY: 20138 ===
--- generated: a1e600e733bc
+-- generated: 59abe503c1e8
 NS.RegisterNamedMob(20138, {
     name = "Culuthas",
     subtitle = "Nathrezim",
@@ -1140,7 +1116,6 @@ NS.RegisterNamedMob(20138, {
 
         His observer minions were later identified as having worked for Illidan Stormrage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37089,
@@ -1203,7 +1178,7 @@ NS.RegisterNamedMob(22824, {
 -- === END: 22824 ===
 
 -- === ENTRY: 19554 ===
--- generated: 86fe84a6b982
+-- generated: d861df4b670d
 NS.RegisterNamedMob(19554, {
     name = "Dimensius",
     subtitle = "Void lord · Void",
@@ -1219,7 +1194,6 @@ NS.RegisterNamedMob(19554, {
     summary = [=[
         Dimensius the All-Devouring ( ) is one of the Void lords, monstrous entities composed of pure shadow energy who rule over the Void, outside the borders of reality. Thousands of years ago, he tried to consume the worldsoul of K'aresh, the homeworld of the K'areshi, who later became the ethereals and brokers. During the Devouring War, however, he was stopped and split into multiple fragments across the cosmos when the Ravel, a secret K'areshi organization, triggered the destruction of their planet in a desperate attempt to kill him. One such fragment appeared during the invasion of Outland, where it would have consumed the broken world if not for the intervention of the Protectorate and the champions of Azeroth. Eventually, the Shadowguard managed to gather all the fragments and attempted to bring back Dimensius at Manaforge Omega on K'aresh. The All-Devouring was eventually halted before fully manifesting and is now sealed within the Dark Heart, held by his former harbinger, Xal'atath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36506,
@@ -1293,7 +1267,7 @@ NS.RegisterNamedMob(19554, {
 -- === END: 19554 ===
 
 -- === ENTRY: 20607 ===
--- generated: 67d8f0beb80c
+-- generated: 285a79ed1e61
 NS.RegisterNamedMob(20607, {
     name = "Craghide Basilisk",
     subtitle = "Basilisk",
@@ -1307,7 +1281,6 @@ NS.RegisterNamedMob(20607, {
         { "Status", "Killable" },
     },
     summary = [=[Craghide Basilisks are basilisks located throughout Voidwind Plateau in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35313,
@@ -1331,7 +1304,7 @@ NS.RegisterNamedMob(20607, {
 -- === END: 20607 ===
 
 -- === ENTRY: 22821 ===
--- generated: 9c91c1f88b64
+-- generated: de0aa553aeed
 NS.RegisterNamedMob(22821, {
     name = "Ethereum Avenger",
     subtitle = "Ethereal · Ethereum",
@@ -1346,7 +1319,6 @@ NS.RegisterNamedMob(22821, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereum Avengers are ethereals located throughout the isle with Managorge Ultris in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -1370,7 +1342,7 @@ NS.RegisterNamedMob(22821, {
 -- === END: 22821 ===
 
 -- === ENTRY: 19705 ===
--- generated: 763a9cd9c081
+-- generated: 8ec9d51b3f39
 NS.RegisterNamedMob(19705, {
     name = "Master Daellis Dawnstrike",
     subtitle = "Blood elf · Sunfury",
@@ -1389,7 +1361,6 @@ NS.RegisterNamedMob(19705, {
 
         Custodian Dieworth wants Daellis dead. Dieworth mentions that Daellis wore a tabard "with a device I've never seen before"; the tabard actually being the Blood Knight Tabard. It is unknown why an archer like Daellis would be wearing a traditional Blood Knights armor and tabard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35964,
@@ -1428,7 +1399,7 @@ NS.RegisterNamedMob(19705, {
 -- === END: 19705 ===
 
 -- === ENTRY: 20452 ===
--- generated: 5ceb12afc2fd
+-- generated: 475595f7cb6e
 NS.RegisterNamedMob(20452, {
     name = "Ethereum Assassin",
     subtitle = "Ethereal · Ethereum",
@@ -1443,7 +1414,6 @@ NS.RegisterNamedMob(20452, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereum Assassins are ethereals located in the Ethereum Staging Grounds in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -1500,7 +1470,7 @@ NS.RegisterNamedMob(21079, {
 -- === END: 21079 ===
 
 -- === ENTRY: 20453 ===
--- generated: 66d371bff7b5
+-- generated: 3227d48a34db
 NS.RegisterNamedMob(20453, {
     name = "Ethereum Shocktrooper",
     subtitle = "Ethereal · Ethereum",
@@ -1515,7 +1485,6 @@ NS.RegisterNamedMob(20453, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereum Shocktroopers are ethereals located in Ethereum Staging Grounds in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36500,
@@ -1554,7 +1523,7 @@ NS.RegisterNamedMob(20453, {
 -- === END: 20453 ===
 
 -- === ENTRY: 20456 ===
--- generated: de7a2922290c
+-- generated: 18157023542a
 NS.RegisterNamedMob(20456, {
     name = "Ethereum Researcher",
     subtitle = "Ethereal · Ethereum",
@@ -1568,7 +1537,6 @@ NS.RegisterNamedMob(20456, {
         { "Location", "Netherstorm" },
     },
     summary = [=[Ethereum Researchers are ethereals found in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35508,
@@ -1629,7 +1597,7 @@ NS.RegisterNamedMob(20788, {
 -- === END: 20788 ===
 
 -- === ENTRY: 20474 ===
--- generated: 36774a79409e
+-- generated: 4077bf9f4148
 NS.RegisterNamedMob(20474, {
     name = "Ethereum Nexus-Stalker",
     subtitle = "Ethereal · Ethereum",
@@ -1644,7 +1612,6 @@ NS.RegisterNamedMob(20474, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereum Nexus-Stalkers are ethereals found in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36516,
@@ -1681,7 +1648,7 @@ NS.RegisterNamedMob(20474, {
 -- === END: 20474 ===
 
 -- === ENTRY: 22822 ===
--- generated: a96841adc50d
+-- generated: e4efa2ef8de6
 NS.RegisterNamedMob(22822, {
     name = "Ethereum Nullifier",
     subtitle = "Ethereal · Ethereum",
@@ -1697,7 +1664,6 @@ NS.RegisterNamedMob(22822, {
     summary = [=[
         Ethereum Nullifiers are ethereals found around the outskirts of Manaforge Ultris in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36513,
@@ -1764,7 +1730,7 @@ NS.RegisterNamedMob(20340, {
 -- === END: 20340 ===
 
 -- === ENTRY: 23008 ===
--- generated: 57b8b6a2d177
+-- generated: 0a78b2af9f92
 NS.RegisterNamedMob(23008, {
     name = "Ethereum Jailor",
     subtitle = "Ethereal · Ethereum",
@@ -1781,7 +1747,6 @@ NS.RegisterNamedMob(23008, {
     summary = [=[
         Ethereum Jailor is an ethereal found in Netherstorm near Manaforge Ultris. He is reported to be on a 15 minute respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36513,
@@ -1847,7 +1812,7 @@ NS.RegisterNamedMob(21286, {
 -- === END: 21286 ===
 
 -- === ENTRY: 20394 ===
--- generated: 06df2e9d47b2
+-- generated: 926cd60fecdd
 NS.RegisterNamedMob(20394, {
     name = "Eye of Culuthas",
     subtitle = "Observer",
@@ -1865,7 +1830,6 @@ NS.RegisterNamedMob(20394, {
 
         During Seeking the Soulstones, Kanrethad Ebonlocke and Jubeka Shadowbreaker approach these demons in order to find how to bind them to their command. Kanrethad remarks that the observers were in the service of Illidan; not the Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36414,
@@ -1920,7 +1884,7 @@ NS.RegisterNamedMob("fledgling_nether_ray", {
 -- === END: fledgling_nether_ray ===
 
 -- === ENTRY: 20774 ===
--- generated: 662d2e716a72
+-- generated: 97fbb98361b2
 NS.RegisterNamedMob(20774, {
     name = "Farahlon Lasher",
     subtitle = "Orchid",
@@ -1937,7 +1901,6 @@ NS.RegisterNamedMob(20774, {
     summary = [=[
         Farahlon Lashers are orchids located in the eco-domes surounding the Stormspire in Netherstorm. Using Energy Field Modulator on them changes them to Mutated Farahlon Lasher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12747,
@@ -1974,7 +1937,7 @@ NS.RegisterNamedMob(20774, {
 -- === END: 20774 ===
 
 -- === ENTRY: 20459 ===
--- generated: c19365f3f99d
+-- generated: 63572300c126
 NS.RegisterNamedMob(20459, {
     name = "Ethereum Overlord",
     subtitle = "Ethereal · Ethereum",
@@ -1989,7 +1952,6 @@ NS.RegisterNamedMob(20459, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereum Overlords are ethereals located at the Ethereum Staging Grounds in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -2018,7 +1980,7 @@ NS.RegisterNamedMob(20459, {
 -- === END: 20459 ===
 
 -- === ENTRY: 18698 ===
--- generated: a341c0e3bbaf
+-- generated: 7736891af57f
 NS.RegisterNamedMob(18698, {
     name = "Ever-Core the Punisher",
     subtitle = "Arcane guardian · Sunfury",
@@ -2034,7 +1996,6 @@ NS.RegisterNamedMob(18698, {
     summary = [=[
         Ever-Core the Punisher is a rare mob arcane guardian that spawns in Netherstorm. It has several spawn points throughout the zone, mainly around either Manaforge B'naar, Manaforge Ara, and Manaforge Ultris.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Suppression",
@@ -2063,7 +2024,7 @@ NS.RegisterNamedMob(18698, {
 -- === END: 18698 ===
 
 -- === ENTRY: 20619 ===
--- generated: 43376fe20043
+-- generated: 10380a83cd7a
 NS.RegisterNamedMob(20619, {
     name = "Ethereum Relay",
     subtitle = "Mana wyrm · Ethereum",
@@ -2080,7 +2041,6 @@ NS.RegisterNamedMob(20619, {
     summary = [=[
         Ethereum Relays are mana wyrms located in Ethereum Staging Grounds in the Netherstorm. They can only be seen with Ethereum Essence.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16592,
@@ -2100,7 +2060,7 @@ NS.RegisterNamedMob(20619, {
 -- === END: 20619 ===
 
 -- === ENTRY: 21135 ===
--- generated: fca4ddc56840
+-- generated: ab5c2b4e5d70
 NS.RegisterNamedMob(21135, {
     name = "Fel Imp (Netherstorm)",
     subtitle = "Fel imp · Burning Legion",
@@ -2115,7 +2075,6 @@ NS.RegisterNamedMob(21135, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Imps are fel imps summoned by Wrath Priestesses in Forge Base: Gehenna in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36227,
@@ -2129,7 +2088,7 @@ NS.RegisterNamedMob(21135, {
 -- === END: 21135 ===
 
 -- === ENTRY: 19853 ===
--- generated: 17355a1af751
+-- generated: 0e13d57450fd
 NS.RegisterNamedMob(19853, {
     name = "Felblade Doomguard",
     subtitle = "Doomguard · Burning Legion",
@@ -2144,7 +2103,6 @@ NS.RegisterNamedMob(19853, {
         { "Status", "Killable" },
     },
     summary = [=[Felblade Doomguard are doomguard that can be found at the Arklon Ruins in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -2209,7 +2167,7 @@ NS.RegisterNamedMob(21078, {
 -- === END: 21078 ===
 
 -- === ENTRY: 20780 ===
--- generated: 791db24d21d5
+-- generated: ca85485c0969
 NS.RegisterNamedMob(20780, {
     name = "Kaylaan",
     subtitle = "Draenei · Burning Legion",
@@ -2227,7 +2185,6 @@ NS.RegisterNamedMob(20780, {
     summary = [=[
         Kaylaan is a draenei quest giver located at Tuluman's Landing in the Netherstorm. While fighting Socrethar at Socrethar's Seat on the Aldor side players will face Kaylaan the Lost, as a mob, the same character turned evil after leaving the Aldor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Avenger's Shield",
@@ -2305,7 +2262,7 @@ NS.RegisterNamedMob(20780, {
 -- === END: 20780 ===
 
 -- === ENTRY: 16948 ===
--- generated: d404d83af0f9
+-- generated: fd4ea6748406
 NS.RegisterNamedMob(16948, {
     name = "Gan'arg Engineer",
     subtitle = "Gan'arg · Burning Legion",
@@ -2320,7 +2277,6 @@ NS.RegisterNamedMob(16948, {
         { "Status", "Killable" },
     },
     summary = [=[Gan'arg Engineers are gan'arg located around the Scrap Field in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7978,
@@ -2393,7 +2349,7 @@ NS.RegisterNamedMob(20784, {
 -- === END: 20784 ===
 
 -- === ENTRY: 20141 ===
--- generated: 1ee9104a7f95
+-- generated: bb99738828ca
 NS.RegisterNamedMob(20141, {
     name = "Hound of Culuthas",
     subtitle = "Void hound",
@@ -2407,7 +2363,6 @@ NS.RegisterNamedMob(20141, {
         { "Status", "Killable" },
     },
     summary = [=[Hounds of Culuthas are void hounds located in the Ruins of Farahlon in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36406,
@@ -2430,7 +2385,7 @@ NS.RegisterNamedMob(20141, {
 -- === END: 20141 ===
 
 -- === ENTRY: 19657 ===
--- generated: 847c72f6fa05
+-- generated: c0c83c75a824
 NS.RegisterNamedMob(19657, {
     name = "Summoner Kanthin",
     subtitle = "Blood elf · Sunfury, Magisters",
@@ -2447,7 +2402,6 @@ NS.RegisterNamedMob(19657, {
     summary = [=[
         Summoner Kanthin is a senior magister allied to Kael'thas Sunstrider, based at Manaforge Duro in the Netherstorm. He was involved in the destruction of Kirin'Var Village and was given the Stone of Glacius, a stone which summons Archmage Vargoth's familiar Glacius. Vargoth is recruiting adventurers to kill Kanthin and reclaim the stone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19816,
@@ -2481,7 +2435,7 @@ NS.RegisterNamedMob(19657, {
 -- === END: 19657 ===
 
 -- === ENTRY: 20928 ===
--- generated: 8f1cf97d1a6a
+-- generated: 58fe8d3eaf32
 NS.RegisterNamedMob(20928, {
     name = "Ironspine Forgelord",
     subtitle = "Mo'arg · Burning Legion",
@@ -2496,7 +2450,6 @@ NS.RegisterNamedMob(20928, {
         { "Status", "Killable" },
     },
     summary = [=[Ironspine Forgelords are mo'arg found at Forge Base: Gehenna in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37179,
@@ -2537,7 +2490,7 @@ NS.RegisterNamedMob(20460, {
 -- === END: 20460 ===
 
 -- === ENTRY: 16949 ===
--- generated: 854b5e0aafa7
+-- generated: a847f1469433
 NS.RegisterNamedMob(16949, {
     name = "Gan'arg Mekgineer",
     subtitle = "Gan'arg · Burning Legion",
@@ -2552,7 +2505,6 @@ NS.RegisterNamedMob(16949, {
         { "Status", "Killable" },
     },
     summary = [=[Gan'arg Mekgineers are gan'arg found in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36825,
@@ -2579,7 +2531,7 @@ NS.RegisterNamedMob(16949, {
 -- === END: 16949 ===
 
 -- === ENTRY: 19545 ===
--- generated: e09c8fb7910c
+-- generated: 563534e69e63
 NS.RegisterNamedMob(19545, {
     name = "Cohlien Frostweaver",
     subtitle = "Gnome · Kirin Tor, Sons of Lothar, Magocracy of Dalaran",
@@ -2598,7 +2550,6 @@ NS.RegisterNamedMob(19545, {
 
         Frostweaver is one of the four spirits that can be put to rest in the village. When his spirit is killed he drops Cohlien's Cap, which starts a quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -2632,7 +2583,7 @@ NS.RegisterNamedMob(19545, {
 -- === END: 19545 ===
 
 -- === ENTRY: 20770 ===
--- generated: ab1426965360
+-- generated: 7056afd1b25c
 NS.RegisterNamedMob(20770, {
     name = "Warden Icoshock",
     subtitle = "Ethereal",
@@ -2648,7 +2599,6 @@ NS.RegisterNamedMob(20770, {
     summary = [=[
         Warden Icoshock is the ethereal in charge of the prison cells at the Ethereum Staging Grounds located in Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36516,
@@ -2728,7 +2678,7 @@ NS.RegisterNamedMob(20480, {
 -- === END: 20480 ===
 
 -- === ENTRY: 20803 ===
--- generated: 9d9b46499638
+-- generated: ad7a55dec9b6
 NS.RegisterNamedMob(20803, {
     name = "Overmaster Grindgarr",
     subtitle = "Terrorguard · Burning Legion",
@@ -2745,7 +2695,6 @@ NS.RegisterNamedMob(20803, {
     summary = [=[
         Overmaster Grindgarr is a terrorguard overseer of the the operation in the Trelleum Mine in Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36487,
@@ -2770,7 +2719,7 @@ NS.RegisterNamedMob(20803, {
 -- === END: 20803 ===
 
 -- === ENTRY: 20409 ===
--- generated: ed1ab0bf47d4
+-- generated: cd8c8bbec549
 NS.RegisterNamedMob(20409, {
     name = "Kirin'Var Apprentice",
     subtitle = "Ghost · Magocracy of Dalaran",
@@ -2786,7 +2735,6 @@ NS.RegisterNamedMob(20409, {
     summary = [=[
         Kirin'Var Apprentices are ghosts located in the Town Square of Kirin'Var Village in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36138,
@@ -2871,7 +2819,7 @@ NS.RegisterNamedMob(20285, {
 -- === END: 20285 ===
 
 -- === ENTRY: 20789 ===
--- generated: d019039ce11b
+-- generated: 9b4fba797fa1
 NS.RegisterNamedMob(20789, {
     name = "Wrathbringer Laz-tarash",
     subtitle = "Wrathguard",
@@ -2886,7 +2834,6 @@ NS.RegisterNamedMob(20789, {
     summary = [=[
         Wrathbringer Laz-tarash is a wrathguard contained within one of the Ethereum Prison cells at the Ethereum Staging Grounds in Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36487,
@@ -2909,7 +2856,7 @@ NS.RegisterNamedMob(20789, {
 -- === END: 20789 ===
 
 -- === ENTRY: 20930 ===
--- generated: a7c3e54a009e
+-- generated: e910d7eca401
 NS.RegisterNamedMob(20930, {
     name = "Hatecryer",
     subtitle = "Shivarra · Burning Legion",
@@ -2924,7 +2871,6 @@ NS.RegisterNamedMob(20930, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecryers are shivarra that can be found at Socrethar's Seat in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36541,
@@ -2945,7 +2891,7 @@ NS.RegisterNamedMob(20930, {
 -- === END: 20930 ===
 
 -- === ENTRY: 20403 ===
--- generated: 78061e87c15a
+-- generated: 5ab33ef69604
 NS.RegisterNamedMob(20403, {
     name = "Legion Destroyer",
     subtitle = "Terrorguard · Burning Legion",
@@ -2962,7 +2908,6 @@ NS.RegisterNamedMob(20403, {
     summary = [=[
         Legion Destroyers are terrorguards that spawn during Sabotage the Warp-Gate! at Invasion Point: Destroyer in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11428,
@@ -2983,7 +2928,7 @@ NS.RegisterNamedMob(20403, {
 -- === END: 20403 ===
 
 -- === ENTRY: 20800 ===
--- generated: b7d5f59f367b
+-- generated: 62fbac7709ba
 NS.RegisterNamedMob(20800, {
     name = "Forgemaster Morug",
     subtitle = "Mo'arg · Burning Legion",
@@ -3000,7 +2945,6 @@ NS.RegisterNamedMob(20800, {
     summary = [=[
         Forgemaster Morug is a mo'arg who holds command over Forge Base: Oblivion in the Netherstorm. He can be enslaved by warlocks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36228,
@@ -3027,7 +2971,7 @@ NS.RegisterNamedMob(20800, {
 -- === END: 20800 ===
 
 -- === ENTRY: 21267 ===
--- generated: 3108e7194963
+-- generated: c089aaefd008
 NS.RegisterNamedMob(21267, {
     name = "Mana Beast",
     subtitle = "Arcane elemental · Sunfury",
@@ -3044,7 +2988,6 @@ NS.RegisterNamedMob(21267, {
     summary = [=[
         Mana Beasts are arcane elementals summoned by Sunfury Nethermancers which are found near Manaforge Ara in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36484,
@@ -3060,7 +3003,7 @@ NS.RegisterNamedMob(21267, {
 -- === END: 21267 ===
 
 -- === ENTRY: 18697 ===
--- generated: 4f7602fb72bc
+-- generated: 57f8c736e814
 NS.RegisterNamedMob(18697, {
     name = "Chief Engineer Lorthander",
     subtitle = "Blood elf · Sunfury",
@@ -3079,7 +3022,6 @@ NS.RegisterNamedMob(18697, {
 
         He wields a weapon unique to him; namely a keyblade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38204,
@@ -3111,7 +3053,7 @@ NS.RegisterNamedMob(18697, {
 -- === END: 18697 ===
 
 -- === ENTRY: 20326 ===
--- generated: e0b455c27cb0
+-- generated: 6fc78d264977
 NS.RegisterNamedMob(20326, {
     name = "Mo'arg Warp-Master",
     subtitle = "Mo'arg · Burning Legion",
@@ -3126,7 +3068,6 @@ NS.RegisterNamedMob(20326, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Warp-Masters are mo'arg found in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36486,
@@ -3147,7 +3088,7 @@ NS.RegisterNamedMob(20326, {
 -- === END: 20326 ===
 
 -- === ENTRY: 19593 ===
--- generated: a630131f0169
+-- generated: 60064ed3a0dd
 NS.RegisterNamedMob(19593, {
     name = "Spellbinder Maryana",
     subtitle = "Blood elf · Sunfury",
@@ -3164,7 +3105,6 @@ NS.RegisterNamedMob(19593, {
     summary = [=[
         Spellbinder Maryana is a lieutenant of Kael'thas Sunstrider, based at Manaforge Coruu in the Netherstorm. She holds the Sigil of Krasus, an item need by the Image of Archmage Vargoth to help him break the curse on the Violet Tower.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35927,
@@ -3196,7 +3136,7 @@ NS.RegisterNamedMob(19593, {
 -- === END: 19593 ===
 
 -- === ENTRY: 20483 ===
--- generated: 81920e35f7be
+-- generated: ef66a825d602
 NS.RegisterNamedMob(20483, {
     name = "Naberius",
     subtitle = "Lich · Himself",
@@ -3211,7 +3151,6 @@ NS.RegisterNamedMob(20483, {
         { "Status", "Killable" },
     },
     summary = [=[Naberius is a lich found in the Chapel Yard of Kirin'Var Village in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36145,
@@ -3269,7 +3208,7 @@ NS.RegisterNamedMob(20483, {
 -- === END: 20483 ===
 
 -- === ENTRY: 18866 ===
--- generated: 23a813a5af4f
+-- generated: 05b5027b3b34
 NS.RegisterNamedMob(18866, {
     name = "Mageslayer",
     subtitle = "Arcane wraith",
@@ -3283,7 +3222,6 @@ NS.RegisterNamedMob(18866, {
         { "Status", "Killable" },
     },
     summary = [=[Mageslayers are arcane wraiths found in Kirin'Var Village in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36097,
@@ -3333,7 +3271,7 @@ NS.RegisterNamedMob(20618, {
 -- === END: 20618 ===
 
 -- === ENTRY: 16944 ===
--- generated: 055e21a88cdb
+-- generated: f132645d7947
 NS.RegisterNamedMob(16944, {
     name = "Mo'arg Doomsmith",
     subtitle = "Mo'arg · Burning Legion",
@@ -3348,7 +3286,6 @@ NS.RegisterNamedMob(16944, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Doomsmiths are mo'arg located in the Scrap Field in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36200,
@@ -3366,7 +3303,7 @@ NS.RegisterNamedMob(16944, {
 -- === END: 16944 ===
 
 -- === ENTRY: 18867 ===
--- generated: 196133aae053
+-- generated: 0bbba04182be
 NS.RegisterNamedMob(18867, {
     name = "Mana Seeker",
     subtitle = "Arcane elemental",
@@ -3380,7 +3317,6 @@ NS.RegisterNamedMob(18867, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Seekers are arcane elementals located in Kirin'Var Village in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11981,
@@ -3405,7 +3341,7 @@ NS.RegisterNamedMob(18867, {
 -- === END: 18867 ===
 
 -- === ENTRY: 19851 ===
--- generated: 9856bb97fad3
+-- generated: 76a66297b027
 NS.RegisterNamedMob(19851, {
     name = "Negatron",
     subtitle = "Fel reaver",
@@ -3420,7 +3356,6 @@ NS.RegisterNamedMob(19851, {
     summary = [=[
         Negatron is a fel reaver who often comes to visit Area 52 to destroy its machines. He doesn't "do" anything other than a minor scripted scene. He also attacks Area 52 when you start the quest You, Robot, which involves testing the Scrap Reaver X6000.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35570,
@@ -3459,7 +3394,7 @@ NS.RegisterNamedMob(19851, {
 -- === END: 19851 ===
 
 -- === ENTRY: 19926 ===
--- generated: e1eb9cd307e0
+-- generated: 193455770315
 NS.RegisterNamedMob(19926, {
     name = "Spellreaver Marathelle",
     subtitle = "Blood elf",
@@ -3475,7 +3410,6 @@ NS.RegisterNamedMob(19926, {
     summary = [=[
         Spellreaver Marathelle is a blood elf Sunfury, one of Kael'thas Sunstrider's lieutenants who stole the Heliotrope Oculus during the attack on Kirin'Var Village. She is currently located at Sunfury Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35843,
@@ -3509,7 +3443,7 @@ NS.RegisterNamedMob(19926, {
 -- === END: 19926 ===
 
 -- === ENTRY: 19544 ===
--- generated: 57c0b7a4eab3
+-- generated: e0f6c9a97b36
 NS.RegisterNamedMob(19544, {
     name = "Conjurer Luminrath",
     subtitle = "High elf · Kirin Tor, Sons of Lothar, Magocracy of Dalaran",
@@ -3526,7 +3460,6 @@ NS.RegisterNamedMob(19544, {
     summary = [=[
         Conjurer Luminrath can be found in the Netherstorm. He is a high elven mage who died defending Kirin'Var Village against Kael'thas' forces. Before his death, he would conjure food for his fellow mages.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36109,
@@ -3564,7 +3497,7 @@ NS.RegisterNamedMob(19544, {
 -- === END: 19544 ===
 
 -- === ENTRY: 20775 ===
--- generated: 7ae53c46076e
+-- generated: 4261f553c764
 NS.RegisterNamedMob(20775, {
     name = "Markaru",
     subtitle = "Hydra",
@@ -3580,7 +3513,6 @@ NS.RegisterNamedMob(20775, {
     summary = [=[
         Markaru is a hydra found in Eco-Dome Sutheron in the Netherstorm. The hydra occasionally spawns Tentacles of Markaru.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36627,
@@ -3621,7 +3553,7 @@ NS.RegisterNamedMob(20790, {
 -- === END: 20790 ===
 
 -- === ENTRY: 18883 ===
--- generated: 6c2f2fca3f5b
+-- generated: f029398e7833
 NS.RegisterNamedMob(18883, {
     name = "Mana Snapper",
     subtitle = "Mana wyrm",
@@ -3635,7 +3567,6 @@ NS.RegisterNamedMob(18883, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Snappers are mana wyrms located throughout the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34814,
@@ -3666,7 +3597,7 @@ NS.RegisterNamedMob(18883, {
 -- === END: 18883 ===
 
 -- === ENTRY: 20402 ===
--- generated: 7f70826e2c3a
+-- generated: 0406eb809fb4
 NS.RegisterNamedMob(20402, {
     name = "Legion Shocktrooper",
     subtitle = "Doomguard · Burning Legion",
@@ -3683,7 +3614,6 @@ NS.RegisterNamedMob(20402, {
     summary = [=[
         Legion Shocktroopers are doomguard that spawn during Sabotage the Warp-Gate! at Invasion Point: Destroyer in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35144,
@@ -3719,7 +3649,7 @@ NS.RegisterNamedMob(20335, {
 -- === END: 20335 ===
 
 -- === ENTRY: 20454 ===
--- generated: faf0f3481996
+-- generated: ca91789b7402
 NS.RegisterNamedMob(20454, {
     name = "Nexus-King Salhadaar",
     subtitle = "Void ethereal · Ethereum, Shadowguard, Devouring Host",
@@ -3738,7 +3668,6 @@ NS.RegisterNamedMob(20454, {
 
         After Dimensius' defeat, Salhadaar pledged fealty to Xal'atath, but was betrayed by the Harbinger and killed by adventurers within the Voidspire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36533,
@@ -3899,7 +3828,7 @@ NS.RegisterNamedMob(21265, {
 -- === END: 21265 ===
 
 -- === ENTRY: 20332 ===
--- generated: c2dd6d0e616a
+-- generated: 5d97ecac2f63
 NS.RegisterNamedMob(20332, {
     name = "Nether Dragon",
     subtitle = "Nether dragon · Netherwing dragonflight",
@@ -3917,7 +3846,6 @@ NS.RegisterNamedMob(20332, {
 
         They are members of the Netherwing faction and thus will be hostile or friendly depending on your reputation. If friendly they can be killed, without lowering your repuation, by selecting 'At War' in the reputation panel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36513,
@@ -4005,7 +3933,7 @@ NS.RegisterNamedMob(19686, {
 -- === END: 19686 ===
 
 -- === ENTRY: 21925 ===
--- generated: 5969842febf8
+-- generated: 95673701b465
 NS.RegisterNamedMob(21925, {
     name = "Avatar of Sathal",
     subtitle = "Shivarra · Burning Legion",
@@ -4022,7 +3950,6 @@ NS.RegisterNamedMob(21925, {
     summary = [=[
         The Avatar of Sathal is an incorporeal shivarra overseeing the Wrath Priestesses at Forge Base: Gehenna in the Netherstorm. To summon her, one must spill the Freshly Drawn Blood of one of her servants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34017,
@@ -4054,7 +3981,7 @@ NS.RegisterNamedMob(21925, {
 -- === END: 21925 ===
 
 -- === ENTRY: 19641 ===
--- generated: e0f12fadf9a0
+-- generated: 9674f4f80f83
 NS.RegisterNamedMob(19641, {
     name = "Warp-Raider Nesaad",
     subtitle = "Ethereal · Zaxxis",
@@ -4073,7 +4000,6 @@ NS.RegisterNamedMob(19641, {
 
         When Khay'ji learned that Nesaad was in fact still alive, he tasked adventurers to find and dispose of him accordingly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35924,
@@ -4095,7 +4021,7 @@ NS.RegisterNamedMob(19641, {
 -- === END: 19641 ===
 
 -- === ENTRY: 20932 ===
--- generated: a312afbb281c
+-- generated: b7b1dc0ac87c
 NS.RegisterNamedMob(20932, {
     name = "Nuramoc",
     subtitle = "Rylak",
@@ -4110,7 +4036,6 @@ NS.RegisterNamedMob(20932, {
     summary = [=[
         Nuramoc is a rare mutated rylak that spawns in the Netherstorm. It flies relatively high along one of two patrolling paths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poison Bolt",
@@ -4158,7 +4083,7 @@ NS.RegisterNamedMob(20932, {
 -- === END: 20932 ===
 
 -- === ENTRY: 18879 ===
--- generated: 40de187793f8
+-- generated: 17cbbbbb62bb
 NS.RegisterNamedMob(18879, {
     name = "Phase Hunter",
     subtitle = "Mana wyrm",
@@ -4175,7 +4100,6 @@ NS.RegisterNamedMob(18879, {
     summary = [=[
         Phase Hunters are Mana wyrms found in Netherstorm. Using the Battery Recharging Blaster will drain them of energy turning them into Drained Phase Hunters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34814,
@@ -4211,7 +4135,7 @@ NS.RegisterNamedMob(18879, {
 -- === END: 18879 ===
 
 -- === ENTRY: 20215 ===
--- generated: ae4a29ed9833
+-- generated: 3c317b308b49
 NS.RegisterNamedMob(20215, {
     name = "Pentatharon",
     subtitle = "Nathrezim · Burning Legion",
@@ -4228,7 +4152,6 @@ NS.RegisterNamedMob(20215, {
     summary = [=[
         Pentatharon is a nathrezim leading a group of scavengers in search of usable equipment. He is found at the Arklon Ruins in Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36039,
@@ -4255,7 +4178,7 @@ NS.RegisterNamedMob(20215, {
 -- === END: 20215 ===
 
 -- === ENTRY: 18880 ===
--- generated: e802a816c9fd
+-- generated: cb4e828e47e0
 NS.RegisterNamedMob(18880, {
     name = "Nether Ray",
     subtitle = "Nether ray",
@@ -4269,7 +4192,6 @@ NS.RegisterNamedMob(18880, {
         { "Status", "Killable" },
     },
     summary = [=[Nether Rays are nether rays found in the southwestern Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17008,
@@ -4299,7 +4221,7 @@ NS.RegisterNamedMob(18880, {
 -- === END: 18880 ===
 
 -- === ENTRY: 18877 ===
--- generated: 7d0ebef42310
+-- generated: c035ec80ccc1
 NS.RegisterNamedMob(18877, {
     name = "Nether Drake",
     subtitle = "Nether drake · Netherwing dragonflight",
@@ -4317,7 +4239,6 @@ NS.RegisterNamedMob(18877, {
 
         They are members of the Netherwing faction and thus will be hostile or friendly depending on your reputation. If friendly they can be killed, without lowering your reputation, by selecting 'At War' in the reputation panel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36513,
@@ -4381,7 +4302,7 @@ NS.RegisterNamedMob(19731, {
 -- === END: 19731 ===
 
 -- === ENTRY: 20671 ===
--- generated: 50dc2a0b8e59
+-- generated: 4c365044f0ba
 NS.RegisterNamedMob(20671, {
     name = "Ripfang Lynx",
     subtitle = "Lynx",
@@ -4395,7 +4316,6 @@ NS.RegisterNamedMob(20671, {
         { "Status", "Killable" },
     },
     summary = [=[Ripfang Lynxes are lynxes found in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36589,
@@ -4485,7 +4405,7 @@ NS.RegisterNamedMob(20451, {
 -- === END: 20451 ===
 
 -- === ENTRY: 20397 ===
--- generated: 7cbf535ec477
+-- generated: d21209b9943c
 NS.RegisterNamedMob(20397, {
     name = "Overseer Seylanna",
     subtitle = "Blood elf · Sunfury",
@@ -4501,7 +4421,6 @@ NS.RegisterNamedMob(20397, {
     summary = [=[
         Overseer Seylanna is an authority at Manaforge Coruu in Netherstorm. She held the Coruu Access Crystal needed to access Coruu's Control Console.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31361,
@@ -4611,7 +4530,7 @@ NS.RegisterNamedMob(20806, {
 -- === END: 20806 ===
 
 -- === ENTRY: 20163 ===
--- generated: 69f2cd394911
+-- generated: bb3b7e898a2e
 NS.RegisterNamedMob(20163, {
     name = "Ambassador Solannas",
     subtitle = "Blood elf · Sunfury",
@@ -4628,7 +4547,6 @@ NS.RegisterNamedMob(20163, {
     summary = [=[
         Ambassador Solannas is a blood elf who arrives at the Stormspire with two bodyguards after the completion of Full Triangle. Solannas demands that the Consortium hand over the ata'mal crystal shard that was brought to Nexus-Prince Haramad by the adventurer who completed the quest. When the demand is refused, Solannas and his bodyguards attack the player(s). Haramad himself emerges in person from a nearby teleporter to save the adventurer, killing Solannas and his guards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -4647,7 +4565,7 @@ NS.RegisterNamedMob(20163, {
 -- === END: 20163 ===
 
 -- === ENTRY: 20801 ===
--- generated: 7e2906694d47
+-- generated: e80631a68922
 NS.RegisterNamedMob(20801, {
     name = "Silroth",
     subtitle = "Annihilan · Burning Legion",
@@ -4662,7 +4580,6 @@ NS.RegisterNamedMob(20801, {
         { "Status", "Killable" },
     },
     summary = [=[Silroth is a large pit lord who seems to hold command over Forge Base: Gehenna in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36253,
@@ -4685,7 +4602,7 @@ NS.RegisterNamedMob(20801, {
 -- === END: 20801 ===
 
 -- === ENTRY: 20934 ===
--- generated: d135b2734e59
+-- generated: 9ce4b1379ace
 NS.RegisterNamedMob(20934, {
     name = "Severed Defender",
     subtitle = "Human · Kirin Tor, Sons of Lothar, Magocracy of Dalaran",
@@ -4702,7 +4619,6 @@ NS.RegisterNamedMob(20934, {
     summary = [=[
         Severed Defenders are human ghosts located in the Town Square of Kirin'Var Village in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36093,
@@ -4752,7 +4668,7 @@ NS.RegisterNamedMob(21435, {
 -- === END: 21435 ===
 
 -- === ENTRY: 18881 ===
--- generated: 85187afde5d0
+-- generated: 6d014b1df84f
 NS.RegisterNamedMob(18881, {
     name = "Sundered Rumbler",
     subtitle = "Earth elemental",
@@ -4770,7 +4686,6 @@ NS.RegisterNamedMob(18881, {
 
         Requires 340 mining skill to mine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35310,
@@ -4784,7 +4699,7 @@ NS.RegisterNamedMob(18881, {
 -- === END: 18881 ===
 
 -- === ENTRY: 20210 ===
--- generated: 2ef4e9da35d1
+-- generated: 2c2501b1cb6a
 NS.RegisterNamedMob(20210, {
     name = "Shaleskin Flayer",
     subtitle = "Rock flayer · Shaleskin flayers",
@@ -4799,7 +4714,6 @@ NS.RegisterNamedMob(20210, {
         { "Status", "Killable" },
     },
     summary = [=[Shaleskin Flayers are rock flayers found in the western Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36576,
@@ -4817,7 +4731,7 @@ NS.RegisterNamedMob(20210, {
 -- === END: 20210 ===
 
 -- === ENTRY: 20611 ===
--- generated: 8d6a50b4862f
+-- generated: bf76e3fa7578
 NS.RegisterNamedMob(20611, {
     name = "Shimmerwing Moth",
     subtitle = "Moth",
@@ -4832,7 +4746,6 @@ NS.RegisterNamedMob(20611, {
     summary = [=[
         Shimmerwing Moths are moths found in Eco-Dome Midrealm in the Netherstorm. They also appear in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36592,
@@ -4851,7 +4764,7 @@ NS.RegisterNamedMob(20611, {
 -- === END: 20611 ===
 
 -- === ENTRY: 19881 ===
--- generated: 104bb28d99a4
+-- generated: dc53e2ae854a
 NS.RegisterNamedMob(19881, {
     name = "Severed Spirit",
     subtitle = "High elf · Kirin Tor, Sons of Lothar, Magocracy of Dalaran",
@@ -4868,7 +4781,6 @@ NS.RegisterNamedMob(19881, {
     summary = [=[
         Severed Spirits are high elf ghosts located at the Town Square of Kirin'Var Village in the Netherstorm. They are slain mages of the Kirin Tor, and are restless from the actions of Naberius.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -4891,7 +4803,7 @@ NS.RegisterNamedMob(19881, {
 -- === END: 19881 ===
 
 -- === ENTRY: 20495 ===
--- generated: 40c0cf75400d
+-- generated: 54e1c6473d56
 NS.RegisterNamedMob(20495, {
     name = "Skeletal Stallion",
     subtitle = "Skeletal horse",
@@ -4906,7 +4818,6 @@ NS.RegisterNamedMob(20495, {
     summary = [=[
         Skeletal Stallions are skeletal horses found in stables and barns at the Chapel Yard in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7992,
@@ -4920,7 +4831,7 @@ NS.RegisterNamedMob(20495, {
 -- === END: 20495 ===
 
 -- === ENTRY: 21780 ===
--- generated: 2729afa73bcc
+-- generated: ec6bc797a8f6
 NS.RegisterNamedMob(21780, {
     name = "Spawn of Dimensius",
     subtitle = "Voidcaller",
@@ -4933,7 +4844,6 @@ NS.RegisterNamedMob(21780, {
         { "Location", "Netherstorm" },
     },
     summary = [=[The Spawn of Dimensius is a voidcaller located in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37450,
@@ -4947,7 +4857,7 @@ NS.RegisterNamedMob(21780, {
 -- === END: 21780 ===
 
 -- === ENTRY: 20634 ===
--- generated: 5cf46d5ed2d7
+-- generated: e2e94a8ef958
 NS.RegisterNamedMob(20634, {
     name = "Scythetooth Raptor",
     subtitle = "Raptor",
@@ -4961,7 +4871,6 @@ NS.RegisterNamedMob(20634, {
         { "Status", "Killable" },
     },
     summary = [=[Scythetooth Raptors are raptors found in Eco-Dome Farfield in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -4988,7 +4897,7 @@ NS.RegisterNamedMob(20634, {
 -- === END: 20634 ===
 
 -- === ENTRY: 20501 ===
--- generated: b66e6cbdf880
+-- generated: 15b0d4572954
 NS.RegisterNamedMob(20501, {
     name = "Seeping Sludge",
     subtitle = "Ooze",
@@ -5002,7 +4911,6 @@ NS.RegisterNamedMob(20501, {
         { "Status", "Killable" },
     },
     summary = [=[Seeping Sludges are oozes that can be found at Manaforge Ultris in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36465,
@@ -5236,7 +5144,7 @@ NS.RegisterNamedMob(21089, {
 -- === END: 21089 ===
 
 -- === ENTRY: 18855 ===
--- generated: 7b3ea0de04d5
+-- generated: ce6338449f9f
 NS.RegisterNamedMob(18855, {
     name = "Sunfury Magister",
     subtitle = "Blood elf · Sunfury, Magisters",
@@ -5251,7 +5159,6 @@ NS.RegisterNamedMob(18855, {
         { "Status", "Killable" },
     },
     summary = [=[Sunfury Magisters are found near Manaforge B'naar in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35778,
@@ -5388,7 +5295,7 @@ NS.RegisterNamedMob(19779, {
 -- === END: 19779 ===
 
 -- === ENTRY: 20207 ===
--- generated: 7725541ddd65
+-- generated: 2ca2b9fa20ef
 NS.RegisterNamedMob(20207, {
     name = "Sunfury Bowman",
     subtitle = "Blood elf · Sunfury",
@@ -5405,7 +5312,6 @@ NS.RegisterNamedMob(20207, {
     summary = [=[
         Sunfury Bowmen are blood elf bowmen found at Manaforge Duro in Netherstorm. They are under the leadership of Master Daellis Dawnstrike.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37847,
@@ -5445,7 +5351,7 @@ NS.RegisterNamedMob(20207, {
 -- === END: 20207 ===
 
 -- === ENTRY: 19453 ===
--- generated: f5178879bc71
+-- generated: 3dbed636f61d
 NS.RegisterNamedMob(19453, {
     name = "Sunfury Captain",
     subtitle = "Blood elf · Sunfury",
@@ -5460,7 +5366,6 @@ NS.RegisterNamedMob(19453, {
         { "Status", "Killable" },
     },
     summary = [=[Sunfury Captains are blood elves found near Manaforge B'naar in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -5495,7 +5400,7 @@ NS.RegisterNamedMob(19453, {
 -- === END: 19453 ===
 
 -- === ENTRY: 20248 ===
--- generated: 729e87e3d6d7
+-- generated: 6502df642d5d
 NS.RegisterNamedMob(20248, {
     name = "Sunfury Nethermancer",
     subtitle = "Blood elf · Sunfury",
@@ -5510,7 +5415,6 @@ NS.RegisterNamedMob(20248, {
         { "Status", "Killable" },
     },
     summary = [=[Sunfury Nethermancers are blood elves found near Manaforge Ara in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35778,
@@ -5593,7 +5497,7 @@ NS.RegisterNamedMob(20139, {
 -- === END: 20139 ===
 
 -- === ENTRY: 20135 ===
--- generated: 94b783a10a14
+-- generated: 98578e807275
 NS.RegisterNamedMob(20135, {
     name = "Sunfury Arch Mage",
     subtitle = "Blood elf · Sunfury",
@@ -5608,7 +5512,6 @@ NS.RegisterNamedMob(20135, {
         { "Status", "Killable" },
     },
     summary = [=[Sunfury Arch Mages can be found around Manaforge Coruu in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35917,
@@ -5782,7 +5685,7 @@ NS.RegisterNamedMob(20221, {
 -- === END: 20221 ===
 
 -- === ENTRY: 18853 ===
--- generated: 371861a0e61b
+-- generated: 90c06e0317bf
 NS.RegisterNamedMob(18853, {
     name = "Sunfury Bloodwarder",
     subtitle = "Blood elf · Sunfury",
@@ -5797,7 +5700,6 @@ NS.RegisterNamedMob(18853, {
         { "Status", "Killable" },
     },
     summary = [=[Sunfury Bloodwarders are found near Manaforge B'naar in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -5829,7 +5731,7 @@ NS.RegisterNamedMob(18853, {
 -- === END: 18853 ===
 
 -- === ENTRY: 18882 ===
--- generated: 47d09ac4c403
+-- generated: 3191df1112b5
 NS.RegisterNamedMob(18882, {
     name = "Sundered Thunderer",
     subtitle = "Earth elemental",
@@ -5843,7 +5745,6 @@ NS.RegisterNamedMob(18882, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Thunderers are earth elementals that can be found in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35007,
@@ -5864,7 +5765,7 @@ NS.RegisterNamedMob(18882, {
 -- === END: 18882 ===
 
 -- === ENTRY: 18865 ===
--- generated: 8b92ca9988e2
+-- generated: 795bc0621480
 NS.RegisterNamedMob(18865, {
     name = "Warp Aberration",
     subtitle = "Air elemental",
@@ -5880,7 +5781,6 @@ NS.RegisterNamedMob(18865, {
     summary = [=[
         Warp Aberrations are air elementals located around the Crumbling Waste and south of Manaforge B'naar in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36640,
@@ -5970,7 +5870,7 @@ NS.RegisterNamedMob(18544, {
 -- === END: 18544 ===
 
 -- === ENTRY: 20777 ===
--- generated: 01f35adca906
+-- generated: d7c37b8e7d52
 NS.RegisterNamedMob(20777, {
     name = "Talbuk Sire",
     subtitle = "Talbuk",
@@ -5984,7 +5884,6 @@ NS.RegisterNamedMob(20777, {
         { "Status", "Killable" },
     },
     summary = [=[Talbuk Sires are talbuks found in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32023,
@@ -5998,7 +5897,7 @@ NS.RegisterNamedMob(20777, {
 -- === END: 20777 ===
 
 -- === ENTRY: 20778 ===
--- generated: 6a2d04dfed8e
+-- generated: b4c00cb9ec53
 NS.RegisterNamedMob(20778, {
     name = "Void Waste",
     subtitle = "Ooze",
@@ -6014,7 +5913,6 @@ NS.RegisterNamedMob(20778, {
     summary = [=[
         Void Wastes are oozelings located in the Ethereum Staging Grounds in the Netherstorm. They are passive mobs that follow the rivers leading to the elite Congealed Void Horror.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36519,
@@ -6034,7 +5932,7 @@ NS.RegisterNamedMob(20778, {
 -- === END: 20778 ===
 
 -- === ENTRY: 18884 ===
--- generated: b44b64dca60a
+-- generated: d7f44e62397a
 NS.RegisterNamedMob(18884, {
     name = "Warp Chaser",
     subtitle = "Warp stalker",
@@ -6048,7 +5946,6 @@ NS.RegisterNamedMob(18884, {
         { "Status", "Killable" },
     },
     summary = [=[Warp Chasers roam the area north of Manaforge Duro in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32942,
@@ -6072,7 +5969,7 @@ NS.RegisterNamedMob(18884, {
 -- === END: 18884 ===
 
 -- === ENTRY: 20416 ===
--- generated: 9afdaa2ed3e6
+-- generated: 94abdf3a0c0c
 NS.RegisterNamedMob(20416, {
     name = "Overseer Theredis",
     subtitle = "Blood elf · Sunfury",
@@ -6089,7 +5986,6 @@ NS.RegisterNamedMob(20416, {
     summary = [=[
         Overseer Theredis is an authority at Manaforge B'naar in Netherstorm. According to the B'naar Personnel Roster, Theredis holds the B'naar Access Crystal needed to access the Manaforge's Control Console for the quest Shutting Down Manaforge B'naar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Disarm",
@@ -6112,7 +6008,7 @@ NS.RegisterNamedMob(20416, {
 -- === END: 20416 ===
 
 -- === ENTRY: 20512 ===
--- generated: 6e7d91df8046
+-- generated: 7e1655042ce8
 NS.RegisterNamedMob(20512, {
     name = "Tormented Soul",
     subtitle = "Human · Kirin Tor, Sons of Lothar, Magocracy of Dalaran",
@@ -6129,7 +6025,6 @@ NS.RegisterNamedMob(20512, {
     summary = [=[
         Tormented Souls are human souls located at the Chapel Yard in Netherstorm. When aggroed, they will transform into Kirin'Var Ghosts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36153,
@@ -6184,7 +6079,7 @@ NS.RegisterNamedMob(18857, {
 -- === END: 18857 ===
 
 -- === ENTRY: 20931 ===
--- generated: b9889a905b31
+-- generated: 259370eaaf6b
 NS.RegisterNamedMob(20931, {
     name = "Tyrantus (Netherstorm)",
     subtitle = "Devilsaur",
@@ -6202,7 +6097,6 @@ NS.RegisterNamedMob(20931, {
 
         Tameable with Exotic Beasts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35321,
@@ -6227,7 +6121,7 @@ NS.RegisterNamedMob(20931, {
 -- === END: 20931 ===
 
 -- === ENTRY: 21065 ===
--- generated: ab9d0514e8a3
+-- generated: 8399d76efd3a
 NS.RegisterNamedMob(21065, {
     name = "Tormented Citizen",
     subtitle = "Gnome · Kirin Tor, Sons of Lothar, Magocracy of Dalaran",
@@ -6244,7 +6138,6 @@ NS.RegisterNamedMob(21065, {
     summary = [=[
         Tormented Citizens are gnome ghosts found in the Chapel Yard of Kirin'Var Village in the Netherstorm. When aggroed, they will usually transform into Kirin'Var Ghosts, but may rarely transform into a Kirin'Var Spectre instead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -6321,7 +6214,7 @@ NS.RegisterNamedMob(20805, {
 -- === END: 20805 ===
 
 -- === ENTRY: 20673 ===
--- generated: b1ab55c74e27
+-- generated: e2a2c2d07ef2
 NS.RegisterNamedMob(20673, {
     name = "Swiftwing Shredder",
     subtitle = "Wind serpent",
@@ -6335,7 +6228,6 @@ NS.RegisterNamedMob(20673, {
         { "Status", "Killable" },
     },
     summary = [=[Swiftwing Shredders are wind serpents found in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36594,
@@ -6356,7 +6248,7 @@ NS.RegisterNamedMob(20673, {
 -- === END: 20673 ===
 
 -- === ENTRY: 20610 ===
--- generated: 347f8ff3fa2f
+-- generated: c1b1e84ae5c5
 NS.RegisterNamedMob(20610, {
     name = "Talbuk Doe",
     subtitle = "Talbuk",
@@ -6370,7 +6262,6 @@ NS.RegisterNamedMob(20610, {
         { "Status", "Killable" },
     },
     summary = [=[Talbuk Does are talbuks found in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -6384,7 +6275,7 @@ NS.RegisterNamedMob(20610, {
 -- === END: 20610 ===
 
 -- === ENTRY: 18869 ===
--- generated: ecb94c161c4c
+-- generated: d12e71d1cf27
 NS.RegisterNamedMob(18869, {
     name = "Unstable Voidwraith",
     subtitle = "Voidwraith",
@@ -6398,7 +6289,6 @@ NS.RegisterNamedMob(18869, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Voidwraiths are voidwraiths found in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34302,
@@ -6421,7 +6311,7 @@ NS.RegisterNamedMob(18869, {
 -- === END: 18869 ===
 
 -- === ENTRY: 21335 ===
--- generated: bfa9491466f3
+-- generated: e88405168fbb
 NS.RegisterNamedMob(21335, {
     name = "Tentacle of Markaru",
     subtitle = "Tentacle",
@@ -6436,7 +6326,6 @@ NS.RegisterNamedMob(21335, {
     summary = [=[
         Tentacles of Markaru are occasionally spawned by the hydra Markaru in Eco-Dome Sutheron in the Netherstorm. They can hit you with a knockback effect.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36624,
@@ -6495,7 +6384,7 @@ NS.RegisterNamedMob(21331, {
 -- === END: 21331 ===
 
 -- === ENTRY: 21923 ===
--- generated: b8b6ef568c46
+-- generated: d7881d69ed97
 NS.RegisterNamedMob(21923, {
     name = "Terrorguard Protector",
     subtitle = "Terrorguard · Burning Legion",
@@ -6512,7 +6401,6 @@ NS.RegisterNamedMob(21923, {
     summary = [=[
         Terrorguard Protectors are terrorguards that can be found at Forge Base: Oblivion in the Netherstorm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -6533,7 +6421,7 @@ NS.RegisterNamedMob(21923, {
 -- === END: 21923 ===
 
 -- === ENTRY: 20727 ===
--- generated: 9522609a0311
+-- generated: 78db05adb9a0
 NS.RegisterNamedMob(20727, {
     name = "Captain Zovax",
     subtitle = "Ethereal",
@@ -6547,7 +6435,6 @@ NS.RegisterNamedMob(20727, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Zovax is an ethereal located in Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -6601,7 +6488,7 @@ NS.RegisterNamedMob(20785, {
 -- === END: 20785 ===
 
 -- === ENTRY: 18875 ===
--- generated: 52e6e5329eaa
+-- generated: 2042ef36a525
 NS.RegisterNamedMob(18875, {
     name = "Zaxxis Raider",
     subtitle = "Ethereal",
@@ -6615,7 +6502,6 @@ NS.RegisterNamedMob(18875, {
         { "Status", "Killable" },
     },
     summary = [=[Zaxxis Raiders are ethereals found southeast of Manaforge B'naar in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35922,
@@ -6635,7 +6521,7 @@ NS.RegisterNamedMob(18875, {
 -- === END: 18875 ===
 
 -- === ENTRY: 19642 ===
--- generated: 79326777f8ee
+-- generated: 2bd5594eacfb
 NS.RegisterNamedMob(19642, {
     name = "Zaxxis Stalker",
     subtitle = "Ethereal · Zaxxis",
@@ -6649,7 +6535,6 @@ NS.RegisterNamedMob(19642, {
         { "Location", "Netherstorm" },
     },
     summary = [=[Zaxxis Stalkers are ethereals found southeast of Manaforge B'naar in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -6672,7 +6557,7 @@ NS.RegisterNamedMob(19642, {
 -- === END: 19642 ===
 
 -- === ENTRY: 20404 ===
--- generated: 84bf4e79c6d4
+-- generated: 16bb191350cd
 NS.RegisterNamedMob(20404, {
     name = "Warp-Gate Engineer",
     subtitle = "Gan'arg · Burning Legion",
@@ -6687,7 +6572,6 @@ NS.RegisterNamedMob(20404, {
         { "Status", "Killable" },
     },
     summary = [=[Warp-Gate Engineers are gan'arg located in Invasion Point: Destroyer in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84867,
@@ -6725,7 +6609,7 @@ NS.RegisterNamedMob(20287, {
 -- === END: 20287 ===
 
 -- === ENTRY: 18859 ===
--- generated: 83c4877abe6c
+-- generated: 7826c5b54c69
 NS.RegisterNamedMob(18859, {
     name = "Wrath Priestess",
     subtitle = "Shivarra · Burning Legion",
@@ -6741,7 +6625,6 @@ NS.RegisterNamedMob(18859, {
     summary = [=[
         Wrath Priestesses are shivarra mobs that can be found at Forge Base: Gehenna in northern Netherstorm. They are servants of Sathal, whom Altruis the Sufferer has been hunting for some time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34017,
@@ -6774,7 +6657,7 @@ NS.RegisterNamedMob(18859, {
 -- === END: 18859 ===
 
 -- === ENTRY: 20516 ===
--- generated: c592257aa362
+-- generated: fb8b617c72c1
 NS.RegisterNamedMob(20516, {
     name = "Warp Monstrosity",
     subtitle = "Air elemental",
@@ -6788,7 +6671,6 @@ NS.RegisterNamedMob(20516, {
         { "Status", "Killable" },
     },
     summary = [=[Warp Monstrosities are air elementals that can be found in the northern Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -6811,7 +6693,7 @@ NS.RegisterNamedMob(20516, {
 -- === END: 20516 ===
 
 -- === ENTRY: 20929 ===
--- generated: 9263a4d05856
+-- generated: 3a6936ee93b7
 NS.RegisterNamedMob(20929, {
     name = "Wrath Lord",
     subtitle = "Wrathguard · Burning Legion",
@@ -6826,7 +6708,6 @@ NS.RegisterNamedMob(20929, {
         { "Status", "Killable" },
     },
     summary = [=[Wrath Lords are wrathguard that can be found at Socrethar's Seat in the Netherstorm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,

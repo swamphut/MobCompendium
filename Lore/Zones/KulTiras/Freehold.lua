@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 129526 ===
--- generated: b82bbc55ba00
+-- generated: ec53e5187fd1
 NS.RegisterNamedMob(129526, {
     name = "Bilge Rat Swabby",
     subtitle = "Hozen · Bilge Rats, Ookin tribe",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(129526, {
         { "Status", "Killable" },
     },
     summary = [=[Bilge Rat Swabbies are hozen located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274507,
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(129526, {
 -- === END: 129526 ===
 
 -- === ENTRY: 129600 ===
--- generated: 9dd73cc9915f
+-- generated: 00a2831d04fb
 NS.RegisterNamedMob(129600, {
     name = "Bilge Rat Brinescale",
     subtitle = "Saurok · Bilge Rats, Brinescale",
@@ -50,7 +49,6 @@ NS.RegisterNamedMob(129600, {
         { "Status", "Killable" },
     },
     summary = [=[Bilge Rat Brinescales are saurok of the Bilge Rats located in the Rum Quarter in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257784,
@@ -69,7 +67,7 @@ NS.RegisterNamedMob(129600, {
 -- === END: 129600 ===
 
 -- === ENTRY: 126848 ===
--- generated: c9a1a8c80f77
+-- generated: 0d1402906fee
 NS.RegisterNamedMob(126848, {
     name = "Council o' Captains",
     subtitle = "Blacktooth Brawlers, Bilge Rats, Cutwater Corsairs, Irontide Raiders",
@@ -84,7 +82,6 @@ NS.RegisterNamedMob(126848, {
     summary = [=[
         Council o' Captains (the Council of Captains) is the second boss of Freehold. This trio of bosses is a council encounter where they must be killed together.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blackout Barrel",
@@ -199,7 +196,7 @@ NS.RegisterNamedMob(126848, {
 -- === END: 126848 ===
 
 -- === ENTRY: 130896 ===
--- generated: 57000aa8b24c
+-- generated: 464478215785
 NS.RegisterNamedMob(130896, {
     name = "Blackout Barrel",
     subtitle = "Barrel",
@@ -215,7 +212,6 @@ NS.RegisterNamedMob(130896, {
     summary = [=[
         Blackout Barrels are barrels thrown by Captain Raoul during the Council o' Captains encounter in Freehold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258875,
@@ -229,7 +225,7 @@ NS.RegisterNamedMob(130896, {
 -- === END: 130896 ===
 
 -- === ENTRY: 129601 ===
--- generated: ee69d4db205d
+-- generated: eacb63e10c6f
 NS.RegisterNamedMob(129601, {
     name = "Cutwater Harpooner",
     subtitle = "Human · Cutwater Corsairs",
@@ -244,7 +240,6 @@ NS.RegisterNamedMob(129601, {
         { "Status", "Killable" },
     },
     summary = [=[Cutwater Harpooners are humans located at the Ring of Booty in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272412,
@@ -323,7 +318,7 @@ NS.RegisterNamedMob(129598, {
 -- === END: 129598 ===
 
 -- === ENTRY: 130011 ===
--- generated: 400a96137915
+-- generated: 4c9cfa324419
 NS.RegisterNamedMob(130011, {
     name = "Irontide Buccaneer",
     subtitle = "Human · Irontide Raiders",
@@ -338,7 +333,6 @@ NS.RegisterNamedMob(130011, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Buccaneers are humans located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257870,
@@ -372,7 +366,7 @@ NS.RegisterNamedMob(130522, {
 -- === END: 130522 ===
 
 -- === ENTRY: 126928 ===
--- generated: 8802592a2b6c
+-- generated: 43bf8c608230
 NS.RegisterNamedMob(126928, {
     name = "Irontide Corsair",
     subtitle = "Human · Irontide Raiders",
@@ -387,7 +381,6 @@ NS.RegisterNamedMob(126928, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Corsairs are humans located at Smuggler's Run in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257437,
@@ -406,7 +399,7 @@ NS.RegisterNamedMob(126928, {
 -- === END: 126928 ===
 
 -- === ENTRY: 129550 ===
--- generated: ec437312afc1
+-- generated: f313d807d4d8
 NS.RegisterNamedMob(129550, {
     name = "Bilge Rat Padfoot",
     subtitle = "Vulpera · Bilge Rats",
@@ -422,7 +415,6 @@ NS.RegisterNamedMob(129550, {
         { "Status", "Killable" },
     },
     summary = [=[Bilge Rat Padfeet are vulpera located in the Rum Quarter in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257775,
@@ -438,7 +430,7 @@ NS.RegisterNamedMob(129550, {
 -- === END: 129550 ===
 
 -- === ENTRY: 129559 ===
--- generated: 8bc5748794ed
+-- generated: 201904fa55b6
 NS.RegisterNamedMob(129559, {
     name = "Cutwater Duelist (Freehold)",
     subtitle = "Human · Cutwater Corsairs",
@@ -453,7 +445,6 @@ NS.RegisterNamedMob(129559, {
         { "Status", "Killable" },
     },
     summary = [=[Cutwater Duelists are humans located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274400,
@@ -469,7 +460,7 @@ NS.RegisterNamedMob(129559, {
 -- === END: 129559 ===
 
 -- === ENTRY: 129547 ===
--- generated: 9b4daae95b89
+-- generated: be6dfdd31218
 NS.RegisterNamedMob(129547, {
     name = "Blacktooth Knuckleduster (Freehold)",
     subtitle = "Human · Blacktooth Brawlers",
@@ -484,7 +475,6 @@ NS.RegisterNamedMob(129547, {
         { "Status", "Killable" },
     },
     summary = [=[Blacktooth Knuckledusters are humans located in the Rum Quarter in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266950,
@@ -507,7 +497,7 @@ NS.RegisterNamedMob(129547, {
 -- === END: 129547 ===
 
 -- === ENTRY: 129527 ===
--- generated: 577bd9039d5a
+-- generated: e1919474f794
 NS.RegisterNamedMob(129527, {
     name = "Bilge Rat Buccaneer",
     subtitle = "Hozen · Bilge Rats, Ookin tribe",
@@ -525,7 +515,6 @@ NS.RegisterNamedMob(129527, {
     summary = [=[
         Bilge Rat Buccaneers are hozen located in the Rum Quarter in Freehold and in the Upton Borough in the Siege of Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257756,
@@ -548,7 +537,7 @@ NS.RegisterNamedMob(129527, {
 -- === END: 129527 ===
 
 -- === ENTRY: 129529 ===
--- generated: 1fbd7b9f8d32
+-- generated: 679e1eecb5dc
 NS.RegisterNamedMob(129529, {
     name = "Blacktooth Scrapper (Freehold)",
     subtitle = "Dwarf · Blacktooth Brawlers",
@@ -563,7 +552,6 @@ NS.RegisterNamedMob(129529, {
         { "Status", "Killable" },
     },
     summary = [=[Blacktooth Scrappers are dwarves located in the Rum Quarter in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257741,
@@ -577,7 +565,7 @@ NS.RegisterNamedMob(129529, {
 -- === END: 129529 ===
 
 -- === ENTRY: 129788 ===
--- generated: bfca1c4a2614
+-- generated: 8c6ab2af7dd2
 NS.RegisterNamedMob(129788, {
     name = "Irontide Bonesaw",
     subtitle = "Human · Irontide Raiders",
@@ -592,7 +580,6 @@ NS.RegisterNamedMob(129788, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Bonesaws are humans located in Smuggler's Run in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258321,
@@ -616,7 +603,7 @@ NS.RegisterNamedMob(129788, {
 -- === END: 129788 ===
 
 -- === ENTRY: 129548 ===
--- generated: 4a087fd6d32d
+-- generated: 535b6c160096
 NS.RegisterNamedMob(129548, {
     name = "Blacktooth Brute (Freehold)",
     subtitle = "Human · Blacktooth Brawlers",
@@ -631,7 +618,6 @@ NS.RegisterNamedMob(129548, {
         { "Status", "Killable" },
     },
     summary = [=[Blacktooth Brutes are humans located in the Rum Quarter in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257747,
@@ -667,7 +653,7 @@ NS.RegisterNamedMob(127124, {
 -- === END: 127124 ===
 
 -- === ENTRY: 129599 ===
--- generated: ab2320f1a94d
+-- generated: 0935277cd4c6
 NS.RegisterNamedMob(129599, {
     name = "Cutwater Knife Juggler (Freehold)",
     subtitle = "Gnome · Cutwater Corsairs",
@@ -682,7 +668,6 @@ NS.RegisterNamedMob(129599, {
         { "Status", "Killable" },
     },
     summary = [=[Cutwater Knife Jugglers are gnomes located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272402,
@@ -696,7 +681,7 @@ NS.RegisterNamedMob(129599, {
 -- === END: 129599 ===
 
 -- === ENTRY: 127106 ===
--- generated: 57c11a2175ea
+-- generated: 246f3d346c95
 NS.RegisterNamedMob(127106, {
     name = "Irontide Officer (Freehold)",
     subtitle = "Human · Irontide Raiders",
@@ -711,7 +696,6 @@ NS.RegisterNamedMob(127106, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Officers are humans located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257908,
@@ -727,7 +711,7 @@ NS.RegisterNamedMob(127106, {
 -- === END: 127106 ===
 
 -- === ENTRY: 129359 ===
--- generated: 9dbf22bb749c
+-- generated: c7efc6ff8ef7
 NS.RegisterNamedMob(129359, {
     name = "Sawtooth Shark",
     subtitle = "Sawtooth shark",
@@ -740,7 +724,6 @@ NS.RegisterNamedMob(129359, {
         { "Location", "Freehold" },
     },
     summary = [=[Sawtooth Sharks are sawtooth sharks located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256552,
@@ -766,7 +749,7 @@ NS.RegisterNamedMob(129359, {
 -- === END: 129359 ===
 
 -- === ENTRY: 126918 ===
--- generated: 079e894d77fc
+-- generated: 5f82c67e01e6
 NS.RegisterNamedMob(126918, {
     name = "Irontide Crackshot",
     subtitle = "Human · Irontide Raiders",
@@ -781,7 +764,6 @@ NS.RegisterNamedMob(126918, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Crackshots are humans located in Smuggler's Run in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258672,
@@ -800,7 +782,7 @@ NS.RegisterNamedMob(126918, {
 -- === END: 126918 ===
 
 -- === ENTRY: 148716 ===
--- generated: dc1937413d8a
+-- generated: 1bc864c1bc0e
 NS.RegisterNamedMob(148716, {
     name = "Risen Soul",
     subtitle = "Soul",
@@ -814,7 +796,6 @@ NS.RegisterNamedMob(148716, {
         { "Location", "Various" },
     },
     summary = [=[Risen Souls are souls summoned in the Battle for Azeroth dungeons as part of the Bwonsamdi affix.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288388,
@@ -833,7 +814,7 @@ NS.RegisterNamedMob(148716, {
 -- === END: 148716 ===
 
 -- === ENTRY: 127111 ===
--- generated: 5ed0650613f7
+-- generated: 12301ccc0d85
 NS.RegisterNamedMob(127111, {
     name = "Irontide Oarsman",
     subtitle = "Human · Irontide Raiders",
@@ -848,7 +829,6 @@ NS.RegisterNamedMob(127111, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Oarsmen are humans located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258777,
@@ -883,7 +863,7 @@ NS.RegisterNamedMob(148892, {
 -- === END: 148892 ===
 
 -- === ENTRY: 128551 ===
--- generated: 7e4be4508e12
+-- generated: d8453a020bc7
 NS.RegisterNamedMob(128551, {
     name = "Irontide Mastiff (Freehold)",
     subtitle = "Mastiff · Irontide Raiders",
@@ -898,7 +878,6 @@ NS.RegisterNamedMob(128551, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Mastiffs are mastiffs located at Smuggler's Run in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257476,
@@ -917,7 +896,7 @@ NS.RegisterNamedMob(128551, {
 -- === END: 128551 ===
 
 -- === ENTRY: 129602 ===
--- generated: 56a44acb090d
+-- generated: 58f6742e3f64
 NS.RegisterNamedMob(129602, {
     name = "Irontide Enforcer (Freehold)",
     subtitle = "Human · Irontide Raiders",
@@ -932,7 +911,6 @@ NS.RegisterNamedMob(129602, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Enforcers are humans located at Smuggler's Run in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257426,
@@ -953,7 +931,7 @@ NS.RegisterNamedMob(129602, {
 -- === END: 129602 ===
 
 -- === ENTRY: 148894 ===
--- generated: e82d4acc34c8
+-- generated: 753c080bafa8
 NS.RegisterNamedMob(148894, {
     name = "Lost Soul (Bwonsamdi's Bargain)",
     subtitle = "Soul",
@@ -967,7 +945,6 @@ NS.RegisterNamedMob(148894, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Souls are souls summoned in the Battle for Azeroth dungeons as part of the Bwonsamdi affix.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288694,
@@ -983,7 +960,7 @@ NS.RegisterNamedMob(148894, {
 -- === END: 148894 ===
 
 -- === ENTRY: 130099 ===
--- generated: dd1f3f3b96ce
+-- generated: d630ff777b3a
 NS.RegisterNamedMob(130099, {
     name = "Ring of Booty",
     subtitle = "Named Creature",
@@ -994,7 +971,6 @@ NS.RegisterNamedMob(130099, {
         { "Status", "Defeatable" },
     },
     summary = [=[Ring of Booty is the third encounter of Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shark Tornado",
@@ -1117,7 +1093,7 @@ NS.RegisterNamedMob(126845, {
 -- === END: 126845 ===
 
 -- === ENTRY: 129758 ===
--- generated: f5931214cc26
+-- generated: b4f8c8b20036
 NS.RegisterNamedMob(129758, {
     name = "Irontide Grenadier",
     subtitle = "Human · Irontide Raiders",
@@ -1132,7 +1108,6 @@ NS.RegisterNamedMob(129758, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Grenadiers are humans located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257314,
@@ -1153,7 +1128,7 @@ NS.RegisterNamedMob(129758, {
 -- === END: 129758 ===
 
 -- === ENTRY: 133219 ===
--- generated: 7048e4abdacf
+-- generated: da34fdd4eb83
 NS.RegisterNamedMob(133219, {
     name = "Rummy Mancomb",
     subtitle = "Human",
@@ -1166,7 +1141,6 @@ NS.RegisterNamedMob(133219, {
         { "Location", "Freehold" },
     },
     summary = [=[Rummy Mancomb is a human located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265168,
@@ -1195,7 +1169,7 @@ NS.RegisterNamedMob(133219, {
 -- === END: 133219 ===
 
 -- === ENTRY: 130400 ===
--- generated: d63c55721f34
+-- generated: 23a53a4afa87
 NS.RegisterNamedMob(130400, {
     name = "Irontide Crusher (Freehold)",
     subtitle = "Ettin · Irontide Raiders",
@@ -1210,7 +1184,6 @@ NS.RegisterNamedMob(130400, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Crushers are ettins located at the Ring of Booty in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258181,
@@ -1229,7 +1202,7 @@ NS.RegisterNamedMob(130400, {
 -- === END: 130400 ===
 
 -- === ENTRY: 126919 ===
--- generated: fcdfead37f25
+-- generated: 0e74b3d51c42
 NS.RegisterNamedMob(126919, {
     name = "Irontide Stormcaller",
     subtitle = "Human · Irontide Raiders",
@@ -1244,7 +1217,6 @@ NS.RegisterNamedMob(126919, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Stormcallers are humans located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259092,
@@ -1287,7 +1259,7 @@ NS.RegisterNamedMob(126847, {
 -- === END: 126847 ===
 
 -- === ENTRY: 130012 ===
--- generated: 7db81094a559
+-- generated: f04a02016574
 NS.RegisterNamedMob(130012, {
     name = "Irontide Ravager",
     subtitle = "Human · Irontide Raiders",
@@ -1302,7 +1274,6 @@ NS.RegisterNamedMob(130012, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Ravagers are humans located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257899,
@@ -1316,7 +1287,7 @@ NS.RegisterNamedMob(130012, {
 -- === END: 130012 ===
 
 -- === ENTRY: 135353 ===
--- generated: 8294bd589dfb
+-- generated: 0caaaabe192e
 NS.RegisterNamedMob(135353, {
     name = "Veteran Man O' War",
     subtitle = "Helsquid · Irontide Raiders",
@@ -1331,7 +1302,6 @@ NS.RegisterNamedMob(135353, {
         { "Status", "Killable" },
     },
     summary = [=[The Veteran Man O' War is a helsquid located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265799,
@@ -1358,7 +1328,7 @@ NS.RegisterNamedMob(135353, {
 -- === END: 135353 ===
 
 -- === ENTRY: 135050 ===
--- generated: 91678040698e
+-- generated: 722326a1ae8a
 NS.RegisterNamedMob(135050, {
     name = "Dread Captain Vandegrim",
     subtitle = "Human",
@@ -1372,7 +1342,6 @@ NS.RegisterNamedMob(135050, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Captain Vandegrim is a human ghost located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265365,
@@ -1406,7 +1375,7 @@ NS.RegisterNamedMob(135050, {
 -- === END: 135050 ===
 
 -- === ENTRY: 126969 ===
--- generated: 5cf1349e8cd1
+-- generated: e07cd1d07f23
 NS.RegisterNamedMob(126969, {
     name = "Trothak",
     subtitle = "Ogre",
@@ -1424,7 +1393,6 @@ NS.RegisterNamedMob(126969, {
 
         He has a sawfish shark tied to one arm and a hammerhead shark to his other arm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256363,
@@ -1456,7 +1424,7 @@ NS.RegisterNamedMob(126969, {
 -- === END: 126969 ===
 
 -- === ENTRY: 130024 ===
--- generated: a06cbc516e35
+-- generated: 94f8fff3333d
 NS.RegisterNamedMob(130024, {
     name = "Soggy Shiprat",
     subtitle = "Rat",
@@ -1470,7 +1438,6 @@ NS.RegisterNamedMob(130024, {
         { "Status", "Killable" },
     },
     summary = [=[Soggy Shiprats are rats located in Freehold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257476,
@@ -1489,7 +1456,7 @@ NS.RegisterNamedMob(130024, {
 -- === END: 130024 ===
 
 -- === ENTRY: 129699 ===
--- generated: 2fb0396d3771
+-- generated: fceace8abdb7
 NS.RegisterNamedMob(129699, {
     name = "Ludwig Von Tortollan",
     subtitle = "Tortollan",
@@ -1505,7 +1472,6 @@ NS.RegisterNamedMob(129699, {
     summary = [=[
         Ludwig Von Tortollan is a tortollan fighting in the Ring of Booty in Freehold. He is part of the Ring of Booty encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257904,
@@ -1545,7 +1511,7 @@ NS.RegisterNamedMob(148893, {
 -- === END: 148893 ===
 
 -- === ENTRY: 130404 ===
--- generated: db4dee4dda06
+-- generated: d8b3a0a25a83
 NS.RegisterNamedMob(130404, {
     name = "Vermin Trapper",
     subtitle = "Vulpera · Bilge Rats",
@@ -1560,7 +1526,6 @@ NS.RegisterNamedMob(130404, {
         { "Status", "Killable" },
     },
     summary = [=[Vermin Trappers are vulpera located in Freehold. They are riding ratstallions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274383,

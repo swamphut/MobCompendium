@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 80700 ===
--- generated: a9b30d2da8e0
+-- generated: f66b046bbd21
 NS.RegisterNamedMob(80700, {
     name = "Beremus the Overgrowth",
     subtitle = "Genesaur · Primals",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(80700, {
     summary = [=[
         Beremus the Overgrowth is a genesaur located at the Fertile Ground in Gorgrond. It fights Sor the Eradicator.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173138,
@@ -64,7 +63,7 @@ NS.RegisterNamedMob(80700, {
 -- === END: 80700 ===
 
 -- === ENTRY: 80898 ===
--- generated: 1483e1daedd2
+-- generated: 34eb2d8d59cc
 NS.RegisterNamedMob(80898, {
     name = "Aggressive Growth",
     subtitle = "Vine",
@@ -81,7 +80,6 @@ NS.RegisterNamedMob(80898, {
     summary = [=[
         Aggressive Growth is a vine located at Naielle's Watch in Gorgrond. It holds Thaelin Darkanvil captive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169567,
@@ -100,7 +98,7 @@ NS.RegisterNamedMob(80898, {
 -- === END: 80898 ===
 
 -- === ENTRY: 78257 ===
--- generated: b72fe72a3dae
+-- generated: 8473099ee283
 NS.RegisterNamedMob(78257, {
     name = "Abyssal Earthwarden",
     subtitle = "Earth fury",
@@ -114,7 +112,6 @@ NS.RegisterNamedMob(78257, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Earthwarden is an earth fury located in Cragplume Cauldron in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160432,
@@ -158,7 +155,7 @@ NS.RegisterNamedMob(85907, {
 -- === END: 85907 ===
 
 -- === ENTRY: 81748 ===
--- generated: ee676b2576ca
+-- generated: 059ed1f164d3
 NS.RegisterNamedMob(81748, {
     name = "Ashripper",
     subtitle = "Saberon · Steamscar tribe",
@@ -173,7 +170,6 @@ NS.RegisterNamedMob(81748, {
         { "Status", "Killable" },
     },
     summary = [=[Ashripper is the saberon leader of the Steamscar tribe located in Steamscar Rise in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79878,
@@ -227,7 +223,7 @@ NS.RegisterNamedMob(88986, {
 -- === END: 88986 ===
 
 -- === ENTRY: 88672 ===
--- generated: 83469939f458
+-- generated: fa2b5593b74f
 NS.RegisterNamedMob(88672, {
     name = "Hunter Bal'ra",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -242,7 +238,6 @@ NS.RegisterNamedMob(88672, {
         { "Status", "Killable" },
     },
     summary = [=[Hunter Bal'ra is an orc located at the Everbloom Wilds in Gorgrond. Her pet is Spike.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177644,
@@ -271,7 +266,7 @@ NS.RegisterNamedMob(88672, {
 -- === END: 88672 ===
 
 -- === ENTRY: 75207 ===
--- generated: 6a9cf1cd8d7f
+-- generated: 104b7414b1fa
 NS.RegisterNamedMob(75207, {
     name = "Biolante",
     subtitle = "Mandragora",
@@ -285,7 +280,6 @@ NS.RegisterNamedMob(75207, {
         { "Status", "Killable" },
     },
     summary = [=[Biolante is a mandragora located in Iyun Weald in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161485,
@@ -335,7 +329,7 @@ NS.RegisterNamedMob(75207, {
 -- === END: 75207 ===
 
 -- === ENTRY: 86268 ===
--- generated: ee5c550739c5
+-- generated: 85570549c640
 NS.RegisterNamedMob(86268, {
     name = "Alkali",
     subtitle = "Lasher · Primals",
@@ -350,7 +344,6 @@ NS.RegisterNamedMob(86268, {
         { "Status", "Killable" },
     },
     summary = [=[Alkali is a lasher located around the Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177647,
@@ -377,7 +370,7 @@ NS.RegisterNamedMob(86268, {
 -- === END: 86268 ===
 
 -- === ENTRY: 88509 ===
--- generated: 1d78ccf9cd92
+-- generated: d5a2cbf6be1e
 NS.RegisterNamedMob(88509, {
     name = "Blackrock Flamecaster",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -395,7 +388,6 @@ NS.RegisterNamedMob(88509, {
     summary = [=[
         Blackrock Flamecasters are orcs located at the entrance to The Pit and in the Iron Approach in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162105,
@@ -440,7 +432,7 @@ NS.RegisterNamedMob(88997, {
 -- === END: 88997 ===
 
 -- === ENTRY: 87529 ===
--- generated: 9cffb167ffa7
+-- generated: 000208730f24
 NS.RegisterNamedMob(87529, {
     name = "Acidspine Gnawers",
     subtitle = "Goren",
@@ -454,7 +446,6 @@ NS.RegisterNamedMob(87529, {
         { "Status", "Killable" },
     },
     summary = [=[Acidspine Gnawers are goren summoned by Skothwa in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158807,
@@ -468,7 +459,7 @@ NS.RegisterNamedMob(87529, {
 -- === END: 87529 ===
 
 -- === ENTRY: 79416 ===
--- generated: 770312b0b290
+-- generated: 1ff2bf1d8e01
 NS.RegisterNamedMob(79416, {
     name = "Acidtooth Devourer",
     subtitle = "Goren",
@@ -482,7 +473,6 @@ NS.RegisterNamedMob(79416, {
         { "Status", "Killable" },
     },
     summary = [=[Acidtooth Devourers are goren located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -514,7 +504,7 @@ NS.RegisterNamedMob(79416, {
 -- === END: 79416 ===
 
 -- === ENTRY: 76473 ===
--- generated: d38101d4b598
+-- generated: 0155ae7ff18b
 NS.RegisterNamedMob(76473, {
     name = "Mother Araneae",
     subtitle = "Spider",
@@ -528,7 +518,6 @@ NS.RegisterNamedMob(76473, {
         { "Status", "Killable" },
     },
     summary = [=[Mother Araneae is found inside Darksting Cave in southeastern Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168892,
@@ -601,7 +590,7 @@ NS.RegisterNamedMob(82085, {
 -- === END: 82085 ===
 
 -- === ENTRY: 86257 ===
--- generated: e3e2bd59f533
+-- generated: c524e562a58a
 NS.RegisterNamedMob(86257, {
     name = "Basten",
     subtitle = "Botani · Primals",
@@ -616,7 +605,6 @@ NS.RegisterNamedMob(86257, {
         { "Status", "Killable" },
     },
     summary = [=[Basten is a botani located at the Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176264,
@@ -644,7 +632,7 @@ NS.RegisterNamedMob(86257, {
 -- === END: 86257 ===
 
 -- === ENTRY: 79439 ===
--- generated: a0144b14c57a
+-- generated: 4029f4fb7193
 NS.RegisterNamedMob(79439, {
     name = "Acidtooth Corroder",
     subtitle = "Goren",
@@ -658,7 +646,6 @@ NS.RegisterNamedMob(79439, {
         { "Status", "Killable" },
     },
     summary = [=[Acidtooth Corroders are goren located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -686,7 +673,7 @@ NS.RegisterNamedMob(79439, {
 -- === END: 79439 ===
 
 -- === ENTRY: 87626 ===
--- generated: e1eb121d95a5
+-- generated: c9a5da098665
 NS.RegisterNamedMob(87626, {
     name = "Acanthus",
     subtitle = "Infested · Primals",
@@ -701,7 +688,6 @@ NS.RegisterNamedMob(87626, {
         { "Status", "Killable" },
     },
     summary = [=[Acanthus is an infested located at the Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177144,
@@ -778,7 +764,7 @@ NS.RegisterNamedMob(85209, {
 -- === END: 85209 ===
 
 -- === ENTRY: 80752 ===
--- generated: 46f50803983e
+-- generated: 74b57affa53e
 NS.RegisterNamedMob(80752, {
     name = "Blooming Mandragora",
     subtitle = "Mandragora",
@@ -795,7 +781,6 @@ NS.RegisterNamedMob(80752, {
     summary = [=[
         Blooming Mandragoras are mandragoras located in alternate Shadowmoon Valley in Deeproot in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161533,
@@ -862,7 +847,7 @@ NS.RegisterNamedMob(81548, {
 -- === END: 81548 ===
 
 -- === ENTRY: 86267 ===
--- generated: 1615c541f772
+-- generated: befbfc8eb57d
 NS.RegisterNamedMob(86267, {
     name = "Brine Lasher",
     subtitle = "Lasher",
@@ -876,7 +861,6 @@ NS.RegisterNamedMob(86267, {
         { "Status", "Killable" },
     },
     summary = [=[Brine Lashers are lashers located in Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177185,
@@ -894,7 +878,7 @@ NS.RegisterNamedMob(86267, {
 -- === END: 86267 ===
 
 -- === ENTRY: 81206 ===
--- generated: c77c0aafdfa1
+-- generated: 5d58632706a1
 NS.RegisterNamedMob(81206, {
     name = "Boneyard Gorger",
     subtitle = "Goren",
@@ -908,7 +892,6 @@ NS.RegisterNamedMob(81206, {
         { "Status", "Killable" },
     },
     summary = [=[Boneyard Gorgers are goren located in Drywind Gorge in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrosive Bite",
@@ -935,7 +918,7 @@ NS.RegisterNamedMob(81206, {
 -- === END: 81206 ===
 
 -- === ENTRY: 81631 ===
--- generated: 25d6344cd8c2
+-- generated: 09c5537cb5aa
 NS.RegisterNamedMob(81631, {
     name = "Botani Grovetender",
     subtitle = "Botani · Primals",
@@ -950,7 +933,6 @@ NS.RegisterNamedMob(81631, {
         { "Status", "Killable" },
     },
     summary = [=[Botani Grovetenders are botani located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Leaf Blast",
@@ -986,7 +968,7 @@ NS.RegisterNamedMob(81631, {
 -- === END: 81631 ===
 
 -- === ENTRY: 81518 ===
--- generated: fcb72531bff1
+-- generated: ec1c6e07e160
 NS.RegisterNamedMob(81518, {
     name = "Boneyard Tunneler",
     subtitle = "Goren",
@@ -1001,7 +983,6 @@ NS.RegisterNamedMob(81518, {
         { "Status", "Killable" },
     },
     summary = [=[Boneyard Tunnelers are goren located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -1023,7 +1004,7 @@ NS.RegisterNamedMob(81518, {
 -- === END: 81518 ===
 
 -- === ENTRY: 86581 ===
--- generated: 4a37f0b51b54
+-- generated: 37ff2f880a8b
 NS.RegisterNamedMob(86581, {
     name = "Botani Roottender",
     subtitle = "Botani",
@@ -1037,7 +1018,6 @@ NS.RegisterNamedMob(86581, {
         { "Status", "Killable" },
     },
     summary = [=[Botani Roottenders are botani located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172714,
@@ -1056,7 +1036,7 @@ NS.RegisterNamedMob(86581, {
 -- === END: 86581 ===
 
 -- === ENTRY: 81630 ===
--- generated: 6a0b73ce1e8a
+-- generated: 10d336a2e3da
 NS.RegisterNamedMob(81630, {
     name = "Bloom Defender",
     subtitle = "Draenor ancient",
@@ -1070,7 +1050,6 @@ NS.RegisterNamedMob(81630, {
         { "Status", "Killable" },
     },
     summary = [=[Bloom Defenders are Draenor ancients located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165851,
@@ -1097,7 +1076,7 @@ NS.RegisterNamedMob(81630, {
 -- === END: 81630 ===
 
 -- === ENTRY: 81246 ===
--- generated: ffb4e9f1c70c
+-- generated: d3102615e6cb
 NS.RegisterNamedMob(81246, {
     name = "Canyon Boulderbreaker",
     subtitle = "Gronn",
@@ -1113,7 +1092,6 @@ NS.RegisterNamedMob(81246, {
     summary = [=[
         The Canyon Boulderbreakers are found in the Valley of Destruction in Gorgrond. They come in red and brown variations. Two were captured by the Grom'kar and kept in submission at the Grom'kar Gulch. One was killed and left at the entrance to a cave in the Gronn Canyon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172781,
@@ -1136,7 +1114,7 @@ NS.RegisterNamedMob(81246, {
 -- === END: 81246 ===
 
 -- === ENTRY: 81043 ===
--- generated: de2fba3fb5f0
+-- generated: 9c96be9af463
 NS.RegisterNamedMob(81043, {
     name = "Borogahn",
     subtitle = "Ogron",
@@ -1150,7 +1128,6 @@ NS.RegisterNamedMob(81043, {
         { "Status", "Killable" },
     },
     summary = [=[Borogahn is an ogron located in the Fissure of Fury in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165925,
@@ -1180,7 +1157,7 @@ NS.RegisterNamedMob(81043, {
 -- === END: 81043 ===
 
 -- === ENTRY: 86261 ===
--- generated: a1a61aec1cd5
+-- generated: a534cda8ab88
 NS.RegisterNamedMob(86261, {
     name = "Botani Vine-Weaver",
     subtitle = "Botani",
@@ -1194,7 +1171,6 @@ NS.RegisterNamedMob(86261, {
         { "Status", "Killable" },
     },
     summary = [=[Botani Vine-Weavers are botani located in Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176261,
@@ -1217,7 +1193,7 @@ NS.RegisterNamedMob(86261, {
 -- === END: 86261 ===
 
 -- === ENTRY: 86574 ===
--- generated: a261846f0eb1
+-- generated: 660715f01ce7
 NS.RegisterNamedMob(86574, {
     name = "Inventor Blammo",
     subtitle = "Goblin · Iron Horde",
@@ -1232,7 +1208,6 @@ NS.RegisterNamedMob(86574, {
         { "Status", "Killable" },
     },
     summary = [=[Inventor Blammo is a goblin located at The Pit in Gorgrond. She is riding Bomb-o.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173643,
@@ -1272,7 +1247,7 @@ NS.RegisterNamedMob(86574, {
 -- === END: 86574 ===
 
 -- === ENTRY: 82311 ===
--- generated: 3b8c8835353a
+-- generated: c5b015654e97
 NS.RegisterNamedMob(82311, {
     name = "Char the Burning",
     subtitle = "Draenor ancient",
@@ -1288,7 +1263,6 @@ NS.RegisterNamedMob(82311, {
     summary = [=[
         Char the Burning is a Draenor ancient found engaged in combat with several Grom'kar Pyros in Steamburst Cauldron in Gorgrond. Loot Char's corpse for Char's Smoldering Fist and 10-20 Garrison Resources.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175308,
@@ -1331,7 +1305,7 @@ NS.RegisterNamedMob(81575, {
 -- === END: 81575 ===
 
 -- === ENTRY: 81254 ===
--- generated: 24a6507ce90d
+-- generated: 89dce2df3690
 NS.RegisterNamedMob(81254, {
     name = "Captain Brak",
     subtitle = "Orc · Grom'kar, alternate Blackrock clan, Iron Horde",
@@ -1346,7 +1320,6 @@ NS.RegisterNamedMob(81254, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Brak is an orc found at Grom'kar Gulch in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174529,
@@ -1376,7 +1349,7 @@ NS.RegisterNamedMob(81254, {
 -- === END: 81254 ===
 
 -- === ENTRY: 90189 ===
--- generated: 4615e9cd1d0e
+-- generated: fb8855a4a0cc
 NS.RegisterNamedMob(90189, {
     name = "Foreman Bruntza",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -1391,7 +1364,6 @@ NS.RegisterNamedMob(90189, {
         { "Status", "Killable" },
     },
     summary = [=[Foreman Bruntza is an orc located at the Iron Docks in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180100,
@@ -1458,7 +1430,7 @@ NS.RegisterNamedMob(79621, {
 -- === END: 79621 ===
 
 -- === ENTRY: 80696 ===
--- generated: f93d7cedc843
+-- generated: 06114eeb9378
 NS.RegisterNamedMob(80696, {
     name = "Botani Greensworn",
     subtitle = "Botani",
@@ -1473,7 +1445,6 @@ NS.RegisterNamedMob(80696, {
         { "Status", "Killable" },
     },
     summary = [=[Botani Greensworn are botani located in Affliction Ridge in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172714,
@@ -1500,7 +1471,7 @@ NS.RegisterNamedMob(80696, {
 -- === END: 80696 ===
 
 -- === ENTRY: 78197 ===
--- generated: fec2ebb24ab3
+-- generated: 77e420917327
 NS.RegisterNamedMob(78197, {
     name = "Blackrock Guard (Gorgrond)",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -1515,7 +1486,6 @@ NS.RegisterNamedMob(78197, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Guards are orcs found at Gorgorek's Fall and Rooter's Pass in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158198,
@@ -1593,7 +1563,7 @@ NS.RegisterNamedMob(81721, {
 -- === END: 81721 ===
 
 -- === ENTRY: 86566 ===
--- generated: ea7a0cbc6903
+-- generated: b4dd2a74400a
 NS.RegisterNamedMob(86566, {
     name = "Defector Dazgo",
     subtitle = "Sand troll · Iron Horde",
@@ -1608,7 +1578,6 @@ NS.RegisterNamedMob(86566, {
         { "Status", "Killable" },
     },
     summary = [=[Defector Dazgo is a sand troll rare elite found in the Pit in northern Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173239,
@@ -1634,7 +1603,7 @@ NS.RegisterNamedMob(86566, {
 -- === END: 86566 ===
 
 -- === ENTRY: 82109 ===
--- generated: e28ec6b597e5
+-- generated: 1f6042a541ba
 NS.RegisterNamedMob(82109, {
     name = "Dominated Gronnling (Gorgrond)",
     subtitle = "Gronnling · Iron Horde",
@@ -1649,7 +1618,6 @@ NS.RegisterNamedMob(82109, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Gronnlings are gronnlings found in Grom'kar Gulch in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165230,
@@ -1667,7 +1635,7 @@ NS.RegisterNamedMob(82109, {
 -- === END: 82109 ===
 
 -- === ENTRY: 84391 ===
--- generated: 44661fab73b2
+-- generated: ba6af9078625
 NS.RegisterNamedMob(84391, {
     name = "Crimson Mandragora",
     subtitle = "Mandragora",
@@ -1681,7 +1649,6 @@ NS.RegisterNamedMob(84391, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Mandragoras are mandragoras located at Naielle's Watch in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161533,
@@ -1713,7 +1680,7 @@ NS.RegisterNamedMob(84391, {
 -- === END: 84391 ===
 
 -- === ENTRY: 85538 ===
--- generated: d132934ce660
+-- generated: f5eb43c938d9
 NS.RegisterNamedMob(85538, {
     name = "Creeping Vine",
     subtitle = "Vine",
@@ -1728,7 +1695,6 @@ NS.RegisterNamedMob(85538, {
         { "Status", "Killable" },
     },
     summary = [=[Creeping Vines are vines located in Affliction Ridge in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172728,
@@ -1796,7 +1762,7 @@ NS.RegisterNamedMob(85565, {
 -- === END: 85565 ===
 
 -- === ENTRY: 82058 ===
--- generated: 324955f3b3fa
+-- generated: 156a044fce59
 NS.RegisterNamedMob(82058, {
     name = "Depthroot",
     subtitle = "Draenor ancient · Primals",
@@ -1811,7 +1777,6 @@ NS.RegisterNamedMob(82058, {
         { "Status", "Killable" },
     },
     summary = [=[Depthroot is a rare draenor ancient located at the Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165851,
@@ -1850,7 +1815,7 @@ NS.RegisterNamedMob(82058, {
 -- === END: 82058 ===
 
 -- === ENTRY: 87258 ===
--- generated: 1b99dc140538
+-- generated: 95380aec69bd
 NS.RegisterNamedMob(87258, {
     name = "Clearwater Protector",
     subtitle = "Lobstrok · Clearwater",
@@ -1865,7 +1830,6 @@ NS.RegisterNamedMob(87258, {
         { "Status", "Killable" },
     },
     summary = [=[Clearwater Protectors are lobstrok located in Orunai Coast in Talador and Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79927,
@@ -1927,7 +1891,7 @@ NS.RegisterNamedMob(87485, {
 -- === END: 87485 ===
 
 -- === ENTRY: 81529 ===
--- generated: cbfe429cb4ca
+-- generated: 51b7bde9bda4
 NS.RegisterNamedMob(81529, {
     name = "Dessicus of the Dead Pools",
     subtitle = "Water elemental",
@@ -1945,7 +1909,6 @@ NS.RegisterNamedMob(81529, {
 
         Killing Dessicus is one of the criteria for Gorgrond Monster Hunter. He drops Globe of Dead Water, which starts Trophy of Glory: Dessicus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170874,
@@ -1980,7 +1943,7 @@ NS.RegisterNamedMob(81529, {
 -- === END: 81529 ===
 
 -- === ENTRY: 87282 ===
--- generated: 446ea5f542a9
+-- generated: ff4c00bf4bff
 NS.RegisterNamedMob(87282, {
     name = "Clearwater Tempest",
     subtitle = "Lobstrok · Clearwater",
@@ -1995,7 +1958,6 @@ NS.RegisterNamedMob(87282, {
         { "Status", "Killable" },
     },
     summary = [=[Clearwater Tempests are lobstrok located in Orunai Coast in Talador and Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37054,
@@ -2014,7 +1976,7 @@ NS.RegisterNamedMob(87282, {
 -- === END: 87282 ===
 
 -- === ENTRY: 77602 ===
--- generated: a6eece812d1f
+-- generated: 8ac64157bbc3
 NS.RegisterNamedMob(77602, {
     name = "Darksting Venom",
     subtitle = "Spider",
@@ -2028,7 +1990,6 @@ NS.RegisterNamedMob(77602, {
         { "Location", "Gorgrond" },
     },
     summary = [=[Darksting Venoms are spiders located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154447,
@@ -2042,7 +2003,7 @@ NS.RegisterNamedMob(77602, {
 -- === END: 77602 ===
 
 -- === ENTRY: 78259 ===
--- generated: f7c024641a8f
+-- generated: 0239552548a0
 NS.RegisterNamedMob(78259, {
     name = "Crude Slime",
     subtitle = "Ooze",
@@ -2056,7 +2017,6 @@ NS.RegisterNamedMob(78259, {
         { "Status", "Killable" },
     },
     summary = [=[Crude Slimes are oozelings located next to King Slime in the Cragplume Cauldron in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160343,
@@ -2098,7 +2058,7 @@ NS.RegisterNamedMob(83405, {
 -- === END: 83405 ===
 
 -- === ENTRY: 85516 ===
--- generated: 0e297e77614d
+-- generated: cd0c16dcb454
 NS.RegisterNamedMob(85516, {
     name = "Cliffscar Ravager",
     subtitle = "Ravager",
@@ -2114,7 +2074,6 @@ NS.RegisterNamedMob(85516, {
     summary = [=[
         Cliffscar Ravagers are ravagers found at the Gronn Canyon in Gorgrond. They fight nearby Gorge Rylaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162951,
@@ -2159,7 +2118,7 @@ NS.RegisterNamedMob(78282, {
 -- === END: 78282 ===
 
 -- === ENTRY: 87437 ===
--- generated: 1f81e6a61116
+-- generated: 66a7df402577
 NS.RegisterNamedMob(87437, {
     name = "Drov the Ruiner",
     subtitle = "Magnaron",
@@ -2178,7 +2137,6 @@ NS.RegisterNamedMob(87437, {
 
         As a world boss, Drov starts spawning the week of December 2, 2014 after the weekly maintenance. Either Drov or Tarlna the Ageless will spawn each week in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Colossal Slam",
@@ -2277,7 +2235,7 @@ NS.RegisterNamedMob(87437, {
 -- === END: 87437 ===
 
 -- === ENTRY: 91596 ===
--- generated: 5f22131bc55b
+-- generated: 78499932b452
 NS.RegisterNamedMob(91596, {
     name = "Felsworn Prophet",
     subtitle = "Orc · Iron Horde, alternate Shadow Council",
@@ -2292,7 +2250,6 @@ NS.RegisterNamedMob(91596, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Prophets are orcs found in the Iron Docks in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51287,
@@ -2361,7 +2318,7 @@ NS.RegisterNamedMob(91596, {
 -- === END: 91596 ===
 
 -- === ENTRY: 78256 ===
--- generated: 49569f250d24
+-- generated: 01ebfd4af453
 NS.RegisterNamedMob(78256, {
     name = "Dryback Devourer",
     subtitle = "Goren",
@@ -2375,7 +2332,6 @@ NS.RegisterNamedMob(78256, {
         { "Status", "Killable" },
     },
     summary = [=[Dryback Devourers are goren located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -2418,7 +2374,7 @@ NS.RegisterNamedMob(83829, {
 -- === END: 83829 ===
 
 -- === ENTRY: 81729 ===
--- generated: 3ceadef42a87
+-- generated: 1170aef1fc3a
 NS.RegisterNamedMob(81729, {
     name = "Enraged Gembiter",
     subtitle = "Goren",
@@ -2433,7 +2389,6 @@ NS.RegisterNamedMob(81729, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Gembiters are goren located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -2457,7 +2412,7 @@ NS.RegisterNamedMob(81729, {
 -- === END: 81729 ===
 
 -- === ENTRY: 86439 ===
--- generated: d5de64257f80
+-- generated: b0af641a97be
 NS.RegisterNamedMob(86439, {
     name = "Earthen Fury",
     subtitle = "Earth fury",
@@ -2471,7 +2426,6 @@ NS.RegisterNamedMob(86439, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Furies are earth furies located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167164,
@@ -2485,7 +2439,7 @@ NS.RegisterNamedMob(86439, {
 -- === END: 86439 ===
 
 -- === ENTRY: 91601 ===
--- generated: da888de8de64
+-- generated: fce58fc57d89
 NS.RegisterNamedMob(91601, {
     name = "Felsworn Soulpriest",
     subtitle = "Orc · Iron Horde, alternate Shadow Council",
@@ -2501,7 +2455,6 @@ NS.RegisterNamedMob(91601, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Soulpriests are orcs found throughout the Iron Docks in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183886,
@@ -2565,7 +2518,7 @@ NS.RegisterNamedMob(91601, {
 -- === END: 91601 ===
 
 -- === ENTRY: 86264 ===
--- generated: 68afa114f773
+-- generated: 83eedae9d88e
 NS.RegisterNamedMob(86264, {
     name = "Everbloom Wasp",
     subtitle = "Dragonfly",
@@ -2579,7 +2532,6 @@ NS.RegisterNamedMob(86264, {
         { "Status", "Killable" },
     },
     summary = [=[Everbloom Wasps are ravager wasps located in Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177576,
@@ -2660,7 +2612,7 @@ NS.RegisterNamedMob(88261, {
 -- === END: 88261 ===
 
 -- === ENTRY: 83449 ===
--- generated: a8dc5c5aac48
+-- generated: 7456c76ad565
 NS.RegisterNamedMob(83449, {
     name = "Frenzied Forager",
     subtitle = "Podling",
@@ -2674,7 +2626,6 @@ NS.RegisterNamedMob(83449, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Foragers are podlings located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166605,
@@ -2716,7 +2667,7 @@ NS.RegisterNamedMob(85250, {
 -- === END: 85250 ===
 
 -- === ENTRY: 88394 ===
--- generated: 93954c55d4a5
+-- generated: d5e0e6b7dbd6
 NS.RegisterNamedMob(88394, {
     name = "Enthralled Mutant",
     subtitle = "Infested",
@@ -2733,7 +2684,6 @@ NS.RegisterNamedMob(88394, {
     summary = [=[
         Enthralled Mutants are infested located in Gorgrond. They also appear during the invasions of the Frostwall and Lunarfall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177336,
@@ -2751,7 +2701,7 @@ NS.RegisterNamedMob(88394, {
 -- === END: 88394 ===
 
 -- === ENTRY: 78255 ===
--- generated: 3487996c51f4
+-- generated: 14884f82701f
 NS.RegisterNamedMob(78255, {
     name = "Dryback Acidroller",
     subtitle = "Goren",
@@ -2765,7 +2715,6 @@ NS.RegisterNamedMob(78255, {
         { "Status", "Killable" },
     },
     summary = [=[Dryback Acidrollers are goren located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160256,
@@ -2812,7 +2761,7 @@ NS.RegisterNamedMob(84153, {
 -- === END: 84153 ===
 
 -- === ENTRY: 81540 ===
--- generated: 084aaaaeabd6
+-- generated: 7ad2a8060540
 NS.RegisterNamedMob(81540, {
     name = "Erosian the Violent",
     subtitle = "Steam elemental",
@@ -2826,7 +2775,6 @@ NS.RegisterNamedMob(81540, {
         { "Status", "Killable" },
     },
     summary = [=[Erosian the Violent is a steam elemental located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Exsteaminate",
@@ -2884,7 +2832,7 @@ NS.RegisterNamedMob(82284, {
 -- === END: 82284 ===
 
 -- === ENTRY: 86571 ===
--- generated: fec5402e698c
+-- generated: bac1ac028883
 NS.RegisterNamedMob(86571, {
     name = "Durp the Hated",
     subtitle = "Gronn",
@@ -2898,7 +2846,6 @@ NS.RegisterNamedMob(86571, {
         { "Status", "Killable" },
     },
     summary = [=[Durp the Hated is a gronn located at The Pit in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173585,
@@ -2930,7 +2877,7 @@ NS.RegisterNamedMob(86571, {
 -- === END: 86571 ===
 
 -- === ENTRY: 81207 ===
--- generated: dd1d5f57a170
+-- generated: 389e522a82ca
 NS.RegisterNamedMob(81207, {
     name = "Drywind Bonepicker",
     subtitle = "Gronnling",
@@ -2944,7 +2891,6 @@ NS.RegisterNamedMob(81207, {
         { "Status", "Killable" },
     },
     summary = [=[Drywind Bonepickers are gronnlings located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -2976,7 +2922,7 @@ NS.RegisterNamedMob(81207, {
 -- === END: 81207 ===
 
 -- === ENTRY: 89019 ===
--- generated: f53bf99155f4
+-- generated: 5dfcc35ce3b4
 NS.RegisterNamedMob(89019, {
     name = "Everbloom Shaper",
     subtitle = "Botani",
@@ -2990,7 +2936,6 @@ NS.RegisterNamedMob(89019, {
         { "Status", "Killable" },
     },
     summary = [=[Everbloom Shapers are botani located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178118,
@@ -3015,7 +2960,7 @@ NS.RegisterNamedMob(89019, {
 -- === END: 89019 ===
 
 -- === ENTRY: 81775 ===
--- generated: 95e8e8f8b351
+-- generated: 235d3a8864b9
 NS.RegisterNamedMob(81775, {
     name = "Goren Nibbler",
     subtitle = "Goren",
@@ -3029,7 +2974,6 @@ NS.RegisterNamedMob(81775, {
         { "Status", "Killable" },
     },
     summary = [=[Goren Nibblers are goren located in the Valley of Destruction in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158807,
@@ -3051,7 +2995,7 @@ NS.RegisterNamedMob(81775, {
 -- === END: 81775 ===
 
 -- === ENTRY: 80690 ===
--- generated: ab78a25d1102
+-- generated: e78d0d4a8a3b
 NS.RegisterNamedMob(80690, {
     name = "Goren Gouger",
     subtitle = "Goren",
@@ -3066,7 +3010,6 @@ NS.RegisterNamedMob(80690, {
         { "Status", "Killable" },
     },
     summary = [=[Goren Gougers are goren located in Affliction Ridge in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -3096,7 +3039,7 @@ NS.RegisterNamedMob(80690, {
 -- === END: 80690 ===
 
 -- === ENTRY: 85580 ===
--- generated: 7679bdb6b376
+-- generated: a458f0c6af3a
 NS.RegisterNamedMob(85580, {
     name = "Goc (alternate universe)",
     subtitle = "Gronn",
@@ -3113,7 +3056,6 @@ NS.RegisterNamedMob(85580, {
     summary = [=[
         Goc can be found wandering about in the Iron Approach in Gorgrond. He takes part in the Iron Approach scenario, which plays out in Strike While the Iron is Hot (Sparring Arena)/Strike While the Iron is Hot (Lumber Mill).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172606,
@@ -3129,7 +3071,7 @@ NS.RegisterNamedMob(85580, {
 -- === END: 85580 ===
 
 -- === ENTRY: 78269 ===
--- generated: acfcd799dd4e
+-- generated: cafb7317daae
 NS.RegisterNamedMob(78269, {
     name = "Gnarljaw",
     subtitle = "Goren",
@@ -3143,7 +3085,6 @@ NS.RegisterNamedMob(78269, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarljaw is a goren located in a cave at upper Highpass in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -3171,7 +3112,7 @@ NS.RegisterNamedMob(78269, {
 -- === END: 78269 ===
 
 -- === ENTRY: 80868 ===
--- generated: b0fc8bdd5977
+-- generated: 711ec1846d80
 NS.RegisterNamedMob(80868, {
     name = "Glut",
     subtitle = "Goren",
@@ -3187,7 +3128,6 @@ NS.RegisterNamedMob(80868, {
     summary = [=[
         Glut is a goren located in Glut's Burrow in Gorgrond. Insatiable, as goren often are, many half eaten animals can be found in the cave. Scorpids, raptors and even rylaks. Glut does not discriminate. In the back of the lair, a hunk of Harvestable Precious Crystal can be found.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -3239,7 +3179,7 @@ NS.RegisterNamedMob(80739, {
 -- === END: 80739 ===
 
 -- === ENTRY: 81038 ===
--- generated: 3146932fde89
+-- generated: 5229d472341d
 NS.RegisterNamedMob(81038, {
     name = "Gelgor of the Blue Flame",
     subtitle = "Ogron",
@@ -3253,7 +3193,6 @@ NS.RegisterNamedMob(81038, {
         { "Status", "Killable" },
     },
     summary = [=[Gelgor of the Blue Flame is an ogron located in Fissure of Fury in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Azure Storm",
@@ -3285,7 +3224,7 @@ NS.RegisterNamedMob(81038, {
 -- === END: 81038 ===
 
 -- === ENTRY: 89273 ===
--- generated: aa6aad897aba
+-- generated: 485e24f4fd91
 NS.RegisterNamedMob(89273, {
     name = "Frenzied Lobstrok",
     subtitle = "Lobstrok",
@@ -3299,7 +3238,6 @@ NS.RegisterNamedMob(89273, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Lobstrok are lobstrok located along the western shore of Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178703,
@@ -3313,7 +3251,7 @@ NS.RegisterNamedMob(89273, {
 -- === END: 89273 ===
 
 -- === ENTRY: 85571 ===
--- generated: d9a57aa19644
+-- generated: 33f25b003051
 NS.RegisterNamedMob(85571, {
     name = "Commander Gar",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -3331,7 +3269,6 @@ NS.RegisterNamedMob(85571, {
     summary = [=[
         Commander Gar is the leader of the Iron Horde forces at the Iron Approach in northern Gorgrond. During Strike While the Iron is Hot, the commander and their allies confront Gar and use either the Heart of the Magnaron or the Will of the Genesaur to fend off his various orc soldiers, siege machines and enslaved gronn. However, Gar manages to use an artillery attack to destroy the artifact before he is finally killed by the commander and their allies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171041,
@@ -3391,7 +3328,7 @@ NS.RegisterNamedMob(85571, {
 -- === END: 85571 ===
 
 -- === ENTRY: 80714 ===
--- generated: 7ad90b844c32
+-- generated: 52b59cf86d2e
 NS.RegisterNamedMob(80714, {
     name = "Fungal Lurcher",
     subtitle = "Bog beast",
@@ -3406,7 +3343,6 @@ NS.RegisterNamedMob(80714, {
         { "Status", "Killable" },
     },
     summary = [=[Fungal Lurchers are bog beasts located in the Crimson Fen in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32065,
@@ -3427,7 +3363,7 @@ NS.RegisterNamedMob(80714, {
 -- === END: 80714 ===
 
 -- === ENTRY: 80721 ===
--- generated: 8e10116a052c
+-- generated: 280c9ce8012b
 NS.RegisterNamedMob(80721, {
     name = "Fungus Covered Shambler",
     subtitle = "Named Creature",
@@ -3439,7 +3375,6 @@ NS.RegisterNamedMob(80721, {
         { "Status", "Killable" },
     },
     summary = [=[Fungus Covered Shamblers are orcs and draenei located in the Crimson Fen in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163957,
@@ -3468,7 +3403,7 @@ NS.RegisterNamedMob(80721, {
 -- === END: 80721 ===
 
 -- === ENTRY: 83450 ===
--- generated: ee8323faf3ce
+-- generated: 0ab5e1038a2d
 NS.RegisterNamedMob(83450, {
     name = "Frenzied Spitter",
     subtitle = "Podling",
@@ -3482,7 +3417,6 @@ NS.RegisterNamedMob(83450, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Spitters are podlings located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169519,
@@ -3528,7 +3462,7 @@ NS.RegisterNamedMob(76496, {
 -- === END: 76496 ===
 
 -- === ENTRY: 80731 ===
--- generated: f70b4b8b8875
+-- generated: 25ed5efd8fbc
 NS.RegisterNamedMob(80731, {
     name = "Fungal Ooze (Gorgrond)",
     subtitle = "Ooze",
@@ -3542,7 +3476,6 @@ NS.RegisterNamedMob(80731, {
         { "Status", "Killable" },
     },
     summary = [=[Fungal Oozees are oozelings located in the Crimson Fen in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174593,
@@ -3611,7 +3544,7 @@ NS.RegisterNamedMob(86374, {
 -- === END: 86374 ===
 
 -- === ENTRY: 82444 ===
--- generated: 85ba0450db72
+-- generated: c29dfa09bb48
 NS.RegisterNamedMob(82444, {
     name = "Goren (Gorgrond)",
     subtitle = "Goren",
@@ -3624,7 +3557,6 @@ NS.RegisterNamedMob(82444, {
         { "Location", "Gorgrond" },
     },
     summary = [=[Goren are goren located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166019,
@@ -3638,7 +3570,7 @@ NS.RegisterNamedMob(82444, {
 -- === END: 82444 ===
 
 -- === ENTRY: 80785 ===
--- generated: d0da09803810
+-- generated: d4bbc480ad2e
 NS.RegisterNamedMob(80785, {
     name = "Fungal Praetorian",
     subtitle = "Fungal giant",
@@ -3652,7 +3584,6 @@ NS.RegisterNamedMob(80785, {
         { "Status", "Killable" },
     },
     summary = [=[Fungal Praetorians are fungal giants located in the Crimson Fen in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170871,
@@ -3684,7 +3615,7 @@ NS.RegisterNamedMob(80785, {
 -- === END: 80785 ===
 
 -- === ENTRY: 88142 ===
--- generated: cba6a17ef8e5
+-- generated: dcec462579f5
 NS.RegisterNamedMob(88142, {
     name = "Giant Lasher (Gorgrond)",
     subtitle = "Lasher",
@@ -3698,7 +3629,6 @@ NS.RegisterNamedMob(88142, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Lashers are lashers located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176000,
@@ -3712,7 +3642,7 @@ NS.RegisterNamedMob(88142, {
 -- === END: 88142 ===
 
 -- === ENTRY: 88119 ===
--- generated: d705012ed11c
+-- generated: b6931c3caef9
 NS.RegisterNamedMob(88119, {
     name = "Frenzied Rumbler",
     subtitle = "Goren",
@@ -3729,7 +3659,6 @@ NS.RegisterNamedMob(88119, {
     summary = [=[
         Frenzied Rumblers are goren that are summoned while fighting Drov the Ruiner at the Gronn Canyon in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175915,
@@ -3750,7 +3679,7 @@ NS.RegisterNamedMob(88119, {
 -- === END: 88119 ===
 
 -- === ENTRY: 80695 ===
--- generated: ed7ce715f75c
+-- generated: f18fdc81b7bb
 NS.RegisterNamedMob(80695, {
     name = "Gorgrond Ogron",
     subtitle = "Ogron",
@@ -3764,7 +3693,6 @@ NS.RegisterNamedMob(80695, {
         { "Location", "Gorgrond" },
     },
     summary = [=[Gorgrond Ogron is an ogron located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166019,
@@ -3804,7 +3732,7 @@ NS.RegisterNamedMob(85979, {
 -- === END: 85979 ===
 
 -- === ENTRY: 75387 ===
--- generated: d9e264f9a4c4
+-- generated: 1c8d33bfb06c
 NS.RegisterNamedMob(75387, {
     name = "Grom'kar Pyro",
     subtitle = "Orc · Grom'kar",
@@ -3819,7 +3747,6 @@ NS.RegisterNamedMob(75387, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Pyros are orcs located in Gorgrond. They are fighting Char the Burning.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Big Metal Boot",
@@ -3926,7 +3853,7 @@ NS.RegisterNamedMob(85942, {
 -- === END: 85942 ===
 
 -- === ENTRY: 82360 ===
--- generated: 04b55c0cea9b
+-- generated: f1ffc096b3bc
 NS.RegisterNamedMob(82360, {
     name = "Greenbough Ancient",
     subtitle = "Draenor ancient",
@@ -3940,7 +3867,6 @@ NS.RegisterNamedMob(82360, {
         { "Status", "Killable" },
     },
     summary = [=[Greenbough Ancients are Draenor ancients located in Tangleheart in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165851,
@@ -4006,7 +3932,7 @@ NS.RegisterNamedMob(77067, {
 -- === END: 77067 ===
 
 -- === ENTRY: 88580 ===
--- generated: 08628bca8125
+-- generated: 34cd8062074d
 NS.RegisterNamedMob(88580, {
     name = "Firestarter Grash",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -4021,7 +3947,6 @@ NS.RegisterNamedMob(88580, {
         { "Status", "Killable" },
     },
     summary = [=[Firestarter Grash is an orc located at the Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177632,
@@ -4108,7 +4033,7 @@ NS.RegisterNamedMob(86425, {
 -- === END: 86425 ===
 
 -- === ENTRY: 79022 ===
--- generated: 7e3af459e7b7
+-- generated: 1a3213998ae3
 NS.RegisterNamedMob(79022, {
     name = "Gorian Gladiator",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -4124,7 +4049,6 @@ NS.RegisterNamedMob(79022, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Gladiators are ogres located in Gorgrond and in Mar'gok's Overwatch in alternate Nagrand.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demoralizing Shout",
@@ -4183,7 +4107,7 @@ NS.RegisterNamedMob("gromkar_captive", {
 -- === END: gromkar_captive ===
 
 -- === ENTRY: 81251 ===
--- generated: 71673903cdd4
+-- generated: 9f1ecde3af61
 NS.RegisterNamedMob(81251, {
     name = "Gro the Uncreator",
     subtitle = "Magnaron",
@@ -4197,7 +4121,6 @@ NS.RegisterNamedMob(81251, {
         { "Status", "Killable" },
     },
     summary = [=[Gro the Uncreator is a magnaron roaming Gronn Canyon and the Valley of Destruction of Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172807,
@@ -4236,7 +4159,7 @@ NS.RegisterNamedMob(81251, {
 -- === END: 81251 ===
 
 -- === ENTRY: 84151 ===
--- generated: 98934dfea482
+-- generated: 5bcd9bd8d927
 NS.RegisterNamedMob(84151, {
     name = "Gorge Rylak",
     subtitle = "Rylak",
@@ -4250,7 +4173,6 @@ NS.RegisterNamedMob(84151, {
         { "Status", "Killable" },
     },
     summary = [=[Gorge Rylaks are rylaks located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173173,
@@ -4271,7 +4193,7 @@ NS.RegisterNamedMob(84151, {
 -- === END: 84151 ===
 
 -- === ENTRY: gorian_cohort ===
--- generated: face732c49c8
+-- generated: 304155cb1d16
 NS.RegisterNamedMob("gorian_cohort", {
     name = "Gorian Cohort",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -4290,7 +4212,6 @@ NS.RegisterNamedMob("gorian_cohort", {
 
         One of them in Nagrand is seen fishing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Determination",
@@ -4334,7 +4255,7 @@ NS.RegisterNamedMob("gorian_cohort", {
 -- === END: gorian_cohort ===
 
 -- === ENTRY: 84431 ===
--- generated: 2a1440efa698
+-- generated: fb7bbe0e6145
 NS.RegisterNamedMob(84431, {
     name = "Greldrok the Cunning",
     subtitle = "Orc · Iron Horde",
@@ -4349,7 +4270,6 @@ NS.RegisterNamedMob(84431, {
         { "Status", "Killable" },
     },
     summary = [=[Greldrok the Cunning is an orc found in the back of a small cave in the Gronn Canyon of Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158189,
@@ -4395,7 +4315,7 @@ NS.RegisterNamedMob(84431, {
 -- === END: 84431 ===
 
 -- === ENTRY: 80685 ===
--- generated: eaee1502ddf1
+-- generated: 15c28de1e0e9
 NS.RegisterNamedMob(80685, {
     name = "Gronnling Bonebreaker",
     subtitle = "Gronnling",
@@ -4410,7 +4330,6 @@ NS.RegisterNamedMob(80685, {
         { "Status", "Killable" },
     },
     summary = [=[Gronnling Bonebreakers are gronnlings located at Affliction Ridge in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172679,
@@ -4437,7 +4356,7 @@ NS.RegisterNamedMob(80685, {
 -- === END: 80685 ===
 
 -- === ENTRY: 81528 ===
--- generated: a852b09919d7
+-- generated: 5cc21dcfa871
 NS.RegisterNamedMob(81528, {
     name = "Crater Lord Igneous",
     subtitle = "Earth fury",
@@ -4451,7 +4370,6 @@ NS.RegisterNamedMob(81528, {
         { "Status", "Killable" },
     },
     summary = [=[Crater Lord Igneous is an earth fury located in the Sulfur Basin in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crumble",
@@ -4491,7 +4409,7 @@ NS.RegisterNamedMob(86678, {
 -- === END: 86678 ===
 
 -- === ENTRY: 86405 ===
--- generated: 79fc60c366fb
+-- generated: 42bcda32abf0
 NS.RegisterNamedMob(86405, {
     name = "Gruesome Torturer",
     subtitle = "Orc · Iron Horde, alternate Shattered Hand clan",
@@ -4506,7 +4424,6 @@ NS.RegisterNamedMob(86405, {
         { "Status", "Killable" },
     },
     summary = [=[Gruesome Torturers are orcs located in The Pit in Gorgrond. They are torturing Captured Rangari.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173985,
@@ -4536,7 +4453,7 @@ NS.RegisterNamedMob(86405, {
 -- === END: 86405 ===
 
 -- === ENTRY: 82841 ===
--- generated: 1116ac9ad6c9
+-- generated: c238bd513074
 NS.RegisterNamedMob(82841, {
     name = "Infested Behemoth",
     subtitle = "Infested",
@@ -4550,7 +4467,6 @@ NS.RegisterNamedMob(82841, {
         { "Status", "Killable" },
     },
     summary = [=[Infested Behemoths are infested located in Razorbloom in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174917,
@@ -4619,7 +4535,7 @@ NS.RegisterNamedMob(82062, {
 -- === END: 82062 ===
 
 -- === ENTRY: 80689 ===
--- generated: d2cd8a558ed5
+-- generated: ca92db3c1864
 NS.RegisterNamedMob(80689, {
     name = "Gronn Rockthrower",
     subtitle = "Gronn",
@@ -4634,7 +4550,6 @@ NS.RegisterNamedMob(80689, {
         { "Status", "Killable" },
     },
     summary = [=[Gronn Rockthrowers are gronn located in Affliction Ridge and Sulfur Basin in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172781,
@@ -4669,7 +4584,7 @@ NS.RegisterNamedMob(80689, {
 -- === END: 80689 ===
 
 -- === ENTRY: gromkar_shieldbearer ===
--- generated: 1ca38e20b257
+-- generated: 58e02ac71210
 NS.RegisterNamedMob("gromkar_shieldbearer", {
     name = "Grom'kar Shieldbearer",
     subtitle = "Orc · Grom'kar",
@@ -4688,7 +4603,6 @@ NS.RegisterNamedMob("gromkar_shieldbearer", {
 
         They also appeared in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grievous Shield Bash",
@@ -4732,7 +4646,7 @@ NS.RegisterNamedMob(85762, {
 -- === END: 85762 ===
 
 -- === ENTRY: 86577 ===
--- generated: b8124f0eeb8e
+-- generated: fb9e538d1ca3
 NS.RegisterNamedMob(86577, {
     name = "Horgg",
     subtitle = "Gronnling",
@@ -4746,7 +4660,6 @@ NS.RegisterNamedMob(86577, {
         { "Status", "Killable" },
     },
     summary = [=[Horgg is a gronnling located at The Pit in Gorgrond. It is ridden by an Iron Artilleryman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173578,
@@ -4773,7 +4686,7 @@ NS.RegisterNamedMob(86577, {
 -- === END: 86577 ===
 
 -- === ENTRY: 80698 ===
--- generated: 93706945ac1c
+-- generated: d8b9b30d35a7
 NS.RegisterNamedMob(80698, {
     name = "Infested Vinewarden",
     subtitle = "Infested",
@@ -4788,7 +4701,6 @@ NS.RegisterNamedMob(80698, {
         { "Status", "Killable" },
     },
     summary = [=[Infested Vinewardens are infested located in Affliction Ridge in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172704,
@@ -4832,7 +4744,7 @@ NS.RegisterNamedMob(85786, {
 -- === END: 85786 ===
 
 -- === ENTRY: 81617 ===
--- generated: 4401d366dc1b
+-- generated: 4609a79f8cdc
 NS.RegisterNamedMob(81617, {
     name = "Infested Orc",
     subtitle = "Infested",
@@ -4849,7 +4761,6 @@ NS.RegisterNamedMob(81617, {
     summary = [=[
         Infested Orcs are orcs that have been twisted by botani spores and seeds into becoming mindless infested.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174923,
@@ -4897,7 +4808,7 @@ NS.RegisterNamedMob(85743, {
 -- === END: 85743 ===
 
 -- === ENTRY: 85136 ===
--- generated: 79db5dc9c202
+-- generated: c8325a82eb55
 NS.RegisterNamedMob(85136, {
     name = "Hulking Brute",
     subtitle = "Dire orc · Iron Horde, alternate Bleeding Hollow clan, alternate Blackrock clan",
@@ -4912,7 +4823,6 @@ NS.RegisterNamedMob(85136, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Brutes are dire orcs located in The Pit of Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173950,
@@ -4942,7 +4852,7 @@ NS.RegisterNamedMob(85136, {
 -- === END: 85136 ===
 
 -- === ENTRY: grulkor ===
--- generated: 3818701eed8f
+-- generated: 123fabf3fcc6
 NS.RegisterNamedMob("grulkor", {
     name = "Grulkor",
     subtitle = "Orc · Laughing Skull Orcs",
@@ -4957,7 +4867,6 @@ NS.RegisterNamedMob("grulkor", {
         { "Status", "Deceased" },
     },
     summary = [=[Grulkor is an orc quest giver located at the Mistcreep Mire in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fungal Burst",
@@ -5021,7 +4930,7 @@ NS.RegisterNamedMob(74578, {
 -- === END: 74578 ===
 
 -- === ENTRY: 84852 ===
--- generated: e30cec35db7d
+-- generated: 50e37dca5917
 NS.RegisterNamedMob(84852, {
     name = "Heartsting Pollinator",
     subtitle = "Ravager wasp",
@@ -5035,7 +4944,6 @@ NS.RegisterNamedMob(84852, {
         { "Status", "Killable" },
     },
     summary = [=[Heartsting Pollinators are ravager wasps found at Tangleheart in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167130,
@@ -5056,7 +4964,7 @@ NS.RegisterNamedMob(84852, {
 -- === END: 84852 ===
 
 -- === ENTRY: 81022 ===
--- generated: 1a428aebc9b3
+-- generated: 43bbc4cc0243
 NS.RegisterNamedMob(81022, {
     name = "Highland Breacher",
     subtitle = "Goren",
@@ -5070,7 +4978,6 @@ NS.RegisterNamedMob(81022, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Breachers are goren found fighting podlings at Frondfall in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -5089,7 +4996,7 @@ NS.RegisterNamedMob(81022, {
 -- === END: 81022 ===
 
 -- === ENTRY: 85127 ===
--- generated: 245243751bc2
+-- generated: 28163c0a2d62
 NS.RegisterNamedMob(85127, {
     name = "Iron Cauterizer",
     subtitle = "Orc · Iron Horde",
@@ -5104,7 +5011,6 @@ NS.RegisterNamedMob(85127, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Cauterizers are orcs located in The Pit in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174108,
@@ -5132,7 +5038,7 @@ NS.RegisterNamedMob(85127, {
 -- === END: 85127 ===
 
 -- === ENTRY: 82857 ===
--- generated: 595dc23db4a6
+-- generated: 5bf1dbcaaaf9
 NS.RegisterNamedMob(82857, {
     name = "Infused Primalist",
     subtitle = "Saberon · Steamscar tribe",
@@ -5147,7 +5053,6 @@ NS.RegisterNamedMob(82857, {
         { "Status", "Killable" },
     },
     summary = [=[Infused Primalists are saberon located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16561,
@@ -5166,7 +5071,7 @@ NS.RegisterNamedMob(82857, {
 -- === END: 82857 ===
 
 -- === ENTRY: 85128 ===
--- generated: b62b8e560022
+-- generated: 6191f023cb1f
 NS.RegisterNamedMob(85128, {
     name = "Iron Bloodburner",
     subtitle = "Orc · Iron Horde, alternate Bleeding Hollow clan",
@@ -5181,7 +5086,6 @@ NS.RegisterNamedMob(85128, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Bloodburners are orcs located in The Pit in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174119,
@@ -5209,7 +5113,7 @@ NS.RegisterNamedMob(85128, {
 -- === END: 85128 ===
 
 -- === ENTRY: 86297 ===
--- generated: 3a66ace73856
+-- generated: b500272c01d5
 NS.RegisterNamedMob(86297, {
     name = "Iron Reinforcement",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan, alternate Bleeding Hollow clan",
@@ -5229,7 +5133,6 @@ NS.RegisterNamedMob(86297, {
 
         After alternate Gul'dan's takeover of the Iron Horde, they also appeared in the Iron Docks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158128,
@@ -5285,7 +5188,7 @@ NS.RegisterNamedMob(77872, {
 -- === END: 77872 ===
 
 -- === ENTRY: 91593 ===
--- generated: bde7d2dc4fe1
+-- generated: cc80d638f1ff
 NS.RegisterNamedMob(91593, {
     name = "Iron Dockhand",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -5300,7 +5203,6 @@ NS.RegisterNamedMob(91593, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Dockhands are orcs located at Iron Docks in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174416,
@@ -5325,7 +5227,7 @@ NS.RegisterNamedMob(91593, {
 -- === END: 91593 ===
 
 -- === ENTRY: 78196 ===
--- generated: 44503189db73
+-- generated: faf66632d501
 NS.RegisterNamedMob(78196, {
     name = "Iron Horde Packbeast",
     subtitle = "Clefthoof · Iron Horde",
@@ -5340,7 +5242,6 @@ NS.RegisterNamedMob(78196, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Horde Packbeasts are clefthooves located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158337,
@@ -5371,7 +5272,7 @@ NS.RegisterNamedMob(78196, {
 -- === END: 78196 ===
 
 -- === ENTRY: 86578 ===
--- generated: bf113edad59c
+-- generated: 6a24008a464b
 NS.RegisterNamedMob(86578, {
     name = "Iron Artilleryman",
     subtitle = "Orc · Iron Horde",
@@ -5386,7 +5287,6 @@ NS.RegisterNamedMob(86578, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Artilleryman is an orc riding Horgg in The Pit in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173575,
@@ -5425,7 +5325,7 @@ NS.RegisterNamedMob(85184, {
 -- === END: 85184 ===
 
 -- === ENTRY: 78364 ===
--- generated: ec92e3d1979e
+-- generated: ba2a6599d3fd
 NS.RegisterNamedMob(78364, {
     name = "Iron Horde Battlebeast",
     subtitle = "Clefthoof · Iron Horde",
@@ -5440,7 +5340,6 @@ NS.RegisterNamedMob(78364, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Horde Battlebeast is a clefthoof ridden by Lieutenant O'rok in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158337,
@@ -5469,7 +5368,7 @@ NS.RegisterNamedMob(78364, {
 -- === END: 78364 ===
 
 -- === ENTRY: 86536 ===
--- generated: 99fec57dc90f
+-- generated: a9098bd494ba
 NS.RegisterNamedMob(86536, {
     name = "Iron Bulwark (orc)",
     subtitle = "Orc · Iron Horde",
@@ -5484,7 +5383,6 @@ NS.RegisterNamedMob(86536, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Bulwarks are orcs located in The Pit in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174409,
@@ -5517,7 +5415,7 @@ NS.RegisterNamedMob(86536, {
 -- === END: 86536 ===
 
 -- === ENTRY: 78479 ===
--- generated: cadbad5d0dea
+-- generated: ad7e00a10780
 NS.RegisterNamedMob(78479, {
     name = "Iron Explosive",
     subtitle = "Iron star · Iron Horde",
@@ -5532,7 +5430,6 @@ NS.RegisterNamedMob(78479, {
         { "Location", "Talador; Gorgrond; alternate Shadowmoon Valley" },
     },
     summary = [=[Iron Explosives are iron stars located in Talador, Gorgrond, and alternate Shadowmoon Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170517,
@@ -5551,7 +5448,7 @@ NS.RegisterNamedMob(78479, {
 -- === END: 78479 ===
 
 -- === ENTRY: iron_laborer ===
--- generated: c8975c9dd587
+-- generated: 19eaa18f06a2
 NS.RegisterNamedMob("iron_laborer", {
     name = "Iron Laborer",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan, alternate Bleeding Hollow clan",
@@ -5570,7 +5467,6 @@ NS.RegisterNamedMob("iron_laborer", {
 
         Corpses of dead orcs are found in the Slagworks of the Blackrock Foundry.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172396,
@@ -5614,7 +5510,7 @@ NS.RegisterNamedMob("iron_laborer", {
 -- === END: iron_laborer ===
 
 -- === ENTRY: iron_shieldbearer ===
--- generated: 492eee78b070
+-- generated: b5eba514a566
 NS.RegisterNamedMob("iron_shieldbearer", {
     name = "Iron Shieldbearer",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -5631,7 +5527,6 @@ NS.RegisterNamedMob("iron_shieldbearer", {
     summary = [=[
         Iron Shieldbearers are orcs located in a cave in Gronn Canyon, and one dead is found in a cave in Diodor's Demise in Gorgrond. Others appear in Talador and alternate Shadowmoon Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149212,
@@ -5667,7 +5562,7 @@ NS.RegisterNamedMob("iron_shieldbearer", {
 -- === END: iron_shieldbearer ===
 
 -- === ENTRY: 91597 ===
--- generated: d178496f8678
+-- generated: 600c0ddce2f0
 NS.RegisterNamedMob(91597, {
     name = "Iron Piker",
     subtitle = "Orc · Iron Horde",
@@ -5682,7 +5577,6 @@ NS.RegisterNamedMob(91597, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Pikers are orcs located at Iron Docks in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157005,
@@ -5714,7 +5608,7 @@ NS.RegisterNamedMob(91597, {
 -- === END: 91597 ===
 
 -- === ENTRY: 89952 ===
--- generated: 908c7089a43f
+-- generated: bd8845b454b6
 NS.RegisterNamedMob(89952, {
     name = "Iron Rearguard",
     subtitle = "Orc · Iron Horde",
@@ -5729,7 +5623,6 @@ NS.RegisterNamedMob(89952, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rearguards are orcs located at Iron Docks in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162666,
@@ -5772,7 +5665,7 @@ NS.RegisterNamedMob(89952, {
 -- === END: 89952 ===
 
 -- === ENTRY: 86528 ===
--- generated: f74acaa70521
+-- generated: 3e8f41f88bd8
 NS.RegisterNamedMob(86528, {
     name = "Iron Deadshot",
     subtitle = "Orc · Iron Horde",
@@ -5787,7 +5680,6 @@ NS.RegisterNamedMob(86528, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Deadshots are orcs located in The Pit in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174410,
@@ -5854,7 +5746,7 @@ NS.RegisterNamedMob("iron_boltblaster", {
 -- === END: iron_boltblaster ===
 
 -- === ENTRY: 85124 ===
--- generated: d2dab77fcdf1
+-- generated: e735e0eca12c
 NS.RegisterNamedMob(85124, {
     name = "Iron Enforcer",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -5871,7 +5763,6 @@ NS.RegisterNamedMob(85124, {
     summary = [=[
         Iron Enforcers are orcs located in The Pit in Gorgrond. Some of the males appear to be from the alternate Blackrock clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174034,
@@ -5904,7 +5795,7 @@ NS.RegisterNamedMob(85124, {
 -- === END: 85124 ===
 
 -- === ENTRY: 81537 ===
--- generated: 77b50695c25e
+-- generated: 346c0928909d
 NS.RegisterNamedMob(81537, {
     name = "Khargax the Devourer",
     subtitle = "Hydra",
@@ -5918,7 +5809,6 @@ NS.RegisterNamedMob(81537, {
         { "Status", "Killable" },
     },
     summary = [=[Khargax the Devourer is a hydra located at the Crimson Fen in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170827,
@@ -6010,7 +5900,7 @@ NS.RegisterNamedMob(83031, {
 -- === END: 83031 ===
 
 -- === ENTRY: 86499 ===
--- generated: 44571357fd6b
+-- generated: 27f1e7a4645e
 NS.RegisterNamedMob(86499, {
     name = "Iron Warden",
     subtitle = "Orc · Iron Horde",
@@ -6028,7 +5918,6 @@ NS.RegisterNamedMob(86499, {
     summary = [=[
         Iron Wardens are orcs located in The Pit in Gorgrond. They are riding on wolves, overseeing Iron Laborers and Iron Reinforcements.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174425,
@@ -6111,7 +6000,7 @@ NS.RegisterNamedMob(81788, {
 -- === END: 81788 ===
 
 -- === ENTRY: 78260 ===
--- generated: 349fa6906176
+-- generated: c1daea15dc16
 NS.RegisterNamedMob(78260, {
     name = "King Slime",
     subtitle = "Ooze",
@@ -6125,7 +6014,6 @@ NS.RegisterNamedMob(78260, {
         { "Status", "Killable" },
     },
     summary = [=[King Slime is an ooze located in the Cragplume Cauldron in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160295,
@@ -6143,7 +6031,7 @@ NS.RegisterNamedMob(78260, {
 -- === END: 78260 ===
 
 -- === ENTRY: 85564 ===
--- generated: 22a6b24f1746
+-- generated: a1cc2935a16f
 NS.RegisterNamedMob(85564, {
     name = "Jungle Axebeak",
     subtitle = "Axebeak",
@@ -6158,7 +6046,6 @@ NS.RegisterNamedMob(85564, {
         { "Status", "Killable" },
     },
     summary = [=[Jungle Axebeaks are axebeaks located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -6176,7 +6063,7 @@ NS.RegisterNamedMob(85564, {
 -- === END: 85564 ===
 
 -- === ENTRY: 79726 ===
--- generated: f5e0b48774dc
+-- generated: 04d7e21d4eb0
 NS.RegisterNamedMob(79726, {
     name = "Jabberback",
     subtitle = "Ravager",
@@ -6190,7 +6077,6 @@ NS.RegisterNamedMob(79726, {
         { "Status", "Killable" },
     },
     summary = [=[Jabberback is a ravager located in Stonemaul Arena in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162930,
@@ -6215,7 +6101,7 @@ NS.RegisterNamedMob(79726, {
 -- === END: 79726 ===
 
 -- === ENTRY: 95615 ===
--- generated: 136e107e9b57
+-- generated: f4d25aedae9d
 NS.RegisterNamedMob(95615, {
     name = "Iron War Rylak",
     subtitle = "Rylak · Iron Horde",
@@ -6232,7 +6118,6 @@ NS.RegisterNamedMob(95615, {
     summary = [=[
         Iron War Rylaks are rylaks flying above the Iron Docks in Gorgrond. They are ridden by Iron Air Reavers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189480,
@@ -6252,7 +6137,7 @@ NS.RegisterNamedMob(95615, {
 -- === END: 95615 ===
 
 -- === ENTRY: 78819 ===
--- generated: 746285d950e2
+-- generated: dc77b0471ed5
 NS.RegisterNamedMob(78819, {
     name = "Iyu",
     subtitle = "Genesaur",
@@ -6270,7 +6155,6 @@ NS.RegisterNamedMob(78819, {
 
         He is first seen destroying Naielle's Watch during Welcome to Gorgrond, destroying the Alliance camp and creating a wave of chaotic plants and life in its wake. During the Lumber Mill campaign, the commander battles Iyu's botani servants alongside alternate Draka and Kaz the Shrieker, or Rangari Kaalya and Yrel. Chasing the artifact that has the power to control genesaurs, the party arrives at Moira's Reach and are finally confronted by Iyu. The genesaur and its minions are killed during Iyu (Horde). Its skull was then taken to the Broken Horn Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177548,
@@ -6301,7 +6185,7 @@ NS.RegisterNamedMob(78819, {
 -- === END: 78819 ===
 
 -- === ENTRY: juvenile_hydra ===
--- generated: 674250861e75
+-- generated: b3c06d10e51b
 NS.RegisterNamedMob("juvenile_hydra", {
     name = "Juvenile Hydra",
     subtitle = "Hydra",
@@ -6317,7 +6201,6 @@ NS.RegisterNamedMob("juvenile_hydra", {
     summary = [=[
         Juvenile Hydras are hydras located in the Spires of Arak, alternate Nagrand, Gorgrond, and in Tanaan Jungle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charged Bolt",
@@ -6344,7 +6227,7 @@ NS.RegisterNamedMob("juvenile_hydra", {
 -- === END: juvenile_hydra ===
 
 -- === ENTRY: 86582 ===
--- generated: 0964c56d427b
+-- generated: 5e1c63a3af3e
 NS.RegisterNamedMob(86582, {
     name = "Morgo Kain",
     subtitle = "Ogre · alternate Highmaul clan, alternate Gorian Empire, Iron Horde",
@@ -6361,7 +6244,6 @@ NS.RegisterNamedMob(86582, {
     summary = [=[
         Morgo Kain is an ogre located at The Pit in Gorgrond. To defeat him, his Helmet must be destroyed first.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173538,
@@ -6442,7 +6324,7 @@ NS.RegisterNamedMob(88999, {
 -- === END: 88999 ===
 
 -- === ENTRY: khaano ===
--- generated: 7794d49a5c4c
+-- generated: 7e096d6b0321
 NS.RegisterNamedMob("khaano", {
     name = "Khaano",
     subtitle = "Draenei · alternate Rangari",
@@ -6459,7 +6341,6 @@ NS.RegisterNamedMob("khaano", {
     summary = [=[
         Khaano is a draenei located in the Crimson Fen in Gorgrond. While investigating the swamp, he fell under the influence of the spores and had to be exterminated by the adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fungal Burst",
@@ -6513,7 +6394,7 @@ NS.RegisterNamedMob("khaano", {
 -- === END: khaano ===
 
 -- === ENTRY: 81684 ===
--- generated: 0c836fc5dacb
+-- generated: d46eb4ffacc7
 NS.RegisterNamedMob(81684, {
     name = "Iyun Reclaimer",
     subtitle = "Infested",
@@ -6527,7 +6408,6 @@ NS.RegisterNamedMob(81684, {
         { "Status", "Killable" },
     },
     summary = [=[Iyun Reclaimers are infested located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174923,
@@ -6548,7 +6428,7 @@ NS.RegisterNamedMob(81684, {
 -- === END: 81684 ===
 
 -- === ENTRY: 77305 ===
--- generated: ec1aa570992b
+-- generated: 5e5f199a5b03
 NS.RegisterNamedMob(77305, {
     name = "Iron Warder",
     subtitle = "Orc · Iron Horde",
@@ -6564,7 +6444,6 @@ NS.RegisterNamedMob(77305, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Warders are orcs located in Thaelin's Workshop in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149212,
@@ -6578,7 +6457,7 @@ NS.RegisterNamedMob(77305, {
 -- === END: 77305 ===
 
 -- === ENTRY: 79727 ===
--- generated: fbce9a32c4fe
+-- generated: 80383ea59bfe
 NS.RegisterNamedMob(79727, {
     name = "Kigli'ak",
     subtitle = "Goren",
@@ -6592,7 +6471,6 @@ NS.RegisterNamedMob(79727, {
         { "Status", "Killable" },
     },
     summary = [=[Kigli'ak is a goren located in Stonemaul Arena in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159062,
@@ -6615,7 +6493,7 @@ NS.RegisterNamedMob(79727, {
 -- === END: 79727 ===
 
 -- === ENTRY: 85180 ===
--- generated: aa9dec8976b8
+-- generated: 7a10faac5d63
 NS.RegisterNamedMob(85180, {
     name = "Irontusk Trampler",
     subtitle = "Elekk · Iron Horde",
@@ -6633,7 +6511,6 @@ NS.RegisterNamedMob(85180, {
     summary = [=[
         Irontusk Tramplers are elekks located in the outer rings of the The Pit in Gorgrond. Some of them drag Ammo Sacks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174429,
@@ -6680,7 +6557,7 @@ NS.RegisterNamedMob("iron_wolf_gorgrond", {
 -- === END: iron_wolf_gorgrond ===
 
 -- === ENTRY: 77020 ===
--- generated: 0d4c48364304
+-- generated: a846324e80e8
 NS.RegisterNamedMob(77020, {
     name = "Kor'gall (alternate universe)",
     subtitle = "Ogre · alternate Stonemaul clan",
@@ -6697,7 +6574,6 @@ NS.RegisterNamedMob(77020, {
     summary = [=[
         Kor'gall is the cruel chieftain of the alternate Stonemaul clan. He rules the clan from the Throne of Stonemaul in Kor'gall's Hovel in Gorgrond. His non-ogre gladiators rebelled, and with the help of the adventurers, killed him and took his weapon, alternate Serathil with them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169117,
@@ -6729,7 +6605,7 @@ NS.RegisterNamedMob(77020, {
 -- === END: 77020 ===
 
 -- === ENTRY: 141167 ===
--- generated: 4baf7864ea75
+-- generated: 0fba16b9ef3e
 NS.RegisterNamedMob(141167, {
     name = "Lightbound Dragoon",
     subtitle = "Lightbound",
@@ -6742,7 +6618,6 @@ NS.RegisterNamedMob(141167, {
         { "Status", "Killable" },
     },
     summary = [=[Lightbound Dragoons are Lightforged draenei and Mag'har orcs located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Holy Strike",
@@ -6765,7 +6640,7 @@ NS.RegisterNamedMob(141167, {
 -- === END: 141167 ===
 
 -- === ENTRY: 92191 ===
--- generated: 2ee7bf5a6c75
+-- generated: 0d657c0d5565
 NS.RegisterNamedMob(92191, {
     name = "Admiral Knar",
     subtitle = "Orc · alternate Blackrock clan, Iron Horde",
@@ -6782,7 +6657,6 @@ NS.RegisterNamedMob(92191, {
     summary = [=[
         Admiral Knar is a alternate Blackrock clan fel orc in charge of the Iron Docks in Gorgrond after Solog Roark was imprisoned for treason.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87185,
@@ -6818,7 +6692,7 @@ NS.RegisterNamedMob(92191, {
 -- === END: 92191 ===
 
 -- === ENTRY: 141171 ===
--- generated: 80f720d390dc
+-- generated: 1c4025efa7b1
 NS.RegisterNamedMob(141171, {
     name = "Lightbound Bulwark",
     subtitle = "Lightbound",
@@ -6831,7 +6705,6 @@ NS.RegisterNamedMob(141171, {
         { "Status", "Killable" },
     },
     summary = [=[Lightbound Bulwarks are Lightforged draenei and Mag'har orcs located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consecration",
@@ -6865,7 +6738,7 @@ NS.RegisterNamedMob(141171, {
 -- === END: 141171 ===
 
 -- === ENTRY: 143971 ===
--- generated: dfb92de6538f
+-- generated: eaac0ee6592c
 NS.RegisterNamedMob(143971, {
     name = "Kor'gall Agitator",
     subtitle = "Ogre · Kor'gall clan",
@@ -6880,7 +6753,6 @@ NS.RegisterNamedMob(143971, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'gall Agitators are ogres located in Stonemaul in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148929,
@@ -6915,7 +6787,7 @@ NS.RegisterNamedMob(143971, {
 -- === END: 143971 ===
 
 -- === ENTRY: 141169 ===
--- generated: d77641cc22e5
+-- generated: 5c5581f26a13
 NS.RegisterNamedMob(141169, {
     name = "Lightbound Warpriest",
     subtitle = "Lightbound",
@@ -6928,7 +6800,6 @@ NS.RegisterNamedMob(141169, {
         { "Status", "Killable" },
     },
     summary = [=[Lightbound Warpriests are Lightforged draenei and Mag'har orcs located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Holy Fire",
@@ -6960,7 +6831,7 @@ NS.RegisterNamedMob(141169, {
 -- === END: 141169 ===
 
 -- === ENTRY: 82905 ===
--- generated: 940fe42f893c
+-- generated: ec263bb23eb5
 NS.RegisterNamedMob(82905, {
     name = "Lazymaw Riverbeast",
     subtitle = "Riverbeast",
@@ -6974,7 +6845,6 @@ NS.RegisterNamedMob(82905, {
         { "Status", "Killable" },
     },
     summary = [=[Lazymaw Riverbeasts are riverbeasts located in the Fertile Ground and Iyun Weald in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -6988,7 +6858,7 @@ NS.RegisterNamedMob(82905, {
 -- === END: 82905 ===
 
 -- === ENTRY: 85693 ===
--- generated: 9bb0611a83f0
+-- generated: 157b7f69db30
 NS.RegisterNamedMob(85693, {
     name = "Lernaea Vilescale",
     subtitle = "Hydra",
@@ -7002,7 +6872,6 @@ NS.RegisterNamedMob(85693, {
         { "Status", "Killable" },
     },
     summary = [=[Lernaea Vilescales are hydras located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161577,
@@ -7041,7 +6910,7 @@ NS.RegisterNamedMob(85693, {
 -- === END: 85693 ===
 
 -- === ENTRY: 141074 ===
--- generated: 2d698b1eb8dd
+-- generated: 833641f943f4
 NS.RegisterNamedMob(141074, {
     name = "Kor'gall Defector",
     subtitle = "Ogre · Kor'gall clan",
@@ -7056,7 +6925,6 @@ NS.RegisterNamedMob(141074, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'gall Defectors are ogres located in Stonemaul in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164251,
@@ -7091,7 +6959,7 @@ NS.RegisterNamedMob(141074, {
 -- === END: 141074 ===
 
 -- === ENTRY: 81942 ===
--- generated: 1170cafe9a6f
+-- generated: af34059ad749
 NS.RegisterNamedMob(81942, {
     name = "Liquid Life",
     subtitle = "Water fury",
@@ -7105,7 +6973,6 @@ NS.RegisterNamedMob(81942, {
         { "Status", "Killable" },
     },
     summary = [=[Liquid Life are water furies summoned by Dew Master in Evermorn Rise in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171394,
@@ -7119,7 +6986,7 @@ NS.RegisterNamedMob(81942, {
 -- === END: 81942 ===
 
 -- === ENTRY: 141170 ===
--- generated: 978034415e45
+-- generated: 6c1aee72fb19
 NS.RegisterNamedMob(141170, {
     name = "Lightbound Sharpshooter",
     subtitle = "Lightbound",
@@ -7134,7 +7001,6 @@ NS.RegisterNamedMob(141170, {
     summary = [=[
         Lightbound Sharpshooters are Lightforged draenei and Mag'har orcs located in Gorgrond. They wield bows and axes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Divine Barrage",
@@ -7169,7 +7035,7 @@ NS.RegisterNamedMob(141170, {
 -- === END: 141170 ===
 
 -- === ENTRY: 85924 ===
--- generated: 5bb7004db32c
+-- generated: 5e4c39fcdc8e
 NS.RegisterNamedMob(85924, {
     name = "Lesser Brimfury",
     subtitle = "Unbound air elemental",
@@ -7183,7 +7049,6 @@ NS.RegisterNamedMob(85924, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Brimfuries are unbound air elementals found in the Brimstone Springs in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176612,
@@ -7203,7 +7068,7 @@ NS.RegisterNamedMob(85924, {
 -- === END: 85924 ===
 
 -- === ENTRY: 140949 ===
--- generated: 272395aac0d6
+-- generated: 49e72e94a2f8
 NS.RegisterNamedMob(140949, {
     name = "Kor'gall, Greatson of Kor'gall",
     subtitle = "Ogre · Kor'gall clan, Lightbound",
@@ -7221,7 +7086,6 @@ NS.RegisterNamedMob(140949, {
     summary = [=[
         Kor'gall, Greatson of Kor'gall is an ogre descendant of Kor'gall. During the war between the Lightbound and the Mag'har, Kor'gall was allied with the Mag'har orc clans, however over the course of the war he became convinced that the Mag'har were doomed and seeking to protect his clan defected to the Lightbound. After his defection, he began an uprising against the Mag'har and was utlimately put down by Overlord Geya'rah, Eitrigg, and a Horde champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279744,
@@ -7253,7 +7117,7 @@ NS.RegisterNamedMob(140949, {
 -- === END: 140949 ===
 
 -- === ENTRY: 79629 ===
--- generated: 9465304b75c4
+-- generated: 54470ba96685
 NS.RegisterNamedMob(79629, {
     name = "Stomper Kreego",
     subtitle = "Ogre",
@@ -7267,7 +7131,6 @@ NS.RegisterNamedMob(79629, {
         { "Status", "Killable" },
     },
     summary = [=[Stomper Kreego is an ogre found at the Stonemaul Arena in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175062,
@@ -7308,7 +7171,7 @@ NS.RegisterNamedMob(79629, {
 -- === END: 79629 ===
 
 -- === ENTRY: 141166 ===
--- generated: be182f60b990
+-- generated: 94bcbef2bffc
 NS.RegisterNamedMob(141166, {
     name = "Lightbound Vigilant",
     subtitle = "Vigilant · Lightbound",
@@ -7322,7 +7185,6 @@ NS.RegisterNamedMob(141166, {
         { "Location", "Gorgrond" },
     },
     summary = [=[Lightbound Vigilants are vigilants located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Divine Fist",
@@ -7341,7 +7203,7 @@ NS.RegisterNamedMob(141166, {
 -- === END: 141166 ===
 
 -- === ENTRY: 141172 ===
--- generated: ca833325884a
+-- generated: 7692c54c3032
 NS.RegisterNamedMob(141172, {
     name = "Lightbound Battlemage",
     subtitle = "Lightbound",
@@ -7354,7 +7216,6 @@ NS.RegisterNamedMob(141172, {
         { "Status", "Killable" },
     },
     summary = [=[Lightbound Battlemagi are Lightforged draenei and Mag'har orcs located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Lightning",
@@ -7385,7 +7246,7 @@ NS.RegisterNamedMob(141172, {
 -- === END: 141172 ===
 
 -- === ENTRY: 79623 ===
--- generated: fe7e9867e191
+-- generated: a25ba28021c6
 NS.RegisterNamedMob(79623, {
     name = "Slave Hunter Krag",
     subtitle = "Ogre · alternate Stonemaul clan",
@@ -7400,7 +7261,6 @@ NS.RegisterNamedMob(79623, {
         { "Status", "Killable" },
     },
     summary = [=[Slave Hunter Krag is an ogre located in Stonemaul Arena in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164251,
@@ -7430,7 +7290,7 @@ NS.RegisterNamedMob(79623, {
 -- === END: 79623 ===
 
 -- === ENTRY: 141173 ===
--- generated: bd038501df98
+-- generated: c03cd7cefeed
 NS.RegisterNamedMob(141173, {
     name = "Lightbound Blademaster",
     subtitle = "Lightbound",
@@ -7443,7 +7303,6 @@ NS.RegisterNamedMob(141173, {
         { "Status", "Killable" },
     },
     summary = [=[Lightbound Blademasters are Lightforged draenei and Mag'har orcs located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Divide",
@@ -7491,7 +7350,7 @@ NS.RegisterNamedMob(142071, {
 -- === END: 142071 ===
 
 -- === ENTRY: 85694 ===
--- generated: 13b430dfb596
+-- generated: 675f350cbc68
 NS.RegisterNamedMob(85694, {
     name = "Mire Basilisk",
     subtitle = "Basilisk",
@@ -7505,7 +7364,6 @@ NS.RegisterNamedMob(85694, {
         { "Status", "Killable" },
     },
     summary = [=[Mire Basilisks are basilisks located in Mistcreep Mire in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173180,
@@ -7525,7 +7383,7 @@ NS.RegisterNamedMob(85694, {
 -- === END: 85694 ===
 
 -- === ENTRY: 78195 ===
--- generated: 95c4a1631042
+-- generated: f0dcbdc8f4d8
 NS.RegisterNamedMob(78195, {
     name = "Lieutenant O'rok",
     subtitle = "Orc · Iron Horde",
@@ -7540,7 +7398,6 @@ NS.RegisterNamedMob(78195, {
         { "Status", "Killable" },
     },
     summary = [=[Lieutenant O'rok is an orc found in a small camp just north of Gorgorek's Fall in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158210,
@@ -7615,7 +7472,7 @@ NS.RegisterNamedMob(81240, {
 -- === END: 81240 ===
 
 -- === ENTRY: 88586 ===
--- generated: f722beb02a7a
+-- generated: 2f6bc656ce35
 NS.RegisterNamedMob(88586, {
     name = "Mogamago",
     subtitle = "Riverbeast",
@@ -7631,7 +7488,6 @@ NS.RegisterNamedMob(88586, {
     summary = [=[
         Mogamago is a huge riverbeast who dwells in a secluded pool of water in the Everbloom Wilds in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177654,
@@ -7652,7 +7508,7 @@ NS.RegisterNamedMob(88586, {
 -- === END: 88586 ===
 
 -- === ENTRY: 84406 ===
--- generated: ff986a864e2c
+-- generated: 8dc26d6bf861
 NS.RegisterNamedMob(84406, {
     name = "Mandrakor",
     subtitle = "Mandragora",
@@ -7668,7 +7524,6 @@ NS.RegisterNamedMob(84406, {
     summary = [=[
         Mandrakor is a mandragora located in a cave under Steamscar Rise in Gorgrond. The cave was inhabited by Goren Gougers, which the Dying Grom'kar Grunt and the rest of his unit were clearing out. Mandrakor solved the struggle by killing everyone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161512,
@@ -7703,7 +7558,7 @@ NS.RegisterNamedMob(84406, {
 -- === END: 84406 ===
 
 -- === ENTRY: 85695 ===
--- generated: e2157f0a2c48
+-- generated: 77a03f90af18
 NS.RegisterNamedMob(85695, {
     name = "Mistcreep Stinger",
     subtitle = "Ravager wasp",
@@ -7717,7 +7572,6 @@ NS.RegisterNamedMob(85695, {
         { "Status", "Killable" },
     },
     summary = [=[Mistcreep Stingers are ravager wasps located in Mistcreep Mire in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167130,
@@ -7770,7 +7624,7 @@ NS.RegisterNamedMob(84373, {
 -- === END: 84373 ===
 
 -- === ENTRY: slavemaster_okmok ===
--- generated: 60cb79034190
+-- generated: fef432eb92e9
 NS.RegisterNamedMob("slavemaster_okmok", {
     name = "Slavemaster Ok'mok",
     subtitle = "Ogre · alternate Stonemaul clan",
@@ -7785,7 +7639,6 @@ NS.RegisterNamedMob("slavemaster_okmok", {
         { "Status", "Killable" },
     },
     summary = [=[Slavemaster Ok'mok is an ogre located in Stonemaul Arena in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155984,
@@ -7859,7 +7712,7 @@ NS.RegisterNamedMob(79626, {
 -- === END: 79626 ===
 
 -- === ENTRY: 89951 ===
--- generated: deb6216821f8
+-- generated: af30ca02b7cc
 NS.RegisterNamedMob(89951, {
     name = "Ogron Lifter",
     subtitle = "Ogron",
@@ -7872,7 +7725,6 @@ NS.RegisterNamedMob(89951, {
         { "Location", "Iron Docks, Gorgrond" },
     },
     summary = [=[Ogron Lifters are ogron found throughout the Iron Docks in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162232,
@@ -7924,7 +7776,7 @@ NS.RegisterNamedMob(86258, {
 -- === END: 86258 ===
 
 -- === ENTRY: 86262 ===
--- generated: 01f67c5ec746
+-- generated: 73d6c79e54ab
 NS.RegisterNamedMob(86262, {
     name = "Lumbering Ancient",
     subtitle = "Draenor ancient",
@@ -7937,7 +7789,6 @@ NS.RegisterNamedMob(86262, {
         { "Location", "Everbloom Wilds, Gorgrond" },
     },
     summary = [=[Lumbering Ancients are Draenor ancients found in the Everbloom Wilds of Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ground Stomp",
@@ -7969,7 +7820,7 @@ NS.RegisterNamedMob(86262, {
 -- === END: 86262 ===
 
 -- === ENTRY: 86562 ===
--- generated: fdd0ae4ba4c5
+-- generated: 26b48c80f8a3
 NS.RegisterNamedMob(86562, {
     name = "Maniacal Madgard",
     subtitle = "Pale orc",
@@ -7983,7 +7834,6 @@ NS.RegisterNamedMob(86562, {
         { "Status", "Killable" },
     },
     summary = [=[Maniacal Madgard is a Pale dire orc located at the Pit in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173434,
@@ -8059,7 +7909,7 @@ NS.RegisterNamedMob(83452, {
 -- === END: 83452 ===
 
 -- === ENTRY: 80699 ===
--- generated: fff7984190fe
+-- generated: 722a7727af0f
 NS.RegisterNamedMob(80699, {
     name = "Mandragora Lifedrinker",
     subtitle = "Mandragora",
@@ -8074,7 +7924,6 @@ NS.RegisterNamedMob(80699, {
         { "Status", "Killable" },
     },
     summary = [=[Mandragora Lifedrinkers are mandragoras located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161533,
@@ -8163,7 +8012,7 @@ NS.RegisterNamedMob(85272, {
 -- === END: 85272 ===
 
 -- === ENTRY: 88729 ===
--- generated: e9be24d809fc
+-- generated: 7e6458240a05
 NS.RegisterNamedMob(88729, {
     name = "Noxious Sproutling",
     subtitle = "Podling",
@@ -8177,7 +8026,6 @@ NS.RegisterNamedMob(88729, {
         { "Status", "Killable" },
     },
     summary = [=[Noxious Sproutlings are podlings located in Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177341,
@@ -8195,7 +8043,7 @@ NS.RegisterNamedMob(88729, {
 -- === END: 88729 ===
 
 -- === ENTRY: 76534 ===
--- generated: 62ce60eb814d
+-- generated: ba1c54e018d4
 NS.RegisterNamedMob(76534, {
     name = "Pale Spiderwalker",
     subtitle = "Pale",
@@ -8209,7 +8057,6 @@ NS.RegisterNamedMob(76534, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Spiderwalkers are pale orcs found at the Forgotten Caves in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160345,
@@ -8248,7 +8095,7 @@ NS.RegisterNamedMob(85705, {
 -- === END: 85705 ===
 
 -- === ENTRY: 83774 ===
--- generated: 0b8b8125e89c
+-- generated: 1ed9b9e719e4
 NS.RegisterNamedMob(83774, {
     name = "Gronnslaver Raz",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -8263,7 +8110,6 @@ NS.RegisterNamedMob(83774, {
         { "Status", "Killable" },
     },
     summary = [=[Gronnslaver Raz is an orc found at Crushfang's End in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158210,
@@ -8307,7 +8153,7 @@ NS.RegisterNamedMob(84549, {
 -- === END: 84549 ===
 
 -- === ENTRY: 87084 ===
--- generated: b6632850b244
+-- generated: 54fa4a2238ec
 NS.RegisterNamedMob(87084, {
     name = "Riplash (raptor)",
     subtitle = "Raptor",
@@ -8322,7 +8168,6 @@ NS.RegisterNamedMob(87084, {
         { "Status", "Killable" },
     },
     summary = [=[Riplash is a raptor located south of the Pit in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165308,
@@ -8349,7 +8194,7 @@ NS.RegisterNamedMob(87084, {
 -- === END: 87084 ===
 
 -- === ENTRY: 87224 ===
--- generated: 92d2becb231d
+-- generated: 5f944f562766
 NS.RegisterNamedMob(87224, {
     name = "Rallying Banner (Gorgrond)",
     subtitle = "Banner · Iron Horde",
@@ -8364,7 +8209,6 @@ NS.RegisterNamedMob(87224, {
         { "Status", "Killable" },
     },
     summary = [=[Rallying Banners are banners summoned by Iron Wardens in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174421,
@@ -8427,7 +8271,7 @@ NS.RegisterNamedMob(76465, {
 -- === END: 76465 ===
 
 -- === ENTRY: 142511 ===
--- generated: c29dc271d5e5
+-- generated: 5c2dfbefc86f
 NS.RegisterNamedMob(142511, {
     name = "Exarch Orelis (alternate universe)",
     subtitle = "Lightforged draenei · Lightbound",
@@ -8445,7 +8289,6 @@ NS.RegisterNamedMob(142511, {
     summary = [=[
         Exarch Orelis is an exarch of the Lightbound and serves High Exarch Yrel. He personally led the initial attack against Beastwatch from Evermorn Hold. When Overlord Geya'rah, Eitrigg, and a Horde Champion confront him he asked the Mag'har to cease their defiance and welcome the light. When they refused, he entered into battle against them within his warframe. During the fight, he accused the Mag'har and their hatred for the reason as to why Gorgrond had become a listless dust. He is ultimately killed by the trio, where he only remarked on his failure to Yrel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279869,
@@ -8494,7 +8337,7 @@ NS.RegisterNamedMob(142511, {
 -- === END: 142511 ===
 
 -- === ENTRY: 81769 ===
--- generated: c17dd0bb1689
+-- generated: 1a4f1b3ce911
 NS.RegisterNamedMob(81769, {
     name = "Primal Growth",
     subtitle = "Vine",
@@ -8508,7 +8351,6 @@ NS.RegisterNamedMob(81769, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Growths are vines located at Dionor's Demise in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169567,
@@ -8531,7 +8373,7 @@ NS.RegisterNamedMob(81769, {
 -- === END: 81769 ===
 
 -- === ENTRY: 84402 ===
--- generated: 4497dc62eb36
+-- generated: 567802ad5591
 NS.RegisterNamedMob(84402, {
     name = "Podling Scavenger",
     subtitle = "Podling",
@@ -8545,7 +8387,6 @@ NS.RegisterNamedMob(84402, {
         { "Status", "Killable" },
     },
     summary = [=[Podling Scavengers are podlings located in Naielle's Watch in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169519,
@@ -8563,7 +8404,7 @@ NS.RegisterNamedMob(84402, {
 -- === END: 84402 ===
 
 -- === ENTRY: 82372 ===
--- generated: 42ac88cd451e
+-- generated: fd86e2039ce8
 NS.RegisterNamedMob(82372, {
     name = "Ontogen the Harvester",
     subtitle = "Botani",
@@ -8577,7 +8418,6 @@ NS.RegisterNamedMob(82372, {
         { "Status", "Killable" },
     },
     summary = [=[Ontogen the Harvester is a botani located at Tangleheart in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172714,
@@ -8642,7 +8482,7 @@ NS.RegisterNamedMob(85199, {
 -- === END: 85199 ===
 
 -- === ENTRY: 86616 ===
--- generated: 2a7f11ddbffa
+-- generated: 5c661eefb97a
 NS.RegisterNamedMob(86616, {
     name = "Pustulated Spider",
     subtitle = "Spider",
@@ -8656,7 +8496,6 @@ NS.RegisterNamedMob(86616, {
         { "Status", "Killable" },
     },
     summary = [=[Pustulated Spiders are spiders leaping from Maniacal Madgard's back in the Pit in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173427,
@@ -8690,7 +8529,7 @@ NS.RegisterNamedMob(87418, {
 -- === END: 87418 ===
 
 -- === ENTRY: 84862 ===
--- generated: 9c02aa1dfb3e
+-- generated: f1fa0971b369
 NS.RegisterNamedMob(84862, {
     name = "Podling Trapper (Gorgrond)",
     subtitle = "Podling",
@@ -8704,7 +8543,6 @@ NS.RegisterNamedMob(84862, {
         { "Status", "Killable" },
     },
     summary = [=[Podling Trappers are podlings located at Naielle's Watch in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166629,
@@ -8722,7 +8560,7 @@ NS.RegisterNamedMob(84862, {
 -- === END: 84862 ===
 
 -- === ENTRY: 84539 ===
--- generated: 2e1dd21aa4be
+-- generated: 7899d502c17c
 NS.RegisterNamedMob(84539, {
     name = "Podling Spitter (Gorgrond)",
     subtitle = "Podling",
@@ -8736,7 +8574,6 @@ NS.RegisterNamedMob(84539, {
         { "Status", "KIllable" },
     },
     summary = [=[Podling Spitters are podlings located at Frondfall in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149404,
@@ -8779,7 +8616,7 @@ NS.RegisterNamedMob(50985, {
 -- === END: 50985 ===
 
 -- === ENTRY: 80530 ===
--- generated: 99026c5bf093
+-- generated: b5647ce160af
 NS.RegisterNamedMob(80530, {
     name = "Pale Spider Worshipper",
     subtitle = "Pale orc",
@@ -8793,7 +8630,6 @@ NS.RegisterNamedMob(80530, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Spider Worshippers are pale orcs found inside Darksting Cave in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160323,
@@ -8861,7 +8697,7 @@ NS.RegisterNamedMob(85562, {
 -- === END: 85562 ===
 
 -- === ENTRY: 83448 ===
--- generated: f49ef4f3a3c3
+-- generated: 67b3c6e0468f
 NS.RegisterNamedMob(83448, {
     name = "Scavenging Crawler",
     subtitle = "Sand reaver",
@@ -8875,7 +8711,6 @@ NS.RegisterNamedMob(83448, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Crawlers are sand reavers located in the Ruins of the First Bastion in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163048,
@@ -8901,7 +8736,7 @@ NS.RegisterNamedMob(83448, {
 -- === END: 83448 ===
 
 -- === ENTRY: 81005 ===
--- generated: 6d12b27eb3f1
+-- generated: 16930f5a5bd1
 NS.RegisterNamedMob(81005, {
     name = "Silent Watcher",
     subtitle = "Draenor ancient",
@@ -8915,7 +8750,6 @@ NS.RegisterNamedMob(81005, {
         { "Status", "Killable" },
     },
     summary = [=[Silent Watchers are Draenor ancients located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gasp",
@@ -8941,7 +8775,7 @@ NS.RegisterNamedMob(81005, {
 -- === END: 81005 ===
 
 -- === ENTRY: 86579 ===
--- generated: c8d0b0dd08ff
+-- generated: f13c85dea239
 NS.RegisterNamedMob(86579, {
     name = "Blademaster Ro'gor",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -8956,7 +8790,6 @@ NS.RegisterNamedMob(86579, {
         { "Status", "Killable" },
     },
     summary = [=[Blademaster Ro'gor is an orc located at the Pit in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173879,
@@ -9011,7 +8844,7 @@ NS.RegisterNamedMob(86074, {
 -- === END: 86074 ===
 
 -- === ENTRY: 85970 ===
--- generated: 35e23f943c67
+-- generated: 18b52eb4f840
 NS.RegisterNamedMob(85970, {
     name = "Riptar",
     subtitle = "Raptor",
@@ -9025,7 +8858,6 @@ NS.RegisterNamedMob(85970, {
         { "Status", "Killable" },
     },
     summary = [=[Riptar is a rare raptor located west of Evermorn Rise in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165308,
@@ -9056,7 +8888,7 @@ NS.RegisterNamedMob(85970, {
 -- === END: 85970 ===
 
 -- === ENTRY: 85264 ===
--- generated: c0c8732accfb
+-- generated: 8c3d0f296a3c
 NS.RegisterNamedMob(85264, {
     name = "Rolkor",
     subtitle = "Gronn · Breakers",
@@ -9075,7 +8907,6 @@ NS.RegisterNamedMob(85264, {
 
         Immediately north of the camp that Rolkor has destroyed at is an Odd Boulder. This boulder contains an Ancient Titan Chest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -9107,7 +8938,7 @@ NS.RegisterNamedMob(85264, {
 -- === END: 85264 ===
 
 -- === ENTRY: 82439 ===
--- generated: b3b033b8e45e
+-- generated: 0ad9be58caa2
 NS.RegisterNamedMob(82439, {
     name = "Riverbeast",
     subtitle = "Riverbeast",
@@ -9121,7 +8952,6 @@ NS.RegisterNamedMob(82439, {
         { "Status", "Killable" },
     },
     summary = [=[Riverbeast is a hippo located in Razorbloom in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165839,
@@ -9159,7 +8989,7 @@ NS.RegisterNamedMob(77093, {
 -- === END: 77093 ===
 
 -- === ENTRY: 85733 ===
--- generated: 6b4c5985ad23
+-- generated: 917badec8726
 NS.RegisterNamedMob(85733, {
     name = "Skull Thrash",
     subtitle = "Saberon · Tailthrasher tribe",
@@ -9174,7 +9004,6 @@ NS.RegisterNamedMob(85733, {
         { "Status", "Killable" },
     },
     summary = [=[Skull Thrash is a saberon located in the Tailthrasher Basin in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171155,
@@ -9213,7 +9042,7 @@ NS.RegisterNamedMob(77150, {
 -- === END: 77150 ===
 
 -- === ENTRY: 83522 ===
--- generated: cf193c05a5e7
+-- generated: 93d1716a60c4
 NS.RegisterNamedMob(83522, {
     name = "Hive Queen Skrikka",
     subtitle = "Ravager",
@@ -9229,7 +9058,6 @@ NS.RegisterNamedMob(83522, {
     summary = [=[
         Hive Queen Skrikka is a ravager found in an overgrown tower at the east end of Overlook Ruins in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174427,
@@ -9262,7 +9090,7 @@ NS.RegisterNamedMob(83522, {
 -- === END: 83522 ===
 
 -- === ENTRY: 89231 ===
--- generated: e2c1645c7ae6
+-- generated: acb5f8c36647
 NS.RegisterNamedMob(89231, {
     name = "Siege Cannon",
     subtitle = "Siegemaker · Iron Horde",
@@ -9280,7 +9108,6 @@ NS.RegisterNamedMob(89231, {
     summary = [=[
         Siege Cannons are siegemakers located at the Iron Approach in Gorgrond and in Frostwall and Lunarfall during Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171044,
@@ -9294,7 +9121,7 @@ NS.RegisterNamedMob(89231, {
 -- === END: 89231 ===
 
 -- === ENTRY: 79500 ===
--- generated: 593b3be04112
+-- generated: ed1be9d76170
 NS.RegisterNamedMob(79500, {
     name = "Skothwa",
     subtitle = "Gronnling",
@@ -9308,7 +9135,6 @@ NS.RegisterNamedMob(79500, {
         { "Status", "Killable" },
     },
     summary = [=[Skothwa is a gronnling located at Deadgrin in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174912,
@@ -9377,7 +9203,7 @@ NS.RegisterNamedMob(85906, {
 -- === END: 85906 ===
 
 -- === ENTRY: 88508 ===
--- generated: 325b86a889a0
+-- generated: 716696338f4b
 NS.RegisterNamedMob(88508, {
     name = "Rocktusk Patriarch",
     subtitle = "Boar",
@@ -9391,7 +9217,6 @@ NS.RegisterNamedMob(88508, {
         { "Status", "Killable" },
     },
     summary = [=[Rocktusk Patriarchs are boars found in western Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152573,
@@ -9412,7 +9237,7 @@ NS.RegisterNamedMob(88508, {
 -- === END: 88508 ===
 
 -- === ENTRY: 83447 ===
--- generated: d4bcec48c0e2
+-- generated: 53d11b2861f5
 NS.RegisterNamedMob(83447, {
     name = "Scavenger Wasp",
     subtitle = "Ravager wasp",
@@ -9426,7 +9251,6 @@ NS.RegisterNamedMob(83447, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenger Wasps are ravager wasps found at the Ruins of the First Bastion in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167119,
@@ -9451,7 +9275,7 @@ NS.RegisterNamedMob(83447, {
 -- === END: 83447 ===
 
 -- === ENTRY: 81749 ===
--- generated: 054470b2a548
+-- generated: da1bca9e80f4
 NS.RegisterNamedMob(81749, {
     name = "Smokemaster Snarl",
     subtitle = "Saberon · Steamscar tribe",
@@ -9466,7 +9290,6 @@ NS.RegisterNamedMob(81749, {
         { "Status", "Killable" },
     },
     summary = [=[Smokemaster Snarl is a saberon located in Steamscar Rise in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31287,
@@ -9506,7 +9329,7 @@ NS.RegisterNamedMob(81749, {
 -- === END: 81749 ===
 
 -- === ENTRY: 88926 ===
--- generated: 1182ce4f5a08
+-- generated: 80dbdb0fb8b5
 NS.RegisterNamedMob(88926, {
     name = "Spiny Siltshell",
     subtitle = "Deepsea crab",
@@ -9520,7 +9343,6 @@ NS.RegisterNamedMob(88926, {
         { "Status", "Killable" },
     },
     summary = [=[Spiny Siltshells are deepsea crabs located in the Barrier Sea off the shore of Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79175,
@@ -9534,7 +9356,7 @@ NS.RegisterNamedMob(88926, {
 -- === END: 88926 ===
 
 -- === ENTRY: 86520 ===
--- generated: 1a3160117582
+-- generated: 577bc3bab7cd
 NS.RegisterNamedMob(86520, {
     name = "Stompalupagus",
     subtitle = "Clefthoof",
@@ -9548,7 +9370,6 @@ NS.RegisterNamedMob(86520, {
         { "Status", "Killable" },
     },
     summary = [=[Stompalupagus patrols Witherwind Pass in southeastern Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175462,
@@ -9588,7 +9409,7 @@ NS.RegisterNamedMob(86520, {
 -- === END: 86520 ===
 
 -- === ENTRY: 80691 ===
--- generated: ce5296851c91
+-- generated: a225d923b0c8
 NS.RegisterNamedMob(80691, {
     name = "Sor the Eradicator",
     subtitle = "Magnaron",
@@ -9604,7 +9425,6 @@ NS.RegisterNamedMob(80691, {
     summary = [=[
         Sor the Eradicator is a magnaron located at the Fertile Ground in Gorgrond. It fights Beremus the Overgrowth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172807,
@@ -9646,7 +9466,7 @@ NS.RegisterNamedMob(80691, {
 -- === END: 80691 ===
 
 -- === ENTRY: 90262 ===
--- generated: 5df126d38f32
+-- generated: ab8cf03e0f8f
 NS.RegisterNamedMob(90262, {
     name = "Skulltaker",
     subtitle = "Orc",
@@ -9665,7 +9485,6 @@ NS.RegisterNamedMob(90262, {
 
         He befriended the ravagers of Gorgrond and uses them to kill his people and travel undetected. Among these ravagers Gu'rakh appears to be his most trusted ally.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179937,
@@ -9716,7 +9535,7 @@ NS.RegisterNamedMob(80725, {
 -- === END: 80725 ===
 
 -- === ENTRY: 81747 ===
--- generated: 98e5537e363c
+-- generated: 4a1132035c8c
 NS.RegisterNamedMob(81747, {
     name = "Steamscar Primalist",
     subtitle = "Saberon · Steamscar tribe",
@@ -9731,7 +9550,6 @@ NS.RegisterNamedMob(81747, {
         { "Status", "Killable" },
     },
     summary = [=[Steamscar Primalists are saberon located in Steamscar Rise in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Earth Slash",
@@ -9755,7 +9573,7 @@ NS.RegisterNamedMob(81747, {
 -- === END: 81747 ===
 
 -- === ENTRY: 79728 ===
--- generated: aef2ad40c669
+-- generated: 6614a7b1ea88
 NS.RegisterNamedMob(79728, {
     name = "Stribit",
     subtitle = "Ogron",
@@ -9769,7 +9587,6 @@ NS.RegisterNamedMob(79728, {
         { "Status", "Killable" },
     },
     summary = [=[Stribit is an ogron located in the Stonemaul Arena in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165907,
@@ -9792,7 +9609,7 @@ NS.RegisterNamedMob(79728, {
 -- === END: 79728 ===
 
 -- === ENTRY: 75835 ===
--- generated: 0c35fcba7538
+-- generated: f2dcfe34b26a
 NS.RegisterNamedMob(75835, {
     name = "Stonemaul Slaver",
     subtitle = "Ogre · alternate Stonemaul clan",
@@ -9807,7 +9624,6 @@ NS.RegisterNamedMob(75835, {
         { "Status", "Killable" },
     },
     summary = [=[Stonemaul Slavers are ogres located in Stonemaul Arena in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148929,
@@ -9857,7 +9673,7 @@ NS.RegisterNamedMob(75835, {
 -- === END: 75835 ===
 
 -- === ENTRY: 81738 ===
--- generated: a3e9f993cb04
+-- generated: f6ad86a111ed
 NS.RegisterNamedMob(81738, {
     name = "Steamscar Warrior",
     subtitle = "Saberon · Steamscar tribe",
@@ -9873,7 +9689,6 @@ NS.RegisterNamedMob(81738, {
         { "Status", "Killable" },
     },
     summary = [=[Steamscar Warriors are saberon located in Steamscar Rise in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164561,
@@ -9922,7 +9737,7 @@ NS.RegisterNamedMob(86545, {
 -- === END: 86545 ===
 
 -- === ENTRY: 89272 ===
--- generated: 0f986e8568c2
+-- generated: 50410ff535ca
 NS.RegisterNamedMob(89272, {
     name = "Strandstrider Brute",
     subtitle = "Lobstrok",
@@ -9936,7 +9751,6 @@ NS.RegisterNamedMob(89272, {
         { "Status", "Killable" },
     },
     summary = [=[Strandstrider Brutes are lobstrok located along the shores of Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178703,
@@ -9950,7 +9764,7 @@ NS.RegisterNamedMob(89272, {
 -- === END: 89272 ===
 
 -- === ENTRY: 74962 ===
--- generated: c765833f08c0
+-- generated: fd137bad80b9
 NS.RegisterNamedMob(74962, {
     name = "Stoneshamble Basilisk",
     subtitle = "Basilisk",
@@ -9964,7 +9778,6 @@ NS.RegisterNamedMob(74962, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneshamble Basilisks are basilisks located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173181,
@@ -10010,7 +9823,7 @@ NS.RegisterNamedMob(76548, {
 -- === END: 76548 ===
 
 -- === ENTRY: 85960 ===
--- generated: 8a4e72f54d6a
+-- generated: c78c686071ad
 NS.RegisterNamedMob(85960, {
     name = "Sulfuric Ooze",
     subtitle = "Ooze",
@@ -10026,7 +9839,6 @@ NS.RegisterNamedMob(85960, {
     summary = [=[
         Sulfuric Oozes are oozelings found in the Brimstone Springs in Gorgrond. They come in four colors, blue, green, yellow, and silver.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176606,
@@ -10053,7 +9865,7 @@ NS.RegisterNamedMob(85960, {
 -- === END: 85960 ===
 
 -- === ENTRY: 75819 ===
--- generated: 223615e4dacc
+-- generated: a4127b12fc3c
 NS.RegisterNamedMob(75819, {
     name = "Stonemaul Guard",
     subtitle = "Ogre · alternate Stonemaul clan",
@@ -10069,7 +9881,6 @@ NS.RegisterNamedMob(75819, {
         { "Status", "Killable" },
     },
     summary = [=[Stonemaul Guards are ogres located in Stonemaul Arena in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Big Foot Kick",
@@ -10116,7 +9927,7 @@ NS.RegisterNamedMob(75819, {
 -- === END: 75819 ===
 
 -- === ENTRY: 83520 ===
--- generated: f0daf3dbe962
+-- generated: 9aae04b56c7d
 NS.RegisterNamedMob(83520, {
     name = "Stoneshard Hunter",
     subtitle = "Ravager wasp",
@@ -10130,7 +9941,6 @@ NS.RegisterNamedMob(83520, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneshard Hunters are ravager wasps located in Overlook Ruins in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167119,
@@ -10174,7 +9984,7 @@ NS.RegisterNamedMob(88727, {
 -- === END: 88727 ===
 
 -- === ENTRY: 83517 ===
--- generated: 4b981ffefa25
+-- generated: e236c9f222d1
 NS.RegisterNamedMob(83517, {
     name = "Stoneshard Ravager",
     subtitle = "Ravager",
@@ -10188,7 +9998,6 @@ NS.RegisterNamedMob(83517, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneshard Ravagers are ravagers located in Overlook Ruins in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162951,
@@ -10213,7 +10022,7 @@ NS.RegisterNamedMob(83517, {
 -- === END: 83517 ===
 
 -- === ENTRY: 83523 ===
--- generated: da456d60b7d6
+-- generated: bf735c059905
 NS.RegisterNamedMob(83523, {
     name = "Stoneshard Grubling",
     subtitle = "Ravager larva",
@@ -10229,7 +10038,6 @@ NS.RegisterNamedMob(83523, {
     summary = [=[
         Stoneshard Grublings are ravager larvae found near Hive Queen Skrikka at the Overlook Ruins in Gorgrond. While fighting Hive Queen Skrikka, she will cause these grublings to become enraged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174152,
@@ -10267,7 +10075,7 @@ NS.RegisterNamedMob(89049, {
 -- === END: 89049 ===
 
 -- === ENTRY: 86137 ===
--- generated: 0f0173e9d68b
+-- generated: f316d9d1edc4
 NS.RegisterNamedMob(86137, {
     name = "Sunclaw",
     subtitle = "Saberon · Tailthrasher tribe",
@@ -10284,7 +10092,6 @@ NS.RegisterNamedMob(86137, {
     summary = [=[
         Sunclaw is found at atop the rock pillar in the center of Tailthrasher Basin in southern Gorgrond. There are two Climbing Ropes on the pillar which can be used to access the top.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175684,
@@ -10312,7 +10119,7 @@ NS.RegisterNamedMob(86137, {
 -- === END: 86137 ===
 
 -- === ENTRY: 86899 ===
--- generated: d95328c60483
+-- generated: fb26d2f6f48c
 NS.RegisterNamedMob(86899, {
     name = "Tanglebark Ancient",
     subtitle = "Draenor ancient",
@@ -10326,7 +10133,6 @@ NS.RegisterNamedMob(86899, {
         { "Status", "Killable" },
     },
     summary = [=[Tanglebark Ancients are Draenor ancients located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gasp",
@@ -10351,7 +10157,7 @@ NS.RegisterNamedMob(86899, {
 -- === END: 86899 ===
 
 -- === ENTRY: 85718 ===
--- generated: 3edad075ff9b
+-- generated: 94be660f68a9
 NS.RegisterNamedMob(85718, {
     name = "Tailthrasher Stalker",
     subtitle = "Saberon · Tailthrasher tribe",
@@ -10366,7 +10172,6 @@ NS.RegisterNamedMob(85718, {
         { "Status", "Killable" },
     },
     summary = [=[Tailthrasher Stalkers are saberon located in Tailthrasher Basin in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Barbed Bola",
@@ -10389,7 +10194,7 @@ NS.RegisterNamedMob(85718, {
 -- === END: 85718 ===
 
 -- === ENTRY: 81561 ===
--- generated: 753cbe702be7
+-- generated: 3140d344cfba
 NS.RegisterNamedMob(81561, {
     name = "Thicket Ravager",
     subtitle = "Ravager",
@@ -10403,7 +10208,6 @@ NS.RegisterNamedMob(81561, {
         { "Status", "Killable" },
     },
     summary = [=[Thicket Ravagers are ravagers located in Deeproot in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162951,
@@ -10491,7 +10295,7 @@ NS.RegisterNamedMob(82437, {
 -- === END: 82437 ===
 
 -- === ENTRY: 86265 ===
--- generated: 14d5723a2d4e
+-- generated: 16571a0b2a3c
 NS.RegisterNamedMob(86265, {
     name = "Sulfurscale Hydra",
     subtitle = "Hydra",
@@ -10505,7 +10309,6 @@ NS.RegisterNamedMob(86265, {
         { "Status", "Killable" },
     },
     summary = [=[Sulfurscale Hydras are hydras located in Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177866,
@@ -10549,7 +10352,7 @@ NS.RegisterNamedMob(85724, {
 -- === END: 85724 ===
 
 -- === ENTRY: 88582 ===
--- generated: e1e5b22131e0
+-- generated: a886ef1700d0
 NS.RegisterNamedMob(88582, {
     name = "Swift Onyx Flayer",
     subtitle = "Ravager",
@@ -10563,7 +10366,6 @@ NS.RegisterNamedMob(88582, {
         { "Status", "Killable" },
     },
     summary = [=[Swift Onyx Flayer is a ravager located at the Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177156,
@@ -10590,7 +10392,7 @@ NS.RegisterNamedMob(88582, {
 -- === END: 88582 ===
 
 -- === ENTRY: 85725 ===
--- generated: 2bad2bd170a3
+-- generated: e89533579a7c
 NS.RegisterNamedMob(85725, {
     name = "Tailthrasher Vinebender",
     subtitle = "Saberon · Tailthrasher tribe",
@@ -10605,7 +10407,6 @@ NS.RegisterNamedMob(85725, {
         { "Status", "Killable" },
     },
     summary = [=[Tailthrasher Vinebenders are saberon located in Tailthrasher Basin in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crushing Vines",
@@ -10695,7 +10496,7 @@ NS.RegisterNamedMob(86410, {
 -- === END: 86410 ===
 
 -- === ENTRY: 81535 ===
--- generated: cd2ee843b43d
+-- generated: 32b3f68fe351
 NS.RegisterNamedMob(81535, {
     name = "Tarlna the Ageless",
     subtitle = "Genesaur",
@@ -10713,7 +10514,6 @@ NS.RegisterNamedMob(81535, {
 
         As a world boss, Tarlna started spawning the week of December 2, 2014 after the weekly maintenance. Either Tarlna or Drov the Ruiner will spawn each week in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Colossal Blow",
@@ -10814,7 +10614,7 @@ NS.RegisterNamedMob(81535, {
 -- === END: 81535 ===
 
 -- === ENTRY: 90073 ===
--- generated: 37bb6886176b
+-- generated: 70891ad8467c
 NS.RegisterNamedMob(90073, {
     name = "Tangled Lobstrok",
     subtitle = "Lobstrok",
@@ -10829,7 +10629,6 @@ NS.RegisterNamedMob(90073, {
         { "Status", "Killable" },
     },
     summary = [=[Tangled Lobstrok is a lobstrok located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179569,
@@ -10847,7 +10646,7 @@ NS.RegisterNamedMob(90073, {
 -- === END: 90073 ===
 
 -- === ENTRY: 83824 ===
--- generated: fb841f6b67fb
+-- generated: 7a582ae7c04f
 NS.RegisterNamedMob(83824, {
     name = "Tarlna Infested",
     subtitle = "Infested",
@@ -10862,7 +10661,6 @@ NS.RegisterNamedMob(83824, {
         { "Status", "Killable" },
     },
     summary = [=[Tarlna Infested are infested located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176292,
@@ -10878,7 +10676,7 @@ NS.RegisterNamedMob(83824, {
 -- === END: 83824 ===
 
 -- === ENTRY: 88279 ===
--- generated: 0e6d206b94aa
+-- generated: cbe33c424391
 NS.RegisterNamedMob(88279, {
     name = "Twisted Guardian",
     subtitle = "Infested",
@@ -10892,7 +10690,6 @@ NS.RegisterNamedMob(88279, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Guardians are infested located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81574,
@@ -10943,7 +10740,7 @@ NS.RegisterNamedMob(80744, {
 -- === END: 80744 ===
 
 -- === ENTRY: 85809 ===
--- generated: f2d9ab162f0d
+-- generated: f9a42cf6d8a7
 NS.RegisterNamedMob(85809, {
     name = "Thorny Leafling",
     subtitle = "Podling",
@@ -10957,7 +10754,6 @@ NS.RegisterNamedMob(85809, {
         { "Status", "Killable" },
     },
     summary = [=[Thorny Leaflings are podlings found in Iyun Weald in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174732,
@@ -10975,7 +10771,7 @@ NS.RegisterNamedMob(85809, {
 -- === END: 85809 ===
 
 -- === ENTRY: 86259 ===
--- generated: f284677e252d
+-- generated: c1cd7479c581
 NS.RegisterNamedMob(86259, {
     name = "Valstil",
     subtitle = "Botani",
@@ -10989,7 +10785,6 @@ NS.RegisterNamedMob(86259, {
         { "Status", "Killable" },
     },
     summary = [=[Valstil is a botani located at the Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176280,
@@ -11014,7 +10809,7 @@ NS.RegisterNamedMob(86259, {
 -- === END: 86259 ===
 
 -- === ENTRY: 82086 ===
--- generated: 1d2d368a2018
+-- generated: 7ba4d53f08d8
 NS.RegisterNamedMob(82086, {
     name = "Thornvine Flytrap",
     subtitle = "Plant",
@@ -11028,7 +10823,6 @@ NS.RegisterNamedMob(82086, {
         { "Status", "Killable" },
     },
     summary = [=[Thornvine Flytraps are plants located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flytrap Vapors",
@@ -11041,7 +10835,7 @@ NS.RegisterNamedMob(82086, {
 -- === END: 82086 ===
 
 -- === ENTRY: 75094 ===
--- generated: a249559d2d0a
+-- generated: 5e8f21fdeed2
 NS.RegisterNamedMob(75094, {
     name = "Utrophis",
     subtitle = "Water elemental",
@@ -11055,7 +10849,6 @@ NS.RegisterNamedMob(75094, {
         { "Status", "Killable" },
     },
     summary = [=[Utrophis is a water elemental located at Evermorn Rise in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164943,
@@ -11087,7 +10880,7 @@ NS.RegisterNamedMob(75094, {
 -- === END: 75094 ===
 
 -- === ENTRY: 82724 ===
--- generated: 804682aaf1b8
+-- generated: 4c7e4a19e66b
 NS.RegisterNamedMob(82724, {
     name = "Tog the Earthrender",
     subtitle = "Magnaron",
@@ -11101,7 +10894,6 @@ NS.RegisterNamedMob(82724, {
         { "Status", "Killable" },
     },
     summary = [=[Tog the Earthrender is a large magnaron found fighting with Ula at the Fertile Ground in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172807,
@@ -11136,7 +10928,7 @@ NS.RegisterNamedMob(82724, {
 -- === END: 82724 ===
 
 -- === ENTRY: 80371 ===
--- generated: 7f38ae717d9e
+-- generated: 78d0a29e0bff
 NS.RegisterNamedMob(80371, {
     name = "Typhon",
     subtitle = "Hydra",
@@ -11150,7 +10942,6 @@ NS.RegisterNamedMob(80371, {
         { "Status", "Killable" },
     },
     summary = [=[Typhon is a hydra located on the shores east of the Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161971,
@@ -11211,7 +11002,7 @@ NS.RegisterNamedMob(81213, {
 -- === END: 81213 ===
 
 -- === ENTRY: 91659 ===
--- generated: aa1e57b7dfc6
+-- generated: 0d33fad60709
 NS.RegisterNamedMob(91659, {
     name = "Unleashed Wargronn",
     subtitle = "Gronn · Iron Horde",
@@ -11226,7 +11017,6 @@ NS.RegisterNamedMob(91659, {
         { "Status", "Killable" },
     },
     summary = [=[Unleashed Wargronn are gronn located at the Iron Docks in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -11253,7 +11043,7 @@ NS.RegisterNamedMob(91659, {
 -- === END: 91659 ===
 
 -- === ENTRY: 82723 ===
--- generated: 73fbae13f118
+-- generated: 2e25c1456ec8
 NS.RegisterNamedMob(82723, {
     name = "Ula",
     subtitle = "Genesaur",
@@ -11268,7 +11058,6 @@ NS.RegisterNamedMob(82723, {
         { "Status", "Killable" },
     },
     summary = [=[Ula is a genesaur found fighting with Tog the Earthrender at the Fertile Ground in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Germinate",
@@ -11303,7 +11092,7 @@ NS.RegisterNamedMob(82723, {
 -- === END: 82723 ===
 
 -- === ENTRY: 84233 ===
--- generated: 8d0964dcb4d4
+-- generated: bbcb4a08142e
 NS.RegisterNamedMob(84233, {
     name = "Thrashtalon Vulture",
     subtitle = "Condor",
@@ -11317,7 +11106,6 @@ NS.RegisterNamedMob(84233, {
         { "Status", "Killable" },
     },
     summary = [=[Thrashtalon Vultures are condors located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173302,
@@ -11336,7 +11124,7 @@ NS.RegisterNamedMob(84233, {
 -- === END: 84233 ===
 
 -- === ENTRY: 90070 ===
--- generated: 32eb50435fbd
+-- generated: b59efe01cad4
 NS.RegisterNamedMob(90070, {
     name = "Tremor",
     subtitle = "Rockworm",
@@ -11351,7 +11139,6 @@ NS.RegisterNamedMob(90070, {
         { "Status", "Killable" },
     },
     summary = [=[Tremor is a large level 101 elite rockworm found on the western beach of Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179591,
@@ -11380,7 +11167,7 @@ NS.RegisterNamedMob(90070, {
 -- === END: 90070 ===
 
 -- === ENTRY: 81685 ===
--- generated: 94d5d11eb69e
+-- generated: 1a74b02b02e0
 NS.RegisterNamedMob(81685, {
     name = "Turbulent Steamfury",
     subtitle = "Water fury",
@@ -11394,7 +11181,6 @@ NS.RegisterNamedMob(81685, {
         { "Status", "Killable" },
     },
     summary = [=[Turbulent Steamfuries are water furies located in the Sulfur Basin in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173169,
@@ -11415,7 +11201,7 @@ NS.RegisterNamedMob(81685, {
 -- === END: 81685 ===
 
 -- === ENTRY: 89031 ===
--- generated: def4b6c54c55
+-- generated: 14b9451c0bcb
 NS.RegisterNamedMob(89031, {
     name = "Typhon Broodmother",
     subtitle = "Hydra",
@@ -11429,7 +11215,6 @@ NS.RegisterNamedMob(89031, {
         { "Status", "Killable" },
     },
     summary = [=[Typhon Broodmother is a hydra located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162908,
@@ -11443,7 +11228,7 @@ NS.RegisterNamedMob(89031, {
 -- === END: 89031 ===
 
 -- === ENTRY: 83393 ===
--- generated: 4f88999b4fd1
+-- generated: cb10b3d4346b
 NS.RegisterNamedMob(83393, {
     name = "Typhon Scout",
     subtitle = "Hydra",
@@ -11457,7 +11242,6 @@ NS.RegisterNamedMob(83393, {
         { "Status", "Killable" },
     },
     summary = [=[Typhon Scouts are hydras located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162908,
@@ -11471,7 +11255,7 @@ NS.RegisterNamedMob(83393, {
 -- === END: 83393 ===
 
 -- === ENTRY: 81730 ===
--- generated: f8ec8df95ded
+-- generated: 427029b1ef4a
 NS.RegisterNamedMob(81730, {
     name = "Thornling Scavenger",
     subtitle = "Podling",
@@ -11485,7 +11269,6 @@ NS.RegisterNamedMob(81730, {
         { "Status", "Killable" },
     },
     summary = [=[Thornling Scavengers are podlings found in groups of four at Dionor's Demise in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169519,
@@ -11499,7 +11282,7 @@ NS.RegisterNamedMob(81730, {
 -- === END: 81730 ===
 
 -- === ENTRY: 88150 ===
--- generated: 75a1d444c0a3
+-- generated: 0ba82218d1ae
 NS.RegisterNamedMob(88150, {
     name = "Untamed Mandragora",
     subtitle = "Mandragora",
@@ -11515,7 +11298,6 @@ NS.RegisterNamedMob(88150, {
     summary = [=[
         Untamed Mandragoras are mandragoras that are summoned while fighting Tarlna the Ageless at Deeproot in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176035,
@@ -11553,7 +11335,7 @@ NS.RegisterNamedMob(86874, {
 -- === END: 86874 ===
 
 -- === ENTRY: 85807 ===
--- generated: 39de44a157d3
+-- generated: fb0b17606695
 NS.RegisterNamedMob(85807, {
     name = "Weald Stinger",
     subtitle = "Ravager wasp",
@@ -11567,7 +11349,6 @@ NS.RegisterNamedMob(85807, {
         { "Status", "Killable" },
     },
     summary = [=[Weald Stingers are ravager wasps located in Iyun Weald in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167119,
@@ -11596,7 +11377,7 @@ NS.RegisterNamedMob(85807, {
 -- === END: 85807 ===
 
 -- === ENTRY: 77226 ===
--- generated: 211c75ef1311
+-- generated: bbd656acc155
 NS.RegisterNamedMob(77226, {
     name = "Vined Guardian",
     subtitle = "Infested",
@@ -11610,7 +11391,6 @@ NS.RegisterNamedMob(77226, {
         { "Status", "Killable" },
     },
     summary = [=[Vined Guardians are infested located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174923,
@@ -11687,7 +11467,7 @@ NS.RegisterNamedMob(85779, {
 -- === END: 85779 ===
 
 -- === ENTRY: 86266 ===
--- generated: 3e1c194100f5
+-- generated: c9dda3db0024
 NS.RegisterNamedMob(86266, {
     name = "Venolasix",
     subtitle = "Hydra",
@@ -11701,7 +11481,6 @@ NS.RegisterNamedMob(86266, {
         { "Status", "Killable" },
     },
     summary = [=[Venolasix is a hydra located at the Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177652,
@@ -11723,7 +11502,7 @@ NS.RegisterNamedMob(86266, {
 -- === END: 86266 ===
 
 -- === ENTRY: 86260 ===
--- generated: 5937cf7a2273
+-- generated: 08c541b39e82
 NS.RegisterNamedMob(86260, {
     name = "Wild Mandragora",
     subtitle = "Mandragora",
@@ -11737,7 +11516,6 @@ NS.RegisterNamedMob(86260, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Mandragoras are mandragoras located in Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177779,
@@ -11757,7 +11535,7 @@ NS.RegisterNamedMob(86260, {
 -- === END: 86260 ===
 
 -- === ENTRY: 75113 ===
--- generated: 637d79332db7
+-- generated: 3426a9539916
 NS.RegisterNamedMob(75113, {
     name = "Venomfang Spider",
     subtitle = "Spider",
@@ -11772,7 +11550,6 @@ NS.RegisterNamedMob(75113, {
         { "Status", "Killable" },
     },
     summary = [=[Venomfang Spiders are spiders located in Forgotten Caves in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165658,
@@ -11824,7 +11601,7 @@ NS.RegisterNamedMob(81634, {
 -- === END: 81634 ===
 
 -- === ENTRY: 86263 ===
--- generated: 87bbd3ddf233
+-- generated: ce6f85c24c4b
 NS.RegisterNamedMob(86263, {
     name = "Venomous Ravager",
     subtitle = "Ravager",
@@ -11838,7 +11615,6 @@ NS.RegisterNamedMob(86263, {
         { "Status", "Killable" },
     },
     summary = [=[Venomous Ravager is a ravager located in Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177576,
@@ -11870,7 +11646,7 @@ NS.RegisterNamedMob(86263, {
 -- === END: 86263 ===
 
 -- === ENTRY: 88583 ===
--- generated: fafd970d9fdf
+-- generated: cca6f39e7c1c
 NS.RegisterNamedMob(88583, {
     name = "Grove Warden Yal",
     subtitle = "Botani",
@@ -11884,7 +11660,6 @@ NS.RegisterNamedMob(88583, {
         { "Status", "Killable" },
     },
     summary = [=[Grove Warden Yal is a botani located at the Everbloom Wilds in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176261,
@@ -11926,7 +11701,7 @@ NS.RegisterNamedMob(88583, {
 -- === END: 88583 ===
 
 -- === ENTRY: 78571 ===
--- generated: dab9c5534b73
+-- generated: e689fd8e419e
 NS.RegisterNamedMob(78571, {
     name = "Witherhide Mother",
     subtitle = "Clefthoof",
@@ -11940,7 +11715,6 @@ NS.RegisterNamedMob(78571, {
         { "Status", "Killable" },
     },
     summary = [=[Witherhide Mothers are clefthooves located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158141,
@@ -11964,7 +11738,7 @@ NS.RegisterNamedMob(78571, {
 -- === END: 78571 ===
 
 -- === ENTRY: 76517 ===
--- generated: dcaf1135fa04
+-- generated: 1936c1af76ff
 NS.RegisterNamedMob(76517, {
     name = "Venomfang Spiderling",
     subtitle = "Spider",
@@ -11985,7 +11759,6 @@ NS.RegisterNamedMob(76517, {
 
         They are also found in Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154447,
@@ -11999,7 +11772,7 @@ NS.RegisterNamedMob(76517, {
 -- === END: 76517 ===
 
 -- === ENTRY: 81791 ===
--- generated: 12289ba75ad9
+-- generated: e8c067441f70
 NS.RegisterNamedMob(81791, {
     name = "Vine Beast",
     subtitle = "Mandragora",
@@ -12013,7 +11786,6 @@ NS.RegisterNamedMob(81791, {
         { "Status", "Killable" },
     },
     summary = [=[Vine Beasts are mandragoras located in Moira's Reach in Gorgrond. They were encountered by Yrel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161533,
@@ -12036,7 +11808,7 @@ NS.RegisterNamedMob(81791, {
 -- === END: 81791 ===
 
 -- === ENTRY: 86134 ===
--- generated: f92bee9359d6
+-- generated: 6865182c7678
 NS.RegisterNamedMob(86134, {
     name = "Vicious Cave Basilisk",
     subtitle = "Basilisk",
@@ -12050,7 +11822,6 @@ NS.RegisterNamedMob(86134, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Cave Basilisks are basilisks located in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173180,
@@ -12066,7 +11837,7 @@ NS.RegisterNamedMob(86134, {
 -- === END: 86134 ===
 
 -- === ENTRY: 86417 ===
--- generated: 0e263a774392
+-- generated: 5ade80084c95
 NS.RegisterNamedMob(86417, {
     name = "Vicious Sea Serpent",
     subtitle = "Sea serpent",
@@ -12082,7 +11853,6 @@ NS.RegisterNamedMob(86417, {
     summary = [=[
         Vicious Sea Serpents are sea serpents found in the Barrier Sea, immediately east of the Crimson Fen in Gorgrond.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175960,
@@ -12096,7 +11866,7 @@ NS.RegisterNamedMob(86417, {
 -- === END: 86417 ===
 
 -- === ENTRY: 78572 ===
--- generated: df05c84db7a1
+-- generated: 62281a9a976a
 NS.RegisterNamedMob(78572, {
     name = "Wild Witherhide Bull",
     subtitle = "Clefthoof",
@@ -12110,7 +11880,6 @@ NS.RegisterNamedMob(78572, {
         { "Status", "Killable" },
     },
     summary = [=[The Wild Witherhide Bull is a clefthoof found at the Witherwind Pass in Gorgrond.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158337,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 207946 ===
--- generated: ad298ec6049b
+-- generated: 389674823265
 NS.RegisterNamedMob(207946, {
     name = "Captain Dailcry",
     subtitle = "Arathi · Arathi Empire",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(207946, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Dailcry is a boss in Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 447439,
@@ -159,7 +158,7 @@ NS.RegisterNamedMob(207946, {
 -- === END: 207946 ===
 
 -- === ENTRY: 207939 ===
--- generated: 667b397adbff
+-- generated: f6b634d49a0b
 NS.RegisterNamedMob(207939, {
     name = "Baron Braunpyke",
     subtitle = "Arathi · Arathi Empire",
@@ -174,7 +173,6 @@ NS.RegisterNamedMob(207939, {
         { "Status", "Killable" },
     },
     summary = [=[Baron Braunpyke is a boss in Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422969,
@@ -306,7 +304,7 @@ NS.RegisterNamedMob(207939, {
 -- === END: 207939 ===
 
 -- === ENTRY: 207940 ===
--- generated: 28f3c7bedfa9
+-- generated: ec9a599a0d6e
 NS.RegisterNamedMob(207940, {
     name = "Prioress Murrpray",
     subtitle = "Arathi · Arathi Empire",
@@ -321,7 +319,6 @@ NS.RegisterNamedMob(207940, {
         { "Status", "Killable" },
     },
     summary = [=[Prioress Murrpray is a boss in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423588,
@@ -441,7 +438,7 @@ NS.RegisterNamedMob(207940, {
 -- === END: 207940 ===
 
 -- === ENTRY: 221486 ===
--- generated: fbbc0f1fdd4f
+-- generated: d6644f557ddc
 NS.RegisterNamedMob(221486, {
     name = "Sir Theleon Braunpyke",
     subtitle = "Hallowfall Arathi",
@@ -456,7 +453,6 @@ NS.RegisterNamedMob(221486, {
     summary = [=[
         Sir Theleon Braunpyke is an Arathi located in Morgaen's Tears in Hallowfall. After Aelric Leid's attack on the Veneration Grounds, Theleon and his brother Sybaestan worked to remove the lingering kobyss plaguing the area when they were joined by an outsider sent by General Steelstrike. Together, they killed many kobyss and stole their staves to stop their necromancy. However, Theleon fell in battle when they went to kill the kobyss leading the attacks. His brother brought him to the Priory of the Sacred Flame so Sister Etna Blayze could perform his funeral, however, his corpse disappeared before it could be burned. Prioress Haelsey Murrpray and Sybaestan stole his body and resurrected him as an undead, alongside other fallen Arathi, with the power of the Sacred Flame in her plan to conquer all of Khaz Algar. Their plan was stopped by outsiders sent by General Steelstrike, and Theleon was finally laid to rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324447,
@@ -508,7 +504,7 @@ NS.RegisterNamedMob(221486, {
 -- === END: 221486 ===
 
 -- === ENTRY: 212827 ===
--- generated: 3c48ecb426e3
+-- generated: 5cb5df338a31
 NS.RegisterNamedMob(212827, {
     name = "High Priest Aemya",
     subtitle = "Arathi · Church of the Sacred Flame",
@@ -523,7 +519,6 @@ NS.RegisterNamedMob(212827, {
         { "Status", "Killable" },
     },
     summary = [=[High Priest Aemya is an Arathi located at Sanctified Grounds in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427359,
@@ -558,7 +553,7 @@ NS.RegisterNamedMob(212827, {
 -- === END: 212827 ===
 
 -- === ENTRY: 212831 ===
--- generated: ba8335329714
+-- generated: a630d21cb3d7
 NS.RegisterNamedMob(212831, {
     name = "Forge Master Damian",
     subtitle = "Arathi",
@@ -572,7 +567,6 @@ NS.RegisterNamedMob(212831, {
         { "Status", "Killable" },
     },
     summary = [=[Forge Master Damian is an Arathi located at Sanctified Grounds in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427359,
@@ -673,7 +667,7 @@ NS.RegisterNamedMob(211290, {
 -- === END: 211290 ===
 
 -- === ENTRY: 222927 ===
--- generated: 824049cd1928
+-- generated: f5d9b10638fd
 NS.RegisterNamedMob(222927, {
     name = "Sacred Flame Vintner",
     subtitle = "Arathi · Church of the Sacred Flame",
@@ -690,7 +684,6 @@ NS.RegisterNamedMob(222927, {
     summary = [=[
         Sacred Flame Vintners are Arathi located at the Sanctified Grounds in the Priory of the Sacred Flame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452134,
@@ -711,7 +704,7 @@ NS.RegisterNamedMob(222927, {
 -- === END: 222927 ===
 
 -- === ENTRY: 206705 ===
--- generated: e862328838ac
+-- generated: 525da0c6bf70
 NS.RegisterNamedMob(206705, {
     name = "Arathi Footman",
     subtitle = "Arathi",
@@ -725,7 +718,6 @@ NS.RegisterNamedMob(206705, {
         { "Status", "Killable" },
     },
     summary = [=[Arathi Footmen are Arathi located in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427359,
@@ -755,7 +747,7 @@ NS.RegisterNamedMob(206705, {
 -- === END: 206705 ===
 
 -- === ENTRY: 206696 ===
--- generated: 69f54b5535e3
+-- generated: 8844ecaff9e3
 NS.RegisterNamedMob(206696, {
     name = "Arathi Knight (Priory of the Sacred Flame)",
     subtitle = "Arathi",
@@ -769,7 +761,6 @@ NS.RegisterNamedMob(206696, {
         { "Status", "Killable" },
     },
     summary = [=[Arathi Knights are Arathi located at the Sanctified Grounds in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427359,
@@ -807,7 +798,7 @@ NS.RegisterNamedMob(206696, {
 -- === END: 206696 ===
 
 -- === ENTRY: 206694 ===
--- generated: 11525ba61b1f
+-- generated: 55a945956d1f
 NS.RegisterNamedMob(206694, {
     name = "Fervent Sharpshooter",
     subtitle = "Arathi",
@@ -823,7 +814,6 @@ NS.RegisterNamedMob(206694, {
     summary = [=[
         Fervent Sharpshooters are Arathi located at the Sanctified Grounds in the Priory of the Sacred Flame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453461,
@@ -856,7 +846,7 @@ NS.RegisterNamedMob(206694, {
 -- === END: 206694 ===
 
 -- === ENTRY: 206697 ===
--- generated: 015ee28e8cd0
+-- generated: 31e5876d2103
 NS.RegisterNamedMob(206697, {
     name = "Devout Priest (Priory of the Sacred Flame)",
     subtitle = "Arathi · Church of the Sacred Flame",
@@ -871,7 +861,6 @@ NS.RegisterNamedMob(206697, {
         { "Status", "Killable" },
     },
     summary = [=[Devout Priests are Arathi located at the Sanctified Grounds in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427359,
@@ -909,7 +898,7 @@ NS.RegisterNamedMob(206697, {
 -- === END: 206697 ===
 
 -- === ENTRY: 206698 ===
--- generated: 99078ebcb46a
+-- generated: 0e21f5fc2f70
 NS.RegisterNamedMob(206698, {
     name = "Fanatical Conjuror",
     subtitle = "Arathi",
@@ -923,7 +912,6 @@ NS.RegisterNamedMob(206698, {
         { "Status", "Killable" },
     },
     summary = [=[Fanatical Conjurors are Arathi located at the Sanctified Grounds in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427469,
@@ -944,7 +932,7 @@ NS.RegisterNamedMob(206698, {
 -- === END: 206698 ===
 
 -- === ENTRY: 206710 ===
--- generated: 1b0bf78d6fed
+-- generated: 2923d8834bee
 NS.RegisterNamedMob(206710, {
     name = "Lightspawn (Priory of the Sacred Flame)",
     subtitle = "Lightspawn",
@@ -958,7 +946,6 @@ NS.RegisterNamedMob(206710, {
         { "Status", "Killable" },
     },
     summary = [=[Lightspawn are lightspawn located at the Sanctified Grounds in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427601,
@@ -979,7 +966,7 @@ NS.RegisterNamedMob(206710, {
 -- === END: 206710 ===
 
 -- === ENTRY: 206704 ===
--- generated: 76c1d317be6e
+-- generated: 48ebc2ec5553
 NS.RegisterNamedMob(206704, {
     name = "Ardent Paladin",
     subtitle = "Arathi · Church of the Sacred Flame",
@@ -994,7 +981,6 @@ NS.RegisterNamedMob(206704, {
         { "Status", "Killable" },
     },
     summary = [=[Ardent Paladins are Arathi located in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424429,
@@ -1041,7 +1027,7 @@ NS.RegisterNamedMob("arathi_neophyte", {
 -- === END: arathi_neophyte ===
 
 -- === ENTRY: 221760 ===
--- generated: 2f2b34a193b5
+-- generated: 1c498abdb12e
 NS.RegisterNamedMob(221760, {
     name = "Risen Mage (Priory of the Sacred Flame)",
     subtitle = "Zombie",
@@ -1055,7 +1041,6 @@ NS.RegisterNamedMob(221760, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Mages are Arathi zombies located in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427469,
@@ -1079,7 +1064,7 @@ NS.RegisterNamedMob(221760, {
 -- === END: 221760 ===
 
 -- === ENTRY: 212835 ===
--- generated: c5b819895854
+-- generated: b757c28aa202
 NS.RegisterNamedMob(212835, {
     name = "Risen Footman",
     subtitle = "Zombie",
@@ -1093,7 +1078,6 @@ NS.RegisterNamedMob(212835, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Footmen are Arathi zombies located in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 435148,
@@ -1112,7 +1096,7 @@ NS.RegisterNamedMob(212835, {
 -- === END: 212835 ===
 
 -- === ENTRY: 212826 ===
--- generated: 32426b527124
+-- generated: 52327eaa96ca
 NS.RegisterNamedMob(212826, {
     name = "Guard Captain Suleyman",
     subtitle = "Arathi",
@@ -1128,7 +1112,6 @@ NS.RegisterNamedMob(212826, {
     summary = [=[
         Guard Captain Suleyman is an Arathi located at Sanctified Grounds in the Priory of the Sacred Flame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427359,
@@ -1158,7 +1141,7 @@ NS.RegisterNamedMob(212826, {
 -- === END: 212826 ===
 
 -- === ENTRY: 206699 ===
--- generated: 81a3c69d9b62
+-- generated: 46addb32f6b5
 NS.RegisterNamedMob(206699, {
     name = "War Lynx",
     subtitle = "Imperial lynx",
@@ -1172,7 +1155,6 @@ NS.RegisterNamedMob(206699, {
         { "Status", "Killable" },
     },
     summary = [=[War Lynxes are imperial lynxes located at the Sanctified Grounds in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427359,
@@ -1195,7 +1177,7 @@ NS.RegisterNamedMob(206699, {
 -- === END: 206699 ===
 
 -- === ENTRY: 207949 ===
--- generated: d29cdfec19a0
+-- generated: 421a0a8da9c0
 NS.RegisterNamedMob(207949, {
     name = "Zealous Templar",
     subtitle = "Arathi · Church of the Sacred Flame",
@@ -1210,7 +1192,6 @@ NS.RegisterNamedMob(207949, {
         { "Status", "Killable" },
     },
     summary = [=[Zealous Templars are Arathi located in the Priory of the Sacred Flame.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444705,

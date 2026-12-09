@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 41016 ===
--- generated: e96754a7ee9d
+-- generated: cfc0a5030194
 NS.RegisterNamedMob(41016, {
     name = "Gilblin Hoarder",
     subtitle = "Gilgoblin",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(41016, {
         { "Status", "Killable" },
     },
     summary = [=[Gilblin Hoarders are gilgoblins found at Gurboggle's Ledge in Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79379,
@@ -41,7 +40,7 @@ NS.RegisterNamedMob(41016, {
 -- === END: 41016 ===
 
 -- === ENTRY: 39964 ===
--- generated: d70beb719363
+-- generated: c9625e9bd947
 NS.RegisterNamedMob(39964, {
     name = "Akasha",
     subtitle = "Sea serpent",
@@ -57,7 +56,6 @@ NS.RegisterNamedMob(39964, {
     summary = [=[
         Akasha is a giant sea serpent that swims in the sea serpent swarm above Gorrok's Lament in the Kelp'thar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79400,
@@ -135,7 +133,7 @@ NS.RegisterNamedMob(39913, {
 -- === END: 39913 ===
 
 -- === ENTRY: 41183 ===
--- generated: 848a8dee74c1
+-- generated: 89f9dd32d980
 NS.RegisterNamedMob(41183, {
     name = "Gilblingle",
     subtitle = "Gilgoblin",
@@ -151,7 +149,6 @@ NS.RegisterNamedMob(41183, {
     summary = [=[
         Gilblingle is a gilgoblin found at Gurboggle's Ledge in Kelp'thar Forest. He is the cousin of the self-proclaimed gilgoblin king, King Gurboggle. Gurboggle threatened and harassed Gilblingle to no end in an attempt to obtain his family treasure, but ultimately Gilblingle couldn't take it anymore, and so decided to bury the treasure and feed the treasure map to Blackfin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79413,
@@ -208,7 +205,7 @@ NS.RegisterNamedMob(40466, {
 -- === END: 40466 ===
 
 -- === ENTRY: 40987 ===
--- generated: 3223184a1676
+-- generated: 4ef33af453c7
 NS.RegisterNamedMob(40987, {
     name = "Gnash",
     subtitle = "Sea giant",
@@ -225,7 +222,6 @@ NS.RegisterNamedMob(40987, {
     summary = [=[
         Gnash is an elite sea giant that wanders Kelp'thar Forest. He can be killed to turn in his head, but only after you have completed the quest Ain't Too Proud to Beg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81026,
@@ -278,7 +274,7 @@ NS.RegisterNamedMob(41098, {
 -- === END: 41098 ===
 
 -- === ENTRY: 41042 ===
--- generated: 4daef0c2ad4d
+-- generated: e4599cbc7cb8
 NS.RegisterNamedMob(41042, {
     name = "Giant Sea Grub",
     subtitle = "Larva",
@@ -293,7 +289,6 @@ NS.RegisterNamedMob(41042, {
     summary = [=[
         Giant Sea Grubs are larvae that crawl on the sea floor at Gorrok's Lament in Kelp'thar Forest of Vashj'ir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35201,
@@ -367,7 +362,7 @@ NS.RegisterNamedMob(40370, {
 -- === END: 40370 ===
 
 -- === ENTRY: 41018 ===
--- generated: 865939bc421f
+-- generated: 992dffce1623
 NS.RegisterNamedMob(41018, {
     name = "King Gurboggle",
     subtitle = "Gilgoblin",
@@ -385,7 +380,6 @@ NS.RegisterNamedMob(41018, {
 
         In an attempt to acquire his cousin Gilblingle's family fortune, Gurboggle threatened and harassed him to no end, until Gilblingle buried the treasure and fed the treasure map to Blackfin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -425,7 +419,7 @@ NS.RegisterNamedMob(41018, {
 -- === END: 41018 ===
 
 -- === ENTRY: 39948 ===
--- generated: 7d031d6b2fd1
+-- generated: caf4d6540b9c
 NS.RegisterNamedMob(39948, {
     name = "Brinescale Serpent",
     subtitle = "Sea serpent",
@@ -439,7 +433,6 @@ NS.RegisterNamedMob(39948, {
         { "Status", "Killable" },
     },
     summary = [=[Brinescale Serpents are sea serpents that swim around Seafarer's Tomb and Smuggler's Scar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79400,
@@ -461,7 +454,7 @@ NS.RegisterNamedMob(39948, {
 -- === END: 39948 ===
 
 -- === ENTRY: 41530 ===
--- generated: fc0bc36e652d
+-- generated: cf3e7f363579
 NS.RegisterNamedMob(41530, {
     name = "Warden Azjakir",
     subtitle = "Naga · Zin'jatar",
@@ -478,7 +471,6 @@ NS.RegisterNamedMob(41530, {
     summary = [=[
         Warden Azjakir is the leader of the naga forces in the Clutch of Kelp'thar Forest, keeping watch over Alliance and Horde prisoners. Erunak Stonespeaker wants him dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86407,
@@ -501,7 +493,7 @@ NS.RegisterNamedMob(41530, {
 -- === END: 41530 ===
 
 -- === ENTRY: 41997 ===
--- generated: 203f1efd086d
+-- generated: 7488d8d70c6b
 NS.RegisterNamedMob(41997, {
     name = "Famished Great Shark",
     subtitle = "Shark",
@@ -516,7 +508,6 @@ NS.RegisterNamedMob(41997, {
         { "Status", "Alive" },
     },
     summary = [=[Famished Great Sharks are sharks found at Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -534,7 +525,7 @@ NS.RegisterNamedMob(41997, {
 -- === END: 41997 ===
 
 -- === ENTRY: 41017 ===
--- generated: 6a580ff5b1e0
+-- generated: 30119d4eb573
 NS.RegisterNamedMob(41017, {
     name = "Gilblin Collector",
     subtitle = "Gilgoblin",
@@ -548,7 +539,6 @@ NS.RegisterNamedMob(41017, {
         { "Status", "Killable" },
     },
     summary = [=[Gilblin Collectors are gilgoblins found in Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79413,
@@ -577,7 +567,7 @@ NS.RegisterNamedMob(41017, {
 -- === END: 41017 ===
 
 -- === ENTRY: 39918 ===
--- generated: 23d43cf54b58
+-- generated: 3b842fbee446
 NS.RegisterNamedMob(39918, {
     name = "Clacksnap Pincer",
     subtitle = "Makrura",
@@ -591,7 +581,6 @@ NS.RegisterNamedMob(39918, {
         { "Status", "Killable" },
     },
     summary = [=[Clacksnap Pincers are makrura located in central Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -614,7 +603,7 @@ NS.RegisterNamedMob(39918, {
 -- === END: 39918 ===
 
 -- === ENTRY: 41746 ===
--- generated: 271d9be6b659
+-- generated: 1fd056323610
 NS.RegisterNamedMob(41746, {
     name = "Gilblin Plunderer",
     subtitle = "Gilgoblin",
@@ -628,7 +617,6 @@ NS.RegisterNamedMob(41746, {
         { "Status", "Killable" },
     },
     summary = [=[Gilblin Plunderers are gilgoblins found in northwestern Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79379,
@@ -657,7 +645,7 @@ NS.RegisterNamedMob(41746, {
 -- === END: 41746 ===
 
 -- === ENTRY: 40677 ===
--- generated: 73ff30143ac7
+-- generated: 72afd303e107
 NS.RegisterNamedMob(40677, {
     name = "Gilblin Scavenger",
     subtitle = "Gilgoblin",
@@ -672,7 +660,6 @@ NS.RegisterNamedMob(40677, {
         { "Status", "Killable" },
     },
     summary = [=[Gilblin Scavengers are gilgoblins found around Seafarer's Tomb in Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79379,
@@ -725,7 +712,7 @@ NS.RegisterNamedMob(40223, {
 -- === END: 40223 ===
 
 -- === ENTRY: 41002 ===
--- generated: 01b205811545
+-- generated: 4a8df5686efa
 NS.RegisterNamedMob(41002, {
     name = "Slickskin Eel",
     subtitle = "Eel",
@@ -741,7 +728,6 @@ NS.RegisterNamedMob(41002, {
     summary = [=[
         Slickskin Eels are eels that swims in the vicinity of Gorrok's Lament and among the Kelp'thar Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79356,
@@ -765,7 +751,7 @@ NS.RegisterNamedMob(41002, {
 -- === END: 41002 ===
 
 -- === ENTRY: 41549 ===
--- generated: 639f2379a953
+-- generated: 837d5ee3a2e5
 NS.RegisterNamedMob(41549, {
     name = "Zin'jatar Overseer",
     subtitle = "Naga · Zin'jatar",
@@ -780,7 +766,6 @@ NS.RegisterNamedMob(41549, {
         { "Status", "Killable" },
     },
     summary = [=[Zin'jatar Overseers are naga located in the Clutch in Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79583,
@@ -803,7 +788,7 @@ NS.RegisterNamedMob(41549, {
 -- === END: 41549 ===
 
 -- === ENTRY: 40855 ===
--- generated: ad65095bc34c
+-- generated: 2bff77cfab36
 NS.RegisterNamedMob(40855, {
     name = "Slitherfin Eel",
     subtitle = "Eel",
@@ -817,7 +802,6 @@ NS.RegisterNamedMob(40855, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherfin Eels are eels found in Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79356,
@@ -837,7 +821,7 @@ NS.RegisterNamedMob(40855, {
 -- === END: 40855 ===
 
 -- === ENTRY: 40276 ===
--- generated: 7093dda765b2
+-- generated: 279214471a98
 NS.RegisterNamedMob(40276, {
     name = "Sabreclaw Skitterer",
     subtitle = "Crab",
@@ -851,7 +835,6 @@ NS.RegisterNamedMob(40276, {
         { "Status", "Killable" },
     },
     summary = [=[Sabreclaw Skitterers are crabs found in Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49978,
@@ -873,7 +856,7 @@ NS.RegisterNamedMob(40276, {
 -- === END: 40276 ===
 
 -- === ENTRY: 49913 ===
--- generated: 955a49dbca72
+-- generated: af26e43167b6
 NS.RegisterNamedMob(49913, {
     name = "Lady La-La",
     subtitle = "Naga",
@@ -887,7 +870,6 @@ NS.RegisterNamedMob(49913, {
         { "Status", "Killable" },
     },
     summary = [=[Lady La-La is a rare naga sea witch that spawns in southern Kelp'thar Forest, around the Clutch.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 92895,
@@ -912,7 +894,7 @@ NS.RegisterNamedMob(49913, {
 -- === END: 49913 ===
 
 -- === ENTRY: zinjatar_raider ===
--- generated: 8bcf145564dd
+-- generated: 4a4f86d54b0c
 NS.RegisterNamedMob("zinjatar_raider", {
     name = "Zin'jatar Raider",
     subtitle = "Naga · Zin'jatar",
@@ -929,7 +911,6 @@ NS.RegisterNamedMob("zinjatar_raider", {
     summary = [=[
         Zin'jatar Raiders are naga located in Kelp'thar Forest. They attacked the Alliance vessel nearing Vashj'ir. Some of them have already been slain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76892,
@@ -964,7 +945,7 @@ NS.RegisterNamedMob("zinjatar_raider", {
 -- === END: zinjatar_raider ===
 
 -- === ENTRY: 40219 ===
--- generated: ed6c8d9deaef
+-- generated: 3dd733686fab
 NS.RegisterNamedMob(40219, {
     name = "Ravenous Thresher",
     subtitle = "Thresher shark",
@@ -977,7 +958,6 @@ NS.RegisterNamedMob(40219, {
         { "Location", "Kelp'thar Forest" },
     },
     summary = [=[Ravenous Thresher are thresher sharks swimming among the Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -995,7 +975,7 @@ NS.RegisterNamedMob(40219, {
 -- === END: 40219 ===
 
 -- === ENTRY: 41477 ===
--- generated: 5f61e8de13d0
+-- generated: 612a332784c2
 NS.RegisterNamedMob(41477, {
     name = "Zin'jatar Pearlbinder",
     subtitle = "Naga · Zin'jatar",
@@ -1010,7 +990,6 @@ NS.RegisterNamedMob(41477, {
         { "Status", "Killable" },
     },
     summary = [=[Zin'jatar Pearlbinders are naga located in the Clutch in Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79411,
@@ -1036,7 +1015,7 @@ NS.RegisterNamedMob(41477, {
 -- === END: 41477 ===
 
 -- === ENTRY: 40685 ===
--- generated: 1b692a796be1
+-- generated: 7dcf69d3a7ab
 NS.RegisterNamedMob(40685, {
     name = "Splitclaw Skitterer",
     subtitle = "Crab",
@@ -1050,7 +1029,6 @@ NS.RegisterNamedMob(40685, {
         { "Status", "Killable" },
     },
     summary = [=[Splitclaw Skitterers are crabs found in Legion's Fate and Seafarer's Tomb in Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49978,
@@ -1068,7 +1046,7 @@ NS.RegisterNamedMob(40685, {
 -- === END: 40685 ===
 
 -- === ENTRY: 46474 ===
--- generated: 99b7ada1ef05
+-- generated: 5a57741501e1
 NS.RegisterNamedMob(46474, {
     name = "Shimmerspine Harvester",
     subtitle = "Murloc",
@@ -1082,7 +1060,6 @@ NS.RegisterNamedMob(46474, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmerspine Harvesters are murlocs located in Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80522,
@@ -1107,7 +1084,7 @@ NS.RegisterNamedMob(46474, {
 -- === END: 46474 ===
 
 -- === ENTRY: 41481 ===
--- generated: 0374472780be
+-- generated: 4f6161bed3a2
 NS.RegisterNamedMob(41481, {
     name = "Zin'jatar Guardian",
     subtitle = "Naga · Zin'jatar",
@@ -1123,7 +1100,6 @@ NS.RegisterNamedMob(41481, {
         { "Status", "Killable" },
     },
     summary = [=[Zin'jatar Guardians are naga located in Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -1146,7 +1122,7 @@ NS.RegisterNamedMob(41481, {
 -- === END: 41481 ===
 
 -- === ENTRY: 41037 ===
--- generated: 926786d61128
+-- generated: 4e1e20d34164
 NS.RegisterNamedMob(41037, {
     name = "Salty Dog (Kelp'thar Forest)",
     subtitle = "Skeleton",
@@ -1160,7 +1136,6 @@ NS.RegisterNamedMob(41037, {
         { "Status", "Killable" },
     },
     summary = [=[Salty Dogs are skeletons that can be found at the Skeletal Reef in the Kelp'thar Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79414,

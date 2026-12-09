@@ -28,7 +28,7 @@ NS.RegisterNamedMob(28607, {
 -- === END: 28607 ===
 
 -- === ENTRY: 28683 ===
--- generated: 23e37a7d485f
+-- generated: 25d5c16915d1
 NS.RegisterNamedMob(28683, {
     name = "Stable Master Kitrik",
     subtitle = "Human · Scarlet Crusade",
@@ -47,7 +47,6 @@ NS.RegisterNamedMob(28683, {
 
         He can be killed by a group of death knights, if killed he will drop common crusader loot from the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52265,
@@ -76,7 +75,7 @@ NS.RegisterNamedMob(28683, {
 -- === END: 28683 ===
 
 -- === ENTRY: 28560 ===
--- generated: 882d96b94dc2
+-- generated: 0dfa64776314
 NS.RegisterNamedMob(28560, {
     name = "Citizen of New Avalon",
     subtitle = "Human",
@@ -95,7 +94,6 @@ NS.RegisterNamedMob(28560, {
 
         Be careful attacking the mobs outside of Quimby's office, sometimes numerous citizens attack at once, while others flee to get guards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cornered and Enraged",
@@ -164,7 +162,7 @@ NS.RegisterNamedMob(28560, {
 -- === END: 28560 ===
 
 -- === ENTRY: 8606 ===
--- generated: e8b373b1974f
+-- generated: b5328bccc94c
 NS.RegisterNamedMob(8606, {
     name = "Living Decay",
     subtitle = "Ooze",
@@ -178,7 +176,6 @@ NS.RegisterNamedMob(8606, {
         { "Status", "Killable" },
     },
     summary = [=[Living Decays are oozes found in the Scarlet Enclave.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11442,
@@ -194,7 +191,7 @@ NS.RegisterNamedMob(8606, {
 -- === END: 8606 ===
 
 -- === ENTRY: 29007 ===
--- generated: 8d23518622b9
+-- generated: 833e51a56a8f
 NS.RegisterNamedMob(29007, {
     name = "Crimson Acolyte",
     subtitle = "Human · Crimson Legion",
@@ -208,7 +205,6 @@ NS.RegisterNamedMob(29007, {
         { "Location", "New Avalon, Scarlet Enclave" },
     },
     summary = [=[Crimson Acolytes are humans located at New Avalon in Scarlet Enclave.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Holy Smite",
@@ -221,7 +217,7 @@ NS.RegisterNamedMob(29007, {
 -- === END: 29007 ===
 
 -- === ENTRY: 8607 ===
--- generated: 1b058fed53af
+-- generated: 035491d0d18d
 NS.RegisterNamedMob(8607, {
     name = "Rotting Sludge",
     subtitle = "Ooze",
@@ -235,7 +231,6 @@ NS.RegisterNamedMob(8607, {
         { "Status", "Killable" },
     },
     summary = [=[Rotting Sludges are oozes found in the Scarlet Enclave.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7279,
@@ -251,7 +246,7 @@ NS.RegisterNamedMob(8607, {
 -- === END: 8607 ===
 
 -- === ENTRY: 29102 ===
--- generated: 9676c8f93f3b
+-- generated: fb949e22b822
 NS.RegisterNamedMob(29102, {
     name = "Hearthglen Crusader",
     subtitle = "Human · Scarlet Crusade",
@@ -266,7 +261,6 @@ NS.RegisterNamedMob(29102, {
         { "Status", "Killable" },
     },
     summary = [=[Hearthglen Crusaders are humans located in Havenshire and New Avalon in the Scarlet Enclave.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 53345,
@@ -376,7 +370,7 @@ NS.RegisterNamedMob(28946, {
 -- === END: 28946 ===
 
 -- === ENTRY: 28654 ===
--- generated: 8ca44dad123a
+-- generated: ede6fd292d46
 NS.RegisterNamedMob(28654, {
     name = "Dark Rider of Acherus (NPC)",
     subtitle = "Human · Dark Riders of Acherus, Scourge",
@@ -396,7 +390,6 @@ NS.RegisterNamedMob(28654, {
 
         After starting phase two by completing Victory At Death's Breach!, friendly elite versions of the Dark Riders can be seen guarding Death's Breach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52374,
@@ -441,7 +434,7 @@ NS.RegisterNamedMob(28654, {
 -- === END: 28654 ===
 
 -- === ENTRY: landgren ===
--- generated: aa6848485afd
+-- generated: 97e9c42cef9e
 NS.RegisterNamedMob("landgren", {
     name = "Landgren",
     subtitle = "Human · Scarlet Onslaught, Raven priests",
@@ -458,7 +451,6 @@ NS.RegisterNamedMob("landgren", {
     summary = [=[
         Landgren is a high-ranking leader of the Scarlet Onslaught, seemingly second only to High General Abbendis. He appears in the Scarlet Enclave and the Dragonblight as High Abbot Landgren, before dying, being resurrected and finally promoted to Archbishop Landgren in Onslaught Harbor in Icecrown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60453,
@@ -501,7 +493,7 @@ NS.RegisterNamedMob("landgren", {
 -- === END: landgren ===
 
 -- === ENTRY: 28605 ===
--- generated: 7acc61419631
+-- generated: 12c309578445
 NS.RegisterNamedMob(28605, {
     name = "Havenshire Stallion",
     subtitle = "Horse",
@@ -520,7 +512,6 @@ NS.RegisterNamedMob(28605, {
 
         They are a part of the death knight quest Grand Theft Palomino, in which a death knight has to steal a Havenshire Stallion, which will later become their Deathcharger mount in the follow-up quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52264,
@@ -539,7 +530,7 @@ NS.RegisterNamedMob(28605, {
 -- === END: 28605 ===
 
 -- === ENTRY: 28611 ===
--- generated: ca5e20bedb97
+-- generated: 050a40d10ab2
 NS.RegisterNamedMob(28611, {
     name = "Scarlet Captain",
     subtitle = "Human · Scarlet Crusade",
@@ -557,7 +548,6 @@ NS.RegisterNamedMob(28611, {
     summary = [=[
         Scarlet Captains were human captains of the Scarlet Crusade residing in Havenshire during the death knight starting experience. They are in charge of the crusaders in the area and overseeing the Scarlet Peasants finishing their job at the Havenshire Lumber Mill.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52221,
@@ -651,7 +641,7 @@ NS.RegisterNamedMob(28606, {
 -- === END: 28606 ===
 
 -- === ENTRY: 29000 ===
--- generated: 46afa082124c
+-- generated: 0a800aeda1e6
 NS.RegisterNamedMob(29000, {
     name = "Scarlet Commander Rodrick",
     subtitle = "Human",
@@ -665,7 +655,6 @@ NS.RegisterNamedMob(29000, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Commander Rodrick is a human located in the Scarlet Hold in the Scarlet Enclave.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52835,
@@ -696,7 +685,7 @@ NS.RegisterNamedMob(29000, {
 -- === END: 29000 ===
 
 -- === ENTRY: 28964 ===
--- generated: d95be175f136
+-- generated: e8c69ded74f5
 NS.RegisterNamedMob(28964, {
     name = "Scarlet Lord Borugh",
     subtitle = "Human · Scarlet Onslaught",
@@ -713,7 +702,6 @@ NS.RegisterNamedMob(28964, {
     summary = [=[
         Scarlet Lord Borugh is a human located at the Scarlet Enclave town of New Avalon. Along with the Scarlet Crusaders, he fights the never-ending waves of ghouls attacking the town.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52835,
@@ -957,7 +945,7 @@ NS.RegisterNamedMob(28769, {
 -- === END: 28769 ===
 
 -- === ENTRY: 28850 ===
--- generated: a08f222ad4ca
+-- generated: a4093dad96b2
 NS.RegisterNamedMob(28850, {
     name = "Scarlet Land Cannon",
     subtitle = "Cannon · Scarlet Crusade",
@@ -975,7 +963,6 @@ NS.RegisterNamedMob(28850, {
     summary = [=[
         The Scarlet Land Cannons are being used by the Scarlet Fleet Defenders to defend the fleet from Death's Breach attackers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52539,
@@ -1054,7 +1041,7 @@ NS.RegisterNamedMob(29076, {
 -- === END: 29076 ===
 
 -- === ENTRY: 28609 ===
--- generated: cc64d69549fc
+-- generated: a359cc75ad9b
 NS.RegisterNamedMob(28609, {
     name = "Scarlet Infantryman",
     subtitle = "Human · Scarlet Crusade",
@@ -1070,7 +1057,6 @@ NS.RegisterNamedMob(28609, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Infantrymen are humans located in Havenshire in the Scarlet Enclave.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heroic Strike",
@@ -1131,7 +1117,7 @@ NS.RegisterNamedMob(28856, {
 -- === END: 28856 ===
 
 -- === ENTRY: 28530 ===
--- generated: 6a600008a5dd
+-- generated: 7f662637bb6d
 NS.RegisterNamedMob(28530, {
     name = "Scarlet Commander",
     subtitle = "Human · Scarlet Crusade",
@@ -1147,7 +1133,6 @@ NS.RegisterNamedMob(28530, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Commanders are humans located in New Avalon in the Scarlet Enclave.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52221,
@@ -1238,7 +1223,7 @@ NS.RegisterNamedMob(28594, {
 -- === END: 28594 ===
 
 -- === ENTRY: 29565 ===
--- generated: 47fb4dce703a
+-- generated: 8210b7350e9d
 NS.RegisterNamedMob(29565, {
     name = "Unworthy Initiate",
     subtitle = "Varies · Scourge",
@@ -1254,7 +1239,6 @@ NS.RegisterNamedMob(29565, {
         { "Status", "Killable" },
     },
     summary = [=[Unworthy Initiates are locked up in Acherus: The Ebon Hold to Acherus Soul Prisons.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55078,
@@ -1490,7 +1474,7 @@ NS.RegisterNamedMob("scarlet_miner", {
 -- === END: scarlet_miner ===
 
 -- === ENTRY: valkyr_battle_maiden ===
--- generated: 25999f4fd136
+-- generated: 03a0c85ef9f3
 NS.RegisterNamedMob("valkyr_battle_maiden", {
     name = "Val'kyr Battle-maiden",
     subtitle = "Val'kyr · Scourge",
@@ -1509,7 +1493,6 @@ NS.RegisterNamedMob("valkyr_battle_maiden", {
 
         As allies of the Lich King, they oppose the renegade death knights during the Battle for the Ebon Hold, and were part of the forces fighting back against their taking of Acherus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51918,
@@ -1532,7 +1515,7 @@ NS.RegisterNamedMob("valkyr_battle_maiden", {
 -- === END: valkyr_battle_maiden ===
 
 -- === ENTRY: high_inquisitor_valroth ===
--- generated: cdd51bfb69a4
+-- generated: 6d80a215f039
 NS.RegisterNamedMob("high_inquisitor_valroth", {
     name = "High Inquisitor Valroth",
     subtitle = "Human · Scarlet Crusade",
@@ -1549,7 +1532,6 @@ NS.RegisterNamedMob("high_inquisitor_valroth", {
     summary = [=[
         High Inquisitor Valroth is the High Inquisitor of the Scarlet Crusade. He keeps Koltira Deathweaver captive in the torture room of the Scarlet Hold in the Scarlet Enclave. He sends three waves of his acolytes at Death Knights attempting to free Deathweaver before attacking them himself. After players defeat him, Koltira casts Corpse Explosion on him, leaving him a smoldering pile of meat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Valroth's Smite",

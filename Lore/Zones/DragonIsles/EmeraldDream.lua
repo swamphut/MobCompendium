@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 208234 ===
--- generated: 864e7d047da3
+-- generated: 7a29eddcae5b
 NS.RegisterNamedMob(208234, {
     name = "Ancient Somnowl",
     subtitle = "Somnowl",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(208234, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Somnowls are somnowls found in the Ancient Bough in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417860,
@@ -41,7 +40,7 @@ NS.RegisterNamedMob(208234, {
 -- === END: 208234 ===
 
 -- === ENTRY: 208235 ===
--- generated: b24ddcd173ce
+-- generated: 388129a84610
 NS.RegisterNamedMob(208235, {
     name = "Bough Darter",
     subtitle = "Faerie dragon",
@@ -55,7 +54,6 @@ NS.RegisterNamedMob(208235, {
         { "Status", "Killable" },
     },
     summary = [=[Bough Darters are faerie dragons flying around the Ancient Bough in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373573,
@@ -69,7 +67,7 @@ NS.RegisterNamedMob(208235, {
 -- === END: 208235 ===
 
 -- === ENTRY: 208231 ===
--- generated: c9c5e9b66458
+-- generated: 6caa1a1d29a3
 NS.RegisterNamedMob(208231, {
     name = "Bough Gladehart",
     subtitle = "Dreamstag",
@@ -83,7 +81,6 @@ NS.RegisterNamedMob(208231, {
         { "Status", "Killable" },
     },
     summary = [=[Bough Gladeharts are dreamstags found in the Ancient Bough in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -99,7 +96,7 @@ NS.RegisterNamedMob(208231, {
 -- === END: 208231 ===
 
 -- === ENTRY: 209911 ===
--- generated: a981697f2334
+-- generated: 8c202d5a0112
 NS.RegisterNamedMob(209911, {
     name = "The Apostle",
     subtitle = "Dryad · Druids of the Flame",
@@ -114,7 +111,6 @@ NS.RegisterNamedMob(209911, {
         { "Status", "Killable" },
     },
     summary = [=[The Apostle is a rare dryad located in Furnace Coil within the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414489,
@@ -153,7 +149,7 @@ NS.RegisterNamedMob(209911, {
 -- === END: 209911 ===
 
 -- === ENTRY: 210050 ===
--- generated: cfce9c575e05
+-- generated: 68d883f34106
 NS.RegisterNamedMob(210050, {
     name = "Bloodstripe Great Ray",
     subtitle = "Fathom ray",
@@ -167,7 +163,6 @@ NS.RegisterNamedMob(210050, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodstripe Great Ray is a rare fathom ray located within the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384474,
@@ -191,7 +186,7 @@ NS.RegisterNamedMob(210050, {
 -- === END: 210050 ===
 
 -- === ENTRY: 209902 ===
--- generated: a25daa5945dd
+-- generated: 7d0e404a932a
 NS.RegisterNamedMob(209902, {
     name = "Talthonei Ashwhisper",
     subtitle = "Night elf · Druids of the Flame",
@@ -207,7 +202,6 @@ NS.RegisterNamedMob(209902, {
         { "Status", "Killable" },
     },
     summary = [=[Talthonei Ashwhisper is a night elf located in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425088,
@@ -268,7 +262,7 @@ NS.RegisterNamedMob(209902, {
 -- === END: 209902 ===
 
 -- === ENTRY: 210559 ===
--- generated: 860552216318
+-- generated: f2f7c6dbec82
 NS.RegisterNamedMob(210559, {
     name = "Balboan",
     subtitle = "Furbolg",
@@ -282,7 +276,6 @@ NS.RegisterNamedMob(210559, {
         { "Status", "Killable" },
     },
     summary = [=[Balboan is a furbolg located in a cave accessed from the Furnace Coil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423725,
@@ -337,7 +330,7 @@ NS.RegisterNamedMob(210363, {
 -- === END: 210363 ===
 
 -- === ENTRY: 209236 ===
--- generated: cbce378a0dc7
+-- generated: 1b4980b5ee4b
 NS.RegisterNamedMob(209236, {
     name = "Burning Flamewhisperer",
     subtitle = "Night elf · Druids of the Flame, Primalists",
@@ -352,7 +345,6 @@ NS.RegisterNamedMob(209236, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Flamewhisperers are night elves located in Lushdream Crags in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -373,7 +365,7 @@ NS.RegisterNamedMob(209236, {
 -- === END: 209236 ===
 
 -- === ENTRY: 209237 ===
--- generated: c8f6f234fc3d
+-- generated: 94d8b30f2f94
 NS.RegisterNamedMob(209237, {
     name = "Blazing Herald",
     subtitle = "Night elf · Druids of the Flame, Primalists",
@@ -388,7 +380,6 @@ NS.RegisterNamedMob(209237, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Heralds are night elves located in Lushdream Crags in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -402,7 +393,7 @@ NS.RegisterNamedMob(209237, {
 -- === END: 209237 ===
 
 -- === ENTRY: 211342 ===
--- generated: 93fe8f21d966
+-- generated: 843a1ff3a261
 NS.RegisterNamedMob(211342, {
     name = "Angered Umbraclaw",
     subtitle = "Umbraclaw",
@@ -416,7 +407,6 @@ NS.RegisterNamedMob(211342, {
         { "Status", "Killable" },
     },
     summary = [=[Angered Umbraclaws are umbraclaws located in Dreamsurge Basin in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -446,7 +436,7 @@ NS.RegisterNamedMob(211342, {
 -- === END: 211342 ===
 
 -- === ENTRY: 207306 ===
--- generated: 3344f26032fd
+-- generated: c785e26c7a54
 NS.RegisterNamedMob(207306, {
     name = "Blazing Flameheart",
     subtitle = "Fire elemental · Primalists",
@@ -461,7 +451,6 @@ NS.RegisterNamedMob(207306, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Flameheart is a fire elemental located at Furnace Coil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371618,
@@ -488,7 +477,7 @@ NS.RegisterNamedMob(207306, {
 -- === END: 207306 ===
 
 -- === ENTRY: 213781 ===
--- generated: 4862152c4ce9
+-- generated: 9a82f1287e26
 NS.RegisterNamedMob(213781, {
     name = "Ashen Gladehart Buck",
     subtitle = "Dreamstag",
@@ -504,7 +493,6 @@ NS.RegisterNamedMob(213781, {
     summary = [=[
         Ashen Gladehart Bucks are dreamstags located in the Meandering Rootlands in the Emerald Dream. During the quest Appalling Pollen, using Q'onzu's Vision Charm may reveal some to be Cinderpollen Beasts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417860,
@@ -553,7 +541,7 @@ NS.RegisterNamedMob(214052, {
 -- === END: 214052 ===
 
 -- === ENTRY: 209574 ===
--- generated: b780e854a84a
+-- generated: 70689bbcda2a
 NS.RegisterNamedMob(209574, {
     name = "Aurostor",
     subtitle = "Runebear",
@@ -569,7 +557,6 @@ NS.RegisterNamedMob(209574, {
     summary = [=[
         Aurostor is a runebear Wild God and world boss located in the Viridescent Thicket in the Emerald Dream. As a world boss, the weekly world quest Hibernation Heroes tasks players with defeating him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420895,
@@ -702,7 +689,7 @@ NS.RegisterNamedMob(206478, {
 -- === END: 206478 ===
 
 -- === ENTRY: 209915 ===
--- generated: 08a63e1c81dc
+-- generated: e740b4124e61
 NS.RegisterNamedMob(209915, {
     name = "Amalgamation of Dreams",
     subtitle = "Named Creature",
@@ -719,7 +706,6 @@ NS.RegisterNamedMob(209915, {
 
         The creature's default form is an enormous boar, though it shifts between myriad forms during combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427162,
@@ -784,7 +770,7 @@ NS.RegisterNamedMob(210760, {
 -- === END: 210760 ===
 
 -- === ENTRY: 209521 ===
--- generated: 23a305d15392
+-- generated: 41a48448dc12
 NS.RegisterNamedMob(209521, {
     name = "Beadeye Wavestrider",
     subtitle = "Water strider",
@@ -798,7 +784,6 @@ NS.RegisterNamedMob(209521, {
         { "Status", "Killable" },
     },
     summary = [=[Beadeye Wavestriders are water striders located in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -816,7 +801,7 @@ NS.RegisterNamedMob(209521, {
 -- === END: 209521 ===
 
 -- === ENTRY: 198660 ===
--- generated: 04b1fc6e1459
+-- generated: 7979e8124755
 NS.RegisterNamedMob(198660, {
     name = "Coastal Eel",
     subtitle = "Eel",
@@ -833,7 +818,6 @@ NS.RegisterNamedMob(198660, {
     summary = [=[
         Coastal Eels are eels located in the waters of the Forbidden Reach, the Waking Shores, and the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385264,
@@ -852,7 +836,7 @@ NS.RegisterNamedMob(198660, {
 -- === END: 198660 ===
 
 -- === ENTRY: 207084 ===
--- generated: b270056e7972
+-- generated: 0fa6c4a86825
 NS.RegisterNamedMob(207084, {
     name = "Cinderclaw Stalker",
     subtitle = "Night elf · Druids of the Flame",
@@ -867,7 +851,6 @@ NS.RegisterNamedMob(207084, {
         { "Status", "Killable" },
     },
     summary = [=[Cinderclaw Stalkers are night elf druids found in the Smoldering Copse in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417928,
@@ -919,7 +902,7 @@ NS.RegisterNamedMob(211196, {
 -- === END: 211196 ===
 
 -- === ENTRY: 4216 ===
--- generated: 9d007da582a5
+-- generated: 00382f39e004
 NS.RegisterNamedMob(4216, {
     name = "Chardryn",
     subtitle = "Night elf · Druids of the Flame",
@@ -941,7 +924,6 @@ NS.RegisterNamedMob(4216, {
 
         He survived the Burning and years later traveled to the Emerald Dream where he joined the Druids of the Flame as Overseer Chardryn. He could be found in the Char overseeing the cult's research station. Aviana asked adventurers to end the flame druids' terrible experiments by slaying Chardryn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -969,7 +951,7 @@ NS.RegisterNamedMob(4216, {
 -- === END: 4216 ===
 
 -- === ENTRY: elder_cassaphine ===
--- generated: a6c15d2fe1a4
+-- generated: bd57f8587b59
 NS.RegisterNamedMob("elder_cassaphine", {
     name = "Elder Cassaphine",
     subtitle = "Dryad · Druids of the Flame",
@@ -986,7 +968,6 @@ NS.RegisterNamedMob("elder_cassaphine", {
     summary = [=[
         Elder Cassaphine was a powerful dryad and a friend of Merithra. During the Primalists' attack on the Emerald Dream, Cenarius sent an adventurer to the Barrows of Reverie to rally Cassaphine against Fyrakk's forces. Soon, the enemies attached the Fields of Reverie, and Cassaphine seemingly went to face them. Cenarius briefly saw her as she went to fight, but sent the adventurer to check upon her. Being drawn to a prophecy of flame, The adventurer witnessed the dryad being converted by Ashendir Hartwood and infused with fire to become a flame dryad. She then left with Ashendir via a flame portal, and Merithra resolved to stop her. To that end, she sent the adventurer and Tyrande Whisperwind to kill her, and the High Priestess' forces found her at the Firebreach near Amirdrassil. She had killed several soldiers in the area and was maintaining a portal when Tyrande and the adventurer attacked and killed her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414489,
@@ -1051,7 +1032,7 @@ NS.RegisterNamedMob(212558, {
 -- === END: 212558 ===
 
 -- === ENTRY: 209909 ===
--- generated: 451a8252be9a
+-- generated: 1d125f7f8326
 NS.RegisterNamedMob(209909, {
     name = "Crabtankerous",
     subtitle = "Crab",
@@ -1065,7 +1046,6 @@ NS.RegisterNamedMob(209909, {
         { "Status", "Killable" },
     },
     summary = [=[Crabtankerous is a rare crab located near the Shoreline Roots in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424787,
@@ -1097,7 +1077,7 @@ NS.RegisterNamedMob(209909, {
 -- === END: 209909 ===
 
 -- === ENTRY: 212143 ===
--- generated: 5b15ba824f6c
+-- generated: cb5d8cb3bbc4
 NS.RegisterNamedMob(212143, {
     name = "Cerulean Greyback",
     subtitle = "Turtle",
@@ -1111,7 +1091,6 @@ NS.RegisterNamedMob(212143, {
         { "Status", "Killable" },
     },
     summary = [=[Cerulean Greybacks are turtles located at Haven Cascades in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -1125,7 +1104,7 @@ NS.RegisterNamedMob(212143, {
 -- === END: 212143 ===
 
 -- === ENTRY: 211749 ===
--- generated: b070cdd049d8
+-- generated: 18c887de1687
 NS.RegisterNamedMob(211749, {
     name = "Circling Somnowl",
     subtitle = "Somnowl",
@@ -1139,7 +1118,6 @@ NS.RegisterNamedMob(211749, {
         { "Status", "Killable" },
     },
     summary = [=[Circling Somnowls are somnowls found flying above the Haven Cascades in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -1155,7 +1133,7 @@ NS.RegisterNamedMob(211749, {
 -- === END: 211749 ===
 
 -- === ENTRY: 207136 ===
--- generated: 141dff67a0c7
+-- generated: 3094a3a6d18a
 NS.RegisterNamedMob(207136, {
     name = "Calderamor",
     subtitle = "Shadowflame elemental · Primalists",
@@ -1170,7 +1148,6 @@ NS.RegisterNamedMob(207136, {
         { "Status", "Killable" },
     },
     summary = [=[Calderamor is a shadowflame elemental located at Wildfire Canyon in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391385,
@@ -1193,7 +1170,7 @@ NS.RegisterNamedMob(207136, {
 -- === END: 207136 ===
 
 -- === ENTRY: 210649 ===
--- generated: f05f1aa70f12
+-- generated: a9bfbcde4976
 NS.RegisterNamedMob(210649, {
     name = "Dreambreaker Cragfist",
     subtitle = "Primalists",
@@ -1209,7 +1186,6 @@ NS.RegisterNamedMob(210649, {
     summary = [=[
         Dreambreaker Cragfists are dwarves, night elves, and orcs located at the Scorching Chasm in the Emerald Dream. Some can be swayed to side with Vyranoth during the quest Primalist Directive. Some are followed by Dreambreaker Bedrocks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -1254,7 +1230,7 @@ NS.RegisterNamedMob(210649, {
 -- === END: 210649 ===
 
 -- === ENTRY: 210648 ===
--- generated: ff9d3a90236f
+-- generated: 6a2c9940f783
 NS.RegisterNamedMob(210648, {
     name = "Dreambreaker Ashblade",
     subtitle = "Primalists",
@@ -1270,7 +1246,6 @@ NS.RegisterNamedMob(210648, {
     summary = [=[
         Dreambreaker Ashblades are Dark Iron dwarves and jungle trolls located at the Scorching Chasm in the Emerald Dream. Some can be swayed to side with Vyranoth during the quest Primalist Directive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378150,
@@ -1312,7 +1287,7 @@ NS.RegisterNamedMob(210648, {
 -- === END: 210648 ===
 
 -- === ENTRY: 210419 ===
--- generated: 71239f13d1fd
+-- generated: ba3a9f25b7ed
 NS.RegisterNamedMob(210419, {
     name = "Dreambreaker Bedrock",
     subtitle = "Earth elemental · Primalists",
@@ -1330,7 +1305,6 @@ NS.RegisterNamedMob(210419, {
     summary = [=[
         Dreambreaker Bedrocks are earth elementals located at the Scorching Chasm in the Emerald Dream. They can be often seen following some Dreambreaker Stonewardens and Dreambreaker Cragfists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378420,
@@ -1344,7 +1318,7 @@ NS.RegisterNamedMob(210419, {
 -- === END: 210419 ===
 
 -- === ENTRY: 208663 ===
--- generated: a517dfa9387f
+-- generated: 0453f27642cf
 NS.RegisterNamedMob(208663, {
     name = "Coalesced Slagwalker",
     subtitle = "Fire fury · Primalists",
@@ -1359,7 +1333,6 @@ NS.RegisterNamedMob(208663, {
         { "Status", "Killable" },
     },
     summary = [=[Coalesced Slagwalkers are fire furies located at Slagfell Hold in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390987,
@@ -1394,7 +1367,7 @@ NS.RegisterNamedMob(208663, {
 -- === END: 208663 ===
 
 -- === ENTRY: 208662 ===
--- generated: de4928f72481
+-- generated: a6236acd85f7
 NS.RegisterNamedMob(208662, {
     name = "Dreadfire Shalewing",
     subtitle = "Shalewing · Zaqali tribe",
@@ -1409,7 +1382,6 @@ NS.RegisterNamedMob(208662, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadfire Shalewings are shalewings located at Slagfell Hold in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420776,
@@ -1432,7 +1404,7 @@ NS.RegisterNamedMob(208662, {
 -- === END: 208662 ===
 
 -- === ENTRY: 207272 ===
--- generated: 54b9a592d504
+-- generated: bda67ddd6133
 NS.RegisterNamedMob(207272, {
     name = "Chosen of the Prophet",
     subtitle = "Dryad · Primalists",
@@ -1447,7 +1419,6 @@ NS.RegisterNamedMob(207272, {
         { "Status", "Killable" },
     },
     summary = [=[Chosen of the Prophet are dryads located at the Furnace Coil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414489,
@@ -1528,7 +1499,7 @@ NS.RegisterNamedMob(188328, {
 -- === END: 188328 ===
 
 -- === ENTRY: dreamsaber_mob ===
--- generated: 1a646ce43e1a
+-- generated: 439131796b72
 NS.RegisterNamedMob("dreamsaber_mob", {
     name = "Dreamsaber",
     subtitle = "Dreamsaber",
@@ -1542,7 +1513,6 @@ NS.RegisterNamedMob("dreamsaber_mob", {
         { "Status", "Killable" },
     },
     summary = [=[Dreamsabers are dreamsabers found sleeping in the Ancient Bough in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -1556,7 +1526,7 @@ NS.RegisterNamedMob("dreamsaber_mob", {
 -- === END: dreamsaber_mob ===
 
 -- === ENTRY: 209929 ===
--- generated: a3e860a4f854
+-- generated: de4963edee64
 NS.RegisterNamedMob(209929, {
     name = "Envoy of Winter",
     subtitle = "Dreamstag",
@@ -1571,7 +1541,6 @@ NS.RegisterNamedMob(209929, {
         { "Status", "Killable" },
     },
     summary = [=[Envoy of Winter is a dreamstag located in the Shiversnap Grove in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427758,
@@ -1630,7 +1599,7 @@ NS.RegisterNamedMob(211235, {
 -- === END: 211235 ===
 
 -- === ENTRY: 207619 ===
--- generated: 05f2c21d3812
+-- generated: 1910fc49ef91
 NS.RegisterNamedMob(207619, {
     name = "Evergreen Bristlebruin",
     subtitle = "Bristlebruin",
@@ -1644,7 +1613,6 @@ NS.RegisterNamedMob(207619, {
         { "Status", "Killable" },
     },
     summary = [=[Evergreen Bristlebruins are bristlebruins located throughout the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -1670,7 +1638,7 @@ NS.RegisterNamedMob(207619, {
 -- === END: 207619 ===
 
 -- === ENTRY: 210640 ===
--- generated: 76990037e3a3
+-- generated: 4c3866d15f97
 NS.RegisterNamedMob(210640, {
     name = "Sister Fae'da",
     subtitle = "Dryad · Druids of the Flame, Primalists",
@@ -1685,7 +1653,6 @@ NS.RegisterNamedMob(210640, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Fae'da is a dryad located in Lushdream Crags in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414489,
@@ -1728,7 +1695,7 @@ NS.RegisterNamedMob(210640, {
 -- === END: 210640 ===
 
 -- === ENTRY: 210643 ===
--- generated: 3c05a1faf6d5
+-- generated: a02dc2428e68
 NS.RegisterNamedMob(210643, {
     name = "Sister Eydlin",
     subtitle = "Dryad · Druids of the Flame, Primalists",
@@ -1743,7 +1710,6 @@ NS.RegisterNamedMob(210643, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Eydlin is a dryad located in Lushdream Crags in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414489,
@@ -1786,7 +1752,7 @@ NS.RegisterNamedMob(210643, {
 -- === END: 210643 ===
 
 -- === ENTRY: 210844 ===
--- generated: 689a20d5b468
+-- generated: 8012765c67e1
 NS.RegisterNamedMob(210844, {
     name = "Dreamhoof Doe",
     subtitle = "Dreamstag",
@@ -1801,7 +1767,6 @@ NS.RegisterNamedMob(210844, {
         { "Status", "Killable" },
     },
     summary = [=[Dreamhoof Does are dreamstags found in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -1815,7 +1780,7 @@ NS.RegisterNamedMob(210844, {
 -- === END: 210844 ===
 
 -- === ENTRY: 210843 ===
--- generated: 81b76e74553b
+-- generated: 2187807e9b4f
 NS.RegisterNamedMob(210843, {
     name = "Dreamhoof Stag",
     subtitle = "Dreamstag",
@@ -1829,7 +1794,6 @@ NS.RegisterNamedMob(210843, {
         { "Status", "Killable" },
     },
     summary = [=[Dreamhoof Stags are dreamstags found near Haven Cascades in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -1843,7 +1807,7 @@ NS.RegisterNamedMob(210843, {
 -- === END: 210843 ===
 
 -- === ENTRY: 210651 ===
--- generated: db90484c3a8f
+-- generated: 2088bde3ab1d
 NS.RegisterNamedMob(210651, {
     name = "Dreambreaker Flametongue",
     subtitle = "Blood elf · Primalists",
@@ -1861,7 +1825,6 @@ NS.RegisterNamedMob(210651, {
     summary = [=[
         Dreambreaker Flametongues are blood elves located at the Scorching Chasm in the Emerald Dream. Some can be swayed to side with Vyranoth during the quest Primalist Directive. Some are followed by Dreambreaker Wildfires.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378012,
@@ -1904,7 +1867,7 @@ NS.RegisterNamedMob(210651, {
 -- === END: 210651 ===
 
 -- === ENTRY: 207301 ===
--- generated: 5970d0222e3c
+-- generated: 40c648ebccd7
 NS.RegisterNamedMob(207301, {
     name = "Dreambreaker Stonewarden",
     subtitle = "Primalists",
@@ -1919,7 +1882,6 @@ NS.RegisterNamedMob(207301, {
     summary = [=[
         Dreambreaker Stonewardens are tauren and jungle trolls located at the Scorching Chasm in the Emerald Dream. Some can be swayed to side with Vyranoth during the quest Primalist Directive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379134,
@@ -1959,7 +1921,7 @@ NS.RegisterNamedMob(207301, {
 -- === END: 207301 ===
 
 -- === ENTRY: 210420 ===
--- generated: 6b50097d7e3d
+-- generated: 7444012e4de8
 NS.RegisterNamedMob(210420, {
     name = "Dreambreaker Wildfire",
     subtitle = "Fire elemental · Primalists",
@@ -1977,7 +1939,6 @@ NS.RegisterNamedMob(210420, {
     summary = [=[
         Dreambreaker Wildfires are fire elementals located at the Scorching Chasm in the Emerald Dream. Some can be seen following Dreambreaker Flametongues.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -1997,7 +1958,7 @@ NS.RegisterNamedMob(210420, {
 -- === END: 210420 ===
 
 -- === ENTRY: 210662 ===
--- generated: 12c6d9a447be
+-- generated: c051db8a6efb
 NS.RegisterNamedMob(210662, {
     name = "Dreambreaker Sparkling",
     subtitle = "Fire elemental · Primalists",
@@ -2015,7 +1976,6 @@ NS.RegisterNamedMob(210662, {
     summary = [=[
         Dreambreaker Sparklings are small fire elementals located at the Scorching Chasm in the Emerald Dream. They travel in groups of three.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -2035,7 +1995,7 @@ NS.RegisterNamedMob(210662, {
 -- === END: 210662 ===
 
 -- === ENTRY: 208664 ===
--- generated: f77c6cc73db8
+-- generated: f5804a982139
 NS.RegisterNamedMob(208664, {
     name = "Emberspark",
     subtitle = "Fire fury · Primalists",
@@ -2052,7 +2012,6 @@ NS.RegisterNamedMob(208664, {
     summary = [=[
         Embersparks are fire furies located at Slagfell Hold in the Emerald Dream. They travel in groups of three.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390987,
@@ -2125,7 +2084,7 @@ NS.RegisterNamedMob(206865, {
 -- === END: 206865 ===
 
 -- === ENTRY: 212062 ===
--- generated: 156a586cc3ae
+-- generated: 3524e3a89828
 NS.RegisterNamedMob(212062, {
     name = "Elusive Dreamsaber",
     subtitle = "Dreamsaber",
@@ -2139,7 +2098,6 @@ NS.RegisterNamedMob(212062, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Dreamsabers are dreamsabers summoned by Elusive Creature Bait throughout the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -2173,7 +2131,7 @@ NS.RegisterNamedMob(212062, {
 -- === END: 212062 ===
 
 -- === ENTRY: 212066 ===
--- generated: 6635c4b705ab
+-- generated: 26a392286f46
 NS.RegisterNamedMob(212066, {
     name = "Elusive Moonfang Dreamsaber",
     subtitle = "Dreamsaber",
@@ -2189,7 +2147,6 @@ NS.RegisterNamedMob(212066, {
     summary = [=[
         Elusive Moonfang Dreamsabers are dreamsabers summoned by Elusive Creature Bait throughout the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415827,
@@ -2228,7 +2185,7 @@ NS.RegisterNamedMob(212066, {
 -- === END: 212066 ===
 
 -- === ENTRY: 194062 ===
--- generated: a0d87124ac49
+-- generated: 1803f0be1da8
 NS.RegisterNamedMob(194062, {
     name = "Elusive Prime Salamanther",
     subtitle = "Salamanther",
@@ -2244,7 +2201,6 @@ NS.RegisterNamedMob(194062, {
     summary = [=[
         Elusive Prime Salamanthers are salamanthers that have a chance to spawn when using Elusive Creature Bait on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388974,
@@ -2290,7 +2246,7 @@ NS.RegisterNamedMob(194062, {
 -- === END: 194062 ===
 
 -- === ENTRY: 193854 ===
--- generated: 7cadc13c6e20
+-- generated: 23022e2e0a1d
 NS.RegisterNamedMob(193854, {
     name = "Elusive Salamanther",
     subtitle = "Salamanther",
@@ -2306,7 +2262,6 @@ NS.RegisterNamedMob(193854, {
     summary = [=[
         Elusive Salamanthers are salamanthers that have a chance to spawn when using Elusive Creature Bait on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385024,
@@ -2337,7 +2292,7 @@ NS.RegisterNamedMob(193854, {
 -- === END: 193854 ===
 
 -- === ENTRY: 210492 ===
--- generated: b7c55c7bd6b1
+-- generated: f48e39e8b0d7
 NS.RegisterNamedMob(210492, {
     name = "Fanatical Ritualist",
     subtitle = "Night elf · Druids of the Flame",
@@ -2352,7 +2307,6 @@ NS.RegisterNamedMob(210492, {
         { "Status", "Killable" },
     },
     summary = [=[Fanatical Ritualists are night elves found in the Smoldering Copse in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -2432,7 +2386,7 @@ NS.RegisterNamedMob(211094, {
 -- === END: 211094 ===
 
 -- === ENTRY: 210894 ===
--- generated: 445f37b1a30e
+-- generated: 28e29675bdc0
 NS.RegisterNamedMob(210894, {
     name = "Flathoof Dreamstag",
     subtitle = "Dreamstag",
@@ -2447,7 +2401,6 @@ NS.RegisterNamedMob(210894, {
         { "Status", "Killable" },
     },
     summary = [=[Flathoof Dreamstags are dreamstags located in Lushdream Crags in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -2461,7 +2414,7 @@ NS.RegisterNamedMob(210894, {
 -- === END: 210894 ===
 
 -- === ENTRY: 207016 ===
--- generated: a8ba13ab3932
+-- generated: 22e27ea9b707
 NS.RegisterNamedMob(207016, {
     name = "Flame-Warped Sister",
     subtitle = "Druids of the Flame, Primalists",
@@ -2476,7 +2429,6 @@ NS.RegisterNamedMob(207016, {
     summary = [=[
         Flame-Warped Sisters are dryads who accepted the power from the Druids of the Flame in the Sor'theril Barrow Den in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414489,
@@ -2521,7 +2473,7 @@ NS.RegisterNamedMob(207072, {
 -- === END: 207072 ===
 
 -- === ENTRY: 209152 ===
--- generated: fb9148edf332
+-- generated: 8e297fb7f91c
 NS.RegisterNamedMob(209152, {
     name = "Raelas Firewind",
     subtitle = "Night elf · Druids of the Flame, Primalists",
@@ -2538,7 +2490,6 @@ NS.RegisterNamedMob(209152, {
     summary = [=[
         Raelas Firewind is a night elf located in Lushdream Crags in the Emerald Dream. He is a druid equipped with enough firepower to burn the area to ash. Shandris Feathermoon was assigned to help Keeper Sillas with Raelas. She asked Lilian Voss for help. They found out that he manipulated the flame dryads to bind spirits from the Dream to magical spirit stones. With his blessing, the stones became powerful tools of corruption, allowing the fallen dryads to twist the Dream and its denizens. The duo cornered Raelas and asked the adventurer for aid. They defeated his dryad minions and collected the stones. Then, they went to attack Raelas, and his fire magic overwhelmed him, leaving behind nothing but ash.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423491,
@@ -2575,7 +2526,7 @@ NS.RegisterNamedMob(209152, {
 -- === END: 209152 ===
 
 -- === ENTRY: 206597 ===
--- generated: 32c8d2c93dec
+-- generated: 983eea762f4b
 NS.RegisterNamedMob(206597, {
     name = "Flamesworn Cinderspeaker",
     subtitle = "Blood elf · Primalists",
@@ -2590,7 +2541,6 @@ NS.RegisterNamedMob(206597, {
         { "Status", "Killable" },
     },
     summary = [=[Flamesworn Cinderspeakers are blood elves located at the Primalist Stronghold in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378012,
@@ -2621,7 +2571,7 @@ NS.RegisterNamedMob(206597, {
 -- === END: 206597 ===
 
 -- === ENTRY: 208418 ===
--- generated: 593e7b4a325c
+-- generated: a023050ea605
 NS.RegisterNamedMob(208418, {
     name = "Flamecrested Portalweaver",
     subtitle = "Night elf · Druids of the Flame, Primalists",
@@ -2639,7 +2589,6 @@ NS.RegisterNamedMob(208418, {
     summary = [=[
         Flamecrested Portalweavers are night elves located at the Primalist Stronghold in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -2674,7 +2623,7 @@ NS.RegisterNamedMob(208418, {
 -- === END: 208418 ===
 
 -- === ENTRY: 206601 ===
--- generated: 6fcda8fe3568
+-- generated: c430f8b8ac02
 NS.RegisterNamedMob(206601, {
     name = "Flamesworn Stonewarden",
     subtitle = "Primalists",
@@ -2689,7 +2638,6 @@ NS.RegisterNamedMob(206601, {
     summary = [=[
         Flamesworn Stonewardens are jungle trolls and tauren located at the Primalist Stronghold in the Emerald Dream. Some are followed by Dreambreaker Bedrocks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379134,
@@ -2720,7 +2668,7 @@ NS.RegisterNamedMob(206601, {
 -- === END: 206601 ===
 
 -- === ENTRY: 206603 ===
--- generated: 8c292597981b
+-- generated: 0f6bd7eea7f2
 NS.RegisterNamedMob(206603, {
     name = "Flamesworn Boulderfist",
     subtitle = "Primalists",
@@ -2735,7 +2683,6 @@ NS.RegisterNamedMob(206603, {
     summary = [=[
         Flamesworn Boulderfists are dwarves, night elves, and orcs located at the Primalist Stronghold in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -2768,7 +2715,7 @@ NS.RegisterNamedMob(206603, {
 -- === END: 206603 ===
 
 -- === ENTRY: 209580 ===
--- generated: 050d7c4d72fc
+-- generated: 144a0022d694
 NS.RegisterNamedMob(209580, {
     name = "Fathomless Lurker",
     subtitle = "Fathom ray",
@@ -2784,7 +2731,6 @@ NS.RegisterNamedMob(209580, {
     summary = [=[
         Fathomless Lurkers are fathom rays located in the waters below the Eye of Ysera in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384474,
@@ -2823,7 +2769,7 @@ NS.RegisterNamedMob(209579, {
 -- === END: 209579 ===
 
 -- === ENTRY: 210775 ===
--- generated: 9918fbf23a09
+-- generated: 6556d4cedc2f
 NS.RegisterNamedMob(210775, {
     name = "Fenblossom Gladehart",
     subtitle = "Dreamstag",
@@ -2837,7 +2783,6 @@ NS.RegisterNamedMob(210775, {
         { "Status", "Killable" },
     },
     summary = [=[Fenblossom Gladeharts are dreamstags located in the Meandering Rootlands in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417860,
@@ -2858,7 +2803,7 @@ NS.RegisterNamedMob(210775, {
 -- === END: 210775 ===
 
 -- === ENTRY: 210774 ===
--- generated: 7d9f6ac583a3
+-- generated: 4bda6371fd1c
 NS.RegisterNamedMob(210774, {
     name = "Fenblossom Gladehind",
     subtitle = "Dreamstag",
@@ -2872,7 +2817,6 @@ NS.RegisterNamedMob(210774, {
         { "Status", "Killable" },
     },
     summary = [=[Fenblossom Gladehinds are dreamstags located in the Meandering Rootlands in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -2886,7 +2830,7 @@ NS.RegisterNamedMob(210774, {
 -- === END: 210774 ===
 
 -- === ENTRY: 210789 ===
--- generated: 7f52106cb666
+-- generated: 1ec94864b364
 NS.RegisterNamedMob(210789, {
     name = "Fens Salamanther",
     subtitle = "Salamanther",
@@ -2900,7 +2844,6 @@ NS.RegisterNamedMob(210789, {
         { "Status", "Killable" },
     },
     summary = [=[Fens Salamanthers are salamanthers located at the Singing Fen in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385024,
@@ -2916,7 +2859,7 @@ NS.RegisterNamedMob(210789, {
 -- === END: 210789 ===
 
 -- === ENTRY: 210771 ===
--- generated: 47347024b230
+-- generated: 7cf48cfea502
 NS.RegisterNamedMob(210771, {
     name = "Fenblossom Lasher",
     subtitle = "Lasher",
@@ -2930,7 +2873,6 @@ NS.RegisterNamedMob(210771, {
         { "Status", "Killable" },
     },
     summary = [=[Fenblossom Lashers are lashers located at the Singing Fen in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389251,
@@ -2944,7 +2886,7 @@ NS.RegisterNamedMob(210771, {
 -- === END: 210771 ===
 
 -- === ENTRY: 210795 ===
--- generated: 3da83dc79794
+-- generated: 24c9d973c890
 NS.RegisterNamedMob(210795, {
     name = "Fens Shimmerstrider",
     subtitle = "Water strider",
@@ -2958,7 +2900,6 @@ NS.RegisterNamedMob(210795, {
         { "Status", "Killable" },
     },
     summary = [=[Fens Shimmerstriders are water striders located at the Singing Fen in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376426,
@@ -3054,7 +2995,7 @@ NS.RegisterNamedMob(206628, {
 -- === END: 206628 ===
 
 -- === ENTRY: 151872 ===
--- generated: e6209b410e31
+-- generated: f7b7b220f697
 NS.RegisterNamedMob(151872, {
     name = "Grip of Horror",
     subtitle = "Tentacle",
@@ -3070,7 +3011,6 @@ NS.RegisterNamedMob(151872, {
     summary = [=[
         Grips of Horror are enormous void tentacles located deep within the Emerald Dream, in a place where Ysera used to seek respite. They must be killed to draw out the Void Horror.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302594,
@@ -3125,7 +3065,7 @@ NS.RegisterNamedMob(211097, {
 -- === END: 211097 ===
 
 -- === ENTRY: 210335 ===
--- generated: f15471e35429
+-- generated: 1bbe185a2ad9
 NS.RegisterNamedMob(210335, {
     name = "Hunting Dreamsaber",
     subtitle = "Dreamsaber",
@@ -3139,7 +3079,6 @@ NS.RegisterNamedMob(210335, {
         { "Status", "Killable" },
     },
     summary = [=[Hunting Dreamsabers are dreamsabers located at Shoreline Roots in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415827,
@@ -3158,7 +3097,7 @@ NS.RegisterNamedMob(210335, {
 -- === END: 210335 ===
 
 -- === ENTRY: 209893 ===
--- generated: 59a73744a3ff
+-- generated: 2fb2a6fb0ff9
 NS.RegisterNamedMob(209893, {
     name = "Firebrand Fystia",
     subtitle = "Night elf · Druids of the Flame",
@@ -3177,7 +3116,6 @@ NS.RegisterNamedMob(209893, {
 
         She will appear once enough nearby Flamesworn mobs have been killed for the spawn event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427960,
@@ -3222,7 +3160,7 @@ NS.RegisterNamedMob(209893, {
 -- === END: 209893 ===
 
 -- === ENTRY: 214127 ===
--- generated: 18e40b2fa83e
+-- generated: 74644ac5fc17
 NS.RegisterNamedMob(214127, {
     name = "Ashendir Hartwood",
     subtitle = "Night elf · Druids of the Flame",
@@ -3239,7 +3177,6 @@ NS.RegisterNamedMob(214127, {
     summary = [=[
         Ashendir Hartwood, also known as the Prophet of the Flame, is a night elf and the leader of the Druids of the Flame during the Primalists' invasion of the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423574,
@@ -3278,7 +3215,7 @@ NS.RegisterNamedMob(214127, {
 -- === END: 214127 ===
 
 -- === ENTRY: 210075 ===
--- generated: 2e5ef95a5e51
+-- generated: 8dede02a44dc
 NS.RegisterNamedMob(210075, {
     name = "Henri Snufftail",
     subtitle = "Skunk",
@@ -3295,7 +3232,6 @@ NS.RegisterNamedMob(210075, {
     summary = [=[
         Henri Snufftail is a skunk located inside a small cave at the Haven Cascades within the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392007,
@@ -3325,7 +3261,7 @@ NS.RegisterNamedMob(210075, {
 -- === END: 210075 ===
 
 -- === ENTRY: 209913 ===
--- generated: c25b6e80648d
+-- generated: 81eef8d66b39
 NS.RegisterNamedMob(209913, {
     name = "Fruitface",
     subtitle = "Podling",
@@ -3339,7 +3275,6 @@ NS.RegisterNamedMob(209913, {
         { "Status", "Killable" },
     },
     summary = [=[Fruitface is a podling located in the Barrows of Reverie in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425115,
@@ -3370,7 +3305,7 @@ NS.RegisterNamedMob(209913, {
 -- === END: 209913 ===
 
 -- === ENTRY: 209620 ===
--- generated: 0b67ad6db44e
+-- generated: 8f33821e564a
 NS.RegisterNamedMob(209620, {
     name = "Ignit the Firebranded",
     subtitle = "Runebear",
@@ -3384,7 +3319,6 @@ NS.RegisterNamedMob(209620, {
         { "Status", "Killable" },
     },
     summary = [=[Ignit the Firebranded is a runebear located in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419659,
@@ -3425,7 +3359,7 @@ NS.RegisterNamedMob(209620, {
 -- === END: 209620 ===
 
 -- === ENTRY: 209936 ===
--- generated: c4821994279d
+-- generated: 4cb8492bcef5
 NS.RegisterNamedMob(209936, {
     name = "Greedy Gessie",
     subtitle = "Bristlebruin",
@@ -3439,7 +3373,6 @@ NS.RegisterNamedMob(209936, {
         { "Status", "Killable" },
     },
     summary = [=[Greedy Gessie is a bristlebruin located in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427428,
@@ -3481,7 +3414,7 @@ NS.RegisterNamedMob(209936, {
 -- === END: 209936 ===
 
 -- === ENTRY: 211245 ===
--- generated: c2682424ed3a
+-- generated: 909206f2e718
 NS.RegisterNamedMob(211245, {
     name = "Heartdown Umbraclaw",
     subtitle = "Umbraclaw",
@@ -3495,7 +3428,6 @@ NS.RegisterNamedMob(211245, {
         { "Status", "Killable" },
     },
     summary = [=[Heartdown Umbraclaws are umbraclaws located around Amirdrassil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -3514,7 +3446,7 @@ NS.RegisterNamedMob(211245, {
 -- === END: 211245 ===
 
 -- === ENTRY: 212145 ===
--- generated: c0a0e00c2f0a
+-- generated: 94035cac25b3
 NS.RegisterNamedMob(212145, {
     name = "Huntergreen Salamanther",
     subtitle = "Salamanther",
@@ -3528,7 +3460,6 @@ NS.RegisterNamedMob(212145, {
         { "Status", "Killable" },
     },
     summary = [=[Huntergreen Salamanthers are salamanthers located at Haven Cascades in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -3549,7 +3480,7 @@ NS.RegisterNamedMob(212145, {
 -- === END: 212145 ===
 
 -- === ENTRY: 209360 ===
--- generated: 814b5d51fbe0
+-- generated: 1bfa761a5d8b
 NS.RegisterNamedMob(209360, {
     name = "Ignarion",
     subtitle = "Shadowflame elemental · Primalists",
@@ -3564,7 +3495,6 @@ NS.RegisterNamedMob(209360, {
         { "Status", "Killable" },
     },
     summary = [=[Ignarion is a shadowflame elemental located at Wildfire Canyon in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383298,
@@ -3589,7 +3519,7 @@ NS.RegisterNamedMob(209360, {
 -- === END: 209360 ===
 
 -- === ENTRY: 207307 ===
--- generated: 069c5f608cdc
+-- generated: 8886683c4a55
 NS.RegisterNamedMob(207307, {
     name = "Hulking Cliffstomper",
     subtitle = "Earth elemental · Primalists",
@@ -3604,7 +3534,6 @@ NS.RegisterNamedMob(207307, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Cliffstompers are earth elementals located at Furnace Coil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370259,
@@ -3632,7 +3561,7 @@ NS.RegisterNamedMob(207307, {
 -- === END: 207307 ===
 
 -- === ENTRY: 210043 ===
--- generated: cce32d22ccbb
+-- generated: 118a14f60700
 NS.RegisterNamedMob(210043, {
     name = "Igneous Stonemauler",
     subtitle = "Furbolg · Primalists",
@@ -3649,7 +3578,6 @@ NS.RegisterNamedMob(210043, {
     summary = [=[
         Igneous Stonemauler is a furbolg located at the Scorching Chasm in the Emerald Dream. They appear dead until Terro is interacted with during the quest Finding Terro.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394765,
@@ -3685,7 +3613,7 @@ NS.RegisterNamedMob(210043, {
 -- === END: 210043 ===
 
 -- === ENTRY: 206717 ===
--- generated: c3407fd37fba
+-- generated: b94710a43a0a
 NS.RegisterNamedMob(206717, {
     name = "Invading Earthshaker",
     subtitle = "Primalists",
@@ -3700,7 +3628,6 @@ NS.RegisterNamedMob(206717, {
     summary = [=[
         Invading Earthshakers are dwarves, night elves, and orcs located at the Fields of Reverie in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -3765,7 +3692,7 @@ NS.RegisterNamedMob(214476, {
 -- === END: 214476 ===
 
 -- === ENTRY: 210272 ===
--- generated: 5a4d2fb6bee4
+-- generated: b6dfd9922e23
 NS.RegisterNamedMob(210272, {
     name = "Lucidshell Tortoise",
     subtitle = "Turtle",
@@ -3779,7 +3706,6 @@ NS.RegisterNamedMob(210272, {
         { "Status", "Killable" },
     },
     summary = [=[Lucidshell Tortoises are turtles found by water in the Ancient Bough in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -3818,7 +3744,7 @@ NS.RegisterNamedMob(211100, {
 -- === END: 211100 ===
 
 -- === ENTRY: 210051 ===
--- generated: ba7e50a00689
+-- generated: d9bdc833e61c
 NS.RegisterNamedMob(210051, {
     name = "Matriarch Keevah",
     subtitle = "Dreamtalon",
@@ -3832,7 +3758,6 @@ NS.RegisterNamedMob(210051, {
         { "Status", "Killable" },
     },
     summary = [=[Matriarch Keevah is a rare dreamtalon located inside a small cave within the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424701,
@@ -3865,7 +3790,7 @@ NS.RegisterNamedMob(210051, {
 -- === END: 210051 ===
 
 -- === ENTRY: 210046 ===
--- generated: d3da403dae3d
+-- generated: eddd134a27c8
 NS.RegisterNamedMob(210046, {
     name = "Keen-eyed Cian",
     subtitle = "Dreamsaber",
@@ -3879,7 +3804,6 @@ NS.RegisterNamedMob(210046, {
         { "Status", "Killable" },
     },
     summary = [=[Keen-eyed Cian is a rare dreamsaber located in Viridescent Thicket within the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415827,
@@ -3914,7 +3838,7 @@ NS.RegisterNamedMob(210046, {
 -- === END: 210046 ===
 
 -- === ENTRY: 209919 ===
--- generated: 3b420873e4a7
+-- generated: 2913d4b8d284
 NS.RegisterNamedMob(209919, {
     name = "Isaqa",
     subtitle = "Djaradin · Zaqali tribe",
@@ -3931,7 +3855,6 @@ NS.RegisterNamedMob(209919, {
     summary = [=[
         Isaqa is a rare djaradin located inside a small cave at the Skystone Falls within the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423410,
@@ -3987,7 +3910,7 @@ NS.RegisterNamedMob(210356, {
 -- === END: 210356 ===
 
 -- === ENTRY: 206805 ===
--- generated: 82c9e2346039
+-- generated: 9bde25d8d038
 NS.RegisterNamedMob(206805, {
     name = "Invading Flameclaw",
     subtitle = "Night elf · Druids of the Flame",
@@ -4002,7 +3925,6 @@ NS.RegisterNamedMob(206805, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Flameclaws are night elves located in the Fields of Reverie in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417928,
@@ -4023,7 +3945,7 @@ NS.RegisterNamedMob(206805, {
 -- === END: 206805 ===
 
 -- === ENTRY: 210641 ===
--- generated: 7542f7ded932
+-- generated: 11741798b814
 NS.RegisterNamedMob(210641, {
     name = "Sister Jodnar",
     subtitle = "Dryad · Druids of the Flame, Primalists",
@@ -4038,7 +3960,6 @@ NS.RegisterNamedMob(210641, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Jodnar is a dryad located in Lushdream Crags in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414489,
@@ -4081,7 +4002,7 @@ NS.RegisterNamedMob(210641, {
 -- === END: 210641 ===
 
 -- === ENTRY: 211316 ===
--- generated: f26d2f9fffa8
+-- generated: b54d55b7a186
 NS.RegisterNamedMob(211316, {
     name = "Listless Dreamtalon",
     subtitle = "Dreamtalon",
@@ -4097,7 +4018,6 @@ NS.RegisterNamedMob(211316, {
     summary = [=[
         Listless Dreamtalon are dreamtalons located in a cave at the Viridescent Thicket in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385145,
@@ -4111,7 +4031,7 @@ NS.RegisterNamedMob(211316, {
 -- === END: 211316 ===
 
 -- === ENTRY: 208740 ===
--- generated: 47930a7f06d1
+-- generated: 0d83d85732ad
 NS.RegisterNamedMob(208740, {
     name = "Lethka",
     subtitle = "Proto-dragon · Primalists",
@@ -4131,7 +4051,6 @@ NS.RegisterNamedMob(208740, {
 
         Lethka sought to detonate Cinder Summit in order to destroy the barrier safeguarding the Wellspring of Life from Fyrakk's assault. Confronted at Scorching Chasm by Vyranoth, the Incarnate and an adventurer went to slay her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423410,
@@ -4180,7 +4099,7 @@ NS.RegisterNamedMob(208740, {
 -- === END: 208740 ===
 
 -- === ENTRY: 211781 ===
--- generated: 786c9d1bd626
+-- generated: 9e858499df3e
 NS.RegisterNamedMob(211781, {
     name = "Invasive Podling",
     subtitle = "Podling",
@@ -4194,7 +4113,6 @@ NS.RegisterNamedMob(211781, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Podlings are podlings located at Whorlwing Basin in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385108,
@@ -4215,7 +4133,7 @@ NS.RegisterNamedMob(211781, {
 -- === END: 211781 ===
 
 -- === ENTRY: 206722 ===
--- generated: b8a53572b81d
+-- generated: 911ea2bd7957
 NS.RegisterNamedMob(206722, {
     name = "Invading Sparkhewer",
     subtitle = "Primalists",
@@ -4230,7 +4148,6 @@ NS.RegisterNamedMob(206722, {
     summary = [=[
         Invading Sparkhewers are tauren and jungle trolls located at the Fields of Reverie in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377771,
@@ -4257,7 +4174,7 @@ NS.RegisterNamedMob(206722, {
 -- === END: 206722 ===
 
 -- === ENTRY: 206975 ===
--- generated: c50deaffe678
+-- generated: d833712b8906
 NS.RegisterNamedMob(206975, {
     name = "Invading Flamespeaker",
     subtitle = "Night elf · Druids of the Flame, Primalists",
@@ -4272,7 +4189,6 @@ NS.RegisterNamedMob(206975, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Flamespeakers are night elves located at the Fields of Reverie in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -4311,7 +4227,7 @@ NS.RegisterNamedMob(206975, {
 -- === END: 206975 ===
 
 -- === ENTRY: 206684 ===
--- generated: e58919db7b91
+-- generated: 1cfbc44563ae
 NS.RegisterNamedMob(206684, {
     name = "Stormbrand Ko'mal",
     subtitle = "Tauren · Primalists",
@@ -4326,7 +4242,6 @@ NS.RegisterNamedMob(206684, {
         { "Status", "Killable" },
     },
     summary = [=[Stormbrand Ko'mal is a tauren located at the Fields of Reverie in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386722,
@@ -4347,7 +4262,7 @@ NS.RegisterNamedMob(206684, {
 -- === END: 206684 ===
 
 -- === ENTRY: 206752 ===
--- generated: baaaad0681b2
+-- generated: ac24b1e2a2d1
 NS.RegisterNamedMob(206752, {
     name = "Invading Squallcaster",
     subtitle = "Vulpera · Primalists",
@@ -4362,7 +4277,6 @@ NS.RegisterNamedMob(206752, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Squallcasters are vulpera located at the Fields of Reverie in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377765,
@@ -4383,7 +4297,7 @@ NS.RegisterNamedMob(206752, {
 -- === END: 206752 ===
 
 -- === ENTRY: 210103 ===
--- generated: 550a89524cb7
+-- generated: b60c1e6e9158
 NS.RegisterNamedMob(210103, {
     name = "Invading Flametail",
     subtitle = "Molten phoenix · Zaqali tribe",
@@ -4400,7 +4314,6 @@ NS.RegisterNamedMob(210103, {
     summary = [=[
         Invading Flametails are molten phoenixes flying above the battlefield at the Fields of Reverie in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369921,
@@ -4421,7 +4334,7 @@ NS.RegisterNamedMob(210103, {
 -- === END: 210103 ===
 
 -- === ENTRY: 209564 ===
--- generated: 52881f354705
+-- generated: 9b26d368781f
 NS.RegisterNamedMob(209564, {
     name = "Lingering Torment",
     subtitle = "Satyr",
@@ -4437,7 +4350,6 @@ NS.RegisterNamedMob(209564, {
     summary = [=[
         Lingering Torment is a satyr located northwest of the Eye of Ysera in the Emerald Dream. It is the manifestation of a memory that still haunts Gracus, and it must be defeated for him to rest peacefully.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -4465,7 +4377,7 @@ NS.RegisterNamedMob(209564, {
 -- === END: 209564 ===
 
 -- === ENTRY: 207626 ===
--- generated: 65f9bb4fafdc
+-- generated: a473ead3db5e
 NS.RegisterNamedMob(207626, {
     name = "Iridescent Waterskimmer",
     subtitle = "Water strider",
@@ -4479,7 +4391,6 @@ NS.RegisterNamedMob(207626, {
         { "Status", "Killable" },
     },
     summary = [=[Iridescent Waterskimmers are water striders located in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376426,
@@ -4498,7 +4409,7 @@ NS.RegisterNamedMob(207626, {
 -- === END: 207626 ===
 
 -- === ENTRY: 210320 ===
--- generated: eef5426d821e
+-- generated: cd140b1c2883
 NS.RegisterNamedMob(210320, {
     name = "Manifested Dreamsaber",
     subtitle = "Dreamsaber",
@@ -4514,7 +4425,6 @@ NS.RegisterNamedMob(210320, {
     summary = [=[
         Manifested Dreamsabers are dreamsabers that appear when interacting with Dreaming Druids in Emerald Dream during Hatted Hibernation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -4528,7 +4438,7 @@ NS.RegisterNamedMob(210320, {
 -- === END: 210320 ===
 
 -- === ENTRY: 194526 ===
--- generated: ecb2ce9e2fd8
+-- generated: 55314063746a
 NS.RegisterNamedMob(194526, {
     name = "Magma Droplet",
     subtitle = "Ooze",
@@ -4544,7 +4454,6 @@ NS.RegisterNamedMob(194526, {
     summary = [=[
         Magma Droplets are oozes summoned by various mobs in the Emerald Dream, Thaldraszus, and Waking Shores. They were also summoned by mobs in the Badlands and Northern Barrens during the Tempest Unleashed event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383866,
@@ -4558,7 +4467,7 @@ NS.RegisterNamedMob(194526, {
 -- === END: 194526 ===
 
 -- === ENTRY: 207101 ===
--- generated: 1c4ee700ed39
+-- generated: 97d853dfab12
 NS.RegisterNamedMob(207101, {
     name = "Molten Runebear",
     subtitle = "Runebear · Druids of the Flame",
@@ -4573,7 +4482,6 @@ NS.RegisterNamedMob(207101, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Runebears are runebears found in the Smoldering Copse in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419659,
@@ -4659,7 +4567,7 @@ NS.RegisterNamedMob(211102, {
 -- === END: 211102 ===
 
 -- === ENTRY: 210045 ===
--- generated: df5004a2ca48
+-- generated: 9eeb446b9912
 NS.RegisterNamedMob(210045, {
     name = "Moragh the Slothful",
     subtitle = "Bristlebruin",
@@ -4675,7 +4583,6 @@ NS.RegisterNamedMob(210045, {
     summary = [=[
         Moragh the Slothful is a rare bristlebruin located inside a burrow in Whorlwing Basin within the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417860,
@@ -4715,7 +4622,7 @@ NS.RegisterNamedMob(210045, {
 -- === END: 210045 ===
 
 -- === ENTRY: 208658 ===
--- generated: 0d41b5f42032
+-- generated: dcdbca1da93a
 NS.RegisterNamedMob(208658, {
     name = "Moltenbinder's Disciple",
     subtitle = "Djaradin · Zaqali tribe",
@@ -4730,7 +4637,6 @@ NS.RegisterNamedMob(208658, {
         { "Status", "Killable" },
     },
     summary = [=[Moltenbinder's Disciple is a rare djaradin located at Slagfell Hold within the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371618,
@@ -4765,7 +4671,7 @@ NS.RegisterNamedMob(208658, {
 -- === END: 208658 ===
 
 -- === ENTRY: 210047 ===
--- generated: 6b28150b5aff
+-- generated: 5cb63f86926f
 NS.RegisterNamedMob(210047, {
     name = "Somnambulant Ori",
     subtitle = "Somnowl",
@@ -4781,7 +4687,6 @@ NS.RegisterNamedMob(210047, {
     summary = [=[
         Somnambulant Ori is a rare somnowl that flies around the Viridescent Thicket within the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417860,
@@ -4814,7 +4719,7 @@ NS.RegisterNamedMob(210047, {
 -- === END: 210047 ===
 
 -- === ENTRY: 209113 ===
--- generated: 8cf7f403bc85
+-- generated: ad5911db79c9
 NS.RegisterNamedMob(209113, {
     name = "Nuoberon",
     subtitle = "Gorilla",
@@ -4828,7 +4733,6 @@ NS.RegisterNamedMob(209113, {
         { "Status", "Killable" },
     },
     summary = [=[Nuoberon is a gorilla located at the Fields of Reverie in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427665,
@@ -4877,7 +4781,7 @@ NS.RegisterNamedMob(209113, {
 -- === END: 209113 ===
 
 -- === ENTRY: 209898 ===
--- generated: 3d96060516a4
+-- generated: 89e3929bd503
 NS.RegisterNamedMob(209898, {
     name = "Reefbreaker Moruud",
     subtitle = "Kraken",
@@ -4894,7 +4798,6 @@ NS.RegisterNamedMob(209898, {
     summary = [=[
         Reefbreaker Moruud is a kraken located in Lucid Reef in the Emerald Dream. Six ropes need to be attached to him to make him attackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427708,
@@ -4941,7 +4844,7 @@ NS.RegisterNamedMob(209898, {
 -- === END: 209898 ===
 
 -- === ENTRY: 210070 ===
--- generated: 53fd12657de6
+-- generated: ac555f06d32b
 NS.RegisterNamedMob(210070, {
     name = "Mosa Umbramane",
     subtitle = "Umbraclaw",
@@ -4955,7 +4858,6 @@ NS.RegisterNamedMob(210070, {
         { "Status", "Killable" },
     },
     summary = [=[Mosa Umbramane is an umbraclaw located in a cave in Meandering Rootlands in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -4997,7 +4899,7 @@ NS.RegisterNamedMob(210070, {
 -- === END: 210070 ===
 
 -- === ENTRY: 210064 ===
--- generated: b96b021dc679
+-- generated: 63d300d104b0
 NS.RegisterNamedMob(210064, {
     name = "Molten Leadspike",
     subtitle = "Shalewing",
@@ -5011,7 +4913,6 @@ NS.RegisterNamedMob(210064, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Leadspike is a shalewing located at The Char within the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369942,
@@ -5043,7 +4944,7 @@ NS.RegisterNamedMob(210064, {
 -- === END: 210064 ===
 
 -- === ENTRY: 210508 ===
--- generated: f8446861ac52
+-- generated: 28e85c3429ed
 NS.RegisterNamedMob(210508, {
     name = "Voracious Mikanji",
     subtitle = "Dragon turtle",
@@ -5059,7 +4960,6 @@ NS.RegisterNamedMob(210508, {
     summary = [=[
         Voracious Mikanji is a dragon turtle located inside a small cave at the Springrain River within the Emerald Dream. It does not keep its name when tamed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401212,
@@ -5133,7 +5033,7 @@ NS.RegisterNamedMob(209966, {
 -- === END: 209966 ===
 
 -- === ENTRY: 210891 ===
--- generated: 4cc049b49e57
+-- generated: 497bb01ec580
 NS.RegisterNamedMob(210891, {
     name = "Perching Somnowl",
     subtitle = "Somnowl",
@@ -5147,7 +5047,6 @@ NS.RegisterNamedMob(210891, {
         { "Status", "Killable" },
     },
     summary = [=[Perching Somnowls are somnowls located in Lushdream Crags in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -5163,7 +5062,7 @@ NS.RegisterNamedMob(210891, {
 -- === END: 210891 ===
 
 -- === ENTRY: 211344 ===
--- generated: 9013efaeea63
+-- generated: 029a974c9973
 NS.RegisterNamedMob(211344, {
     name = "Perplexed Podling",
     subtitle = "Podling",
@@ -5177,7 +5076,6 @@ NS.RegisterNamedMob(211344, {
         { "Status", "Killable" },
     },
     summary = [=[Perplexed Podlings are podlings located in Dreamsurge Basin in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385108,
@@ -5195,7 +5093,7 @@ NS.RegisterNamedMob(211344, {
 -- === END: 211344 ===
 
 -- === ENTRY: 210624 ===
--- generated: 874e51c2d4a6
+-- generated: 23c6ad6d1dd7
 NS.RegisterNamedMob(210624, {
     name = "Observational Pollen Guard",
     subtitle = "Runebear · Druids of the Flame",
@@ -5210,7 +5108,6 @@ NS.RegisterNamedMob(210624, {
         { "Status", "Killable" },
     },
     summary = [=[Observational Pollen Guards are runebears located in the Meandering Rootlands in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419659,
@@ -5238,7 +5135,7 @@ NS.RegisterNamedMob(210624, {
 -- === END: 210624 ===
 
 -- === ENTRY: 210791 ===
--- generated: 53b8afb64ac7
+-- generated: 59d2524d4359
 NS.RegisterNamedMob(210791, {
     name = "Podling Gloamtender",
     subtitle = "Podling",
@@ -5252,7 +5149,6 @@ NS.RegisterNamedMob(210791, {
         { "Status", "Killable" },
     },
     summary = [=[Podling Gloamtenders are podlings located at Sprigling Gloam in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385108,
@@ -5382,7 +5278,7 @@ NS.RegisterNamedMob(211651, {
 -- === END: 211651 ===
 
 -- === ENTRY: 207620 ===
--- generated: d5e178c8a3d5
+-- generated: babb6ed9a42a
 NS.RegisterNamedMob(207620, {
     name = "Resilient Gladehart",
     subtitle = "Dreamstag",
@@ -5396,7 +5292,6 @@ NS.RegisterNamedMob(207620, {
         { "Status", "Killable" },
     },
     summary = [=[Resilient Gladeharts are dreamstags located in the areas around Amirdrassil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417860,
@@ -5424,7 +5319,7 @@ NS.RegisterNamedMob(207620, {
 -- === END: 207620 ===
 
 -- === ENTRY: 210161 ===
--- generated: 834eafd4767f
+-- generated: ef695cbbed6f
 NS.RegisterNamedMob(210161, {
     name = "Ristar the Rabid",
     subtitle = "Dreamtalon",
@@ -5440,7 +5335,6 @@ NS.RegisterNamedMob(210161, {
     summary = [=[
         Ristar the Rabid is a rare dreamtalon located inside a cavern in Viridescent Thicket within the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -5484,7 +5378,7 @@ NS.RegisterNamedMob(210355, {
 -- === END: 210355 ===
 
 -- === ENTRY: 212144 ===
--- generated: f5e57613617b
+-- generated: 8bb814b860d9
 NS.RegisterNamedMob(212144, {
     name = "Rosemale Salamanther",
     subtitle = "Salamanther",
@@ -5498,7 +5392,6 @@ NS.RegisterNamedMob(212144, {
         { "Status", "Killable" },
     },
     summary = [=[Rosemale Salamanthers are salamanthers located at Haven Cascades in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -5514,7 +5407,7 @@ NS.RegisterNamedMob(212144, {
 -- === END: 212144 ===
 
 -- === ENTRY: 211347 ===
--- generated: b29c10aece6c
+-- generated: 2f6033373b82
 NS.RegisterNamedMob(211347, {
     name = "Rabid Gladehart",
     subtitle = "Dreamstag",
@@ -5528,7 +5421,6 @@ NS.RegisterNamedMob(211347, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Gladeharts are dreamstags located in Dreamsurge Basin in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -5546,7 +5438,7 @@ NS.RegisterNamedMob(211347, {
 -- === END: 211347 ===
 
 -- === ENTRY: 209499 ===
--- generated: 37b0f6b737e3
+-- generated: 71b3af7bd0aa
 NS.RegisterNamedMob(209499, {
     name = "Prowling Inferno",
     subtitle = "Fire elemental",
@@ -5562,7 +5454,6 @@ NS.RegisterNamedMob(209499, {
     summary = [=[
         Prowling Infernos are fire elementals located in the Viridescent Thicket in the Emerald Dream. Some can be seen attacking frightened animals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372093,
@@ -5576,7 +5467,7 @@ NS.RegisterNamedMob(209499, {
 -- === END: 209499 ===
 
 -- === ENTRY: 211242 ===
--- generated: bd9cbea2b84d
+-- generated: e169434a07f7
 NS.RegisterNamedMob(211242, {
     name = "Roiling Deathstalker",
     subtitle = "Flame scorpion",
@@ -5592,7 +5483,6 @@ NS.RegisterNamedMob(211242, {
     summary = [=[
         Roiling Deathstalkers are flame scorpions found bathing in lava at the Smoldering Copse in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415850,
@@ -5610,7 +5500,7 @@ NS.RegisterNamedMob(211242, {
 -- === END: 211242 ===
 
 -- === ENTRY: 209969 ===
--- generated: b51dbf72cdce
+-- generated: f2f74c5bd867
 NS.RegisterNamedMob(209969, {
     name = "Primalist Tidesmasher",
     subtitle = "Primalists",
@@ -5625,7 +5515,6 @@ NS.RegisterNamedMob(209969, {
     summary = [=[
         Primalist Tidesmashers are draenei and tauren located at Haven Cascades in the Emerald Dream. Some can be seen fighting Beleaguered Moonkin and scaring Cowering Hatchlings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378129,
@@ -5648,7 +5537,7 @@ NS.RegisterNamedMob(209969, {
 -- === END: 209969 ===
 
 -- === ENTRY: 209963 ===
--- generated: f599e7285a91
+-- generated: 4d38b6d2862d
 NS.RegisterNamedMob(209963, {
     name = "Primalist Pyremancer",
     subtitle = "Primalists",
@@ -5664,7 +5553,6 @@ NS.RegisterNamedMob(209963, {
     summary = [=[
         Primalist Pyremancers are blood elves and night elves located at Haven Cascades in the Emerald Dream. Some can be seen fighting Beleaguered Moonkin and torturing Tormented Hatchlings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 421402,
@@ -5682,7 +5570,7 @@ NS.RegisterNamedMob(209963, {
 -- === END: 209963 ===
 
 -- === ENTRY: 209962 ===
--- generated: d198395e092a
+-- generated: 854084ebd923
 NS.RegisterNamedMob(209962, {
     name = "Primalist Earthbreaker",
     subtitle = "Primalists",
@@ -5697,7 +5585,6 @@ NS.RegisterNamedMob(209962, {
     summary = [=[
         Primalist Earthbreakers are dwarves, night elves, and orcs located at Haven Cascades in the Emerald Dream. Some can be seen fighting Beleaguered Moonkin and scaring Cowering Hatchlings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -5717,7 +5604,7 @@ NS.RegisterNamedMob(209962, {
 -- === END: 209962 ===
 
 -- === ENTRY: 211757 ===
--- generated: 6094d1cb6ba8
+-- generated: 130587c14e80
 NS.RegisterNamedMob(211757, {
     name = "Primal Cliffbreaker",
     subtitle = "Primalists",
@@ -5732,7 +5619,6 @@ NS.RegisterNamedMob(211757, {
     summary = [=[
         Primal Cliffbreakers are earth elementals that can be found wandering around Haven Cascades in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370259,
@@ -5753,7 +5639,7 @@ NS.RegisterNamedMob(211757, {
 -- === END: 211757 ===
 
 -- === ENTRY: 211058 ===
--- generated: f399c176a447
+-- generated: 5cc17bc9afa0
 NS.RegisterNamedMob(211058, {
     name = "Primalist Chainmaster",
     subtitle = "Primalists",
@@ -5768,7 +5654,6 @@ NS.RegisterNamedMob(211058, {
     summary = [=[
         Primalist Chainmasters are Dark Iron dwarves, jungle trolls, and tauren located at Skystone Falls in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420306,
@@ -5816,7 +5701,7 @@ NS.RegisterNamedMob(211058, {
 -- === END: 211058 ===
 
 -- === ENTRY: 207314 ===
--- generated: e69731803d9e
+-- generated: e02d6742b574
 NS.RegisterNamedMob(207314, {
     name = "Roiling Flare",
     subtitle = "Fire elemental · Primalists",
@@ -5832,7 +5717,6 @@ NS.RegisterNamedMob(207314, {
         { "Status", "Killable" },
     },
     summary = [=[Roiling Flares are fire elementals located at Furnace Coil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -5855,7 +5739,7 @@ NS.RegisterNamedMob(207314, {
 -- === END: 207314 ===
 
 -- === ENTRY: 209256 ===
--- generated: eb5c54b0a4ba
+-- generated: d17933d6f8f8
 NS.RegisterNamedMob(209256, {
     name = "Rootsear Defiler",
     subtitle = "Night elf · Druids of the Flame",
@@ -5873,7 +5757,6 @@ NS.RegisterNamedMob(209256, {
     summary = [=[
         Rootsear Defilers are night elves located in the Singing Fen in the Emerald Dream. They are attempting to corrupt Amirdrassil through its exposed roots.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -5916,7 +5799,7 @@ NS.RegisterNamedMob(209256, {
 -- === END: 209256 ===
 
 -- === ENTRY: 209255 ===
--- generated: bd32ddedc73f
+-- generated: dd89de5f466f
 NS.RegisterNamedMob(209255, {
     name = "Rootsear Acolyte",
     subtitle = "Night elf · Druids of the Flame",
@@ -5933,7 +5816,6 @@ NS.RegisterNamedMob(209255, {
     summary = [=[
         Rootsear Acolytes are night elves located in the Singing Fen in the Emerald Dream. They are attempting to corrupt Amirdrassil through its exposed roots.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -5973,7 +5855,7 @@ NS.RegisterNamedMob(209255, {
 -- === END: 209255 ===
 
 -- === ENTRY: 212687 ===
--- generated: 2236d1398e79
+-- generated: c31e4c9fe5fc
 NS.RegisterNamedMob(212687, {
     name = "Primalist Earthshaker (Emerald Dream)",
     subtitle = "Furbolg · Primalists",
@@ -5991,7 +5873,6 @@ NS.RegisterNamedMob(212687, {
     summary = [=[
         Primalist Earthshakers are earth-infused furbolgs located at the Furnace Coil in the Emerald Dream. They are also found at the Field of Flames during the quest The Age of Mortals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387657,
@@ -6039,7 +5920,7 @@ NS.RegisterNamedMob(212687, {
 -- === END: 212687 ===
 
 -- === ENTRY: primalist_flamewarden ===
--- generated: 91ef57752c2e
+-- generated: a29f89184af1
 NS.RegisterNamedMob("primalist_flamewarden", {
     name = "Primalist Flamewarden",
     subtitle = "Primalists",
@@ -6054,7 +5935,6 @@ NS.RegisterNamedMob("primalist_flamewarden", {
     summary = [=[
         Primalist Flamewarden are blood elves and night elves located at the Furnace Coil in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420501,
@@ -6142,7 +6022,7 @@ NS.RegisterNamedMob(207276, {
 -- === END: 207276 ===
 
 -- === ENTRY: 209912 ===
--- generated: 3a6a0abb86f9
+-- generated: 76b2f930647b
 NS.RegisterNamedMob(209912, {
     name = "Raszageth's Last Breath",
     subtitle = "Air elemental",
@@ -6161,7 +6041,6 @@ NS.RegisterNamedMob(209912, {
         A message appears when it spawns:
         "A massive crack of lightning breaks the sky as the Primalists open a portal to the elemental plane!"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427556,
@@ -6196,7 +6075,7 @@ NS.RegisterNamedMob(209912, {
 -- === END: 209912 ===
 
 -- === ENTRY: 207624 ===
--- generated: 1f0540a8c72a
+-- generated: 4324a0c717bc
 NS.RegisterNamedMob(207624, {
     name = "Prowling Dreamsaber",
     subtitle = "Dreamsaber",
@@ -6210,7 +6089,6 @@ NS.RegisterNamedMob(207624, {
         { "Status", "Killable" },
     },
     summary = [=[Prowling Dreamsabers are dreamsabers located near the Central Encampment in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -6272,7 +6150,7 @@ NS.RegisterNamedMob(211099, {
 -- === END: 211099 ===
 
 -- === ENTRY: 210284 ===
--- generated: 348b10eb3c6c
+-- generated: d0bd7140b23a
 NS.RegisterNamedMob(210284, {
     name = "Shoreline Gladehind",
     subtitle = "Dreamstag",
@@ -6286,7 +6164,6 @@ NS.RegisterNamedMob(210284, {
         { "Status", "Killable" },
     },
     summary = [=[Shoreline Gladehinds are dreamstags located at Shoreline Roots in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -6300,7 +6177,7 @@ NS.RegisterNamedMob(210284, {
 -- === END: 210284 ===
 
 -- === ENTRY: 210283 ===
--- generated: 172acee45c95
+-- generated: e35cf95093eb
 NS.RegisterNamedMob(210283, {
     name = "Shoreline Gladehart",
     subtitle = "Dreamstag",
@@ -6314,7 +6191,6 @@ NS.RegisterNamedMob(210283, {
         { "Status", "Killable" },
     },
     summary = [=[Shoreline Gladeharts are dreamstags located at Shoreline Roots in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -6335,7 +6211,7 @@ NS.RegisterNamedMob(210283, {
 -- === END: 210283 ===
 
 -- === ENTRY: 213808 ===
--- generated: 888e897b9506
+-- generated: 3f5ba7b332ab
 NS.RegisterNamedMob(213808, {
     name = "Silvercrest Ancient",
     subtitle = "Umbraclaw",
@@ -6349,7 +6225,6 @@ NS.RegisterNamedMob(213808, {
         { "Status", "Killable" },
     },
     summary = [=[Silvercrest Ancients are umbraclaws located southwest of Amirdrassil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -6382,7 +6257,7 @@ NS.RegisterNamedMob(213808, {
 -- === END: 213808 ===
 
 -- === ENTRY: 207313 ===
--- generated: 45b5b19b63d2
+-- generated: 89936985c785
 NS.RegisterNamedMob(207313, {
     name = "Rumbling Basalt",
     subtitle = "Earth elemental · Primalists",
@@ -6397,7 +6272,6 @@ NS.RegisterNamedMob(207313, {
         { "Status", "Killable" },
     },
     summary = [=[Rumbling Basalts are earth elementals located at Furnace Coil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378420,
@@ -6415,7 +6289,7 @@ NS.RegisterNamedMob(207313, {
 -- === END: 207313 ===
 
 -- === ENTRY: 212822 ===
--- generated: 5035cfd8ad40
+-- generated: b15402f7fa68
 NS.RegisterNamedMob(212822, {
     name = "Seething Spitfire",
     subtitle = "Fire elemental · Primalists",
@@ -6430,7 +6304,6 @@ NS.RegisterNamedMob(212822, {
         { "Status", "Killable" },
     },
     summary = [=[Seething Spitfires are fire elementals located at the Primalist Stronghold in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -6454,7 +6327,7 @@ NS.RegisterNamedMob(212822, {
 -- === END: 212822 ===
 
 -- === ENTRY: 208691 ===
--- generated: f5be4c9d7730
+-- generated: d88db43e8b00
 NS.RegisterNamedMob(208691, {
     name = "Sawscale Viper",
     subtitle = "Rock cobra · Zaqali tribe",
@@ -6469,7 +6342,6 @@ NS.RegisterNamedMob(208691, {
         { "Status", "Killable" },
     },
     summary = [=[Sawscale Vipers are rock cobras located at Slagfell Hold in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401342,
@@ -6499,7 +6371,7 @@ NS.RegisterNamedMob(208691, {
 -- === END: 208691 ===
 
 -- === ENTRY: 210592 ===
--- generated: 576f27644373
+-- generated: 66b2c8709b56
 NS.RegisterNamedMob(210592, {
     name = "Searing Rootguard",
     subtitle = "Night elf · Druids of the Flame",
@@ -6514,7 +6386,6 @@ NS.RegisterNamedMob(210592, {
         { "Status", "Killable" },
     },
     summary = [=[Searing Rootguards are night elves located in the Meandering Rootlands in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -6561,7 +6432,7 @@ NS.RegisterNamedMob(210592, {
 -- === END: 210592 ===
 
 -- === ENTRY: 210591 ===
--- generated: 78421042e68e
+-- generated: 0ab290d84716
 NS.RegisterNamedMob(210591, {
     name = "Searing Herbalist",
     subtitle = "Night elf · Druids of the Flame",
@@ -6576,7 +6447,6 @@ NS.RegisterNamedMob(210591, {
         { "Status", "Killable" },
     },
     summary = [=[Searing Herbalists are night elves located in the Meandering Rootlands in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -6609,7 +6479,7 @@ NS.RegisterNamedMob(210591, {
 -- === END: 210591 ===
 
 -- === ENTRY: 210788 ===
--- generated: 88b84230e8e8
+-- generated: 76fd01901190
 NS.RegisterNamedMob(210788, {
     name = "Salamanther Fenmother",
     subtitle = "Salamanther",
@@ -6623,7 +6493,6 @@ NS.RegisterNamedMob(210788, {
         { "Status", "Killable" },
     },
     summary = [=[Salamanther Fenmothers are salamanthers located throughout the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385024,
@@ -6644,7 +6513,7 @@ NS.RegisterNamedMob(210788, {
 -- === END: 210788 ===
 
 -- === ENTRY: 210767 ===
--- generated: be5468f16820
+-- generated: 68890de097b7
 NS.RegisterNamedMob(210767, {
     name = "Shimmerwing Monarch",
     subtitle = "Butterfly",
@@ -6658,7 +6527,6 @@ NS.RegisterNamedMob(210767, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmerwing Monarchs are butterflies located in the Singing Fen in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359945,
@@ -6758,7 +6626,7 @@ NS.RegisterNamedMob("rydra_scalegorger", {
 -- === END: rydra_scalegorger ===
 
 -- === ENTRY: 207926 ===
--- generated: 233a18c70932
+-- generated: 4ad84af32a03
 NS.RegisterNamedMob(207926, {
     name = "Sickened Growth",
     subtitle = "Mandragora",
@@ -6772,7 +6640,6 @@ NS.RegisterNamedMob(207926, {
         { "Status", "Killable" },
     },
     summary = [=[Sickened Growth is a mandragora located in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422443,
@@ -6809,7 +6676,7 @@ NS.RegisterNamedMob(207926, {
 -- === END: 207926 ===
 
 -- === ENTRY: 210282 ===
--- generated: 67eadad7e19f
+-- generated: a50d61f03943
 NS.RegisterNamedMob(210282, {
     name = "Shoal Skimmer",
     subtitle = "Water strider",
@@ -6823,7 +6690,6 @@ NS.RegisterNamedMob(210282, {
         { "Status", "Killable" },
     },
     summary = [=[Shoal Skimmers are water striders located in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376426,
@@ -6858,7 +6724,7 @@ NS.RegisterNamedMob(209808, {
 -- === END: 209808 ===
 
 -- === ENTRY: 210382 ===
--- generated: 59512f734ea2
+-- generated: 1285ba8cd4ee
 NS.RegisterNamedMob(210382, {
     name = "Scavenging Pincher (Emerald Dream)",
     subtitle = "Hermit crab",
@@ -6872,7 +6738,6 @@ NS.RegisterNamedMob(210382, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Pinchers are hermit crabs located in Lucid Reef in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -6886,7 +6751,7 @@ NS.RegisterNamedMob(210382, {
 -- === END: 210382 ===
 
 -- === ENTRY: 212588 ===
--- generated: cbb4b54a291f
+-- generated: 608f1415e6eb
 NS.RegisterNamedMob(212588, {
     name = "Shiversnap Prowler",
     subtitle = "Dreamsaber",
@@ -6900,7 +6765,6 @@ NS.RegisterNamedMob(212588, {
         { "Status", "Killable" },
     },
     summary = [=[Shiversnap Prowlers are dreamsabers located in Shiversnap Grove in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -6914,7 +6778,7 @@ NS.RegisterNamedMob(212588, {
 -- === END: 212588 ===
 
 -- === ENTRY: 210235 ===
--- generated: bd5438a0d736
+-- generated: 3f6c3868befa
 NS.RegisterNamedMob(210235, {
     name = "The Stonewarmer",
     subtitle = "Djaradin",
@@ -6928,7 +6792,6 @@ NS.RegisterNamedMob(210235, {
         { "Status", "Killable" },
     },
     summary = [=[The Stonewarmer is a djaradin walking around the Fields of Reverie in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369055,
@@ -6990,7 +6853,7 @@ NS.RegisterNamedMob(212474, {
 -- === END: 212474 ===
 
 -- === ENTRY: 206859 ===
--- generated: 40d0725b55cc
+-- generated: d94c2d120efa
 NS.RegisterNamedMob(206859, {
     name = "Smoldering Enforcer",
     subtitle = "Night elf · Druids of the Flame",
@@ -7005,7 +6868,6 @@ NS.RegisterNamedMob(206859, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldering Enforcers are night elves found in the Smoldering Copse in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -7103,7 +6965,7 @@ NS.RegisterNamedMob(211101, {
 -- === END: 211101 ===
 
 -- === ENTRY: 209358 ===
--- generated: f738da81429b
+-- generated: 10ebe911d10a
 NS.RegisterNamedMob(209358, {
     name = "Splinterlimb",
     subtitle = "Ancient of War · Druids of the Flame",
@@ -7123,7 +6985,6 @@ NS.RegisterNamedMob(209358, {
 
         Upon reaching 8 stacks of the Corrupting Sparks debuff, it becomes corrupted and turns into an attackable rare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425045,
@@ -7153,7 +7014,7 @@ NS.RegisterNamedMob(209358, {
 -- === END: 209358 ===
 
 -- === ENTRY: 210892 ===
--- generated: 04eb7dd5625e
+-- generated: 2ea6f1bc5317
 NS.RegisterNamedMob(210892, {
     name = "Striped Dreamtalon",
     subtitle = "Dreamtalon",
@@ -7167,7 +7028,6 @@ NS.RegisterNamedMob(210892, {
         { "Status", "Killable" },
     },
     summary = [=[Striped Dreamtalons are dreamtalons located in Lushdream Crags in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385145,
@@ -7181,7 +7041,7 @@ NS.RegisterNamedMob(210892, {
 -- === END: 210892 ===
 
 -- === ENTRY: 206860 ===
--- generated: 75df7e7e14e9
+-- generated: dfac10138bd9
 NS.RegisterNamedMob(206860, {
     name = "Smoldering Hierophant",
     subtitle = "Night elf · Druids of the Flame, Primalists",
@@ -7196,7 +7056,6 @@ NS.RegisterNamedMob(206860, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldering Hierophants are night elves located at the Sor'theril Barrow Den in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -7243,7 +7102,7 @@ NS.RegisterNamedMob(206860, {
 -- === END: 206860 ===
 
 -- === ENTRY: 206858 ===
--- generated: f029e1fccac0
+-- generated: c32db0d78a1f
 NS.RegisterNamedMob(206858, {
     name = "Smoldering Thaumaturge",
     subtitle = "Night elf · Druids of the Flame, Primalists",
@@ -7258,7 +7117,6 @@ NS.RegisterNamedMob(206858, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldering Thaumaturges are night elves located at The Smoldering Copse in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -7329,7 +7187,7 @@ NS.RegisterNamedMob(216305, {
 -- === END: 216305 ===
 
 -- === ENTRY: 211013 ===
--- generated: f23bf0ed5f4d
+-- generated: f662773e9d95
 NS.RegisterNamedMob(211013, {
     name = "Smoldering Researcher",
     subtitle = "Night elf · Druids of the Flame",
@@ -7344,7 +7202,6 @@ NS.RegisterNamedMob(211013, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldering Researchers are night elves located at the Char in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -7358,7 +7215,7 @@ NS.RegisterNamedMob(211013, {
 -- === END: 211013 ===
 
 -- === ENTRY: 212126 ===
--- generated: bc4ab8596346
+-- generated: fb77d92e0455
 NS.RegisterNamedMob(212126, {
     name = "Silvercrest Elder",
     subtitle = "Umbraclaw",
@@ -7372,7 +7229,6 @@ NS.RegisterNamedMob(212126, {
         { "Status", "Killable" },
     },
     summary = [=[Silvercrest Elders are umbraclaws located at Whorlwing Basin in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -7402,7 +7258,7 @@ NS.RegisterNamedMob(212126, {
 -- === END: 212126 ===
 
 -- === ENTRY: 210782 ===
--- generated: eaae5a005e8c
+-- generated: 1fa4129d22d0
 NS.RegisterNamedMob(210782, {
     name = "Singing Shore Snapper",
     subtitle = "Turtle",
@@ -7416,7 +7272,6 @@ NS.RegisterNamedMob(210782, {
         { "Status", "Killable" },
     },
     summary = [=[Singing Shore Snappers are turtles located at the Singing Fen in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -7473,7 +7328,7 @@ NS.RegisterNamedMob(211046, {
 -- === END: 211046 ===
 
 -- === ENTRY: 209835 ===
--- generated: f8986a20c75c
+-- generated: f7bf7060ade7
 NS.RegisterNamedMob(209835, {
     name = "Sneaky Podling",
     subtitle = "Podling",
@@ -7489,7 +7344,6 @@ NS.RegisterNamedMob(209835, {
     summary = [=[
         Sneaky Podlings are podlings located at the Eye of Ysera in the Emerald Dream. They appear during the quest Nature Persists when gathering Violet Forget-Me-Not flowers for Gracus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385108,
@@ -7567,7 +7421,7 @@ NS.RegisterNamedMob(199773, {
 -- === END: 199773 ===
 
 -- === ENTRY: 210256 ===
--- generated: 69165dfa5bf2
+-- generated: 432abb709bbd
 NS.RegisterNamedMob(210256, {
     name = "Thaeldus Thorngale",
     subtitle = "Night elf · Druids of the Flame",
@@ -7586,7 +7440,6 @@ NS.RegisterNamedMob(210256, {
 
         Solarys Thorngale wanted her family to leave the cult, and after she approached Amirdrassil, she expected her siblings to follow suit as well. Thaeldus, on the other hand, wanted to stay in the Flame and killed his sister Lyandris as she was trying to leave with the Flame's strategic documents. He was found by an adventurer sent by Solarys, and revealed to them what he has done and attacked them. During the fight, he was overwhelmed by fire magic and died.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -7631,7 +7484,7 @@ NS.RegisterNamedMob(210256, {
 -- === END: 210256 ===
 
 -- === ENTRY: 213809 ===
--- generated: e1330fe1dee4
+-- generated: ce51252ec153
 NS.RegisterNamedMob(213809, {
     name = "Umbraclaw Silvercrest",
     subtitle = "Umbraclaw",
@@ -7648,7 +7501,6 @@ NS.RegisterNamedMob(213809, {
     summary = [=[
         Umbraclaw Silvercrests are umbraclaws located near Whorlwing Basin and southwest of Amirdrassil in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -7674,7 +7526,7 @@ NS.RegisterNamedMob(213809, {
 -- === END: 213809 ===
 
 -- === ENTRY: 210111 ===
--- generated: 02ca9b233ad8
+-- generated: 5346225d72ba
 NS.RegisterNamedMob(210111, {
     name = "Surging Lasher",
     subtitle = "Lasher",
@@ -7690,7 +7542,6 @@ NS.RegisterNamedMob(210111, {
     summary = [=[
         Surging Lasher is a rare lasher that has a chance to spawn in the Emerald Dream wherever an Emerald Frenzy event is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425437,
@@ -7711,7 +7562,7 @@ NS.RegisterNamedMob(210111, {
 -- === END: 210111 ===
 
 -- === ENTRY: 207554 ===
--- generated: d0bec7548018
+-- generated: a0b500d0e2ed
 NS.RegisterNamedMob(207554, {
     name = "Verlann Timbercrush",
     subtitle = "Orc · Primalists",
@@ -7728,7 +7579,6 @@ NS.RegisterNamedMob(207554, {
     summary = [=[
         Verlann Timbercrush is an orc located in the Emerald Dream. She is the final encounter in the Superbloom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428100,
@@ -7783,7 +7633,7 @@ NS.RegisterNamedMob(207554, {
 -- === END: 207554 ===
 
 -- === ENTRY: 207616 ===
--- generated: 00a7ae2944a6
+-- generated: 65b7cd43cb5e
 NS.RegisterNamedMob(207616, {
     name = "Treant Grovetender",
     subtitle = "Treant",
@@ -7797,7 +7647,6 @@ NS.RegisterNamedMob(207616, {
         { "Status", "Killable" },
     },
     summary = [=[Treant Grovetenders are treants located throughout the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33844,
@@ -7825,7 +7674,7 @@ NS.RegisterNamedMob(207616, {
 -- === END: 207616 ===
 
 -- === ENTRY: 209980 ===
--- generated: 88c02968ff94
+-- generated: c8c598bcfe2a
 NS.RegisterNamedMob(209980, {
     name = "Thieving Podling",
     subtitle = "Podling",
@@ -7841,7 +7690,6 @@ NS.RegisterNamedMob(209980, {
     summary = [=[
         Thieving Podling is a podling located in the Barrows of Reverie in the Emerald Dream. It will appear during the Fruitface event, after five Missing Fruit have been looted. Once it has been brought to 1% hp, it will dive into a pond deep in the barrow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 421383,
@@ -7855,7 +7703,7 @@ NS.RegisterNamedMob(209980, {
 -- === END: 209980 ===
 
 -- === ENTRY: 210642 ===
--- generated: 324954c9ff1c
+-- generated: 0a4e79c4329d
 NS.RegisterNamedMob(210642, {
     name = "Sister Sylasta",
     subtitle = "Dryad · Druids of the Flame, Primalists",
@@ -7870,7 +7718,6 @@ NS.RegisterNamedMob(210642, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Sylasta is a dryad located in Lushdream Crags in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414489,
@@ -7937,7 +7784,7 @@ NS.RegisterNamedMob(211345, {
 -- === END: 211345 ===
 
 -- === ENTRY: 211343 ===
--- generated: 096245d1b08b
+-- generated: 7326f6b46a68
 NS.RegisterNamedMob(211343, {
     name = "Thornridden Lasher",
     subtitle = "Lasher",
@@ -7951,7 +7798,6 @@ NS.RegisterNamedMob(211343, {
         { "Status", "Killable" },
     },
     summary = [=[Thornridden Lashers are lashers located in Dreamsurge Basin in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389251,
@@ -7969,7 +7815,7 @@ NS.RegisterNamedMob(211343, {
 -- === END: 211343 ===
 
 -- === ENTRY: 209444 ===
--- generated: d9c8b855be4b
+-- generated: 5e661fcf7063
 NS.RegisterNamedMob(209444, {
     name = "Unstable Faerie Dragon",
     subtitle = "Faerie dragon",
@@ -7985,7 +7831,6 @@ NS.RegisterNamedMob(209444, {
     summary = [=[
         Unstable Faerie Dragons are faerie dragons located around Dreamsurge Basin and the Veridescent Thicket in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373573,
@@ -7999,7 +7844,7 @@ NS.RegisterNamedMob(209444, {
 -- === END: 209444 ===
 
 -- === ENTRY: 208676 ===
--- generated: 2911a4110a05
+-- generated: 3dc2cea9300c
 NS.RegisterNamedMob(208676, {
     name = "Suffusion Shaper",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -8014,7 +7859,6 @@ NS.RegisterNamedMob(208676, {
         { "Status", "Killable" },
     },
     summary = [=[Suffusion Shapers are djaradin located at Slagfell Hold in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -8035,7 +7879,7 @@ NS.RegisterNamedMob(208676, {
 -- === END: 208676 ===
 
 -- === ENTRY: 212028 ===
--- generated: dfc2ad45e066
+-- generated: 41defd00c64b
 NS.RegisterNamedMob(212028, {
     name = "Umbraclaw Forager",
     subtitle = "Umbraclaw",
@@ -8049,7 +7893,6 @@ NS.RegisterNamedMob(212028, {
         { "Status", "Killable" },
     },
     summary = [=[Umbraclaw Foragers are umbraclaws located at Whorlwing Basin in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -8072,7 +7915,7 @@ NS.RegisterNamedMob(212028, {
 -- === END: 212028 ===
 
 -- === ENTRY: 212031 ===
--- generated: 40044897545b
+-- generated: 498dc4a9e432
 NS.RegisterNamedMob(212031, {
     name = "Umbraclaw Tender",
     subtitle = "Umbraclaw",
@@ -8086,7 +7929,6 @@ NS.RegisterNamedMob(212031, {
         { "Status", "Killable" },
     },
     summary = [=[Umbraclaw Tenders are umbraclaws located at Whorlwing Basin in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -8109,7 +7951,7 @@ NS.RegisterNamedMob(212031, {
 -- === END: 212031 ===
 
 -- === ENTRY: 210595 ===
--- generated: 065bececb624
+-- generated: 1075f9454ef4
 NS.RegisterNamedMob(210595, {
     name = "Verdant Dream Raven",
     subtitle = "Kaliri",
@@ -8126,7 +7968,6 @@ NS.RegisterNamedMob(210595, {
     summary = [=[
         Verdant Dream Ravens are kaliri located in the Meandering Rootlands in the Emerald Dream. During the quest Appalling Pollen, using Q'onzu's Vision Charm may reveal some to be Cinderpollen Beasts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414506,
@@ -8144,7 +7985,7 @@ NS.RegisterNamedMob(210595, {
 -- === END: 210595 ===
 
 -- === ENTRY: 210594 ===
--- generated: d96e80216e82
+-- generated: a492702d46ea
 NS.RegisterNamedMob(210594, {
     name = "Verdant Dreamsaber",
     subtitle = "Dreamsaber",
@@ -8161,7 +8002,6 @@ NS.RegisterNamedMob(210594, {
     summary = [=[
         Verdant Dreamsabers are dreamsabers located in the Meandering Rootlands in the Emerald Dream. During the quest Appalling Pollen, using Q'onzu's Vision Charm may reveal some to be Cinderpollen Beasts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -8179,7 +8019,7 @@ NS.RegisterNamedMob(210594, {
 -- === END: 210594 ===
 
 -- === ENTRY: 211374 ===
--- generated: 5743f56a1a81
+-- generated: ddb0c00e06e1
 NS.RegisterNamedMob(211374, {
     name = "Verdant Bristlebruin",
     subtitle = "Bristlebruin",
@@ -8196,7 +8036,6 @@ NS.RegisterNamedMob(211374, {
     summary = [=[
         Verdant Bristlebruins are bristlebruins located in the Meandering Rootlands in the Emerald Dream. During the quest Appalling Pollen, using Q'onzu's Vision Charm may reveal some to be Cinderpollen Beasts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -8214,7 +8053,7 @@ NS.RegisterNamedMob(211374, {
 -- === END: 211374 ===
 
 -- === ENTRY: 207107 ===
--- generated: 511b4adefe3a
+-- generated: ea13a4e2853b
 NS.RegisterNamedMob(207107, {
     name = "Sylvanesh the Ascended",
     subtitle = "Night elf · Druids of the Flame",
@@ -8231,7 +8070,6 @@ NS.RegisterNamedMob(207107, {
     summary = [=[
         Sylvanesh the Ascended is a night elf in the form of a fire hawk located at the Smoldering Copse during the quest Forlorn Hope in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424825,
@@ -8254,7 +8092,7 @@ NS.RegisterNamedMob(207107, {
 -- === END: 207107 ===
 
 -- === ENTRY: 209367 ===
--- generated: b80b3f45bc0c
+-- generated: 731a4bd12b4a
 NS.RegisterNamedMob(209367, {
     name = "Territorial Skimmer",
     subtitle = "Water strider",
@@ -8268,7 +8106,6 @@ NS.RegisterNamedMob(209367, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Skimmers are water striders located in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -8287,7 +8124,7 @@ NS.RegisterNamedMob(209367, {
 -- === END: 209367 ===
 
 -- === ENTRY: 208750 ===
--- generated: b1b162d4c583
+-- generated: 4ec6d0a43ac0
 NS.RegisterNamedMob(208750, {
     name = "Verdant Emerald Lasher",
     subtitle = "Lasher",
@@ -8301,7 +8138,6 @@ NS.RegisterNamedMob(208750, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Emerald Lashers are lashers located in Sprigling Gloam in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12747,
@@ -8326,7 +8162,7 @@ NS.RegisterNamedMob(208750, {
 -- === END: 208750 ===
 
 -- === ENTRY: 151836 ===
--- generated: ca14250ceda9
+-- generated: 9026268706ae
 NS.RegisterNamedMob(151836, {
     name = "Void Horror (Emerald Dream)",
     subtitle = "Void revenant",
@@ -8342,7 +8178,6 @@ NS.RegisterNamedMob(151836, {
     summary = [=[
         Void Horror is a void revenant located deep within the Emerald Dream, in a place where Ysera used to seek respite. It will only appear after all three Grips of Horror are killed for Before I Wake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302594,
@@ -8384,7 +8219,7 @@ NS.RegisterNamedMob(151836, {
 -- === END: 151836 ===
 
 -- === ENTRY: 207621 ===
--- generated: 33e41570ef99
+-- generated: b3b68a4ff0f0
 NS.RegisterNamedMob(207621, {
     name = "Watchful Gladehind",
     subtitle = "Dreamstag",
@@ -8399,7 +8234,6 @@ NS.RegisterNamedMob(207621, {
         { "Status", "Killable" },
     },
     summary = [=[Watchful Gladehinds are dreamstags located in the areas around Amirdrassil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -8420,7 +8254,7 @@ NS.RegisterNamedMob(207621, {
 -- === END: 207621 ===
 
 -- === ENTRY: 210763 ===
--- generated: c00527272ef9
+-- generated: a0b9fb1e078f
 NS.RegisterNamedMob(210763, {
     name = "Verdant Umbraclaw",
     subtitle = "Umbraclaw",
@@ -8434,7 +8268,6 @@ NS.RegisterNamedMob(210763, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Umbraclaws are umbraclaws located in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -8453,7 +8286,7 @@ NS.RegisterNamedMob(210763, {
 -- === END: 210763 ===
 
 -- === ENTRY: 210765 ===
--- generated: e4d53bf7b51e
+-- generated: e12bff475c63
 NS.RegisterNamedMob(210765, {
     name = "Verdant Umbraclaw Cub",
     subtitle = "Umbraclaw",
@@ -8467,7 +8300,6 @@ NS.RegisterNamedMob(210765, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Umbraclaw Cubs are umbraclaws located in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417868,
@@ -8481,7 +8313,7 @@ NS.RegisterNamedMob(210765, {
 -- === END: 210765 ===
 
 -- === ENTRY: 207089 ===
--- generated: 4871b1d74720
+-- generated: c1f23ed3527d
 NS.RegisterNamedMob(207089, {
     name = "Zaqali Devastator",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -8497,7 +8329,6 @@ NS.RegisterNamedMob(207089, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Devastators are djaradin attacking the defenders at Skystone Falls in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368984,
@@ -8551,7 +8382,7 @@ NS.RegisterNamedMob(207089, {
 -- === END: 207089 ===
 
 -- === ENTRY: 210685 ===
--- generated: e637ceea816e
+-- generated: 4b631671038b
 NS.RegisterNamedMob(210685, {
     name = "Wildfire Blazekin",
     subtitle = "Night elf · Druids of the Flame",
@@ -8568,7 +8399,6 @@ NS.RegisterNamedMob(210685, {
     summary = [=[
         Wildfire Blazekin are night elves in moonkin form attacking the defenders at Wildfire Canyon in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423259,
@@ -8610,7 +8440,7 @@ NS.RegisterNamedMob(210685, {
 -- === END: 210685 ===
 
 -- === ENTRY: 209200 ===
--- generated: 09f745533fe1
+-- generated: 8804f80bba2c
 NS.RegisterNamedMob(209200, {
     name = "Wildfire Primalist",
     subtitle = "Primalists",
@@ -8625,7 +8455,6 @@ NS.RegisterNamedMob(209200, {
     summary = [=[
         Wildfire Primalists are blood elves and night elves located at Wildfire Canyon in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420501,
@@ -8667,7 +8496,7 @@ NS.RegisterNamedMob(209200, {
 -- === END: 209200 ===
 
 -- === ENTRY: 207144 ===
--- generated: 042ea771cc34
+-- generated: 7d3ea2a7d10b
 NS.RegisterNamedMob(207144, {
     name = "Wildfire Amberpaw",
     subtitle = "Night elf · Druids of the Flame, Primalists",
@@ -8684,7 +8513,6 @@ NS.RegisterNamedMob(207144, {
     summary = [=[
         Wildfire Amberpaws are night elves in Cat Form attacking the defenders at Wildfire Canyon in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417928,
@@ -8724,7 +8552,7 @@ NS.RegisterNamedMob(207144, {
 -- === END: 207144 ===
 
 -- === ENTRY: 210626 ===
--- generated: 7b0ecb1c423b
+-- generated: 4bd6dccb6794
 NS.RegisterNamedMob(210626, {
     name = "Wildfire Elemental",
     subtitle = "Fire elemental · Primalists",
@@ -8741,7 +8569,6 @@ NS.RegisterNamedMob(210626, {
     summary = [=[
         Wildfire Elementals are fire elementals attacking the defenders at Wildfire Canyon in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372093,
@@ -8762,7 +8589,7 @@ NS.RegisterNamedMob(210626, {
 -- === END: 210626 ===
 
 -- === ENTRY: 208659 ===
--- generated: 87c35bf22f91
+-- generated: dfd0a00d7200
 NS.RegisterNamedMob(208659, {
     name = "Zaqali Ashwarden",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -8778,7 +8605,6 @@ NS.RegisterNamedMob(208659, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Ashwardens are djaradin located at Slagfell Hold in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395816,
@@ -8818,7 +8644,7 @@ NS.RegisterNamedMob(208659, {
 -- === END: 208659 ===
 
 -- === ENTRY: 207623 ===
--- generated: 88f530a6f6b0
+-- generated: 6cfd37cc9e95
 NS.RegisterNamedMob(207623, {
     name = "Vigilant Somnowl",
     subtitle = "Somnowl",
@@ -8832,7 +8658,6 @@ NS.RegisterNamedMob(207623, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Somnowls are somnowls located throughout the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417860,
@@ -8855,7 +8680,7 @@ NS.RegisterNamedMob(207623, {
 -- === END: 207623 ===
 
 -- === ENTRY: 211370 ===
--- generated: 5b05db610a2a
+-- generated: c10e08df7ca1
 NS.RegisterNamedMob(211370, {
     name = "Verdant Gladehart",
     subtitle = "Dreamstag",
@@ -8872,7 +8697,6 @@ NS.RegisterNamedMob(211370, {
     summary = [=[
         Verdant Gladeharts are dreamstags located in the Meandering Rootlands in the Emerald Dream. During the quest Appalling Pollen, using Q'onzu's Vision Charm may reveal some to be Cinderpollen Beasts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -8890,7 +8714,7 @@ NS.RegisterNamedMob(211370, {
 -- === END: 211370 ===
 
 -- === ENTRY: 212690 ===
--- generated: 6f4f46340da5
+-- generated: 1b5d493ffe39
 NS.RegisterNamedMob(212690, {
     name = "Zaqali Berserker (Emerald Dream)",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -8906,7 +8730,6 @@ NS.RegisterNamedMob(212690, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Berserkers are djaradin located at the Furnace Coil in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -8944,7 +8767,7 @@ NS.RegisterNamedMob(212690, {
 -- === END: 212690 ===
 
 -- === ENTRY: 211057 ===
--- generated: cbd0fa6a8290
+-- generated: 9a05bb746714
 NS.RegisterNamedMob(211057, {
     name = "Zaqali Dreamcrusher",
     subtitle = "Magmammoth · Zaqali tribe",
@@ -8961,7 +8784,6 @@ NS.RegisterNamedMob(211057, {
     summary = [=[
         Zaqali Dreamcrushers are magmammoths attacking the defenders at Skystone Falls in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412700,
@@ -8987,7 +8809,7 @@ NS.RegisterNamedMob(211057, {
 -- === END: 211057 ===
 
 -- === ENTRY: 209129 ===
--- generated: ec5c439b422e
+-- generated: f1a54cf85da7
 NS.RegisterNamedMob(209129, {
     name = "Volgoth The Flamebringer",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -9002,7 +8824,6 @@ NS.RegisterNamedMob(209129, {
         { "Status", "Killable" },
     },
     summary = [=[Volgoth The Flamebringer is a djaradin located at the Fields of Reverie in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400954,
@@ -9037,7 +8858,7 @@ NS.RegisterNamedMob(209129, {
 -- === END: 209129 ===
 
 -- === ENTRY: 211763 ===
--- generated: 221b92dfc1f3
+-- generated: 059066de4e02
 NS.RegisterNamedMob(211763, {
     name = "Zaqali Ironshield",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -9055,7 +8876,6 @@ NS.RegisterNamedMob(211763, {
     summary = [=[
         Zaqali Ironshields are djaradin located at the Eye of Ysera during the quest Might of the Forest in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -9094,7 +8914,7 @@ NS.RegisterNamedMob(211763, {
 -- === END: 211763 ===
 
 -- === ENTRY: galok_wingslicer ===
--- generated: 93a4b00cb906
+-- generated: 94ceb46adba5
 NS.RegisterNamedMob("galok_wingslicer", {
     name = "Galok Wingslicer",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -9111,7 +8931,6 @@ NS.RegisterNamedMob("galok_wingslicer", {
     summary = [=[
         Galok Wingslicer was the djaradin general, who led the siege on the Eye of Ysera in the Emerald Dream, seeking to take control of it in order to pervert the nature and stunt the growth of Amirdrassil, which was being nourished by the Eye's power. During this siege, the djaradin summoned a fiery orb of shadowflame, the magic of which threatened to overwhelm the Eye, though the green dragons were able to create a magic barrier to temporarily defend against it. Scouting then revealed that Galok had help from two other powerful djaradin, the Anvil and Moltenbinder, and that Igira had supplied his troops with suffused weapons. Not having the resources to attack the djaradin in their base, the dragons instead prepared a trap in their own territory for Galok and his forces and dispelled the magic shield holding them off in order to lure them in. Galok fell for the trap and attacked the Eye, leading to many casualties among his army. Weakened from the battle, Galok tried to escape but was chased down and finished off by Merithra, ending the siege.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427318,
@@ -9166,7 +8985,7 @@ NS.RegisterNamedMob(210453, {
 -- === END: 210453 ===
 
 -- === ENTRY: 207139 ===
--- generated: 8f84e4f04314
+-- generated: bef7b1086de5
 NS.RegisterNamedMob(207139, {
     name = "Wildfire Summoner",
     subtitle = "Night elf · Druids of the Flame",
@@ -9181,7 +9000,6 @@ NS.RegisterNamedMob(207139, {
         { "Status", "Killable" },
     },
     summary = [=[Wildfire Summoner is a night elf located in Wildfire Canyon in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414992,
@@ -9211,7 +9029,7 @@ NS.RegisterNamedMob(207139, {
 -- === END: 207139 ===
 
 -- === ENTRY: 207087 ===
--- generated: 9307bab5b1a2
+-- generated: 35bee09cadda
 NS.RegisterNamedMob(207087, {
     name = "Zaqali Treesmasher",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -9227,7 +9045,6 @@ NS.RegisterNamedMob(207087, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Treesmashers are djaradin attacking the defenders at Skystone Falls in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -9272,7 +9089,7 @@ NS.RegisterNamedMob(207087, {
 -- === END: 207087 ===
 
 -- === ENTRY: 207090 ===
--- generated: 9837d60be2ac
+-- generated: f7756c923ca7
 NS.RegisterNamedMob(207090, {
     name = "Zaqali Shalewing",
     subtitle = "Shalewing · Zaqali tribe",
@@ -9288,7 +9105,6 @@ NS.RegisterNamedMob(207090, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Shalewings are shalewings attacking the defenders at Skystone Falls in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398494,
@@ -9302,7 +9118,7 @@ NS.RegisterNamedMob(207090, {
 -- === END: 207090 ===
 
 -- === ENTRY: 208661 ===
--- generated: 834f06f39554
+-- generated: 4ad5e5f93c29
 NS.RegisterNamedMob(208661, {
     name = "Zaqali Lavatongue",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -9317,7 +9133,6 @@ NS.RegisterNamedMob(208661, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Lavatongues are djaradin located at Slagfell Hold in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420782,
@@ -9345,7 +9160,7 @@ NS.RegisterNamedMob(208661, {
 -- === END: 208661 ===
 
 -- === ENTRY: 208660 ===
--- generated: 99546661efe3
+-- generated: a46bc7595063
 NS.RegisterNamedMob(208660, {
     name = "Zaqali Keeneye",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -9362,7 +9177,6 @@ NS.RegisterNamedMob(208660, {
     summary = [=[
         Zaqali Keeneyes are djaradin located at Slagfell Hold in the Emerald Dream. They are accompanied by Smoldering Hounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400356,
@@ -9397,7 +9211,7 @@ NS.RegisterNamedMob(208660, {
 -- === END: 208660 ===
 
 -- === ENTRY: 206727 ===
--- generated: 4b71aaadbff6
+-- generated: d2743a27c658
 NS.RegisterNamedMob(206727, {
     name = "Zaqali Spearhead",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -9412,7 +9226,6 @@ NS.RegisterNamedMob(206727, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Spearheads are djaradin located at the Fields of Reverie in the Emerald Dream.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372474,
@@ -9433,7 +9246,7 @@ NS.RegisterNamedMob(206727, {
 -- === END: 206727 ===
 
 -- === ENTRY: 208946 ===
--- generated: d331c1dc38ec
+-- generated: 05b48bf9b206
 NS.RegisterNamedMob(208946, {
     name = "Zaqali Linebreaker",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -9450,7 +9263,6 @@ NS.RegisterNamedMob(208946, {
     summary = [=[
         Zaqali Linebreakers are djaradin located at the Eye of Ysera during the quest Might of the Forest in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -9468,7 +9280,7 @@ NS.RegisterNamedMob(208946, {
 -- === END: 208946 ===
 
 -- === ENTRY: 208948 ===
--- generated: 640e6b2bc0f1
+-- generated: eb8420c42b47
 NS.RegisterNamedMob(208948, {
     name = "Zaqali Magister",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -9485,7 +9297,6 @@ NS.RegisterNamedMob(208948, {
     summary = [=[
         Zaqali Magisters are djaradin located at the Eye of Ysera during the quest Might of the Forest in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425054,
@@ -9505,7 +9316,7 @@ NS.RegisterNamedMob(208948, {
 -- === END: 208948 ===
 
 -- === ENTRY: 211756 ===
--- generated: 0a7af2180228
+-- generated: 595968907b0c
 NS.RegisterNamedMob(211756, {
     name = "Zaqali Portalkeeper",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -9522,7 +9333,6 @@ NS.RegisterNamedMob(211756, {
     summary = [=[
         Zaqali Portalkeepers are djaradin located at the Eye of Ysera during the quest Might of the Forest in the Emerald Dream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425054,

@@ -35,7 +35,7 @@ NS.RegisterNamedMob(49871, {
 -- === END: 49871 ===
 
 -- === ENTRY: 881 ===
--- generated: 543ccfdc0892
+-- generated: 5cf9e52059ee
 NS.RegisterNamedMob(881, {
     name = "Surena Caledon",
     subtitle = "Human",
@@ -51,7 +51,6 @@ NS.RegisterNamedMob(881, {
     summary = [=[
         Surena Caledon is a human found at the Brackwell Pumpkin Patch in Elwynn Forest. She was once an apprentice of Gakin the Darkbinder, who gifted her a bloodstone choker. She betrayed Gakin by joining Erlan Drudgemoor and the Defias Brotherhood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -92,7 +91,7 @@ NS.RegisterNamedMob(881, {
 -- === END: 881 ===
 
 -- === ENTRY: 203455 ===
--- generated: 9978445f180a
+-- generated: 18f7eb7c5090
 NS.RegisterNamedMob(203455, {
     name = "Confused Recruit",
     subtitle = "Human · Stormwind Army",
@@ -109,7 +108,6 @@ NS.RegisterNamedMob(203455, {
     summary = [=[
         Confused Recruits are humans located in Northshire Valley in Elwynn Forest during Lion's Heritage. They are under the influence of Count Clessington's Drakefire Amulet. Once defeated, they come to their senses and leave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404904,
@@ -151,7 +149,7 @@ NS.RegisterNamedMob(203455, {
 -- === END: 203455 ===
 
 -- === ENTRY: 6866 ===
--- generated: 1496773e2980
+-- generated: fb933db53d01
 NS.RegisterNamedMob(6866, {
     name = "Bodyguard",
     subtitle = "Human",
@@ -167,7 +165,6 @@ NS.RegisterNamedMob(6866, {
     summary = [=[
         Bodyguards are human mobs found in Elwynn Forest. Three of them spawn when the Dockmaster at Jerod's Landing enters combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60842,
@@ -190,7 +187,7 @@ NS.RegisterNamedMob(6866, {
 -- === END: 6866 ===
 
 -- === ENTRY: 199999 ===
--- generated: 832e26d984cd
+-- generated: a3cdca20d7d5
 NS.RegisterNamedMob(199999, {
     name = "Confused Commoner",
     subtitle = "Human · Stormwind",
@@ -207,7 +204,6 @@ NS.RegisterNamedMob(199999, {
     summary = [=[
         Confused Commoners are humans located in Northshire Valley in Elwynn Forest during Lion's Heritage. They are under the influence of Count Clessington's Drakefire Amulet. Once defeated, they come to their senses and leave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404904,
@@ -227,7 +223,7 @@ NS.RegisterNamedMob(199999, {
 -- === END: 199999 ===
 
 -- === ENTRY: 116 ===
--- generated: eaa6e73b6a4f
+-- generated: beebdd5c88fa
 NS.RegisterNamedMob(116, {
     name = "Bandit",
     subtitle = "Human",
@@ -252,7 +248,6 @@ NS.RegisterNamedMob(116, {
 
         They were once members of the Defias Brotherhood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8646,
@@ -278,7 +273,7 @@ NS.RegisterNamedMob(116, {
 -- === END: 116 ===
 
 -- === ENTRY: 51077 ===
--- generated: 3afd8b5f2cb5
+-- generated: b3b0b44b4615
 NS.RegisterNamedMob(51077, {
     name = "Bushtail",
     subtitle = "Fox",
@@ -294,7 +289,6 @@ NS.RegisterNamedMob(51077, {
     summary = [=[
         Bushtail is a rare fox that can be found wandering in the area south of Ridgepoint Tower in Elwynn Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75529,
@@ -308,7 +302,7 @@ NS.RegisterNamedMob(51077, {
 -- === END: 51077 ===
 
 -- === ENTRY: 203447 ===
--- generated: ea74fe8a100c
+-- generated: fb55d79afa9c
 NS.RegisterNamedMob(203447, {
     name = "Confused Acolyte",
     subtitle = "Human · Stormwind Army",
@@ -326,7 +320,6 @@ NS.RegisterNamedMob(203447, {
     summary = [=[
         Confused Acolytes are humans located in Northshire Valley in Elwynn Forest during Lion's Heritage. They are under the influence of Count Clessington's Drakefire Amulet. Once defeated, they come to their senses and leave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404904,
@@ -388,7 +381,7 @@ NS.RegisterNamedMob(583, {
 -- === END: 583 ===
 
 -- === ENTRY: 49874 ===
--- generated: 660eb7cd3eb2
+-- generated: fb99753c0d29
 NS.RegisterNamedMob(49874, {
     name = "Blackrock Spy",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -405,7 +398,6 @@ NS.RegisterNamedMob(49874, {
     summary = [=[
         Blackrock Spies are part of Kurtok the Slayer's invading force in Northshire Valley. They can be found sneaking around near the Northshire Abbey, spying on its defenders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80676,
@@ -438,7 +430,7 @@ NS.RegisterNamedMob(49874, {
 -- === END: 49874 ===
 
 -- === ENTRY: 198926 ===
--- generated: d15b96990eb5
+-- generated: 1e436f4b6584
 NS.RegisterNamedMob(198926, {
     name = "Count Clessington",
     subtitle = "Human · House of Nobles",
@@ -454,7 +446,6 @@ NS.RegisterNamedMob(198926, {
         { "Status", "Deceased (lore), Killable (WoW)" },
     },
     summary = [=[Count Clessington is a human located in Westfall and Northshire Valley in Elwynn Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403684,
@@ -563,7 +554,7 @@ NS.RegisterNamedMob(13159, {
 -- === END: 13159 ===
 
 -- === ENTRY: 199995 ===
--- generated: f58e4366bdb8
+-- generated: c74e01a826bb
 NS.RegisterNamedMob(199995, {
     name = "Defias Rebel",
     subtitle = "Human · Defias Brotherhood",
@@ -580,7 +571,6 @@ NS.RegisterNamedMob(199995, {
     summary = [=[
         Defias Rebels are humans located in Northshire Valley in Elwynn Forest. They are found accompanying Defias Ringleaders, Defias Mages, and Duncon Ratsbon. If brought low, the influence of the Drakefire Amulet may wear off.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389247,
@@ -676,7 +666,7 @@ NS.RegisterNamedMob(880, {
 -- === END: 880 ===
 
 -- === ENTRY: 200122 ===
--- generated: 399d478d2069
+-- generated: 43787f73719f
 NS.RegisterNamedMob(200122, {
     name = "Defias Mage",
     subtitle = "Human · Defias Brotherhood",
@@ -692,7 +682,6 @@ NS.RegisterNamedMob(200122, {
     summary = [=[
         Defias Mages are humans located in Northshire Valley in Elwynn Forest. Some are found accompanying Defias Ringleaders, Defias Rebels and Duncon Ratsbon. If brought low, the influence of the Drakefire Amulet may wear off.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -730,7 +719,7 @@ NS.RegisterNamedMob(200122, {
 -- === END: 200122 ===
 
 -- === ENTRY: 471 ===
--- generated: 2074ee8c3eda
+-- generated: 60fd9094ebae
 NS.RegisterNamedMob(471, {
     name = "Mother Fang",
     subtitle = "Spider",
@@ -744,7 +733,6 @@ NS.RegisterNamedMob(471, {
         { "Status", "Killable" },
     },
     summary = [=[Mother Fang is a spider that can be found in the inner parts of Jasperlode Mine in Elwynn Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -770,7 +758,7 @@ NS.RegisterNamedMob(471, {
 -- === END: 471 ===
 
 -- === ENTRY: 94 ===
--- generated: a73692e727c9
+-- generated: e105ea069cb2
 NS.RegisterNamedMob(94, {
     name = "Cutpurse",
     subtitle = "Human",
@@ -786,7 +774,6 @@ NS.RegisterNamedMob(94, {
     summary = [=[
         Cutpurses are human mobs that can be found in the areas west and north of Goldshire in Elwynn Forest. They're especially common along the mountain barrier between Stormwind City and Northshire Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -808,7 +795,7 @@ NS.RegisterNamedMob(94, {
 -- === END: 94 ===
 
 -- === ENTRY: 6927 ===
--- generated: 57ed00b5b3fa
+-- generated: dfb66dfcda5b
 NS.RegisterNamedMob(6927, {
     name = "Dockworker",
     subtitle = "Human",
@@ -821,7 +808,6 @@ NS.RegisterNamedMob(6927, {
         { "Location", "Jerod's Landing, Elwynn Forest" },
     },
     summary = [=[Dockworkers are hostile humans that can be found patrolling Jerod's Landing in Elwynn Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8646,
@@ -892,7 +878,7 @@ NS.RegisterNamedMob(200124, {
 -- === END: 200124 ===
 
 -- === ENTRY: 62 ===
--- generated: 578e47daf09d
+-- generated: 5982ce9e2800
 NS.RegisterNamedMob(62, {
     name = "Gug Fatcandle",
     subtitle = "Kobold · Kobolds of Elwynn Forest",
@@ -907,7 +893,6 @@ NS.RegisterNamedMob(62, {
         { "Status", "Killable" },
     },
     summary = [=[Gug Fatcandle is a rare kobold found at the entrance to Echo Ridge Mine in Elwynn Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20793,
@@ -937,7 +922,7 @@ NS.RegisterNamedMob(62, {
 -- === END: 62 ===
 
 -- === ENTRY: 472 ===
--- generated: d480656353cd
+-- generated: 826d0b10bbac
 NS.RegisterNamedMob(472, {
     name = "Fedfennel",
     subtitle = "Gnoll · Riverpaw pack",
@@ -954,7 +939,6 @@ NS.RegisterNamedMob(472, {
     summary = [=[
         Fedfennel is a rare gnoll who can be found at the gnoll camps northwest of Stone Cairn Lake in Elwynn Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3238,
@@ -1063,7 +1047,7 @@ NS.RegisterNamedMob(111696, {
 -- === END: 111696 ===
 
 -- === ENTRY: 199004 ===
--- generated: 19f591e48564
+-- generated: e215a2f71604
 NS.RegisterNamedMob(199004, {
     name = "Defias Bandit (Northshire Valley)",
     subtitle = "Human · Defias Brotherhood",
@@ -1080,7 +1064,6 @@ NS.RegisterNamedMob(199004, {
     summary = [=[
         Defias Bandits are humans located in Northshire Valley in Elwynn Forest. They are found robbing Stalwart Commoners and other inhabitants of the valley. If brought low, the influence of the Drakefire Amulet may wear off.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389247,
@@ -1204,7 +1187,7 @@ NS.RegisterNamedMob(1922, {
 -- === END: 1922 ===
 
 -- === ENTRY: 146793 ===
--- generated: 0535f23bee16
+-- generated: d54f2d93dfe6
 NS.RegisterNamedMob(146793, {
     name = "Gutgnash",
     subtitle = "Crocolisk",
@@ -1218,7 +1201,6 @@ NS.RegisterNamedMob(146793, {
         { "Status", "Killable" },
     },
     summary = [=[Gutgnash is a crocolisk located in Mirror Lake in Elwynn Forest during On Track.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -1237,7 +1219,7 @@ NS.RegisterNamedMob(146793, {
 -- === END: 146793 ===
 
 -- === ENTRY: 119 ===
--- generated: 84a805837619
+-- generated: f2bfa915736f
 NS.RegisterNamedMob(119, {
     name = "Longsnout",
     subtitle = "Boar",
@@ -1250,7 +1232,6 @@ NS.RegisterNamedMob(119, {
         { "Location", "Forest's Edge, Elwynn Forest" },
     },
     summary = [=[Longsnouts are boars found to the south of Westbrook Garrison at Forest's Edge in Elwynn Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -1264,7 +1245,7 @@ NS.RegisterNamedMob(119, {
 -- === END: 119 ===
 
 -- === ENTRY: 50926 ===
--- generated: c026ff32de4b
+-- generated: d074e9a13906
 NS.RegisterNamedMob(50926, {
     name = "Grizzled Ben",
     subtitle = "Grizzly bear",
@@ -1278,7 +1259,6 @@ NS.RegisterNamedMob(50926, {
         { "Status", "Killable" },
     },
     summary = [=[Grizzled Ben is a rare bear located to the west of Mirror Lake Orchard in Elwynn Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84867,
@@ -1294,7 +1274,7 @@ NS.RegisterNamedMob(50926, {
 -- === END: 50926 ===
 
 -- === ENTRY: 202511 ===
--- generated: 3a069d80515f
+-- generated: 5222b8058135
 NS.RegisterNamedMob(202511, {
     name = "Enforcer Horb",
     subtitle = "Human",
@@ -1310,7 +1290,6 @@ NS.RegisterNamedMob(202511, {
     summary = [=[
         Enforcer Horb is a human located at the entrance to the Echo Ridge Mine in Northshire Valley in Elwynn Forest. He serves Count Clessington as a leading attendant.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404921,
@@ -1335,7 +1314,7 @@ NS.RegisterNamedMob(202511, {
 -- === END: 202511 ===
 
 -- === ENTRY: 40 ===
--- generated: dc5ab7725913
+-- generated: c6d37aa7bd05
 NS.RegisterNamedMob(40, {
     name = "Kobold Miner",
     subtitle = "Kobold · Kobolds of Elwynn Forest",
@@ -1352,7 +1331,6 @@ NS.RegisterNamedMob(40, {
     summary = [=[
         Kobold Miners are kobold mobs that can be found in the Fargodeep Mine and the Jasperlode Mine in Elwynn Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -1381,7 +1359,7 @@ NS.RegisterNamedMob(40, {
 -- === END: 40 ===
 
 -- === ENTRY: 50039 ===
--- generated: a5408a4aaa94
+-- generated: 5fa316e99764
 NS.RegisterNamedMob(50039, {
     name = "Goblin Assassin",
     subtitle = "Goblin · Blackrock clan",
@@ -1398,7 +1376,6 @@ NS.RegisterNamedMob(50039, {
     summary = [=[
         Goblin Assassins are goblins hired by the Blackrock orcs trying to take over Northshire Valley. They can be found sneaking around at the north end of the valley, surrounded by Injured Stormwind Infantry.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93046,
@@ -1424,7 +1401,7 @@ NS.RegisterNamedMob(50039, {
 -- === END: 50039 ===
 
 -- === ENTRY: 202508 ===
--- generated: 762212990436
+-- generated: deca5e534b56
 NS.RegisterNamedMob(202508, {
     name = "Enforcer Grant",
     subtitle = "Human",
@@ -1440,7 +1417,6 @@ NS.RegisterNamedMob(202508, {
     summary = [=[
         Enforcer Grant is a human located in front of Northshire Abbey in Northshire Valley in Elwynn Forest. He serves Count Clessington as a leading attendant.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404921,
@@ -1465,7 +1441,7 @@ NS.RegisterNamedMob(202508, {
 -- === END: 202508 ===
 
 -- === ENTRY: 199003 ===
--- generated: 18b9343459f0
+-- generated: 76dd80751bef
 NS.RegisterNamedMob(199003, {
     name = "Enforcer Jennive",
     subtitle = "Human",
@@ -1481,7 +1457,6 @@ NS.RegisterNamedMob(199003, {
     summary = [=[
         Enforcer Jennive is a human located on a bridge leading to Northshire Vineyards in Northshire Valley in Elwynn Forest. She serves Count Clessington as a leading attendant.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404921,
@@ -1568,7 +1543,7 @@ NS.RegisterNamedMob(146794, {
 -- === END: 146794 ===
 
 -- === ENTRY: 61 ===
--- generated: 6ad689d4e5d6
+-- generated: 34663dcafddb
 NS.RegisterNamedMob(61, {
     name = "Thuros Lightfingers",
     subtitle = "Human · Defias Brotherhood",
@@ -1587,7 +1562,6 @@ NS.RegisterNamedMob(61, {
 
         He has a respawn timer of 25–35 minutes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -1616,7 +1590,7 @@ NS.RegisterNamedMob(61, {
 -- === END: 61 ===
 
 -- === ENTRY: 50916 ===
--- generated: 86b5a533ca12
+-- generated: ad71c5d102c6
 NS.RegisterNamedMob(50916, {
     name = "Lamepaw the Whimperer",
     subtitle = "Wolf",
@@ -1631,7 +1605,6 @@ NS.RegisterNamedMob(50916, {
     summary = [=[
         Lamepaw the Whimperer is a rare wolf found just north of Crystal Lake in Elwynn Forest, at the entrance to a small wolf den.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32919,
@@ -1720,7 +1693,7 @@ NS.RegisterNamedMob(475, {
 -- === END: 475 ===
 
 -- === ENTRY: 30 ===
--- generated: 3c648d916469
+-- generated: 506f020cfcbc
 NS.RegisterNamedMob(30, {
     name = "Forest Spider",
     subtitle = "Tarantula",
@@ -1736,7 +1709,6 @@ NS.RegisterNamedMob(30, {
     summary = [=[
         Forest Spiders are tarantulas that can be found in Elwynn Forest near Goldshire. They're especially prominent south of the main road.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -1759,7 +1731,7 @@ NS.RegisterNamedMob(30, {
 -- === END: 30 ===
 
 -- === ENTRY: 79 ===
--- generated: f2238f9aba3b
+-- generated: 88c741b97fa8
 NS.RegisterNamedMob(79, {
     name = "Narg the Taskmaster",
     subtitle = "Kobold · Kobolds of Elwynn Forest",
@@ -1776,7 +1748,6 @@ NS.RegisterNamedMob(79, {
     summary = [=[
         Narg the Taskmaster is a rare kobold who wanders just outside the Fargodeep Mine in Elwynn Forest. He has a respawn timer of 20–30 minutes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9128,
@@ -1829,7 +1800,7 @@ NS.RegisterNamedMob(285, {
 -- === END: 285 ===
 
 -- === ENTRY: 46932 ===
--- generated: cdcb012aff8c
+-- generated: 9f64c5fa85a3
 NS.RegisterNamedMob(46932, {
     name = "Minion of Hogger",
     subtitle = "Gnoll · Riverpaw Pack",
@@ -1846,7 +1817,6 @@ NS.RegisterNamedMob(46932, {
     summary = [=[
         Minions of Hogger are gnoll mobs summoned by Hogger in Elwynn Forest. Once Hogger reaches 50% health, three of these will spawn in.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87402,
@@ -1889,7 +1859,7 @@ NS.RegisterNamedMob(118, {
 -- === END: 118 ===
 
 -- === ENTRY: 99 ===
--- generated: aa9463c9de53
+-- generated: 8dd1481f5f29
 NS.RegisterNamedMob(99, {
     name = "Morgaine the Sly",
     subtitle = "Human",
@@ -1907,7 +1877,6 @@ NS.RegisterNamedMob(99, {
 
         Her respawn timer is about 25–30 minutes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -1937,7 +1906,7 @@ NS.RegisterNamedMob(99, {
 -- === END: 99 ===
 
 -- === ENTRY: 151297 ===
--- generated: c49f0b54bbbc
+-- generated: 5ed479e9b01f
 NS.RegisterNamedMob(151297, {
     name = "Opportunistic Bandit",
     subtitle = "Human · Defias Brotherhood",
@@ -1952,7 +1921,6 @@ NS.RegisterNamedMob(151297, {
         { "Location", "Elwynn Forest" },
     },
     summary = [=[Opportunistic Bandits are humans located in Elwynn Forest with Avarice.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271652,
@@ -1976,7 +1944,7 @@ NS.RegisterNamedMob(151297, {
 -- === END: 151297 ===
 
 -- === ENTRY: 330 ===
--- generated: e6fef24e97ee
+-- generated: d128b43e6640
 NS.RegisterNamedMob(330, {
     name = "Princess (boar)",
     subtitle = "Boar",
@@ -1995,7 +1963,6 @@ NS.RegisterNamedMob(330, {
 
         Ma Stonefield was so upset with Princess eating her family's veggies that she recruited adventurers to kill the boar. James Clark was later considered by the Stormwind Army to be a suspect in Princess's disappearance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -2040,7 +2007,7 @@ NS.RegisterNamedMob(735, {
 -- === END: 735 ===
 
 -- === ENTRY: 524 ===
--- generated: a82722c7d518
+-- generated: 6a92387d948f
 NS.RegisterNamedMob(524, {
     name = "Rockhide Boar",
     subtitle = "Boar",
@@ -2055,7 +2022,6 @@ NS.RegisterNamedMob(524, {
     summary = [=[
         Rockhide Boars are boars found to the south of the main road in Elwynn Forest, ranging from the Maclure Vineyards to the river off Stone Cairn Lake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -2069,7 +2035,7 @@ NS.RegisterNamedMob(524, {
 -- === END: 524 ===
 
 -- === ENTRY: 43 ===
--- generated: 359fed0bea98
+-- generated: c5a8ad1af40e
 NS.RegisterNamedMob(43, {
     name = "Mine Spider",
     subtitle = "Spider",
@@ -2083,7 +2049,6 @@ NS.RegisterNamedMob(43, {
         { "Status", "Killable" },
     },
     summary = [=[Mine Spiders are spiders found roaming the inner parts of Jasperlode Mine in Elwynn Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -2097,7 +2062,7 @@ NS.RegisterNamedMob(43, {
 -- === END: 43 ===
 
 -- === ENTRY: 732 ===
--- generated: fd2bdaa7afad
+-- generated: 08c5ad82fc3e
 NS.RegisterNamedMob(732, {
     name = "Murloc Lurker",
     subtitle = "Murloc · Elwynn murlocs",
@@ -2113,7 +2078,6 @@ NS.RegisterNamedMob(732, {
     summary = [=[
         Murloc Lurkers are murloc mobs that can be found in Elwynn Forest, on the southeastern shore of Stone Cairn Lake and on the small river island east of the Brackwell Pumpkin Patch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -2131,7 +2095,7 @@ NS.RegisterNamedMob(732, {
 -- === END: 732 ===
 
 -- === ENTRY: 200317 ===
--- generated: a1a268a7b59a
+-- generated: b6803a353f99
 NS.RegisterNamedMob(200317, {
     name = "Duncon Ratsbon",
     subtitle = "Human · Defias Brotherhood",
@@ -2151,7 +2115,6 @@ NS.RegisterNamedMob(200317, {
 
         When he originally joined the Defias, he wasn't a member of the Stonemasons Guild but became a thief, and according to Vanessa, he was the biggest brute of the Defias. When Count Clessington offered revenge on Stormwind, Duncon and a number of Defias members joined him. After being discovered by Vanessa VanCleef and a Stormwind champion in the Deadmines in Westfall, Duncon joined Clessington in the assault on Northshire Valley in Elwynn Forest. The Stormwind champion fought him off, but Duncon escaped, intending to continue leading the Defias.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403662,
@@ -2174,7 +2137,7 @@ NS.RegisterNamedMob(200317, {
 -- === END: 200317 ===
 
 -- === ENTRY: 473 ===
--- generated: 37ca8e53a126
+-- generated: cb7b044d6790
 NS.RegisterNamedMob(473, {
     name = "Morgan the Collector",
     subtitle = "Human · Defias Brotherhood",
@@ -2193,7 +2156,6 @@ NS.RegisterNamedMob(473, {
 
         Marshal Dughan and Marshal Patterson want Morgan killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -2224,7 +2186,7 @@ NS.RegisterNamedMob(473, {
 -- === END: 473 ===
 
 -- === ENTRY: 478 ===
--- generated: 03e88b07f31f
+-- generated: 8eb81b5af18a
 NS.RegisterNamedMob(478, {
     name = "Riverpaw Outrunner",
     subtitle = "Gnoll · Riverpaw pack",
@@ -2241,7 +2203,6 @@ NS.RegisterNamedMob(478, {
     summary = [=[
         Riverpaw Outrunners are gnolls located at Forest's Edge, south of Westbrook Garrison in Elwynn Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -2316,7 +2277,7 @@ NS.RegisterNamedMob(97, {
 -- === END: 97 ===
 
 -- === ENTRY: 46 ===
--- generated: f2b809169d8d
+-- generated: b4e261e12159
 NS.RegisterNamedMob(46, {
     name = "Murloc Forager",
     subtitle = "Murloc · Elwynn murlocs",
@@ -2333,7 +2294,6 @@ NS.RegisterNamedMob(46, {
     summary = [=[
         Murloc Foragers are murloc found on the southeastern shore of Stone Cairn Lake and on the small river island east of the Brackwell Pumpkin Patch in Elwynn Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3368,
@@ -2420,7 +2380,7 @@ NS.RegisterNamedMob(100, {
 -- === END: 100 ===
 
 -- === ENTRY: 146702 ===
--- generated: 1babc4eea0f0
+-- generated: 085e0ec39896
 NS.RegisterNamedMob(146702, {
     name = "SI:7 Agent",
     subtitle = "Human · SI:7",
@@ -2437,7 +2397,6 @@ NS.RegisterNamedMob(146702, {
     summary = [=[
         SI:7 Agents are three humans who ambushed Dark Ranger Lyana and the Horde adventurer near Mirror Lake in Elwynn Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96098,
@@ -2481,7 +2440,7 @@ NS.RegisterNamedMob(32820, {
 -- === END: 32820 ===
 
 -- === ENTRY: 60 ===
--- generated: 3a6e0cd16ba9
+-- generated: 7f91d2116cec
 NS.RegisterNamedMob(60, {
     name = "Ruklar the Trapper",
     subtitle = "Kobold · Kobolds of Elwynn Forest",
@@ -2498,7 +2457,6 @@ NS.RegisterNamedMob(60, {
     summary = [=[
         Ruklar the Trapper is a kobold found outside the Jasperlode Mine in Elwynn Forest. Despite being named, he has no special loot and is not associated with any quests.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12024,
@@ -2542,7 +2500,7 @@ NS.RegisterNamedMob(49540, {
 -- === END: 49540 ===
 
 -- === ENTRY: 51014 ===
--- generated: ad9088fb8a35
+-- generated: d5568a432c63
 NS.RegisterNamedMob(51014, {
     name = "Terrapis",
     subtitle = "Turtle",
@@ -2558,7 +2516,6 @@ NS.RegisterNamedMob(51014, {
     summary = [=[
         Terrapis is a rare turtle that can be found at the southern border of Elwynn Forest. It walks back and forth along the riverbank, from Jerod's Landing to the Brackwell Pumpkin Patch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80604,
@@ -2572,7 +2529,7 @@ NS.RegisterNamedMob(51014, {
 -- === END: 51014 ===
 
 -- === ENTRY: 202509 ===
--- generated: 751d9024bff2
+-- generated: 8b3c98c15a42
 NS.RegisterNamedMob(202509, {
     name = "Enforcer Tera",
     subtitle = "Human",
@@ -2588,7 +2545,6 @@ NS.RegisterNamedMob(202509, {
     summary = [=[
         Enforcer Tera is a human located behind Northshire Abbey in Northshire Valley in Elwynn Forest. She serves Count Clessington as a leading attendant.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404921,
@@ -2613,7 +2569,7 @@ NS.RegisterNamedMob(202509, {
 -- === END: 202509 ===
 
 -- === ENTRY: 48873 ===
--- generated: c88275d446f6
+-- generated: 6ec278cc4f39
 NS.RegisterNamedMob(48873, {
     name = "Tekton",
     subtitle = "Mechanical sheep",
@@ -2628,7 +2584,6 @@ NS.RegisterNamedMob(48873, {
     summary = [=[
         Tekton is a mechanical sheep that can be found at Agee Tyler's farm in the northern mountains of Elwynn Forest, near the source of the Northshire River. Tekton explodes on death, which kills any nearby Docile Sheep and can cause knockback. If a player is close enough to Tekton's explosion, it may even cause them to fall off the hill to their death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212989,
@@ -2650,7 +2605,7 @@ NS.RegisterNamedMob(48873, {
 -- === END: 48873 ===
 
 -- === ENTRY: 474 ===
--- generated: 9c618467cf8c
+-- generated: 1e7d12422d52
 NS.RegisterNamedMob(474, {
     name = "Rogue Wizard",
     subtitle = "Human",
@@ -2666,7 +2621,6 @@ NS.RegisterNamedMob(474, {
     summary = [=[
         Rogue Wizards are human mobs that can be found near the waterfall at Mirror Lake and on the island at Stone Cairn Lake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -2699,7 +2653,7 @@ NS.RegisterNamedMob(474, {
 -- === END: 474 ===
 
 -- === ENTRY: 50942 ===
--- generated: f97cdd204992
+-- generated: 253ac89dc413
 NS.RegisterNamedMob(50942, {
     name = "Snoot the Rooter",
     subtitle = "Boar",
@@ -2713,7 +2667,6 @@ NS.RegisterNamedMob(50942, {
         { "Status", "Killable" },
     },
     summary = [=[Snoot the Rooter is a rare boar located at the Brackwell Pumpkin Patch in Elwynn Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -2727,7 +2680,7 @@ NS.RegisterNamedMob(50942, {
 -- === END: 50942 ===
 
 -- === ENTRY: 50752 ===
--- generated: f18b924f55df
+-- generated: d5f6359e23f8
 NS.RegisterNamedMob(50752, {
     name = "Tarantis",
     subtitle = "Spider",
@@ -2743,7 +2696,6 @@ NS.RegisterNamedMob(50752, {
     summary = [=[
         Tarantis is a rare spider found wandering just north of the Tower of Azora in Elwynn Forest. It has a respawn timer of 20–30 minutes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69964,
@@ -2757,7 +2709,7 @@ NS.RegisterNamedMob(50752, {
 -- === END: 50752 ===
 
 -- === ENTRY: 211645 ===
--- generated: e0fa5b1530d5
+-- generated: 89a566ca0c2d
 NS.RegisterNamedMob(211645, {
     name = "Daetan Swiftplume",
     subtitle = "Night elf",
@@ -2776,7 +2728,6 @@ NS.RegisterNamedMob(211645, {
 
         To summon him, find a Golden Egg near the nest area at in Elwynn Forest or at in Durotar and drag it back to the nest. The boss area is marked by a on the zone map.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 434269,

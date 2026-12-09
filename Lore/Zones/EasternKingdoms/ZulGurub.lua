@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 52348 ===
--- generated: c8ef35f1e18f
+-- generated: 8985c3792d1b
 NS.RegisterNamedMob(52348, {
     name = "Berserking Boulder Roller",
     subtitle = "Dire troll",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(52348, {
     summary = [=[
         The Berserking Boulder Roller is a dire troll found rolling boulders down a hill that leads to Mandokir's Domain in Zul'Gurub, attempting to kill the adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97616,
@@ -45,7 +44,7 @@ NS.RegisterNamedMob(52348, {
 -- === END: 52348 ===
 
 -- === ENTRY: 52437 ===
--- generated: 7d62bf050c24
+-- generated: 5cf3cfbb5be1
 NS.RegisterNamedMob(52437, {
     name = "Gurubashi Refugee",
     subtitle = "Jungle troll · Gurubashi tribe",
@@ -63,7 +62,6 @@ NS.RegisterNamedMob(52437, {
     summary = [=[
         Gurubashi Refugees are trolls found in the northeastern area of Zul'Gurub, near the Cache of Madness and almost outside the gates of Temple of Bethekk. They can be found sitting or lying down throughout the area that they are located in.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -82,7 +80,7 @@ NS.RegisterNamedMob(52437, {
 -- === END: 52437 ===
 
 -- === ENTRY: 52327 ===
--- generated: 47e762cbe228
+-- generated: bca98d33a24f
 NS.RegisterNamedMob(52327, {
     name = "Gurubashi Shadow Hunter",
     subtitle = "Jungle troll",
@@ -96,7 +94,6 @@ NS.RegisterNamedMob(52327, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Shadow Hunters are jungle trolls found in the Temple of Bethekk in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96767,
@@ -119,7 +116,7 @@ NS.RegisterNamedMob(52327, {
 -- === END: 52327 ===
 
 -- === ENTRY: 52079 ===
--- generated: 4533dbbde721
+-- generated: 83d9a4797b63
 NS.RegisterNamedMob(52079, {
     name = "Gurubashi Bloodrager",
     subtitle = "Jungle troll · Gurubashi tribe",
@@ -136,7 +133,6 @@ NS.RegisterNamedMob(52079, {
     summary = [=[
         Gurubashi Bloodragers are jungle trolls located in Zul'Gurub near The Devil's Terrace found near the lake. They are mounted on raptors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -177,7 +173,7 @@ NS.RegisterNamedMob(202341, {
 -- === END: 202341 ===
 
 -- === ENTRY: 52392 ===
--- generated: 04971c98ed74
+-- generated: b351ddb8b91d
 NS.RegisterNamedMob(52392, {
     name = "Gurubashi Master Chef",
     subtitle = "Jungle troll",
@@ -191,7 +187,6 @@ NS.RegisterNamedMob(52392, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Master Chef is a jungle troll found in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79175,
@@ -228,7 +223,7 @@ NS.RegisterNamedMob(52392, {
 -- === END: 52392 ===
 
 -- === ENTRY: florawing_needler ===
--- generated: 476c49624c32
+-- generated: 6ad16dff9e81
 NS.RegisterNamedMob("florawing_needler", {
     name = "Florawing Needler",
     subtitle = "Wasp",
@@ -242,7 +237,6 @@ NS.RegisterNamedMob("florawing_needler", {
         { "Status", "Killable" },
     },
     summary = [=[Florawing Needlers are wasps found in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96332,
@@ -283,7 +277,7 @@ NS.RegisterNamedMob(202339, {
 -- === END: 202339 ===
 
 -- === ENTRY: 52730 ===
--- generated: 155f36351931
+-- generated: 0d4b836048fc
 NS.RegisterNamedMob(52730, {
     name = "Gurubashi Spirit",
     subtitle = "Dire troll · Gurubashi tribe",
@@ -300,7 +294,6 @@ NS.RegisterNamedMob(52730, {
     summary = [=[
         Gurubashi Spirits are dire trolls seen during Jin'do's encounter in Zul'Gurub. They are used to body slam the soul chains of Hakkar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97088,
@@ -327,7 +320,7 @@ NS.RegisterNamedMob(52730, {
 -- === END: 52730 ===
 
 -- === ENTRY: 52598 ===
--- generated: 8049be10b947
+-- generated: 049341546be1
 NS.RegisterNamedMob(52598, {
     name = "Gurubashi Soul-Eater",
     subtitle = "Jungle troll · Gurubashi tribe",
@@ -342,7 +335,6 @@ NS.RegisterNamedMob(52598, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Soul-Eaters are jungle trolls found in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97248,
@@ -372,7 +364,7 @@ NS.RegisterNamedMob(52598, {
 -- === END: 52598 ===
 
 -- === ENTRY: gurubashi_cauldron_mixer ===
--- generated: a55d818fba7e
+-- generated: e96e05d0dee8
 NS.RegisterNamedMob("gurubashi_cauldron_mixer", {
     name = "Gurubashi Cauldron-Mixer",
     subtitle = "Jungle troll · Gurubashi tribe",
@@ -387,7 +379,6 @@ NS.RegisterNamedMob("gurubashi_cauldron_mixer", {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Cauldron-Mixers are jungle trolls found in Mandokir's Domain in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96804,
@@ -466,7 +457,7 @@ NS.RegisterNamedMob(52434, {
 -- === END: 52434 ===
 
 -- === ENTRY: 52442 ===
--- generated: 7510371aa9aa
+-- generated: 0d1a0f5f134a
 NS.RegisterNamedMob(52442, {
     name = "Florawing Hive Queen",
     subtitle = "Wasp",
@@ -481,7 +472,6 @@ NS.RegisterNamedMob(52442, {
     summary = [=[
         Florawing Hive Queen is a giant wasp found in Zul'Gurub. She is located on a hill in the left side of the entrance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5416,
@@ -516,7 +506,7 @@ NS.RegisterNamedMob(52442, {
 -- === END: 52442 ===
 
 -- === ENTRY: 52167 ===
--- generated: ff7caabd244c
+-- generated: 010bb5a15098
 NS.RegisterNamedMob(52167, {
     name = "Gurubashi Spirit Warrior",
     subtitle = "Dire troll · Gurubashi tribe",
@@ -533,7 +523,6 @@ NS.RegisterNamedMob(52167, {
     summary = [=[
         Gurubashi Spirit Warriors are dire trolls seen guarding the Altar of the Blood God in Zul'Gurub, prior to Jin'do's encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97088,
@@ -560,7 +549,7 @@ NS.RegisterNamedMob(52167, {
 -- === END: 52167 ===
 
 -- === ENTRY: 52325 ===
--- generated: 010bb9cf4f77
+-- generated: eed6d235fb69
 NS.RegisterNamedMob(52325, {
     name = "Gurubashi Blood Drinker",
     subtitle = "Jungle troll · Gurubashi tribe",
@@ -575,7 +564,6 @@ NS.RegisterNamedMob(52325, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Blood Drinkers are level 85 jungle trolls found in Zul'Gurub. They use blood magic.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96764,
@@ -610,7 +598,7 @@ NS.RegisterNamedMob(52325, {
 -- === END: 52325 ===
 
 -- === ENTRY: 52323 ===
--- generated: 042bbaaab3d8
+-- generated: a6edaf0256f3
 NS.RegisterNamedMob(52323, {
     name = "Chosen of Hethiss",
     subtitle = "Jungle troll",
@@ -627,7 +615,6 @@ NS.RegisterNamedMob(52323, {
     summary = [=[
         Chosen of Hethiss are jungle trolls located in Zul'Gurub. They are found on the right side outside the Coil, kneeling down with the right leg behind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97019,
@@ -651,7 +638,7 @@ NS.RegisterNamedMob(52323, {
 -- === END: 52323 ===
 
 -- === ENTRY: 52440 ===
--- generated: 0fee1a31fe68
+-- generated: 7339735ec2cb
 NS.RegisterNamedMob(52440, {
     name = "Gub",
     subtitle = "Dire troll",
@@ -667,7 +654,6 @@ NS.RegisterNamedMob(52440, {
     summary = [=[
         Gub is a dire troll found in Zul'Gurub. He can be found looking out over the lake on a bridge leading to the temple where Hakkar the Soulflayer is summoned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -713,7 +699,7 @@ NS.RegisterNamedMob(52441, {
 -- === END: 52441 ===
 
 -- === ENTRY: 52258 ===
--- generated: b217715eace9
+-- generated: 12f82cc22343
 NS.RegisterNamedMob(52258, {
     name = "Gri'lek",
     subtitle = "Ghost",
@@ -729,7 +715,6 @@ NS.RegisterNamedMob(52258, {
     summary = [=[
         Gri'lek is a former dire troll berserker who is now a ghost. He is one of several bosses which can spawn during the Cache of Madness event within Zul'Gurub.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Avatar",
@@ -810,7 +795,7 @@ NS.RegisterNamedMob(52258, {
 -- === END: 52258 ===
 
 -- === ENTRY: 52151 ===
--- generated: 683949447786
+-- generated: 17f59b570824
 NS.RegisterNamedMob(52151, {
     name = "Bloodlord Mandokir (tactics)",
     subtitle = "Jungle troll",
@@ -826,7 +811,6 @@ NS.RegisterNamedMob(52151, {
     summary = [=[
         Bloodlord Mandokir is a boss of the version of Zul'Gurub. He can still be found near his old location, but he now has a small arena where he fights against the players, as the path to his old fighting area has collapsed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96684,
@@ -1102,7 +1086,7 @@ NS.RegisterNamedMob(52148, {
 -- === END: 52148 ===
 
 -- === ENTRY: 52340 ===
--- generated: 51c1b097f9c3
+-- generated: 8103da612d45
 NS.RegisterNamedMob(52340, {
     name = "Tiki Lord Mu'Loa",
     subtitle = "Enchanted tiki",
@@ -1115,7 +1099,6 @@ NS.RegisterNamedMob(52340, {
         { "Location", "Zul'Gurub" },
     },
     summary = [=[Tiki Lord Mu'Loa is an enchanted tiki found in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96822,
@@ -1129,7 +1112,7 @@ NS.RegisterNamedMob(52340, {
 -- === END: 52340 ===
 
 -- === ENTRY: 52322 ===
--- generated: b6d1a221213e
+-- generated: 821e9ef1425d
 NS.RegisterNamedMob(52322, {
     name = "Witch Doctor Qu'in",
     subtitle = "Jungle troll · Gurubashi tribe",
@@ -1146,7 +1129,6 @@ NS.RegisterNamedMob(52322, {
     summary = [=[
         Witch Doctor Qu'in is a jungle troll located behind the Coil in Zul'Gurub with the Chosen of Hethiss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97016,
@@ -1169,7 +1151,7 @@ NS.RegisterNamedMob(52322, {
 -- === END: 52322 ===
 
 -- === ENTRY: 52422 ===
--- generated: 937a4de66904
+-- generated: d5f03282b844
 NS.RegisterNamedMob(52422, {
     name = "Kaulema the Mover",
     subtitle = "Dire troll",
@@ -1182,7 +1164,6 @@ NS.RegisterNamedMob(52422, {
         { "Location", "Zul'Gurub" },
     },
     summary = [=[Kaulema is a jungle dire troll found in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17547,
@@ -1206,7 +1187,7 @@ NS.RegisterNamedMob(52422, {
 -- === END: 52422 ===
 
 -- === ENTRY: 52405 ===
--- generated: 7ea64ad1a094
+-- generated: af73109f3997
 NS.RegisterNamedMob(52405, {
     name = "Mor'Lek the Dismantler",
     subtitle = "Dire troll",
@@ -1220,7 +1201,6 @@ NS.RegisterNamedMob(52405, {
         { "Status", "Killable" },
     },
     summary = [=[Mor'Lek the Dismantler is a dire troll found in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -1242,7 +1222,7 @@ NS.RegisterNamedMob(52405, {
 -- === END: 52405 ===
 
 -- === ENTRY: 52438 ===
--- generated: 80dc8819436d
+-- generated: 3e52fcf40ed2
 NS.RegisterNamedMob(52438, {
     name = "Mortaxx",
     subtitle = "Voidcaller",
@@ -1258,7 +1238,6 @@ NS.RegisterNamedMob(52438, {
     summary = [=[
         Mortaxx is a voidcaller that can be found in Zul'Gurub. Gurubashi Villagers will continuously approach and kneel before him. He then says "CLIMB" and they proceed to climb a nearby pyramid where they are sacrificed in a ritual at the top.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17228,
@@ -1287,7 +1266,7 @@ NS.RegisterNamedMob(52438, {
 -- === END: 52438 ===
 
 -- === ENTRY: 52157 ===
--- generated: 6d2bcdd05023
+-- generated: bc7fa35bbe8e
 NS.RegisterNamedMob(52157, {
     name = "Ohgan",
     subtitle = "Skeletal raptor",
@@ -1305,7 +1284,6 @@ NS.RegisterNamedMob(52157, {
 
         Now after being raised to serve the bloodlord once again, possibly by , he continues to be Mandokir most trusted friend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96722,
@@ -1326,7 +1304,7 @@ NS.RegisterNamedMob(52157, {
 -- === END: 52157 ===
 
 -- === ENTRY: 52271 ===
--- generated: 602e2843ee89
+-- generated: d42038c0070d
 NS.RegisterNamedMob(52271, {
     name = "Hazza'rah",
     subtitle = "Ghost",
@@ -1342,7 +1320,6 @@ NS.RegisterNamedMob(52271, {
     summary = [=[
         Hazza'rah is troll ghost and is one of four bosses that can spawn during the Cache of Madness event within Zul'Gurub.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wrath",
@@ -1414,7 +1391,7 @@ NS.RegisterNamedMob(52271, {
 -- === END: 52271 ===
 
 -- === ENTRY: 52418 ===
--- generated: e962135b520b
+-- generated: e2794baa879e
 NS.RegisterNamedMob(52418, {
     name = "Lost Offspring of Gahz'ranka",
     subtitle = "Hydra",
@@ -1432,7 +1409,6 @@ NS.RegisterNamedMob(52418, {
 
         They circle around the lake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97226,
@@ -1482,7 +1458,7 @@ NS.RegisterNamedMob(42825, {
 -- === END: 42825 ===
 
 -- === ENTRY: 52345 ===
--- generated: af2f4ec8433b
+-- generated: 49441035ae39
 NS.RegisterNamedMob(52345, {
     name = "Pride of Bethekk",
     subtitle = "Panther",
@@ -1499,7 +1475,6 @@ NS.RegisterNamedMob(52345, {
     summary = [=[
         Prides of Bethekk are panthers found in Zul'Gurub. They are asleep when players engage Kilnara, but it is suggested to kill them first, as they will wake up when she reaches 50% health. They will cast Blood Frenzy which increases their attacks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98239,
@@ -1524,7 +1499,7 @@ NS.RegisterNamedMob(52345, {
 -- === END: 52345 ===
 
 -- === ENTRY: 52339 ===
--- generated: 1e3ca378347e
+-- generated: cdbf897171ef
 NS.RegisterNamedMob(52339, {
     name = "Lesser Priest of Bethekk",
     subtitle = "Jungle troll",
@@ -1538,7 +1513,6 @@ NS.RegisterNamedMob(52339, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Priests of Bethekk are jungle trolls found in the Temple of Bethekk in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96790,
@@ -1677,7 +1651,7 @@ NS.RegisterNamedMob(52059, {
 -- === END: 52059 ===
 
 -- === ENTRY: 52380 ===
--- generated: 245cf922f304
+-- generated: 45475559bbad
 NS.RegisterNamedMob(52380, {
     name = "Venomancer Mauri",
     subtitle = "Jungle troll",
@@ -1691,7 +1665,6 @@ NS.RegisterNamedMob(52380, {
         { "Status", "Killable" },
     },
     summary = [=[Venomancer Mauri is a jungle troll venomancer found at the entrance Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97017,
@@ -1740,7 +1713,7 @@ NS.RegisterNamedMob(52284, {
 -- === END: 52284 ===
 
 -- === ENTRY: 52086 ===
--- generated: 725f967be7f4
+-- generated: 3dd8c71ee73a
 NS.RegisterNamedMob(52086, {
     name = "Hakkari Witch Doctor",
     subtitle = "Jungle troll · Hakkari",
@@ -1757,7 +1730,6 @@ NS.RegisterNamedMob(52086, {
     summary = [=[
         Hakkari Witch Doctors are jungle trolls located at the entrance of The Devil's Terrace in Zul'Gurub. They summon toads.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97398,
@@ -1790,7 +1762,7 @@ NS.RegisterNamedMob(52086, {
 -- === END: 52086 ===
 
 -- === ENTRY: 52606 ===
--- generated: 7f0419be30c7
+-- generated: eb39fd1008e1
 NS.RegisterNamedMob(52606, {
     name = "Gurubashi Warmonger",
     subtitle = "Forest troll · Gurubashi tribe",
@@ -1805,7 +1777,6 @@ NS.RegisterNamedMob(52606, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Warmongers are forest trolls found in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59697,
@@ -1841,7 +1812,7 @@ NS.RegisterNamedMob(52430, {
 -- === END: 52430 ===
 
 -- === ENTRY: 52379 ===
--- generated: ee25692fbdb2
+-- generated: 6c0b3adff1d1
 NS.RegisterNamedMob(52379, {
     name = "Venomtip Needler",
     subtitle = "Wasp",
@@ -1855,7 +1826,6 @@ NS.RegisterNamedMob(52379, {
         { "Status", "Killable" },
     },
     summary = [=[Venomtip Needlers are wasps found in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5416,
@@ -1920,7 +1890,7 @@ NS.RegisterNamedMob(52624, {
 -- === END: 52624 ===
 
 -- === ENTRY: 52364 ===
--- generated: 827f4f4bd5ea
+-- generated: 2a4b1b83c820
 NS.RegisterNamedMob(52364, {
     name = "Ritual Tiki Mask",
     subtitle = "Enchanted tiki",
@@ -1933,7 +1903,6 @@ NS.RegisterNamedMob(52364, {
         { "Location", "Zul'Gurub" },
     },
     summary = [=[Ritual Tiki Masks are enchanted tikis found in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96859,
@@ -1952,7 +1921,7 @@ NS.RegisterNamedMob(52364, {
 -- === END: 52364 ===
 
 -- === ENTRY: 52414 ===
--- generated: 43f1d4bd0edf
+-- generated: 7f768484a220
 NS.RegisterNamedMob(52414, {
     name = "Tor-Tun",
     subtitle = "Turtle",
@@ -1966,7 +1935,6 @@ NS.RegisterNamedMob(52414, {
         { "Status", "Killable" },
     },
     summary = [=[Tor-Tun is an elite ancient turtle found sleeping in a closed part of the lake in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79840,
@@ -1995,7 +1963,7 @@ NS.RegisterNamedMob(52414, {
 -- === END: 52414 ===
 
 -- === ENTRY: 52305 ===
--- generated: d2ad05209f73
+-- generated: b0a347400bb8
 NS.RegisterNamedMob(52305, {
     name = "Toxic Husk",
     subtitle = "Spitter",
@@ -2009,7 +1977,6 @@ NS.RegisterNamedMob(52305, {
         { "Status", "Killable" },
     },
     summary = [=[Toxic Husks are spitters located in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96415,
@@ -2023,7 +1990,7 @@ NS.RegisterNamedMob(52305, {
 -- === END: 52305 ===
 
 -- === ENTRY: 52053 ===
--- generated: 55da82640d4f
+-- generated: e14c1dcfe6f1
 NS.RegisterNamedMob(52053, {
     name = "Zanzil (tactics)",
     subtitle = "Jungle troll",
@@ -2037,7 +2004,6 @@ NS.RegisterNamedMob(52053, {
         { "Status", "Killable" },
     },
     summary = [=[Zanzil is a boss of the World of Warcraft: Cataclysm version of Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96914,
@@ -2149,7 +2115,7 @@ NS.RegisterNamedMob(52053, {
 -- === END: 52053 ===
 
 -- === ENTRY: 52958 ===
--- generated: c17c20590901
+-- generated: 1465588af2e9
 NS.RegisterNamedMob(52958, {
     name = "Zandalari Hierophant",
     subtitle = "Zandalari troll",
@@ -2166,7 +2132,6 @@ NS.RegisterNamedMob(52958, {
     summary = [=[
         Zandalari Hierophants are Zandalari trolls found in both and . They're part of Zul's efforts to help rebuild and strengthen their cousins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23979,
@@ -2226,7 +2191,7 @@ NS.RegisterNamedMob(52958, {
 -- === END: 52958 ===
 
 -- === ENTRY: 52087 ===
--- generated: 20cb7158bf87
+-- generated: 62e156fec89a
 NS.RegisterNamedMob(52087, {
     name = "Zanzil Mindslave (Zul'Gurub)",
     subtitle = "Jungle troll · Zanzil",
@@ -2241,7 +2206,6 @@ NS.RegisterNamedMob(52087, {
         { "Status", "Killable" },
     },
     summary = [=[Zanzil Mindslaves are jungle trolls who can be near The Devil's Terrace in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3234,
@@ -2255,7 +2219,7 @@ NS.RegisterNamedMob(52087, {
 -- === END: 52087 ===
 
 -- === ENTRY: 52956 ===
--- generated: 234d3d883f48
+-- generated: e6c64b560e75
 NS.RegisterNamedMob(52956, {
     name = "Zandalari Juggernaut",
     subtitle = "Zandalari troll",
@@ -2272,7 +2236,6 @@ NS.RegisterNamedMob(52956, {
     summary = [=[
         Zandalari Juggernauts are Zandalari trolls found in both Zul'Aman and Zul'Gurub. They're part of the Zandalar efforts to help rebuild and strengthen their cousins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96332,
@@ -2328,7 +2291,7 @@ NS.RegisterNamedMob(52956, {
 -- === END: 52956 ===
 
 -- === ENTRY: 52381 ===
--- generated: 93b37a8ee25a
+-- generated: 8dc8ff15264f
 NS.RegisterNamedMob(52381, {
     name = "Venomancer T'Kulu",
     subtitle = "Jungle troll",
@@ -2342,7 +2305,6 @@ NS.RegisterNamedMob(52381, {
         { "Status", "Killable" },
     },
     summary = [=[Venomancer T'Kulu is a jungle troll venomancer found in the Coil in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96918,
@@ -2370,7 +2332,7 @@ NS.RegisterNamedMob(52381, {
 -- === END: 52381 ===
 
 -- === ENTRY: 52417 ===
--- generated: 1cb1c756581b
+-- generated: ac358144080c
 NS.RegisterNamedMob(52417, {
     name = "Shredtooth Frenzy",
     subtitle = "Frenzy",
@@ -2384,7 +2346,6 @@ NS.RegisterNamedMob(52417, {
         { "Status", "Killable" },
     },
     summary = [=[Shredtooth Frenzies are elite frenzies found in the lakes of Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12097,
@@ -2527,7 +2488,7 @@ NS.RegisterNamedMob(52155, {
 -- === END: 52155 ===
 
 -- === ENTRY: 52085 ===
--- generated: c5041b68a405
+-- generated: bbc3f936fb00
 NS.RegisterNamedMob(52085, {
     name = "Razzashi Adder",
     subtitle = "Snake",
@@ -2546,7 +2507,6 @@ NS.RegisterNamedMob(52085, {
 
         They also appear in the Zul'Gurub dungeon as level 85.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -2616,7 +2576,7 @@ NS.RegisterNamedMob(53088, {
 -- === END: 53088 ===
 
 -- === ENTRY: 130241 ===
--- generated: 5ec12c673174
+-- generated: 9b5771c6c0ea
 NS.RegisterNamedMob(130241, {
     name = "Zandalari Archon",
     subtitle = "Zandalari troll",
@@ -2631,7 +2591,6 @@ NS.RegisterNamedMob(130241, {
     summary = [=[
         Zandalari Archons are Zandalari trolls found in both and . They're part of the Zandalar efforts to help rebuild and strengthen their cousins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97977,
@@ -2791,7 +2750,7 @@ NS.RegisterNamedMob(52286, {
 -- === END: 52286 ===
 
 -- === ENTRY: 52311 ===
--- generated: 9c24b1c27245
+-- generated: 817aeadc2ad8
 NS.RegisterNamedMob(52311, {
     name = "Venomguard Destroyer",
     subtitle = "Jungle troll",
@@ -2805,7 +2764,6 @@ NS.RegisterNamedMob(52311, {
         { "Status", "Killable" },
     },
     summary = [=[Venomguard Destroyers are jungle trolls in slith form found in the Coil in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96753,
@@ -2829,7 +2787,7 @@ NS.RegisterNamedMob(52311, {
 -- === END: 52311 ===
 
 -- === ENTRY: 52269 ===
--- generated: ad42d2749709
+-- generated: e8886d3b2004
 NS.RegisterNamedMob(52269, {
     name = "Renataki",
     subtitle = "Ghost",
@@ -2843,7 +2801,6 @@ NS.RegisterNamedMob(52269, {
         { "Status", "Killable" },
     },
     summary = [=[Renataki, of the Thousand Blades, is a ghost boss summoned in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Deadly Poison",
@@ -2949,7 +2906,7 @@ NS.RegisterNamedMob(52402, {
 -- === END: 52402 ===
 
 -- === ENTRY: 52362 ===
--- generated: 9c3b1ce539f3
+-- generated: 820e70438117
 NS.RegisterNamedMob(52362, {
     name = "Tiki Lord Zim'wae",
     subtitle = "Enchanted tiki",
@@ -2962,7 +2919,6 @@ NS.RegisterNamedMob(52362, {
         { "Location", "Temple of Bethekk, Zul'Gurub" },
     },
     summary = [=[Tiki Lord Zim'wae is an enchanted tiki found in front of the Temple of Bethekk in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96871,
@@ -2981,7 +2937,7 @@ NS.RegisterNamedMob(52362, {
 -- === END: 52362 ===
 
 -- === ENTRY: 52054 ===
--- generated: d2e4aeb1a367
+-- generated: 092a78072ce8
 NS.RegisterNamedMob(52054, {
     name = "Zanzili Berserker",
     subtitle = "Dire troll · Zanzil",
@@ -2998,7 +2954,6 @@ NS.RegisterNamedMob(52054, {
     summary = [=[
         Zanzili Berserkers are dire trolls seen during Zanzil's encounter in Zul'Gurub. He is spawned with the Zanzil's Cauldron of Frostburn Formula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96340,
@@ -3027,7 +2982,7 @@ NS.RegisterNamedMob(52054, {
 -- === END: 52054 ===
 
 -- === ENTRY: 52413 ===
--- generated: 92344ae1ca72
+-- generated: 03b8489a09b8
 NS.RegisterNamedMob(52413, {
     name = "Zulian Gnasher",
     subtitle = "Crocolisk",
@@ -3041,7 +2996,6 @@ NS.RegisterNamedMob(52413, {
         { "Status", "Killable" },
     },
     summary = [=[Zulian Gnashers are crocolisks found at numerous places around the water's edge in Zul'Gurub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,

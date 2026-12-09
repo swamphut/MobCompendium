@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 187897 ===
--- generated: bb32f170a9ed
+-- generated: 8087fbcbf0e6
 NS.RegisterNamedMob(187897, {
     name = "Defier Draghar",
     subtitle = "Red drakonid · Primalists",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(187897, {
         { "Status", "Killable" },
     },
     summary = [=[Defier Draghar is a red drakonid located in the Infusion Chambers in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372796,
@@ -56,7 +55,7 @@ NS.RegisterNamedMob(187897, {
 -- === END: 187897 ===
 
 -- === ENTRY: 188244 ===
--- generated: 160c0fb1be54
+-- generated: f73b456c5f0e
 NS.RegisterNamedMob(188244, {
     name = "Primal Juggernaut",
     subtitle = "Earth elemental · Primalists",
@@ -71,7 +70,6 @@ NS.RegisterNamedMob(188244, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Juggernauts are earth elementals located in the Infusion Chambers in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372730,
@@ -102,7 +100,7 @@ NS.RegisterNamedMob(188244, {
 -- === END: 188244 ===
 
 -- === ENTRY: 187969 ===
--- generated: 427b3bb849f2
+-- generated: a88c69af5543
 NS.RegisterNamedMob(187969, {
     name = "Deepstone Earthshaper",
     subtitle = "Dwarf · Primalists",
@@ -117,7 +115,6 @@ NS.RegisterNamedMob(187969, {
         { "Status", "Killable" },
     },
     summary = [=[Deepstone Earthshapers are dwarves located in Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371471,
@@ -147,7 +144,7 @@ NS.RegisterNamedMob(187969, {
 -- === END: 187969 ===
 
 -- === ENTRY: 188011 ===
--- generated: f5e7ed4c2078
+-- generated: fda186bc043c
 NS.RegisterNamedMob(188011, {
     name = "Earthbound Guardian",
     subtitle = "Earth revenant · Primalists",
@@ -162,7 +159,6 @@ NS.RegisterNamedMob(188011, {
         { "Status", "Killable" },
     },
     summary = [=[Earthbound Guardians are earth revenants located in the Infusion Chambers in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1307205,
@@ -178,7 +174,7 @@ NS.RegisterNamedMob(188011, {
 -- === END: 188011 ===
 
 -- === ENTRY: 190207 ===
--- generated: 589ab54f3eaa
+-- generated: 633e96ed2ca2
 NS.RegisterNamedMob(190207, {
     name = "Primalist Cinderweaver",
     subtitle = "Blood elf · Primalists",
@@ -194,7 +190,6 @@ NS.RegisterNamedMob(190207, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Cinderweavers are blood elves located at the Ruby Lifeshrine in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385063,
@@ -222,7 +217,7 @@ NS.RegisterNamedMob(190207, {
 -- === END: 190207 ===
 
 -- === ENTRY: 188067 ===
--- generated: a0a51454732b
+-- generated: 2fddbef7154f
 NS.RegisterNamedMob(188067, {
     name = "Flashfrost Chillweaver",
     subtitle = "Night elf · Primalists",
@@ -237,7 +232,6 @@ NS.RegisterNamedMob(188067, {
         { "Status", "Killable" },
     },
     summary = [=[Flashfrost Chillweavers are night elves located in the Infusion Chambers in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372568,
@@ -272,7 +266,7 @@ NS.RegisterNamedMob(188067, {
 -- === END: 188067 ===
 
 -- === ENTRY: 200379 ===
--- generated: eeb9031716fb
+-- generated: 5fc4a91504e0
 NS.RegisterNamedMob(200379, {
     name = "Primalist Flamedancer",
     subtitle = "Jungle troll · Primalists",
@@ -288,7 +282,6 @@ NS.RegisterNamedMob(200379, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Flamedancers are jungle trolls located at the Ruby Lifeshrine in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373972,
@@ -311,7 +304,7 @@ NS.RegisterNamedMob(200379, {
 -- === END: 200379 ===
 
 -- === ENTRY: 197509 ===
--- generated: da68a14f5cbc
+-- generated: 442782d55097
 NS.RegisterNamedMob(197509, {
     name = "Primal Thundercloud",
     subtitle = "Air elemental · Primalists",
@@ -326,7 +319,6 @@ NS.RegisterNamedMob(197509, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Thunderclouds are air elementals located at the Ruby Overlook in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392398,
@@ -347,7 +339,7 @@ NS.RegisterNamedMob(197509, {
 -- === END: 197509 ===
 
 -- === ENTRY: 197697 ===
--- generated: 5b8fce284e1d
+-- generated: db7c009a9414
 NS.RegisterNamedMob(197697, {
     name = "Flamegullet",
     subtitle = "Proto-dragon",
@@ -361,7 +353,6 @@ NS.RegisterNamedMob(197697, {
         { "Status", "Killable" },
     },
     summary = [=[Flamegullet is a proto-dragon located in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395292,
@@ -391,7 +382,7 @@ NS.RegisterNamedMob(197697, {
 -- === END: 197697 ===
 
 -- === ENTRY: 195119 ===
--- generated: ed76d56aa798
+-- generated: f503bc6f28be
 NS.RegisterNamedMob(195119, {
     name = "Primalist Shockcaster",
     subtitle = "Night elf · Primalists",
@@ -406,7 +397,6 @@ NS.RegisterNamedMob(195119, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Shockcasters are night elves located at the Ruby Lifeshrine in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385312,
@@ -437,7 +427,7 @@ NS.RegisterNamedMob(195119, {
 -- === END: 195119 ===
 
 -- === ENTRY: 188252 ===
--- generated: e7885b93e996
+-- generated: a3c158e20cf6
 NS.RegisterNamedMob(188252, {
     name = "Melidrussa Chillworn",
     subtitle = "Night elf · Primalists",
@@ -452,7 +442,6 @@ NS.RegisterNamedMob(188252, {
         { "Status", "Killable" },
     },
     summary = [=[Melidrussa Chillworn is a boss in Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373046,
@@ -558,7 +547,7 @@ NS.RegisterNamedMob(188252, {
 -- === END: 188252 ===
 
 -- === ENTRY: 189232 ===
--- generated: b563a2288bed
+-- generated: 5d0de1a97286
 NS.RegisterNamedMob(189232, {
     name = "Kokia Blazehoof",
     subtitle = "Highmountain tauren · Primalists",
@@ -573,7 +562,6 @@ NS.RegisterNamedMob(189232, {
         { "Status", "Killable" },
     },
     summary = [=[Kokia Blazehoof is a boss in Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372863,
@@ -686,7 +674,7 @@ NS.RegisterNamedMob(189232, {
 -- === END: 189232 ===
 
 -- === ENTRY: 199790 ===
--- generated: 922b7991730d
+-- generated: a2edca17182c
 NS.RegisterNamedMob(199790, {
     name = "Kyrakka and Erkhart Stormvein",
     subtitle = "Primalists",
@@ -699,7 +687,6 @@ NS.RegisterNamedMob(199790, {
         { "Status", "Killable" },
     },
     summary = [=[Kyrakka and Erkhart Stormvein is a boss in Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381862,
@@ -810,7 +797,7 @@ NS.RegisterNamedMob(199790, {
 -- === END: 199790 ===
 
 -- === ENTRY: 197535 ===
--- generated: 47533f765bc9
+-- generated: f17524735966
 NS.RegisterNamedMob(197535, {
     name = "High Channeler Ryvati",
     subtitle = "Tauren · Primalists",
@@ -825,7 +812,6 @@ NS.RegisterNamedMob(197535, {
         { "Status", "Killable" },
     },
     summary = [=[High Channeler Ryvati is a tauren located in Ruby Overlook in Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392486,
@@ -858,7 +844,7 @@ NS.RegisterNamedMob(197535, {
 -- === END: 197535 ===
 
 -- === ENTRY: kyrakka ===
--- generated: b5fa9728e2ed
+-- generated: 1c4169ab0228
 NS.RegisterNamedMob("kyrakka", {
     name = "Kyrakka",
     subtitle = "Proto-dragon · Primalists",
@@ -873,7 +859,6 @@ NS.RegisterNamedMob("kyrakka", {
         { "Status", "Killable" },
     },
     summary = [=[Kyrakka is a proto-dragon located in Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381602,
@@ -933,7 +918,7 @@ NS.RegisterNamedMob("kyrakka", {
 -- === END: kyrakka ===
 
 -- === ENTRY: 187894 ===
--- generated: e86a090b4766
+-- generated: 10e2fdfc8ec4
 NS.RegisterNamedMob(187894, {
     name = "Infused Whelp",
     subtitle = "Red whelp · Primalists",
@@ -951,7 +936,6 @@ NS.RegisterNamedMob(187894, {
     summary = [=[
         Infused Whelps are red dragon whelps located in the Infusion Chambers in the Ruby Life Pools. They have been corrupted by the Flashfrost Chillweaver Primalists who are invading the place. They are also part of the encounter with Melidrussa Chillworn
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372683,
@@ -978,7 +962,7 @@ NS.RegisterNamedMob(187894, {
 -- === END: 187894 ===
 
 -- === ENTRY: 190034 ===
--- generated: 18a528eafa7f
+-- generated: a8103cfda715
 NS.RegisterNamedMob(190034, {
     name = "Blazebound Destroyer",
     subtitle = "Fire elemental · Primalists",
@@ -993,7 +977,6 @@ NS.RegisterNamedMob(190034, {
         { "Status", "Killable" },
     },
     summary = [=[Blazebound Destroyers are fire elementals located at the Ruby Lifeshrine in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383805,
@@ -1033,7 +1016,7 @@ NS.RegisterNamedMob(190034, {
 -- === END: 190034 ===
 
 -- === ENTRY: 197985 ===
--- generated: cec70441c504
+-- generated: 1e0d808958ad
 NS.RegisterNamedMob(197985, {
     name = "Flame Channeler",
     subtitle = "Blood elf · Primalists",
@@ -1048,7 +1031,6 @@ NS.RegisterNamedMob(197985, {
         { "Status", "Killable" },
     },
     summary = [=[Flame Channelers are blood elves located at the Ruby Overlook in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392454,
@@ -1071,7 +1053,7 @@ NS.RegisterNamedMob(197985, {
 -- === END: 197985 ===
 
 -- === ENTRY: 189886 ===
--- generated: a9aac825efc7
+-- generated: 36227a3218f7
 NS.RegisterNamedMob(189886, {
     name = "Blazebound Firestorm",
     subtitle = "Fire elemental",
@@ -1085,7 +1067,6 @@ NS.RegisterNamedMob(189886, {
         { "Status", "Killable" },
     },
     summary = [=[Blazebound Firestorms are fire elementals summoned by Kokia Blazehoof in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373087,
@@ -1113,7 +1094,7 @@ NS.RegisterNamedMob(189886, {
 -- === END: 189886 ===
 
 -- === ENTRY: 190485 ===
--- generated: 44d27b3375e2
+-- generated: 9b45624b4811
 NS.RegisterNamedMob(190485, {
     name = "Erkhart Stormvein",
     subtitle = "Troll · Primalists",
@@ -1129,7 +1110,6 @@ NS.RegisterNamedMob(190485, {
         { "Status", "Killable" },
     },
     summary = [=[Erkhart Stormvein is a jungle troll located in Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385558,
@@ -1188,7 +1168,7 @@ NS.RegisterNamedMob(190485, {
 -- === END: 190485 ===
 
 -- === ENTRY: 197698 ===
--- generated: e94b6400fda9
+-- generated: 28839505d9fa
 NS.RegisterNamedMob(197698, {
     name = "Thunderhead (Ruby Life Pools)",
     subtitle = "Proto-dragon",
@@ -1202,7 +1182,6 @@ NS.RegisterNamedMob(197698, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderhead is a proto-dragon located in Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392640,
@@ -1254,7 +1233,7 @@ NS.RegisterNamedMob(190205, {
 -- === END: 190205 ===
 
 -- === ENTRY: 197982 ===
--- generated: 4d67523d186d
+-- generated: d8ff76eafa98
 NS.RegisterNamedMob(197982, {
     name = "Storm Warrior",
     subtitle = "Night elf · Primalists",
@@ -1269,7 +1248,6 @@ NS.RegisterNamedMob(197982, {
         { "Status", "Killable" },
     },
     summary = [=[Storm Warriors are night elves located at the Ruby Overlook in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392406,
@@ -1283,7 +1261,7 @@ NS.RegisterNamedMob(197982, {
 -- === END: 197982 ===
 
 -- === ENTRY: 198047 ===
--- generated: 9b43239461d9
+-- generated: cfd57ae91839
 NS.RegisterNamedMob(198047, {
     name = "Tempest Channeler",
     subtitle = "Night elf · Primalists",
@@ -1298,7 +1276,6 @@ NS.RegisterNamedMob(198047, {
         { "Status", "Killable" },
     },
     summary = [=[Tempest Channelers are night elves located at the Ruby Overlook in the Ruby Life Pools.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392486,

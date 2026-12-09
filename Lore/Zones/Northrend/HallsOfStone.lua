@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 28165 ===
--- generated: ac22aa0e94d2
+-- generated: 8f072975bfb5
 NS.RegisterNamedMob(28165, {
     name = "Iron Sludge",
     subtitle = "Ooze",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(28165, {
     summary = [=[
         Iron Sludge are oozes morphed from two Malformed Oozes during the boss encounter with Sjonnir The Ironshaper in the Forge of Wills in the Halls of Stone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50838,
@@ -34,7 +33,7 @@ NS.RegisterNamedMob(28165, {
 -- === END: 28165 ===
 
 -- === ENTRY: 27965 ===
--- generated: 4f065e3db68e
+-- generated: ca7bef0c5d1b
 NS.RegisterNamedMob(27965, {
     name = "Dark Rune Shaper",
     subtitle = "Iron Dwarf",
@@ -48,7 +47,6 @@ NS.RegisterNamedMob(27965, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Rune Shapers are iron dwarves located in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59034,
@@ -83,7 +81,7 @@ NS.RegisterNamedMob(27974, {
 -- === END: 27974 ===
 
 -- === ENTRY: 27979 ===
--- generated: 2386329f46a6
+-- generated: 9ec183335676
 NS.RegisterNamedMob(27979, {
     name = "Forged Iron Trogg",
     subtitle = "Trogg",
@@ -98,7 +96,6 @@ NS.RegisterNamedMob(27979, {
     summary = [=[
         Forged Iron Troggs spawn from the Forge of Wills in the Halls of Stone during the Sjonnir The Ironshaper encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59852,
@@ -112,7 +109,7 @@ NS.RegisterNamedMob(27979, {
 -- === END: 27979 ===
 
 -- === ENTRY: 27966 ===
--- generated: 66a2449f87af
+-- generated: a13ea0f4a914
 NS.RegisterNamedMob(27966, {
     name = "Dark Rune Controller",
     subtitle = "Iron dwarf",
@@ -126,7 +123,6 @@ NS.RegisterNamedMob(27966, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Rune Controllers are iron dwarves located in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51805,
@@ -150,7 +146,7 @@ NS.RegisterNamedMob(27966, {
 -- === END: 27966 ===
 
 -- === ENTRY: 27963 ===
--- generated: 3c2decef88ce
+-- generated: 6ffaa3ab2e6d
 NS.RegisterNamedMob(27963, {
     name = "Dark Rune Theurgist",
     subtitle = "Iron Dwarf",
@@ -164,7 +160,6 @@ NS.RegisterNamedMob(27963, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Rune Theurgists are iron dwarves located in the Hall of the High Father in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59152,
@@ -188,7 +183,7 @@ NS.RegisterNamedMob(27963, {
 -- === END: 27963 ===
 
 -- === ENTRY: 27984 ===
--- generated: 7b80d9e15e67
+-- generated: 392ef752a3c6
 NS.RegisterNamedMob(27984, {
     name = "Dark Rune Stormcaller",
     subtitle = "Iron dwarf",
@@ -201,7 +196,6 @@ NS.RegisterNamedMob(27984, {
         { "Location", "Halls of Stone" },
     },
     summary = [=[Dark Rune Stormcallers are iron dwarves located in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Bolt",
@@ -220,7 +214,7 @@ NS.RegisterNamedMob(27984, {
 -- === END: 27984 ===
 
 -- === ENTRY: 27985 ===
--- generated: c7b07b5dbe51
+-- generated: 39278e59d6d5
 NS.RegisterNamedMob(27985, {
     name = "Iron Golem Custodian",
     subtitle = "Iron golem",
@@ -234,7 +228,6 @@ NS.RegisterNamedMob(27985, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Golem Custodians are iron golems located in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -255,7 +248,7 @@ NS.RegisterNamedMob(27985, {
 -- === END: 27985 ===
 
 -- === ENTRY: 27982 ===
--- generated: 24faef18a6b5
+-- generated: a88739d4a03e
 NS.RegisterNamedMob(27982, {
     name = "Forged Iron Dwarf",
     subtitle = "Iron Dwarf",
@@ -269,7 +262,6 @@ NS.RegisterNamedMob(27982, {
         { "Status", "Killable" },
     },
     summary = [=[Forged Iron Dwarves are iron dwarves located in Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50895,
@@ -302,7 +294,7 @@ NS.RegisterNamedMob(27973, {
 -- === END: 27973 ===
 
 -- === ENTRY: 27977 ===
--- generated: c645005f90ed
+-- generated: 8c1f24c1d847
 NS.RegisterNamedMob(27977, {
     name = "Krystallus",
     subtitle = "Colossus",
@@ -318,7 +310,6 @@ NS.RegisterNamedMob(27977, {
     summary = [=[
         Krystallus is a boss in the non-linear instance of Halls of Stone. He is an enormus colossus at the end of the cavern-like room.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ground Slam",
@@ -390,7 +381,7 @@ NS.RegisterNamedMob(27977, {
 -- === END: 27977 ===
 
 -- === ENTRY: 27983 ===
--- generated: 023875812b51
+-- generated: 5fa8c231ced4
 NS.RegisterNamedMob(27983, {
     name = "Dark Rune Protector",
     subtitle = "Iron dwarf",
@@ -403,7 +394,6 @@ NS.RegisterNamedMob(27983, {
         { "Location", "Halls of Stone" },
     },
     summary = [=[Dark Rune Protectors are iron dwarves located in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -420,7 +410,7 @@ NS.RegisterNamedMob(27983, {
 -- === END: 27983 ===
 
 -- === ENTRY: 27969 ===
--- generated: 075908f9955c
+-- generated: 394f61cdb5aa
 NS.RegisterNamedMob(27969, {
     name = "Dark Rune Giant",
     subtitle = "Iron giant",
@@ -434,7 +424,6 @@ NS.RegisterNamedMob(27969, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Rune Giants are elite iron giants inside Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51494,
@@ -455,7 +444,7 @@ NS.RegisterNamedMob(27969, {
 -- === END: 27969 ===
 
 -- === ENTRY: 27962 ===
--- generated: 701f2d0d8faa
+-- generated: ebc343ae973c
 NS.RegisterNamedMob(27962, {
     name = "Dark Rune Elementalist",
     subtitle = "Iron Dwarf",
@@ -468,7 +457,6 @@ NS.RegisterNamedMob(27962, {
         { "Location", "Halls of Stone" },
     },
     summary = [=[Dark Rune Elementalists are iron dwarves located in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32693,
@@ -499,7 +487,7 @@ NS.RegisterNamedMob(27962, {
 -- === END: 27962 ===
 
 -- === ENTRY: 27960 ===
--- generated: a7cf99e032d1
+-- generated: 9c82a654af26
 NS.RegisterNamedMob(27960, {
     name = "Dark Rune Warrior",
     subtitle = "Iron dwarf",
@@ -513,7 +501,6 @@ NS.RegisterNamedMob(27960, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Rune Warriors are iron dwarves located in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42724,
@@ -532,7 +519,7 @@ NS.RegisterNamedMob(27960, {
 -- === END: 27960 ===
 
 -- === ENTRY: 27961 ===
--- generated: 42ee321f6dca
+-- generated: e693e1a656a9
 NS.RegisterNamedMob(27961, {
     name = "Dark Rune Worker",
     subtitle = "Iron dwarf",
@@ -546,7 +533,6 @@ NS.RegisterNamedMob(27961, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Rune Workers are iron dwarves located in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43104,
@@ -570,7 +556,7 @@ NS.RegisterNamedMob(27961, {
 -- === END: 27961 ===
 
 -- === ENTRY: 27964 ===
--- generated: de0c3fc18790
+-- generated: a2a691348a79
 NS.RegisterNamedMob(27964, {
     name = "Dark Rune Scholar",
     subtitle = "Iron dwarf",
@@ -584,7 +570,6 @@ NS.RegisterNamedMob(27964, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Rune Scholars are iron dwarves located in Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51799,
@@ -605,7 +590,7 @@ NS.RegisterNamedMob(27964, {
 -- === END: 27964 ===
 
 -- === ENTRY: 149394 ===
--- generated: bad94649a281
+-- generated: ed3b50479ae1
 NS.RegisterNamedMob(149394, {
     name = "Smasher X900",
     subtitle = "Clockwork giant · Telzo Sparkspanner",
@@ -622,7 +607,6 @@ NS.RegisterNamedMob(149394, {
     summary = [=[
         The Smasher X900 is a clockwork giant piloted by Telzo Sparkspanner at the Forge of Wills in the Halls of Stone during For Gnomeregan!. When the mech is defeated by G.E.A.R., Telzo ejects from it but is subsequently killed when the giant's torso falls on top of him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298591,
@@ -656,7 +640,7 @@ NS.RegisterNamedMob(149394, {
 -- === END: 149394 ===
 
 -- === ENTRY: 27971 ===
--- generated: e6412fcf0b9e
+-- generated: ed13fe7f3431
 NS.RegisterNamedMob(27971, {
     name = "Unrelenting Construct",
     subtitle = "Iron golem",
@@ -670,7 +654,6 @@ NS.RegisterNamedMob(27971, {
         { "Status", "Killable" },
     },
     summary = [=[Unrelenting Constructs are iron golems found in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59040,
@@ -696,7 +679,7 @@ NS.RegisterNamedMob(27971, {
 -- === END: 27971 ===
 
 -- === ENTRY: 27975 ===
--- generated: c329387b1da6
+-- generated: 2c4c989f4e38
 NS.RegisterNamedMob(27975, {
     name = "Maiden of Grief",
     subtitle = "Titanic watcher",
@@ -712,7 +695,6 @@ NS.RegisterNamedMob(27975, {
     summary = [=[
         Maiden of Grief is a female titanic watcher boss in the Halls of Stone. She is wracked with agony over having to carry out the new orders given to her by Loken. No other being has ever felt such sincere sorrow as she.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pillar of Woe",
@@ -798,7 +780,7 @@ NS.RegisterNamedMob(27975, {
 -- === END: 27975 ===
 
 -- === ENTRY: 27970 ===
--- generated: cab52d9d71a3
+-- generated: 165b8d963dd3
 NS.RegisterNamedMob(27970, {
     name = "Raging Construct",
     subtitle = "Iron golem",
@@ -812,7 +794,6 @@ NS.RegisterNamedMob(27970, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Constructs are iron golems found in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28168,
@@ -833,7 +814,7 @@ NS.RegisterNamedMob(27970, {
 -- === END: 27970 ===
 
 -- === ENTRY: 27972 ===
--- generated: 8538e45ef23f
+-- generated: e9b8a1cc5f41
 NS.RegisterNamedMob(27972, {
     name = "Lightning Construct",
     subtitle = "Iron golem",
@@ -847,7 +828,6 @@ NS.RegisterNamedMob(27972, {
         { "Status", "Killable" },
     },
     summary = [=[Lightning Constructs are iron golems located in the Halls of Stone.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61528,
@@ -868,7 +848,7 @@ NS.RegisterNamedMob(27972, {
 -- === END: 27972 ===
 
 -- === ENTRY: 27978 ===
--- generated: cc4dc1c98c36
+-- generated: c95e123c1931
 NS.RegisterNamedMob(27978, {
     name = "Sjonnir The Ironshaper",
     subtitle = "Iron vrykul",
@@ -889,7 +869,6 @@ NS.RegisterNamedMob(27978, {
 
         At the time of the war against the Lich King, he was killed by the Alliance when they raided Ulduar. His dagger, The Fleshshaper, ended up in the hands of those he thought so fragile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Lightning",
@@ -1224,7 +1203,7 @@ NS.RegisterNamedMob(28234, {
 -- === END: 28234 ===
 
 -- === ENTRY: 27981 ===
--- generated: 21fbcdab75bf
+-- generated: 8dabe2794168
 NS.RegisterNamedMob(27981, {
     name = "Malformed Ooze",
     subtitle = "Ooze",
@@ -1239,7 +1218,6 @@ NS.RegisterNamedMob(27981, {
     summary = [=[
         Malformed Ooze are oozelings spawned during the boss encounter with Sjonnir The Ironshaper in the Halls of Stone instance. When two Malformed Oozes come together, they form an Iron Sludge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Combined",
@@ -1256,7 +1234,7 @@ NS.RegisterNamedMob(27981, {
 -- === END: 27981 ===
 
 -- === ENTRY: 28384 ===
--- generated: 34756a245218
+-- generated: 7d85a60a2023
 NS.RegisterNamedMob(28384, {
     name = "Lesser Air Elemental",
     subtitle = "Air elemental",
@@ -1272,7 +1250,6 @@ NS.RegisterNamedMob(28384, {
     summary = [=[
         Lesser Air Elementals are air elementals found in the Halls of Stone. They are summoned by Dark Rune Elementalists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15801,

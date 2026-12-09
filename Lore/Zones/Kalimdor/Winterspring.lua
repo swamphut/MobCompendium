@@ -26,7 +26,7 @@ NS.RegisterNamedMob(48681, {
 -- === END: 48681 ===
 
 -- === ENTRY: 10202 ===
--- generated: 9331473e88f0
+-- generated: a5b7e5c6e500
 NS.RegisterNamedMob(10202, {
     name = "Azurous",
     subtitle = "Blue drake · Blue dragonflight",
@@ -41,7 +41,6 @@ NS.RegisterNamedMob(10202, {
         { "Status", "Killable" },
     },
     summary = [=[Azurous is a rare blue drake found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16099,
@@ -61,7 +60,7 @@ NS.RegisterNamedMob(10202, {
 -- === END: 10202 ===
 
 -- === ENTRY: 10807 ===
--- generated: 6d82c2a5d886
+-- generated: bd4540988a34
 NS.RegisterNamedMob(10807, {
     name = "Brumeran",
     subtitle = "Chimera",
@@ -77,7 +76,6 @@ NS.RegisterNamedMob(10807, {
     summary = [=[
         Brumeran is a chimera found in Winterspring. She patrols between Lake Kel'Theril and the road near Owl Wing Thicket. Storm Shadowhoof wants Brumeran killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15850,
@@ -112,7 +110,7 @@ NS.RegisterNamedMob(10807, {
 -- === END: 10807 ===
 
 -- === ENTRY: 50322 ===
--- generated: 6c1595005faf
+-- generated: 3c73e771f1e2
 NS.RegisterNamedMob(50322, {
     name = "Arcane Mana-Cluster",
     subtitle = "Arcane elemental",
@@ -126,7 +124,6 @@ NS.RegisterNamedMob(50322, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Mana-Clusters are arcane elementals located in Mazthoril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -145,7 +142,7 @@ NS.RegisterNamedMob(50322, {
 -- === END: 50322 ===
 
 -- === ENTRY: 49346 ===
--- generated: 9717b4454d13
+-- generated: 77853f64259f
 NS.RegisterNamedMob(49346, {
     name = "Coldlurk Creeper",
     subtitle = "Spider",
@@ -159,7 +156,6 @@ NS.RegisterNamedMob(49346, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlurk Creepers are spiders found in the Ban'Thallow Barrow Den in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -177,7 +173,7 @@ NS.RegisterNamedMob(49346, {
 -- === END: 49346 ===
 
 -- === ENTRY: 48768 ===
--- generated: 3a09677aaf82
+-- generated: 7223b46486ad
 NS.RegisterNamedMob(48768, {
     name = "Boiling Springbubble",
     subtitle = "Ooze",
@@ -191,7 +187,6 @@ NS.RegisterNamedMob(48768, {
         { "Status", "Killable" },
     },
     summary = [=[Boiling Springbubbles are oozes located at the Frostfire Hot Springs in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93655,
@@ -209,7 +204,7 @@ NS.RegisterNamedMob(48768, {
 -- === END: 48768 ===
 
 -- === ENTRY: 7452 ===
--- generated: 86075b44efa9
+-- generated: 8b385da3a334
 NS.RegisterNamedMob(7452, {
     name = "Crazed Owlbeast",
     subtitle = "Owlbeast",
@@ -222,7 +217,6 @@ NS.RegisterNamedMob(7452, {
         { "Location", "Owl Wing Thicket, Winterspring" },
     },
     summary = [=[Crazed Owlbeasts can be found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15716,
@@ -251,7 +245,7 @@ NS.RegisterNamedMob(7452, {
 -- === END: 7452 ===
 
 -- === ENTRY: 50995 ===
--- generated: 5589fe59f331
+-- generated: cef3e6b93ec0
 NS.RegisterNamedMob(50995, {
     name = "Bruiser (rhino)",
     subtitle = "Rhino",
@@ -267,7 +261,6 @@ NS.RegisterNamedMob(50995, {
     summary = [=[
         Bruiser is a rare rhino found wandering a small area just north of Winterfall Village in Winterspring.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50502,
@@ -305,7 +298,7 @@ NS.RegisterNamedMob(49161, {
 -- === END: 49161 ===
 
 -- === ENTRY: 7448 ===
--- generated: 6c50dcbd826b
+-- generated: b0da781444d4
 NS.RegisterNamedMob(7448, {
     name = "Chillwind Chimaera",
     subtitle = "Chimaera",
@@ -323,7 +316,6 @@ NS.RegisterNamedMob(7448, {
 
         In , skinners can skin them for Chimera Leather.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15850,
@@ -350,7 +342,7 @@ NS.RegisterNamedMob(7448, {
 -- === END: 7448 ===
 
 -- === ENTRY: 49347 ===
--- generated: 53d530428cb4
+-- generated: 568abc7aa19e
 NS.RegisterNamedMob(49347, {
     name = "Coldlurk Burrower",
     subtitle = "Rock borer",
@@ -364,7 +356,6 @@ NS.RegisterNamedMob(49347, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlurk Burrowers are rock borers located in the Ban'Thallow Barrow Den in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21059,
@@ -382,7 +373,7 @@ NS.RegisterNamedMob(49347, {
 -- === END: 49347 ===
 
 -- === ENTRY: 48670 ===
--- generated: 799f384c1b9f
+-- generated: eb1d490f985a
 NS.RegisterNamedMob(48670, {
     name = "Betrayed Ranger",
     subtitle = "High elf",
@@ -396,7 +387,6 @@ NS.RegisterNamedMob(48670, {
         { "Status", "Killable" },
     },
     summary = [=[Betrayed Rangers are the ghosts of high elven rangers located at Lake Kel'Theril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -415,7 +405,7 @@ NS.RegisterNamedMob(48670, {
 -- === END: 48670 ===
 
 -- === ENTRY: 10196 ===
--- generated: f6ae9266eb97
+-- generated: 0d7060df2308
 NS.RegisterNamedMob(10196, {
     name = "General Colbatann",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -432,7 +422,6 @@ NS.RegisterNamedMob(10196, {
     summary = [=[
         General Colbatann is a rare blue dragonspawn found in Winterspring. In Cataclysm he, unlike the rest of other dragonkin, can still be seen as a rare mob.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9128,
@@ -488,7 +477,7 @@ NS.RegisterNamedMob(7454, {
 -- === END: 7454 ===
 
 -- === ENTRY: 51045 ===
--- generated: 70de4b64de16
+-- generated: 34484527407d
 NS.RegisterNamedMob(51045, {
     name = "Arcanus",
     subtitle = "Darkhound",
@@ -502,7 +491,6 @@ NS.RegisterNamedMob(51045, {
         { "Status", "Killable" },
     },
     summary = [=[Arcanus is a darkhound located in the southwest corner of Lake Kel'Theril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13321,
@@ -518,7 +506,7 @@ NS.RegisterNamedMob(51045, {
 -- === END: 51045 ===
 
 -- === ENTRY: 50997 ===
--- generated: f8ecc3988a8d
+-- generated: d9c60a54b458
 NS.RegisterNamedMob(50997, {
     name = "Bornak the Gorer",
     subtitle = "Rhino",
@@ -534,7 +522,6 @@ NS.RegisterNamedMob(50997, {
     summary = [=[
         Bornak the Gorer is a rare rhino located at the Hidden Grove in Winterspring. In patch 7.2.0, he is ousted by a large gryphon, so he is relocated to a ledge outside the grove.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50502,
@@ -548,7 +535,7 @@ NS.RegisterNamedMob(50997, {
 -- === END: 50997 ===
 
 -- === ENTRY: 7524 ===
--- generated: 53423aaa6bea
+-- generated: e0628d1d1104
 NS.RegisterNamedMob(7524, {
     name = "Anguished Highborne",
     subtitle = "Banshee · Highborne",
@@ -565,7 +552,6 @@ NS.RegisterNamedMob(7524, {
     summary = [=[
         Anguished Highborne are banshees found at Lake Kel'Theril in Winterspring alongside Suffering Highborne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13860,
@@ -602,7 +588,7 @@ NS.RegisterNamedMob(7524, {
 -- === END: 7524 ===
 
 -- === ENTRY: 7428 ===
--- generated: 6d0cee7bf843
+-- generated: 826510e8edcc
 NS.RegisterNamedMob(7428, {
     name = "Frostmaul Giant",
     subtitle = "Ice giant",
@@ -618,7 +604,6 @@ NS.RegisterNamedMob(7428, {
     summary = [=[
         Frostmaul Giants are ice giants found in southeastern Winterspring where they have been terrorizing the frostsabers for several millennia. 4,000 years ago Tyrande Whisperwind saved the frostsaber queen, Shy-Rotam, from the rampaging giants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22643,
@@ -650,7 +635,7 @@ NS.RegisterNamedMob(7428, {
 -- === END: 7428 ===
 
 -- === ENTRY: 7431 ===
--- generated: 2e4f333debe9
+-- generated: 12a46cb9cf70
 NS.RegisterNamedMob(7431, {
     name = "Frostsaber",
     subtitle = "Frostsaber",
@@ -664,7 +649,6 @@ NS.RegisterNamedMob(7431, {
         { "Status", "Killable" },
     },
     summary = [=[Frostsabers are frostsabers found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24331,
@@ -682,7 +666,7 @@ NS.RegisterNamedMob(7431, {
 -- === END: 7431 ===
 
 -- === ENTRY: 50258 ===
--- generated: 80d8f20020ca
+-- generated: 017562112aaf
 NS.RegisterNamedMob(50258, {
     name = "Frostmaul Tumbler",
     subtitle = "Ice giant",
@@ -696,7 +680,6 @@ NS.RegisterNamedMob(50258, {
         { "Status", "Killable" },
     },
     summary = [=[Frostmaul Tumblers are ice giants found between Owl Wing Thicket and Dun Mandarr in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18670,
@@ -743,7 +726,7 @@ NS.RegisterNamedMob(51681, {
 -- === END: 51681 ===
 
 -- === ENTRY: 7433 ===
--- generated: 982429dd6c9f
+-- generated: b6e174444cb4
 NS.RegisterNamedMob(7433, {
     name = "Frostsaber Huntress",
     subtitle = "Frostsaber",
@@ -757,7 +740,6 @@ NS.RegisterNamedMob(7433, {
         { "Status", "Killable" },
     },
     summary = [=[Frostsaber Huntresses are frostsabers found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15716,
@@ -780,7 +762,7 @@ NS.RegisterNamedMob(7433, {
 -- === END: 7433 ===
 
 -- === ENTRY: 48952 ===
--- generated: 59a0635d48f7
+-- generated: fceb51e25af6
 NS.RegisterNamedMob(48952, {
     name = "Frostleaf Treant",
     subtitle = "Treant",
@@ -794,7 +776,6 @@ NS.RegisterNamedMob(48952, {
         { "Status", "Killable" },
     },
     summary = [=[Frostleaf Treants are treants located just north of Lake Kel'Theril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15089,
@@ -812,7 +793,7 @@ NS.RegisterNamedMob(48952, {
 -- === END: 48952 ===
 
 -- === ENTRY: 50319 ===
--- generated: 79cbe4a7f328
+-- generated: 188567983373
 NS.RegisterNamedMob(50319, {
     name = "Dimensional Ooze",
     subtitle = "Ooze",
@@ -826,7 +807,6 @@ NS.RegisterNamedMob(50319, {
         { "Status", "Killable" },
     },
     summary = [=[Dimensional Oozes are oozes located in Mazthoril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93661,
@@ -840,7 +820,7 @@ NS.RegisterNamedMob(50319, {
 -- === END: 50319 ===
 
 -- === ENTRY: 7429 ===
--- generated: de893c3e49bb
+-- generated: f28c4533b071
 NS.RegisterNamedMob(7429, {
     name = "Frostmaul Preserver",
     subtitle = "Ice giant",
@@ -856,7 +836,6 @@ NS.RegisterNamedMob(7429, {
     summary = [=[
         Frostmaul Preservers are ice giants found in southeastern Winterspring. They have been terrorizing the frostsabers for millennia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9616,
@@ -878,7 +857,7 @@ NS.RegisterNamedMob(7429, {
 -- === END: 7429 ===
 
 -- === ENTRY: 7434 ===
--- generated: 664d360105d9
+-- generated: 3bf869e10974
 NS.RegisterNamedMob(7434, {
     name = "Frostsaber Pride Watcher",
     subtitle = "Frostsaber",
@@ -892,7 +871,6 @@ NS.RegisterNamedMob(7434, {
         { "Status", "Killable" },
     },
     summary = [=[Frostsaber Pride Watchers are frostsabers found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15716,
@@ -924,7 +902,7 @@ NS.RegisterNamedMob(7434, {
 -- === END: 7434 ===
 
 -- === ENTRY: 38023 ===
--- generated: 1472f0166ea8
+-- generated: c340d120f7f3
 NS.RegisterNamedMob(38023, {
     name = "Crown Sprinkler",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -941,7 +919,6 @@ NS.RegisterNamedMob(38023, {
     summary = [=[
         Crown Sprinklers are Forsaken of the Crown Chemical Company found east of Everlook in Winterspring. They were originally guarding the Chemical Wagons nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -964,7 +941,7 @@ NS.RegisterNamedMob(38023, {
 -- === END: 38023 ===
 
 -- === ENTRY: 50313 ===
--- generated: 0b7b1a39b7ee
+-- generated: 8b62c64f8eb3
 NS.RegisterNamedMob(50313, {
     name = "Displaced Warp Stalker",
     subtitle = "Warp stalker",
@@ -978,7 +955,6 @@ NS.RegisterNamedMob(50313, {
         { "Status", "Killable" },
     },
     summary = [=[Displaced Warp Stalkers are warp stalkers located in Mazthoril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32939,
@@ -992,7 +968,7 @@ NS.RegisterNamedMob(50313, {
 -- === END: 50313 ===
 
 -- === ENTRY: 50251 ===
--- generated: f68958dcc141
+-- generated: 56f023fa8bd9
 NS.RegisterNamedMob(50251, {
     name = "Frostilicus",
     subtitle = "Unbound water elemental",
@@ -1008,7 +984,6 @@ NS.RegisterNamedMob(50251, {
     summary = [=[
         Frostilicus is a named unbound water elemental found within Frostwhisper Gorge in Winterspring. According to the quest "Damn You, Frostilicus" (see below), he is the leader of the water elementals that now occupy Frostwhisper Gorge. They seeped from the ground when the earth shook and the bridge collapsed (probably due to the shattering), forcing away the ice giants that previously lived there. He is rather large and uses a number of frost spells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79860,
@@ -1057,7 +1032,7 @@ NS.RegisterNamedMob(50251, {
 -- === END: 50251 ===
 
 -- === ENTRY: 10198 ===
--- generated: 1c13e5e15e24
+-- generated: 5266f4574fe7
 NS.RegisterNamedMob(10198, {
     name = "Kashoch the Reaver",
     subtitle = "Ice giant",
@@ -1071,7 +1046,6 @@ NS.RegisterNamedMob(10198, {
         { "Status", "Killable" },
     },
     summary = [=[Kashoch the Reaver is a rare ice giant found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1089,7 +1063,7 @@ NS.RegisterNamedMob(10198, {
 -- === END: 10198 ===
 
 -- === ENTRY: 48740 ===
--- generated: aaa44c68b029
+-- generated: d93ebb93044e
 NS.RegisterNamedMob(48740, {
     name = "Archmage Maenius",
     subtitle = "Ghost",
@@ -1107,7 +1081,6 @@ NS.RegisterNamedMob(48740, {
 
         The spirit of Maenius can be found at Lake Kel'Theril in Winterspring still clinging to the shard he found so long ago.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79868,
@@ -1161,7 +1134,7 @@ NS.RegisterNamedMob(48740, {
 -- === END: 48740 ===
 
 -- === ENTRY: 50320 ===
--- generated: 68238b2d644a
+-- generated: b4903779df9c
 NS.RegisterNamedMob(50320, {
     name = "Lost Ravager",
     subtitle = "Ravager",
@@ -1175,7 +1148,6 @@ NS.RegisterNamedMob(50320, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Ravagers are ravagers found in Mazthoril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13584,
@@ -1189,7 +1161,7 @@ NS.RegisterNamedMob(50320, {
 -- === END: 50320 ===
 
 -- === ENTRY: 50317 ===
--- generated: ed4e6920d4ff
+-- generated: 3d874b27a3c9
 NS.RegisterNamedMob(50317, {
     name = "Mana Thirster (Winterspring)",
     subtitle = "Mana wyrm",
@@ -1203,7 +1175,6 @@ NS.RegisterNamedMob(50317, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Thirsters are mana wyrms located in Mazthoril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93711,
@@ -1217,7 +1188,7 @@ NS.RegisterNamedMob(50317, {
 -- === END: 50317 ===
 
 -- === ENTRY: 7459 ===
--- generated: 6faadb909f90
+-- generated: ac4502320129
 NS.RegisterNamedMob(7459, {
     name = "Ice Thistle Matriarch",
     subtitle = "Yeti · Ice Thistle",
@@ -1232,7 +1203,6 @@ NS.RegisterNamedMob(7459, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Thistle Matriarchs can be found in the Ice Thistle Hills in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15878,
@@ -1259,7 +1229,7 @@ NS.RegisterNamedMob(7459, {
 -- === END: 7459 ===
 
 -- === ENTRY: 48960 ===
--- generated: 331b1eb50f57
+-- generated: 2375d91e5465
 NS.RegisterNamedMob(48960, {
     name = "Frostshard Rumbler",
     subtitle = "Earth elemental",
@@ -1273,7 +1243,6 @@ NS.RegisterNamedMob(48960, {
         { "Status", "Killable" },
     },
     summary = [=[Frostshard Rumblers are earth elementals located south of Everlook in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36645,
@@ -1291,7 +1260,7 @@ NS.RegisterNamedMob(48960, {
 -- === END: 48960 ===
 
 -- === ENTRY: 201758 ===
--- generated: 9b9753d8f863
+-- generated: ca085b645ef9
 NS.RegisterNamedMob(201758, {
     name = "Lingering Wrath",
     subtitle = "Arcane wraith",
@@ -1307,7 +1276,6 @@ NS.RegisterNamedMob(201758, {
     summary = [=[
         Lingering Wraths are arcane wraiths summoned by destroying Owlkin Totems in the Hidden Grove in Winterspring.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406231,
@@ -1331,7 +1299,7 @@ NS.RegisterNamedMob(201758, {
 -- === END: 201758 ===
 
 -- === ENTRY: 7432 ===
--- generated: c93ea6050759
+-- generated: e7b36e692cf3
 NS.RegisterNamedMob(7432, {
     name = "Frostsaber Stalker",
     subtitle = "Frostsaber",
@@ -1345,7 +1313,6 @@ NS.RegisterNamedMob(7432, {
         { "Status", "Killable" },
     },
     summary = [=[Frostsaber Stalkers are frostsabers found in northern Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82828,
@@ -1368,7 +1335,7 @@ NS.RegisterNamedMob(7432, {
 -- === END: 7432 ===
 
 -- === ENTRY: 50250 ===
--- generated: 1f2bdeac142b
+-- generated: 7ff793b1c2b0
 NS.RegisterNamedMob(50250, {
     name = "Ice Avatar",
     subtitle = "Unbound water elemental",
@@ -1382,7 +1349,6 @@ NS.RegisterNamedMob(50250, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Avatars are elemental creatures that are found within Frostwhisper Gorge in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81167,
@@ -1410,7 +1376,7 @@ NS.RegisterNamedMob(50250, {
 -- === END: 50250 ===
 
 -- === ENTRY: 49235 ===
--- generated: 653c13b9a2be
+-- generated: e652380797fd
 NS.RegisterNamedMob(49235, {
     name = "Icewhomp",
     subtitle = "Yeti · Ice Thistle",
@@ -1425,7 +1391,6 @@ NS.RegisterNamedMob(49235, {
         { "Status", "Killable" },
     },
     summary = [=[Icewhomp is a yeti located within the cave at Ice Thistle Hills in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -1455,7 +1420,7 @@ NS.RegisterNamedMob(49235, {
 -- === END: 49235 ===
 
 -- === ENTRY: 49178 ===
--- generated: 89d8ff267f72
+-- generated: 3b86c44544f0
 NS.RegisterNamedMob(49178, {
     name = "Grolnar the Berserk",
     subtitle = "Furbolg · Winterfall tribe",
@@ -1470,7 +1435,6 @@ NS.RegisterNamedMob(49178, {
         { "Status", "Killable" },
     },
     summary = [=[Grolnar the Berserk is a massive furbolg in Winterfall Village. wants him killed.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -1531,7 +1495,7 @@ NS.RegisterNamedMob(7458, {
 -- === END: 7458 ===
 
 -- === ENTRY: 50316 ===
--- generated: f2c138a05429
+-- generated: 682cf7640042
 NS.RegisterNamedMob(50316, {
     name = "K'areshi Trader",
     subtitle = "Ethereal",
@@ -1545,7 +1509,6 @@ NS.RegisterNamedMob(50316, {
         { "Status", "Killable" },
     },
     summary = [=[K'areshi Traders are ethereals located at Mazthoril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -1559,7 +1522,7 @@ NS.RegisterNamedMob(50316, {
 -- === END: 50316 ===
 
 -- === ENTRY: 7460 ===
--- generated: 2e8ce26569b5
+-- generated: a1af4949c86e
 NS.RegisterNamedMob(7460, {
     name = "Ice Thistle Patriarch",
     subtitle = "Yeti · Ice Thistle",
@@ -1574,7 +1537,6 @@ NS.RegisterNamedMob(7460, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Thistle Patriarchs can be found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3131,
@@ -1601,7 +1563,7 @@ NS.RegisterNamedMob(7460, {
 -- === END: 7460 ===
 
 -- === ENTRY: 50993 ===
--- generated: 026b5a140491
+-- generated: e3bd8f6f0c57
 NS.RegisterNamedMob(50993, {
     name = "Gal'dorak",
     subtitle = "Rhino",
@@ -1615,7 +1577,6 @@ NS.RegisterNamedMob(50993, {
         { "Status", "Killable" },
     },
     summary = [=[Gal'dorak is a rare rhino found just to the east of Frostfire Hot Springs in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50502,
@@ -1629,7 +1590,7 @@ NS.RegisterNamedMob(50993, {
 -- === END: 50993 ===
 
 -- === ENTRY: 50312 ===
--- generated: 86b0c63ae9b5
+-- generated: dbb2a4959ccc
 NS.RegisterNamedMob(50312, {
     name = "Mana-Compelled Shade",
     subtitle = "Shade",
@@ -1643,7 +1604,6 @@ NS.RegisterNamedMob(50312, {
         { "Status", "Killable" },
     },
     summary = [=[Mana-Compelled Shades are shades located in Mazthoril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -1657,7 +1617,7 @@ NS.RegisterNamedMob(50312, {
 -- === END: 50312 ===
 
 -- === ENTRY: 50044 ===
--- generated: d5183b4e5c95
+-- generated: bfc9507ab7b0
 NS.RegisterNamedMob(50044, {
     name = "Hell-Hoot",
     subtitle = "Owl",
@@ -1675,7 +1635,6 @@ NS.RegisterNamedMob(50044, {
 
         Locals originally named her "Deathwing" but changed it to "Hell-Hoot" when they realized it was already taken.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -1734,7 +1693,7 @@ NS.RegisterNamedMob(50819, {
 -- === END: 50819 ===
 
 -- === ENTRY: 10200 ===
--- generated: 411da130289f
+-- generated: 76dc096e4cf1
 NS.RegisterNamedMob(10200, {
     name = "Rak'shiri",
     subtitle = "Frostsaber",
@@ -1750,7 +1709,6 @@ NS.RegisterNamedMob(10200, {
     summary = [=[
         Rak'shiri is a rare frostsaber found near Frostsaber Rock in Winterspring. Of note is that Rak'Shiri is mentioned as prey of the all-time famous dwarven game hunter, Hemet Nesingwary. According to his Outland hunting buddy, Shado 'Fitz' Farstrider, he and Hemet met as rivals both attempting to catch this mighty cat, and ended up making a friendly competition out of it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7399,
@@ -1794,7 +1752,7 @@ NS.RegisterNamedMob(7450, {
 -- === END: 7450 ===
 
 -- === ENTRY: 10197 ===
--- generated: 70a83fc91bd7
+-- generated: 2c281e35b6e0
 NS.RegisterNamedMob(10197, {
     name = "Mezzir the Howler",
     subtitle = "Yeti",
@@ -1808,7 +1766,6 @@ NS.RegisterNamedMob(10197, {
         { "Status", "Killable" },
     },
     summary = [=[Mezzir the Howler is a rare yeti found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15971,
@@ -1836,7 +1793,7 @@ NS.RegisterNamedMob(10197, {
 -- === END: 10197 ===
 
 -- === ENTRY: 50348 ===
--- generated: a848e3db4a6a
+-- generated: dcaf4499765c
 NS.RegisterNamedMob(50348, {
     name = "Norissis",
     subtitle = "Chimaera",
@@ -1850,7 +1807,6 @@ NS.RegisterNamedMob(50348, {
         { "Status", "Killable" },
     },
     summary = [=[Norissis is a rare chimaera located just west of the Hidden Grove in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15850,
@@ -1869,7 +1825,7 @@ NS.RegisterNamedMob(50348, {
 -- === END: 50348 ===
 
 -- === ENTRY: 50353 ===
--- generated: 2ef1add5956c
+-- generated: 0a169bb0e5ef
 NS.RegisterNamedMob(50353, {
     name = "Manas",
     subtitle = "Dragonhawk",
@@ -1883,7 +1839,6 @@ NS.RegisterNamedMob(50353, {
         { "Status", "Killable" },
     },
     summary = [=[Manas is a rare dragonhawk located at Owl Wing Thicket in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37985,
@@ -1897,7 +1852,7 @@ NS.RegisterNamedMob(50353, {
 -- === END: 50353 ===
 
 -- === ENTRY: 48767 ===
--- generated: a1169dda7ebd
+-- generated: 9fef677c9962
 NS.RegisterNamedMob(48767, {
     name = "Scalding Springsurge",
     subtitle = "Water elemental",
@@ -1911,7 +1866,6 @@ NS.RegisterNamedMob(48767, {
         { "Status", "Killable" },
     },
     summary = [=[Scalding Springsurges are water elementals located at Frostfire Hot Springs in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17276,
@@ -1929,7 +1883,7 @@ NS.RegisterNamedMob(48767, {
 -- === END: 48767 ===
 
 -- === ENTRY: 7453 ===
--- generated: e51fd4593225
+-- generated: 9682cd7bbf95
 NS.RegisterNamedMob(7453, {
     name = "Moontouched Owlbeast",
     subtitle = "Owlbeast",
@@ -1944,7 +1898,6 @@ NS.RegisterNamedMob(7453, {
     summary = [=[
         Moontouched Owlbeasts are owlbeasts found in the Hidden Grove, Dun Mandarr and Owl Wing Thicket in Winterspring.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15798,
@@ -1982,7 +1935,7 @@ NS.RegisterNamedMob(7453, {
 -- === END: 7453 ===
 
 -- === ENTRY: 50346 ===
--- generated: 073bb03f09a6
+-- generated: f2ff8a90163b
 NS.RegisterNamedMob(50346, {
     name = "Ronak",
     subtitle = "Chimaera",
@@ -1996,7 +1949,6 @@ NS.RegisterNamedMob(50346, {
         { "Status", "Killable" },
     },
     summary = [=[Ronak is a rare chimaera located in the hills just north of Everlook in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15850,
@@ -2015,7 +1967,7 @@ NS.RegisterNamedMob(50346, {
 -- === END: 50346 ===
 
 -- === ENTRY: 48765 ===
--- generated: aaf2c885bc0c
+-- generated: 99a4bbec974a
 NS.RegisterNamedMob(48765, {
     name = "Rimepelt",
     subtitle = "Polar Bear",
@@ -2029,7 +1981,6 @@ NS.RegisterNamedMob(48765, {
         { "Status", "Killable" },
     },
     summary = [=[Rimepelt is a polar bear in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15727,
@@ -2052,7 +2003,7 @@ NS.RegisterNamedMob(48765, {
 -- === END: 48765 ===
 
 -- === ENTRY: 48678 ===
--- generated: a09937a4cf44
+-- generated: 4f04eabfd4c8
 NS.RegisterNamedMob(48678, {
     name = "Shade of the Spiritspeaker",
     subtitle = "Arcane Wraith",
@@ -2065,7 +2016,6 @@ NS.RegisterNamedMob(48678, {
         { "Location", "Lake Kel'Theril, Winterspring" },
     },
     summary = [=[Shade of the Spiritspeaker is an arcane wraith located at Lake Kel'Theril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85424,
@@ -2090,7 +2040,7 @@ NS.RegisterNamedMob(48678, {
 -- === END: 48678 ===
 
 -- === ENTRY: 7446 ===
--- generated: 4c277b01b3e5
+-- generated: 59ebe1e655b2
 NS.RegisterNamedMob(7446, {
     name = "Rabid Shardtooth",
     subtitle = "Gray bear",
@@ -2104,7 +2054,6 @@ NS.RegisterNamedMob(7446, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Shardtooths are gray bears found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3150,
@@ -2132,7 +2081,7 @@ NS.RegisterNamedMob(7446, {
 -- === END: 7446 ===
 
 -- === ENTRY: 50788 ===
--- generated: 0119fe139c36
+-- generated: 7b458f14400b
 NS.RegisterNamedMob(50788, {
     name = "Quetzl",
     subtitle = "Wind serpent",
@@ -2146,7 +2095,6 @@ NS.RegisterNamedMob(50788, {
         { "Status", "Killable" },
     },
     summary = [=[Quetzl is a rare wind serpent located in the hills east of the Frostwhisper Gorge in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8078,
@@ -2162,7 +2110,7 @@ NS.RegisterNamedMob(50788, {
 -- === END: 50788 ===
 
 -- === ENTRY: 7451 ===
--- generated: 4fb2911fe59f
+-- generated: 26c5b11adad4
 NS.RegisterNamedMob(7451, {
     name = "Raging Owlbeast",
     subtitle = "Owlbeast",
@@ -2176,7 +2124,6 @@ NS.RegisterNamedMob(7451, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Owlbeasts are owlbeasts found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -2227,7 +2174,7 @@ NS.RegisterNamedMob(16874, {
 -- === END: 16874 ===
 
 -- === ENTRY: 50325 ===
--- generated: 4b00c89f7994
+-- generated: 56ca8c09c8ed
 NS.RegisterNamedMob(50325, {
     name = "Umbranse the Spiritspeaker",
     subtitle = "Human",
@@ -2248,7 +2195,6 @@ NS.RegisterNamedMob(50325, {
 
         He was described as a medium and can speak with the dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79868,
@@ -2309,7 +2255,7 @@ NS.RegisterNamedMob(50325, {
 -- === END: 50325 ===
 
 -- === ENTRY: 10737 ===
--- generated: 744029a55bcc
+-- generated: f178bdd641e8
 NS.RegisterNamedMob(10737, {
     name = "Shy-Rotam",
     subtitle = "Frostsaber · Sentinel night elves",
@@ -2326,7 +2272,6 @@ NS.RegisterNamedMob(10737, {
     summary = [=[
         Shy-Rotam is the matriarch of the frostsabers, residing in Winterspring. With Cataclysm, Shy-Rotam became a permanent quest mob instead of a summoned spawn, enabling hunters of a high enough level to tame her at any time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -2364,7 +2309,7 @@ NS.RegisterNamedMob(10737, {
 -- === END: 10737 ===
 
 -- === ENTRY: 10738 ===
--- generated: a776163ebfed
+-- generated: 5ad3b561354d
 NS.RegisterNamedMob(10738, {
     name = "High Chief Winterfall",
     subtitle = "Furbolg · Winterfall tribe",
@@ -2383,7 +2328,6 @@ NS.RegisterNamedMob(10738, {
 
         Killing him awards 40 reputation with Timbermaw Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8364,
@@ -2416,7 +2360,7 @@ NS.RegisterNamedMob(10738, {
 -- === END: 10738 ===
 
 -- === ENTRY: 7443 ===
--- generated: 95ae4c0fbcfc
+-- generated: b900f921b5ec
 NS.RegisterNamedMob(7443, {
     name = "Shardtooth Mauler",
     subtitle = "Gray bear",
@@ -2430,7 +2374,6 @@ NS.RegisterNamedMob(7443, {
         { "Status", "Killable" },
     },
     summary = [=[Shardtooth Maulers are gray bears found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15793,
@@ -2453,7 +2396,7 @@ NS.RegisterNamedMob(7443, {
 -- === END: 7443 ===
 
 -- === ENTRY: 7440 ===
--- generated: 799015e548c1
+-- generated: 2f8cfdeacbef
 NS.RegisterNamedMob(7440, {
     name = "Winterfall Den Watcher",
     subtitle = "Furbolg · Winterfall tribe",
@@ -2470,7 +2413,6 @@ NS.RegisterNamedMob(7440, {
     summary = [=[
         Winterfall Den Watchers are Winterfall furbolg found in Winterfall Village and Timbermaw Post in Winterspring. Killing one awards +20 reputation with Timbermaw Hold until Revered.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17205,
@@ -2510,7 +2452,7 @@ NS.RegisterNamedMob(7440, {
 -- === END: 7440 ===
 
 -- === ENTRY: 7523 ===
--- generated: 7e83a72b74dc
+-- generated: 40e76768e97a
 NS.RegisterNamedMob(7523, {
     name = "Suffering Highborne",
     subtitle = "Wraith · Highborne",
@@ -2527,7 +2469,6 @@ NS.RegisterNamedMob(7523, {
     summary = [=[
         Suffering Highborne are wraiths found at Lake Kel'Theril in Winterspring alongside Anguished Highborne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14868,
@@ -2593,7 +2534,7 @@ NS.RegisterNamedMob("snowy_owl", {
 -- === END: snowy_owl ===
 
 -- === ENTRY: 10741 ===
--- generated: 51a93402ceac
+-- generated: ca7c671e2ce5
 NS.RegisterNamedMob(10741, {
     name = "Sian-Rotam",
     subtitle = "Frostsaber",
@@ -2613,7 +2554,6 @@ NS.RegisterNamedMob(10741, {
 
         When tamed, Sian-Rotam is identical in appearance to Echeyakee.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -2637,7 +2577,7 @@ NS.RegisterNamedMob(10741, {
 -- === END: 10741 ===
 
 -- === ENTRY: 49565 ===
--- generated: f9c21654987b
+-- generated: 11520eb40cf6
 NS.RegisterNamedMob(49565, {
     name = "Snowfrolic Fox",
     subtitle = "Fox",
@@ -2653,7 +2593,6 @@ NS.RegisterNamedMob(49565, {
     summary = [=[
         Snowfrolic Foxes are foxes found in northeastern Winterspring, in the mountains surrounding the Hidden Grove.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75529,
@@ -2667,7 +2606,7 @@ NS.RegisterNamedMob(49565, {
 -- === END: 49565 ===
 
 -- === ENTRY: 51028 ===
--- generated: 59124654cfc5
+-- generated: b414d25f3fea
 NS.RegisterNamedMob(51028, {
     name = "The Deep Tunneler",
     subtitle = "Jormungar",
@@ -2681,7 +2620,6 @@ NS.RegisterNamedMob(51028, {
         { "Status", "Killable" },
     },
     summary = [=[The Deep Tunneler is a rare worm located at the back of the Mazthoril cave in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44477,
@@ -2695,7 +2633,7 @@ NS.RegisterNamedMob(51028, {
 -- === END: 51028 ===
 
 -- === ENTRY: 10806 ===
--- generated: b00a21fe8f6f
+-- generated: 93b7b7ce32ea
 NS.RegisterNamedMob(10806, {
     name = "Ursius",
     subtitle = "Polar bear",
@@ -2712,7 +2650,6 @@ NS.RegisterNamedMob(10806, {
 
         According to Francis Morcott, he is the first to eat chimaera and owlbear in his pack when they hunt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15971,
@@ -2739,7 +2676,7 @@ NS.RegisterNamedMob(10806, {
 -- === END: 10806 ===
 
 -- === ENTRY: 7444 ===
--- generated: 39c21169b10f
+-- generated: 231962612a66
 NS.RegisterNamedMob(7444, {
     name = "Shardtooth Bear",
     subtitle = "Polar bear",
@@ -2753,7 +2690,6 @@ NS.RegisterNamedMob(7444, {
         { "Status", "Killable" },
     },
     summary = [=[Shardtooth Bears are polar bears found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -2776,7 +2712,7 @@ NS.RegisterNamedMob(7444, {
 -- === END: 7444 ===
 
 -- === ENTRY: 7441 ===
--- generated: c30f9f35ac0a
+-- generated: 88730f3a6a27
 NS.RegisterNamedMob(7441, {
     name = "Winterfall Totemic",
     subtitle = "Furbolg",
@@ -2792,7 +2728,6 @@ NS.RegisterNamedMob(7441, {
     summary = [=[
         Winterfall Totemics are furbolgs found in Timbermaw Post in Winterspring. Killing one results in +20 reputation with Timbermaw Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15786,
@@ -2844,7 +2779,7 @@ NS.RegisterNamedMob(7441, {
 -- === END: 7441 ===
 
 -- === ENTRY: 7442 ===
--- generated: f4022f570ddf
+-- generated: 5b556faf7631
 NS.RegisterNamedMob(7442, {
     name = "Winterfall Pathfinder",
     subtitle = "Furbolg · Winterfall tribe",
@@ -2861,7 +2796,6 @@ NS.RegisterNamedMob(7442, {
     summary = [=[
         Winterfall Pathfinders are furbolgs found in Timbermaw Post in Winterspring. Killing one results in +10 reputation with Timbermaw Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16498,
@@ -2909,7 +2843,7 @@ NS.RegisterNamedMob(7442, {
 -- === END: 7442 ===
 
 -- === ENTRY: 7439 ===
--- generated: 55da49a227e1
+-- generated: 1ec7a5767449
 NS.RegisterNamedMob(7439, {
     name = "Winterfall Shaman",
     subtitle = "Furbolg",
@@ -2927,7 +2861,6 @@ NS.RegisterNamedMob(7439, {
 
         Killing Winterfall Shaman will result in +10 reputation with Timbermaw Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11431,
@@ -2977,7 +2910,7 @@ NS.RegisterNamedMob(7439, {
 -- === END: 7439 ===
 
 -- === ENTRY: 10199 ===
--- generated: 85df55ca3957
+-- generated: c60607b7b793
 NS.RegisterNamedMob(10199, {
     name = "Grizzle Snowpaw",
     subtitle = "Furbolg",
@@ -2993,7 +2926,6 @@ NS.RegisterNamedMob(10199, {
     summary = [=[
         Grizzle Snowpaw is a rare furbolg that spawns near High Chief Winterfall in Winterspring. Killing him will reward 100 reputation with Timbermaw Hold, instead of the 20 awarded from regular Winterfall mobs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8364,
@@ -3023,7 +2955,7 @@ NS.RegisterNamedMob(10199, {
 -- === END: 10199 ===
 
 -- === ENTRY: 7438 ===
--- generated: ca9dc59c4cd7
+-- generated: e492d4e0d319
 NS.RegisterNamedMob(7438, {
     name = "Winterfall Ursa",
     subtitle = "Furbolg · Winterfall tribe",
@@ -3040,7 +2972,6 @@ NS.RegisterNamedMob(7438, {
     summary = [=[
         Winterfall Ursas are furbolgs of the Winterfall found in Winterfall Village, to the east of Everlook in Winterspring. The Ursa tend to be near the back of the village. Killing one awards +5 reputation with Timbermaw Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17205,
@@ -3105,7 +3036,7 @@ NS.RegisterNamedMob(48665, {
 -- === END: 48665 ===
 
 -- === ENTRY: 48664 ===
--- generated: 721e0dce74a9
+-- generated: 38b842d55e1f
 NS.RegisterNamedMob(48664, {
     name = "Wretched Spirit",
     subtitle = "Wretched",
@@ -3119,7 +3050,6 @@ NS.RegisterNamedMob(48664, {
         { "Status", "Killable" },
     },
     summary = [=[Wretched Spirits are the ghosts of wretched blood elves located in Lake Kel'Theril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bitter Withdrawal",
@@ -3157,7 +3087,7 @@ NS.RegisterNamedMob(50318, {
 -- === END: 50318 ===
 
 -- === ENTRY: 15623 ===
--- generated: b5bfd8559ece
+-- generated: e38c9b32d546
 NS.RegisterNamedMob(15623, {
     name = "Xandivious",
     subtitle = "Satyr",
@@ -3177,7 +3107,6 @@ NS.RegisterNamedMob(15623, {
 
         This evil demon is responsible for the corruption of the Winterfall furbolg, and thus is likely behind the creation of their Winterfall Firewater.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25818,
@@ -3223,7 +3152,7 @@ NS.RegisterNamedMob(15623, {
 -- === END: 15623 ===
 
 -- === ENTRY: 49217 ===
--- generated: a6984775c3a0
+-- generated: cb5eb07ea6ed
 NS.RegisterNamedMob(49217, {
     name = "Wintervine Lasher",
     subtitle = "Lasher",
@@ -3237,7 +3166,6 @@ NS.RegisterNamedMob(49217, {
         { "Status", "Killable" },
     },
     summary = [=[Wintervine Lashers are lashers found by Lake Kel'Theril in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36604,
@@ -3273,7 +3201,7 @@ NS.RegisterNamedMob(7430, {
 -- === END: 7430 ===
 
 -- === ENTRY: 7456 ===
--- generated: b57316c1e305
+-- generated: 53b62bd54e0b
 NS.RegisterNamedMob(7456, {
     name = "Winterspring Screecher",
     subtitle = "Owl",
@@ -3287,7 +3215,6 @@ NS.RegisterNamedMob(7456, {
         { "Status", "Killable" },
     },
     summary = [=[Winterspring Screechers are owls found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3589,
@@ -3305,7 +3232,7 @@ NS.RegisterNamedMob(7456, {
 -- === END: 7456 ===
 
 -- === ENTRY: 50321 ===
--- generated: 2ede56f62d45
+-- generated: cf37ce97c1fa
 NS.RegisterNamedMob(50321, {
     name = "Xorothian Imp",
     subtitle = "Imp · Burning Legion",
@@ -3320,7 +3247,6 @@ NS.RegisterNamedMob(50321, {
         { "Status", "Killable" },
     },
     summary = [=[Xorothian Imps emerge from portals in Mazthoril, coming most likely from Xoroth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20801,
@@ -3334,7 +3260,7 @@ NS.RegisterNamedMob(50321, {
 -- === END: 50321 ===
 
 -- === ENTRY: 48918 ===
--- generated: 96a0c429458c
+-- generated: 17a0552d2e98
 NS.RegisterNamedMob(48918, {
     name = "Winterhorn Stag",
     subtitle = "Stag",
@@ -3348,7 +3274,6 @@ NS.RegisterNamedMob(48918, {
         { "Status", "Killable" },
     },
     summary = [=[Winterhorn Stags are stags located near Everlook in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81087,
@@ -3367,7 +3292,7 @@ NS.RegisterNamedMob(48918, {
 -- === END: 48918 ===
 
 -- === ENTRY: 7455 ===
--- generated: 7af95d282eb5
+-- generated: d5298b5034d0
 NS.RegisterNamedMob(7455, {
     name = "Winterspring Owl",
     subtitle = "Owl",
@@ -3381,7 +3306,6 @@ NS.RegisterNamedMob(7455, {
         { "Status", "Killable" },
     },
     summary = [=[Winterspring Owls are owls found in Winterspring.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81119,
@@ -3401,7 +3325,7 @@ NS.RegisterNamedMob(7455, {
 -- === END: 7455 ===
 
 -- === ENTRY: 50315 ===
--- generated: a483b084e5c5
+-- generated: ad3538605b5a
 NS.RegisterNamedMob(50315, {
     name = "Xorothian Eredar",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -3416,7 +3340,6 @@ NS.RegisterNamedMob(50315, {
         { "Status", "Killable" },
     },
     summary = [=[Xorothian Eredar emerge from portals in Mazthoril in Winterspring, coming most likely from Xoroth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,

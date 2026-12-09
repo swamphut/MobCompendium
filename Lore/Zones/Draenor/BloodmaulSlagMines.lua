@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 74349 ===
--- generated: 18b6255d1dfb
+-- generated: 047e9388bc76
 NS.RegisterNamedMob(74349, {
     name = "Bloodmaul Magma Binder",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(74349, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaul Magma Binders are ogres located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151558,
@@ -41,7 +40,7 @@ NS.RegisterNamedMob(74349, {
 -- === END: 74349 ===
 
 -- === ENTRY: 75191 ===
--- generated: e3a57f521b87
+-- generated: 916c80a04c74
 NS.RegisterNamedMob(75191, {
     name = "Bloodmaul Slaver",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -56,7 +55,6 @@ NS.RegisterNamedMob(75191, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaul Slavers are ogres located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151990,
@@ -93,7 +91,7 @@ NS.RegisterNamedMob(75191, {
 -- === END: 75191 ===
 
 -- === ENTRY: bloodmaul_enforcer ===
--- generated: c3e8c1f78c0e
+-- generated: c9ca9fddd41c
 NS.RegisterNamedMob("bloodmaul_enforcer", {
     name = "Bloodmaul Enforcer",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -108,7 +106,6 @@ NS.RegisterNamedMob("bloodmaul_enforcer", {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaul Enforcers are ogres located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151415,
@@ -271,7 +268,7 @@ NS.RegisterNamedMob(74475, {
 -- === END: 74475 ===
 
 -- === ENTRY: 75210 ===
--- generated: 9368b92fe587
+-- generated: db7b790f26aa
 NS.RegisterNamedMob(75210, {
     name = "Bloodmaul Warder",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -287,7 +284,6 @@ NS.RegisterNamedMob(75210, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaul Warders are ogres located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -321,7 +317,7 @@ NS.RegisterNamedMob(75210, {
 -- === END: 75210 ===
 
 -- === ENTRY: 81750 ===
--- generated: aa245ecc8d92
+-- generated: e04e6177c23c
 NS.RegisterNamedMob(81750, {
     name = "Bloodmaul Ogron",
     subtitle = "Ogron · alternate Bloodmaul clan",
@@ -336,7 +332,6 @@ NS.RegisterNamedMob(81750, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaul Ogron are ogron located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164582,
@@ -357,7 +352,7 @@ NS.RegisterNamedMob(81750, {
 -- === END: 81750 ===
 
 -- === ENTRY: 74571 ===
--- generated: 79ceba23504e
+-- generated: 32a8e5e86535
 NS.RegisterNamedMob(74571, {
     name = "Calamity",
     subtitle = "Fire elemental",
@@ -371,7 +366,6 @@ NS.RegisterNamedMob(74571, {
         { "Status", "Killable" },
     },
     summary = [=[Calamity is a fire elemental located at the Slag Forge in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149975,
@@ -399,7 +393,7 @@ NS.RegisterNamedMob(74571, {
 -- === END: 74571 ===
 
 -- === ENTRY: 75193 ===
--- generated: 8ad44f6b09ae
+-- generated: bee5a3a2cc29
 NS.RegisterNamedMob(75193, {
     name = "Bloodmaul Overseer",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -415,7 +409,6 @@ NS.RegisterNamedMob(75193, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaul Overseers are ogres located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151697,
@@ -697,7 +690,7 @@ NS.RegisterNamedMob(86222, {
 -- === END: 86222 ===
 
 -- === ENTRY: 74790 ===
--- generated: f182b39eca7a
+-- generated: c762366550d3
 NS.RegisterNamedMob(74790, {
     name = "Gug'rokk",
     subtitle = "Ogre · alternate Bloodmaul clan, alternate Gorian Empire",
@@ -715,7 +708,6 @@ NS.RegisterNamedMob(74790, {
     summary = [=[
         Gug'rokk is an ogre of the alternate Gorian Empire and the final boss in Bloodmaul Slag Mines. He seems to be the leader of the Bloodmaul Slave Traders. Adventurers find him reclining on his throne once they've fought their way through his minions, before engaging him. He is a warlord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Molten Blast",
@@ -857,7 +849,7 @@ NS.RegisterNamedMob(74790, {
 -- === END: 74790 ===
 
 -- === ENTRY: 81767 ===
--- generated: b6abc8a8eef6
+-- generated: 01d23b562630
 NS.RegisterNamedMob(81767, {
     name = "Bloodmaul Flamespeaker",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -872,7 +864,6 @@ NS.RegisterNamedMob(81767, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaul Flamespeakers are ogres located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164616,
@@ -893,7 +884,7 @@ NS.RegisterNamedMob(81767, {
 -- === END: 81767 ===
 
 -- === ENTRY: 75198 ===
--- generated: fc7e6a40dbd5
+-- generated: 657ae86f4c1b
 NS.RegisterNamedMob(75198, {
     name = "Bloodmaul Geomancer (Bloodmaul Slag Mines)",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -908,7 +899,6 @@ NS.RegisterNamedMob(75198, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaul Geomancers are ogres located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164592,
@@ -929,7 +919,7 @@ NS.RegisterNamedMob(75198, {
 -- === END: 75198 ===
 
 -- === ENTRY: 75194 ===
--- generated: 776f5723242e
+-- generated: 4fb04245efe9
 NS.RegisterNamedMob(75194, {
     name = "Gnasher (boar)",
     subtitle = "Boar · alternate Gorian Empire",
@@ -944,7 +934,6 @@ NS.RegisterNamedMob(75194, {
         { "Status", "Killable" },
     },
     summary = [=[Gnasher is a boar located in the Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164624,
@@ -965,7 +954,7 @@ NS.RegisterNamedMob(75194, {
 -- === END: 75194 ===
 
 -- === ENTRY: 75272 ===
--- generated: 5e18d38016af
+-- generated: e394d0a84082
 NS.RegisterNamedMob(75272, {
     name = "Bloodmaul Ogre Mage",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -981,7 +970,6 @@ NS.RegisterNamedMob(75272, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaul Ogre Mages are ogres located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151548,
@@ -1000,7 +988,7 @@ NS.RegisterNamedMob(75272, {
 -- === END: 75272 ===
 
 -- === ENTRY: 75209 ===
--- generated: d23041966daf
+-- generated: 5958ebe218d5
 NS.RegisterNamedMob(75209, {
     name = "Molten Earth Elemental",
     subtitle = "Unbound earth elemental",
@@ -1016,7 +1004,6 @@ NS.RegisterNamedMob(75209, {
     summary = [=[
         Molten Earth Elementals are unbound earth elementals found at the Slag Forge in the Bloodmaul Slag Mines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151720,
@@ -1037,7 +1024,7 @@ NS.RegisterNamedMob(75209, {
 -- === END: 75209 ===
 
 -- === ENTRY: 75211 ===
--- generated: b03be87b6942
+-- generated: 4ef8fcbb73de
 NS.RegisterNamedMob(75211, {
     name = "Magma Lord",
     subtitle = "Fire fury",
@@ -1053,7 +1040,6 @@ NS.RegisterNamedMob(75211, {
     summary = [=[
         The Magma Lord is a fire fury found at the Slag Forge in the Bloodmaul Slag Mines. While fighting it, groups of Searing Embers will continuously spawn from the furnaces in the room to join the fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152427,
@@ -1098,7 +1084,7 @@ NS.RegisterNamedMob(75754, {
 -- === END: 75754 ===
 
 -- === ENTRY: 75820 ===
--- generated: 1addbdc8e58f
+-- generated: 795b62a2025b
 NS.RegisterNamedMob(75820, {
     name = "Vengeful Magma Elemental",
     subtitle = "Lava elemental",
@@ -1112,7 +1098,6 @@ NS.RegisterNamedMob(75820, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Magma Elemental are lava elementals located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151685,
@@ -1138,7 +1123,7 @@ NS.RegisterNamedMob(75820, {
 -- === END: 75820 ===
 
 -- === ENTRY: 74927 ===
--- generated: 3321f5a26386
+-- generated: ab6c7322c843
 NS.RegisterNamedMob(74927, {
     name = "Unstable Slag",
     subtitle = "Slag elemental",
@@ -1152,7 +1137,6 @@ NS.RegisterNamedMob(74927, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Slags are slag elementals summoned by Gug'rokk in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Empowered Flames",
@@ -1249,7 +1233,7 @@ NS.RegisterNamedMob(75786, {
 -- === END: 75786 ===
 
 -- === ENTRY: 74579 ===
--- generated: 3141962cbe49
+-- generated: 8536c9f79861
 NS.RegisterNamedMob(74579, {
     name = "Molten Elemental (Bloodmaul Slag Mines)",
     subtitle = "Unbound fire elemental",
@@ -1263,7 +1247,6 @@ NS.RegisterNamedMob(74579, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Elementals are unbound fire elementals located in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150004,
@@ -1287,7 +1270,7 @@ NS.RegisterNamedMob(74579, {
 -- === END: 74579 ===
 
 -- === ENTRY: 74570 ===
--- generated: a451cb7a08ca
+-- generated: 3ff6c5f4691d
 NS.RegisterNamedMob(74570, {
     name = "Ruination",
     subtitle = "Earth elemental",
@@ -1301,7 +1284,6 @@ NS.RegisterNamedMob(74570, {
         { "Status", "Killable" },
     },
     summary = [=[Ruination is an earth elemental located at the Slag Forge in Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149941,
@@ -1344,7 +1326,7 @@ NS.RegisterNamedMob(75857, {
 -- === END: 75857 ===
 
 -- === ENTRY: 75406 ===
--- generated: f4cde0e77b98
+-- generated: e0c1f00b7f2d
 NS.RegisterNamedMob(75406, {
     name = "Slagna",
     subtitle = "Lava worm",
@@ -1358,7 +1340,6 @@ NS.RegisterNamedMob(75406, {
         { "Status", "Killable" },
     },
     summary = [=[Slagna is a lava worm located in the Bloodmaul Slag Mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152183,
@@ -1374,7 +1355,7 @@ NS.RegisterNamedMob(75406, {
 -- === END: 75406 ===
 
 -- === ENTRY: 75360 ===
--- generated: f2e506877b1c
+-- generated: ae3aa94ff3f0
 NS.RegisterNamedMob(75360, {
     name = "Searing Ember",
     subtitle = "Fire elemental",
@@ -1390,7 +1371,6 @@ NS.RegisterNamedMob(75360, {
     summary = [=[
         Searing Embers are fire elementals found at the Slag Forge in the Bloodmaul Slag Mines. Some of them emerge from furnaces around the room, and will slowly die by themselves. They are also summoned by Vengeful Magma Elementals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152806,

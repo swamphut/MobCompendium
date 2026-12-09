@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: azir ===
--- generated: 6e8610cc393e
+-- generated: b3dcacb061a6
 NS.RegisterNamedMob("azir", {
     name = "Azir",
     subtitle = "Void ethereal · Shadowguard",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob("azir", {
     summary = [=[
         Phase-Thief Azir is a void ethereal found in the Undermine who pursues the Dark Heart from Jastor Gallywix after fixing it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470903,
@@ -178,7 +177,7 @@ NS.RegisterNamedMob(243844, {
 -- === END: 243844 ===
 
 -- === ENTRY: 230966 ===
--- generated: 3fb2b39e6e27
+-- generated: 451073bc803b
 NS.RegisterNamedMob(230966, {
     name = "Shadowlord Al'zar",
     subtitle = "Ethereal · Shadowguard",
@@ -193,7 +192,6 @@ NS.RegisterNamedMob(230966, {
         { "Status", "Deceased (lore), Killable" },
     },
     summary = [=[Shadowlord Al'zar is an ethereal who led the Shadowguard's assault on Tazavesh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232315,
@@ -245,7 +243,7 @@ NS.RegisterNamedMob(245303, {
 -- === END: 245303 ===
 
 -- === ENTRY: 230293 ===
--- generated: 9daf8dc54664
+-- generated: 249ba79c3c4f
 NS.RegisterNamedMob(230293, {
     name = "Dustback Burrower",
     subtitle = "Krolusk",
@@ -260,7 +258,6 @@ NS.RegisterNamedMob(230293, {
         { "Status", "Killable" },
     },
     summary = [=[Dustback Burrowers are krolusks located on K'aresh. Some are followed by Juvenile Dustbacks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456138,
@@ -278,7 +275,7 @@ NS.RegisterNamedMob(230293, {
 -- === END: 230293 ===
 
 -- === ENTRY: 236191 ===
--- generated: 8249e5459ec3
+-- generated: 4993e3a9cc34
 NS.RegisterNamedMob(236191, {
     name = "Crackling Wyrm",
     subtitle = "Mana wyrm",
@@ -292,7 +289,6 @@ NS.RegisterNamedMob(236191, {
         { "Status", "Killable" },
     },
     summary = [=[Crackling Wyrms are mana wyrms located west of the Tempest Fields on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227543,
@@ -335,7 +331,7 @@ NS.RegisterNamedMob(243309, {
 -- === END: 243309 ===
 
 -- === ENTRY: 230546 ===
--- generated: 24c595c5a43f
+-- generated: 1373c783c634
 NS.RegisterNamedMob(230546, {
     name = "Engorged Siltfeaster",
     subtitle = "Devourer",
@@ -349,7 +345,6 @@ NS.RegisterNamedMob(230546, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Siltfeaster is a devourer located in a cave at the Lunnall River on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227249,
@@ -430,7 +425,7 @@ NS.RegisterNamedMob(231024, {
 -- === END: 231024 ===
 
 -- === ENTRY: 241959 ===
--- generated: 372ebb0ad02e
+-- generated: 4e9cacc4f4fe
 NS.RegisterNamedMob(241959, {
     name = "Ekisath the Prideful",
     subtitle = "Voidwalker",
@@ -446,7 +441,6 @@ NS.RegisterNamedMob(241959, {
     summary = [=[
         Ekisath the Prideful is a voidwalker located in Voidscar Cavern on K'aresh during Distilled Darkness.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216093,
@@ -460,7 +454,7 @@ NS.RegisterNamedMob(241959, {
 -- === END: 241959 ===
 
 -- === ENTRY: 234847 ===
--- generated: 4d4daec4b84f
+-- generated: 091f36407a57
 NS.RegisterNamedMob(234847, {
     name = "Oathspeaker Al'joul",
     subtitle = "Ethereal · Wastelanders",
@@ -475,7 +469,6 @@ NS.RegisterNamedMob(234847, {
         { "Status", "Killable" },
     },
     summary = [=[Oathspeaker Al'joul is an ethereal located at North Sufaad on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231540,
@@ -507,7 +500,7 @@ NS.RegisterNamedMob(234847, {
 -- === END: 234847 ===
 
 -- === ENTRY: 230379 ===
--- generated: c2c4c9d31651
+-- generated: ab854b7cc5ef
 NS.RegisterNamedMob(230379, {
     name = "Death Scavenger",
     subtitle = "Razorwing",
@@ -521,7 +514,6 @@ NS.RegisterNamedMob(230379, {
         { "Status", "Killable" },
     },
     summary = [=[Death Scavengers are razorwings located at Eco-Dome: Rhovan on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1243939,
@@ -535,7 +527,7 @@ NS.RegisterNamedMob(230379, {
 -- === END: 230379 ===
 
 -- === ENTRY: 238547 ===
--- generated: e613b69cdb57
+-- generated: 622fc2cb497b
 NS.RegisterNamedMob(238547, {
     name = "Enraged K'arroc Shade",
     subtitle = "K'arroc",
@@ -551,7 +543,6 @@ NS.RegisterNamedMob(238547, {
     summary = [=[
         Enraged K'arroc Shades are k'arrocs that can be found around the Lunnall River on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1243939,
@@ -572,7 +563,7 @@ NS.RegisterNamedMob(238547, {
 -- === END: 238547 ===
 
 -- === ENTRY: 239830 ===
--- generated: 64aadbb86e16
+-- generated: cad191d23236
 NS.RegisterNamedMob(239830, {
     name = "Enraged Slateback Shade",
     subtitle = "Slateback",
@@ -588,7 +579,6 @@ NS.RegisterNamedMob(239830, {
     summary = [=[
         Enraged Slateback Shades are slatebacks located at Castigaar on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231311,
@@ -629,7 +619,7 @@ NS.RegisterNamedMob(243852, {
 -- === END: 243852 ===
 
 -- === ENTRY: 232128 ===
--- generated: 15a7931ac93d
+-- generated: 2361f7b3aa20
 NS.RegisterNamedMob(232128, {
     name = "Ixthar the Unblinking",
     subtitle = "Observer",
@@ -645,7 +635,6 @@ NS.RegisterNamedMob(232128, {
     summary = [=[
         Ixthar the Unblinking is an observer located in Tempest Fields in K'aresh while in the Untethered Space. Ixthar's Favorite Crystal can be found nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231630,
@@ -701,7 +690,7 @@ NS.RegisterNamedMob(243867, {
 -- === END: 243867 ===
 
 -- === ENTRY: 230781 ===
--- generated: 82043b256b01
+-- generated: 70270e754b97
 NS.RegisterNamedMob(230781, {
     name = "Shadow-Captain Lakheesh",
     subtitle = "Ethereal · Shadowguard",
@@ -716,7 +705,6 @@ NS.RegisterNamedMob(230781, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow-Captain Lakheesh is an ethereal who ledresides in the Serrated Peaks in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232778,
@@ -766,7 +754,7 @@ NS.RegisterNamedMob(242712, {
 -- === END: 242712 ===
 
 -- === ENTRY: 232077 ===
--- generated: 3a86dc534b73
+-- generated: 2e7f9cfd1153
 NS.RegisterNamedMob(232077, {
     name = "Korgorath the Ravager",
     subtitle = "Voidcrawler",
@@ -780,7 +768,6 @@ NS.RegisterNamedMob(232077, {
         { "Status", "Killable" },
     },
     summary = [=[Korgorath the Ravager is a voidcrawler located at the Tempest Fields in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1229037,
@@ -806,7 +793,7 @@ NS.RegisterNamedMob(232077, {
 -- === END: 232077 ===
 
 -- === ENTRY: 238540 ===
--- generated: 221aa2b924d8
+-- generated: 2e8d85e89910
 NS.RegisterNamedMob(238540, {
     name = "Grubber",
     subtitle = "Devourer",
@@ -820,7 +807,6 @@ NS.RegisterNamedMob(238540, {
         { "Status", "Killable" },
     },
     summary = [=[Grubber is a devourer located in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1240561,
@@ -928,7 +914,7 @@ NS.RegisterNamedMob(232699, {
 -- === END: 232699 ===
 
 -- === ENTRY: 231167 ===
--- generated: 61d95dbb70bc
+-- generated: 4151a2e05a4b
 NS.RegisterNamedMob(231167, {
     name = "Hollow Reflection",
     subtitle = "Soul",
@@ -944,7 +930,6 @@ NS.RegisterNamedMob(231167, {
     summary = [=[
         Hollow Reflections are souls located in the Ruins of Yaathron on K'aresh. They litter the dunes and are unfortunately lost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239729,
@@ -962,7 +947,7 @@ NS.RegisterNamedMob(231167, {
 -- === END: 231167 ===
 
 -- === ENTRY: 231164 ===
--- generated: 6492bb21b5af
+-- generated: 5b4349274a1b
 NS.RegisterNamedMob(231164, {
     name = "Entropic Soul",
     subtitle = "Soul",
@@ -978,7 +963,6 @@ NS.RegisterNamedMob(231164, {
     summary = [=[
         Entropic Souls are souls located in the Ruins of Yaathron on K'aresh. They litter the dunes and are unfortunately lost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239740,
@@ -998,7 +982,7 @@ NS.RegisterNamedMob(231164, {
 -- === END: 231164 ===
 
 -- === ENTRY: 230365 ===
--- generated: 6ef836016181
+-- generated: 25d8efe8b924
 NS.RegisterNamedMob(230365, {
     name = "Gritshell Krolusk",
     subtitle = "Krolusk",
@@ -1012,7 +996,6 @@ NS.RegisterNamedMob(230365, {
         { "Status", "Killable" },
     },
     summary = [=[Gritshell Krolusks are krolusks located in the desert of the central island of K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1243931,
@@ -1034,7 +1017,7 @@ NS.RegisterNamedMob(230365, {
 -- === END: 230365 ===
 
 -- === ENTRY: 231229 ===
--- generated: 6215cd566cee
+-- generated: 5dd5bc250452
 NS.RegisterNamedMob(231229, {
     name = "Korgoth the Hungerer",
     subtitle = "Devourer",
@@ -1050,7 +1033,6 @@ NS.RegisterNamedMob(231229, {
     summary = [=[
         Korgoth the Hungerer is a devourer that periodically attacks the Oasis on K'aresh. It will only appear once enough other devourers are slain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227249,
@@ -1103,7 +1085,7 @@ NS.RegisterNamedMob(231229, {
 -- === END: 231229 ===
 
 -- === ENTRY: 233578 ===
--- generated: d1422890ffc6
+-- generated: aeb14df51e61
 NS.RegisterNamedMob(233578, {
     name = "Issam the Unraveler",
     subtitle = "Ethereal · Wastelanders",
@@ -1119,7 +1101,6 @@ NS.RegisterNamedMob(233578, {
         { "Status", "Killable" },
     },
     summary = [=[Issam the Unraveler is an ethereal located in Naakroa on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221555,
@@ -1149,7 +1130,7 @@ NS.RegisterNamedMob(233578, {
 -- === END: 233578 ===
 
 -- === ENTRY: 241967 ===
--- generated: bd800057cb3d
+-- generated: 3866762b99e4
 NS.RegisterNamedMob(241967, {
     name = "Levianon the Starved",
     subtitle = "Voidwalker",
@@ -1166,7 +1147,6 @@ NS.RegisterNamedMob(241967, {
     summary = [=[
         Levianon the Starved is a voidwalker located in Voidscar Cavern on K'aresh during Distilled Darkness.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216093,
@@ -1180,7 +1160,7 @@ NS.RegisterNamedMob(241967, {
 -- === END: 241967 ===
 
 -- === ENTRY: 230380 ===
--- generated: 8284a417b4df
+-- generated: ada7393034bb
 NS.RegisterNamedMob(230380, {
     name = "Gore Beak",
     subtitle = "Razorwing",
@@ -1194,7 +1174,6 @@ NS.RegisterNamedMob(230380, {
         { "Status", "Killable" },
     },
     summary = [=[Gore Beak is a razorwing located at Eco-Dome: Rhovan on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358041,
@@ -1224,7 +1203,7 @@ NS.RegisterNamedMob(230380, {
 -- === END: 230380 ===
 
 -- === ENTRY: 242548 ===
--- generated: cd85a7f22e21
+-- generated: eeb13a77f620
 NS.RegisterNamedMob(242548, {
     name = "Lurking Phaseburrower",
     subtitle = "Gyreworm",
@@ -1238,7 +1217,6 @@ NS.RegisterNamedMob(242548, {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Phaseburrowers are gyreworms located on K'aresh. They can only be seen while Phase Diving.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1241278,
@@ -1286,7 +1264,7 @@ NS.RegisterNamedMob(230482, {
 -- === END: 230482 ===
 
 -- === ENTRY: 232182 ===
--- generated: 1fc16ae7d91e
+-- generated: 2e01ec70d125
 NS.RegisterNamedMob(232182, {
     name = "Prototype Mk-V",
     subtitle = "K'areshi automaton · Shadowguard",
@@ -1301,7 +1279,6 @@ NS.RegisterNamedMob(232182, {
         { "Status", "Destroyable" },
     },
     summary = [=[Prototype Mk-V is located in Shadow Point in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1230648,
@@ -1338,7 +1315,7 @@ NS.RegisterNamedMob(232182, {
 -- === END: 232182 ===
 
 -- === ENTRY: 238319 ===
--- generated: 7b9a1bbdd101
+-- generated: f6a1fedcf5c7
 NS.RegisterNamedMob(238319, {
     name = "Reshanor",
     subtitle = "Void dragon",
@@ -1354,7 +1331,6 @@ NS.RegisterNamedMob(238319, {
     summary = [=[
         Reshanor is a void dragon world boss located at Lunnall River in K'aresh. Players are tasked with defeating it in the world quest Reshanor, the Untethered.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1237288,
@@ -1478,7 +1454,7 @@ NS.RegisterNamedMob(238319, {
 -- === END: 238319 ===
 
 -- === ENTRY: 231981 ===
--- generated: 3abdbddce91b
+-- generated: e205ebc53419
 NS.RegisterNamedMob(231981, {
     name = "Maw of the Sands",
     subtitle = "Devourer",
@@ -1492,7 +1468,6 @@ NS.RegisterNamedMob(231981, {
         { "Status", "Killable" },
     },
     summary = [=[Maw of the Sands is a devourer located at the Untethered Space in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227259,
@@ -1556,7 +1531,7 @@ NS.RegisterNamedMob(233700, {
 -- === END: 233700 ===
 
 -- === ENTRY: 246608 ===
--- generated: 02272ea43053
+-- generated: 27977016873c
 NS.RegisterNamedMob(246608, {
     name = "Phase-Lost Creeper",
     subtitle = "Krolusk",
@@ -1570,7 +1545,6 @@ NS.RegisterNamedMob(246608, {
         { "Status", "Killable" },
     },
     summary = [=[Phase-Lost Creepers are krolusks located in Untethered Space in Voidscar Cavern on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227768,
@@ -1593,7 +1567,7 @@ NS.RegisterNamedMob(246608, {
 -- === END: 246608 ===
 
 -- === ENTRY: 245997 ===
--- generated: 8c3bb6ec0215
+-- generated: 835680c60546
 NS.RegisterNamedMob(245997, {
     name = "Malek'ta",
     subtitle = "Cosmic worm",
@@ -1609,7 +1583,6 @@ NS.RegisterNamedMob(245997, {
     summary = [=[
         Malek'ta is a rare cosmic worm that can be found near a destroyed caravan south-east of Eco-Dome: Primus on K'aresh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1242644,
@@ -1641,7 +1614,7 @@ NS.RegisterNamedMob(245997, {
 -- === END: 245997 ===
 
 -- === ENTRY: 237750 ===
--- generated: 195c67d4e83c
+-- generated: 31bff42c9a1b
 NS.RegisterNamedMob(237750, {
     name = "Ramon'ta the Insatiable",
     subtitle = "Cosmic worm",
@@ -1656,7 +1629,6 @@ NS.RegisterNamedMob(237750, {
         { "Status", "Killable" },
     },
     summary = [=[Ramon'ta the Insatiable is a cosmic worm that Leona Darkstrider is in pursuit of.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1242644,
@@ -1688,7 +1660,7 @@ NS.RegisterNamedMob(237750, {
 -- === END: 237750 ===
 
 -- === ENTRY: 232189 ===
--- generated: 508ffe9b4ee4
+-- generated: c8d3a4f5ecbb
 NS.RegisterNamedMob(232189, {
     name = "Revenant of the Wasteland",
     subtitle = "Broker",
@@ -1704,7 +1676,6 @@ NS.RegisterNamedMob(232189, {
     summary = [=[
         Revenant of the Wasteland is a broker located at the Ruins of Yaathron in K'aresh in Untethered Space.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239732,
@@ -1734,7 +1705,7 @@ NS.RegisterNamedMob(232189, {
 -- === END: 232189 ===
 
 -- === ENTRY: 233457 ===
--- generated: ec61d15a3350
+-- generated: 6cecef9ed47b
 NS.RegisterNamedMob(233457, {
     name = "Naakroan Duststalker",
     subtitle = "Ethereal · Wastelanders",
@@ -1749,7 +1720,6 @@ NS.RegisterNamedMob(233457, {
         { "Status", "Killable" },
     },
     summary = [=[Naakroan Duststalkers are ethereals located in Naakroa on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231799,
@@ -1776,7 +1746,7 @@ NS.RegisterNamedMob(233457, {
 -- === END: 233457 ===
 
 -- === ENTRY: 233627 ===
--- generated: 5b5e8f23ffd1
+-- generated: a19327d68e13
 NS.RegisterNamedMob(233627, {
     name = "Naakroan Soulbinder",
     subtitle = "Ethereal · Wastelanders",
@@ -1791,7 +1761,6 @@ NS.RegisterNamedMob(233627, {
         { "Status", "Killable" },
     },
     summary = [=[Naakroan Soulbinders are ethereals located in Naakroa on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231540,
@@ -1823,7 +1792,7 @@ NS.RegisterNamedMob(233627, {
 -- === END: 233627 ===
 
 -- === ENTRY: 233456 ===
--- generated: 67259198050f
+-- generated: 16459b1cee12
 NS.RegisterNamedMob(233456, {
     name = "Naakroan Dunebreaker",
     subtitle = "Ethereal · Wastelanders",
@@ -1838,7 +1807,6 @@ NS.RegisterNamedMob(233456, {
         { "Status", "Killable" },
     },
     summary = [=[Naakroan Dunebreakers are ethereals located in Naakroa on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231849,
@@ -1908,7 +1876,7 @@ NS.RegisterNamedMob(243327, {
 -- === END: 243327 ===
 
 -- === ENTRY: 230274 ===
--- generated: db8331717361
+-- generated: 12a91aefe3c6
 NS.RegisterNamedMob(230274, {
     name = "Parch-Mouth Mauler",
     subtitle = "Devourer",
@@ -1922,7 +1890,6 @@ NS.RegisterNamedMob(230274, {
         { "Status", "Killable" },
     },
     summary = [=[Parch-Mouth Maulers are devourers located at the Lunnall River on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216003,
@@ -1966,7 +1933,7 @@ NS.RegisterNamedMob(230277, {
 -- === END: 230277 ===
 
 -- === ENTRY: 230428 ===
--- generated: 990b7e74ebe8
+-- generated: d3a8c14fc774
 NS.RegisterNamedMob(230428, {
     name = "Prowling Voidwing",
     subtitle = "Void dragon",
@@ -1980,7 +1947,6 @@ NS.RegisterNamedMob(230428, {
         { "Status", "Killable" },
     },
     summary = [=[Prowling Voidwings are void dragons located at the Tempest Fields on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231144,
@@ -2001,7 +1967,7 @@ NS.RegisterNamedMob(230428, {
 -- === END: 230428 ===
 
 -- === ENTRY: 238312 ===
--- generated: 206c25048206
+-- generated: db47da15bb92
 NS.RegisterNamedMob(238312, {
     name = "Phaseblade Bandit",
     subtitle = "Void ethereal · Shadowguard",
@@ -2019,7 +1985,6 @@ NS.RegisterNamedMob(238312, {
     summary = [=[
         Phaseblade Bandits are void ethereals located at Shadow Point on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1230941,
@@ -2042,7 +2007,7 @@ NS.RegisterNamedMob(238312, {
 -- === END: 238312 ===
 
 -- === ENTRY: 232108 ===
--- generated: cbc7f6ed535b
+-- generated: 60aa97d26203
 NS.RegisterNamedMob(232108, {
     name = "Morgil the Netherspawn",
     subtitle = "Creeper",
@@ -2055,7 +2020,6 @@ NS.RegisterNamedMob(232108, {
         { "Status", "Killable" },
     },
     summary = [=[Morgil the Netherspawn is a creeper located at the Serrated Peaks in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227779,
@@ -2082,7 +2046,7 @@ NS.RegisterNamedMob(232108, {
 -- === END: 232108 ===
 
 -- === ENTRY: 232111 ===
--- generated: 893cd472d044
+-- generated: 0f7f14138ef7
 NS.RegisterNamedMob(232111, {
     name = "The Nightreaver",
     subtitle = "Nether ray",
@@ -2098,7 +2062,6 @@ NS.RegisterNamedMob(232111, {
     summary = [=[
         The Nightreaver is a nether ray that flies around east of Eco-Dome: Primus in Untethered Space on K'aresh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231931,
@@ -2125,7 +2088,7 @@ NS.RegisterNamedMob(232111, {
 -- === END: 232111 ===
 
 -- === ENTRY: 231586 ===
--- generated: a688ff0ba6e5
+-- generated: 968d91f10668
 NS.RegisterNamedMob(231586, {
     name = "Shadowguard Bulwark",
     subtitle = "Ethereal · Shadowguard",
@@ -2141,7 +2104,6 @@ NS.RegisterNamedMob(231586, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Bulwarks are ethereals located in Shadow Point in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Null Mantle",
@@ -2163,7 +2125,7 @@ NS.RegisterNamedMob(231586, {
 -- === END: 231586 ===
 
 -- === ENTRY: shadowguard_phaseblade_karesh ===
--- generated: 013796710b71
+-- generated: d24e0f64e6df
 NS.RegisterNamedMob("shadowguard_phaseblade_karesh", {
     name = "Shadowguard Phaseblade (K'aresh)",
     subtitle = "Ethereal · Shadowguard",
@@ -2180,7 +2142,6 @@ NS.RegisterNamedMob("shadowguard_phaseblade_karesh", {
     summary = [=[
         Shadowguard Phaseblades are ethereals located in Shatter Gorge, Shadow Point, and Fracture of Laacuna in K'aresh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1230941,
@@ -2211,7 +2172,7 @@ NS.RegisterNamedMob("shadowguard_phaseblade_karesh", {
 -- === END: shadowguard_phaseblade_karesh ===
 
 -- === ENTRY: shadowguard_adept_karesh ===
--- generated: e4e57f6c5ce8
+-- generated: c12caa4062eb
 NS.RegisterNamedMob("shadowguard_adept_karesh", {
     name = "Shadowguard Adept (K'aresh)",
     subtitle = "Ethereal · Shadowguard",
@@ -2228,7 +2189,6 @@ NS.RegisterNamedMob("shadowguard_adept_karesh", {
     summary = [=[
         Shadowguard Adepts are ethereals located in Shatter Gorge, Fracture of Laacuna, and Shadow Point in K'aresh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221207,
@@ -2249,7 +2209,7 @@ NS.RegisterNamedMob("shadowguard_adept_karesh", {
 -- === END: shadowguard_adept_karesh ===
 
 -- === ENTRY: 231585 ===
--- generated: 2ba25ce85e16
+-- generated: e904f30354af
 NS.RegisterNamedMob(231585, {
     name = "Shadowguard Colossus",
     subtitle = "K'areshi automaton · Shadowguard",
@@ -2264,7 +2224,6 @@ NS.RegisterNamedMob(231585, {
         { "Status", "Destroyable" },
     },
     summary = [=[Shadowguard Colossi are located in Shadow Point in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ethereal Core",
@@ -2295,7 +2254,7 @@ NS.RegisterNamedMob(231585, {
 -- === END: 231585 ===
 
 -- === ENTRY: 239909 ===
--- generated: 663b827b7a52
+-- generated: 448bf8eb29b9
 NS.RegisterNamedMob(239909, {
     name = "Shadowguard Lookout",
     subtitle = "Ethereal · Shadowguard",
@@ -2310,7 +2269,6 @@ NS.RegisterNamedMob(239909, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Lookouts are ethereals located in Shadow Point and Tempest Tract in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221207,
@@ -2332,7 +2290,7 @@ NS.RegisterNamedMob(239909, {
 -- === END: 239909 ===
 
 -- === ENTRY: 231483 ===
--- generated: 64c415a3e811
+-- generated: 68b3b51fa345
 NS.RegisterNamedMob(231483, {
     name = "Shadowguard Mindbender",
     subtitle = "Ethereal · Shadowguard",
@@ -2348,7 +2306,6 @@ NS.RegisterNamedMob(231483, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Mindbenders are ethereals located in Shadow Point: Darkmend in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221207,
@@ -2362,7 +2319,7 @@ NS.RegisterNamedMob(231483, {
 -- === END: 231483 ===
 
 -- === ENTRY: 231484 ===
--- generated: 7db892f8b34b
+-- generated: 51820b3f653f
 NS.RegisterNamedMob(231484, {
     name = "Shadowguard Forgecaster",
     subtitle = "Ethereal · Shadowguard",
@@ -2377,7 +2334,6 @@ NS.RegisterNamedMob(231484, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Forgecasters are ethereals located in Shadow Point: Darkmend in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231882,
@@ -2395,7 +2351,7 @@ NS.RegisterNamedMob(231484, {
 -- === END: 231484 ===
 
 -- === ENTRY: 230963 ===
--- generated: 4fd48f79fcdc
+-- generated: ba067904cd89
 NS.RegisterNamedMob(230963, {
     name = "Shadowguard Duskwalker",
     subtitle = "Ethereal · Shadowguard",
@@ -2411,7 +2367,6 @@ NS.RegisterNamedMob(230963, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Duskwalkers are ethereals attacking Tazavesh in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Null Mantle",
@@ -2433,7 +2388,7 @@ NS.RegisterNamedMob(230963, {
 -- === END: 230963 ===
 
 -- === ENTRY: 230962 ===
--- generated: 8314906cf74e
+-- generated: fe8206702216
 NS.RegisterNamedMob(230962, {
     name = "Shadowguard Darkweaver",
     subtitle = "Ethereal · Shadowguard",
@@ -2449,7 +2404,6 @@ NS.RegisterNamedMob(230962, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Darkweavers are ethereals attacking Tazavesh in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232287,
@@ -2494,7 +2448,7 @@ NS.RegisterNamedMob(232006, {
 -- === END: 232006 ===
 
 -- === ENTRY: 242247 ===
--- generated: 13287ccba727
+-- generated: 54376a444767
 NS.RegisterNamedMob(242247, {
     name = "Scrapdrift Burrower",
     subtitle = "Krolusk",
@@ -2508,7 +2462,6 @@ NS.RegisterNamedMob(242247, {
         { "Status", "Killable" },
     },
     summary = [=[Scrapdrift Burrowers are krolusks located in the Scrapdrift Sands on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456138,
@@ -2522,7 +2475,7 @@ NS.RegisterNamedMob(242247, {
 -- === END: 242247 ===
 
 -- === ENTRY: 238413 ===
--- generated: 32d75cceeefb
+-- generated: 2576c2003b5d
 NS.RegisterNamedMob(238413, {
     name = "Scavenger Worm",
     subtitle = "Devourer",
@@ -2536,7 +2489,6 @@ NS.RegisterNamedMob(238413, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenger Worms are devourers located in the Scrapdrift Sands on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471293,
@@ -2561,7 +2513,7 @@ NS.RegisterNamedMob(238413, {
 -- === END: 238413 ===
 
 -- === ENTRY: 230776 ===
--- generated: 2f5fc23f5c13
+-- generated: 1f921c2ac141
 NS.RegisterNamedMob(230776, {
     name = "Shadowguard Speardancer",
     subtitle = "Void ethereal · Shadowguard",
@@ -2576,7 +2528,6 @@ NS.RegisterNamedMob(230776, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Speardancers are void ethereals located at the Serrated Peaks on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232789,
@@ -2602,7 +2553,7 @@ NS.RegisterNamedMob(230776, {
 -- === END: 230776 ===
 
 -- === ENTRY: 230474 ===
--- generated: 57348a1004fc
+-- generated: 16b905d6759a
 NS.RegisterNamedMob(230474, {
     name = "Shadowguard Riftcaller",
     subtitle = "Void ethereal · Shadowguard",
@@ -2617,7 +2568,6 @@ NS.RegisterNamedMob(230474, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Riftcallers are void ethereals located at the Serrated Peaks on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221402,
@@ -2657,7 +2607,7 @@ NS.RegisterNamedMob(230474, {
 -- === END: 230474 ===
 
 -- === ENTRY: 230984 ===
--- generated: 3dfe8d9e1c07
+-- generated: aeea4e39b38d
 NS.RegisterNamedMob(230984, {
     name = "Soulbinder Sabeel",
     subtitle = "Ethereal · Wastelanders",
@@ -2672,7 +2622,6 @@ NS.RegisterNamedMob(230984, {
         { "Status", "Killable" },
     },
     summary = [=[Soulbinder Sabeel is an ethereal located in North Sufaad on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231540,
@@ -2711,7 +2660,7 @@ NS.RegisterNamedMob(230984, {
 -- === END: 230984 ===
 
 -- === ENTRY: 234858 ===
--- generated: 902722650ba0
+-- generated: e0a0b200f6b7
 NS.RegisterNamedMob(234858, {
     name = "Sand Strider",
     subtitle = "Krolusk",
@@ -2725,7 +2674,6 @@ NS.RegisterNamedMob(234858, {
         { "Status", "Killable" },
     },
     summary = [=[Sand Striders are krolusks located near the Oasis and North Sufaad on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456138,
@@ -2748,7 +2696,7 @@ NS.RegisterNamedMob(234858, {
 -- === END: 234858 ===
 
 -- === ENTRY: 230598 ===
--- generated: 1ac8b3f22e9c
+-- generated: feb92c0961c0
 NS.RegisterNamedMob(230598, {
     name = "Sandbank Hopper",
     subtitle = "Gromit",
@@ -2762,7 +2710,6 @@ NS.RegisterNamedMob(230598, {
         { "Status", "Killable" },
     },
     summary = [=[Sandbank Hoppers are gromits located on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231061,
@@ -2780,7 +2727,7 @@ NS.RegisterNamedMob(230598, {
 -- === END: 230598 ===
 
 -- === ENTRY: 242517 ===
--- generated: 7497305f1438
+-- generated: d76ce3ede367
 NS.RegisterNamedMob(242517, {
     name = "Shadowed Fateshaper",
     subtitle = "Void ethereal · Shadowguard",
@@ -2797,7 +2744,6 @@ NS.RegisterNamedMob(242517, {
     summary = [=[
         Shadowed Fateshapers are void ethereals located on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239906,
@@ -2852,7 +2798,7 @@ NS.RegisterNamedMob(243849, {
 -- === END: 243849 ===
 
 -- === ENTRY: 231588 ===
--- generated: 3db2312b43e8
+-- generated: 72e4a37f8de1
 NS.RegisterNamedMob(231588, {
     name = "Shadowguard Voidcaller",
     subtitle = "Ethereal · Shadowguard",
@@ -2868,7 +2814,6 @@ NS.RegisterNamedMob(231588, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Voidcallers are ethereals located in Shadow Point in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221207,
@@ -2910,7 +2855,7 @@ NS.RegisterNamedMob(243363, {
 -- === END: 243363 ===
 
 -- === ENTRY: shadowguard_voidtamer ===
--- generated: feca28e12e69
+-- generated: 500134f9b8b3
 NS.RegisterNamedMob("shadowguard_voidtamer", {
     name = "Shadowguard Voidtamer",
     subtitle = "Ethereal · Shadowguard",
@@ -2927,7 +2872,6 @@ NS.RegisterNamedMob("shadowguard_voidtamer", {
     summary = [=[
         Shadowguard Voidtamers are ethereals located in Shatter Gorge and Fracture of Laacuna in K'aresh. They also attacked Tazavesh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Umbral Beckoning",
@@ -2959,7 +2903,7 @@ NS.RegisterNamedMob("shadowguard_voidtamer", {
 -- === END: shadowguard_voidtamer ===
 
 -- === ENTRY: 239908 ===
--- generated: 212d7a166941
+-- generated: 04e811944727
 NS.RegisterNamedMob(239908, {
     name = "Shadowguard Surveyor",
     subtitle = "Ethereal · Shadowguard",
@@ -2974,7 +2918,6 @@ NS.RegisterNamedMob(239908, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Surveyors are ethereals located in Tempest Tract and Shadow Point in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221207,
@@ -3008,7 +2951,7 @@ NS.RegisterNamedMob(243310, {
 -- === END: 243310 ===
 
 -- === ENTRY: shadowguard_voidripper ===
--- generated: 5847967e7454
+-- generated: 1bcabed30c76
 NS.RegisterNamedMob("shadowguard_voidripper", {
     name = "Shadowguard Voidripper",
     subtitle = "Ethereal · Shadowguard",
@@ -3023,7 +2966,6 @@ NS.RegisterNamedMob("shadowguard_voidripper", {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Voidrippers are ethereals attacking Tazavesh in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231882,
@@ -3102,7 +3044,7 @@ NS.RegisterNamedMob(233454, {
 -- === END: 233454 ===
 
 -- === ENTRY: 242260 ===
--- generated: 2b195f89a14c
+-- generated: c305ee8b2ac0
 NS.RegisterNamedMob(242260, {
     name = "Toxic Ridgeworm",
     subtitle = "Cosmic worm",
@@ -3118,7 +3060,6 @@ NS.RegisterNamedMob(242260, {
     summary = [=[
         Toxic Ridgeworms are cosmic worms that can be found on the southwestern most island near Eco-Dome: Primus on K'aresh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227799,
@@ -3134,7 +3075,7 @@ NS.RegisterNamedMob(242260, {
 -- === END: 242260 ===
 
 -- === ENTRY: 230906 ===
--- generated: a7e1c3335c47
+-- generated: d9002dfad917
 NS.RegisterNamedMob(230906, {
     name = "Siltwing Hunter",
     subtitle = "Nether ray",
@@ -3151,7 +3092,6 @@ NS.RegisterNamedMob(230906, {
     summary = [=[
         Siltwing Hunters are nether rays that can be found on the southwestern most island near Eco-Dome: Primus on K'aresh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1243931,
@@ -3165,7 +3105,7 @@ NS.RegisterNamedMob(230906, {
 -- === END: 230906 ===
 
 -- === ENTRY: 230777 ===
--- generated: 0c8ec4c45306
+-- generated: 20cfe83917db
 NS.RegisterNamedMob(230777, {
     name = "Shadowguard Voidblade",
     subtitle = "Void ethereal · Shadowguard",
@@ -3180,7 +3120,6 @@ NS.RegisterNamedMob(230777, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Voidblades are void ethereals located at the Serrated Peaks on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231882,
@@ -3221,7 +3160,7 @@ NS.RegisterNamedMob(243335, {
 -- === END: 243335 ===
 
 -- === ENTRY: 230352 ===
--- generated: b29e073fa1cf
+-- generated: df3a6e515f2d
 NS.RegisterNamedMob(230352, {
     name = "Sufaadi Bladetamer",
     subtitle = "Ethereal · Wastelanders",
@@ -3236,7 +3175,6 @@ NS.RegisterNamedMob(230352, {
         { "Status", "Killable" },
     },
     summary = [=[Sufaadi Bladetamers are ethereals located in North Sufaad on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470902,
@@ -3261,7 +3199,7 @@ NS.RegisterNamedMob(230352, {
 -- === END: 230352 ===
 
 -- === ENTRY: 230354 ===
--- generated: 27caf2114c5f
+-- generated: afeceb343892
 NS.RegisterNamedMob(230354, {
     name = "Sufaadi Soulbinder",
     subtitle = "Ethereal · Wastelanders",
@@ -3276,7 +3214,6 @@ NS.RegisterNamedMob(230354, {
         { "Status", "Killable" },
     },
     summary = [=[Sufaadi Soulbinders are ethereals located in North Sufaad on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231540,
@@ -3321,7 +3258,7 @@ NS.RegisterNamedMob(243324, {
 -- === END: 243324 ===
 
 -- === ENTRY: 238520 ===
--- generated: f1e0eb0b6725
+-- generated: 67030329d7f6
 NS.RegisterNamedMob(238520, {
     name = "Imperator Taz'rin",
     subtitle = "Void ethereal · Shadowguard",
@@ -3336,7 +3273,6 @@ NS.RegisterNamedMob(238520, {
         { "Status", "Killable" },
     },
     summary = [=[Imperator Taz'rin is a void ethereal located in Shadow Point: Darkmend on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232315,
@@ -3361,7 +3297,7 @@ NS.RegisterNamedMob(238520, {
 -- === END: 238520 ===
 
 -- === ENTRY: 231692 ===
--- generated: 657fb50fdf3f
+-- generated: 2009be9537b7
 NS.RegisterNamedMob(231692, {
     name = "Sufaadi Headhunter",
     subtitle = "Ethereal · Wastelanders",
@@ -3379,7 +3315,6 @@ NS.RegisterNamedMob(231692, {
     summary = [=[
         Sufaadi Headhunters are ethereals that wander North Sufaad on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231799,
@@ -3433,7 +3368,7 @@ NS.RegisterNamedMob(231692, {
 -- === END: 231692 ===
 
 -- === ENTRY: 231689 ===
--- generated: b2acdd282aba
+-- generated: ff4b63be6bd9
 NS.RegisterNamedMob(231689, {
     name = "Sufaadi Enforcer",
     subtitle = "Ethereal · Wastelanders",
@@ -3451,7 +3386,6 @@ NS.RegisterNamedMob(231689, {
     summary = [=[
         Sufaadi Enforcers are ethereals that wander North Sufaad on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231799,
@@ -3494,7 +3428,7 @@ NS.RegisterNamedMob(231689, {
 -- === END: 231689 ===
 
 -- === ENTRY: 232129 ===
--- generated: d49157118106
+-- generated: 378bdf892fd7
 NS.RegisterNamedMob(232129, {
     name = "Shadowhowl",
     subtitle = "Void hound",
@@ -3508,7 +3442,6 @@ NS.RegisterNamedMob(232129, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowhowl is a void hound located at the Serrated Peaks in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231287,
@@ -3575,7 +3508,7 @@ NS.RegisterNamedMob(243851, {
 -- === END: 243851 ===
 
 -- === ENTRY: 241537 ===
--- generated: c2fda719367c
+-- generated: 3a0b3a819071
 NS.RegisterNamedMob(241537, {
     name = "Void Tempest",
     subtitle = "K'aresh elemental",
@@ -3589,7 +3522,6 @@ NS.RegisterNamedMob(241537, {
         { "Status", "Killable" },
     },
     summary = [=[Void Tempests are K'aresh elementals located in Fracture of Laacuna in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Charged",
@@ -3614,7 +3546,7 @@ NS.RegisterNamedMob(241537, {
 -- === END: 241537 ===
 
 -- === ENTRY: 242351 ===
--- generated: d3543f63830d
+-- generated: af00d457a3a9
 NS.RegisterNamedMob(242351, {
     name = "Void-Altered Ray",
     subtitle = "Mana ray",
@@ -3628,7 +3560,6 @@ NS.RegisterNamedMob(242351, {
         { "Status", "Killable" },
     },
     summary = [=[Void-Altered Rays are mana rays flying around Shadow Point in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231360,
@@ -3662,7 +3593,7 @@ NS.RegisterNamedMob(242349, {
 -- === END: 242349 ===
 
 -- === ENTRY: 242352 ===
--- generated: f399baa90833
+-- generated: bbb0e277683e
 NS.RegisterNamedMob(242352, {
     name = "Void-Altered Stinger",
     subtitle = "Mana ray",
@@ -3676,7 +3607,6 @@ NS.RegisterNamedMob(242352, {
         { "Status", "Killable" },
     },
     summary = [=[Void-Altered Stingers are mana rays flying around Shadow Point in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1234558,
@@ -3703,7 +3633,7 @@ NS.RegisterNamedMob(242352, {
 -- === END: 242352 ===
 
 -- === ENTRY: 232195 ===
--- generated: 67769522d9ca
+-- generated: db5949a8e2d1
 NS.RegisterNamedMob(232195, {
     name = "Urmag",
     subtitle = "Krolusk",
@@ -3717,7 +3647,6 @@ NS.RegisterNamedMob(232195, {
         { "Status", "Killable" },
     },
     summary = [=[Urmag is a krolusk located at the Eco-Dome: Rhovan in K'aresh in Untethered Space.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369828,
@@ -3771,7 +3700,7 @@ NS.RegisterNamedMob(234380, {
 -- === END: 234380 ===
 
 -- === ENTRY: void_terror_karesh ===
--- generated: 3710dfc85b71
+-- generated: b587b999a5ed
 NS.RegisterNamedMob("void_terror_karesh", {
     name = "Void Terror (K'aresh)",
     subtitle = "Void hound",
@@ -3785,7 +3714,6 @@ NS.RegisterNamedMob("void_terror_karesh", {
         { "Status", "Killable" },
     },
     summary = [=[Void Terrors are void hounds located at the Tempest Fields on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231477,
@@ -3803,7 +3731,7 @@ NS.RegisterNamedMob("void_terror_karesh", {
 -- === END: void_terror_karesh ===
 
 -- === ENTRY: 230426 ===
--- generated: 477c4b00b0c1
+-- generated: b42fd8440fd1
 NS.RegisterNamedMob(230426, {
     name = "Unreal Observer",
     subtitle = "Observer",
@@ -3818,7 +3746,6 @@ NS.RegisterNamedMob(230426, {
         { "Status", "Killable" },
     },
     summary = [=[Unreal Observers are observers located at the Tempest Fields on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227962,
@@ -3841,7 +3768,7 @@ NS.RegisterNamedMob(230426, {
 -- === END: 230426 ===
 
 -- === ENTRY: 230429 ===
--- generated: e2eda15a3666
+-- generated: 5e1752ce7abe
 NS.RegisterNamedMob(230429, {
     name = "Voidglass Swooper",
     subtitle = "Nether ray",
@@ -3855,7 +3782,6 @@ NS.RegisterNamedMob(230429, {
         { "Status", "Killable" },
     },
     summary = [=[Voidglass Swoopers are nether rays located at the Tempest Fields on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1243931,
@@ -3889,7 +3815,7 @@ NS.RegisterNamedMob(230387, {
 -- === END: 230387 ===
 
 -- === ENTRY: 230377 ===
--- generated: 5fa4fd84431f
+-- generated: b3e88989df35
 NS.RegisterNamedMob(230377, {
     name = "Void-touched Hopper",
     subtitle = "Gromit",
@@ -3903,7 +3829,6 @@ NS.RegisterNamedMob(230377, {
         { "Status", "Killable" },
     },
     summary = [=[Void-touched Hoppers are gromits located at Eco-Dome: Rhovan on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231061,
@@ -3921,7 +3846,7 @@ NS.RegisterNamedMob(230377, {
 -- === END: 230377 ===
 
 -- === ENTRY: 234894 ===
--- generated: e0bd13a1d750
+-- generated: b671bbbd1094
 NS.RegisterNamedMob(234894, {
     name = "Untethered Lasher",
     subtitle = "Ethereal",
@@ -3937,7 +3862,6 @@ NS.RegisterNamedMob(234894, {
     summary = [=[
         Untethered Lashers are ethereals located around North Sufaad on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239729,
@@ -3958,7 +3882,7 @@ NS.RegisterNamedMob(234894, {
 -- === END: 234894 ===
 
 -- === ENTRY: 234897 ===
--- generated: f45cf919542b
+-- generated: 7cce4baa5107
 NS.RegisterNamedMob(234897, {
     name = "Untethered Voidshade",
     subtitle = "Void ethereal",
@@ -3974,7 +3898,6 @@ NS.RegisterNamedMob(234897, {
     summary = [=[
         Untethered Voidshades are void ethereals located around North Sufaad on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239729,
@@ -4007,7 +3930,7 @@ NS.RegisterNamedMob(234897, {
 -- === END: 234897 ===
 
 -- === ENTRY: 234896 ===
--- generated: 167cdde62cfe
+-- generated: 29259b67b72f
 NS.RegisterNamedMob(234896, {
     name = "Untethered Spellweaver",
     subtitle = "Ethereal",
@@ -4023,7 +3946,6 @@ NS.RegisterNamedMob(234896, {
     summary = [=[
         Untethered Spellweavers are ethereals located around North Sufaad on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227029,
@@ -4056,7 +3978,7 @@ NS.RegisterNamedMob(234896, {
 -- === END: 234896 ===
 
 -- === ENTRY: 242525 ===
--- generated: 4054bb8ba269
+-- generated: c771bd177e45
 NS.RegisterNamedMob(242525, {
     name = "Untethered Rampager",
     subtitle = "Devourer",
@@ -4070,7 +3992,6 @@ NS.RegisterNamedMob(242525, {
         { "Status", "Killable" },
     },
     summary = [=[Untethered Rampagers are devourers located on K'aresh. They can only be seen while Phase Diving.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1240060,
@@ -4100,7 +4021,7 @@ NS.RegisterNamedMob(242525, {
 -- === END: 242525 ===
 
 -- === ENTRY: 243044 ===
--- generated: bf0a7c6d2973
+-- generated: 16d46bf124d6
 NS.RegisterNamedMob(243044, {
     name = "Unraveled Energy Broker",
     subtitle = "Broker",
@@ -4114,7 +4035,6 @@ NS.RegisterNamedMob(243044, {
         { "Status", "Killable" },
     },
     summary = [=[Unraveled Energy Brokers are brokers located on K'aresh. They can only be seen while Phase Diving.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1231309,
@@ -4135,7 +4055,7 @@ NS.RegisterNamedMob(243044, {
 -- === END: 243044 ===
 
 -- === ENTRY: 242535 ===
--- generated: f1b9e1483c1e
+-- generated: a03b2eb962de
 NS.RegisterNamedMob(242535, {
     name = "Untethered Swarmer",
     subtitle = "Voidscythe",
@@ -4149,7 +4069,6 @@ NS.RegisterNamedMob(242535, {
         { "Status", "Killable" },
     },
     summary = [=[Untethered Swarmers are voidscythes located on K'aresh. They can only be seen while Phase Diving.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1241596,
@@ -4221,7 +4140,7 @@ NS.RegisterNamedMob(243339, {
 -- === END: 243339 ===
 
 -- === ENTRY: 232199 ===
--- generated: 18b7ace0ce01
+-- generated: f35ac6724eb6
 NS.RegisterNamedMob(232199, {
     name = "Xarran the Binder",
     subtitle = "Ethereal",
@@ -4235,7 +4154,6 @@ NS.RegisterNamedMob(232199, {
         { "Status", "Killable" },
     },
     summary = [=[Xarran the Binder is an ethereal located at Lunnall River in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1228117,
@@ -4260,7 +4178,7 @@ NS.RegisterNamedMob(232199, {
 -- === END: 232199 ===
 
 -- === ENTRY: 230644 ===
--- generated: f17d21646b6f
+-- generated: 4e9243fee5da
 NS.RegisterNamedMob(230644, {
     name = "Zagithav",
     subtitle = "Shadow elemental",
@@ -4274,7 +4192,6 @@ NS.RegisterNamedMob(230644, {
         { "Status", "Killable" },
     },
     summary = [=[Zagithav is a shadow elemental who resides in the Castigaar in K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1234939,
@@ -4310,7 +4227,7 @@ NS.RegisterNamedMob(230644, {
 -- === END: 230644 ===
 
 -- === ENTRY: 230985 ===
--- generated: 46dffc8bebb9
+-- generated: 2f9d4a43ac41
 NS.RegisterNamedMob(230985, {
     name = "Duelist Xaheen",
     subtitle = "Ethereal · Wastelanders",
@@ -4325,7 +4242,6 @@ NS.RegisterNamedMob(230985, {
         { "Status", "Killable" },
     },
     summary = [=[Duelist Xaheen is an ethereal located in North Sufaad on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1236251,

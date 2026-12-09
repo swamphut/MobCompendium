@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 12220 ===
--- generated: 760d7d00897a
+-- generated: 9239392b1083
 NS.RegisterNamedMob(12220, {
     name = "Constrictor Vine",
     subtitle = "Lasher",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(12220, {
         { "Status", "Killable" },
     },
     summary = [=[Constrictor Vines are lashers found in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11922,
@@ -38,7 +37,7 @@ NS.RegisterNamedMob(12220, {
 -- === END: 12220 ===
 
 -- === ENTRY: 13601 ===
--- generated: cbc35338c10a
+-- generated: 541c4ee5c320
 NS.RegisterNamedMob(13601, {
     name = "Tinkerer Gizlock",
     subtitle = "Goblin",
@@ -54,7 +53,6 @@ NS.RegisterNamedMob(13601, {
     summary = [=[
         Tinkerer Gizlock is an elite goblin mini-boss that can be found in the Wicked Grotto wing of Maraudon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16100,
@@ -95,7 +93,7 @@ NS.RegisterNamedMob(13601, {
 -- === END: 13601 ===
 
 -- === ENTRY: 12223 ===
--- generated: bd144a2c5806
+-- generated: 9dd02a8bba23
 NS.RegisterNamedMob(12223, {
     name = "Cavern Lurker",
     subtitle = "Bog beast",
@@ -109,7 +107,6 @@ NS.RegisterNamedMob(12223, {
         { "Status", "Killable" },
     },
     summary = [=[Cavern Lurkers are bog beasts located in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11428,
@@ -123,7 +120,7 @@ NS.RegisterNamedMob(12223, {
 -- === END: 12223 ===
 
 -- === ENTRY: 12225 ===
--- generated: 489629eb33a9
+-- generated: bf4a419d9f7f
 NS.RegisterNamedMob(12225, {
     name = "Celebras",
     subtitle = "Keeper of the Grove",
@@ -144,7 +141,6 @@ NS.RegisterNamedMob(12225, {
 
         Once he is killed by the adventurers of the Alliance and Horde, he is redeemed and appears as Celebras the Redeemed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrupt Force of Nature",
@@ -253,7 +249,7 @@ NS.RegisterNamedMob(12225, {
 -- === END: 12225 ===
 
 -- === ENTRY: 13141 ===
--- generated: f2087da6794a
+-- generated: c83ad280f080
 NS.RegisterNamedMob(13141, {
     name = "Deeprot Stomper",
     subtitle = "Treant",
@@ -266,7 +262,6 @@ NS.RegisterNamedMob(13141, {
         { "Location", "Maraudon" },
     },
     summary = [=[Deeprot Stompers are treants found in the Wicked Grotto wing of Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13446,
@@ -285,7 +280,7 @@ NS.RegisterNamedMob(13141, {
 -- === END: 13141 ===
 
 -- === ENTRY: 12237 ===
--- generated: a5beb76e56da
+-- generated: 5e4af919437a
 NS.RegisterNamedMob(12237, {
     name = "Meshlok the Harvester",
     subtitle = "Bog beast",
@@ -301,7 +296,6 @@ NS.RegisterNamedMob(12237, {
     summary = [=[
         Meshlok the Harvester is an elite rare mob bog beast found in Maraudon. He is found at the end of the purple section, near where it converges with the orange section at the Poison Falls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13446,
@@ -359,7 +353,7 @@ NS.RegisterNamedMob(13743, {
 -- === END: 13743 ===
 
 -- === ENTRY: 12221 ===
--- generated: 441ef00d0c3f
+-- generated: 18779db999bb
 NS.RegisterNamedMob(12221, {
     name = "Noxious Slime",
     subtitle = "Ooze",
@@ -373,7 +367,6 @@ NS.RegisterNamedMob(12221, {
         { "Status", "Killable" },
     },
     summary = [=[Noxious Slimes are elite oozes found in Poison Falls in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21070,
@@ -391,7 +384,7 @@ NS.RegisterNamedMob(12221, {
 -- === END: 12221 ===
 
 -- === ENTRY: 12203 ===
--- generated: fa98f9881d20
+-- generated: cf76c31e04ea
 NS.RegisterNamedMob(12203, {
     name = "Landslide (mountain giant)",
     subtitle = "Mountain giant",
@@ -405,7 +398,6 @@ NS.RegisterNamedMob(12203, {
         { "Status", "Killable" },
     },
     summary = [=[Landslide is an elite mountain giant boss found in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18670,
@@ -447,7 +439,7 @@ NS.RegisterNamedMob(12203, {
 -- === END: 12203 ===
 
 -- === ENTRY: 13282 ===
--- generated: 1d3c0e32fc5a
+-- generated: 89ce43d3d33c
 NS.RegisterNamedMob(13282, {
     name = "Noxxion",
     subtitle = "Water elemental",
@@ -463,7 +455,6 @@ NS.RegisterNamedMob(13282, {
     summary = [=[
         Noxxion is a water elemental boss in Maraudon. It is a living symbol of Maraudon's corruption, created by Lord Vyletongue.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21687,
@@ -534,7 +525,7 @@ NS.RegisterNamedMob(11789, {
 -- === END: 11789 ===
 
 -- === ENTRY: 12219 ===
--- generated: 5564d0358c7e
+-- generated: ab8cc5e112e2
 NS.RegisterNamedMob(12219, {
     name = "Barbed Lasher",
     subtitle = "Lasher",
@@ -548,7 +539,6 @@ NS.RegisterNamedMob(12219, {
         { "Status", "Killable" },
     },
     summary = [=[Barbed Lashers are lashers found in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21749,
@@ -596,7 +586,7 @@ NS.RegisterNamedMob(12222, {
 -- === END: 12222 ===
 
 -- === ENTRY: 11793 ===
--- generated: 9deae7fd9c3d
+-- generated: c45e00628fad
 NS.RegisterNamedMob(11793, {
     name = "Celebrian Dryad",
     subtitle = "Dryad",
@@ -612,7 +602,6 @@ NS.RegisterNamedMob(11793, {
     summary = [=[
         Celebrian Dryads are elite corrupted dryads in the service of Celebras, located in the Poison Falls in Maraudon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17201,
@@ -644,7 +633,7 @@ NS.RegisterNamedMob(11793, {
 -- === END: 11793 ===
 
 -- === ENTRY: 12216 ===
--- generated: da335abd0ca1
+-- generated: 6a76ce972019
 NS.RegisterNamedMob(12216, {
     name = "Poison Sprite",
     subtitle = "Grell",
@@ -658,7 +647,6 @@ NS.RegisterNamedMob(12216, {
         { "Status", "Killable" },
     },
     summary = [=[Poison Sprites are grells that can be found in the Wicked Grotto wing of Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -678,7 +666,7 @@ NS.RegisterNamedMob(12216, {
 -- === END: 12216 ===
 
 -- === ENTRY: 13142 ===
--- generated: 96f2ebae1a71
+-- generated: 8a3effe994ee
 NS.RegisterNamedMob(13142, {
     name = "Deeprot Tangler",
     subtitle = "Treant",
@@ -692,7 +680,6 @@ NS.RegisterNamedMob(13142, {
         { "Status", "Killable" },
     },
     summary = [=[Deeprot Tanglers are treants found in the Wicked Grotto wing of Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21331,
@@ -715,7 +702,7 @@ NS.RegisterNamedMob(13142, {
 -- === END: 13142 ===
 
 -- === ENTRY: 12224 ===
--- generated: f6e9fa839d7c
+-- generated: adc59f3bbb31
 NS.RegisterNamedMob(12224, {
     name = "Cavern Shambler",
     subtitle = "Bog beast",
@@ -728,7 +715,6 @@ NS.RegisterNamedMob(12224, {
         { "Location", "Maraudon" },
     },
     summary = [=[Cavern Shamblers are bog beasts located in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Knockdown",
@@ -747,7 +733,7 @@ NS.RegisterNamedMob(12224, {
 -- === END: 12224 ===
 
 -- === ENTRY: 12217 ===
--- generated: 37e175815178
+-- generated: bcc89de06578
 NS.RegisterNamedMob(12217, {
     name = "Corruptor",
     subtitle = "Grell",
@@ -761,7 +747,6 @@ NS.RegisterNamedMob(12217, {
         { "Status", "Killable" },
     },
     summary = [=[Corruptors are grells found in the Wicked Grotto wing of Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21068,
@@ -780,7 +765,7 @@ NS.RegisterNamedMob(12217, {
 -- === END: 12217 ===
 
 -- === ENTRY: 13533 ===
--- generated: 6205c7b1356e
+-- generated: a619f331ac4e
 NS.RegisterNamedMob(13533, {
     name = "Spewed Larva",
     subtitle = "Larva",
@@ -797,7 +782,6 @@ NS.RegisterNamedMob(13533, {
 
         These larvae will travel down into the Noxious Hollow and disappear once they reach the pool where Noxxion stands. When this happens, or when the Spewed Larva is killed, a new larva will immediately be birthed from the larva spewer unless the larva spewer is destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5413,
@@ -811,7 +795,7 @@ NS.RegisterNamedMob(13533, {
 -- === END: 13533 ===
 
 -- === ENTRY: 11794 ===
--- generated: 418c75b9a6ef
+-- generated: bbb1d121faf1
 NS.RegisterNamedMob(11794, {
     name = "Sister of Celebras",
     subtitle = "Dryad",
@@ -825,7 +809,6 @@ NS.RegisterNamedMob(11794, {
         { "Status", "Killable" },
     },
     summary = [=[Sisters of Celebras are corrupted dryads located in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14516,
@@ -844,7 +827,7 @@ NS.RegisterNamedMob(11794, {
 -- === END: 11794 ===
 
 -- === ENTRY: 13596 ===
--- generated: f1ff5115e9f2
+-- generated: 93df62d6967f
 NS.RegisterNamedMob(13596, {
     name = "Rotgrip",
     subtitle = "Crocolisk",
@@ -862,7 +845,6 @@ NS.RegisterNamedMob(13596, {
 
         Rotgrip is a giant crocolisk boss that lives in the waters below Zaetar's Grave in Maraudon. Usually this mini-boss is done after Princess Theradras by jumping off the bridge that leads to her island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7938,
@@ -889,7 +871,7 @@ NS.RegisterNamedMob(13596, {
 -- === END: 13596 ===
 
 -- === ENTRY: 12201 ===
--- generated: 7302d68e004b
+-- generated: 77e148231b0a
 NS.RegisterNamedMob(12201, {
     name = "Princess Theradras (tactics)",
     subtitle = "Earth elemental",
@@ -903,7 +885,6 @@ NS.RegisterNamedMob(12201, {
         { "Status", "Killable" },
     },
     summary = [=[Princess Theradras is the final boss in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21832,
@@ -959,7 +940,7 @@ NS.RegisterNamedMob(12201, {
 -- === END: 12201 ===
 
 -- === ENTRY: 12207 ===
--- generated: 04ef2c7c7c39
+-- generated: fba3ac456403
 NS.RegisterNamedMob(12207, {
     name = "Thessala Hydra",
     subtitle = "Hydra",
@@ -973,7 +954,6 @@ NS.RegisterNamedMob(12207, {
         { "Status", "Killable" },
     },
     summary = [=[Thessala Hydras are hydras found near Earth Song Falls in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21790,
@@ -997,7 +977,7 @@ NS.RegisterNamedMob(12207, {
 -- === END: 12207 ===
 
 -- === ENTRY: 11783 ===
--- generated: 56bf8d512e33
+-- generated: dcd32282dee5
 NS.RegisterNamedMob(11783, {
     name = "Theradrim Shardling",
     subtitle = "Earth elemental",
@@ -1013,7 +993,6 @@ NS.RegisterNamedMob(11783, {
     summary = [=[
         Theradrim Shardlings are earth elementals located in Maraudon where they can be found patrolling along with Theradrim Guardians.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13584,
@@ -1027,7 +1006,7 @@ NS.RegisterNamedMob(11783, {
 -- === END: 11783 ===
 
 -- === ENTRY: 13323 ===
--- generated: d61220369525
+-- generated: b648723a06b7
 NS.RegisterNamedMob(13323, {
     name = "Subterranean Diemetradon",
     subtitle = "Diemetradon",
@@ -1041,7 +1020,6 @@ NS.RegisterNamedMob(13323, {
         { "Status", "Killable" },
     },
     summary = [=[Subterranean Diemetradons are diemetradons found in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8281,
@@ -1055,7 +1033,7 @@ NS.RegisterNamedMob(13323, {
 -- === END: 13323 ===
 
 -- === ENTRY: 12218 ===
--- generated: 8c77d8e4de06
+-- generated: 8ca508d8befd
 NS.RegisterNamedMob(12218, {
     name = "Vile Larva",
     subtitle = "Larva",
@@ -1071,7 +1049,6 @@ NS.RegisterNamedMob(12218, {
     summary = [=[
         Vile Larvae are larvae spawned from the "larva spewer" found in Maraudon. Unlike Spewed Larvae, they are not rebirthed from the larva spewer after being killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21069,
@@ -1111,7 +1088,7 @@ NS.RegisterNamedMob(13599, {
 -- === END: 13599 ===
 
 -- === ENTRY: 12258 ===
--- generated: 55dfa73067a7
+-- generated: becbf9e463dc
 NS.RegisterNamedMob(12258, {
     name = "Razorlash",
     subtitle = "Lasher",
@@ -1125,7 +1102,6 @@ NS.RegisterNamedMob(12258, {
         { "Status", "Killable" },
     },
     summary = [=[Razorlash is an elite lasher boss located in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Puncture",
@@ -1164,7 +1140,7 @@ NS.RegisterNamedMob(12258, {
 -- === END: 12258 ===
 
 -- === ENTRY: 12236 ===
--- generated: 82cba8cef3d7
+-- generated: 54baa44c3b5b
 NS.RegisterNamedMob(12236, {
     name = "Lord Vyletongue",
     subtitle = "Satyr · Putridus, Burning Legion",
@@ -1181,7 +1157,6 @@ NS.RegisterNamedMob(12236, {
     summary = [=[
         Lord Vyletongue is head of the Putridus clan of satyrs. He has corrupted parts of Maraudon, stunting the growth of many of the plants inside. He also created the elemental Noxxion and Razorlash.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16100,
@@ -1224,7 +1199,7 @@ NS.RegisterNamedMob(12236, {
 -- === END: 12236 ===
 
 -- === ENTRY: 11792 ===
--- generated: a4909343602a
+-- generated: 67b0266a76f6
 NS.RegisterNamedMob(11792, {
     name = "Putridus Shadowstalker",
     subtitle = "Satyr · Putridus",
@@ -1239,7 +1214,6 @@ NS.RegisterNamedMob(11792, {
         { "Status", "Killable" },
     },
     summary = [=[Putridus Shadowstalkers are satyrs found in the Wicked Grotto wing of Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15087,
@@ -1268,7 +1242,7 @@ NS.RegisterNamedMob(11792, {
 -- === END: 11792 ===
 
 -- === ENTRY: 11784 ===
--- generated: 3b01275f9f7e
+-- generated: 6b61a999b65a
 NS.RegisterNamedMob(11784, {
     name = "Theradrim Guardian",
     subtitle = "Earth elemental",
@@ -1282,7 +1256,6 @@ NS.RegisterNamedMob(11784, {
         { "Status", "Killable" },
     },
     summary = [=[Theradrim Guardians are earth elementals located in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16790,
@@ -1303,7 +1276,7 @@ NS.RegisterNamedMob(11784, {
 -- === END: 11784 ===
 
 -- === ENTRY: 11791 ===
--- generated: 929f1a5a6e69
+-- generated: d412c3b96320
 NS.RegisterNamedMob(11791, {
     name = "Putridus Trickster",
     subtitle = "Satyr · Putridus",
@@ -1318,7 +1291,6 @@ NS.RegisterNamedMob(11791, {
         { "Status", "Killable" },
     },
     summary = [=[Putridus Tricksters are satyrs found in the Wicked Grotto wing of Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15657,
@@ -1347,7 +1319,7 @@ NS.RegisterNamedMob(11791, {
 -- === END: 11791 ===
 
 -- === ENTRY: 11790 ===
--- generated: 000cabe82057
+-- generated: e86aed07a387
 NS.RegisterNamedMob(11790, {
     name = "Putridus Satyr",
     subtitle = "Satyr · Putridus",
@@ -1362,7 +1334,6 @@ NS.RegisterNamedMob(11790, {
         { "Status", "Killable" },
     },
     summary = [=[Putridus Satyrs are satyrs found in the Wicked Grotto wing of Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12540,
@@ -1388,7 +1359,7 @@ NS.RegisterNamedMob(11790, {
 -- === END: 11790 ===
 
 -- === ENTRY: 12206 ===
--- generated: b427610f5a3a
+-- generated: 504de87ee3a3
 NS.RegisterNamedMob(12206, {
     name = "Primordial Behemoth",
     subtitle = "Mountain giant",
@@ -1402,7 +1373,6 @@ NS.RegisterNamedMob(12206, {
         { "Location", "Maraudon" },
     },
     summary = [=[Primordial Behemoths are mountain giants located in Maraudon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21071,

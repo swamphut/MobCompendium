@@ -51,7 +51,7 @@ NS.RegisterNamedMob(9046, {
 -- === END: 9046 ===
 
 -- === ENTRY: 154871 ===
--- generated: f8478e2e5167
+-- generated: e7bab608a02d
 NS.RegisterNamedMob(154871, {
     name = "Sleepless Operative",
     subtitle = "Human",
@@ -66,7 +66,6 @@ NS.RegisterNamedMob(154871, {
         { "Status", "Killable" },
     },
     summary = [=[Sleepless Operatives are humans located in Blackrock Mountain and Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274061,
@@ -80,7 +79,7 @@ NS.RegisterNamedMob(154871, {
 -- === END: 154871 ===
 
 -- === ENTRY: 9026 ===
--- generated: ce066c00d6e7
+-- generated: acec9ed43e1b
 NS.RegisterNamedMob(9026, {
     name = "Overmaster Pyron",
     subtitle = "Fire elemental",
@@ -93,7 +92,6 @@ NS.RegisterNamedMob(9026, {
         { "Location", "Grinding Quarry, Blackrock Mountain" },
     },
     summary = [=[Overmaster Pyron is a fire elemental that guards the entrance to Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13341,
@@ -130,7 +128,7 @@ NS.RegisterNamedMob(9026, {
 -- === END: 9026 ===
 
 -- === ENTRY: 8917 ===
--- generated: 1cc9606c15e9
+-- generated: af6b6ddbce7d
 NS.RegisterNamedMob(8917, {
     name = "Quarry Slave",
     subtitle = "Named Creature",
@@ -142,7 +140,6 @@ NS.RegisterNamedMob(8917, {
         { "Status", "Killable" },
     },
     summary = [=[Quarry Slaves are gnolls, orcs, and dwarves located in the Grinding Quarry in Blackrock Mountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -197,7 +194,7 @@ NS.RegisterNamedMob(8917, {
 -- === END: 8917 ===
 
 -- === ENTRY: 24818 ===
--- generated: 0a412cb13044
+-- generated: b6086aeed7e1
 NS.RegisterNamedMob(24818, {
     name = "Anvilrage Taskmaster",
     subtitle = "Dark Iron dwarf · Anvilrage, Dark Iron clan",
@@ -214,7 +211,6 @@ NS.RegisterNamedMob(24818, {
     summary = [=[
         Anvilrage Taskmasters are level 48-49 Dark Iron dwarves that can be found at the Grinding Quarry and the Masonary inside Blackrock Mountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13589,
@@ -259,7 +255,7 @@ NS.RegisterNamedMob(8924, {
 -- === END: 8924 ===
 
 -- === ENTRY: 154859 ===
--- generated: 98db8a66b4e4
+-- generated: 1049a492c0a9
 NS.RegisterNamedMob(154859, {
     name = "Sleepless Interrogator",
     subtitle = "Human",
@@ -276,7 +272,6 @@ NS.RegisterNamedMob(154859, {
     summary = [=[
         Sleepless Interrogator is a human servant of N'Zoth located on the Blackrock Mountain. He is interrogating a Blacktalon Watcher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Extracting",
@@ -307,7 +302,7 @@ NS.RegisterNamedMob(154859, {
 -- === END: 154859 ===
 
 -- === ENTRY: 24819 ===
--- generated: c4042e6220b2
+-- generated: fe04449bc995
 NS.RegisterNamedMob(24819, {
     name = "Anvilrage Enforcer",
     subtitle = "Dark Iron dwarf · Anvilrage, Dark Iron clan",
@@ -324,7 +319,6 @@ NS.RegisterNamedMob(24819, {
     summary = [=[
         Anvilrage Enforcers are Dark Iron dwarves that can be found at the Grinding Quarry and the Masonary inside Blackrock Mountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13608,

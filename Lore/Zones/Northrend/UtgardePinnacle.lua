@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 27386 ===
--- generated: 7c514c9d9e80
+-- generated: cdf65a55f81a
 NS.RegisterNamedMob(27386, {
     name = "Avenging Spirit",
     subtitle = "Wraith",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(27386, {
         { "Location", "Ymiron's Seat, Utgarde Pinnacle" },
     },
     summary = [=[Avenging Spirits are wraiths located at Ymiron's Seat in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48585,
@@ -33,7 +32,7 @@ NS.RegisterNamedMob(27386, {
 -- === END: 27386 ===
 
 -- === ENTRY: 26684 ===
--- generated: 9165c7f41bd1
+-- generated: 644ef24873fd
 NS.RegisterNamedMob(26684, {
     name = "Ravenous Furbolg",
     subtitle = "Furbolg",
@@ -47,7 +46,6 @@ NS.RegisterNamedMob(26684, {
         { "Status", "Killable" },
     },
     summary = [=[The Ravenous Furbolg is found in the Trophy Hall in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48139,
@@ -77,7 +75,7 @@ NS.RegisterNamedMob(26684, {
 -- === END: 26684 ===
 
 -- === ENTRY: 26683 ===
--- generated: 2de0bfce6e95
+-- generated: 9c4c62926ebe
 NS.RegisterNamedMob(26683, {
     name = "Frenzied Worgen",
     subtitle = "Worgen",
@@ -90,7 +88,6 @@ NS.RegisterNamedMob(26683, {
         { "Location", "Trophy Hall, Utgarde Pinnacle" },
     },
     summary = [=[The Frenzied Worgen is found in the Trophy Hall in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59265,
@@ -111,7 +108,7 @@ NS.RegisterNamedMob(26683, {
 -- === END: 26683 ===
 
 -- === ENTRY: 26553 ===
--- generated: 50af7f0d8487
+-- generated: c4306674bde1
 NS.RegisterNamedMob(26553, {
     name = "Dragonflayer Fanatic",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -126,7 +123,6 @@ NS.RegisterNamedMob(26553, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Fanatics are vrykul located in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48702,
@@ -149,7 +145,7 @@ NS.RegisterNamedMob(26553, {
 -- === END: 26553 ===
 
 -- === ENTRY: 26668 ===
--- generated: c5b522cd7fbe
+-- generated: 22fdd72593f3
 NS.RegisterNamedMob(26668, {
     name = "Svala Sorrowgrave",
     subtitle = "Val'kyr · Dragonflayer clan",
@@ -166,7 +162,6 @@ NS.RegisterNamedMob(26668, {
     summary = [=[
         Svala Sorrowgrave was a vrykul who had been turned into a Val'kyr by the Lich King. As uninvited guests entered her room, an image of the Lich King congratulated her for having done a great service, for she was the one who discovered the Alliance and Horde's plans to invade Utgarde, allowing them to prepare. She is the first boss of Utgarde Pinnacle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48267,
@@ -274,7 +269,7 @@ NS.RegisterNamedMob(26668, {
 -- === END: 26668 ===
 
 -- === ENTRY: 26687 ===
--- generated: b1aa2c146e6b
+-- generated: a881c29b88f6
 NS.RegisterNamedMob(26687, {
     name = "Gortok Palehoof",
     subtitle = "Magnataur",
@@ -290,7 +285,6 @@ NS.RegisterNamedMob(26687, {
     summary = [=[
         Gortok Palehoof is the second boss of Utgarde Pinnacle. He is a magnataur who is found frozen within the Trophy Hall of the Keep, and must be freed by the players by completing an event which requires other trophy mobs to be killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stasis Generator",
@@ -377,7 +371,7 @@ NS.RegisterNamedMob(26687, {
 -- === END: 26687 ===
 
 -- === ENTRY: 27281 ===
--- generated: a81a1bf4f6db
+-- generated: 2ce84f8a9807
 NS.RegisterNamedMob(27281, {
     name = "Ritual Channeler",
     subtitle = "Banshee · Scourge",
@@ -392,7 +386,6 @@ NS.RegisterNamedMob(27281, {
         { "Status", "Killable" },
     },
     summary = [=[Ritual Channelers are banshees located in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48278,
@@ -435,7 +428,7 @@ NS.RegisterNamedMob(26536, {
 -- === END: 26536 ===
 
 -- === ENTRY: 26555 ===
--- generated: 1564088a64b4
+-- generated: 8ad37d64ee8a
 NS.RegisterNamedMob(26555, {
     name = "Scourge Hulk",
     subtitle = "Abomination · Scourge",
@@ -450,7 +443,6 @@ NS.RegisterNamedMob(26555, {
         { "Status", "Killable" },
     },
     summary = [=[Scourge Hulks are abominations found throughout the Utgarde Pinnacle instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48697,
@@ -473,7 +465,7 @@ NS.RegisterNamedMob(26555, {
 -- === END: 26555 ===
 
 -- === ENTRY: 26554 ===
--- generated: 8c1c1d0ca538
+-- generated: 88531bca8e03
 NS.RegisterNamedMob(26554, {
     name = "Dragonflayer Seer",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -488,7 +480,6 @@ NS.RegisterNamedMob(26554, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Seers are vrykul located in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48699,
@@ -514,7 +505,7 @@ NS.RegisterNamedMob(26554, {
 -- === END: 26554 ===
 
 -- === ENTRY: 26686 ===
--- generated: 8ec9875ff766
+-- generated: 687980754c73
 NS.RegisterNamedMob(26686, {
     name = "Ferocious Rhino",
     subtitle = "Rhino",
@@ -527,7 +518,6 @@ NS.RegisterNamedMob(26686, {
         { "Location", "Trophy Hall, Utgarde Pinnacle" },
     },
     summary = [=[The Ferocious Rhino is found in the Trophy Hall in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59263,
@@ -705,7 +695,7 @@ NS.RegisterNamedMob(26693, {
 -- === END: 26693 ===
 
 -- === ENTRY: 26685 ===
--- generated: d051d893a3e4
+-- generated: 8b97d14c6679
 NS.RegisterNamedMob(26685, {
     name = "Massive Jormungar",
     subtitle = "Jormungar",
@@ -720,7 +710,6 @@ NS.RegisterNamedMob(26685, {
     summary = [=[
         Massive Jormungar is a jormungar captured by the vrykul and displayed in the Trophy Hall of Utgarde Pinnacle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48132,
@@ -800,7 +789,7 @@ NS.RegisterNamedMob(27228, {
 -- === END: 27228 ===
 
 -- === ENTRY: 26672 ===
--- generated: 23ebdcbbb00b
+-- generated: 2b4634bfc758
 NS.RegisterNamedMob(26672, {
     name = "Bloodthirsty Tundra Wolf",
     subtitle = "Worg",
@@ -814,7 +803,6 @@ NS.RegisterNamedMob(26672, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodthirsty Tundra Wolves are worgs located in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49026,
@@ -914,7 +902,7 @@ NS.RegisterNamedMob(26669, {
 -- === END: 26669 ===
 
 -- === ENTRY: 26692 ===
--- generated: 91798fbfe116
+-- generated: 32f817869b5a
 NS.RegisterNamedMob(26692, {
     name = "Ymirjar Harpooner",
     subtitle = "Vargul · Ymirjar",
@@ -931,7 +919,6 @@ NS.RegisterNamedMob(26692, {
     summary = [=[
         Ymirjar Harpooners are ymirjar found in the Eagle's Eye gauntlet of Utgarde Pinnacle, They drop the harpoons necessary to blast Grauf out of the sky and begin your groups battle with Skadi the Ruthless.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw",
@@ -954,7 +941,7 @@ NS.RegisterNamedMob(26692, {
 -- === END: 26692 ===
 
 -- === ENTRY: 26691 ===
--- generated: f6a7441df490
+-- generated: eca07ca74545
 NS.RegisterNamedMob(26691, {
     name = "Ymirjar Witch Doctor",
     subtitle = "Vargul · Ymirjar",
@@ -969,7 +956,6 @@ NS.RegisterNamedMob(26691, {
         { "Status", "Killable" },
     },
     summary = [=[Ymirjar Witch Doctors are elite vargul of the Ymirjar found in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -986,7 +972,7 @@ NS.RegisterNamedMob(26691, {
 -- === END: 26691 ===
 
 -- === ENTRY: 26696 ===
--- generated: bdc5dae08dba
+-- generated: ac7ff31038f9
 NS.RegisterNamedMob(26696, {
     name = "Ymirjar Berserker",
     subtitle = "Vargul · Ymirjar",
@@ -1001,7 +987,6 @@ NS.RegisterNamedMob(26696, {
         { "Status", "Killable" },
     },
     summary = [=[Ymirjar Berserkers are vargul found in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shred",
@@ -1021,7 +1006,7 @@ NS.RegisterNamedMob(26696, {
 -- === END: 26696 ===
 
 -- === ENTRY: 28368 ===
--- generated: 1d9017cb0c3a
+-- generated: 7a65e4d4bebc
 NS.RegisterNamedMob(28368, {
     name = "Ymirjar Necromancer",
     subtitle = "Vrykul · Ymirjar",
@@ -1036,7 +1021,6 @@ NS.RegisterNamedMob(28368, {
         { "Status", "Killable" },
     },
     summary = [=[Ymirjar Necromancers are vrykul necromancers found in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51432,
@@ -1055,7 +1039,7 @@ NS.RegisterNamedMob(28368, {
 -- === END: 28368 ===
 
 -- === ENTRY: 26670 ===
--- generated: 762bab6b628a
+-- generated: 52961ace4913
 NS.RegisterNamedMob(26670, {
     name = "Ymirjar Flesh Hunter",
     subtitle = "Vargul · Ymirjar",
@@ -1070,7 +1054,6 @@ NS.RegisterNamedMob(26670, {
         { "Status", "Killable" },
     },
     summary = [=[Ymirjar Flesh Hunters are vargul found in Utgarde Pinnacle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48871,
@@ -1204,7 +1187,7 @@ NS.RegisterNamedMob(26861, {
 -- === END: 26861 ===
 
 -- === ENTRY: 26690 ===
--- generated: 23643952e34b
+-- generated: d33a9491720d
 NS.RegisterNamedMob(26690, {
     name = "Ymirjar Warrior",
     subtitle = "Vargul · Ymirjar",
@@ -1221,7 +1204,6 @@ NS.RegisterNamedMob(26690, {
     summary = [=[
         Ymirjar Warriors are ymirjar found in the Eagle's Eye gauntlet of Utgarde Pinnacle, they are stationed in the hallway blocking people from the Harpoon Launchers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48639,

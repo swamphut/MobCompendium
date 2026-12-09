@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 48432 ===
--- generated: 9a1a79325c8f
+-- generated: a4d0b89e584c
 NS.RegisterNamedMob(48432, {
     name = "Blackrock Invader (Burning Steppes)",
     subtitle = "Blackrock clan, Dark Horde",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(48432, {
     summary = [=[
         Blackrock Invaders are forest trolls, orcs, and ogres found at Dreadmaul Rock in the Burning Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -38,7 +37,7 @@ NS.RegisterNamedMob(48432, {
 -- === END: 48432 ===
 
 -- === ENTRY: 7025 ===
--- generated: 1f2dd06b304b
+-- generated: 7c866f74f8b7
 NS.RegisterNamedMob(7025, {
     name = "Blackrock Soldier",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -53,7 +52,6 @@ NS.RegisterNamedMob(7025, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Soldiers are orcs located in the Pillar of Ash in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3248,
@@ -105,7 +103,7 @@ NS.RegisterNamedMob(7025, {
 -- === END: 7025 ===
 
 -- === ENTRY: 7026 ===
--- generated: b49e480c1212
+-- generated: 553d87a7c3f4
 NS.RegisterNamedMob(7026, {
     name = "Blackrock Sorcerer",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -122,7 +120,6 @@ NS.RegisterNamedMob(7026, {
     summary = [=[
         Blackrock Sorcerers are orcs located in the Pillar of Ash and Blackrock Stronghold in the Burning Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -151,7 +148,7 @@ NS.RegisterNamedMob(7026, {
 -- === END: 7026 ===
 
 -- === ENTRY: 48201 ===
--- generated: a31095960648
+-- generated: 46b00a923ee4
 NS.RegisterNamedMob(48201, {
     name = "Blackrock Sergeant",
     subtitle = "Orc · Blackrock clan",
@@ -165,7 +162,6 @@ NS.RegisterNamedMob(48201, {
         { "Location", "Burning Steppes" },
     },
     summary = [=[Blackrock Sergeants are orcs located in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3248,
@@ -202,7 +198,7 @@ NS.RegisterNamedMob(48201, {
 -- === END: 48201 ===
 
 -- === ENTRY: 7041 ===
--- generated: 5ee70dc3396e
+-- generated: a3319217e1cf
 NS.RegisterNamedMob(7041, {
     name = "Black Wyrmkin",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -217,7 +213,6 @@ NS.RegisterNamedMob(7041, {
         { "Status", "Killable" },
     },
     summary = [=[Black Wyrmkins are wyrmkin found in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11969,
@@ -265,7 +260,7 @@ NS.RegisterNamedMob(50725, {
 -- === END: 50725 ===
 
 -- === ENTRY: 48287 ===
--- generated: e243821ab1bc
+-- generated: 2e05a8292413
 NS.RegisterNamedMob(48287, {
     name = "Whelptamer Akumi",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -284,7 +279,6 @@ NS.RegisterNamedMob(48287, {
 
         During combat she will summon multiple black whelplings to aid her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83014,
@@ -366,7 +360,7 @@ NS.RegisterNamedMob(7028, {
 -- === END: 7028 ===
 
 -- === ENTRY: 48111 ===
--- generated: 6313eddf3555
+-- generated: caf297858495
 NS.RegisterNamedMob(48111, {
     name = "Blackrock War Kodo",
     subtitle = "Kodo · Blackrock clan",
@@ -383,7 +377,6 @@ NS.RegisterNamedMob(48111, {
     summary = [=[
         Blackrock War Kodos are kodos of the Blackrock clan found in the Burning Steppes. Although normally hostile, they become friendly when using the Blackrock Disguise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6266,
@@ -401,7 +394,7 @@ NS.RegisterNamedMob(48111, {
 -- === END: 48111 ===
 
 -- === ENTRY: 50807 ===
--- generated: b555feaef42b
+-- generated: 016fe18bbead
 NS.RegisterNamedMob(50807, {
     name = "Catal",
     subtitle = "Vulture",
@@ -415,7 +408,6 @@ NS.RegisterNamedMob(50807, {
         { "Status", "Killable" },
     },
     summary = [=[Catal is a rare vulture found flying to the southwest of Dreadmaul Rock in Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5708,
@@ -429,7 +421,7 @@ NS.RegisterNamedMob(50807, {
 -- === END: 50807 ===
 
 -- === ENTRY: 7055 ===
--- generated: 163c1621ef71
+-- generated: 2185a687fa2c
 NS.RegisterNamedMob(7055, {
     name = "Blackrock Worg",
     subtitle = "Worg · Blackrock clan",
@@ -443,7 +435,6 @@ NS.RegisterNamedMob(7055, {
         { "Location", "Pillar of Ash, Burning Steppes" },
     },
     summary = [=[Blackrock Worgs are worgs found in the Pillar of Ash in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Snarl",
@@ -460,7 +451,7 @@ NS.RegisterNamedMob(7055, {
 -- === END: 7055 ===
 
 -- === ENTRY: 8978 ===
--- generated: eaabbf3baa2c
+-- generated: b9e00466409d
 NS.RegisterNamedMob(8978, {
     name = "Thauris Balgarr",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -477,7 +468,6 @@ NS.RegisterNamedMob(8978, {
     summary = [=[
         Thauris Balgarr is a rare dark dwarf found in the Burning Steppes. He is armed with a rifle as well as Dark Iron Land Mines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11802,
@@ -507,7 +497,7 @@ NS.RegisterNamedMob(8978, {
 -- === END: 8978 ===
 
 -- === ENTRY: 7027 ===
--- generated: a34c7acd81a6
+-- generated: 6c07f3aef435
 NS.RegisterNamedMob(7027, {
     name = "Blackrock Slayer",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -524,7 +514,6 @@ NS.RegisterNamedMob(7027, {
     summary = [=[
         Blackrock Slayers are orcs located in the Pillar of Ash and Blackrock Stronghold in the Burning Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -555,7 +544,7 @@ NS.RegisterNamedMob(7027, {
 -- === END: 7027 ===
 
 -- === ENTRY: 48413 ===
--- generated: d120956ed5c1
+-- generated: 3aa3ab3b6f60
 NS.RegisterNamedMob(48413, {
     name = "Blackrock Necromancer",
     subtitle = "Orc · Dark Horde, Blackrock clan",
@@ -570,7 +559,6 @@ NS.RegisterNamedMob(48413, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Necromancers are orcs located in Dreadmaul Rock in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91289,
@@ -645,7 +633,7 @@ NS.RegisterNamedMob(7040, {
 -- === END: 7040 ===
 
 -- === ENTRY: 48966 ===
--- generated: 833249f6f43d
+-- generated: 83fcd33c274d
 NS.RegisterNamedMob(48966, {
     name = "Flamescale Hatchling",
     subtitle = "Black whelp · Blackrock clan, Dark Horde",
@@ -662,7 +650,6 @@ NS.RegisterNamedMob(48966, {
     summary = [=[
         Flamescale Hatchlings are black whelps summoned by Whelptamer Akumi in the Valley of Ashes in Burning Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13375,
@@ -695,7 +682,7 @@ NS.RegisterNamedMob(9779, {
 -- === END: 9779 ===
 
 -- === ENTRY: 9690 ===
--- generated: 50d69ae7b09f
+-- generated: 953b62c74697
 NS.RegisterNamedMob(9690, {
     name = "Ember Worg",
     subtitle = "Worg · Blackrock clan, Dark Horde",
@@ -710,7 +697,6 @@ NS.RegisterNamedMob(9690, {
         { "Status", "Killable" },
     },
     summary = [=[Ember Worgs are worgs found in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7367,
@@ -766,7 +752,7 @@ NS.RegisterNamedMob(7034, {
 -- === END: 7034 ===
 
 -- === ENTRY: 9776 ===
--- generated: 599a2406eb5c
+-- generated: 5e620c5f5582
 NS.RegisterNamedMob(9776, {
     name = "Flamekin Spitter",
     subtitle = "Flamekin",
@@ -779,7 +765,6 @@ NS.RegisterNamedMob(9776, {
         { "Location", "Burning Steppes" },
     },
     summary = [=[Flamekin Spitters are flamekin found in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15664,
@@ -864,7 +849,7 @@ NS.RegisterNamedMob(7033, {
 -- === END: 7033 ===
 
 -- === ENTRY: 7035 ===
--- generated: 1799baeaadd5
+-- generated: f3ec386b593c
 NS.RegisterNamedMob(7035, {
     name = "Firegut Brute",
     subtitle = "Ogre · Firegut tribe",
@@ -879,7 +864,6 @@ NS.RegisterNamedMob(7035, {
         { "Status", "Killable" },
     },
     summary = [=[Firegut Brutes are ogres that can be found in at Dreadmaul Rock in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87081,
@@ -908,7 +892,7 @@ NS.RegisterNamedMob(7035, {
 -- === END: 7035 ===
 
 -- === ENTRY: 48121 ===
--- generated: 8c837f5e0f77
+-- generated: 75ab3d57af64
 NS.RegisterNamedMob(48121, {
     name = "Firegut Flamespeaker",
     subtitle = "Ogre mage · Firegut, Dark Horde",
@@ -923,7 +907,6 @@ NS.RegisterNamedMob(48121, {
         { "Status", "Killable" },
     },
     summary = [=[Firegut Flamespeakers are ogre magi located in Blackrock Stronghold of Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -975,7 +958,7 @@ NS.RegisterNamedMob(8035, {
 -- === END: 8035 ===
 
 -- === ENTRY: 50810 ===
--- generated: ea42da26cd0b
+-- generated: 20bd905cd21d
 NS.RegisterNamedMob(50810, {
     name = "Favored of Isiset",
     subtitle = "Vulture",
@@ -991,7 +974,6 @@ NS.RegisterNamedMob(50810, {
     summary = [=[
         Favored of Isiset is a rare vulture that can be found flying to the southeast of Dreadmaul Rock in Burning Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5708,
@@ -1056,7 +1038,7 @@ NS.RegisterNamedMob(50792, {
 -- === END: 50792 ===
 
 -- === ENTRY: 10077 ===
--- generated: 80ec34b5a249
+-- generated: 5a3beb229da7
 NS.RegisterNamedMob(10077, {
     name = "Deathmaw",
     subtitle = "Worg",
@@ -1070,7 +1052,6 @@ NS.RegisterNamedMob(10077, {
         { "Status", "Killable" },
     },
     summary = [=[Deathmaw is a rare worg found in the Burning Steppes. He is found near Dreadmaul Rock.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -1088,7 +1069,7 @@ NS.RegisterNamedMob(10077, {
 -- === END: 10077 ===
 
 -- === ENTRY: 8976 ===
--- generated: fe713210647f
+-- generated: 03861447beb4
 NS.RegisterNamedMob(8976, {
     name = "Hematos",
     subtitle = "Black drake · Black dragonflight",
@@ -1103,7 +1084,6 @@ NS.RegisterNamedMob(8976, {
         { "Status", "Killable" },
     },
     summary = [=[Hematos is a rare black drake found in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9573,
@@ -1117,7 +1097,7 @@ NS.RegisterNamedMob(8976, {
 -- === END: 8976 ===
 
 -- === ENTRY: 8981 ===
--- generated: 97e4df02e316
+-- generated: 9ef166262f33
 NS.RegisterNamedMob(8981, {
     name = "Malfunctioning Reaver",
     subtitle = "Golem",
@@ -1131,7 +1111,6 @@ NS.RegisterNamedMob(8981, {
         { "Status", "Killable" },
     },
     summary = [=[The Malfunctioning Reaver is a rare golem in Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -1171,7 +1150,7 @@ NS.RegisterNamedMob(50855, {
 -- === END: 50855 ===
 
 -- === ENTRY: 48156 ===
--- generated: df0918be2b34
+-- generated: 582d38f84137
 NS.RegisterNamedMob(48156, {
     name = "Magma Lord Kolob",
     subtitle = "Lava elemental",
@@ -1184,7 +1163,6 @@ NS.RegisterNamedMob(48156, {
         { "Location", "Blackrock Stronghold, Burning Steppes" },
     },
     summary = [=[Magma Lord Kolob is a bound lava elemental located at Blackrock Stronghold in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80549,
@@ -1202,7 +1180,7 @@ NS.RegisterNamedMob(48156, {
 -- === END: 48156 ===
 
 -- === ENTRY: 48291 ===
--- generated: 9b1f0afe5d6c
+-- generated: 2f3bd10a5831
 NS.RegisterNamedMob(48291, {
     name = "Tugnar Goremaw",
     subtitle = "Black drakonid · Black dragonflight, Dark Horde",
@@ -1217,7 +1195,6 @@ NS.RegisterNamedMob(48291, {
         { "Status", "Killable" },
     },
     summary = [=[Tugnar Goremaw is a black drakonid found at Terror Wing Path in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -1295,7 +1272,7 @@ NS.RegisterNamedMob(48409, {
 -- === END: 48409 ===
 
 -- === ENTRY: 9697 ===
--- generated: 44b1e50c3997
+-- generated: 314bd4c453be
 NS.RegisterNamedMob(9697, {
     name = "Giant Ember Worg",
     subtitle = "Worg · Blackrock clan, Dark Horde",
@@ -1310,7 +1287,6 @@ NS.RegisterNamedMob(9697, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Ember Worgs are worgs found in eastern Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3149,
@@ -1337,7 +1313,7 @@ NS.RegisterNamedMob(9697, {
 -- === END: 9697 ===
 
 -- === ENTRY: 9604 ===
--- generated: 224cc5af70d2
+-- generated: 7ba888c613f6
 NS.RegisterNamedMob(9604, {
     name = "Gorgon'och",
     subtitle = "Ogre mage · Firegut",
@@ -1352,7 +1328,6 @@ NS.RegisterNamedMob(9604, {
         { "Status", "Killable" },
     },
     summary = [=[Gorgon'och is a rare ogre found just outside Dreadmaul Rock in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -1417,7 +1392,7 @@ NS.RegisterNamedMob(9176, {
 -- === END: 9176 ===
 
 -- === ENTRY: 48289 ===
--- generated: b50ea74eb3ea
+-- generated: c96a408090c7
 NS.RegisterNamedMob(48289, {
     name = "Minyoth",
     subtitle = "Black drake · Black dragonflight, Dark Horde",
@@ -1432,7 +1407,6 @@ NS.RegisterNamedMob(48289, {
         { "Status", "Killable" },
     },
     summary = [=[Minyoth is a black drake found at Terror Wing Path in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8873,
@@ -1455,7 +1429,7 @@ NS.RegisterNamedMob(48289, {
 -- === END: 48289 ===
 
 -- === ENTRY: 7032 ===
--- generated: 30f65e8d82be
+-- generated: 212690cca44e
 NS.RegisterNamedMob(7032, {
     name = "Greater Obsidian Elemental",
     subtitle = "Lava elemental",
@@ -1470,7 +1444,6 @@ NS.RegisterNamedMob(7032, {
     summary = [=[
         Greater Obsidian Elementals are lava elementals found in the Burning Steppes. Killing them awards 5 reputation with the Hydraxian Waterlords until the end of friendly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9941,
@@ -1495,7 +1468,7 @@ NS.RegisterNamedMob(7032, {
 -- === END: 7032 ===
 
 -- === ENTRY: 8979 ===
--- generated: 9662161324cc
+-- generated: 7d511da1dbd4
 NS.RegisterNamedMob(8979, {
     name = "Gruklash",
     subtitle = "Orc",
@@ -1509,7 +1482,6 @@ NS.RegisterNamedMob(8979, {
         { "Status", "Killable" },
     },
     summary = [=[Gruklash is a rare orc located in front of Blackrock Stronghold in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -1537,7 +1509,7 @@ NS.RegisterNamedMob(8979, {
 -- === END: 8979 ===
 
 -- === ENTRY: 48153 ===
--- generated: 8f179748dffa
+-- generated: 8a4395763143
 NS.RegisterNamedMob(48153, {
     name = "Goblin Flamethrower",
     subtitle = "Goblin",
@@ -1553,7 +1525,6 @@ NS.RegisterNamedMob(48153, {
     summary = [=[
         Goblin Flamethrowers are goblins that appear within Blackrock Stronghold. They are responsible for keeping the fire elemental, Magma Lord Kolob, under control.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3248,
@@ -1601,7 +1572,7 @@ NS.RegisterNamedMob(48085, {
 -- === END: 48085 ===
 
 -- === ENTRY: 50842 ===
--- generated: a1cd2a3571de
+-- generated: bb4180b95bb0
 NS.RegisterNamedMob(50842, {
     name = "Magmagan",
     subtitle = "Core hound",
@@ -1615,7 +1586,6 @@ NS.RegisterNamedMob(50842, {
         { "Status", "Killable" },
     },
     summary = [=[Magmagan is a rare core hound located behind Blackrock Stronghold in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87356,
@@ -1629,7 +1599,7 @@ NS.RegisterNamedMob(50842, {
 -- === END: 50842 ===
 
 -- === ENTRY: 245718 ===
--- generated: 2ca52fecb4c9
+-- generated: c41dfab18b78
 NS.RegisterNamedMob(245718, {
     name = "Mar'kag",
     subtitle = "Ogre · Spirestone clan, Firegut clan, Dark Horde",
@@ -1644,7 +1614,6 @@ NS.RegisterNamedMob(245718, {
         { "Status", "Killable" },
     },
     summary = [=[Mar'kag is an ogre located in Black Tooth Hovel in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hulking Crush",
@@ -1704,7 +1673,7 @@ NS.RegisterNamedMob(242343, {
 -- === END: 242343 ===
 
 -- === ENTRY: 50357 ===
--- generated: 085693e549f8
+-- generated: 0e6cf52972e3
 NS.RegisterNamedMob(50357, {
     name = "Sunwing",
     subtitle = "Dragonhawk",
@@ -1717,7 +1686,6 @@ NS.RegisterNamedMob(50357, {
         { "Location", "Burning Steppes" },
     },
     summary = [=[Sunwing is a rare dragonhawk found to the west of Flamestar Post in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37985,
@@ -1783,7 +1751,7 @@ NS.RegisterNamedMob(50361, {
 -- === END: 50361 ===
 
 -- === ENTRY: 48288 ===
--- generated: d18f2bafb1f3
+-- generated: f3adf2ff04b7
 NS.RegisterNamedMob(48288, {
     name = "Terromath the Seared",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -1798,7 +1766,6 @@ NS.RegisterNamedMob(48288, {
         { "Status", "Killable" },
     },
     summary = [=[Terromath the Seared is a Blackrock clan orc found at the Valley of Ashes in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18543,
@@ -1850,7 +1817,7 @@ NS.RegisterNamedMob(7037, {
 -- === END: 7037 ===
 
 -- === ENTRY: 7031 ===
--- generated: c6799febac9c
+-- generated: 2beaaa93f6d9
 NS.RegisterNamedMob(7031, {
     name = "Obsidian Elemental",
     subtitle = "Lava elemental",
@@ -1863,7 +1830,6 @@ NS.RegisterNamedMob(7031, {
         { "Location", "Burning Steppes" },
     },
     summary = [=[Obsidian Elementals are lava elementals found in the Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9941,
@@ -1905,7 +1871,7 @@ NS.RegisterNamedMob(48099, {
 -- === END: 48099 ===
 
 -- === ENTRY: 14388 ===
--- generated: 305700501f13
+-- generated: 8e53e3701292
 NS.RegisterNamedMob(14388, {
     name = "Rogue Black Drake",
     subtitle = "Black drake",
@@ -1920,7 +1886,6 @@ NS.RegisterNamedMob(14388, {
     summary = [=[
         The Rogue Black Drake can be seen while flying between the Burning Steppes and Elwynn Forest. It battles Expeditionary Priests and Expeditionary Mountaineers. This creature has no loot when killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8873,
@@ -1957,7 +1922,7 @@ NS.RegisterNamedMob(7038, {
 -- === END: 7038 ===
 
 -- === ENTRY: 47805 ===
--- generated: 8de1450e4225
+-- generated: 19bd09018fd7
 NS.RegisterNamedMob(47805, {
     name = "Ner'gosh the Shadow",
     subtitle = "Orc · Blackrock clan",
@@ -1974,7 +1939,6 @@ NS.RegisterNamedMob(47805, {
     summary = [=[
         Ner'gosh the Shadow is an orc warlock who leads the Blackrock clan located at the Altar of Storms in the northwestern portion of the Burning Steppes. He kneels at the altar, channeling a spell.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -2004,7 +1968,7 @@ NS.RegisterNamedMob(47805, {
 -- === END: 47805 ===
 
 -- === ENTRY: 48119 ===
--- generated: 15ef3b8b1501
+-- generated: 87baa5705d6f
 NS.RegisterNamedMob(48119, {
     name = "Smolderthorn Assassin",
     subtitle = "Forest troll · Smolderthorn tribe",
@@ -2021,7 +1985,6 @@ NS.RegisterNamedMob(48119, {
     summary = [=[
         Smolderthorn Assassins are forest trolls found at the Fields of Honor and Blackrock Stronghold in the Burning Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Backstab",
@@ -2055,7 +2018,7 @@ NS.RegisterNamedMob(48119, {
 -- === END: 48119 ===
 
 -- === ENTRY: 10078 ===
--- generated: 9951ae357e60
+-- generated: 6160798ecdad
 NS.RegisterNamedMob(10078, {
     name = "Terrorspark",
     subtitle = "Flamekin",
@@ -2071,7 +2034,6 @@ NS.RegisterNamedMob(10078, {
     summary = [=[
         Terrorspark is a rare flamekin found in the Burning Steppes. He appears in a random lava flow to the northern side of the zone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11962,
@@ -2114,7 +2076,7 @@ NS.RegisterNamedMob(10078, {
 -- === END: 10078 ===
 
 -- === ENTRY: 48314 ===
--- generated: 69dfa2a0d329
+-- generated: 5d0bc932cb5e
 NS.RegisterNamedMob(48314, {
     name = "Dragon-Lord Neeralak",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -2131,7 +2093,6 @@ NS.RegisterNamedMob(48314, {
     summary = [=[
         Dragon-Lord Neeralak is an orc keeping watch over the Blackrock clan's necromancers at Dreadmaul Rock while High Warlock Xi'lun is busy. His expertise is in dragons, however, not necromancy, a fact which his enemies try to use against him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -2259,7 +2220,7 @@ NS.RegisterNamedMob(7036, {
 -- === END: 7036 ===
 
 -- === ENTRY: 201437 ===
--- generated: a3ec741a8023
+-- generated: 2c135db96e84
 NS.RegisterNamedMob(201437, {
     name = "Vicious Ember Worg",
     subtitle = "Worg",
@@ -2275,7 +2236,6 @@ NS.RegisterNamedMob(201437, {
     summary = [=[
         The Vicious Ember Worgs are a pair of worgs located in a cave west of Morgan's Vigil in the Burning Steppes. Along with a Vicious Elder Ember Worg, they guard a few piles of Hoarded Debris.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329929,
@@ -2289,7 +2249,7 @@ NS.RegisterNamedMob(201437, {
 -- === END: 201437 ===
 
 -- === ENTRY: 198905 ===
--- generated: cb34b3ad7143
+-- generated: b6af720feb0e
 NS.RegisterNamedMob(198905, {
     name = "Vicious Elder Ember Worg",
     subtitle = "Worg",
@@ -2305,7 +2265,6 @@ NS.RegisterNamedMob(198905, {
     summary = [=[
         The Vicious Elder Ember Worg is a worg located in a cave west of Morgan's Vigil in the Burning Steppes. Along with two Vicious Ember Worgs, they guard a few piles of Hoarded Debris.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -2324,7 +2283,7 @@ NS.RegisterNamedMob(198905, {
 -- === END: 198905 ===
 
 -- === ENTRY: 48312 ===
--- generated: 2dda903367a5
+-- generated: e784467329ca
 NS.RegisterNamedMob(48312, {
     name = "High Warlock Xi'lun",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -2341,7 +2300,6 @@ NS.RegisterNamedMob(48312, {
     summary = [=[
         High Warlock Xi'lun is an orc warlock who is in charge of Dreadmaul Rock. He is the mastermind behind a plan that will wipe out both the Alliance and the Horde in the Burning Steppes and assure the Blackrock clan's conquest of the Redridge Mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13787,
@@ -2382,7 +2340,7 @@ NS.RegisterNamedMob(48312, {
 -- === END: 48312 ===
 
 -- === ENTRY: 10119 ===
--- generated: 86afd1af814a
+-- generated: bd00f2402268
 NS.RegisterNamedMob(10119, {
     name = "Volchan",
     subtitle = "Molten Giant",
@@ -2399,7 +2357,6 @@ NS.RegisterNamedMob(10119, {
 
         He used to patrol the perimeter of Dreadmaul Rock along Terror Wing Path, the Ruins of Thaurissan and Morgan's Vigil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12470,
@@ -2422,7 +2379,7 @@ NS.RegisterNamedMob(10119, {
 -- === END: 10119 ===
 
 -- === ENTRY: 7039 ===
--- generated: 15d37f2c9cd7
+-- generated: dcfaba4e3aee
 NS.RegisterNamedMob(7039, {
     name = "War Reaver",
     subtitle = "Golem",
@@ -2438,7 +2395,6 @@ NS.RegisterNamedMob(7039, {
     summary = [=[
         War Reavers are golems found in the Ruins of Thaurissan in the Burning Steppes. Their mechanical components include parts such as Flux Exhaust Sieves, Thorium Gearshafts, rare Stone Power Cores and Obsidian Pistons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84165,
@@ -2467,7 +2423,7 @@ NS.RegisterNamedMob(7039, {
 -- === END: 7039 ===
 
 -- === ENTRY: 9691 ===
--- generated: 8dbe5428ccb9
+-- generated: e45cda9f48e4
 NS.RegisterNamedMob(9691, {
     name = "Venomtip Scorpid",
     subtitle = "Scorpid",
@@ -2481,7 +2437,6 @@ NS.RegisterNamedMob(9691, {
         { "Status", "Killable" },
     },
     summary = [=[Venomtip Scorpids are scorpids found in Burning Steppes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2499,7 +2454,7 @@ NS.RegisterNamedMob(9691, {
 -- === END: 9691 ===
 
 -- === ENTRY: 48100 ===
--- generated: 3ed6a0fadd7c
+-- generated: 844dcb42104b
 NS.RegisterNamedMob(48100, {
     name = "Voodooist Timan",
     subtitle = "Forest troll · Dark Horde, Smolderthorn tribe",
@@ -2516,7 +2471,6 @@ NS.RegisterNamedMob(48100, {
     summary = [=[
         Voodooist Timan is a forest troll member of the Dark Horde. He overlooks the Pillar of Ash from the top of an eastern tower in the Burning Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17173,
@@ -2551,7 +2505,7 @@ NS.RegisterNamedMob(48100, {
 -- === END: 48100 ===
 
 -- === ENTRY: 48133 ===
--- generated: 65d2a670abc3
+-- generated: d1b11f084670
 NS.RegisterNamedMob(48133, {
     name = "General Thorg'izog",
     subtitle = "Orc · Blackrock clan, Dark Horde",
@@ -2568,7 +2522,6 @@ NS.RegisterNamedMob(48133, {
     summary = [=[
         General Thorg'izog is an orc general who is one of the three leaders who control the Blackrock clan in the Burning Steppes. He runs the training camp Fields of Honor located just outside the Burning Steppes ramp to Blackrock Mountain. He later moves to Firegut Furnace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,

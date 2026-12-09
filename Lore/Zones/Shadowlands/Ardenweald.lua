@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 161802 ===
--- generated: 447dbaf515e1
+-- generated: 71ca0035f674
 NS.RegisterNamedMob(161802, {
     name = "Azeroth's Demise",
     subtitle = "Nightmare dragon",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(161802, {
         { "Status", "Killable" },
     },
     summary = [=[Azeroth's Demise is a projection of a nightmare dragon located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 289385,
@@ -65,7 +64,7 @@ NS.RegisterNamedMob(159016, {
 -- === END: 159016 ===
 
 -- === ENTRY: 174726 ===
--- generated: 61f631b32777
+-- generated: 17d580f893ab
 NS.RegisterNamedMob(174726, {
     name = "A Naughty Story",
     subtitle = "Flying tome",
@@ -79,7 +78,6 @@ NS.RegisterNamedMob(174726, {
         { "Status", "Killable" },
     },
     summary = [=[A Naughty Story is a flying tome located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -97,7 +95,7 @@ NS.RegisterNamedMob(174726, {
 -- === END: 174726 ===
 
 -- === ENTRY: 169050 ===
--- generated: b3f4ffbd7ce1
+-- generated: f6792304ac05
 NS.RegisterNamedMob(169050, {
     name = "Anima-Starved Shrieker",
     subtitle = "Teroclaw",
@@ -111,7 +109,6 @@ NS.RegisterNamedMob(169050, {
         { "Status", "Killable" },
     },
     summary = [=[Anima-Starved Shriekers are teroclaws located in Tranquil Pools in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331044,
@@ -137,7 +134,7 @@ NS.RegisterNamedMob(169050, {
 -- === END: 169050 ===
 
 -- === ENTRY: 160442 ===
--- generated: 0f28e520b76c
+-- generated: 294be0dbba1f
 NS.RegisterNamedMob(160442, {
     name = "Bitterfly",
     subtitle = "Faerie",
@@ -153,7 +150,6 @@ NS.RegisterNamedMob(160442, {
     summary = [=[
         Bitterfly is a faerie located at the Crumbled Ridge in Ardenweald. She was one of the elders in the village, turned by Wildtwister Lewor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -188,7 +184,7 @@ NS.RegisterNamedMob(160442, {
 -- === END: 160442 ===
 
 -- === ENTRY: 174131 ===
--- generated: 3e90627cefdc
+-- generated: 900397ac1f96
 NS.RegisterNamedMob(174131, {
     name = "Bagoom",
     subtitle = "Fungret",
@@ -202,7 +198,6 @@ NS.RegisterNamedMob(174131, {
         { "Status", "Killable" },
     },
     summary = [=[Bagoom is a fungret located in the Underweald of Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340482,
@@ -310,7 +305,7 @@ NS.RegisterNamedMob(169338, {
 -- === END: 169338 ===
 
 -- === ENTRY: 167439 ===
--- generated: 03a2e7651e41
+-- generated: 38964ddce083
 NS.RegisterNamedMob(167439, {
     name = "Agitated Mistfeather",
     subtitle = "Veilwing",
@@ -324,7 +319,6 @@ NS.RegisterNamedMob(167439, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Mistfeathers are veilwings located in Mistveil Tangle in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340469,
@@ -397,7 +391,7 @@ NS.RegisterNamedMob(170263, {
 -- === END: 170263 ===
 
 -- === ENTRY: 176334 ===
--- generated: a19db329dabe
+-- generated: 225052988c94
 NS.RegisterNamedMob(176334, {
     name = "Baslat",
     subtitle = "Devourer",
@@ -411,7 +405,6 @@ NS.RegisterNamedMob(176334, {
         { "Status", "Killable" },
     },
     summary = [=[Baslat is a devourer located in Mistveil Tangle in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -446,7 +439,7 @@ NS.RegisterNamedMob(176334, {
 -- === END: 176334 ===
 
 -- === ENTRY: 164391 ===
--- generated: 901121f149b8
+-- generated: a1d9c339c8f4
 NS.RegisterNamedMob(164391, {
     name = "Old Ardeite",
     subtitle = "Cloudfeather",
@@ -460,7 +453,6 @@ NS.RegisterNamedMob(164391, {
         { "Status", "Killable" },
     },
     summary = [=[Old Ardeite is a cloudfeather located in Shimmerbough in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331066,
@@ -497,7 +489,7 @@ NS.RegisterNamedMob(164391, {
 -- === END: 164391 ===
 
 -- === ENTRY: 163093 ===
--- generated: 5045a559b87a
+-- generated: 26bcdd3280db
 NS.RegisterNamedMob(163093, {
     name = "Basin Vulpin",
     subtitle = "Vulpin",
@@ -511,7 +503,6 @@ NS.RegisterNamedMob(163093, {
         { "Status", "Killable" },
     },
     summary = [=[Basin Vulpin are vulpin located around Dreamshrine Basin in eastern Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -534,7 +525,7 @@ NS.RegisterNamedMob(163093, {
 -- === END: 163093 ===
 
 -- === ENTRY: 161161 ===
--- generated: cb904c86abb1
+-- generated: ddb51ad642d2
 NS.RegisterNamedMob(161161, {
     name = "Astra, As Azshara",
     subtitle = "Faerie",
@@ -552,7 +543,6 @@ NS.RegisterNamedMob(161161, {
 
         She's also one of several rare mobs that can be summoned by using the Night Fae Covenant's Anima Conductor to channel anima to Dreamsong Fenn, then speaking to Dapperdew at the Star Lake Amphitheater. Characters of any covenant can help defeat her once she's been summoned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343424,
@@ -598,7 +588,7 @@ NS.RegisterNamedMob(161161, {
 -- === END: 161161 ===
 
 -- === ENTRY: 169051 ===
--- generated: 7047e107b8fb
+-- generated: e418c6455a3b
 NS.RegisterNamedMob(169051, {
     name = "Anima-Starved Patriarch",
     subtitle = "Shadowstalker",
@@ -614,7 +604,6 @@ NS.RegisterNamedMob(169051, {
     summary = [=[
         Anima-Starved Patriarchs are shadowstalkers located in the Tranquil Pools in Ardenweald, where they paw at the wildseeds in the hopes of getting at the anima inside.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187647,
@@ -637,7 +626,7 @@ NS.RegisterNamedMob(169051, {
 -- === END: 169051 ===
 
 -- === ENTRY: 169052 ===
--- generated: 3fd93bf367d8
+-- generated: 6a7bd47350ff
 NS.RegisterNamedMob(169052, {
     name = "Anima-Starved Matriarch",
     subtitle = "Shadowstalker",
@@ -651,7 +640,6 @@ NS.RegisterNamedMob(169052, {
         { "Status", "Killable" },
     },
     summary = [=[Anima-Starved Matriarchs are shadowstalkers roaming the Tranquil Pools in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273892,
@@ -697,7 +685,7 @@ NS.RegisterNamedMob(174692, {
 -- === END: 174692 ===
 
 -- === ENTRY: 171827 ===
--- generated: 069971132bf5
+-- generated: a317f6eff606
 NS.RegisterNamedMob(171827, {
     name = "Angry Egg-Tender",
     subtitle = "Gorm",
@@ -713,7 +701,6 @@ NS.RegisterNamedMob(171827, {
     summary = [=[
         Angry Egg-Tenders are gorm that spawn when breaking the Quivering Gorm Eggs at the Dusty Burrows in Ardenweald in order to spawn Egg-Tender Leh'go.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -756,7 +743,7 @@ NS.RegisterNamedMob(169388, {
 -- === END: 169388 ===
 
 -- === ENTRY: 170087 ===
--- generated: b4f00cff625d
+-- generated: e7e7ac53fe98
 NS.RegisterNamedMob(170087, {
     name = "Blighted Beast",
     subtitle = "Drust · Blighted",
@@ -771,7 +758,6 @@ NS.RegisterNamedMob(170087, {
         { "Status", "Killable" },
     },
     summary = [=[The Blighted Beast is a Drust located at the Dusty Burrows in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325549,
@@ -794,7 +780,7 @@ NS.RegisterNamedMob(170087, {
 -- === END: 170087 ===
 
 -- === ENTRY: 167088 ===
--- generated: e0d9fe4256c8
+-- generated: b23435c159ea
 NS.RegisterNamedMob(167088, {
     name = "Blackthorn Witch Doctor",
     subtitle = "Spriggan · Blackthorn",
@@ -810,7 +796,6 @@ NS.RegisterNamedMob(167088, {
         { "Status", "Killable" },
     },
     summary = [=[Blackthorn Witch Doctor are spriggans located in the Gossamer Cliffs in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340975,
@@ -839,7 +824,7 @@ NS.RegisterNamedMob(167088, {
 -- === END: 167088 ===
 
 -- === ENTRY: 166111 ===
--- generated: 6a0ee06dc714
+-- generated: 3ba03d7b2d94
 NS.RegisterNamedMob(166111, {
     name = "Blighted Fadeblade",
     subtitle = "Drust · Blighted",
@@ -855,7 +840,6 @@ NS.RegisterNamedMob(166111, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Fadeblades are Drust located in Tirna Noch in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340642,
@@ -897,7 +881,7 @@ NS.RegisterNamedMob(166111, {
 -- === END: 166111 ===
 
 -- === ENTRY: 160445 ===
--- generated: c9a2e8b8658e
+-- generated: 81bc8ce74258
 NS.RegisterNamedMob(160445, {
     name = "Fiona Bleakthorn",
     subtitle = "Sylvar",
@@ -913,7 +897,6 @@ NS.RegisterNamedMob(160445, {
     summary = [=[
         Fiona Bleakthorn is a sylvar located at the Crumbled Ridge in Ardenweald. She was one of the elders at the village, turned by Wildtwister Lewor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -951,7 +934,7 @@ NS.RegisterNamedMob(160445, {
 -- === END: 160445 ===
 
 -- === ENTRY: 172193 ===
--- generated: d35e34481373
+-- generated: 66a147961fb1
 NS.RegisterNamedMob(172193, {
     name = "Blighted Carver",
     subtitle = "Drust · Blighted",
@@ -966,7 +949,6 @@ NS.RegisterNamedMob(172193, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Carvers are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340642,
@@ -1025,7 +1007,7 @@ NS.RegisterNamedMob(170873, {
 -- === END: 170873 ===
 
 -- === ENTRY: 170872 ===
--- generated: 5df88b5613c2
+-- generated: 1b17b32429ae
 NS.RegisterNamedMob(170872, {
     name = "Blackthorn Subjugator",
     subtitle = "Drust",
@@ -1039,7 +1021,6 @@ NS.RegisterNamedMob(170872, {
         { "Status", "Killable" },
     },
     summary = [=[Blackthorn Subjugators are Drust located in Blackthorn Grove in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340642,
@@ -1067,7 +1048,7 @@ NS.RegisterNamedMob(170872, {
 -- === END: 170872 ===
 
 -- === ENTRY: 169297 ===
--- generated: 19964c10e4c7
+-- generated: ca6c482ebedf
 NS.RegisterNamedMob(169297, {
     name = "Blackthorn Bully",
     subtitle = "Spriggan · Blackthorn",
@@ -1082,7 +1063,6 @@ NS.RegisterNamedMob(169297, {
         { "Status", "Killable" },
     },
     summary = [=[Blackthorn Bullies are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -1141,7 +1121,7 @@ NS.RegisterNamedMob(167050, {
 -- === END: 167050 ===
 
 -- === ENTRY: 169848 ===
--- generated: 21823cd34616
+-- generated: aaca12243607
 NS.RegisterNamedMob(169848, {
     name = "Blighted Lurker",
     subtitle = "Drust · Blighted",
@@ -1157,7 +1137,6 @@ NS.RegisterNamedMob(169848, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Lurkers are Drust located at the Glitterfall Heights in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330475,
@@ -1178,7 +1157,7 @@ NS.RegisterNamedMob(169848, {
 -- === END: 169848 ===
 
 -- === ENTRY: 169900 ===
--- generated: bdd9762cb3d6
+-- generated: c187d3c7e0f6
 NS.RegisterNamedMob(169900, {
     name = "Blighted Monstrosity (Ardenweald)",
     subtitle = "Drust · Blighted",
@@ -1193,7 +1172,6 @@ NS.RegisterNamedMob(169900, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Monstrosities are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325706,
@@ -1221,7 +1199,7 @@ NS.RegisterNamedMob(169900, {
 -- === END: 169900 ===
 
 -- === ENTRY: 170472 ===
--- generated: 286c3962c861
+-- generated: f840dc6cc972
 NS.RegisterNamedMob(170472, {
     name = "Blighted Evoker",
     subtitle = "Drust · Blighted",
@@ -1236,7 +1214,6 @@ NS.RegisterNamedMob(170472, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Evokers are Drust located in Soryn's Meadow in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340759,
@@ -1283,7 +1260,7 @@ NS.RegisterNamedMob(170472, {
 -- === END: 170472 ===
 
 -- === ENTRY: 176337 ===
--- generated: e2bed7ed5f6c
+-- generated: 4a68b92c4bab
 NS.RegisterNamedMob(176337, {
     name = "Blighted Horror (Ardenweald)",
     subtitle = "Drust · Blighted",
@@ -1298,7 +1275,6 @@ NS.RegisterNamedMob(176337, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Horrors are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325696,
@@ -1324,7 +1300,7 @@ NS.RegisterNamedMob(176337, {
 -- === END: 176337 ===
 
 -- === ENTRY: 174729 ===
--- generated: 09502c2c42a6
+-- generated: c45bb9ca35fc
 NS.RegisterNamedMob(174729, {
     name = "Blighted Conqueror",
     subtitle = "Drust · Blighted",
@@ -1340,7 +1316,6 @@ NS.RegisterNamedMob(174729, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Conquerors are Drust located in the Grove of Awakening in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257519,
@@ -1364,7 +1339,7 @@ NS.RegisterNamedMob(174729, {
 -- === END: 174729 ===
 
 -- === ENTRY: blighted_creeper ===
--- generated: 4d3035ab06f5
+-- generated: 56dcdeca3854
 NS.RegisterNamedMob("blighted_creeper", {
     name = "Blighted Creeper",
     subtitle = "Drust · Blighted",
@@ -1379,7 +1354,6 @@ NS.RegisterNamedMob("blighted_creeper", {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Creepers are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278919,
@@ -1424,7 +1398,7 @@ NS.RegisterNamedMob("blighted_creeper", {
 -- === END: blighted_creeper ===
 
 -- === ENTRY: 170788 ===
--- generated: 3cbec50e59d4
+-- generated: bd68012cb174
 NS.RegisterNamedMob(170788, {
     name = "Blighted Hunter",
     subtitle = "Drust · Blighted",
@@ -1439,7 +1413,6 @@ NS.RegisterNamedMob(170788, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Hunters are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278919,
@@ -1458,7 +1431,7 @@ NS.RegisterNamedMob(170788, {
 -- === END: 170788 ===
 
 -- === ENTRY: 169631 ===
--- generated: bd74b6bf4d4a
+-- generated: 7c519353219e
 NS.RegisterNamedMob(169631, {
     name = "Blighted Darkcaster",
     subtitle = "Drust · Blighted",
@@ -1474,7 +1447,6 @@ NS.RegisterNamedMob(169631, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Darkcasters are Drust located at the Glitterfall Heights in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340678,
@@ -1509,7 +1481,7 @@ NS.RegisterNamedMob(169631, {
 -- === END: 169631 ===
 
 -- === ENTRY: 170511 ===
--- generated: ac3e6009ae93
+-- generated: 283a9da30a48
 NS.RegisterNamedMob(170511, {
     name = "Blighted Defender",
     subtitle = "Drust · Blighted",
@@ -1525,7 +1497,6 @@ NS.RegisterNamedMob(170511, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Defenders are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340642,
@@ -1546,7 +1517,7 @@ NS.RegisterNamedMob(170511, {
 -- === END: 170511 ===
 
 -- === ENTRY: blighted_invader ===
--- generated: ee6ec686906d
+-- generated: 766c02d16b65
 NS.RegisterNamedMob("blighted_invader", {
     name = "Blighted Invader",
     subtitle = "Drust · Blighted",
@@ -1561,7 +1532,6 @@ NS.RegisterNamedMob("blighted_invader", {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Invaders are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257519,
@@ -1607,7 +1577,7 @@ NS.RegisterNamedMob("blighted_invader", {
 -- === END: blighted_invader ===
 
 -- === ENTRY: 169042 ===
--- generated: 0260aa97101b
+-- generated: 986655498b6d
 NS.RegisterNamedMob(169042, {
     name = "Contender Brahn",
     subtitle = "Gorm",
@@ -1621,7 +1591,6 @@ NS.RegisterNamedMob(169042, {
         { "Status", "Killable" },
     },
     summary = [=[Contender Brahn is a gorm located in Gormhive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343132,
@@ -1659,7 +1628,7 @@ NS.RegisterNamedMob(169042, {
 -- === END: 169042 ===
 
 -- === ENTRY: 167385 ===
--- generated: 2e7b31c22c52
+-- generated: ac48c47091b5
 NS.RegisterNamedMob(167385, {
     name = "Bristlecone Bone-Breaker",
     subtitle = "Spriggan · Bristlecone",
@@ -1674,7 +1643,6 @@ NS.RegisterNamedMob(167385, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlecone Bone-Breakers are spriggans located in Mistveil Tangle in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340858,
@@ -1707,7 +1675,7 @@ NS.RegisterNamedMob(167385, {
 -- === END: 167385 ===
 
 -- === ENTRY: 165400 ===
--- generated: 6c97a2a6e726
+-- generated: 08454b7cc0a5
 NS.RegisterNamedMob(165400, {
     name = "Egg-Tender Bloome",
     subtitle = "Gorm",
@@ -1721,7 +1689,6 @@ NS.RegisterNamedMob(165400, {
         { "Status", "Killable" },
     },
     summary = [=[Egg-Tender Bloome is a gorm located at the Banks of Life in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -1783,7 +1750,7 @@ NS.RegisterNamedMob(170940, {
 -- === END: 170940 ===
 
 -- === ENTRY: 168490 ===
--- generated: 9c66b28aa313
+-- generated: 0dca23f2c0e9
 NS.RegisterNamedMob(168490, {
     name = "Brittlebark Mischief-Maker",
     subtitle = "Spriggan · Brittlebark",
@@ -1798,7 +1765,6 @@ NS.RegisterNamedMob(168490, {
         { "Status", "Killable" },
     },
     summary = [=[Brittlebark Mischief-Makers are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340975,
@@ -1844,7 +1810,7 @@ NS.RegisterNamedMob(168490, {
 -- === END: 168490 ===
 
 -- === ENTRY: 166736 ===
--- generated: bfd066dd7e3d
+-- generated: c514226f45a3
 NS.RegisterNamedMob(166736, {
     name = "Bristlecone Terror",
     subtitle = "Spriggan · Bristlecone",
@@ -1861,7 +1827,6 @@ NS.RegisterNamedMob(166736, {
     summary = [=[
         Bristlecone Terrors are spriggans located in Mistveil Tangle in Ardenweald. They are found tormenting Deranged Guardians.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340858,
@@ -1929,7 +1894,7 @@ NS.RegisterNamedMob(166071, {
 -- === END: 166071 ===
 
 -- === ENTRY: 165677 ===
--- generated: 239058e87588
+-- generated: f36b40313d85
 NS.RegisterNamedMob(165677, {
     name = "Brittlebark Manifestation",
     subtitle = "Boggart · Brittlebark",
@@ -1945,7 +1910,6 @@ NS.RegisterNamedMob(165677, {
         { "Status", "Killable" },
     },
     summary = [=[Brittlebark Manifestations are boggarts located in the Growthworks in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330632,
@@ -1983,7 +1947,7 @@ NS.RegisterNamedMob(165677, {
 -- === END: 165677 ===
 
 -- === ENTRY: 180231 ===
--- generated: 3fc24995bac5
+-- generated: 76238d7f458f
 NS.RegisterNamedMob(180231, {
     name = "Brilliant Wildclaw",
     subtitle = "Wilderling",
@@ -1999,7 +1963,6 @@ NS.RegisterNamedMob(180231, {
     summary = [=[
         Brilliant Wildclaws are wilderlings flying above the upper levels of the Glitterfall Heights in Ardenweald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358725,
@@ -2013,7 +1976,7 @@ NS.RegisterNamedMob(180231, {
 -- === END: 180231 ===
 
 -- === ENTRY: 169889 ===
--- generated: f8de52e0f86c
+-- generated: 3b5a67bfbead
 NS.RegisterNamedMob(169889, {
     name = "Blighted Overseer",
     subtitle = "Drust · Blighted",
@@ -2029,7 +1992,6 @@ NS.RegisterNamedMob(169889, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Overseers are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340759,
@@ -2085,7 +2047,7 @@ NS.RegisterNamedMob(170941, {
 -- === END: 170941 ===
 
 -- === ENTRY: 170086 ===
--- generated: 0a6aaeb1a229
+-- generated: 9af19db5bd1e
 NS.RegisterNamedMob(170086, {
     name = "Blighted Ravager",
     subtitle = "Drust · Blighted",
@@ -2101,7 +2063,6 @@ NS.RegisterNamedMob(170086, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Ravagers are Drust located in Soryn's Meadow in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330475,
@@ -2140,7 +2101,7 @@ NS.RegisterNamedMob(170086, {
 -- === END: 170086 ===
 
 -- === ENTRY: 170937 ===
--- generated: 6f50557b4513
+-- generated: 34c45b2c4d37
 NS.RegisterNamedMob(170937, {
     name = "Blighted Sorcerer",
     subtitle = "Drust · Blighted",
@@ -2155,7 +2116,6 @@ NS.RegisterNamedMob(170937, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Sorcerers are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341084,
@@ -2173,7 +2133,7 @@ NS.RegisterNamedMob(170937, {
 -- === END: 170937 ===
 
 -- === ENTRY: 167386 ===
--- generated: 4ba83a31fce2
+-- generated: 1b224d4b233e
 NS.RegisterNamedMob(167386, {
     name = "Bristlecone Henchfiend",
     subtitle = "Spriggan · Bristlecone",
@@ -2188,7 +2148,6 @@ NS.RegisterNamedMob(167386, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlecone Henchfiends are spriggans located in Mistveil Tangle in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -2209,7 +2168,7 @@ NS.RegisterNamedMob(167386, {
 -- === END: 167386 ===
 
 -- === ENTRY: 172048 ===
--- generated: 62f8eaf96a6f
+-- generated: 563783592bfb
 NS.RegisterNamedMob(172048, {
     name = "Boggart Mirelurker",
     subtitle = "Boggart",
@@ -2223,7 +2182,6 @@ NS.RegisterNamedMob(172048, {
         { "Status", "Killable" },
     },
     summary = [=[Boggart Mirelurkers are boggarts located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330632,
@@ -2260,7 +2218,7 @@ NS.RegisterNamedMob(172048, {
 -- === END: 172048 ===
 
 -- === ENTRY: 170737 ===
--- generated: c02df9c24713
+-- generated: 7c994d07213c
 NS.RegisterNamedMob(170737, {
     name = "Blighted Subduer",
     subtitle = "Drust · Blighted",
@@ -2275,7 +2233,6 @@ NS.RegisterNamedMob(170737, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Subduers are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278919,
@@ -2308,7 +2265,7 @@ NS.RegisterNamedMob(170737, {
 -- === END: 170737 ===
 
 -- === ENTRY: 166920 ===
--- generated: c0617bb4e0cb
+-- generated: 45b5e9d9a082
 NS.RegisterNamedMob(166920, {
     name = "Blighted Servitor",
     subtitle = "Drust · Blighted",
@@ -2324,7 +2281,6 @@ NS.RegisterNamedMob(166920, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Servitors are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330475,
@@ -2378,7 +2334,7 @@ NS.RegisterNamedMob(170936, {
 -- === END: 170936 ===
 
 -- === ENTRY: 169972 ===
--- generated: 2d342532a36e
+-- generated: 6e3a9fa57434
 NS.RegisterNamedMob(169972, {
     name = "Bloated Gorm",
     subtitle = "Gorm",
@@ -2392,7 +2348,6 @@ NS.RegisterNamedMob(169972, {
         { "Status", "Killable" },
     },
     summary = [=[Bloated Gorm are gorm that spawn when a player approaches a Decayed Husk in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326848,
@@ -2413,7 +2368,7 @@ NS.RegisterNamedMob(169972, {
 -- === END: 169972 ===
 
 -- === ENTRY: 168966 ===
--- generated: dfd3cfe62e88
+-- generated: 5791c03d81ca
 NS.RegisterNamedMob(168966, {
     name = "Brightsparkle",
     subtitle = "Faerie",
@@ -2429,7 +2384,6 @@ NS.RegisterNamedMob(168966, {
     summary = [=[
         Brightsparkle is a faerie found fighting Lady Moonberry at the Heart of the Forest in Ardenweald during Drust and Ashes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320123,
@@ -2455,7 +2409,7 @@ NS.RegisterNamedMob(168966, {
 -- === END: 168966 ===
 
 -- === ENTRY: 165404 ===
--- generated: 30836f8174e2
+-- generated: 2e0ff6821457
 NS.RegisterNamedMob(165404, {
     name = "Buzzkill",
     subtitle = "Gorm flyer",
@@ -2469,7 +2423,6 @@ NS.RegisterNamedMob(165404, {
         { "Status", "Killable" },
     },
     summary = [=[Buzzkill is a gorm flyer located near the Banks of Life in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -2502,7 +2455,7 @@ NS.RegisterNamedMob(165404, {
 -- === END: 165404 ===
 
 -- === ENTRY: 161800 ===
--- generated: 9e3fa9691bb8
+-- generated: 3cddc7852ff6
 NS.RegisterNamedMob(161800, {
     name = "Corruption (Ardenweald)",
     subtitle = "Nightmare dragon",
@@ -2516,7 +2469,6 @@ NS.RegisterNamedMob(161800, {
         { "Status", "Killable" },
     },
     summary = [=[Corruption is a projection of a nightmare dragon located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342999,
@@ -2543,7 +2495,7 @@ NS.RegisterNamedMob(161800, {
 -- === END: 161800 ===
 
 -- === ENTRY: 174130 ===
--- generated: 7253380f964f
+-- generated: e8009c726bcd
 NS.RegisterNamedMob(174130, {
     name = "Crazed Maw-shroom",
     subtitle = "Fungret",
@@ -2557,7 +2509,6 @@ NS.RegisterNamedMob(174130, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Maw-shrooms are fungrets located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342897,
@@ -2571,7 +2522,7 @@ NS.RegisterNamedMob(174130, {
 -- === END: 174130 ===
 
 -- === ENTRY: 171451 ===
--- generated: 1617eddfa17b
+-- generated: 8ba1979b5176
 NS.RegisterNamedMob(171451, {
     name = "Soultwister Cero",
     subtitle = "Drust",
@@ -2585,7 +2536,6 @@ NS.RegisterNamedMob(171451, {
         { "Status", "Killable" },
     },
     summary = [=[Soultwister Cero is a Drust located at Tirna Noch in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340678,
@@ -2666,7 +2616,7 @@ NS.RegisterNamedMob(169838, {
 -- === END: 169838 ===
 
 -- === ENTRY: 174166 ===
--- generated: da42661e2dbb
+-- generated: 82f4c37d3d4c
 NS.RegisterNamedMob(174166, {
     name = "Darkfront Crawler",
     subtitle = "Drust",
@@ -2680,7 +2630,6 @@ NS.RegisterNamedMob(174166, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfront Crawlers are Drust located at the Faraway Pools in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330475,
@@ -2698,7 +2647,7 @@ NS.RegisterNamedMob(174166, {
 -- === END: 174166 ===
 
 -- === ENTRY: 167848 ===
--- generated: 1f1e08ba7712
+-- generated: 0af29a586aa2
 NS.RegisterNamedMob(167848, {
     name = "Dambala",
     subtitle = "Mueh'zala",
@@ -2714,7 +2663,6 @@ NS.RegisterNamedMob(167848, {
     summary = [=[
         Dambala is a powerful and evil snake loa. He makes his first appearance in Ardenweald when he joined Mueh'zala's forces after being resurrected by his followers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340738,
@@ -2767,7 +2715,7 @@ NS.RegisterNamedMob(166633, {
 -- === END: 166633 ===
 
 -- === ENTRY: 170939 ===
--- generated: 4fdc87af1e5b
+-- generated: c3997b8721d0
 NS.RegisterNamedMob(170939, {
     name = "Dark Prowler",
     subtitle = "Drust",
@@ -2781,7 +2729,6 @@ NS.RegisterNamedMob(170939, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Prowlers are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278919,
@@ -2804,7 +2751,7 @@ NS.RegisterNamedMob(170939, {
 -- === END: 170939 ===
 
 -- === ENTRY: 159415 ===
--- generated: d1a081b94b50
+-- generated: e6af93d02987
 NS.RegisterNamedMob(159415, {
     name = "Brittlebark Trickster",
     subtitle = "Spriggan · Brittlebark",
@@ -2820,7 +2767,6 @@ NS.RegisterNamedMob(159415, {
         { "Status", "Killable" },
     },
     summary = [=[Brittlebark Tricksters are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340975,
@@ -2890,7 +2836,7 @@ NS.RegisterNamedMob(167200, {
 -- === END: 167200 ===
 
 -- === ENTRY: 173024 ===
--- generated: d1df3db7b6f2
+-- generated: 5254d098f65f
 NS.RegisterNamedMob(173024, {
     name = "Darkfang Shadowstalker",
     subtitle = "Shadowstalker",
@@ -2906,7 +2852,6 @@ NS.RegisterNamedMob(173024, {
     summary = [=[
         Darkfang Shadowstalkers are shadowstalkers stealthing around parts of southwestern and western Ardenweald, including the slopes just northeast of Darkreach and areas just north and just south of Root-Home.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 289848,
@@ -2925,7 +2870,7 @@ NS.RegisterNamedMob(173024, {
 -- === END: 173024 ===
 
 -- === ENTRY: 174165 ===
--- generated: 3190630e4ee1
+-- generated: dd35436003e3
 NS.RegisterNamedMob(174165, {
     name = "Darkfront Reaver",
     subtitle = "Drust",
@@ -2939,7 +2884,6 @@ NS.RegisterNamedMob(174165, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfront Reavers are Drust located at the Faraway Pools in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330701,
@@ -2964,7 +2908,7 @@ NS.RegisterNamedMob(174165, {
 -- === END: 174165 ===
 
 -- === ENTRY: 164037 ===
--- generated: ae2f501e9c61
+-- generated: 90b616d88950
 NS.RegisterNamedMob(164037, {
     name = "Darkwarren Bulwark",
     subtitle = "Gorm",
@@ -2979,7 +2923,6 @@ NS.RegisterNamedMob(164037, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwarren Bulwarks are gorm located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326830,
@@ -3004,7 +2947,7 @@ NS.RegisterNamedMob(164037, {
 -- === END: 164037 ===
 
 -- === ENTRY: 174167 ===
--- generated: d9710a3207f1
+-- generated: dd27bc1bc165
 NS.RegisterNamedMob(174167, {
     name = "Darkfront Summoner",
     subtitle = "Matron",
@@ -3018,7 +2961,6 @@ NS.RegisterNamedMob(174167, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfront Summoners are matrons located at the Faraway Pools in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340759,
@@ -3062,7 +3004,7 @@ NS.RegisterNamedMob(174835, {
 -- === END: 174835 ===
 
 -- === ENTRY: 163207 ===
--- generated: bd6e8bc61d1a
+-- generated: c0ca20cf24d6
 NS.RegisterNamedMob(163207, {
     name = "Burrowing Mite",
     subtitle = "Gorm",
@@ -3078,7 +3020,6 @@ NS.RegisterNamedMob(163207, {
     summary = [=[
         Burrowing Mites are gorm that spawn after interacting with Burrowing Mite Legs at the Creeping Hive in Ardenweald during Pest Removal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -3121,7 +3062,7 @@ NS.RegisterNamedMob(163390, {
 -- === END: 163390 ===
 
 -- === ENTRY: 169974 ===
--- generated: 8d941dd8b44f
+-- generated: 6177a0a91837
 NS.RegisterNamedMob(169974, {
     name = "Corrosive Gorm",
     subtitle = "Gorm",
@@ -3135,7 +3076,6 @@ NS.RegisterNamedMob(169974, {
         { "Status", "Killable" },
     },
     summary = [=[Corrosive Gorm are gorm that spawn when a player approaches a Decayed Husk in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325782,
@@ -3154,7 +3094,7 @@ NS.RegisterNamedMob(169974, {
 -- === END: 169974 ===
 
 -- === ENTRY: 166913 ===
--- generated: 7f4a8588eacd
+-- generated: ec850c7607eb
 NS.RegisterNamedMob(166913, {
     name = "Corrupted Guardian (Ardenweald)",
     subtitle = "Vorkai",
@@ -3170,7 +3110,6 @@ NS.RegisterNamedMob(166913, {
     summary = [=[
         Corrupted Guardians are vorkai found at the Heart of the Forest in Ardenweald during Drust and Ashes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324483,
@@ -3264,7 +3203,7 @@ NS.RegisterNamedMob("decay_grub", {
 -- === END: decay_grub ===
 
 -- === ENTRY: 173054 ===
--- generated: d2ed6a3eca89
+-- generated: 37f939ad7740
 NS.RegisterNamedMob(173054, {
     name = "Deathblossom Bud",
     subtitle = "Lasher",
@@ -3278,7 +3217,6 @@ NS.RegisterNamedMob(173054, {
         { "Status", "Killable" },
     },
     summary = [=[Deathblossom Buds are lashers located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338935,
@@ -3292,7 +3230,7 @@ NS.RegisterNamedMob(173054, {
 -- === END: 173054 ===
 
 -- === ENTRY: 171521 ===
--- generated: f172c75883cc
+-- generated: 6bfaaeaab6fd
 NS.RegisterNamedMob(171521, {
     name = "Dread Evoker",
     subtitle = "Matron",
@@ -3307,7 +3245,6 @@ NS.RegisterNamedMob(171521, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Evokers are matrons located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340678,
@@ -3350,7 +3287,7 @@ NS.RegisterNamedMob(174458, {
 -- === END: 174458 ===
 
 -- === ENTRY: 163429 ===
--- generated: c1bb7140d2eb
+-- generated: a092312b3aa8
 NS.RegisterNamedMob(163429, {
     name = "Desiccated Duster",
     subtitle = "Sandstorm elemental",
@@ -3364,7 +3301,6 @@ NS.RegisterNamedMob(163429, {
         { "Status", "Killable" },
     },
     summary = [=[Desiccated Dusters are sandstorm elementals located in Gormhive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268792,
@@ -3378,7 +3314,7 @@ NS.RegisterNamedMob(163429, {
 -- === END: 163429 ===
 
 -- === ENTRY: 164038 ===
--- generated: 7703febd4395
+-- generated: 6e4357e8801d
 NS.RegisterNamedMob(164038, {
     name = "Darkwarren Spitter",
     subtitle = "Gorm",
@@ -3393,7 +3329,6 @@ NS.RegisterNamedMob(164038, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwarren Spitters are gorm located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325782,
@@ -3436,7 +3371,7 @@ NS.RegisterNamedMob(164809, {
 -- === END: 164809 ===
 
 -- === ENTRY: 166735 ===
--- generated: c6b46d22fa89
+-- generated: 4acce5ad5ccf
 NS.RegisterNamedMob(166735, {
     name = "Deranged Guardian",
     subtitle = "Runestag",
@@ -3452,7 +3387,6 @@ NS.RegisterNamedMob(166735, {
     summary = [=[
         Deranged Guardians are runestags located in Mistveil Tangle in Ardenweald. They are being tormented by Bristlecone Terrors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323229,
@@ -3555,7 +3489,7 @@ NS.RegisterNamedMob(169206, {
 -- === END: 169206 ===
 
 -- === ENTRY: 164033 ===
--- generated: 3c58ce24dbd4
+-- generated: cdb921e63844
 NS.RegisterNamedMob(164033, {
     name = "Darkwarren Matriarch",
     subtitle = "Gorm",
@@ -3570,7 +3504,6 @@ NS.RegisterNamedMob(164033, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwarren Matriarch is a gorm located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322965,
@@ -3622,7 +3555,7 @@ NS.RegisterNamedMob(166347, {
 -- === END: 166347 ===
 
 -- === ENTRY: 164036 ===
--- generated: 584441dd3a15
+-- generated: fcb17d8af86d
 NS.RegisterNamedMob(164036, {
     name = "Darkwarren Slicer",
     subtitle = "Gorm",
@@ -3637,7 +3570,6 @@ NS.RegisterNamedMob(164036, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwarren Slicers are gorm located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -3665,7 +3597,7 @@ NS.RegisterNamedMob(164036, {
 -- === END: 164036 ===
 
 -- === ENTRY: 161798 ===
--- generated: ca4422b5a7b6
+-- generated: 2912e0b4e50b
 NS.RegisterNamedMob(161798, {
     name = "Desertion",
     subtitle = "Nightmare dragon",
@@ -3679,7 +3611,6 @@ NS.RegisterNamedMob(161798, {
         { "Status", "Killable" },
     },
     summary = [=[Desertion is a projection of a nightmare dragon located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342999,
@@ -3706,7 +3637,7 @@ NS.RegisterNamedMob(161798, {
 -- === END: 161798 ===
 
 -- === ENTRY: 173052 ===
--- generated: 2e0b12d5e5a9
+-- generated: 1707bd2f7582
 NS.RegisterNamedMob(173052, {
     name = "Dreadblossom Orchid",
     subtitle = "Lasher",
@@ -3720,7 +3651,6 @@ NS.RegisterNamedMob(173052, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadblossom Orchids are lashers located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338940,
@@ -3776,7 +3706,7 @@ NS.RegisterNamedMob(164238, {
 -- === END: 164238 ===
 
 -- === ENTRY: 166179 ===
--- generated: 284bab575920
+-- generated: 8d230574460d
 NS.RegisterNamedMob(166179, {
     name = "Darkwarren Ravager",
     subtitle = "Gorm flyer",
@@ -3790,7 +3720,6 @@ NS.RegisterNamedMob(166179, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwarren Ravagers are gorm flyers found at the Creeping Hive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -3811,7 +3740,7 @@ NS.RegisterNamedMob(166179, {
 -- === END: 166179 ===
 
 -- === ENTRY: 173781 ===
--- generated: 0a945e7150d1
+-- generated: da50ddc24a8d
 NS.RegisterNamedMob(173781, {
     name = "Disturbed Burrower",
     subtitle = "Gorm",
@@ -3827,7 +3756,6 @@ NS.RegisterNamedMob(173781, {
     summary = [=[
         Disturbed Burrowers are gormlings that sometimes spawn when Toothpick unearths Lost Animacones at Gormhive in Ardenweald during Old Stomping Grounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322980,
@@ -3846,7 +3774,7 @@ NS.RegisterNamedMob(173781, {
 -- === END: 173781 ===
 
 -- === ENTRY: 167694 ===
--- generated: b96dbc227e25
+-- generated: 575e04df7f9c
 NS.RegisterNamedMob(167694, {
     name = "Drustfallen Reaver",
     subtitle = "Drust",
@@ -3860,7 +3788,6 @@ NS.RegisterNamedMob(167694, {
         { "Status", "Killable" },
     },
     summary = [=[Drustfallen Reavers are Drust located in Darkreach in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257519,
@@ -3903,7 +3830,7 @@ NS.RegisterNamedMob(163991, {
 -- === END: 163991 ===
 
 -- === ENTRY: 167696 ===
--- generated: 2cb20725d69b
+-- generated: 4cea6d7f3b05
 NS.RegisterNamedMob(167696, {
     name = "Drust Lurker",
     subtitle = "Drust",
@@ -3918,7 +3845,6 @@ NS.RegisterNamedMob(167696, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Lurkers are Drust located in Darkreach in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278919,
@@ -3944,7 +3870,7 @@ NS.RegisterNamedMob(167696, {
 -- === END: 167696 ===
 
 -- === ENTRY: 163229 ===
--- generated: 6598e0695a21
+-- generated: 466c1e71697f
 NS.RegisterNamedMob(163229, {
     name = "Dustbrawl",
     subtitle = "Sandstorm elemental",
@@ -3958,7 +3884,6 @@ NS.RegisterNamedMob(163229, {
         { "Status", "Killable" },
     },
     summary = [=[Dustbrawl is a sandstorm elemental located in Gormhive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340844,
@@ -4025,7 +3950,7 @@ NS.RegisterNamedMob(163994, {
 -- === END: 163994 ===
 
 -- === ENTRY: 172085 ===
--- generated: 4f088dc606a5
+-- generated: 90cb418a29b3
 NS.RegisterNamedMob(172085, {
     name = "Estrik Drina",
     subtitle = "Matron",
@@ -4039,7 +3964,6 @@ NS.RegisterNamedMob(172085, {
         { "Status", "Killable" },
     },
     summary = [=[Estrik Drina is a matron located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340678,
@@ -4081,7 +4005,7 @@ NS.RegisterNamedMob(172085, {
 -- === END: 172085 ===
 
 -- === ENTRY: 161455 ===
--- generated: 66859f96c722
+-- generated: 4a2a9dd12aa0
 NS.RegisterNamedMob(161455, {
     name = "Drust Dreadweaver",
     subtitle = "Matron",
@@ -4095,7 +4019,6 @@ NS.RegisterNamedMob(161455, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Dreadweavers are matrons located in Tirna Noch in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340678,
@@ -4139,7 +4062,7 @@ NS.RegisterNamedMob(161455, {
 -- === END: 161455 ===
 
 -- === ENTRY: 171622 ===
--- generated: ebcc4252c244
+-- generated: 1774e3b165aa
 NS.RegisterNamedMob(171622, {
     name = "Drustcrazed Tender",
     subtitle = "Sylvar",
@@ -4153,7 +4076,6 @@ NS.RegisterNamedMob(171622, {
         { "Status", "Killable" },
     },
     summary = [=[Drustcrazed Tenders are sylvar located in Darkreach in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -4171,7 +4093,7 @@ NS.RegisterNamedMob(171622, {
 -- === END: 171622 ===
 
 -- === ENTRY: 170871 ===
--- generated: 349572361814
+-- generated: 7e6ec63d7c5b
 NS.RegisterNamedMob(170871, {
     name = "Drust Mindreaver",
     subtitle = "Drust",
@@ -4185,7 +4107,6 @@ NS.RegisterNamedMob(170871, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Mindreavers are Drust located in Blackthorn Grove in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333670,
@@ -4211,7 +4132,7 @@ NS.RegisterNamedMob(170871, {
 -- === END: 170871 ===
 
 -- === ENTRY: 167695 ===
--- generated: 6534e2bac067
+-- generated: 7b80fd71f444
 NS.RegisterNamedMob(167695, {
     name = "Drust Shadowflayer",
     subtitle = "Drust",
@@ -4225,7 +4146,6 @@ NS.RegisterNamedMob(167695, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Shadowflayers are Drust located in Darkreach in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -4251,7 +4171,7 @@ NS.RegisterNamedMob(167695, {
 -- === END: 167695 ===
 
 -- === ENTRY: 169762 ===
--- generated: 46ff9caece20
+-- generated: 8abf1e5652dc
 NS.RegisterNamedMob(169762, {
     name = "Duskfeather Wooper",
     subtitle = "Crane",
@@ -4265,7 +4185,6 @@ NS.RegisterNamedMob(169762, {
         { "Status", "Killable" },
     },
     summary = [=[Duskfeather Woopers are cranes located in western Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -4279,7 +4198,7 @@ NS.RegisterNamedMob(169762, {
 -- === END: 169762 ===
 
 -- === ENTRY: 164040 ===
--- generated: b171691ecfdc
+-- generated: cd5f66b9a1b2
 NS.RegisterNamedMob(164040, {
     name = "Duskwarren Gormling",
     subtitle = "Gorm",
@@ -4293,7 +4212,6 @@ NS.RegisterNamedMob(164040, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwarren Gormlings are gormlings located in Creeping Hive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322980,
@@ -4312,7 +4230,7 @@ NS.RegisterNamedMob(164040, {
 -- === END: 164040 ===
 
 -- === ENTRY: 171994 ===
--- generated: 4f3bf7776464
+-- generated: 4f0187f1f553
 NS.RegisterNamedMob(171994, {
     name = "Drust Aberration",
     subtitle = "Drust",
@@ -4326,7 +4244,6 @@ NS.RegisterNamedMob(171994, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Aberration is a Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278919,
@@ -4340,7 +4257,7 @@ NS.RegisterNamedMob(171994, {
 -- === END: 171994 ===
 
 -- === ENTRY: 171635 ===
--- generated: f194970b52cc
+-- generated: 6160b997f277
 NS.RegisterNamedMob(171635, {
     name = "Drustcrazed Keeper",
     subtitle = "Faerie",
@@ -4354,7 +4271,6 @@ NS.RegisterNamedMob(171635, {
         { "Status", "Killable" },
     },
     summary = [=[Drustcrazed Keepers are faeries located in Darkreach in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -4379,7 +4295,7 @@ NS.RegisterNamedMob(171635, {
 -- === END: 171635 ===
 
 -- === ENTRY: 163987 ===
--- generated: 5fcdb82aa753
+-- generated: 1dc96acae03f
 NS.RegisterNamedMob(163987, {
     name = "Dustwilt Mite",
     subtitle = "Gorm",
@@ -4394,7 +4310,6 @@ NS.RegisterNamedMob(163987, {
         { "Status", "Killable" },
     },
     summary = [=[Dustwilt Mites are gormlings located at Tirna Scithe in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322980,
@@ -4420,7 +4335,7 @@ NS.RegisterNamedMob(163987, {
 -- === END: 163987 ===
 
 -- === ENTRY: 167702 ===
--- generated: b259a47ae8ec
+-- generated: fb502ff8395e
 NS.RegisterNamedMob(167702, {
     name = "Ingra Drif",
     subtitle = "Drust",
@@ -4435,7 +4350,6 @@ NS.RegisterNamedMob(167702, {
         { "Status", "Killable" },
     },
     summary = [=[Ingra Drif is a Drust located in the Darkreach of Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340759,
@@ -4473,7 +4387,7 @@ NS.RegisterNamedMob(167702, {
 -- === END: 167702 ===
 
 -- === ENTRY: 160510 ===
--- generated: f5ec6db767ac
+-- generated: 5f9eaa672e5c
 NS.RegisterNamedMob(160510, {
     name = "Dreamweaver, As N'Zoth",
     subtitle = "Faerie",
@@ -4491,7 +4405,6 @@ NS.RegisterNamedMob(160510, {
 
         He's also one of several rare mobs that can be summoned by using the Night Fae Covenant's Anima Conductor to channel anima to Dreamsong Fenn, then speaking to Dapperdew at the Star Lake Amphitheater. Characters of any covenant can help defeat him once he's been summoned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343433,
@@ -4547,7 +4460,7 @@ NS.RegisterNamedMob(176338, {
 -- === END: 176338 ===
 
 -- === ENTRY: 176340 ===
--- generated: 070192411ace
+-- generated: 4edeef168493
 NS.RegisterNamedMob(176340, {
     name = "Dustwilt Larva",
     subtitle = "Gorm",
@@ -4563,7 +4476,6 @@ NS.RegisterNamedMob(176340, {
     summary = [=[
         Dustwilt Larvae are gormlings that spawn at the Mistveil Tangle in Ardenweald during A Night in the Woods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322980,
@@ -4582,7 +4494,7 @@ NS.RegisterNamedMob(176340, {
 -- === END: 176340 ===
 
 -- === ENTRY: 174724 ===
--- generated: 96d76dc1576f
+-- generated: 11178c13f85f
 NS.RegisterNamedMob(174724, {
     name = "Escapist Novel",
     subtitle = "Flying tome",
@@ -4596,7 +4508,6 @@ NS.RegisterNamedMob(174724, {
         { "Status", "Killable" },
     },
     summary = [=[Escapist Novel is a flying tome located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -4614,7 +4525,7 @@ NS.RegisterNamedMob(174724, {
 -- === END: 174724 ===
 
 -- === ENTRY: 166499 ===
--- generated: 82e53395a7a1
+-- generated: 29a4ba33e5db
 NS.RegisterNamedMob(166499, {
     name = "Dustwilt Reaper",
     subtitle = "Gorm flyer",
@@ -4628,7 +4539,6 @@ NS.RegisterNamedMob(166499, {
         { "Status", "Killable" },
     },
     summary = [=[Dustwilt Reapers are gorm flyers located in Tirna Scithe in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -4659,7 +4569,7 @@ NS.RegisterNamedMob(166499, {
 -- === END: 166499 ===
 
 -- === ENTRY: 175350 ===
--- generated: 21afd1b876fd
+-- generated: 191288f20047
 NS.RegisterNamedMob(175350, {
     name = "Falls Gulper",
     subtitle = "Ardenweald toad",
@@ -4673,7 +4583,6 @@ NS.RegisterNamedMob(175350, {
         { "Status", "Killable" },
     },
     summary = [=[Falls Gulpers are ardenweald toads located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275563,
@@ -4687,7 +4596,7 @@ NS.RegisterNamedMob(175350, {
 -- === END: 175350 ===
 
 -- === ENTRY: 170767 ===
--- generated: 05b9afd6c5d2
+-- generated: de0fba64faf4
 NS.RegisterNamedMob(170767, {
     name = "Engorged Borer",
     subtitle = "Gorm",
@@ -4701,7 +4610,6 @@ NS.RegisterNamedMob(170767, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Borers are gorm located in the Dusty Burrows in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -4729,7 +4637,7 @@ NS.RegisterNamedMob(170767, {
 -- === END: 170767 ===
 
 -- === ENTRY: 161806 ===
--- generated: c228eb3dc53b
+-- generated: 1758c671f5eb
 NS.RegisterNamedMob(161806, {
     name = "Extinction (Ardenweald)",
     subtitle = "Nightmare dragon",
@@ -4743,7 +4651,6 @@ NS.RegisterNamedMob(161806, {
         { "Status", "Killable" },
     },
     summary = [=[Extinction is a projection of a nightmare dragon located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342999,
@@ -4766,7 +4673,7 @@ NS.RegisterNamedMob(161806, {
 -- === END: 161806 ===
 
 -- === ENTRY: 171688 ===
--- generated: 457b112c9b75
+-- generated: b9beef28b685
 NS.RegisterNamedMob(171688, {
     name = "Faeflayer",
     subtitle = "Drust",
@@ -4780,7 +4687,6 @@ NS.RegisterNamedMob(171688, {
         { "Status", "Killable" },
     },
     summary = [=[Faeflayer is a Drust located in a cave behind a waterfall in the Shrouded Mire in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278920,
@@ -4816,7 +4722,7 @@ NS.RegisterNamedMob(171688, {
 -- === END: 171688 ===
 
 -- === ENTRY: 161797 ===
--- generated: aae13050321a
+-- generated: 04edf51354e0
 NS.RegisterNamedMob(161797, {
     name = "Failure",
     subtitle = "Nightmare dragon",
@@ -4830,7 +4736,6 @@ NS.RegisterNamedMob(161797, {
         { "Status", "Killable" },
     },
     summary = [=[Failure is a projection of a nightmare dragon located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342999,
@@ -4857,7 +4762,7 @@ NS.RegisterNamedMob(161797, {
 -- === END: 161797 ===
 
 -- === ENTRY: 163992 ===
--- generated: 31af6a629941
+-- generated: 58fdc178114a
 NS.RegisterNamedMob(163992, {
     name = "Dustwilt Scythehorn",
     subtitle = "Gorm",
@@ -4871,7 +4776,6 @@ NS.RegisterNamedMob(163992, {
         { "Status", "Killable" },
     },
     summary = [=[Dustwilt Scythehorns are gorm located at Tirna Scithe in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326848,
@@ -4904,7 +4808,7 @@ NS.RegisterNamedMob(163992, {
 -- === END: 163992 ===
 
 -- === ENTRY: 165401 ===
--- generated: 126a71732b6a
+-- generated: db0844bfce8e
 NS.RegisterNamedMob(165401, {
     name = "Egg-Tender Erys",
     subtitle = "Gorm",
@@ -4918,7 +4822,6 @@ NS.RegisterNamedMob(165401, {
         { "Status", "Killable" },
     },
     summary = [=[Egg-Tender Erys is a gorm located in the Banks of Life in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325782,
@@ -4970,7 +4873,7 @@ NS.RegisterNamedMob(164515, {
 -- === END: 164515 ===
 
 -- === ENTRY: 165420 ===
--- generated: b8740d8f78ae
+-- generated: 6595bd530c97
 NS.RegisterNamedMob(165420, {
     name = "Evolving Mite",
     subtitle = "Gorm",
@@ -4985,7 +4888,6 @@ NS.RegisterNamedMob(165420, {
         { "Status", "Killable" },
     },
     summary = [=[Evolving Mites are gormlings located in Gormhive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323000,
@@ -5003,7 +4905,7 @@ NS.RegisterNamedMob(165420, {
 -- === END: 165420 ===
 
 -- === ENTRY: 170847 ===
--- generated: 5299ee890dd4
+-- generated: dee5e54e702a
 NS.RegisterNamedMob(170847, {
     name = "Dustwilt Needler",
     subtitle = "Gorm flyer",
@@ -5017,7 +4919,6 @@ NS.RegisterNamedMob(170847, {
         { "Status", "Killable" },
     },
     summary = [=[Dustwilt Needler is a gorm flyer located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -5106,7 +5007,7 @@ NS.RegisterNamedMob(165418, {
 -- === END: 165418 ===
 
 -- === ENTRY: 159693 ===
--- generated: 044fa85237de
+-- generated: c85f2a2e2079
 NS.RegisterNamedMob(159693, {
     name = "Enthralled Gorm",
     subtitle = "Gorm",
@@ -5122,7 +5023,6 @@ NS.RegisterNamedMob(159693, {
     summary = [=[
         The Enthralled Gorm is a gorm found at the Spirit Glen in Ardenweald. It is ridden by Mizik the Haughty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326848,
@@ -5150,7 +5050,7 @@ NS.RegisterNamedMob(159693, {
 -- === END: 159693 ===
 
 -- === ENTRY: 163185 ===
--- generated: d41ad20fa31b
+-- generated: d50c7cdfb109
 NS.RegisterNamedMob(163185, {
     name = "Evolved Battlemite",
     subtitle = "Gorm",
@@ -5164,7 +5064,6 @@ NS.RegisterNamedMob(163185, {
         { "Status", "Killable" },
     },
     summary = [=[Evolved Battlemites are gorm that continuously attack the Gormhive Defense Wall in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -5187,7 +5086,7 @@ NS.RegisterNamedMob(163185, {
 -- === END: 163185 ===
 
 -- === ENTRY: 170791 ===
--- generated: ddb8e0291c17
+-- generated: c20a18d2209d
 NS.RegisterNamedMob(170791, {
     name = "Fallen Sylvar",
     subtitle = "Drust",
@@ -5201,7 +5100,6 @@ NS.RegisterNamedMob(170791, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Sylvar are Drust found at the Crumbled Ridge in Ardenweald during A Matter of Stealth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257517,
@@ -5244,7 +5142,7 @@ NS.RegisterNamedMob(170791, {
 -- === END: 170791 ===
 
 -- === ENTRY: 163451 ===
--- generated: 791acc75407f
+-- generated: 4735632f8bd4
 NS.RegisterNamedMob(163451, {
     name = "Feasting Gormling",
     subtitle = "Gorm",
@@ -5258,7 +5156,6 @@ NS.RegisterNamedMob(163451, {
         { "Status", "Killable" },
     },
     summary = [=[Feasting Gormlings are gormlings found at the Gormhive Defense Wall in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322980,
@@ -5272,7 +5169,7 @@ NS.RegisterNamedMob(163451, {
 -- === END: 163451 ===
 
 -- === ENTRY: 166914 ===
--- generated: 8af370cda2e1
+-- generated: c389b3d5e77e
 NS.RegisterNamedMob(166914, {
     name = "Fallen Keeper (Ardenweald)",
     subtitle = "Faerie",
@@ -5286,7 +5183,6 @@ NS.RegisterNamedMob(166914, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Keepers are faeries found at the Heart of the Forest in Ardenweald during Drust and Ashes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -5331,7 +5227,7 @@ NS.RegisterNamedMob(169774, {
 -- === END: 169774 ===
 
 -- === ENTRY: 162708 ===
--- generated: 81862e01dc56
+-- generated: 4d13f0dad897
 NS.RegisterNamedMob(162708, {
     name = "Gallak",
     subtitle = "Drust",
@@ -5345,7 +5241,6 @@ NS.RegisterNamedMob(162708, {
         { "Status", "Killable" },
     },
     summary = [=[Gallak is a Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340707,
@@ -5366,7 +5261,7 @@ NS.RegisterNamedMob(162708, {
 -- === END: 162708 ===
 
 -- === ENTRY: 157720 ===
--- generated: 2813a151e987
+-- generated: 34c71aca9266
 NS.RegisterNamedMob(157720, {
     name = "Fungal Destroyer",
     subtitle = "Sylvar",
@@ -5380,7 +5275,6 @@ NS.RegisterNamedMob(157720, {
         { "Status", "Killable" },
     },
     summary = [=[Fungal Destroyers are sylvar located in the Stalks in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -5422,7 +5316,7 @@ NS.RegisterNamedMob(157720, {
 -- === END: 157720 ===
 
 -- === ENTRY: 172069 ===
--- generated: 69f5d63701d3
+-- generated: 75b8c105ef3d
 NS.RegisterNamedMob(172069, {
     name = "Frightened Gladestalker",
     subtitle = "Shadowstalker",
@@ -5438,7 +5332,6 @@ NS.RegisterNamedMob(172069, {
     summary = [=[
         Frightened Gladestalkers are elite shadowstalkers located in the Mistveil Tangle in Ardenweald. Unlike the Fog-Frenzied Gladestalkers, they have not been driven mad by the mist and instead run about erratically in fear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340619,
@@ -5477,7 +5370,7 @@ NS.RegisterNamedMob(175242, {
 -- === END: 175242 ===
 
 -- === ENTRY: 177159 ===
--- generated: e4eeb86aa120
+-- generated: 1a0718d27230
 NS.RegisterNamedMob(177159, {
     name = "Soulburner Fraxin",
     subtitle = "Maw caster · Mawsworn",
@@ -5493,7 +5386,6 @@ NS.RegisterNamedMob(177159, {
     summary = [=[
         Soulburner Fraxin is a Maw caster located in Ardenweald during The Battle of Ardenweald. They kill Glittermint just as the Maw Walker and their allies show up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356244,
@@ -5531,7 +5423,7 @@ NS.RegisterNamedMob(177159, {
 -- === END: 177159 ===
 
 -- === ENTRY: 170448 ===
--- generated: 726fb793fcc0
+-- generated: ed84c49e694d
 NS.RegisterNamedMob(170448, {
     name = "Flourishing Hydra",
     subtitle = "Mandragora",
@@ -5545,7 +5437,6 @@ NS.RegisterNamedMob(170448, {
         { "Status", "Killable" },
     },
     summary = [=[Flourishing Hydras are mandragoras located at the Banks of Life in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340566,
@@ -5569,7 +5460,7 @@ NS.RegisterNamedMob(170448, {
 -- === END: 170448 ===
 
 -- === ENTRY: 167442 ===
--- generated: 3ade17d56a4a
+-- generated: 8ba6cff74f59
 NS.RegisterNamedMob(167442, {
     name = "Fledgeling Mistfeather",
     subtitle = "Veilwing",
@@ -5585,7 +5476,6 @@ NS.RegisterNamedMob(167442, {
     summary = [=[
         Fledgeling Mistfeathers are veilwings found near Mistfeather Nestkeepers in the Mistveil Tangle in Ardenweald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339031,
@@ -5599,7 +5489,7 @@ NS.RegisterNamedMob(167442, {
 -- === END: 167442 ===
 
 -- === ENTRY: 164922 ===
--- generated: d6d1b163dd6e
+-- generated: ab2f29421a64
 NS.RegisterNamedMob(164922, {
     name = "Foothills Vulpin",
     subtitle = "Vulpin",
@@ -5615,7 +5505,6 @@ NS.RegisterNamedMob(164922, {
     summary = [=[
         Foothills Vulpin are vulpin located in the Shrouded Mire in Ardenweald. They are found in the company of Foothills Kits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -5634,7 +5523,7 @@ NS.RegisterNamedMob(164922, {
 -- === END: 164922 ===
 
 -- === ENTRY: 165092 ===
--- generated: c9c4855590a7
+-- generated: 6a58575d20a3
 NS.RegisterNamedMob(165092, {
     name = "Forest Guardian",
     subtitle = "Runestag",
@@ -5650,7 +5539,6 @@ NS.RegisterNamedMob(165092, {
     summary = [=[
         Forest Guardians are runestags located at Elder Stand in Ardenweald. They are accompanied by Runestag Younglings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323229,
@@ -5678,7 +5566,7 @@ NS.RegisterNamedMob(165092, {
 -- === END: 165092 ===
 
 -- === ENTRY: 165224 ===
--- generated: 15402fdc6abb
+-- generated: 9f29b9e808af
 NS.RegisterNamedMob(165224, {
     name = "Feederfly",
     subtitle = "Gorm flyer",
@@ -5692,7 +5580,6 @@ NS.RegisterNamedMob(165224, {
         { "Status", "Killable" },
     },
     summary = [=[Feederflies are gorm flyers located at the Crumbled Ridge in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -5710,7 +5597,7 @@ NS.RegisterNamedMob(165224, {
 -- === END: 165224 ===
 
 -- === ENTRY: 172071 ===
--- generated: 6eb5f3077b0f
+-- generated: 12c163b11486
 NS.RegisterNamedMob(172071, {
     name = "Fog-Frenzied Gladestalker",
     subtitle = "Shadowstalker",
@@ -5724,7 +5611,6 @@ NS.RegisterNamedMob(172071, {
         { "Status", "Killable" },
     },
     summary = [=[Fog-Frenzied Gladestalkers are elite shadowstalkers located in the Mistveil Tangle in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -5776,7 +5662,7 @@ NS.RegisterNamedMob(169860, {
 -- === END: 169860 ===
 
 -- === ENTRY: 167697 ===
--- generated: 667d75dbfb27
+-- generated: bec526af3f65
 NS.RegisterNamedMob(167697, {
     name = "Foul Crusher",
     subtitle = "Drust",
@@ -5790,7 +5676,6 @@ NS.RegisterNamedMob(167697, {
         { "Status", "Killable" },
     },
     summary = [=[Foul Crushers are Drust located in Darkreach in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325605,
@@ -5832,7 +5717,7 @@ NS.RegisterNamedMob(164923, {
 -- === END: 164923 ===
 
 -- === ENTRY: 173409 ===
--- generated: 6fad42511bb8
+-- generated: ee76a9406fe0
 NS.RegisterNamedMob(173409, {
     name = "Fortified Desiccator",
     subtitle = "Gorm",
@@ -5846,7 +5731,6 @@ NS.RegisterNamedMob(173409, {
         { "Status", "Killable" },
     },
     summary = [=[The Fortified Desiccator is a gorm found at Gormhive in Ardenweald during Piercing the Shell.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326848,
@@ -5881,7 +5765,7 @@ NS.RegisterNamedMob(173409, {
 -- === END: 173409 ===
 
 -- === ENTRY: 161581 ===
--- generated: 18c1a4eff1c0
+-- generated: e0d7e500ee46
 NS.RegisterNamedMob(161581, {
     name = "Fulyar the Destroyer",
     subtitle = "Drust",
@@ -5898,7 +5782,6 @@ NS.RegisterNamedMob(161581, {
     summary = [=[
         Fulyar the Destroyer is a Drust brute that attacks Hibernal Hollow in Ardenweald during Battle for Hibernal Hollow. It is also seen at Tirna Noch during Sparkles Rain from Above.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325696,
@@ -5930,7 +5813,7 @@ NS.RegisterNamedMob(161581, {
 -- === END: 161581 ===
 
 -- === ENTRY: 166919 ===
--- generated: e4b0a6a13950
+-- generated: 38cdc75c8fbc
 NS.RegisterNamedMob(166919, {
     name = "Foul Slayer",
     subtitle = "Drust",
@@ -5945,7 +5828,6 @@ NS.RegisterNamedMob(166919, {
         { "Status", "Killable" },
     },
     summary = [=[Foul Slayers are Drust found at the Heart of the Forest in Ardenweald during Drust and Ashes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340642,
@@ -5970,7 +5852,7 @@ NS.RegisterNamedMob(166919, {
 -- === END: 166919 ===
 
 -- === ENTRY: 168967 ===
--- generated: 9b425ee98138
+-- generated: e06bb8e5c457
 NS.RegisterNamedMob(168967, {
     name = "Gerwyn",
     subtitle = "Drust",
@@ -5986,7 +5868,6 @@ NS.RegisterNamedMob(168967, {
     summary = [=[
         Gerwyn is a Drust found fighting Lady Moonberry at the Heart of the Forest in Ardenweald during Drust and Ashes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340759,
@@ -6007,7 +5888,7 @@ NS.RegisterNamedMob(168967, {
 -- === END: 168967 ===
 
 -- === ENTRY: 168960 ===
--- generated: 569ee0430c61
+-- generated: 400af72cc0fa
 NS.RegisterNamedMob(168960, {
     name = "Fulfir the Scarred",
     subtitle = "Drust",
@@ -6023,7 +5904,6 @@ NS.RegisterNamedMob(168960, {
     summary = [=[
         Fulfir the Scarred is a Drust brute found fighting Droman Aliothe at the Heart of the Forest in Ardenweald during Drust and Ashes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325696,
@@ -6044,7 +5924,7 @@ NS.RegisterNamedMob(168960, {
 -- === END: 168960 ===
 
 -- === ENTRY: 163967 ===
--- generated: 800e3d08c6b3
+-- generated: 4c910c1fb63b
 NS.RegisterNamedMob(163967, {
     name = "Gnarlbranch Wrecker",
     subtitle = "Spriggan · Gnarlbranch",
@@ -6059,7 +5939,6 @@ NS.RegisterNamedMob(163967, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlbranch Wreckers are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340975,
@@ -6098,7 +5977,7 @@ NS.RegisterNamedMob(163967, {
 -- === END: 163967 ===
 
 -- === ENTRY: 165685 ===
--- generated: 4c0e11922159
+-- generated: ccb675d0d821
 NS.RegisterNamedMob(165685, {
     name = "Glen Grazer",
     subtitle = "Cloudrunner",
@@ -6114,7 +5993,6 @@ NS.RegisterNamedMob(165685, {
     summary = [=[
         Glen Grazers are cloudrunners located in the Shrouded Mire in Ardenweald. Some are followed around by Glenfoals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -6128,7 +6006,7 @@ NS.RegisterNamedMob(165685, {
 -- === END: 165685 ===
 
 -- === ENTRY: 170733 ===
--- generated: aa37abfb54fa
+-- generated: 339b578fe8ea
 NS.RegisterNamedMob(170733, {
     name = "Gorged Decayfly",
     subtitle = "Firefly",
@@ -6143,7 +6021,6 @@ NS.RegisterNamedMob(170733, {
         { "Status", "Killable" },
     },
     summary = [=[Gorged Decayflies are fireflies located in the Shrouded Mire in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258222,
@@ -6161,7 +6038,7 @@ NS.RegisterNamedMob(170733, {
 -- === END: 170733 ===
 
 -- === ENTRY: 160506 ===
--- generated: 3b051765c5b3
+-- generated: 8ce21cf63e27
 NS.RegisterNamedMob(160506, {
     name = "Glimmerdust, As Kil'jaeden",
     subtitle = "Faerie",
@@ -6179,7 +6056,6 @@ NS.RegisterNamedMob(160506, {
 
         She's also one of several rare mobs that can be summoned by using the Night Fae Covenant's Anima Conductor to channel anima to Dreamsong Fenn, then speaking to Dapperdew at the Star Lake Amphitheater. Characters of any covenant can help defeat her once she's been summoned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342562,
@@ -6245,7 +6121,7 @@ NS.RegisterNamedMob(160506, {
 -- === END: 160506 ===
 
 -- === ENTRY: 165094 ===
--- generated: 8133a2f761a0
+-- generated: eb9872f2530f
 NS.RegisterNamedMob(165094, {
     name = "Gladestalker",
     subtitle = "Shadowstalker",
@@ -6261,7 +6137,6 @@ NS.RegisterNamedMob(165094, {
     summary = [=[
         Gladestalkers are elite shadowstalkers located in Elder Stand in Ardenweald. They occasionally attack nearby Forest Guardians and Runestag Younglings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -6287,7 +6162,7 @@ NS.RegisterNamedMob(165094, {
 -- === END: 165094 ===
 
 -- === ENTRY: 168530 ===
--- generated: 2e9ae4b11fa0
+-- generated: a64275b04416
 NS.RegisterNamedMob(168530, {
     name = "Gorduk",
     subtitle = "Vorkai",
@@ -6301,7 +6176,6 @@ NS.RegisterNamedMob(168530, {
         { "Location", "Ardenweald" },
     },
     summary = [=[Gorduk is a vorkai located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324447,
@@ -6352,7 +6226,7 @@ NS.RegisterNamedMob(165690, {
 -- === END: 165690 ===
 
 -- === ENTRY: 165579 ===
--- generated: d1590eafcf5a
+-- generated: 82973b231d76
 NS.RegisterNamedMob(165579, {
     name = "Glimmerdust, As Jaina",
     subtitle = "Faerie",
@@ -6370,7 +6244,6 @@ NS.RegisterNamedMob(165579, {
 
         She's also one of several rare mobs that can be summoned by using the Night Fae Covenant's Anima Conductor to channel anima to Dreamsong Fenn, then speaking to Dapperdew at the Star Lake Amphitheater. Characters of any covenant can help defeat her once she's been summoned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340770,
@@ -6395,7 +6268,7 @@ NS.RegisterNamedMob(165579, {
 -- === END: 165579 ===
 
 -- === ENTRY: 165910 ===
--- generated: 7219d7da4c99
+-- generated: f32ae8412fd8
 NS.RegisterNamedMob(165910, {
     name = "Gnarlbranch Boggart",
     subtitle = "Boggart · Gnarlbranch",
@@ -6410,7 +6283,6 @@ NS.RegisterNamedMob(165910, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlbranch Boggarts are boggarts located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330632,
@@ -6451,7 +6323,7 @@ NS.RegisterNamedMob(165910, {
 -- === END: 165910 ===
 
 -- === ENTRY: 172083 ===
--- generated: b36ceaa49b3d
+-- generated: e2848247b5b2
 NS.RegisterNamedMob(172083, {
     name = "Goregullet",
     subtitle = "Gorm",
@@ -6465,7 +6337,6 @@ NS.RegisterNamedMob(172083, {
         { "Status", "Killable" },
     },
     summary = [=[Goregullet is a gorm located at Tirna Scithe in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325782,
@@ -6525,7 +6396,7 @@ NS.RegisterNamedMob(159006, {
 -- === END: 159006 ===
 
 -- === ENTRY: 169205 ===
--- generated: 6dec90698a8a
+-- generated: 9d80268ebb55
 NS.RegisterNamedMob(169205, {
     name = "Gobbling Blossom",
     subtitle = "Lasher",
@@ -6540,7 +6411,6 @@ NS.RegisterNamedMob(169205, {
         { "Status", "Killable" },
     },
     summary = [=[Gobbling Blossoms are lashers located in Tranquil Pools in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340578,
@@ -6580,7 +6450,7 @@ NS.RegisterNamedMob(169862, {
 -- === END: 169862 ===
 
 -- === ENTRY: 170068 ===
--- generated: 5b669dfe0dc2
+-- generated: c45b37acb401
 NS.RegisterNamedMob(170068, {
     name = "Glimmerfur Vulpin",
     subtitle = "Vulpin",
@@ -6595,7 +6465,6 @@ NS.RegisterNamedMob(170068, {
         { "Status", "Killable" },
     },
     summary = [=[Glimmerfur Vulpin are vulpin located at Elder Stand in Ardenweald and in the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -6619,7 +6488,7 @@ NS.RegisterNamedMob(170068, {
 -- === END: 170068 ===
 
 -- === ENTRY: 173687 ===
--- generated: 084e8554d268
+-- generated: c4ca8c765fc9
 NS.RegisterNamedMob(173687, {
     name = "Glowgullet Bull",
     subtitle = "Ardenweald toad",
@@ -6633,7 +6502,6 @@ NS.RegisterNamedMob(173687, {
         { "Status", "Killable" },
     },
     summary = [=[Glowgullet Bulls are ardenweald toads located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342896,
@@ -6649,7 +6517,7 @@ NS.RegisterNamedMob(173687, {
 -- === END: 173687 ===
 
 -- === ENTRY: 173688 ===
--- generated: 7f944d8e823d
+-- generated: 278d4748511f
 NS.RegisterNamedMob(173688, {
     name = "Glowgullet Croaker",
     subtitle = "Ardenweald toad",
@@ -6663,7 +6531,6 @@ NS.RegisterNamedMob(173688, {
         { "Status", "Killable" },
     },
     summary = [=[Glowgullet Croakers are ardenweald toads located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342896,
@@ -6679,7 +6546,7 @@ NS.RegisterNamedMob(173688, {
 -- === END: 173688 ===
 
 -- === ENTRY: 170070 ===
--- generated: fd2ad8cb4b87
+-- generated: 072468d6a0ad
 NS.RegisterNamedMob(170070, {
     name = "Glimmerfur Denwatcher",
     subtitle = "Vulpin",
@@ -6693,7 +6560,6 @@ NS.RegisterNamedMob(170070, {
         { "Status", "Killable" },
     },
     summary = [=[Glimmerfur Denwatchers are vulpin located at Elder Stand in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -6735,7 +6601,7 @@ NS.RegisterNamedMob(170069, {
 -- === END: 170069 ===
 
 -- === ENTRY: 165914 ===
--- generated: 3cece5e6e2e3
+-- generated: 8b4054a20676
 NS.RegisterNamedMob(165914, {
     name = "Glitterfeather Wader",
     subtitle = "Crane",
@@ -6749,7 +6615,6 @@ NS.RegisterNamedMob(165914, {
         { "Status", "Killable" },
     },
     summary = [=[Glitterfeather Waders are cranes located at the Glitterfall Heights in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -6783,7 +6648,7 @@ NS.RegisterNamedMob(166456, {
 -- === END: 166456 ===
 
 -- === ENTRY: 163370 ===
--- generated: ba88464fed85
+-- generated: d2562e30e3ef
 NS.RegisterNamedMob(163370, {
     name = "Gormbore",
     subtitle = "Gorm",
@@ -6797,7 +6662,6 @@ NS.RegisterNamedMob(163370, {
         { "Status", "Killable" },
     },
     summary = [=[Gormbore is a gorm located in Gormhive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325855,
@@ -6836,7 +6700,7 @@ NS.RegisterNamedMob(163370, {
 -- === END: 163370 ===
 
 -- === ENTRY: 158364 ===
--- generated: 3fb68109e5d8
+-- generated: a7919bf7d121
 NS.RegisterNamedMob(158364, {
     name = "Gorm Ravener",
     subtitle = "Gorm",
@@ -6850,7 +6714,6 @@ NS.RegisterNamedMob(158364, {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Raveners are gorm located at the Banks of Life in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -6876,7 +6739,7 @@ NS.RegisterNamedMob(158364, {
 -- === END: 158364 ===
 
 -- === ENTRY: gorm_matriarch ===
--- generated: bf44fadd2bd1
+-- generated: 09ada8944b0c
 NS.RegisterNamedMob("gorm_matriarch", {
     name = "Gorm Matriarch",
     subtitle = "Gorm",
@@ -6890,7 +6753,6 @@ NS.RegisterNamedMob("gorm_matriarch", {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Matriarchs are gorm located in Ardenweald. One took Master Sha'lor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322909,
@@ -6957,7 +6819,7 @@ NS.RegisterNamedMob(158426, {
 -- === END: 158426 ===
 
 -- === ENTRY: 165427 ===
--- generated: ca7c18f3b7ac
+-- generated: ff44f4b839cc
 NS.RegisterNamedMob(165427, {
     name = "Gorm Harrier",
     subtitle = "Gorm flyer",
@@ -6971,7 +6833,6 @@ NS.RegisterNamedMob(165427, {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Harriers are gorm flyers located at the Banks of Life in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -6989,7 +6850,7 @@ NS.RegisterNamedMob(165427, {
 -- === END: 165427 ===
 
 -- === ENTRY: 160076 ===
--- generated: ac449d5c4e30
+-- generated: bd54160dfeff
 NS.RegisterNamedMob(160076, {
     name = "Gorm Borer",
     subtitle = "Gorm",
@@ -7003,7 +6864,6 @@ NS.RegisterNamedMob(160076, {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Borers are gorm located in the Dusty Burrows in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326830,
@@ -7024,7 +6884,7 @@ NS.RegisterNamedMob(160076, {
 -- === END: 160076 ===
 
 -- === ENTRY: gorm_slicer ===
--- generated: 699cc8449f5b
+-- generated: ea9dd8aabf77
 NS.RegisterNamedMob("gorm_slicer", {
     name = "Gorm Slicer",
     subtitle = "Gorm",
@@ -7038,7 +6898,6 @@ NS.RegisterNamedMob("gorm_slicer", {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Slicers are gorm located in the Dusty Burrows in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -7064,7 +6923,7 @@ NS.RegisterNamedMob("gorm_slicer", {
 -- === END: gorm_slicer ===
 
 -- === ENTRY: 160075 ===
--- generated: d535d61ff698
+-- generated: eb004285329e
 NS.RegisterNamedMob(160075, {
     name = "Gorm Spewer",
     subtitle = "Gorm",
@@ -7079,7 +6938,6 @@ NS.RegisterNamedMob(160075, {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Spewers are gorm located in the Dusty Burrows in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325782,
@@ -7153,7 +7011,7 @@ NS.RegisterNamedMob("gorm_rootstinger", {
 -- === END: gorm_rootstinger ===
 
 -- === ENTRY: gorm_egg_tender ===
--- generated: b29a205735e5
+-- generated: 72e621b05edc
 NS.RegisterNamedMob("gorm_egg_tender", {
     name = "Gorm Egg Tender",
     subtitle = "Gorm flyer",
@@ -7167,7 +7025,6 @@ NS.RegisterNamedMob("gorm_egg_tender", {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Egg Tenders are gorm flyers found at Gormhive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -7193,7 +7050,7 @@ NS.RegisterNamedMob("gorm_egg_tender", {
 -- === END: gorm_egg_tender ===
 
 -- === ENTRY: 163433 ===
--- generated: 5bce7e6f3d0a
+-- generated: 494e79411344
 NS.RegisterNamedMob(163433, {
     name = "Gorm Encroacher",
     subtitle = "Gorm",
@@ -7207,7 +7064,6 @@ NS.RegisterNamedMob(163433, {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Encroachers are gorm found at the Gormhive Defense Wall in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -7230,7 +7086,7 @@ NS.RegisterNamedMob(163433, {
 -- === END: 163433 ===
 
 -- === ENTRY: 158948 ===
--- generated: aaa264987b27
+-- generated: 5ab94b98d2db
 NS.RegisterNamedMob(158948, {
     name = "Gorm Hulk",
     subtitle = "Gorm",
@@ -7245,7 +7101,6 @@ NS.RegisterNamedMob(158948, {
         { "Status", "Killable" },
     },
     summary = [=[The Gorm Hulk is a gorm found inside a small cave at the Tranquil Pools in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326848,
@@ -7265,7 +7120,7 @@ NS.RegisterNamedMob(158948, {
 -- === END: 158948 ===
 
 -- === ENTRY: 163316 ===
--- generated: 2c2dd248d977
+-- generated: a6e5ea5f8392
 NS.RegisterNamedMob(163316, {
     name = "Gorm Rampager",
     subtitle = "Gorm",
@@ -7279,7 +7134,6 @@ NS.RegisterNamedMob(163316, {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Rampagers are gorm found at Gormhive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339382,
@@ -7306,7 +7160,7 @@ NS.RegisterNamedMob(163316, {
 -- === END: 163316 ===
 
 -- === ENTRY: 163186 ===
--- generated: 1fbedfb4b04c
+-- generated: 41e371bb00e1
 NS.RegisterNamedMob(163186, {
     name = "Gorm Secretor",
     subtitle = "Gorm",
@@ -7320,7 +7174,6 @@ NS.RegisterNamedMob(163186, {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Secretors are gorm found at Gormhive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339382,
@@ -7346,7 +7199,7 @@ NS.RegisterNamedMob(163186, {
 -- === END: 163186 ===
 
 -- === ENTRY: 172983 ===
--- generated: d6800f028896
+-- generated: 466255b29363
 NS.RegisterNamedMob(172983, {
     name = "Grand Blue Heron",
     subtitle = "Crane",
@@ -7360,7 +7213,6 @@ NS.RegisterNamedMob(172983, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Blue Herons are cranes found directly southeast of the Heart of the Forest in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339007,
@@ -7374,7 +7226,7 @@ NS.RegisterNamedMob(172983, {
 -- === END: 172983 ===
 
 -- === ENTRY: 169975 ===
--- generated: 520227105865
+-- generated: aaa2ae70e4e9
 NS.RegisterNamedMob(169975, {
     name = "Gorm Spitter",
     subtitle = "Gorm",
@@ -7389,7 +7241,6 @@ NS.RegisterNamedMob(169975, {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Spitters are gorm that spawn when a player approaches a Decayed Husk in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325782,
@@ -7426,7 +7277,7 @@ NS.RegisterNamedMob(165646, {
 -- === END: 165646 ===
 
 -- === ENTRY: 169970 ===
--- generated: bc3ad2c2d1c0
+-- generated: 378ba3bf3dfa
 NS.RegisterNamedMob(169970, {
     name = "Gormling Burrower",
     subtitle = "Gorm",
@@ -7441,7 +7292,6 @@ NS.RegisterNamedMob(169970, {
         { "Status", "Killable" },
     },
     summary = [=[Gormling Burrowers are gormlings that spawn when a player approaches a Decayed Husk in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322980,
@@ -7460,7 +7310,7 @@ NS.RegisterNamedMob(169970, {
 -- === END: 169970 ===
 
 -- === ENTRY: 169976 ===
--- generated: 8d700648c632
+-- generated: 23786caf75de
 NS.RegisterNamedMob(169976, {
     name = "Gorm Cleaver",
     subtitle = "Gorm",
@@ -7474,7 +7324,6 @@ NS.RegisterNamedMob(169976, {
         { "Status", "Killable" },
     },
     summary = [=[Gorm Cleavers are gorm that spawn when a player approaches a Decayed Husk in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326830,
@@ -7488,7 +7337,7 @@ NS.RegisterNamedMob(169976, {
 -- === END: 169976 ===
 
 -- === ENTRY: 172722 ===
--- generated: 8d5370a186f9
+-- generated: 77705d4ef359
 NS.RegisterNamedMob(172722, {
     name = "Grove Prowler",
     subtitle = "Vulpin",
@@ -7502,7 +7351,6 @@ NS.RegisterNamedMob(172722, {
         { "Status", "Killable" },
     },
     summary = [=[Grove Prowlers are vulpin located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -7525,7 +7373,7 @@ NS.RegisterNamedMob(172722, {
 -- === END: 172722 ===
 
 -- === ENTRY: 170856 ===
--- generated: d051c31863d1
+-- generated: 1341fd09646b
 NS.RegisterNamedMob(170856, {
     name = "Highland Runestag",
     subtitle = "Runestag",
@@ -7539,7 +7387,6 @@ NS.RegisterNamedMob(170856, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Runestags are runestags located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323229,
@@ -7595,7 +7442,7 @@ NS.RegisterNamedMob(166073, {
 -- === END: 166073 ===
 
 -- === ENTRY: 172073 ===
--- generated: 3db6e90d2b9e
+-- generated: 4aadf3d944fd
 NS.RegisterNamedMob(172073, {
     name = "Hazebroken Guardian",
     subtitle = "Runestag",
@@ -7609,7 +7456,6 @@ NS.RegisterNamedMob(172073, {
         { "Status", "Killable" },
     },
     summary = [=[Hazebroken Guardians are runestags located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323229,
@@ -7642,7 +7488,7 @@ NS.RegisterNamedMob(172073, {
 -- === END: 172073 ===
 
 -- === ENTRY: 172191 ===
--- generated: ec1b2d21558b
+-- generated: ae336e5d6b12
 NS.RegisterNamedMob(172191, {
     name = "Grove Disruptor",
     subtitle = "Drust",
@@ -7656,7 +7502,6 @@ NS.RegisterNamedMob(172191, {
         { "Status", "Killable" },
     },
     summary = [=[Grove Disruptors are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325549,
@@ -7702,7 +7547,7 @@ NS.RegisterNamedMob("gweyir", {
 -- === END: gweyir ===
 
 -- === ENTRY: 170877 ===
--- generated: ab7b70819f8e
+-- generated: 17b6f6c5bdb4
 NS.RegisterNamedMob(170877, {
     name = "Hemot",
     subtitle = "Devourer",
@@ -7716,7 +7561,6 @@ NS.RegisterNamedMob(170877, {
         { "Status", "Killable" },
     },
     summary = [=[Hemot is a devourer located in Mistveil Tangle in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -7743,7 +7587,7 @@ NS.RegisterNamedMob(170877, {
 -- === END: 170877 ===
 
 -- === ENTRY: 158520 ===
--- generated: 02006614cfc8
+-- generated: c4dc395adf8f
 NS.RegisterNamedMob(158520, {
     name = "Highlands Eirefly",
     subtitle = "Firefly",
@@ -7757,7 +7601,6 @@ NS.RegisterNamedMob(158520, {
         { "Status", "Killable" },
     },
     summary = [=[Highlands Eireflies are fireflies located in the Gossamer Cliffs in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270831,
@@ -7775,7 +7618,7 @@ NS.RegisterNamedMob(158520, {
 -- === END: 158520 ===
 
 -- === ENTRY: 164112 ===
--- generated: 93f44ed9c999
+-- generated: ff0f1279003c
 NS.RegisterNamedMob(164112, {
     name = "Humon'gozz",
     subtitle = "Fungret",
@@ -7791,7 +7634,6 @@ NS.RegisterNamedMob(164112, {
     summary = [=[
         Humon'gozz is a rare elite fungret that can be spawned in a grove in northwestern Ardenweald, between the Stalks and the Gossamer Cliffs. In order to spawn them, players must first loot an Unusually Large Mushroom from any mob in Ardenweald, Mists of Tirna Scithe, or De Other Side, and then plant it in the pile of Damp Loam before the item's 20-minute duration runs out. This will spawn a Rapidly Growing Mushroom which then transforms into Humon'gozz after 60 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319367,
@@ -7809,7 +7651,7 @@ NS.RegisterNamedMob(164112, {
 -- === END: 164112 ===
 
 -- === ENTRY: 169331 ===
--- generated: bed93f31d909
+-- generated: 1547c8ad8820
 NS.RegisterNamedMob(169331, {
     name = "\"Granny\"",
     subtitle = "Boggart",
@@ -7826,7 +7668,6 @@ NS.RegisterNamedMob(169331, {
     summary = [=[
         "Granny" is a boggart initially disguised as a dead sylvar lying inside a cave in the Shrouded Mire in Ardenweald. Nelwyn, who is in fact three disguised Mire Tricksters, lures adventurers into the cave to help her "sick granny", but when they inspect the corpse, the boggart shapeshifts into a shadowstalker and attacks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273892,
@@ -7867,7 +7708,7 @@ NS.RegisterNamedMob(166075, {
 -- === END: 166075 ===
 
 -- === ENTRY: 173007 ===
--- generated: 1b29f2574223
+-- generated: 292209b6df70
 NS.RegisterNamedMob(173007, {
     name = "Grinning Meadowstalker",
     subtitle = "Shadowstalker · Northern Soryn's Meadow, Ardenweald",
@@ -7882,7 +7723,6 @@ NS.RegisterNamedMob(173007, {
     summary = [=[
         Grinning Meadowstalkers are shadowstalkers located in the northern parts of Soryn's Meadow in Ardenweald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 289848,
@@ -7896,7 +7736,7 @@ NS.RegisterNamedMob(173007, {
 -- === END: 173007 ===
 
 -- === ENTRY: 164477 ===
--- generated: 12701d20ab83
+-- generated: a0517297ef64
 NS.RegisterNamedMob(164477, {
     name = "Deathbinder Hroth",
     subtitle = "Drust",
@@ -7912,7 +7752,6 @@ NS.RegisterNamedMob(164477, {
     summary = [=[
         Deathbinder Hroth is a Drust located in Darkreach in Ardenweald. He is attempting to corrupt Starbright.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341105,
@@ -7952,7 +7791,7 @@ NS.RegisterNamedMob(164477, {
 -- === END: 164477 ===
 
 -- === ENTRY: 170853 ===
--- generated: 85a420a80458
+-- generated: 3db57e65a944
 NS.RegisterNamedMob(170853, {
     name = "Highland Bull",
     subtitle = "Runestag",
@@ -7966,7 +7805,6 @@ NS.RegisterNamedMob(170853, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Bulls are runestags located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323229,
@@ -7989,7 +7827,7 @@ NS.RegisterNamedMob(170853, {
 -- === END: 170853 ===
 
 -- === ENTRY: 170852 ===
--- generated: 47362432f02d
+-- generated: 88f4e8606323
 NS.RegisterNamedMob(170852, {
     name = "Highland Runedeer",
     subtitle = "Runedeer",
@@ -8003,7 +7841,6 @@ NS.RegisterNamedMob(170852, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Runedeer are runedeer located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322745,
@@ -8017,7 +7854,7 @@ NS.RegisterNamedMob(170852, {
 -- === END: 170852 ===
 
 -- === ENTRY: 162697 ===
--- generated: d4869c992c7d
+-- generated: 6d4be1b2a80b
 NS.RegisterNamedMob(162697, {
     name = "Haassert",
     subtitle = "Drust",
@@ -8031,7 +7868,6 @@ NS.RegisterNamedMob(162697, {
         { "Status", "Killable" },
     },
     summary = [=[Haassert is a Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341084,
@@ -8101,7 +7937,7 @@ NS.RegisterNamedMob(174836, {
 -- === END: 174836 ===
 
 -- === ENTRY: 172979 ===
--- generated: d63a7b153824
+-- generated: fe6d73196c5a
 NS.RegisterNamedMob(172979, {
     name = "Honeydew Sporeflutterer",
     subtitle = "Ardenmoth",
@@ -8117,7 +7953,6 @@ NS.RegisterNamedMob(172979, {
     summary = [=[
         Honeydew Sporeflutterers are ardenmoths found west and south of the Heart of the Forest, and just east of Blackthorn Grove in Ardenweald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -8135,7 +7970,7 @@ NS.RegisterNamedMob(172979, {
 -- === END: 172979 ===
 
 -- === ENTRY: 166917 ===
--- generated: 51bb00de7569
+-- generated: a5cdcc7c40b5
 NS.RegisterNamedMob(166917, {
     name = "Grove Wrecker",
     subtitle = "Drust",
@@ -8151,7 +7986,6 @@ NS.RegisterNamedMob(166917, {
     summary = [=[
         Grove Wreckers are Drust brutes found at the Heart of the Forest in Ardenweald during Drust and Ashes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325605,
@@ -8169,7 +8003,7 @@ NS.RegisterNamedMob(166917, {
 -- === END: 166917 ===
 
 -- === ENTRY: 169836 ===
--- generated: 2936319cf2e0
+-- generated: 8523a2398a3d
 NS.RegisterNamedMob(169836, {
     name = "Invasive Terror",
     subtitle = "Mandragora",
@@ -8183,7 +8017,6 @@ NS.RegisterNamedMob(169836, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Terrors are mandragoras located in northwestern Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340566,
@@ -8207,7 +8040,7 @@ NS.RegisterNamedMob(169836, {
 -- === END: 169836 ===
 
 -- === ENTRY: 167851 ===
--- generated: a91389e8db84
+-- generated: 1b809a2f6839
 NS.RegisterNamedMob(167851, {
     name = "Egg-Tender Leh'go",
     subtitle = "Gorm",
@@ -8223,7 +8056,6 @@ NS.RegisterNamedMob(167851, {
     summary = [=[
         Egg-Tender Leh'go is a gorm located in the Dusty Burrows in Ardenweald. It appears after breaking the eggs in the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342519,
@@ -8252,7 +8084,7 @@ NS.RegisterNamedMob(167851, {
 -- === END: 167851 ===
 
 -- === ENTRY: 174730 ===
--- generated: 6f4e6160f283
+-- generated: d8bc962d3a05
 NS.RegisterNamedMob(174730, {
     name = "Invasive Creeper",
     subtitle = "Drust",
@@ -8267,7 +8099,6 @@ NS.RegisterNamedMob(174730, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Creepers are Drust located in the Grove of Awakening in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278919,
@@ -8293,7 +8124,7 @@ NS.RegisterNamedMob(174730, {
 -- === END: 174730 ===
 
 -- === ENTRY: juvenile_runedeer ===
--- generated: 63ec30522c2d
+-- generated: 6a6c42e768aa
 NS.RegisterNamedMob("juvenile_runedeer", {
     name = "Juvenile Runedeer",
     subtitle = "Runestag",
@@ -8307,7 +8138,6 @@ NS.RegisterNamedMob("juvenile_runedeer", {
         { "Status", "Killable" },
     },
     summary = [=[Juvenile Runedeer are runestags located in eastern and western Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322745,
@@ -8348,7 +8178,7 @@ NS.RegisterNamedMob(164802, {
 -- === END: 164802 ===
 
 -- === ENTRY: 173940 ===
--- generated: 33849d77a724
+-- generated: 6e41eb5cac8e
 NS.RegisterNamedMob(173940, {
     name = "Izik the Dissolver",
     subtitle = "Gorm",
@@ -8362,7 +8192,6 @@ NS.RegisterNamedMob(173940, {
         { "Status", "Killable" },
     },
     summary = [=[Izik the Dissolver is a gorm located in the Banks of Life in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325782,
@@ -8388,7 +8217,7 @@ NS.RegisterNamedMob(173940, {
 -- === END: 173940 ===
 
 -- === ENTRY: 164874 ===
--- generated: e60cd7aa3bf9
+-- generated: 9699ec29dd6e
 NS.RegisterNamedMob(164874, {
     name = "Juvenile Miredeer",
     subtitle = "Runestag",
@@ -8403,7 +8232,6 @@ NS.RegisterNamedMob(164874, {
         { "Status", "Killable" },
     },
     summary = [=[Juvenile Miredeer are runestags located in the Shrouded Mire in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322745,
@@ -8496,7 +8324,7 @@ NS.RegisterNamedMob("lorkron_the_hunter", {
 -- === END: lorkron_the_hunter ===
 
 -- === ENTRY: droman_krelnor ===
--- generated: 8d806a65e5ec
+-- generated: 78c6b56b94f2
 NS.RegisterNamedMob("droman_krelnor", {
     name = "Droman Krelnor",
     subtitle = "Vorkai · Court of Night",
@@ -8515,7 +8343,6 @@ NS.RegisterNamedMob("droman_krelnor", {
 
         Krelnor is first seen receiving Featherlight's message from the Winter Queen tells which wildseeds were to be saved and moved to Tirna Vaal. Later, when the grove was attacked by the possessed fae and Drust, he becomes one of the possessed and steals Heartswood Grove's heart. He is confronted and defeated by an alliance of Te'zan, Niya, Warden Casad, and an adventurer. Upon his death, he apologizes to Niya as the heart crumbles to ash from the Drust's magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332918,
@@ -8560,7 +8387,7 @@ NS.RegisterNamedMob("droman_krelnor", {
 -- === END: droman_krelnor ===
 
 -- === ENTRY: 169041 ===
--- generated: 85ecfef55e78
+-- generated: 7975251999f6
 NS.RegisterNamedMob(169041, {
     name = "Contender Karnek",
     subtitle = "Gorm",
@@ -8574,7 +8401,6 @@ NS.RegisterNamedMob(169041, {
         { "Status", "Killable" },
     },
     summary = [=[Contender Karnek is a gorm located in Gormhive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343171,
@@ -8597,7 +8423,7 @@ NS.RegisterNamedMob(169041, {
 -- === END: 169041 ===
 
 -- === ENTRY: 172231 ===
--- generated: aa5c915ccdde
+-- generated: 3ef141b048bd
 NS.RegisterNamedMob(172231, {
     name = "Kirgvald",
     subtitle = "Drust",
@@ -8611,7 +8437,6 @@ NS.RegisterNamedMob(172231, {
         { "Status", "Killable" },
     },
     summary = [=[Kirgvald is a Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330704,
@@ -8643,7 +8468,7 @@ NS.RegisterNamedMob(172231, {
 -- === END: 172231 ===
 
 -- === ENTRY: 174732 ===
--- generated: 507c02b36954
+-- generated: f2e148fed552
 NS.RegisterNamedMob(174732, {
     name = "Ingra Krazic",
     subtitle = "Drust",
@@ -8658,7 +8483,6 @@ NS.RegisterNamedMob(174732, {
         { "Status", "Killable" },
     },
     summary = [=[Ingra Krazic is a Drust located in the Grove of Awakening in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340759,
@@ -8696,7 +8520,7 @@ NS.RegisterNamedMob(174732, {
 -- === END: 174732 ===
 
 -- === ENTRY: 160295 ===
--- generated: f5601aaeea5a
+-- generated: c4ac2502711c
 NS.RegisterNamedMob(160295, {
     name = "Wildtwister Lewor",
     subtitle = "Sylvar",
@@ -8714,7 +8538,6 @@ NS.RegisterNamedMob(160295, {
 
         Lewor thought his prayers were answered when he stumbled upon a stone, foreign to Ardenweald and radiating a strange power. He was sure he could use it to pacify or even defeat the gorm. Though most of the gorm are now dead, the stone apparently corrupted Lewor, and he went on to corrupt the other elders using strange masks. The Crumbled Ridge now crawls with hostile masked fae—the grove's former villagers, possessed by Drust magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -8752,7 +8575,7 @@ NS.RegisterNamedMob(160295, {
 -- === END: 160295 ===
 
 -- === ENTRY: 169798 ===
--- generated: dd3acd1f2c1c
+-- generated: 2bf934b99b14
 NS.RegisterNamedMob(169798, {
     name = "Illusory Ardenmoth",
     subtitle = "Ardenmoth",
@@ -8766,7 +8589,6 @@ NS.RegisterNamedMob(169798, {
         { "Status", "Killable" },
     },
     summary = [=[Illusory Ardenmoths are ardenmoths located at and around Dreamsong Fenn in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -8854,7 +8676,7 @@ NS.RegisterNamedMob(161579, {
 -- === END: 161579 ===
 
 -- === ENTRY: 173438 ===
--- generated: b6e879be0c3a
+-- generated: e196fd3fe407
 NS.RegisterNamedMob(173438, {
     name = "Living Nightmare",
     subtitle = "Drust",
@@ -8870,7 +8692,6 @@ NS.RegisterNamedMob(173438, {
     summary = [=[
         The Living Nightmare is a Drust brute that spawns at the Elder Stand in Ardenweald during Tactical Operation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325696,
@@ -8924,7 +8745,7 @@ NS.RegisterNamedMob(177165, {
 -- === END: 177165 ===
 
 -- === ENTRY: 170451 ===
--- generated: 2cd8781f79fa
+-- generated: 1d9ec36a3035
 NS.RegisterNamedMob(170451, {
     name = "Mature Stellarwasp",
     subtitle = "Firefly",
@@ -8943,7 +8764,6 @@ NS.RegisterNamedMob(170451, {
 
         A swarm of them can also be found near the body of Aerto at a pool north of the Growthworks. They become hostile once you loot the Gorm Harrier (companion) from Aerto.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258222,
@@ -9015,7 +8835,7 @@ NS.RegisterNamedMob(178671, {
 -- === END: 178671 ===
 
 -- === ENTRY: 170449 ===
--- generated: 1d790adddaf6
+-- generated: 08eefdf36e03
 NS.RegisterNamedMob(170449, {
     name = "Lurking Lasher",
     subtitle = "Lasher",
@@ -9029,7 +8849,6 @@ NS.RegisterNamedMob(170449, {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Lashers are lashers located at the Banks of Life in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338935,
@@ -9047,7 +8866,7 @@ NS.RegisterNamedMob(170449, {
 -- === END: 170449 ===
 
 -- === ENTRY: 162700 ===
--- generated: 0793ea36c5b0
+-- generated: 3c2bb963b6ef
 NS.RegisterNamedMob(162700, {
     name = "Lukir",
     subtitle = "Drust",
@@ -9062,7 +8881,6 @@ NS.RegisterNamedMob(162700, {
         { "Status", "Killable" },
     },
     summary = [=[Lukir is a Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340642,
@@ -9084,7 +8902,7 @@ NS.RegisterNamedMob(162700, {
 -- === END: 162700 ===
 
 -- === ENTRY: 160293 ===
--- generated: 81e90daf40c7
+-- generated: ae6043a5e865
 NS.RegisterNamedMob(160293, {
     name = "Masked Faerie",
     subtitle = "Faerie",
@@ -9098,7 +8916,6 @@ NS.RegisterNamedMob(160293, {
         { "Status", "Killable" },
     },
     summary = [=[Masked Faeries are faeries located at the Crumbled Ridge in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -9123,7 +8940,7 @@ NS.RegisterNamedMob(160293, {
 -- === END: 160293 ===
 
 -- === ENTRY: 161456 ===
--- generated: 8b77c4a787b2
+-- generated: 010a67164323
 NS.RegisterNamedMob(161456, {
     name = "Masked Soulsplitter",
     subtitle = "Vorkai",
@@ -9138,7 +8955,6 @@ NS.RegisterNamedMob(161456, {
         { "Status", "Killable" },
     },
     summary = [=[Masked Soulsplitter are corrupted vorkai located in Tirna Noch in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324447,
@@ -9183,7 +8999,7 @@ NS.RegisterNamedMob(161456, {
 -- === END: 161456 ===
 
 -- === ENTRY: 172192 ===
--- generated: a69713260a0e
+-- generated: 5a9763aa48cc
 NS.RegisterNamedMob(172192, {
     name = "Masked Hunter",
     subtitle = "Vorkai",
@@ -9197,7 +9013,6 @@ NS.RegisterNamedMob(172192, {
         { "Status", "Killable" },
     },
     summary = [=[Masked Hunters are vorkai located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324447,
@@ -9242,7 +9057,7 @@ NS.RegisterNamedMob(172192, {
 -- === END: 172192 ===
 
 -- === ENTRY: lurking_spriggan ===
--- generated: 04aea8429864
+-- generated: 5c58cf2327ca
 NS.RegisterNamedMob("lurking_spriggan", {
     name = "Lurking Spriggan",
     subtitle = "Spriggan",
@@ -9256,7 +9071,6 @@ NS.RegisterNamedMob("lurking_spriggan", {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Spriggans are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -9288,7 +9102,7 @@ NS.RegisterNamedMob("lurking_spriggan", {
 -- === END: lurking_spriggan ===
 
 -- === ENTRY: 164093 ===
--- generated: df9ab96bfc3a
+-- generated: 519c05490dc8
 NS.RegisterNamedMob(164093, {
     name = "Macabre",
     subtitle = "Sprite",
@@ -9304,7 +9118,6 @@ NS.RegisterNamedMob(164093, {
     summary = [=[
         Macabre is a sprite located in Ardenweald. It has a chance to appear at several locations, indicated by the Mysterious Mushroom Ring pin on the minimap. It requires three players to stand in a Ring of Dance to spawn the rare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -9351,7 +9164,7 @@ NS.RegisterNamedMob(164093, {
 -- === END: 164093 ===
 
 -- === ENTRY: 177285 ===
--- generated: f6314b4071c5
+-- generated: 78ebbf1c69ce
 NS.RegisterNamedMob(177285, {
     name = "Mawsworn Gatekeeper (Ardenweald)",
     subtitle = "Kyrian · Mawsworn",
@@ -9367,7 +9180,6 @@ NS.RegisterNamedMob(177285, {
     summary = [=[
         Mawsworn Gatekeepers are kyrian located in Ardenweald during The Battle of Ardenweald. They are found maintaining Maw Portals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304946,
@@ -9479,7 +9291,7 @@ NS.RegisterNamedMob(177601, {
 -- === END: 177601 ===
 
 -- === ENTRY: 160290 ===
--- generated: f23b1beeb43e
+-- generated: 4adc76cef97b
 NS.RegisterNamedMob(160290, {
     name = "Masked Sylvar",
     subtitle = "Sylvar",
@@ -9493,7 +9305,6 @@ NS.RegisterNamedMob(160290, {
         { "Status", "Killable" },
     },
     summary = [=[Masked Sylvar are sylvar located at the Crumbled Ridge in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -9511,7 +9322,7 @@ NS.RegisterNamedMob(160290, {
 -- === END: 160290 ===
 
 -- === ENTRY: 165344 ===
--- generated: 608508c0ff80
+-- generated: 34370a0f380e
 NS.RegisterNamedMob(165344, {
     name = "Malignant Spriggan",
     subtitle = "Spriggan",
@@ -9525,7 +9336,6 @@ NS.RegisterNamedMob(165344, {
         { "Status", "Killable" },
     },
     summary = [=[Malignant Spriggans are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340975,
@@ -9562,7 +9372,7 @@ NS.RegisterNamedMob(165344, {
 -- === END: 165344 ===
 
 -- === ENTRY: 167253 ===
--- generated: 2b0f5d795e3e
+-- generated: 8ac39add525d
 NS.RegisterNamedMob(167253, {
     name = "Masked Enforcer",
     subtitle = "Vorkai",
@@ -9576,7 +9386,6 @@ NS.RegisterNamedMob(167253, {
         { "Status", "Killable" },
     },
     summary = [=[Masked Enforcers are vorkai located in the Stalks in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324483,
@@ -9628,7 +9437,7 @@ NS.RegisterNamedMob(167253, {
 -- === END: 167253 ===
 
 -- === ENTRY: 173202 ===
--- generated: 27a57cc5d23b
+-- generated: fdbeef4a77fe
 NS.RegisterNamedMob(173202, {
     name = "Majestic Runestag",
     subtitle = "Runestag",
@@ -9642,7 +9451,6 @@ NS.RegisterNamedMob(173202, {
         { "Location", "Ardenweald" },
     },
     summary = [=[Majestic Runestags are runestags located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338802,
@@ -9803,7 +9611,7 @@ NS.RegisterNamedMob(166117, {
 -- === END: 166117 ===
 
 -- === ENTRY: 164875 ===
--- generated: 33ccf143f31d
+-- generated: 258fc62e0d7d
 NS.RegisterNamedMob(164875, {
     name = "Mire Runestag",
     subtitle = "Runestag",
@@ -9818,7 +9626,6 @@ NS.RegisterNamedMob(164875, {
         { "Status", "Killable" },
     },
     summary = [=[Mire Runestags are runestags located in the Shrouded Mire in Ardenweald. Some are found dead.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323229,
@@ -9843,7 +9650,7 @@ NS.RegisterNamedMob(164875, {
 -- === END: 164875 ===
 
 -- === ENTRY: 172072 ===
--- generated: d3252a24f824
+-- generated: 41ca279f97e5
 NS.RegisterNamedMob(172072, {
     name = "Mist-Maddened Wader",
     subtitle = "Crane",
@@ -9859,7 +9666,6 @@ NS.RegisterNamedMob(172072, {
     summary = [=[
         Mist-Maddened Waders are cranes located in the Mistveil Tangle in Ardenweald. Many are harassed by Shifting Boggarts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328062,
@@ -9961,7 +9767,7 @@ NS.RegisterNamedMob(177164, {
 -- === END: 177164 ===
 
 -- === ENTRY: 174721 ===
--- generated: 40d864a88775
+-- generated: 2e8b7190f77a
 NS.RegisterNamedMob(174721, {
     name = "Meandering Story",
     subtitle = "Flying tome",
@@ -9977,7 +9783,6 @@ NS.RegisterNamedMob(174721, {
     summary = [=[
         Meandering Story is a flying tome located in Ardenweald. It wanders the central area between Glitterfall Basin, Tirna Vaal, Hibernal Hollow, and Heart of the Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -9995,7 +9800,7 @@ NS.RegisterNamedMob(174721, {
 -- === END: 174721 ===
 
 -- === ENTRY: 160507 ===
--- generated: ae827b57eca1
+-- generated: ad19797f5f6f
 NS.RegisterNamedMob(160507, {
     name = "Mi'kai, As Argus, the Unmaker",
     subtitle = "Vorkai",
@@ -10013,7 +9818,6 @@ NS.RegisterNamedMob(160507, {
 
         She's also one of several rare mobs that can be summoned by using the Night Fae Covenant's Anima Conductor to channel anima to Dreamsong Fenn, then speaking to Dapperdew at the Star Lake Amphitheater. Characters of any covenant can help defeat her once she's been summoned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342584,
@@ -10085,7 +9889,7 @@ NS.RegisterNamedMob(160507, {
 -- === END: 160507 ===
 
 -- === ENTRY: mire_trickster ===
--- generated: fe77e5ef1924
+-- generated: a57b5c93c6e0
 NS.RegisterNamedMob("mire_trickster", {
     name = "Mire Trickster",
     subtitle = "Spriggan",
@@ -10099,7 +9903,6 @@ NS.RegisterNamedMob("mire_trickster", {
         { "Status", "Killable" },
     },
     summary = [=[Mire Tricksters are three spriggans disguised as Nelwyn in Shrouded Mire in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -10120,7 +9923,7 @@ NS.RegisterNamedMob("mire_trickster", {
 -- === END: mire_trickster ===
 
 -- === ENTRY: 172049 ===
--- generated: 2bc2719e3fb6
+-- generated: 950cf44e3d59
 NS.RegisterNamedMob(172049, {
     name = "Mistfeather Matriarch",
     subtitle = "Veilwing",
@@ -10134,7 +9937,6 @@ NS.RegisterNamedMob(172049, {
         { "Status", "Killable" },
     },
     summary = [=[Mistfeather Matriarchs are veilwings located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340469,
@@ -10157,7 +9959,7 @@ NS.RegisterNamedMob(172049, {
 -- === END: 172049 ===
 
 -- === ENTRY: 165388 ===
--- generated: a7b70ebfd2f5
+-- generated: 75dc212ecfce
 NS.RegisterNamedMob(165388, {
     name = "Mizik the Haughty",
     subtitle = "Spriggan",
@@ -10172,7 +9974,6 @@ NS.RegisterNamedMob(165388, {
         { "Status", "Killable" },
     },
     summary = [=[Mizik the Haughty is a spriggan located in Spirit Glen in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -10211,7 +10012,7 @@ NS.RegisterNamedMob(165388, {
 -- === END: 165388 ===
 
 -- === ENTRY: 169043 ===
--- generated: 8f33952f7e8d
+-- generated: dc2ae24ae44b
 NS.RegisterNamedMob(169043, {
     name = "Contender Melia",
     subtitle = "Gorm",
@@ -10225,7 +10026,6 @@ NS.RegisterNamedMob(169043, {
         { "Status", "Killable" },
     },
     summary = [=[Contender Melia is a gorm located in Gormhive in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343153,
@@ -10248,7 +10048,7 @@ NS.RegisterNamedMob(169043, {
 -- === END: 169043 ===
 
 -- === ENTRY: 170879 ===
--- generated: e91e53126b93
+-- generated: aab7db33a057
 NS.RegisterNamedMob(170879, {
     name = "Mistveil Deceiver",
     subtitle = "Boggart",
@@ -10262,7 +10062,6 @@ NS.RegisterNamedMob(170879, {
         { "Status", "Killable" },
     },
     summary = [=[Mistveil Deceivers are boggarts located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330632,
@@ -10452,7 +10251,7 @@ NS.RegisterNamedMob(175859, {
 -- === END: 175859 ===
 
 -- === ENTRY: 157721 ===
--- generated: d1bf2b326538
+-- generated: 305da1ad19d5
 NS.RegisterNamedMob(157721, {
     name = "Mushroom Mangler",
     subtitle = "Faerie",
@@ -10466,7 +10265,6 @@ NS.RegisterNamedMob(157721, {
         { "Status", "Killable" },
     },
     summary = [=[Mushroom Manglers are faeries located in the Stalks in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -10508,7 +10306,7 @@ NS.RegisterNamedMob(157721, {
 -- === END: 157721 ===
 
 -- === ENTRY: 169768 ===
--- generated: efd287fec326
+-- generated: f2164b11e39e
 NS.RegisterNamedMob(169768, {
     name = "Mystic Gulper",
     subtitle = "Ardenweald toad",
@@ -10522,7 +10320,6 @@ NS.RegisterNamedMob(169768, {
         { "Status", "Killable" },
     },
     summary = [=[Mystic Gulpers are ardenweald toads located in the Dreamsong Fenn in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275563,
@@ -10536,7 +10333,7 @@ NS.RegisterNamedMob(169768, {
 -- === END: 169768 ===
 
 -- === ENTRY: 165053 ===
--- generated: fc00d3b07a12
+-- generated: a5c367166f01
 NS.RegisterNamedMob(165053, {
     name = "Mymaen",
     subtitle = "Spriggan · Rotbriar",
@@ -10551,7 +10348,6 @@ NS.RegisterNamedMob(165053, {
         { "Status", "Killable" },
     },
     summary = [=[Mymaen is a spriggan located in the Grove of Memory in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340674,
@@ -10598,7 +10394,7 @@ NS.RegisterNamedMob(165053, {
 -- === END: 165053 ===
 
 -- === ENTRY: 172079 ===
--- generated: 8a259c587822
+-- generated: 489e6434a5c4
 NS.RegisterNamedMob(172079, {
     name = "Oakheart Nightscreamer",
     subtitle = "Matron",
@@ -10612,7 +10408,6 @@ NS.RegisterNamedMob(172079, {
         { "Status", "Killable" },
     },
     summary = [=[Oakheart Nightscreamers are matrons located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340678,
@@ -10655,7 +10450,7 @@ NS.RegisterNamedMob(172079, {
 -- === END: 172079 ===
 
 -- === ENTRY: 161824 ===
--- generated: 5d346f26a4f7
+-- generated: 94e8049f1a31
 NS.RegisterNamedMob(161824, {
     name = "Not-Friend",
     subtitle = "Proto dragon",
@@ -10670,7 +10465,6 @@ NS.RegisterNamedMob(161824, {
         { "Status", "Killable" },
     },
     summary = [=[Not-Friends are projections of proto-dragons located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343002,
@@ -10697,7 +10491,7 @@ NS.RegisterNamedMob(161824, {
 -- === END: 161824 ===
 
 -- === ENTRY: 172080 ===
--- generated: 5018a45cadc1
+-- generated: d764c7f9200e
 NS.RegisterNamedMob(172080, {
     name = "Oaken Crusher",
     subtitle = "Drust",
@@ -10711,7 +10505,6 @@ NS.RegisterNamedMob(172080, {
         { "Status", "Killable" },
     },
     summary = [=[Oaken Crushers are Drust located in the Oaken Assembly in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325706,
@@ -10786,7 +10579,7 @@ NS.RegisterNamedMob(165854, {
 -- === END: 165854 ===
 
 -- === ENTRY: 172076 ===
--- generated: 88158cdf386c
+-- generated: b749574aec0a
 NS.RegisterNamedMob(172076, {
     name = "Oakheart Drust-Taken",
     subtitle = "Drust",
@@ -10800,7 +10593,6 @@ NS.RegisterNamedMob(172076, {
         { "Status", "Killable" },
     },
     summary = [=[Oakheart Drust-Taken are Drust located in the Oaken Assembly in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340642,
@@ -10821,7 +10613,7 @@ NS.RegisterNamedMob(172076, {
 -- === END: 172076 ===
 
 -- === ENTRY: 167089 ===
--- generated: 7b92dec1c670
+-- generated: a263d2db9dae
 NS.RegisterNamedMob(167089, {
     name = "Noisul of Many Faces",
     subtitle = "Boggart · Blackthorn",
@@ -10838,7 +10630,6 @@ NS.RegisterNamedMob(167089, {
     summary = [=[
         Noisul of Many Faces is a boggart (shapeshifted into a wicker brute) roaming the top of the Gossamer Cliffs in Ardenweald. It is blessed by Mueh'zala and has scared the silkstrider matriarch Ol' Gertie to death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310039,
@@ -10881,7 +10672,7 @@ NS.RegisterNamedMob(167089, {
 -- === END: 167089 ===
 
 -- === ENTRY: 164547 ===
--- generated: 9ab7b66e3162
+-- generated: 71d7c8bef5c8
 NS.RegisterNamedMob(164547, {
     name = "Mystic Rainbowhorn",
     subtitle = "Runestag",
@@ -10897,7 +10688,6 @@ NS.RegisterNamedMob(164547, {
     summary = [=[
         Mystic Rainbowhorn is a runestag located north of the Banks of Life in Ardenweald. It is summoned by sounding the Great Horn of the Runestag.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340731,
@@ -10923,7 +10713,7 @@ NS.RegisterNamedMob(164547, {
 -- === END: 164547 ===
 
 -- === ENTRY: 165086 ===
--- generated: 55922db55031
+-- generated: a0532f01a274
 NS.RegisterNamedMob(165086, {
     name = "Nightsong Elder",
     subtitle = "Crane",
@@ -10937,7 +10727,6 @@ NS.RegisterNamedMob(165086, {
         { "Status", "Killable" },
     },
     summary = [=[Nightsong Elders are cranes located at Elder Stand in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328062,
@@ -10951,7 +10740,7 @@ NS.RegisterNamedMob(165086, {
 -- === END: 165086 ===
 
 -- === ENTRY: 168135 ===
--- generated: dd546e50d323
+-- generated: 73115ec963a1
 NS.RegisterNamedMob(168135, {
     name = "Night Mare",
     subtitle = "Cloudrunner",
@@ -10968,7 +10757,6 @@ NS.RegisterNamedMob(168135, {
     summary = [=[
         The Night Mare is a cloudrunner located in the Dreamshrine Basin in Ardenweald. To access the dream realm in which she's found, the player must use a Dream Catcher (item).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341107,
@@ -10998,7 +10786,7 @@ NS.RegisterNamedMob(168135, {
 -- === END: 168135 ===
 
 -- === ENTRY: 161889 ===
--- generated: 6c43cf75460e
+-- generated: 6f492ec5fb83
 NS.RegisterNamedMob(161889, {
     name = "Nightsong Wader",
     subtitle = "Crane",
@@ -11012,7 +10800,6 @@ NS.RegisterNamedMob(161889, {
         { "Status", "Killable" },
     },
     summary = [=[Nightsong Waders are cranes located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -11050,7 +10837,7 @@ NS.RegisterNamedMob(164872, {
 -- === END: 164872 ===
 
 -- === ENTRY: 170889 ===
--- generated: 70548ddbbd3d
+-- generated: 1d24a33db3af
 NS.RegisterNamedMob(170889, {
     name = "Mothbane the Mighty",
     subtitle = "Spriggan",
@@ -11064,7 +10851,6 @@ NS.RegisterNamedMob(170889, {
         { "Status", "Killable" },
     },
     summary = [=[Mothbane the Mighty is a spriggan located in Starlit Overlook in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340858,
@@ -11174,7 +10960,7 @@ NS.RegisterNamedMob(171948, {
 -- === END: 171948 ===
 
 -- === ENTRY: 173240 ===
--- generated: d64ad694b57a
+-- generated: d438a318f0de
 NS.RegisterNamedMob(173240, {
     name = "Mustering Ruiner",
     subtitle = "Drust",
@@ -11188,7 +10974,6 @@ NS.RegisterNamedMob(173240, {
         { "Status", "Killable" },
     },
     summary = [=[Mustering Ruiners are Drust found at Tirna Noch in Ardenweald during It's Raining Sparkles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339120,
@@ -11230,7 +11015,7 @@ NS.RegisterNamedMob(171947, {
 -- === END: 171947 ===
 
 -- === ENTRY: 174731 ===
--- generated: 6f3c172c17b2
+-- generated: 49747a91ae5f
 NS.RegisterNamedMob(174731, {
     name = "Possessed Grovetender",
     subtitle = "Sylvar",
@@ -11245,7 +11030,6 @@ NS.RegisterNamedMob(174731, {
         { "Status", "Killable" },
     },
     summary = [=[Possessed Grovetenders are sylvar located in the Grove of Awakening in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -11270,7 +11054,7 @@ NS.RegisterNamedMob(174731, {
 -- === END: 174731 ===
 
 -- === ENTRY: possessed_tender ===
--- generated: 68ac57918352
+-- generated: f67acee41a35
 NS.RegisterNamedMob("possessed_tender", {
     name = "Possessed Tender",
     subtitle = "Sylvar",
@@ -11284,7 +11068,6 @@ NS.RegisterNamedMob("possessed_tender", {
         { "Status", "Killable" },
     },
     summary = [=[Possessed Tenders are sylvar located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -11334,7 +11117,7 @@ NS.RegisterNamedMob("possessed_invader", {
 -- === END: possessed_invader ===
 
 -- === ENTRY: 170102 ===
--- generated: c457d6d6c126
+-- generated: 6fd678271319
 NS.RegisterNamedMob(170102, {
     name = "Possessed Charger",
     subtitle = "Sylvar · Blighted",
@@ -11349,7 +11132,6 @@ NS.RegisterNamedMob(170102, {
         { "Status", "Killable" },
     },
     summary = [=[Possessed Chargers are sylvar located in Soryn's Meadow in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -11370,7 +11152,7 @@ NS.RegisterNamedMob(170102, {
 -- === END: 170102 ===
 
 -- === ENTRY: possessed_vorkai ===
--- generated: fee46ed99566
+-- generated: 5d55a2905714
 NS.RegisterNamedMob("possessed_vorkai", {
     name = "Possessed Vorkai",
     subtitle = "Vorkai · Possessed",
@@ -11385,7 +11167,6 @@ NS.RegisterNamedMob("possessed_vorkai", {
         { "Status", "Killable" },
     },
     summary = [=[Possessed Vorkai are vorkai located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324447,
@@ -11429,7 +11210,7 @@ NS.RegisterNamedMob("possessed_vorkai", {
 -- === END: possessed_vorkai ===
 
 -- === ENTRY: 162799 ===
--- generated: 38f2c304c63d
+-- generated: f93f2ad223d6
 NS.RegisterNamedMob(162799, {
     name = "Possessed Spy",
     subtitle = "Sylvar",
@@ -11443,7 +11224,6 @@ NS.RegisterNamedMob(162799, {
         { "Status", "Killable" },
     },
     summary = [=[Possessed Spies are sylvar located in Hibernal Hollow in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -11479,7 +11259,7 @@ NS.RegisterNamedMob(162799, {
 -- === END: 162799 ===
 
 -- === ENTRY: 170868 ===
--- generated: e4900507e41a
+-- generated: 8cf39677c1b7
 NS.RegisterNamedMob(170868, {
     name = "Possessed Fae",
     subtitle = "Faerie",
@@ -11493,7 +11273,6 @@ NS.RegisterNamedMob(170868, {
         { "Status", "Killable" },
     },
     summary = [=[Possessed Fae are faeries located in Heartwood Grove and Blackthorn Grove in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -11540,7 +11319,7 @@ NS.RegisterNamedMob(170868, {
 -- === END: 170868 ===
 
 -- === ENTRY: 167527 ===
--- generated: 9de4f3ea7406
+-- generated: 6dd9161c9722
 NS.RegisterNamedMob(167527, {
     name = "Oranomonos the Everbranching",
     subtitle = "Tirnenn",
@@ -11557,7 +11336,6 @@ NS.RegisterNamedMob(167527, {
     summary = [=[
         Oranomonos the Everbranching is a tirnenn world boss located at Tirna Scithe in Ardenweald while the world quest Oranomonos the Everbranching (quest) is available. The encounter is started by interacting with the Wilting Bud.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338856,
@@ -11643,7 +11421,7 @@ NS.RegisterNamedMob(167527, {
 -- === END: 167527 ===
 
 -- === ENTRY: 170122 ===
--- generated: 8c0d1be88d4a
+-- generated: a060daa1b929
 NS.RegisterNamedMob(170122, {
     name = "Pearlshell Snapper",
     subtitle = "Terrapin",
@@ -11660,7 +11438,6 @@ NS.RegisterNamedMob(170122, {
     summary = [=[
         Pearlshell Snappers are terrapins located in western Ardenweald, and inside a big water bubble in the center of the Ember Court area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -11679,7 +11456,7 @@ NS.RegisterNamedMob(170122, {
 -- === END: 170122 ===
 
 -- === ENTRY: 172078 ===
--- generated: c975c695d096
+-- generated: a399473db67b
 NS.RegisterNamedMob(172078, {
     name = "Oakheart Soul-Eater",
     subtitle = "Drust",
@@ -11693,7 +11470,6 @@ NS.RegisterNamedMob(172078, {
         { "Status", "Killable" },
     },
     summary = [=[Oakheart Soul-Eaters are Drust located in the Oaken Assembly in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340642,
@@ -11736,7 +11512,7 @@ NS.RegisterNamedMob(172078, {
 -- === END: 172078 ===
 
 -- === ENTRY: 162994 ===
--- generated: f02fac8fc508
+-- generated: 534b8ef23535
 NS.RegisterNamedMob(162994, {
     name = "Possessed Keeper",
     subtitle = "Possessed",
@@ -11754,7 +11530,6 @@ NS.RegisterNamedMob(162994, {
 
         Sylvar versions are encountered by adventure companions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -11826,7 +11601,7 @@ NS.RegisterNamedMob(169377, {
 -- === END: 169377 ===
 
 -- === ENTRY: possessed_sylvar ===
--- generated: c01e0be08b3a
+-- generated: 94b24731561e
 NS.RegisterNamedMob("possessed_sylvar", {
     name = "Possessed Sylvar",
     subtitle = "Sylvar · Possessed",
@@ -11841,7 +11616,6 @@ NS.RegisterNamedMob("possessed_sylvar", {
         { "Status", "Killable" },
     },
     summary = [=[Possessed Sylvar are sylvar located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -11879,7 +11653,7 @@ NS.RegisterNamedMob("possessed_sylvar", {
 -- === END: possessed_sylvar ===
 
 -- === ENTRY: 170476 ===
--- generated: 2a40db9a00a9
+-- generated: cfbbc44d6be0
 NS.RegisterNamedMob(170476, {
     name = "Possessed Hunter",
     subtitle = "Vorkai · Possessed",
@@ -11894,7 +11668,6 @@ NS.RegisterNamedMob(170476, {
         { "Status", "Killable" },
     },
     summary = [=[Possessed Hunters are vorkai located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324447,
@@ -11914,7 +11687,7 @@ NS.RegisterNamedMob(170476, {
 -- === END: 170476 ===
 
 -- === ENTRY: 160748 ===
--- generated: 6d8ca1ecb99f
+-- generated: 8c4ed72c79bc
 NS.RegisterNamedMob(160748, {
     name = "Possessed Defender",
     subtitle = "Named Creature",
@@ -11929,7 +11702,6 @@ NS.RegisterNamedMob(160748, {
     summary = [=[
         Possessed Defenders are sylvar located in Shimmerbough in Ardenweald. There are also dead vorkai at Soryn's Meadow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325183,
@@ -11976,7 +11748,7 @@ NS.RegisterNamedMob(160748, {
 -- === END: 160748 ===
 
 -- === ENTRY: 162993 ===
--- generated: b9b059c121a5
+-- generated: b262bd3cae94
 NS.RegisterNamedMob(162993, {
     name = "Possessed Guardian",
     subtitle = "Possessed",
@@ -11994,7 +11766,6 @@ NS.RegisterNamedMob(162993, {
 
         Sylvar versions are encountered by adventure companions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324447,
@@ -12039,7 +11810,7 @@ NS.RegisterNamedMob(170460, {
 -- === END: 170460 ===
 
 -- === ENTRY: 161882 ===
--- generated: dd3f5a2dabf9
+-- generated: 67835f9e3e08
 NS.RegisterNamedMob(161882, {
     name = "Placid Ardenmoth",
     subtitle = "Ardenmoth",
@@ -12053,7 +11824,6 @@ NS.RegisterNamedMob(161882, {
         { "Status", "Killable" },
     },
     summary = [=[Placid Ardenmoths are ardenmoths found at the Garden of Night in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -12067,7 +11837,7 @@ NS.RegisterNamedMob(161882, {
 -- === END: 161882 ===
 
 -- === ENTRY: 162449 ===
--- generated: 309e03218870
+-- generated: b2388360a2b4
 NS.RegisterNamedMob(162449, {
     name = "Puddle Strider",
     subtitle = "Crane",
@@ -12081,7 +11851,6 @@ NS.RegisterNamedMob(162449, {
         { "Status", "Killable" },
     },
     summary = [=[Puddle Striders are cranes found at the Dreamshrine Basin and Hibernal Hollow in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115388,
@@ -12095,7 +11864,7 @@ NS.RegisterNamedMob(162449, {
 -- === END: 162449 ===
 
 -- === ENTRY: 169499 ===
--- generated: af44b3a3ec6f
+-- generated: e5edc619573e
 NS.RegisterNamedMob(169499, {
     name = "Ravenous Destroyer",
     subtitle = "Devourer",
@@ -12109,7 +11878,6 @@ NS.RegisterNamedMob(169499, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Destroyers are devourers located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272272,
@@ -12129,7 +11897,7 @@ NS.RegisterNamedMob(169499, {
 -- === END: 169499 ===
 
 -- === ENTRY: 172066 ===
--- generated: 078486b5d56c
+-- generated: 9c230524dd05
 NS.RegisterNamedMob(172066, {
     name = "Rootfingers",
     subtitle = "Mistlurker",
@@ -12143,7 +11911,6 @@ NS.RegisterNamedMob(172066, {
         { "Status", "Killable" },
     },
     summary = [=[Rootfingers is a mistlurker located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340593,
@@ -12178,7 +11945,7 @@ NS.RegisterNamedMob(172066, {
 -- === END: 172066 ===
 
 -- === ENTRY: 160715 ===
--- generated: ba7ca2caed43
+-- generated: b8e3dc1ca6d0
 NS.RegisterNamedMob(160715, {
     name = "Ridge Vulpin",
     subtitle = "Vulpin",
@@ -12192,7 +11959,6 @@ NS.RegisterNamedMob(160715, {
         { "Status", "Killable" },
     },
     summary = [=[Ridge Vulpin are vulpin located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -12211,7 +11977,7 @@ NS.RegisterNamedMob(160715, {
 -- === END: 160715 ===
 
 -- === ENTRY: 164622 ===
--- generated: e37e427260bd
+-- generated: 76f578869901
 NS.RegisterNamedMob(164622, {
     name = "Ravenous Scourgeling",
     subtitle = "Devourer",
@@ -12225,7 +11991,6 @@ NS.RegisterNamedMob(164622, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Scourgelings are devourers located at Elder Stand in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -12241,7 +12006,7 @@ NS.RegisterNamedMob(164622, {
 -- === END: 164622 ===
 
 -- === ENTRY: radiant_grouper ===
--- generated: e7c28663f2af
+-- generated: 33df3962f3f2
 NS.RegisterNamedMob("radiant_grouper", {
     name = "Radiant Grouper",
     subtitle = "Grouper",
@@ -12257,7 +12022,6 @@ NS.RegisterNamedMob("radiant_grouper", {
     summary = [=[
         Radiant Groupers are groupers located in the Dreamsong Fenn in Ardenweald. They also appear in the river southwest of Hibernal Hollow during Ember Court: Glimpse of the Wilds. After this quest is finished, they can be seen at the Ember Court when the Glimpse of the Wilds entertainment is chosen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333692,
@@ -12280,7 +12044,7 @@ NS.RegisterNamedMob("radiant_grouper", {
 -- === END: radiant_grouper ===
 
 -- === ENTRY: 167548 ===
--- generated: 1d32f0650146
+-- generated: cd1a2c217ea7
 NS.RegisterNamedMob(167548, {
     name = "High Priest Rakazodu",
     subtitle = "Troll lich",
@@ -12295,7 +12059,6 @@ NS.RegisterNamedMob(167548, {
     summary = [=[
         High Priest Rakazodu is a troll lich located in the Spirit Glen in Ardenweald. He serves Mueh'zala and led an effort to resurrect Hakkar the Soulflayer and Dambala.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340749,
@@ -12330,7 +12093,7 @@ NS.RegisterNamedMob(167548, {
 -- === END: 167548 ===
 
 -- === ENTRY: 167726 ===
--- generated: ee05e2b98192
+-- generated: 1780faca4563
 NS.RegisterNamedMob(167726, {
     name = "Rootwrithe",
     subtitle = "Mandragora",
@@ -12344,7 +12107,6 @@ NS.RegisterNamedMob(167726, {
         { "Status", "Killable" },
     },
     summary = [=[Rootwrithe is a mandragora located in the Tranquil Pools in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342099,
@@ -12378,7 +12140,7 @@ NS.RegisterNamedMob(167726, {
 -- === END: 167726 ===
 
 -- === ENTRY: 169500 ===
--- generated: 63949bf40e7c
+-- generated: a83f820f3df4
 NS.RegisterNamedMob(169500, {
     name = "Ravenous Leechwing",
     subtitle = "Devourer",
@@ -12392,7 +12154,6 @@ NS.RegisterNamedMob(169500, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Leechwings are devourers located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333612,
@@ -12410,7 +12171,7 @@ NS.RegisterNamedMob(169500, {
 -- === END: 169500 ===
 
 -- === ENTRY: 164623 ===
--- generated: 7bb7bfdfe7dc
+-- generated: a258ed073c79
 NS.RegisterNamedMob(164623, {
     name = "Ravenous Blightwing",
     subtitle = "Devourer",
@@ -12424,7 +12185,6 @@ NS.RegisterNamedMob(164623, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Blightwings are devourers located at Elder Stand in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333612,
@@ -12446,7 +12206,7 @@ NS.RegisterNamedMob(164623, {
 -- === END: 164623 ===
 
 -- === ENTRY: 172516 ===
--- generated: 570ec4e93fa6
+-- generated: cd66b830e99c
 NS.RegisterNamedMob(172516, {
     name = "Ravenous Swarmer (devourer)",
     subtitle = "Devourer",
@@ -12459,7 +12219,6 @@ NS.RegisterNamedMob(172516, {
         { "Location", "Maldraxxus; Ardenweald; Revendreth" },
     },
     summary = [=[Ravenous Swarmers are devourers located in Maldraxxus, Ardenweald, and Revendreth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -12475,7 +12234,7 @@ NS.RegisterNamedMob(172516, {
 -- === END: 172516 ===
 
 -- === ENTRY: 161692 ===
--- generated: a6254cc1f29b
+-- generated: c287a958f267
 NS.RegisterNamedMob(161692, {
     name = "Ravenous Gorger",
     subtitle = "Devourer",
@@ -12490,7 +12249,6 @@ NS.RegisterNamedMob(161692, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Gorgers are devourers located at Elder Stand in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272272,
@@ -12526,7 +12284,7 @@ NS.RegisterNamedMob(161692, {
 -- === END: 161692 ===
 
 -- === ENTRY: 165363 ===
--- generated: 811492ddee89
+-- generated: c7c2b7d6f5e9
 NS.RegisterNamedMob(165363, {
     name = "Risen Shadow",
     subtitle = "Wraith",
@@ -12540,7 +12298,6 @@ NS.RegisterNamedMob(165363, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Shadows are wraiths summoned by various mobs in Ardenweald, Bastion, and Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322063,
@@ -12554,7 +12311,7 @@ NS.RegisterNamedMob(165363, {
 -- === END: 165363 ===
 
 -- === ENTRY: 169977 ===
--- generated: b810a5afc54d
+-- generated: 43ec466c08b7
 NS.RegisterNamedMob(169977, {
     name = "Ravenous Gorm",
     subtitle = "Gorm",
@@ -12569,7 +12326,6 @@ NS.RegisterNamedMob(169977, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Gorm are gorm that spawn when a player approaches a Decayed Husk in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -12717,7 +12473,7 @@ NS.RegisterNamedMob(163616, {
 -- === END: 163616 ===
 
 -- === ENTRY: 163322 ===
--- generated: fcf020e0c3a4
+-- generated: a39156a6e96e
 NS.RegisterNamedMob(163322, {
     name = "Rootstinger Warbug",
     subtitle = "Gorm flyer",
@@ -12731,7 +12487,6 @@ NS.RegisterNamedMob(163322, {
         { "Status", "Killable" },
     },
     summary = [=[Rootstinger Warbugs are gorm flyers found at the Gormhive Defense Wall in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -12749,7 +12504,7 @@ NS.RegisterNamedMob(163322, {
 -- === END: 163322 ===
 
 -- === ENTRY: 163660 ===
--- generated: b116d010ca19
+-- generated: a295918b81c6
 NS.RegisterNamedMob(163660, {
     name = "Rootstinger Warrior",
     subtitle = "Gorm flyer",
@@ -12764,7 +12519,6 @@ NS.RegisterNamedMob(163660, {
         { "Status", "Killable" },
     },
     summary = [=[Rootstinger Warriors are gorm flyers found attacking Claw's Edge in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -12782,7 +12536,7 @@ NS.RegisterNamedMob(163660, {
 -- === END: 163660 ===
 
 -- === ENTRY: 170067 ===
--- generated: 1c040dcac76b
+-- generated: 6c517b1e9ac3
 NS.RegisterNamedMob(170067, {
     name = "Savagewing Teroclaw",
     subtitle = "Cloudfeather",
@@ -12796,7 +12550,6 @@ NS.RegisterNamedMob(170067, {
         { "Status", "Killable" },
     },
     summary = [=[Savagewing Teroclaws are cloudfeathers located in western Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331044,
@@ -12815,7 +12568,7 @@ NS.RegisterNamedMob(170067, {
 -- === END: 170067 ===
 
 -- === ENTRY: 169915 ===
--- generated: 57c266b3daed
+-- generated: 4bfa732f5023
 NS.RegisterNamedMob(169915, {
     name = "Runestalker",
     subtitle = "Shadowstalker",
@@ -12832,7 +12585,6 @@ NS.RegisterNamedMob(169915, {
     summary = [=[
         Runestalkers are shadowstalkers located in the woods of east-central Ardenweald, between the Creeping Hive in the southwest and the Tranquil Pools in the northeast. They sometimes attack nearby Juvenile Runedeer, while others watch over sleeping Runestalker Runts or are seen eating from Runestag carcasses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273892,
@@ -12846,7 +12598,7 @@ NS.RegisterNamedMob(169915, {
 -- === END: 169915 ===
 
 -- === ENTRY: 172084 ===
--- generated: f810d294c1b4
+-- generated: 59d588d4263c
 NS.RegisterNamedMob(172084, {
     name = "Karon Ruz",
     subtitle = "Drust",
@@ -12860,7 +12612,6 @@ NS.RegisterNamedMob(172084, {
         { "Status", "Killable" },
     },
     summary = [=[Karon Ruz is a Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340707,
@@ -12891,7 +12642,7 @@ NS.RegisterNamedMob(172084, {
 -- === END: 172084 ===
 
 -- === ENTRY: 165912 ===
--- generated: 3538a36f12b1
+-- generated: 0d6d446d1a23
 NS.RegisterNamedMob(165912, {
     name = "Roving Gladechewer",
     subtitle = "Gorm",
@@ -12905,7 +12656,6 @@ NS.RegisterNamedMob(165912, {
         { "Status", "Killable" },
     },
     summary = [=[Roving Gladechewers are gorm located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326463,
@@ -12931,7 +12681,7 @@ NS.RegisterNamedMob(165912, {
 -- === END: 165912 ===
 
 -- === ENTRY: 166327 ===
--- generated: f595c40536b3
+-- generated: 300f4ac26ba0
 NS.RegisterNamedMob(166327, {
     name = "Seed Harvester",
     subtitle = "Spriggan",
@@ -12946,7 +12696,6 @@ NS.RegisterNamedMob(166327, {
         { "Status", "Killable" },
     },
     summary = [=[Seed Harvesters are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340975,
@@ -12991,7 +12740,7 @@ NS.RegisterNamedMob(166327, {
 -- === END: 166327 ===
 
 -- === ENTRY: 165106 ===
--- generated: 819534cf1a45
+-- generated: 1509cb8840e1
 NS.RegisterNamedMob(165106, {
     name = "Runestag Youngling",
     subtitle = "Runestag",
@@ -13007,7 +12756,6 @@ NS.RegisterNamedMob(165106, {
     summary = [=[
         Runestag Younglings are runestags located at Elder Stand in Ardenweald. They are accompanied by Forest Guardians.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323229,
@@ -13028,7 +12776,7 @@ NS.RegisterNamedMob(165106, {
 -- === END: 165106 ===
 
 -- === ENTRY: 166966 ===
--- generated: 85bdcb8c26ca
+-- generated: 4c53bfd46d28
 NS.RegisterNamedMob(166966, {
     name = "Runestag",
     subtitle = "Runestag",
@@ -13043,7 +12791,6 @@ NS.RegisterNamedMob(166966, {
         { "Status", "Killable" },
     },
     summary = [=[Runestags are runestags located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322745,
@@ -13061,7 +12808,7 @@ NS.RegisterNamedMob(166966, {
 -- === END: 166966 ===
 
 -- === ENTRY: 166159 ===
--- generated: 9581620af383
+-- generated: 01bae5b03fc8
 NS.RegisterNamedMob(166159, {
     name = "Rotbriar Manifestation",
     subtitle = "Boggart · Rotbriar",
@@ -13076,7 +12823,6 @@ NS.RegisterNamedMob(166159, {
         { "Status", "Killable" },
     },
     summary = [=[Rotbriar Manifestations are boggarts located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330632,
@@ -13106,7 +12852,7 @@ NS.RegisterNamedMob(166159, {
 -- === END: 166159 ===
 
 -- === ENTRY: 173855 ===
--- generated: 3f5e5b939bea
+-- generated: f6b56a09a246
 NS.RegisterNamedMob(173855, {
     name = "Shadow of Dambala",
     subtitle = "Projection",
@@ -13120,7 +12866,6 @@ NS.RegisterNamedMob(173855, {
         { "Status", "Killable" },
     },
     summary = [=[Shadows of Dambala are snake projections summoned by Dambala in the Dusky Grotto in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340739,
@@ -13134,7 +12879,7 @@ NS.RegisterNamedMob(173855, {
 -- === END: 173855 ===
 
 -- === ENTRY: 165051 ===
--- generated: e475d657a2f1
+-- generated: 4a03df0a1875
 NS.RegisterNamedMob(165051, {
     name = "Rotbriar Tormentor",
     subtitle = "Spriggan · Rotbriar",
@@ -13152,7 +12897,6 @@ NS.RegisterNamedMob(165051, {
     summary = [=[
         Rotbriar Tormentors are spriggans located in the Grove of Memory in Ardenweald. They are found attacking Beleaguered Faeries.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340975,
@@ -13204,7 +12948,7 @@ NS.RegisterNamedMob(165051, {
 -- === END: 165051 ===
 
 -- === ENTRY: 166627 ===
--- generated: 7410c32ed8b7
+-- generated: 721a0cf61760
 NS.RegisterNamedMob(166627, {
     name = "Seed Stealer",
     subtitle = "Spriggan",
@@ -13219,7 +12963,6 @@ NS.RegisterNamedMob(166627, {
         { "Status", "Killable" },
     },
     summary = [=[Seed Stealers are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -13241,7 +12984,7 @@ NS.RegisterNamedMob(166627, {
 -- === END: 166627 ===
 
 -- === ENTRY: 165050 ===
--- generated: b10767f8d158
+-- generated: 4d0fa95363aa
 NS.RegisterNamedMob(165050, {
     name = "Rotbriar Scrapper",
     subtitle = "Spriggan · Rotbriar",
@@ -13257,7 +13000,6 @@ NS.RegisterNamedMob(165050, {
         { "Status", "Killable" },
     },
     summary = [=[Rotbriar Scrappers are spriggans located in the Grove of Memory in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -13347,7 +13089,7 @@ NS.RegisterNamedMob(173766, {
 -- === END: 173766 ===
 
 -- === ENTRY: 174319 ===
--- generated: 8d46f2caa19c
+-- generated: a73a236c21c4
 NS.RegisterNamedMob(174319, {
     name = "Rotbloom Seedling",
     subtitle = "Lasher",
@@ -13361,7 +13103,6 @@ NS.RegisterNamedMob(174319, {
         { "Status", "Killable" },
     },
     summary = [=[Rotbloom Seedlings are lashers located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338940,
@@ -13469,7 +13210,7 @@ NS.RegisterNamedMob(174837, {
 -- === END: 174837 ===
 
 -- === ENTRY: 158068 ===
--- generated: 6344a4fdbf7d
+-- generated: 1b652b06f5ac
 NS.RegisterNamedMob(158068, {
     name = "Ruven the Exterminator",
     subtitle = "Vorkai",
@@ -13485,7 +13226,6 @@ NS.RegisterNamedMob(158068, {
     summary = [=[
         Ruven the Exterminator is a vorkai who spawns at the Fungal Terminus in Ardenweald during Fighting For Fungus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324483,
@@ -13558,7 +13298,7 @@ NS.RegisterNamedMob(161457, {
 -- === END: 161457 ===
 
 -- === ENTRY: 173635 ===
--- generated: 87d1fb80ebc1
+-- generated: 86bd64935903
 NS.RegisterNamedMob(173635, {
     name = "Shadow Croaker",
     subtitle = "Ardenweald toad",
@@ -13574,7 +13314,6 @@ NS.RegisterNamedMob(173635, {
     summary = [=[
         Shadow Croakers are Ardenweald toads rarely found at any of various spots all across Ardenweald. They are stealthed, and when approached, will move away and despawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34189,
@@ -13588,7 +13327,7 @@ NS.RegisterNamedMob(173635, {
 -- === END: 173635 ===
 
 -- === ENTRY: 172047 ===
--- generated: 3aeb2d4668bb
+-- generated: 1281a23a6b0f
 NS.RegisterNamedMob(172047, {
     name = "Shifting Boggart",
     subtitle = "Boggart",
@@ -13602,7 +13341,6 @@ NS.RegisterNamedMob(172047, {
         { "Status", "Killable" },
     },
     summary = [=[Shifting Boggarts are boggarts located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330632,
@@ -13639,7 +13377,7 @@ NS.RegisterNamedMob(172047, {
 -- === END: 172047 ===
 
 -- === ENTRY: 172081 ===
--- generated: 674dde2cfa73
+-- generated: 584678a1259d
 NS.RegisterNamedMob(172081, {
     name = "Shan'ala, Lost to the Tangle",
     subtitle = "Veilwing",
@@ -13653,7 +13391,6 @@ NS.RegisterNamedMob(172081, {
         { "Status", "Killable" },
     },
     summary = [=[Shan'ala, Lost to the Tangle is a large veilwing located in Mistveil Tangle in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340470,
@@ -13685,7 +13422,7 @@ NS.RegisterNamedMob(172081, {
 -- === END: 172081 ===
 
 -- === ENTRY: 167105 ===
--- generated: 34868ac0e32a
+-- generated: 0996ac82d415
 NS.RegisterNamedMob(167105, {
     name = "Shifting Horror",
     subtitle = "Boggart · Blackthorn",
@@ -13700,7 +13437,6 @@ NS.RegisterNamedMob(167105, {
         { "Status", "Killable" },
     },
     summary = [=[Shifting Horrors are boggarts located in the Gossamer Cliffs in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330632,
@@ -13770,7 +13506,7 @@ NS.RegisterNamedMob(158506, {
 -- === END: 158506 ===
 
 -- === ENTRY: 166019 ===
--- generated: f4b4a1fa85f7
+-- generated: 1de12418c61f
 NS.RegisterNamedMob(166019, {
     name = "Shimmermoth",
     subtitle = "Ardenmoth",
@@ -13785,7 +13521,6 @@ NS.RegisterNamedMob(166019, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmermoths are ardenmoths located in Ardenweald and the Ember Court.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -13804,7 +13539,7 @@ NS.RegisterNamedMob(166019, {
 -- === END: 166019 ===
 
 -- === ENTRY: 163413 ===
--- generated: e2243a449c3c
+-- generated: bb9c46472771
 NS.RegisterNamedMob(163413, {
     name = "Sickleshanks",
     subtitle = "Spriggan · Sicklethorn",
@@ -13821,7 +13556,6 @@ NS.RegisterNamedMob(163413, {
     summary = [=[
         Sickleshanks is a spriggan who attacks Thiernax in the Garden of Night in Ardenweald. With his dying breath, he curses Qadarin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329136,
@@ -13846,7 +13580,7 @@ NS.RegisterNamedMob(163413, {
 -- === END: 163413 ===
 
 -- === ENTRY: 170482 ===
--- generated: 65bd4a12d163
+-- generated: eedca8edddfd
 NS.RegisterNamedMob(170482, {
     name = "Sicklethorn Slicer",
     subtitle = "Spriggan · Sicklethorn",
@@ -13862,7 +13596,6 @@ NS.RegisterNamedMob(170482, {
         { "Status", "Killable" },
     },
     summary = [=[Sicklethorn Slicers are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -13915,7 +13648,7 @@ NS.RegisterNamedMob(170482, {
 -- === END: 170482 ===
 
 -- === ENTRY: 170699 ===
--- generated: 6559f498f109
+-- generated: 6db8b6d02536
 NS.RegisterNamedMob(170699, {
     name = "Solstar Fledgling",
     subtitle = "Cloudfeather",
@@ -13929,7 +13662,6 @@ NS.RegisterNamedMob(170699, {
         { "Status", "Killable" },
     },
     summary = [=[Solstar Fledglings are cloudfeathers located at the Furrowed Glen in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331046,
@@ -13978,7 +13710,7 @@ NS.RegisterNamedMob(166337, {
 -- === END: 166337 ===
 
 -- === ENTRY: 160747 ===
--- generated: 0ab72d695655
+-- generated: eccee92376df
 NS.RegisterNamedMob(160747, {
     name = "Shimmerbough Ritualist",
     subtitle = "Faerie",
@@ -13992,7 +13724,6 @@ NS.RegisterNamedMob(160747, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmerbough Ritualists are faeries located in Shimmerbough in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -14058,7 +13789,7 @@ NS.RegisterNamedMob(170910, {
 -- === END: 170910 ===
 
 -- === ENTRY: 174383 ===
--- generated: e94b8ab63b6c
+-- generated: 985c716dd2dc
 NS.RegisterNamedMob(174383, {
     name = "Shifting Dread",
     subtitle = "Projection",
@@ -14075,7 +13806,6 @@ NS.RegisterNamedMob(174383, {
     summary = [=[
         Shifting Dread are located in the Distant Grotto in Ardenweald. They appear as kunchong, fal'dorei, and worms (the Spawn of G'huun variant).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342904,
@@ -14093,7 +13823,7 @@ NS.RegisterNamedMob(174383, {
 -- === END: 174383 ===
 
 -- === ENTRY: 166024 ===
--- generated: 21a1e1f1b743
+-- generated: 1eb95ea400b5
 NS.RegisterNamedMob(166024, {
     name = "Skittish Runefoal",
     subtitle = "Runestag",
@@ -14107,7 +13837,6 @@ NS.RegisterNamedMob(166024, {
         { "Status", "Killable" },
     },
     summary = [=[Skittish Runefoals are runestags located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322745,
@@ -14121,7 +13850,7 @@ NS.RegisterNamedMob(166024, {
 -- === END: 166024 ===
 
 -- === ENTRY: 163363 ===
--- generated: b07c2b125e73
+-- generated: 3f0ce96bcbf5
 NS.RegisterNamedMob(163363, {
     name = "Sicklethorn Zapper",
     subtitle = "Spriggan · Sicklethorn",
@@ -14137,7 +13866,6 @@ NS.RegisterNamedMob(163363, {
         { "Status", "Killable" },
     },
     summary = [=[Sicklethorn Zappers are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340975,
@@ -14186,7 +13914,7 @@ NS.RegisterNamedMob(163363, {
 -- === END: 163363 ===
 
 -- === ENTRY: 169175 ===
--- generated: 2bcabc611efd
+-- generated: 54c71b9c50d7
 NS.RegisterNamedMob(169175, {
     name = "Skell the Despoiler",
     subtitle = "Matron",
@@ -14200,7 +13928,6 @@ NS.RegisterNamedMob(169175, {
         { "Status", "Killable" },
     },
     summary = [=[Skell the Despoiler is a matron located in Dreamshrine Basin in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256865,
@@ -14236,7 +13963,7 @@ NS.RegisterNamedMob(169175, {
 -- === END: 169175 ===
 
 -- === ENTRY: 162421 ===
--- generated: 7b918852abb9
+-- generated: 4a5729a96853
 NS.RegisterNamedMob(162421, {
     name = "Sicklethorn Swarmer",
     subtitle = "Spriggan · Sicklethorn",
@@ -14251,7 +13978,6 @@ NS.RegisterNamedMob(162421, {
         { "Status", "Killable" },
     },
     summary = [=[Sicklethorn Swarmers are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -14265,7 +13991,7 @@ NS.RegisterNamedMob(162421, {
 -- === END: 162421 ===
 
 -- === ENTRY: 171767 ===
--- generated: 2648de687f99
+-- generated: 3caec653b3ad
 NS.RegisterNamedMob(171767, {
     name = "Shizgher",
     subtitle = "Spriggan",
@@ -14282,7 +14008,6 @@ NS.RegisterNamedMob(171767, {
 
         Killing Shizgher and then clicking on the Runner will grant the Shimmermist Runner mount. See Shimmermist Runner#Source for how to reach them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335190,
@@ -14313,7 +14038,7 @@ NS.RegisterNamedMob(171767, {
 -- === END: 171767 ===
 
 -- === ENTRY: 170859 ===
--- generated: b329c37eb9b4
+-- generated: 09a5e3ed9a20
 NS.RegisterNamedMob(170859, {
     name = "Silentwing Ardenmoth",
     subtitle = "Ardenmoth",
@@ -14327,7 +14052,6 @@ NS.RegisterNamedMob(170859, {
         { "Status", "Killable" },
     },
     summary = [=[Silentwing Ardenmoths are ardenmoths found at the Highland Path in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -14345,7 +14069,7 @@ NS.RegisterNamedMob(170859, {
 -- === END: 170859 ===
 
 -- === ENTRY: 170526 ===
--- generated: a154f38b747a
+-- generated: 312383ea05d0
 NS.RegisterNamedMob(170526, {
     name = "Silky Ardenmoth",
     subtitle = "Ardenmoth",
@@ -14359,7 +14083,6 @@ NS.RegisterNamedMob(170526, {
         { "Status", "Killable" },
     },
     summary = [=[Silky Ardenmoths are ardenmoths found at the Eventide Grove in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -14373,7 +14096,7 @@ NS.RegisterNamedMob(170526, {
 -- === END: 170526 ===
 
 -- === ENTRY: 168713 ===
--- generated: 885c6adac1f7
+-- generated: af4c3d64376d
 NS.RegisterNamedMob(168713, {
     name = "Dread Caller Skulfir",
     subtitle = "Drust",
@@ -14389,7 +14112,6 @@ NS.RegisterNamedMob(168713, {
     summary = [=[
         Dread Caller Skulfir is a Drust found fighting Lord Herne at the Heart of the Forest in Ardenweald during Drust and Ashes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340662,
@@ -14461,7 +14183,7 @@ NS.RegisterNamedMob(164701, {
 -- === END: 164701 ===
 
 -- === ENTRY: 178743 ===
--- generated: daa1a14a0fa8
+-- generated: 03aeab8953b1
 NS.RegisterNamedMob(178743, {
     name = "Terrified Glitterfeather",
     subtitle = "Crane",
@@ -14476,7 +14198,6 @@ NS.RegisterNamedMob(178743, {
         { "Status", "Killable" },
     },
     summary = [=[Terrified Glitterfeathers are cranes located in Ardenweald during The Battle of Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -14490,7 +14211,7 @@ NS.RegisterNamedMob(178743, {
 -- === END: 178743 ===
 
 -- === ENTRY: 172067 ===
--- generated: a48aeed52c97
+-- generated: 03bb1c988b19
 NS.RegisterNamedMob(172067, {
     name = "Terrified Guardian",
     subtitle = "Runestag",
@@ -14504,7 +14225,6 @@ NS.RegisterNamedMob(172067, {
         { "Status", "Killable" },
     },
     summary = [=[Terrified Guardians are runestags located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323229,
@@ -14530,7 +14250,7 @@ NS.RegisterNamedMob(172067, {
 -- === END: 172067 ===
 
 -- === ENTRY: 168620 ===
--- generated: 44214e785b01
+-- generated: 927aa2471260
 NS.RegisterNamedMob(168620, {
     name = "Starving Shadowstalker",
     subtitle = "Shadowstalker",
@@ -14546,7 +14266,6 @@ NS.RegisterNamedMob(168620, {
     summary = [=[
         Starving Shadowstalkers are shadowstalkers located in the Shrouded Mire in Ardenweald. They are carrying Nature Souls in their mouths; killing a shadowstalker frees the soul.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273892,
@@ -14564,7 +14283,7 @@ NS.RegisterNamedMob(168620, {
 -- === END: 168620 ===
 
 -- === ENTRY: summoned_boggart ===
--- generated: 167049c18e6e
+-- generated: b46d0f6d9846
 NS.RegisterNamedMob("summoned_boggart", {
     name = "Summoned Boggart",
     subtitle = "Boggart",
@@ -14578,7 +14297,6 @@ NS.RegisterNamedMob("summoned_boggart", {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Boggarts are boggarts located in the Distant Grotto in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215056,
@@ -14604,7 +14322,7 @@ NS.RegisterNamedMob("summoned_boggart", {
 -- === END: summoned_boggart ===
 
 -- === ENTRY: 172050 ===
--- generated: 8141ea84c18c
+-- generated: 86bcd4a06cad
 NS.RegisterNamedMob(172050, {
     name = "Tangled Mistcreeper",
     subtitle = "Mistlurker",
@@ -14618,7 +14336,6 @@ NS.RegisterNamedMob(172050, {
         { "Status", "Killable" },
     },
     summary = [=[Tangled Mistcreepers are mistlurkers located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340593,
@@ -14648,7 +14365,7 @@ NS.RegisterNamedMob(172050, {
 -- === END: 172050 ===
 
 -- === ENTRY: 174285 ===
--- generated: 2f443f34ed2e
+-- generated: 82d6c710c4dc
 NS.RegisterNamedMob(174285, {
     name = "Stranded Witch Doctor",
     subtitle = "Spriggan",
@@ -14663,7 +14380,6 @@ NS.RegisterNamedMob(174285, {
         { "Status", "Killable" },
     },
     summary = [=[Stranded Witch Doctors are spriggans located in the Distant Grotto in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340975,
@@ -14703,7 +14419,7 @@ NS.RegisterNamedMob(174285, {
 -- === END: 174285 ===
 
 -- === ENTRY: 167124 ===
--- generated: 87bfc69f004a
+-- generated: f25d9e5d5972
 NS.RegisterNamedMob(167124, {
     name = "Stalk Feeder",
     subtitle = "Lasher",
@@ -14717,7 +14433,6 @@ NS.RegisterNamedMob(167124, {
         { "Status", "Killable" },
     },
     summary = [=[Stalk Feeders are lashers located in the Stalks in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338935,
@@ -14754,7 +14469,7 @@ NS.RegisterNamedMob(174247, {
 -- === END: 174247 ===
 
 -- === ENTRY: 170698 ===
--- generated: faca6e198fe2
+-- generated: 96776d3406ad
 NS.RegisterNamedMob(170698, {
     name = "Solstar Hunter",
     subtitle = "Cloudfeather",
@@ -14768,7 +14483,6 @@ NS.RegisterNamedMob(170698, {
         { "Status", "Killable" },
     },
     summary = [=[Solstar Hunters are cloudfeathers located at the Furrowed Glen in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331044,
@@ -14787,7 +14501,7 @@ NS.RegisterNamedMob(170698, {
 -- === END: 170698 ===
 
 -- === ENTRY: 178956 ===
--- generated: 78e412d0841d
+-- generated: 5c999fb7dc51
 NS.RegisterNamedMob(178956, {
     name = "Terrified Veilwing",
     subtitle = "Veilwing",
@@ -14801,7 +14515,6 @@ NS.RegisterNamedMob(178956, {
         { "Status", "Killable" },
     },
     summary = [=[Terrified Veilwings are veilwings located in Ardenweald during The Battle of Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339031,
@@ -14855,7 +14568,7 @@ NS.RegisterNamedMob(166357, {
 -- === END: 166357 ===
 
 -- === ENTRY: 172486 ===
--- generated: 673426217287
+-- generated: 4fb5cb15515d
 NS.RegisterNamedMob(172486, {
     name = "Splinterbark Nightmare",
     subtitle = "Drust",
@@ -14869,7 +14582,6 @@ NS.RegisterNamedMob(172486, {
         { "Location", "Ardenweald" },
     },
     summary = [=[Splinterbark Nightmare is a Drust brute located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339352,
@@ -14931,7 +14643,7 @@ NS.RegisterNamedMob(165901, {
 -- === END: 165901 ===
 
 -- === ENTRY: 174240 ===
--- generated: 1724dd60542f
+-- generated: 8c015992e3e4
 NS.RegisterNamedMob(174240, {
     name = "Stranded Spriggan",
     subtitle = "Spriggan",
@@ -14946,7 +14658,6 @@ NS.RegisterNamedMob(174240, {
         { "Status", "Killable" },
     },
     summary = [=[Stranded Spriggans are spriggans located in the Distant Grotto in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -14996,7 +14707,7 @@ NS.RegisterNamedMob(172815, {
 -- === END: 172815 ===
 
 -- === ENTRY: 172945 ===
--- generated: 9c396217db56
+-- generated: 70ea6c4bc7ed
 NS.RegisterNamedMob(172945, {
     name = "Sunrise Glitterwing",
     subtitle = "Ardenmoth",
@@ -15012,7 +14723,6 @@ NS.RegisterNamedMob(172945, {
     summary = [=[
         Sunrise Glitterwings are ardenmoths found just south of the Heart of the Forest, and near the Root-Home in Ardenweald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -15055,7 +14765,7 @@ NS.RegisterNamedMob(163233, {
 -- === END: 163233 ===
 
 -- === ENTRY: 168306 ===
--- generated: ad035fdfed75
+-- generated: 153fbbd7c94a
 NS.RegisterNamedMob(168306, {
     name = "Territorial Shimmermoth",
     subtitle = "Ardenmoth",
@@ -15069,7 +14779,6 @@ NS.RegisterNamedMob(168306, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Shimmermoths are ardenmoths found at the Shimmerbough in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -15126,7 +14835,7 @@ NS.RegisterNamedMob(170790, {
 -- === END: 170790 ===
 
 -- === ENTRY: 165869 ===
--- generated: dc1c5b8fb74d
+-- generated: 9d0c5f4107ea
 NS.RegisterNamedMob(165869, {
     name = "Unleashed Major Hex",
     subtitle = "Arcane elemental",
@@ -15140,7 +14849,6 @@ NS.RegisterNamedMob(165869, {
         { "Status", "Killable" },
     },
     summary = [=[The Unleashed Major Hex is a arcane elemental located in the Grove of Memory in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 343040,
@@ -15163,7 +14871,7 @@ NS.RegisterNamedMob(165869, {
 -- === END: 165869 ===
 
 -- === ENTRY: 169803 ===
--- generated: 12081c11acb5
+-- generated: d4cfc5a0b2cc
 NS.RegisterNamedMob(169803, {
     name = "Turned Fae",
     subtitle = "Faerie",
@@ -15177,7 +14885,6 @@ NS.RegisterNamedMob(169803, {
         { "Status", "Killable" },
     },
     summary = [=[Turned Faes are faeries located in Heartwood Grove in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320067,
@@ -15250,7 +14957,7 @@ NS.RegisterNamedMob(161790, {
 -- === END: 161790 ===
 
 -- === ENTRY: 164107 ===
--- generated: c8342beb1455
+-- generated: 39b1116605fd
 NS.RegisterNamedMob(164107, {
     name = "Gormtamer Tizo",
     subtitle = "Sprite · Bristlecone",
@@ -15265,7 +14972,6 @@ NS.RegisterNamedMob(164107, {
         { "Status", "Killable" },
     },
     summary = [=[Gormtamer Tizo is a sprite located in Mistveil Tangle in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342631,
@@ -15307,7 +15013,7 @@ NS.RegisterNamedMob(164107, {
 -- === END: 164107 ===
 
 -- === ENTRY: 172082 ===
--- generated: d1bef74860c5
+-- generated: 76ae22c20923
 NS.RegisterNamedMob(172082, {
     name = "Thrashspine",
     subtitle = "Gorm",
@@ -15320,7 +15026,6 @@ NS.RegisterNamedMob(172082, {
         { "Location", "Tirna Scithe, Ardenweald" },
     },
     summary = [=[Thrashspines are gorm located at Tirna Scithe in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326848,
@@ -15353,7 +15058,7 @@ NS.RegisterNamedMob(172082, {
 -- === END: 172082 ===
 
 -- === ENTRY: 166290 ===
--- generated: bb9d8746b447
+-- generated: 13d9ca6ebd1c
 NS.RegisterNamedMob(166290, {
     name = "Timber Vulpin",
     subtitle = "Vulpin",
@@ -15370,7 +15075,6 @@ NS.RegisterNamedMob(166290, {
     summary = [=[
         Timber Vulpin are vulpin located in Soryn's Meadow and the Furrowed Glen in Ardenweald. They are sometimes found in the company of Timber Kits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -15384,7 +15088,7 @@ NS.RegisterNamedMob(166290, {
 -- === END: 166290 ===
 
 -- === ENTRY: 162297 ===
--- generated: db5acb68650f
+-- generated: bafe174d1941
 NS.RegisterNamedMob(162297, {
     name = "Thulsketha the Binder",
     subtitle = "Drust",
@@ -15400,7 +15104,6 @@ NS.RegisterNamedMob(162297, {
     summary = [=[
         Thulsketha the Binder is a Drust located in Eventide Grove in Ardenweald. He wanted to sacrifice Kivarr for a ritual but was stopped by the Maw Walker and Ara'lon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340683,
@@ -15423,7 +15126,7 @@ NS.RegisterNamedMob(162297, {
 -- === END: 162297 ===
 
 -- === ENTRY: 167721 ===
--- generated: 1a5fa1a7a871
+-- generated: 84501fc549b7
 NS.RegisterNamedMob(167721, {
     name = "The Slumbering Emperor",
     subtitle = "Ardenmoth",
@@ -15442,7 +15145,6 @@ NS.RegisterNamedMob(167721, {
         - Tossing a ranged AoE (such as Wild Spirits) into the center of the cloud;
         - Or afflicting yourself with a periodic damage effect (such as a Thorny Loop or the nearby Greater Ardenmoths' poison) to stave off the sleep debuff, so you can run in and use a melee AoE.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173573,
@@ -15474,7 +15176,7 @@ NS.RegisterNamedMob(167721, {
 -- === END: 167721 ===
 
 -- === ENTRY: 165398 ===
--- generated: bd5d06fd7c7b
+-- generated: 30e336fe9d4d
 NS.RegisterNamedMob(165398, {
     name = "Egg-Tender Tiom",
     subtitle = "Gorm",
@@ -15488,7 +15190,6 @@ NS.RegisterNamedMob(165398, {
         { "Status", "Killable" },
     },
     summary = [=[Egg-Tender Tiom is a gorm located in Banks of Life in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326848,
@@ -15511,7 +15212,7 @@ NS.RegisterNamedMob(165398, {
 -- === END: 165398 ===
 
 -- === ENTRY: 180230 ===
--- generated: 226f6b8ca27c
+-- generated: 102aa812d219
 NS.RegisterNamedMob(180230, {
     name = "Twilight Wilderling",
     subtitle = "Wilderling",
@@ -15527,7 +15228,6 @@ NS.RegisterNamedMob(180230, {
     summary = [=[
         Twilight Wilderlings are wilderlings flying above the area just northeast of the Heart of the Forest in Ardenweald, stretching up to the southern Glitterfall Heights.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358725,
@@ -15564,7 +15264,7 @@ NS.RegisterNamedMob(166973, {
 -- === END: 166973 ===
 
 -- === ENTRY: 174725 ===
--- generated: 1622ce594818
+-- generated: 21b62f4499ad
 NS.RegisterNamedMob(174725, {
     name = "Travel Journal",
     subtitle = "Flying tome",
@@ -15579,7 +15279,6 @@ NS.RegisterNamedMob(174725, {
     summary = [=[
         The Travel Journal is a flying tome that can be found in Glitterfall Basin or Glitterfall Heights in Ardenweald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -15597,7 +15296,7 @@ NS.RegisterNamedMob(174725, {
 -- === END: 174725 ===
 
 -- === ENTRY: 169812 ===
--- generated: 25775641a121
+-- generated: c9ebabc994a5
 NS.RegisterNamedMob(169812, {
     name = "Turned Sentinel",
     subtitle = "Vorkai",
@@ -15611,7 +15310,6 @@ NS.RegisterNamedMob(169812, {
         { "Status", "Killable" },
     },
     summary = [=[Turned Sentinels are vorkai located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324447,
@@ -15648,7 +15346,7 @@ NS.RegisterNamedMob(169812, {
 -- === END: 169812 ===
 
 -- === ENTRY: 174713 ===
--- generated: fafa77874f9e
+-- generated: aa5df51d9af0
 NS.RegisterNamedMob(174713, {
     name = "Twilight Glitterwing",
     subtitle = "Ardenmoth",
@@ -15662,7 +15360,6 @@ NS.RegisterNamedMob(174713, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Glitterwings are ardenmoths located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -15703,7 +15400,7 @@ NS.RegisterNamedMob("tranquil_wader", {
 -- === END: tranquil_wader ===
 
 -- === ENTRY: 162657 ===
--- generated: ded60abe2fb1
+-- generated: 8cdc2bf9a309
 NS.RegisterNamedMob(162657, {
     name = "Trinkle the Silk Eater",
     subtitle = "Spriggan · Sicklethorn",
@@ -15718,7 +15415,6 @@ NS.RegisterNamedMob(162657, {
         { "Status", "Killable" },
     },
     summary = [=[Trinkle the Silk Eater is a spriggan found at the Garden of Night in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341702,
@@ -15790,7 +15486,7 @@ NS.RegisterNamedMob(173106, {
 -- === END: 173106 ===
 
 -- === ENTRY: 168961 ===
--- generated: 93a779f02488
+-- generated: 9e9778dd134f
 NS.RegisterNamedMob(168961, {
     name = "The Hungering Ones",
     subtitle = "Drust",
@@ -15806,7 +15502,6 @@ NS.RegisterNamedMob(168961, {
     summary = [=[
         The Hungering Ones are Drust found fighting Zayhad, The Builder at the Heart of the Forest in Ardenweald during Drust and Ashes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341084,
@@ -15827,7 +15522,7 @@ NS.RegisterNamedMob(168961, {
 -- === END: 168961 ===
 
 -- === ENTRY: 172077 ===
--- generated: 5533126d408d
+-- generated: dd379b497640
 NS.RegisterNamedMob(172077, {
     name = "Vengeful Essence",
     subtitle = "Death elemental",
@@ -15841,7 +15536,6 @@ NS.RegisterNamedMob(172077, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Essences are death elementals located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340655,
@@ -15864,7 +15558,7 @@ NS.RegisterNamedMob(172077, {
 -- === END: 172077 ===
 
 -- === ENTRY: 165460 ===
--- generated: 40cedefbd3ce
+-- generated: ab423b3ae6c4
 NS.RegisterNamedMob(165460, {
     name = "Unleashed Nightmare (Ardenweald)",
     subtitle = "Named Creature",
@@ -15879,7 +15573,6 @@ NS.RegisterNamedMob(165460, {
     summary = [=[
         Unleashed Nightmares are Emerald Nightmare-corrupted nightmare spiders, lashers, and mistlurkers located in Tirna Vaal in Ardenweald during Nightmares Manifest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220242,
@@ -15913,7 +15606,7 @@ NS.RegisterNamedMob(165460, {
 -- === END: 165460 ===
 
 -- === ENTRY: 167503 ===
--- generated: 61e3eb29bdc9
+-- generated: e0c36c770801
 NS.RegisterNamedMob(167503, {
     name = "Veilwing Guardian",
     subtitle = "Veilwing",
@@ -15927,7 +15620,6 @@ NS.RegisterNamedMob(167503, {
         { "Status", "Killable" },
     },
     summary = [=[Veilwing Guardians are veilwings located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339031,
@@ -15952,7 +15644,7 @@ NS.RegisterNamedMob(167503, {
 -- === END: 167503 ===
 
 -- === ENTRY: 161801 ===
--- generated: 5850d914a846
+-- generated: 252d0651684c
 NS.RegisterNamedMob(161801, {
     name = "Uselessness",
     subtitle = "Nightmare dragon",
@@ -15966,7 +15658,6 @@ NS.RegisterNamedMob(161801, {
         { "Status", "Killable" },
     },
     summary = [=[Uselessness is a projection of a nightmare dragon located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342999,
@@ -15993,7 +15684,7 @@ NS.RegisterNamedMob(161801, {
 -- === END: 161801 ===
 
 -- === ENTRY: 160448 ===
--- generated: 3e52f5aa49ab
+-- generated: 4dee845cd14e
 NS.RegisterNamedMob(160448, {
     name = "Hunter Vivanna",
     subtitle = "Vorkai · Wild Hunt",
@@ -16010,7 +15701,6 @@ NS.RegisterNamedMob(160448, {
     summary = [=[
         Hunter Vivanna is a vorkai located in Heartwood Grove in Ardenweald. Corrupted by the Drust, she appears to have slaughtered Tracker Nell, Trapper Nill, and Watcher Shadepetal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324483,
@@ -16074,7 +15764,7 @@ NS.RegisterNamedMob(160448, {
 -- === END: 160448 ===
 
 -- === ENTRY: 169742 ===
--- generated: 1f15d12ece75
+-- generated: 40577cbdacea
 NS.RegisterNamedMob(169742, {
     name = "Vibrant Ardenmoth",
     subtitle = "Ardenmoth",
@@ -16090,7 +15780,6 @@ NS.RegisterNamedMob(169742, {
     summary = [=[
         Vibrant Ardenmoths are ardenmoths located in northwestern Ardenweald, around Blackthorn Grove and Dreamsong Fenn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -16108,7 +15797,7 @@ NS.RegisterNamedMob(169742, {
 -- === END: 169742 ===
 
 -- === ENTRY: 161691 ===
--- generated: 4629f48b2431
+-- generated: 091a1dc9c954
 NS.RegisterNamedMob(161691, {
     name = "Voras",
     subtitle = "Devourer",
@@ -16125,7 +15814,6 @@ NS.RegisterNamedMob(161691, {
     summary = [=[
         Voras is a devourer located at the Elder Stand in Ardenweald. Night Fae characters interact with the worldeater in chapter seven of the Night Fae Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321907,
@@ -16167,7 +15855,7 @@ NS.RegisterNamedMob(161691, {
 -- === END: 161691 ===
 
 -- === ENTRY: 169819 ===
--- generated: 352400f8e22d
+-- generated: 68060b605725
 NS.RegisterNamedMob(169819, {
     name = "Voracious Lasher",
     subtitle = "Lasher",
@@ -16182,7 +15870,6 @@ NS.RegisterNamedMob(169819, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Lashers are lashers located in northwestern Ardenweald, near Dreamsong Fenn.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338935,
@@ -16196,7 +15883,7 @@ NS.RegisterNamedMob(169819, {
 -- === END: 169819 ===
 
 -- === ENTRY: 165346 ===
--- generated: 6c930eeb1a16
+-- generated: 0388f298d320
 NS.RegisterNamedMob(165346, {
     name = "Vicious Spriggan",
     subtitle = "Spriggan",
@@ -16210,7 +15897,6 @@ NS.RegisterNamedMob(165346, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Spriggans are spriggans located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329516,
@@ -16246,7 +15932,7 @@ NS.RegisterNamedMob(165346, {
 -- === END: 165346 ===
 
 -- === ENTRY: 161917 ===
--- generated: c2df3e278b8c
+-- generated: fd899f237554
 NS.RegisterNamedMob(161917, {
     name = "Verdant Prowler",
     subtitle = "Vulpin",
@@ -16260,7 +15946,6 @@ NS.RegisterNamedMob(161917, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Prowlers are vulpin located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319010,
@@ -16278,7 +15963,7 @@ NS.RegisterNamedMob(161917, {
 -- === END: 161917 ===
 
 -- === ENTRY: 164415 ===
--- generated: 9d1f2081c4cf
+-- generated: 212921538312
 NS.RegisterNamedMob(164415, {
     name = "Skuld Vit",
     subtitle = "Drust",
@@ -16292,7 +15977,6 @@ NS.RegisterNamedMob(164415, {
         { "Status", "Killable" },
     },
     summary = [=[Skuld Vit is a Drust located beneath Darkreach in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341184,
@@ -16356,7 +16040,7 @@ NS.RegisterNamedMob(164415, {
 -- === END: 164415 ===
 
 -- === ENTRY: 174723 ===
--- generated: 64b805f38d59
+-- generated: 44fec300757e
 NS.RegisterNamedMob(174723, {
     name = "Wandering Tale",
     subtitle = "Flying tome",
@@ -16369,7 +16053,6 @@ NS.RegisterNamedMob(174723, {
         { "Location", "Ardenweald" },
     },
     summary = [=[Wandering Tale is a flying tome located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -16387,7 +16070,7 @@ NS.RegisterNamedMob(174723, {
 -- === END: 174723 ===
 
 -- === ENTRY: 161484 ===
--- generated: 86b0df079ee5
+-- generated: 879b292b3f30
 NS.RegisterNamedMob(161484, {
     name = "Vroth",
     subtitle = "Drust",
@@ -16401,7 +16084,6 @@ NS.RegisterNamedMob(161484, {
         { "Status", "Killable" },
     },
     summary = [=[Vroth is a Drust located in Tirna Noch in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330704,
@@ -16458,7 +16140,7 @@ NS.RegisterNamedMob(161920, {
 -- === END: 161920 ===
 
 -- === ENTRY: 168647 ===
--- generated: 4c0020b049ab
+-- generated: aa6148e03813
 NS.RegisterNamedMob(168647, {
     name = "Valfir the Unrelenting",
     subtitle = "Drust",
@@ -16474,7 +16156,6 @@ NS.RegisterNamedMob(168647, {
     summary = [=[
         Valfir the Unrelenting is a Drust blighted brute located in Mistveil Tangle in Ardenweald. To attack the Drust, one player needs to pick up Sparkling Animaseed and use its extra action button on Valfir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341895,
@@ -16518,7 +16199,7 @@ NS.RegisterNamedMob(168647, {
 -- === END: 168647 ===
 
 -- === ENTRY: 172070 ===
--- generated: 117322121d2f
+-- generated: 43f184558465
 NS.RegisterNamedMob(172070, {
     name = "Unnerved Wader",
     subtitle = "Crane",
@@ -16532,7 +16213,6 @@ NS.RegisterNamedMob(172070, {
         { "Status", "Killable" },
     },
     summary = [=[Unnerved Waders are cranes found at the Mistveil Tangle in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328062,
@@ -16558,7 +16238,7 @@ NS.RegisterNamedMob(172070, {
 -- === END: 172070 ===
 
 -- === ENTRY: 167507 ===
--- generated: 6df10b5c3ca1
+-- generated: 3dff1f82ce5f
 NS.RegisterNamedMob(167507, {
     name = "Veilwing Fledgeling",
     subtitle = "Veilwing",
@@ -16572,7 +16252,6 @@ NS.RegisterNamedMob(167507, {
         { "Status", "Killable" },
     },
     summary = [=[Veilwing Fledgelings are veilwings found just north of the Heart of the Forest in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339031,
@@ -16586,7 +16265,7 @@ NS.RegisterNamedMob(167507, {
 -- === END: 167507 ===
 
 -- === ENTRY: 169874 ===
--- generated: 5bcc1718b282
+-- generated: 21301ccafa8f
 NS.RegisterNamedMob(169874, {
     name = "Veilwing Matriarch",
     subtitle = "Veilwing",
@@ -16600,7 +16279,6 @@ NS.RegisterNamedMob(169874, {
         { "Status", "Killable" },
     },
     summary = [=[Veilwing Matriarchs are veilwings found just north of the Heart of the Forest in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339031,
@@ -16619,7 +16297,7 @@ NS.RegisterNamedMob(169874, {
 -- === END: 169874 ===
 
 -- === ENTRY: 167505 ===
--- generated: c47fa07586f2
+-- generated: f451ff4c9468
 NS.RegisterNamedMob(167505, {
     name = "Veilwing Nestkeeper",
     subtitle = "Veilwing",
@@ -16633,7 +16311,6 @@ NS.RegisterNamedMob(167505, {
         { "Status", "Killable" },
     },
     summary = [=[Veilwing Nestkeepers are veilwings found just north of the Heart of the Forest in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339031,
@@ -16647,7 +16324,7 @@ NS.RegisterNamedMob(167505, {
 -- === END: 167505 ===
 
 -- === ENTRY: 173423 ===
--- generated: bdd69ad6db19
+-- generated: c8e35c2a327d
 NS.RegisterNamedMob(173423, {
     name = "Vile Wraith",
     subtitle = "Shade",
@@ -16661,7 +16338,6 @@ NS.RegisterNamedMob(173423, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Wraiths are shades that spawn at the Elder Stand in Ardenweald during Tactical Operation.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340759,
@@ -16686,7 +16362,7 @@ NS.RegisterNamedMob(173423, {
 -- === END: 173423 ===
 
 -- === ENTRY: 169229 ===
--- generated: e7530be97c9a
+-- generated: 39f224efa265
 NS.RegisterNamedMob(169229, {
     name = "Witherscorn Defiler",
     subtitle = "Matron · Witherscorn",
@@ -16701,7 +16377,6 @@ NS.RegisterNamedMob(169229, {
         { "Status", "Killable" },
     },
     summary = [=[Witherscorn Defilers are matron located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340678,
@@ -16741,7 +16416,7 @@ NS.RegisterNamedMob(169229, {
 -- === END: 169229 ===
 
 -- === ENTRY: 172966 ===
--- generated: b9ef5f71b066
+-- generated: 76b7952d94a8
 NS.RegisterNamedMob(172966, {
     name = "Wild Mistrunner",
     subtitle = "Cloudrunner",
@@ -16755,7 +16430,6 @@ NS.RegisterNamedMob(172966, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Mistrunners are cloudrunners located in southern and western Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -16769,7 +16443,7 @@ NS.RegisterNamedMob(172966, {
 -- === END: 172966 ===
 
 -- === ENTRY: 161799 ===
--- generated: 7e78ab8a3e03
+-- generated: 0b513ef2988a
 NS.RegisterNamedMob(161799, {
     name = "Weakness (Ardenweald)",
     subtitle = "Nightmare dragon",
@@ -16783,7 +16457,6 @@ NS.RegisterNamedMob(161799, {
         { "Status", "Killable" },
     },
     summary = [=[Weakness is a projection of a nightmare dragon located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342999,
@@ -16806,7 +16479,7 @@ NS.RegisterNamedMob(161799, {
 -- === END: 161799 ===
 
 -- === ENTRY: 171555 ===
--- generated: f8639c9d8801
+-- generated: 89075511221e
 NS.RegisterNamedMob(171555, {
     name = "Witherscorn Rotmage",
     subtitle = "Matron · Witherscorn",
@@ -16822,7 +16495,6 @@ NS.RegisterNamedMob(171555, {
         { "Status", "Killable" },
     },
     summary = [=[Witherscorn Rotmages are matrons located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340678,
@@ -16863,7 +16535,7 @@ NS.RegisterNamedMob(171555, {
 -- === END: 171555 ===
 
 -- === ENTRY: 171517 ===
--- generated: ad711ee43387
+-- generated: 4f91db4606bd
 NS.RegisterNamedMob(171517, {
     name = "Witherscorn Annihilator",
     subtitle = "Drust · Witherscorn",
@@ -16879,7 +16551,6 @@ NS.RegisterNamedMob(171517, {
         { "Status", "Killable" },
     },
     summary = [=[Witherscorn Annihilators are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330106,
@@ -16914,7 +16585,7 @@ NS.RegisterNamedMob(171517, {
 -- === END: 171517 ===
 
 -- === ENTRY: 169750 ===
--- generated: 4c22fae9a291
+-- generated: 4059c4cebc8c
 NS.RegisterNamedMob(169750, {
     name = "Wild Gloomrunner",
     subtitle = "Cloudrunner",
@@ -16928,7 +16599,6 @@ NS.RegisterNamedMob(169750, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Gloomrunners are cloudrunners located near Dreamsong Fenn in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319127,
@@ -16942,7 +16612,7 @@ NS.RegisterNamedMob(169750, {
 -- === END: 169750 ===
 
 -- === ENTRY: 170730 ===
--- generated: 34084f77ec20
+-- generated: 5cc21375a474
 NS.RegisterNamedMob(170730, {
     name = "Withering Ardenmoth",
     subtitle = "Ardenmoth",
@@ -16957,7 +16627,6 @@ NS.RegisterNamedMob(170730, {
         { "Status", "Killable" },
     },
     summary = [=[Withering Ardenmoths are ardenmoths located in the Shrouded Mire in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323446,
@@ -16975,7 +16644,7 @@ NS.RegisterNamedMob(170730, {
 -- === END: 170730 ===
 
 -- === ENTRY: 170739 ===
--- generated: 0d2864fc95f0
+-- generated: a98ddd4af288
 NS.RegisterNamedMob(170739, {
     name = "Witherscorn Vanguard",
     subtitle = "Drust · Witherscorn",
@@ -16990,7 +16659,6 @@ NS.RegisterNamedMob(170739, {
         { "Status", "Killable" },
     },
     summary = [=[Witherscorn Vanguards are Drust located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340642,
@@ -17011,7 +16679,7 @@ NS.RegisterNamedMob(170739, {
 -- === END: 170739 ===
 
 -- === ENTRY: 160713 ===
--- generated: b2a7749ffbd0
+-- generated: 12c1b2b744c0
 NS.RegisterNamedMob(160713, {
     name = "Wayward Gormling",
     subtitle = "Gorm",
@@ -17025,7 +16693,6 @@ NS.RegisterNamedMob(160713, {
         { "Location", "Crumbled Ridge & Tranquil Pools, Ardenweald" },
     },
     summary = [=[Wayward Gormlings are gormlings located at the Crumbled Ridge and Tranquil Pools in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322980,
@@ -17051,7 +16718,7 @@ NS.RegisterNamedMob(160713, {
 -- === END: 160713 ===
 
 -- === ENTRY: 170860 ===
--- generated: cc34c7889dde
+-- generated: 7647b5404633
 NS.RegisterNamedMob(170860, {
     name = "Wild Ragewing",
     subtitle = "Cloudfeather",
@@ -17065,7 +16732,6 @@ NS.RegisterNamedMob(170860, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Ragewings are cloudfeathers located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331044,
@@ -17084,7 +16750,7 @@ NS.RegisterNamedMob(170860, {
 -- === END: 170860 ===
 
 -- === ENTRY: 166022 ===
--- generated: 0a6380cce3d7
+-- generated: 3fb09efbab91
 NS.RegisterNamedMob(166022, {
     name = "Wary Vulpin",
     subtitle = "Vulpin",
@@ -17098,7 +16764,6 @@ NS.RegisterNamedMob(166022, {
         { "Status", "Killable" },
     },
     summary = [=[Wary Vulpin are vulpin located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319011,
@@ -17117,7 +16782,7 @@ NS.RegisterNamedMob(166022, {
 -- === END: 166022 ===
 
 -- === ENTRY: 159476 ===
--- generated: 006f71c8bba9
+-- generated: be974ea362b0
 NS.RegisterNamedMob(159476, {
     name = "Wicked Wort",
     subtitle = "Spriggan · Brittlebark",
@@ -17134,7 +16799,6 @@ NS.RegisterNamedMob(159476, {
     summary = [=[
         Wicked Wort is the leader of the Brittlebark spriggans attacking the Growthworks in Ardenweald. He has used fae magic to make himself invisible. However, he's terribly allergic to puffpetal powder and can't help but sneeze when exposed to it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342438,
@@ -17154,7 +16818,7 @@ NS.RegisterNamedMob(159476, {
 -- === END: 159476 ===
 
 -- === ENTRY: 172934 ===
--- generated: c04f7766379a
+-- generated: 781b0b94e2dc
 NS.RegisterNamedMob(172934, {
     name = "Wildbough Runestag",
     subtitle = "Runestag",
@@ -17168,7 +16832,6 @@ NS.RegisterNamedMob(172934, {
         { "Status", "Killable" },
     },
     summary = [=[Wildbough Runestags are runestags located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323229,
@@ -17210,7 +16873,7 @@ NS.RegisterNamedMob(164924, {
 -- === END: 164924 ===
 
 -- === ENTRY: 172943 ===
--- generated: 8a3c13bfb725
+-- generated: 851eb98d429e
 NS.RegisterNamedMob(172943, {
     name = "Wildbough Juvenile",
     subtitle = "Runedeer",
@@ -17224,7 +16887,6 @@ NS.RegisterNamedMob(172943, {
         { "Status", "Killable" },
     },
     summary = [=[Wildbough Juveniles are runedeer located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322745,
@@ -17242,7 +16904,7 @@ NS.RegisterNamedMob(172943, {
 -- === END: 172943 ===
 
 -- === ENTRY: 158946 ===
--- generated: 1e0fa58d7999
+-- generated: 69dcc3c90a6c
 NS.RegisterNamedMob(158946, {
     name = "Wild Gormling",
     subtitle = "Gorm",
@@ -17257,7 +16919,6 @@ NS.RegisterNamedMob(158946, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Gormlings are gormlings located in the Spirit Glen and the Dusty Burrows in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322980,
@@ -17283,7 +16944,7 @@ NS.RegisterNamedMob(158946, {
 -- === END: 158946 ===
 
 -- === ENTRY: 161780 ===
--- generated: f4bd31d4e799
+-- generated: 92c3fc72de0f
 NS.RegisterNamedMob(161780, {
     name = "Worldbreaker (Ardenweald)",
     subtitle = "Black dragon",
@@ -17299,7 +16960,6 @@ NS.RegisterNamedMob(161780, {
     summary = [=[
         Worldbreaker is a projection of Deathwing, born from a betrayal that was truly profound, located in Dreamshrine Basin within Ardenweald that is seen when Maw Walkers enter the dreams of Ysera from within her wildseed. He can be found fighting against Sister (Alexstrasza) and two Friends (Kalecgos and Nozdormu) and needs to be defeated in order to sooth Ysera's spirit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102134,
@@ -17326,7 +16986,7 @@ NS.RegisterNamedMob(161780, {
 -- === END: 161780 ===
 
 -- === ENTRY: 170933 ===
--- generated: 21bceeb46a7b
+-- generated: 3f28db40885f
 NS.RegisterNamedMob(170933, {
     name = "War-gorm",
     subtitle = "Gorm",
@@ -17340,7 +17000,6 @@ NS.RegisterNamedMob(170933, {
         { "Status", "Killable" },
     },
     summary = [=[War-gorm is a gorm located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326848,
@@ -17383,7 +17042,7 @@ NS.RegisterNamedMob(166182, {
 -- === END: 166182 ===
 
 -- === ENTRY: 171650 ===
--- generated: b8a019e38957
+-- generated: f1c29b4c3b80
 NS.RegisterNamedMob(171650, {
     name = "Zoelek",
     subtitle = "Matron",
@@ -17397,7 +17056,6 @@ NS.RegisterNamedMob(171650, {
         { "Status", "Killable" },
     },
     summary = [=[Zoelek is a matron located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334940,
@@ -17443,7 +17101,7 @@ NS.RegisterNamedMob(171650, {
 -- === END: 171650 ===
 
 -- === ENTRY: gorak_zhar ===
--- generated: 1d0fcf8f3a8b
+-- generated: 6755085de8bc
 NS.RegisterNamedMob("gorak_zhar", {
     name = "Gorak Zhar",
     subtitle = "Matron",
@@ -17459,7 +17117,6 @@ NS.RegisterNamedMob("gorak_zhar", {
     summary = [=[
         Gorak Zhar was the leader of the Drust attacking Ardenweald and served as the final antagonist of the launch experience of the Night Fae Campaign. She is a nightscreamer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340678,
@@ -17515,7 +17172,7 @@ NS.RegisterNamedMob("gorak_zhar", {
 -- === END: gorak_zhar ===
 
 -- === ENTRY: 164147 ===
--- generated: ecfcc2a6fbc6
+-- generated: 38a2e4377b9e
 NS.RegisterNamedMob(164147, {
     name = "Wrigglemortis",
     subtitle = "Lasher",
@@ -17529,7 +17186,6 @@ NS.RegisterNamedMob(164147, {
         { "Status", "Killable" },
     },
     summary = [=[Wrigglemortis is a lasher located south of Hibernal Hollow in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337566,
@@ -17561,7 +17217,7 @@ NS.RegisterNamedMob(164147, {
 -- === END: 164147 ===
 
 -- === ENTRY: 161971 ===
--- generated: c57e24d8051b
+-- generated: ff418341ddba
 NS.RegisterNamedMob(161971, {
     name = "Young Matriarch",
     subtitle = "Gorm",
@@ -17575,7 +17231,6 @@ NS.RegisterNamedMob(161971, {
         { "Status", "Killable" },
     },
     summary = [=[The Young Matriarch is a gorm located in the Underweald of Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322909,
@@ -17610,7 +17265,7 @@ NS.RegisterNamedMob(161971, {
 -- === END: 161971 ===
 
 -- === ENTRY: 180232 ===
--- generated: b2263103161d
+-- generated: 108a221dac9b
 NS.RegisterNamedMob(180232, {
     name = "Young Wildclaw",
     subtitle = "Wilderling",
@@ -17626,7 +17281,6 @@ NS.RegisterNamedMob(180232, {
     summary = [=[
         Young Wildclaws are wilderlings flying above the bottom level of the Glitterfall Heights and the immediate surroundings of Glitterfall Basin in Ardenweald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358725,
@@ -17640,7 +17294,7 @@ NS.RegisterNamedMob(180232, {
 -- === END: 180232 ===
 
 -- === ENTRY: 174275 ===
--- generated: 038b705fafe2
+-- generated: b68cf9aedfac
 NS.RegisterNamedMob(174275, {
     name = "Writhing Rotbloom",
     subtitle = "Lasher",
@@ -17654,7 +17308,6 @@ NS.RegisterNamedMob(174275, {
         { "Status", "Killable" },
     },
     summary = [=[Writhing Rotblooms are lashers located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338940,
@@ -17672,7 +17325,7 @@ NS.RegisterNamedMob(174275, {
 -- === END: 174275 ===
 
 -- === ENTRY: 165093 ===
--- generated: 16cebc89d1a5
+-- generated: a15779953cef
 NS.RegisterNamedMob(165093, {
     name = "Wounded Forest Guardian",
     subtitle = "Runestag",
@@ -17686,7 +17339,6 @@ NS.RegisterNamedMob(165093, {
         { "Status", "Killable" },
     },
     summary = [=[Wounded Forest Guardians are runestags located in Ardenweald.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323229,
@@ -17712,7 +17364,7 @@ NS.RegisterNamedMob(165093, {
 -- === END: 165093 ===
 
 -- === ENTRY: 173415 ===
--- generated: 357ed1a88753
+-- generated: d8626cb38e9b
 NS.RegisterNamedMob(173415, {
     name = "Wracking Pain",
     subtitle = "Shade",
@@ -17727,7 +17379,6 @@ NS.RegisterNamedMob(173415, {
         { "Status", "Killable" },
     },
     summary = [=[Wracking Pains are shades that spawn at the Elder Stand in Ardenweald during Tactical Operation.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294530,
@@ -17741,7 +17392,7 @@ NS.RegisterNamedMob(173415, {
 -- === END: 173415 ===
 
 -- === ENTRY: 165087 ===
--- generated: 8da5622e85d5
+-- generated: 2714837a22d9
 NS.RegisterNamedMob(165087, {
     name = "Wounded Nightsong Elder",
     subtitle = "Crane",
@@ -17757,7 +17408,6 @@ NS.RegisterNamedMob(165087, {
     summary = [=[
         Wounded Nightsong Elders are cranes found at the Elder Stand in Ardenweald. They spawn with 80% of their maximum health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328062,
@@ -17776,7 +17426,7 @@ NS.RegisterNamedMob(165087, {
 -- === END: 165087 ===
 
 -- === ENTRY: 162298 ===
--- generated: cc31621ec704
+-- generated: 984648ec3f2d
 NS.RegisterNamedMob(162298, {
     name = "Yulkatar the Cruel",
     subtitle = "Drust",
@@ -17792,7 +17442,6 @@ NS.RegisterNamedMob(162298, {
     summary = [=[
         Yulkatar the Cruel is a Drust found fighting Lord Herne at the Heart of the Forest in Ardenweald during Drust and Ashes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330701,

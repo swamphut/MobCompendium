@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 243028 ===
--- generated: e2ca350aa854
+-- generated: b31bab52907d
 NS.RegisterNamedMob(243028, {
     name = "Lightblossom Trinity",
     subtitle = "Rutaani · Lightbloom",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(243028, {
         { "Status", "Killable" },
     },
     summary = [=[Lightblossom Trinity is a boss in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1253028,
@@ -164,7 +163,7 @@ NS.RegisterNamedMob(243028, {
 -- === END: 243028 ===
 
 -- === ENTRY: 245912 ===
--- generated: 8e47c299f662
+-- generated: 4ca9d1e3cb8c
 NS.RegisterNamedMob(245912, {
     name = "Lightwarden Ruia",
     subtitle = "Haranir",
@@ -178,7 +177,6 @@ NS.RegisterNamedMob(245912, {
         { "Status", "Killable" },
     },
     summary = [=[Lightwarden Ruia is a boss in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239824,
@@ -317,7 +315,7 @@ NS.RegisterNamedMob(245912, {
 -- === END: 245912 ===
 
 -- === ENTRY: 247676 ===
--- generated: a54c7db6a3cb
+-- generated: 4b763e421ca6
 NS.RegisterNamedMob(247676, {
     name = "Ziekket",
     subtitle = "Ancient",
@@ -331,7 +329,6 @@ NS.RegisterNamedMob(247676, {
         { "Status", "Killable" },
     },
     summary = [=[Ziekket is a boss in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1246372,
@@ -462,7 +459,7 @@ NS.RegisterNamedMob(247676, {
 -- === END: 247676 ===
 
 -- === ENTRY: 244887 ===
--- generated: 731483b60233
+-- generated: 8139d71f6293
 NS.RegisterNamedMob(244887, {
     name = "Ikuzz the Light Hunter",
     subtitle = "Devilsaptor",
@@ -476,7 +473,6 @@ NS.RegisterNamedMob(244887, {
         { "Status", "Killable" },
     },
     summary = [=[Ikuzz the Light Hunter is a boss in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1236658,
@@ -573,7 +569,7 @@ NS.RegisterNamedMob(244887, {
 -- === END: 244887 ===
 
 -- === ENTRY: 245473 ===
--- generated: 7e22fc152aaa
+-- generated: 772fb4397cce
 NS.RegisterNamedMob(245473, {
     name = "Thorny Saptor",
     subtitle = "Saptor",
@@ -587,7 +583,6 @@ NS.RegisterNamedMob(245473, {
         { "Status", "Killable" },
     },
     summary = [=[Thorny Saptors are saptors located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1242200,
@@ -617,7 +612,7 @@ NS.RegisterNamedMob(245473, {
 -- === END: 245473 ===
 
 -- === ENTRY: 245460 ===
--- generated: 8a068e5965ab
+-- generated: e88c22d7025d
 NS.RegisterNamedMob(245460, {
     name = "Leafy Grovecrawler",
     subtitle = "Grovecrawler",
@@ -631,7 +626,6 @@ NS.RegisterNamedMob(245460, {
         { "Status", "Killable" },
     },
     summary = [=[Leafy Grovecrawlers are grovecrawlers located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1242200,
@@ -659,7 +653,7 @@ NS.RegisterNamedMob(245460, {
 -- === END: 245460 ===
 
 -- === ENTRY: 245336 ===
--- generated: 7ccf85505877
+-- generated: e4641aa459a9
 NS.RegisterNamedMob(245336, {
     name = "Radiant Spellsower",
     subtitle = "Rutaani",
@@ -673,7 +667,6 @@ NS.RegisterNamedMob(245336, {
         { "Status", "Killable" },
     },
     summary = [=[Radiant Spellsowers are rutaani located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1267029,
@@ -699,7 +692,7 @@ NS.RegisterNamedMob(245336, {
 -- === END: 245336 ===
 
 -- === ENTRY: 245345 ===
--- generated: 8adbc48a525d
+-- generated: ebe7cdaeb190
 NS.RegisterNamedMob(245345, {
     name = "Lightgorged Lasher",
     subtitle = "Lasher",
@@ -713,7 +706,6 @@ NS.RegisterNamedMob(245345, {
         { "Status", "Killable" },
     },
     summary = [=[Lightgorged Lashers are lashers located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238158,
@@ -736,7 +728,7 @@ NS.RegisterNamedMob(245345, {
 -- === END: 245345 ===
 
 -- === ENTRY: 245527 ===
--- generated: 488b95600040
+-- generated: b3f14f8ce63d
 NS.RegisterNamedMob(245527, {
     name = "Spineshield Beetle",
     subtitle = "Beetle",
@@ -750,7 +742,6 @@ NS.RegisterNamedMob(245527, {
         { "Status", "Killable" },
     },
     summary = [=[Spineshield Beetles are beetles located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1242200,
@@ -783,7 +774,7 @@ NS.RegisterNamedMob(245527, {
 -- === END: 245527 ===
 
 -- === ENTRY: 245484 ===
--- generated: 16bc0336ea54
+-- generated: 5fa23c5cd02a
 NS.RegisterNamedMob(245484, {
     name = "Lightfeather Petalwing",
     subtitle = "Petalwing",
@@ -797,7 +788,6 @@ NS.RegisterNamedMob(245484, {
         { "Status", "Killable" },
     },
     summary = [=[Lightfeather Petalwings are petalwings located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238294,
@@ -825,7 +815,7 @@ NS.RegisterNamedMob(245484, {
 -- === END: 245484 ===
 
 -- === ENTRY: 245513 ===
--- generated: 9a929e104ff2
+-- generated: 18b71e5a2029
 NS.RegisterNamedMob(245513, {
     name = "Overgrown Hydra (Blinding Vale)",
     subtitle = "Mandragora",
@@ -839,7 +829,6 @@ NS.RegisterNamedMob(245513, {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Hydras are mandragoras located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238638,
@@ -860,7 +849,7 @@ NS.RegisterNamedMob(245513, {
 -- === END: 245513 ===
 
 -- === ENTRY: 254850 ===
--- generated: 52b04eb467a9
+-- generated: 5f27d40325a9
 NS.RegisterNamedMob(254850, {
     name = "Sporeblight Belcher",
     subtitle = "Corrupted ancient",
@@ -874,7 +863,6 @@ NS.RegisterNamedMob(254850, {
         { "Status", "Killable" },
     },
     summary = [=[Sporeblight Belchers are corrupted ancients located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1263636,
@@ -911,7 +899,7 @@ NS.RegisterNamedMob(254850, {
 -- === END: 254850 ===
 
 -- === ENTRY: 245346 ===
--- generated: b41179243a97
+-- generated: e46b3d0e6e08
 NS.RegisterNamedMob(245346, {
     name = "Virid Grovekeeper",
     subtitle = "Rutaani",
@@ -925,7 +913,6 @@ NS.RegisterNamedMob(245346, {
         { "Status", "Killable" },
     },
     summary = [=[Virid Grovekeepers are rutaani located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1237855,
@@ -955,7 +942,7 @@ NS.RegisterNamedMob(245346, {
 -- === END: 245346 ===
 
 -- === ENTRY: 245339 ===
--- generated: 4e95624ccdf5
+-- generated: a412ffdde2fb
 NS.RegisterNamedMob(245339, {
     name = "Underbrush Stalker (Blinding Vale)",
     subtitle = "Rutaani",
@@ -969,7 +956,6 @@ NS.RegisterNamedMob(245339, {
         { "Status", "Killable" },
     },
     summary = [=[Underbrush Stalkers are rutaani located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238076,
@@ -985,7 +971,7 @@ NS.RegisterNamedMob(245339, {
 -- === END: 245339 ===
 
 -- === ENTRY: 246871 ===
--- generated: 606181546d38
+-- generated: 044b78cc71ae
 NS.RegisterNamedMob(246871, {
     name = "Luminous Thornmaw",
     subtitle = "Thornmaw",
@@ -999,7 +985,6 @@ NS.RegisterNamedMob(246871, {
         { "Status", "Killable" },
     },
     summary = [=[Luminous Thornmaws are thornmaws located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1242135,
@@ -1036,7 +1021,7 @@ NS.RegisterNamedMob(246871, {
 -- === END: 246871 ===
 
 -- === ENTRY: 249756 ===
--- generated: f5bad4d991ec
+-- generated: ce350b6d7341
 NS.RegisterNamedMob(249756, {
     name = "Potatoad Matriarch",
     subtitle = "Potatoad",
@@ -1050,7 +1035,6 @@ NS.RegisterNamedMob(249756, {
         { "Status", "Killable" },
     },
     summary = [=[Potatoad Matriarch is a potatoad located in the Blinding Vale.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1250199,

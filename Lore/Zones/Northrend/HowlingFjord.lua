@@ -32,7 +32,7 @@ NS.RegisterNamedMob(24785, {
 -- === END: 24785 ===
 
 -- === ENTRY: 24287 ===
--- generated: 1c4f43d4407d
+-- generated: 97dfd721ae1a
 NS.RegisterNamedMob(24287, {
     name = "Caldemere Snapper",
     subtitle = "Crab",
@@ -46,7 +46,6 @@ NS.RegisterNamedMob(24287, {
         { "Status", "Killable" },
     },
     summary = [=[Caldemere Snappers are crabs found in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49978,
@@ -118,7 +117,7 @@ NS.RegisterNamedMob(24345, {
 -- === END: 24345 ===
 
 -- === ENTRY: 24872 ===
--- generated: 5aee3efba43a
+-- generated: 27e0b7f3427b
 NS.RegisterNamedMob(24872, {
     name = "Blood Shade",
     subtitle = "Shade",
@@ -132,7 +131,6 @@ NS.RegisterNamedMob(24872, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Shades are shades located at Shield Hill in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49843,
@@ -165,7 +163,7 @@ NS.RegisterNamedMob(24219, {
 -- === END: 24219 ===
 
 -- === ENTRY: 24023 ===
--- generated: efc1d410a898
+-- generated: f75439d8f26d
 NS.RegisterNamedMob(24023, {
     name = "Queen Angerboda",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -182,7 +180,6 @@ NS.RegisterNamedMob(24023, {
     summary = [=[
         Queen Angerboda can be found at Winter's Terrace in the Howling Fjord. She was the wife to King Ymiron, and was supervising his reawakening through a ritual done by the Scourge. As adventurers slew her and disrupted the ritual, the Lich King appeared and sent King Ymiron to the Utgarde Pinnacle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43560,
@@ -234,7 +231,7 @@ NS.RegisterNamedMob(24023, {
 -- === END: 24023 ===
 
 -- === ENTRY: 24475 ===
--- generated: 7b0c3f9f6e00
+-- generated: 3e853781388d
 NS.RegisterNamedMob(24475, {
     name = "Bloodthirsty Worg",
     subtitle = "Worg · Dragonflayer clan",
@@ -249,7 +246,6 @@ NS.RegisterNamedMob(24475, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodthirsty Worgs are worgs located in Wyrmskull Village in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7367,
@@ -290,7 +286,7 @@ NS.RegisterNamedMob(23755, {
 -- === END: 23755 ===
 
 -- === ENTRY: 23875 ===
--- generated: f881198def33
+-- generated: c17e1234dfc2
 NS.RegisterNamedMob(23875, {
     name = "Blacksouled Keeper",
     subtitle = "Keeper of the Grove",
@@ -304,7 +300,6 @@ NS.RegisterNamedMob(23875, {
         { "Status", "Killable" },
     },
     summary = [=[Blacksouled Keeper are Keepers of the Grove located at The Twisted Glade in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43619,
@@ -318,7 +313,7 @@ NS.RegisterNamedMob(23875, {
 -- === END: 23875 ===
 
 -- === ENTRY: 24516 ===
--- generated: dd039ec1a126
+-- generated: 2e6749fb0d53
 NS.RegisterNamedMob(24516, {
     name = "Bjomolf",
     subtitle = "Worg",
@@ -334,7 +329,6 @@ NS.RegisterNamedMob(24516, {
     summary = [=[
         Bjomolf hunts northwest of Steel Gate. He is one of the "once-brothers" who betrayed Ulfang, the leader of the Fanggore pack of worgs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50047,
@@ -420,7 +414,7 @@ NS.RegisterNamedMob(23519, {
 -- === END: 23519 ===
 
 -- === ENTRY: 24279 ===
--- generated: 7011e6fabef6
+-- generated: 10262b297bc1
 NS.RegisterNamedMob(24279, {
     name = "Animated Plague Slime",
     subtitle = "Ooze",
@@ -435,7 +429,6 @@ NS.RegisterNamedMob(24279, {
     summary = [=[
         Animated Plague Slime is an ooze-slime created by experimenting with Flask of Vrykul Blood from Cauldron of Vrykul Blood with Harris's Plague Samples.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3335,
@@ -562,7 +555,7 @@ NS.RegisterNamedMob(24790, {
 -- === END: 24790 ===
 
 -- === ENTRY: 23886 ===
--- generated: 052edd93805e
+-- generated: f05f30215bff
 NS.RegisterNamedMob(23886, {
     name = "Bull Lion Seal",
     subtitle = "Lion seal",
@@ -580,7 +573,6 @@ NS.RegisterNamedMob(23886, {
 
         Bull Lion Seals are lion seals found along the southeast coast of the Howling Fjord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50169,
@@ -615,7 +607,7 @@ NS.RegisterNamedMob(29594, {
 -- === END: 29594 ===
 
 -- === ENTRY: 24459 ===
--- generated: 0558b7cb6e36
+-- generated: 40efda1e405f
 NS.RegisterNamedMob(24459, {
     name = "Chillmere Coastrunner",
     subtitle = "Murloc · Chillmere tribe",
@@ -630,7 +622,6 @@ NS.RegisterNamedMob(24459, {
         { "Status", "Killable" },
     },
     summary = [=[Chillmere Coastrunners are murlocs located at Chillmere Coast in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28428,
@@ -649,7 +640,7 @@ NS.RegisterNamedMob(24459, {
 -- === END: 24459 ===
 
 -- === ENTRY: 24533 ===
--- generated: 6355dcee460b
+-- generated: 9fb16162fee8
 NS.RegisterNamedMob(24533, {
     name = "Dragonflayer Defender",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -664,7 +655,6 @@ NS.RegisterNamedMob(24533, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Defenders are located at Nifflevar in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44188,
@@ -682,7 +672,7 @@ NS.RegisterNamedMob(24533, {
 -- === END: 24533 ===
 
 -- === ENTRY: 24676 ===
--- generated: 8603dd2033dc
+-- generated: d611b77177de
 NS.RegisterNamedMob(24676, {
     name = "Crazed Northsea Slaver",
     subtitle = "Human · Northsea Freebooters",
@@ -697,7 +687,6 @@ NS.RegisterNamedMob(24676, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Northsea Slavers are humans located at Iskaal in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5915,
@@ -715,7 +704,7 @@ NS.RegisterNamedMob(24676, {
 -- === END: 24676 ===
 
 -- === ENTRY: 24460 ===
--- generated: 02c31503e41d
+-- generated: ea62020e820b
 NS.RegisterNamedMob(24460, {
     name = "Chillmere Tidehunter",
     subtitle = "Murloc · Chillmere tribe",
@@ -730,7 +719,6 @@ NS.RegisterNamedMob(24460, {
         { "Status", "Killable" },
     },
     summary = [=[Chillmere Tidehunters are murlocs located at Chillmere Coast in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -777,7 +765,7 @@ NS.RegisterNamedMob(24013, {
 -- === END: 24013 ===
 
 -- === ENTRY: 24461 ===
--- generated: b36f784e5520
+-- generated: 613966b9ab92
 NS.RegisterNamedMob(24461, {
     name = "Chillmere Oracle",
     subtitle = "Murloc · Chillmere tribe",
@@ -792,7 +780,6 @@ NS.RegisterNamedMob(24461, {
         { "Status", "Killable" },
     },
     summary = [=[Chillmere Oracles are murlocs located in Chillmere Coast in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -837,7 +824,7 @@ NS.RegisterNamedMob(23785, {
 -- === END: 23785 ===
 
 -- === ENTRY: 23658 ===
--- generated: 13c3b5001b09
+-- generated: 32e3e765f4bd
 NS.RegisterNamedMob(23658, {
     name = "Dragonflayer Death Weaver",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -852,7 +839,6 @@ NS.RegisterNamedMob(23658, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Death Weavers are vrykul located in Wyrmskull Village in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43417,
@@ -942,7 +928,7 @@ NS.RegisterNamedMob(24669, {
 -- === END: 24669 ===
 
 -- === ENTRY: 23871 ===
--- generated: ab6ce663bea8
+-- generated: 136d2e736a41
 NS.RegisterNamedMob(23871, {
     name = "Dragonflayer Handler",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -957,7 +943,6 @@ NS.RegisterNamedMob(23871, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Handlers are vrykul located at the Ember Clutch in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1012,7 +997,7 @@ NS.RegisterNamedMob(24250, {
 -- === END: 24250 ===
 
 -- === ENTRY: 23959 ===
--- generated: 1ff318e3d6c0
+-- generated: 6ce4a4f05e86
 NS.RegisterNamedMob(23959, {
     name = "Darkclaw Bat",
     subtitle = "Bat",
@@ -1026,7 +1011,6 @@ NS.RegisterNamedMob(23959, {
         { "Status", "Killable" },
     },
     summary = [=[Darkclaw Bats are bats located in Rivenwood in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32651,
@@ -1049,7 +1033,7 @@ NS.RegisterNamedMob(23959, {
 -- === END: 23959 ===
 
 -- === ENTRY: 24216 ===
--- generated: 956ca3defcc0
+-- generated: b6b4e06d22f2
 NS.RegisterNamedMob(24216, {
     name = "Dragonflayer Berserker",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1064,7 +1048,6 @@ NS.RegisterNamedMob(24216, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Berserkers are vrykul located in Utgarde Catacombs in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43291,
@@ -1078,7 +1061,7 @@ NS.RegisterNamedMob(24216, {
 -- === END: 24216 ===
 
 -- === ENTRY: 23967 ===
--- generated: 885f0ab00f0e
+-- generated: 66cb80f985fa
 NS.RegisterNamedMob(23967, {
     name = "Deranged Explorer",
     subtitle = "Dwarf",
@@ -1098,7 +1081,6 @@ NS.RegisterNamedMob(23967, {
 
         Following the war against the Jailer, a number of them remain hidden within the gulch despite the passage of several years. This fact was noted by a deeply troubled Brann Bronzebeard, who resolved to rescue these individuals from their madness.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11971,
@@ -1184,7 +1166,7 @@ NS.RegisterNamedMob(24177, {
 -- === END: 24177 ===
 
 -- === ENTRY: 24172 ===
--- generated: b8da8853f530
+-- generated: 2edd1e59aa35
 NS.RegisterNamedMob(24172, {
     name = "Daggercap Hawk",
     subtitle = "Hawk",
@@ -1198,7 +1180,6 @@ NS.RegisterNamedMob(24172, {
         { "Status", "Killable" },
     },
     summary = [=[Daggercap Hawks are hawks found in Wyrmskull Village in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43187,
@@ -1212,7 +1193,7 @@ NS.RegisterNamedMob(24172, {
 -- === END: 24172 ===
 
 -- === ENTRY: 23678 ===
--- generated: 6e1518b672f9
+-- generated: 242520da6e8b
 NS.RegisterNamedMob(23678, {
     name = "Chill Nymph",
     subtitle = "Frost nymph",
@@ -1228,7 +1209,6 @@ NS.RegisterNamedMob(23678, {
     summary = [=[
         Chill Nymphs are frost nymphs located in the Chill Glade of Howling Fjord. They became corrupted when the glade fell to an unknown magic turning them evil. Lurielle tasks players with freeing them so they can travel back to her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9739,
@@ -1254,7 +1234,7 @@ NS.RegisterNamedMob(23678, {
 -- === END: 23678 ===
 
 -- === ENTRY: 27927 ===
--- generated: 7a6d7ff2ae5e
+-- generated: 8941ea1e2ba4
 NS.RegisterNamedMob(27927, {
     name = "Dragonflayer Guardian",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1269,7 +1249,6 @@ NS.RegisterNamedMob(27927, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Guardians are vrykul located at Thorvald's Camp in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48280,
@@ -1296,7 +1275,7 @@ NS.RegisterNamedMob(27927, {
 -- === END: 27927 ===
 
 -- === ENTRY: 24779 ===
--- generated: 5da1d27cee5f
+-- generated: 258eb5ca2efe
 NS.RegisterNamedMob(24779, {
     name = "Dragonflayer Ambusher",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1311,7 +1290,6 @@ NS.RegisterNamedMob(24779, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Ambushers are vrykul located in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38557,
@@ -1337,7 +1315,7 @@ NS.RegisterNamedMob(24779, {
 -- === END: 24779 ===
 
 -- === ENTRY: 23656 ===
--- generated: b5bece99a391
+-- generated: 6384b87bbcb4
 NS.RegisterNamedMob(23656, {
     name = "Dragonflayer Rune-Seer",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1352,7 +1330,6 @@ NS.RegisterNamedMob(23656, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Rune-Seers are vrykul located in Nifflevar in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48262,
@@ -1414,7 +1391,7 @@ NS.RegisterNamedMob(23651, {
 -- === END: 23651 ===
 
 -- === ENTRY: 23994 ===
--- generated: 270abb9993a3
+-- generated: 630217db135a
 NS.RegisterNamedMob(23994, {
     name = "Dragonflayer Hunting Hound",
     subtitle = "Mastiff · Dragonflayer clan",
@@ -1429,7 +1406,6 @@ NS.RegisterNamedMob(23994, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Hunting Hounds are mastiffs found in Nifflevar in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -1503,7 +1479,7 @@ NS.RegisterNamedMob(24284, {
 -- === END: 24284 ===
 
 -- === ENTRY: 23652 ===
--- generated: 1d7e46aa3fda
+-- generated: 2240099dbe02
 NS.RegisterNamedMob(23652, {
     name = "Dragonflayer Vrykul",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1518,7 +1494,6 @@ NS.RegisterNamedMob(23652, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Vrykul are vrykul located in Wyrmskull Village in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43410,
@@ -1543,7 +1518,7 @@ NS.RegisterNamedMob(23652, {
 -- === END: 23652 ===
 
 -- === ENTRY: 24213 ===
--- generated: 071968296726
+-- generated: 2edbc6bf9bb2
 NS.RegisterNamedMob(24213, {
     name = "Firjus the Soul Crusher",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1560,7 +1535,6 @@ NS.RegisterNamedMob(24213, {
     summary = [=[
         Firjus the Soul Crusher is a vrykul gladiator in the Ring of Judgement in the Howling Fjord. He needs to be slain during Stunning Defeat at the Ring.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -1579,7 +1553,7 @@ NS.RegisterNamedMob(24213, {
 -- === END: 24213 ===
 
 -- === ENTRY: 23654 ===
--- generated: 92189cef2db6
+-- generated: 880780572e77
 NS.RegisterNamedMob(23654, {
     name = "Dragonflayer Warrior",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1594,7 +1568,6 @@ NS.RegisterNamedMob(23654, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Warriors are vrykul located in Nifflevar in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48280,
@@ -1625,7 +1598,7 @@ NS.RegisterNamedMob(23654, {
 -- === END: 23654 ===
 
 -- === ENTRY: 24063 ===
--- generated: 6224d4213039
+-- generated: 9b1aa7b2cbec
 NS.RegisterNamedMob(24063, {
     name = "Dragonflayer Worg",
     subtitle = "Worg · Dragonflayer clan",
@@ -1642,7 +1615,6 @@ NS.RegisterNamedMob(24063, {
     summary = [=[
         Dragonflayer Worgs are the worg servants of the Dragonflayer vrykul attacking Valgarde in the Howling Fjord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7367,
@@ -1662,7 +1634,7 @@ NS.RegisterNamedMob(24063, {
 -- === END: 24063 ===
 
 -- === ENTRY: 23660 ===
--- generated: 306d24f2d724
+-- generated: 9f29df01d3b5
 NS.RegisterNamedMob(23660, {
     name = "Dragonflayer Thane",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1677,7 +1649,6 @@ NS.RegisterNamedMob(23660, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Thanes are vrykul located in Wyrmskull Village in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -1717,7 +1688,7 @@ NS.RegisterNamedMob(23660, {
 -- === END: 23660 ===
 
 -- === ENTRY: 24026 ===
--- generated: df4682dc988f
+-- generated: 4df40c51d06b
 NS.RegisterNamedMob(24026, {
     name = "Fanggore Worg",
     subtitle = "Worg",
@@ -1733,7 +1704,6 @@ NS.RegisterNamedMob(24026, {
     summary = [=[
         Fanggore Worgs are worgs found around and within the Rivenwood of Howling Fjord. They can sometimes aggro people on the road to the Grizzly Hills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50075,
@@ -1747,7 +1717,7 @@ NS.RegisterNamedMob(24026, {
 -- === END: 24026 ===
 
 -- === ENTRY: 24346 ===
--- generated: e34a57594c2b
+-- generated: e49792f5bd58
 NS.RegisterNamedMob(24346, {
     name = "Enthralled Stone Giant",
     subtitle = "Stone giant",
@@ -1762,7 +1732,6 @@ NS.RegisterNamedMob(24346, {
     summary = [=[
         Enthralled Stone Giant is a stone giant summoned from the Rune of Command, during The Rune of Command, at Giants' Run in the Howling Fjord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43612,
@@ -1783,7 +1752,7 @@ NS.RegisterNamedMob(24346, {
 -- === END: 24346 ===
 
 -- === ENTRY: 24635 ===
--- generated: 9e559ac1755f
+-- generated: 5f792878cb22
 NS.RegisterNamedMob(24635, {
     name = "Dragonflayer Harpooner",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1798,7 +1767,6 @@ NS.RegisterNamedMob(24635, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Harpooners are vrykul located in Wyrmskull Village in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48193,
@@ -1828,7 +1796,7 @@ NS.RegisterNamedMob(24635, {
 -- === END: 24635 ===
 
 -- === ENTRY: 24073 ===
--- generated: 718f7f500d70
+-- generated: 4b1e794eaef0
 NS.RegisterNamedMob(24073, {
     name = "Fearsome Horror",
     subtitle = "Plague eruptor · Scourge",
@@ -1843,7 +1811,6 @@ NS.RegisterNamedMob(24073, {
         { "Status", "Killable" },
     },
     summary = [=[Fearsome Horrors are plague eruptors located in the Waking Halls in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49861,
@@ -1866,7 +1833,7 @@ NS.RegisterNamedMob(24073, {
 -- === END: 24073 ===
 
 -- === ENTRY: 23940 ===
--- generated: bba96dacee10
+-- generated: 4d29c26e7439
 NS.RegisterNamedMob(23940, {
     name = "Skeld Drakeson",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1881,7 +1848,6 @@ NS.RegisterNamedMob(23940, {
         { "Status", "Killable" },
     },
     summary = [=[Skeld Drakeson is the vrykul leader in Ember Clutch in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19471,
@@ -1928,7 +1894,7 @@ NS.RegisterNamedMob(23693, {
 -- === END: 23693 ===
 
 -- === ENTRY: 24169 ===
--- generated: 7198dd98f594
+-- generated: f74830fd1a07
 NS.RegisterNamedMob(24169, {
     name = "Dragonflayer Lieutenant",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -1945,7 +1911,6 @@ NS.RegisterNamedMob(24169, {
     summary = [=[
         The Dragonflayer Lieutenant is a vrykul of the Dragonflayer clan mounted on a proto-dragon in the center of Wyrmskull Village. Although unique, he is not really needed for anything and does not hit too hard. He may be a plot device to introduce the vrykul's motivations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48245,
@@ -2022,7 +1987,7 @@ NS.RegisterNamedMob(24051, {
 -- === END: 24051 ===
 
 -- === ENTRY: 24249 ===
--- generated: f043fb218110
+-- generated: ed8f6395fe79
 NS.RegisterNamedMob(24249, {
     name = "Dragonflayer Soulreaver",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -2037,7 +2002,6 @@ NS.RegisterNamedMob(24249, {
         { "Status", "Killable" },
     },
     summary = [=[Dragonflayer Soulreavers are vrykul located in the Utgarde Catacombs below the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43512,
@@ -2065,7 +2029,7 @@ NS.RegisterNamedMob(24249, {
 -- === END: 24249 ===
 
 -- === ENTRY: 24478 ===
--- generated: fde933b67b67
+-- generated: 046d304542f5
 NS.RegisterNamedMob(24478, {
     name = "Fjord Crawler",
     subtitle = "Crab",
@@ -2079,7 +2043,6 @@ NS.RegisterNamedMob(24478, {
         { "Status", "Killable" },
     },
     summary = [=[Fjord Crawlers are crabs found at Chillmere Coast in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49978,
@@ -2116,7 +2079,7 @@ NS.RegisterNamedMob(23929, {
 -- === END: 23929 ===
 
 -- === ENTRY: 23677 ===
--- generated: f2b10e7b4096
+-- generated: 6a83d61d4454
 NS.RegisterNamedMob(23677, {
     name = "Frost Nymph",
     subtitle = "Frost nymph",
@@ -2132,7 +2095,6 @@ NS.RegisterNamedMob(23677, {
     summary = [=[
         Frost Nymphs are frost nymphs found in the Frozen Glade in the Howling Fjord. They sometimes throw snowballs at each other. They are not involved with any quests, but are notable for being non-corrupted nymphs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12548,
@@ -2169,7 +2131,7 @@ NS.RegisterNamedMob(24787, {
 -- === END: 24787 ===
 
 -- === ENTRY: 24500 ===
--- generated: 168cd29ace06
+-- generated: d86eaad20520
 NS.RegisterNamedMob(24500, {
     name = "Frostfin",
     subtitle = "Frenzy",
@@ -2186,7 +2148,6 @@ NS.RegisterNamedMob(24500, {
 
         It uses the same model as Frenzies, but is larger than human sized.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -2204,7 +2165,7 @@ NS.RegisterNamedMob(24500, {
 -- === END: 24500 ===
 
 -- === ENTRY: 24277 ===
--- generated: bfa67ddb4aa0
+-- generated: ea2dd33a3006
 NS.RegisterNamedMob(24277, {
     name = "Garwal",
     subtitle = "Named Creature",
@@ -2219,7 +2180,6 @@ NS.RegisterNamedMob(24277, {
     summary = [=[
         Garwal is a worgen who is currently hiding in a worg form in western Rivenwood in the Howling Fjord. Managing to trick Ulfang's brothers, Garwal quickly became the alpha worg for reasons unknown. Eating Talonshrike's eyes will allow that person to see even through the unnatural magic that Garwal uses to make him invisible to all.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50047,
@@ -2324,7 +2284,7 @@ NS.RegisterNamedMob(24746, {
 -- === END: 24746 ===
 
 -- === ENTRY: 23945 ===
--- generated: 06c0d3c0316b
+-- generated: ebf5a7abef61
 NS.RegisterNamedMob(23945, {
     name = "Fjord Crow",
     subtitle = "Crow",
@@ -2337,7 +2297,6 @@ NS.RegisterNamedMob(23945, {
         { "Location", "Bleeding Vale, Howling Fjord" },
     },
     summary = [=[Fjord Crows are crows found in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -2355,7 +2314,7 @@ NS.RegisterNamedMob(23945, {
 -- === END: 23945 ===
 
 -- === ENTRY: 24789 ===
--- generated: c1c0feb42fd0
+-- generated: d8ec57b8f7f5
 NS.RegisterNamedMob(24789, {
     name = "Forlorn Soul",
     subtitle = "Shade",
@@ -2369,7 +2328,6 @@ NS.RegisterNamedMob(24789, {
         { "Status", "Killable" },
     },
     summary = [=[Forlorn Souls are shades located at the Isle of Spears in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16583,
@@ -2405,7 +2363,7 @@ NS.RegisterNamedMob(24863, {
 -- === END: 24863 ===
 
 -- === ENTRY: 23989 ===
--- generated: cd1e9712e637
+-- generated: a7befa570d79
 NS.RegisterNamedMob(23989, {
     name = "Gjalerbron Sleep-Watcher",
     subtitle = "Vrykul",
@@ -2419,7 +2377,6 @@ NS.RegisterNamedMob(23989, {
         { "Status", "Killable" },
     },
     summary = [=[Gjalerbron Sleep-Watchers are vrykul found at Gjalerbron in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66290,
@@ -2459,7 +2416,7 @@ NS.RegisterNamedMob(23989, {
 -- === END: 23989 ===
 
 -- === ENTRY: 24673 ===
--- generated: 1cf5c84cf999
+-- generated: 99cd4d8d8b8d
 NS.RegisterNamedMob(24673, {
     name = "Frostwing Chimaera",
     subtitle = "Chimaera",
@@ -2473,7 +2430,6 @@ NS.RegisterNamedMob(24673, {
         { "Status", "Killable" },
     },
     summary = [=[Frostwing Chimaeras are chimaeras found on the Isle of Spears in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16552,
@@ -2493,7 +2449,7 @@ NS.RegisterNamedMob(24673, {
 -- === END: 24673 ===
 
 -- === ENTRY: 24173 ===
--- generated: 9c31657a28b0
+-- generated: 7ab1ea06c193
 NS.RegisterNamedMob(24173, {
     name = "Frostgore",
     subtitle = "Yeti",
@@ -2508,7 +2464,6 @@ NS.RegisterNamedMob(24173, {
     summary = [=[
         Frostgore is a yeti summoned using the crafted Carved Horn at the Frozen Waterfall in the Howling Fjord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52058,
@@ -2533,7 +2488,7 @@ NS.RegisterNamedMob(24173, {
 -- === END: 24173 ===
 
 -- === ENTRY: 24440 ===
--- generated: eb0fe52d9ef6
+-- generated: ae809ce94506
 NS.RegisterNamedMob(24440, {
     name = "Gjalerbron Gargoyle",
     subtitle = "Gargoyle · Scourge",
@@ -2548,7 +2503,6 @@ NS.RegisterNamedMob(24440, {
         { "Status", "Killable" },
     },
     summary = [=[Gjalerbron Gargoyles are gargoyles located at Steel Gate in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43803,
@@ -2638,7 +2592,7 @@ NS.RegisterNamedMob(24286, {
 -- === END: 24286 ===
 
 -- === ENTRY: 23990 ===
--- generated: c19e73ecf804
+-- generated: fd7b0f9b3072
 NS.RegisterNamedMob(23990, {
     name = "Gjalerbron Rune-Caster",
     subtitle = "Vrykul",
@@ -2652,7 +2606,6 @@ NS.RegisterNamedMob(23990, {
         { "Status", "Killable" },
     },
     summary = [=[Gjalerbron Rune-Casters are vrykul found in Gjalerbron in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34787,
@@ -2756,7 +2709,7 @@ NS.RegisterNamedMob(23671, {
 -- === END: 23671 ===
 
 -- === ENTRY: 24547 ===
--- generated: 24f7c9f6f7c4
+-- generated: 6403b2f3b448
 NS.RegisterNamedMob(24547, {
     name = "Hozzer",
     subtitle = "Polar bear",
@@ -2772,7 +2725,6 @@ NS.RegisterNamedMob(24547, {
     summary = [=[
         Hozzer is a polar bear usually encountered during the quest The Jig is Up, wherein he devours Jonah Sterling, spyglass and all. You then have to kill Hozzer to get the spyglass back.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64319,
@@ -2791,7 +2743,7 @@ NS.RegisterNamedMob(24547, {
 -- === END: 24547 ===
 
 -- === ENTRY: 24228 ===
--- generated: 4f03f8cc083d
+-- generated: cba1f2182d64
 NS.RegisterNamedMob(24228, {
     name = "Iceshard Elemental",
     subtitle = "Ice elemental",
@@ -2805,7 +2757,6 @@ NS.RegisterNamedMob(24228, {
         { "Status", "Killable" },
     },
     summary = [=[Iceshard Elementals are ice elementals found in northern Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50094,
@@ -2846,7 +2797,7 @@ NS.RegisterNamedMob(26826, {
 -- === END: 26826 ===
 
 -- === ENTRY: 24238 ===
--- generated: bfeb205f18da
+-- generated: 539d7fb74b81
 NS.RegisterNamedMob(24238, {
     name = "Bjorn Halgurdsson",
     subtitle = "Vrykul · Winterskorn clan",
@@ -2865,7 +2816,6 @@ NS.RegisterNamedMob(24238, {
 
         He was provoked into dismounting by the Hand of Vengeance insulting his mother, and killed once he was on the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -2919,7 +2869,7 @@ NS.RegisterNamedMob(27701, {
 -- === END: 27701 ===
 
 -- === ENTRY: 23919 ===
--- generated: ce14cd5caa54
+-- generated: 22dacb9e9819
 NS.RegisterNamedMob(23919, {
     name = "Ice Elemental",
     subtitle = "Ice elemental",
@@ -2933,7 +2883,6 @@ NS.RegisterNamedMob(23919, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Elementals are ice elementals found in the Frozen Glade in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43543,
@@ -2951,7 +2900,7 @@ NS.RegisterNamedMob(23919, {
 -- === END: 23919 ===
 
 -- === ENTRY: 24048 ===
--- generated: 932ad07c8e50
+-- generated: 1f07bc2654a2
 NS.RegisterNamedMob(24048, {
     name = "Squeeg Idolhunter",
     subtitle = "Dwarf",
@@ -2965,7 +2914,6 @@ NS.RegisterNamedMob(24048, {
         { "Status", "Killable" },
     },
     summary = [=[Squeeg Idolhunter is a dwarf located in the Whisper Gulch in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7978,
@@ -2986,7 +2934,7 @@ NS.RegisterNamedMob(24048, {
 -- === END: 24048 ===
 
 -- === ENTRY: 26823 ===
--- generated: 7fd30d281d80
+-- generated: 1e75ba9da8d3
 NS.RegisterNamedMob(26823, {
     name = "Howling Wolvar Trainer",
     subtitle = "Wolvar · Howling tribe",
@@ -3001,7 +2949,6 @@ NS.RegisterNamedMob(26823, {
         { "Status", "Killable" },
     },
     summary = [=[Howling Wolvar Trainers are wolvar located on Cauldros Isle in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31290,
@@ -3030,7 +2977,7 @@ NS.RegisterNamedMob(26823, {
 -- === END: 26823 ===
 
 -- === ENTRY: 24019 ===
--- generated: 3ac634c6824d
+-- generated: c5297d68df0f
 NS.RegisterNamedMob(24019, {
     name = "Glacion",
     subtitle = "Frost wyrm · Scourge",
@@ -3045,7 +2992,6 @@ NS.RegisterNamedMob(24019, {
         { "Status", "Killable" },
     },
     summary = [=[Glacion is a frost wyrm found at Gjalerbron in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43562,
@@ -3068,7 +3014,7 @@ NS.RegisterNamedMob(24019, {
 -- === END: 24019 ===
 
 -- === ENTRY: 23991 ===
--- generated: 6c965721d7f1
+-- generated: 9f5e95545fd5
 NS.RegisterNamedMob(23991, {
     name = "Gjalerbron Warrior",
     subtitle = "Vrykul",
@@ -3084,7 +3030,6 @@ NS.RegisterNamedMob(23991, {
     summary = [=[
         Gjalerbron Warriors are vrykul found at Gjalerbron in the Howling Fjord. Some of them are riding felsteeds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -3136,7 +3081,7 @@ NS.RegisterNamedMob(23991, {
 -- === END: 23991 ===
 
 -- === ENTRY: 26825 ===
--- generated: 75a4ab19bdaf
+-- generated: 034ba8d1558a
 NS.RegisterNamedMob(26825, {
     name = "Howling Wolvar Shaman",
     subtitle = "Wolvar · Howling tribe",
@@ -3150,7 +3095,6 @@ NS.RegisterNamedMob(26825, {
         { "Location", "Cauldros Isle, Howling Fjord" },
     },
     summary = [=[Howling Wolvar Shamans are wolvar located on Cauldros Isle in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13281,
@@ -3178,7 +3122,7 @@ NS.RegisterNamedMob(26825, {
 -- === END: 26825 ===
 
 -- === ENTRY: 23796 ===
--- generated: e401ce5767f8
+-- generated: 795c49380007
 NS.RegisterNamedMob(23796, {
     name = "Iron Rune Binder",
     subtitle = "Iron dwarf · Iron Rune",
@@ -3193,7 +3137,6 @@ NS.RegisterNamedMob(23796, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune Binders are iron dwarves located at Giants' Run in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43270,
@@ -3227,7 +3170,7 @@ NS.RegisterNamedMob(23796, {
 -- === END: 23796 ===
 
 -- === ENTRY: 23744 ===
--- generated: 0a3029b58194
+-- generated: f00d2a967252
 NS.RegisterNamedMob(23744, {
     name = "Icehollow Behemoth",
     subtitle = "Yeti",
@@ -3241,7 +3184,6 @@ NS.RegisterNamedMob(23744, {
         { "Status", "Killable" },
     },
     summary = [=[Icehollow Behemoths are yetis found at Frostblade Peak in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12734,
@@ -3255,7 +3197,7 @@ NS.RegisterNamedMob(23744, {
 -- === END: 23744 ===
 
 -- === ENTRY: 26827 ===
--- generated: 38523347fb72
+-- generated: 364fbbdbcb3f
 NS.RegisterNamedMob(26827, {
     name = "Howling Wolvar Lookout",
     subtitle = "Wolvar · Howling tribe",
@@ -3270,7 +3212,6 @@ NS.RegisterNamedMob(26827, {
         { "Status", "Killable" },
     },
     summary = [=[Howling Wolvar Lookouts are wolvar located on Cauldros Isle in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43413,
@@ -3304,7 +3245,7 @@ NS.RegisterNamedMob(27699, {
 -- === END: 27699 ===
 
 -- === ENTRY: 24846 ===
--- generated: 0d00379c5790
+-- generated: c6e0a417f40f
 NS.RegisterNamedMob(24846, {
     name = "Iron Dwarf",
     subtitle = "Iron dwarf",
@@ -3317,7 +3258,6 @@ NS.RegisterNamedMob(24846, {
         { "Location", "Baelgun's Excavation Site, Howling Fjord" },
     },
     summary = [=[Iron Dwarves are iron dwarves found at Baelgun's Excavation Site in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50370,
@@ -3366,7 +3306,7 @@ NS.RegisterNamedMob(24877, {
 -- === END: 24877 ===
 
 -- === ENTRY: 24229 ===
--- generated: 96788b295598
+-- generated: dac25a29f6f8
 NS.RegisterNamedMob(24229, {
     name = "Howling Cyclone",
     subtitle = "Air elemental",
@@ -3380,7 +3320,6 @@ NS.RegisterNamedMob(24229, {
         { "Status", "Killable" },
     },
     summary = [=[Howling Cyclones are air elementals that can be found on Frostblade Peak in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32018,
@@ -3398,7 +3337,7 @@ NS.RegisterNamedMob(24229, {
 -- === END: 24229 ===
 
 -- === ENTRY: 24215 ===
--- generated: 5bedd0f758f0
+-- generated: 8c9f112e6ca1
 NS.RegisterNamedMob(24215, {
     name = "Jlarborn the Strategist",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -3415,7 +3354,6 @@ NS.RegisterNamedMob(24215, {
     summary = [=[
         Jlarborn the Strategist is a vrykul gladiator in the Ring of Judgement in the Howling Fjord. He needs to be slain during Stunning Defeat at the Ring.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8374,
@@ -3446,7 +3384,7 @@ NS.RegisterNamedMob(24215, {
 -- === END: 24215 ===
 
 -- === ENTRY: 32398 ===
--- generated: f1955d2960cc
+-- generated: 4398c09cbc7e
 NS.RegisterNamedMob(32398, {
     name = "King Ping",
     subtitle = "Penguin",
@@ -3464,7 +3402,6 @@ NS.RegisterNamedMob(32398, {
 
         King Ping is a slightly larger penguin that can usually be found around Scalawag Point. He is noted to be one of the hardest Northrend mobs to find, despite having a 24-hour spawn rate (unconfirmed), as players are often doing the Kalu'ak daily quest which takes place directly where he spawns, so he doesn't stay unslain for long.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61115,
@@ -3498,7 +3435,7 @@ NS.RegisterNamedMob(32398, {
 -- === END: 32398 ===
 
 -- === ENTRY: 24681 ===
--- generated: 2ff54689f196
+-- generated: e9fe209c827b
 NS.RegisterNamedMob(24681, {
     name = "Island Shoveltusk",
     subtitle = "Shoveltusk",
@@ -3512,7 +3449,6 @@ NS.RegisterNamedMob(24681, {
         { "Status", "Killable" },
     },
     summary = [=[Island Shoveltusk are shoveltusks located at the Isle of Spears in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -3530,7 +3466,7 @@ NS.RegisterNamedMob(24681, {
 -- === END: 24681 ===
 
 -- === ENTRY: 24371 ===
--- generated: c22754a2a98b
+-- generated: e3ae3e9c6ab1
 NS.RegisterNamedMob(24371, {
     name = "Megalith",
     subtitle = "Mountain giant",
@@ -3544,7 +3480,6 @@ NS.RegisterNamedMob(24371, {
         { "Status", "Killable" },
     },
     summary = [=[Megalith is a mountain giant found at Frostblade Peak in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50086,
@@ -3595,7 +3530,7 @@ NS.RegisterNamedMob(29559, {
 -- === END: 29559 ===
 
 -- === ENTRY: 23672 ===
--- generated: 18518c665ed2
+-- generated: 85894b4453d8
 NS.RegisterNamedMob(23672, {
     name = "Iron Rune Worker",
     subtitle = "Iron dwarf · Iron Rune",
@@ -3610,7 +3545,6 @@ NS.RegisterNamedMob(23672, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune Workers are iron dwarves located at Baelgun's Excavation Site in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49749,
@@ -3624,7 +3558,7 @@ NS.RegisterNamedMob(23672, {
 -- === END: 23672 ===
 
 -- === ENTRY: 23711 ===
--- generated: 91049329379e
+-- generated: ed14de0d4759
 NS.RegisterNamedMob(23711, {
     name = "Iron Rune Laborer",
     subtitle = "Iron dwarf · Iron Rune",
@@ -3639,7 +3573,6 @@ NS.RegisterNamedMob(23711, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune Laborers are iron dwarves located at Ivald's Ruin in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48374,
@@ -3657,7 +3590,7 @@ NS.RegisterNamedMob(23711, {
 -- === END: 23711 ===
 
 -- === ENTRY: 23676 ===
--- generated: ca4025ade032
+-- generated: 82efeedf5017
 NS.RegisterNamedMob(23676, {
     name = "Iron Rune Destroyer",
     subtitle = "Iron dwarf · Iron Rune",
@@ -3672,7 +3605,6 @@ NS.RegisterNamedMob(23676, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune Destroyers are iron dwarves located at Ivald's Ruin in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48376,
@@ -3692,7 +3624,7 @@ NS.RegisterNamedMob(23676, {
 -- === END: 23676 ===
 
 -- === ENTRY: 23673 ===
--- generated: b12d2a6898cd
+-- generated: b28cfb45a46f
 NS.RegisterNamedMob(23673, {
     name = "Iron Rune Steelguard",
     subtitle = "Iron dwarf · Iron Rune",
@@ -3707,7 +3639,6 @@ NS.RegisterNamedMob(23673, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune Steelguards are iron dwarves located at Baelgun's Excavation Site in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49758,
@@ -3749,7 +3680,7 @@ NS.RegisterNamedMob(23887, {
 -- === END: 23887 ===
 
 -- === ENTRY: 23674 ===
--- generated: 843304e6dbb4
+-- generated: 0e9bdd501106
 NS.RegisterNamedMob(23674, {
     name = "Iron Rune Sage",
     subtitle = "Iron dwarf · Iron Rune",
@@ -3764,7 +3695,6 @@ NS.RegisterNamedMob(23674, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune Sages are iron dwarves located in Ivald's Ruin in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20828,
@@ -3789,7 +3719,7 @@ NS.RegisterNamedMob(23674, {
 -- === END: 23674 ===
 
 -- === ENTRY: 24271 ===
--- generated: 131dd63f1543
+-- generated: 243105ee6f58
 NS.RegisterNamedMob(24271, {
     name = "Iron Rune Golem",
     subtitle = "Iron golem · Iron Rune",
@@ -3806,7 +3736,6 @@ NS.RegisterNamedMob(24271, {
     summary = [=[
         Iron Rune Golems are iron golems found around Baelgun's Excavation Site in Howling Fjord. Once slain, they can be mined for crystallized earth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49729,
@@ -3827,7 +3756,7 @@ NS.RegisterNamedMob(24271, {
 -- === END: 24271 ===
 
 -- === ENTRY: 24316 ===
--- generated: 0e33f5b83efd
+-- generated: 7768cb966885
 NS.RegisterNamedMob(24316, {
     name = "Iron Rune Sentinel",
     subtitle = "Iron golem · Iron Rune",
@@ -3844,7 +3773,6 @@ NS.RegisterNamedMob(24316, {
     summary = [=[
         Iron Rune Sentinels are iron golems found around Giants' Run in Howling Fjord. Once slain, they can be mined for crystallized earth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48416,
@@ -3879,7 +3807,7 @@ NS.RegisterNamedMob(26531, {
 -- === END: 26531 ===
 
 -- === ENTRY: 23675 ===
--- generated: e128c9b1cbdb
+-- generated: e708f9c26be0
 NS.RegisterNamedMob(23675, {
     name = "Iron Rune Runemaster",
     subtitle = "Iron dwarf · Iron Rune",
@@ -3894,7 +3822,6 @@ NS.RegisterNamedMob(23675, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune Runemasters are iron dwarves located at Baelgun's Excavation Site in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49753,
@@ -3908,7 +3835,7 @@ NS.RegisterNamedMob(23675, {
 -- === END: 23675 ===
 
 -- === ENTRY: 24212 ===
--- generated: 983022fdf07a
+-- generated: 388d5d47af49
 NS.RegisterNamedMob(24212, {
     name = "Iron Rune Guardian",
     subtitle = "Iron dwarf · Iron Rune",
@@ -3923,7 +3850,6 @@ NS.RegisterNamedMob(24212, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune Guardians are iron dwarves located at Giants' Run in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49643,
@@ -3963,7 +3889,7 @@ NS.RegisterNamedMob(24880, {
 -- === END: 24880 ===
 
 -- === ENTRY: 24018 ===
--- generated: c0aae7d2579f
+-- generated: 2936ccfa6ade
 NS.RegisterNamedMob(24018, {
     name = "Necro Overlord Mezhen",
     subtitle = "Human · Cult of the Damned",
@@ -3980,7 +3906,6 @@ NS.RegisterNamedMob(24018, {
     summary = [=[
         Necro Overlord Mezhen is the necrolord in charge of awakening the vrykul at Gjalerbron. He can be found conducting a ritual on a captured prisoner. He fights with the regular shadow bolts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32862,
@@ -4010,7 +3935,7 @@ NS.RegisterNamedMob(24018, {
 -- === END: 24018 ===
 
 -- === ENTRY: 24030 ===
--- generated: 146622d4cdf0
+-- generated: e9344b995101
 NS.RegisterNamedMob(24030, {
     name = "Iron Rune Stonecaller",
     subtitle = "Iron dwarf · Iron Rune",
@@ -4025,7 +3950,6 @@ NS.RegisterNamedMob(24030, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Rune Stonecallers are iron dwarves located at Giants' Run in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -4045,7 +3969,7 @@ NS.RegisterNamedMob(24030, {
 -- === END: 24030 ===
 
 -- === ENTRY: 23564 ===
--- generated: 6e7784ba5003
+-- generated: 2148242fe029
 NS.RegisterNamedMob(23564, {
     name = "Plagued Dragonflayer Tribesman",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -4060,7 +3984,6 @@ NS.RegisterNamedMob(23564, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Dragonflayer Tribesmen are vrykul located in Halgrind in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -4096,7 +4019,7 @@ NS.RegisterNamedMob(23564, {
 -- === END: 23564 ===
 
 -- === ENTRY: 25026 ===
--- generated: 3f31b01de436
+-- generated: 9bb93cfb51f2
 NS.RegisterNamedMob(25026, {
     name = "Mutinous Sea Dog",
     subtitle = "Ghoul · Independent",
@@ -4113,7 +4036,6 @@ NS.RegisterNamedMob(25026, {
     summary = [=[
         Mutinous Sea Dogs are ghouls found in the hold of the Sister Mercy that travels between Garvan's Reef and Sorlof's Strand in the Howling Fjord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33912,
@@ -4154,7 +4076,7 @@ NS.RegisterNamedMob(24160, {
 -- === END: 24160 ===
 
 -- === ENTRY: 23931 ===
--- generated: 2f959891614c
+-- generated: 3b55ce265010
 NS.RegisterNamedMob(23931, {
     name = "Oluf the Violent",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -4171,7 +4093,6 @@ NS.RegisterNamedMob(23931, {
     summary = [=[
         Oluf the Violent is a vrykul gladiator in the Ring of Judgement in the Howling Fjord. He needs to be slain during Stunning Defeat at the Ring. He is the last opponent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -4215,7 +4136,7 @@ NS.RegisterNamedMob(23931, {
 -- === END: 23931 ===
 
 -- === ENTRY: 24014 ===
--- generated: 3887d7dc89db
+-- generated: da98605ceb80
 NS.RegisterNamedMob(24014, {
     name = "Necrolord",
     subtitle = "Human · Cult of the Damned",
@@ -4230,7 +4151,6 @@ NS.RegisterNamedMob(24014, {
         { "Status", "Killable" },
     },
     summary = [=[Necrolords are humans found at Gjalerbron in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18267,
@@ -4286,7 +4206,7 @@ NS.RegisterNamedMob(24014, {
 -- === END: 24014 ===
 
 -- === ENTRY: 24161 ===
--- generated: 23913e2e3158
+-- generated: ea1cd58a7434
 NS.RegisterNamedMob(24161, {
     name = "Oric the Baleful",
     subtitle = "Vrykul · Winterskorn clan",
@@ -4301,7 +4221,6 @@ NS.RegisterNamedMob(24161, {
         { "Status", "Killable" },
     },
     summary = [=[Oric the Baleful is a vrykul hero of the Winterskorn clan found at Balejar Watch in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -4326,7 +4245,7 @@ NS.RegisterNamedMob(24161, {
 -- === END: 24161 ===
 
 -- === ENTRY: 24199 ===
--- generated: efd89409b5ae
+-- generated: e70cb8bfd9d0
 NS.RegisterNamedMob(24199, {
     name = "Plagued Dragonflayer Handler",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -4341,7 +4260,6 @@ NS.RegisterNamedMob(24199, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Dragonflayer Handlers are vrykul located in Halgrind in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43505,
@@ -4365,7 +4283,7 @@ NS.RegisterNamedMob(24199, {
 -- === END: 24199 ===
 
 -- === ENTRY: 24540 ===
--- generated: 7e9c7822563d
+-- generated: 222f6384fc5d
 NS.RegisterNamedMob(24540, {
     name = "Necrotech",
     subtitle = "Human · Scourge",
@@ -4380,7 +4298,6 @@ NS.RegisterNamedMob(24540, {
         { "Status", "Killable" },
     },
     summary = [=[Necrotechs are humans located at Chillmere Coast in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18267,
@@ -4437,7 +4354,7 @@ NS.RegisterNamedMob(24285, {
 -- === END: 24285 ===
 
 -- === ENTRY: 23644 ===
--- generated: 16d2c157cf95
+-- generated: b9923ee0745b
 NS.RegisterNamedMob(23644, {
     name = "Mur'ghoul Flesheater",
     subtitle = "Mur'ghoul",
@@ -4451,7 +4368,6 @@ NS.RegisterNamedMob(23644, {
         { "Status", "Killable" },
     },
     summary = [=[Mur'ghoul Flesheaters are mur'ghouls located at Chillmere Coast in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37933,
@@ -4474,7 +4390,7 @@ NS.RegisterNamedMob(23644, {
 -- === END: 23644 ===
 
 -- === ENTRY: 23688 ===
--- generated: 4eea8cc212a2
+-- generated: faa3abbc56aa
 NS.RegisterNamedMob(23688, {
     name = "Proto-Whelp",
     subtitle = "Proto-dragon",
@@ -4490,7 +4406,6 @@ NS.RegisterNamedMob(23688, {
     summary = [=[
         Proto-Whelps are found wandering Ember Clutch in the Howling Fjord. Also often spawn when Proto-Drake Eggs (located in Ember Clutch) are broken.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51218,
@@ -4508,7 +4423,7 @@ NS.RegisterNamedMob(23688, {
 -- === END: 23688 ===
 
 -- === ENTRY: 32377 ===
--- generated: 33ffa50149ba
+-- generated: e141bd82f7e9
 NS.RegisterNamedMob(32377, {
     name = "Perobas the Bloodthirster",
     subtitle = "Worgen",
@@ -4522,7 +4437,6 @@ NS.RegisterNamedMob(32377, {
         { "Status", "Killable" },
     },
     summary = [=[Perobas the Bloodthirster is a worgen found in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50047,
@@ -4561,7 +4475,7 @@ NS.RegisterNamedMob(32377, {
 -- === END: 32377 ===
 
 -- === ENTRY: 23689 ===
--- generated: da6cbadb9d67
+-- generated: a4d3f5285994
 NS.RegisterNamedMob(23689, {
     name = "Proto-Drake",
     subtitle = "Proto-dragon",
@@ -4575,7 +4489,6 @@ NS.RegisterNamedMob(23689, {
         { "Status", "Killable" },
     },
     summary = [=[Proto-Drakes are found at Ember Clutch in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51219,
@@ -4605,7 +4518,7 @@ NS.RegisterNamedMob(23689, {
 -- === END: 23689 ===
 
 -- === ENTRY: 23645 ===
--- generated: d92f5db38161
+-- generated: 23f70588177c
 NS.RegisterNamedMob(23645, {
     name = "Mur'ghoul Corrupter",
     subtitle = "Mur'ghoul",
@@ -4619,7 +4532,6 @@ NS.RegisterNamedMob(23645, {
         { "Status", "Killable" },
     },
     summary = [=[Mur'ghoul Corrupters are mur'ghouls located at Chillmere Coast in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -4637,7 +4549,7 @@ NS.RegisterNamedMob(23645, {
 -- === END: 23645 ===
 
 -- === ENTRY: 24334 ===
--- generated: 1a3e11492306
+-- generated: b1adbc85e3cc
 NS.RegisterNamedMob(24334, {
     name = "Binder Murdis",
     subtitle = "Iron dwarf",
@@ -4651,7 +4563,6 @@ NS.RegisterNamedMob(24334, {
         { "Status", "Killable" },
     },
     summary = [=[Binder Murdis is an iron dwarf located at Giants' Run in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15039,
@@ -4674,7 +4585,7 @@ NS.RegisterNamedMob(24334, {
 -- === END: 24334 ===
 
 -- === ENTRY: 23680 ===
--- generated: a7e4e0b9e794
+-- generated: 4e6b90fa40a7
 NS.RegisterNamedMob(23680, {
     name = "Plagued Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -4688,7 +4599,6 @@ NS.RegisterNamedMob(23680, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Proto-Dragons are proto-dragon found at Halgrind in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9573,
@@ -4707,7 +4617,7 @@ NS.RegisterNamedMob(23680, {
 -- === END: 23680 ===
 
 -- === ENTRY: 24198 ===
--- generated: 4ccee07a089f
+-- generated: f7a51f7271c6
 NS.RegisterNamedMob(24198, {
     name = "Plagued Dragonflayer Rune-Caster",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -4722,7 +4632,6 @@ NS.RegisterNamedMob(24198, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Dragonflayer Rune-Casters are vrykul located in Halgrind in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47782,
@@ -4828,7 +4737,7 @@ NS.RegisterNamedMob(24876, {
 -- === END: 24876 ===
 
 -- === ENTRY: 24871 ===
--- generated: 31fabda59ffe
+-- generated: dbecd5e56cca
 NS.RegisterNamedMob(24871, {
     name = "Risen Vrykul Ancestor",
     subtitle = "Skeleton",
@@ -4843,7 +4752,6 @@ NS.RegisterNamedMob(24871, {
     summary = [=[
         Risen Vrykul Ancestors are vrykul skeletons found at the ancient burial ground of Shield Hill in the Howling Fjord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49841,
@@ -4863,7 +4771,7 @@ NS.RegisterNamedMob(24871, {
 -- === END: 24871 ===
 
 -- === ENTRY: 24485 ===
--- generated: 01b1bea7712d
+-- generated: 47d242d2b18f
 NS.RegisterNamedMob(24485, {
     name = "Servitor Shade",
     subtitle = "Shade · Scourge",
@@ -4878,7 +4786,6 @@ NS.RegisterNamedMob(24485, {
         { "Status", "Killable" },
     },
     summary = [=[Servitor Shades are shades located at Chillmere Coast in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49961,
@@ -4905,7 +4812,7 @@ NS.RegisterNamedMob(24485, {
 -- === END: 24485 ===
 
 -- === ENTRY: 23992 ===
--- generated: 4d151be2fdd7
+-- generated: 21c98fe5f281
 NS.RegisterNamedMob(23992, {
     name = "Putrid Wight",
     subtitle = "Wight",
@@ -4919,7 +4826,6 @@ NS.RegisterNamedMob(23992, {
         { "Status", "Killable" },
     },
     summary = [=[Putrid Wights are wights located at Gjalerbron in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43505,
@@ -5018,7 +4924,7 @@ NS.RegisterNamedMob(24797, {
 -- === END: 24797 ===
 
 -- === ENTRY: 23763 ===
--- generated: 5cca80962bf0
+-- generated: 0e9076cda1d8
 NS.RegisterNamedMob(23763, {
     name = "Scarlet Ivy",
     subtitle = "Orchid",
@@ -5032,7 +4938,6 @@ NS.RegisterNamedMob(23763, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Ivy are orchids found in the Vibrant Glade in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33907,
@@ -5050,7 +4955,7 @@ NS.RegisterNamedMob(23763, {
 -- === END: 23763 ===
 
 -- === ENTRY: 24899 ===
--- generated: 84fc35cd3960
+-- generated: 0fc6da25efde
 NS.RegisterNamedMob(24899, {
     name = "\"Scoodles\"",
     subtitle = "Orca",
@@ -5064,7 +4969,6 @@ NS.RegisterNamedMob(24899, {
         { "Status", "Killable" },
     },
     summary = [=["Scoodles" is an orca found in Garvan's Reef in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50169,
@@ -5138,7 +5042,7 @@ NS.RegisterNamedMob(26503, {
 -- === END: 26503 ===
 
 -- === ENTRY: 24464 ===
--- generated: 582a6b8e41c0
+-- generated: c61b811381a2
 NS.RegisterNamedMob(24464, {
     name = "Scourging Crystal",
     subtitle = "Scourge crystal · Scourge",
@@ -5152,7 +5056,6 @@ NS.RegisterNamedMob(24464, {
         { "Status", "Killable" },
     },
     summary = [=[Scourging Crystals are located at Chillmere Coast in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43872,
@@ -5196,7 +5099,7 @@ NS.RegisterNamedMob(24210, {
 -- === END: 24210 ===
 
 -- === ENTRY: 24633 ===
--- generated: b22f13d65057
+-- generated: ffba8659ba12
 NS.RegisterNamedMob(24633, {
     name = "Rabid Brown Bear",
     subtitle = "Brown bear",
@@ -5210,7 +5113,6 @@ NS.RegisterNamedMob(24633, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Brown Bears are brown bears found in Garvan's Reef in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34298,
@@ -5228,7 +5130,7 @@ NS.RegisterNamedMob(24633, {
 -- === END: 24633 ===
 
 -- === ENTRY: 24340 ===
--- generated: 48b324126eeb
+-- generated: 6b188acc1aff
 NS.RegisterNamedMob(24340, {
     name = "Rampaging Earth Elemental",
     subtitle = "Earth elemental",
@@ -5243,7 +5145,6 @@ NS.RegisterNamedMob(24340, {
     summary = [=[
         Rampaging Earth Elementals are earth elementals found at Baelgun's Excavation Site in the Howling Fjord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49742,
@@ -5277,7 +5178,7 @@ NS.RegisterNamedMob(24206, {
 -- === END: 24206 ===
 
 -- === ENTRY: 23993 ===
--- generated: d992253f6164
+-- generated: 044dfbabddcc
 NS.RegisterNamedMob(23993, {
     name = "Sepulchral Overseer",
     subtitle = "Lich · Scourge",
@@ -5292,7 +5193,6 @@ NS.RegisterNamedMob(23993, {
         { "Status", "Killable" },
     },
     summary = [=[Sepulchral Overseers are liches located at Gjalerbron in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22744,
@@ -5320,7 +5220,7 @@ NS.RegisterNamedMob(23993, {
 -- === END: 23993 ===
 
 -- === ENTRY: 24812 ===
--- generated: 01259feda7b0
+-- generated: 61903118dd21
 NS.RegisterNamedMob(24812, {
     name = "Storm Giant",
     subtitle = "Storm giant",
@@ -5334,7 +5234,6 @@ NS.RegisterNamedMob(24812, {
         { "Status", "Killable" },
     },
     summary = [=[Storm Giants are storm giants that wander around the southern Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50084,
@@ -5360,7 +5259,7 @@ NS.RegisterNamedMob(24812, {
 -- === END: 24812 ===
 
 -- === ENTRY: 23725 ===
--- generated: 6c23765264f4
+-- generated: b34e852dabff
 NS.RegisterNamedMob(23725, {
     name = "Stone Giant",
     subtitle = "Stone giant",
@@ -5374,7 +5273,6 @@ NS.RegisterNamedMob(23725, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Giants are stone giants found at Giant's Run in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49718,
@@ -5427,7 +5325,7 @@ NS.RegisterNamedMob(24796, {
 -- === END: 24796 ===
 
 -- === ENTRY: 29479 ===
--- generated: 0e2fc4e7f6fc
+-- generated: 03681d7e2238
 NS.RegisterNamedMob(29479, {
     name = "Shoveltusk Forager",
     subtitle = "Shoveltusk",
@@ -5441,7 +5339,6 @@ NS.RegisterNamedMob(29479, {
         { "Status", "Killable" },
     },
     summary = [=[Shoveltusk Foragers are shoveltusk located in the northern parts of the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -5460,7 +5357,7 @@ NS.RegisterNamedMob(29479, {
 -- === END: 29479 ===
 
 -- === ENTRY: 24518 ===
--- generated: 4e8566fc2189
+-- generated: 94e8fd4ab8b5
 NS.RegisterNamedMob(24518, {
     name = "Talonshrike",
     subtitle = "Eagle",
@@ -5474,7 +5371,6 @@ NS.RegisterNamedMob(24518, {
         { "Status", "Killable" },
     },
     summary = [=[Talonshrike is an eagle who spawns in the Howling Fjord during Eyes of the Eagle (quest).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -5497,7 +5393,7 @@ NS.RegisterNamedMob(24518, {
 -- === END: 24518 ===
 
 -- === ENTRY: 24178 ===
--- generated: 979dc3ef85c6
+-- generated: 6ca444559f95
 NS.RegisterNamedMob(24178, {
     name = "Shatterhorn",
     subtitle = "Yeti",
@@ -5513,7 +5409,6 @@ NS.RegisterNamedMob(24178, {
     summary = [=[
         Shatterhorn is a giant yeti found in the Frostblade Peak in the Howling Fjord. Het has caused a disruption in mining operations in Wildervar Mine at Fort Wildervar. He needs to be wakened up first by placing a Giant Yeti Meal in front of it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12734,
@@ -5531,7 +5426,7 @@ NS.RegisterNamedMob(24178, {
 -- === END: 24178 ===
 
 -- === ENTRY: 24677 ===
--- generated: a2f7dfc45aa5
+-- generated: 387506f6adb8
 NS.RegisterNamedMob(24677, {
     name = "Spearfang Worg",
     subtitle = "Worg",
@@ -5545,7 +5440,6 @@ NS.RegisterNamedMob(24677, {
         { "Status", "Killable" },
     },
     summary = [=[Spearfang Worgs are worgs found on the Isle of Spears in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50075,
@@ -5559,7 +5453,7 @@ NS.RegisterNamedMob(24677, {
 -- === END: 24677 ===
 
 -- === ENTRY: 23691 ===
--- generated: 272f4c63bf10
+-- generated: cdbd1e3a3e70
 NS.RegisterNamedMob(23691, {
     name = "Shoveltusk Stag",
     subtitle = "Shoveltusk",
@@ -5573,7 +5467,6 @@ NS.RegisterNamedMob(23691, {
         { "Status", "Killable" },
     },
     summary = [=[Shoveltusk Stags are shoveltusks found in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -5632,7 +5525,7 @@ NS.RegisterNamedMob(24914, {
 -- === END: 24914 ===
 
 -- === ENTRY: 23772 ===
--- generated: 27287c4bc4c8
+-- generated: 28dcfddc793a
 NS.RegisterNamedMob(23772, {
     name = "Spotted Hippogryph",
     subtitle = "Hippogryph",
@@ -5646,7 +5539,6 @@ NS.RegisterNamedMob(23772, {
         { "Status", "Killable" },
     },
     summary = [=[Spotted Hippogryphs are hippogryphs found around Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -5660,7 +5552,7 @@ NS.RegisterNamedMob(23772, {
 -- === END: 23772 ===
 
 -- === ENTRY: 23690 ===
--- generated: d62e6b3a8e0c
+-- generated: 73b6f2193597
 NS.RegisterNamedMob(23690, {
     name = "Shoveltusk",
     subtitle = "Shoveltusk",
@@ -5674,7 +5566,6 @@ NS.RegisterNamedMob(23690, {
         { "Status", "Killable" },
     },
     summary = [=[Shoveltusk are shoveltusk found throughout the southern Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42320,
@@ -5720,7 +5611,7 @@ NS.RegisterNamedMob(23876, {
 -- === END: 23876 ===
 
 -- === ENTRY: 24791 ===
--- generated: 6d766ab56740
+-- generated: 70e8b6335aa3
 NS.RegisterNamedMob(24791, {
     name = "Shoveltusk Calf",
     subtitle = "Shoveltusk",
@@ -5734,7 +5625,6 @@ NS.RegisterNamedMob(24791, {
         { "Status", "Killable" },
     },
     summary = [=[Shoveltusk Calves are shoveltusks located in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42320,
@@ -5752,7 +5642,7 @@ NS.RegisterNamedMob(24791, {
 -- === END: 24791 ===
 
 -- === ENTRY: 24514 ===
--- generated: 77bb78f0d7c4
+-- generated: e9dc8c33f9bd
 NS.RegisterNamedMob(24514, {
     name = "Steelfeather",
     subtitle = "Hippogryph",
@@ -5769,7 +5659,6 @@ NS.RegisterNamedMob(24514, {
 
         Characters investigate Steelfeather in the quest We Call Him Steelfeather where it is found out that the "he" is a "she" who is currently tending her nest in the peaks. Only hunters with the secrets of taming feathermanes can catch her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -5788,7 +5677,7 @@ NS.RegisterNamedMob(24514, {
 -- === END: 24514 ===
 
 -- === ENTRY: 24742 ===
--- generated: 82000b19f063
+-- generated: 2e6995413962
 NS.RegisterNamedMob(24742, {
     name = "\"Mad\" Jonah Sterling",
     subtitle = "Human · Northsea Freebooters",
@@ -5811,7 +5700,6 @@ NS.RegisterNamedMob(24742, {
 
         After his death, Annie took over his crew and the operation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50188,
@@ -5843,7 +5731,7 @@ NS.RegisterNamedMob(24742, {
 -- === END: 24742 ===
 
 -- === ENTRY: 25224 ===
--- generated: a48b5ecc65d3
+-- generated: f679f1e7392b
 NS.RegisterNamedMob(25224, {
     name = "Vengeful Kvaldir Spirit",
     subtitle = "Ghost",
@@ -5857,7 +5745,6 @@ NS.RegisterNamedMob(25224, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Kvaldir Spirits are kvaldir ghosts found in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50106,
@@ -5871,7 +5758,7 @@ NS.RegisterNamedMob(25224, {
 -- === END: 25224 ===
 
 -- === ENTRY: 23643 ===
--- generated: 0fdf7a7f038b
+-- generated: 7816ae46f91d
 NS.RegisterNamedMob(23643, {
     name = "Unstable Mur'ghoul",
     subtitle = "Mur'ghoul",
@@ -5885,7 +5772,6 @@ NS.RegisterNamedMob(23643, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Mur'ghouls are mur'ghouls located at Chillmere Coast in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49948,
@@ -5903,7 +5789,7 @@ NS.RegisterNamedMob(23643, {
 -- === END: 23643 ===
 
 -- === ENTRY: 24029 ===
--- generated: 3a95539e3815
+-- generated: 7f0d15088d9f
 NS.RegisterNamedMob(24029, {
     name = "Wyrmcaller Vile",
     subtitle = "Vargul",
@@ -5917,7 +5803,6 @@ NS.RegisterNamedMob(24029, {
         { "Status", "Killable" },
     },
     summary = [=[Wyrmcaller Vile is a vargul located in Gjalerbron in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -5968,7 +5853,7 @@ NS.RegisterNamedMob(24029, {
 -- === END: 24029 ===
 
 -- === ENTRY: 27926 ===
--- generated: 4f7fa77cde85
+-- generated: 51427efcbb4c
 NS.RegisterNamedMob(27926, {
     name = "Thorvald",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -5983,7 +5868,6 @@ NS.RegisterNamedMob(27926, {
         { "Status", "Killable" },
     },
     summary = [=[Thorvald is a vrykul located at Thorvald's Camp in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52719,
@@ -6072,7 +5956,7 @@ NS.RegisterNamedMob(23801, {
 -- === END: 23801 ===
 
 -- === ENTRY: 24262 ===
--- generated: ab69ac70d8bd
+-- generated: f149a0583a32
 NS.RegisterNamedMob(24262, {
     name = "Vrykul Soul",
     subtitle = "Shade",
@@ -6086,7 +5970,6 @@ NS.RegisterNamedMob(24262, {
         { "Status", "Killable" },
     },
     summary = [=[Vrykul Souls are shades found in Gjalerbron in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50027,
@@ -6100,7 +5983,7 @@ NS.RegisterNamedMob(24262, {
 -- === END: 24262 ===
 
 -- === ENTRY: 23874 ===
--- generated: 45f9c345295e
+-- generated: e46c190d71a4
 NS.RegisterNamedMob(23874, {
     name = "Thornvine Creeper",
     subtitle = "Bog beast",
@@ -6114,7 +5997,6 @@ NS.RegisterNamedMob(23874, {
         { "Status", "Killable" },
     },
     summary = [=[Thornvine Creepers are bog beasts located in the Twisted Glade in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31287,
@@ -6161,7 +6043,7 @@ NS.RegisterNamedMob(23935, {
 -- === END: 23935 ===
 
 -- === ENTRY: 24517 ===
--- generated: 2247bc5be6aa
+-- generated: 0ae1d7c75595
 NS.RegisterNamedMob(24517, {
     name = "Varg",
     subtitle = "Worg",
@@ -6177,7 +6059,6 @@ NS.RegisterNamedMob(24517, {
     summary = [=[
         Varg hunts near the West Spear Tower. He is one of the "once-brothers" who betrayed Ulfang, the leader of the Fanggore pack of worgs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52071,
@@ -6195,7 +6076,7 @@ NS.RegisterNamedMob(24517, {
 -- === END: 24517 ===
 
 -- === ENTRY: 105736 ===
--- generated: 66303012d088
+-- generated: 4789343b1400
 NS.RegisterNamedMob(105736, {
     name = "Unquiet Dead",
     subtitle = "Skeleton",
@@ -6209,7 +6090,6 @@ NS.RegisterNamedMob(105736, {
         { "Status", "Killable" },
     },
     summary = [=[Unquiet Dead are skeletons located in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49841,
@@ -6246,7 +6126,7 @@ NS.RegisterNamedMob(24327, {
 -- === END: 24327 ===
 
 -- === ENTRY: 24016 ===
--- generated: 85d7775f6cc8
+-- generated: c63ed1e4d694
 NS.RegisterNamedMob(24016, {
     name = "Ulf the Bloodletter",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6263,7 +6143,6 @@ NS.RegisterNamedMob(24016, {
     summary = [=[
         Ulf the Bloodletter is a vrykul hero of the Winterskorn clan found at Balejar Watch in Howling Fjord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48288,
@@ -6281,7 +6160,7 @@ NS.RegisterNamedMob(24016, {
 -- === END: 24016 ===
 
 -- === ENTRY: 24162 ===
--- generated: d4648a26dec2
+-- generated: 80dd3317214e
 NS.RegisterNamedMob(24162, {
     name = "Gunnar Thorvardsson",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6298,7 +6177,6 @@ NS.RegisterNamedMob(24162, {
     summary = [=[
         Gunnar Thorvardsson is a vrykul hero of the Winterskorn clan found at Balejar Watch in Howling Fjord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41056,
@@ -6316,7 +6194,7 @@ NS.RegisterNamedMob(24162, {
 -- === END: 24162 ===
 
 -- === ENTRY: 29487 ===
--- generated: 9c3d8e403f53
+-- generated: 2ec825b93e76
 NS.RegisterNamedMob(29487, {
     name = "Wild Shoveltusk",
     subtitle = "Shoveltusk",
@@ -6330,7 +6208,6 @@ NS.RegisterNamedMob(29487, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Shoveltusk are shoveltusk located on Cauldros Isle in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42320,
@@ -6344,7 +6221,7 @@ NS.RegisterNamedMob(29487, {
 -- === END: 29487 ===
 
 -- === ENTRY: 24128 ===
--- generated: 33b466fe1f9c
+-- generated: 1129c72f776d
 NS.RegisterNamedMob(24128, {
     name = "Wild Worg",
     subtitle = "Worg",
@@ -6358,7 +6235,6 @@ NS.RegisterNamedMob(24128, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Worgs are worgs located in the Bleeding Vale in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -6376,7 +6252,7 @@ NS.RegisterNamedMob(24128, {
 -- === END: 24128 ===
 
 -- === ENTRY: 29486 ===
--- generated: 42b96b58fb1e
+-- generated: 23926ce98176
 NS.RegisterNamedMob(29486, {
     name = "Tamed Shoveltusk",
     subtitle = "Shoveltusk · Howling tribe",
@@ -6393,7 +6269,6 @@ NS.RegisterNamedMob(29486, {
     summary = [=[
         Tamed Shoveltusks are shoveltusks located on Cauldros Isle in the Howling Fjord. They have been tamed by the wolvar of the Howling tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42320,
@@ -6427,7 +6302,7 @@ NS.RegisterNamedMob(23882, {
 -- === END: 23882 ===
 
 -- === ENTRY: 26663 ===
--- generated: 6e606aef73cc
+-- generated: 5bd35de06ba0
 NS.RegisterNamedMob(26663, {
     name = "Winterskorn Hunter",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6442,7 +6317,6 @@ NS.RegisterNamedMob(26663, {
         { "Status", "Killable" },
     },
     summary = [=[Winterskorn Hunters are vrykul found in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18651,
@@ -6531,7 +6405,7 @@ NS.RegisterNamedMob(23666, {
 -- === END: 23666 ===
 
 -- === ENTRY: 23670 ===
--- generated: df03e75db080
+-- generated: bf9af9ce5784
 NS.RegisterNamedMob(23670, {
     name = "Winterskorn Elder",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6546,7 +6420,6 @@ NS.RegisterNamedMob(23670, {
         { "Status", "Killable" },
     },
     summary = [=[Winterskorn Elders are vrykul located at Skorn in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32734,
@@ -6614,7 +6487,7 @@ NS.RegisterNamedMob(23664, {
 -- === END: 23664 ===
 
 -- === ENTRY: 23932 ===
--- generated: 4b3f916a6f1e
+-- generated: 334a3566a1c6
 NS.RegisterNamedMob(23932, {
     name = "Yanis the Mystic",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -6629,7 +6502,6 @@ NS.RegisterNamedMob(23932, {
         { "Status", "Killable" },
     },
     summary = [=[Yanis the Mystic is a vrykul located in Wyrmskull Village in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58747,
@@ -6652,7 +6524,7 @@ NS.RegisterNamedMob(23932, {
 -- === END: 23932 ===
 
 -- === ENTRY: 23663 ===
--- generated: a1a034e1d43b
+-- generated: 7e413998d10f
 NS.RegisterNamedMob(23663, {
     name = "Winterskorn Shield-Maiden",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6669,7 +6541,6 @@ NS.RegisterNamedMob(23663, {
     summary = [=[
         Winterskorn Shield-Maidens are vrykul found in Skorn in Howling Fjord. They are accompanied by Winterskorn Worgs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43416,
@@ -6731,7 +6602,7 @@ NS.RegisterNamedMob(24076, {
 -- === END: 24076 ===
 
 -- === ENTRY: 23662 ===
--- generated: ab4d2c4cf0b2
+-- generated: fea4c6ddd00a
 NS.RegisterNamedMob(23662, {
     name = "Winterskorn Woodsman",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6746,7 +6617,6 @@ NS.RegisterNamedMob(23662, {
         { "Status", "Killable" },
     },
     summary = [=[Winterskorn Woodsmen are vrykul found at Skorn in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43410,
@@ -6775,7 +6645,7 @@ NS.RegisterNamedMob(23662, {
 -- === END: 23662 ===
 
 -- === ENTRY: 23665 ===
--- generated: 60cbe9c6e472
+-- generated: ec6a123b8923
 NS.RegisterNamedMob(23665, {
     name = "Winterskorn Raider",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6790,7 +6660,6 @@ NS.RegisterNamedMob(23665, {
         { "Status", "Killable" },
     },
     summary = [=[Winterskorn Raiders are vrykul found at Skorn in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -6815,7 +6684,7 @@ NS.RegisterNamedMob(23665, {
 -- === END: 23665 ===
 
 -- === ENTRY: 23657 ===
--- generated: fc7a3da9f451
+-- generated: 14954f5126d2
 NS.RegisterNamedMob(23657, {
     name = "Winterskorn Skald",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6830,7 +6699,6 @@ NS.RegisterNamedMob(23657, {
         { "Status", "Killable" },
     },
     summary = [=[Winterskorn Skalds are vrykul found at Baleheim in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37844,
@@ -6867,7 +6735,7 @@ NS.RegisterNamedMob(23657, {
 -- === END: 23657 ===
 
 -- === ENTRY: 23669 ===
--- generated: 3a62a8edbf7f
+-- generated: fa2bc3f5d1a2
 NS.RegisterNamedMob(23669, {
     name = "Winterskorn Oracle",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6884,7 +6752,6 @@ NS.RegisterNamedMob(23669, {
     summary = [=[
         Winterskorn Oracles are vrykul located at Skorn in the Howling Fjord. Others can be released from Riven Widow Cocoons at Rivenwood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43083,
@@ -6911,7 +6778,7 @@ NS.RegisterNamedMob(23669, {
 -- === END: 23669 ===
 
 -- === ENTRY: 24015 ===
--- generated: 9936a83f2536
+-- generated: 7b50dbe09e0c
 NS.RegisterNamedMob(24015, {
     name = "Winterskorn Defender",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6926,7 +6793,6 @@ NS.RegisterNamedMob(24015, {
         { "Status", "Killable" },
     },
     summary = [=[Winterskorn Defenders are vrykul located in Baleheim in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -6950,7 +6816,7 @@ NS.RegisterNamedMob(24015, {
 -- === END: 24015 ===
 
 -- === ENTRY: 23668 ===
--- generated: 5f921a9c15e5
+-- generated: 47f03c879c8e
 NS.RegisterNamedMob(23668, {
     name = "Winterskorn Rune-Caster",
     subtitle = "Vrykul · Winterskorn clan",
@@ -6965,7 +6831,6 @@ NS.RegisterNamedMob(23668, {
         { "Status", "Killable" },
     },
     summary = [=[Winterskorn Rune-Casters are vrykul found at Skorn in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37798,
@@ -6995,7 +6860,7 @@ NS.RegisterNamedMob(23668, {
 -- === END: 23668 ===
 
 -- === ENTRY: 23655 ===
--- generated: 77b9c7fa7cf2
+-- generated: c9ac1eb52a4f
 NS.RegisterNamedMob(23655, {
     name = "Winterskorn Bonegrinder",
     subtitle = "Vrykul · Winterskorn clan",
@@ -7010,7 +6875,6 @@ NS.RegisterNamedMob(23655, {
         { "Status", "Killable" },
     },
     summary = [=[Winterskorn Bonegrinders are vrykul found at Baleheim in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43951,
@@ -7033,7 +6897,7 @@ NS.RegisterNamedMob(23655, {
 -- === END: 23655 ===
 
 -- === ENTRY: 23653 ===
--- generated: fb43024b8401
+-- generated: 9bae126d8fdd
 NS.RegisterNamedMob(23653, {
     name = "Winterskorn Spearman",
     subtitle = "Vrykul · Winterskorn clan",
@@ -7048,7 +6912,6 @@ NS.RegisterNamedMob(23653, {
         { "Status", "Killable" },
     },
     summary = [=[Winterskorn Spearmen are vrykul found at Baleheim in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43414,
@@ -7081,7 +6944,7 @@ NS.RegisterNamedMob(23653, {
 -- === END: 23653 ===
 
 -- === ENTRY: 24638 ===
--- generated: 9ce4e6b2d6a0
+-- generated: 35ee5ff114b1
 NS.RegisterNamedMob(24638, {
     name = "Keeper Witherleaf",
     subtitle = "Keeper of the Grove",
@@ -7095,7 +6958,6 @@ NS.RegisterNamedMob(24638, {
         { "Status", "Killable" },
     },
     summary = [=[Keeper Witherleaf is a Keeper of the Grove who wanders the Twisted Glade, in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43619,
@@ -7113,7 +6975,7 @@ NS.RegisterNamedMob(24638, {
 -- === END: 24638 ===
 
 -- === ENTRY: 24116 ===
--- generated: cb4e5b713ab5
+-- generated: 77e418cd8de2
 NS.RegisterNamedMob(24116, {
     name = "Winterskorn Scout",
     subtitle = "Vrykul · Winterskorn clan",
@@ -7130,7 +6992,6 @@ NS.RegisterNamedMob(24116, {
     summary = [=[
         Winterskorn Scout are vrykul located in the Howling Fjord. They protect the Dragonskin Scroll needed for Sniff Out the Enemy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -7154,7 +7015,7 @@ NS.RegisterNamedMob(24116, {
 -- === END: 24116 ===
 
 -- === ENTRY: 23667 ===
--- generated: c34c42734986
+-- generated: 6a02b92ee260
 NS.RegisterNamedMob(23667, {
     name = "Winterskorn Rune-Seer",
     subtitle = "Vrykul · Winterskorn clan",
@@ -7169,7 +7030,6 @@ NS.RegisterNamedMob(23667, {
         { "Status", "Killable" },
     },
     summary = [=[Winterskorn Rune-Seers are vrykul found at Skorn in Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34787,
@@ -7237,7 +7097,7 @@ NS.RegisterNamedMob(23661, {
 -- === END: 23661 ===
 
 -- === ENTRY: 24214 ===
--- generated: 85ac159dfc9f
+-- generated: d152de36f89a
 NS.RegisterNamedMob(24214, {
     name = "Yorus the Flesh Harvester",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -7254,7 +7114,6 @@ NS.RegisterNamedMob(24214, {
     summary = [=[
         Yorus the Flesh Harvester is a vrykul gladiator in the Ring of Judgement in the Howling Fjord. He needs to be slain during Stunning Defeat at the Ring.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -7299,7 +7158,7 @@ NS.RegisterNamedMob(27959, {
 -- === END: 27959 ===
 
 -- === ENTRY: 24644 ===
--- generated: 05e775b37be0
+-- generated: 95db2dc5a9a5
 NS.RegisterNamedMob(24644, {
     name = "Harpoon Master Yavus",
     subtitle = "Vrykul · Dragonflayer clan",
@@ -7314,7 +7173,6 @@ NS.RegisterNamedMob(24644, {
         { "Status", "Killable" },
     },
     summary = [=[Harpoon Master Yavus is a vrykul located in Nifflevar in the Howling Fjord.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48193,

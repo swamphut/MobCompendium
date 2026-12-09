@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 263016 ===
--- generated: 09e5c0914cb3
+-- generated: 77d148c03905
 NS.RegisterNamedMob(263016, {
     name = "Susarikk",
     subtitle = "Skyfiend",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(263016, {
         { "Location", "Vaults of Atal'Utek" },
     },
     summary = [=[Susarikk is a skyfiend located in the Vaults of Atal'Utek on the Coiled Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1298361,

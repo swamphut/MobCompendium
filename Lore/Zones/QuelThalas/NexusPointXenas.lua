@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 241546 ===
--- generated: 997de603a278
+-- generated: f903da071012
 NS.RegisterNamedMob(241546, {
     name = "Lothraxion (tactics)",
     subtitle = "Named Creature",
@@ -16,7 +16,6 @@ NS.RegisterNamedMob(241546, {
         { "Status", "Killable" },
     },
     summary = [=[Lothraxion is a boss in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257613,
@@ -145,7 +144,7 @@ NS.RegisterNamedMob(241546, {
 -- === END: 241546 ===
 
 -- === ENTRY: 241539 ===
--- generated: 83d0b416b453
+-- generated: 7a405539fc9d
 NS.RegisterNamedMob(241539, {
     name = "Chief Corewright Kasreth",
     subtitle = "Ethereal · Shadowguard",
@@ -160,7 +159,6 @@ NS.RegisterNamedMob(241539, {
         { "Status", "Killable" },
     },
     summary = [=[Chief Corewright Kasreth is a boss in the Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251626,
@@ -287,7 +285,7 @@ NS.RegisterNamedMob(241539, {
 -- === END: 241539 ===
 
 -- === ENTRY: 254227 ===
--- generated: 1ec8aef0abf8
+-- generated: c8cc4685054e
 NS.RegisterNamedMob(254227, {
     name = "Corewarden Nysarra",
     subtitle = "Domanaar",
@@ -302,7 +300,6 @@ NS.RegisterNamedMob(254227, {
         { "Status", "Killable" },
     },
     summary = [=[Corewarden Nysarra is a boss in the Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1253965,
@@ -511,7 +508,7 @@ NS.RegisterNamedMob(241642, {
 -- === END: 241642 ===
 
 -- === ENTRY: 241645 ===
--- generated: b18ab3c55f8a
+-- generated: 0406a2d0f0ff
 NS.RegisterNamedMob(241645, {
     name = "Hollowsoul Scrounger",
     subtitle = "Voidwraith",
@@ -525,7 +522,6 @@ NS.RegisterNamedMob(241645, {
         { "Status", "Killable" },
     },
     summary = [=[Hollowsoul Scroungers are voidwraiths located in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252204,
@@ -541,7 +537,7 @@ NS.RegisterNamedMob(241645, {
 -- === END: 241645 ===
 
 -- === ENTRY: 241644 ===
--- generated: 666a32620698
+-- generated: d7310fffae3b
 NS.RegisterNamedMob(241644, {
     name = "Corewright Arcanist",
     subtitle = "Ethereal · Shadowguard",
@@ -556,7 +552,6 @@ NS.RegisterNamedMob(241644, {
         { "Status", "Killable" },
     },
     summary = [=[Corewright Arcanists are ethereals located in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Zap",
@@ -590,7 +585,7 @@ NS.RegisterNamedMob(249711, {
 -- === END: 249711 ===
 
 -- === ENTRY: 241647 ===
--- generated: fc1eefbc4f94
+-- generated: 07fbd5743ec4
 NS.RegisterNamedMob(241647, {
     name = "Flux Engineer",
     subtitle = "Ethereal · Shadowguard",
@@ -605,7 +600,6 @@ NS.RegisterNamedMob(241647, {
         { "Status", "Killable" },
     },
     summary = [=[Flux Engineers are ethereals located in the Corespark Engineway in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257124,
@@ -626,7 +620,7 @@ NS.RegisterNamedMob(241647, {
 -- === END: 241647 ===
 
 -- === ENTRY: 248708 ===
--- generated: b392b2a96535
+-- generated: d3ad886beff0
 NS.RegisterNamedMob(248708, {
     name = "Nexus Adept",
     subtitle = "Ethereal · Shadowguard",
@@ -641,7 +635,6 @@ NS.RegisterNamedMob(248708, {
         { "Status", "Killable" },
     },
     summary = [=[Nexus Adepts are ethereals located in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1271094,
@@ -655,7 +648,7 @@ NS.RegisterNamedMob(248708, {
 -- === END: 248708 ===
 
 -- === ENTRY: 248373 ===
--- generated: c4ce59428670
+-- generated: 3896fce3c247
 NS.RegisterNamedMob(248373, {
     name = "Circuit Seer",
     subtitle = "Ethereal · Shadowguard",
@@ -670,7 +663,6 @@ NS.RegisterNamedMob(248373, {
         { "Status", "Killable" },
     },
     summary = [=[Circuit Seers are ethereals located in the Corespark Engineway in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257100,
@@ -704,7 +696,7 @@ NS.RegisterNamedMob(248706, {
 -- === END: 248706 ===
 
 -- === ENTRY: 248501 ===
--- generated: 4b3cb04313dd
+-- generated: 7ec2b5a1a8e1
 NS.RegisterNamedMob(248501, {
     name = "Reformed Voidling",
     subtitle = "Fleshbeast",
@@ -718,7 +710,6 @@ NS.RegisterNamedMob(248501, {
         { "Status", "Killable" },
     },
     summary = [=[Reformed Voidlings are fleshbeasts located in the Core Defense Nullward in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257984,
@@ -732,7 +723,7 @@ NS.RegisterNamedMob(248501, {
 -- === END: 248501 ===
 
 -- === ENTRY: 251853 ===
--- generated: d3442a054427
+-- generated: a2a3d5eb7b97
 NS.RegisterNamedMob(251853, {
     name = "Grand Nullifier",
     subtitle = "Voidcaller",
@@ -749,7 +740,6 @@ NS.RegisterNamedMob(251853, {
     summary = [=[
         Grand Nullifiers are voidcallers located in the Core Defense Nullward in Nexus-Point Xenas. Some are also summoned by Corewarden Nysarra when fighting her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1282723,
@@ -770,7 +760,7 @@ NS.RegisterNamedMob(251853, {
 -- === END: 251853 ===
 
 -- === ENTRY: 248502 ===
--- generated: 2476bbc7b4c6
+-- generated: 465cd41d09fc
 NS.RegisterNamedMob(248502, {
     name = "Null Sentinel",
     subtitle = "Domanaar",
@@ -784,7 +774,6 @@ NS.RegisterNamedMob(248502, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Nullifiers are domanaar located in the Core Defense Nullward in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252406,
@@ -804,7 +793,7 @@ NS.RegisterNamedMob(248502, {
 -- === END: 248502 ===
 
 -- === ENTRY: 251024 ===
--- generated: 0f25c98a78e0
+-- generated: 7d0f9897b412
 NS.RegisterNamedMob(251024, {
     name = "Dreadflail",
     subtitle = "Named Creature",
@@ -819,7 +808,6 @@ NS.RegisterNamedMob(251024, {
     summary = [=[
         Dreadflails are domanaar located in the Core Defense Nullward in Nexus-Point Xenas. Some are also summoned by Corewarden Nysarra when fighting her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1282679,
@@ -842,7 +830,7 @@ NS.RegisterNamedMob(251024, {
 -- === END: 251024 ===
 
 -- === ENTRY: 254928 ===
--- generated: a842b708b02a
+-- generated: 0b8c4cdc97b8
 NS.RegisterNamedMob(254928, {
     name = "Flarebat",
     subtitle = "Dredbat",
@@ -856,7 +844,6 @@ NS.RegisterNamedMob(254928, {
         { "Status", "Killable" },
     },
     summary = [=[Flarebats are dredbats located in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1263783,
@@ -872,7 +859,7 @@ NS.RegisterNamedMob(254928, {
 -- === END: 254928 ===
 
 -- === ENTRY: 254932 ===
--- generated: 32a6c59da47a
+-- generated: 5e16e77beeaf
 NS.RegisterNamedMob(254932, {
     name = "Radiant Swarm",
     subtitle = "Firefly",
@@ -886,7 +873,6 @@ NS.RegisterNamedMob(254932, {
         { "Status", "Killable" },
     },
     summary = [=[Radiant Swarms are swarms of fireflies located in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1282944,
@@ -900,7 +886,7 @@ NS.RegisterNamedMob(254932, {
 -- === END: 254932 ===
 
 -- === ENTRY: 254926 ===
--- generated: 7f0eb8742d93
+-- generated: d8c39a406c39
 NS.RegisterNamedMob(254926, {
     name = "Lightwrought",
     subtitle = "Lightspawn",
@@ -914,7 +900,6 @@ NS.RegisterNamedMob(254926, {
         { "Status", "Killable" },
     },
     summary = [=[Lightwrought are lightspawn located in the Nexus Core in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1277557,
@@ -955,7 +940,7 @@ NS.RegisterNamedMob(248769, {
 -- === END: 248769 ===
 
 -- === ENTRY: 241643 ===
--- generated: 917ab641180b
+-- generated: cf8864bc4ec3
 NS.RegisterNamedMob(241643, {
     name = "Shadowguard Defender",
     subtitle = "Ethereal · Shadowguard",
@@ -971,7 +956,6 @@ NS.RegisterNamedMob(241643, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Defenders are ethereals located in Nexus-Point Xenas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1282745,

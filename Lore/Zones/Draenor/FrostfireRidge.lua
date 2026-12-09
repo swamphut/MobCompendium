@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 77175 ===
--- generated: b58a60ebd51d
+-- generated: 07a96bd69e85
 NS.RegisterNamedMob(77175, {
     name = "Overlord Blackhammer",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(77175, {
     summary = [=[
         Overlord Blackhammer heads the Iron Horde forces stationed at the Iron Siegeworks. SI:7 has placed a bounty on his head for unknown crimes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176287,
@@ -58,7 +57,7 @@ NS.RegisterNamedMob(77175, {
 -- === END: 77175 ===
 
 -- === ENTRY: 73899 ===
--- generated: 1cc3dc216a5c
+-- generated: a294cf1feb1f
 NS.RegisterNamedMob(73899, {
     name = "Ata'gar Warrior",
     subtitle = "Orc · alternate Shadow Council",
@@ -73,7 +72,6 @@ NS.RegisterNamedMob(73899, {
         { "Status", "Killable" },
     },
     summary = [=[Ata'gar Warriors are orcs located in Ruins of Ata'gar in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174844,
@@ -142,7 +140,7 @@ NS.RegisterNamedMob(73555, {
 -- === END: 73555 ===
 
 -- === ENTRY: blackrock_warder ===
--- generated: e64dfae8e8a2
+-- generated: c32a305a22be
 NS.RegisterNamedMob("blackrock_warder", {
     name = "Blackrock Warder",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -159,7 +157,6 @@ NS.RegisterNamedMob("blackrock_warder", {
     summary = [=[
         Blackrock Warders are orcs located in the Boneslag and Grom'gar in Frostfire Ridge. One is also found yelling at Blackrock Grunts shoveling at a stuck cart at Southwind Cliffs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149212,
@@ -190,7 +187,7 @@ NS.RegisterNamedMob("blackrock_warder", {
 -- === END: blackrock_warder ===
 
 -- === ENTRY: 76633 ===
--- generated: 161b8f8f4ada
+-- generated: fe34db4f363f
 NS.RegisterNamedMob(76633, {
     name = "Blackrock Hammer-Sister",
     subtitle = "Orc · alternate Blackrock clan",
@@ -205,7 +202,6 @@ NS.RegisterNamedMob(76633, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Hammer-Sisters are orcs located in Frostfire Ridge during the Battle of Thunder Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152679,
@@ -229,7 +225,7 @@ NS.RegisterNamedMob(76633, {
 -- === END: 76633 ===
 
 -- === ENTRY: 74575 ===
--- generated: b673f869197b
+-- generated: 27f67125d018
 NS.RegisterNamedMob(74575, {
     name = "Bladespire Brute",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -251,7 +247,6 @@ NS.RegisterNamedMob(74575, {
 
         One is also found in Forbidden Glacier on the ground frozen, having been fighting a Frostwolf Grunt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Backhand",
@@ -308,7 +303,7 @@ NS.RegisterNamedMob(74575, {
 -- === END: 74575 ===
 
 -- === ENTRY: 75240 ===
--- generated: 96e9093b2f65
+-- generated: 123e4e762931
 NS.RegisterNamedMob(75240, {
     name = "Bladespire Boarbuster",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -324,7 +319,6 @@ NS.RegisterNamedMob(75240, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Boarbusters are ogres found in and around Bladespire Citadel in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162127,
@@ -385,7 +379,7 @@ NS.RegisterNamedMob(75240, {
 -- === END: 75240 ===
 
 -- === ENTRY: 87330 ===
--- generated: dac28cee3525
+-- generated: b4da1fb46b23
 NS.RegisterNamedMob(87330, {
     name = "Acidmaw Nibbler",
     subtitle = "Goren",
@@ -404,7 +398,6 @@ NS.RegisterNamedMob(87330, {
 
         Some of them are on deceased Flamewing Skytalons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175543,
@@ -449,7 +442,7 @@ NS.RegisterNamedMob(77138, {
 -- === END: 77138 ===
 
 -- === ENTRY: 76639 ===
--- generated: 62d1e69fe963
+-- generated: d2db2afdb282
 NS.RegisterNamedMob(76639, {
     name = "Blackrock Ironhusk",
     subtitle = "Orc · alternate Blackrock clan",
@@ -464,7 +457,6 @@ NS.RegisterNamedMob(76639, {
         { "Status", "Killable" },
     },
     summary = [=[Blackrock Ironhusks are orcs located in Frostfire Ridge during the Battle of Thunder Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149212,
@@ -478,7 +470,7 @@ NS.RegisterNamedMob(76639, {
 -- === END: 76639 ===
 
 -- === ENTRY: 73360 ===
--- generated: 8a3254da1645
+-- generated: 5e8efe02e1ca
 NS.RegisterNamedMob(73360, {
     name = "Blackrock Siegesmith",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -495,7 +487,6 @@ NS.RegisterNamedMob(73360, {
     summary = [=[
         Blackrock Siegesmiths are orcs of the alternate Blackrock clan that are training their Thunderlord Apprentices in engineering and working under Master Siegesmith Uratok to make cannons for the Iron Horde at Iron Horde camps in the Boneslag and Grom'gar in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -545,7 +536,7 @@ NS.RegisterNamedMob(73360, {
 -- === END: 73360 ===
 
 -- === ENTRY: 73234 ===
--- generated: 73d8d67f41d4
+-- generated: 63e64e341877
 NS.RegisterNamedMob(73234, {
     name = "Ashmane Clefthoof",
     subtitle = "Clefthoof · Iron Horde",
@@ -563,7 +554,6 @@ NS.RegisterNamedMob(73234, {
     summary = [=[
         Ashmane Clefthooves are clefthooves located in Frostwind Crag, Lashwind Cleft, and near the Ruins of Ata'gar in Frostfire Ridge. Several of them are dead and are being fed by Wastes Rockworms and Frostfang Howlers. Some are used by the Iron Horde as beasts of burden.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158141,
@@ -596,7 +586,7 @@ NS.RegisterNamedMob(73234, {
 -- === END: 73234 ===
 
 -- === ENTRY: 77103 ===
--- generated: 5ea3fed02c22
+-- generated: 8d18b006bc48
 NS.RegisterNamedMob(77103, {
     name = "Black Tar",
     subtitle = "Ooze",
@@ -613,7 +603,6 @@ NS.RegisterNamedMob(77103, {
     summary = [=[
         Black Tars are oozelings located at the Bones of Agurak in Frostfire Ridge. Sometimes it splits into four Black Tars that merge back together afterward. When it falls below 50% HP, it spawns its duplicate Black Tar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164494,
@@ -633,7 +622,7 @@ NS.RegisterNamedMob(77103, {
 -- === END: 77103 ===
 
 -- === ENTRY: 80786 ===
--- generated: 014a28a73b9c
+-- generated: 87913320dcea
 NS.RegisterNamedMob(80786, {
     name = "Blackrock Grunt (Draenor)",
     subtitle = "Orc · alternate Blackrock clan, Iron Horde",
@@ -651,7 +640,6 @@ NS.RegisterNamedMob(80786, {
     summary = [=[
         Blackrock Grunts are orcs seen during the Assault on the Dark Portal. They are also located in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -690,7 +678,7 @@ NS.RegisterNamedMob(80786, {
 -- === END: 80786 ===
 
 -- === ENTRY: 76711 ===
--- generated: 8af54d83ce5c
+-- generated: 8b2db8e7fc3f
 NS.RegisterNamedMob(76711, {
     name = "Ashmane Bull",
     subtitle = "Clefthoof",
@@ -704,7 +692,6 @@ NS.RegisterNamedMob(76711, {
         { "Status", "Killable" },
     },
     summary = [=[Ashmane Bulls are clefthooves located in Frostwind Crag in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151357,
@@ -718,7 +705,7 @@ NS.RegisterNamedMob(76711, {
 -- === END: 76711 ===
 
 -- === ENTRY: 73676 ===
--- generated: adae8b96595e
+-- generated: 3d7c783f568d
 NS.RegisterNamedMob(73676, {
     name = "Bladespire Craftsman",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -733,7 +720,6 @@ NS.RegisterNamedMob(73676, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Craftsmen are ogres located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148929,
@@ -781,7 +767,7 @@ NS.RegisterNamedMob(78378, {
 -- === END: 78378 ===
 
 -- === ENTRY: 74697 ===
--- generated: 31dc3a0ecdd3
+-- generated: 30ffc2903d1a
 NS.RegisterNamedMob(74697, {
     name = "Bladespire Geomancer",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -797,7 +783,6 @@ NS.RegisterNamedMob(74697, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Geomancers are ogres located in Circle of Blood in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148929,
@@ -836,7 +821,7 @@ NS.RegisterNamedMob(74697, {
 -- === END: 74697 ===
 
 -- === ENTRY: 84378 ===
--- generated: 1c14f2c9dabb
+-- generated: 7b1b2ff478f7
 NS.RegisterNamedMob(84378, {
     name = "Ak'ox the Slaughterer",
     subtitle = "Orc · Iron Horde",
@@ -853,7 +838,6 @@ NS.RegisterNamedMob(84378, {
     summary = [=[
         Ak'ox the Slaughterer is an orc located at the Iron Siegeworks in Frostfire Ridge. She is inspecting supplies in a building.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168998,
@@ -937,7 +921,7 @@ NS.RegisterNamedMob(141909, {
 -- === END: 141909 ===
 
 -- === ENTRY: 78782 ===
--- generated: 1d02c998ced0
+-- generated: 7483584d4cb0
 NS.RegisterNamedMob(78782, {
     name = "Bloodmaul Gladiator",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -957,7 +941,6 @@ NS.RegisterNamedMob(78782, {
 
         A friendly version is summoned by Arena Master's War Horn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162127,
@@ -1009,7 +992,7 @@ NS.RegisterNamedMob(78782, {
 -- === END: 78782 ===
 
 -- === ENTRY: 78867 ===
--- generated: 609a459c4dfd
+-- generated: 320a7bcca226
 NS.RegisterNamedMob(78867, {
     name = "Breathless",
     subtitle = "Unbound air elemental",
@@ -1025,7 +1008,6 @@ NS.RegisterNamedMob(78867, {
     summary = [=[
         Breathless is a rare unbound air elemental found on the Forbidden Glacier in southwestern Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162320,
@@ -1083,7 +1065,7 @@ NS.RegisterNamedMob("bladespire_imperion", {
 -- === END: bladespire_imperion ===
 
 -- === ENTRY: 79146 ===
--- generated: 57f59a1a2512
+-- generated: 33671f8fddb5
 NS.RegisterNamedMob(79146, {
     name = "Bloody Tusk",
     subtitle = "Boar",
@@ -1099,7 +1081,6 @@ NS.RegisterNamedMob(79146, {
     summary = [=[
         Bloody Tusk is a boar located in the Daggermaw Ravine in Frostfire Ridge. It is Yaga the Scarred's companion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152573,
@@ -1120,7 +1101,7 @@ NS.RegisterNamedMob(79146, {
 -- === END: 79146 ===
 
 -- === ENTRY: 78173 ===
--- generated: 228b35618b51
+-- generated: 4e7021a7bb71
 NS.RegisterNamedMob(78173, {
     name = "Bladespire Ogron",
     subtitle = "Ogron · alternate Bladespire clan",
@@ -1135,7 +1116,6 @@ NS.RegisterNamedMob(78173, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Ogron are ogron located at Bladespire Citadel in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165907,
@@ -1168,7 +1148,7 @@ NS.RegisterNamedMob(78173, {
 -- === END: 78173 ===
 
 -- === ENTRY: 77994 ===
--- generated: 5f0d4725c669
+-- generated: 7449b20e7193
 NS.RegisterNamedMob(77994, {
     name = "Bloodmaul Dire Boar",
     subtitle = "Dire boar · alternate Bloodmaul clan",
@@ -1183,7 +1163,6 @@ NS.RegisterNamedMob(77994, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaul Dire Boars are dire boars located in the Stonefury Cliffs in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -1215,7 +1194,7 @@ NS.RegisterNamedMob(77994, {
 -- === END: 77994 ===
 
 -- === ENTRY: 77993 ===
--- generated: ecbfccb25c4d
+-- generated: 90093e963730
 NS.RegisterNamedMob(77993, {
     name = "Bloodmaul Taskmaster (Frostfire Ridge)",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -1232,7 +1211,6 @@ NS.RegisterNamedMob(77993, {
     summary = [=[
         Bloodmaul Taskmasters are ogres located at the Stonefury Cliffs in Frostfire Ridge. They are abusing the alternate Bloodmaul clan's slaves in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59047,
@@ -1289,7 +1267,7 @@ NS.RegisterNamedMob(77993, {
 -- === END: 77993 ===
 
 -- === ENTRY: 77991 ===
--- generated: d4e9c28c1063
+-- generated: dc159c5b18c1
 NS.RegisterNamedMob(77991, {
     name = "Bloodmaul Brute",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -1309,7 +1287,6 @@ NS.RegisterNamedMob(77991, {
 
         Some are found dead in Iceblister Den.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Backhand",
@@ -1360,7 +1337,7 @@ NS.RegisterNamedMob(77991, {
 -- === END: 77991 ===
 
 -- === ENTRY: 75241 ===
--- generated: 6dea2fc6a4d2
+-- generated: ac7b6b7c52cd
 NS.RegisterNamedMob(75241, {
     name = "Bladespire Goresnout",
     subtitle = "Boar",
@@ -1374,7 +1351,6 @@ NS.RegisterNamedMob(75241, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Goresnout is a boar located in Frostfire Ridge. They are pets of Bladespire Boarbusters.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -1402,7 +1378,7 @@ NS.RegisterNamedMob(75241, {
 -- === END: 75241 ===
 
 -- === ENTRY: 88437 ===
--- generated: b9006e0b45af
+-- generated: 15adf774c395
 NS.RegisterNamedMob(88437, {
     name = "Bloodmaul Frostbender",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -1419,7 +1395,6 @@ NS.RegisterNamedMob(88437, {
     summary = [=[
         Bloodmaul Frostbenders are ogres located at the Stonefury Cliffs in Frostfire Ridge. They are utilizing frost magic, and are followed around by their elemental minions, the Lesser Icelings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178420,
@@ -1454,7 +1429,7 @@ NS.RegisterNamedMob(88437, {
 -- === END: 88437 ===
 
 -- === ENTRY: 80172 ===
--- generated: 47b99d2b3a72
+-- generated: 5de1f475b6af
 NS.RegisterNamedMob(80172, {
     name = "Bladespire Raider",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -1470,7 +1445,6 @@ NS.RegisterNamedMob(80172, {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Raiders are ogres located in Burning Glacier in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147117,
@@ -1512,7 +1486,7 @@ NS.RegisterNamedMob(80172, {
 -- === END: 80172 ===
 
 -- === ENTRY: 72156 ===
--- generated: 4c9b1a46be2a
+-- generated: 44df99e20ac1
 NS.RegisterNamedMob(72156, {
     name = "Borrok the Devourer",
     subtitle = "Lava worm",
@@ -1533,7 +1507,6 @@ NS.RegisterNamedMob(72156, {
         "Grimfrost Wormpriest"
         "Grimfrost Wormpriest"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150915,
@@ -1591,7 +1564,7 @@ NS.RegisterNamedMob(72881, {
 -- === END: 72881 ===
 
 -- === ENTRY: bladespire_mauler ===
--- generated: f2265e9d7fac
+-- generated: 0a4d441559c9
 NS.RegisterNamedMob("bladespire_mauler", {
     name = "Bladespire Mauler",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -1606,7 +1579,6 @@ NS.RegisterNamedMob("bladespire_mauler", {
         { "Status", "Killable" },
     },
     summary = [=[Bladespire Maulers are ogres located at Gormaul Tower in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Backhand",
@@ -1652,7 +1624,7 @@ NS.RegisterNamedMob("bladespire_mauler", {
 -- === END: bladespire_mauler ===
 
 -- === ENTRY: 77992 ===
--- generated: db6584353a96
+-- generated: 084ec96f02a9
 NS.RegisterNamedMob(77992, {
     name = "Bloodmaul Magma Shaper",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -1669,7 +1641,6 @@ NS.RegisterNamedMob(77992, {
     summary = [=[
         Bloodmaul Magma Shapers are ogres located at the Stonefury Cliffs in Frostfire Ridge. They are located just by the huge stream of lava flowing through the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75068,
@@ -1714,7 +1685,7 @@ NS.RegisterNamedMob(77992, {
 -- === END: 77992 ===
 
 -- === ENTRY: 77995 ===
--- generated: 6fa6630985b9
+-- generated: 2ed8dedc4918
 NS.RegisterNamedMob(77995, {
     name = "Bloodmaul Bonecrusher",
     subtitle = "Ogron · alternate Bloodmaul clan",
@@ -1731,7 +1702,6 @@ NS.RegisterNamedMob(77995, {
     summary = [=[
         Bloodmaul Bonecrushers are ogron located in Frostfire Ridge. They lob huge rocks from the Stonefury Cliffs down into the valleys below.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166197,
@@ -1768,7 +1738,7 @@ NS.RegisterNamedMob(77995, {
 -- === END: 77995 ===
 
 -- === ENTRY: 73472 ===
--- generated: 461bff2985ba
+-- generated: e3379e208852
 NS.RegisterNamedMob(73472, {
     name = "Bladespire Stonecaster",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -1785,7 +1755,6 @@ NS.RegisterNamedMob(73472, {
     summary = [=[
         Bladespire Stonecasters are alternate Bladespire clan ogres found in the Bladespire Citadel of Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148929,
@@ -1825,7 +1794,7 @@ NS.RegisterNamedMob(73472, {
 -- === END: 73472 ===
 
 -- === ENTRY: 80241 ===
--- generated: 6224fef44b8f
+-- generated: e2f3be584bf3
 NS.RegisterNamedMob(80241, {
     name = "Blazing Pyreclaw",
     subtitle = "Rylak",
@@ -1839,7 +1808,6 @@ NS.RegisterNamedMob(80241, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Pyreclaws are rylaks located at the Burning Glacier in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161914,
@@ -1858,7 +1826,7 @@ NS.RegisterNamedMob(80241, {
 -- === END: 80241 ===
 
 -- === ENTRY: 80283 ===
--- generated: d4e987e74189
+-- generated: 4a7e722b9c5a
 NS.RegisterNamedMob(80283, {
     name = "Bladespire Lookout",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -1875,7 +1843,6 @@ NS.RegisterNamedMob(80283, {
     summary = [=[
         Bladespire Lookouts are ogres located at the Burning Glacier in Frostfire Ridge. They escort Pack Boars.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147117,
@@ -1894,7 +1861,7 @@ NS.RegisterNamedMob(80283, {
 -- === END: 80283 ===
 
 -- === ENTRY: 78578 ===
--- generated: 1b64ec905b6c
+-- generated: 293bb2b77045
 NS.RegisterNamedMob(78578, {
     name = "Bloodmaul Geomancer (Frostfire Ridge)",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -1912,7 +1879,6 @@ NS.RegisterNamedMob(78578, {
     summary = [=[
         Bloodmaul Geomancers are ogres located at the Stonefury Cliffs in Frostfire Ridge. They are calling up Tamed Rockworms from the frozen earth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147117,
@@ -1961,7 +1927,7 @@ NS.RegisterNamedMob(78578, {
 -- === END: 78578 ===
 
 -- === ENTRY: 78041 ===
--- generated: 37178a099ae2
+-- generated: e50b165d2dfb
 NS.RegisterNamedMob(78041, {
     name = "Nakeeta Coldtalon",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -1976,7 +1942,6 @@ NS.RegisterNamedMob(78041, {
         { "Status", "Killable" },
     },
     summary = [=[Nakeeta Coldtalon is an orc located at the Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -2021,7 +1986,7 @@ NS.RegisterNamedMob(78041, {
 -- === END: 78041 ===
 
 -- === ENTRY: 78621 ===
--- generated: cf3d9b0f9cb0
+-- generated: 1e48410c65d4
 NS.RegisterNamedMob(78621, {
     name = "Cyclonic Fury",
     subtitle = "Unbound air elemental",
@@ -2037,7 +2002,6 @@ NS.RegisterNamedMob(78621, {
     summary = [=[
         Cyclonic Fury is patrol south of Grom'gar with a bunch of air furies in Southwind Cliffs in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165424,
@@ -2073,7 +2037,7 @@ NS.RegisterNamedMob(78621, {
 -- === END: 78621 ===
 
 -- === ENTRY: 78169 ===
--- generated: 9dbc12501d61
+-- generated: b34e755c86d8
 NS.RegisterNamedMob(78169, {
     name = "Cloudspeaker Daber",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -2096,7 +2060,6 @@ NS.RegisterNamedMob(78169, {
         - Huntmaster Kuang
         - Beastcarver Saramor
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157534,
@@ -2129,7 +2092,7 @@ NS.RegisterNamedMob(78169, {
 -- === END: 78169 ===
 
 -- === ENTRY: 76845 ===
--- generated: 98656d21d8ee
+-- generated: e07d07ffb0eb
 NS.RegisterNamedMob(76845, {
     name = "Clawtooth",
     subtitle = "Saberon",
@@ -2145,7 +2108,6 @@ NS.RegisterNamedMob(76845, {
     summary = [=[
         Clawtooth is the leader of the small saberon pride found at the Southwind Cliffs in Frostfire Ridge. He resides in a small cave, where he is holding Orac and his pet Icepaw captive. Orac speculates that the saberon planned to make a meal of him later when he is freed, and upon his return home, humorously tries to claim credit for defeating Clawtooth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168369,
@@ -2172,7 +2134,7 @@ NS.RegisterNamedMob(76845, {
 -- === END: 76845 ===
 
 -- === ENTRY: crazed_soul ===
--- generated: 6511c3f1bbef
+-- generated: c580d11a2d27
 NS.RegisterNamedMob("crazed_soul", {
     name = "Crazed Soul",
     subtitle = "Named Creature",
@@ -2184,7 +2146,6 @@ NS.RegisterNamedMob("crazed_soul", {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Souls are orc and draenei ghosts located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163677,
@@ -2233,7 +2194,7 @@ NS.RegisterNamedMob(74660, {
 -- === END: 74660 ===
 
 -- === ENTRY: 72348 ===
--- generated: 1c17c64c3bb6
+-- generated: 2f1835e47b70
 NS.RegisterNamedMob(72348, {
     name = "Burning Slagmaw",
     subtitle = "Goren",
@@ -2250,7 +2211,6 @@ NS.RegisterNamedMob(72348, {
     summary = [=[
         Burning Slagmaws are goren located in the Refuse Pit, Ascent of Frostfire, and Magnarok in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175543,
@@ -2303,7 +2263,7 @@ NS.RegisterNamedMob(79756, {
 -- === END: 79756 ===
 
 -- === ENTRY: 76914 ===
--- generated: 1cab69426799
+-- generated: dd7522f9835f
 NS.RegisterNamedMob(76914, {
     name = "Coldtusk",
     subtitle = "Boar",
@@ -2317,7 +2277,6 @@ NS.RegisterNamedMob(76914, {
         { "Status", "Killable" },
     },
     summary = [=[Coldtusk is a boar located in Shivering Trench in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162086,
@@ -2381,7 +2340,7 @@ NS.RegisterNamedMob(70858, {
 -- === END: 70858 ===
 
 -- === ENTRY: 78128 ===
--- generated: c23087b9b4e5
+-- generated: d7b2ad21c637
 NS.RegisterNamedMob(78128, {
     name = "Gronnstalker Dawarn",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -2404,7 +2363,6 @@ NS.RegisterNamedMob(78128, {
         - Huntmaster Kuang
         - Beastcarver Saramor
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -2449,7 +2407,7 @@ NS.RegisterNamedMob(78128, {
 -- === END: 78128 ===
 
 -- === ENTRY: 73763 ===
--- generated: 672bce58f872
+-- generated: 28cc572163ca
 NS.RegisterNamedMob(73763, {
     name = "Warlord Bult",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -2466,7 +2424,6 @@ NS.RegisterNamedMob(73763, {
     summary = [=[
         Warlord Bult is the overseer of the alternate Bladespire clan operations at the Circle of Blood within Frostfire Ridge. Igrimar the Resolute seeks his death, along with the rest of the ogre leadership at the Circle of Blood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148757,
@@ -2528,7 +2485,7 @@ NS.RegisterNamedMob(73763, {
 -- === END: 73763 ===
 
 -- === ENTRY: 77513 ===
--- generated: 7a92eb4538f5
+-- generated: cea5cd7f760c
 NS.RegisterNamedMob(77513, {
     name = "Coldstomp the Griever",
     subtitle = "Clefthoof",
@@ -2544,7 +2501,6 @@ NS.RegisterNamedMob(77513, {
     summary = [=[
         Coldstomp the Griever is found in the clefthoof boneyard of the Forbidden Glacier in southwest Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158341,
@@ -2582,7 +2538,7 @@ NS.RegisterNamedMob(77513, {
 -- === END: 77513 ===
 
 -- === ENTRY: 71721 ===
--- generated: 1bb333fafdaa
+-- generated: 6b059251577d
 NS.RegisterNamedMob(71721, {
     name = "Canyon Icemother",
     subtitle = "Basilisk",
@@ -2600,7 +2556,6 @@ NS.RegisterNamedMob(71721, {
 
         Immediately above the Icemother on the rock outcrop is the Thunderlord Cache.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152096,
@@ -2621,7 +2576,7 @@ NS.RegisterNamedMob(71721, {
 -- === END: 71721 ===
 
 -- === ENTRY: 75416 ===
--- generated: 459f2c109945
+-- generated: 9bc7f1ed6ef3
 NS.RegisterNamedMob(75416, {
     name = "Coldsnout Boar",
     subtitle = "Boar",
@@ -2637,7 +2592,6 @@ NS.RegisterNamedMob(75416, {
     summary = [=[
         Coldsnout Boars are boars located at the Burning Glacier in Frostfire Ridge. They are found in packs with two Coldsnout Sows and a handful of Coldsnout Piglets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -2672,7 +2626,7 @@ NS.RegisterNamedMob(75416, {
 -- === END: 75416 ===
 
 -- === ENTRY: 79735 ===
--- generated: 9e20c945fbee
+-- generated: 7ad95a1bdae2
 NS.RegisterNamedMob(79735, {
     name = "Spearmaster Crasc",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -2689,7 +2643,6 @@ NS.RegisterNamedMob(79735, {
     summary = [=[
         Spearmaster Crasc is an orc watching the alternate Thunderlord clan invasion of Stonefang Outpost in Frostfire Ridge from the watch tower just to the southwest of town. Access the top by jumping from the rock outcrop just east of the tower, as the path is blocked by spears.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147580,
@@ -2723,7 +2676,7 @@ NS.RegisterNamedMob(79735, {
 -- === END: 79735 ===
 
 -- === ENTRY: 77124 ===
--- generated: 9a3c0da91f73
+-- generated: 956720b6b9d1
 NS.RegisterNamedMob(77124, {
     name = "Crag Goretusk",
     subtitle = "Boar",
@@ -2739,7 +2692,6 @@ NS.RegisterNamedMob(77124, {
     summary = [=[
         Crag Goretusks are boars located in caves near the Bones of Agurak and Agurak's Fall in Frostfire Ridge. At one cave's entrance are the bodies of several Thunderlord Hogbreakers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -2789,7 +2741,7 @@ NS.RegisterNamedMob(75417, {
 -- === END: 75417 ===
 
 -- === ENTRY: 72294 ===
--- generated: 1a4072320e28
+-- generated: 42474d97cb8d
 NS.RegisterNamedMob(72294, {
     name = "Cindermaw",
     subtitle = "Lava worm",
@@ -2805,7 +2757,6 @@ NS.RegisterNamedMob(72294, {
     summary = [=[
         Cindermaw is found at one of three boreholes in the Boneslag of central Frostfire Ridge. It starts at at the northwesternmost hole, then after taking some damage, burrows southeast to to the southern hole. After taking more damage, it burrows one last time to to the northeasternmost hole.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Magma Belch",
@@ -2830,7 +2781,7 @@ NS.RegisterNamedMob(72294, {
 -- === END: 72294 ===
 
 -- === ENTRY: 80242 ===
--- generated: b2a87378b377
+-- generated: 4eaf0a5e190f
 NS.RegisterNamedMob(80242, {
     name = "Chillfang",
     subtitle = "Bat",
@@ -2844,7 +2795,6 @@ NS.RegisterNamedMob(80242, {
         { "Status", "Killable" },
     },
     summary = [=[Chillfang is a bat found in the Frostcave of Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151964,
@@ -2862,7 +2812,7 @@ NS.RegisterNamedMob(80242, {
 -- === END: 80242 ===
 
 -- === ENTRY: 78637 ===
--- generated: 047e60714029
+-- generated: c8ac95102a94
 NS.RegisterNamedMob(78637, {
     name = "Felbound Minion",
     subtitle = "Felhound",
@@ -2878,7 +2828,6 @@ NS.RegisterNamedMob(78637, {
     summary = [=[
         Felbound Minions are felhounds following Lesser Warlocks Gul'var in alternate Shadowmoon Valley. They are also found in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79616,
@@ -2892,7 +2841,7 @@ NS.RegisterNamedMob(78637, {
 -- === END: 78637 ===
 
 -- === ENTRY: 86594 ===
--- generated: 190b3f8635b7
+-- generated: c8241f05f773
 NS.RegisterNamedMob(86594, {
     name = "Dominated Gronnling (Frostfire Ridge)",
     subtitle = "Gronnling · alternate Thunderlord clan",
@@ -2907,7 +2856,6 @@ NS.RegisterNamedMob(86594, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Gronnlings are gronnlings located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161781,
@@ -2947,7 +2895,7 @@ NS.RegisterNamedMob(78652, {
 -- === END: 78652 ===
 
 -- === ENTRY: borgal_doomfist ===
--- generated: 0d7362c4da1f
+-- generated: 45e5212a7d19
 NS.RegisterNamedMob("borgal_doomfist", {
     name = "Borgal Doomfist",
     subtitle = "Ogre · Gorian Empire, alternate Bloodmaul clan",
@@ -2964,7 +2912,6 @@ NS.RegisterNamedMob("borgal_doomfist", {
     summary = [=[
         Borgal Doomfist is a single-headed ogre mage serving as the alternate Bloodmaul clan's chieftain in Frostfire Ridge. While he only appears during the Garrison Campaign, his minions can be found around the Bloodmaul Stronghold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163233,
@@ -3107,7 +3054,7 @@ NS.RegisterNamedMob(73308, {
 -- === END: 73308 ===
 
 -- === ENTRY: dorogg_the_ruthless ===
--- generated: 7a741901c174
+-- generated: 069c8d5ff723
 NS.RegisterNamedMob("dorogg_the_ruthless", {
     name = "Dorogg the Ruthless",
     subtitle = "Ogron · alternate Bladespire clan",
@@ -3124,7 +3071,6 @@ NS.RegisterNamedMob("dorogg_the_ruthless", {
     summary = [=[
         Dorogg the Ruthless is an ogron of the alternate Bladespire clan that resides atop the Butcher's Rise of Bladespire Citadel in Frostfire Ridge. He is unleashed upon the Frostwolf clan as they invade the citadel, hurling flaming boulders down on them as they attempt to reach the upper level of the keep and then confronting them personally. After Gorr'thog's defeat, his corpse can be found leaned against a wall in his lair, being fed to some hungry frost wolves, and alternate Durotan notes that the adventurers impressed him by defeating the ogron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149599,
@@ -3191,7 +3137,7 @@ NS.RegisterNamedMob(81340, {
 -- === END: 81340 ===
 
 -- === ENTRY: 80030 ===
--- generated: fb812985fd18
+-- generated: 1da54a860181
 NS.RegisterNamedMob(80030, {
     name = "Engorged Ice Lurker",
     subtitle = "Rockworm",
@@ -3209,7 +3155,6 @@ NS.RegisterNamedMob(80030, {
 
         Some of them eat Icewing Rylaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144031,
@@ -3239,7 +3184,7 @@ NS.RegisterNamedMob(80030, {
 -- === END: 80030 ===
 
 -- === ENTRY: 79571 ===
--- generated: 7304757ee71a
+-- generated: b41e654a1c86
 NS.RegisterNamedMob(79571, {
     name = "Earthen Rumbler",
     subtitle = "Earth fury",
@@ -3253,7 +3198,6 @@ NS.RegisterNamedMob(79571, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Rumblers are earth furies located at the Ascent of Frostfire in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167178,
@@ -3279,7 +3223,7 @@ NS.RegisterNamedMob(79571, {
 -- === END: 79571 ===
 
 -- === ENTRY: 73492 ===
--- generated: 4d210d4b347c
+-- generated: 05297fe97f80
 NS.RegisterNamedMob(73492, {
     name = "Fernus",
     subtitle = "Infernal",
@@ -3295,7 +3239,6 @@ NS.RegisterNamedMob(73492, {
     summary = [=[
         Fernus is an infernal found chained up by a few Shadow Disciples in the Ruins of Ata'gar in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174859,
@@ -3327,7 +3270,7 @@ NS.RegisterNamedMob(73492, {
 -- === END: 73492 ===
 
 -- === ENTRY: 84392 ===
--- generated: 9635dd575bfd
+-- generated: 8adc5783b42f
 NS.RegisterNamedMob(84392, {
     name = "Ragore Driftstalker",
     subtitle = "Saberon",
@@ -3341,7 +3284,6 @@ NS.RegisterNamedMob(84392, {
         { "Status", "Killable" },
     },
     summary = [=[Ragore Driftstalker is a saberon located in a cave at Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169775,
@@ -3382,7 +3324,7 @@ NS.RegisterNamedMob(84392, {
 -- === END: 84392 ===
 
 -- === ENTRY: 79568 ===
--- generated: a076aaa4c151
+-- generated: 04102827481f
 NS.RegisterNamedMob(79568, {
     name = "Fiery Blaze",
     subtitle = "Unbound fire elemental",
@@ -3398,7 +3340,6 @@ NS.RegisterNamedMob(79568, {
     summary = [=[
         Fiery Blaze are unbound fire elementals located at the Blade's Edge Mountain and the Boneslag in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167155,
@@ -3448,7 +3389,7 @@ NS.RegisterNamedMob(87483, {
 -- === END: 87483 ===
 
 -- === ENTRY: 78888 ===
--- generated: fb76ddfba884
+-- generated: 3528f7c4dd8e
 NS.RegisterNamedMob(78888, {
     name = "Deepfrost Lurker",
     subtitle = "Rockworm",
@@ -3462,7 +3403,6 @@ NS.RegisterNamedMob(78888, {
         { "Status", "Killable" },
     },
     summary = [=[Deepfrost Lurkers are rockworms located in Snowfall Alcove in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144031,
@@ -3483,7 +3423,7 @@ NS.RegisterNamedMob(78888, {
 -- === END: 78888 ===
 
 -- === ENTRY: 73325 ===
--- generated: 61eb905f06a9
+-- generated: 6d56f794af2f
 NS.RegisterNamedMob(73325, {
     name = "Fel Wolf",
     subtitle = "Skeletal hound · alternate Shadow Council",
@@ -3500,7 +3440,6 @@ NS.RegisterNamedMob(73325, {
     summary = [=[
         Fel wolves were created by necrophytes who summoned demons to inhabit wolf corpses in the Icescar Boneyard in Frostfire Ridge. They are thus technically demons in reanimated, undead corpses, but creatures can only have one classification in-game.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 113687,
@@ -3530,7 +3469,7 @@ NS.RegisterNamedMob(73325, {
 -- === END: 73325 ===
 
 -- === ENTRY: 77129 ===
--- generated: 125da2b502f1
+-- generated: 38bec1116d04
 NS.RegisterNamedMob(77129, {
     name = "Elder Crag Goretusk",
     subtitle = "Boar",
@@ -3546,7 +3485,6 @@ NS.RegisterNamedMob(77129, {
     summary = [=[
         Elder Crag Goretusk is a boar located in a cave near the Bones of Agurak in Frostfire Ridge. At the cave's entrance are the bodies of several Thunderlord Hogbreakers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -3574,7 +3512,7 @@ NS.RegisterNamedMob(77129, {
 -- === END: 77129 ===
 
 -- === ENTRY: 72849 ===
--- generated: 3e5fc1e32f84
+-- generated: 0980936f50b9
 NS.RegisterNamedMob(72849, {
     name = "Driftwatcher Rylak",
     subtitle = "Rylak",
@@ -3590,7 +3528,6 @@ NS.RegisterNamedMob(72849, {
     summary = [=[
         Driftwatcher Rylaks are rylaks found roaming and soaring above the Icewind Drifts, Cracking Plains, and Coldsnap Bluffs in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161896,
@@ -3609,7 +3546,7 @@ NS.RegisterNamedMob(72849, {
 -- === END: 72849 ===
 
 -- === ENTRY: 76597 ===
--- generated: 5d5a16bf4882
+-- generated: 6c5bfadf817c
 NS.RegisterNamedMob(76597, {
     name = "Frost Wolf Alpha",
     subtitle = "Frost wolf",
@@ -3623,7 +3560,6 @@ NS.RegisterNamedMob(76597, {
         { "Status", "Killable" },
     },
     summary = [=[Frost Wolf Alphas are frost wolves located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162942,
@@ -3637,7 +3573,7 @@ NS.RegisterNamedMob(76597, {
 -- === END: 76597 ===
 
 -- === ENTRY: 76593 ===
--- generated: d6b96c84d318
+-- generated: fd7922824a82
 NS.RegisterNamedMob(76593, {
     name = "Frost Wolf",
     subtitle = "Frost wolf",
@@ -3654,7 +3590,6 @@ NS.RegisterNamedMob(76593, {
     summary = [=[
         Frost Wolves are frost wolves found throughout Frostfire Ridge, mostly at Shivering Trench, Icewind Drifts, Frostwind Crag, and Blade's Edge Mountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150648,
@@ -3680,7 +3615,7 @@ NS.RegisterNamedMob(76593, {
 -- === END: 76593 ===
 
 -- === ENTRY: 74971 ===
--- generated: 2d4655fe409b
+-- generated: 23b558f583a0
 NS.RegisterNamedMob(74971, {
     name = "Firefury Giant",
     subtitle = "Magma giant",
@@ -3694,7 +3629,6 @@ NS.RegisterNamedMob(74971, {
         { "Status", "Killable" },
     },
     summary = [=[The Firefury Giant is a magma giant located on the Bleeding Mountain in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152598,
@@ -3758,7 +3692,7 @@ NS.RegisterNamedMob(70920, {
 -- === END: 70920 ===
 
 -- === ENTRY: 76705 ===
--- generated: dbaa0669ece4
+-- generated: 10fc0f022cb9
 NS.RegisterNamedMob(76705, {
     name = "Frostfang Howler",
     subtitle = "Frost wolf",
@@ -3774,7 +3708,6 @@ NS.RegisterNamedMob(76705, {
     summary = [=[
         Frostfang Howlers are frost wolves located in Frostwind Crag in Frostfire Ridge. Some are found by the bodies of Ashmane Clefthooves
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131944,
@@ -3788,7 +3721,7 @@ NS.RegisterNamedMob(76705, {
 -- === END: 76705 ===
 
 -- === ENTRY: 76819 ===
--- generated: 467cf1956d23
+-- generated: 382cdc2608d8
 NS.RegisterNamedMob(76819, {
     name = "Frostfire Fleshripper",
     subtitle = "Condor",
@@ -3802,7 +3735,6 @@ NS.RegisterNamedMob(76819, {
         { "Status", "Killable" },
     },
     summary = [=[Frostfire Fleshrippers are condors located in Frostwind Crag in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rip",
@@ -3815,7 +3747,7 @@ NS.RegisterNamedMob(76819, {
 -- === END: 76819 ===
 
 -- === ENTRY: 87343 ===
--- generated: 9b8e7a42be62
+-- generated: a91f725ba355
 NS.RegisterNamedMob(87343, {
     name = "Flamewing Skytalon",
     subtitle = "Rylak",
@@ -3833,7 +3765,6 @@ NS.RegisterNamedMob(87343, {
 
         Several of them are dead with Acidmaw Nibblers on them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175003,
@@ -3847,7 +3778,7 @@ NS.RegisterNamedMob(87343, {
 -- === END: 87343 ===
 
 -- === ENTRY: 75348 ===
--- generated: 0d52169c0658
+-- generated: 65f045125df6
 NS.RegisterNamedMob(75348, {
     name = "Frostfire Bonestripper",
     subtitle = "Condor",
@@ -3863,7 +3794,6 @@ NS.RegisterNamedMob(75348, {
     summary = [=[
         Frostfire Bonestrippers are arctic condors found in Forbidden Glacier and Bladespire Ravine in Frostfire Ridge. Some of them are swooping on the frozen Wooly Clefthoof.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162295,
@@ -3939,7 +3869,7 @@ NS.RegisterNamedMob(88977, {
 -- === END: 88977 ===
 
 -- === ENTRY: 88425 ===
--- generated: dfbf6c5cbc07
+-- generated: 6b95dba8693e
 NS.RegisterNamedMob(88425, {
     name = "Flesh Horror (Frostfire Ridge)",
     subtitle = "Fleshbeast",
@@ -3953,7 +3883,6 @@ NS.RegisterNamedMob(88425, {
         { "Status", "Killable" },
     },
     summary = [=[Flesh Horrors are fleshbeasts located at Tor'goroth's Tooth in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176575,
@@ -3973,7 +3902,7 @@ NS.RegisterNamedMob(88425, {
 -- === END: 88425 ===
 
 -- === ENTRY: 78108 ===
--- generated: 52955641a734
+-- generated: b0fe554ab226
 NS.RegisterNamedMob(78108, {
     name = "Frostbeak Scavenger",
     subtitle = "Condor",
@@ -3987,7 +3916,6 @@ NS.RegisterNamedMob(78108, {
         { "Status", "Killable" },
     },
     summary = [=[Frostbeak Scavengers are condors located in Stonefury Cliffs in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162295,
@@ -4017,7 +3945,7 @@ NS.RegisterNamedMob(78108, {
 -- === END: 78108 ===
 
 -- === ENTRY: 80212 ===
--- generated: f4789717e633
+-- generated: 30dfae1f43ed
 NS.RegisterNamedMob(80212, {
     name = "Frostspinner Spider",
     subtitle = "Crystal spider",
@@ -4033,7 +3961,6 @@ NS.RegisterNamedMob(80212, {
     summary = [=[
         Frostspinner Spiders are crystal spiders located at the Ashen Crater and the western outskirts of Grom'gar in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161816,
@@ -4129,7 +4056,7 @@ NS.RegisterNamedMob(73540, {
 -- === END: 73540 ===
 
 -- === ENTRY: frostfire_gronnling ===
--- generated: 993d95810b7a
+-- generated: dc78170ebba3
 NS.RegisterNamedMob("frostfire_gronnling", {
     name = "Frostfire Gronnling",
     subtitle = "Gronnling",
@@ -4145,7 +4072,6 @@ NS.RegisterNamedMob("frostfire_gronnling", {
     summary = [=[
         Frostfire Gronnlings are gronnlings found at Frostwall before adventurers establish their garrison. The progeny of the gronn Skog, these beasts are impeding Gazlowe and his workers in their building of the garrison, and he asks that they be dealt with. Some of them can be found carrying Icehoof Calves, which struggle to wiggle free of their captors' grips. Notable among these gronnlings are Gruuk and Gurun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -4171,7 +4097,7 @@ NS.RegisterNamedMob("frostfire_gronnling", {
 -- === END: frostfire_gronnling ===
 
 -- === ENTRY: 76707 ===
--- generated: 324912953489
+-- generated: 9a75d0a04796
 NS.RegisterNamedMob(76707, {
     name = "Frostfang Alpha",
     subtitle = "Frost wolf",
@@ -4185,7 +4111,6 @@ NS.RegisterNamedMob(76707, {
         { "Status", "Killable" },
     },
     summary = [=[Frostfang Alphas are frost wolves located in Frostwind Crag in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131944,
@@ -4230,7 +4155,7 @@ NS.RegisterNamedMob(87333, {
 -- === END: 87333 ===
 
 -- === ENTRY: 77526 ===
--- generated: 440a911ed540
+-- generated: 745f9d8fe3c1
 NS.RegisterNamedMob(77526, {
     name = "Scout Goreseeker",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -4248,7 +4173,6 @@ NS.RegisterNamedMob(77526, {
         Scout Goreseeker is pinned down at in the Iron Waystation near the Thunder Pass in southeastern Frostfire Ridge by a few Frostwolf Grunts:
         "Frostwolf Grunt"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177105,
@@ -4274,7 +4198,7 @@ NS.RegisterNamedMob(77526, {
 -- === END: 77526 ===
 
 -- === ENTRY: 88459 ===
--- generated: 8af1a8df7c53
+-- generated: 78a70d7934d8
 NS.RegisterNamedMob(88459, {
     name = "Goramal",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -4289,7 +4213,6 @@ NS.RegisterNamedMob(88459, {
         { "Status", "Killable" },
     },
     summary = [=[Goramal is an ogre located at Bloodmaul Stronghold in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147103,
@@ -4369,7 +4292,7 @@ NS.RegisterNamedMob(78314, {
 -- === END: 78314 ===
 
 -- === ENTRY: 76578 ===
--- generated: 7dee06282a8a
+-- generated: e584e5324db1
 NS.RegisterNamedMob(76578, {
     name = "Goren Burrower",
     subtitle = "Goren",
@@ -4386,7 +4309,6 @@ NS.RegisterNamedMob(76578, {
     summary = [=[
         Goren Burrowers are goren located in the Ascent of Frostfire and Bleeding Mountain in Frostfire Ridge. They also attack Lunarfall and Frostwall during Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -4405,7 +4327,7 @@ NS.RegisterNamedMob(76578, {
 -- === END: 76578 ===
 
 -- === ENTRY: 74689 ===
--- generated: bf92b1308c70
+-- generated: 86e019ca651e
 NS.RegisterNamedMob(74689, {
     name = "Goren Shardback",
     subtitle = "Goren",
@@ -4424,7 +4346,6 @@ NS.RegisterNamedMob(74689, {
 
         They can also appear during Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159030,
@@ -4452,7 +4373,7 @@ NS.RegisterNamedMob(74689, {
 -- === END: 74689 ===
 
 -- === ENTRY: 73448 ===
--- generated: 42fe9bb22059
+-- generated: 6f804ed5a07d
 NS.RegisterNamedMob(73448, {
     name = "Giantslayer's Trophy",
     subtitle = "Totem · alternate Thunderlord clan",
@@ -4474,7 +4395,6 @@ NS.RegisterNamedMob(73448, {
         - Thunderlord Giantslayer
         - Thunderlord Packleader
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147751,
@@ -4490,7 +4410,7 @@ NS.RegisterNamedMob(73448, {
 -- === END: 73448 ===
 
 -- === ENTRY: 79643 ===
--- generated: 16792bf0e8d4
+-- generated: abb7dbf58456
 NS.RegisterNamedMob(79643, {
     name = "Frostwing Screecher",
     subtitle = "Bat",
@@ -4504,7 +4424,6 @@ NS.RegisterNamedMob(79643, {
         { "Status", "Killable" },
     },
     summary = [=[Frostwing Screechers are bats located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting Bite",
@@ -4556,7 +4475,7 @@ NS.RegisterNamedMob(77519, {
 -- === END: 77519 ===
 
 -- === ENTRY: 80247 ===
--- generated: 4a745fc5e0d3
+-- generated: 5cc639124020
 NS.RegisterNamedMob(80247, {
     name = "Frostspinner Spiderling",
     subtitle = "Crystal spider",
@@ -4573,7 +4492,6 @@ NS.RegisterNamedMob(80247, {
     summary = [=[
         Frostspinner Spiderlings are crystal spiders located at the Ashen Crater and the western outskirts of Grom'gar in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161816,
@@ -4642,7 +4560,7 @@ NS.RegisterNamedMob(81000, {
 -- === END: 81000 ===
 
 -- === ENTRY: 90141 ===
--- generated: 40e54a78dd5d
+-- generated: f2c201afebc9
 NS.RegisterNamedMob(90141, {
     name = "Gok'tal",
     subtitle = "Rylak",
@@ -4659,7 +4577,6 @@ NS.RegisterNamedMob(90141, {
     summary = [=[
         Gok'tal is an ancient black rylak located at Daggermaw Ravine in Frostfire Ridge. It is summoned by using Raw Clefthoof Meat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161896,
@@ -4686,7 +4603,7 @@ NS.RegisterNamedMob(90141, {
 -- === END: 90141 ===
 
 -- === ENTRY: 80211 ===
--- generated: dee745ed08bf
+-- generated: 91fcd3fa53c3
 NS.RegisterNamedMob(80211, {
     name = "Frostspinner Widow",
     subtitle = "Crystal spider",
@@ -4702,7 +4619,6 @@ NS.RegisterNamedMob(80211, {
     summary = [=[
         Frostspinner Widows are crystal spiders located at the Ashen Crater and the western outskirts of Grom'gar in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161816,
@@ -4730,7 +4646,7 @@ NS.RegisterNamedMob(80211, {
 -- === END: 80211 ===
 
 -- === ENTRY: 75933 ===
--- generated: 699191756b33
+-- generated: 64cf083bee8c
 NS.RegisterNamedMob(75933, {
     name = "Giselda the Beautiful",
     subtitle = "Orc · alternate Shadow Council",
@@ -4748,7 +4664,6 @@ NS.RegisterNamedMob(75933, {
     summary = [=[
         Giselda the Beautiful is an orcish member of the alternate Shadow Council. She is described as a member of the inner circle. Giselda is killed by the adventurers of the Horde after being transformed into a shivarra by alternate Gul'dan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149080,
@@ -4778,7 +4693,7 @@ NS.RegisterNamedMob(75933, {
 -- === END: 75933 ===
 
 -- === ENTRY: 86000 ===
--- generated: 70c0e95e08d4
+-- generated: 09b795b513ac
 NS.RegisterNamedMob(86000, {
     name = "Gentle Clefthoof",
     subtitle = "Clefthoof",
@@ -4795,7 +4710,6 @@ NS.RegisterNamedMob(86000, {
     summary = [=[
         Gentle Clefthooves are clefthooves located in Southwind Cliffs and Grom'gar in Frostfire Ridge. The ones at Grom'gar are observed and targeted by a Iron Siegecaller who signals Iron Cannoneers to fire at the beasts from Iron Siege Cannons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158141,
@@ -4809,7 +4723,7 @@ NS.RegisterNamedMob(86000, {
 -- === END: 86000 ===
 
 -- === ENTRY: 84896 ===
--- generated: cd5f42c9fc10
+-- generated: 98c7e210f9a3
 NS.RegisterNamedMob(84896, {
     name = "Glacier Fury",
     subtitle = "Ice elemental",
@@ -4823,7 +4737,6 @@ NS.RegisterNamedMob(84896, {
         { "Status", "Killable" },
     },
     summary = [=[Glacier Furies are ice elementals located at the Cracking Plains in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165416,
@@ -4858,7 +4771,7 @@ NS.RegisterNamedMob(94860, {
 -- === END: 94860 ===
 
 -- === ENTRY: 74653 ===
--- generated: 4e57e1e20b9f
+-- generated: 08f60d9e78f7
 NS.RegisterNamedMob(74653, {
     name = "Warleader Gargrak",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -4875,7 +4788,6 @@ NS.RegisterNamedMob(74653, {
     summary = [=[
         Warleader Gargrak is one of the Iron Wolf's Thunderlord lieutenants that participates in the attack on Wor'gol during Save Wolf Home. He hangs back for most of the assault, but is ordered to kill Farseer Drek'Thar near the end of the battle, pursuing him into the Pools of Vision. His defeat causes the Thunderlord clan to retreat from Wor'gol.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158722,
@@ -4919,7 +4831,7 @@ NS.RegisterNamedMob(74653, {
 -- === END: 74653 ===
 
 -- === ENTRY: 78631 ===
--- generated: 2c947360fb83
+-- generated: ffa59caf070f
 NS.RegisterNamedMob(78631, {
     name = "Frozen Fury",
     subtitle = "Unbound water elemental",
@@ -4935,7 +4847,6 @@ NS.RegisterNamedMob(78631, {
     summary = [=[
         Frozen Furies are unbound water elementals that surround the Frozen Treasure at the Icewind Drifts in Frostfire Ridge. Once they are all defeated, the Frozen Orc Skeleton appears under the ice, which can be looted for the Rimefrost Fetish.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165416,
@@ -4951,7 +4862,7 @@ NS.RegisterNamedMob(78631, {
 -- === END: 78631 ===
 
 -- === ENTRY: 72953 ===
--- generated: 414874256223
+-- generated: caa95a6034eb
 NS.RegisterNamedMob(72953, {
     name = "Grimfrost Wolfslayer",
     subtitle = "Ogre · Grimfrost clan",
@@ -4966,7 +4877,6 @@ NS.RegisterNamedMob(72953, {
         { "Status", "Killable" },
     },
     summary = [=[Grimfrost Wolfslayers are ogres located at Grimfrost Hill in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162127,
@@ -5020,7 +4930,7 @@ NS.RegisterNamedMob(72953, {
 -- === END: 72953 ===
 
 -- === ENTRY: 76848 ===
--- generated: 395756b275c7
+-- generated: 3fd6017c57d5
 NS.RegisterNamedMob(76848, {
     name = "Grondo",
     subtitle = "Gronn",
@@ -5036,7 +4946,6 @@ NS.RegisterNamedMob(76848, {
     summary = [=[
         Grondo is a gronn that stalks the Cracking Plains in Frostfire Ridge. He is described as a mad gronn that has been killing entire herds of clefthoof and devouring frostwolves, while moving ever closer to Frostwall. Furthermore, he is known to have attacked an alchemist's wagon and imbibed a large number of strength potions, which may be the cause of his wild rage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172781,
@@ -5062,7 +4971,7 @@ NS.RegisterNamedMob(76848, {
 -- === END: 76848 ===
 
 -- === ENTRY: 72364 ===
--- generated: e25361632143
+-- generated: f856064a4856
 NS.RegisterNamedMob(72364, {
     name = "Gorg'ak the Lava Guzzler",
     subtitle = "Goren",
@@ -5076,7 +4985,6 @@ NS.RegisterNamedMob(72364, {
         { "Status", "Killable" },
     },
     summary = [=[Gorg'ak the Lava Guzzler is a goren located in Magnarok in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acidic Spittle",
@@ -5121,7 +5029,7 @@ NS.RegisterNamedMob(72364, {
 -- === END: 72364 ===
 
 -- === ENTRY: 74105 ===
--- generated: d0bb42f3e680
+-- generated: ca24a160077c
 NS.RegisterNamedMob(74105, {
     name = "Gorr'thog",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -5138,7 +5046,6 @@ NS.RegisterNamedMob(74105, {
     summary = [=[
         Gorr'thog is an ogre, known as the Lord of Bladespire Citadel, who leads the alternate Bladespire clan. He can be found at the Bladespire Throne inside Bladespire Citadel in Frostfire Ridge. During the Frostwolf clan's attack on Bladespire Citadel, alternate Ga'nar rushes off to face him alone, but is confronted by his guards, leaving it up to adventurers to kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151139,
@@ -5174,7 +5081,7 @@ NS.RegisterNamedMob(74105, {
 -- === END: 74105 ===
 
 -- === ENTRY: 73643 ===
--- generated: 3cd29e10e373
+-- generated: 7fa9d8700536
 NS.RegisterNamedMob(73643, {
     name = "Grimfrost Dunescout",
     subtitle = "Ogre · Grimfrost clan, alternate Gorian Empire",
@@ -5189,7 +5096,6 @@ NS.RegisterNamedMob(73643, {
         { "Status", "Killable" },
     },
     summary = [=[Grimfrost Dunescouts are ogres located in Icewind Drifts in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162127,
@@ -5229,7 +5135,7 @@ NS.RegisterNamedMob(73643, {
 -- === END: 73643 ===
 
 -- === ENTRY: 85997 ===
--- generated: 082da8272344
+-- generated: 13e57d61df1c
 NS.RegisterNamedMob(85997, {
     name = "Grom'kar Footsoldier (Frostfire Ridge)",
     subtitle = "Orc · Grom'kar",
@@ -5244,7 +5150,6 @@ NS.RegisterNamedMob(85997, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Footsoldiers are orcs located in Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -5262,7 +5167,7 @@ NS.RegisterNamedMob(85997, {
 -- === END: 85997 ===
 
 -- === ENTRY: 50992 ===
--- generated: c4b6deb803ab
+-- generated: 933c7d3b561c
 NS.RegisterNamedMob(50992, {
     name = "Gorok",
     subtitle = "Boar",
@@ -5283,7 +5188,6 @@ NS.RegisterNamedMob(50992, {
         - Northeast of Colossal's Fall
         - South of Grom'gar
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152573,
@@ -5364,7 +5268,7 @@ NS.RegisterNamedMob("gromkar_grunt", {
 -- === END: gromkar_grunt ===
 
 -- === ENTRY: 77944 ===
--- generated: c3b4ab1eacbf
+-- generated: 69b2684971e7
 NS.RegisterNamedMob(77944, {
     name = "Grom'kar Shocktrooper",
     subtitle = "Orc · Grom'kar, alternate Burning Blade clan",
@@ -5379,7 +5283,6 @@ NS.RegisterNamedMob(77944, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Shocktroopers are orcs located in the Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176281,
@@ -5407,7 +5310,7 @@ NS.RegisterNamedMob(77944, {
 -- === END: 77944 ===
 
 -- === ENTRY: 86595 ===
--- generated: 5864aa3d40ec
+-- generated: 8f8eaec47ea8
 NS.RegisterNamedMob(86595, {
     name = "Gronnling Rider",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -5422,7 +5325,6 @@ NS.RegisterNamedMob(86595, {
         { "Status", "Killable" },
     },
     summary = [=[Gronnling Riders are orcs located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152514,
@@ -5460,7 +5362,7 @@ NS.RegisterNamedMob(86595, {
 -- === END: 86595 ===
 
 -- === ENTRY: 77940 ===
--- generated: d2eff1ba8b07
+-- generated: 6f4f67394d9f
 NS.RegisterNamedMob(77940, {
     name = "Grom'kar Enforcer",
     subtitle = "Orc · Grom'kar",
@@ -5475,7 +5377,6 @@ NS.RegisterNamedMob(77940, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Enforcers are orcs located in Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168999,
@@ -5500,7 +5401,7 @@ NS.RegisterNamedMob(77940, {
 -- === END: 77940 ===
 
 -- === ENTRY: 77945 ===
--- generated: ba50d3086394
+-- generated: 09ba535370b7
 NS.RegisterNamedMob(77945, {
     name = "Grom'kar Warforger",
     subtitle = "Orc · Grom'kar",
@@ -5517,7 +5418,6 @@ NS.RegisterNamedMob(77945, {
     summary = [=[
         Grom'kar Warforgers are orcs located in the Iron Siegeworks in Frostfire Ridge. They can be seen working on siege machines and anvils.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176287,
@@ -5597,7 +5497,7 @@ NS.RegisterNamedMob(77300, {
 -- === END: 77300 ===
 
 -- === ENTRY: 78210 ===
--- generated: 60ae757a5cdd
+-- generated: d6175da44f05
 NS.RegisterNamedMob(78210, {
     name = "Grom'kar Pulverizer",
     subtitle = "Siegemaker · Grom'kar",
@@ -5614,7 +5514,6 @@ NS.RegisterNamedMob(78210, {
     summary = [=[
         Grom'kar Pulverizers are siegemakers located in Iron Siegeworks in Frostfire Ridge. They are piloted by Iron Machinists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155263,
@@ -5663,7 +5562,7 @@ NS.RegisterNamedMob(78210, {
 -- === END: 78210 ===
 
 -- === ENTRY: 72955 ===
--- generated: 3268f4a8c939
+-- generated: 4d5df293902f
 NS.RegisterNamedMob(72955, {
     name = "Grimfrost Drudge",
     subtitle = "Ogre · Grimfrost clan",
@@ -5681,7 +5580,6 @@ NS.RegisterNamedMob(72955, {
     summary = [=[
         Grimfrost Drudges are ogres of the Grimfrost clan found at Grimfrost Hill as mobs or at the Pit of the Devourer as part of the Borrok the Devourer encounter in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162127,
@@ -5732,7 +5630,7 @@ NS.RegisterNamedMob(72955, {
 -- === END: 72955 ===
 
 -- === ENTRY: 78231 ===
--- generated: 8a17c66b1596
+-- generated: 380ce9346590
 NS.RegisterNamedMob(78231, {
     name = "Grom'kar Crippler",
     subtitle = "Dire orc · Grom'kar",
@@ -5749,7 +5647,6 @@ NS.RegisterNamedMob(78231, {
     summary = [=[
         Grom'kar Cripplers are dire orcs located in the Iron Siegeworks in Frostfire Ridge. Several of them are locked in cages.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176599,
@@ -5772,7 +5669,7 @@ NS.RegisterNamedMob(78231, {
 -- === END: 78231 ===
 
 -- === ENTRY: 72987 ===
--- generated: e23fc81620cf
+-- generated: a5389d49c75b
 NS.RegisterNamedMob(72987, {
     name = "Grimfrost Lavaslinger",
     subtitle = "Ogre · Grimfrost clan",
@@ -5787,7 +5684,6 @@ NS.RegisterNamedMob(72987, {
         { "Status", "Killable" },
     },
     summary = [=[Grimfrost Lavaslingers are ogres located at Grimfrost Hill in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147117,
@@ -5841,7 +5737,7 @@ NS.RegisterNamedMob(72987, {
 -- === END: 72987 ===
 
 -- === ENTRY: gromkar_deadeye ===
--- generated: b7c0e6b4c2cb
+-- generated: ace38bbc9620
 NS.RegisterNamedMob("gromkar_deadeye", {
     name = "Grom'kar Deadeye",
     subtitle = "Orc · Grom'kar, Iron Horde",
@@ -5858,7 +5754,6 @@ NS.RegisterNamedMob("gromkar_deadeye", {
     summary = [=[
         Grom'kar Deadeyes are orcs found in the Iron Siegeworks in Frostfire Ridge. Some of them shoot at a Ironwing Flamespitter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172771,
@@ -5919,7 +5814,7 @@ NS.RegisterNamedMob("gromkar_deadeye", {
 -- === END: gromkar_deadeye ===
 
 -- === ENTRY: 76891 ===
--- generated: fe50c3189dfe
+-- generated: 389c93583c28
 NS.RegisterNamedMob(76891, {
     name = "Ice Spider",
     subtitle = "Crystal spider",
@@ -5933,7 +5828,6 @@ NS.RegisterNamedMob(76891, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Spiders are crystal spiders located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161816,
@@ -5961,7 +5855,7 @@ NS.RegisterNamedMob(76891, {
 -- === END: 76891 ===
 
 -- === ENTRY: 80190 ===
--- generated: e0c8640cab43
+-- generated: 0defbba1d9e4
 NS.RegisterNamedMob(80190, {
     name = "Gruuk",
     subtitle = "Gronnling",
@@ -5977,7 +5871,6 @@ NS.RegisterNamedMob(80190, {
     summary = [=[
         Gruuk is a rare gronnling found on the east side of Frostwall before Horde players construct their garrison.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161781,
@@ -5998,7 +5891,7 @@ NS.RegisterNamedMob(80190, {
 -- === END: 80190 ===
 
 -- === ENTRY: 70863 ===
--- generated: e2bbd685f9de
+-- generated: d7760f1ee654
 NS.RegisterNamedMob(70863, {
     name = "Grulloc (alternate universe)",
     subtitle = "Gronn · alternate Thunderlord clan (unwillingly), Iron Horde (unwillingly)",
@@ -6015,7 +5908,6 @@ NS.RegisterNamedMob(70863, {
     summary = [=[
         The gronn Grulloc is one of the sons of Gruul. He was captured by Hatock the Gronnmaster and the alternate Thunderlord clan. Hatock releases him when alternate Ga'nar and the Frostwolf clan come to kill him, and with a leaping strike, Ga'nar blinds the massive gronn, leaving him to do little more than swing and stomp wildly in hopes of hitting something.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blind Strike 15 yd range",
@@ -6038,7 +5930,7 @@ NS.RegisterNamedMob(70863, {
 -- === END: 70863 ===
 
 -- === ENTRY: 75723 ===
--- generated: 6095f8322c42
+-- generated: 3aab9309533a
 NS.RegisterNamedMob(75723, {
     name = "Gronnstalker's Trophy",
     subtitle = "Banner · alternate Thunderlord clan, Iron Horde",
@@ -6055,7 +5947,6 @@ NS.RegisterNamedMob(75723, {
     summary = [=[
         Gronnstalker's Trophies are banners summoned by Gronnling Riders, Thunderlord Gronnstalkers, Hatock the Gronnmaster, and Gronnstalker Korhol in Frostfire Ridge and Frostwall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152513,
@@ -6069,7 +5960,7 @@ NS.RegisterNamedMob(75723, {
 -- === END: 75723 ===
 
 -- === ENTRY: 74707 ===
--- generated: a400f225dc79
+-- generated: bae01bb3c52d
 NS.RegisterNamedMob(74707, {
     name = "Gullok",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -6084,7 +5975,6 @@ NS.RegisterNamedMob(74707, {
         { "Status", "Killable" },
     },
     summary = [=[Gullok is an ogre located at the Circle of Blood in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147103,
@@ -6281,7 +6171,7 @@ NS.RegisterNamedMob("guldan_alternate_universe", {
 -- === END: guldan_alternate_universe ===
 
 -- === ENTRY: 71716 ===
--- generated: e68934ffe8d0
+-- generated: fe7a7b47ed03
 NS.RegisterNamedMob(71716, {
     name = "Grotan the Herald",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -6298,7 +6188,6 @@ NS.RegisterNamedMob(71716, {
     summary = [=[
         Grotan the Herald is a son of the alternate Fenris Wolfbrother located in Daggermaw Ravine in Frostfire Ridge. He is killed on orders of Ga'nar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144092,
@@ -6356,7 +6245,7 @@ NS.RegisterNamedMob(84376, {
 -- === END: 84376 ===
 
 -- === ENTRY: 78448 ===
--- generated: 65800d78988d
+-- generated: 3a59dac43056
 NS.RegisterNamedMob(78448, {
     name = "Ice Lurker",
     subtitle = "Rockworm",
@@ -6370,7 +6259,6 @@ NS.RegisterNamedMob(78448, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Lurkers are rockworms located in the Cracking Plains in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144031,
@@ -6400,7 +6288,7 @@ NS.RegisterNamedMob(78448, {
 -- === END: 78448 ===
 
 -- === ENTRY: 80312 ===
--- generated: baa9cdd9ec45
+-- generated: 8937d61329e6
 NS.RegisterNamedMob(80312, {
     name = "Grutush the Pillager",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -6415,7 +6303,6 @@ NS.RegisterNamedMob(80312, {
         { "Status", "Killable" },
     },
     summary = [=[Grutush the Pillager is an ogre located at the Burning Glacier in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162111,
@@ -6461,7 +6348,7 @@ NS.RegisterNamedMob(96449, {
 -- === END: 96449 ===
 
 -- === ENTRY: 76846 ===
--- generated: a6bc76e51c30
+-- generated: fa112e683f02
 NS.RegisterNamedMob(76846, {
     name = "Gutsmash the Destroyer",
     subtitle = "Ogre",
@@ -6475,7 +6362,6 @@ NS.RegisterNamedMob(76846, {
         { "Status", "Killable" },
     },
     summary = [=[Gutsmash the Destroyer is an ogre located atop a tower in Frostboar Drifts in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162127,
@@ -6505,7 +6391,7 @@ NS.RegisterNamedMob(76846, {
 -- === END: 76846 ===
 
 -- === ENTRY: 78230 ===
--- generated: 11b6c9c6a2ee
+-- generated: a3aceba2534d
 NS.RegisterNamedMob(78230, {
     name = "Grosh the Mighty",
     subtitle = "Ogron",
@@ -6521,7 +6407,6 @@ NS.RegisterNamedMob(78230, {
     summary = [=[
         Grosh the Mighty is an ogron that makes it home in the Iceblister Den within Frostfire Ridge. Due to having a big stash of pillaged hides and leathers that would be beneficial to the forces at Frostwall, Horde commanders are tasked with killing Grosh and stealing said supplies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165934,
@@ -6551,7 +6436,7 @@ NS.RegisterNamedMob(78230, {
 -- === END: 78230 ===
 
 -- === ENTRY: 80167 ===
--- generated: 7c3573075cf0
+-- generated: 2c3da34d1203
 NS.RegisterNamedMob(80167, {
     name = "Groog",
     subtitle = "Ogron",
@@ -6565,7 +6450,6 @@ NS.RegisterNamedMob(80167, {
         { "Status", "Killable" },
     },
     summary = [=[Groog is an ogron located in the Raider's Hideout in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165907,
@@ -6600,7 +6484,7 @@ NS.RegisterNamedMob(80167, {
 -- === END: 80167 ===
 
 -- === ENTRY: 96448 ===
--- generated: 36f6492513bf
+-- generated: 3c9944baf059
 NS.RegisterNamedMob(96448, {
     name = "Grumpus",
     subtitle = "Yeti",
@@ -6616,7 +6500,6 @@ NS.RegisterNamedMob(96448, {
     summary = [=[
         Grumpus is a giant yeti that appears north of Grulloc's Grotto in Frostfire Ridge during the Feast of Winter Veil. One of alternate Draenor's oldest stories is the legend of Grumpus, a mean-spirited brute that would come at night in the dead of winter, kidnap misbehaving children, and bring them back to his lair, where he would present them with awful toys and use their tears to spawn his minions, the grumplings. No one quite knows when the legend of Grumpus began, but what's for certain is that he is no mere legend. Every Winter Veil, Almie and Pizzle in Lunarfall and Frostwall, respectively, asks adventurers to kill Grumpus, rescue the draenei children he's kidnapped, and destroy the Unusual Gifts with which he plans to break the spirits of children everywhere.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spirit Crush",
@@ -6633,7 +6516,7 @@ NS.RegisterNamedMob(96448, {
 -- === END: 96448 ===
 
 -- === ENTRY: 78214 ===
--- generated: fbbf11386036
+-- generated: d5ba58c98fb0
 NS.RegisterNamedMob(78214, {
     name = "Ice Fury",
     subtitle = "Named Creature",
@@ -6645,7 +6528,6 @@ NS.RegisterNamedMob(78214, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Furies are furies located in Cracking Plains in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165416,
@@ -6668,7 +6550,7 @@ NS.RegisterNamedMob(78214, {
 -- === END: 78214 ===
 
 -- === ENTRY: 87348 ===
--- generated: 3e16b1c43460
+-- generated: d58894a09480
 NS.RegisterNamedMob(87348, {
     name = "Hoarfrost",
     subtitle = "Ice fury",
@@ -6684,7 +6566,6 @@ NS.RegisterNamedMob(87348, {
     summary = [=[
         Hoarfrost is a rare ice fury located at the Magnarok in Frostfire Ridge. The elemental is surrounded by numerous Mind-Frozen Rockbiters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177573,
@@ -6706,7 +6587,7 @@ NS.RegisterNamedMob(87348, {
 -- === END: 87348 ===
 
 -- === ENTRY: 77105 ===
--- generated: 09830ab5c1e5
+-- generated: 3b02dcb913ac
 NS.RegisterNamedMob(77105, {
     name = "Gutgore",
     subtitle = "Boar · Iron Horde, alternate Thunderlord clan",
@@ -6721,7 +6602,6 @@ NS.RegisterNamedMob(77105, {
         { "Status", "Killable" },
     },
     summary = [=[Gutgore is a boar located in Agurak's Fall in Frostfire Ridge. Its master is General Vul'gath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -6753,7 +6633,7 @@ NS.RegisterNamedMob(77105, {
 -- === END: 77105 ===
 
 -- === ENTRY: 80235 ===
--- generated: 415dc4d71763
+-- generated: 8a2237c8a6c4
 NS.RegisterNamedMob(80235, {
     name = "Gurun",
     subtitle = "Gronnling",
@@ -6767,7 +6647,6 @@ NS.RegisterNamedMob(80235, {
         { "Status", "Killable" },
     },
     summary = [=[Gurun is a gronnling located at Gurun's Banquet in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161781,
@@ -6785,7 +6664,7 @@ NS.RegisterNamedMob(80235, {
 -- === END: 80235 ===
 
 -- === ENTRY: 74006 ===
--- generated: 42ea97e1eb68
+-- generated: 9c109f3a990b
 NS.RegisterNamedMob(74006, {
     name = "Hatock the Gronnmaster",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -6802,7 +6681,6 @@ NS.RegisterNamedMob(74006, {
     summary = [=[
         Hatock the Gronnmaster is the eldest son of the alternate Fenris Wolfbrother, and one of the greatest hunters the Thunderlords have ever fielded. He was there when his father murdered alternate Garad and left alternate Ga'nar for dead. He has captured alternate Grulloc, a son of Gruul. Ga'nar wanted him dead, what became a reality after the gronn was killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -6862,7 +6740,7 @@ NS.RegisterNamedMob(88441, {
 -- === END: 88441 ===
 
 -- === ENTRY: 77100 ===
--- generated: a96337869c37
+-- generated: f7b6429347d8
 NS.RegisterNamedMob(77100, {
     name = "Iron Engineer (Frostfire Ridge)",
     subtitle = "Orc · Iron Horde",
@@ -6879,7 +6757,6 @@ NS.RegisterNamedMob(77100, {
     summary = [=[
         Iron Engineers are orcs located in the Bones of Agurak in Frostfire Ridge. They can be seen tending to war machines or crates, and some are wounded.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -6918,7 +6795,7 @@ NS.RegisterNamedMob(80192, {
 -- === END: 80192 ===
 
 -- === ENTRY: 72297 ===
--- generated: 1c599ceab894
+-- generated: 9869d8531079
 NS.RegisterNamedMob(72297, {
     name = "Icejaw Rockbiter",
     subtitle = "Goren",
@@ -6934,7 +6811,6 @@ NS.RegisterNamedMob(72297, {
     summary = [=[
         Icejaw Rockbiters are goren located at Magnarok in Frostfire Ridge. During Eaters of the Elements, they are also encountered at the Cracking Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -6965,7 +6841,7 @@ NS.RegisterNamedMob(72297, {
 -- === END: 72297 ===
 
 -- === ENTRY: 78919 ===
--- generated: a06ffb989191
+-- generated: fab57f1416e2
 NS.RegisterNamedMob(78919, {
     name = "Icehoof Cow",
     subtitle = "Clefthoof",
@@ -6980,7 +6856,6 @@ NS.RegisterNamedMob(78919, {
         { "Status", "Killable" },
     },
     summary = [=[Icehoof Cows are clefthooves located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158341,
@@ -7004,7 +6879,7 @@ NS.RegisterNamedMob(78919, {
 -- === END: 78919 ===
 
 -- === ENTRY: 80321 ===
--- generated: 54b5e2ba0d06
+-- generated: 181b9fdf08f2
 NS.RegisterNamedMob(80321, {
     name = "Icemaw Matriarch",
     subtitle = "Rylak",
@@ -7019,7 +6894,6 @@ NS.RegisterNamedMob(80321, {
         { "Status", "Killable" },
     },
     summary = [=[Icemaw Matriarchs are rylaks located in Stonefang Ridge in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161896,
@@ -7042,7 +6916,7 @@ NS.RegisterNamedMob(80321, {
 -- === END: 80321 ===
 
 -- === ENTRY: 78039 ===
--- generated: ebef5f034eb1
+-- generated: 24f3a7f721ee
 NS.RegisterNamedMob(78039, {
     name = "Iron Crag-Leaper",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -7058,7 +6932,6 @@ NS.RegisterNamedMob(78039, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Crag-Leapers are orcs located in the Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147580,
@@ -7089,7 +6962,7 @@ NS.RegisterNamedMob(78039, {
 -- === END: 78039 ===
 
 -- === ENTRY: 80782 ===
--- generated: de91571df692
+-- generated: 029602a361c7
 NS.RegisterNamedMob(80782, {
     name = "Icespine Stinger",
     subtitle = "Ravager",
@@ -7103,7 +6976,6 @@ NS.RegisterNamedMob(80782, {
         { "Status", "Killable" },
     },
     summary = [=[Icespine Stingers are ravagers found in Shivering Trench in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162930,
@@ -7121,7 +6993,7 @@ NS.RegisterNamedMob(80782, {
 -- === END: 80782 ===
 
 -- === ENTRY: 75421 ===
--- generated: 3198132ff5d6
+-- generated: 6bbdff9d8264
 NS.RegisterNamedMob(75421, {
     name = "Icebrood Pup",
     subtitle = "Basilisk",
@@ -7138,7 +7010,6 @@ NS.RegisterNamedMob(75421, {
     summary = [=[
         Icebrood Pups are basilisks located in the Daggermaw Ravine in Frostfire Ridge. They can be found feeding on the Canyon Icemother. They also hatch from Icemother Eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152041,
@@ -7152,7 +7023,7 @@ NS.RegisterNamedMob(75421, {
 -- === END: 75421 ===
 
 -- === ENTRY: 87346 ===
--- generated: c5d2d654cda5
+-- generated: cdf73831e1c9
 NS.RegisterNamedMob(87346, {
     name = "Icecrag Mountainbreaker",
     subtitle = "Gronn",
@@ -7166,7 +7037,6 @@ NS.RegisterNamedMob(87346, {
         { "Status", "Killable" },
     },
     summary = [=[Icecrag Mountainbreakers are gronn located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172781,
@@ -7189,7 +7059,7 @@ NS.RegisterNamedMob(87346, {
 -- === END: 87346 ===
 
 -- === ENTRY: 72251 ===
--- generated: aeae3d012e01
+-- generated: 2dd3dc91f949
 NS.RegisterNamedMob(72251, {
     name = "Icewing Rylak",
     subtitle = "Rylak",
@@ -7208,7 +7078,6 @@ NS.RegisterNamedMob(72251, {
 
         Several of them are being eaten by Engorged Ice Lurkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150102,
@@ -7229,7 +7098,7 @@ NS.RegisterNamedMob(72251, {
 -- === END: 72251 ===
 
 -- === ENTRY: 78226 ===
--- generated: 779c80ae8652
+-- generated: fe3a0608321e
 NS.RegisterNamedMob(78226, {
     name = "Iron Gladiator",
     subtitle = "Orc · Iron Horde",
@@ -7244,7 +7113,6 @@ NS.RegisterNamedMob(78226, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Gladiators are orcs located in the Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -7268,7 +7136,7 @@ NS.RegisterNamedMob(78226, {
 -- === END: 78226 ===
 
 -- === ENTRY: 78920 ===
--- generated: 985ed00263d1
+-- generated: 2625562650c2
 NS.RegisterNamedMob(78920, {
     name = "Icehoof Bull",
     subtitle = "Clefthoof",
@@ -7282,7 +7150,6 @@ NS.RegisterNamedMob(78920, {
         { "Status", "Killable" },
     },
     summary = [=[Icehoof Bulls are clefthooves located throughout Frostfire Ridge on alternate Draenor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158141,
@@ -7316,7 +7183,7 @@ NS.RegisterNamedMob(78920, {
 -- === END: 78920 ===
 
 -- === ENTRY: icehoof_calf ===
--- generated: a7ba5b6ee029
+-- generated: 68eb498c838a
 NS.RegisterNamedMob("icehoof_calf", {
     name = "Icehoof Calf",
     subtitle = "Clefthoof",
@@ -7329,7 +7196,6 @@ NS.RegisterNamedMob("icehoof_calf", {
         { "Location", "Frostfire Ridge" },
     },
     summary = [=[Icehoof Calves are clefthooves located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fear",
@@ -7350,7 +7216,7 @@ NS.RegisterNamedMob("icehoof_calf", {
 -- === END: icehoof_calf ===
 
 -- === ENTRY: 80779 ===
--- generated: 834dd6f28c21
+-- generated: 5f5e05c830aa
 NS.RegisterNamedMob(80779, {
     name = "Icespine Ravager",
     subtitle = "Ravager",
@@ -7364,7 +7230,6 @@ NS.RegisterNamedMob(80779, {
         { "Status", "Killable" },
     },
     summary = [=[Icespine Ravagers are ravagers located at Frostwall in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162951,
@@ -7385,7 +7250,7 @@ NS.RegisterNamedMob(80779, {
 -- === END: 80779 ===
 
 -- === ENTRY: 85822 ===
--- generated: f421f7cfd329
+-- generated: adb10b4a010d
 NS.RegisterNamedMob(85822, {
     name = "Iron Cannoneer (Frostfire Ridge)",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -7403,7 +7268,6 @@ NS.RegisterNamedMob(85822, {
     summary = [=[
         Iron Cannoneers are orcs located at an Iron Horde camp on the border between Grom'gar and Southwind Cliffs in Frostfire Ridge. Some are operaing Iron Siege Cannons, targeting Gentle Clefthooves as per the instructions from the Iron Siegecaller.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -7441,7 +7305,7 @@ NS.RegisterNamedMob(85822, {
 -- === END: 85822 ===
 
 -- === ENTRY: 76629 ===
--- generated: 252969454bb9
+-- generated: 8c53d3bba37d
 NS.RegisterNamedMob(76629, {
     name = "Iron Clusterpult",
     subtitle = "Siegemaker",
@@ -7454,7 +7318,6 @@ NS.RegisterNamedMob(76629, {
         { "Location", "Frostfire Ridge" },
     },
     summary = [=[Iron Clusterpult is a siegemaker located in Frostfire Ridge during the Battle of Thunder Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Clusterpult Shot",
@@ -7481,7 +7344,7 @@ NS.RegisterNamedMob(76629, {
 -- === END: 76629 ===
 
 -- === ENTRY: 89827 ===
--- generated: 4495fdd7d8e4
+-- generated: cfd8a78407b3
 NS.RegisterNamedMob(89827, {
     name = "Hivelord Ik'rix",
     subtitle = "Ravager",
@@ -7496,7 +7359,6 @@ NS.RegisterNamedMob(89827, {
         { "Status", "Killable" },
     },
     summary = [=[Hivelord Ik'rix is a ravager located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179717,
@@ -7518,7 +7380,7 @@ NS.RegisterNamedMob(89827, {
 -- === END: 89827 ===
 
 -- === ENTRY: 78223 ===
--- generated: 1f09d51530de
+-- generated: d22fecb05c1c
 NS.RegisterNamedMob(78223, {
     name = "Iron Berserker",
     subtitle = "Orc · Iron Horde",
@@ -7533,7 +7395,6 @@ NS.RegisterNamedMob(78223, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Berserkers are orcs located in the Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157843,
@@ -7573,7 +7434,7 @@ NS.RegisterNamedMob(89837, {
 -- === END: 89837 ===
 
 -- === ENTRY: 77939 ===
--- generated: 8f158cc2760e
+-- generated: 575371d44fad
 NS.RegisterNamedMob(77939, {
     name = "Iron Talon",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -7589,7 +7450,6 @@ NS.RegisterNamedMob(77939, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Talons are orcs located in the Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -7630,7 +7490,7 @@ NS.RegisterNamedMob(77939, {
 -- === END: 77939 ===
 
 -- === ENTRY: 74700 ===
--- generated: 4bf346b1d69a
+-- generated: f98a1f991b16
 NS.RegisterNamedMob(74700, {
     name = "Gronnstalker Korhol",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -7645,7 +7505,6 @@ NS.RegisterNamedMob(74700, {
         { "Status", "Killable" },
     },
     summary = [=[Gronnstalker Korhol is an orc attacking Wor'gol in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -7689,7 +7548,7 @@ NS.RegisterNamedMob(74700, {
 -- === END: 74700 ===
 
 -- === ENTRY: 87600 ===
--- generated: d073557f1eb2
+-- generated: acdbb5d18af4
 NS.RegisterNamedMob(87600, {
     name = "Jaluk the Pacifist",
     subtitle = "Orc · Iron Horde",
@@ -7704,7 +7563,6 @@ NS.RegisterNamedMob(87600, {
         { "Status", "Killable" },
     },
     summary = [=[Jaluk the Pacifist is an orc located at the Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176869,
@@ -7788,7 +7646,7 @@ NS.RegisterNamedMob(77147, {
 -- === END: 77147 ===
 
 -- === ENTRY: 79678 ===
--- generated: 95fde478c93d
+-- generated: 756ef2a0a0f7
 NS.RegisterNamedMob(79678, {
     name = "Jehil the Climber",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -7805,7 +7663,6 @@ NS.RegisterNamedMob(79678, {
     summary = [=[
         Jehil the Climber is found at atop Grombolash's skeleton in Colossal's Fall in Frostfire Ridge. To get to him, run up to Sky-Singer Strag's platform and turn around, jumping off the platform to the bones to the northwest. Run up the backbone, jumping on to the leather tarp, then jump back to get on to the first rib. Jump over the first rope, then before trying to jump over the second, turn left to find Jehil asleep on the shoulder bone, so jump over to him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Warleader's Signal",
@@ -7874,7 +7731,7 @@ NS.RegisterNamedMob(85820, {
 -- === END: 85820 ===
 
 -- === ENTRY: 86373 ===
--- generated: fbe7e5eb08fb
+-- generated: 08b95d0452bc
 NS.RegisterNamedMob(86373, {
     name = "Ironwing Flamespitter",
     subtitle = "Rylak",
@@ -7893,7 +7750,6 @@ NS.RegisterNamedMob(86373, {
 
         They also appear at the Iron Docks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174792,
@@ -7925,7 +7781,7 @@ NS.RegisterNamedMob(86373, {
 -- === END: 86373 ===
 
 -- === ENTRY: 74414 ===
--- generated: 29b27cee6fd3
+-- generated: f1eab61673a7
 NS.RegisterNamedMob(74414, {
     name = "Juvenile Bonestripper",
     subtitle = "Vulture",
@@ -7939,7 +7795,6 @@ NS.RegisterNamedMob(74414, {
         { "Status", "Killable" },
     },
     summary = [=[Juvenile Bonestrippers are vultures flying around Roknor in Boneslag in Frostfire Ridge]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162295,
@@ -7964,7 +7819,7 @@ NS.RegisterNamedMob(74414, {
 -- === END: 74414 ===
 
 -- === ENTRY: 78040 ===
--- generated: 2bf68ba830c4
+-- generated: 7019b8f31432
 NS.RegisterNamedMob(78040, {
     name = "Kruk Ironjaw",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -7979,7 +7834,6 @@ NS.RegisterNamedMob(78040, {
         { "Status", "Killable" },
     },
     summary = [=[Kruk Ironjaw is an orc located at the Iron Siegeworks in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149212,
@@ -7997,7 +7851,7 @@ NS.RegisterNamedMob(78040, {
 -- === END: 78040 ===
 
 -- === ENTRY: 72360 ===
--- generated: 206a5d3c66b9
+-- generated: 26e299ad0fb3
 NS.RegisterNamedMob(72360, {
     name = "Kron'akan Scavenger",
     subtitle = "Goren",
@@ -8011,7 +7865,6 @@ NS.RegisterNamedMob(72360, {
         { "Status", "Killable" },
     },
     summary = [=[Kron'akan Scavengers are goren located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -8035,7 +7888,7 @@ NS.RegisterNamedMob(72360, {
 -- === END: 72360 ===
 
 -- === ENTRY: 74614 ===
--- generated: 2dd7c17332ce
+-- generated: 8daa0009fe88
 NS.RegisterNamedMob(74614, {
     name = "Kram'ak",
     subtitle = "Goren · Breakers",
@@ -8050,7 +7903,6 @@ NS.RegisterNamedMob(74614, {
         { "Status", "Killable" },
     },
     summary = [=[Kram'ak is a goren located in the Melted Burrow in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -8098,7 +7950,7 @@ NS.RegisterNamedMob(82616, {
 -- === END: 82616 ===
 
 -- === ENTRY: iron_grunt ===
--- generated: fd21ce22280b
+-- generated: 2751fc5fe13e
 NS.RegisterNamedMob("iron_grunt", {
     name = "Iron Grunt",
     subtitle = "Orc · Iron Horde",
@@ -8115,7 +7967,6 @@ NS.RegisterNamedMob("iron_grunt", {
     summary = [=[
         Iron Grunts are orcs located in various parts of alternate Draenor. They participated in the Assault on the Dark Portal, Karabor attack, Highmaul fights, and also attacked Lunarfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Hardened",
@@ -8229,7 +8080,7 @@ NS.RegisterNamedMob("iron_grunt", {
 -- === END: iron_grunt ===
 
 -- === ENTRY: 86108 ===
--- generated: 69ee25918ba2
+-- generated: 70fa931bf9e5
 NS.RegisterNamedMob(86108, {
     name = "Iron Siegecaller",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -8246,7 +8097,6 @@ NS.RegisterNamedMob(86108, {
     summary = [=[
         Iron Siegecaller is an orc located in Grom'gar in Frostfire Ridge. They are shouting the directions of Gentle Clefthooves for Iron Cannoneers to shot them with Iron Siege Cannons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159329,
@@ -8314,7 +8164,7 @@ NS.RegisterNamedMob(84374, {
 -- === END: 84374 ===
 
 -- === ENTRY: 78134 ===
--- generated: 747e5a9b14f5
+-- generated: 53fc05a12838
 NS.RegisterNamedMob(78134, {
     name = "Pathfinder Jalog",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -8337,7 +8187,6 @@ NS.RegisterNamedMob(78134, {
         - Huntmaster Kuang
         - Beastcarver Saramor
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157013,
@@ -8361,7 +8210,7 @@ NS.RegisterNamedMob(78134, {
 -- === END: 78134 ===
 
 -- === ENTRY: 78144 ===
--- generated: abfec6a74abe
+-- generated: 74fdd9a0ea07
 NS.RegisterNamedMob(78144, {
     name = "Giantslayer Kimla",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -8384,7 +8233,6 @@ NS.RegisterNamedMob(78144, {
         - Huntmaster Kuang
         - Beastcarver Saramor
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147630,
@@ -8408,7 +8256,7 @@ NS.RegisterNamedMob(78144, {
 -- === END: 78144 ===
 
 -- === ENTRY: 76509 ===
--- generated: 739dac6b4a8c
+-- generated: 540f808493ca
 NS.RegisterNamedMob(76509, {
     name = "Kram'akan Meltmaw",
     subtitle = "Goren · Breakers",
@@ -8423,7 +8271,6 @@ NS.RegisterNamedMob(76509, {
         { "Status", "Killable" },
     },
     summary = [=[Kram'akan Meltmaws are goren located in the Melted Burrow in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158288,
@@ -8483,7 +8330,7 @@ NS.RegisterNamedMob(72631, {
 -- === END: 72631 ===
 
 -- === ENTRY: 78151 ===
--- generated: 51b6c1d03f3d
+-- generated: fa359a19ce50
 NS.RegisterNamedMob(78151, {
     name = "Huntmaster Kuang",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -8506,7 +8353,6 @@ NS.RegisterNamedMob(78151, {
         - Giantslayer Kimla
         - Beastcarver Saramor
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31567,
@@ -8556,7 +8402,7 @@ NS.RegisterNamedMob(78151, {
 -- === END: 78151 ===
 
 -- === ENTRY: 87838 ===
--- generated: c1ab1954269b
+-- generated: a7ca8329076c
 NS.RegisterNamedMob(87838, {
     name = "Mind-Frozen Rockbiter",
     subtitle = "Goren",
@@ -8572,7 +8418,6 @@ NS.RegisterNamedMob(87838, {
     summary = [=[
         Mind-Frozen Rockbiters are goren located at Magnarok in Frostfire Ridge. They won't attack normally, but instead roll around the area near Hoarfrost, freezing anything they come into contact with.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175426,
@@ -8590,7 +8435,7 @@ NS.RegisterNamedMob(87838, {
 -- === END: 87838 ===
 
 -- === ENTRY: 79654 ===
--- generated: b15161e0f0ae
+-- generated: bc17961b96dd
 NS.RegisterNamedMob(79654, {
     name = "Lightning Nova Totem",
     subtitle = "Totem",
@@ -8606,7 +8451,6 @@ NS.RegisterNamedMob(79654, {
     summary = [=[
         Lightning Nova Totem is a totem summoned by Or'Nak in Blade's Edge Mountain in Frostfire Ridge and by Aggar Thunder-Reaver in Frostwall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160860,
@@ -8620,7 +8464,7 @@ NS.RegisterNamedMob(79654, {
 -- === END: 79654 ===
 
 -- === ENTRY: 76491 ===
--- generated: df27b3f119bd
+-- generated: 8913356b3206
 NS.RegisterNamedMob(76491, {
     name = "Maggoc (alternate universe)",
     subtitle = "Gronn",
@@ -8637,7 +8481,6 @@ NS.RegisterNamedMob(76491, {
     summary = [=[
         The gronn Maggoc is one of the sons of Gruul. He is captured by the alternate Thunderlord clan and killed during The Battle of Thunder Pass (quest). His body is then left in the Thunder Pass.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155230,
@@ -8660,7 +8503,7 @@ NS.RegisterNamedMob(76491, {
 -- === END: 76491 ===
 
 -- === ENTRY: 78791 ===
--- generated: 5843ac238f9b
+-- generated: e1c103ca7781
 NS.RegisterNamedMob(78791, {
     name = "Malevolent Breath",
     subtitle = "Unbound air elemental",
@@ -8676,7 +8519,6 @@ NS.RegisterNamedMob(78791, {
     summary = [=[
         Malevolent Breaths are unbound air elementals that are running rampant in the Forbidden Glacier, where they have frozen solid many orcs, frost wolves and clefthoof.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159356,
@@ -8722,7 +8564,7 @@ NS.RegisterNamedMob(88445, {
 -- === END: 88445 ===
 
 -- === ENTRY: 82614 ===
--- generated: 58222db3cb76
+-- generated: ec7d19214f9f
 NS.RegisterNamedMob(82614, {
     name = "Moltnoma",
     subtitle = "Fire fury",
@@ -8736,7 +8578,6 @@ NS.RegisterNamedMob(82614, {
         { "Status", "Killable" },
     },
     summary = [=[Moltnoma is a rare fire fury located at Stonefury Cliffs in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12470,
@@ -8768,7 +8609,7 @@ NS.RegisterNamedMob(82614, {
 -- === END: 82614 ===
 
 -- === ENTRY: 74668 ===
--- generated: f99e18d48dd1
+-- generated: 22bfcaa5e067
 NS.RegisterNamedMob(74668, {
     name = "Kron'akan Splinterback",
     subtitle = "Goren",
@@ -8782,7 +8623,6 @@ NS.RegisterNamedMob(74668, {
         { "Status", "Killable" },
     },
     summary = [=[Kron'akan Splinterbacks are goren located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -8806,7 +8646,7 @@ NS.RegisterNamedMob(74668, {
 -- === END: 74668 ===
 
 -- === ENTRY: 85185 ===
--- generated: 7f10550674fd
+-- generated: 03ceede14f90
 NS.RegisterNamedMob(85185, {
     name = "Massive Lava Slime",
     subtitle = "Ooze",
@@ -8820,7 +8660,6 @@ NS.RegisterNamedMob(85185, {
         { "Status", "Killable" },
     },
     summary = [=[Massive Lava Slimes are oozes located at the lava pool near the Circle of Blood in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170153,
@@ -8843,7 +8682,7 @@ NS.RegisterNamedMob(85185, {
 -- === END: 85185 ===
 
 -- === ENTRY: 88671 ===
--- generated: 7feb281b83d7
+-- generated: 3a8bea5be498
 NS.RegisterNamedMob(88671, {
     name = "Lashwind Gronnling",
     subtitle = "Gronnling",
@@ -8859,7 +8698,6 @@ NS.RegisterNamedMob(88671, {
     summary = [=[
         Lashwind Gronnlings are gronnlings located in Lashwind Cleft and near the Ruins of Ata'gar in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -8878,7 +8716,7 @@ NS.RegisterNamedMob(88671, {
 -- === END: 88671 ===
 
 -- === ENTRY: 78896 ===
--- generated: b6831d38a381
+-- generated: 6a96cacf3220
 NS.RegisterNamedMob(78896, {
     name = "Maggle",
     subtitle = "Pale",
@@ -8892,7 +8730,6 @@ NS.RegisterNamedMob(78896, {
         { "Status", "Killable" },
     },
     summary = [=[Maggle is a pale orc located inside the cave at the Snowfall Alcove in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160375,
@@ -8915,7 +8752,7 @@ NS.RegisterNamedMob(78896, {
 -- === END: 78896 ===
 
 -- === ENTRY: 77988 ===
--- generated: 09445018afca
+-- generated: 9c82d245e2ee
 NS.RegisterNamedMob(77988, {
     name = "Magma Elemental (Frostfire Ridge)",
     subtitle = "Unbound fire elemental",
@@ -8929,7 +8766,6 @@ NS.RegisterNamedMob(77988, {
         { "Status", "Killable" },
     },
     summary = [=[Magma Elementals are unbound fire elemental located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12470,
@@ -8966,7 +8802,7 @@ NS.RegisterNamedMob(77988, {
 -- === END: 77988 ===
 
 -- === ENTRY: 84506 ===
--- generated: e49217b3650f
+-- generated: 7093556557cb
 NS.RegisterNamedMob(84506, {
     name = "Kurgthuk the Merciless",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -8983,7 +8819,6 @@ NS.RegisterNamedMob(84506, {
     summary = [=[
         Kurgthuk the Merciless is a alternate Thunderlord clan orc found in the Colossal's Fall in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174467,
@@ -9044,7 +8879,7 @@ NS.RegisterNamedMob(89164, {
 -- === END: 89164 ===
 
 -- === ENTRY: 71669 ===
--- generated: 0ead1c013803
+-- generated: b15fe3a45368
 NS.RegisterNamedMob(71669, {
     name = "Kur'ak the Binder",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -9061,7 +8896,6 @@ NS.RegisterNamedMob(71669, {
     summary = [=[
         Kur'ak the Binder is a alternate Thunderlord clan orc found in Daggermaw Ravine in Frostfire Ridge. Occasionally, he goes to hammer on a Blacksmith's Anvil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -9094,7 +8928,7 @@ NS.RegisterNamedMob(71669, {
 -- === END: 71669 ===
 
 -- === ENTRY: 72329 ===
--- generated: 46cb2e1dc744
+-- generated: 7c4668077825
 NS.RegisterNamedMob(72329, {
     name = "Lavalisk",
     subtitle = "Basilisk",
@@ -9108,7 +8942,6 @@ NS.RegisterNamedMob(72329, {
         { "Status", "Killable" },
     },
     summary = [=[Lavalisks are basilisks located in the Boneslag in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159612,
@@ -9122,7 +8955,7 @@ NS.RegisterNamedMob(72329, {
 -- === END: 72329 ===
 
 -- === ENTRY: lava_slime ===
--- generated: 36396d5a6889
+-- generated: 7c5c7b829b59
 NS.RegisterNamedMob("lava_slime", {
     name = "Lava Slime",
     subtitle = "Ooze",
@@ -9136,7 +8969,6 @@ NS.RegisterNamedMob("lava_slime", {
         { "Status", "Killable" },
     },
     summary = [=[Lava Slimes are oozes located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170153,
@@ -9162,7 +8994,7 @@ NS.RegisterNamedMob("lava_slime", {
 -- === END: lava_slime ===
 
 -- === ENTRY: 71665 ===
--- generated: 2fc0f4893f0d
+-- generated: fc8c78b7f643
 NS.RegisterNamedMob(71665, {
     name = "Giant-Slayer Kul",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -9179,7 +9011,6 @@ NS.RegisterNamedMob(71665, {
     summary = [=[
         Giant-Slayer Kul is an orc located in the Coldsnap Bluffs in Frostfire Ridge, between Colossal's Fall and the level 100 ogre area at the northern end of the Cracking Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151786,
@@ -9279,7 +9110,7 @@ NS.RegisterNamedMob(84694, {
 -- === END: 84694 ===
 
 -- === ENTRY: 79562 ===
--- generated: d1898d39c26c
+-- generated: 11b2ca0656a0
 NS.RegisterNamedMob(79562, {
     name = "Pale Slasher",
     subtitle = "Pale",
@@ -9293,7 +9124,6 @@ NS.RegisterNamedMob(79562, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Slashers are pale orcs located in the Sleeper's Lair in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160522,
@@ -9323,7 +9153,7 @@ NS.RegisterNamedMob(79562, {
 -- === END: 79562 ===
 
 -- === ENTRY: 81001 ===
--- generated: 8fffd37da494
+-- generated: c0484b507518
 NS.RegisterNamedMob(81001, {
     name = "Nok-Karosh",
     subtitle = "Garn",
@@ -9339,7 +9169,6 @@ NS.RegisterNamedMob(81001, {
     summary = [=[
         Nok-Karosh is a massive garn who can be found in the Frostboar Drifts north of Wor'gol in Frostfire Ridge, surrounded by Garn Nighthowls. It has a 100% chance to drop the Garn Nighthowl mount.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162942,
@@ -9358,7 +9187,7 @@ NS.RegisterNamedMob(81001, {
 -- === END: 81001 ===
 
 -- === ENTRY: 76398 ===
--- generated: 1064b6986560
+-- generated: 2c887ce4373b
 NS.RegisterNamedMob(76398, {
     name = "Pack Beast",
     subtitle = "Clefthoof",
@@ -9376,7 +9205,6 @@ NS.RegisterNamedMob(76398, {
 
         Several corpses are found in Iceblister Den and Snowfall Alcove.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151357,
@@ -9390,7 +9218,7 @@ NS.RegisterNamedMob(76398, {
 -- === END: 76398 ===
 
 -- === ENTRY: 73320 ===
--- generated: b607f6d5b096
+-- generated: dff47de6b9aa
 NS.RegisterNamedMob(73320, {
     name = "Necrophyte",
     subtitle = "Orc · alternate Shadow Council",
@@ -9407,7 +9235,6 @@ NS.RegisterNamedMob(73320, {
     summary = [=[
         Necrophytes are orc warlocks of the alternate Shadow Council found at Icescar Boneyard in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14868,
@@ -9442,7 +9269,7 @@ NS.RegisterNamedMob(73320, {
 -- === END: 73320 ===
 
 -- === ENTRY: 79565 ===
--- generated: 5bd4e566592f
+-- generated: fe8903e3ea44
 NS.RegisterNamedMob(79565, {
     name = "Pale Stalker",
     subtitle = "Pale orc",
@@ -9457,7 +9284,6 @@ NS.RegisterNamedMob(79565, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Stalkers are pale orcs located in Sleeper's Lair in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160522,
@@ -9486,7 +9312,7 @@ NS.RegisterNamedMob(79565, {
 -- === END: 79565 ===
 
 -- === ENTRY: 78174 ===
--- generated: 7fcc9edf92e1
+-- generated: e89a59a166b6
 NS.RegisterNamedMob(78174, {
     name = "Nub the Torturer",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -9501,7 +9327,6 @@ NS.RegisterNamedMob(78174, {
         { "Status", "Killable" },
     },
     summary = [=[Nub the Torturer is an ogre located at the Stonefury Cliffs in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloody Maul",
@@ -9534,7 +9359,7 @@ NS.RegisterNamedMob(78174, {
 -- === END: 78174 ===
 
 -- === ENTRY: 73243 ===
--- generated: 0a5d9f8c9536
+-- generated: 2e3e86ec8dd6
 NS.RegisterNamedMob(73243, {
     name = "Ogzor the Necrothurge",
     subtitle = "Orc · alternate Shadow Council",
@@ -9551,7 +9376,6 @@ NS.RegisterNamedMob(73243, {
     summary = [=[
         Ogzor the Necrothurge is an orc located at the Icescar Boneyard in Frostfire Ridge. He has several Eyes of Ogzor and Ogzor's Bones minions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51287,
@@ -9593,7 +9417,7 @@ NS.RegisterNamedMob(73243, {
 -- === END: 73243 ===
 
 -- === ENTRY: 76894 ===
--- generated: 5930b013a63d
+-- generated: a963c7818ebf
 NS.RegisterNamedMob(76894, {
     name = "Pale Skinslicer",
     subtitle = "Pale",
@@ -9607,7 +9431,6 @@ NS.RegisterNamedMob(76894, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Skinslicers are pale orcs located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160522,
@@ -9636,7 +9459,7 @@ NS.RegisterNamedMob(76894, {
 -- === END: 76894 ===
 
 -- === ENTRY: 87351 ===
--- generated: 2d1e9b02be5a
+-- generated: f4788aa85728
 NS.RegisterNamedMob(87351, {
     name = "Mother of Goren",
     subtitle = "Goren · Breakers",
@@ -9651,7 +9474,6 @@ NS.RegisterNamedMob(87351, {
         { "Status", "Killable" },
     },
     summary = [=[Mother of Goren is a rare goren located at Magnarok in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Whirling Lava Breath",
@@ -9707,7 +9529,7 @@ NS.RegisterNamedMob(87622, {
 -- === END: 87622 ===
 
 -- === ENTRY: 81243 ===
--- generated: 282a388af2a8
+-- generated: 60cc0ea3a616
 NS.RegisterNamedMob(81243, {
     name = "Or'Nak",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -9724,7 +9546,6 @@ NS.RegisterNamedMob(81243, {
     summary = [=[
         Or'Nak is an orc located at Blade's Edge Mountain in Frostfire Ridge. She has a totem. When the alternate Thunderlord clan attacked Stonefang Outpost, Or'Nak killed Kadar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157534,
@@ -9752,7 +9573,7 @@ NS.RegisterNamedMob(81243, {
 -- === END: 81243 ===
 
 -- === ENTRY: 73397 ===
--- generated: 292513eccd83
+-- generated: 6fe49bd49a05
 NS.RegisterNamedMob(73397, {
     name = "Pale Frostbinder",
     subtitle = "Pale",
@@ -9769,7 +9590,6 @@ NS.RegisterNamedMob(73397, {
     summary = [=[
         Pale Frostbinders are pale orcs located in the Sleeper's Lair in Frostfire Ridge. A handful are surrounding Shui Halad.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160383,
@@ -9806,7 +9626,7 @@ NS.RegisterNamedMob(73397, {
 -- === END: 73397 ===
 
 -- === ENTRY: 80583 ===
--- generated: 61a1c35c8384
+-- generated: 9c49b53a4b9f
 NS.RegisterNamedMob(80583, {
     name = "Pale Gloomstalker",
     subtitle = "Pale orc",
@@ -9820,7 +9640,6 @@ NS.RegisterNamedMob(80583, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Gloomstalkers are pale orcs located in a cave in the Shivering Trench in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160364,
@@ -9844,7 +9663,7 @@ NS.RegisterNamedMob(80583, {
 -- === END: 80583 ===
 
 -- === ENTRY: 73255 ===
--- generated: 9f8a22a8afc5
+-- generated: e7574c70bd5c
 NS.RegisterNamedMob(73255, {
     name = "Ogzor's Bones",
     subtitle = "Skeleton · alternate Shadow Council",
@@ -9861,7 +9680,6 @@ NS.RegisterNamedMob(73255, {
     summary = [=[
         Ogzor's Bones are skeleton spellcasters found at the Icescar Boneyard in Frostfire Ridge where they aid their warlock master, Ogzor the Necrothurge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175360,
@@ -9882,7 +9700,7 @@ NS.RegisterNamedMob(73255, {
 -- === END: 73255 ===
 
 -- === ENTRY: 78606 ===
--- generated: 8ed51005e25c
+-- generated: 5d35d95edb76
 NS.RegisterNamedMob(78606, {
     name = "Pale Fishmonger",
     subtitle = "Pale orc",
@@ -9900,7 +9718,6 @@ NS.RegisterNamedMob(78606, {
 
         He thrives on ambushing the unsuspecting for anything that shines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160364,
@@ -9938,7 +9755,7 @@ NS.RegisterNamedMob(78606, {
 -- === END: 78606 ===
 
 -- === ENTRY: 80174 ===
--- generated: abfaee3c255f
+-- generated: 2af1c837df34
 NS.RegisterNamedMob(80174, {
     name = "Pack Boar",
     subtitle = "Boar · alternate Bladespire clan",
@@ -9955,7 +9772,6 @@ NS.RegisterNamedMob(80174, {
     summary = [=[
         Pack Boars are boars located in the Burning Glacier in Frostfire Ridge. They follow Bladespire Lookouts and Bladespire Raiders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -9980,7 +9796,7 @@ NS.RegisterNamedMob(80174, {
 -- === END: 80174 ===
 
 -- === ENTRY: 76918 ===
--- generated: 90d1db73d7cf
+-- generated: 25276445383b
 NS.RegisterNamedMob(76918, {
     name = "Primalist Mur'og",
     subtitle = "Ogre",
@@ -10005,7 +9821,6 @@ NS.RegisterNamedMob(76918, {
 
         Not to be dissuaded by a lying wayguide, turn around to find Mur'og at a lava pit. To the right (north) of Mur'og's pool from the perspective of the path, find the Touched by Fire Shamanstone, one of six buff-providing shamanstones in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155763,
@@ -10033,7 +9848,7 @@ NS.RegisterNamedMob(76918, {
 -- === END: 76918 ===
 
 -- === ENTRY: 73205 ===
--- generated: 44136a1a0686
+-- generated: f09b420c65a1
 NS.RegisterNamedMob(73205, {
     name = "Mother of Wolves",
     subtitle = "Fel wolf",
@@ -10052,7 +9867,6 @@ NS.RegisterNamedMob(73205, {
 
         The Horde commander is tasked with killing her and burying her remains at the graveyard just outside of northern Throm'var.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147629,
@@ -10080,7 +9894,7 @@ NS.RegisterNamedMob(73205, {
 -- === END: 73205 ===
 
 -- === ENTRY: 79405 ===
--- generated: 3405da306961
+-- generated: 38d7e4fb12dc
 NS.RegisterNamedMob(79405, {
     name = "Pale Illusion",
     subtitle = "Pale orc",
@@ -10096,7 +9910,6 @@ NS.RegisterNamedMob(79405, {
     summary = [=[
         Pale Illusions are pale orc illusions that are summoned by Maggle and the Pale Fishmonger in Frostfire Ridge. After a little while, they will disappear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160375,
@@ -10110,7 +9923,7 @@ NS.RegisterNamedMob(79405, {
 -- === END: 79405 ===
 
 -- === ENTRY: 77348 ===
--- generated: ee5ec9cfb355
+-- generated: da4fe52b0678
 NS.RegisterNamedMob(77348, {
     name = "Pale Tormentor",
     subtitle = "Pale",
@@ -10124,7 +9937,6 @@ NS.RegisterNamedMob(77348, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Tormentors are Pale orc located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cave Poison",
@@ -10188,7 +10000,7 @@ NS.RegisterNamedMob(87417, {
 -- === END: 87417 ===
 
 -- === ENTRY: 72347 ===
--- generated: ec732261530d
+-- generated: afd01e6d5a2e
 NS.RegisterNamedMob(72347, {
     name = "Ravenous Ironchewer",
     subtitle = "Goren",
@@ -10204,7 +10016,6 @@ NS.RegisterNamedMob(72347, {
     summary = [=[
         Ravenous Ironchewers are goren located at the Gate of the Breakers in Frostfire Ridge. Some are captured by alternate Thunderlord clan orcs in cages in Colossal's Fall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -10237,7 +10048,7 @@ NS.RegisterNamedMob(72347, {
 -- === END: 72347 ===
 
 -- === ENTRY: 79275 ===
--- generated: b84ded0f6920
+-- generated: c93935c9937b
 NS.RegisterNamedMob(79275, {
     name = "Reeg'akan Acidback",
     subtitle = "Goren",
@@ -10253,7 +10064,6 @@ NS.RegisterNamedMob(79275, {
     summary = [=[
         Reeg'akan Acidbacks are goren located in Reeg'ak's Nest in Frostfire Ridge. While many are already present in the nest, more will spawn if the nearby eggs are disturbed. They are also summoned by Broodmother Reeg'ak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158807,
@@ -10318,7 +10128,7 @@ NS.RegisterNamedMob(79147, {
 -- === END: 79147 ===
 
 -- === ENTRY: 78778 ===
--- generated: accf6a1017c8
+-- generated: d60241425ca5
 NS.RegisterNamedMob(78778, {
     name = "Rugrum the Pit Boss",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -10335,7 +10145,6 @@ NS.RegisterNamedMob(78778, {
     summary = [=[
         Rugrum the Pit Boss is an ogre located at the Stonefury Cliffs in Frostfire Ridge. He is the leader of the Bloodmaul gladiators located within a cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163773,
@@ -10379,7 +10188,7 @@ NS.RegisterNamedMob(78778, {
 -- === END: 78778 ===
 
 -- === ENTRY: 78150 ===
--- generated: 9ed20c56db5f
+-- generated: 3016b23ce4d5
 NS.RegisterNamedMob(78150, {
     name = "Beastcarver Saramor",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -10402,7 +10211,6 @@ NS.RegisterNamedMob(78150, {
         - Giantslayer Kimla
         - Huntmaster Kuang
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157388,
@@ -10426,7 +10234,7 @@ NS.RegisterNamedMob(78150, {
 -- === END: 78150 ===
 
 -- === ENTRY: 73834 ===
--- generated: acc352120add
+-- generated: 7a17cf0b7e9e
 NS.RegisterNamedMob(73834, {
     name = "Shadow Disciple",
     subtitle = "Orc · alternate Shadow Council",
@@ -10444,7 +10252,6 @@ NS.RegisterNamedMob(73834, {
     summary = [=[
         Shadow Disciples are orcs located in the Ruins of Ata'gar in Frostfire Ridge. They are accompanied by Felhound Minions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79939,
@@ -10505,7 +10312,7 @@ NS.RegisterNamedMob(73834, {
 -- === END: 73834 ===
 
 -- === ENTRY: 87085 ===
--- generated: 3fc859dd5ade
+-- generated: 637e4d3e6e13
 NS.RegisterNamedMob(87085, {
     name = "Rakkiri",
     subtitle = "Bat",
@@ -10519,7 +10326,6 @@ NS.RegisterNamedMob(87085, {
         { "Status", "Killable" },
     },
     summary = [=[Rakkiri is a bat located southeast of Grom'gar in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151964,
@@ -10560,7 +10366,7 @@ NS.RegisterNamedMob(78357, {
 -- === END: 78357 ===
 
 -- === ENTRY: 78764 ===
--- generated: a8dc50da1fd8
+-- generated: 1cdb3df474e1
 NS.RegisterNamedMob(78764, {
     name = "Frostscreamer Raeger",
     subtitle = "Pale",
@@ -10574,7 +10380,6 @@ NS.RegisterNamedMob(78764, {
         { "Status", "Killable" },
     },
     summary = [=[Frostscreamer Raeger is a pale orc located in Frostbite Hollow in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160332,
@@ -10602,7 +10407,7 @@ NS.RegisterNamedMob(78764, {
 -- === END: 78764 ===
 
 -- === ENTRY: 82144 ===
--- generated: d37703fa6e91
+-- generated: cc997eb999fc
 NS.RegisterNamedMob(82144, {
     name = "Rolling Shardback",
     subtitle = "Goren",
@@ -10616,7 +10421,6 @@ NS.RegisterNamedMob(82144, {
         { "Status", "Killable" },
     },
     summary = [=[Rolling Shardbacks are goren located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -10635,7 +10439,7 @@ NS.RegisterNamedMob(82144, {
 -- === END: 82144 ===
 
 -- === ENTRY: 76208 ===
--- generated: 7fc0d0ea3633
+-- generated: 89f9927bd471
 NS.RegisterNamedMob(76208, {
     name = "Razortusk the Untamed",
     subtitle = "Boar",
@@ -10649,7 +10453,6 @@ NS.RegisterNamedMob(76208, {
         { "Status", "Killable" },
     },
     summary = [=[Razortusk the Untamed is a boar located at Gormaul Tower in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162141,
@@ -10672,7 +10475,7 @@ NS.RegisterNamedMob(76208, {
 -- === END: 76208 ===
 
 -- === ENTRY: 74613 ===
--- generated: 8a875184b06b
+-- generated: 3477d5cdcc6c
 NS.RegisterNamedMob(74613, {
     name = "Broodmother Reeg'ak",
     subtitle = "Goren",
@@ -10688,7 +10491,6 @@ NS.RegisterNamedMob(74613, {
     summary = [=[
         Broodmother Reeg'ak is found in Reeg'ak's Nest, the northern cave of the Gate of the Breakers in northeastern Frostfire Ridge. She drops the Corrosive Tongue of Reeg'ak and 10-20xGarrison Resources.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shard Salvo",
@@ -10711,7 +10513,7 @@ NS.RegisterNamedMob(74613, {
 -- === END: 74613 ===
 
 -- === ENTRY: 77478 ===
--- generated: 32cab80ba25f
+-- generated: c232b677123e
 NS.RegisterNamedMob(77478, {
     name = "Shardtusk Boar",
     subtitle = "Boar",
@@ -10725,7 +10527,6 @@ NS.RegisterNamedMob(77478, {
         { "Status", "Killable" },
     },
     summary = [=[Shardtusk Boars are boars found at the Bladespire Citadel and Colossal's Fall in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -10753,7 +10554,7 @@ NS.RegisterNamedMob(77478, {
 -- === END: 77478 ===
 
 -- === ENTRY: 73379 ===
--- generated: 2a0b2597b875
+-- generated: 0cb632986ae1
 NS.RegisterNamedMob(73379, {
     name = "Shattered Hand Sightless (Frostfire Ridge)",
     subtitle = "Orc · alternate Shattered Hand clan, Iron Horde",
@@ -10771,7 +10572,6 @@ NS.RegisterNamedMob(73379, {
     summary = [=[
         The Shattered Hand Sightless is an orc found patrolling the Southwind Cliffs, south of Grom'gar in Frostfire Ridge along with three other orcs. She drops no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147525,
@@ -10790,7 +10590,7 @@ NS.RegisterNamedMob(73379, {
 -- === END: 73379 ===
 
 -- === ENTRY: 78758 ===
--- generated: 195be076e5e8
+-- generated: cef7e8013571
 NS.RegisterNamedMob(78758, {
     name = "Shiverblood Slasher",
     subtitle = "Pale",
@@ -10804,7 +10604,6 @@ NS.RegisterNamedMob(78758, {
         { "Status", "Killable" },
     },
     summary = [=[Shiverblood Slashers are pale orcs located in Snowfall Alcove in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160522,
@@ -10859,7 +10658,7 @@ NS.RegisterNamedMob(87412, {
 -- === END: 87412 ===
 
 -- === ENTRY: 78869 ===
--- generated: f837688196c7
+-- generated: 622abdcbe66d
 NS.RegisterNamedMob(78869, {
     name = "Shiverblood Frostbinder",
     subtitle = "Pale",
@@ -10873,7 +10672,6 @@ NS.RegisterNamedMob(78869, {
         { "Status", "Killable" },
     },
     summary = [=[Shiverblood Frostbinders are pale orcs located in Snowfall Alcove in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160383,
@@ -10919,7 +10717,7 @@ NS.RegisterNamedMob(78869, {
 -- === END: 78869 ===
 
 -- === ENTRY: 84894 ===
--- generated: 2b5e5ee34083
+-- generated: a9cb04f6a7ba
 NS.RegisterNamedMob(84894, {
     name = "Snow Fury",
     subtitle = "Water fury",
@@ -10933,7 +10731,6 @@ NS.RegisterNamedMob(84894, {
         { "Status", "Killable" },
     },
     summary = [=[Snow Furies are water elemental furies located in the Cracking Plains in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165416,
@@ -10949,7 +10746,7 @@ NS.RegisterNamedMob(84894, {
 -- === END: 84894 ===
 
 -- === ENTRY: 78213 ===
--- generated: 2b7100e8e06f
+-- generated: 6573cf3b5c7b
 NS.RegisterNamedMob(78213, {
     name = "Snow Lurker",
     subtitle = "Rockworm",
@@ -10965,7 +10762,6 @@ NS.RegisterNamedMob(78213, {
     summary = [=[
         Snow Lurkers are rockworms found at the Cracking Plains in Frostfire Ridge. These particular worms are also called centipedes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163074,
@@ -11000,7 +10796,7 @@ NS.RegisterNamedMob(78213, {
 -- === END: 78213 ===
 
 -- === ENTRY: 70844 ===
--- generated: 90b1633e0de4
+-- generated: a6facbb117e2
 NS.RegisterNamedMob(70844, {
     name = "Shui Halad",
     subtitle = "Bone worm",
@@ -11016,7 +10812,6 @@ NS.RegisterNamedMob(70844, {
     summary = [=[
         Shui Halad, also known as the Sleeper, is a bone worm that can be found in the Sleeper's Lair in northwestern Frostfire Ridge. She slumbered underground for a generation—until a group of pale orcs recently awakened her with the Void. Shui Halad began to thrash violently, causing earthquakes in the area, and her young came to the surface and attacked the local wildlife. The Horde commander was forced to kill her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162229,
@@ -11043,7 +10838,7 @@ NS.RegisterNamedMob(70844, {
 -- === END: 70844 ===
 
 -- === ENTRY: 76706 ===
--- generated: 477e33673311
+-- generated: ff33827988a4
 NS.RegisterNamedMob(76706, {
     name = "Sootstained Taskmaster",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -11058,7 +10853,6 @@ NS.RegisterNamedMob(76706, {
         { "Status", "Killable" },
     },
     summary = [=[Sootstained Taskmasters are ogres located in Sootstained Mines in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163745,
@@ -11121,7 +10915,7 @@ NS.RegisterNamedMob(76706, {
 -- === END: 76706 ===
 
 -- === ENTRY: 74706 ===
--- generated: 885d2eb4a7c8
+-- generated: c4b7ca6a1d63
 NS.RegisterNamedMob(74706, {
     name = "Splorg",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -11136,7 +10930,6 @@ NS.RegisterNamedMob(74706, {
         { "Status", "Killable" },
     },
     summary = [=[Splorg is an ogre located at the Circle of Blood in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148561,
@@ -11154,7 +10947,7 @@ NS.RegisterNamedMob(74706, {
 -- === END: 74706 ===
 
 -- === ENTRY: 79903 ===
--- generated: f548fc639722
+-- generated: bac756c40e31
 NS.RegisterNamedMob(79903, {
     name = "Skog",
     subtitle = "Gronn",
@@ -11170,7 +10963,6 @@ NS.RegisterNamedMob(79903, {
     summary = [=[
         Skog is a gronn that can be found near Frostwall in Frostfire Ridge in a large cave. Skog's gender is unknown, but the Frostfire Gronnlings are known to be Skog's progeny. Notable among these gronnlings are Gurun and Gruuk. Olin Umberhide first tried to battle Skog, but failed, prompting the commander of Frostwall and Thrall to confront the gronn. Later, Skog's den is turned converted into an Herb Garden and a Fishing Shack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150770,
@@ -11190,7 +10982,7 @@ NS.RegisterNamedMob(79903, {
 -- === END: 79903 ===
 
 -- === ENTRY: 82620 ===
--- generated: 416a4790fc2f
+-- generated: ac924289e1b1
 NS.RegisterNamedMob(82620, {
     name = "Son of Goramal",
     subtitle = "Earth fury",
@@ -11206,7 +10998,6 @@ NS.RegisterNamedMob(82620, {
     summary = [=[
         Son of Goramal is an earth fury located at Stonefury Cliffs in Frostfire Ridge. He was created by Goramal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167054,
@@ -11228,7 +11019,7 @@ NS.RegisterNamedMob(82620, {
 -- === END: 82620 ===
 
 -- === ENTRY: 73490 ===
--- generated: 49cd6406ab76
+-- generated: b0c365af557b
 NS.RegisterNamedMob(73490, {
     name = "Sootstained Mauler",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -11244,7 +11035,6 @@ NS.RegisterNamedMob(73490, {
         { "Status", "Killable" },
     },
     summary = [=[Sootstained Maulers are ogres located in Sootstained Mining Camp in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163745,
@@ -11299,7 +11089,7 @@ NS.RegisterNamedMob(73490, {
 -- === END: 73490 ===
 
 -- === ENTRY: 76630 ===
--- generated: adb1b3b3e04b
+-- generated: 1f7a9c7c7336
 NS.RegisterNamedMob(76630, {
     name = "Malgrim Stormhand (alternate universe)",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -11316,7 +11106,6 @@ NS.RegisterNamedMob(76630, {
     summary = [=[
         Malgrim Stormhand is an orc of the alternate Thunderlord clan and warlord alternate Fenris Wolfbrother' second in command. He is presumably the leader of the clan after the Iron Wolf's demise. He led the Thunderlords and alternate Maggoc against the Frostwolf Orcs in Thunder Pass. Uncouth and unabashed in his overtures towards her, he is killed during The Battle of Thunder Pass by alternate Draka.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148842,
@@ -11363,7 +11152,7 @@ NS.RegisterNamedMob(76630, {
 -- === END: 76630 ===
 
 -- === ENTRY: 72752 ===
--- generated: 4bdd24218d06
+-- generated: 2240b998263a
 NS.RegisterNamedMob(72752, {
     name = "Sootstained Slaver",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -11378,7 +11167,6 @@ NS.RegisterNamedMob(72752, {
         { "Status", "Killable" },
     },
     summary = [=[Sootstained Slavers are ogres located at the Sootstained Mining Camp in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163745,
@@ -11477,7 +11265,7 @@ NS.RegisterNamedMob(82617, {
 -- === END: 82617 ===
 
 -- === ENTRY: 83041 ===
--- generated: 462812f4d382
+-- generated: e9bf4562e9c4
 NS.RegisterNamedMob(83041, {
     name = "Sootstained Enforcer",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -11496,7 +11284,6 @@ NS.RegisterNamedMob(83041, {
 
         One of them is doing sit-ups.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163745,
@@ -11592,7 +11379,7 @@ NS.RegisterNamedMob(73998, {
 -- === END: 73998 ===
 
 -- === ENTRY: 73700 ===
--- generated: c63c0dab6f60
+-- generated: 7f88450abe3b
 NS.RegisterNamedMob(73700, {
     name = "Slag Elemental (Frostfire Ridge)",
     subtitle = "Slag elemental",
@@ -11608,7 +11395,6 @@ NS.RegisterNamedMob(73700, {
     summary = [=[
         Slag Elementals are slag elementals summoned by Slavemaster Turgall found in Turgall's Den in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148169,
@@ -11632,7 +11418,7 @@ NS.RegisterNamedMob(73700, {
 -- === END: 73700 ===
 
 -- === ENTRY: 73698 ===
--- generated: cb6718612d65
+-- generated: 504a5191b762
 NS.RegisterNamedMob(73698, {
     name = "Sootstained Miner",
     subtitle = "Ogre · alternate Bloodmaul clan",
@@ -11648,7 +11434,6 @@ NS.RegisterNamedMob(73698, {
         { "Status", "Killable" },
     },
     summary = [=[Sootstained Miners are ogres located in the Sootstained Mines in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147117,
@@ -11710,7 +11495,7 @@ NS.RegisterNamedMob(87360, {
 -- === END: 87360 ===
 
 -- === ENTRY: thunderlord_giantslayer ===
--- generated: 2cef801a7664
+-- generated: 3b4fff5adce9
 NS.RegisterNamedMob("thunderlord_giantslayer", {
     name = "Thunderlord Giantslayer",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -11727,7 +11512,6 @@ NS.RegisterNamedMob("thunderlord_giantslayer", {
     summary = [=[
         Thunderlord Giantslayers are orcs located in Frostfire Ridge. They also attack Frostwall during Thunderlord Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147580,
@@ -11779,7 +11563,7 @@ NS.RegisterNamedMob("thunderlord_giantslayer", {
 -- === END: thunderlord_giantslayer ===
 
 -- === ENTRY: 72270 ===
--- generated: 5316e9d183fb
+-- generated: 6abc4e72c144
 NS.RegisterNamedMob(72270, {
     name = "Thunderlord Grappler",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -11794,7 +11578,6 @@ NS.RegisterNamedMob(72270, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Grapplers are orcs located in Colossal's Fall in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grappling Hook",
@@ -11831,7 +11614,7 @@ NS.RegisterNamedMob(72270, {
 -- === END: 72270 ===
 
 -- === ENTRY: 74160 ===
--- generated: d514603de8b1
+-- generated: 34fbb193c342
 NS.RegisterNamedMob(74160, {
     name = "Thunderlord Beastwrangler",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -11846,7 +11629,6 @@ NS.RegisterNamedMob(74160, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Beastwranglers are orcs located in the Savage Crag in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149424,
@@ -11886,7 +11668,7 @@ NS.RegisterNamedMob(74160, {
 -- === END: 74160 ===
 
 -- === ENTRY: 74981 ===
--- generated: 8fb7a2b06c9e
+-- generated: 280ff55f590a
 NS.RegisterNamedMob(74981, {
     name = "Thunderlord Driftstalker",
     subtitle = "Rylak · Iron Horde, alternate Thunderlord clan",
@@ -11902,7 +11684,6 @@ NS.RegisterNamedMob(74981, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Driftstalkers are rylaks located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150102,
@@ -11923,7 +11704,7 @@ NS.RegisterNamedMob(74981, {
 -- === END: 74981 ===
 
 -- === ENTRY: 73236 ===
--- generated: 41c835cda6ad
+-- generated: 3e91f0a5e9d0
 NS.RegisterNamedMob(73236, {
     name = "Tainted Tentacle",
     subtitle = "Tentacle",
@@ -11938,7 +11719,6 @@ NS.RegisterNamedMob(73236, {
     summary = [=[
         Tainted Tentacles are tentacles summoned by the Mother of Wolves in the Frost Den in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150387,
@@ -11952,7 +11732,7 @@ NS.RegisterNamedMob(73236, {
 -- === END: 73236 ===
 
 -- === ENTRY: thunderlord_beastmaster ===
--- generated: 7bbe6dd0f609
+-- generated: c1d267087b64
 NS.RegisterNamedMob("thunderlord_beastmaster", {
     name = "Thunderlord Beastmaster",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -11969,7 +11749,6 @@ NS.RegisterNamedMob("thunderlord_beastmaster", {
     summary = [=[
         Thunderlord Beastmasters are orcs located in Daggermaw Ravine and at Grom'gar in Frostfire Ridge. Some are encountered in Frostwall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -12060,7 +11839,7 @@ NS.RegisterNamedMob(74598, {
 -- === END: 74598 ===
 
 -- === ENTRY: thunderlord_handler ===
--- generated: 1ee6de08fc41
+-- generated: 329a30e0dca2
 NS.RegisterNamedMob("thunderlord_handler", {
     name = "Thunderlord Handler",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -12075,7 +11854,6 @@ NS.RegisterNamedMob("thunderlord_handler", {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Handlers are orcs located at Grom'gar and Wor'gol in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -12127,7 +11905,7 @@ NS.RegisterNamedMob("thunderlord_handler", {
 -- === END: thunderlord_handler ===
 
 -- === ENTRY: 76389 ===
--- generated: a3ebfcafbf9c
+-- generated: f138bd8d8240
 NS.RegisterNamedMob(76389, {
     name = "Thunderhoof",
     subtitle = "Clefthoof",
@@ -12141,7 +11919,6 @@ NS.RegisterNamedMob(76389, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderhoof is the clefthoof companion of Beastmaster Trokar in Wor'gol in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146329,
@@ -12155,7 +11932,7 @@ NS.RegisterNamedMob(76389, {
 -- === END: 76389 ===
 
 -- === ENTRY: 77527 ===
--- generated: bd97e3a20586
+-- generated: 9b5a8dcc788b
 NS.RegisterNamedMob(77527, {
     name = "The Beater",
     subtitle = "Ogron · alternate Bladespire clan",
@@ -12170,7 +11947,6 @@ NS.RegisterNamedMob(77527, {
         { "Status", "Killable" },
     },
     summary = [=[The Beater is an ogron located in a cave in the Circle of Blood in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162280,
@@ -12208,7 +11984,7 @@ NS.RegisterNamedMob(77527, {
 -- === END: 77527 ===
 
 -- === ENTRY: 72328 ===
--- generated: de34383f7883
+-- generated: d7c207219d78
 NS.RegisterNamedMob(72328, {
     name = "Thunderlord Apprentice",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -12225,7 +12001,6 @@ NS.RegisterNamedMob(72328, {
     summary = [=[
         Thunderlord Apprentices are level 91 orcs of the alternate Thunderlord clan that are being trained in engineering by Blackrock Siegesmiths and Master Siegesmith Uratok to make cannons for the Iron Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145277,
@@ -12247,7 +12022,7 @@ NS.RegisterNamedMob(72328, {
 -- === END: 72328 ===
 
 -- === ENTRY: thunderlord_eagle_eye ===
--- generated: 2a857391b33e
+-- generated: 3799c3dfe105
 NS.RegisterNamedMob("thunderlord_eagle_eye", {
     name = "Thunderlord Eagle-Eye",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -12264,7 +12039,6 @@ NS.RegisterNamedMob("thunderlord_eagle_eye", {
     summary = [=[
         Thunderlord Eagle-Eyes are orcs located at Grom'gar in Frostfire Ridge. Some can be found wandering the Icewind Drifts as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138439,
@@ -12307,7 +12081,7 @@ NS.RegisterNamedMob("thunderlord_eagle_eye", {
 -- === END: thunderlord_eagle_eye ===
 
 -- === ENTRY: 75790 ===
--- generated: d174d0e7c526
+-- generated: 24b58c28642c
 NS.RegisterNamedMob(75790, {
     name = "Thunderlord Beast-Rider",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -12322,7 +12096,6 @@ NS.RegisterNamedMob(75790, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Beast-Riders are orcs located in Grom'gar in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slayer's Signal",
@@ -12352,7 +12125,7 @@ NS.RegisterNamedMob(75790, {
 -- === END: 75790 ===
 
 -- === ENTRY: 78265 ===
--- generated: 421106bf85b9
+-- generated: 45a03d48b9f6
 NS.RegisterNamedMob(78265, {
     name = "The Bone Crawler",
     subtitle = "Rockworm",
@@ -12366,7 +12139,6 @@ NS.RegisterNamedMob(78265, {
         { "Status", "Killable" },
     },
     summary = [=[The Bone Crawler is a rare rockworm found in the Refuse Pit of Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162300,
@@ -12402,7 +12174,7 @@ NS.RegisterNamedMob(78265, {
 -- === END: 78265 ===
 
 -- === ENTRY: thunderlord_crag_leaper ===
--- generated: c9638fd9c809
+-- generated: 76062a1cff8c
 NS.RegisterNamedMob("thunderlord_crag_leaper", {
     name = "Thunderlord Crag-Leaper",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -12421,7 +12193,6 @@ NS.RegisterNamedMob("thunderlord_crag_leaper", {
 
         They also attacked the Frostwall garrison.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Felling Strike",
@@ -12451,7 +12222,7 @@ NS.RegisterNamedMob("thunderlord_crag_leaper", {
 -- === END: thunderlord_crag_leaper ===
 
 -- === ENTRY: thunderlord_gronnstalker ===
--- generated: 6dd3917e38d4
+-- generated: fceb38236453
 NS.RegisterNamedMob("thunderlord_gronnstalker", {
     name = "Thunderlord Gronnstalker",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -12468,7 +12239,6 @@ NS.RegisterNamedMob("thunderlord_gronnstalker", {
     summary = [=[
         Thunderlord Gronnstalkers are orcs located throughout Frostfire Ridge. Primarily found at Grom'gar and the Savage Crag, others are found at Daggermaw Ravine and the Cracking Plains. They are encountered in Frostwall as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -12548,7 +12318,7 @@ NS.RegisterNamedMob("thunderlord_gronnstalker", {
 -- === END: thunderlord_gronnstalker ===
 
 -- === ENTRY: 82711 ===
--- generated: 3f774f3f9fa3
+-- generated: 5e82afaa5869
 NS.RegisterNamedMob(82711, {
     name = "Tamed Rockworm",
     subtitle = "Jormungar",
@@ -12562,7 +12332,6 @@ NS.RegisterNamedMob(82711, {
         { "Status", "Killable" },
     },
     summary = [=[Tamed Rockworms are jormungar summoned by Bloodmaul Geomancers in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166636,
@@ -12606,7 +12375,7 @@ NS.RegisterNamedMob(74197, {
 -- === END: 74197 ===
 
 -- === ENTRY: 78662 ===
--- generated: ca035deaf28f
+-- generated: 860d13fa705a
 NS.RegisterNamedMob(78662, {
     name = "Thunderlord Cutter",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -12622,7 +12391,6 @@ NS.RegisterNamedMob(78662, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Cutters are orcs located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157388,
@@ -12645,7 +12413,7 @@ NS.RegisterNamedMob(78662, {
 -- === END: 78662 ===
 
 -- === ENTRY: thunderlord_butcher ===
--- generated: 6efa5cae78f7
+-- generated: f80a3fad4691
 NS.RegisterNamedMob("thunderlord_butcher", {
     name = "Thunderlord Butcher",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -12660,7 +12428,6 @@ NS.RegisterNamedMob("thunderlord_butcher", {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Butchers are orcs located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147580,
@@ -12720,7 +12487,7 @@ NS.RegisterNamedMob("thunderlord_stalker", {
 -- === END: thunderlord_stalker ===
 
 -- === ENTRY: 77045 ===
--- generated: 1060bc4ef861
+-- generated: fe72934d2b83
 NS.RegisterNamedMob(77045, {
     name = "Thunderlord Sky-Slasher",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -12735,7 +12502,6 @@ NS.RegisterNamedMob(77045, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Sky-Slashers are orcs located in Agurak's Fall in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158414,
@@ -12787,7 +12553,7 @@ NS.RegisterNamedMob(77122, {
 -- === END: 77122 ===
 
 -- === ENTRY: thunderlord_windreader ===
--- generated: 166dfabe8371
+-- generated: 8677bfbbd50d
 NS.RegisterNamedMob("thunderlord_windreader", {
     name = "Thunderlord Windreader",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -12802,7 +12568,6 @@ NS.RegisterNamedMob("thunderlord_windreader", {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Windreaders are orcs located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call Lightning",
@@ -12833,7 +12598,7 @@ NS.RegisterNamedMob("thunderlord_windreader", {
 -- === END: thunderlord_windreader ===
 
 -- === ENTRY: 76289 ===
--- generated: a34576725131
+-- generated: 545e8dab1228
 NS.RegisterNamedMob(76289, {
     name = "Thunderlord Ranger",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -12851,7 +12616,6 @@ NS.RegisterNamedMob(76289, {
     summary = [=[
         Thunderlord Rangers are orcs attacking Wor'gol in Frostfire Ridge during Save Wolf Home. They are rangers of the alternate Thunderlord clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147580,
@@ -12894,7 +12658,7 @@ NS.RegisterNamedMob(76289, {
 -- === END: 76289 ===
 
 -- === ENTRY: thunderlord_seer ===
--- generated: 0fb2c7ee844e
+-- generated: ffa33fb7c8df
 NS.RegisterNamedMob("thunderlord_seer", {
     name = "Thunderlord Seer",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -12909,7 +12673,6 @@ NS.RegisterNamedMob("thunderlord_seer", {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Seers are orcs located at Wor'gol in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157534,
@@ -12942,7 +12705,7 @@ NS.RegisterNamedMob("thunderlord_seer", {
 -- === END: thunderlord_seer ===
 
 -- === ENTRY: 77046 ===
--- generated: f109e747cf8b
+-- generated: 551a0801edd7
 NS.RegisterNamedMob(77046, {
     name = "Thunderlord Hogbreaker",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -12961,7 +12724,6 @@ NS.RegisterNamedMob(77046, {
 
         Despite their occupation, several of them were killed by Crag Goretusks and Elder Crag Goretusk in a cave near the Bones of Agurak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157346,
@@ -12989,7 +12751,7 @@ NS.RegisterNamedMob(77046, {
 -- === END: 77046 ===
 
 -- === ENTRY: 77111 ===
--- generated: accc913f2093
+-- generated: 9d1e78363b0d
 NS.RegisterNamedMob(77111, {
     name = "Thunderlord Sky Rider",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -13007,7 +12769,6 @@ NS.RegisterNamedMob(77111, {
     summary = [=[
         Thunderlord Sky Riders are orcs flying on Thunderlord War Rylaks in the Bones of Agurak in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -13044,7 +12805,7 @@ NS.RegisterNamedMob(77111, {
 -- === END: 77111 ===
 
 -- === ENTRY: 78365 ===
--- generated: 3bdcf779bd07
+-- generated: 5962f1d9a6bc
 NS.RegisterNamedMob(78365, {
     name = "Thunderlord Looter",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -13059,7 +12820,6 @@ NS.RegisterNamedMob(78365, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Looters are orcs located at Wor'gol in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -13097,7 +12857,7 @@ NS.RegisterNamedMob(78365, {
 -- === END: 78365 ===
 
 -- === ENTRY: 72232 ===
--- generated: f2c9ef20c4d0
+-- generated: 59a6153a5dcc
 NS.RegisterNamedMob(72232, {
     name = "Thunderlord Talon",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -13114,7 +12874,6 @@ NS.RegisterNamedMob(72232, {
     summary = [=[
         Thunderlord Talons are orcs of the alternate Thunderlord clan located in Frostfire Ridge. They summon Trained Bonestrippers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bolas",
@@ -13147,7 +12906,7 @@ NS.RegisterNamedMob(72232, {
 -- === END: 72232 ===
 
 -- === ENTRY: 78700 ===
--- generated: 7015404965ba
+-- generated: c35085af57ce
 NS.RegisterNamedMob(78700, {
     name = "Thunderlord Provisioner",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -13162,7 +12921,6 @@ NS.RegisterNamedMob(78700, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Provisioners are orcs located in the Gronnstalkers' Cache in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138439,
@@ -13200,7 +12958,7 @@ NS.RegisterNamedMob(78700, {
 -- === END: 78700 ===
 
 -- === ENTRY: thunderlord_shaman ===
--- generated: 733002abd440
+-- generated: 12a17d28dc20
 NS.RegisterNamedMob("thunderlord_shaman", {
     name = "Thunderlord Shaman",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -13217,7 +12975,6 @@ NS.RegisterNamedMob("thunderlord_shaman", {
     summary = [=[
         Thunderlord Shaman are orcs located at Daggermaw Ravine and the Cracking Plains in Frostfire Ridge. Some are encountered in Frostwall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157534,
@@ -13247,7 +13004,7 @@ NS.RegisterNamedMob("thunderlord_shaman", {
 -- === END: thunderlord_shaman ===
 
 -- === ENTRY: thunderlord_spearhand ===
--- generated: bee638438e3e
+-- generated: 7f023eebbb67
 NS.RegisterNamedMob("thunderlord_spearhand", {
     name = "Thunderlord Spearhand",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -13264,7 +13021,6 @@ NS.RegisterNamedMob("thunderlord_spearhand", {
     summary = [=[
         Thunderlord Spearhands are orcs located in Daggermaw Ravine and Gronnstalkers' Cache in Frostfire Ridge. Some are encountered in Frostwall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -13329,7 +13085,7 @@ NS.RegisterNamedMob("thunderlord_spearhand", {
 -- === END: thunderlord_spearhand ===
 
 -- === ENTRY: 78304 ===
--- generated: d0ceb559a3b1
+-- generated: 29400b159d8a
 NS.RegisterNamedMob(78304, {
     name = "Thunderlord Invader",
     subtitle = "Orc · alternate Thunderlord clan",
@@ -13345,7 +13101,6 @@ NS.RegisterNamedMob(78304, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Invaders are orcs located at Wor'gol in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144935,
@@ -13396,7 +13151,7 @@ NS.RegisterNamedMob(78304, {
 -- === END: 78304 ===
 
 -- === ENTRY: 74067 ===
--- generated: b55a0efba24c
+-- generated: 6d09a960424e
 NS.RegisterNamedMob(74067, {
     name = "Thunderlord Trapper",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -13412,7 +13167,6 @@ NS.RegisterNamedMob(74067, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Trappers are orcs located in Grom'gar and Thunder Pass in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -13442,7 +13196,7 @@ NS.RegisterNamedMob(74067, {
 -- === END: 74067 ===
 
 -- === ENTRY: 74448 ===
--- generated: 4ad3c65c7e6b
+-- generated: 5a641a78514b
 NS.RegisterNamedMob(74448, {
     name = "Thunderlord War-Gronn",
     subtitle = "Gronn · alternate Thunderlord clan",
@@ -13459,7 +13213,6 @@ NS.RegisterNamedMob(74448, {
     summary = [=[
         Thunderlord War-Gronn are gronn located at Grom'gar in Frostfire Ridge. They are chained down by two Thunderlord Handlers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149864,
@@ -13512,7 +13265,7 @@ NS.RegisterNamedMob(74154, {
 -- === END: 74154 ===
 
 -- === ENTRY: 74943 ===
--- generated: 9d03600a1aed
+-- generated: ac18860d504c
 NS.RegisterNamedMob(74943, {
     name = "Thunderlord Spearman",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -13527,7 +13280,6 @@ NS.RegisterNamedMob(74943, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Spearman are orcs located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157013,
@@ -13545,7 +13297,7 @@ NS.RegisterNamedMob(74943, {
 -- === END: 74943 ===
 
 -- === ENTRY: 74944 ===
--- generated: 4298f68b254d
+-- generated: 8c7821372764
 NS.RegisterNamedMob(74944, {
     name = "Thunderlord Houndmaster",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -13560,7 +13312,6 @@ NS.RegisterNamedMob(74944, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Houndmasters are orcs located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157344,
@@ -13578,7 +13329,7 @@ NS.RegisterNamedMob(74944, {
 -- === END: 74944 ===
 
 -- === ENTRY: 78960 ===
--- generated: 3b179c66ec40
+-- generated: 51f72e066c90
 NS.RegisterNamedMob(78960, {
     name = "Thunderlord Packleader",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -13599,7 +13350,6 @@ NS.RegisterNamedMob(78960, {
         - Thunderlord Stalker
         - Thunderlord Windreader
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 818,
@@ -13642,7 +13392,7 @@ NS.RegisterNamedMob(78960, {
 -- === END: 78960 ===
 
 -- === ENTRY: 76594 ===
--- generated: 99d6e6bae146
+-- generated: bd2bd7131dc9
 NS.RegisterNamedMob(76594, {
     name = "Master Siegesmith Uratok",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -13659,7 +13409,6 @@ NS.RegisterNamedMob(76594, {
     summary = [=[
         Master Siegesmith Uratok is an orc engineer that can be found at Grom'gar in Frostfire Ridge. Hailing from the alternate Blackrock clan, he was sent by the Iron Horde to give aid to the alternate Thunderlord clan in the form of cannons, such as those used in the attack on Stonefang Outpost. He heads the Blackrock Siegesmiths and their Thunderlord Apprentices. As A Collection of Poems can attest, he is also a poet. Even after his death at the hands of agents of the Frostwolf clan, Uratok's work can be found in the world, as machine parts with his mark are encountered in the Iron Siegeworks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Black Powder",
@@ -13716,7 +13465,7 @@ NS.RegisterNamedMob(88427, {
 -- === END: 88427 ===
 
 -- === ENTRY: 74704 ===
--- generated: b4d4ae3f7e99
+-- generated: e7f2611aba6e
 NS.RegisterNamedMob(74704, {
     name = "Thunk",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -13731,7 +13480,6 @@ NS.RegisterNamedMob(74704, {
         { "Status", "Killable" },
     },
     summary = [=[Thunk is an ogre located at the Circle of Blood in Frostfire Ridge. He serves Warlord Bult.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148852,
@@ -13760,7 +13508,7 @@ NS.RegisterNamedMob(74704, {
 -- === END: 74704 ===
 
 -- === ENTRY: trained_bonestripper ===
--- generated: 5616c3c624a5
+-- generated: c5e1cfa7662f
 NS.RegisterNamedMob("trained_bonestripper", {
     name = "Trained Bonestripper",
     subtitle = "Condor · Iron Horde, alternate Thunderlord clan",
@@ -13777,7 +13525,6 @@ NS.RegisterNamedMob("trained_bonestripper", {
     summary = [=[
         Trained Bonestrippers are condor companions of Thunderlord Handlers in Wor'gol, Thunderlord Talons in the Boneslag, Thunderlord Eagle-Eyes in Grom'gar and Thunder Pass, Iron Talons and Nakeeta Coldtalon in Iron Siegeworks, and Thunderlord Wranglers in the Bones of Agurak in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162295,
@@ -13843,7 +13590,7 @@ NS.RegisterNamedMob(70864, {
 -- === END: 70864 ===
 
 -- === ENTRY: 74708 ===
--- generated: 64abc46bd10c
+-- generated: 30bb77f2435b
 NS.RegisterNamedMob(74708, {
     name = "Beastmaster Trokar",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -13858,7 +13605,6 @@ NS.RegisterNamedMob(74708, {
         { "Status", "Killable" },
     },
     summary = [=[Beastmaster Trokar is an orc located in Wor'gol in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -13895,7 +13641,7 @@ NS.RegisterNamedMob(74708, {
 -- === END: 74708 ===
 
 -- === ENTRY: 72864 ===
--- generated: fc210f4bda84
+-- generated: 0175d40eaa3d
 NS.RegisterNamedMob(72864, {
     name = "Beastmaster Torash",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -13912,7 +13658,6 @@ NS.RegisterNamedMob(72864, {
     summary = [=[
         Beastmaster Torash is an orc located in Grom'gar in Frostfire Ridge. He is seen speaking to three Thunderlord Younglings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144932,
@@ -13966,7 +13711,7 @@ NS.RegisterNamedMob(96487, {
 -- === END: 96487 ===
 
 -- === ENTRY: 78528 ===
--- generated: c08cdb36cc17
+-- generated: 55f9aa723f68
 NS.RegisterNamedMob(78528, {
     name = "Trained Clefthoof Mount",
     subtitle = "Clefthoof · Iron Horde, alternate Thunderlord clan",
@@ -13982,7 +13727,6 @@ NS.RegisterNamedMob(78528, {
         { "Status", "Killable" },
     },
     summary = [=[Trained Clefthoof Mounts are clefthooves located in Wor'gol in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146327,
@@ -14003,7 +13747,7 @@ NS.RegisterNamedMob(78528, {
 -- === END: 78528 ===
 
 -- === ENTRY: 82618 ===
--- generated: 90fa5d4f6930
+-- generated: f72a330a410f
 NS.RegisterNamedMob(82618, {
     name = "Tor'goroth",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -14018,7 +13762,6 @@ NS.RegisterNamedMob(82618, {
         { "Status", "Killable" },
     },
     summary = [=[Tor'goroth is an ogre located at Tor'goroth's Tooth in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176570,
@@ -14050,7 +13793,7 @@ NS.RegisterNamedMob(82618, {
 -- === END: 82618 ===
 
 -- === ENTRY: 87357 ===
--- generated: b0c0d959b266
+-- generated: e626a2325842
 NS.RegisterNamedMob(87357, {
     name = "Valkor",
     subtitle = "Magnaron · Breakers",
@@ -14065,7 +13808,6 @@ NS.RegisterNamedMob(87357, {
         { "Status", "Killable" },
     },
     summary = [=[Valkor is a magnaron located at Magnarok in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172683,
@@ -14089,7 +13831,7 @@ NS.RegisterNamedMob(87357, {
 -- === END: 87357 ===
 
 -- === ENTRY: 72873 ===
--- generated: 40546282c10e
+-- generated: 359e86aef7f6
 NS.RegisterNamedMob(72873, {
     name = "Slavemaster Turgall",
     subtitle = "Ogre · alternate Bladespire clan",
@@ -14104,7 +13846,6 @@ NS.RegisterNamedMob(72873, {
         { "Status", "Killable" },
     },
     summary = [=[Slavemaster Turgall is an ogre located in Turgall's Den in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148160,
@@ -14152,7 +13893,7 @@ NS.RegisterNamedMob(72873, {
 -- === END: 72873 ===
 
 -- === ENTRY: 76905 ===
--- generated: b84f9ebc3e40
+-- generated: c59bb58c3652
 NS.RegisterNamedMob(76905, {
     name = "Vicious Acidmaw",
     subtitle = "Goren",
@@ -14166,7 +13907,6 @@ NS.RegisterNamedMob(76905, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Acidmaws are goren located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175003,
@@ -14228,7 +13968,7 @@ NS.RegisterNamedMob(79142, {
 -- === END: 79142 ===
 
 -- === ENTRY: thunderlord_wrangler ===
--- generated: e8379273578c
+-- generated: 516282321bf7
 NS.RegisterNamedMob("thunderlord_wrangler", {
     name = "Thunderlord Wrangler",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -14247,7 +13987,6 @@ NS.RegisterNamedMob("thunderlord_wrangler", {
 
         Several are found dead in Iceblister Den.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138439,
@@ -14295,7 +14034,7 @@ NS.RegisterNamedMob("thunderlord_wrangler", {
 -- === END: thunderlord_wrangler ===
 
 -- === ENTRY: 77298 ===
--- generated: 749ffc33203e
+-- generated: 508c5c5d53eb
 NS.RegisterNamedMob(77298, {
     name = "Trained Coldsnout",
     subtitle = "Boar · Iron Horde, alternate Thunderlord clan",
@@ -14313,7 +14052,6 @@ NS.RegisterNamedMob(77298, {
     summary = [=[
         Trained Coldsnouts are boars located in Daggermaw Ravine, the Boneslag, Grom'gar, and Agurak's Fall in Frostfire Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152575,
@@ -14334,7 +14072,7 @@ NS.RegisterNamedMob(77298, {
 -- === END: 77298 ===
 
 -- === ENTRY: 79104 ===
--- generated: 3882f1a2c64e
+-- generated: 1820e4505f99
 NS.RegisterNamedMob(79104, {
     name = "Ug'lok the Frozen",
     subtitle = "Ogre · alternate Gorian Empire, alternate Bloodmaul clan",
@@ -14349,7 +14087,6 @@ NS.RegisterNamedMob(79104, {
         { "Status", "Killable" },
     },
     summary = [=[Ug'lok the Frozen is an ogre located at the Stonefury Cliffs in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165035,
@@ -14398,7 +14135,7 @@ NS.RegisterNamedMob(79104, {
 -- === END: 79104 ===
 
 -- === ENTRY: 77969 ===
--- generated: 7e184e38691d
+-- generated: efc8b282196a
 NS.RegisterNamedMob(77969, {
     name = "Umbral Lurker",
     subtitle = "Arcane elemental",
@@ -14412,7 +14149,6 @@ NS.RegisterNamedMob(77969, {
         { "Status", "Killable" },
     },
     summary = [=[Umbral Lurkers are located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Expulsion",
@@ -14427,7 +14163,7 @@ NS.RegisterNamedMob(77969, {
 -- === END: 77969 ===
 
 -- === ENTRY: 72273 ===
--- generated: e49d75b06770
+-- generated: 0c538015026e
 NS.RegisterNamedMob(72273, {
     name = "Twinbreath Skystalker",
     subtitle = "Rylak",
@@ -14441,7 +14177,6 @@ NS.RegisterNamedMob(72273, {
         { "Status", "Killable" },
     },
     summary = [=[Twinbreath Skystalkers are rylaks found at Colossal's Fall in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161914,
@@ -14465,7 +14200,7 @@ NS.RegisterNamedMob(72273, {
 -- === END: 72273 ===
 
 -- === ENTRY: 79145 ===
--- generated: ddc40b8d8ca5
+-- generated: fd681344a8d2
 NS.RegisterNamedMob(79145, {
     name = "Yaga the Scarred",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -14482,7 +14217,6 @@ NS.RegisterNamedMob(79145, {
     summary = [=[
         Yaga the Scarred is an orc found at Daggermaw Ravine in Frostfire Ridge. She is accompanied by Severmaw and Bloody Tusk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164958,
@@ -14524,7 +14258,7 @@ NS.RegisterNamedMob(79145, {
 -- === END: 79145 ===
 
 -- === ENTRY: 72162 ===
--- generated: 3f7e0796e3e7
+-- generated: c138966d52c2
 NS.RegisterNamedMob(72162, {
     name = "Wooly Clefthoof",
     subtitle = "Clefthoof",
@@ -14544,7 +14278,6 @@ NS.RegisterNamedMob(72162, {
 
         Others are found dead at Coldsnap Bluffs, and Shiverblood Slashers are tearing them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158141,
@@ -14558,7 +14291,7 @@ NS.RegisterNamedMob(72162, {
 -- === END: 72162 ===
 
 -- === ENTRY: 77091 ===
--- generated: 46064344b948
+-- generated: d3d64dd477e8
 NS.RegisterNamedMob(77091, {
     name = "Wild Rylak",
     subtitle = "Rylak",
@@ -14572,7 +14305,6 @@ NS.RegisterNamedMob(77091, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Rylaks are rylaks located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161912,
@@ -14586,7 +14318,7 @@ NS.RegisterNamedMob(77091, {
 -- === END: 77091 ===
 
 -- === ENTRY: 77104 ===
--- generated: d37cd6acea90
+-- generated: edd1a5262deb
 NS.RegisterNamedMob(77104, {
     name = "General Vul'gath",
     subtitle = "Orc · Thunderlord clan, Iron Horde",
@@ -14603,7 +14335,6 @@ NS.RegisterNamedMob(77104, {
     summary = [=[
         General Vul'gath is an orc found at Agurak's Fall in Frostfire Ridge. Gutgore is his pet. Scout Ruk'Gan wants his death to avenge his daughter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168999,
@@ -14641,7 +14372,7 @@ NS.RegisterNamedMob(77104, {
 -- === END: 77104 ===
 
 -- === ENTRY: fenris_wolfbrother_alternate_universe ===
--- generated: 8386d05741e6
+-- generated: f70fa2c93ab7
 NS.RegisterNamedMob("fenris_wolfbrother_alternate_universe", {
     name = "Fenris Wolfbrother (alternate universe)",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -14660,7 +14391,6 @@ NS.RegisterNamedMob("fenris_wolfbrother_alternate_universe", {
 
         Fenris Wolfbrother, also known as The Iron Wolf, is the warlord of the alternate Thunderlord clan and one of the warlords of the Iron Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150604,
@@ -14775,7 +14505,7 @@ NS.RegisterNamedMob("fenris_wolfbrother_alternate_universe", {
 -- === END: fenris_wolfbrother_alternate_universe ===
 
 -- === ENTRY: 72967 ===
--- generated: 2aa0b5543bae
+-- generated: ce476c25671b
 NS.RegisterNamedMob(72967, {
     name = "Guttra Wolfchew",
     subtitle = "Ogre · Grimfrost clan",
@@ -14792,7 +14522,6 @@ NS.RegisterNamedMob(72967, {
     summary = [=[
         Guttra Wolfchew is the ogre that leads the Grimfrost clan at Grimfrost Hill in Frostfire Ridge. As his name implies, he has a taste for frost wolves, as he can be found eating one, with another chained up nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Healing Stream Totem",
@@ -14830,7 +14559,7 @@ NS.RegisterNamedMob(72967, {
 -- === END: 72967 ===
 
 -- === ENTRY: 78003 ===
--- generated: 3bcb536f880a
+-- generated: d63f731c15d8
 NS.RegisterNamedMob(78003, {
     name = "Grubnor Wargut",
     subtitle = "Ogron · Gorian Empire, Bloodmaul clan",
@@ -14847,7 +14576,6 @@ NS.RegisterNamedMob(78003, {
     summary = [=[
         Grubnor Wargut is an ogron of the Bloodmaul clan that serves Borgal Doomfist. He only appears during the Garrison Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -14890,7 +14618,7 @@ NS.RegisterNamedMob(78003, {
 -- === END: 78003 ===
 
 -- === ENTRY: 73032 ===
--- generated: f70ccbf55cb6
+-- generated: 2040065c12ef
 NS.RegisterNamedMob(73032, {
     name = "Wounded Grimfrost Drudge",
     subtitle = "Ogre · Grimfrost clan",
@@ -14905,7 +14633,6 @@ NS.RegisterNamedMob(73032, {
         { "Status", "Killable" },
     },
     summary = [=[Wounded Grimfrost Drudges are ogres located in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162127,
@@ -14965,7 +14692,7 @@ NS.RegisterNamedMob(76624, {
 -- === END: 76624 ===
 
 -- === ENTRY: 87356 ===
--- generated: 16797f7e3d24
+-- generated: 364bb42843c2
 NS.RegisterNamedMob(87356, {
     name = "Vrok the Ancient",
     subtitle = "Magnaron · Breakers",
@@ -14981,7 +14708,6 @@ NS.RegisterNamedMob(87356, {
         { "Status", "Killable" },
     },
     summary = [=[Vrok the Ancient is a magnaron located at the Magnarok in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176237,
@@ -15037,7 +14763,7 @@ NS.RegisterNamedMob(88947, {
 -- === END: 88947 ===
 
 -- === ENTRY: 73227 ===
--- generated: bf7491721032
+-- generated: 4b61505e4a08
 NS.RegisterNamedMob(73227, {
     name = "Wastes Rockworm",
     subtitle = "Rockworm",
@@ -15053,7 +14779,6 @@ NS.RegisterNamedMob(73227, {
     summary = [=[
         Wastes Rockworms are rockworms found in the Frostwind Crag in Frostfire Ridge. They are the children of Shui Halad and a species of worm that has not been seen in generations on alternate Draenor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163074,
@@ -15096,7 +14821,7 @@ NS.RegisterNamedMob(82572, {
 -- === END: 82572 ===
 
 -- === ENTRY: 74702 ===
--- generated: 59b8aab5a563
+-- generated: 960859096695
 NS.RegisterNamedMob(74702, {
     name = "Giantslayer Zhakta",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -15111,7 +14836,6 @@ NS.RegisterNamedMob(74702, {
         { "Status", "Killable" },
     },
     summary = [=[Giantslayer Zhakta is an orc who attacks Wor'gol in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147477,
@@ -15202,7 +14926,7 @@ NS.RegisterNamedMob(86462, {
 -- === END: 86462 ===
 
 -- === ENTRY: 86925 ===
--- generated: 61a2d43c6411
+-- generated: 879e8a649487
 NS.RegisterNamedMob(86925, {
     name = "Carrion Worm (Garrison)",
     subtitle = "Carrion worm",
@@ -15216,7 +14940,6 @@ NS.RegisterNamedMob(86925, {
         { "Status", "Killable" },
     },
     summary = [=[Carrion Worms are carrion worms that attack the Lunarfall and Frostwall garrisons during invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178493,
@@ -15254,7 +14977,7 @@ NS.RegisterNamedMob(80436, {
 -- === END: 80436 ===
 
 -- === ENTRY: 84272 ===
--- generated: 727129a1308a
+-- generated: 263284cbe647
 NS.RegisterNamedMob(84272, {
     name = "Burning Blade Assassin",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -15270,7 +14993,6 @@ NS.RegisterNamedMob(84272, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Blade Assassins are orcs who attack the Lunarfall and Frostwall garrisons.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166693,
@@ -15334,7 +15056,7 @@ NS.RegisterNamedMob(90802, {
 -- === END: 90802 ===
 
 -- === ENTRY: 84741 ===
--- generated: f1ff9455b304
+-- generated: 5c1560ae0aa3
 NS.RegisterNamedMob(84741, {
     name = "Akatha Blazeburn",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -15352,7 +15074,6 @@ NS.RegisterNamedMob(84741, {
     summary = [=[
         Akatha Blazeburn is a Burning Blade orc that attacks the garrison in order to retrieve the Heart of Gorgorek.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175371,
@@ -15384,7 +15105,7 @@ NS.RegisterNamedMob(84741, {
 -- === END: 84741 ===
 
 -- === ENTRY: 96323 ===
--- generated: 0206faaa09c4
+-- generated: de8a9aa5191c
 NS.RegisterNamedMob(96323, {
     name = "Arachnis",
     subtitle = "Bone spider",
@@ -15402,7 +15123,6 @@ NS.RegisterNamedMob(96323, {
 
         The Creepy Crawlers usage applies to the garrison, so realm hopping or using Group Finder to enter another player's garrison for this spider will work.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172827,
@@ -15423,7 +15143,7 @@ NS.RegisterNamedMob(96323, {
 -- === END: 96323 ===
 
 -- === ENTRY: 84313 ===
--- generated: a45ba6eeb1e3
+-- generated: e1d7899ff4d3
 NS.RegisterNamedMob(84313, {
     name = "Botani Lifebinder",
     subtitle = "Botani",
@@ -15439,7 +15159,6 @@ NS.RegisterNamedMob(84313, {
     summary = [=[
         Botani Lifebinders are botani who attack the Lunarfall and Frostwall garrisons during the invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178661,
@@ -15473,7 +15192,7 @@ NS.RegisterNamedMob(84733, {
 -- === END: 84733 ===
 
 -- === ENTRY: 87040 ===
--- generated: d700dc4b9b49
+-- generated: fbd98c5472a1
 NS.RegisterNamedMob(87040, {
     name = "Alliance Opportunist",
     subtitle = "Named Creature",
@@ -15485,7 +15204,6 @@ NS.RegisterNamedMob(87040, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Opportunists are dwarves and humans located in Frostwall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177918,
@@ -15528,7 +15246,7 @@ NS.RegisterNamedMob(91090, {
 -- === END: 91090 ===
 
 -- === ENTRY: 82779 ===
--- generated: 7cb0b2c978c3
+-- generated: 04bbe99855ac
 NS.RegisterNamedMob(82779, {
     name = "Acidback Roller",
     subtitle = "Goren",
@@ -15542,7 +15260,6 @@ NS.RegisterNamedMob(82779, {
         { "Status", "Killable" },
     },
     summary = [=[Acidback Rollers are goren that attack Frostwall and Lunarfall during goren Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158807,
@@ -15556,7 +15273,7 @@ NS.RegisterNamedMob(82779, {
 -- === END: 82779 ===
 
 -- === ENTRY: 86796 ===
--- generated: c2c187531589
+-- generated: 6d452e297670
 NS.RegisterNamedMob(86796, {
     name = "Abyssal Invader (Garrison)",
     subtitle = "Abyssal",
@@ -15572,7 +15289,6 @@ NS.RegisterNamedMob(86796, {
     summary = [=[
         The Abyssal Invader is an abyssal that attacks Frostwall and Lunarfall at the end of a alternate Shadow Council Garrison Invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178624,
@@ -15591,7 +15307,7 @@ NS.RegisterNamedMob(86796, {
 -- === END: 86796 ===
 
 -- === ENTRY: 81967 ===
--- generated: b49a45764d0b
+-- generated: d1bd7c4695f0
 NS.RegisterNamedMob(81967, {
     name = "Frostwall Nibbler",
     subtitle = "Beaver",
@@ -15605,7 +15321,6 @@ NS.RegisterNamedMob(81967, {
         { "Status", "Killable" },
     },
     summary = [=[Frostwall Nibblers are beavers located in Frostwall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115355,
@@ -15623,7 +15338,7 @@ NS.RegisterNamedMob(81967, {
 -- === END: 81967 ===
 
 -- === ENTRY: 84742 ===
--- generated: b1c93a22b997
+-- generated: cc375f45cfe7
 NS.RegisterNamedMob(84742, {
     name = "Drek the Firecaller",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -15641,7 +15356,6 @@ NS.RegisterNamedMob(84742, {
     summary = [=[
         Drek the Firecaller is a Burning Blade orc that attacks the garrison in order to retrieve the Heart of Gorgorek.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175423,
@@ -15668,7 +15382,7 @@ NS.RegisterNamedMob(84742, {
 -- === END: 84742 ===
 
 -- === ENTRY: 84312 ===
--- generated: f4924f284800
+-- generated: b5a331bc9dc8
 NS.RegisterNamedMob(84312, {
     name = "Gnarled Ancient",
     subtitle = "Draenor ancient",
@@ -15682,7 +15396,6 @@ NS.RegisterNamedMob(84312, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarled Ancients are Draenor ancients attacking Frostwall and Lunarfall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177458,
@@ -15696,7 +15409,7 @@ NS.RegisterNamedMob(84312, {
 -- === END: 84312 ===
 
 -- === ENTRY: 89205 ===
--- generated: 975528ff3c88
+-- generated: 0eb3b8f671ce
 NS.RegisterNamedMob(89205, {
     name = "Council Ritualist",
     subtitle = "Orc · alternate Shadow Council",
@@ -15712,7 +15425,6 @@ NS.RegisterNamedMob(89205, {
         { "Status", "Killable" },
     },
     summary = [=[Council Ritualists are orc who participate in the Lunarfall and Frostwall garrison invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176780,
@@ -15742,7 +15454,7 @@ NS.RegisterNamedMob(89205, {
 -- === END: 89205 ===
 
 -- === ENTRY: 90943 ===
--- generated: 33a7d98815d6
+-- generated: 84af6777e2d3
 NS.RegisterNamedMob(90943, {
     name = "Gaur",
     subtitle = "Magnaron",
@@ -15757,7 +15469,6 @@ NS.RegisterNamedMob(90943, {
     summary = [=[
         Gaur is a summonable Garrison raid boss using Runed Greatstone that can be obtained during a successfully-repelled Goren invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180868,
@@ -15797,7 +15508,7 @@ NS.RegisterNamedMob(90943, {
 -- === END: 90943 ===
 
 -- === ENTRY: 81171 ===
--- generated: 2189ef70cd45
+-- generated: 568277efc3a6
 NS.RegisterNamedMob(81171, {
     name = "Frostdeep Cavedweller",
     subtitle = "Deep sea murloc",
@@ -15815,7 +15526,6 @@ NS.RegisterNamedMob(81171, {
 
         Apart from sharing drops with the various fishing daily bags, the Cavedweller also drops a few rarer items.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61168,
@@ -15919,7 +15629,7 @@ NS.RegisterNamedMob(91012, {
 -- === END: 91012 ===
 
 -- === ENTRY: 90841 ===
--- generated: 801555b88bf2
+-- generated: ff32ffea9786
 NS.RegisterNamedMob(90841, {
     name = "Commander Dro'gan",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -15936,7 +15646,6 @@ NS.RegisterNamedMob(90841, {
     summary = [=[
         Commander Dro'gan is a summonable Garrison raid boss using Bloodied Iron Horde Banner that can be obtained during a successfully-repelled Iron Horde invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180880,
@@ -15987,7 +15696,7 @@ NS.RegisterNamedMob(90841, {
 -- === END: 90841 ===
 
 -- === ENTRY: 81362 ===
--- generated: 6c299462c65c
+-- generated: 4a06069ed92e
 NS.RegisterNamedMob(81362, {
     name = "Frostwall Goren",
     subtitle = "Goren",
@@ -16001,7 +15710,6 @@ NS.RegisterNamedMob(81362, {
         { "Status", "Killable" },
     },
     summary = [=[Frostwall Goren are goren located in Frostwall Mine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -16019,7 +15727,7 @@ NS.RegisterNamedMob(81362, {
 -- === END: 81362 ===
 
 -- === ENTRY: 89208 ===
--- generated: e2447bfa240a
+-- generated: 48f003fb475a
 NS.RegisterNamedMob(89208, {
     name = "Demon Marauder",
     subtitle = "Felguard",
@@ -16035,7 +15743,6 @@ NS.RegisterNamedMob(89208, {
     summary = [=[
         Demon Marauders are felguard that attack Frostwall and Lunarfall during alternate Shadow Council Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168350,
@@ -16066,7 +15773,7 @@ NS.RegisterNamedMob(89208, {
 -- === END: 89208 ===
 
 -- === ENTRY: 85939 ===
--- generated: ed3b90825455
+-- generated: bdc4c0771c78
 NS.RegisterNamedMob(85939, {
     name = "Gorian Centurion",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -16082,7 +15789,6 @@ NS.RegisterNamedMob(85939, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Centurions are ogres attacking Lunarfall and Frostwall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178488,
@@ -16120,7 +15826,7 @@ NS.RegisterNamedMob(85939, {
 -- === END: 85939 ===
 
 -- === ENTRY: 89170 ===
--- generated: 7a76ce6f1061
+-- generated: ec540f3f0d57
 NS.RegisterNamedMob(89170, {
     name = "Gorian Battle Boar",
     subtitle = "Boar · alternate Gorian Empire",
@@ -16136,7 +15842,6 @@ NS.RegisterNamedMob(89170, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Battle Boars are boars located in Frostwall and Lunarfall during ogre Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161128,
@@ -16164,7 +15869,7 @@ NS.RegisterNamedMob(89170, {
 -- === END: 89170 ===
 
 -- === ENTRY: 89218 ===
--- generated: 4353c2fb6393
+-- generated: 1b3e143d0f70
 NS.RegisterNamedMob(89218, {
     name = "Gorian Spellbinder",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -16179,7 +15884,6 @@ NS.RegisterNamedMob(89218, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Spellbinders are ogres attacking Frostwall and Lunarfall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178590,
@@ -16224,7 +15928,7 @@ NS.RegisterNamedMob(89218, {
 -- === END: 89218 ===
 
 -- === ENTRY: 90995 ===
--- generated: 208392f37de5
+-- generated: 5410eca23c4b
 NS.RegisterNamedMob(90995, {
     name = "Mage Lord Gogg'nathog",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -16240,7 +15944,6 @@ NS.RegisterNamedMob(90995, {
     summary = [=[
         Mage Lord Gogg'nathog is a summonable Garrison raid boss using Arcane Highmaul Relic that can be obtained during a successfully-repelled Ogre invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180817,
@@ -16302,7 +16005,7 @@ NS.RegisterNamedMob(90995, {
 -- === END: 90995 ===
 
 -- === ENTRY: 89168 ===
--- generated: 298c4786cd5a
+-- generated: 5461fabe9fd8
 NS.RegisterNamedMob(89168, {
     name = "Gorian Warcaller",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -16317,7 +16020,6 @@ NS.RegisterNamedMob(89168, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Warcallers are ogres attacking Frostwall and Lunarfall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178487,
@@ -16333,7 +16035,7 @@ NS.RegisterNamedMob(89168, {
 -- === END: 89168 ===
 
 -- === ENTRY: 85934 ===
--- generated: c538064b9043
+-- generated: 589c56bd1e98
 NS.RegisterNamedMob(85934, {
     name = "Gorian Elementalist",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -16349,7 +16051,6 @@ NS.RegisterNamedMob(85934, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Elementalists are ogres attacking Lunarfall and Frostwall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164298,
@@ -16387,7 +16088,7 @@ NS.RegisterNamedMob(85934, {
 -- === END: 85934 ===
 
 -- === ENTRY: 89214 ===
--- generated: 584a666e1d00
+-- generated: 458f85c07dff
 NS.RegisterNamedMob(89214, {
     name = "Gorian Battle-Mage",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -16402,7 +16103,6 @@ NS.RegisterNamedMob(89214, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Battle-Magi are ogres who invade Lunarfall and Frostwall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164298,
@@ -16440,7 +16140,7 @@ NS.RegisterNamedMob(89214, {
 -- === END: 89214 ===
 
 -- === ENTRY: 85935 ===
--- generated: caec3383d7bc
+-- generated: b5d7f8fa19de
 NS.RegisterNamedMob(85935, {
     name = "Gorian Mage-Lord",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -16456,7 +16156,6 @@ NS.RegisterNamedMob(85935, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Mage-Lords are ogres attacking Lunarfall and Frostwall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Decree of Superiority",
@@ -16475,7 +16174,7 @@ NS.RegisterNamedMob(85935, {
 -- === END: 85935 ===
 
 -- === ENTRY: 85449 ===
--- generated: fc34e19a06c4
+-- generated: 27cb2a9616f6
 NS.RegisterNamedMob(85449, {
     name = "Grom'kar Commander",
     subtitle = "Orc · Grom'kar",
@@ -16490,7 +16189,6 @@ NS.RegisterNamedMob(85449, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Commanders are orcs located in Frostwall and Lunarfall during invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Disengage",
@@ -16519,7 +16217,7 @@ NS.RegisterNamedMob(85449, {
 -- === END: 85449 ===
 
 -- === ENTRY: 89169 ===
--- generated: fe94a51a0a1b
+-- generated: 6724c961ea1a
 NS.RegisterNamedMob(89169, {
     name = "Gorian Sentinel",
     subtitle = "Ogre · alternate Gorian Empire",
@@ -16535,7 +16233,6 @@ NS.RegisterNamedMob(89169, {
         { "Status", "Killable" },
     },
     summary = [=[Gorian Sentinels are ogres attacking Frostwall and Lunarfall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178488,
@@ -16589,7 +16286,7 @@ NS.RegisterNamedMob(89241, {
 -- === END: 89241 ===
 
 -- === ENTRY: 80980 ===
--- generated: de8df0c1ded5
+-- generated: f964dec3ac59
 NS.RegisterNamedMob(80980, {
     name = "Gronnling Groundshaker",
     subtitle = "Gronnling",
@@ -16605,7 +16302,6 @@ NS.RegisterNamedMob(80980, {
     summary = [=[
         Gronnling Groundshakers are gronnlings that attack Frostwall and Lunarfall during goren Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161781,
@@ -16619,7 +16315,7 @@ NS.RegisterNamedMob(80980, {
 -- === END: 80980 ===
 
 -- === ENTRY: 80979 ===
--- generated: b69af2db1ea8
+-- generated: 1ac40ba08c50
 NS.RegisterNamedMob(80979, {
     name = "Gronn Earthbreaker",
     subtitle = "Gronn",
@@ -16635,7 +16331,6 @@ NS.RegisterNamedMob(80979, {
     summary = [=[
         The Gronn Earthbreaker is a gronn that attacks Frostwall and Lunarfall at the end of a goren Garrison Invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150770,
@@ -16651,7 +16346,7 @@ NS.RegisterNamedMob(80979, {
 -- === END: 80979 ===
 
 -- === ENTRY: 89202 ===
--- generated: 7891e80ef565
+-- generated: 9ef3fec36c45
 NS.RegisterNamedMob(89202, {
     name = "Icemaw Scavenger",
     subtitle = "Rylak",
@@ -16666,7 +16361,6 @@ NS.RegisterNamedMob(89202, {
         { "Status", "Killable" },
     },
     summary = [=[Icemaw Scavengers are rylaks located in Frostwall during the Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161896,
@@ -16685,7 +16379,7 @@ NS.RegisterNamedMob(89202, {
 -- === END: 89202 ===
 
 -- === ENTRY: 84309 ===
--- generated: b2a082032ec1
+-- generated: d04fae05472b
 NS.RegisterNamedMob(84309, {
     name = "Noxious Mandragora",
     subtitle = "Mandragora",
@@ -16701,7 +16395,6 @@ NS.RegisterNamedMob(84309, {
     summary = [=[
         Noxious Mandragoras are mandragoras appearing in Frostwall and Lunarfall when the Botani are invading.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177778,
@@ -16717,7 +16410,7 @@ NS.RegisterNamedMob(84309, {
 -- === END: 84309 ===
 
 -- === ENTRY: 84753 ===
--- generated: 579ae191672c
+-- generated: 66a541b7e8e1
 NS.RegisterNamedMob(84753, {
     name = "Mutated Defender",
     subtitle = "Infested",
@@ -16733,7 +16426,6 @@ NS.RegisterNamedMob(84753, {
     summary = [=[
         Mutated Defenders are infested that participate in the invasions of the Lunarfall and Frostwall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176309,
@@ -16747,7 +16439,7 @@ NS.RegisterNamedMob(84753, {
 -- === END: 84753 ===
 
 -- === ENTRY: 80227 ===
--- generated: 20288a34c1b5
+-- generated: b8f655e14353
 NS.RegisterNamedMob(80227, {
     name = "Icewing Drift-Hunter",
     subtitle = "Rylak",
@@ -16761,7 +16453,6 @@ NS.RegisterNamedMob(80227, {
         { "Status", "Killable" },
     },
     summary = [=[Icewing Drift-Hunters are rylaks located in Frostwall during the Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150102,
@@ -16801,7 +16492,7 @@ NS.RegisterNamedMob(89244, {
 -- === END: 89244 ===
 
 -- === ENTRY: 89256 ===
--- generated: 25ab26d79a37
+-- generated: 673fd5c7bca9
 NS.RegisterNamedMob(89256, {
     name = "Infernal Invader (Garrison)",
     subtitle = "Infernal",
@@ -16817,7 +16508,6 @@ NS.RegisterNamedMob(89256, {
     summary = [=[
         Infernal Invaders are infernals that attack Frostwall and Lunarfall during alternate Shadow Council Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171071,
@@ -16831,7 +16521,7 @@ NS.RegisterNamedMob(89256, {
 -- === END: 89256 ===
 
 -- === ENTRY: 84308 ===
--- generated: 0cc9fecf998e
+-- generated: 36f2325628b3
 NS.RegisterNamedMob(84308, {
     name = "Ravager Wasp",
     subtitle = "Ravager wasp",
@@ -16847,7 +16537,6 @@ NS.RegisterNamedMob(84308, {
     summary = [=[
         Ravager Wasps are ravager wasps that attack Frostwall and Lunarfall during botani Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167119,
@@ -16883,7 +16572,7 @@ NS.RegisterNamedMob(83737, {
 -- === END: 83737 ===
 
 -- === ENTRY: 89187 ===
--- generated: 32652040dda9
+-- generated: c2585d3a7af2
 NS.RegisterNamedMob(89187, {
     name = "Infuriated Earthpounder",
     subtitle = "Earth fury",
@@ -16899,7 +16588,6 @@ NS.RegisterNamedMob(89187, {
     summary = [=[
         Infuriated Earthpounders are earth furies that attack Frostwall and Lunarfall during goren Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160432,
@@ -16935,7 +16623,7 @@ NS.RegisterNamedMob(91092, {
 -- === END: 91092 ===
 
 -- === ENTRY: 88597 ===
--- generated: 534dc5f471cd
+-- generated: ff1009c4a250
 NS.RegisterNamedMob(88597, {
     name = "Primordial Horror",
     subtitle = "Voidlord",
@@ -16951,7 +16639,6 @@ NS.RegisterNamedMob(88597, {
     summary = [=[
         The Primordial Horror is a voidlord that attacks Frostwall and Lunarfall at the end of a alternate Shadowmoon clan Garrison Invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32741,
@@ -17008,7 +16695,7 @@ NS.RegisterNamedMob(89239, {
 -- === END: 89239 ===
 
 -- === ENTRY: 88609 ===
--- generated: eeb7c309eeba
+-- generated: 06c6aaa5da43
 NS.RegisterNamedMob(88609, {
     name = "Shadowmoon Dark Prophet",
     subtitle = "Orc · alternate Shadowmoon clan",
@@ -17023,7 +16710,6 @@ NS.RegisterNamedMob(88609, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Dark Prophets are orcs attacking Lunarfall and Frostwall during invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rain of Darkness",
@@ -17046,7 +16732,7 @@ NS.RegisterNamedMob(88609, {
 -- === END: 88609 ===
 
 -- === ENTRY: 89219 ===
--- generated: b4c38ad4deb8
+-- generated: 860f921f1011
 NS.RegisterNamedMob(89219, {
     name = "Shattered Hand Assassin (garrison)",
     subtitle = "Orc · alternate Shattered Hand clan",
@@ -17061,7 +16747,6 @@ NS.RegisterNamedMob(89219, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Assassins are orcs attacking the Lunarfall and Frostwall garrisons during invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175463,
@@ -17082,7 +16767,7 @@ NS.RegisterNamedMob(89219, {
 -- === END: 89219 ===
 
 -- === ENTRY: 89207 ===
--- generated: 08dd7b4aa62e
+-- generated: 8a3cd4a35689
 NS.RegisterNamedMob(89207, {
     name = "Sargerei Militant",
     subtitle = "Draenei · Sargerei",
@@ -17099,7 +16784,6 @@ NS.RegisterNamedMob(89207, {
     summary = [=[
         Sargerei Militants are draenei participating in the attacks on the Lunarfall and Frostwall garrisons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slash",
@@ -17124,7 +16808,7 @@ NS.RegisterNamedMob(89207, {
 -- === END: 89207 ===
 
 -- === ENTRY: 85465 ===
--- generated: 25ffe4d15c5a
+-- generated: 182e2dfbf565
 NS.RegisterNamedMob(85465, {
     name = "Risen Guard (Garrison)",
     subtitle = "Skeletal orc",
@@ -17138,7 +16822,6 @@ NS.RegisterNamedMob(85465, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Guards are skeletal orcs that attack the Lunarfall and Frostwall garrisons during invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brittle Bones",
@@ -17155,7 +16838,7 @@ NS.RegisterNamedMob(85465, {
 -- === END: 85465 ===
 
 -- === ENTRY: 89269 ===
--- generated: d4a9e1328301
+-- generated: a9885425b757
 NS.RegisterNamedMob(89269, {
     name = "Spore Shooter",
     subtitle = "Spitter",
@@ -17169,7 +16852,6 @@ NS.RegisterNamedMob(89269, {
         { "Status", "Killable" },
     },
     summary = [=[Spore Shooters are spitters that attack Frostwall and Lunarfall during botani Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178697,
@@ -17185,7 +16867,7 @@ NS.RegisterNamedMob(89269, {
 -- === END: 89269 ===
 
 -- === ENTRY: 88952 ===
--- generated: b0d5c5070558
+-- generated: d99aed31aa69
 NS.RegisterNamedMob(88952, {
     name = "Spore Flower",
     subtitle = "Lasher",
@@ -17201,7 +16883,6 @@ NS.RegisterNamedMob(88952, {
     summary = [=[
         Spore Flowers are lashers that appear at Frostwall and Lunarfall during botani Garrison Invasions. They are buried except for their heads, and will pulse damage around them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177670,
@@ -17215,7 +16896,7 @@ NS.RegisterNamedMob(88952, {
 -- === END: 88952 ===
 
 -- === ENTRY: 89178 ===
--- generated: 9e824b4a327a
+-- generated: e58f2207d83b
 NS.RegisterNamedMob(89178, {
     name = "Void Wolf Patriarch",
     subtitle = "Void wolf",
@@ -17229,7 +16910,6 @@ NS.RegisterNamedMob(89178, {
         { "Status", "Killable" },
     },
     summary = [=[Void Wolf Patriarchs are void wolves who attack Lunarfall and Frostwall during Garrison invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178526,
@@ -17248,7 +16928,7 @@ NS.RegisterNamedMob(89178, {
 -- === END: 89178 ===
 
 -- === ENTRY: 81396 ===
--- generated: 4c5c0caa7925
+-- generated: 56932f3fc6e6
 NS.RegisterNamedMob(81396, {
     name = "Stonetooth",
     subtitle = "Goren",
@@ -17262,7 +16942,6 @@ NS.RegisterNamedMob(81396, {
         { "Status", "Killable" },
     },
     summary = [=[Stonetooth is a goren located in Frostwall and Lunarfall mines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -17334,7 +17013,7 @@ NS.RegisterNamedMob(80438, {
 -- === END: 80438 ===
 
 -- === ENTRY: 90946 ===
--- generated: f35773cfad57
+-- generated: 64f166c95b21
 NS.RegisterNamedMob(90946, {
     name = "Teluur",
     subtitle = "Genesaur",
@@ -17349,7 +17028,6 @@ NS.RegisterNamedMob(90946, {
     summary = [=[
         Teluur is a summonable Garrison raid boss using Heart of Oak that can be obtained during a successfully-repelled Botani invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180836,
@@ -17383,7 +17061,7 @@ NS.RegisterNamedMob(90946, {
 -- === END: 90946 ===
 
 -- === ENTRY: 79609 ===
--- generated: c43d899ff2e7
+-- generated: b6d8b3818aab
 NS.RegisterNamedMob(79609, {
     name = "Aggar Thunder-Reaver",
     subtitle = "Orc · alternate Thunderlord clan, Iron Horde",
@@ -17398,7 +17076,6 @@ NS.RegisterNamedMob(79609, {
         { "Status", "Killable" },
     },
     summary = [=[Aggar Thunder-Reaver is an orc seen attacking the Frostwall garrison in Frostfire Ridge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160864,
@@ -17429,7 +17106,7 @@ NS.RegisterNamedMob(79609, {
 -- === END: 79609 ===
 
 -- === ENTRY: 84738 ===
--- generated: ab091098b1c1
+-- generated: 72000ff6a6dd
 NS.RegisterNamedMob(84738, {
     name = "Rag'sla Thunkblade",
     subtitle = "Orc · alternate Burning Blade clan, Iron Horde",
@@ -17447,7 +17124,6 @@ NS.RegisterNamedMob(84738, {
     summary = [=[
         Rag'sla Thunkblade is a Burning Blade orc that attacks the garrison in order to retrieve the Heart of Gorgorek.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166748,
@@ -17485,7 +17161,7 @@ NS.RegisterNamedMob(84738, {
 -- === END: 84738 ===
 
 -- === ENTRY: 88616 ===
--- generated: 2d2e761928dd
+-- generated: a4c8c4362745
 NS.RegisterNamedMob(88616, {
     name = "Void Essence (Garrison)",
     subtitle = "Voidwraith",
@@ -17499,7 +17175,6 @@ NS.RegisterNamedMob(88616, {
         { "Status", "Killable" },
     },
     summary = [=[Void Essences are voidwraiths located in Frostwall and Lunarfall during Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170821,
@@ -17513,7 +17188,7 @@ NS.RegisterNamedMob(88616, {
 -- === END: 88616 ===
 
 -- === ENTRY: 82686 ===
--- generated: 8c5ac1918688
+-- generated: a7b92d834408
 NS.RegisterNamedMob(82686, {
     name = "Terrifying Gronnling",
     subtitle = "Gronnling",
@@ -17529,7 +17204,6 @@ NS.RegisterNamedMob(82686, {
     summary = [=[
         Terrifying Gronnlings are gronnlings that attack Frostwall and Lunarfall during goren Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172679,
@@ -17550,7 +17224,7 @@ NS.RegisterNamedMob(82686, {
 -- === END: 82686 ===
 
 -- === ENTRY: 84310 ===
--- generated: 1cdf9554fd68
+-- generated: b786dbeb6a73
 NS.RegisterNamedMob(84310, {
     name = "Thorny Lasher",
     subtitle = "Lasher",
@@ -17564,7 +17238,6 @@ NS.RegisterNamedMob(84310, {
         { "Status", "Killable" },
     },
     summary = [=[Thorny Lashers are lashers that attack Frostwall and Lunarfall during botani Garrison Invasions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177185,
@@ -17578,7 +17251,7 @@ NS.RegisterNamedMob(84310, {
 -- === END: 84310 ===
 
 -- === ENTRY: 89156 ===
--- generated: 59d385ab0852
+-- generated: 446fa9f6bd5d
 NS.RegisterNamedMob(89156, {
     name = "Wildfire Elemental (Garrison)",
     subtitle = "Fire fury",
@@ -17594,7 +17267,6 @@ NS.RegisterNamedMob(89156, {
     summary = [=[
         Wildfire Elementals are fire furies that are summoned to attack Frostwall and Lunarfall during alternate Gorian Empire Garrison Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171425,

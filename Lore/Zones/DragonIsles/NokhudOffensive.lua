@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 186616 ===
--- generated: da0547b29a9d
+-- generated: 28361884042f
 NS.RegisterNamedMob(186616, {
     name = "Granyth",
     subtitle = "Proto-dragon · Primalists",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(186616, {
     summary = [=[
         Granyth is a Primalist proto-dragon boss in the Nokhud Offensive. He initially circles, unattackable, over the Battle of Spears. In order for him to land and become attackable, players need to kill the Nokhud Lancemasters guarding the three Dragonkiller Lances, which are subsequently also used in the encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388283,
@@ -315,7 +314,7 @@ NS.RegisterNamedMob(186151, {
 -- === END: 186151 ===
 
 -- === ENTRY: 193462 ===
--- generated: 9f182895e382
+-- generated: d356f40a8e23
 NS.RegisterNamedMob(193462, {
     name = "Batak",
     subtitle = "Centaur · Clan Nokhud",
@@ -332,7 +331,6 @@ NS.RegisterNamedMob(193462, {
     summary = [=[
         Batak is a centaur mini-boss guarding the way to Balakar Khan in Nokhudon Hold in the Nokhud Offensive. He is accompanied by his sister Balara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373395,
@@ -367,7 +365,7 @@ NS.RegisterNamedMob(193462, {
 -- === END: 193462 ===
 
 -- === ENTRY: 193457 ===
--- generated: 8bb51003bb52
+-- generated: 713a67bf07e6
 NS.RegisterNamedMob(193457, {
     name = "Balara",
     subtitle = "Centaur · Clan Nokhud",
@@ -384,7 +382,6 @@ NS.RegisterNamedMob(193457, {
     summary = [=[
         Balara is a centaur mini-boss guarding the way to Balakar Khan in Nokhudon Hold in the Nokhud Offensive. She is accompanied by her brother Batak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372147,
@@ -412,7 +409,7 @@ NS.RegisterNamedMob(193457, {
 -- === END: 193457 ===
 
 -- === ENTRY: 192800 ===
--- generated: c681c5698193
+-- generated: f3891e707f72
 NS.RegisterNamedMob(192800, {
     name = "Nokhud Lancemaster",
     subtitle = "Centaur · Clan Nokhud",
@@ -427,7 +424,6 @@ NS.RegisterNamedMob(192800, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Lancemasters are centaur located at the Battle of Spears in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384510,
@@ -462,7 +458,7 @@ NS.RegisterNamedMob(192800, {
 -- === END: 192800 ===
 
 -- === ENTRY: 192794 ===
--- generated: bfd4d7185da7
+-- generated: 2e5daf0303ac
 NS.RegisterNamedMob(192794, {
     name = "Nokhud Beastmaster",
     subtitle = "Centaur · Clan Nokhud",
@@ -477,7 +473,6 @@ NS.RegisterNamedMob(192794, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Beastmasters are centaur located at the Battle of Spears in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383693,
@@ -501,7 +496,7 @@ NS.RegisterNamedMob(192794, {
 -- === END: 192794 ===
 
 -- === ENTRY: nokhud_fighter ===
--- generated: 63ea91f0255f
+-- generated: b2837bb9b153
 NS.RegisterNamedMob("nokhud_fighter", {
     name = "Nokhud Fighter",
     subtitle = "Centaur · Clan Nokhud",
@@ -516,7 +511,6 @@ NS.RegisterNamedMob("nokhud_fighter", {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Fighters are centaur located at the Battle of Spears in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228318,
@@ -530,7 +524,7 @@ NS.RegisterNamedMob("nokhud_fighter", {
 -- === END: nokhud_fighter ===
 
 -- === ENTRY: 192796 ===
--- generated: 9545bd651205
+-- generated: 91643ae45a2a
 NS.RegisterNamedMob(192796, {
     name = "Nokhud Hornsounder",
     subtitle = "Centaur · Clan Nokhud",
@@ -545,7 +539,6 @@ NS.RegisterNamedMob(192796, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Hornsounders are centaur located at the Battle of Spears in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383823,
@@ -566,7 +559,7 @@ NS.RegisterNamedMob(192796, {
 -- === END: 192796 ===
 
 -- === ENTRY: 194317 ===
--- generated: 6653fd10f0a6
+-- generated: a5265b2266f0
 NS.RegisterNamedMob(194317, {
     name = "Stormcaller Boroo",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -581,7 +574,6 @@ NS.RegisterNamedMob(194317, {
         { "Status", "Killable" },
     },
     summary = [=[Stormcaller Boroo is a centaur located at the Ohn'iri Springs in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386012,
@@ -600,7 +592,7 @@ NS.RegisterNamedMob(194317, {
 -- === END: 194317 ===
 
 -- === ENTRY: 195265 ===
--- generated: 7941a76f8d96
+-- generated: 27faa0a64528
 NS.RegisterNamedMob(195265, {
     name = "Stormcaller Arynga",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -615,7 +607,6 @@ NS.RegisterNamedMob(195265, {
         { "Status", "Killable" },
     },
     summary = [=[Stormcaller Arynga is a centaur located at the Ohn'iri Springs in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386012,
@@ -634,7 +625,7 @@ NS.RegisterNamedMob(195265, {
 -- === END: 195265 ===
 
 -- === ENTRY: 195927 ===
--- generated: c22c426a27ad
+-- generated: 7c06d7739b5c
 NS.RegisterNamedMob(195927, {
     name = "Soulharvester Galtmaa",
     subtitle = "Centaur · Clan Ukhel",
@@ -649,7 +640,6 @@ NS.RegisterNamedMob(195927, {
         { "Status", "Killable" },
     },
     summary = [=[Soulharvester Galtmaa is a centaur located at the Eternal Kurgans in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387411,
@@ -681,7 +671,7 @@ NS.RegisterNamedMob(195927, {
 -- === END: 195927 ===
 
 -- === ENTRY: 195876 ===
--- generated: 6f7fa36d17e8
+-- generated: 6b386656875f
 NS.RegisterNamedMob(195876, {
     name = "Desecrated Ohuna",
     subtitle = "Ohuna",
@@ -695,7 +685,6 @@ NS.RegisterNamedMob(195876, {
         { "Status", "Killable" },
     },
     summary = [=[Desecrated Ohuna are ohuna ghosts located at the Eternal Kurgans in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387629,
@@ -732,7 +721,7 @@ NS.RegisterNamedMob(195875, {
 -- === END: 195875 ===
 
 -- === ENTRY: 195928 ===
--- generated: e6696da4903c
+-- generated: afdc9b39a442
 NS.RegisterNamedMob(195928, {
     name = "Soulharvester Duuren",
     subtitle = "Centaur · Clan Ukhel",
@@ -747,7 +736,6 @@ NS.RegisterNamedMob(195928, {
         { "Status", "Killable" },
     },
     summary = [=[Soulharvester Duuren is a centaur located at the Eternal Kurgans in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387411,
@@ -779,7 +767,7 @@ NS.RegisterNamedMob(195928, {
 -- === END: 195928 ===
 
 -- === ENTRY: 195930 ===
--- generated: d3144fe78913
+-- generated: 4419ab4bab13
 NS.RegisterNamedMob(195930, {
     name = "Soulharvester Mandakh",
     subtitle = "Centaur · Clan Ukhel",
@@ -794,7 +782,6 @@ NS.RegisterNamedMob(195930, {
         { "Status", "Killable" },
     },
     summary = [=[Soulharvester Mandakh is a centaur located at the Eternal Kurgans in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387411,
@@ -826,7 +813,7 @@ NS.RegisterNamedMob(195930, {
 -- === END: 195930 ===
 
 -- === ENTRY: 199717 ===
--- generated: 5f2c16437218
+-- generated: e1c08eb05c1c
 NS.RegisterNamedMob(199717, {
     name = "Nokhud Defender",
     subtitle = "Centaur · Clan Nokhud",
@@ -842,7 +829,6 @@ NS.RegisterNamedMob(199717, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Defenders are centaur located at Nokhudon Hold in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384510,
@@ -884,7 +870,7 @@ NS.RegisterNamedMob(199715, {
 -- === END: 199715 ===
 
 -- === ENTRY: 194894 ===
--- generated: e22db9d2c761
+-- generated: 22fa764f2e83
 NS.RegisterNamedMob(194894, {
     name = "Primalist Stormspeaker",
     subtitle = "Jungle troll · Primalists",
@@ -899,7 +885,6 @@ NS.RegisterNamedMob(194894, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Stormspeakers are jungle trolls located in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386012,
@@ -927,7 +912,7 @@ NS.RegisterNamedMob(194894, {
 -- === END: 194894 ===
 
 -- === ENTRY: 195579 ===
--- generated: e01e9679c499
+-- generated: d047a6a81c10
 NS.RegisterNamedMob(195579, {
     name = "Primal Gust",
     subtitle = "Air elemental",
@@ -941,7 +926,6 @@ NS.RegisterNamedMob(195579, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Gusts are air elementals located in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386319,
@@ -955,7 +939,7 @@ NS.RegisterNamedMob(195579, {
 -- === END: 195579 ===
 
 -- === ENTRY: 194896 ===
--- generated: 856f90a4d4cc
+-- generated: dc0277cf1f5f
 NS.RegisterNamedMob(194896, {
     name = "Primal Stormshield",
     subtitle = "Air revenant · Primalists",
@@ -970,7 +954,6 @@ NS.RegisterNamedMob(194896, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Stormshields are air revenants located at the Ohn'iri Springs in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386227,
@@ -991,7 +974,7 @@ NS.RegisterNamedMob(194896, {
 -- === END: 194896 ===
 
 -- === ENTRY: 194898 ===
--- generated: 9bda1ef342f0
+-- generated: a61f5652aa24
 NS.RegisterNamedMob(194898, {
     name = "Primalist Arcblade",
     subtitle = "Night elf · Primalists",
@@ -1006,7 +989,6 @@ NS.RegisterNamedMob(194898, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Arcblades are night elves located at the Ohn'iri Springs in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387135,
@@ -1022,7 +1004,7 @@ NS.RegisterNamedMob(194898, {
 -- === END: 194898 ===
 
 -- === ENTRY: 195696 ===
--- generated: a56c1ad637a7
+-- generated: aa1962aa6579
 NS.RegisterNamedMob(195696, {
     name = "Primalist Thunderbeast",
     subtitle = "Thunder lizard · Primalists",
@@ -1037,7 +1019,6 @@ NS.RegisterNamedMob(195696, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Thunderbeasts are thunder lizards located at the Ohn'iri Springs in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387127,
@@ -1065,7 +1046,7 @@ NS.RegisterNamedMob(195696, {
 -- === END: 195696 ===
 
 -- === ENTRY: 191847 ===
--- generated: aab5bbf2fbcb
+-- generated: 6e0ac35ba40e
 NS.RegisterNamedMob(191847, {
     name = "Nokhud Plainstomper",
     subtitle = "Centaur · Clan Nokhud",
@@ -1080,7 +1061,6 @@ NS.RegisterNamedMob(191847, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Plainstompers are centaur located at the Battle of Spears in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384365,
@@ -1103,7 +1083,7 @@ NS.RegisterNamedMob(191847, {
 -- === END: 191847 ===
 
 -- === ENTRY: nokhud_warspear_mob ===
--- generated: 268263fc7838
+-- generated: 0b65a23ebae1
 NS.RegisterNamedMob("nokhud_warspear_mob", {
     name = "Nokhud Warspear",
     subtitle = "Centaur · Clan Nokhud",
@@ -1118,7 +1098,6 @@ NS.RegisterNamedMob("nokhud_warspear_mob", {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Warspears are centaur located at the Battle of Spears in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384134,
@@ -1141,7 +1120,7 @@ NS.RegisterNamedMob("nokhud_warspear_mob", {
 -- === END: nokhud_warspear_mob ===
 
 -- === ENTRY: 192789 ===
--- generated: bc8695fff6a8
+-- generated: 30dea8d60823
 NS.RegisterNamedMob(192789, {
     name = "Nokhud Longbow",
     subtitle = "Centaur · Clan Nokhud",
@@ -1156,7 +1135,6 @@ NS.RegisterNamedMob(192789, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Longbows are centaur located at the Battle of Spears in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384868,
@@ -1182,7 +1160,7 @@ NS.RegisterNamedMob(192789, {
 -- === END: 192789 ===
 
 -- === ENTRY: 196263 ===
--- generated: b824cc2e5a89
+-- generated: c6efe69043b1
 NS.RegisterNamedMob(196263, {
     name = "Nokhud Neophyte",
     subtitle = "Centaur · Clan Nokhud",
@@ -1197,7 +1175,6 @@ NS.RegisterNamedMob(196263, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Neophytes are centaur located at the Ohn'iri Springs in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386012,
@@ -1211,7 +1188,7 @@ NS.RegisterNamedMob(196263, {
 -- === END: 196263 ===
 
 -- === ENTRY: 195855 ===
--- generated: 575639e64be1
+-- generated: e2cc3f54f374
 NS.RegisterNamedMob(195855, {
     name = "Risen Warrior (Nokhud Offensive)",
     subtitle = "Centaur",
@@ -1225,7 +1202,6 @@ NS.RegisterNamedMob(195855, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Warriors are centaur ghosts located at the Eternal Kurgans in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388801,
@@ -1239,7 +1215,7 @@ NS.RegisterNamedMob(195855, {
 -- === END: 195855 ===
 
 -- === ENTRY: 195877 ===
--- generated: 17562895e104
+-- generated: 310bbf64a5a1
 NS.RegisterNamedMob(195877, {
     name = "Risen Mystic",
     subtitle = "Centaur",
@@ -1253,7 +1229,6 @@ NS.RegisterNamedMob(195877, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Mystic are centaur ghosts located at the Eternal Kurgans in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387596,
@@ -1267,7 +1242,7 @@ NS.RegisterNamedMob(195877, {
 -- === END: 195877 ===
 
 -- === ENTRY: 193373 ===
--- generated: 4f4a87d315b9
+-- generated: 331986fe0677
 NS.RegisterNamedMob(193373, {
     name = "Nokhud Thunderfist",
     subtitle = "Centaur · Clan Nokhud",
@@ -1282,7 +1257,6 @@ NS.RegisterNamedMob(193373, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Thunderfists are centaur located at Nokhudon Hold in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397394,
@@ -1327,7 +1301,7 @@ NS.RegisterNamedMob(193555, {
 -- === END: 193555 ===
 
 -- === ENTRY: 193572 ===
--- generated: 61b1e9e518fa
+-- generated: 3765ad7f53ae
 NS.RegisterNamedMob(193572, {
     name = "Nokhud Warsmith",
     subtitle = "Centaur · Clan Nokhud",
@@ -1342,7 +1316,6 @@ NS.RegisterNamedMob(193572, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Warsmiths are centaur located at Nokhudon Hold in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228318,
@@ -1356,7 +1329,7 @@ NS.RegisterNamedMob(193572, {
 -- === END: 193572 ===
 
 -- === ENTRY: 195820 ===
--- generated: 513d8a24707c
+-- generated: 7ab06459ac8f
 NS.RegisterNamedMob(195820, {
     name = "Nokhud Saboteur",
     subtitle = "Centaur · Clan Nokhud",
@@ -1374,7 +1347,6 @@ NS.RegisterNamedMob(195820, {
     summary = [=[
         Nokhud Saboteurs are centaur that aid Granyth as players fight him at the Battle of Spears in the Nokhud Offensive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386490,
@@ -1390,7 +1362,7 @@ NS.RegisterNamedMob(195820, {
 -- === END: 195820 ===
 
 -- === ENTRY: 190294 ===
--- generated: 94ba24ed0c87
+-- generated: 4c5a8b1b5645
 NS.RegisterNamedMob(190294, {
     name = "Nokhud Stormcaster",
     subtitle = "Centaur · Clan Nokhud",
@@ -1405,7 +1377,6 @@ NS.RegisterNamedMob(190294, {
         { "Status", "Killable" },
     },
     summary = [=[Nokhud Stormcasters are centaur that aid Balakar Khan as players fight him in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376705,
@@ -1429,7 +1400,7 @@ NS.RegisterNamedMob(190294, {
 -- === END: 190294 ===
 
 -- === ENTRY: 186615 ===
--- generated: a85d10acd58c
+-- generated: 2be45bac5464
 NS.RegisterNamedMob(186615, {
     name = "The Raging Tempest",
     subtitle = "Air elemental · Primalists",
@@ -1446,7 +1417,6 @@ NS.RegisterNamedMob(186615, {
     summary = [=[
         The Raging Tempest is an air elemental boss in the Nokhud Offensive, located in the Ohn'iri Springs. It is initially unattackable and protected by a magical shield until all four Stormsurge Totems in the surrounding area have been destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382630,
@@ -1567,7 +1537,7 @@ NS.RegisterNamedMob(186615, {
 -- === END: 186615 ===
 
 -- === ENTRY: 195723 ===
--- generated: a53e6e4565c0
+-- generated: 8a28ae07a420
 NS.RegisterNamedMob(195723, {
     name = "Teera and Maruuk",
     subtitle = "Centaur",
@@ -1584,7 +1554,6 @@ NS.RegisterNamedMob(195723, {
     summary = [=[
         Teera and Maruuk together serve as a boss encounter in the Nokhud Offensive, fought in the Eternal Kurgans. Gravelord Monkh is initially seen conducting a ritual to summon their spirits. After all four Ukhel Soulharvesters (Duuren, Galtmaa, Mandakh, and Tumen) have been killed, Monkh completes his ritual and Teera and Maruuk appear from their kurgan, but they promptly kill Monkh and become attackable themselves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392198,
@@ -1732,7 +1701,7 @@ NS.RegisterNamedMob(194895, {
 -- === END: 194895 ===
 
 -- === ENTRY: 192803 ===
--- generated: cf958a064eaf
+-- generated: 8914e36cebb2
 NS.RegisterNamedMob(192803, {
     name = "War Ohuna",
     subtitle = "Ohuna · Clan Nokhud",
@@ -1747,7 +1716,6 @@ NS.RegisterNamedMob(192803, {
         { "Status", "Killable" },
     },
     summary = [=[War Ohuna are ohuna located at the Battle of Spears in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383693,
@@ -1761,7 +1729,7 @@ NS.RegisterNamedMob(192803, {
 -- === END: 192803 ===
 
 -- === ENTRY: 194897 ===
--- generated: 295361b63186
+-- generated: a72bac0a198a
 NS.RegisterNamedMob(194897, {
     name = "Stormsurge Totem",
     subtitle = "Totem · Primalists",
@@ -1777,7 +1745,6 @@ NS.RegisterNamedMob(194897, {
         { "Status", "Destroyable" },
     },
     summary = [=[Stormsurge Totems are totems located at the Ohn'iri Springs in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386694,
@@ -1805,7 +1772,7 @@ NS.RegisterNamedMob(194897, {
 -- === END: 194897 ===
 
 -- === ENTRY: 194316 ===
--- generated: c0662580228a
+-- generated: ea478f49a67e
 NS.RegisterNamedMob(194316, {
     name = "Stormcaller Zarii",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -1820,7 +1787,6 @@ NS.RegisterNamedMob(194316, {
         { "Status", "Killable" },
     },
     summary = [=[Stormcaller Zarii is a centaur located at the Ohn'iri Springs in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386012,
@@ -1839,7 +1805,7 @@ NS.RegisterNamedMob(194316, {
 -- === END: 194316 ===
 
 -- === ENTRY: 194315 ===
--- generated: f365e1bad2ed
+-- generated: 0c48de6d3f99
 NS.RegisterNamedMob(194315, {
     name = "Stormcaller Solongo",
     subtitle = "Centaur · Clan Nokhud, Primalists",
@@ -1854,7 +1820,6 @@ NS.RegisterNamedMob(194315, {
         { "Status", "Killable" },
     },
     summary = [=[Stormcaller Solongo is a centaur located at the Ohn'iri Springs in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386012,
@@ -1873,7 +1838,7 @@ NS.RegisterNamedMob(194315, {
 -- === END: 194315 ===
 
 -- === ENTRY: 195851 ===
--- generated: 2ff896ca89b0
+-- generated: 73197304e3db
 NS.RegisterNamedMob(195851, {
     name = "Ukhel Deathspeaker",
     subtitle = "Centaur · Clan Ukhel",
@@ -1888,7 +1853,6 @@ NS.RegisterNamedMob(195851, {
         { "Status", "Killable" },
     },
     summary = [=[Ukhel Deathspeakers are centaur located at the Eternal Kurgans in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387614,
@@ -1904,7 +1868,7 @@ NS.RegisterNamedMob(195851, {
 -- === END: 195851 ===
 
 -- === ENTRY: 195878 ===
--- generated: d0efad948669
+-- generated: 79ecef8cdbbf
 NS.RegisterNamedMob(195878, {
     name = "Ukhel Beastcaller",
     subtitle = "Centaur · Clan Ukhel",
@@ -1919,7 +1883,6 @@ NS.RegisterNamedMob(195878, {
         { "Status", "Killable" },
     },
     summary = [=[Ukhel Beastcallers are centaur located at the Eternal Kurgans in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387440,
@@ -1940,7 +1903,7 @@ NS.RegisterNamedMob(195878, {
 -- === END: 195878 ===
 
 -- === ENTRY: 195842 ===
--- generated: 1f1bf2c7db95
+-- generated: efe66ad347af
 NS.RegisterNamedMob(195842, {
     name = "Ukhel Corruptor",
     subtitle = "Centaur · Clan Ukhel",
@@ -1955,7 +1918,6 @@ NS.RegisterNamedMob(195842, {
         { "Status", "Killable" },
     },
     summary = [=[Ukhel Corruptor are centaur located at the Eternal Kurgans in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387613,
@@ -1974,7 +1936,7 @@ NS.RegisterNamedMob(195842, {
 -- === END: 195842 ===
 
 -- === ENTRY: 195929 ===
--- generated: 9c1ced2c9635
+-- generated: fe5fd54ebd8b
 NS.RegisterNamedMob(195929, {
     name = "Soulharvester Tumen",
     subtitle = "Centaur · Clan Ukhel",
@@ -1989,7 +1951,6 @@ NS.RegisterNamedMob(195929, {
         { "Status", "Killable" },
     },
     summary = [=[Soulharvester Tumen is a centaur located at the Eternal Kurgans in the Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387411,

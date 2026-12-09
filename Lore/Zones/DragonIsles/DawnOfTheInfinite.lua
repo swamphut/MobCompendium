@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 198995 ===
--- generated: 78b4daa2481c
+-- generated: 964aed35758b
 NS.RegisterNamedMob(198995, {
     name = "Chronikar",
     subtitle = "Infinite drakonid · Infinite dragonflight",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(198995, {
         { "Status", "Killable" },
     },
     summary = [=[Chronikar is an infinite drakonid located in the Sanctum of Chronology in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413105,
@@ -148,7 +147,7 @@ NS.RegisterNamedMob(198995, {
 -- === END: 198995 ===
 
 -- === ENTRY: 205435 ===
--- generated: 5cbf93fef529
+-- generated: 402044d1a31e
 NS.RegisterNamedMob(205435, {
     name = "Epoch Ripper",
     subtitle = "Infinite drakonid · Infinite dragonflight",
@@ -165,7 +164,6 @@ NS.RegisterNamedMob(205435, {
     summary = [=[
         Epoch Rippers are infinite drakonid located in the Sanctum of Chronology in the Dawn of the Infinite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412063,
@@ -181,7 +179,7 @@ NS.RegisterNamedMob(205435, {
 -- === END: 205435 ===
 
 -- === ENTRY: blight_of_galakrond ===
--- generated: c0fb8011db20
+-- generated: 5af774f3637b
 NS.RegisterNamedMob("blight_of_galakrond", {
     name = "Blight of Galakrond",
     subtitle = "Ooze",
@@ -195,7 +193,6 @@ NS.RegisterNamedMob("blight_of_galakrond", {
         { "Status", "Killable" },
     },
     summary = [=[Blight of Galakrond is a boss in Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406886,
@@ -515,7 +512,7 @@ NS.RegisterNamedMob(201792, {
 -- === END: 201792 ===
 
 -- === ENTRY: 206352 ===
--- generated: c84c7c1868f6
+-- generated: f85c016f35f8
 NS.RegisterNamedMob(206352, {
     name = "Alliance Archer",
     subtitle = "Night elf",
@@ -529,7 +526,6 @@ NS.RegisterNamedMob(206352, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Archers are night elves located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418009,
@@ -573,7 +569,7 @@ NS.RegisterNamedMob(203678, {
 -- === END: 203678 ===
 
 -- === ENTRY: 206351 ===
--- generated: b8037d9bb463
+-- generated: 92c931ada7e7
 NS.RegisterNamedMob(206351, {
     name = "Alliance Conjuror",
     subtitle = "Human",
@@ -587,7 +583,6 @@ NS.RegisterNamedMob(206351, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Conjurors are humans located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417026,
@@ -610,7 +605,7 @@ NS.RegisterNamedMob(206351, {
 -- === END: 206351 ===
 
 -- === ENTRY: 208208 ===
--- generated: d4fa04600733
+-- generated: 239de82776cf
 NS.RegisterNamedMob(208208, {
     name = "Alliance Destroyer",
     subtitle = "War machine",
@@ -623,7 +618,6 @@ NS.RegisterNamedMob(208208, {
         { "Location", "Dawn of the Infinite" },
     },
     summary = [=[Alliance Destroyers are war machines located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418684,
@@ -676,7 +670,7 @@ NS.RegisterNamedMob(203763, {
 -- === END: 203763 ===
 
 -- === ENTRY: 208165 ===
--- generated: 2adff7fcc21d
+-- generated: 8891a39f73b5
 NS.RegisterNamedMob(208165, {
     name = "Alliance Knight (Dawn of the Infinite)",
     subtitle = "Human",
@@ -690,7 +684,6 @@ NS.RegisterNamedMob(208165, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Knights are humans located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407124,
@@ -711,7 +704,7 @@ NS.RegisterNamedMob(208165, {
 -- === END: 208165 ===
 
 -- === ENTRY: 204536 ===
--- generated: 12925ecc4a01
+-- generated: 4cdca344efd4
 NS.RegisterNamedMob(204536, {
     name = "Blight Chunk",
     subtitle = "Ooze",
@@ -726,7 +719,6 @@ NS.RegisterNamedMob(204536, {
         { "Status", "Killable" },
     },
     summary = [=[Blight Chunks are oozes located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412699,
@@ -742,7 +734,7 @@ NS.RegisterNamedMob(204536, {
 -- === END: 204536 ===
 
 -- === ENTRY: 206070 ===
--- generated: cdd59f6f2d57
+-- generated: b046a7b70d17
 NS.RegisterNamedMob(206070, {
     name = "Chronaxie",
     subtitle = "Fathom ray",
@@ -756,7 +748,6 @@ NS.RegisterNamedMob(206070, {
         { "Status", "Killable" },
     },
     summary = [=[Chronaxie is a fathom ray located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419517,
@@ -779,7 +770,7 @@ NS.RegisterNamedMob(206070, {
 -- === END: 206070 ===
 
 -- === ENTRY: 206064 ===
--- generated: 867339648da5
+-- generated: ea3f2e6ebd2b
 NS.RegisterNamedMob(206064, {
     name = "Coalesced Moment",
     subtitle = "Sand elemental",
@@ -793,7 +784,6 @@ NS.RegisterNamedMob(206064, {
         { "Status", "Killable" },
     },
     summary = [=[Coalesced Moments are sand elementals located in Millennia's Threshold in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415435,
@@ -812,7 +802,7 @@ NS.RegisterNamedMob(206064, {
 -- === END: 206064 ===
 
 -- === ENTRY: 206140 ===
--- generated: 9bfe08e8d9da
+-- generated: 74d593dce6a4
 NS.RegisterNamedMob(206140, {
     name = "Coalesced Time",
     subtitle = "Sand elemental",
@@ -826,7 +816,6 @@ NS.RegisterNamedMob(206140, {
         { "Status", "Killable" },
     },
     summary = [=[Coalesced Time is a sand elemental located in Millennia's Threshold in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415554,
@@ -869,7 +858,7 @@ NS.RegisterNamedMob(201788, {
 -- === END: 201788 ===
 
 -- === ENTRY: 208945 ===
--- generated: 4e6189faf9be
+-- generated: d5b07789394c
 NS.RegisterNamedMob(208945, {
     name = "Dwarven Bomber",
     subtitle = "Dwarf",
@@ -883,7 +872,6 @@ NS.RegisterNamedMob(208945, {
         { "Status", "Killable" },
     },
     summary = [=[Dwarven Bombers are dwarves ejected from Alliance Destroyers in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419633,
@@ -904,7 +892,7 @@ NS.RegisterNamedMob(208945, {
 -- === END: 208945 ===
 
 -- === ENTRY: 204030 ===
--- generated: f8517867aa7f
+-- generated: b1348926ebc4
 NS.RegisterNamedMob(204030, {
     name = "Goblin Sapper (Dawn of the Infinite)",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -919,7 +907,6 @@ NS.RegisterNamedMob(204030, {
         { "Status", "Killable" },
     },
     summary = [=[Goblin Sappers are goblins ejected from Horde Destroyers in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407701,
@@ -940,7 +927,7 @@ NS.RegisterNamedMob(204030, {
 -- === END: 204030 ===
 
 -- === ENTRY: 203799 ===
--- generated: 44fdc3cbdedf
+-- generated: 55eff4f13225
 NS.RegisterNamedMob(203799, {
     name = "Horde Axe Thrower (Dawn of the Infinite)",
     subtitle = "Jungle troll",
@@ -954,7 +941,6 @@ NS.RegisterNamedMob(203799, {
         { "Status", "Killable" },
     },
     summary = [=[Horde Axe Throwers are jungle trolls located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406962,
@@ -975,7 +961,7 @@ NS.RegisterNamedMob(203799, {
 -- === END: 203799 ===
 
 -- === ENTRY: 201756 ===
--- generated: 6b5b3129b1db
+-- generated: 320786ce0a34
 NS.RegisterNamedMob(201756, {
     name = "Familiar Face",
     subtitle = "Named Creature",
@@ -989,7 +975,6 @@ NS.RegisterNamedMob(201756, {
     summary = [=[
         A Familiar Face is an individual from the Twisting Approach in the Dawn of the Infinite megadungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412768,
@@ -1008,7 +993,7 @@ NS.RegisterNamedMob(201756, {
 -- === END: 201756 ===
 
 -- === ENTRY: 205408 ===
--- generated: 0f12eccfe8c7
+-- generated: 69fff8669996
 NS.RegisterNamedMob(205408, {
     name = "Infinite Timeslicer",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -1025,7 +1010,6 @@ NS.RegisterNamedMob(205408, {
     summary = [=[
         Infinite Timeslicers are infinite dragonspawn located in the Sanctum of Chronology in the Dawn of the Infinite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412044,
@@ -1041,7 +1025,7 @@ NS.RegisterNamedMob(205408, {
 -- === END: 205408 ===
 
 -- === ENTRY: 205384 ===
--- generated: 1c0844244a36
+-- generated: f1c90e6d69c0
 NS.RegisterNamedMob(205384, {
     name = "Infinite Chronoweaver",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -1058,7 +1042,6 @@ NS.RegisterNamedMob(205384, {
     summary = [=[
         Infinite Chronoweavers are infinite dragonspawn located in the Sanctum of Chronology in the Dawn of the Infinite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411994,
@@ -1074,7 +1057,7 @@ NS.RegisterNamedMob(205384, {
 -- === END: 205384 ===
 
 -- === ENTRY: 198933 ===
--- generated: e42dd97cb344
+-- generated: d16813ebf395
 NS.RegisterNamedMob(198933, {
     name = "Iridikron the Stonescaled",
     subtitle = "Proto-dragon · Primal Incarnates",
@@ -1090,7 +1073,6 @@ NS.RegisterNamedMob(198933, {
         { "Status", "Defeatable" },
     },
     summary = [=[Iridikron the Stonescaled is a boss in Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 409261,
@@ -1302,7 +1284,7 @@ NS.RegisterNamedMob(198933, {
 -- === END: 198933 ===
 
 -- === ENTRY: 203861 ===
--- generated: 5dfb824b3462
+-- generated: 628ea7a7a173
 NS.RegisterNamedMob(203861, {
     name = "Horde Destroyer",
     subtitle = "War machine",
@@ -1316,7 +1298,6 @@ NS.RegisterNamedMob(203861, {
         { "Status", "Destroyable" },
     },
     summary = [=[Horde Destroyers are war machines located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407535,
@@ -1347,7 +1328,7 @@ NS.RegisterNamedMob(203861, {
 -- === END: 203861 ===
 
 -- === ENTRY: 204206 ===
--- generated: 563d53f5969e
+-- generated: 1c6c1ad9a279
 NS.RegisterNamedMob(204206, {
     name = "Horde Farseer",
     subtitle = "Orc",
@@ -1361,7 +1342,6 @@ NS.RegisterNamedMob(204206, {
         { "Status", "Killable" },
     },
     summary = [=[Horde Farseers are orcs located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407906,
@@ -1400,7 +1380,7 @@ NS.RegisterNamedMob(203688, {
 -- === END: 203688 ===
 
 -- === ENTRY: 207969 ===
--- generated: 8372f19b8534
+-- generated: 1c35416d2f27
 NS.RegisterNamedMob(207969, {
     name = "Horde Raider (Dawn of the Infinite)",
     subtitle = "Orc",
@@ -1414,7 +1394,6 @@ NS.RegisterNamedMob(207969, {
         { "Status", "Killable" },
     },
     summary = [=[Horde Raiders are orcs located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407124,
@@ -1435,7 +1414,7 @@ NS.RegisterNamedMob(207969, {
 -- === END: 207969 ===
 
 -- === ENTRY: 203857 ===
--- generated: 577263c0f67e
+-- generated: 0c9fc366f261
 NS.RegisterNamedMob(203857, {
     name = "Horde Warlock",
     subtitle = "Orc",
@@ -1449,7 +1428,6 @@ NS.RegisterNamedMob(203857, {
         { "Status", "Killable" },
     },
     summary = [=[Horde Warlocks are orcs located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407121,
@@ -1472,7 +1450,7 @@ NS.RegisterNamedMob(203857, {
 -- === END: 203857 ===
 
 -- === ENTRY: 206230 ===
--- generated: 88bc129a3789
+-- generated: 4ccfd2b36c0d
 NS.RegisterNamedMob(206230, {
     name = "Infinite Diversionist",
     subtitle = "Proto-dragon · Infinite dragonflight",
@@ -1487,7 +1465,6 @@ NS.RegisterNamedMob(206230, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Diversionist is an infinite proto-dragons located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413622,
@@ -1512,7 +1489,7 @@ NS.RegisterNamedMob(206230, {
 -- === END: 206230 ===
 
 -- === ENTRY: 206214 ===
--- generated: dfc5ece3cdf7
+-- generated: 547145e3f6bd
 NS.RegisterNamedMob(206214, {
     name = "Infinite Infiltrator",
     subtitle = "Infinite drake · Infinite dragonflight",
@@ -1527,7 +1504,6 @@ NS.RegisterNamedMob(206214, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Infiltrators are infinite drakes located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413622,
@@ -1552,7 +1528,7 @@ NS.RegisterNamedMob(206214, {
 -- === END: 206214 ===
 
 -- === ENTRY: 205212 ===
--- generated: 1c53da76dc0f
+-- generated: a500dc3b4811
 NS.RegisterNamedMob(205212, {
     name = "Infinite Keeper",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -1567,7 +1543,6 @@ NS.RegisterNamedMob(205212, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Keepers are infinite dragonspawn located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412027,
@@ -1588,7 +1563,7 @@ NS.RegisterNamedMob(205212, {
 -- === END: 205212 ===
 
 -- === ENTRY: 204658 ===
--- generated: 14714b0dc3d5
+-- generated: 90e5bb6693aa
 NS.RegisterNamedMob(204658, {
     name = "Infinite Protector",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -1603,7 +1578,6 @@ NS.RegisterNamedMob(204658, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Protectors are infinite dragonspawn located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 410776,
@@ -1619,7 +1593,7 @@ NS.RegisterNamedMob(204658, {
 -- === END: 204658 ===
 
 -- === ENTRY: 208698 ===
--- generated: 48ad0154f0d0
+-- generated: aca2444596d5
 NS.RegisterNamedMob(208698, {
     name = "Infinite Riftmage",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -1634,7 +1608,6 @@ NS.RegisterNamedMob(208698, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Riftmages are infinite dragonspawn located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418200,
@@ -1660,7 +1633,7 @@ NS.RegisterNamedMob(208698, {
 -- === END: 208698 ===
 
 -- === ENTRY: 208438 ===
--- generated: 1f9b90a03f86
+-- generated: dd2ba69fcf0e
 NS.RegisterNamedMob(208438, {
     name = "Infinite Saboteur (Dawn of the Infinite)",
     subtitle = "Proto-dragon · Infinite dragonflight",
@@ -1675,7 +1648,6 @@ NS.RegisterNamedMob(208438, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Saboteurs are infinite proto-dragons located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419351,
@@ -1698,7 +1670,7 @@ NS.RegisterNamedMob(208438, {
 -- === END: 208438 ===
 
 -- === ENTRY: 208440 ===
--- generated: 409c83ab0082
+-- generated: e507533b1810
 NS.RegisterNamedMob(208440, {
     name = "Infinite Slayer (Dawn of the Infinite)",
     subtitle = "Wylderdrake · Infinite dragonflight",
@@ -1715,7 +1687,6 @@ NS.RegisterNamedMob(208440, {
     summary = [=[
         Infinite Slayers are infinite wylderdrakes located in the Infinite Conflux in the Dawn of the Infinite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419351,
@@ -1740,7 +1711,7 @@ NS.RegisterNamedMob(208440, {
 -- === END: 208440 ===
 
 -- === ENTRY: 205337 ===
--- generated: eed4ef3b6fea
+-- generated: 2f869d24b30c
 NS.RegisterNamedMob(205337, {
     name = "Infinite Timebender",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -1755,7 +1726,6 @@ NS.RegisterNamedMob(205337, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Timebenders are infinite dragonspawn located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412378,
@@ -1781,7 +1751,7 @@ NS.RegisterNamedMob(205337, {
 -- === END: 205337 ===
 
 -- === ENTRY: 201223 ===
--- generated: 9753bda02fba
+-- generated: 072e45c336ad
 NS.RegisterNamedMob(201223, {
     name = "Infinite Twilight Magus",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -1798,7 +1768,6 @@ NS.RegisterNamedMob(201223, {
     summary = [=[
         Infinite Twilight Magi are infinite dragonspawn located at the Infinite Conflux in the Dawn of the Infinite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413607,
@@ -1817,7 +1786,7 @@ NS.RegisterNamedMob(201223, {
 -- === END: 201223 ===
 
 -- === ENTRY: 205259 ===
--- generated: 9520943e4b11
+-- generated: b438e971e7c7
 NS.RegisterNamedMob(205259, {
     name = "Infinite Warder",
     subtitle = "Infinite drakonid · Infinite dragonflight",
@@ -1832,7 +1801,6 @@ NS.RegisterNamedMob(205259, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Warders are infinite drakonid located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 410890,
@@ -1848,7 +1816,7 @@ NS.RegisterNamedMob(205259, {
 -- === END: 205259 ===
 
 -- === ENTRY: 207177 ===
--- generated: 3ab523b2ed88
+-- generated: 52a59b93b469
 NS.RegisterNamedMob(207177, {
     name = "Infinite Watchkeeper",
     subtitle = "Velocidrake · Infinite dragonflight",
@@ -1865,7 +1833,6 @@ NS.RegisterNamedMob(207177, {
     summary = [=[
         Infinite Watchkeepers is an infinite velocidrake located at the Infinite Conflux in the Dawn of the Infinite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413622,
@@ -1890,7 +1857,7 @@ NS.RegisterNamedMob(207177, {
 -- === END: 207177 ===
 
 -- === ENTRY: 206065 ===
--- generated: e733584d0bb2
+-- generated: aeb4e8197f12
 NS.RegisterNamedMob(206065, {
     name = "Interval",
     subtitle = "Sand elemental",
@@ -1904,7 +1871,6 @@ NS.RegisterNamedMob(206065, {
         { "Status", "Killable" },
     },
     summary = [=[Intervals are sand elementals located in Millennia's Threshold in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413209,
@@ -2023,7 +1989,7 @@ NS.RegisterNamedMob(206238, {
 -- === END: 206238 ===
 
 -- === ENTRY: 202789 ===
--- generated: b0bf816339ff
+-- generated: 2213355de00f
 NS.RegisterNamedMob(202789, {
     name = "Morchie (Dawn of the Infinite)",
     subtitle = "Infinite dragon · Infinite dragonflight",
@@ -2039,7 +2005,6 @@ NS.RegisterNamedMob(202789, {
         { "Status", "Killable" },
     },
     summary = [=[Morchie is a boss in Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404916,
@@ -2200,7 +2165,7 @@ NS.RegisterNamedMob(201790, {
 -- === END: 201790 ===
 
 -- === ENTRY: 205691 ===
--- generated: d35c820475f6
+-- generated: 0f515a7283e5
 NS.RegisterNamedMob(205691, {
     name = "Iridikron's Creation",
     subtitle = "Unbound earth elemental",
@@ -2217,7 +2182,6 @@ NS.RegisterNamedMob(205691, {
     summary = [=[
         Iridikron's Creations are unbound earth elementals located in Galakrond's Fall in the Dawn of the Infinite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412285,
@@ -2233,7 +2197,7 @@ NS.RegisterNamedMob(205691, {
 -- === END: 205691 ===
 
 -- === ENTRY: 205152 ===
--- generated: 56e30fd907e2
+-- generated: 754af9e7d68c
 NS.RegisterNamedMob(205152, {
     name = "Lerai, Timesworn Maiden",
     subtitle = "Titanic watcher",
@@ -2249,7 +2213,6 @@ NS.RegisterNamedMob(205152, {
     summary = [=[
         Lerai, Timesworn Maiden is a titanic watcher located at the Infinite Conflux in the Dawn of the Infinite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413023,
@@ -2287,7 +2250,7 @@ NS.RegisterNamedMob(204262, {
 -- === END: 204262 ===
 
 -- === ENTRY: 208193 ===
--- generated: ed3e9ba95182
+-- generated: 044146a43248
 NS.RegisterNamedMob(208193, {
     name = "Paladin of the Silver Hand",
     subtitle = "Human · Knights of the Silver Hand",
@@ -2302,7 +2265,6 @@ NS.RegisterNamedMob(208193, {
         { "Status", "Killable" },
     },
     summary = [=[Paladins of the Silver Hand are humans located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417002,
@@ -2323,7 +2285,7 @@ NS.RegisterNamedMob(208193, {
 -- === END: 208193 ===
 
 -- === ENTRY: 206074 ===
--- generated: e36843331dfd
+-- generated: 644e787cd932
 NS.RegisterNamedMob(206074, {
     name = "Pendule",
     subtitle = "Shadow serpent",
@@ -2337,7 +2299,6 @@ NS.RegisterNamedMob(206074, {
         { "Status", "Killable" },
     },
     summary = [=[Pendules are shadow serpents located in the Immemorial Battlefield in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413427,
@@ -2353,7 +2314,7 @@ NS.RegisterNamedMob(206074, {
 -- === END: 206074 ===
 
 -- === ENTRY: 205804 ===
--- generated: 4ae1bc5ec472
+-- generated: c52286240527
 NS.RegisterNamedMob(205804, {
     name = "Risen Dragon",
     subtitle = "Proto-dragon",
@@ -2367,7 +2328,6 @@ NS.RegisterNamedMob(205804, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Dragons are proto-dragons located at Galakrond's Fall in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412810,
@@ -2397,7 +2357,7 @@ NS.RegisterNamedMob(205804, {
 -- === END: 205804 ===
 
 -- === ENTRY: 205158 ===
--- generated: b571d372639e
+-- generated: 5b30773cb8fc
 NS.RegisterNamedMob(205158, {
     name = "Spurlok, Timesworn Sentinel",
     subtitle = "Refti",
@@ -2411,7 +2371,6 @@ NS.RegisterNamedMob(205158, {
         { "Status", "Killable" },
     },
     summary = [=[Spurlok, Timesworn Sentinel is a refti located at the Infinite Conflux in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412922,
@@ -2434,7 +2393,7 @@ NS.RegisterNamedMob(205158, {
 -- === END: 205158 ===
 
 -- === ENTRY: 206063 ===
--- generated: 90a9fb2255be
+-- generated: 59c599b45106
 NS.RegisterNamedMob(206063, {
     name = "Temporal Deviation",
     subtitle = "Haunt",
@@ -2448,7 +2407,6 @@ NS.RegisterNamedMob(206063, {
         { "Status", "Killable" },
     },
     summary = [=[Temporal Deviations are haunts located in Millennia's Threshold in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413473,
@@ -2469,7 +2427,7 @@ NS.RegisterNamedMob(206063, {
 -- === END: 206063 ===
 
 -- === ENTRY: 206068 ===
--- generated: 66bc50678285
+-- generated: 4768829bb447
 NS.RegisterNamedMob(206068, {
     name = "Temporal Fusion",
     subtitle = "Haunt",
@@ -2483,7 +2441,6 @@ NS.RegisterNamedMob(206068, {
         { "Status", "Killable" },
     },
     summary = [=[Temporal Fusions are haunts located in Millennia's Threshold in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418085,
@@ -2504,7 +2461,7 @@ NS.RegisterNamedMob(206068, {
 -- === END: 206068 ===
 
 -- === ENTRY: 205265 ===
--- generated: 1dff7c1ed0aa
+-- generated: 618ea533db2e
 NS.RegisterNamedMob(205265, {
     name = "Time-Displaced Trooper",
     subtitle = "Infinite drakonid · Infinite dragonflight",
@@ -2519,7 +2476,6 @@ NS.RegisterNamedMob(205265, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Displaced Troopers are infinite drakonid located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411023,
@@ -2535,7 +2491,7 @@ NS.RegisterNamedMob(205265, {
 -- === END: 205265 ===
 
 -- === ENTRY: 205723 ===
--- generated: 69b797695b10
+-- generated: bd7974b2408f
 NS.RegisterNamedMob(205723, {
     name = "Time-Lost Aerobot",
     subtitle = "Aerial unit",
@@ -2549,7 +2505,6 @@ NS.RegisterNamedMob(205723, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Aerobots are aerial units located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412156,
@@ -2727,7 +2682,7 @@ NS.RegisterNamedMob(209208, {
 -- === END: 209208 ===
 
 -- === ENTRY: 198998 ===
--- generated: 701621e5c11c
+-- generated: 1ac51da2bdc2
 NS.RegisterNamedMob(198998, {
     name = "Tyr, the Infinite Keeper",
     subtitle = "Titanic watcher · Infinite dragonflight",
@@ -2742,7 +2697,6 @@ NS.RegisterNamedMob(198998, {
         { "Status", "Killable" },
     },
     summary = [=[Tyr, the Infinite Keeper is a boss in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404296,
@@ -2897,7 +2851,7 @@ NS.RegisterNamedMob(198998, {
 -- === END: 198998 ===
 
 -- === ENTRY: 199749 ===
--- generated: 6e27df146765
+-- generated: 36aea82ce0a3
 NS.RegisterNamedMob(199749, {
     name = "Timestream Anomaly (Dawn of the Infinite)",
     subtitle = "Soul eater",
@@ -2911,7 +2865,6 @@ NS.RegisterNamedMob(199749, {
         { "Status", "Killable" },
     },
     summary = [=[Timestream Anomalies are soul eaters located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413547,
@@ -2974,7 +2927,7 @@ NS.RegisterNamedMob(207600, {
 -- === END: 207600 ===
 
 -- === ENTRY: 205727 ===
--- generated: 0e7b31f4377e
+-- generated: bb5ee641968b
 NS.RegisterNamedMob(205727, {
     name = "Time-Lost Rocketeer",
     subtitle = "Gnomebot",
@@ -2988,7 +2941,6 @@ NS.RegisterNamedMob(205727, {
         { "Status", "Destroyable" },
     },
     summary = [=[Time-Lost Rocketeers are gnomebots located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412233,
@@ -3029,7 +2981,7 @@ NS.RegisterNamedMob(205790, {
 -- === END: 205790 ===
 
 -- === ENTRY: 205365 ===
--- generated: 15a3223d25d0
+-- generated: 670b4cecc6e7
 NS.RegisterNamedMob(205365, {
     name = "Time-Lost Tidehunter",
     subtitle = "Murloc",
@@ -3043,7 +2995,6 @@ NS.RegisterNamedMob(205365, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Tidehunters are murlocs located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411700,
@@ -3086,7 +3037,7 @@ NS.RegisterNamedMob(205366, {
 -- === END: 205366 ===
 
 -- === ENTRY: 205363 ===
--- generated: dfdfea420a60
+-- generated: 7ce2e45f5821
 NS.RegisterNamedMob(205363, {
     name = "Time-Lost Waveshaper",
     subtitle = "Murloc",
@@ -3100,7 +3051,6 @@ NS.RegisterNamedMob(205363, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Waveshapers are murlocs located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411407,
@@ -3121,7 +3071,7 @@ NS.RegisterNamedMob(205363, {
 -- === END: 205363 ===
 
 -- === ENTRY: 199748 ===
--- generated: 108bcc6d4df2
+-- generated: ea141b87c1e4
 NS.RegisterNamedMob(199748, {
     name = "Timeline Marauder",
     subtitle = "Infinite drakonid · Infinite dragonflight",
@@ -3136,7 +3086,6 @@ NS.RegisterNamedMob(199748, {
         { "Status", "Killable" },
     },
     summary = [=[Timeline Marauders are infinite drakonid located in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417481,
@@ -3159,7 +3108,7 @@ NS.RegisterNamedMob(199748, {
 -- === END: 199748 ===
 
 -- === ENTRY: 206066 ===
--- generated: 84f628108470
+-- generated: b6c9f14492e0
 NS.RegisterNamedMob(206066, {
     name = "Timestream Leech",
     subtitle = "Crawg",
@@ -3173,7 +3122,6 @@ NS.RegisterNamedMob(206066, {
         { "Status", "Killable" },
     },
     summary = [=[Timestream Leeches are crawgs located in Millennia's Threshold in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415438,
@@ -3189,7 +3137,7 @@ NS.RegisterNamedMob(206066, {
 -- === END: 206066 ===
 
 -- === ENTRY: 205151 ===
--- generated: cf2a47f24318
+-- generated: b073db02c576
 NS.RegisterNamedMob(205151, {
     name = "Tyr's Vanguard",
     subtitle = "Refti",
@@ -3203,7 +3151,6 @@ NS.RegisterNamedMob(205151, {
         { "Status", "Killable" },
     },
     summary = [=[Tyr's Vanguards are refti located at the Infinite Conflux in the Dawn of the Infinite.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412505,
@@ -3217,7 +3164,7 @@ NS.RegisterNamedMob(205151, {
 -- === END: 205151 ===
 
 -- === ENTRY: 201222 ===
--- generated: 6863262b0417
+-- generated: 77757bcb9dff
 NS.RegisterNamedMob(201222, {
     name = "Valow, Timesworn Keeper",
     subtitle = "Titanic watcher",
@@ -3233,7 +3180,6 @@ NS.RegisterNamedMob(201222, {
     summary = [=[
         Valow, Timesworn Keeper is a titanic watcher located at the Infinite Conflux in the Dawn of the Infinite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412136,

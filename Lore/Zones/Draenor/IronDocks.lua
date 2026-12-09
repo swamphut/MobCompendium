@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 80805 ===
--- generated: f24e6335dd43
+-- generated: 5f2d402452b1
 NS.RegisterNamedMob(80805, {
     name = "Makogg Emberblade",
     subtitle = "Orc · Iron Horde, Blackfuse Company, alternate Burning Blade clan",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(80805, {
     summary = [=[
         Makogg Emberblade is an orc found in Iron Docks as a part of the Grimrail Enforcers along with Neesa Nox and Ahri'ok Dugru. He is a Burning Blade swordsman and an elite mercenary in the employ of the Blackfuse Company.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163705,
@@ -49,7 +48,7 @@ NS.RegisterNamedMob(80805, {
 -- === END: 80805 ===
 
 -- === ENTRY: 80816 ===
--- generated: fbc52dbe7933
+-- generated: 36aa1d49facd
 NS.RegisterNamedMob(80816, {
     name = "Ahri'ok Dugru",
     subtitle = "Orc · Iron Horde, Blackfuse Company",
@@ -66,7 +65,6 @@ NS.RegisterNamedMob(80816, {
     summary = [=[
         Ahri'ok Dugru is an orc found in Iron Docks as a part of the Grimrail Enforcers along with Neesa Nox and Makogg Emberblade. She is a shaman who is versed in dark blood magic and an elite mercenary in the employ of the Blackfuse Company.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Bolt",
@@ -101,7 +99,7 @@ NS.RegisterNamedMob(80816, {
 -- === END: 80816 ===
 
 -- === ENTRY: 81603 ===
--- generated: 2d4f0d578341
+-- generated: 854287078b0b
 NS.RegisterNamedMob(81603, {
     name = "Champion Druna",
     subtitle = "Orc · Iron Horde, Grom'kar",
@@ -116,7 +114,6 @@ NS.RegisterNamedMob(81603, {
         { "Status", "Killable" },
     },
     summary = [=[Champion Druna is an orc located at the Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166923,
@@ -147,7 +144,7 @@ NS.RegisterNamedMob(81603, {
 -- === END: 81603 ===
 
 -- === ENTRY: 81279 ===
--- generated: f6a6ee77a45e
+-- generated: 20cc05a22c5c
 NS.RegisterNamedMob(81279, {
     name = "Grom'kar Flameslinger",
     subtitle = "Orc · Grom'kar",
@@ -162,7 +159,6 @@ NS.RegisterNamedMob(81279, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Flameslingers are orcs located in Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Barbed Arrow Barrage",
@@ -191,7 +187,7 @@ NS.RegisterNamedMob(81279, {
 -- === END: 81279 ===
 
 -- === ENTRY: 86526 ===
--- generated: fce4542b5a34
+-- generated: 32cd341a53de
 NS.RegisterNamedMob(86526, {
     name = "Grom'kar Chainmaster",
     subtitle = "Orc · Grom'kar",
@@ -206,7 +202,6 @@ NS.RegisterNamedMob(86526, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Chainmasters are orcs located in Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Iron Warcry",
@@ -226,7 +221,7 @@ NS.RegisterNamedMob(86526, {
 -- === END: 86526 ===
 
 -- === ENTRY: 86809 ===
--- generated: b070322de500
+-- generated: 5c114e21ad64
 NS.RegisterNamedMob(86809, {
     name = "Grom'kar Incinerator",
     subtitle = "Orc · Grom'kar",
@@ -241,7 +236,6 @@ NS.RegisterNamedMob(86809, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Incinerators are orcs located in Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Incendiary Slug",
@@ -258,7 +252,7 @@ NS.RegisterNamedMob(86809, {
 -- === END: 86809 ===
 
 -- === ENTRY: 84520 ===
--- generated: c3327cc6d874
+-- generated: 9e100e04b2e1
 NS.RegisterNamedMob(84520, {
     name = "Pitwarden Gwarnok",
     subtitle = "Orc",
@@ -272,7 +266,6 @@ NS.RegisterNamedMob(84520, {
         { "Status", "Killable" },
     },
     summary = [=[Pitwarden Gwarnok is an orc located at the Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167232,
@@ -310,7 +303,7 @@ NS.RegisterNamedMob(84520, {
 -- === END: 84520 ===
 
 -- === ENTRY: 83613 ===
--- generated: 520b64165287
+-- generated: 4a4a68a96fdc
 NS.RegisterNamedMob(83613, {
     name = "Koramar",
     subtitle = "Orc",
@@ -328,7 +321,6 @@ NS.RegisterNamedMob(83613, {
 
         He was defeated by champions of the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Berserker Leap",
@@ -415,7 +407,7 @@ NS.RegisterNamedMob(83613, {
 -- === END: 83613 ===
 
 -- === ENTRY: 83697 ===
--- generated: f933a4246009
+-- generated: 230359e6294a
 NS.RegisterNamedMob(83697, {
     name = "Grom'kar Deckhand",
     subtitle = "Orc · Grom'kar",
@@ -431,7 +423,6 @@ NS.RegisterNamedMob(83697, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Deckhands are orcs located in Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hatchet Toss",
@@ -448,7 +439,7 @@ NS.RegisterNamedMob(83697, {
 -- === END: 83697 ===
 
 -- === ENTRY: 81283 ===
--- generated: a3576a036243
+-- generated: 7520008e86c5
 NS.RegisterNamedMob(81283, {
     name = "Grom'kar Footsoldier",
     subtitle = "Orc · Grom'kar",
@@ -464,7 +455,6 @@ NS.RegisterNamedMob(81283, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Footsoldiers are orcs located in Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charging Slash",
@@ -491,7 +481,7 @@ NS.RegisterNamedMob(81283, {
 -- === END: 81283 ===
 
 -- === ENTRY: 83025 ===
--- generated: 05da84b2c161
+-- generated: 649b41df7cc0
 NS.RegisterNamedMob(83025, {
     name = "Grom'kar Battlemaster",
     subtitle = "Orc · Grom'kar",
@@ -506,7 +496,6 @@ NS.RegisterNamedMob(83025, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'kar Battlemasters are orcs located in Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bladestorm",
@@ -575,7 +564,7 @@ NS.RegisterNamedMob(80875, {
 -- === END: 80875 ===
 
 -- === ENTRY: 81297 ===
--- generated: 69a92b5da6ec
+-- generated: effee4c9b659
 NS.RegisterNamedMob(81297, {
     name = "Dreadfang",
     subtitle = "Wolf",
@@ -589,7 +578,6 @@ NS.RegisterNamedMob(81297, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadfang is a wolf located in the Iron Docks. It is the mount of Fleshrender Nok'gar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting Howl",
@@ -612,7 +600,7 @@ NS.RegisterNamedMob(81297, {
 -- === END: 81297 ===
 
 -- === ENTRY: 81432 ===
--- generated: 8ec9ea73924f
+-- generated: e1298fcde37c
 NS.RegisterNamedMob(81432, {
     name = "Grom'kar Technician",
     subtitle = "Orc · Grom'kar",
@@ -630,7 +618,6 @@ NS.RegisterNamedMob(81432, {
     summary = [=[
         Grom'kar Technicians are orcs located in Iron Docks. They are armed with a bottle of slippery grease.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fling Hammer",
@@ -655,7 +642,7 @@ NS.RegisterNamedMob(81432, {
 -- === END: 81432 ===
 
 -- === ENTRY: 83390 ===
--- generated: 33bc9efe56fe
+-- generated: 3cd7be58ac1e
 NS.RegisterNamedMob(83390, {
     name = "Thunderlord Wrangler (Iron Docks)",
     subtitle = "Orc · Iron Horde, alternate Thunderlord clan",
@@ -670,7 +657,6 @@ NS.RegisterNamedMob(83390, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderlord Wranglers are orcs located in Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173311,
@@ -704,7 +690,7 @@ NS.RegisterNamedMob(83390, {
 -- === END: 83390 ===
 
 -- === ENTRY: 83612 ===
--- generated: 1e8df3985b82
+-- generated: 938d0d193f52
 NS.RegisterNamedMob(83612, {
     name = "Skulloc",
     subtitle = "Gronn · Iron Horde (subjugated)",
@@ -724,7 +710,6 @@ NS.RegisterNamedMob(83612, {
 
         He was defeated by champions of the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cannon Barrage",
@@ -848,7 +833,7 @@ NS.RegisterNamedMob(83612, {
 -- === END: 83612 ===
 
 -- === ENTRY: ogron_laborer ===
--- generated: cb631a581245
+-- generated: b97fe90d1469
 NS.RegisterNamedMob("ogron_laborer", {
     name = "Ogron Laborer",
     subtitle = "Ogron · Iron Horde",
@@ -863,7 +848,6 @@ NS.RegisterNamedMob("ogron_laborer", {
         { "Status", "Killable" },
     },
     summary = [=[Ogron Laborers are ogron located in Iron Docks. They can detect stealth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178412,
@@ -890,7 +874,7 @@ NS.RegisterNamedMob("ogron_laborer", {
 -- === END: ogron_laborer ===
 
 -- === ENTRY: 83616 ===
--- generated: 1573273ea9b9
+-- generated: 29613be784ff
 NS.RegisterNamedMob(83616, {
     name = "Zoggosh",
     subtitle = "Orc",
@@ -906,7 +890,6 @@ NS.RegisterNamedMob(83616, {
     summary = [=[
         Zoggosh is an orc located onboard the Blackhand's Might in the Iron Docks. He is Koramar's first mate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rapid Fire",
@@ -980,7 +963,7 @@ NS.RegisterNamedMob(83616, {
 -- === END: 83616 ===
 
 -- === ENTRY: 84028 ===
--- generated: 54d99ff2d79d
+-- generated: a970faabcbeb
 NS.RegisterNamedMob(84028, {
     name = "Siegemaster Rokra",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -995,7 +978,6 @@ NS.RegisterNamedMob(84028, {
         { "Status", "Killable" },
     },
     summary = [=[Siegemaster Rokra is an orc located at the Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172963,
@@ -1026,7 +1008,7 @@ NS.RegisterNamedMob(84028, {
 -- === END: 84028 ===
 
 -- === ENTRY: 83392 ===
--- generated: 8c60d8a33b4b
+-- generated: 88438e02946f
 NS.RegisterNamedMob(83392, {
     name = "Rampaging Clefthoof",
     subtitle = "Clefthoof",
@@ -1040,7 +1022,6 @@ NS.RegisterNamedMob(83392, {
         { "Status", "Killable" },
     },
     summary = [=[Rampaging Clefthooves are clefthooves located in Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158337,
@@ -1074,7 +1055,7 @@ NS.RegisterNamedMob(83392, {
 -- === END: 83392 ===
 
 -- === ENTRY: 80808 ===
--- generated: 9b4c6dcebd6e
+-- generated: 082727291804
 NS.RegisterNamedMob(80808, {
     name = "Neesa Nox",
     subtitle = "Goblin · Iron Horde, Blackfuse Company",
@@ -1091,7 +1072,6 @@ NS.RegisterNamedMob(80808, {
     summary = [=[
         Neesa Nox is a goblin engineer and an elite mercenary of the Blackfuse Company found in Iron Docks as a part of the Grimrail Enforcers along with Ahri'ok Dugru and Makogg Emberblade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gutshot",
@@ -1132,7 +1112,7 @@ NS.RegisterNamedMob(80808, {
 -- === END: 80808 ===
 
 -- === ENTRY: 89011 ===
--- generated: 4b84881819f6
+-- generated: b0279628d773
 NS.RegisterNamedMob(89011, {
     name = "Rylak Skyterror",
     subtitle = "Rylak · Iron Horde",
@@ -1147,7 +1127,6 @@ NS.RegisterNamedMob(89011, {
         { "Status", "Killable" },
     },
     summary = [=[Rylak Skyterrors are rylaks located in Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178155,
@@ -1163,7 +1142,7 @@ NS.RegisterNamedMob(89011, {
 -- === END: 89011 ===
 
 -- === ENTRY: 81305 ===
--- generated: 5b4abdbb75f9
+-- generated: fe1baf23e8b5
 NS.RegisterNamedMob(81305, {
     name = "Fleshrender Nok'gar",
     subtitle = "Orc · alternate Warsong clan, Iron Horde",
@@ -1178,7 +1157,6 @@ NS.RegisterNamedMob(81305, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshrender Nok'gar is the first boss of the Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Barbed Arrow Barrage",
@@ -1295,7 +1273,7 @@ NS.RegisterNamedMob(81305, {
 -- === END: 81305 ===
 
 -- === ENTRY: 79852 ===
--- generated: 194800483c27
+-- generated: 28ef2a28b7e6
 NS.RegisterNamedMob(79852, {
     name = "Oshir",
     subtitle = "Saberon",
@@ -1309,7 +1287,6 @@ NS.RegisterNamedMob(79852, {
         { "Status", "Killable" },
     },
     summary = [=[Oshir is the third boss of the Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Time to Feed",
@@ -1411,7 +1388,7 @@ NS.RegisterNamedMob(79852, {
 -- === END: 79852 ===
 
 -- === ENTRY: 83026 ===
--- generated: ab7e4447bcec
+-- generated: d04e8dbadd5d
 NS.RegisterNamedMob(83026, {
     name = "Siegemaster Olugar",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan",
@@ -1426,7 +1403,6 @@ NS.RegisterNamedMob(83026, {
         { "Status", "Killable" },
     },
     summary = [=[Siegemaster Olugar is an orc located at the Iron Docks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172963,
@@ -1464,7 +1440,7 @@ NS.RegisterNamedMob(83026, {
 -- === END: 83026 ===
 
 -- === ENTRY: 87252 ===
--- generated: e273cb7c3c1f
+-- generated: 9f317ae3c0cc
 NS.RegisterNamedMob(87252, {
     name = "Unruly Ogron",
     subtitle = "Ogron",
@@ -1480,7 +1456,6 @@ NS.RegisterNamedMob(87252, {
     summary = [=[
         The Unruly Ogron is an ogron found cornered by some Grom'kar Footsoldiers immediately left after entering the Iron Docks. It can detect stealth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178412,
@@ -1499,7 +1474,7 @@ NS.RegisterNamedMob(87252, {
 -- === END: 87252 ===
 
 -- === ENTRY: 89012 ===
--- generated: f8a0d9095172
+-- generated: fbaf683b0248
 NS.RegisterNamedMob(89012, {
     name = "Ravenous Wolf",
     subtitle = "Wolf",
@@ -1515,7 +1490,6 @@ NS.RegisterNamedMob(89012, {
     summary = [=[
         Ravenous Wolves are wolves found caged near Oshir at the Iron Docks. While fighting Oshir, he will periodically release five of them to join the fight. They will each fixate on a different party member.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178149,

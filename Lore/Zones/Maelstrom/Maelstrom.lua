@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 117539 ===
--- generated: 7cc583183884
+-- generated: 150b2c086a94
 NS.RegisterNamedMob(117539, {
     name = "Vault Sentinel",
     subtitle = "Titanic watcher",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(117539, {
     summary = [=[
         Vault Sentinels are titanic watchers located in Primordial Observatory in the Maelstrom during The Sunken Vault (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235437,
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(117539, {
 -- === END: 117539 ===
 
 -- === ENTRY: 117534 ===
--- generated: 76c8e2bb5a24
+-- generated: 24a21bf3cc86
 NS.RegisterNamedMob(117534, {
     name = "Earthen Vault Guard",
     subtitle = "Earthen",
@@ -63,7 +62,6 @@ NS.RegisterNamedMob(117534, {
     summary = [=[
         Earthen Vault Guards are earthen located in the Primordial Observatory near the Maelstrom during the quest The Sunken Vault (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 234290,
@@ -84,7 +82,7 @@ NS.RegisterNamedMob(117534, {
 -- === END: 117534 ===
 
 -- === ENTRY: 117538 ===
--- generated: 00fdfd5f0cba
+-- generated: 444c2ee31ed6
 NS.RegisterNamedMob(117538, {
     name = "Vault Preserver",
     subtitle = "Golem",
@@ -100,7 +98,6 @@ NS.RegisterNamedMob(117538, {
     summary = [=[
         Vault Preservers are golems located in Primordial Observatory near the Maelstrom during the quest The Sunken Vault (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 234303,
@@ -121,7 +118,7 @@ NS.RegisterNamedMob(117538, {
 -- === END: 117538 ===
 
 -- === ENTRY: 117856 ===
--- generated: d46441242ed1
+-- generated: b8a0ea281ba2
 NS.RegisterNamedMob(117856, {
     name = "Holy Lightspawn",
     subtitle = "Lightspawn",
@@ -137,7 +134,6 @@ NS.RegisterNamedMob(117856, {
     summary = [=[
         Holy Lightspawn are lightspawn located in Primordial Observatory near the Maelstrom during the quest The Sunken Vault (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235518,
@@ -151,7 +147,7 @@ NS.RegisterNamedMob(117856, {
 -- === END: 117856 ===
 
 -- === ENTRY: 152834 ===
--- generated: cd8c30891c9e
+-- generated: 5e10e820ac01
 NS.RegisterNamedMob(152834, {
     name = "Azerite Skitterer",
     subtitle = "Shale spider",
@@ -165,7 +161,6 @@ NS.RegisterNamedMob(152834, {
         { "Status", "Killable" },
     },
     summary = [=[Azerite Skitterers are Azerite shale spiders located in the Maelstrom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277623,
@@ -183,7 +178,7 @@ NS.RegisterNamedMob(152834, {
 -- === END: 152834 ===
 
 -- === ENTRY: 152835 ===
--- generated: aaecee806c44
+-- generated: c90740a90fc7
 NS.RegisterNamedMob(152835, {
     name = "Crystalized Azerite",
     subtitle = "Geode",
@@ -197,7 +192,6 @@ NS.RegisterNamedMob(152835, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalized Azerites are Azerite geodes located in the Maelstrom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286840,
@@ -215,7 +209,7 @@ NS.RegisterNamedMob(152835, {
 -- === END: 152835 ===
 
 -- === ENTRY: 152836 ===
--- generated: f11860b264d3
+-- generated: 37741e65bd78
 NS.RegisterNamedMob(152836, {
     name = "Azerite Borer",
     subtitle = "Gyreworm",
@@ -229,7 +223,6 @@ NS.RegisterNamedMob(152836, {
         { "Status", "Killable" },
     },
     summary = [=[Azerite Borers are Azerite gyreworms located in the Maelstrom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -266,7 +259,7 @@ NS.RegisterNamedMob(124457, {
 -- === END: 124457 ===
 
 -- === ENTRY: 152866 ===
--- generated: eb52eaabf341
+-- generated: 4042638e79e6
 NS.RegisterNamedMob(152866, {
     name = "Hardened Azerite",
     subtitle = "Azerite elemental",
@@ -280,7 +273,6 @@ NS.RegisterNamedMob(152866, {
         { "Status", "Killable" },
     },
     summary = [=[Hardened Azerites are Azerite elementals located in the Maelstrom.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -298,7 +290,7 @@ NS.RegisterNamedMob(152866, {
 -- === END: 152866 ===
 
 -- === ENTRY: 152833 ===
--- generated: 28a3a9ea7fd9
+-- generated: c59d7a70682e
 NS.RegisterNamedMob(152833, {
     name = "Azerite Giant",
     subtitle = "Azerite elemental",
@@ -314,7 +306,6 @@ NS.RegisterNamedMob(152833, {
     summary = [=[
         The Azerite Giant is an Azerite elemental being restrained by three Earthen Ring Geomancers in the Maelstrom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -349,7 +340,7 @@ NS.RegisterNamedMob(152833, {
 -- === END: 152833 ===
 
 -- === ENTRY: 97054 ===
--- generated: 2a04910cacbb
+-- generated: e6082591c05a
 NS.RegisterNamedMob(97054, {
     name = "Stormborn Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -366,7 +357,6 @@ NS.RegisterNamedMob(97054, {
     summary = [=[
         Stormborn Infernals are infernals located in the Storm's Eye Overlook in the Maelstrom during A Ring Unbroken.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180954,

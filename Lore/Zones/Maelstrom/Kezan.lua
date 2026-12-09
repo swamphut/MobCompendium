@@ -41,7 +41,7 @@ NS.RegisterNamedMob(35294, {
 -- === END: 35294 ===
 
 -- === ENTRY: 35200 ===
--- generated: c776570fd31c
+-- generated: a3c2d1deef00
 NS.RegisterNamedMob(35200, {
     name = "Pirate Party Crasher",
     subtitle = "Southsea Freebooters",
@@ -57,7 +57,6 @@ NS.RegisterNamedMob(35200, {
 
         They were hired by Trade Prince Gallywix.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75361,
@@ -114,7 +113,7 @@ NS.RegisterNamedMob(40075, {
 -- === END: 40075 ===
 
 -- === ENTRY: 35234 ===
--- generated: e6c30a18e003
+-- generated: 5d053d4dc1a6
 NS.RegisterNamedMob(35234, {
     name = "Hired Looter",
     subtitle = "Southsea Freebooters",
@@ -129,7 +128,6 @@ NS.RegisterNamedMob(35234, {
     summary = [=[
         Hired Looters are pirates found throughout Kezan during the quest Robbing Hoods. They were hired by Trade Prince Gallywix.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6257,
@@ -206,7 +204,7 @@ NS.RegisterNamedMob(40074, {
 -- === END: 40074 ===
 
 -- === ENTRY: 35613 ===
--- generated: 4cda865c3495
+-- generated: d1c99f94383a
 NS.RegisterNamedMob(35613, {
     name = "Keensnout Potbelly",
     subtitle = "Boar",
@@ -221,7 +219,6 @@ NS.RegisterNamedMob(35613, {
     summary = [=[
         Keensnout Potbelly are boars that acts as guard-dogs at Gallywix's Villa in Kezan. They are accompanied by a Villa Mook and are to be avoided during Waltz Right In.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3385,
@@ -235,7 +232,7 @@ NS.RegisterNamedMob(35613, {
 -- === END: 35613 ===
 
 -- === ENTRY: 34865 ===
--- generated: e153e38a9965
+-- generated: 81f74c9dcecb
 NS.RegisterNamedMob(34865, {
     name = "Tunneling Worm",
     subtitle = "Gyreworm",
@@ -251,7 +248,6 @@ NS.RegisterNamedMob(34865, {
     summary = [=[
         Tunneling Worms are gyreworms found in Kaja'mine of Kezan. When the trolls rebelled, the worms were killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32738,
@@ -269,7 +265,7 @@ NS.RegisterNamedMob(34865, {
 -- === END: 34865 ===
 
 -- === ENTRY: villa_mook ===
--- generated: 483ca1b2c9cf
+-- generated: d9c74b513ae4
 NS.RegisterNamedMob("villa_mook", {
     name = "Villa Mook",
     subtitle = "Hobgoblin · Bilgewater Cartel",
@@ -285,7 +281,6 @@ NS.RegisterNamedMob("villa_mook", {
     summary = [=[
         Villa Mooks are hobgoblins who guard Gallywix's Villa in Kezan. They can accompany Keensnout Potbelly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76136,

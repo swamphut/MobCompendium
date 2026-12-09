@@ -29,7 +29,7 @@ NS.RegisterNamedMob("azshir_warrior", {
 -- === END: azshir_warrior ===
 
 -- === ENTRY: 41646 ===
--- generated: ab52feb83896
+-- generated: 5b6bb1748fc2
 NS.RegisterNamedMob(41646, {
     name = "Crushing Eel",
     subtitle = "Eel",
@@ -43,7 +43,6 @@ NS.RegisterNamedMob(41646, {
         { "Status", "Killable" },
     },
     summary = [=[Crushing Eels are eels located in Fireplume Trench in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79560,
@@ -63,7 +62,7 @@ NS.RegisterNamedMob(41646, {
 -- === END: 41646 ===
 
 -- === ENTRY: 41643 ===
--- generated: c8a533129ca0
+-- generated: a8b2f9528663
 NS.RegisterNamedMob(41643, {
     name = "Bloodcrazed Thresher",
     subtitle = "Thresher shark",
@@ -77,7 +76,6 @@ NS.RegisterNamedMob(41643, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodcrazed Threshers are thresher sharks found in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79561,
@@ -95,7 +93,7 @@ NS.RegisterNamedMob(41643, {
 -- === END: 41643 ===
 
 -- === ENTRY: 41593 ===
--- generated: a04c521c6c39
+-- generated: 009b5aa4c05c
 NS.RegisterNamedMob(41593, {
     name = "Deepfin Scrounger",
     subtitle = "Gilgoblin · Deepfin",
@@ -110,7 +108,6 @@ NS.RegisterNamedMob(41593, {
         { "Status", "Killable" },
     },
     summary = [=[Deepfin Scroungers are gilgoblins located in Deepfin Ridge in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79546,
@@ -161,7 +158,7 @@ NS.RegisterNamedMob(148167, {
 -- === END: 148167 ===
 
 -- === ENTRY: 47969 ===
--- generated: 94c5ffe83c4b
+-- generated: 6f8a70fa960c
 NS.RegisterNamedMob(47969, {
     name = "Bound Torrent",
     subtitle = "Bound water elemental",
@@ -174,7 +171,6 @@ NS.RegisterNamedMob(47969, {
         { "Location", "Abyssal Depths" },
     },
     summary = [=[Bound Torrents are bound water elementals located in the Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79566,
@@ -207,7 +203,7 @@ NS.RegisterNamedMob(48833, {
 -- === END: 48833 ===
 
 -- === ENTRY: 41592 ===
--- generated: 3eb076d46f47
+-- generated: 31b3cc7e927d
 NS.RegisterNamedMob(41592, {
     name = "Deepfin Seer",
     subtitle = "Gilgoblin · Deepfin",
@@ -222,7 +218,6 @@ NS.RegisterNamedMob(41592, {
         { "Status", "Killable" },
     },
     summary = [=[Deepfin Seers are gilgoblins located in Deepfin Ridge in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11431,
@@ -250,7 +245,7 @@ NS.RegisterNamedMob(41592, {
 -- === END: 41592 ===
 
 -- === ENTRY: 41980 ===
--- generated: b7a623acad2e
+-- generated: 33156677680a
 NS.RegisterNamedMob(41980, {
     name = "Fathom-Caller Azrajar",
     subtitle = "Naga · Sira'kess",
@@ -270,7 +265,6 @@ NS.RegisterNamedMob(41980, {
 
         He's a loyal servant of Lady Sira'kess.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -352,7 +346,7 @@ NS.RegisterNamedMob(41927, {
 -- === END: 41927 ===
 
 -- === ENTRY: 41645 ===
--- generated: d6aef8dc8c89
+-- generated: bafa0398f373
 NS.RegisterNamedMob(41645, {
     name = "Chasm Stalker",
     subtitle = "Warp stalker",
@@ -366,7 +360,6 @@ NS.RegisterNamedMob(41645, {
         { "Status", "Killable" },
     },
     summary = [=[Chasm Stalkers are warp stalkers located in the Scalding Chasm in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32939,
@@ -419,7 +412,7 @@ NS.RegisterNamedMob(41647, {
 -- === END: 41647 ===
 
 -- === ENTRY: 42361 ===
--- generated: b75e84fc9512
+-- generated: c3e842e92238
 NS.RegisterNamedMob(42361, {
     name = "Ascended Zealot",
     subtitle = "Elemental ascendant",
@@ -433,7 +426,6 @@ NS.RegisterNamedMob(42361, {
         { "Status", "Killable" },
     },
     summary = [=[Ascended Zealots are frost elemental ascendants located in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57825,
@@ -447,7 +439,7 @@ NS.RegisterNamedMob(42361, {
 -- === END: 42361 ===
 
 -- === ENTRY: 42051 ===
--- generated: 65f911d5d465
+-- generated: 69bd281b6994
 NS.RegisterNamedMob(42051, {
     name = "Corrupting Faceless",
     subtitle = "N'raqi",
@@ -461,7 +453,6 @@ NS.RegisterNamedMob(42051, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupting Faceless are faceless ones located in Fireplume Trench in the Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13860,
@@ -475,7 +466,7 @@ NS.RegisterNamedMob(42051, {
 -- === END: 42051 ===
 
 -- === ENTRY: 41925 ===
--- generated: 264ea5c5f08e
+-- generated: 9f1082450c13
 NS.RegisterNamedMob(41925, {
     name = "Coldlight Hunter",
     subtitle = "Deep sea murloc · Coldlight",
@@ -490,7 +481,6 @@ NS.RegisterNamedMob(41925, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlight Hunters are deep sea murlocs located in Underlight Canyon in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79554,
@@ -520,7 +510,7 @@ NS.RegisterNamedMob(41925, {
 -- === END: 41925 ===
 
 -- === ENTRY: 41926 ===
--- generated: d890de993177
+-- generated: 32d1115b3836
 NS.RegisterNamedMob(41926, {
     name = "Coldlight Oracle",
     subtitle = "Deep sea murloc · Coldlight",
@@ -535,7 +525,6 @@ NS.RegisterNamedMob(41926, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlight Oracles are deep sea murlocs located in Underlight Canyon in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -617,7 +606,7 @@ NS.RegisterNamedMob("azshir_assailant", {
 -- === END: azshir_assailant ===
 
 -- === ENTRY: 41658 ===
--- generated: 521c7c7f34c1
+-- generated: ca1978a97695
 NS.RegisterNamedMob(41658, {
     name = "Ascendant of the Deeps",
     subtitle = "Elemental ascendant · Twilight's Hammer, Old Gods' forces",
@@ -635,7 +624,6 @@ NS.RegisterNamedMob(41658, {
     summary = [=[
         Ascendants of the Deeps are elemental ascendants that can be found inside L'ghorek in the Abyssal Depths. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79539,
@@ -656,7 +644,7 @@ NS.RegisterNamedMob(41658, {
 -- === END: 41658 ===
 
 -- === ENTRY: 42210 ===
--- generated: 695fba886bd0
+-- generated: a341b46c2671
 NS.RegisterNamedMob(42210, {
     name = "Compelled Elemental",
     subtitle = "Unbound water elemental",
@@ -672,7 +660,6 @@ NS.RegisterNamedMob(42210, {
     summary = [=[
         Compelled Elementals are unbound water elementals that can be found inside L'ghorek in the Abyssal Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9672,
@@ -686,7 +673,7 @@ NS.RegisterNamedMob(42210, {
 -- === END: 42210 ===
 
 -- === ENTRY: 50050 ===
--- generated: 02d0d5bdb732
+-- generated: b46d553099ee
 NS.RegisterNamedMob(50050, {
     name = "Shok'sharak",
     subtitle = "N'raqi",
@@ -700,7 +687,6 @@ NS.RegisterNamedMob(50050, {
         { "Status", "Killable" },
     },
     summary = [=[Shok'sharak is a rare faceless one found in the Scalding Chasm in the Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43512,
@@ -758,7 +744,7 @@ NS.RegisterNamedMob(42215, {
 -- === END: 42215 ===
 
 -- === ENTRY: 50009 ===
--- generated: 5439a7ce0266
+-- generated: 453e458ec769
 NS.RegisterNamedMob(50009, {
     name = "Mobus",
     subtitle = "Whale shark",
@@ -774,7 +760,6 @@ NS.RegisterNamedMob(50009, {
     summary = [=[
         Mobus is a rare elite boss-level whale shark found circling the Abyssal Breach in the Abyssal Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Basic Melee",
@@ -829,7 +814,7 @@ NS.RegisterNamedMob(50009, {
 -- === END: 50009 ===
 
 -- === ENTRY: 41923 ===
--- generated: 79865ef9578b
+-- generated: 84a86aa1564a
 NS.RegisterNamedMob(41923, {
     name = "Luxscale Grouper",
     subtitle = "Grouper",
@@ -843,7 +828,6 @@ NS.RegisterNamedMob(41923, {
         { "Status", "Killable" },
     },
     summary = [=[Luxscale Groupers are groupers found on the floor of Coldlight Chasm in the Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79559,
@@ -866,7 +850,7 @@ NS.RegisterNamedMob(41923, {
 -- === END: 41923 ===
 
 -- === ENTRY: 41644 ===
--- generated: 5712e8425b20
+-- generated: 303ca2e23a64
 NS.RegisterNamedMob(41644, {
     name = "Faceless Defiler",
     subtitle = "N'raqi",
@@ -880,7 +864,6 @@ NS.RegisterNamedMob(41644, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Defilers are n'raqi located in the Scalding Chasm in the Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13860,
@@ -899,7 +882,7 @@ NS.RegisterNamedMob(41644, {
 -- === END: 41644 ===
 
 -- === ENTRY: 41656 ===
--- generated: 94b0f3f04082
+-- generated: b95452f1f2b0
 NS.RegisterNamedMob(41656, {
     name = "Neph'Lahim",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -916,7 +899,6 @@ NS.RegisterNamedMob(41656, {
     summary = [=[
         Neph'Lahim is one of three ogre magi maintaining a ritual to keep an Old God connected to L'ghorek in the Abyssal Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -934,7 +916,7 @@ NS.RegisterNamedMob(41656, {
 -- === END: 41656 ===
 
 -- === ENTRY: 41922 ===
--- generated: 52c121f8003f
+-- generated: b9150d1ba3ba
 NS.RegisterNamedMob(41922, {
     name = "Pyreshell Scuttler",
     subtitle = "Deepsea crab",
@@ -950,7 +932,6 @@ NS.RegisterNamedMob(41922, {
     summary = [=[
         Pyreshell Scuttlers are deepsea crabs found scurrying around on the floor of in Coldlight Chasm in the Abyssal Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79558,
@@ -971,7 +952,7 @@ NS.RegisterNamedMob(41922, {
 -- === END: 41922 ===
 
 -- === ENTRY: 41648 ===
--- generated: a4e936c1f5e3
+-- generated: 24eab3add60d
 NS.RegisterNamedMob(41648, {
     name = "Ick'thys the Unfathomable",
     subtitle = "N'raqi",
@@ -986,7 +967,6 @@ NS.RegisterNamedMob(41648, {
     summary = [=[
         Ick'thys the Unfathomable is a faceless one that resides inside The Scalding Chasm in Abyssal Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79675,
@@ -1018,7 +998,7 @@ NS.RegisterNamedMob(41648, {
 -- === END: 41648 ===
 
 -- === ENTRY: 42108 ===
--- generated: 67eee5955647
+-- generated: fbf4048b5845
 NS.RegisterNamedMob(42108, {
     name = "Seabrush Terrapin",
     subtitle = "Sea turtle",
@@ -1032,7 +1012,6 @@ NS.RegisterNamedMob(42108, {
         { "Status", "Killable" },
     },
     summary = [=[Seabrush Terrapins are sea turtles found in Seabrush in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79384,
@@ -1052,7 +1031,7 @@ NS.RegisterNamedMob(42108, {
 -- === END: 42108 ===
 
 -- === ENTRY: 50051 ===
--- generated: 2834417cac09
+-- generated: 4377e5ecf5be
 NS.RegisterNamedMob(50051, {
     name = "Ghostcrawler",
     subtitle = "Deepsea crab",
@@ -1068,7 +1047,6 @@ NS.RegisterNamedMob(50051, {
     summary = [=[
         Ghostcrawler is a rare spectral deepsea crab that patrols the Abandoned Reef in the Abyssal Depths. It will also randomly phase in and out every 15 to 30 seconds, even while in combat, making locating it that much more of a challenge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93082,
@@ -1086,7 +1064,7 @@ NS.RegisterNamedMob(50051, {
 -- === END: 50051 ===
 
 -- === ENTRY: faceless_mauler ===
--- generated: b2f564019758
+-- generated: 61fd905e0ce3
 NS.RegisterNamedMob("faceless_mauler", {
     name = "Faceless Mauler",
     subtitle = "N'raqi",
@@ -1100,7 +1078,6 @@ NS.RegisterNamedMob("faceless_mauler", {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Maulers are n'raqi located in the Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32712,
@@ -1114,7 +1091,7 @@ NS.RegisterNamedMob("faceless_mauler", {
 -- === END: faceless_mauler ===
 
 -- === ENTRY: 42112 ===
--- generated: 17679b3d5b73
+-- generated: e44c4f568fec
 NS.RegisterNamedMob(42112, {
     name = "Scourgut Remora",
     subtitle = "Giant remora",
@@ -1128,7 +1105,6 @@ NS.RegisterNamedMob(42112, {
         { "Status", "Killable" },
     },
     summary = [=[Scourgut Remoras are giant remora swimming in Seabrush in the Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79449,
@@ -1204,7 +1180,7 @@ NS.RegisterNamedMob(42285, {
 -- === END: 42285 ===
 
 -- === ENTRY: nazjar_honor_guard ===
--- generated: 9310d33effa5
+-- generated: 44990b5cec8f
 NS.RegisterNamedMob("nazjar_honor_guard", {
     name = "Naz'jar Honor Guard",
     subtitle = "Naga",
@@ -1221,7 +1197,6 @@ NS.RegisterNamedMob("nazjar_honor_guard", {
 
         They are also seen in Shimmering Expanse and Abyssal Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75907,
@@ -1273,7 +1248,7 @@ NS.RegisterNamedMob("faceless_shadoweaver", {
 -- === END: faceless_shadoweaver ===
 
 -- === ENTRY: 41513 ===
--- generated: 586cec09029d
+-- generated: 267e192dfa46
 NS.RegisterNamedMob(41513, {
     name = "Sira'kess Guardian",
     subtitle = "Naga · Sira'kess",
@@ -1293,7 +1268,6 @@ NS.RegisterNamedMob(41513, {
 
         They also appear in Shimmering Expanse during By Her Lady's Word.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11977,
@@ -1361,7 +1335,7 @@ NS.RegisterNamedMob("lady_sirakess", {
 -- === END: lady_sirakess ===
 
 -- === ENTRY: 41652 ===
--- generated: c4671ac8f59e
+-- generated: fa754dbd2a7a
 NS.RegisterNamedMob(41652, {
     name = "Twilight Champion",
     subtitle = "Twilight's Hammer",
@@ -1376,7 +1350,6 @@ NS.RegisterNamedMob(41652, {
     summary = [=[
         Twilight Champions are humans, orcs, dwarves, and Forsaken located inside L'ghorek in Abyssal Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42745,
@@ -1404,7 +1377,7 @@ NS.RegisterNamedMob(41652, {
 -- === END: 41652 ===
 
 -- === ENTRY: 41657 ===
--- generated: ad716676ba24
+-- generated: 3d4784308cd3
 NS.RegisterNamedMob(41657, {
     name = "Twilight Candidate",
     subtitle = "Twilight's Hammer",
@@ -1418,7 +1391,6 @@ NS.RegisterNamedMob(41657, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Candidates are draenei, blood elves, goblins, and night elves located in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79564,
@@ -1463,7 +1435,7 @@ NS.RegisterNamedMob(42761, {
 -- === END: 42761 ===
 
 -- === ENTRY: 53646 ===
--- generated: 40b4051cbd16
+-- generated: 1a80079fbaf1
 NS.RegisterNamedMob(53646, {
     name = "Tides of Longing",
     subtitle = "Water revenant",
@@ -1477,7 +1449,6 @@ NS.RegisterNamedMob(53646, {
         { "Status", "Killable" },
     },
     summary = [=[Tides of Longing are water revenants located in the Abyssal Breach in the Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101683,
@@ -1511,7 +1482,7 @@ NS.RegisterNamedMob(53646, {
 -- === END: 53646 ===
 
 -- === ENTRY: 53647 ===
--- generated: 6498963a7a6d
+-- generated: 5d060d8347ec
 NS.RegisterNamedMob(53647, {
     name = "Vortex of Longing",
     subtitle = "Unbound water elemental",
@@ -1525,7 +1496,6 @@ NS.RegisterNamedMob(53647, {
         { "Status", "Killable" },
     },
     summary = [=[Vortex of Longing is an unbound water elemental located in Abyssal Breach at Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38540,
@@ -1565,7 +1535,7 @@ NS.RegisterNamedMob(53647, {
 -- === END: 53647 ===
 
 -- === ENTRY: 42113 ===
--- generated: 313a61e86178
+-- generated: 9c2533f3034e
 NS.RegisterNamedMob(42113, {
     name = "Spinescale Hammerhead",
     subtitle = "Hammerhead shark",
@@ -1579,7 +1549,6 @@ NS.RegisterNamedMob(42113, {
         { "Status", "Killable" },
     },
     summary = [=[Spinescale Hammerheads are hammerhead sharks swimming in Seabrush in Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79384,
@@ -1599,7 +1568,7 @@ NS.RegisterNamedMob(42113, {
 -- === END: 42113 ===
 
 -- === ENTRY: 41654 ===
--- generated: 9333c5e5d8d6
+-- generated: 565dd6c17238
 NS.RegisterNamedMob(41654, {
     name = "Ur'Goz",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -1616,7 +1585,6 @@ NS.RegisterNamedMob(41654, {
     summary = [=[
         Ur'Goz is one of three ogre magi maintaining a ritual to keep an Old God connected to L'ghorek in the Abyssal Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38033,
@@ -1646,7 +1614,7 @@ NS.RegisterNamedMob(41654, {
 -- === END: 41654 ===
 
 -- === ENTRY: 40728 ===
--- generated: 221aa69a5aad
+-- generated: cae3f1f3b40d
 NS.RegisterNamedMob(40728, {
     name = "Whale Shark (Vashj'ir)",
     subtitle = "Whale shark",
@@ -1659,7 +1627,6 @@ NS.RegisterNamedMob(40728, {
         { "Location", "Vashj'ir" },
     },
     summary = [=[Whale Sharks are gigantic boss-level sharks patrolling in the waters of Vashj'ir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221425,
@@ -1685,7 +1652,7 @@ NS.RegisterNamedMob(40728, {
 -- === END: 40728 ===
 
 -- === ENTRY: sirakess_tide_priestess ===
--- generated: d6dd38cf2e29
+-- generated: ccd514af7daf
 NS.RegisterNamedMob("sirakess_tide_priestess", {
     name = "Sira'kess Tide Priestess",
     subtitle = "Naga · Sira'kess",
@@ -1700,7 +1667,6 @@ NS.RegisterNamedMob("sirakess_tide_priestess", {
         { "Status", "Killable" },
     },
     summary = [=[Sira'kess Tide Priestesses are naga found in the Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9734,
@@ -1730,7 +1696,7 @@ NS.RegisterNamedMob("sirakess_tide_priestess", {
 -- === END: sirakess_tide_priestess ===
 
 -- === ENTRY: 41641 ===
--- generated: 7f8568f42d90
+-- generated: 32c6988a8237
 NS.RegisterNamedMob(41641, {
     name = "Tentacle Horror",
     subtitle = "Tentacle",
@@ -1746,7 +1712,6 @@ NS.RegisterNamedMob(41641, {
     summary = [=[
         Tentacle Horror is an elite tentacle in Sira'kess Front, Abyssal Depths. The tentacles have ensnared and captured Wil'hai.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78331,
@@ -1781,7 +1746,7 @@ NS.RegisterNamedMob(40317, {
 -- === END: 40317 ===
 
 -- === ENTRY: 42280 ===
--- generated: 91a760142f76
+-- generated: ecca523c70aa
 NS.RegisterNamedMob(42280, {
     name = "Twilight Devotee",
     subtitle = "Twilight's Hammer",
@@ -1795,7 +1760,6 @@ NS.RegisterNamedMob(42280, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Devotees are located in L'ghorek of Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -1855,7 +1819,7 @@ NS.RegisterNamedMob(41588, {
 -- === END: 41588 ===
 
 -- === ENTRY: 41729 ===
--- generated: 2d5d50eb61ac
+-- generated: 120963d69d98
 NS.RegisterNamedMob(41729, {
     name = "Taken Gilblin",
     subtitle = "Gilgoblin",
@@ -1868,7 +1832,6 @@ NS.RegisterNamedMob(41729, {
         { "Location", "Abyssal Depths" },
     },
     summary = [=[Taken Gilblins are level 82 gilgoblins found in northwestern Abyssal Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79544,
@@ -1882,7 +1845,7 @@ NS.RegisterNamedMob(41729, {
 -- === END: 41729 ===
 
 -- === ENTRY: 41655 ===
--- generated: 76841c484176
+-- generated: 1f13777800e7
 NS.RegisterNamedMob(41655, {
     name = "Sku'Bu",
     subtitle = "Ogre mage · Twilight's Hammer",
@@ -1899,7 +1862,6 @@ NS.RegisterNamedMob(41655, {
     summary = [=[
         Sku'Bu is one of three ogre magi maintaining a ritual to keep an Old God connected to L'ghorek in the Abyssal Depths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15091,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 113090 ===
--- generated: 308433437c15
+-- generated: 69bf61386581
 NS.RegisterNamedMob(113090, {
     name = "Corrupted Gatewarden",
     subtitle = "Dryad · Emerald Nightmare",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(113090, {
     summary = [=[
         Corrupted Gatewardens are Nightmare dryads located in the Emerald Dreamway in the Emerald Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225067,
@@ -262,7 +261,7 @@ NS.RegisterNamedMob(113103, {
 -- === END: 113103 ===
 
 -- === ENTRY: 111370 ===
--- generated: ce88de046db3
+-- generated: 855bc9fb0573
 NS.RegisterNamedMob(111370, {
     name = "Creature in the Shadows",
     subtitle = "N'raqi · Emerald Nightmare",
@@ -277,7 +276,6 @@ NS.RegisterNamedMob(111370, {
         { "Status", "Killable" },
     },
     summary = [=[Creatures in the Shadows are n'raqi located in the Rift of Aln in the The Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222043,
@@ -310,7 +308,7 @@ NS.RegisterNamedMob(113050, {
 -- === END: 113050 ===
 
 -- === ENTRY: 105383 ===
--- generated: e5010d3775a3
+-- generated: ea24bc64a1e1
 NS.RegisterNamedMob(105383, {
     name = "Corruptor Tentacle (Emerald Nightmare)",
     subtitle = "Tentacle · Emerald Nightmare",
@@ -325,7 +323,6 @@ NS.RegisterNamedMob(105383, {
         { "Status", "Killable" },
     },
     summary = [=[Corruptor Tentacles are tentacles located spawned by Il'gynoth in the The Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208929,
@@ -341,7 +338,7 @@ NS.RegisterNamedMob(105383, {
 -- === END: 105383 ===
 
 -- === ENTRY: 103695 ===
--- generated: 94b8230d0524
+-- generated: 40ab23cb8903
 NS.RegisterNamedMob(103695, {
     name = "Corruption Horror",
     subtitle = "Haunt · Emerald Nightmare",
@@ -356,7 +353,6 @@ NS.RegisterNamedMob(103695, {
         { "Status", "Killable" },
     },
     summary = [=[Corruption Horrors are haunts summoned by Xavius in the Rift of Aln in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207830,
@@ -398,7 +394,7 @@ NS.RegisterNamedMob(111413, {
 -- === END: 111413 ===
 
 -- === ENTRY: 112153 ===
--- generated: 67d1d6f50d67
+-- generated: d9fe47e3a877
 NS.RegisterNamedMob(112153, {
     name = "Dire Shaman",
     subtitle = "Furbolg",
@@ -412,7 +408,6 @@ NS.RegisterNamedMob(112153, {
         { "Status", "Killable" },
     },
     summary = [=[Dire Shaman are furbolgs located in the Grizzly Hills in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223918,
@@ -436,7 +431,7 @@ NS.RegisterNamedMob(112153, {
 -- === END: 112153 ===
 
 -- === ENTRY: 111528 ===
--- generated: efd9f760dbb4
+-- generated: 927399939cdf
 NS.RegisterNamedMob(111528, {
     name = "Deathroot Ancient",
     subtitle = "Corrupted ancient",
@@ -452,7 +447,6 @@ NS.RegisterNamedMob(111528, {
     summary = [=[
         Deathroot Ancients are corrupted ancients located in the Clutch of Corruption in the Emerald Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225249,
@@ -475,7 +469,7 @@ NS.RegisterNamedMob(111528, {
 -- === END: 111528 ===
 
 -- === ENTRY: 113089 ===
--- generated: e82418d46e1e
+-- generated: 3f76eae39aaa
 NS.RegisterNamedMob(113089, {
     name = "Defiled Keeper",
     subtitle = "Keeper of the grove · Emerald Nightmare",
@@ -492,7 +486,6 @@ NS.RegisterNamedMob(113089, {
     summary = [=[
         Defiled Keepers are Nightmare-corrupted keepers of the grove located in the Emerald Dreamway in the Emerald Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225073,
@@ -515,7 +508,7 @@ NS.RegisterNamedMob(113089, {
 -- === END: 113089 ===
 
 -- === ENTRY: 113088 ===
--- generated: 97b6caa0482b
+-- generated: bab24b35449d
 NS.RegisterNamedMob(113088, {
     name = "Corrupted Feeler",
     subtitle = "Tentacle · Emerald Nightmare",
@@ -530,7 +523,6 @@ NS.RegisterNamedMob(113088, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Feelers are tentacles located in the Grizzly Hills in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225042,
@@ -544,7 +536,7 @@ NS.RegisterNamedMob(113088, {
 -- === END: 113088 ===
 
 -- === ENTRY: 105304 ===
--- generated: e1c59a30cfeb
+-- generated: b72dedc23380
 NS.RegisterNamedMob(105304, {
     name = "Dominator Tentacle",
     subtitle = "Tentacle · Emerald Nightmare",
@@ -559,7 +551,6 @@ NS.RegisterNamedMob(105304, {
         { "Status", "Killable" },
     },
     summary = [=[Dominator Tentacles are tentacles located in Un'Goro Crater in The Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208689,
@@ -589,7 +580,7 @@ NS.RegisterNamedMob(105304, {
 -- === END: 105304 ===
 
 -- === ENTRY: 111860 ===
--- generated: cfa8eefa6fcc
+-- generated: f0140c570da4
 NS.RegisterNamedMob(111860, {
     name = "Bo'lan the Marked",
     subtitle = "Devilsaur",
@@ -603,7 +594,6 @@ NS.RegisterNamedMob(111860, {
         { "Status", "Killable" },
     },
     summary = [=[Bo'lan the Marked is a devilsaur located in Un'Goro Crater in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223912,
@@ -624,7 +614,7 @@ NS.RegisterNamedMob(111860, {
 -- === END: 111860 ===
 
 -- === ENTRY: 106304 ===
--- generated: d913cfa7a025
+-- generated: 3ffd8556cb18
 NS.RegisterNamedMob(106304, {
     name = "Corrupted Wisp",
     subtitle = "Wisp",
@@ -638,7 +628,6 @@ NS.RegisterNamedMob(106304, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Wisps are Nightmare-corrupted wisps located in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrupted Detonate",
@@ -665,7 +654,7 @@ NS.RegisterNamedMob(106304, {
 -- === END: 106304 ===
 
 -- === ENTRY: 105322 ===
--- generated: a220f6f9b41f
+-- generated: 53ab0383c059
 NS.RegisterNamedMob(105322, {
     name = "Deathglare Tentacle",
     subtitle = "Eye stalk · Emerald Nightmare",
@@ -680,7 +669,6 @@ NS.RegisterNamedMob(105322, {
         { "Status", "Killable" },
     },
     summary = [=[Deathglare Tentacles are eye stalks located in Un'Goro Crater in The Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208697,
@@ -694,7 +682,7 @@ NS.RegisterNamedMob(105322, {
 -- === END: 105322 ===
 
 -- === ENTRY: 112474 ===
--- generated: 1e2a111c7386
+-- generated: 6ca374323a50
 NS.RegisterNamedMob(112474, {
     name = "Corrupted Totem",
     subtitle = "Totem",
@@ -708,7 +696,6 @@ NS.RegisterNamedMob(112474, {
         { "Status", "Destroyable" },
     },
     summary = [=[Corrupted Totems are totems summoend by Dire Shaman in the Grizzly Hills in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223923,
@@ -799,7 +786,7 @@ NS.RegisterNamedMob(113093, {
 -- === END: 113093 ===
 
 -- === ENTRY: 102679 ===
--- generated: 3f1955636394
+-- generated: dcff4fb97feb
 NS.RegisterNamedMob(102679, {
     name = "Dragons of Nightmare",
     subtitle = "Nightmare dragon · Emerald Nightmare",
@@ -814,7 +801,6 @@ NS.RegisterNamedMob(102679, {
         { "Status", "Killable" },
     },
     summary = [=[The Dragons of Nightmare is the fifth boss encounter in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shared Abilities",
@@ -1088,7 +1074,7 @@ NS.RegisterNamedMob(102679, {
 -- === END: 102679 ===
 
 -- === ENTRY: 112260 ===
--- generated: 790053dcab66
+-- generated: aba9dbc5d24c
 NS.RegisterNamedMob(112260, {
     name = "Dreadsoul Defiler",
     subtitle = "Night elf · Emerald Nightmare",
@@ -1105,7 +1091,6 @@ NS.RegisterNamedMob(112260, {
     summary = [=[
         Dreadsoul Defilers are Nightmare-corrupted night elves located in the reflection of Moonglade within the Emerald Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222932,
@@ -1126,7 +1111,7 @@ NS.RegisterNamedMob(112260, {
 -- === END: 112260 ===
 
 -- === ENTRY: 112320 ===
--- generated: f47c6e7b0289
+-- generated: 744e13e6fbcb
 NS.RegisterNamedMob(112320, {
     name = "Haunting Nightmare",
     subtitle = "Haunt · Emerald Nightmare",
@@ -1141,7 +1126,6 @@ NS.RegisterNamedMob(112320, {
         { "Status", "Killable" },
     },
     summary = [=[Haunting Nightmares are haunts located in Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223647,
@@ -1157,7 +1141,7 @@ NS.RegisterNamedMob(112320, {
 -- === END: 112320 ===
 
 -- === ENTRY: 113113 ===
--- generated: 72c2bd24c6dc
+-- generated: 17adf44dbffe
 NS.RegisterNamedMob(113113, {
     name = "Essence of Nightmare",
     subtitle = "Haunt · Emerald Nightmare",
@@ -1174,7 +1158,6 @@ NS.RegisterNamedMob(113113, {
     summary = [=[
         Essences of Nightmare are haunts located in the Clutch of Corruption in the Emerald Nightmare. They roam in packs of seven.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 113113,
@@ -1208,7 +1191,7 @@ NS.RegisterNamedMob(113040, {
 -- === END: 113040 ===
 
 -- === ENTRY: 103044 ===
--- generated: 09ab325aa1b9
+-- generated: a13d118ea808
 NS.RegisterNamedMob(103044, {
     name = "Dread Horror",
     subtitle = "Haunt · Emerald Nightmare",
@@ -1223,7 +1206,6 @@ NS.RegisterNamedMob(103044, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Horrors are haunts located in Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wasting Dread",
@@ -1257,7 +1239,7 @@ NS.RegisterNamedMob(112290, {
 -- === END: 112290 ===
 
 -- === ENTRY: 111004 ===
--- generated: e1ad5632cd9c
+-- generated: 4a4b60456567
 NS.RegisterNamedMob(111004, {
     name = "Gelatinized Decay",
     subtitle = "Ooze",
@@ -1270,7 +1252,6 @@ NS.RegisterNamedMob(111004, {
         { "Location", "Clutch of Corruption, Emerald Nightmare" },
     },
     summary = [=[Gelatinized Decay are oozes located in the Clutch of Corruption in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221033,
@@ -1466,7 +1447,7 @@ NS.RegisterNamedMob(105393, {
 -- === END: 105393 ===
 
 -- === ENTRY: 112178 ===
--- generated: aa8d1c7268fa
+-- generated: 141d9bcc18a1
 NS.RegisterNamedMob(112178, {
     name = "Dread Spirit",
     subtitle = "Bear",
@@ -1480,7 +1461,6 @@ NS.RegisterNamedMob(112178, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Spirits are bear ghosts summoned by Grisly Trappers in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223419,
@@ -1499,7 +1479,7 @@ NS.RegisterNamedMob(112178, {
 -- === END: 112178 ===
 
 -- === ENTRY: 111856 ===
--- generated: c7ec76d7c275
+-- generated: af738a2f4de7
 NS.RegisterNamedMob(111856, {
     name = "Guardian Gorroc",
     subtitle = "Furbolg",
@@ -1513,7 +1493,6 @@ NS.RegisterNamedMob(111856, {
         { "Status", "Killable" },
     },
     summary = [=[Guardian Gorroc is a furbolg located in the Grizzly Hills in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222932,
@@ -1534,7 +1513,7 @@ NS.RegisterNamedMob(111856, {
 -- === END: 111856 ===
 
 -- === ENTRY: 106087 ===
--- generated: b0b86e844ce5
+-- generated: 16c04deef07b
 NS.RegisterNamedMob(106087, {
     name = "Elerethe Renferal (tactics)",
     subtitle = "Night elf",
@@ -1548,7 +1527,6 @@ NS.RegisterNamedMob(106087, {
         { "Status", "Killable" },
     },
     summary = [=[Elerethe Renferal is the third boss of the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spider Form",
@@ -1782,7 +1760,7 @@ NS.RegisterNamedMob(106087, {
 -- === END: 106087 ===
 
 -- === ENTRY: 113920 ===
--- generated: 95ea26c22454
+-- generated: 97804ae68525
 NS.RegisterNamedMob(113920, {
     name = "Flail of Il'gynoth",
     subtitle = "Tentacle · Emerald Nightmare",
@@ -1799,7 +1777,6 @@ NS.RegisterNamedMob(113920, {
     summary = [=[
         Flails of Il'gynoth are tentacles located in the reflection of Un'Goro Crater within the The Emerald Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226936,
@@ -1818,7 +1795,7 @@ NS.RegisterNamedMob(113920, {
 -- === END: 113920 ===
 
 -- === ENTRY: 112261 ===
--- generated: 200522203711
+-- generated: db28e9827583
 NS.RegisterNamedMob(112261, {
     name = "Dreadsoul Corruptor",
     subtitle = "Night elf · Emerald Nightmare",
@@ -1835,7 +1812,6 @@ NS.RegisterNamedMob(112261, {
     summary = [=[
         Dreadsoul Corruptors are Nightmare-corrupted night elves located in the reflection of Moonglade within the Emerald Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223596,
@@ -1856,7 +1832,7 @@ NS.RegisterNamedMob(112261, {
 -- === END: 112261 ===
 
 -- === ENTRY: 105906 ===
--- generated: 4b3aa32ac1d9
+-- generated: 7b7f14626a98
 NS.RegisterNamedMob(105906, {
     name = "Eye of Il'gynoth",
     subtitle = "Unknown · Emerald Nightmare",
@@ -1872,7 +1848,6 @@ NS.RegisterNamedMob(105906, {
     summary = [=[
         The Eye of Il'gynoth is a giant eye located in the reflection of Un'Goro Crater within the The Emerald Nightmare. It can only be damaged by the death explosions of Nightmare Ichor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218415,
@@ -1900,7 +1875,7 @@ NS.RegisterNamedMob(105906, {
 -- === END: 105906 ===
 
 -- === ENTRY: 112162 ===
--- generated: 3cc1f490fc7a
+-- generated: 1e76373f9e9f
 NS.RegisterNamedMob(112162, {
     name = "Grisly Trapper",
     subtitle = "Furbolg",
@@ -1914,7 +1889,6 @@ NS.RegisterNamedMob(112162, {
         { "Status", "Killable" },
     },
     summary = [=[Grisly Trapper are furbolgs located in the Grizzly Hills in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223704,
@@ -1933,7 +1907,7 @@ NS.RegisterNamedMob(112162, {
 -- === END: 112162 ===
 
 -- === ENTRY: 113041 ===
--- generated: 3ab162cdab55
+-- generated: 08f7834abaae
 NS.RegisterNamedMob(113041, {
     name = "Infected Diemetradon",
     subtitle = "Diemetradon",
@@ -1947,7 +1921,6 @@ NS.RegisterNamedMob(113041, {
         { "Status", "Killable" },
     },
     summary = [=[Infected Diemetradons are diemetradons found at Un'Goro Crater in the Emerald Nightmare raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224933,
@@ -1963,7 +1936,7 @@ NS.RegisterNamedMob(113041, {
 -- === END: 113041 ===
 
 -- === ENTRY: 103691 ===
--- generated: dd3f9bb88378
+-- generated: e0a5330de3e0
 NS.RegisterNamedMob(103691, {
     name = "Essence of Corruption (Emerald Nightmare)",
     subtitle = "Ooze",
@@ -1979,7 +1952,6 @@ NS.RegisterNamedMob(103691, {
     summary = [=[
         Essences of Corruption are oozes summoned by Emeriss during the Dragons of Nightmare encounter at the Emerald Dreamway in the Emerald Nightmare raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205300,
@@ -1993,7 +1965,7 @@ NS.RegisterNamedMob(103691, {
 -- === END: 103691 ===
 
 -- === ENTRY: 105611 ===
--- generated: 4148da26710a
+-- generated: 231a186c7898
 NS.RegisterNamedMob(105611, {
     name = "Inconceivable Horror",
     subtitle = "Mistlurker",
@@ -2007,7 +1979,6 @@ NS.RegisterNamedMob(105611, {
         { "Status", "Killable" },
     },
     summary = [=[Inconceivable Horrors are mistlurkers summoned by Xavius in the Emerald Nightmare raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209288,
@@ -2030,7 +2001,7 @@ NS.RegisterNamedMob(105611, {
 -- === END: 105611 ===
 
 -- === ENTRY: 111398 ===
--- generated: 878f4adb6028
+-- generated: af67e9ba0be7
 NS.RegisterNamedMob(111398, {
     name = "Nightmare Amalgamation",
     subtitle = "Haunt · Emerald Nightmare",
@@ -2045,7 +2016,6 @@ NS.RegisterNamedMob(111398, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Amalgamations are located in the Rift of Aln in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222085,
@@ -2065,7 +2035,7 @@ NS.RegisterNamedMob(111398, {
 -- === END: 111398 ===
 
 -- === ENTRY: 111975 ===
--- generated: b16e166dad52
+-- generated: 7d5125e1b526
 NS.RegisterNamedMob(111975, {
     name = "Shadowfeather",
     subtitle = "Roc",
@@ -2078,7 +2048,6 @@ NS.RegisterNamedMob(111975, {
         { "Location", "Mulgore, Emerald Nightmare" },
     },
     summary = [=[Shadowfeather is a roc located in Mulgore in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222999,
@@ -2099,7 +2068,7 @@ NS.RegisterNamedMob(111975, {
 -- === END: 111975 ===
 
 -- === ENTRY: 111331 ===
--- generated: 59f75175fbeb
+-- generated: fc37cb9e9ec1
 NS.RegisterNamedMob(111331, {
     name = "Lurking Horror",
     subtitle = "Mistlurker",
@@ -2114,7 +2083,6 @@ NS.RegisterNamedMob(111331, {
     summary = [=[
         Lurking Horrors are mistlurkers located in the Clutch of Corruption in the Emerald Nightmare. They hide in patches of dense purple fog.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222793,
@@ -2128,7 +2096,7 @@ NS.RegisterNamedMob(111331, {
 -- === END: 111331 ===
 
 -- === ENTRY: 105721 ===
--- generated: 9077e2f988c6
+-- generated: a1078b52ccd6
 NS.RegisterNamedMob(105721, {
     name = "Nightmare Ichor",
     subtitle = "Ooze · Emerald Nightmare",
@@ -2145,7 +2113,6 @@ NS.RegisterNamedMob(105721, {
     summary = [=[
         Nightmare Ichors are oozes located in the reflection of Un'Goro Crater within the The Emerald Nightmare. They spawn when killing any of the adds spawned by Il'gynoth, Heart of Corruption. They explode on death, which can be used to damage the Eye of Il'gynoth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210099,
@@ -2315,7 +2282,7 @@ NS.RegisterNamedMob(102672, {
 -- === END: 102672 ===
 
 -- === ENTRY: 103694 ===
--- generated: 007f8ef85b45
+-- generated: 895d8ae35dfb
 NS.RegisterNamedMob(103694, {
     name = "Lurking Terror",
     subtitle = "Haunt · Emerald Nightmare",
@@ -2335,7 +2302,6 @@ NS.RegisterNamedMob(103694, {
 
         Niya summons non-elite Lurking Terrors with no abilities when she plays the role of Xavius at the Star Lake Amphitheater in Ardenweald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205771,
@@ -2356,7 +2322,7 @@ NS.RegisterNamedMob(103694, {
 -- === END: 103694 ===
 
 -- === ENTRY: 102804 ===
--- generated: 9af6bb7788b2
+-- generated: b5dc89402b86
 NS.RegisterNamedMob(102804, {
     name = "Nightmare Bloom",
     subtitle = "Lasher · Emerald Nightmare",
@@ -2370,7 +2336,6 @@ NS.RegisterNamedMob(102804, {
         { "Location", "Emerald Nightmare" },
     },
     summary = [=[Nightmare Blooms are lashers located in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207681,
@@ -2405,7 +2370,7 @@ NS.RegisterNamedMob(113108, {
 -- === END: 113108 ===
 
 -- === ENTRY: 105494 ===
--- generated: aaf8214fc005
+-- generated: 291be6259c6a
 NS.RegisterNamedMob(105494, {
     name = "Rotten Drake",
     subtitle = "Nightmare drake · Nightmare dragonflight",
@@ -2420,7 +2385,6 @@ NS.RegisterNamedMob(105494, {
         { "Status", "Killable" },
     },
     summary = [=[Rotten Drakes are nightmare drakes located in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211182,
@@ -2441,7 +2405,7 @@ NS.RegisterNamedMob(105494, {
 -- === END: 105494 ===
 
 -- === ENTRY: 111980 ===
--- generated: 662e99983724
+-- generated: 533f873c0ae1
 NS.RegisterNamedMob(111980, {
     name = "Nightmother",
     subtitle = "Nightmare spider",
@@ -2454,7 +2418,6 @@ NS.RegisterNamedMob(111980, {
         { "Location", "Mulgore, Emerald Nightmare" },
     },
     summary = [=[The Nightmother is a nightmare spider located in Mulgore in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223057,
@@ -2477,7 +2440,7 @@ NS.RegisterNamedMob(111980, {
 -- === END: 111980 ===
 
 -- === ENTRY: 111858 ===
--- generated: a59adc4e703e
+-- generated: a2d51a68677e
 NS.RegisterNamedMob(111858, {
     name = "Guardian Rurson",
     subtitle = "Furbolg",
@@ -2491,7 +2454,6 @@ NS.RegisterNamedMob(111858, {
         { "Status", "Killable" },
     },
     summary = [=[Guardian Rurson is a furbolg located in the Grizzly Hills in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223944,
@@ -2512,7 +2474,7 @@ NS.RegisterNamedMob(111858, {
 -- === END: 111858 ===
 
 -- === ENTRY: 104592 ===
--- generated: 3899185aa804
+-- generated: d1b17e7c5a89
 NS.RegisterNamedMob(104592, {
     name = "Nightmare Tentacle",
     subtitle = "Tentacle · Emerald Nightmare",
@@ -2527,7 +2489,6 @@ NS.RegisterNamedMob(104592, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Tentacles are tentacles located in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nightmare Bolt",
@@ -2542,7 +2503,7 @@ NS.RegisterNamedMob(104592, {
 -- === END: 104592 ===
 
 -- === ENTRY: 111405 ===
--- generated: 8d34947018bf
+-- generated: 4143560886bb
 NS.RegisterNamedMob(111405, {
     name = "Shadow Pounder",
     subtitle = "Tentacle · Emerald Nightmare",
@@ -2557,7 +2518,6 @@ NS.RegisterNamedMob(111405, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Pounders are tentacles located in the Rift of Aln in The Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222110,
@@ -2571,7 +2531,7 @@ NS.RegisterNamedMob(111405, {
 -- === END: 111405 ===
 
 -- === ENTRY: 112039 ===
--- generated: 236c7a848cb4
+-- generated: 4a20cd7f6bee
 NS.RegisterNamedMob(112039, {
     name = "Screeching Spiderling",
     subtitle = "Nightmare spider",
@@ -2584,7 +2544,6 @@ NS.RegisterNamedMob(112039, {
         { "Location", "Mulgore, Emerald Nightmare" },
     },
     summary = [=[Screeching Spiderlings are nightmare spiders located in Mulgore in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210228,
@@ -2615,7 +2574,7 @@ NS.RegisterNamedMob(112039, {
 -- === END: 112039 ===
 
 -- === ENTRY: 105591 ===
--- generated: 2d6e4a99300e
+-- generated: 0359448acc57
 NS.RegisterNamedMob(105591, {
     name = "Nightmare Horror",
     subtitle = "Mistlurker · Emerald Nightmare",
@@ -2630,7 +2589,6 @@ NS.RegisterNamedMob(105591, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Horrors are mistlurkers located in Un'Goro Crater in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210984,
@@ -2660,7 +2618,7 @@ NS.RegisterNamedMob(105591, {
 -- === END: 105591 ===
 
 -- === ENTRY: 111852 ===
--- generated: f51915e7e6ed
+-- generated: 4c0de5391dd7
 NS.RegisterNamedMob(111852, {
     name = "Rothos",
     subtitle = "Nightmare dragon · Nightmare dragonflight",
@@ -2676,7 +2634,6 @@ NS.RegisterNamedMob(111852, {
         { "Status", "Killable" },
     },
     summary = [=[Rothos is a large green dragon that was corrupted by the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223178,
@@ -2743,7 +2700,7 @@ NS.RegisterNamedMob(111852, {
 -- === END: 111852 ===
 
 -- === ENTRY: 108049 ===
--- generated: 76364d31fb80
+-- generated: 6f4657170fca
 NS.RegisterNamedMob(108049, {
     name = "Lumbering Mindgorger",
     subtitle = "Mistlurker",
@@ -2760,7 +2717,6 @@ NS.RegisterNamedMob(108049, {
     summary = [=[
         Lumbering Mindgorgers are located in the Bough Shadow, Twilight Grove, Seradane, and Dream Bough areas of the Emerald Nightmare instance during the Dragons of Nightmare encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Collapsing Nightmare",
@@ -2802,7 +2758,7 @@ NS.RegisterNamedMob(106427, {
 -- === END: 106427 ===
 
 -- === ENTRY: 100576 ===
--- generated: 457e66656e93
+-- generated: d0cba1768c00
 NS.RegisterNamedMob(100576, {
     name = "Nightmare Image",
     subtitle = "Projection",
@@ -2818,7 +2774,6 @@ NS.RegisterNamedMob(100576, {
     summary = [=[
         Nightmare Images are projections summoned by Ursoc at Grizzly Hills in the Emerald Nightmare raid on Heroic and Mythic difficulties. Most of them are not attackable and will disappear after casting Nightmarish Cacophony. On Mythic difficulty, some are killable and will attack players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205611,
@@ -2841,7 +2796,7 @@ NS.RegisterNamedMob(100576, {
 -- === END: 100576 ===
 
 -- === ENTRY: 105468 ===
--- generated: 545aa08e0a21
+-- generated: 84decb51642c
 NS.RegisterNamedMob(105468, {
     name = "Nightmare Ancient",
     subtitle = "Corrupted ancient",
@@ -2857,7 +2812,6 @@ NS.RegisterNamedMob(105468, {
     summary = [=[
         Nightmare Ancients are corrupted ancients summoned by Cenarius at Moonglade in the Emerald Nightmare raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226821,
@@ -2878,7 +2832,7 @@ NS.RegisterNamedMob(105468, {
 -- === END: 105468 ===
 
 -- === ENTRY: 108821 ===
--- generated: 48ec7f6dfa92
+-- generated: 54a685f9cc8e
 NS.RegisterNamedMob(108821, {
     name = "Shriveled Eyestalk",
     subtitle = "Eye stalk · Emerald Nightmare",
@@ -2893,7 +2847,6 @@ NS.RegisterNamedMob(108821, {
         { "Status", "Killable" },
     },
     summary = [=[Shriveled Eyestalks are eye stalks located in The Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mind Flay",
@@ -2931,7 +2884,7 @@ NS.RegisterNamedMob(111350, {
 -- === END: 111350 ===
 
 -- === ENTRY: 113091 ===
--- generated: 73cb027bebe8
+-- generated: 63f3cd0cdcc9
 NS.RegisterNamedMob(113091, {
     name = "Tainted Plainstrider",
     subtitle = "Tallstrider",
@@ -2945,7 +2898,6 @@ NS.RegisterNamedMob(113091, {
         { "Status", "Killable" },
     },
     summary = [=[Tainted Plainstriders are tallstriders located in Mulgore in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66060,
@@ -2959,7 +2911,7 @@ NS.RegisterNamedMob(113091, {
 -- === END: 113091 ===
 
 -- === ENTRY: 113092 ===
--- generated: 5b0851200728
+-- generated: b615f2808b74
 NS.RegisterNamedMob(113092, {
     name = "Swarming Dread",
     subtitle = "Haunt · Emerald Nightmare",
@@ -2974,7 +2926,6 @@ NS.RegisterNamedMob(113092, {
         { "Status", "Killable" },
     },
     summary = [=[Swarming Dreads are haunts located in the Emerald Dreamway in Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204731,
@@ -3220,7 +3171,7 @@ NS.RegisterNamedMob(103769, {
 -- === END: 103769 ===
 
 -- === ENTRY: 111333 ===
--- generated: 4bbaa50f8709
+-- generated: 5ed5f28bf392
 NS.RegisterNamedMob(111333, {
     name = "Taintheart Trickster",
     subtitle = "Satyr · Taintheart",
@@ -3235,7 +3186,6 @@ NS.RegisterNamedMob(111333, {
         { "Status", "Killable" },
     },
     summary = [=[Taintheart Tricksters are satyrs located in the Clutch of Corruption in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222786,
@@ -3249,7 +3199,7 @@ NS.RegisterNamedMob(111333, {
 -- === END: 111333 ===
 
 -- === ENTRY: 100497 ===
--- generated: 3034df61ce1a
+-- generated: a634f4817531
 NS.RegisterNamedMob(100497, {
     name = "Ursoc (tactics)",
     subtitle = "Emerald Nightmare",
@@ -3262,7 +3212,6 @@ NS.RegisterNamedMob(100497, {
         { "Status", "Killable" },
     },
     summary = [=[Ursoc is the fourth boss of the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Overwhelm",
@@ -3432,7 +3381,7 @@ NS.RegisterNamedMob(100497, {
 -- === END: 100497 ===
 
 -- === ENTRY: 111354 ===
--- generated: 8adac271890e
+-- generated: 619739904e9a
 NS.RegisterNamedMob(111354, {
     name = "Taintheart Befouler",
     subtitle = "Satyr · Taintheart",
@@ -3447,7 +3396,6 @@ NS.RegisterNamedMob(111354, {
         { "Status", "Killable" },
     },
     summary = [=[Taintheart Befoulers are satyrs located in the Clutch of Corruption in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222719,
@@ -3474,7 +3422,7 @@ NS.RegisterNamedMob(111354, {
 -- === END: 111354 ===
 
 -- === ENTRY: venomous_spiderling ===
--- generated: 7cc1e0c4d10c
+-- generated: 2f17f357dab9
 NS.RegisterNamedMob("venomous_spiderling", {
     name = "Venomous Spiderling",
     subtitle = "Nightmare spider · Emerald Nightmare",
@@ -3489,7 +3437,6 @@ NS.RegisterNamedMob("venomous_spiderling", {
         { "Status", "Killable" },
     },
     summary = [=[Venomous Spiderlings are nightmare spiders located in Mulgore in the Emerald Nightmare.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210228,
@@ -3510,7 +3457,7 @@ NS.RegisterNamedMob("venomous_spiderling", {
 -- === END: venomous_spiderling ===
 
 -- === ENTRY: 112118 ===
--- generated: 4460ea8f501f
+-- generated: b3858f6203b1
 NS.RegisterNamedMob(112118, {
     name = "Tainted Bloodpetal",
     subtitle = "Lasher · Emerald Nightmare",
@@ -3528,7 +3475,6 @@ NS.RegisterNamedMob(112118, {
     summary = [=[
         Tainted Bloodpetals are Nightmare-corrupted lashers located in the reflection of Un'Goro Crater within the Emerald Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223423,
@@ -3563,7 +3509,7 @@ NS.RegisterNamedMob(106895, {
 -- === END: 106895 ===
 
 -- === ENTRY: 105495 ===
--- generated: f82fbca75cc6
+-- generated: e3983e82e980
 NS.RegisterNamedMob(105495, {
     name = "Twisted Sister",
     subtitle = "Dryad",
@@ -3579,7 +3525,6 @@ NS.RegisterNamedMob(105495, {
     summary = [=[
         Twisted Sisters are corrupted dryads summoned by Cenarius at Moonglade in the Emerald Nightmare raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211498,

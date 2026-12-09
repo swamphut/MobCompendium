@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 84713 ===
--- generated: 4ee87741f3d1
+-- generated: df3a03bd1c4b
 NS.RegisterNamedMob(84713, {
     name = "Ancestral Defender",
     subtitle = "Draenei",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(84713, {
         { "Status", "Killable" },
     },
     summary = [=[Ancestral Defenders are draenei ghosts found in alternate Auchindoun during The Trial of Faith.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176655,
@@ -59,7 +58,7 @@ NS.RegisterNamedMob(79507, {
 -- === END: 79507 ===
 
 -- === ENTRY: 77134 ===
--- generated: 0e943e774f8b
+-- generated: e6c3623ec5b1
 NS.RegisterNamedMob(77134, {
     name = "Sargerei Cleric",
     subtitle = "Draenei · Sargerei",
@@ -74,7 +73,6 @@ NS.RegisterNamedMob(77134, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Clerics are draenei located in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Shell",
@@ -108,7 +106,7 @@ NS.RegisterNamedMob(79511, {
 -- === END: 79511 ===
 
 -- === ENTRY: 77889 ===
--- generated: 59430eb6629c
+-- generated: bd67164517e3
 NS.RegisterNamedMob(77889, {
     name = "Grom'tash the Destructor",
     subtitle = "Orc · alternate Shadow Council",
@@ -123,7 +121,6 @@ NS.RegisterNamedMob(77889, {
         { "Status", "Killable" },
     },
     summary = [=[Grom'tash the Destructor is an orc located at the Congregation of Souls in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159024,
@@ -154,7 +151,7 @@ NS.RegisterNamedMob(77889, {
 -- === END: 77889 ===
 
 -- === ENTRY: 76177 ===
--- generated: 2a04292d6678
+-- generated: 5185894aa210
 NS.RegisterNamedMob(76177, {
     name = "Soulbinder Nyami (tactics)",
     subtitle = "Draenei",
@@ -170,7 +167,6 @@ NS.RegisterNamedMob(76177, {
     summary = [=[
         Soulbinder Nyami is the second boss of alternate Auchindoun. After spending much time subverting the Exarch Council from within, Nyami openly betrays the alternate Auchenai, delivering the Heart of Auchindoun to her master Teron'gor and attempts to stop the adventurers from reaching her master. Her abilities are similar to that of a Shadow-speced priest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mind Spike",
@@ -333,7 +329,7 @@ NS.RegisterNamedMob(78731, {
 -- === END: 78731 ===
 
 -- === ENTRY: 75839 ===
--- generated: 5b8271ec82f5
+-- generated: fd6619bc2571
 NS.RegisterNamedMob(75839, {
     name = "Vigilant Kaathar",
     subtitle = "Vigilant",
@@ -347,7 +343,6 @@ NS.RegisterNamedMob(75839, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Kaathar is a vigilant and the first boss of the alternate Auchindoun dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Holy Shield",
@@ -471,7 +466,7 @@ NS.RegisterNamedMob(75839, {
 -- === END: 75839 ===
 
 -- === ENTRY: 75927 ===
--- generated: b5605206dc32
+-- generated: 0aee3d540630
 NS.RegisterNamedMob(75927, {
     name = "Azzakel",
     subtitle = "Overfiend · Burning Legion",
@@ -486,7 +481,6 @@ NS.RegisterNamedMob(75927, {
         { "Status", "Killable" },
     },
     summary = [=[Azzakel is the third boss of Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Lash",
@@ -615,7 +609,7 @@ NS.RegisterNamedMob(75927, {
 -- === END: 75927 ===
 
 -- === ENTRY: 77890 ===
--- generated: 713f2a728f63
+-- generated: 2b60f742410e
 NS.RegisterNamedMob(77890, {
     name = "Durag the Dominator",
     subtitle = "Orc · alternate Shadow Council",
@@ -630,7 +624,6 @@ NS.RegisterNamedMob(77890, {
         { "Status", "Killable" },
     },
     summary = [=[Durag the Dominator is an orc located at the Congregation of Souls in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157001,
@@ -693,7 +686,7 @@ NS.RegisterNamedMob(77042, {
 -- === END: 77042 ===
 
 -- === ENTRY: 77133 ===
--- generated: 7db08f9cb77b
+-- generated: 942d7c8da2ba
 NS.RegisterNamedMob(77133, {
     name = "Sargerei Hoplite",
     subtitle = "Draenei · Sargerei",
@@ -708,7 +701,6 @@ NS.RegisterNamedMob(77133, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Hoplites are draenei located in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shield Bash",
@@ -725,7 +717,7 @@ NS.RegisterNamedMob(77133, {
 -- === END: 77133 ===
 
 -- === ENTRY: 84717 ===
--- generated: af9e9459cbbb
+-- generated: 328c196ac8fa
 NS.RegisterNamedMob(84717, {
     name = "Ancestral Prelate",
     subtitle = "Draenei",
@@ -739,7 +731,6 @@ NS.RegisterNamedMob(84717, {
         { "Status", "Killable" },
     },
     summary = [=[Ancestral Prelates are draenei ghosts found in alternate Auchindoun during The Trial of Faith.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176680,
@@ -760,7 +751,7 @@ NS.RegisterNamedMob(84717, {
 -- === END: 84717 ===
 
 -- === ENTRY: 76466 ===
--- generated: 9991cf13c8a7
+-- generated: 87a26cd791dc
 NS.RegisterNamedMob(76466, {
     name = "Psyfiend (Auchindoun)",
     subtitle = "Psyfiend · Sargerei",
@@ -775,7 +766,6 @@ NS.RegisterNamedMob(76466, {
         { "Status", "Killable" },
     },
     summary = [=[Psyfiends are located in Auchindoun. They are summoned by Sargerei Soulpriests.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Psychic Terrors",
@@ -790,7 +780,7 @@ NS.RegisterNamedMob(76466, {
 -- === END: 76466 ===
 
 -- === ENTRY: 79510 ===
--- generated: ffdd8d3bee1f
+-- generated: 7dd8635bd01e
 NS.RegisterNamedMob(79510, {
     name = "Cackling Pyromaniac",
     subtitle = "Fel imp · Burning Legion",
@@ -806,7 +796,6 @@ NS.RegisterNamedMob(79510, {
         { "Status", "Killable" },
     },
     summary = [=[Cackling Pyromaniacs are fel imps located in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167092,
@@ -825,7 +814,7 @@ NS.RegisterNamedMob(79510, {
 -- === END: 79510 ===
 
 -- === ENTRY: 76283 ===
--- generated: eb481289ffad
+-- generated: f053676811cb
 NS.RegisterNamedMob(76283, {
     name = "Malefic Defender",
     subtitle = "Draenei",
@@ -841,7 +830,6 @@ NS.RegisterNamedMob(76283, {
     summary = [=[
         Malefic Defenders are draenei ghosts located in alternate Auchindoun. They are summoned by Soulbinder Nyami.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crusader Strike",
@@ -854,7 +842,7 @@ NS.RegisterNamedMob(76283, {
 -- === END: 76283 ===
 
 -- === ENTRY: 77080 ===
--- generated: 7135d511350c
+-- generated: fc751ad3e6a1
 NS.RegisterNamedMob(77080, {
     name = "Sargerei Arbiter",
     subtitle = "Draenei · Sargerei",
@@ -869,7 +857,6 @@ NS.RegisterNamedMob(77080, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Arbiters are draenei located in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arbiter's Hammer",
@@ -918,7 +905,7 @@ NS.RegisterNamedMob(79508, {
 -- === END: 79508 ===
 
 -- === ENTRY: 78437 ===
--- generated: 17a1ee8d7097
+-- generated: 807f83e61dd9
 NS.RegisterNamedMob(78437, {
     name = "Gul'kosh",
     subtitle = "Ogre · alternate Shadow Council",
@@ -933,7 +920,6 @@ NS.RegisterNamedMob(78437, {
         { "Status", "Killable" },
     },
     summary = [=[Gul'kosh is an ogre located at the Congregation of Souls in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 156854,
@@ -961,7 +947,7 @@ NS.RegisterNamedMob(78437, {
 -- === END: 78437 ===
 
 -- === ENTRY: 76284 ===
--- generated: deb5f48fb6c7
+-- generated: 89b8406b0618
 NS.RegisterNamedMob(76284, {
     name = "Spiteful Arbiter",
     subtitle = "Draenei",
@@ -977,7 +963,6 @@ NS.RegisterNamedMob(76284, {
     summary = [=[
         Spiteful Arbiters are draenei ghosts located in alternate Auchindoun. They are summoned by Soulbinder Nyami.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arbiter's Hammer",
@@ -996,7 +981,7 @@ NS.RegisterNamedMob(76284, {
 -- === END: 76284 ===
 
 -- === ENTRY: 77131 ===
--- generated: 8c17e1115b17
+-- generated: cbe0a81f7613
 NS.RegisterNamedMob(77131, {
     name = "Sargerei Spirit-Tender",
     subtitle = "Draenei · Sargerei",
@@ -1011,7 +996,6 @@ NS.RegisterNamedMob(77131, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Spirit-Tenders are draenei located in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Mending",
@@ -1024,7 +1008,7 @@ NS.RegisterNamedMob(77131, {
 -- === END: 77131 ===
 
 -- === ENTRY: 78728 ===
--- generated: ef3eadbdd2d5
+-- generated: 476df42441b8
 NS.RegisterNamedMob(78728, {
     name = "Shaadum",
     subtitle = "Wrathguard · alternate Shadow Council",
@@ -1041,7 +1025,6 @@ NS.RegisterNamedMob(78728, {
     summary = [=[
         Shaadum is a wrathguard located at the Congregation of Souls in alternate Auchindoun. He is the demonic companion of Gul'kosh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159035,
@@ -1062,7 +1045,7 @@ NS.RegisterNamedMob(78728, {
 -- === END: 78728 ===
 
 -- === ENTRY: 77935 ===
--- generated: 29273bc833fa
+-- generated: a67c3d6619ef
 NS.RegisterNamedMob(77935, {
     name = "Sargerei Warden",
     subtitle = "Draenei · Sargerei",
@@ -1077,7 +1060,6 @@ NS.RegisterNamedMob(77935, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Warden is a draenei located in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Warden's Chain",
@@ -1096,7 +1078,7 @@ NS.RegisterNamedMob(77935, {
 -- === END: 77935 ===
 
 -- === ENTRY: 76296 ===
--- generated: 6c95899ec965
+-- generated: b10f4a829eae
 NS.RegisterNamedMob(76296, {
     name = "Twisted Magus",
     subtitle = "Draenei",
@@ -1112,7 +1094,6 @@ NS.RegisterNamedMob(76296, {
     summary = [=[
         Twisted Magi are draenei ghosts located in alternate Auchindoun. They are summoned by Soulbinder Nyami.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -1131,7 +1112,7 @@ NS.RegisterNamedMob(76296, {
 -- === END: 76296 ===
 
 -- === ENTRY: 76595 ===
--- generated: 764d0bb912fb
+-- generated: 01e150b63f8c
 NS.RegisterNamedMob(76595, {
     name = "Sargerei Soulpriest",
     subtitle = "Draenei · Sargerei",
@@ -1146,7 +1127,6 @@ NS.RegisterNamedMob(76595, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Soulpriests are draenei located in alternate Auchindoun. They summon psyfiends.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hardened",
@@ -1171,7 +1151,7 @@ NS.RegisterNamedMob(76595, {
 -- === END: 76595 ===
 
 -- === ENTRY: 78734 ===
--- generated: d16df821b9a9
+-- generated: c70bfa0e6e4f
 NS.RegisterNamedMob(78734, {
     name = "Zipteq",
     subtitle = "Fel imp · alternate Shadow Council",
@@ -1186,7 +1166,6 @@ NS.RegisterNamedMob(78734, {
         { "Status", "Killable" },
     },
     summary = [=[Zipteq is a fel imp located at the Congregation of Souls in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 159017,
@@ -1207,7 +1186,7 @@ NS.RegisterNamedMob(78734, {
 -- === END: 78734 ===
 
 -- === ENTRY: 77130 ===
--- generated: 05a391594f61
+-- generated: 29f8e1ebe555
 NS.RegisterNamedMob(77130, {
     name = "Sargerei Ritualist",
     subtitle = "Draenei · Sargerei",
@@ -1222,7 +1201,6 @@ NS.RegisterNamedMob(77130, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Ritualists are draenei located in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mind Spike",
@@ -1437,7 +1415,7 @@ NS.RegisterNamedMob(77734, {
 -- === END: 77734 ===
 
 -- === ENTRY: 76263 ===
--- generated: 6719863519b8
+-- generated: 97357e081f26
 NS.RegisterNamedMob(76263, {
     name = "Sargerei Magus",
     subtitle = "Draenei · Sargerei",
@@ -1453,7 +1431,6 @@ NS.RegisterNamedMob(76263, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Magi are draenei located in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -1505,7 +1482,7 @@ NS.RegisterNamedMob(78735, {
 -- === END: 78735 ===
 
 -- === ENTRY: 84719 ===
--- generated: 05331b2dc58d
+-- generated: f58ebf15ea1a
 NS.RegisterNamedMob(84719, {
     name = "Spirit of Exarch Hataaru",
     subtitle = "Draenei",
@@ -1520,7 +1497,6 @@ NS.RegisterNamedMob(84719, {
     summary = [=[
         Spirit of Exarch Hataaru is a draenei ghost found in alternate Shadowmoon Valley during the The Trial of Faith quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176861,
@@ -1543,7 +1519,7 @@ NS.RegisterNamedMob(84719, {
 -- === END: 84719 ===
 
 -- === ENTRY: 77812 ===
--- generated: 4b58cf9d9651
+-- generated: 632c7baf2551
 NS.RegisterNamedMob(77812, {
     name = "Sargerei Soulbinder",
     subtitle = "Draenei · Sargerei",
@@ -1558,7 +1534,6 @@ NS.RegisterNamedMob(77812, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Soulbinders are draenei located in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bend Will",
@@ -1579,7 +1554,7 @@ NS.RegisterNamedMob(77812, {
 -- === END: 77812 ===
 
 -- === ENTRY: 77132 ===
--- generated: a36cb11ddb32
+-- generated: d3d0d034261e
 NS.RegisterNamedMob(77132, {
     name = "Sargerei Zealot",
     subtitle = "Draenei · Sargerei",
@@ -1594,7 +1569,6 @@ NS.RegisterNamedMob(77132, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Zealots are draenei located in alternate Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sever Tendon",

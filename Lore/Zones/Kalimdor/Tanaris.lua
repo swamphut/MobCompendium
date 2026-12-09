@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 39077 ===
--- generated: 36e51d82f2fe
+-- generated: c03992aaa6bc
 NS.RegisterNamedMob(39077, {
     name = "Antechamber Guardian",
     subtitle = "Titanic Watcher · Pantheon of Order",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(39077, {
     summary = [=[
         Antechamber Guardian is a Watcher located at the Valley of the Watchers in Tanaris. He guards the Antediluvean Chest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80380,
@@ -58,7 +57,7 @@ NS.RegisterNamedMob(39077, {
 -- === END: 39077 ===
 
 -- === ENTRY: 44598 ===
--- generated: f710fbd8500b
+-- generated: b594e3a4521f
 NS.RegisterNamedMob(44598, {
     name = "Desert Bloom",
     subtitle = "Lasher",
@@ -72,7 +71,6 @@ NS.RegisterNamedMob(44598, {
         { "Status", "Killable" },
     },
     summary = [=[Desert Blooms are lashers located in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83504,
@@ -86,7 +84,7 @@ NS.RegisterNamedMob(44598, {
 -- === END: 44598 ===
 
 -- === ENTRY: 5455 ===
--- generated: 5e9a012806cb
+-- generated: 97107eb6bad4
 NS.RegisterNamedMob(5455, {
     name = "Centipaar Wasp",
     subtitle = "Silithid wasp",
@@ -100,7 +98,6 @@ NS.RegisterNamedMob(5455, {
         { "Status", "Killable" },
     },
     summary = [=[Centipaar Wasps are silithid wasps found in Noxious Lair in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81109,
@@ -123,7 +120,7 @@ NS.RegisterNamedMob(5455, {
 -- === END: 5455 ===
 
 -- === ENTRY: 44761 ===
--- generated: 18bd4ff9cd3b
+-- generated: 7863da902d92
 NS.RegisterNamedMob(44761, {
     name = "Aquementas the Unchained",
     subtitle = "Water elemental",
@@ -141,7 +138,6 @@ NS.RegisterNamedMob(44761, {
 
         Aquementas used to be summoned by using the Book of Aquor at the Circle of Aquementas, but appears to be stuck here now since he was summoned long ago in order to create the Silver Totem of Aquementas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15089,
@@ -181,7 +177,7 @@ NS.RegisterNamedMob(44761, {
 -- === END: 44761 ===
 
 -- === ENTRY: 5460 ===
--- generated: 617004154e95
+-- generated: 132313599894
 NS.RegisterNamedMob(5460, {
     name = "Centipaar Sandreaver",
     subtitle = "Silithid reaver",
@@ -195,7 +191,6 @@ NS.RegisterNamedMob(5460, {
         { "Status", "Killable" },
     },
     summary = [=[Centipaar Sandreavers are silithid reavers found in the Noxious Lair in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81224,
@@ -223,7 +218,7 @@ NS.RegisterNamedMob(5460, {
 -- === END: 5460 ===
 
 -- === ENTRY: 5426 ===
--- generated: 014d8facd7e8
+-- generated: ae0d16abdcac
 NS.RegisterNamedMob(5426, {
     name = "Blisterpaw Hyena",
     subtitle = "Hyena",
@@ -237,7 +232,6 @@ NS.RegisterNamedMob(5426, {
         { "Status", "Killable" },
     },
     summary = [=[Blisterpaw Hyenas are bright brown hyenas found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82797,
@@ -260,7 +254,7 @@ NS.RegisterNamedMob(5426, {
 -- === END: 5426 ===
 
 -- === ENTRY: 39020 ===
--- generated: ed7211a67b03
+-- generated: 9e892ea5e6e0
 NS.RegisterNamedMob(39020, {
     name = "Crazed Bilgewater Survivor",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -279,7 +273,6 @@ NS.RegisterNamedMob(39020, {
 
         Kelsey Steelspark and her Gnomeregan Covert Ops agents at Steelspark Station hoped to interrogate the survivors on the details of the crash, but due to their dangerous state she sends adventurers to instead kill as many of them as possible. Even after the Fourth War, Crazed Bilgewater Survivors continue to roam the beach believing themselves cut off from the world, wearing tattered clothes and crazed expressions, shouting nonsense to each other, the sand, and the sky.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80146,
@@ -315,7 +308,7 @@ NS.RegisterNamedMob(39020, {
 -- === END: 39020 ===
 
 -- === ENTRY: 5459 ===
--- generated: 684edc655732
+-- generated: 96defc935132
 NS.RegisterNamedMob(5459, {
     name = "Centipaar Tunneler",
     subtitle = "Silithid scarab",
@@ -329,7 +322,6 @@ NS.RegisterNamedMob(5459, {
         { "Status", "Killable" },
     },
     summary = [=[Centipaar Tunnelers are silithid scarabs found in Noxious Lair in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -373,7 +365,7 @@ NS.RegisterNamedMob(44873, {
 -- === END: 44873 ===
 
 -- === ENTRY: 47386 ===
--- generated: 4df3a9da84ed
+-- generated: 672ccf5d8155
 NS.RegisterNamedMob(47386, {
     name = "Ainamiss the Hive Queen",
     subtitle = "Silithid colossus",
@@ -387,7 +379,6 @@ NS.RegisterNamedMob(47386, {
         { "Status", "Killable" },
     },
     summary = [=[Ainamiss the Hive Queen is a rare silithid colossus found patrolling the Noxious Lair in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12097,
@@ -416,7 +407,7 @@ NS.RegisterNamedMob(47386, {
 -- === END: 47386 ===
 
 -- === ENTRY: 145902 ===
--- generated: 690ac1680c72
+-- generated: 5c7e1ea972ac
 NS.RegisterNamedMob(145902, {
     name = "Chronal Anomaly",
     subtitle = "Named Creature",
@@ -431,7 +422,6 @@ NS.RegisterNamedMob(145902, {
     summary = [=[
         Chronal Anomalies are creatures which takes shaps of raptors, devilsaurs, felhounds, sha, and geists in the Caverns of Time in Tanaris. They are also found in the regions of Kul Tiras and Zandalar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294493,
@@ -454,7 +444,7 @@ NS.RegisterNamedMob(145902, {
 -- === END: 145902 ===
 
 -- === ENTRY: 5458 ===
--- generated: 14c6e55cbf68
+-- generated: c0f90ed66ff8
 NS.RegisterNamedMob(5458, {
     name = "Centipaar Worker",
     subtitle = "Silithid worker",
@@ -468,7 +458,6 @@ NS.RegisterNamedMob(5458, {
         { "Status", "Killable" },
     },
     summary = [=[Centipaar Workers are silithid workers found in Noxious Lair in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83574,
@@ -493,7 +482,7 @@ NS.RegisterNamedMob(5458, {
 -- === END: 5458 ===
 
 -- === ENTRY: 167749 ===
--- generated: d68bcca6d3f4
+-- generated: 240ee95cca89
 NS.RegisterNamedMob(167749, {
     name = "Doomwalker (Anniversary)",
     subtitle = "Fel reaver",
@@ -509,7 +498,6 @@ NS.RegisterNamedMob(167749, {
     summary = [=[
         Doomwalker is a fel reaver world boss that patrols south of the Caverns of Time in Tanaris as part of WoW's Anniversary event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -597,7 +585,7 @@ NS.RegisterNamedMob(167749, {
 -- === END: 167749 ===
 
 -- === ENTRY: 40764 ===
--- generated: 551cabc383ae
+-- generated: 17afe7261f4e
 NS.RegisterNamedMob(40764, {
     name = "Desert Crawler",
     subtitle = "Crab",
@@ -611,7 +599,6 @@ NS.RegisterNamedMob(40764, {
         { "Status", "Killable" },
     },
     summary = [=[Desert Crawlers are crabs found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79840,
@@ -625,7 +612,7 @@ NS.RegisterNamedMob(40764, {
 -- === END: 40764 ===
 
 -- === ENTRY: 40657 ===
--- generated: b9cea08ddec1
+-- generated: ede19bac74fd
 NS.RegisterNamedMob(40657, {
     name = "Basking Cobra",
     subtitle = "Snake",
@@ -639,7 +626,6 @@ NS.RegisterNamedMob(40657, {
         { "Status", "Killable" },
     },
     summary = [=[Basking Cobras are snakes located throughout northern and central Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32093,
@@ -655,7 +641,7 @@ NS.RegisterNamedMob(40657, {
 -- === END: 40657 ===
 
 -- === ENTRY: 38719 ===
--- generated: 902b07c12514
+-- generated: d905494e9aac
 NS.RegisterNamedMob(38719, {
     name = "Burning Southsea Pirate",
     subtitle = "Human · Southsea Freebooters",
@@ -672,7 +658,6 @@ NS.RegisterNamedMob(38719, {
     summary = [=[
         Burning Southsea Pirate are human pirates of the Southsea Freebooters located in Lost Rigger Cove in Tanaris. They can be seen running out of buildings lit on fire by Covert Ops Pounder. While attackable, they will quickly succumb to the flames and die on their own.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83622,
@@ -686,7 +671,7 @@ NS.RegisterNamedMob(38719, {
 -- === END: 38719 ===
 
 -- === ENTRY: 227257 ===
--- generated: a2acd4e72d93
+-- generated: d966d9807184
 NS.RegisterNamedMob(227257, {
     name = "Archavon the Stone Watcher (Anniversary)",
     subtitle = "Stone giant",
@@ -702,7 +687,6 @@ NS.RegisterNamedMob(227257, {
     summary = [=[
         The Archavon the Stone Watcher is a stone giant that has made a reappearance in Tanaris as part of WoW's Anniversary event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458672,
@@ -738,7 +722,7 @@ NS.RegisterNamedMob(227257, {
 -- === END: 227257 ===
 
 -- === ENTRY: 44568 ===
--- generated: 0e77b1952458
+-- generated: 33bb46e2187f
 NS.RegisterNamedMob(44568, {
     name = "Dune Rattler",
     subtitle = "Snake",
@@ -751,7 +735,6 @@ NS.RegisterNamedMob(44568, {
         { "Location", "Tanaris" },
     },
     summary = [=[Dune Rattlers are snakes located throughout the dune of Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -765,7 +748,7 @@ NS.RegisterNamedMob(44568, {
 -- === END: 44568 ===
 
 -- === ENTRY: 5472 ===
--- generated: 5a164483d66e
+-- generated: 2ffdd66d89d9
 NS.RegisterNamedMob(5472, {
     name = "Dunemaul Enforcer",
     subtitle = "Ogre · Dunemaul clan",
@@ -787,7 +770,6 @@ NS.RegisterNamedMob(5472, {
 
         They were rescued by adventurers after being cornered and tormented by demons during the Legion invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -812,7 +794,7 @@ NS.RegisterNamedMob(5472, {
 -- === END: 5472 ===
 
 -- === ENTRY: 5475 ===
--- generated: 8aac56cf29fb
+-- generated: 90d8a13b46bb
 NS.RegisterNamedMob(5475, {
     name = "Dunemaul Warlock",
     subtitle = "Ogre mage · Dunemaul clan",
@@ -827,7 +809,6 @@ NS.RegisterNamedMob(5475, {
         { "Status", "Alive" },
     },
     summary = [=[Dunemaul Warlocks are ogres found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6909,
@@ -860,7 +841,7 @@ NS.RegisterNamedMob(5475, {
 -- === END: 5475 ===
 
 -- === ENTRY: 40527 ===
--- generated: 4fac0ab2dda0
+-- generated: db2798edf13e
 NS.RegisterNamedMob(40527, {
     name = "Duneshore Crab",
     subtitle = "Crab",
@@ -874,7 +855,6 @@ NS.RegisterNamedMob(40527, {
         { "Status", "Killable" },
     },
     summary = [=[Desert Crabs are crabs found on the coasts of Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79840,
@@ -912,7 +892,7 @@ NS.RegisterNamedMob(40656, {
 -- === END: 40656 ===
 
 -- === ENTRY: 5473 ===
--- generated: bb8a7c3da150
+-- generated: 99667000fcd7
 NS.RegisterNamedMob(5473, {
     name = "Dunemaul Ogre Mage",
     subtitle = "Ogre mage · Dunemaul clan",
@@ -932,7 +912,6 @@ NS.RegisterNamedMob(5473, {
 
         They were present during the Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -970,7 +949,7 @@ NS.RegisterNamedMob(5473, {
 -- === END: 5473 ===
 
 -- === ENTRY: 5471 ===
--- generated: 624ad2c2001c
+-- generated: 1ae10fe02915
 NS.RegisterNamedMob(5471, {
     name = "Dunemaul Ogre",
     subtitle = "Ogre · Dunemaul clan",
@@ -990,7 +969,6 @@ NS.RegisterNamedMob(5471, {
 
         They were rescued by adventurers after being cornered and tormented by demons during the Legion invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25710,
@@ -1015,7 +993,7 @@ NS.RegisterNamedMob(5471, {
 -- === END: 5471 ===
 
 -- === ENTRY: 5429 ===
--- generated: c19a8d1f7083
+-- generated: 0826a990cbf3
 NS.RegisterNamedMob(5429, {
     name = "Fire Roc",
     subtitle = "Vulture",
@@ -1031,7 +1009,6 @@ NS.RegisterNamedMob(5429, {
     summary = [=[
         Fire Rocs are vultures native found in Tanaris. As the name implies, they hurl fireballs at their foes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11021,
@@ -1049,7 +1026,7 @@ NS.RegisterNamedMob(5429, {
 -- === END: 5429 ===
 
 -- === ENTRY: 44587 ===
--- generated: 21bfa3e350bb
+-- generated: 0afc5e71f404
 NS.RegisterNamedMob(44587, {
     name = "Duneclaw Stalker",
     subtitle = "Scorpid",
@@ -1065,7 +1042,6 @@ NS.RegisterNamedMob(44587, {
     summary = [=[
         Duneclaw Stalkers are scorpids found in Tanaris. Unlike other Tanaris scorpids, they use a form of Stealth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79443,
@@ -1084,7 +1060,7 @@ NS.RegisterNamedMob(44587, {
 -- === END: 44587 ===
 
 -- === ENTRY: 44546 ===
--- generated: 16b86584ceb4
+-- generated: d88b0fb30a4c
 NS.RegisterNamedMob(44546, {
     name = "Duneclaw Burrower",
     subtitle = "Scorpid",
@@ -1098,7 +1074,6 @@ NS.RegisterNamedMob(44546, {
         { "Status", "Killable" },
     },
     summary = [=[Duneclaw Burrowers are scorpids found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79443,
@@ -1112,7 +1087,7 @@ NS.RegisterNamedMob(44546, {
 -- === END: 44546 ===
 
 -- === ENTRY: 5474 ===
--- generated: 4fe02400c04b
+-- generated: 536154778da3
 NS.RegisterNamedMob(5474, {
     name = "Dunemaul Brute",
     subtitle = "Ogre · Dunemaul clan",
@@ -1134,7 +1109,6 @@ NS.RegisterNamedMob(5474, {
 
         They were present during the Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10966,
@@ -1174,7 +1148,7 @@ NS.RegisterNamedMob(5474, {
 -- === END: 5474 ===
 
 -- === ENTRY: 8207 ===
--- generated: 0576357454a3
+-- generated: e316c1d06747
 NS.RegisterNamedMob(8207, {
     name = "Emberwing",
     subtitle = "Vulture",
@@ -1188,7 +1162,6 @@ NS.RegisterNamedMob(8207, {
         { "Status", "Killable" },
     },
     summary = [=[Emberwing is a red two-headed rare vulture found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16843,
@@ -1252,7 +1225,7 @@ NS.RegisterNamedMob(40666, {
 -- === END: 40666 ===
 
 -- === ENTRY: 44599 ===
--- generated: abc540f3d1e0
+-- generated: 367963c9725f
 NS.RegisterNamedMob(44599, {
     name = "Duneclaw Broodlord",
     subtitle = "Scorpid",
@@ -1266,7 +1239,6 @@ NS.RegisterNamedMob(44599, {
         { "Status", "Killable" },
     },
     summary = [=[Duneclaw Broodlords are scorpids found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79607,
@@ -1280,7 +1252,7 @@ NS.RegisterNamedMob(44599, {
 -- === END: 44599 ===
 
 -- === ENTRY: 38749 ===
--- generated: 66b20a3e464e
+-- generated: 1438859490c0
 NS.RegisterNamedMob(38749, {
     name = "Captain Dreadbeard",
     subtitle = "Human · Southsea Freebooters",
@@ -1297,7 +1269,6 @@ NS.RegisterNamedMob(38749, {
     summary = [=[
         Captain Dreadbeard is a human located at the Southbreak Shore in Tanaris. He is the one leading the invasion and can control sea giants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83639,
@@ -1338,7 +1309,7 @@ NS.RegisterNamedMob(38749, {
 -- === END: 38749 ===
 
 -- === ENTRY: 40717 ===
--- generated: 22b423216a80
+-- generated: 1ea2406e3659
 NS.RegisterNamedMob(40717, {
     name = "Duneclaw Lasher",
     subtitle = "Scorpid",
@@ -1352,7 +1323,6 @@ NS.RegisterNamedMob(40717, {
         { "Status", "Killable" },
     },
     summary = [=[Duneclaw Lashers are scorpids found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33126,
@@ -1375,7 +1345,7 @@ NS.RegisterNamedMob(40717, {
 -- === END: 40717 ===
 
 -- === ENTRY: 5420 ===
--- generated: 840b0ba9fbe2
+-- generated: eaa4f8997710
 NS.RegisterNamedMob(5420, {
     name = "Glasshide Gazer",
     subtitle = "Basilisk",
@@ -1389,7 +1359,6 @@ NS.RegisterNamedMob(5420, {
         { "Status", "Killable" },
     },
     summary = [=[Glasshide Gazers are basilisks found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5106,
@@ -1422,7 +1391,7 @@ NS.RegisterNamedMob(5420, {
 -- === END: 5420 ===
 
 -- === ENTRY: 5452 ===
--- generated: 1f700be91c22
+-- generated: eef7f596fe70
 NS.RegisterNamedMob(5452, {
     name = "Hazzali Worker",
     subtitle = "Silithid worker",
@@ -1436,7 +1405,6 @@ NS.RegisterNamedMob(5452, {
         { "Status", "Killable" },
     },
     summary = [=[Hazzali Workers are silithid workers found in the Gaping Chasm in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83574,
@@ -1461,7 +1429,7 @@ NS.RegisterNamedMob(5452, {
 -- === END: 5452 ===
 
 -- === ENTRY: 47387 ===
--- generated: 26e69d6e79da
+-- generated: d0d0ef54c4a6
 NS.RegisterNamedMob(47387, {
     name = "Harakiss the Infestor",
     subtitle = "Silithid colossus",
@@ -1475,7 +1443,6 @@ NS.RegisterNamedMob(47387, {
         { "Status", "Killable" },
     },
     summary = [=[Harakiss the Infestor is a rare mob silithid colossus who patrols the Gaping Chasm in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -1504,7 +1471,7 @@ NS.RegisterNamedMob(47387, {
 -- === END: 47387 ===
 
 -- === ENTRY: 8200 ===
--- generated: f9c8b62271cd
+-- generated: e325894233a1
 NS.RegisterNamedMob(8200, {
     name = "Jin'Zallah the Sandbringer",
     subtitle = "Sand troll · Sandfury tribe",
@@ -1519,7 +1486,6 @@ NS.RegisterNamedMob(8200, {
         { "Status", "Killable" },
     },
     summary = [=[Jin'Zallah the Sandbringer is a rare sand troll found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7272,
@@ -1545,7 +1511,7 @@ NS.RegisterNamedMob(8200, {
 -- === END: 8200 ===
 
 -- === ENTRY: 39075 ===
--- generated: 65a5939a3ed3
+-- generated: 9b70a113f347
 NS.RegisterNamedMob(39075, {
     name = "The Ginormus",
     subtitle = "Human · Wastewander Bandits",
@@ -1562,7 +1528,6 @@ NS.RegisterNamedMob(39075, {
     summary = [=[
         The Ginormus is a human located at the Thunderdrome in Gadgetzan. He is a member of the Wastewander Bandits and nicknamed the "Ayatollah of Kaja-Cola."
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 73855,
@@ -1593,7 +1558,7 @@ NS.RegisterNamedMob(39075, {
 -- === END: 39075 ===
 
 -- === ENTRY: 5451 ===
--- generated: c74c251d62d7
+-- generated: 132720e5bbe2
 NS.RegisterNamedMob(5451, {
     name = "Hazzali Swarmer",
     subtitle = "Silithid scarab",
@@ -1609,7 +1574,6 @@ NS.RegisterNamedMob(5451, {
     summary = [=[
         Hazzali Swarmers are silithid scarabs found in the Gaping Chasm in Tanaris. They are usually accompanied by a Silithid Swarm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10722,
@@ -1635,7 +1599,7 @@ NS.RegisterNamedMob(5451, {
 -- === END: 5451 ===
 
 -- === ENTRY: 39186 ===
--- generated: 6795e566d328
+-- generated: 7aa43527c324
 NS.RegisterNamedMob(39186, {
     name = "Hellgazer",
     subtitle = "Basilisk",
@@ -1649,7 +1613,6 @@ NS.RegisterNamedMob(39186, {
         { "Status", "Killable" },
     },
     summary = [=[Hellgazer is a rare basilisk found at the Abyssal Sands in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5106,
@@ -1670,7 +1633,7 @@ NS.RegisterNamedMob(39186, {
 -- === END: 39186 ===
 
 -- === ENTRY: 8205 ===
--- generated: d07bce7a6cdd
+-- generated: 4de908f84034
 NS.RegisterNamedMob(8205, {
     name = "Haarka the Ravenous",
     subtitle = "Silithid reaver",
@@ -1684,7 +1647,6 @@ NS.RegisterNamedMob(8205, {
         { "Status", "Killable" },
     },
     summary = [=[Haarka the Ravenous is a rare mob silithid found in the Gaping Chasm in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -1712,7 +1674,7 @@ NS.RegisterNamedMob(8205, {
 -- === END: 8205 ===
 
 -- === ENTRY: 44759 ===
--- generated: 9d70e8aae812
+-- generated: ada310f2dab3
 NS.RegisterNamedMob(44759, {
     name = "Andre Firebeard",
     subtitle = "Human · Southsea Freebooters",
@@ -1728,7 +1690,6 @@ NS.RegisterNamedMob(44759, {
         { "Status", "Killable" },
     },
     summary = [=[Andre Firebeard is a rare human found in Southbreak Shore in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83639,
@@ -1751,7 +1712,7 @@ NS.RegisterNamedMob(44759, {
 -- === END: 44759 ===
 
 -- === ENTRY: 5454 ===
--- generated: 3657bc6a7b6a
+-- generated: 590fa76ebb2c
 NS.RegisterNamedMob(5454, {
     name = "Hazzali Sandreaver",
     subtitle = "Silithid reaver",
@@ -1765,7 +1726,6 @@ NS.RegisterNamedMob(5454, {
         { "Status", "Killable" },
     },
     summary = [=[Hazzali Sandreavers are silithid reavers found in the Gaping Chasm in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81224,
@@ -1816,7 +1776,7 @@ NS.RegisterNamedMob(40581, {
 -- === END: 40581 ===
 
 -- === ENTRY: 44714 ===
--- generated: d2986ad4beb7
+-- generated: b7681cb88f7f
 NS.RegisterNamedMob(44714, {
     name = "Fronkle the Disturbed",
     subtitle = "Goblin",
@@ -1832,7 +1792,6 @@ NS.RegisterNamedMob(44714, {
     summary = [=[
         Fronkle the Disturbed is a goblin rare mob standing on the nose of a crashed bomber on the eastern side of Land's End Beach in Tanaris. He was part of the Bilgewater Cartel crew that crashed on Land's End Beach, and has gone insane like the rest of the Crazed Bilgewater Survivors. He used to be an old friend of Marvon Rivetseeker's.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79868,
@@ -1902,7 +1861,7 @@ NS.RegisterNamedMob(8667, {
 -- === END: 8667 ===
 
 -- === ENTRY: 5450 ===
--- generated: 5b7eda4fc2e6
+-- generated: 79294f21fba9
 NS.RegisterNamedMob(5450, {
     name = "Hazzali Stinger",
     subtitle = "Silithid wasp",
@@ -1916,7 +1875,6 @@ NS.RegisterNamedMob(5450, {
         { "Status", "Killable" },
     },
     summary = [=[Hazzali Stingers are silithid wasps found in the Gaping Chasm in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81224,
@@ -1941,7 +1899,7 @@ NS.RegisterNamedMob(5450, {
 -- === END: 5450 ===
 
 -- === ENTRY: 5419 ===
--- generated: a7d79af7f715
+-- generated: 308737b65e42
 NS.RegisterNamedMob(5419, {
     name = "Glasshide Basilisk",
     subtitle = "Basilisk",
@@ -1955,7 +1913,6 @@ NS.RegisterNamedMob(5419, {
         { "Status", "Killable" },
     },
     summary = [=[Glasshide Basilisks are basilisks found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5106,
@@ -1979,7 +1936,7 @@ NS.RegisterNamedMob(5419, {
 -- === END: 5419 ===
 
 -- === ENTRY: 39081 ===
--- generated: de28a02aebfc
+-- generated: 4698ddcf4aef
 NS.RegisterNamedMob(39081, {
     name = "Hazzali Cocoon",
     subtitle = "Cocoon",
@@ -1995,7 +1952,6 @@ NS.RegisterNamedMob(39081, {
     summary = [=[
         Hazzali Cocoons are cocoons located in the Gaping Chasm in Tanaris. They can be destroyed in order to free Captured Goblin Bughunters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 73441,
@@ -2082,7 +2038,7 @@ NS.RegisterNamedMob(38927, {
 -- === END: 38927 ===
 
 -- === ENTRY: 8203 ===
--- generated: 8820fa3043d3
+-- generated: f0ca92326ed5
 NS.RegisterNamedMob(8203, {
     name = "Kregg Keelhaul",
     subtitle = "Goblin · Southsea Freebooters",
@@ -2099,7 +2055,6 @@ NS.RegisterNamedMob(8203, {
     summary = [=[
         Kregg Keelhaul is a rare mob goblin found in Lost Rigger Cove in Tanaris. He does not give any Steamwheedle Cartel reputation when killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Leaping Cleave",
@@ -2170,7 +2125,7 @@ NS.RegisterNamedMob(44595, {
 -- === END: 44595 ===
 
 -- === ENTRY: 44694 ===
--- generated: 79ae69b15bea
+-- generated: 21ff56ede850
 NS.RegisterNamedMob(44694, {
     name = "Noxious Tunneler",
     subtitle = "Sand worm",
@@ -2186,7 +2141,6 @@ NS.RegisterNamedMob(44694, {
     summary = [=[
         Noxious Tunnelers are sand worms located between Dunemaul Compound and the Valley of the Watchers in Tanaris. They tunnel below the ground, only emerging when a character walks on top of them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31747,
@@ -2200,7 +2154,7 @@ NS.RegisterNamedMob(44694, {
 -- === END: 44694 ===
 
 -- === ENTRY: 5427 ===
--- generated: e093ae79ae98
+-- generated: 114f0a9b6b9f
 NS.RegisterNamedMob(5427, {
     name = "Rabid Blisterpaw",
     subtitle = "Hyena",
@@ -2214,7 +2168,6 @@ NS.RegisterNamedMob(5427, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Blisterpaws are hyenas found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3150,
@@ -2243,7 +2196,7 @@ NS.RegisterNamedMob(5427, {
 -- === END: 5427 ===
 
 -- === ENTRY: 5646 ===
--- generated: a7c117416788
+-- generated: ab03868b4cdc
 NS.RegisterNamedMob(5646, {
     name = "Sandfury Axe Thrower (Tanaris)",
     subtitle = "Sand troll · Sandfury tribe",
@@ -2259,7 +2212,6 @@ NS.RegisterNamedMob(5646, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Axe Throwers are Sandfury sand troll axe throwers located at Sandsorrow Watch in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -2282,7 +2234,7 @@ NS.RegisterNamedMob(5646, {
 -- === END: 5646 ===
 
 -- === ENTRY: 44767 ===
--- generated: e0ffc4f3c27b
+-- generated: d8859a5b0024
 NS.RegisterNamedMob(44767, {
     name = "Occulus the Corrupted",
     subtitle = "Infinite drake · Infinite dragonflight",
@@ -2301,7 +2253,6 @@ NS.RegisterNamedMob(44767, {
 
         The young drake was discovered roaming the searing Tanaris desert while prophesying about the rise of the infinite and the end of the Keepers of Time. The bronze dragons who dared to approach him noticed his altered appearance and were most disturbed by it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31458,
@@ -2341,7 +2292,7 @@ NS.RegisterNamedMob(44767, {
 -- === END: 44767 ===
 
 -- === ENTRY: 5647 ===
--- generated: e1f1de7eceeb
+-- generated: 59952cb1a838
 NS.RegisterNamedMob(5647, {
     name = "Sandfury Firecaller",
     subtitle = "Sand troll · Sandfury tribe",
@@ -2357,7 +2308,6 @@ NS.RegisterNamedMob(5647, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Firecallers are Sandfury sand trolls located at Sandsorrow Watch in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79886,
@@ -2392,7 +2342,7 @@ NS.RegisterNamedMob(5647, {
 -- === END: 5647 ===
 
 -- === ENTRY: 5465 ===
--- generated: 315534c34e95
+-- generated: bf95ba30d0b0
 NS.RegisterNamedMob(5465, {
     name = "Land Rager",
     subtitle = "Earth elemental",
@@ -2406,7 +2356,6 @@ NS.RegisterNamedMob(5465, {
         { "Status", "Killable" },
     },
     summary = [=[Land Ragers are earth elementals located in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -2453,7 +2402,7 @@ NS.RegisterNamedMob(8199, {
 -- === END: 8199 ===
 
 -- === ENTRY: 39061 ===
--- generated: 75d5bcad5fa8
+-- generated: 27c39926d58c
 NS.RegisterNamedMob(39061, {
     name = "Meatface",
     subtitle = "Hobgoblin · Bilgewater Cartel",
@@ -2470,7 +2419,6 @@ NS.RegisterNamedMob(39061, {
     summary = [=[
         Meatface is a hobgoblin located on Land's End Beach in Tanaris, in a shack behind a small graveyard. He was part of the group of Bilgewater Survivors that found a titan artifact that subsequently drove the entire crew insane, and which is now in a locked chest in Meatface's possession. The other survivors treat Meatface as their leader and revere him as "the wise one" and as the "smartest" of them who "knows everything". Kelsey Steelspark wants his chest retrieved. It's unclear if something actually happened to make Meatface smarter than other hobgoblins or if the goblins in their delusional state only think he is.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2498,7 +2446,7 @@ NS.RegisterNamedMob(39061, {
 -- === END: 39061 ===
 
 -- === ENTRY: 8201 ===
--- generated: 03ffdf861c03
+-- generated: adcd0648beb1
 NS.RegisterNamedMob(8201, {
     name = "Omgorn the Lost",
     subtitle = "Ogre · Dunemaul clan",
@@ -2514,7 +2462,6 @@ NS.RegisterNamedMob(8201, {
     summary = [=[
         Omgorn the Lost is a rare ogre found in Tanaris. He has three respawn locations, , and . One in each ogre camp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16856,
@@ -2546,7 +2493,7 @@ NS.RegisterNamedMob(8201, {
 -- === END: 8201 ===
 
 -- === ENTRY: 226666 ===
--- generated: eee69ec66ccd
+-- generated: 647bbd535456
 NS.RegisterNamedMob(226666, {
     name = "Partially Teleported Murloc",
     subtitle = "Murloc",
@@ -2562,7 +2509,6 @@ NS.RegisterNamedMob(226666, {
     summary = [=[
         Partially Teleported Murlocs are murlocs located just south of Gadgetzan in Tanaris. An Unlucky Murloc can be seen nearby, stuck halfway through objects and terrain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -2592,7 +2538,7 @@ NS.RegisterNamedMob(226666, {
 -- === END: 226666 ===
 
 -- === ENTRY: 226667 ===
--- generated: 21160cc7d043
+-- generated: 87ee2e3678a8
 NS.RegisterNamedMob(226667, {
     name = "Partially Teleported Gnoll",
     subtitle = "Gnoll",
@@ -2608,7 +2554,6 @@ NS.RegisterNamedMob(226667, {
     summary = [=[
         Partially Teleported Gnolls are gnolls located just south of Gadgetzan in Tanaris. A number of Unlucky Gnolls can be seen nearby, stuck halfway through objects and terrain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372397,
@@ -2633,7 +2578,7 @@ NS.RegisterNamedMob(226667, {
 -- === END: 226667 ===
 
 -- === ENTRY: 226669 ===
--- generated: a847735cbf57
+-- generated: 5198fad9fe67
 NS.RegisterNamedMob(226669, {
     name = "Partially Teleported Kobold",
     subtitle = "Kobold",
@@ -2649,7 +2594,6 @@ NS.RegisterNamedMob(226669, {
     summary = [=[
         Partially Teleported Kobolds are kobolds located just south of Gadgetzan in Tanaris. A number of Unlucky Kobolds can be seen nearby, stuck halfway through objects and terrain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432135,
@@ -2672,7 +2616,7 @@ NS.RegisterNamedMob(226669, {
 -- === END: 226669 ===
 
 -- === ENTRY: 226668 ===
--- generated: 8179b96b91eb
+-- generated: e98a3d195acb
 NS.RegisterNamedMob(226668, {
     name = "Partially Teleported Trogg",
     subtitle = "Trogg",
@@ -2686,7 +2630,6 @@ NS.RegisterNamedMob(226668, {
         { "Status", "Killable" },
     },
     summary = [=[Partially Teleported Troggs are troggs located just south of Gadgetzan in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257088,
@@ -2716,7 +2659,7 @@ NS.RegisterNamedMob(226668, {
 -- === END: 226668 ===
 
 -- === ENTRY: 227795 ===
--- generated: 656fd1b10646
+-- generated: 1783120ead42
 NS.RegisterNamedMob(227795, {
     name = "Sand Devil",
     subtitle = "Sand elemental",
@@ -2734,7 +2677,6 @@ NS.RegisterNamedMob(227795, {
 
         On 5 November, they started dropping Green Hills of Stranglethorn - Page 25 (Anniversary) and Green Hills of Stranglethorn - Page 27 (Anniversary) for Restoring A Grand Tale, one of the hidden local stories of Guest Relations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389497,
@@ -2748,7 +2690,7 @@ NS.RegisterNamedMob(227795, {
 -- === END: 227795 ===
 
 -- === ENTRY: 44569 ===
--- generated: d75398d1f7e3
+-- generated: 83b434db9338
 NS.RegisterNamedMob(44569, {
     name = "Sand Lasher",
     subtitle = "Lasher",
@@ -2764,7 +2706,6 @@ NS.RegisterNamedMob(44569, {
     summary = [=[
         Sand Lashers are lashers that can be found in Tanaris. They are largely buried under the sand until they get attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43619,
@@ -2778,7 +2719,7 @@ NS.RegisterNamedMob(44569, {
 -- === END: 44569 ===
 
 -- === ENTRY: 39185 ===
--- generated: 21dbbbb913c4
+-- generated: 5f4094edf1e7
 NS.RegisterNamedMob(39185, {
     name = "Slaverjaw",
     subtitle = "Hyena",
@@ -2793,7 +2734,6 @@ NS.RegisterNamedMob(39185, {
     summary = [=[
         Slaverjaw is a rare hyena located in Tanaris. It uses the red hyena skin formerly found on the Scarlet Tracking Hound and currently used by Bloodsnarl Hyena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3149,
@@ -2845,7 +2785,7 @@ NS.RegisterNamedMob(4196, {
 -- === END: 4196 ===
 
 -- === ENTRY: 38916 ===
--- generated: 5c8eb55dc5c1
+-- generated: 369dd9e99ec9
 NS.RegisterNamedMob(38916, {
     name = "Sandstone Earthen",
     subtitle = "Earthen",
@@ -2859,7 +2799,6 @@ NS.RegisterNamedMob(38916, {
         { "Status", "Killable" },
     },
     summary = [=[Sandstone Earthen are Earthen located in the Ruins of Uldum in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 73864,
@@ -2889,7 +2828,7 @@ NS.RegisterNamedMob(38916, {
 -- === END: 38916 ===
 
 -- === ENTRY: 44750 ===
--- generated: 1aaf582f495d
+-- generated: 9d5175fac916
 NS.RegisterNamedMob(44750, {
     name = "Caliph Scorpidsting",
     subtitle = "Human · Wastewander",
@@ -2913,7 +2852,6 @@ NS.RegisterNamedMob(44750, {
 
         His respawn rate is roughly 2-3 days.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -2940,7 +2878,7 @@ NS.RegisterNamedMob(44750, {
 -- === END: 44750 ===
 
 -- === ENTRY: 8204 ===
--- generated: 836fc852f868
+-- generated: f0caef244dd0
 NS.RegisterNamedMob(8204, {
     name = "Soriid the Devourer",
     subtitle = "Silithid reaver",
@@ -2954,7 +2892,6 @@ NS.RegisterNamedMob(8204, {
         { "Status", "Killable" },
     },
     summary = [=[Soriid the Devourer is a rare mob silithid reaver found in the Noxious Lair in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12097,
@@ -2987,7 +2924,7 @@ NS.RegisterNamedMob(8204, {
 -- === END: 8204 ===
 
 -- === ENTRY: 7803 ===
--- generated: 3db705707cb7
+-- generated: 0f58eea134b0
 NS.RegisterNamedMob(7803, {
     name = "Scorpid Duneburrower",
     subtitle = "Scorpid",
@@ -3003,7 +2940,6 @@ NS.RegisterNamedMob(7803, {
     summary = [=[
         Scorpid Duneburrowers are scorpids found in Tanaris. They're spawning during the Rescue OOX-17/TN! quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5416,
@@ -3052,7 +2988,7 @@ NS.RegisterNamedMob(40583, {
 -- === END: 40583 ===
 
 -- === ENTRY: 38914 ===
--- generated: 1ef00a4f86ac
+-- generated: 849598c03586
 NS.RegisterNamedMob(38914, {
     name = "Sandstone Golem",
     subtitle = "Stone golem",
@@ -3066,7 +3002,6 @@ NS.RegisterNamedMob(38914, {
         { "Status", "Killable" },
     },
     summary = [=[Sandstone Golems are stone golems located in the Valley of the Watchers in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80380,
@@ -3086,7 +3021,7 @@ NS.RegisterNamedMob(38914, {
 -- === END: 38914 ===
 
 -- === ENTRY: 5430 ===
--- generated: d208a67a224d
+-- generated: c87a39f18413
 NS.RegisterNamedMob(5430, {
     name = "Searing Roc",
     subtitle = "Vulture",
@@ -3100,7 +3035,6 @@ NS.RegisterNamedMob(5430, {
         { "Status", "Killable" },
     },
     summary = [=[Searing Rocs are vultures found south of the Dunemaul Compound in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16843,
@@ -3124,7 +3058,7 @@ NS.RegisterNamedMob(5430, {
 -- === END: 5430 ===
 
 -- === ENTRY: 7855 ===
--- generated: 2f4a51eae196
+-- generated: a6e49ee75c15
 NS.RegisterNamedMob(7855, {
     name = "Southsea Pirate",
     subtitle = "Southsea Freebooters",
@@ -3139,7 +3073,6 @@ NS.RegisterNamedMob(7855, {
     summary = [=[
         Southsea Pirates are human, goblin, and Dark Iron dwarf pirates of the Southsea Freebooters located in Lost Rigger Cove in Tanaris.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83622,
@@ -3178,7 +3111,7 @@ NS.RegisterNamedMob(7855, {
 -- === END: 7855 ===
 
 -- === ENTRY: 40632 ===
--- generated: 94382325a5cf
+-- generated: 9bce3ce04a35
 NS.RegisterNamedMob(40632, {
     name = "Southsea Musketeer",
     subtitle = "Human · Southsea Freebooters",
@@ -3193,7 +3126,6 @@ NS.RegisterNamedMob(40632, {
         { "Status", "Killable" },
     },
     summary = [=[Southsea Musketeers are humans located in Southbreak Shore in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79721,
@@ -3216,7 +3148,7 @@ NS.RegisterNamedMob(40632, {
 -- === END: 40632 ===
 
 -- === ENTRY: 38880 ===
--- generated: 96e07bd6eb20
+-- generated: 0c4e3ccb1b4f
 NS.RegisterNamedMob(38880, {
     name = "Sandscraper",
     subtitle = "Ogre · Dunemaul clan",
@@ -3233,7 +3165,6 @@ NS.RegisterNamedMob(38880, {
     summary = [=[
         Sandscraper is the chief of the ogre Dunemaul clan. wants him killed as she doesn't want unfinished business as she tries to get the Dunemaul ogres to join the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -3290,7 +3221,7 @@ NS.RegisterNamedMob("silithid_hatchling", {
 -- === END: silithid_hatchling ===
 
 -- === ENTRY: 44557 ===
--- generated: 61408a2b4f0f
+-- generated: 095d8094b2f6
 NS.RegisterNamedMob(44557, {
     name = "Sandfury Zombie",
     subtitle = "Sand troll · Sandfury tribe",
@@ -3306,7 +3237,6 @@ NS.RegisterNamedMob(44557, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Zombies are sand trolls found outside Zul'Farrak in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83507,
@@ -3324,7 +3254,7 @@ NS.RegisterNamedMob(44557, {
 -- === END: 44557 ===
 
 -- === ENTRY: 5645 ===
--- generated: 45d253ee6dbc
+-- generated: eecbb3d2bc83
 NS.RegisterNamedMob(5645, {
     name = "Sandfury Hideskinner",
     subtitle = "Sand troll · Sandfury tribe",
@@ -3340,7 +3270,6 @@ NS.RegisterNamedMob(5645, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Hideskinners are Sandfury sand trolls located at Sandsorrow Watch in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81705,
@@ -3368,7 +3297,7 @@ NS.RegisterNamedMob(5645, {
 -- === END: 5645 ===
 
 -- === ENTRY: 39183 ===
--- generated: cf5c8df3170e
+-- generated: c30636087226
 NS.RegisterNamedMob(39183, {
     name = "Scorpitar",
     subtitle = "Scorpid",
@@ -3381,7 +3310,6 @@ NS.RegisterNamedMob(39183, {
         { "Location", "Tanaris" },
     },
     summary = [=[Scorpitar is a rare scorpid found in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79840,
@@ -3405,7 +3333,7 @@ NS.RegisterNamedMob(39183, {
 -- === END: 39183 ===
 
 -- === ENTRY: 39149 ===
--- generated: 5e6eb2645fe8
+-- generated: 27ce9f0d0e6b
 NS.RegisterNamedMob(39149, {
     name = "Sarinexx",
     subtitle = "Sand reaver",
@@ -3421,7 +3349,6 @@ NS.RegisterNamedMob(39149, {
     summary = [=[
         Sarinexx is a sand reaver combatant in the Thunderdrome in Gadgetzan. It comes from the Centipaar Hive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83730,
@@ -3446,7 +3373,7 @@ NS.RegisterNamedMob(39149, {
 -- === END: 39149 ===
 
 -- === ENTRY: 226646 ===
--- generated: 1285d5eb9d10
+-- generated: 90d4ad2c1d73
 NS.RegisterNamedMob(226646, {
     name = "Sha of Anger (Anniversary)",
     subtitle = "Sha",
@@ -3462,7 +3389,6 @@ NS.RegisterNamedMob(226646, {
     summary = [=[
         The Sha of Anger is one of the seven prime sha and has returned as part of WoW's Anniversary event, spawning in Tanaris.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Seethe",
@@ -3610,7 +3536,7 @@ NS.RegisterNamedMob(49836, {
 -- === END: 49836 ===
 
 -- === ENTRY: 44722 ===
--- generated: 38412fda385c
+-- generated: b538a5493f23
 NS.RegisterNamedMob(44722, {
     name = "Twisted Reflection of Narain",
     subtitle = "Gnome",
@@ -3627,7 +3553,6 @@ NS.RegisterNamedMob(44722, {
 
         Unknown how it was created, it is a twisted version of Narain Soothfancy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75073,
@@ -3658,7 +3583,7 @@ NS.RegisterNamedMob(44722, {
 -- === END: 44722 ===
 
 -- === ENTRY: 40635 ===
--- generated: d8e0c63a4307
+-- generated: c5caf3f6475a
 NS.RegisterNamedMob(40635, {
     name = "Southsea Strongarm",
     subtitle = "Human · Southsea Freebooters",
@@ -3678,7 +3603,6 @@ NS.RegisterNamedMob(40635, {
 
         During the Bronze Celebration, Gabbo Blinkwink and Aurora Vabsley opened a portal to throw waste out of the area, with the other end being Southbreak Shore where a thrown crate crushed one Strongarm while another pirate was seen crying.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82742,
@@ -3698,7 +3622,7 @@ NS.RegisterNamedMob(40635, {
 -- === END: 40635 ===
 
 -- === ENTRY: 7858 ===
--- generated: 8fe7cc855af8
+-- generated: d6a057b715b0
 NS.RegisterNamedMob(7858, {
     name = "Southsea Swashbuckler",
     subtitle = "Southsea Freebooters",
@@ -3713,7 +3637,6 @@ NS.RegisterNamedMob(7858, {
     summary = [=[
         Southsea Swashbucklers are humans and Dark Iron dwarves located in Tanaris. Some of them went treasure hunting.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79732,
@@ -3753,7 +3676,7 @@ NS.RegisterNamedMob(7858, {
 -- === END: 7858 ===
 
 -- === ENTRY: 9397 ===
--- generated: b1aa4afcc071
+-- generated: abe160f0ec7b
 NS.RegisterNamedMob(9397, {
     name = "Unearthed Fossil",
     subtitle = "Skeletal wind serpent",
@@ -3767,7 +3690,6 @@ NS.RegisterNamedMob(9397, {
         { "Status", "Killable" },
     },
     summary = [=[Unearthed Fossils are skeletal wind serpents found in southern Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83562,
@@ -3802,7 +3724,7 @@ NS.RegisterNamedMob(14123, {
 -- === END: 14123 ===
 
 -- === ENTRY: 40593 ===
--- generated: 574bb4f44806
+-- generated: 37824ebee355
 NS.RegisterNamedMob(40593, {
     name = "Southsea Taskmaster",
     subtitle = "Human · Southsea Freebooters",
@@ -3819,7 +3741,6 @@ NS.RegisterNamedMob(40593, {
     summary = [=[
         The Southsea Taskmaster is a human located at the Southbreak Shore in Tanaris. He is the one leading the invasion and can control sea giants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81754,
@@ -3865,7 +3786,7 @@ NS.RegisterNamedMob(40593, {
 -- === END: 40593 ===
 
 -- === ENTRY: 5431 ===
--- generated: 808cd3e039ec
+-- generated: 49b2e4429639
 NS.RegisterNamedMob(5431, {
     name = "Surf Glider",
     subtitle = "Turtle",
@@ -3879,7 +3800,6 @@ NS.RegisterNamedMob(5431, {
         { "Status", "Killable" },
     },
     summary = [=[Surf Gliders are turtles located at Land's End Beach in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83488,
@@ -3902,7 +3822,7 @@ NS.RegisterNamedMob(5431, {
 -- === END: 5431 ===
 
 -- === ENTRY: 40636 ===
--- generated: efaed1d6be86
+-- generated: 1fa4bc75e21b
 NS.RegisterNamedMob(40636, {
     name = "Southsea Swabbie",
     subtitle = "Human · Southsea Freebooters",
@@ -3917,7 +3837,6 @@ NS.RegisterNamedMob(40636, {
         { "Status", "Killable" },
     },
     summary = [=[Southsea Swabbies are humans located in Lost Rigger Cove in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83643,
@@ -3936,7 +3855,7 @@ NS.RegisterNamedMob(40636, {
 -- === END: 40636 ===
 
 -- === ENTRY: 139808 ===
--- generated: cfb7bd617660
+-- generated: 5004e593305f
 NS.RegisterNamedMob(139808, {
     name = "Venture Oaf",
     subtitle = "Hobgoblin · Venture Company",
@@ -3954,7 +3873,6 @@ NS.RegisterNamedMob(139808, {
     summary = [=[
         Venture Oafs are hobgoblins who can be encountered during Island Expeditions. They also briefly appear at the Waterspring Field in Tanaris.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -3980,7 +3898,7 @@ NS.RegisterNamedMob(139808, {
 -- === END: 139808 ===
 
 -- === ENTRY: 151150 ===
--- generated: 050a1d6fa4a2
+-- generated: c8515f0f6e9a
 NS.RegisterNamedMob(151150, {
     name = "Venture Salvager",
     subtitle = "Goblin · Venture Company",
@@ -3995,7 +3913,6 @@ NS.RegisterNamedMob(151150, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Salvagers are goblins who briefly appear at Waterspring Field in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277451,
@@ -4041,7 +3958,7 @@ NS.RegisterNamedMob(38750, {
 -- === END: 38750 ===
 
 -- === ENTRY: 39022 ===
--- generated: f46546484c88
+-- generated: 1a3abd514268
 NS.RegisterNamedMob(39022, {
     name = "Tidal Strider",
     subtitle = "Sea giant",
@@ -4055,7 +3972,6 @@ NS.RegisterNamedMob(39022, {
         { "Status", "Killable" },
     },
     summary = [=[Tidal Striders are sea giants located at and near the Broken Pillar in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82376,
@@ -4080,7 +3996,7 @@ NS.RegisterNamedMob(39022, {
 -- === END: 39022 ===
 
 -- === ENTRY: 41083 ===
--- generated: 5e12d1f783a0
+-- generated: 4fcb06bfe7b5
 NS.RegisterNamedMob(41083, {
     name = "Steelspark LX-506",
     subtitle = "Steam armor · Gnomeregan",
@@ -4095,7 +4011,6 @@ NS.RegisterNamedMob(41083, {
         { "Status", "Killable" },
     },
     summary = [=[Steelspark LX-506 is a robot built by Kelsey Steelspark, located at Gadgetzan in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76843,
@@ -4118,7 +4033,7 @@ NS.RegisterNamedMob(41083, {
 -- === END: 41083 ===
 
 -- === ENTRY: 151152 ===
--- generated: ba3168c33c7b
+-- generated: 173fa9e2a460
 NS.RegisterNamedMob(151152, {
     name = "Venture Overseer",
     subtitle = "Venture Company",
@@ -4131,7 +4046,6 @@ NS.RegisterNamedMob(151152, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Overseers are goblins and gnomes who briefly appear at Waterspring Field in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277451,
@@ -4154,7 +4068,7 @@ NS.RegisterNamedMob(151152, {
 -- === END: 151152 ===
 
 -- === ENTRY: 44594 ===
--- generated: fc1f29447f4d
+-- generated: a816b073f206
 NS.RegisterNamedMob(44594, {
     name = "Sunburst Adder",
     subtitle = "Snake",
@@ -4168,7 +4082,6 @@ NS.RegisterNamedMob(44594, {
         { "Status", "Killable" },
     },
     summary = [=[Sunburst Adders are snakes located in southern and southwestern Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78808,
@@ -4182,7 +4095,7 @@ NS.RegisterNamedMob(44594, {
 -- === END: 44594 ===
 
 -- === ENTRY: 228810 ===
--- generated: 3a2094b89bc9
+-- generated: a3eb3f4bd69f
 NS.RegisterNamedMob(228810, {
     name = "Tanaris Sandworm",
     subtitle = "Sand worm",
@@ -4198,7 +4111,6 @@ NS.RegisterNamedMob(228810, {
     summary = [=[
         The Tanaris Sandworm is a sand worm located at Southmoon Ruins in Tanaris during the Bronze Celebration. It appears after the Crystallized Mucus has been melted with the Torch of Pyrreth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31378,
@@ -4221,7 +4133,7 @@ NS.RegisterNamedMob(228810, {
 -- === END: 228810 ===
 
 -- === ENTRY: 227967 ===
--- generated: 27f73abce9df
+-- generated: e19cedd2456c
 NS.RegisterNamedMob(227967, {
     name = "Val'kyr Hunter",
     subtitle = "Val'kyr",
@@ -4235,7 +4147,6 @@ NS.RegisterNamedMob(227967, {
         { "Status", "Killable" },
     },
     summary = [=[Val'kyr Hunters are Val'kyr holding a shield around Archavon the Stone Watcher in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316227,
@@ -4259,7 +4170,7 @@ NS.RegisterNamedMob(227967, {
 -- === END: 227967 ===
 
 -- === ENTRY: 44613 ===
--- generated: cd7d12c937d9
+-- generated: ba0847927b69
 NS.RegisterNamedMob(44613, {
     name = "Wastewander Darkcaster",
     subtitle = "Human · Wastewander",
@@ -4274,7 +4185,6 @@ NS.RegisterNamedMob(44613, {
         { "Status", "Killable" },
     },
     summary = [=[Wastewander Darkcasters are Wastewander humans located in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77721,
@@ -4288,7 +4198,7 @@ NS.RegisterNamedMob(44613, {
 -- === END: 44613 ===
 
 -- === ENTRY: 39148 ===
--- generated: dd361ac609d1
+-- generated: e47a0938d0ea
 NS.RegisterNamedMob(39148, {
     name = "Zumonga",
     subtitle = "Dire troll",
@@ -4302,7 +4212,6 @@ NS.RegisterNamedMob(39148, {
         { "Status", "Killable" },
     },
     summary = [=[Zumonga is a dire sand troll located at the Thunderdrome in Gadgetzan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 73859,
@@ -4359,7 +4268,7 @@ NS.RegisterNamedMob(39374, {
 -- === END: 39374 ===
 
 -- === ENTRY: 44611 ===
--- generated: d9c0d3dadb7d
+-- generated: 5bc9e1f4b868
 NS.RegisterNamedMob(44611, {
     name = "Wastewander Survivalist",
     subtitle = "Human · Wastewander",
@@ -4374,7 +4283,6 @@ NS.RegisterNamedMob(44611, {
         { "Status", "Killable" },
     },
     summary = [=[Wastewander Survivalists are Wastewander humans located in Eastmoon Ruins in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80596,
@@ -4394,7 +4302,7 @@ NS.RegisterNamedMob(44611, {
 -- === END: 44611 ===
 
 -- === ENTRY: 40648 ===
--- generated: c273695e630f
+-- generated: 5de0c67d1308
 NS.RegisterNamedMob(40648, {
     name = "Zakkaru",
     subtitle = "Air elemental",
@@ -4408,7 +4316,6 @@ NS.RegisterNamedMob(40648, {
         { "Status", "Killable" },
     },
     summary = [=[Zakkaru is an air elemental located in Abyssal Sands in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83492,
@@ -4440,7 +4347,7 @@ NS.RegisterNamedMob(40648, {
 -- === END: 40648 ===
 
 -- === ENTRY: 44612 ===
--- generated: bb226fd779f4
+-- generated: 73f374a19857
 NS.RegisterNamedMob(44612, {
     name = "Wastewander Tracker",
     subtitle = "Human · Wastewander",
@@ -4455,7 +4362,6 @@ NS.RegisterNamedMob(44612, {
         { "Status", "Killable" },
     },
     summary = [=[Wastewander Trackers are Wastewander human hunters located in Eastmoon Ruins in Tanaris.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83540,
@@ -4483,7 +4389,7 @@ NS.RegisterNamedMob(44612, {
 -- === END: 44612 ===
 
 -- === ENTRY: 206967 ===
--- generated: 7a581b5df9ff
+-- generated: 839842399eb4
 NS.RegisterNamedMob(206967, {
     name = "Vexemia",
     subtitle = "Black dragon · Black dragonflight",
@@ -4501,7 +4407,6 @@ NS.RegisterNamedMob(206967, {
     summary = [=[
         Vexemia is a black dragon who was once Moraidormi's friend until she was corrupted and she killed Moraidormi in the Ruins of Uldum in Tanaris.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420821,
@@ -4525,7 +4430,7 @@ NS.RegisterNamedMob(206967, {
 -- === END: 206967 ===
 
 -- === ENTRY: 228663 ===
--- generated: 52e2ff7a8d3d
+-- generated: 1701f1415b56
 NS.RegisterNamedMob(228663, {
     name = "Y'lliya Xennin",
     subtitle = "Satyr",
@@ -4541,7 +4446,6 @@ NS.RegisterNamedMob(228663, {
     summary = [=[
         Y'lliya Xennin is the satyr antagonist of the first chapter of the Guest Relations storyline. Players end up confronting him during Spot the Difference northeast of the Gaping Chasm in southeastern Tanaris. He is seen briefly taking on the form of Julia Henning, revealing that he was the one who framed Scrapes for the murder of Herrkrop, that he himself had committed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423413,

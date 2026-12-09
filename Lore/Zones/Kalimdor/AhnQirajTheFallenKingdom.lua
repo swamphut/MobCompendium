@@ -32,7 +32,7 @@ NS.RegisterNamedMob(49746, {
 -- === END: 49746 ===
 
 -- === ENTRY: 50747 ===
--- generated: 76141e890b8a
+-- generated: 1720ac590f1a
 NS.RegisterNamedMob(50747, {
     name = "Tix",
     subtitle = "Silithid reaver",
@@ -48,7 +48,6 @@ NS.RegisterNamedMob(50747, {
     summary = [=[
         Tix is a rare silithid reaver that can be found just north of the Ruins of Ahn'Qiraj instance portal in Ahn'Qiraj: The Fallen Kingdom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5568,

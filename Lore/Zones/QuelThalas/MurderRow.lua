@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 252458 ===
--- generated: f6dee85d0add
+-- generated: 081f96bbd6c8
 NS.RegisterNamedMob(252458, {
     name = "Kystia Manaheart",
     subtitle = "Blood elf · Magisters",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(252458, {
         { "Status", "Killable" },
     },
     summary = [=[Kystia Manaheart is a boss in the Murder Row.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1230289,
@@ -151,7 +150,7 @@ NS.RegisterNamedMob(252458, {
 -- === END: 252458 ===
 
 -- === ENTRY: 234649 ===
--- generated: 209391a506fd
+-- generated: 0b3abb66390c
 NS.RegisterNamedMob(234649, {
     name = "Zaen Bladesorrow",
     subtitle = "Blood elf",
@@ -163,7 +162,6 @@ NS.RegisterNamedMob(234649, {
         { "Status", "Killable" },
     },
     summary = [=[Zaen Bladesorrow is a boss in the Murder Row.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1218347,
@@ -266,7 +264,7 @@ NS.RegisterNamedMob(234649, {
 -- === END: 234649 ===
 
 -- === ENTRY: 237415 ===
--- generated: bf464eb568fa
+-- generated: 20d89f910dee
 NS.RegisterNamedMob(237415, {
     name = "Lithiel Cinderfury",
     subtitle = "Blood elf",
@@ -281,7 +279,6 @@ NS.RegisterNamedMob(237415, {
         { "Status", "Killable" },
     },
     summary = [=[Lithiel Cinderfury is a boss in the Murder Row.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1217384,
@@ -738,7 +735,7 @@ NS.RegisterNamedMob(234660, {
 -- === END: 234660 ===
 
 -- === ENTRY: 234647 ===
--- generated: 256250355b48
+-- generated: e4bea4730c8d
 NS.RegisterNamedMob(234647, {
     name = "Xathuux the Annihilator",
     subtitle = "Fel lord",
@@ -752,7 +749,6 @@ NS.RegisterNamedMob(234647, {
         { "Status", "Killable" },
     },
     summary = [=[Xathuux the Annihilator is a boss in the Murder Row.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 474197,

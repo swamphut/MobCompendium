@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 26716 ===
--- generated: 16e35dc46473
+-- generated: 384f4df19906
 NS.RegisterNamedMob(26716, {
     name = "Azure Warder",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(26716, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Warders are blue dragonspawn can be found in The Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17741,
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(26716, {
 -- === END: 26716 ===
 
 -- === ENTRY: 53614 ===
--- generated: 367aea52f68e
+-- generated: 50d2fd36671a
 NS.RegisterNamedMob(53614, {
     name = "Ceredos",
     subtitle = "Darkhound · Mage hunters",
@@ -57,7 +56,6 @@ NS.RegisterNamedMob(53614, {
     summary = [=[
         Ceredos is a darkhound located in The Nexus. It guards the passage between The Librarium and The Rift during the quest Through a Glass, Darkly, part of the questline to obtain Dragonwrath, Tarecgosa's Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100395,
@@ -78,7 +76,7 @@ NS.RegisterNamedMob(53614, {
 -- === END: 53614 ===
 
 -- === ENTRY: 26737 ===
--- generated: aa269322f300
+-- generated: c3f2fd749f2a
 NS.RegisterNamedMob(26737, {
     name = "Crazed Mana-Surge",
     subtitle = "Mana surge",
@@ -92,7 +90,6 @@ NS.RegisterNamedMob(26737, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Mana-Surges are mana surges located at the Rift in the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57046,
@@ -120,7 +117,7 @@ NS.RegisterNamedMob(26737, {
 -- === END: 26737 ===
 
 -- === ENTRY: 26746 ===
--- generated: c6f256351276
+-- generated: b2bf8d525507
 NS.RegisterNamedMob(26746, {
     name = "Crazed Mana-Wraith",
     subtitle = "Arcane wraith",
@@ -134,7 +131,6 @@ NS.RegisterNamedMob(26746, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Mana-Wraith are arcane wraiths located in the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33833,
@@ -148,7 +144,7 @@ NS.RegisterNamedMob(26746, {
 -- === END: 26746 ===
 
 -- === ENTRY: 26800 ===
--- generated: 1844124b735d
+-- generated: 6d92f02ee354
 NS.RegisterNamedMob(26800, {
     name = "Alliance Berserker",
     subtitle = "Draenei",
@@ -164,7 +160,6 @@ NS.RegisterNamedMob(26800, {
     summary = [=[
         Alliance Berserkers are draenei warriors who participated in the Alliance expedition into the Nexus, under the leadership of Commander Stoutbeard. The Berserkers, alongside their compatriots were frozen in ice for a time by the Nexus' denizens, only to be thawed by members of the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21049,
@@ -188,7 +183,7 @@ NS.RegisterNamedMob(26800, {
 -- === END: 26800 ===
 
 -- === ENTRY: 104399 ===
--- generated: 94e19024b6bb
+-- generated: 3b8c5a6f5797
 NS.RegisterNamedMob(104399, {
     name = "Nexus-Prince Bilaal",
     subtitle = "Ethereal · Ethereum",
@@ -206,7 +201,6 @@ NS.RegisterNamedMob(104399, {
     summary = [=[
         Nexus-Prince Bilaal was an ethereal of the Ethereum who sought to use the power of the Nexus to empower himself with the Void.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214455,
@@ -254,7 +248,7 @@ NS.RegisterNamedMob(104399, {
 -- === END: 104399 ===
 
 -- === ENTRY: 26793 ===
--- generated: 11a42dd755b0
+-- generated: 01e01943c649
 NS.RegisterNamedMob(26793, {
     name = "Crystalline Frayer",
     subtitle = "Orchid",
@@ -269,7 +263,6 @@ NS.RegisterNamedMob(26793, {
     summary = [=[
         The Crystalline Frayers are small orchid walkers that travel amongst the halls of the Singing Grove in the Nexus. They appear in large groups along the path leading to Ormorok the Tree-Shaper. While Ormorok is still alive, they will regenerate shortly after being killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aura of Regeneration",
@@ -296,7 +289,7 @@ NS.RegisterNamedMob(26793, {
 -- === END: 26793 ===
 
 -- === ENTRY: 26805 ===
--- generated: 1e927f3d6514
+-- generated: 4b682851a55f
 NS.RegisterNamedMob(26805, {
     name = "Alliance Cleric",
     subtitle = "Human · Church of the Holy Light",
@@ -313,7 +306,6 @@ NS.RegisterNamedMob(26805, {
     summary = [=[
         Alliance Clerics are the human priests captured in the Hall of Stasis in the Nexus. They are encountered by the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17843,
@@ -339,7 +331,7 @@ NS.RegisterNamedMob(26805, {
 -- === END: 26805 ===
 
 -- === ENTRY: 26735 ===
--- generated: 0faf60e37bf9
+-- generated: 91eca927e0ff
 NS.RegisterNamedMob(26735, {
     name = "Azure Scale-Binder",
     subtitle = "Dragonspawn · Blue dragonflight",
@@ -353,7 +345,6 @@ NS.RegisterNamedMob(26735, {
         { "Location", "The Rift, The Nexus" },
     },
     summary = [=[Azure Scale-Binder is a blue dragonspawn found in the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56969,
@@ -409,7 +400,7 @@ NS.RegisterNamedMob(26736, {
 -- === END: 26736 ===
 
 -- === ENTRY: 26722 ===
--- generated: 0decdbfad560
+-- generated: e0d5d4ee203e
 NS.RegisterNamedMob(26722, {
     name = "Azure Magus",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -424,7 +415,6 @@ NS.RegisterNamedMob(26722, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Magus are blue dragonspawn found in The Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37132,
@@ -467,7 +457,7 @@ NS.RegisterNamedMob(26761, {
 -- === END: 26761 ===
 
 -- === ENTRY: 26918 ===
--- generated: 1bf8d6b1a2c5
+-- generated: e370a6bea2ef
 NS.RegisterNamedMob(26918, {
     name = "Chaotic Rift",
     subtitle = "Spark",
@@ -483,7 +473,6 @@ NS.RegisterNamedMob(26918, {
     summary = [=[
         Chaotic Rifts are non-moving mobs within The Nexus. They also lack an aggro table. Regardless, the rifts can be dangerous if left alone due to the energy volleys they send out to nearby players and mobs. Mages used to be able to take them out at max range without aggroing other mobs, but this exploit got fixed in an unspecified patch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Summon Crazed Mana-Wraith",
@@ -508,7 +497,7 @@ NS.RegisterNamedMob(26918, {
 -- === END: 26918 ===
 
 -- === ENTRY: 26802 ===
--- generated: ca3bf6d58004
+-- generated: 37719dab7e6b
 NS.RegisterNamedMob(26802, {
     name = "Alliance Ranger",
     subtitle = "Night elf · Alliance army",
@@ -523,7 +512,6 @@ NS.RegisterNamedMob(26802, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Rangers are night elven rangers that were part of the Alliance forces invading the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15620,
@@ -568,7 +556,7 @@ NS.RegisterNamedMob(113142, {
 -- === END: 113142 ===
 
 -- === ENTRY: 27949 ===
--- generated: 52cccc55f3f0
+-- generated: fe50d27621a6
 NS.RegisterNamedMob(27949, {
     name = "Alliance Commander",
     subtitle = "Dwarf · Valiance Expedition",
@@ -583,7 +571,6 @@ NS.RegisterNamedMob(27949, {
         { "Status", "Killable" },
     },
     summary = [=[Alliance Commander is the high commander of the Alliance forces invading the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31403,
@@ -612,7 +599,7 @@ NS.RegisterNamedMob(27949, {
 -- === END: 27949 ===
 
 -- === ENTRY: 26734 ===
--- generated: e13e6162ad5a
+-- generated: 0763965b2424
 NS.RegisterNamedMob(26734, {
     name = "Azure Enforcer",
     subtitle = "Blue drakonid · Blue dragonflight",
@@ -627,7 +614,6 @@ NS.RegisterNamedMob(26734, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Enforcers are blue drakonid found in the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58460,
@@ -646,7 +632,7 @@ NS.RegisterNamedMob(26734, {
 -- === END: 26734 ===
 
 -- === ENTRY: 53414 ===
--- generated: 6d24efe7a137
+-- generated: 797e3f0a47b0
 NS.RegisterNamedMob(53414, {
     name = "Magic Hunter",
     subtitle = "Darkhound · Mage hunters",
@@ -661,7 +647,6 @@ NS.RegisterNamedMob(53414, {
         { "Status", "Killable" },
     },
     summary = [=[Magic Hunters are darkhounds located in the Nexus while on the quest Through a Glass, Darkly.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100394,
@@ -684,7 +669,7 @@ NS.RegisterNamedMob(53414, {
 -- === END: 53414 ===
 
 -- === ENTRY: 26801 ===
--- generated: 343cb9c4c601
+-- generated: 79cbde86a7bd
 NS.RegisterNamedMob(26801, {
     name = "Horde Ranger",
     subtitle = "Blood elf · Farstriders",
@@ -699,7 +684,6 @@ NS.RegisterNamedMob(26801, {
         { "Status", "Killable" },
     },
     summary = [=[Horde Rangers are blood elven rangers that were part of the Horde forces invading the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22907,
@@ -723,7 +707,7 @@ NS.RegisterNamedMob(26801, {
 -- === END: 26801 ===
 
 -- === ENTRY: 26799 ===
--- generated: 94d3c6b263c1
+-- generated: f35f7956cb31
 NS.RegisterNamedMob(26799, {
     name = "Horde Berserker (Nexus)",
     subtitle = "Jungle troll · Darkspear tribe",
@@ -740,7 +724,6 @@ NS.RegisterNamedMob(26799, {
     summary = [=[
         Horde Berserkers are jungle troll mobs found inside The Nexus. They were part of the invading Horde side army that were battling the Nexus leaders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21049,
@@ -787,7 +770,7 @@ NS.RegisterNamedMob(53383, {
 -- === END: 53383 ===
 
 -- === ENTRY: 26730 ===
--- generated: 56060268128b
+-- generated: c34f1dc4be71
 NS.RegisterNamedMob(26730, {
     name = "Mage Slayer",
     subtitle = "Darkhound · Mage hunters",
@@ -802,7 +785,6 @@ NS.RegisterNamedMob(26730, {
         { "Status", "Killable" },
     },
     summary = [=[Mage Slayers are darkhounds found in the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50132,
@@ -825,7 +807,7 @@ NS.RegisterNamedMob(26730, {
 -- === END: 26730 ===
 
 -- === ENTRY: 26782 ===
--- generated: a2d636da4046
+-- generated: 09bc06c75d1f
 NS.RegisterNamedMob(26782, {
     name = "Crystalline Keeper",
     subtitle = "Treant",
@@ -839,7 +821,6 @@ NS.RegisterNamedMob(26782, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Keepers are treants located in the Singing Grove in the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47699,
@@ -867,7 +848,7 @@ NS.RegisterNamedMob(26782, {
 -- === END: 26782 ===
 
 -- === ENTRY: 26798 ===
--- generated: 9148142a7b71
+-- generated: fa934d725d1c
 NS.RegisterNamedMob(26798, {
     name = "Commander Kolurg",
     subtitle = "Orc",
@@ -885,7 +866,6 @@ NS.RegisterNamedMob(26798, {
 
         This fight is a carbon copy of the boss encountered by Horde players, Commander Stoutbeard, with the obvious exception that he isn't a dwarf.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Whirlwind",
@@ -939,7 +919,7 @@ NS.RegisterNamedMob(26798, {
 -- === END: 26798 ===
 
 -- === ENTRY: 104520 ===
--- generated: 33366ea8a426
+-- generated: c3fee52a533a
 NS.RegisterNamedMob(104520, {
     name = "Judgment's Flame",
     subtitle = "Unbound fire elemental",
@@ -955,7 +935,6 @@ NS.RegisterNamedMob(104520, {
     summary = [=[
         Judgment's Flame is an unbound fire elemental created from the unleashed energies of Light's Wrath and who appears at the Librarium in the Beyond during The Nexus Vault (priest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209725,
@@ -980,7 +959,7 @@ NS.RegisterNamedMob(104520, {
 -- === END: 104520 ===
 
 -- === ENTRY: 27947 ===
--- generated: c182a2bcc6a6
+-- generated: 0eafa0d0bbcf
 NS.RegisterNamedMob(27947, {
     name = "Horde Commander",
     subtitle = "Orc · Warsong Offensive",
@@ -995,7 +974,6 @@ NS.RegisterNamedMob(27947, {
         { "Status", "Killable" },
     },
     summary = [=[Horde Commander is the high commander of the Horde forces invading the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31403,
@@ -1019,7 +997,7 @@ NS.RegisterNamedMob(27947, {
 -- === END: 27947 ===
 
 -- === ENTRY: 32665 ===
--- generated: 1688bbc05823
+-- generated: 6d2b9607e12d
 NS.RegisterNamedMob(32665, {
     name = "Crystalline Tangler",
     subtitle = "Lasher",
@@ -1034,7 +1012,6 @@ NS.RegisterNamedMob(32665, {
     summary = [=[
         Crystalline Tanglers are lashers that appear during the battle with Ormorok the Tree-Shaper in the The Nexus. They only appear on Heroic mode and automatically die when Ormorok is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61556,
@@ -1048,7 +1025,7 @@ NS.RegisterNamedMob(32665, {
 -- === END: 32665 ===
 
 -- === ENTRY: 26803 ===
--- generated: 588f33a4ebcc
+-- generated: 6d7be9604ed0
 NS.RegisterNamedMob(26803, {
     name = "Horde Cleric",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -1065,7 +1042,6 @@ NS.RegisterNamedMob(26803, {
     summary = [=[
         Horde Clerics are Forsaken priests captured in the Hall of Stasis in the Nexus. They are encountered by the Alliance
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17843,
@@ -1091,7 +1067,7 @@ NS.RegisterNamedMob(26803, {
 -- === END: 26803 ===
 
 -- === ENTRY: 106706 ===
--- generated: c2b73ae5948a
+-- generated: 366d36b2735c
 NS.RegisterNamedMob(106706, {
     name = "Echo of Aluneth",
     subtitle = "Arcane elemental",
@@ -1107,7 +1083,6 @@ NS.RegisterNamedMob(106706, {
     summary = [=[
         The Echo of Aluneth is an arcane elemental created from the unleashed energies of Aluneth and who appears at the Librarium in the Beyond during The Nexus Vault (mage).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216901,
@@ -1135,7 +1110,7 @@ NS.RegisterNamedMob(106706, {
 -- === END: 106706 ===
 
 -- === ENTRY: 53484 ===
--- generated: 858987b211b5
+-- generated: 39bde388e5fa
 NS.RegisterNamedMob(53484, {
     name = "Icebound Sentinel",
     subtitle = "Arcane guardian",
@@ -1151,7 +1126,6 @@ NS.RegisterNamedMob(53484, {
     summary = [=[
         Icebound Sentinels are elite arcane guardians located in The Nexus while on the quest Through a Glass, Darkly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99295,
@@ -1175,7 +1149,7 @@ NS.RegisterNamedMob(53484, {
 -- === END: 53484 ===
 
 -- === ENTRY: 26723 ===
--- generated: 3f746dbbe2a5
+-- generated: 312beca025a4
 NS.RegisterNamedMob(26723, {
     name = "Keristrasza (tactics)",
     subtitle = "Red dragon · Blue dragonflight",
@@ -1192,7 +1166,6 @@ NS.RegisterNamedMob(26723, {
     summary = [=[
         Keristrasza was a servant of Alexstrasza the Life-Binder, captured by Malygos, who keeps her imprisoned inside the Nexus. She is the final boss of the instance and can only be fought after three others are defeated. Her encounter revolves around a unique "Intense Cold" mechanic requiring all characters to stay in motion as much as possible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48094,
@@ -1313,7 +1286,7 @@ NS.RegisterNamedMob(26723, {
 -- === END: 26723 ===
 
 -- === ENTRY: 26792 ===
--- generated: a9809a0768ec
+-- generated: c7a5f62e0380
 NS.RegisterNamedMob(26792, {
     name = "Crystalline Protector",
     subtitle = "Ancient protector",
@@ -1330,7 +1303,6 @@ NS.RegisterNamedMob(26792, {
     summary = [=[
         Crystalline Protectors are ancient protectors found in the Singing Grove in the Nexus. Archmage Berinand concludes from his research that they are the next step in the metamorphosis which the Glacial Ancients and Magic-bound Ancients undergo from being exposed to incredible levels of arcane energy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57050,
@@ -1360,7 +1332,7 @@ NS.RegisterNamedMob(26792, {
 -- === END: 26792 ===
 
 -- === ENTRY: 26727 ===
--- generated: e0690656b7d1
+-- generated: 3f71f9e25898
 NS.RegisterNamedMob(26727, {
     name = "Mage Hunter Ascendant",
     subtitle = "Mage hunters",
@@ -1375,7 +1347,6 @@ NS.RegisterNamedMob(26727, {
     summary = [=[
         Mage Hunter Ascendants are blood elves, high elves, and humans located in The Nexus. There are three different versions of this mob: One that casts Fire spells, one that casts Frost spells and one that casts Arcane spells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50182,
@@ -1413,7 +1384,7 @@ NS.RegisterNamedMob(26727, {
 -- === END: 26727 ===
 
 -- === ENTRY: 28231 ===
--- generated: c0d85a01712b
+-- generated: b80d52d2f071
 NS.RegisterNamedMob(28231, {
     name = "Crystalline Tender",
     subtitle = "Crystal dryad · Malygos",
@@ -1428,7 +1399,6 @@ NS.RegisterNamedMob(28231, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Tenders are crystal dryads found dwelling in the Singing Grove of the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51972,
@@ -1453,7 +1423,7 @@ NS.RegisterNamedMob(28231, {
 -- === END: 28231 ===
 
 -- === ENTRY: 104879 ===
--- generated: 322f94f4eba5
+-- generated: 1085d2c17d9d
 NS.RegisterNamedMob(104879, {
     name = "Illusory Wyrmling",
     subtitle = "Mana wyrm",
@@ -1470,7 +1440,6 @@ NS.RegisterNamedMob(104879, {
     summary = [=[
         Illusory Wyrmlings are mana wyrms found in packs in the Beyond during The Nexus Vault (mage) / The Nexus Vault (priest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209359,
@@ -1532,7 +1501,7 @@ NS.RegisterNamedMob(53513, {
 -- === END: 53513 ===
 
 -- === ENTRY: 53486 ===
--- generated: 0d7b82f140a8
+-- generated: 3674e938b2bc
 NS.RegisterNamedMob(53486, {
     name = "Twilight Invader",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -1549,7 +1518,6 @@ NS.RegisterNamedMob(53486, {
     summary = [=[
         Twilight Invaders are twilight dragonspawn located in The Nexus. They are encountered while on the quest Through a Glass, Darkly, part of the questline to obtain Dragonwrath, Tarecgosa's Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -1563,7 +1531,7 @@ NS.RegisterNamedMob(53486, {
 -- === END: 53486 ===
 
 -- === ENTRY: 105801 ===
--- generated: a616dfd07603
+-- generated: e2b14d451b6e
 NS.RegisterNamedMob(105801, {
     name = "Scion of Magic",
     subtitle = "Ethereal · Ethereum",
@@ -1581,7 +1549,6 @@ NS.RegisterNamedMob(105801, {
     summary = [=[
         The Scion of Magic is one of three Ethereum ethereals keeping Azuregos captive at the Axis of Alignment in the Beyond during The Nexus Vault (mage) / The Nexus Vault (priest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209853,
@@ -1605,7 +1572,7 @@ NS.RegisterNamedMob(105801, {
 -- === END: 105801 ===
 
 -- === ENTRY: 53423 ===
--- generated: 54187c297752
+-- generated: f8e3dee27974
 NS.RegisterNamedMob(53423, {
     name = "Twilight Spellbinder",
     subtitle = "Twilight dragonspawn",
@@ -1621,7 +1588,6 @@ NS.RegisterNamedMob(53423, {
     summary = [=[
         Twilight Spellbinders are twilight dragonspawn located in the Nexus. They are encountered while on the quest Through a Glass, Darkly, part of the questline to obtain Dragonwrath, Tarecgosa's Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79564,
@@ -1635,7 +1601,7 @@ NS.RegisterNamedMob(53423, {
 -- === END: 53423 ===
 
 -- === ENTRY: 26729 ===
--- generated: 1526421a2ef4
+-- generated: f7da7616e1b2
 NS.RegisterNamedMob(26729, {
     name = "Steward (Nexus)",
     subtitle = "Mage hunters",
@@ -1648,7 +1614,6 @@ NS.RegisterNamedMob(26729, {
         { "Status", "Killable" },
     },
     summary = [=[Stewards are humans, blood elves, and high elves found in the Librarium in the Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47779,
@@ -1669,7 +1634,7 @@ NS.RegisterNamedMob(26729, {
 -- === END: 26729 ===
 
 -- === ENTRY: grand_magus_telestra ===
--- generated: 6573fb3514e1
+-- generated: db682eac3bc7
 NS.RegisterNamedMob("grand_magus_telestra", {
     name = "Grand Magus Telestra",
     subtitle = "High elf · Blue dragonflight",
@@ -1686,7 +1651,6 @@ NS.RegisterNamedMob("grand_magus_telestra", {
     summary = [=[
         Grand Magus Telestra is a high elf boss inside the Nexus. She is one of the mages of the Kirin Tor who has sided with Malygos to retain her arcane powers. Currently, she is guarding one part of Keristrasza's prison. She is also the leader of the effort to redirect the ley lines in the Dragonblight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Firebomb",
@@ -1847,7 +1811,7 @@ NS.RegisterNamedMob("grand_magus_telestra", {
 -- === END: grand_magus_telestra ===
 
 -- === ENTRY: 105799 ===
--- generated: 7cea1e0184db
+-- generated: 81eb5c71e1c1
 NS.RegisterNamedMob(105799, {
     name = "Scion of Fire",
     subtitle = "Ethereal · Ethereum",
@@ -1865,7 +1829,6 @@ NS.RegisterNamedMob(105799, {
     summary = [=[
         The Scion of Fire is one of three Ethereum ethereals keeping Azuregos captive at the Axis of Alignment in the Beyond during The Nexus Vault (mage) / The Nexus Vault (priest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209855,
@@ -1889,7 +1852,7 @@ NS.RegisterNamedMob(105799, {
 -- === END: 105799 ===
 
 -- === ENTRY: 53532 ===
--- generated: 0d4cca0d48cc
+-- generated: df1df2db37ad
 NS.RegisterNamedMob(53532, {
     name = "Twilight Riftweaver",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -1905,7 +1868,6 @@ NS.RegisterNamedMob(53532, {
     summary = [=[
         Twilight Riftweavers are twilight dragonspawn located in The Nexus. They are encountered while on the quest Through a Glass, Darkly, part of the questline to obtain Dragonwrath, Tarecgosa's Rest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100015,
@@ -1919,7 +1881,7 @@ NS.RegisterNamedMob(53532, {
 -- === END: 53532 ===
 
 -- === ENTRY: 26794 ===
--- generated: 989b66ad4dba
+-- generated: b28cc55903a5
 NS.RegisterNamedMob(26794, {
     name = "Ormorok the Tree-Shaper",
     subtitle = "Colossus",
@@ -1933,7 +1895,6 @@ NS.RegisterNamedMob(26794, {
         { "Status", "Killable" },
     },
     summary = [=[Ormorok the Tree-Shaper is a colossus boss found in the Singing Grove of The Nexus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spell Reflection",
@@ -2071,7 +2032,7 @@ NS.RegisterNamedMob(53472, {
 -- === END: 53472 ===
 
 -- === ENTRY: 105800 ===
--- generated: 16e08960bcd5
+-- generated: 51cf1a6147f8
 NS.RegisterNamedMob(105800, {
     name = "Scion of Ice",
     subtitle = "Ethereal · Ethereum",
@@ -2089,7 +2050,6 @@ NS.RegisterNamedMob(105800, {
     summary = [=[
         The Scion of Ice is one of three Ethereum ethereals keeping Azuregos captive at the Axis of Alignment in the Beyond during The Nexus Vault (mage) / The Nexus Vault (priest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209329,
@@ -2113,7 +2073,7 @@ NS.RegisterNamedMob(105800, {
 -- === END: 105800 ===
 
 -- === ENTRY: 26796 ===
--- generated: dd3472f899cd
+-- generated: e2c78930d324
 NS.RegisterNamedMob(26796, {
     name = "Commander Stoutbeard",
     subtitle = "Dwarf",
@@ -2131,7 +2091,6 @@ NS.RegisterNamedMob(26796, {
 
         This fight is a carbon copy of the boss encountered by Alliance players, Commander Kolurg, with the obvious exception that he isn't an orc.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Whirlwind",

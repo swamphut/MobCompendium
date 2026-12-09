@@ -118,7 +118,7 @@ NS.RegisterNamedMob(162317, {
 -- === END: 162317 ===
 
 -- === ENTRY: 164506 ===
--- generated: 9fc852ddd5ba
+-- generated: 7df4c0433b4c
 NS.RegisterNamedMob(164506, {
     name = "Ancient Captain",
     subtitle = "Maldraxxi skeleton",
@@ -132,7 +132,6 @@ NS.RegisterNamedMob(164506, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Captains are Maldraxxi skeletons located in the Halls of Might in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330545,
@@ -201,7 +200,7 @@ NS.RegisterNamedMob(162309, {
 -- === END: 162309 ===
 
 -- === ENTRY: 174197 ===
--- generated: 81a66184076f
+-- generated: 43f1576a9fbc
 NS.RegisterNamedMob(174197, {
     name = "Battlefield Ritualist",
     subtitle = "Maldraxxi necromancer",
@@ -215,7 +214,6 @@ NS.RegisterNamedMob(174197, {
         { "Status", "Killable" },
     },
     summary = [=[Battlefield Ritualists are Maldraxxi necromancers located in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330784,
@@ -229,7 +227,7 @@ NS.RegisterNamedMob(174197, {
 -- === END: 174197 ===
 
 -- === ENTRY: 167538 ===
--- generated: 5871dc847813
+-- generated: b8263097d59c
 NS.RegisterNamedMob(167538, {
     name = "Dokigg the Brutalizer",
     subtitle = "Maldraxxi gladiator",
@@ -245,7 +243,6 @@ NS.RegisterNamedMob(167538, {
     summary = [=[
         Dokigg the Brutalizer is a Maldraxxi gladiator located in the Halls of Might in the Theater of Pain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342139,
@@ -275,7 +272,7 @@ NS.RegisterNamedMob(167538, {
 -- === END: 167538 ===
 
 -- === ENTRY: 167536 ===
--- generated: e1ddec9905e6
+-- generated: c764be1f4377
 NS.RegisterNamedMob(167536, {
     name = "Harugia the Bloodthirsty",
     subtitle = "Maldraxxi gladiator",
@@ -291,7 +288,6 @@ NS.RegisterNamedMob(167536, {
     summary = [=[
         Harugia the Bloodthirsty is a Maldraxxi gladiator located in the Halls of Might in the Theater of Pain. She can be seen battling Heavin the Breaker, who she either kills or is slain by on approach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342139,
@@ -323,7 +319,7 @@ NS.RegisterNamedMob(167536, {
 -- === END: 167536 ===
 
 -- === ENTRY: 167532 ===
--- generated: 819ce0d8d65c
+-- generated: 281dad840fe4
 NS.RegisterNamedMob(167532, {
     name = "Heavin the Breaker",
     subtitle = "Maldraxxi gladiator",
@@ -339,7 +335,6 @@ NS.RegisterNamedMob(167532, {
     summary = [=[
         Heavin the Breaker is a Maldraxxi gladiator located in the Halls of Might in the Theater of Pain. He can be seen battling Harugia the Bloodthirsty, who he either slays or is killed by when they are approached.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331288,
@@ -369,7 +364,7 @@ NS.RegisterNamedMob(167532, {
 -- === END: 167532 ===
 
 -- === ENTRY: 170882 ===
--- generated: 3fca7da93b35
+-- generated: ac6ba715980a
 NS.RegisterNamedMob(170882, {
     name = "Bone Magus",
     subtitle = "Maldraxxi skeleton",
@@ -383,7 +378,6 @@ NS.RegisterNamedMob(170882, {
         { "Status", "Killable" },
     },
     summary = [=[Bone Magi are Maldraxxi skeletons located in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333293,
@@ -409,7 +403,7 @@ NS.RegisterNamedMob(170882, {
 -- === END: 170882 ===
 
 -- === ENTRY: 170690 ===
--- generated: 3ccdcc636ff5
+-- generated: 204f3e31f3c6
 NS.RegisterNamedMob(170690, {
     name = "Diseased Horror",
     subtitle = "Maldraxxi abomination",
@@ -425,7 +419,6 @@ NS.RegisterNamedMob(170690, {
     summary = [=[
         Diseased Horrors are Maldraxxi abominations located in the Upper Barrow of Carnage in the Theater of Pain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330697,
@@ -451,7 +444,7 @@ NS.RegisterNamedMob(170690, {
 -- === END: 170690 ===
 
 -- === ENTRY: 163089 ===
--- generated: 23c3ad2d6ccf
+-- generated: 6652e9d51f99
 NS.RegisterNamedMob(163089, {
     name = "Disgusting Refuse",
     subtitle = "Abomination leftover",
@@ -467,7 +460,6 @@ NS.RegisterNamedMob(163089, {
     summary = [=[
         Disgusting Refuse are abomination leftovers located in the Upper Barrow of Carnage in the Theater of Pain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330693,
@@ -481,7 +473,7 @@ NS.RegisterNamedMob(163089, {
 -- === END: 163089 ===
 
 -- === ENTRY: 174210 ===
--- generated: 0d1b9fa059b0
+-- generated: af8b2209b091
 NS.RegisterNamedMob(174210, {
     name = "Blighted Sludge-Spewer",
     subtitle = "Abomination leftover",
@@ -497,7 +489,6 @@ NS.RegisterNamedMob(174210, {
     summary = [=[
         Blighted Sludge-Spewers are abomination leftovers located in the Upper Barrow of Carnage in the Theater of Pain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330703,
@@ -528,7 +519,7 @@ NS.RegisterNamedMob(174210, {
 -- === END: 174210 ===
 
 -- === ENTRY: 160495 ===
--- generated: c079565e836d
+-- generated: 7b3df4b02572
 NS.RegisterNamedMob(160495, {
     name = "Maniacal Soulbinder",
     subtitle = "Maldraxxi necromancer",
@@ -544,7 +535,6 @@ NS.RegisterNamedMob(160495, {
     summary = [=[
         Maniacal Soulbinders are Maldraxxi necromancers located in the Altars of Agony in the Theater of Pain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330784,
@@ -568,7 +558,7 @@ NS.RegisterNamedMob(160495, {
 -- === END: 160495 ===
 
 -- === ENTRY: 166524 ===
--- generated: 6f2e0d71d9ee
+-- generated: 706f0a5b0a7d
 NS.RegisterNamedMob(166524, {
     name = "Deathwalker",
     subtitle = "Death elemental",
@@ -584,7 +574,6 @@ NS.RegisterNamedMob(166524, {
     summary = [=[
         Deathwalkers are death elementals summoned by Mordretha, the Endless Empress in the Theater of Pain on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324589,
@@ -598,7 +587,7 @@ NS.RegisterNamedMob(166524, {
 -- === END: 166524 ===
 
 -- === ENTRY: 234443 ===
--- generated: b13beabdab1e
+-- generated: 29cb1289edbe
 NS.RegisterNamedMob(234443, {
     name = "Lost Soul (Theater of Pain)",
     subtitle = "Varies",
@@ -614,7 +603,6 @@ NS.RegisterNamedMob(234443, {
     summary = [=[
         Lost Souls are mirror images of players summoned by Kul'tharok at the Altars of Agony in the Theater of Pain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 474013,
@@ -630,7 +618,7 @@ NS.RegisterNamedMob(234443, {
 -- === END: 234443 ===
 
 -- === ENTRY: 173667 ===
--- generated: 97d22172758f
+-- generated: 0eb6b7502620
 NS.RegisterNamedMob(173667, {
     name = "Ghostly Contender",
     subtitle = "Maldraxxi gladiator",
@@ -647,7 +635,6 @@ NS.RegisterNamedMob(173667, {
     summary = [=[
         Ghostly Contenders are ghostly Maldraxxi gladiators that spawn in the Theater of Pain on Mythic difficulty during Mordretha, the Endless Empress's Echoes of Carnage phase when she reaches 50% health. They are initially "friendly". Using /challenge on them will turn them "hostile".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -671,7 +658,7 @@ NS.RegisterNamedMob(173667, {
 -- === END: 173667 ===
 
 -- === ENTRY: 167994 ===
--- generated: 6cd8ce451593
+-- generated: f703a1e0a440
 NS.RegisterNamedMob(167994, {
     name = "Ossified Conscript",
     subtitle = "Maldraxxi skeleton",
@@ -685,7 +672,6 @@ NS.RegisterNamedMob(167994, {
         { "Status", "Killable" },
     },
     summary = [=[Ossified Conscripts are skeletons located in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326835,
@@ -699,7 +685,7 @@ NS.RegisterNamedMob(167994, {
 -- === END: 167994 ===
 
 -- === ENTRY: 164510 ===
--- generated: e9b1696e0cbf
+-- generated: 11173095475e
 NS.RegisterNamedMob(164510, {
     name = "Shambling Arbalest",
     subtitle = "Maldraxxi skeleton",
@@ -713,7 +699,6 @@ NS.RegisterNamedMob(164510, {
         { "Status", "Killable" },
     },
     summary = [=[Shambling Arbalests are Maldraxxi skeletons located in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330532,
@@ -737,7 +722,7 @@ NS.RegisterNamedMob(164510, {
 -- === END: 164510 ===
 
 -- === ENTRY: 162763 ===
--- generated: 3873ab7017e0
+-- generated: 608fbfc6e793
 NS.RegisterNamedMob(162763, {
     name = "Soulforged Bonereaver",
     subtitle = "Boneguard",
@@ -751,7 +736,6 @@ NS.RegisterNamedMob(162763, {
         { "Status", "Killable" },
     },
     summary = [=[Soulforged Bonereavers are boneguards located in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331237,
@@ -772,7 +756,7 @@ NS.RegisterNamedMob(162763, {
 -- === END: 162763 ===
 
 -- === ENTRY: 170838 ===
--- generated: 122aabf9b49c
+-- generated: 3b58440dcd8d
 NS.RegisterNamedMob(170838, {
     name = "Unyielding Contender",
     subtitle = "Maldraxxi gladiator",
@@ -786,7 +770,6 @@ NS.RegisterNamedMob(170838, {
         { "Status", "Killable" },
     },
     summary = [=[Unyielding Contenders are Maldraxxi gladiators located in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -838,7 +821,7 @@ NS.RegisterNamedMob(162329, {
 -- === END: 162329 ===
 
 -- === ENTRY: 169893 ===
--- generated: a7079501b987
+-- generated: 8f931ad2f1cb
 NS.RegisterNamedMob(169893, {
     name = "Nefarious Darkspeaker",
     subtitle = "Lich",
@@ -852,7 +835,6 @@ NS.RegisterNamedMob(169893, {
         { "Status", "Killable" },
     },
     summary = [=[Nefarious Darkspeakers are liches located in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333299,
@@ -878,7 +860,7 @@ NS.RegisterNamedMob(169893, {
 -- === END: 169893 ===
 
 -- === ENTRY: 170850 ===
--- generated: fbb933b070a4
+-- generated: 756fc06d083b
 NS.RegisterNamedMob(170850, {
     name = "Raging Bloodhorn",
     subtitle = "Tauralus",
@@ -892,7 +874,6 @@ NS.RegisterNamedMob(170850, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Bloodhorn is a tauralus located in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333241,
@@ -906,7 +887,7 @@ NS.RegisterNamedMob(170850, {
 -- === END: 170850 ===
 
 -- === ENTRY: 164461 ===
--- generated: a0e5196d7367
+-- generated: 658fcfcfe114
 NS.RegisterNamedMob(164461, {
     name = "Sathel the Accursed",
     subtitle = "Maldraxxi necromancer",
@@ -920,7 +901,6 @@ NS.RegisterNamedMob(164461, {
         { "Status", "Killable" },
     },
     summary = [=[Sathel the Accursed is a boss in the first encounter of the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320300,
@@ -965,7 +945,7 @@ NS.RegisterNamedMob(164461, {
 -- === END: 164461 ===
 
 -- === ENTRY: 164463 ===
--- generated: 85c2fff0e1af
+-- generated: 094385351851
 NS.RegisterNamedMob(164463, {
     name = "Paceran the Virulent",
     subtitle = "Undead",
@@ -979,7 +959,6 @@ NS.RegisterNamedMob(164463, {
         { "Status", "Killable" },
     },
     summary = [=[Paceran the Virulent is a boss in the first encounter of the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320120,
@@ -1017,7 +996,7 @@ NS.RegisterNamedMob(164463, {
 -- === END: 164463 ===
 
 -- === ENTRY: 164464 ===
--- generated: 676597889cdc
+-- generated: 32a10a563518
 NS.RegisterNamedMob(164464, {
     name = "Xira the Underhanded",
     subtitle = "Blood elf",
@@ -1031,7 +1010,6 @@ NS.RegisterNamedMob(164464, {
         { "Status", "Unknown" },
     },
     summary = [=[Xira the Underhanded is a blood elf located in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333540,
@@ -1045,7 +1023,7 @@ NS.RegisterNamedMob(164464, {
 -- === END: 164464 ===
 
 -- === ENTRY: 167534 ===
--- generated: 47f9336a83e2
+-- generated: 9c21b75dc11a
 NS.RegisterNamedMob(167534, {
     name = "Rek the Hardened",
     subtitle = "Maldraxxi gladiator",
@@ -1061,7 +1039,6 @@ NS.RegisterNamedMob(167534, {
     summary = [=[
         Rek the Hardened is a Maldraxxi gladiator located in the Halls of Might in the Theater of Pain. She can be seen battling Advent Nevermore, who she either kills or is slain by on approach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333839,
@@ -1091,7 +1068,7 @@ NS.RegisterNamedMob(167534, {
 -- === END: 167534 ===
 
 -- === ENTRY: 167533 ===
--- generated: 288c8d4f9996
+-- generated: 83d76ecf1fa5
 NS.RegisterNamedMob(167533, {
     name = "Advent Nevermore",
     subtitle = "Maldraxxi gladiator",
@@ -1107,7 +1084,6 @@ NS.RegisterNamedMob(167533, {
     summary = [=[
         Advent Nevermore is a Maldraxxi gladiator located in the Halls of Might in the Theater of Pain. She can be seen battling Rek the Hardened, who she either kills or is slain by on approach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333861,
@@ -1137,7 +1113,7 @@ NS.RegisterNamedMob(167533, {
 -- === END: 167533 ===
 
 -- === ENTRY: 162744 ===
--- generated: 8320105207d3
+-- generated: 14d35012af3f
 NS.RegisterNamedMob(162744, {
     name = "Nekthara the Mangler",
     subtitle = "Maldraxxi gladiator",
@@ -1151,7 +1127,6 @@ NS.RegisterNamedMob(162744, {
         { "Status", "Killable" },
     },
     summary = [=[Nekthara the Mangler is a Maldraxxi gladiator located in the Halls of Might in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331288,
@@ -1186,7 +1161,7 @@ NS.RegisterNamedMob(162744, {
 -- === END: 162744 ===
 
 -- === ENTRY: 169927 ===
--- generated: bbf1f40d54a9
+-- generated: 686da030fcd3
 NS.RegisterNamedMob(169927, {
     name = "Putrid Butcher",
     subtitle = "Maldraxxi abomination",
@@ -1202,7 +1177,6 @@ NS.RegisterNamedMob(169927, {
     summary = [=[
         Putrid Butchers are Maldraxxi abominations located in the Upper Barrow of Carnage in the Theater of Pain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332836,
@@ -1223,7 +1197,7 @@ NS.RegisterNamedMob(169927, {
 -- === END: 169927 ===
 
 -- === ENTRY: 163086 ===
--- generated: be11d5a5a95c
+-- generated: 07421e2851a2
 NS.RegisterNamedMob(163086, {
     name = "Rancid Gasbag",
     subtitle = "Maldraxxi abomination",
@@ -1239,7 +1213,6 @@ NS.RegisterNamedMob(163086, {
     summary = [=[
         Rancid Gasbags are Maldraxxi abominations located in the Upper Barrow of Carnage in the Theater of Pain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345245,
@@ -1258,7 +1231,7 @@ NS.RegisterNamedMob(163086, {
 -- === END: 163086 ===
 
 -- === ENTRY: 169875 ===
--- generated: ff76711383eb
+-- generated: e275214e81ab
 NS.RegisterNamedMob(169875, {
     name = "Shackled Soul (Theater of Pain)",
     subtitle = "Wraith",
@@ -1272,7 +1245,6 @@ NS.RegisterNamedMob(169875, {
         { "Status", "Killable" },
     },
     summary = [=[Shackled Souls are wraiths located in the Altars of Agony in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330810,
@@ -1293,7 +1265,7 @@ NS.RegisterNamedMob(169875, {
 -- === END: 169875 ===
 
 -- === ENTRY: 167998 ===
--- generated: faccb75a492d
+-- generated: e248667c6892
 NS.RegisterNamedMob(167998, {
     name = "Portal Guardian (Theater of Pain)",
     subtitle = "Death elemental",
@@ -1307,7 +1279,6 @@ NS.RegisterNamedMob(167998, {
         { "Status", "Killable" },
     },
     summary = [=[Portal Guardians are death elementals located in the Altars of Agony in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330725,
@@ -1326,7 +1297,7 @@ NS.RegisterNamedMob(167998, {
 -- === END: 167998 ===
 
 -- === ENTRY: 165260 ===
--- generated: e9c5089f163b
+-- generated: cb180c43b28e
 NS.RegisterNamedMob(165260, {
     name = "Oozing Leftovers",
     subtitle = "Abomination leftover",
@@ -1340,7 +1311,6 @@ NS.RegisterNamedMob(165260, {
         { "Status", "Killable" },
     },
     summary = [=[Oozing Leftovers are abomination leftovers located in the Theater of Pain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323107,

@@ -33,7 +33,7 @@ NS.RegisterNamedMob(17401, {
 -- === END: 17401 ===
 
 -- === ENTRY: 17624 ===
--- generated: 2f2ba6672a32
+-- generated: 3c7e5b3659e4
 NS.RegisterNamedMob(17624, {
     name = "Laughing Skull Warden",
     subtitle = "Fel orc · Laughing Skull clan, Fel Horde",
@@ -50,7 +50,6 @@ NS.RegisterNamedMob(17624, {
     summary = [=[
         Laughing Skull Wardens are elite fel orcs that can be found in the Blood Furnace. They are worth +5 (normal) or +15 (heroic) reputation with Thrallmar or Honor Hold. They can see through Stealth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -72,7 +71,7 @@ NS.RegisterNamedMob(17624, {
 -- === END: 17624 ===
 
 -- === ENTRY: 17653 ===
--- generated: a5b7a9082fdb
+-- generated: ed7a608f4c45
 NS.RegisterNamedMob(17653, {
     name = "Shadowmoon Channeler",
     subtitle = "Fel orc · Shadowmoon clan, Illidari",
@@ -87,7 +86,6 @@ NS.RegisterNamedMob(17653, {
         { "Status", "Killable" },
     },
     summary = [=[The Shadowmoon Channelers are five fel orcs that guard Keli'dan the Breaker in the Blood Furnace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30937,
@@ -157,7 +155,7 @@ NS.RegisterNamedMob(17626, {
 -- === END: 17626 ===
 
 -- === ENTRY: 17397 ===
--- generated: 2c15d356bcc3
+-- generated: 854bbe94f0f5
 NS.RegisterNamedMob(17397, {
     name = "Shadowmoon Adept",
     subtitle = "Fel orc · Shadowmoon clan, Fel Horde",
@@ -172,7 +170,6 @@ NS.RegisterNamedMob(17397, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmoon Adepts are fel orcs found in the Blood Furnace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -207,7 +204,7 @@ NS.RegisterNamedMob(17397, {
 -- === END: 17397 ===
 
 -- === ENTRY: 17477 ===
--- generated: bb55b1778c72
+-- generated: 30542caca671
 NS.RegisterNamedMob(17477, {
     name = "Hellfire Imp",
     subtitle = "Fel imp",
@@ -221,7 +218,6 @@ NS.RegisterNamedMob(17477, {
         { "Status", "Killable" },
     },
     summary = [=[Hellfire Imps are fel imps found in the Blood Furnace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16144,
@@ -240,7 +236,7 @@ NS.RegisterNamedMob(17477, {
 -- === END: 17477 ===
 
 -- === ENTRY: 17395 ===
--- generated: 97dc6f65d18f
+-- generated: ba9895bbcfd6
 NS.RegisterNamedMob(17395, {
     name = "Shadowmoon Summoner",
     subtitle = "Orc · Shadowmoon clan, Fel Horde, Illidari",
@@ -259,7 +255,6 @@ NS.RegisterNamedMob(17395, {
 
         Killing them grants 5 reputation with Thrallmar or Honor Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17290,
@@ -306,7 +301,7 @@ NS.RegisterNamedMob(17395, {
 -- === END: 17395 ===
 
 -- === ENTRY: 19016 ===
--- generated: 7abb06955485
+-- generated: b8b7f648506c
 NS.RegisterNamedMob(19016, {
     name = "Hellfire Familiar",
     subtitle = "Fel imp",
@@ -320,7 +315,6 @@ NS.RegisterNamedMob(19016, {
         { "Status", "Killable" },
     },
     summary = [=[Hellfire Familiars are fel imps found in the Blood Furnace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13341,
@@ -339,7 +333,7 @@ NS.RegisterNamedMob(19016, {
 -- === END: 19016 ===
 
 -- === ENTRY: 17381 ===
--- generated: 44aaed4bdb11
+-- generated: 73973f392f09
 NS.RegisterNamedMob(17381, {
     name = "The Maker",
     subtitle = "Mo'arg",
@@ -355,7 +349,6 @@ NS.RegisterNamedMob(17381, {
     summary = [=[
         The Maker is the first boss of the Blood Furnace in Hellfire Citadel. The Maker is a fairly simple encounter; most groups of level 60ish characters should have no troubles with him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Domination",
@@ -566,7 +559,7 @@ NS.RegisterNamedMob(17380, {
 -- === END: 17380 ===
 
 -- === ENTRY: 17429 ===
--- generated: 8b8cebcf2cac
+-- generated: df28839d4249
 NS.RegisterNamedMob(17429, {
     name = "Fel Orc Neophyte",
     subtitle = "Fel orc · Fel Horde",
@@ -581,7 +574,6 @@ NS.RegisterNamedMob(17429, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Orc Neophyte is a fel orc located in the Blood Furnace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -604,7 +596,7 @@ NS.RegisterNamedMob(17429, {
 -- === END: 17429 ===
 
 -- === ENTRY: 17414 ===
--- generated: b872f8bccdda
+-- generated: fa6896d4154a
 NS.RegisterNamedMob(17414, {
     name = "Shadowmoon Technician",
     subtitle = "Fel orc · Shadowmoon clan, Fel Horde",
@@ -621,7 +613,6 @@ NS.RegisterNamedMob(17414, {
     summary = [=[
         Shadowmoon Technicians are fel orcs found in the Blood Furnace wing of Hellfire Citadel who drop Proximity Mines and sticks of dynamite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6726,
@@ -679,7 +670,7 @@ NS.RegisterNamedMob(17414, {
 -- === END: 17414 ===
 
 -- === ENTRY: 17399 ===
--- generated: 26e9b3d9ecf3
+-- generated: 213edaca4ce8
 NS.RegisterNamedMob(17399, {
     name = "Seductress",
     subtitle = "Sayaad",
@@ -693,7 +684,6 @@ NS.RegisterNamedMob(17399, {
         { "Status", "Killable" },
     },
     summary = [=[Seductresses are sayaad summoned by Shadowmoon Summoners in the Blood Furnace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32202,
@@ -712,7 +702,7 @@ NS.RegisterNamedMob(17399, {
 -- === END: 17399 ===
 
 -- === ENTRY: 17370 ===
--- generated: 8ad850e78b8a
+-- generated: 0899bd062e39
 NS.RegisterNamedMob(17370, {
     name = "Laughing Skull Enforcer",
     subtitle = "Fel orc · Laughing Skull clan, Fel Horde",
@@ -729,7 +719,6 @@ NS.RegisterNamedMob(17370, {
     summary = [=[
         Laughing Skull Enforcers are a 61 elite fel orcs that can be found in the Blood Furnace. Killing them will award +5 Honor Hold or Thrallmar reputation or +15 in Heroic mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15655,
@@ -764,7 +753,7 @@ NS.RegisterNamedMob(17370, {
 -- === END: 17370 ===
 
 -- === ENTRY: 18894 ===
--- generated: e880695f13f5
+-- generated: 1380de027df8
 NS.RegisterNamedMob(18894, {
     name = "Felguard Brute",
     subtitle = "Felguard",
@@ -778,7 +767,6 @@ NS.RegisterNamedMob(18894, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Brute are felguard located in the Blood Furnace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15615,
@@ -797,7 +785,7 @@ NS.RegisterNamedMob(18894, {
 -- === END: 18894 ===
 
 -- === ENTRY: 17398 ===
--- generated: b7c21669e257
+-- generated: 7b4d5240c14c
 NS.RegisterNamedMob(17398, {
     name = "Nascent Fel Orc",
     subtitle = "Fel orc · Fel Horde, Illidari",
@@ -812,7 +800,6 @@ NS.RegisterNamedMob(17398, {
         { "Status", "Killable" },
     },
     summary = [=[Nascent Fel Orcs are fel orcs found in the Blood Furnace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22427,
@@ -851,7 +838,7 @@ NS.RegisterNamedMob(17398, {
 -- === END: 17398 ===
 
 -- === ENTRY: 17400 ===
--- generated: 7d34da5b8cb0
+-- generated: 479f0f0c2296
 NS.RegisterNamedMob(17400, {
     name = "Felguard Annihilator",
     subtitle = "Felguard",
@@ -865,7 +852,6 @@ NS.RegisterNamedMob(17400, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Annihilator are felguard in the Blood Furnace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58747,
@@ -897,7 +883,7 @@ NS.RegisterNamedMob(17400, {
 -- === END: 17400 ===
 
 -- === ENTRY: 17371 ===
--- generated: 897143dec9dd
+-- generated: cfe4f44ce112
 NS.RegisterNamedMob(17371, {
     name = "Shadowmoon Warlock",
     subtitle = "Fel orc · Shadowmoon clan, Fel Horde",
@@ -916,7 +902,6 @@ NS.RegisterNamedMob(17371, {
 
         They are worth 5 reputation with Thrallmar or Honor Hold, or 15 reputation on Heroic Mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12739,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 164562 ===
--- generated: 8f414cce2763
+-- generated: 6daceb2011b2
 NS.RegisterNamedMob(164562, {
     name = "Depraved Houndmaster",
     subtitle = "Venthyr",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(164562, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Houndmasters are venthyr located in the Halls of Atonement.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326450,
@@ -44,7 +43,7 @@ NS.RegisterNamedMob(164562, {
 -- === END: 164562 ===
 
 -- === ENTRY: 167876 ===
--- generated: 2388b23fe527
+-- generated: b7100ce528aa
 NS.RegisterNamedMob(167876, {
     name = "Inquisitor Sigar",
     subtitle = "Venthyr",
@@ -58,7 +57,6 @@ NS.RegisterNamedMob(167876, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Sigar is a venthyr located in the Halls of Atonement.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326891,
@@ -102,7 +100,7 @@ NS.RegisterNamedMob(167876, {
 -- === END: 167876 ===
 
 -- === ENTRY: 167611 ===
--- generated: 1d5f912365a2
+-- generated: 0be32485278f
 NS.RegisterNamedMob(167611, {
     name = "Stoneborn Eviscerator (Halls of Atonement)",
     subtitle = "Stoneborn",
@@ -116,7 +114,6 @@ NS.RegisterNamedMob(167611, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneborn Eviscerators are stoneborn located in the Halls of Atonement.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326642,
@@ -151,7 +148,7 @@ NS.RegisterNamedMob(167611, {
 -- === END: 167611 ===
 
 -- === ENTRY: 179446 ===
--- generated: d4407675c95f
+-- generated: 2e9157d3f2fe
 NS.RegisterNamedMob(179446, {
     name = "Incinerator Arkolath",
     subtitle = "Maw caster",
@@ -166,7 +163,6 @@ NS.RegisterNamedMob(179446, {
     summary = [=[
         Incinerator Arkolath is one of the four Mawsworn servants who appear in Mythic+ dungeons with the Tormented affix. If this servant is left alive during a run, the dungeon's final boss will gain Soulforge Flames.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355707,
@@ -246,7 +242,7 @@ NS.RegisterNamedMob(165410, {
 -- === END: 165410 ===
 
 -- === ENTRY: 179892 ===
--- generated: 2081cc9e87c5
+-- generated: 20836c788a87
 NS.RegisterNamedMob(179892, {
     name = "Oros Coldheart",
     subtitle = "Maw caster",
@@ -261,7 +257,6 @@ NS.RegisterNamedMob(179892, {
     summary = [=[
         Oros Coldheart is one of the four Mawsworn servants who appear in Mythic+ dungeons with the Tormented affix. If this servant is left alive during a run, the dungeon's final boss will gain Chilling Presence.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355710,
@@ -303,7 +298,7 @@ NS.RegisterNamedMob(179892, {
 -- === END: 179892 ===
 
 -- === ENTRY: 164557 ===
--- generated: 50d91ae18c8d
+-- generated: b39f30a5ae01
 NS.RegisterNamedMob(164557, {
     name = "Shard of Halkias",
     subtitle = "Sinstone golem",
@@ -319,7 +314,6 @@ NS.RegisterNamedMob(164557, {
     summary = [=[
         Shards of Halkias are sinstone golems located in the Halls of Atonement. They each carry a part of the anima of Halkias. Once all are defeated, the sin-stained goliath can be fought.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325509,
@@ -347,7 +341,7 @@ NS.RegisterNamedMob(164557, {
 -- === END: 164557 ===
 
 -- === ENTRY: 165529 ===
--- generated: b9be1787dad7
+-- generated: 80c6c3bb8c2f
 NS.RegisterNamedMob(165529, {
     name = "Depraved Collector",
     subtitle = "Venthyr",
@@ -361,7 +355,6 @@ NS.RegisterNamedMob(165529, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Collectors are venthyr located in the Halls of Atonement dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325700,
@@ -399,7 +392,7 @@ NS.RegisterNamedMob(165529, {
 -- === END: 165529 ===
 
 -- === ENTRY: 179891 ===
--- generated: 9373cad23c97
+-- generated: 4df440f9ab18
 NS.RegisterNamedMob(179891, {
     name = "Soggodon the Breaker",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -415,7 +408,6 @@ NS.RegisterNamedMob(179891, {
     summary = [=[
         Soggodon the Breaker is one of the four Mawsworn servants who appear in Mythic+ dungeons with the Tormented affix. If this servant is left alive during a run, the dungeon's final boss will gain Intimidation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355716,
@@ -524,7 +516,7 @@ NS.RegisterNamedMob(164218, {
 -- === END: 164218 ===
 
 -- === ENTRY: 165414 ===
--- generated: d7e4f5e63457
+-- generated: ed7a1d812541
 NS.RegisterNamedMob(165414, {
     name = "Depraved Obliterator",
     subtitle = "Venthyr",
@@ -538,7 +530,6 @@ NS.RegisterNamedMob(165414, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Obliterators are venthyr located in the Halls of Atonement.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325872,
@@ -665,7 +656,7 @@ NS.RegisterNamedMob(156827, {
 -- === END: 156827 ===
 
 -- === ENTRY: 165515 ===
--- generated: 2043d4a2acb4
+-- generated: 80890ca445ac
 NS.RegisterNamedMob(165515, {
     name = "Depraved Darkblade",
     subtitle = "Venthyr",
@@ -680,7 +671,6 @@ NS.RegisterNamedMob(165515, {
         { "Status", "Killable" },
     },
     summary = [=[Depraved Darkblades are venthyr located in the Halls of Atonement.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325523,
@@ -718,7 +708,7 @@ NS.RegisterNamedMob(165515, {
 -- === END: 165515 ===
 
 -- === ENTRY: 165913 ===
--- generated: 397eed33338d
+-- generated: 95cb999b0df3
 NS.RegisterNamedMob(165913, {
     name = "Ghastly Parishioner",
     subtitle = "Wraith",
@@ -732,7 +722,6 @@ NS.RegisterNamedMob(165913, {
         { "Status", "Killable" },
     },
     summary = [=[Ghastly Parishioners are wraiths summoned by High Adjudicator Aleez in the Halls of Atonement.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323650,
@@ -773,7 +762,7 @@ NS.RegisterNamedMob(167806, {
 -- === END: 167806 ===
 
 -- === ENTRY: 174175 ===
--- generated: ed235d5a60b2
+-- generated: f6742de4479e
 NS.RegisterNamedMob(174175, {
     name = "Loyal Stoneborn",
     subtitle = "Stoneborn",
@@ -789,7 +778,6 @@ NS.RegisterNamedMob(174175, {
     summary = [=[
         Loyal Stoneborn are stoneborn found in the Halls of Atonement dungeon. Players of the Venthyr Covenant can charm these using an Extra Action Button, causing them to fight with the party. They will then fly off after 45 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342021,
@@ -817,7 +805,7 @@ NS.RegisterNamedMob(174175, {
 -- === END: 174175 ===
 
 -- === ENTRY: 167612 ===
--- generated: c3161f341fae
+-- generated: d7fd8831e8d7
 NS.RegisterNamedMob(167612, {
     name = "Stoneborn Reaver",
     subtitle = "Stoneborn",
@@ -831,7 +819,6 @@ NS.RegisterNamedMob(167612, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneborn Reavers are stoneborn found in the Halls of Atonement dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1235766,
@@ -868,7 +855,7 @@ NS.RegisterNamedMob(167612, {
 -- === END: 167612 ===
 
 -- === ENTRY: 167607 ===
--- generated: 47c02bd15cb4
+-- generated: 853feb9c4fa9
 NS.RegisterNamedMob(167607, {
     name = "Stoneborn Slasher",
     subtitle = "Stoneborn",
@@ -882,7 +869,6 @@ NS.RegisterNamedMob(167607, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneborn Slashers are stoneborn found in the Halls of Atonement dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1235326,
@@ -918,7 +904,7 @@ NS.RegisterNamedMob(167607, {
 -- === END: 167607 ===
 
 -- === ENTRY: 164563 ===
--- generated: 0159e53f1742
+-- generated: 94195e0f480d
 NS.RegisterNamedMob(164563, {
     name = "Vicious Gargon",
     subtitle = "Gargon",
@@ -932,7 +918,6 @@ NS.RegisterNamedMob(164563, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Gargon are gargon located in the Halls of Atonement.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329321,
@@ -953,7 +938,7 @@ NS.RegisterNamedMob(164563, {
 -- === END: 164563 ===
 
 -- === ENTRY: 165415 ===
--- generated: 72a5df17435b
+-- generated: 3668a214ff1f
 NS.RegisterNamedMob(165415, {
     name = "Toiling Groundskeeper",
     subtitle = "Dredger",
@@ -967,7 +952,6 @@ NS.RegisterNamedMob(165415, {
         { "Status", "Killable" },
     },
     summary = [=[Toiling Groundskeepers are dredgers located in the Halls of Atonement.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338004,
@@ -986,7 +970,7 @@ NS.RegisterNamedMob(165415, {
 -- === END: 165415 ===
 
 -- === ENTRY: 179890 ===
--- generated: 8a115ca0934a
+-- generated: 6965c4013a93
 NS.RegisterNamedMob(179890, {
     name = "Executioner Varruth",
     subtitle = "Maw guard",
@@ -1001,7 +985,6 @@ NS.RegisterNamedMob(179890, {
     summary = [=[
         Executioner Varruth is one of the four Mawsworn servants who appear in Mythic+ dungeons with the Tormented affix. If this servant is left alive during a run, the dungeon's final boss will gain Thanatophobia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355712,
@@ -1041,7 +1024,7 @@ NS.RegisterNamedMob(179890, {
 -- === END: 179890 ===
 
 -- === ENTRY: 164363 ===
--- generated: aef0ceff9600
+-- generated: 8e4fbb8734cc
 NS.RegisterNamedMob(164363, {
     name = "Undying Stonefiend",
     subtitle = "Stone fiend",
@@ -1055,7 +1038,6 @@ NS.RegisterNamedMob(164363, {
         { "Status", "Killable" },
     },
     summary = [=[Undying Stonefiends are stone fiends summoned by Echelon in the Halls of Atonement.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319724,
@@ -1081,7 +1063,7 @@ NS.RegisterNamedMob(164363, {
 -- === END: 164363 ===
 
 -- === ENTRY: 167610 ===
--- generated: 668bf328f4e5
+-- generated: 981400064f1a
 NS.RegisterNamedMob(167610, {
     name = "Stonefiend Anklebiter",
     subtitle = "Stone fiend",
@@ -1095,7 +1077,6 @@ NS.RegisterNamedMob(167610, {
         { "Status", "Killable" },
     },
     summary = [=[Stonefiend Anklebiters are stone fiends found in the Halls of Atonement dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1235245,

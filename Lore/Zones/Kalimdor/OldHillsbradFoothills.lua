@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 17815 ===
--- generated: 3e97a3e1a89c
+-- generated: f455e04d3804
 NS.RegisterNamedMob(17815, {
     name = "Lordaeron Sentry",
     subtitle = "Human · Lordaeron army, Kingdom of Lordaeron",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(17815, {
         { "Location", "Old Hillsbrad Foothills" },
     },
     summary = [=[Lordaeron Sentries are humans located in Old Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16100,
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(17815, {
 -- === END: 17815 ===
 
 -- === ENTRY: 18170 ===
--- generated: bfa4366267cf
+-- generated: 181d64b771fe
 NS.RegisterNamedMob(18170, {
     name = "Infinite Slayer",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -49,7 +48,6 @@ NS.RegisterNamedMob(18170, {
     summary = [=[
         Infinite Slayers are infinite dragonspawn found in Old Hillsbrad Foothills. They spawn during the Epoch Hunter encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16856,
@@ -73,7 +71,7 @@ NS.RegisterNamedMob(18170, {
 -- === END: 18170 ===
 
 -- === ENTRY: 17819 ===
--- generated: 45255bad7d7e
+-- generated: b0c3a01d31fa
 NS.RegisterNamedMob(17819, {
     name = "Durnholde Sentry",
     subtitle = "Human · Durnholde military, Lordaeron army, Kingdom of Lordaeron",
@@ -89,7 +87,6 @@ NS.RegisterNamedMob(17819, {
     summary = [=[
         Durnholde Sentries guard the orcs in Durnholde Keep in Old Hillsbrad Foothills. They are often found in pairs or accompanied by a Durnholde Tracking Hound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -194,7 +191,7 @@ NS.RegisterNamedMob(18171, {
 -- === END: 18171 ===
 
 -- === ENTRY: 17833 ===
--- generated: 974dc195fe8f
+-- generated: 44e7b0493632
 NS.RegisterNamedMob(17833, {
     name = "Durnholde Warden",
     subtitle = "Human · Durnholde military, Lordaeron army, Kingdom of Lordaeron",
@@ -209,7 +206,6 @@ NS.RegisterNamedMob(17833, {
         { "Status", "Killable" },
     },
     summary = [=[Durnholde Wardens are humans located in Old Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heal",
@@ -251,7 +247,7 @@ NS.RegisterNamedMob(17833, {
 -- === END: 17833 ===
 
 -- === ENTRY: 18172 ===
--- generated: 9f1855688492
+-- generated: 36ad4d453038
 NS.RegisterNamedMob(18172, {
     name = "Infinite Saboteur",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -268,7 +264,6 @@ NS.RegisterNamedMob(18172, {
     summary = [=[
         Infinite Saboteurs are infinite dragonspawn found in Old Hillsbrad Foothills. They spawn during the Epoch Hunter encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -300,7 +295,7 @@ NS.RegisterNamedMob(18172, {
 -- === END: 18172 ===
 
 -- === ENTRY: 17848 ===
--- generated: d8796bcecde7
+-- generated: 1b385bfe64d5
 NS.RegisterNamedMob(17848, {
     name = "Lieutenant Drake",
     subtitle = "Human · Durnholde military, Lordaeron army, Kingdom of Lordaeron",
@@ -317,7 +312,6 @@ NS.RegisterNamedMob(17848, {
     summary = [=[
         Lieutenant Drake is the first mini-boss of Escape from Durnholde in Caverns of Time. He appears after you have put bombs in all of the barrels inside the internment lodges inside Durnholde Keep. He is a warrior-type mob with several abilities including Whirlwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Whirlwind",
@@ -397,7 +391,7 @@ NS.RegisterNamedMob(17848, {
 -- === END: 17848 ===
 
 -- === ENTRY: 18096 ===
--- generated: c8db6c1ec3c7
+-- generated: 1553ad8a2395
 NS.RegisterNamedMob(18096, {
     name = "Epoch Hunter",
     subtitle = "Infinite drake · Infinite dragonflight",
@@ -418,7 +412,6 @@ NS.RegisterNamedMob(18096, {
 
         Thanks to the efforts of several mortals and the guidance of the bronze dragons Andormu and Erozion, Epoch Hunter was defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80380,
@@ -520,7 +513,7 @@ NS.RegisterNamedMob(18096, {
 -- === END: 18096 ===
 
 -- === ENTRY: 17862 ===
--- generated: 4bb29039ec1a
+-- generated: afc823909fec
 NS.RegisterNamedMob(17862, {
     name = "Captain Skarloc",
     subtitle = "Human · Durnholde military, Lordaeron army, Kingdom of Lordaeron, Silver Hand, Alliance of Lordaeron",
@@ -539,7 +532,6 @@ NS.RegisterNamedMob(17862, {
 
         He appears when you've escorted Thrall through the front gate of Durnholde Keep. He rides up to Thrall, talks to him, and then starts attacking.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hammer of Justice",
@@ -650,7 +642,7 @@ NS.RegisterNamedMob(17862, {
 -- === END: 17862 ===
 
 -- === ENTRY: 28132 ===
--- generated: ef1d7b5b1627
+-- generated: e5b5f44756d2
 NS.RegisterNamedMob(28132, {
     name = "Don Carlos (tactics)",
     subtitle = "Human",
@@ -667,7 +659,6 @@ NS.RegisterNamedMob(28132, {
     summary = [=[
         Don Carlos is found riding his horse along the roads of Old Hillsbrad Foothills alongside his pet Guerrero. According to his older self, he was never defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12024,
@@ -745,7 +736,7 @@ NS.RegisterNamedMob(17846, {
 -- === END: 17846 ===
 
 -- === ENTRY: 17840 ===
--- generated: 5f80442ad11e
+-- generated: 7a76bb3e14f6
 NS.RegisterNamedMob(17840, {
     name = "Durnholde Tracking Hound",
     subtitle = "Mastiff · Durnholde military",
@@ -760,7 +751,6 @@ NS.RegisterNamedMob(17840, {
         { "Status", "Killable" },
     },
     summary = [=[Durnholde Tracking Hound are mastiffs found in Durnholde in Old Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -774,7 +764,7 @@ NS.RegisterNamedMob(17840, {
 -- === END: 17840 ===
 
 -- === ENTRY: 28163 ===
--- generated: 0d334cc9e9af
+-- generated: 522ddb4c8371
 NS.RegisterNamedMob(28163, {
     name = "Guerrero",
     subtitle = "Coyote",
@@ -788,7 +778,6 @@ NS.RegisterNamedMob(28163, {
         { "Status", "Killable" },
     },
     summary = [=[Guerrero is a coyote found traveling with its master, Don Carlos, in Old Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50739,
@@ -802,7 +791,7 @@ NS.RegisterNamedMob(28163, {
 -- === END: 28163 ===
 
 -- === ENTRY: 17814 ===
--- generated: 6c331703f6e6
+-- generated: e44ae30b2424
 NS.RegisterNamedMob(17814, {
     name = "Lordaeron Watchman",
     subtitle = "Human · Lordaeron army, Kingdom of Lordaeron",
@@ -821,7 +810,6 @@ NS.RegisterNamedMob(17814, {
 
         It is interesting to note that they share their uniform with the Hillsbrad Sentries of the modern Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12169,
@@ -847,7 +835,7 @@ NS.RegisterNamedMob(17814, {
 -- === END: 17814 ===
 
 -- === ENTRY: 17860 ===
--- generated: 5a403ad6dd0d
+-- generated: 94093a6d3d2e
 NS.RegisterNamedMob(17860, {
     name = "Durnholde Veteran",
     subtitle = "Human · Durnholde military, Lordaeron army, Kingdom of Lordaeron",
@@ -861,7 +849,6 @@ NS.RegisterNamedMob(17860, {
         { "Location", "Old Hillsbrad Foothills" },
     },
     summary = [=[Durnholde Veterans are humans located in Old Hillsbrad Foothills.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Kidney Shot",
@@ -933,7 +920,7 @@ NS.RegisterNamedMob(17820, {
 -- === END: 17820 ===
 
 -- === ENTRY: 235095 ===
--- generated: 365eede056cf
+-- generated: f51447b4665e
 NS.RegisterNamedMob(235095, {
     name = "Dreaming Festive Reindeer",
     subtitle = "Reindeer",
@@ -961,7 +948,6 @@ NS.RegisterNamedMob(235095, {
 
         Alternatively, one can transmog into the original Winter Garb or use and grab the cosmetic buff from the Disposable Winter Veil Suits toy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1214142,

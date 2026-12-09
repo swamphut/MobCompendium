@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 258877 ===
--- generated: 1b06a3e7624e
+-- generated: 184ca23a2ec2
 NS.RegisterNamedMob(258877, {
     name = "Nalorakk (Den of Nalorakk tactics)",
     subtitle = "Loa",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(258877, {
         { "Status", "Killable" },
     },
     summary = [=[Nalorakk is a boss in Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1243002,
@@ -163,7 +162,7 @@ NS.RegisterNamedMob(258877, {
 -- === END: 258877 ===
 
 -- === ENTRY: 248710 ===
--- generated: 831f89f86878
+-- generated: 57cf98c96b11
 NS.RegisterNamedMob(248710, {
     name = "The Hoardmonger",
     subtitle = "Furbolg",
@@ -177,7 +176,6 @@ NS.RegisterNamedMob(248710, {
         { "Status", "Killable" },
     },
     summary = [=[The Hoardmonger is a boss in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1235072,
@@ -305,7 +303,7 @@ NS.RegisterNamedMob(248710, {
 -- === END: 248710 ===
 
 -- === ENTRY: 244100 ===
--- generated: f32bee275ad8
+-- generated: ca0547f9ea96
 NS.RegisterNamedMob(244100, {
     name = "Sentinel of Winter",
     subtitle = "Furbolg",
@@ -319,7 +317,6 @@ NS.RegisterNamedMob(244100, {
         { "Status", "Killable" },
     },
     summary = [=[Sentinel of Winter is a boss in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1235783,
@@ -431,7 +428,7 @@ NS.RegisterNamedMob(244100, {
 -- === END: 244100 ===
 
 -- === ENTRY: 245148 ===
--- generated: a108ec2726eb
+-- generated: b8117928b9fe
 NS.RegisterNamedMob(245148, {
     name = "Grizzled Warbringer",
     subtitle = "Named Creature",
@@ -448,7 +445,6 @@ NS.RegisterNamedMob(245148, {
 
         They may be surviving veteran Amani'shi Warbringers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1247030,
@@ -471,7 +467,7 @@ NS.RegisterNamedMob(245148, {
 -- === END: 245148 ===
 
 -- === ENTRY: 241816 ===
--- generated: 4089f2f6c27f
+-- generated: 6f75dda7cf8f
 NS.RegisterNamedMob(241816, {
     name = "Keen-Eyed Screecher",
     subtitle = "Eagle",
@@ -486,7 +482,6 @@ NS.RegisterNamedMob(241816, {
         { "Status", "Killable" },
     },
     summary = [=[Keen-Eyed Screechers are eagles located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238392,
@@ -512,7 +507,7 @@ NS.RegisterNamedMob(241816, {
 -- === END: 241816 ===
 
 -- === ENTRY: 245855 ===
--- generated: b0d885d6e31d
+-- generated: b9ff8b2b45e3
 NS.RegisterNamedMob(245855, {
     name = "Spirit of Hunger",
     subtitle = "Forest troll",
@@ -526,7 +521,6 @@ NS.RegisterNamedMob(245855, {
         { "Status", "Killable" },
     },
     summary = [=[Spirit of Hungers are forest troll ghosts located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238687,
@@ -549,7 +543,7 @@ NS.RegisterNamedMob(245855, {
 -- === END: 245855 ===
 
 -- === ENTRY: 241808 ===
--- generated: 99dfa10c66b2
+-- generated: b46b80b80255
 NS.RegisterNamedMob(241808, {
     name = "Territorial Matriarch",
     subtitle = "Bear",
@@ -563,7 +557,6 @@ NS.RegisterNamedMob(241808, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Matriarchs are bears located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1237888,
@@ -591,7 +584,7 @@ NS.RegisterNamedMob(241808, {
 -- === END: 241808 ===
 
 -- === ENTRY: 241809 ===
--- generated: 15e26327edd3
+-- generated: 9928851691ed
 NS.RegisterNamedMob(241809, {
     name = "Curious Yearling",
     subtitle = "Bear",
@@ -605,7 +598,6 @@ NS.RegisterNamedMob(241809, {
         { "Status", "Killable" },
     },
     summary = [=[Curious Yearlings are bears located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238053,
@@ -621,7 +613,7 @@ NS.RegisterNamedMob(241809, {
 -- === END: 241809 ===
 
 -- === ENTRY: 241814 ===
--- generated: f08484a0c4b5
+-- generated: dcb11bdddac5
 NS.RegisterNamedMob(241814, {
     name = "Earthwhisper Tender",
     subtitle = "Furbolg",
@@ -635,7 +627,6 @@ NS.RegisterNamedMob(241814, {
         { "Status", "Killable" },
     },
     summary = [=[Earthwhisper Tenders are furbolg located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1241214,
@@ -654,7 +645,7 @@ NS.RegisterNamedMob(241814, {
 -- === END: 241814 ===
 
 -- === ENTRY: 250478 ===
--- generated: 5184b778407e
+-- generated: 84b2587c8d2f
 NS.RegisterNamedMob(250478, {
     name = "The Looming Tempest",
     subtitle = "Air elemental",
@@ -668,7 +659,6 @@ NS.RegisterNamedMob(250478, {
         { "Status", "Killable" },
     },
     summary = [=[The Looming Tempest is an air elemental located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251696,
@@ -698,7 +688,7 @@ NS.RegisterNamedMob(250478, {
 -- === END: 250478 ===
 
 -- === ENTRY: 241911 ===
--- generated: 9e8a47c734e7
+-- generated: 93654343295e
 NS.RegisterNamedMob(241911, {
     name = "Terra Rumbler",
     subtitle = "Unbound earth elemental",
@@ -712,7 +702,6 @@ NS.RegisterNamedMob(241911, {
         { "Status", "Killable" },
     },
     summary = [=[Terra Rumblers are unbound earth elementals located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1253037,
@@ -726,7 +715,7 @@ NS.RegisterNamedMob(241911, {
 -- === END: 241911 ===
 
 -- === ENTRY: 241874 ===
--- generated: a1ad44922b0d
+-- generated: 7c6b679237df
 NS.RegisterNamedMob(241874, {
     name = "Frostfang (Den of Nalorakk)",
     subtitle = "Wolf",
@@ -740,7 +729,6 @@ NS.RegisterNamedMob(241874, {
         { "Status", "Killable" },
     },
     summary = [=[Frostfangs are wolves located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1241226,
@@ -761,7 +749,7 @@ NS.RegisterNamedMob(241874, {
 -- === END: 241874 ===
 
 -- === ENTRY: 241876 ===
--- generated: bb342f625b19
+-- generated: 1bd625f7e7cc
 NS.RegisterNamedMob(241876, {
     name = "Glacial Revenant",
     subtitle = "Ice elemental",
@@ -775,7 +763,6 @@ NS.RegisterNamedMob(241876, {
         { "Status", "Killable" },
     },
     summary = [=[Glacial Revenants are ice elementals located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239860,
@@ -798,7 +785,7 @@ NS.RegisterNamedMob(241876, {
 -- === END: 241876 ===
 
 -- === ENTRY: 241872 ===
--- generated: 7d2e3e9a8c4f
+-- generated: 7916bcd35803
 NS.RegisterNamedMob(241872, {
     name = "Frigid Mauler",
     subtitle = "Ice bear",
@@ -812,7 +799,6 @@ NS.RegisterNamedMob(241872, {
         { "Status", "Killable" },
     },
     summary = [=[Earthwhisper Tenders are ice bears located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239874,
@@ -828,7 +814,7 @@ NS.RegisterNamedMob(241872, {
 -- === END: 241872 ===
 
 -- === ENTRY: 241869 ===
--- generated: 2698145c8c70
+-- generated: a5626037d27b
 NS.RegisterNamedMob(241869, {
     name = "Avatar of Determination",
     subtitle = "Bear",
@@ -842,7 +828,6 @@ NS.RegisterNamedMob(241869, {
         { "Status", "Killable" },
     },
     summary = [=[Avatars of Determination are bears located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1241463,
@@ -872,7 +857,7 @@ NS.RegisterNamedMob(241869, {
 -- === END: 241869 ===
 
 -- === ENTRY: 245143 ===
--- generated: d93ae61324f2
+-- generated: c66db5f6ffcd
 NS.RegisterNamedMob(245143, {
     name = "Ruthless Totemcaller",
     subtitle = "Forest troll",
@@ -887,7 +872,6 @@ NS.RegisterNamedMob(245143, {
         { "Status", "Killable" },
     },
     summary = [=[Ruthless Totemcallers are forest trolls located in the Heart of Rage in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1246820,
@@ -901,7 +885,7 @@ NS.RegisterNamedMob(245143, {
 -- === END: 245143 ===
 
 -- === ENTRY: 245139 ===
--- generated: 79c5e4c62ace
+-- generated: f3378ecb1a69
 NS.RegisterNamedMob(245139, {
     name = "Stormbound Mystic",
     subtitle = "Forest troll",
@@ -916,7 +900,6 @@ NS.RegisterNamedMob(245139, {
         { "Status", "Killable" },
     },
     summary = [=[Stormbound Mystics are forest trolls located in the Heart of Rage in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1246687,
@@ -935,7 +918,7 @@ NS.RegisterNamedMob(245139, {
 -- === END: 245139 ===
 
 -- === ENTRY: 245145 ===
--- generated: bdd83791d134
+-- generated: e702bc609d51
 NS.RegisterNamedMob(245145, {
     name = "Bonded Beasttamer",
     subtitle = "Forest troll",
@@ -950,7 +933,6 @@ NS.RegisterNamedMob(245145, {
         { "Status", "Killable" },
     },
     summary = [=[Bonded Beasttamers are forest trolls located in the Heart of Rage in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1246865,
@@ -979,7 +961,7 @@ NS.RegisterNamedMob(245145, {
 -- === END: 245145 ===
 
 -- === ENTRY: 245190 ===
--- generated: a3b66325e8a2
+-- generated: 3b1441627572
 NS.RegisterNamedMob(245190, {
     name = "Loyal Saberfang",
     subtitle = "Lynx",
@@ -993,7 +975,6 @@ NS.RegisterNamedMob(245190, {
         { "Status", "Killable" },
     },
     summary = [=[Loyal Saberfangs are lynxes located in the Heart of Rage in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1246882,
@@ -1027,7 +1008,7 @@ NS.RegisterNamedMob(244759, {
 -- === END: 244759 ===
 
 -- === ENTRY: 241813 ===
--- generated: 1be287ae97c1
+-- generated: 3cb89fcdb3c8
 NS.RegisterNamedMob(241813, {
     name = "Thornclaw Gatherer",
     subtitle = "Furbolg",
@@ -1041,7 +1022,6 @@ NS.RegisterNamedMob(241813, {
         { "Status", "Killable" },
     },
     summary = [=[Thornclaw Gatherers are furbolg located in the Den of Nalorakk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1238247,

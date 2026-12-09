@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 146634 ===
--- generated: 1950ac448775
+-- generated: a626395282bd
 NS.RegisterNamedMob(146634, {
     name = "Deathguard Elite (Swamp of Sorrows)",
     subtitle = "Forsaken · Deathguard, Forsaken kingdom",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(146634, {
     summary = [=[
         Deathguard Elites are Forsaken located at the Misty Reed Farm in the Swamp of Sorrows. A number of these troops followed Dark Ranger Lyana to kill Varok Saurfang under orders from Warchief Sylvanas Windrunner, though the High Warlord was defended zealously by Zekhan and Horde champions. Ultimately, Lyana and her troops were slain in the encounter, though their presence helped to further estrange relations between those loyal to the Horde and Windrunner, who had turned her back on the Horde and worked only to achieve her own ends.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188625,
@@ -96,7 +95,7 @@ NS.RegisterNamedMob(45934, {
 -- === END: 45934 ===
 
 -- === ENTRY: 46365 ===
--- generated: 6403d091f86a
+-- generated: 57cf9759c982
 NS.RegisterNamedMob(46365, {
     name = "Enthralled Gilblin",
     subtitle = "Gilgoblin",
@@ -110,7 +109,6 @@ NS.RegisterNamedMob(46365, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Gilblins are gilgoblins found in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86695,
@@ -124,7 +122,7 @@ NS.RegisterNamedMob(46365, {
 -- === END: 46365 ===
 
 -- === ENTRY: 14446 ===
--- generated: ea7483c4d20a
+-- generated: 7c9dce196779
 NS.RegisterNamedMob(14446, {
     name = "Fingat",
     subtitle = "Murloc",
@@ -140,7 +138,6 @@ NS.RegisterNamedMob(14446, {
     summary = [=[
         Fingat is a rare mob murloc found in the Swamp of Sorrows. This murloc is much smaller than the others, about half the size.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -163,7 +160,7 @@ NS.RegisterNamedMob(14446, {
 -- === END: 14446 ===
 
 -- === ENTRY: 14447 ===
--- generated: c18dc8754358
+-- generated: 4870ba7b8dfa
 NS.RegisterNamedMob(14447, {
     name = "Gilmorian",
     subtitle = "Murloc",
@@ -177,7 +174,6 @@ NS.RegisterNamedMob(14447, {
         { "Status", "Killable" },
     },
     summary = [=[Gilmorian is a rare murloc found at Misty Reed Strand in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13579,
@@ -202,7 +198,7 @@ NS.RegisterNamedMob(14447, {
 -- === END: 14447 ===
 
 -- === ENTRY: 51052 ===
--- generated: 230d5cdf0316
+-- generated: 7b99f931f5af
 NS.RegisterNamedMob(51052, {
     name = "Gib the Banana-Hoarder",
     subtitle = "Monkey",
@@ -218,7 +214,6 @@ NS.RegisterNamedMob(51052, {
     summary = [=[
         Gib the Banana-Hoarder is a rare monkey found just to the northwest of Splinterspear Junction in the Swamp of Sorrows. He looks exactly like the Darkmoon Monkey.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83920,
@@ -232,7 +227,7 @@ NS.RegisterNamedMob(51052, {
 -- === END: 51052 ===
 
 -- === ENTRY: 47053 ===
--- generated: 3a2fcbd9b63f
+-- generated: 99bd71707686
 NS.RegisterNamedMob(47053, {
     name = "Duskfang",
     subtitle = "Panther",
@@ -246,7 +241,6 @@ NS.RegisterNamedMob(47053, {
         { "Status", "Killable" },
     },
     summary = [=[Duskfang is a panther who hides in the cave in northwestern Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75930,
@@ -324,7 +318,7 @@ NS.RegisterNamedMob(50882, {
 -- === END: 50882 ===
 
 -- === ENTRY: 46367 ===
--- generated: 13690924e7dd
+-- generated: fec8ee2f05a1
 NS.RegisterNamedMob(46367, {
     name = "Enthralled Murloc",
     subtitle = "Murloc",
@@ -338,7 +332,6 @@ NS.RegisterNamedMob(46367, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Murlocs are murlocs located in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12550,
@@ -359,7 +352,7 @@ NS.RegisterNamedMob(46367, {
 -- === END: 46367 ===
 
 -- === ENTRY: 46368 ===
--- generated: f574914540e0
+-- generated: f9a70881c566
 NS.RegisterNamedMob(46368, {
     name = "Enthralled Makrura",
     subtitle = "Makrura",
@@ -373,7 +366,6 @@ NS.RegisterNamedMob(46368, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Makrura are makrura that can be found inside Stagalbog Cave in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6951,
@@ -387,7 +379,7 @@ NS.RegisterNamedMob(46368, {
 -- === END: 46368 ===
 
 -- === ENTRY: 50790 ===
--- generated: cc01d59e2e92
+-- generated: cfbc06a1e253
 NS.RegisterNamedMob(50790, {
     name = "Ionis",
     subtitle = "Wind serpent",
@@ -403,7 +395,6 @@ NS.RegisterNamedMob(50790, {
     summary = [=[
         Ionis is a rare wind serpent that can be found near the hills on the northern side of the Shifting Mire in the Swamp of Sorrows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79085,
@@ -417,7 +408,7 @@ NS.RegisterNamedMob(50790, {
 -- === END: 50790 ===
 
 -- === ENTRY: 46623 ===
--- generated: bf6bc8ddac5f
+-- generated: ffa2298d801b
 NS.RegisterNamedMob(46623, {
     name = "Gomora the Bloodletter",
     subtitle = "Troll",
@@ -431,7 +422,6 @@ NS.RegisterNamedMob(46623, {
         { "Status", "Killable" },
     },
     summary = [=[Gomora the Bloodletter is a troll located at the Sunken Temple in Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79893,
@@ -510,7 +500,7 @@ NS.RegisterNamedMob(760, {
 -- === END: 760 ===
 
 -- === ENTRY: 9916 ===
--- generated: 4787919f1b53
+-- generated: 51611cf325ad
 NS.RegisterNamedMob(9916, {
     name = "Jarquia",
     subtitle = "Murloc",
@@ -529,7 +519,6 @@ NS.RegisterNamedMob(9916, {
 
         Jarquia has a very fast respawn rate. Just wait about a minute and he should be back.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -547,7 +536,7 @@ NS.RegisterNamedMob(9916, {
 -- === END: 9916 ===
 
 -- === ENTRY: 50837 ===
--- generated: 72231e6278cf
+-- generated: 1e4c8bdc61c8
 NS.RegisterNamedMob(50837, {
     name = "Kash",
     subtitle = "Tiger",
@@ -561,7 +550,6 @@ NS.RegisterNamedMob(50837, {
         { "Status", "Killable" },
     },
     summary = [=[Kash is a rare tiger that can be found just to the north of Sorrowmurk in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -602,7 +590,7 @@ NS.RegisterNamedMob(46371, {
 -- === END: 46371 ===
 
 -- === ENTRY: 5225 ===
--- generated: 0440a8b27385
+-- generated: 6c49d14e6dd5
 NS.RegisterNamedMob(5225, {
     name = "Murk Spitter",
     subtitle = "Snake",
@@ -618,7 +606,6 @@ NS.RegisterNamedMob(5225, {
     summary = [=[
         Murk Spitters are snakes found in the Temple of Atal'Hakkar in the Swamp of Sorrows outside the instance portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6917,
@@ -632,7 +619,7 @@ NS.RegisterNamedMob(5225, {
 -- === END: 5225 ===
 
 -- === ENTRY: 759 ===
--- generated: 0f070c1ebb25
+-- generated: c9dad3074c20
 NS.RegisterNamedMob(759, {
     name = "Lost One Hunter",
     subtitle = "Lost One · Lost Ones",
@@ -647,7 +634,6 @@ NS.RegisterNamedMob(759, {
         { "Status", "Killable" },
     },
     summary = [=[Lost One Hunters are 36-37 Lost Ones that can be found in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8806,
@@ -680,7 +666,7 @@ NS.RegisterNamedMob(759, {
 -- === END: 759 ===
 
 -- === ENTRY: 14448 ===
--- generated: bc2872145196
+-- generated: fa8d19691a7a
 NS.RegisterNamedMob(14448, {
     name = "Molt Thorn",
     subtitle = "Bog beast",
@@ -694,7 +680,6 @@ NS.RegisterNamedMob(14448, {
         { "Status", "Killable" },
     },
     summary = [=[Molt Thorn is a rare bog beast found in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21748,
@@ -712,7 +697,7 @@ NS.RegisterNamedMob(14448, {
 -- === END: 14448 ===
 
 -- === ENTRY: 46950 ===
--- generated: 82481aa1e7ed
+-- generated: c8fa3acefea0
 NS.RegisterNamedMob(46950, {
     name = "Misty Grell",
     subtitle = "Grell",
@@ -726,7 +711,6 @@ NS.RegisterNamedMob(46950, {
         { "Status", "Killable" },
     },
     summary = [=[Misty Grells are grells found in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36227,
@@ -744,7 +728,7 @@ NS.RegisterNamedMob(46950, {
 -- === END: 46950 ===
 
 -- === ENTRY: 50903 ===
--- generated: 113db90e506d
+-- generated: 5eba7aef1d5d
 NS.RegisterNamedMob(50903, {
     name = "Orlix the Swamplord",
     subtitle = "Wasp",
@@ -757,7 +741,6 @@ NS.RegisterNamedMob(50903, {
         { "Location", "Misty Valley, Swamp of Sorrows" },
     },
     summary = [=[Orlix the Swamplord is a rare wasp that can be found in the Misty Valley in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34392,
@@ -796,7 +779,7 @@ NS.RegisterNamedMob(1088, {
 -- === END: 1088 ===
 
 -- === ENTRY: 1063 ===
--- generated: 6346346812f1
+-- generated: 06deba5c5f49
 NS.RegisterNamedMob(1063, {
     name = "Jade (drake)",
     subtitle = "Green drake · Emerald Nightmare",
@@ -815,7 +798,6 @@ NS.RegisterNamedMob(1063, {
 
         Prior to the Cataclysm, Jade would spawn outside the entrance to the Temple of Atal'Hakkar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12533,
@@ -839,7 +821,7 @@ NS.RegisterNamedMob(1063, {
 -- === END: 1063 ===
 
 -- === ENTRY: 761 ===
--- generated: a978f1d7e478
+-- generated: 4b9054533658
 NS.RegisterNamedMob(761, {
     name = "Lost One Seer",
     subtitle = "Lost One · Lost Ones",
@@ -854,7 +836,6 @@ NS.RegisterNamedMob(761, {
         { "Status", "Killable" },
     },
     summary = [=[Lost One Seers are Lost Ones that can be found in Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8376,
@@ -881,7 +862,7 @@ NS.RegisterNamedMob(761, {
 -- === END: 761 ===
 
 -- === ENTRY: 1106 ===
--- generated: d99583bbf01b
+-- generated: 2ba44047898e
 NS.RegisterNamedMob(1106, {
     name = "Lost One Cook",
     subtitle = "Lost One · Lost Ones",
@@ -898,7 +879,6 @@ NS.RegisterNamedMob(1106, {
     summary = [=[
         The Lost One Cook is a rare lost one cook of the Lost Ones in the Shifting Mire of the Swamp of Sorrows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11962,
@@ -921,7 +901,7 @@ NS.RegisterNamedMob(1106, {
 -- === END: 1106 ===
 
 -- === ENTRY: 45967 ===
--- generated: 1bc4cb8582ca
+-- generated: 871b0087c036
 NS.RegisterNamedMob(45967, {
     name = "Marshfin Murkdweller",
     subtitle = "Murloc",
@@ -935,7 +915,6 @@ NS.RegisterNamedMob(45967, {
         { "Status", "Killable" },
     },
     summary = [=[Marshfin Murkdwellers are murlocs located in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7357,
@@ -955,7 +934,7 @@ NS.RegisterNamedMob(45967, {
 -- === END: 45967 ===
 
 -- === ENTRY: 46953 ===
--- generated: 560ebea4dcdc
+-- generated: 1dc9813c5851
 NS.RegisterNamedMob(46953, {
     name = "Purespring Elemental",
     subtitle = "Water elemental",
@@ -971,7 +950,6 @@ NS.RegisterNamedMob(46953, {
     summary = [=[
         Purespring Elementals are water elementals found outside of the Purespring Cavern in the Swamp of Sorrows. Their water is the purest source of water in the swamp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -996,7 +974,7 @@ NS.RegisterNamedMob(46953, {
 -- === END: 46953 ===
 
 -- === ENTRY: 45825 ===
--- generated: 4f6e4bda2835
+-- generated: 63692feb004d
 NS.RegisterNamedMob(45825, {
     name = "Swampstrider",
     subtitle = "Tallstrider",
@@ -1010,7 +988,6 @@ NS.RegisterNamedMob(45825, {
         { "Status", "Killable" },
     },
     summary = [=[Swampstriders are tallstriders found in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81678,
@@ -1033,7 +1010,7 @@ NS.RegisterNamedMob(45825, {
 -- === END: 45825 ===
 
 -- === ENTRY: 50886 ===
--- generated: aef312971b1a
+-- generated: 3778ce14b0d7
 NS.RegisterNamedMob(50886, {
     name = "Seawing",
     subtitle = "Tallstrider",
@@ -1049,7 +1026,6 @@ NS.RegisterNamedMob(50886, {
     summary = [=[
         Seawing is a rare tallstrider found running along the shore line on the northern half of the Misty Reed Strand in the Swamp of Sorrows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81678,
@@ -1068,7 +1044,7 @@ NS.RegisterNamedMob(50886, {
 -- === END: 50886 ===
 
 -- === ENTRY: 46146 ===
--- generated: bbf93ed069a9
+-- generated: 39c006a272ed
 NS.RegisterNamedMob(46146, {
     name = "Stagalbog Serpent",
     subtitle = "Wind serpent",
@@ -1082,7 +1058,6 @@ NS.RegisterNamedMob(46146, {
         { "Status", "Killable" },
     },
     summary = [=[Stagalbog Serpents are wind serpents located around Stagalbog in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36594,
@@ -1100,7 +1075,7 @@ NS.RegisterNamedMob(46146, {
 -- === END: 46146 ===
 
 -- === ENTRY: 858 ===
--- generated: df8e60478cec
+-- generated: 9ccf832f97ac
 NS.RegisterNamedMob(858, {
     name = "Sorrow Spinner",
     subtitle = "Tarantula",
@@ -1114,7 +1089,6 @@ NS.RegisterNamedMob(858, {
         { "Status", "Killable" },
     },
     summary = [=[Sorrow Spinners are tarantulas found in the Shifting Mire in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1137,7 +1111,7 @@ NS.RegisterNamedMob(858, {
 -- === END: 858 ===
 
 -- === ENTRY: 922 ===
--- generated: 04f507b20b49
+-- generated: 5c6bd4b1914e
 NS.RegisterNamedMob(922, {
     name = "Silt Crawler",
     subtitle = "Crab",
@@ -1151,7 +1125,6 @@ NS.RegisterNamedMob(922, {
         { "Status", "Killable" },
     },
     summary = [=[Silt Crawlers are crabs found along the north-eastern coast of the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5424,
@@ -1174,7 +1147,7 @@ NS.RegisterNamedMob(922, {
 -- === END: 922 ===
 
 -- === ENTRY: 46997 ===
--- generated: b39b12a40651
+-- generated: 63b1aaa01a82
 NS.RegisterNamedMob(46997, {
     name = "Shifting Mireglob",
     subtitle = "Ooze",
@@ -1190,7 +1163,6 @@ NS.RegisterNamedMob(46997, {
     summary = [=[
         Shifting Mireglobs are oozelings found in the Shifting Mire of the Swamp of Sorrows. They are created out of swamp mud but have the ability to move about of their own accord. Despite their mysterious nature they are uncorrupted by outside sources, being naturally produced by the swamp environment.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -1215,7 +1187,7 @@ NS.RegisterNamedMob(46997, {
 -- === END: 46997 ===
 
 -- === ENTRY: 50738 ===
--- generated: 263517db36ed
+-- generated: fdd1069827f2
 NS.RegisterNamedMob(50738, {
     name = "Shimmerscale",
     subtitle = "Snake",
@@ -1229,7 +1201,6 @@ NS.RegisterNamedMob(50738, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmerscale is a rare snake found just to the east of Stonard in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89905,
@@ -1243,7 +1214,7 @@ NS.RegisterNamedMob(50738, {
 -- === END: 50738 ===
 
 -- === ENTRY: 45807 ===
--- generated: 3119ff04180e
+-- generated: 777e8976d6bf
 NS.RegisterNamedMob(45807, {
     name = "Sawtooth Crocolisk",
     subtitle = "Crocolisk",
@@ -1258,7 +1229,6 @@ NS.RegisterNamedMob(45807, {
         { "Status", "Killable" },
     },
     summary = [=[Sawtooth Crocolisks are crocolisks found in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -1285,7 +1255,7 @@ NS.RegisterNamedMob(45807, {
 -- === END: 45807 ===
 
 -- === ENTRY: 48248 ===
--- generated: c38428285253
+-- generated: 765e4e7a415e
 NS.RegisterNamedMob(48248, {
     name = "Sorrow Venomspitter",
     subtitle = "Tarantula",
@@ -1299,7 +1269,6 @@ NS.RegisterNamedMob(48248, {
         { "Status", "Killable" },
     },
     summary = [=[Sorrow Venomspitters are tarantulas found in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6917,
@@ -1313,7 +1282,7 @@ NS.RegisterNamedMob(48248, {
 -- === END: 48248 ===
 
 -- === ENTRY: 48249 ===
--- generated: ba1544dde40e
+-- generated: cc40232fddca
 NS.RegisterNamedMob(48249, {
     name = "Sorrow Screecher",
     subtitle = "Wind serpent",
@@ -1327,7 +1296,6 @@ NS.RegisterNamedMob(48249, {
         { "Status", "Killable" },
     },
     summary = [=[Sorrow Screechers are wind serpents located in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3589,
@@ -1341,7 +1309,7 @@ NS.RegisterNamedMob(48249, {
 -- === END: 48249 ===
 
 -- === ENTRY: 46424 ===
--- generated: 5d6325b3eea5
+-- generated: d881527dcbc7
 NS.RegisterNamedMob(46424, {
     name = "Priestess Udum'bra",
     subtitle = "Jungle troll",
@@ -1355,7 +1323,6 @@ NS.RegisterNamedMob(46424, {
         { "Status", "Killable" },
     },
     summary = [=[Priestess Udum'bra is a jungle troll located at the Sunken Temple in Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -1424,7 +1391,7 @@ NS.RegisterNamedMob(50000, {
 -- === END: 50000 ===
 
 -- === ENTRY: 45950 ===
--- generated: 83e443481a39
+-- generated: 158c1332976a
 NS.RegisterNamedMob(45950, {
     name = "Sorrowmurk Snapjaw",
     subtitle = "Turtle",
@@ -1438,7 +1405,6 @@ NS.RegisterNamedMob(45950, {
         { "Status", "Killable" },
     },
     summary = [=[Sorrowmurk Snapjaws are turtle located in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80604,
@@ -1452,7 +1418,7 @@ NS.RegisterNamedMob(45950, {
 -- === END: 45950 ===
 
 -- === ENTRY: 45809 ===
--- generated: ababb4bce3cc
+-- generated: 6ead838d207e
 NS.RegisterNamedMob(45809, {
     name = "Swampshore Makrura",
     subtitle = "Makrura",
@@ -1468,7 +1434,6 @@ NS.RegisterNamedMob(45809, {
     summary = [=[
         Swampshore Makrura are makrura that can be found at the northern part of the Misty Reed Strand in the Swamp of Sorrows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3148,
@@ -1486,7 +1451,7 @@ NS.RegisterNamedMob(45809, {
 -- === END: 45809 ===
 
 -- === ENTRY: 14445 ===
--- generated: 4a85c8db8469
+-- generated: 4fbee5517ccb
 NS.RegisterNamedMob(14445, {
     name = "Captain Wyrmak",
     subtitle = "Green dragonspawn · Green dragonflight",
@@ -1505,7 +1470,6 @@ NS.RegisterNamedMob(14445, {
 
         He was formerly known as Lord Captain Wyrmak, as a level 45 rare mob in the Swamp of Sorrows, in the area where the drake Somnus patroled.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12533,
@@ -1530,7 +1494,7 @@ NS.RegisterNamedMob(14445, {
 -- === END: 14445 ===
 
 -- === ENTRY: 50797 ===
--- generated: 97960cd2b42c
+-- generated: cc1db071df13
 NS.RegisterNamedMob(50797, {
     name = "Yukiko",
     subtitle = "Wind serpent",
@@ -1544,7 +1508,6 @@ NS.RegisterNamedMob(50797, {
         { "Status", "Killable" },
     },
     summary = [=[Yukiko is a rare wind serpent found to the north of the Stagalbog Cave in the Swamp of Sorrows.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79085,

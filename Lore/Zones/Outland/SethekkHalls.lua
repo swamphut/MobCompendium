@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18473 ===
--- generated: cce2355bb57d
+-- generated: e04b144cfc3c
 NS.RegisterNamedMob(18473, {
     name = "Talon King Ikiss",
     subtitle = "Arakkoa · Sethekk cult",
@@ -25,7 +25,6 @@ NS.RegisterNamedMob(18473, {
 
         He now openly proclaims that he is Terokk reborn and expects the arakkoa to bow down to him as their ruler.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Explosion",
@@ -177,7 +176,7 @@ NS.RegisterNamedMob(18473, {
 -- === END: 18473 ===
 
 -- === ENTRY: 18322 ===
--- generated: ce60ac24d22f
+-- generated: d2ac881b5714
 NS.RegisterNamedMob(18322, {
     name = "Sethekk Ravenguard",
     subtitle = "Arakkoa · Sethekk",
@@ -192,7 +191,6 @@ NS.RegisterNamedMob(18322, {
         { "Status", "Killable" },
     },
     summary = [=[Sethekk Ravenguards are arakkoa located in Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35123,
@@ -234,7 +232,7 @@ NS.RegisterNamedMob(18322, {
 -- === END: 18322 ===
 
 -- === ENTRY: 23035 ===
--- generated: 68cb4ae6cbc7
+-- generated: fc31fb26ee27
 NS.RegisterNamedMob(23035, {
     name = "Anzu (tactics)",
     subtitle = "Named Creature",
@@ -248,7 +246,6 @@ NS.RegisterNamedMob(23035, {
     summary = [=[
         Anzu is a dread raven god and a boss in the Sethekk Halls of Auchindoun (on heroic difficulty only). He is most notable for dropping the Reins of the Raven Lord, a ground mount. A druid used to have to summon and kill Anzu for Vanquish the Raven God, a quest part of the Epic Flight Form quest chain, but as of patch 4.0.1, the quest chain was removed and Anzu is now a permanent boss encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Paralyzing Screech",
@@ -309,7 +306,7 @@ NS.RegisterNamedMob(23035, {
 -- === END: 23035 ===
 
 -- === ENTRY: 18701 ===
--- generated: 5f669d313ed0
+-- generated: 19f7664e2e72
 NS.RegisterNamedMob(18701, {
     name = "Dark Vortex",
     subtitle = "Voidwalker · Sethekk",
@@ -324,7 +321,6 @@ NS.RegisterNamedMob(18701, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Vortexes are voidwalkers summoned by Sethekk Shaman in Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12471,
@@ -338,7 +334,7 @@ NS.RegisterNamedMob(18701, {
 -- === END: 18701 ===
 
 -- === ENTRY: 21904 ===
--- generated: 93ca006a14b9
+-- generated: ede6b54d54b7
 NS.RegisterNamedMob(21904, {
     name = "Avian Warhawk",
     subtitle = "Kaliri · Sethekk",
@@ -353,7 +349,6 @@ NS.RegisterNamedMob(21904, {
         { "Status", "Killable" },
     },
     summary = [=[Avian Warhawks are kaliri found in Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32901,
@@ -377,7 +372,7 @@ NS.RegisterNamedMob(21904, {
 -- === END: 21904 ===
 
 -- === ENTRY: 18321 ===
--- generated: 445e0738ea1e
+-- generated: 38725761a253
 NS.RegisterNamedMob(18321, {
     name = "Sethekk Talon Lord",
     subtitle = "Arakkoa · Sethekk",
@@ -392,7 +387,6 @@ NS.RegisterNamedMob(18321, {
         { "Status", "Killable" },
     },
     summary = [=[Sethekk Talon Lords are arakkoa located in Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32674,
@@ -423,7 +417,7 @@ NS.RegisterNamedMob(18321, {
 -- === END: 18321 ===
 
 -- === ENTRY: 19429 ===
--- generated: adacc397d6c7
+-- generated: 5a65083d1ce3
 NS.RegisterNamedMob(19429, {
     name = "Avian Darkhawk",
     subtitle = "Kaliri · Sethekk",
@@ -440,7 +434,6 @@ NS.RegisterNamedMob(19429, {
     summary = [=[
         Avian Darkhawks are kaliri found in Sethekk Halls. They are sometimes found following Sethekk Initiates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32901,
@@ -459,7 +452,7 @@ NS.RegisterNamedMob(19429, {
 -- === END: 19429 ===
 
 -- === ENTRY: 18328 ===
--- generated: 55197c3e0e62
+-- generated: 9592f646e45a
 NS.RegisterNamedMob(18328, {
     name = "Sethekk Oracle",
     subtitle = "Arakkoa · Sethekk",
@@ -478,7 +471,6 @@ NS.RegisterNamedMob(18328, {
 
         They gives 9 Lower City reputation when killed on Normal Mode and 15 on Heroic Mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38146,
@@ -509,7 +501,7 @@ NS.RegisterNamedMob(18328, {
 -- === END: 18328 ===
 
 -- === ENTRY: 18326 ===
--- generated: 0e4c3d02de5c
+-- generated: 40d906ee6afc
 NS.RegisterNamedMob(18326, {
     name = "Sethekk Shaman",
     subtitle = "Arakkoa · Sethekk",
@@ -528,7 +520,6 @@ NS.RegisterNamedMob(18326, {
 
         They give 9 Lower City reputation when killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15501,
@@ -563,7 +554,7 @@ NS.RegisterNamedMob(18326, {
 -- === END: 18326 ===
 
 -- === ENTRY: 21891 ===
--- generated: afb7348dcc1d
+-- generated: 2a4f7bacc78a
 NS.RegisterNamedMob(21891, {
     name = "Avian Ripper",
     subtitle = "Kaliri · Sethekk",
@@ -578,7 +569,6 @@ NS.RegisterNamedMob(21891, {
         { "Status", "Killable" },
     },
     summary = [=[Avian Rippers are kaliri found in Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38056,
@@ -592,7 +582,7 @@ NS.RegisterNamedMob(21891, {
 -- === END: 21891 ===
 
 -- === ENTRY: 23132 ===
--- generated: b5fd57f0ac5a
+-- generated: 72e81404b21a
 NS.RegisterNamedMob(23132, {
     name = "Brood of Anzu",
     subtitle = "Raven",
@@ -606,7 +596,6 @@ NS.RegisterNamedMob(23132, {
         { "Status", "Killable" },
     },
     summary = [=[Broods of Anzu are ravens summoned during the Anzu fight in Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screech",
@@ -619,7 +608,7 @@ NS.RegisterNamedMob(23132, {
 -- === END: 23132 ===
 
 -- === ENTRY: 19428 ===
--- generated: 0fe2563e4ea6
+-- generated: 1497895cd11b
 NS.RegisterNamedMob(19428, {
     name = "Cobalt Serpent",
     subtitle = "Wind serpent",
@@ -635,7 +624,6 @@ NS.RegisterNamedMob(19428, {
     summary = [=[
         Cobalt Serpents are wind serpents found in Sethekk Halls. They give +10 Lower City reputation when killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38238,
@@ -663,7 +651,7 @@ NS.RegisterNamedMob(19428, {
 -- === END: 19428 ===
 
 -- === ENTRY: 18318 ===
--- generated: 4888842e80df
+-- generated: a0b3538f95f3
 NS.RegisterNamedMob(18318, {
     name = "Sethekk Initiate",
     subtitle = "Arakkoa · Sethekk",
@@ -682,7 +670,6 @@ NS.RegisterNamedMob(18318, {
 
         They give 9 Lower City reputation when killed on Normal Mode and 15 on Heroic Mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33961,
@@ -713,7 +700,7 @@ NS.RegisterNamedMob(18318, {
 -- === END: 18318 ===
 
 -- === ENTRY: 18325 ===
--- generated: 648c86abdab8
+-- generated: c32f0d92b775
 NS.RegisterNamedMob(18325, {
     name = "Sethekk Prophet",
     subtitle = "Arakkoa · Sethekk",
@@ -734,7 +721,6 @@ NS.RegisterNamedMob(18325, {
 
         They give 9 Lower City reputation when killed on Normal Mode and 15 on Heroic Mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27641,
@@ -758,7 +744,7 @@ NS.RegisterNamedMob(18325, {
 -- === END: 18325 ===
 
 -- === ENTRY: 18472 ===
--- generated: d5d2a5c1c75e
+-- generated: 682e7bd5fcc0
 NS.RegisterNamedMob(18472, {
     name = "Darkweaver Syth",
     subtitle = "Arakkoa · Sethekk",
@@ -773,7 +759,6 @@ NS.RegisterNamedMob(18472, {
         { "Status", "Killable" },
     },
     summary = [=[Darkweaver Syth is the first Boss of Sethekk Halls in Auchindoun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Lightning",
@@ -925,7 +910,7 @@ NS.RegisterNamedMob(18472, {
 -- === END: 18472 ===
 
 -- === ENTRY: 18323 ===
--- generated: dc43995e640e
+-- generated: a29c5c3369c3
 NS.RegisterNamedMob(18323, {
     name = "Sethekk Guard",
     subtitle = "Arakkoa · Sethekk",
@@ -944,7 +929,6 @@ NS.RegisterNamedMob(18323, {
 
         They give 10 Lower City reputation when killed on Normal Mode and 15 on Heroic Mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33967,
@@ -970,7 +954,7 @@ NS.RegisterNamedMob(18323, {
 -- === END: 18323 ===
 
 -- === ENTRY: 18703 ===
--- generated: 4a190c9527f8
+-- generated: 4bf4bbdd769e
 NS.RegisterNamedMob(18703, {
     name = "Sethekk Spirit",
     subtitle = "Wraith · Sethekk",
@@ -986,7 +970,6 @@ NS.RegisterNamedMob(18703, {
     summary = [=[
         Sethekk Spirits are arakkoa wraiths located in Sethekk Halls. They rise from the corpses of Sethekk Prophets. They can't be harmed and will die on their own after a few moments.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24050,
@@ -1000,7 +983,7 @@ NS.RegisterNamedMob(18703, {
 -- === END: 18703 ===
 
 -- === ENTRY: 18319 ===
--- generated: 6c243d38d125
+-- generated: f1d6b9eb73a4
 NS.RegisterNamedMob(18319, {
     name = "Time-Lost Scryer",
     subtitle = "Arakkoa",
@@ -1014,7 +997,6 @@ NS.RegisterNamedMob(18319, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Scryers are arakkoa ghosts found in the Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32689,
@@ -1053,7 +1035,7 @@ NS.RegisterNamedMob(18319, {
 -- === END: 18319 ===
 
 -- === ENTRY: 19206 ===
--- generated: 4aab596a1058
+-- generated: fce31e72e17f
 NS.RegisterNamedMob(19206, {
     name = "Syth Shadow Elemental",
     subtitle = "Voidwalker",
@@ -1067,7 +1049,6 @@ NS.RegisterNamedMob(19206, {
         { "Status", "Killable" },
     },
     summary = [=[Syth Shadow Elementals are voidwalkers summoned by Darkweaver Syth in Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Buffet",
@@ -1088,7 +1069,7 @@ NS.RegisterNamedMob(19206, {
 -- === END: 19206 ===
 
 -- === ENTRY: 19205 ===
--- generated: 1788539b1e9a
+-- generated: 7620df509786
 NS.RegisterNamedMob(19205, {
     name = "Syth Arcane Elemental",
     subtitle = "Arcane Elemental",
@@ -1102,7 +1083,6 @@ NS.RegisterNamedMob(19205, {
         { "Status", "Killable" },
     },
     summary = [=[Syth Arcane Elemental is an arcane elemental located in Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Buffet",
@@ -1123,7 +1103,7 @@ NS.RegisterNamedMob(19205, {
 -- === END: 19205 ===
 
 -- === ENTRY: 18320 ===
--- generated: b50cefff4244
+-- generated: 1117066197d3
 NS.RegisterNamedMob(18320, {
     name = "Time-Lost Shadowmage",
     subtitle = "Arakkoa",
@@ -1137,7 +1117,6 @@ NS.RegisterNamedMob(18320, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Shadowmages are arakkoa ghosts located in Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32682,
@@ -1167,7 +1146,7 @@ NS.RegisterNamedMob(18320, {
 -- === END: 18320 ===
 
 -- === ENTRY: 19203 ===
--- generated: 9d6f4f8bb8aa
+-- generated: 3caaf0c4daaf
 NS.RegisterNamedMob(19203, {
     name = "Syth Fire Elemental",
     subtitle = "Fire elemental",
@@ -1180,7 +1159,6 @@ NS.RegisterNamedMob(19203, {
         { "Location", "Sethekk Halls" },
     },
     summary = [=[Syth Fire Elementals are fire elementals summoned by Darkweaver Syth in the Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Buffet",
@@ -1201,7 +1179,7 @@ NS.RegisterNamedMob(19203, {
 -- === END: 19203 ===
 
 -- === ENTRY: 19204 ===
--- generated: 5e9311a6feb9
+-- generated: a11245cc1439
 NS.RegisterNamedMob(19204, {
     name = "Syth Frost Elemental",
     subtitle = "Water elemental",
@@ -1214,7 +1192,6 @@ NS.RegisterNamedMob(19204, {
         { "Location", "Sethekk Halls" },
     },
     summary = [=[Syth Frost Elementals are water elementals located in the Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Buffet",
@@ -1235,7 +1212,7 @@ NS.RegisterNamedMob(19204, {
 -- === END: 19204 ===
 
 -- === ENTRY: 18327 ===
--- generated: 91cfb6043456
+-- generated: 04590f10b57e
 NS.RegisterNamedMob(18327, {
     name = "Time-Lost Controller",
     subtitle = "Arakkoa",
@@ -1249,7 +1226,6 @@ NS.RegisterNamedMob(18327, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Controllers are arakkoa ghosts located in the Sethekk Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35013,

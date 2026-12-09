@@ -487,7 +487,7 @@ NS.RegisterNamedMob(55022, {
 -- === END: 55022 ===
 
 -- === ENTRY: 55483 ===
--- generated: fc5b022f0330
+-- generated: 69be401e1415
 NS.RegisterNamedMob(55483, {
     name = "Plump Virmen",
     subtitle = "Virmen · Plump",
@@ -503,7 +503,6 @@ NS.RegisterNamedMob(55483, {
         { "Status", "Killable" },
     },
     summary = [=[Plump Virmen are virmen found on the Rows and in the Teeming Burrow on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107936,
@@ -595,7 +594,7 @@ NS.RegisterNamedMob(56172, {
 -- === END: 56172 ===
 
 -- === ENTRY: 55601 ===
--- generated: 6081e47d116f
+-- generated: cc729a618aab
 NS.RegisterNamedMob(55601, {
     name = "Fe-Feng Wiseman",
     subtitle = "Hozen · Fe-Feng tribe",
@@ -612,7 +611,6 @@ NS.RegisterNamedMob(55601, {
     summary = [=[
         Fe-Feng Wisemen are hozen found on the Ridge of Laughing Winds on the Wandering Isle. They defile Elder Shaopai's scrolls of wisdom by painting their own wisdom over the pandaren ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128413,
@@ -852,7 +850,7 @@ NS.RegisterNamedMob(56007, {
 -- === END: 56007 ===
 
 -- === ENTRY: 55633 ===
--- generated: 5be280ba452a
+-- generated: 1a64f24e93b3
 NS.RegisterNamedMob(55633, {
     name = "Fe-Feng Firethief",
     subtitle = "Hozen · Fe-Feng tribe",
@@ -870,7 +868,6 @@ NS.RegisterNamedMob(55633, {
     summary = [=[
         Fe-Feng Firethieves can be found at Fe-Feng Village on the Wandering Isle. They are armed with stolen fireworks, that they use as rifle substitutes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127940,
@@ -915,7 +912,7 @@ NS.RegisterNamedMob(231195, {
 -- === END: 231195 ===
 
 -- === ENTRY: 55634 ===
--- generated: 31e7465dbe71
+-- generated: f8f2b6120602
 NS.RegisterNamedMob(55634, {
     name = "Ruk-Ruk",
     subtitle = "Hozen · Fe-Feng tribe",
@@ -930,7 +927,6 @@ NS.RegisterNamedMob(55634, {
         { "Status", "Killable" },
     },
     summary = [=[Ruk-Ruk is the hozen leader found near Fe-Feng Village on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125609,
@@ -1158,7 +1154,7 @@ NS.RegisterNamedMob(56274, {
 -- === END: 56274 ===
 
 -- === ENTRY: 55504 ===
--- generated: a9b4bcde6639
+-- generated: a4d811596723
 NS.RegisterNamedMob(55504, {
     name = "Plump Carrotcruncher",
     subtitle = "Virmen · Plump",
@@ -1173,7 +1169,6 @@ NS.RegisterNamedMob(55504, {
         { "Status", "Killable" },
     },
     summary = [=[Plump Carrotcrunchers are virmen found at the Rows on the Wandering Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107936,
@@ -1507,7 +1502,7 @@ NS.RegisterNamedMob(64440, {
 -- === END: 64440 ===
 
 -- === ENTRY: 104755 ===
--- generated: 6251efd67fd8
+-- generated: 2ca840a0b1b9
 NS.RegisterNamedMob(104755, {
     name = "Lady Keletress",
     subtitle = "Man'ari eredar · Burning Legion, Tideskorn",
@@ -1527,7 +1522,6 @@ NS.RegisterNamedMob(104755, {
 
         Keletress lead the first invasion against the monks at the Peak of Serenity, ending with its destruction. She then lead the second invasion, this time on Tian Monastery in the Jade Forest with her lieutenant, Skola Greatsword and captured a group of tian monk students which were later rescued at the Gates of Valor in Stormheim. Keletress would later launch one final invasion on the Wandering Isle, the monk's class hall, with her demonic army. With the power of the Storm Brew, the Grandmaster of the Broken Temple finally slew her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128658,

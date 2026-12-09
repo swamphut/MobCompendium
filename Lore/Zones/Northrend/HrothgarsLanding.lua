@@ -70,7 +70,7 @@ NS.RegisterNamedMob(35060, {
 -- === END: 35060 ===
 
 -- === ENTRY: 35072 ===
--- generated: 0f428245b0e1
+-- generated: ad2b45826807
 NS.RegisterNamedMob(35072, {
     name = "Angry Kvaldir",
     subtitle = "Kvaldir",
@@ -91,7 +91,6 @@ NS.RegisterNamedMob(35072, {
 
         Unlike the sharks, they do not drop the request North Sea Shark Meat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49922,
@@ -105,7 +104,7 @@ NS.RegisterNamedMob(35072, {
 -- === END: 35072 ===
 
 -- === ENTRY: 34980 ===
--- generated: 985138016780
+-- generated: b19aa62073e5
 NS.RegisterNamedMob(34980, {
     name = "Drottinn Hrothgar",
     subtitle = "Kvaldir",
@@ -123,7 +122,6 @@ NS.RegisterNamedMob(34980, {
 
         According to the quest, "Drottinn" is Hrothgar's title, not part of his name.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -149,7 +147,7 @@ NS.RegisterNamedMob(34980, {
 -- === END: 34980 ===
 
 -- === ENTRY: 34947 ===
--- generated: 323bf4394f30
+-- generated: 9f16db8f8525
 NS.RegisterNamedMob(34947, {
     name = "Kvaldir Berserker",
     subtitle = "Kvaldir",
@@ -166,7 +164,6 @@ NS.RegisterNamedMob(34947, {
     summary = [=[
         Kvaldir Berserkers are boarding The Wavecrest and The Firehawk in the middle of Sea Reaver's Run, south of Hrothgar's Landing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43410,
@@ -284,7 +281,7 @@ NS.RegisterNamedMob(35092, {
 -- === END: 35092 ===
 
 -- === ENTRY: 34907 ===
--- generated: 80826db56f30
+-- generated: 9922da9d6196
 NS.RegisterNamedMob(34907, {
     name = "Kvaldir Harpooner",
     subtitle = "Kvaldir",
@@ -300,7 +297,6 @@ NS.RegisterNamedMob(34907, {
     summary = [=[
         Kvaldir Harpooners are vrykul boarding The Wavecrest and The Firehawk in the middle of Sea Reaver's Run, south of Hrothgar's Landing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66489,
@@ -354,7 +350,7 @@ NS.RegisterNamedMob(35061, {
 -- === END: 35061 ===
 
 -- === ENTRY: 34838 ===
--- generated: 5824e7d3ccaf
+-- generated: 074ca985527e
 NS.RegisterNamedMob(34838, {
     name = "Kvaldir Reaver",
     subtitle = "Kvaldir",
@@ -370,7 +366,6 @@ NS.RegisterNamedMob(34838, {
     summary = [=[
         Kvaldir Reavers are creatures that, along with Kvaldir Mist Binders, can be killed for the quests Stop The Aggressors (Alliance)/Stop The Aggressors (Horde).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49922,

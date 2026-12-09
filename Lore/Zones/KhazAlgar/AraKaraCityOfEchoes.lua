@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 213179 ===
--- generated: b9b27b374147
+-- generated: 4279c5465d13
 NS.RegisterNamedMob(213179, {
     name = "Avanoxx",
     subtitle = "Undercrawler",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(213179, {
         { "Status", "Killable" },
     },
     summary = [=[Avanoxx is a boss in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446788,
@@ -117,7 +116,7 @@ NS.RegisterNamedMob(213179, {
 -- === END: 213179 ===
 
 -- === ENTRY: 215405 ===
--- generated: 5bd64174c0b6
+-- generated: e6a8fc008014
 NS.RegisterNamedMob(215405, {
     name = "Anub'zekt",
     subtitle = "Nerubian spiderlord",
@@ -131,7 +130,6 @@ NS.RegisterNamedMob(215405, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'zekt is a boss in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 433766,
@@ -233,7 +231,7 @@ NS.RegisterNamedMob(215405, {
 -- === END: 215405 ===
 
 -- === ENTRY: 231649 ===
--- generated: faa86603aa5e
+-- generated: 9487106e9d45
 NS.RegisterNamedMob(231649, {
     name = "Ki'katal the Harvester",
     subtitle = "Ascended nerubian",
@@ -248,7 +246,6 @@ NS.RegisterNamedMob(231649, {
         { "Status", "Killable" },
     },
     summary = [=[Ki'katal the Harvester is a boss in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432031,
@@ -364,7 +361,7 @@ NS.RegisterNamedMob(231649, {
 -- === END: 231649 ===
 
 -- === ENTRY: 217533 ===
--- generated: 32dd7f31e5bd
+-- generated: 185cbb999701
 NS.RegisterNamedMob(217533, {
     name = "Atik",
     subtitle = "Nerubian · Sureki",
@@ -379,7 +376,6 @@ NS.RegisterNamedMob(217533, {
         { "Status", "Killable" },
     },
     summary = [=[Atik is a nerubian located in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 436322,
@@ -435,7 +431,7 @@ NS.RegisterNamedMob(218324, {
 -- === END: 218324 ===
 
 -- === ENTRY: 217531 ===
--- generated: 3d6953304330
+-- generated: da1567212edb
 NS.RegisterNamedMob(217531, {
     name = "Ixin",
     subtitle = "Nerubian · Sureki",
@@ -449,7 +445,6 @@ NS.RegisterNamedMob(217531, {
         { "Location", "Ara-Kara, City of Echoes" },
     },
     summary = [=[Ixin is a nerubian located in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 434802,
@@ -475,7 +470,7 @@ NS.RegisterNamedMob(217531, {
 -- === END: 217531 ===
 
 -- === ENTRY: ravenous_crawler ===
--- generated: 2e21abb93fac
+-- generated: deac7c849ae0
 NS.RegisterNamedMob("ravenous_crawler", {
     name = "Ravenous Crawler",
     subtitle = "Undercrawler",
@@ -489,7 +484,6 @@ NS.RegisterNamedMob("ravenous_crawler", {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Crawlers are undercrawlers located in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 434083,
@@ -503,7 +497,7 @@ NS.RegisterNamedMob("ravenous_crawler", {
 -- === END: ravenous_crawler ===
 
 -- === ENTRY: 216341 ===
--- generated: 9d5aa3566c14
+-- generated: 067ba9098390
 NS.RegisterNamedMob(216341, {
     name = "Jabbing Flyer",
     subtitle = "Nerubian flyer",
@@ -517,7 +511,6 @@ NS.RegisterNamedMob(216341, {
         { "Status", "Killable" },
     },
     summary = [=[Jabbing Flyers are nerubian flyers located in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 438599,
@@ -556,7 +549,7 @@ NS.RegisterNamedMob(219420, {
 -- === END: 219420 ===
 
 -- === ENTRY: 214840 ===
--- generated: 53ca6bd7b623
+-- generated: b7682bd1bdda
 NS.RegisterNamedMob(214840, {
     name = "Engorged Crawler",
     subtitle = "Undercrawler",
@@ -570,7 +563,6 @@ NS.RegisterNamedMob(214840, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Crawlers are undercrawlers located in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 438622,
@@ -591,7 +583,7 @@ NS.RegisterNamedMob(214840, {
 -- === END: 214840 ===
 
 -- === ENTRY: 216337 ===
--- generated: 9000cfc94c38
+-- generated: 3ed22c74c66b
 NS.RegisterNamedMob(216337, {
     name = "Bloodworker",
     subtitle = "Skitterling · Azj-Kahet",
@@ -607,7 +599,6 @@ NS.RegisterNamedMob(216337, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodworkers are skitterlings located at the Echoing Overlook in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453583,
@@ -621,7 +612,7 @@ NS.RegisterNamedMob(216337, {
 -- === END: 216337 ===
 
 -- === ENTRY: 216333 ===
--- generated: b234b6da9970
+-- generated: 0fa5c04b92ec
 NS.RegisterNamedMob(216333, {
     name = "Bloodstained Assistant",
     subtitle = "Nerubian · Azj-Kahet",
@@ -637,7 +628,6 @@ NS.RegisterNamedMob(216333, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodstained Assistants are nerubians located at the Echoing Overlook in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 433002,
@@ -653,7 +643,7 @@ NS.RegisterNamedMob(216333, {
 -- === END: 216333 ===
 
 -- === ENTRY: 216338 ===
--- generated: 32af0d15d128
+-- generated: ddb150733e86
 NS.RegisterNamedMob(216338, {
     name = "Hulking Bloodguard",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -671,7 +661,6 @@ NS.RegisterNamedMob(216338, {
     summary = [=[
         Hulking Bloodguards are nerubian spiderlords located at the Echoing Overlook in Ara-Kara, City of Echoes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432868,
@@ -697,7 +686,7 @@ NS.RegisterNamedMob(216338, {
 -- === END: 216338 ===
 
 -- === ENTRY: 223253 ===
--- generated: 315d49be8246
+-- generated: e449f74af3da
 NS.RegisterNamedMob(223253, {
     name = "Bloodstained Webmage",
     subtitle = "Nerubian · Azj-Kahet",
@@ -715,7 +704,6 @@ NS.RegisterNamedMob(223253, {
     summary = [=[
         Bloodstained Webmages are nerubians located at the Echoing Overlook in Ara-Kara, City of Echoes. They also participate in the fight alongside Anub'zekt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448248,
@@ -748,7 +736,7 @@ NS.RegisterNamedMob(223253, {
 -- === END: 223253 ===
 
 -- === ENTRY: 216340 ===
--- generated: a925956303cc
+-- generated: ba507d516a17
 NS.RegisterNamedMob(216340, {
     name = "Sentry Stagshell",
     subtitle = "Stagshell",
@@ -762,7 +750,6 @@ NS.RegisterNamedMob(216340, {
         { "Status", "Killable" },
     },
     summary = [=[Sentry Stagshells are stagshells located at the Echoing Overlook in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432967,
@@ -778,7 +765,7 @@ NS.RegisterNamedMob(216340, {
 -- === END: 216340 ===
 
 -- === ENTRY: 216364 ===
--- generated: 4335888d507b
+-- generated: 3d933d19c121
 NS.RegisterNamedMob(216364, {
     name = "Blood Overseer",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -793,7 +780,6 @@ NS.RegisterNamedMob(216364, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Overseers are ascended nerubians located in the Undercache in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 433845,
@@ -816,7 +802,7 @@ NS.RegisterNamedMob(216364, {
 -- === END: 216364 ===
 
 -- === ENTRY: 216363 ===
--- generated: ff0b372871a0
+-- generated: 6cc8b4716466
 NS.RegisterNamedMob(216363, {
     name = "Reinforced Drone",
     subtitle = "Skitterling · Azj-Kahet",
@@ -831,7 +817,6 @@ NS.RegisterNamedMob(216363, {
         { "Status", "Killable" },
     },
     summary = [=[Reinforced Drones are skitterlings located in the Undercache in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 433785,
@@ -847,7 +832,7 @@ NS.RegisterNamedMob(216363, {
 -- === END: 216363 ===
 
 -- === ENTRY: 217039 ===
--- generated: 2f8c9808ad12
+-- generated: 37432601101f
 NS.RegisterNamedMob(217039, {
     name = "Nerubian Hauler",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -862,7 +847,6 @@ NS.RegisterNamedMob(217039, {
         { "Status", "Killable" },
     },
     summary = [=[Nerubian Haulers are nerubian spiderlords located in the Undercache in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 434254,
@@ -881,7 +865,7 @@ NS.RegisterNamedMob(217039, {
 -- === END: 217039 ===
 
 -- === ENTRY: 218961 ===
--- generated: ef05173739c7
+-- generated: aa403908b29f
 NS.RegisterNamedMob(218961, {
     name = "Starved Crawler",
     subtitle = "Undercrawler",
@@ -895,7 +879,6 @@ NS.RegisterNamedMob(218961, {
         { "Status", "Killable" },
     },
     summary = [=[Starved Crawlers are undercrawlers located in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 439333,
@@ -911,7 +894,7 @@ NS.RegisterNamedMob(218961, {
 -- === END: 218961 ===
 
 -- === ENTRY: 216293 ===
--- generated: c31d06ed8c9b
+-- generated: 6ab22f708caa
 NS.RegisterNamedMob(216293, {
     name = "Trilling Attendant",
     subtitle = "Nerubian · Azj-Kahet",
@@ -926,7 +909,6 @@ NS.RegisterNamedMob(216293, {
         { "Status", "Killable" },
     },
     summary = [=[Trilling Attendants are nerubians located in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 434793,
@@ -966,7 +948,7 @@ NS.RegisterNamedMob(218325, {
 -- === END: 218325 ===
 
 -- === ENTRY: 216365 ===
--- generated: bc3aa34f16b7
+-- generated: 5145c5ab3361
 NS.RegisterNamedMob(216365, {
     name = "Winged Carrier",
     subtitle = "Nerubian flyer",
@@ -980,7 +962,6 @@ NS.RegisterNamedMob(216365, {
         { "Status", "Killable" },
     },
     summary = [=[Winged Carriers are nerubian flyers located in the Undercache in Ara-Kara, City of Echoes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 433656,

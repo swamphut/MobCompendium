@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 94859 ===
--- generated: 2fe207e89216
+-- generated: f3725c0010bb
 NS.RegisterNamedMob(94859, {
     name = "Armored Skullsmasher",
     subtitle = "Orc · Iron Horde",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(94859, {
     summary = [=[
         The Armored Skullsmasher is a fel orc located at the Pits of Mannoroth in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188269,
@@ -406,7 +405,7 @@ NS.RegisterNamedMob(91331, {
 -- === END: 91331 ===
 
 -- === ENTRY: 93233 ===
--- generated: 5b515e15e0ab
+-- generated: 8e4a4cd902e9
 NS.RegisterNamedMob(93233, {
     name = "Lord Aram'el",
     subtitle = "Man'ari eredar · Sargerei",
@@ -421,7 +420,6 @@ NS.RegisterNamedMob(93233, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Aram'el is an eredar located at the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184721,
@@ -447,7 +445,7 @@ NS.RegisterNamedMob(93233, {
 -- === END: 93233 ===
 
 -- === ENTRY: 91711 ===
--- generated: ff5befdae11e
+-- generated: b69da330ba42
 NS.RegisterNamedMob(91711, {
     name = "Vindicator Bramu",
     subtitle = "Man'ari eredar · Sargerei",
@@ -462,7 +460,6 @@ NS.RegisterNamedMob(91711, {
         { "Status", "Killable" },
     },
     summary = [=[Vindicator Bramu is an eredar located at the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180004,
@@ -487,7 +484,7 @@ NS.RegisterNamedMob(91711, {
 -- === END: 91711 ===
 
 -- === ENTRY: 94802 ===
--- generated: 1918c63772fa
+-- generated: 4220be98b233
 NS.RegisterNamedMob(94802, {
     name = "Voidscribe Aathalos",
     subtitle = "Voidcaller · alternate Shadow Council",
@@ -502,7 +499,6 @@ NS.RegisterNamedMob(94802, {
         { "Status", "Killable" },
     },
     summary = [=[Voidscribe Aathalos is a voidcaller located at The Felborne Breach in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187896,
@@ -530,7 +526,7 @@ NS.RegisterNamedMob(94802, {
 -- === END: 94802 ===
 
 -- === ENTRY: 90270 ===
--- generated: 3c249938a6fe
+-- generated: cccc0bdab6a8
 NS.RegisterNamedMob(90270, {
     name = "Ancient Enforcer",
     subtitle = "Man'ari eredar",
@@ -546,7 +542,6 @@ NS.RegisterNamedMob(90270, {
     summary = [=[
         Ancient Enforcers are three man'ari eredar located in the Temple of Tyranny in alternate Hellfire Citadel. One of them participates in the Tyrant Velhari encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180004,
@@ -567,7 +562,7 @@ NS.RegisterNamedMob(90270, {
 -- === END: 90270 ===
 
 -- === ENTRY: 94618 ===
--- generated: 4c310f02219c
+-- generated: 3fbe5e5f374f
 NS.RegisterNamedMob(94618, {
     name = "Cattwen",
     subtitle = "Sayaad · Burning Legion",
@@ -582,7 +577,6 @@ NS.RegisterNamedMob(94618, {
         { "Status", "Killable" },
     },
     summary = [=[Cattwen is an succubus located at Grommash's Torment in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187725,
@@ -667,7 +661,7 @@ NS.RegisterNamedMob(90271, {
 -- === END: 90271 ===
 
 -- === ENTRY: 91712 ===
--- generated: beb38cc62429
+-- generated: df38b161d203
 NS.RegisterNamedMob(91712, {
     name = "Protector Bajunt",
     subtitle = "Man'ari eredar · Sargerei",
@@ -682,7 +676,6 @@ NS.RegisterNamedMob(91712, {
         { "Status", "Killable" },
     },
     summary = [=[Protector Bajunt is an eredar located at the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181933,
@@ -705,7 +698,7 @@ NS.RegisterNamedMob(91712, {
 -- === END: 91712 ===
 
 -- === ENTRY: 92146 ===
--- generated: 1feb14f16af9
+-- generated: 6ccd7e2a0337
 NS.RegisterNamedMob(92146, {
     name = "Gurtogg Bloodboil (alternate universe)",
     subtitle = "Fel orc · Iron Horde, alternate Bleeding Hollow clan, alternate Shadow Council",
@@ -722,7 +715,6 @@ NS.RegisterNamedMob(92146, {
     summary = [=[
         Gurtogg Bloodboil with his insatiable hunger of blood, emerged the victor in hundreds of trials by combat. He has met his match only once, in a fight with Blademaster Jubei'thos ending in a draw. He now serves a member of the Hellfire High Council, which serves alternate Gul'dan as both a Highguard and a Council of War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodboil",
@@ -814,7 +806,7 @@ NS.RegisterNamedMob(93598, {
 -- === END: 93598 ===
 
 -- === ENTRY: 95603 ===
--- generated: 52bda9639c41
+-- generated: cd66229d2b3d
 NS.RegisterNamedMob(95603, {
     name = "Mystic Aaran",
     subtitle = "Man'ari eredar · Sargerei",
@@ -829,7 +821,6 @@ NS.RegisterNamedMob(95603, {
         { "Status", "Killable" },
     },
     summary = [=[Mystic Aaran is an eredar located at the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189531,
@@ -845,7 +836,7 @@ NS.RegisterNamedMob(95603, {
 -- === END: 95603 ===
 
 -- === ENTRY: 94724 ===
--- generated: c73b00d76dcf
+-- generated: 32eeff2c1cd3
 NS.RegisterNamedMob(94724, {
     name = "Bryanda",
     subtitle = "Sayaad · Burning Legion",
@@ -862,7 +853,6 @@ NS.RegisterNamedMob(94724, {
     summary = [=[
         Bryanda is a succubus located at Grommash's Torment in alternate Hellfire Citadel. She summons a Victim and pushes them toward Shao'ghun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187725,
@@ -883,7 +873,7 @@ NS.RegisterNamedMob(94724, {
 -- === END: 94724 ===
 
 -- === ENTRY: 93955 ===
--- generated: e0aa550850ab
+-- generated: 9f6fe4b82119
 NS.RegisterNamedMob(93955, {
     name = "Delusional Zealot",
     subtitle = "Arakkoa",
@@ -897,7 +887,6 @@ NS.RegisterNamedMob(93955, {
         { "Status", "Killable" },
     },
     summary = [=[Delusional Zealots are arakkoa located at Iskar's Clutch in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186045,
@@ -913,7 +902,7 @@ NS.RegisterNamedMob(93955, {
 -- === END: 93955 ===
 
 -- === ENTRY: 94285 ===
--- generated: 55c920912832
+-- generated: c05d5d7c42ee
 NS.RegisterNamedMob(94285, {
     name = "Fel Extractor",
     subtitle = "Orc · Iron Horde, alternate Bleeding Hollow clan",
@@ -928,7 +917,6 @@ NS.RegisterNamedMob(94285, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Extractors are orcs located in the Pits of Mannoroth in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188482,
@@ -951,7 +939,7 @@ NS.RegisterNamedMob(94285, {
 -- === END: 94285 ===
 
 -- === ENTRY: 94008 ===
--- generated: 70b4cb65b093
+-- generated: 0c3f0dddd5b7
 NS.RegisterNamedMob(94008, {
     name = "Dark Devourer (Hellfire Citadel)",
     subtitle = "Felstalker · Burning Legion",
@@ -966,7 +954,6 @@ NS.RegisterNamedMob(94008, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Devourer is a felstalker located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186072,
@@ -982,7 +969,7 @@ NS.RegisterNamedMob(94008, {
 -- === END: 94008 ===
 
 -- === ENTRY: 94806 ===
--- generated: c92dd153acfc
+-- generated: c4bcbaff42fd
 NS.RegisterNamedMob(94806, {
     name = "Fel Hellweaver",
     subtitle = "Fel orc · Iron Horde",
@@ -997,7 +984,6 @@ NS.RegisterNamedMob(94806, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Hellweaver is a fel orc located in the Hellfire Antechamber in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188053,
@@ -1042,7 +1028,7 @@ NS.RegisterNamedMob(90385, {
 -- === END: 90385 ===
 
 -- === ENTRY: 93156 ===
--- generated: a8b00a2cb62c
+-- generated: f621d92ec422
 NS.RegisterNamedMob(93156, {
     name = "Eredar Faithbreaker",
     subtitle = "Man'ari eredar · Sargerei",
@@ -1057,7 +1043,6 @@ NS.RegisterNamedMob(93156, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Faithbreakers are eredar located in the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184621,
@@ -1078,7 +1063,7 @@ NS.RegisterNamedMob(93156, {
 -- === END: 93156 ===
 
 -- === ENTRY: 90513 ===
--- generated: ce017c573f66
+-- generated: caaa4e7becd9
 NS.RegisterNamedMob(90513, {
     name = "Fel Blood Globule",
     subtitle = "Ooze",
@@ -1095,7 +1080,6 @@ NS.RegisterNamedMob(90513, {
     summary = [=[
         Fel Blood Globules are oozes located in alternate Hellfire Citadel as a part of the Kilrogg Deadeye encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Blood Surge",
@@ -1110,7 +1094,7 @@ NS.RegisterNamedMob(90513, {
 -- === END: 90513 ===
 
 -- === ENTRY: 95630 ===
--- generated: 9c43a99d125b
+-- generated: 0303261542f7
 NS.RegisterNamedMob(95630, {
     name = "Construct Peacekeeper",
     subtitle = "Vigilant · Sargerei",
@@ -1127,7 +1111,6 @@ NS.RegisterNamedMob(95630, {
     summary = [=[
         Construct Peacekeepers are Sargerei vigilants found in the Halls of the Sargerei in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189596,
@@ -1153,7 +1136,7 @@ NS.RegisterNamedMob(95630, {
 -- === END: 95630 ===
 
 -- === ENTRY: 92144 ===
--- generated: ecd9f12e12e2
+-- generated: d8b3c26d9f7c
 NS.RegisterNamedMob(92144, {
     name = "Dia Darkwhisper",
     subtitle = "Fel orc · Iron Horde, alternate Shadow Council",
@@ -1170,7 +1153,6 @@ NS.RegisterNamedMob(92144, {
     summary = [=[
         Dia Darkwhisper, a champion of Void magic and an outcast of the Shadowmoon, rose quickly to power and became the left hand of alternate Gul'dan. She is now apart of the Hellfire High Council, which serves her master as both a Highguard and a Council of War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Bolt",
@@ -1223,7 +1205,7 @@ NS.RegisterNamedMob(92144, {
 -- === END: 92144 ===
 
 -- === ENTRY: 93616 ===
--- generated: b8e4ef71ccf4
+-- generated: 22c60bee748c
 NS.RegisterNamedMob(93616, {
     name = "Dreadstalker (Hellfire Citadel)",
     subtitle = "Felstalker",
@@ -1238,7 +1220,6 @@ NS.RegisterNamedMob(93616, {
     summary = [=[
         Dreadstalkers are felstalkers found in Black Gate in alternate Hellfire Citadel. They are part of the Archimonde encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186562,
@@ -1254,7 +1235,7 @@ NS.RegisterNamedMob(93616, {
 -- === END: 93616 ===
 
 -- === ENTRY: 91270 ===
--- generated: 0365f078232d
+-- generated: 66a093e35b64
 NS.RegisterNamedMob(91270, {
     name = "Dread Infernal",
     subtitle = "Abyssal · Burning Legion",
@@ -1269,7 +1250,6 @@ NS.RegisterNamedMob(91270, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Infernals are abyssals located in Destructor's Rise in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Hellfire",
@@ -1286,7 +1266,7 @@ NS.RegisterNamedMob(91270, {
 -- === END: 91270 ===
 
 -- === ENTRY: 93295 ===
--- generated: 697d6b183cb1
+-- generated: fc57b404ce4b
 NS.RegisterNamedMob(93295, {
     name = "Darkcaster Adept",
     subtitle = "Man'ari eredar · Sargerei",
@@ -1301,7 +1281,6 @@ NS.RegisterNamedMob(93295, {
         { "Status", "Killable" },
     },
     summary = [=[Darkcaster Adepts are eredar located in the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184720,
@@ -1358,7 +1337,7 @@ NS.RegisterNamedMob(91241, {
 -- === END: 91241 ===
 
 -- === ENTRY: 93288 ===
--- generated: 3f40a588eee7
+-- generated: 8d9723c0ae94
 NS.RegisterNamedMob(93288, {
     name = "Corrupted Soul (Hellfire Citadel)",
     subtitle = "Soul",
@@ -1371,7 +1350,6 @@ NS.RegisterNamedMob(93288, {
         { "Location", "alternate Hellfire Citadel" },
     },
     summary = [=[Corrupted Souls are souls located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Resisting",
@@ -1384,7 +1362,7 @@ NS.RegisterNamedMob(93288, {
 -- === END: 93288 ===
 
 -- === ENTRY: 90378 ===
--- generated: 44770336c921
+-- generated: c77eb2609c32
 NS.RegisterNamedMob(90378, {
     name = "Kilrogg Deadeye (tactics)",
     subtitle = "Fel orc",
@@ -1398,7 +1376,6 @@ NS.RegisterNamedMob(90378, {
         { "Status", "Killable" },
     },
     summary = [=[Kilrogg Deadeye is a boss in the alternate Hellfire Citadel in Tanaan Jungle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Corruption",
@@ -1687,7 +1664,7 @@ NS.RegisterNamedMob(90378, {
 -- === END: 90378 ===
 
 -- === ENTRY: 92527 ===
--- generated: f1baf8ea1c36
+-- generated: 253650c39eeb
 NS.RegisterNamedMob(92527, {
     name = "Dag'gorath",
     subtitle = "Wrathguard · Burning Legion",
@@ -1702,7 +1679,6 @@ NS.RegisterNamedMob(92527, {
         { "Status", "Killable" },
     },
     summary = [=[Dag'gorath is a wrathguard located at Grommash's Torment in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186185,
@@ -1730,7 +1706,7 @@ NS.RegisterNamedMob(92527, {
 -- === END: 92527 ===
 
 -- === ENTRY: 93813 ===
--- generated: a57bc04bd4dd
+-- generated: 10143ef72fbe
 NS.RegisterNamedMob(93813, {
     name = "Contracted Engineer",
     subtitle = "Goblin · Blackfuse Company, Iron Horde",
@@ -1748,7 +1724,6 @@ NS.RegisterNamedMob(93813, {
     summary = [=[
         Contracted Engineers are goblins located at The Iron Bulwark in alternate Hellfire Citadel. They are working for Blackfuse Company which has been contracted by the Iron Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186737,
@@ -1801,7 +1776,7 @@ NS.RegisterNamedMob(95614, {
 -- === END: 95614 ===
 
 -- === ENTRY: 92208 ===
--- generated: b3a2a23e313d
+-- generated: a2df4d723e23
 NS.RegisterNamedMob(92208, {
     name = "Doomfire Spirit",
     subtitle = "Named Creature",
@@ -1815,7 +1790,6 @@ NS.RegisterNamedMob(92208, {
     summary = [=[
         Doomfire Spirits are spawned during the Archimonde encounter at the Black Gate in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182879,
@@ -1836,7 +1810,7 @@ NS.RegisterNamedMob(92208, {
 -- === END: 92208 ===
 
 -- === ENTRY: 94617 ===
--- generated: 0b8af417bd7a
+-- generated: ad341f95aeb0
 NS.RegisterNamedMob(94617, {
     name = "Glynevere",
     subtitle = "Sayaad · Burning Legion",
@@ -1851,7 +1825,6 @@ NS.RegisterNamedMob(94617, {
         { "Status", "Killable" },
     },
     summary = [=[Glynevere is a succubus located at Grommash's Torment in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187726,
@@ -1877,7 +1850,7 @@ NS.RegisterNamedMob(94617, {
 -- === END: 94617 ===
 
 -- === ENTRY: 90508 ===
--- generated: ed9172b80154
+-- generated: 726a35d683ee
 NS.RegisterNamedMob(90508, {
     name = "Gorebound Construct",
     subtitle = "Skeletal orc · Gorebound",
@@ -1892,7 +1865,6 @@ NS.RegisterNamedMob(90508, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Constructs are skeletal orcs located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hunger for Life",
@@ -1907,7 +1879,7 @@ NS.RegisterNamedMob(90508, {
 -- === END: 90508 ===
 
 -- === ENTRY: 94607 ===
--- generated: 5e35001f6ce5
+-- generated: f412676037ba
 NS.RegisterNamedMob(94607, {
     name = "Gorebound Cauterizer",
     subtitle = "Fel orc · Gorebound, Iron Horde",
@@ -1922,7 +1894,6 @@ NS.RegisterNamedMob(94607, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Cauterizers are fel orcs located in the Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Wounds",
@@ -1949,7 +1920,7 @@ NS.RegisterNamedMob(94607, {
 -- === END: 94607 ===
 
 -- === ENTRY: 92913 ===
--- generated: e188dcd8a2cc
+-- generated: 997f0c2b219a
 NS.RegisterNamedMob(92913, {
     name = "Gorebound Berserker",
     subtitle = "Fel orc · Gorebound, Iron Horde",
@@ -1964,7 +1935,6 @@ NS.RegisterNamedMob(92913, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Berserkers are fel orcs located in the Maw of Souls in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Blaze",
@@ -1987,7 +1957,7 @@ NS.RegisterNamedMob(92913, {
 -- === END: 92913 ===
 
 -- === ENTRY: 93615 ===
--- generated: 18aebdd6655a
+-- generated: a977d23880b0
 NS.RegisterNamedMob(93615, {
     name = "Felborne Overfiend",
     subtitle = "Overfiend · Burning Legion",
@@ -2002,7 +1972,6 @@ NS.RegisterNamedMob(93615, {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Overfiends are overfiends located in the Black Gate in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186663,
@@ -2025,7 +1994,7 @@ NS.RegisterNamedMob(93615, {
 -- === END: 93615 ===
 
 -- === ENTRY: 91305 ===
--- generated: 2a7b199939cf
+-- generated: 73aba4f337a1
 NS.RegisterNamedMob(91305, {
     name = "Fel Iron Summoner",
     subtitle = "Orc · Iron Horde, Burning Legion",
@@ -2042,7 +2011,6 @@ NS.RegisterNamedMob(91305, {
     summary = [=[
         Fel Iron Summoners are orcs located at the Destructor's Rise in alternate Hellfire Citadel as part of the Mannoroth encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182212,
@@ -2068,7 +2036,7 @@ NS.RegisterNamedMob(91305, {
 -- === END: 91305 ===
 
 -- === ENTRY: 94873 ===
--- generated: 4ac9231d7915
+-- generated: 3cbae2de4a77
 NS.RegisterNamedMob(94873, {
     name = "Felfire Flamebelcher",
     subtitle = "Siegemaker · Iron Horde",
@@ -2084,7 +2052,6 @@ NS.RegisterNamedMob(94873, {
         { "Status", "Killable" },
     },
     summary = [=[Felfire Flamebelchers are siegemakers located in the Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Belch Flame",
@@ -2103,7 +2070,7 @@ NS.RegisterNamedMob(94873, {
 -- === END: 94873 ===
 
 -- === ENTRY: 94947 ===
--- generated: f8e9ad77e3c2
+-- generated: ca8ad9fdb68d
 NS.RegisterNamedMob(94947, {
     name = "Fel-Starved Trainee",
     subtitle = "Orc · Iron Horde, alternate Shattered Hand clan",
@@ -2120,7 +2087,6 @@ NS.RegisterNamedMob(94947, {
     summary = [=[
         Fel-Starved Trainees are orcs located a hall leading to the Court of Blood in alternate Hellfire Citadel. Some are seen sparring inside the court as well. When the Hellfire High Council is engaged, they run away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158082,
@@ -2139,7 +2105,7 @@ NS.RegisterNamedMob(94947, {
 -- === END: 94947 ===
 
 -- === ENTRY: 92961 ===
--- generated: 0b5f6ca9adba
+-- generated: 25b4545440b1
 NS.RegisterNamedMob(92961, {
     name = "Gorebound Brute",
     subtitle = "Dire orc · Gorebound, Iron Horde",
@@ -2156,7 +2122,6 @@ NS.RegisterNamedMob(92961, {
     summary = [=[
         Gorebound Brutes are fel-corrupted dire orcs located in the Maw of Souls in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fury",
@@ -2175,7 +2140,7 @@ NS.RegisterNamedMob(92961, {
 -- === END: 92961 ===
 
 -- === ENTRY: 93913 ===
--- generated: 7b84d3624b23
+-- generated: 3511c48ed687
 NS.RegisterNamedMob(93913, {
     name = "Fel Scorcher (Hellfire Citadel)",
     subtitle = "Felstalker · Burning Legion",
@@ -2190,7 +2155,6 @@ NS.RegisterNamedMob(93913, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Scorchers are felstalkers located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185824,
@@ -2223,7 +2187,7 @@ NS.RegisterNamedMob(93913, {
 -- === END: 93913 ===
 
 -- === ENTRY: 91103 ===
--- generated: a77bef34ca4d
+-- generated: 48eec3110bd2
 NS.RegisterNamedMob(91103, {
     name = "Felfire Demolisher",
     subtitle = "Siegemaker · Iron Horde",
@@ -2238,7 +2202,6 @@ NS.RegisterNamedMob(91103, {
         { "Location", "The Iron Bulwark, alternate Hellfire Citadel" },
     },
     summary = [=[Felfire Demolishers are siegemakers located in the Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Siege Nova",
@@ -2257,7 +2220,7 @@ NS.RegisterNamedMob(91103, {
 -- === END: 91103 ===
 
 -- === ENTRY: 92391 ===
--- generated: 198b7cdb22be
+-- generated: 776fd8434ab9
 NS.RegisterNamedMob(92391, {
     name = "Gorebound Bloodletter",
     subtitle = "Fel orc · Gorebound, Iron Horde",
@@ -2272,7 +2235,6 @@ NS.RegisterNamedMob(92391, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Bloodletters are fel orcs located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrupted Blood",
@@ -2289,7 +2251,7 @@ NS.RegisterNamedMob(92391, {
 -- === END: 92391 ===
 
 -- === ENTRY: 94916 ===
--- generated: 09b94cab7e23
+-- generated: 7bd054327c4c
 NS.RegisterNamedMob(94916, {
     name = "Fel Touched Seer",
     subtitle = "Fel orc · Iron Horde, Burning Legion",
@@ -2304,7 +2266,6 @@ NS.RegisterNamedMob(94916, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Touched Seers are fel orcs located in Hellfire Antechamber in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188216,
@@ -2335,7 +2296,7 @@ NS.RegisterNamedMob(94916, {
 -- === END: 94916 ===
 
 -- === ENTRY: 91259 ===
--- generated: 45f721efa531
+-- generated: b01ac18327ad
 NS.RegisterNamedMob(91259, {
     name = "Fel Imp (Hellfire Citadel)",
     subtitle = "Fel imp · Burning Legion",
@@ -2350,7 +2311,6 @@ NS.RegisterNamedMob(91259, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Imps are located in Destructor's Rise in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181132,
@@ -2369,7 +2329,7 @@ NS.RegisterNamedMob(91259, {
 -- === END: 91259 ===
 
 -- === ENTRY: 94832 ===
--- generated: 50e0a567a94b
+-- generated: cb56794a77d9
 NS.RegisterNamedMob(94832, {
     name = "Gorebound Assassin",
     subtitle = "Fel orc · Gorebound, Iron Horde",
@@ -2384,7 +2344,6 @@ NS.RegisterNamedMob(94832, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Assassins are fel orcs located in the Hellfire Passage in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade Dance",
@@ -2409,7 +2368,7 @@ NS.RegisterNamedMob(94832, {
 -- === END: 94832 ===
 
 -- === ENTRY: 90485 ===
--- generated: d704658d2bb0
+-- generated: 0f6c3c5bc0c9
 NS.RegisterNamedMob(90485, {
     name = "Felfire Artillery",
     subtitle = "Siegemaker · Iron Horde",
@@ -2424,7 +2383,6 @@ NS.RegisterNamedMob(90485, {
         { "Location", "The Iron Bulwark, alternate Hellfire Citadel" },
     },
     summary = [=[Felfire Artilleries are siegemakers located at the Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Artillery Blast",
@@ -2443,7 +2401,7 @@ NS.RegisterNamedMob(90485, {
 -- === END: 90485 ===
 
 -- === ENTRY: 90410 ===
--- generated: 64f8b300f260
+-- generated: d4b11d315d03
 NS.RegisterNamedMob(90410, {
     name = "Felfire Crusher",
     subtitle = "Siegemaker · Iron Horde",
@@ -2458,7 +2416,6 @@ NS.RegisterNamedMob(90410, {
         { "Status", "Killable" },
     },
     summary = [=[Felfire Crushers are siegemakers located in the Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blackrock Boosters",
@@ -2481,7 +2438,7 @@ NS.RegisterNamedMob(90410, {
 -- === END: 90410 ===
 
 -- === ENTRY: 94284 ===
--- generated: a8b42c85a09a
+-- generated: b4d41dcf28e8
 NS.RegisterNamedMob(94284, {
     name = "Fiery Enkindler",
     subtitle = "Orc · Iron Horde",
@@ -2496,7 +2453,6 @@ NS.RegisterNamedMob(94284, {
         { "Status", "Killable" },
     },
     summary = [=[Fiery Enkindlers are orcs located in the Pits of Mannoroth in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188482,
@@ -2551,7 +2507,7 @@ NS.RegisterNamedMob(94996, {
 -- === END: 94996 ===
 
 -- === ENTRY: 95613 ===
--- generated: d18eb4392c94
+-- generated: 1c9c95cdebd8
 NS.RegisterNamedMob(95613, {
     name = "Binder Hallaani",
     subtitle = "Man'ari eredar · Sargerei",
@@ -2566,7 +2522,6 @@ NS.RegisterNamedMob(95613, {
         { "Status", "Killable" },
     },
     summary = [=[Binder Hallaani is an eredar located at the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189532,
@@ -2582,7 +2537,7 @@ NS.RegisterNamedMob(95613, {
 -- === END: 95613 ===
 
 -- === ENTRY: 94803 ===
--- generated: 94e0aa300ce9
+-- generated: dc697a1e02d6
 NS.RegisterNamedMob(94803, {
     name = "Grute",
     subtitle = "Dire orc · alternate Bleeding Hollow clan, Iron Horde",
@@ -2597,7 +2552,6 @@ NS.RegisterNamedMob(94803, {
         { "Status", "Killable" },
     },
     summary = [=[Grute is a dire orc located at The Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184238,
@@ -2620,7 +2574,7 @@ NS.RegisterNamedMob(94803, {
 -- === END: 94803 ===
 
 -- === ENTRY: 90409 ===
--- generated: 04f04acd51fa
+-- generated: 271a845035b9
 NS.RegisterNamedMob(90409, {
     name = "Gorebound Felcaster",
     subtitle = "Fel orc · Gorebound, Iron Horde",
@@ -2638,7 +2592,6 @@ NS.RegisterNamedMob(90409, {
     summary = [=[
         Gorebound Felcasters are fel orcs located in the Iron Bulwark in alternate Hellfire Citadel. They turn into Gorebound Terrors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183452,
@@ -2673,7 +2626,7 @@ NS.RegisterNamedMob(90409, {
 -- === END: 90409 ===
 
 -- === ENTRY: 90523 ===
--- generated: 602e62f7b93c
+-- generated: 3f4a89185cfe
 NS.RegisterNamedMob(90523, {
     name = "Hulking Terror",
     subtitle = "Fel orc · Iron Horde",
@@ -2690,7 +2643,6 @@ NS.RegisterNamedMob(90523, {
     summary = [=[
         Hulking Terrors are fel orcs found in alternate Hellfire Citadel. They are transformed from Salivating Bloodthirsters when they jump into the fel pools in the Halls of Sacrifice. They also participate in the Kilrogg Deadeye encounter in Deadeye's Vision.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182153,
@@ -2775,7 +2727,7 @@ NS.RegisterNamedMob(94808, {
 -- === END: 94808 ===
 
 -- === ENTRY: 94604 ===
--- generated: bc503696e373
+-- generated: 1a6c0f53142f
 NS.RegisterNamedMob(94604, {
     name = "Gorebound Corruptor",
     subtitle = "Fel orc · Gorebound, Iron Horde",
@@ -2790,7 +2742,6 @@ NS.RegisterNamedMob(94604, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Corruptors are fel orcs located in the Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corruption Bolt",
@@ -2809,7 +2760,7 @@ NS.RegisterNamedMob(94604, {
 -- === END: 94604 ===
 
 -- === ENTRY: 93154 ===
--- generated: d2355d02a064
+-- generated: 9c1f6841d19d
 NS.RegisterNamedMob(93154, {
     name = "Gorebound Crone",
     subtitle = "Orc · Gorebound, Iron Horde",
@@ -2824,7 +2775,6 @@ NS.RegisterNamedMob(93154, {
         { "Status", "Killable" },
     },
     summary = [=[The Gorebound Crone is an orc located in the Maw of Souls in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184584,
@@ -2854,7 +2804,7 @@ NS.RegisterNamedMob(93154, {
 -- === END: 93154 ===
 
 -- === ENTRY: 91809 ===
--- generated: 89f7be74e587
+-- generated: 69ea9b053fbc
 NS.RegisterNamedMob(91809, {
     name = "Gorefiend",
     subtitle = "Orc",
@@ -2870,7 +2820,6 @@ NS.RegisterNamedMob(91809, {
     summary = [=[
         Gorefiend is a boss in the alternate Hellfire Citadel of Tanaan Jungle. Gorefiend is the last boss of the lower-wing of Hellfire Citadel and is a hectic fight that involves players being sucked into the demon's stomach and fighting the various souls Teron'gor has consumed and corrupted during his time in alternate Auchindoun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devourer of Souls",
@@ -3103,7 +3052,7 @@ NS.RegisterNamedMob(91809, {
 -- === END: 91809 ===
 
 -- === ENTRY: 90568 ===
--- generated: 79f5433d7ec0
+-- generated: 66bfcffb621a
 NS.RegisterNamedMob(90568, {
     name = "Gorebound Essence",
     subtitle = "Draenei · Gorebound",
@@ -3118,7 +3067,6 @@ NS.RegisterNamedMob(90568, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Essences are draenei ghosts located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Disarm",
@@ -3143,7 +3091,7 @@ NS.RegisterNamedMob(90568, {
 -- === END: 90568 ===
 
 -- === ENTRY: 90570 ===
--- generated: 47edce430893
+-- generated: 33c8e79252fd
 NS.RegisterNamedMob(90570, {
     name = "Gorebound Spirit",
     subtitle = "Dire orc · Gorebound",
@@ -3158,7 +3106,6 @@ NS.RegisterNamedMob(90570, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Spirits are fel-corrupted dire orc ghosts located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bellowing Shout",
@@ -3204,7 +3151,7 @@ NS.RegisterNamedMob(90411, {
 -- === END: 90411 ===
 
 -- === ENTRY: 94861 ===
--- generated: fd8df9e5f835
+-- generated: 862abd7ff5e3
 NS.RegisterNamedMob(94861, {
     name = "Grim Ambusher",
     subtitle = "Orc · Iron Horde",
@@ -3219,7 +3166,6 @@ NS.RegisterNamedMob(94861, {
         { "Status", "Killable" },
     },
     summary = [=[The Grim Ambusher is a fel orc located at the Pits of Mannoroth in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188282,
@@ -3257,7 +3203,7 @@ NS.RegisterNamedMob(94861, {
 -- === END: 94861 ===
 
 -- === ENTRY: 94995 ===
--- generated: 1a93dbd46006
+-- generated: 3108801b9bac
 NS.RegisterNamedMob(94995, {
     name = "Graggra",
     subtitle = "Gronnling · Iron Horde",
@@ -3274,7 +3220,6 @@ NS.RegisterNamedMob(94995, {
     summary = [=[
         Graggra is a fel-corrupted gronnling located in the halls toward the Court of Blood in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188476,
@@ -3303,7 +3248,7 @@ NS.RegisterNamedMob(94995, {
 -- === END: 94995 ===
 
 -- === ENTRY: 94563 ===
--- generated: e40ae836a28a
+-- generated: 7e91da990bc4
 NS.RegisterNamedMob(94563, {
     name = "Gorebound Fanatic",
     subtitle = "Orc · Gorebound, Iron Horde",
@@ -3318,7 +3263,6 @@ NS.RegisterNamedMob(94563, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Fanatics are orcs located in the Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Kaboom",
@@ -3333,7 +3277,7 @@ NS.RegisterNamedMob(94563, {
 -- === END: 94563 ===
 
 -- === ENTRY: 92916 ===
--- generated: 77e8d1dfbb6c
+-- generated: d0c7f4925420
 NS.RegisterNamedMob(92916, {
     name = "Gorebound Siegerider",
     subtitle = "Orc · Gorebound, Iron Horde, alternate Blackrock clan",
@@ -3349,7 +3293,6 @@ NS.RegisterNamedMob(92916, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebound Siegeriders are orcs located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burn",
@@ -3364,7 +3307,7 @@ NS.RegisterNamedMob(92916, {
 -- === END: 92916 ===
 
 -- === ENTRY: 91646 ===
--- generated: 1f7f0cb7bd67
+-- generated: 097b8f71de19
 NS.RegisterNamedMob(91646, {
     name = "Grim Collaborator",
     subtitle = "Man'ari eredar · Sargerei",
@@ -3379,7 +3322,6 @@ NS.RegisterNamedMob(91646, {
         { "Status", "Killable" },
     },
     summary = [=[Grim Collaborators are eredar located in the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181962,
@@ -3395,7 +3337,7 @@ NS.RegisterNamedMob(91646, {
 -- === END: 91646 ===
 
 -- === ENTRY: 92911 ===
--- generated: caa4e38b2fe8
+-- generated: acce93d4ec1c
 NS.RegisterNamedMob(92911, {
     name = "Hulking Berserker",
     subtitle = "Dire orc · Burning Legion",
@@ -3411,7 +3353,6 @@ NS.RegisterNamedMob(92911, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Berserkers are dire orcs located in the Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184238,
@@ -3650,7 +3591,7 @@ NS.RegisterNamedMob(92142, {
 -- === END: 92142 ===
 
 -- === ENTRY: 91938 ===
--- generated: db9566a9e27d
+-- generated: a275935f6005
 NS.RegisterNamedMob(91938, {
     name = "Haunting Soul",
     subtitle = "Wraith",
@@ -3666,7 +3607,6 @@ NS.RegisterNamedMob(91938, {
     summary = [=[
         Haunting Souls are wraiths located in the Amphitheater of the Eternal in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182769,
@@ -3687,7 +3627,7 @@ NS.RegisterNamedMob(91938, {
 -- === END: 91938 ===
 
 -- === ENTRY: 93023 ===
--- generated: deb263bab5fa
+-- generated: 2df62d31edd4
 NS.RegisterNamedMob(93023, {
     name = "Siegemaster Mar'tak",
     subtitle = "Fel orc · Iron Horde",
@@ -3704,7 +3644,6 @@ NS.RegisterNamedMob(93023, {
     summary = [=[
         Siegemaster Mar'tak is an orc located at the Iron Bulwark in alternate Hellfire Citadel. She takes part in the Hellfire Assault encounter but flees upon reaching 50% health. She returns in the next encounter directly afterwards as the one piloting the Iron Reaver.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Howling Axe",
@@ -3731,7 +3670,7 @@ NS.RegisterNamedMob(93023, {
 -- === END: 93023 ===
 
 -- === ENTRY: 92554 ===
--- generated: 37edc7adc124
+-- generated: a8c9428fa5db
 NS.RegisterNamedMob(92554, {
     name = "Mek'barash",
     subtitle = "Wrathguard · Burning Legion",
@@ -3748,7 +3687,6 @@ NS.RegisterNamedMob(92554, {
     summary = [=[
         Mek'barash is a wrathguard located in a hall in front of Grommash's Torment in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185839,
@@ -3776,7 +3714,7 @@ NS.RegisterNamedMob(92554, {
 -- === END: 92554 ===
 
 -- === ENTRY: 91520 ===
--- generated: df8707068e4d
+-- generated: f14e76e39a45
 NS.RegisterNamedMob(91520, {
     name = "Adjunct Kuroh",
     subtitle = "Man'ari eredar · Sargerei",
@@ -3791,7 +3729,6 @@ NS.RegisterNamedMob(91520, {
         { "Status", "Killable" },
     },
     summary = [=[Adjunct Kuroh is an eredar located at the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181969,
@@ -3828,7 +3765,7 @@ NS.RegisterNamedMob(91520, {
 -- === END: 91520 ===
 
 -- === ENTRY: 95813 ===
--- generated: 7b25bc0905a5
+-- generated: 947af4645b65
 NS.RegisterNamedMob(95813, {
     name = "Weaponlord Mehlkhior",
     subtitle = "Wrathguard · Burning Legion",
@@ -3843,7 +3780,6 @@ NS.RegisterNamedMob(95813, {
         { "Status", "Killable" },
     },
     summary = [=[Weaponlord Mehlkhior is a wrathguard located at The Felborne Breach in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190012,
@@ -3873,7 +3809,7 @@ NS.RegisterNamedMob(95813, {
 -- === END: 95813 ===
 
 -- === ENTRY: blademaster_jubeithos ===
--- generated: ca6fcd3e318c
+-- generated: 4416841625f2
 NS.RegisterNamedMob("blademaster_jubeithos", {
     name = "Blademaster Jubei'thos",
     subtitle = "Fel orc · Iron Horde, alternate Burning Blade clan, alternate Shadow Council",
@@ -3890,7 +3826,6 @@ NS.RegisterNamedMob("blademaster_jubeithos", {
     summary = [=[
         Blademaster Jubei'thos is a member of the Hellfire High Council, which serves alternate Gul'dan as both a Highguard and a Council of War. He was the only one to have bested fellow council member Gurtogg by fighting him to a draw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Blade",
@@ -3939,7 +3874,7 @@ NS.RegisterNamedMob("blademaster_jubeithos", {
 -- === END: blademaster_jubeithos ===
 
 -- === ENTRY: 90776 ===
--- generated: d1b038b9b9c2
+-- generated: 6f79bb6cd263
 NS.RegisterNamedMob(90776, {
     name = "Kormrok",
     subtitle = "Magnaron · Iron Horde (Burning Legion)",
@@ -3956,7 +3891,6 @@ NS.RegisterNamedMob(90776, {
     summary = [=[
         Kormrok is a boss in the alternate Hellfire Citadel in Tanaan Jungle. The fight revolves around Kormrok empowering a different set of abilities based on which pool he leaps into: Green for earth/fel, Orange for fire, and purple for water/shadow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Leap",
@@ -4435,7 +4369,7 @@ NS.RegisterNamedMob(93297, {
 -- === END: 93297 ===
 
 -- === ENTRY: 95642 ===
--- generated: c8cdf6efd0a2
+-- generated: 2abc48e403dc
 NS.RegisterNamedMob(95642, {
     name = "Korvos",
     subtitle = "Nathrezim · Burning Legion",
@@ -4450,7 +4384,6 @@ NS.RegisterNamedMob(95642, {
         { "Status", "Killable" },
     },
     summary = [=[Korvos is a nathrezim located in the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189558,
@@ -4499,7 +4432,7 @@ NS.RegisterNamedMob(94412, {
 -- === END: 94412 ===
 
 -- === ENTRY: 93830 ===
--- generated: 117a12882782
+-- generated: 072348072503
 NS.RegisterNamedMob(93830, {
     name = "Iron Dragoon",
     subtitle = "Orc · Iron Horde",
@@ -4515,7 +4448,6 @@ NS.RegisterNamedMob(93830, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Dragoons are orcs located in the Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181120,
@@ -4550,7 +4482,7 @@ NS.RegisterNamedMob(91540, {
 -- === END: 91540 ===
 
 -- === ENTRY: 94894 ===
--- generated: 97f2b69f42b2
+-- generated: fbce93436ad9
 NS.RegisterNamedMob(94894, {
     name = "Keen-Eyed Gronnstalker",
     subtitle = "Orc · Iron Horde",
@@ -4567,7 +4499,6 @@ NS.RegisterNamedMob(94894, {
     summary = [=[
         The Keen-Eyed Gronnstalker is an orc located at the Pits of Mannoroth in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188298,
@@ -4755,7 +4686,7 @@ NS.RegisterNamedMob(90284, {
 -- === END: 90284 ===
 
 -- === ENTRY: 94777 ===
--- generated: 06d7bc29e9aa
+-- generated: db0b9f4119b3
 NS.RegisterNamedMob(94777, {
     name = "Morkronn",
     subtitle = "Magnaron · Iron Horde",
@@ -4770,7 +4701,6 @@ NS.RegisterNamedMob(94777, {
         { "Status", "Killable" },
     },
     summary = [=[Morkronn is a magnaron located at Pits of Mannoroth in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184793,
@@ -4807,7 +4737,7 @@ NS.RegisterNamedMob(94777, {
 -- === END: 94777 ===
 
 -- === ENTRY: 94924 ===
--- generated: 69a714fafb39
+-- generated: 3752926e2a0e
 NS.RegisterNamedMob(94924, {
     name = "Iron Peon (Hellfire Citadel)",
     subtitle = "Orc · Iron Horde, alternate Blackrock clan, alternate Bleeding Hollow clan",
@@ -4822,7 +4752,6 @@ NS.RegisterNamedMob(94924, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Peons are orcs located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189076,
@@ -4859,7 +4788,7 @@ NS.RegisterNamedMob(94045, {
 -- === END: 94045 ===
 
 -- === ENTRY: 95655 ===
--- generated: c42bfa47bfae
+-- generated: be9b3f3dc4ff
 NS.RegisterNamedMob(95655, {
     name = "Lesser Doomguard (Hellfire Citadel)",
     subtitle = "Burning Legion",
@@ -4874,7 +4803,6 @@ NS.RegisterNamedMob(95655, {
     summary = [=[
         Lesser Doomguard are doomguard that are spawned by Azgalor at the Black Gate in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189544,
@@ -4890,7 +4818,7 @@ NS.RegisterNamedMob(95655, {
 -- === END: 95655 ===
 
 -- === ENTRY: 93298 ===
--- generated: bf50de814b0e
+-- generated: 3bf07f113b2d
 NS.RegisterNamedMob(93298, {
     name = "Shadowheart Fiend",
     subtitle = "Imp · Burning Legion",
@@ -4905,7 +4833,6 @@ NS.RegisterNamedMob(93298, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowheart Fiends are imps located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184724,
@@ -4921,7 +4848,7 @@ NS.RegisterNamedMob(93298, {
 -- === END: 93298 ===
 
 -- === ENTRY: 95998 ===
--- generated: 0f83791b70e5
+-- generated: 7f8e22028da1
 NS.RegisterNamedMob(95998, {
     name = "Portal Guardian (Hellfire Citadel)",
     subtitle = "Felguard · Burning Legion",
@@ -4936,7 +4863,6 @@ NS.RegisterNamedMob(95998, {
         { "Status", "Killable" },
     },
     summary = [=[Portal Guardians are felguard located in the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184734,
@@ -4952,7 +4878,7 @@ NS.RegisterNamedMob(95998, {
 -- === END: 95998 ===
 
 -- === ENTRY: 95640 ===
--- generated: 753c7365f99e
+-- generated: d94a6e075979
 NS.RegisterNamedMob(95640, {
     name = "Sargerei Soul Cleaver",
     subtitle = "Man'ari eredar · Sargerei",
@@ -4969,7 +4895,6 @@ NS.RegisterNamedMob(95640, {
     summary = [=[
         Sargerei Soul Cleavers are eredar located in the Halls of the Sargerei in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189551,
@@ -5018,7 +4943,7 @@ NS.RegisterNamedMob(93910, {
 -- === END: 93910 ===
 
 -- === ENTRY: 92767 ===
--- generated: 3c120fbadf7e
+-- generated: a32765e63016
 NS.RegisterNamedMob(92767, {
     name = "Sargerei Dominator",
     subtitle = "Man'ari eredar · Sargerei",
@@ -5035,7 +4960,6 @@ NS.RegisterNamedMob(92767, {
     summary = [=[
         Sargerei Dominators are man'ari eredar located in the Amphitheater of the Eternal in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Barrier",
@@ -5077,7 +5001,7 @@ NS.RegisterNamedMob(93625, {
 -- === END: 93625 ===
 
 -- === ENTRY: 94239 ===
--- generated: 1035e6723157
+-- generated: 71a1a95bcd14
 NS.RegisterNamedMob(94239, {
     name = "Omnus",
     subtitle = "Voidlord · alternate Shadow Council",
@@ -5092,7 +5016,6 @@ NS.RegisterNamedMob(94239, {
         { "Status", "Killable" },
     },
     summary = [=[Omnus is an Voidlord located at The Felborne Breach in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186546,
@@ -5120,7 +5043,7 @@ NS.RegisterNamedMob(94239, {
 -- === END: 94239 ===
 
 -- === ENTRY: 93369 ===
--- generated: 72d374a5318a
+-- generated: 049d580ac6b7
 NS.RegisterNamedMob(93369, {
     name = "Salivating Bloodthirster",
     subtitle = "Fel orc · Iron Horde, alternate Bleeding Hollow clan",
@@ -5137,7 +5060,6 @@ NS.RegisterNamedMob(93369, {
     summary = [=[
         Salivating Bloodthirsters are fel orcs located in the Halls of Sacrifice in alternate Hellfire Citadel. When engaged in combat, they will immediately try to jump into a fel pool to transform into Hulking Terrors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182153,
@@ -5222,7 +5144,7 @@ NS.RegisterNamedMob(95638, {
 -- === END: 95638 ===
 
 -- === ENTRY: 91941 ===
--- generated: 4f70af4c16be
+-- generated: 47608596f02c
 NS.RegisterNamedMob(91941, {
     name = "Sargerei Shadowcaller",
     subtitle = "Man'ari eredar · Sargerei",
@@ -5239,7 +5161,6 @@ NS.RegisterNamedMob(91941, {
     summary = [=[
         Sargerei Shadowcallers are man'ari eredar located in the Amphitheater of the Eternal in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182392,
@@ -5258,7 +5179,7 @@ NS.RegisterNamedMob(91941, {
 -- === END: 91941 ===
 
 -- === ENTRY: 95067 ===
--- generated: 0a28e7560f13
+-- generated: 2cf32279ec06
 NS.RegisterNamedMob(95067, {
     name = "Shadow-Lord Iskar",
     subtitle = "Arakkoa",
@@ -5276,7 +5197,6 @@ NS.RegisterNamedMob(95067, {
 
         The fight alternates between fighting Iskar himself and the arakkoa adds he summons and focuses around utilizing The Eye of Anzu to dispel the illusions that Iskar places on the raid, passing it between players to dispel harmful debuffs and helping to stop the adds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eye of Anzu",
@@ -5478,7 +5398,7 @@ NS.RegisterNamedMob(94695, {
 -- === END: 94695 ===
 
 -- === ENTRY: 94283 ===
--- generated: 103de22e33e6
+-- generated: 624c18e0ff6c
 NS.RegisterNamedMob(94283, {
     name = "Shadow Infuser",
     subtitle = "Orc · Iron Horde",
@@ -5493,7 +5413,6 @@ NS.RegisterNamedMob(94283, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Infusers are fel orcs located in the Pits of Mannoroth in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188482,
@@ -5530,7 +5449,7 @@ NS.RegisterNamedMob(94283, {
 -- === END: 94283 ===
 
 -- === ENTRY: 95632 ===
--- generated: 04fe627134fd
+-- generated: 4b3e75403693
 NS.RegisterNamedMob(95632, {
     name = "Sargerei Enforcer",
     subtitle = "Man'ari eredar · Sargerei",
@@ -5545,7 +5464,6 @@ NS.RegisterNamedMob(95632, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Enforcers are eredar located in the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189917,
@@ -5564,7 +5482,7 @@ NS.RegisterNamedMob(95632, {
 -- === END: 95632 ===
 
 -- === ENTRY: 94018 ===
--- generated: 051f491ea2b3
+-- generated: 3d33b4fcdfc6
 NS.RegisterNamedMob(94018, {
     name = "Shadow Burster",
     subtitle = "Felstalker · Burning Legion",
@@ -5579,7 +5497,6 @@ NS.RegisterNamedMob(94018, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Burster is a felstalker located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186127,
@@ -5595,7 +5512,7 @@ NS.RegisterNamedMob(94018, {
 -- === END: 94018 ===
 
 -- === ENTRY: 95636 ===
--- generated: a0c560ed0e00
+-- generated: aa216b93eada
 NS.RegisterNamedMob(95636, {
     name = "Sargerei Adjutant",
     subtitle = "Man'ari eredar · Sargerei",
@@ -5610,7 +5527,6 @@ NS.RegisterNamedMob(95636, {
         { "Status", "Killable" },
     },
     summary = [=[Sargerei Adjutants are eredar located in the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consuming Pain",
@@ -5631,7 +5547,7 @@ NS.RegisterNamedMob(95636, {
 -- === END: 95636 ===
 
 -- === ENTRY: 92514 ===
--- generated: d6f33d8873f5
+-- generated: 66a494e33b23
 NS.RegisterNamedMob(92514, {
     name = "Shao'ghun",
     subtitle = "Felguard · Burning Legion",
@@ -5648,7 +5564,6 @@ NS.RegisterNamedMob(92514, {
     summary = [=[
         Shao'ghun is a felguard located at Grommash's Torment in alternate Hellfire Citadel. He's playing golf with draenei prisoners, assisted with Bryanda.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41062,
@@ -5686,7 +5601,7 @@ NS.RegisterNamedMob(92514, {
 -- === END: 92514 ===
 
 -- === ENTRY: 94804 ===
--- generated: 7ff25476b982
+-- generated: 737455503bf2
 NS.RegisterNamedMob(94804, {
     name = "Shambling Hulk",
     subtitle = "Dire orc · Iron Horde",
@@ -5701,7 +5616,6 @@ NS.RegisterNamedMob(94804, {
         { "Status", "Killable" },
     },
     summary = [=[Shambling Hulks are orcs located in Hellfire Antechamber in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187995,
@@ -5715,7 +5629,7 @@ NS.RegisterNamedMob(94804, {
 -- === END: 94804 ===
 
 -- === ENTRY: 90387 ===
--- generated: e3c3b0f15832
+-- generated: 0b44ddf5d592
 NS.RegisterNamedMob(90387, {
     name = "Shadowy Construct (Hellfire Citadel)",
     subtitle = "Named Creature",
@@ -5729,7 +5643,6 @@ NS.RegisterNamedMob(90387, {
     summary = [=[
         Shadowy Constructs are skeletal orcs that spawn inside Gorefiend's stomach in alternate Hellfire Citadel. They will walk towards the center of the stomach, creating Gorebound Constructs if they survive to exit the stomach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185898,
@@ -5743,7 +5656,7 @@ NS.RegisterNamedMob(90387, {
 -- === END: 90387 ===
 
 -- === ENTRY: 91648 ===
--- generated: 73c2039e444e
+-- generated: 3aea9f88372d
 NS.RegisterNamedMob(91648, {
     name = "Somber Guardian",
     subtitle = "Man'ari eredar · Sargerei",
@@ -5758,7 +5671,6 @@ NS.RegisterNamedMob(91648, {
         { "Status", "Killable" },
     },
     summary = [=[Somber Guardians are eredar located in the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181949,
@@ -5774,7 +5686,7 @@ NS.RegisterNamedMob(91648, {
 -- === END: 91648 ===
 
 -- === ENTRY: 94231 ===
--- generated: 4984b4d7a65d
+-- generated: 4211bd77ecce
 NS.RegisterNamedMob(94231, {
     name = "Wild Pyromaniac",
     subtitle = "Imp",
@@ -5788,7 +5700,6 @@ NS.RegisterNamedMob(94231, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Pyromaniacs are imps located in the Felborne Breach in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188208,
@@ -5809,7 +5720,7 @@ NS.RegisterNamedMob(94231, {
 -- === END: 94231 ===
 
 -- === ENTRY: 93145 ===
--- generated: 7e232f30c4e2
+-- generated: 4b5c61661520
 NS.RegisterNamedMob(93145, {
     name = "Soul of the Crone",
     subtitle = "Fel orc · Iron Horde",
@@ -5826,7 +5737,6 @@ NS.RegisterNamedMob(93145, {
     summary = [=[
         Soul of the Crone is the spirit of the Gorebound Crone that appears after she is killed before the Gorefiend encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184584,
@@ -5847,7 +5757,7 @@ NS.RegisterNamedMob(93145, {
 -- === END: 93145 ===
 
 -- === ENTRY: 95621 ===
--- generated: 7e15bfea187b
+-- generated: 6f111c15ac48
 NS.RegisterNamedMob(95621, {
     name = "Towering Infernal (Hellfire Citadel)",
     subtitle = "Infernal · Burning Legion",
@@ -5862,7 +5772,6 @@ NS.RegisterNamedMob(95621, {
         { "Status", "Killable" },
     },
     summary = [=[Towering Infernal is an infernal summoned by Anetheron in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189474,
@@ -5881,7 +5790,7 @@ NS.RegisterNamedMob(95621, {
 -- === END: 95621 ===
 
 -- === ENTRY: 93439 ===
--- generated: d2d706172e72
+-- generated: 18cf052f5367
 NS.RegisterNamedMob(93439, {
     name = "Tyrant Velhari",
     subtitle = "Man'ari eredar",
@@ -5901,7 +5810,6 @@ NS.RegisterNamedMob(93439, {
 
         Her avatar is located in Temple of Sha'naar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Edict of Condemnation",
@@ -6097,7 +6005,7 @@ NS.RegisterNamedMob(90296, {
 -- === END: 90296 ===
 
 -- === ENTRY: 94697 ===
--- generated: e59893650421
+-- generated: 6392d6f0c7ba
 NS.RegisterNamedMob(94697, {
     name = "Siegeworks Technician",
     subtitle = "Orc · Iron Horde",
@@ -6113,7 +6021,6 @@ NS.RegisterNamedMob(94697, {
         { "Status", "Killable" },
     },
     summary = [=[Siegeworks Technicians are orcs located in the Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187721,
@@ -6129,7 +6036,7 @@ NS.RegisterNamedMob(94697, {
 -- === END: 94697 ===
 
 -- === ENTRY: 94816 ===
--- generated: daf6800daf07
+-- generated: 759860bc44e4
 NS.RegisterNamedMob(94816, {
     name = "Togdrov",
     subtitle = "Magnaron · Iron Horde",
@@ -6144,7 +6051,6 @@ NS.RegisterNamedMob(94816, {
         { "Status", "Killable" },
     },
     summary = [=[Togdrov is a magnaron located at Pits of Mannoroth in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188088,
@@ -6190,7 +6096,7 @@ NS.RegisterNamedMob(92330, {
 -- === END: 92330 ===
 
 -- === ENTRY: 95602 ===
--- generated: 7a1dafae99fc
+-- generated: c7f844dab12f
 NS.RegisterNamedMob(95602, {
     name = "Mystic Velruun",
     subtitle = "Man'ari eredar · Sargerei",
@@ -6205,7 +6111,6 @@ NS.RegisterNamedMob(95602, {
         { "Status", "Killable" },
     },
     summary = [=[Mystic Velruun is an eredar located at the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189944,
@@ -6219,7 +6124,7 @@ NS.RegisterNamedMob(95602, {
 -- === END: 95602 ===
 
 -- === ENTRY: 93162 ===
--- generated: 8b89488b29ff
+-- generated: f6146b4f2839
 NS.RegisterNamedMob(93162, {
     name = "Umbral Supplicant",
     subtitle = "Man'ari eredar · Sargerei",
@@ -6234,7 +6139,6 @@ NS.RegisterNamedMob(93162, {
         { "Status", "Killable" },
     },
     summary = [=[Umbral Supplicants are eredar located in the Halls of the Sargerei in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184552,
@@ -6250,7 +6154,7 @@ NS.RegisterNamedMob(93162, {
 -- === END: 93162 ===
 
 -- === ENTRY: 93303 ===
--- generated: 94b76567e78e
+-- generated: 8524a06e91e9
 NS.RegisterNamedMob(93303, {
     name = "Slavering Hound",
     subtitle = "Felstalker · Burning Legion",
@@ -6265,7 +6169,6 @@ NS.RegisterNamedMob(93303, {
         { "Status", "Killable" },
     },
     summary = [=[Slavering Hounds are felstalkers located in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184730,
@@ -6503,7 +6406,7 @@ NS.RegisterNamedMob(93068, {
 -- === END: 93068 ===
 
 -- === ENTRY: 94397 ===
--- generated: deb2e421ddd6
+-- generated: b2d58eae31bd
 NS.RegisterNamedMob(94397, {
     name = "Unstable Voidfiend",
     subtitle = "Voidwraith",
@@ -6517,7 +6420,6 @@ NS.RegisterNamedMob(94397, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Voidfiends are voidwraiths located in the Felborne Breach in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188939,
@@ -6533,7 +6435,7 @@ NS.RegisterNamedMob(94397, {
 -- === END: 94397 ===
 
 -- === ENTRY: 92523 ===
--- generated: 15d301290f43
+-- generated: 94310116f2f9
 NS.RegisterNamedMob(92523, {
     name = "Vazeel'fazag",
     subtitle = "Felguard · Burning Legion",
@@ -6548,7 +6450,6 @@ NS.RegisterNamedMob(92523, {
         { "Status", "Killable" },
     },
     summary = [=[Vazeel'fazag is a felguard located at Grommash's Torment in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184121,
@@ -6572,7 +6473,7 @@ NS.RegisterNamedMob(92523, {
 -- === END: 92523 ===
 
 -- === ENTRY: 94779 ===
--- generated: 88bd7896bf8a
+-- generated: 3172c91405c5
 NS.RegisterNamedMob(94779, {
     name = "Sovokk",
     subtitle = "Magnaron · Iron Horde",
@@ -6587,7 +6488,6 @@ NS.RegisterNamedMob(94779, {
         { "Status", "Killable" },
     },
     summary = [=[Sovokk is a magnaron located at Pits of Mannoroth in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184793,
@@ -6624,7 +6524,7 @@ NS.RegisterNamedMob(94779, {
 -- === END: 94779 ===
 
 -- === ENTRY: 94663 ===
--- generated: 54e6cd2851e6
+-- generated: 51d0d43f82b6
 NS.RegisterNamedMob(94663, {
     name = "Grand Corruptor U'rogg",
     subtitle = "Fel orc · Iron Horde",
@@ -6639,7 +6539,6 @@ NS.RegisterNamedMob(94663, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Corruptor U'rogg is an orc located at The Iron Bulwark in alternate Hellfire Citadel.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184065,
@@ -6667,7 +6566,7 @@ NS.RegisterNamedMob(94663, {
 -- === END: 94663 ===
 
 -- === ENTRY: 95101 ===
--- generated: 9972b0b5c538
+-- generated: 02508fec11ca
 NS.RegisterNamedMob(95101, {
     name = "Voracious Soulstalker",
     subtitle = "Fleshbeast",
@@ -6683,7 +6582,6 @@ NS.RegisterNamedMob(95101, {
     summary = [=[
         Voracious Soulstalkers are fleshbeasts located in the Amphitheater of the Eternal in alternate Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188767,
@@ -6709,7 +6607,7 @@ NS.RegisterNamedMob(95101, {
 -- === END: 95101 ===
 
 -- === ENTRY: 89890 ===
--- generated: 6c3c43c5c90b
+-- generated: 9c3d47118138
 NS.RegisterNamedMob(89890, {
     name = "Fel Lord Zakuun",
     subtitle = "Fel lord",
@@ -6725,7 +6623,6 @@ NS.RegisterNamedMob(89890, {
     summary = [=[
         Fel Lord Zakuun is a boss in alternate Hellfire Citadel in Tanaan Jungle. This boss is a gear check for the bosses of the upper-wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Latent Energy",
@@ -7028,7 +6925,7 @@ NS.RegisterNamedMob(89890, {
 -- === END: 89890 ===
 
 -- === ENTRY: 92526 ===
--- generated: d88cf361e35b
+-- generated: 4ed60074476a
 NS.RegisterNamedMob(92526, {
     name = "Zerik'shekor",
     subtitle = "Felguard · Burning Legion",
@@ -7045,7 +6942,6 @@ NS.RegisterNamedMob(92526, {
     summary = [=[
         Zerik'shekor is a felguard located above Grommash's Torment in alternate Hellfire Citadel. He is accompanied by Glynevere and Cattwen. Occasionally, he kills a Victim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41062,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 128434 ===
--- generated: 2bb9c0d4c6e0
+-- generated: f426a032f2fa
 NS.RegisterNamedMob(128434, {
     name = "Feasting Skyscreamer",
     subtitle = "Pterrordax",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(128434, {
         { "Status", "Killable" },
     },
     summary = [=[Feasting Skyscreamers are pterrordax located in the Gilded Menagerie in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255041,
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(128434, {
 -- === END: 128434 ===
 
 -- === ENTRY: 129553 ===
--- generated: 8f3810aa5277
+-- generated: 00cac21a722a
 NS.RegisterNamedMob(129553, {
     name = "Dinomancer Kish'o",
     subtitle = "Zandalari troll",
@@ -46,7 +45,6 @@ NS.RegisterNamedMob(129553, {
         { "Status", "Killable" },
     },
     summary = [=[Dinomancer Kish'o is a Zandalari troll located in the Gilded Menagerie in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258653,
@@ -79,7 +77,7 @@ NS.RegisterNamedMob(129553, {
 -- === END: 129553 ===
 
 -- === ENTRY: 129552 ===
--- generated: 68c971bb2180
+-- generated: 1975a193c2ec
 NS.RegisterNamedMob(129552, {
     name = "Monzumi",
     subtitle = "Direhorn",
@@ -93,7 +91,6 @@ NS.RegisterNamedMob(129552, {
         { "Status", "Killable" },
     },
     summary = [=[Monzumi is a direhorn located in the Gilded Menagerie in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256882,
@@ -109,7 +106,7 @@ NS.RegisterNamedMob(129552, {
 -- === END: 129552 ===
 
 -- === ENTRY: 122971 ===
--- generated: 37473b037acc
+-- generated: 5010455a124a
 NS.RegisterNamedMob(122971, {
     name = "Dazar'ai Juggernaut",
     subtitle = "Zandalari troll · Dazar'ai",
@@ -124,7 +121,6 @@ NS.RegisterNamedMob(122971, {
         { "Status", "Killable" },
     },
     summary = [=[Dazar'ai Juggernauts are Zandalari trolls located in Shimmering Pinnacle in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253548,
@@ -159,7 +155,7 @@ NS.RegisterNamedMob(122971, {
 -- === END: 122971 ===
 
 -- === ENTRY: 122973 ===
--- generated: b4ef2617235b
+-- generated: 39488d8db5db
 NS.RegisterNamedMob(122973, {
     name = "Dazar'ai Confessor",
     subtitle = "Zandalari troll · Dazar'ai",
@@ -174,7 +170,6 @@ NS.RegisterNamedMob(122973, {
         { "Status", "Killable" },
     },
     summary = [=[Dazar'ai Confessors are Zandalari trolls located in the Shimmering Pinnacle in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258653,
@@ -231,7 +226,7 @@ NS.RegisterNamedMob(129517, {
 -- === END: 129517 ===
 
 -- === ENTRY: 130912 ===
--- generated: cdf262c5d053
+-- generated: a4b78165dda8
 NS.RegisterNamedMob(130912, {
     name = "Shadowblade Razi",
     subtitle = "Zandalari troll",
@@ -245,7 +240,6 @@ NS.RegisterNamedMob(130912, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowblade Razi is a Zandalari troll located in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258978,
@@ -283,7 +277,7 @@ NS.RegisterNamedMob(130912, {
 -- === END: 130912 ===
 
 -- === ENTRY: 122967 ===
--- generated: 4a9d85866179
+-- generated: 51fa8a1d2697
 NS.RegisterNamedMob(122967, {
     name = "Priestess Alun'za",
     subtitle = "Zandalari troll",
@@ -298,7 +292,6 @@ NS.RegisterNamedMob(122967, {
         { "Status", "Killable" },
     },
     summary = [=[Priestess Alun'za is a Zandalari troll located at Shimmering Pinnacle in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tainted Blood",
@@ -436,7 +429,7 @@ NS.RegisterNamedMob(130680, {
 -- === END: 130680 ===
 
 -- === ENTRY: 132126 ===
--- generated: 4ba4b77cd2c4
+-- generated: 138a8c1d8c53
 NS.RegisterNamedMob(132126, {
     name = "Gilded Priestess",
     subtitle = "Zandalari troll",
@@ -450,7 +443,6 @@ NS.RegisterNamedMob(132126, {
         { "Status", "Killable" },
     },
     summary = [=[Gilded Priestesses are Zandalari trolls found at the Shimmering Pinnacle in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260666,
@@ -466,7 +458,7 @@ NS.RegisterNamedMob(132126, {
 -- === END: 132126 ===
 
 -- === ENTRY: 125977 ===
--- generated: 2a39eb04297c
+-- generated: efbe23028daa
 NS.RegisterNamedMob(125977, {
     name = "Reanimation Totem",
     subtitle = "Totem",
@@ -483,7 +475,6 @@ NS.RegisterNamedMob(125977, {
     summary = [=[
         Reanimation Totems are totems found in Atal'Dazar. They appear both in trash packs and during the Vol'kaal encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250192,
@@ -574,7 +565,7 @@ NS.RegisterNamedMob(130686, {
 -- === END: 130686 ===
 
 -- === ENTRY: 131123 ===
--- generated: 24beec85ef20
+-- generated: 20d22b2a328b
 NS.RegisterNamedMob(131123, {
     name = "Enchanted Tiki Mask (Atal'Dazar)",
     subtitle = "Enchanted tiki",
@@ -590,7 +581,6 @@ NS.RegisterNamedMob(131123, {
     summary = [=[
         Enchanted Tiki Masks are three enchanted tikis found in Atal'Dazar when Atal'Dazar: A Little Mojo is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259133,
@@ -613,7 +603,7 @@ NS.RegisterNamedMob(131123, {
 -- === END: 131123 ===
 
 -- === ENTRY: 122969 ===
--- generated: da162efc59c5
+-- generated: ccb0008f5adb
 NS.RegisterNamedMob(122969, {
     name = "Zanchuli Witch-Doctor",
     subtitle = "Zandalari troll · Zanchuli Council",
@@ -628,7 +618,6 @@ NS.RegisterNamedMob(122969, {
         { "Status", "Killable" },
     },
     summary = [=[Zanchuli Witch-Doctors are Zandalari trolls located in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252781,
@@ -649,7 +638,7 @@ NS.RegisterNamedMob(122969, {
 -- === END: 122969 ===
 
 -- === ENTRY: 128455 ===
--- generated: 9b95eb18827b
+-- generated: df9b72aaabcf
 NS.RegisterNamedMob(128455, {
     name = "T'lonja",
     subtitle = "Direhorn",
@@ -663,7 +652,6 @@ NS.RegisterNamedMob(128455, {
         { "Status", "Killable" },
     },
     summary = [=[T'lonja is a direhorn located in the Gilded Menagerie in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255567,
@@ -679,7 +667,7 @@ NS.RegisterNamedMob(128455, {
 -- === END: 128455 ===
 
 -- === ENTRY: 122968 ===
--- generated: 35c123659497
+-- generated: 6c6a9d68e525
 NS.RegisterNamedMob(122968, {
     name = "Yazma (tactics)",
     subtitle = "Zandalari troll",
@@ -694,7 +682,6 @@ NS.RegisterNamedMob(122968, {
         { "Status", "Killable" },
     },
     summary = [=[Yazma is a transformed Zandalari troll boss in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soulrend",
@@ -844,7 +831,7 @@ NS.RegisterNamedMob(122968, {
 -- === END: 122968 ===
 
 -- === ENTRY: 143577 ===
--- generated: e05f5f3c9526
+-- generated: 7c5e9ce47b3e
 NS.RegisterNamedMob(143577, {
     name = "Rezan (tactics)",
     subtitle = "Loa",
@@ -859,7 +846,6 @@ NS.RegisterNamedMob(143577, {
         { "Status", "Killable" },
     },
     summary = [=[Rezan is an undead devilsaur boss found the Sacrificial Pits in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255365,
@@ -1034,7 +1020,7 @@ NS.RegisterNamedMob(122965, {
 -- === END: 122965 ===
 
 -- === ENTRY: 122970 ===
--- generated: b34f8ca78ddb
+-- generated: 23bcd27e35dd
 NS.RegisterNamedMob(122970, {
     name = "Shadowblade Stalker",
     subtitle = "Zandalari troll",
@@ -1049,7 +1035,6 @@ NS.RegisterNamedMob(122970, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowblade Stalkers are Zandalari troll located in Atal'Dazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258653,
@@ -1107,7 +1092,7 @@ NS.RegisterNamedMob(130679, {
 -- === END: 130679 ===
 
 -- === ENTRY: 131009 ===
--- generated: 5508b848ee9c
+-- generated: 48ed6e8b3abd
 NS.RegisterNamedMob(131009, {
     name = "Spirit of Gold",
     subtitle = "Elemental",
@@ -1123,7 +1108,6 @@ NS.RegisterNamedMob(131009, {
     summary = [=[
         Spirits of Gold are spawned during the Priestess Alun'za encounter at the Shimmering Pinnacle in Atal'Dazar on Heroic and Mythic difficulties. They will move towards and absorb pools of Tainted Blood, gaining a stack of Corrupt for each pool absorbed. Upon reaching 8 stacks, its name will change to Fatal Corruption, and it will attack players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259032,

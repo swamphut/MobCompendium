@@ -27,7 +27,7 @@ NS.RegisterNamedMob(28161, {
 -- === END: 28161 ===
 
 -- === ENTRY: 28862 ===
--- generated: 662c3158eb0c
+-- generated: 636a24ea49c7
 NS.RegisterNamedMob(28862, {
     name = "Aqueous Spirit",
     subtitle = "Water elemental",
@@ -41,7 +41,6 @@ NS.RegisterNamedMob(28862, {
         { "Status", "Killable" },
     },
     summary = [=[Aqueous Spirits are water elementals located in the Stormwright's Shelf in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55087,
@@ -90,7 +89,7 @@ NS.RegisterNamedMob(28317, {
 -- === END: 28317 ===
 
 -- === ENTRY: 28001 ===
--- generated: 3af5a9e42e4f
+-- generated: b64078b7aa06
 NS.RegisterNamedMob(28001, {
     name = "Dreadsaber",
     subtitle = "Saber cat",
@@ -105,7 +104,6 @@ NS.RegisterNamedMob(28001, {
     summary = [=[
         Dreadsabers are saber cats that live in Sholazar Basin. During the war against the Lich King, they attracted Hemet Nesingwary to the Basin due to the fact that while he had tested his skill against many large cats before, the dreadsabers were different. Their incredible strength and ferocity surpassed that of even the Winterspring frostsabers, allowing them to bring down larger prey than Hemet or any other member of his camp had ever seen a cat hunt. To overcome and kill such a predator is seen as the mark of a true hunter, and as a result, Buck Cantwell sent those seeking to impress him out to test themselves against the dreadsabers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24187,
@@ -126,7 +124,7 @@ NS.RegisterNamedMob(28001, {
 -- === END: 28001 ===
 
 -- === ENTRY: 28108 ===
--- generated: 30a0643f4212
+-- generated: 8f16dee07094
 NS.RegisterNamedMob(28108, {
     name = "Bonescythe Ravager",
     subtitle = "Bone golem",
@@ -144,7 +142,6 @@ NS.RegisterNamedMob(28108, {
 
         They can be seen fighting Servants of Freya or patrolling the areas between the Avalanche and the Avatar of Freya.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54770,
@@ -162,7 +159,7 @@ NS.RegisterNamedMob(28108, {
 -- === END: 28108 ===
 
 -- === ENTRY: 32481 ===
--- generated: a39793198212
+-- generated: 1bee3d2e46ab
 NS.RegisterNamedMob(32481, {
     name = "Aotona",
     subtitle = "Parrot",
@@ -176,7 +173,6 @@ NS.RegisterNamedMob(32481, {
         { "Status", "Killable" },
     },
     summary = [=[Aotona is a rare mob parrot found in Wildgrowth Mangal in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -210,7 +206,7 @@ NS.RegisterNamedMob(32481, {
 -- === END: 32481 ===
 
 -- === ENTRY: 28373 ===
--- generated: 2f0ef84e9ad9
+-- generated: 4f330dc317a9
 NS.RegisterNamedMob(28373, {
     name = "Cultist Infiltrator",
     subtitle = "Human · Cult of the Damned",
@@ -227,7 +223,6 @@ NS.RegisterNamedMob(28373, {
     summary = [=[
         Cultist Infiltrators are human members of the Cult of the Damned located in Death's Hand Encampment in Sholazar Basin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54962,
@@ -270,7 +265,7 @@ NS.RegisterNamedMob("emerald_proto_whelp", {
 -- === END: emerald_proto_whelp ===
 
 -- === ENTRY: 28538 ===
--- generated: e7f2adf80934
+-- generated: ec4de10473be
 NS.RegisterNamedMob(28538, {
     name = "Cultist Saboteur",
     subtitle = "Human · Cult of the Damned",
@@ -285,7 +280,6 @@ NS.RegisterNamedMob(28538, {
         { "Status", "Killable" },
     },
     summary = [=[Cultist Saboteurs are humans located atop the Glimmering Pillar in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40062,
@@ -299,7 +293,7 @@ NS.RegisterNamedMob(28538, {
 -- === END: 28538 ===
 
 -- === ENTRY: 28212 ===
--- generated: a3629f65021b
+-- generated: 9d6f389260d4
 NS.RegisterNamedMob(28212, {
     name = "Bythius the Flesh-Shaper",
     subtitle = "Flesh giant · Scourge",
@@ -315,7 +309,6 @@ NS.RegisterNamedMob(28212, {
     summary = [=[
         Bythius the Flesh-Shaper is a flesh giant who roams The Avalanche in Sholazar Basin, accompanied by the plague-dogs Cerberon and Glonn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30043,
@@ -333,7 +326,7 @@ NS.RegisterNamedMob(28212, {
 -- === END: 28212 ===
 
 -- === ENTRY: 120486 ===
--- generated: 8b121b6d96c8
+-- generated: e0da6f69da0b
 NS.RegisterNamedMob(120486, {
     name = "Amalgam of Torment",
     subtitle = "Demonic tyrant",
@@ -348,7 +341,6 @@ NS.RegisterNamedMob(120486, {
     summary = [=[
         The Amalgam of Torment is a ghostly demonic tyrant located in the Hall of Communion during Whispers of a Frightened World.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245095,
@@ -386,7 +378,7 @@ NS.RegisterNamedMob(120489, {
 -- === END: 120489 ===
 
 -- === ENTRY: 28659 ===
--- generated: 1e2d4cde4255
+-- generated: 68fa89a3c4fa
 NS.RegisterNamedMob(28659, {
     name = "Artruis the Heartless",
     subtitle = "Lich · Scourge",
@@ -403,7 +395,6 @@ NS.RegisterNamedMob(28659, {
     summary = [=[
         Artruis the Heartless is a lich found at The Sundered Shard in Sholazar Basin. He serves as the leader of the undead that has started invading the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52185,
@@ -464,7 +455,7 @@ NS.RegisterNamedMob(120472, {
 -- === END: 120472 ===
 
 -- === ENTRY: 28101 ===
--- generated: 683c8e52cfab
+-- generated: 77b0041cd8ba
 NS.RegisterNamedMob(28101, {
     name = "Blighted Corpse",
     subtitle = "Plague eruptor · Scourge",
@@ -479,7 +470,6 @@ NS.RegisterNamedMob(28101, {
         { "Status", "Killable" },
     },
     summary = [=[Blighted Corpses are plague eruptors found at the Lost Lands in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50306,
@@ -652,7 +642,7 @@ NS.RegisterNamedMob(28211, {
 -- === END: 28211 ===
 
 -- === ENTRY: 28096 ===
--- generated: 57e7db5adac5
+-- generated: 5afe257e8af0
 NS.RegisterNamedMob(28096, {
     name = "Hardknuckle Charger",
     subtitle = "Gorilla",
@@ -666,7 +656,6 @@ NS.RegisterNamedMob(28096, {
         { "Status", "Killable" },
     },
     summary = [=[Hardknuckle Chargers are gorillas located in and near Hardknuckle Clearing in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49758,
@@ -684,7 +673,7 @@ NS.RegisterNamedMob(28096, {
 -- === END: 28096 ===
 
 -- === ENTRY: 28004 ===
--- generated: 26b8df922c28
+-- generated: c37ca6e908f8
 NS.RegisterNamedMob(28004, {
     name = "Goretalon Roc",
     subtitle = "Eagle",
@@ -698,7 +687,6 @@ NS.RegisterNamedMob(28004, {
         { "Status", "Killable" },
     },
     summary = [=[Goretalon Rocs are eagles found in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55079,
@@ -716,7 +704,7 @@ NS.RegisterNamedMob(28004, {
 -- === END: 28004 ===
 
 -- === ENTRY: 28002 ===
--- generated: a63083ddcb11
+-- generated: f6bcc3852326
 NS.RegisterNamedMob(28002, {
     name = "Mangal Crocolisk",
     subtitle = "Crocolisk",
@@ -730,7 +718,6 @@ NS.RegisterNamedMob(28002, {
         { "Status", "Killable" },
     },
     summary = [=[Mangal Crocolisks are crocolisks found at Seabreach Flow and Wildgrowth Mangal in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -756,7 +743,7 @@ NS.RegisterNamedMob(28002, {
 -- === END: 28002 ===
 
 -- === ENTRY: 29044 ===
--- generated: 997275ce1c3d
+-- generated: 825f1ab0e98d
 NS.RegisterNamedMob(29044, {
     name = "Goretalon Matriarch",
     subtitle = "Eagle",
@@ -772,7 +759,6 @@ NS.RegisterNamedMob(29044, {
     summary = [=[
         The Goretalon Matriarch is an eagle found at the Bonefields in Sholazar Basin. Her white coloration is unique among tamable birds of prey.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51946,
@@ -800,7 +786,7 @@ NS.RegisterNamedMob(29044, {
 -- === END: 29044 ===
 
 -- === ENTRY: 28288 ===
--- generated: 1c3a4402f03d
+-- generated: fb9f0dc00f7a
 NS.RegisterNamedMob(28288, {
     name = "Farunn",
     subtitle = "Rhino",
@@ -816,7 +802,6 @@ NS.RegisterNamedMob(28288, {
     summary = [=[
         Farunn is the patriarch of the Shardhorn Rhinos in Sholazar Basin. Hemet Nesingwary enlists players' aid in tracking him down and killing him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55193,
@@ -836,7 +821,7 @@ NS.RegisterNamedMob(28288, {
 -- === END: 28288 ===
 
 -- === ENTRY: 29124 ===
--- generated: 56a688ff39f3
+-- generated: 96101e66f377
 NS.RegisterNamedMob(29124, {
     name = "Lifeblood Elemental",
     subtitle = "Earth elemental",
@@ -852,7 +837,6 @@ NS.RegisterNamedMob(29124, {
     summary = [=[
         Lifeblood Elementals are earth elementals located at the Sundered Shard in Sholazar Basin. They share the same life essence as the Lifeblood Pillar. The Avatar of Freya wishes to recover it with Lifeblood Gem.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54790,
@@ -866,7 +850,7 @@ NS.RegisterNamedMob(29124, {
 -- === END: 29124 ===
 
 -- === ENTRY: 28208 ===
--- generated: 561db5eefbd3
+-- generated: 85c69e83124a
 NS.RegisterNamedMob(28208, {
     name = "Hailscorn",
     subtitle = "Frost wyrm · Scourge",
@@ -883,7 +867,6 @@ NS.RegisterNamedMob(28208, {
     summary = [=[
         Hailscorn is an elite frost wyrm found in the Avalanche of Sholazar Basin. It summons large numbers of Enraged Skeletons when attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3130,
@@ -908,7 +891,7 @@ NS.RegisterNamedMob(28208, {
 -- === END: 28208 ===
 
 -- === ENTRY: 32517 ===
--- generated: 29f16ac6cc6f
+-- generated: 7098216118c7
 NS.RegisterNamedMob(32517, {
     name = "Loque'nahak",
     subtitle = "Spirit beast",
@@ -926,7 +909,6 @@ NS.RegisterNamedMob(32517, {
 
         The Bronzebeard brothers spotted Loque'nahak near the Skyreach Pillar during their visit to Sholazar following the war against the Jailer. Before they could greet him, he faded back into the undergrowth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61186,
@@ -991,7 +973,7 @@ NS.RegisterNamedMob(28213, {
 -- === END: 28213 ===
 
 -- === ENTRY: 29123 ===
--- generated: fc20872463bf
+-- generated: 996fc16a421f
 NS.RegisterNamedMob(29123, {
     name = "Monstrous Wight",
     subtitle = "Wight",
@@ -1005,7 +987,6 @@ NS.RegisterNamedMob(29123, {
         { "Status", "Killable" },
     },
     summary = [=[Monstrous Wights are wights found at the Lost Lands in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51334,
@@ -1019,7 +1000,7 @@ NS.RegisterNamedMob(29123, {
 -- === END: 29123 ===
 
 -- === ENTRY: 28129 ===
--- generated: f350545cf98e
+-- generated: 7c04066ea7f6
 NS.RegisterNamedMob(28129, {
     name = "Longneck Grazer",
     subtitle = "Giraffe",
@@ -1035,7 +1016,6 @@ NS.RegisterNamedMob(28129, {
     summary = [=[
         Longneck Grazers are giraffes found in south-western Sholazar Basin. They appear in two color variations: dark brown resembling real-life okapi and white. They are being hunted by the dreadsabers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29577,
@@ -1075,7 +1055,7 @@ NS.RegisterNamedMob(28372, {
 -- === END: 28372 ===
 
 -- === ENTRY: 28170 ===
--- generated: caa371974acc
+-- generated: 202a11fb695d
 NS.RegisterNamedMob(28170, {
     name = "Frosthowl Screecher",
     subtitle = "Bat",
@@ -1091,7 +1071,6 @@ NS.RegisterNamedMob(28170, {
     summary = [=[
         Frosthowl Screechers are undead bats that can be found flying in the air at The Avalanche and the Rainspeaker Rapids in Sholazar Basin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52257,
@@ -1126,7 +1105,7 @@ NS.RegisterNamedMob(28104, {
 -- === END: 28104 ===
 
 -- === ENTRY: 28840 ===
--- generated: 727d6844b37e
+-- generated: c55765cbe5c5
 NS.RegisterNamedMob(28840, {
     name = "Overlook Sentry",
     subtitle = "Iron golem",
@@ -1140,7 +1119,6 @@ NS.RegisterNamedMob(28840, {
         { "Status", "Killable" },
     },
     summary = [=[Overlook Sentries are iron golems found at the Makers' Overlook in the Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55030,
@@ -1177,7 +1155,7 @@ NS.RegisterNamedMob(29036, {
 -- === END: 29036 ===
 
 -- === ENTRY: 28086 ===
--- generated: f36b0f2c77a1
+-- generated: 09bb78330031
 NS.RegisterNamedMob(28086, {
     name = "Sapphire Hive Wasp",
     subtitle = "Wasp",
@@ -1191,7 +1169,6 @@ NS.RegisterNamedMob(28086, {
         { "Status", "Killable" },
     },
     summary = [=[Sapphire Hive Wasps are wasps flying around the Sapphire Hive in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34392,
@@ -1216,7 +1193,7 @@ NS.RegisterNamedMob(28086, {
 -- === END: 28086 ===
 
 -- === ENTRY: 28379 ===
--- generated: 248f7aa39478
+-- generated: 864a768c6987
 NS.RegisterNamedMob(28379, {
     name = "Shattertusk Mammoth",
     subtitle = "Mammoth",
@@ -1230,7 +1207,6 @@ NS.RegisterNamedMob(28379, {
         { "Status", "Killable" },
     },
     summary = [=[Shattertusk Mammoths are mammoths found in northern Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262708,
@@ -1250,7 +1226,7 @@ NS.RegisterNamedMob(28379, {
 -- === END: 28379 ===
 
 -- === ENTRY: 28325 ===
--- generated: 34403fe2bb67
+-- generated: 8ad9ad069757
 NS.RegisterNamedMob(28325, {
     name = "Ravenous Mangal Crocolisk",
     subtitle = "Crocolisk",
@@ -1264,7 +1240,6 @@ NS.RegisterNamedMob(28325, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Mangal Crocolisks are crocolisks located in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34370,
@@ -1353,7 +1328,7 @@ NS.RegisterNamedMob(28093, {
 -- === END: 28093 ===
 
 -- === ENTRY: 29013 ===
--- generated: 97789f9da32a
+-- generated: bd7cfedd1f88
 NS.RegisterNamedMob(29013, {
     name = "Perch Guardian",
     subtitle = "Iron golem",
@@ -1367,7 +1342,6 @@ NS.RegisterNamedMob(29013, {
         { "Status", "Killable" },
     },
     summary = [=[Perch Guardians are iron golems found at the Makers' Perch in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52702,
@@ -1402,7 +1376,7 @@ NS.RegisterNamedMob(120487, {
 -- === END: 120487 ===
 
 -- === ENTRY: 28069 ===
--- generated: 093bc8537047
+-- generated: d4bb62e659f2
 NS.RegisterNamedMob(28069, {
     name = "Sholazar Guardian",
     subtitle = "Iron golem",
@@ -1416,7 +1390,6 @@ NS.RegisterNamedMob(28069, {
         { "Status", "Killable" },
     },
     summary = [=[Sholazar Guardians are iron golems found at the Makers' Overlook in the Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52702,
@@ -1434,7 +1407,7 @@ NS.RegisterNamedMob(28069, {
 -- === END: 28069 ===
 
 -- === ENTRY: 28097 ===
--- generated: ab6bfcc23304
+-- generated: d60500244c39
 NS.RegisterNamedMob(28097, {
     name = "Pitch",
     subtitle = "Lion",
@@ -1450,7 +1423,6 @@ NS.RegisterNamedMob(28097, {
     summary = [=[
         Pitch is a black lion located at the northwestern edge of the Skyreach Pillar in Sholazar Basin. He is next to a large blue crystal next to the road, surrounded by Frenzyheart Trackers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54487,
@@ -1492,7 +1464,7 @@ NS.RegisterNamedMob(28242, {
 -- === END: 28242 ===
 
 -- === ENTRY: 28380 ===
--- generated: d8434f61d13a
+-- generated: cb450566068b
 NS.RegisterNamedMob(28380, {
     name = "Shattertusk Bull",
     subtitle = "Mammoth",
@@ -1506,7 +1478,6 @@ NS.RegisterNamedMob(28380, {
         { "Status", "Killable" },
     },
     summary = [=[Shattertusk Bulls are mammoths located in the Savage Thicket in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55196,
@@ -1529,7 +1500,7 @@ NS.RegisterNamedMob(28380, {
 -- === END: 28380 ===
 
 -- === ENTRY: 28087 ===
--- generated: b788f48f12bf
+-- generated: e4c7628026c8
 NS.RegisterNamedMob(28087, {
     name = "Sapphire Hive Queen",
     subtitle = "Wasp",
@@ -1543,7 +1514,6 @@ NS.RegisterNamedMob(28087, {
         { "Status", "Killable" },
     },
     summary = [=[Sapphire Hive Queen is a giant wasp found in the Sapphire Hive in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48193,
@@ -1566,7 +1536,7 @@ NS.RegisterNamedMob(28087, {
 -- === END: 28087 ===
 
 -- === ENTRY: 28297 ===
--- generated: 641b2cd32d8f
+-- generated: 4cba2398d0b7
 NS.RegisterNamedMob(28297, {
     name = "Shango (dreadsaber)",
     subtitle = "Dreadsaber",
@@ -1582,7 +1552,6 @@ NS.RegisterNamedMob(28297, {
     summary = [=[
         Shango is a massive dreadsaber that lives in Sholazar Basin. He is even bigger, stronger, and more ferocious than the other huge dreadsabers that dwell there and is said to have an exquisite pelt. Buck Cantwell has heard of him from the natives and after earning his respect by slaying other regular dreadsabers and tracking the mysterious Shango, he sends the adventurer to slay the mighty cat and bring back his pelt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -1620,7 +1589,7 @@ NS.RegisterNamedMob(28381, {
 -- === END: 28381 ===
 
 -- === ENTRY: 28009 ===
--- generated: be21f1d177d4
+-- generated: 4f985eaca8ec
 NS.RegisterNamedMob(28009, {
     name = "Shardhorn Rhino",
     subtitle = "Rhino",
@@ -1636,7 +1605,6 @@ NS.RegisterNamedMob(28009, {
     summary = [=[
         Shardhorn Rhinos are rhinos found in western Sholazar Basin, in the areas around the Suntouched Pillar. Sholazar Tickbirds frequently perch on their horns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -1687,7 +1655,7 @@ NS.RegisterNamedMob(28085, {
 -- === END: 28085 ===
 
 -- === ENTRY: 28877 ===
--- generated: 6b2833db003a
+-- generated: 51a4bcdfd11b
 NS.RegisterNamedMob(28877, {
     name = "Stormwatcher",
     subtitle = "Stone golem",
@@ -1705,7 +1673,6 @@ NS.RegisterNamedMob(28877, {
 
         Using Venture Co. Explosives on their corpses leaves behind Stormwatcher's Head.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32018,
@@ -1745,7 +1712,7 @@ NS.RegisterNamedMob(28010, {
 -- === END: 28010 ===
 
 -- === ENTRY: 29033 ===
--- generated: e33ca0ae6085
+-- generated: e02317212a79
 NS.RegisterNamedMob(29033, {
     name = "Spirit of Atha",
     subtitle = "Hydra",
@@ -1761,7 +1728,6 @@ NS.RegisterNamedMob(29033, {
     summary = [=[
         The Spirit of Atha is a ghostly hydra that can be summoned at Bittertide Lake in Sholazar Basin during A Cleansing Song.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21790,
@@ -1814,7 +1780,7 @@ NS.RegisterNamedMob("stunted_shardhorn", {
 -- === END: stunted_shardhorn ===
 
 -- === ENTRY: 29034 ===
--- generated: 106080f4274b
+-- generated: e345af619c5e
 NS.RegisterNamedMob(29034, {
     name = "Spirit of Koosu",
     subtitle = "Ooze",
@@ -1830,7 +1796,6 @@ NS.RegisterNamedMob(29034, {
     summary = [=[
         Spirit of Koosu is a spirit taking the form of an ooze that can be summoned and cleanse from the waters of Sholazar Basin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21971,
@@ -1874,7 +1839,7 @@ NS.RegisterNamedMob(28371, {
 -- === END: 28371 ===
 
 -- === ENTRY: 28858 ===
--- generated: c4042250d075
+-- generated: 8359a5db5737
 NS.RegisterNamedMob(28858, {
     name = "Storm Revenant",
     subtitle = "Air revenant",
@@ -1888,7 +1853,6 @@ NS.RegisterNamedMob(28858, {
         { "Status", "Killable" },
     },
     summary = [=[Storm Revenants are air revenants located in the Stormwright's Shelf in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32018,
@@ -1909,7 +1873,7 @@ NS.RegisterNamedMob(28858, {
 -- === END: 28858 ===
 
 -- === ENTRY: 28467 ===
--- generated: 334c8de32d42
+-- generated: 05673f9086ac
 NS.RegisterNamedMob(28467, {
     name = "Broodmother Slivina",
     subtitle = "Proto-dragon",
@@ -1927,7 +1891,6 @@ NS.RegisterNamedMob(28467, {
 
         Her head is now displayed as a trophy at Hemet's camp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51772,
@@ -1950,7 +1913,7 @@ NS.RegisterNamedMob(28467, {
 -- === END: 28467 ===
 
 -- === ENTRY: 28186 ===
--- generated: 77045a09dd67
+-- generated: b8cc1ab00599
 NS.RegisterNamedMob(28186, {
     name = "Foreman Swindlegrin",
     subtitle = "Goblin · Venture Co.",
@@ -1967,7 +1930,6 @@ NS.RegisterNamedMob(28186, {
     summary = [=[
         Foreman Swindlegrin is a Venture Company goblin located in Swindlegrin's Dig, a strip mine situated on the northwest side of the Suntouched Pillar in Sholazar Basin. He oversaw the operation to strip the yellow gems from the pillar. When an expedition led by Hemet Nesingwary arrived nearby, the Venture Company started hampering their efforts to secure their campsite and survey the area. They also started antagonizing their scouts and shooting down supply flights. Thus, Debaar, a member of Nesingwary's expedition, asked adventurers to go to the dig and slay Swindlegrin, his bodyguard Meatpie, and any Venture Company employee they saw as retaliation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36228,
@@ -1985,7 +1947,7 @@ NS.RegisterNamedMob(28186, {
 -- === END: 28186 ===
 
 -- === ENTRY: 28103 ===
--- generated: 03bc91acdcc8
+-- generated: 7a9c42fd1aa6
 NS.RegisterNamedMob(28103, {
     name = "Urgreth of the Thousand Tombs",
     subtitle = "Flesh giant",
@@ -1999,7 +1961,6 @@ NS.RegisterNamedMob(28103, {
         { "Status", "Killable" },
     },
     summary = [=[Urgreth of the Thousand Tombs is a flesh giant found in the Avalanche of Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16856,
@@ -2031,7 +1992,7 @@ NS.RegisterNamedMob(28103, {
 -- === END: 28103 ===
 
 -- === ENTRY: 28358 ===
--- generated: 8902a0ced121
+-- generated: ebdc34948b2a
 NS.RegisterNamedMob(28358, {
     name = "Venomtip",
     subtitle = "Snake",
@@ -2045,7 +2006,6 @@ NS.RegisterNamedMob(28358, {
         { "Status", "Killable" },
     },
     summary = [=[Venomtip is a snake located at the Rainspeaker Canopy in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61550,
@@ -2070,7 +2030,7 @@ NS.RegisterNamedMob(28358, {
 -- === END: 28358 ===
 
 -- === ENTRY: 28105 ===
--- generated: 76d4c13810d8
+-- generated: b437b7a033c2
 NS.RegisterNamedMob(28105, {
     name = "Warlord Tartek",
     subtitle = "Wolvar",
@@ -2084,7 +2044,6 @@ NS.RegisterNamedMob(28105, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Tartek is a wolvar found in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29426,
@@ -2116,7 +2075,7 @@ NS.RegisterNamedMob(28105, {
 -- === END: 28105 ===
 
 -- === ENTRY: 28443 ===
--- generated: b1bbf72e284f
+-- generated: 06ee2fa7511d
 NS.RegisterNamedMob(28443, {
     name = "Thalgran Blightbringer",
     subtitle = "Vargul · Scourge",
@@ -2131,7 +2090,6 @@ NS.RegisterNamedMob(28443, {
         { "Status", "Killable" },
     },
     summary = [=[Thalgran Blightbringer is a vargul found in the Lost Lands in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51854,
@@ -2176,7 +2134,7 @@ NS.RegisterNamedMob(28847, {
 -- === END: 28847 ===
 
 -- === ENTRY: 29018 ===
--- generated: c6a0327a53c8
+-- generated: 6969349596e7
 NS.RegisterNamedMob(29018, {
     name = "Spirit of Ha-Khalan",
     subtitle = "Crocolisk",
@@ -2192,7 +2150,6 @@ NS.RegisterNamedMob(29018, {
     summary = [=[
         Spirit of Ha-Khalan is the spirit of a crocolisk that can be summoned at the River's Heart in Sholazar Basin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34370,
@@ -2307,7 +2264,7 @@ NS.RegisterNamedMob(28399, {
 -- === END: 28399 ===
 
 -- === ENTRY: 28124 ===
--- generated: 4d1544301410
+-- generated: 6f8336f81105
 NS.RegisterNamedMob(28124, {
     name = "Venture Co. Ruffian",
     subtitle = "Ogre · Venture Company",
@@ -2322,7 +2279,6 @@ NS.RegisterNamedMob(28124, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Ruffians are ogres located in Swindlegrin's Dig in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52908,
@@ -2373,7 +2329,7 @@ NS.RegisterNamedMob(122898, {
 -- === END: 122898 ===
 
 -- === ENTRY: 28123 ===
--- generated: 1961b8f389c7
+-- generated: 4ab69660a491
 NS.RegisterNamedMob(28123, {
     name = "Venture Co. Excavator",
     subtitle = "Venture Company",
@@ -2386,7 +2342,6 @@ NS.RegisterNamedMob(28123, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Excavators are found at Swindlegrin's Dig in Sholazar Basin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49749,

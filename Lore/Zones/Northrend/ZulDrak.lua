@@ -85,7 +85,7 @@ NS.RegisterNamedMob(28496, {
 -- === END: 28496 ===
 
 -- === ENTRY: 28603 ===
--- generated: 024d8d8bf023
+-- generated: 474125d514be
 NS.RegisterNamedMob(28603, {
     name = "Blightguard (Zul'Drak)",
     subtitle = "Shade · Scourge",
@@ -100,7 +100,6 @@ NS.RegisterNamedMob(28603, {
         { "Status", "Killable" },
     },
     summary = [=[Blightguards are shades located in the Reliquary of Pain and Reliquary of Agony in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowstrike",
@@ -113,7 +112,7 @@ NS.RegisterNamedMob(28603, {
 -- === END: 28603 ===
 
 -- === ENTRY: 28402 ===
--- generated: 5322b50eb9e3
+-- generated: 019082b01695
 NS.RegisterNamedMob(28402, {
     name = "Claw of Har'koa",
     subtitle = "Ice troll",
@@ -127,7 +126,6 @@ NS.RegisterNamedMob(28402, {
         { "Status", "Killable" },
     },
     summary = [=[Claws of Har'koa are ice trolls located in the Altar of Har'koa in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54609,
@@ -172,7 +170,7 @@ NS.RegisterNamedMob(29935, {
 -- === END: 29935 ===
 
 -- === ENTRY: 16570 ===
--- generated: 41103ebd9816
+-- generated: 902e292f2829
 NS.RegisterNamedMob(16570, {
     name = "Crazed Water Spirit",
     subtitle = "Water elemental",
@@ -186,7 +184,6 @@ NS.RegisterNamedMob(16570, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Water Spirits are water elementals located in Drak'Sotra Fields of Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54400,
@@ -208,7 +205,7 @@ NS.RegisterNamedMob(16570, {
 -- === END: 16570 ===
 
 -- === ENTRY: 28779 ===
--- generated: 8f477a753bde
+-- generated: 01df42a1154a
 NS.RegisterNamedMob(28779, {
     name = "Blood of Mam'toth",
     subtitle = "Ooze",
@@ -222,7 +219,6 @@ NS.RegisterNamedMob(28779, {
         { "Status", "Killable" },
     },
     summary = [=[Bloods of Mam'toth are oozelings located in Mam'toth Crater in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54580,
@@ -244,7 +240,7 @@ NS.RegisterNamedMob(28779, {
 -- === END: 28779 ===
 
 -- === ENTRY: 30026 ===
--- generated: 3a58ed9887f2
+-- generated: 388b53bc2361
 NS.RegisterNamedMob(30026, {
     name = "Az'Barin, Prince of the Gust",
     subtitle = "Air revenant",
@@ -259,7 +255,6 @@ NS.RegisterNamedMob(30026, {
     summary = [=[
         Az'Barin, Prince of the Gust is one of the four revenants that spawn during the battles at the Amphitheater of Anguish in Zul'Drak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55912,
@@ -277,7 +272,7 @@ NS.RegisterNamedMob(30026, {
 -- === END: 30026 ===
 
 -- === ENTRY: 28036 ===
--- generated: d25f7a54e82b
+-- generated: 0f5e2054048c
 NS.RegisterNamedMob(28036, {
     name = "Champion of Sseratus",
     subtitle = "Zandalari troll",
@@ -291,7 +286,6 @@ NS.RegisterNamedMob(28036, {
         { "Status", "Killable" },
     },
     summary = [=[Champions of Sseratus are ice troll followers of Sseratus located in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54482,
@@ -314,7 +308,7 @@ NS.RegisterNamedMob(28036, {
 -- === END: 28036 ===
 
 -- === ENTRY: 28784 ===
--- generated: c74f3c7339aa
+-- generated: 50cd96e07564
 NS.RegisterNamedMob(28784, {
     name = "Altar Warden",
     subtitle = "Air revenant",
@@ -328,7 +322,6 @@ NS.RegisterNamedMob(28784, {
         { "Status", "Killable" },
     },
     summary = [=[Altar Wardens are air revenants located at the Altar of Quetz'lun in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54588,
@@ -358,7 +351,7 @@ NS.RegisterNamedMob(28784, {
 -- === END: 28784 ===
 
 -- === ENTRY: 28745 ===
--- generated: 3564ec6a4ece
+-- generated: 0f8316219b26
 NS.RegisterNamedMob(28745, {
     name = "Alarmed Blightguard",
     subtitle = "Shade · Scourge",
@@ -372,7 +365,6 @@ NS.RegisterNamedMob(28745, {
         { "Location", "Reliquary of Pain; Zul'Drak" },
     },
     summary = [=[Alarmed Blightguards appear when players pollute the blight cauldrons for the quest So Far, So Bad.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Invisibility",
@@ -414,7 +406,7 @@ NS.RegisterNamedMob(28750, {
 -- === END: 28750 ===
 
 -- === ENTRY: 28843 ===
--- generated: b90e5f28da37
+-- generated: fd9cb08c3095
 NS.RegisterNamedMob(28843, {
     name = "Bloated Abomination",
     subtitle = "Abomination · Scourge",
@@ -432,7 +424,6 @@ NS.RegisterNamedMob(28843, {
     summary = [=[
         Bloated Abomintaions are abominations found in the Reliquary of Pain in Zul'Drak. They work for Overlord Drakuru.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flatulate",
@@ -455,7 +446,7 @@ NS.RegisterNamedMob(28843, {
 -- === END: 28843 ===
 
 -- === ENTRY: 29872 ===
--- generated: abc698072aa3
+-- generated: ca569c7097b3
 NS.RegisterNamedMob(29872, {
     name = "Algar the Chosen",
     subtitle = "Frost vrykul · Scourge, Ymirjar",
@@ -472,7 +463,6 @@ NS.RegisterNamedMob(29872, {
     summary = [=[
         Algar the Chosen can be found at the Reliquary of Pain in Zul'Drak. He is described by Gymer as an "Ymirjar battle lord" and is the leader of the vargul in the area. Gymer wants him dead for the quest The Storm King's Vengeance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42729,
@@ -499,7 +489,7 @@ NS.RegisterNamedMob(29872, {
 -- === END: 29872 ===
 
 -- === ENTRY: 29646 ===
--- generated: c67e50eda14b
+-- generated: 3690dc18ce6d
 NS.RegisterNamedMob(29646, {
     name = "Banshee Soulclaimer",
     subtitle = "Banshee · Scourge",
@@ -514,7 +504,6 @@ NS.RegisterNamedMob(29646, {
         { "Status", "Killable" },
     },
     summary = [=[Banshee Soulclaimers are banshees floating above the Dead Fields in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28993,
@@ -532,7 +521,7 @@ NS.RegisterNamedMob(29646, {
 -- === END: 29646 ===
 
 -- === ENTRY: 28404 ===
--- generated: 8bdaa77fb11f
+-- generated: 9f124cf69ef2
 NS.RegisterNamedMob(28404, {
     name = "Cursed Offspring of Har'koa",
     subtitle = "Snow leopard",
@@ -548,7 +537,6 @@ NS.RegisterNamedMob(28404, {
     summary = [=[
         Cursed Offsprings of Har'koa are snow leopards found around Altar of Har'koa in Zul'Drak. Har'koa asks to use her whisker on the corpses of her children to free and resurrect them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54604,
@@ -611,7 +599,7 @@ NS.RegisterNamedMob(29934, {
 -- === END: 29934 ===
 
 -- === ENTRY: 28793 ===
--- generated: bae24cedbf5e
+-- generated: d0685772ef47
 NS.RegisterNamedMob(28793, {
     name = "Darmuk",
     subtitle = "Plague eruptor · Scourge",
@@ -628,7 +616,6 @@ NS.RegisterNamedMob(28793, {
     summary = [=[
         Darmuk is a named plague eruptor supervising the Scourge blight supply in Zul'Drak for Overlord Drakuru. Despite Drakuru wrongfully ordering his death, in the end, Darmuk still only thinks of his master, claiming that the adventurer's death will please Drakuru. He appears to be even smarter than Overlord Drakuru, as he sees through your disguise where the Overlord does not.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54386,
@@ -652,7 +639,7 @@ NS.RegisterNamedMob(28793, {
 -- === END: 28793 ===
 
 -- === ENTRY: 29656 ===
--- generated: 5b65af2b90dc
+-- generated: 7049e1dedc46
 NS.RegisterNamedMob(29656, {
     name = "Drakuru Berserker",
     subtitle = "Dire troll · Drakuru trolls",
@@ -667,7 +654,6 @@ NS.RegisterNamedMob(29656, {
         { "Status", "Killable" },
     },
     summary = [=[Drakuru Berserkers are undead dire trolls located in and around Rageclaw Den in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54959,
@@ -688,7 +674,7 @@ NS.RegisterNamedMob(29656, {
 -- === END: 29656 ===
 
 -- === ENTRY: 29133 ===
--- generated: 3545f4386cb7
+-- generated: bc057638ec2d
 NS.RegisterNamedMob(29133, {
     name = "Disturbed Soul",
     subtitle = "Wraith",
@@ -702,7 +688,6 @@ NS.RegisterNamedMob(29133, {
         { "Status", "Killable" },
     },
     summary = [=[Disturbed Souls are wraiths located at the Pools of Zha'Jin in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51818,
@@ -737,7 +722,7 @@ NS.RegisterNamedMob(28795, {
 -- === END: 28795 ===
 
 -- === ENTRY: 28418 ===
--- generated: b3d96b04cd28
+-- generated: 05423aec1e97
 NS.RegisterNamedMob(28418, {
     name = "Drakkari Bear Trapper",
     subtitle = "Ice troll · Drakkari tribe",
@@ -752,7 +737,6 @@ NS.RegisterNamedMob(28418, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Bear Trappers are ice trolls located at the Altar of Rhunok in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bear Trap",
@@ -775,7 +759,7 @@ NS.RegisterNamedMob(28418, {
 -- === END: 28418 ===
 
 -- === ENTRY: 28565 ===
--- generated: 3d5c6e565a44
+-- generated: 88bcdcd82fe7
 NS.RegisterNamedMob(28565, {
     name = "Decaying Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -790,7 +774,6 @@ NS.RegisterNamedMob(28565, {
         { "Status", "Killable" },
     },
     summary = [=[Decaying Ghouls are ghouls located at the Reliquary of Agony in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28913,
@@ -808,7 +791,7 @@ NS.RegisterNamedMob(28565, {
 -- === END: 28565 ===
 
 -- === ENTRY: 29444 ===
--- generated: 45ae0a938a15
+-- generated: def69d980925
 NS.RegisterNamedMob(29444, {
     name = "Drakkari Snake",
     subtitle = "Snake · Drakkari tribe",
@@ -825,7 +808,6 @@ NS.RegisterNamedMob(29444, {
     summary = [=[
         Drakkari Snakes are snakes located at the Altar of Sseratus in Zul'Drak. They are summoned by their handlers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crippling Poison",
@@ -859,7 +841,7 @@ NS.RegisterNamedMob(28345, {
 -- === END: 28345 ===
 
 -- === ENTRY: 29654 ===
--- generated: b3ff4ba5801d
+-- generated: 5e1e12cda699
 NS.RegisterNamedMob(29654, {
     name = "Drakuru Blood Drinker",
     subtitle = "Scourge troll · Drakuru trolls",
@@ -874,7 +856,6 @@ NS.RegisterNamedMob(29654, {
         { "Status", "Killable" },
     },
     summary = [=[Drakuru Blood Drinkers are Scourge trolls located in and around Rageclaw Den in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37838,
@@ -902,7 +883,7 @@ NS.RegisterNamedMob(29654, {
 -- === END: 29654 ===
 
 -- === ENTRY: 29211 ===
--- generated: 4a2c4f049d46
+-- generated: ff693a040038
 NS.RegisterNamedMob(29211, {
     name = "Drakkari Native",
     subtitle = "Ice troll · Drakkari tribe",
@@ -917,7 +898,6 @@ NS.RegisterNamedMob(29211, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Natives are ice trolls located in and around Zim'Abwa in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51307,
@@ -960,7 +940,7 @@ NS.RegisterNamedMob(28844, {
 -- === END: 28844 ===
 
 -- === ENTRY: 28303 ===
--- generated: 745648f97925
+-- generated: 8496287e6ccd
 NS.RegisterNamedMob(28303, {
     name = "Drakkari Water Binder",
     subtitle = "Ice troll · Drakkari tribe",
@@ -975,7 +955,6 @@ NS.RegisterNamedMob(28303, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Water Binders are ice trolls located in Drak'Sotra Fields of Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Bolt",
@@ -1021,7 +1000,7 @@ NS.RegisterNamedMob(29699, {
 -- === END: 29699 ===
 
 -- === ENTRY: 28803 ===
--- generated: 23a4fee64f10
+-- generated: 38b07b1ac66f
 NS.RegisterNamedMob(28803, {
     name = "Drakuru's Guard",
     subtitle = "Scourge troll · Drakuru trolls",
@@ -1036,7 +1015,6 @@ NS.RegisterNamedMob(28803, {
         { "Status", "Killable" },
     },
     summary = [=[Drakuru's Guards are Scourge trolls located in Voltarus in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -1100,7 +1078,7 @@ NS.RegisterNamedMob(28873, {
 -- === END: 28873 ===
 
 -- === ENTRY: 28034 ===
--- generated: d080788ecb95
+-- generated: f4f24452f442
 NS.RegisterNamedMob(28034, {
     name = "Drakkari Snake Handler",
     subtitle = "Ice troll · Drakkari tribe",
@@ -1117,7 +1095,6 @@ NS.RegisterNamedMob(28034, {
     summary = [=[
         Drakkari Snake Handlers are ice trolls located in Zul'Drak. They use the power of Sseratus and summon snakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood of Sseratus",
@@ -1142,7 +1119,7 @@ NS.RegisterNamedMob(28034, {
 -- === END: 28034 ===
 
 -- === ENTRY: 29697 ===
--- generated: b34868699843
+-- generated: a12229896012
 NS.RegisterNamedMob(29697, {
     name = "Drakuru Prophet",
     subtitle = "Scourge troll · Drakuru",
@@ -1157,7 +1134,6 @@ NS.RegisterNamedMob(29697, {
         { "Status", "Killable" },
     },
     summary = [=[Drakuru Prophets are Scourge trolls located around Rageclaw Den and Light's Breach in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50366,
@@ -1178,7 +1154,7 @@ NS.RegisterNamedMob(29697, {
 -- === END: 29697 ===
 
 -- === ENTRY: 28414 ===
--- generated: 2fbb4b3d5b0a
+-- generated: b3b11b73cd61
 NS.RegisterNamedMob(28414, {
     name = "Drakkari Captive",
     subtitle = "Ice troll · Drakkari tribe",
@@ -1195,7 +1171,6 @@ NS.RegisterNamedMob(28414, {
     summary = [=[
         Drakkari Captives are ice trolls located in Drak'Sotra in Zul'Drak. They spawn from Nerubian Cocoons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54451,
@@ -1211,7 +1186,7 @@ NS.RegisterNamedMob(28414, {
 -- === END: 28414 ===
 
 -- === ENTRY: 29698 ===
--- generated: 5545aa2dd100
+-- generated: c09638ba7d7d
 NS.RegisterNamedMob(29698, {
     name = "Drakuru Raptor",
     subtitle = "Raptor · Drakuru trolls",
@@ -1228,7 +1203,6 @@ NS.RegisterNamedMob(29698, {
     summary = [=[
         Drakuru Raptors are raptors walking on the path leading to Drak'Tharon Keep in Zul'Drak. They carry Drakuru Raptor Riders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54487,
@@ -1242,7 +1216,7 @@ NS.RegisterNamedMob(29698, {
 -- === END: 29698 ===
 
 -- === ENTRY: 28203 ===
--- generated: 95d3c1aef81c
+-- generated: 2eadfe639ebc
 NS.RegisterNamedMob(28203, {
     name = "Gorged Lurking Basilisk",
     subtitle = "Basilisk",
@@ -1258,7 +1232,6 @@ NS.RegisterNamedMob(28203, {
     summary = [=[
         Gorged Lurking Basilisk are basilisks located at Drak'Agal in Zul'Drak. Having been fed five Zul'Drak Rats, these Lurking Basilisks have become docile, allowing for the harvest of the fragile crystals growing on them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54470,
@@ -1280,7 +1253,7 @@ NS.RegisterNamedMob(28203, {
 -- === END: 28203 ===
 
 -- === ENTRY: 30024 ===
--- generated: 9424ef469be5
+-- generated: ec0928d925d6
 NS.RegisterNamedMob(30024, {
     name = "Gargoral the Water Lord",
     subtitle = "Water revenant",
@@ -1295,7 +1268,6 @@ NS.RegisterNamedMob(30024, {
     summary = [=[
         Gargoral the Water Lord is one of the four revenants that spawn during the battles at the Amphitheater of Anguish in Zul'Drak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55909,
@@ -1315,7 +1287,7 @@ NS.RegisterNamedMob(30024, {
 -- === END: 30024 ===
 
 -- === ENTRY: 30043 ===
--- generated: ce3ccd84cbd7
+-- generated: 1c23ada8ae21
 NS.RegisterNamedMob(30043, {
     name = "Fiend of Earth",
     subtitle = "Named Creature",
@@ -1328,7 +1300,6 @@ NS.RegisterNamedMob(30043, {
     summary = [=[
         Fiends of Earth are found on the sides of the Amphitheater of Anguish in Zul'Drak. They appear during The Amphitheater of Anguish: From Beyond! when the chosen enemy is Erathius, King of Dirt. While they assist from the sides, they cannot be harmed. When the elemental lord reaches 50% health, the fiends will join the fight in the arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55886,
@@ -1342,7 +1313,7 @@ NS.RegisterNamedMob(30043, {
 -- === END: 30043 ===
 
 -- === ENTRY: 30021 ===
--- generated: 0fcb97b16a32
+-- generated: 033700c33570
 NS.RegisterNamedMob(30021, {
     name = "Enormos",
     subtitle = "Mammoth",
@@ -1359,7 +1330,6 @@ NS.RegisterNamedMob(30021, {
 
         You must defeat him (temporarily), which knocks him off Enormos. Your party's tank can then mount Enormos, and make use of the Mammoth's abilities to tank, damage, and finally defeat Vladof.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55982,
@@ -1405,7 +1375,7 @@ NS.RegisterNamedMob(28495, {
 -- === END: 28495 ===
 
 -- === ENTRY: 33776 ===
--- generated: d3039b41519f
+-- generated: 006bf76d9887
 NS.RegisterNamedMob(33776, {
     name = "Gondria",
     subtitle = "Spectral saber",
@@ -1420,7 +1390,6 @@ NS.RegisterNamedMob(33776, {
     summary = [=[
         Gondria is a rare elite spectral frostsaber found in Zul'Drak. Hunters require the 31 point Exotic Beasts talent in order to tame it. Gondria has the appearance of a spectral saber cat, which was unique until patch 4.2.0.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61186,
@@ -1446,7 +1415,7 @@ NS.RegisterNamedMob(33776, {
 -- === END: 33776 ===
 
 -- === ENTRY: 28882 ===
--- generated: c97540e70a20
+-- generated: 0a7ee40ec3cb
 NS.RegisterNamedMob(28882, {
     name = "Enchanted Tiki Warrior",
     subtitle = "Enchanted tiki",
@@ -1461,7 +1430,6 @@ NS.RegisterNamedMob(28882, {
     summary = [=[
         The Enchanted Tiki Warriors are mobs found at Zol'Maz Stronghold in Zul'Drak. They have the appearance of a levitating tiki mask, while the body is invisible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54657,
@@ -1492,7 +1460,7 @@ NS.RegisterNamedMob(28882, {
 -- === END: 28882 ===
 
 -- === ENTRY: 29327 ===
--- generated: 968cdcae8d1e
+-- generated: 2a5bebf5293a
 NS.RegisterNamedMob(29327, {
     name = "Frost Leopard",
     subtitle = "Snow leopard",
@@ -1506,7 +1474,6 @@ NS.RegisterNamedMob(29327, {
         { "Status", "Killable" },
     },
     summary = [=[Frost Leopards are snow leopards found around Pools of Jin'Alai in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54668,
@@ -1526,7 +1493,7 @@ NS.RegisterNamedMob(29327, {
 -- === END: 29327 ===
 
 -- === ENTRY: 30025 ===
--- generated: 371aa976325b
+-- generated: eda496221d81
 NS.RegisterNamedMob(30025, {
     name = "Erathius, King of Dirt",
     subtitle = "Earth revenant",
@@ -1541,7 +1508,6 @@ NS.RegisterNamedMob(30025, {
     summary = [=[
         Erathius, King of Dirt is one of the four revenants that spawn during the battles at the Amphitheater of Anguish in Zul'Drak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55918,
@@ -1561,7 +1527,7 @@ NS.RegisterNamedMob(30025, {
 -- === END: 30025 ===
 
 -- === ENTRY: 30045 ===
--- generated: 67db2287c287
+-- generated: 92fc37cbcc26
 NS.RegisterNamedMob(30045, {
     name = "Fiend of Air",
     subtitle = "Named Creature",
@@ -1574,7 +1540,6 @@ NS.RegisterNamedMob(30045, {
     summary = [=[
         Fiends of Air are found on the sides of the Amphitheater of Anguish in Zul'Drak. They appear during The Amphitheater of Anguish: From Beyond! when the chosen enemy is Az'Barin, Prince of the Gust. While they assist from the sides, they cannot be harmed. When the elemental lord reaches 50% health, the fiends will join the fight in the arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55881,
@@ -1595,7 +1560,7 @@ NS.RegisterNamedMob(30045, {
 -- === END: 30045 ===
 
 -- === ENTRY: 28918 ===
--- generated: d51ac5f07963
+-- generated: b5175c9f629f
 NS.RegisterNamedMob(28918, {
     name = "Drek'Maz",
     subtitle = "Ice troll",
@@ -1611,7 +1576,6 @@ NS.RegisterNamedMob(28918, {
     summary = [=[
         Drek'Maz is an ice troll located at Zol'Maz Stronghold in Zul'Drak. He is the son of Warlord Zol'Maz and Tiri and a brother of Yara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1652,7 +1616,7 @@ NS.RegisterNamedMob(28918, {
 -- === END: 28918 ===
 
 -- === ENTRY: 30044 ===
--- generated: 0f5906995949
+-- generated: 398bd50d9242
 NS.RegisterNamedMob(30044, {
     name = "Fiend of Water",
     subtitle = "Named Creature",
@@ -1665,7 +1629,6 @@ NS.RegisterNamedMob(30044, {
     summary = [=[
         Fiends of Water are found on the sides of the Amphitheater of Anguish in Zul'Drak. They appear during The Amphitheater of Anguish: From Beyond! when the chosen enemy is Gargoral the Water Lord. While they assist from the sides, they cannot be harmed. When the elemental lord reaches 50% health, the fiends will join the fight in the arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55889,
@@ -1684,7 +1647,7 @@ NS.RegisterNamedMob(30044, {
 -- === END: 30044 ===
 
 -- === ENTRY: 32471 ===
--- generated: d76a0597788c
+-- generated: 60b0fd5764dd
 NS.RegisterNamedMob(32471, {
     name = "Griegen",
     subtitle = "Wight · Scourge",
@@ -1699,7 +1662,6 @@ NS.RegisterNamedMob(32471, {
         { "Status", "Killable" },
     },
     summary = [=[Griegen is a rare wight found in the lowest tier of Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51334,
@@ -1807,7 +1769,7 @@ NS.RegisterNamedMob(28452, {
 -- === END: 28452 ===
 
 -- === ENTRY: 30042 ===
--- generated: d128a756d1b4
+-- generated: 8d77975ec9d7
 NS.RegisterNamedMob(30042, {
     name = "Fiend of Fire",
     subtitle = "Named Creature",
@@ -1820,7 +1782,6 @@ NS.RegisterNamedMob(30042, {
     summary = [=[
         Fiends of Fire are found on the sides of the Amphitheater of Anguish in Zul'Drak. They appear during The Amphitheater of Anguish: From Beyond! when the chosen enemy is Duke Singen. While they assist from the sides, they cannot be harmed. When the elemental lord reaches 50% health, the fiends will join the fight in the arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55872,
@@ -1834,7 +1795,7 @@ NS.RegisterNamedMob(30042, {
 -- === END: 30042 ===
 
 -- === ENTRY: 28759 ===
--- generated: b9bcc8d5e782
+-- generated: c9bd3063c5b0
 NS.RegisterNamedMob(28759, {
     name = "Flying Fiend",
     subtitle = "Gargoyle · Scourge",
@@ -1850,7 +1811,6 @@ NS.RegisterNamedMob(28759, {
         { "Status", "Killable" },
     },
     summary = [=[Flying Fiends are gargoyles flying between the Reliquary of Pain and Voltarus in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16564,
@@ -1896,7 +1856,7 @@ NS.RegisterNamedMob(28851, {
 -- === END: 28851 ===
 
 -- === ENTRY: 28411 ===
--- generated: 11d4df8f3db6
+-- generated: cff35fac6827
 NS.RegisterNamedMob(28411, {
     name = "Frozen Earth",
     subtitle = "Ice elemental",
@@ -1910,7 +1870,6 @@ NS.RegisterNamedMob(28411, {
         { "Status", "Killable" },
     },
     summary = [=[Frozen Earths are ice elementals located in Drak'Mabwa in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54532,
@@ -1970,7 +1929,7 @@ NS.RegisterNamedMob(30110, {
 -- === END: 30110 ===
 
 -- === ENTRY: 29237 ===
--- generated: 16e9b66f9e3f
+-- generated: a1b3bde563b9
 NS.RegisterNamedMob(29237, {
     name = "Gundrak Fire-eater",
     subtitle = "Ice troll · Drakkari tribe",
@@ -1987,7 +1946,6 @@ NS.RegisterNamedMob(29237, {
     summary = [=[
         Gundrak Fire-eaters are ice trolls located in Zol'Heb, the path leading to Gundrak and around Gundrak in Zul'Drak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54682,
@@ -2001,7 +1959,7 @@ NS.RegisterNamedMob(29237, {
 -- === END: 29237 ===
 
 -- === ENTRY: 29235 ===
--- generated: c8df47388c5c
+-- generated: 1c67f7b2d54f
 NS.RegisterNamedMob(29235, {
     name = "Gundrak Savage",
     subtitle = "Ice troll · Drakkari tribe",
@@ -2016,7 +1974,6 @@ NS.RegisterNamedMob(29235, {
         { "Status", "Killable" },
     },
     summary = [=[Gundrak Savages are ice trolls found around the outside of Gundrak in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Savagery",
@@ -2029,7 +1986,7 @@ NS.RegisterNamedMob(29235, {
 -- === END: 29235 ===
 
 -- === ENTRY: 29332 ===
--- generated: 0fd5818ea16b
+-- generated: 937afa34a0c5
 NS.RegisterNamedMob(29332, {
     name = "Gundrak Bat Rider",
     subtitle = "Ice troll · Drakkari tribe",
@@ -2044,7 +2001,6 @@ NS.RegisterNamedMob(29332, {
         { "Status", "Killable" },
     },
     summary = [=[Gundrak Bat Riders are ice trolls located in Gundrak in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54684,
@@ -2058,7 +2014,7 @@ NS.RegisterNamedMob(29332, {
 -- === END: 29332 ===
 
 -- === ENTRY: 29236 ===
--- generated: fa05ac5d282b
+-- generated: a2208c7573e7
 NS.RegisterNamedMob(29236, {
     name = "Gundrak Brute",
     subtitle = "Dire troll · Drakkari tribe",
@@ -2075,7 +2031,6 @@ NS.RegisterNamedMob(29236, {
     summary = [=[
         Gundrak Brutes are dire trolls located in Zol'Heb, the road to Gundrak, and around Gundrak in Zul'Drak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54678,
@@ -2113,7 +2068,7 @@ NS.RegisterNamedMob(28600, {
 -- === END: 28600 ===
 
 -- === ENTRY: 28257 ===
--- generated: a7c5946199c2
+-- generated: c576faf196c3
 NS.RegisterNamedMob(28257, {
     name = "Hath'ar Necromagus",
     subtitle = "Crypt fiend · Hath'ar",
@@ -2130,7 +2085,6 @@ NS.RegisterNamedMob(28257, {
     summary = [=[
         Hath'ar Necromagi are crypt fiends near the crashed necropolis Kolramas in Zul'Drak. They are raising the fallen members of the Argent Crusade and using them against them. In response to this Sergeant Moonshard has called for their deaths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54491,
@@ -2158,7 +2112,7 @@ NS.RegisterNamedMob(28257, {
 -- === END: 28257 ===
 
 -- === ENTRY: 28403 ===
--- generated: 66622e0ca6e9
+-- generated: 1c02d586bca3
 NS.RegisterNamedMob(28403, {
     name = "Har'koan Subduer",
     subtitle = "Ice troll",
@@ -2172,7 +2126,6 @@ NS.RegisterNamedMob(28403, {
         { "Status", "Killable" },
     },
     summary = [=[Har'koan Subduers are ice trolls located in the Altar of Har'koa in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8364,
@@ -2197,7 +2150,7 @@ NS.RegisterNamedMob(28403, {
 -- === END: 28403 ===
 
 -- === ENTRY: 28636 ===
--- generated: 6c12491bf951
+-- generated: 0792614863ac
 NS.RegisterNamedMob(28636, {
     name = "Heb'Jin",
     subtitle = "Ice troll · Drakkari",
@@ -2212,7 +2165,6 @@ NS.RegisterNamedMob(28636, {
         { "Status", "Killable" },
     },
     summary = [=[Heb'Jin is an ice troll located at the Heb'Drakkar in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ground Smash",
@@ -2247,7 +2199,7 @@ NS.RegisterNamedMob(28636, {
 -- === END: 28636 ===
 
 -- === ENTRY: 28756 ===
--- generated: 248f5fed9778
+-- generated: 88e4f5dec3f2
 NS.RegisterNamedMob(28756, {
     name = "High Priest Hawinni",
     subtitle = "Dire troll",
@@ -2263,7 +2215,6 @@ NS.RegisterNamedMob(28756, {
     summary = [=[
         High Priest Hawinni is one of the so-called worshipers that Quetz'lun's Spirit cursed and dragged into her underworld.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50420,
@@ -2286,7 +2237,7 @@ NS.RegisterNamedMob(28756, {
 -- === END: 28756 ===
 
 -- === ENTRY: 29334 ===
--- generated: 8f6c698e2cee
+-- generated: 6fff01e84781
 NS.RegisterNamedMob(29334, {
     name = "Gundrak Raptor",
     subtitle = "Raptor",
@@ -2300,7 +2251,6 @@ NS.RegisterNamedMob(29334, {
         { "Status", "Killable" },
     },
     summary = [=[Gundrak Raptors are raptors found near Gundrak in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54487,
@@ -2325,7 +2275,7 @@ NS.RegisterNamedMob(29334, {
 -- === END: 29334 ===
 
 -- === ENTRY: 28597 ===
--- generated: e9cd0c97885e
+-- generated: e5ab25ab7486
 NS.RegisterNamedMob(28597, {
     name = "Guardian of Zim'Rhuk",
     subtitle = "Drakkari golem · Zim'Rhuk",
@@ -2339,7 +2289,6 @@ NS.RegisterNamedMob(28597, {
         { "Location", "Zim'Rhuk, Zul'Drak" },
     },
     summary = [=[Guardians of Zim'Rhuk are drakkari golems that guard Zim'Rhuk in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54565,
@@ -2404,7 +2353,7 @@ NS.RegisterNamedMob(28258, {
 -- === END: 28258 ===
 
 -- === ENTRY: 28412 ===
--- generated: 913b9ef3fcaa
+-- generated: a1924b41166c
 NS.RegisterNamedMob(28412, {
     name = "Hath'ar Broodmaster",
     subtitle = "Crypt fiend · Hath'ar",
@@ -2421,7 +2370,6 @@ NS.RegisterNamedMob(28412, {
     summary = [=[
         Hath'ar Broodmaster are crypt fiends located in Drak'Sotra and have come from the crashed necropolis Kolramas in Zul'Drak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -2441,7 +2389,7 @@ NS.RegisterNamedMob(28412, {
 -- === END: 28412 ===
 
 -- === ENTRY: 29319 ===
--- generated: a5ee36688c1c
+-- generated: 73804dd93aae
 NS.RegisterNamedMob(29319, {
     name = "Icepaw Bear",
     subtitle = "Polar bear",
@@ -2455,7 +2403,6 @@ NS.RegisterNamedMob(29319, {
         { "Status", "Killable" },
     },
     summary = [=[Icepaw Bears are polar bears found near near the Altar of Rhunok and Altar of Har'koa in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54632,
@@ -2475,7 +2422,7 @@ NS.RegisterNamedMob(29319, {
 -- === END: 29319 ===
 
 -- === ENTRY: 28035 ===
--- generated: 1fcc78ba8068
+-- generated: 66fbd38ccdff
 NS.RegisterNamedMob(28035, {
     name = "Priest of Sseratus",
     subtitle = "Ice troll",
@@ -2489,7 +2436,6 @@ NS.RegisterNamedMob(28035, {
         { "Status", "Killable" },
     },
     summary = [=[Priests of Sseratus are ice troll followers of Sseratus located in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54482,
@@ -2517,7 +2463,7 @@ NS.RegisterNamedMob(28035, {
 -- === END: 28035 ===
 
 -- === ENTRY: 29028 ===
--- generated: fea5fd524cc9
+-- generated: e1af9ed247dd
 NS.RegisterNamedMob(29028, {
     name = "Prophet of Akali",
     subtitle = "Ice troll",
@@ -2532,7 +2478,6 @@ NS.RegisterNamedMob(29028, {
         { "Status", "Killable, Deceased (lore)" },
     },
     summary = [=[Prophet of Akali is summoned by Prophet of Akali Convocation in Zol'Heb in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52982,
@@ -2584,7 +2529,7 @@ NS.RegisterNamedMob(29028, {
 -- === END: 29028 ===
 
 -- === ENTRY: 28145 ===
--- generated: 7b109262970b
+-- generated: 65ee87ceeaa5
 NS.RegisterNamedMob(28145, {
     name = "Lurking Basilisk",
     subtitle = "Basilisk",
@@ -2600,7 +2545,6 @@ NS.RegisterNamedMob(28145, {
     summary = [=[
         Lurking Basilisk are basilisks located at Drak'Agal in Zul'Drak. Feeding them with Zul'Drak Rats will cause them to become gorged and docile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54470,
@@ -2622,7 +2566,7 @@ NS.RegisterNamedMob(28145, {
 -- === END: 28145 ===
 
 -- === ENTRY: 29129 ===
--- generated: d2763d9eed77
+-- generated: 3008ca8bc9d3
 NS.RegisterNamedMob(29129, {
     name = "Lost Drakkari Spirit",
     subtitle = "Ice troll · Drakkari tribe",
@@ -2637,7 +2581,6 @@ NS.RegisterNamedMob(29129, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Drakkari Spirits are ice troll ghosts located at Pools of Zha'Jin in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -2658,7 +2601,7 @@ NS.RegisterNamedMob(29129, {
 -- === END: 29129 ===
 
 -- === ENTRY: 29821 ===
--- generated: b65c70971516
+-- generated: e66f24e0c1ad
 NS.RegisterNamedMob(29821, {
     name = "Prince Navarius",
     subtitle = "San'layn, Scourge",
@@ -2673,7 +2616,6 @@ NS.RegisterNamedMob(29821, {
     summary = [=[
         Prince Navarius is a Darkfallen of the San'layn that can be found in Zul'Drak. He masterminded the creation of the massive flesh titan, Thrym and other flesh giants by using the corpses of local storm giants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55706,
@@ -2740,7 +2682,7 @@ NS.RegisterNamedMob(28861, {
 -- === END: 28861 ===
 
 -- === ENTRY: 28417 ===
--- generated: bd84933c7e81
+-- generated: e60c199d1b06
 NS.RegisterNamedMob(28417, {
     name = "Priest of Rhunok",
     subtitle = "Ice troll",
@@ -2756,7 +2698,6 @@ NS.RegisterNamedMob(28417, {
     summary = [=[
         Priests of Rhunok are ice trolls located in the Altar of Rhunok in Zul'Drak. At Drak'Mabwa, they are channeling magic into the Prophet of Rhunok.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9734,
@@ -2786,7 +2727,7 @@ NS.RegisterNamedMob(28417, {
 -- === END: 28417 ===
 
 -- === ENTRY: 28752 ===
--- generated: f7c743911837
+-- generated: 6bed6e250f57
 NS.RegisterNamedMob(28752, {
     name = "High Priest Mu'funu",
     subtitle = "Ice troll",
@@ -2802,7 +2743,6 @@ NS.RegisterNamedMob(28752, {
     summary = [=[
         High Priest Mu'funu is one of the "so-called" worshippers that Quetz'lun's Spirit cursed and dragged into her underworld.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20820,
@@ -2832,7 +2772,7 @@ NS.RegisterNamedMob(28752, {
 -- === END: 28752 ===
 
 -- === ENTRY: 28494 ===
--- generated: 0b793536c1da
+-- generated: 1cede1f19645
 NS.RegisterNamedMob(28494, {
     name = "Kutube'sa",
     subtitle = "Ice troll · Drakkari",
@@ -2849,7 +2789,6 @@ NS.RegisterNamedMob(28494, {
     summary = [=[
         Kutube'sa is an ice troll located at the Pools of Jin'Alai in Zul'Drak. He guards the Treasure of Kutube'sa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57793,
@@ -2919,7 +2858,7 @@ NS.RegisterNamedMob(28413, {
 -- === END: 28413 ===
 
 -- === ENTRY: 28848 ===
--- generated: 26a8b3d00ef3
+-- generated: 2c95d908bced
 NS.RegisterNamedMob(28848, {
     name = "Prophet of Har'koa",
     subtitle = "Ice troll · Drakkari tribe",
@@ -2934,7 +2873,6 @@ NS.RegisterNamedMob(28848, {
         { "Status", "Killable" },
     },
     summary = [=[The Prophet of Har'koa is an ice troll located at the Altar of Har'koa in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52719,
@@ -2973,7 +2911,7 @@ NS.RegisterNamedMob(28274, {
 -- === END: 28274 ===
 
 -- === ENTRY: 28504 ===
--- generated: 15786c147a15
+-- generated: 75a157965aab
 NS.RegisterNamedMob(28504, {
     name = "Jin'Alai Medicine Man",
     subtitle = "Ice troll",
@@ -2987,7 +2925,6 @@ NS.RegisterNamedMob(28504, {
         { "Status", "Killable" },
     },
     summary = [=[Jin'Alai Medicine Men are ice trolls located at the Pools of Jin'Alai in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54633,
@@ -3030,7 +2967,7 @@ NS.RegisterNamedMob(28599, {
 -- === END: 28599 ===
 
 -- === ENTRY: 28323 ===
--- generated: 9223f2ab7dab
+-- generated: fa4804b45552
 NS.RegisterNamedMob(28323, {
     name = "Mossy Rampager",
     subtitle = "Bog beast",
@@ -3044,7 +2981,6 @@ NS.RegisterNamedMob(28323, {
         { "Status", "Killable" },
     },
     summary = [=[Mossy Rampagers are bog beasts found at Drak'Agal in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54477,
@@ -3069,7 +3005,7 @@ NS.RegisterNamedMob(28323, {
 -- === END: 28323 ===
 
 -- === ENTRY: 28255 ===
--- generated: fede75b534b7
+-- generated: 530e966d0cd9
 NS.RegisterNamedMob(28255, {
     name = "Malas the Corrupter",
     subtitle = "Nerubian sage · Scourge",
@@ -3086,7 +3022,6 @@ NS.RegisterNamedMob(28255, {
     summary = [=[
         Malas the Corrupter is an elite nerubian sage, and the leader of the Hath'ar and crashed necropolis Kolramas in Zul'Drak. He often seems to be casting something. Sergeant Moonshard at Drak'Sotra wants him killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58579,
@@ -3122,7 +3057,7 @@ NS.RegisterNamedMob(28255, {
 -- === END: 28255 ===
 
 -- === ENTRY: 28388 ===
--- generated: b3b13b0d5bb2
+-- generated: 128906a472c2
 NS.RegisterNamedMob(28388, {
     name = "Jin'Alai Warrior",
     subtitle = "Ice troll",
@@ -3136,7 +3071,6 @@ NS.RegisterNamedMob(28388, {
         { "Status", "Killable" },
     },
     summary = [=[Jin'Alai Warriors are ice trolls who can be found at the Pools of Jin'Alai in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54630,
@@ -3244,7 +3178,7 @@ NS.RegisterNamedMob(28416, {
 -- === END: 28416 ===
 
 -- === ENTRY: 28068 ===
--- generated: 4b9987a12f84
+-- generated: 094de3456245
 NS.RegisterNamedMob(28068, {
     name = "Prophet of Sseratus",
     subtitle = "Ice troll",
@@ -3260,7 +3194,6 @@ NS.RegisterNamedMob(28068, {
     summary = [=[
         The Prophet of Sseratus is a giant former Drakkari troll. According to the quests around the Altar of Sseratus, he and other Drakkari killed the loa god Sseratus and drank his blood. The Prophet seems to have the greatest effect from this. Hexxer Ubungo wants him slain for the quest Too Much of a Good Thing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -3294,7 +3227,7 @@ NS.RegisterNamedMob(28068, {
 -- === END: 28068 ===
 
 -- === ENTRY: 28442 ===
--- generated: cb2f3d78784c
+-- generated: 440bef34c4ce
 NS.RegisterNamedMob(28442, {
     name = "Prophet of Rhunok",
     subtitle = "Ice troll",
@@ -3310,7 +3243,6 @@ NS.RegisterNamedMob(28442, {
     summary = [=[
         The Prophet of Rhunok is an ice troll found at the bottom of the lake in Drak'Mabwa. He was once the prophet to Rhunok until they betrayed him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49758,
@@ -3365,7 +3297,7 @@ NS.RegisterNamedMob(28026, {
 -- === END: 28026 ===
 
 -- === ENTRY: 28246 ===
--- generated: 5de55501e81d
+-- generated: 4c8af831b734
 NS.RegisterNamedMob(28246, {
     name = "Sky Terror",
     subtitle = "Gargoyle · Scourge",
@@ -3382,7 +3314,6 @@ NS.RegisterNamedMob(28246, {
     summary = [=[
         Sky Terrors are gargoyles attacking the Argent Stand in Zul'Drak. They circle above the battlefield but occasionally drop down, pick up an Argent Crusader or Argent Shieldman, lift them into the sky, and then drop them to their deaths. Commander Falstaav asks adventurers to hand out parachutes as a countermeasure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31273,
@@ -3400,7 +3331,7 @@ NS.RegisterNamedMob(28246, {
 -- === END: 28246 ===
 
 -- === ENTRY: 28671 ===
--- generated: a9c91ebc9bf7
+-- generated: 65e9ae528c5c
 NS.RegisterNamedMob(28671, {
     name = "Prophet of Quetz'lun",
     subtitle = "Skeletal wind serpent",
@@ -3417,7 +3348,6 @@ NS.RegisterNamedMob(28671, {
     summary = [=[
         Prophet of Quetz'lun is a large skeletal wind serpent found at the Altar of Quetz'lun in Zul'Drak. Before stealing the powers from Quetz'lun, he was an ice troll.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54606,
@@ -3438,7 +3368,7 @@ NS.RegisterNamedMob(28671, {
 -- === END: 28671 ===
 
 -- === ENTRY: 28575 ===
--- generated: 9915c6d792bb
+-- generated: 5888caa44426
 NS.RegisterNamedMob(28575, {
     name = "Rhunok's Tormentor",
     subtitle = "Ice troll · Drakkari tribe",
@@ -3453,7 +3383,6 @@ NS.RegisterNamedMob(28575, {
         { "Status", "Killable" },
     },
     summary = [=[Rhunok's Tormentor is an ice troll located at the Altar of Rhunok in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38556,
@@ -3484,7 +3413,7 @@ NS.RegisterNamedMob(28575, {
 -- === END: 28575 ===
 
 -- === ENTRY: 29664 ===
--- generated: dc48de4465e0
+-- generated: a473618ab526
 NS.RegisterNamedMob(29664, {
     name = "Ragemane",
     subtitle = "Lion seal",
@@ -3502,7 +3431,6 @@ NS.RegisterNamedMob(29664, {
 
         Chief Rageclaw had him since he was a pup as a gift from his brother-in-law. Later, when Rageclaw had been trading with the Drakuru trolls, the trolls first attacked Rageclaw, then Ragemane, which apparently drove him insane. Rageclaw asks adventurers to kill Ragemane and bring back his flipper as proof.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51492,
@@ -3530,7 +3458,7 @@ NS.RegisterNamedMob(29664, {
 -- === END: 29664 ===
 
 -- === ENTRY: 30017 ===
--- generated: 12a4c8ede718
+-- generated: 84b40f1a3693
 NS.RegisterNamedMob(30017, {
     name = "Stinkbeard",
     subtitle = "Magnataur",
@@ -3546,7 +3474,6 @@ NS.RegisterNamedMob(30017, {
     summary = [=[
         Stinkbeard is a magnataur lord from the Dragonblight. He is the second boss of the Amphitheater of Anguish.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50420,
@@ -3592,7 +3519,7 @@ NS.RegisterNamedMob(30017, {
 -- === END: 30017 ===
 
 -- === ENTRY: 28268 ===
--- generated: e58c59beed82
+-- generated: 6448d294575b
 NS.RegisterNamedMob(28268, {
     name = "Scourged Argent Footman",
     subtitle = "Ghoul · Scourge",
@@ -3607,7 +3534,6 @@ NS.RegisterNamedMob(28268, {
         { "Status", "Killable" },
     },
     summary = [=[Scourged Argent Footmen are ghouls found near Kolramas in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54451,
@@ -3623,7 +3549,7 @@ NS.RegisterNamedMob(28268, {
 -- === END: 28268 ===
 
 -- === ENTRY: 28747 ===
--- generated: 978f4e0aca6a
+-- generated: 5e0a88ab2e10
 NS.RegisterNamedMob(28747, {
     name = "Quetz'lun Worshipper",
     subtitle = "Ice troll",
@@ -3640,7 +3566,6 @@ NS.RegisterNamedMob(28747, {
 
         During combat, they transform into serpents.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54601,
@@ -3672,7 +3597,7 @@ NS.RegisterNamedMob(28747, {
 -- === END: 28747 ===
 
 -- === ENTRY: 28477 ===
--- generated: b79b84c427f5
+-- generated: dd1de056d2c5
 NS.RegisterNamedMob(28477, {
     name = "Scion of Quetz'lun",
     subtitle = "Wind serpent",
@@ -3686,7 +3611,6 @@ NS.RegisterNamedMob(28477, {
         { "Status", "Killable" },
     },
     summary = [=[Scions of Quetz'lun are wind serpents found at the Altar of Quetz'lun in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38193,
@@ -3705,7 +3629,7 @@ NS.RegisterNamedMob(28477, {
 -- === END: 28477 ===
 
 -- === ENTRY: 28802 ===
--- generated: 325b7796a509
+-- generated: 3d4664b3db74
 NS.RegisterNamedMob(28802, {
     name = "Servant of Drakuru",
     subtitle = "Scourge troll · Drakuru trolls",
@@ -3720,7 +3644,6 @@ NS.RegisterNamedMob(28802, {
         { "Status", "Killable" },
     },
     summary = [=[Servants of Drakuru are Scourge trolls located in the Reliquary of Pain in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ferocious Enrage",
@@ -3757,7 +3680,7 @@ NS.RegisterNamedMob(28802, {
 -- === END: 28802 ===
 
 -- === ENTRY: 28564 ===
--- generated: 6a658d7dd051
+-- generated: e79a7a5f0ccf
 NS.RegisterNamedMob(28564, {
     name = "Putrid Abomination",
     subtitle = "Abomination · Scourge",
@@ -3772,7 +3695,6 @@ NS.RegisterNamedMob(28564, {
         { "Status", "Killable" },
     },
     summary = [=[Putrid Abominations are abominations located at the Reliquary of Agony in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54340,
@@ -3793,7 +3715,7 @@ NS.RegisterNamedMob(28564, {
 -- === END: 28564 ===
 
 -- === ENTRY: 30019 ===
--- generated: 606c6e417598
+-- generated: 4b25e1a2ad00
 NS.RegisterNamedMob(30019, {
     name = "Duke Singen",
     subtitle = "Fire revenant",
@@ -3808,7 +3730,6 @@ NS.RegisterNamedMob(30019, {
     summary = [=[
         Duke Singen is one of the four revenants that spawn during the battles at the Amphitheater of Anguish in Zul'Drak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55916,
@@ -3828,7 +3749,7 @@ NS.RegisterNamedMob(30019, {
 -- === END: 30019 ===
 
 -- === ENTRY: 28748 ===
--- generated: d78be07013c9
+-- generated: 26226c16bbf2
 NS.RegisterNamedMob(28748, {
     name = "Serpent-Touched Berserker",
     subtitle = "Dire troll",
@@ -3841,7 +3762,6 @@ NS.RegisterNamedMob(28748, {
         { "Location", "Spirit world of Altar of Quetz'lun; Zul'Drak" },
     },
     summary = [=[Serpent-Touched Berserkers are ice dire trolls found in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54593,
@@ -3920,7 +3840,7 @@ NS.RegisterNamedMob(28118, {
 -- === END: 28118 ===
 
 -- === ENTRY: 30020 ===
--- generated: eda897925a84
+-- generated: c739a6661ca7
 NS.RegisterNamedMob(30020, {
     name = "Orinoko Tuskbreaker",
     subtitle = "Tuskarr",
@@ -3935,7 +3855,6 @@ NS.RegisterNamedMob(30020, {
     summary = [=[
         Orinoko Tuskbreaker is a tuskarr abandoned in his youth. He is the fourth boss in the Amphitheater of Anguish. At some point when battled he summons his pet Whisker to help him. When Orinoko is killed the seal despawns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -3994,7 +3913,7 @@ NS.RegisterNamedMob(28519, {
 -- === END: 28519 ===
 
 -- === ENTRY: 30022 ===
--- generated: 00444e1a203a
+-- generated: 8c1554acff43
 NS.RegisterNamedMob(30022, {
     name = "Vladof the Butcher",
     subtitle = "Vrykul",
@@ -4010,7 +3929,6 @@ NS.RegisterNamedMob(30022, {
     summary = [=[
         Vladof the Butcher is a vrykul champion from the steppes of Icecrown, riding on the back of his mammoth Enormos. He is the sixth and final boss of the Amphitheater of Anguish. The tactic is to tank him until he dismounts. One of the party members can then take his mammoth mount to use it against him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55974,
@@ -4103,7 +4021,7 @@ NS.RegisterNamedMob(28243, {
 -- === END: 28243 ===
 
 -- === ENTRY: 28158 ===
--- generated: e0cd573b2290
+-- generated: 29b7706d6d27
 NS.RegisterNamedMob(28158, {
     name = "Withered Argent Footman",
     subtitle = "Ghoul · Scourge",
@@ -4120,7 +4038,6 @@ NS.RegisterNamedMob(28158, {
     summary = [=[
         Withered Argent Footmen are ghouls located in Drak'Sotra in Zul'Drak. They used to be members of the Argent Crusade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54451,
@@ -4140,7 +4057,7 @@ NS.RegisterNamedMob(28158, {
 -- === END: 28158 ===
 
 -- === ENTRY: 28342 ===
--- generated: 665723d1db51
+-- generated: 437beb14e325
 NS.RegisterNamedMob(28342, {
     name = "Trapdoor Ambusher",
     subtitle = "Spider",
@@ -4154,7 +4071,6 @@ NS.RegisterNamedMob(28342, {
         { "Status", "Killable" },
     },
     summary = [=[Trapdoor Ambushers are spiders found east of Drak'Sotra Fields in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -4170,7 +4086,7 @@ NS.RegisterNamedMob(28342, {
 -- === END: 28342 ===
 
 -- === ENTRY: 29450 ===
--- generated: 5f1b886b3085
+-- generated: f7deb5a166cf
 NS.RegisterNamedMob(29450, {
     name = "Vargul Runelord",
     subtitle = "Vargul · Scourge",
@@ -4185,7 +4101,6 @@ NS.RegisterNamedMob(29450, {
         { "Status", "Killable" },
     },
     summary = [=[Vargul Runelords are vargul located in Thrym's End in Zul'Drak. Some are casting magic into Gymer.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54512,
@@ -4220,7 +4135,7 @@ NS.RegisterNamedMob(29450, {
 -- === END: 29450 ===
 
 -- === ENTRY: 29452 ===
--- generated: c4936882d0e0
+-- generated: 0073b3172152
 NS.RegisterNamedMob(29452, {
     name = "Vargul Blighthound",
     subtitle = "Darkhound · Vargul",
@@ -4236,7 +4151,6 @@ NS.RegisterNamedMob(29452, {
         { "Status", "Killable" },
     },
     summary = [=[Vargul Blighthounds are darkhounds that roam Thrym's End in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50047,
@@ -4259,7 +4173,7 @@ NS.RegisterNamedMob(29452, {
 -- === END: 29452 ===
 
 -- === ENTRY: 30113 ===
--- generated: d3b2af2fdead
+-- generated: c8e824063ddd
 NS.RegisterNamedMob(30113, {
     name = "Whisker",
     subtitle = "Lion seal",
@@ -4274,7 +4188,6 @@ NS.RegisterNamedMob(30113, {
     summary = [=[
         Whisker is Orinoko Tuskbreaker's pet lion seal summoned at the Amphitheater of Anguish in Zul'Drak. He despawns when Orinoko is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50169,
@@ -4312,7 +4225,7 @@ NS.RegisterNamedMob(29887, {
 -- === END: 29887 ===
 
 -- === ENTRY: 29451 ===
--- generated: fae3622095e2
+-- generated: 56d95e11f100
 NS.RegisterNamedMob(29451, {
     name = "Vargul Slayer",
     subtitle = "Vargul · Scourge",
@@ -4327,7 +4240,6 @@ NS.RegisterNamedMob(29451, {
         { "Status", "Killable" },
     },
     summary = [=[Vargul Slayers are vargul found in Thrym's End in Zul'Drak. Some are casting magic into Gymer.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36789,
@@ -4358,7 +4270,7 @@ NS.RegisterNamedMob(29451, {
 -- === END: 29451 ===
 
 -- === ENTRY: 28221 ===
--- generated: b2b8f676fd52
+-- generated: 34fa1cb36806
 NS.RegisterNamedMob(28221, {
     name = "Trapdoor Crawler",
     subtitle = "Spider",
@@ -4372,7 +4284,6 @@ NS.RegisterNamedMob(28221, {
         { "Status", "Killable" },
     },
     summary = [=[Trapdoor Ambushers are spiders found in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -4386,7 +4297,7 @@ NS.RegisterNamedMob(28221, {
 -- === END: 28221 ===
 
 -- === ENTRY: 28916 ===
--- generated: 798f8f5b3c82
+-- generated: 4dfc36fb1d49
 NS.RegisterNamedMob(28916, {
     name = "Tiri",
     subtitle = "Ice troll",
@@ -4402,7 +4313,6 @@ NS.RegisterNamedMob(28916, {
     summary = [=[
         Tiri is an ice troll found in Zol'Maz Stronghold in Zul'Drak. She is the wife of Warlord Zol'Maz and the mother of Yara and Drek'Maz.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25058,
@@ -4429,7 +4339,7 @@ NS.RegisterNamedMob(28916, {
 -- === END: 28916 ===
 
 -- === ENTRY: 29449 ===
--- generated: 2947a114ff94
+-- generated: f7955d555563
 NS.RegisterNamedMob(29449, {
     name = "Vargul Deathwaker",
     subtitle = "Vargul",
@@ -4444,7 +4354,6 @@ NS.RegisterNamedMob(29449, {
         { "Status", "Killable" },
     },
     summary = [=[Vargul Deathwakers are vargul located in Thrym's End in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56038,
@@ -4478,7 +4387,7 @@ NS.RegisterNamedMob(29449, {
 -- === END: 29449 ===
 
 -- === ENTRY: 32475 ===
--- generated: 305cb48da4b1
+-- generated: ed0aacd6d500
 NS.RegisterNamedMob(32475, {
     name = "Terror Spinner",
     subtitle = "Bone spider",
@@ -4492,7 +4401,6 @@ NS.RegisterNamedMob(32475, {
         { "Status", "Killable" },
     },
     summary = [=[Terror Spinner is a rare bone spider found in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36839,
@@ -4553,7 +4461,7 @@ NS.RegisterNamedMob("water_waveling", {
 -- === END: water_waveling ===
 
 -- === ENTRY: 28754 ===
--- generated: 26227936c542
+-- generated: 093a4f950cef
 NS.RegisterNamedMob(28754, {
     name = "High Priestess Tua-Tua",
     subtitle = "Ice troll",
@@ -4569,7 +4477,6 @@ NS.RegisterNamedMob(28754, {
     summary = [=[
         High Priestess Tua-Tua is one of the "so-called" worshippers that Quetz'lun's Spirit cursed and dragged into her underworld.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13860,
@@ -4599,7 +4506,7 @@ NS.RegisterNamedMob(28754, {
 -- === END: 28754 ===
 
 -- === ENTRY: 29894 ===
--- generated: a185b834d80d
+-- generated: 90ac7a1aef4f
 NS.RegisterNamedMob(29894, {
     name = "Vargul Plaguetalon",
     subtitle = "Eagle",
@@ -4614,7 +4521,6 @@ NS.RegisterNamedMob(29894, {
         { "Status", "Killable" },
     },
     summary = [=[Vargul Plaguetalons are undead eagles that can be found flying around Thrym's End in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55079,
@@ -4632,7 +4538,7 @@ NS.RegisterNamedMob(29894, {
 -- === END: 29894 ===
 
 -- === ENTRY: 28233 ===
--- generated: 71d444dd521d
+-- generated: 565c9b10311f
 NS.RegisterNamedMob(28233, {
     name = "Zul'Drak Bat",
     subtitle = "Bat",
@@ -4646,7 +4552,6 @@ NS.RegisterNamedMob(28233, {
         { "Status", "Killable" },
     },
     summary = [=[Zul'Drak Bats are bats found between the Argent Stand and the Altar of Sseratus in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54663,
@@ -4660,7 +4565,7 @@ NS.RegisterNamedMob(28233, {
 -- === END: 28233 ===
 
 -- === ENTRY: 32447 ===
--- generated: 5876e642836a
+-- generated: 1e92b883b157
 NS.RegisterNamedMob(32447, {
     name = "Zul'Drak Sentinel",
     subtitle = "Drakkari golem",
@@ -4676,7 +4581,6 @@ NS.RegisterNamedMob(32447, {
     summary = [=[
         The Zul'Drak Sentinel is a rare elite drakkari golem that patrols the roads near The Argent Stand in Zul'Drak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55196,
@@ -4710,7 +4614,7 @@ NS.RegisterNamedMob(32447, {
 -- === END: 32447 ===
 
 -- === ENTRY: 28917 ===
--- generated: 40b4c5e30a8f
+-- generated: af67b3292bf9
 NS.RegisterNamedMob(28917, {
     name = "Yara",
     subtitle = "Ice troll",
@@ -4726,7 +4630,6 @@ NS.RegisterNamedMob(28917, {
     summary = [=[
         Yara is an ice troll found in Zol'Maz Stronghold in Zul'Drak. She is the daughter of Warlord Zol'Maz and Tiri, and a sister of Drek'Maz.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15618,
@@ -4780,7 +4683,7 @@ NS.RegisterNamedMob(30093, {
 -- === END: 30093 ===
 
 -- === ENTRY: 28902 ===
--- generated: c948e4c3ca75
+-- generated: 928ccca02b09
 NS.RegisterNamedMob(28902, {
     name = "Warlord Zol'Maz",
     subtitle = "Ice troll",
@@ -4794,7 +4697,6 @@ NS.RegisterNamedMob(28902, {
         { "Status", "Deceased (lore), Killable" },
     },
     summary = [=[Warlord Zol'Maz is an ice troll located in Zul'Drak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32323,
@@ -4839,7 +4741,7 @@ NS.RegisterNamedMob(28902, {
 -- === END: 28902 ===
 
 -- === ENTRY: 30014 ===
--- generated: 8e5a20b50aad
+-- generated: c8b55ce6f4fc
 NS.RegisterNamedMob(30014, {
     name = "Yggdras",
     subtitle = "Jormungar",
@@ -4854,7 +4756,6 @@ NS.RegisterNamedMob(30014, {
     summary = [=[
         Yggdras is a jormungar and the first boss of the Amphitheater of Anguish. Yggdras Worms spawn when he is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,

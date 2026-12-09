@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 161140 ===
--- generated: 3b07efa0c154
+-- generated: 7bdeb5dc2a73
 NS.RegisterNamedMob(161140, {
     name = "Bwemba (Vision of Orgrimmar)",
     subtitle = "Jungle troll · Black Empire",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(161140, {
     summary = [=[
         Bwemba is a jungle troll located in the Vision of Orgrimmar. After killing her, the player receives the Spirit of Wind buff.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11641,
@@ -44,7 +43,7 @@ NS.RegisterNamedMob(161140, {
 -- === END: 161140 ===
 
 -- === ENTRY: 156089 ===
--- generated: e0ae06dbae96
+-- generated: 8380893786b6
 NS.RegisterNamedMob(156089, {
     name = "Aqir Venomweaver",
     subtitle = "Aqir caster · Black Empire",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob(156089, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Venomweavers are aqir casters located in the Valley of Honor in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -85,7 +83,7 @@ NS.RegisterNamedMob(156089, {
 -- === END: 156089 ===
 
 -- === ENTRY: 156161 ===
--- generated: 4e3815640c16
+-- generated: 0f1db69e4729
 NS.RegisterNamedMob(156161, {
     name = "Inquisitor Gnshal",
     subtitle = "K'thir · Black Empire",
@@ -100,7 +98,6 @@ NS.RegisterNamedMob(156161, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Gnshal is a k'thir located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304976,
@@ -125,7 +122,7 @@ NS.RegisterNamedMob(156161, {
 -- === END: 156161 ===
 
 -- === ENTRY: 54473 ===
--- generated: a33fdc02801f
+-- generated: 28adaba7399b
 NS.RegisterNamedMob(54473, {
     name = "Warpweaver Dushar",
     subtitle = "Ethereal · Orgrimmar",
@@ -145,7 +142,6 @@ NS.RegisterNamedMob(54473, {
 
         He appears in the Vision of Orgrimmar. Upon his death, the player receives the Ethereal Essence buff which increases Critical strike by 10%.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314748,
@@ -169,7 +165,7 @@ NS.RegisterNamedMob(54473, {
 -- === END: 54473 ===
 
 -- === ENTRY: 153531 ===
--- generated: 16db1deac810
+-- generated: f75703055c01
 NS.RegisterNamedMob(153531, {
     name = "Aqir Bonecrusher",
     subtitle = "Aqir goliath · Black Empire",
@@ -184,7 +180,6 @@ NS.RegisterNamedMob(153531, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Bonecrushers are aqir goliaths located in the Valley of Honor in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -210,7 +205,7 @@ NS.RegisterNamedMob(153531, {
 -- === END: 153531 ===
 
 -- === ENTRY: 158588 ===
--- generated: 7d934959fb09
+-- generated: 75e737916072
 NS.RegisterNamedMob(158588, {
     name = "Gamon (Vision of Orgrimmar)",
     subtitle = "Tauren",
@@ -227,7 +222,6 @@ NS.RegisterNamedMob(158588, {
     summary = [=[
         Gamon is a tauren located on the second floor in the Broken Tusk in the Vision of Orgrimmar. Defeating him provides a 10% health buff Heroes' Bulwark.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78622,
@@ -270,7 +264,7 @@ NS.RegisterNamedMob(158588, {
 -- === END: 158588 ===
 
 -- === ENTRY: 157904 ===
--- generated: 82fc504c23ad
+-- generated: 84240490b8a5
 NS.RegisterNamedMob(157904, {
     name = "Aqir Scarab (Vision of Orgrimmar)",
     subtitle = "Aqir scarab · Black Empire",
@@ -285,7 +279,6 @@ NS.RegisterNamedMob(157904, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Scarabs are aqir scarabs located in the Valley of Honor in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -308,7 +301,7 @@ NS.RegisterNamedMob(157904, {
 -- === END: 157904 ===
 
 -- === ENTRY: 155953 ===
--- generated: fc9ba19d2534
+-- generated: ac174020d31f
 NS.RegisterNamedMob(155953, {
     name = "C'Thuffer",
     subtitle = "Boar · Black Empire",
@@ -323,7 +316,6 @@ NS.RegisterNamedMob(155953, {
         { "Status", "Killable" },
     },
     summary = [=[C'Thuffer is a Void-corrupted boar located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304256,
@@ -342,7 +334,7 @@ NS.RegisterNamedMob(155953, {
 -- === END: 155953 ===
 
 -- === ENTRY: 156653 ===
--- generated: d6f4ef991c64
+-- generated: 2ba1fe3b68db
 NS.RegisterNamedMob(156653, {
     name = "Coagulated Horror",
     subtitle = "Fleshbeast · Black Empire",
@@ -357,7 +349,6 @@ NS.RegisterNamedMob(156653, {
         { "Status", "Killable" },
     },
     summary = [=[Coagulated Horrors are fleshbeasts located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303589,
@@ -382,7 +373,7 @@ NS.RegisterNamedMob(156653, {
 -- === END: 156653 ===
 
 -- === ENTRY: 153527 ===
--- generated: 5f371e566497
+-- generated: dad24fd647a9
 NS.RegisterNamedMob(153527, {
     name = "Aqir Swarmleader",
     subtitle = "Aqir drone · Black Empire",
@@ -397,7 +388,6 @@ NS.RegisterNamedMob(153527, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Swarmleaders are aqir drones located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -423,7 +413,7 @@ NS.RegisterNamedMob(153527, {
 -- === END: 153527 ===
 
 -- === ENTRY: 153532 ===
--- generated: b8fd64ffb8d0
+-- generated: 89ba0f884f56
 NS.RegisterNamedMob(153532, {
     name = "Aqir Mindhunter",
     subtitle = "Aqir goliath · Black Empire",
@@ -438,7 +428,6 @@ NS.RegisterNamedMob(153532, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Mindhunter is an aqir goliath located in the Valley of Honor in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -483,7 +472,7 @@ NS.RegisterNamedMob(153532, {
 -- === END: 153532 ===
 
 -- === ENTRY: 153141 ===
--- generated: fc489cceeee6
+-- generated: 61be14b12854
 NS.RegisterNamedMob(153141, {
     name = "Endless Hunger Totem",
     subtitle = "Totem · Black Empire",
@@ -498,7 +487,6 @@ NS.RegisterNamedMob(153141, {
         { "Status", "Killable" },
     },
     summary = [=[Endless Hunger Totems are totems summoned by Voidbound Shaman in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297302,
@@ -514,7 +502,7 @@ NS.RegisterNamedMob(153141, {
 -- === END: 153141 ===
 
 -- === ENTRY: 153526 ===
--- generated: a69574be52df
+-- generated: 84bb57e66d49
 NS.RegisterNamedMob(153526, {
     name = "Aqir Swarmer",
     subtitle = "Aqir scarab · Black Empire",
@@ -530,7 +518,6 @@ NS.RegisterNamedMob(153526, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Swarmers are aqir scarabs located in the Valley of Honor in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -551,7 +538,7 @@ NS.RegisterNamedMob(153526, {
 -- === END: 153526 ===
 
 -- === ENTRY: 157825 ===
--- generated: 113f8edd73c2
+-- generated: cbca705324f7
 NS.RegisterNamedMob(157825, {
     name = "Crazed Tormenter",
     subtitle = "Jungle troll · Black Empire",
@@ -566,7 +553,6 @@ NS.RegisterNamedMob(157825, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Tormenters are jungle trolls located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296537,
@@ -580,7 +566,7 @@ NS.RegisterNamedMob(157825, {
 -- === END: 157825 ===
 
 -- === ENTRY: 153943 ===
--- generated: 70b705546266
+-- generated: abae89ac4ac4
 NS.RegisterNamedMob(153943, {
     name = "Decimator Shiq'voth",
     subtitle = "N'raqi · Black Empire",
@@ -595,7 +581,6 @@ NS.RegisterNamedMob(153943, {
         { "Status", "Killable" },
     },
     summary = [=[Decimator Shiq'voth is a n'raqi located in Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300388,
@@ -628,7 +613,7 @@ NS.RegisterNamedMob(153943, {
 -- === END: 153943 ===
 
 -- === ENTRY: 2855 ===
--- generated: 87d1f25f4b37
+-- generated: fcc8c9f1e5f4
 NS.RegisterNamedMob(2855, {
     name = "Snang",
     subtitle = "Orc · Orgrimmar",
@@ -650,7 +635,6 @@ NS.RegisterNamedMob(2855, {
 
         He appears in the Vision of Orgrimmar being overtaken by the Void.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -668,7 +652,7 @@ NS.RegisterNamedMob(2855, {
 -- === END: 2855 ===
 
 -- === ENTRY: 46512 ===
--- generated: 8a224f24da4b
+-- generated: e4d337b0423f
 NS.RegisterNamedMob(46512, {
     name = "Naros",
     subtitle = "Orc · Orgrimmar",
@@ -692,7 +676,6 @@ NS.RegisterNamedMob(46512, {
 
         He appears in the Vision of Orgrimmar. After killing him, the player receives the Smith's Strength buff.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151685,
@@ -730,7 +713,7 @@ NS.RegisterNamedMob(46512, {
 -- === END: 46512 ===
 
 -- === ENTRY: 152089 ===
--- generated: 844e3f2cabdd
+-- generated: e1ac864aaf7a
 NS.RegisterNamedMob(152089, {
     name = "Thrall (Vision of Orgrimmar)",
     subtitle = "Orc · Black Empire",
@@ -745,7 +728,6 @@ NS.RegisterNamedMob(152089, {
         { "Status", "Killable" },
     },
     summary = [=[A Void-corrupted version of Thrall can be found in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304976,
@@ -816,7 +798,7 @@ NS.RegisterNamedMob(152089, {
 -- === END: 152089 ===
 
 -- === ENTRY: 154524 ===
--- generated: 1a594e91fe9a
+-- generated: cb55ac241474
 NS.RegisterNamedMob(154524, {
     name = "K'thir Mindcarver",
     subtitle = "K'thir · Black Empire",
@@ -832,7 +814,6 @@ NS.RegisterNamedMob(154524, {
         { "Status", "Killable" },
     },
     summary = [=[K'thir Mindcarvers are k'thir located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300526,
@@ -859,7 +840,7 @@ NS.RegisterNamedMob(154524, {
 -- === END: 154524 ===
 
 -- === ENTRY: 155657 ===
--- generated: ae90dcd8c485
+-- generated: f7586491aefc
 NS.RegisterNamedMob(155657, {
     name = "Huffer (Vision of Orgrimmar)",
     subtitle = "Boar · Black Empire",
@@ -874,7 +855,6 @@ NS.RegisterNamedMob(155657, {
         { "Status", "Killable" },
     },
     summary = [=[Huffer is a Void-corrupted boar located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304256,
@@ -915,7 +895,7 @@ NS.RegisterNamedMob(153119, {
 -- === END: 153119 ===
 
 -- === ENTRY: 155098 ===
--- generated: 0f5561d7b745
+-- generated: 3748b83d874a
 NS.RegisterNamedMob(155098, {
     name = "Rexxar (Vision of Orgrimmar)",
     subtitle = "Mok'nathal · Black Empire",
@@ -930,7 +910,6 @@ NS.RegisterNamedMob(155098, {
         { "Status", "Killable" },
     },
     summary = [=[Rexxar is a Void-corrupted version of the main-reality Rexxar located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304350,
@@ -970,7 +949,7 @@ NS.RegisterNamedMob(155098, {
 -- === END: 155098 ===
 
 -- === ENTRY: 155952 ===
--- generated: 0e8754e908d0
+-- generated: ec58cb7d87c4
 NS.RegisterNamedMob(155952, {
     name = "Suffer",
     subtitle = "Boar · Black Empire",
@@ -985,7 +964,6 @@ NS.RegisterNamedMob(155952, {
         { "Status", "Killable" },
     },
     summary = [=[Suffer is a Void-corrupted boar located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304256,
@@ -1004,7 +982,7 @@ NS.RegisterNamedMob(155952, {
 -- === END: 155952 ===
 
 -- === ENTRY: 155656 ===
--- generated: cbf39f493f21
+-- generated: 8f77b40b2c01
 NS.RegisterNamedMob(155656, {
     name = "Misha (Vision of Orgrimmar)",
     subtitle = "Bear · Black Empire",
@@ -1019,7 +997,6 @@ NS.RegisterNamedMob(155656, {
         { "Status", "Killable" },
     },
     summary = [=[Misha is a corrupted bear found in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304165,
@@ -1047,7 +1024,7 @@ NS.RegisterNamedMob(155656, {
 -- === END: 155656 ===
 
 -- === ENTRY: 153942 ===
--- generated: ebb764eac7aa
+-- generated: 2293bc73eb6e
 NS.RegisterNamedMob(153942, {
     name = "Annihilator Lak'hal",
     subtitle = "N'raqi · Black Empire",
@@ -1062,7 +1039,6 @@ NS.RegisterNamedMob(153942, {
         { "Status", "Killable" },
     },
     summary = [=[Annihilator Lak'hal is a n'raqi located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299061,
@@ -1097,7 +1073,7 @@ NS.RegisterNamedMob(153942, {
 -- === END: 153942 ===
 
 -- === ENTRY: 152874 ===
--- generated: 502b0fc3e3ff
+-- generated: 40c5829e830e
 NS.RegisterNamedMob(152874, {
     name = "Vez'okk the Lightless",
     subtitle = "C'Thrax · Black Empire",
@@ -1112,7 +1088,6 @@ NS.RegisterNamedMob(152874, {
         { "Status", "Killable" },
     },
     summary = [=[Vez'okk the Lightless is a C'Thrax located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306726,
@@ -1161,7 +1136,7 @@ NS.RegisterNamedMob(152874, {
 -- === END: 152874 ===
 
 -- === ENTRY: 155951 ===
--- generated: 7e9b7328cf0e
+-- generated: 311472b8a9b2
 NS.RegisterNamedMob(155951, {
     name = "Ruffer",
     subtitle = "Boar · Black Empire",
@@ -1176,7 +1151,6 @@ NS.RegisterNamedMob(155951, {
         { "Status", "Killable" },
     },
     summary = [=[Ruffer is a Void-corrupted boar located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304256,
@@ -1216,7 +1190,7 @@ NS.RegisterNamedMob(158567, {
 -- === END: 158567 ===
 
 -- === ENTRY: 153401 ===
--- generated: da395fdfe25c
+-- generated: 74fe76177e4e
 NS.RegisterNamedMob(153401, {
     name = "K'thir Dominator",
     subtitle = "K'thir · Black Empire",
@@ -1232,7 +1206,6 @@ NS.RegisterNamedMob(153401, {
         { "Status", "Killable" },
     },
     summary = [=[K'thir Dominators are k'thir located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298033,
@@ -1255,7 +1228,7 @@ NS.RegisterNamedMob(153401, {
 -- === END: 153401 ===
 
 -- === ENTRY: 153244 ===
--- generated: a81ea9d02546
+-- generated: 581ee63c035b
 NS.RegisterNamedMob(153244, {
     name = "Oblivion Elemental",
     subtitle = "Void revenant · Black Empire",
@@ -1270,7 +1243,6 @@ NS.RegisterNamedMob(153244, {
         { "Status", "Killable" },
     },
     summary = [=[The Oblivion Elemental is a void revenant located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304634,
@@ -1307,7 +1279,7 @@ NS.RegisterNamedMob(153244, {
 -- === END: 153244 ===
 
 -- === ENTRY: 156146 ===
--- generated: b59e0ad3040d
+-- generated: 879d20b2c93f
 NS.RegisterNamedMob(156146, {
     name = "Voidbound Shieldbearer",
     subtitle = "Orc · Black Empire",
@@ -1322,7 +1294,6 @@ NS.RegisterNamedMob(156146, {
         { "Status", "Killable" },
     },
     summary = [=[Voidbound Shieldbearers are orcs located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298630,
@@ -1336,7 +1307,7 @@ NS.RegisterNamedMob(156146, {
 -- === END: 156146 ===
 
 -- === ENTRY: 152699 ===
--- generated: cdb478ea718c
+-- generated: fd3f411cb435
 NS.RegisterNamedMob(152699, {
     name = "Voidbound Berserker",
     subtitle = "Orc · Black Empire",
@@ -1351,7 +1322,6 @@ NS.RegisterNamedMob(152699, {
         { "Status", "Killable" },
     },
     summary = [=[Voidbound Berserkers are orcs located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297152,
@@ -1372,7 +1342,7 @@ NS.RegisterNamedMob(152699, {
 -- === END: 152699 ===
 
 -- === ENTRY: 157349 ===
--- generated: ef4e0158c164
+-- generated: 6f6677c2a6c5
 NS.RegisterNamedMob(157349, {
     name = "Void Boar",
     subtitle = "Boar · Black Empire",
@@ -1387,7 +1357,6 @@ NS.RegisterNamedMob(157349, {
         { "Status", "Killable" },
     },
     summary = [=[Void Boars are boars located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304256,
@@ -1406,7 +1375,7 @@ NS.RegisterNamedMob(157349, {
 -- === END: 157349 ===
 
 -- === ENTRY: 156406 ===
--- generated: 64f29268a48c
+-- generated: 554754f1ce70
 NS.RegisterNamedMob(156406, {
     name = "Voidbound Honor Guard",
     subtitle = "Orc · Black Empire",
@@ -1421,7 +1390,6 @@ NS.RegisterNamedMob(156406, {
         { "Status", "Killable" },
     },
     summary = [=[Voidbound Honor Guards are orcs located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305369,
@@ -1440,7 +1408,7 @@ NS.RegisterNamedMob(156406, {
 -- === END: 156406 ===
 
 -- === ENTRY: 153097 ===
--- generated: 45f67f53f291
+-- generated: 578eb83c4f49
 NS.RegisterNamedMob(153097, {
     name = "Voidbound Shaman",
     subtitle = "Orc · Black Empire",
@@ -1455,7 +1423,6 @@ NS.RegisterNamedMob(153097, {
         { "Status", "Killable" },
     },
     summary = [=[Voidbound Shaman are orcs located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297237,
@@ -1476,7 +1443,7 @@ NS.RegisterNamedMob(153097, {
 -- === END: 153097 ===
 
 -- === ENTRY: 156143 ===
--- generated: 3cbc9763b0e5
+-- generated: e1d9200702fd
 NS.RegisterNamedMob(156143, {
     name = "Voidcrazed Hulk",
     subtitle = "Dire orc · Black Empire",
@@ -1491,7 +1458,6 @@ NS.RegisterNamedMob(156143, {
         { "Status", "Killable" },
     },
     summary = [=[Voidcrazed Hulks are dire orcs located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306001,
@@ -1525,7 +1491,7 @@ NS.RegisterNamedMob(156143, {
 -- === END: 156143 ===
 
 -- === ENTRY: 153065 ===
--- generated: 0cdf060fd363
+-- generated: 2a2d2b84a437
 NS.RegisterNamedMob(153065, {
     name = "Voidbound Ravager",
     subtitle = "Orc · Black Empire",
@@ -1541,7 +1507,6 @@ NS.RegisterNamedMob(153065, {
         { "Status", "Killable" },
     },
     summary = [=[Voidbound Ravagers are orcs located in the Vision of Orgrimmar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297161,

@@ -44,7 +44,7 @@ NS.RegisterNamedMob(142577, {
 -- === END: 142577 ===
 
 -- === ENTRY: 141677 ===
--- generated: 254d28000f3e
+-- generated: 1f60fb226443
 NS.RegisterNamedMob(141677, {
     name = "Daenistrasz",
     subtitle = "Frost wyrm · Red dragonflight",
@@ -61,7 +61,6 @@ NS.RegisterNamedMob(141677, {
     summary = [=[
         Daenistrasz is a frost wyrm located at the bottom of the Great Sea. He was one of the red dragons that destroyed the Kul Tiran Third Fleet during the Second War, while the dragons were controlled by the Horde.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280311,
@@ -91,7 +90,7 @@ NS.RegisterNamedMob(141677, {
 -- === END: 141677 ===
 
 -- === ENTRY: 143906 ===
--- generated: 8722c1b403cb
+-- generated: b228913f8840
 NS.RegisterNamedMob(143906, {
     name = "Keelhaul-In-A-Box",
     subtitle = "Shredder",
@@ -107,7 +106,6 @@ NS.RegisterNamedMob(143906, {
     summary = [=[
         Keelhaul-In-A-Box is a shredder located on the Banshee's Wail in Dazar'alor. It also appears in the Great Sea still destroyed. When the Alliance attacked, Hobart Grapplehammer piloted it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277617,
@@ -243,7 +241,7 @@ NS.RegisterNamedMob(136238, {
 -- === END: 136238 ===
 
 -- === ENTRY: 141610 ===
--- generated: 5a0e825654a6
+-- generated: 1003815c8458
 NS.RegisterNamedMob(141610, {
     name = "Luminescent Siltfeeder",
     subtitle = "Grouper",
@@ -257,7 +255,6 @@ NS.RegisterNamedMob(141610, {
         { "Status", "Killable" },
     },
     summary = [=[Luminescent Siltfeeder are groupers located in seafloor of the Great Sea.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270591,
@@ -411,7 +408,7 @@ NS.RegisterNamedMob(142381, {
 -- === END: 142381 ===
 
 -- === ENTRY: 141601 ===
--- generated: 1aaf47ce6531
+-- generated: 27b74c6e5e83
 NS.RegisterNamedMob(141601, {
     name = "Deep Ocean Jelly",
     subtitle = "Jellyfish",
@@ -425,7 +422,6 @@ NS.RegisterNamedMob(141601, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Ocean Jellies are jellyfish located in the seafloor of the Great Sea.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270005,
@@ -451,7 +447,7 @@ NS.RegisterNamedMob(141601, {
 -- === END: 141601 ===
 
 -- === ENTRY: horde_diver ===
--- generated: 83a040c31c01
+-- generated: afb15b99c6f0
 NS.RegisterNamedMob("horde_diver", {
     name = "Horde Diver",
     subtitle = "Named Creature",
@@ -463,7 +459,6 @@ NS.RegisterNamedMob("horde_diver", {
         { "Status", "Killable" },
     },
     summary = [=[Horde Divers are orcs, goblins, and jungle trolls located in the Great Sea.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244811,
@@ -501,7 +496,7 @@ NS.RegisterNamedMob("horde_diver", {
 -- === END: horde_diver ===
 
 -- === ENTRY: 141319 ===
--- generated: 7613cdad08e7
+-- generated: 174e675fc74f
 NS.RegisterNamedMob(141319, {
     name = "Deep Sea Shark",
     subtitle = "Shark",
@@ -515,7 +510,6 @@ NS.RegisterNamedMob(141319, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Sea Sharks are sharks located in the Great Sea.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270588,
@@ -551,7 +545,7 @@ NS.RegisterNamedMob(141334, {
 -- === END: 141334 ===
 
 -- === ENTRY: banshees_wail_deckhand ===
--- generated: 0d9e8d21e322
+-- generated: 9f823478ba4f
 NS.RegisterNamedMob("banshees_wail_deckhand", {
     name = "Banshee's Wail Deckhand",
     subtitle = "Forsaken · Forsaken navy, Forsaken kingdom",
@@ -566,7 +560,6 @@ NS.RegisterNamedMob("banshees_wail_deckhand", {
         { "Status", "Killable" },
     },
     summary = [=[Banshee's Wail Deckhands are Forsaken located on the Banshee's Wail in the Great Sea.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274377,
@@ -603,7 +596,7 @@ NS.RegisterNamedMob("banshees_wail_deckhand", {
 -- === END: banshees_wail_deckhand ===
 
 -- === ENTRY: 141643 ===
--- generated: 655ac45cdee5
+-- generated: cf6217ecee80
 NS.RegisterNamedMob(141643, {
     name = "Seafloor Shambleclaw",
     subtitle = "Deepsea crab",
@@ -617,7 +610,6 @@ NS.RegisterNamedMob(141643, {
         { "Status", "Killable" },
     },
     summary = [=[Seafloor Shambleclaws are deepsea crabs located in the seafloor of the Great Sea.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256069,
@@ -640,7 +632,7 @@ NS.RegisterNamedMob(141643, {
 -- === END: 141643 ===
 
 -- === ENTRY: 141613 ===
--- generated: 6d1fabb7ec58
+-- generated: 0f251e8dae02
 NS.RegisterNamedMob(141613, {
     name = "Underlight Scout",
     subtitle = "Deep sea murloc · Underlight",
@@ -655,7 +647,6 @@ NS.RegisterNamedMob(141613, {
         { "Status", "Killable" },
     },
     summary = [=[Underlight Scouts are deep sea murlocs located in the seafloor of the Great Sea.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274087,

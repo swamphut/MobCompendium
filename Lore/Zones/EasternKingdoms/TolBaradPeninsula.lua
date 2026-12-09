@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 47447 ===
--- generated: dfd65a0191f7
+-- generated: f63861123cbb
 NS.RegisterNamedMob(47447, {
     name = "Keep Lord Farson",
     subtitle = "Dwarf",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(47447, {
     summary = [=[
         Keep Lord Farson is the lord of Farson Keep, located at the Farson Hold in the Tol Barad Peninsula. Commander Marcus Johnson & Commander Larmash want him killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121308,
@@ -50,7 +49,7 @@ NS.RegisterNamedMob(47447, {
 -- === END: 47447 ===
 
 -- === ENTRY: 46582 ===
--- generated: e40070fdefa1
+-- generated: 4cc1fedfb6f4
 NS.RegisterNamedMob(46582, {
     name = "Hungry Ghoul",
     subtitle = "Ghoul",
@@ -66,7 +65,6 @@ NS.RegisterNamedMob(46582, {
     summary = [=[
         Hungry Ghouls are ghouls located on Forgotten Hill in Tol Barad Peninsula. They can be seen feasting on nearby corpses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85236,
@@ -89,7 +87,7 @@ NS.RegisterNamedMob(46582, {
 -- === END: 46582 ===
 
 -- === ENTRY: 47130 ===
--- generated: 4ceeffe995b2
+-- generated: 983be2f95a6d
 NS.RegisterNamedMob(47130, {
     name = "Crazed Guard",
     subtitle = "Human",
@@ -103,7 +101,6 @@ NS.RegisterNamedMob(47130, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Guards are humans located in Farson Hold in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79721,
@@ -126,7 +123,7 @@ NS.RegisterNamedMob(47130, {
 -- === END: 47130 ===
 
 -- === ENTRY: 47676 ===
--- generated: fbee58222072
+-- generated: 0cb5dd0226ef
 NS.RegisterNamedMob(47676, {
     name = "Baradin Fox",
     subtitle = "Fox",
@@ -140,7 +137,6 @@ NS.RegisterNamedMob(47676, {
         { "Status", "Killable" },
     },
     summary = [=[Baradin Foxes are foxes found on Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -163,7 +159,7 @@ NS.RegisterNamedMob(47676, {
 -- === END: 47676 ===
 
 -- === ENTRY: 46569 ===
--- generated: 3aa6b20cb841
+-- generated: c7994af5349a
 NS.RegisterNamedMob(46569, {
     name = "Forgotten Ghoul",
     subtitle = "Ghoul",
@@ -177,7 +173,6 @@ NS.RegisterNamedMob(46569, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Ghouls are ghouls located at the Forgotten Hill in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7102,
@@ -202,7 +197,7 @@ NS.RegisterNamedMob(46569, {
 -- === END: 46569 ===
 
 -- === ENTRY: 46630 ===
--- generated: 24dfb474b339
+-- generated: b3ae50f0f9ab
 NS.RegisterNamedMob(46630, {
     name = "Accursed Longshoreman",
     subtitle = "Human",
@@ -216,7 +211,6 @@ NS.RegisterNamedMob(46630, {
         { "Status", "Killable" },
     },
     summary = [=[Accursed Longshoremen are human ghosts located in the Wellson Shipyard in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79901,
@@ -250,7 +244,7 @@ NS.RegisterNamedMob(46630, {
 -- === END: 46630 ===
 
 -- === ENTRY: 47183 ===
--- generated: 08d165087d29
+-- generated: 579c3b5f85be
 NS.RegisterNamedMob(47183, {
     name = "Ghastly Worker",
     subtitle = "Human",
@@ -264,7 +258,6 @@ NS.RegisterNamedMob(47183, {
         { "Status", "Killable" },
     },
     summary = [=[Ghastly Workers are human ghosts located in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86085,
@@ -282,7 +275,7 @@ NS.RegisterNamedMob(47183, {
 -- === END: 47183 ===
 
 -- === ENTRY: 46571 ===
--- generated: 7107d1baedb9
+-- generated: 34b863e83d76
 NS.RegisterNamedMob(46571, {
     name = "First Lieutenant Connor",
     subtitle = "Skeleton",
@@ -298,7 +291,6 @@ NS.RegisterNamedMob(46571, {
     summary = [=[
         First Lieutenant Connor is the skeleton that can be found at the Forgotten Hill in Tol Barad Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91289,
@@ -342,7 +334,7 @@ NS.RegisterNamedMob(46571, {
 -- === END: 46571 ===
 
 -- === ENTRY: 46989 ===
--- generated: 088568723d07
+-- generated: b463692b878a
 NS.RegisterNamedMob(46989, {
     name = "Crazed Soldier",
     subtitle = "Named Creature",
@@ -354,7 +346,6 @@ NS.RegisterNamedMob(46989, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Soldiers are dwarves and humans located in Farson Hold in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -378,7 +369,7 @@ NS.RegisterNamedMob(46989, {
 -- === END: 46989 ===
 
 -- === ENTRY: 46508 ===
--- generated: dbded750f1fb
+-- generated: 28819e6f4a10
 NS.RegisterNamedMob(46508, {
     name = "Darkwood Lurker",
     subtitle = "Bone spider",
@@ -392,7 +383,6 @@ NS.RegisterNamedMob(46508, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwood Lurkers are bone spiders found in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12023,
@@ -417,7 +407,7 @@ NS.RegisterNamedMob(46508, {
 -- === END: 46508 ===
 
 -- === ENTRY: 46507 ===
--- generated: 28e54333f396
+-- generated: a34d5a88d66c
 NS.RegisterNamedMob(46507, {
     name = "Darkwood Broodmother",
     subtitle = "Bone spider",
@@ -431,7 +421,6 @@ NS.RegisterNamedMob(46507, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwood Broodmothers are bone spiders found in the Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -459,7 +448,7 @@ NS.RegisterNamedMob(46507, {
 -- === END: 46507 ===
 
 -- === ENTRY: 46641 ===
--- generated: 0a98b88e00ee
+-- generated: 7606fbc947c3
 NS.RegisterNamedMob(46641, {
     name = "Ghastly Dockhand",
     subtitle = "Human",
@@ -473,7 +462,6 @@ NS.RegisterNamedMob(46641, {
         { "Status", "Killable" },
     },
     summary = [=[Ghastly Dockhands are human ghosts located in the Wellson Shipyard in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83643,
@@ -546,7 +534,7 @@ NS.RegisterNamedMob(47277, {
 -- === END: 47277 ===
 
 -- === ENTRY: 47287 ===
--- generated: ba75e5f7433d
+-- generated: d8ea9e3fe2a2
 NS.RegisterNamedMob(47287, {
     name = "Captain P. Harris",
     subtitle = "Undead",
@@ -562,7 +550,6 @@ NS.RegisterNamedMob(47287, {
     summary = [=[
         Captain P. Harris is the undead captain of the Shipwrecked Sailors who haunt the Cape of Lost Hope in Tol Barad Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -604,7 +591,7 @@ NS.RegisterNamedMob(47287, {
 -- === END: 47287 ===
 
 -- === ENTRY: 46643 ===
--- generated: cbec3d8e891b
+-- generated: 20ea93b0e8d9
 NS.RegisterNamedMob(46643, {
     name = "Accursed Shipbuilder",
     subtitle = "Named Creature",
@@ -618,7 +605,6 @@ NS.RegisterNamedMob(46643, {
     summary = [=[
         Accursed Shipbuilders are human and dwarf ghosts found at the Wellson Shipyard in Tol Barad Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -646,7 +632,7 @@ NS.RegisterNamedMob(46643, {
 -- === END: 46643 ===
 
 -- === ENTRY: 47659 ===
--- generated: 2ee5e5dc98c4
+-- generated: 4fc9a10dc7db
 NS.RegisterNamedMob(47659, {
     name = "Apprehensive Worker",
     subtitle = "Named Creature",
@@ -658,7 +644,6 @@ NS.RegisterNamedMob(47659, {
         { "Status", "Killable" },
     },
     summary = [=[Apprehensive Workers are gnomes and humans located in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79561,
@@ -701,7 +686,7 @@ NS.RegisterNamedMob(46509, {
 -- === END: 46509 ===
 
 -- === ENTRY: 46960 ===
--- generated: 712dc1c8083c
+-- generated: fdbae32cede5
 NS.RegisterNamedMob(46960, {
     name = "Ghastly Scavenger",
     subtitle = "Orc",
@@ -717,7 +702,6 @@ NS.RegisterNamedMob(46960, {
     summary = [=[
         Ghastly Scavengers are orc ghosts that can be found at the Restless Front on the Tol Barad Peninsula. They ride a spectral wolf when they are not scavenging.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38557,
@@ -753,7 +737,7 @@ NS.RegisterNamedMob(46645, {
 -- === END: 46645 ===
 
 -- === ENTRY: 46606 ===
--- generated: 4d169678fdc5
+-- generated: 4cabc7b52feb
 NS.RegisterNamedMob(46606, {
     name = "Spiny Tidecrawler",
     subtitle = "Deepsea crab",
@@ -767,7 +751,6 @@ NS.RegisterNamedMob(46606, {
         { "Status", "Killable" },
     },
     summary = [=[Spiny Tidecrawlers are deepsea crabs found in the Cape of Lost Hope in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78744,
@@ -788,7 +771,7 @@ NS.RegisterNamedMob(46606, {
 -- === END: 46606 ===
 
 -- === ENTRY: 47627 ===
--- generated: 590f2361698b
+-- generated: b77cc2481408
 NS.RegisterNamedMob(47627, {
     name = "Rustberg Bandit",
     subtitle = "Orc",
@@ -802,7 +785,6 @@ NS.RegisterNamedMob(47627, {
         { "Status", "Killable" },
     },
     summary = [=[Rustberg Bandits are orcs located in Rustberg Village in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -944,7 +926,7 @@ NS.RegisterNamedMob(47680, {
 -- === END: 47680 ===
 
 -- === ENTRY: 47182 ===
--- generated: 22362951ba09
+-- generated: b38943bc4126
 NS.RegisterNamedMob(47182, {
     name = "Overlook Spectre",
     subtitle = "Wraith",
@@ -958,7 +940,6 @@ NS.RegisterNamedMob(47182, {
         { "Status", "Killable" },
     },
     summary = [=[Overlook Spectres are wraiths located at Largo's Overlook in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79115,
@@ -981,7 +962,7 @@ NS.RegisterNamedMob(47182, {
 -- === END: 47182 ===
 
 -- === ENTRY: 46605 ===
--- generated: e044d63b8fc0
+-- generated: 52f5c8a3e391
 NS.RegisterNamedMob(46605, {
     name = "Shipwrecked Sailor",
     subtitle = "Undead",
@@ -995,7 +976,6 @@ NS.RegisterNamedMob(46605, {
         { "Status", "Killable" },
     },
     summary = [=[Shipwrecked Sailors are undead located at the Cape of Lost Hope on the Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75388,
@@ -1038,7 +1018,7 @@ NS.RegisterNamedMob(46605, {
 -- === END: 46605 ===
 
 -- === ENTRY: 47304 ===
--- generated: c3d8ea52f0a8
+-- generated: ae006f4cf638
 NS.RegisterNamedMob(47304, {
     name = "Commander Largo",
     subtitle = "Undead",
@@ -1054,7 +1034,6 @@ NS.RegisterNamedMob(47304, {
     summary = [=[
         Commander Largo is the Commander of the Largo's Overlook in Tol Barad Peninsula. The poor commander is still waiting for his navy to arrive. Sergeant Gray & Private Sarlosk want him killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78827,
@@ -1093,7 +1072,7 @@ NS.RegisterNamedMob(47304, {
 -- === END: 47304 ===
 
 -- === ENTRY: 47657 ===
--- generated: 8bf4bb5c3aaf
+-- generated: 02635030c85f
 NS.RegisterNamedMob(47657, {
     name = "Suspicious Villager (Tol Barad)",
     subtitle = "Named Creature",
@@ -1105,7 +1084,6 @@ NS.RegisterNamedMob(47657, {
         { "Status", "Killable" },
     },
     summary = [=[Suspicious Villagers are dwarves and tauren located in Rustberg Village in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79878,
@@ -1156,7 +1134,7 @@ NS.RegisterNamedMob(46597, {
 -- === END: 46597 ===
 
 -- === ENTRY: 47181 ===
--- generated: ebdea880bb6e
+-- generated: dcca05b7be7c
 NS.RegisterNamedMob(47181, {
     name = "Overlook Spirit",
     subtitle = "Wraith",
@@ -1170,7 +1148,6 @@ NS.RegisterNamedMob(47181, {
         { "Status", "Killable" },
     },
     summary = [=[Overlook Spirits are wraiths located at Largo's Overlook in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31976,
@@ -1193,7 +1170,7 @@ NS.RegisterNamedMob(47181, {
 -- === END: 47181 ===
 
 -- === ENTRY: 46586 ===
--- generated: cd01aaf550e3
+-- generated: e8bfc04df6b0
 NS.RegisterNamedMob(46586, {
     name = "Wandering Soul",
     subtitle = "Zombie",
@@ -1207,7 +1184,6 @@ NS.RegisterNamedMob(46586, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Souls are zombies located on Forgotten Hill in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49861,
@@ -1227,7 +1203,7 @@ NS.RegisterNamedMob(46586, {
 -- === END: 46586 ===
 
 -- === ENTRY: 47642 ===
--- generated: 73173c224d62
+-- generated: 29629b445f29
 NS.RegisterNamedMob(47642, {
     name = "Rustberg Fisherman",
     subtitle = "Tauren",
@@ -1241,7 +1217,6 @@ NS.RegisterNamedMob(47642, {
         { "Status", "Killable" },
     },
     summary = [=[Rustberg Fishermen are tauren located in Rustberg Village in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -1279,7 +1254,7 @@ NS.RegisterNamedMob(47642, {
 -- === END: 47642 ===
 
 -- === ENTRY: 46570 ===
--- generated: deb8f22250dc
+-- generated: d1bb22f1f8e6
 NS.RegisterNamedMob(46570, {
     name = "Putrid Worg",
     subtitle = "Wolf",
@@ -1295,7 +1270,6 @@ NS.RegisterNamedMob(46570, {
     summary = [=[
         Putrid Worgs are wolves located on Forgotten Hill in Tol Barad Peninsula. They are accompanying Skeletal Beastmasters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -1314,7 +1288,7 @@ NS.RegisterNamedMob(46570, {
 -- === END: 46570 ===
 
 -- === ENTRY: 46823 ===
--- generated: d79f097ff1c8
+-- generated: fb964e0a1161
 NS.RegisterNamedMob(46823, {
     name = "Restless Infantry",
     subtitle = "Orc",
@@ -1328,7 +1302,6 @@ NS.RegisterNamedMob(46823, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Infantry are orc ghosts located at the Restless Front in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13737,
@@ -1365,7 +1338,7 @@ NS.RegisterNamedMob(46823, {
 -- === END: 46823 ===
 
 -- === ENTRY: 46825 ===
--- generated: 14a815d52be5
+-- generated: 8c42bf9eb2e7
 NS.RegisterNamedMob(46825, {
     name = "Restless Soldier",
     subtitle = "Dwarf",
@@ -1379,7 +1352,6 @@ NS.RegisterNamedMob(46825, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Soldiers are dwarf ghosts located at the Restless Front in Tol Barad Peninsula.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13737,

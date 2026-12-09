@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 68985 ===
--- generated: 2d759683ce66
+-- generated: 3a5747690607
 NS.RegisterNamedMob(68985, {
     name = "Booms",
     subtitle = "Forsaken",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(68985, {
     summary = [=[
         Booms is an elite Forsaken mob found on the southwestern side of Unga Ingoo, Krasarang Wilds. Booms commands the powers of a shadow priest and is hostile to players of both factions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136287,
@@ -56,7 +55,7 @@ NS.RegisterNamedMob(68985, {
 -- === END: 68985 ===
 
 -- === ENTRY: 58224 ===
--- generated: 69d31ad3d395
+-- generated: 9a11ea3fad9f
 NS.RegisterNamedMob(58224, {
     name = "Groundbreaker Brojai",
     subtitle = "Mogu · Korjan clan",
@@ -72,7 +71,6 @@ NS.RegisterNamedMob(58224, {
         { "Status", "Killable (WoW) / Deceased (lore)" },
     },
     summary = [=[Groundbreaker Brojai is a mogu located in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93661,
@@ -208,7 +206,7 @@ NS.RegisterNamedMob(64798, {
 -- === END: 64798 ===
 
 -- === ENTRY: 67759 ===
--- generated: 3390baec5c5b
+-- generated: 2e142574ef15
 NS.RegisterNamedMob(67759, {
     name = "Agitated Shale Spider",
     subtitle = "Shale spider",
@@ -224,7 +222,6 @@ NS.RegisterNamedMob(67759, {
     summary = [=[
         Agitated Shale Spiders are shale spiders located in Oregrind's Dig and Daxil's Dig in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135226,
@@ -262,7 +259,7 @@ NS.RegisterNamedMob(59775, {
 -- === END: 59775 ===
 
 -- === ENTRY: 59235 ===
--- generated: 2172c5cbef85
+-- generated: c297283c21df
 NS.RegisterNamedMob(59235, {
     name = "Albino Canopy Screecher",
     subtitle = "Bat",
@@ -276,7 +273,6 @@ NS.RegisterNamedMob(59235, {
         { "Status", "Killable" },
     },
     summary = [=[Albino Canopy Screechers are bats located in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118116,
@@ -290,7 +286,7 @@ NS.RegisterNamedMob(59235, {
 -- === END: 59235 ===
 
 -- === ENTRY: 60616 ===
--- generated: 5b315da8758b
+-- generated: 9855e74030e7
 NS.RegisterNamedMob(60616, {
     name = "Child of Chi-Ji",
     subtitle = "Crane",
@@ -307,7 +303,6 @@ NS.RegisterNamedMob(60616, {
     summary = [=[
         Children of Chi-Ji are cranes located in Krasarang Wilds. They are also summoned by Chi-Ji on Timeless Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129081,
@@ -356,7 +351,7 @@ NS.RegisterNamedMob(59936, {
 -- === END: 59936 ===
 
 -- === ENTRY: 59197 ===
--- generated: dc54616d14d4
+-- generated: 59e880f6de87
 NS.RegisterNamedMob(59197, {
     name = "Canopy Screecher",
     subtitle = "Bat",
@@ -370,7 +365,6 @@ NS.RegisterNamedMob(59197, {
         { "Status", "Killable" },
     },
     summary = [=[Canopy Screechers are bats located around Winds' Edge in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118116,
@@ -389,7 +383,7 @@ NS.RegisterNamedMob(59197, {
 -- === END: 59197 ===
 
 -- === ENTRY: 65739 ===
--- generated: eccf677def38
+-- generated: 10412f56867f
 NS.RegisterNamedMob(65739, {
     name = "Bluescale Cranefish",
     subtitle = "Carp",
@@ -405,7 +399,6 @@ NS.RegisterNamedMob(65739, {
     summary = [=[
         Bluescale Cranefish are carp located in Krasarang River, Narsong Trench, and Dojani River in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129307,
@@ -460,7 +453,7 @@ NS.RegisterNamedMob(50854, {
 -- === END: 50854 ===
 
 -- === ENTRY: 61027 ===
--- generated: fc2da0bcbd96
+-- generated: 521e1c9c80bf
 NS.RegisterNamedMob(61027, {
     name = "Cobalt Hammerhead",
     subtitle = "Hammerhead shark",
@@ -474,7 +467,6 @@ NS.RegisterNamedMob(61027, {
         { "Status", "Killable" },
     },
     summary = [=[Cobalt Hammerheads are hammerhead sharks located in the Sandy Shallows in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -593,7 +585,7 @@ NS.RegisterNamedMob(61245, {
 -- === END: 61245 ===
 
 -- === ENTRY: 67626 ===
--- generated: faf5676447ae
+-- generated: ab7deb724805
 NS.RegisterNamedMob(67626, {
     name = "Captain Brent the Black",
     subtitle = "Worgen · Lion's Landing, Gilnean navy",
@@ -610,7 +602,6 @@ NS.RegisterNamedMob(67626, {
     summary = [=[
         Captain Brent the Black is the captain of The Defiant, one of the Alliance ships attacking Domination Point in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Howl",
@@ -644,7 +635,7 @@ NS.RegisterNamedMob(67626, {
 -- === END: 67626 ===
 
 -- === ENTRY: 59783 ===
--- generated: ffb4beaaa5d8
+-- generated: f635c6e3b133
 NS.RegisterNamedMob(59783, {
     name = "Deepwoods Spirit",
     subtitle = "Bear",
@@ -657,7 +648,6 @@ NS.RegisterNamedMob(59783, {
         { "Location", "Forbidden Jungle, Krasarang Wilds" },
     },
     summary = [=[Deepwoods Spirits are bear ghosts located in the Forbidden Jungle in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115355,
@@ -671,7 +661,7 @@ NS.RegisterNamedMob(59783, {
 -- === END: 59783 ===
 
 -- === ENTRY: 67633 ===
--- generated: c8f8adef8c8f
+-- generated: 52d3bc77a1a0
 NS.RegisterNamedMob(67633, {
     name = "Enlisted Cannoneer",
     subtitle = "Human",
@@ -686,7 +676,6 @@ NS.RegisterNamedMob(67633, {
     summary = [=[
         Enlisted Cannoneers are level 90 humans who have been enlisted into the Alliance navy and now operate cannons on the Alliance ships bombarding Domination Point in Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66518,
@@ -707,7 +696,7 @@ NS.RegisterNamedMob(67633, {
 -- === END: 67633 ===
 
 -- === ENTRY: 66934 ===
--- generated: 4dbe959c9074
+-- generated: 2e4902a8f131
 NS.RegisterNamedMob(66934, {
     name = "Damlak",
     subtitle = "Makrura",
@@ -723,7 +712,6 @@ NS.RegisterNamedMob(66934, {
     summary = [=[
         Damlak is an elite makrura found near the southern end of Krasarang Wilds, between the Cradle of Chi-Ji and Nayeli Lagoon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -754,7 +742,7 @@ NS.RegisterNamedMob(66934, {
 -- === END: 66934 ===
 
 -- === ENTRY: 60196 ===
--- generated: f68e0df4965f
+-- generated: c6f753b739ac
 NS.RegisterNamedMob(60196, {
     name = "Dusky Lory",
     subtitle = "Parrot",
@@ -768,7 +756,6 @@ NS.RegisterNamedMob(60196, {
         { "Status", "Killable" },
     },
     summary = [=[Dusky Lories are parrots located at Kea Krak in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119594,
@@ -837,7 +824,7 @@ NS.RegisterNamedMob(60200, {
 -- === END: 60200 ===
 
 -- === ENTRY: 58117 ===
--- generated: 99ded2802bef
+-- generated: d0a5ec669d20
 NS.RegisterNamedMob(58117, {
     name = "Dojani Reclaimer",
     subtitle = "Mogu · Dojani clan",
@@ -855,7 +842,6 @@ NS.RegisterNamedMob(58117, {
     summary = [=[
         Dojani Reclaimers are mogu located at the Ruins of Dojan in the Krasarang Wilds. One is found dead north of the ruins, being devoured by a Canopy Screecher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129031,
@@ -899,7 +885,7 @@ NS.RegisterNamedMob(58117, {
 -- === END: 58117 ===
 
 -- === ENTRY: 58940 ===
--- generated: 77566633c9e8
+-- generated: 1eb51c0c729b
 NS.RegisterNamedMob(58940, {
     name = "Elder Seadragon",
     subtitle = "Dragon turtle",
@@ -913,7 +899,6 @@ NS.RegisterNamedMob(58940, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Seadragons are a dragon turtle located in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118142,
@@ -932,7 +917,7 @@ NS.RegisterNamedMob(58940, {
 -- === END: 58940 ===
 
 -- === ENTRY: 67439 ===
--- generated: d2399a139bba
+-- generated: f41186cf2819
 NS.RegisterNamedMob(67439, {
     name = "Colossal Viseclaw",
     subtitle = "Deepsea crab",
@@ -947,7 +932,6 @@ NS.RegisterNamedMob(67439, {
         { "Status", "Killable" },
     },
     summary = [=[Colossal Viseclaws are deepsea crabs located in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133058,
@@ -1056,7 +1040,7 @@ NS.RegisterNamedMob(65626, {
 -- === END: 65626 ===
 
 -- === ENTRY: 60198 ===
--- generated: 00139f4ceff3
+-- generated: 4123441db0d7
 NS.RegisterNamedMob(60198, {
     name = "Crimson Lory",
     subtitle = "Parrot",
@@ -1070,7 +1054,6 @@ NS.RegisterNamedMob(60198, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Lories are parrots found at Kea Krak in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129135,
@@ -1095,7 +1078,7 @@ NS.RegisterNamedMob(60198, {
 -- === END: 60198 ===
 
 -- === ENTRY: 61091 ===
--- generated: 8388b7f34f8e
+-- generated: 9a1497ad5139
 NS.RegisterNamedMob(61091, {
     name = "Elder Viseclaw",
     subtitle = "Deepsea crab",
@@ -1109,7 +1092,6 @@ NS.RegisterNamedMob(61091, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Viseclaws are deepsea crabs located in the shores of Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129427,
@@ -1174,7 +1156,7 @@ NS.RegisterNamedMob(58165, {
 -- === END: 58165 ===
 
 -- === ENTRY: 67000 ===
--- generated: 9c347a476fb8
+-- generated: b06ec3bf9117
 NS.RegisterNamedMob(67000, {
     name = "Cro'akan",
     subtitle = "Frog",
@@ -1190,7 +1172,6 @@ NS.RegisterNamedMob(67000, {
     summary = [=[
         Cro'akan is an unusually large frog that appears in the center of the largest of the Southern Isles just southeast of Domination Point in Krasarang Wilds. He appears after hundreds upon hundreds of his fellow amphibians are slaughtered to exact Frog Justice to all on the island, instantly killing all adventurers whether they helped kill the Krasarang Croakers, Krasarang Frogs, and Krasarang Tideskirters or not. After performing Frog Justice, he hops back into the water and vanishes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131725,
@@ -1235,7 +1216,7 @@ NS.RegisterNamedMob(58068, {
 -- === END: 58068 ===
 
 -- === ENTRY: 65821 ===
--- generated: d1d68663de15
+-- generated: 019a9bd1e149
 NS.RegisterNamedMob(65821, {
     name = "Cobaltscale Death Adder",
     subtitle = "Snake",
@@ -1248,7 +1229,6 @@ NS.RegisterNamedMob(65821, {
         { "Location", "Krasarang Wilds" },
     },
     summary = [=[Cobaltscale Death Adders are snakes located in western and central Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -1302,7 +1282,7 @@ NS.RegisterNamedMob(60298, {
 -- === END: 60298 ===
 
 -- === ENTRY: 65799 ===
--- generated: a474cb5f54d3
+-- generated: 75ad6d2d8c72
 NS.RegisterNamedMob(65799, {
     name = "Fluttering Swallowtail",
     subtitle = "Moth",
@@ -1318,7 +1298,6 @@ NS.RegisterNamedMob(65799, {
     summary = [=[
         Fluttering Swallowtails are moths located north and northwest of the Temple of the Red Crane in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45610,
@@ -1339,7 +1318,7 @@ NS.RegisterNamedMob(65799, {
 -- === END: 65799 ===
 
 -- === ENTRY: 65823 ===
--- generated: 76af689f37cd
+-- generated: 448ca74cc63b
 NS.RegisterNamedMob(65823, {
     name = "Flesh-Eating Sandsnapper",
     subtitle = "Deepsea crab",
@@ -1355,7 +1334,6 @@ NS.RegisterNamedMob(65823, {
     summary = [=[
         Flesh-Eating Sandsnappers are deepsea crabs located on the shores of the Deepwild in the Krasarang Wilds. They burrow in the sand near a threshadon corpse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129468,
@@ -1369,7 +1347,7 @@ NS.RegisterNamedMob(65823, {
 -- === END: 65823 ===
 
 -- === ENTRY: 58368 ===
--- generated: 700e89350926
+-- generated: afee33a57288
 NS.RegisterNamedMob(58368, {
     name = "Ik'thik Vanguard",
     subtitle = "Mantid · Ik'thik",
@@ -1386,7 +1364,6 @@ NS.RegisterNamedMob(58368, {
     summary = [=[
         Ik'thik Vanguards are mantid found traveling in packs of three in the Forbidden Jungle in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131657,
@@ -1491,7 +1468,7 @@ NS.RegisterNamedMob(50340, {
 -- === END: 50340 ===
 
 -- === ENTRY: 68545 ===
--- generated: c711ae9fffd6
+-- generated: 7fcf64d4a662
 NS.RegisterNamedMob(68545, {
     name = "Chief Ingoo Ingoo XVII",
     subtitle = "Hozen · Unga tribe",
@@ -1508,7 +1485,6 @@ NS.RegisterNamedMob(68545, {
     summary = [=[
         Chief Ingoo Ingoo XVII is a hozen found on Unga Ingoo in Krasarang Wilds during The Handle. He possesses the handle of the Harmonic Mallet, which was given to his forefather by the Monkey King. He refuses to give the handle back to the Monkey King, whom he believes to be an impostor, forcing adventurers to take it by force.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135271,
@@ -1578,7 +1554,7 @@ NS.RegisterNamedMob(68152, {
 -- === END: 68152 ===
 
 -- === ENTRY: 68169 ===
--- generated: 74c4b1be7d4e
+-- generated: 224bfc8d8a1e
 NS.RegisterNamedMob(68169, {
     name = "Gen-li, Twister of Words",
     subtitle = "Mogu",
@@ -1592,7 +1568,6 @@ NS.RegisterNamedMob(68169, {
         { "Status", "Killable" },
     },
     summary = [=[Gen-li, Twister of Words is a mogu located in the Ruins of Ogudei in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134242,
@@ -1687,7 +1662,7 @@ NS.RegisterNamedMob(58367, {
 -- === END: 58367 ===
 
 -- === ENTRY: 58883 ===
--- generated: da95f791c779
+-- generated: d22b2d3e2cca
 NS.RegisterNamedMob(58883, {
     name = "Feverbite",
     subtitle = "Spider",
@@ -1701,7 +1676,6 @@ NS.RegisterNamedMob(58883, {
         { "Status", "Killable" },
     },
     summary = [=[Feverbite is a spider located in the Forbidden Jungle in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118043,
@@ -1763,7 +1737,7 @@ NS.RegisterNamedMob(50816, {
 -- === END: 50816 ===
 
 -- === ENTRY: 65872 ===
--- generated: 04c53dcdc505
+-- generated: e5c8dded0e0c
 NS.RegisterNamedMob(65872, {
     name = "Incarnation of Despair",
     subtitle = "Sha",
@@ -1776,7 +1750,6 @@ NS.RegisterNamedMob(65872, {
         { "Location", "Temple of the Red Crane, Krasarang Wilds" },
     },
     summary = [=[]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129793,
@@ -1831,7 +1804,7 @@ NS.RegisterNamedMob(60204, {
 -- === END: 60204 ===
 
 -- === ENTRY: 59763 ===
--- generated: e31529442938
+-- generated: 3c7fb6746b46
 NS.RegisterNamedMob(59763, {
     name = "Great Crane",
     subtitle = "Crane",
@@ -1845,7 +1818,6 @@ NS.RegisterNamedMob(59763, {
         { "Status", "Killable" },
     },
     summary = [=[Great Cranes are cranes located at Narsong Spires in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -1893,7 +1865,7 @@ NS.RegisterNamedMob(58882, {
 -- === END: 58882 ===
 
 -- === ENTRY: 65741 ===
--- generated: 2f74e249ba5f
+-- generated: e11a2400f63c
 NS.RegisterNamedMob(65741, {
     name = "Greenscale Cranefish",
     subtitle = "Carp",
@@ -1909,7 +1881,6 @@ NS.RegisterNamedMob(65741, {
     summary = [=[
         Greenscale Cranefish are carp located in the Krasarang River, Narsong Trench, and Dojani River in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129307,
@@ -1945,7 +1916,7 @@ NS.RegisterNamedMob(60760, {
 -- === END: 60760 ===
 
 -- === ENTRY: 65638 ===
--- generated: a2230e06c68d
+-- generated: 3dbb1fc1ca93
 NS.RegisterNamedMob(65638, {
     name = "Korjan Slavemaster",
     subtitle = "Mogu · Korjan clan",
@@ -1962,7 +1933,6 @@ NS.RegisterNamedMob(65638, {
     summary = [=[
         Korjan Slavemasters are mogu of the Korjan clan found at the Ruins of Korja and the Field of Korja in the Krasarang Wilds. They are torturing the Dawnchaser Captives and Captive Sentinels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129577,
@@ -2000,7 +1970,7 @@ NS.RegisterNamedMob(65638, {
 -- === END: 65638 ===
 
 -- === ENTRY: 58614 ===
--- generated: abab31435112
+-- generated: c9a161fd20d2
 NS.RegisterNamedMob(58614, {
     name = "Korjan Reclaimer",
     subtitle = "Mogu · Korjan clan",
@@ -2017,7 +1987,6 @@ NS.RegisterNamedMob(58614, {
     summary = [=[
         The Korjan Reclaimers are mogu of the Korjan clan found at the Ruins of Korja and Field of Korja in Krasarang Wilds. They are unearthing artifacts and using portals connected to Kun-Lai Summit to bring in supplies and reinforcements, and send their captives through to the other side to work elsewhere.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ancient Rune of Striking",
@@ -2042,7 +2011,7 @@ NS.RegisterNamedMob(58614, {
 -- === END: 58614 ===
 
 -- === ENTRY: 58070 ===
--- generated: ca05eec4cd0c
+-- generated: 864424ca6983
 NS.RegisterNamedMob(58070, {
     name = "Krasari Huntress",
     subtitle = "Tiger",
@@ -2057,7 +2026,6 @@ NS.RegisterNamedMob(58070, {
         { "Status", "Killable" },
     },
     summary = [=[Krasari Huntresses are tigers found in Krasari Ruins and along Dojani River in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,
@@ -2156,7 +2124,7 @@ NS.RegisterNamedMob(58067, {
 -- === END: 58067 ===
 
 -- === ENTRY: 58634 ===
--- generated: 55335258aca4
+-- generated: ed5206125c0a
 NS.RegisterNamedMob(58634, {
     name = "Korjan Collector",
     subtitle = "Mogu · Korjan clan",
@@ -2171,7 +2139,6 @@ NS.RegisterNamedMob(58634, {
         { "Status", "Killable" },
     },
     summary = [=[Korjan Collectors are mogu located in the Field of Korja in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118972,
@@ -2194,7 +2161,7 @@ NS.RegisterNamedMob(58634, {
 -- === END: 58634 ===
 
 -- === ENTRY: 58377 ===
--- generated: b62bec7f9bd0
+-- generated: 1ba311011eea
 NS.RegisterNamedMob(58377, {
     name = "Krasari Tormentor",
     subtitle = "Mogu · Krasari clan",
@@ -2208,7 +2175,6 @@ NS.RegisterNamedMob(58377, {
         { "Location", "Krasarang Wilds" },
     },
     summary = [=[Krasari Tormentors are mogu located at Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ancient Poison",
@@ -2241,7 +2207,7 @@ NS.RegisterNamedMob(58377, {
 -- === END: 58377 ===
 
 -- === ENTRY: 58610 ===
--- generated: 579f45d45b99
+-- generated: 7354e4dbc031
 NS.RegisterNamedMob(58610, {
     name = "Korjan Reaver",
     subtitle = "Mogu · Korjan clan",
@@ -2258,7 +2224,6 @@ NS.RegisterNamedMob(58610, {
     summary = [=[
         Korjan Reavers are mogu found at the Ruins of Korja in the Krasarang Wilds. Some are attacking Dawnchaser Retreat, fighting against Dawnchaser Hunters, and Sentinel Basecamp, fighting against Wounded Sentinels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118894,
@@ -2283,7 +2248,7 @@ NS.RegisterNamedMob(58610, {
 -- === END: 58610 ===
 
 -- === ENTRY: 66729 ===
--- generated: 4ebb40cc6ee4
+-- generated: 7a7b12ec22b0
 NS.RegisterNamedMob(66729, {
     name = "Krasarang Glider",
     subtitle = "Ray",
@@ -2299,7 +2264,6 @@ NS.RegisterNamedMob(66729, {
     summary = [=[
         Krasarang Gliders are rays located in the western waters of Krasarang Wilds. They typically swim in groups of two or three.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -2313,7 +2277,7 @@ NS.RegisterNamedMob(66729, {
 -- === END: 66729 ===
 
 -- === ENTRY: 58642 ===
--- generated: dc0c4e19443b
+-- generated: 4623cb9ae063
 NS.RegisterNamedMob(58642, {
     name = "Krasari Cub",
     subtitle = "Tiger",
@@ -2329,7 +2293,6 @@ NS.RegisterNamedMob(58642, {
     summary = [=[
         Krasari Cubs are tiger cubs located around the Forbidden Jungle, Field of Korja, and Ruins of Dojan in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61184,
@@ -2348,7 +2311,7 @@ NS.RegisterNamedMob(58642, {
 -- === END: 58642 ===
 
 -- === ENTRY: 65598 ===
--- generated: b4ca466fcc9e
+-- generated: 7258c1d7496f
 NS.RegisterNamedMob(65598, {
     name = "Krasari Runekeeper",
     subtitle = "Mogu · Krasari clan",
@@ -2363,7 +2326,6 @@ NS.RegisterNamedMob(65598, {
         { "Status", "Killable" },
     },
     summary = [=[Krasari Runekeepers are mogu located in Krasari Ruins in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 111826,
@@ -2433,7 +2395,7 @@ NS.RegisterNamedMob(67556, {
 -- === END: 67556 ===
 
 -- === ENTRY: 58641 ===
--- generated: 3c206f71008f
+-- generated: dcdd9013e409
 NS.RegisterNamedMob(58641, {
     name = "Krasari Prowler",
     subtitle = "Tiger",
@@ -2450,7 +2412,6 @@ NS.RegisterNamedMob(58641, {
     summary = [=[
         Krasari Prowlers are tigers located around the Forbidden Jungle, Field of Korja, and Ruins of Dojan in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61184,
@@ -2528,7 +2489,7 @@ NS.RegisterNamedMob(66071, {
 -- === END: 66071 ===
 
 -- === ENTRY: 65802 ===
--- generated: d1c977aa51f7
+-- generated: 7e9d064fbc57
 NS.RegisterNamedMob(65802, {
     name = "Krasari Hissing Wasp",
     subtitle = "Wasp",
@@ -2544,7 +2505,6 @@ NS.RegisterNamedMob(65802, {
     summary = [=[
         Krasari Hissing Wasps are wasps found in the Krasarang Wilds. They spawn with 5 Krasari Hissing Wasplings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129437,
@@ -2582,7 +2542,7 @@ NS.RegisterNamedMob(65814, {
 -- === END: 65814 ===
 
 -- === ENTRY: 59689 ===
--- generated: 6c4765bda639
+-- generated: 835c2768b17f
 NS.RegisterNamedMob(59689, {
     name = "Narjon the Gulper",
     subtitle = "Kraken",
@@ -2598,7 +2558,6 @@ NS.RegisterNamedMob(59689, {
     summary = [=[
         Narjon the Gulper is a kraken that can be summoned from the Mysterious Whirlpool at Krasari Falls of Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sea Splash",
@@ -2679,7 +2638,7 @@ NS.RegisterNamedMob(58631, {
 -- === END: 58631 ===
 
 -- === ENTRY: 59315 ===
--- generated: 50d0e93fd2bf
+-- generated: 9ef1227cbf94
 NS.RegisterNamedMob(59315, {
     name = "Maw of Despair (sha)",
     subtitle = "Sha",
@@ -2694,7 +2653,6 @@ NS.RegisterNamedMob(59315, {
         { "Status", "Killable" },
     },
     summary = [=[Maws of Despair are sha located in the Temple of the Red Crane in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129921,
@@ -2761,7 +2719,7 @@ NS.RegisterNamedMob(58888, {
 -- === END: 58888 ===
 
 -- === ENTRY: 68170 ===
--- generated: 035de539d5a9
+-- generated: 67e2edc610e0
 NS.RegisterNamedMob(68170, {
     name = "Meng-do, Strength of Mountains",
     subtitle = "Mogu",
@@ -2775,7 +2733,6 @@ NS.RegisterNamedMob(68170, {
         { "Status", "Killable" },
     },
     summary = [=[Meng-do, Strength of Mountains is a mogu located in the Ruins of Ogudei in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134242,
@@ -2810,7 +2767,7 @@ NS.RegisterNamedMob(68170, {
 -- === END: 68170 ===
 
 -- === ENTRY: 66936 ===
--- generated: 19a4a0a50fd8
+-- generated: 2cb4a420daea
 NS.RegisterNamedMob(66936, {
     name = "Clawlord Kril'mandar",
     subtitle = "Makrura",
@@ -2826,7 +2783,6 @@ NS.RegisterNamedMob(66936, {
     summary = [=[
         Clawlord Kril'mandar is an elite makrura found in southwestern Krasarang Wilds. He seems to be famous, as the Shado-Pan are on the lookout for his return at Hawmaster Nurong's behest, though he has not been seen in years.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75017,
@@ -2917,7 +2873,7 @@ NS.RegisterNamedMob(60432, {
 -- === END: 60432 ===
 
 -- === ENTRY: 67627 ===
--- generated: 689331eeb4cb
+-- generated: 06e69180dd3b
 NS.RegisterNamedMob(67627, {
     name = "Captain Mulkey",
     subtitle = "Human · Lion's Landing",
@@ -2934,7 +2890,6 @@ NS.RegisterNamedMob(67627, {
     summary = [=[
         Captain Mulkey is the captain of the ship Valor's Edge, one of the Alliance ships attacking Domination Point in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135892,
@@ -2956,7 +2911,7 @@ NS.RegisterNamedMob(67627, {
 -- === END: 67627 ===
 
 -- === ENTRY: 67895 ===
--- generated: 3ddbdc359456
+-- generated: 1eeaba5bd69d
 NS.RegisterNamedMob(67895, {
     name = "Mature Terrapin",
     subtitle = "Dragon turtle",
@@ -2970,7 +2925,6 @@ NS.RegisterNamedMob(67895, {
         { "Status", "Killable" },
     },
     summary = [=[Mature Terrapins are dragon turtles located in the Southern Isles in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79765,
@@ -3005,7 +2959,7 @@ NS.RegisterNamedMob(67895, {
 -- === END: 67895 ===
 
 -- === ENTRY: 59295 ===
--- generated: 3a82e50ffc89
+-- generated: c0683da90b34
 NS.RegisterNamedMob(59295, {
     name = "Lost Mushan",
     subtitle = "Mushan",
@@ -3019,7 +2973,6 @@ NS.RegisterNamedMob(59295, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Mushan are mushan located in Forbidden Jungle in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32093,
@@ -3035,7 +2988,7 @@ NS.RegisterNamedMob(59295, {
 -- === END: 59295 ===
 
 -- === ENTRY: 60202 ===
--- generated: ebe9936433be
+-- generated: 61d88fac1f28
 NS.RegisterNamedMob(60202, {
     name = "Mortbreath Skulker",
     subtitle = "Crocolisk",
@@ -3049,7 +3002,6 @@ NS.RegisterNamedMob(60202, {
         { "Status", "Killable" },
     },
     summary = [=[Mortbreath Skulkers are crocolisks located at Kea Krak in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87930,
@@ -3072,7 +3024,7 @@ NS.RegisterNamedMob(60202, {
 -- === END: 60202 ===
 
 -- === ENTRY: 60201 ===
--- generated: f0a8bdf44a93
+-- generated: 265afad90018
 NS.RegisterNamedMob(60201, {
     name = "Mortbreath Snapper",
     subtitle = "Crocolisk",
@@ -3086,7 +3038,6 @@ NS.RegisterNamedMob(60201, {
         { "Status", "Killable" },
     },
     summary = [=[Mortbreath Snappers are crocolisks located at Kea Krak in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87930,
@@ -3109,7 +3060,7 @@ NS.RegisterNamedMob(60201, {
 -- === END: 60201 ===
 
 -- === ENTRY: 63796 ===
--- generated: a650ecbc701c
+-- generated: 2f434bc8f87f
 NS.RegisterNamedMob(63796, {
     name = "Needlebeak",
     subtitle = "Crane",
@@ -3123,7 +3074,6 @@ NS.RegisterNamedMob(63796, {
         { "Status", "Killable" },
     },
     summary = [=[Needlebeak is a crane located in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124515,
@@ -3146,7 +3096,7 @@ NS.RegisterNamedMob(63796, {
 -- === END: 63796 ===
 
 -- === ENTRY: 60203 ===
--- generated: ab50f69f5cdf
+-- generated: aced012decee
 NS.RegisterNamedMob(60203, {
     name = "Nahassa",
     subtitle = "Crocolisk",
@@ -3160,7 +3110,6 @@ NS.RegisterNamedMob(60203, {
         { "Status", "Killable" },
     },
     summary = [=[Nahassa is a crocolisk located in the Mortbreath Grotto in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116348,
@@ -3257,7 +3206,7 @@ NS.RegisterNamedMob(60037, {
 -- === END: 60037 ===
 
 -- === ENTRY: 68584 ===
--- generated: 279eba57b021
+-- generated: 7dae14897308
 NS.RegisterNamedMob(68584, {
     name = "Polluted Viseclaw Scuttler",
     subtitle = "Deepsea crab",
@@ -3273,7 +3222,6 @@ NS.RegisterNamedMob(68584, {
     summary = [=[
         Polluted Viseclaw Scuttlers are deepsea crabs located in Domination Point and Bilgewater Beach in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117380,
@@ -3299,7 +3247,7 @@ NS.RegisterNamedMob(68584, {
 -- === END: 68584 ===
 
 -- === ENTRY: 68583 ===
--- generated: aa2b03a1dd6f
+-- generated: d3cb9b30931e
 NS.RegisterNamedMob(68583, {
     name = "Polluted Viseclaw Fry",
     subtitle = "Deepsea crab",
@@ -3315,7 +3263,6 @@ NS.RegisterNamedMob(68583, {
     summary = [=[
         Polluted Viseclaw Fries are deepsea crabs located in the Southern Isles and Bilgewater Beach in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75004,
@@ -3333,7 +3280,7 @@ NS.RegisterNamedMob(68583, {
 -- === END: 68583 ===
 
 -- === ENTRY: 59714 ===
--- generated: fa29a216e900
+-- generated: 519dc7b28973
 NS.RegisterNamedMob(59714, {
     name = "Riverblade Raider",
     subtitle = "Saurok · Riverblade tribe",
@@ -3350,7 +3297,6 @@ NS.RegisterNamedMob(59714, {
     summary = [=[
         Riverblade Raiders are saurok found attacking the Anglers Expedition in the Krasarang Wilds. The attack is led by a Riverblade Chieftain. They are lightly armored at most, wearing only a kilt of sorts, a belt with a buckle in the shape of a reptile's eye, and an armband around their right forearm. They are armed with a scimitar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79877,
@@ -3382,7 +3328,7 @@ NS.RegisterNamedMob(59714, {
 -- === END: 59714 ===
 
 -- === ENTRY: 67896 ===
--- generated: b75e4d3ebc9f
+-- generated: 188c468cbc70
 NS.RegisterNamedMob(67896, {
     name = "Polluted Viseclaw",
     subtitle = "Deepsea crab",
@@ -3398,7 +3344,6 @@ NS.RegisterNamedMob(67896, {
     summary = [=[
         Polluted Viseclaws are deepsea crabs located at the Southern Isles and Bilgewater Beach in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54185,
@@ -3435,7 +3380,7 @@ NS.RegisterNamedMob(67896, {
 -- === END: 67896 ===
 
 -- === ENTRY: 58273 ===
--- generated: e382e0fbe042
+-- generated: 05e25d756b9a
 NS.RegisterNamedMob(58273, {
     name = "Riverblade Slayer",
     subtitle = "Saurok · Riverblade tribe",
@@ -3450,7 +3395,6 @@ NS.RegisterNamedMob(58273, {
         { "Status", "Killable" },
     },
     summary = [=[Riverblade Slayers are saurok located along Krasarang River in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119561,
@@ -3475,7 +3419,7 @@ NS.RegisterNamedMob(58273, {
 -- === END: 58273 ===
 
 -- === ENTRY: 59715 ===
--- generated: 02422bad134a
+-- generated: 4cd81e52bc19
 NS.RegisterNamedMob(59715, {
     name = "Riverblade Chieftain",
     subtitle = "Saurok · Riverblade tribe",
@@ -3490,7 +3434,6 @@ NS.RegisterNamedMob(59715, {
         { "Status", "Killable" },
     },
     summary = [=[Riverblade Chieftain is a saurok located in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -3540,7 +3483,7 @@ NS.RegisterNamedMob(58645, {
 -- === END: 58645 ===
 
 -- === ENTRY: 59306 ===
--- generated: 4fa2e7eef1ff
+-- generated: 18d2b60ad428
 NS.RegisterNamedMob(59306, {
     name = "Ripple of Despair",
     subtitle = "Sha",
@@ -3556,7 +3499,6 @@ NS.RegisterNamedMob(59306, {
     summary = [=[
         Ripples of Despair are sha summoned by the Maw of Despair in the Temple of the Red Crane in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129793,
@@ -3576,7 +3518,7 @@ NS.RegisterNamedMob(59306, {
 -- === END: 59306 ===
 
 -- === ENTRY: 58274 ===
--- generated: dc34897106aa
+-- generated: bb9a89e5b808
 NS.RegisterNamedMob(58274, {
     name = "Riverblade Flesh-hunter",
     subtitle = "Saurok · Riverblade tribe",
@@ -3593,7 +3535,6 @@ NS.RegisterNamedMob(58274, {
     summary = [=[
         Riverblade Flesh-hunters are saurok located at Winds' Edge in the Krasarang Wilds. They flee at low health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80009,
@@ -3632,7 +3573,7 @@ NS.RegisterNamedMob(58257, {
 -- === END: 58257 ===
 
 -- === ENTRY: 64034 ===
--- generated: d8bbf86d7b5c
+-- generated: a54143201d8d
 NS.RegisterNamedMob(64034, {
     name = "Riverblade Thief",
     subtitle = "Saurok · Riverblade tribe",
@@ -3647,7 +3588,6 @@ NS.RegisterNamedMob(64034, {
         { "Status", "Killable" },
     },
     summary = [=[Riverblade Thieves are saurok located in Anglers Expedition in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79877,
@@ -3668,7 +3608,7 @@ NS.RegisterNamedMob(64034, {
 -- === END: 64034 ===
 
 -- === ENTRY: 58931 ===
--- generated: 0871012c8fc2
+-- generated: 3f81b9cb9006
 NS.RegisterNamedMob(58931, {
     name = "Riverblade Bloodletter",
     subtitle = "Saurok · Riverblade tribe",
@@ -3683,7 +3623,6 @@ NS.RegisterNamedMob(58931, {
         { "Status", "Killable" },
     },
     summary = [=[Riverblade Bloodletters are saurok located along Krasarang River in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14030,
@@ -3809,7 +3748,7 @@ NS.RegisterNamedMob(50352, {
 -- === END: 50352 ===
 
 -- === ENTRY: 65740 ===
--- generated: de679c32677c
+-- generated: 1d36a592d6d8
 NS.RegisterNamedMob(65740, {
     name = "Redscale Cranefish",
     subtitle = "Carp",
@@ -3825,7 +3764,6 @@ NS.RegisterNamedMob(65740, {
     summary = [=[
         Redscale Cranefish are carp located in the Krasarang River, Narsong Trench, and Dojani River in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129307,
@@ -3839,7 +3777,7 @@ NS.RegisterNamedMob(65740, {
 -- === END: 65740 ===
 
 -- === ENTRY: 58884 ===
--- generated: c8f1bc21658e
+-- generated: 6a3979b11c0b
 NS.RegisterNamedMob(58884, {
     name = "Sha-Haunted Tigress",
     subtitle = "Tiger",
@@ -3853,7 +3791,6 @@ NS.RegisterNamedMob(58884, {
         { "Status", "Killable" },
     },
     summary = [=[Sha-Haunted Tigresses are tigers located at Krasarang River in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117715,
@@ -3874,7 +3811,7 @@ NS.RegisterNamedMob(58884, {
 -- === END: 58884 ===
 
 -- === ENTRY: 67449 ===
--- generated: 1cc4ca90d8e4
+-- generated: 92424e5df4dd
 NS.RegisterNamedMob(67449, {
     name = "Shieldwall Excavationbot",
     subtitle = "Bombling",
@@ -3888,7 +3825,6 @@ NS.RegisterNamedMob(67449, {
         { "Status", "Destroyable" },
     },
     summary = [=[Shieldwall Excavationbots are bomblings located at Lion's Landing in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133050,
@@ -3902,7 +3838,7 @@ NS.RegisterNamedMob(67449, {
 -- === END: 67449 ===
 
 -- === ENTRY: 58419 ===
--- generated: 4eb82ec05e07
+-- generated: a0f6311b9ec7
 NS.RegisterNamedMob(58419, {
     name = "Sleeping Guardian",
     subtitle = "Quilen",
@@ -3916,7 +3852,6 @@ NS.RegisterNamedMob(58419, {
         { "Status", "Killable" },
     },
     summary = [=[Sleeping Guardians are quilen located at the Pools of Youth in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118514,
@@ -3956,7 +3891,7 @@ NS.RegisterNamedMob(58942, {
 -- === END: 58942 ===
 
 -- === ENTRY: 60401 ===
--- generated: 50e238916b6c
+-- generated: 36e69780142d
 NS.RegisterNamedMob(60401, {
     name = "Snapclaw",
     subtitle = "Deepsea crab",
@@ -3972,7 +3907,6 @@ NS.RegisterNamedMob(60401, {
     summary = [=[
         Snapclaw is a giant poisonous deepsea crab living in an underwater cave deep in Narsong Trench in Krasarang Wilds. It is decimating the local abalone population.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sand Spray",
@@ -3995,7 +3929,7 @@ NS.RegisterNamedMob(60401, {
 -- === END: 60401 ===
 
 -- === ENTRY: 66752 ===
--- generated: 8ecbd040ec3a
+-- generated: 5d66de9ebe75
 NS.RegisterNamedMob(66752, {
     name = "Shark Pup",
     subtitle = "Thresher shark",
@@ -4011,7 +3945,6 @@ NS.RegisterNamedMob(66752, {
     summary = [=[
         Shark Pups are thresher sharks located in the waters of eastern Krasarang Wilds where they are accompanied by Nurse Sharks. They can also be found in central Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -4025,7 +3958,7 @@ NS.RegisterNamedMob(66752, {
 -- === END: 66752 ===
 
 -- === ENTRY: 59651 ===
--- generated: 7c9b9eb77f12
+-- generated: 97b59024fab2
 NS.RegisterNamedMob(59651, {
     name = "Sha of Despair",
     subtitle = "Sha",
@@ -4039,7 +3972,6 @@ NS.RegisterNamedMob(59651, {
         { "Status", "Deceased (lore), Killable (WoW)" },
     },
     summary = [=[The Sha of Despair is one of seven prime sha of Pandaria.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call of Despair",
@@ -4096,7 +4028,7 @@ NS.RegisterNamedMob(58938, {
 -- === END: 58938 ===
 
 -- === ENTRY: 58285 ===
--- generated: 6278dc624dcd
+-- generated: 7021c948db0a
 NS.RegisterNamedMob(58285, {
     name = "Slovan",
     subtitle = "Saurok · Riverblade tribe",
@@ -4113,7 +4045,6 @@ NS.RegisterNamedMob(58285, {
     summary = [=[
         Slovan is a saurok located at Riverblade Den in the Krasarang Wilds. He is the leader of the Riverblade raid on Fallsong Village, and Tired Shushen wants him dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60873,
@@ -4150,7 +4081,7 @@ NS.RegisterNamedMob(58285, {
 -- === END: 58285 ===
 
 -- === ENTRY: 66755 ===
--- generated: 43c9e2496297
+-- generated: 30e134e3dc74
 NS.RegisterNamedMob(66755, {
     name = "Shrouded Cetacean",
     subtitle = "Whale shark",
@@ -4164,7 +4095,6 @@ NS.RegisterNamedMob(66755, {
         { "Status", "Killable" },
     },
     summary = [=[Shrouded Cetaceans are whale sharks found swimming south of the big islands in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -4222,7 +4152,7 @@ NS.RegisterNamedMob(68653, {
 -- === END: 68653 ===
 
 -- === ENTRY: 58941 ===
--- generated: b6d247fce43f
+-- generated: 1aef62b18b90
 NS.RegisterNamedMob(58941, {
     name = "Seadragon",
     subtitle = "Dragon turtle",
@@ -4236,7 +4166,6 @@ NS.RegisterNamedMob(58941, {
         { "Status", "Killable" },
     },
     summary = [=[Seadragons are dragon turtles located in Turtle Beach in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118823,
@@ -4276,7 +4205,7 @@ NS.RegisterNamedMob(44880, {
 -- === END: 44880 ===
 
 -- === ENTRY: 66753 ===
--- generated: b3487763dcbb
+-- generated: 8c220d6c9052
 NS.RegisterNamedMob(66753, {
     name = "Shrouded Carcharodon",
     subtitle = "Great white shark",
@@ -4292,7 +4221,6 @@ NS.RegisterNamedMob(66753, {
     summary = [=[
         Shrouded Carcharodons are great white sharks found swimming south of the big islands in Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -4306,7 +4234,7 @@ NS.RegisterNamedMob(66753, {
 -- === END: 66753 ===
 
 -- === ENTRY: 58885 ===
--- generated: 5a6eb4026ccd
+-- generated: e4d6e5a85d80
 NS.RegisterNamedMob(58885, {
     name = "Sha-Haunted Crane",
     subtitle = "Crane",
@@ -4322,7 +4250,6 @@ NS.RegisterNamedMob(58885, {
     summary = [=[
         Sha-Haunted Cranes are cranes found to the west and south of the Temple of the Red Crane in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117457,
@@ -4336,7 +4263,7 @@ NS.RegisterNamedMob(58885, {
 -- === END: 58885 ===
 
 -- === ENTRY: 65873 ===
--- generated: 63cbe9c996ea
+-- generated: 898a99310149
 NS.RegisterNamedMob(65873, {
     name = "Source of Despair",
     subtitle = "Sha",
@@ -4350,7 +4277,6 @@ NS.RegisterNamedMob(65873, {
         { "Status", "Killable" },
     },
     summary = [=[The Source of Despair is a sha found at the Temple of the Red Crane in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129793,
@@ -4392,7 +4318,7 @@ NS.RegisterNamedMob(67758, {
 -- === END: 67758 ===
 
 -- === ENTRY: 58880 ===
--- generated: 78e0b53b7b54
+-- generated: 091e7c135f94
 NS.RegisterNamedMob(58880, {
     name = "Viseclaw Fisher",
     subtitle = "Deepsea crab",
@@ -4406,7 +4332,6 @@ NS.RegisterNamedMob(58880, {
         { "Status", "Killable" },
     },
     summary = [=[Viseclaw Fishers are deepsea crabs located along the beach in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117372,
@@ -4424,7 +4349,7 @@ NS.RegisterNamedMob(58880, {
 -- === END: 58880 ===
 
 -- === ENTRY: 60299 ===
--- generated: 88c30e129213
+-- generated: e0ee0409191d
 NS.RegisterNamedMob(60299, {
     name = "Unga Fish-Getter",
     subtitle = "Hozen · Unga tribe",
@@ -4439,7 +4364,6 @@ NS.RegisterNamedMob(60299, {
         { "Status", "Killable" },
     },
     summary = [=[Unga Fish-Getters are hozen found in Unga Ingoo in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118558,
@@ -4466,7 +4390,7 @@ NS.RegisterNamedMob(60299, {
 -- === END: 60299 ===
 
 -- === ENTRY: 60601 ===
--- generated: 1a349aea3506
+-- generated: efe2a33cf5ea
 NS.RegisterNamedMob(60601, {
     name = "Student of Chi-Ji",
     subtitle = "Pandaren",
@@ -4480,7 +4404,6 @@ NS.RegisterNamedMob(60601, {
         { "Location", "Cradle of Chi-Ji, Krasarang Wilds" },
     },
     summary = [=[Students of Chi-Ji are pandaren located at the Cradle of Chi-Ji in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129919,
@@ -4575,7 +4498,7 @@ NS.RegisterNamedMob(68061, {
 -- === END: 68061 ===
 
 -- === ENTRY: 62495 ===
--- generated: 103665d5ee36
+-- generated: 68594b485df5
 NS.RegisterNamedMob(62495, {
     name = "Unga Villager",
     subtitle = "Hozen · Unga tribe",
@@ -4590,7 +4513,6 @@ NS.RegisterNamedMob(62495, {
         { "Location", "Unga Ingoo" },
     },
     summary = [=[Unga Villagers are hozen found in Krasarang Wilds and the Unga Ingoo scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119683,
@@ -4622,7 +4544,7 @@ NS.RegisterNamedMob(62495, {
 -- === END: 62495 ===
 
 -- === ENTRY: 68073 ===
--- generated: 5e9478237e37
+-- generated: 6d091bf34d85
 NS.RegisterNamedMob(68073, {
     name = "Spiritbound Brutalizer",
     subtitle = "Mogu",
@@ -4636,7 +4558,6 @@ NS.RegisterNamedMob(68073, {
         { "Status", "Killable" },
     },
     summary = [=[Spiritbound Brutalizers are mogu located in the Ruins of Ogudei in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127189,
@@ -4735,7 +4656,7 @@ NS.RegisterNamedMob(60278, {
 -- === END: 60278 ===
 
 -- === ENTRY: 66748 ===
--- generated: 2d278fb9cb78
+-- generated: d24be8ce222d
 NS.RegisterNamedMob(66748, {
     name = "Venerable Viseclaw",
     subtitle = "Deepsea crab",
@@ -4749,7 +4670,6 @@ NS.RegisterNamedMob(66748, {
         { "Status", "Killable" },
     },
     summary = [=[Venerable Viseclaws are deepsea crabs located in the Southern Isles in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129427,
@@ -4773,7 +4693,7 @@ NS.RegisterNamedMob(66748, {
 -- === END: 66748 ===
 
 -- === ENTRY: 59251 ===
--- generated: 5e87207c45f8
+-- generated: b394d8d6ae79
 NS.RegisterNamedMob(59251, {
     name = "Trenchwing Scavenger",
     subtitle = "Condor",
@@ -4787,7 +4707,6 @@ NS.RegisterNamedMob(59251, {
         { "Status", "Killable" },
     },
     summary = [=[Trenchwing Scavengers are condors located around Winds' Edge in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115132,
@@ -4806,7 +4725,7 @@ NS.RegisterNamedMob(59251, {
 -- === END: 59251 ===
 
 -- === ENTRY: 68070 ===
--- generated: 04387a7ded60
+-- generated: 9e8e958d66ff
 NS.RegisterNamedMob(68070, {
     name = "Spiritbound Arcanist",
     subtitle = "Mogu",
@@ -4820,7 +4739,6 @@ NS.RegisterNamedMob(68070, {
         { "Status", "Killable" },
     },
     summary = [=[Spiritbound Arcanists are mogu located in the Ruins of Ogudei in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88886,
@@ -4902,7 +4820,7 @@ NS.RegisterNamedMob(50388, {
 -- === END: 50388 ===
 
 -- === ENTRY: 68074 ===
--- generated: ffb3385457d8
+-- generated: e5dfcb45d481
 NS.RegisterNamedMob(68074, {
     name = "Troubled Slave Spirit",
     subtitle = "Pandaren",
@@ -4916,7 +4834,6 @@ NS.RegisterNamedMob(68074, {
         { "Status", "Killable" },
     },
     summary = [=[Troubled Slave Spirits are pandaren ghosts found in the Ruins of Ogudei in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135094,
@@ -4948,7 +4865,7 @@ NS.RegisterNamedMob(68074, {
 -- === END: 68074 ===
 
 -- === ENTRY: 60357 ===
--- generated: 5ba9504a73e3
+-- generated: 406d52300595
 NS.RegisterNamedMob(60357, {
     name = "Unga Treasure-Hider",
     subtitle = "Hozen · Unga tribe",
@@ -4963,7 +4880,6 @@ NS.RegisterNamedMob(60357, {
         { "Status", "Killable" },
     },
     summary = [=[Unga Treasure-Hiders are hozen located in Unga Ingoo in Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119664,
@@ -5003,7 +4919,7 @@ NS.RegisterNamedMob(68667, {
 -- === END: 68667 ===
 
 -- === ENTRY: 65819 ===
--- generated: f6e4870c2d68
+-- generated: 8cb4a1d5cf84
 NS.RegisterNamedMob(65819, {
     name = "Violetdown Songspinner",
     subtitle = "Crane",
@@ -5017,7 +4933,6 @@ NS.RegisterNamedMob(65819, {
         { "Status", "Killable" },
     },
     summary = [=[Violetdown Songspinners are cranes found in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129463,
@@ -5113,7 +5028,7 @@ NS.RegisterNamedMob(63878, {
 -- === END: 63878 ===
 
 -- === ENTRY: 56752 ===
--- generated: d0dbf087050d
+-- generated: d7c24dfd92d0
 NS.RegisterNamedMob(56752, {
     name = "Whitefisher Crane",
     subtitle = "Crane",
@@ -5129,7 +5044,6 @@ NS.RegisterNamedMob(56752, {
     summary = [=[
         Whitefisher Cranes are found in the Singing Marshes in Valley of the Four Winds and Deepwild in Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -5143,7 +5057,7 @@ NS.RegisterNamedMob(56752, {
 -- === END: 56752 ===
 
 -- === ENTRY: 58215 ===
--- generated: 46c9dd961ffa
+-- generated: cc25259d649e
 NS.RegisterNamedMob(58215, {
     name = "Wildscale Saurok",
     subtitle = "Saurok · Wildscale tribe",
@@ -5158,7 +5072,6 @@ NS.RegisterNamedMob(58215, {
         { "Status", "Killable" },
     },
     summary = [=[Wildscale Saurok are saurok located in the Valley of the Four Winds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119561,
@@ -5207,7 +5120,7 @@ NS.RegisterNamedMob(61090, {
 -- === END: 61090 ===
 
 -- === ENTRY: 57649 ===
--- generated: 7aa9e63a2b0e
+-- generated: 9b969196d3f2
 NS.RegisterNamedMob(57649, {
     name = "Weeping Horror",
     subtitle = "Unbound water elemental",
@@ -5221,7 +5134,6 @@ NS.RegisterNamedMob(57649, {
         { "Status", "Killable" },
     },
     summary = [=[Weeping Horrors are unbound water elemental located in Zhu Province in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119556,
@@ -5264,7 +5176,7 @@ NS.RegisterNamedMob(63877, {
 -- === END: 63877 ===
 
 -- === ENTRY: 58881 ===
--- generated: 7dce9ed2c75a
+-- generated: 1331589957ac
 NS.RegisterNamedMob(58881, {
     name = "Viseclaw Scuttler",
     subtitle = "Deepsea crab",
@@ -5278,7 +5190,6 @@ NS.RegisterNamedMob(58881, {
         { "Status", "Killable" },
     },
     summary = [=[Viseclaw Scuttlers are deepsea crabs located along the beach in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129427,
@@ -5333,7 +5244,7 @@ NS.RegisterNamedMob("wanderers_festival_hatchling", {
 -- === END: wanderers_festival_hatchling ===
 
 -- === ENTRY: 65820 ===
--- generated: 44cd5f7e54f8
+-- generated: 3fc87c0f29ce
 NS.RegisterNamedMob(65820, {
     name = "Yellowback Water Moccasin",
     subtitle = "Snake",
@@ -5347,7 +5258,6 @@ NS.RegisterNamedMob(65820, {
         { "Status", "Killable" },
     },
     summary = [=[Yellowback Water Moccasins are snakes located near Krasarang River in the Krasarang Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129462,
@@ -5361,7 +5271,7 @@ NS.RegisterNamedMob(65820, {
 -- === END: 65820 ===
 
 -- === ENTRY: 65738 ===
--- generated: 9497d4cab3f4
+-- generated: 2811ba163783
 NS.RegisterNamedMob(65738, {
     name = "Whitescale Cranefish",
     subtitle = "Carp",
@@ -5377,7 +5287,6 @@ NS.RegisterNamedMob(65738, {
     summary = [=[
         Whitescale Cranefish are carp located in the Krasarang River, Narsong Trench, and Dojani River in the Krasarang Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129307,

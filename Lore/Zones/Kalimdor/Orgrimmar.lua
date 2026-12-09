@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 156585 ===
--- generated: 2958b764deb3
+-- generated: 452fc87b2608
 NS.RegisterNamedMob(156585, {
     name = "Dismayed Citizen",
     subtitle = "Named Creature",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(156585, {
     summary = [=[
         Dismayed Citizens are Horde members located in Orgrimmar during the last stage of the Horde War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198577,
@@ -41,7 +40,7 @@ NS.RegisterNamedMob(156585, {
 -- === END: 156585 ===
 
 -- === ENTRY: 143786 ===
--- generated: 9b9af40dd48f
+-- generated: e626506659c7
 NS.RegisterNamedMob(143786, {
     name = "Risen Ghoul (BfA)",
     subtitle = "Ghoul",
@@ -57,7 +56,6 @@ NS.RegisterNamedMob(143786, {
     summary = [=[
         Risen Ghouls are ghouls summoned by General Blackstone in Stormsong Valley and by Deathguard Razza in Orgrimmar during the Horde War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Claw",
@@ -70,7 +68,7 @@ NS.RegisterNamedMob(143786, {
 -- === END: 143786 ===
 
 -- === ENTRY: 42594 ===
--- generated: 0262dbbde07e
+-- generated: fc301c308f55
 NS.RegisterNamedMob(42594, {
     name = "Orgrimmar Thief",
     subtitle = "Named Creature",
@@ -83,7 +81,6 @@ NS.RegisterNamedMob(42594, {
     summary = [=[
         Orgrimmar Thieves are usually goblins, though sometimes jungle trolls, found sneaking around piles of crates scattered all around Orgrimmar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79403,
@@ -101,7 +98,7 @@ NS.RegisterNamedMob(42594, {
 -- === END: 42594 ===
 
 -- === ENTRY: 42707 ===
--- generated: 6e860995d1b4
+-- generated: c05c05169005
 NS.RegisterNamedMob(42707, {
     name = "Twilight Nightblade",
     subtitle = "Orc · Twilight's Hammer",
@@ -116,7 +113,6 @@ NS.RegisterNamedMob(42707, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Nightblades are orcs located in Orgrimmar during Unfamiliar Waters.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37685,
@@ -140,7 +136,7 @@ NS.RegisterNamedMob(42707, {
 -- === END: 42707 ===
 
 -- === ENTRY: 156847 ===
--- generated: f24563aae5ca
+-- generated: bd81d017235a
 NS.RegisterNamedMob(156847, {
     name = "Deathguard Razza",
     subtitle = "Forsaken · Deathguard, Forsaken kingdom",
@@ -159,7 +155,6 @@ NS.RegisterNamedMob(156847, {
 
         As Sylvanas Windrunner secured Orgrimmar, she ordered for the arrest of Eitrigg, due to him siding with Varok Saurfang. However, should the loyalist side with Eitrigg and defect from Sylvanas, the pair would seek to escape the city and make their way towards the Orgrimmar Skyway. Upon their arrival, Razza, realizing their intentions, declared them traitors and attacked. During the fight, she summoned Risen Ghouls to aid her, but was ultimately slain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280313,

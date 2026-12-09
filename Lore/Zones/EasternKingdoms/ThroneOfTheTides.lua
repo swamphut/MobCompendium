@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 44841 ===
--- generated: e69ea956735b
+-- generated: 0cda94f9aaec
 NS.RegisterNamedMob(44841, {
     name = "Blight Beast",
     subtitle = "Fleshbeast",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(44841, {
         { "Status", "Killable" },
     },
     summary = [=[Blight Beasts are fleshbeasts found in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83971,
@@ -34,7 +33,7 @@ NS.RegisterNamedMob(44841, {
 -- === END: 44841 ===
 
 -- === ENTRY: 40936 ===
--- generated: f43697b942c0
+-- generated: 7ca3670b05d7
 NS.RegisterNamedMob(40936, {
     name = "Faceless Watcher",
     subtitle = "N'raqi",
@@ -48,7 +47,6 @@ NS.RegisterNamedMob(40936, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Watchers guard the east Abyssal Halls leading to Mindbender Ghur'sha.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428926,
@@ -184,7 +182,7 @@ NS.RegisterNamedMob(44658, {
 -- === END: 44658 ===
 
 -- === ENTRY: 40943 ===
--- generated: efea0a7d0031
+-- generated: d4890c316392
 NS.RegisterNamedMob(40943, {
     name = "Gilgoblin Aquamage",
     subtitle = "Gilgoblin",
@@ -198,7 +196,6 @@ NS.RegisterNamedMob(40943, {
         { "Status", "Killable" },
     },
     summary = [=[Gilgoblin Aquamages are gilgoblins found in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 429176,
@@ -222,7 +219,7 @@ NS.RegisterNamedMob(40943, {
 -- === END: 40943 ===
 
 -- === ENTRY: 39960 ===
--- generated: 82cf8cf20d0f
+-- generated: 6132af5c175c
 NS.RegisterNamedMob(39960, {
     name = "Deep Murloc Drudge",
     subtitle = "Deep sea murloc",
@@ -236,7 +233,6 @@ NS.RegisterNamedMob(39960, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Murloc Drudges are deep sea murlocs found in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228318,
@@ -275,7 +271,7 @@ NS.RegisterNamedMob(40579, {
 -- === END: 40579 ===
 
 -- === ENTRY: 102839 ===
--- generated: 3d90f9541a6a
+-- generated: 3ee83a0856c4
 NS.RegisterNamedMob(102839, {
     name = "Kra'liss",
     subtitle = "Naga brute · Zithreenai",
@@ -290,7 +286,6 @@ NS.RegisterNamedMob(102839, {
         { "Status", "Killable" },
     },
     summary = [=[Kra'liss is a naga brute located in the Abyssal Halls in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209748,
@@ -317,7 +312,7 @@ NS.RegisterNamedMob(102839, {
 -- === END: 102839 ===
 
 -- === ENTRY: 44404 ===
--- generated: 3de491aa67b4
+-- generated: 873e6e5e510c
 NS.RegisterNamedMob(44404, {
     name = "Naz'jar Frost Witch",
     subtitle = "Naga · Naz'jar",
@@ -332,7 +327,6 @@ NS.RegisterNamedMob(44404, {
         { "Status", "Killable" },
     },
     summary = [=[Naz'jar Frost Witches spawn during the Lady Naz'jar boss fight in Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75813,
@@ -357,7 +351,7 @@ NS.RegisterNamedMob(44404, {
 -- === END: 44404 ===
 
 -- === ENTRY: 105028 ===
--- generated: 387a4e2674ad
+-- generated: 61cfa4a46d19
 NS.RegisterNamedMob(105028, {
     name = "Frenzied Deep Sea Makrura",
     subtitle = "Makrura",
@@ -373,7 +367,6 @@ NS.RegisterNamedMob(105028, {
     summary = [=[
         Frenzied Deep Sea Makrura are makrura located in the Abyssal Halls in the Throne of Tides during Throne of the Tides: Azshara's Power.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197350,
@@ -387,7 +380,7 @@ NS.RegisterNamedMob(105028, {
 -- === END: 105028 ===
 
 -- === ENTRY: 105027 ===
--- generated: 644ffc2c4f4d
+-- generated: bfe8ca2ce47f
 NS.RegisterNamedMob(105027, {
     name = "Frenzied Deep Sea Crawler",
     subtitle = "Deepsea crab",
@@ -403,7 +396,6 @@ NS.RegisterNamedMob(105027, {
     summary = [=[
         Frenzied Deep Sea Crawlers are deepsea crabs located in the Abyssal Halls in the Throne of Tides during Throne of the Tides: Azshara's Power.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209679,
@@ -419,7 +411,7 @@ NS.RegisterNamedMob(105027, {
 -- === END: 105027 ===
 
 -- === ENTRY: 40586 ===
--- generated: aa8fd08a1fb5
+-- generated: 7190a81a82a7
 NS.RegisterNamedMob(40586, {
     name = "Lady Naz'jar (tactics)",
     subtitle = "Naga",
@@ -437,7 +429,6 @@ NS.RegisterNamedMob(40586, {
 
         Before fighting the mistress herself, the group must overcome several of her naga servants and murlocs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Summon Geyser",
@@ -556,7 +547,7 @@ NS.RegisterNamedMob(40586, {
 -- === END: 40586 ===
 
 -- === ENTRY: 40935 ===
--- generated: 1b31955c979b
+-- generated: ec27e6cf61d3
 NS.RegisterNamedMob(40935, {
     name = "Gilgoblin Hunter",
     subtitle = "Gilgoblin",
@@ -570,7 +561,6 @@ NS.RegisterNamedMob(40935, {
         { "Status", "Killable" },
     },
     summary = [=[Gilgoblin Hunters are gilgoblins found in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76520,
@@ -617,7 +607,7 @@ NS.RegisterNamedMob(44752, {
 -- === END: 44752 ===
 
 -- === ENTRY: 213219 ===
--- generated: 0d14525bc250
+-- generated: fb3415f4dd94
 NS.RegisterNamedMob(213219, {
     name = "Bubbling Ooze (Throne of the Tides)",
     subtitle = "Ooze",
@@ -634,7 +624,6 @@ NS.RegisterNamedMob(213219, {
     summary = [=[
         Bubbling Oozes are oozes located in Neptulon's Rise in the Throne of the Tides. Commander Ulthok transforms them into Congealed Oozes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427559,
@@ -655,7 +644,7 @@ NS.RegisterNamedMob(213219, {
 -- === END: 213219 ===
 
 -- === ENTRY: 213607 ===
--- generated: b65c82844256
+-- generated: 8a92a8902469
 NS.RegisterNamedMob(213607, {
     name = "Deep Sea Murloc (Throne of the Tides)",
     subtitle = "Deep sea murloc",
@@ -669,7 +658,6 @@ NS.RegisterNamedMob(213607, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Sea Murlocs are deep sea murlocs located in the Throne of Neptulon in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428096,
@@ -688,7 +676,7 @@ NS.RegisterNamedMob(213607, {
 -- === END: 213607 ===
 
 -- === ENTRY: 212775 ===
--- generated: 06ef0cba8ada
+-- generated: d4d5251fea90
 NS.RegisterNamedMob(212775, {
     name = "Faceless Seer",
     subtitle = "N'raqi",
@@ -702,7 +690,6 @@ NS.RegisterNamedMob(212775, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Seers are n'raqi located in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426783,
@@ -725,7 +712,7 @@ NS.RegisterNamedMob(212775, {
 -- === END: 212775 ===
 
 -- === ENTRY: 213770 ===
--- generated: 02814ad53277
+-- generated: 99571e8b31d8
 NS.RegisterNamedMob(213770, {
     name = "Ink of Ozumat",
     subtitle = "Water elemental",
@@ -739,7 +726,6 @@ NS.RegisterNamedMob(213770, {
         { "Status", "Killable" },
     },
     summary = [=[Ink of Ozumat is a water elemental located in the Coral Garden in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428407,
@@ -769,7 +755,7 @@ NS.RegisterNamedMob(213770, {
 -- === END: 213770 ===
 
 -- === ENTRY: 212778 ===
--- generated: 1c837aeb4d8b
+-- generated: 1a12937ef7d2
 NS.RegisterNamedMob(212778, {
     name = "Minion of Ghur'sha",
     subtitle = "Merciless one",
@@ -783,7 +769,6 @@ NS.RegisterNamedMob(212778, {
         { "Status", "Killable" },
     },
     summary = [=[Minions of Ghur'sha are merciless ones located in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426905,
@@ -797,7 +782,7 @@ NS.RegisterNamedMob(212778, {
 -- === END: 212778 ===
 
 -- === ENTRY: 212691 ===
--- generated: 916f6233f5b6
+-- generated: 482ec58306d0
 NS.RegisterNamedMob(212691, {
     name = "Electrified Behemoth",
     subtitle = "Wolf eel",
@@ -808,7 +793,6 @@ NS.RegisterNamedMob(212691, {
         { "Creature Type", "Uncategorized" },
     },
     summary = [=[Electrified Behemoths are wolf eels found in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426681,
@@ -822,7 +806,7 @@ NS.RegisterNamedMob(212691, {
 -- === END: 212691 ===
 
 -- === ENTRY: 40925 ===
--- generated: 7d9b2a19512d
+-- generated: 3806a5204e0d
 NS.RegisterNamedMob(40925, {
     name = "Tainted Sentry",
     subtitle = "Water elemental",
@@ -835,7 +819,6 @@ NS.RegisterNamedMob(40925, {
         { "Location", "Throne of the Tides" },
     },
     summary = [=[Tainted Sentrys are water elementals found in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76634,
@@ -849,7 +832,7 @@ NS.RegisterNamedMob(40925, {
 -- === END: 40925 ===
 
 -- === ENTRY: 44648 ===
--- generated: ae5a9a71c3c3
+-- generated: 5602cd111c74
 NS.RegisterNamedMob(44648, {
     name = "Unyielding Behemoth",
     subtitle = "N'raqi",
@@ -862,7 +845,6 @@ NS.RegisterNamedMob(44648, {
         { "Location", "Throne of the Tides" },
     },
     summary = [=[Unyielding Behemoths are faceless ones found in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Blast",
@@ -912,7 +894,7 @@ NS.RegisterNamedMob(102792, {
 -- === END: 102792 ===
 
 -- === ENTRY: 39616 ===
--- generated: 1ae8737a12c2
+-- generated: e67ba5864338
 NS.RegisterNamedMob(39616, {
     name = "Naz'jar Invader",
     subtitle = "Naga · Naz'jar",
@@ -928,7 +910,6 @@ NS.RegisterNamedMob(39616, {
         { "Status", "Killable" },
     },
     summary = [=[Naz'jar Invaders are naga located in Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76790,
@@ -953,7 +934,7 @@ NS.RegisterNamedMob(39616, {
 -- === END: 39616 ===
 
 -- === ENTRY: 40923 ===
--- generated: 7252d791074d
+-- generated: 2f05d0b89dc7
 NS.RegisterNamedMob(40923, {
     name = "Unstable Corruption",
     subtitle = "Water elemental",
@@ -967,7 +948,6 @@ NS.RegisterNamedMob(40923, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Corruptions are water elementals found in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76363,
@@ -981,7 +961,7 @@ NS.RegisterNamedMob(40923, {
 -- === END: 40923 ===
 
 -- === ENTRY: 44715 ===
--- generated: 0d712b2c1ffe
+-- generated: da666d8528fd
 NS.RegisterNamedMob(44715, {
     name = "Vicious Mindlasher",
     subtitle = "N'raqi",
@@ -994,7 +974,6 @@ NS.RegisterNamedMob(44715, {
         { "Location", "Throne of the Tides" },
     },
     summary = [=[Vicious Mindlashers are faceless ones found in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83914,
@@ -1024,7 +1003,7 @@ NS.RegisterNamedMob(44715, {
 -- === END: 44715 ===
 
 -- === ENTRY: 50276 ===
--- generated: c75b3ae21175
+-- generated: 75a224062877
 NS.RegisterNamedMob(50276, {
     name = "Naz'jar Spiritmender",
     subtitle = "Naga · Naz'jar",
@@ -1038,7 +1017,6 @@ NS.RegisterNamedMob(50276, {
         { "Location", "Throne of the Tides" },
     },
     summary = [=[Naz'jar Spiritmenders are naga located in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76813,
@@ -1078,7 +1056,7 @@ NS.RegisterNamedMob(50276, {
 -- === END: 50276 ===
 
 -- === ENTRY: 104856 ===
--- generated: 2dc82db99bf1
+-- generated: 58a45a2e93b7
 NS.RegisterNamedMob(104856, {
     name = "Lady Zithreen",
     subtitle = "Naga · Zithreenai",
@@ -1097,7 +1075,6 @@ NS.RegisterNamedMob(104856, {
 
         During the third invasion of the Burning Legion, she and her minions captured Wavespeaker Adelee, who sought Sharas'dal, Scepter of Tides. The shaman adventurer was later sent to liberate Adelee and the other prisoners under Zithreen's control, including the sea giant Grash. During this jailbreak, Grash killed Zithreen by repeatedly smashing her into the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209934,
@@ -1123,7 +1100,7 @@ NS.RegisterNamedMob(104856, {
 -- === END: 104856 ===
 
 -- === ENTRY: 102831 ===
--- generated: d5deb9e460c3
+-- generated: e9d6d0babb22
 NS.RegisterNamedMob(102831, {
     name = "Zithreenai Tidecaller",
     subtitle = "Naga · Zithreenai",
@@ -1138,7 +1115,6 @@ NS.RegisterNamedMob(102831, {
         { "Status", "Killable" },
     },
     summary = [=[Zithreenai Tidecaller is a naga located in the Abyssal Halls in the Throne of Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209707,
@@ -1165,7 +1141,7 @@ NS.RegisterNamedMob(102831, {
 -- === END: 102831 ===
 
 -- === ENTRY: 40577 ===
--- generated: 9a0a4f37e087
+-- generated: 8addf5dc3a19
 NS.RegisterNamedMob(40577, {
     name = "Naz'jar Sentinel",
     subtitle = "Naga lord · Naz'jar",
@@ -1180,7 +1156,6 @@ NS.RegisterNamedMob(40577, {
         { "Status", "Killable" },
     },
     summary = [=[Naz'jar Sentinels are naga lords located in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76721,
@@ -1221,7 +1196,7 @@ NS.RegisterNamedMob(45672, {
 -- === END: 45672 ===
 
 -- === ENTRY: 40634 ===
--- generated: 3d1b47861a18
+-- generated: 3e32a8e5dc6e
 NS.RegisterNamedMob(40634, {
     name = "Naz'jar Tempest Witch",
     subtitle = "Naga · Naz'jar",
@@ -1239,7 +1214,6 @@ NS.RegisterNamedMob(40634, {
     summary = [=[
         Naz'jar Tempest Witches are naga found in groups before reaching Lady Naz'jar in the Throne of the Tides.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75813,
@@ -1264,7 +1238,7 @@ NS.RegisterNamedMob(40634, {
 -- === END: 40634 ===
 
 -- === ENTRY: 41096 ===
--- generated: 9c8fd2a35187
+-- generated: a6f533c796c7
 NS.RegisterNamedMob(41096, {
     name = "Naz'jar Oracle",
     subtitle = "Naga · Naz'jar",
@@ -1280,7 +1254,6 @@ NS.RegisterNamedMob(41096, {
         { "Status", "Killable" },
     },
     summary = [=[Naz'jar Oracles are naga located in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76813,
@@ -1320,7 +1293,7 @@ NS.RegisterNamedMob(41096, {
 -- === END: 41096 ===
 
 -- === ENTRY: 212673 ===
--- generated: 98334e1b601f
+-- generated: 114082d30f12
 NS.RegisterNamedMob(212673, {
     name = "Naz'jar Ravager",
     subtitle = "Naga centaur · Naz'jar",
@@ -1335,7 +1308,6 @@ NS.RegisterNamedMob(212673, {
         { "Status", "Killable" },
     },
     summary = [=[Naz'jar Ravagers are naga centaur located in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426727,
@@ -1365,7 +1337,7 @@ NS.RegisterNamedMob(212673, {
 -- === END: 212673 ===
 
 -- === ENTRY: 213942 ===
--- generated: 62b618e36765
+-- generated: 2541d8a35fe7
 NS.RegisterNamedMob(213942, {
     name = "Sludge (Throne of the Tides)",
     subtitle = "Ooze",
@@ -1379,7 +1351,6 @@ NS.RegisterNamedMob(213942, {
         { "Status", "Killable" },
     },
     summary = [=[Sludges are oozes located in the Coral Garden in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428403,
@@ -1400,7 +1371,7 @@ NS.RegisterNamedMob(213942, {
 -- === END: 213942 ===
 
 -- === ENTRY: 213806 ===
--- generated: cd2858b1e4a8
+-- generated: 4d2c360db95a
 NS.RegisterNamedMob(213806, {
     name = "Splotch",
     subtitle = "Water elemental",
@@ -1414,7 +1385,6 @@ NS.RegisterNamedMob(213806, {
         { "Status", "Killable" },
     },
     summary = [=[Splotch is a water elemental located in the Coral Garden in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428526,
@@ -1428,7 +1398,7 @@ NS.RegisterNamedMob(213806, {
 -- === END: 213806 ===
 
 -- === ENTRY: 212681 ===
--- generated: cc9773d7fe60
+-- generated: b9ac52f0d8d8
 NS.RegisterNamedMob(212681, {
     name = "Vicious Snap Dragon",
     subtitle = "Snapdragon",
@@ -1442,7 +1412,6 @@ NS.RegisterNamedMob(212681, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Snap Dragons are snapdragons located in the Throne of the Tides.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426659,

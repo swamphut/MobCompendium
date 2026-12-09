@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 61337 ===
--- generated: 22a31f39b4f4
+-- generated: 8c56d1562eca
 NS.RegisterNamedMob(61337, {
     name = "Glintrok Ironhide",
     subtitle = "Saurok · Glintrok",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(61337, {
     summary = [=[
         Glintrok Ironhides are saurok found in the Forgotten Passageway of the Mogu'shan Palace. They're alerted by a Glintrok Scout that a player is nearby and goes down along with the Glintrok Greenhorns to protect block the stairway.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61242,
@@ -69,7 +68,7 @@ NS.RegisterNamedMob(61447, {
 -- === END: 61447 ===
 
 -- === ENTRY: 155797 ===
--- generated: 564115264713
+-- generated: cd45c3cbd7c4
 NS.RegisterNamedMob(155797, {
     name = "Animated Guardian (Mogu'shan Palace)",
     subtitle = "Terracotta warrior",
@@ -85,7 +84,6 @@ NS.RegisterNamedMob(155797, {
     summary = [=[
         Animated Guardians are terracotta warriors located in the Gilded Foyer in Mogu'shan Palace during The Engine of Nalak'sha. Their bodies are also seen in the Hall of Shapers in Mogu'shan Vaults, having been killed by the Deephive mantid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250490,
@@ -99,7 +97,7 @@ NS.RegisterNamedMob(155797, {
 -- === END: 155797 ===
 
 -- === ENTRY: 61445 ===
--- generated: 983954c5ebc7
+-- generated: de24834ce212
 NS.RegisterNamedMob(61445, {
     name = "Haiyan the Unstoppable",
     subtitle = "Mogu · Kargesh clan",
@@ -116,7 +114,6 @@ NS.RegisterNamedMob(61445, {
     summary = [=[
         Haiyan the Unstoppable is the leader of the Kargesh clan. He and his clan have gathered at the Mogu'shan Palace, alongside clans Harthak and Gurthan to prove their worth to their king.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Conflagrate",
@@ -168,7 +165,7 @@ NS.RegisterNamedMob(61445, {
 -- === END: 61445 ===
 
 -- === ENTRY: 61340 ===
--- generated: 96ab92b03f6e
+-- generated: 0c6dbbb286c2
 NS.RegisterNamedMob(61340, {
     name = "Glintrok Hexxer",
     subtitle = "Saurok · Glintrok",
@@ -184,7 +181,6 @@ NS.RegisterNamedMob(61340, {
         { "Status", "Killable" },
     },
     summary = [=[Glintrok Hexxers are saurok seen watching over the Vault of Kings Past in Mogu'shan Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118903,
@@ -210,7 +206,7 @@ NS.RegisterNamedMob(61340, {
 -- === END: 61340 ===
 
 -- === ENTRY: 61945 ===
--- generated: beca9810ff37
+-- generated: 5e0520a67308
 NS.RegisterNamedMob(61945, {
     name = "Gurthan Iron Maw",
     subtitle = "Quilen · Gurthan clan",
@@ -226,7 +222,6 @@ NS.RegisterNamedMob(61945, {
     summary = [=[
         Gurthan Iron Maws are quilen located at Mogu'shan Palace. They can be found guarding the doors while fighting one another or patrolling around the entrance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123647,
@@ -265,7 +260,7 @@ NS.RegisterNamedMob(61415, {
 -- === END: 61415 ===
 
 -- === ENTRY: 61432 ===
--- generated: 25ed3085780e
+-- generated: e0131a3ca9c5
 NS.RegisterNamedMob(61432, {
     name = "Glintrok Pillager",
     subtitle = "Saurok · Glintrok",
@@ -283,7 +278,6 @@ NS.RegisterNamedMob(61432, {
     summary = [=[
         Glintrok Pillagers are red saurok who carry treasures filled with gold to the other side of the cave in the Forgotten Passageway over the bridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106788,
@@ -322,7 +316,7 @@ NS.RegisterNamedMob(61550, {
 -- === END: 61550 ===
 
 -- === ENTRY: 61338 ===
--- generated: 7bae5e0212d5
+-- generated: ad15155a0ded
 NS.RegisterNamedMob(61338, {
     name = "Glintrok Skulker",
     subtitle = "Saurok · Glintrok",
@@ -340,7 +334,6 @@ NS.RegisterNamedMob(61338, {
     summary = [=[
         Glintrok Skulkers are saurok who patrol the Forgotten Passageway in Mogu'shan Palace and are also in the fight with Gekkan in the Vault of Kings Past.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61338,
@@ -363,7 +356,7 @@ NS.RegisterNamedMob(61338, {
 -- === END: 61338 ===
 
 -- === ENTRY: 61243 ===
--- generated: eb4ff7393482
+-- generated: 61938b25e94f
 NS.RegisterNamedMob(61243, {
     name = "Gekkan",
     subtitle = "Saurok",
@@ -379,7 +372,6 @@ NS.RegisterNamedMob(61243, {
     summary = [=[
         Gekkan is a saurok and the second boss found in the Vault of Kings Past of the Mogu'shan Palace. He's responsible for the rest of the saurok.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118988,
@@ -452,7 +444,7 @@ NS.RegisterNamedMob(61243, {
 -- === END: 61243 ===
 
 -- === ENTRY: 61946 ===
--- generated: eef681b7327e
+-- generated: e23376f44d7b
 NS.RegisterNamedMob(61946, {
     name = "Harthak Stormcaller",
     subtitle = "Mogu · Harthak clan",
@@ -467,7 +459,6 @@ NS.RegisterNamedMob(61946, {
         { "Status", "Killable" },
     },
     summary = [=[Harthak Stormcallers are mogu located at Mogu'shan Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121601,
@@ -495,7 +486,7 @@ NS.RegisterNamedMob(61946, {
 -- === END: 61946 ===
 
 -- === ENTRY: 61392 ===
--- generated: 2b2b88e5a0f3
+-- generated: ce26e5b48f74
 NS.RegisterNamedMob(61392, {
     name = "Harthak Flameseeker",
     subtitle = "Mogu · Harthak clan",
@@ -510,7 +501,6 @@ NS.RegisterNamedMob(61392, {
         { "Status", "Killable" },
     },
     summary = [=[Harthak Flameseekers are mogu located at Mogu'shan Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121174,
@@ -534,7 +524,7 @@ NS.RegisterNamedMob(61392, {
 -- === END: 61392 ===
 
 -- === ENTRY: 61389 ===
--- generated: 41b2f3404e5b
+-- generated: 4c5a1106cd39
 NS.RegisterNamedMob(61389, {
     name = "Kargesh Highguard",
     subtitle = "Mogu · Kargesh clan",
@@ -549,7 +539,6 @@ NS.RegisterNamedMob(61389, {
         { "Status", "Killable" },
     },
     summary = [=[Kargesh Highguards are mogu located at the Throne of Ancient Conquerors in Mogu'shan Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121185,
@@ -706,7 +695,7 @@ NS.RegisterNamedMob(61247, {
 -- === END: 61247 ===
 
 -- === ENTRY: 61339 ===
--- generated: 918dca3d78ef
+-- generated: fd05be83ebd7
 NS.RegisterNamedMob(61339, {
     name = "Glintrok Oracle",
     subtitle = "Saurok · Glintrok",
@@ -724,7 +713,6 @@ NS.RegisterNamedMob(61339, {
     summary = [=[
         Glintrok Oracles are orange saurok located in the Vault of Kings Past of the Mogu'shan Palace. They're seen looking over the vault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118940,
@@ -748,7 +736,7 @@ NS.RegisterNamedMob(61339, {
 -- === END: 61339 ===
 
 -- === ENTRY: 61398 ===
--- generated: 1975dd337860
+-- generated: 04bb0760bcf8
 NS.RegisterNamedMob(61398, {
     name = "Xin the Weaponmaster",
     subtitle = "Mogu",
@@ -766,7 +754,6 @@ NS.RegisterNamedMob(61398, {
 
         After the death of Zhao-Jin the Bloodletter, Xin rallied mogu clans under his banner and penetrated into the heart of the Mogu'shan Palace. The Golden Lotus intervened with help from Alliance and Horde champions, who tracked Xin and defeated the last of his forces, and Sinan the Dreamer requested his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ground Slam",
@@ -864,7 +851,7 @@ NS.RegisterNamedMob(61398, {
 -- === END: 61398 ===
 
 -- === ENTRY: 61387 ===
--- generated: 9446c8839655
+-- generated: ca0383dc74d9
 NS.RegisterNamedMob(61387, {
     name = "Quilen Guardian",
     subtitle = "Quilen",
@@ -878,7 +865,6 @@ NS.RegisterNamedMob(61387, {
         { "Status", "Killable" },
     },
     summary = [=[Quilen Guardians are quilen in the Throne of Ancient Conquerors in the Mogu'shan Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122962,
@@ -897,7 +883,7 @@ NS.RegisterNamedMob(61387, {
 -- === END: 61387 ===
 
 -- === ENTRY: 61444 ===
--- generated: 7a6e1822c2c3
+-- generated: f01e29f2f619
 NS.RegisterNamedMob(61444, {
     name = "Ming the Cunning",
     subtitle = "Mogu · Harthak clan",
@@ -914,7 +900,6 @@ NS.RegisterNamedMob(61444, {
     summary = [=[
         Ming the Cunning is the leader of the Harthak clan. He and his clan have gathered at the Mogu'shan Palace, alongside clans Gurthan and Kargesh to prove their worth to their king.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Whirling Dervish",
@@ -964,7 +949,7 @@ NS.RegisterNamedMob(61444, {
 -- === END: 61444 ===
 
 -- === ENTRY: 61442 ===
--- generated: a2cbe0b95e48
+-- generated: 1d93b838c9e5
 NS.RegisterNamedMob(61442, {
     name = "Kuai the Brute",
     subtitle = "Mogu · Gurthan clan",
@@ -981,7 +966,6 @@ NS.RegisterNamedMob(61442, {
     summary = [=[
         Kuai the Brute is the leader of the Gurthan clan. He and his clan have gathered at the Mogu'shan Palace, alongside clans Harthak and Kargesh to prove their worth to their king.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shockwave",
@@ -1018,7 +1002,7 @@ NS.RegisterNamedMob(61442, {
 -- === END: 61442 ===
 
 -- === ENTRY: 61453 ===
--- generated: f50eeb71d31f
+-- generated: f056f0783249
 NS.RegisterNamedMob(61453, {
     name = "Mu'Shiba",
     subtitle = "Quilen",
@@ -1034,7 +1018,6 @@ NS.RegisterNamedMob(61453, {
     summary = [=[
         Mu'Shiba is one of the quilen companion of Kuai the Brute found in the Mogu'shan Palace during the Trial of the King.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119946,
@@ -1050,7 +1033,7 @@ NS.RegisterNamedMob(61453, {
 -- === END: 61453 ===
 
 -- === ENTRY: 61947 ===
--- generated: ade4e599c2de
+-- generated: e8ecc454a74d
 NS.RegisterNamedMob(61947, {
     name = "Kargesh Ribcrusher",
     subtitle = "Mogu · Kargesh clan",
@@ -1065,7 +1048,6 @@ NS.RegisterNamedMob(61947, {
         { "Status", "Killable" },
     },
     summary = [=[Kargesh Ribcrushers are mogu located in Mogu'shan Palace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123649,
@@ -1091,7 +1073,7 @@ NS.RegisterNamedMob(61947, {
 -- === END: 61947 ===
 
 -- === ENTRY: 155872 ===
--- generated: 77f45d799365
+-- generated: de335c332090
 NS.RegisterNamedMob(155872, {
     name = "Trapped Saurok",
     subtitle = "Saurok",
@@ -1107,7 +1089,6 @@ NS.RegisterNamedMob(155872, {
     summary = [=[
         Trapped Sauroks are sauroks located in the Forgotten Passageway in Mogu'shan Palace during The Engine of Nalak'sha. Having been trapped down there, several have turned to cannibalism.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277974,

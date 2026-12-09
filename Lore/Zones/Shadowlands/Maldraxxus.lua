@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 171093 ===
--- generated: 1215544aa03b
+-- generated: f5034d92a8ec
 NS.RegisterNamedMob(171093, {
     name = "Ancient Necroray",
     subtitle = "Necroray",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(171093, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Necrorays are necrorays located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332500,
@@ -37,7 +36,7 @@ NS.RegisterNamedMob(171093, {
 -- === END: 171093 ===
 
 -- === ENTRY: 165349 ===
--- generated: 72c5bcc8bd29
+-- generated: 29a6159a1a19
 NS.RegisterNamedMob(165349, {
     name = "Animated Corpsehound",
     subtitle = "Darkhound",
@@ -52,7 +51,6 @@ NS.RegisterNamedMob(165349, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Corpsehounds are darkhounds located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331412,
@@ -73,7 +71,7 @@ NS.RegisterNamedMob(165349, {
 -- === END: 165349 ===
 
 -- === ENTRY: 168453 ===
--- generated: 91462d7d09e4
+-- generated: 24cc7beb0245
 NS.RegisterNamedMob(168453, {
     name = "Animated Pointer",
     subtitle = "Skeletal hound",
@@ -87,7 +85,6 @@ NS.RegisterNamedMob(168453, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Pointers are skeletal hounds located at Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331412,
@@ -109,7 +106,7 @@ NS.RegisterNamedMob(168453, {
 -- === END: 168453 ===
 
 -- === ENTRY: 168234 ===
--- generated: 4ce53995088f
+-- generated: 5b081ff911c1
 NS.RegisterNamedMob(168234, {
     name = "Animated Flesh",
     subtitle = "Fleshbeast",
@@ -125,7 +122,6 @@ NS.RegisterNamedMob(168234, {
     summary = [=[
         Animated Flesh are fleshbeasts that spawn after interacting with Overgrown Masses in the Unfallen's Sanctum in Maldraxxus during Thick Skin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294031,
@@ -143,7 +139,7 @@ NS.RegisterNamedMob(168234, {
 -- === END: 168234 ===
 
 -- === ENTRY: 172604 ===
--- generated: 0cf97528d048
+-- generated: 71795f7ea10c
 NS.RegisterNamedMob(172604, {
     name = "Animated Bonewarden",
     subtitle = "Boneguard · House of Rituals",
@@ -158,7 +154,6 @@ NS.RegisterNamedMob(172604, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Bonewardens are boneguards located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321633,
@@ -200,7 +195,7 @@ NS.RegisterNamedMob(164712, {
 -- === END: 164712 ===
 
 -- === ENTRY: 172627 ===
--- generated: a240bf5a7926
+-- generated: 9ef08639c25e
 NS.RegisterNamedMob(172627, {
     name = "Animated Drudge",
     subtitle = "Maldraxxi skeleton · House of Rituals",
@@ -215,7 +210,6 @@ NS.RegisterNamedMob(172627, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Drudges are Maldraxxi skeletons located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -260,7 +254,7 @@ NS.RegisterNamedMob(165127, {
 -- === END: 165127 ===
 
 -- === ENTRY: 170901 ===
--- generated: 06e16073419b
+-- generated: e8598744dced
 NS.RegisterNamedMob(170901, {
     name = "Secutor Ancrest",
     subtitle = "Maldraxxi gladiator",
@@ -274,7 +268,6 @@ NS.RegisterNamedMob(170901, {
         { "Status", "Killable" },
     },
     summary = [=[Secutor Ancrest is a Maldraxxi gladiator located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -295,7 +288,7 @@ NS.RegisterNamedMob(170901, {
 -- === END: 170901 ===
 
 -- === ENTRY: 175510 ===
--- generated: f8fb40c635f8
+-- generated: 92e4943769e4
 NS.RegisterNamedMob(175510, {
     name = "Soul Harvester Anka",
     subtitle = "Lich",
@@ -309,7 +302,6 @@ NS.RegisterNamedMob(175510, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Harvester Anka is a lich located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321216,
@@ -386,7 +378,7 @@ NS.RegisterNamedMob(164758, {
 -- === END: 164758 ===
 
 -- === ENTRY: 173509 ===
--- generated: 9ff0270d1db4
+-- generated: 9b1b676a929a
 NS.RegisterNamedMob(173509, {
     name = "Animated Marrowhound",
     subtitle = "Skeletal hound · House of Rituals",
@@ -401,7 +393,6 @@ NS.RegisterNamedMob(173509, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Marrowhounds are skeletal hounds located at the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331412,
@@ -419,7 +410,7 @@ NS.RegisterNamedMob(173509, {
 -- === END: 173509 ===
 
 -- === ENTRY: 168322 ===
--- generated: d2912678b659
+-- generated: 2a009dff5c49
 NS.RegisterNamedMob(168322, {
     name = "Anima Scrounger",
     subtitle = "Abomination leftover",
@@ -435,7 +426,6 @@ NS.RegisterNamedMob(168322, {
     summary = [=[
         Anima Scroungers are abomination leftovers located in Maldraxxus. They appear to be working under Wurtzog Soultap.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -485,7 +475,7 @@ NS.RegisterNamedMob(165014, {
 -- === END: 165014 ===
 
 -- === ENTRY: 172833 ===
--- generated: 886a2c97f02b
+-- generated: 18693aa6e03b
 NS.RegisterNamedMob(172833, {
     name = "Antare",
     subtitle = "Lich · House of Rituals",
@@ -500,7 +490,6 @@ NS.RegisterNamedMob(172833, {
         { "Status", "Killable" },
     },
     summary = [=[Antare is a lich located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -547,7 +536,7 @@ NS.RegisterNamedMob(172833, {
 -- === END: 172833 ===
 
 -- === ENTRY: 172389 ===
--- generated: 14b6785126fe
+-- generated: e28f2092208e
 NS.RegisterNamedMob(172389, {
     name = "Acrid Runoff",
     subtitle = "Ooze",
@@ -561,7 +550,6 @@ NS.RegisterNamedMob(172389, {
         { "Status", "Killable" },
     },
     summary = [=[Acrid Runoff is an oozes located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331871,
@@ -575,7 +563,7 @@ NS.RegisterNamedMob(172389, {
 -- === END: 172389 ===
 
 -- === ENTRY: 160095 ===
--- generated: 6174f4c991e8
+-- generated: 6311fdbb1c8e
 NS.RegisterNamedMob(160095, {
     name = "General Alver",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -593,7 +581,6 @@ NS.RegisterNamedMob(160095, {
     summary = [=[
         General Alver is an abomination leading the House of Constructs forces at the Spearhead in Maldraxxus. Secutor Mevix describes him as a master tactician.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -650,7 +637,7 @@ NS.RegisterNamedMob(160095, {
 -- === END: 160095 ===
 
 -- === ENTRY: 166503 ===
--- generated: b60dea6ca6e2
+-- generated: e786b5960181
 NS.RegisterNamedMob(166503, {
     name = "Abhorrent Butcher",
     subtitle = "Maldraxxi abomination",
@@ -666,7 +653,6 @@ NS.RegisterNamedMob(166503, {
     summary = [=[
         Abhorrent Butchers are Maldraxxi abominations found at the Separation Chamber in Maldraxxus during The Butchers of Bastion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340070,
@@ -696,7 +682,7 @@ NS.RegisterNamedMob(166503, {
 -- === END: 166503 ===
 
 -- === ENTRY: 162096 ===
--- generated: 3cf2e6901286
+-- generated: 999ffdcef091
 NS.RegisterNamedMob(162096, {
     name = "Adept Necromancer",
     subtitle = "Maldraxxi necromancer",
@@ -712,7 +698,6 @@ NS.RegisterNamedMob(162096, {
     summary = [=[
         Adept Necromancers are Maldraxxi necromancers found on the Exoramas in Maldraxxus during The Medallion of Dominion. During the quest, they need to be fought to obtain information on Kel'Thuzad's whereabouts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334686,
@@ -736,7 +721,7 @@ NS.RegisterNamedMob(162096, {
 -- === END: 162096 ===
 
 -- === ENTRY: 164783 ===
--- generated: c056702ee5bb
+-- generated: 611ac124997f
 NS.RegisterNamedMob(164783, {
     name = "Battlesewn Flesh",
     subtitle = "Named Creature",
@@ -749,7 +734,6 @@ NS.RegisterNamedMob(164783, {
         { "Status", "Killable" },
     },
     summary = [=[Battlesewn Fleshes are Maldraxxi abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323708,
@@ -803,7 +787,7 @@ NS.RegisterNamedMob(164783, {
 -- === END: 164783 ===
 
 -- === ENTRY: 169751 ===
--- generated: e2a2dc1bb29b
+-- generated: edf5e4febffd
 NS.RegisterNamedMob(169751, {
     name = "Ashen Wasp",
     subtitle = "Wasp",
@@ -817,7 +801,6 @@ NS.RegisterNamedMob(169751, {
         { "Status", "Killable" },
     },
     summary = [=[Ashen Wasps are wasps located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340649,
@@ -831,7 +814,7 @@ NS.RegisterNamedMob(169751, {
 -- === END: 169751 ===
 
 -- === ENTRY: 161531 ===
--- generated: 3f61a85575bf
+-- generated: 8f10d7750492
 NS.RegisterNamedMob(161531, {
     name = "Asmorda",
     subtitle = "Lich",
@@ -845,7 +828,6 @@ NS.RegisterNamedMob(161531, {
         { "Status", "Killable" },
     },
     summary = [=[Asmorda is a lich located in the Sepulcher of Knowledge in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330553,
@@ -883,7 +865,7 @@ NS.RegisterNamedMob(161531, {
 -- === END: 161531 ===
 
 -- === ENTRY: 162873 ===
--- generated: 78b5ae55c008
+-- generated: 9a8d2b5b75e2
 NS.RegisterNamedMob(162873, {
     name = "Azmogal",
     subtitle = "Annihilan",
@@ -897,7 +879,6 @@ NS.RegisterNamedMob(162873, {
         { "Status", "Killable" },
     },
     summary = [=[Azmogal is an annihilan located at the Theater of Pain in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336859,
@@ -954,7 +935,7 @@ NS.RegisterNamedMob(162873, {
 -- === END: 162873 ===
 
 -- === ENTRY: 170923 ===
--- generated: 3c389de1ff18
+-- generated: 4c8a97a35827
 NS.RegisterNamedMob(170923, {
     name = "Battleforged Tauralus",
     subtitle = "Tauralus",
@@ -971,7 +952,6 @@ NS.RegisterNamedMob(170923, {
     summary = [=[
         Battleforged Tauralus are tauralus located at the House of the Chosen in Maldraxxus. Some are tended to by Chosen Outfitters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328940,
@@ -999,7 +979,7 @@ NS.RegisterNamedMob(170923, {
 -- === END: 170923 ===
 
 -- === ENTRY: 162371 ===
--- generated: 3587b72e319a
+-- generated: 363721bc3df3
 NS.RegisterNamedMob(162371, {
     name = "Bacilia The Lost",
     subtitle = "Manifestation",
@@ -1015,7 +995,6 @@ NS.RegisterNamedMob(162371, {
     summary = [=[
         Bacilia The Lost is a manifestation located in the Etheric Vault in Maldraxxus. Once a great champion, she was imprisoned by Margrave Gharmal and, over the eons, her mind deteriorated entirely.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313189,
@@ -1050,7 +1029,7 @@ NS.RegisterNamedMob(162371, {
 -- === END: 162371 ===
 
 -- === ENTRY: 162439 ===
--- generated: fa1eab233dfc
+-- generated: b03ba6dbca89
 NS.RegisterNamedMob(162439, {
     name = "Blackhound Guard",
     subtitle = "Maldraxxi gladiator",
@@ -1064,7 +1043,6 @@ NS.RegisterNamedMob(162439, {
         { "Status", "Killable" },
     },
     summary = [=[Blackhound Guards are Maldraxxi gladiators located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -1083,7 +1061,7 @@ NS.RegisterNamedMob(162439, {
 -- === END: 162439 ===
 
 -- === ENTRY: 164458 ===
--- generated: 5481cbda03ee
+-- generated: cd0a0d4ea6ea
 NS.RegisterNamedMob(164458, {
     name = "Bannerless Petitioner",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -1098,7 +1076,6 @@ NS.RegisterNamedMob(164458, {
         { "Status", "Killable" },
     },
     summary = [=[Bannerless Petitioners are Maldraxxi necromancers located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -1128,7 +1105,7 @@ NS.RegisterNamedMob(164458, {
 -- === END: 164458 ===
 
 -- === ENTRY: bladesworn_traitor ===
--- generated: e4840a721c54
+-- generated: 9df777841aff
 NS.RegisterNamedMob("bladesworn_traitor", {
     name = "Bladesworn Traitor",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -1145,7 +1122,6 @@ NS.RegisterNamedMob("bladesworn_traitor", {
     summary = [=[
         Bladesworn Traitors are gladiators that first spawn during the battle with Baron Vyraz at the entrance to the House of the Chosen in Maldraxxus during In Death We Are Truly Tested. They are later seen among the forces attacking the Bleak Redoubt at the end of the aforementioned quest and the beginning of The Door to the Unknown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -1159,7 +1135,7 @@ NS.RegisterNamedMob("bladesworn_traitor", {
 -- === END: bladesworn_traitor ===
 
 -- === ENTRY: 170194 ===
--- generated: a8a75e0df1c8
+-- generated: a508542b2550
 NS.RegisterNamedMob(170194, {
     name = "Ashenflank Tauralus",
     subtitle = "Tauralus",
@@ -1172,7 +1148,6 @@ NS.RegisterNamedMob(170194, {
         { "Location", "Maldraxxus" },
     },
     summary = [=[Ashenflank Tauraluses are tauraluses located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328940,
@@ -1186,7 +1161,7 @@ NS.RegisterNamedMob(170194, {
 -- === END: 170194 ===
 
 -- === ENTRY: 161196 ===
--- generated: 5f8e4cf3ef49
+-- generated: 644683f5fa73
 NS.RegisterNamedMob(161196, {
     name = "Arin'gore",
     subtitle = "Lich",
@@ -1202,7 +1177,6 @@ NS.RegisterNamedMob(161196, {
     summary = [=[
         Arin'gore is a lich located in the Bony Spindles in Maldraxxus. He is summoned by using the Phylactery of Arin'gore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330782,
@@ -1235,7 +1209,7 @@ NS.RegisterNamedMob(161196, {
 -- === END: 161196 ===
 
 -- === ENTRY: 161896 ===
--- generated: 2300ce230080
+-- generated: 0985e17df6b9
 NS.RegisterNamedMob(161896, {
     name = "The Archivist (Maldraxxus)",
     subtitle = "Unknown",
@@ -1250,7 +1224,6 @@ NS.RegisterNamedMob(161896, {
     summary = [=[
         The Archivist is a being guarding the topmost floor of the Sepulcher of Knowledge in Maldraxxus. According to Ta'eran, the Archivist is incorruptible, intractable, and "completely uninterested" in bargaining with intruders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333821,
@@ -1293,7 +1266,7 @@ NS.RegisterNamedMob(161896, {
 -- === END: 161896 ===
 
 -- === ENTRY: battlesewn_roc ===
--- generated: ac625c7fc7ca
+-- generated: cee244cbb99d
 NS.RegisterNamedMob("battlesewn_roc", {
     name = "Battlesewn Roc",
     subtitle = "Deathroc",
@@ -1307,7 +1280,6 @@ NS.RegisterNamedMob("battlesewn_roc", {
         { "Status", "Killable" },
     },
     summary = [=[Battlesewn Rocs are deathrocs located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331333,
@@ -1355,7 +1327,7 @@ NS.RegisterNamedMob(170275, {
 -- === END: 170275 ===
 
 -- === ENTRY: 172381 ===
--- generated: 5929c76e1136
+-- generated: 81335b8a7d28
 NS.RegisterNamedMob(172381, {
     name = "Bitter Undulate",
     subtitle = "Ooze",
@@ -1369,7 +1341,6 @@ NS.RegisterNamedMob(172381, {
         { "Status", "Killable" },
     },
     summary = [=[Bitter Undulates are oozes located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331871,
@@ -1383,7 +1354,7 @@ NS.RegisterNamedMob(172381, {
 -- === END: 172381 ===
 
 -- === ENTRY: ascended_lich ===
--- generated: 0814ee5878eb
+-- generated: 93f49c9f24b0
 NS.RegisterNamedMob("ascended_lich", {
     name = "Ascended Lich",
     subtitle = "Lich",
@@ -1396,7 +1367,6 @@ NS.RegisterNamedMob("ascended_lich", {
         { "Location", "House of Rituals, Maldraxxus" },
     },
     summary = [=[Ascended Liches are liches located at the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183111,
@@ -1441,7 +1411,7 @@ NS.RegisterNamedMob("ascended_lich", {
 -- === END: ascended_lich ===
 
 -- === ENTRY: 166602 ===
--- generated: cf467613f4b9
+-- generated: 69d7094ef5d2
 NS.RegisterNamedMob(166602, {
     name = "Bladesworn Combatant",
     subtitle = "Maldraxxi gladiator",
@@ -1457,7 +1427,6 @@ NS.RegisterNamedMob(166602, {
     summary = [=[
         Bladesworn Combatants are Maldraxxi gladiators fought in the Theater of Pain in Maldraxxus during the start of the Maldraxxus storyline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -1480,7 +1449,7 @@ NS.RegisterNamedMob(166602, {
 -- === END: 166602 ===
 
 -- === ENTRY: 159748 ===
--- generated: c6511d74460b
+-- generated: ed3b5889a895
 NS.RegisterNamedMob(159748, {
     name = "Augmented Soldier",
     subtitle = "Maldraxxi abomination",
@@ -1497,7 +1466,6 @@ NS.RegisterNamedMob(159748, {
     summary = [=[
         Augmented Soldiers are Maldraxxi abominations found guarding Margrave Gharmal at the House of Constructs in Maldraxxus, these are elite. Non-elite versions are also found at the House of Constructs during Abombing Run.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -1542,7 +1510,7 @@ NS.RegisterNamedMob(159748, {
 -- === END: 159748 ===
 
 -- === ENTRY: 168518 ===
--- generated: 60390df09dfd
+-- generated: 4093e4dbd446
 NS.RegisterNamedMob(168518, {
     name = "Blackhound Defender",
     subtitle = "Maldraxxi gladiator",
@@ -1556,7 +1524,6 @@ NS.RegisterNamedMob(168518, {
         { "Status", "Killable" },
     },
     summary = [=[Blackhound Defenders are Maldraxxi gladiators found at the Blackhound Outpost in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -1575,7 +1542,7 @@ NS.RegisterNamedMob(168518, {
 -- === END: 168518 ===
 
 -- === ENTRY: 168522 ===
--- generated: e817fac3ecc2
+-- generated: dac0b0d706a9
 NS.RegisterNamedMob(168522, {
     name = "Blackhound Sentry",
     subtitle = "Maldraxxi gladiator",
@@ -1589,7 +1556,6 @@ NS.RegisterNamedMob(168522, {
         { "Status", "Killable" },
     },
     summary = [=[Blackhound Sentries are Maldraxxi gladiators found at the Blackhound Outpost in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -1659,7 +1625,7 @@ NS.RegisterNamedMob(167271, {
 -- === END: 167271 ===
 
 -- === ENTRY: 158977 ===
--- generated: 3badd50b3cb9
+-- generated: 28566e6dc097
 NS.RegisterNamedMob(158977, {
     name = "Bonefused Pillager",
     subtitle = "Abomination leftover",
@@ -1673,7 +1639,6 @@ NS.RegisterNamedMob(158977, {
         { "Location", "Akarek's Tears, Maldraxxus" },
     },
     summary = [=[Bonefused Pillagers are abomination leftovers located at Akarek's Tears in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -1741,7 +1706,7 @@ NS.RegisterNamedMob(173200, {
 -- === END: 173200 ===
 
 -- === ENTRY: 160407 ===
--- generated: 4ebba9080514
+-- generated: d4cf32c86933
 NS.RegisterNamedMob(160407, {
     name = "Bonearmed Decapitator",
     subtitle = "Maldraxxi abomination",
@@ -1755,7 +1720,6 @@ NS.RegisterNamedMob(160407, {
         { "Status", "Killable" },
     },
     summary = [=[Bonearmed Decapitators are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320028,
@@ -1781,7 +1745,7 @@ NS.RegisterNamedMob(160407, {
 -- === END: 160407 ===
 
 -- === ENTRY: 165473 ===
--- generated: b3c142baac34
+-- generated: de4e3f6d174a
 NS.RegisterNamedMob(165473, {
     name = "Bloodtusk Alpha",
     subtitle = "Bloodtusk",
@@ -1797,7 +1761,6 @@ NS.RegisterNamedMob(165473, {
     summary = [=[
         Bloodtusk Alphas are bloodtusks located in the Forgotten Wounds in Maldraxxus. They can often be found fighting each other.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323641,
@@ -1825,7 +1788,7 @@ NS.RegisterNamedMob(165473, {
 -- === END: 165473 ===
 
 -- === ENTRY: 171337 ===
--- generated: 32f480eb6e29
+-- generated: 128cf7d043ba
 NS.RegisterNamedMob(171337, {
     name = "Bloated Lootfly",
     subtitle = "Ravager wasp",
@@ -1839,7 +1802,6 @@ NS.RegisterNamedMob(171337, {
         { "Status", "Killable" },
     },
     summary = [=[Bloated Lootflies are ravager wasps located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334253,
@@ -1929,7 +1891,7 @@ NS.RegisterNamedMob(171337, {
 -- === END: 171337 ===
 
 -- === ENTRY: 174792 ===
--- generated: 64e482895400
+-- generated: 74064064d5a4
 NS.RegisterNamedMob(174792, {
     name = "Bonefused Hauler",
     subtitle = "Abomination leftover",
@@ -1945,7 +1907,6 @@ NS.RegisterNamedMob(174792, {
     summary = [=[
         Bonefused Haulers are abomination leftovers located at Akarek's Tears and inside Nurakkir in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -1988,7 +1949,7 @@ NS.RegisterNamedMob(174792, {
 -- === END: 174792 ===
 
 -- === ENTRY: 168331 ===
--- generated: 2b64bc4055cb
+-- generated: 90120c8f66c5
 NS.RegisterNamedMob(168331, {
     name = "Bonescarred Veteran",
     subtitle = "Maldraxxi abomination",
@@ -2002,7 +1963,6 @@ NS.RegisterNamedMob(168331, {
         { "Status", "Killable" },
     },
     summary = [=[Bonescarred Veterans are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319266,
@@ -2080,7 +2040,7 @@ NS.RegisterNamedMob(165561, {
 -- === END: 165561 ===
 
 -- === ENTRY: 164759 ===
--- generated: 65dcdf8c5c4f
+-- generated: f70b83389875
 NS.RegisterNamedMob(164759, {
     name = "Blossoming Deathshade",
     subtitle = "Lasher",
@@ -2094,7 +2054,6 @@ NS.RegisterNamedMob(164759, {
         { "Status", "Killable" },
     },
     summary = [=[The Blossoming Deathshade is a large lasher located at the House of Plagues in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278056,
@@ -2113,7 +2072,7 @@ NS.RegisterNamedMob(164759, {
 -- === END: 164759 ===
 
 -- === ENTRY: 162477 ===
--- generated: 56970a0e7107
+-- generated: a6183d9e9c1e
 NS.RegisterNamedMob(162477, {
     name = "Bloodskin Tauralus",
     subtitle = "Tauralus",
@@ -2127,7 +2086,6 @@ NS.RegisterNamedMob(162477, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodskin Tauralus are tauralus located in the Stabbing Wastes in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328940,
@@ -2145,7 +2103,7 @@ NS.RegisterNamedMob(162477, {
 -- === END: 162477 ===
 
 -- === ENTRY: 160204 ===
--- generated: 6db2a2841051
+-- generated: 6591de70851c
 NS.RegisterNamedMob(160204, {
     name = "Taskmaster Bloata",
     subtitle = "Maldraxxi abomination",
@@ -2159,7 +2117,6 @@ NS.RegisterNamedMob(160204, {
         { "Status", "Killable" },
     },
     summary = [=[Taskmaster Bloata is an abomination located in Akarek's Tears in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -2203,7 +2160,7 @@ NS.RegisterNamedMob(160204, {
 -- === END: 160204 ===
 
 -- === ENTRY: bonefused_rampager ===
--- generated: a8f27cbdf360
+-- generated: 740332f1e516
 NS.RegisterNamedMob("bonefused_rampager", {
     name = "Bonefused Rampager",
     subtitle = "Maldraxxi abomination",
@@ -2217,7 +2174,6 @@ NS.RegisterNamedMob("bonefused_rampager", {
         { "Status", "Killable" },
     },
     summary = [=[Bonefused Rampagers are abominations located at Akarek's Tears in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319266,
@@ -2260,7 +2216,7 @@ NS.RegisterNamedMob("bonefused_rampager", {
 -- === END: bonefused_rampager ===
 
 -- === ENTRY: 175162 ===
--- generated: 52a60c800f96
+-- generated: a4a642cdaafb
 NS.RegisterNamedMob(175162, {
     name = "Bloodtusk Ancient",
     subtitle = "Bloodtusk",
@@ -2275,7 +2231,6 @@ NS.RegisterNamedMob(175162, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodtusk Ancients are bloodtusks located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323641,
@@ -2300,7 +2255,7 @@ NS.RegisterNamedMob(175162, {
 -- === END: 175162 ===
 
 -- === ENTRY: 166650 ===
--- generated: c56324ab13aa
+-- generated: b57505f27b8f
 NS.RegisterNamedMob(166650, {
     name = "Champion Bloodrot",
     subtitle = "Soul-rotted flesh",
@@ -2316,7 +2271,6 @@ NS.RegisterNamedMob(166650, {
     summary = [=[
         Champion Bloodrot is an elite soul-rotted flesh located in the Theater of Pain in Maldraxxus during the initial phase of the Maldraxxus storyline. Unlike its fellow champions Gutrend and Rin'mar, it is not the target of any quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323689,
@@ -2335,7 +2289,7 @@ NS.RegisterNamedMob(166650, {
 -- === END: 166650 ===
 
 -- === ENTRY: 171292 ===
--- generated: cac70c51171b
+-- generated: 0d1329774f7b
 NS.RegisterNamedMob(171292, {
     name = "Blustery Boil",
     subtitle = "Ooze",
@@ -2349,7 +2303,6 @@ NS.RegisterNamedMob(171292, {
         { "Status", "Killable" },
     },
     summary = [=[Blustery Boils are oozes located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331871,
@@ -2363,7 +2316,7 @@ NS.RegisterNamedMob(171292, {
 -- === END: 171292 ===
 
 -- === ENTRY: 174099 ===
--- generated: 733f8bc629a3
+-- generated: 684b7cf09508
 NS.RegisterNamedMob(174099, {
     name = "Bonegnawer Spawnling",
     subtitle = "Bloodlouse",
@@ -2377,7 +2330,6 @@ NS.RegisterNamedMob(174099, {
         { "Status", "Killable" },
     },
     summary = [=[Bonegnawer Spawnlings are bloodlice found at the Reagentry in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346305,
@@ -2413,7 +2365,7 @@ NS.RegisterNamedMob(172205, {
 -- === END: 172205 ===
 
 -- === ENTRY: 169184 ===
--- generated: 0f4acea953c4
+-- generated: 15dc3f298467
 NS.RegisterNamedMob(169184, {
     name = "Bonetusk Runt",
     subtitle = "Bloodtusk",
@@ -2427,7 +2379,6 @@ NS.RegisterNamedMob(169184, {
         { "Status", "Killable" },
     },
     summary = [=[Bonetusk Runts are bloodtusks located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322930,
@@ -2441,7 +2392,7 @@ NS.RegisterNamedMob(169184, {
 -- === END: 169184 ===
 
 -- === ENTRY: 161599 ===
--- generated: e3a296668876
+-- generated: a157f5bb1d82
 NS.RegisterNamedMob(161599, {
     name = "Bubbling Sclerosis",
     subtitle = "Ooze",
@@ -2456,7 +2407,6 @@ NS.RegisterNamedMob(161599, {
     summary = [=[
         Bubbling Scleroses are oozelings located at the Theater of Pain in Maldraxxus. Defeating them will cause them to drop a Shattersoul Bow, which can be picked up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331292,
@@ -2474,7 +2424,7 @@ NS.RegisterNamedMob(161599, {
 -- === END: 161599 ===
 
 -- === ENTRY: 167458 ===
--- generated: e46d84cca31b
+-- generated: 0034c6e12cfd
 NS.RegisterNamedMob(167458, {
     name = "Boneshard Breacher",
     subtitle = "Maldraxxi abomination",
@@ -2488,7 +2438,6 @@ NS.RegisterNamedMob(167458, {
         { "Status", "Killable" },
     },
     summary = [=[Boneshard Breachers are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -2526,7 +2475,7 @@ NS.RegisterNamedMob(167458, {
 -- === END: 167458 ===
 
 -- === ENTRY: 159916 ===
--- generated: 2bafe9cf9b52
+-- generated: bf7c022284d1
 NS.RegisterNamedMob(159916, {
     name = "Boneweave Rampager",
     subtitle = "Spider",
@@ -2540,7 +2489,6 @@ NS.RegisterNamedMob(159916, {
         { "Status", "Killable" },
     },
     summary = [=[Boneweave Rampagers are spiders located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330604,
@@ -2563,7 +2511,7 @@ NS.RegisterNamedMob(159916, {
 -- === END: 159916 ===
 
 -- === ENTRY: 159737 ===
--- generated: b2fc4ff594fc
+-- generated: bfaa8cd46c50
 NS.RegisterNamedMob(159737, {
     name = "Boneweave Ambusher",
     subtitle = "Spider",
@@ -2578,7 +2526,6 @@ NS.RegisterNamedMob(159737, {
         { "Status", "Killable" },
     },
     summary = [=[Boneweave Ambushers are spiders located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330595,
@@ -2629,7 +2576,7 @@ NS.RegisterNamedMob(165027, {
 -- === END: 165027 ===
 
 -- === ENTRY: 173696 ===
--- generated: a23fe2175f76
+-- generated: c025aa562ccc
 NS.RegisterNamedMob(173696, {
     name = "Broker Tradesman",
     subtitle = "Broker · Cartel Ba",
@@ -2647,7 +2594,6 @@ NS.RegisterNamedMob(173696, {
     summary = [=[
         Broker Tradesmen are brokers of Cartel Ba who first appear during Explosive Schemes, escorting a caravan through the Scaplian Ridge tunnel in Maldraxxus alongside the Caravan Guards. After the caravan is blown up, they can be seen around the tunnel, attending to the scattered Broker Shipments. Trying to loot a Shipment will aggro any nearby Tradesmen. They despawn after completion of Designed to Fail.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342317,
@@ -2680,7 +2626,7 @@ NS.RegisterNamedMob(173696, {
 -- === END: 173696 ===
 
 -- === ENTRY: 174391 ===
--- generated: 86fbf92c9957
+-- generated: b1e3f084918e
 NS.RegisterNamedMob(174391, {
     name = "Captive Bonetusk",
     subtitle = "Bloodtusk",
@@ -2694,7 +2640,6 @@ NS.RegisterNamedMob(174391, {
         { "Status", "Killable" },
     },
     summary = [=[Captive Bonetusks are bloodtusks located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322930,
@@ -2708,7 +2653,7 @@ NS.RegisterNamedMob(174391, {
 -- === END: 174391 ===
 
 -- === ENTRY: 169234 ===
--- generated: 6200cce284f8
+-- generated: d389b660388e
 NS.RegisterNamedMob(169234, {
     name = "Bonetusk Sow",
     subtitle = "Bloodtusk",
@@ -2722,7 +2667,6 @@ NS.RegisterNamedMob(169234, {
         { "Status", "Killable" },
     },
     summary = [=[Bonetusk Sows are bloodtusks located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322930,
@@ -2736,7 +2680,7 @@ NS.RegisterNamedMob(169234, {
 -- === END: 169234 ===
 
 -- === ENTRY: 162727 ===
--- generated: a36f2c08f0d7
+-- generated: fb38a3d9bed4
 NS.RegisterNamedMob(162727, {
     name = "Bubbleblood",
     subtitle = "Ooze",
@@ -2749,7 +2693,6 @@ NS.RegisterNamedMob(162727, {
         { "Location", "Forgotten Wounds, Maldraxxus" },
     },
     summary = [=[Bubbleblood is a large ooze located in the Forgotten Wounds in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340294,
@@ -2778,7 +2721,7 @@ NS.RegisterNamedMob(162727, {
 -- === END: 162727 ===
 
 -- === ENTRY: 157311 ===
--- generated: 15077119c849
+-- generated: f08d72bf061e
 NS.RegisterNamedMob(157311, {
     name = "Burnblister",
     subtitle = "Ooze",
@@ -2792,7 +2735,6 @@ NS.RegisterNamedMob(157311, {
         { "Status", "Killable" },
     },
     summary = [=[Burnblister is an ooze located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340345,
@@ -2821,7 +2763,7 @@ NS.RegisterNamedMob(157311, {
 -- === END: 157311 ===
 
 -- === ENTRY: 172800 ===
--- generated: ac69ddce39c8
+-- generated: 53637ce9ea60
 NS.RegisterNamedMob(172800, {
     name = "Enforcer Borgulla",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -2838,7 +2780,6 @@ NS.RegisterNamedMob(172800, {
     summary = [=[
         Enforcer Borgulla is an abomination who oversees all of the House of Constructs' work efforts in the Ossein Foundry in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340568,
@@ -2887,7 +2828,7 @@ NS.RegisterNamedMob(172800, {
 -- === END: 172800 ===
 
 -- === ENTRY: 172217 ===
--- generated: 66f83e39e57d
+-- generated: eae51c89e909
 NS.RegisterNamedMob(172217, {
     name = "Cankerous Hurler",
     subtitle = "Abomination leftover",
@@ -2901,7 +2842,6 @@ NS.RegisterNamedMob(172217, {
         { "Status", "Killable" },
     },
     summary = [=[Cankerous Hurlers are abomination leftovers located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319956,
@@ -2975,7 +2915,7 @@ NS.RegisterNamedMob(171415, {
 -- === END: 171415 ===
 
 -- === ENTRY: 157310 ===
--- generated: d79e6c7c7651
+-- generated: de619f2b53fb
 NS.RegisterNamedMob(157310, {
     name = "Boneslurp",
     subtitle = "slime giant",
@@ -2989,7 +2929,6 @@ NS.RegisterNamedMob(157310, {
         { "Status", "Killable" },
     },
     summary = [=[Boneslurp is a slime giant located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340301,
@@ -3016,7 +2955,7 @@ NS.RegisterNamedMob(157310, {
 -- === END: 157310 ===
 
 -- === ENTRY: 157036 ===
--- generated: 6c703ae22424
+-- generated: 07fe5279fe03
 NS.RegisterNamedMob(157036, {
     name = "Pilfer Bur'tok",
     subtitle = "Maldraxxi abomination",
@@ -3030,7 +2969,6 @@ NS.RegisterNamedMob(157036, {
         { "Status", "Killable" },
     },
     summary = [=[Pilfer Bur'tok is an abomination located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319417,
@@ -3062,7 +3000,7 @@ NS.RegisterNamedMob(157036, {
 -- === END: 157036 ===
 
 -- === ENTRY: 169731 ===
--- generated: 34c9bf3793a2
+-- generated: 93bfc60e9832
 NS.RegisterNamedMob(169731, {
     name = "Bursting Maggot",
     subtitle = "Larva",
@@ -3076,7 +3014,6 @@ NS.RegisterNamedMob(169731, {
         { "Status", "Killable" },
     },
     summary = [=[Bursting Maggots are larvae located in the Separation Chamber in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -3090,7 +3027,7 @@ NS.RegisterNamedMob(169731, {
 -- === END: 169731 ===
 
 -- === ENTRY: 171941 ===
--- generated: 1d73a0c46ccc
+-- generated: 3567da1bd2a1
 NS.RegisterNamedMob(171941, {
     name = "Helmsman Caliroux",
     subtitle = "Lich · House of Rituals, House of Eyes (unwillingly)",
@@ -3108,7 +3045,6 @@ NS.RegisterNamedMob(171941, {
     summary = [=[
         Helmsman Caliroux is a lich of the House of Rituals whom Khaliiq and the Maw Walkers summon and defeat outside Nurakkir in Maldraxxus in order to force her to serve the House of Eyes. She is later seen inside Nurakkir, bound by magical chains. Once the necropolis Zerekriss has been captured for the Necrolord Covenant and begins patrolling around Maldraxxus, Caliroux is found serving aboard it as helmsman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -3143,7 +3079,7 @@ NS.RegisterNamedMob(171941, {
 -- === END: 171941 ===
 
 -- === ENTRY: 159901 ===
--- generated: 10b17b95ea54
+-- generated: e4a8e20c77d9
 NS.RegisterNamedMob(159901, {
     name = "Boneweave Spiderling",
     subtitle = "Spider",
@@ -3159,7 +3095,6 @@ NS.RegisterNamedMob(159901, {
     summary = [=[
         Boneweave Spiderlings are small spiders found at the Bony Spindles in Maldraxxus. Running over them will squish them. After killing around 300 of these, Ravenomous will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330604,
@@ -3173,7 +3108,7 @@ NS.RegisterNamedMob(159901, {
 -- === END: 159901 ===
 
 -- === ENTRY: 174346 ===
--- generated: ccfd0143b05e
+-- generated: b1a6670d9da9
 NS.RegisterNamedMob(174346, {
     name = "Chelicera",
     subtitle = "Aranakk · House of Eyes",
@@ -3188,7 +3123,6 @@ NS.RegisterNamedMob(174346, {
         { "Status", "Killable" },
     },
     summary = [=[Chelicera is an aranakk located in the House of Eyes in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342351,
@@ -3223,7 +3157,7 @@ NS.RegisterNamedMob(174346, {
 -- === END: 174346 ===
 
 -- === ENTRY: 164845 ===
--- generated: 741402733dd5
+-- generated: 3286c4b22b6b
 NS.RegisterNamedMob(164845, {
     name = "Chosen Requisitioner",
     subtitle = "Maldraxxi necromancer · House of the Chosen",
@@ -3238,7 +3172,6 @@ NS.RegisterNamedMob(164845, {
         { "Status", "Killable" },
     },
     summary = [=[Chosen Requisitioners are Maldraxxi necromancers located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -3257,7 +3190,7 @@ NS.RegisterNamedMob(164845, {
 -- === END: 164845 ===
 
 -- === ENTRY: 170931 ===
--- generated: 5bbce7b69cd0
+-- generated: 78f6889546cd
 NS.RegisterNamedMob(170931, {
     name = "Chosen Outfitter",
     subtitle = "Maldraxxi skeleton",
@@ -3273,7 +3206,6 @@ NS.RegisterNamedMob(170931, {
     summary = [=[
         Chosen Outfitters are Maldraxxi skeletons located at the House of the Chosen in Maldraxxus. Some are found tending to Battleforged Tauralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -3291,7 +3223,7 @@ NS.RegisterNamedMob(170931, {
 -- === END: 170931 ===
 
 -- === ENTRY: 170891 ===
--- generated: 916aca99bd43
+-- generated: 82d8e16e6c2c
 NS.RegisterNamedMob(170891, {
     name = "Chosen Siegecrafter",
     subtitle = "Maldraxxi skeleton",
@@ -3305,7 +3237,6 @@ NS.RegisterNamedMob(170891, {
         { "Status", "Killable" },
     },
     summary = [=[Chosen Siegecrafters are Maldraxxi skeletons located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -3336,7 +3267,7 @@ NS.RegisterNamedMob(170891, {
 -- === END: 170891 ===
 
 -- === ENTRY: 174127 ===
--- generated: 0e9000232bd1
+-- generated: 438be1e52aef
 NS.RegisterNamedMob(174127, {
     name = "Carcaeus",
     subtitle = "Boneguard",
@@ -3350,7 +3281,6 @@ NS.RegisterNamedMob(174127, {
         { "Status", "Killable" },
     },
     summary = [=[Carcaeus is a boneguard located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320657,
@@ -3383,7 +3313,7 @@ NS.RegisterNamedMob(174127, {
 -- === END: 174127 ===
 
 -- === ENTRY: 174431 ===
--- generated: 6b81a490f926
+-- generated: b9daaf933e8c
 NS.RegisterNamedMob(174431, {
     name = "Captive Weaver",
     subtitle = "Spider",
@@ -3397,7 +3327,6 @@ NS.RegisterNamedMob(174431, {
         { "Status", "Killable" },
     },
     summary = [=[Captive Weavers are spiders located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330595,
@@ -3440,7 +3369,7 @@ NS.RegisterNamedMob(167353, {
 -- === END: 167353 ===
 
 -- === ENTRY: 159895 ===
--- generated: 92bbcfe84367
+-- generated: 225116046ff8
 NS.RegisterNamedMob(159895, {
     name = "Chelicerae's Children",
     subtitle = "Spider",
@@ -3454,7 +3383,6 @@ NS.RegisterNamedMob(159895, {
         { "Status", "Killable" },
     },
     summary = [=[Chelicerae's Children are spiders located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265723,
@@ -3468,7 +3396,7 @@ NS.RegisterNamedMob(159895, {
 -- === END: 159895 ===
 
 -- === ENTRY: 170962 ===
--- generated: fe03199710dc
+-- generated: dc95b2c9e6e8
 NS.RegisterNamedMob(170962, {
     name = "Chosen Forgewarden",
     subtitle = "Maldraxxi necromancer",
@@ -3484,7 +3412,6 @@ NS.RegisterNamedMob(170962, {
     summary = [=[
         Chosen Forgewardens are Maldraxxi necromancers located at the House of the Chosen in Maldraxxus. Some are accompanied by Skeletal Guardians.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321399,
@@ -3507,7 +3434,7 @@ NS.RegisterNamedMob(170962, {
 -- === END: 170962 ===
 
 -- === ENTRY: 159886 ===
--- generated: da32f0a220d6
+-- generated: b01b38dbf58c
 NS.RegisterNamedMob(159886, {
     name = "Sister Chelicerae",
     subtitle = "Spider",
@@ -3524,7 +3451,6 @@ NS.RegisterNamedMob(159886, {
     summary = [=[
         Sister Chelicerae is a rare elite spider located within a small cave at the Bony Spindles in Maldraxxus. The Intricate Webbing protecting the entrance has to be destroyed in order to lure her out, but beware the waves of her children that appear to defend it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328772,
@@ -3600,7 +3526,7 @@ NS.RegisterNamedMob(167358, {
 -- === END: 167358 ===
 
 -- === ENTRY: 170883 ===
--- generated: bb08fba915a8
+-- generated: 4fe27ebe9b3e
 NS.RegisterNamedMob(170883, {
     name = "Chosen Gatewatch",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -3615,7 +3541,6 @@ NS.RegisterNamedMob(170883, {
         { "Location", "House of the Chosen, Maldraxxus" },
     },
     summary = [=[Chosen Gatewatches are Maldraxxi gladiators located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319957,
@@ -3633,7 +3558,7 @@ NS.RegisterNamedMob(170883, {
 -- === END: 170883 ===
 
 -- === ENTRY: 173697 ===
--- generated: 01dc97161c2b
+-- generated: 0e4ca8dde983
 NS.RegisterNamedMob(173697, {
     name = "Caravan Guard (Maldraxxus)",
     subtitle = "Broker · Cartel Ba",
@@ -3651,7 +3576,6 @@ NS.RegisterNamedMob(173697, {
     summary = [=[
         Caravan Guards are brokers of Cartel Ba who first appear during Explosive Schemes, escorting a caravan through the Scaplian Ridge tunnel in Maldraxxus alongside the Broker Tradesmen. After the caravan is blown up, they can be seen standing guard around its burning remains. They despawn after completion of Designed to Fail.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342317,
@@ -3684,7 +3608,7 @@ NS.RegisterNamedMob(173697, {
 -- === END: 173697 ===
 
 -- === ENTRY: 174396 ===
--- generated: e5108bc633af
+-- generated: 7362ab06bd2c
 NS.RegisterNamedMob(174396, {
     name = "Captive Tauralus",
     subtitle = "Tauralus",
@@ -3697,7 +3621,6 @@ NS.RegisterNamedMob(174396, {
         { "Location", "House of Rituals, Maldraxxus" },
     },
     summary = [=[Captive Tauraluses are tauraluses located at the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328940,
@@ -3711,7 +3634,7 @@ NS.RegisterNamedMob(174396, {
 -- === END: 174396 ===
 
 -- === ENTRY: 164864 ===
--- generated: 5cc5c4e8108f
+-- generated: 1d55cd5270e9
 NS.RegisterNamedMob(164864, {
     name = "Chosen Scout",
     subtitle = "Maldraxxi skeleton · House of the Chosen",
@@ -3726,7 +3649,6 @@ NS.RegisterNamedMob(164864, {
         { "Status", "Killable" },
     },
     summary = [=[Chosen Scouts are Maldraxxi skeletons located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -3749,7 +3671,7 @@ NS.RegisterNamedMob(164864, {
 -- === END: 164864 ===
 
 -- === ENTRY: 174392 ===
--- generated: 9bf6995c5745
+-- generated: f116ad8785c0
 NS.RegisterNamedMob(174392, {
     name = "Captive Scorchwing",
     subtitle = "Ravager wasp",
@@ -3763,7 +3685,6 @@ NS.RegisterNamedMob(174392, {
         { "Status", "Killable" },
     },
     summary = [=[Captive Scorchwings are ravager wasps located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -3802,7 +3723,7 @@ NS.RegisterNamedMob(174388, {
 -- === END: 174388 ===
 
 -- === ENTRY: 174455 ===
--- generated: ac34ef37c5a1
+-- generated: 21439b98aee8
 NS.RegisterNamedMob(174455, {
     name = "Captive Skyripper",
     subtitle = "Flayedwing",
@@ -3816,7 +3737,6 @@ NS.RegisterNamedMob(174455, {
         { "Status", "Killable" },
     },
     summary = [=[Captive Skyrippers are flayedwings found at the Reagentry in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319994,
@@ -3834,7 +3754,7 @@ NS.RegisterNamedMob(174455, {
 -- === END: 174455 ===
 
 -- === ENTRY: 173018 ===
--- generated: 58b04ece0a66
+-- generated: 395fda9ec56c
 NS.RegisterNamedMob(173018, {
     name = "Chosen Bowman",
     subtitle = "Maldraxxi skeleton · House of the Chosen",
@@ -3851,7 +3771,6 @@ NS.RegisterNamedMob(173018, {
     summary = [=[
         Chosen Bowmen are Maldraxxi skeletons that spawn at the Forgotten Forge in Maldraxxus during Forged in Secret.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275984,
@@ -3865,7 +3784,7 @@ NS.RegisterNamedMob(173018, {
 -- === END: 173018 ===
 
 -- === ENTRY: 173026 ===
--- generated: 76063d1bd675
+-- generated: 7d6456b80191
 NS.RegisterNamedMob(173026, {
     name = "Chosen Infantry",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -3882,7 +3801,6 @@ NS.RegisterNamedMob(173026, {
     summary = [=[
         Chosen Infantries are Maldraxxi gladiators that spawn at the Forgotten Forge in Maldraxxus during Forged in Secret.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -3925,7 +3843,7 @@ NS.RegisterNamedMob(166438, {
 -- === END: 166438 ===
 
 -- === ENTRY: 175090 ===
--- generated: a58873f67378
+-- generated: 224798f8accc
 NS.RegisterNamedMob(175090, {
     name = "Constructed Ooze",
     subtitle = "Ooze",
@@ -3939,7 +3857,6 @@ NS.RegisterNamedMob(175090, {
         { "Status", "Killable" },
     },
     summary = [=[Constructed Oozes are oozes located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319070,
@@ -3957,7 +3874,7 @@ NS.RegisterNamedMob(175090, {
 -- === END: 175090 ===
 
 -- === ENTRY: 166728 ===
--- generated: ea7461653e81
+-- generated: 26c1a581d5bd
 NS.RegisterNamedMob(166728, {
     name = "Colossal Feaster",
     subtitle = "Devourer",
@@ -3972,7 +3889,6 @@ NS.RegisterNamedMob(166728, {
         { "Status", "Killable" },
     },
     summary = [=[Colossal Feasters are devourers located near the Sepulcher of Knowledge in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -4022,7 +3938,7 @@ NS.RegisterNamedMob(166728, {
 -- === END: 166728 ===
 
 -- === ENTRY: 170002 ===
--- generated: 437d704aa312
+-- generated: 8371dc77c6e7
 NS.RegisterNamedMob(170002, {
     name = "Consuming Rancor",
     subtitle = "Ooze",
@@ -4037,7 +3953,6 @@ NS.RegisterNamedMob(170002, {
         { "Status", "Killable" },
     },
     summary = [=[Consuming Rancors are oozes located at Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331274,
@@ -4062,7 +3977,7 @@ NS.RegisterNamedMob(170002, {
 -- === END: 170002 ===
 
 -- === ENTRY: 165015 ===
--- generated: 97e1d3e3cb6e
+-- generated: a0926a4a91f9
 NS.RegisterNamedMob(165015, {
     name = "Colossal Goo",
     subtitle = "Slime giant",
@@ -4077,7 +3992,6 @@ NS.RegisterNamedMob(165015, {
     summary = [=[
         Colossal Goos are slime giants located at the House of Plagues in Maldraxxus. When killed, they leave behind Mephitic Goo for the Pool of Mixed Monstrosities.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331245,
@@ -4091,7 +4005,7 @@ NS.RegisterNamedMob(165015, {
 -- === END: 165015 ===
 
 -- === ENTRY: 162732 ===
--- generated: 65c811502257
+-- generated: 12dedf88ffe1
 NS.RegisterNamedMob(162732, {
     name = "Clotting Mass",
     subtitle = "Ooze",
@@ -4105,7 +4019,6 @@ NS.RegisterNamedMob(162732, {
         { "Status", "Killable" },
     },
     summary = [=[Clotting Mass are oozelings located in the Forgotten Wounds in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340559,
@@ -4131,7 +4044,7 @@ NS.RegisterNamedMob(162732, {
 -- === END: 162732 ===
 
 -- === ENTRY: 174405 ===
--- generated: 30dba6d38420
+-- generated: d03853f62ea5
 NS.RegisterNamedMob(174405, {
     name = "Condensed Mucus",
     subtitle = "Ooze",
@@ -4145,7 +4058,6 @@ NS.RegisterNamedMob(174405, {
         { "Status", "Killable" },
     },
     summary = [=[Condensed Mucuses are oozes located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331069,
@@ -4161,7 +4073,7 @@ NS.RegisterNamedMob(174405, {
 -- === END: 174405 ===
 
 -- === ENTRY: 156208 ===
--- generated: d3b1b6718b01
+-- generated: be24e89e2f0b
 NS.RegisterNamedMob(156208, {
     name = "Collapsing Magma",
     subtitle = "Ooze",
@@ -4175,7 +4087,6 @@ NS.RegisterNamedMob(156208, {
         { "Status", "Killable" },
     },
     summary = [=[Collapsing Magma are oozes located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340345,
@@ -4196,7 +4107,7 @@ NS.RegisterNamedMob(156208, {
 -- === END: 156208 ===
 
 -- === ENTRY: 172388 ===
--- generated: b696c7c03beb
+-- generated: 249c8bfd1731
 NS.RegisterNamedMob(172388, {
     name = "Chosen Warhound",
     subtitle = "Helhound · House of the Chosen",
@@ -4211,7 +4122,6 @@ NS.RegisterNamedMob(172388, {
         { "Status", "Killable" },
     },
     summary = [=[Chosen Warhounds are Maldraxxi gladiators located in the Unyielding Assembly in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333929,
@@ -4262,7 +4172,7 @@ NS.RegisterNamedMob(166439, {
 -- === END: 166439 ===
 
 -- === ENTRY: 171745 ===
--- generated: 7b31b7713652
+-- generated: a2a5836e1b2b
 NS.RegisterNamedMob(171745, {
     name = "Congealed Plague",
     subtitle = "Ooze",
@@ -4276,7 +4186,6 @@ NS.RegisterNamedMob(171745, {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Plagues are oozes located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331245,
@@ -4297,7 +4206,7 @@ NS.RegisterNamedMob(171745, {
 -- === END: 171745 ===
 
 -- === ENTRY: 170929 ===
--- generated: dc1b6a347de5
+-- generated: d3ad23ef290b
 NS.RegisterNamedMob(170929, {
     name = "Chosen Vindicator",
     subtitle = "Maldraxxi gladiator",
@@ -4311,7 +4220,6 @@ NS.RegisterNamedMob(170929, {
         { "Status", "Killable" },
     },
     summary = [=[Chosen Vindicators are Maldraxxi gladiators located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -4337,7 +4245,7 @@ NS.RegisterNamedMob(170929, {
 -- === END: 170929 ===
 
 -- === ENTRY: 157509 ===
--- generated: 07ebaad9eefa
+-- generated: 9f028eb24fbd
 NS.RegisterNamedMob(157509, {
     name = "Compressed Plague",
     subtitle = "Ooze",
@@ -4351,7 +4259,6 @@ NS.RegisterNamedMob(157509, {
         { "Status", "Killable" },
     },
     summary = [=[Compressed Plagues are oozes located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338905,
@@ -4406,7 +4313,7 @@ NS.RegisterNamedMob(172130, {
 -- === END: 172130 ===
 
 -- === ENTRY: 166591 ===
--- generated: f50dfbba70ee
+-- generated: 5456df0a37c0
 NS.RegisterNamedMob(166591, {
     name = "Construct Competitor",
     subtitle = "Maldraxxi abomination",
@@ -4422,7 +4329,6 @@ NS.RegisterNamedMob(166591, {
     summary = [=[
         Construct Competitors are Maldraxxi abominations fought in the Theater of Pain in Maldraxxus during the start of the Maldraxxus storyline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319266,
@@ -4440,7 +4346,7 @@ NS.RegisterNamedMob(166591, {
 -- === END: 166591 ===
 
 -- === ENTRY: 172398 ===
--- generated: 22005c99ba38
+-- generated: 2ed292394003
 NS.RegisterNamedMob(172398, {
     name = "Chosen Siegeworker",
     subtitle = "Maldraxxi skeleton · House of the Chosen",
@@ -4455,7 +4361,6 @@ NS.RegisterNamedMob(172398, {
         { "Status", "Killable" },
     },
     summary = [=[Chosen Siegeworkers are Maldraxxi skeletons found at the Prime Siegeworks in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -4498,7 +4403,7 @@ NS.RegisterNamedMob(169121, {
 -- === END: 169121 ===
 
 -- === ENTRY: 185808 ===
--- generated: 1b87f2f0d1bb
+-- generated: 4175aad5340d
 NS.RegisterNamedMob(185808, {
     name = "Concentrated Plague",
     subtitle = "Ooze",
@@ -4512,7 +4417,6 @@ NS.RegisterNamedMob(185808, {
         { "Status", "Killable" },
     },
     summary = [=[Concentrated Plagues are oozes found at the House of Plagues in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331874,
@@ -4557,7 +4461,7 @@ NS.RegisterNamedMob(170479, {
 -- === END: 170479 ===
 
 -- === ENTRY: 165765 ===
--- generated: 2189f7e4d362
+-- generated: c547a852f6dc
 NS.RegisterNamedMob(165765, {
     name = "Construct Surgeon",
     subtitle = "Maldraxxi necromancer",
@@ -4573,7 +4477,6 @@ NS.RegisterNamedMob(165765, {
     summary = [=[
         Construct Surgeons are Maldraxxi necromancers found at the House of Constructs in Maldraxxus during Abombing Run.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318319,
@@ -4620,7 +4523,7 @@ NS.RegisterNamedMob(170994, {
 -- === END: 170994 ===
 
 -- === ENTRY: 171381 ===
--- generated: 973c371d133a
+-- generated: 9ecbe8ce1d2d
 NS.RegisterNamedMob(171381, {
     name = "Decadious",
     subtitle = "Soul-rotted flesh",
@@ -4635,7 +4538,6 @@ NS.RegisterNamedMob(171381, {
         { "Status", "Killable" },
     },
     summary = [=[Decadious is a soul-rotted flesh located in the Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323748,
@@ -4657,7 +4559,7 @@ NS.RegisterNamedMob(171381, {
 -- === END: 171381 ===
 
 -- === ENTRY: 166108 ===
--- generated: 830b42c2fae5
+-- generated: b7931dbae994
 NS.RegisterNamedMob(166108, {
     name = "Death Elemental",
     subtitle = "Death elemental",
@@ -4672,7 +4574,6 @@ NS.RegisterNamedMob(166108, {
         { "Status", "Killable" },
     },
     summary = [=[Death Elementals are death elementals located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -4718,7 +4619,7 @@ NS.RegisterNamedMob(161390, {
 -- === END: 161390 ===
 
 -- === ENTRY: 167935 ===
--- generated: 4eee2e095d78
+-- generated: 80494a88cbc8
 NS.RegisterNamedMob(167935, {
     name = "Contagious Droplet",
     subtitle = "Ooze",
@@ -4733,7 +4634,6 @@ NS.RegisterNamedMob(167935, {
         { "Status", "Killable" },
     },
     summary = [=[Contagious Droplets are oozelings located at the Blighted Scar in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331871,
@@ -4747,7 +4647,7 @@ NS.RegisterNamedMob(167935, {
 -- === END: 167935 ===
 
 -- === ENTRY: 169315 ===
--- generated: 7eb432f07956
+-- generated: 5d35a714b14c
 NS.RegisterNamedMob(169315, {
     name = "Leacher Cvan",
     subtitle = "Lich · House of Constructs",
@@ -4762,7 +4662,6 @@ NS.RegisterNamedMob(169315, {
         { "Status", "Killable" },
     },
     summary = [=[Leacher Cvan is a lich of the House of Constructs located in the Separation Chamber in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332650,
@@ -4794,7 +4693,7 @@ NS.RegisterNamedMob(169315, {
 -- === END: 169315 ===
 
 -- === ENTRY: 157308 ===
--- generated: d74593829fe7
+-- generated: 4b4eb2b48309
 NS.RegisterNamedMob(157308, {
     name = "Corrupted Sediment",
     subtitle = "Death elemental",
@@ -4810,7 +4709,6 @@ NS.RegisterNamedMob(157308, {
     summary = [=[
         Corrupted Sediment is a death elemental located at the Pool of Mixed Monstrosities at the House of Plagues in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340414,
@@ -4839,7 +4737,7 @@ NS.RegisterNamedMob(157308, {
 -- === END: 157308 ===
 
 -- === ENTRY: 162428 ===
--- generated: ed4b1761e8a0
+-- generated: 0e3b43b6d5ad
 NS.RegisterNamedMob(162428, {
     name = "Corpse Tickler",
     subtitle = "Spider",
@@ -4854,7 +4752,6 @@ NS.RegisterNamedMob(162428, {
         { "Status", "Killable" },
     },
     summary = [=[Corpse Ticklers are spider ghosts located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -4868,7 +4765,7 @@ NS.RegisterNamedMob(162428, {
 -- === END: 162428 ===
 
 -- === ENTRY: 165566 ===
--- generated: aea5504618a0
+-- generated: 2e1e3547d87c
 NS.RegisterNamedMob(165566, {
     name = "Deadeye",
     subtitle = "Bloodtusk",
@@ -4882,7 +4779,6 @@ NS.RegisterNamedMob(165566, {
         { "Status", "Killable" },
     },
     summary = [=[Deadeye is a bloodtusk located in the Forgotten Wounds in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332788,
@@ -4905,7 +4801,7 @@ NS.RegisterNamedMob(165566, {
 -- === END: 165566 ===
 
 -- === ENTRY: 162711 ===
--- generated: d9465144c94c
+-- generated: 5cf5ecfa1a2b
 NS.RegisterNamedMob(162711, {
     name = "Deadly Dapperling",
     subtitle = "Fungret",
@@ -4919,7 +4815,6 @@ NS.RegisterNamedMob(162711, {
         { "Status", "Killable" },
     },
     summary = [=[The Deadly Dapperling is a large fungret located at Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340482,
@@ -4946,7 +4841,7 @@ NS.RegisterNamedMob(162711, {
 -- === END: 162711 ===
 
 -- === ENTRY: 174377 ===
--- generated: 8ca1afe46c4a
+-- generated: f7c11ee9c363
 NS.RegisterNamedMob(174377, {
     name = "Cor'lat",
     subtitle = "Lich · House of Rituals",
@@ -4961,7 +4856,6 @@ NS.RegisterNamedMob(174377, {
         { "Status", "Killable" },
     },
     summary = [=[Cor'lat is a lich located in the Grimoirium of the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -5008,7 +4902,7 @@ NS.RegisterNamedMob(174377, {
 -- === END: 174377 ===
 
 -- === ENTRY: 164997 ===
--- generated: ba78a6e819a8
+-- generated: c07ebb789b49
 NS.RegisterNamedMob(164997, {
     name = "Corpse Pincher",
     subtitle = "Larva",
@@ -5022,7 +4916,6 @@ NS.RegisterNamedMob(164997, {
         { "Status", "Killable" },
     },
     summary = [=[Corpse Pinchers are larvae located near the Ornate Bone Shield in the Iron Trench in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -5036,7 +4929,7 @@ NS.RegisterNamedMob(164997, {
 -- === END: 164997 ===
 
 -- === ENTRY: 158053 ===
--- generated: 61a039f4d7b1
+-- generated: 49824f048831
 NS.RegisterNamedMob(158053, {
     name = "Corpselouse Mother",
     subtitle = "Bloodlouse",
@@ -5051,7 +4944,6 @@ NS.RegisterNamedMob(158053, {
         { "Status", "Killable" },
     },
     summary = [=[Corpselouse Mothers are bloodlice located at the Forgotten Wounds in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346305,
@@ -5123,7 +5015,7 @@ NS.RegisterNamedMob(158566, {
 -- === END: 158566 ===
 
 -- === ENTRY: 165072 ===
--- generated: 10f1bef00e9d
+-- generated: a69ebfcb9f43
 NS.RegisterNamedMob(165072, {
     name = "Corporeal Evaluator",
     subtitle = "Maldraxxi necromancer",
@@ -5137,7 +5029,6 @@ NS.RegisterNamedMob(165072, {
         { "Status", "Killable" },
     },
     summary = [=[Corporeal Evaluators are Maldraxxi necromancers found at the Separation Chamber in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -5178,7 +5069,7 @@ NS.RegisterNamedMob(162111, {
 -- === END: 162111 ===
 
 -- === ENTRY: 170890 ===
--- generated: 863b3de170ea
+-- generated: f83b59d6b426
 NS.RegisterNamedMob(170890, {
     name = "Watchmaster Dorum",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -5193,7 +5084,6 @@ NS.RegisterNamedMob(170890, {
         { "Status", "Killable" },
     },
     summary = [=[Watchmaster Dorum is a Maldraxxi gladiator located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -5219,7 +5109,7 @@ NS.RegisterNamedMob(170890, {
 -- === END: 170890 ===
 
 -- === ENTRY: 162400 ===
--- generated: bfea034af533
+-- generated: acd42320622f
 NS.RegisterNamedMob(162400, {
     name = "Echo of the Hero",
     subtitle = "Maldraxxi skeleton",
@@ -5235,7 +5125,6 @@ NS.RegisterNamedMob(162400, {
     summary = [=[
         The Echo of the Hero is a skeleton representing the House of the Chosen who spawns from the Runestone of Chosen at Maldraxxus' Sepulcher of Knowledge during Repeat After Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -5258,7 +5147,7 @@ NS.RegisterNamedMob(162400, {
 -- === END: 162400 ===
 
 -- === ENTRY: 177730 ===
--- generated: 9056d3d93eeb
+-- generated: 0c5ffc6b11a8
 NS.RegisterNamedMob(177730, {
     name = "Drava'ora",
     subtitle = "Lich",
@@ -5272,7 +5161,6 @@ NS.RegisterNamedMob(177730, {
         { "Status", "Killable" },
     },
     summary = [=[Drava'ora is a lich located in the Hall of Ichor of the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -5342,7 +5230,7 @@ NS.RegisterNamedMob(159691, {
 -- === END: 159691 ===
 
 -- === ENTRY: 162669 ===
--- generated: 2644fe5bf947
+-- generated: f39f1235576a
 NS.RegisterNamedMob(162669, {
     name = "Devour'us",
     subtitle = "Devourer",
@@ -5356,7 +5244,6 @@ NS.RegisterNamedMob(162669, {
         { "Status", "Killable" },
     },
     summary = [=[Devour'us is a devourer located in the Sepulcher of Knowledge in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -5416,7 +5303,7 @@ NS.RegisterNamedMob(169433, {
 -- === END: 169433 ===
 
 -- === ENTRY: 162403 ===
--- generated: 94097e3ce6ce
+-- generated: a9606cbd1c11
 NS.RegisterNamedMob(162403, {
     name = "Echo of the Crafter",
     subtitle = "Abomination leftover",
@@ -5432,7 +5319,6 @@ NS.RegisterNamedMob(162403, {
     summary = [=[
         The Echo of the Crafter is an abomination leftover representing the House of Constructs who spawns from the Runestone of Constructs at Maldraxxus' Sepulcher of Knowledge during Repeat After Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -5450,7 +5336,7 @@ NS.RegisterNamedMob(162403, {
 -- === END: 162403 ===
 
 -- === ENTRY: 165584 ===
--- generated: 63fa7f1e8eb6
+-- generated: ed3ae2f85993
 NS.RegisterNamedMob(165584, {
     name = "Defense Protocol",
     subtitle = "Named Creature",
@@ -5459,7 +5345,6 @@ NS.RegisterNamedMob(165584, {
     summary = [=[
         The Defense Protocol is one of the trap mechanisms in the Sepulcher of Knowledge's main tower in Maldraxxus. It consists of energy beams that sweep back and forth across the stairs in the upper levels of the tower, knocking back and damaging any enemies caught in the beams.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322690,
@@ -5473,7 +5358,7 @@ NS.RegisterNamedMob(165584, {
 -- === END: 165584 ===
 
 -- === ENTRY: 166376 ===
--- generated: e35c0f10be81
+-- generated: 1f82412e5d0d
 NS.RegisterNamedMob(166376, {
     name = "Disturbed Alluvium",
     subtitle = "Haunt",
@@ -5489,7 +5374,6 @@ NS.RegisterNamedMob(166376, {
     summary = [=[
         Disturbed Alluvium is a haunt that has a chance to appear while collecting Maldraxxi Bone Marrow in Alluvium Hollow in Maldraxxus during Pie Not?.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346321,
@@ -5503,7 +5387,7 @@ NS.RegisterNamedMob(166376, {
 -- === END: 166376 ===
 
 -- === ENTRY: 162797 ===
--- generated: 63f1bbda4442
+-- generated: 104f4e28f798
 NS.RegisterNamedMob(162797, {
     name = "Deepscar",
     subtitle = "Darkhound",
@@ -5517,7 +5401,6 @@ NS.RegisterNamedMob(162797, {
         { "Status", "Killable" },
     },
     summary = [=[Deepscar is a darkhound located in the wings of the Theater of Pain in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331412,
@@ -5556,7 +5439,7 @@ NS.RegisterNamedMob(162797, {
 -- === END: 162797 ===
 
 -- === ENTRY: 162875 ===
--- generated: 50375d161462
+-- generated: 84f26b361475
 NS.RegisterNamedMob(162875, {
     name = "Devmorta",
     subtitle = "Genesaur",
@@ -5570,7 +5453,6 @@ NS.RegisterNamedMob(162875, {
         { "Status", "Killable" },
     },
     summary = [=[Devmorta is a genesaur located in the Theater of Pain in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338490,
@@ -5618,7 +5500,7 @@ NS.RegisterNamedMob(162875, {
 -- === END: 162875 ===
 
 -- === ENTRY: 165336 ===
--- generated: 3ff0463ee2ed
+-- generated: 08d28c0213dd
 NS.RegisterNamedMob(165336, {
     name = "Decrepit Tauralus",
     subtitle = "Tauralus",
@@ -5631,7 +5513,6 @@ NS.RegisterNamedMob(165336, {
         { "Location", "Maldraxxus" },
     },
     summary = [=[Decrepit Tauralus is a tauralus located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328940,
@@ -5645,7 +5526,7 @@ NS.RegisterNamedMob(165336, {
 -- === END: 165336 ===
 
 -- === ENTRY: 173573 ===
--- generated: 772aee2431e8
+-- generated: 325649fa53be
 NS.RegisterNamedMob(173573, {
     name = "Decrepit Oculus",
     subtitle = "Beholder eye",
@@ -5659,7 +5540,6 @@ NS.RegisterNamedMob(173573, {
         { "Status", "Killable" },
     },
     summary = [=[Decrepit Oculus is a beholder eye located in the Hall of Tomes in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339781,
@@ -5686,7 +5566,7 @@ NS.RegisterNamedMob(173573, {
 -- === END: 173573 ===
 
 -- === ENTRY: 167923 ===
--- generated: c6c35023912f
+-- generated: 48d999ec961c
 NS.RegisterNamedMob(167923, {
     name = "Diseased Remnant",
     subtitle = "slime giant",
@@ -5700,7 +5580,6 @@ NS.RegisterNamedMob(167923, {
         { "Status", "Killable" },
     },
     summary = [=[Diseased Remnants are slime giants located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331270,
@@ -5721,7 +5600,7 @@ NS.RegisterNamedMob(167923, {
 -- === END: 167923 ===
 
 -- === ENTRY: 170456 ===
--- generated: b1d583f839e3
+-- generated: e68df8724f38
 NS.RegisterNamedMob(170456, {
     name = "Diseased Galescreamer",
     subtitle = "Flayedwing",
@@ -5735,7 +5614,6 @@ NS.RegisterNamedMob(170456, {
         { "Status", "Killable" },
     },
     summary = [=[Diseased Galescreamer are flayedwings located at Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319994,
@@ -5758,7 +5636,7 @@ NS.RegisterNamedMob(170456, {
 -- === END: 170456 ===
 
 -- === ENTRY: 162402 ===
--- generated: 9f4949d5f6ee
+-- generated: fdebe1df6a65
 NS.RegisterNamedMob(162402, {
     name = "Echo of the Chemist",
     subtitle = "slime giant",
@@ -5774,7 +5652,6 @@ NS.RegisterNamedMob(162402, {
     summary = [=[
         The Echo of the Chemist is a slime giant representing the House of Plagues who spawns from the Runestone of Plague at Maldraxxus' Sepulcher of Knowledge during Repeat After Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331108,
@@ -5797,7 +5674,7 @@ NS.RegisterNamedMob(162402, {
 -- === END: 162402 ===
 
 -- === ENTRY: 162401 ===
--- generated: b1f4b9fd99ee
+-- generated: 3c78a56555d5
 NS.RegisterNamedMob(162401, {
     name = "Echo of the Magus",
     subtitle = "Wraith",
@@ -5813,7 +5690,6 @@ NS.RegisterNamedMob(162401, {
     summary = [=[
         The Echo of the Magus is a wraith representing the House of Rituals who spawns from the Runestone of Rituals at Maldraxxus' Sepulcher of Knowledge during Repeat After Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331377,
@@ -5831,7 +5707,7 @@ NS.RegisterNamedMob(162401, {
 -- === END: 162401 ===
 
 -- === ENTRY: 162880 ===
--- generated: b0c2f8688984
+-- generated: 1817ef64ce00
 NS.RegisterNamedMob(162880, {
     name = "Mistress Dyrax",
     subtitle = "Shivarra",
@@ -5846,7 +5722,6 @@ NS.RegisterNamedMob(162880, {
         { "Status", "Killable" },
     },
     summary = [=[Mistress Dyrax is a shivarra located in the Theater of Pain in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317284,
@@ -5922,7 +5797,7 @@ NS.RegisterNamedMob(174533, {
 -- === END: 174533 ===
 
 -- === ENTRY: 168148 ===
--- generated: cdcd84b4372d
+-- generated: e627f374a00e
 NS.RegisterNamedMob(168148, {
     name = "Drolkrad",
     subtitle = "Tauralus",
@@ -5938,7 +5813,6 @@ NS.RegisterNamedMob(168148, {
     summary = [=[
         Drolkrad is the tauralus mount of Sabriel the Bonecleaver at the Theater of Pain in Maldraxxus. It will fight alongside her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340375,
@@ -5983,7 +5857,7 @@ NS.RegisterNamedMob(168148, {
 -- === END: 168148 ===
 
 -- === ENTRY: 172556 ===
--- generated: 57b7933b6e64
+-- generated: 39e8dd8dc116
 NS.RegisterNamedMob(172556, {
     name = "Enchanted Oculus",
     subtitle = "Beholder eye · House of Rituals",
@@ -5998,7 +5872,6 @@ NS.RegisterNamedMob(172556, {
         { "Status", "Killable" },
     },
     summary = [=[Enchanted Oculi are beholder eyes located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309748,
@@ -6029,7 +5902,7 @@ NS.RegisterNamedMob(172556, {
 -- === END: 172556 ===
 
 -- === ENTRY: 160912 ===
--- generated: de3cb4644f1f
+-- generated: 526fa9e57e82
 NS.RegisterNamedMob(160912, {
     name = "Engorged Maggot",
     subtitle = "Carrion grub",
@@ -6043,7 +5916,6 @@ NS.RegisterNamedMob(160912, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Maggots are carrion grubs located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346307,
@@ -6057,7 +5929,7 @@ NS.RegisterNamedMob(160912, {
 -- === END: 160912 ===
 
 -- === ENTRY: 177729 ===
--- generated: ddf6185b7aee
+-- generated: 6c0f8a879670
 NS.RegisterNamedMob(177729, {
     name = "Fal'zinge",
     subtitle = "Lich",
@@ -6070,7 +5942,6 @@ NS.RegisterNamedMob(177729, {
         { "Location", "Exoramas, Maldraxxus" },
     },
     summary = [=[Fal'zinge is a lich located on the Exoramas floating above the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -6103,7 +5974,7 @@ NS.RegisterNamedMob(177729, {
 -- === END: 177729 ===
 
 -- === ENTRY: 168581 ===
--- generated: 7128ff535aaa
+-- generated: 9e6d43162ebc
 NS.RegisterNamedMob(168581, {
     name = "Etheric Custodian",
     subtitle = "Named Creature",
@@ -6115,7 +5986,6 @@ NS.RegisterNamedMob(168581, {
         { "Status", "Killable" },
     },
     summary = [=[Etheric Custodians are Maldraxxi necromancers and Maldraxxi skeletons located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -6138,7 +6008,7 @@ NS.RegisterNamedMob(168581, {
 -- === END: 168581 ===
 
 -- === ENTRY: 171419 ===
--- generated: fad5dfaf2795
+-- generated: 7514cc0e56af
 NS.RegisterNamedMob(171419, {
     name = "Eye of Vyraz",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -6153,7 +6023,6 @@ NS.RegisterNamedMob(171419, {
         { "Status", "Killable" },
     },
     summary = [=[Eyes of Vyraz are Maldraxxi gladiators located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319957,
@@ -6194,7 +6063,7 @@ NS.RegisterNamedMob(171419, {
 -- === END: 171419 ===
 
 -- === ENTRY: 168561 ===
--- generated: 2278ba24e111
+-- generated: e91fd86e882d
 NS.RegisterNamedMob(168561, {
     name = "Ephemeral Necromage",
     subtitle = "Maldraxxi skeleton",
@@ -6210,7 +6079,6 @@ NS.RegisterNamedMob(168561, {
     summary = [=[
         An Ephemeral Necromage spawns alongside an Ephemeral Warrior during the creation of the Glowing Runeblade in Maldraxxus during The Blade of the Primus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318773,
@@ -6228,7 +6096,7 @@ NS.RegisterNamedMob(168561, {
 -- === END: 168561 ===
 
 -- === ENTRY: 168616 ===
--- generated: 0f7f5625f392
+-- generated: eff2572af68f
 NS.RegisterNamedMob(168616, {
     name = "Ephemeral Warrior",
     subtitle = "Maldraxxi skeleton",
@@ -6244,7 +6112,6 @@ NS.RegisterNamedMob(168616, {
     summary = [=[
         An Ephemeral Warrior spawns alongside an Ephemeral Necromage during the creation of the Glowing Runeblade in Maldraxxus during The Blade of the Primus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -6262,7 +6129,7 @@ NS.RegisterNamedMob(168616, {
 -- === END: 168616 ===
 
 -- === ENTRY: 162388 ===
--- generated: d43797875b47
+-- generated: 3fce13a287b4
 NS.RegisterNamedMob(162388, {
     name = "Emulsified Soul",
     subtitle = "Ooze",
@@ -6278,7 +6145,6 @@ NS.RegisterNamedMob(162388, {
     summary = [=[
         Emulsified Souls are oozes located in the Etheric Vault in Maldraxxus. They summon Fragmented Essences.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316040,
@@ -6294,7 +6160,7 @@ NS.RegisterNamedMob(162388, {
 -- === END: 162388 ===
 
 -- === ENTRY: 163415 ===
--- generated: 90036007c6fa
+-- generated: 2a56dc174fb8
 NS.RegisterNamedMob(163415, {
     name = "Enraged Glutton",
     subtitle = "Devourer",
@@ -6309,7 +6175,6 @@ NS.RegisterNamedMob(163415, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Gluttons are devourers located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -6341,7 +6206,7 @@ NS.RegisterNamedMob(163415, {
 -- === END: 163415 ===
 
 -- === ENTRY: 173608 ===
--- generated: 898badc7066b
+-- generated: 3aa8ca4c9e00
 NS.RegisterNamedMob(173608, {
     name = "Elusive Veilwing",
     subtitle = "Veilwing",
@@ -6357,7 +6222,6 @@ NS.RegisterNamedMob(173608, {
     summary = [=[
         The Elusive Veilwing is a veilwing located in the cliffs just northeast of the Hall of Tomes in Maldraxxus' House of Rituals. It is surrounded by dead Animated Drudges. It escaped from the Reagentry when one of the sorcerers proved incapable of restraining it, and broke several blightray cages in the process of rampaging. The veilwing's path from the Reagentry can be seen by the tracks it left behind throughout the house.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340469,
@@ -6401,7 +6265,7 @@ NS.RegisterNamedMob(168336, {
 -- === END: 168336 ===
 
 -- === ENTRY: 173582 ===
--- generated: 6a1bb18eca98
+-- generated: 7dbb12b94cc3
 NS.RegisterNamedMob(173582, {
     name = "Escaped Blightray",
     subtitle = "Necroray",
@@ -6416,7 +6280,6 @@ NS.RegisterNamedMob(173582, {
     summary = [=[
         Escaped Blightrays are necrorays flying around the Reagentry in Maldraxxus. They escaped from their cages when the Elusive Veilwing rampaged through the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332500,
@@ -6434,7 +6297,7 @@ NS.RegisterNamedMob(173582, {
 -- === END: 173582 ===
 
 -- === ENTRY: 160916 ===
--- generated: 441d260e2d1b
+-- generated: 9c6dfa9cd4c7
 NS.RegisterNamedMob(160916, {
     name = "Feeding Maggot",
     subtitle = "Larva",
@@ -6448,7 +6311,6 @@ NS.RegisterNamedMob(160916, {
         { "Status", "Killable" },
     },
     summary = [=[Feeding Maggots are larvae located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346307,
@@ -6462,7 +6324,7 @@ NS.RegisterNamedMob(160916, {
 -- === END: 160916 ===
 
 -- === ENTRY: 162399 ===
--- generated: 66eece75d8dc
+-- generated: 84b49112baff
 NS.RegisterNamedMob(162399, {
     name = "Echo of the Spy",
     subtitle = "Spider",
@@ -6478,7 +6340,6 @@ NS.RegisterNamedMob(162399, {
     summary = [=[
         The Echo of the Spy is a spider representing the House of Eyes who spawns from the Runestone of Eyes at Maldraxxus' Sepulcher of Knowledge during Repeat After Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330595,
@@ -6501,7 +6362,7 @@ NS.RegisterNamedMob(162399, {
 -- === END: 162399 ===
 
 -- === ENTRY: 174118 ===
--- generated: 1831538d2c30
+-- generated: c7add85eab56
 NS.RegisterNamedMob(174118, {
     name = "Engorged Bonegnawer",
     subtitle = "Bloodlouse",
@@ -6515,7 +6376,6 @@ NS.RegisterNamedMob(174118, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Bonegnawers are bloodlice located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346305,
@@ -6539,7 +6399,7 @@ NS.RegisterNamedMob(174118, {
 -- === END: 174118 ===
 
 -- === ENTRY: 166425 ===
--- generated: feac5e928692
+-- generated: 78f9045cbfae
 NS.RegisterNamedMob(166425, {
     name = "Empowered Warflesh",
     subtitle = "Maldraxxi abomination",
@@ -6555,7 +6415,6 @@ NS.RegisterNamedMob(166425, {
     summary = [=[
         Empowered Warfleshes are Maldraxxi abominations found at the Stitchyard in Maldraxxus during Charging The Blade (Kyrian) and Charging The Blade (Necrolord).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -6595,7 +6454,7 @@ NS.RegisterNamedMob(166425, {
 -- === END: 166425 ===
 
 -- === ENTRY: 157127 ===
--- generated: a5e42a4d88e4
+-- generated: 1a75cc221594
 NS.RegisterNamedMob(157127, {
     name = "Enraged Animate",
     subtitle = "Maldraxxi skeleton",
@@ -6611,7 +6470,6 @@ NS.RegisterNamedMob(157127, {
     summary = [=[
         Enraged Animates are Maldraxxi skeletons that have a chance to spawn when using the Ani-Matter Orb on Bone Remains at the Ossein Foundry in Maldraxxus during Ani-Matter Animator.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306373,
@@ -6633,7 +6491,7 @@ NS.RegisterNamedMob(157127, {
 -- === END: 157127 ===
 
 -- === ENTRY: 169574 ===
--- generated: c0eb4e3debf9
+-- generated: 8bb8677fff51
 NS.RegisterNamedMob(169574, {
     name = "Fastbind Stitcher",
     subtitle = "Maldraxxi necromancer",
@@ -6647,7 +6505,6 @@ NS.RegisterNamedMob(169574, {
         { "Status", "Killable" },
     },
     summary = [=[Fastbind Stitchers are Maldraxxi necromancers found at the House of Constructs in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318319,
@@ -6670,7 +6527,7 @@ NS.RegisterNamedMob(169574, {
 -- === END: 169574 ===
 
 -- === ENTRY: 172606 ===
--- generated: 3203447f646c
+-- generated: 3a5a9a663e6b
 NS.RegisterNamedMob(172606, {
     name = "Fatal Coalescence",
     subtitle = "Death elemental",
@@ -6684,7 +6541,6 @@ NS.RegisterNamedMob(172606, {
         { "Status", "Killable" },
     },
     summary = [=[Fatal Coalescences are death elementals found at the Sorcerous Steps in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330574,
@@ -6702,7 +6558,7 @@ NS.RegisterNamedMob(172606, {
 -- === END: 172606 ===
 
 -- === ENTRY: 162426 ===
--- generated: e40135fe27ef
+-- generated: 12d2b768e06e
 NS.RegisterNamedMob(162426, {
     name = "Failed Construct",
     subtitle = "Plague eruptor",
@@ -6716,7 +6572,6 @@ NS.RegisterNamedMob(162426, {
         { "Status", "Killable" },
     },
     summary = [=[The Failed Construct is a plague eruptor found at the Etheric Vault in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319843,
@@ -6730,7 +6585,7 @@ NS.RegisterNamedMob(162426, {
 -- === END: 162426 ===
 
 -- === ENTRY: 176917 ===
--- generated: 02ec41b11663
+-- generated: ced5c2e0f547
 NS.RegisterNamedMob(176917, {
     name = "Frisson",
     subtitle = "Maldraxxi gladiator",
@@ -6744,7 +6599,6 @@ NS.RegisterNamedMob(176917, {
         { "Status", "Killable" },
     },
     summary = [=[Frisson is a Maldraxxi gladiator located on a tower in the Theater of Pain in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -6779,7 +6633,7 @@ NS.RegisterNamedMob(176917, {
 -- === END: 176917 ===
 
 -- === ENTRY: fleshsewn_scavenger ===
--- generated: 27ff98e7b6c1
+-- generated: 1c28cac6c115
 NS.RegisterNamedMob("fleshsewn_scavenger", {
     name = "Fleshsewn Scavenger",
     subtitle = "Abomination leftover",
@@ -6793,7 +6647,6 @@ NS.RegisterNamedMob("fleshsewn_scavenger", {
         { "Status", "Killable" },
     },
     summary = [=[Fleshsewn Scavengers are abomination leftovers located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318172,
@@ -6844,7 +6697,7 @@ NS.RegisterNamedMob("fleshsewn_scavenger", {
 -- === END: fleshsewn_scavenger ===
 
 -- === ENTRY: 170892 ===
--- generated: c7e51fe07913
+-- generated: e856957aef97
 NS.RegisterNamedMob(170892, {
     name = "Flayedwing Trainer",
     subtitle = "Maldraxxi skeleton · House of the Chosen",
@@ -6861,7 +6714,6 @@ NS.RegisterNamedMob(170892, {
     summary = [=[
         Flayedwing Trainers are Maldraxxi skeletons located at the House of the Chosen in Maldraxxus. Together with Flayedwing Handlers they are managing the flayedwings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -6883,7 +6735,7 @@ NS.RegisterNamedMob(170892, {
 -- === END: 170892 ===
 
 -- === ENTRY: 161890 ===
--- generated: 60378472c871
+-- generated: 57057fedfc85
 NS.RegisterNamedMob(161890, {
     name = "Fleshscarred Scavenger",
     subtitle = "Maldraxxi abomination",
@@ -6898,7 +6750,6 @@ NS.RegisterNamedMob(161890, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshscarred Scavengers are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320028,
@@ -6924,7 +6775,7 @@ NS.RegisterNamedMob(161890, {
 -- === END: 161890 ===
 
 -- === ENTRY: 164711 ===
--- generated: df5bbd79664f
+-- generated: eb594c5faeeb
 NS.RegisterNamedMob(164711, {
     name = "Frightened Fungret",
     subtitle = "Fungret",
@@ -6939,7 +6790,6 @@ NS.RegisterNamedMob(164711, {
         { "Status", "Alive / Killable" },
     },
     summary = [=[Frightened Fungrets are fungrets located at Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346346,
@@ -6953,7 +6803,7 @@ NS.RegisterNamedMob(164711, {
 -- === END: 164711 ===
 
 -- === ENTRY: 169992 ===
--- generated: f5848645c4eb
+-- generated: 24674f94405e
 NS.RegisterNamedMob(169992, {
     name = "Flawed Rancor",
     subtitle = "Ooze",
@@ -6967,7 +6817,6 @@ NS.RegisterNamedMob(169992, {
         { "Status", "Killable" },
     },
     summary = [=[Flawed Rancors are oozelings located at Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331479,
@@ -7020,7 +6869,7 @@ NS.RegisterNamedMob(162391, {
 -- === END: 162391 ===
 
 -- === ENTRY: 164879 ===
--- generated: 90c0f51e7ec7
+-- generated: 748b3d4c6035
 NS.RegisterNamedMob(164879, {
     name = "Flayedwing Handler",
     subtitle = "Maldraxxi necromancer",
@@ -7036,7 +6885,6 @@ NS.RegisterNamedMob(164879, {
     summary = [=[
         Flayedwing Handlers are Maldraxxi necromancers located at the House of the Chosen in Maldraxxus. Together with Flayedwing Trainers they are managing the flayedwings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321399,
@@ -7059,7 +6907,7 @@ NS.RegisterNamedMob(164879, {
 -- === END: 164879 ===
 
 -- === ENTRY: 158387 ===
--- generated: 7c78922854d5
+-- generated: c1c199a28a85
 NS.RegisterNamedMob(158387, {
     name = "Fetid Hornet",
     subtitle = "Wasp",
@@ -7073,7 +6921,6 @@ NS.RegisterNamedMob(158387, {
         { "Status", "Killable" },
     },
     summary = [=[Fetid Hornets are wasps located in the Forgotten Wounds in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340649,
@@ -7087,7 +6934,7 @@ NS.RegisterNamedMob(158387, {
 -- === END: 158387 ===
 
 -- === ENTRY: 170956 ===
--- generated: c0a41307e94b
+-- generated: a9f5c9158c60
 NS.RegisterNamedMob(170956, {
     name = "Flame Keeper",
     subtitle = "Maldraxxi skeleton",
@@ -7100,7 +6947,6 @@ NS.RegisterNamedMob(170956, {
         { "Location", "House of the Chosen, Maldraxxus" },
     },
     summary = [=[Flame Keepers are Maldraxxi skeletons located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -7119,7 +6965,7 @@ NS.RegisterNamedMob(170956, {
 -- === END: 170956 ===
 
 -- === ENTRY: 161399 ===
--- generated: d0d54a1f5e7b
+-- generated: 5da7e8e6cfe7
 NS.RegisterNamedMob(161399, {
     name = "Fleshsewn Brawler",
     subtitle = "Abomination leftover",
@@ -7132,7 +6978,6 @@ NS.RegisterNamedMob(161399, {
         { "Location", "Bleak Redoubt, Maldraxxus" },
     },
     summary = [=[Fleshsewn Brawlers are abomination leftovers located in Bleak Redoubt in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -7171,7 +7016,7 @@ NS.RegisterNamedMob(161399, {
 -- === END: 161399 ===
 
 -- === ENTRY: 171245 ===
--- generated: ed8a4eb2966e
+-- generated: 476a337a504c
 NS.RegisterNamedMob(171245, {
     name = "Feral Helhound",
     subtitle = "Helhound",
@@ -7185,7 +7030,6 @@ NS.RegisterNamedMob(171245, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Helhounds are helhounds located east of the Theater of Pain in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333931,
@@ -7199,7 +7043,7 @@ NS.RegisterNamedMob(171245, {
 -- === END: 171245 ===
 
 -- === ENTRY: 172797 ===
--- generated: 6b17c5df77b9
+-- generated: d9568ef1ee59
 NS.RegisterNamedMob(172797, {
     name = "Feral Lasher (Maldraxxus)",
     subtitle = "Lasher",
@@ -7215,7 +7059,6 @@ NS.RegisterNamedMob(172797, {
     summary = [=[
         Feral Lashers are lashers summoned by Devmorta at the Theater of Pain in Maldraxxus. They start off as unattackable sproutlings. If these are not trampled quickly enough, they will grow into these lashers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173563,
@@ -7229,7 +7072,7 @@ NS.RegisterNamedMob(172797, {
 -- === END: 172797 ===
 
 -- === ENTRY: 173046 ===
--- generated: 130fd232990c
+-- generated: d2a5d1a028e5
 NS.RegisterNamedMob(173046, {
     name = "Ferocious Nestkeeper",
     subtitle = "Flayedwing",
@@ -7245,7 +7088,6 @@ NS.RegisterNamedMob(173046, {
     summary = [=[
         Ferocious Nestkeepers are flayedwings found at the Bony Spindles in Maldraxxus during Drawing Out the Poison.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319994,
@@ -7263,7 +7105,7 @@ NS.RegisterNamedMob(173046, {
 -- === END: 173046 ===
 
 -- === ENTRY: 173045 ===
--- generated: e0c5cd02287d
+-- generated: c8d962eb07d3
 NS.RegisterNamedMob(173045, {
     name = "Flayedwing Matriarch",
     subtitle = "Flayedwing",
@@ -7279,7 +7121,6 @@ NS.RegisterNamedMob(173045, {
     summary = [=[
         The Flayedwing Matriarch is a flayedwing found guarding the Golden Egg at the Bony Spindles in Maldraxxus during Drawing Out the Poison.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319831,
@@ -7314,7 +7155,7 @@ NS.RegisterNamedMob(173045, {
 -- === END: 173045 ===
 
 -- === ENTRY: 169701 ===
--- generated: 2e78ed661d2b
+-- generated: 9cfb61310778
 NS.RegisterNamedMob(169701, {
     name = "Fleshfeaster Handler",
     subtitle = "Maldraxxi skeleton",
@@ -7330,7 +7171,6 @@ NS.RegisterNamedMob(169701, {
     summary = [=[
         Fleshfeaster Handlers are Maldraxxi skeletons found along with Sutured Fleshfeasters at the Stitchyard in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -7371,7 +7211,7 @@ NS.RegisterNamedMob(164715, {
 -- === END: 164715 ===
 
 -- === ENTRY: 161695 ===
--- generated: e4f42eccbbc0
+-- generated: 6e5ece2265f7
 NS.RegisterNamedMob(161695, {
     name = "Maeddrin Fol",
     subtitle = "Maldraxxi gladiator",
@@ -7385,7 +7225,6 @@ NS.RegisterNamedMob(161695, {
         { "Status", "Killable" },
     },
     summary = [=[Maeddrin Fol is a Maldraxxi gladiator found at the Blackhound Outpost in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -7416,7 +7255,7 @@ NS.RegisterNamedMob(161695, {
 -- === END: 161695 ===
 
 -- === ENTRY: 157307 ===
--- generated: f57061de4772
+-- generated: aadb7fca25a3
 NS.RegisterNamedMob(157307, {
     name = "Gelloh",
     subtitle = "Ooze",
@@ -7430,7 +7269,6 @@ NS.RegisterNamedMob(157307, {
         { "Status", "Killable" },
     },
     summary = [=[Gelloh is an ooze located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331270,
@@ -7487,7 +7325,7 @@ NS.RegisterNamedMob(165128, {
 -- === END: 165128 ===
 
 -- === ENTRY: 157037 ===
--- generated: 38dfa276875c
+-- generated: 8dd9491dd174
 NS.RegisterNamedMob(157037, {
     name = "Grabber Ga'shock",
     subtitle = "Maldraxxi abomination",
@@ -7501,7 +7339,6 @@ NS.RegisterNamedMob(157037, {
         { "Status", "Killable" },
     },
     summary = [=[Grabber Ga'shock is an abomination located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319889,
@@ -7533,7 +7370,7 @@ NS.RegisterNamedMob(157037, {
 -- === END: 157037 ===
 
 -- === ENTRY: 162741 ===
--- generated: f6975d6c9a96
+-- generated: 723eaedadb37
 NS.RegisterNamedMob(162741, {
     name = "Gieger",
     subtitle = "Maldraxxi abomination",
@@ -7550,7 +7387,6 @@ NS.RegisterNamedMob(162741, {
 
         To fight Gieger, you must be a member of the Necrolord Covenant and direct the Anima Conductor to the House of Constructs. Once it's active, you can pull the Final Thread attached to Gieger to awaken the abomination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340567,
@@ -7574,7 +7410,7 @@ NS.RegisterNamedMob(162741, {
 -- === END: 162741 ===
 
 -- === ENTRY: 172630 ===
--- generated: 1d5d494f989e
+-- generated: b5a235f68035
 NS.RegisterNamedMob(172630, {
     name = "Gogan The Breacher",
     subtitle = "Maldraxxi abomination",
@@ -7588,7 +7424,6 @@ NS.RegisterNamedMob(172630, {
         { "Status", "Killable" },
     },
     summary = [=[Gogan The Breacher is an abomination located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -7619,7 +7454,7 @@ NS.RegisterNamedMob(172630, {
 -- === END: 172630 ===
 
 -- === ENTRY: 168562 ===
--- generated: c3ee4d4d9f93
+-- generated: f4e80d36119f
 NS.RegisterNamedMob(168562, {
     name = "Guardian of the Blade",
     subtitle = "Wraith",
@@ -7635,7 +7470,6 @@ NS.RegisterNamedMob(168562, {
     summary = [=[
         The Guardian of the Blade is a wraith that spawns during the creation of the Glowing Runeblade in Maldraxxus during The Blade of the Primus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333011,
@@ -7663,7 +7497,7 @@ NS.RegisterNamedMob(168562, {
 -- === END: 168562 ===
 
 -- === ENTRY: 171383 ===
--- generated: 0c761f54b631
+-- generated: 502d1330ee07
 NS.RegisterNamedMob(171383, {
     name = "Furious Alphahoof",
     subtitle = "Tauralus",
@@ -7677,7 +7511,6 @@ NS.RegisterNamedMob(171383, {
         { "Status", "Killable" },
     },
     summary = [=[Furious Alphahooves are tauraluses located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328940,
@@ -7696,7 +7529,7 @@ NS.RegisterNamedMob(171383, {
 -- === END: 171383 ===
 
 -- === ENTRY: 172074 ===
--- generated: 9daac8d6084f
+-- generated: 3ab2ed584ac8
 NS.RegisterNamedMob(172074, {
     name = "Gurg",
     subtitle = "Devourer",
@@ -7710,7 +7543,6 @@ NS.RegisterNamedMob(172074, {
         { "Status", "Killable" },
     },
     summary = [=[Gurg is a devourer located in the Sepulcher of Knowledge in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -7757,7 +7589,7 @@ NS.RegisterNamedMob(170843, {
 -- === END: 170843 ===
 
 -- === ENTRY: 168216 ===
--- generated: 655a96f6fe71
+-- generated: 0f85ea4d7d16
 NS.RegisterNamedMob(168216, {
     name = "Galescreamer Elder",
     subtitle = "Flayedwing",
@@ -7771,7 +7603,6 @@ NS.RegisterNamedMob(168216, {
         { "Status", "Killable" },
     },
     summary = [=[Galescreamer Elders are flayedwings located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319831,
@@ -7807,7 +7638,7 @@ NS.RegisterNamedMob(168216, {
 -- === END: 168216 ===
 
 -- === ENTRY: 175265 ===
--- generated: 756fe277683e
+-- generated: 994acb777e2f
 NS.RegisterNamedMob(175265, {
     name = "Grimsoul",
     subtitle = "Darkhound",
@@ -7821,7 +7652,6 @@ NS.RegisterNamedMob(175265, {
         { "Status", "Killable" },
     },
     summary = [=[Grimsoul is a darkhound located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331412,
@@ -7835,7 +7665,7 @@ NS.RegisterNamedMob(175265, {
 -- === END: 175265 ===
 
 -- === ENTRY: 161566 ===
--- generated: 8c2b5e7e2937
+-- generated: 9f52131a5d3e
 NS.RegisterNamedMob(161566, {
     name = "Giant Marrowgrub",
     subtitle = "Carrion grub",
@@ -7851,7 +7681,6 @@ NS.RegisterNamedMob(161566, {
     summary = [=[
         Giant Marrowgrubs are carrion grubs that spawn after Dog Bone eats a group of Marrowgrub Nibblers in the Theater of Pain in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -7869,7 +7698,7 @@ NS.RegisterNamedMob(161566, {
 -- === END: 161566 ===
 
 -- === ENTRY: 166358 ===
--- generated: 24a1ebfa11ff
+-- generated: 47b43c192244
 NS.RegisterNamedMob(166358, {
     name = "Green Slime",
     subtitle = "Ooze",
@@ -7884,7 +7713,6 @@ NS.RegisterNamedMob(166358, {
         { "Status", "Killable" },
     },
     summary = [=[Green Slimes are oozes located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331069,
@@ -7947,7 +7775,7 @@ NS.RegisterNamedMob(162259, {
 -- === END: 162259 ===
 
 -- === ENTRY: 165663 ===
--- generated: d88bfd4ac6e7
+-- generated: d86fbfd73abe
 NS.RegisterNamedMob(165663, {
     name = "Genghis",
     subtitle = "Maldraxxi abomination",
@@ -7962,7 +7790,6 @@ NS.RegisterNamedMob(165663, {
         { "Status", "Killable" },
     },
     summary = [=[Genghis is an abomination located in the Stitchyard in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345755,
@@ -8015,7 +7842,7 @@ NS.RegisterNamedMob(169575, {
 -- === END: 169575 ===
 
 -- === ENTRY: 162588 ===
--- generated: d3e26ac134b9
+-- generated: b5274b60fb1f
 NS.RegisterNamedMob(162588, {
     name = "Gristlebeak",
     subtitle = "Flayedwing",
@@ -8031,7 +7858,6 @@ NS.RegisterNamedMob(162588, {
     summary = [=[
         Gristlebeak is a flayedwing located in Maldraxxus. It comes down after a series of Unusual Eggs and Gristled Hatchlings are killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319994,
@@ -8074,7 +7900,7 @@ NS.RegisterNamedMob(162588, {
 -- === END: 162588 ===
 
 -- === ENTRY: 171814 ===
--- generated: 60eb6fc48ddb
+-- generated: 75f1c10aec6d
 NS.RegisterNamedMob(171814, {
     name = "Gorgantus the Gutter",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -8091,7 +7917,6 @@ NS.RegisterNamedMob(171814, {
     summary = [=[
         Gorgantus the Gutter is an abomination overseeing a group of Bonefused Haulers scavenging the interior of Nurakkir in Maldraxxus. Necrolord Maw Walkers and their allies kill her in order to take control of Nurakkir, but all of the gutter's defeats are impermanent since the scavengers continuously salvage her body and simply send her back into Nurakkir again.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -8134,7 +7959,7 @@ NS.RegisterNamedMob(171814, {
 -- === END: 171814 ===
 
 -- === ENTRY: 181211 ===
--- generated: 9b91b2bc322f
+-- generated: f2fd362f0223
 NS.RegisterNamedMob(181211, {
     name = "Infected Corpsefly",
     subtitle = "Corpsefly",
@@ -8149,7 +7974,6 @@ NS.RegisterNamedMob(181211, {
     summary = [=[
         Infected Corpseflies are corpseflies flying around the northeastern portion of the House of Plagues in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258222,
@@ -8163,7 +7987,7 @@ NS.RegisterNamedMob(181211, {
 -- === END: 181211 ===
 
 -- === ENTRY: 162640 ===
--- generated: 9620e1872621
+-- generated: 9e8edded297f
 NS.RegisterNamedMob(162640, {
     name = "Hivax",
     subtitle = "Spider",
@@ -8177,7 +8001,6 @@ NS.RegisterNamedMob(162640, {
         { "Status", "Killable" },
     },
     summary = [=[Hivax is a spider located in the southeastern corner of Maldraxxus, along with Boneweave Ambushers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328772,
@@ -8211,7 +8034,7 @@ NS.RegisterNamedMob(162640, {
 -- === END: 162640 ===
 
 -- === ENTRY: 166658 ===
--- generated: 37096fa37642
+-- generated: 9c6c0ad40b96
 NS.RegisterNamedMob(166658, {
     name = "Champion Gutrend",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -8228,7 +8051,6 @@ NS.RegisterNamedMob(166658, {
     summary = [=[
         Champion Gutrend is an abomination located in the Theater of Pain in Maldraxxus during the initial phase of the Maldraxxus storyline. Much like Champion Rin'mar, Gutrend is a former arena champion seeking to recapture their past glory.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345755,
@@ -8260,7 +8082,7 @@ NS.RegisterNamedMob(166658, {
 -- === END: 166658 ===
 
 -- === ENTRY: 170562 ===
--- generated: 29268a03599c
+-- generated: 69cf97189a0a
 NS.RegisterNamedMob(170562, {
     name = "Forgemaster Ingo",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -8275,7 +8097,6 @@ NS.RegisterNamedMob(170562, {
         { "Status", "Killable" },
     },
     summary = [=[Forgemaster Ingo is a Maldraxxi gladiator located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -8333,7 +8154,7 @@ NS.RegisterNamedMob("inert_butcher", {
 -- === END: inert_butcher ===
 
 -- === ENTRY: 161881 ===
--- generated: b1140bdddc9d
+-- generated: 70fb2a8b6a95
 NS.RegisterNamedMob(161881, {
     name = "Injured Steelspine",
     subtitle = "Maldraxxi abomination",
@@ -8346,7 +8167,6 @@ NS.RegisterNamedMob(161881, {
         { "Location", "Bleak Redoubt, Maldraxxus" },
     },
     summary = [=[Injured Steelspines are abominations located at the Bleak Redoubt in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319843,
@@ -8367,7 +8187,7 @@ NS.RegisterNamedMob(161881, {
 -- === END: 161881 ===
 
 -- === ENTRY: 165998 ===
--- generated: 4a15dda2555d
+-- generated: d674ec99590c
 NS.RegisterNamedMob(165998, {
     name = "Captain Hawken",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -8382,7 +8202,6 @@ NS.RegisterNamedMob(165998, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Hawken is a Maldraxxi gladiator located in the Unyielding Assembly in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -8418,7 +8237,7 @@ NS.RegisterNamedMob(165998, {
 -- === END: 165998 ===
 
 -- === ENTRY: 159707 ===
--- generated: 779b95e0f200
+-- generated: fb5a4a8e3447
 NS.RegisterNamedMob(159707, {
     name = "Doctor Hivvil",
     subtitle = "Undead · House of Constructs",
@@ -8435,7 +8254,6 @@ NS.RegisterNamedMob(159707, {
     summary = [=[
         Doctor Hivvil is a mad scientist of the House of Constructs located inside a ziggurat in the Separation Chamber in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333531,
@@ -8466,7 +8284,7 @@ NS.RegisterNamedMob(159707, {
 -- === END: 159707 ===
 
 -- === ENTRY: 165337 ===
--- generated: 256fa9a46751
+-- generated: 9ae7b2de22ea
 NS.RegisterNamedMob(165337, {
     name = "Hulking Fleshwarden",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -8481,7 +8299,6 @@ NS.RegisterNamedMob(165337, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Fleshwardens are abominations located in the Hall of Chains in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319935,
@@ -8522,7 +8339,7 @@ NS.RegisterNamedMob(165337, {
 -- === END: 165337 ===
 
 -- === ENTRY: 170845 ===
--- generated: e5f6a8e9c18b
+-- generated: e1758e71895d
 NS.RegisterNamedMob(170845, {
     name = "Hezket",
     subtitle = "Lich",
@@ -8536,7 +8353,6 @@ NS.RegisterNamedMob(170845, {
         { "Status", "Killable" },
     },
     summary = [=[Hezket is a lich located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -8565,7 +8381,7 @@ NS.RegisterNamedMob(170845, {
 -- === END: 170845 ===
 
 -- === ENTRY: 165008 ===
--- generated: fb205cb4d1be
+-- generated: d7846a236eb1
 NS.RegisterNamedMob(165008, {
     name = "Architect Halen",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -8582,7 +8398,6 @@ NS.RegisterNamedMob(165008, {
     summary = [=[
         Architect Halen is a necromancer of the House of Rituals located in southwestern Glutharn's Decay in Maldraxxus. He is one of three architects for Mor'Bitan's ritual on the Rotting Mound and is draining anima from nearby slain creatures via an Imbibing Anima Crystal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332650,
@@ -8612,7 +8427,7 @@ NS.RegisterNamedMob(165008, {
 -- === END: 165008 ===
 
 -- === ENTRY: 167470 ===
--- generated: 4ffda18fbc93
+-- generated: 5b4865b24378
 NS.RegisterNamedMob(167470, {
     name = "Destructor Guttersludge",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -8629,7 +8444,6 @@ NS.RegisterNamedMob(167470, {
     summary = [=[
         Destructor Guttersludge is an abomination who spawns to fight Alexandros Mograine and the player in Maldraxxus' House of Constructs during Pursuit of Justice (Kyrian)/Pursuit of Justice (Necrolord).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320135,
@@ -8650,7 +8464,7 @@ NS.RegisterNamedMob(167470, {
 -- === END: 167470 ===
 
 -- === ENTRY: baron_halis ===
--- generated: e2da96f5ed72
+-- generated: 6d124ef80ef3
 NS.RegisterNamedMob("baron_halis", {
     name = "Baron Halis",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -8669,7 +8483,6 @@ NS.RegisterNamedMob("baron_halis", {
 
         He is defeated by the Maw Walker and their companions when they escape from the House of Constructs using the Soulfused Construct.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320390,
@@ -8748,7 +8561,7 @@ NS.RegisterNamedMob("baron_halis", {
 -- === END: baron_halis ===
 
 -- === ENTRY: 169312 ===
--- generated: 9f6b3b7f507c
+-- generated: 09320562f734
 NS.RegisterNamedMob(169312, {
     name = "Tabulator Hymeris",
     subtitle = "Maldraxxi necromancer · House of Constructs",
@@ -8765,7 +8578,6 @@ NS.RegisterNamedMob(169312, {
     summary = [=[
         Tabulator Hymeris is a necromancer of the House of Constructs located in the Separation Chamber in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333618,
@@ -8810,7 +8622,7 @@ NS.RegisterNamedMob(169312, {
 -- === END: 169312 ===
 
 -- === ENTRY: 164831 ===
--- generated: d11a29d71eda
+-- generated: 7d2ed626b399
 NS.RegisterNamedMob(164831, {
     name = "Captain Harkless",
     subtitle = "Maldraxxi gladiator",
@@ -8824,7 +8636,6 @@ NS.RegisterNamedMob(164831, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Harkless is a Maldraxxi gladiator located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -8855,7 +8666,7 @@ NS.RegisterNamedMob(164831, {
 -- === END: 164831 ===
 
 -- === ENTRY: 174385 ===
--- generated: 96c5277a3d86
+-- generated: bed2feaf6b46
 NS.RegisterNamedMob(174385, {
     name = "Irenash",
     subtitle = "Lich",
@@ -8869,7 +8680,6 @@ NS.RegisterNamedMob(174385, {
         { "Status", "Killable" },
     },
     summary = [=[Irenash is a lich located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -8910,7 +8720,7 @@ NS.RegisterNamedMob(174385, {
 -- === END: 174385 ===
 
 -- === ENTRY: 175844 ===
--- generated: 45e70f6fd08f
+-- generated: 6dcd71b1f8aa
 NS.RegisterNamedMob(175844, {
     name = "Invading Leecher",
     subtitle = "Devourer",
@@ -8924,7 +8734,6 @@ NS.RegisterNamedMob(175844, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Leechers are devourers located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -8944,7 +8753,7 @@ NS.RegisterNamedMob(175844, {
 -- === END: 175844 ===
 
 -- === ENTRY: 167948 ===
--- generated: 05e2a0eb3609
+-- generated: e12f4fcccafe
 NS.RegisterNamedMob(167948, {
     name = "Infectious Monstrosity",
     subtitle = "slime giant",
@@ -8958,7 +8767,6 @@ NS.RegisterNamedMob(167948, {
         { "Status", "Killable" },
     },
     summary = [=[Infectious Monstrosities are slime giants located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331270,
@@ -8979,7 +8787,7 @@ NS.RegisterNamedMob(167948, {
 -- === END: 167948 ===
 
 -- === ENTRY: 165644 ===
--- generated: be155d2cae18
+-- generated: d41450e814dc
 NS.RegisterNamedMob(165644, {
     name = "Hannibal (Maldraxxus)",
     subtitle = "Maldraxxi abomination",
@@ -8995,7 +8803,6 @@ NS.RegisterNamedMob(165644, {
     summary = [=[
         Hannibal is a massive Maldraxxi abomination found walking along a short path directly southeast of the House of Constructs in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345755,
@@ -9023,7 +8830,7 @@ NS.RegisterNamedMob(165644, {
 -- === END: 165644 ===
 
 -- === ENTRY: 162675 ===
--- generated: be9635cf95fe
+-- generated: 3c6dd85020c7
 NS.RegisterNamedMob(162675, {
     name = "Scavenger Ijax",
     subtitle = "Abomination leftover",
@@ -9037,7 +8844,6 @@ NS.RegisterNamedMob(162675, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenger Ijax is an abomination leftover found at the Sepulcher of Knowledge in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -9051,7 +8857,7 @@ NS.RegisterNamedMob(162675, {
 -- === END: 162675 ===
 
 -- === ENTRY: 169870 ===
--- generated: 03731cf115e5
+-- generated: da870e87d7b7
 NS.RegisterNamedMob(169870, {
     name = "Khan",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -9066,7 +8872,6 @@ NS.RegisterNamedMob(169870, {
         { "Status", "Killable" },
     },
     summary = [=[Khan is an abomination located in the House of Constructs in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -9102,7 +8907,7 @@ NS.RegisterNamedMob(169870, {
 -- === END: 169870 ===
 
 -- === ENTRY: 161016 ===
--- generated: 5222f5a7cabf
+-- generated: 1abda9da8312
 NS.RegisterNamedMob(161016, {
     name = "Lobber Jalrax",
     subtitle = "Maldraxxi abomination",
@@ -9116,7 +8921,6 @@ NS.RegisterNamedMob(161016, {
         { "Status", "Killable" },
     },
     summary = [=[Lobber Jalrax is an abomination located at the Spearhead in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320465,
@@ -9167,7 +8971,7 @@ NS.RegisterNamedMob(161016, {
 -- === END: 161016 ===
 
 -- === ENTRY: 161936 ===
--- generated: 1f640375145f
+-- generated: 437ad6e29140
 NS.RegisterNamedMob(161936, {
     name = "Library Trap",
     subtitle = "Named Creature",
@@ -9176,7 +8980,6 @@ NS.RegisterNamedMob(161936, {
     summary = [=[
         Library Traps are one of the trap mechanisms in the Sepulcher of Knowledge's main tower in Maldraxxus. During Secrets Among the Shelves, they continuously spew out orbs of magic that roll down the stairs of the tower and deal moderate Shadow damage to enemies they hit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315164,
@@ -9190,7 +8993,7 @@ NS.RegisterNamedMob(161936, {
 -- === END: 161936 ===
 
 -- === ENTRY: 160230 ===
--- generated: 2f16a677680b
+-- generated: db6b398f98c6
 NS.RegisterNamedMob(160230, {
     name = "Taskmaster Joyless",
     subtitle = "Maldraxxi abomination",
@@ -9204,7 +9007,6 @@ NS.RegisterNamedMob(160230, {
         { "Status", "Killable" },
     },
     summary = [=[Taskmaster Joyless is an abomination located in Akarek's Tears in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -9248,7 +9050,7 @@ NS.RegisterNamedMob(160230, {
 -- === END: 160230 ===
 
 -- === ENTRY: 161613 ===
--- generated: 2429592ac23b
+-- generated: 5d8839aaf637
 NS.RegisterNamedMob(161613, {
     name = "Korrim the Cunning",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -9265,7 +9067,6 @@ NS.RegisterNamedMob(161613, {
     summary = [=[
         Korrim the Cunning is a necromancer of the House of Rituals located in the northeastern Blighted Scar in Maldraxxus, kneeling before an altar with a dead Slime Giant and the banner of the House of Constructs. He was sent to the House of Plagues by Margrave Sin'dane and assisted in some of their most volatile creations, but Plague Deviser Marileth also noticed him skulking around for their most sensitive experiments shortly before the catastrophe that destroyed most of the house.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334200,
@@ -9293,7 +9094,7 @@ NS.RegisterNamedMob(161613, {
 -- === END: 161613 ===
 
 -- === ENTRY: 163199 ===
--- generated: c5d84f419334
+-- generated: 9ec8a9b0ed1a
 NS.RegisterNamedMob(163199, {
     name = "Lich (The Third Fall of Kel'Thuzad)",
     subtitle = "Lich · House of Rituals",
@@ -9313,7 +9114,6 @@ NS.RegisterNamedMob(163199, {
 
         In the quest's second stage, two named liches can be seen overseeing the battle at the house's southern entrance from behind a barricade atop a flight of stairs. Two more guard the stairs leading up to Baroness Ninadar. Later, three named liches can be seen assisting Kel'Thuzad in his ritual at the Prime Arcanum, with two more protecting the Shield Stabilization Crystals powering the barrier around the ritual and many more scattered around the Arcanum and the neighboring Reagentry areas. The player has to kill the two crystal guardians for the quest's fifth stage. When Kel'Thuzad finishes his ritual, the three liches assisting him sacrifice themselves to open a portal for the Maw Infernous.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Freezing Blast",
@@ -9336,7 +9136,7 @@ NS.RegisterNamedMob(163199, {
 -- === END: 163199 ===
 
 -- === ENTRY: 162175 ===
--- generated: 990f868e2d2b
+-- generated: c7e1130c41d7
 NS.RegisterNamedMob(162175, {
     name = "Faldo Iscar",
     subtitle = "Lich · House of Constructs",
@@ -9353,7 +9153,6 @@ NS.RegisterNamedMob(162175, {
     summary = [=[
         Faldo Iscar is a lich of the House of Constructs located inside the Amputory in Maldraxxus. He is a collector of unusual skins, including that of Emeni's construct body, which he keeps in the Faldo's Keepsakes chest next to him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321216,
@@ -9399,7 +9198,7 @@ NS.RegisterNamedMob(162175, {
 -- === END: 162175 ===
 
 -- === ENTRY: 161396 ===
--- generated: af78c3914ed7
+-- generated: 77575479c712
 NS.RegisterNamedMob(161396, {
     name = "Tyrannizer Leprutis",
     subtitle = "Lich",
@@ -9413,7 +9212,6 @@ NS.RegisterNamedMob(161396, {
         { "Status", "Killable" },
     },
     summary = [=[Tyrannizer Leprutis is a lich located in the Bleak Redoubt in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330569,
@@ -9445,7 +9243,7 @@ NS.RegisterNamedMob(161396, {
 -- === END: 161396 ===
 
 -- === ENTRY: 162180 ===
--- generated: 308040548a6f
+-- generated: 6265f43dbd74
 NS.RegisterNamedMob(162180, {
     name = "Thread Mistress Leeda",
     subtitle = "Aranakk · House of Constructs",
@@ -9460,7 +9258,6 @@ NS.RegisterNamedMob(162180, {
         { "Status", "Killable" },
     },
     summary = [=[Thread Mistress Leeda is an aranakk located in the Thread House in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328770,
@@ -9500,7 +9297,7 @@ NS.RegisterNamedMob(162180, {
 -- === END: 162180 ===
 
 -- === ENTRY: 163777 ===
--- generated: 1503fd07a9e5
+-- generated: 9ca2310b5155
 NS.RegisterNamedMob(163777, {
     name = "Isengrimm",
     subtitle = "Maldraxxi gladiator",
@@ -9514,7 +9311,6 @@ NS.RegisterNamedMob(163777, {
         { "Status", "Killable" },
     },
     summary = [=[Isengrimm is a Maldraxxi gladiator located in the Burning Thicket in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -9537,7 +9333,7 @@ NS.RegisterNamedMob(163777, {
 -- === END: 163777 ===
 
 -- === ENTRY: 172838 ===
--- generated: 738dbaddebf3
+-- generated: dd8f91b2bc2f
 NS.RegisterNamedMob(172838, {
     name = "Lar'eye",
     subtitle = "Lich",
@@ -9551,7 +9347,6 @@ NS.RegisterNamedMob(172838, {
         { "Status", "Killable" },
     },
     summary = [=[Lar'eye is a lich located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -9587,7 +9382,7 @@ NS.RegisterNamedMob(172838, {
 -- === END: 172838 ===
 
 -- === ENTRY: 164905 ===
--- generated: ede979e33e84
+-- generated: a34513bb81b6
 NS.RegisterNamedMob(164905, {
     name = "Captain Kaldrage",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -9601,7 +9396,6 @@ NS.RegisterNamedMob(164905, {
         { "Location", "Ragebringer Terrace, Maldraxxus" },
     },
     summary = [=[Captain Kaldrage is a gladiator located in the Ragebringer Terrace in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -9644,7 +9438,7 @@ NS.RegisterNamedMob(164905, {
 -- === END: 164905 ===
 
 -- === ENTRY: 159105 ===
--- generated: a13d86e597d2
+-- generated: 95292fc12dcc
 NS.RegisterNamedMob(159105, {
     name = "Collector Kash",
     subtitle = "Maldraxxi abomination",
@@ -9658,7 +9452,6 @@ NS.RegisterNamedMob(159105, {
         { "Status", "Killable" },
     },
     summary = [=[Collector Kash is an abomination located in Akarek's Tears in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -9709,7 +9502,7 @@ NS.RegisterNamedMob(159105, {
 -- === END: 159105 ===
 
 -- === ENTRY: 172590 ===
--- generated: d910ca661292
+-- generated: 0088f5edcff1
 NS.RegisterNamedMob(172590, {
     name = "Lichsworn Champion",
     subtitle = "Maldraxxi skeleton · Lichsworn",
@@ -9724,7 +9517,6 @@ NS.RegisterNamedMob(172590, {
         { "Status", "Killable" },
     },
     summary = [=[Lichsworn Champions are Maldraxxi skeletons located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322411,
@@ -9789,7 +9581,7 @@ NS.RegisterNamedMob(160702, {
 -- === END: 160702 ===
 
 -- === ENTRY: 166741 ===
--- generated: 91f8b30949d5
+-- generated: 3bffa4bcb922
 NS.RegisterNamedMob(166741, {
     name = "Karaage",
     subtitle = "Maldraxxi skeleton",
@@ -9805,7 +9597,6 @@ NS.RegisterNamedMob(166741, {
     summary = [=[
         Karaage is a Maldraxxi skeleton that gets picked up by Deathfang in Maldraxxus on his last fetch during Deathfang's Favorite Toy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -9835,7 +9626,7 @@ NS.RegisterNamedMob(166741, {
 -- === END: 166741 ===
 
 -- === ENTRY: 172401 ===
--- generated: 1e9fbd512e57
+-- generated: f9fb7e2d46bb
 NS.RegisterNamedMob(172401, {
     name = "Kil'mazor",
     subtitle = "Flayedwing",
@@ -9849,7 +9640,6 @@ NS.RegisterNamedMob(172401, {
         { "Status", "Killable" },
     },
     summary = [=[Kil'mazor is a flayedwing found flying above the Ragebringer Terrace in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338933,
@@ -9889,7 +9679,7 @@ NS.RegisterNamedMob(172401, {
 -- === END: 172401 ===
 
 -- === ENTRY: 164963 ===
--- generated: 0f5b14fc165d
+-- generated: 0a73ffa55d7a
 NS.RegisterNamedMob(164963, {
     name = "Lesser Amalgam",
     subtitle = "Abomination leftover",
@@ -9903,7 +9693,6 @@ NS.RegisterNamedMob(164963, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Amalgams are abomination leftovers found at the Separation Chamber in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -9929,7 +9718,7 @@ NS.RegisterNamedMob(164963, {
 -- === END: 164963 ===
 
 -- === ENTRY: 165970 ===
--- generated: cabb4ba26cf0
+-- generated: 2bcdfb109c4d
 NS.RegisterNamedMob(165970, {
     name = "Requisitioner Kem",
     subtitle = "Maldraxxi necromancer · House of the Chosen",
@@ -9946,7 +9735,6 @@ NS.RegisterNamedMob(165970, {
     summary = [=[
         Requisitioner Kem is a Maldraxxi necromancer found at the House of the Chosen in Maldraxxus. He summons Skeletal Guardians.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321399,
@@ -9972,7 +9760,7 @@ NS.RegisterNamedMob(165970, {
 -- === END: 165970 ===
 
 -- === ENTRY: 172675 ===
--- generated: cace54a3245c
+-- generated: b79561f71a38
 NS.RegisterNamedMob(172675, {
     name = "Runespeaker Jorg",
     subtitle = "Maldraxxi necromancer",
@@ -9986,7 +9774,6 @@ NS.RegisterNamedMob(172675, {
         { "Status", "Killable" },
     },
     summary = [=[Runespeaker Jorg is a Maldraxxi necromancer found at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322171,
@@ -10005,7 +9792,7 @@ NS.RegisterNamedMob(172675, {
 -- === END: 172675 ===
 
 -- === ENTRY: 165009 ===
--- generated: 9813bb1e7b40
+-- generated: e1aa2ee6da03
 NS.RegisterNamedMob(165009, {
     name = "Architect Lye",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -10022,7 +9809,6 @@ NS.RegisterNamedMob(165009, {
     summary = [=[
         Architect Lye is a necromancer of the House of Rituals located in southern Gluthern's Decay in Maldraxxus. She is one of three architects for Mor'Bitan's ritual on the Rotting Mound and is draining anima from nearby slain creatures via an Imbibing Anima Crystal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332650,
@@ -10052,7 +9838,7 @@ NS.RegisterNamedMob(165009, {
 -- === END: 165009 ===
 
 -- === ENTRY: 167588 ===
--- generated: 5647a7b1eb95
+-- generated: a34c7404147d
 NS.RegisterNamedMob(167588, {
     name = "Madstitch Surgeon",
     subtitle = "Undead",
@@ -10067,7 +9853,6 @@ NS.RegisterNamedMob(167588, {
         { "Status", "Killable" },
     },
     summary = [=[Madstitch Surgeons are undead located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333531,
@@ -10088,7 +9873,7 @@ NS.RegisterNamedMob(167588, {
 -- === END: 167588 ===
 
 -- === ENTRY: 166908 ===
--- generated: f02d3ab22674
+-- generated: e2f6a45929c1
 NS.RegisterNamedMob(166908, {
     name = "Malifis",
     subtitle = "Death elemental",
@@ -10103,7 +9888,6 @@ NS.RegisterNamedMob(166908, {
         { "Status", "Killable" },
     },
     summary = [=[Malifis is a huge death elemental roaming the Iron Trench in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334177,
@@ -10126,7 +9910,7 @@ NS.RegisterNamedMob(166908, {
 -- === END: 166908 ===
 
 -- === ENTRY: 175089 ===
--- generated: 0b599aa861f8
+-- generated: 927a2225b5cd
 NS.RegisterNamedMob(175089, {
     name = "Lichsworn Menial",
     subtitle = "Maldraxxi skeleton · Lichsworn",
@@ -10141,7 +9925,6 @@ NS.RegisterNamedMob(175089, {
         { "Status", "Killable" },
     },
     summary = [=[Lichsworn Menials are Maldraxxi skeletons located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -10164,7 +9947,7 @@ NS.RegisterNamedMob(175089, {
 -- === END: 175089 ===
 
 -- === ENTRY: 172210 ===
--- generated: 62f1c8f99edb
+-- generated: 637b9f286cfb
 NS.RegisterNamedMob(172210, {
     name = "Madstitch Fleshcrafter",
     subtitle = "Maldraxxi · House of Constructs",
@@ -10181,7 +9964,6 @@ NS.RegisterNamedMob(172210, {
     summary = [=[
         Madstitch Fleshcrafters are Maldraxxi mad scientists located in the House of Constructs in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333531,
@@ -10217,7 +9999,7 @@ NS.RegisterNamedMob(172210, {
 -- === END: 172210 ===
 
 -- === ENTRY: 174389 ===
--- generated: 9da993c2009c
+-- generated: d065ccb62c0a
 NS.RegisterNamedMob(174389, {
     name = "Lichsworn Failures",
     subtitle = "Maldraxxi skeleton · Lichsworn",
@@ -10232,7 +10014,6 @@ NS.RegisterNamedMob(174389, {
         { "Status", "Killable" },
     },
     summary = [=[Lichsworn Failures are Maldraxxi skeletons located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -10259,7 +10040,7 @@ NS.RegisterNamedMob(174389, {
 -- === END: 174389 ===
 
 -- === ENTRY: 172589 ===
--- generated: 7a4d4628470f
+-- generated: 4967c2abfe64
 NS.RegisterNamedMob(172589, {
     name = "Lichsworn Sentry",
     subtitle = "Maldraxxi skeleton · Lichsworn",
@@ -10274,7 +10055,6 @@ NS.RegisterNamedMob(172589, {
         { "Status", "Killable" },
     },
     summary = [=[Lichsworn Sentries are Maldraxxi skeletons located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172193,
@@ -10308,7 +10088,7 @@ NS.RegisterNamedMob(172589, {
 -- === END: 172589 ===
 
 -- === ENTRY: 185828 ===
--- generated: 91c8011a2c8e
+-- generated: 6edcf551fbf5
 NS.RegisterNamedMob(185828, {
     name = "Lordaeron Blight",
     subtitle = "Slime giant",
@@ -10324,7 +10104,6 @@ NS.RegisterNamedMob(185828, {
     summary = [=[
         Lordaeron Blight is a slime giant located at the House of Plagues in Maldraxxus. It is the living manifestation of the blight suffusing the Ruins of Lordaeron, brought to life by Plague Deviser Marileth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371965,
@@ -10351,7 +10130,7 @@ NS.RegisterNamedMob(185828, {
 -- === END: 185828 ===
 
 -- === ENTRY: 172199 ===
--- generated: 6a1113901e1c
+-- generated: 5f87fbcec0e6
 NS.RegisterNamedMob(172199, {
     name = "Maniacal Infuser",
     subtitle = "Maldraxxi necromancer",
@@ -10365,7 +10144,6 @@ NS.RegisterNamedMob(172199, {
         { "Status", "Killable" },
     },
     summary = [=[Maniacal Infusers are Maldraxxi necromancers located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318319,
@@ -10402,7 +10180,7 @@ NS.RegisterNamedMob(172199, {
 -- === END: 172199 ===
 
 -- === ENTRY: lichsworn_guardian ===
--- generated: cbfccfdad818
+-- generated: 144ed151134e
 NS.RegisterNamedMob("lichsworn_guardian", {
     name = "Lichsworn Guardian",
     subtitle = "Maldraxxi skeleton · Lichsworn",
@@ -10417,7 +10195,6 @@ NS.RegisterNamedMob("lichsworn_guardian", {
         { "Status", "Killable" },
     },
     summary = [=[Lichsworn Guardians are Maldraxxi skeletons located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -10464,7 +10241,7 @@ NS.RegisterNamedMob("lichsworn_guardian", {
 -- === END: lichsworn_guardian ===
 
 -- === ENTRY: 162819 ===
--- generated: 591664ee9140
+-- generated: 5114bcc6148c
 NS.RegisterNamedMob(162819, {
     name = "Warbringer Mal'Korak",
     subtitle = "Maldraxxi gladiator",
@@ -10481,7 +10258,6 @@ NS.RegisterNamedMob(162819, {
     summary = [=[
         Warbringer Mal'Korak is a Maldraxxi gladiator located on his mount just outside the Spire of War in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -10507,7 +10283,7 @@ NS.RegisterNamedMob(162819, {
 -- === END: 162819 ===
 
 -- === ENTRY: 165477 ===
--- generated: 0d5eb272d52b
+-- generated: f2d84f890b9f
 NS.RegisterNamedMob(165477, {
     name = "First Apprentice Malkrex",
     subtitle = "Undead · House of Constructs",
@@ -10524,7 +10300,6 @@ NS.RegisterNamedMob(165477, {
     summary = [=[
         First Apprentice Malkrex is a disciple of Surgeon Stitchflesh found working on the Soulfused Construct with Sharrex the Fleshcrafter in the Flesh Stitchery in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333736,
@@ -10572,7 +10347,7 @@ NS.RegisterNamedMob(170996, {
 -- === END: 170996 ===
 
 -- === ENTRY: 162593 ===
--- generated: 17b852bf5ee4
+-- generated: d01329befc85
 NS.RegisterNamedMob(162593, {
     name = "Luminous Necroray",
     subtitle = "Necroray",
@@ -10585,7 +10360,6 @@ NS.RegisterNamedMob(162593, {
         { "Location", "Sepulcher of Knowledge, Maldraxxus" },
     },
     summary = [=[Luminous Necrorays are necrorays roaming the Sepulcher of Knowledge in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332500,
@@ -10599,7 +10373,7 @@ NS.RegisterNamedMob(162593, {
 -- === END: 162593 ===
 
 -- === ENTRY: 175512 ===
--- generated: 5a318f009e3b
+-- generated: 23525867b300
 NS.RegisterNamedMob(175512, {
     name = "Lichsworn Guard",
     subtitle = "Maldraxxi skeleton · Lichsworn",
@@ -10614,7 +10388,6 @@ NS.RegisterNamedMob(175512, {
         { "Status", "Killable" },
     },
     summary = [=[Lichsworn Guards are Maldraxxi skeletons located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -10633,7 +10406,7 @@ NS.RegisterNamedMob(175512, {
 -- === END: 175512 ===
 
 -- === ENTRY: 161397 ===
--- generated: 4c5ebadf0c86
+-- generated: 7635adff4313
 NS.RegisterNamedMob(161397, {
     name = "Champion Maddux",
     subtitle = "Maldraxxi gladiator",
@@ -10646,7 +10419,6 @@ NS.RegisterNamedMob(161397, {
         { "Location", "Bleak Redoubt, Maldraxxus" },
     },
     summary = [=[Champion Maddux is a gladiator located in the Bleak Redoubt in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319957,
@@ -10717,7 +10489,7 @@ NS.RegisterNamedMob(167305, {
 -- === END: 167305 ===
 
 -- === ENTRY: 165568 ===
--- generated: d1897954dd9b
+-- generated: 135745a0d1f8
 NS.RegisterNamedMob(165568, {
     name = "Loose Stitch",
     subtitle = "Maldraxxi abomination",
@@ -10731,7 +10503,6 @@ NS.RegisterNamedMob(165568, {
         { "Status", "Killable" },
     },
     summary = [=[Loose Stitch is a Maldraxxi abomination found at Akarek's Tears in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320135,
@@ -10776,7 +10547,7 @@ NS.RegisterNamedMob(165568, {
 -- === END: 165568 ===
 
 -- === ENTRY: 172674 ===
--- generated: d8cf41b28980
+-- generated: 64c91ea5142e
 NS.RegisterNamedMob(172674, {
     name = "Runespeaker Malcorn",
     subtitle = "Maldraxxi necromancer",
@@ -10790,7 +10561,6 @@ NS.RegisterNamedMob(172674, {
         { "Status", "Killable" },
     },
     summary = [=[Runespeaker Malcorn is a Maldraxxi necromancer found at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -10856,7 +10626,7 @@ NS.RegisterNamedMob(164008, {
 -- === END: 164008 ===
 
 -- === ENTRY: 166975 ===
--- generated: fb38b223a25a
+-- generated: d7a7e30b573d
 NS.RegisterNamedMob(166975, {
     name = "High Champion Meskal",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -10874,7 +10644,6 @@ NS.RegisterNamedMob(166975, {
     summary = [=[
         High Champion Meskal is a gladiator of the House of the Chosen located in the Theatre of Pain in Maldraxxus during Land of Opportunity. She is a returning champion from previous Contest of Conquest tournaments.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -10907,7 +10676,7 @@ NS.RegisterNamedMob(166975, {
 -- === END: 166975 ===
 
 -- === ENTRY: 159708 ===
--- generated: b15b6fd35b1d
+-- generated: b4bf8eca6f72
 NS.RegisterNamedMob(159708, {
     name = "Marrowbore Feaster",
     subtitle = "Ravager wasp",
@@ -10921,7 +10690,6 @@ NS.RegisterNamedMob(159708, {
         { "Status", "Killable" },
     },
     summary = [=[Marrowbore Feasters are ravager wasps located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167119,
@@ -10946,7 +10714,7 @@ NS.RegisterNamedMob(159708, {
 -- === END: 159708 ===
 
 -- === ENTRY: 159714 ===
--- generated: d9d3fc222078
+-- generated: 240170eb9a48
 NS.RegisterNamedMob(159714, {
     name = "Marrowbore Creeper",
     subtitle = "Ravager wasp",
@@ -10960,7 +10728,6 @@ NS.RegisterNamedMob(159714, {
         { "Status", "Killable" },
     },
     summary = [=[Marrowbore Creepers are ravager wasps located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340649,
@@ -10983,7 +10750,7 @@ NS.RegisterNamedMob(159714, {
 -- === END: 159714 ===
 
 -- === ENTRY: 163213 ===
--- generated: f130d80f474e
+-- generated: 8725a5d1a3b6
 NS.RegisterNamedMob(163213, {
     name = "Maw Infernous",
     subtitle = "Charred behemoth · Mawsworn",
@@ -11000,7 +10767,6 @@ NS.RegisterNamedMob(163213, {
     summary = [=[
         The Maw Infernous is a powerful charred behemoth summoned by Kel'Thuzad in the House of Rituals in Maldraxxus during The Medallion of Dominion / The Third Fall of Kel'Thuzad. Upon emerging, it starts instantly incinerating the Necrolord forces, and players have to work with General Draven to kill it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338049,
@@ -11051,7 +10817,7 @@ NS.RegisterNamedMob(169055, {
 -- === END: 169055 ===
 
 -- === ENTRY: 158071 ===
--- generated: dbfaaa0a0f92
+-- generated: 346485867450
 NS.RegisterNamedMob(158071, {
     name = "Mindless Animate",
     subtitle = "Maldraxxi skeleton",
@@ -11068,7 +10834,6 @@ NS.RegisterNamedMob(158071, {
     summary = [=[
         Mindless Animates are Maldraxxi skeletons located at the Theater of Pain and Bleak Redoubt in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -11115,7 +10880,7 @@ NS.RegisterNamedMob(159756, {
 -- === END: 159756 ===
 
 -- === ENTRY: 161537 ===
--- generated: 36a34d42c4aa
+-- generated: e38c5136f5cb
 NS.RegisterNamedMob(161537, {
     name = "Mierina",
     subtitle = "Maldraxxi gladiator",
@@ -11129,7 +10894,6 @@ NS.RegisterNamedMob(161537, {
         { "Status", "Killable" },
     },
     summary = [=[Mierina is a Maldraxxi gladiator located in the Iron Trench in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -11162,7 +10926,7 @@ NS.RegisterNamedMob(161537, {
 -- === END: 161537 ===
 
 -- === ENTRY: 166008 ===
--- generated: b321b90d074b
+-- generated: c8d7470d3484
 NS.RegisterNamedMob(166008, {
     name = "Mel'san",
     subtitle = "Lich · House of Rituals",
@@ -11177,7 +10941,6 @@ NS.RegisterNamedMob(166008, {
         { "Status", "Killable" },
     },
     summary = [=[Mel'san is a lich located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -11232,7 +10995,7 @@ NS.RegisterNamedMob(166008, {
 -- === END: 166008 ===
 
 -- === ENTRY: 162736 ===
--- generated: b1f5a5cfa270
+-- generated: 29abdca58eb0
 NS.RegisterNamedMob(162736, {
     name = "Masked Infiltrator",
     subtitle = "Maldraxxi necromancer",
@@ -11248,7 +11011,6 @@ NS.RegisterNamedMob(162736, {
     summary = [=[
         Masked Infiltrators are necromancers disguised as Chosen Protectors in the House of the Chosen in Maldraxxus. They can be sniffed out and revealed with the help of the Chosen Corpsehound during The Hills Have Eyes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315076,
@@ -11275,7 +11037,7 @@ NS.RegisterNamedMob(162736, {
 -- === END: 162736 ===
 
 -- === ENTRY: 168036 ===
--- generated: 9abf48c4cfc8
+-- generated: 8b3ce9b1c1a4
 NS.RegisterNamedMob(168036, {
     name = "Marrowjaw",
     subtitle = "Deathroc · House of Constructs",
@@ -11292,7 +11054,6 @@ NS.RegisterNamedMob(168036, {
     summary = [=[
         Marrowjaw is a deathroc from the House of Constructs held captive by the House of the Chosen in the Unfallen's Sanctum in Maldraxxus. It is lying inside a large rune and starts off at half health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332955,
@@ -11346,7 +11107,7 @@ NS.RegisterNamedMob(164840, {
 -- === END: 164840 ===
 
 -- === ENTRY: 174382 ===
--- generated: 469c52eb4391
+-- generated: 647f3d54d795
 NS.RegisterNamedMob(174382, {
     name = "Mel'revax",
     subtitle = "Lich",
@@ -11360,7 +11121,6 @@ NS.RegisterNamedMob(174382, {
         { "Status", "Killable" },
     },
     summary = [=[Mel'revax is a lich located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -11389,7 +11149,7 @@ NS.RegisterNamedMob(174382, {
 -- === END: 174382 ===
 
 -- === ENTRY: mephiles_the_loyal ===
--- generated: b2ee69aaca73
+-- generated: b90513a77c77
 NS.RegisterNamedMob("mephiles_the_loyal", {
     name = "Mephiles the Loyal",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -11406,7 +11166,6 @@ NS.RegisterNamedMob("mephiles_the_loyal", {
     summary = [=[
         Mephiles the Loyal is a necromancer of the House of Rituals located at a small ziggurat in the southwestern part of Glutharn's Decay in Maldraxxus, from where he oversees the efforts of the Morbid Ritualists in the area. He is the second-in-command of the lich Mor'Bitan and was involved in the destruction of the House of Eyes. Baroness Vashj orders him captured and brought to the Renounced Bastille, where she searches through his memories for information about Mor'Bitan before killing him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -11447,7 +11206,7 @@ NS.RegisterNamedMob("mephiles_the_loyal", {
 -- === END: mephiles_the_loyal ===
 
 -- === ENTRY: 164860 ===
--- generated: 298da278c478
+-- generated: a8c69157fe3a
 NS.RegisterNamedMob(164860, {
     name = "Margrave's Runner",
     subtitle = "Maldraxxi skeleton",
@@ -11461,7 +11220,6 @@ NS.RegisterNamedMob(164860, {
         { "Status", "Killable" },
     },
     summary = [=[Margrave's Runners are Maldraxxi skeletons located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -11479,7 +11237,7 @@ NS.RegisterNamedMob(164860, {
 -- === END: 164860 ===
 
 -- === ENTRY: 159747 ===
--- generated: 8fd55bcd150f
+-- generated: 2595670c53b6
 NS.RegisterNamedMob(159747, {
     name = "Marrowbore Queen",
     subtitle = "Ravager wasp",
@@ -11493,7 +11251,6 @@ NS.RegisterNamedMob(159747, {
         { "Status", "Killable" },
     },
     summary = [=[Marrowbore Queens are ravager wasps located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -11516,7 +11273,7 @@ NS.RegisterNamedMob(159747, {
 -- === END: 159747 ===
 
 -- === ENTRY: 172395 ===
--- generated: cfdba3864fa7
+-- generated: b75cd3d0591b
 NS.RegisterNamedMob(172395, {
     name = "Master Runeshaper",
     subtitle = "Lich · House of the Chosen",
@@ -11531,7 +11288,6 @@ NS.RegisterNamedMob(172395, {
         { "Status", "Killable" },
     },
     summary = [=[Master Runeshapers are liches located in the Spire of War and Unyielding Assembly in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -11584,7 +11340,7 @@ NS.RegisterNamedMob(172395, {
 -- === END: 172395 ===
 
 -- === ENTRY: 158442 ===
--- generated: 823644d57a3d
+-- generated: 1097248125ea
 NS.RegisterNamedMob(158442, {
     name = "Marrow Mite",
     subtitle = "Bloodlouse",
@@ -11598,7 +11354,6 @@ NS.RegisterNamedMob(158442, {
         { "Status", "Killable" },
     },
     summary = [=[Marrow Mites are bloodlice found at the Forgotten Wounds in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346307,
@@ -11612,7 +11367,7 @@ NS.RegisterNamedMob(158442, {
 -- === END: 158442 ===
 
 -- === ENTRY: 166615 ===
--- generated: d2f33df2ac86
+-- generated: 276624b69072
 NS.RegisterNamedMob(166615, {
     name = "Master Necromancer (Maldraxxus)",
     subtitle = "Maldraxxi necromancer",
@@ -11628,7 +11383,6 @@ NS.RegisterNamedMob(166615, {
     summary = [=[
         Master Necromancers are Maldraxxi necromancers found at the Theater of Pain in Maldraxxus during the start of the Maldraxxus storyline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321216,
@@ -11656,7 +11410,7 @@ NS.RegisterNamedMob(166615, {
 -- === END: 166615 ===
 
 -- === ENTRY: 172596 ===
--- generated: 56d413f43691
+-- generated: af0395391de4
 NS.RegisterNamedMob(172596, {
     name = "Necrotic Acolyte",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -11672,7 +11426,6 @@ NS.RegisterNamedMob(172596, {
         { "Status", "Killable" },
     },
     summary = [=[Necrotic Acolytes are Maldraxxi necromancers located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336449,
@@ -11719,7 +11472,7 @@ NS.RegisterNamedMob(172596, {
 -- === END: 172596 ===
 
 -- === ENTRY: 161388 ===
--- generated: f8c1a17a2dd4
+-- generated: da9a42d01c81
 NS.RegisterNamedMob(161388, {
     name = "Necromantic Scourer",
     subtitle = "Maldraxxi necromancer",
@@ -11734,7 +11487,6 @@ NS.RegisterNamedMob(161388, {
         { "Status", "Killable" },
     },
     summary = [=[Necromantic Scourers are Maldraxxi necromancers located in Bleak Redoubt in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315079,
@@ -11803,7 +11555,7 @@ NS.RegisterNamedMob(168339, {
 -- === END: 168339 ===
 
 -- === ENTRY: 174108 ===
--- generated: 2f4bb3da37ca
+-- generated: e3a8bb9cc7af
 NS.RegisterNamedMob(174108, {
     name = "Necromantic Anomaly",
     subtitle = "Death elemental",
@@ -11817,7 +11569,6 @@ NS.RegisterNamedMob(174108, {
         { "Status", "Killable" },
     },
     summary = [=[Necromantic Anomaly is a death elemental found at the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 334107,
@@ -11853,7 +11604,7 @@ NS.RegisterNamedMob(174108, {
 -- === END: 174108 ===
 
 -- === ENTRY: 168266 ===
--- generated: 866582d0ac1f
+-- generated: 03a7a4b3902a
 NS.RegisterNamedMob(168266, {
     name = "Morbid Boneguard",
     subtitle = "Boneguard",
@@ -11867,7 +11618,6 @@ NS.RegisterNamedMob(168266, {
         { "Status", "Killable" },
     },
     summary = [=[Morbid Boneguards are boneguards located in Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321633,
@@ -11888,7 +11638,7 @@ NS.RegisterNamedMob(168266, {
 -- === END: 168266 ===
 
 -- === ENTRY: morbitan ===
--- generated: 9fe072ed5f96
+-- generated: 9d3140b5fe71
 NS.RegisterNamedMob("morbitan", {
     name = "Mor'Bitan",
     subtitle = "Lich · House of Rituals",
@@ -11907,7 +11657,6 @@ NS.RegisterNamedMob("morbitan", {
 
         During the Maldraxxus storyline, Baroness Vashj and other survivors from the House of Eyes seek vengeance against Mor'Bitan. After extracting information from Mephiles' memories, Vashj and the Maw Walker sabotage Mor'Bitan's ritual before luring him into the open and killing him. This act of deception empowers the Rune of Guile on the Blade of the Primus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330569,
@@ -11955,7 +11704,7 @@ NS.RegisterNamedMob("morbitan", {
 -- === END: morbitan ===
 
 -- === ENTRY: 164273 ===
--- generated: bb48e144eb78
+-- generated: 4ae8fb21cad2
 NS.RegisterNamedMob(164273, {
     name = "Morbid Ritualist",
     subtitle = "Maldraxxi necromancer",
@@ -11970,7 +11719,6 @@ NS.RegisterNamedMob(164273, {
         { "Status", "Killable" },
     },
     summary = [=[Morbid Ritualists are Maldraxxi necromancers located at Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318319,
@@ -12012,7 +11760,7 @@ NS.RegisterNamedMob(164273, {
 -- === END: 164273 ===
 
 -- === ENTRY: 160226 ===
--- generated: 8da2e68e5efc
+-- generated: 37af57788eed
 NS.RegisterNamedMob(160226, {
     name = "Taskmaster Mortis",
     subtitle = "Maldraxxi abomination",
@@ -12026,7 +11774,6 @@ NS.RegisterNamedMob(160226, {
         { "Status", "Killable" },
     },
     summary = [=[Taskmaster Mortis is an abomination located in Akarek's Tears in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -12070,7 +11817,7 @@ NS.RegisterNamedMob(160226, {
 -- === END: 160226 ===
 
 -- === ENTRY: 172479 ===
--- generated: 47dea45ee7bb
+-- generated: ae4ede3a3dcf
 NS.RegisterNamedMob(172479, {
     name = "Necromantic Dissident",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -12087,7 +11834,6 @@ NS.RegisterNamedMob(172479, {
     summary = [=[
         Necromantic Dissident are Maldraxxi necromancers found inside a hidden dwelling behind a slime waterfall in Glutharn's Decay in Maldraxxus. They are guarding Glutharn's Stash.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318243,
@@ -12126,7 +11872,7 @@ NS.RegisterNamedMob(172479, {
 -- === END: 172479 ===
 
 -- === ENTRY: 163414 ===
--- generated: 12de8b01169d
+-- generated: 801c356a07a3
 NS.RegisterNamedMob(163414, {
     name = "Morbid Disciple",
     subtitle = "Maldraxxi necromancer",
@@ -12142,7 +11888,6 @@ NS.RegisterNamedMob(163414, {
     summary = [=[
         Morbid Disciples are Maldraxxi necromancers located at Glutharn's Decay in Maldraxxus. They have fastened Panicked Necrorays to Bone Stakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -12164,7 +11909,7 @@ NS.RegisterNamedMob(163414, {
 -- === END: 163414 ===
 
 -- === ENTRY: 159757 ===
--- generated: b0d8aa7ddee3
+-- generated: b3b2203316f1
 NS.RegisterNamedMob(159757, {
     name = "Necromancy Acolyte",
     subtitle = "Maldraxxi necromancer",
@@ -12178,7 +11923,6 @@ NS.RegisterNamedMob(159757, {
         { "Status", "Killable" },
     },
     summary = [=[Necromancy Acolytes are Maldraxxi necromancers located at Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321520,
@@ -12192,7 +11936,7 @@ NS.RegisterNamedMob(159757, {
 -- === END: 159757 ===
 
 -- === ENTRY: 157058 ===
--- generated: 09251597fe68
+-- generated: 65a9c58452ed
 NS.RegisterNamedMob(157058, {
     name = "Corpsecutter Moroc",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -12207,7 +11951,6 @@ NS.RegisterNamedMob(157058, {
         { "Status", "Killable" },
     },
     summary = [=[Corpsecutter Moroc is an abomination located at the House of Constructs in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340073,
@@ -12290,7 +12033,7 @@ NS.RegisterNamedMob(171348, {
 -- === END: 171348 ===
 
 -- === ENTRY: 166437 ===
--- generated: 5cb338fd53b6
+-- generated: eb11059ad5e1
 NS.RegisterNamedMob(166437, {
     name = "Nasho",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -12305,7 +12048,6 @@ NS.RegisterNamedMob(166437, {
         { "Status", "Killable" },
     },
     summary = [=[Nasho is a Maldraxxi gladiator located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -12338,7 +12080,7 @@ NS.RegisterNamedMob(166437, {
 -- === END: 166437 ===
 
 -- === ENTRY: 173104 ===
--- generated: 644a6b9797d1
+-- generated: 1cb29c80ec40
 NS.RegisterNamedMob(173104, {
     name = "Mortanis",
     subtitle = "House of Rituals",
@@ -12356,7 +12098,6 @@ NS.RegisterNamedMob(173104, {
 
         Baron Vyraz ordered Head Summoner Perex to summon Mortanis. Perex found this to be a preposterous idea due to the anima drought and messaged Vyraz back that he'd need to "scrounge up some anima if he wants his boneguard", which is apparently also what happened.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spine Crawl",
@@ -12438,7 +12179,7 @@ NS.RegisterNamedMob(173104, {
 -- === END: 173104 ===
 
 -- === ENTRY: 166581 ===
--- generated: 44641bf7b22c
+-- generated: 00177ef0e1f7
 NS.RegisterNamedMob(166581, {
     name = "Necromancer Competitor",
     subtitle = "Maldraxxi necromancer",
@@ -12454,7 +12195,6 @@ NS.RegisterNamedMob(166581, {
     summary = [=[
         Necromancer Competitors are Maldraxxi necromancers fought in the Theater of Pain in Maldraxxus during the start of the Maldraxxus storyline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -12472,7 +12212,7 @@ NS.RegisterNamedMob(166581, {
 -- === END: 166581 ===
 
 -- === ENTRY: 174095 ===
--- generated: 25e6751499b3
+-- generated: f85c1b1965de
 NS.RegisterNamedMob(174095, {
     name = "Monstrous Overseer",
     subtitle = "Maldraxxi abomination",
@@ -12486,7 +12226,6 @@ NS.RegisterNamedMob(174095, {
         { "Status", "Killable" },
     },
     summary = [=[The Monstrous Overseer is a massive Maldraxxi abomination found at Akarek's Tears in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320390,
@@ -12558,7 +12297,7 @@ NS.RegisterNamedMob(174649, {
 -- === END: 174649 ===
 
 -- === ENTRY: 163145 ===
--- generated: 4aa194f789e5
+-- generated: e21608343eab
 NS.RegisterNamedMob(163145, {
     name = "Necromancer Ritualist",
     subtitle = "Maldraxxi necromancer",
@@ -12575,7 +12314,6 @@ NS.RegisterNamedMob(163145, {
     summary = [=[
         Necromancer Ritualists are Maldraxxi necromancers found at the House of Rituals in Maldraxxus during The Third Fall of Kel'Thuzad.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -12647,7 +12385,7 @@ NS.RegisterNamedMob(168690, {
 -- === END: 168690 ===
 
 -- === ENTRY: 173507 ===
--- generated: 1b180cf7a817
+-- generated: e5927598ae34
 NS.RegisterNamedMob(173507, {
     name = "Nhaurra",
     subtitle = "Lich · House of Rituals",
@@ -12662,7 +12400,6 @@ NS.RegisterNamedMob(173507, {
         { "Status", "Killable" },
     },
     summary = [=[Nhaurra is a lich located in the Grimoirium of the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -12708,7 +12445,7 @@ NS.RegisterNamedMob(173507, {
 -- === END: 173507 ===
 
 -- === ENTRY: 172601 ===
--- generated: 4c58cd10ad8d
+-- generated: 2e1d0361708c
 NS.RegisterNamedMob(172601, {
     name = "Necrotic Sorcerer",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -12723,7 +12460,6 @@ NS.RegisterNamedMob(172601, {
         { "Status", "Killable" },
     },
     summary = [=[Necrotic Sorcerers are Maldraxxi necromancers located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321216,
@@ -12783,7 +12519,7 @@ NS.RegisterNamedMob(172601, {
 -- === END: 172601 ===
 
 -- === ENTRY: 173433 ===
--- generated: 188e1fe7738b
+-- generated: ff242df4e8d0
 NS.RegisterNamedMob(173433, {
     name = "Acolyte Nelesis",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -12803,7 +12539,6 @@ NS.RegisterNamedMob(173433, {
 
         Balmedar tasks Maw Walkers with killing Nelesis, dragging her corpse back to a ritual circle on the Scaplian Ridge, and performing a ritual to assume her appearance in order to gain entry into the House of Rituals. Her appearance thus becomes the basis for the Illusory Guise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321216,
@@ -12853,7 +12588,7 @@ NS.RegisterNamedMob(173433, {
 -- === END: 173433 ===
 
 -- === ENTRY: 173414 ===
--- generated: 6aec0ac2ea10
+-- generated: 7c734a22926b
 NS.RegisterNamedMob(173414, {
     name = "Necrotic Ritualist",
     subtitle = "Maldraxxi necromancer",
@@ -12868,7 +12603,6 @@ NS.RegisterNamedMob(173414, {
         { "Status", "Killable" },
     },
     summary = [=[Necrotic Ritualists are Maldraxxi necromancers located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321399,
@@ -12894,7 +12628,7 @@ NS.RegisterNamedMob(173414, {
 -- === END: 173414 ===
 
 -- === ENTRY: 162690 ===
--- generated: 3992d48a836b
+-- generated: 2cf266dffcce
 NS.RegisterNamedMob(162690, {
     name = "Nerissa Heartless",
     subtitle = "Maldraxxi skeleton · Lichsworn, House of Rituals",
@@ -12909,7 +12643,6 @@ NS.RegisterNamedMob(162690, {
         { "Status", "Killable" },
     },
     summary = [=[Nerissa Heartless is a Maldraxxi skeleton located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -12966,7 +12699,7 @@ NS.RegisterNamedMob(162690, {
 -- === END: 162690 ===
 
 -- === ENTRY: 161857 ===
--- generated: 92237f55499d
+-- generated: 88bb506ba5f5
 NS.RegisterNamedMob(161857, {
     name = "Nirvaska the Summoner",
     subtitle = "Lich",
@@ -12981,7 +12714,6 @@ NS.RegisterNamedMob(161857, {
         { "Status", "Killable" },
     },
     summary = [=[Nirvaska the Summoner is a lich located at the Bleak Redoubt in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332650,
@@ -13014,7 +12746,7 @@ NS.RegisterNamedMob(161857, {
 -- === END: 161857 ===
 
 -- === ENTRY: 160264 ===
--- generated: d2c15c3febe6
+-- generated: d4f152dd9f39
 NS.RegisterNamedMob(160264, {
     name = "Ossein Strongarm",
     subtitle = "Maldraxxi gladiator",
@@ -13028,7 +12760,6 @@ NS.RegisterNamedMob(160264, {
         { "Status", "Killable" },
     },
     summary = [=[Ossein Strongarms are Maldraxxi gladiators located in the Ossein Foundry in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -13080,7 +12811,7 @@ NS.RegisterNamedMob(160264, {
 -- === END: 160264 ===
 
 -- === ENTRY: baroness_ninadar ===
--- generated: d53d784daf3c
+-- generated: badb861c7073
 NS.RegisterNamedMob("baroness_ninadar", {
     name = "Baroness Ninadar",
     subtitle = "Lich · House of Rituals",
@@ -13097,7 +12828,6 @@ NS.RegisterNamedMob("baroness_ninadar", {
     summary = [=[
         Baroness Ninadar was one of the two barons of the House of Rituals. She held the title of Mistress of Tomes, meaning she was in charge of the house's library at the Grimoirium.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Freezing Blast",
@@ -13194,7 +12924,7 @@ NS.RegisterNamedMob("baroness_ninadar", {
 -- === END: baroness_ninadar ===
 
 -- === ENTRY: 160883 ===
--- generated: 8a65fef19b81
+-- generated: e8dc120a74a8
 NS.RegisterNamedMob(160883, {
     name = "Strategist Ocra",
     subtitle = "Maldraxxi abomination",
@@ -13208,7 +12938,6 @@ NS.RegisterNamedMob(160883, {
         { "Status", "Killable" },
     },
     summary = [=[Strategist Ocra is an abomination located in the Spearhead in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -13231,7 +12960,7 @@ NS.RegisterNamedMob(160883, {
 -- === END: 160883 ===
 
 -- === ENTRY: 157312 ===
--- generated: d03868918220
+-- generated: 42cf300dd648
 NS.RegisterNamedMob(157312, {
     name = "Oily Invertebrate",
     subtitle = "Slime giant",
@@ -13247,7 +12976,6 @@ NS.RegisterNamedMob(157312, {
     summary = [=[
         Oily Invertebrate is a slime giant that can be created using the Pool of Mixed Monstrosities at the House of Plagues in Maldraxxus. It will spawn if the pool is filled with equal amounts of Viscous Oil, Miscible Ooze and Mephitic Goo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331108,
@@ -13274,7 +13002,7 @@ NS.RegisterNamedMob(157312, {
 -- === END: 157312 ===
 
 -- === ENTRY: 170992 ===
--- generated: fe41c947d014
+-- generated: 37e27d123b51
 NS.RegisterNamedMob(170992, {
     name = "Cassara Nox",
     subtitle = "Maldraxxi skeleton · House of the Chosen",
@@ -13289,7 +13017,6 @@ NS.RegisterNamedMob(170992, {
         { "Status", "Killable" },
     },
     summary = [=[Cassara Nox is a Maldraxxi skeleton located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -13320,7 +13047,7 @@ NS.RegisterNamedMob(170992, {
 -- === END: 170992 ===
 
 -- === ENTRY: 174386 ===
--- generated: c6e39e0c4b0b
+-- generated: eae8a03e486b
 NS.RegisterNamedMob(174386, {
     name = "Orthaz",
     subtitle = "Lich",
@@ -13334,7 +13061,6 @@ NS.RegisterNamedMob(174386, {
         { "Status", "Killable" },
     },
     summary = [=[Orthaz is a lich located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -13363,7 +13089,7 @@ NS.RegisterNamedMob(174386, {
 -- === END: 174386 ===
 
 -- === ENTRY: 161928 ===
--- generated: e831e3e3e4ff
+-- generated: 834ffb33bcea
 NS.RegisterNamedMob(161928, {
     name = "Ossein Boneshaper",
     subtitle = "Maldraxxi necromancer",
@@ -13378,7 +13104,6 @@ NS.RegisterNamedMob(161928, {
         { "Status", "Killable" },
     },
     summary = [=[Ossein Boneshapers are Maldraxxi necromancers located in the Ossein Foundry in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321520,
@@ -13422,7 +13147,7 @@ NS.RegisterNamedMob(161928, {
 -- === END: 161928 ===
 
 -- === ENTRY: 166559 ===
--- generated: 763c5367e8a7
+-- generated: f8c620076da4
 NS.RegisterNamedMob(166559, {
     name = "Ol' Big Head",
     subtitle = "Bloodtusk",
@@ -13436,7 +13161,6 @@ NS.RegisterNamedMob(166559, {
         { "Status", "Killable" },
     },
     summary = [=[Ol' Big Head is a bloodtusk located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -13462,7 +13186,7 @@ NS.RegisterNamedMob(166559, {
 -- === END: 166559 ===
 
 -- === ENTRY: 167306 ===
--- generated: ecc9133ce308
+-- generated: a56e9cd9e70d
 NS.RegisterNamedMob(167306, {
     name = "Blight Artist Novikov",
     subtitle = "Maldraxxi necromancer",
@@ -13478,7 +13202,6 @@ NS.RegisterNamedMob(167306, {
     summary = [=[
         Blight Artist Novikov is a Maldraxxi necromancer found at the Stitchyard in Maldraxxus during Charging The Blade (Kyrian) and Charging The Blade (Necrolord).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332650,
@@ -13506,7 +13229,7 @@ NS.RegisterNamedMob(167306, {
 -- === END: 167306 ===
 
 -- === ENTRY: 166204 ===
--- generated: 951baabc7f7d
+-- generated: c0a1d770007b
 NS.RegisterNamedMob(166204, {
     name = "Noxious Shambler",
     subtitle = "Maldraxxi abomination",
@@ -13522,7 +13245,6 @@ NS.RegisterNamedMob(166204, {
     summary = [=[
         Noxious Shamblers are Maldraxxi abominations found at the Stitchyard in Maldraxxus during Charging The Blade (Kyrian) and Charging The Blade (Necrolord).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319266,
@@ -13536,7 +13258,7 @@ NS.RegisterNamedMob(166204, {
 -- === END: 166204 ===
 
 -- === ENTRY: 158752 ===
--- generated: 16788e5fdd1e
+-- generated: 9fa227872a4d
 NS.RegisterNamedMob(158752, {
     name = "Predatory Bloodtusk",
     subtitle = "Bloodtusk",
@@ -13550,7 +13272,6 @@ NS.RegisterNamedMob(158752, {
         { "Status", "Killable" },
     },
     summary = [=[Predatory Bloodtusks are bloodtusks located in the Forgotten Wounds in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322930,
@@ -13571,7 +13292,7 @@ NS.RegisterNamedMob(158752, {
 -- === END: 158752 ===
 
 -- === ENTRY: 157294 ===
--- generated: 94f854679ed1
+-- generated: adc5f29b5368
 NS.RegisterNamedMob(157294, {
     name = "Pulsing Leech",
     subtitle = "Blood elemental",
@@ -13585,7 +13306,6 @@ NS.RegisterNamedMob(157294, {
         { "Status", "Killable" },
     },
     summary = [=[Pulsing Leech is a blood elemental located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340294,
@@ -13618,7 +13338,7 @@ NS.RegisterNamedMob(157294, {
 -- === END: 157294 ===
 
 -- === ENTRY: 170563 ===
--- generated: 70ec1c92d926
+-- generated: 9514f1f89e02
 NS.RegisterNamedMob(170563, {
     name = "Runespeaker Phaeton",
     subtitle = "Maldraxxi necromancer",
@@ -13632,7 +13352,6 @@ NS.RegisterNamedMob(170563, {
         { "Status", "Killable" },
     },
     summary = [=[Runespeaker Phaeton is a Maldraxxi necromancer located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321399,
@@ -13659,7 +13378,7 @@ NS.RegisterNamedMob(170563, {
 -- === END: 170563 ===
 
 -- === ENTRY: 164913 ===
--- generated: dbadb39cde33
+-- generated: 81df3212a6a7
 NS.RegisterNamedMob(164913, {
     name = "Prime Siegecrafter",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -13674,7 +13393,6 @@ NS.RegisterNamedMob(164913, {
         { "Status", "Killable" },
     },
     summary = [=[Prime Siegecrafters are Maldraxxi gladiators located in the Spire of War in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -13711,7 +13429,7 @@ NS.RegisterNamedMob(164913, {
 -- === END: 164913 ===
 
 -- === ENTRY: 165025 ===
--- generated: f6c9784ca2ae
+-- generated: f55b2144972e
 NS.RegisterNamedMob(165025, {
     name = "Panicked Necroray",
     subtitle = "Necroray",
@@ -13728,7 +13446,6 @@ NS.RegisterNamedMob(165025, {
     summary = [=[
         Panicked Necrorays are necrorays located in Glutharn's Decay in Maldraxxus. Morbid Disciples have fastened some of them to Bone Stakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332500,
@@ -13746,7 +13463,7 @@ NS.RegisterNamedMob(165025, {
 -- === END: 165025 ===
 
 -- === ENTRY: 175478 ===
--- generated: 821f77be3cb2
+-- generated: c226cb90a55f
 NS.RegisterNamedMob(175478, {
     name = "Pack Tauralus",
     subtitle = "Tauralus",
@@ -13760,7 +13477,6 @@ NS.RegisterNamedMob(175478, {
         { "Status", "Killable" },
     },
     summary = [=[Pack Tauraluses are tauraluses located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328940,
@@ -13774,7 +13490,7 @@ NS.RegisterNamedMob(175478, {
 -- === END: 175478 ===
 
 -- === ENTRY: 171142 ===
--- generated: 769026b25877
+-- generated: acd5402af928
 NS.RegisterNamedMob(171142, {
     name = "Prodigious Animate",
     subtitle = "slime giant",
@@ -13787,7 +13503,6 @@ NS.RegisterNamedMob(171142, {
         { "Location", "House of Plagues, Maldraxxus" },
     },
     summary = [=[The Prodigious Animate is a large slime giant located at the House of Plagues in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331245,
@@ -13801,7 +13516,7 @@ NS.RegisterNamedMob(171142, {
 -- === END: 171142 ===
 
 -- === ENTRY: 162767 ===
--- generated: 1684f99231d9
+-- generated: 8f0edef31f08
 NS.RegisterNamedMob(162767, {
     name = "Pesticide",
     subtitle = "Beetle",
@@ -13815,7 +13530,6 @@ NS.RegisterNamedMob(162767, {
         { "Status", "Killable" },
     },
     summary = [=[Pesticide is a beetle located in the Valley of a Thousand Legs in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323860,
@@ -13839,7 +13553,7 @@ NS.RegisterNamedMob(162767, {
 -- === END: 162767 ===
 
 -- === ENTRY: 162498 ===
--- generated: 5948e3bbc0d6
+-- generated: 356cc05c4b8f
 NS.RegisterNamedMob(162498, {
     name = "Peaceful Bloodlouse",
     subtitle = "Bloodlouse",
@@ -13856,7 +13570,6 @@ NS.RegisterNamedMob(162498, {
     summary = [=[
         Peaceful Bloodlice are bloodlice located in the Stabbing Wastes in Maldraxxus. Interacting with the nearby Bloody Lump causes them to turn into hostile Ravenous Bloodlice. Engaging them in combat has a chance to spawn Smorgas the Feaster.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316361,
@@ -13870,7 +13583,7 @@ NS.RegisterNamedMob(162498, {
 -- === END: 162498 ===
 
 -- === ENTRY: 168692 ===
--- generated: 3e35d858d7ce
+-- generated: c6e5199e7c1c
 NS.RegisterNamedMob(168692, {
     name = "Ossein Worker",
     subtitle = "Wasp",
@@ -13885,7 +13598,6 @@ NS.RegisterNamedMob(168692, {
         { "Status", "Killable" },
     },
     summary = [=[Ossein Workers are wasps located in the Ossein Foundry in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340649,
@@ -13899,7 +13611,7 @@ NS.RegisterNamedMob(168692, {
 -- === END: 168692 ===
 
 -- === ENTRY: 167949 ===
--- generated: 6b520c66eea8
+-- generated: d7dcf211e1ec
 NS.RegisterNamedMob(167949, {
     name = "Plague-Ridden Survivor",
     subtitle = "House of Plagues",
@@ -13914,7 +13626,6 @@ NS.RegisterNamedMob(167949, {
     summary = [=[
         Plague-Ridden Survivors are skeletons and necromancers who survived the destruction of the House of Plagues and now wander around the Blighted Scar and the entrance to Plague Watch in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331871,
@@ -14012,7 +13723,7 @@ NS.RegisterNamedMob(169830, {
 -- === END: 169830 ===
 
 -- === ENTRY: 166088 ===
--- generated: e92664eac399
+-- generated: 2b52f84b0ad7
 NS.RegisterNamedMob(166088, {
     name = "Yardmaster Pralak",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -14029,7 +13740,6 @@ NS.RegisterNamedMob(166088, {
     summary = [=[
         Yardmaster Pralak is an abomination of the House of Constructs located in the northwestern part of the Stitchyard in Maldraxxus during The Slaughter Daughter. She is at the top of Emeni's list of constructs who betrayed her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340073,
@@ -14079,7 +13789,7 @@ NS.RegisterNamedMob(166088, {
 -- === END: 166088 ===
 
 -- === ENTRY: 160048 ===
--- generated: 39bc9fc900cc
+-- generated: f5c538bddbd4
 NS.RegisterNamedMob(160048, {
     name = "Plaguedoused Remnant",
     subtitle = "slime giant · House of Plagues",
@@ -14096,7 +13806,6 @@ NS.RegisterNamedMob(160048, {
     summary = [=[
         Plaguedoused Remnants are slime giants located in the Blighted Scar in Maldraxxus. Many can be seen scavenging from piles of Plague Refuse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331108,
@@ -14125,7 +13834,7 @@ NS.RegisterNamedMob(160048, {
 -- === END: 160048 ===
 
 -- === ENTRY: plagueroc ===
--- generated: 803b91515fa6
+-- generated: 4253ba048d0a
 NS.RegisterNamedMob("plagueroc", {
     name = "Plagueroc",
     subtitle = "Deathroc",
@@ -14139,7 +13848,6 @@ NS.RegisterNamedMob("plagueroc", {
         { "Status", "Killable" },
     },
     summary = [=[Plaguerocs are deathrocs located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331333,
@@ -14169,7 +13877,7 @@ NS.RegisterNamedMob("plagueroc", {
 -- === END: plagueroc ===
 
 -- === ENTRY: 173505 ===
--- generated: 014d04a0159c
+-- generated: 51a5f7e613c9
 NS.RegisterNamedMob(173505, {
     name = "Qexu",
     subtitle = "Lich · House of Rituals",
@@ -14185,7 +13893,6 @@ NS.RegisterNamedMob(173505, {
         { "Status", "Killable" },
     },
     summary = [=[Qexu is a lich located in the Grimoirium of the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330569,
@@ -14229,7 +13936,7 @@ NS.RegisterNamedMob(173505, {
 -- === END: 173505 ===
 
 -- === ENTRY: 166719 ===
--- generated: 3c64837a8770
+-- generated: 207f5fef81ad
 NS.RegisterNamedMob(166719, {
     name = "Rancid Gutterfiend",
     subtitle = "Maldraxxi abomination",
@@ -14245,7 +13952,6 @@ NS.RegisterNamedMob(166719, {
     summary = [=[
         Rancid Gutterfiends are Maldraxxi abominations found at the Stitchyard in Maldraxxus during Charging The Blade (Kyrian) and Charging The Blade (Necrolord).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319935,
@@ -14288,7 +13994,7 @@ NS.RegisterNamedMob(174174, {
 -- === END: 174174 ===
 
 -- === ENTRY: 172628 ===
--- generated: 81e8ed693109
+-- generated: 790da95137a8
 NS.RegisterNamedMob(172628, {
     name = "Recomposed Seeker",
     subtitle = "Darkhound · House of Constructs",
@@ -14305,7 +14011,6 @@ NS.RegisterNamedMob(172628, {
     summary = [=[
         The Recomposed Seekers are three darkhounds that spawn to attack Navigator Xennir and the player in the Ossein Foundry in Maldraxxus during Follow Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331412,
@@ -14319,7 +14024,7 @@ NS.RegisterNamedMob(172628, {
 -- === END: 172628 ===
 
 -- === ENTRY: 159753 ===
--- generated: f086efb14ae7
+-- generated: 0e7ddcf8796c
 NS.RegisterNamedMob(159753, {
     name = "Ravenomous",
     subtitle = "Wasp",
@@ -14335,7 +14040,6 @@ NS.RegisterNamedMob(159753, {
     summary = [=[
         Ravenomous is a rare wasp located in the Bony Spindles in Maldraxxus. It spawns after approximately 300 Boneweave Spiderlings have been slain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -14374,7 +14078,7 @@ NS.RegisterNamedMob(159753, {
 -- === END: 159753 ===
 
 -- === ENTRY: 168342 ===
--- generated: 6bf03f1e8a6d
+-- generated: 9673a6bd949e
 NS.RegisterNamedMob(168342, {
     name = "Roaming Crackedskull",
     subtitle = "Bloodtusk",
@@ -14388,7 +14092,6 @@ NS.RegisterNamedMob(168342, {
         { "Status", "Killable" },
     },
     summary = [=[Roaming Crackedskulls are bloodtusks located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322930,
@@ -14406,7 +14109,7 @@ NS.RegisterNamedMob(168342, {
 -- === END: 168342 ===
 
 -- === ENTRY: 166649 ===
--- generated: e478ab2b5f6b
+-- generated: ebb7be5e688a
 NS.RegisterNamedMob(166649, {
     name = "Champion Rin'mar",
     subtitle = "Lich · House of Rituals",
@@ -14423,7 +14126,6 @@ NS.RegisterNamedMob(166649, {
     summary = [=[
         Champion Rin'mar is a lich located in the Theater of Pain in Maldraxxus during the initial phase of the Maldraxxus storyline. Much like Champion Gutrend, Rin'mar is a former arena champion seeking to recapture her past glory.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -14472,7 +14174,7 @@ NS.RegisterNamedMob(169512, {
 -- === END: 169512 ===
 
 -- === ENTRY: 171092 ===
--- generated: fb925f7835f8
+-- generated: 5926b5ab1a22
 NS.RegisterNamedMob(171092, {
     name = "Remnant of Glutharn",
     subtitle = "Slime giant",
@@ -14486,7 +14188,6 @@ NS.RegisterNamedMob(171092, {
         { "Status", "Killable" },
     },
     summary = [=[Remnants of Glutharn are slime giants located at Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331238,
@@ -14540,7 +14241,7 @@ NS.RegisterNamedMob(164063, {
 -- === END: 164063 ===
 
 -- === ENTRY: 170844 ===
--- generated: 5ee91e0736d3
+-- generated: e63c74f12459
 NS.RegisterNamedMob(170844, {
     name = "Ratharae",
     subtitle = "Lich",
@@ -14554,7 +14255,6 @@ NS.RegisterNamedMob(170844, {
         { "Status", "Killable" },
     },
     summary = [=[Ratharae is a lich located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -14583,7 +14283,7 @@ NS.RegisterNamedMob(170844, {
 -- === END: 170844 ===
 
 -- === ENTRY: 162258 ===
--- generated: a4cc46440fee
+-- generated: 7aa62824cd80
 NS.RegisterNamedMob(162258, {
     name = "Ravenous Galescreamer",
     subtitle = "Flayedwing",
@@ -14598,7 +14298,6 @@ NS.RegisterNamedMob(162258, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Galescreamers are flayedwings located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319831,
@@ -14627,7 +14326,7 @@ NS.RegisterNamedMob(162258, {
 -- === END: 162258 ===
 
 -- === ENTRY: 168644 ===
--- generated: c6b993331669
+-- generated: 0d345bcc20e0
 NS.RegisterNamedMob(168644, {
     name = "Razorweb Weaver",
     subtitle = "Spider",
@@ -14641,7 +14340,6 @@ NS.RegisterNamedMob(168644, {
         { "Status", "Killable" },
     },
     summary = [=[Razorweb Weavers are spiders located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328772,
@@ -14672,7 +14370,7 @@ NS.RegisterNamedMob(168644, {
 -- === END: 168644 ===
 
 -- === ENTRY: 160250 ===
--- generated: 1459637ab3b0
+-- generated: a7757d11762a
 NS.RegisterNamedMob(160250, {
     name = "Relentless Hauler",
     subtitle = "Maldraxxi abomination",
@@ -14685,7 +14383,6 @@ NS.RegisterNamedMob(160250, {
         { "Location", "Ossein Foundry, Maldraxxus" },
     },
     summary = [=[Relentless Haulers are abominations located in the Ossein Foundry in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320028,
@@ -14721,7 +14418,7 @@ NS.RegisterNamedMob(160250, {
 -- === END: 160250 ===
 
 -- === ENTRY: 168712 ===
--- generated: 11b82a62a609
+-- generated: e0a997d13496
 NS.RegisterNamedMob(168712, {
     name = "Razorweb Lurker",
     subtitle = "Spider",
@@ -14735,7 +14432,6 @@ NS.RegisterNamedMob(168712, {
         { "Status", "Killable" },
     },
     summary = [=[Razorweb Lurkers are spiders located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330595,
@@ -14763,7 +14459,7 @@ NS.RegisterNamedMob(168712, {
 -- === END: 168712 ===
 
 -- === ENTRY: 169129 ===
--- generated: 7732eafa46d3
+-- generated: 0502b1b72452
 NS.RegisterNamedMob(169129, {
     name = "Rotdust Bat",
     subtitle = "Necroray",
@@ -14777,7 +14473,6 @@ NS.RegisterNamedMob(169129, {
         { "Status", "Killable" },
     },
     summary = [=[Rotdust Bats are necrorays located in various areas of Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332500,
@@ -14795,7 +14490,7 @@ NS.RegisterNamedMob(169129, {
 -- === END: 169129 ===
 
 -- === ENTRY: 172415 ===
--- generated: 2dbf26fee0b0
+-- generated: de1a5c958230
 NS.RegisterNamedMob(172415, {
     name = "Razorthread Hauler",
     subtitle = "Abomination leftover",
@@ -14809,7 +14504,6 @@ NS.RegisterNamedMob(172415, {
         { "Status", "Killable" },
     },
     summary = [=[Razorthread Haulers are abomination leftovers found at the Stitchyard in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -14827,7 +14521,7 @@ NS.RegisterNamedMob(172415, {
 -- === END: 172415 ===
 
 -- === ENTRY: 162220 ===
--- generated: c35a119f80a8
+-- generated: 0c474d01226d
 NS.RegisterNamedMob(162220, {
     name = "Razorthread Weaver",
     subtitle = "Aranakk",
@@ -14841,7 +14535,6 @@ NS.RegisterNamedMob(162220, {
         { "Status", "Killable" },
     },
     summary = [=[Razorthread Weavers are aranakk found at the Thread House in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328770,
@@ -14864,7 +14557,7 @@ NS.RegisterNamedMob(162220, {
 -- === END: 162220 ===
 
 -- === ENTRY: 162177 ===
--- generated: fe14028cce1b
+-- generated: ec53c23a4629
 NS.RegisterNamedMob(162177, {
     name = "Residual Flesh",
     subtitle = "Abomination leftover",
@@ -14881,7 +14574,6 @@ NS.RegisterNamedMob(162177, {
     summary = [=[
         Residual Fleshes are abomination leftovers found at the Stitchyard in Maldraxxus. Some dead ones are also found at the Body Banks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -14928,7 +14620,7 @@ NS.RegisterNamedMob(168737, {
 -- === END: 168737 ===
 
 -- === ENTRY: 173832 ===
--- generated: 9eaafac6d936
+-- generated: f2c352c24f47
 NS.RegisterNamedMob(173832, {
     name = "Sapphiron",
     subtitle = "Frost wyrm · Kel'Thuzad",
@@ -14945,7 +14637,6 @@ NS.RegisterNamedMob(173832, {
     summary = [=[
         Sapphiron was an ancient agent of the blue dragonflight who was killed by Arthas Menethil and raised as a powerful frost wyrm. He was subsequently sent to the halls of Naxxramas, where he guarded the inner sanctum of the citadel's dread master, Kel'Thuzad. Years after his defeat, the archlich summoned Sapphiron once more in the afterlife of Maldraxxus, where he was ultimately destroyed by the Maw Walkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341854,
@@ -15033,7 +14724,7 @@ NS.RegisterNamedMob(161597, {
 -- === END: 161597 ===
 
 -- === ENTRY: 158406 ===
--- generated: 999ec5569337
+-- generated: 67a4af5f5327
 NS.RegisterNamedMob(158406, {
     name = "Scunner",
     subtitle = "Soul-rotted flesh",
@@ -15047,7 +14738,6 @@ NS.RegisterNamedMob(158406, {
         { "Status", "Killable" },
     },
     summary = [=[Scunner is soul-rotted flesh located at the House of Plagues in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323748,
@@ -15090,7 +14780,7 @@ NS.RegisterNamedMob(169864, {
 -- === END: 169864 ===
 
 -- === ENTRY: 161105 ===
--- generated: 193165cedd06
+-- generated: ce9303199741
 NS.RegisterNamedMob(161105, {
     name = "Indomitable Schmitd",
     subtitle = "Maldraxxi abomination",
@@ -15106,7 +14796,6 @@ NS.RegisterNamedMob(161105, {
     summary = [=[
         Indomitable Schmitd is an abomination located at the Spearhead in Maldraxxus. The abomination has seemingly been made or at least been checked up on by the Strongstitch Surgeon. Nearby Fuseless Specials need to be used on him to pop his shield.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -15153,7 +14842,7 @@ NS.RegisterNamedMob(161105, {
 -- === END: 161105 ===
 
 -- === ENTRY: 172485 ===
--- generated: 0122d37894bf
+-- generated: 231099e52410
 NS.RegisterNamedMob(172485, {
     name = "Scathely",
     subtitle = "Lich",
@@ -15169,7 +14858,6 @@ NS.RegisterNamedMob(172485, {
     summary = [=[
         Scathely is a lich found inside a hidden dwelling behind a slime waterfall in Glutharn's Decay in Maldraxxus. Killing him is required to loot Glutharn's Stash.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -15205,7 +14893,7 @@ NS.RegisterNamedMob(172485, {
 -- === END: 172485 ===
 
 -- === ENTRY: 173751 ===
--- generated: 344193c5cd98
+-- generated: 56ac2eb529cd
 NS.RegisterNamedMob(173751, {
     name = "Ru'i",
     subtitle = "Lich · House of Rituals",
@@ -15220,7 +14908,6 @@ NS.RegisterNamedMob(173751, {
         { "Status", "Killable" },
     },
     summary = [=[Ru'i is a lich located in the Reagentry of the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -15264,7 +14951,7 @@ NS.RegisterNamedMob(173751, {
 -- === END: 173751 ===
 
 -- === ENTRY: 166519 ===
--- generated: 4a339b8a4748
+-- generated: 7dae80b4ba69
 NS.RegisterNamedMob(166519, {
     name = "Scavenging Flayedwing",
     subtitle = "Flayedwing",
@@ -15278,7 +14965,6 @@ NS.RegisterNamedMob(166519, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Flayedwings are flayedwings located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323885,
@@ -15296,7 +14982,7 @@ NS.RegisterNamedMob(166519, {
 -- === END: 166519 ===
 
 -- === ENTRY: 172399 ===
--- generated: 64ac43d906f7
+-- generated: 5d5925fac727
 NS.RegisterNamedMob(172399, {
     name = "Sin Runewhisper",
     subtitle = "Lich",
@@ -15310,7 +14996,6 @@ NS.RegisterNamedMob(172399, {
         { "Status", "Killable" },
     },
     summary = [=[Sin Runewhisper is a lich located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330597,
@@ -15350,7 +15035,7 @@ NS.RegisterNamedMob(172399, {
 -- === END: 172399 ===
 
 -- === ENTRY: 167528 ===
--- generated: 97d451b11bc7
+-- generated: 80c80f41e5e3
 NS.RegisterNamedMob(167528, {
     name = "Virulator Ructus",
     subtitle = "Maldraxxi scientist · House of Constructs",
@@ -15367,7 +15052,6 @@ NS.RegisterNamedMob(167528, {
     summary = [=[
         Virulator Ructus is a scientist who spawns to fight Alexandros Mograine and the player in Maldraxxus' House of Constructs during Pursuit of Justice (Kyrian)/Pursuit of Justice (Necrolord).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 341790,
@@ -15393,7 +15077,7 @@ NS.RegisterNamedMob(167528, {
 -- === END: 167528 ===
 
 -- === ENTRY: 164587 ===
--- generated: 1af0948091d9
+-- generated: e8d6cbbdf6c5
 NS.RegisterNamedMob(164587, {
     name = "Satiated Sawtooth",
     subtitle = "Flayedwing",
@@ -15409,7 +15093,6 @@ NS.RegisterNamedMob(164587, {
     summary = [=[
         Satiated Sawtooth is a flayedwing located near the remains of two Leashed Tauralus in the Stabbing Wastes in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332657,
@@ -15483,7 +15166,7 @@ NS.RegisterNamedMob(160888, {
 -- === END: 160888 ===
 
 -- === ENTRY: 168677 ===
--- generated: b11e35ce89a1
+-- generated: 2e578abe819a
 NS.RegisterNamedMob(168677, {
     name = "Scavenging Bonetusk",
     subtitle = "Bloodtusk",
@@ -15497,7 +15180,6 @@ NS.RegisterNamedMob(168677, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Bonetusks are bloodtusks located in the Forgotten Wounds in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322930,
@@ -15511,7 +15193,7 @@ NS.RegisterNamedMob(168677, {
 -- === END: 168677 ===
 
 -- === ENTRY: 168147 ===
--- generated: a4308ff411ef
+-- generated: 7b1d35c12bdd
 NS.RegisterNamedMob(168147, {
     name = "Sabriel the Bonecleaver",
     subtitle = "Maldraxxi gladiator",
@@ -15527,7 +15209,6 @@ NS.RegisterNamedMob(168147, {
     summary = [=[
         Sabriel the Bonecleaver is a Maldraxxi gladiator located in the Theater of Pain in Maldraxxus. She rides Drolkrad, and her weapon is called the Runed Corpsemaker. To spawn her, Anima Conductor Rank 3, accepting Spoiling For A Fight, and defeating five contenders are needed. She spawns in place of Azmogal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340385,
@@ -15579,7 +15260,7 @@ NS.RegisterNamedMob(168147, {
 -- === END: 168147 ===
 
 -- === ENTRY: 175990 ===
--- generated: 76c9addeb93f
+-- generated: 51c35669f736
 NS.RegisterNamedMob(175990, {
     name = "Salvage Hauler",
     subtitle = "Deathroc",
@@ -15593,7 +15274,6 @@ NS.RegisterNamedMob(175990, {
         { "Status", "Killable" },
     },
     summary = [=[Salvage Haulers are deathrocs located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331333,
@@ -15614,7 +15294,7 @@ NS.RegisterNamedMob(175990, {
 -- === END: 175990 ===
 
 -- === ENTRY: 169250 ===
--- generated: 42dff12ff062
+-- generated: b1136027c30f
 NS.RegisterNamedMob(169250, {
     name = "Rotsting Worker",
     subtitle = "Wasp",
@@ -15628,7 +15308,6 @@ NS.RegisterNamedMob(169250, {
         { "Status", "Killable" },
     },
     summary = [=[Rotsting Workers are wasps located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340649,
@@ -15642,7 +15321,7 @@ NS.RegisterNamedMob(169250, {
 -- === END: 169250 ===
 
 -- === ENTRY: 166000 ===
--- generated: 6be40520bce5
+-- generated: 188fa3ee5a3d
 NS.RegisterNamedMob(166000, {
     name = "Rotting Minion",
     subtitle = "Maldraxxi skeleton",
@@ -15659,7 +15338,6 @@ NS.RegisterNamedMob(166000, {
     summary = [=[
         Rotting Minions are Maldraxxi skeletons summoned by Mortanis at the House of the Chosen in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -15673,7 +15351,7 @@ NS.RegisterNamedMob(166000, {
 -- === END: 166000 ===
 
 -- === ENTRY: 173642 ===
--- generated: 5fe49624a571
+-- generated: cf848c202a47
 NS.RegisterNamedMob(173642, {
     name = "Ruptured Organ",
     subtitle = "Named Creature",
@@ -15685,7 +15363,6 @@ NS.RegisterNamedMob(173642, {
         { "Status", "Destroyable" },
     },
     summary = [=[Ruptured Organs are summoned by various mobs in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340075,
@@ -15741,7 +15418,7 @@ NS.RegisterNamedMob(168711, {
 -- === END: 168711 ===
 
 -- === ENTRY: 167770 ===
--- generated: b7c6339f2715
+-- generated: c2ac63afc36a
 NS.RegisterNamedMob(167770, {
     name = "Slimed Skeleton",
     subtitle = "slime giant",
@@ -15757,7 +15434,6 @@ NS.RegisterNamedMob(167770, {
     summary = [=[
         Slimed Skeletons are slime giants located in the Spike in Maldraxxus. They are created by throwing a Toxic Slime at an Unslimed Skeleton.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326437,
@@ -15804,7 +15480,7 @@ NS.RegisterNamedMob(167356, {
 -- === END: 167356 ===
 
 -- === ENTRY: 167804 ===
--- generated: e9106947dc13
+-- generated: 0fe98525a72e
 NS.RegisterNamedMob(167804, {
     name = "Slimed Queen",
     subtitle = "slime giant",
@@ -15818,7 +15494,6 @@ NS.RegisterNamedMob(167804, {
         { "Status", "Killable" },
     },
     summary = [=[Slimed Queen is a slime giant located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326437,
@@ -15856,7 +15531,7 @@ NS.RegisterNamedMob(169570, {
 -- === END: 169570 ===
 
 -- === ENTRY: 165747 ===
--- generated: 2b3fbb199d14
+-- generated: 1ffdbc99bdf6
 NS.RegisterNamedMob(165747, {
     name = "Champion Shenrak",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -15871,7 +15546,6 @@ NS.RegisterNamedMob(165747, {
         { "Status", "Killable" },
     },
     summary = [=[Champion Shenrak is an abomination located in the House of Constructs in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319889,
@@ -15899,7 +15573,7 @@ NS.RegisterNamedMob(165747, {
 -- === END: 165747 ===
 
 -- === ENTRY: 171368 ===
--- generated: 81d4f990b794
+-- generated: 2e1a4c649d68
 NS.RegisterNamedMob(171368, {
     name = "Skeletal Servitor",
     subtitle = "Maldraxxi skeleton",
@@ -15914,7 +15588,6 @@ NS.RegisterNamedMob(171368, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Servitors are Maldraxxi skeletons located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -15955,7 +15628,7 @@ NS.RegisterNamedMob(172428, {
 -- === END: 172428 ===
 
 -- === ENTRY: slime_giant ===
--- generated: 561b27e1a607
+-- generated: 9bb7915417b7
 NS.RegisterNamedMob("slime_giant", {
     name = "Slime Giant",
     subtitle = "slime giant",
@@ -15969,7 +15642,6 @@ NS.RegisterNamedMob("slime_giant", {
         { "Status", "Killable" },
     },
     summary = [=[Slime Giants are slime giants located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331108,
@@ -15995,7 +15667,7 @@ NS.RegisterNamedMob("slime_giant", {
 -- === END: slime_giant ===
 
 -- === ENTRY: 168403 ===
--- generated: f5f4db1bf7d2
+-- generated: 41c780ff9220
 NS.RegisterNamedMob(168403, {
     name = "Skittering Feaster",
     subtitle = "Devourer",
@@ -16009,7 +15681,6 @@ NS.RegisterNamedMob(168403, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Feasters are devourers located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -16084,7 +15755,7 @@ NS.RegisterNamedMob(168479, {
 -- === END: 168479 ===
 
 -- === ENTRY: 175833 ===
--- generated: a75389122b8e
+-- generated: d9a1746b01fb
 NS.RegisterNamedMob(175833, {
     name = "Skittering Leecher",
     subtitle = "Devourer",
@@ -16099,7 +15770,6 @@ NS.RegisterNamedMob(175833, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Leechers are devourers located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -16164,7 +15834,7 @@ NS.RegisterNamedMob(169568, {
 -- === END: 169568 ===
 
 -- === ENTRY: 165478 ===
--- generated: 595383e3fa0b
+-- generated: 2778d7eb72de
 NS.RegisterNamedMob(165478, {
     name = "Sharrex the Fleshcrafter",
     subtitle = "Maldraxxi skeleton · House of Constructs",
@@ -16181,7 +15851,6 @@ NS.RegisterNamedMob(165478, {
     summary = [=[
         Sharrex the Fleshcrafter is a disciple of Surgeon Stitchflesh found working on the Soulfused Construct with First Apprentice Malkrex in the Flesh Stitchery in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333710,
@@ -16210,7 +15879,7 @@ NS.RegisterNamedMob(165478, {
 -- === END: 165478 ===
 
 -- === ENTRY: 171597 ===
--- generated: 82990a1ade34
+-- generated: d35b27dbe99f
 NS.RegisterNamedMob(171597, {
     name = "Skeletal Vestige",
     subtitle = "Maldraxxi skeleton",
@@ -16224,7 +15893,6 @@ NS.RegisterNamedMob(171597, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Vestiges are Maldraxxi skeletons located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -16242,7 +15910,7 @@ NS.RegisterNamedMob(171597, {
 -- === END: 171597 ===
 
 -- === ENTRY: 166611 ===
--- generated: 248e8d14993b
+-- generated: 89f009c59375
 NS.RegisterNamedMob(166611, {
     name = "Skeletal Competitor",
     subtitle = "Maldraxxi skeleton",
@@ -16258,7 +15926,6 @@ NS.RegisterNamedMob(166611, {
     summary = [=[
         Skeletal Competitors are Maldraxxi skeletons fought in the Theater of Pain in Maldraxxus during the start of the Maldraxxus storyline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328799,
@@ -16291,7 +15958,7 @@ NS.RegisterNamedMob(166611, {
 -- === END: 166611 ===
 
 -- === ENTRY: 171746 ===
--- generated: fb7c01f024ea
+-- generated: 6b6061d40f98
 NS.RegisterNamedMob(171746, {
     name = "Slimelet",
     subtitle = "Ooze",
@@ -16308,7 +15975,6 @@ NS.RegisterNamedMob(171746, {
     summary = [=[
         Slimelets are oozes found along the road around the Theater of Pain in Maldraxxus during Calling the Champions, which have to be avoided during that quest. Friendly ones spawn from the oozes at Glutharn's Decay during Further Gelatinous Research, these have to be collected using the Aqueous Material Accumulator.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331874,
@@ -16375,7 +16041,7 @@ NS.RegisterNamedMob(165132, {
 -- === END: 165132 ===
 
 -- === ENTRY: 162528 ===
--- generated: 8c4920f3fe12
+-- generated: ed3d979541be
 NS.RegisterNamedMob(162528, {
     name = "Smorgas the Feaster",
     subtitle = "Bloodlouse",
@@ -16391,7 +16057,6 @@ NS.RegisterNamedMob(162528, {
     summary = [=[
         Smorgas the Feaster is a bloodlouse located in the Stabbing Wastes in Maldraxxus. It will randomly appear when engaging Ravenous Bloodlice in combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328856,
@@ -16430,7 +16095,7 @@ NS.RegisterNamedMob(162528, {
 -- === END: 162528 ===
 
 -- === ENTRY: 161376 ===
--- generated: 12509e5dddfe
+-- generated: 4fa96e6195cc
 NS.RegisterNamedMob(161376, {
     name = "Steelspine Veteran",
     subtitle = "Maldraxxi abomination",
@@ -16444,7 +16109,6 @@ NS.RegisterNamedMob(161376, {
         { "Location", "Bleak Redoubt, Maldraxxus" },
     },
     summary = [=[Steelspine Veterans are abominations located in Bleak Redoubt in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319843,
@@ -16488,7 +16152,7 @@ NS.RegisterNamedMob(161376, {
 -- === END: 161376 ===
 
 -- === ENTRY: 169703 ===
--- generated: 0fd457983bf5
+-- generated: d35faf6dbe4f
 NS.RegisterNamedMob(169703, {
     name = "Soured-Flesh Growth",
     subtitle = "Soul-rotted flesh",
@@ -16501,7 +16165,6 @@ NS.RegisterNamedMob(169703, {
         { "Location", "Separation Chamber, Maldraxxus" },
     },
     summary = [=[Soured-Flesh Growth is a soul-rotted flesh located in the Separation Chamber in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323689,
@@ -16563,7 +16226,7 @@ NS.RegisterNamedMob(160700, {
 -- === END: 160700 ===
 
 -- === ENTRY: 168324 ===
--- generated: f245b67d27c2
+-- generated: fe034c6a803f
 NS.RegisterNamedMob(168324, {
     name = "Wurtzog Soultap",
     subtitle = "Maldraxxi abomination",
@@ -16577,7 +16240,6 @@ NS.RegisterNamedMob(168324, {
         { "Status", "Killable" },
     },
     summary = [=[Wurtzog Soultap is an abomination located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319417,
@@ -16624,7 +16286,7 @@ NS.RegisterNamedMob(168324, {
 -- === END: 168324 ===
 
 -- === ENTRY: 161395 ===
--- generated: 140941b47747
+-- generated: facaa89b0569
 NS.RegisterNamedMob(161395, {
     name = "Stalwart Death Elemental",
     subtitle = "Death elemental",
@@ -16639,7 +16301,6 @@ NS.RegisterNamedMob(161395, {
         { "Status", "Killable" },
     },
     summary = [=[Stalwart Death Elementals are death elementals located in Bleak Redoubt in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330569,
@@ -16661,7 +16322,7 @@ NS.RegisterNamedMob(161395, {
 -- === END: 161395 ===
 
 -- === ENTRY: soulspliced_veteran ===
--- generated: 8cb4c2925b24
+-- generated: 3353bc79a3e8
 NS.RegisterNamedMob("soulspliced_veteran", {
     name = "Soulspliced Veteran",
     subtitle = "Maldraxxi abomination",
@@ -16675,7 +16336,6 @@ NS.RegisterNamedMob("soulspliced_veteran", {
         { "Status", "Killable" },
     },
     summary = [=[Soulspliced Veterans are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320028,
@@ -16717,7 +16377,7 @@ NS.RegisterNamedMob("soulspliced_veteran", {
 -- === END: soulspliced_veteran ===
 
 -- === ENTRY: 156591 ===
--- generated: 54665e8471ea
+-- generated: e97de5cdf938
 NS.RegisterNamedMob(156591, {
     name = "Steelskin Brutalizer",
     subtitle = "Maldraxxi abomination",
@@ -16731,7 +16391,6 @@ NS.RegisterNamedMob(156591, {
         { "Status", "Killable" },
     },
     summary = [=[Steelskin Brutalizers are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320463,
@@ -16771,7 +16430,7 @@ NS.RegisterNamedMob(156591, {
 -- === END: 156591 ===
 
 -- === ENTRY: 161880 ===
--- generated: 0616286370ea
+-- generated: 2ab06686aec5
 NS.RegisterNamedMob(161880, {
     name = "Spinning Bookshelf",
     subtitle = "Named Creature",
@@ -16781,7 +16440,6 @@ NS.RegisterNamedMob(161880, {
     summary = [=[
         Spinning Bookshelves are one of the trap mechanisms in the Sepulcher of Knowledge's main tower in Maldraxxus during Secrets Among the Shelves. They are located on several of the tower's floors but disappear after the questline is completed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315157,
@@ -16800,7 +16458,7 @@ NS.RegisterNamedMob(161880, {
 -- === END: 161880 ===
 
 -- === ENTRY: 158642 ===
--- generated: e4373cc34eb1
+-- generated: d827bcbd80b1
 NS.RegisterNamedMob(158642, {
     name = "Soul-Rotted Flesh",
     subtitle = "Soul-rotted flesh",
@@ -16814,7 +16472,6 @@ NS.RegisterNamedMob(158642, {
         { "Status", "Killable" },
     },
     summary = [=[Soul-Rotted Flesh are soul-rotted flesh located in the Forgotten Wounds in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323748,
@@ -16832,7 +16489,7 @@ NS.RegisterNamedMob(158642, {
 -- === END: 158642 ===
 
 -- === ENTRY: 173143 ===
--- generated: 39482c32be0a
+-- generated: cc9038bd5788
 NS.RegisterNamedMob(173143, {
     name = "Soul Weaver (Maldraxxus)",
     subtitle = "Banshee · House of Rituals",
@@ -16849,7 +16506,6 @@ NS.RegisterNamedMob(173143, {
     summary = [=[
         Soul Weavers are banshees that periodically spawn during the battle with Kel'Thuzad in Exoramas at the end of The Medallion of Dominion / The Third Fall of Kel'Thuzad.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338665,
@@ -16863,7 +16519,7 @@ NS.RegisterNamedMob(173143, {
 -- === END: 173143 ===
 
 -- === ENTRY: 160479 ===
--- generated: 836fd021e66a
+-- generated: 8f38e4bba2e4
 NS.RegisterNamedMob(160479, {
     name = "Steelskin Linebreaker",
     subtitle = "Maldraxxi abomination",
@@ -16877,7 +16533,6 @@ NS.RegisterNamedMob(160479, {
         { "Status", "Killable" },
     },
     summary = [=[Steelskin Linebreakers are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -16918,7 +16573,7 @@ NS.RegisterNamedMob(160479, {
 -- === END: 160479 ===
 
 -- === ENTRY: 172385 ===
--- generated: 75fee82bf842
+-- generated: ff16b8d94795
 NS.RegisterNamedMob(172385, {
     name = "Smoldering Creeper",
     subtitle = "Ooze",
@@ -16932,7 +16587,6 @@ NS.RegisterNamedMob(172385, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldering Creepers are oozes located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331871,
@@ -16946,7 +16600,7 @@ NS.RegisterNamedMob(172385, {
 -- === END: 172385 ===
 
 -- === ENTRY: 160884 ===
--- generated: 3c87016ce82f
+-- generated: 26cd17cccd29
 NS.RegisterNamedMob(160884, {
     name = "Steelskin Reader",
     subtitle = "Maldraxxi abomination",
@@ -16960,7 +16614,6 @@ NS.RegisterNamedMob(160884, {
         { "Status", "Killable" },
     },
     summary = [=[Steelskin Reader is an abomination located in the Spearhead in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319935,
@@ -17013,7 +16666,7 @@ NS.RegisterNamedMob(173140, {
 -- === END: 173140 ===
 
 -- === ENTRY: 165549 ===
--- generated: f4bfd4f0fc96
+-- generated: 435b1b227104
 NS.RegisterNamedMob(165549, {
     name = "Sour Suckle",
     subtitle = "Ranishu",
@@ -17027,7 +16680,6 @@ NS.RegisterNamedMob(165549, {
         { "Status", "Killable" },
     },
     summary = [=[Sour Suckle is a ranishu located in the Forgotten Wounds in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346305,
@@ -17055,7 +16707,7 @@ NS.RegisterNamedMob(165549, {
 -- === END: 165549 ===
 
 -- === ENTRY: 157669 ===
--- generated: 82e4b4f22526
+-- generated: 239b15cc32e0
 NS.RegisterNamedMob(157669, {
     name = "Steelskin Vanguard",
     subtitle = "Maldraxxi abomination",
@@ -17070,7 +16722,6 @@ NS.RegisterNamedMob(157669, {
         { "Status", "Killable" },
     },
     summary = [=[Steelskin Vanguards are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319935,
@@ -17123,7 +16774,7 @@ NS.RegisterNamedMob(157669, {
 -- === END: 157669 ===
 
 -- === ENTRY: 170065 ===
--- generated: 4a59cbf03b85
+-- generated: c357b9cb1f2e
 NS.RegisterNamedMob(170065, {
     name = "Soulfilled Construct",
     subtitle = "Maldraxxi abomination",
@@ -17139,7 +16790,6 @@ NS.RegisterNamedMob(170065, {
     summary = [=[
         Soulfilled Constructs are Maldraxxi abominations found at the House of Constructs in Maldraxxus during In The Flesh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320028,
@@ -17189,7 +16839,7 @@ NS.RegisterNamedMob(162650, {
 -- === END: 162650 ===
 
 -- === ENTRY: 169704 ===
--- generated: 3255b99ef097
+-- generated: 5a19e8c0e51e
 NS.RegisterNamedMob(169704, {
     name = "Stitched-Wing Hauler",
     subtitle = "Deathroc",
@@ -17203,7 +16853,6 @@ NS.RegisterNamedMob(169704, {
         { "Location", "Maldraxxus" },
     },
     summary = [=[Stitched-Wing Haulers are deathrocs located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331333,
@@ -17224,7 +16873,7 @@ NS.RegisterNamedMob(169704, {
 -- === END: 169704 ===
 
 -- === ENTRY: stitchyard_surgeon ===
--- generated: 4b39b677b5c6
+-- generated: ae7e48f4dd66
 NS.RegisterNamedMob("stitchyard_surgeon", {
     name = "Stitchyard Surgeon",
     subtitle = "Maldraxxi necromancer · House of Constructs",
@@ -17239,7 +16888,6 @@ NS.RegisterNamedMob("stitchyard_surgeon", {
         { "Status", "Killable" },
     },
     summary = [=[Stitchyard Surgeons are Maldraxxi necromancers located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323708,
@@ -17290,7 +16938,7 @@ NS.RegisterNamedMob("stitchyard_surgeon", {
 -- === END: stitchyard_surgeon ===
 
 -- === ENTRY: 167564 ===
--- generated: 2c7233c2431e
+-- generated: 1efd2d9fce2b
 NS.RegisterNamedMob(167564, {
     name = "Summoner Lich",
     subtitle = "Lich",
@@ -17305,7 +16953,6 @@ NS.RegisterNamedMob(167564, {
         { "Status", "Killable" },
     },
     summary = [=[Summoner Liches are liches located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183111,
@@ -17348,7 +16995,7 @@ NS.RegisterNamedMob(167564, {
 -- === END: 167564 ===
 
 -- === ENTRY: 165044 ===
--- generated: 2cffc63cc4d3
+-- generated: 6279f2592b49
 NS.RegisterNamedMob(165044, {
     name = "Stitched Sorter",
     subtitle = "Maldraxxi abomination",
@@ -17362,7 +17009,6 @@ NS.RegisterNamedMob(165044, {
         { "Status", "Killable" },
     },
     summary = [=[Stitched Sorters are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319417,
@@ -17390,7 +17036,7 @@ NS.RegisterNamedMob(165044, {
 -- === END: 165044 ===
 
 -- === ENTRY: 166600 ===
--- generated: 333a31513af1
+-- generated: 26c15634c6a2
 NS.RegisterNamedMob(166600, {
     name = "Summoned Reaper",
     subtitle = "Boneguard",
@@ -17406,7 +17052,6 @@ NS.RegisterNamedMob(166600, {
     summary = [=[
         Summoned Reapers are boneguards found at the Theater of Pain in Maldraxxus during the start of the Maldraxxus storyline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320657,
@@ -17430,7 +17075,7 @@ NS.RegisterNamedMob(166600, {
 -- === END: 166600 ===
 
 -- === ENTRY: 162586 ===
--- generated: ff5514efb5e4
+-- generated: 23f7b39d0349
 NS.RegisterNamedMob(162586, {
     name = "Tahonta",
     subtitle = "Tauralus",
@@ -17444,7 +17089,6 @@ NS.RegisterNamedMob(162586, {
         { "Status", "Killable" },
     },
     summary = [=[Tahonta is a tauralus located in the Stabbing Wastes in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328940,
@@ -17504,7 +17148,7 @@ NS.RegisterNamedMob(165551, {
 -- === END: 165551 ===
 
 -- === ENTRY: 157510 ===
--- generated: efa3139570b6
+-- generated: 1ce55496750a
 NS.RegisterNamedMob(157510, {
     name = "Sycorex",
     subtitle = "Lich",
@@ -17518,7 +17162,6 @@ NS.RegisterNamedMob(157510, {
         { "Status", "Killable" },
     },
     summary = [=[Sycorex is a lich located in the Burning Thicket in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330569,
@@ -17556,7 +17199,7 @@ NS.RegisterNamedMob(157510, {
 -- === END: 157510 ===
 
 -- === ENTRY: 173503 ===
--- generated: 27dc4da0de1b
+-- generated: 762b69c7da9e
 NS.RegisterNamedMob(173503, {
     name = "Studious Acolyte",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -17574,7 +17217,6 @@ NS.RegisterNamedMob(173503, {
     summary = [=[
         Studious Acolytes are Maldraxxi necromancers located in the Grimoirium of the House of Rituals in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315079,
@@ -17642,7 +17284,7 @@ NS.RegisterNamedMob(173774, {
 -- === END: 173774 ===
 
 -- === ENTRY: 173489 ===
--- generated: 978eb2b255b6
+-- generated: c0af359ac352
 NS.RegisterNamedMob(173489, {
     name = "Stitched Abomination",
     subtitle = "Maldraxxi abomination · House of Rituals",
@@ -17657,7 +17299,6 @@ NS.RegisterNamedMob(173489, {
         { "Status", "Killable" },
     },
     summary = [=[Stitched Abominations are Maldraxxi abominations located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320463,
@@ -17679,7 +17320,7 @@ NS.RegisterNamedMob(173489, {
 -- === END: 173489 ===
 
 -- === ENTRY: 166614 ===
--- generated: 984f6a91b3da
+-- generated: 82e7c1405b12
 NS.RegisterNamedMob(166614, {
     name = "Stitched Pitfighter",
     subtitle = "Maldraxxi abomination",
@@ -17695,7 +17336,6 @@ NS.RegisterNamedMob(166614, {
     summary = [=[
         Stitched Pitfighters are Maldraxxi abominations fought in the Theater of Pain in Maldraxxus during the start of the Maldraxxus storyline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -17715,7 +17355,7 @@ NS.RegisterNamedMob(166614, {
 -- === END: 166614 ===
 
 -- === ENTRY: 159685 ===
--- generated: 22bb2be4d16b
+-- generated: 0cdde0c46ed6
 NS.RegisterNamedMob(159685, {
     name = "Stitchyard Apprentice",
     subtitle = "Maldraxxi skeleton",
@@ -17730,7 +17370,6 @@ NS.RegisterNamedMob(159685, {
         { "Status", "Killable" },
     },
     summary = [=[Stitchyard Apprentices are Maldraxxi skeletons found at the Stitchyard in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -17765,7 +17404,7 @@ NS.RegisterNamedMob(159685, {
 -- === END: 159685 ===
 
 -- === ENTRY: 169702 ===
--- generated: c57a5c14bce0
+-- generated: 22095cc64c5d
 NS.RegisterNamedMob(169702, {
     name = "Sutured Fleshfeaster",
     subtitle = "Darkhound",
@@ -17781,7 +17420,6 @@ NS.RegisterNamedMob(169702, {
     summary = [=[
         Sutured Fleshfeasters are darkhounds found handled by Fleshfeaster Handlers at the Stitchyard in Maldraxxus. They see through stealth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331412,
@@ -17795,7 +17433,7 @@ NS.RegisterNamedMob(169702, {
 -- === END: 169702 ===
 
 -- === ENTRY: 159673 ===
--- generated: ff7a51f9d70b
+-- generated: d13d4f1ff6a7
 NS.RegisterNamedMob(159673, {
     name = "Stitchyard Horror",
     subtitle = "Maldraxxi abomination",
@@ -17810,7 +17448,6 @@ NS.RegisterNamedMob(159673, {
         { "Status", "Killable" },
     },
     summary = [=[Stitchyard Horrors are Maldraxxi abominations found at the Stitchyard in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323708,
@@ -17841,7 +17478,7 @@ NS.RegisterNamedMob(159673, {
 -- === END: 159673 ===
 
 -- === ENTRY: 173463 ===
--- generated: 347506f88cea
+-- generated: b0e1d0decf5d
 NS.RegisterNamedMob(173463, {
     name = "Stitchyard Specialist",
     subtitle = "Maldraxxi necromancer",
@@ -17857,7 +17494,6 @@ NS.RegisterNamedMob(173463, {
     summary = [=[
         Stitchyard Specialists are Maldraxxi necromancers found inside the tower at the House of Constructs in Maldraxxus during Gharmal's Tower (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318312,
@@ -17876,7 +17512,7 @@ NS.RegisterNamedMob(173463, {
 -- === END: 173463 ===
 
 -- === ENTRY: 166370 ===
--- generated: 69e1a0033130
+-- generated: b0b236a28ead
 NS.RegisterNamedMob(166370, {
     name = "Swarm Mother",
     subtitle = "Wasp",
@@ -17892,7 +17528,6 @@ NS.RegisterNamedMob(166370, {
     summary = [=[
         Swarm Mothers are wasps found at the Forgotten Wounds in Maldraxxus. They drop no loot, but can be skinned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -17918,7 +17553,7 @@ NS.RegisterNamedMob(166370, {
 -- === END: 166370 ===
 
 -- === ENTRY: 167832 ===
--- generated: 5380836d0408
+-- generated: f68e70864858
 NS.RegisterNamedMob(167832, {
     name = "Unslimed Skeleton",
     subtitle = "Maldraxxi skeleton",
@@ -17937,7 +17572,6 @@ NS.RegisterNamedMob(167832, {
 
         Throwing a Toxic Slime at one will change its model to that of a slime giant.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -17965,7 +17599,7 @@ NS.RegisterNamedMob(167832, {
 -- === END: 167832 ===
 
 -- === ENTRY: 171387 ===
--- generated: e3588de7ea94
+-- generated: c282200db0e3
 NS.RegisterNamedMob(171387, {
     name = "Ur'dag",
     subtitle = "Lich",
@@ -17979,7 +17613,6 @@ NS.RegisterNamedMob(171387, {
         { "Status", "Killable" },
     },
     summary = [=[Ur'dag is a lich located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -18022,7 +17655,7 @@ NS.RegisterNamedMob(171387, {
 -- === END: 171387 ===
 
 -- === ENTRY: 161410 ===
--- generated: 88670969d263
+-- generated: 71f3d260028d
 NS.RegisterNamedMob(161410, {
     name = "Siegemaster Traxon",
     subtitle = "Maldraxxi abomination",
@@ -18036,7 +17669,6 @@ NS.RegisterNamedMob(161410, {
         { "Status", "Killable" },
     },
     summary = [=[Siegemaster Traxon is an abomination located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -18072,7 +17704,7 @@ NS.RegisterNamedMob(161410, {
 -- === END: 161410 ===
 
 -- === ENTRY: 168388 ===
--- generated: 7bec6308ae27
+-- generated: c57b0281d4c7
 NS.RegisterNamedMob(168388, {
     name = "Tufted Bonesnout",
     subtitle = "Bloodtusk",
@@ -18088,7 +17720,6 @@ NS.RegisterNamedMob(168388, {
     summary = [=[
         Tufted Bonesnouts are bloodtusks located at Blackhound Outpost and north of the Theater of Pain in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322930,
@@ -18102,7 +17733,7 @@ NS.RegisterNamedMob(168388, {
 -- === END: 168388 ===
 
 -- === ENTRY: 170662 ===
--- generated: 418376e21413
+-- generated: ac5ab24a3abd
 NS.RegisterNamedMob(170662, {
     name = "Tome of War",
     subtitle = "Flying tome",
@@ -18118,7 +17749,6 @@ NS.RegisterNamedMob(170662, {
     summary = [=[
         Tomes of War are flying tomes that roam the interior of the Sepulcher of Knowledge's main tower in Maldraxxus. In addition, they can be summoned by the Archivist at the top of the tower.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277010,
@@ -18145,7 +17775,7 @@ NS.RegisterNamedMob(170662, {
 -- === END: 170662 ===
 
 -- === ENTRY: 167304 ===
--- generated: cdc658da4a0a
+-- generated: cb9f774554ad
 NS.RegisterNamedMob(167304, {
     name = "Toxin Engineer Krax",
     subtitle = "Lich",
@@ -18159,7 +17789,6 @@ NS.RegisterNamedMob(167304, {
         { "Status", "Killable" },
     },
     summary = [=[Toxin Engineer Krax is a lich located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -18199,7 +17828,7 @@ NS.RegisterNamedMob(167304, {
 -- === END: 167304 ===
 
 -- === ENTRY: 174024 ===
--- generated: 2963cf3f6048
+-- generated: e815aa092dd1
 NS.RegisterNamedMob(174024, {
     name = "Transport Fleshroc",
     subtitle = "Deathroc",
@@ -18213,7 +17842,6 @@ NS.RegisterNamedMob(174024, {
         { "Status", "Killable" },
     },
     summary = [=[Transport Fleshrocs are deathrocs located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331333,
@@ -18227,7 +17855,7 @@ NS.RegisterNamedMob(174024, {
 -- === END: 174024 ===
 
 -- === ENTRY: 162874 ===
--- generated: c2f50d44dcf7
+-- generated: bc34b3abd6c6
 NS.RegisterNamedMob(162874, {
     name = "Ti'or",
     subtitle = "Naaru",
@@ -18244,7 +17872,6 @@ NS.RegisterNamedMob(162874, {
     summary = [=[
         Ti'or is a dark naaru located in the Theater of Pain in Maldraxxus. It appears Ti'or was captured by Cartel Au.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 337876,
@@ -18297,7 +17924,7 @@ NS.RegisterNamedMob(162874, {
 -- === END: 162874 ===
 
 -- === ENTRY: 159636 ===
--- generated: d9b0bdca7f4f
+-- generated: bb503d0477fc
 NS.RegisterNamedMob(159636, {
     name = "Toc the Incessant",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -18314,7 +17941,6 @@ NS.RegisterNamedMob(159636, {
     summary = [=[
         Toc the Incessant is an abomination located in the House of Constructs camp on the west side of Akarek's Tears in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319935,
@@ -18349,7 +17975,7 @@ NS.RegisterNamedMob(159636, {
 -- === END: 159636 ===
 
 -- === ENTRY: 158040 ===
--- generated: 0afef7863c03
+-- generated: dd4bfa6919bb
 NS.RegisterNamedMob(158040, {
     name = "Unbound Deathwalker",
     subtitle = "Death elemental",
@@ -18363,7 +17989,6 @@ NS.RegisterNamedMob(158040, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Deathwalkers are death elementals roaming the Iron Trench in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330569,
@@ -18381,7 +18006,7 @@ NS.RegisterNamedMob(158040, {
 -- === END: 158040 ===
 
 -- === ENTRY: 157028 ===
--- generated: 2b0ccb3e0445
+-- generated: 31c0fd4928b1
 NS.RegisterNamedMob(157028, {
     name = "Thalrix the Slicer",
     subtitle = "Maldraxxi abomination",
@@ -18395,7 +18020,6 @@ NS.RegisterNamedMob(157028, {
         { "Status", "Killable" },
     },
     summary = [=[Thalrix the Slicer is an abomination located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320463,
@@ -18417,7 +18041,7 @@ NS.RegisterNamedMob(157028, {
 -- === END: 157028 ===
 
 -- === ENTRY: 164312 ===
--- generated: 0d25bf0c9929
+-- generated: 6aed3e49c714
 NS.RegisterNamedMob(164312, {
     name = "Taloned Flayedwing",
     subtitle = "Flayedwing",
@@ -18431,7 +18055,6 @@ NS.RegisterNamedMob(164312, {
         { "Status", "Killable" },
     },
     summary = [=[Taloned Flayedwings are flayedwings located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319998,
@@ -18454,7 +18077,7 @@ NS.RegisterNamedMob(164312, {
 -- === END: 164312 ===
 
 -- === ENTRY: 170573 ===
--- generated: 688bb3162bef
+-- generated: 4eac91a38107
 NS.RegisterNamedMob(170573, {
     name = "Forgemaster Teo",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -18469,7 +18092,6 @@ NS.RegisterNamedMob(170573, {
         { "Status", "Killable" },
     },
     summary = [=[Forgemaster Teo is a Maldraxxi gladiator located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319957,
@@ -18517,7 +18139,7 @@ NS.RegisterNamedMob(162761, {
 -- === END: 162761 ===
 
 -- === ENTRY: 171289 ===
--- generated: e4c36f75c047
+-- generated: 357f94bb2e00
 NS.RegisterNamedMob(171289, {
     name = "Turbulent Juice",
     subtitle = "Ooze",
@@ -18531,7 +18153,6 @@ NS.RegisterNamedMob(171289, {
         { "Status", "Killable" },
     },
     summary = [=[Turbulent Juice are oozes located at the House of Plagues in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331069,
@@ -18580,7 +18201,7 @@ NS.RegisterNamedMob(166106, {
 -- === END: 166106 ===
 
 -- === ENTRY: 185813 ===
--- generated: ebfbbefea4ad
+-- generated: 41951303d7ec
 NS.RegisterNamedMob(185813, {
     name = "Undiluted Plague",
     subtitle = "Ooze",
@@ -18594,7 +18215,6 @@ NS.RegisterNamedMob(185813, {
         { "Status", "Killable" },
     },
     summary = [=[Undiluted Plagues are oozes found at the House of Plagues in Maldraxxus. They move very slowly.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331874,
@@ -18616,7 +18236,7 @@ NS.RegisterNamedMob(185813, {
 -- === END: 185813 ===
 
 -- === ENTRY: 166592 ===
--- generated: 84297c87cbbb
+-- generated: abb42d4d67bf
 NS.RegisterNamedMob(166592, {
     name = "Trained Hellhound",
     subtitle = "Helhound",
@@ -18632,7 +18252,6 @@ NS.RegisterNamedMob(166592, {
     summary = [=[
         Trained Hellhounds are helhounds found at the Theater of Pain in Maldraxxus during the start of the Maldraxxus storyline.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333929,
@@ -18663,7 +18282,7 @@ NS.RegisterNamedMob(166592, {
 -- === END: 166592 ===
 
 -- === ENTRY: 159050 ===
--- generated: 7ae21656dbe4
+-- generated: 782388c19152
 NS.RegisterNamedMob(159050, {
     name = "Uncontrolled Animate",
     subtitle = "Maldraxxi skeleton",
@@ -18679,7 +18298,6 @@ NS.RegisterNamedMob(159050, {
     summary = [=[
         Uncontrolled Animates are Maldraxxi skeletons found at the Burning Thicket in Maldraxxus during Battles Won Long Ago (Burning Thicket).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -18693,7 +18311,7 @@ NS.RegisterNamedMob(159050, {
 -- === END: 159050 ===
 
 -- === ENTRY: 165587 ===
--- generated: 40619f1437be
+-- generated: 1e5cb5eede8b
 NS.RegisterNamedMob(165587, {
     name = "Untested Warflesh",
     subtitle = "Maldraxxi abomination",
@@ -18707,7 +18325,6 @@ NS.RegisterNamedMob(165587, {
         { "Status", "Killable" },
     },
     summary = [=[Untested Warfleshes are Maldraxxi abominations found at the Stitchyard in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319935,
@@ -18735,7 +18352,7 @@ NS.RegisterNamedMob(165587, {
 -- === END: 165587 ===
 
 -- === ENTRY: 169190 ===
--- generated: 000e50e8fcca
+-- generated: 4db45e7f9f79
 NS.RegisterNamedMob(169190, {
     name = "Vengeful Bonetusk Sow",
     subtitle = "Bloodtusk",
@@ -18749,7 +18366,6 @@ NS.RegisterNamedMob(169190, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Bonetusk Sows are bloodtusks located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322930,
@@ -18763,7 +18379,7 @@ NS.RegisterNamedMob(169190, {
 -- === END: 169190 ===
 
 -- === ENTRY: 160996 ===
--- generated: 1ec328133a1f
+-- generated: 6c4a5902127e
 NS.RegisterNamedMob(160996, {
     name = "Munitioner Vizic",
     subtitle = "Maldraxxi abomination",
@@ -18777,7 +18393,6 @@ NS.RegisterNamedMob(160996, {
         { "Status", "Killable" },
     },
     summary = [=[Munitioner Vizic is a Maldraxxi abomination located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320007,
@@ -18802,7 +18417,7 @@ NS.RegisterNamedMob(160996, {
 -- === END: 160996 ===
 
 -- === ENTRY: 172873 ===
--- generated: 2d4bf4644be3
+-- generated: c6cc5286f77e
 NS.RegisterNamedMob(172873, {
     name = "Vo'treus the Keyguard",
     subtitle = "Boneguard · House of Constructs",
@@ -18819,7 +18434,6 @@ NS.RegisterNamedMob(172873, {
     summary = [=[
         Vo'treus the Keyguard is a boneguard that spawns atop the apex of the Zerekriss in Maldraxxus after the player interacts with the Runic Keyhole during Keys to the Ruin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320657,
@@ -18862,7 +18476,7 @@ NS.RegisterNamedMob(172873, {
 -- === END: 172873 ===
 
 -- === ENTRY: 172391 ===
--- generated: 642dd0a10517
+-- generated: e9bf24e608b9
 NS.RegisterNamedMob(172391, {
     name = "Virulent Globule",
     subtitle = "Ooze",
@@ -18876,7 +18490,6 @@ NS.RegisterNamedMob(172391, {
         { "Status", "Killable" },
     },
     summary = [=[Virulent Globule is an ooze located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331069,
@@ -18892,7 +18505,7 @@ NS.RegisterNamedMob(172391, {
 -- === END: 172391 ===
 
 -- === ENTRY: 174031 ===
--- generated: 67709fe67c68
+-- generated: 2616f7021a75
 NS.RegisterNamedMob(174031, {
     name = "Sorcerer Vutral",
     subtitle = "Maldraxxi necromancer",
@@ -18906,7 +18519,6 @@ NS.RegisterNamedMob(174031, {
         { "Status", "Killable" },
     },
     summary = [=[Sorcerer Vutral is a Maldraxxi necromancer located in the Vault of Souls in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332650,
@@ -18934,7 +18546,7 @@ NS.RegisterNamedMob(174031, {
 -- === END: 174031 ===
 
 -- === ENTRY: 166676 ===
--- generated: e8137851676c
+-- generated: 22b89d06c76c
 NS.RegisterNamedMob(166676, {
     name = "Voracious Slopslurper",
     subtitle = "Bloodtusk",
@@ -18948,7 +18560,6 @@ NS.RegisterNamedMob(166676, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Slopslurpers are bloodtusks located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322930,
@@ -18966,7 +18577,7 @@ NS.RegisterNamedMob(166676, {
 -- === END: 166676 ===
 
 -- === ENTRY: 171290 ===
--- generated: 1bb019733c39
+-- generated: 07affe9a085d
 NS.RegisterNamedMob(171290, {
     name = "Volatile Jelly",
     subtitle = "Ooze",
@@ -18980,7 +18591,6 @@ NS.RegisterNamedMob(171290, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Jellies are oozes located at the House of Plagues in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319070,
@@ -19003,7 +18613,7 @@ NS.RegisterNamedMob(171290, {
 -- === END: 171290 ===
 
 -- === ENTRY: 162853 ===
--- generated: a102ececad6d
+-- generated: a382dde9aa71
 NS.RegisterNamedMob(162853, {
     name = "Unbreakable Urtz",
     subtitle = "Molten giant",
@@ -19017,7 +18627,6 @@ NS.RegisterNamedMob(162853, {
         { "Status", "Killable" },
     },
     summary = [=[Unbreakable Urtz is a molten giant located in the Theater of Pain in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336958,
@@ -19082,7 +18691,7 @@ NS.RegisterNamedMob(162853, {
 -- === END: 162853 ===
 
 -- === ENTRY: 157096 ===
--- generated: 5edb4d7cddac
+-- generated: cb11e29476ce
 NS.RegisterNamedMob(157096, {
     name = "Violent Animate",
     subtitle = "Maldraxxi skeleton",
@@ -19096,7 +18705,6 @@ NS.RegisterNamedMob(157096, {
         { "Status", "Killable" },
     },
     summary = [=[Violent Animates are Maldraxxi skeletons located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -19114,7 +18722,7 @@ NS.RegisterNamedMob(157096, {
 -- === END: 157096 ===
 
 -- === ENTRY: 159856 ===
--- generated: 12e5db9e574a
+-- generated: 598147c2ed1f
 NS.RegisterNamedMob(159856, {
     name = "Virulent Pest",
     subtitle = "Beetle",
@@ -19128,7 +18736,6 @@ NS.RegisterNamedMob(159856, {
         { "Status", "Killable" },
     },
     summary = [=[Virulent Pests are beetles located in the Valley of a Thousand Legs in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323860,
@@ -19155,7 +18762,7 @@ NS.RegisterNamedMob(159856, {
 -- === END: 159856 ===
 
 -- === ENTRY: 157309 ===
--- generated: f58902408d16
+-- generated: 5e0a7de06654
 NS.RegisterNamedMob(157309, {
     name = "Violet Mistake",
     subtitle = "Ooze",
@@ -19170,7 +18777,6 @@ NS.RegisterNamedMob(157309, {
     summary = [=[
         The Violet Mistake is an ooze that can be created using the Pool of Mixed Monstrosities at the House of Plagues in Maldraxxus. It will spawn if the pool is filled primarily with equal amounts of Viscous Oil and Mephitic Goo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340315,
@@ -19198,7 +18804,7 @@ NS.RegisterNamedMob(157309, {
 -- === END: 157309 ===
 
 -- === ENTRY: 164751 ===
--- generated: 45a22e8aa1d2
+-- generated: a4245868763a
 NS.RegisterNamedMob(164751, {
     name = "Vicious Warbanner",
     subtitle = "Banner",
@@ -19215,7 +18821,6 @@ NS.RegisterNamedMob(164751, {
     summary = [=[
         Vicious Warbanners are banners summoned by various mobs across Maldraxxus. They cause any mob or player standing near them to deal 20% increased damage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320707,
@@ -19259,7 +18864,7 @@ NS.RegisterNamedMob(164834, {
 -- === END: 164834 ===
 
 -- === ENTRY: vestigial_animate ===
--- generated: 22d6ff5b6852
+-- generated: e54151e1fdc8
 NS.RegisterNamedMob("vestigial_animate", {
     name = "Vestigial Animate",
     subtitle = "Abomination leftover · House of Constructs",
@@ -19276,7 +18881,6 @@ NS.RegisterNamedMob("vestigial_animate", {
     summary = [=[
         Vestigial Animates are abomination leftovers submerged in the ripening pond at the center of the House of Constructs in Maldraxxus. They can be extracted and killed with a Harvesting Hook during Give Them a Hand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -19299,7 +18903,7 @@ NS.RegisterNamedMob("vestigial_animate", {
 -- === END: vestigial_animate ===
 
 -- === ENTRY: 162114 ===
--- generated: a0c40357c672
+-- generated: 3b45da1f4c05
 NS.RegisterNamedMob(162114, {
     name = "Appraiser Vix",
     subtitle = "Maldraxxi abomination",
@@ -19313,7 +18917,6 @@ NS.RegisterNamedMob(162114, {
         { "Status", "Killable" },
     },
     summary = [=[Appraiser Vix is an abomination located in High Stand in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345414,
@@ -19349,7 +18952,7 @@ NS.RegisterNamedMob(162114, {
 -- === END: 162114 ===
 
 -- === ENTRY: 174679 ===
--- generated: 8a698d498f2d
+-- generated: 018080ebd8d3
 NS.RegisterNamedMob(174679, {
     name = "Forgehand Veris",
     subtitle = "Maldraxxi skeleton",
@@ -19363,7 +18966,6 @@ NS.RegisterNamedMob(174679, {
         { "Status", "Killable" },
     },
     summary = [=[Forgehand Veris is a Maldraxxi skeleton located in the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -19385,7 +18987,7 @@ NS.RegisterNamedMob(174679, {
 -- === END: 174679 ===
 
 -- === ENTRY: 236023 ===
--- generated: f810824b88ee
+-- generated: 3d133358f30d
 NS.RegisterNamedMob(236023, {
     name = "Grand Ritualist Vorax",
     subtitle = "Lich",
@@ -19399,7 +19001,6 @@ NS.RegisterNamedMob(236023, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Ritualist Vorax is a lich found at Glutharn's Decay in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321216,
@@ -19461,7 +19062,7 @@ NS.RegisterNamedMob(174402, {
 -- === END: 174402 ===
 
 -- === ENTRY: 169732 ===
--- generated: af9642ed0a99
+-- generated: 8828141ff18c
 NS.RegisterNamedMob(169732, {
     name = "Vile Wasp",
     subtitle = "Wasp",
@@ -19475,7 +19076,6 @@ NS.RegisterNamedMob(169732, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Wasps are wasps found at the Separation Chamber in Maldraxxus. They drop no loot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338955,
@@ -19501,7 +19101,7 @@ NS.RegisterNamedMob(169732, {
 -- === END: 169732 ===
 
 -- === ENTRY: 174410 ===
--- generated: 7d7c43005c5b
+-- generated: 857ac245b302
 NS.RegisterNamedMob(174410, {
     name = "Voracious Gorger (Maldraxxus)",
     subtitle = "Devourer",
@@ -19515,7 +19115,6 @@ NS.RegisterNamedMob(174410, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Gorgers are devourers found at the Sepulcher of Knowledge in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -19536,7 +19135,7 @@ NS.RegisterNamedMob(174410, {
 -- === END: 174410 ===
 
 -- === ENTRY: 159759 ===
--- generated: e22efd2f7421
+-- generated: 167337c87820
 NS.RegisterNamedMob(159759, {
     name = "Warstitched Surgeon",
     subtitle = "Maldraxxi necromancer · House of Constructs",
@@ -19552,7 +19151,6 @@ NS.RegisterNamedMob(159759, {
         { "Status", "Killable" },
     },
     summary = [=[Warstitched Surgeons are Maldraxxi necromancers located in the House of Constructs in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318319,
@@ -19581,7 +19179,7 @@ NS.RegisterNamedMob(159759, {
 -- === END: 159759 ===
 
 -- === ENTRY: 164838 ===
--- generated: 5ad46455d375
+-- generated: 51404334c8ef
 NS.RegisterNamedMob(164838, {
     name = "Wildhide",
     subtitle = "Maldraxxi gladiator",
@@ -19595,7 +19193,6 @@ NS.RegisterNamedMob(164838, {
         { "Status", "Killable" },
     },
     summary = [=[Wildhide is a Maldraxxi gladiator located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319957,
@@ -19634,7 +19231,7 @@ NS.RegisterNamedMob(174654, {
 -- === END: 174654 ===
 
 -- === ENTRY: 168697 ===
--- generated: f99812aa86f1
+-- generated: 30abe9c65072
 NS.RegisterNamedMob(168697, {
     name = "Woeblade",
     subtitle = "Maldraxxi abomination · House of Constructs",
@@ -19651,7 +19248,6 @@ NS.RegisterNamedMob(168697, {
     summary = [=[
         Woeblade is a kyrian abomination located at the southwestern end of the Hall of Chains in Maldraxxus during the Kyrian and Necrolords Campaigns. It is an amalgamation of kyrian disciples captured from Bastion's Temple of Courage; Xandria calls it one of the House of Constructs' "most vile creations" and "an atrocity beyond any other".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340073,
@@ -19700,7 +19296,7 @@ NS.RegisterNamedMob(168697, {
 -- === END: 168697 ===
 
 -- === ENTRY: 177731 ===
--- generated: e242cf2b5990
+-- generated: 952bf6d23a43
 NS.RegisterNamedMob(177731, {
     name = "Zelmany",
     subtitle = "Lich",
@@ -19714,7 +19310,6 @@ NS.RegisterNamedMob(177731, {
         { "Status", "Killable" },
     },
     summary = [=[Zelmany is a lich located on the Rotting Mound in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -19764,7 +19359,7 @@ NS.RegisterNamedMob(177731, {
 -- === END: 177731 ===
 
 -- === ENTRY: 169825 ===
--- generated: 070b5d6f415e
+-- generated: 3e591df9e904
 NS.RegisterNamedMob(169825, {
     name = "Warstitched Hound",
     subtitle = "Darkhound · House of Constructs",
@@ -19779,7 +19374,6 @@ NS.RegisterNamedMob(169825, {
         { "Status", "Killable" },
     },
     summary = [=[Warstitched Hounds are darkhounds located in the House of Constructs in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 331412,
@@ -19801,7 +19395,7 @@ NS.RegisterNamedMob(169825, {
 -- === END: 169825 ===
 
 -- === ENTRY: 162872 ===
--- generated: 6a1550637e49
+-- generated: 4e1dc9b71cdf
 NS.RegisterNamedMob(162872, {
     name = "Xantuth the Blighted",
     subtitle = "Undead dragon",
@@ -19814,7 +19408,6 @@ NS.RegisterNamedMob(162872, {
         { "Location", "Theater of Pain, Maldraxxus" },
     },
     summary = [=[Xantuth the Blighted is an undead dragon located in the Theater of Pain in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332646,
@@ -19862,7 +19455,7 @@ NS.RegisterNamedMob(162872, {
 -- === END: 162872 ===
 
 -- === ENTRY: 157125 ===
--- generated: 5d4c098a8de4
+-- generated: f074feb34627
 NS.RegisterNamedMob(157125, {
     name = "Zargox the Reborn",
     subtitle = "Boneguard",
@@ -19878,7 +19471,6 @@ NS.RegisterNamedMob(157125, {
     summary = [=[
         Zargox the Reborn is a boneguard located at the Ossein Foundry in Maldraxxus. It can be summoned by using an Ani-Matter Orb near the Bone Mass atop a platform on the southern end of the foundry.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306492,
@@ -19931,7 +19523,7 @@ NS.RegisterNamedMob(157125, {
 -- === END: 157125 ===
 
 -- === ENTRY: 171358 ===
--- generated: bb067ff32d9d
+-- generated: 60897823f0a4
 NS.RegisterNamedMob(171358, {
     name = "Vyraz Chosen",
     subtitle = "Maldraxxi gladiator · House of the Chosen",
@@ -19946,7 +19538,6 @@ NS.RegisterNamedMob(171358, {
         { "Status", "Killable" },
     },
     summary = [=[Vyraz Chosen are Maldraxxi gladiators located at the House of the Chosen in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -19978,7 +19569,7 @@ NS.RegisterNamedMob(171358, {
 -- === END: 171358 ===
 
 -- === ENTRY: 160059 ===
--- generated: 9792b26326c0
+-- generated: 125bb844c515
 NS.RegisterNamedMob(160059, {
     name = "Taskmaster Xox",
     subtitle = "Maldraxxi abomination",
@@ -19994,7 +19585,6 @@ NS.RegisterNamedMob(160059, {
     summary = [=[
         Taskmaster Xox is an abomination located in Akarek's Tears in Maldraxxus. He appears after killing Taskmaster Joyless, Taskmaster Mortis, or Taskmaster Bloata.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340073,
@@ -20059,7 +19649,7 @@ NS.RegisterNamedMob(160059, {
 -- === END: 160059 ===
 
 -- === ENTRY: 172221 ===
--- generated: 616f58bf749d
+-- generated: 2c644f984519
 NS.RegisterNamedMob(172221, {
     name = "Wretched Assistant",
     subtitle = "Maldraxxi abomination",
@@ -20073,7 +19663,6 @@ NS.RegisterNamedMob(172221, {
         { "Status", "Killable" },
     },
     summary = [=[Wretched Assistants are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319266,
@@ -20091,7 +19680,7 @@ NS.RegisterNamedMob(172221, {
 -- === END: 172221 ===
 
 -- === ENTRY: 165208 ===
--- generated: 4cc3a7c22dbc
+-- generated: aeb9e9c540b1
 NS.RegisterNamedMob(165208, {
     name = "Warstitched Guard",
     subtitle = "Maldraxxi abomination",
@@ -20106,7 +19695,6 @@ NS.RegisterNamedMob(165208, {
         { "Status", "Killable" },
     },
     summary = [=[Warstitched Guards are abominations located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319266,
@@ -20154,7 +19742,7 @@ NS.RegisterNamedMob(165208, {
 -- === END: 165208 ===
 
 -- === ENTRY: 168723 ===
--- generated: 8a971f93f21a
+-- generated: 87802c683529
 NS.RegisterNamedMob(168723, {
     name = "Manipulator Zalisar",
     subtitle = "Aranakk · House of Eyes",
@@ -20171,7 +19759,6 @@ NS.RegisterNamedMob(168723, {
     summary = [=[
         Manipulator Zalisar is an aranakk located in the Sightless Hold in Maldraxxus. He had briefly taken control of the remnants of the House of Eyes following the fall of the House.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328770,
@@ -20199,7 +19786,7 @@ NS.RegisterNamedMob(168723, {
 -- === END: 168723 ===
 
 -- === ENTRY: 161398 ===
--- generated: ea33758ad6ef
+-- generated: 6fca6536d8fc
 NS.RegisterNamedMob(161398, {
     name = "Vyraz Bladesworn",
     subtitle = "Maldraxxi gladiator",
@@ -20212,7 +19799,6 @@ NS.RegisterNamedMob(161398, {
         { "Location", "Bleak Redoubt, Maldraxxus" },
     },
     summary = [=[Vyraz Bladesworn are gladiators located in Bleak Redoubt in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -20256,7 +19842,7 @@ NS.RegisterNamedMob(161398, {
 -- === END: 161398 ===
 
 -- === ENTRY: 165007 ===
--- generated: 4904e95bfb8f
+-- generated: 7ff83ee51123
 NS.RegisterNamedMob(165007, {
     name = "Architect Xeeli",
     subtitle = "Maldraxxi necromancer · House of Rituals",
@@ -20273,7 +19859,6 @@ NS.RegisterNamedMob(165007, {
     summary = [=[
         Architect Xeeli is a necromancer of the House of Rituals located in northern Gluthern's Decay in Maldraxxus. She is one of three architects for Mor'Bitan's ritual on the Rotting Mound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321216,
@@ -20303,7 +19888,7 @@ NS.RegisterNamedMob(165007, {
 -- === END: 165007 ===
 
 -- === ENTRY: vyraz ===
--- generated: 48479f285188
+-- generated: cf4b3162e80b
 NS.RegisterNamedMob("vyraz", {
     name = "Vyraz",
     subtitle = "Maldraxxi gladiator · House of the Chosen, Mawsworn\nHouse of Constructs, House of Rituals (allied)",
@@ -20320,7 +19905,6 @@ NS.RegisterNamedMob("vyraz", {
     summary = [=[
         Margrave Vyraz was the self-proclaimed ruler of Maldraxxus' House of the Chosen. Originally known as Baron Vyraz, he served under Margrave Krexus as one of the house's two barons, but later revealed himself to be a traitor working with the Mawsworn and their allies, killed Krexus, and took control of the house. He subsequently stationed himself with Helya in the Maw, but was slain by Baroness Draka and her allies during the covenants' attack on Desmotaeron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320679,
@@ -20451,7 +20035,7 @@ NS.RegisterNamedMob("vyraz", {
 -- === END: vyraz ===
 
 -- === ENTRY: 162818 ===
--- generated: 629958bfb785
+-- generated: 31ab912672f0
 NS.RegisterNamedMob(162818, {
     name = "Wartusk",
     subtitle = "Bloodtusk",
@@ -20467,7 +20051,6 @@ NS.RegisterNamedMob(162818, {
     summary = [=[
         Wartusk is a bloodtusk located just outside the Spire of War in Maldraxxus. It is the mount of Warbringer Mal'Korak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340376,
@@ -20502,7 +20085,7 @@ NS.RegisterNamedMob(167354, {
 -- === END: 167354 ===
 
 -- === ENTRY: 165214 ===
--- generated: 6d67e51ea1c2
+-- generated: 05698dd2041b
 NS.RegisterNamedMob(165214, {
     name = "Warstitched Salvager",
     subtitle = "Abomination leftover",
@@ -20516,7 +20099,6 @@ NS.RegisterNamedMob(165214, {
         { "Status", "Killable" },
     },
     summary = [=[Warstitched Salvagers are abomination leftovers found at the House of Constructs in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320671,
@@ -20556,7 +20138,7 @@ NS.RegisterNamedMob(170781, {
 -- === END: 170781 ===
 
 -- === ENTRY: 174376 ===
--- generated: efef93812feb
+-- generated: 063daa17232a
 NS.RegisterNamedMob(174376, {
     name = "Zymet",
     subtitle = "Lich · House of Rituals",
@@ -20571,7 +20153,6 @@ NS.RegisterNamedMob(174376, {
         { "Status", "Killable" },
     },
     summary = [=[Zymet is a lich located in the Reagentry of the House of Rituals in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330926,
@@ -20613,7 +20194,7 @@ NS.RegisterNamedMob(174376, {
 -- === END: 174376 ===
 
 -- === ENTRY: 169795 ===
--- generated: 65a4f3b95a5d
+-- generated: 12fd21b4642a
 NS.RegisterNamedMob(169795, {
     name = "Zombified Ashen Wasp",
     subtitle = "Ravager wasp",
@@ -20627,7 +20208,6 @@ NS.RegisterNamedMob(169795, {
         { "Status", "Killable" },
     },
     summary = [=[Zombified Ashen Wasps are ravager wasps located in Maldraxxus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340649,

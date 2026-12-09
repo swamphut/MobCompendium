@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 153465 ===
--- generated: eb3ae135fe9e
+-- generated: 49149fba61a1
 NS.RegisterNamedMob(153465, {
     name = "Abducted Scraphound",
     subtitle = "Mechanical wolf",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(153465, {
         { "Status", "Destroyable" },
     },
     summary = [=[Abducted Scraphounds are mechanical wolves located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298894,
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(153465, {
 -- === END: 153465 ===
 
 -- === ENTRY: 154152 ===
--- generated: df8b7761a25e
+-- generated: 732f380d0093
 NS.RegisterNamedMob(154152, {
     name = "Anodized Sentry",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -47,7 +46,6 @@ NS.RegisterNamedMob(154152, {
         { "Status", "Killable" },
     },
     summary = [=[Anodized Sentries are Mechagon mechagnomes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299428,
@@ -104,7 +102,7 @@ NS.RegisterNamedMob(154152, {
 -- === END: 154152 ===
 
 -- === ENTRY: 154700 ===
--- generated: cc57472deccd
+-- generated: 91d63c813ea7
 NS.RegisterNamedMob(154700, {
     name = "Aerial Enforcer XZ-9",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -122,7 +120,6 @@ NS.RegisterNamedMob(154700, {
     summary = [=[
         Aerial Enforcers XZ-9 are Mechagon mechagnomes found circling in aerial units above the Western Spray on Mechagon Island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299198,
@@ -140,7 +137,7 @@ NS.RegisterNamedMob(154700, {
 -- === END: 154700 ===
 
 -- === ENTRY: 151934 ===
--- generated: f205506ec0a0
+-- generated: 162d13778d35
 NS.RegisterNamedMob(151934, {
     name = "Arachnoid Harvester",
     subtitle = "Mechanical spider",
@@ -156,7 +153,6 @@ NS.RegisterNamedMob(151934, {
     summary = [=[
         The Arachnoid Harvester is a mechanical spider located on Mechagon Island. It can be found by a ruined structure, covered in webs, just west of Bondo's Yard. It has trapped several Scrapbone Scavengers in webs. Freeing them will cause the troggs to engage the spider in combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299086,
@@ -208,7 +204,7 @@ NS.RegisterNamedMob(151934, {
 -- === END: 151934 ===
 
 -- === ENTRY: 150394 ===
--- generated: 7516ae477b15
+-- generated: c1b2ae1c9b28
 NS.RegisterNamedMob(150394, {
     name = "Armored Vaultbot",
     subtitle = "Robot",
@@ -225,7 +221,6 @@ NS.RegisterNamedMob(150394, {
     summary = [=[
         Armored Vaultbot is a robot located on Mechagon Island. It needs to be kited to a magnet in Bondo's Yard in order to open it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291572,
@@ -255,7 +250,7 @@ NS.RegisterNamedMob(150394, {
 -- === END: 150394 ===
 
 -- === ENTRY: 153980 ===
--- generated: 9affecba5faf
+-- generated: b3bbce494ebe
 NS.RegisterNamedMob(153980, {
     name = "Arachnoid Destroyer",
     subtitle = "Mechanical spider",
@@ -271,7 +266,6 @@ NS.RegisterNamedMob(153980, {
     summary = [=[
         Arachnoid Destroyers are mechanical spiders located on Mechagon Island in the timeline visited by Chromie.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299086,
@@ -303,7 +297,7 @@ NS.RegisterNamedMob(153980, {
 -- === END: 153980 ===
 
 -- === ENTRY: 151604 ===
--- generated: 955a500c8514
+-- generated: 9d3b415f5d55
 NS.RegisterNamedMob(151604, {
     name = "Anodized Troubleshooter",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -318,7 +312,6 @@ NS.RegisterNamedMob(151604, {
         { "Status", "Killable" },
     },
     summary = [=[Anodized Troubleshooters are Mechagon mechagnomes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296077,
@@ -348,7 +341,7 @@ NS.RegisterNamedMob(151604, {
 -- === END: 151604 ===
 
 -- === ENTRY: 151605 ===
--- generated: 4fa5d1c8c449
+-- generated: cc8cee2d65f6
 NS.RegisterNamedMob(151605, {
     name = "Anodized Machinist",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -363,7 +356,6 @@ NS.RegisterNamedMob(151605, {
         { "Status", "Killable" },
     },
     summary = [=[Anodized Machinists are Mechagon mechagnomes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293833,
@@ -396,7 +388,7 @@ NS.RegisterNamedMob(151605, {
 -- === END: 151605 ===
 
 -- === ENTRY: anodized_coilbearer ===
--- generated: da2686d27873
+-- generated: c6df77163440
 NS.RegisterNamedMob("anodized_coilbearer", {
     name = "Anodized Coilbearer",
     subtitle = "Gnomebot · Arcforged",
@@ -413,7 +405,6 @@ NS.RegisterNamedMob("anodized_coilbearer", {
     summary = [=[
         Anodized Coilbearers are gnomebots located in Junkwatt Depot on Mechagon Island and in Operation: Mechagon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299415,
@@ -451,7 +442,7 @@ NS.RegisterNamedMob("anodized_coilbearer", {
 -- === END: anodized_coilbearer ===
 
 -- === ENTRY: 154694 ===
--- generated: 109b5de79e2a
+-- generated: 3f9cf990bcb4
 NS.RegisterNamedMob(154694, {
     name = "Aggravated Scrapbot",
     subtitle = "Gnomebot",
@@ -465,7 +456,6 @@ NS.RegisterNamedMob(154694, {
         { "Status", "Destroyable" },
     },
     summary = [=[Aggravated Scrapbots are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299457,
@@ -483,7 +473,7 @@ NS.RegisterNamedMob(154694, {
 -- === END: 154694 ===
 
 -- === ENTRY: 155481 ===
--- generated: 2b066b7d3fdd
+-- generated: 01efdf091336
 NS.RegisterNamedMob(155481, {
     name = "Animated Sludge",
     subtitle = "Sludge beast",
@@ -497,7 +487,6 @@ NS.RegisterNamedMob(155481, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Sludges are sludge oozelings summoned by Spark-7143 in the Outflow on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301869,
@@ -515,7 +504,7 @@ NS.RegisterNamedMob(155481, {
 -- === END: 155481 ===
 
 -- === ENTRY: 153200 ===
--- generated: 36f9bd72961d
+-- generated: 58cbfed8af84
 NS.RegisterNamedMob(153200, {
     name = "Boilburn",
     subtitle = "Ooze",
@@ -529,7 +518,6 @@ NS.RegisterNamedMob(153200, {
         { "Status", "Killable" },
     },
     summary = [=[Boilburn is a sludge ooze located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300840,
@@ -570,7 +558,7 @@ NS.RegisterNamedMob(153200, {
 -- === END: 153200 ===
 
 -- === ENTRY: 153483 ===
--- generated: e937b71cad7a
+-- generated: 1a4c4dfc067b
 NS.RegisterNamedMob(153483, {
     name = "Abducted Vaultbot",
     subtitle = "Robot",
@@ -584,7 +572,6 @@ NS.RegisterNamedMob(153483, {
         { "Status", "Killable" },
     },
     summary = [=[Abducted Vaultbots are robots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291572,
@@ -598,7 +585,7 @@ NS.RegisterNamedMob(153483, {
 -- === END: 153483 ===
 
 -- === ENTRY: 151324 ===
--- generated: edabe8c9b2dc
+-- generated: b036e48a35d7
 NS.RegisterNamedMob(151324, {
     name = "Anodized Enforcer",
     subtitle = "Gnomebot · Arcforged",
@@ -613,7 +600,6 @@ NS.RegisterNamedMob(151324, {
         { "Status", "Destroyable" },
     },
     summary = [=[Anodized Enforcers are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299428,
@@ -651,7 +637,7 @@ NS.RegisterNamedMob(151324, {
 -- === END: 151324 ===
 
 -- === ENTRY: 153479 ===
--- generated: 6c566ad759e0
+-- generated: 8fbd9da47f94
 NS.RegisterNamedMob(153479, {
     name = "Abducted Scrapbot",
     subtitle = "Gnomebot",
@@ -665,7 +651,6 @@ NS.RegisterNamedMob(153479, {
         { "Status", "Destroyable" },
     },
     summary = [=[Abducted Scrapbots are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298098,
@@ -679,7 +664,7 @@ NS.RegisterNamedMob(153479, {
 -- === END: 153479 ===
 
 -- === ENTRY: 153470 ===
--- generated: ae5d45f757ed
+-- generated: 49f9e8733a15
 NS.RegisterNamedMob(153470, {
     name = "Abducted Motospider",
     subtitle = "Mechanical spider",
@@ -694,7 +679,6 @@ NS.RegisterNamedMob(153470, {
         { "Status", "Destroyalbe" },
     },
     summary = [=[Abducted Motospiders are mechanical spiders located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -708,7 +692,7 @@ NS.RegisterNamedMob(153470, {
 -- === END: 153470 ===
 
 -- === ENTRY: bondo_bigblock ===
--- generated: 97c78abb087f
+-- generated: b30345525a42
 NS.RegisterNamedMob("bondo_bigblock", {
     name = "Bondo Bigblock",
     subtitle = "Mechagon mechagnome · Pistonheads, Arcforged",
@@ -729,7 +713,6 @@ NS.RegisterNamedMob("bondo_bigblock", {
 
         In an alternate future where King Mechagon succeeds in activating the Mechoriginator, Bondo sold the Rustbolt Resistance out. In exchange for full mechanization, he built giant bots and attacked the town of Rustbolt. To remove him as a threat, adventurers were sent to kill him alongside Izira Gearsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 285454,
@@ -810,7 +793,7 @@ NS.RegisterNamedMob(155028, {
 -- === END: 155028 ===
 
 -- === ENTRY: 151606 ===
--- generated: 4bbab4dd2e62
+-- generated: 90876825dfaa
 NS.RegisterNamedMob(151606, {
     name = "Anodized Crawler",
     subtitle = "Mechano-tank · Arcforged",
@@ -825,7 +808,6 @@ NS.RegisterNamedMob(151606, {
         { "Status", "Destroyable" },
     },
     summary = [=[Anodized Crawlers are mechano-tanks located in Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299428,
@@ -860,7 +842,7 @@ NS.RegisterNamedMob(151606, {
 -- === END: 151606 ===
 
 -- === ENTRY: 149850 ===
--- generated: 91fe62072336
+-- generated: 0a542e834ef0
 NS.RegisterNamedMob(149850, {
     name = "Aerial Patroller XZ-2",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -877,7 +859,6 @@ NS.RegisterNamedMob(149850, {
     summary = [=[
         The Aerial Patroller XZ-2 is a Mechagon mechagnome on an aerial unit located at the Fleeting Forest by the northwestern coast of Mechagon Island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299198,
@@ -899,7 +880,7 @@ NS.RegisterNamedMob(149850, {
 -- === END: 149850 ===
 
 -- === ENTRY: 152378 ===
--- generated: 77eda182eff7
+-- generated: fac221792507
 NS.RegisterNamedMob(152378, {
     name = "Corroded Crawler",
     subtitle = "Mechano-tank · Arcforged",
@@ -914,7 +895,6 @@ NS.RegisterNamedMob(152378, {
         { "Status", "Destroyable" },
     },
     summary = [=[Corroded Crawlers are mechano-tanks located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296077,
@@ -973,7 +953,7 @@ NS.RegisterNamedMob(153790, {
 -- === END: 153790 ===
 
 -- === ENTRY: 150698 ===
--- generated: 6f2294ef15c4
+-- generated: 5cc3a70ca0cc
 NS.RegisterNamedMob(150698, {
     name = "Congealed Oil",
     subtitle = "Ooze",
@@ -988,7 +968,6 @@ NS.RegisterNamedMob(150698, {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Oils are oozelings located at the Outflow on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292494,
@@ -1015,7 +994,7 @@ NS.RegisterNamedMob(150698, {
 -- === END: 150698 ===
 
 -- === ENTRY: 152380 ===
--- generated: 7a7176e657df
+-- generated: 2ae0c731a90d
 NS.RegisterNamedMob(152380, {
     name = "Corroded Enforcer",
     subtitle = "Gnomebot · Arcforged",
@@ -1030,7 +1009,6 @@ NS.RegisterNamedMob(152380, {
         { "Status", "Destroyable" },
     },
     summary = [=[Corroded Enforcers are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299457,
@@ -1063,7 +1041,7 @@ NS.RegisterNamedMob(152380, {
 -- === END: 152380 ===
 
 -- === ENTRY: 154699 ===
--- generated: 3ad15dd40112
+-- generated: 938e75e19091
 NS.RegisterNamedMob(154699, {
     name = "Burrowing Nibbler",
     subtitle = "Ranishu",
@@ -1077,7 +1055,6 @@ NS.RegisterNamedMob(154699, {
         { "Status", "Killable" },
     },
     summary = [=[Burrowing Nibblers are ranishu located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -1115,7 +1092,7 @@ NS.RegisterNamedMob(152048, {
 -- === END: 152048 ===
 
 -- === ENTRY: 152381 ===
--- generated: 276a34dd8e9d
+-- generated: e513bf91b508
 NS.RegisterNamedMob(152381, {
     name = "Corroded Sentry",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -1130,7 +1107,6 @@ NS.RegisterNamedMob(152381, {
         { "Status", "Killable" },
     },
     summary = [=[Corroded Sentries are Mechagon mechagnomes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299502,
@@ -1178,7 +1154,7 @@ NS.RegisterNamedMob(152381, {
 -- === END: 152381 ===
 
 -- === ENTRY: 153228 ===
--- generated: 33a2343d26b5
+-- generated: 97385cf8921f
 NS.RegisterNamedMob(153228, {
     name = "Gear Checker Cogstar",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -1195,7 +1171,6 @@ NS.RegisterNamedMob(153228, {
     summary = [=[
         Gear Checker Cogstar is a Mechagon mechagnome located around Mechagon Island. He spawns after enough Upgraded Sentries have been killed. Once a dying sentry emotes "Bzzt... Unit defeated... request immediate support... Szzt.", Cogstar will soon spawn and the following zone-wide emote is announced: "Distress Message received! Gear Checker Cogstar backing up target area."
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300996,
@@ -1251,7 +1226,7 @@ NS.RegisterNamedMob(153228, {
 -- === END: 153228 ===
 
 -- === ENTRY: 154739 ===
--- generated: d154fe405d67
+-- generated: 48a29f9b66ed
 NS.RegisterNamedMob(154739, {
     name = "Caustic Mechaslime",
     subtitle = "Ooze",
@@ -1267,7 +1242,6 @@ NS.RegisterNamedMob(154739, {
     summary = [=[
         Caustic Mechaslime is a sludge ooze located in Crumbling Cavern on Mechagon Island. It is accessible via Drill Rig DR-CC73.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301352,
@@ -1331,7 +1305,7 @@ NS.RegisterNamedMob(152241, {
 -- === END: 152241 ===
 
 -- === ENTRY: 152001 ===
--- generated: bbe428caf946
+-- generated: 12f5546826da
 NS.RegisterNamedMob(152001, {
     name = "Bonepicker",
     subtitle = "Saurolisk",
@@ -1345,7 +1319,6 @@ NS.RegisterNamedMob(152001, {
         { "Status", "Killable" },
     },
     summary = [=[Bonepicker is a saurolisk located in Sourback Hideout on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262929,
@@ -1391,7 +1364,7 @@ NS.RegisterNamedMob(152001, {
 -- === END: 152001 ===
 
 -- === ENTRY: 152392 ===
--- generated: 14d2c5f6f106
+-- generated: 9e73081b89cd
 NS.RegisterNamedMob(152392, {
     name = "Corroded Coilbearer",
     subtitle = "Gnomebot · Arcforged",
@@ -1406,7 +1379,6 @@ NS.RegisterNamedMob(152392, {
         { "Status", "Destroyable" },
     },
     summary = [=[Corroded Coilbearers are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299415,
@@ -1442,7 +1414,7 @@ NS.RegisterNamedMob(152392, {
 -- === END: 152392 ===
 
 -- === ENTRY: 150500 ===
--- generated: 95c20ab33d4b
+-- generated: 1820248c7674
 NS.RegisterNamedMob(150500, {
     name = "Contaminated Glob",
     subtitle = "Ooze",
@@ -1456,7 +1428,6 @@ NS.RegisterNamedMob(150500, {
         { "Status", "Killable" },
     },
     summary = [=[Contaminated Globs are oozelings located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304798,
@@ -1494,7 +1465,7 @@ NS.RegisterNamedMob(150500, {
 -- === END: 150500 ===
 
 -- === ENTRY: 153462 ===
--- generated: 18086e8e37d0
+-- generated: 4cb3be70f63e
 NS.RegisterNamedMob(153462, {
     name = "Coral Snapper (Mechagon Island)",
     subtitle = "Crab",
@@ -1508,7 +1479,6 @@ NS.RegisterNamedMob(153462, {
         { "Status", "Killable" },
     },
     summary = [=[Coral Snappers are crabs located at the Western Spray on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259462,
@@ -1522,7 +1492,7 @@ NS.RegisterNamedMob(153462, {
 -- === END: 153462 ===
 
 -- === ENTRY: clockwork_giant ===
--- generated: 3ab20f0095bf
+-- generated: c768a514bc55
 NS.RegisterNamedMob("clockwork_giant", {
     name = "Clockwork Giant",
     subtitle = "Gnomebot · Pistonheads",
@@ -1541,7 +1511,6 @@ NS.RegisterNamedMob("clockwork_giant", {
 
         They also appear during The Other Place.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299457,
@@ -1568,7 +1537,7 @@ NS.RegisterNamedMob("clockwork_giant", {
 -- === END: clockwork_giant ===
 
 -- === ENTRY: 150877 ===
--- generated: 9d01174097d3
+-- generated: 7971f58c35b6
 NS.RegisterNamedMob(150877, {
     name = "Clockwork Automaton",
     subtitle = "Gnomebot · Pistonheads",
@@ -1583,7 +1552,6 @@ NS.RegisterNamedMob(150877, {
         { "Status", "Destroyable" },
     },
     summary = [=[Clockwork Automatons are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299457,
@@ -1606,7 +1574,7 @@ NS.RegisterNamedMob(150877, {
 -- === END: 150877 ===
 
 -- === ENTRY: 153957 ===
--- generated: 2ed7db37e22f
+-- generated: 8999b5ce01f7
 NS.RegisterNamedMob(153957, {
     name = "Corroded Machinist",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -1621,7 +1589,6 @@ NS.RegisterNamedMob(153957, {
         { "Status", "Killable" },
     },
     summary = [=[Corroded Machinists are Mechagon mechagnomes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293833,
@@ -1654,7 +1621,7 @@ NS.RegisterNamedMob(153957, {
 -- === END: 153957 ===
 
 -- === ENTRY: 153935 ===
--- generated: 70b985e7dfa2
+-- generated: 24bd5c305686
 NS.RegisterNamedMob(153935, {
     name = "Bubbling Crude",
     subtitle = "Ooze",
@@ -1668,7 +1635,6 @@ NS.RegisterNamedMob(153935, {
         { "Status", "Killable" },
     },
     summary = [=[Bubbling Crudes are oozes summoned by Foul Manifestation in the Heaps on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298956,
@@ -1684,7 +1650,7 @@ NS.RegisterNamedMob(153935, {
 -- === END: 153935 ===
 
 -- === ENTRY: 152092 ===
--- generated: 53fc70618079
+-- generated: bcbe2f678068
 NS.RegisterNamedMob(152092, {
     name = "Bronzefur Elk",
     subtitle = "Moose",
@@ -1698,7 +1664,6 @@ NS.RegisterNamedMob(152092, {
         { "Status", "Killable" },
     },
     summary = [=[Bronzefur Elks are moose located at the Fleeting Forest on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197714,
@@ -1712,7 +1677,7 @@ NS.RegisterNamedMob(152092, {
 -- === END: 152092 ===
 
 -- === ENTRY: 136914 ===
--- generated: 336e08282d70
+-- generated: 17f7bbf9cf6f
 NS.RegisterNamedMob(136914, {
     name = "Brinebeak Albatross",
     subtitle = "Albatross",
@@ -1726,7 +1691,6 @@ NS.RegisterNamedMob(136914, {
         { "Status", "Killable" },
     },
     summary = [=[Brinebeak Albatrosses are albatrosses located in Stormsong Valley and on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Peck",
@@ -1739,7 +1703,7 @@ NS.RegisterNamedMob(136914, {
 -- === END: 136914 ===
 
 -- === ENTRY: 151569 ===
--- generated: bde50ddf69f6
+-- generated: 509e9649d908
 NS.RegisterNamedMob(151569, {
     name = "Deepwater Maw",
     subtitle = "Kraken",
@@ -1753,7 +1717,6 @@ NS.RegisterNamedMob(151569, {
         { "Status", "Killable" },
     },
     summary = [=[The Deepwater Maw is a kraken located in the Toothy Shallows on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303716,
@@ -1795,7 +1758,7 @@ NS.RegisterNamedMob(151569, {
 -- === END: 151569 ===
 
 -- === ENTRY: 152976 ===
--- generated: d7226f3c66f5
+-- generated: 0d3e95d511f5
 NS.RegisterNamedMob(152976, {
     name = "Data Anomaly (Meathook)",
     subtitle = "Projection",
@@ -1809,7 +1772,6 @@ NS.RegisterNamedMob(152976, {
         { "Status", "Killable" },
     },
     summary = [=[Data Anomaly is a projection of Meathook summoned on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52696,
@@ -1829,7 +1791,7 @@ NS.RegisterNamedMob(152976, {
 -- === END: 152976 ===
 
 -- === ENTRY: 153523 ===
--- generated: 70a2b1fbd56f
+-- generated: ef9f25b33fc9
 NS.RegisterNamedMob(153523, {
     name = "Enraged Rustbot",
     subtitle = "Gnomebot",
@@ -1843,7 +1805,6 @@ NS.RegisterNamedMob(153523, {
         { "Status", "Destroyable" },
     },
     summary = [=[Enraged Rustbots are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299457,
@@ -1864,7 +1825,7 @@ NS.RegisterNamedMob(153523, {
 -- === END: 153523 ===
 
 -- === ENTRY: 149847 ===
--- generated: c7ca1900d713
+-- generated: 0039f0a000e7
 NS.RegisterNamedMob(149847, {
     name = "Crazed Trogg",
     subtitle = "Trogg · Scrapbone",
@@ -1879,7 +1840,6 @@ NS.RegisterNamedMob(149847, {
         { "Location", "Mechagon Island" },
     },
     summary = [=[Crazed Trogg is a trogg located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -1949,7 +1909,7 @@ NS.RegisterNamedMob(149847, {
 -- === END: 149847 ===
 
 -- === ENTRY: 153069 ===
--- generated: f38c6ee9cc00
+-- generated: 5a949fc8ee6a
 NS.RegisterNamedMob(153069, {
     name = "Corroded Troubleshooter",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -1964,7 +1924,6 @@ NS.RegisterNamedMob(153069, {
         { "Status", "Killable" },
     },
     summary = [=[Corroded Troubleshooters are Mechagon mechagnomes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296077,
@@ -1994,7 +1953,7 @@ NS.RegisterNamedMob(153069, {
 -- === END: 153069 ===
 
 -- === ENTRY: 152983 ===
--- generated: 3193721d302d
+-- generated: 504ebdb21e31
 NS.RegisterNamedMob(152983, {
     name = "Data Anomaly (Crowd Pummeler 9-60)",
     subtitle = "Projection",
@@ -2008,7 +1967,6 @@ NS.RegisterNamedMob(152983, {
         { "Status", "Killable" },
     },
     summary = [=[Data Anomaly is a projection of Crowd Pummeler 9-60 summoned on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8374,
@@ -2039,7 +1997,7 @@ NS.RegisterNamedMob(152983, {
 -- === END: 152983 ===
 
 -- === ENTRY: 154491 ===
--- generated: 0e8df96806ec
+-- generated: 7f067a9a6a11
 NS.RegisterNamedMob(154491, {
     name = "Chief Curglrrmrgur",
     subtitle = "Deep sea murloc · Seaspray",
@@ -2054,7 +2012,6 @@ NS.RegisterNamedMob(154491, {
         { "Status", "Killable" },
     },
     summary = [=[Chief Curglrrmrgur is a deep sea murloc located at the Western Spray on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -2097,7 +2054,7 @@ NS.RegisterNamedMob(154491, {
 -- === END: 154491 ===
 
 -- === ENTRY: 152958 ===
--- generated: 85d96f2f47d1
+-- generated: ef02bb7adec6
 NS.RegisterNamedMob(152958, {
     name = "Data Anomaly (Hogger)",
     subtitle = "Projection",
@@ -2113,7 +2070,6 @@ NS.RegisterNamedMob(152958, {
     summary = [=[
         Data Anomaly is a projection of Hogger summoned through the Data Projector near the Heaps on Mechagon Island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87337,
@@ -2140,7 +2096,7 @@ NS.RegisterNamedMob(152958, {
 -- === END: 152958 ===
 
 -- === ENTRY: 152979 ===
--- generated: 9e38163d7217
+-- generated: b8086b989e7b
 NS.RegisterNamedMob(152979, {
     name = "Data Anomaly (Baron Kazum)",
     subtitle = "Projection",
@@ -2154,7 +2110,6 @@ NS.RegisterNamedMob(152979, {
         { "Status", "Killable" },
     },
     summary = [=[Data Anomaly is a projection of Baron Kazum summoned on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19129,
@@ -2186,7 +2141,7 @@ NS.RegisterNamedMob(152979, {
 -- === END: 152979 ===
 
 -- === ENTRY: 153486 ===
--- generated: 66e5576484c3
+-- generated: bdb7ff19b5ce
 NS.RegisterNamedMob(153486, {
     name = "Data Anomaly (Baron Geddon)",
     subtitle = "Projection",
@@ -2200,7 +2155,6 @@ NS.RegisterNamedMob(153486, {
         { "Status", "Killable" },
     },
     summary = [=[Data Anomaly is a projection of Baron Geddon summoned on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270248,
@@ -2237,7 +2191,7 @@ NS.RegisterNamedMob(153486, {
 -- === END: 153486 ===
 
 -- === ENTRY: 152964 ===
--- generated: 470cc7f177af
+-- generated: 2379d1b513c8
 NS.RegisterNamedMob(152964, {
     name = "Data Anomaly (Lord Incendius)",
     subtitle = "Projection",
@@ -2251,7 +2205,6 @@ NS.RegisterNamedMob(152964, {
         { "Status", "Killable" },
     },
     summary = [=[Data Anomaly is a projection of Lord Incendius summoned on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26977,
@@ -2293,7 +2246,7 @@ NS.RegisterNamedMob(154770, {
 -- === END: 154770 ===
 
 -- === ENTRY: 155060 ===
--- generated: 86ddc06ebe41
+-- generated: db62ceb7d5e3
 NS.RegisterNamedMob(155060, {
     name = "Doppel Ganger",
     subtitle = "Alarm-o-bot",
@@ -2307,7 +2260,6 @@ NS.RegisterNamedMob(155060, {
         { "Status", "Killable" },
     },
     summary = [=[Doppel Ganger is an alarm-o-bot located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302282,
@@ -2412,7 +2364,7 @@ NS.RegisterNamedMob(152923, {
 -- === END: 152923 ===
 
 -- === ENTRY: 152969 ===
--- generated: ccec691c3da3
+-- generated: 99c9aa97ed62
 NS.RegisterNamedMob(152969, {
     name = "Data Anomaly (Razorlash)",
     subtitle = "Projection",
@@ -2426,7 +2378,6 @@ NS.RegisterNamedMob(152969, {
         { "Status", "Killable" },
     },
     summary = [=[Data Anomaly is a projection of Razorlash summoned on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -2449,7 +2400,7 @@ NS.RegisterNamedMob(152969, {
 -- === END: 152969 ===
 
 -- === ENTRY: 152922 ===
--- generated: 21d3f0bee1e2
+-- generated: 6808cb64825d
 NS.RegisterNamedMob(152922, {
     name = "Data Anomaly (Captain Kromcrush)",
     subtitle = "Projection",
@@ -2463,7 +2414,6 @@ NS.RegisterNamedMob(152922, {
         { "Status", "Killable" },
     },
     summary = [=[Data Anomaly is a projection of summoned on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22859,
@@ -2495,7 +2445,7 @@ NS.RegisterNamedMob(152922, {
 -- === END: 152922 ===
 
 -- === ENTRY: 155012 ===
--- generated: 5ed263bde1fa
+-- generated: 98edd5113f64
 NS.RegisterNamedMob(155012, {
     name = "Dumped Grease",
     subtitle = "Ooze",
@@ -2509,7 +2459,6 @@ NS.RegisterNamedMob(155012, {
         { "Status", "Killable" },
     },
     summary = [=[Dumped Greases are oozes found at the Outflow on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301869,
@@ -2523,7 +2472,7 @@ NS.RegisterNamedMob(155012, {
 -- === END: 155012 ===
 
 -- === ENTRY: 151709 ===
--- generated: 80110007bcb7
+-- generated: d162dc245937
 NS.RegisterNamedMob(151709, {
     name = "Energized Scrap Pup",
     subtitle = "Mechanical wolf",
@@ -2539,7 +2488,6 @@ NS.RegisterNamedMob(151709, {
     summary = [=[
         Energized Scrap Pups are mechanical wolves summoned by Jawbreaker from the corpses of Rusty Scrap Pups at the Heaps on Mechagon Island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291065,
@@ -2553,7 +2501,7 @@ NS.RegisterNamedMob(151709, {
 -- === END: 151709 ===
 
 -- === ENTRY: 151627 ===
--- generated: 643c3d2b36d0
+-- generated: fec3977da38f
 NS.RegisterNamedMob(151627, {
     name = "Mr. Fixthis",
     subtitle = "Mechagnome",
@@ -2567,7 +2515,6 @@ NS.RegisterNamedMob(151627, {
         { "Status", "Destroyable" },
     },
     summary = [=[Mr. Fixthis is a mechagnome located in Junkwatt Depot on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303440,
@@ -2608,7 +2555,7 @@ NS.RegisterNamedMob(151627, {
 -- === END: 151627 ===
 
 -- === ENTRY: 155202 ===
--- generated: c74a403aaf3f
+-- generated: 3678215acbf9
 NS.RegisterNamedMob(155202, {
     name = "Profit Maker Grifa",
     subtitle = "Goblin · Venture Company",
@@ -2623,7 +2570,6 @@ NS.RegisterNamedMob(155202, {
         { "Status", "Killable" },
     },
     summary = [=[Profit Maker Grifa is a goblin located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277115,
@@ -2685,7 +2631,7 @@ NS.RegisterNamedMob(154774, {
 -- === END: 154774 ===
 
 -- === ENTRY: 155259 ===
--- generated: 2c8ec92901c4
+-- generated: 546192ee0a97
 NS.RegisterNamedMob(155259, {
     name = "Lifting Specialist Gogo",
     subtitle = "Hobgoblin · Venture Company",
@@ -2700,7 +2646,6 @@ NS.RegisterNamedMob(155259, {
         { "Status", "Killable" },
     },
     summary = [=[Lifting Specialist Gogo is a hobgoblin located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -2756,7 +2701,7 @@ NS.RegisterNamedMob(155259, {
 -- === END: 155259 ===
 
 -- === ENTRY: 150342 ===
--- generated: 9a1c1f91722e
+-- generated: 8c0fcfa4795a
 NS.RegisterNamedMob(150342, {
     name = "Earthbreaker Gulroc",
     subtitle = "Trogg · Scrapbone",
@@ -2773,7 +2718,6 @@ NS.RegisterNamedMob(150342, {
     summary = [=[
         Earthbreaker Gulroc is a trogg located in Scrapbone's Hollow on Mechagon Island, who only appears following the Drill Rig DR-TR35 construction project.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300975,
@@ -2862,7 +2806,7 @@ NS.RegisterNamedMob(154099, {
 -- === END: 154099 ===
 
 -- === ENTRY: 153888 ===
--- generated: 6f487123bfa6
+-- generated: e9a9b5ea1341
 NS.RegisterNamedMob(153888, {
     name = "Enthralled Sentry",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -2879,7 +2823,6 @@ NS.RegisterNamedMob(153888, {
     summary = [=[
         Enthralled Sentries are Mechagon mechagnomes located at the Western Spray on Mechagon Island. They have been charmed by sirens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214794,
@@ -2902,7 +2845,7 @@ NS.RegisterNamedMob(153888, {
 -- === END: 153888 ===
 
 -- === ENTRY: 153205 ===
--- generated: e79853111dc5
+-- generated: aefe60f021aa
 NS.RegisterNamedMob(153205, {
     name = "Gemicide",
     subtitle = "Shale spider",
@@ -2918,7 +2861,6 @@ NS.RegisterNamedMob(153205, {
     summary = [=[
         Gemicide is an Azerite-infused shale spider located on Mechagon Island. Its cave is opened with Drill Rig DR-JD41.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -2961,7 +2903,7 @@ NS.RegisterNamedMob(153205, {
 -- === END: 153205 ===
 
 -- === ENTRY: 153544 ===
--- generated: b3278c88bbd8
+-- generated: 265bf6aaa9d8
 NS.RegisterNamedMob(153544, {
     name = "Gluttonous Ooze",
     subtitle = "Ooze",
@@ -2975,7 +2917,6 @@ NS.RegisterNamedMob(153544, {
         { "Status", "Killable" },
     },
     summary = [=[Gluttonous Oozes are oozes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301869,
@@ -2998,7 +2939,7 @@ NS.RegisterNamedMob(153544, {
 -- === END: 153544 ===
 
 -- === ENTRY: 159751 ===
--- generated: 0da5b9efd28a
+-- generated: 8e9c3476cd98
 NS.RegisterNamedMob(159751, {
     name = "Insurgent Coilbearer",
     subtitle = "Gnomebot · Arcforged",
@@ -3013,7 +2954,6 @@ NS.RegisterNamedMob(159751, {
         { "Status", "Killable" },
     },
     summary = [=[Insurgent Coilbearers are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299415,
@@ -3035,7 +2975,7 @@ NS.RegisterNamedMob(159751, {
 -- === END: 159751 ===
 
 -- === ENTRY: 159261 ===
--- generated: 6e32f06b3689
+-- generated: f0547a5d19d7
 NS.RegisterNamedMob(159261, {
     name = "HK-3 Aerial Dissuasion Unit",
     subtitle = "Aerial unit · Arcforged",
@@ -3050,7 +2990,6 @@ NS.RegisterNamedMob(159261, {
         { "Status", "Destroyable" },
     },
     summary = [=[HK-3 Aerial Dissuasion Unit is an aerial unit flying along the Toothy Shallows on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314708,
@@ -3078,7 +3017,7 @@ NS.RegisterNamedMob(159261, {
 -- === END: 159261 ===
 
 -- === ENTRY: 159271 ===
--- generated: d2486b9b1bf6
+-- generated: 696b8b18c840
 NS.RegisterNamedMob(159271, {
     name = "Insurgent Cycloid",
     subtitle = "Gnomebot · Arcforged",
@@ -3093,7 +3032,6 @@ NS.RegisterNamedMob(159271, {
         { "Status", "Destroyable" },
     },
     summary = [=[Insurgent Cycloids are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303333,
@@ -3124,7 +3062,7 @@ NS.RegisterNamedMob(159271, {
 -- === END: 159271 ===
 
 -- === ENTRY: 154701 ===
--- generated: 42fcac00071a
+-- generated: 5b0b89b8121b
 NS.RegisterNamedMob(154701, {
     name = "Gorged Gear-Cruncher",
     subtitle = "Ranishu",
@@ -3138,7 +3076,6 @@ NS.RegisterNamedMob(154701, {
         { "Status", "Killable" },
     },
     summary = [=[Gorged Gear-Cruncher is a ranishu located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301123,
@@ -3172,7 +3109,7 @@ NS.RegisterNamedMob(154701, {
 -- === END: 154701 ===
 
 -- === ENTRY: 153226 ===
--- generated: 61b1d26083a6
+-- generated: c39274aafe44
 NS.RegisterNamedMob(153226, {
     name = "Steel Singer Freza",
     subtitle = "Siren",
@@ -3186,7 +3123,6 @@ NS.RegisterNamedMob(153226, {
         { "Status", "Killable" },
     },
     summary = [=[Steel Singer Freza is a siren located in the Western Spray on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255832,
@@ -3227,7 +3163,7 @@ NS.RegisterNamedMob(153226, {
 -- === END: 153226 ===
 
 -- === ENTRY: 151202 ===
--- generated: 5cca45960f78
+-- generated: bc2178900429
 NS.RegisterNamedMob(151202, {
     name = "Foul Manifestation",
     subtitle = "Ooze",
@@ -3247,7 +3183,6 @@ NS.RegisterNamedMob(151202, {
         - Beta Pylon
         - Delta Pylon
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298932,
@@ -3296,7 +3231,7 @@ NS.RegisterNamedMob(151202, {
 -- === END: 151202 ===
 
 -- === ENTRY: 151884 ===
--- generated: 97dc444d8f1c
+-- generated: 8c563603e375
 NS.RegisterNamedMob(151884, {
     name = "Fungarian Furor",
     subtitle = "Fungarian",
@@ -3310,7 +3245,6 @@ NS.RegisterNamedMob(151884, {
         { "Status", "Killable" },
     },
     summary = [=[Fungarian Furor is a fungarian located in Fleeting Forest on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302224,
@@ -3356,7 +3290,7 @@ NS.RegisterNamedMob(151884, {
 -- === END: 151884 ===
 
 -- === ENTRY: 159262 ===
--- generated: 3a43fdec2616
+-- generated: e580851f58c9
 NS.RegisterNamedMob(159262, {
     name = "Insurgent Crawler",
     subtitle = "Mechano-tank · Arcforged",
@@ -3371,7 +3305,6 @@ NS.RegisterNamedMob(159262, {
         { "Status", "Destroyable" },
     },
     summary = [=[Insurgent Crawlers are mechano-tanks located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299428,
@@ -3399,7 +3332,7 @@ NS.RegisterNamedMob(159262, {
 -- === END: 159262 ===
 
 -- === ENTRY: 151629 ===
--- generated: 348c1ba11c59
+-- generated: 2e5eb2537e48
 NS.RegisterNamedMob(151629, {
     name = "Ernst (Mechagon Island)",
     subtitle = "Mechanical squirrel",
@@ -3415,7 +3348,6 @@ NS.RegisterNamedMob(151629, {
     summary = [=[
         Ernst is a mechanical squirrel that spawns when The Scrap King's boar mount is killed at the Heaps on Mechagon Island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293861,
@@ -3431,7 +3363,7 @@ NS.RegisterNamedMob(151629, {
 -- === END: 151629 ===
 
 -- === ENTRY: 153067 ===
--- generated: ff9d9a6b3e66
+-- generated: 6f9512125a42
 NS.RegisterNamedMob(153067, {
     name = "Mechanized Coilbearer",
     subtitle = "Gnomebot · Arcforged",
@@ -3447,7 +3379,6 @@ NS.RegisterNamedMob(153067, {
         { "Status", "Killable" },
     },
     summary = [=[Mechanized Coilbearers are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299415,
@@ -3502,7 +3433,7 @@ NS.RegisterNamedMob(152994, {
 -- === END: 152994 ===
 
 -- === ENTRY: 159758 ===
--- generated: 489e6dc6dda4
+-- generated: 48df96480fc6
 NS.RegisterNamedMob(159758, {
     name = "Insurgent Machinist",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -3517,7 +3448,6 @@ NS.RegisterNamedMob(159758, {
         { "Status", "Killable" },
     },
     summary = [=[Insurgent Machinists are mechagnomes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293833,
@@ -3588,7 +3518,7 @@ NS.RegisterNamedMob(154772, {
 -- === END: 154772 ===
 
 -- === ENTRY: 152007 ===
--- generated: a86cbda9ad08
+-- generated: ce989b5e9c18
 NS.RegisterNamedMob(152007, {
     name = "Killsaw",
     subtitle = "Gnomebot · Arcforged",
@@ -3603,7 +3533,6 @@ NS.RegisterNamedMob(152007, {
         { "Status", "Destroyable" },
     },
     summary = [=[Killsaw is a gnomebot located in the Fleeting Forest on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299979,
@@ -3646,7 +3575,7 @@ NS.RegisterNamedMob(152007, {
 -- === END: 152007 ===
 
 -- === ENTRY: 151684 ===
--- generated: d9115eaaccf5
+-- generated: a93383283683
 NS.RegisterNamedMob(151684, {
     name = "Jawbreaker",
     subtitle = "Mechanical wolf · Arcforged",
@@ -3661,7 +3590,6 @@ NS.RegisterNamedMob(151684, {
         { "Status", "Destroyable" },
     },
     summary = [=[Jawbreaker is a mechanical wolf located in the Heaps on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 290600,
@@ -3704,7 +3632,7 @@ NS.RegisterNamedMob(151684, {
 -- === END: 151684 ===
 
 -- === ENTRY: 152113 ===
--- generated: 6dea949a03a2
+-- generated: 425da4f6574e
 NS.RegisterNamedMob(152113, {
     name = "The Kleptoboss",
     subtitle = "Alarm-o-bot",
@@ -3720,7 +3648,6 @@ NS.RegisterNamedMob(152113, {
     summary = [=[
         The Kleptoboss is an alarm-o-bot located in Crumbling Cavern on Mechagon Island. It is accessible via Drill Rig DR-CC61.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301080,
@@ -3760,7 +3687,7 @@ NS.RegisterNamedMob(152113, {
 -- === END: 152113 ===
 
 -- === ENTRY: 151683 ===
--- generated: 3b9be3b9b576
+-- generated: fd5df837f457
 NS.RegisterNamedMob(151683, {
     name = "Malfunctioning Scrapboss",
     subtitle = "Gnomebot",
@@ -3774,7 +3701,6 @@ NS.RegisterNamedMob(151683, {
         { "Status", "Destroyable" },
     },
     summary = [=[Malfunctioning Scrapboss is a gnomebot located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299457,
@@ -3815,7 +3741,7 @@ NS.RegisterNamedMob(151683, {
 -- === END: 151683 ===
 
 -- === ENTRY: 154153 ===
--- generated: 9656413d7c8a
+-- generated: 1dbbeda9c0ea
 NS.RegisterNamedMob(154153, {
     name = "Enforcer KX-T57",
     subtitle = "Gnomebot · Arcforged",
@@ -3830,7 +3756,6 @@ NS.RegisterNamedMob(154153, {
         { "Status", "Destroyalbe" },
     },
     summary = [=[Enforcer KX-T57 is a gnomebot located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303333,
@@ -3888,7 +3813,7 @@ NS.RegisterNamedMob(154153, {
 -- === END: 154153 ===
 
 -- === ENTRY: 151301 ===
--- generated: 6db6dfc01e0e
+-- generated: 54fd24ab19fa
 NS.RegisterNamedMob(151301, {
     name = "Malfunctioning Scraphound",
     subtitle = "Mechanical wolf",
@@ -3902,7 +3827,6 @@ NS.RegisterNamedMob(151301, {
         { "Status", "Destroyable" },
     },
     summary = [=[Malfunctioning Scraphounds are mechanical wolves at the Heaps on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299437,
@@ -3939,7 +3863,7 @@ NS.RegisterNamedMob(151301, {
 -- === END: 151301 ===
 
 -- === ENTRY: 151740 ===
--- generated: 8cd90ecd9ae1
+-- generated: d80dfdaebc62
 NS.RegisterNamedMob(151740, {
     name = "Malfunctioning Scrap Pup",
     subtitle = "Mechanical wolf",
@@ -3953,7 +3877,6 @@ NS.RegisterNamedMob(151740, {
         { "Status", "Destroyable" },
     },
     summary = [=[Malfunctioning Scrap Pups are mechanical wolves at the Heaps on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299437,
@@ -3985,7 +3908,7 @@ NS.RegisterNamedMob(151740, {
 -- === END: 151740 ===
 
 -- === ENTRY: 151640 ===
--- generated: 1fd6bf02c6f3
+-- generated: 4fecb5bb3ba2
 NS.RegisterNamedMob(151640, {
     name = "Malfunctioning Scrapbot",
     subtitle = "Gnomebot",
@@ -4002,7 +3925,6 @@ NS.RegisterNamedMob(151640, {
     summary = [=[
         Malfunctioning Scrapbots are gnomebots located in the Heaps on Mechagon Island and in Operation: Mechagon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299457,
@@ -4057,7 +3979,7 @@ NS.RegisterNamedMob(151640, {
 -- === END: 151640 ===
 
 -- === ENTRY: 150393 ===
--- generated: d28db9a1f5cf
+-- generated: 9868b6f5540a
 NS.RegisterNamedMob(150393, {
     name = "Junkbrat",
     subtitle = "Mechagon mechagnome",
@@ -4071,7 +3993,6 @@ NS.RegisterNamedMob(150393, {
         { "Status", "Killable" },
     },
     summary = [=[Junkbrat is a Mechagon mechagnome located in Bondo's Yard on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302181,
@@ -4106,7 +4027,7 @@ NS.RegisterNamedMob(150393, {
 -- === END: 150393 ===
 
 -- === ENTRY: 150825 ===
--- generated: e7cddbdf21c4
+-- generated: d6c8439afb61
 NS.RegisterNamedMob(150825, {
     name = "Irradiated Elemental",
     subtitle = "Unbound earth elemental",
@@ -4120,7 +4041,6 @@ NS.RegisterNamedMob(150825, {
         { "Status", "Killable" },
     },
     summary = [=[Irradiated Elementals are unbound earth elementals located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304802,
@@ -4196,7 +4116,7 @@ NS.RegisterNamedMob(154799, {
 -- === END: 154799 ===
 
 -- === ENTRY: 155468 ===
--- generated: 81bf84999501
+-- generated: 6b1e0700a026
 NS.RegisterNamedMob(155468, {
     name = "Malfunctioning Appendage",
     subtitle = "Crawling hand",
@@ -4210,7 +4130,6 @@ NS.RegisterNamedMob(155468, {
         { "Status", "Destroyable" },
     },
     summary = [=[Malfunctioning Appendages are crawling hands located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288931,
@@ -4228,7 +4147,7 @@ NS.RegisterNamedMob(155468, {
 -- === END: 155468 ===
 
 -- === ENTRY: 151124 ===
--- generated: d31ba2137a03
+-- generated: ca2a260aa1de
 NS.RegisterNamedMob(151124, {
     name = "Mechagonian Nullifier",
     subtitle = "Gnomebot",
@@ -4242,7 +4161,6 @@ NS.RegisterNamedMob(151124, {
         { "Status", "Destroyable" },
     },
     summary = [=[Mechagonian Nullifier is a gnomebot located in the Junkwatt Depot on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292693,
@@ -4296,7 +4214,7 @@ NS.RegisterNamedMob(151124, {
 -- === END: 151124 ===
 
 -- === ENTRY: 151933 ===
--- generated: e722695fc0e1
+-- generated: 7f2995ce13e2
 NS.RegisterNamedMob(151933, {
     name = "Malfunctioning Beastbot",
     subtitle = "Gorilla",
@@ -4312,7 +4230,6 @@ NS.RegisterNamedMob(151933, {
     summary = [=[
         The Malfunctioning Beastbot is a gorilla located in Bondo's Yard on Mechagon Island. A Repeating Wrenchbot can be seen doing maintenance work on it. The beastbot can be activated with a Beastbot Powerpack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275366,
@@ -4392,7 +4309,7 @@ NS.RegisterNamedMob(154786, {
 -- === END: 154786 ===
 
 -- === ENTRY: 149843 ===
--- generated: f27eae8dd31b
+-- generated: 2d4739503971
 NS.RegisterNamedMob(149843, {
     name = "Motoegg Tender",
     subtitle = "Mechanical spider",
@@ -4407,7 +4324,6 @@ NS.RegisterNamedMob(149843, {
         { "Status", "Destroyable" },
     },
     summary = [=[Motoegg Tenders are mechanical spiders located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299821,
@@ -4436,7 +4352,7 @@ NS.RegisterNamedMob(149843, {
 -- === END: 149843 ===
 
 -- === ENTRY: 151125 ===
--- generated: a86f053f6ced
+-- generated: ea756fed8fe1
 NS.RegisterNamedMob(151125, {
     name = "Microbot Shielder",
     subtitle = "Alarm-o-bot",
@@ -4450,7 +4366,6 @@ NS.RegisterNamedMob(151125, {
         { "Status", "Killable" },
     },
     summary = [=[Microbot Shielders are alarm-o-bots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291075,
@@ -4488,7 +4403,7 @@ NS.RegisterNamedMob(154780, {
 -- === END: 154780 ===
 
 -- === ENTRY: mechanized_enforcer ===
--- generated: 89016c279afa
+-- generated: 950d1014d6ec
 NS.RegisterNamedMob("mechanized_enforcer", {
     name = "Mechanized Enforcer",
     subtitle = "Gnomebot",
@@ -4502,7 +4417,6 @@ NS.RegisterNamedMob("mechanized_enforcer", {
         { "Status", "Destroyable" },
     },
     summary = [=[Mechanized Enforcers are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299457,
@@ -4525,7 +4439,7 @@ NS.RegisterNamedMob("mechanized_enforcer", {
 -- === END: mechanized_enforcer ===
 
 -- === ENTRY: motospider ===
--- generated: 5898cc52deeb
+-- generated: 2369da0b4e91
 NS.RegisterNamedMob("motospider", {
     name = "Motospider",
     subtitle = "Mechanical spider",
@@ -4541,7 +4455,6 @@ NS.RegisterNamedMob("motospider", {
     summary = [=[
         Motospiders are mechanical spiders located at Sparkweaver Point on Mechagon Island. Despite being mechanical, they can lay eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299821,
@@ -4573,7 +4486,7 @@ NS.RegisterNamedMob("motospider", {
 -- === END: motospider ===
 
 -- === ENTRY: 151634 ===
--- generated: 679d99a3a9c2
+-- generated: c4bfc2c049c4
 NS.RegisterNamedMob(151634, {
     name = "Motorback Ape",
     subtitle = "Gorilla",
@@ -4587,7 +4500,6 @@ NS.RegisterNamedMob(151634, {
         { "Status", "Killable" },
     },
     summary = [=[Motorback Apes are mechanical gorillas located at the Heaps on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270022,
@@ -4601,7 +4513,7 @@ NS.RegisterNamedMob(151634, {
 -- === END: 151634 ===
 
 -- === ENTRY: 149839 ===
--- generated: b8eec3ca27af
+-- generated: 64fd97bb80fd
 NS.RegisterNamedMob(149839, {
     name = "Mechanized Scraphound",
     subtitle = "Mechanical wolf · Arcforged",
@@ -4616,7 +4528,6 @@ NS.RegisterNamedMob(149839, {
         { "Status", "Destroyable" },
     },
     summary = [=[Mechanized Scraphounds are mechanical wolves located in an alternate future of Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298894,
@@ -4634,7 +4545,7 @@ NS.RegisterNamedMob(149839, {
 -- === END: 149839 ===
 
 -- === ENTRY: 154276 ===
--- generated: fb1028046e41
+-- generated: 1e7f9735c83c
 NS.RegisterNamedMob(154276, {
     name = "Overcharged Coilbearer",
     subtitle = "Gnomebot · Arcforged",
@@ -4651,7 +4562,6 @@ NS.RegisterNamedMob(154276, {
     summary = [=[
         Overcharged Coilbearers are gnomebots summoned by HK-8 Aerial Oppression Unit on Mechagon Island during Send My Father a Message.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299415,
@@ -4670,7 +4580,7 @@ NS.RegisterNamedMob(154276, {
 -- === END: 154276 ===
 
 -- === ENTRY: 150876 ===
--- generated: 64785c49210d
+-- generated: 82e3ca3ecd3a
 NS.RegisterNamedMob(150876, {
     name = "Neutronium Surge",
     subtitle = "Water elemental",
@@ -4684,7 +4594,6 @@ NS.RegisterNamedMob(150876, {
         { "Status", "Killable" },
     },
     summary = [=[Neutronium Surges are water elementals located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304841,
@@ -4743,7 +4652,7 @@ NS.RegisterNamedMob(153570, {
 -- === END: 153570 ===
 
 -- === ENTRY: 152638 ===
--- generated: d6820092d558
+-- generated: 2d8db91b7ef9
 NS.RegisterNamedMob(152638, {
     name = "Mutated Lasher",
     subtitle = "Lasher",
@@ -4758,7 +4667,6 @@ NS.RegisterNamedMob(152638, {
         { "Status", "Killable" },
     },
     summary = [=[Mutated Lashers are lashers located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270404,
@@ -4776,7 +4684,7 @@ NS.RegisterNamedMob(152638, {
 -- === END: 152638 ===
 
 -- === ENTRY: 153206 ===
--- generated: 4605957e7222
+-- generated: 4b35896de87b
 NS.RegisterNamedMob(153206, {
     name = "Ol' Big Tusk",
     subtitle = "Boar",
@@ -4790,7 +4698,6 @@ NS.RegisterNamedMob(153206, {
         { "Status", "Killable" },
     },
     summary = [=[Ol' Big Tusk is a boar located in Grunters Hideout on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -4862,7 +4769,7 @@ NS.RegisterNamedMob(152779, {
 -- === END: 152779 ===
 
 -- === ENTRY: mechanized_crawler ===
--- generated: 35e65e54a97b
+-- generated: 42b05e6921a6
 NS.RegisterNamedMob("mechanized_crawler", {
     name = "Mechanized Crawler",
     subtitle = "Mechano-tank · Arcforged",
@@ -4881,7 +4788,6 @@ NS.RegisterNamedMob("mechanized_crawler", {
 
         Some are found in Bondo's Yard being worked on by Repeating Wrenchbots and Pistonhead Recyclers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301418,
@@ -4901,7 +4807,7 @@ NS.RegisterNamedMob("mechanized_crawler", {
 -- === END: mechanized_crawler ===
 
 -- === ENTRY: 151672 ===
--- generated: 5a88742c17fe
+-- generated: 804902c1f80f
 NS.RegisterNamedMob(151672, {
     name = "Mecharantula",
     subtitle = "Mechanical spider",
@@ -4915,7 +4821,6 @@ NS.RegisterNamedMob(151672, {
         { "Status", "Killable" },
     },
     summary = [=[Mecharantula is a mechanical spider located in Sparkweaver Point on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299841,
@@ -4953,7 +4858,7 @@ NS.RegisterNamedMob(151672, {
 -- === END: 151672 ===
 
 -- === ENTRY: 152667 ===
--- generated: ac87fbe2d342
+-- generated: 502d63583755
 NS.RegisterNamedMob(152667, {
     name = "Mutated Lashling",
     subtitle = "Lasher",
@@ -4967,7 +4872,6 @@ NS.RegisterNamedMob(152667, {
         { "Status", "Killable" },
     },
     summary = [=[Mutated Lashlings are lashers located at Broken Point on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270594,
@@ -4987,7 +4891,7 @@ NS.RegisterNamedMob(152667, {
 -- === END: 152667 ===
 
 -- === ENTRY: 151616 ===
--- generated: 444679dbaa38
+-- generated: bacbe787d821
 NS.RegisterNamedMob(151616, {
     name = "Microbot Supercharger",
     subtitle = "Alarm-o-bot",
@@ -5001,7 +4905,6 @@ NS.RegisterNamedMob(151616, {
         { "Status", "Killable" },
     },
     summary = [=[Microbot Superchargers are alarm-o-bots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 291075,
@@ -5015,7 +4918,7 @@ NS.RegisterNamedMob(151616, {
 -- === END: 151616 ===
 
 -- === ENTRY: 151296 ===
--- generated: 340218b4c314
+-- generated: 274c5079ad06
 NS.RegisterNamedMob(151296, {
     name = "OOX-Avenger/MG",
     subtitle = "Mechanical chicken",
@@ -5031,7 +4934,6 @@ NS.RegisterNamedMob(151296, {
     summary = [=[
         OOX-Avenger/MG is a mechanical chicken located on Mechagon Island. To summon it, the player must find and kill OOX-Fleetfoot/MG, which only spawns when on days when Oglethorpe Obnoticus is present as a visitor on the island. When it is killed, the Avenger will yell its squawk when it spawns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218087,
@@ -5123,7 +5025,7 @@ NS.RegisterNamedMob(151159, {
 -- === END: 151159 ===
 
 -- === ENTRY: 152182 ===
--- generated: 51601b8304b6
+-- generated: 02a5e12edce6
 NS.RegisterNamedMob(152182, {
     name = "Rustfeather",
     subtitle = "Dread raven",
@@ -5137,7 +5039,6 @@ NS.RegisterNamedMob(152182, {
         { "Status", "Killable" },
     },
     summary = [=[Rustfeather is a mechanical dread raven located in the southeastern hills on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258822,
@@ -5188,7 +5089,7 @@ NS.RegisterNamedMob(152182, {
 -- === END: 152182 ===
 
 -- === ENTRY: 155409 ===
--- generated: 86d9cd469773
+-- generated: 8501a3c9799e
 NS.RegisterNamedMob(155409, {
     name = "Pistonhead Scrapper",
     subtitle = "Mechagon mechagnome · Pistonheads",
@@ -5205,7 +5106,6 @@ NS.RegisterNamedMob(155409, {
     summary = [=[
         Pistonhead Scrappers are Mechagon mechagnomes located on Mechagon Island. They are also present in Operation: Mechagon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299449,
@@ -5246,7 +5146,7 @@ NS.RegisterNamedMob(155344, {
 -- === END: 155344 ===
 
 -- === ENTRY: 153862 ===
--- generated: db8ce63bec0f
+-- generated: 22ed4c26d68b
 NS.RegisterNamedMob(153862, {
     name = "Prototype Sentry",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -5262,7 +5162,6 @@ NS.RegisterNamedMob(153862, {
         { "Status", "Killable" },
     },
     summary = [=[Prototype Sentries are Mechagon mechagnomes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299502,
@@ -5294,7 +5193,7 @@ NS.RegisterNamedMob(153862, {
 -- === END: 153862 ===
 
 -- === ENTRY: 150389 ===
--- generated: fee516e3ec90
+-- generated: 5448131b90b2
 NS.RegisterNamedMob(150389, {
     name = "Roadtrogg",
     subtitle = "Trogg · Scrapbone",
@@ -5309,7 +5208,6 @@ NS.RegisterNamedMob(150389, {
         { "Status", "Killable" },
     },
     summary = [=[Roadtrogg is a trogg located in Bondo's Yard on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302173,
@@ -5343,7 +5241,7 @@ NS.RegisterNamedMob(150389, {
 -- === END: 150389 ===
 
 -- === ENTRY: 154816 ===
--- generated: e9cfb06e84c5
+-- generated: cd84c696cc48
 NS.RegisterNamedMob(154816, {
     name = "Rolly Gulper",
     subtitle = "Water elemental",
@@ -5359,7 +5257,6 @@ NS.RegisterNamedMob(154816, {
     summary = [=[
         The Rolly Gulper is a water elemental located atop the spring at the Fleeting Forest on Mechagon Island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274080,
@@ -5382,7 +5279,7 @@ NS.RegisterNamedMob(154816, {
 -- === END: 154816 ===
 
 -- === ENTRY: 151702 ===
--- generated: 0cdd1c248ecc
+-- generated: bc46eb497b1a
 NS.RegisterNamedMob(151702, {
     name = "Paol Pondwader",
     subtitle = "Ettin",
@@ -5396,7 +5293,6 @@ NS.RegisterNamedMob(151702, {
         { "Status", "Killable" },
     },
     summary = [=[Paol Pondwader is an ettin located at the Western Spray on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302951,
@@ -5432,7 +5328,7 @@ NS.RegisterNamedMob(151702, {
 -- === END: 151702 ===
 
 -- === ENTRY: 155408 ===
--- generated: a071ac28812f
+-- generated: 16b930f59845
 NS.RegisterNamedMob(155408, {
     name = "Pistonhead Mechanic",
     subtitle = "Mechagon mechagnome · Pistonheads",
@@ -5450,7 +5346,6 @@ NS.RegisterNamedMob(155408, {
     summary = [=[
         Pistonhead Mechanics are Mechagon mechagnomes located on Mechagon Island and appear in Operation: Mechagon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299588,
@@ -5474,7 +5369,7 @@ NS.RegisterNamedMob(155408, {
 -- === END: 155408 ===
 
 -- === ENTRY: 150575 ===
--- generated: 9200f0668a20
+-- generated: 897f80ecf494
 NS.RegisterNamedMob(150575, {
     name = "Rumblerocks",
     subtitle = "Earth elemental",
@@ -5488,7 +5383,6 @@ NS.RegisterNamedMob(150575, {
         { "Status", "Killable" },
     },
     summary = [=[Rumblerocks is an earth elemental located in Rustrock Cavern on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302275,
@@ -5552,7 +5446,7 @@ NS.RegisterNamedMob(151745, {
 -- === END: 151745 ===
 
 -- === ENTRY: 158851 ===
--- generated: 1251fc564a01
+-- generated: e11c11aef3f5
 NS.RegisterNamedMob(158851, {
     name = "Rust-Eye the Clever",
     subtitle = "Trogg · Scrapbone",
@@ -5567,7 +5461,6 @@ NS.RegisterNamedMob(158851, {
         { "Status", "Killable" },
     },
     summary = [=[Rust-Eye the Clever is a trogg located in Broken Point on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300296,
@@ -5623,7 +5516,7 @@ NS.RegisterNamedMob(158851, {
 -- === END: 158851 ===
 
 -- === ENTRY: 152764 ===
--- generated: ab6416b9f8bf
+-- generated: 200e34f47518
 NS.RegisterNamedMob(152764, {
     name = "Oxidized Leachbeast",
     subtitle = "Ooze",
@@ -5639,7 +5532,6 @@ NS.RegisterNamedMob(152764, {
     summary = [=[
         Oxidized Leachbeast is a sludge ooze located in Junkwatt Depot on Mechagon Island. It is summoned via the Weather Alteration Machine,
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301869,
@@ -5702,7 +5594,7 @@ NS.RegisterNamedMob(154784, {
 -- === END: 154784 ===
 
 -- === ENTRY: 152992 ===
--- generated: 2a1d5bf1be22
+-- generated: f5c4ed5a4e8a
 NS.RegisterNamedMob(152992, {
     name = "Rampaging Motospider",
     subtitle = "Mechanical spider",
@@ -5716,7 +5608,6 @@ NS.RegisterNamedMob(152992, {
         { "Status", "Destroyable" },
     },
     summary = [=[Rampaging Motospiders are mechanical spiders located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299821,
@@ -5743,7 +5634,7 @@ NS.RegisterNamedMob(152992, {
 -- === END: 152992 ===
 
 -- === ENTRY: 155227 ===
--- generated: c30f8a23d17d
+-- generated: e3850b244df7
 NS.RegisterNamedMob(155227, {
     name = "Pummeller Orange",
     subtitle = "Crowd pummeler · Venture Company",
@@ -5758,7 +5649,6 @@ NS.RegisterNamedMob(155227, {
         { "Status", "Destroyable" },
     },
     summary = [=[Pummeller Orange is a crowd pummeler located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269429,
@@ -5785,7 +5675,7 @@ NS.RegisterNamedMob(155227, {
 -- === END: 155227 ===
 
 -- === ENTRY: 155228 ===
--- generated: 4c06a65d3e7c
+-- generated: 495502a29ee4
 NS.RegisterNamedMob(155228, {
     name = "Pummeller Grey",
     subtitle = "Crowd pummeler · Venture Company",
@@ -5800,7 +5690,6 @@ NS.RegisterNamedMob(155228, {
         { "Status", "Destroyable" },
     },
     summary = [=[Pummeller Grey is a crowd pummeler located in the Fleeting Forest on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269429,
@@ -5851,7 +5740,7 @@ NS.RegisterNamedMob(155341, {
 -- === END: 155341 ===
 
 -- === ENTRY: 152283 ===
--- generated: 7ba0716c8d4b
+-- generated: a561a4c1b680
 NS.RegisterNamedMob(152283, {
     name = "Rampaging Scrapbot",
     subtitle = "Gnomebot",
@@ -5865,7 +5754,6 @@ NS.RegisterNamedMob(152283, {
         { "Status", "Destroyable" },
     },
     summary = [=[Rampaging Scrapbots are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299457,
@@ -5886,7 +5774,7 @@ NS.RegisterNamedMob(152283, {
 -- === END: 152283 ===
 
 -- === ENTRY: 153269 ===
--- generated: 3dbf3ac54709
+-- generated: f6be58659cb4
 NS.RegisterNamedMob(153269, {
     name = "Rustwing Raven",
     subtitle = "Dread raven",
@@ -5900,7 +5788,6 @@ NS.RegisterNamedMob(153269, {
         { "Status", "Killable" },
     },
     summary = [=[Rustwing Ravens are dread ravens located in the southeastern hills on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158546,
@@ -5927,7 +5814,7 @@ NS.RegisterNamedMob(153269, {
 -- === END: 153269 ===
 
 -- === ENTRY: 155220 ===
--- generated: ffbcd01e0d52
+-- generated: 34a1fab1bf27
 NS.RegisterNamedMob(155220, {
     name = "Pummeller Red",
     subtitle = "Crowd pummeler · Venture Company",
@@ -5942,7 +5829,6 @@ NS.RegisterNamedMob(155220, {
         { "Status", "Destroyable" },
     },
     summary = [=[Pummeller Red is a crowd pummeler located in the Fleeting Forest on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269429,
@@ -5969,7 +5855,7 @@ NS.RegisterNamedMob(155220, {
 -- === END: 155220 ===
 
 -- === ENTRY: 150167 ===
--- generated: 1c0c8b3180a1
+-- generated: aa052ed8310a
 NS.RegisterNamedMob(150167, {
     name = "Scrapbone Energy-Eater",
     subtitle = "Trogg · Scrapbone",
@@ -5984,7 +5870,6 @@ NS.RegisterNamedMob(150167, {
         { "Status", "Killable" },
     },
     summary = [=[Scrapbone Energy-Eaters are troggs located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -6050,7 +5935,7 @@ NS.RegisterNamedMob(151720, {
 -- === END: 151720 ===
 
 -- === ENTRY: 152960 ===
--- generated: 9ba758ec60d6
+-- generated: bfd01f9bda34
 NS.RegisterNamedMob(152960, {
     name = "Scrapbone Grunter",
     subtitle = "Trogg · Scrapbone",
@@ -6068,7 +5953,6 @@ NS.RegisterNamedMob(152960, {
     summary = [=[
         Scrapbone Grunters are troggs located at Scrapbone Den on Mechagon Island and in Operation: Mechagon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -6090,7 +5974,7 @@ NS.RegisterNamedMob(152960, {
 -- === END: 152960 ===
 
 -- === ENTRY: 153293 ===
--- generated: 1b18fe06c356
+-- generated: 3b194c09abd9
 NS.RegisterNamedMob(153293, {
     name = "Rustwing Scavenger",
     subtitle = "Dread raven",
@@ -6104,7 +5988,6 @@ NS.RegisterNamedMob(153293, {
         { "Status", "Killable" },
     },
     summary = [=[Rustwing Scavengers are dread ravens located in the southeastern hills on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158546,
@@ -6131,7 +6014,7 @@ NS.RegisterNamedMob(153293, {
 -- === END: 153293 ===
 
 -- === ENTRY: 151998 ===
--- generated: 37700985fbae
+-- generated: cd6ea965378d
 NS.RegisterNamedMob(151998, {
     name = "Saurolisk Bonenipper",
     subtitle = "Saurolisk · Scrapbone",
@@ -6149,7 +6032,6 @@ NS.RegisterNamedMob(151998, {
     summary = [=[
         Saurolisk Bonenippers are saurolisks located at the Scrapbone Den on Mechagon Island and in Operation: Mechagon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256350,
@@ -6172,7 +6054,7 @@ NS.RegisterNamedMob(151998, {
 -- === END: 151998 ===
 
 -- === ENTRY: 155583 ===
--- generated: c846df95c097
+-- generated: 18ccd28ab770
 NS.RegisterNamedMob(155583, {
     name = "Scrapclaw",
     subtitle = "Crab",
@@ -6186,7 +6068,6 @@ NS.RegisterNamedMob(155583, {
         { "Status", "Killable" },
     },
     summary = [=[Scrapclaw is a crab located near the Broken Point on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -6342,7 +6223,7 @@ NS.RegisterNamedMob(154091, {
 -- === END: 154091 ===
 
 -- === ENTRY: 150329 ===
--- generated: ec1bd07c9f2d
+-- generated: 0ccd672213df
 NS.RegisterNamedMob(150329, {
     name = "Scrapbone Demolisher",
     subtitle = "Trogg · Scrapbone",
@@ -6358,7 +6239,6 @@ NS.RegisterNamedMob(150329, {
         { "Status", "Killable" },
     },
     summary = [=[Scrapbone Demolishers are troggs located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -6402,7 +6282,7 @@ NS.RegisterNamedMob(151667, {
 -- === END: 151667 ===
 
 -- === ENTRY: 154225 ===
--- generated: d74076de23ee
+-- generated: bedca4292561
 NS.RegisterNamedMob(154225, {
     name = "The Rusty Prince",
     subtitle = "Mechagon mechagnome",
@@ -6418,7 +6298,6 @@ NS.RegisterNamedMob(154225, {
     summary = [=[
         The Rusty Prince is a rare that can encountered in the future alternate timeline of Mechagon Island. He is a fully mechanized version of Prince Erazmin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300996,
@@ -6482,7 +6361,7 @@ NS.RegisterNamedMob(154225, {
 -- === END: 154225 ===
 
 -- === ENTRY: 151625 ===
--- generated: 9a09c36c859d
+-- generated: 8789b9de069e
 NS.RegisterNamedMob(151625, {
     name = "The Scrap King",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -6500,7 +6379,6 @@ NS.RegisterNamedMob(151625, {
     summary = [=[
         The Scrap King is a Mechagon mechagnome located on Mechagon Island. His boar mount, named the same, must be killed first before he can be engaged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302972,
@@ -6552,7 +6430,7 @@ NS.RegisterNamedMob(151625, {
 -- === END: 151625 ===
 
 -- === ENTRY: 151871 ===
--- generated: 29bfe53417b7
+-- generated: 4714e68d6d45
 NS.RegisterNamedMob(151871, {
     name = "Sawblade Clearcutter",
     subtitle = "Gnomebot · Arcforged",
@@ -6567,7 +6445,6 @@ NS.RegisterNamedMob(151871, {
         { "Status", "Destroyable" },
     },
     summary = [=[Sawblade Clearcutters are gnomebots located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299979,
@@ -6619,7 +6496,7 @@ NS.RegisterNamedMob(151660, {
 -- === END: 151660 ===
 
 -- === ENTRY: 153699 ===
--- generated: 075a7dcca967
+-- generated: 31aabf5fdc49
 NS.RegisterNamedMob(153699, {
     name = "Saurolisk Sourback",
     subtitle = "Saurolisk",
@@ -6635,7 +6512,6 @@ NS.RegisterNamedMob(153699, {
     summary = [=[
         Saurolisk Sourbacks are saurolisks found at the Scrapbone Den on Mechagon Island. They are ridden by Sourback Riders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256409,
@@ -6649,7 +6525,7 @@ NS.RegisterNamedMob(153699, {
 -- === END: 153699 ===
 
 -- === ENTRY: 131431 ===
--- generated: 7a3973658f46
+-- generated: 60fca1baff20
 NS.RegisterNamedMob(131431, {
     name = "Safety Inspection Bot",
     subtitle = "Bombling · Venture Company",
@@ -6665,7 +6541,6 @@ NS.RegisterNamedMob(131431, {
         { "Status", "Destroyable" },
     },
     summary = [=[Safety Inspection Bots are bomblings found in Island Expeditions and on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277439,
@@ -6679,7 +6554,7 @@ NS.RegisterNamedMob(131431, {
 -- === END: 131431 ===
 
 -- === ENTRY: 155465 ===
--- generated: 957677adeffb
+-- generated: 1c5768f41bb1
 NS.RegisterNamedMob(155465, {
     name = "Sentry Ambusher",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -6694,7 +6569,6 @@ NS.RegisterNamedMob(155465, {
         { "Status", "Killable" },
     },
     summary = [=[Sentry Ambushers are Mechagon mechagnomes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301583,
@@ -6729,7 +6603,7 @@ NS.RegisterNamedMob(155465, {
 -- === END: 155465 ===
 
 -- === ENTRY: 153217 ===
--- generated: a38a7dc61ff1
+-- generated: e448eaa3fbb0
 NS.RegisterNamedMob(153217, {
     name = "Seaspray Forager",
     subtitle = "Murloc · Seaspray",
@@ -6744,7 +6618,6 @@ NS.RegisterNamedMob(153217, {
         { "Status", "Killable" },
     },
     summary = [=[Seaspray Foragers are murlocs located at the Western Spray on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -6770,7 +6643,7 @@ NS.RegisterNamedMob(153217, {
 -- === END: 153217 ===
 
 -- === ENTRY: 153000 ===
--- generated: 8b6fc79064ec
+-- generated: 1ec6d6e59e6a
 NS.RegisterNamedMob(153000, {
     name = "Sparkqueen P'Emp",
     subtitle = "Mechanical spider",
@@ -6786,7 +6659,6 @@ NS.RegisterNamedMob(153000, {
     summary = [=[
         Sparkqueen P'Emp is a mechanical spider located in Sparkweaver Point on Mechagon Island. She only spawns when the world quest Bugs, Lots of 'Em! is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301490,
@@ -6829,7 +6701,7 @@ NS.RegisterNamedMob(153000, {
 -- === END: 153000 ===
 
 -- === ENTRY: 148292 ===
--- generated: 9f6a3e18fa24
+-- generated: 701d8f403132
 NS.RegisterNamedMob(148292, {
     name = "Sourback Rider",
     subtitle = "Trogg · Scrapbone",
@@ -6844,7 +6716,6 @@ NS.RegisterNamedMob(148292, {
         { "Status", "Killable" },
     },
     summary = [=[Sourback Riders are trogg located on Mechagon Island. They ride Saurolisk Sourbacks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257100,
@@ -6872,7 +6743,7 @@ NS.RegisterNamedMob(148292, {
 -- === END: 148292 ===
 
 -- === ENTRY: 150937 ===
--- generated: 539fefc96aec
+-- generated: 06d4d76832df
 NS.RegisterNamedMob(150937, {
     name = "Seaspit",
     subtitle = "Deep sea murloc · Seaspray",
@@ -6887,7 +6758,6 @@ NS.RegisterNamedMob(150937, {
         { "Status", "Killable" },
     },
     summary = [=[Seaspit is a deep sea murloc located at Western Spray on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304217,
@@ -6952,7 +6822,7 @@ NS.RegisterNamedMob(150937, {
 -- === END: 150937 ===
 
 -- === ENTRY: 153192 ===
--- generated: 25ef585fce1e
+-- generated: 26a25c8847ac
 NS.RegisterNamedMob(153192, {
     name = "Sentry Enforcer",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -6967,7 +6837,6 @@ NS.RegisterNamedMob(153192, {
         { "Status", "Killable" },
     },
     summary = [=[Sentry Enforcers are Mechagon mechagnomes located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 301583,
@@ -7068,7 +6937,7 @@ NS.RegisterNamedMob(154792, {
 -- === END: 154792 ===
 
 -- === ENTRY: 153218 ===
--- generated: cab245dcc66a
+-- generated: 7cd8e46a9e90
 NS.RegisterNamedMob(153218, {
     name = "Seaspray Murloc",
     subtitle = "Murloc · Seaspray",
@@ -7083,7 +6952,6 @@ NS.RegisterNamedMob(153218, {
         { "Status", "Killable" },
     },
     summary = [=[Seaspray Murlocs are murlocs located at the Western Spray on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -7167,7 +7035,7 @@ NS.RegisterNamedMob(152240, {
 -- === END: 152240 ===
 
 -- === ENTRY: 154482 ===
--- generated: 30fd9b2171ba
+-- generated: 1665197487da
 NS.RegisterNamedMob(154482, {
     name = "Seaspray Champion",
     subtitle = "Murloc · Seaspray",
@@ -7182,7 +7050,6 @@ NS.RegisterNamedMob(154482, {
         { "Status", "Killable" },
     },
     summary = [=[Seaspray Champions are murlocs located at the Western Spray on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -7213,7 +7080,7 @@ NS.RegisterNamedMob(154482, {
 -- === END: 154482 ===
 
 -- === ENTRY: 153219 ===
--- generated: 8d4fd233936d
+-- generated: 562c9ccbd1dc
 NS.RegisterNamedMob(153219, {
     name = "Seaspray Oracle",
     subtitle = "Murloc · Seaspray",
@@ -7228,7 +7095,6 @@ NS.RegisterNamedMob(153219, {
         { "Status", "Killable" },
     },
     summary = [=[Seaspray Oracles are murlocs located at the Western Spray on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15586,
@@ -7259,7 +7125,7 @@ NS.RegisterNamedMob(153219, {
 -- === END: 153219 ===
 
 -- === ENTRY: 151792 ===
--- generated: fea1ed9fc82b
+-- generated: edc94915a63b
 NS.RegisterNamedMob(151792, {
     name = "Slime Elemental",
     subtitle = "Water elemental",
@@ -7274,7 +7140,6 @@ NS.RegisterNamedMob(151792, {
         { "Status", "Killable" },
     },
     summary = [=[Slime Elementals are water elementals located at the Outflow on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292494,
@@ -7302,7 +7167,7 @@ NS.RegisterNamedMob(151792, {
 -- === END: 151792 ===
 
 -- === ENTRY: 155263 ===
--- generated: b0fa2bb72c2b
+-- generated: 187913896437
 NS.RegisterNamedMob(155263, {
     name = "Problem Solver Skitz",
     subtitle = "Goblin · Venture Company",
@@ -7317,7 +7182,6 @@ NS.RegisterNamedMob(155263, {
         { "Status", "Killable" },
     },
     summary = [=[Problem Solver Skitz is a goblin located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277459,
@@ -7349,7 +7213,7 @@ NS.RegisterNamedMob(155263, {
 -- === END: 155263 ===
 
 -- === ENTRY: 153224 ===
--- generated: c985f2e21b0b
+-- generated: ddd2c380fc6c
 NS.RegisterNamedMob(153224, {
     name = "Sharptooth Darter",
     subtitle = "Grouper",
@@ -7363,7 +7227,6 @@ NS.RegisterNamedMob(153224, {
         { "Status", "Killable" },
     },
     summary = [=[Sharptooth Darters are groupers located in the Toothy Shallows on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170373,
@@ -7377,7 +7240,7 @@ NS.RegisterNamedMob(153224, {
 -- === END: 153224 ===
 
 -- === ENTRY: 151308 ===
--- generated: 277b46e0cb1f
+-- generated: 2a2b25aff748
 NS.RegisterNamedMob(151308, {
     name = "Boggac Skullbash",
     subtitle = "Trogg · Scrapbone",
@@ -7392,7 +7255,6 @@ NS.RegisterNamedMob(151308, {
         { "Status", "Killable" },
     },
     summary = [=[Boggac Skullbash is a trogg located in Scrapbone Den on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303687,
@@ -7462,7 +7324,7 @@ NS.RegisterNamedMob(150651, {
 -- === END: 150651 ===
 
 -- === ENTRY: 155204 ===
--- generated: a63d5f34e0a3
+-- generated: 5f43ca818626
 NS.RegisterNamedMob(155204, {
     name = "Tech Scavenger",
     subtitle = "Venture Company",
@@ -7476,7 +7338,6 @@ NS.RegisterNamedMob(155204, {
         { "Status", "Killable" },
     },
     summary = [=[Tech Scavengers are goblins, ogres, and gnolls located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -7539,7 +7400,7 @@ NS.RegisterNamedMob(150766, {
 -- === END: 150766 ===
 
 -- === ENTRY: 150667 ===
--- generated: c7683d7791fb
+-- generated: 0149626bb545
 NS.RegisterNamedMob(150667, {
     name = "Upgraded Sentry",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -7557,7 +7418,6 @@ NS.RegisterNamedMob(150667, {
     summary = [=[
         Upgraded Sentries are Mechagon mechagnomes located on Mechagon Island. Some of them ride Anodized Crawlers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299502,
@@ -7604,7 +7464,7 @@ NS.RegisterNamedMob(150667, {
 -- === END: 150667 ===
 
 -- === ENTRY: 151053 ===
--- generated: d36e5ce25813
+-- generated: 46969d4688f2
 NS.RegisterNamedMob(151053, {
     name = "Unstable Irradiated Golem",
     subtitle = "Slag elemental",
@@ -7618,7 +7478,6 @@ NS.RegisterNamedMob(151053, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Irradiated Golem is a slag elemental located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304841,
@@ -7691,7 +7550,7 @@ NS.RegisterNamedMob(151981, {
 -- === END: 151981 ===
 
 -- === ENTRY: 152319 ===
--- generated: a2abc8619f64
+-- generated: d43fe1a4c750
 NS.RegisterNamedMob(152319, {
     name = "Steelplated Hardshell",
     subtitle = "Crab",
@@ -7706,7 +7565,6 @@ NS.RegisterNamedMob(152319, {
         { "Status", "Killable" },
     },
     summary = [=[Steelplated Hardshells are crabs located at the Heaps on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256069,
@@ -7732,7 +7590,7 @@ NS.RegisterNamedMob(152319, {
 -- === END: 152319 ===
 
 -- === ENTRY: 150997 ===
--- generated: 23180160ff34
+-- generated: 2c31dc539a39
 NS.RegisterNamedMob(150997, {
     name = "Steelarm Pillager",
     subtitle = "Mechagon mechagnome",
@@ -7748,7 +7606,6 @@ NS.RegisterNamedMob(150997, {
     summary = [=[
         Steelarm Pillagers are Mechagon mechagnomes located west of Rustbolt on Mechagon Island. They steal parts from the Rustbolt Resistance and sell them to Bondo Bigblock's gang, the Pistonheads.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261148,
@@ -7780,7 +7637,7 @@ NS.RegisterNamedMob(150997, {
 -- === END: 150997 ===
 
 -- === ENTRY: 151940 ===
--- generated: 490c60ff1174
+-- generated: 4799830a9deb
 NS.RegisterNamedMob(151940, {
     name = "Uncle T'Rogg",
     subtitle = "Trogg · Scrapbone",
@@ -7795,7 +7652,6 @@ NS.RegisterNamedMob(151940, {
         { "Status", "Killable" },
     },
     summary = [=[Uncle T'Rogg is a trogg located in Scrapbone Den on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304182,
@@ -7850,7 +7706,7 @@ NS.RegisterNamedMob(151940, {
 -- === END: 151940 ===
 
 -- === ENTRY: 154608 ===
--- generated: 4243dcdd36fa
+-- generated: 43406f754835
 NS.RegisterNamedMob(154608, {
     name = "Whirling Zap-O-Matic",
     subtitle = "Gnomebot",
@@ -7866,7 +7722,6 @@ NS.RegisterNamedMob(154608, {
     summary = [=[
         Whirling Zap-O-Matic is a gnomebot located in the Engineer's Respite on Mechagon Island. Tyler Swaptech told mechagnomes not to build it, but they didn't listen. It eventually went out of control and killed everyone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302197,
@@ -7895,7 +7750,7 @@ NS.RegisterNamedMob(154608, {
 -- === END: 154608 ===
 
 -- === ENTRY: 152653 ===
--- generated: b84d109e30cb
+-- generated: 5e17eeb08fb0
 NS.RegisterNamedMob(152653, {
     name = "Toxic Lurker",
     subtitle = "Mistlurker",
@@ -7909,7 +7764,6 @@ NS.RegisterNamedMob(152653, {
         { "Status", "Killable" },
     },
     summary = [=[Toxic Lurkers are mistlurkers located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302139,
@@ -7930,7 +7784,7 @@ NS.RegisterNamedMob(152653, {
 -- === END: 152653 ===
 
 -- === ENTRY: 155201 ===
--- generated: 01437ee1b09b
+-- generated: af6d2d82b870
 NS.RegisterNamedMob(155201, {
     name = "Share Stealer Wonka",
     subtitle = "Goblin · Venture Company",
@@ -7945,7 +7799,6 @@ NS.RegisterNamedMob(155201, {
         { "Status", "Killable" },
     },
     summary = [=[Share Stealer Wonka is a goblin located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262515,
@@ -7981,7 +7834,7 @@ NS.RegisterNamedMob(155201, {
 -- === END: 155201 ===
 
 -- === ENTRY: 152035 ===
--- generated: ddd40972f42b
+-- generated: ede9ea763c16
 NS.RegisterNamedMob(152035, {
     name = "Young Sourback",
     subtitle = "Saurolisk",
@@ -7995,7 +7848,6 @@ NS.RegisterNamedMob(152035, {
         { "Status", "Killable" },
     },
     summary = [=[Young Sourbacks are saurolisks located in Sourback Hideout at the Scrapbone Den on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256350,
@@ -8011,7 +7863,7 @@ NS.RegisterNamedMob(152035, {
 -- === END: 152035 ===
 
 -- === ENTRY: 153475 ===
--- generated: ec629142089f
+-- generated: 91ed4a5282f0
 NS.RegisterNamedMob(153475, {
     name = "Stolen Scrap Grenades",
     subtitle = "Explosive",
@@ -8024,7 +7876,6 @@ NS.RegisterNamedMob(153475, {
         { "Location", "Mechagon Island" },
     },
     summary = [=[Stolen Scrap Grenades are explosives located on Mechagon Island.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298095,
@@ -8038,7 +7889,7 @@ NS.RegisterNamedMob(153475, {
 -- === END: 153475 ===
 
 -- === ENTRY: 154679 ===
--- generated: 502a0f38d6e2
+-- generated: e2f92ad3f31d
 NS.RegisterNamedMob(154679, {
     name = "Lil' Tusk",
     subtitle = "Boar",
@@ -8054,7 +7905,6 @@ NS.RegisterNamedMob(154679, {
     summary = [=[
         Lil' Tusks are small boars found alongside Ol' Big Tusk when the Drill Rig is up at Grunters Hideout on Mechagon Island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44530,
@@ -8068,7 +7918,7 @@ NS.RegisterNamedMob(154679, {
 -- === END: 154679 ===
 
 -- === ENTRY: 154687 ===
--- generated: 87db215bafa6
+-- generated: 815e594a30c5
 NS.RegisterNamedMob(154687, {
     name = "Thrashing Crawler",
     subtitle = "Shale spider",
@@ -8084,7 +7934,6 @@ NS.RegisterNamedMob(154687, {
     summary = [=[
         Thrashing Crawlers are shale spiders found alongside Gemicide when the Drill Rig is up at the Crystalized Cavern on Mechagon Island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52538,

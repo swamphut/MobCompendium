@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 128734 ===
--- generated: 8fddf665dd31
+-- generated: 29b410413dc9
 NS.RegisterNamedMob(128734, {
     name = "Amaki Guard",
     subtitle = "Blood troll · Amaki tribe",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(128734, {
         { "Status", "Killable" },
     },
     summary = [=[Amaki Guards are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254901,
@@ -98,7 +97,7 @@ NS.RegisterNamedMob("grand_mada_ateena", {
 -- === END: grand_mada_ateena ===
 
 -- === ENTRY: 133172 ===
--- generated: 7867316dcb1c
+-- generated: dd50e86e3f32
 NS.RegisterNamedMob(133172, {
     name = "Amaka the Crawg Ma'da",
     subtitle = "Dire troll",
@@ -113,7 +112,6 @@ NS.RegisterNamedMob(133172, {
         { "Status", "Killable" },
     },
     summary = [=[Amaka the Crawg Ma'da is a blood dire troll located in Koramar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272274,
@@ -151,7 +149,7 @@ NS.RegisterNamedMob(133172, {
 -- === END: 133172 ===
 
 -- === ENTRY: 148178 ===
--- generated: 5228fd491165
+-- generated: e0eb3f3d7f11
 NS.RegisterNamedMob(148178, {
     name = "Aberrant Manafiend",
     subtitle = "Arcane elemental",
@@ -167,7 +165,6 @@ NS.RegisterNamedMob(148178, {
     summary = [=[
         Aberrant Manafiends are arcane elementals located in the Blood Coast in Nazmir during Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165474,
@@ -193,7 +190,7 @@ NS.RegisterNamedMob(148178, {
 -- === END: 148178 ===
 
 -- === ENTRY: 136305 ===
--- generated: 188b244d1639
+-- generated: 25115ebe700c
 NS.RegisterNamedMob(136305, {
     name = "Hunter A'kos",
     subtitle = "Blood troll",
@@ -207,7 +204,6 @@ NS.RegisterNamedMob(136305, {
         { "Status", "Killable" },
     },
     summary = [=[Hunter A'kos is a blood troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277356,
@@ -246,7 +242,7 @@ NS.RegisterNamedMob(136305, {
 -- === END: 136305 ===
 
 -- === ENTRY: amaki_war_slave ===
--- generated: 52eed8b689af
+-- generated: 18f9405b721e
 NS.RegisterNamedMob("amaki_war_slave", {
     name = "Amaki War Slave",
     subtitle = "Blood troll · Amaki tribe",
@@ -261,7 +257,6 @@ NS.RegisterNamedMob("amaki_war_slave", {
         { "Status", "Killable" },
     },
     summary = [=[Amaki War Slaves are blood trolls located in Nazmir. They can be seen fishing.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Filthy Blades",
@@ -328,7 +323,7 @@ NS.RegisterNamedMob(148061, {
 -- === END: 148061 ===
 
 -- === ENTRY: 132030 ===
--- generated: 9799898bff05
+-- generated: 67f5921bb158
 NS.RegisterNamedMob(132030, {
     name = "Adolescent Crawg",
     subtitle = "Crawg",
@@ -342,7 +337,6 @@ NS.RegisterNamedMob(132030, {
         { "Status", "Killable" },
     },
     summary = [=[Adolescent Crawgs are crawgs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263187,
@@ -363,7 +357,7 @@ NS.RegisterNamedMob(132030, {
 -- === END: 132030 ===
 
 -- === ENTRY: 133505 ===
--- generated: 1892dd624f91
+-- generated: 5e8f1fd57688
 NS.RegisterNamedMob(133505, {
     name = "Aiji the Accursed",
     subtitle = "Enchanted tiki",
@@ -378,7 +372,6 @@ NS.RegisterNamedMob(133505, {
         { "Status", "Killable" },
     },
     summary = [=[Aiji the Accursed is an enchanted tiki located at Xal'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262408,
@@ -396,7 +389,7 @@ NS.RegisterNamedMob(133505, {
 -- === END: 133505 ===
 
 -- === ENTRY: 148062 ===
--- generated: a372998c169e
+-- generated: 6f1a31a8b528
 NS.RegisterNamedMob(148062, {
     name = "7th Legion Mechanostrider",
     subtitle = "Gnome · 7th Legion",
@@ -411,7 +404,6 @@ NS.RegisterNamedMob(148062, {
         { "Status", "Killable" },
     },
     summary = [=[7th Legion Mechanostriders are gnomes located in Nazmir during the Faction Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 290003,
@@ -458,7 +450,7 @@ NS.RegisterNamedMob(148065, {
 -- === END: 148065 ===
 
 -- === ENTRY: 27922 ===
--- generated: ac8aa313d8e6
+-- generated: 2915fec44e0c
 NS.RegisterNamedMob(27922, {
     name = "Ranger Captain Areiel",
     subtitle = "Hand of Vengeance, Undercity",
@@ -472,7 +464,6 @@ NS.RegisterNamedMob(27922, {
         { "Status", "Active (WoW), Deceased" },
     },
     summary = [=[Ranger Captain Areiel was a Darkfallen dark ranger of high elf origin serving the Forsaken.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259380,
@@ -516,7 +507,7 @@ NS.RegisterNamedMob(27922, {
 -- === END: 27922 ===
 
 -- === ENTRY: 123090 ===
--- generated: 7c324745fed8
+-- generated: 21e409ac9944
 NS.RegisterNamedMob(123090, {
     name = "Angry Dreadcroc",
     subtitle = "Crocolisk",
@@ -530,7 +521,6 @@ NS.RegisterNamedMob(123090, {
         { "Status", "Killable" },
     },
     summary = [=[Angry Dreadcrocs are crocolisks located in the Upper Frogmarsh in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271866,
@@ -548,7 +538,7 @@ NS.RegisterNamedMob(123090, {
 -- === END: 123090 ===
 
 -- === ENTRY: 127737 ===
--- generated: f7d9377f92cc
+-- generated: 77b0fff60607
 NS.RegisterNamedMob(127737, {
     name = "Acolyte of Tizeja",
     subtitle = "Zandalari troll",
@@ -562,7 +552,6 @@ NS.RegisterNamedMob(127737, {
         { "Status", "Killable" },
     },
     summary = [=[The Acolytes of Tizeja are Zandalari troll ghosts located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257320,
@@ -592,7 +581,7 @@ NS.RegisterNamedMob(127737, {
 -- === END: 127737 ===
 
 -- === ENTRY: 125250 ===
--- generated: c2c06e1dedc0
+-- generated: ec3fd53a070b
 NS.RegisterNamedMob(125250, {
     name = "Ancient Jawbreaker",
     subtitle = "Crocolisk",
@@ -606,7 +595,6 @@ NS.RegisterNamedMob(125250, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Jawbreaker is a crocolisk located in Nazwatha in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271866,
@@ -639,7 +627,7 @@ NS.RegisterNamedMob(125250, {
 -- === END: 125250 ===
 
 -- === ENTRY: 131658 ===
--- generated: 9d45a0d4980c
+-- generated: cf523ecfdd5d
 NS.RegisterNamedMob(131658, {
     name = "Amaki Warrider",
     subtitle = "Blood troll · Amaki tribe",
@@ -654,7 +642,6 @@ NS.RegisterNamedMob(131658, {
         { "Status", "Killable" },
     },
     summary = [=[Amaki Warriders are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272646,
@@ -697,7 +684,7 @@ NS.RegisterNamedMob(131658, {
 -- === END: 131658 ===
 
 -- === ENTRY: 124996 ===
--- generated: ccc57995630e
+-- generated: a1cd87094175
 NS.RegisterNamedMob(124996, {
     name = "Alabaster Gull",
     subtitle = "Seagull",
@@ -712,7 +699,6 @@ NS.RegisterNamedMob(124996, {
         { "Status", "Killable" },
     },
     summary = [=[Alabaster Gulls are seagulls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -726,7 +712,7 @@ NS.RegisterNamedMob(124996, {
 -- === END: 124996 ===
 
 -- === ENTRY: 128773 ===
--- generated: 0cc94076e570
+-- generated: 0c129df7d2b7
 NS.RegisterNamedMob(128773, {
     name = "Amaki Bloodsinger",
     subtitle = "Blood troll · Amaki tribe",
@@ -742,7 +728,6 @@ NS.RegisterNamedMob(128773, {
         { "Status", "Killable" },
     },
     summary = [=[Amaki Bloodsingers are blood trolls located in Nazmir. They use blood magic.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -816,7 +801,7 @@ NS.RegisterNamedMob(149074, {
 -- === END: 149074 ===
 
 -- === ENTRY: 134298 ===
--- generated: 2da65e527143
+-- generated: 57879696101b
 NS.RegisterNamedMob(134298, {
     name = "Azerite-Infused Elemental (Nazmir)",
     subtitle = "Azerite elemental",
@@ -830,7 +815,6 @@ NS.RegisterNamedMob(134298, {
         { "Status", "Killable" },
     },
     summary = [=[Azerite-Infused Elemental is a rare Azerite elemental located in the Shattered River in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275507,
@@ -860,7 +844,7 @@ NS.RegisterNamedMob(134298, {
 -- === END: 134298 ===
 
 -- === ENTRY: 136293 ===
--- generated: 04df291724cf
+-- generated: 219e7486884c
 NS.RegisterNamedMob(136293, {
     name = "Blood Troll Berserker",
     subtitle = "Blood troll",
@@ -875,7 +859,6 @@ NS.RegisterNamedMob(136293, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Troll Berserkers are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277223,
@@ -921,7 +904,7 @@ NS.RegisterNamedMob(136293, {
 -- === END: 136293 ===
 
 -- === ENTRY: 140601 ===
--- generated: e771c1d6daab
+-- generated: fc817057e8ee
 NS.RegisterNamedMob(140601, {
     name = "Blood Marquess",
     subtitle = "Darkfallen · San'layn",
@@ -937,7 +920,6 @@ NS.RegisterNamedMob(140601, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Marquesses are Darkfallen of the San'layn located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -965,7 +947,7 @@ NS.RegisterNamedMob(140601, {
 -- === END: 140601 ===
 
 -- === ENTRY: blood_marquis ===
--- generated: bec259c2e9a1
+-- generated: 16944bbf6c9a
 NS.RegisterNamedMob("blood_marquis", {
     name = "Blood Marquis",
     subtitle = "Darkfallen · San'layn, Horde",
@@ -980,7 +962,6 @@ NS.RegisterNamedMob("blood_marquis", {
         { "Status", "Killable" },
     },
     summary = [=[Blood Marquises are Darkfallen of the San'layn located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -1008,7 +989,7 @@ NS.RegisterNamedMob("blood_marquis", {
 -- === END: blood_marquis ===
 
 -- === ENTRY: 123071 ===
--- generated: a29746762aac
+-- generated: 9640b48a9ad9
 NS.RegisterNamedMob(123071, {
     name = "Blood Hunter",
     subtitle = "Blood troll",
@@ -1024,7 +1005,6 @@ NS.RegisterNamedMob(123071, {
     summary = [=[
         Blood Hunter is a blood troll located at the Abandoned Ruin in Nazmir. She appears after interacting with Broken Spear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265754,
@@ -1042,7 +1022,7 @@ NS.RegisterNamedMob(123071, {
 -- === END: 123071 ===
 
 -- === ENTRY: 120609 ===
--- generated: 54ae25005366
+-- generated: b163cdba9855
 NS.RegisterNamedMob(120609, {
     name = "Blood Cursemother",
     subtitle = "Blood troll",
@@ -1059,7 +1039,6 @@ NS.RegisterNamedMob(120609, {
     summary = [=[
         Blood Cursemothers are blood trolls located in Nazmir. A projection of the Blood Cursemother appears in the Red Market in Dazar'alor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255366,
@@ -1101,7 +1080,7 @@ NS.RegisterNamedMob(138687, {
 -- === END: 138687 ===
 
 -- === ENTRY: 153225 ===
--- generated: 2ce62664cb5a
+-- generated: 024b1e81cfd0
 NS.RegisterNamedMob(153225, {
     name = "Blaspheming Horror",
     subtitle = "Undead devilsaur",
@@ -1115,7 +1094,6 @@ NS.RegisterNamedMob(153225, {
         { "Status", "Killable" },
     },
     summary = [=[Blaspheming Horror is an undead devilsaur located in Antul'Mita Plateau in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275570,
@@ -1143,7 +1121,7 @@ NS.RegisterNamedMob(153225, {
 -- === END: 153225 ===
 
 -- === ENTRY: blood_crawg ===
--- generated: 0ea3566cb6bf
+-- generated: c9e1aad484ff
 NS.RegisterNamedMob("blood_crawg", {
     name = "Blood Crawg",
     subtitle = "Crawg",
@@ -1159,7 +1137,6 @@ NS.RegisterNamedMob("blood_crawg", {
     summary = [=[
         Blood Crawgs are crawgs located in Zalamar and the Fall in Nazmir as well as in Zuldazar during Zandalar Forever!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263187,
@@ -1194,7 +1171,7 @@ NS.RegisterNamedMob("blood_crawg", {
 -- === END: blood_crawg ===
 
 -- === ENTRY: 133980 ===
--- generated: 7dd7589a0c03
+-- generated: e217e9106bfa
 NS.RegisterNamedMob(133980, {
     name = "Ayame",
     subtitle = "Snake",
@@ -1209,7 +1186,6 @@ NS.RegisterNamedMob(133980, {
         { "Status", "Killable" },
     },
     summary = [=[Ayame is a snake located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276217,
@@ -1244,7 +1220,7 @@ NS.RegisterNamedMob(133980, {
 -- === END: 133980 ===
 
 -- === ENTRY: 134293 ===
--- generated: 2645d7dc8c2d
+-- generated: c9ffb08725a8
 NS.RegisterNamedMob(134293, {
     name = "Azerite-Infused Slag",
     subtitle = "Azerite elemental",
@@ -1258,7 +1234,6 @@ NS.RegisterNamedMob(134293, {
         { "Status", "Killable" },
     },
     summary = [=[Azerite-Infused Slag is an Azerite elemental located in the Far Reach in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275456,
@@ -1291,7 +1266,7 @@ NS.RegisterNamedMob(134293, {
 -- === END: 134293 ===
 
 -- === ENTRY: 126142 ===
--- generated: 7adaa460e9a8
+-- generated: 67f1d6228964
 NS.RegisterNamedMob(126142, {
     name = "Bajiatha",
     subtitle = "Saurid",
@@ -1305,7 +1280,6 @@ NS.RegisterNamedMob(126142, {
         { "Status", "Killable" },
     },
     summary = [=[Bajiatha is a saurid located in the Terrace of Sorrows in Nazmir. She summons Clutch Defenders.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257971,
@@ -1365,7 +1339,7 @@ NS.RegisterNamedMob("beautiful_glowfly", {
 -- === END: beautiful_glowfly ===
 
 -- === ENTRY: 120607 ===
--- generated: c7ba5d18360d
+-- generated: 81fd7b91bfdf
 NS.RegisterNamedMob(120607, {
     name = "Blood Troll Brutalizer",
     subtitle = "Blood troll",
@@ -1380,7 +1354,6 @@ NS.RegisterNamedMob(120607, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Troll Brutalizers are blood trolls located in the Fallen Outpost in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256607,
@@ -1425,7 +1398,7 @@ NS.RegisterNamedMob(120607, {
 -- === END: 120607 ===
 
 -- === ENTRY: 128780 ===
--- generated: 98aa5df3249a
+-- generated: 1b8cd961886e
 NS.RegisterNamedMob(128780, {
     name = "Battle Crawg",
     subtitle = "Crawg",
@@ -1440,7 +1413,6 @@ NS.RegisterNamedMob(128780, {
         { "Status", "Killable" },
     },
     summary = [=[Battle Crawgs are crawgs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263187,
@@ -1468,7 +1440,7 @@ NS.RegisterNamedMob(128780, {
 -- === END: 128780 ===
 
 -- === ENTRY: 122636 ===
--- generated: a0504a52ce9b
+-- generated: a8dd962976fc
 NS.RegisterNamedMob(122636, {
     name = "Blood Bonepicker",
     subtitle = "Blood troll",
@@ -1482,7 +1454,6 @@ NS.RegisterNamedMob(122636, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Bonepickers are blood trolls scavengers led by Blood Witch Najima in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256108,
@@ -1501,7 +1472,7 @@ NS.RegisterNamedMob(122636, {
 -- === END: 122636 ===
 
 -- === ENTRY: 131168 ===
--- generated: 81cb889d353c
+-- generated: 71321e7496a5
 NS.RegisterNamedMob(131168, {
     name = "Blood-Infused Lasher",
     subtitle = "Lasher",
@@ -1515,7 +1486,6 @@ NS.RegisterNamedMob(131168, {
         { "Status", "Killable" },
     },
     summary = [=[Blood-Infused Lashers are lashers located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263080,
@@ -1533,7 +1503,7 @@ NS.RegisterNamedMob(131168, {
 -- === END: 131168 ===
 
 -- === ENTRY: 134868 ===
--- generated: 1a4a18e802a1
+-- generated: 52cc7eabf39c
 NS.RegisterNamedMob(134868, {
     name = "Blood Troll Stalker",
     subtitle = "Blood troll",
@@ -1549,7 +1519,6 @@ NS.RegisterNamedMob(134868, {
     summary = [=[
         Blood Troll Stalkers are hidden blood trolls located in the Primal Wetlands and Zul'jan Ruins in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255366,
@@ -1584,7 +1553,7 @@ NS.RegisterNamedMob(134868, {
 -- === END: 134868 ===
 
 -- === ENTRY: 132710 ===
--- generated: f8f805558600
+-- generated: f02f939da703
 NS.RegisterNamedMob(132710, {
     name = "Bloodfire Venomspitter",
     subtitle = "Blood troll",
@@ -1598,7 +1567,6 @@ NS.RegisterNamedMob(132710, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfire Venomspitters are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248988,
@@ -1637,7 +1605,7 @@ NS.RegisterNamedMob(132710, {
 -- === END: 132710 ===
 
 -- === ENTRY: 127779 ===
--- generated: 8a2798f48106
+-- generated: cf847693070c
 NS.RegisterNamedMob(127779, {
     name = "Blood Weaver",
     subtitle = "Blood troll",
@@ -1651,7 +1619,6 @@ NS.RegisterNamedMob(127779, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Weavers are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -1670,7 +1637,7 @@ NS.RegisterNamedMob(127779, {
 -- === END: 127779 ===
 
 -- === ENTRY: 132316 ===
--- generated: c8c67a9e1a8f
+-- generated: adb5fe55da66
 NS.RegisterNamedMob(132316, {
     name = "Bloodfire Hexxer",
     subtitle = "Blood troll",
@@ -1684,7 +1651,6 @@ NS.RegisterNamedMob(132316, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfire Hexxers are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255366,
@@ -1709,7 +1675,7 @@ NS.RegisterNamedMob(132316, {
 -- === END: 132316 ===
 
 -- === ENTRY: blood_troll_warmother ===
--- generated: 807d0fc6ed6c
+-- generated: 556d654ed095
 NS.RegisterNamedMob("blood_troll_warmother", {
     name = "Blood Troll Warmother",
     subtitle = "Dire troll",
@@ -1723,7 +1689,6 @@ NS.RegisterNamedMob("blood_troll_warmother", {
         { "Status", "Killable" },
     },
     summary = [=[Blood Troll Warmothers are blood dire trolls located in Nazmir and Zuldazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164257,
@@ -1753,7 +1718,7 @@ NS.RegisterNamedMob("blood_troll_warmother", {
 -- === END: blood_troll_warmother ===
 
 -- === ENTRY: 134869 ===
--- generated: 0bc2902774c6
+-- generated: 4b8eaa86cd21
 NS.RegisterNamedMob(134869, {
     name = "Blood Troll Cleaver",
     subtitle = "Blood troll",
@@ -1769,7 +1734,6 @@ NS.RegisterNamedMob(134869, {
     summary = [=[
         Blood Troll Cleavers are hidden blood trolls located in the Primal Wetlands and Zul'jan Ruins in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262316,
@@ -1792,7 +1756,7 @@ NS.RegisterNamedMob(134869, {
 -- === END: 134869 ===
 
 -- === ENTRY: 127770 ===
--- generated: cf9125263052
+-- generated: ee9bfe225e51
 NS.RegisterNamedMob(127770, {
     name = "Blood Troll Warrior",
     subtitle = "Blood troll",
@@ -1807,7 +1771,6 @@ NS.RegisterNamedMob(127770, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Troll Warriors are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262316,
@@ -1830,7 +1793,7 @@ NS.RegisterNamedMob(127770, {
 -- === END: 127770 ===
 
 -- === ENTRY: 135395 ===
--- generated: 8fcf7e5b34d6
+-- generated: 9bfeb3a2ecdb
 NS.RegisterNamedMob(135395, {
     name = "Blood Troll Raider",
     subtitle = "Blood troll",
@@ -1844,7 +1807,6 @@ NS.RegisterNamedMob(135395, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Troll Raiders are blood trolls located in the Sunken Path in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254901,
@@ -1883,7 +1845,7 @@ NS.RegisterNamedMob(135395, {
 -- === END: 135395 ===
 
 -- === ENTRY: 124547 ===
--- generated: b60b6336ce98
+-- generated: 7a6159c84439
 NS.RegisterNamedMob(124547, {
     name = "Bloodhunter Drudge",
     subtitle = "Blood troll · Bloodhunter",
@@ -1898,7 +1860,6 @@ NS.RegisterNamedMob(124547, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodhunter Drudges are blood trolls located in the Frogmarsh in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256034,
@@ -1940,7 +1901,7 @@ NS.RegisterNamedMob(124547, {
 -- === END: 124547 ===
 
 -- === ENTRY: 166032 ===
--- generated: 0be94db5b573
+-- generated: 705336b304bb
 NS.RegisterNamedMob(166032, {
     name = "Blood Troll Revenant",
     subtitle = "Ghost",
@@ -1956,7 +1917,6 @@ NS.RegisterNamedMob(166032, {
     summary = [=[
         Blood Troll Revenants are blood troll ghosts located at the Necropolis in Nazmir during Dark Mojo for a Dark Loa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -1979,7 +1939,7 @@ NS.RegisterNamedMob(166032, {
 -- === END: 166032 ===
 
 -- === ENTRY: 136296 ===
--- generated: 5bde5005f1e0
+-- generated: 3381a80a3b02
 NS.RegisterNamedMob(136296, {
     name = "Blood Troll Corruptor",
     subtitle = "Blood troll",
@@ -1994,7 +1954,6 @@ NS.RegisterNamedMob(136296, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Troll Corruptors are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255220,
@@ -2032,7 +1991,7 @@ NS.RegisterNamedMob(136296, {
 -- === END: 136296 ===
 
 -- === ENTRY: 122242 ===
--- generated: b090a2a8367c
+-- generated: 7f2e185f1dc2
 NS.RegisterNamedMob(122242, {
     name = "Bloodbound Dreadtick",
     subtitle = "Dreadtick",
@@ -2047,7 +2006,6 @@ NS.RegisterNamedMob(122242, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodbound Dreadtick is a dreadtick located in Abandoned Ruin in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263889,
@@ -2061,7 +2019,7 @@ NS.RegisterNamedMob(122242, {
 -- === END: 122242 ===
 
 -- === ENTRY: 132678 ===
--- generated: 1d0f57c35962
+-- generated: 56c119341b9f
 NS.RegisterNamedMob(132678, {
     name = "Bloodfire Necromancer",
     subtitle = "Blood troll",
@@ -2075,7 +2033,6 @@ NS.RegisterNamedMob(132678, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfire Necromancers are blood trolls located in Nazmir. They summon skeletons.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257231,
@@ -2118,7 +2075,7 @@ NS.RegisterNamedMob(132678, {
 -- === END: 132678 ===
 
 -- === ENTRY: 120606 ===
--- generated: 4c4a498d118a
+-- generated: decfdb32d9aa
 NS.RegisterNamedMob(120606, {
     name = "Blood Troll Hexxer",
     subtitle = "Blood troll",
@@ -2132,7 +2089,6 @@ NS.RegisterNamedMob(120606, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Troll Hexxers are blood trolls located in the Fallen Outpost in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255366,
@@ -2184,7 +2140,7 @@ NS.RegisterNamedMob(120606, {
 -- === END: 120606 ===
 
 -- === ENTRY: 132315 ===
--- generated: f2056db5e8b7
+-- generated: ad8801b0b774
 NS.RegisterNamedMob(132315, {
     name = "Bloodfire Battle-Slave",
     subtitle = "Blood troll",
@@ -2198,7 +2154,6 @@ NS.RegisterNamedMob(132315, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfire Battle-Slaves are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256607,
@@ -2289,7 +2244,7 @@ NS.RegisterNamedMob(131017, {
 -- === END: 131017 ===
 
 -- === ENTRY: 128033 ===
--- generated: f209fc92a1d6
+-- generated: cbbdd6448000
 NS.RegisterNamedMob(128033, {
     name = "Blood Troll Slave",
     subtitle = "Blood troll",
@@ -2303,7 +2258,6 @@ NS.RegisterNamedMob(128033, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Troll Slaves are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262316,
@@ -2322,7 +2276,7 @@ NS.RegisterNamedMob(128033, {
 -- === END: 128033 ===
 
 -- === ENTRY: 122240 ===
--- generated: 8b65b61f5305
+-- generated: 92481c6af739
 NS.RegisterNamedMob(122240, {
     name = "Bloodhunter Cursecarver",
     subtitle = "Blood troll · Bloodhunter",
@@ -2339,7 +2293,6 @@ NS.RegisterNamedMob(122240, {
     summary = [=[
         Bloodhunter Cursecarvers are blood trolls located in the Frogmarsh in Nazmir. They summon skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257231,
@@ -2386,7 +2339,7 @@ NS.RegisterNamedMob(122240, {
 -- === END: 122240 ===
 
 -- === ENTRY: 137663 ===
--- generated: c34043769bd0
+-- generated: 1f86ca34253c
 NS.RegisterNamedMob(137663, {
     name = "Chaka the Infused",
     subtitle = "Blood troll",
@@ -2400,7 +2353,6 @@ NS.RegisterNamedMob(137663, {
         { "Status", "Killable" },
     },
     summary = [=[Chaka the Infused is a blood troll located in the Plains of Tojek in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277592,
@@ -2440,7 +2392,7 @@ NS.RegisterNamedMob(137663, {
 -- === END: 137663 ===
 
 -- === ENTRY: 123441 ===
--- generated: 67baf13ac947
+-- generated: 15011eff19ad
 NS.RegisterNamedMob(123441, {
     name = "Bloodhunter Warmother",
     subtitle = "Dire troll · Bloodhunter",
@@ -2456,7 +2408,6 @@ NS.RegisterNamedMob(123441, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodhunter Warmothers are blood dire trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263224,
@@ -2482,7 +2433,7 @@ NS.RegisterNamedMob(123441, {
 -- === END: 123441 ===
 
 -- === ENTRY: 123440 ===
--- generated: 908b871a5304
+-- generated: a7d25ba1ecc8
 NS.RegisterNamedMob(123440, {
     name = "Bloodhunter War Slave",
     subtitle = "Blood troll · Bloodhunter",
@@ -2498,7 +2449,6 @@ NS.RegisterNamedMob(123440, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodhunter War Slaves are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254901,
@@ -2526,7 +2476,7 @@ NS.RegisterNamedMob(123440, {
 -- === END: 123440 ===
 
 -- === ENTRY: 131256 ===
--- generated: 07fb516ba195
+-- generated: 553e06a73c64
 NS.RegisterNamedMob(131256, {
     name = "Titan Keeper Bolcan",
     subtitle = "Titanic watcher",
@@ -2542,7 +2492,6 @@ NS.RegisterNamedMob(131256, {
     summary = [=[
         Titan Keeper Bolcan is a damaged titanic watcher located in Nazwatha, Nazmir. His data core is needed to repair Titan Keeper Hezrel's auxiliary systems.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190010,
@@ -2569,7 +2518,7 @@ NS.RegisterNamedMob(131256, {
 -- === END: 131256 ===
 
 -- === ENTRY: 122239 ===
--- generated: 1506addd07bf
+-- generated: 7f8944232361
 NS.RegisterNamedMob(122239, {
     name = "Bloodhunter Stalker",
     subtitle = "Blood troll · Bloodhunter",
@@ -2585,7 +2534,6 @@ NS.RegisterNamedMob(122239, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodhunter Stalkers are blood trolls located in the Frogmarsh in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256108,
@@ -2631,7 +2579,7 @@ NS.RegisterNamedMob(122239, {
 -- === END: 122239 ===
 
 -- === ENTRY: 126433 ===
--- generated: 72b490659374
+-- generated: 48c35f93d676
 NS.RegisterNamedMob(126433, {
     name = "Bloodscreecher Wanderer",
     subtitle = "Vampire bat",
@@ -2645,7 +2593,6 @@ NS.RegisterNamedMob(126433, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodscreecher Wanderers are vampire bats located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256475,
@@ -2686,7 +2633,7 @@ NS.RegisterNamedMob(126117, {
 -- === END: 126117 ===
 
 -- === ENTRY: 130735 ===
--- generated: 322130077f04
+-- generated: c89e471fdcf3
 NS.RegisterNamedMob(130735, {
     name = "Bone Raptor",
     subtitle = "Skeletal raptor",
@@ -2700,7 +2647,6 @@ NS.RegisterNamedMob(130735, {
         { "Status", "Killable" },
     },
     summary = [=[Bone Raptors are skeletal raptors located in the Shoaljai Tar Pits in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272369,
@@ -2726,7 +2672,7 @@ NS.RegisterNamedMob(130735, {
 -- === END: 130735 ===
 
 -- === ENTRY: 126662 ===
--- generated: 97a14119388e
+-- generated: 890709781632
 NS.RegisterNamedMob(126662, {
     name = "Bound Horror",
     subtitle = "Skeletal troll",
@@ -2740,7 +2686,6 @@ NS.RegisterNamedMob(126662, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Horrors are skeletal trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256644,
@@ -2763,7 +2708,7 @@ NS.RegisterNamedMob(126662, {
 -- === END: 126662 ===
 
 -- === ENTRY: 127265 ===
--- generated: f16f97d7969d
+-- generated: cee285858c33
 NS.RegisterNamedMob(127265, {
     name = "Bloodscreecher Broodling",
     subtitle = "Vampire bat",
@@ -2777,7 +2722,6 @@ NS.RegisterNamedMob(127265, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodscreecher Broodlings are vampire bats located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256475,
@@ -2796,7 +2740,7 @@ NS.RegisterNamedMob(127265, {
 -- === END: 127265 ===
 
 -- === ENTRY: 123877 ===
--- generated: b89f4211a990
+-- generated: 5ef5c8e29116
 NS.RegisterNamedMob(123877, {
     name = "Bound Tide Elemental",
     subtitle = "Unbound water elemental · Vilescale, Stormcoil",
@@ -2814,7 +2758,6 @@ NS.RegisterNamedMob(123877, {
     summary = [=[
         Bound Tide Elementals are unbound water elementals that accompany Vilescale Tidebinders in Nazmir and Stormcoil Tidecallers in Darkwood Shoal in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -2845,7 +2788,7 @@ NS.RegisterNamedMob(123877, {
 -- === END: 123877 ===
 
 -- === ENTRY: 138727 ===
--- generated: b4c1d67c452e
+-- generated: ec1a865cb5bb
 NS.RegisterNamedMob(138727, {
     name = "Bloodswarmer",
     subtitle = "Dreadtick",
@@ -2859,7 +2802,6 @@ NS.RegisterNamedMob(138727, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodswarmers are dreadticks located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262589,
@@ -2873,7 +2815,7 @@ NS.RegisterNamedMob(138727, {
 -- === END: 138727 ===
 
 -- === ENTRY: 138812 ===
--- generated: e0fc2d9b8b9d
+-- generated: 6d10f6537f74
 NS.RegisterNamedMob(138812, {
     name = "Bloodraging Crawg",
     subtitle = "Crawg",
@@ -2887,7 +2829,6 @@ NS.RegisterNamedMob(138812, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodraging Crawgs are crawgs located at Zul'Nazman in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273038,
@@ -2908,7 +2849,7 @@ NS.RegisterNamedMob(138812, {
 -- === END: 138812 ===
 
 -- === ENTRY: 123328 ===
--- generated: ef947ee8aa77
+-- generated: 21a16bb2b216
 NS.RegisterNamedMob(123328, {
     name = "Warmother Boatema",
     subtitle = "Dire troll · Bloodhunter",
@@ -2923,7 +2864,6 @@ NS.RegisterNamedMob(123328, {
         { "Status", "Killable" },
     },
     summary = [=[Warmother Boatema is a blood dire troll located in the Frogmarsh in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262375,
@@ -3013,7 +2953,7 @@ NS.RegisterNamedMob(133860, {
 -- === END: 133860 ===
 
 -- === ENTRY: 123439 ===
--- generated: 18b8ac0fc1c2
+-- generated: d4a5ceb2a06c
 NS.RegisterNamedMob(123439, {
     name = "Bloodhunter War-Witch",
     subtitle = "Blood troll · Bloodhunter",
@@ -3028,7 +2968,6 @@ NS.RegisterNamedMob(123439, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodhunter War-Witches are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255366,
@@ -3056,7 +2995,7 @@ NS.RegisterNamedMob(123439, {
 -- === END: 123439 ===
 
 -- === ENTRY: 127847 ===
--- generated: 0b28e0e6ee40
+-- generated: 46e57d8e7c92
 NS.RegisterNamedMob(127847, {
     name = "Carrion Feeder (Nazmir)",
     subtitle = "Pterrordax",
@@ -3073,7 +3012,6 @@ NS.RegisterNamedMob(127847, {
     summary = [=[
         Carrion Feeders are pterrordax located in Torga's Rest in Nazmir. One is found at the Blood Coast, being fed upon by Scrounger Younglings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260409,
@@ -3087,7 +3025,7 @@ NS.RegisterNamedMob(127847, {
 -- === END: 127847 ===
 
 -- === ENTRY: 126089 ===
--- generated: 18b40ed50dbf
+-- generated: b05da61a133a
 NS.RegisterNamedMob(126089, {
     name = "Bloodhunter Warrior",
     subtitle = "Blood troll · Bloodhunter",
@@ -3102,7 +3040,6 @@ NS.RegisterNamedMob(126089, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodhunter Warriors are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254901,
@@ -3155,7 +3092,7 @@ NS.RegisterNamedMob(130300, {
 -- === END: 130300 ===
 
 -- === ENTRY: 137657 ===
--- generated: 792d1dd5552c
+-- generated: 3b16dc0d4470
 NS.RegisterNamedMob(137657, {
     name = "Conjured Horror (Nazmir)",
     subtitle = "Eye stalk",
@@ -3169,7 +3106,6 @@ NS.RegisterNamedMob(137657, {
         { "Status", "Killable" },
     },
     summary = [=[Conjured Horrors are eye stalks located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277588,
@@ -3278,7 +3214,7 @@ NS.RegisterNamedMob(127276, {
 -- === END: 127276 ===
 
 -- === ENTRY: 130191 ===
--- generated: e0bbf264ad78
+-- generated: 1c596694e9c0
 NS.RegisterNamedMob(130191, {
     name = "Clutch Defender",
     subtitle = "Saurid",
@@ -3292,7 +3228,6 @@ NS.RegisterNamedMob(130191, {
         { "Status", "Killable" },
     },
     summary = [=[Clutch Defenders are saurid summoned by Bajiatha in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256916,
@@ -3306,7 +3241,7 @@ NS.RegisterNamedMob(130191, {
 -- === END: 130191 ===
 
 -- === ENTRY: 127494 ===
--- generated: 850d42b6e311
+-- generated: 25d6fca9beba
 NS.RegisterNamedMob(127494, {
     name = "Coastal Charger",
     subtitle = "Direhorn",
@@ -3320,7 +3255,6 @@ NS.RegisterNamedMob(127494, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Chargers are direhorns located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260320,
@@ -3334,7 +3268,7 @@ NS.RegisterNamedMob(127494, {
 -- === END: 127494 ===
 
 -- === ENTRY: 131598 ===
--- generated: a2a999ac2b29
+-- generated: da03ed5a3d3c
 NS.RegisterNamedMob(131598, {
     name = "Cliff Axebeak",
     subtitle = "Axebeak",
@@ -3349,7 +3283,6 @@ NS.RegisterNamedMob(131598, {
         { "Status", "Killable" },
     },
     summary = [=[Cliff Axebeaks are axebeaks located in Zuldazar and Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163716,
@@ -3391,7 +3324,7 @@ NS.RegisterNamedMob(127176, {
 -- === END: 127176 ===
 
 -- === ENTRY: 125205 ===
--- generated: dd18c4f03134
+-- generated: 88938604e901
 NS.RegisterNamedMob(125205, {
     name = "Coastal Jawbreaker",
     subtitle = "Crocolisk",
@@ -3405,7 +3338,6 @@ NS.RegisterNamedMob(125205, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Jawbreakers are crocolisks located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262577,
@@ -3419,7 +3351,7 @@ NS.RegisterNamedMob(125205, {
 -- === END: 125205 ===
 
 -- === ENTRY: 127869 ===
--- generated: 310eeefe2513
+-- generated: 26cab77c02ac
 NS.RegisterNamedMob(127869, {
     name = "Coastal Scrounger",
     subtitle = "Ravasaur",
@@ -3435,7 +3367,6 @@ NS.RegisterNamedMob(127869, {
     summary = [=[
         Coastal Scroungers are ravasaurs located at Torga's Rest and Blood Coast in Nazmir. Some of them are fighting against Loa-Gutter Butchers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263144,
@@ -3449,7 +3380,7 @@ NS.RegisterNamedMob(127869, {
 -- === END: 127869 ===
 
 -- === ENTRY: 123039 ===
--- generated: f7261b4a1f29
+-- generated: 1625c9fa3257
 NS.RegisterNamedMob(123039, {
     name = "Corrupted Spirit",
     subtitle = "Zandalari troll",
@@ -3463,7 +3394,6 @@ NS.RegisterNamedMob(123039, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Spirits are Zandalari troll ghosts located in the Necropolis in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255946,
@@ -3506,7 +3436,7 @@ NS.RegisterNamedMob(123039, {
 -- === END: 123039 ===
 
 -- === ENTRY: crawg_rider ===
--- generated: 937e664d36d8
+-- generated: 492099c54586
 NS.RegisterNamedMob("crawg_rider", {
     name = "Crawg Rider",
     subtitle = "Blood troll",
@@ -3520,7 +3450,6 @@ NS.RegisterNamedMob("crawg_rider", {
         { "Status", "Killable" },
     },
     summary = [=[Crawg Riders are blood trolls located in Torga's Rest and the Dreadmire in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272646,
@@ -3578,7 +3507,7 @@ NS.RegisterNamedMob("crawg_rider", {
 -- === END: crawg_rider ===
 
 -- === ENTRY: 123809 ===
--- generated: 058fb42d03cb
+-- generated: a083652d2932
 NS.RegisterNamedMob(123809, {
     name = "Cinderscale Direhorn",
     subtitle = "Direhorn",
@@ -3592,7 +3521,6 @@ NS.RegisterNamedMob(123809, {
         { "Status", "Killable" },
     },
     summary = [=[Cinderscale Direhorns are direhorns located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260320,
@@ -3628,7 +3556,7 @@ NS.RegisterNamedMob(133513, {
 -- === END: 133513 ===
 
 -- === ENTRY: 136568 ===
--- generated: 56a74644a4f6
+-- generated: 168108791849
 NS.RegisterNamedMob(136568, {
     name = "Captain Conrad",
     subtitle = "Human",
@@ -3645,7 +3573,6 @@ NS.RegisterNamedMob(136568, {
     summary = [=[
         Captain Conrad is a human located in Tul'vor in Nazmir. She was sent to establish trust with the Nazmani tribe to enable trade agreements and battle negotiations with the Alliance swaying her to use the blood magic. Revealing the truth, Brann Bronzebeard and the Alliance adventurer killed the maddened captain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -3671,7 +3598,7 @@ NS.RegisterNamedMob(136568, {
 -- === END: 136568 ===
 
 -- === ENTRY: 126650 ===
--- generated: b2c161ebdb61
+-- generated: 66158933edcb
 NS.RegisterNamedMob(126650, {
     name = "Corrupted Acolyte (Nazmir)",
     subtitle = "Zandalari troll",
@@ -3685,7 +3612,6 @@ NS.RegisterNamedMob(126650, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Acolytes are Zandalari troll ghosts located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257320,
@@ -3724,7 +3650,7 @@ NS.RegisterNamedMob(126650, {
 -- === END: 126650 ===
 
 -- === ENTRY: 127493 ===
--- generated: edeb08b0de98
+-- generated: 6ac38f67ed08
 NS.RegisterNamedMob(127493, {
     name = "Coastal Swooper",
     subtitle = "Albatross",
@@ -3738,7 +3664,6 @@ NS.RegisterNamedMob(127493, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Swoopers are albatrosses found in northeastern Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -3779,7 +3704,7 @@ NS.RegisterNamedMob(130636, {
 -- === END: 130636 ===
 
 -- === ENTRY: 149047 ===
--- generated: 59a7bb202469
+-- generated: ddba9fb34c14
 NS.RegisterNamedMob(149047, {
     name = "Depth Charge",
     subtitle = "Bomb",
@@ -3792,7 +3717,6 @@ NS.RegisterNamedMob(149047, {
         { "Location", "Nazmir" },
     },
     summary = [=[Depth Charges are bombs located in Nazmir during the Faction Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 289036,
@@ -3810,7 +3734,7 @@ NS.RegisterNamedMob(149047, {
 -- === END: 149047 ===
 
 -- === ENTRY: darkspear_hunter ===
--- generated: 85700f00f0c6
+-- generated: 440e78d422e7
 NS.RegisterNamedMob("darkspear_hunter", {
     name = "Darkspear Hunter",
     subtitle = "Jungle troll · Honorbound, Darkspear tribe",
@@ -3827,7 +3751,6 @@ NS.RegisterNamedMob("darkspear_hunter", {
     summary = [=[
         Darkspear Hunters are jungle trolls located in the Necropolis in Nazmir during the Alliance War Campaign. Many of them can be seen kneeling and praying to Bwonsamdi. They are also in Tiragarde Sound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262149,
@@ -3850,7 +3773,7 @@ NS.RegisterNamedMob("darkspear_hunter", {
 -- === END: darkspear_hunter ===
 
 -- === ENTRY: 133414 ===
--- generated: 5c28e780f2d7
+-- generated: 8d0360996c37
 NS.RegisterNamedMob(133414, {
     name = "Decayed Mage",
     subtitle = "Skeletal troll",
@@ -3864,7 +3787,6 @@ NS.RegisterNamedMob(133414, {
         { "Status", "Killable" },
     },
     summary = [=[Decayed Mages are skeletal trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257231,
@@ -3883,7 +3805,7 @@ NS.RegisterNamedMob(133414, {
 -- === END: 133414 ===
 
 -- === ENTRY: 128620 ===
--- generated: a044e94042ba
+-- generated: 04bee984ae42
 NS.RegisterNamedMob(128620, {
     name = "Diremaw",
     subtitle = "Crocolisk",
@@ -3897,7 +3819,6 @@ NS.RegisterNamedMob(128620, {
         { "Status", "Killable" },
     },
     summary = [=[Diremaws are crocolisks located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262577,
@@ -3955,7 +3876,7 @@ NS.RegisterNamedMob(133412, {
 -- === END: 133412 ===
 
 -- === ENTRY: 126091 ===
--- generated: b6962e10cf72
+-- generated: dc5c3b7d5d58
 NS.RegisterNamedMob(126091, {
     name = "Defiled Embalmer",
     subtitle = "Troll",
@@ -3969,7 +3890,6 @@ NS.RegisterNamedMob(126091, {
         { "Status", "Killable" },
     },
     summary = [=[Defiled Embalmers are troll mummies located at the Terrace of Sorrows in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256851,
@@ -4033,7 +3953,7 @@ NS.RegisterNamedMob(153136, {
 -- === END: 153136 ===
 
 -- === ENTRY: 126126 ===
--- generated: 2150dbad6ab1
+-- generated: 60ee358d722e
 NS.RegisterNamedMob(126126, {
     name = "Kel'vax Deathwalker",
     subtitle = "Named Creature",
@@ -4048,7 +3968,6 @@ NS.RegisterNamedMob(126126, {
     summary = [=[
         Kel'vax Deathwalker is a Zandalari troll ghost located at the Terrace of Sorrows in Nazmir. He was raised by his parents who were both priests of the loa Bwonsamdi at his shrine in Nazmir. Enticed by heretics at a young age, Kel'vax chose to forsake everything he believed in, and joined the blood troll cultists and worshipers of G'huun. He became a lich, storing his soul in three phylacteries. The blood trolls later made offerings of corpses to him. After being defeated, he briefly appears as .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250533,
@@ -4093,7 +4012,7 @@ NS.RegisterNamedMob(126126, {
 -- === END: 126126 ===
 
 -- === ENTRY: 136129 ===
--- generated: be6002fc0c69
+-- generated: bd49e7a2f7b2
 NS.RegisterNamedMob(136129, {
     name = "Deadrot Budling",
     subtitle = "Fungarian · Deadrot",
@@ -4108,7 +4027,6 @@ NS.RegisterNamedMob(136129, {
         { "Status", "Killable" },
     },
     summary = [=[Deadrot Budlings are fungarians located at Xal'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267604,
@@ -4122,7 +4040,7 @@ NS.RegisterNamedMob(136129, {
 -- === END: 136129 ===
 
 -- === ENTRY: 136132 ===
--- generated: 200d7f52765f
+-- generated: 0bdc7ca3fea9
 NS.RegisterNamedMob(136132, {
     name = "Deadrot Shaman",
     subtitle = "Fungarian · Deadrot",
@@ -4137,7 +4055,6 @@ NS.RegisterNamedMob(136132, {
         { "Status", "Killable" },
     },
     summary = [=[Deadrot Shaman are fungarians located at Xal'vor in Nazmir. They are accompanied by Rotspores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269902,
@@ -4158,7 +4075,7 @@ NS.RegisterNamedMob(136132, {
 -- === END: 136132 ===
 
 -- === ENTRY: 136117 ===
--- generated: 66f46f322aee
+-- generated: b19ed620b772
 NS.RegisterNamedMob(136117, {
     name = "Deadrot Harvester",
     subtitle = "Fungarian · Deadrot",
@@ -4173,7 +4090,6 @@ NS.RegisterNamedMob(136117, {
         { "Status", "Killable" },
     },
     summary = [=[Deadrot Harvesters are fungarians located at Xal'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269906,
@@ -4192,7 +4108,7 @@ NS.RegisterNamedMob(136117, {
 -- === END: 136117 ===
 
 -- === ENTRY: 133376 ===
--- generated: 0e1a5807305d
+-- generated: cac13a58b307
 NS.RegisterNamedMob(133376, {
     name = "Crumbling Skeleton",
     subtitle = "Skeletal troll",
@@ -4206,7 +4122,6 @@ NS.RegisterNamedMob(133376, {
         { "Status", "Killable" },
     },
     summary = [=[Crumbling Skeletons are skeletal trolls accompanying Jax'teb the Reanimated in Koramar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256644,
@@ -4225,7 +4140,7 @@ NS.RegisterNamedMob(133376, {
 -- === END: 133376 ===
 
 -- === ENTRY: 133400 ===
--- generated: 7ff147e1bb01
+-- generated: d34cef2aea0f
 NS.RegisterNamedMob(133400, {
     name = "Decaying Hulk",
     subtitle = "Named Creature",
@@ -4239,7 +4154,6 @@ NS.RegisterNamedMob(133400, {
     summary = [=[
         Decaying Hulks are dire troll zombies that spawn when confronting Grand Ma'da Ateena during Target of Opportunity.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263367,
@@ -4262,7 +4176,7 @@ NS.RegisterNamedMob(133400, {
 -- === END: 133400 ===
 
 -- === ENTRY: 126090 ===
--- generated: 99c75a658fd5
+-- generated: e5050dee3a45
 NS.RegisterNamedMob(126090, {
     name = "Defiled Worshiper",
     subtitle = "Troll",
@@ -4276,7 +4190,6 @@ NS.RegisterNamedMob(126090, {
         { "Status", "Killable" },
     },
     summary = [=[Defiled Worshipers are troll mummies found at the Terrace of Sorrows in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256851,
@@ -4323,7 +4236,7 @@ NS.RegisterNamedMob(123487, {
 -- === END: 123487 ===
 
 -- === ENTRY: direhorn_juvenile ===
--- generated: 2d65ce2e24e5
+-- generated: 800a79e5eff8
 NS.RegisterNamedMob("direhorn_juvenile", {
     name = "Direhorn Juvenile",
     subtitle = "Direhorn",
@@ -4339,7 +4252,6 @@ NS.RegisterNamedMob("direhorn_juvenile", {
     summary = [=[
         Direhorn Juveniles are direhorns found in Zuldazar and near the Direhorn Patriarch at the Shattered River in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136870,
@@ -4361,7 +4273,7 @@ NS.RegisterNamedMob("direhorn_juvenile", {
 -- === END: direhorn_juvenile ===
 
 -- === ENTRY: 128044 ===
--- generated: d663a5875850
+-- generated: 38b30c0600e6
 NS.RegisterNamedMob(128044, {
     name = "Dreadtick Larva",
     subtitle = "Dreadtick",
@@ -4375,7 +4287,6 @@ NS.RegisterNamedMob(128044, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadtick Larvae are dreadticks located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255833,
@@ -4389,7 +4300,7 @@ NS.RegisterNamedMob(128044, {
 -- === END: 128044 ===
 
 -- === ENTRY: 140637 ===
--- generated: 94c77332b2ae
+-- generated: 1d68706faf8b
 NS.RegisterNamedMob(140637, {
     name = "Erupting Servant",
     subtitle = "Skeletal troll",
@@ -4403,7 +4314,6 @@ NS.RegisterNamedMob(140637, {
         { "Status", "Killable" },
     },
     summary = [=[Erupting Servants are skeletal trolls summoned by Zujothgul at the Terrace of Sorrows in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275243,
@@ -4417,7 +4327,7 @@ NS.RegisterNamedMob(140637, {
 -- === END: 140637 ===
 
 -- === ENTRY: 137653 ===
--- generated: 3dbbf0a18e4f
+-- generated: ecd3a34a9ac7
 NS.RegisterNamedMob(137653, {
     name = "Faceless Destroyer",
     subtitle = "N'raqi",
@@ -4432,7 +4342,6 @@ NS.RegisterNamedMob(137653, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Destroyers are n'raqi located in Nazwatha in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262739,
@@ -4471,7 +4380,7 @@ NS.RegisterNamedMob(137653, {
 -- === END: 137653 ===
 
 -- === ENTRY: 148305 ===
--- generated: 860eed93511c
+-- generated: 12f7275a7aef
 NS.RegisterNamedMob(148305, {
     name = "Electrified Jellyfish",
     subtitle = "Jellyfish",
@@ -4484,7 +4393,6 @@ NS.RegisterNamedMob(148305, {
         { "Location", "Nazmir" },
     },
     summary = [=[Electrified Jellyfish are jellyfish located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288312,
@@ -4545,7 +4453,7 @@ NS.RegisterNamedMob(134109, {
 -- === END: 134109 ===
 
 -- === ENTRY: 127224 ===
--- generated: a8bc114c008b
+-- generated: c466690f70a6
 NS.RegisterNamedMob(127224, {
     name = "Empowered Worshipper",
     subtitle = "Blood troll",
@@ -4559,7 +4467,6 @@ NS.RegisterNamedMob(127224, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Worshippers are blood trolls located in Burial Mound in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255299,
@@ -4616,7 +4523,7 @@ NS.RegisterNamedMob(127224, {
 -- === END: 127224 ===
 
 -- === ENTRY: 128066 ===
--- generated: d08d4245b3b4
+-- generated: 593042da54c1
 NS.RegisterNamedMob(128066, {
     name = "Engorged Crawg",
     subtitle = "Crawg",
@@ -4630,7 +4537,6 @@ NS.RegisterNamedMob(128066, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Crawgs are crawgs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263187,
@@ -4651,7 +4557,7 @@ NS.RegisterNamedMob(128066, {
 -- === END: 128066 ===
 
 -- === ENTRY: 134294 ===
--- generated: 8dd56ba5d3c0
+-- generated: 8e0f78781c77
 NS.RegisterNamedMob(134294, {
     name = "Enraged Water Elemental",
     subtitle = "Bound water elemental",
@@ -4665,7 +4571,6 @@ NS.RegisterNamedMob(134294, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Water Elemental is a bound water elemental located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274080,
@@ -4698,7 +4603,7 @@ NS.RegisterNamedMob(134294, {
 -- === END: 134294 ===
 
 -- === ENTRY: blood_prince_dreven ===
--- generated: 57ece6445533
+-- generated: 1abb642bed84
 NS.RegisterNamedMob("blood_prince_dreven", {
     name = "Blood Prince Dreven",
     subtitle = "San'layn, Horde",
@@ -4713,7 +4618,6 @@ NS.RegisterNamedMob("blood_prince_dreven", {
     summary = [=[
         Blood Prince Dreven is a Darkfallen of the San'layn who sought to join the Horde. In order for Warchief Windrunner to accept the San'layn among them, they had to complete a mission. This failed however as the Alliance caught up to the vampyr and slew Dreven.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -4760,7 +4664,7 @@ NS.RegisterNamedMob("blood_prince_dreven", {
 -- === END: blood_prince_dreven ===
 
 -- === ENTRY: 131150 ===
--- generated: d72c006cbdf0
+-- generated: 1b2c1b29faf6
 NS.RegisterNamedMob(131150, {
     name = "Faceless Corruptor",
     subtitle = "N'raqi",
@@ -4775,7 +4679,6 @@ NS.RegisterNamedMob(131150, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Corruptors are n'raqi located in Nazwatha in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262630,
@@ -4803,7 +4706,7 @@ NS.RegisterNamedMob(131150, {
 -- === END: 131150 ===
 
 -- === ENTRY: 126654 ===
--- generated: f530d99a1201
+-- generated: 3e1761a02934
 NS.RegisterNamedMob(126654, {
     name = "Disciple of Tizeja",
     subtitle = "Zandalari troll",
@@ -4817,7 +4720,6 @@ NS.RegisterNamedMob(126654, {
         { "Status", "Killable" },
     },
     summary = [=[The Disciples of Tizeja are Zandalari troll ghosts located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257320,
@@ -4843,7 +4745,7 @@ NS.RegisterNamedMob(126654, {
 -- === END: 126654 ===
 
 -- === ENTRY: 126407 ===
--- generated: c8e60ad95047
+-- generated: 539b2ee2d148
 NS.RegisterNamedMob(126407, {
     name = "Enraged Sethrak Warden",
     subtitle = "Sethrak",
@@ -4858,7 +4760,6 @@ NS.RegisterNamedMob(126407, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Sethrak Wardens are sethrak located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Alchemical Tolerance",
@@ -4885,7 +4786,7 @@ NS.RegisterNamedMob(126407, {
 -- === END: 126407 ===
 
 -- === ENTRY: 127925 ===
--- generated: 8debab239fbb
+-- generated: e48fdab1a630
 NS.RegisterNamedMob(127925, {
     name = "Dreadtick Leecher",
     subtitle = "Dreadtick",
@@ -4900,7 +4801,6 @@ NS.RegisterNamedMob(127925, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadtick Leechers are dreadticks located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263889,
@@ -4964,7 +4864,7 @@ NS.RegisterNamedMob(126664, {
 -- === END: 126664 ===
 
 -- === ENTRY: 126406 ===
--- generated: 3c3a16d4e03a
+-- generated: d8cc1b008822
 NS.RegisterNamedMob(126406, {
     name = "Enraged Sethrak Ravager",
     subtitle = "Sethrak",
@@ -4978,7 +4878,6 @@ NS.RegisterNamedMob(126406, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Sethrak Ravagers are sethrak located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Venomous Claws",
@@ -5001,7 +4900,7 @@ NS.RegisterNamedMob(126406, {
 -- === END: 126406 ===
 
 -- === ENTRY: 126749 ===
--- generated: 429af4a65027
+-- generated: f903ae632470
 NS.RegisterNamedMob(126749, {
     name = "Dreadtick Latcher",
     subtitle = "Dreadtick",
@@ -5016,7 +4915,6 @@ NS.RegisterNamedMob(126749, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadtick Latchers are dreadticks located in the Primal Wetlands in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262589,
@@ -5037,7 +4935,7 @@ NS.RegisterNamedMob(126749, {
 -- === END: 126749 ===
 
 -- === ENTRY: 127902 ===
--- generated: eba37663e1a7
+-- generated: 558d4121786e
 NS.RegisterNamedMob(127902, {
     name = "Enslaved Remains",
     subtitle = "Skeletal troll",
@@ -5052,7 +4950,6 @@ NS.RegisterNamedMob(127902, {
         { "Status", "Killable" },
     },
     summary = [=[Enslaved Remains are skeletal trolls located in Blood Coast in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259781,
@@ -5078,7 +4975,7 @@ NS.RegisterNamedMob(127902, {
 -- === END: 127902 ===
 
 -- === ENTRY: 128611 ===
--- generated: 9c05429575db
+-- generated: 90517a74e214
 NS.RegisterNamedMob(128611, {
     name = "Eye of Shul-Nagruth",
     subtitle = "Eye stalk",
@@ -5094,7 +4991,6 @@ NS.RegisterNamedMob(128611, {
     summary = [=[
         Eyes of Shul-Nagruth are eye stalks that spawn during the fight with the Maw of Shul-Nagruth in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271649,
@@ -5203,7 +5099,7 @@ NS.RegisterNamedMob(125952, {
 -- === END: 125952 ===
 
 -- === ENTRY: 123096 ===
--- generated: 0fe8a0f9815d
+-- generated: 6728607f3ae4
 NS.RegisterNamedMob(123096, {
     name = "Frogmarsh Razormaw",
     subtitle = "Ravasaur",
@@ -5217,7 +5113,6 @@ NS.RegisterNamedMob(123096, {
         { "Status", "Killable" },
     },
     summary = [=[Frogmarsh Razormaws are ravasaurs located in the Upper Frogmarsh in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260366,
@@ -5235,7 +5130,7 @@ NS.RegisterNamedMob(123096, {
 -- === END: 123096 ===
 
 -- === ENTRY: 121242 ===
--- generated: 2d6e789396cf
+-- generated: 5b0d0fb4f8db
 NS.RegisterNamedMob(121242, {
     name = "Glompmaw",
     subtitle = "Grouper",
@@ -5249,7 +5144,6 @@ NS.RegisterNamedMob(121242, {
         { "Status", "Killable" },
     },
     summary = [=[Glompmaw is a grouper located in the Frogmarsh in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117892,
@@ -5321,7 +5215,7 @@ NS.RegisterNamedMob(130297, {
 -- === END: 130297 ===
 
 -- === ENTRY: 136426 ===
--- generated: 5f64f312c3a3
+-- generated: 35ab1ec45f0d
 NS.RegisterNamedMob(136426, {
     name = "Fenclaw Leaper",
     subtitle = "Ravasaur",
@@ -5335,7 +5229,6 @@ NS.RegisterNamedMob(136426, {
         { "Status", "Killable" },
     },
     summary = [=[Fenclaw Leapers are ravasaurs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272369,
@@ -5383,7 +5276,7 @@ NS.RegisterNamedMob(124631, {
 -- === END: 124631 ===
 
 -- === ENTRY: 129482 ===
--- generated: 197fa59954de
+-- generated: 2c78d5a4da15
 NS.RegisterNamedMob(129482, {
     name = "Great Sea Albatross",
     subtitle = "Albatross",
@@ -5398,7 +5291,6 @@ NS.RegisterNamedMob(129482, {
         { "Status", "Killable" },
     },
     summary = [=[Great Sea Albatrosses are albatrosses located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -5419,7 +5311,7 @@ NS.RegisterNamedMob(129482, {
 -- === END: 129482 ===
 
 -- === ENTRY: 130722 ===
--- generated: dafa4ea9dc31
+-- generated: 87d46b3bef7a
 NS.RegisterNamedMob(130722, {
     name = "Fenclaw Stalker",
     subtitle = "Ravasaur",
@@ -5433,7 +5325,6 @@ NS.RegisterNamedMob(130722, {
         { "Status", "Killable" },
     },
     summary = [=[Fenclaw Stalkers are ravasaurs located in Shoaljai Tar Pits in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263144,
@@ -5474,7 +5365,7 @@ NS.RegisterNamedMob(148184, {
 -- === END: 148184 ===
 
 -- === ENTRY: 122754 ===
--- generated: a1d1289c2f7c
+-- generated: 0fa7bfa0746e
 NS.RegisterNamedMob(122754, {
     name = "Gee'dae the Cursed",
     subtitle = "Zandalari troll",
@@ -5490,7 +5381,6 @@ NS.RegisterNamedMob(122754, {
     summary = [=[
         Gee'dae the Cursed is a Zandalari troll ghost located in the northeast section of the Necropolis Catacombs in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257231,
@@ -5552,7 +5442,7 @@ NS.RegisterNamedMob(125978, {
 -- === END: 125978 ===
 
 -- === ENTRY: 130727 ===
--- generated: d218743c72f1
+-- generated: d332c9b21fcf
 NS.RegisterNamedMob(130727, {
     name = "Fenclaw Runner",
     subtitle = "Ravasaur",
@@ -5566,7 +5456,6 @@ NS.RegisterNamedMob(130727, {
         { "Status", "Killable" },
     },
     summary = [=[Fenclaw Runners are ravasaurs located in Shoaljai Tar Pits in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260365,
@@ -5580,7 +5469,7 @@ NS.RegisterNamedMob(130727, {
 -- === END: 130727 ===
 
 -- === ENTRY: 131152 ===
--- generated: fc7af3368440
+-- generated: 7f3a6f2fec22
 NS.RegisterNamedMob(131152, {
     name = "Faceless Subjugator",
     subtitle = "N'raqi",
@@ -5595,7 +5484,6 @@ NS.RegisterNamedMob(131152, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Subjugators are n'raqi located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262682,
@@ -5634,7 +5522,7 @@ NS.RegisterNamedMob(131152, {
 -- === END: 131152 ===
 
 -- === ENTRY: 127824 ===
--- generated: 0ec63816347b
+-- generated: 313550a5443c
 NS.RegisterNamedMob(127824, {
     name = "Gleaming Direhorn",
     subtitle = "Direhorn",
@@ -5648,7 +5536,6 @@ NS.RegisterNamedMob(127824, {
         { "Status", "Killable" },
     },
     summary = [=[Gleaming Direhorns are direhorns found at Gloomwater Span in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138768,
@@ -5684,7 +5571,7 @@ NS.RegisterNamedMob(127825, {
 -- === END: 127825 ===
 
 -- === ENTRY: 135565 ===
--- generated: 9c97c807659e
+-- generated: 18cb81da36fd
 NS.RegisterNamedMob(135565, {
     name = "Guardian of Agussu",
     subtitle = "Skeletal troll",
@@ -5700,7 +5587,6 @@ NS.RegisterNamedMob(135565, {
     summary = [=[
         Guardians of Agussu are skeletal trolls located in the Terrace of Sorrows in Nazmir. They are summoned by touching the Urn of Agussu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256644,
@@ -5759,7 +5645,7 @@ NS.RegisterNamedMob(130634, {
 -- === END: 130634 ===
 
 -- === ENTRY: 128051 ===
--- generated: ed431e5bcc5b
+-- generated: 8c514362478d
 NS.RegisterNamedMob(128051, {
     name = "Gruesh",
     subtitle = "Devilsaur",
@@ -5775,7 +5661,6 @@ NS.RegisterNamedMob(128051, {
     summary = [=[
         Gruesh is a devilsaur located in Torga's Rest in Nazmir. It is under attack from Loa-Gutter Skullcrushers and Loa-Gutter Darters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274293,
@@ -5794,7 +5679,7 @@ NS.RegisterNamedMob(128051, {
 -- === END: 128051 ===
 
 -- === ENTRY: 153137 ===
--- generated: b2e50d141f84
+-- generated: 25a214e58b2f
 NS.RegisterNamedMob(153137, {
     name = "Heretical Warmother",
     subtitle = "Dire troll",
@@ -5808,7 +5693,6 @@ NS.RegisterNamedMob(153137, {
         { "Status", "Killable" },
     },
     summary = [=[Heretical Warmothers are blood dire trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263224,
@@ -5831,7 +5715,7 @@ NS.RegisterNamedMob(153137, {
 -- === END: 153137 ===
 
 -- === ENTRY: 127854 ===
--- generated: 8f02475ebab7
+-- generated: 559f574aa6f7
 NS.RegisterNamedMob(127854, {
     name = "Hardtongue Ambusher",
     subtitle = "Saurolisk",
@@ -5844,7 +5728,6 @@ NS.RegisterNamedMob(127854, {
         { "Location", "Nazmir" },
     },
     summary = [=[Hardtongue Ambushers are saurolisks located in Mangrove Shore and Torga's Rest in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256409,
@@ -5863,7 +5746,7 @@ NS.RegisterNamedMob(127854, {
 -- === END: 127854 ===
 
 -- === ENTRY: image_of_zardrax_the_empowerer ===
--- generated: 2f274d9faf76
+-- generated: f49c5dfaebad
 NS.RegisterNamedMob("image_of_zardrax_the_empowerer", {
     name = "Image of Zardrax the Empowerer",
     subtitle = "Troll lich",
@@ -5877,7 +5760,6 @@ NS.RegisterNamedMob("image_of_zardrax_the_empowerer", {
         { "Status", "Killable" },
     },
     summary = [=[The Image of Zardrax the Empowerer is a troll lich projection located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252842,
@@ -5891,7 +5773,7 @@ NS.RegisterNamedMob("image_of_zardrax_the_empowerer", {
 -- === END: image_of_zardrax_the_empowerer ===
 
 -- === ENTRY: 127001 ===
--- generated: b5557e83505d
+-- generated: e19eeaecde8d
 NS.RegisterNamedMob(127001, {
     name = "Gwugnug the Cursed",
     subtitle = "Named Creature",
@@ -5903,7 +5785,6 @@ NS.RegisterNamedMob(127001, {
         { "Status", "Killable" },
     },
     summary = [=[Gwugnug the Cursed is a dire troll zombie located in a cave in the Primal Wetlands in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260555,
@@ -5946,7 +5827,7 @@ NS.RegisterNamedMob(127001, {
 -- === END: 127001 ===
 
 -- === ENTRY: 141199 ===
--- generated: f24a82f9055e
+-- generated: bf870a8d0182
 NS.RegisterNamedMob(141199, {
     name = "Hexxed Lasher",
     subtitle = "Lasher",
@@ -5960,7 +5841,6 @@ NS.RegisterNamedMob(141199, {
         { "Status", "Killable" },
     },
     summary = [=[Hexxed Lashers are lashers summoned by Root-Hexxer Ib'aka in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lasher Toxin",
@@ -5973,7 +5853,7 @@ NS.RegisterNamedMob(141199, {
 -- === END: 141199 ===
 
 -- === ENTRY: 134816 ===
--- generated: 3afcd08188aa
+-- generated: f5dc96622a82
 NS.RegisterNamedMob(134816, {
     name = "Hexbone Raiser",
     subtitle = "Blood troll",
@@ -5987,7 +5867,6 @@ NS.RegisterNamedMob(134816, {
         { "Status", "Killable" },
     },
     summary = [=[Hexbone Raisers are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -6010,7 +5889,7 @@ NS.RegisterNamedMob(134816, {
 -- === END: 134816 ===
 
 -- === ENTRY: 140364 ===
--- generated: 80816e344b32
+-- generated: f9509b4ee25f
 NS.RegisterNamedMob(140364, {
     name = "Horde Warbringer (War Campaign)",
     subtitle = "Highmountain tauren · Honorbound",
@@ -6025,7 +5904,6 @@ NS.RegisterNamedMob(140364, {
         { "Status", "Killable" },
     },
     summary = [=[Horde Warbringers are Highmountain tauren located in Nazmir and Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271884,
@@ -6050,7 +5928,7 @@ NS.RegisterNamedMob(140364, {
 -- === END: 140364 ===
 
 -- === ENTRY: 123810 ===
--- generated: 81150063187a
+-- generated: a059c19f4e39
 NS.RegisterNamedMob(123810, {
     name = "Hardshell Sand Sifter",
     subtitle = "Crab",
@@ -6064,7 +5942,6 @@ NS.RegisterNamedMob(123810, {
         { "Status", "Killable" },
     },
     summary = [=[Hardshell Sand Sifters are crabs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259462,
@@ -6078,7 +5955,7 @@ NS.RegisterNamedMob(123810, {
 -- === END: 123810 ===
 
 -- === ENTRY: 136303 ===
--- generated: 56c609c55605
+-- generated: 7bd88cd903a4
 NS.RegisterNamedMob(136303, {
     name = "Warmother Gutter",
     subtitle = "Dire troll",
@@ -6092,7 +5969,6 @@ NS.RegisterNamedMob(136303, {
         { "Status", "Killable" },
     },
     summary = [=[Warmother Gutter is a blood dire troll located in the Plains of Tojek in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263224,
@@ -6138,7 +6014,7 @@ NS.RegisterNamedMob(136303, {
 -- === END: 136303 ===
 
 -- === ENTRY: 140363 ===
--- generated: a79942c7e39b
+-- generated: 4e59933a2902
 NS.RegisterNamedMob(140363, {
     name = "Horde Shaman",
     subtitle = "Orc",
@@ -6152,7 +6028,6 @@ NS.RegisterNamedMob(140363, {
         { "Status", "Killable" },
     },
     summary = [=[Horde Shaman are orcs located in Nazmir and Tiragarde Sound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276160,
@@ -6175,7 +6050,7 @@ NS.RegisterNamedMob(140363, {
 -- === END: 140363 ===
 
 -- === ENTRY: 128426 ===
--- generated: 82302c33ca52
+-- generated: fe3104b61399
 NS.RegisterNamedMob(128426, {
     name = "Gutrip",
     subtitle = "Crawg",
@@ -6189,7 +6064,6 @@ NS.RegisterNamedMob(128426, {
         { "Status", "Killable" },
     },
     summary = [=[Gutrip is a crawg located in Zalamar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257790,
@@ -6224,7 +6098,7 @@ NS.RegisterNamedMob(128426, {
 -- === END: 128426 ===
 
 -- === ENTRY: 125154 ===
--- generated: 15fd942a3ce3
+-- generated: f49f16f60d3f
 NS.RegisterNamedMob(125154, {
     name = "Hungry Shoalfin Thresher",
     subtitle = "Shark",
@@ -6238,7 +6112,6 @@ NS.RegisterNamedMob(125154, {
         { "Status", "Killable" },
     },
     summary = [=[The Hungry Shoalfin Thresher is a shark found at Naz'agal in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255593,
@@ -6274,7 +6147,7 @@ NS.RegisterNamedMob(128073, {
 -- === END: 128073 ===
 
 -- === ENTRY: 127132 ===
--- generated: fa28a5a0bea5
+-- generated: 148067df11eb
 NS.RegisterNamedMob(127132, {
     name = "Infected Saurolisk",
     subtitle = "Saurolisk",
@@ -6288,7 +6161,6 @@ NS.RegisterNamedMob(127132, {
         { "Status", "Killable" },
     },
     summary = [=[Infected Saurolisks are saurolisks located in the Primal Wetlands in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256409,
@@ -6311,7 +6183,7 @@ NS.RegisterNamedMob(127132, {
 -- === END: 127132 ===
 
 -- === ENTRY: 124399 ===
--- generated: 718f228326db
+-- generated: ea8a5c18da2b
 NS.RegisterNamedMob(124399, {
     name = "Infected Direhorn",
     subtitle = "Direhorn",
@@ -6327,7 +6199,6 @@ NS.RegisterNamedMob(124399, {
     summary = [=[
         Infected Direhorn is a direhorn located in Antul'Mita Plateau in Nazmir. He is being sucked on by blood ticks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260606,
@@ -6364,7 +6235,7 @@ NS.RegisterNamedMob(124399, {
 -- === END: 124399 ===
 
 -- === ENTRY: 136606 ===
--- generated: 6ab874225385
+-- generated: 0a9df2c6abd7
 NS.RegisterNamedMob(136606, {
     name = "Ju'mak",
     subtitle = "Blood troll",
@@ -6378,7 +6249,6 @@ NS.RegisterNamedMob(136606, {
         { "Status", "Killable" },
     },
     summary = [=[Ju'mak is a blood troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256034,
@@ -6399,7 +6269,7 @@ NS.RegisterNamedMob(136606, {
 -- === END: 136606 ===
 
 -- === ENTRY: 124976 ===
--- generated: 5c07911fa347
+-- generated: ae6600557d79
 NS.RegisterNamedMob(124976, {
     name = "Corpse Monger Jal'aka",
     subtitle = "Blood troll · Natha'vor tribe",
@@ -6414,7 +6284,6 @@ NS.RegisterNamedMob(124976, {
         { "Status", "Killable" },
     },
     summary = [=[Corpse Monger Jal'aka is a blood troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -6452,7 +6321,7 @@ NS.RegisterNamedMob(124976, {
 -- === END: 124976 ===
 
 -- === ENTRY: 153139 ===
--- generated: dfbb0af4c771
+-- generated: 2a3c4d1ae444
 NS.RegisterNamedMob(153139, {
     name = "Irreverent Drudge",
     subtitle = "Blood troll",
@@ -6466,7 +6335,6 @@ NS.RegisterNamedMob(153139, {
         { "Status", "Killable" },
     },
     summary = [=[Irreverent Drudges are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262316,
@@ -6509,7 +6377,7 @@ NS.RegisterNamedMob(123649, {
 -- === END: 123649 ===
 
 -- === ENTRY: 126703 ===
--- generated: e9543af48910
+-- generated: 8ef88f874903
 NS.RegisterNamedMob(126703, {
     name = "Jarkadiax",
     subtitle = "Pterrordax",
@@ -6523,7 +6391,6 @@ NS.RegisterNamedMob(126703, {
         { "Status", "Killable" },
     },
     summary = [=[Jarkadiax is a pterrordax located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262549,
@@ -6586,7 +6453,7 @@ NS.RegisterNamedMob(129535, {
 -- === END: 129535 ===
 
 -- === ENTRY: jungo_herald_of_ghuun ===
--- generated: 7923103ca9fb
+-- generated: abffa71e4e43
 NS.RegisterNamedMob("jungo_herald_of_ghuun", {
     name = "Jungo, Herald of G'huun",
     subtitle = "N'raqi",
@@ -6602,7 +6469,6 @@ NS.RegisterNamedMob("jungo_herald_of_ghuun", {
     summary = [=[
         Jungo, Herald of G'huun is a n'raqi located in Torga's Innards in Nazmir. He is being summoned by blood trolls using corrupted blood of Torga. Princess Talanji, Tortollan Seekers, and adventurers of the Horde worked together to weaken his barrier and defeat the herald.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255767,
@@ -6630,7 +6496,7 @@ NS.RegisterNamedMob("jungo_herald_of_ghuun", {
 -- === END: jungo_herald_of_ghuun ===
 
 -- === ENTRY: 133373 ===
--- generated: 1d23add57cd7
+-- generated: 40bce46b59bb
 NS.RegisterNamedMob(133373, {
     name = "Jax'teb the Reanimated",
     subtitle = "Skeletal troll",
@@ -6646,7 +6512,6 @@ NS.RegisterNamedMob(133373, {
     summary = [=[
         Jax'teb the Reanimated is a skeletal troll located in Koramar in Nazmir. He is accompanied by Crumbling Skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256644,
@@ -6689,7 +6554,7 @@ NS.RegisterNamedMob(133373, {
 -- === END: 133373 ===
 
 -- === ENTRY: 126056 ===
--- generated: 5c1d40ac18e9
+-- generated: 5904ea528107
 NS.RegisterNamedMob(126056, {
     name = "Totem Maker Jash'ga",
     subtitle = "Dire troll · Natha'vor tribe",
@@ -6704,7 +6569,6 @@ NS.RegisterNamedMob(126056, {
         { "Status", "Killable" },
     },
     summary = [=[Totem Maker Jash'ga is a blood dire troll located in a hut in Natha'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260575,
@@ -6749,7 +6613,7 @@ NS.RegisterNamedMob(126056, {
 -- === END: 126056 ===
 
 -- === ENTRY: 133527 ===
--- generated: 82383d5bdf7b
+-- generated: 8931f63a2332
 NS.RegisterNamedMob(133527, {
     name = "Juba the Scarred",
     subtitle = "Direhorn",
@@ -6763,7 +6627,6 @@ NS.RegisterNamedMob(133527, {
         { "Status", "Killable" },
     },
     summary = [=[Juba the Scarred is a direhorn located in the Far Reach in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274952,
@@ -6803,7 +6666,7 @@ NS.RegisterNamedMob(133527, {
 -- === END: 133527 ===
 
 -- === ENTRY: 125215 ===
--- generated: cf1e4d6b2400
+-- generated: 377e9d3cbd64
 NS.RegisterNamedMob(125215, {
     name = "Juvenile Sharptooth",
     subtitle = "Ravasaur",
@@ -6817,7 +6680,6 @@ NS.RegisterNamedMob(125215, {
         { "Status", "Killable" },
     },
     summary = [=[Juvenile Sharptooth are ravasaurs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262577,
@@ -6831,7 +6693,7 @@ NS.RegisterNamedMob(125215, {
 -- === END: 125215 ===
 
 -- === ENTRY: 127212 ===
--- generated: 5b626b60f32e
+-- generated: c5b9864d24e1
 NS.RegisterNamedMob(127212, {
     name = "Kal'dran",
     subtitle = "Zandalari troll · Talanji's Expedition",
@@ -6849,7 +6711,6 @@ NS.RegisterNamedMob(127212, {
     summary = [=[
         Kal'dran is a Zandalari troll servant of Princess Talanji, located in Nazmir. He was first seen in the Rivermarsh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Frenzy",
@@ -6936,7 +6797,7 @@ NS.RegisterNamedMob(123654, {
 -- === END: 123654 ===
 
 -- === ENTRY: 126107 ===
--- generated: cc22df0b3622
+-- generated: d85ab501774e
 NS.RegisterNamedMob(126107, {
     name = "Kel'vax Skeleton Shaper",
     subtitle = "Skeletal troll",
@@ -6950,7 +6811,6 @@ NS.RegisterNamedMob(126107, {
         { "Status", "Killable" },
     },
     summary = [=[Kel'vax Skeleton Shapers are skeletal trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -6981,7 +6841,7 @@ NS.RegisterNamedMob(126107, {
 -- === END: 126107 ===
 
 -- === ENTRY: 127919 ===
--- generated: c843a63def03
+-- generated: 7c1f5da779f6
 NS.RegisterNamedMob(127919, {
     name = "Loa-Gutter Skullcrusher",
     subtitle = "Dire troll",
@@ -6995,7 +6855,6 @@ NS.RegisterNamedMob(127919, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Gutter Skullcrushers are blood dire trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263224,
@@ -7031,7 +6890,7 @@ NS.RegisterNamedMob(127919, {
 -- === END: 127919 ===
 
 -- === ENTRY: 127978 ===
--- generated: e02eec195040
+-- generated: 78264da7184f
 NS.RegisterNamedMob(127978, {
     name = "Loa-Gutter Hexxer",
     subtitle = "Blood troll",
@@ -7045,7 +6904,6 @@ NS.RegisterNamedMob(127978, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Gutter Hexxers are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255366,
@@ -7102,7 +6960,7 @@ NS.RegisterNamedMob(126183, {
 -- === END: 126183 ===
 
 -- === ENTRY: 124397 ===
--- generated: 8067e17b9eb2
+-- generated: d5f94ca1e775
 NS.RegisterNamedMob(124397, {
     name = "Kal'draxa",
     subtitle = "Pterrordax",
@@ -7116,7 +6974,6 @@ NS.RegisterNamedMob(124397, {
         { "Status", "Killable" },
     },
     summary = [=[Kal'draxa is a pterrordax located in Torga's Rest in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260641,
@@ -7153,7 +7010,7 @@ NS.RegisterNamedMob(124397, {
 -- === END: 124397 ===
 
 -- === ENTRY: 125214 ===
--- generated: 183de0192882
+-- generated: 4e77bd10cb3b
 NS.RegisterNamedMob(125214, {
     name = "Krubbs",
     subtitle = "Deepsea crab",
@@ -7167,7 +7024,6 @@ NS.RegisterNamedMob(125214, {
         { "Status", "Killable" },
     },
     summary = [=[Krubbs is a deepsea crab located in Naz'agal in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260651,
@@ -7202,7 +7058,7 @@ NS.RegisterNamedMob(125214, {
 -- === END: 125214 ===
 
 -- === ENTRY: 127915 ===
--- generated: 08d9502215a3
+-- generated: 1c6487df39f5
 NS.RegisterNamedMob(127915, {
     name = "Loa-Gutter Scavenger",
     subtitle = "Blood troll",
@@ -7216,7 +7072,6 @@ NS.RegisterNamedMob(127915, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Gutter Scavengers are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256034,
@@ -7266,7 +7121,7 @@ NS.RegisterNamedMob(127915, {
 -- === END: 127915 ===
 
 -- === ENTRY: 133539 ===
--- generated: 55707c26a01d
+-- generated: c5e0d54805a9
 NS.RegisterNamedMob(133539, {
     name = "Lo'kuno",
     subtitle = "Riverbeast",
@@ -7280,7 +7135,6 @@ NS.RegisterNamedMob(133539, {
         { "Status", "Killable" },
     },
     summary = [=[Lo'kuno is a riverbeast located in Upper Frogmarsh in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -7320,7 +7174,7 @@ NS.RegisterNamedMob(133539, {
 -- === END: 133539 ===
 
 -- === ENTRY: 126112 ===
--- generated: 0a6f3d830f3f
+-- generated: 5eede64d7495
 NS.RegisterNamedMob(126112, {
     name = "Kel'vax Warrior",
     subtitle = "Skeletal troll",
@@ -7334,7 +7188,6 @@ NS.RegisterNamedMob(126112, {
         { "Status", "Killable" },
     },
     summary = [=[Kel'vax Warriors are skeletal trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256644,
@@ -7360,7 +7213,7 @@ NS.RegisterNamedMob(126112, {
 -- === END: 126112 ===
 
 -- === ENTRY: 127921 ===
--- generated: 1f506140368d
+-- generated: cefea31888b0
 NS.RegisterNamedMob(127921, {
     name = "Loa-Gutter Butcher",
     subtitle = "Blood troll",
@@ -7374,7 +7227,6 @@ NS.RegisterNamedMob(127921, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Gutter Butchers are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262316,
@@ -7397,7 +7249,7 @@ NS.RegisterNamedMob(127921, {
 -- === END: 127921 ===
 
 -- === ENTRY: 126113 ===
--- generated: 3e6acac4110a
+-- generated: 795574da5865
 NS.RegisterNamedMob(126113, {
     name = "Kel'vax Brute",
     subtitle = "Named Creature",
@@ -7409,7 +7261,6 @@ NS.RegisterNamedMob(126113, {
         { "Status", "Killable" },
     },
     summary = [=[Kel'vax Brutes are dire troll zombies located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257220,
@@ -7435,7 +7286,7 @@ NS.RegisterNamedMob(126113, {
 -- === END: 126113 ===
 
 -- === ENTRY: 127928 ===
--- generated: 0c27e93ca59a
+-- generated: f6dd0a409457
 NS.RegisterNamedMob(127928, {
     name = "Loa-Gutter Drudge",
     subtitle = "Blood troll",
@@ -7449,7 +7300,6 @@ NS.RegisterNamedMob(127928, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Gutter Drudges are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256034,
@@ -7493,7 +7343,7 @@ NS.RegisterNamedMob(130205, {
 -- === END: 130205 ===
 
 -- === ENTRY: 131153 ===
--- generated: 362c768eade6
+-- generated: b734b1d47eb7
 NS.RegisterNamedMob(131153, {
     name = "Overlord Kraxis",
     subtitle = "C'Thrax",
@@ -7509,7 +7359,6 @@ NS.RegisterNamedMob(131153, {
     summary = [=[
         Overlord Kraxis is a C'Thrax located in the Seal of Nazmir in Nazmir. It absorbed the Containment Protocol needed by Titan Keeper Hezrel to reboot his defensive systems.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263109,
@@ -7545,7 +7394,7 @@ NS.RegisterNamedMob(131153, {
 -- === END: 131153 ===
 
 -- === ENTRY: 135190 ===
--- generated: 4b2f005c6e85
+-- generated: 536c77921e84
 NS.RegisterNamedMob(135190, {
     name = "Lazy Drudge",
     subtitle = "Blood troll",
@@ -7561,7 +7410,6 @@ NS.RegisterNamedMob(135190, {
     summary = [=[
         Lazy Drudges are blood trolls located in Koramar in Nazmir. Some are found napping, while others spend their time playing a game of dice.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256034,
@@ -7587,7 +7435,7 @@ NS.RegisterNamedMob(135190, {
 -- === END: 135190 ===
 
 -- === ENTRY: 138816 ===
--- generated: 7bb0b04b2d4d
+-- generated: a3036e3cd820
 NS.RegisterNamedMob(138816, {
     name = "Loa-Gutter Summoner",
     subtitle = "Blood troll",
@@ -7602,7 +7450,6 @@ NS.RegisterNamedMob(138816, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Gutter Summoners are blood trolls located on the Blood Coast and Mangrove Shore in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -7654,7 +7501,7 @@ NS.RegisterNamedMob(138816, {
 -- === END: 138816 ===
 
 -- === ENTRY: 129005 ===
--- generated: 75fe024db14a
+-- generated: c35c1d638bf9
 NS.RegisterNamedMob(129005, {
     name = "King Kooba",
     subtitle = "Gorilla",
@@ -7668,7 +7515,6 @@ NS.RegisterNamedMob(129005, {
         { "Status", "Killable" },
     },
     summary = [=[King Kooba is a gorilla located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260622,
@@ -7703,7 +7549,7 @@ NS.RegisterNamedMob(129005, {
 -- === END: 129005 ===
 
 -- === ENTRY: 128048 ===
--- generated: a548557ad3b2
+-- generated: 070aaec5cd5c
 NS.RegisterNamedMob(128048, {
     name = "Loa-Gutter Darter",
     subtitle = "Blood troll",
@@ -7717,7 +7563,6 @@ NS.RegisterNamedMob(128048, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Gutter Darters are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263206,
@@ -7755,7 +7600,7 @@ NS.RegisterNamedMob(128048, {
 -- === END: 128048 ===
 
 -- === ENTRY: 128371 ===
--- generated: 483665335751
+-- generated: 8d9b0d41c49d
 NS.RegisterNamedMob(128371, {
     name = "Loa-Gutter Impaler",
     subtitle = "Blood troll",
@@ -7769,7 +7614,6 @@ NS.RegisterNamedMob(128371, {
         { "Status", "Killable" },
     },
     summary = [=[Loa-Gutter Impalers are blood trolls located in Torga's Rest in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254901,
@@ -7824,7 +7668,7 @@ NS.RegisterNamedMob(128371, {
 -- === END: 128371 ===
 
 -- === ENTRY: 122664 ===
--- generated: e0bcd7fdf5d9
+-- generated: 5eea77549556
 NS.RegisterNamedMob(122664, {
     name = "Warlord Malaja",
     subtitle = "Zandalari troll",
@@ -7838,7 +7682,6 @@ NS.RegisterNamedMob(122664, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Malaja is a Zandalari troll ghost located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256607,
@@ -7873,7 +7716,7 @@ NS.RegisterNamedMob(122664, {
 -- === END: 122664 ===
 
 -- === ENTRY: 128935 ===
--- generated: ab1322a2841f
+-- generated: 52fd3ed2ef5b
 NS.RegisterNamedMob(128935, {
     name = "Mala'kili",
     subtitle = "Dire troll",
@@ -7887,7 +7730,6 @@ NS.RegisterNamedMob(128935, {
         { "Status", "Killable" },
     },
     summary = [=[Mala'kili is a blood dire troll located in Zul'Nazman in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -7935,7 +7777,7 @@ NS.RegisterNamedMob(128935, {
 -- === END: 128935 ===
 
 -- === ENTRY: 120560 ===
--- generated: 015613d89372
+-- generated: 33c50b52b1b5
 NS.RegisterNamedMob(120560, {
     name = "Marshfly Dreadtick",
     subtitle = "Dreadtick",
@@ -7949,7 +7791,6 @@ NS.RegisterNamedMob(120560, {
         { "Status", "Killable" },
     },
     summary = [=[Marshfly Dreadticks are dreadticks located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263889,
@@ -7963,7 +7804,7 @@ NS.RegisterNamedMob(120560, {
 -- === END: 120560 ===
 
 -- === ENTRY: 128966 ===
--- generated: 8a084b848207
+-- generated: 8628afd3a7ea
 NS.RegisterNamedMob(128966, {
     name = "Marsh Hornet (Nazmir)",
     subtitle = "Wasp",
@@ -7977,7 +7818,6 @@ NS.RegisterNamedMob(128966, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Hornets are wasps located in Zul'Nazman and Xal'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258222,
@@ -8011,7 +7851,7 @@ NS.RegisterNamedMob(129536, {
 -- === END: 129536 ===
 
 -- === ENTRY: 128610 ===
--- generated: bfcc47d28a74
+-- generated: be4329a482a8
 NS.RegisterNamedMob(128610, {
     name = "Maw of Shul-Nagruth",
     subtitle = "Tentacle",
@@ -8027,7 +7867,6 @@ NS.RegisterNamedMob(128610, {
     summary = [=[
         The Maw of Shul-Nagruth is located in the southern part of the pit surrounding Uldir in Nazmir while the world quest Shul-Nagruth is available. It is apparently the appendage of a large subterranean creature, described by Rokhan as a "cursed beast" and "corrupt abomination". Upon dropping below 50% health, the Maw of Shul-Nagruth will submerge and spawn three Eyes of Shul-Nagruth, each accompanied by three Tentacles of Shul-Nagruth. The Maw will reemerge after 90 seconds or after its appendages have been killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271392,
@@ -8059,7 +7898,7 @@ NS.RegisterNamedMob(128610, {
 -- === END: 128610 ===
 
 -- === ENTRY: 134296 ===
--- generated: 11f5e36b43f9
+-- generated: de8b2689b263
 NS.RegisterNamedMob(134296, {
     name = "Lucille",
     subtitle = "Spider",
@@ -8073,7 +7912,6 @@ NS.RegisterNamedMob(134296, {
         { "Status", "Killable" },
     },
     summary = [=[Lucille is a spider summoned by speaking with Chag in Mangrove Shore in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165776,
@@ -8108,7 +7946,7 @@ NS.RegisterNamedMob(134296, {
 -- === END: 134296 ===
 
 -- === ENTRY: 144245 ===
--- generated: e5c882e5e2d5
+-- generated: b07406081410
 NS.RegisterNamedMob(144245, {
     name = "Lurking Sandskin",
     subtitle = "Shark",
@@ -8122,7 +7960,6 @@ NS.RegisterNamedMob(144245, {
         { "Status", "Killable" },
     },
     summary = [=[Lurking Sandskins are sharks located off the coast of Nazmir and Zuldazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255593,
@@ -8136,7 +7973,7 @@ NS.RegisterNamedMob(144245, {
 -- === END: 144245 ===
 
 -- === ENTRY: 143898 ===
--- generated: 3c72960408d8
+-- generated: 3ff94a5fe775
 NS.RegisterNamedMob(143898, {
     name = "Makatau",
     subtitle = "Pterrordax",
@@ -8150,7 +7987,6 @@ NS.RegisterNamedMob(143898, {
         { "Status", "Killable" },
     },
     summary = [=[Makatau is a pterrordax located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screeching Howl",
@@ -8163,7 +7999,7 @@ NS.RegisterNamedMob(143898, {
 -- === END: 143898 ===
 
 -- === ENTRY: 124460 ===
--- generated: 665f54fe6b4e
+-- generated: f90fdb178f36
 NS.RegisterNamedMob(124460, {
     name = "Mire Terror",
     subtitle = "Wicker brute",
@@ -8177,7 +8013,6 @@ NS.RegisterNamedMob(124460, {
         { "Status", "Killable" },
     },
     summary = [=[Mire Terrors are elite wicker brutes roaming the Dreadmire in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257688,
@@ -8204,7 +8039,7 @@ NS.RegisterNamedMob(124460, {
 -- === END: 124460 ===
 
 -- === ENTRY: 132025 ===
--- generated: c41980714d39
+-- generated: 4cee02d8d7cc
 NS.RegisterNamedMob(132025, {
     name = "Mi'ja",
     subtitle = "Blood troll",
@@ -8218,7 +8053,6 @@ NS.RegisterNamedMob(132025, {
         { "Status", "Killable" },
     },
     summary = [=[Mi'ja is a blood troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254901,
@@ -8239,7 +8073,7 @@ NS.RegisterNamedMob(132025, {
 -- === END: 132025 ===
 
 -- === ENTRY: 126452 ===
--- generated: d0ca675fdd2d
+-- generated: 517d439ac076
 NS.RegisterNamedMob(126452, {
     name = "Marsh Prowler",
     subtitle = "Saurolisk",
@@ -8253,7 +8087,6 @@ NS.RegisterNamedMob(126452, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Prowlers are saurolisks found in northwestern Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256350,
@@ -8274,7 +8107,7 @@ NS.RegisterNamedMob(126452, {
 -- === END: 126452 ===
 
 -- === ENTRY: 132031 ===
--- generated: 8f4f362d1d74
+-- generated: 8ce04a877f9e
 NS.RegisterNamedMob(132031, {
     name = "Marsh Snapjaw",
     subtitle = "Crocolisk",
@@ -8288,7 +8121,6 @@ NS.RegisterNamedMob(132031, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Snapjaws are crocolisks found just west of Fort Victory in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262577,
@@ -8302,7 +8134,7 @@ NS.RegisterNamedMob(132031, {
 -- === END: 132031 ===
 
 -- === ENTRY: 123655 ===
--- generated: 02aa1c8b77bb
+-- generated: 807b1df7c8e3
 NS.RegisterNamedMob(123655, {
     name = "Matriarch Snapjaw",
     subtitle = "Crocolisk",
@@ -8316,7 +8148,6 @@ NS.RegisterNamedMob(123655, {
         { "Status", "Killable" },
     },
     summary = [=[The Matriarch Snapjaw is a crocolisk found at the Rivermarsh in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262577,
@@ -8330,7 +8161,7 @@ NS.RegisterNamedMob(123655, {
 -- === END: 123655 ===
 
 -- === ENTRY: 127140 ===
--- generated: 0a1b8a8048b1
+-- generated: c4dfe49b2cc9
 NS.RegisterNamedMob(127140, {
     name = "Mirehunter Forktongue",
     subtitle = "Saurolisk",
@@ -8344,7 +8175,6 @@ NS.RegisterNamedMob(127140, {
         { "Status", "Killable" },
     },
     summary = [=[Mirehunter Forktongues are saurolisks found just north and east of Zalamar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257559,
@@ -8397,7 +8227,7 @@ NS.RegisterNamedMob(128072, {
 -- === END: 128072 ===
 
 -- === ENTRY: 127141 ===
--- generated: 8aa9f1e0d110
+-- generated: 09a022a0901d
 NS.RegisterNamedMob(127141, {
     name = "Mirehunter Juvenile",
     subtitle = "Saurolisk",
@@ -8411,7 +8241,6 @@ NS.RegisterNamedMob(127141, {
         { "Status", "Killable" },
     },
     summary = [=[Mirehunter Juveniles are small saurolisks found just west, north, and east of Zalamar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257554,
@@ -8432,7 +8261,7 @@ NS.RegisterNamedMob(127141, {
 -- === END: 127141 ===
 
 -- === ENTRY: 128065 ===
--- generated: 22fcfb9a601e
+-- generated: 2c52ca21f03d
 NS.RegisterNamedMob(128065, {
     name = "Mirehunter Matriarch",
     subtitle = "Saurolisk",
@@ -8446,7 +8275,6 @@ NS.RegisterNamedMob(128065, {
         { "Status", "Killable" },
     },
     summary = [=[The Mirehunter Matriarch is a saurolisk found inside a small cave just west of Zalamar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256916,
@@ -8474,7 +8302,7 @@ NS.RegisterNamedMob(128065, {
 -- === END: 128065 ===
 
 -- === ENTRY: 139493 ===
--- generated: a7cdb71dcd2f
+-- generated: 59546d697e91
 NS.RegisterNamedMob(139493, {
     name = "Monstrous Pterrordax",
     subtitle = "Pterrordax",
@@ -8490,7 +8318,6 @@ NS.RegisterNamedMob(139493, {
     summary = [=[
         Monstrous Pterrordax is a pterrordax located on a rock at the Shattered River on the border of Zuldazar and Nazmir. When crossing the nearby bridge, it flies away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260409,
@@ -8504,7 +8331,7 @@ NS.RegisterNamedMob(139493, {
 -- === END: 139493 ===
 
 -- === ENTRY: 139829 ===
--- generated: 3e91a5b7fa64
+-- generated: 80c2ea7b0eea
 NS.RegisterNamedMob(139829, {
     name = "Nazmani Necromancer",
     subtitle = "Blood troll · Nazmani tribe",
@@ -8519,7 +8346,6 @@ NS.RegisterNamedMob(139829, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Necromancers are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Bolt",
@@ -8532,7 +8358,7 @@ NS.RegisterNamedMob(139829, {
 -- === END: 139829 ===
 
 -- === ENTRY: 139456 ===
--- generated: b9aa367095f0
+-- generated: 74903774a251
 NS.RegisterNamedMob(139456, {
     name = "Mistdown Riverhunter",
     subtitle = "Crane",
@@ -8546,7 +8372,6 @@ NS.RegisterNamedMob(139456, {
         { "Status", "Killable" },
     },
     summary = [=[Mistdown Riverhunters are cranes located in Nazmir and Zuldazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -8560,7 +8385,7 @@ NS.RegisterNamedMob(139456, {
 -- === END: 139456 ===
 
 -- === ENTRY: 133076 ===
--- generated: e16838d60884
+-- generated: 03592b0c12be
 NS.RegisterNamedMob(133076, {
     name = "Nazmani Headhunter",
     subtitle = "Blood troll · Nazmani tribe",
@@ -8575,7 +8400,6 @@ NS.RegisterNamedMob(133076, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Headhunters are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256108,
@@ -8608,7 +8432,7 @@ NS.RegisterNamedMob(133076, {
 -- === END: 133076 ===
 
 -- === ENTRY: 133063 ===
--- generated: 5392ac696608
+-- generated: 071fa4c55615
 NS.RegisterNamedMob(133063, {
     name = "Nazmani Blood Witch",
     subtitle = "Blood troll · Nazmani tribe",
@@ -8624,7 +8448,6 @@ NS.RegisterNamedMob(133063, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Blood Witches are blood trolls located in Tul'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -8667,7 +8490,7 @@ NS.RegisterNamedMob(133063, {
 -- === END: 133063 ===
 
 -- === ENTRY: nazmani_drudge ===
--- generated: aa482c562f0c
+-- generated: b00e668ac86c
 NS.RegisterNamedMob("nazmani_drudge", {
     name = "Nazmani Drudge",
     subtitle = "Blood troll · Nazmani tribe",
@@ -8682,7 +8505,6 @@ NS.RegisterNamedMob("nazmani_drudge", {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Drudges are blood trolls located in Koramar and Tul'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Swamp Fever",
@@ -8725,7 +8547,7 @@ NS.RegisterNamedMob("nazmani_drudge", {
 -- === END: nazmani_drudge ===
 
 -- === ENTRY: nazmani_raider ===
--- generated: 08c58778ba63
+-- generated: 67c4aae5c5e3
 NS.RegisterNamedMob("nazmani_raider", {
     name = "Nazmani Raider",
     subtitle = "Blood troll · Nazmani tribe",
@@ -8740,7 +8562,6 @@ NS.RegisterNamedMob("nazmani_raider", {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Raiders are blood trolls located in Tul'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodstalk",
@@ -8778,7 +8599,7 @@ NS.RegisterNamedMob("nazmani_raider", {
 -- === END: nazmani_raider ===
 
 -- === ENTRY: 133347 ===
--- generated: 41a98925ed9c
+-- generated: da37e8b8ce1a
 NS.RegisterNamedMob(133347, {
     name = "Nazmani Ravager",
     subtitle = "Blood troll · Nazmani tribe",
@@ -8793,7 +8614,6 @@ NS.RegisterNamedMob(133347, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Ravagers are blood trolls located in Koramar in Nazmir. They ride crawgs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Furious Charge",
@@ -8836,7 +8656,7 @@ NS.RegisterNamedMob(133347, {
 -- === END: 133347 ===
 
 -- === ENTRY: 131132 ===
--- generated: bfb1dfbf886b
+-- generated: 60199459ce80
 NS.RegisterNamedMob(131132, {
     name = "Mojoba",
     subtitle = "Zandalari troll · Zandalari Empire",
@@ -8853,7 +8673,6 @@ NS.RegisterNamedMob(131132, {
     summary = [=[
         Mojoba is a Zandalari troll located at the Shoaljai Tar Pits in Nazmir. He initially appears as , but upon speaking with him, he turns .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198577,
@@ -8879,7 +8698,7 @@ NS.RegisterNamedMob(131132, {
 -- === END: 131132 ===
 
 -- === ENTRY: 132230 ===
--- generated: ba2c05e07598
+-- generated: 483a85835085
 NS.RegisterNamedMob(132230, {
     name = "Warmother Molaka",
     subtitle = "Dire troll",
@@ -8893,7 +8712,6 @@ NS.RegisterNamedMob(132230, {
         { "Status", "Killable" },
     },
     summary = [=[Warmother Molaka is a blood dire troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269846,
@@ -8921,7 +8739,7 @@ NS.RegisterNamedMob(132230, {
 -- === END: 132230 ===
 
 -- === ENTRY: 124688 ===
--- generated: 97d426a06c55
+-- generated: cb531872c3cd
 NS.RegisterNamedMob(124688, {
     name = "Natha'vor Cannibal",
     subtitle = "Blood troll · Natha'vor tribe",
@@ -8938,7 +8756,6 @@ NS.RegisterNamedMob(124688, {
     summary = [=[
         Natha'vor Cannibals are blood trolls located in Natha'vor in Nazmir. Some of them are accompanied by Trained Mawfiends.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255299,
@@ -8977,7 +8794,7 @@ NS.RegisterNamedMob(124688, {
 -- === END: 124688 ===
 
 -- === ENTRY: 127225 ===
--- generated: a79c2d70235b
+-- generated: 7714ffd5fddf
 NS.RegisterNamedMob(127225, {
     name = "Hexxer Nana'kwug",
     subtitle = "Blood troll",
@@ -8991,7 +8808,6 @@ NS.RegisterNamedMob(127225, {
         { "Status", "Killable" },
     },
     summary = [=[Hexxer Nana'kwug is a blood troll located in the Burial Mound in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255366,
@@ -9026,7 +8842,7 @@ NS.RegisterNamedMob(127225, {
 -- === END: 127225 ===
 
 -- === ENTRY: 124703 ===
--- generated: 27cbafc28163
+-- generated: ce52dfcd40de
 NS.RegisterNamedMob(124703, {
     name = "Natha'vor Drudge",
     subtitle = "Blood troll · Natha'vor tribe",
@@ -9041,7 +8857,6 @@ NS.RegisterNamedMob(124703, {
         { "Status", "Killable" },
     },
     summary = [=[Natha'vor Drudges are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Filthy Blades",
@@ -9079,7 +8894,7 @@ NS.RegisterNamedMob(124703, {
 -- === END: 124703 ===
 
 -- === ENTRY: 128770 ===
--- generated: ff92dcc8e517
+-- generated: 3baa3909a380
 NS.RegisterNamedMob(128770, {
     name = "Warmother Nagla",
     subtitle = "Dire troll · Amaki tribe",
@@ -9094,7 +8909,6 @@ NS.RegisterNamedMob(128770, {
         { "Status", "Killable" },
     },
     summary = [=[Warmother Nagla is a blood dire troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bellowing Roar",
@@ -9148,7 +8962,7 @@ NS.RegisterNamedMob(124917, {
 -- === END: 124917 ===
 
 -- === ENTRY: 125232 ===
--- generated: 570a813101f4
+-- generated: 3cd7e4db9a4c
 NS.RegisterNamedMob(125232, {
     name = "Captain Mu'kala",
     subtitle = "Troll spectre",
@@ -9164,7 +8978,6 @@ NS.RegisterNamedMob(125232, {
     summary = [=[
         Captain Mu'kala is a troll spectre summoned by interacting with the Cursed Chest in Naz'agal in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255946,
@@ -9202,7 +9015,7 @@ NS.RegisterNamedMob(125232, {
 -- === END: 125232 ===
 
 -- === ENTRY: 166026 ===
--- generated: e8efea4d590c
+-- generated: 5266b422b7b2
 NS.RegisterNamedMob(166026, {
     name = "Mueh'zala's Servant",
     subtitle = "Skeletal troll",
@@ -9219,7 +9032,6 @@ NS.RegisterNamedMob(166026, {
     summary = [=[
         Mueh'zala's Servants are skeletal trolls located at the Necropolis in Nazmir during Dark Mojo for a Dark Loa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318773,
@@ -9260,7 +9072,7 @@ NS.RegisterNamedMob(166026, {
 -- === END: 166026 ===
 
 -- === ENTRY: 135789 ===
--- generated: 1d8412565721
+-- generated: 8bc6a442de72
 NS.RegisterNamedMob(135789, {
     name = "Mud Lurker Python",
     subtitle = "Snake",
@@ -9274,7 +9086,6 @@ NS.RegisterNamedMob(135789, {
         { "Status", "Killable" },
     },
     summary = [=[Mud Lurker Pythons are snakes located in Natha'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202245,
@@ -9288,7 +9099,7 @@ NS.RegisterNamedMob(135789, {
 -- === END: 135789 ===
 
 -- === ENTRY: 122204 ===
--- generated: 62df2b6065ca
+-- generated: 162016457403
 NS.RegisterNamedMob(122204, {
     name = "Blood Witch Najima",
     subtitle = "Blood troll",
@@ -9305,7 +9116,6 @@ NS.RegisterNamedMob(122204, {
     summary = [=[
         Blood Witch Najima is a blood troll located in Kazai in Nazmir. She commands a team of scavengers. After she was killed, Hanzabu invoked her spirit and absorbed it in order to offer her to Bwonsamdi.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Bolt",
@@ -9336,7 +9146,7 @@ NS.RegisterNamedMob(122204, {
 -- === END: 122204 ===
 
 -- === ENTRY: 123822 ===
--- generated: 0e6de45c1092
+-- generated: 3a0bc15fe354
 NS.RegisterNamedMob(123822, {
     name = "Murk Stinger",
     subtitle = "Ray",
@@ -9350,7 +9160,6 @@ NS.RegisterNamedMob(123822, {
         { "Status", "Killable" },
     },
     summary = [=[Murk Stingers are rays found just east of Nazwatha in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259408,
@@ -9364,7 +9173,7 @@ NS.RegisterNamedMob(123822, {
 -- === END: 123822 ===
 
 -- === ENTRY: 131157 ===
--- generated: 353cfc585e93
+-- generated: 60c761d63513
 NS.RegisterNamedMob(131157, {
     name = "Nazwathan Blood Bender",
     subtitle = "Skeletal troll",
@@ -9378,7 +9187,6 @@ NS.RegisterNamedMob(131157, {
         { "Status", "Killable" },
     },
     summary = [=[Nazwathan Blood Benders are skeletal trolls located in Nazwatha in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -9405,7 +9213,7 @@ NS.RegisterNamedMob(131157, {
 -- === END: 131157 ===
 
 -- === ENTRY: 131169 ===
--- generated: 6d85b67580c7
+-- generated: 56961db3eb29
 NS.RegisterNamedMob(131169, {
     name = "Nazwathan Spectre",
     subtitle = "Troll spectre",
@@ -9419,7 +9227,6 @@ NS.RegisterNamedMob(131169, {
         { "Status", "Killable" },
     },
     summary = [=[Nazwathan Spectres are troll spectres located in Nazwatha in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263063,
@@ -9444,7 +9251,7 @@ NS.RegisterNamedMob(131169, {
 -- === END: 131169 ===
 
 -- === ENTRY: 124375 ===
--- generated: a1b8f1bb45f2
+-- generated: 9fc9a3b4b313
 NS.RegisterNamedMob(124375, {
     name = "Overstuffed Saurolisk",
     subtitle = "Saurolisk",
@@ -9460,7 +9267,6 @@ NS.RegisterNamedMob(124375, {
     summary = [=[
         Overstuffed Saurolisk is a saurolisk located in the Sunken Path in Nazmir. It ate Blizkrik Snuckster. After defeating the saurolisk, it spews the goblin out.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260615,
@@ -9497,7 +9303,7 @@ NS.RegisterNamedMob(124375, {
 -- === END: 124375 ===
 
 -- === ENTRY: 124978 ===
--- generated: 1386c2b128b8
+-- generated: 00fc1cdc6527
 NS.RegisterNamedMob(124978, {
     name = "Corpse Monger Nog'shra",
     subtitle = "Blood troll · Natha'vor tribe",
@@ -9512,7 +9318,6 @@ NS.RegisterNamedMob(124978, {
         { "Status", "Killable" },
     },
     summary = [=[Corpse Monger Nog'shra is a blood troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -9570,7 +9375,7 @@ NS.RegisterNamedMob(128067, {
 -- === END: 128067 ===
 
 -- === ENTRY: 136565 ===
--- generated: 113532dd3017
+-- generated: 88fb7c928d5e
 NS.RegisterNamedMob(136565, {
     name = "Blood Witch Pakkala",
     subtitle = "Blood troll",
@@ -9586,7 +9391,6 @@ NS.RegisterNamedMob(136565, {
     summary = [=[
         Blood Witch Pakkala is a blood troll located in Sanctum of Midnight in Nazmir. She is using blood magic on the corpse of Hir'eek.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -9626,7 +9430,7 @@ NS.RegisterNamedMob(136565, {
 -- === END: 136565 ===
 
 -- === ENTRY: 128934 ===
--- generated: da4acb8c6f9c
+-- generated: f8146195305c
 NS.RegisterNamedMob(128934, {
     name = "Phylactery Guardian (Nazmir)",
     subtitle = "Named Creature",
@@ -9638,7 +9442,6 @@ NS.RegisterNamedMob(128934, {
         { "Status", "Killable" },
     },
     summary = [=[Phylactery Guardians are dire troll zombies located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257220,
@@ -9687,7 +9490,7 @@ NS.RegisterNamedMob(130217, {
 -- === END: 130217 ===
 
 -- === ENTRY: 126807 ===
--- generated: 039569dc0876
+-- generated: 0ba2d0168947
 NS.RegisterNamedMob(126807, {
     name = "Obedient Drudge",
     subtitle = "Blood troll",
@@ -9705,7 +9508,6 @@ NS.RegisterNamedMob(126807, {
 
         Their corpses can be seen during the Horde War Campaign when Zalamar is a battlefield between the Horde and Alliance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256034,
@@ -9741,7 +9543,7 @@ NS.RegisterNamedMob(126807, {
 -- === END: 126807 ===
 
 -- === ENTRY: nazmani_skyterror ===
--- generated: f7170966b5af
+-- generated: f4f86c259023
 NS.RegisterNamedMob("nazmani_skyterror", {
     name = "Nazmani Skyterror",
     subtitle = "Pterrordax · Nazmani tribe",
@@ -9758,7 +9560,6 @@ NS.RegisterNamedMob("nazmani_skyterror", {
     summary = [=[
         Nazmani Skyterrors are pterrordax flying over the Shattered River, Rivermarsh, and Primal Wetlands in Nazmir and Zuldazar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260409,
@@ -9772,7 +9573,7 @@ NS.RegisterNamedMob("nazmani_skyterror", {
 -- === END: nazmani_skyterror ===
 
 -- === ENTRY: 133122 ===
--- generated: 51d8907c3f61
+-- generated: 1c402b06e497
 NS.RegisterNamedMob(133122, {
     name = "Nazmani Warrior",
     subtitle = "Blood troll · Nazmani tribe",
@@ -9788,7 +9589,6 @@ NS.RegisterNamedMob(133122, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Warriors are blood trolls located in Koramar and Tul'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting",
@@ -9812,7 +9612,7 @@ NS.RegisterNamedMob(133122, {
 -- === END: 133122 ===
 
 -- === ENTRY: 131155 ===
--- generated: 480d62a64b27
+-- generated: e6c08858644c
 NS.RegisterNamedMob(131155, {
     name = "Nazwathan Guardian",
     subtitle = "Skeletal troll",
@@ -9826,7 +9626,6 @@ NS.RegisterNamedMob(131155, {
         { "Status", "Killable" },
     },
     summary = [=[Nazwathan Guardians are skeletal trolls located in Nazwatha in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256644,
@@ -9853,7 +9652,7 @@ NS.RegisterNamedMob(131155, {
 -- === END: 131155 ===
 
 -- === ENTRY: 131156 ===
--- generated: 89050633b4b1
+-- generated: 4c95264f8642
 NS.RegisterNamedMob(131156, {
     name = "Nazwathan Hulk",
     subtitle = "Named Creature",
@@ -9865,7 +9664,6 @@ NS.RegisterNamedMob(131156, {
         { "Status", "Killable" },
     },
     summary = [=[Nazwathan Hulks are dire troll zombies located in Nazwatha in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257220,
@@ -9892,7 +9690,7 @@ NS.RegisterNamedMob(131156, {
 -- === END: 131156 ===
 
 -- === ENTRY: 140830 ===
--- generated: 6b51394c45d2
+-- generated: a24760bae9c4
 NS.RegisterNamedMob(140830, {
     name = "Nazmani Skitterer",
     subtitle = "Beetle · Nazmani tribe",
@@ -9907,7 +9705,6 @@ NS.RegisterNamedMob(140830, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Skitterers are beetles located all around the Heart of Darkness in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -9921,7 +9718,7 @@ NS.RegisterNamedMob(140830, {
 -- === END: 140830 ===
 
 -- === ENTRY: 125212 ===
--- generated: c0dcb26cd191
+-- generated: c334f0c911fc
 NS.RegisterNamedMob(125212, {
     name = "Patriarch Jawbreaker",
     subtitle = "Crocolisk",
@@ -9935,7 +9732,6 @@ NS.RegisterNamedMob(125212, {
         { "Status", "Killable" },
     },
     summary = [=[Patriarch Jawbreaker is a crocolisk located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262577,
@@ -9949,7 +9745,7 @@ NS.RegisterNamedMob(125212, {
 -- === END: 125212 ===
 
 -- === ENTRY: 139644 ===
--- generated: 848952924061
+-- generated: 05d15259a749
 NS.RegisterNamedMob(139644, {
     name = "Noxious Maggot",
     subtitle = "Larva",
@@ -9963,7 +9759,6 @@ NS.RegisterNamedMob(139644, {
         { "Status", "Killable" },
     },
     summary = [=[Noxious Maggots are larvae located at the Altar of Rot in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274237,
@@ -9977,7 +9772,7 @@ NS.RegisterNamedMob(139644, {
 -- === END: 139644 ===
 
 -- === ENTRY: 133181 ===
--- generated: dfa39c73c142
+-- generated: 06416ed43900
 NS.RegisterNamedMob(133181, {
     name = "Nazmani Ritualist",
     subtitle = "Blood troll · Nazmani tribe",
@@ -9992,7 +9787,6 @@ NS.RegisterNamedMob(133181, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Ritualists are blood trolls located in Koramar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Bolt",
@@ -10081,7 +9875,7 @@ NS.RegisterNamedMob(133077, {
 -- === END: 133077 ===
 
 -- === ENTRY: 125207 ===
--- generated: d09a2db3f679
+-- generated: 0f53da242276
 NS.RegisterNamedMob(125207, {
     name = "Peering Shrieker",
     subtitle = "Pterrordax",
@@ -10095,7 +9889,6 @@ NS.RegisterNamedMob(125207, {
         { "Status", "Killable" },
     },
     summary = [=[Peering Shriekers are pterrordax found at the Wayward Shoals in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260409,
@@ -10109,7 +9902,7 @@ NS.RegisterNamedMob(125207, {
 -- === END: 125207 ===
 
 -- === ENTRY: 124801 ===
--- generated: 3330af18ebae
+-- generated: bb32684513b3
 NS.RegisterNamedMob(124801, {
     name = "Poz'ga the Butcher Queen",
     subtitle = "Dire troll · Natha'vor tribe",
@@ -10124,7 +9917,6 @@ NS.RegisterNamedMob(124801, {
         { "Status", "Killable" },
     },
     summary = [=[Poz'ga the Butcher Queen is a blood dire troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bellowing Roar",
@@ -10147,7 +9939,7 @@ NS.RegisterNamedMob(124801, {
 -- === END: 124801 ===
 
 -- === ENTRY: 127253 ===
--- generated: b0e7cf6fba39
+-- generated: c78e38e12dc1
 NS.RegisterNamedMob(127253, {
     name = "Reconstructed Terror",
     subtitle = "Named Creature",
@@ -10159,7 +9951,6 @@ NS.RegisterNamedMob(127253, {
         { "Status", "Killable" },
     },
     summary = [=[Reconstructed Terrors are dire troll zombies located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257220,
@@ -10182,7 +9973,7 @@ NS.RegisterNamedMob(127253, {
 -- === END: 127253 ===
 
 -- === ENTRY: 124628 ===
--- generated: 4f0b36ed350d
+-- generated: 02b496d5447e
 NS.RegisterNamedMob(124628, {
     name = "Ren'Zuli",
     subtitle = "Blood troll · Bloodhunter",
@@ -10197,7 +9988,6 @@ NS.RegisterNamedMob(124628, {
         { "Status", "Killable" },
     },
     summary = [=[Ren'Zuli is a blood troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255366,
@@ -10232,7 +10022,7 @@ NS.RegisterNamedMob(124628, {
 -- === END: 124628 ===
 
 -- === ENTRY: 122602 ===
--- generated: 0520966366ab
+-- generated: ddd1358122cb
 NS.RegisterNamedMob(122602, {
     name = "Reincarnated Berserker",
     subtitle = "Named Creature",
@@ -10244,7 +10034,6 @@ NS.RegisterNamedMob(122602, {
         { "Status", "Killable" },
     },
     summary = [=[Reincarnated Berserkers are dire trolls zombies located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263367,
@@ -10310,7 +10099,7 @@ NS.RegisterNamedMob(132342, {
 -- === END: 132342 ===
 
 -- === ENTRY: reanimated_horror ===
--- generated: 5e2222b4bc42
+-- generated: 41e24b8c0007
 NS.RegisterNamedMob("reanimated_horror", {
     name = "Reanimated Horror",
     subtitle = "Named Creature",
@@ -10322,7 +10111,6 @@ NS.RegisterNamedMob("reanimated_horror", {
         { "Status", "Killable" },
     },
     summary = [=[Reanimated Horrors are dire troll zombies and skeletal trolls located in the Blood Coast in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272461,
@@ -10360,7 +10148,7 @@ NS.RegisterNamedMob("reanimated_horror", {
 -- === END: reanimated_horror ===
 
 -- === ENTRY: 134841 ===
--- generated: 79002e7e9f43
+-- generated: 40dcf2e77ca3
 NS.RegisterNamedMob(134841, {
     name = "Reconstructed Horror",
     subtitle = "Skeletal troll",
@@ -10374,7 +10162,6 @@ NS.RegisterNamedMob(134841, {
         { "Status", "Killable" },
     },
     summary = [=[Reconstructed Horrors are skeletal trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257317,
@@ -10392,7 +10179,7 @@ NS.RegisterNamedMob(134841, {
 -- === END: 134841 ===
 
 -- === ENTRY: 124217 ===
--- generated: a59c0a132c8d
+-- generated: b4712e235f8e
 NS.RegisterNamedMob(124217, {
     name = "Raptor Patriarch",
     subtitle = "Ravasaur",
@@ -10406,7 +10193,6 @@ NS.RegisterNamedMob(124217, {
         { "Status", "Killable" },
     },
     summary = [=[Raptor Patriarchs are ravasaurs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260365,
@@ -10420,7 +10206,7 @@ NS.RegisterNamedMob(124217, {
 -- === END: 124217 ===
 
 -- === ENTRY: 124084 ===
--- generated: c10cca708d18
+-- generated: fd5641445ef3
 NS.RegisterNamedMob(124084, {
     name = "Protective Riverbeast",
     subtitle = "Riverbeast",
@@ -10434,7 +10220,6 @@ NS.RegisterNamedMob(124084, {
         { "Status", "Killable" },
     },
     summary = [=[Protective Riverbeasts are riverbeasts located at the Shattered River in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260425,
@@ -10448,7 +10233,7 @@ NS.RegisterNamedMob(124084, {
 -- === END: 124084 ===
 
 -- === ENTRY: 153138 ===
--- generated: 9ca28ac3312c
+-- generated: 9e964318c66f
 NS.RegisterNamedMob(153138, {
     name = "Profane Bloodspeaker",
     subtitle = "Blood troll",
@@ -10464,7 +10249,6 @@ NS.RegisterNamedMob(153138, {
     summary = [=[
         Profane Bloodspeakers are blood trolls who appear briefly at Antul'Mita Plateau in Nazmir. They can be seen using blood magic on dead direhorns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255366,
@@ -10509,7 +10293,7 @@ NS.RegisterNamedMob(130212, {
 -- === END: 130212 ===
 
 -- === ENTRY: 166027 ===
--- generated: 2787a369358c
+-- generated: 129db5e387d6
 NS.RegisterNamedMob(166027, {
     name = "Resurfaced Tyrant",
     subtitle = "Undead devilsaur",
@@ -10524,7 +10308,6 @@ NS.RegisterNamedMob(166027, {
     summary = [=[
         Resurfaced Tyrants are undead devilsaurs located at the Necropolis in Nazmir during Dark Mojo for a Dark Loa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275570,
@@ -10565,7 +10348,7 @@ NS.RegisterNamedMob(171583, {
 -- === END: 171583 ===
 
 -- === ENTRY: 126702 ===
--- generated: 48e367876e45
+-- generated: aca430bcb77e
 NS.RegisterNamedMob(126702, {
     name = "Primal Skyterror",
     subtitle = "Pterrordax",
@@ -10579,7 +10362,6 @@ NS.RegisterNamedMob(126702, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Skyterrors are pterrordax located in the Primal Wetlands and the Shattered River in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260409,
@@ -10604,7 +10386,7 @@ NS.RegisterNamedMob(126702, {
 -- === END: 126702 ===
 
 -- === ENTRY: 126723 ===
--- generated: 5b00753e39b0
+-- generated: f5e496cfa3d5
 NS.RegisterNamedMob(126723, {
     name = "Primal Snapjaw",
     subtitle = "Crocolisk",
@@ -10619,7 +10401,6 @@ NS.RegisterNamedMob(126723, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Snapjaws are crocolisks located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262577,
@@ -10641,7 +10422,7 @@ NS.RegisterNamedMob(126723, {
 -- === END: 126723 ===
 
 -- === ENTRY: 123083 ===
--- generated: 6aea65010029
+-- generated: 8be2c964f12f
 NS.RegisterNamedMob(123083, {
     name = "Razorjaw Chomper",
     subtitle = "Grouper",
@@ -10655,7 +10436,6 @@ NS.RegisterNamedMob(123083, {
         { "Status", "Killable" },
     },
     summary = [=[Razorjaw Chompers are groupers located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126922,
@@ -10669,7 +10449,7 @@ NS.RegisterNamedMob(123083, {
 -- === END: 123083 ===
 
 -- === ENTRY: 131285 ===
--- generated: a85052486dba
+-- generated: dcf849d9d640
 NS.RegisterNamedMob(131285, {
     name = "Reanimated Monstrosity",
     subtitle = "Undead devilsaur",
@@ -10683,7 +10463,6 @@ NS.RegisterNamedMob(131285, {
         { "Status", "Killable" },
     },
     summary = [=[Reanimated Monstrosities are undead devilsaurs located at Torga's Rest in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260344,
@@ -10706,7 +10485,7 @@ NS.RegisterNamedMob(131285, {
 -- === END: 131285 ===
 
 -- === ENTRY: 124226 ===
--- generated: b13b905a3eca
+-- generated: b3a33ea39772
 NS.RegisterNamedMob(124226, {
     name = "Raptor Matriarch",
     subtitle = "Ravasaur",
@@ -10720,7 +10499,6 @@ NS.RegisterNamedMob(124226, {
         { "Status", "Killable" },
     },
     summary = [=[Raptor Matriarchs are ravasaurs located in the Rivermarsh in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260365,
@@ -10734,7 +10512,7 @@ NS.RegisterNamedMob(124226, {
 -- === END: 124226 ===
 
 -- === ENTRY: 127514 ===
--- generated: f1244b99b29f
+-- generated: 3c3b2bcd2d89
 NS.RegisterNamedMob(127514, {
     name = "Protective Charger",
     subtitle = "Direhorn",
@@ -10748,7 +10526,6 @@ NS.RegisterNamedMob(127514, {
         { "Status", "Killable" },
     },
     summary = [=[Protective Chargers are direhorns found at the Far Reach in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274952,
@@ -10789,7 +10566,7 @@ NS.RegisterNamedMob("riverbeast_calf", {
 -- === END: riverbeast_calf ===
 
 -- === ENTRY: 123423 ===
--- generated: b31cb0b73699
+-- generated: 4c3e51b3c158
 NS.RegisterNamedMob(123423, {
     name = "River Shrieker",
     subtitle = "Vampire bat",
@@ -10803,7 +10580,6 @@ NS.RegisterNamedMob(123423, {
         { "Status", "Killable" },
     },
     summary = [=[River Shriekers are vampire bats located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256475,
@@ -10817,7 +10593,7 @@ NS.RegisterNamedMob(123423, {
 -- === END: 123423 ===
 
 -- === ENTRY: 120587 ===
--- generated: b467e1f0e6e7
+-- generated: 31a93b692b48
 NS.RegisterNamedMob(120587, {
     name = "Rivermarsh Raptor",
     subtitle = "Ravasaur",
@@ -10832,7 +10608,6 @@ NS.RegisterNamedMob(120587, {
         { "Status", "Killable" },
     },
     summary = [=[Rivermarsh Raptors are ravasaurs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260365,
@@ -10846,7 +10621,7 @@ NS.RegisterNamedMob(120587, {
 -- === END: 120587 ===
 
 -- === ENTRY: 166029 ===
--- generated: 20979b325df1
+-- generated: 9a9e2319e52c
 NS.RegisterNamedMob(166029, {
     name = "Returned Terror",
     subtitle = "Dire troll",
@@ -10862,7 +10637,6 @@ NS.RegisterNamedMob(166029, {
     summary = [=[
         Returned Terrors are dire troll zombies located at the Necropolis in Nazmir during Dark Mojo for a Dark Loa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257220,
@@ -10885,7 +10659,7 @@ NS.RegisterNamedMob(166029, {
 -- === END: 166029 ===
 
 -- === ENTRY: 129796 ===
--- generated: a8ac30ee0189
+-- generated: 84a8f11957b5
 NS.RegisterNamedMob(129796, {
     name = "Risen Bones (Nazmir)",
     subtitle = "Skeletal troll",
@@ -10900,7 +10674,6 @@ NS.RegisterNamedMob(129796, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Bones is a skeletal trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257438,
@@ -10914,7 +10687,7 @@ NS.RegisterNamedMob(129796, {
 -- === END: 129796 ===
 
 -- === ENTRY: 131596 ===
--- generated: 7ae12837f0b1
+-- generated: 91e71db6be33
 NS.RegisterNamedMob(131596, {
     name = "Root-Hexxer Ib'aka",
     subtitle = "Blood troll · Natha'vor tribe",
@@ -10931,7 +10704,6 @@ NS.RegisterNamedMob(131596, {
     summary = [=[
         Root-Hexxer Ib'aka is a blood troll located in Natha'vor in Nazmir. She is using blood magic on Immature Lasher Pods.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -10964,7 +10736,7 @@ NS.RegisterNamedMob(131596, {
 -- === END: 131596 ===
 
 -- === ENTRY: 126150 ===
--- generated: 13545a6a35d9
+-- generated: b1238c5660fd
 NS.RegisterNamedMob(126150, {
     name = "Resurrected Warrior",
     subtitle = "Skeletal troll",
@@ -10978,7 +10750,6 @@ NS.RegisterNamedMob(126150, {
         { "Status", "Killable" },
     },
     summary = [=[Resurrected Warriors are skeletal trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256644,
@@ -11018,7 +10789,7 @@ NS.RegisterNamedMob(120588, {
 -- === END: 120588 ===
 
 -- === ENTRY: 128930 ===
--- generated: 7c4c526cee7d
+-- generated: f38b3edc245d
 NS.RegisterNamedMob(128930, {
     name = "Rohnkor",
     subtitle = "Crawg",
@@ -11032,7 +10803,6 @@ NS.RegisterNamedMob(128930, {
         { "Status", "Killable" },
     },
     summary = [=[Rohnkor is a crawg located in Zul'Nazman in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263187,
@@ -11069,7 +10839,7 @@ NS.RegisterNamedMob(128930, {
 -- === END: 128930 ===
 
 -- === ENTRY: 127247 ===
--- generated: e8231f54fa51
+-- generated: ec19fe878864
 NS.RegisterNamedMob(127247, {
     name = "Returned Predator",
     subtitle = "Skeletal raptor",
@@ -11083,7 +10853,6 @@ NS.RegisterNamedMob(127247, {
         { "Status", "Killable" },
     },
     summary = [=[Returned Predators are skeletal raptors located at the Burial Mound in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256916,
@@ -11106,7 +10875,7 @@ NS.RegisterNamedMob(127247, {
 -- === END: 127247 ===
 
 -- === ENTRY: 139488 ===
--- generated: d99fc060051a
+-- generated: 04cb910a550b
 NS.RegisterNamedMob(139488, {
     name = "Roaming Saurid",
     subtitle = "Saurid",
@@ -11120,7 +10889,6 @@ NS.RegisterNamedMob(139488, {
         { "Status", "Killable" },
     },
     summary = [=[Roaming Saurid are saurid located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24331,
@@ -11178,7 +10946,7 @@ NS.RegisterNamedMob(130347, {
 -- === END: 130347 ===
 
 -- === ENTRY: 134123 ===
--- generated: 1476ca62a405
+-- generated: 4856b5e821a4
 NS.RegisterNamedMob(134123, {
     name = "Ritual Mask",
     subtitle = "Enchanted tiki",
@@ -11192,7 +10960,6 @@ NS.RegisterNamedMob(134123, {
         { "Status", "Killable" },
     },
     summary = [=[Ritual Masks are enchanted tikis located in Torga's Innards in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263502,
@@ -11206,7 +10973,7 @@ NS.RegisterNamedMob(134123, {
 -- === END: 134123 ===
 
 -- === ENTRY: 139483 ===
--- generated: 47df6d867b8a
+-- generated: a8e891aa9bd5
 NS.RegisterNamedMob(139483, {
     name = "Ridgeback Alpha",
     subtitle = "Gorilla",
@@ -11222,7 +10989,6 @@ NS.RegisterNamedMob(139483, {
     summary = [=[
         The Ridgeback Alpha is a gorilla found at the Antul'Mita Plateau in Nazmir. It has a ghostly appearance that it keeps after it is tamed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270022,
@@ -11268,7 +11034,7 @@ NS.RegisterNamedMob(139484, {
 -- === END: 139484 ===
 
 -- === ENTRY: 139435 ===
--- generated: d718b0ec7f6d
+-- generated: edde21b87765
 NS.RegisterNamedMob(139435, {
     name = "Ridgeback Gorilla",
     subtitle = "Gorilla",
@@ -11282,7 +11048,6 @@ NS.RegisterNamedMob(139435, {
         { "Status", "Killable" },
     },
     summary = [=[Ridgeback Gorillas are gorillas found at the Antul'Mita Plateau in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270022,
@@ -11296,7 +11061,7 @@ NS.RegisterNamedMob(139435, {
 -- === END: 139435 ===
 
 -- === ENTRY: 123731 ===
--- generated: 9e57883db56e
+-- generated: 0b37a7d1c2d9
 NS.RegisterNamedMob(123731, {
     name = "Riverbeast (Nazmir)",
     subtitle = "Riverbeast",
@@ -11310,7 +11075,6 @@ NS.RegisterNamedMob(123731, {
         { "Status", "Killable" },
     },
     summary = [=[Riverbeasts are riverbeasts found at various areas in eastern and southern Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260425,
@@ -11344,7 +11108,7 @@ NS.RegisterNamedMob(139683, {
 -- === END: 139683 ===
 
 -- === ENTRY: 131188 ===
--- generated: 66f0e74746ff
+-- generated: 6f3ee3654705
 NS.RegisterNamedMob(131188, {
     name = "Sandtalon Vulture",
     subtitle = "Vulture",
@@ -11358,7 +11122,6 @@ NS.RegisterNamedMob(131188, {
         { "Status", "Killable" },
     },
     summary = [=[Sandtalon Vultures are vultures located in Nazmir and Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -11379,7 +11142,7 @@ NS.RegisterNamedMob(131188, {
 -- === END: 131188 ===
 
 -- === ENTRY: 123647 ===
--- generated: 21b2c235518c
+-- generated: 0c850018ea9a
 NS.RegisterNamedMob(123647, {
     name = "Saurolisk",
     subtitle = "Saurolisk",
@@ -11394,7 +11157,6 @@ NS.RegisterNamedMob(123647, {
         { "Status", "Killable" },
     },
     summary = [=[Saurolisks are saurolisks located in Nazmir and Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256409,
@@ -11417,7 +11179,7 @@ NS.RegisterNamedMob(123647, {
 -- === END: 123647 ===
 
 -- === ENTRY: 124301 ===
--- generated: b6ee463d26a7
+-- generated: 83db096754a4
 NS.RegisterNamedMob(124301, {
     name = "Saurolisk Matriarch",
     subtitle = "Saurolisk",
@@ -11432,7 +11194,6 @@ NS.RegisterNamedMob(124301, {
         { "Status", "Killable" },
     },
     summary = [=[Saurolisk Matriarch is a saurolisk located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256916,
@@ -11456,7 +11217,7 @@ NS.RegisterNamedMob(124301, {
 -- === END: 124301 ===
 
 -- === ENTRY: 127496 ===
--- generated: 70e8421d2bd6
+-- generated: 19e4ae6badbe
 NS.RegisterNamedMob(127496, {
     name = "Sandy Snapper",
     subtitle = "Crab",
@@ -11472,7 +11233,6 @@ NS.RegisterNamedMob(127496, {
     summary = [=[
         Sandy Snappers are crabs located along the coasts in Nazmir, Vol'dun, and Zuldazar. They also come in a violet variation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79174,
@@ -11518,7 +11278,7 @@ NS.RegisterNamedMob(120572, {
 -- === END: 120572 ===
 
 -- === ENTRY: 135790 ===
--- generated: 8e29e65ff239
+-- generated: 58403f7adab5
 NS.RegisterNamedMob(135790, {
     name = "Roughscale Stalker",
     subtitle = "Ravasaur",
@@ -11532,7 +11292,6 @@ NS.RegisterNamedMob(135790, {
         { "Status", "Killable" },
     },
     summary = [=[Roughscale Stalkers are ravasaurs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263144,
@@ -11546,7 +11305,7 @@ NS.RegisterNamedMob(135790, {
 -- === END: 135790 ===
 
 -- === ENTRY: 171562 ===
--- generated: d052717635d7
+-- generated: d3198cfc8ed9
 NS.RegisterNamedMob(171562, {
     name = "Scourge of the Dreadmire",
     subtitle = "Bone wraith",
@@ -11562,7 +11321,6 @@ NS.RegisterNamedMob(171562, {
     summary = [=[
         Scourge of the Dreadmire is a bone wraith summoned by Zel'han the Summoner during The Problem with Containing a Death Loa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321633,
@@ -11576,7 +11334,7 @@ NS.RegisterNamedMob(171562, {
 -- === END: 171562 ===
 
 -- === ENTRY: 127907 ===
--- generated: 8d8d0f852b9d
+-- generated: 9a0f5aa5fe4a
 NS.RegisterNamedMob(127907, {
     name = "Scattering Grubber",
     subtitle = "Saurid",
@@ -11590,7 +11348,6 @@ NS.RegisterNamedMob(127907, {
         { "Status", "Killable" },
     },
     summary = [=[Scattering Grubbers are saurid located on the Blood Coast and Torga's Rest in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24331,
@@ -11604,7 +11361,7 @@ NS.RegisterNamedMob(127907, {
 -- === END: 127907 ===
 
 -- === ENTRY: 130996 ===
--- generated: d6c5701698d5
+-- generated: a29c394f6a12
 NS.RegisterNamedMob(130996, {
     name = "Sandshell Sea Turtle",
     subtitle = "Sea turtle",
@@ -11618,7 +11375,6 @@ NS.RegisterNamedMob(130996, {
         { "Status", "Killable" },
     },
     summary = [=[Sandshell Sea Turtles are sea turtles located off the coast of Nazmir, Vol'dun and Zuldazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265169,
@@ -11637,7 +11393,7 @@ NS.RegisterNamedMob(130996, {
 -- === END: 130996 ===
 
 -- === ENTRY: 136182 ===
--- generated: 6050e14c60c9
+-- generated: 649ab49383a1
 NS.RegisterNamedMob(136182, {
     name = "Rotspore",
     subtitle = "Spore",
@@ -11651,7 +11407,6 @@ NS.RegisterNamedMob(136182, {
         { "Status", "Killable" },
     },
     summary = [=[Rotspores are spores accompanying Deadrot Shaman at Xal'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274721,
@@ -11687,7 +11442,7 @@ NS.RegisterNamedMob(127870, {
 -- === END: 127870 ===
 
 -- === ENTRY: 139709 ===
--- generated: 41ea68ea033d
+-- generated: ce3d6f3dfe54
 NS.RegisterNamedMob(139709, {
     name = "Rotting Monstrosity",
     subtitle = "Undead devilsaur",
@@ -11701,7 +11456,6 @@ NS.RegisterNamedMob(139709, {
         { "Status", "Killable" },
     },
     summary = [=[Rotting Monstrosities are undead devilsaurs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274293,
@@ -11720,7 +11474,7 @@ NS.RegisterNamedMob(139709, {
 -- === END: 139709 ===
 
 -- === ENTRY: 127873 ===
--- generated: 4b035bff4d2a
+-- generated: d1a611d47a81
 NS.RegisterNamedMob(127873, {
     name = "Scrounger Patriarch",
     subtitle = "Ravasaur",
@@ -11734,7 +11488,6 @@ NS.RegisterNamedMob(127873, {
         { "Status", "Killable" },
     },
     summary = [=[Scrounger Patriarch is a ravasaur located in Blood Coast in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257971,
@@ -11764,7 +11517,7 @@ NS.RegisterNamedMob(127873, {
 -- === END: 127873 ===
 
 -- === ENTRY: 130916 ===
--- generated: 1777b3771ab9
+-- generated: fed685b72c57
 NS.RegisterNamedMob(130916, {
     name = "Savage Fathomjaw",
     subtitle = "Threshadon",
@@ -11780,7 +11533,6 @@ NS.RegisterNamedMob(130916, {
     summary = [=[
         Savage Fathomjaws are threshadons located at Backwater Beach in Zuldazar. They are also found off the shore of Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270595,
@@ -11799,7 +11551,7 @@ NS.RegisterNamedMob(130916, {
 -- === END: 130916 ===
 
 -- === ENTRY: 133358 ===
--- generated: a09a682b5f44
+-- generated: e7c9c692380e
 NS.RegisterNamedMob(133358, {
     name = "Sanguine Disciple",
     subtitle = "Blood troll",
@@ -11814,7 +11566,6 @@ NS.RegisterNamedMob(133358, {
         { "Status", "Killable" },
     },
     summary = [=[Sanguine Disciples are blood trolls located in Koramar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Siphon Blood",
@@ -11903,7 +11654,7 @@ NS.RegisterNamedMob(135791, {
 -- === END: 135791 ===
 
 -- === ENTRY: 124300 ===
--- generated: 2cc6ddc0ed65
+-- generated: 7b5129eb11b7
 NS.RegisterNamedMob(124300, {
     name = "Saurolisk Patriarch",
     subtitle = "Saurolisk",
@@ -11917,7 +11668,6 @@ NS.RegisterNamedMob(124300, {
         { "Status", "Killable" },
     },
     summary = [=[Saurolisk Patriarchs are saurolisks found just west and east of Gloom Hollow in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256409,
@@ -11983,7 +11733,7 @@ NS.RegisterNamedMob(127711, {
 -- === END: 127711 ===
 
 -- === ENTRY: 129901 ===
--- generated: 4e634efe66f9
+-- generated: 774fa0416dcf
 NS.RegisterNamedMob(129901, {
     name = "Sethrak Warbringer",
     subtitle = "Sethrak · Faithless",
@@ -12001,7 +11751,6 @@ NS.RegisterNamedMob(129901, {
     summary = [=[
         Sethrak Warbringers are sethrak located at the Sethrak Front in Nazmir as well as at the Abandoned Burrows, the Blistering Wastes, and the dunes near the southwestern mountains in Vol'dun. They are normally mounted on krolusks but dismount when attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -12046,7 +11795,7 @@ NS.RegisterNamedMob(129901, {
 -- === END: 129901 ===
 
 -- === ENTRY: 137355 ===
--- generated: bddac72d2881
+-- generated: bf5426ca7019
 NS.RegisterNamedMob(137355, {
     name = "Shadowburst Skeleton",
     subtitle = "Skeletal troll",
@@ -12062,7 +11811,6 @@ NS.RegisterNamedMob(137355, {
     summary = [=[
         Shadowburst Skeletons are skeletal trolls summoned by Bloodfire Necromancers and Bloodhunter Cursecarver in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269833,
@@ -12076,7 +11824,7 @@ NS.RegisterNamedMob(137355, {
 -- === END: 137355 ===
 
 -- === ENTRY: 128616 ===
--- generated: c29556fe6b4c
+-- generated: 8fc49404a2d9
 NS.RegisterNamedMob(128616, {
     name = "Shore Saurid Matriarch",
     subtitle = "Saurid",
@@ -12090,7 +11838,6 @@ NS.RegisterNamedMob(128616, {
         { "Status", "Killable" },
     },
     summary = [=[Shore Saurid Matriarchs are saurid located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118139,
@@ -12113,7 +11860,7 @@ NS.RegisterNamedMob(128616, {
 -- === END: 128616 ===
 
 -- === ENTRY: 138817 ===
--- generated: e3c5d6d8bdc1
+-- generated: b7593c1f2ae9
 NS.RegisterNamedMob(138817, {
     name = "The Shredder",
     subtitle = "Skeletal troll",
@@ -12127,7 +11874,6 @@ NS.RegisterNamedMob(138817, {
         { "Status", "Killable" },
     },
     summary = [=[The Shredder is a skeletal troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259781,
@@ -12141,7 +11887,7 @@ NS.RegisterNamedMob(138817, {
 -- === END: 138817 ===
 
 -- === ENTRY: 127294 ===
--- generated: 6b72d9cf3ee4
+-- generated: f72f62a2a5ed
 NS.RegisterNamedMob(127294, {
     name = "Sickly Saurid",
     subtitle = "Saurid",
@@ -12156,7 +11902,6 @@ NS.RegisterNamedMob(127294, {
         { "Status", "Killable" },
     },
     summary = [=[Sickly Saurid are saurid located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256916,
@@ -12184,7 +11929,7 @@ NS.RegisterNamedMob(127294, {
 -- === END: 127294 ===
 
 -- === ENTRY: 137339 ===
--- generated: 44f9320a492d
+-- generated: f74fb54acc49
 NS.RegisterNamedMob(137339, {
     name = "Sethrak Ravager",
     subtitle = "Sethrak · Faithless",
@@ -12202,7 +11947,6 @@ NS.RegisterNamedMob(137339, {
     summary = [=[
         Sethrak Ravagers are sethrak located at the Sethrak Front in Nazmir as well as at the Abandoned Burrows, the Blistering Wastes, and the dunes near the southwestern mountains in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255754,
@@ -12299,7 +12043,7 @@ NS.RegisterNamedMob(137339, {
 -- === END: 137339 ===
 
 -- === ENTRY: 125206 ===
--- generated: c4ccaf2f718a
+-- generated: ea0df30bdbe2
 NS.RegisterNamedMob(125206, {
     name = "Sharptooth Scavenger",
     subtitle = "Ravasaur",
@@ -12313,7 +12057,6 @@ NS.RegisterNamedMob(125206, {
         { "Status", "Killable" },
     },
     summary = [=[Sharptooth Scavengers are ravasaurs located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260365,
@@ -12327,7 +12070,7 @@ NS.RegisterNamedMob(125206, {
 -- === END: 125206 ===
 
 -- === ENTRY: 124475 ===
--- generated: e46c9ec5e839
+-- generated: b52d529060e5
 NS.RegisterNamedMob(124475, {
     name = "Shambling Ambusher",
     subtitle = "Wicker brute",
@@ -12343,7 +12086,6 @@ NS.RegisterNamedMob(124475, {
     summary = [=[
         Shambling Ambusher is a wicker brute located in the Burial Mound in Nazmir. It is next to an Abandoned Treasure chest and is initially inactive. After looting the chest, it activates and becomes hostile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257679,
@@ -12367,7 +12109,7 @@ NS.RegisterNamedMob(124475, {
 -- === END: 124475 ===
 
 -- === ENTRY: 126616 ===
--- generated: cb9f658bfd15
+-- generated: 0df28d6390b1
 NS.RegisterNamedMob(126616, {
     name = "The Matron Shaazula",
     subtitle = "Zandalari troll",
@@ -12382,7 +12124,6 @@ NS.RegisterNamedMob(126616, {
         { "Status", "Killable" },
     },
     summary = [=[The Matron Shaazula is a Zandalari troll located in Nazmir. She is a bad parent.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -12412,7 +12153,7 @@ NS.RegisterNamedMob(126616, {
 -- === END: 126616 ===
 
 -- === ENTRY: 127491 ===
--- generated: bf9d77ef32aa
+-- generated: 23d620e34820
 NS.RegisterNamedMob(127491, {
     name = "Sethrak Scout",
     subtitle = "Sethrak · Faithless",
@@ -12427,7 +12168,6 @@ NS.RegisterNamedMob(127491, {
         { "Status", "Killable" },
     },
     summary = [=[Sethrak Scouts are sethrak located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade Flurry",
@@ -12467,7 +12207,7 @@ NS.RegisterNamedMob(127491, {
 -- === END: 127491 ===
 
 -- === ENTRY: 137656 ===
--- generated: 5ae674176bd8
+-- generated: c59d297dbb4a
 NS.RegisterNamedMob(137656, {
     name = "Overlord Shugvoth",
     subtitle = "C'Thrax",
@@ -12483,7 +12223,6 @@ NS.RegisterNamedMob(137656, {
     summary = [=[
         Overlord Shugvoth is C'Thrax patrolling the Primal Wetlands, Antul'Mita Plateau, and the Plains of Tojek in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277585,
@@ -12506,7 +12245,7 @@ NS.RegisterNamedMob(137656, {
 -- === END: 137656 ===
 
 -- === ENTRY: 128658 ===
--- generated: 4d6354a127c6
+-- generated: a0b595fbe9f5
 NS.RegisterNamedMob(128658, {
     name = "Seaspray Pterrordax",
     subtitle = "Pterrordax",
@@ -12520,7 +12259,6 @@ NS.RegisterNamedMob(128658, {
         { "Status", "Killable" },
     },
     summary = [=[Seaspray Pterrordax are pterrordax located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screeching Howl",
@@ -12537,7 +12275,7 @@ NS.RegisterNamedMob(128658, {
 -- === END: 128658 ===
 
 -- === ENTRY: 132178 ===
--- generated: ec0acfdfa2fa
+-- generated: 1457aaab53a8
 NS.RegisterNamedMob(132178, {
     name = "Searing Totem (Nazmir)",
     subtitle = "Totem",
@@ -12550,7 +12288,6 @@ NS.RegisterNamedMob(132178, {
         { "Status", "Killable" },
     },
     summary = [=[Searing Totem is a totem summoned by Totem Maker Jash'ga in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sear",
@@ -12563,7 +12300,7 @@ NS.RegisterNamedMob(132178, {
 -- === END: 132178 ===
 
 -- === ENTRY: 123775 ===
--- generated: a696fcdfdd12
+-- generated: c32653ac691c
 NS.RegisterNamedMob(123775, {
     name = "Sethrak Warden",
     subtitle = "Sethrak · Faithless",
@@ -12581,7 +12318,6 @@ NS.RegisterNamedMob(123775, {
     summary = [=[
         Sethrak Wardens are sethrak located at the Sethrak Front in Nazmir as well as at the Abandoned Burrows, the Blistering Wastes, and the dunes near the southwestern mountains in Vol'dun where they force Vulpera Slaves to mine Azerite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261612,
@@ -12629,7 +12365,7 @@ NS.RegisterNamedMob(123775, {
 -- === END: 123775 ===
 
 -- === ENTRY: 128647 ===
--- generated: a3e3ed590d46
+-- generated: 29ed90bf5c84
 NS.RegisterNamedMob(128647, {
     name = "Seaspray Hatchling",
     subtitle = "Pterrordax",
@@ -12643,7 +12379,6 @@ NS.RegisterNamedMob(128647, {
         { "Status", "Killable" },
     },
     summary = [=[Seaspray Hatchlings are pterrordax located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call Mommy",
@@ -12660,7 +12395,7 @@ NS.RegisterNamedMob(128647, {
 -- === END: 128647 ===
 
 -- === ENTRY: 148182 ===
--- generated: 307a312915af
+-- generated: 897b7c26589a
 NS.RegisterNamedMob(148182, {
     name = "Shimmering Remnant",
     subtitle = "Arcane elemental",
@@ -12676,7 +12411,6 @@ NS.RegisterNamedMob(148182, {
     summary = [=[
         Shimmering Remnants are arcane elementals located in the Blood Coast in Nazmir during Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181442,
@@ -12723,7 +12457,7 @@ NS.RegisterNamedMob(128585, {
 -- === END: 128585 ===
 
 -- === ENTRY: 123455 ===
--- generated: fc65492ffca4
+-- generated: 31cf0fe1e885
 NS.RegisterNamedMob(123455, {
     name = "Spiny Kelp Clicker",
     subtitle = "Deepsea crab · Vilescale",
@@ -12738,7 +12472,6 @@ NS.RegisterNamedMob(123455, {
         { "Status", "Killable" },
     },
     summary = [=[Spiny Kelp Clickers are deepsea crabs accompanying Vilescale Sorceresses in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259462,
@@ -12772,7 +12505,7 @@ NS.RegisterNamedMob(127609, {
 -- === END: 127609 ===
 
 -- === ENTRY: 123550 ===
--- generated: 8a38d05c7198
+-- generated: 7385e55e43da
 NS.RegisterNamedMob(123550, {
     name = "Lord Slithin",
     subtitle = "Naga lord · Vilescale",
@@ -12787,7 +12520,6 @@ NS.RegisterNamedMob(123550, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Slithin is a naga lord located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shell Slash",
@@ -12821,7 +12553,7 @@ NS.RegisterNamedMob(123550, {
 -- === END: 123550 ===
 
 -- === ENTRY: siege_monstrosity ===
--- generated: 0ef983c0508c
+-- generated: 3a0928a59e12
 NS.RegisterNamedMob("siege_monstrosity", {
     name = "Siege Monstrosity",
     subtitle = "Undead devilsaur",
@@ -12835,7 +12567,6 @@ NS.RegisterNamedMob("siege_monstrosity", {
         { "Status", "Killable" },
     },
     summary = [=[Siege Monstrosities are undead devilsaurs located in Nazmir and Zuldazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260349,
@@ -12853,7 +12584,7 @@ NS.RegisterNamedMob("siege_monstrosity", {
 -- === END: siege_monstrosity ===
 
 -- === ENTRY: 133858 ===
--- generated: 39c05a99151b
+-- generated: a4b68efdd3d6
 NS.RegisterNamedMob(133858, {
     name = "South Sea Stinger",
     subtitle = "Helsquid",
@@ -12867,7 +12598,6 @@ NS.RegisterNamedMob(133858, {
         { "Status", "Killable" },
     },
     summary = [=[South Sea Stingers are helsquids located off the coast of Nazmir, Vol'dun and Zuldazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270005,
@@ -12881,7 +12611,7 @@ NS.RegisterNamedMob(133858, {
 -- === END: 133858 ===
 
 -- === ENTRY: 127820 ===
--- generated: 4c92ab37e298
+-- generated: 93ff8ee6e5ef
 NS.RegisterNamedMob(127820, {
     name = "Scout Skrasniss",
     subtitle = "Sethrak · Faithless",
@@ -12896,7 +12626,6 @@ NS.RegisterNamedMob(127820, {
         { "Status", "Killable" },
     },
     summary = [=[Scout Skrasniss is a sethrak vignette located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -12948,7 +12677,7 @@ NS.RegisterNamedMob(127820, {
 -- === END: 127820 ===
 
 -- === ENTRY: 139534 ===
--- generated: 8786086e0e10
+-- generated: 63ef9b005743
 NS.RegisterNamedMob(139534, {
     name = "Skyterror Broodmother",
     subtitle = "Pterrordax",
@@ -12962,7 +12691,6 @@ NS.RegisterNamedMob(139534, {
         { "Status", "Killable" },
     },
     summary = [=[Skyterror Broodmothers are pterrordax located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260409,
@@ -12976,7 +12704,7 @@ NS.RegisterNamedMob(139534, {
 -- === END: 139534 ===
 
 -- === ENTRY: 126132 ===
--- generated: 5f18202da1b1
+-- generated: 4b6a750a31ee
 NS.RegisterNamedMob(126132, {
     name = "Sickly Scavenger",
     subtitle = "Saurid",
@@ -12990,7 +12718,6 @@ NS.RegisterNamedMob(126132, {
         { "Status", "Killable" },
     },
     summary = [=[Sickly Scavengers are saurid located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256916,
@@ -13033,7 +12760,7 @@ NS.RegisterNamedMob(125992, {
 -- === END: 125992 ===
 
 -- === ENTRY: 128290 ===
--- generated: 67671ce5608d
+-- generated: 68286cc422ab
 NS.RegisterNamedMob(128290, {
     name = "Spawn of Hir'eek",
     subtitle = "Bat",
@@ -13048,7 +12775,6 @@ NS.RegisterNamedMob(128290, {
         { "Status", "Killable / Alive" },
     },
     summary = [=[The Spawn of Hir'eek are bats located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197013,
@@ -13062,7 +12788,7 @@ NS.RegisterNamedMob(128290, {
 -- === END: 128290 ===
 
 -- === ENTRY: 134812 ===
--- generated: 689dfd72e800
+-- generated: 565d545c5045
 NS.RegisterNamedMob(134812, {
     name = "Soiled Bograider",
     subtitle = "Blood troll",
@@ -13076,7 +12802,6 @@ NS.RegisterNamedMob(134812, {
         { "Status", "Killable" },
     },
     summary = [=[Soiled Bograiders are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254901,
@@ -13125,7 +12850,7 @@ NS.RegisterNamedMob(130214, {
 -- === END: 130214 ===
 
 -- === ENTRY: 126316 ===
--- generated: dd93ed06ecb4
+-- generated: a83857004ee2
 NS.RegisterNamedMob(126316, {
     name = "Fangcaller Sithis",
     subtitle = "Sethrak",
@@ -13139,7 +12864,6 @@ NS.RegisterNamedMob(126316, {
         { "Status", "Killable" },
     },
     summary = [=[Fangcaller Sithis is a sethrak located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256111,
@@ -13174,7 +12898,7 @@ NS.RegisterNamedMob(126316, {
 -- === END: 126316 ===
 
 -- === ENTRY: 127278 ===
--- generated: 35cf5089f16c
+-- generated: 35895394ce6a
 NS.RegisterNamedMob(127278, {
     name = "Skittering Feeder",
     subtitle = "Saurid",
@@ -13189,7 +12913,6 @@ NS.RegisterNamedMob(127278, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Feeders are saurid located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -13203,7 +12926,7 @@ NS.RegisterNamedMob(127278, {
 -- === END: 127278 ===
 
 -- === ENTRY: 127267 ===
--- generated: 1f6ae67ed74a
+-- generated: 84477ec7d4a4
 NS.RegisterNamedMob(127267, {
     name = "Sickly Snapjaw",
     subtitle = "Crocolisk",
@@ -13218,7 +12941,6 @@ NS.RegisterNamedMob(127267, {
         { "Status", "Killable" },
     },
     summary = [=[Sickly Snapjaws are crocolisks located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262577,
@@ -13253,7 +12975,7 @@ NS.RegisterNamedMob(128343, {
 -- === END: 128343 ===
 
 -- === ENTRY: 143316 ===
--- generated: 8dd9dc750d3a
+-- generated: ac7f88267bab
 NS.RegisterNamedMob(143316, {
     name = "Skullcap",
     subtitle = "Fungarian",
@@ -13267,7 +12989,6 @@ NS.RegisterNamedMob(143316, {
         { "Status", "Killable" },
     },
     summary = [=[Skullcap is a fungarian located in Xal'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269880,
@@ -13321,7 +13042,7 @@ NS.RegisterNamedMob(143316, {
 -- === END: 143316 ===
 
 -- === ENTRY: 143311 ===
--- generated: d79e5ad0a512
+-- generated: faac74c24590
 NS.RegisterNamedMob(143311, {
     name = "Toadcruel",
     subtitle = "Fungarian",
@@ -13335,7 +13056,6 @@ NS.RegisterNamedMob(143311, {
         { "Status", "Killable" },
     },
     summary = [=[Toadcruel is a fungarian located in a cave in the Upper Frogmarsh in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269880,
@@ -13384,7 +13104,7 @@ NS.RegisterNamedMob(143311, {
 -- === END: 143311 ===
 
 -- === ENTRY: 128974 ===
--- generated: be7b923e06e4
+-- generated: c84765a49ef0
 NS.RegisterNamedMob(128974, {
     name = "Queen Tzxi'kik",
     subtitle = "Wasp",
@@ -13398,7 +13118,6 @@ NS.RegisterNamedMob(128974, {
         { "Status", "Killable" },
     },
     summary = [=[Queen Tzxi'kik is a wasp located in Zul'Nazman in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260635,
@@ -13433,7 +13152,7 @@ NS.RegisterNamedMob(128974, {
 -- === END: 128974 ===
 
 -- === ENTRY: 135054 ===
--- generated: e10df0765b48
+-- generated: f227fc437c06
 NS.RegisterNamedMob(135054, {
     name = "Unhinged Craven",
     subtitle = "Dire troll",
@@ -13449,7 +13168,6 @@ NS.RegisterNamedMob(135054, {
     summary = [=[
         Unhinged Cravens are Zandalari dire trolls located in Nazmir. They are being corrupted by Corrupted Vessels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265772,
@@ -13474,7 +13192,7 @@ NS.RegisterNamedMob(135054, {
 -- === END: 135054 ===
 
 -- === ENTRY: 128609 ===
--- generated: d4f546cda6de
+-- generated: 4e0ec9bf87a2
 NS.RegisterNamedMob(128609, {
     name = "Tentacle of Shul-Nagruth",
     subtitle = "Tentacle",
@@ -13490,7 +13208,6 @@ NS.RegisterNamedMob(128609, {
     summary = [=[
         Tentacles of Shul-Nagruth are tentacles that spawn during the fight with the Maw of Shul-Nagruth in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271487,
@@ -13504,7 +13221,7 @@ NS.RegisterNamedMob(128609, {
 -- === END: 128609 ===
 
 -- === ENTRY: 128071 ===
--- generated: edd1d9601ab1
+-- generated: d3136d72e201
 NS.RegisterNamedMob(128071, {
     name = "Tamed Warspawn",
     subtitle = "Bat",
@@ -13518,7 +13235,6 @@ NS.RegisterNamedMob(128071, {
         { "Status", "Killable" },
     },
     summary = [=[Tamed Warspawn are bats located in Zalamar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Leeching Bite",
@@ -13542,7 +13258,7 @@ NS.RegisterNamedMob(128071, {
 -- === END: 128071 ===
 
 -- === ENTRY: 136381 ===
--- generated: a175ef0cc2fc
+-- generated: acecff12530f
 NS.RegisterNamedMob(136381, {
     name = "Tojek",
     subtitle = "Direhorn",
@@ -13556,7 +13272,6 @@ NS.RegisterNamedMob(136381, {
         { "Status", "Killable" },
     },
     summary = [=[Tojek is an elite direhorn wandering the Plains of Tojek in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260320,
@@ -13619,7 +13334,7 @@ NS.RegisterNamedMob(135032, {
 -- === END: 135032 ===
 
 -- === ENTRY: blademaster_telaamon ===
--- generated: fb6901a2f7f4
+-- generated: 36318cc8d341
 NS.RegisterNamedMob("blademaster_telaamon", {
     name = "Blademaster Telaamon",
     subtitle = "Lightforged draenei · Army of the Light",
@@ -13636,7 +13351,6 @@ NS.RegisterNamedMob("blademaster_telaamon", {
     summary = [=[
         Blademaster Telaamon is a Lightforged draenei member of the Army of the Light who participated in the Argus Campaign and the Fourth War.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242358,
@@ -13754,7 +13468,7 @@ NS.RegisterNamedMob(126133, {
 -- === END: 126133 ===
 
 -- === ENTRY: 123442 ===
--- generated: b44c58008111
+-- generated: 13fa70c2b323
 NS.RegisterNamedMob(123442, {
     name = "Unliving Battlebeast",
     subtitle = "Undead devilsaur",
@@ -13768,7 +13482,6 @@ NS.RegisterNamedMob(123442, {
         { "Status", "Killable" },
     },
     summary = [=[Unliving Battlebeast is Ren'Zuli's undead devilsaur mount located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263144,
@@ -13789,7 +13502,7 @@ NS.RegisterNamedMob(123442, {
 -- === END: 123442 ===
 
 -- === ENTRY: 130720 ===
--- generated: 2fbd5f4f26f0
+-- generated: 84eb60924106
 NS.RegisterNamedMob(130720, {
     name = "Tar Ooze",
     subtitle = "Ooze",
@@ -13803,7 +13516,6 @@ NS.RegisterNamedMob(130720, {
         { "Status", "Killable" },
     },
     summary = [=[Tar Oozes are oozelings located in Shoaljai Tar Pits in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272364,
@@ -13821,7 +13533,7 @@ NS.RegisterNamedMob(130720, {
 -- === END: 130720 ===
 
 -- === ENTRY: 147594 ===
--- generated: f27f0f1aea0f
+-- generated: e65ad9d7b17f
 NS.RegisterNamedMob(147594, {
     name = "Telaamon's Mirror Image",
     subtitle = "Projection",
@@ -13838,7 +13550,6 @@ NS.RegisterNamedMob(147594, {
     summary = [=[
         Telaamon's Mirror Images are two mirror projections of Blademaster Telaamon fightng Witch Doctor Kejabu and Jo'chunga in Zalamar in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242358,
@@ -13863,7 +13574,7 @@ NS.RegisterNamedMob(147594, {
 -- === END: 147594 ===
 
 -- === ENTRY: 126460 ===
--- generated: fbbbf19dd30f
+-- generated: 1899103f4b70
 NS.RegisterNamedMob(126460, {
     name = "Tainted Guardian",
     subtitle = "Zandalari golem · Nazmani",
@@ -13880,7 +13591,6 @@ NS.RegisterNamedMob(126460, {
     summary = [=[
         Tainted Guardian is a Zandalari golem located in Nazmir. It is being activated by Sethrak Skycallers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263027,
@@ -13913,7 +13623,7 @@ NS.RegisterNamedMob(126460, {
 -- === END: 126460 ===
 
 -- === ENTRY: 132701 ===
--- generated: 4ace64c154b6
+-- generated: 299a6e2a193e
 NS.RegisterNamedMob(132701, {
     name = "T'zane",
     subtitle = "Wicker brute",
@@ -13927,7 +13637,6 @@ NS.RegisterNamedMob(132701, {
         { "Status", "Killable" },
     },
     summary = [=[T'zane is a wicker brute world boss located in the Dreadmire in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261600,
@@ -13993,7 +13702,7 @@ NS.RegisterNamedMob(132701, {
 -- === END: 132701 ===
 
 -- === ENTRY: 133357 ===
--- generated: 3ae65e073db5
+-- generated: 540a8b86dfdd
 NS.RegisterNamedMob(133357, {
     name = "Tamed Bloodswarmer",
     subtitle = "Dreadtick",
@@ -14007,7 +13716,6 @@ NS.RegisterNamedMob(133357, {
         { "Status", "Killable" },
     },
     summary = [=[Tamed Bloodswarmers are dreadticks summoned by Sanguine Disciples in Koramar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262589,
@@ -14046,7 +13754,7 @@ NS.RegisterNamedMob(127607, {
 -- === END: 127607 ===
 
 -- === ENTRY: 148347 ===
--- generated: 72b89091924b
+-- generated: 24bfddb32eb6
 NS.RegisterNamedMob(148347, {
     name = "Sub-Saboteur",
     subtitle = "Named Creature",
@@ -14058,7 +13766,6 @@ NS.RegisterNamedMob(148347, {
         { "Status", "Killable" },
     },
     summary = [=[Sub-Saboteurs are goblins, orcs, and jungle trolls located in Nazmir during the Faction Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197751,
@@ -14076,7 +13783,7 @@ NS.RegisterNamedMob(148347, {
 -- === END: 148347 ===
 
 -- === ENTRY: 122666 ===
--- generated: f6d9434283ef
+-- generated: 8731635b2acc
 NS.RegisterNamedMob(122666, {
     name = "Hex Priestess Tizeja",
     subtitle = "Zandalari troll",
@@ -14092,7 +13799,6 @@ NS.RegisterNamedMob(122666, {
     summary = [=[
         Hex Priestess Tizeja is a Zandalari troll ghost located in Nazmir. She is surrounded by her disciples and acolytes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251321,
@@ -14171,7 +13877,7 @@ NS.RegisterNamedMob(125222, {
 -- === END: 125222 ===
 
 -- === ENTRY: 126888 ===
--- generated: 86799de7c0cc
+-- generated: 771e6c43362d
 NS.RegisterNamedMob(126888, {
     name = "Blood Witch Vashera",
     subtitle = "Blood troll",
@@ -14187,7 +13893,6 @@ NS.RegisterNamedMob(126888, {
     summary = [=[
         Blood Witch Vashera is a blood troll located in Zalamar in Nazmir. She is in a house on the east side of the village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -14232,7 +13937,7 @@ NS.RegisterNamedMob(126888, {
 -- === END: 126888 ===
 
 -- === ENTRY: 127099 ===
--- generated: ed9629e9ac46
+-- generated: ee1a19b9e0e3
 NS.RegisterNamedMob(127099, {
     name = "Urok (devilsaur)",
     subtitle = "Undead devilsaur",
@@ -14247,7 +13952,6 @@ NS.RegisterNamedMob(127099, {
         { "Status", "Killable" },
     },
     summary = [=[Urok is an undead devilsaur located in Urok's Lair of Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262503,
@@ -14273,7 +13977,7 @@ NS.RegisterNamedMob(127099, {
 -- === END: 127099 ===
 
 -- === ENTRY: 133173 ===
--- generated: 256ceb11371e
+-- generated: a47bd9894ca9
 NS.RegisterNamedMob(133173, {
     name = "Vicious War Crawg",
     subtitle = "Crawg",
@@ -14290,7 +13994,6 @@ NS.RegisterNamedMob(133173, {
     summary = [=[
         Vicious War Crawgs are crawgs located in Nazmir. Some of them aid Amaka the Crawg Ma'da in her battle. Another are found dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256715,
@@ -14315,7 +14018,7 @@ NS.RegisterNamedMob(133173, {
 -- === END: 133173 ===
 
 -- === ENTRY: 125393 ===
--- generated: ee8091ee0f3f
+-- generated: b2796710ae57
 NS.RegisterNamedMob(125393, {
     name = "Vilescale Guardian",
     subtitle = "Naga · Vilescale",
@@ -14331,7 +14034,6 @@ NS.RegisterNamedMob(125393, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Guardians are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -14379,7 +14081,7 @@ NS.RegisterNamedMob(125393, {
 -- === END: 125393 ===
 
 -- === ENTRY: 123450 ===
--- generated: 5e5e05cf68c2
+-- generated: 7ddd276465e5
 NS.RegisterNamedMob(123450, {
     name = "Vilescale Fathom-Hunter",
     subtitle = "Naga · Vilescale",
@@ -14394,7 +14096,6 @@ NS.RegisterNamedMob(123450, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Fathom-Hunters are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -14506,7 +14207,7 @@ NS.RegisterNamedMob(126933, {
 -- === END: 126933 ===
 
 -- === ENTRY: 128965 ===
--- generated: 86309c311132
+-- generated: eb90417542e1
 NS.RegisterNamedMob(128965, {
     name = "Uroku the Bound",
     subtitle = "Troll spectre",
@@ -14522,7 +14223,6 @@ NS.RegisterNamedMob(128965, {
     summary = [=[
         Uroku the Bound is a troll spectre located in Nazmir in the ruins to the north east of the Terrace of Sorrows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257916,
@@ -14591,7 +14291,7 @@ NS.RegisterNamedMob(129086, {
 -- === END: 129086 ===
 
 -- === ENTRY: 125363 ===
--- generated: cecf277e8a4f
+-- generated: d9d1ed03de64
 NS.RegisterNamedMob(125363, {
     name = "Vilescale Mana Drinker",
     subtitle = "Naga · Vilescale",
@@ -14606,7 +14306,6 @@ NS.RegisterNamedMob(125363, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Mana Drinkers are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38033,
@@ -14645,7 +14344,7 @@ NS.RegisterNamedMob(125363, {
 -- === END: 125363 ===
 
 -- === ENTRY: vicious_diemetradon ===
--- generated: c00bc8f364da
+-- generated: 178d2fa7865c
 NS.RegisterNamedMob("vicious_diemetradon", {
     name = "Vicious Diemetradon",
     subtitle = "Diemetradon",
@@ -14659,7 +14358,6 @@ NS.RegisterNamedMob("vicious_diemetradon", {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Diemetradons are diemetradons located in Zuldazar and Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -14682,7 +14380,7 @@ NS.RegisterNamedMob("vicious_diemetradon", {
 -- === END: vicious_diemetradon ===
 
 -- === ENTRY: 134852 ===
--- generated: 6dc4cd4bf7c7
+-- generated: 9b298d770a1f
 NS.RegisterNamedMob(134852, {
     name = "Vilebone Ravager",
     subtitle = "Undead devilsaur",
@@ -14698,7 +14396,6 @@ NS.RegisterNamedMob(134852, {
     summary = [=[
         Vilebone Ravagers are undead devilsaurs located in Nazmir while the world quest Agent of Death is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275570,
@@ -14725,7 +14422,7 @@ NS.RegisterNamedMob(134852, {
 -- === END: 134852 ===
 
 -- === ENTRY: 125392 ===
--- generated: 1ff3bd10011e
+-- generated: 187e7ec78893
 NS.RegisterNamedMob(125392, {
     name = "Vilescale Mana Taster",
     subtitle = "Naga · Vilescale",
@@ -14740,7 +14437,6 @@ NS.RegisterNamedMob(125392, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Mana Tasters are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32011,
@@ -14783,7 +14479,7 @@ NS.RegisterNamedMob(125392, {
 -- === END: 125392 ===
 
 -- === ENTRY: 126926 ===
--- generated: 584ab0569e1a
+-- generated: 6f7a52d2488f
 NS.RegisterNamedMob(126926, {
     name = "Venomjaw",
     subtitle = "Crocolisk",
@@ -14798,7 +14494,6 @@ NS.RegisterNamedMob(126926, {
         { "Status", "Killable" },
     },
     summary = [=[Venomjaw is a crocolisk located in the Burial Mound in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271866,
@@ -14832,7 +14527,7 @@ NS.RegisterNamedMob(126926, {
 -- === END: 126926 ===
 
 -- === ENTRY: 123771 ===
--- generated: bfeaab60d471
+-- generated: f77717d4ba78
 NS.RegisterNamedMob(123771, {
     name = "Vilescale Harpooner",
     subtitle = "Ballista · Vilescale",
@@ -14847,7 +14542,6 @@ NS.RegisterNamedMob(123771, {
         { "Status", "Destroyable" },
     },
     summary = [=[Vilescale Harpooners are ballistae located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246286,
@@ -14861,7 +14555,7 @@ NS.RegisterNamedMob(123771, {
 -- === END: 123771 ===
 
 -- === ENTRY: 125241 ===
--- generated: f1e5658b9cce
+-- generated: f1f77d6f4711
 NS.RegisterNamedMob(125241, {
     name = "Vilescale Goliath",
     subtitle = "Naga brute · Vilescale",
@@ -14876,7 +14570,6 @@ NS.RegisterNamedMob(125241, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Goliaths are naga brutes located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259318,
@@ -14897,7 +14590,7 @@ NS.RegisterNamedMob(125241, {
 -- === END: 125241 ===
 
 -- === ENTRY: 123461 ===
--- generated: 59f4ba7a1623
+-- generated: cbb9eb6d14a1
 NS.RegisterNamedMob(123461, {
     name = "Vilescale Behemoth",
     subtitle = "Naga brute · Vilescale",
@@ -14913,7 +14606,6 @@ NS.RegisterNamedMob(123461, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Behemoths are naga brutes located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259318,
@@ -14938,7 +14630,7 @@ NS.RegisterNamedMob(123461, {
 -- === END: 123461 ===
 
 -- === ENTRY: 125240 ===
--- generated: ba7cf5323868
+-- generated: 3924dc19d93f
 NS.RegisterNamedMob(125240, {
     name = "Vilescale Hydromancer",
     subtitle = "Naga · Vilescale",
@@ -14953,7 +14645,6 @@ NS.RegisterNamedMob(125240, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Hydromancers are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259329,
@@ -15009,7 +14700,7 @@ NS.RegisterNamedMob(125240, {
 -- === END: 125240 ===
 
 -- === ENTRY: 134002 ===
--- generated: 785eb15d483b
+-- generated: e7d15b46b8c1
 NS.RegisterNamedMob(134002, {
     name = "Underlord Xerxiz",
     subtitle = "C'Thrax",
@@ -15023,7 +14714,6 @@ NS.RegisterNamedMob(134002, {
         { "Status", "Killable" },
     },
     summary = [=[Underlord Xerxiz is a C'Thrax located in Zul'Nazman in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271700,
@@ -15050,7 +14740,7 @@ NS.RegisterNamedMob(134002, {
 -- === END: 134002 ===
 
 -- === ENTRY: 127935 ===
--- generated: 5be6f0c930f0
+-- generated: 3be72b0678d0
 NS.RegisterNamedMob(127935, {
     name = "Summoner Yarz",
     subtitle = "Blood troll",
@@ -15064,7 +14754,6 @@ NS.RegisterNamedMob(127935, {
         { "Status", "Killable" },
     },
     summary = [=[Summoner Yarz is a blood troll located at Torga's Rest in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -15097,7 +14786,7 @@ NS.RegisterNamedMob(127935, {
 -- === END: 127935 ===
 
 -- === ENTRY: 126846 ===
--- generated: f5cf57f650e5
+-- generated: 9d8f7010392d
 NS.RegisterNamedMob(126846, {
     name = "Warspawn Rider",
     subtitle = "Blood troll",
@@ -15112,7 +14801,6 @@ NS.RegisterNamedMob(126846, {
         { "Status", "Killable" },
     },
     summary = [=[Warspawn Riders are blood trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Reveal",
@@ -15152,7 +14840,7 @@ NS.RegisterNamedMob(126846, {
 -- === END: 126846 ===
 
 -- === ENTRY: 123588 ===
--- generated: ce88348ec8df
+-- generated: 661c5bd2e544
 NS.RegisterNamedMob(123588, {
     name = "Vilescale Warrior",
     subtitle = "Naga · Vilescale",
@@ -15168,7 +14856,6 @@ NS.RegisterNamedMob(123588, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Warriors are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -15217,7 +14904,7 @@ NS.RegisterNamedMob(123588, {
 -- === END: 123588 ===
 
 -- === ENTRY: 125229 ===
--- generated: 9b3c5f4daf31
+-- generated: 37f3f7789ee0
 NS.RegisterNamedMob(125229, {
     name = "Vilescale Tidebinder",
     subtitle = "Naga · Vilescale",
@@ -15233,7 +14920,6 @@ NS.RegisterNamedMob(125229, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Tidebinders are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259329,
@@ -15307,7 +14993,7 @@ NS.RegisterNamedMob(59717, {
 -- === END: 59717 ===
 
 -- === ENTRY: 125437 ===
--- generated: b6cbbaea5102
+-- generated: 11d1508a4f33
 NS.RegisterNamedMob(125437, {
     name = "Vilescale Monstrosity",
     subtitle = "Naga brute · Vilescale",
@@ -15322,7 +15008,6 @@ NS.RegisterNamedMob(125437, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Monstrosities are naga brutes located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259318,
@@ -15350,7 +15035,7 @@ NS.RegisterNamedMob(125437, {
 -- === END: 125437 ===
 
 -- === ENTRY: 123832 ===
--- generated: 212ffcefdf07
+-- generated: c2fd1232c691
 NS.RegisterNamedMob(123832, {
     name = "Vilescale Slaver",
     subtitle = "Naga · Vilescale",
@@ -15365,7 +15050,6 @@ NS.RegisterNamedMob(123832, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Slavers are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259220,
@@ -15432,7 +15116,7 @@ NS.RegisterNamedMob(130226, {
 -- === END: 130226 ===
 
 -- === ENTRY: 128584 ===
--- generated: e68767e03972
+-- generated: 4d41fb15a8cf
 NS.RegisterNamedMob(128584, {
     name = "Vugthuth",
     subtitle = "Worm",
@@ -15446,7 +15130,6 @@ NS.RegisterNamedMob(128584, {
         { "Status", "Killable" },
     },
     summary = [=[Vugthuth is a worm located in Natha'vor in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275113,
@@ -15488,7 +15171,7 @@ NS.RegisterNamedMob(128584, {
 -- === END: 128584 ===
 
 -- === ENTRY: 126635 ===
--- generated: dcf34c31def3
+-- generated: cff37cfaf197
 NS.RegisterNamedMob(126635, {
     name = "Blood Priest Xak'lar",
     subtitle = "Blood troll",
@@ -15504,7 +15187,6 @@ NS.RegisterNamedMob(126635, {
     summary = [=[
         Blood Priest Xak'lar is a blood troll located in the Lair of Xak'lar in Nazmir. She can be seen channeling blood magic into a Sick Riverbeast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -15549,7 +15231,7 @@ NS.RegisterNamedMob(126635, {
 -- === END: 126635 ===
 
 -- === ENTRY: 123453 ===
--- generated: 7c50dfd3008b
+-- generated: 181f0367ffcc
 NS.RegisterNamedMob(123453, {
     name = "Vilescale Sorceress",
     subtitle = "Naga · Vilescale",
@@ -15564,7 +15246,6 @@ NS.RegisterNamedMob(123453, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Sorceresses are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248270,
@@ -15617,7 +15298,7 @@ NS.RegisterNamedMob(123453, {
 -- === END: 123453 ===
 
 -- === ENTRY: 135377 ===
--- generated: 32881ebf07e0
+-- generated: 7170bbc3ba5d
 NS.RegisterNamedMob(135377, {
     name = "Xuxuga the Plunderer",
     subtitle = "Dire troll",
@@ -15633,7 +15314,6 @@ NS.RegisterNamedMob(135377, {
     summary = [=[
         Xuxuga the Plunderer is a blood dire troll located on a Zandalari ship on the Shattered River in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263224,
@@ -15687,7 +15367,7 @@ NS.RegisterNamedMob(123646, {
 -- === END: 123646 ===
 
 -- === ENTRY: 133531 ===
--- generated: 975d52aa9c89
+-- generated: f2cc15d747f9
 NS.RegisterNamedMob(133531, {
     name = "Xu'ba",
     subtitle = "Blood troll",
@@ -15701,7 +15381,6 @@ NS.RegisterNamedMob(133531, {
         { "Status", "Killable" },
     },
     summary = [=[Xu'ba is a blood troll located in Kazai in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254901,
@@ -15751,7 +15430,7 @@ NS.RegisterNamedMob(133531, {
 -- === END: 133531 ===
 
 -- === ENTRY: 125300 ===
--- generated: 59e80117d4d3
+-- generated: e0f7d13f1231
 NS.RegisterNamedMob(125300, {
     name = "Vilescale Poacher",
     subtitle = "Naga · Vilescale",
@@ -15767,7 +15446,6 @@ NS.RegisterNamedMob(125300, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Poachers are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -15812,7 +15490,7 @@ NS.RegisterNamedMob(125300, {
 -- === END: 125300 ===
 
 -- === ENTRY: 126891 ===
--- generated: 8db92b1ef7dc
+-- generated: 6e491da81325
 NS.RegisterNamedMob(126891, {
     name = "Blood Witch Yialu",
     subtitle = "Blood troll",
@@ -15828,7 +15506,6 @@ NS.RegisterNamedMob(126891, {
     summary = [=[
         Blood Witch Yialu is a blood troll located in Zalamar in Nazmir. She is in a house on the northeast side of the village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -15873,7 +15550,7 @@ NS.RegisterNamedMob(126891, {
 -- === END: 126891 ===
 
 -- === ENTRY: 125242 ===
--- generated: 12d414bf2e2c
+-- generated: 3b12ee377d00
 NS.RegisterNamedMob(125242, {
     name = "Vilescale Scavenger",
     subtitle = "Naga · Vilescale",
@@ -15888,7 +15565,6 @@ NS.RegisterNamedMob(125242, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Scavengers are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -15927,7 +15603,7 @@ NS.RegisterNamedMob(125242, {
 -- === END: 125242 ===
 
 -- === ENTRY: 131269 ===
--- generated: ebc7bdf20204
+-- generated: 0ab000750427
 NS.RegisterNamedMob(131269, {
     name = "Vilescale Relic Hunter",
     subtitle = "Naga · Vilescale",
@@ -15942,7 +15618,6 @@ NS.RegisterNamedMob(131269, {
         { "Status", "Killable" },
     },
     summary = [=[Vilescale Relic Hunters are naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157534,
@@ -15961,7 +15636,7 @@ NS.RegisterNamedMob(131269, {
 -- === END: 131269 ===
 
 -- === ENTRY: 126187 ===
--- generated: 1ef63c9c4265
+-- generated: 72a1d3f1810e
 NS.RegisterNamedMob(126187, {
     name = "Corpse Bringer Yal'kar",
     subtitle = "Blood troll",
@@ -15977,7 +15652,6 @@ NS.RegisterNamedMob(126187, {
     summary = [=[
         Corpse Bringer Yal'kar is a blood troll located at the Terrace of the Speakers in Nazmir. She raises Kel'vax Offerings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -16027,7 +15701,7 @@ NS.RegisterNamedMob(126187, {
 -- === END: 126187 ===
 
 -- === ENTRY: 127056 ===
--- generated: 6bbb76dd9e80
+-- generated: 310cd177a082
 NS.RegisterNamedMob(127056, {
     name = "Zalamar Nighthunter Trainer",
     subtitle = "Blood troll",
@@ -16041,7 +15715,6 @@ NS.RegisterNamedMob(127056, {
         { "Status", "Killable" },
     },
     summary = [=[Zalamar Nighthunter Trainers are blood trolls located in Zalamar and the Fall in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Bolt",
@@ -16077,7 +15750,7 @@ NS.RegisterNamedMob(127056, {
 -- === END: 127056 ===
 
 -- === ENTRY: 129657 ===
--- generated: 871b078fad70
+-- generated: e5d4c988582c
 NS.RegisterNamedMob(129657, {
     name = "Za'amar the Queen's Blade",
     subtitle = "Troll spectre",
@@ -16093,7 +15766,6 @@ NS.RegisterNamedMob(129657, {
     summary = [=[
         Za'amar the Queen's Blade is a troll spectre found in the northwest section of the Necropolis Catacombs in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257916,
@@ -16142,7 +15814,7 @@ NS.RegisterNamedMob(129657, {
 -- === END: 129657 ===
 
 -- === ENTRY: 148018 ===
--- generated: c8a718871a6e
+-- generated: de4b7db08f49
 NS.RegisterNamedMob(148018, {
     name = "Zandalari Bruiser",
     subtitle = "Dire troll · Zandalari Empire",
@@ -16159,7 +15831,6 @@ NS.RegisterNamedMob(148018, {
     summary = [=[
         Zandalari Bruisers are Zandalari dire trolls located in the Fallen Outpost in Nazmir during the Alliance War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260214,
@@ -16202,7 +15873,7 @@ NS.RegisterNamedMob(126014, {
 -- === END: 126014 ===
 
 -- === ENTRY: 148016 ===
--- generated: effcd7b2e13e
+-- generated: 54c629db15d2
 NS.RegisterNamedMob(148016, {
     name = "Zandalari Witch Doctor",
     subtitle = "Zandalari troll · Zandalari Empire",
@@ -16219,7 +15890,6 @@ NS.RegisterNamedMob(148016, {
     summary = [=[
         Zandalari Witch Doctors are Zandalari trolls located in the Fallen Outpost in Nazmir during the Alliance War Campaign.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270929,
@@ -16249,7 +15919,7 @@ NS.RegisterNamedMob(148016, {
 -- === END: 148016 ===
 
 -- === ENTRY: 136639 ===
--- generated: 5a08c01b9654
+-- generated: 643d5a1d0e61
 NS.RegisterNamedMob(136639, {
     name = "Zalamar Worshipper",
     subtitle = "Blood troll",
@@ -16263,7 +15933,6 @@ NS.RegisterNamedMob(136639, {
         { "Status", "Killable" },
     },
     summary = [=[Zalamar Worshippers are blood trolls located in Zalamar and the Fall in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256034,
@@ -16308,7 +15977,7 @@ NS.RegisterNamedMob(136639, {
 -- === END: 136639 ===
 
 -- === ENTRY: 133812 ===
--- generated: 850db375f2f0
+-- generated: 9b92ab04c156
 NS.RegisterNamedMob(133812, {
     name = "Zanxib",
     subtitle = "Ravasaur",
@@ -16322,7 +15991,6 @@ NS.RegisterNamedMob(133812, {
         { "Status", "Killable" },
     },
     summary = [=[Zanxib is a ravasaur located in the Primal Wetlands in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260365,
@@ -16370,7 +16038,7 @@ NS.RegisterNamedMob(127495, {
 -- === END: 127495 ===
 
 -- === ENTRY: 127255 ===
--- generated: c776eec5e618
+-- generated: 1f7ce6862698
 NS.RegisterNamedMob(127255, {
     name = "Zardrax Conduit",
     subtitle = "Skeletal troll",
@@ -16384,7 +16052,6 @@ NS.RegisterNamedMob(127255, {
         { "Status", "Killable" },
     },
     summary = [=[Zardrax Conduits are skeletal trolls located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -16433,7 +16100,7 @@ NS.RegisterNamedMob(130566, {
 -- === END: 130566 ===
 
 -- === ENTRY: 127040 ===
--- generated: e908ec68184d
+-- generated: 2450b5583bf3
 NS.RegisterNamedMob(127040, {
     name = "Zalamar Zealot",
     subtitle = "Blood troll",
@@ -16448,7 +16115,6 @@ NS.RegisterNamedMob(127040, {
         { "Status", "Killable" },
     },
     summary = [=[Zalamar Zealots are blood trolls located in Zalamar and the Fall in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255299,
@@ -16484,7 +16150,7 @@ NS.RegisterNamedMob(127040, {
 -- === END: 127040 ===
 
 -- === ENTRY: 129554 ===
--- generated: 433d1cb08a4f
+-- generated: 16332bcd2bc6
 NS.RegisterNamedMob(129554, {
     name = "Zandalari Leguaan",
     subtitle = "Saurolisk",
@@ -16499,7 +16165,6 @@ NS.RegisterNamedMob(129554, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Leguaans are saurolisks located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256916,
@@ -16523,7 +16188,7 @@ NS.RegisterNamedMob(129554, {
 -- === END: 129554 ===
 
 -- === ENTRY: 127216 ===
--- generated: fa96d5453d95
+-- generated: f92bdfe829d0
 NS.RegisterNamedMob(127216, {
     name = "Zardrax the Empowerer",
     subtitle = "Troll lich",
@@ -16540,7 +16205,6 @@ NS.RegisterNamedMob(127216, {
     summary = [=[
         Zardrax the Empowerer is a troll lich located in the Burial Mound in Nazmir. He was raising armies of undead creatures and gathers around himself his own servants for the sole goal of destroying Zuldazar
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -16595,7 +16259,7 @@ NS.RegisterNamedMob(122335, {
 -- === END: 122335 ===
 
 -- === ENTRY: 128653 ===
--- generated: b99346148237
+-- generated: f087aeae390a
 NS.RegisterNamedMob(128653, {
     name = "Young Seaspray",
     subtitle = "Pterrordax",
@@ -16609,7 +16273,6 @@ NS.RegisterNamedMob(128653, {
         { "Status", "Killable" },
     },
     summary = [=[Young Seasprays are pterrordax located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screeching Howl",
@@ -16626,7 +16289,7 @@ NS.RegisterNamedMob(128653, {
 -- === END: 128653 ===
 
 -- === ENTRY: 148017 ===
--- generated: 640ea15da7f0
+-- generated: d82ae0595c03
 NS.RegisterNamedMob(148017, {
     name = "Zandalari Prelate (War Campaign)",
     subtitle = "Zandalari troll · Zandalari prelates, Zandalari Empire",
@@ -16644,7 +16307,6 @@ NS.RegisterNamedMob(148017, {
     summary = [=[
         Zandalari Prelates are Zandalari trolls located at the Fallen Outpost in Nazmir. They later appear in Dazar'alor during the funeral of King Rastakhan as guards of the body.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286377,
@@ -16676,7 +16338,7 @@ NS.RegisterNamedMob(148017, {
 -- === END: 148017 ===
 
 -- === ENTRY: 125328 ===
--- generated: f12b69dac56b
+-- generated: 04d773211c97
 NS.RegisterNamedMob(125328, {
     name = "Priestess Zaldraxia",
     subtitle = "Naga · Vilescale",
@@ -16691,7 +16353,6 @@ NS.RegisterNamedMob(125328, {
         { "Status", "Killable" },
     },
     summary = [=[Priestess Zaldraxia is a naga located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259329,
@@ -16740,7 +16401,7 @@ NS.RegisterNamedMob(125328, {
 -- === END: 125328 ===
 
 -- === ENTRY: 127142 ===
--- generated: 4b1ca3d6214b
+-- generated: 35f0ddc31868
 NS.RegisterNamedMob(127142, {
     name = "Zalamar Warrior",
     subtitle = "Blood troll",
@@ -16755,7 +16416,6 @@ NS.RegisterNamedMob(127142, {
         { "Status", "Killable" },
     },
     summary = [=[Zalamar Warriors are blood trolls located in Zalamar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Frenzy",
@@ -16796,7 +16456,7 @@ NS.RegisterNamedMob(127142, {
 -- === END: 127142 ===
 
 -- === ENTRY: 124977 ===
--- generated: 54c632f9dd94
+-- generated: 4091b6a33b62
 NS.RegisterNamedMob(124977, {
     name = "Corpse Monger Yon'gi",
     subtitle = "Blood troll · Natha'vor tribe",
@@ -16811,7 +16471,6 @@ NS.RegisterNamedMob(124977, {
         { "Status", "Killable" },
     },
     summary = [=[Corpse Monger Yon'gi is a blood troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -16849,7 +16508,7 @@ NS.RegisterNamedMob(124977, {
 -- === END: 124977 ===
 
 -- === ENTRY: 127145 ===
--- generated: f3ab690116b9
+-- generated: 83314db5d007
 NS.RegisterNamedMob(127145, {
     name = "Zalamar Bloodsinger",
     subtitle = "Blood troll",
@@ -16868,7 +16527,6 @@ NS.RegisterNamedMob(127145, {
 
         Their corpses can be seen during the Horde War Campaign when Zalamar is a battlefield between the Horde and Alliance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -16936,7 +16594,7 @@ NS.RegisterNamedMob(130182, {
 -- === END: 130182 ===
 
 -- === ENTRY: 141905 ===
--- generated: f11792c22805
+-- generated: 2ce42c54642b
 NS.RegisterNamedMob(141905, {
     name = "Zebast the Everliving",
     subtitle = "Troll lich",
@@ -16950,7 +16608,6 @@ NS.RegisterNamedMob(141905, {
         { "Status", "Killable" },
     },
     summary = [=[Zebast the Everliving is a troll lich located in a cave in Mangrove Shore in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277308,
@@ -16983,7 +16640,7 @@ NS.RegisterNamedMob(141905, {
 -- === END: 141905 ===
 
 -- === ENTRY: 126907 ===
--- generated: bc7f8bd28f69
+-- generated: 62ad05bb27dc
 NS.RegisterNamedMob(126907, {
     name = "Wardrummer Zurula",
     subtitle = "Dire troll",
@@ -16997,7 +16654,6 @@ NS.RegisterNamedMob(126907, {
         { "Status", "Killable" },
     },
     summary = [=[Wardrummer Zurula is a blood dire troll located in a tower in Koramar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263224,
@@ -17030,7 +16686,7 @@ NS.RegisterNamedMob(126907, {
 -- === END: 126907 ===
 
 -- === ENTRY: 166028 ===
--- generated: 2cf8636b447e
+-- generated: 1097cf1f4401
 NS.RegisterNamedMob(166028, {
     name = "Zel'han the Summoner",
     subtitle = "Troll lich",
@@ -17047,7 +16703,6 @@ NS.RegisterNamedMob(166028, {
     summary = [=[
         Zel'han the Summoner is a troll lich located on the broken bridge in the Dreadmire in Nazmir during The Problem with Containing a Death Loa. He serves as leader of an army of undead to free Mueh'zala from the Necropolis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340749,
@@ -17097,7 +16752,7 @@ NS.RegisterNamedMob(140759, {
 -- === END: 140759 ===
 
 -- === ENTRY: 128578 ===
--- generated: baf0529bfc24
+-- generated: 414ccad21681
 NS.RegisterNamedMob(128578, {
     name = "Zujothgul",
     subtitle = "Bone wraith",
@@ -17113,7 +16768,6 @@ NS.RegisterNamedMob(128578, {
     summary = [=[
         Zujothgul is a bone wraith who patrols the northern part of the Terrace of Sorrows in Nazmir while the world quest Zujothgul (quest) is available. Once a guardian of Bwonsamdi's faithful, it now feeds upon the souls of the dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275158,
@@ -17143,7 +16797,7 @@ NS.RegisterNamedMob(128578, {
 -- === END: 128578 ===
 
 -- === ENTRY: 126890 ===
--- generated: 50207ded5a2e
+-- generated: 661dad332adc
 NS.RegisterNamedMob(126890, {
     name = "Blood Priestess Zu'Anji",
     subtitle = "Blood troll",
@@ -17159,7 +16813,6 @@ NS.RegisterNamedMob(126890, {
     summary = [=[
         Blood Priestess Zu'Anji is a blood troll located in Zalamar in Nazmir. She is in a house in the southeast side of the village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -17202,7 +16855,7 @@ NS.RegisterNamedMob(126890, {
 -- === END: 126890 ===
 
 -- === ENTRY: 127177 ===
--- generated: fb6d749b4c48
+-- generated: 659b8f643835
 NS.RegisterNamedMob(127177, {
     name = "High Priestess Zenja",
     subtitle = "Blood troll",
@@ -17217,7 +16870,6 @@ NS.RegisterNamedMob(127177, {
         { "Status", "Killable" },
     },
     summary = [=[High Priestess Zenja is a blood troll located in Zalamar in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256099,
@@ -17243,7 +16895,7 @@ NS.RegisterNamedMob(127177, {
 -- === END: 127177 ===
 
 -- === ENTRY: 132680 ===
--- generated: dc9ffd36c489
+-- generated: 957ab4bc2054
 NS.RegisterNamedMob(132680, {
     name = "Zukashi",
     subtitle = "Zandalari Empire",
@@ -17257,7 +16909,6 @@ NS.RegisterNamedMob(132680, {
         { "Status", "Deceased" },
     },
     summary = [=[Zukashi is a Zandalari troll located in Nazmir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259994,
@@ -17305,7 +16956,7 @@ NS.RegisterNamedMob(132680, {
 -- === END: 132680 ===
 
 -- === ENTRY: zulajin ===
--- generated: 55295ebf2ec3
+-- generated: 466bdc510cc7
 NS.RegisterNamedMob("zulajin", {
     name = "Zulajin",
     subtitle = "Devilsaur",
@@ -17323,7 +16974,6 @@ NS.RegisterNamedMob("zulajin", {
 
         It attacked a Zandalari caravan transporting prisoners into Vol'dun, injuring Zaluto during the process. After being healed by Jin'Tiki and a Horde adventurer, Zaluto requested aid in defeating the devilsaur. To that end, they empowered a fetish with ancient fire of the Nazmani trolls. The adventurer then lured the devilsaur into a tar pit and used the fetish on him. Its blood magic transformed him into an undead devilsaur. As they were fleeing, they used the fire power of the fetish to defeat Zulajin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260355,

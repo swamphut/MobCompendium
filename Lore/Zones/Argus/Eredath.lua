@@ -24,7 +24,7 @@ NS.RegisterNamedMob(125855, {
 -- === END: 125855 ===
 
 -- === ENTRY: 124677 ===
--- generated: 455fbdd96a64
+-- generated: 187d5d1d940f
 NS.RegisterNamedMob(124677, {
     name = "Archimonde (echo)",
     subtitle = "Eredar · Augari",
@@ -39,7 +39,6 @@ NS.RegisterNamedMob(124677, {
         { "Status", "Defeatable" },
     },
     summary = [=[The echo of Archimonde appears in the Praetorium in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Volley",
@@ -88,7 +87,7 @@ NS.RegisterNamedMob(123511, {
 -- === END: 123511 ===
 
 -- === ENTRY: 130937 ===
--- generated: d48047e9a374
+-- generated: ebdf03669005
 NS.RegisterNamedMob(130937, {
     name = "Albino Umbralfin",
     subtitle = "Mana ray",
@@ -104,7 +103,6 @@ NS.RegisterNamedMob(130937, {
     summary = [=[
         Albino Umbralfins are mana rays that very rarely spawn in the areas of Eredath where Umbralfins are found. They have a unique appearance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252538,
@@ -174,7 +172,7 @@ NS.RegisterNamedMob(125827, {
 -- === END: 125827 ===
 
 -- === ENTRY: 127934 ===
--- generated: 0b71b88d1fb5
+-- generated: 669545d054cd
 NS.RegisterNamedMob(127934, {
     name = "Antoran Infiltrator",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -189,7 +187,6 @@ NS.RegisterNamedMob(127934, {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Infiltrator is a man'ari eredar disguised as an echo in Kil'jaeden's Terrace in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252463,
@@ -214,7 +211,7 @@ NS.RegisterNamedMob(127934, {
 -- === END: 127934 ===
 
 -- === ENTRY: 124435 ===
--- generated: 2477659db8f7
+-- generated: a08254204bd5
 NS.RegisterNamedMob(124435, {
     name = "Antoran Fiendmaster",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -229,7 +226,6 @@ NS.RegisterNamedMob(124435, {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Fiendmasters are man'ari eredar located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252461,
@@ -256,7 +252,7 @@ NS.RegisterNamedMob(124435, {
 -- === END: 124435 ===
 
 -- === ENTRY: 124432 ===
--- generated: ef5d403bebe8
+-- generated: bb87e277df8f
 NS.RegisterNamedMob(124432, {
     name = "Antoran Drudge",
     subtitle = "Broken · Burning Legion",
@@ -271,7 +267,6 @@ NS.RegisterNamedMob(124432, {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Drudges are fel-corrupted Broken located in the Arinor Gardens in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252460,
@@ -293,7 +288,7 @@ NS.RegisterNamedMob(124432, {
 -- === END: 124432 ===
 
 -- === ENTRY: 126996 ===
--- generated: 7b11831836b1
+-- generated: 32ae63a6c28b
 NS.RegisterNamedMob(126996, {
     name = "Antoran Hound",
     subtitle = "Vilefiend · Burning Legion",
@@ -308,7 +303,6 @@ NS.RegisterNamedMob(126996, {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Hounds are vilefiends located at Kil'jaeden's Terrace and Arinor Gardens in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252673,
@@ -351,7 +345,7 @@ NS.RegisterNamedMob(122353, {
 -- === END: 122353 ===
 
 -- === ENTRY: 124448 ===
--- generated: d010ff27b7e9
+-- generated: 8a93a628bc82
 NS.RegisterNamedMob(124448, {
     name = "Antoran Despoiler",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -366,7 +360,6 @@ NS.RegisterNamedMob(124448, {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Despoilers are man'ari eredar located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250933,
@@ -395,7 +388,7 @@ NS.RegisterNamedMob(124448, {
 -- === END: 124448 ===
 
 -- === ENTRY: 126995 ===
--- generated: ec268747b86c
+-- generated: 535592cd5618
 NS.RegisterNamedMob(126995, {
     name = "Antoran Portal Keeper",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -410,7 +403,6 @@ NS.RegisterNamedMob(126995, {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Portal Keepers are eredar located at Kil'jaeden's Terrace and Arinor Gardens in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251031,
@@ -449,7 +441,7 @@ NS.RegisterNamedMob(126995, {
 -- === END: 126995 ===
 
 -- === ENTRY: 123567 ===
--- generated: eda171e1a29e
+-- generated: f7d0201e3116
 NS.RegisterNamedMob(123567, {
     name = "Arcane Familiar (Mac'Aree)",
     subtitle = "Arcane elemental",
@@ -463,7 +455,6 @@ NS.RegisterNamedMob(123567, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Familiars are arcane elementals located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252144,
@@ -477,7 +468,7 @@ NS.RegisterNamedMob(123567, {
 -- === END: 123567 ===
 
 -- === ENTRY: 123522 ===
--- generated: ace2feb6c814
+-- generated: 8bcd1d05d82b
 NS.RegisterNamedMob(123522, {
     name = "High Wakener Aargon",
     subtitle = "Eredar · Augari, Wakeners",
@@ -494,7 +485,6 @@ NS.RegisterNamedMob(123522, {
     summary = [=[
         High Wakener Aargon is an eredar echo located at the Conservatory of the Arcane in Eredath. As one of Archimonde's greatest pupils, Aargon held such power in his own disciplines that the Conservatory remembers him even centuries later. He must be defeated in order in order for Army of the Light to advance their quest to obtain the Sigil of Awakening.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252276,
@@ -539,7 +529,7 @@ NS.RegisterNamedMob(119884, {
 -- === END: 119884 ===
 
 -- === ENTRY: 124446 ===
--- generated: 45fb64d1e84d
+-- generated: 3743a1197f34
 NS.RegisterNamedMob(124446, {
     name = "Acidmaw Larva",
     subtitle = "Bilescourge",
@@ -553,7 +543,6 @@ NS.RegisterNamedMob(124446, {
         { "Status", "Killable" },
     },
     summary = [=[Acidmaw Larvae are bilescourge larvae located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spit",
@@ -575,7 +564,7 @@ NS.RegisterNamedMob(124446, {
 -- === END: 124446 ===
 
 -- === ENTRY: 215676 ===
--- generated: e01d57455a5e
+-- generated: 153c900fd8ae
 NS.RegisterNamedMob(215676, {
     name = "Amani Shadowspeaker",
     subtitle = "Projection · Amani tribe",
@@ -591,7 +580,6 @@ NS.RegisterNamedMob(215676, {
     summary = [=[
         Amani Shadowspeakers are forest troll projections located in Triad's Conservatory in Eredath during The Path Taken.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15587,
@@ -632,7 +620,7 @@ NS.RegisterNamedMob(214656, {
 -- === END: 214656 ===
 
 -- === ENTRY: 215675 ===
--- generated: 8a1acf57a698
+-- generated: 7cb0cc4d2e1f
 NS.RegisterNamedMob(215675, {
     name = "Amani Berserker (Eredath)",
     subtitle = "Projection · Amani tribe",
@@ -648,7 +636,6 @@ NS.RegisterNamedMob(215675, {
     summary = [=[
         Amani Berserkers are forest troll projections located in Triad's Conservatory in Eredath during The Path Taken.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -667,7 +654,7 @@ NS.RegisterNamedMob(215675, {
 -- === END: 215675 ===
 
 -- === ENTRY: 122014 ===
--- generated: 8b82d583d457
+-- generated: 6429515e8827
 NS.RegisterNamedMob(122014, {
     name = "Creeping Gloom",
     subtitle = "Ooze",
@@ -681,7 +668,6 @@ NS.RegisterNamedMob(122014, {
         { "Status", "Killable" },
     },
     summary = [=[Creeping Glooms are Void oozelings located in the Umbra Hollows in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252722,
@@ -699,7 +685,7 @@ NS.RegisterNamedMob(122014, {
 -- === END: 122014 ===
 
 -- === ENTRY: 123504 ===
--- generated: 06b2064f376c
+-- generated: 95b8477bd845
 NS.RegisterNamedMob(123504, {
     name = "Augari Wakener",
     subtitle = "Eredar · Augari, Wakeners",
@@ -717,7 +703,6 @@ NS.RegisterNamedMob(123504, {
     summary = [=[
         Augari Wakeners are eredar located at the Wakener's Enclave and the Praetorium in Eredath. They can be seen powering up Soulbonded Constructs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252182,
@@ -747,7 +732,7 @@ NS.RegisterNamedMob(123504, {
 -- === END: 123504 ===
 
 -- === ENTRY: 123474 ===
--- generated: f3d6669990a6
+-- generated: 6afa9537f5de
 NS.RegisterNamedMob(123474, {
     name = "Augari Consul",
     subtitle = "Eredar · Consulate, Augari",
@@ -765,7 +750,6 @@ NS.RegisterNamedMob(123474, {
     summary = [=[
         Augari Consuls are eredar located at the Conservatory of the Arcane in Eredath. They are followed by Manabound Familiars.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252150,
@@ -821,7 +805,7 @@ NS.RegisterNamedMob(123474, {
 -- === END: 123474 ===
 
 -- === ENTRY: 124444 ===
--- generated: 0bd56af228e1
+-- generated: f60147368ede
 NS.RegisterNamedMob(124444, {
     name = "Demonfly Acidmaw",
     subtitle = "Bilescourge",
@@ -835,7 +819,6 @@ NS.RegisterNamedMob(124444, {
         { "Status", "Killable" },
     },
     summary = [=[Demonfly Acidmaws are bilescourges located at Arinor Gardens in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252704,
@@ -857,7 +840,7 @@ NS.RegisterNamedMob(124444, {
 -- === END: 124444 ===
 
 -- === ENTRY: 126887 ===
--- generated: 1a027ba18453
+-- generated: 60901d64c26a
 NS.RegisterNamedMob(126887, {
     name = "Ataxon",
     subtitle = "Voidwalker",
@@ -872,7 +855,6 @@ NS.RegisterNamedMob(126887, {
         { "Status", "Killable" },
     },
     summary = [=[Ataxon is a voidwalker located at Shadow's Concourse in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254079,
@@ -901,7 +883,7 @@ NS.RegisterNamedMob(126887, {
 -- === END: 126887 ===
 
 -- === ENTRY: arkhaan ===
--- generated: 978259646df6
+-- generated: e5493dfc0dc1
 NS.RegisterNamedMob("arkhaan", {
     name = "Arkhaan",
     subtitle = "Broken · Void-Touched",
@@ -920,7 +902,6 @@ NS.RegisterNamedMob("arkhaan", {
 
         In the past he was among the eredar who gathered in Eredath when Kil'jaeden told them about Sargeras. He believed that change was coming and that it was a very important moment for their people.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252438,
@@ -975,7 +956,7 @@ NS.RegisterNamedMob(123488, {
 -- === END: 123488 ===
 
 -- === ENTRY: 126862 ===
--- generated: 51f557311f22
+-- generated: 3fce014c3a74
 NS.RegisterNamedMob(126862, {
     name = "Baruut the Bloodthirsty",
     subtitle = "Talbuk",
@@ -989,7 +970,6 @@ NS.RegisterNamedMob(126862, {
         { "Status", "Killable" },
     },
     summary = [=[Baruut the Bloodthirsty is a talbuk located in the Ruins of Oronaar in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253987,
@@ -1019,7 +999,7 @@ NS.RegisterNamedMob(126862, {
 -- === END: 126862 ===
 
 -- === ENTRY: 126998 ===
--- generated: 1d3506cbeb0d
+-- generated: 25fe8faa622b
 NS.RegisterNamedMob(126998, {
     name = "Burning Throne Executioner",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1036,7 +1016,6 @@ NS.RegisterNamedMob(126998, {
     summary = [=[
         Burning Throne Executioners are eredar located at Kil'jaeden's Terrace and Arinor Gardens in Eredath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252465,
@@ -1172,7 +1151,7 @@ NS.RegisterNamedMob(127786, {
 -- === END: 127786 ===
 
 -- === ENTRY: 126997 ===
--- generated: a63b791abc07
+-- generated: 882295805bf3
 NS.RegisterNamedMob(126997, {
     name = "Burning Throne Felcaster",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1189,7 +1168,6 @@ NS.RegisterNamedMob(126997, {
     summary = [=[
         Burning Throne Felcasters are man'ari eredar located in Kil'jaeden's Terrace and Arinor Gardens in Eredath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252691,
@@ -1227,7 +1205,7 @@ NS.RegisterNamedMob(126997, {
 -- === END: 126997 ===
 
 -- === ENTRY: 121563 ===
--- generated: 07bb91529506
+-- generated: dc4b979f9f80
 NS.RegisterNamedMob(121563, {
     name = "Darklost Krokul",
     subtitle = "Voidscarred · Void-Touched",
@@ -1242,7 +1220,6 @@ NS.RegisterNamedMob(121563, {
         { "Status", "Killable" },
     },
     summary = [=[Darklost Krokuls are voidscarred Broken located at the Oronaar Collapse in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252709,
@@ -1290,7 +1267,7 @@ NS.RegisterNamedMob(123505, {
 -- === END: 123505 ===
 
 -- === ENTRY: 119828 ===
--- generated: 12a2c335c2e2
+-- generated: a388b73724d1
 NS.RegisterNamedMob(119828, {
     name = "Argussian Vigilant",
     subtitle = "Vigilant · Burning Legion",
@@ -1307,7 +1284,6 @@ NS.RegisterNamedMob(119828, {
     summary = [=[
         Argussian Vigilant are vigilants located in southern and central Eredath. They are powerful, giant mobs roaming the main streets of the city.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252721,
@@ -1330,7 +1306,7 @@ NS.RegisterNamedMob(119828, {
 -- === END: 119828 ===
 
 -- === ENTRY: 122412 ===
--- generated: 6c0ea7e54f8e
+-- generated: c6206c44cd1e
 NS.RegisterNamedMob(122412, {
     name = "Bound Voidcaller",
     subtitle = "Voidlord · Shadowguard",
@@ -1347,7 +1323,6 @@ NS.RegisterNamedMob(122412, {
     summary = [=[
         Bound Voidcallers are voidlords that are minions of Shadowguard Conjurers at the Seat of the Triumvirate and Shadowguard Incursion in Eredath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1262521,
@@ -1421,7 +1396,7 @@ NS.RegisterNamedMob(121675, {
 -- === END: 121675 ===
 
 -- === ENTRY: 126999 ===
--- generated: 5713e8fe8828
+-- generated: 459e01761b72
 NS.RegisterNamedMob(126999, {
     name = "Eye of Antorus",
     subtitle = "Guardian eye · Burning Legion",
@@ -1436,7 +1411,6 @@ NS.RegisterNamedMob(126999, {
         { "Status", "Killable" },
     },
     summary = [=[Eyes of Antorus are guardian eyes located at Kil'jaeden's Terrace and Arinor Gardens in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252672,
@@ -1483,7 +1457,7 @@ NS.RegisterNamedMob(119864, {
 -- === END: 119864 ===
 
 -- === ENTRY: 127791 ===
--- generated: 91b4f6c07e91
+-- generated: 20323be52923
 NS.RegisterNamedMob(127791, {
     name = "Grand Shadow-Weaver",
     subtitle = "Void ethereal · Shadowguard",
@@ -1499,7 +1473,6 @@ NS.RegisterNamedMob(127791, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Shadow-Weavers are void ethereals located at the Seat of the Triumvirate in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254612,
@@ -1527,7 +1500,7 @@ NS.RegisterNamedMob(127791, {
 -- === END: 127791 ===
 
 -- === ENTRY: 126869 ===
--- generated: 0cc7ffc88c5f
+-- generated: f8a673054a15
 NS.RegisterNamedMob(126869, {
     name = "Captain Faruq",
     subtitle = "Ethereal · Shadowguard",
@@ -1543,7 +1516,6 @@ NS.RegisterNamedMob(126869, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Faruq is an ethereal located at the Shadowguard Incursion in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246317,
@@ -1574,7 +1546,7 @@ NS.RegisterNamedMob(126869, {
 -- === END: 126869 ===
 
 -- === ENTRY: 126896 ===
--- generated: c0729aab8a27
+-- generated: 40ce8d659697
 NS.RegisterNamedMob(126896, {
     name = "Herald of Chaos",
     subtitle = "Voidcaller",
@@ -1588,7 +1560,6 @@ NS.RegisterNamedMob(126896, {
         { "Status", "Killable" },
     },
     summary = [=[Herald of Chaos is a voidcaller located on the second floor of a building in Isolon in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242471,
@@ -1614,7 +1585,7 @@ NS.RegisterNamedMob(126896, {
 -- === END: 126896 ===
 
 -- === ENTRY: 126860 ===
--- generated: eb664f248926
+-- generated: 8a243a0cc6c8
 NS.RegisterNamedMob(126860, {
     name = "Kaara the Pale",
     subtitle = "Panthara",
@@ -1629,7 +1600,6 @@ NS.RegisterNamedMob(126860, {
         { "Status", "Killable" },
     },
     summary = [=[Kaara the Pale is a panthara located in the Umbra Hollows in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218953,
@@ -1666,7 +1636,7 @@ NS.RegisterNamedMob(126860, {
 -- === END: 126860 ===
 
 -- === ENTRY: 121629 ===
--- generated: 86a3835387cb
+-- generated: e40fef083403
 NS.RegisterNamedMob(121629, {
     name = "Enthralled Voidstalker",
     subtitle = "Voidstalker · Shadowguard",
@@ -1684,7 +1654,6 @@ NS.RegisterNamedMob(121629, {
     summary = [=[
         Enthralled Voidstalkers are voidstalkers that accompany Shadowguard Phaseblades in the Umbral Locus in Eredath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252474,
@@ -1726,7 +1695,7 @@ NS.RegisterNamedMob(127086, {
 -- === END: 127086 ===
 
 -- === ENTRY: forgotten_denizen ===
--- generated: 1027777e9a4d
+-- generated: dc5f3579b3e8
 NS.RegisterNamedMob("forgotten_denizen", {
     name = "Forgotten Denizen",
     subtitle = "Eredar",
@@ -1743,7 +1712,6 @@ NS.RegisterNamedMob("forgotten_denizen", {
 
         They also appear at Kil'jaeden's Terrace during Bully Pulpit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -1776,7 +1744,7 @@ NS.RegisterNamedMob("forgotten_denizen", {
 -- === END: forgotten_denizen ===
 
 -- === ENTRY: 120764 ===
--- generated: 887b0d2afec9
+-- generated: d84e4bcce9d6
 NS.RegisterNamedMob(120764, {
     name = "Echo of Khazaduum",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -1793,7 +1761,6 @@ NS.RegisterNamedMob(120764, {
     summary = [=[
         The Echo of Khazaduum is located at Triumvirate's End in Eredath. It has draenei bodies impaled on its back. The real demonic tyrant Khazaduum is located beneath Nath'raxas Spire in Krokuun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251473,
@@ -1883,7 +1850,7 @@ NS.RegisterNamedMob(215579, {
 -- === END: 215579 ===
 
 -- === ENTRY: 126864 ===
--- generated: 032c6fc7286b
+-- generated: b1c33f9664ae
 NS.RegisterNamedMob(126864, {
     name = "Feasel the Muffin Thief",
     subtitle = "Marsuul · Burning Legion (presumed)",
@@ -1900,7 +1867,6 @@ NS.RegisterNamedMob(126864, {
     summary = [=[
         Feasel the Muffin Thief is a marsuul located in Eredath. In the world quest to kill him, Aethas Sunreaver says he is a dangerous member of the Legion wielding potent forces.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253972,
@@ -1960,7 +1926,7 @@ NS.RegisterNamedMob(125841, {
 -- === END: 125841 ===
 
 -- === ENTRY: 119968 ===
--- generated: 1fb83df64545
+-- generated: 8de5912d06d2
 NS.RegisterNamedMob(119968, {
     name = "Flashfoot Marsuul",
     subtitle = "Marsuul",
@@ -1974,7 +1940,6 @@ NS.RegisterNamedMob(119968, {
         { "Status", "Killable" },
     },
     summary = [=[Flashfoot Marsuul are marsuul located all over Eredath, sometimes surrounded by Marsuul Kits.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pounce",
@@ -2022,7 +1987,7 @@ NS.RegisterNamedMob(217285, {
 -- === END: 217285 ===
 
 -- === ENTRY: 130935 ===
--- generated: 7ee829770f5b
+-- generated: a942d23e0ba0
 NS.RegisterNamedMob(130935, {
     name = "Elusive Chitinbuk",
     subtitle = "Talbuk",
@@ -2036,7 +2001,6 @@ NS.RegisterNamedMob(130935, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Chitinbuks are talbuks found at and just north of Isolon in Eredath. They drop no loot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251920,
@@ -2075,7 +2039,7 @@ NS.RegisterNamedMob(127044, {
 -- === END: 127044 ===
 
 -- === ENTRY: 123507 ===
--- generated: 9a220b9c988f
+-- generated: 92168c2b24a6
 NS.RegisterNamedMob(123507, {
     name = "Restless Arcane Familiar",
     subtitle = "Arcane elemental",
@@ -2091,7 +2055,6 @@ NS.RegisterNamedMob(123507, {
     summary = [=[
         Restless Arcane Familiars are arcane elementals located at the Conservatory of the Arcane in Eredath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165474,
@@ -2110,7 +2073,7 @@ NS.RegisterNamedMob(123507, {
 -- === END: 123507 ===
 
 -- === ENTRY: 126866 ===
--- generated: 396e08519f96
+-- generated: 49c931d68cd0
 NS.RegisterNamedMob(126866, {
     name = "Vigilant Kuro",
     subtitle = "Vigilant",
@@ -2124,7 +2087,6 @@ NS.RegisterNamedMob(126866, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Kuro is a vigilant located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254035,
@@ -2270,7 +2232,7 @@ NS.RegisterNamedMob(123512, {
 -- === END: 123512 ===
 
 -- === ENTRY: 121663 ===
--- generated: 685ac73c255f
+-- generated: 2d4c19c1aec2
 NS.RegisterNamedMob(121663, {
     name = "Nhal'athoth",
     subtitle = "Void revenant",
@@ -2284,7 +2246,6 @@ NS.RegisterNamedMob(121663, {
         { "Status", "Killable" },
     },
     summary = [=[Nhal'athoth is a void revenant located in the Umbral Locus in Eredath. He is called a demi-god.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252360,
@@ -2319,7 +2280,7 @@ NS.RegisterNamedMob(121663, {
 -- === END: 121663 ===
 
 -- === ENTRY: 128359 ===
--- generated: 2ed4a8e15da2
+-- generated: d51298adb597
 NS.RegisterNamedMob(128359, {
     name = "Resonating Augari Summoner",
     subtitle = "Eredar · Augari, Wakeners",
@@ -2333,7 +2294,6 @@ NS.RegisterNamedMob(128359, {
         { "Location", "Eredath" },
     },
     summary = [=[Resonating Augari Summoners are eredar ghosts located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eldritch Strike",
@@ -2419,7 +2379,7 @@ NS.RegisterNamedMob(125830, {
 -- === END: 125830 ===
 
 -- === ENTRY: 123508 ===
--- generated: 48264090e9ee
+-- generated: 4540d716fa7f
 NS.RegisterNamedMob(123508, {
     name = "Manafeeder Panthara",
     subtitle = "Panthara",
@@ -2435,7 +2395,6 @@ NS.RegisterNamedMob(123508, {
     summary = [=[
         Manafeeder Panthara are panthara located at Wakener's Enclave in Eredath. They can feed on the energies of the local creatures, becoming engorged and dropping more arcana.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rip",
@@ -2521,7 +2480,7 @@ NS.RegisterNamedMob(126898, {
 -- === END: 126898 ===
 
 -- === ENTRY: 126852 ===
--- generated: 8d99f9d5465f
+-- generated: bbfb26cf7793
 NS.RegisterNamedMob(126852, {
     name = "Wrangler Kravos",
     subtitle = "Broken",
@@ -2538,7 +2497,6 @@ NS.RegisterNamedMob(126852, {
     summary = [=[
         Wrangler Kravos is a Broken located in Azurelight Square in Eredath. He has a steed and is likely a former member of Jerek's Wranglers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253978,
@@ -2591,7 +2549,7 @@ NS.RegisterNamedMob(122364, {
 -- === END: 122364 ===
 
 -- === ENTRY: 126947 ===
--- generated: b26cf82ec4ad
+-- generated: 4f00057ba134
 NS.RegisterNamedMob(126947, {
     name = "Kravos' Steed",
     subtitle = "Talbuk",
@@ -2608,7 +2566,6 @@ NS.RegisterNamedMob(126947, {
     summary = [=[
         Kravos' Steed is a talbuk located in Azurelight Square in Eredath. It is the steed of Wrangler Kravos.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254644,
@@ -2687,7 +2644,7 @@ NS.RegisterNamedMob(214655, {
 -- === END: 214655 ===
 
 -- === ENTRY: 126912 ===
--- generated: 20d60b88d061
+-- generated: cd2521aaaf5b
 NS.RegisterNamedMob(126912, {
     name = "Skreeg the Devourer",
     subtitle = "Vilefiend · Burning Legion",
@@ -2702,7 +2659,6 @@ NS.RegisterNamedMob(126912, {
         { "Status", "Killable" },
     },
     summary = [=[Skreeg the Devourer is a vilefiend located at Kil'jaeden's Terrace in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254268,
@@ -2734,7 +2690,7 @@ NS.RegisterNamedMob(126912, {
 -- === END: 126912 ===
 
 -- === ENTRY: shadow_stalker ===
--- generated: 32447bfcf623
+-- generated: 2e79ddb6ef4a
 NS.RegisterNamedMob("shadow_stalker", {
     name = "Shadow Stalker",
     subtitle = "Panthara · Shadowguard",
@@ -2751,7 +2707,6 @@ NS.RegisterNamedMob("shadow_stalker", {
     summary = [=[
         Shadow Stalkers are panthara found in Eredath and the Seat of the Triumvirate. Some are summoned by Shadowguard Riftstalkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245742,
@@ -2772,7 +2727,7 @@ NS.RegisterNamedMob("shadow_stalker", {
 -- === END: shadow_stalker ===
 
 -- === ENTRY: 121672 ===
--- generated: 1fddac8cbd6b
+-- generated: d0438d88624c
 NS.RegisterNamedMob(121672, {
     name = "Shadowguard Phaseblade",
     subtitle = "Void ethereal · Shadowguard",
@@ -2790,7 +2745,6 @@ NS.RegisterNamedMob(121672, {
     summary = [=[
         Shadowguard Phaseblades are void ethereals located at the Shadowguard Incursion in Eredath. They are accompanied by Enthralled Voidstalkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252748,
@@ -2813,7 +2767,7 @@ NS.RegisterNamedMob(121672, {
 -- === END: 121672 ===
 
 -- === ENTRY: 121670 ===
--- generated: d59a438bdb30
+-- generated: 27fce56f5d6f
 NS.RegisterNamedMob(121670, {
     name = "Shadowguard Adept",
     subtitle = "Void ethereal · Shadowguard",
@@ -2828,7 +2782,6 @@ NS.RegisterNamedMob(121670, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Adepts are void ethereals located at the Shadowguard Incursion in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252738,
@@ -2869,7 +2822,7 @@ NS.RegisterNamedMob(121670, {
 -- === END: 121670 ===
 
 -- === ENTRY: 127797 ===
--- generated: f6bccc11a809
+-- generated: 7d3d58472677
 NS.RegisterNamedMob(127797, {
     name = "Shadowguard Champion",
     subtitle = "Void ethereal · Shadowguard",
@@ -2885,7 +2838,6 @@ NS.RegisterNamedMob(127797, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Champions are void ethereals located at the Seat of the Triumvirate in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254582,
@@ -2928,7 +2880,7 @@ NS.RegisterNamedMob(121562, {
 -- === END: 121562 ===
 
 -- === ENTRY: 121761 ===
--- generated: deb5f7baa5c4
+-- generated: 5f018680d8de
 NS.RegisterNamedMob(121761, {
     name = "Shadowguard Abyss Caller",
     subtitle = "Void ethereal · Shadowguard",
@@ -2948,7 +2900,6 @@ NS.RegisterNamedMob(121761, {
 
         They attempted to summon a void lord through the Umbral Locus, but champions from Azeroth were sent to prevent their ritual from succeeding.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243221,
@@ -2990,7 +2941,7 @@ NS.RegisterNamedMob(128052, {
 -- === END: 128052 ===
 
 -- === ENTRY: 123301 ===
--- generated: 7a8b3dedf856
+-- generated: f1aee36884b9
 NS.RegisterNamedMob(123301, {
     name = "Shadow-Touched Krokul",
     subtitle = "Broken · Void-Touched",
@@ -3006,7 +2957,6 @@ NS.RegisterNamedMob(123301, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow-Touched Krokuls are Broken located at the Ruins of Oronaar in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252476,
@@ -3065,7 +3015,7 @@ NS.RegisterNamedMob(123301, {
 -- === END: 123301 ===
 
 -- === ENTRY: 122404 ===
--- generated: 6e3186b45f7c
+-- generated: d0a6b34feaee
 NS.RegisterNamedMob(122404, {
     name = "Shadowguard Voidbender",
     subtitle = "Void ethereal · Shadowguard",
@@ -3081,7 +3031,6 @@ NS.RegisterNamedMob(122404, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Voidbenders are void ethereals located at the Seat of the Triumvirate in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245522,
@@ -3095,7 +3044,7 @@ NS.RegisterNamedMob(122404, {
 -- === END: 122404 ===
 
 -- === ENTRY: shadowguard_ethereal ===
--- generated: a3d18fc0c932
+-- generated: a12301762817
 NS.RegisterNamedMob("shadowguard_ethereal", {
     name = "Shadowguard Ethereal",
     subtitle = "Void ethereal · Shadowguard",
@@ -3110,7 +3059,6 @@ NS.RegisterNamedMob("shadowguard_ethereal", {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Ethereals are void ethereals located in Umbra Hollows in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252949,
@@ -3208,7 +3156,7 @@ NS.RegisterNamedMob(125493, {
 -- === END: 125493 ===
 
 -- === ENTRY: 127796 ===
--- generated: 43ac69491e70
+-- generated: aca91d081c7b
 NS.RegisterNamedMob(127796, {
     name = "Shadowguard Riftstalker",
     subtitle = "Void ethereal · Shadowguard",
@@ -3224,7 +3172,6 @@ NS.RegisterNamedMob(127796, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Riftstalkers are void ethereals located at the Seat of the Triumvirate in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254597,
@@ -3243,7 +3190,7 @@ NS.RegisterNamedMob(127796, {
 -- === END: 127796 ===
 
 -- === ENTRY: 127783 ===
--- generated: 0b19339f5702
+-- generated: a341bcfe171a
 NS.RegisterNamedMob(127783, {
     name = "Shadowguard Conjurer",
     subtitle = "Void ethereal · Shadowguard",
@@ -3259,7 +3206,6 @@ NS.RegisterNamedMob(127783, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Conjurers are void ethereals located at the Seat of the Triumvirate in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254621,
@@ -3307,7 +3253,7 @@ NS.RegisterNamedMob(119874, {
 -- === END: 119874 ===
 
 -- === ENTRY: 121671 ===
--- generated: 169972cb7651
+-- generated: 940f9a4c9627
 NS.RegisterNamedMob(121671, {
     name = "Shadowguard Siphoner",
     subtitle = "Void ethereal · Shadowguard",
@@ -3322,7 +3268,6 @@ NS.RegisterNamedMob(121671, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Siphoners are void ethereals located at the Shadowguard Incursion in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252438,
@@ -3370,7 +3315,7 @@ NS.RegisterNamedMob(121671, {
 -- === END: 121671 ===
 
 -- === ENTRY: 121565 ===
--- generated: 9f3956db19bf
+-- generated: 0cfdc8c87b44
 NS.RegisterNamedMob(121565, {
     name = "Shadowcrazed Chitinbuk",
     subtitle = "Talbuk",
@@ -3384,7 +3329,6 @@ NS.RegisterNamedMob(121565, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowcrazed Chitinbuks are talbuks found around Isolon in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251920,
@@ -3433,7 +3377,7 @@ NS.RegisterNamedMob(125167, {
 -- === END: 125167 ===
 
 -- === ENTRY: 126815 ===
--- generated: e7ef67132f99
+-- generated: 6bfc9016cf17
 NS.RegisterNamedMob(126815, {
     name = "Soultwisted Monstrosity",
     subtitle = "Ur'zul",
@@ -3447,7 +3391,6 @@ NS.RegisterNamedMob(126815, {
         { "Status", "Killable" },
     },
     summary = [=[The Soultwisted Monstrosity is an ur'zul located at Triumvirate's End in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251340,
@@ -3487,7 +3430,7 @@ NS.RegisterNamedMob(126815, {
 -- === END: 126815 ===
 
 -- === ENTRY: 126900 ===
--- generated: 586f6a36f937
+-- generated: 360bd623c83e
 NS.RegisterNamedMob(126900, {
     name = "Instructor Tarahna",
     subtitle = "Eredar · Burning Legion",
@@ -3503,7 +3446,6 @@ NS.RegisterNamedMob(126900, {
         { "Status", "Killable" },
     },
     summary = [=[Instructor Tarahna is an eredar located at the Conservatory of the Arcane in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239500,
@@ -3565,7 +3507,7 @@ NS.RegisterNamedMob(125159, {
 -- === END: 125159 ===
 
 -- === ENTRY: 127795 ===
--- generated: d92b2f109673
+-- generated: 14246c48042e
 NS.RegisterNamedMob(127795, {
     name = "Umbral War-Adept",
     subtitle = "Void ethereal · Shadowguard",
@@ -3581,7 +3523,6 @@ NS.RegisterNamedMob(127795, {
         { "Status", "Killable" },
     },
     summary = [=[Umbral War-Adepts are void ethereals located at the Seat of the Triumvirate in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254598,
@@ -3659,7 +3600,7 @@ NS.RegisterNamedMob(122365, {
 -- === END: 122365 ===
 
 -- === ENTRY: 126913 ===
--- generated: 103cb8de4fae
+-- generated: 9e76ecf07d0a
 NS.RegisterNamedMob(126913, {
     name = "Slithon the Last",
     subtitle = "Sea serpent",
@@ -3673,7 +3614,6 @@ NS.RegisterNamedMob(126913, {
         { "Status", "Killable" },
     },
     summary = [=[Slithon the Last is a venomous sea serpent located in a lake in the middle of Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254285,
@@ -3760,7 +3700,7 @@ NS.RegisterNamedMob(120836, {
 -- === END: 120836 ===
 
 -- === ENTRY: 122022 ===
--- generated: 2d33b3de37ad
+-- generated: 10c478e5c1a8
 NS.RegisterNamedMob(122022, {
     name = "Umbralfin",
     subtitle = "Mana ray",
@@ -3774,7 +3714,6 @@ NS.RegisterNamedMob(122022, {
         { "Status", "Killable" },
     },
     summary = [=[Umbralfins are mana ray located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screech",
@@ -3793,7 +3732,7 @@ NS.RegisterNamedMob(122022, {
 -- === END: 122022 ===
 
 -- === ENTRY: 123574 ===
--- generated: 584dfde08810
+-- generated: 39274cbb7ff5
 NS.RegisterNamedMob(123574, {
     name = "Soulbonded Construct",
     subtitle = "Vigilant",
@@ -3808,7 +3747,6 @@ NS.RegisterNamedMob(123574, {
         { "Status", "Killable" },
     },
     summary = [=[Soulbonded Constructs are vigilants located in the Praetorium in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252629,
@@ -3822,7 +3760,7 @@ NS.RegisterNamedMob(123574, {
 -- === END: 123574 ===
 
 -- === ENTRY: 126865 ===
--- generated: a4d5915a0c91
+-- generated: 0cbfa4f3cc4c
 NS.RegisterNamedMob(126865, {
     name = "Vigilant Thanos",
     subtitle = "Vigilant",
@@ -3837,7 +3775,6 @@ NS.RegisterNamedMob(126865, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Thanos is a vigilant located at the Seat of the Triumvirate in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254012,
@@ -3872,7 +3809,7 @@ NS.RegisterNamedMob(126865, {
 -- === END: 126865 ===
 
 -- === ENTRY: 126868 ===
--- generated: 8dd52c84486d
+-- generated: 676c03cb5984
 NS.RegisterNamedMob(126868, {
     name = "Turek the Lucid",
     subtitle = "Voidscarred",
@@ -3886,7 +3823,6 @@ NS.RegisterNamedMob(126868, {
         { "Status", "Killable" },
     },
     summary = [=[Turek the Lucid is a voidscarred Broken located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252709,
@@ -3944,7 +3880,7 @@ NS.RegisterNamedMob(125158, {
 -- === END: 125158 ===
 
 -- === ENTRY: 125183 ===
--- generated: a5e3c687a65a
+-- generated: 2a62df3b4f81
 NS.RegisterNamedMob(125183, {
     name = "Talgathi Watcher",
     subtitle = "Guardian eye · Talgathi",
@@ -3959,7 +3895,6 @@ NS.RegisterNamedMob(125183, {
         { "Status", "Killable" },
     },
     summary = [=[Talgathi Watchers are guardian eyes located at Kil'jaeden's Terrace in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Iris",
@@ -3976,7 +3911,7 @@ NS.RegisterNamedMob(125183, {
 -- === END: 125183 ===
 
 -- === ENTRY: 119748 ===
--- generated: 6657a17fa607
+-- generated: 50f182e250fc
 NS.RegisterNamedMob(119748, {
     name = "Skyfin Mana Ray",
     subtitle = "Mana ray",
@@ -3990,7 +3925,6 @@ NS.RegisterNamedMob(119748, {
         { "Status", "Killable" },
     },
     summary = [=[Skyfin Mana Rays are mana rays located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screech",
@@ -4003,7 +3937,7 @@ NS.RegisterNamedMob(119748, {
 -- === END: 119748 ===
 
 -- === ENTRY: 126889 ===
--- generated: 102caf53bfe8
+-- generated: 243135660c3a
 NS.RegisterNamedMob(126889, {
     name = "Sorolis the Ill-Fated",
     subtitle = "Eredar · Burning Legion",
@@ -4020,7 +3954,6 @@ NS.RegisterNamedMob(126889, {
     summary = [=[
         Sorolis the Ill-Fated is an eredar located at the rear of the Conservatory of the Arcane in Eredath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254106,
@@ -4095,7 +4028,7 @@ NS.RegisterNamedMob(121674, {
 -- === END: 121674 ===
 
 -- === ENTRY: 121251 ===
--- generated: 1898a33073fc
+-- generated: 02bdee8411dc
 NS.RegisterNamedMob(121251, {
     name = "Void-Addled Krokul",
     subtitle = "Broken · Void-Touched",
@@ -4111,7 +4044,6 @@ NS.RegisterNamedMob(121251, {
         { "Status", "Killable" },
     },
     summary = [=[Void-Addled Krokuls are Broken located at the Ruins of Oronaar in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252476,
@@ -4166,7 +4098,7 @@ NS.RegisterNamedMob(119759, {
 -- === END: 119759 ===
 
 -- === ENTRY: 127102 ===
--- generated: 3431dfff6183
+-- generated: 5d262c34c52e
 NS.RegisterNamedMob(127102, {
     name = "Unleashed Familiar",
     subtitle = "Arcane elemental",
@@ -4182,7 +4114,6 @@ NS.RegisterNamedMob(127102, {
     summary = [=[
         Unleashed Familiars are arcane elementals summoned by Grand Vizier Jarasum at the Conservatory of the Arcane in Eredath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252283,
@@ -4196,7 +4127,7 @@ NS.RegisterNamedMob(127102, {
 -- === END: 127102 ===
 
 -- === ENTRY: 124430 ===
--- generated: ec5c2fdc9329
+-- generated: 3d3175cc9e35
 NS.RegisterNamedMob(124430, {
     name = "Vilefiend Tracker",
     subtitle = "Vilefiend · Burning Legion",
@@ -4211,7 +4142,6 @@ NS.RegisterNamedMob(124430, {
         { "Status", "Killable" },
     },
     summary = [=[Vilefiend Trackers are vilefiends located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pounce",
@@ -4236,7 +4166,7 @@ NS.RegisterNamedMob(124430, {
 -- === END: 124430 ===
 
 -- === ENTRY: 119749 ===
--- generated: 44cbda5b4fb5
+-- generated: 5dba85a65865
 NS.RegisterNamedMob(119749, {
     name = "Voidscarred Krokul",
     subtitle = "Voidscarred · Void-Touched",
@@ -4251,7 +4181,6 @@ NS.RegisterNamedMob(119749, {
         { "Status", "Killable" },
     },
     summary = [=[Voidscarred Krokuls are voidscarred Broken located at the Oronaar Collapse in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252709,
@@ -4272,7 +4201,7 @@ NS.RegisterNamedMob(119749, {
 -- === END: 119749 ===
 
 -- === ENTRY: 119747 ===
--- generated: 78b9c0f6cd96
+-- generated: 2235d07b41ef
 NS.RegisterNamedMob(119747, {
     name = "Voidstalker (Eredath)",
     subtitle = "Voidstalker",
@@ -4288,7 +4217,6 @@ NS.RegisterNamedMob(119747, {
     summary = [=[
         Voidstalkers roam the southwestern edges of the Oronaar Collapse in Eredath. Similar to normal warp stalkers, they periodically turn incorporeal and invisible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252474,
@@ -4322,7 +4250,7 @@ NS.RegisterNamedMob("void_flayer", {
 -- === END: void_flayer ===
 
 -- === ENTRY: 121673 ===
--- generated: d3ce414fd583
+-- generated: bdcee3229d77
 NS.RegisterNamedMob(121673, {
     name = "Voidgorged Stalker",
     subtitle = "Voidstalker",
@@ -4336,7 +4264,6 @@ NS.RegisterNamedMob(121673, {
         { "Status", "Killable" },
     },
     summary = [=[Voidgorged Stalkers are voidstalkers located at the Shadowguard Incursion in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252770,
@@ -4350,7 +4277,7 @@ NS.RegisterNamedMob(121673, {
 -- === END: 121673 ===
 
 -- === ENTRY: 126885 ===
--- generated: 4cff56816f1f
+-- generated: 63af3f90b798
 NS.RegisterNamedMob(126885, {
     name = "Umbraliss",
     subtitle = "Voidstalker",
@@ -4364,7 +4291,6 @@ NS.RegisterNamedMob(126885, {
         { "Status", "Killable" },
     },
     summary = [=[Umbraliss is a rare elite voidstalker located in the Umbra Hollows in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254074,
@@ -4402,7 +4328,7 @@ NS.RegisterNamedMob(126885, {
 -- === END: 126885 ===
 
 -- === ENTRY: 128046 ===
--- generated: 3c8c0e497c79
+-- generated: d21f8365ee60
 NS.RegisterNamedMob(128046, {
     name = "Void Terror (Mac'Aree)",
     subtitle = "Tentacle",
@@ -4416,7 +4342,6 @@ NS.RegisterNamedMob(128046, {
         { "Status", "Killable" },
     },
     summary = [=[Void Terrors are tentacles located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crush",
@@ -4431,7 +4356,7 @@ NS.RegisterNamedMob(128046, {
 -- === END: 128046 ===
 
 -- === ENTRY: 128319 ===
--- generated: c5efc2393273
+-- generated: fe7bcdec9498
 NS.RegisterNamedMob(128319, {
     name = "Unstable Dark Matter",
     subtitle = "Named Creature",
@@ -4443,7 +4368,6 @@ NS.RegisterNamedMob(128319, {
         { "Location", "Eredath; Seat of the Triumvirate" },
     },
     summary = [=[Unstable Dark Matters are located in Eredath and the Seat of the Triumvirate.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254611,
@@ -4482,7 +4406,7 @@ NS.RegisterNamedMob(125495, {
 -- === END: 125495 ===
 
 -- === ENTRY: void_discharge ===
--- generated: 30f681db5c30
+-- generated: 176f292d2a78
 NS.RegisterNamedMob("void_discharge", {
     name = "Void Discharge",
     subtitle = "Ooze",
@@ -4496,7 +4420,6 @@ NS.RegisterNamedMob("void_discharge", {
         { "Status", "Killable" },
     },
     summary = [=[Void Discharges are void oozelings located in the Seat of the Triumvirate in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254602,
@@ -4519,7 +4442,7 @@ NS.RegisterNamedMob("void_discharge", {
 -- === END: void_discharge ===
 
 -- === ENTRY: 126867 ===
--- generated: 9f1e1757d4ca
+-- generated: 9bb35a38e5b2
 NS.RegisterNamedMob(126867, {
     name = "Venomtail Skyfin",
     subtitle = "Mana ray · Burning Legion",
@@ -4534,7 +4457,6 @@ NS.RegisterNamedMob(126867, {
         { "Status", "Killable" },
     },
     summary = [=[Venomtail Skyfin is a mana ray located in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254046,
@@ -4608,7 +4530,7 @@ NS.RegisterNamedMob(122015, {
 -- === END: 122015 ===
 
 -- === ENTRY: 122946 ===
--- generated: b6b358bea092
+-- generated: 0ce0bfb6ae15
 NS.RegisterNamedMob(122946, {
     name = "Voidling (Mac'Aree)",
     subtitle = "Fleshbeast",
@@ -4622,7 +4544,6 @@ NS.RegisterNamedMob(122946, {
         { "Status", "Killable" },
     },
     summary = [=[Voidlings are fleshbeasts located at the Isolon Basin in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252708,
@@ -4656,7 +4577,7 @@ NS.RegisterNamedMob(119761, {
 -- === END: 119761 ===
 
 -- === ENTRY: 123889 ===
--- generated: fabb5986e445
+-- generated: aff54741030b
 NS.RegisterNamedMob(123889, {
     name = "Void Image",
     subtitle = "Void ethereal · Shadowguard",
@@ -4673,7 +4594,6 @@ NS.RegisterNamedMob(123889, {
     summary = [=[
         Void Images are void ethereal projections summoned when Captain Faruq in Eredath and Void-Blade Zedaat in the cast Void Slip.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246483,
@@ -4709,7 +4629,7 @@ NS.RegisterNamedMob(125499, {
 -- === END: 125499 ===
 
 -- === ENTRY: 124440 ===
--- generated: 2b5d155bed3d
+-- generated: 250556d33bf0
 NS.RegisterNamedMob(124440, {
     name = "Overseer Y'Beda",
     subtitle = "Doommaiden · Burning Legion",
@@ -4724,7 +4644,6 @@ NS.RegisterNamedMob(124440, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Y'Beda is a doommaiden located at Arinor Gardens in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252668,
@@ -4778,7 +4697,7 @@ NS.RegisterNamedMob(124440, {
 -- === END: 124440 ===
 
 -- === ENTRY: 126908 ===
--- generated: 4e765a54d1ad
+-- generated: f66458f769de
 NS.RegisterNamedMob(126908, {
     name = "Zul'tan the Numerous",
     subtitle = "Ur'zul",
@@ -4792,7 +4711,6 @@ NS.RegisterNamedMob(126908, {
         { "Status", "Killable" },
     },
     summary = [=[Zul'tan the Numerous is an ur'zul located at the Praetorium in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254216,
@@ -4817,7 +4735,7 @@ NS.RegisterNamedMob(126908, {
 -- === END: 126908 ===
 
 -- === ENTRY: 125497 ===
--- generated: ceb3f1fbeeeb
+-- generated: 06de3c9f25ec
 NS.RegisterNamedMob(125497, {
     name = "Overseer Y'Sorna",
     subtitle = "Doommaiden · Burning Legion",
@@ -4832,7 +4750,6 @@ NS.RegisterNamedMob(125497, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Y'Sorna is a doommaiden located at Arinor Gardens in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238637,
@@ -4884,7 +4801,7 @@ NS.RegisterNamedMob(125497, {
 -- === END: 125497 ===
 
 -- === ENTRY: 126910 ===
--- generated: 965789b2f498
+-- generated: 213dfee8a714
 NS.RegisterNamedMob(126910, {
     name = "Commander Xethgar",
     subtitle = "Fel lord · Burning Legion",
@@ -4899,7 +4816,6 @@ NS.RegisterNamedMob(126910, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Xethgar is a fel lord located at Kil'jaeden's Terrace in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223421,
@@ -5022,7 +4938,7 @@ NS.RegisterNamedMob("warpstalker_runt", {
 -- === END: warpstalker_runt ===
 
 -- === ENTRY: 125498 ===
--- generated: e7f24508cbca
+-- generated: 85ce2850c5e9
 NS.RegisterNamedMob(125498, {
     name = "Overseer Y'Morna",
     subtitle = "Doommaiden",
@@ -5036,7 +4952,6 @@ NS.RegisterNamedMob(125498, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Y'Morna is a doommaiden located at the Arinor Gardens in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222631,
@@ -5095,7 +5010,7 @@ NS.RegisterNamedMob(125498, {
 -- === END: 125498 ===
 
 -- === ENTRY: 126152 ===
--- generated: 20028b2f6f1f
+-- generated: 600b7d560789
 NS.RegisterNamedMob(126152, {
     name = "General Zah'd",
     subtitle = "Void ethereal · Shadowguard",
@@ -5110,7 +5025,6 @@ NS.RegisterNamedMob(126152, {
         { "Status", "Killable" },
     },
     summary = [=[General Zah'd is a void ethereal located in Shadowguard Incursion in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254598,
@@ -5140,7 +5054,7 @@ NS.RegisterNamedMob(126152, {
 -- === END: 126152 ===
 
 -- === ENTRY: 126899 ===
--- generated: 2e32dcff1bc9
+-- generated: cfab2b0d2ee7
 NS.RegisterNamedMob(126899, {
     name = "Jed'hin Champion Vorusk",
     subtitle = "Eredar",
@@ -5156,7 +5070,6 @@ NS.RegisterNamedMob(126899, {
     summary = [=[
         Jed'hin Champion Vorusk is an eredar echo located on the staircase leading up to the Seat of the Triumvirate above the Circle of Aspirants in Eredath. He was a Jed'hin champion and a disciple of Kil'jaeden.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254163,
@@ -5188,7 +5101,7 @@ NS.RegisterNamedMob(126899, {
 -- === END: 126899 ===
 
 -- === ENTRY: 122838 ===
--- generated: 2d92759ecb7a
+-- generated: 12bf3ee4702c
 NS.RegisterNamedMob(122838, {
     name = "Shadowcaster Voruun",
     subtitle = "Broken · Void-Touched",
@@ -5203,7 +5116,6 @@ NS.RegisterNamedMob(122838, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowcaster Voruun is a Broken located in the Ruins of Oronaar in Eredath.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252476,

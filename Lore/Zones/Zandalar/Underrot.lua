@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 133663 ===
--- generated: e7d43c34daea
+-- generated: 30af1bd3f924
 NS.RegisterNamedMob(133663, {
     name = "Fanatical Headhunter",
     subtitle = "Blood troll",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(133663, {
         { "Status", "Killable" },
     },
     summary = [=[Fanatical Headhunters are blood trolls located in the Sanctuary of Blood in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265376,
@@ -37,7 +36,7 @@ NS.RegisterNamedMob(133663, {
 -- === END: 133663 ===
 
 -- === ENTRY: 131436 ===
--- generated: eda7304f02bc
+-- generated: 27ef2bc43b37
 NS.RegisterNamedMob(131436, {
     name = "Chosen Blood Matron",
     subtitle = "Dire troll",
@@ -51,7 +50,6 @@ NS.RegisterNamedMob(131436, {
         { "Status", "Killable" },
     },
     summary = [=[Chosen Blood Matrons are blood dire trolls located in the Sanctuary of Blood in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265016,
@@ -75,7 +73,7 @@ NS.RegisterNamedMob(131436, {
 -- === END: 131436 ===
 
 -- === ENTRY: 138740 ===
--- generated: e0f8ddf77e85
+-- generated: ad8d3da7e2a7
 NS.RegisterNamedMob(138740, {
     name = "Musashitake",
     subtitle = "Fungarian",
@@ -89,7 +87,6 @@ NS.RegisterNamedMob(138740, {
         { "Status", "Killable" },
     },
     summary = [=[Musashitake is a fungarian located in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272786,
@@ -119,7 +116,7 @@ NS.RegisterNamedMob(138740, {
 -- === END: 138740 ===
 
 -- === ENTRY: 133912 ===
--- generated: f322c22dcea0
+-- generated: 3ecec11ceb81
 NS.RegisterNamedMob(133912, {
     name = "Bloodsworn Defiler",
     subtitle = "Troll lich",
@@ -136,7 +133,6 @@ NS.RegisterNamedMob(133912, {
     summary = [=[
         Bloodsworn Defilers are troll liches located in the Ruins of Xal'vor and Ruin's Descent in the Underrot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265487,
@@ -164,7 +160,7 @@ NS.RegisterNamedMob(133912, {
 -- === END: 133912 ===
 
 -- === ENTRY: 134701 ===
--- generated: 0a5020b05e58
+-- generated: fa652f30a7de
 NS.RegisterNamedMob(134701, {
     name = "Blood Effigy",
     subtitle = "Blood troll",
@@ -178,7 +174,6 @@ NS.RegisterNamedMob(134701, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Effigies are blood troll effigies located in the Sanctuary of Blood in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260879,
@@ -206,7 +201,7 @@ NS.RegisterNamedMob(134701, {
 -- === END: 134701 ===
 
 -- === ENTRY: 133852 ===
--- generated: d8a7a9fc1d93
+-- generated: 5bb7bc079d94
 NS.RegisterNamedMob(133852, {
     name = "Living Rot (Underrot)",
     subtitle = "Ooze",
@@ -220,7 +215,6 @@ NS.RegisterNamedMob(133852, {
         { "Status", "Killable" },
     },
     summary = [=[Living Rots are oozelings located in the Sanctuary of Blood in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265668,
@@ -234,7 +228,7 @@ NS.RegisterNamedMob(133852, {
 -- === END: 133852 ===
 
 -- === ENTRY: 133870 ===
--- generated: 45fccfc04778
+-- generated: c6732d19ad99
 NS.RegisterNamedMob(133870, {
     name = "Diseased Lasher",
     subtitle = "Lasher",
@@ -248,7 +242,6 @@ NS.RegisterNamedMob(133870, {
         { "Status", "Killable" },
     },
     summary = [=[Diseased Lashers are lashers located in the Sanctuary of Blood in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278961,
@@ -264,7 +257,7 @@ NS.RegisterNamedMob(133870, {
 -- === END: 133870 ===
 
 -- === ENTRY: 131318 ===
--- generated: 7cd164da25dc
+-- generated: d52f13845f91
 NS.RegisterNamedMob(131318, {
     name = "Elder Leaxa",
     subtitle = "Blood troll · G'huun",
@@ -279,7 +272,6 @@ NS.RegisterNamedMob(131318, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Leaxa is the first boss of the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Taint of G'Huun",
@@ -379,7 +371,7 @@ NS.RegisterNamedMob(131318, {
 -- === END: 131318 ===
 
 -- === ENTRY: 133685 ===
--- generated: d4a92d54c5e4
+-- generated: 01ecdb8cee34
 NS.RegisterNamedMob(133685, {
     name = "Befouled Spirit",
     subtitle = "Enchanted tiki",
@@ -393,7 +385,6 @@ NS.RegisterNamedMob(133685, {
         { "Status", "Killable" },
     },
     summary = [=[Befouled Spirits are tiki masks located in the Sanctuary of Blood in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265568,
@@ -434,7 +425,7 @@ NS.RegisterNamedMob(137103, {
 -- === END: 137103 ===
 
 -- === ENTRY: 130909 ===
--- generated: 0263f4a97f53
+-- generated: ce64214fdb80
 NS.RegisterNamedMob(130909, {
     name = "Fetid Maggot",
     subtitle = "Larva",
@@ -448,7 +439,6 @@ NS.RegisterNamedMob(130909, {
         { "Status", "Killable" },
     },
     summary = [=[Fetid Maggots are larvae located in the Sanctuary of Blood in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265540,
@@ -462,7 +452,7 @@ NS.RegisterNamedMob(130909, {
 -- === END: 130909 ===
 
 -- === ENTRY: 131817 ===
--- generated: 676e976b11e0
+-- generated: 68d905b9e71a
 NS.RegisterNamedMob(131817, {
     name = "Cragmaw the Infested",
     subtitle = "Crawg · G'huun",
@@ -477,7 +467,6 @@ NS.RegisterNamedMob(131817, {
         { "Status", "Killable" },
     },
     summary = [=[Cragmaw the Infested is the second boss of the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Infested",
@@ -553,7 +542,7 @@ NS.RegisterNamedMob(131817, {
 -- === END: 131817 ===
 
 -- === ENTRY: 133835 ===
--- generated: f7ac60f098d8
+-- generated: cda51d0ed989
 NS.RegisterNamedMob(133835, {
     name = "Feral Bloodswarmer",
     subtitle = "Dreadtick",
@@ -567,7 +556,6 @@ NS.RegisterNamedMob(133835, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Bloodswarmers are dreadticks located in the Sanctuary of Blood in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266106,
@@ -588,7 +576,7 @@ NS.RegisterNamedMob(133835, {
 -- === END: 133835 ===
 
 -- === ENTRY: 138281 ===
--- generated: 6b72ee3623d4
+-- generated: 5defca983201
 NS.RegisterNamedMob(138281, {
     name = "Faceless Corruptor (Underrot)",
     subtitle = "N'raqi",
@@ -602,7 +590,6 @@ NS.RegisterNamedMob(138281, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Corruptors are n'raqi located in Ruin's Descent in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272592,
@@ -621,7 +608,7 @@ NS.RegisterNamedMob(138281, {
 -- === END: 138281 ===
 
 -- === ENTRY: 138187 ===
--- generated: 5ae44fdbdc05
+-- generated: 6bab252bdc04
 NS.RegisterNamedMob(138187, {
     name = "Grotesque Horror",
     subtitle = "Tentacle",
@@ -635,7 +622,6 @@ NS.RegisterNamedMob(138187, {
         { "Status", "Killable" },
     },
     summary = [=[Grotesque Horrors are tentacles located in the Ruins of Xal'vor and Ruin's Descent in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272180,
@@ -649,7 +635,7 @@ NS.RegisterNamedMob(138187, {
 -- === END: 138187 ===
 
 -- === ENTRY: 132051 ===
--- generated: eae1c5ef2989
+-- generated: 3d2213690740
 NS.RegisterNamedMob(132051, {
     name = "Blood Tick",
     subtitle = "Dreadtick",
@@ -666,7 +652,6 @@ NS.RegisterNamedMob(132051, {
     summary = [=[
         Blood Ticks are dreadticks located in the Sanctuary of Blood in the Underrot as part of the Cragmaw the Infested encounter. During the fight, the blood ticks are expelled from its body, and need to be stomped on before they metamorphose into full blood ticks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278637,
@@ -687,7 +672,7 @@ NS.RegisterNamedMob(132051, {
 -- === END: 132051 ===
 
 -- === ENTRY: 131492 ===
--- generated: 91f1ca4a0c2b
+-- generated: 84b0b10ddd2d
 NS.RegisterNamedMob(131492, {
     name = "Devout Blood Priest",
     subtitle = "Blood troll",
@@ -701,7 +686,6 @@ NS.RegisterNamedMob(131492, {
         { "Status", "Killable" },
     },
     summary = [=[Devout Blood Priests are blood trolls located in the Sanctuary of Blood in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265084,
@@ -727,7 +711,7 @@ NS.RegisterNamedMob(131492, {
 -- === END: 131492 ===
 
 -- === ENTRY: 134284 ===
--- generated: 6d49e9e9e39d
+-- generated: e7eb410a779a
 NS.RegisterNamedMob(134284, {
     name = "Fallen Deathspeaker",
     subtitle = "Zandalari troll",
@@ -743,7 +727,6 @@ NS.RegisterNamedMob(134284, {
     summary = [=[
         Fallen Deathspeakers are Zandalari trolls located in the Ruins of Xal'vor and Ruin's Descent in the Underrot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272183,
@@ -767,7 +750,7 @@ NS.RegisterNamedMob(134284, {
 -- === END: 134284 ===
 
 -- === ENTRY: 140593 ===
--- generated: 7d1ee5ec6046
+-- generated: 06de2d93221c
 NS.RegisterNamedMob(140593, {
     name = "Restless Horror",
     subtitle = "Troll spectre",
@@ -781,7 +764,6 @@ NS.RegisterNamedMob(140593, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Horror is a troll spectre located in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275358,
@@ -811,7 +793,7 @@ NS.RegisterNamedMob(140593, {
 -- === END: 140593 ===
 
 -- === ENTRY: 133007 ===
--- generated: 892d1f901658
+-- generated: 8cb46ed4f029
 NS.RegisterNamedMob(133007, {
     name = "Unbound Abomination",
     subtitle = "Blood abomination",
@@ -827,7 +809,6 @@ NS.RegisterNamedMob(133007, {
     summary = [=[
         Unbound Abomination is the last boss of the Underrot. The creature itself is made of underrot, G'huun's corruption in Nazmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Barrier",
@@ -950,7 +931,7 @@ NS.RegisterNamedMob(133007, {
 -- === END: 133007 ===
 
 -- === ENTRY: 131383 ===
--- generated: 5be6903d3ec8
+-- generated: 2d51c5d6f2e3
 NS.RegisterNamedMob(131383, {
     name = "Sporecaller Zancha",
     subtitle = "G'huun",
@@ -964,7 +945,6 @@ NS.RegisterNamedMob(131383, {
         { "Status", "Killable" },
     },
     summary = [=[Sporecaller Zancha is the third boss of the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Boundless Rot",
@@ -1081,7 +1061,7 @@ NS.RegisterNamedMob(137458, {
 -- === END: 137458 ===
 
 -- === ENTRY: 139194 ===
--- generated: cc489e8f8b3f
+-- generated: 6771cb6b2f72
 NS.RegisterNamedMob(139194, {
     name = "Rotmaw",
     subtitle = "Worm",
@@ -1095,7 +1075,6 @@ NS.RegisterNamedMob(139194, {
         { "Status", "Killable" },
     },
     summary = [=[Rotmaw is a worm located in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273475,
@@ -1119,7 +1098,7 @@ NS.RegisterNamedMob(139194, {
 -- === END: 139194 ===
 
 -- === ENTRY: 135169 ===
--- generated: 85ac7783d4df
+-- generated: bbf7210cb62c
 NS.RegisterNamedMob(135169, {
     name = "Spirit Drain Totem",
     subtitle = "Totem",
@@ -1135,7 +1114,6 @@ NS.RegisterNamedMob(135169, {
     summary = [=[
         Spirit Drain Totems are totems summoned by Bloodsworn Defilers in the Ruins of Xal'vor and Ruin's Descent in the Underrot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265511,
@@ -1149,7 +1127,7 @@ NS.RegisterNamedMob(135169, {
 -- === END: 135169 ===
 
 -- === ENTRY: 131402 ===
--- generated: 9114808a6704
+-- generated: f49025038618
 NS.RegisterNamedMob(131402, {
     name = "Underrot Tick",
     subtitle = "Dreadtick",
@@ -1163,7 +1141,6 @@ NS.RegisterNamedMob(131402, {
         { "Status", "Killable" },
     },
     summary = [=[Underrot Ticks are dreadticks located in the Sanctuary of Blood in the Underrot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278637,
@@ -1182,7 +1159,7 @@ NS.RegisterNamedMob(131402, {
 -- === END: 131402 ===
 
 -- === ENTRY: 138338 ===
--- generated: c9989939ce7b
+-- generated: b6509bfd39d7
 NS.RegisterNamedMob(138338, {
     name = "Reanimated Guardian",
     subtitle = "Skeletal troll",
@@ -1199,7 +1176,6 @@ NS.RegisterNamedMob(138338, {
     summary = [=[
         Reanimated Guardians are skeletal trolls located in the Ruins of Xal'vor and Ruin's Descent in the Underrot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266201,

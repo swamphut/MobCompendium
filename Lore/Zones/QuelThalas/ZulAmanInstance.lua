@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 24374 ===
--- generated: 8a2c1c9aaafc
+-- generated: eb4b87c7db2d
 NS.RegisterNamedMob(24374, {
     name = "Amani'shi Berserker",
     subtitle = "Dire troll · Amani'shi, Amani tribe",
@@ -26,7 +26,6 @@ NS.RegisterNamedMob(24374, {
         - Stun
         - Any form of Crowd Control
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97557,
@@ -66,7 +65,7 @@ NS.RegisterNamedMob(24374, {
 -- === END: 24374 ===
 
 -- === ENTRY: 24059 ===
--- generated: 2b9a194186ae
+-- generated: 1b36b767ef0c
 NS.RegisterNamedMob(24059, {
     name = "Amani'shi Beast Tamer",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -81,7 +80,6 @@ NS.RegisterNamedMob(24059, {
         { "Status", "Killable" },
     },
     summary = [=[Amani'shi Beast Tamers are Amani forest trolls located in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43359,
@@ -108,7 +106,7 @@ NS.RegisterNamedMob(24059, {
 -- === END: 24059 ===
 
 -- === ENTRY: 23822 ===
--- generated: 91f40f80eaf4
+-- generated: 1dcd41a98824
 NS.RegisterNamedMob(23822, {
     name = "Amani Protective Ward",
     subtitle = "Totem · Amani tribe",
@@ -120,7 +118,6 @@ NS.RegisterNamedMob(23822, {
         { "Affiliation", "Amani tribe" },
     },
     summary = [=[Amani Protective Wards are totems summoned by Amani'shi Medicine Men in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42479,
@@ -134,7 +131,7 @@ NS.RegisterNamedMob(23822, {
 -- === END: 23822 ===
 
 -- === ENTRY: 24217 ===
--- generated: eb4f4eaca4ee
+-- generated: 0e2985a9dfb8
 NS.RegisterNamedMob(24217, {
     name = "Amani Bear Mount",
     subtitle = "Brown bear · Amani tribe, Amani'shi",
@@ -153,7 +150,6 @@ NS.RegisterNamedMob(24217, {
 
         The mounts separate from the trolls around 16-20% health and the bear has 80-85%. The bears can be crowd controlled.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42747,
@@ -199,7 +195,7 @@ NS.RegisterNamedMob(23757, {
 -- === END: 23757 ===
 
 -- === ENTRY: 23597 ===
--- generated: b53c33092f97
+-- generated: 19878ea075f0
 NS.RegisterNamedMob(23597, {
     name = "Amani'shi Guardian",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -218,7 +214,6 @@ NS.RegisterNamedMob(23597, {
 
         They are found in pairs, and call non-elite adds when engaged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -262,7 +257,7 @@ NS.RegisterNamedMob(23597, {
 -- === END: 23597 ===
 
 -- === ENTRY: 23598 ===
--- generated: 4cad798e6feb
+-- generated: 8e6ff957bf97
 NS.RegisterNamedMob(23598, {
     name = "Amani Dragonhawk Hatchling",
     subtitle = "Dragonhawk · Amani tribe",
@@ -278,7 +273,6 @@ NS.RegisterNamedMob(23598, {
     summary = [=[
         Amani Dragonhawk Hatchlings can be found in Zul'Aman. They are spawned during the boss fight with Jan'alai.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Buffet",
@@ -293,7 +287,7 @@ NS.RegisterNamedMob(23598, {
 -- === END: 23598 ===
 
 -- === ENTRY: 24159 ===
--- generated: a4f2fbc0860e
+-- generated: 74b3cac108cc
 NS.RegisterNamedMob(24159, {
     name = "Amani Eagle",
     subtitle = "Eagle · Amani tribe",
@@ -308,7 +302,6 @@ NS.RegisterNamedMob(24159, {
     summary = [=[
         Amani Eagless are eagles spawns during the gauntlet that you must clear to get to Akil'zon; roughly 4 are summoned every 10–15 seconds through the gauntlet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43517,
@@ -326,7 +319,7 @@ NS.RegisterNamedMob(24159, {
 -- === END: 24159 ===
 
 -- === ENTRY: 24065 ===
--- generated: d5863fc6637c
+-- generated: 4f4ffa861d28
 NS.RegisterNamedMob(24065, {
     name = "Amani'shi Handler",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -341,7 +334,6 @@ NS.RegisterNamedMob(24065, {
         { "Status", "Killable" },
     },
     summary = [=[Amani'shi Handlers are Amani forest trolls located in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43362,
@@ -377,7 +369,7 @@ NS.RegisterNamedMob(24065, {
 -- === END: 24065 ===
 
 -- === ENTRY: 24530 ===
--- generated: 7d29c6de95a0
+-- generated: 6a6818c49528
 NS.RegisterNamedMob(24530, {
     name = "Amani Elder Lynx",
     subtitle = "Lynx · Amani tribe",
@@ -392,7 +384,6 @@ NS.RegisterNamedMob(24530, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Elder Lynx are lynx found in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43357,
@@ -423,7 +414,7 @@ NS.RegisterNamedMob(24530, {
 -- === END: 24530 ===
 
 -- === ENTRY: 23542 ===
--- generated: 1fe817ad9dde
+-- generated: 158bbf245257
 NS.RegisterNamedMob(23542, {
     name = "Amani'shi Axe Thrower",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -440,7 +431,6 @@ NS.RegisterNamedMob(23542, {
     summary = [=[
         Amani-shi Axe Throwers are forest trolls located in Zul'Aman. They are frequently paired with Amani'shi Tribesmen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42332,
@@ -469,7 +459,7 @@ NS.RegisterNamedMob(23542, {
 -- === END: 23542 ===
 
 -- === ENTRY: 23834 ===
--- generated: 7659944ce609
+-- generated: fe4931bd97c1
 NS.RegisterNamedMob(23834, {
     name = "Amani Dragonhawk",
     subtitle = "Dragonhawk · Amani tribe",
@@ -486,7 +476,6 @@ NS.RegisterNamedMob(23834, {
     summary = [=[
         Amani Dragonhawks are dragonhawks found in Zul'Aman. They only appear as trash between the bear boss, Nalorakk and the dragonhawk boss, Jan'alai. They are normal trash that can be easily tanked, a decently geared protection paladin can handle four or five. The only real concern these Dragonhawks contain is that they can see stealth, so if an Amani'shi Scout is nearby you cannot use stealth to stun the scout because of the close proximity the Dragonhawks are. In these types of situations a warrior should charge the scout, or a feral druid should Feral Charge the scout.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43294,
@@ -500,7 +489,7 @@ NS.RegisterNamedMob(23834, {
 -- === END: 23834 ===
 
 -- === ENTRY: 24047 ===
--- generated: 5e1553f4fdb2
+-- generated: 4cae63e5bb56
 NS.RegisterNamedMob(24047, {
     name = "Amani Crocolisk",
     subtitle = "Crocolisk",
@@ -512,7 +501,6 @@ NS.RegisterNamedMob(24047, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Crocolisks are crocolisks found along the river in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43353,
@@ -533,7 +521,7 @@ NS.RegisterNamedMob(24047, {
 -- === END: 24047 ===
 
 -- === ENTRY: 23574 ===
--- generated: c461af103c90
+-- generated: 6d9e78731471
 NS.RegisterNamedMob(23574, {
     name = "Akil'zon (tactics)",
     subtitle = "Forest troll · Amani tribe, Amani Empire",
@@ -548,7 +536,6 @@ NS.RegisterNamedMob(23574, {
         { "Status", "Killable" },
     },
     summary = [=[Akil'zon is a boss in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Static Disruption",
@@ -626,7 +613,7 @@ NS.RegisterNamedMob(23574, {
 -- === END: 23574 ===
 
 -- === ENTRY: 24064 ===
--- generated: b499f335508b
+-- generated: 071913b9cff4
 NS.RegisterNamedMob(24064, {
     name = "Amani Lynx Cub",
     subtitle = "Lynx · Amani tribe",
@@ -641,7 +628,6 @@ NS.RegisterNamedMob(24064, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Lynx Cubs are lynxes found in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43317,
@@ -701,7 +687,7 @@ NS.RegisterNamedMob(24043, {
 -- === END: 24043 ===
 
 -- === ENTRY: 52638 ===
--- generated: 647950ee76ed
+-- generated: 255573d039ba
 NS.RegisterNamedMob(52638, {
     name = "Amani Kidnapper",
     subtitle = "Eagle · Amani tribe",
@@ -716,7 +702,6 @@ NS.RegisterNamedMob(52638, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Kidnappers are eagles summoned periodically during the encounter with Akil'zon in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97318,
@@ -738,7 +723,7 @@ NS.RegisterNamedMob(52638, {
 -- === END: 52638 ===
 
 -- === ENTRY: 23584 ===
--- generated: 3409f76417d2
+-- generated: 6182a81613e0
 NS.RegisterNamedMob(23584, {
     name = "Amani Bear",
     subtitle = "Brown bear · Amani tribe",
@@ -755,7 +740,6 @@ NS.RegisterNamedMob(23584, {
     summary = [=[
         Amani Bears are brown bears living in Zul'Aman, found in pairs, and have a very short aggro radius, making them easy to pull. They are also quite slow, running only marginally faster than players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42747,
@@ -778,7 +762,7 @@ NS.RegisterNamedMob(23584, {
 -- === END: 23584 ===
 
 -- === ENTRY: 24338 ===
--- generated: e900d375860a
+-- generated: 1a946bb091c7
 NS.RegisterNamedMob(24338, {
     name = "Amani Snake",
     subtitle = "Snake · Amani tribe",
@@ -792,7 +776,6 @@ NS.RegisterNamedMob(24338, {
         { "Location", "Zul'Aman" },
     },
     summary = [=[Amani Snakes appear during the Hex Lord Malacrass encounter in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crippling Poison",
@@ -809,7 +792,7 @@ NS.RegisterNamedMob(24338, {
 -- === END: 24338 ===
 
 -- === ENTRY: 23596 ===
--- generated: c64631e4f175
+-- generated: c0ff9350931e
 NS.RegisterNamedMob(23596, {
     name = "Amani'shi Flame Caster",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -824,7 +807,6 @@ NS.RegisterNamedMob(23596, {
         { "Status", "Killable" },
     },
     summary = [=[Amani'shi Flame Casters are forest trolls found in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43242,
@@ -930,7 +912,7 @@ NS.RegisterNamedMob(24175, {
 -- === END: 24175 ===
 
 -- === ENTRY: 24180 ===
--- generated: 48f0f89a8355
+-- generated: 6c2c446c7bf4
 NS.RegisterNamedMob(24180, {
     name = "Amani'shi Protector",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -945,7 +927,6 @@ NS.RegisterNamedMob(24180, {
         { "Status", "Killable" },
     },
     summary = [=[Amani'shi Protectors are Amani forest trolls located in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -976,7 +957,7 @@ NS.RegisterNamedMob(24180, {
 -- === END: 24180 ===
 
 -- === ENTRY: 24179 ===
--- generated: 68756e9728a1
+-- generated: bd563b741428
 NS.RegisterNamedMob(24179, {
     name = "Amani'shi Wind Walker",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -995,7 +976,6 @@ NS.RegisterNamedMob(24179, {
 
         These mobs are generally found with 1-2 other trolls, including a Amani'shi Medicine Man.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43527,
@@ -1037,7 +1017,7 @@ NS.RegisterNamedMob(24179, {
 -- === END: 24179 ===
 
 -- === ENTRY: 23581 ===
--- generated: b5fc6dcfb7f7
+-- generated: 1f0607902133
 NS.RegisterNamedMob(23581, {
     name = "Amani'shi Medicine Man",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -1056,7 +1036,6 @@ NS.RegisterNamedMob(23581, {
 
         These mobs are generally found with 1-2 other trolls, including a Amani'shi Wind Walker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42477,
@@ -1104,7 +1083,7 @@ NS.RegisterNamedMob(23581, {
 -- === END: 23581 ===
 
 -- === ENTRY: 23586 ===
--- generated: 115f34a125b3
+-- generated: 54669cb63176
 NS.RegisterNamedMob(23586, {
     name = "Amani'shi Scout",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -1119,7 +1098,6 @@ NS.RegisterNamedMob(23586, {
         { "Status", "Killable" },
     },
     summary = [=[Amani'shi Scouts are Amani forest trolls located in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42177,
@@ -1174,7 +1152,7 @@ NS.RegisterNamedMob(23586, {
 -- === END: 23586 ===
 
 -- === ENTRY: 23587 ===
--- generated: 3dd71526010c
+-- generated: edb324c22a39
 NS.RegisterNamedMob(23587, {
     name = "Amani'shi Reinforcement",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -1193,7 +1171,6 @@ NS.RegisterNamedMob(23587, {
 
         These mobs are summoned when an Amani'shi Scout reaches a drum. Each scout will summon 2 Amani'shi Reinforcements.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32323,
@@ -1212,7 +1189,7 @@ NS.RegisterNamedMob(23587, {
 -- === END: 23587 ===
 
 -- === ENTRY: 24246 ===
--- generated: a6e6a189d70e
+-- generated: ee5a0d693096
 NS.RegisterNamedMob(24246, {
     name = "Darkheart (wraith)",
     subtitle = "Wraith",
@@ -1226,7 +1203,6 @@ NS.RegisterNamedMob(24246, {
     summary = [=[
         Darkheart is a wraith found in Zul'Aman as one of the possible adds for Hex Lord Malacrass. It uses melee attacks and has an AoE fear spell. It can be shackled by a Priest or feared by a Paladin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43590,
@@ -1247,7 +1223,7 @@ NS.RegisterNamedMob(24246, {
 -- === END: 24246 ===
 
 -- === ENTRY: 23582 ===
--- generated: e870d5c0058b
+-- generated: 441033714c1e
 NS.RegisterNamedMob(23582, {
     name = "Amani'shi Tribesman",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -1262,7 +1238,6 @@ NS.RegisterNamedMob(23582, {
         { "Status", "Killable" },
     },
     summary = [=[Amani'shi Tribesmen are Amani forest trolls located in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 42495,
@@ -1287,7 +1262,7 @@ NS.RegisterNamedMob(23582, {
 -- === END: 23582 ===
 
 -- === ENTRY: 23774 ===
--- generated: bd1d16dfb1d6
+-- generated: e2442365dc39
 NS.RegisterNamedMob(23774, {
     name = "Amani'shi Trainer",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -1302,7 +1277,6 @@ NS.RegisterNamedMob(23774, {
         { "Status", "Killable" },
     },
     summary = [=[Amani'shi Trainers are Amani forest trolls located in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43292,
@@ -1357,7 +1331,7 @@ NS.RegisterNamedMob(53021, {
 -- === END: 53021 ===
 
 -- === ENTRY: 23889 ===
--- generated: a4f3fbc62615
+-- generated: 9550fb5901aa
 NS.RegisterNamedMob(23889, {
     name = "Amani'shi Savage",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -1372,7 +1346,6 @@ NS.RegisterNamedMob(23889, {
         { "Status", "Killable" },
     },
     summary = [=[Amani'shi Savages are Amani forest trolls located in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -1404,7 +1377,7 @@ NS.RegisterNamedMob(23889, {
 -- === END: 23889 ===
 
 -- === ENTRY: 24549 ===
--- generated: 56d47f0077c2
+-- generated: fa6a67aa6800
 NS.RegisterNamedMob(24549, {
     name = "Amani'shi Tempest",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -1421,7 +1394,6 @@ NS.RegisterNamedMob(24549, {
     summary = [=[
         The Amani'shi Tempest is an Amani forest troll found on the steps at the top of the ramp leading to Akil'zon in .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97496,
@@ -1442,7 +1414,7 @@ NS.RegisterNamedMob(24549, {
 -- === END: 24549 ===
 
 -- === ENTRY: 24225 ===
--- generated: 0226c2ab93b9
+-- generated: e3ec435e06e5
 NS.RegisterNamedMob(24225, {
     name = "Amani'shi Warrior",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -1457,7 +1429,6 @@ NS.RegisterNamedMob(24225, {
         { "Status", "Killable" },
     },
     summary = [=[Amani'shi Warriors are Amani forest trolls found in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43519,
@@ -1476,7 +1447,7 @@ NS.RegisterNamedMob(24225, {
 -- === END: 24225 ===
 
 -- === ENTRY: 24240 ===
--- generated: f3b0b2d516e9
+-- generated: 2ccd8a83604b
 NS.RegisterNamedMob(24240, {
     name = "Alyson Antille",
     subtitle = "Blood elf",
@@ -1490,7 +1461,6 @@ NS.RegisterNamedMob(24240, {
     summary = [=[
         Alyson Antille is one of several potential adds in the Hex Lord Malacrass encounter in . She is a healer and can be polymorphed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Torrent",
@@ -1511,7 +1481,7 @@ NS.RegisterNamedMob(24240, {
 -- === END: 24240 ===
 
 -- === ENTRY: 23580 ===
--- generated: d8dc67426dc9
+-- generated: 1276cdead74e
 NS.RegisterNamedMob(23580, {
     name = "Amani'shi Warbringer",
     subtitle = "Forest troll · Amani tribe, Amani'shi",
@@ -1528,7 +1498,6 @@ NS.RegisterNamedMob(23580, {
     summary = [=[
         Amani'shi Warbringers are Amani forest trolls located in Zul'Aman. They are mounted on Amani Bear Mounts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43273,
@@ -1706,7 +1675,7 @@ NS.RegisterNamedMob(23863, {
 -- === END: 23863 ===
 
 -- === ENTRY: 23577 ===
--- generated: c0b92c30ac9d
+-- generated: 46dbc115f6ce
 NS.RegisterNamedMob(23577, {
     name = "Halazzi (tactics)",
     subtitle = "Forest troll · Witherbark tribe, Amani Empire",
@@ -1723,7 +1692,6 @@ NS.RegisterNamedMob(23577, {
     summary = [=[
         Halazzi is a boss in the Cataclysm version of Zul'Aman. He is considered the fourth boss of the instance and can be found on the altar to the northeast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -1834,7 +1802,7 @@ NS.RegisterNamedMob(23577, {
 -- === END: 23577 ===
 
 -- === ENTRY: 24244 ===
--- generated: e44b43507d37
+-- generated: 671729bb5d29
 NS.RegisterNamedMob(24244, {
     name = "Gazakroth",
     subtitle = "Fel imp",
@@ -1846,7 +1814,6 @@ NS.RegisterNamedMob(24244, {
         { "Status", "Killable" },
     },
     summary = [=[Gazakroth is found in as one of the possible adds for Hex Lord Malacrass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43584,
@@ -1878,7 +1845,7 @@ NS.RegisterNamedMob(52827, {
 -- === END: 52827 ===
 
 -- === ENTRY: 24138 ===
--- generated: e23f9320aabf
+-- generated: 964a2bf67ac4
 NS.RegisterNamedMob(24138, {
     name = "Tamed Amani Crocolisk",
     subtitle = "Crocolisk · Amani tribe",
@@ -1891,7 +1858,6 @@ NS.RegisterNamedMob(24138, {
         { "Status", "Killable" },
     },
     summary = [=[Tamed Amani Crocolisks are crocolisks found in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43353,
@@ -1912,7 +1878,7 @@ NS.RegisterNamedMob(24138, {
 -- === END: 24138 ===
 
 -- === ENTRY: 23576 ===
--- generated: 356d48aa8229
+-- generated: 42d4359a2fd0
 NS.RegisterNamedMob(23576, {
     name = "Nalorakk (tactics)",
     subtitle = "Forest troll · Amani tribe",
@@ -1929,7 +1895,6 @@ NS.RegisterNamedMob(23576, {
     summary = [=[
         Nalorakk is a boss in the Cataclysm version of Zul'Aman. He is considered the second boss of the instance and can be found on the altar to the southwest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brutal Strike",
@@ -2001,7 +1966,7 @@ NS.RegisterNamedMob(23576, {
 -- === END: 23576 ===
 
 -- === ENTRY: 23578 ===
--- generated: f538925c8fc1
+-- generated: 4a3f79079362
 NS.RegisterNamedMob(23578, {
     name = "Jan'alai (tactics)",
     subtitle = "Forest troll · Amani tribe",
@@ -2018,7 +1983,6 @@ NS.RegisterNamedMob(23578, {
     summary = [=[
         Jan'alai is a boss in the Cataclysm version of Zul'Aman. He is considered the third boss of the instance and can be found on the altar to the southeast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Breath",
@@ -2111,7 +2075,7 @@ NS.RegisterNamedMob(23578, {
 -- === END: 23578 ===
 
 -- === ENTRY: 24242 ===
--- generated: d229525ae24a
+-- generated: 52b983bfcade
 NS.RegisterNamedMob(24242, {
     name = "Slither",
     subtitle = "Snake",
@@ -2123,7 +2087,6 @@ NS.RegisterNamedMob(24242, {
         { "Status", "Killable" },
     },
     summary = [=[Slither is found in as one of the possible adds for Hex Lord Malacrass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43579,
@@ -2287,7 +2250,7 @@ NS.RegisterNamedMob(24239, {
 -- === END: 24239 ===
 
 -- === ENTRY: 24858 ===
--- generated: b20348cb4089
+-- generated: 127751002172
 NS.RegisterNamedMob(24858, {
     name = "Soaring Eagle (Zul'Aman)",
     subtitle = "Eagle",
@@ -2301,7 +2264,6 @@ NS.RegisterNamedMob(24858, {
         { "Status", "Killable" },
     },
     summary = [=[Soaring Eagles are eagles summoned during the Akil'zon fight in Zul'Aman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eagle Swoop",

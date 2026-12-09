@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 24722 ===
--- generated: 78c19e14122f
+-- generated: bc853b26252d
 NS.RegisterNamedMob(24722, {
     name = "Fel Crystal",
     subtitle = "Fel crystal",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(24722, {
     summary = [=[
         Fel Crystals are crystals filled with fel energy located within the Assembly Chamber in Magisters' Terrace. They feed the Wretched their magic addiction and play a role for the encounter with Selin Fireheart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44320,
@@ -38,7 +37,7 @@ NS.RegisterNamedMob(24722, {
 -- === END: 24722 ===
 
 -- === ENTRY: 24674 ===
--- generated: a4fb8f409d8d
+-- generated: b1ce9351e2a4
 NS.RegisterNamedMob(24674, {
     name = "Phoenix (Magisters' Terrace)",
     subtitle = "Phoenix",
@@ -53,7 +52,6 @@ NS.RegisterNamedMob(24674, {
     summary = [=[
         The Phoenix is summoned by Kael'thas in Magisters' Terrace. When killed, it will spawn a Phoenix Egg, which must be destroyed quickly lest the Phoenix be reborn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rebirth",
@@ -78,7 +76,7 @@ NS.RegisterNamedMob(24674, {
 -- === END: 24674 ===
 
 -- === ENTRY: 24656 ===
--- generated: 62fc4c7b5a31
+-- generated: 5c17c3feccad
 NS.RegisterNamedMob(24656, {
     name = "Fizzle",
     subtitle = "Imp",
@@ -94,7 +92,6 @@ NS.RegisterNamedMob(24656, {
     summary = [=[
         Fizzle is the imp pet of the warlock Ellrys Duskhallow which serves Kael'thas in the Magisters' Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44164,
@@ -132,7 +129,7 @@ NS.RegisterNamedMob(24675, {
 -- === END: 24675 ===
 
 -- === ENTRY: 24697 ===
--- generated: bf847d997207
+-- generated: 34f4c6169021
 NS.RegisterNamedMob(24697, {
     name = "Sister of Torment",
     subtitle = "Sayaad · Burning Legion",
@@ -149,7 +146,6 @@ NS.RegisterNamedMob(24697, {
     summary = [=[
         Sisters of Torment are sayaad located in the Magisters' Terrace. Enslave Demon can be used on these demons, which proves very useful.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44640,
@@ -175,7 +171,7 @@ NS.RegisterNamedMob(24697, {
 -- === END: 24697 ===
 
 -- === ENTRY: 24560 ===
--- generated: 00ea210b1fe3
+-- generated: a2781782a3d2
 NS.RegisterNamedMob(24560, {
     name = "Priestess Delrissa",
     subtitle = "Shivarra · Burning Legion",
@@ -194,7 +190,6 @@ NS.RegisterNamedMob(24560, {
 
         According to conversations between Dawnblade blood elves on Quel'Danas, Delrissa was the one who brought Kael'thas Sunstrider back to "health" after his defeat in Tempest Keep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Word: Pain",
@@ -419,7 +414,7 @@ NS.RegisterNamedMob(24715, {
 -- === END: 24715 ===
 
 -- === ENTRY: 24698 ===
--- generated: 22f8dc243853
+-- generated: 8e80e3af2d3e
 NS.RegisterNamedMob(24698, {
     name = "Ethereum Smuggler",
     subtitle = "Ethereal · Ethereum",
@@ -434,7 +429,6 @@ NS.RegisterNamedMob(24698, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereum Smugglers are elite ethereals located in the Magisters' Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ethereum Teleport",
@@ -452,7 +446,7 @@ NS.RegisterNamedMob(24698, {
 -- === END: 24698 ===
 
 -- === ENTRY: 24559 ===
--- generated: 8b043be0eba5
+-- generated: 440f23b95319
 NS.RegisterNamedMob(24559, {
     name = "Warlord Salaris",
     subtitle = "Naga · Burning Legion",
@@ -475,7 +469,6 @@ NS.RegisterNamedMob(24559, {
 
         He is crowd-controllable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Intercept",
@@ -534,7 +527,7 @@ NS.RegisterNamedMob(24559, {
 -- === END: 24559 ===
 
 -- === ENTRY: 24553 ===
--- generated: cf394fd82265
+-- generated: deaa3a13a890
 NS.RegisterNamedMob(24553, {
     name = "Apoko",
     subtitle = "Broken · Burning Legion",
@@ -555,7 +548,6 @@ NS.RegisterNamedMob(24553, {
 
         He is crowd-controllable, should be crowd-controlled the whole fight or killed quickly, as he heals hi teammates if left alone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Windfury Totem",
@@ -639,7 +631,7 @@ NS.RegisterNamedMob(24552, {
 -- === END: 24552 ===
 
 -- === ENTRY: 24558 ===
--- generated: 0aa7846cf8b1
+-- generated: bea0c7cd67c8
 NS.RegisterNamedMob(24558, {
     name = "Ellrys Duskhallow",
     subtitle = "Blood elf · Burning Legion",
@@ -660,7 +652,6 @@ NS.RegisterNamedMob(24558, {
 
         She is crowd-controllable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Seed of Corruption",
@@ -727,7 +718,7 @@ NS.RegisterNamedMob(24558, {
 -- === END: 24558 ===
 
 -- === ENTRY: 24696 ===
--- generated: 9642dba2a70a
+-- generated: a5bf8c382163
 NS.RegisterNamedMob(24696, {
     name = "Coilskar Witch",
     subtitle = "Naga · Coilskar tribe",
@@ -744,7 +735,6 @@ NS.RegisterNamedMob(24696, {
     summary = [=[
         Coilskar Witches are elite Coilskar naga located in the Magisters' Terrace. Susceptible to Mind Control.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee",
@@ -777,7 +767,7 @@ NS.RegisterNamedMob(24696, {
 -- === END: 24696 ===
 
 -- === ENTRY: 24557 ===
--- generated: aa4fde11ce23
+-- generated: 1c1b9f87d496
 NS.RegisterNamedMob(24557, {
     name = "Kagani Nightstrike",
     subtitle = "Blood elf · Burning Legion",
@@ -800,7 +790,6 @@ NS.RegisterNamedMob(24557, {
 
         He can do some damage to the healer and can cancel the healers heals. He should be killed early in the fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Backstab",
@@ -859,7 +848,7 @@ NS.RegisterNamedMob(24557, {
 -- === END: 24557 ===
 
 -- === ENTRY: 24554 ===
--- generated: 29ca6453d6d5
+-- generated: df9a90d272bc
 NS.RegisterNamedMob(24554, {
     name = "Eramas Brightblaze",
     subtitle = "Blood elf · Burning Legion",
@@ -878,7 +867,6 @@ NS.RegisterNamedMob(24554, {
 
         He is crowd-controllable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Snap Kick",
@@ -917,7 +905,7 @@ NS.RegisterNamedMob(24554, {
 -- === END: 24554 ===
 
 -- === ENTRY: 24723 ===
--- generated: faa323e3acde
+-- generated: dfcebfc7b45f
 NS.RegisterNamedMob(24723, {
     name = "Selin Fireheart",
     subtitle = "Felblood elf · Burning Legion",
@@ -936,7 +924,6 @@ NS.RegisterNamedMob(24723, {
 
         You are awarded 120 reputation with the Shattered Sun for killing him in normal. You are awarded 250 reputation with the Shattered Sun for killing him in heroic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drain Life",
@@ -1028,7 +1015,7 @@ NS.RegisterNamedMob(24723, {
 -- === END: 24723 ===
 
 -- === ENTRY: 24761 ===
--- generated: 0cb9663336c1
+-- generated: 8c668874b669
 NS.RegisterNamedMob(24761, {
     name = "Brightscale Wyrm",
     subtitle = "Mana wyrm",
@@ -1044,7 +1031,6 @@ NS.RegisterNamedMob(24761, {
     summary = [=[
         Brightscale Wyrms are mana wyrms located in the Magisters' Terrace. They swim in three separate packs in the hallway before Vexallus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44406,
@@ -1058,7 +1044,7 @@ NS.RegisterNamedMob(24761, {
 -- === END: 24761 ===
 
 -- === ENTRY: 24555 ===
--- generated: 2acdf06a5b8a
+-- generated: 2a71764f657e
 NS.RegisterNamedMob(24555, {
     name = "Garaxxas",
     subtitle = "Satyr · Burning Legion",
@@ -1079,7 +1065,6 @@ NS.RegisterNamedMob(24555, {
 
         He is crowd-controllable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44271,
@@ -1147,7 +1132,7 @@ NS.RegisterNamedMob(24555, {
 -- === END: 24555 ===
 
 -- === ENTRY: 24745 ===
--- generated: f40e87221797
+-- generated: a2ffba59427a
 NS.RegisterNamedMob(24745, {
     name = "Pure Energy",
     subtitle = "Spark",
@@ -1160,7 +1145,6 @@ NS.RegisterNamedMob(24745, {
         { "Location", "Magisters' Terrace" },
     },
     summary = [=[Pure Energies are sparks summoned by Vexallus in Magisters' Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energy Bolt",
@@ -1179,7 +1163,7 @@ NS.RegisterNamedMob(24745, {
 -- === END: 24745 ===
 
 -- === ENTRY: 24689 ===
--- generated: a91382559882
+-- generated: aacf144ce2fa
 NS.RegisterNamedMob(24689, {
     name = "Wretched Bruiser",
     subtitle = "Wretched",
@@ -1193,7 +1177,6 @@ NS.RegisterNamedMob(24689, {
         { "Status", "Killable" },
     },
     summary = [=[Wretched Bruisers are wretched located in the Magisters' Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44505,
@@ -1225,7 +1208,7 @@ NS.RegisterNamedMob(24689, {
 -- === END: 24689 ===
 
 -- === ENTRY: 24561 ===
--- generated: 734a5eb32443
+-- generated: 5e94fc0db40b
 NS.RegisterNamedMob(24561, {
     name = "Yazzai",
     subtitle = "Ethereal · Burning Legion, Ethereum (presumed)",
@@ -1246,7 +1229,6 @@ NS.RegisterNamedMob(24561, {
 
         He is crowd-controllable. He can be feared, but he is immune to seduce.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44178,
@@ -1320,7 +1302,7 @@ NS.RegisterNamedMob(24561, {
 -- === END: 24561 ===
 
 -- === ENTRY: 24685 ===
--- generated: 4b8ce33d2ca7
+-- generated: d3c05a994f58
 NS.RegisterNamedMob(24685, {
     name = "Sunblade Magister",
     subtitle = "Blood elf · Sunblade",
@@ -1337,7 +1319,6 @@ NS.RegisterNamedMob(24685, {
     summary = [=[
         Sunblade Magisters are blood elf mages located in the Magisters' Terrace. They are immune to Mind Control and Seduce.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46036,
@@ -1368,7 +1349,7 @@ NS.RegisterNamedMob(24685, {
 -- === END: 24685 ===
 
 -- === ENTRY: 24664 ===
--- generated: e30ad20d0142
+-- generated: 15dac16627e9
 NS.RegisterNamedMob(24664, {
     name = "Kael'thas Sunstrider (Magisters' Terrace tactics)",
     subtitle = "Blood elf · Burning Legion",
@@ -1383,7 +1364,6 @@ NS.RegisterNamedMob(24664, {
         { "Status", "Killable" },
     },
     summary = [=[Kael'thas Sunstrider is the final boss of the Magisters' Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball",
@@ -1635,7 +1615,7 @@ NS.RegisterNamedMob(24664, {
 -- === END: 24664 ===
 
 -- === ENTRY: 24686 ===
--- generated: 1c7d32feefb5
+-- generated: ef898752770f
 NS.RegisterNamedMob(24686, {
     name = "Sunblade Warlock",
     subtitle = "Blood elf · Sunblade",
@@ -1652,7 +1632,6 @@ NS.RegisterNamedMob(24686, {
     summary = [=[
         Sunblade Warlocks are blood elf warlocks located in the Magisters' Terrace. The Warlocks come with an easily killed Imp pet. Susceptible to Mind Control.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44520,
@@ -1683,7 +1662,7 @@ NS.RegisterNamedMob(24686, {
 -- === END: 24686 ===
 
 -- === ENTRY: 24556 ===
--- generated: 87aafeacad44
+-- generated: c428a3ec97f5
 NS.RegisterNamedMob(24556, {
     name = "Zelfan",
     subtitle = "Gan'arg · Burning Legion",
@@ -1703,7 +1682,6 @@ NS.RegisterNamedMob(24556, {
         He is a gan'arg engineer.
         He is crowd-controllable, but immune to enslave demon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "High Explosive Sheep",
@@ -1754,7 +1732,7 @@ NS.RegisterNamedMob(24556, {
 -- === END: 24556 ===
 
 -- === ENTRY: 24687 ===
--- generated: 8ae49ea12c3b
+-- generated: 3efa3489bcad
 NS.RegisterNamedMob(24687, {
     name = "Sunblade Physician",
     subtitle = "Blood elf · Sunblade",
@@ -1771,7 +1749,6 @@ NS.RegisterNamedMob(24687, {
     summary = [=[
         Sunblade Physicians are blood elf warlocks located in the Magisters' Terrace. The Physicians have poison enchants on their weapons. Can be Mind Controlled.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46046,
@@ -1799,7 +1776,7 @@ NS.RegisterNamedMob(24687, {
 -- === END: 24687 ===
 
 -- === ENTRY: 24688 ===
--- generated: 84033d9aba59
+-- generated: 0f44299b11fc
 NS.RegisterNamedMob(24688, {
     name = "Wretched Skulker",
     subtitle = "Wretched",
@@ -1813,7 +1790,6 @@ NS.RegisterNamedMob(24688, {
         { "Status", "Killable" },
     },
     summary = [=[Wretched Skulkers are wretched located in the Magisters' Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44505,
@@ -1843,7 +1819,7 @@ NS.RegisterNamedMob(24688, {
 -- === END: 24688 ===
 
 -- === ENTRY: 24690 ===
--- generated: 6f8a6d491d4f
+-- generated: 0939dab1dca3
 NS.RegisterNamedMob(24690, {
     name = "Wretched Husk",
     subtitle = "Wretched",
@@ -1857,7 +1833,6 @@ NS.RegisterNamedMob(24690, {
         { "Status", "Killable" },
     },
     summary = [=[Wretched Husks are wretched located in the Magisters' Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44505,
@@ -1892,7 +1867,7 @@ NS.RegisterNamedMob(24690, {
 -- === END: 24690 ===
 
 -- === ENTRY: 24762 ===
--- generated: 65c3ff59d888
+-- generated: 0c7f574fef35
 NS.RegisterNamedMob(24762, {
     name = "Sunblade Keeper",
     subtitle = "Blood elf · Sunblade",
@@ -1909,7 +1884,6 @@ NS.RegisterNamedMob(24762, {
     summary = [=[
         Sunblade Keepers are blood elves located in the Magisters' Terrace. A single patrol that sometimes spawns with the Wyrms. Will detonate a mana cell, causing the Wyrm groups to go into a feeding frenzy and temporarily act as a single, large group.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44765,
@@ -1935,7 +1909,7 @@ NS.RegisterNamedMob(24762, {
 -- === END: 24762 ===
 
 -- === ENTRY: 24683 ===
--- generated: 8eea66820e16
+-- generated: f118fccf3de8
 NS.RegisterNamedMob(24683, {
     name = "Sunblade Mage Guard",
     subtitle = "Blood elf · Sunblade",
@@ -1952,7 +1926,6 @@ NS.RegisterNamedMob(24683, {
     summary = [=[
         Sunblade Mage Guards are blood elves located in the Magisters' Terrace. To any level 70 character doing Magisters' Terrace, the Mage Guards were considered the most annoying mob in the instance due to their abilities. Susceptible to Mind Control.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46028,
@@ -1973,7 +1946,7 @@ NS.RegisterNamedMob(24683, {
 -- === END: 24683 ===
 
 -- === ENTRY: 24684 ===
--- generated: 89f347531c26
+-- generated: 4d2ef8e30569
 NS.RegisterNamedMob(24684, {
     name = "Sunblade Blood Knight",
     subtitle = "Blood elf · Sunblade",
@@ -1992,7 +1965,6 @@ NS.RegisterNamedMob(24684, {
 
         As Blood Knights, they are using Blood-Tempered Ranseurs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46029,
@@ -2016,7 +1988,7 @@ NS.RegisterNamedMob(24684, {
 -- === END: 24684 ===
 
 -- === ENTRY: 24777 ===
--- generated: 4036e2c08c1d
+-- generated: 10df35753c17
 NS.RegisterNamedMob(24777, {
     name = "Sunblade Sentinel",
     subtitle = "Fel golem · Sunblade",
@@ -2035,7 +2007,6 @@ NS.RegisterNamedMob(24777, {
 
         They have a Fel Lightning attack that does Nature+Shadow damage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44537,
@@ -2051,7 +2022,7 @@ NS.RegisterNamedMob(24777, {
 -- === END: 24777 ===
 
 -- === ENTRY: 24815 ===
--- generated: c10d75f39e29
+-- generated: 038c5e3995f5
 NS.RegisterNamedMob(24815, {
     name = "Sunblade Imp",
     subtitle = "Imp · Burning Legion",
@@ -2066,7 +2037,6 @@ NS.RegisterNamedMob(24815, {
         { "Status", "Killable" },
     },
     summary = [=[Sunblade Imps are the imp pets of Sunblade Warlocks in the Magisters' Terrace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46044,

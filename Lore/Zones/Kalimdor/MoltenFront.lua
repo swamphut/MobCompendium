@@ -50,7 +50,7 @@ NS.RegisterNamedMob(53743, {
 -- === END: 53743 ===
 
 -- === ENTRY: cinderweb_spiderling ===
--- generated: b7befbc5d4d5
+-- generated: a3cb69058cbf
 NS.RegisterNamedMob("cinderweb_spiderling", {
     name = "Cinderweb Spiderling",
     subtitle = "Fire spider",
@@ -63,7 +63,6 @@ NS.RegisterNamedMob("cinderweb_spiderling", {
         { "Location", "Molten Front; Firelands" },
     },
     summary = [=[Cinderweb Spiderlings are fire spiders found in the Molten Front and the Firelands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97079,
@@ -131,7 +130,7 @@ NS.RegisterNamedMob(52503, {
 -- === END: 52503 ===
 
 -- === ENTRY: 53771 ===
--- generated: fd723576f756
+-- generated: 9b369ae83ad7
 NS.RegisterNamedMob(53771, {
     name = "Ancient Smoldering Behemoth",
     subtitle = "Molten giant",
@@ -146,7 +145,6 @@ NS.RegisterNamedMob(53771, {
     summary = [=[
         The Ancient Smoldering Behemoth is a molten giant officer of . It can be found within Ragnaros' Reach in the Molten Front.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100041,
@@ -164,7 +162,7 @@ NS.RegisterNamedMob(53771, {
 -- === END: 53771 ===
 
 -- === ENTRY: 54339 ===
--- generated: 291fd4e69917
+-- generated: 3e3f05735641
 NS.RegisterNamedMob(54339, {
     name = "Ancient Charhound",
     subtitle = "Hell hound",
@@ -179,7 +177,6 @@ NS.RegisterNamedMob(54339, {
     summary = [=[
         Ancient Charhounds are hell hounds found sleeping in corners of the Magma Springs and Ragnaros' Reach in the Molten Front. During the daily quest below, they also appear in the Ashen Fields.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3356,
@@ -210,7 +207,7 @@ NS.RegisterNamedMob(54339, {
 -- === END: 54339 ===
 
 -- === ENTRY: 52648 ===
--- generated: a0dc62db4ee0
+-- generated: 90eb13a1df2d
 NS.RegisterNamedMob(52648, {
     name = "Cinderweb Creeper",
     subtitle = "Fire spider",
@@ -224,7 +221,6 @@ NS.RegisterNamedMob(52648, {
         { "Status", "Killable" },
     },
     summary = [=[Cinderweb Creepers are fire spiders found in Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98054,
@@ -245,7 +241,7 @@ NS.RegisterNamedMob(52648, {
 -- === END: 52648 ===
 
 -- === ENTRY: 53759 ===
--- generated: 143b1fd6d322
+-- generated: 42085cb71166
 NS.RegisterNamedMob(53759, {
     name = "Cinderweb Queen",
     subtitle = "Fire spider",
@@ -260,7 +256,6 @@ NS.RegisterNamedMob(53759, {
     summary = [=[
         The Cinderweb Queen is a lieutenant of that can be found within Ragnaros' Reach of the Molten Front.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99996,
@@ -278,7 +273,7 @@ NS.RegisterNamedMob(53759, {
 -- === END: 53759 ===
 
 -- === ENTRY: 53834 ===
--- generated: 273532ac333e
+-- generated: d9a7faf37f01
 NS.RegisterNamedMob(53834, {
     name = "Devout Harbinger",
     subtitle = "Night elf · Druids of the Flame",
@@ -295,7 +290,6 @@ NS.RegisterNamedMob(53834, {
     summary = [=[
         The Devout Harbinger is a night elf officer of Ragnaros and a Druid of the Flame. She can be found within Ragnaros' Reach in the Molten Front.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100237,
@@ -318,7 +312,7 @@ NS.RegisterNamedMob(53834, {
 -- === END: 53834 ===
 
 -- === ENTRY: 54338 ===
--- generated: 5eb55ee75398
+-- generated: 7b1a30b05fe9
 NS.RegisterNamedMob(54338, {
     name = "Anthriss",
     subtitle = "Fire spider",
@@ -331,7 +325,6 @@ NS.RegisterNamedMob(54338, {
         { "Location", "Molten Front" },
     },
     summary = [=[Anthriss is a fire spider found in Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101489,
@@ -383,7 +376,7 @@ NS.RegisterNamedMob(52504, {
 -- === END: 52504 ===
 
 -- === ENTRY: 52981 ===
--- generated: 4ab328145594
+-- generated: e5f5325fcd1e
 NS.RegisterNamedMob(52981, {
     name = "Cinderweb Spinner",
     subtitle = "Fire spider",
@@ -397,7 +390,6 @@ NS.RegisterNamedMob(52981, {
         { "Status", "Killable" },
     },
     summary = [=[Cinderweb Spinners are fire spiders found in the Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97959,
@@ -438,7 +430,7 @@ NS.RegisterNamedMob(52826, {
 -- === END: 52826 ===
 
 -- === ENTRY: 53055 ===
--- generated: 3c81b2f73539
+-- generated: 72065d9e4cc1
 NS.RegisterNamedMob(53055, {
     name = "Ancient Charscale",
     subtitle = "Flamewaker",
@@ -454,7 +446,6 @@ NS.RegisterNamedMob(53055, {
     summary = [=[
         The Ancient Charscale is a flamewaker lieutenant of that can be found within Ragnaros' Reach of the Molten Front.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75934,
@@ -518,7 +509,7 @@ NS.RegisterNamedMob(53697, {
 -- === END: 53697 ===
 
 -- === ENTRY: 54322 ===
--- generated: 739ee3ef6c88
+-- generated: 400360542377
 NS.RegisterNamedMob(54322, {
     name = "Deth'tilac",
     subtitle = "Fire spider",
@@ -531,7 +522,6 @@ NS.RegisterNamedMob(54322, {
         { "Location", "Molten Front" },
     },
     summary = [=[Deth'tilac is a massive rare fire spider found by the Forlorn Spire in the Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aura of Deth'spair",
@@ -595,7 +585,7 @@ NS.RegisterNamedMob(53152, {
 -- === END: 53152 ===
 
 -- === ENTRY: 53093 ===
--- generated: 0ee455c7f11b
+-- generated: 659bc1c7e67d
 NS.RegisterNamedMob(53093, {
     name = "Flamewaker Shaman",
     subtitle = "Flamewaker",
@@ -609,7 +599,6 @@ NS.RegisterNamedMob(53093, {
         { "Status", "Killable" },
     },
     summary = [=[Flamewaker Shaman are flamewakers found wandering deep within the Molten Flow of the Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32062,
@@ -648,7 +637,7 @@ NS.RegisterNamedMob(53093, {
 -- === END: 53093 ===
 
 -- === ENTRY: 53619 ===
--- generated: 91de0054c399
+-- generated: 0022071f3b44
 NS.RegisterNamedMob(53619, {
     name = "Druid of the Flame",
     subtitle = "Night elf · Druids of the Flame",
@@ -665,7 +654,6 @@ NS.RegisterNamedMob(53619, {
     summary = [=[
         The Druids of the Flame are a group of druids in the Sulfuron Keep Courtyard of the Firelands. Some are in cat form while one continuously casting Kneel to the Flame. All of them must be killed before you can face Majordomo Staghelm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99574,
@@ -771,7 +759,7 @@ NS.RegisterNamedMob(53619, {
 -- === END: 53619 ===
 
 -- === ENTRY: 50959 ===
--- generated: c35dcac751d5
+-- generated: e7d37261d21a
 NS.RegisterNamedMob(50959, {
     name = "Karkin",
     subtitle = "Crab",
@@ -786,7 +774,6 @@ NS.RegisterNamedMob(50959, {
     summary = [=[
         Karkin is a large rare crab who makes a living on the rocks around Fireplume Peak in the Molten Front.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100095,
@@ -833,7 +820,7 @@ NS.RegisterNamedMob(53085, {
 -- === END: 53085 ===
 
 -- === ENTRY: lava_burster ===
--- generated: a782620831e1
+-- generated: 4da622f60327
 NS.RegisterNamedMob("lava_burster", {
     name = "Lava Burster",
     subtitle = "Lava worm",
@@ -851,7 +838,6 @@ NS.RegisterNamedMob("lava_burster", {
 
         Two appear in Sulfuron Keep in the Firelands during Firelands (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97549,
@@ -882,7 +868,7 @@ NS.RegisterNamedMob("lava_burster", {
 -- === END: lava_burster ===
 
 -- === ENTRY: 53240 ===
--- generated: 6fff53cb4945
+-- generated: d75f670d741a
 NS.RegisterNamedMob(53240, {
     name = "Emberspit Scorpion",
     subtitle = "Flame scorpion",
@@ -896,7 +882,6 @@ NS.RegisterNamedMob(53240, {
         { "Status", "Killable" },
     },
     summary = [=[Emberspit Scorpions are flame scorpions found in the central Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98714,
@@ -921,7 +906,7 @@ NS.RegisterNamedMob(53240, {
 -- === END: 53240 ===
 
 -- === ENTRY: 53249 ===
--- generated: 4d5790a50f16
+-- generated: 7d9751a792c8
 NS.RegisterNamedMob(53249, {
     name = "Fire Hawk Matriarch",
     subtitle = "Fire hawk",
@@ -937,7 +922,6 @@ NS.RegisterNamedMob(53249, {
     summary = [=[
         A Fire Hawk Matriarch is an elite fire hawk at Molten Front in Firelands. She is aggroed when you take an egg for Peaked Interest. Formerly unreachable the Fire Hawk Matriarch will descend and then attack you. While killing her is not necessary for this quest, it can be difficult for some classes to get away/down quickly enough to outrun her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43509,
@@ -958,7 +942,7 @@ NS.RegisterNamedMob(53249, {
 -- === END: 53249 ===
 
 -- === ENTRY: 53092 ===
--- generated: fdf78f5249af
+-- generated: 12a18189b095
 NS.RegisterNamedMob(53092, {
     name = "Firekin",
     subtitle = "Grell",
@@ -975,7 +959,6 @@ NS.RegisterNamedMob(53092, {
 
         They look like red grells and will initially try to kill the wisps by casting fireballs on them, until they're killed or change aggro towards something else. They spawn rapidly, but are easily killed due to their low health. Only 8 firekin (which have to be killed) will spawn each time you do the quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34083,
@@ -1010,7 +993,7 @@ NS.RegisterNamedMob(53328, {
 -- === END: 53328 ===
 
 -- === ENTRY: 53143 ===
--- generated: 7bc4e3bdfa8c
+-- generated: a0c63cf09aa5
 NS.RegisterNamedMob(53143, {
     name = "Flamewaker Hunter",
     subtitle = "Flamewaker",
@@ -1026,7 +1009,6 @@ NS.RegisterNamedMob(53143, {
     summary = [=[
         Flamewaker Hunters can be found wandering within the Molten Flow of the Molten Front with their Charhounds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82707,
@@ -1054,7 +1036,7 @@ NS.RegisterNamedMob(53143, {
 -- === END: 53143 ===
 
 -- === ENTRY: 54323 ===
--- generated: 46b7f1145112
+-- generated: 09972a651e7b
 NS.RegisterNamedMob(54323, {
     name = "Kirix",
     subtitle = "Fire spider",
@@ -1070,7 +1052,6 @@ NS.RegisterNamedMob(54323, {
     summary = [=[
         Kirix is a rare fire spider found running around the crater in Molten Front, alongside the cliffs where the Druids of the Talon station themselves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101319,
@@ -1128,7 +1109,7 @@ NS.RegisterNamedMob(52660, {
 -- === END: 52660 ===
 
 -- === ENTRY: 53929 ===
--- generated: 538bd82c155b
+-- generated: 9a73cae328c9
 NS.RegisterNamedMob(53929, {
     name = "Flames of Fury",
     subtitle = "Unbound fire elemental",
@@ -1144,7 +1125,6 @@ NS.RegisterNamedMob(53929, {
     summary = [=[
         Flames of Fury are unbound fire elementals found at Ragnaros' Reach in the Molten Front during Elemental Bonds: Fury.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32414,
@@ -1194,7 +1174,7 @@ NS.RegisterNamedMob(52999, {
 -- === END: 52999 ===
 
 -- === ENTRY: 52663 ===
--- generated: eb10273246d7
+-- generated: 2cd4678d2ab1
 NS.RegisterNamedMob(52663, {
     name = "Flamewatch Sentinel",
     subtitle = "Fire revenant",
@@ -1210,7 +1190,6 @@ NS.RegisterNamedMob(52663, {
     summary = [=[
         Flamewatch Sentinels are fire revenants found at the Forlorn Spire in the Molten Front during The Forlorn Spire (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56858,
@@ -1226,7 +1205,7 @@ NS.RegisterNamedMob(52663, {
 -- === END: 52663 ===
 
 -- === ENTRY: 123636 ===
--- generated: cd53f9274633
+-- generated: 0cfeb082e5e8
 NS.RegisterNamedMob(123636, {
     name = "Lost Emberspit Scorpion",
     subtitle = "Flame scorpion",
@@ -1240,7 +1219,6 @@ NS.RegisterNamedMob(123636, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Emberspit Scorpions are flame scorpions found in the central Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213686,
@@ -1254,7 +1232,7 @@ NS.RegisterNamedMob(123636, {
 -- === END: 123636 ===
 
 -- === ENTRY: 53112 ===
--- generated: 9230c2e71da6
+-- generated: df562260207e
 NS.RegisterNamedMob(53112, {
     name = "Subterranean Magma Worm",
     subtitle = "Lava worm",
@@ -1269,7 +1247,6 @@ NS.RegisterNamedMob(53112, {
         { "Status", "Killable" },
     },
     summary = [=[Subterranean Magma Worms are lava worms located in the Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98268,
@@ -1297,7 +1274,7 @@ NS.RegisterNamedMob(53112, {
 -- === END: 53112 ===
 
 -- === ENTRY: 52683 ===
--- generated: 984dec64cf9b
+-- generated: bb52432ee65f
 NS.RegisterNamedMob(52683, {
     name = "Pyrelord",
     subtitle = "Unbound fire elemental",
@@ -1314,7 +1291,6 @@ NS.RegisterNamedMob(52683, {
     summary = [=[
         Pyrelord is an elite unbound fire elemental guarding the Forlorn Spire or the entrance into the Molten Flow in the Molten Front.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98839,
@@ -1340,7 +1316,7 @@ NS.RegisterNamedMob(52683, {
 -- === END: 52683 ===
 
 -- === ENTRY: 54324 ===
--- generated: e9a71591cb40
+-- generated: a555aba4bad5
 NS.RegisterNamedMob(54324, {
     name = "Skitterflame",
     subtitle = "Fire spider",
@@ -1353,7 +1329,6 @@ NS.RegisterNamedMob(54324, {
         { "Location", "Molten Front" },
     },
     summary = [=[Skitterflame is a rare fire spider found in a small pool of lava on Fireplume Peak of Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101357,
@@ -1381,7 +1356,7 @@ NS.RegisterNamedMob(54324, {
 -- === END: 54324 ===
 
 -- === ENTRY: 50815 ===
--- generated: 8c2a05c118af
+-- generated: b2b08307b74b
 NS.RegisterNamedMob(50815, {
     name = "Skarr",
     subtitle = "Jeweled panther",
@@ -1397,7 +1372,6 @@ NS.RegisterNamedMob(50815, {
     summary = [=[
         Skarr is a rare gemstone cat that appears on the floating rocks near the Fireplume Peak of the Molten Front in Firelands. It has the same look as Soo-holu and Blackmaw but is tameable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 100095,
@@ -1430,7 +1404,7 @@ NS.RegisterNamedMob(50815, {
 -- === END: 50815 ===
 
 -- === ENTRY: 54321 ===
--- generated: f3d6067aee24
+-- generated: 39d6c4024022
 NS.RegisterNamedMob(54321, {
     name = "Solix",
     subtitle = "Fire spider",
@@ -1443,7 +1417,6 @@ NS.RegisterNamedMob(54321, {
         { "Location", "Molten Front" },
     },
     summary = [=[Solix is a rare fire spider found in Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101476,
@@ -1466,7 +1439,7 @@ NS.RegisterNamedMob(54321, {
 -- === END: 54321 ===
 
 -- === ENTRY: 52552 ===
--- generated: 685a77327259
+-- generated: dae4d08f7600
 NS.RegisterNamedMob(52552, {
     name = "Molten Behemoth",
     subtitle = "Molten giant",
@@ -1482,7 +1455,6 @@ NS.RegisterNamedMob(52552, {
     summary = [=[
         Molten Behemoths are large molten giants that are loyal to and have joined the attack against those stationed at Malfurion's Breach in the Molten Front. They can be found wandering through the lava pools of the Magma Springs. During the daily quest below, they also appear in the Ashen Fields.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97247,
@@ -1555,7 +1527,7 @@ NS.RegisterNamedMob(53381, {
 -- === END: 53381 ===
 
 -- === ENTRY: 53310 ===
--- generated: 867383746349
+-- generated: ed8a6162fbed
 NS.RegisterNamedMob(53310, {
     name = "Molten Lord",
     subtitle = "Molten giant",
@@ -1572,7 +1544,6 @@ NS.RegisterNamedMob(53310, {
     summary = [=[
         Molten Lords are a type of molten giant found in the Firelands and within the Molten Front during the Firelands Invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 99530,
@@ -1611,7 +1582,7 @@ NS.RegisterNamedMob(53310, {
 -- === END: 53310 ===
 
 -- === ENTRY: 52107 ===
--- generated: 5aba0944f926
+-- generated: 7d38665b848c
 NS.RegisterNamedMob(52107, {
     name = "Obsidium Punisher",
     subtitle = "Lava elemental",
@@ -1625,7 +1596,6 @@ NS.RegisterNamedMob(52107, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidium Punishers are lava elementals found at Fireplume Peak in the Molten Front.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 98589,
@@ -1639,7 +1609,7 @@ NS.RegisterNamedMob(52107, {
 -- === END: 52107 ===
 
 -- === ENTRY: 53928 ===
--- generated: 5830936bc809
+-- generated: 376cdcb5c516
 NS.RegisterNamedMob(53928, {
     name = "Seed of Fury",
     subtitle = "Fire revenant",
@@ -1655,7 +1625,6 @@ NS.RegisterNamedMob(53928, {
     summary = [=[
         Seeds of Fury are fire revenants found at Ragnaros' Reach in the Molten Front during Elemental Bonds: Fury.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101693,
@@ -1714,7 +1683,7 @@ NS.RegisterNamedMob(53928, {
 -- === END: 53928 ===
 
 -- === ENTRY: 52662 ===
--- generated: e036cafa9a43
+-- generated: a0c08fa4f1d5
 NS.RegisterNamedMob(52662, {
     name = "Unstable Flamerager",
     subtitle = "Unbound fire elemental",
@@ -1730,7 +1699,6 @@ NS.RegisterNamedMob(52662, {
     summary = [=[
         Unstable Flameragers are unbound fire elementals found at the Igneous Depths in the Molten Front during Enduring the Heat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97884,

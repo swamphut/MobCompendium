@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 138623 ===
--- generated: ba5153ab92ee
+-- generated: c00f7756a217
 NS.RegisterNamedMob(138623, {
     name = "Amathet Archer",
     subtitle = "Tol'vir · Amathet",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(138623, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Archers are tol'vir located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277113,
@@ -40,7 +39,7 @@ NS.RegisterNamedMob(138623, {
 -- === END: 138623 ===
 
 -- === ENTRY: 135936 ===
--- generated: 1fe02f1480f3
+-- generated: 19d2ad537a34
 NS.RegisterNamedMob(135936, {
     name = "Lord Amar'zan",
     subtitle = "Djinn",
@@ -54,7 +53,6 @@ NS.RegisterNamedMob(135936, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Amar'zan is a djinn located in the Blazing Cavern during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270368,
@@ -96,7 +94,7 @@ NS.RegisterNamedMob(135936, {
 -- === END: 135936 ===
 
 -- === ENTRY: 140695 ===
--- generated: 622c98c82fed
+-- generated: 0bcc011aac8e
 NS.RegisterNamedMob(140695, {
     name = "Albino Dreadfang",
     subtitle = "Snake",
@@ -110,7 +108,6 @@ NS.RegisterNamedMob(140695, {
         { "Status", "Killable" },
     },
     summary = [=[Albino Dreadfang is a snake located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275742,
@@ -138,7 +135,7 @@ NS.RegisterNamedMob(140695, {
 -- === END: 140695 ===
 
 -- === ENTRY: 140986 ===
--- generated: eb8a8da0b5ba
+-- generated: 54e246469c94
 NS.RegisterNamedMob(140986, {
     name = "Acidic Burrower",
     subtitle = "Jormungar",
@@ -152,7 +149,6 @@ NS.RegisterNamedMob(140986, {
         { "Status", "Killable" },
     },
     summary = [=[Acidic Burrowers are jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275966,
@@ -171,7 +167,7 @@ NS.RegisterNamedMob(140986, {
 -- === END: 140986 ===
 
 -- === ENTRY: 134798 ===
--- generated: def71e1cbfbe
+-- generated: d8ce75514ffc
 NS.RegisterNamedMob(134798, {
     name = "Abyss Crawler",
     subtitle = "Deepsea crab",
@@ -185,7 +181,6 @@ NS.RegisterNamedMob(134798, {
         { "Status", "Killable" },
     },
     summary = [=[Abyss Crawler is a deepsea crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -204,7 +199,7 @@ NS.RegisterNamedMob(134798, {
 -- === END: 134798 ===
 
 -- === ENTRY: 149355 ===
--- generated: 41e5e365f2fa
+-- generated: 0c694e4a2f94
 NS.RegisterNamedMob(149355, {
     name = "Aberrant Azergem Crystalback",
     subtitle = "Shale spider",
@@ -220,7 +215,6 @@ NS.RegisterNamedMob(149355, {
     summary = [=[
         Aberrant Azergem Crystalbacks are Azerite shale spiders who can be encountered on Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -244,7 +238,7 @@ NS.RegisterNamedMob(149355, {
 -- === END: 149355 ===
 
 -- === ENTRY: 138636 ===
--- generated: e9d44ec38bec
+-- generated: 6e62f279523d
 NS.RegisterNamedMob(138636, {
     name = "Prince Abari",
     subtitle = "Tol'vir · Amathet",
@@ -259,7 +253,6 @@ NS.RegisterNamedMob(138636, {
         { "Status", "Killable" },
     },
     summary = [=[Prince Abari is a tol'vir located in the Dusty Tomb on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277116,
@@ -308,7 +301,7 @@ NS.RegisterNamedMob(138636, {
 -- === END: 138636 ===
 
 -- === ENTRY: 132885 ===
--- generated: 642b3e8d5374
+-- generated: bc63a567665e
 NS.RegisterNamedMob(132885, {
     name = "Air Elemental (Island Expedition)",
     subtitle = "Unbound air elemental",
@@ -322,7 +315,6 @@ NS.RegisterNamedMob(132885, {
         { "Status", "Killable" },
     },
     summary = [=[Air Elementals are unbound air elementals located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269901,
@@ -336,7 +328,7 @@ NS.RegisterNamedMob(132885, {
 -- === END: 132885 ===
 
 -- === ENTRY: 140985 ===
--- generated: af5487490d0c
+-- generated: 5ca3e3b7d288
 NS.RegisterNamedMob(140985, {
     name = "Acidic Worm",
     subtitle = "Jormungar",
@@ -350,7 +342,6 @@ NS.RegisterNamedMob(140985, {
         { "Status", "Killable" },
     },
     summary = [=[Acidic Worms are jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275966,
@@ -364,7 +355,7 @@ NS.RegisterNamedMob(140985, {
 -- === END: 140985 ===
 
 -- === ENTRY: 139878 ===
--- generated: a068cc03c5f2
+-- generated: da24269b0eb1
 NS.RegisterNamedMob(139878, {
     name = "Elder Akar'azan",
     subtitle = "Nerubian · Voru'kar",
@@ -379,7 +370,6 @@ NS.RegisterNamedMob(139878, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Akar'azan is a nerubian located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274755,
@@ -398,7 +388,7 @@ NS.RegisterNamedMob(139878, {
 -- === END: 139878 ===
 
 -- === ENTRY: 136893 ===
--- generated: 39b789387c4c
+-- generated: 28a82a11819d
 NS.RegisterNamedMob(136893, {
     name = "Groundshaker Aggan",
     subtitle = "Quilboar brute · Bristlemane tribe",
@@ -415,7 +405,6 @@ NS.RegisterNamedMob(136893, {
     summary = [=[
         Groundshaker Aggan is a quilboar brute who can be encountered in Un'gol Ruins during Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -450,7 +439,7 @@ NS.RegisterNamedMob(136893, {
 -- === END: 136893 ===
 
 -- === ENTRY: 139229 ===
--- generated: 5f803ee37af5
+-- generated: 8da128516d05
 NS.RegisterNamedMob(139229, {
     name = "Aluna Leaf-Sister",
     subtitle = "Dryad",
@@ -464,7 +453,6 @@ NS.RegisterNamedMob(139229, {
         { "Status", "Killable" },
     },
     summary = [=[Aluna Leaf-Sister is a dryad located in the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278188,
@@ -497,7 +485,7 @@ NS.RegisterNamedMob(139229, {
 -- === END: 139229 ===
 
 -- === ENTRY: 146855 ===
--- generated: 1b0d1036fe6d
+-- generated: 441250fef1a8
 NS.RegisterNamedMob(146855, {
     name = "Akina",
     subtitle = "Mastiff · Island pack",
@@ -512,7 +500,6 @@ NS.RegisterNamedMob(146855, {
         { "Status", "Killable" },
     },
     summary = [=[Akina is a mastiff located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -535,7 +522,7 @@ NS.RegisterNamedMob(146855, {
 -- === END: 146855 ===
 
 -- === ENTRY: 147968 ===
--- generated: 14f6df58a1eb
+-- generated: 2bfad8bd0c21
 NS.RegisterNamedMob(147968, {
     name = "Agitated Azerite",
     subtitle = "Azerite elemental",
@@ -550,7 +537,6 @@ NS.RegisterNamedMob(147968, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Azerites are Azerite elementals located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -564,7 +550,7 @@ NS.RegisterNamedMob(147968, {
 -- === END: 147968 ===
 
 -- === ENTRY: 147932 ===
--- generated: 110ab973f9a7
+-- generated: 53ef32a918eb
 NS.RegisterNamedMob(147932, {
     name = "Agitated Azershard",
     subtitle = "Geode",
@@ -578,7 +564,6 @@ NS.RegisterNamedMob(147932, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Azershards are Azerite geodes located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -597,7 +582,7 @@ NS.RegisterNamedMob(147932, {
 -- === END: 147932 ===
 
 -- === ENTRY: 136046 ===
--- generated: 4fad2974fc50
+-- generated: bca8d598628c
 NS.RegisterNamedMob(136046, {
     name = "Lord Abyssian",
     subtitle = "Water elemental",
@@ -611,7 +596,6 @@ NS.RegisterNamedMob(136046, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Abyssian is a water elemental located in the Marine Grotto on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270816,
@@ -644,7 +628,7 @@ NS.RegisterNamedMob(136046, {
 -- === END: 136046 ===
 
 -- === ENTRY: 138486 ===
--- generated: 17db1aeaa006
+-- generated: 7f716b3e3c48
 NS.RegisterNamedMob(138486, {
     name = "Aluriak",
     subtitle = "Dragonman · Black dragonflight",
@@ -659,7 +643,6 @@ NS.RegisterNamedMob(138486, {
         { "Status", "Killable" },
     },
     summary = [=[Aluriak is a dragonman located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273124,
@@ -696,7 +679,7 @@ NS.RegisterNamedMob(138486, {
 -- === END: 138486 ===
 
 -- === ENTRY: 136049 ===
--- generated: 66144d01cdad
+-- generated: c1e18047cb84
 NS.RegisterNamedMob(136049, {
     name = "Algenon",
     subtitle = "Unbound water elemental",
@@ -710,7 +693,6 @@ NS.RegisterNamedMob(136049, {
         { "Status", "Killable" },
     },
     summary = [=[Algenon is an unbound water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -740,7 +722,7 @@ NS.RegisterNamedMob(136049, {
 -- === END: 136049 ===
 
 -- === ENTRY: 137062 ===
--- generated: b1d0d7328bbb
+-- generated: ceec5c5d3df9
 NS.RegisterNamedMob(137062, {
     name = "Blood-Hunter Akal",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -755,7 +737,6 @@ NS.RegisterNamedMob(137062, {
         { "Status", "Killable" },
     },
     summary = [=[Blood-Hunter Akal is a sand troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274778,
@@ -797,7 +778,7 @@ NS.RegisterNamedMob(137062, {
 -- === END: 137062 ===
 
 -- === ENTRY: 140843 ===
--- generated: 5fe6c9de7939
+-- generated: 6cd96f1656f0
 NS.RegisterNamedMob(140843, {
     name = "Air Spirit",
     subtitle = "Pandaren spirit",
@@ -811,7 +792,6 @@ NS.RegisterNamedMob(140843, {
         { "Status", "Killable" },
     },
     summary = [=[Air Spirits are pandaren spirits found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275880,
@@ -832,7 +812,7 @@ NS.RegisterNamedMob(140843, {
 -- === END: 140843 ===
 
 -- === ENTRY: 146883 ===
--- generated: 0fcbdb20dded
+-- generated: bbe7c7cb5b39
 NS.RegisterNamedMob(146883, {
     name = "Houndmaster Angvold",
     subtitle = "Vargul · Fleshrot",
@@ -847,7 +827,6 @@ NS.RegisterNamedMob(146883, {
         { "Status", "Killable" },
     },
     summary = [=[Houndmaster Angvold is a vargul who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277481,
@@ -884,7 +863,7 @@ NS.RegisterNamedMob(146883, {
 -- === END: 146883 ===
 
 -- === ENTRY: 136042 ===
--- generated: 8fa6b94d24ae
+-- generated: 676d34de6ba7
 NS.RegisterNamedMob(136042, {
     name = "Lord Aquanoth",
     subtitle = "Water elemental",
@@ -898,7 +877,6 @@ NS.RegisterNamedMob(136042, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Aquanoth is a water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270814,
@@ -930,7 +908,7 @@ NS.RegisterNamedMob(136042, {
 -- === END: 136042 ===
 
 -- === ENTRY: 138624 ===
--- generated: 9eae0ff46acf
+-- generated: 059788ba3411
 NS.RegisterNamedMob(138624, {
     name = "Amathet Champion",
     subtitle = "Tol'vir · Amathet",
@@ -945,7 +923,6 @@ NS.RegisterNamedMob(138624, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Champions are tol'vir located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277115,
@@ -973,7 +950,7 @@ NS.RegisterNamedMob(138624, {
 -- === END: 138624 ===
 
 -- === ENTRY: 134807 ===
--- generated: c8412d5bc987
+-- generated: 32aabb1a43f7
 NS.RegisterNamedMob(134807, {
     name = "Ancient Spineshell",
     subtitle = "Dragon turtle",
@@ -987,7 +964,6 @@ NS.RegisterNamedMob(134807, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Spineshells are dragon turtles located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265445,
@@ -1011,7 +987,7 @@ NS.RegisterNamedMob(134807, {
 -- === END: 134807 ===
 
 -- === ENTRY: 139882 ===
--- generated: d5b1593ce406
+-- generated: c4d04e5b7714
 NS.RegisterNamedMob(139882, {
     name = "Broodwatcher Anub'akar",
     subtitle = "Nerubian · Voru'kar",
@@ -1026,7 +1002,6 @@ NS.RegisterNamedMob(139882, {
         { "Status", "Killable" },
     },
     summary = [=[Broodwatcher Anub'akar is a nerubian located in Skittering Hollow in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244803,
@@ -1045,7 +1020,7 @@ NS.RegisterNamedMob(139882, {
 -- === END: 139882 ===
 
 -- === ENTRY: 140268 ===
--- generated: 86b8836618d4
+-- generated: c3e3bc6c8778
 NS.RegisterNamedMob(140268, {
     name = "Ano Forest-Keeper",
     subtitle = "Stag",
@@ -1059,7 +1034,6 @@ NS.RegisterNamedMob(140268, {
         { "Status", "Killable" },
     },
     summary = [=[Ano Forest-Keeper is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226083,
@@ -1080,7 +1054,7 @@ NS.RegisterNamedMob(140268, {
 -- === END: 140268 ===
 
 -- === ENTRY: 138626 ===
--- generated: 1df05b8a7aa7
+-- generated: 3331ac2a3853
 NS.RegisterNamedMob(138626, {
     name = "Amathet Zealot",
     subtitle = "Tol'vir · Amathet",
@@ -1096,7 +1070,6 @@ NS.RegisterNamedMob(138626, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Zealots are tol'vir located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277114,
@@ -1114,7 +1087,7 @@ NS.RegisterNamedMob(138626, {
 -- === END: 138626 ===
 
 -- === ENTRY: 139351 ===
--- generated: 05446cb7a44b
+-- generated: dea9f0c72c4d
 NS.RegisterNamedMob(139351, {
     name = "Shadowspeaker Angolo",
     subtitle = "Ice troll · Icetusk tribe",
@@ -1129,7 +1102,6 @@ NS.RegisterNamedMob(139351, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowspeaker Angolo is an ice troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265720,
@@ -1171,7 +1143,7 @@ NS.RegisterNamedMob(139351, {
 -- === END: 139351 ===
 
 -- === ENTRY: 136837 ===
--- generated: 835701eb84ec
+-- generated: 2f00c0427501
 NS.RegisterNamedMob(136837, {
     name = "Venomancer Ant'su",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -1186,7 +1158,6 @@ NS.RegisterNamedMob(136837, {
         { "Status", "Killable" },
     },
     summary = [=[Venomancer Ant'su is a jungle troll venomancer located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265720,
@@ -1213,7 +1184,7 @@ NS.RegisterNamedMob(136837, {
 -- === END: 136837 ===
 
 -- === ENTRY: 138846 ===
--- generated: 971a7bf0f3f2
+-- generated: 0e8550030f3d
 NS.RegisterNamedMob(138846, {
     name = "Amberwinged Mindsinger",
     subtitle = "Mantid · Zara'thik",
@@ -1228,7 +1199,6 @@ NS.RegisterNamedMob(138846, {
         { "Status", "Killable" },
     },
     summary = [=[Amberwinged Mindsinger is a mantid that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276888,
@@ -1270,7 +1240,7 @@ NS.RegisterNamedMob(138846, {
 -- === END: 138846 ===
 
 -- === ENTRY: 136990 ===
--- generated: 185f2028c84e
+-- generated: 013c5300262d
 NS.RegisterNamedMob(136990, {
     name = "Cursed Ankali",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -1285,7 +1255,6 @@ NS.RegisterNamedMob(136990, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Ankali is a jungle troll located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274756,
@@ -1330,7 +1299,7 @@ NS.RegisterNamedMob(136990, {
 -- === END: 136990 ===
 
 -- === ENTRY: 135994 ===
--- generated: bafc86a0af87
+-- generated: 9a55cf548839
 NS.RegisterNamedMob(135994, {
     name = "Lord Amythite",
     subtitle = "Gemstone colossus",
@@ -1344,7 +1313,6 @@ NS.RegisterNamedMob(135994, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Amythite is a gemstone colossus located in the Crystalline Depths during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -1378,7 +1346,7 @@ NS.RegisterNamedMob(135994, {
 -- === END: 135994 ===
 
 -- === ENTRY: 139226 ===
--- generated: f98f60b26c3f
+-- generated: 3a374bf9e65f
 NS.RegisterNamedMob(139226, {
     name = "Sister Anana",
     subtitle = "Dryad",
@@ -1392,7 +1360,6 @@ NS.RegisterNamedMob(139226, {
         { "Status", "Killable" },
     },
     summary = [=[Sister Anana is a dryad located in the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278188,
@@ -1418,7 +1385,7 @@ NS.RegisterNamedMob(139226, {
 -- === END: 139226 ===
 
 -- === ENTRY: 138625 ===
--- generated: e866fa93bbcb
+-- generated: 951ac374af20
 NS.RegisterNamedMob(138625, {
     name = "Amathet Enforcer",
     subtitle = "Tol'vir · Amathet",
@@ -1433,7 +1400,6 @@ NS.RegisterNamedMob(138625, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Enforcers are tol'vir located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277115,
@@ -1454,7 +1420,7 @@ NS.RegisterNamedMob(138625, {
 -- === END: 138625 ===
 
 -- === ENTRY: 138628 ===
--- generated: 0b35c6fdfed7
+-- generated: 81b30a7564ee
 NS.RegisterNamedMob(138628, {
     name = "Amathet Priest",
     subtitle = "Tol'vir · Amathet",
@@ -1469,7 +1435,6 @@ NS.RegisterNamedMob(138628, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Priests are tol'vir located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277118,
@@ -1493,7 +1458,7 @@ NS.RegisterNamedMob(138628, {
 -- === END: 138628 ===
 
 -- === ENTRY: 138627 ===
--- generated: 38ee87ffc8fa
+-- generated: 4c98fb02ec08
 NS.RegisterNamedMob(138627, {
     name = "Amathet Hierophant",
     subtitle = "Tol'vir · Amathet",
@@ -1508,7 +1473,6 @@ NS.RegisterNamedMob(138627, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Hierophants are tol'vir located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277189,
@@ -1532,7 +1496,7 @@ NS.RegisterNamedMob(138627, {
 -- === END: 138627 ===
 
 -- === ENTRY: 139208 ===
--- generated: 01f9187c6b03
+-- generated: 278a79e5175a
 NS.RegisterNamedMob(139208, {
     name = "Ancient Protector (Verdant Wilds)",
     subtitle = "Ancient protector",
@@ -1546,7 +1510,6 @@ NS.RegisterNamedMob(139208, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Protectors are ancient protectors located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278202,
@@ -1579,7 +1542,7 @@ NS.RegisterNamedMob(139208, {
 -- === END: 139208 ===
 
 -- === ENTRY: 140090 ===
--- generated: 0327b4285d4d
+-- generated: ec3d7b5306b6
 NS.RegisterNamedMob(140090, {
     name = "Ana'tashe",
     subtitle = "Stag",
@@ -1593,7 +1556,6 @@ NS.RegisterNamedMob(140090, {
         { "Status", "Killable" },
     },
     summary = [=[Ana'tashe is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -1617,7 +1579,7 @@ NS.RegisterNamedMob(140090, {
 -- === END: 140090 ===
 
 -- === ENTRY: 147202 ===
--- generated: 1c7c2ed82aad
+-- generated: b0e938ee59f0
 NS.RegisterNamedMob(147202, {
     name = "Animated Azershard",
     subtitle = "Geode",
@@ -1631,7 +1593,6 @@ NS.RegisterNamedMob(147202, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Azershards are Azerite geodes located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286840,
@@ -1645,7 +1606,7 @@ NS.RegisterNamedMob(147202, {
 -- === END: 147202 ===
 
 -- === ENTRY: 139207 ===
--- generated: 264b92f0b0f4
+-- generated: 3bf2db26a702
 NS.RegisterNamedMob(139207, {
     name = "Ancient Forest-Walker",
     subtitle = "Ancient",
@@ -1659,7 +1620,6 @@ NS.RegisterNamedMob(139207, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Forest-Walkers are ancients found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278200,
@@ -1710,7 +1670,7 @@ NS.RegisterNamedMob(137310, {
 -- === END: 137310 ===
 
 -- === ENTRY: 138514 ===
--- generated: 7773a71dabda
+-- generated: 8121d8ab8a6e
 NS.RegisterNamedMob(138514, {
     name = "Athiona",
     subtitle = "Twilight dragon · Twilight dragonflight",
@@ -1725,7 +1685,6 @@ NS.RegisterNamedMob(138514, {
         { "Status", "Killable" },
     },
     summary = [=[Athiona is a twilight dragon that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250507,
@@ -1759,7 +1718,7 @@ NS.RegisterNamedMob(138514, {
 -- === END: 138514 ===
 
 -- === ENTRY: 140829 ===
--- generated: ea407bfadab7
+-- generated: aba5090bb81b
 NS.RegisterNamedMob(140829, {
     name = "Autumnbreeze",
     subtitle = "Sprite",
@@ -1773,7 +1732,6 @@ NS.RegisterNamedMob(140829, {
         { "Status", "Killable" },
     },
     summary = [=[Autumnbreeze is a sprite located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244830,
@@ -1799,7 +1757,7 @@ NS.RegisterNamedMob(140829, {
 -- === END: 140829 ===
 
 -- === ENTRY: 135721 ===
--- generated: 82736fadcaf5
+-- generated: 9e98ebfd7145
 NS.RegisterNamedMob(135721, {
     name = "Asha'ne",
     subtitle = "Nightsaber",
@@ -1813,7 +1771,6 @@ NS.RegisterNamedMob(135721, {
         { "Status", "Killable" },
     },
     summary = [=[Asha'ne is a nightsaber located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -1842,7 +1799,7 @@ NS.RegisterNamedMob(135721, {
 -- === END: 135721 ===
 
 -- === ENTRY: 139403 ===
--- generated: 4532db20187e
+-- generated: bb26d2cc4205
 NS.RegisterNamedMob(139403, {
     name = "Arassaz the Invader",
     subtitle = "Saurok · Slitherblade clan",
@@ -1857,7 +1814,6 @@ NS.RegisterNamedMob(139403, {
         { "Status", "Killable" },
     },
     summary = [=[Arassaz the Invader is a saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -1912,7 +1868,7 @@ NS.RegisterNamedMob(139403, {
 -- === END: 139403 ===
 
 -- === ENTRY: 147938 ===
--- generated: be9d5ade30b6
+-- generated: d7f19922ac9e
 NS.RegisterNamedMob(147938, {
     name = "Azergem Crystalback",
     subtitle = "Shale spider",
@@ -1926,7 +1882,6 @@ NS.RegisterNamedMob(147938, {
         { "Status", "Killable" },
     },
     summary = [=[Azergem Crystalbacks are Azerite elemental shale spiders located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286842,
@@ -1969,7 +1924,7 @@ NS.RegisterNamedMob(147938, {
 -- === END: 147938 ===
 
 -- === ENTRY: 139044 ===
--- generated: b554c7b88d05
+-- generated: d7c63a90835e
 NS.RegisterNamedMob(139044, {
     name = "Wavemender Asha",
     subtitle = "Jinyu · Razorfin tribe",
@@ -1984,7 +1939,6 @@ NS.RegisterNamedMob(139044, {
         { "Status", "Killable" },
     },
     summary = [=[Wavemender Asha is a Razorfin jinyu located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250360,
@@ -2003,7 +1957,7 @@ NS.RegisterNamedMob(139044, {
 -- === END: 139044 ===
 
 -- === ENTRY: 139679 ===
--- generated: 408cd3b48c44
+-- generated: f421a7624256
 NS.RegisterNamedMob(139679, {
     name = "Argl",
     subtitle = "Deep sea murloc · Coldlight",
@@ -2018,7 +1972,6 @@ NS.RegisterNamedMob(139679, {
         { "Status", "Killable" },
     },
     summary = [=[Argl is a deep sea murloc located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275675,
@@ -2043,7 +1996,7 @@ NS.RegisterNamedMob(139679, {
 -- === END: 139679 ===
 
 -- === ENTRY: 139419 ===
--- generated: 15c0c15fe744
+-- generated: 8aeacc827400
 NS.RegisterNamedMob(139419, {
     name = "High Oracle Asayza",
     subtitle = "Saurok · Mirelurk",
@@ -2058,7 +2011,6 @@ NS.RegisterNamedMob(139419, {
         { "Status", "Killable" },
     },
     summary = [=[High Oracle Asayza is a saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277824,
@@ -2104,7 +2056,7 @@ NS.RegisterNamedMob(139419, {
 -- === END: 139419 ===
 
 -- === ENTRY: 147957 ===
--- generated: 01dc29689437
+-- generated: 398e4b437c5b
 NS.RegisterNamedMob(147957, {
     name = "Azerchrysalis",
     subtitle = "Geode",
@@ -2118,7 +2070,6 @@ NS.RegisterNamedMob(147957, {
         { "Status", "Killable" },
     },
     summary = [=[Azerchrysalis is an Azerite elemental geode located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271713,
@@ -2144,7 +2095,7 @@ NS.RegisterNamedMob(147957, {
 -- === END: 147957 ===
 
 -- === ENTRY: 139763 ===
--- generated: 87b972a371fb
+-- generated: a1e0b0e7cb34
 NS.RegisterNamedMob(139763, {
     name = "Cannonmaster Arlin",
     subtitle = "Human · Rotting Mire pirates",
@@ -2160,7 +2111,6 @@ NS.RegisterNamedMob(139763, {
         { "Status", "Killable" },
     },
     summary = [=[Cannonmaster Arlin is a human located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -2192,7 +2142,7 @@ NS.RegisterNamedMob(139763, {
 -- === END: 139763 ===
 
 -- === ENTRY: 147936 ===
--- generated: ffb60609710d
+-- generated: a20dcce6d96e
 NS.RegisterNamedMob(147936, {
     name = "Azergem Shardback",
     subtitle = "Shale spider",
@@ -2206,7 +2156,6 @@ NS.RegisterNamedMob(147936, {
         { "Status", "Killable" },
     },
     summary = [=[Azergem Shardbacks are Azerite shale spiders who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286900,
@@ -2279,7 +2228,7 @@ NS.RegisterNamedMob(138440, {
 -- === END: 138440 ===
 
 -- === ENTRY: 135931 ===
--- generated: 779b3f9af8b7
+-- generated: b181d65d9261
 NS.RegisterNamedMob(135931, {
     name = "Ashstone",
     subtitle = "Molten giant",
@@ -2293,7 +2242,6 @@ NS.RegisterNamedMob(135931, {
         { "Status", "Killable" },
     },
     summary = [=[Ashstone is a molten giant located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270285,
@@ -2322,7 +2270,7 @@ NS.RegisterNamedMob(135931, {
 -- === END: 135931 ===
 
 -- === ENTRY: 140066 ===
--- generated: 67ead9e19300
+-- generated: 7f0387420af5
 NS.RegisterNamedMob(140066, {
     name = "Axeclaw",
     subtitle = "Bear",
@@ -2336,7 +2284,6 @@ NS.RegisterNamedMob(140066, {
         { "Status", "Killable" },
     },
     summary = [=[Axeclaw is a bear located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275092,
@@ -2362,7 +2309,7 @@ NS.RegisterNamedMob(140066, {
 -- === END: 140066 ===
 
 -- === ENTRY: 138632 ===
--- generated: 2b0eb45d5c31
+-- generated: 14f0c8a13605
 NS.RegisterNamedMob(138632, {
     name = "Guardian Asuda",
     subtitle = "Tol'vir · Amathet",
@@ -2377,7 +2324,6 @@ NS.RegisterNamedMob(138632, {
         { "Status", "Killable" },
     },
     summary = [=[Guardian Asuda is a tol'vir who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277115,
@@ -2439,7 +2385,7 @@ NS.RegisterNamedMob(137949, {
 -- === END: 137949 ===
 
 -- === ENTRY: 145033 ===
--- generated: 20ede45b35ed
+-- generated: 585cacb52c31
 NS.RegisterNamedMob(145033, {
     name = "Arctic Hunter",
     subtitle = "Fox",
@@ -2453,7 +2399,6 @@ NS.RegisterNamedMob(145033, {
         { "Status", "Killable" },
     },
     summary = [=[Arctic Hunters are foxes found on the Dread Chain during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -2472,7 +2417,7 @@ NS.RegisterNamedMob(145033, {
 -- === END: 145033 ===
 
 -- === ENTRY: 145030 ===
--- generated: b18779557c16
+-- generated: 12f0151c3c8d
 NS.RegisterNamedMob(145030, {
     name = "Arctic Poacher",
     subtitle = "Fox",
@@ -2486,7 +2431,6 @@ NS.RegisterNamedMob(145030, {
         { "Status", "Killable" },
     },
     summary = [=[Arctic Poachers are foxes found on the Dread Chain during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -2505,7 +2449,7 @@ NS.RegisterNamedMob(145030, {
 -- === END: 145030 ===
 
 -- === ENTRY: 147935 ===
--- generated: aef802cbd9cb
+-- generated: 39adf913d53e
 NS.RegisterNamedMob(147935, {
     name = "Azergem Crawler",
     subtitle = "Shale spider",
@@ -2519,7 +2463,6 @@ NS.RegisterNamedMob(147935, {
         { "Status", "Killable" },
     },
     summary = [=[Azergem Crawlers are Azerite shale spiders found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286840,
@@ -2538,7 +2481,7 @@ NS.RegisterNamedMob(147935, {
 -- === END: 147935 ===
 
 -- === ENTRY: 146178 ===
--- generated: 216a3f0206a2
+-- generated: f7dde7a25f3c
 NS.RegisterNamedMob(146178, {
     name = "Azurespine",
     subtitle = "Porcupine",
@@ -2552,7 +2495,6 @@ NS.RegisterNamedMob(146178, {
         { "Status", "Killable" },
     },
     summary = [=[Azurespine is a porcupine located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256339,
@@ -2578,7 +2520,7 @@ NS.RegisterNamedMob(146178, {
 -- === END: 146178 ===
 
 -- === ENTRY: 140158 ===
--- generated: 9bcf2ca694d7
+-- generated: 8b3b7a01b97e
 NS.RegisterNamedMob(140158, {
     name = "Bilesoaked Rotclaw",
     subtitle = "Polar bear",
@@ -2592,7 +2534,6 @@ NS.RegisterNamedMob(140158, {
         { "Status", "Killable" },
     },
     summary = [=[Bilesoaked Rotclaw is a polar bear located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -2618,7 +2559,7 @@ NS.RegisterNamedMob(140158, {
 -- === END: 140158 ===
 
 -- === ENTRY: 136834 ===
--- generated: 1900af9fe8da
+-- generated: a7ab9166d097
 NS.RegisterNamedMob(136834, {
     name = "Scalper Bazuulu",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -2633,7 +2574,6 @@ NS.RegisterNamedMob(136834, {
         { "Status", "Killable" },
     },
     summary = [=[Scalper Bazuulu is a jungle troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -2709,7 +2649,7 @@ NS.RegisterNamedMob(137293, {
 -- === END: 137293 ===
 
 -- === ENTRY: 149336 ===
--- generated: fc793ca54aff
+-- generated: 96a256deffbb
 NS.RegisterNamedMob(149336, {
     name = "Basaltic Azerite",
     subtitle = "Azerite elemental",
@@ -2723,7 +2663,6 @@ NS.RegisterNamedMob(149336, {
         { "Status", "Killable" },
     },
     summary = [=[Basaltic Azerite is an Azerite elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -2749,7 +2688,7 @@ NS.RegisterNamedMob(149336, {
 -- === END: 149336 ===
 
 -- === ENTRY: 136888 ===
--- generated: cb7ff5943330
+-- generated: 074910f98039
 NS.RegisterNamedMob(136888, {
     name = "Dirt-Speaker Barrul",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -2764,7 +2703,6 @@ NS.RegisterNamedMob(136888, {
         { "Status", "Killable" },
     },
     summary = [=[Dirt-Speaker Barrul is a quilboar who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -2798,7 +2736,7 @@ NS.RegisterNamedMob(136888, {
 -- === END: 136888 ===
 
 -- === ENTRY: 139598 ===
--- generated: f80c277f5666
+-- generated: 8522c10e5fa5
 NS.RegisterNamedMob(139598, {
     name = "Backbreaker Bahaha",
     subtitle = "Ogre · Bloodfist",
@@ -2813,7 +2751,6 @@ NS.RegisterNamedMob(139598, {
         { "Status", "Killable" },
     },
     summary = [=[Backbreaker Bahaha is an ogre who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -2832,7 +2769,7 @@ NS.RegisterNamedMob(139598, {
 -- === END: 139598 ===
 
 -- === ENTRY: 138511 ===
--- generated: 924ebaba1544
+-- generated: ff4860bdd2d4
 NS.RegisterNamedMob(138511, {
     name = "Azurescale",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -2847,7 +2784,6 @@ NS.RegisterNamedMob(138511, {
         { "Status", "Killable" },
     },
     summary = [=[Azurescale is a twilight drake that can be encoutered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275995,
@@ -2870,7 +2806,7 @@ NS.RegisterNamedMob(138511, {
 -- === END: 138511 ===
 
 -- === ENTRY: 139769 ===
--- generated: 9ce05090c2a0
+-- generated: 5458f8a4f748
 NS.RegisterNamedMob(139769, {
     name = "Second Mate Barnaby",
     subtitle = "Human · Rotting Mire pirates",
@@ -2885,7 +2821,6 @@ NS.RegisterNamedMob(139769, {
         { "Status", "Killable" },
     },
     summary = [=[Second Mate Barnaby is a human located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -2913,7 +2848,7 @@ NS.RegisterNamedMob(139769, {
 -- === END: 139769 ===
 
 -- === ENTRY: 136806 ===
--- generated: dc43c2aa4f40
+-- generated: ebdb63c52997
 NS.RegisterNamedMob(136806, {
     name = "Rockmagus Bargg",
     subtitle = "Trogg · Pebblestone",
@@ -2928,7 +2863,6 @@ NS.RegisterNamedMob(136806, {
         { "Status", "Killable" },
     },
     summary = [=[Rockmagus Bargg is a trogg located in Skittering Hollow in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -2947,7 +2881,7 @@ NS.RegisterNamedMob(136806, {
 -- === END: 136806 ===
 
 -- === ENTRY: 132837 ===
--- generated: c448dfa6b43e
+-- generated: fa4b2b61c796
 NS.RegisterNamedMob(132837, {
     name = "Beach Strider",
     subtitle = "Sea giant",
@@ -2961,7 +2895,6 @@ NS.RegisterNamedMob(132837, {
         { "Status", "Killable" },
     },
     summary = [=[Beach Strider is a sea giant located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -2984,7 +2917,7 @@ NS.RegisterNamedMob(132837, {
 -- === END: 132837 ===
 
 -- === ENTRY: 146131 ===
--- generated: f3eb61246eda
+-- generated: e7712e38e089
 NS.RegisterNamedMob(146131, {
     name = "Bartok the Burrower",
     subtitle = "Porcupine",
@@ -2998,7 +2931,6 @@ NS.RegisterNamedMob(146131, {
         { "Status", "Killable" },
     },
     summary = [=[Bartok the Burrower is a porcupine located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286953,
@@ -3019,7 +2951,7 @@ NS.RegisterNamedMob(146131, {
 -- === END: 146131 ===
 
 -- === ENTRY: 139873 ===
--- generated: d54baf3edd18
+-- generated: 460720d93b0d
 NS.RegisterNamedMob(139873, {
     name = "Banechitter",
     subtitle = "Threadling · Voru'kar",
@@ -3034,7 +2966,6 @@ NS.RegisterNamedMob(139873, {
         { "Status", "Killable" },
     },
     summary = [=[Banechitter is a threadling located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275752,
@@ -3060,7 +2991,7 @@ NS.RegisterNamedMob(139873, {
 -- === END: 139873 ===
 
 -- === ENTRY: 136835 ===
--- generated: ad179ac35c80
+-- generated: c68097c016b5
 NS.RegisterNamedMob(136835, {
     name = "Kin'toga Beastbane",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -3075,7 +3006,6 @@ NS.RegisterNamedMob(136835, {
         { "Status", "Killable" },
     },
     summary = [=[Kin'toga Beastbane is a jungle troll located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -3114,7 +3044,7 @@ NS.RegisterNamedMob(136835, {
 -- === END: 136835 ===
 
 -- === ENTRY: 149359 ===
--- generated: 727dd07ece12
+-- generated: 1d78212f629a
 NS.RegisterNamedMob(149359, {
     name = "Azerite Behemoth",
     subtitle = "Azerite elemental",
@@ -3129,7 +3059,6 @@ NS.RegisterNamedMob(149359, {
         { "Status", "Killable" },
     },
     summary = [=[Azerite Behemoths are Azerite elementals encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -3164,7 +3093,7 @@ NS.RegisterNamedMob(149359, {
 -- === END: 149359 ===
 
 -- === ENTRY: 136000 ===
--- generated: d892126967a6
+-- generated: 585bdeb36e0a
 NS.RegisterNamedMob(136000, {
     name = "Beryllus",
     subtitle = "Unbound fire elemental",
@@ -3178,7 +3107,6 @@ NS.RegisterNamedMob(136000, {
         { "Status", "Killable" },
     },
     summary = [=[Beryllus is an unbound fire elementals located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270431,
@@ -3192,7 +3120,7 @@ NS.RegisterNamedMob(136000, {
 -- === END: 136000 ===
 
 -- === ENTRY: 140660 ===
--- generated: 193ab43af5a4
+-- generated: baa1375a9957
 NS.RegisterNamedMob(140660, {
     name = "Big-Horn",
     subtitle = "Yeti",
@@ -3206,7 +3134,6 @@ NS.RegisterNamedMob(140660, {
         { "Status", "Killable" },
     },
     summary = [=[Big-Horn is a yeti located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -3229,7 +3156,7 @@ NS.RegisterNamedMob(140660, {
 -- === END: 140660 ===
 
 -- === ENTRY: 138828 ===
--- generated: e7be58372ac9
+-- generated: f55786048fb1
 NS.RegisterNamedMob(138828, {
     name = "Berhild the Fierce",
     subtitle = "Vrykul · Bloodwake",
@@ -3244,7 +3171,6 @@ NS.RegisterNamedMob(138828, {
         { "Status", "Killable" },
     },
     summary = [=[Berhild the Fierce is a vrykul located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277611,
@@ -3288,7 +3214,7 @@ NS.RegisterNamedMob(138828, {
 -- === END: 138828 ===
 
 -- === ENTRY: 139348 ===
--- generated: a7e58a03b49c
+-- generated: af04126694ad
 NS.RegisterNamedMob(139348, {
     name = "Baga the Frostshield",
     subtitle = "Ice troll · Icetusk tribe",
@@ -3303,7 +3229,6 @@ NS.RegisterNamedMob(139348, {
         { "Status", "Killable" },
     },
     summary = [=[Baga the Frostshield is an ice troll located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -3361,7 +3286,7 @@ NS.RegisterNamedMob(137950, {
 -- === END: 137950 ===
 
 -- === ENTRY: 140692 ===
--- generated: 300bef5397ce
+-- generated: 541d32b68f2c
 NS.RegisterNamedMob(140692, {
     name = "Bloodbore",
     subtitle = "Snake",
@@ -3375,7 +3300,6 @@ NS.RegisterNamedMob(140692, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodbore is a snake located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275742,
@@ -3403,7 +3327,7 @@ NS.RegisterNamedMob(140692, {
 -- === END: 140692 ===
 
 -- === ENTRY: 118193 ===
--- generated: 57ec11f637df
+-- generated: 813a57193bc5
 NS.RegisterNamedMob(118193, {
     name = "Bloodfist Elementalist",
     subtitle = "Ogre · Bloodfist",
@@ -3418,7 +3342,6 @@ NS.RegisterNamedMob(118193, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfist Elementalists are ogres located on Molten Cay.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276993,
@@ -3439,7 +3362,7 @@ NS.RegisterNamedMob(118193, {
 -- === END: 118193 ===
 
 -- === ENTRY: 139681 ===
--- generated: 467b607708cd
+-- generated: a11c8b724617
 NS.RegisterNamedMob(139681, {
     name = "Bleakfin",
     subtitle = "Deep sea murloc · Coldlight",
@@ -3454,7 +3377,6 @@ NS.RegisterNamedMob(139681, {
         { "Status", "Killable" },
     },
     summary = [=[Bleakfin is a deep sea murloc located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275675,
@@ -3475,7 +3397,7 @@ NS.RegisterNamedMob(139681, {
 -- === END: 139681 ===
 
 -- === ENTRY: 115218 ===
--- generated: ac3e0abbb3b4
+-- generated: c8da58c725ac
 NS.RegisterNamedMob(115218, {
     name = "Bloodfist Basher",
     subtitle = "Ogre · Bloodfist",
@@ -3490,7 +3412,6 @@ NS.RegisterNamedMob(115218, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfist Bashers are ogres located on Molten Cay.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276991,
@@ -3513,7 +3434,7 @@ NS.RegisterNamedMob(115218, {
 -- === END: 115218 ===
 
 -- === ENTRY: 115222 ===
--- generated: a8590f606dcb
+-- generated: bd9495f60581
 NS.RegisterNamedMob(115222, {
     name = "Bloodfist Geomancer",
     subtitle = "Ogre · Bloodfist",
@@ -3528,7 +3449,6 @@ NS.RegisterNamedMob(115222, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfist Geomancers are ogres located on Molten Cay.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270431,
@@ -3547,7 +3467,7 @@ NS.RegisterNamedMob(115222, {
 -- === END: 115222 ===
 
 -- === ENTRY: 139023 ===
--- generated: 94f3203f7899
+-- generated: ad9df66a0ada
 NS.RegisterNamedMob(139023, {
     name = "Bloodmaw the Savage",
     subtitle = "Night elf",
@@ -3561,7 +3481,6 @@ NS.RegisterNamedMob(139023, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodmaw the Savage is a night elf druid located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -3599,7 +3518,7 @@ NS.RegisterNamedMob(139023, {
 -- === END: 139023 ===
 
 -- === ENTRY: 139583 ===
--- generated: d6ebf2f139b3
+-- generated: 12f6fb3f6b18
 NS.RegisterNamedMob(139583, {
     name = "Bloodfist Enforcer",
     subtitle = "Ogre · Bloodfist",
@@ -3614,7 +3533,6 @@ NS.RegisterNamedMob(139583, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfist Enforcers are ogres located on Molten Cay.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164324,
@@ -3633,7 +3551,7 @@ NS.RegisterNamedMob(139583, {
 -- === END: 139583 ===
 
 -- === ENTRY: 145729 ===
--- generated: edf8214e8570
+-- generated: e8a89117d624
 NS.RegisterNamedMob(145729, {
     name = "Blaze (darkhound)",
     subtitle = "Darkhound · Dark Iron Demolishers",
@@ -3650,7 +3568,6 @@ NS.RegisterNamedMob(145729, {
     summary = [=[
         Blaze is a darkhound located in Boralus Harbor in Boralus and on the expedition islands accompanying its master, Airyn Swiftfeet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266989,
@@ -3664,7 +3581,7 @@ NS.RegisterNamedMob(145729, {
 -- === END: 145729 ===
 
 -- === ENTRY: 138825 ===
--- generated: 4c04c1fa699b
+-- generated: 9c84b8088bfb
 NS.RegisterNamedMob(138825, {
     name = "Ingathora Blood-Drinker",
     subtitle = "Vrykul · Bloodwake",
@@ -3679,7 +3596,6 @@ NS.RegisterNamedMob(138825, {
         { "Status", "Killable" },
     },
     summary = [=[Ingathora Blood-Drinker is a vrykul located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277479,
@@ -3724,7 +3640,7 @@ NS.RegisterNamedMob(138825, {
 -- === END: 138825 ===
 
 -- === ENTRY: 139585 ===
--- generated: dbca57bb5114
+-- generated: 1ff723869d69
 NS.RegisterNamedMob(139585, {
     name = "Bloodfist Battlemaster",
     subtitle = "Ogre · Bloodfist",
@@ -3739,7 +3655,6 @@ NS.RegisterNamedMob(139585, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfist Battlemasters are ogres located on Molten Cay.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164325,
@@ -3760,7 +3675,7 @@ NS.RegisterNamedMob(139585, {
 -- === END: 139585 ===
 
 -- === ENTRY: 134908 ===
--- generated: 39c99c3708aa
+-- generated: 7c9555e31d61
 NS.RegisterNamedMob(134908, {
     name = "Bloodfang (Island Expedition)",
     subtitle = "Spider",
@@ -3774,7 +3689,6 @@ NS.RegisterNamedMob(134908, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfang is a spider located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265722,
@@ -3793,7 +3707,7 @@ NS.RegisterNamedMob(134908, {
 -- === END: 134908 ===
 
 -- === ENTRY: 139580 ===
--- generated: e9abb5d4b782
+-- generated: 09cd8dd52164
 NS.RegisterNamedMob(139580, {
     name = "Bloodfist Ogre",
     subtitle = "Ogre · Bloodfist",
@@ -3808,7 +3722,6 @@ NS.RegisterNamedMob(139580, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfist Ogres are ogres located on Molten Cay.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276991,
@@ -3824,7 +3737,7 @@ NS.RegisterNamedMob(139580, {
 -- === END: 139580 ===
 
 -- === ENTRY: 119925 ===
--- generated: 54952aed8f02
+-- generated: a7a0fc8028ad
 NS.RegisterNamedMob(119925, {
     name = "Bloodfist Rockbinder",
     subtitle = "Ogre · Bloodfist",
@@ -3839,7 +3752,6 @@ NS.RegisterNamedMob(119925, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfist Rockbinders are ogres located on Molten Cay.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250586,
@@ -3853,7 +3765,7 @@ NS.RegisterNamedMob(119925, {
 -- === END: 119925 ===
 
 -- === ENTRY: 146238 ===
--- generated: c5e14abf9906
+-- generated: 2e80831fa929
 NS.RegisterNamedMob(146238, {
     name = "Blacksting (Island Expedition)",
     subtitle = "Ravager wasp",
@@ -3867,7 +3779,6 @@ NS.RegisterNamedMob(146238, {
         { "Status", "Killable" },
     },
     summary = [=[Blacksting is a ravager wasp located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167130,
@@ -3888,7 +3799,7 @@ NS.RegisterNamedMob(146238, {
 -- === END: 146238 ===
 
 -- === ENTRY: 140440 ===
--- generated: 9a9861dc83e2
+-- generated: f3d6ea030f70
 NS.RegisterNamedMob(140440, {
     name = "Bloodfur the Gorer",
     subtitle = "Yak",
@@ -3902,7 +3813,6 @@ NS.RegisterNamedMob(140440, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfur the Gorer is a yak located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -3930,7 +3840,7 @@ NS.RegisterNamedMob(140440, {
 -- === END: 140440 ===
 
 -- === ENTRY: 135929 ===
--- generated: 331ed297e565
+-- generated: 9f2ea68dbfcf
 NS.RegisterNamedMob(135929, {
     name = "Baron Blazehollow",
     subtitle = "Bound fire elemental",
@@ -3944,7 +3854,6 @@ NS.RegisterNamedMob(135929, {
         { "Status", "Killable" },
     },
     summary = [=[Baron Blazehollow is a bound fire elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270264,
@@ -3972,7 +3881,7 @@ NS.RegisterNamedMob(135929, {
 -- === END: 135929 ===
 
 -- === ENTRY: 144954 ===
--- generated: ed4c5cf7df38
+-- generated: e4ce9b7d3e43
 NS.RegisterNamedMob(144954, {
     name = "Bloodgorger",
     subtitle = "Bat",
@@ -3987,7 +3896,6 @@ NS.RegisterNamedMob(144954, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodgorgers are bats who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -4010,7 +3918,7 @@ NS.RegisterNamedMob(144954, {
 -- === END: 144954 ===
 
 -- === ENTRY: 138393 ===
--- generated: 21738c89c2ea
+-- generated: 3be39115247b
 NS.RegisterNamedMob(138393, {
     name = "Biter",
     subtitle = "Hozen · Saltfur tribe",
@@ -4025,7 +3933,6 @@ NS.RegisterNamedMob(138393, {
         { "Status", "Killable" },
     },
     summary = [=[Biter is a hozen located in Island Expeditions during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -4051,7 +3958,7 @@ NS.RegisterNamedMob(138393, {
 -- === END: 138393 ===
 
 -- === ENTRY: 140560 ===
--- generated: 63ab2e34a8c2
+-- generated: 0a377a066645
 NS.RegisterNamedMob(140560, {
     name = "Blazeseeker",
     subtitle = "hell hound",
@@ -4065,7 +3972,6 @@ NS.RegisterNamedMob(140560, {
         { "Status", "Killable" },
     },
     summary = [=[Blazeseeker is a hell hound located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275561,
@@ -4096,7 +4002,7 @@ NS.RegisterNamedMob(140560, {
 -- === END: 140560 ===
 
 -- === ENTRY: 135895 ===
--- generated: b3649aa91ecd
+-- generated: 9e7a59e7af11
 NS.RegisterNamedMob(135895, {
     name = "Blazing Spark",
     subtitle = "Fire elemental",
@@ -4110,7 +4016,6 @@ NS.RegisterNamedMob(135895, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Sparks are fire elementals found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270241,
@@ -4124,7 +4029,7 @@ NS.RegisterNamedMob(135895, {
 -- === END: 135895 ===
 
 -- === ENTRY: 134806 ===
--- generated: e89128ed3bc7
+-- generated: 95c4a6326962
 NS.RegisterNamedMob(134806, {
     name = "Bloodsnapper",
     subtitle = "Dragon turtle",
@@ -4138,7 +4043,6 @@ NS.RegisterNamedMob(134806, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodsnapper is a dragon turtle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250214,
@@ -4162,7 +4066,7 @@ NS.RegisterNamedMob(134806, {
 -- === END: 134806 ===
 
 -- === ENTRY: 138827 ===
--- generated: 6fddc3b3a57d
+-- generated: 86317259ade8
 NS.RegisterNamedMob(138827, {
     name = "Bodalf the Strong",
     subtitle = "Vrykul · Bloodwake",
@@ -4177,7 +4081,6 @@ NS.RegisterNamedMob(138827, {
         { "Status", "Killable" },
     },
     summary = [=[Bodalf the Strong is a vrykul who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277038,
@@ -4208,7 +4111,7 @@ NS.RegisterNamedMob(138827, {
 -- === END: 138827 ===
 
 -- === ENTRY: 140330 ===
--- generated: 4ab282511c36
+-- generated: 1b4983f5ac03
 NS.RegisterNamedMob(140330, {
     name = "Boneclatter",
     subtitle = "Beetle",
@@ -4222,7 +4125,6 @@ NS.RegisterNamedMob(140330, {
         { "Status", "Killable" },
     },
     summary = [=[Boneclatter is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -4248,7 +4150,7 @@ NS.RegisterNamedMob(140330, {
 -- === END: 140330 ===
 
 -- === ENTRY: 136011 ===
--- generated: 445f20efee2c
+-- generated: 27a3d997fdbf
 NS.RegisterNamedMob(136011, {
     name = "Bloodstone (Island Expedition)",
     subtitle = "Earth fury",
@@ -4262,7 +4164,6 @@ NS.RegisterNamedMob(136011, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodstone is an earth fury located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270334,
@@ -4276,7 +4177,7 @@ NS.RegisterNamedMob(136011, {
 -- === END: 136011 ===
 
 -- === ENTRY: 138818 ===
--- generated: f3d77e512866
+-- generated: 517b37f01e8a
 NS.RegisterNamedMob(138818, {
     name = "Bloodwake Warbringer",
     subtitle = "Vrykul · Bloodwake",
@@ -4291,7 +4192,6 @@ NS.RegisterNamedMob(138818, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwake Warbringers are vrykul located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277569,
@@ -4317,7 +4217,7 @@ NS.RegisterNamedMob(138818, {
 -- === END: 138818 ===
 
 -- === ENTRY: 138887 ===
--- generated: d315e8fd24b0
+-- generated: 6e390fae336a
 NS.RegisterNamedMob(138887, {
     name = "Bloodwake Mystic",
     subtitle = "Vrykul · Bloodwake",
@@ -4332,7 +4232,6 @@ NS.RegisterNamedMob(138887, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwake Mystics are vrykul located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277643,
@@ -4363,7 +4262,7 @@ NS.RegisterNamedMob(138887, {
 -- === END: 138887 ===
 
 -- === ENTRY: 139021 ===
--- generated: f1e3b86d5aee
+-- generated: 059210deff6a
 NS.RegisterNamedMob(139021, {
     name = "Bloodtracker",
     subtitle = "Night elf",
@@ -4377,7 +4276,6 @@ NS.RegisterNamedMob(139021, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodtracker is a night elf located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266505,
@@ -4405,7 +4303,7 @@ NS.RegisterNamedMob(139021, {
 -- === END: 139021 ===
 
 -- === ENTRY: 138819 ===
--- generated: d245884d5c1a
+-- generated: 24c25da958d2
 NS.RegisterNamedMob(138819, {
     name = "Bloodwake Marauder",
     subtitle = "Vrykul · Bloodwake",
@@ -4421,7 +4319,6 @@ NS.RegisterNamedMob(138819, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwake Marauders are vrykul located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277038,
@@ -4444,7 +4341,7 @@ NS.RegisterNamedMob(138819, {
 -- === END: 138819 ===
 
 -- === ENTRY: 138823 ===
--- generated: ddef95332ed7
+-- generated: 44a796f3effb
 NS.RegisterNamedMob(138823, {
     name = "Bloodwake Wayfinder",
     subtitle = "Vrykul · Bloodwake",
@@ -4459,7 +4356,6 @@ NS.RegisterNamedMob(138823, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwake Wayfinders are vrykul located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277575,
@@ -4478,7 +4374,7 @@ NS.RegisterNamedMob(138823, {
 -- === END: 138823 ===
 
 -- === ENTRY: 135646 ===
--- generated: 7bc2aeb54eeb
+-- generated: c6a85be7bfda
 NS.RegisterNamedMob(135646, {
     name = "Bloodstripe the Render",
     subtitle = "Tiger",
@@ -4492,7 +4388,6 @@ NS.RegisterNamedMob(135646, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodstripe the Render is a tiger located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -4516,7 +4411,7 @@ NS.RegisterNamedMob(135646, {
 -- === END: 135646 ===
 
 -- === ENTRY: 136859 ===
--- generated: a3e5935b9f6a
+-- generated: 39f16f3dee9f
 NS.RegisterNamedMob(136859, {
     name = "Bloodscalp (island expeditions)",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -4531,7 +4426,6 @@ NS.RegisterNamedMob(136859, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodscalp is a sand troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274780,
@@ -4573,7 +4467,7 @@ NS.RegisterNamedMob(136859, {
 -- === END: 136859 ===
 
 -- === ENTRY: 140160 ===
--- generated: f3e7e8519f4e
+-- generated: 7c64db871750
 NS.RegisterNamedMob(140160, {
     name = "Boilhide the Raging",
     subtitle = "Plagued bear",
@@ -4587,7 +4481,6 @@ NS.RegisterNamedMob(140160, {
         { "Status", "Killable" },
     },
     summary = [=[Boilhide the Raging is a plagued bear located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275091,
@@ -4611,7 +4504,7 @@ NS.RegisterNamedMob(140160, {
 -- === END: 140160 ===
 
 -- === ENTRY: 140070 ===
--- generated: 4e07ec3852c6
+-- generated: ce0e1e1b4226
 NS.RegisterNamedMob(140070, {
     name = "Bloodscent the Tracker",
     subtitle = "Wolf",
@@ -4625,7 +4518,6 @@ NS.RegisterNamedMob(140070, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodscent the Tracker is a wolf located in Skittering Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275012,
@@ -4653,7 +4545,7 @@ NS.RegisterNamedMob(140070, {
 -- === END: 140070 ===
 
 -- === ENTRY: 138820 ===
--- generated: e6b3fb9e97c6
+-- generated: fba7fadf0870
 NS.RegisterNamedMob(138820, {
     name = "Bloodwake Vrykul",
     subtitle = "Vrykul · Bloodwake",
@@ -4668,7 +4560,6 @@ NS.RegisterNamedMob(138820, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwake Vrykul are vrykul located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277481,
@@ -4682,7 +4573,7 @@ NS.RegisterNamedMob(138820, {
 -- === END: 138820 ===
 
 -- === ENTRY: 138822 ===
--- generated: 3a186109b2f1
+-- generated: 153e86fde62b
 NS.RegisterNamedMob(138822, {
     name = "Bloodwake Harpooner",
     subtitle = "Vrykul · Bloodwake",
@@ -4697,7 +4588,6 @@ NS.RegisterNamedMob(138822, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwake Harpooners are vrykul located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277123,
@@ -4723,7 +4613,7 @@ NS.RegisterNamedMob(138822, {
 -- === END: 138822 ===
 
 -- === ENTRY: 140064 ===
--- generated: 6fdd9b262fcb
+-- generated: 1e47c8c4b932
 NS.RegisterNamedMob(140064, {
     name = "Bloodsoaked Grizzlefur",
     subtitle = "Bear",
@@ -4737,7 +4627,6 @@ NS.RegisterNamedMob(140064, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodsoaked Grizzlefur is a bear located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -4763,7 +4652,7 @@ NS.RegisterNamedMob(140064, {
 -- === END: 140064 ===
 
 -- === ENTRY: 142324 ===
--- generated: 8f8d783c3066
+-- generated: 8cd3090e57f4
 NS.RegisterNamedMob(142324, {
     name = "Bluefin Dolphin",
     subtitle = "Dolphin",
@@ -4777,7 +4666,6 @@ NS.RegisterNamedMob(142324, {
         { "Status", "Killable" },
     },
     summary = [=[Bluefin Dolphins are dolphins located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275986,
@@ -4796,7 +4684,7 @@ NS.RegisterNamedMob(142324, {
 -- === END: 142324 ===
 
 -- === ENTRY: 144827 ===
--- generated: 53d1d2830807
+-- generated: 80ffada2eeaa
 NS.RegisterNamedMob(144827, {
     name = "Bogbelcher",
     subtitle = "Toad",
@@ -4810,7 +4698,6 @@ NS.RegisterNamedMob(144827, {
         { "Status", "Killable" },
     },
     summary = [=[Bogbelcher is a toad located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256851,
@@ -4826,7 +4713,7 @@ NS.RegisterNamedMob(144827, {
 -- === END: 144827 ===
 
 -- === ENTRY: 138821 ===
--- generated: 7ebb614c4c4c
+-- generated: a246046c9ea7
 NS.RegisterNamedMob(138821, {
     name = "Bloodwake Warmaiden",
     subtitle = "Vrykul · Bloodwake",
@@ -4841,7 +4728,6 @@ NS.RegisterNamedMob(138821, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwake Warmaidens are vrykul located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277577,
@@ -4874,7 +4760,7 @@ NS.RegisterNamedMob(138821, {
 -- === END: 138821 ===
 
 -- === ENTRY: 138888 ===
--- generated: ae3b829f0f87
+-- generated: b75438f30cb7
 NS.RegisterNamedMob(138888, {
     name = "Bloodwake Soothsayer",
     subtitle = "Vrykul · Bloodwake",
@@ -4889,7 +4775,6 @@ NS.RegisterNamedMob(138888, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodwake Soothsayers are vrykul located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138888,
@@ -4927,7 +4812,7 @@ NS.RegisterNamedMob(138888, {
 -- === END: 138888 ===
 
 -- === ENTRY: 139213 ===
--- generated: 3afe5b39891f
+-- generated: c19b3d86b2bb
 NS.RegisterNamedMob(139213, {
     name = "Bramblestomp",
     subtitle = "Ancient",
@@ -4941,7 +4826,6 @@ NS.RegisterNamedMob(139213, {
         { "Status", "Killable" },
     },
     summary = [=[Bramblestomp is an ancient located in Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278202,
@@ -4976,7 +4860,7 @@ NS.RegisterNamedMob(139213, {
 -- === END: 139213 ===
 
 -- === ENTRY: 136874 ===
--- generated: 727aef30972a
+-- generated: a4d38a246808
 NS.RegisterNamedMob(136874, {
     name = "Bonk",
     subtitle = "Pygmy · Oomgut",
@@ -4991,7 +4875,6 @@ NS.RegisterNamedMob(136874, {
         { "Status", "Killable" },
     },
     summary = [=[Bonk is a pygmy who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -5005,7 +4888,7 @@ NS.RegisterNamedMob(136874, {
 -- === END: 136874 ===
 
 -- === ENTRY: 151917 ===
--- generated: 76efb6e957c1
+-- generated: 3fd61d6bc91a
 NS.RegisterNamedMob(151917, {
     name = "Tar'al Bonespitter",
     subtitle = "Orc · Old Horde",
@@ -5020,7 +4903,6 @@ NS.RegisterNamedMob(151917, {
         { "Status", "Killable" },
     },
     summary = [=[Tar'al Bonespitter is an orc ghost located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294458,
@@ -5057,7 +4939,7 @@ NS.RegisterNamedMob(151917, {
 -- === END: 151917 ===
 
 -- === ENTRY: 136872 ===
--- generated: 1cea2493ec00
+-- generated: 3094be52b63f
 NS.RegisterNamedMob(136872, {
     name = "Oof Brainbasher",
     subtitle = "Pygmy · Oomgut",
@@ -5072,7 +4954,6 @@ NS.RegisterNamedMob(136872, {
         { "Status", "Killable" },
     },
     summary = [=[Oof Brainbasher is a pygmy who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -5106,7 +4987,7 @@ NS.RegisterNamedMob(140793, {
 -- === END: 140793 ===
 
 -- === ENTRY: 132755 ===
--- generated: 2fe70ff59b44
+-- generated: ed6d12b31a7f
 NS.RegisterNamedMob(132755, {
     name = "Breakbeak Scavenger",
     subtitle = "Vulture",
@@ -5120,7 +5001,6 @@ NS.RegisterNamedMob(132755, {
         { "Status", "Killable" },
     },
     summary = [=[Breakbeak Scavengers are vultures encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275347,
@@ -5134,7 +5014,7 @@ NS.RegisterNamedMob(132755, {
 -- === END: 132755 ===
 
 -- === ENTRY: 138986 ===
--- generated: c3b3623b68e1
+-- generated: 7f9fb1da2ee2
 NS.RegisterNamedMob(138986, {
     name = "Borgl the Seeker",
     subtitle = "Murloc · Muckfin",
@@ -5149,7 +5029,6 @@ NS.RegisterNamedMob(138986, {
         { "Status", "Killable" },
     },
     summary = [=[Borgl the Seeker is a murloc of the Muckfin tribe ecountred in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -5178,7 +5057,7 @@ NS.RegisterNamedMob(138986, {
 -- === END: 138986 ===
 
 -- === ENTRY: 139190 ===
--- generated: f0486f070997
+-- generated: 468bd477b6b3
 NS.RegisterNamedMob(139190, {
     name = "Branch-Leaper the Swift",
     subtitle = "Night elf",
@@ -5192,7 +5071,6 @@ NS.RegisterNamedMob(139190, {
         { "Status", "Killable" },
     },
     summary = [=[Branch-Leaper the Swift is a night elf located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266505,
@@ -5216,7 +5094,7 @@ NS.RegisterNamedMob(139190, {
 -- === END: 139190 ===
 
 -- === ENTRY: 138392 ===
--- generated: 9cd65dc97dbe
+-- generated: d451343bd1c5
 NS.RegisterNamedMob(138392, {
     name = "Bono",
     subtitle = "Hozen",
@@ -5230,7 +5108,6 @@ NS.RegisterNamedMob(138392, {
         { "Status", "Killable" },
     },
     summary = [=[Bono is a hozen located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271401,
@@ -5248,7 +5125,7 @@ NS.RegisterNamedMob(138392, {
 -- === END: 138392 ===
 
 -- === ENTRY: 140792 ===
--- generated: 6f4a64396a03
+-- generated: 404e327d0abd
 NS.RegisterNamedMob(140792, {
     name = "Breakbeak Bonepicker",
     subtitle = "Vulture",
@@ -5262,7 +5139,6 @@ NS.RegisterNamedMob(140792, {
         { "Status", "Killable" },
     },
     summary = [=[Breakbeak Bonepickers are vultures encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275110,
@@ -5281,7 +5157,7 @@ NS.RegisterNamedMob(140792, {
 -- === END: 140792 ===
 
 -- === ENTRY: 140453 ===
--- generated: be05d62780ec
+-- generated: f3d090732577
 NS.RegisterNamedMob(140453, {
     name = "Bramblefur Herdleader",
     subtitle = "Musken",
@@ -5295,7 +5171,6 @@ NS.RegisterNamedMob(140453, {
         { "Status", "Killable" },
     },
     summary = [=[Bramblefur Herdleader is a musken located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -5323,7 +5198,7 @@ NS.RegisterNamedMob(140453, {
 -- === END: 140453 ===
 
 -- === ENTRY: 136043 ===
--- generated: 70c384d565bf
+-- generated: 53b73bc1ea8c
 NS.RegisterNamedMob(136043, {
     name = "Brackish",
     subtitle = "Water elemental",
@@ -5337,7 +5212,6 @@ NS.RegisterNamedMob(136043, {
         { "Status", "Killable" },
     },
     summary = [=[Brackish is a water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245142,
@@ -5351,7 +5225,7 @@ NS.RegisterNamedMob(136043, {
 -- === END: 136043 ===
 
 -- === ENTRY: 140990 ===
--- generated: b63065d9af78
+-- generated: 723be5d55be2
 NS.RegisterNamedMob(140990, {
     name = "Bonescale Spitter",
     subtitle = "Jormungar",
@@ -5365,7 +5239,6 @@ NS.RegisterNamedMob(140990, {
         { "Status", "Killable" },
     },
     summary = [=[Bonescale Spitters are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275960,
@@ -5384,7 +5257,7 @@ NS.RegisterNamedMob(140990, {
 -- === END: 140990 ===
 
 -- === ENTRY: 140989 ===
--- generated: 1a088178121f
+-- generated: 3673820f9744
 NS.RegisterNamedMob(140989, {
     name = "Bonescale Worm",
     subtitle = "Jormungar",
@@ -5398,7 +5271,6 @@ NS.RegisterNamedMob(140989, {
         { "Status", "Killable" },
     },
     summary = [=[Bonescale Worms are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275960,
@@ -5412,7 +5284,7 @@ NS.RegisterNamedMob(140989, {
 -- === END: 140989 ===
 
 -- === ENTRY: 140976 ===
--- generated: 5e3f466e4493
+-- generated: 515e14561f1a
 NS.RegisterNamedMob(140976, {
     name = "Bore Worm (Island Expedition)",
     subtitle = "Jormungar",
@@ -5426,7 +5298,6 @@ NS.RegisterNamedMob(140976, {
         { "Status", "Killable" },
     },
     summary = [=[Bore Worms are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275971,
@@ -5440,7 +5311,7 @@ NS.RegisterNamedMob(140976, {
 -- === END: 140976 ===
 
 -- === ENTRY: 140455 ===
--- generated: 0c7b1df27ded
+-- generated: 0143321c2f72
 NS.RegisterNamedMob(140455, {
     name = "Bramblefur Calf",
     subtitle = "Musken",
@@ -5454,7 +5325,6 @@ NS.RegisterNamedMob(140455, {
         { "Status", "Killable" },
     },
     summary = [=[Bramblefur Calves are musken found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275568,
@@ -5468,7 +5338,7 @@ NS.RegisterNamedMob(140455, {
 -- === END: 140455 ===
 
 -- === ENTRY: 140973 ===
--- generated: 9a93598c8ce1
+-- generated: d8c1cc540790
 NS.RegisterNamedMob(140973, {
     name = "Bore Tunneler",
     subtitle = "Jormungar",
@@ -5482,7 +5352,6 @@ NS.RegisterNamedMob(140973, {
         { "Status", "Killable" },
     },
     summary = [=[Bore Tunnelers are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275993,
@@ -5501,7 +5370,7 @@ NS.RegisterNamedMob(140973, {
 -- === END: 140973 ===
 
 -- === ENTRY: 140458 ===
--- generated: e6de62f04f61
+-- generated: 2134f4a9d87e
 NS.RegisterNamedMob(140458, {
     name = "Bramblefur Bull",
     subtitle = "Musken",
@@ -5515,7 +5384,6 @@ NS.RegisterNamedMob(140458, {
         { "Status", "Killable" },
     },
     summary = [=[Bramblefur Bulls are musken found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275597,
@@ -5543,7 +5411,7 @@ NS.RegisterNamedMob(140458, {
 -- === END: 140458 ===
 
 -- === ENTRY: 140457 ===
--- generated: ccdb9317d9d2
+-- generated: 3f6ec35b8db9
 NS.RegisterNamedMob(140457, {
     name = "Bramblefur Grazer",
     subtitle = "Musken",
@@ -5557,7 +5425,6 @@ NS.RegisterNamedMob(140457, {
         { "Status", "Killable" },
     },
     summary = [=[Bramblefur Grazers are musken found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -5576,7 +5443,7 @@ NS.RegisterNamedMob(140457, {
 -- === END: 140457 ===
 
 -- === ENTRY: 140456 ===
--- generated: 5d2cba55a137
+-- generated: 139f66cf052e
 NS.RegisterNamedMob(140456, {
     name = "Bramblefur Musken",
     subtitle = "Musken",
@@ -5590,7 +5457,6 @@ NS.RegisterNamedMob(140456, {
         { "Status", "Killable" },
     },
     summary = [=[Bramblefur Musken are musken found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -5611,7 +5477,7 @@ NS.RegisterNamedMob(140456, {
 -- === END: 140456 ===
 
 -- === ENTRY: 140356 ===
--- generated: b3f2bda4e0fd
+-- generated: d9c59071bcf5
 NS.RegisterNamedMob(140356, {
     name = "Brightscale Hatchling (wind serpent)",
     subtitle = "Wind serpent",
@@ -5625,7 +5491,6 @@ NS.RegisterNamedMob(140356, {
         { "Status", "Killable" },
     },
     summary = [=[Brightscale Hatchlings are wind serpents located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275340,
@@ -5639,7 +5504,7 @@ NS.RegisterNamedMob(140356, {
 -- === END: 140356 ===
 
 -- === ENTRY: 139690 ===
--- generated: e4d4ff88e9cc
+-- generated: a6f6864f9334
 NS.RegisterNamedMob(139690, {
     name = "Brineshell Seacaller",
     subtitle = "Makrura · Brineshell",
@@ -5654,7 +5519,6 @@ NS.RegisterNamedMob(139690, {
         { "Status", "Killable" },
     },
     summary = [=[Brineshell Seacallers are makrura located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276164,
@@ -5673,7 +5537,7 @@ NS.RegisterNamedMob(139690, {
 -- === END: 139690 ===
 
 -- === ENTRY: 140355 ===
--- generated: 774055b7b2d3
+-- generated: 66996a6e4f62
 NS.RegisterNamedMob(140355, {
     name = "Brightscale Screecher",
     subtitle = "Wind serpent",
@@ -5687,7 +5551,6 @@ NS.RegisterNamedMob(140355, {
         { "Status", "Killable" },
     },
     summary = [=[Brightscale Screechers are wind serpents located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275340,
@@ -5711,7 +5574,7 @@ NS.RegisterNamedMob(140355, {
 -- === END: 140355 ===
 
 -- === ENTRY: 129827 ===
--- generated: 164b5e48140d
+-- generated: c67390867aa8
 NS.RegisterNamedMob(129827, {
     name = "Brineshell Crusher",
     subtitle = "Makrura · Brineshell",
@@ -5726,7 +5589,6 @@ NS.RegisterNamedMob(129827, {
         { "Status", "Killable" },
     },
     summary = [=[Brineshell Crushers is a makrura located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276165,
@@ -5750,7 +5612,7 @@ NS.RegisterNamedMob(129827, {
 -- === END: 129827 ===
 
 -- === ENTRY: 146816 ===
--- generated: c3d2ddc31190
+-- generated: 45b44429aa48
 NS.RegisterNamedMob(146816, {
     name = "Sir Barton Brigham",
     subtitle = "Worgen · Island pack",
@@ -5767,7 +5629,6 @@ NS.RegisterNamedMob(146816, {
     summary = [=[
         Sir Barton Brigham is a worgen located in Island Expeditions. Despite being part of the Island pack, he seems to be fully in control of himself.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286810,
@@ -5797,7 +5658,7 @@ NS.RegisterNamedMob(146816, {
 -- === END: 146816 ===
 
 -- === ENTRY: 129639 ===
--- generated: b69bbfe89036
+-- generated: d24e37256171
 NS.RegisterNamedMob(129639, {
     name = "Breakbeak Vulture",
     subtitle = "Vulture",
@@ -5811,7 +5672,6 @@ NS.RegisterNamedMob(129639, {
         { "Status", "Killable" },
     },
     summary = [=[Breakbeak Vultures are vultures encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275110,
@@ -5825,7 +5685,7 @@ NS.RegisterNamedMob(129639, {
 -- === END: 129639 ===
 
 -- === ENTRY: 129828 ===
--- generated: bb4d74d7b4d8
+-- generated: dab33dcf842e
 NS.RegisterNamedMob(129828, {
     name = "Brineshell Clacker",
     subtitle = "Makrura · Brineshell",
@@ -5840,7 +5700,6 @@ NS.RegisterNamedMob(129828, {
         { "Status", "Killable" },
     },
     summary = [=[Brineshell Clackers are makrura located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276164,
@@ -5854,7 +5713,7 @@ NS.RegisterNamedMob(129828, {
 -- === END: 129828 ===
 
 -- === ENTRY: 129786 ===
--- generated: 895567f4c796
+-- generated: c20a8ed0d4a8
 NS.RegisterNamedMob(129786, {
     name = "Brineshell Makrura",
     subtitle = "Makrura · Brineshell",
@@ -5869,7 +5728,6 @@ NS.RegisterNamedMob(129786, {
         { "Status", "Killable" },
     },
     summary = [=[Brineshell Makrura are makrura located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276165,
@@ -5888,7 +5746,7 @@ NS.RegisterNamedMob(129786, {
 -- === END: 129786 ===
 
 -- === ENTRY: 140354 ===
--- generated: 6f0b3662ad05
+-- generated: ad5349caef34
 NS.RegisterNamedMob(140354, {
     name = "Brightscale Wind Serpent",
     subtitle = "Wind serpent",
@@ -5902,7 +5760,6 @@ NS.RegisterNamedMob(140354, {
         { "Status", "Killable" },
     },
     summary = [=[Brightscale Wind Serpents are wind serpents located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275340,
@@ -5921,7 +5778,7 @@ NS.RegisterNamedMob(140354, {
 -- === END: 140354 ===
 
 -- === ENTRY: 139701 ===
--- generated: 26d66849b692
+-- generated: c97038906258
 NS.RegisterNamedMob(139701, {
     name = "Brineshell Minor Oracle",
     subtitle = "Makrura · Brineshell",
@@ -5936,7 +5793,6 @@ NS.RegisterNamedMob(139701, {
         { "Status", "Killable" },
     },
     summary = [=[Brineshell Minor Oracles are makrura located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276785,
@@ -5969,7 +5825,7 @@ NS.RegisterNamedMob(139701, {
 -- === END: 139701 ===
 
 -- === ENTRY: 139700 ===
--- generated: fd9891a30484
+-- generated: 4d25dfa93e6a
 NS.RegisterNamedMob(139700, {
     name = "Brineshell Sea Shaman",
     subtitle = "Makrura · Brineshell",
@@ -5984,7 +5840,6 @@ NS.RegisterNamedMob(139700, {
         { "Status", "Killable" },
     },
     summary = [=[Brineshell Sea Shaman are makrura located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276785,
@@ -6017,7 +5872,7 @@ NS.RegisterNamedMob(139700, {
 -- === END: 139700 ===
 
 -- === ENTRY: 139692 ===
--- generated: 241b8dfa8420
+-- generated: 602f6efcdd17
 NS.RegisterNamedMob(139692, {
     name = "Brineshell Elder",
     subtitle = "Makrura · Brineshell",
@@ -6032,7 +5887,6 @@ NS.RegisterNamedMob(139692, {
         { "Status", "Killable" },
     },
     summary = [=[Brineshell Elders are makrura located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276776,
@@ -6065,7 +5919,7 @@ NS.RegisterNamedMob(139692, {
 -- === END: 139692 ===
 
 -- === ENTRY: 140836 ===
--- generated: 198b4b30634e
+-- generated: d6c59ec37c2d
 NS.RegisterNamedMob(140836, {
     name = "Brightfire",
     subtitle = "Fire spirit",
@@ -6079,7 +5933,6 @@ NS.RegisterNamedMob(140836, {
         { "Status", "Killable" },
     },
     summary = [=[Brightfire is a fire spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275789,
@@ -6105,7 +5958,7 @@ NS.RegisterNamedMob(140836, {
 -- === END: 140836 ===
 
 -- === ENTRY: 140353 ===
--- generated: c1eef7848c9a
+-- generated: d8dc7bd0fa66
 NS.RegisterNamedMob(140353, {
     name = "Brightscale Coilfang",
     subtitle = "Wind serpent",
@@ -6119,7 +5972,6 @@ NS.RegisterNamedMob(140353, {
         { "Status", "Killable" },
     },
     summary = [=[Brightscale Coilfangs are wind serpents located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275342,
@@ -6143,7 +5995,7 @@ NS.RegisterNamedMob(140353, {
 -- === END: 140353 ===
 
 -- === ENTRY: 145932 ===
--- generated: f15a8cb3a287
+-- generated: 13bd364453f1
 NS.RegisterNamedMob(145932, {
     name = "Celestra Brightmoon",
     subtitle = "Worgen",
@@ -6157,7 +6009,6 @@ NS.RegisterNamedMob(145932, {
         { "Status", "Killable" },
     },
     summary = [=[Celestra Brightmoon is a worgen who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278176,
@@ -6194,7 +6045,7 @@ NS.RegisterNamedMob(145932, {
 -- === END: 145932 ===
 
 -- === ENTRY: 129826 ===
--- generated: f91ff4de6cd9
+-- generated: 5cde62d75551
 NS.RegisterNamedMob(129826, {
     name = "Brineshell Snapclaw",
     subtitle = "Makrura · Brineshell",
@@ -6209,7 +6060,6 @@ NS.RegisterNamedMob(129826, {
         { "Status", "Killable" },
     },
     summary = [=[Brineshell Snapclaws are makrura located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276165,
@@ -6228,7 +6078,7 @@ NS.RegisterNamedMob(129826, {
 -- === END: 129826 ===
 
 -- === ENTRY: 140564 ===
--- generated: b19e178e40a8
+-- generated: 6470ca1002ff
 NS.RegisterNamedMob(140564, {
     name = "Brimstone Lavamaw",
     subtitle = "Hell hound",
@@ -6242,7 +6092,6 @@ NS.RegisterNamedMob(140564, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Lavamaws are hell hounds found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275561,
@@ -6270,7 +6119,7 @@ NS.RegisterNamedMob(140564, {
 -- === END: 140564 ===
 
 -- === ENTRY: 140563 ===
--- generated: 9ee9b2a8ed4e
+-- generated: 6bb68d67b11e
 NS.RegisterNamedMob(140563, {
     name = "Brimstone Tracker",
     subtitle = "Hell hound",
@@ -6284,7 +6133,6 @@ NS.RegisterNamedMob(140563, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Trackers are hell hounds found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275560,
@@ -6303,7 +6151,7 @@ NS.RegisterNamedMob(140563, {
 -- === END: 140563 ===
 
 -- === ENTRY: 140562 ===
--- generated: 443e8dc71c7f
+-- generated: ae85d28e1ac4
 NS.RegisterNamedMob(140562, {
     name = "Brimstone Hound (Island Expedition)",
     subtitle = "Hell hound",
@@ -6317,7 +6165,6 @@ NS.RegisterNamedMob(140562, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Hounds are hell hounds found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275442,
@@ -6338,7 +6185,7 @@ NS.RegisterNamedMob(140562, {
 -- === END: 140562 ===
 
 -- === ENTRY: 140561 ===
--- generated: 02b6b47f6123
+-- generated: a12d8c0115a9
 NS.RegisterNamedMob(140561, {
     name = "Brimstone Pup",
     subtitle = "Hell hound",
@@ -6352,7 +6199,6 @@ NS.RegisterNamedMob(140561, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Pups are hell hounds found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275440,
@@ -6366,7 +6212,7 @@ NS.RegisterNamedMob(140561, {
 -- === END: 140561 ===
 
 -- === ENTRY: 136880 ===
--- generated: 59692861d09f
+-- generated: 7d481c7036be
 NS.RegisterNamedMob(136880, {
     name = "Bristlemane Quilboar",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -6381,7 +6227,6 @@ NS.RegisterNamedMob(136880, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlemane Quilboar are quilboar located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -6400,7 +6245,7 @@ NS.RegisterNamedMob(136880, {
 -- === END: 136880 ===
 
 -- === ENTRY: 134939 ===
--- generated: 55ae878862a7
+-- generated: ac01824db62a
 NS.RegisterNamedMob(134939, {
     name = "Bristlethorn Maneater",
     subtitle = "Tarantula",
@@ -6414,7 +6259,6 @@ NS.RegisterNamedMob(134939, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlethorn Maneaters are tarantulas encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265724,
@@ -6428,7 +6272,7 @@ NS.RegisterNamedMob(134939, {
 -- === END: 134939 ===
 
 -- === ENTRY: 135724 ===
--- generated: f0b220dbaa95
+-- generated: 3be53c50a135
 NS.RegisterNamedMob(135724, {
     name = "Brushstalker",
     subtitle = "Nightsaber",
@@ -6442,7 +6286,6 @@ NS.RegisterNamedMob(135724, {
         { "Status", "Killable" },
     },
     summary = [=[Brushstalker is a nightsaber located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -6496,7 +6339,7 @@ NS.RegisterNamedMob(134942, {
 -- === END: 134942 ===
 
 -- === ENTRY: 134947 ===
--- generated: b00a338f8240
+-- generated: c26d851b8f77
 NS.RegisterNamedMob(134947, {
     name = "Bristlethorn Broodqueen",
     subtitle = "Tarantula",
@@ -6510,7 +6353,6 @@ NS.RegisterNamedMob(134947, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlethorn Broodqueen is a tarantula encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265724,
@@ -6529,7 +6371,7 @@ NS.RegisterNamedMob(134947, {
 -- === END: 134947 ===
 
 -- === ENTRY: 140180 ===
--- generated: cac84f2ee8e9
+-- generated: 7fff215c5bcb
 NS.RegisterNamedMob(140180, {
     name = "Brutalgore",
     subtitle = "Boar",
@@ -6543,7 +6385,6 @@ NS.RegisterNamedMob(140180, {
         { "Status", "Killable" },
     },
     summary = [=[Brutalgore is a boar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -6557,7 +6398,7 @@ NS.RegisterNamedMob(140180, {
 -- === END: 140180 ===
 
 -- === ENTRY: 140266 ===
--- generated: cdf29ecd35a4
+-- generated: c1a6b384e397
 NS.RegisterNamedMob(140266, {
     name = "Broken-Horn the Ancient",
     subtitle = "Stag",
@@ -6571,7 +6412,6 @@ NS.RegisterNamedMob(140266, {
         { "Status", "Killable" },
     },
     summary = [=[Broken-Horn the Ancient is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -6590,7 +6430,7 @@ NS.RegisterNamedMob(140266, {
 -- === END: 140266 ===
 
 -- === ENTRY: 136884 ===
--- generated: 8b716d952e78
+-- generated: 6687cc0b5e6c
 NS.RegisterNamedMob(136884, {
     name = "Bristlethorn Battleguard",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -6605,7 +6445,6 @@ NS.RegisterNamedMob(136884, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlethorn Battleguards are quilboar located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -6629,7 +6468,7 @@ NS.RegisterNamedMob(136884, {
 -- === END: 136884 ===
 
 -- === ENTRY: 146881 ===
--- generated: dda01846aea7
+-- generated: d0f0b5616b7b
 NS.RegisterNamedMob(146881, {
     name = "Soothsayer Brinvulf",
     subtitle = "Vargul · Fleshrot",
@@ -6644,7 +6483,6 @@ NS.RegisterNamedMob(146881, {
         { "Status", "Killable" },
     },
     summary = [=[Soothsayer Brinvulf is a vargul who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277643,
@@ -6690,7 +6528,7 @@ NS.RegisterNamedMob(146881, {
 -- === END: 146881 ===
 
 -- === ENTRY: 136883 ===
--- generated: 635c1fab08e8
+-- generated: a3268ce9a24b
 NS.RegisterNamedMob(136883, {
     name = "Bristlemane Thorncaller",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -6705,7 +6543,6 @@ NS.RegisterNamedMob(136883, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlemane Thorncallers are quilboar located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270453,
@@ -6729,7 +6566,7 @@ NS.RegisterNamedMob(136883, {
 -- === END: 136883 ===
 
 -- === ENTRY: 132910 ===
--- generated: c099947f71fb
+-- generated: 55f7fc587de2
 NS.RegisterNamedMob(132910, {
     name = "Bristlemane Squealer",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -6744,7 +6581,6 @@ NS.RegisterNamedMob(132910, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlemane Squealers are quilboar located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270453,
@@ -6758,7 +6594,7 @@ NS.RegisterNamedMob(132910, {
 -- === END: 132910 ===
 
 -- === ENTRY: 136885 ===
--- generated: 6c221b99d5da
+-- generated: 8b75b0975e5a
 NS.RegisterNamedMob(136885, {
     name = "Bristlemane Bramble-Weaver",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -6773,7 +6609,6 @@ NS.RegisterNamedMob(136885, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlemane Bramble-Weavers are quilboar located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -6797,7 +6632,7 @@ NS.RegisterNamedMob(136885, {
 -- === END: 136885 ===
 
 -- === ENTRY: 139691 ===
--- generated: 7a00ba0bff63
+-- generated: 9a86f68ba3ba
 NS.RegisterNamedMob(139691, {
     name = "Brineshell Squallshaper",
     subtitle = "Makrura · Brineshell",
@@ -6812,7 +6647,6 @@ NS.RegisterNamedMob(139691, {
         { "Status", "Killable" },
     },
     summary = [=[Brineshell Squallshapers are makrura located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276164,
@@ -6843,7 +6677,7 @@ NS.RegisterNamedMob(139691, {
 -- === END: 139691 ===
 
 -- === ENTRY: 134940 ===
--- generated: 7d88f7da35ab
+-- generated: 3825771c45cc
 NS.RegisterNamedMob(134940, {
     name = "Bristlethorn Piercer",
     subtitle = "Tarantula",
@@ -6857,7 +6691,6 @@ NS.RegisterNamedMob(134940, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlethorn Piercers are tarantulas encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265735,
@@ -6871,7 +6704,7 @@ NS.RegisterNamedMob(134940, {
 -- === END: 134940 ===
 
 -- === ENTRY: 136881 ===
--- generated: 04fb2309c480
+-- generated: af3b7de49eef
 NS.RegisterNamedMob(136881, {
     name = "Bristlemane Pathfinder",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -6886,7 +6719,6 @@ NS.RegisterNamedMob(136881, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlemane Pathfinders are quilboar located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270302,
@@ -6961,7 +6793,7 @@ NS.RegisterNamedMob(145730, {
 -- === END: 145730 ===
 
 -- === ENTRY: 136882 ===
--- generated: ab84d60bc4c0
+-- generated: c8a7565d8b59
 NS.RegisterNamedMob(136882, {
     name = "Bristlemane Defender",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -6976,7 +6808,6 @@ NS.RegisterNamedMob(136882, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlemane Defenders are quilboar located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -6995,7 +6826,7 @@ NS.RegisterNamedMob(136882, {
 -- === END: 136882 ===
 
 -- === ENTRY: 140658 ===
--- generated: 7042275759b9
+-- generated: 57dd2bdbc25b
 NS.RegisterNamedMob(140658, {
     name = "Bristlefur (yeti)",
     subtitle = "Yeti · Craghorn",
@@ -7010,7 +6841,6 @@ NS.RegisterNamedMob(140658, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlefur is a yeti that can be encountered on the Dread Chain and Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275665,
@@ -7024,7 +6854,7 @@ NS.RegisterNamedMob(140658, {
 -- === END: 140658 ===
 
 -- === ENTRY: 134941 ===
--- generated: 09b2400d4d87
+-- generated: bd0733ea3d88
 NS.RegisterNamedMob(134941, {
     name = "Bristlethorn Spider",
     subtitle = "Tarantula",
@@ -7038,7 +6868,6 @@ NS.RegisterNamedMob(134941, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlethorn Spiders are tarantulas encoutered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265725,
@@ -7052,7 +6881,7 @@ NS.RegisterNamedMob(134941, {
 -- === END: 134941 ===
 
 -- === ENTRY: 146838 ===
--- generated: 26422102917c
+-- generated: 45028367a6f4
 NS.RegisterNamedMob(146838, {
     name = "Brittle Skeleton (Island Expedition)",
     subtitle = "Skeleton",
@@ -7066,7 +6895,6 @@ NS.RegisterNamedMob(146838, {
         { "Status", "Killable" },
     },
     summary = [=[Brittle Skeletons are skeletons found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -7080,7 +6908,7 @@ NS.RegisterNamedMob(146838, {
 -- === END: 146838 ===
 
 -- === ENTRY: 140428 ===
--- generated: e1407f8b9013
+-- generated: 4827abc89bbc
 NS.RegisterNamedMob(140428, {
     name = "Chasm-Jumper",
     subtitle = "Goat",
@@ -7094,7 +6922,6 @@ NS.RegisterNamedMob(140428, {
         { "Status", "Killable" },
     },
     summary = [=[Chasm-Jumper is a goat located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275611,
@@ -7122,7 +6949,7 @@ NS.RegisterNamedMob(140428, {
 -- === END: 140428 ===
 
 -- === ENTRY: 140168 ===
--- generated: 0a99bc548144
+-- generated: 8c9df94de7d4
 NS.RegisterNamedMob(140168, {
     name = "Elder Chest-Thump",
     subtitle = "Gorilla · Knucklebump",
@@ -7137,7 +6964,6 @@ NS.RegisterNamedMob(140168, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Chest-Thump is a gorilla encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275366,
@@ -7163,7 +6989,7 @@ NS.RegisterNamedMob(140168, {
 -- === END: 140168 ===
 
 -- === ENTRY: 134909 ===
--- generated: f1e10eede30c
+-- generated: 9fed64a967b2
 NS.RegisterNamedMob(134909, {
     name = "Chittering Spindleweb",
     subtitle = "Spider",
@@ -7177,7 +7003,6 @@ NS.RegisterNamedMob(134909, {
         { "Status", "Killable" },
     },
     summary = [=[Chittering Spindleweb is a spider located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265780,
@@ -7191,7 +7016,7 @@ NS.RegisterNamedMob(134909, {
 -- === END: 134909 ===
 
 -- === ENTRY: 136856 ===
--- generated: 2b86f1cbffbf
+-- generated: 524d9e2633fe
 NS.RegisterNamedMob(136856, {
     name = "Cinderhorn",
     subtitle = "Yaungol · Gulan tribe",
@@ -7206,7 +7031,6 @@ NS.RegisterNamedMob(136856, {
         { "Status", "Killable" },
     },
     summary = [=[Cinderhorn is a yaungol located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -7232,7 +7056,7 @@ NS.RegisterNamedMob(136856, {
 -- === END: 136856 ===
 
 -- === ENTRY: 139354 ===
--- generated: 1c89c4b915f2
+-- generated: 48bfa30929be
 NS.RegisterNamedMob(139354, {
     name = "Butun the Boneripper",
     subtitle = "Ice troll · Icetusk tribe",
@@ -7247,7 +7071,6 @@ NS.RegisterNamedMob(139354, {
         { "Status", "Killable" },
     },
     summary = [=[Butun the Boneripper is an ice troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -7285,7 +7108,7 @@ NS.RegisterNamedMob(139354, {
 -- === END: 139354 ===
 
 -- === ENTRY: 145735 ===
--- generated: 2764d6a69113
+-- generated: 09f7998ef1f4
 NS.RegisterNamedMob(145735, {
     name = "Charg \"The Boisterous\"",
     subtitle = "Orc · Draenor's Blood",
@@ -7303,7 +7126,6 @@ NS.RegisterNamedMob(145735, {
     summary = [=[
         Charg "The Boisterous" is an orc death knight located in Dazar'alor. As a member of Draenor's Blood, he can also appear on the Horde team during Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 285266,
@@ -7390,7 +7212,7 @@ NS.RegisterNamedMob(145735, {
 -- === END: 145735 ===
 
 -- === ENTRY: 151841 ===
--- generated: 33e735141c28
+-- generated: 9de6447fc554
 NS.RegisterNamedMob(151841, {
     name = "Burgthok the Herald",
     subtitle = "Orc · Old Horde",
@@ -7405,7 +7227,6 @@ NS.RegisterNamedMob(151841, {
         { "Status", "Killable" },
     },
     summary = [=[Burgthok the Herald is an orc ghost located in Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -7449,7 +7270,7 @@ NS.RegisterNamedMob(151841, {
 -- === END: 151841 ===
 
 -- === ENTRY: 139471 ===
--- generated: 2c15abc13f27
+-- generated: c0ffbf46055d
 NS.RegisterNamedMob(139471, {
     name = "Bugan the Flesh-Crusher",
     subtitle = "Mogu · Stonebound",
@@ -7465,7 +7286,6 @@ NS.RegisterNamedMob(139471, {
     summary = [=[
         Bugan the Flesh-Crusher is a mogu encountered during Island Expeditions. He can also spawn at the Unknown Crypt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -7507,7 +7327,7 @@ NS.RegisterNamedMob(139471, {
 -- === END: 139471 ===
 
 -- === ENTRY: 138481 ===
--- generated: f61776a33de0
+-- generated: 40a91a8125e5
 NS.RegisterNamedMob(138481, {
     name = "Chromitus",
     subtitle = "Chromatic drake · Black dragonflight, Chromatic dragonflight",
@@ -7524,7 +7344,6 @@ NS.RegisterNamedMob(138481, {
     summary = [=[
         Chromitus is a chromatic drake who appears during the Island Expeditions. Like other "event bosses," he has a chance to spawn in multiple different islands. He appears alongside black dragonflight invasions and shares the same abilities, quotes, and spawn locations as the black dragon bosses: Ravenian, Tyrantion, and Stygia. He is also the first chromatic drake seen in World of Warcraft since Gyth (not counting Experiment 12-B).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236588,
@@ -7566,7 +7385,7 @@ NS.RegisterNamedMob(138481, {
 -- === END: 138481 ===
 
 -- === ENTRY: 149349 ===
--- generated: 30320611bba3
+-- generated: 2659d4cc590b
 NS.RegisterNamedMob(149349, {
     name = "Calcified Azerite",
     subtitle = "Azerite elemental",
@@ -7580,7 +7399,6 @@ NS.RegisterNamedMob(149349, {
         { "Status", "Killable" },
     },
     summary = [=[Calcified Azerite is an Azerite elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -7604,7 +7422,7 @@ NS.RegisterNamedMob(149349, {
 -- === END: 149349 ===
 
 -- === ENTRY: 124582 ===
--- generated: e7fd2c32ce33
+-- generated: 6cf2abca9c9d
 NS.RegisterNamedMob(124582, {
     name = "Chasm-Hunter",
     subtitle = "Rockworm",
@@ -7618,7 +7436,6 @@ NS.RegisterNamedMob(124582, {
         { "Status", "Killable" },
     },
     summary = [=[Chasm-Hunter is a rockworm located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275990,
@@ -7644,7 +7461,7 @@ NS.RegisterNamedMob(124582, {
 -- === END: 124582 ===
 
 -- === ENTRY: 140075 ===
--- generated: b50f42b41306
+-- generated: bf68eaed4b96
 NS.RegisterNamedMob(140075, {
     name = "Canus",
     subtitle = "Wolf",
@@ -7658,7 +7475,6 @@ NS.RegisterNamedMob(140075, {
         { "Status", "Killable" },
     },
     summary = [=[Canus is a wolf located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -7677,7 +7493,7 @@ NS.RegisterNamedMob(140075, {
 -- === END: 140075 ===
 
 -- === ENTRY: 136892 ===
--- generated: 17801e1c022a
+-- generated: ec7fbab1dd2a
 NS.RegisterNamedMob(136892, {
     name = "Brutalsnout",
     subtitle = "Quilboar brute · Bristlemane tribe",
@@ -7692,7 +7508,6 @@ NS.RegisterNamedMob(136892, {
         { "Status", "Killable" },
     },
     summary = [=[Brutalsnout is a quilboar brute encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -7724,7 +7539,7 @@ NS.RegisterNamedMob(136892, {
 -- === END: 136892 ===
 
 -- === ENTRY: 140332 ===
--- generated: a9830f8be378
+-- generated: 689f75bebd0a
 NS.RegisterNamedMob(140332, {
     name = "Chitterbore",
     subtitle = "Beetle",
@@ -7738,7 +7553,6 @@ NS.RegisterNamedMob(140332, {
         { "Status", "Killable" },
     },
     summary = [=[Chitterbore is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275082,
@@ -7764,7 +7578,7 @@ NS.RegisterNamedMob(140332, {
 -- === END: 140332 ===
 
 -- === ENTRY: 138443 ===
--- generated: f7fcf3a0cccd
+-- generated: 1b0120d86a1b
 NS.RegisterNamedMob(138443, {
     name = "Scaleguard Buleth",
     subtitle = "Naga brute · Spitefin",
@@ -7779,7 +7593,6 @@ NS.RegisterNamedMob(138443, {
         { "Status", "Killable" },
     },
     summary = [=[Scaleguard Buleth is a naga brute located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -7821,7 +7634,7 @@ NS.RegisterNamedMob(138443, {
 -- === END: 138443 ===
 
 -- === ENTRY: 140547 ===
--- generated: 16a4d6c4156e
+-- generated: 680ed2c9e7a6
 NS.RegisterNamedMob(140547, {
     name = "Broodqueen Cindrix",
     subtitle = "Fire spider",
@@ -7836,7 +7649,6 @@ NS.RegisterNamedMob(140547, {
         { "Status", "Killable" },
     },
     summary = [=[Broodqueen Cindrix is a fire spider encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265720,
@@ -7859,7 +7671,7 @@ NS.RegisterNamedMob(140547, {
 -- === END: 140547 ===
 
 -- === ENTRY: 139593 ===
--- generated: 2f683b4c1160
+-- generated: e440dbbc3e7b
 NS.RegisterNamedMob(139593, {
     name = "Burk the Literate",
     subtitle = "Ogre · Bloodfist",
@@ -7874,7 +7686,6 @@ NS.RegisterNamedMob(139593, {
         { "Status", "Killable" },
     },
     summary = [=[Burk the Literate is an ogre who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277009,
@@ -7893,7 +7704,7 @@ NS.RegisterNamedMob(139593, {
 -- === END: 139593 ===
 
 -- === ENTRY: 152079 ===
--- generated: d14a54909891
+-- generated: baf6cc17d177
 NS.RegisterNamedMob(152079, {
     name = "Thornguard Burton",
     subtitle = "Human · Thornspeakers",
@@ -7908,7 +7719,6 @@ NS.RegisterNamedMob(152079, {
         { "Location", "Boralus; Island Expeditions" },
     },
     summary = [=[Thornguard Burton is a human located in Boralus. He and his team participate in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292569,
@@ -7987,7 +7797,7 @@ NS.RegisterNamedMob(152079, {
 -- === END: 152079 ===
 
 -- === ENTRY: 135893 ===
--- generated: 03ea0f30b830
+-- generated: f203ab738136
 NS.RegisterNamedMob(135893, {
     name = "Burning Emberguard",
     subtitle = "Unbound fire elemental",
@@ -8001,7 +7811,6 @@ NS.RegisterNamedMob(135893, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Emberguards are unbound fire elementals found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270248,
@@ -8022,7 +7831,7 @@ NS.RegisterNamedMob(135893, {
 -- === END: 135893 ===
 
 -- === ENTRY: 144949 ===
--- generated: 7097214491f2
+-- generated: bca964b76be0
 NS.RegisterNamedMob(144949, {
     name = "Canopy Stalker",
     subtitle = "Bat",
@@ -8036,7 +7845,6 @@ NS.RegisterNamedMob(144949, {
         { "Status", "Killable" },
     },
     summary = [=[Canopy Stalkers are bats found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -8055,7 +7863,7 @@ NS.RegisterNamedMob(144949, {
 -- === END: 144949 ===
 
 -- === ENTRY: 135649 ===
--- generated: a7406b92cb39
+-- generated: 29df963c2f53
 NS.RegisterNamedMob(135649, {
     name = "Clawflurry",
     subtitle = "Tiger",
@@ -8069,7 +7877,6 @@ NS.RegisterNamedMob(135649, {
         { "Status", "Killable" },
     },
     summary = [=[Clawflurry is a tiger located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -8098,7 +7905,7 @@ NS.RegisterNamedMob(135649, {
 -- === END: 135649 ===
 
 -- === ENTRY: 139466 ===
--- generated: c1cf7160febd
+-- generated: e8245350ddd1
 NS.RegisterNamedMob(139466, {
     name = "Cobalt Stoneguard",
     subtitle = "Quilen",
@@ -8112,7 +7919,6 @@ NS.RegisterNamedMob(139466, {
         { "Status", "Killable" },
     },
     summary = [=[Cobalt Stoneguard is a quilen located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -8131,7 +7937,7 @@ NS.RegisterNamedMob(139466, {
 -- === END: 139466 ===
 
 -- === ENTRY: 138436 ===
--- generated: d8167a93cd71
+-- generated: 3f32764db117
 NS.RegisterNamedMob(138436, {
     name = "Lord Coilfin",
     subtitle = "Naga · Spitefin",
@@ -8146,7 +7952,6 @@ NS.RegisterNamedMob(138436, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Coilfin is a naga located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -8179,7 +7984,7 @@ NS.RegisterNamedMob(138436, {
 -- === END: 138436 ===
 
 -- === ENTRY: 139658 ===
--- generated: b8ea817b3124
+-- generated: f501c79d9c5b
 NS.RegisterNamedMob(139658, {
     name = "Coldlight Murkdweller",
     subtitle = "Deep sea murloc · Coldlight",
@@ -8194,7 +7999,6 @@ NS.RegisterNamedMob(139658, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlight Murkdwellers are deep sea murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277077,
@@ -8215,7 +8019,7 @@ NS.RegisterNamedMob(139658, {
 -- === END: 139658 ===
 
 -- === ENTRY: 151689 ===
--- generated: 39264b54669c
+-- generated: e209ad216531
 NS.RegisterNamedMob(151689, {
     name = "Clawfoot the Leaper",
     subtitle = "Virmen · Stinkfur",
@@ -8230,7 +8034,6 @@ NS.RegisterNamedMob(151689, {
         { "Status", "Killable" },
     },
     summary = [=[Clawfoot the Leaper is a virmen located in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294284,
@@ -8266,7 +8069,7 @@ NS.RegisterNamedMob(151689, {
 -- === END: 151689 ===
 
 -- === ENTRY: 139698 ===
--- generated: b39107fadb3a
+-- generated: cccc571119b5
 NS.RegisterNamedMob(139698, {
     name = "Clattercraw the Oracle",
     subtitle = "Makrura · Brineshell",
@@ -8281,7 +8084,6 @@ NS.RegisterNamedMob(139698, {
         { "Status", "Killable" },
     },
     summary = [=[Clattercraw the Oracle is a makrura who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276776,
@@ -8314,7 +8116,7 @@ NS.RegisterNamedMob(139698, {
 -- === END: 139698 ===
 
 -- === ENTRY: 139652 ===
--- generated: 1e32b6d05ed3
+-- generated: 5f7b836f0dc8
 NS.RegisterNamedMob(139652, {
     name = "Coldlight Coastrunner",
     subtitle = "Deep sea murloc · Coldlight",
@@ -8329,7 +8131,6 @@ NS.RegisterNamedMob(139652, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlight Coastrunners are deep sea murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44531,
@@ -8343,7 +8144,7 @@ NS.RegisterNamedMob(139652, {
 -- === END: 139652 ===
 
 -- === ENTRY: 136799 ===
--- generated: d00d2d42d6db
+-- generated: a7805c90bfa6
 NS.RegisterNamedMob(136799, {
     name = "Cliffbreaker",
     subtitle = "Trogg · Pebblestone",
@@ -8358,7 +8159,6 @@ NS.RegisterNamedMob(136799, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffbreaker is a trogg located in Skittering Hollow during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -8384,7 +8184,7 @@ NS.RegisterNamedMob(136799, {
 -- === END: 136799 ===
 
 -- === ENTRY: 139697 ===
--- generated: b071ce5719af
+-- generated: 930ae60e07a6
 NS.RegisterNamedMob(139697, {
     name = "High Shaman Claxikar",
     subtitle = "Makrura",
@@ -8398,7 +8198,6 @@ NS.RegisterNamedMob(139697, {
         { "Status", "Killable" },
     },
     summary = [=[High Shaman Claxikar is a makrura located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276776,
@@ -8431,7 +8230,7 @@ NS.RegisterNamedMob(139697, {
 -- === END: 139697 ===
 
 -- === ENTRY: 140341 ===
--- generated: 108e68beb87d
+-- generated: efd4b631a282
 NS.RegisterNamedMob(140341, {
     name = "Cloudscraper",
     subtitle = "Wind serpent",
@@ -8445,7 +8244,6 @@ NS.RegisterNamedMob(140341, {
         { "Status", "Killable" },
     },
     summary = [=[Cloudscraper is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275343,
@@ -8474,7 +8272,7 @@ NS.RegisterNamedMob(140341, {
 -- === END: 140341 ===
 
 -- === ENTRY: 149337 ===
--- generated: cdbd1824dbeb
+-- generated: d66f831f2223
 NS.RegisterNamedMob(149337, {
     name = "Coalesced Azerite",
     subtitle = "Ooze",
@@ -8488,7 +8286,6 @@ NS.RegisterNamedMob(149337, {
         { "Status", "Killable" },
     },
     summary = [=[Coalesced Azerite is an oozeling located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -8507,7 +8304,7 @@ NS.RegisterNamedMob(149337, {
 -- === END: 149337 ===
 
 -- === ENTRY: 140114 ===
--- generated: d1114ef7c98f
+-- generated: 300adeb347b8
 NS.RegisterNamedMob(140114, {
     name = "Clatterclaw",
     subtitle = "Scorpid",
@@ -8521,7 +8318,6 @@ NS.RegisterNamedMob(140114, {
         { "Status", "Killable" },
     },
     summary = [=[Clatterclaw is a scorpid located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275079,
@@ -8540,7 +8336,7 @@ NS.RegisterNamedMob(140114, {
 -- === END: 140114 ===
 
 -- === ENTRY: 140800 ===
--- generated: e68a02af4ee1
+-- generated: adf4fa4c4b76
 NS.RegisterNamedMob(140800, {
     name = "Cloudwing the Killthief",
     subtitle = "Vulture",
@@ -8554,7 +8350,6 @@ NS.RegisterNamedMob(140800, {
         { "Status", "Killable" },
     },
     summary = [=[Cloudwing the Killthief is a vulture located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258822,
@@ -8578,7 +8373,7 @@ NS.RegisterNamedMob(140800, {
 -- === END: 140800 ===
 
 -- === ENTRY: 134764 ===
--- generated: 715ddff725ea
+-- generated: 58d2c083146b
 NS.RegisterNamedMob(134764, {
     name = "Clattershell",
     subtitle = "Crab",
@@ -8592,7 +8387,6 @@ NS.RegisterNamedMob(134764, {
         { "Status", "Killable" },
     },
     summary = [=[Clattershell is a crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244776,
@@ -8611,7 +8405,7 @@ NS.RegisterNamedMob(134764, {
 -- === END: 134764 ===
 
 -- === ENTRY: 139651 ===
--- generated: 56eab5144ba6
+-- generated: 89e799a74c44
 NS.RegisterNamedMob(139651, {
     name = "Coldlight Deepseer",
     subtitle = "Deep sea murloc · Coldlight",
@@ -8626,7 +8420,6 @@ NS.RegisterNamedMob(139651, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlight Deepseers are deep sea murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -8647,7 +8440,7 @@ NS.RegisterNamedMob(139651, {
 -- === END: 139651 ===
 
 -- === ENTRY: 129830 ===
--- generated: 92c9b22ed7e5
+-- generated: 243db4b7f25c
 NS.RegisterNamedMob(129830, {
     name = "Clackclaw the Behemoth",
     subtitle = "Makrura · Brineshell",
@@ -8662,7 +8455,6 @@ NS.RegisterNamedMob(129830, {
         { "Status", "Killable" },
     },
     summary = [=[Clackclaw the Behemoth is a makrura who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276165,
@@ -8686,7 +8478,7 @@ NS.RegisterNamedMob(129830, {
 -- === END: 129830 ===
 
 -- === ENTRY: 136802 ===
--- generated: 2d9608061b44
+-- generated: 1f461a9b154a
 NS.RegisterNamedMob(136802, {
     name = "Coalbiter",
     subtitle = "Trogg · Pebblestone",
@@ -8701,7 +8493,6 @@ NS.RegisterNamedMob(136802, {
         { "Status", "Killable" },
     },
     summary = [=[Coalbiter is a trogg located in Skittering Hollow during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -8722,7 +8513,7 @@ NS.RegisterNamedMob(136802, {
 -- === END: 136802 ===
 
 -- === ENTRY: 140860 ===
--- generated: 7e4d691b172e
+-- generated: c436b5cda4d4
 NS.RegisterNamedMob(140860, {
     name = "Cliffracer",
     subtitle = "Earth spirit",
@@ -8736,7 +8527,6 @@ NS.RegisterNamedMob(140860, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffracer is an earth spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275820,
@@ -8802,7 +8592,7 @@ NS.RegisterNamedMob(147948, {
 -- === END: 147948 ===
 
 -- === ENTRY: 144831 ===
--- generated: 385a5b815691
+-- generated: 1c128071c81d
 NS.RegisterNamedMob(144831, {
     name = "Colossal Spadefoot",
     subtitle = "Toad",
@@ -8816,7 +8606,6 @@ NS.RegisterNamedMob(144831, {
         { "Status", "Killable" },
     },
     summary = [=[Colossal Spadefoot is a toad located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257216,
@@ -8837,7 +8626,7 @@ NS.RegisterNamedMob(144831, {
 -- === END: 144831 ===
 
 -- === ENTRY: 149358 ===
--- generated: 3b4ac59e4338
+-- generated: 11f5defae1d5
 NS.RegisterNamedMob(149358, {
     name = "Colossal Azergem Crystalback",
     subtitle = "Shale spider",
@@ -8853,7 +8642,6 @@ NS.RegisterNamedMob(149358, {
     summary = [=[
         Colossal Azergem Crystalbacks are Azerite shale spiders who can be encountered on Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -8877,7 +8665,7 @@ NS.RegisterNamedMob(149358, {
 -- === END: 149358 ===
 
 -- === ENTRY: 132923 ===
--- generated: eb6862b71932
+-- generated: b9dd6cbbe215
 NS.RegisterNamedMob(132923, {
     name = "Coldlight Murloc",
     subtitle = "Deep sea murloc · Coldlight",
@@ -8892,7 +8680,6 @@ NS.RegisterNamedMob(132923, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlight Murlocs are deep sea murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277077,
@@ -8928,7 +8715,7 @@ NS.RegisterNamedMob(126422, {
 -- === END: 126422 ===
 
 -- === ENTRY: 140797 ===
--- generated: 90724a93c434
+-- generated: 948cca9396ee
 NS.RegisterNamedMob(140797, {
     name = "Corpseharvest",
     subtitle = "Vulture",
@@ -8942,7 +8729,6 @@ NS.RegisterNamedMob(140797, {
         { "Status", "Killable" },
     },
     summary = [=[Corpseharvest is a vulture located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258822,
@@ -8961,7 +8747,7 @@ NS.RegisterNamedMob(140797, {
 -- === END: 140797 ===
 
 -- === ENTRY: 134801 ===
--- generated: b3d676ccfc6a
+-- generated: 32517cd17a71
 NS.RegisterNamedMob(134801, {
     name = "Cracked-Shell",
     subtitle = "Dragon turtle",
@@ -8975,7 +8761,6 @@ NS.RegisterNamedMob(134801, {
         { "Status", "Killable" },
     },
     summary = [=[Cracked-Shell is a dragon turtle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265445,
@@ -8994,7 +8779,7 @@ NS.RegisterNamedMob(134801, {
 -- === END: 134801 ===
 
 -- === ENTRY: 132868 ===
--- generated: 06cd18a42500
+-- generated: 4f088831be7a
 NS.RegisterNamedMob(132868, {
     name = "Congealed Azerite",
     subtitle = "Ooze",
@@ -9008,7 +8793,6 @@ NS.RegisterNamedMob(132868, {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Azerite are oozes encountered during the Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -9027,7 +8811,7 @@ NS.RegisterNamedMob(132868, {
 -- === END: 132868 ===
 
 -- === ENTRY: 140970 ===
--- generated: 4c6a3180394d
+-- generated: a67762c46de6
 NS.RegisterNamedMob(140970, {
     name = "Cragburster",
     subtitle = "Rockworm",
@@ -9041,7 +8825,6 @@ NS.RegisterNamedMob(140970, {
         { "Status", "Killable" },
     },
     summary = [=[Cragburster is a rockworm located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275927,
@@ -9065,7 +8848,7 @@ NS.RegisterNamedMob(140970, {
 -- === END: 140970 ===
 
 -- === ENTRY: 140992 ===
--- generated: f910ef389a5a
+-- generated: 452467181abc
 NS.RegisterNamedMob(140992, {
     name = "Corpseburster",
     subtitle = "Jormungar",
@@ -9079,7 +8862,6 @@ NS.RegisterNamedMob(140992, {
         { "Status", "Killable" },
     },
     summary = [=[Corpseburster is a jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275960,
@@ -9103,7 +8885,7 @@ NS.RegisterNamedMob(140992, {
 -- === END: 140992 ===
 
 -- === ENTRY: 140370 ===
--- generated: 4b3c49907e82
+-- generated: 75ffe2b20bb9
 NS.RegisterNamedMob(140370, {
     name = "Corpsefeaster",
     subtitle = "Beetle",
@@ -9117,7 +8899,6 @@ NS.RegisterNamedMob(140370, {
         { "Status", "Killable" },
     },
     summary = [=[Corpsefeaster is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275192,
@@ -9143,7 +8924,7 @@ NS.RegisterNamedMob(140370, {
 -- === END: 140370 ===
 
 -- === ENTRY: 139657 ===
--- generated: c29571a68352
+-- generated: e9dcb325946f
 NS.RegisterNamedMob(139657, {
     name = "Coldlight Shorestriker",
     subtitle = "Deep sea murloc · Coldlight",
@@ -9158,7 +8939,6 @@ NS.RegisterNamedMob(139657, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlight Shorestrikers are deep sea murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277077,
@@ -9174,7 +8954,7 @@ NS.RegisterNamedMob(139657, {
 -- === END: 139657 ===
 
 -- === ENTRY: 139655 ===
--- generated: fcfc4b4689a9
+-- generated: f74a1c67a655
 NS.RegisterNamedMob(139655, {
     name = "Coldlight Seer",
     subtitle = "Deep sea murloc · Coldlight",
@@ -9189,7 +8969,6 @@ NS.RegisterNamedMob(139655, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlight Seers are deep sea murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -9203,7 +8982,7 @@ NS.RegisterNamedMob(139655, {
 -- === END: 139655 ===
 
 -- === ENTRY: 139656 ===
--- generated: 5df6f9707578
+-- generated: cbe361dea8ff
 NS.RegisterNamedMob(139656, {
     name = "Coldlight Oracle (island expeditions)",
     subtitle = "Deep sea murloc · Coldlight",
@@ -9218,7 +8997,6 @@ NS.RegisterNamedMob(139656, {
         { "Status", "Killable" },
     },
     summary = [=[Coldlight Oracles are deep sea murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -9237,7 +9015,7 @@ NS.RegisterNamedMob(139656, {
 -- === END: 139656 ===
 
 -- === ENTRY: 140798 ===
--- generated: cfa8f7026b23
+-- generated: f785b75b29c2
 NS.RegisterNamedMob(140798, {
     name = "Cragcaw",
     subtitle = "Vulture",
@@ -9251,7 +9029,6 @@ NS.RegisterNamedMob(140798, {
         { "Status", "Killable" },
     },
     summary = [=[Cragcaw is a vulture encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258822,
@@ -9275,7 +9052,7 @@ NS.RegisterNamedMob(140798, {
 -- === END: 140798 ===
 
 -- === ENTRY: 140851 ===
--- generated: 12507b978c64
+-- generated: 5ed5dd8d6519
 NS.RegisterNamedMob(140851, {
     name = "Cragg",
     subtitle = "Earth spirit",
@@ -9289,7 +9066,6 @@ NS.RegisterNamedMob(140851, {
         { "Status", "Killable" },
     },
     summary = [=[Cragg is an earth spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275820,
@@ -9315,7 +9091,7 @@ NS.RegisterNamedMob(140851, {
 -- === END: 140851 ===
 
 -- === ENTRY: 135962 ===
--- generated: ba21015dcb77
+-- generated: aff69cf0c8af
 NS.RegisterNamedMob(135962, {
     name = "Crag Rager",
     subtitle = "Unbound earth elemental",
@@ -9329,7 +9105,6 @@ NS.RegisterNamedMob(135962, {
         { "Status", "Killable" },
     },
     summary = [=[Crag Ragers are unbound earth elementals found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270431,
@@ -9343,7 +9118,7 @@ NS.RegisterNamedMob(135962, {
 -- === END: 135962 ===
 
 -- === ENTRY: 126424 ===
--- generated: a78ab16a7aa7
+-- generated: e7ff47e62cb1
 NS.RegisterNamedMob(126424, {
     name = "Coralback Surfcrawler",
     subtitle = "Crab",
@@ -9357,7 +9132,6 @@ NS.RegisterNamedMob(126424, {
         { "Status", "Killable" },
     },
     summary = [=[Coralback Surfcrawlers are crabs found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244808,
@@ -9391,7 +9165,7 @@ NS.RegisterNamedMob(137945, {
 -- === END: 137945 ===
 
 -- === ENTRY: 140181 ===
--- generated: ce5eaa3fee0b
+-- generated: 56e8241c7d98
 NS.RegisterNamedMob(140181, {
     name = "Cragtusk",
     subtitle = "Helboar",
@@ -9405,7 +9179,6 @@ NS.RegisterNamedMob(140181, {
         { "Status", "Killable" },
     },
     summary = [=[Cragtusk is a helboar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -9419,7 +9192,7 @@ NS.RegisterNamedMob(140181, {
 -- === END: 140181 ===
 
 -- === ENTRY: 138506 ===
--- generated: 13f18d71ebe6
+-- generated: 9e96918f5ba6
 NS.RegisterNamedMob(138506, {
     name = "Crimsonscale",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -9434,7 +9207,6 @@ NS.RegisterNamedMob(138506, {
         { "Status", "Killable" },
     },
     summary = [=[Crimsonscale is a twilight drake encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275995,
@@ -9463,7 +9235,7 @@ NS.RegisterNamedMob(138506, {
 -- === END: 138506 ===
 
 -- === ENTRY: 132802 ===
--- generated: 00908a33f0da
+-- generated: e7fce4ce05fc
 NS.RegisterNamedMob(132802, {
     name = "Craghorn Yeti",
     subtitle = "Yeti · Craghorn",
@@ -9478,7 +9250,6 @@ NS.RegisterNamedMob(132802, {
         { "Status", "Killable" },
     },
     summary = [=[Craghorn Yetis are yetis located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 132802,
@@ -9512,7 +9283,7 @@ NS.RegisterNamedMob(137958, {
 -- === END: 137958 ===
 
 -- === ENTRY: 140369 ===
--- generated: fd33b01c1aee
+-- generated: acfaf40d90bc
 NS.RegisterNamedMob(140369, {
     name = "Cryptseeker",
     subtitle = "Beetle",
@@ -9526,7 +9297,6 @@ NS.RegisterNamedMob(140369, {
         { "Status", "Killable" },
     },
     summary = [=[Cryptseeker is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275192,
@@ -9552,7 +9322,7 @@ NS.RegisterNamedMob(140369, {
 -- === END: 140369 ===
 
 -- === ENTRY: 139220 ===
--- generated: 0a2155b77d39
+-- generated: 7fccf2efeb36
 NS.RegisterNamedMob(139220, {
     name = "Vya Crystalbloom",
     subtitle = "Crystal dryad",
@@ -9566,7 +9336,6 @@ NS.RegisterNamedMob(139220, {
         { "Status", "Killable" },
     },
     summary = [=[Vya Crystalbloom is a crystal dryad located in the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278188,
@@ -9599,7 +9368,7 @@ NS.RegisterNamedMob(139220, {
 -- === END: 139220 ===
 
 -- === ENTRY: 139027 ===
--- generated: 0d645a24f1b6
+-- generated: deb9b890811d
 NS.RegisterNamedMob(139027, {
     name = "Crescent Oracle",
     subtitle = "Moonkin",
@@ -9613,7 +9382,6 @@ NS.RegisterNamedMob(139027, {
         { "Status", "Killable" },
     },
     summary = [=[Crescent Oracle is a moonkin located in Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -9639,7 +9407,7 @@ NS.RegisterNamedMob(139027, {
 -- === END: 139027 ===
 
 -- === ENTRY: 140427 ===
--- generated: 6eb7105c6686
+-- generated: 52f7593619c1
 NS.RegisterNamedMob(140427, {
     name = "Craghoof Herdfather",
     subtitle = "Goat",
@@ -9653,7 +9421,6 @@ NS.RegisterNamedMob(140427, {
         { "Status", "Killable" },
     },
     summary = [=[Craghoof Herdfather is a goat located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -9686,7 +9453,7 @@ NS.RegisterNamedMob(140427, {
 -- === END: 140427 ===
 
 -- === ENTRY: 140684 ===
--- generated: 4cd7faa433ba
+-- generated: 0d7031a292fa
 NS.RegisterNamedMob(140684, {
     name = "Crushstomp",
     subtitle = "Wendigo",
@@ -9700,7 +9467,6 @@ NS.RegisterNamedMob(140684, {
         { "Status", "Killable" },
     },
     summary = [=[Crushstomp is a wendigo located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275651,
@@ -9724,7 +9490,7 @@ NS.RegisterNamedMob(140684, {
 -- === END: 140684 ===
 
 -- === ENTRY: 135046 ===
--- generated: 274f933ee75c
+-- generated: fadfd7308ac4
 NS.RegisterNamedMob(135046, {
     name = "Crawmog",
     subtitle = "Crocolisk",
@@ -9738,7 +9504,6 @@ NS.RegisterNamedMob(135046, {
         { "Status", "Killable" },
     },
     summary = [=[Crawmog is a crocolisk located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -9752,7 +9517,7 @@ NS.RegisterNamedMob(135046, {
 -- === END: 135046 ===
 
 -- === ENTRY: 136045 ===
--- generated: 10e0c98d9934
+-- generated: 7e4af9c1656d
 NS.RegisterNamedMob(136045, {
     name = "Crushtide",
     subtitle = "Water elemental",
@@ -9766,7 +9531,6 @@ NS.RegisterNamedMob(136045, {
         { "Status", "Killable" },
     },
     summary = [=[Crushtide is a water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257598,
@@ -9782,7 +9546,7 @@ NS.RegisterNamedMob(136045, {
 -- === END: 136045 ===
 
 -- === ENTRY: 136805 ===
--- generated: 99aebeefc322
+-- generated: 3ea28a79cfdc
 NS.RegisterNamedMob(136805, {
     name = "Cragreaver",
     subtitle = "Trogg · Pebblestone",
@@ -9797,7 +9561,6 @@ NS.RegisterNamedMob(136805, {
         { "Status", "Killable" },
     },
     summary = [=[Cragreaver is a trogg located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -9816,7 +9579,7 @@ NS.RegisterNamedMob(136805, {
 -- === END: 136805 ===
 
 -- === ENTRY: 126451 ===
--- generated: e062ebac60d6
+-- generated: 1b42ecdb385f
 NS.RegisterNamedMob(126451, {
     name = "Crushclaw (Island Expedition)",
     subtitle = "Crab",
@@ -9830,7 +9593,6 @@ NS.RegisterNamedMob(126451, {
         { "Status", "Killable" },
     },
     summary = [=[Crushclaw is a crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244776,
@@ -9844,7 +9606,7 @@ NS.RegisterNamedMob(126451, {
 -- === END: 126451 ===
 
 -- === ENTRY: 140084 ===
--- generated: ee6157389abc
+-- generated: d11d9a153cd9
 NS.RegisterNamedMob(140084, {
     name = "Crushknuckle",
     subtitle = "Gorilla",
@@ -9858,7 +9620,6 @@ NS.RegisterNamedMob(140084, {
         { "Status", "Killable" },
     },
     summary = [=[Crushknuckle is a gorilla located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275366,
@@ -9884,7 +9645,7 @@ NS.RegisterNamedMob(140084, {
 -- === END: 140084 ===
 
 -- === ENTRY: 140657 ===
--- generated: a02a044bc28c
+-- generated: 841bf494d8c9
 NS.RegisterNamedMob(140657, {
     name = "Craghorn Behemoth",
     subtitle = "Yeti · Craghorn",
@@ -9899,7 +9660,6 @@ NS.RegisterNamedMob(140657, {
         { "Status", "Killable" },
     },
     summary = [=[Craghorn Behemoths are yetis located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274968,
@@ -9920,7 +9680,7 @@ NS.RegisterNamedMob(140657, {
 -- === END: 140657 ===
 
 -- === ENTRY: 138577 ===
--- generated: dfa136e78f08
+-- generated: 57cb19581536
 NS.RegisterNamedMob(138577, {
     name = "Crushing Tentacle",
     subtitle = "Tentacle",
@@ -9934,7 +9694,6 @@ NS.RegisterNamedMob(138577, {
         { "Status", "Killable" },
     },
     summary = [=[Crushing Tentacles are tentacles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -9955,7 +9714,7 @@ NS.RegisterNamedMob(138577, {
 -- === END: 138577 ===
 
 -- === ENTRY: 140430 ===
--- generated: 6330c1ab6c62
+-- generated: e951a3463d96
 NS.RegisterNamedMob(140430, {
     name = "Craghoof Bounder",
     subtitle = "Goat",
@@ -9969,7 +9728,6 @@ NS.RegisterNamedMob(140430, {
         { "Status", "Killable" },
     },
     summary = [=[Craghoof Bounders are goats found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275568,
@@ -9983,7 +9741,7 @@ NS.RegisterNamedMob(140430, {
 -- === END: 140430 ===
 
 -- === ENTRY: 140431 ===
--- generated: 1553601ce9dc
+-- generated: d4ca7efc25e8
 NS.RegisterNamedMob(140431, {
     name = "Craghoof Goat",
     subtitle = "Goat",
@@ -9997,7 +9755,6 @@ NS.RegisterNamedMob(140431, {
         { "Status", "Killable" },
     },
     summary = [=[Craghoof Goats are goats found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -10016,7 +9773,7 @@ NS.RegisterNamedMob(140431, {
 -- === END: 140431 ===
 
 -- === ENTRY: 140432 ===
--- generated: 6255e2767f28
+-- generated: 39185ed88732
 NS.RegisterNamedMob(140432, {
     name = "Craghoof Leaper",
     subtitle = "Goat",
@@ -10030,7 +9787,6 @@ NS.RegisterNamedMob(140432, {
         { "Status", "Killable" },
     },
     summary = [=[Craghoof Leapers are goats found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275611,
@@ -10049,7 +9805,7 @@ NS.RegisterNamedMob(140432, {
 -- === END: 140432 ===
 
 -- === ENTRY: 140434 ===
--- generated: ab306a6ee07e
+-- generated: c25eca16e40f
 NS.RegisterNamedMob(140434, {
     name = "Craghoof Rockhorn",
     subtitle = "Goat",
@@ -10063,7 +9819,6 @@ NS.RegisterNamedMob(140434, {
         { "Status", "Killable" },
     },
     summary = [=[Craghoof Rockhorns are goats found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275597,
@@ -10091,7 +9846,7 @@ NS.RegisterNamedMob(140434, {
 -- === END: 140434 ===
 
 -- === ENTRY: 123001 ===
--- generated: e1fb2379e153
+-- generated: 5a0e89dfa65f
 NS.RegisterNamedMob(123001, {
     name = "Dark Water",
     subtitle = "Water elemental",
@@ -10105,7 +9860,6 @@ NS.RegisterNamedMob(123001, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Water is a water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -10126,7 +9880,7 @@ NS.RegisterNamedMob(123001, {
 -- === END: 123001 ===
 
 -- === ENTRY: 139663 ===
--- generated: e70c59eff20d
+-- generated: 2fe7713d3e6a
 NS.RegisterNamedMob(139663, {
     name = "Dampscale Reedweaver",
     subtitle = "Gorloc · Dampscale tribe",
@@ -10141,7 +9895,6 @@ NS.RegisterNamedMob(139663, {
         { "Status", "Killable" },
     },
     summary = [=[Dampscale Reedweavers are gorlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277106,
@@ -10170,7 +9923,7 @@ NS.RegisterNamedMob(139663, {
 -- === END: 139663 ===
 
 -- === ENTRY: 132879 ===
--- generated: e7bb56d54e20
+-- generated: ea7435c2adbb
 NS.RegisterNamedMob(132879, {
     name = "Crystalline Giant",
     subtitle = "Colossus",
@@ -10184,7 +9937,6 @@ NS.RegisterNamedMob(132879, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Giants are colossi located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -10203,7 +9955,7 @@ NS.RegisterNamedMob(132879, {
 -- === END: 132879 ===
 
 -- === ENTRY: 135837 ===
--- generated: b1ffd400ab7d
+-- generated: f0e1bcd9ca44
 NS.RegisterNamedMob(135837, {
     name = "Cyclonic Lieutenant",
     subtitle = "Bound air elemental",
@@ -10217,7 +9969,6 @@ NS.RegisterNamedMob(135837, {
         { "Status", "Killable" },
     },
     summary = [=[Cyclonic Lieutenant is an unbound air elementals located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -10233,7 +9984,7 @@ NS.RegisterNamedMob(135837, {
 -- === END: 135837 ===
 
 -- === ENTRY: 139664 ===
--- generated: d84156abecb3
+-- generated: a1386084596c
 NS.RegisterNamedMob(139664, {
     name = "Dampscale Terrorfin",
     subtitle = "Gorloc · Dampscale tribe",
@@ -10248,7 +9999,6 @@ NS.RegisterNamedMob(139664, {
         { "Status", "Killable" },
     },
     summary = [=[Dampscale Terrorfins are gorlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -10269,7 +10019,7 @@ NS.RegisterNamedMob(139664, {
 -- === END: 139664 ===
 
 -- === ENTRY: 145059 ===
--- generated: e0a8996b1297
+-- generated: 071fc65af83e
 NS.RegisterNamedMob(145059, {
     name = "Cunning Nightwing",
     subtitle = "Dread raven",
@@ -10283,7 +10033,6 @@ NS.RegisterNamedMob(145059, {
         { "Status", "Killable" },
     },
     summary = [=[Cunning Nightwings are dread ravens located on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275346,
@@ -10297,7 +10046,7 @@ NS.RegisterNamedMob(145059, {
 -- === END: 145059 ===
 
 -- === ENTRY: 139662 ===
--- generated: 07f8c121bd29
+-- generated: de0612db941f
 NS.RegisterNamedMob(139662, {
     name = "Dampscale Raincaller",
     subtitle = "Gorloc · Dampscale tribe",
@@ -10312,7 +10061,6 @@ NS.RegisterNamedMob(139662, {
         { "Status", "Killable" },
     },
     summary = [=[Dampscale Raincallers are gorlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255499,
@@ -10326,7 +10074,7 @@ NS.RegisterNamedMob(139662, {
 -- === END: 139662 ===
 
 -- === ENTRY: 130644 ===
--- generated: dd155737f558
+-- generated: 083688ff8dd9
 NS.RegisterNamedMob(130644, {
     name = "Daggertooth",
     subtitle = "Crocolisk",
@@ -10340,7 +10088,6 @@ NS.RegisterNamedMob(130644, {
         { "Status", "Killable" },
     },
     summary = [=[Daggertooth is a crocolisks located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -10354,7 +10101,7 @@ NS.RegisterNamedMob(130644, {
 -- === END: 130644 ===
 
 -- === ENTRY: 140683 ===
--- generated: bba8b05cf50b
+-- generated: 8fd32d3244ec
 NS.RegisterNamedMob(140683, {
     name = "Darkfur the Smasher",
     subtitle = "Wendigo",
@@ -10368,7 +10115,6 @@ NS.RegisterNamedMob(140683, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfur the Smasher is a wendigo located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275651,
@@ -10392,7 +10138,7 @@ NS.RegisterNamedMob(140683, {
 -- === END: 140683 ===
 
 -- === ENTRY: 140296 ===
--- generated: 73f2086e88b0
+-- generated: b6261a64cb9c
 NS.RegisterNamedMob(140296, {
     name = "Dampfur the Musky",
     subtitle = "Wolf",
@@ -10406,7 +10152,6 @@ NS.RegisterNamedMob(140296, {
         { "Status", "Killable" },
     },
     summary = [=[Dampfur the Musky is a wolf located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275034,
@@ -10455,7 +10200,7 @@ NS.RegisterNamedMob(139659, {
 -- === END: 139659 ===
 
 -- === ENTRY: 134794 ===
--- generated: 7e22ae599dc5
+-- generated: 80280cd6e254
 NS.RegisterNamedMob(134794, {
     name = "Darklurker",
     subtitle = "Deepsea crab",
@@ -10469,7 +10214,6 @@ NS.RegisterNamedMob(134794, {
         { "Status", "Killable" },
     },
     summary = [=[Darklurker is a deepsea crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -10504,7 +10248,7 @@ NS.RegisterNamedMob(139654, {
 -- === END: 139654 ===
 
 -- === ENTRY: 134911 ===
--- generated: 6b6a35fea5de
+-- generated: 18289fdfbd6f
 NS.RegisterNamedMob(134911, {
     name = "Darkhollow Widow",
     subtitle = "Spider",
@@ -10518,7 +10262,6 @@ NS.RegisterNamedMob(134911, {
         { "Status", "Killable" },
     },
     summary = [=[Darkhollow Widow is a spider located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265725,
@@ -10542,7 +10285,7 @@ NS.RegisterNamedMob(134911, {
 -- === END: 134911 ===
 
 -- === ENTRY: 132877 ===
--- generated: bfd1d155c581
+-- generated: d7bc8587c70e
 NS.RegisterNamedMob(132877, {
     name = "Dankscale",
     subtitle = "Crocolisk",
@@ -10556,7 +10299,6 @@ NS.RegisterNamedMob(132877, {
         { "Status", "Killable" },
     },
     summary = [=[Dankscale is a crocolisk located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -10575,7 +10317,7 @@ NS.RegisterNamedMob(132877, {
 -- === END: 132877 ===
 
 -- === ENTRY: 139768 ===
--- generated: 9daa02cfc7c5
+-- generated: 841e412bf85a
 NS.RegisterNamedMob(139768, {
     name = "Freebooter Dan",
     subtitle = "Human · Rotting Mire pirates",
@@ -10590,7 +10332,6 @@ NS.RegisterNamedMob(139768, {
         { "Status", "Killable" },
     },
     summary = [=[Freebooter Dan is a human located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -10616,7 +10357,7 @@ NS.RegisterNamedMob(139768, {
 -- === END: 139768 ===
 
 -- === ENTRY: 140696 ===
--- generated: b716e66e09c4
+-- generated: f298afdf095f
 NS.RegisterNamedMob(140696, {
     name = "Da'zu the Feared",
     subtitle = "Snake",
@@ -10630,7 +10371,6 @@ NS.RegisterNamedMob(140696, {
         { "Status", "Killable" },
     },
     summary = [=[Da'zu the Feared is a snake located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275748,
@@ -10653,7 +10393,7 @@ NS.RegisterNamedMob(140696, {
 -- === END: 140696 ===
 
 -- === ENTRY: 138890 ===
--- generated: f2a2e4721520
+-- generated: 489b90c86112
 NS.RegisterNamedMob(138890, {
     name = "Dargulf the Spirit-Seeker",
     subtitle = "Vrykul · Bloodwake",
@@ -10669,7 +10409,6 @@ NS.RegisterNamedMob(138890, {
         { "Status", "Killable" },
     },
     summary = [=[Dargulf the Spirit-Seeker is a vrykul located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277643,
@@ -10719,7 +10458,7 @@ NS.RegisterNamedMob(138890, {
 -- === END: 138890 ===
 
 -- === ENTRY: 139661 ===
--- generated: 8ef1258646e3
+-- generated: e730ec19dd95
 NS.RegisterNamedMob(139661, {
     name = "Dampscale Forager",
     subtitle = "Gorloc · Dampscale tribe",
@@ -10734,7 +10473,6 @@ NS.RegisterNamedMob(139661, {
         { "Status", "Killable" },
     },
     summary = [=[Dampscale Foragers are gorlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -10753,7 +10491,7 @@ NS.RegisterNamedMob(139661, {
 -- === END: 139661 ===
 
 -- === ENTRY: 139660 ===
--- generated: 60f181693bed
+-- generated: d854aa9bdda3
 NS.RegisterNamedMob(139660, {
     name = "Dampscale Murloc",
     subtitle = "Gorloc · Dampscale tribe",
@@ -10768,7 +10506,6 @@ NS.RegisterNamedMob(139660, {
         { "Status", "Killable" },
     },
     summary = [=[Dampscale Murlocs are gorlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -10782,7 +10519,7 @@ NS.RegisterNamedMob(139660, {
 -- === END: 139660 ===
 
 -- === ENTRY: 139020 ===
--- generated: b546c67bc11e
+-- generated: 0d3a2cfab7a5
 NS.RegisterNamedMob(139020, {
     name = "Deepgrowl the Ferocious",
     subtitle = "Night elf",
@@ -10796,7 +10533,6 @@ NS.RegisterNamedMob(139020, {
         { "Status", "Killable" },
     },
     summary = [=[Deepgrowl the Ferocious is a night elf located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -10820,7 +10556,7 @@ NS.RegisterNamedMob(139020, {
 -- === END: 139020 ===
 
 -- === ENTRY: 136991 ===
--- generated: 28c2d9f68b8c
+-- generated: d125aeec2bc2
 NS.RegisterNamedMob(136991, {
     name = "Blood-Hunter Dazal'ai",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -10835,7 +10571,6 @@ NS.RegisterNamedMob(136991, {
         { "Status", "Killable" },
     },
     summary = [=[Blood-Hunter Dazal'ai is a sand troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -10879,7 +10614,7 @@ NS.RegisterNamedMob(136991, {
 -- === END: 136991 ===
 
 -- === ENTRY: 140674 ===
--- generated: 3bddb2d8da36
+-- generated: db7e6e0d1dec
 NS.RegisterNamedMob(140674, {
     name = "Deephowl",
     subtitle = "Wendigo · Rockmane",
@@ -10894,7 +10629,6 @@ NS.RegisterNamedMob(140674, {
         { "Status", "Killable" },
     },
     summary = [=[Deephowl is a wendigo located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275680,
@@ -10920,7 +10654,7 @@ NS.RegisterNamedMob(140674, {
 -- === END: 140674 ===
 
 -- === ENTRY: 140996 ===
--- generated: 4de22a0417be
+-- generated: 41fa46ef9a89
 NS.RegisterNamedMob(140996, {
     name = "Deepbore",
     subtitle = "Jormungar",
@@ -10934,7 +10668,6 @@ NS.RegisterNamedMob(140996, {
         { "Status", "Killable" },
     },
     summary = [=[Deepbore is a jormungar located in Skittering Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275927,
@@ -10958,7 +10691,7 @@ NS.RegisterNamedMob(140996, {
 -- === END: 140996 ===
 
 -- === ENTRY: 146854 ===
--- generated: 5869fdc8725d
+-- generated: f46d0e48901d
 NS.RegisterNamedMob(146854, {
     name = "Stella Darkpaw",
     subtitle = "Worgen",
@@ -10972,7 +10705,6 @@ NS.RegisterNamedMob(146854, {
         { "Status", "Killable" },
     },
     summary = [=[Stella Darkpaw is a worgen who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -11005,7 +10737,7 @@ NS.RegisterNamedMob(146854, {
 -- === END: 146854 ===
 
 -- === ENTRY: 139391 ===
--- generated: 083f64d19c5f
+-- generated: d2a2c1211b0a
 NS.RegisterNamedMob(139391, {
     name = "Darkwave Assassin",
     subtitle = "Saurok · Slitherblade clan",
@@ -11020,7 +10752,6 @@ NS.RegisterNamedMob(139391, {
         { "Status", "Killable" },
     },
     summary = [=[Darkwave Assassins are saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277870,
@@ -11060,7 +10791,7 @@ NS.RegisterNamedMob(139391, {
 -- === END: 139391 ===
 
 -- === ENTRY: 135644 ===
--- generated: b6958a246d82
+-- generated: b438bc1ebd07
 NS.RegisterNamedMob(135644, {
     name = "Dawnstalker",
     subtitle = "Tiger",
@@ -11074,7 +10805,6 @@ NS.RegisterNamedMob(135644, {
         { "Status", "Killable" },
     },
     summary = [=[Dawnstalker is a tiger located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -11098,7 +10828,7 @@ NS.RegisterNamedMob(135644, {
 -- === END: 135644 ===
 
 -- === ENTRY: 138016 ===
--- generated: e2320167fdc6
+-- generated: 3619044385b8
 NS.RegisterNamedMob(138016, {
     name = "Darokk",
     subtitle = "Hozen",
@@ -11112,7 +10842,6 @@ NS.RegisterNamedMob(138016, {
         { "Status", "Killable" },
     },
     summary = [=[Darokk is a hozen located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244989,
@@ -11126,7 +10855,7 @@ NS.RegisterNamedMob(138016, {
 -- === END: 138016 ===
 
 -- === ENTRY: 140361 ===
--- generated: bb10ccd59b5e
+-- generated: 830b5bd77528
 NS.RegisterNamedMob(140361, {
     name = "Darkshadow the Omen",
     subtitle = "Wind serpent",
@@ -11140,7 +10869,6 @@ NS.RegisterNamedMob(140361, {
         { "Status", "Killable" },
     },
     summary = [=[Darkshadow the Omen is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275342,
@@ -11164,7 +10892,7 @@ NS.RegisterNamedMob(140361, {
 -- === END: 140361 ===
 
 -- === ENTRY: 140773 ===
--- generated: 3d02a8337d0b
+-- generated: ab52c4b9371b
 NS.RegisterNamedMob(140773, {
     name = "Deepsea Tidecrusher",
     subtitle = "Sea giant",
@@ -11178,7 +10906,6 @@ NS.RegisterNamedMob(140773, {
         { "Status", "Killable" },
     },
     summary = [=[Deepsea Tidecrusher is a sea giant located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -11199,7 +10926,7 @@ NS.RegisterNamedMob(140773, {
 -- === END: 140773 ===
 
 -- === ENTRY: 134767 ===
--- generated: 87269f44c6d6
+-- generated: e0a8bcb5114f
 NS.RegisterNamedMob(134767, {
     name = "Deathclaw Egg-Mother",
     subtitle = "Crab",
@@ -11213,7 +10940,6 @@ NS.RegisterNamedMob(134767, {
         { "Status", "Killable" },
     },
     summary = [=[Deathclaw Egg-Mother is a crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255516,
@@ -11237,7 +10963,7 @@ NS.RegisterNamedMob(134767, {
 -- === END: 134767 ===
 
 -- === ENTRY: 139674 ===
--- generated: a7dc053913e1
+-- generated: 8bc960f1f675
 NS.RegisterNamedMob(139674, {
     name = "Deepscale",
     subtitle = "Deep sea murloc · Coldlight",
@@ -11252,7 +10978,6 @@ NS.RegisterNamedMob(139674, {
         { "Status", "Killable" },
     },
     summary = [=[Deepscale is a deep sea murloc encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275675,
@@ -11280,7 +11005,7 @@ NS.RegisterNamedMob(139674, {
 -- === END: 139674 ===
 
 -- === ENTRY: 140106 ===
--- generated: fa4cce8f64d8
+-- generated: 65c95c7f60f9
 NS.RegisterNamedMob(140106, {
     name = "Deathsting Broodwatcher",
     subtitle = "Scorpion",
@@ -11295,7 +11020,6 @@ NS.RegisterNamedMob(140106, {
         { "Status", "Killable" },
     },
     summary = [=[Deathsting Broodwatchers are scorpions who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275079,
@@ -11323,7 +11047,7 @@ NS.RegisterNamedMob(140106, {
 -- === END: 140106 ===
 
 -- === ENTRY: 140993 ===
--- generated: e7fdecb93997
+-- generated: d2769d9b1c73
 NS.RegisterNamedMob(140993, {
     name = "Darktunnel Ambusher",
     subtitle = "Jormungar",
@@ -11337,7 +11061,6 @@ NS.RegisterNamedMob(140993, {
         { "Status", "Killable" },
     },
     summary = [=[Darktunnel Ambushers are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275993,
@@ -11356,7 +11079,7 @@ NS.RegisterNamedMob(140993, {
 -- === END: 140993 ===
 
 -- === ENTRY: 140107 ===
--- generated: c4a6926ae7b5
+-- generated: 2e2e42e4835e
 NS.RegisterNamedMob(140107, {
     name = "Deathsting Lasher",
     subtitle = "Scorpid",
@@ -11370,7 +11093,6 @@ NS.RegisterNamedMob(140107, {
         { "Status", "Killable" },
     },
     summary = [=[Deathsting Lashers are scorpids found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275079,
@@ -11389,7 +11111,7 @@ NS.RegisterNamedMob(140107, {
 -- === END: 140107 ===
 
 -- === ENTRY: 129470 ===
--- generated: 3cebc71edc55
+-- generated: 71bca892b733
 NS.RegisterNamedMob(129470, {
     name = "Deepsea Crab",
     subtitle = "Deepsea crab",
@@ -11403,7 +11125,6 @@ NS.RegisterNamedMob(129470, {
         { "Status", "Killable" },
     },
     summary = [=[Deepsea Crabs are deepsea crabs found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -11417,7 +11138,7 @@ NS.RegisterNamedMob(129470, {
 -- === END: 129470 ===
 
 -- === ENTRY: 132887 ===
--- generated: e7f91a15ca33
+-- generated: 4c1ea852307b
 NS.RegisterNamedMob(132887, {
     name = "Deathsting Hatchling",
     subtitle = "Scorpid",
@@ -11431,7 +11152,6 @@ NS.RegisterNamedMob(132887, {
         { "Status", "Killable" },
     },
     summary = [=[Deathsting Hatchlings are scorpids found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275079,
@@ -11445,7 +11165,7 @@ NS.RegisterNamedMob(132887, {
 -- === END: 132887 ===
 
 -- === ENTRY: 140108 ===
--- generated: ca84b162da5e
+-- generated: 9df1e12b40ea
 NS.RegisterNamedMob(140108, {
     name = "Deathsting Scorpid",
     subtitle = "Scorpid",
@@ -11459,7 +11179,6 @@ NS.RegisterNamedMob(140108, {
         { "Status", "Killable" },
     },
     summary = [=[Deathsting Scorpids are scorpids found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275079,
@@ -11498,7 +11217,7 @@ NS.RegisterNamedMob(129469, {
 -- === END: 129469 ===
 
 -- === ENTRY: 129471 ===
--- generated: 0993cea47f5a
+-- generated: 165db8daedb3
 NS.RegisterNamedMob(129471, {
     name = "Deepsea Sandcrawler",
     subtitle = "Deepsea crab",
@@ -11512,7 +11231,6 @@ NS.RegisterNamedMob(129471, {
         { "Status", "Killable" },
     },
     summary = [=[Deepsea Sandcrawlers are deepsea crabs found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -11526,7 +11244,7 @@ NS.RegisterNamedMob(129471, {
 -- === END: 129471 ===
 
 -- === ENTRY: 140331 ===
--- generated: 4ae97fe8d876
+-- generated: b9304371cf2c
 NS.RegisterNamedMob(140331, {
     name = "Deeptunnel Ambusher",
     subtitle = "Beetle",
@@ -11540,7 +11258,6 @@ NS.RegisterNamedMob(140331, {
         { "Status", "Killable" },
     },
     summary = [=[Deeptunnel Ambusher is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275082,
@@ -11566,7 +11283,7 @@ NS.RegisterNamedMob(140331, {
 -- === END: 140331 ===
 
 -- === ENTRY: 151850 ===
--- generated: 82e33fe08d30
+-- generated: f1f6b5704e35
 NS.RegisterNamedMob(151850, {
     name = "Commander Dilik",
     subtitle = "Orc · Old Horde",
@@ -11581,7 +11298,6 @@ NS.RegisterNamedMob(151850, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Dilik is an orc ghost located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13737,
@@ -11614,7 +11330,7 @@ NS.RegisterNamedMob(151850, {
 -- === END: 151850 ===
 
 -- === ENTRY: 140072 ===
--- generated: 1d34db9b1427
+-- generated: 5e7a35146732
 NS.RegisterNamedMob(140072, {
     name = "Direprowl the Ravager",
     subtitle = "Wolf",
@@ -11628,7 +11344,6 @@ NS.RegisterNamedMob(140072, {
         { "Status", "Killable" },
     },
     summary = [=[Direprowl the Ravager is a wolf located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275034,
@@ -11654,7 +11369,7 @@ NS.RegisterNamedMob(140072, {
 -- === END: 140072 ===
 
 -- === ENTRY: 140392 ===
--- generated: e2ff934ee625
+-- generated: 4442ff5d7200
 NS.RegisterNamedMob(140392, {
     name = "Direbore of the Thousand Tunnels",
     subtitle = "Beetle",
@@ -11668,7 +11383,6 @@ NS.RegisterNamedMob(140392, {
         { "Status", "Killable" },
     },
     summary = [=[Direbore of the Thousand Tunnels is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -11696,7 +11410,7 @@ NS.RegisterNamedMob(140392, {
 -- === END: 140392 ===
 
 -- === ENTRY: 137303 ===
--- generated: ce3e210c7902
+-- generated: c45f0ca92176
 NS.RegisterNamedMob(137303, {
     name = "Dorp",
     subtitle = "Orc · Greenbelly's Raiders",
@@ -11714,7 +11428,6 @@ NS.RegisterNamedMob(137303, {
     summary = [=[
         Dorp is an orc pirate located in the Port of Zandalar in Dazar'alor. He is a member of the Greenbelly's Raiders island expedition team.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256369,
@@ -11786,7 +11499,7 @@ NS.RegisterNamedMob(137303, {
 -- === END: 137303 ===
 
 -- === ENTRY: 138629 ===
--- generated: 4d0a539a660c
+-- generated: 24d38d1b02a2
 NS.RegisterNamedMob(138629, {
     name = "Vicar Djosa",
     subtitle = "Tol'vir · Amathet",
@@ -11801,7 +11514,6 @@ NS.RegisterNamedMob(138629, {
         { "Status", "Killable" },
     },
     summary = [=[Vicar Djosa is a tol'vir who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277118,
@@ -11837,7 +11549,7 @@ NS.RegisterNamedMob(138629, {
 -- === END: 138629 ===
 
 -- === ENTRY: 140097 ===
--- generated: 37d89284db99
+-- generated: a74c0c1fbe53
 NS.RegisterNamedMob(140097, {
     name = "Great Dirtbelly",
     subtitle = "Boar",
@@ -11851,7 +11563,6 @@ NS.RegisterNamedMob(140097, {
         { "Status", "Killable" },
     },
     summary = [=[Great Dirtbelly is a boar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -11865,7 +11576,7 @@ NS.RegisterNamedMob(140097, {
 -- === END: 140097 ===
 
 -- === ENTRY: 140451 ===
--- generated: acad130f193f
+-- generated: a64c4dc924bb
 NS.RegisterNamedMob(140451, {
     name = "Doting Calfmother",
     subtitle = "Musken",
@@ -11879,7 +11590,6 @@ NS.RegisterNamedMob(140451, {
         { "Status", "Killable" },
     },
     summary = [=[The Doting Calfmother is a musken encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -11905,7 +11615,7 @@ NS.RegisterNamedMob(140451, {
 -- === END: 140451 ===
 
 -- === ENTRY: 139344 ===
--- generated: ef223337edef
+-- generated: 4efd7d787b73
 NS.RegisterNamedMob(139344, {
     name = "Drakani Death-Defiler",
     subtitle = "Ice troll · Icetusk tribe",
@@ -11920,7 +11630,6 @@ NS.RegisterNamedMob(139344, {
         { "Status", "Killable" },
     },
     summary = [=[Drakani Death-Defiler is an ice troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274778,
@@ -11960,7 +11669,7 @@ NS.RegisterNamedMob(139344, {
 -- === END: 139344 ===
 
 -- === ENTRY: 139884 ===
--- generated: 54482cb9d67e
+-- generated: e4c7b9a5114b
 NS.RegisterNamedMob(139884, {
     name = "Prophet Doom-Ra",
     subtitle = "Nerubian sage · Voru'kar",
@@ -11975,7 +11684,6 @@ NS.RegisterNamedMob(139884, {
         { "Status", "Killable" },
     },
     summary = [=[Prophet Doom-Ra is a nerubian sage located in Skittering Hollow during Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274972,
@@ -11999,7 +11707,7 @@ NS.RegisterNamedMob(139884, {
 -- === END: 139884 ===
 
 -- === ENTRY: 138504 ===
--- generated: 4705bd4c9702
+-- generated: c810980305d3
 NS.RegisterNamedMob(138504, {
     name = "General Drakkarion",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -12014,7 +11722,6 @@ NS.RegisterNamedMob(138504, {
         { "Status", "Killable" },
     },
     summary = [=[General Drakkarion is a twilight dragonspawn located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215559,
@@ -12042,7 +11749,7 @@ NS.RegisterNamedMob(138504, {
 -- === END: 138504 ===
 
 -- === ENTRY: 119000 ===
--- generated: 662e3f489842
+-- generated: db5d3190da55
 NS.RegisterNamedMob(119000, {
     name = "Dreadbeard",
     subtitle = "Human · Southsea Freebooters",
@@ -12057,7 +11764,6 @@ NS.RegisterNamedMob(119000, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadbeard is a human located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -12096,7 +11802,7 @@ NS.RegisterNamedMob(119000, {
 -- === END: 119000 ===
 
 -- === ENTRY: 140062 ===
--- generated: 0eccfa792662
+-- generated: cf048b74d836
 NS.RegisterNamedMob(140062, {
     name = "Diremaul",
     subtitle = "Bear",
@@ -12110,7 +11816,6 @@ NS.RegisterNamedMob(140062, {
         { "Status", "Killable" },
     },
     summary = [=[Diremaul is a bear located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -12143,7 +11848,7 @@ NS.RegisterNamedMob(140062, {
 -- === END: 140062 ===
 
 -- === ENTRY: 139677 ===
--- generated: 00eec896c152
+-- generated: 54a0ae6f3bc0
 NS.RegisterNamedMob(139677, {
     name = "Depth-Caller",
     subtitle = "Deep sea murloc · Coldlight",
@@ -12158,7 +11863,6 @@ NS.RegisterNamedMob(139677, {
         { "Status", "Killable" },
     },
     summary = [=[Depth-Caller is a deep sea murloc encountered in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277137,
@@ -12185,7 +11889,7 @@ NS.RegisterNamedMob(139677, {
 -- === END: 139677 ===
 
 -- === ENTRY: 140978 ===
--- generated: 22dd01eaa17d
+-- generated: 562852d36be7
 NS.RegisterNamedMob(140978, {
     name = "Doomtunnel",
     subtitle = "Jormungar",
@@ -12200,7 +11904,6 @@ NS.RegisterNamedMob(140978, {
         { "Status", "Killable" },
     },
     summary = [=[Doomtunnel is a jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275927,
@@ -12226,7 +11929,7 @@ NS.RegisterNamedMob(140978, {
 -- === END: 140978 ===
 
 -- === ENTRY: 140689 ===
--- generated: f2db08603e7b
+-- generated: 85af769e5860
 NS.RegisterNamedMob(140689, {
     name = "Dreadfang Slitherer",
     subtitle = "Snake",
@@ -12240,7 +11943,6 @@ NS.RegisterNamedMob(140689, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadfang Slitherers are snakes found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275742,
@@ -12254,7 +11956,7 @@ NS.RegisterNamedMob(140689, {
 -- === END: 140689 ===
 
 -- === ENTRY: 130325 ===
--- generated: 5c31174a4052
+-- generated: 8d24d2d4057a
 NS.RegisterNamedMob(130325, {
     name = "Deepsea Viseclaw",
     subtitle = "Deepsea crab",
@@ -12268,7 +11970,6 @@ NS.RegisterNamedMob(130325, {
         { "Status", "Killable" },
     },
     summary = [=[Deepsea Viseclaws are deepsea crabs found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -12287,7 +11988,7 @@ NS.RegisterNamedMob(130325, {
 -- === END: 130325 ===
 
 -- === ENTRY: 135961 ===
--- generated: 80d49907ec00
+-- generated: 27e9be8d1f56
 NS.RegisterNamedMob(135961, {
     name = "Deepstone Crusher",
     subtitle = "Unbound earth elemental",
@@ -12301,7 +12002,6 @@ NS.RegisterNamedMob(135961, {
         { "Status", "Killable" },
     },
     summary = [=[Deepstone Crushers are unbound earth elementals found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270419,
@@ -12320,7 +12020,7 @@ NS.RegisterNamedMob(135961, {
 -- === END: 135961 ===
 
 -- === ENTRY: 132835 ===
--- generated: dcc88a5b2937
+-- generated: 2bd749cc807e
 NS.RegisterNamedMob(132835, {
     name = "Dreadfang Snake",
     subtitle = "Snake",
@@ -12334,7 +12034,6 @@ NS.RegisterNamedMob(132835, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadfang Snakes are snakes found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275742,
@@ -12353,7 +12052,7 @@ NS.RegisterNamedMob(132835, {
 -- === END: 132835 ===
 
 -- === ENTRY: 140690 ===
--- generated: 347cf6fd8fd6
+-- generated: 67f7a04c698e
 NS.RegisterNamedMob(140690, {
     name = "Dreadfang Viper",
     subtitle = "Snake",
@@ -12367,7 +12066,6 @@ NS.RegisterNamedMob(140690, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadfang Vipers are snakes found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275742,
@@ -12388,7 +12086,7 @@ NS.RegisterNamedMob(140690, {
 -- === END: 140690 ===
 
 -- === ENTRY: 139874 ===
--- generated: 5dda3be57fd8
+-- generated: 25e015ac3ce8
 NS.RegisterNamedMob(139874, {
     name = "Dreadswoop",
     subtitle = "Nerubian flyer · Voru'kar",
@@ -12403,7 +12101,6 @@ NS.RegisterNamedMob(139874, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadswoop is a nerubian flyer located in Skittering Hollow in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275752,
@@ -12424,7 +12121,7 @@ NS.RegisterNamedMob(139874, {
 -- === END: 139874 ===
 
 -- === ENTRY: 139766 ===
--- generated: 34bc8d53ac67
+-- generated: 8da9e77aa321
 NS.RegisterNamedMob(139766, {
     name = "Former Navigator Dublin",
     subtitle = "Human · Rotting Mire pirates",
@@ -12439,7 +12136,6 @@ NS.RegisterNamedMob(139766, {
         { "Status", "Killable" },
     },
     summary = [=[Former Navigator Dublin is a human located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -12467,7 +12163,7 @@ NS.RegisterNamedMob(139766, {
 -- === END: 139766 ===
 
 -- === ENTRY: 130299 ===
--- generated: ca0cb20607e8
+-- generated: 8e1cb62e3d3a
 NS.RegisterNamedMob(130299, {
     name = "Droplet",
     subtitle = "Ooze",
@@ -12481,7 +12177,6 @@ NS.RegisterNamedMob(130299, {
         { "Status", "Killable" },
     },
     summary = [=[Droplets are oozes that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244844,
@@ -12495,7 +12190,7 @@ NS.RegisterNamedMob(130299, {
 -- === END: 130299 ===
 
 -- === ENTRY: 126101 ===
--- generated: 3f0c1121e8b4
+-- generated: ee5d5798840b
 NS.RegisterNamedMob(126101, {
     name = "Duskcoat Huntress",
     subtitle = "Tiger",
@@ -12509,7 +12204,6 @@ NS.RegisterNamedMob(126101, {
         { "Status", "Killable" },
     },
     summary = [=[Duskcoat Huntress is a tiger located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -12538,7 +12232,7 @@ NS.RegisterNamedMob(126101, {
 -- === END: 126101 ===
 
 -- === ENTRY: 136850 ===
--- generated: 5dcea1076f59
+-- generated: 334e24c6e07f
 NS.RegisterNamedMob(136850, {
     name = "Ironhide Dulan",
     subtitle = "Yaungol · Gulan tribe",
@@ -12553,7 +12247,6 @@ NS.RegisterNamedMob(136850, {
         { "Status", "Killable" },
     },
     summary = [=[Ironhide Dulan is a yaungol located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -12572,7 +12265,7 @@ NS.RegisterNamedMob(136850, {
 -- === END: 136850 ===
 
 -- === ENTRY: 140159 ===
--- generated: b844d2506951
+-- generated: 740c4012e506
 NS.RegisterNamedMob(140159, {
     name = "Dreadgrowl the Pustulent",
     subtitle = "Plagued bear",
@@ -12586,7 +12279,6 @@ NS.RegisterNamedMob(140159, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadgrowl the Pustulent is a plagued bear located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -12619,7 +12311,7 @@ NS.RegisterNamedMob(140159, {
 -- === END: 140159 ===
 
 -- === ENTRY: 140378 ===
--- generated: e724bc74127b
+-- generated: 081a80a55c42
 NS.RegisterNamedMob(140378, {
     name = "Duneshell Broodwatcher",
     subtitle = "Beetle",
@@ -12633,7 +12325,6 @@ NS.RegisterNamedMob(140378, {
         { "Status", "Killable" },
     },
     summary = [=[Duneshell Broodwatchers are beetles located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -12661,7 +12352,7 @@ NS.RegisterNamedMob(140378, {
 -- === END: 140378 ===
 
 -- === ENTRY: 135648 ===
--- generated: 1bbf8f8b7626
+-- generated: c11ee1fa3152
 NS.RegisterNamedMob(135648, {
     name = "Driftcoat",
     subtitle = "Tiger",
@@ -12675,7 +12366,6 @@ NS.RegisterNamedMob(135648, {
         { "Status", "Killable" },
     },
     summary = [=[Driftcoat is a tiger located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -12699,7 +12389,7 @@ NS.RegisterNamedMob(135648, {
 -- === END: 135648 ===
 
 -- === ENTRY: 126099 ===
--- generated: c852eb6b7765
+-- generated: 2db32feaa874
 NS.RegisterNamedMob(126099, {
     name = "Duskcoat Den-Mother",
     subtitle = "Tiger",
@@ -12713,7 +12403,6 @@ NS.RegisterNamedMob(126099, {
         { "Status", "Killable" },
     },
     summary = [=[Duskcoat Den-Mothers are tigers located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -12737,7 +12426,7 @@ NS.RegisterNamedMob(126099, {
 -- === END: 126099 ===
 
 -- === ENTRY: 139818 ===
--- generated: a4aef41793bd
+-- generated: 1630c10ff921
 NS.RegisterNamedMob(139818, {
     name = "Security Officer Durk",
     subtitle = "Hobgoblin · Venture Company",
@@ -12752,7 +12441,6 @@ NS.RegisterNamedMob(139818, {
         { "Status", "Killable" },
     },
     summary = [=[Security Officer Durk is a hobgoblin located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -12786,7 +12474,7 @@ NS.RegisterNamedMob(139818, {
 -- === END: 139818 ===
 
 -- === ENTRY: 140161 ===
--- generated: 689214c524fe
+-- generated: b8def304197b
 NS.RegisterNamedMob(140161, {
     name = "Duneburrower",
     subtitle = "Scorpid",
@@ -12800,7 +12488,6 @@ NS.RegisterNamedMob(140161, {
         { "Status", "Killable" },
     },
     summary = [=[Duneburrower is a scorpid located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275082,
@@ -12819,7 +12506,7 @@ NS.RegisterNamedMob(140161, {
 -- === END: 140161 ===
 
 -- === ENTRY: 140373 ===
--- generated: 003f1c86b63d
+-- generated: 9510ddae82b3
 NS.RegisterNamedMob(140373, {
     name = "Queen Duneshell",
     subtitle = "Beetle",
@@ -12833,7 +12520,6 @@ NS.RegisterNamedMob(140373, {
         { "Status", "Killable" },
     },
     summary = [=[Queen Duneshell is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275192,
@@ -12863,7 +12549,7 @@ NS.RegisterNamedMob(140373, {
 -- === END: 140373 ===
 
 -- === ENTRY: 140450 ===
--- generated: 7f95699ffec0
+-- generated: 052d442709d9
 NS.RegisterNamedMob(140450, {
     name = "Dunu the Blind",
     subtitle = "Musken",
@@ -12877,7 +12563,6 @@ NS.RegisterNamedMob(140450, {
         { "Status", "Killable" },
     },
     summary = [=[Dunu the Blind is a musken located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275611,
@@ -12901,7 +12586,7 @@ NS.RegisterNamedMob(140450, {
 -- === END: 140450 ===
 
 -- === ENTRY: 140799 ===
--- generated: 6b1917d10da9
+-- generated: d8d1f0747eba
 NS.RegisterNamedMob(140799, {
     name = "Driftstalker",
     subtitle = "Carrion bird",
@@ -12915,7 +12600,6 @@ NS.RegisterNamedMob(140799, {
         { "Status", "Killable" },
     },
     summary = [=[Driftstalker is a carrion bird located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -12936,7 +12620,7 @@ NS.RegisterNamedMob(140799, {
 -- === END: 140799 ===
 
 -- === ENTRY: 140429 ===
--- generated: 2b3c94faecd9
+-- generated: 427235d19598
 NS.RegisterNamedMob(140429, {
     name = "Drifthopper the Swift",
     subtitle = "Goat",
@@ -12950,7 +12634,6 @@ NS.RegisterNamedMob(140429, {
         { "Status", "Killable" },
     },
     summary = [=[Drifthopper the Swift is a goat located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275597,
@@ -12978,7 +12661,7 @@ NS.RegisterNamedMob(140429, {
 -- === END: 140429 ===
 
 -- === ENTRY: 140795 ===
--- generated: e3304df17ddf
+-- generated: b3f7bb329fd1
 NS.RegisterNamedMob(140795, {
     name = "Dunecircler the Bleak",
     subtitle = "Vulture",
@@ -12992,7 +12675,6 @@ NS.RegisterNamedMob(140795, {
         { "Status", "Killable" },
     },
     summary = [=[Dunecircler the Bleak is a vulture located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258822,
@@ -13016,7 +12698,7 @@ NS.RegisterNamedMob(140795, {
 -- === END: 140795 ===
 
 -- === ENTRY: 140377 ===
--- generated: 6fac9e9bb4ac
+-- generated: 2cd7ae5ca768
 NS.RegisterNamedMob(140377, {
     name = "Duneshell Harvester",
     subtitle = "Beetle",
@@ -13030,7 +12712,6 @@ NS.RegisterNamedMob(140377, {
         { "Status", "Killable" },
     },
     summary = [=[Duneshell Harvesters are beetles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275192,
@@ -13051,7 +12732,7 @@ NS.RegisterNamedMob(140377, {
 -- === END: 140377 ===
 
 -- === ENTRY: 140376 ===
--- generated: fbd6e2a980c3
+-- generated: 6f2cebc8eba1
 NS.RegisterNamedMob(140376, {
     name = "Duneshell Scarab",
     subtitle = "Beetle",
@@ -13065,7 +12746,6 @@ NS.RegisterNamedMob(140376, {
         { "Status", "Killable" },
     },
     summary = [=[Duneshell Scarabs are beetles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275168,
@@ -13086,7 +12766,7 @@ NS.RegisterNamedMob(140376, {
 -- === END: 140376 ===
 
 -- === ENTRY: 140375 ===
--- generated: eb9ea13c8726
+-- generated: cebeb9682012
 NS.RegisterNamedMob(140375, {
     name = "Duneshell Swarmer",
     subtitle = "Beetle",
@@ -13100,7 +12780,6 @@ NS.RegisterNamedMob(140375, {
         { "Status", "Killable" },
     },
     summary = [=[Duneshell Swarmers are beetles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275168,
@@ -13114,7 +12793,7 @@ NS.RegisterNamedMob(140375, {
 -- === END: 140375 ===
 
 -- === ENTRY: 139224 ===
--- generated: 01e5e9fd52e2
+-- generated: d12ecd230613
 NS.RegisterNamedMob(139224, {
     name = "Dryad Grove-Tender",
     subtitle = "Dryad",
@@ -13128,7 +12807,6 @@ NS.RegisterNamedMob(139224, {
         { "Status", "Killable" },
     },
     summary = [=[Dryad Grove-Tenders are dryads found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278178,
@@ -13144,7 +12822,7 @@ NS.RegisterNamedMob(139224, {
 -- === END: 139224 ===
 
 -- === ENTRY: 146848 ===
--- generated: 7eb165ae56a3
+-- generated: 537152fce533
 NS.RegisterNamedMob(146848, {
     name = "Eerie Conglomeration",
     subtitle = "Bone wraith",
@@ -13158,7 +12836,6 @@ NS.RegisterNamedMob(146848, {
         { "Status", "Killable" },
     },
     summary = [=[Eerie Conglomeration is a bone wraith located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288368,
@@ -13179,7 +12856,7 @@ NS.RegisterNamedMob(146848, {
 -- === END: 146848 ===
 
 -- === ENTRY: 136808 ===
--- generated: 2fe797f56fe3
+-- generated: 0d7f258ff084
 NS.RegisterNamedMob(136808, {
     name = "Dusthide",
     subtitle = "Trogg · Pebblestone",
@@ -13194,7 +12871,6 @@ NS.RegisterNamedMob(136808, {
         { "Status", "Killable" },
     },
     summary = [=[Dusthide is a trogg located in Skittering Hollow during Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -13215,7 +12891,7 @@ NS.RegisterNamedMob(136808, {
 -- === END: 136808 ===
 
 -- === ENTRY: 135645 ===
--- generated: 81ca6705c2f0
+-- generated: 3ac053f7203f
 NS.RegisterNamedMob(135645, {
     name = "Elder Pridemother",
     subtitle = "Tiger",
@@ -13229,7 +12905,6 @@ NS.RegisterNamedMob(135645, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Pridemother is a tiger located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -13258,7 +12933,7 @@ NS.RegisterNamedMob(135645, {
 -- === END: 135645 ===
 
 -- === ENTRY: 140861 ===
--- generated: 51bd54f1ed1f
+-- generated: 205834f5030a
 NS.RegisterNamedMob(140861, {
     name = "Duster (Island Expedition)",
     subtitle = "Earth spirit",
@@ -13272,7 +12947,6 @@ NS.RegisterNamedMob(140861, {
         { "Status", "Killable" },
     },
     summary = [=[Duster is a earth spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275820,
@@ -13298,7 +12972,7 @@ NS.RegisterNamedMob(140861, {
 -- === END: 140861 ===
 
 -- === ENTRY: 139026 ===
--- generated: afa43cb7c00a
+-- generated: 663fc7aaf1ee
 NS.RegisterNamedMob(139026, {
     name = "Eclipse-Caller",
     subtitle = "Moonkin",
@@ -13312,7 +12986,6 @@ NS.RegisterNamedMob(139026, {
         { "Status", "Killable" },
     },
     summary = [=[Eclipse-Caller is a moonkin located in Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -13338,7 +13011,7 @@ NS.RegisterNamedMob(139026, {
 -- === END: 139026 ===
 
 -- === ENTRY: 139530 ===
--- generated: 67cb8d6ff450
+-- generated: 52fa0efa99c7
 NS.RegisterNamedMob(139530, {
     name = "Earth-Wrought Siegebreaker",
     subtitle = "Terracotta warrior · Stonebound -->",
@@ -13353,7 +13026,6 @@ NS.RegisterNamedMob(139530, {
         { "Status", "Killable" },
     },
     summary = [=[Earth-Wrought Siegebreaker is a terracotta warrior located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -13377,7 +13049,7 @@ NS.RegisterNamedMob(139530, {
 -- === END: 139530 ===
 
 -- === ENTRY: 135719 ===
--- generated: a58f2549958a
+-- generated: 8f3c1b2ceab2
 NS.RegisterNamedMob(135719, {
     name = "Duskrunner",
     subtitle = "Nightsaber",
@@ -13391,7 +13063,6 @@ NS.RegisterNamedMob(135719, {
         { "Status", "Killable" },
     },
     summary = [=[Duskrunner is a nightsaber located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -13450,7 +13121,7 @@ NS.RegisterNamedMob(137449, {
 -- === END: 137449 ===
 
 -- === ENTRY: 130338 ===
--- generated: f5db52968907
+-- generated: 16971031b03f
 NS.RegisterNamedMob(130338, {
     name = "Dustfang",
     subtitle = "Basilisk",
@@ -13464,7 +13135,6 @@ NS.RegisterNamedMob(130338, {
         { "Status", "Killable" },
     },
     summary = [=[Dustfang is a basilisk located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254843,
@@ -13478,7 +13148,7 @@ NS.RegisterNamedMob(130338, {
 -- === END: 130338 ===
 
 -- === ENTRY: 140842 ===
--- generated: 9531b654e6dd
+-- generated: c349c3df8105
 NS.RegisterNamedMob(140842, {
     name = "Ebb",
     subtitle = "Water spirit",
@@ -13492,7 +13162,6 @@ NS.RegisterNamedMob(140842, {
         { "Status", "Killable" },
     },
     summary = [=[Ebb is a water spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275865,
@@ -13518,7 +13187,7 @@ NS.RegisterNamedMob(140842, {
 -- === END: 140842 ===
 
 -- === ENTRY: 140760 ===
--- generated: 267c7247f393
+-- generated: 1fcb42dc1978
 NS.RegisterNamedMob(140760, {
     name = "Earthliving Giant",
     subtitle = "Mountain giant",
@@ -13532,7 +13201,6 @@ NS.RegisterNamedMob(140760, {
         { "Status", "Killable" },
     },
     summary = [=[Earthliving Giant is a mountain giant located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -13551,7 +13219,7 @@ NS.RegisterNamedMob(140760, {
 -- === END: 140760 ===
 
 -- === ENTRY: 140672 ===
--- generated: af0b6fe9bb7a
+-- generated: 082041015e32
 NS.RegisterNamedMob(140672, {
     name = "Dusthide the Mangy",
     subtitle = "Wendigo",
@@ -13565,7 +13233,6 @@ NS.RegisterNamedMob(140672, {
         { "Status", "Killable" },
     },
     summary = [=[Dusthide the Mangy is a wendigo located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275654,
@@ -13589,7 +13256,7 @@ NS.RegisterNamedMob(140672, {
 -- === END: 140672 ===
 
 -- === ENTRY: 135829 ===
--- generated: 42451f7d806f
+-- generated: 4292a1a00745
 NS.RegisterNamedMob(135829, {
     name = "Dustwind (Island Expedition)",
     subtitle = "Bound air elemental",
@@ -13603,7 +13270,6 @@ NS.RegisterNamedMob(135829, {
         { "Status", "Killable" },
     },
     summary = [=[Dustwind is a bound air elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270015,
@@ -13622,7 +13288,7 @@ NS.RegisterNamedMob(135829, {
 -- === END: 135829 ===
 
 -- === ENTRY: 122264 ===
--- generated: e1da2ca9bc2b
+-- generated: e2de577ea095
 NS.RegisterNamedMob(122264, {
     name = "Elder Spineshell",
     subtitle = "Dragon turtle",
@@ -13636,7 +13302,6 @@ NS.RegisterNamedMob(122264, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Spineshells are dragon turtles located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250214,
@@ -13660,7 +13325,7 @@ NS.RegisterNamedMob(122264, {
 -- === END: 122264 ===
 
 -- === ENTRY: 126100 ===
--- generated: 064df00337ca
+-- generated: 250cceccad40
 NS.RegisterNamedMob(126100, {
     name = "Duskcoat Prowler",
     subtitle = "Tiger",
@@ -13674,7 +13339,6 @@ NS.RegisterNamedMob(126100, {
         { "Status", "Killable" },
     },
     summary = [=[Duskcoat Prowlers are tigers found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -13693,7 +13357,7 @@ NS.RegisterNamedMob(126100, {
 -- === END: 126100 ===
 
 -- === ENTRY: 128921 ===
--- generated: abeaa4245918
+-- generated: 47b4816da3e8
 NS.RegisterNamedMob(128921, {
     name = "Duskcoat Tiger",
     subtitle = "Tiger",
@@ -13707,7 +13371,6 @@ NS.RegisterNamedMob(128921, {
         { "Status", "Killable" },
     },
     summary = [=[Duskcoat Tigers are tigers found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -13741,7 +13404,7 @@ NS.RegisterNamedMob(135642, {
 -- === END: 135642 ===
 
 -- === ENTRY: 135963 ===
--- generated: c42002a558dc
+-- generated: fbcb046c761a
 NS.RegisterNamedMob(135963, {
     name = "Earth Elemental (Island Expedition)",
     subtitle = "Unbound earth elemental",
@@ -13755,7 +13418,6 @@ NS.RegisterNamedMob(135963, {
         { "Status", "Killable" },
     },
     summary = [=[Earth Elementals are unbound earth elementals found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270419,
@@ -13789,7 +13451,7 @@ NS.RegisterNamedMob(140847, {
 -- === END: 140847 ===
 
 -- === ENTRY: 140391 ===
--- generated: 2353d79e4e17
+-- generated: a691fe583fa2
 NS.RegisterNamedMob(140391, {
     name = "Emerald Deepseeker",
     subtitle = "Beetle",
@@ -13803,7 +13465,6 @@ NS.RegisterNamedMob(140391, {
         { "Status", "Killable" },
     },
     summary = [=[Emerald Deepseeker is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275168,
@@ -13829,7 +13490,7 @@ NS.RegisterNamedMob(140391, {
 -- === END: 140391 ===
 
 -- === ENTRY: 140974 ===
--- generated: 2762d2798fbe
+-- generated: 0108e35998db
 NS.RegisterNamedMob(140974, {
     name = "Eldercraw",
     subtitle = "Jormungar",
@@ -13843,7 +13504,6 @@ NS.RegisterNamedMob(140974, {
         { "Status", "Killable" },
     },
     summary = [=[Eldercraw is a jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275927,
@@ -13867,7 +13527,7 @@ NS.RegisterNamedMob(140974, {
 -- === END: 140974 ===
 
 -- === ENTRY: 139211 ===
--- generated: 2d18dcea2123
+-- generated: 602c0fb95c7a
 NS.RegisterNamedMob(139211, {
     name = "Everbloom (Island Expedition)",
     subtitle = "Tree of life",
@@ -13881,7 +13541,6 @@ NS.RegisterNamedMob(139211, {
         { "Status", "Killable" },
     },
     summary = [=[Everbloom is a tree of life located in the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278185,
@@ -13907,7 +13566,7 @@ NS.RegisterNamedMob(139211, {
 -- === END: 139211 ===
 
 -- === ENTRY: 132922 ===
--- generated: bbdaf11a2d33
+-- generated: 59437b514024
 NS.RegisterNamedMob(132922, {
     name = "Enslaved Murloc",
     subtitle = "Deep sea murloc · Spitefin",
@@ -13923,7 +13582,6 @@ NS.RegisterNamedMob(132922, {
         { "Status", "Killable" },
     },
     summary = [=[Enslaved Murlocs are deep sea murlocs located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -13937,7 +13595,7 @@ NS.RegisterNamedMob(132922, {
 -- === END: 132922 ===
 
 -- === ENTRY: 136851 ===
--- generated: ef8de6d7ec6f
+-- generated: 942415ddcd80
 NS.RegisterNamedMob(136851, {
     name = "Nuru Emberbraid",
     subtitle = "Yaungol · Gulan tribe",
@@ -13952,7 +13610,6 @@ NS.RegisterNamedMob(136851, {
         { "Status", "Killable" },
     },
     summary = [=[Nuru Emberbraid is a yaungol located on Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -13971,7 +13628,7 @@ NS.RegisterNamedMob(136851, {
 -- === END: 136851 ===
 
 -- === ENTRY: 149356 ===
--- generated: 3da23764fc15
+-- generated: 0b77a570af53
 NS.RegisterNamedMob(149356, {
     name = "Enraged Azergem Crystalback",
     subtitle = "Shale spider",
@@ -13987,7 +13644,6 @@ NS.RegisterNamedMob(149356, {
     summary = [=[
         Enraged Azergem Crystalbacks are Azerite shale spiders who can be encountered on Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286842,
@@ -14025,7 +13681,7 @@ NS.RegisterNamedMob(149356, {
 -- === END: 149356 ===
 
 -- === ENTRY: 139039 ===
--- generated: 851d3d43fd80
+-- generated: cc8b157e6892
 NS.RegisterNamedMob(139039, {
     name = "Eso the Fathom-Hunter",
     subtitle = "Jinyu · Razorfin tribe",
@@ -14040,7 +13696,6 @@ NS.RegisterNamedMob(139039, {
         { "Status", "Killable" },
     },
     summary = [=[Eso the Fathom-Hunter is a Razorfin jinyu located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274778,
@@ -14076,7 +13731,7 @@ NS.RegisterNamedMob(139039, {
 -- === END: 139039 ===
 
 -- === ENTRY: 145927 ===
--- generated: a157cc16724b
+-- generated: 58e104e5c110
 NS.RegisterNamedMob(145927, {
     name = "Starcaller Ellana",
     subtitle = "Worgen",
@@ -14090,7 +13745,6 @@ NS.RegisterNamedMob(145927, {
         { "Status", "Killable" },
     },
     summary = [=[Starcaller Ellana is a worgen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -14123,7 +13777,7 @@ NS.RegisterNamedMob(145927, {
 -- === END: 145927 ===
 
 -- === ENTRY: 138574 ===
--- generated: a8f3df41a88a
+-- generated: fe8aa7fdfee6
 NS.RegisterNamedMob(138574, {
     name = "General Erxuul",
     subtitle = "C'Thrax",
@@ -14136,7 +13790,6 @@ NS.RegisterNamedMob(138574, {
         { "Location", "Acid Maw, Island Expeditions" },
     },
     summary = [=[General Erxuul is a C'Thrax located in the Acid Maw on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -14179,7 +13832,7 @@ NS.RegisterNamedMob(138574, {
 -- === END: 138574 ===
 
 -- === ENTRY: 140685 ===
--- generated: 86ad98001f6a
+-- generated: 6e1acb22b03f
 NS.RegisterNamedMob(140685, {
     name = "Elderhorn",
     subtitle = "Wendigo · Frostbeard",
@@ -14194,7 +13847,6 @@ NS.RegisterNamedMob(140685, {
         { "Status", "Killable" },
     },
     summary = [=[Elderhorn is a wendigo encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275654,
@@ -14218,7 +13870,7 @@ NS.RegisterNamedMob(140685, {
 -- === END: 140685 ===
 
 -- === ENTRY: 138505 ===
--- generated: 08b156e3b941
+-- generated: b71b80fd8a4a
 NS.RegisterNamedMob(138505, {
     name = "Evolved Clutch-Warden",
     subtitle = "Black drakonid · Black dragonflight, Twilight dragonflight",
@@ -14233,7 +13885,6 @@ NS.RegisterNamedMob(138505, {
         { "Status", "Killable" },
     },
     summary = [=[Evolved Clutch-Warden is a black drakonid located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -14252,7 +13903,7 @@ NS.RegisterNamedMob(138505, {
 -- === END: 138505 ===
 
 -- === ENTRY: 138515 ===
--- generated: e8a18e5cf7aa
+-- generated: e5bb599f7baf
 NS.RegisterNamedMob(138515, {
     name = "Endalion",
     subtitle = "Twilight dragon",
@@ -14266,7 +13917,6 @@ NS.RegisterNamedMob(138515, {
         { "Status", "Killable" },
     },
     summary = [=[Endalion is a twilight dragon that can be encoutered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275995,
@@ -14300,7 +13950,7 @@ NS.RegisterNamedMob(138515, {
 -- === END: 138515 ===
 
 -- === ENTRY: 146866 ===
--- generated: 39eab41dff4d
+-- generated: bd7b5b1dc896
 NS.RegisterNamedMob(146866, {
     name = "Enslaved Frost Elemental",
     subtitle = "Ice elemental",
@@ -14314,7 +13964,6 @@ NS.RegisterNamedMob(146866, {
         { "Status", "Killable" },
     },
     summary = [=[Enslaved Frost Elementals are ice elementals located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277137,
@@ -14328,7 +13977,7 @@ NS.RegisterNamedMob(146866, {
 -- === END: 146866 ===
 
 -- === ENTRY: 146859 ===
--- generated: 82f3c9f045b1
+-- generated: 289353e218b3
 NS.RegisterNamedMob(146859, {
     name = "Enslaved Rock Elemental (Island Expedition)",
     subtitle = "Earth elemental",
@@ -14342,7 +13991,6 @@ NS.RegisterNamedMob(146859, {
         { "Status", "Killable" },
     },
     summary = [=[Enslaved Rock Elementals are earth elementals located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -14379,7 +14027,7 @@ NS.RegisterNamedMob(137289, {
 -- === END: 137289 ===
 
 -- === ENTRY: 138560 ===
--- generated: 6d0b8e7769ba
+-- generated: 9c172d9ec317
 NS.RegisterNamedMob(138560, {
     name = "Faceless Horror (Island Expedition)",
     subtitle = "N'raqi",
@@ -14393,7 +14041,6 @@ NS.RegisterNamedMob(138560, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Horrors are n'raqi found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250505,
@@ -14414,7 +14061,7 @@ NS.RegisterNamedMob(138560, {
 -- === END: 138560 ===
 
 -- === ENTRY: 138561 ===
--- generated: 7583f7d4db5c
+-- generated: fd094e51cf19
 NS.RegisterNamedMob(138561, {
     name = "Faceless Mindlasher (Island Expedition)",
     subtitle = "N'raqi",
@@ -14428,7 +14075,6 @@ NS.RegisterNamedMob(138561, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Mindlashers are n'raqi found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -14456,7 +14102,7 @@ NS.RegisterNamedMob(138561, {
 -- === END: 138561 ===
 
 -- === ENTRY: 138558 ===
--- generated: 41c3d7a618d7
+-- generated: 94d86ac6e427
 NS.RegisterNamedMob(138558, {
     name = "Faceless One (Island Expedition)",
     subtitle = "N'raqi",
@@ -14470,7 +14116,6 @@ NS.RegisterNamedMob(138558, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Ones are n'raqi found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275998,
@@ -14484,7 +14129,7 @@ NS.RegisterNamedMob(138558, {
 -- === END: 138558 ===
 
 -- === ENTRY: 126429 ===
--- generated: 2c9ba79ef6ac
+-- generated: e1312b806351
 NS.RegisterNamedMob(126429, {
     name = "Encrusted Coralback",
     subtitle = "Crab",
@@ -14498,7 +14143,6 @@ NS.RegisterNamedMob(126429, {
         { "Status", "Killable" },
     },
     summary = [=[Encrusted Coralbacks are crabs found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244808,
@@ -14517,7 +14161,7 @@ NS.RegisterNamedMob(126429, {
 -- === END: 126429 ===
 
 -- === ENTRY: 139225 ===
--- generated: 880ec66e3688
+-- generated: 7afc8c117434
 NS.RegisterNamedMob(139225, {
     name = "Evergrove Keeper",
     subtitle = "Keeper of the grove",
@@ -14531,7 +14175,6 @@ NS.RegisterNamedMob(139225, {
         { "Status", "Killable" },
     },
     summary = [=[Evergrove Keepers are keepers of the grove found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278175,
@@ -14554,7 +14197,7 @@ NS.RegisterNamedMob(139225, {
 -- === END: 139225 ===
 
 -- === ENTRY: 139007 ===
--- generated: fb2ca4d46881
+-- generated: 8df0e82906b6
 NS.RegisterNamedMob(139007, {
     name = "Feral Stalker",
     subtitle = "Night elf",
@@ -14568,7 +14211,6 @@ NS.RegisterNamedMob(139007, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Stalkers are night elves located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -14607,7 +14249,7 @@ NS.RegisterNamedMob(139011, {
 -- === END: 139011 ===
 
 -- === ENTRY: 136010 ===
--- generated: 19d878e37a57
+-- generated: 45844e9207e8
 NS.RegisterNamedMob(136010, {
     name = "Faceted Earthbreaker",
     subtitle = "Earth fury",
@@ -14621,7 +14263,6 @@ NS.RegisterNamedMob(136010, {
         { "Status", "Killable" },
     },
     summary = [=[Faceted Earthbreaker is an earth fury located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270431,
@@ -14640,7 +14281,7 @@ NS.RegisterNamedMob(136010, {
 -- === END: 136010 ===
 
 -- === ENTRY: 139407 ===
--- generated: edc3854135a5
+-- generated: a6b3a14993c9
 NS.RegisterNamedMob(139407, {
     name = "Fangterror",
     subtitle = "Saurok · Slitherblade clan",
@@ -14655,7 +14296,6 @@ NS.RegisterNamedMob(139407, {
         { "Status", "Killable" },
     },
     summary = [=[Fangterror is a saurok of the Slitherblade clan encountered in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277922,
@@ -14691,7 +14331,7 @@ NS.RegisterNamedMob(139407, {
 -- === END: 139407 ===
 
 -- === ENTRY: 151862 ===
--- generated: d9c089b72023
+-- generated: 94dedc403cc8
 NS.RegisterNamedMob(151862, {
     name = "Spiritwalker Fe'sal",
     subtitle = "Orc · Old Horde",
@@ -14706,7 +14346,6 @@ NS.RegisterNamedMob(151862, {
         { "Status", "Killable" },
     },
     summary = [=[Spiritwalker Fe'sal is an orc ghost located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -14737,7 +14376,7 @@ NS.RegisterNamedMob(151862, {
 -- === END: 151862 ===
 
 -- === ENTRY: 145305 ===
--- generated: e49e8ac386b4
+-- generated: 79ee6cfde42b
 NS.RegisterNamedMob(145305, {
     name = "Feral Hulk",
     subtitle = "Worgen",
@@ -14751,7 +14390,6 @@ NS.RegisterNamedMob(145305, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Hulks are worgen located on the Havenswood, Dread Chain, Rotting Mire, and Jorundall isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 290783,
@@ -14765,7 +14403,7 @@ NS.RegisterNamedMob(145305, {
 -- === END: 145305 ===
 
 -- === ENTRY: 134799 ===
--- generated: 63db6a3bf013
+-- generated: 2e26f443a8b6
 NS.RegisterNamedMob(134799, {
     name = "Fathomclaw",
     subtitle = "Deepsea crab",
@@ -14779,7 +14417,6 @@ NS.RegisterNamedMob(134799, {
         { "Status", "Killable" },
     },
     summary = [=[Fathomclaw is a deepsea crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244787,
@@ -14793,7 +14430,7 @@ NS.RegisterNamedMob(134799, {
 -- === END: 134799 ===
 
 -- === ENTRY: 139009 ===
--- generated: 088bdaa7da74
+-- generated: a85a8e5896b4
 NS.RegisterNamedMob(139009, {
     name = "Feral Hunter",
     subtitle = "Night elf",
@@ -14807,7 +14444,6 @@ NS.RegisterNamedMob(139009, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Hunters are night elves located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266505,
@@ -14826,7 +14462,7 @@ NS.RegisterNamedMob(139009, {
 -- === END: 139009 ===
 
 -- === ENTRY: 139762 ===
--- generated: 0e27ce5a22a1
+-- generated: 6870aac8a821
 NS.RegisterNamedMob(139762, {
     name = "Scavenger Faith",
     subtitle = "Human · Rotting Mire pirates",
@@ -14841,7 +14477,6 @@ NS.RegisterNamedMob(139762, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenger Faith is a human located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -14869,7 +14504,7 @@ NS.RegisterNamedMob(139762, {
 -- === END: 139762 ===
 
 -- === ENTRY: 139675 ===
--- generated: 0b4f68797904
+-- generated: 998bf7c5eea0
 NS.RegisterNamedMob(139675, {
     name = "Fathom-Seeker",
     subtitle = "Deep sea murloc · Coldlight",
@@ -14884,7 +14519,6 @@ NS.RegisterNamedMob(139675, {
         { "Status", "Killable" },
     },
     summary = [=[Fathom-Seeker is a deep sea murloc encountered in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -14946,7 +14580,7 @@ NS.RegisterNamedMob(137268, {
 -- === END: 137268 ===
 
 -- === ENTRY: 134950 ===
--- generated: 5ddca282d270
+-- generated: db3c138767f6
 NS.RegisterNamedMob(134950, {
     name = "Fanged Terror",
     subtitle = "Tarantula",
@@ -14960,7 +14594,6 @@ NS.RegisterNamedMob(134950, {
         { "Status", "Killable" },
     },
     summary = [=[Fanged Terror is a tarantula located in Skittering Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265725,
@@ -14979,7 +14612,7 @@ NS.RegisterNamedMob(134950, {
 -- === END: 134950 ===
 
 -- === ENTRY: feral_guardian ===
--- generated: 65d87010154a
+-- generated: 4ecabec28d1d
 NS.RegisterNamedMob("feral_guardian", {
     name = "Feral Guardian",
     subtitle = "Night elf",
@@ -14993,7 +14626,6 @@ NS.RegisterNamedMob("feral_guardian", {
         { "Status", "Killable" },
     },
     summary = [=[Feral Guardians are night elves located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275085,
@@ -15007,7 +14639,7 @@ NS.RegisterNamedMob("feral_guardian", {
 -- === END: feral_guardian ===
 
 -- === ENTRY: 136051 ===
--- generated: 516f4b6439f3
+-- generated: c84298f15ec3
 NS.RegisterNamedMob(136051, {
     name = "Fathomus",
     subtitle = "Unbound water elemental",
@@ -15021,7 +14653,6 @@ NS.RegisterNamedMob(136051, {
         { "Status", "Killable" },
     },
     summary = [=[Fathomus is an unbound water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -15049,7 +14680,7 @@ NS.RegisterNamedMob(136051, {
 -- === END: 136051 ===
 
 -- === ENTRY: 146828 ===
--- generated: 21a7709c73d5
+-- generated: 0dc22e62194e
 NS.RegisterNamedMob(146828, {
     name = "Feral Pup",
     subtitle = "Mastiff",
@@ -15063,7 +14694,6 @@ NS.RegisterNamedMob(146828, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Pups are mastiffs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -15077,7 +14707,7 @@ NS.RegisterNamedMob(146828, {
 -- === END: 146828 ===
 
 -- === ENTRY: 145298 ===
--- generated: 9c9e176a0f22
+-- generated: d5aa1720654d
 NS.RegisterNamedMob(145298, {
     name = "Feral Hungerer",
     subtitle = "Worgen",
@@ -15093,7 +14723,6 @@ NS.RegisterNamedMob(145298, {
     summary = [=[
         Feral Hungerers are worgen located on the Havenswood, Dread Chain, Rotting Mire, and Jorundall isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275086,
@@ -15109,7 +14738,7 @@ NS.RegisterNamedMob(145298, {
 -- === END: 145298 ===
 
 -- === ENTRY: 138576 ===
--- generated: 2e4ab14ecc0c
+-- generated: 5a2144013ebc
 NS.RegisterNamedMob(138576, {
     name = "Faceless Tendril (Island Expedition)",
     subtitle = "Tentacle",
@@ -15123,7 +14752,6 @@ NS.RegisterNamedMob(138576, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Tendrils are tentacles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277249,
@@ -15139,7 +14767,7 @@ NS.RegisterNamedMob(138576, {
 -- === END: 138576 ===
 
 -- === ENTRY: 146827 ===
--- generated: 8a955c98eb09
+-- generated: a0501d9c2011
 NS.RegisterNamedMob(146827, {
     name = "Feral Dog",
     subtitle = "Mastiff",
@@ -15153,7 +14781,6 @@ NS.RegisterNamedMob(146827, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Dogs are mastiffs found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -15172,7 +14799,7 @@ NS.RegisterNamedMob(146827, {
 -- === END: 146827 ===
 
 -- === ENTRY: 139015 ===
--- generated: 3f65b85c0413
+-- generated: 2014961be03f
 NS.RegisterNamedMob(139015, {
     name = "Feral Moonkin",
     subtitle = "Wildkin",
@@ -15186,7 +14813,6 @@ NS.RegisterNamedMob(139015, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Moonkin are wildkin found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277920,
@@ -15200,7 +14826,7 @@ NS.RegisterNamedMob(139015, {
 -- === END: 139015 ===
 
 -- === ENTRY: 139014 ===
--- generated: ef27d5a173e4
+-- generated: e4c5fbaa9327
 NS.RegisterNamedMob(139014, {
     name = "Feral Moonseeker",
     subtitle = "Wildkin",
@@ -15214,7 +14840,6 @@ NS.RegisterNamedMob(139014, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Moonseekers are wildkin found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -15228,7 +14853,7 @@ NS.RegisterNamedMob(139014, {
 -- === END: 139014 ===
 
 -- === ENTRY: 132742 ===
--- generated: 661b18ec251d
+-- generated: 13893731557b
 NS.RegisterNamedMob(132742, {
     name = "Flamescale Strider",
     subtitle = "Hydra",
@@ -15242,7 +14867,6 @@ NS.RegisterNamedMob(132742, {
         { "Status", "Killable" },
     },
     summary = [=[Flamescale Striders are hydras located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266153,
@@ -15256,7 +14880,7 @@ NS.RegisterNamedMob(132742, {
 -- === END: 132742 ===
 
 -- === ENTRY: 132741 ===
--- generated: 9cd9d61cd466
+-- generated: b000ee348b5d
 NS.RegisterNamedMob(132741, {
     name = "Flamescale Hydra",
     subtitle = "Hydra",
@@ -15270,7 +14894,6 @@ NS.RegisterNamedMob(132741, {
         { "Status", "Killable" },
     },
     summary = [=[Flamescale Hydras are hydras located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254924,
@@ -15289,7 +14912,7 @@ NS.RegisterNamedMob(132741, {
 -- === END: 132741 ===
 
 -- === ENTRY: 137274 ===
--- generated: 8c683c303656
+-- generated: 1bc76cba3e6b
 NS.RegisterNamedMob(137274, {
     name = "Sunbringer Firasi",
     subtitle = "Blood elf · Blazing Sunhawks, Blood Knights",
@@ -15307,7 +14930,6 @@ NS.RegisterNamedMob(137274, {
     summary = [=[
         Sunbringer Firasi is a blood elf located in the Port of Zandalar in Dazar'alor. He is a member of the Blazing Sunhawks island expedition team.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255755,
@@ -15384,7 +15006,7 @@ NS.RegisterNamedMob(137274, {
 -- === END: 137274 ===
 
 -- === ENTRY: 132743 ===
--- generated: a6e983d0ffad
+-- generated: 48770ea86f0b
 NS.RegisterNamedMob(132743, {
     name = "Flamescale Wavebreaker",
     subtitle = "Hydra",
@@ -15398,7 +15020,6 @@ NS.RegisterNamedMob(132743, {
         { "Status", "Killable" },
     },
     summary = [=[Flamescale Wavebreaker is a hydra who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266151,
@@ -15422,7 +15043,7 @@ NS.RegisterNamedMob(132743, {
 -- === END: 132743 ===
 
 -- === ENTRY: 140643 ===
--- generated: 271b2b7e9cbb
+-- generated: b84ba353113b
 NS.RegisterNamedMob(140643, {
     name = "Ferocious Craghorn",
     subtitle = "Yeti · Craghorn",
@@ -15437,7 +15058,6 @@ NS.RegisterNamedMob(140643, {
         { "Status", "Killable" },
     },
     summary = [=[Ferocious Craghorns are yetis located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -15460,7 +15080,7 @@ NS.RegisterNamedMob(140643, {
 -- === END: 140643 ===
 
 -- === ENTRY: 146894 ===
--- generated: aca820630927
+-- generated: 2967400947ff
 NS.RegisterNamedMob(146894, {
     name = "Fleshrot Cabalist",
     subtitle = "Vargul · Fleshrot",
@@ -15475,7 +15095,6 @@ NS.RegisterNamedMob(146894, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshrot Cabalists are vargul located in expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272016,
@@ -15489,7 +15108,7 @@ NS.RegisterNamedMob(146894, {
 -- === END: 146894 ===
 
 -- === ENTRY: 140671 ===
--- generated: 31bbfb0cfb59
+-- generated: 6fe5e96a5c9e
 NS.RegisterNamedMob(140671, {
     name = "Feralclaw the Rager",
     subtitle = "Wendigo",
@@ -15503,7 +15122,6 @@ NS.RegisterNamedMob(140671, {
         { "Status", "Killable" },
     },
     summary = [=[Feralclaw the Rager is a wendigo located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275651,
@@ -15527,7 +15145,7 @@ NS.RegisterNamedMob(140671, {
 -- === END: 140671 ===
 
 -- === ENTRY: 132893 ===
--- generated: 9fe82c12c64e
+-- generated: c955f5784b0d
 NS.RegisterNamedMob(132893, {
     name = "Fire Spirit (Island Expeditions)",
     subtitle = "Pandaren spirit",
@@ -15542,7 +15160,6 @@ NS.RegisterNamedMob(132893, {
         { "Status", "Killable" },
     },
     summary = [=[Fire Spirits are pandaren spirits who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275789,
@@ -15563,7 +15180,7 @@ NS.RegisterNamedMob(132893, {
 -- === END: 132893 ===
 
 -- === ENTRY: 145304 ===
--- generated: 2cebf07faf5d
+-- generated: 3941d4559da5
 NS.RegisterNamedMob(145304, {
     name = "Feral Strangler",
     subtitle = "Worgen",
@@ -15579,7 +15196,6 @@ NS.RegisterNamedMob(145304, {
     summary = [=[
         Feral Stranglers are worgen located on the Havenswood, Dread Chain, Rotting Mire, and Jorundall isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256484,
@@ -15593,7 +15209,7 @@ NS.RegisterNamedMob(145304, {
 -- === END: 145304 ===
 
 -- === ENTRY: 140545 ===
--- generated: d98a9d81c2d1
+-- generated: 1fd241780fb4
 NS.RegisterNamedMob(140545, {
     name = "Broodqueen Flareanae",
     subtitle = "Fire spider",
@@ -15607,7 +15223,6 @@ NS.RegisterNamedMob(140545, {
         { "Status", "Killable" },
     },
     summary = [=[Broodqueen Flareanae is a fire spider encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265724,
@@ -15626,7 +15241,7 @@ NS.RegisterNamedMob(140545, {
 -- === END: 140545 ===
 
 -- === ENTRY: 140987 ===
--- generated: 1d0db26d6294
+-- generated: ddd531ce9ab4
 NS.RegisterNamedMob(140987, {
     name = "Fleshmelter the Insatiable",
     subtitle = "Rockworm",
@@ -15640,7 +15255,6 @@ NS.RegisterNamedMob(140987, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshmelter the Insatiable is a rockworm located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236582,
@@ -15666,7 +15280,7 @@ NS.RegisterNamedMob(140987, {
 -- === END: 140987 ===
 
 -- === ENTRY: 146187 ===
--- generated: 4bfe8c9d3194
+-- generated: 90fb670ec031
 NS.RegisterNamedMob(146187, {
     name = "Firesting Dominator",
     subtitle = "Ravager wasp",
@@ -15683,7 +15297,6 @@ NS.RegisterNamedMob(146187, {
     summary = [=[
         Firesting Dominators are ravager wasps located in Island Expeditions. They come in two variants, the red ones are elites while the green one is a rare mob.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258222,
@@ -15714,7 +15327,7 @@ NS.RegisterNamedMob(146187, {
 -- === END: 146187 ===
 
 -- === ENTRY: 146911 ===
--- generated: 68b833313712
+-- generated: 665cbe91de24
 NS.RegisterNamedMob(146911, {
     name = "Fleshrot Blighthound",
     subtitle = "Skeletal hound · Fleshrot",
@@ -15729,7 +15342,6 @@ NS.RegisterNamedMob(146911, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshrot Blighthounds are skeletal hounds located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275560,
@@ -15748,7 +15360,7 @@ NS.RegisterNamedMob(146911, {
 -- === END: 146911 ===
 
 -- === ENTRY: 137264 ===
--- generated: 37b130bea430
+-- generated: 2ef63f66f69d
 NS.RegisterNamedMob(137264, {
     name = "Mahna Flamewhisper",
     subtitle = "Highmountain tauren · Warbraves",
@@ -15766,7 +15378,6 @@ NS.RegisterNamedMob(137264, {
     summary = [=[
         Mahna Flamewhisper is a Highmountain tauren located in the Port of Zandalar in Dazar'alor. She is a member of the Warbraves island expedition team.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267572,
@@ -15833,7 +15444,7 @@ NS.RegisterNamedMob(137264, {
 -- === END: 137264 ===
 
 -- === ENTRY: 136818 ===
--- generated: 79a4e13cb4d5
+-- generated: 93a4193410f3
 NS.RegisterNamedMob(136818, {
     name = "Overseer Flamelicker",
     subtitle = "Kobold · Mudwhisker",
@@ -15848,7 +15459,6 @@ NS.RegisterNamedMob(136818, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Flamelicker is a kobold located in Skittering Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270264,
@@ -15890,7 +15500,7 @@ NS.RegisterNamedMob(136818, {
 -- === END: 136818 ===
 
 -- === ENTRY: 135894 ===
--- generated: 0ecd87a568f5
+-- generated: 5f296d7f657d
 NS.RegisterNamedMob(135894, {
     name = "Fire Elemental (Island Expedition)",
     subtitle = "Fire elemental",
@@ -15904,7 +15514,6 @@ NS.RegisterNamedMob(135894, {
         { "Status", "Killable" },
     },
     summary = [=[Fire Elementals are fire elementals located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270246,
@@ -15918,7 +15527,7 @@ NS.RegisterNamedMob(135894, {
 -- === END: 135894 ===
 
 -- === ENTRY: 135715 ===
--- generated: 965648d7502a
+-- generated: 98d8c38b0f0c
 NS.RegisterNamedMob(135715, {
     name = "Ferocious Nightsaber",
     subtitle = "Nightsaber",
@@ -15932,7 +15541,6 @@ NS.RegisterNamedMob(135715, {
         { "Status", "Killable" },
     },
     summary = [=[Ferocious Nightsabers are nightsabers found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -15961,7 +15569,7 @@ NS.RegisterNamedMob(135715, {
 -- === END: 135715 ===
 
 -- === ENTRY: 146185 ===
--- generated: d37502854f1f
+-- generated: cd421de48881
 NS.RegisterNamedMob(146185, {
     name = "Firesting Drone",
     subtitle = "Wasp",
@@ -15975,7 +15583,6 @@ NS.RegisterNamedMob(146185, {
         { "Status", "Killable" },
     },
     summary = [=[Firesting Drones are wasps found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258222,
@@ -15989,7 +15596,7 @@ NS.RegisterNamedMob(146185, {
 -- === END: 146185 ===
 
 -- === ENTRY: 146186 ===
--- generated: 1e46aa875fae
+-- generated: e272d7c2e4ec
 NS.RegisterNamedMob(146186, {
     name = "Firesting Warrior",
     subtitle = "Wasp",
@@ -16003,7 +15610,6 @@ NS.RegisterNamedMob(146186, {
         { "Status", "Killable" },
     },
     summary = [=[Firesting Warriors are wasps found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275793,
@@ -16060,7 +15666,7 @@ NS.RegisterNamedMob(146910, {
 -- === END: 146910 ===
 
 -- === ENTRY: 136854 ===
--- generated: 469159315c33
+-- generated: 506bdd54f62a
 NS.RegisterNamedMob(136854, {
     name = "Baruun Flinthoof",
     subtitle = "Yaungol · Gulan tribe",
@@ -16075,7 +15681,6 @@ NS.RegisterNamedMob(136854, {
         { "Status", "Killable" },
     },
     summary = [=[Baruun Flinthoof is a yaungol located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -16099,7 +15704,7 @@ NS.RegisterNamedMob(136854, {
 -- === END: 136854 ===
 
 -- === ENTRY: 146889 ===
--- generated: 910c20e93f8c
+-- generated: 12242690c5c0
 NS.RegisterNamedMob(146889, {
     name = "Fleshrot Deathwalker",
     subtitle = "Vargul · Fleshrot",
@@ -16114,7 +15719,6 @@ NS.RegisterNamedMob(146889, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshrot Deathwalkers are vargul located on expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277569,
@@ -16135,7 +15739,7 @@ NS.RegisterNamedMob(146889, {
 -- === END: 146889 ===
 
 -- === ENTRY: 139760 ===
--- generated: f471bfab809a
+-- generated: 656e46b5bc1e
 NS.RegisterNamedMob(139760, {
     name = "Head Navigator Franklin",
     subtitle = "Human · Southsea Freebooters",
@@ -16150,7 +15754,6 @@ NS.RegisterNamedMob(139760, {
         { "Status", "Killable" },
     },
     summary = [=[Head Navigator Franklin is a human located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -16187,7 +15790,7 @@ NS.RegisterNamedMob(139760, {
 -- === END: 139760 ===
 
 -- === ENTRY: 140854 ===
--- generated: 26f1e3b3adeb
+-- generated: e5976af1a8c4
 NS.RegisterNamedMob(140854, {
     name = "Flow (Island Expeditions)",
     subtitle = "Water spirit",
@@ -16201,7 +15804,6 @@ NS.RegisterNamedMob(140854, {
         { "Status", "Killable" },
     },
     summary = [=[Flow is a water spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275865,
@@ -16225,7 +15827,7 @@ NS.RegisterNamedMob(140854, {
 -- === END: 140854 ===
 
 -- === ENTRY: 149343 ===
--- generated: a6ee3a5ccca3
+-- generated: 7c6479837f72
 NS.RegisterNamedMob(149343, {
     name = "Frenzy Imbued Azerite",
     subtitle = "Named Creature",
@@ -16237,7 +15839,6 @@ NS.RegisterNamedMob(149343, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzy Imbued Azerite is an Azerite elemental oozeling located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -16261,7 +15862,7 @@ NS.RegisterNamedMob(149343, {
 -- === END: 149343 ===
 
 -- === ENTRY: 139386 ===
--- generated: 2c9b0c606f7c
+-- generated: dcb092c51e64
 NS.RegisterNamedMob(139386, {
     name = "Forked-Tongue",
     subtitle = "Saurok",
@@ -16275,7 +15876,6 @@ NS.RegisterNamedMob(139386, {
         { "Status", "Killable" },
     },
     summary = [=[Forked-Tongue is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277829,
@@ -16304,7 +15904,7 @@ NS.RegisterNamedMob(139386, {
 -- === END: 139386 ===
 
 -- === ENTRY: 140678 ===
--- generated: 37c3d20011fc
+-- generated: 9af635436916
 NS.RegisterNamedMob(140678, {
     name = "Frostbeard Howler",
     subtitle = "Wendigo · Frostbeard",
@@ -16319,7 +15919,6 @@ NS.RegisterNamedMob(140678, {
         { "Status", "Killable" },
     },
     summary = [=[Frostbeard Howlers are wendigo located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275659,
@@ -16338,7 +15937,7 @@ NS.RegisterNamedMob(140678, {
 -- === END: 140678 ===
 
 -- === ENTRY: 138559 ===
--- generated: cc094897bd53
+-- generated: f674efc2dc4a
 NS.RegisterNamedMob(138559, {
     name = "Forgotten One (island expedition)",
     subtitle = "N'raqi",
@@ -16352,7 +15951,6 @@ NS.RegisterNamedMob(138559, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Ones are n'raqi that can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -16375,7 +15973,7 @@ NS.RegisterNamedMob(138559, {
 -- === END: 138559 ===
 
 -- === ENTRY: 146893 ===
--- generated: 48de70889a68
+-- generated: 6d02defbe0f7
 NS.RegisterNamedMob(146893, {
     name = "Fleshrot Mystic",
     subtitle = "Vargul · Fleshrot",
@@ -16390,7 +15988,6 @@ NS.RegisterNamedMob(146893, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshrot Mystics are vargul located on expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272016,
@@ -16409,7 +16006,7 @@ NS.RegisterNamedMob(146893, {
 -- === END: 146893 ===
 
 -- === ENTRY: 145402 ===
--- generated: c82dd529fc9c
+-- generated: 37ce9c384deb
 NS.RegisterNamedMob(145402, {
     name = "Frenzied Wildheart",
     subtitle = "Worgen",
@@ -16423,7 +16020,6 @@ NS.RegisterNamedMob(145402, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Wildhearts are worgen who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278176,
@@ -16444,7 +16040,7 @@ NS.RegisterNamedMob(145402, {
 -- === END: 145402 ===
 
 -- === ENTRY: 146885 ===
--- generated: 47ced80a1cc4
+-- generated: 6192b159a879
 NS.RegisterNamedMob(146885, {
     name = "Foulshriek",
     subtitle = "Skeletal bird of prey",
@@ -16458,7 +16054,6 @@ NS.RegisterNamedMob(146885, {
         { "Status", "Killable" },
     },
     summary = [=[Foulshriek is a skeletal bird of prey who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 290241,
@@ -16479,7 +16074,7 @@ NS.RegisterNamedMob(146885, {
 -- === END: 146885 ===
 
 -- === ENTRY: 132448 ===
--- generated: 2e6ce74539a4
+-- generated: f10e7750c579
 NS.RegisterNamedMob(132448, {
     name = "Frostbeard the Candlekeeper",
     subtitle = "Kobold · Mudwhisker",
@@ -16494,7 +16089,6 @@ NS.RegisterNamedMob(132448, {
         { "Status", "Killable" },
     },
     summary = [=[Frostbeard the Candlekeeper is a kobold located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270613,
@@ -16524,7 +16118,7 @@ NS.RegisterNamedMob(132448, {
 -- === END: 132448 ===
 
 -- === ENTRY: 138647 ===
--- generated: de83dfe98741
+-- generated: efbeacce81ad
 NS.RegisterNamedMob(138647, {
     name = "Hjana Fogbringer",
     subtitle = "Kvaldir",
@@ -16538,7 +16132,6 @@ NS.RegisterNamedMob(138647, {
         { "Status", "Killable" },
     },
     summary = [=[Hjana Fogbringer is a kvaldir who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277062,
@@ -16584,7 +16177,7 @@ NS.RegisterNamedMob(138647, {
 -- === END: 138647 ===
 
 -- === ENTRY: 146890 ===
--- generated: 1008877556b9
+-- generated: 5b63ae38cd3e
 NS.RegisterNamedMob(146890, {
     name = "Fleshrot Runeweaver",
     subtitle = "Vargul · Fleshrot",
@@ -16599,7 +16192,6 @@ NS.RegisterNamedMob(146890, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshrot Runeweavers are vargul located on expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 287976,
@@ -16623,7 +16215,7 @@ NS.RegisterNamedMob(146890, {
 -- === END: 146890 ===
 
 -- === ENTRY: 140272 ===
--- generated: fdf63d7e2b77
+-- generated: f4b26c585c45
 NS.RegisterNamedMob(140272, {
     name = "Forest-Strider",
     subtitle = "Stag",
@@ -16637,7 +16229,6 @@ NS.RegisterNamedMob(140272, {
         { "Status", "Killable" },
     },
     summary = [=[Forest-Strider is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226083,
@@ -16656,7 +16247,7 @@ NS.RegisterNamedMob(140272, {
 -- === END: 140272 ===
 
 -- === ENTRY: 146895 ===
--- generated: a144b1e82674
+-- generated: 494b70b4a9d1
 NS.RegisterNamedMob(146895, {
     name = "Fleshrot Vandal",
     subtitle = "Vargul · Fleshrot",
@@ -16671,7 +16262,6 @@ NS.RegisterNamedMob(146895, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshrot Vandals are vargul located on expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277481,
@@ -16685,7 +16275,7 @@ NS.RegisterNamedMob(146895, {
 -- === END: 146895 ===
 
 -- === ENTRY: 146892 ===
--- generated: ec44a87268eb
+-- generated: f611b23a5a49
 NS.RegisterNamedMob(146892, {
     name = "Fleshrot Marauder",
     subtitle = "Vargul · Fleshrot",
@@ -16700,7 +16290,6 @@ NS.RegisterNamedMob(146892, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshrot Marauders are vargul located on expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277479,
@@ -16734,7 +16323,7 @@ NS.RegisterNamedMob(140850, {
 -- === END: 140850 ===
 
 -- === ENTRY: 139013 ===
--- generated: cfa59f2e2dd6
+-- generated: e76a4e63cee7
 NS.RegisterNamedMob(139013, {
     name = "Frenzied Moonkin",
     subtitle = "Wildkin",
@@ -16748,7 +16337,6 @@ NS.RegisterNamedMob(139013, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Moonkin are wildkin found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -16774,7 +16362,7 @@ NS.RegisterNamedMob(139013, {
 -- === END: 139013 ===
 
 -- === ENTRY: 140763 ===
--- generated: 9f307382080c
+-- generated: 144ce9cd6d4f
 NS.RegisterNamedMob(140763, {
     name = "Frosthill Giant",
     subtitle = "Storm giant",
@@ -16788,7 +16376,6 @@ NS.RegisterNamedMob(140763, {
         { "Status", "Killable" },
     },
     summary = [=[Frosthill Giant is a storm giant located in the Dread Chain in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270705,
@@ -16807,7 +16394,7 @@ NS.RegisterNamedMob(140763, {
 -- === END: 140763 ===
 
 -- === ENTRY: 135830 ===
--- generated: 18ca736c5476
+-- generated: 473fb601a337
 NS.RegisterNamedMob(135830, {
     name = "Galefury",
     subtitle = "Bound air elemental",
@@ -16821,7 +16408,6 @@ NS.RegisterNamedMob(135830, {
         { "Status", "Killable" },
     },
     summary = [=[Galefury is a bound air elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269901,
@@ -16845,7 +16431,7 @@ NS.RegisterNamedMob(135830, {
 -- === END: 135830 ===
 
 -- === ENTRY: 146882 ===
--- generated: cb00c47286ef
+-- generated: ec89e9a771da
 NS.RegisterNamedMob(146882, {
     name = "Gargantuan Blighthound",
     subtitle = "Skeletal hound · Fleshrot",
@@ -16860,7 +16446,6 @@ NS.RegisterNamedMob(146882, {
         { "Status", "Killable" },
     },
     summary = [=[Gargantuan Blighthound is a skeletal hound encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275560,
@@ -16884,7 +16469,7 @@ NS.RegisterNamedMob(146882, {
 -- === END: 146882 ===
 
 -- === ENTRY: 149344 ===
--- generated: e65b1244ca50
+-- generated: cfd68274d528
 NS.RegisterNamedMob(149344, {
     name = "Fury Imbued Azerite",
     subtitle = "Named Creature",
@@ -16896,7 +16481,6 @@ NS.RegisterNamedMob(149344, {
         { "Status", "Killable" },
     },
     summary = [=[Fury Imbued Azerite is an Azerite elemental oozeling located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -16920,7 +16504,7 @@ NS.RegisterNamedMob(149344, {
 -- === END: 149344 ===
 
 -- === ENTRY: 140774 ===
--- generated: 77a31a59390b
+-- generated: 63d90b3ace7a
 NS.RegisterNamedMob(140774, {
     name = "Frozen Stonelord",
     subtitle = "Stone giant",
@@ -16934,7 +16518,6 @@ NS.RegisterNamedMob(140774, {
         { "Status", "Killable" },
     },
     summary = [=[Frozen Stonelord is a stone giant located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -16955,7 +16538,7 @@ NS.RegisterNamedMob(140774, {
 -- === END: 140774 ===
 
 -- === ENTRY: 135842 ===
--- generated: 9013e579d2b9
+-- generated: cebae1731dc2
 NS.RegisterNamedMob(135842, {
     name = "Lord Fruzaan",
     subtitle = "Djinn",
@@ -16971,7 +16554,6 @@ NS.RegisterNamedMob(135842, {
     summary = [=[
         Lord Fruzaan is a djinn located in Island Expeditions. His platform is accessible through a Gusting Portal, and he guards Wind Lord's Caches there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270194,
@@ -16995,7 +16577,7 @@ NS.RegisterNamedMob(135842, {
 -- === END: 135842 ===
 
 -- === ENTRY: 140680 ===
--- generated: 591cd94b6d5f
+-- generated: ccc7c61a923e
 NS.RegisterNamedMob(140680, {
     name = "Frozenhorn Rampager",
     subtitle = "Wendigo",
@@ -17009,7 +16591,6 @@ NS.RegisterNamedMob(140680, {
         { "Status", "Killable" },
     },
     summary = [=[Frozenhorn Rampager is a wendigo located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275651,
@@ -17040,7 +16621,7 @@ NS.RegisterNamedMob(140680, {
 -- === END: 140680 ===
 
 -- === ENTRY: 137059 ===
--- generated: b87bd0255115
+-- generated: 5861ebce60a2
 NS.RegisterNamedMob(137059, {
     name = "Headshrinker Gaha",
     subtitle = "Troll",
@@ -17054,7 +16635,6 @@ NS.RegisterNamedMob(137059, {
         { "Status", "Killable" },
     },
     summary = [=[Headshrinker Gaha is a troll located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274755,
@@ -17080,7 +16660,7 @@ NS.RegisterNamedMob(137059, {
 -- === END: 137059 ===
 
 -- === ENTRY: 139669 ===
--- generated: 2418eadbbdf2
+-- generated: 60dd15858bfe
 NS.RegisterNamedMob(139669, {
     name = "Shaman Garmr",
     subtitle = "Gorloc · Dampscale tribe",
@@ -17095,7 +16675,6 @@ NS.RegisterNamedMob(139669, {
         { "Status", "Killable" },
     },
     summary = [=[Shaman Garmr is a gorloc located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277106,
@@ -17114,7 +16693,7 @@ NS.RegisterNamedMob(139669, {
 -- === END: 139669 ===
 
 -- === ENTRY: 138978 ===
--- generated: 1be57337d5dd
+-- generated: 5b6422ae9be0
 NS.RegisterNamedMob(138978, {
     name = "Gargantuan Muckfin",
     subtitle = "Murloc · Muckfin",
@@ -17129,7 +16708,6 @@ NS.RegisterNamedMob(138978, {
         { "Status", "Killable" },
     },
     summary = [=[Gargantuan Muckfins are murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -17148,7 +16726,7 @@ NS.RegisterNamedMob(138978, {
 -- === END: 138978 ===
 
 -- === ENTRY: 140679 ===
--- generated: 04dd53d5356f
+-- generated: 7dd87db7370c
 NS.RegisterNamedMob(140679, {
     name = "Frostbeard Wendigo",
     subtitle = "Wendigo · Frostbeard",
@@ -17163,7 +16741,6 @@ NS.RegisterNamedMob(140679, {
         { "Status", "Killable" },
     },
     summary = [=[Frostbeard Wendigo are wendigo located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275651,
@@ -17182,7 +16759,7 @@ NS.RegisterNamedMob(140679, {
 -- === END: 140679 ===
 
 -- === ENTRY: 131410 ===
--- generated: 88df6247198f
+-- generated: bfb76e711358
 NS.RegisterNamedMob(131410, {
     name = "Gargantuan Venomscale",
     subtitle = "Hydra",
@@ -17196,7 +16773,6 @@ NS.RegisterNamedMob(131410, {
         { "Status", "Killable" },
     },
     summary = [=[Gargantuan Venomscale is a hydra located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266129,
@@ -17220,7 +16796,7 @@ NS.RegisterNamedMob(131410, {
 -- === END: 131410 ===
 
 -- === ENTRY: 139346 ===
--- generated: 6534a794ecac
+-- generated: 1a7b1dd2c1e5
 NS.RegisterNamedMob(139346, {
     name = "Soul-Speaker Galani",
     subtitle = "Ice troll · Icetusk tribe",
@@ -17235,7 +16811,6 @@ NS.RegisterNamedMob(139346, {
         { "Status", "Killable" },
     },
     summary = [=[Soul-Speaker Galani is an ice troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274815,
@@ -17279,7 +16854,7 @@ NS.RegisterNamedMob(139346, {
 -- === END: 139346 ===
 
 -- === ENTRY: 132746 ===
--- generated: 578761256e00
+-- generated: ce378a50934e
 NS.RegisterNamedMob(132746, {
     name = "Frostscale Broodmother",
     subtitle = "Hydra",
@@ -17293,7 +16868,6 @@ NS.RegisterNamedMob(132746, {
         { "Status", "Killable" },
     },
     summary = [=[Frostscale Broodmother is a hydra located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266155,
@@ -17317,7 +16891,7 @@ NS.RegisterNamedMob(132746, {
 -- === END: 132746 ===
 
 -- === ENTRY: 140983 ===
--- generated: 34c92d268c98
+-- generated: ad9a2036ab03
 NS.RegisterNamedMob(140983, {
     name = "Frostbore Burster",
     subtitle = "Jormungar",
@@ -17331,7 +16905,6 @@ NS.RegisterNamedMob(140983, {
         { "Status", "Killable" },
     },
     summary = [=[Frostbore Bursters are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275973,
@@ -17350,7 +16923,7 @@ NS.RegisterNamedMob(140983, {
 -- === END: 140983 ===
 
 -- === ENTRY: 140984 ===
--- generated: 3c41674b83a7
+-- generated: cdbbb433d369
 NS.RegisterNamedMob(140984, {
     name = "Frostbore Worm",
     subtitle = "Jormungar",
@@ -17364,7 +16937,6 @@ NS.RegisterNamedMob(140984, {
         { "Status", "Killable" },
     },
     summary = [=[Frostbore Worms are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275940,
@@ -17378,7 +16950,7 @@ NS.RegisterNamedMob(140984, {
 -- === END: 140984 ===
 
 -- === ENTRY: 124583 ===
--- generated: 297812cd0c06
+-- generated: 3fa7bca5ede2
 NS.RegisterNamedMob(124583, {
     name = "Garnetback Worm",
     subtitle = "Jormungar",
@@ -17392,7 +16964,6 @@ NS.RegisterNamedMob(124583, {
         { "Status", "Killable" },
     },
     summary = [=[Garnetback Worms are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275940,
@@ -17406,7 +16977,7 @@ NS.RegisterNamedMob(124583, {
 -- === END: 124583 ===
 
 -- === ENTRY: 132744 ===
--- generated: 87d1013ec5f7
+-- generated: 3ebb147653b3
 NS.RegisterNamedMob(132744, {
     name = "Frostscale Hydra",
     subtitle = "Hydra",
@@ -17420,7 +16991,6 @@ NS.RegisterNamedMob(132744, {
         { "Status", "Killable" },
     },
     summary = [=[Frostscale Hydras are hydras found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254928,
@@ -17434,7 +17004,7 @@ NS.RegisterNamedMob(132744, {
 -- === END: 132744 ===
 
 -- === ENTRY: 132745 ===
--- generated: 1d064b2e7ad9
+-- generated: 0234b89fef52
 NS.RegisterNamedMob(132745, {
     name = "Frostscale Wanderer",
     subtitle = "Hydra",
@@ -17448,7 +17018,6 @@ NS.RegisterNamedMob(132745, {
         { "Status", "Killable" },
     },
     summary = [=[Frostscale Wanderers are hydras found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266155,
@@ -17462,7 +17031,7 @@ NS.RegisterNamedMob(132745, {
 -- === END: 132745 ===
 
 -- === ENTRY: 140968 ===
--- generated: 29bbf0060f47
+-- generated: 3b1bfc418d6c
 NS.RegisterNamedMob(140968, {
     name = "Garnetback Striker",
     subtitle = "Jormungar",
@@ -17476,7 +17045,6 @@ NS.RegisterNamedMob(140968, {
         { "Status", "Killable" },
     },
     summary = [=[Garnetback Strikers are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275993,
@@ -17495,7 +17063,7 @@ NS.RegisterNamedMob(140968, {
 -- === END: 140968 ===
 
 -- === ENTRY: 140777 ===
--- generated: 4ee028d2a9f5
+-- generated: 7f7928b45c5c
 NS.RegisterNamedMob(140777, {
     name = "Gemshard Colossus",
     subtitle = "Colossus",
@@ -17509,7 +17077,6 @@ NS.RegisterNamedMob(140777, {
         { "Status", "Killable" },
     },
     summary = [=[Gemshard Colossus is a colossus located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -17533,7 +17100,7 @@ NS.RegisterNamedMob(140777, {
 -- === END: 140777 ===
 
 -- === ENTRY: 146880 ===
--- generated: 2ba46ce0944e
+-- generated: 6f2f6a32e187
 NS.RegisterNamedMob(146880, {
     name = "Gholvran the Cryptic",
     subtitle = "Skeleton",
@@ -17547,7 +17114,6 @@ NS.RegisterNamedMob(146880, {
         { "Status", "Killable" },
     },
     summary = [=[Gholvran the Cryptic is a skeleton located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277643,
@@ -17580,7 +17146,7 @@ NS.RegisterNamedMob(146880, {
 -- === END: 146880 ===
 
 -- === ENTRY: 146887 ===
--- generated: af8c7c444137
+-- generated: ff790afe860f
 NS.RegisterNamedMob(146887, {
     name = "Ghern the Rancid",
     subtitle = "Vargul · Fleshrot",
@@ -17595,7 +17161,6 @@ NS.RegisterNamedMob(146887, {
         { "Status", "Killable" },
     },
     summary = [=[Ghern the Rancid is a vargul who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277569,
@@ -17630,7 +17195,7 @@ NS.RegisterNamedMob(146887, {
 -- === END: 146887 ===
 
 -- === ENTRY: 139412 ===
--- generated: 257f3db1501c
+-- generated: 6c290edb01fc
 NS.RegisterNamedMob(139412, {
     name = "Gashasz",
     subtitle = "Saurok · Mirelurk",
@@ -17645,7 +17210,6 @@ NS.RegisterNamedMob(139412, {
         { "Status", "Killable" },
     },
     summary = [=[Gashasz is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277974,
@@ -17685,7 +17249,7 @@ NS.RegisterNamedMob(139412, {
 -- === END: 139412 ===
 
 -- === ENTRY: 139672 ===
--- generated: 8fb88183c322
+-- generated: e45e24da6135
 NS.RegisterNamedMob(139672, {
     name = "Gibberfin",
     subtitle = "Gorloc · Dampscale tribe",
@@ -17700,7 +17264,6 @@ NS.RegisterNamedMob(139672, {
         { "Status", "Killable" },
     },
     summary = [=[Gibberfin is a gorloc located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -17721,7 +17284,7 @@ NS.RegisterNamedMob(139672, {
 -- === END: 139672 ===
 
 -- === ENTRY: 140385 ===
--- generated: da9e8e8f1e98
+-- generated: f411e763bd86
 NS.RegisterNamedMob(140385, {
     name = "Gemshell Broodkeeper",
     subtitle = "Beetle",
@@ -17735,7 +17298,6 @@ NS.RegisterNamedMob(140385, {
         { "Status", "Killable" },
     },
     summary = [=[Gemshell Broodkeeper is a beetle located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -17765,7 +17327,7 @@ NS.RegisterNamedMob(140385, {
 -- === END: 140385 ===
 
 -- === ENTRY: 139421 ===
--- generated: 57012f38eedc
+-- generated: 4554af374ca4
 NS.RegisterNamedMob(139421, {
     name = "Gekkaz Moss-Scaled",
     subtitle = "Saurok",
@@ -17779,7 +17341,6 @@ NS.RegisterNamedMob(139421, {
         { "Status", "Killable" },
     },
     summary = [=[Gekkaz Moss-Scaled is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277996,
@@ -17807,7 +17368,7 @@ NS.RegisterNamedMob(139421, {
 -- === END: 139421 ===
 
 -- === ENTRY: 140082 ===
--- generated: 7acf28ecde03
+-- generated: 445d8dadb3bb
 NS.RegisterNamedMob(140082, {
     name = "Gibb",
     subtitle = "Gorilla",
@@ -17821,7 +17382,6 @@ NS.RegisterNamedMob(140082, {
         { "Status", "Killable" },
     },
     summary = [=[Gibb is a gorilla located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275370,
@@ -17845,7 +17405,7 @@ NS.RegisterNamedMob(140082, {
 -- === END: 140082 ===
 
 -- === ENTRY: 147928 ===
--- generated: cdc6d6bea3fb
+-- generated: fe244381e9f8
 NS.RegisterNamedMob(147928, {
     name = "Geoscatter",
     subtitle = "Named Creature",
@@ -17857,7 +17417,6 @@ NS.RegisterNamedMob(147928, {
         { "Status", "Killable" },
     },
     summary = [=[Geoscatter is an Azerite elemental geode located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -17881,7 +17440,7 @@ NS.RegisterNamedMob(147928, {
 -- === END: 147928 ===
 
 -- === ENTRY: 147955 ===
--- generated: 0565648fe66e
+-- generated: 481df2976081
 NS.RegisterNamedMob(147955, {
     name = "Georb",
     subtitle = "Geode",
@@ -17895,7 +17454,6 @@ NS.RegisterNamedMob(147955, {
         { "Status", "Killable" },
     },
     summary = [=[Georb is an Azerite elemental geode located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -17919,7 +17477,7 @@ NS.RegisterNamedMob(147955, {
 -- === END: 147955 ===
 
 -- === ENTRY: 147958 ===
--- generated: 998074cbc5d6
+-- generated: 6e796dffa234
 NS.RegisterNamedMob(147958, {
     name = "Geoactive Refraction",
     subtitle = "Geode",
@@ -17933,7 +17491,6 @@ NS.RegisterNamedMob(147958, {
         { "Status", "Killable" },
     },
     summary = [=[Geoactive Refraction is an Azerite elemental geode located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -17962,7 +17519,7 @@ NS.RegisterNamedMob(147958, {
 -- === END: 147958 ===
 
 -- === ENTRY: 140299 ===
--- generated: c90cc302af76
+-- generated: 66f528b3c6d3
 NS.RegisterNamedMob(140299, {
     name = "Ghostfang",
     subtitle = "Wolf",
@@ -17976,7 +17533,6 @@ NS.RegisterNamedMob(140299, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostfang is a wolf located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275037,
@@ -17995,7 +17551,7 @@ NS.RegisterNamedMob(140299, {
 -- === END: 140299 ===
 
 -- === ENTRY: 135933 ===
--- generated: 77ad4d307b4f
+-- generated: 49db942970f6
 NS.RegisterNamedMob(135933, {
     name = "Lord Gazzran",
     subtitle = "Flamewaker",
@@ -18009,7 +17565,6 @@ NS.RegisterNamedMob(135933, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Gazzran is a flamewaker located in the Blazing Cavern accessed during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270368,
@@ -18047,7 +17602,7 @@ NS.RegisterNamedMob(135933, {
 -- === END: 135933 ===
 
 -- === ENTRY: 147924 ===
--- generated: 06a8c2802ec3
+-- generated: 595cc3587ded
 NS.RegisterNamedMob(147924, {
     name = "Geoshard",
     subtitle = "Geode",
@@ -18061,7 +17616,6 @@ NS.RegisterNamedMob(147924, {
         { "Status", "Killable" },
     },
     summary = [=[Geoshard is an Azerite elemental geode located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -18080,7 +17634,7 @@ NS.RegisterNamedMob(147924, {
 -- === END: 147924 ===
 
 -- === ENTRY: 146835 ===
--- generated: 04db8773352c
+-- generated: be393841334b
 NS.RegisterNamedMob(146835, {
     name = "Ghoul (Island Expeditions)",
     subtitle = "Ghoul",
@@ -18094,7 +17648,6 @@ NS.RegisterNamedMob(146835, {
         { "Status", "Killable" },
     },
     summary = [=[Ghouls are ghouls located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -18108,7 +17661,7 @@ NS.RegisterNamedMob(146835, {
 -- === END: 146835 ===
 
 -- === ENTRY: 139820 ===
--- generated: 030c0f9eec3f
+-- generated: bf737d6039bb
 NS.RegisterNamedMob(139820, {
     name = "Vice President Fitzi Getzem",
     subtitle = "Shredder · Venture Company",
@@ -18126,7 +17679,6 @@ NS.RegisterNamedMob(139820, {
     summary = [=[
         Vice President Fitzi Getzem is a Venture Company goblin piloting a shredder that appears on a number of Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -18159,7 +17711,7 @@ NS.RegisterNamedMob(139820, {
 -- === END: 139820 ===
 
 -- === ENTRY: 147933 ===
--- generated: 258fb98c0179
+-- generated: 917011d76ef4
 NS.RegisterNamedMob(147933, {
     name = "Geoactive Azershard",
     subtitle = "Geode",
@@ -18173,7 +17725,6 @@ NS.RegisterNamedMob(147933, {
         { "Status", "Killable" },
     },
     summary = [=[Geoactive Azershards are Azerite geodes found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -18194,7 +17745,7 @@ NS.RegisterNamedMob(147933, {
 -- === END: 147933 ===
 
 -- === ENTRY: 138579 ===
--- generated: 61eb8d283245
+-- generated: fc0086dfa16e
 NS.RegisterNamedMob(138579, {
     name = "Giant Claw Tentacle (Island Expedition)",
     subtitle = "Tentacle",
@@ -18208,7 +17759,6 @@ NS.RegisterNamedMob(138579, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Claw Tentacles are tentacles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -18222,7 +17772,7 @@ NS.RegisterNamedMob(138579, {
 -- === END: 138579 ===
 
 -- === ENTRY: 140691 ===
--- generated: 3fb382cd20e2
+-- generated: 0028a64e504f
 NS.RegisterNamedMob(140691, {
     name = "Giant Dreadfang",
     subtitle = "Snake",
@@ -18236,7 +17786,6 @@ NS.RegisterNamedMob(140691, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Dreadfangs are snakes found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275752,
@@ -18264,7 +17813,7 @@ NS.RegisterNamedMob(140691, {
 -- === END: 140691 ===
 
 -- === ENTRY: 146139 ===
--- generated: ff8f81e1957d
+-- generated: 4ebf4d7e5a32
 NS.RegisterNamedMob(146139, {
     name = "Goldspine",
     subtitle = "Porcupine",
@@ -18278,7 +17827,6 @@ NS.RegisterNamedMob(146139, {
         { "Status", "Killable" },
     },
     summary = [=[Goldspine is a porcupine located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286953,
@@ -18299,7 +17847,7 @@ NS.RegisterNamedMob(146139, {
 -- === END: 146139 ===
 
 -- === ENTRY: 139594 ===
--- generated: 31047638e360
+-- generated: d5259992846d
 NS.RegisterNamedMob(139594, {
     name = "Brusier Gor",
     subtitle = "Ogre · Bloodfist",
@@ -18315,7 +17863,6 @@ NS.RegisterNamedMob(139594, {
         { "Status", "Killable" },
     },
     summary = [=[Brusier Gor is an ogre who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276991,
@@ -18336,7 +17883,7 @@ NS.RegisterNamedMob(139594, {
 -- === END: 139594 ===
 
 -- === ENTRY: 139347 ===
--- generated: 5fd45dfb5caa
+-- generated: 3bc02e1c1f65
 NS.RegisterNamedMob(139347, {
     name = "Berserker Gola",
     subtitle = "Ice troll · Icetusk tribe",
@@ -18351,7 +17898,6 @@ NS.RegisterNamedMob(139347, {
         { "Status", "Killable" },
     },
     summary = [=[Berserker Gola is an ice troll located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274780,
@@ -18381,7 +17927,7 @@ NS.RegisterNamedMob(139347, {
 -- === END: 139347 ===
 
 -- === ENTRY: 140298 ===
--- generated: eeb98b66e1fc
+-- generated: a4c0f710039a
 NS.RegisterNamedMob(140298, {
     name = "Gol'kun the Vicious",
     subtitle = "Wolf",
@@ -18395,7 +17941,6 @@ NS.RegisterNamedMob(140298, {
         { "Status", "Killable" },
     },
     summary = [=[Gol'kun the Vicious is a wolf located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275034,
@@ -18421,7 +17966,7 @@ NS.RegisterNamedMob(140298, {
 -- === END: 140298 ===
 
 -- === ENTRY: 136813 ===
--- generated: 3073675132e6
+-- generated: d2338f7e7cb1
 NS.RegisterNamedMob(136813, {
     name = "Goldsniffer",
     subtitle = "Kobold · Mudwhisker",
@@ -18436,7 +17981,6 @@ NS.RegisterNamedMob(136813, {
         { "Status", "Killable" },
     },
     summary = [=[Goldsniffer is a kobold located in Skittering Hollow during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -18455,7 +17999,7 @@ NS.RegisterNamedMob(136813, {
 -- === END: 136813 ===
 
 -- === ENTRY: 140864 ===
--- generated: c64e52ff4ea8
+-- generated: 8ead4863a613
 NS.RegisterNamedMob(140864, {
     name = "Gigglefit",
     subtitle = "Air spirit",
@@ -18469,7 +18013,6 @@ NS.RegisterNamedMob(140864, {
         { "Status", "Killable" },
     },
     summary = [=[Gigglefit is an air spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275880,
@@ -18497,7 +18040,7 @@ NS.RegisterNamedMob(140864, {
 -- === END: 140864 ===
 
 -- === ENTRY: 139596 ===
--- generated: 81a090176f49
+-- generated: 00670ea7f767
 NS.RegisterNamedMob(139596, {
     name = "Gordo the Oracle",
     subtitle = "Ogre",
@@ -18511,7 +18054,6 @@ NS.RegisterNamedMob(139596, {
         { "Status", "Killable" },
     },
     summary = [=[Gordo the Oracle is an ogre located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270419,
@@ -18530,7 +18072,7 @@ NS.RegisterNamedMob(139596, {
 -- === END: 139596 ===
 
 -- === ENTRY: 140769 ===
--- generated: a19c414bbdf2
+-- generated: 0da255a6f63c
 NS.RegisterNamedMob(140769, {
     name = "Goldenvein",
     subtitle = "Mountain giant",
@@ -18544,7 +18086,6 @@ NS.RegisterNamedMob(140769, {
         { "Status", "Killable" },
     },
     summary = [=[Goldenvein is a mountain giant located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270457,
@@ -18563,7 +18104,7 @@ NS.RegisterNamedMob(140769, {
 -- === END: 140769 ===
 
 -- === ENTRY: 140676 ===
--- generated: 6caa18e542e4
+-- generated: 897c58173212
 NS.RegisterNamedMob(140676, {
     name = "Gigantic Stoneback",
     subtitle = "Wendigo · Rockmane",
@@ -18578,7 +18119,6 @@ NS.RegisterNamedMob(140676, {
         { "Status", "Killable" },
     },
     summary = [=[Gigantic Stoneback is a wendigo that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275680,
@@ -18609,7 +18149,7 @@ NS.RegisterNamedMob(140676, {
 -- === END: 140676 ===
 
 -- === ENTRY: 140682 ===
--- generated: 05876b2f60f5
+-- generated: 0e7839cd6b14
 NS.RegisterNamedMob(140682, {
     name = "Glacierfist",
     subtitle = "Wendigo · Frostbeard",
@@ -18624,7 +18164,6 @@ NS.RegisterNamedMob(140682, {
         { "Status", "Killable" },
     },
     summary = [=[Glacierfist is a wendigo located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275675,
@@ -18650,7 +18189,7 @@ NS.RegisterNamedMob(140682, {
 -- === END: 140682 ===
 
 -- === ENTRY: 144822 ===
--- generated: 9a5599d4909a
+-- generated: 7e9c308770af
 NS.RegisterNamedMob(144822, {
     name = "Golden Flametongue",
     subtitle = "Frog",
@@ -18664,7 +18203,6 @@ NS.RegisterNamedMob(144822, {
         { "Status", "Killable" },
     },
     summary = [=[Golden Flametongues are frogs located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17277,
@@ -18687,7 +18225,7 @@ NS.RegisterNamedMob(144822, {
 -- === END: 144822 ===
 
 -- === ENTRY: 134793 ===
--- generated: bd86974b56f0
+-- generated: 0d69bca163f8
 NS.RegisterNamedMob(134793, {
     name = "Glowspine",
     subtitle = "Deepsea crab",
@@ -18701,7 +18239,6 @@ NS.RegisterNamedMob(134793, {
         { "Status", "Killable" },
     },
     summary = [=[Glowspine is a deepsea crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -18720,7 +18257,7 @@ NS.RegisterNamedMob(134793, {
 -- === END: 134793 ===
 
 -- === ENTRY: 137316 ===
--- generated: 79cbdb40d47d
+-- generated: 73b425d9294c
 NS.RegisterNamedMob(137316, {
     name = "Gore (wind serpent)",
     subtitle = "Wind serpent · Briona's Buccaneers",
@@ -18738,7 +18275,6 @@ NS.RegisterNamedMob(137316, {
     summary = [=[
         Gore is a wind serpent pet of Briona the Bloodthirsty located at Boralus Harbor in Boralus. It also participates in the Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266989,
@@ -18752,7 +18288,7 @@ NS.RegisterNamedMob(137316, {
 -- === END: 137316 ===
 
 -- === ENTRY: 139813 ===
--- generated: e69a4592cc9b
+-- generated: bd47cbe33cc2
 NS.RegisterNamedMob(139813, {
     name = "Senior Producer Gixi",
     subtitle = "Goblin · Venture Company",
@@ -18767,7 +18303,6 @@ NS.RegisterNamedMob(139813, {
         { "Status", "Killable" },
     },
     summary = [=[Senior Producer Gixi is a goblin located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277115,
@@ -18805,7 +18340,7 @@ NS.RegisterNamedMob(139813, {
 -- === END: 139813 ===
 
 -- === ENTRY: 140089 ===
--- generated: 3646d5180c45
+-- generated: b49ce4ff4393
 NS.RegisterNamedMob(140089, {
     name = "Gloamhoof the Elder",
     subtitle = "Stag",
@@ -18819,7 +18354,6 @@ NS.RegisterNamedMob(140089, {
         { "Status", "Killable" },
     },
     summary = [=[Gloamhoof the Elder is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -18838,7 +18372,7 @@ NS.RegisterNamedMob(140089, {
 -- === END: 140089 ===
 
 -- === ENTRY: 132892 ===
--- generated: a5cab227cbd3
+-- generated: bea117418caf
 NS.RegisterNamedMob(132892, {
     name = "Giddyleaf",
     subtitle = "Sprite",
@@ -18852,7 +18386,6 @@ NS.RegisterNamedMob(132892, {
         { "Status", "Killable" },
     },
     summary = [=[Giddyleaf is a sprite located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244830,
@@ -18878,7 +18411,7 @@ NS.RegisterNamedMob(132892, {
 -- === END: 132892 ===
 
 -- === ENTRY: 140981 ===
--- generated: 184c57d20c9a
+-- generated: e1cf2bd913e3
 NS.RegisterNamedMob(140981, {
     name = "Gnashing Horror",
     subtitle = "Jormungar",
@@ -18892,7 +18425,6 @@ NS.RegisterNamedMob(140981, {
         { "Status", "Killable" },
     },
     summary = [=[Gnashing Horror is a jormungar located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275973,
@@ -18916,7 +18448,7 @@ NS.RegisterNamedMob(140981, {
 -- === END: 140981 ===
 
 -- === ENTRY: 137304 ===
--- generated: ae156d29a9c0
+-- generated: 85a529989962
 NS.RegisterNamedMob(137304, {
     name = "Golly",
     subtitle = "Parrot · Greenbelly's Raiders",
@@ -18934,7 +18466,6 @@ NS.RegisterNamedMob(137304, {
     summary = [=[
         Golly is Captain Greenbelly's parrot. It is located at the Port of Zandalar in Dazar'alor. It flies high above where Captain Greenbelly stands and is more easily seen from the level above in the Grand Bazaar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257222,
@@ -18988,7 +18519,7 @@ NS.RegisterNamedMob(140827, {
 -- === END: 140827 ===
 
 -- === ENTRY: 139592 ===
--- generated: de7b6fa49f50
+-- generated: c30ef66e045a
 NS.RegisterNamedMob(139592, {
     name = "Spellbinder Goro",
     subtitle = "Ogre",
@@ -19002,7 +18533,6 @@ NS.RegisterNamedMob(139592, {
         { "Status", "Killable" },
     },
     summary = [=[Spellbinder Goro is an ogre located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277010,
@@ -19016,7 +18546,7 @@ NS.RegisterNamedMob(139592, {
 -- === END: 139592 ===
 
 -- === ENTRY: 137305 ===
--- generated: 3524a4fb43a5
+-- generated: 299d22a2f528
 NS.RegisterNamedMob(137305, {
     name = "Captain Greenbelly",
     subtitle = "Orc · Greenbelly's Raiders",
@@ -19034,7 +18564,6 @@ NS.RegisterNamedMob(137305, {
     summary = [=[
         Captain Greenbelly is the orc leader of the Horde-affiliated pirate organization known as Greenbelly's Raiders, located at the Port of Zandalar in Dazar'alor. Her pet parrot Golly can be seen flying high above her in the port.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256711,
@@ -19102,7 +18631,7 @@ NS.RegisterNamedMob(137305, {
 -- === END: 137305 ===
 
 -- === ENTRY: 134946 ===
--- generated: 746591fc406b
+-- generated: e655e860f315
 NS.RegisterNamedMob(134946, {
     name = "Great Huntsman",
     subtitle = "Tarantula",
@@ -19116,7 +18645,6 @@ NS.RegisterNamedMob(134946, {
         { "Status", "Killable" },
     },
     summary = [=[Great Huntsman is a tarantula located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265724,
@@ -19135,7 +18663,7 @@ NS.RegisterNamedMob(134946, {
 -- === END: 134946 ===
 
 -- === ENTRY: 136050 ===
--- generated: 378e2c35399a
+-- generated: 9cb6ceff3951
 NS.RegisterNamedMob(136050, {
     name = "Gorestream",
     subtitle = "Unbound water elemental",
@@ -19149,7 +18677,6 @@ NS.RegisterNamedMob(136050, {
         { "Status", "Killable" },
     },
     summary = [=[Gorestream is an unbound water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -19172,7 +18699,7 @@ NS.RegisterNamedMob(136050, {
 -- === END: 136050 ===
 
 -- === ENTRY: 139588 ===
--- generated: 22769b82b6d4
+-- generated: 1621efeae1c7
 NS.RegisterNamedMob(139588, {
     name = "Gorkul the Unstoppable",
     subtitle = "Ogre · Bloodfist",
@@ -19187,7 +18714,6 @@ NS.RegisterNamedMob(139588, {
         { "Status", "Killable" },
     },
     summary = [=[Gorkul the Unstoppable is an ogre located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -19211,7 +18737,7 @@ NS.RegisterNamedMob(139588, {
 -- === END: 139588 ===
 
 -- === ENTRY: 135838 ===
--- generated: 36c3a8d3ae6d
+-- generated: 9a00f4f6df30
 NS.RegisterNamedMob(135838, {
     name = "Grimebreeze",
     subtitle = "Bound air elemental",
@@ -19225,7 +18751,6 @@ NS.RegisterNamedMob(135838, {
         { "Status", "Killable" },
     },
     summary = [=[Grimebreeze is a bound air elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270030,
@@ -19246,7 +18771,7 @@ NS.RegisterNamedMob(135838, {
 -- === END: 135838 ===
 
 -- === ENTRY: 138997 ===
--- generated: 94307b04a745
+-- generated: 8e5182f5567c
 NS.RegisterNamedMob(138997, {
     name = "Grawlash the Frenzied",
     subtitle = "Furbolg · Wildlands tribe",
@@ -19261,7 +18786,6 @@ NS.RegisterNamedMob(138997, {
         { "Status", "Killable" },
     },
     summary = [=[Grawlash the Frenzied is a furbolg located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -19280,7 +18804,7 @@ NS.RegisterNamedMob(138997, {
 -- === END: 138997 ===
 
 -- === ENTRY: 140662 ===
--- generated: e86697d08f2a
+-- generated: 61ff5071af90
 NS.RegisterNamedMob(140662, {
     name = "Elder Greatfur",
     subtitle = "Yeti",
@@ -19294,7 +18818,6 @@ NS.RegisterNamedMob(140662, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Greatfur is a yeti located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -19315,7 +18838,7 @@ NS.RegisterNamedMob(140662, {
 -- === END: 140662 ===
 
 -- === ENTRY: 140979 ===
--- generated: 68eed4cf06d3
+-- generated: adcf120e9e4b
 NS.RegisterNamedMob(140979, {
     name = "Greatfangs",
     subtitle = "Jormungar",
@@ -19329,7 +18852,6 @@ NS.RegisterNamedMob(140979, {
         { "Status", "Killable" },
     },
     summary = [=[Greatfangs is a jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275927,
@@ -19353,7 +18875,7 @@ NS.RegisterNamedMob(140979, {
 -- === END: 140979 ===
 
 -- === ENTRY: 136804 ===
--- generated: 624d4e1e0758
+-- generated: c32571732fbf
 NS.RegisterNamedMob(136804, {
     name = "Gravelspine",
     subtitle = "Trogg · Pebblestone",
@@ -19368,7 +18890,6 @@ NS.RegisterNamedMob(136804, {
         { "Status", "Killable" },
     },
     summary = [=[Gravelspine is a trogg located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -19408,7 +18929,7 @@ NS.RegisterNamedMob(136804, {
 -- === END: 136804 ===
 
 -- === ENTRY: 140694 ===
--- generated: 04880f306b6a
+-- generated: 1b4a1caaad2c
 NS.RegisterNamedMob(140694, {
     name = "Gorgejaw the Glutton",
     subtitle = "Snake",
@@ -19422,7 +18943,6 @@ NS.RegisterNamedMob(140694, {
         { "Status", "Killable" },
     },
     summary = [=[Gorgejaw the Glutton is a snake located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275742,
@@ -19446,7 +18966,7 @@ NS.RegisterNamedMob(140694, {
 -- === END: 140694 ===
 
 -- === ENTRY: 140435 ===
--- generated: 1891cb72b684
+-- generated: 659ff604847e
 NS.RegisterNamedMob(140435, {
     name = "Greyfur",
     subtitle = "Yak",
@@ -19460,7 +18980,6 @@ NS.RegisterNamedMob(140435, {
         { "Status", "Killable" },
     },
     summary = [=[Greyfur is a yak located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -19486,7 +19005,7 @@ NS.RegisterNamedMob(140435, {
 -- === END: 140435 ===
 
 -- === ENTRY: 136003 ===
--- generated: 2f943787f125
+-- generated: 7b45dbc2348d
 NS.RegisterNamedMob(136003, {
     name = "Gravellus",
     subtitle = "Mountain giant",
@@ -19500,7 +19019,6 @@ NS.RegisterNamedMob(136003, {
         { "Status", "Killable" },
     },
     summary = [=[Gravellus is a mountain giant located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270334,
@@ -19514,7 +19032,7 @@ NS.RegisterNamedMob(136003, {
 -- === END: 136003 ===
 
 -- === ENTRY: 130584 ===
--- generated: 7d3f2c0fc2ab
+-- generated: f3c40f61343d
 NS.RegisterNamedMob(130584, {
     name = "Gorespike",
     subtitle = "Basilisk",
@@ -19528,7 +19046,6 @@ NS.RegisterNamedMob(130584, {
         { "Status", "Killable" },
     },
     summary = [=[Gorespike is a basilisk located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258390,
@@ -19547,7 +19064,7 @@ NS.RegisterNamedMob(130584, {
 -- === END: 130584 ===
 
 -- === ENTRY: 139667 ===
--- generated: 831d7cf70ae3
+-- generated: 6699f8ec70ad
 NS.RegisterNamedMob(139667, {
     name = "Seer Grglok",
     subtitle = "Gorloc · Dampscale tribe",
@@ -19562,7 +19079,6 @@ NS.RegisterNamedMob(139667, {
         { "Status", "Killable" },
     },
     summary = [=[Seer Grglok is a gorloc located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250360,
@@ -19581,7 +19097,7 @@ NS.RegisterNamedMob(139667, {
 -- === END: 139667 ===
 
 -- === ENTRY: 136801 ===
--- generated: 13b4ce0617e5
+-- generated: c320bc3f7428
 NS.RegisterNamedMob(136801, {
     name = "Surveyor Grimesalt",
     subtitle = "Trogg · Pebblestone",
@@ -19596,7 +19112,6 @@ NS.RegisterNamedMob(136801, {
         { "Status", "Killable" },
     },
     summary = [=[Surveyor Grimesalt is a trogg located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -19617,7 +19132,7 @@ NS.RegisterNamedMob(136801, {
 -- === END: 136801 ===
 
 -- === ENTRY: 139668 ===
--- generated: ce7b70b8fb34
+-- generated: d1d900fea214
 NS.RegisterNamedMob(139668, {
     name = "Wavebinder Gorgl",
     subtitle = "Gorloc · Dampscale tribe",
@@ -19632,7 +19147,6 @@ NS.RegisterNamedMob(139668, {
         { "Status", "Killable" },
     },
     summary = [=[Wavebinder Gorgl is a gorloc located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233421,
@@ -19651,7 +19165,7 @@ NS.RegisterNamedMob(139668, {
 -- === END: 139668 ===
 
 -- === ENTRY: 122284 ===
--- generated: 9019f51c3252
+-- generated: 2aebdbd96672
 NS.RegisterNamedMob(122284, {
     name = "Greater Jungle Stalker",
     subtitle = "Tiger",
@@ -19665,7 +19179,6 @@ NS.RegisterNamedMob(122284, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Jungle Stalkers are tigers found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244835,
@@ -19684,7 +19197,7 @@ NS.RegisterNamedMob(122284, {
 -- === END: 122284 ===
 
 -- === ENTRY: 130335 ===
--- generated: 75737e52e2e4
+-- generated: 4f7c770b98e7
 NS.RegisterNamedMob(130335, {
     name = "Gritplate Crystaleye",
     subtitle = "Basilisk",
@@ -19698,7 +19211,6 @@ NS.RegisterNamedMob(130335, {
         { "Status", "Killable" },
     },
     summary = [=[Gritplate Crystaleyes are basilisks found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258371,
@@ -19712,7 +19224,7 @@ NS.RegisterNamedMob(130335, {
 -- === END: 130335 ===
 
 -- === ENTRY: 130333 ===
--- generated: 9f69897b345e
+-- generated: e5f2dbfc31b5
 NS.RegisterNamedMob(130333, {
     name = "Gritplate Basilisk",
     subtitle = "Basilisk",
@@ -19726,7 +19238,6 @@ NS.RegisterNamedMob(130333, {
         { "Status", "Killable" },
     },
     summary = [=[Gritplate Basilisks are basilisks found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254843,
@@ -19740,7 +19251,7 @@ NS.RegisterNamedMob(130333, {
 -- === END: 130333 ===
 
 -- === ENTRY: 123270 ===
--- generated: 847baca88043
+-- generated: b3cf013e057b
 NS.RegisterNamedMob(123270, {
     name = "Chef Gru",
     subtitle = "Hozen",
@@ -19754,7 +19265,6 @@ NS.RegisterNamedMob(123270, {
         { "Status", "Killable" },
     },
     summary = [=[Chef Gru is a hozen located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244819,
@@ -19785,7 +19295,7 @@ NS.RegisterNamedMob(123270, {
 -- === END: 123270 ===
 
 -- === ENTRY: 139431 ===
--- generated: 1659ef42fc97
+-- generated: 07231408fa54
 NS.RegisterNamedMob(139431, {
     name = "Guardian of Tombs",
     subtitle = "Quilen · Zian-Ti",
@@ -19800,7 +19310,6 @@ NS.RegisterNamedMob(139431, {
         { "Status", "Killable" },
     },
     summary = [=[The Guardian of Tombs is a quilen that can be encountered on Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -19821,7 +19330,7 @@ NS.RegisterNamedMob(139431, {
 -- === END: 139431 ===
 
 -- === ENTRY: 136823 ===
--- generated: b169b7c58864
+-- generated: 192c148ef4f7
 NS.RegisterNamedMob(136823, {
     name = "Gulan Brute",
     subtitle = "Yaungol · Gulan tribe",
@@ -19836,7 +19345,6 @@ NS.RegisterNamedMob(136823, {
         { "Status", "Killable" },
     },
     summary = [=[Gulan Brutes are yaungol located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272664,
@@ -19855,7 +19363,7 @@ NS.RegisterNamedMob(136823, {
 -- === END: 136823 ===
 
 -- === ENTRY: 134822 ===
--- generated: 897ae203ac75
+-- generated: db06020902b1
 NS.RegisterNamedMob(134822, {
     name = "Gritplate Matriarch",
     subtitle = "Basilisk",
@@ -19869,7 +19377,6 @@ NS.RegisterNamedMob(134822, {
         { "Status", "Killable" },
     },
     summary = [=[Gritplate Matriarch is a basilisk located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258371,
@@ -19888,7 +19395,7 @@ NS.RegisterNamedMob(134822, {
 -- === END: 134822 ===
 
 -- === ENTRY: 138985 ===
--- generated: 85168e1c5350
+-- generated: 4833cf657712
 NS.RegisterNamedMob(138985, {
     name = "Old Grmgl",
     subtitle = "Murloc · Muckfin",
@@ -19903,7 +19410,6 @@ NS.RegisterNamedMob(138985, {
         { "Status", "Killable" },
     },
     summary = [=[Old Grmgl is a murloc located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277077,
@@ -19938,7 +19444,7 @@ NS.RegisterNamedMob(138985, {
 -- === END: 138985 ===
 
 -- === ENTRY: 138991 ===
--- generated: ea6ea2593e7f
+-- generated: 373b0f2e7efd
 NS.RegisterNamedMob(138991, {
     name = "Grrl",
     subtitle = "Murloc",
@@ -19952,7 +19458,6 @@ NS.RegisterNamedMob(138991, {
         { "Status", "Killable" },
     },
     summary = [=[Grrl is a murloc located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186637,
@@ -19980,7 +19485,7 @@ NS.RegisterNamedMob(138991, {
 -- === END: 138991 ===
 
 -- === ENTRY: 136826 ===
--- generated: cf832f80eaab
+-- generated: a7456a96712a
 NS.RegisterNamedMob(136826, {
     name = "Gulan Firespeaker",
     subtitle = "Yaungol · Gulan tribe",
@@ -19995,7 +19500,6 @@ NS.RegisterNamedMob(136826, {
         { "Status", "Killable" },
     },
     summary = [=[Gulan Firespeakers are yaungol located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270246,
@@ -20014,7 +19518,7 @@ NS.RegisterNamedMob(136826, {
 -- === END: 136826 ===
 
 -- === ENTRY: 136824 ===
--- generated: 6b95ababc8b8
+-- generated: 3c6e9d645186
 NS.RegisterNamedMob(136824, {
     name = "Gulan Flamecaller",
     subtitle = "Yaungol · Gulan tribe",
@@ -20029,7 +19533,6 @@ NS.RegisterNamedMob(136824, {
         { "Status", "Killable" },
     },
     summary = [=[Gulan Flamecallers are yaungol located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270248,
@@ -20050,7 +19553,7 @@ NS.RegisterNamedMob(136824, {
 -- === END: 136824 ===
 
 -- === ENTRY: 136825 ===
--- generated: 36494272b724
+-- generated: 6ef7818b1592
 NS.RegisterNamedMob(136825, {
     name = "Gulan Oathguard",
     subtitle = "Yaungol · Gulan tribe",
@@ -20065,7 +19568,6 @@ NS.RegisterNamedMob(136825, {
         { "Status", "Killable" },
     },
     summary = [=[Gulan Oathguards are yaungol located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -20089,7 +19591,7 @@ NS.RegisterNamedMob(136825, {
 -- === END: 136825 ===
 
 -- === ENTRY: 136822 ===
--- generated: a167a91b6cca
+-- generated: b5fd9acc3201
 NS.RegisterNamedMob(136822, {
     name = "Gulan Spear Thrower",
     subtitle = "Yaungol · Gulan tribe",
@@ -20104,7 +19606,6 @@ NS.RegisterNamedMob(136822, {
         { "Status", "Killable" },
     },
     summary = [=[Gulan Spear Throwers are yaungol located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244811,
@@ -20118,7 +19619,7 @@ NS.RegisterNamedMob(136822, {
 -- === END: 136822 ===
 
 -- === ENTRY: 140061 ===
--- generated: c609a5e36f45
+-- generated: 0670ea8a76ab
 NS.RegisterNamedMob(140061, {
     name = "Grizzlefur Den-Mother",
     subtitle = "Bear",
@@ -20132,7 +19633,6 @@ NS.RegisterNamedMob(140061, {
         { "Status", "Killable" },
     },
     summary = [=[Grizzlefur Den-Mother is a bear located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275099,
@@ -20163,7 +19663,7 @@ NS.RegisterNamedMob(140061, {
 -- === END: 140061 ===
 
 -- === ENTRY: 136821 ===
--- generated: 8bcba2cbd983
+-- generated: 78eb631c55b4
 NS.RegisterNamedMob(136821, {
     name = "Gulan Sharphorn",
     subtitle = "Yaungol · Gulan tribe",
@@ -20178,7 +19678,6 @@ NS.RegisterNamedMob(136821, {
         { "Status", "Killable" },
     },
     summary = [=[Gulan Sharphorns are yaungol located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -20192,7 +19691,7 @@ NS.RegisterNamedMob(136821, {
 -- === END: 136821 ===
 
 -- === ENTRY: 124580 ===
--- generated: e54d989e04cf
+-- generated: f7a2a4a192f5
 NS.RegisterNamedMob(124580, {
     name = "Grotto Terrapin",
     subtitle = "Dragon turtle",
@@ -20206,7 +19705,6 @@ NS.RegisterNamedMob(124580, {
         { "Status", "Killable" },
     },
     summary = [=[Grotto Terrapin is a dragon turtle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250214,
@@ -20225,7 +19723,7 @@ NS.RegisterNamedMob(124580, {
 -- === END: 124580 ===
 
 -- === ENTRY: 136877 ===
--- generated: cfe49a1f2cab
+-- generated: c5518c41c2bc
 NS.RegisterNamedMob(136877, {
     name = "Baba Gufa",
     subtitle = "Pygmy · Oomgut",
@@ -20240,7 +19738,6 @@ NS.RegisterNamedMob(136877, {
         { "Status", "Killable" },
     },
     summary = [=[Baba Gufa is a pygmy who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270348,
@@ -20261,7 +19758,7 @@ NS.RegisterNamedMob(136877, {
 -- === END: 136877 ===
 
 -- === ENTRY: 140663 ===
--- generated: 52291a04ac22
+-- generated: 116517168a72
 NS.RegisterNamedMob(140663, {
     name = "Mountain Lord Grum",
     subtitle = "Yeti",
@@ -20275,7 +19772,6 @@ NS.RegisterNamedMob(140663, {
         { "Status", "Killable" },
     },
     summary = [=[Mountain Lord Grum is a yeti located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -20294,7 +19790,7 @@ NS.RegisterNamedMob(140663, {
 -- === END: 140663 ===
 
 -- === ENTRY: 132849 ===
--- generated: 6a8421785a45
+-- generated: e77f1467cbaa
 NS.RegisterNamedMob(132849, {
     name = "Grizzlefur Cub (Island Expedition)",
     subtitle = "Bear",
@@ -20308,7 +19804,6 @@ NS.RegisterNamedMob(132849, {
         { "Status", "Killable" },
     },
     summary = [=[Grizzlefur Cubs are bears located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275092,
@@ -20322,7 +19817,7 @@ NS.RegisterNamedMob(132849, {
 -- === END: 132849 ===
 
 -- === ENTRY: 140059 ===
--- generated: 766ede1f5275
+-- generated: a20701c4f57e
 NS.RegisterNamedMob(140059, {
     name = "Grizzlefur Mauler",
     subtitle = "Bear",
@@ -20336,7 +19831,6 @@ NS.RegisterNamedMob(140059, {
         { "Status", "Killable" },
     },
     summary = [=[Grizzlefur Maulers are bears found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275086,
@@ -20357,7 +19851,7 @@ NS.RegisterNamedMob(140059, {
 -- === END: 140059 ===
 
 -- === ENTRY: 140058 ===
--- generated: 117a9e669fa8
+-- generated: a7d68d13639f
 NS.RegisterNamedMob(140058, {
     name = "Grizzlefur Patriarch",
     subtitle = "Bear",
@@ -20371,7 +19865,6 @@ NS.RegisterNamedMob(140058, {
         { "Status", "Killable" },
     },
     summary = [=[Grizzlefur Patriarchs are bears found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -20397,7 +19890,7 @@ NS.RegisterNamedMob(140058, {
 -- === END: 140058 ===
 
 -- === ENTRY: 130334 ===
--- generated: a313363995ec
+-- generated: a41a76b237cf
 NS.RegisterNamedMob(130334, {
     name = "Gritplate Gazer",
     subtitle = "Basilisk",
@@ -20411,7 +19904,6 @@ NS.RegisterNamedMob(130334, {
         { "Status", "Killable" },
     },
     summary = [=[Gritplate Gazers are basilisks found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258390,
@@ -20425,7 +19917,7 @@ NS.RegisterNamedMob(130334, {
 -- === END: 130334 ===
 
 -- === ENTRY: 140060 ===
--- generated: 04c266d75593
+-- generated: 18663934fa48
 NS.RegisterNamedMob(140060, {
     name = "Grizzlefur Bear",
     subtitle = "Bear",
@@ -20439,7 +19931,6 @@ NS.RegisterNamedMob(140060, {
         { "Status", "Killable" },
     },
     summary = [=[Grizzlefur Bears are bears found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275092,
@@ -20458,7 +19949,7 @@ NS.RegisterNamedMob(140060, {
 -- === END: 140060 ===
 
 -- === ENTRY: 139355 ===
--- generated: f9adbeec2b72
+-- generated: 3032b455e6ea
 NS.RegisterNamedMob(139355, {
     name = "Guran the Frostblade",
     subtitle = "Ice troll · Icetusk tribe",
@@ -20473,7 +19964,6 @@ NS.RegisterNamedMob(139355, {
         { "Status", "Killable" },
     },
     summary = [=[Guran the Frostblade is an ice troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270613,
@@ -20508,7 +19998,7 @@ NS.RegisterNamedMob(139355, {
 -- === END: 139355 ===
 
 -- === ENTRY: 140768 ===
--- generated: b8ef5338f77a
+-- generated: 3d4f11309047
 NS.RegisterNamedMob(140768, {
     name = "Guuru the Mountain-Breaker",
     subtitle = "Ettin",
@@ -20522,7 +20012,6 @@ NS.RegisterNamedMob(140768, {
         { "Status", "Killable" },
     },
     summary = [=[Guuru the Mountain-Breaker is an ettin who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -20541,7 +20030,7 @@ NS.RegisterNamedMob(140768, {
 -- === END: 140768 ===
 
 -- === ENTRY: 139406 ===
--- generated: eab0a9897fb4
+-- generated: 085202b75cce
 NS.RegisterNamedMob(139406, {
     name = "Hassan the Bloody Scale",
     subtitle = "Saurok · Slitherblade clan",
@@ -20556,7 +20045,6 @@ NS.RegisterNamedMob(139406, {
         { "Status", "Killable" },
     },
     summary = [=[Hassan the Bloody Scale is a saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277917,
@@ -20603,7 +20091,7 @@ NS.RegisterNamedMob(139406, {
 -- === END: 139406 ===
 
 -- === ENTRY: 140693 ===
--- generated: 44e49312aa68
+-- generated: ab1588e8af23
 NS.RegisterNamedMob(140693, {
     name = "Hisskarath",
     subtitle = "Snake",
@@ -20618,7 +20106,6 @@ NS.RegisterNamedMob(140693, {
         { "Status", "Killable" },
     },
     summary = [=[Hisskarath is a snake that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275745,
@@ -20648,7 +20135,7 @@ NS.RegisterNamedMob(140693, {
 -- === END: 140693 ===
 
 -- === ENTRY: 136878 ===
--- generated: e6acaaa53ff6
+-- generated: d4b93988cc84
 NS.RegisterNamedMob(136878, {
     name = "Headbang",
     subtitle = "Pygmy · Oomgut",
@@ -20663,7 +20150,6 @@ NS.RegisterNamedMob(136878, {
         { "Status", "Killable" },
     },
     summary = [=[Headbang is a pygmy who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -20682,7 +20168,7 @@ NS.RegisterNamedMob(136878, {
 -- === END: 136878 ===
 
 -- === ENTRY: 137057 ===
--- generated: 7f12d05107b7
+-- generated: c10f368a7b0e
 NS.RegisterNamedMob(137057, {
     name = "Gurthani the Elder",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -20697,7 +20183,6 @@ NS.RegisterNamedMob(137057, {
         { "Status", "Killable" },
     },
     summary = [=[Gurthani the Elder is a jungle troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274778,
@@ -20737,7 +20222,7 @@ NS.RegisterNamedMob(137057, {
 -- === END: 137057 ===
 
 -- === ENTRY: 140681 ===
--- generated: 23c4763e2977
+-- generated: 78a63465a436
 NS.RegisterNamedMob(140681, {
     name = "Gurudu The Gorge",
     subtitle = "Wendigo",
@@ -20751,7 +20236,6 @@ NS.RegisterNamedMob(140681, {
         { "Status", "Killable" },
     },
     summary = [=[Gurudu The Gorge is a wendigo located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275651,
@@ -20782,7 +20266,7 @@ NS.RegisterNamedMob(140681, {
 -- === END: 140681 ===
 
 -- === ENTRY: 135999 ===
--- generated: 73355656e238
+-- generated: 69040f4f7054
 NS.RegisterNamedMob(135999, {
     name = "Heliodor",
     subtitle = "Unbound fire elemental",
@@ -20796,7 +20280,6 @@ NS.RegisterNamedMob(135999, {
         { "Status", "Killable" },
     },
     summary = [=[Heliodor is an unbound fire elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -20815,7 +20298,7 @@ NS.RegisterNamedMob(135999, {
 -- === END: 135999 ===
 
 -- === ENTRY: 146869 ===
--- generated: 2325a9c074de
+-- generated: 596fc89bca2f
 NS.RegisterNamedMob(146869, {
     name = "Gyrum the Virulent",
     subtitle = "Unbound water elemental",
@@ -20829,7 +20312,6 @@ NS.RegisterNamedMob(146869, {
         { "Status", "Killable" },
     },
     summary = [=[Gyrum the Virulent is an unbound water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274080,
@@ -20848,7 +20330,7 @@ NS.RegisterNamedMob(146869, {
 -- === END: 146869 ===
 
 -- === ENTRY: 137306 ===
--- generated: 731c297d9018
+-- generated: fe385ba426b4
 NS.RegisterNamedMob(137306, {
     name = "Heal Bot",
     subtitle = "Robot · Gazlowe's Greasemonkeys",
@@ -20863,7 +20345,6 @@ NS.RegisterNamedMob(137306, {
         { "Location", "Dazar'alor; Island Expeditions" },
     },
     summary = [=[Heal Bot is a robot located in Dazar'alor and on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261540,
@@ -20877,7 +20358,7 @@ NS.RegisterNamedMob(137306, {
 -- === END: 137306 ===
 
 -- === ENTRY: 134800 ===
--- generated: 08137e8febfe
+-- generated: cf5dcaf43776
 NS.RegisterNamedMob(134800, {
     name = "Hardened Snapjaw",
     subtitle = "Dragon turtle",
@@ -20891,7 +20372,6 @@ NS.RegisterNamedMob(134800, {
         { "Status", "Killable" },
     },
     summary = [=[Hardened Snapjaw is a dragon turtle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265445,
@@ -20910,7 +20390,7 @@ NS.RegisterNamedMob(134800, {
 -- === END: 134800 ===
 
 -- === ENTRY: 146813 ===
--- generated: d71065b75fee
+-- generated: 0b4f0d9dbda4
 NS.RegisterNamedMob(146813, {
     name = "Gunther the Gray",
     subtitle = "Worgen",
@@ -20924,7 +20404,6 @@ NS.RegisterNamedMob(146813, {
         { "Status", "Killable" },
     },
     summary = [=[Gunther the Gray is a worgen who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275086,
@@ -20956,7 +20435,7 @@ NS.RegisterNamedMob(146813, {
 -- === END: 146813 ===
 
 -- === ENTRY: 139538 ===
--- generated: 61eddf7878f4
+-- generated: 5e508f2813d7
 NS.RegisterNamedMob(139538, {
     name = "Wall-Breaker Ha'vik",
     subtitle = "Kunchong · Zara'thik",
@@ -20972,7 +20451,6 @@ NS.RegisterNamedMob(139538, {
         { "Status", "Killable" },
     },
     summary = [=[Wall-Breaker Ha'vik is a kunchong encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276946,
@@ -21004,7 +20482,7 @@ NS.RegisterNamedMob(139538, {
 -- === END: 139538 ===
 
 -- === ENTRY: 132901 ===
--- generated: 5f0b083d086f
+-- generated: ac7027db489d
 NS.RegisterNamedMob(132901, {
     name = "Gulan Yaungol",
     subtitle = "Yaungol · Gulan tribe",
@@ -21019,7 +20497,6 @@ NS.RegisterNamedMob(132901, {
         { "Status", "Killable" },
     },
     summary = [=[Gulan Yaungol are yaungol located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -21033,7 +20510,7 @@ NS.RegisterNamedMob(132901, {
 -- === END: 132901 ===
 
 -- === ENTRY: 138993 ===
--- generated: 8be30be484ad
+-- generated: 8ff5cb3f706c
 NS.RegisterNamedMob(138993, {
     name = "Gurlack",
     subtitle = "Furbolg · Wildlands tribe",
@@ -21048,7 +20525,6 @@ NS.RegisterNamedMob(138993, {
         { "Status", "Killable" },
     },
     summary = [=[Gurlack is a furbolg located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275012,
@@ -21082,7 +20558,7 @@ NS.RegisterNamedMob(138993, {
 -- === END: 138993 ===
 
 -- === ENTRY: 139875 ===
--- generated: d8eb4cbd8b33
+-- generated: aca1f1b152f3
 NS.RegisterNamedMob(139875, {
     name = "Hollow Widow",
     subtitle = "Threadling · Voru'kar",
@@ -21097,7 +20573,6 @@ NS.RegisterNamedMob(139875, {
         { "Status", "Killable" },
     },
     summary = [=[Hollow Widow is a threadling located in Skittering Hollow during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275752,
@@ -21123,7 +20598,7 @@ NS.RegisterNamedMob(139875, {
 -- === END: 139875 ===
 
 -- === ENTRY: 146884 ===
--- generated: 3ae003041ac4
+-- generated: c0efed380221
 NS.RegisterNamedMob(146884, {
     name = "Warlord Hjelskard",
     subtitle = "Vargul · Fleshrot",
@@ -21138,7 +20613,6 @@ NS.RegisterNamedMob(146884, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Hjelskard is a vargul who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277569,
@@ -21178,7 +20652,7 @@ NS.RegisterNamedMob(146884, {
 -- === END: 146884 ===
 
 -- === ENTRY: 135818 ===
--- generated: 1632804c01bc
+-- generated: 48b69fefaaa5
 NS.RegisterNamedMob(135818, {
     name = "Gust Soldier (Island Expeditions)",
     subtitle = "Unbound air elemental",
@@ -21192,7 +20666,6 @@ NS.RegisterNamedMob(135818, {
         { "Status", "Killable" },
     },
     summary = [=[Gust Soldiers are unbound air elementals located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269901,
@@ -21211,7 +20684,7 @@ NS.RegisterNamedMob(135818, {
 -- === END: 135818 ===
 
 -- === ENTRY: 142000 ===
--- generated: a307ee8e6ff9
+-- generated: 1a883c5b9f93
 NS.RegisterNamedMob(142000, {
     name = "Haunting Tendril",
     subtitle = "Tentacle",
@@ -21225,7 +20698,6 @@ NS.RegisterNamedMob(142000, {
         { "Status", "Killable" },
     },
     summary = [=[Haunting Tendrils are tentacles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277249,
@@ -21261,7 +20733,7 @@ NS.RegisterNamedMob(151990, {
 -- === END: 151990 ===
 
 -- === ENTRY: 138653 ===
--- generated: 27ad3cd10b81
+-- generated: a78f76ba83c6
 NS.RegisterNamedMob(138653, {
     name = "Hosvir of the Rotting Hull",
     subtitle = "Kvaldir",
@@ -21275,7 +20747,6 @@ NS.RegisterNamedMob(138653, {
         { "Status", "Killable" },
     },
     summary = [=[Hosvir of the Rotting Hull is a kvaldir located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277038,
@@ -21326,7 +20797,7 @@ NS.RegisterNamedMob(138653, {
 -- === END: 138653 ===
 
 -- === ENTRY: 138370 ===
--- generated: 15f665f43589
+-- generated: 1fedb13817cc
 NS.RegisterNamedMob(138370, {
     name = "Horko",
     subtitle = "Hozen · Saltfur tribe",
@@ -21341,7 +20812,6 @@ NS.RegisterNamedMob(138370, {
         { "Status", "Killable" },
     },
     summary = [=[Horko is a hozen located in Un'gol Ruins during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244812,
@@ -21364,7 +20834,7 @@ NS.RegisterNamedMob(138370, {
 -- === END: 138370 ===
 
 -- === ENTRY: 144952 ===
--- generated: 5a89cb8324f0
+-- generated: 76d40ac5e3d1
 NS.RegisterNamedMob(144952, {
     name = "Hookfang",
     subtitle = "Vampire bat",
@@ -21378,7 +20848,6 @@ NS.RegisterNamedMob(144952, {
         { "Status", "Killable" },
     },
     summary = [=[Hookfang is a vampire bat located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286546,
@@ -21397,7 +20866,7 @@ NS.RegisterNamedMob(144952, {
 -- === END: 144952 ===
 
 -- === ENTRY: 146886 ===
--- generated: d760bdb982c3
+-- generated: 932b9a0c24fb
 NS.RegisterNamedMob(146886, {
     name = "Hrolskald the Fetid",
     subtitle = "Vargul · Fleshrot",
@@ -21412,7 +20881,6 @@ NS.RegisterNamedMob(146886, {
         { "Status", "Killable" },
     },
     summary = [=[Hrolskald the Fetid is a vargul who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277479,
@@ -21443,7 +20911,7 @@ NS.RegisterNamedMob(146886, {
 -- === END: 146886 ===
 
 -- === ENTRY: 139337 ===
--- generated: df8373d26d9e
+-- generated: de8d421994b7
 NS.RegisterNamedMob(139337, {
     name = "Icetusk Blood-Drinker",
     subtitle = "Ice troll · Icetusk tribe",
@@ -21458,7 +20926,6 @@ NS.RegisterNamedMob(139337, {
         { "Status", "Killable" },
     },
     summary = [=[Icetusk Blood-Drinkers are ice trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274778,
@@ -21477,7 +20944,7 @@ NS.RegisterNamedMob(139337, {
 -- === END: 139337 ===
 
 -- === ENTRY: 138635 ===
--- generated: 73af050b96d4
+-- generated: d33a75850afc
 NS.RegisterNamedMob(138635, {
     name = "Commander Husan",
     subtitle = "Tol'vir · Amathet",
@@ -21492,7 +20959,6 @@ NS.RegisterNamedMob(138635, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Husan is a tol'vir located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277113,
@@ -21545,7 +21011,7 @@ NS.RegisterNamedMob(138635, {
 -- === END: 138635 ===
 
 -- === ENTRY: 139340 ===
--- generated: 416aa2b1498d
+-- generated: a67a40e01459
 NS.RegisterNamedMob(139340, {
     name = "Icetusk Necromancer",
     subtitle = "Ice troll · Icetusk tribe",
@@ -21560,7 +21026,6 @@ NS.RegisterNamedMob(139340, {
         { "Status", "Killable" },
     },
     summary = [=[Icetusk Necromancers are ice trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274787,
@@ -21579,7 +21044,7 @@ NS.RegisterNamedMob(139340, {
 -- === END: 139340 ===
 
 -- === ENTRY: 118172 ===
--- generated: 47042547fc1e
+-- generated: 6d2d7a7946d0
 NS.RegisterNamedMob(118172, {
     name = "Lord Hydronicus",
     subtitle = "Water elemental",
@@ -21593,7 +21058,6 @@ NS.RegisterNamedMob(118172, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Hydronicus is a water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270814,
@@ -21617,7 +21081,7 @@ NS.RegisterNamedMob(118172, {
 -- === END: 118172 ===
 
 -- === ENTRY: 139343 ===
--- generated: df602b232be6
+-- generated: ab29e38997bb
 NS.RegisterNamedMob(139343, {
     name = "Icetusk Drudge",
     subtitle = "Scourge troll · Icetusk tribe",
@@ -21632,7 +21096,6 @@ NS.RegisterNamedMob(139343, {
         { "Status", "Killable" },
     },
     summary = [=[Icetusk Drudges are undead ice trolls located in The Dread Chain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258825,
@@ -21646,7 +21109,7 @@ NS.RegisterNamedMob(139343, {
 -- === END: 139343 ===
 
 -- === ENTRY: 140677 ===
--- generated: 3e103ea0dff2
+-- generated: 91b5705e14d3
 NS.RegisterNamedMob(140677, {
     name = "Hulking Frostbeard",
     subtitle = "Wendigo · Frostbeard",
@@ -21661,7 +21124,6 @@ NS.RegisterNamedMob(140677, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Frostbeards are wendigo located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275654,
@@ -21687,7 +21149,7 @@ NS.RegisterNamedMob(140677, {
 -- === END: 140677 ===
 
 -- === ENTRY: 136047 ===
--- generated: 2e1b7da1508a
+-- generated: 466346de23e2
 NS.RegisterNamedMob(136047, {
     name = "Iceheart",
     subtitle = "Unbound air elemental",
@@ -21701,7 +21163,6 @@ NS.RegisterNamedMob(136047, {
         { "Status", "Killable" },
     },
     summary = [=[Iceheart is an unbound water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247042,
@@ -21722,7 +21183,7 @@ NS.RegisterNamedMob(136047, {
 -- === END: 136047 ===
 
 -- === ENTRY: 139357 ===
--- generated: 2b862b505232
+-- generated: 36c1e36081b2
 NS.RegisterNamedMob(139357, {
     name = "Icetusk Shambler",
     subtitle = "Scourge troll · Icetusk tribe",
@@ -21737,7 +21198,6 @@ NS.RegisterNamedMob(139357, {
         { "Status", "Killable" },
     },
     summary = [=[Icetusk Shamblers are undead ice trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258825,
@@ -21751,7 +21211,7 @@ NS.RegisterNamedMob(139357, {
 -- === END: 139357 ===
 
 -- === ENTRY: 149360 ===
--- generated: ec7422e1d131
+-- generated: 2f49f2d7ddba
 NS.RegisterNamedMob(149360, {
     name = "Hulking Azerite",
     subtitle = "Azerite elemental",
@@ -21765,7 +21225,6 @@ NS.RegisterNamedMob(149360, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Azerite are Azerite elementals who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286862,
@@ -21801,7 +21260,7 @@ NS.RegisterNamedMob(149360, {
 -- === END: 149360 ===
 
 -- === ENTRY: 139338 ===
--- generated: 1ddc95194f9a
+-- generated: 88dc63132e19
 NS.RegisterNamedMob(139338, {
     name = "Icetusk Prophet",
     subtitle = "Ice troll · Icetusk tribe",
@@ -21816,7 +21275,6 @@ NS.RegisterNamedMob(139338, {
         { "Status", "Killable" },
     },
     summary = [=[Icetusk Prophets are ice trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -21837,7 +21295,7 @@ NS.RegisterNamedMob(139338, {
 -- === END: 139338 ===
 
 -- === ENTRY: 139339 ===
--- generated: ac83311f17de
+-- generated: 0ae10c76076d
 NS.RegisterNamedMob(139339, {
     name = "Icetusk Defender",
     subtitle = "Ice troll · Icetusk tribe",
@@ -21852,7 +21310,6 @@ NS.RegisterNamedMob(139339, {
         { "Status", "Killable" },
     },
     summary = [=[Icetusk Defenders are ice trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -21871,7 +21328,7 @@ NS.RegisterNamedMob(139339, {
 -- === END: 139339 ===
 
 -- === ENTRY: 135923 ===
--- generated: 1de8a5e6e9e6
+-- generated: ede3b6bd9d60
 NS.RegisterNamedMob(135923, {
     name = "Hound of Gazzran",
     subtitle = "Core hound",
@@ -21885,7 +21342,6 @@ NS.RegisterNamedMob(135923, {
         { "Status", "Killable" },
     },
     summary = [=[The Hound of Gazzran is a core hound located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270280,
@@ -21899,7 +21355,7 @@ NS.RegisterNamedMob(135923, {
 -- === END: 135923 ===
 
 -- === ENTRY: 139341 ===
--- generated: a0caf10b230e
+-- generated: 6b5af4cb31b9
 NS.RegisterNamedMob(139341, {
     name = "Icetusk Shadowcaster",
     subtitle = "Ice troll · Icetusk tribe",
@@ -21914,7 +21370,6 @@ NS.RegisterNamedMob(139341, {
         { "Status", "Killable" },
     },
     summary = [=[Icetusk Shadowcasters are ice trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274780,
@@ -21933,7 +21388,7 @@ NS.RegisterNamedMob(139341, {
 -- === END: 139341 ===
 
 -- === ENTRY: 139814 ===
--- generated: 99ef5cba9cdc
+-- generated: 341f4a117455
 NS.RegisterNamedMob(139814, {
     name = "Merger Specialist Huzzle",
     subtitle = "Goblin · Venture Company",
@@ -21948,7 +21403,6 @@ NS.RegisterNamedMob(139814, {
         { "Status", "Kilalble" },
     },
     summary = [=[Merger Specialist Huzzle is a goblin of the Venture Company encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272380,
@@ -21984,7 +21438,7 @@ NS.RegisterNamedMob(139814, {
 -- === END: 139814 ===
 
 -- === ENTRY: 140670 ===
--- generated: f40539998599
+-- generated: 1e4f760bc4b0
 NS.RegisterNamedMob(140670, {
     name = "Hulking Rockmane",
     subtitle = "Wendigo · Rockmane",
@@ -21999,7 +21453,6 @@ NS.RegisterNamedMob(140670, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Rockmanes are wendigo located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275680,
@@ -22025,7 +21478,7 @@ NS.RegisterNamedMob(140670, {
 -- === END: 140670 ===
 
 -- === ENTRY: 140982 ===
--- generated: 143c63b79e2b
+-- generated: be5162987225
 NS.RegisterNamedMob(140982, {
     name = "Icecracker",
     subtitle = "Jormungar",
@@ -22039,7 +21492,6 @@ NS.RegisterNamedMob(140982, {
         { "Status", "Killable" },
     },
     summary = [=[Icecracker is a jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275973,
@@ -22063,7 +21515,7 @@ NS.RegisterNamedMob(140982, {
 -- === END: 140982 ===
 
 -- === ENTRY: 140558 ===
--- generated: fe24360ed4ee
+-- generated: 92eaafb2b771
 NS.RegisterNamedMob(140558, {
     name = "Inferno Terror",
     subtitle = "Hell hound",
@@ -22077,7 +21529,6 @@ NS.RegisterNamedMob(140558, {
         { "Status", "Killable" },
     },
     summary = [=[Inferno Terror is a hell hound located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275560,
@@ -22108,7 +21559,7 @@ NS.RegisterNamedMob(140558, {
 -- === END: 140558 ===
 
 -- === ENTRY: 139342 ===
--- generated: 07e409bab477
+-- generated: 2beb73cab7ae
 NS.RegisterNamedMob(139342, {
     name = "Icetusk Warrior",
     subtitle = "Ice troll · Icetusk tribe",
@@ -22123,7 +21574,6 @@ NS.RegisterNamedMob(139342, {
         { "Status", "Killable" },
     },
     summary = [=[Icetusk Warriors are ice trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -22137,7 +21587,7 @@ NS.RegisterNamedMob(139342, {
 -- === END: 139342 ===
 
 -- === ENTRY: 136890 ===
--- generated: 82fe042910cf
+-- generated: 1080d61c896c
 NS.RegisterNamedMob(136890, {
     name = "Iron Orkas",
     subtitle = "Quilboar brute · Bristlemane tribe",
@@ -22152,7 +21602,6 @@ NS.RegisterNamedMob(136890, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Orkas is a quilboar brute located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -22196,7 +21645,7 @@ NS.RegisterNamedMob(136890, {
 -- === END: 136890 ===
 
 -- === ENTRY: 138630 ===
--- generated: 9cab5c6b3385
+-- generated: 53cc47d089d2
 NS.RegisterNamedMob(138630, {
     name = "Cleric Izzad",
     subtitle = "Tol'vir · Amathet",
@@ -22211,7 +21660,6 @@ NS.RegisterNamedMob(138630, {
         { "Status", "Killable" },
     },
     summary = [=[Cleric Izzad is a tol'vir who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277189,
@@ -22250,7 +21698,7 @@ NS.RegisterNamedMob(138630, {
 -- === END: 138630 ===
 
 -- === ENTRY: 135647 ===
--- generated: a32d03042c24
+-- generated: e821f31bbda2
 NS.RegisterNamedMob(135647, {
     name = "Ituakee",
     subtitle = "Tiger",
@@ -22264,7 +21712,6 @@ NS.RegisterNamedMob(135647, {
         { "Status", "Killable" },
     },
     summary = [=[Ituakee is a tiger located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -22298,7 +21745,7 @@ NS.RegisterNamedMob(135647, {
 -- === END: 135647 ===
 
 -- === ENTRY: 138824 ===
--- generated: a0eb5a0d57ec
+-- generated: cdc0d157fece
 NS.RegisterNamedMob(138824, {
     name = "Halfid Ironeye",
     subtitle = "Vrykul · Bloodwake",
@@ -22313,7 +21760,6 @@ NS.RegisterNamedMob(138824, {
         { "Status", "Killable" },
     },
     summary = [=[Halfid Ironeye is a vrykul located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277038,
@@ -22365,7 +21811,7 @@ NS.RegisterNamedMob(138824, {
 -- === END: 138824 ===
 
 -- === ENTRY: 145934 ===
--- generated: 5b6a5a255741
+-- generated: 98b2065223fb
 NS.RegisterNamedMob(145934, {
     name = "Ivan the Mad",
     subtitle = "Worgen · Island pack",
@@ -22380,7 +21826,6 @@ NS.RegisterNamedMob(145934, {
         { "Status", "Killable" },
     },
     summary = [=[Ivan the Mad is a worgen located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286810,
@@ -22412,7 +21857,7 @@ NS.RegisterNamedMob(145934, {
 -- === END: 145934 ===
 
 -- === ENTRY: 138829 ===
--- generated: ce7e77e8c7f8
+-- generated: e6272a4908bf
 NS.RegisterNamedMob(138829, {
     name = "Ingel the Cunning",
     subtitle = "Vrykul · Bloodwake",
@@ -22427,7 +21872,6 @@ NS.RegisterNamedMob(138829, {
         { "Status", "Killable" },
     },
     summary = [=[Ingel the Cunning is a vrykul who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277479,
@@ -22460,7 +21904,7 @@ NS.RegisterNamedMob(138829, {
 -- === END: 138829 ===
 
 -- === ENTRY: razak_ironsides ===
--- generated: 7cfb25b953fb
+-- generated: 01fd7bcafa65
 NS.RegisterNamedMob("razak_ironsides", {
     name = "Razak Ironsides",
     subtitle = "Gnome · Razak's Roughriders",
@@ -22479,7 +21923,6 @@ NS.RegisterNamedMob("razak_ironsides", {
 
         Razak Ironsides is a gnome and leader of Razak's Roughriders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36246,
@@ -22600,7 +22043,7 @@ NS.RegisterNamedMob("razak_ironsides", {
 -- === END: razak_ironsides ===
 
 -- === ENTRY: 139188 ===
--- generated: ac209d326b40
+-- generated: d394b46e110d
 NS.RegisterNamedMob(139188, {
     name = "Ironfur (Verdant Wilds)",
     subtitle = "Night elf",
@@ -22614,7 +22057,6 @@ NS.RegisterNamedMob(139188, {
         { "Status", "Killable" },
     },
     summary = [=[Ironfur is a night elf located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -22633,7 +22075,7 @@ NS.RegisterNamedMob(139188, {
 -- === END: 139188 ===
 
 -- === ENTRY: 132913 ===
--- generated: cd346e3f27ff
+-- generated: 62b6faaf4b60
 NS.RegisterNamedMob(132913, {
     name = "Island Ettin",
     subtitle = "Ettin",
@@ -22647,7 +22089,6 @@ NS.RegisterNamedMob(132913, {
         { "Status", "Killable" },
     },
     summary = [=[Island Ettin is an ettin located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -22666,7 +22107,7 @@ NS.RegisterNamedMob(132913, {
 -- === END: 132913 ===
 
 -- === ENTRY: 146112 ===
--- generated: 6473a7600450
+-- generated: df1c6c833659
 NS.RegisterNamedMob(146112, {
     name = "Inkfur Behemoth",
     subtitle = "Moose",
@@ -22680,7 +22121,6 @@ NS.RegisterNamedMob(146112, {
         { "Status", "Killable" },
     },
     summary = [=[Inkfur Behemoth is a moose located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197714,
@@ -22704,7 +22144,7 @@ NS.RegisterNamedMob(146112, {
 -- === END: 146112 ===
 
 -- === ENTRY: 149353 ===
--- generated: 23f0039f1689
+-- generated: fc71e7e85497
 NS.RegisterNamedMob(149353, {
     name = "Incandescent Azergem Crystalback",
     subtitle = "Shale spider",
@@ -22719,7 +22159,6 @@ NS.RegisterNamedMob(149353, {
         { "Status", "Killable" },
     },
     summary = [=[Incandescent Azergem Crystalbacks are Azerite shale spiders encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271713,
@@ -22761,7 +22200,7 @@ NS.RegisterNamedMob(149353, {
 -- === END: 149353 ===
 
 -- === ENTRY: 135934 ===
--- generated: 78b32c025248
+-- generated: 38d37fe658a6
 NS.RegisterNamedMob(135934, {
     name = "Lord Incindivar",
     subtitle = "Fire elemental",
@@ -22775,7 +22214,6 @@ NS.RegisterNamedMob(135934, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Incindivar is a fire elemental located in the Blazing Cavern during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270368,
@@ -22813,7 +22251,7 @@ NS.RegisterNamedMob(135934, {
 -- === END: 135934 ===
 
 -- === ENTRY: 140846 ===
--- generated: 71fa62ad12d6
+-- generated: 7fd9fa6f1a69
 NS.RegisterNamedMob(140846, {
     name = "Impish Breeze",
     subtitle = "Pandaren spirit",
@@ -22827,7 +22265,6 @@ NS.RegisterNamedMob(140846, {
         { "Status", "Killable" },
     },
     summary = [=[Impish Breezes are pandaren spirits found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275880,
@@ -22875,7 +22312,7 @@ NS.RegisterNamedMob(132855, {
 -- === END: 132855 ===
 
 -- === ENTRY: 134893 ===
--- generated: d260c23cc863
+-- generated: 25e60c26f450
 NS.RegisterNamedMob(134893, {
     name = "Ironweb Spider",
     subtitle = "Bone spider",
@@ -22889,7 +22326,6 @@ NS.RegisterNamedMob(134893, {
         { "Status", "Killable" },
     },
     summary = [=[Ironweb Spiders are bone spiders found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265723,
@@ -22903,7 +22339,7 @@ NS.RegisterNamedMob(134893, {
 -- === END: 134893 ===
 
 -- === ENTRY: 134894 ===
--- generated: 44c2328a61ea
+-- generated: 2326cf3bc250
 NS.RegisterNamedMob(134894, {
     name = "Ironweb Spinner",
     subtitle = "Bone spider",
@@ -22917,7 +22353,6 @@ NS.RegisterNamedMob(134894, {
         { "Status", "Killable" },
     },
     summary = [=[Ironweb Spinners are bone spiders found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265723,
@@ -22931,7 +22366,7 @@ NS.RegisterNamedMob(134894, {
 -- === END: 134894 ===
 
 -- === ENTRY: 134895 ===
--- generated: ba3b6f40814c
+-- generated: cb9a4fdd837a
 NS.RegisterNamedMob(134895, {
     name = "Ironweb Weaver",
     subtitle = "Bone spider",
@@ -22945,7 +22380,6 @@ NS.RegisterNamedMob(134895, {
         { "Status", "Killable" },
     },
     summary = [=[Ironweb Weavers are bone spiders found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265721,
@@ -22959,7 +22393,7 @@ NS.RegisterNamedMob(134895, {
 -- === END: 134895 ===
 
 -- === ENTRY: 139757 ===
--- generated: 7c640dfb48ff
+-- generated: 68872fa99957
 NS.RegisterNamedMob(139757, {
     name = "Sureshot Johnson",
     subtitle = "Human",
@@ -22973,7 +22407,6 @@ NS.RegisterNamedMob(139757, {
         { "Status", "Killable" },
     },
     summary = [=[Sureshot Johnson is a human located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -23009,7 +22442,7 @@ NS.RegisterNamedMob(139757, {
 -- === END: 139757 ===
 
 -- === ENTRY: 136858 ===
--- generated: cc1edf498e9a
+-- generated: e7c852bc3d7c
 NS.RegisterNamedMob(136858, {
     name = "Jan'li",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -23024,7 +22457,6 @@ NS.RegisterNamedMob(136858, {
         { "Status", "Killable" },
     },
     summary = [=[Jan'li is a sand troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271652,
@@ -23064,7 +22496,7 @@ NS.RegisterNamedMob(136858, {
 -- === END: 136858 ===
 
 -- === ENTRY: 134769 ===
--- generated: f930c72e72d3
+-- generated: 65dbfe5371a2
 NS.RegisterNamedMob(134769, {
     name = "Jagged Claw",
     subtitle = "Crab",
@@ -23078,7 +22510,6 @@ NS.RegisterNamedMob(134769, {
         { "Status", "Killable" },
     },
     summary = [=[Jagged Claw is a crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244776,
@@ -23102,7 +22533,7 @@ NS.RegisterNamedMob(134769, {
 -- === END: 134769 ===
 
 -- === ENTRY: 138845 ===
--- generated: 1ad9e3a04fa9
+-- generated: a3fc1e17063d
 NS.RegisterNamedMob(138845, {
     name = "Commander Jo'vak",
     subtitle = "Mantid · Zara'thik",
@@ -23117,7 +22548,6 @@ NS.RegisterNamedMob(138845, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Jo'vak is a mantid encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276903,
@@ -23154,7 +22584,7 @@ NS.RegisterNamedMob(138845, {
 -- === END: 138845 ===
 
 -- === ENTRY: 139765 ===
--- generated: 69b4f0101d10
+-- generated: 2bb5a2290edd
 NS.RegisterNamedMob(139765, {
     name = "Shipless Jimmy",
     subtitle = "Human · Rotting Mire pirates",
@@ -23170,7 +22600,6 @@ NS.RegisterNamedMob(139765, {
         { "Status", "Killable" },
     },
     summary = [=[Shipless Jimmy is a human located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -23207,7 +22636,7 @@ NS.RegisterNamedMob(139765, {
 -- === END: 139765 ===
 
 -- === ENTRY: 140387 ===
--- generated: c7f6ca03f3f9
+-- generated: 62990bdb8866
 NS.RegisterNamedMob(140387, {
     name = "Jeweled Queen",
     subtitle = "Beetle",
@@ -23221,7 +22650,6 @@ NS.RegisterNamedMob(140387, {
         { "Status", "Killable" },
     },
     summary = [=[Jeweled Queen is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -23251,7 +22679,7 @@ NS.RegisterNamedMob(140387, {
 -- === END: 140387 ===
 
 -- === ENTRY: 139759 ===
--- generated: b7017bc784c2
+-- generated: bb0a1b609d47
 NS.RegisterNamedMob(139759, {
     name = "Mutineer Jalia",
     subtitle = "Human · Southsea Freebooters",
@@ -23266,7 +22694,6 @@ NS.RegisterNamedMob(139759, {
         { "Status", "Killable" },
     },
     summary = [=[Mutineer Jalia is a human located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255627,
@@ -23316,7 +22743,7 @@ NS.RegisterNamedMob(139759, {
 -- === END: 139759 ===
 
 -- === ENTRY: 139475 ===
--- generated: 6a2276cd8ad4
+-- generated: d8f7ec8bc61b
 NS.RegisterNamedMob(139475, {
     name = "Jade-Formed Bonesnapper",
     subtitle = "Quilen · Stonebound",
@@ -23331,7 +22758,6 @@ NS.RegisterNamedMob(139475, {
         { "Status", "Killable" },
     },
     summary = [=[Jade-Formed Bonesnappers are quilen encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -23350,7 +22776,7 @@ NS.RegisterNamedMob(139475, {
 -- === END: 139475 ===
 
 -- === ENTRY: 149352 ===
--- generated: 803a449782e8
+-- generated: 8db73755763d
 NS.RegisterNamedMob(149352, {
     name = "Jeweled Azergem Crystalback",
     subtitle = "Shale spider",
@@ -23366,7 +22792,6 @@ NS.RegisterNamedMob(149352, {
     summary = [=[
         Jeweled Azergem Crystalbacks are Azerite shale spiders who can be encountered on Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -23402,7 +22827,7 @@ NS.RegisterNamedMob(149352, {
 -- === END: 149352 ===
 
 -- === ENTRY: 146845 ===
--- generated: bdd94d1a433e
+-- generated: e718e6dfba3a
 NS.RegisterNamedMob(146845, {
     name = "Jared the Jagged",
     subtitle = "Ghoul",
@@ -23416,7 +22841,6 @@ NS.RegisterNamedMob(146845, {
         { "Status", "Killable" },
     },
     summary = [=[Jared the Jagged is a ghoul located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -23437,7 +22861,7 @@ NS.RegisterNamedMob(146845, {
 -- === END: 146845 ===
 
 -- === ENTRY: 140338 ===
--- generated: 0096a18b9db8
+-- generated: ca438fc9b22b
 NS.RegisterNamedMob(140338, {
     name = "Clutch Guardian Jinka'lo",
     subtitle = "Wind serpent",
@@ -23451,7 +22875,6 @@ NS.RegisterNamedMob(140338, {
         { "Status", "Killable" },
     },
     summary = [=[Clutch Guardian Jinka'lo is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275345,
@@ -23475,7 +22898,7 @@ NS.RegisterNamedMob(140338, {
 -- === END: 140338 ===
 
 -- === ENTRY: 140857 ===
--- generated: 66308ed4cf7f
+-- generated: 00cecb1bf75c
 NS.RegisterNamedMob(140857, {
     name = "Jadeflare",
     subtitle = "Pandaren spirit",
@@ -23490,7 +22913,6 @@ NS.RegisterNamedMob(140857, {
         { "Status", "Killable" },
     },
     summary = [=[Jadeflare is a fire spirit who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275789,
@@ -23520,7 +22942,7 @@ NS.RegisterNamedMob(140857, {
 -- === END: 140857 ===
 
 -- === ENTRY: 139764 ===
--- generated: dc78227f63c6
+-- generated: 99ebeb8a1e8b
 NS.RegisterNamedMob(139764, {
     name = "Jaime the Cutlass",
     subtitle = "Human · Rotting Mire pirates",
@@ -23535,7 +22957,6 @@ NS.RegisterNamedMob(139764, {
         { "Status", "Killable" },
     },
     summary = [=[Jaime the Cutlass is a human located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -23580,7 +23001,7 @@ NS.RegisterNamedMob(139764, {
 -- === END: 139764 ===
 
 -- === ENTRY: 135960 ===
--- generated: 5ee78bd7d43f
+-- generated: 95d9b14f33f4
 NS.RegisterNamedMob(135960, {
     name = "Lord Jaggruk",
     subtitle = "Gemstone colossus",
@@ -23594,7 +23015,6 @@ NS.RegisterNamedMob(135960, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Jaggruk is a gemstone colossus located in the Crystalline Depths during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -23618,7 +23038,7 @@ NS.RegisterNamedMob(135960, {
 -- === END: 135960 ===
 
 -- === ENTRY: 140977 ===
--- generated: 939494675395
+-- generated: 0116e080b6c6
 NS.RegisterNamedMob(140977, {
     name = "Jadescale Gnasher",
     subtitle = "Jormungar",
@@ -23632,7 +23052,6 @@ NS.RegisterNamedMob(140977, {
         { "Status", "Killable" },
     },
     summary = [=[Jadescale Gnashers are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275993,
@@ -23651,7 +23070,7 @@ NS.RegisterNamedMob(140977, {
 -- === END: 140977 ===
 
 -- === ENTRY: 140980 ===
--- generated: 112987e34e76
+-- generated: 4291d0f2fc2e
 NS.RegisterNamedMob(140980, {
     name = "Jadescale Worm",
     subtitle = "Jormungar",
@@ -23665,7 +23084,6 @@ NS.RegisterNamedMob(140980, {
         { "Status", "Killable" },
     },
     summary = [=[Jadescale Worms are jormungar found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244803,
@@ -23679,7 +23097,7 @@ NS.RegisterNamedMob(140980, {
 -- === END: 140980 ===
 
 -- === ENTRY: 140384 ===
--- generated: de9d4667fca9
+-- generated: bbd9472c085b
 NS.RegisterNamedMob(140384, {
     name = "Jeweled Broodwatcher",
     subtitle = "Beetle",
@@ -23693,7 +23111,6 @@ NS.RegisterNamedMob(140384, {
         { "Status", "Killable" },
     },
     summary = [=[Jeweled Broodwatchers are beetles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -23721,7 +23138,7 @@ NS.RegisterNamedMob(140384, {
 -- === END: 140384 ===
 
 -- === ENTRY: 140382 ===
--- generated: dc79a8b25529
+-- generated: 595f48a7013b
 NS.RegisterNamedMob(140382, {
     name = "Jeweled Harvester",
     subtitle = "Beetle",
@@ -23735,7 +23152,6 @@ NS.RegisterNamedMob(140382, {
         { "Status", "Killable" },
     },
     summary = [=[Jeweled Harvesters are beetles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275196,
@@ -23756,7 +23172,7 @@ NS.RegisterNamedMob(140382, {
 -- === END: 140382 ===
 
 -- === ENTRY: 140383 ===
--- generated: b4e017a18a4d
+-- generated: 26b33aa07e81
 NS.RegisterNamedMob(140383, {
     name = "Jeweled Scarab (Island Expedition)",
     subtitle = "Beetle",
@@ -23770,7 +23186,6 @@ NS.RegisterNamedMob(140383, {
         { "Status", "Killable" },
     },
     summary = [=[Jeweled Scarabs are beetles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275168,
@@ -23791,7 +23206,7 @@ NS.RegisterNamedMob(140383, {
 -- === END: 140383 ===
 
 -- === ENTRY: 140381 ===
--- generated: 28f92b72fa29
+-- generated: e11bc79d5ce5
 NS.RegisterNamedMob(140381, {
     name = "Jeweled Swarmer",
     subtitle = "Beetle",
@@ -23805,7 +23220,6 @@ NS.RegisterNamedMob(140381, {
         { "Status", "Killable" },
     },
     summary = [=[Jeweled Swarmers are beetles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275168,
@@ -23819,7 +23233,7 @@ NS.RegisterNamedMob(140381, {
 -- === END: 140381 ===
 
 -- === ENTRY: 137270 ===
--- generated: adea9d57cd97
+-- generated: 80492777de37
 NS.RegisterNamedMob(137270, {
     name = "Shadow Hunter Ju'loa",
     subtitle = "Jungle troll · Headhunters, Darkspear tribe",
@@ -23837,7 +23251,6 @@ NS.RegisterNamedMob(137270, {
     summary = [=[
         Shadow Hunter Ju'loa is a jungle troll shadow hunter located at the Port of Zandalar in Dazar'alor. He is a Darkspear loyalist seeking vengeance for Vol'jin's death through the island expedition Headhunters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258233,
@@ -23899,7 +23312,7 @@ NS.RegisterNamedMob(137270, {
 -- === END: 137270 ===
 
 -- === ENTRY: 138847 ===
--- generated: 2c97a0f00384
+-- generated: 36ab34ec5b25
 NS.RegisterNamedMob(138847, {
     name = "Battle-Mender Ka'vaz",
     subtitle = "Mantid · Zara'thik",
@@ -23914,7 +23327,6 @@ NS.RegisterNamedMob(138847, {
         { "Status", "Killable" },
     },
     summary = [=[Battle-Mender Ka'vaz is a mantid that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276892,
@@ -23956,7 +23368,7 @@ NS.RegisterNamedMob(138847, {
 -- === END: 138847 ===
 
 -- === ENTRY: 146872 ===
--- generated: 62c7003ef95a
+-- generated: 1006116d44eb
 NS.RegisterNamedMob(146872, {
     name = "Kachota the Exiled",
     subtitle = "Taunka · Mistscorn",
@@ -23971,7 +23383,6 @@ NS.RegisterNamedMob(146872, {
         { "Status", "Killable" },
     },
     summary = [=[Kachota the Exiled is a taunka that can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -24010,7 +23421,7 @@ NS.RegisterNamedMob(146872, {
 -- === END: 146872 ===
 
 -- === ENTRY: 139042 ===
--- generated: 84d378f3a4ac
+-- generated: 9272af3f6ef2
 NS.RegisterNamedMob(139042, {
     name = "Spearmaster Kashai",
     subtitle = "Jinyu · Razorfin tribe",
@@ -24025,7 +23436,6 @@ NS.RegisterNamedMob(139042, {
         { "Status", "Killable" },
     },
     summary = [=[Spearmaster Kashai is a Razorfin jinyu located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271652,
@@ -24064,7 +23474,7 @@ NS.RegisterNamedMob(132778, {
 -- === END: 132778 ===
 
 -- === ENTRY: 137298 ===
--- generated: a97e2a79f932
+-- generated: f8633aa90c12
 NS.RegisterNamedMob(137298, {
     name = "Riftblade Kelain",
     subtitle = "Void elf · Riftrunners, The Ren'dorei",
@@ -24084,7 +23494,6 @@ NS.RegisterNamedMob(137298, {
 
         Years later, he joined the void elves in their expedition to the Voidstorm, where he was captured by the Shadowguard at the Ethereum Overcroft. He was rescued by adventurers sent by Magister Umbric.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262926,
@@ -24164,7 +23573,7 @@ NS.RegisterNamedMob(137298, {
 -- === END: 137298 ===
 
 -- === ENTRY: 130791 ===
--- generated: c56be24bedf6
+-- generated: d50d10b58740
 NS.RegisterNamedMob(130791, {
     name = "Khut'een",
     subtitle = "Tiger",
@@ -24178,7 +23587,6 @@ NS.RegisterNamedMob(130791, {
         { "Status", "Killable" },
     },
     summary = [=[Khut'een is a tiger located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -24202,7 +23610,7 @@ NS.RegisterNamedMob(130791, {
 -- === END: 130791 ===
 
 -- === ENTRY: 134936 ===
--- generated: 252becfb7cc2
+-- generated: 3b189c01cb42
 NS.RegisterNamedMob(134936, {
     name = "Kil'tilac",
     subtitle = "Spider",
@@ -24216,7 +23624,6 @@ NS.RegisterNamedMob(134936, {
         { "Status", "Killable" },
     },
     summary = [=[Kil'tilac is a spider located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118968,
@@ -24240,7 +23647,7 @@ NS.RegisterNamedMob(134936, {
 -- === END: 134936 ===
 
 -- === ENTRY: 139038 ===
--- generated: 2eb94f6268f9
+-- generated: 3e3c9965f5a9
 NS.RegisterNamedMob(139038, {
     name = "Kaihu",
     subtitle = "Jinyu · Razorfin tribe",
@@ -24255,7 +23662,6 @@ NS.RegisterNamedMob(139038, {
         { "Status", "Killable" },
     },
     summary = [=[Kaihu is a Razorfin jinyu located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244835,
@@ -24294,7 +23700,7 @@ NS.RegisterNamedMob(139038, {
 -- === END: 139038 ===
 
 -- === ENTRY: 124927 ===
--- generated: 04836ad0f5e1
+-- generated: bce916df8ed0
 NS.RegisterNamedMob(124927, {
     name = "Jun-Ti",
     subtitle = "Mogu",
@@ -24308,7 +23714,6 @@ NS.RegisterNamedMob(124927, {
         { "Status", "Killable" },
     },
     summary = [=[Jun-Ti is a mogu located in the Unknown Crypt during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -24351,7 +23756,7 @@ NS.RegisterNamedMob(124927, {
 -- === END: 124927 ===
 
 -- === ENTRY: 138996 ===
--- generated: d1a32f17fb0b
+-- generated: 7bb64ff4ff28
 NS.RegisterNamedMob(138996, {
     name = "Earth-Speaker Juwa",
     subtitle = "Furbolg · Wildlands tribe",
@@ -24366,7 +23771,6 @@ NS.RegisterNamedMob(138996, {
         { "Status", "Killable" },
     },
     summary = [=[Earth-Speaker Juwa is a furbolg located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182854,
@@ -24392,7 +23796,7 @@ NS.RegisterNamedMob(138996, {
 -- === END: 138996 ===
 
 -- === ENTRY: 135845 ===
--- generated: 1cb8da2ba710
+-- generated: 42264decf596
 NS.RegisterNamedMob(135845, {
     name = "Lord Kamet",
     subtitle = "Djinn",
@@ -24406,7 +23810,6 @@ NS.RegisterNamedMob(135845, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Kamet is a djinn located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270205,
@@ -24430,7 +23833,7 @@ NS.RegisterNamedMob(135845, {
 -- === END: 135845 ===
 
 -- === ENTRY: 139045 ===
--- generated: 9f5790d7cb73
+-- generated: 11744bc0fc0b
 NS.RegisterNamedMob(139045, {
     name = "Speaker Juchi",
     subtitle = "Jinyu · Razorfin tribe",
@@ -24445,7 +23848,6 @@ NS.RegisterNamedMob(139045, {
         { "Status", "Killable" },
     },
     summary = [=[Speaker Juchi is a Razorfin jinyu located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -24466,7 +23868,7 @@ NS.RegisterNamedMob(139045, {
 -- === END: 139045 ===
 
 -- === ENTRY: 139877 ===
--- generated: 8557e45b786e
+-- generated: d5326b27f54a
 NS.RegisterNamedMob(139877, {
     name = "Egg-Tender Kahasz",
     subtitle = "Nerubian · Voru'kar",
@@ -24481,7 +23883,6 @@ NS.RegisterNamedMob(139877, {
         { "Status", "Killable" },
     },
     summary = [=[Egg-Tender Kahasz is a nerubian located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274756,
@@ -24500,7 +23901,7 @@ NS.RegisterNamedMob(139877, {
 -- === END: 139877 ===
 
 -- === ENTRY: 138482 ===
--- generated: 06341071d645
+-- generated: 3d6de3d3813e
 NS.RegisterNamedMob(138482, {
     name = "Kaluriak the Alchemist",
     subtitle = "Dragonman",
@@ -24514,7 +23915,6 @@ NS.RegisterNamedMob(138482, {
         { "Status", "Killable" },
     },
     summary = [=[Kaluriak the Alchemist is a dragonman located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265720,
@@ -24537,7 +23937,7 @@ NS.RegisterNamedMob(138482, {
 -- === END: 138482 ===
 
 -- === ENTRY: 146853 ===
--- generated: 1afd05fffd08
+-- generated: b80f78f7a690
 NS.RegisterNamedMob(146853, {
     name = "Kefolkis the Unburied",
     subtitle = "Frost wyrm",
@@ -24552,7 +23952,6 @@ NS.RegisterNamedMob(146853, {
         { "Status", "Killable" },
     },
     summary = [=[Kefolkis the Unburied is a frost wyrm who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 290787,
@@ -24584,7 +23983,7 @@ NS.RegisterNamedMob(146853, {
 -- === END: 146853 ===
 
 -- === ENTRY: 131356 ===
--- generated: 6a1cfebcb0fd
+-- generated: bd9edbc5daf2
 NS.RegisterNamedMob(131356, {
     name = "Jungle Stalker (Island Expedition)",
     subtitle = "Tiger",
@@ -24598,7 +23997,6 @@ NS.RegisterNamedMob(131356, {
         { "Status", "Killable" },
     },
     summary = [=[Jungle Stalkers are tigers found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266505,
@@ -24617,7 +24015,7 @@ NS.RegisterNamedMob(131356, {
 -- === END: 131356 ===
 
 -- === ENTRY: 123269 ===
--- generated: 09dc03ca1590
+-- generated: 853e36aa5ea0
 NS.RegisterNamedMob(123269, {
     name = "Kook",
     subtitle = "Hozen",
@@ -24631,7 +24029,6 @@ NS.RegisterNamedMob(123269, {
         { "Status", "Killable" },
     },
     summary = [=[Kook is a hozen located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244987,
@@ -24650,7 +24047,7 @@ NS.RegisterNamedMob(123269, {
 -- === END: 123269 ===
 
 -- === ENTRY: 134796 ===
--- generated: b6d256e4394c
+-- generated: 79b1b50e327c
 NS.RegisterNamedMob(134796, {
     name = "King Spineclaw (Island Expedition)",
     subtitle = "Deepsea crab",
@@ -24664,7 +24061,6 @@ NS.RegisterNamedMob(134796, {
         { "Status", "Killable" },
     },
     summary = [=[King Spineclaw is a deepsea crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265583,
@@ -24683,7 +24079,7 @@ NS.RegisterNamedMob(134796, {
 -- === END: 134796 ===
 
 -- === ENTRY: 129832 ===
--- generated: 369e44d6b9b1
+-- generated: def5339bf3d3
 NS.RegisterNamedMob(129832, {
     name = "Krack",
     subtitle = "Makrura · Brineshell",
@@ -24698,7 +24094,6 @@ NS.RegisterNamedMob(129832, {
         { "Status", "Killable" },
     },
     summary = [=[Krack is a makrura located on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276165,
@@ -24724,7 +24119,7 @@ NS.RegisterNamedMob(129832, {
 -- === END: 129832 ===
 
 -- === ENTRY: 135996 ===
--- generated: 4220b5261d0d
+-- generated: 086005474ef8
 NS.RegisterNamedMob(135996, {
     name = "Lord Korslate",
     subtitle = "Gemstone colossus",
@@ -24738,7 +24133,6 @@ NS.RegisterNamedMob(135996, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Korslate is a gemstone colossus located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -24762,7 +24156,7 @@ NS.RegisterNamedMob(135996, {
 -- === END: 135996 ===
 
 -- === ENTRY: 140372 ===
--- generated: 2f00864bb0fc
+-- generated: 1d6ec794a504
 NS.RegisterNamedMob(140372, {
     name = "Hive Guardian Ksh'ix",
     subtitle = "Beetle",
@@ -24776,7 +24170,6 @@ NS.RegisterNamedMob(140372, {
         { "Status", "Killable" },
     },
     summary = [=[Hive Guardian Ksh'ix is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -24804,7 +24197,7 @@ NS.RegisterNamedMob(140372, {
 -- === END: 140372 ===
 
 -- === ENTRY: 139468 ===
--- generated: 7d2d2aa2f062
+-- generated: 0fdddc3e43d6
 NS.RegisterNamedMob(139468, {
     name = "Spineripper Ku-Kon",
     subtitle = "Mogu",
@@ -24818,7 +24211,6 @@ NS.RegisterNamedMob(139468, {
         { "Status", "Killable" },
     },
     summary = [=[Spineripper Ku-Kon is a mogu located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -24845,7 +24237,7 @@ NS.RegisterNamedMob(139468, {
 -- === END: 139468 ===
 
 -- === ENTRY: 140076 ===
--- generated: 28b4e22661b0
+-- generated: 3a8f3d4ff878
 NS.RegisterNamedMob(140076, {
     name = "Knucklebump Silverback",
     subtitle = "Gorilla · Knucklebump",
@@ -24860,7 +24252,6 @@ NS.RegisterNamedMob(140076, {
         { "Status", "Killable" },
     },
     summary = [=[Knucklebump Silverbacks are gorillas located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275377,
@@ -24893,7 +24284,7 @@ NS.RegisterNamedMob(140076, {
 -- === END: 140076 ===
 
 -- === ENTRY: 136886 ===
--- generated: 96440bb3f29f
+-- generated: 1ca5735d6747
 NS.RegisterNamedMob(136886, {
     name = "Banner-Bearer Koral",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -24908,7 +24299,6 @@ NS.RegisterNamedMob(136886, {
         { "Status", "Killable" },
     },
     summary = [=[Banner-Bearer Koral is a quilboar who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -24935,7 +24325,7 @@ NS.RegisterNamedMob(136886, {
 -- === END: 136886 ===
 
 -- === ENTRY: 152078 ===
--- generated: 53e052b26f0d
+-- generated: bb00af2fb4b2
 NS.RegisterNamedMob(152078, {
     name = "Wardruid Ko'chus",
     subtitle = "Zandalari troll · Raptari",
@@ -24952,7 +24342,6 @@ NS.RegisterNamedMob(152078, {
     summary = [=[
         Wardruid Ko'chus is a Zandalari troll located in the Port of Zandalar in Dazar'alor. He and his Raptari team participate in Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292625,
@@ -25032,7 +24421,7 @@ NS.RegisterNamedMob(152078, {
 -- === END: 152078 ===
 
 -- === ENTRY: 138564 ===
--- generated: a7bfc75ad1c3
+-- generated: 30f167422b40
 NS.RegisterNamedMob(138564, {
     name = "Kshuun",
     subtitle = "N'raqi",
@@ -25046,7 +24435,6 @@ NS.RegisterNamedMob(138564, {
         { "Status", "Killable" },
     },
     summary = [=[Kshuun is a n'raqi located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250505,
@@ -25069,7 +24457,7 @@ NS.RegisterNamedMob(138564, {
 -- === END: 138564 ===
 
 -- === ENTRY: 136861 ===
--- generated: 0944fe41c1ad
+-- generated: 59cae29fc8e6
 NS.RegisterNamedMob(136861, {
     name = "Duskstalker Kuli",
     subtitle = "Troll · Sandscalp clan",
@@ -25084,7 +24472,6 @@ NS.RegisterNamedMob(136861, {
         { "Status", "Killable" },
     },
     summary = [=[Duskstalker Kuli is a troll located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -25116,7 +24503,7 @@ NS.RegisterNamedMob(136861, {
 -- === END: 136861 ===
 
 -- === ENTRY: 146852 ===
--- generated: 7a5d2058e66d
+-- generated: b8a76440fe3a
 NS.RegisterNamedMob(146852, {
     name = "Konrad the Enslaver",
     subtitle = "Human",
@@ -25130,7 +24517,6 @@ NS.RegisterNamedMob(146852, {
         { "Status", "Killable" },
     },
     summary = [=[Konrad the Enslaver is a human located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288473,
@@ -25170,7 +24556,7 @@ NS.RegisterNamedMob(146852, {
 -- === END: 146852 ===
 
 -- === ENTRY: 140083 ===
--- generated: 0795a0cfb0a3
+-- generated: 60d1cca9bd94
 NS.RegisterNamedMob(140083, {
     name = "Kula the Thunderer",
     subtitle = "Gorilla",
@@ -25184,7 +24570,6 @@ NS.RegisterNamedMob(140083, {
         { "Status", "Killable" },
     },
     summary = [=[Kula the Thunderer is a gorilla located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275370,
@@ -25208,7 +24593,7 @@ NS.RegisterNamedMob(140083, {
 -- === END: 140083 ===
 
 -- === ENTRY: 140541 ===
--- generated: 38c1f4af9b25
+-- generated: 6f975ac6edc9
 NS.RegisterNamedMob(140541, {
     name = "Kindleweb Creeper",
     subtitle = "Fire spider",
@@ -25223,7 +24608,6 @@ NS.RegisterNamedMob(140541, {
         { "Status", "Killable" },
     },
     summary = [=[Kindleweb Creepers are fire spiders located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270280,
@@ -25246,7 +24630,7 @@ NS.RegisterNamedMob(140541, {
 -- === END: 140541 ===
 
 -- === ENTRY: 139871 ===
--- generated: 5d7a5b43dba7
+-- generated: b57b4d14528f
 NS.RegisterNamedMob(139871, {
     name = "Bloodseeker Kilthix",
     subtitle = "Nerubian · Voru'kar",
@@ -25261,7 +24645,6 @@ NS.RegisterNamedMob(139871, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodseeker Kilthix is a nerubian located in Skittering Hollow during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265735,
@@ -25280,7 +24663,7 @@ NS.RegisterNamedMob(139871, {
 -- === END: 139871 ===
 
 -- === ENTRY: 140540 ===
--- generated: 5b6a7070c5b9
+-- generated: 328d0ef38ef1
 NS.RegisterNamedMob(140540, {
     name = "Kindleweb Clutchkeeper",
     subtitle = "Fire spider",
@@ -25294,7 +24677,6 @@ NS.RegisterNamedMob(140540, {
         { "Status", "Killable" },
     },
     summary = [=[Kindleweb Clutchkeepers are fire spiders found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265724,
@@ -25335,7 +24717,7 @@ NS.RegisterNamedMob(140544, {
 -- === END: 140544 ===
 
 -- === ENTRY: 140542 ===
--- generated: 477835d903f6
+-- generated: e85eff3a8bb4
 NS.RegisterNamedMob(140542, {
     name = "Kindleweb Spider",
     subtitle = "Fire spider",
@@ -25349,7 +24731,6 @@ NS.RegisterNamedMob(140542, {
         { "Status", "Killable" },
     },
     summary = [=[Kindleweb Spiders are fire spiders found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270280,
@@ -25363,7 +24744,7 @@ NS.RegisterNamedMob(140542, {
 -- === END: 140542 ===
 
 -- === ENTRY: 138634 ===
--- generated: 7a4b1e464ee0
+-- generated: 2caac5a57969
 NS.RegisterNamedMob(138634, {
     name = "Prophet Lapisa",
     subtitle = "Tol'vir · Amathet",
@@ -25378,7 +24759,6 @@ NS.RegisterNamedMob(138634, {
         { "Status", "Killable" },
     },
     summary = [=[Prophet Lapisa is a tol'vir who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277189,
@@ -25415,7 +24795,7 @@ NS.RegisterNamedMob(138634, {
 -- === END: 138634 ===
 
 -- === ENTRY: 124352 ===
--- generated: 31072d89545c
+-- generated: 798023d5500a
 NS.RegisterNamedMob(124352, {
     name = "Kunzen Stalker",
     subtitle = "Hozen · Kunzen tribe",
@@ -25430,7 +24810,6 @@ NS.RegisterNamedMob(124352, {
         { "Status", "Killable" },
     },
     summary = [=[Kunzen Stalkers are hozen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255271,
@@ -25444,7 +24823,7 @@ NS.RegisterNamedMob(124352, {
 -- === END: 124352 ===
 
 -- === ENTRY: 124351 ===
--- generated: 55b4fa67fe2a
+-- generated: 5eda7d48facb
 NS.RegisterNamedMob(124351, {
     name = "Kunzen Boneripper",
     subtitle = "Hozen · Kunzen tribe",
@@ -25459,7 +24838,6 @@ NS.RegisterNamedMob(124351, {
         { "Status", "Killable" },
     },
     summary = [=[Kunzen Bonerippers are hozen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255279,
@@ -25473,7 +24851,7 @@ NS.RegisterNamedMob(124351, {
 -- === END: 124351 ===
 
 -- === ENTRY: 124350 ===
--- generated: 5fe2a851fdfa
+-- generated: 416a11b53e5f
 NS.RegisterNamedMob(124350, {
     name = "Kunzen Crusher",
     subtitle = "Hozen · Kunzen tribe",
@@ -25488,7 +24866,6 @@ NS.RegisterNamedMob(124350, {
         { "Status", "Killable" },
     },
     summary = [=[Kunzen Crushers are hozen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255311,
@@ -25504,7 +24881,7 @@ NS.RegisterNamedMob(124350, {
 -- === END: 124350 ===
 
 -- === ENTRY: 139345 ===
--- generated: a49b68e62d9e
+-- generated: 65575a041fc9
 NS.RegisterNamedMob(139345, {
     name = "Deathwhisperer Kulu",
     subtitle = "Ice troll · Icetusk tribe",
@@ -25519,7 +24896,6 @@ NS.RegisterNamedMob(139345, {
         { "Status", "Killable" },
     },
     summary = [=[Deathwhisperer Kulu is an ice troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274787,
@@ -25558,7 +24934,7 @@ NS.RegisterNamedMob(139345, {
 -- === END: 139345 ===
 
 -- === ENTRY: 138643 ===
--- generated: 5a19eb5caf65
+-- generated: ab397672b62f
 NS.RegisterNamedMob(138643, {
     name = "Kvaldir Berserker (Island Expeditions)",
     subtitle = "Kvaldir",
@@ -25572,7 +24948,6 @@ NS.RegisterNamedMob(138643, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Berserkers are kvaldir located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277035,
@@ -25586,7 +24961,7 @@ NS.RegisterNamedMob(138643, {
 -- === END: 138643 ===
 
 -- === ENTRY: 135930 ===
--- generated: 3b5ef3d865d1
+-- generated: b25d2f6b2383
 NS.RegisterNamedMob(135930, {
     name = "Lavarok",
     subtitle = "Fire elemental",
@@ -25600,7 +24975,6 @@ NS.RegisterNamedMob(135930, {
         { "Status", "Killable" },
     },
     summary = [=[Lavarok is a fire elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270348,
@@ -25614,7 +24988,7 @@ NS.RegisterNamedMob(135930, {
 -- === END: 135930 ===
 
 -- === ENTRY: 140389 ===
--- generated: a2c5dd53f4d8
+-- generated: 2140294f5903
 NS.RegisterNamedMob(140389, {
     name = "Tunnel-Keeper Ky'nyx",
     subtitle = "Beetle",
@@ -25628,7 +25002,6 @@ NS.RegisterNamedMob(140389, {
         { "Status", "Killable" },
     },
     summary = [=[Tunnel-Keeper Ky'nyx is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -25656,7 +25029,7 @@ NS.RegisterNamedMob(140389, {
 -- === END: 140389 ===
 
 -- === ENTRY: 138388 ===
--- generated: 7f889857ed08
+-- generated: ebea5bfe6065
 NS.RegisterNamedMob(138388, {
     name = "Kung",
     subtitle = "Hozen · Saltfur tribe",
@@ -25671,7 +25044,6 @@ NS.RegisterNamedMob(138388, {
         { "Status", "Killable" },
     },
     summary = [=[Kung is a hozen located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255288,
@@ -25690,7 +25062,7 @@ NS.RegisterNamedMob(138388, {
 -- === END: 138388 ===
 
 -- === ENTRY: 146847 ===
--- generated: 1506293fe083
+-- generated: aaba3defee2e
 NS.RegisterNamedMob(146847, {
     name = "Summoner Laniella",
     subtitle = "Human",
@@ -25704,7 +25076,6 @@ NS.RegisterNamedMob(146847, {
         { "Status", "Killable" },
     },
     summary = [=[Summoner Laniella is a human located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288306,
@@ -25746,7 +25117,7 @@ NS.RegisterNamedMob(146847, {
 -- === END: 146847 ===
 
 -- === ENTRY: 139443 ===
--- generated: a782e9e3414e
+-- generated: af975b1107be
 NS.RegisterNamedMob(139443, {
     name = "Spinebender Kuntai",
     subtitle = "Mogu",
@@ -25760,7 +25131,6 @@ NS.RegisterNamedMob(139443, {
         { "Status", "Killable" },
     },
     summary = [=[Spinebender Kuntai is a mogu located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270457,
@@ -25787,7 +25157,7 @@ NS.RegisterNamedMob(139443, {
 -- === END: 139443 ===
 
 -- === ENTRY: 138646 ===
--- generated: 8a51dc5126fa
+-- generated: ebab6285be03
 NS.RegisterNamedMob(138646, {
     name = "Kvaldir Mistcaller (Island Expeditions)",
     subtitle = "Kvaldir",
@@ -25802,7 +25172,6 @@ NS.RegisterNamedMob(138646, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Mistcallers are kvaldir who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277041,
@@ -25820,7 +25189,7 @@ NS.RegisterNamedMob(138646, {
 -- === END: 138646 ===
 
 -- === ENTRY: 138645 ===
--- generated: 20b1b3c51609
+-- generated: 36defa539349
 NS.RegisterNamedMob(138645, {
     name = "Kvaldir Soulflayer (Island Expeditions)",
     subtitle = "Kvaldir",
@@ -25834,7 +25203,6 @@ NS.RegisterNamedMob(138645, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Soulflayers are kvaldir who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277041,
@@ -25853,7 +25221,7 @@ NS.RegisterNamedMob(138645, {
 -- === END: 138645 ===
 
 -- === ENTRY: 138644 ===
--- generated: cdf4b03d6818
+-- generated: 66a3bf9393c1
 NS.RegisterNamedMob(138644, {
     name = "Kvaldir Cursewalker (Island Expedition)",
     subtitle = "Kvaldir",
@@ -25867,7 +25235,6 @@ NS.RegisterNamedMob(138644, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Cursewalkers are kvaldir found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277062,
@@ -25893,7 +25260,7 @@ NS.RegisterNamedMob(138644, {
 -- === END: 138644 ===
 
 -- === ENTRY: 138641 ===
--- generated: 49722f07d865
+-- generated: 7ea7f8b88eac
 NS.RegisterNamedMob(138641, {
     name = "Kvaldir Dreadbringer (Island Expedition)",
     subtitle = "Kvaldir",
@@ -25907,7 +25274,6 @@ NS.RegisterNamedMob(138641, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Dreadbringers are kvaldir found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277038,
@@ -25935,7 +25301,7 @@ NS.RegisterNamedMob(138641, {
 -- === END: 138641 ===
 
 -- === ENTRY: 138642 ===
--- generated: 432707daea26
+-- generated: 969201eac2db
 NS.RegisterNamedMob(138642, {
     name = "Kvaldir Reaver (Island Expedition)",
     subtitle = "Kvaldir",
@@ -25949,7 +25315,6 @@ NS.RegisterNamedMob(138642, {
         { "Status", "Killable" },
     },
     summary = [=[Kvaldir Reavers are kvaldir found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277039,
@@ -25968,7 +25333,7 @@ NS.RegisterNamedMob(138642, {
 -- === END: 138642 ===
 
 -- === ENTRY: 140834 ===
--- generated: 86c43069184f
+-- generated: ccb3b401be88
 NS.RegisterNamedMob(140834, {
     name = "Laughing Blaze",
     subtitle = "Pandaren spirit",
@@ -25982,7 +25347,6 @@ NS.RegisterNamedMob(140834, {
         { "Status", "Killable" },
     },
     summary = [=[Laughing Blazes are pandaren spirits found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275789,
@@ -25996,7 +25360,7 @@ NS.RegisterNamedMob(140834, {
 -- === END: 140834 ===
 
 -- === ENTRY: 139432 ===
--- generated: 8d05cc38ec93
+-- generated: 2e225b57e3d3
 NS.RegisterNamedMob(139432, {
     name = "Lu'si",
     subtitle = "Mogu · Zian-Ti",
@@ -26011,7 +25375,6 @@ NS.RegisterNamedMob(139432, {
         { "Status", "Killable" },
     },
     summary = [=[Lu'si is a mogu ghost who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -26034,7 +25397,7 @@ NS.RegisterNamedMob(139432, {
 -- === END: 139432 ===
 
 -- === ENTRY: 139189 ===
--- generated: 6ee7bd87c37a
+-- generated: aee053d308dd
 NS.RegisterNamedMob(139189, {
     name = "Lumberclaw the Ancient",
     subtitle = "Night elf",
@@ -26048,7 +25411,6 @@ NS.RegisterNamedMob(139189, {
         { "Status", "Killable" },
     },
     summary = [=[Lumberclaw the Ancient is a night elf located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275092,
@@ -26074,7 +25436,7 @@ NS.RegisterNamedMob(139189, {
 -- === END: 139189 ===
 
 -- === ENTRY: 151854 ===
--- generated: 884a9eb649cb
+-- generated: 4515ca21a275
 NS.RegisterNamedMob(151854, {
     name = "Deathseeker Loshok",
     subtitle = "Orc · Old Horde",
@@ -26089,7 +25451,6 @@ NS.RegisterNamedMob(151854, {
         { "Status", "Killable" },
     },
     summary = [=[Deathseeker Loshok is an orc ghost located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163677,
@@ -26141,7 +25502,7 @@ NS.RegisterNamedMob(149331, {
 -- === END: 149331 ===
 
 -- === ENTRY: 139041 ===
--- generated: 78c9613d7c08
+-- generated: b6cdfc75035b
 NS.RegisterNamedMob(139041, {
     name = "Aquamancer Lushu",
     subtitle = "Jinyu · Razorfin tribe",
@@ -26156,7 +25517,6 @@ NS.RegisterNamedMob(139041, {
         { "Status", "Killable" },
     },
     summary = [=[Aquamancer Lushu is a Razorfin jinyu located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -26177,7 +25537,7 @@ NS.RegisterNamedMob(139041, {
 -- === END: 139041 ===
 
 -- === ENTRY: 145040 ===
--- generated: e4a0b0e52e78
+-- generated: 3c94d2530151
 NS.RegisterNamedMob(145040, {
     name = "Llorin the Clever",
     subtitle = "Fox",
@@ -26191,7 +25551,6 @@ NS.RegisterNamedMob(145040, {
         { "Status", "Killable" },
     },
     summary = [=[Llorin the Clever is a fox located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -26239,7 +25598,7 @@ NS.RegisterNamedMob(137267, {
 -- === END: 137267 ===
 
 -- === ENTRY: 137290 ===
--- generated: 7f285d39b2a3
+-- generated: a298133f80ae
 NS.RegisterNamedMob(137290, {
     name = "Rune Scribe Lusaris",
     subtitle = "Nightborne · The Highborne",
@@ -26257,7 +25616,6 @@ NS.RegisterNamedMob(137290, {
     summary = [=[
         Rune Scribe Lusaris is a nightborne located in the Port of Zandalar in Dazar'alor. He is a member of the The Highborne island expedition team. His two hunter pets are a Mystical Scrivener and an Encyclopedia Antagonistica that can be found flying around him in the port.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270540,
@@ -26319,7 +25677,7 @@ NS.RegisterNamedMob(137290, {
 -- === END: 137290 ===
 
 -- === ENTRY: 138826 ===
--- generated: f248b2e9cb72
+-- generated: 852110f5d378
 NS.RegisterNamedMob(138826, {
     name = "Leikneir the Brave",
     subtitle = "Vrykul · Bloodwake",
@@ -26334,7 +25692,6 @@ NS.RegisterNamedMob(138826, {
         { "Status", "Killable" },
     },
     summary = [=[Leikneir the Brave is a vrykul that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277481,
@@ -26360,7 +25717,7 @@ NS.RegisterNamedMob(138826, {
 -- === END: 138826 ===
 
 -- === ENTRY: 134903 ===
--- generated: 7ed5116ae03e
+-- generated: 140d6e020f2b
 NS.RegisterNamedMob(134903, {
     name = "Leeching Horror",
     subtitle = "Bone spider",
@@ -26374,7 +25731,6 @@ NS.RegisterNamedMob(134903, {
         { "Status", "Killable" },
     },
     summary = [=[Leeching Horror is a bone spider located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265725,
@@ -26393,7 +25749,7 @@ NS.RegisterNamedMob(134903, {
 -- === END: 134903 ===
 
 -- === ENTRY: 140092 ===
--- generated: 493edcb94077
+-- generated: e559feafa7ad
 NS.RegisterNamedMob(140092, {
     name = "Longstrider (Island Expedition)",
     subtitle = "Stag",
@@ -26407,7 +25763,6 @@ NS.RegisterNamedMob(140092, {
         { "Status", "Killable" },
     },
     summary = [=[Longstrider is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -26426,7 +25781,7 @@ NS.RegisterNamedMob(140092, {
 -- === END: 140092 ===
 
 -- === ENTRY: 138633 ===
--- generated: 1b31ad5b151a
+-- generated: 4ac4569be108
 NS.RegisterNamedMob(138633, {
     name = "Brother Maat",
     subtitle = "Tol'vir · Amathet",
@@ -26441,7 +25796,6 @@ NS.RegisterNamedMob(138633, {
         { "Status", "Killable" },
     },
     summary = [=[Brother Maat is a tol'vir who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277118,
@@ -26478,7 +25832,7 @@ NS.RegisterNamedMob(138633, {
 -- === END: 138633 ===
 
 -- === ENTRY: 134791 ===
--- generated: 73f4ba6c097c
+-- generated: fb658caa15a0
 NS.RegisterNamedMob(134791, {
     name = "Luminous Crawler",
     subtitle = "Deepsea crab",
@@ -26492,7 +25846,6 @@ NS.RegisterNamedMob(134791, {
         { "Status", "Killable" },
     },
     summary = [=[Luminous Crawler is a deepsea crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265583,
@@ -26506,7 +25859,7 @@ NS.RegisterNamedMob(134791, {
 -- === END: 134791 ===
 
 -- === ENTRY: 139680 ===
--- generated: 9ecf6a1a5e61
+-- generated: bc89a8c55ffe
 NS.RegisterNamedMob(139680, {
     name = "Lightless Hunter",
     subtitle = "Deep sea murloc",
@@ -26520,7 +25873,6 @@ NS.RegisterNamedMob(139680, {
         { "Status", "Killable" },
     },
     summary = [=[Lightless Hunter is a deep sea murloc located in Whispering Reef.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -26541,7 +25893,7 @@ NS.RegisterNamedMob(139680, {
 -- === END: 139680 ===
 
 -- === ENTRY: 140438 ===
--- generated: 486385f23f16
+-- generated: ee142b8170e2
 NS.RegisterNamedMob(140438, {
     name = "Old Longtooth",
     subtitle = "Yak",
@@ -26555,7 +25907,6 @@ NS.RegisterNamedMob(140438, {
         { "Status", "Killable" },
     },
     summary = [=[Old Longtooth is a yak encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275611,
@@ -26581,7 +25932,7 @@ NS.RegisterNamedMob(140438, {
 -- === END: 140438 ===
 
 -- === ENTRY: 152076 ===
--- generated: 0148891bc8ba
+-- generated: 6aaefc20897c
 NS.RegisterNamedMob(152076, {
     name = "Guardian M'sheke",
     subtitle = "Zandalari troll · Raptari",
@@ -26598,7 +25949,6 @@ NS.RegisterNamedMob(152076, {
     summary = [=[
         Guardian M'sheke is a Zandalari troll located in the Port of Zandalar in Dazar'alor. She and her Raptari team participate in Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292569,
@@ -26674,7 +26024,7 @@ NS.RegisterNamedMob(152076, {
 -- === END: 152076 ===
 
 -- === ENTRY: 144948 ===
--- generated: 4abb41b9da77
+-- generated: e27469e53f13
 NS.RegisterNamedMob(144948, {
     name = "Leatherwing Hunter",
     subtitle = "Bat",
@@ -26688,7 +26038,6 @@ NS.RegisterNamedMob(144948, {
         { "Status", "Killable" },
     },
     summary = [=[Leatherwing Hunters are bats found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256058,
@@ -26702,7 +26051,7 @@ NS.RegisterNamedMob(144948, {
 -- === END: 144948 ===
 
 -- === ENTRY: 138557 ===
--- generated: 8553e555d819
+-- generated: 5c25391d4b8f
 NS.RegisterNamedMob(138557, {
     name = "Living Corruption (Island Expedition)",
     subtitle = "Ooze",
@@ -26716,7 +26065,6 @@ NS.RegisterNamedMob(138557, {
         { "Status", "Killable" },
     },
     summary = [=[Living Corruptions are oozes found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277245,
@@ -26772,7 +26120,7 @@ NS.RegisterNamedMob(122846, {
 -- === END: 122846 ===
 
 -- === ENTRY: 139352 ===
--- generated: 079bb75cc35a
+-- generated: f0a68d83c98e
 NS.RegisterNamedMob(139352, {
     name = "Death-Caller Majuli",
     subtitle = "Ice troll · Icetusk tribe",
@@ -26787,7 +26135,6 @@ NS.RegisterNamedMob(139352, {
         { "Status", "Killable" },
     },
     summary = [=[Death-Caller Majuli is an ice troll located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -26810,7 +26157,7 @@ NS.RegisterNamedMob(139352, {
 -- === END: 139352 ===
 
 -- === ENTRY: 139217 ===
--- generated: 20a8377423e5
+-- generated: 01e1de644750
 NS.RegisterNamedMob(139217, {
     name = "Elder Many-Blooms",
     subtitle = "Ancient",
@@ -26824,7 +26171,6 @@ NS.RegisterNamedMob(139217, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Many-Blooms is an ancient located the Verdant Wilds in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278193,
@@ -26857,7 +26203,7 @@ NS.RegisterNamedMob(139217, {
 -- === END: 139217 ===
 
 -- === ENTRY: 135958 ===
--- generated: caa4e9bbb664
+-- generated: 55b725b57f30
 NS.RegisterNamedMob(135958, {
     name = "Malachite (Island Expedition)",
     subtitle = "Unbound earth elemental",
@@ -26871,7 +26217,6 @@ NS.RegisterNamedMob(135958, {
         { "Status", "Killable" },
     },
     summary = [=[Malachite is an unbound earth elementals located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270431,
@@ -26890,7 +26235,7 @@ NS.RegisterNamedMob(135958, {
 -- === END: 135958 ===
 
 -- === ENTRY: 144826 ===
--- generated: eab58bc5ad4d
+-- generated: f93349579141
 NS.RegisterNamedMob(144826, {
     name = "Man-Eater",
     subtitle = "Toad",
@@ -26904,7 +26249,6 @@ NS.RegisterNamedMob(144826, {
         { "Status", "Killable" },
     },
     summary = [=[Man-Eater is a toad located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286546,
@@ -26918,7 +26262,7 @@ NS.RegisterNamedMob(144826, {
 -- === END: 144826 ===
 
 -- === ENTRY: 138387 ===
--- generated: edd4b7066a56
+-- generated: db0c1ceaa0a2
 NS.RegisterNamedMob(138387, {
     name = "Mangol",
     subtitle = "Hozen",
@@ -26932,7 +26276,6 @@ NS.RegisterNamedMob(138387, {
         { "Status", "Killable" },
     },
     summary = [=[Mangol is a hozen located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244987,
@@ -26956,7 +26299,7 @@ NS.RegisterNamedMob(138387, {
 -- === END: 138387 ===
 
 -- === ENTRY: 146874 ===
--- generated: d52b8dbcb596
+-- generated: 2685bc4c654c
 NS.RegisterNamedMob(146874, {
     name = "Windcaller Mariah",
     subtitle = "Taunka · Mistscorn",
@@ -26971,7 +26314,6 @@ NS.RegisterNamedMob(146874, {
         { "Status", "Killable" },
     },
     summary = [=[Windcaller Mariah is a taunka located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224721,
@@ -27003,7 +26345,7 @@ NS.RegisterNamedMob(146874, {
 -- === END: 146874 ===
 
 -- === ENTRY: 139673 ===
--- generated: 6212b57aef52
+-- generated: 4f964172e4a5
 NS.RegisterNamedMob(139673, {
     name = "Many-Teeth",
     subtitle = "Gorloc · Dampscale tribe",
@@ -27018,7 +26360,6 @@ NS.RegisterNamedMob(139673, {
         { "Status", "Killable" },
     },
     summary = [=[Many-Teeth is a gorloc who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277077,
@@ -27054,7 +26395,7 @@ NS.RegisterNamedMob(139673, {
 -- === END: 139673 ===
 
 -- === ENTRY: 135935 ===
--- generated: fc85658f0c22
+-- generated: 317d0932db09
 NS.RegisterNamedMob(135935, {
     name = "Lord Magmarr",
     subtitle = "Magma giant",
@@ -27068,7 +26409,6 @@ NS.RegisterNamedMob(135935, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Magmarr is a magma giant located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270360,
@@ -27098,7 +26438,7 @@ NS.RegisterNamedMob(135935, {
 -- === END: 135935 ===
 
 -- === ENTRY: 139595 ===
--- generated: 6dbffd234167
+-- generated: 3e013ccdc3da
 NS.RegisterNamedMob(139595, {
     name = "High Guard Makag",
     subtitle = "Ogre",
@@ -27112,7 +26452,6 @@ NS.RegisterNamedMob(139595, {
         { "Status", "Killable" },
     },
     summary = [=[High Guard Makag is an ogre located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276991,
@@ -27135,7 +26474,7 @@ NS.RegisterNamedMob(139595, {
 -- === END: 139595 ===
 
 -- === ENTRY: 141056 ===
--- generated: 1c00ea7fde31
+-- generated: 33d5cfa29b3e
 NS.RegisterNamedMob(141056, {
     name = "Tide Lord Makuna",
     subtitle = "Naga lord · Spitefin",
@@ -27150,7 +26489,6 @@ NS.RegisterNamedMob(141056, {
         { "Status", "Killable" },
     },
     summary = [=[Tide Lord Makuna is a naga lord who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -27176,7 +26514,7 @@ NS.RegisterNamedMob(141056, {
 -- === END: 141056 ===
 
 -- === ENTRY: 146876 ===
--- generated: d3dc4cbdca30
+-- generated: 67a1b0bfede1
 NS.RegisterNamedMob(146876, {
     name = "Machitu the Brutal",
     subtitle = "Taunka · Mistscorn",
@@ -27191,7 +26529,6 @@ NS.RegisterNamedMob(146876, {
         { "Status", "Killable" },
     },
     summary = [=[Machitu the Brutal is a taunka located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270986,
@@ -27230,7 +26567,7 @@ NS.RegisterNamedMob(146876, {
 -- === END: 146876 ===
 
 -- === ENTRY: 139597 ===
--- generated: 1692672b7daa
+-- generated: 3b138cf2e1f5
 NS.RegisterNamedMob(139597, {
     name = "Oggog Magmafist",
     subtitle = "Ogre · Bloodfist",
@@ -27245,7 +26582,6 @@ NS.RegisterNamedMob(139597, {
         { "Status", "Killable" },
     },
     summary = [=[Oggog Magmafist is an ogre located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276993,
@@ -27264,7 +26600,7 @@ NS.RegisterNamedMob(139597, {
 -- === END: 139597 ===
 
 -- === ENTRY: 137058 ===
--- generated: 0c9ba4e63e16
+-- generated: 19a6b8362ca4
 NS.RegisterNamedMob(137058, {
     name = "Hexxer Magoda",
     subtitle = "Ice troll · Icetusk tribe",
@@ -27279,7 +26615,6 @@ NS.RegisterNamedMob(137058, {
         { "Status", "Killable" },
     },
     summary = [=[Hexxer Magoda is an ice troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274756,
@@ -27317,7 +26652,7 @@ NS.RegisterNamedMob(137058, {
 -- === END: 137058 ===
 
 -- === ENTRY: 140454 ===
--- generated: 92a694b9d2d8
+-- generated: 55d3e4317735
 NS.RegisterNamedMob(140454, {
     name = "Many-Braids the Elder",
     subtitle = "Musken",
@@ -27331,7 +26666,6 @@ NS.RegisterNamedMob(140454, {
         { "Status", "Killable" },
     },
     summary = [=[Many-Braids the Elder is a musken located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275611,
@@ -27357,7 +26691,7 @@ NS.RegisterNamedMob(140454, {
 -- === END: 140454 ===
 
 -- === ENTRY: 139411 ===
--- generated: 8b76bbc5b32f
+-- generated: b50a6a098174
 NS.RegisterNamedMob(139411, {
     name = "Many-Fangs",
     subtitle = "Saurok · Mirelurk",
@@ -27372,7 +26706,6 @@ NS.RegisterNamedMob(139411, {
         { "Status", "Killable" },
     },
     summary = [=[Many-Fangs is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277907,
@@ -27408,7 +26741,7 @@ NS.RegisterNamedMob(139411, {
 -- === END: 139411 ===
 
 -- === ENTRY: 139591 ===
--- generated: 431887bc29a2
+-- generated: a2f4a2f31c38
 NS.RegisterNamedMob(139591, {
     name = "Oronn Many-Tongues",
     subtitle = "Ogre · Bloodfist",
@@ -27423,7 +26756,6 @@ NS.RegisterNamedMob(139591, {
         { "Status", "Killable" },
     },
     summary = [=[Oronn Many-Tongues is an ogre located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164307,
@@ -27447,7 +26779,7 @@ NS.RegisterNamedMob(139591, {
 -- === END: 139591 ===
 
 -- === ENTRY: 139767 ===
--- generated: 85d5c2fa6d13
+-- generated: 5cd64ba687c4
 NS.RegisterNamedMob(139767, {
     name = "\"Spyglass\" Marie",
     subtitle = "Human · Rotting Mire pirates",
@@ -27462,7 +26794,6 @@ NS.RegisterNamedMob(139767, {
         { "Status", "Killable" },
     },
     summary = [=["Spyglass" Marie is a human located in the Rotting Mire during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -27488,7 +26819,7 @@ NS.RegisterNamedMob(139767, {
 -- === END: 139767 ===
 
 -- === ENTRY: 136879 ===
--- generated: c2b58d2ba8c7
+-- generated: 31c82ca92756
 NS.RegisterNamedMob(136879, {
     name = "Lava-Eater Mabutu",
     subtitle = "Pygmy · Oomgut",
@@ -27503,7 +26834,6 @@ NS.RegisterNamedMob(136879, {
         { "Status", "Killable" },
     },
     summary = [=[Lava-Eater Mabutu is a pygmy who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270365,
@@ -27524,7 +26854,7 @@ NS.RegisterNamedMob(136879, {
 -- === END: 136879 ===
 
 -- === ENTRY: 140764 ===
--- generated: 76f485579caf
+-- generated: ccd2243ea986
 NS.RegisterNamedMob(140764, {
     name = "Magma Giant (Molten Cay)",
     subtitle = "Magma giant",
@@ -27538,7 +26868,6 @@ NS.RegisterNamedMob(140764, {
         { "Status", "Killable" },
     },
     summary = [=[Magma Giant is a magma giant located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270285,
@@ -27559,7 +26888,7 @@ NS.RegisterNamedMob(140764, {
 -- === END: 140764 ===
 
 -- === ENTRY: 145977 ===
--- generated: f76a4d85a0b2
+-- generated: c77d0bd17189
 NS.RegisterNamedMob(145977, {
     name = "Mammoth Stonehide",
     subtitle = "Moose",
@@ -27573,7 +26902,6 @@ NS.RegisterNamedMob(145977, {
         { "Status", "Killable" },
     },
     summary = [=[Mammoth Stonehides are moose found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -27592,7 +26920,7 @@ NS.RegisterNamedMob(145977, {
 -- === END: 145977 ===
 
 -- === ENTRY: 151688 ===
--- generated: e02b30978bcf
+-- generated: 654eb876072b
 NS.RegisterNamedMob(151688, {
     name = "Melonsmasher",
     subtitle = "Virmen · Stinkfur",
@@ -27607,7 +26935,6 @@ NS.RegisterNamedMob(151688, {
         { "Status", "Killable" },
     },
     summary = [=[Melonsmasher is a virmen located in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294510,
@@ -27628,7 +26955,7 @@ NS.RegisterNamedMob(151688, {
 -- === END: 151688 ===
 
 -- === ENTRY: 139600 ===
--- generated: ecc5abf697ee
+-- generated: e41413945e29
 NS.RegisterNamedMob(139600, {
     name = "Maruk the Volcano",
     subtitle = "Ogre · Bloodfist",
@@ -27643,7 +26970,6 @@ NS.RegisterNamedMob(139600, {
         { "Status", "Killable" },
     },
     summary = [=[Maruk the Volcano is an ogre located in Molten Cay.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277001,
@@ -27674,7 +27000,7 @@ NS.RegisterNamedMob(139600, {
 -- === END: 139600 ===
 
 -- === ENTRY: 139755 ===
--- generated: 4e6bb762a406
+-- generated: aacf57741442
 NS.RegisterNamedMob(139755, {
     name = "First Mate McNally",
     subtitle = "Human",
@@ -27688,7 +27014,6 @@ NS.RegisterNamedMob(139755, {
         { "Status", "Killable" },
     },
     summary = [=[First Mate McNally is a human located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -27712,7 +27037,7 @@ NS.RegisterNamedMob(139755, {
 -- === END: 139755 ===
 
 -- === ENTRY: 139396 ===
--- generated: a77f72e82625
+-- generated: 9df674fc6f65
 NS.RegisterNamedMob(139396, {
     name = "Mirelurk Guardian",
     subtitle = "Saurok · Mirelurk",
@@ -27727,7 +27052,6 @@ NS.RegisterNamedMob(139396, {
         { "Status", "Killable" },
     },
     summary = [=[Mirelurk Guardians are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277922,
@@ -27748,7 +27072,7 @@ NS.RegisterNamedMob(139396, {
 -- === END: 139396 ===
 
 -- === ENTRY: 139394 ===
--- generated: 3bff5b7b75c7
+-- generated: 890dd8c7c3e0
 NS.RegisterNamedMob(139394, {
     name = "Mirelurk Bog Priest",
     subtitle = "Saurok · Mirelurk",
@@ -27763,7 +27087,6 @@ NS.RegisterNamedMob(139394, {
         { "Status", "Killable" },
     },
     summary = [=[Mirelurk Bog Priests are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277974,
@@ -27789,7 +27112,7 @@ NS.RegisterNamedMob(139394, {
 -- === END: 139394 ===
 
 -- === ENTRY: 139397 ===
--- generated: d2b8ee861e15
+-- generated: 7954cb30e437
 NS.RegisterNamedMob(139397, {
     name = "Mirelurk Lurker",
     subtitle = "Saurok · Mirelurk",
@@ -27804,7 +27127,6 @@ NS.RegisterNamedMob(139397, {
         { "Status", "Killable" },
     },
     summary = [=[Mirelurk Lurkers are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277989,
@@ -27823,7 +27145,7 @@ NS.RegisterNamedMob(139397, {
 -- === END: 139397 ===
 
 -- === ENTRY: 139393 ===
--- generated: 09a849de8253
+-- generated: 1662e5e8f522
 NS.RegisterNamedMob(139393, {
     name = "Mirelurk Clutchguard",
     subtitle = "Saurok · Mirelurk",
@@ -27838,7 +27160,6 @@ NS.RegisterNamedMob(139393, {
         { "Status", "Killable" },
     },
     summary = [=[Mirelurk Clutchguards are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277922,
@@ -27866,7 +27187,7 @@ NS.RegisterNamedMob(139393, {
 -- === END: 139393 ===
 
 -- === ENTRY: 139400 ===
--- generated: b9585cedf9bb
+-- generated: bd13ec3e5a7c
 NS.RegisterNamedMob(139400, {
     name = "Mirelurk Rivercaller",
     subtitle = "Saurok · Mirelurk",
@@ -27881,7 +27202,6 @@ NS.RegisterNamedMob(139400, {
         { "Status", "Killable" },
     },
     summary = [=[Mirelurk Rivercallers are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277974,
@@ -27900,7 +27220,7 @@ NS.RegisterNamedMob(139400, {
 -- === END: 139400 ===
 
 -- === ENTRY: 139398 ===
--- generated: 3a349994a97d
+-- generated: ce8099f82458
 NS.RegisterNamedMob(139398, {
     name = "Mirelurk Assassin",
     subtitle = "Saurok · Mirelurk",
@@ -27915,7 +27235,6 @@ NS.RegisterNamedMob(139398, {
         { "Status", "Killable" },
     },
     summary = [=[Mirelurk Assassins are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277907,
@@ -27934,7 +27253,7 @@ NS.RegisterNamedMob(139398, {
 -- === END: 139398 ===
 
 -- === ENTRY: 139404 ===
--- generated: fb6b00cacfbb
+-- generated: e47baa44b545
 NS.RegisterNamedMob(139404, {
     name = "High Prophet Massas",
     subtitle = "Saurok",
@@ -27948,7 +27267,6 @@ NS.RegisterNamedMob(139404, {
         { "Status", "Killable" },
     },
     summary = [=[High Prophet Massas is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277824,
@@ -27995,7 +27313,7 @@ NS.RegisterNamedMob(137283, {
 -- === END: 137283 ===
 
 -- === ENTRY: 139395 ===
--- generated: 141e32254864
+-- generated: 718b28608703
 NS.RegisterNamedMob(139395, {
     name = "Mirelurk Bogtender",
     subtitle = "Saurok · Mirelurk",
@@ -28010,7 +27328,6 @@ NS.RegisterNamedMob(139395, {
         { "Status", "Killable" },
     },
     summary = [=[Mirelurk Bogtenders are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277974,
@@ -28024,7 +27341,7 @@ NS.RegisterNamedMob(139395, {
 -- === END: 139395 ===
 
 -- === ENTRY: 136048 ===
--- generated: a280bab2185a
+-- generated: 16899f069655
 NS.RegisterNamedMob(136048, {
     name = "Lord Mercurius",
     subtitle = "Mercury elemental",
@@ -28038,7 +27355,6 @@ NS.RegisterNamedMob(136048, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Mercurius is a mercury elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270814,
@@ -28062,7 +27378,7 @@ NS.RegisterNamedMob(136048, {
 -- === END: 136048 ===
 
 -- === ENTRY: 146109 ===
--- generated: 44b467b0249a
+-- generated: c5dfce24f1c2
 NS.RegisterNamedMob(146109, {
     name = "Midnight Charger",
     subtitle = "Moose",
@@ -28076,7 +27392,6 @@ NS.RegisterNamedMob(146109, {
         { "Status", "Killable" },
     },
     summary = [=[Midnight Charger is a moose located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197719,
@@ -28095,7 +27410,7 @@ NS.RegisterNamedMob(146109, {
 -- === END: 146109 ===
 
 -- === ENTRY: 139805 ===
--- generated: d0a01eac9d1c
+-- generated: d4ab77691644
 NS.RegisterNamedMob(139805, {
     name = "Mechanical Guardhound",
     subtitle = "Mechanical wolf · Venture Company",
@@ -28110,7 +27425,6 @@ NS.RegisterNamedMob(139805, {
         { "Status", "Destroyable" },
     },
     summary = [=[Mechanical Guardhounds are mechanical wolves located on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274968,
@@ -28131,7 +27445,7 @@ NS.RegisterNamedMob(139805, {
 -- === END: 139805 ===
 
 -- === ENTRY: 139399 ===
--- generated: 0e67e480da57
+-- generated: f9f824bf4f77
 NS.RegisterNamedMob(139399, {
     name = "Mirelurk Basher",
     subtitle = "Saurok · Mirelurk",
@@ -28146,7 +27460,6 @@ NS.RegisterNamedMob(139399, {
         { "Status", "Killable" },
     },
     summary = [=[Mirelurk Bashers are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -28165,7 +27478,7 @@ NS.RegisterNamedMob(139399, {
 -- === END: 139399 ===
 
 -- === ENTRY: 139413 ===
--- generated: b02ada419534
+-- generated: 6fc14a47e1b2
 NS.RegisterNamedMob(139413, {
     name = "Mirelurk Oasis-Speaker",
     subtitle = "Saurok · Mirelurk",
@@ -28179,7 +27492,6 @@ NS.RegisterNamedMob(139413, {
         { "Location", "Molten Cay" },
     },
     summary = [=[Mirelurk Oasis-Speakers are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233421,
@@ -28223,7 +27535,7 @@ NS.RegisterNamedMob(139413, {
 -- === END: 139413 ===
 
 -- === ENTRY: 140991 ===
--- generated: 1906033be1ee
+-- generated: 4377f5ecffd1
 NS.RegisterNamedMob(140991, {
     name = "Marrowbore",
     subtitle = "Jormungar",
@@ -28237,7 +27549,6 @@ NS.RegisterNamedMob(140991, {
         { "Status", "Killable" },
     },
     summary = [=[Marrowbore is a jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275960,
@@ -28263,7 +27574,7 @@ NS.RegisterNamedMob(140991, {
 -- === END: 140991 ===
 
 -- === ENTRY: 146864 ===
--- generated: 935e7b4b4ec6
+-- generated: e556672884e4
 NS.RegisterNamedMob(146864, {
     name = "Mistscorn Earthbinder",
     subtitle = "Taunka · Mistscorn",
@@ -28278,7 +27589,6 @@ NS.RegisterNamedMob(146864, {
         { "Status", "Killable" },
     },
     summary = [=[Mistscorn Earthbinders are taunka located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270959,
@@ -28292,7 +27602,7 @@ NS.RegisterNamedMob(146864, {
 -- === END: 146864 ===
 
 -- === ENTRY: 139587 ===
--- generated: f74555d68888
+-- generated: 0b1916b40218
 NS.RegisterNamedMob(139587, {
     name = "Mo'gosh Arcanist",
     subtitle = "Ogre · Mo'gosh",
@@ -28307,7 +27617,6 @@ NS.RegisterNamedMob(139587, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'gosh Arcanists are ogres located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277017,
@@ -28326,7 +27635,7 @@ NS.RegisterNamedMob(139587, {
 -- === END: 139587 ===
 
 -- === ENTRY: 146860 ===
--- generated: 5c2574c66028
+-- generated: 99752c0f2ee2
 NS.RegisterNamedMob(146860, {
     name = "Mistscorn Marauder",
     subtitle = "Taunka · Mistscorn",
@@ -28341,7 +27650,6 @@ NS.RegisterNamedMob(146860, {
         { "Status", "Killable" },
     },
     summary = [=[Mistscorn Marauders are taunka located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -28360,7 +27668,7 @@ NS.RegisterNamedMob(146860, {
 -- === END: 146860 ===
 
 -- === ENTRY: 146862 ===
--- generated: b62c0a67434a
+-- generated: f58088ba9879
 NS.RegisterNamedMob(146862, {
     name = "Mistscorn Subjugator",
     subtitle = "Taunka · Mistscorn",
@@ -28375,7 +27683,6 @@ NS.RegisterNamedMob(146862, {
         { "Status", "Killable" },
     },
     summary = [=[Mistscorn Subjugators are taunka located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263344,
@@ -28391,7 +27698,7 @@ NS.RegisterNamedMob(146862, {
 -- === END: 146862 ===
 
 -- === ENTRY: 139231 ===
--- generated: d361229cec23
+-- generated: 0be14637f11e
 NS.RegisterNamedMob(139231, {
     name = "Mirewood the Trampler",
     subtitle = "Ancient",
@@ -28405,7 +27712,6 @@ NS.RegisterNamedMob(139231, {
         { "Status", "Killable" },
     },
     summary = [=[Mirewood the Trampler is an ancient located in the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278202,
@@ -28438,7 +27744,7 @@ NS.RegisterNamedMob(139231, {
 -- === END: 139231 ===
 
 -- === ENTRY: 149354 ===
--- generated: 1f1b9accada8
+-- generated: 320a3b55b4be
 NS.RegisterNamedMob(149354, {
     name = "Monstrous Azergem Crystalback",
     subtitle = "Shale spider",
@@ -28454,7 +27760,6 @@ NS.RegisterNamedMob(149354, {
     summary = [=[
         Monstrous Azergem Crystalbacks are Azerite shale spiders who can be encountered on Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -28499,7 +27804,7 @@ NS.RegisterNamedMob(139586, {
 -- === END: 139586 ===
 
 -- === ENTRY: 139392 ===
--- generated: fbb55e29b7ba
+-- generated: 9810fc70e00c
 NS.RegisterNamedMob(139392, {
     name = "Mirelurk Saurok",
     subtitle = "Saurok · Mirelurk",
@@ -28514,7 +27819,6 @@ NS.RegisterNamedMob(139392, {
         { "Status", "Killable" },
     },
     summary = [=[Mirelurk Saurok are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277901,
@@ -28528,7 +27832,7 @@ NS.RegisterNamedMob(139392, {
 -- === END: 139392 ===
 
 -- === ENTRY: 139579 ===
--- generated: 9fc7819469b5
+-- generated: ec2b3ea47d9b
 NS.RegisterNamedMob(139579, {
     name = "Mo'gosh Ogre",
     subtitle = "Ogre · Mo'gosh",
@@ -28543,7 +27847,6 @@ NS.RegisterNamedMob(139579, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'gosh Ogres are ogres located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -28557,7 +27860,7 @@ NS.RegisterNamedMob(139579, {
 -- === END: 139579 ===
 
 -- === ENTRY: 146867 ===
--- generated: fe71e915187f
+-- generated: 4e142bd87c81
 NS.RegisterNamedMob(146867, {
     name = "Mistscorn Sharphorn",
     subtitle = "Taunka · Mistscorn",
@@ -28572,7 +27875,6 @@ NS.RegisterNamedMob(146867, {
         { "Status", "Killable" },
     },
     summary = [=[Mistscorn Sharphorns are taunka located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -28586,7 +27888,7 @@ NS.RegisterNamedMob(146867, {
 -- === END: 146867 ===
 
 -- === ENTRY: 123282 ===
--- generated: 7f4c279af193
+-- generated: d917e6e2a919
 NS.RegisterNamedMob(123282, {
     name = "Warlord Mo'gosh",
     subtitle = "Ogre · Mo'gosh",
@@ -28601,7 +27903,6 @@ NS.RegisterNamedMob(123282, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Mo'gosh is an ogre located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274778,
@@ -28620,7 +27921,7 @@ NS.RegisterNamedMob(123282, {
 -- === END: 123282 ===
 
 -- === ENTRY: 140171 ===
--- generated: 96e12e11395d
+-- generated: c81456033443
 NS.RegisterNamedMob(140171, {
     name = "Mistfur",
     subtitle = "Gorilla · Knucklebump",
@@ -28635,7 +27936,6 @@ NS.RegisterNamedMob(140171, {
         { "Status", "Killable" },
     },
     summary = [=[Mistfur is a gorilla located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275366,
@@ -28659,7 +27959,7 @@ NS.RegisterNamedMob(140171, {
 -- === END: 140171 ===
 
 -- === ENTRY: 135924 ===
--- generated: b72fba878631
+-- generated: 8fe1ce0289c6
 NS.RegisterNamedMob(135924, {
     name = "Molten Fury (Island Expedition)",
     subtitle = "Fire elemental",
@@ -28673,7 +27973,6 @@ NS.RegisterNamedMob(135924, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Fury is a fire elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270264,
@@ -28689,7 +27988,7 @@ NS.RegisterNamedMob(135924, {
 -- === END: 135924 ===
 
 -- === ENTRY: 123279 ===
--- generated: 154ae09d20bd
+-- generated: 00407a7c4c53
 NS.RegisterNamedMob(123279, {
     name = "Mo'gosh Mystic",
     subtitle = "Ogre · Mo'gosh",
@@ -28704,7 +28003,6 @@ NS.RegisterNamedMob(123279, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'gosh Mystics are ogres located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277012,
@@ -28723,7 +28021,7 @@ NS.RegisterNamedMob(123279, {
 -- === END: 123279 ===
 
 -- === ENTRY: 146863 ===
--- generated: 3428f60f675f
+-- generated: ea56bbb65c6e
 NS.RegisterNamedMob(146863, {
     name = "Mistscorn Ravager",
     subtitle = "Taunka · Mistscorn",
@@ -28738,7 +28036,6 @@ NS.RegisterNamedMob(146863, {
         { "Status", "Killable" },
     },
     summary = [=[Mistscorn Ravagers are taunka located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272664,
@@ -28757,7 +28054,7 @@ NS.RegisterNamedMob(146863, {
 -- === END: 146863 ===
 
 -- === ENTRY: 123281 ===
--- generated: 2116692b318a
+-- generated: 9bbd50c52575
 NS.RegisterNamedMob(123281, {
     name = "Mo'gosh Brute",
     subtitle = "Ogre · Mo'gosh",
@@ -28772,7 +28069,6 @@ NS.RegisterNamedMob(123281, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'gosh Brutes are ogres located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276991,
@@ -28788,7 +28084,7 @@ NS.RegisterNamedMob(123281, {
 -- === END: 123281 ===
 
 -- === ENTRY: 123280 ===
--- generated: 7f503517b437
+-- generated: a5939bb8696d
 NS.RegisterNamedMob(123280, {
     name = "Mo'gosh Magi",
     subtitle = "Ogre · Mo'gosh",
@@ -28803,7 +28099,6 @@ NS.RegisterNamedMob(123280, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'gosh Magi are ogres located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277009,
@@ -28817,7 +28112,7 @@ NS.RegisterNamedMob(123280, {
 -- === END: 123280 ===
 
 -- === ENTRY: 138660 ===
--- generated: 174705474975
+-- generated: 889279807eab
 NS.RegisterNamedMob(138660, {
     name = "Mist Hound",
     subtitle = "Skeletal hound",
@@ -28831,7 +28126,6 @@ NS.RegisterNamedMob(138660, {
         { "Status", "Killable" },
     },
     summary = [=[Mist Hounds are skeletal hounds located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277037,
@@ -28850,7 +28144,7 @@ NS.RegisterNamedMob(138660, {
 -- === END: 138660 ===
 
 -- === ENTRY: 123278 ===
--- generated: 0efb2987bfa1
+-- generated: fe9651233676
 NS.RegisterNamedMob(123278, {
     name = "Mo'gosh Warmonger",
     subtitle = "Ogre · Mo'gosh",
@@ -28865,7 +28159,6 @@ NS.RegisterNamedMob(123278, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'gosh Warmongers are ogres located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -28888,7 +28181,7 @@ NS.RegisterNamedMob(123278, {
 -- === END: 123278 ===
 
 -- === ENTRY: 140838 ===
--- generated: d8c1b8f1a96b
+-- generated: 52514a8415df
 NS.RegisterNamedMob(140838, {
     name = "Mischievous Flood",
     subtitle = "Pandaren spirit",
@@ -28902,7 +28195,6 @@ NS.RegisterNamedMob(140838, {
         { "Status", "Killable" },
     },
     summary = [=[Mischievous Floods are pandaren spirits found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275865,
@@ -28928,7 +28220,7 @@ NS.RegisterNamedMob(140838, {
 -- === END: 140838 ===
 
 -- === ENTRY: 136012 ===
--- generated: e95d2264c757
+-- generated: 90f386844ffe
 NS.RegisterNamedMob(136012, {
     name = "Mountanus the Immovable",
     subtitle = "Earth fury",
@@ -28942,7 +28234,6 @@ NS.RegisterNamedMob(136012, {
         { "Status", "Killable" },
     },
     summary = [=[Mountanus the Immovable is an earth fury located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -28961,7 +28252,7 @@ NS.RegisterNamedMob(136012, {
 -- === END: 136012 ===
 
 -- === ENTRY: 138987 ===
--- generated: 52ddb59a0cb0
+-- generated: 17613a548f83
 NS.RegisterNamedMob(138987, {
     name = "Muckfin High Oracle",
     subtitle = "Murloc · Muckfin",
@@ -28976,7 +28267,6 @@ NS.RegisterNamedMob(138987, {
         { "Status", "Killable" },
     },
     summary = [=[Muckfin High Oracles are murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -29010,7 +28300,7 @@ NS.RegisterNamedMob(138987, {
 -- === END: 138987 ===
 
 -- === ENTRY: 136863 ===
--- generated: b32e97f1414b
+-- generated: 51390dd22e9e
 NS.RegisterNamedMob(136863, {
     name = "Great Mota",
     subtitle = "Dire troll · Sandscalp tribe",
@@ -29025,7 +28315,6 @@ NS.RegisterNamedMob(136863, {
         { "Status", "Killable" },
     },
     summary = [=[Great Mota is a sand dire troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -29044,7 +28333,7 @@ NS.RegisterNamedMob(136863, {
 -- === END: 136863 ===
 
 -- === ENTRY: 139219 ===
--- generated: 3d1481db88d1
+-- generated: bf93ba14af79
 NS.RegisterNamedMob(139219, {
     name = "Nasira Morningfrost",
     subtitle = "Crystal dryad",
@@ -29058,7 +28347,6 @@ NS.RegisterNamedMob(139219, {
         { "Status", "Killable" },
     },
     summary = [=[Nasira Morningfrost is a crystal dryad located in the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278188,
@@ -29091,7 +28379,7 @@ NS.RegisterNamedMob(139219, {
 -- === END: 139219 ===
 
 -- === ENTRY: 137060 ===
--- generated: e8e14015dd28
+-- generated: f2033e1d8c72
 NS.RegisterNamedMob(137060, {
     name = "Dunecaster Mu'na",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -29106,7 +28394,6 @@ NS.RegisterNamedMob(137060, {
         { "Status", "Killable" },
     },
     summary = [=[Dunecaster Mu'na is a sand troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269901,
@@ -29147,7 +28434,7 @@ NS.RegisterNamedMob(137060, {
 -- === END: 137060 ===
 
 -- === ENTRY: 139694 ===
--- generated: ee0ebad2bdff
+-- generated: 49183a7042f1
 NS.RegisterNamedMob(139694, {
     name = "Mordshell",
     subtitle = "Makrura · Brineshell",
@@ -29162,7 +28449,6 @@ NS.RegisterNamedMob(139694, {
         { "Status", "Killable" },
     },
     summary = [=[Mordshell is a makrura who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276165,
@@ -29186,7 +28472,7 @@ NS.RegisterNamedMob(139694, {
 -- === END: 139694 ===
 
 -- === ENTRY: 138988 ===
--- generated: 75567b332854
+-- generated: 9ece17388352
 NS.RegisterNamedMob(138988, {
     name = "Mrgl-Eye",
     subtitle = "Murloc · Muckfin",
@@ -29201,7 +28487,6 @@ NS.RegisterNamedMob(138988, {
         { "Status", "Killable" },
     },
     summary = [=[Mrgl-Eye is a murloc who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277073,
@@ -29230,7 +28515,7 @@ NS.RegisterNamedMob(138988, {
 -- === END: 138988 ===
 
 -- === ENTRY: 136839 ===
--- generated: 5101926003c4
+-- generated: 1b73df9b49e7
 NS.RegisterNamedMob(136839, {
     name = "Mrogan",
     subtitle = "Dire troll · Icetusk tribe",
@@ -29245,7 +28530,6 @@ NS.RegisterNamedMob(136839, {
         { "Status", "Killable" },
     },
     summary = [=[Mrogan is an ice dire troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -29266,7 +28550,7 @@ NS.RegisterNamedMob(136839, {
 -- === END: 136839 ===
 
 -- === ENTRY: 134789 ===
--- generated: 57b82208b4f3
+-- generated: 740f57648ab2
 NS.RegisterNamedMob(134789, {
     name = "Monstrous Spineclaw (Island Expeditions)",
     subtitle = "Deepsea crab",
@@ -29280,7 +28564,6 @@ NS.RegisterNamedMob(134789, {
         { "Status", "Killable" },
     },
     summary = [=[Monstrous Spineclaws are deepsea crabs located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265583,
@@ -29299,7 +28582,7 @@ NS.RegisterNamedMob(134789, {
 -- === END: 134789 ===
 
 -- === ENTRY: 140828 ===
--- generated: c2348d84d73f
+-- generated: ed7c2a3fa6bd
 NS.RegisterNamedMob(140828, {
     name = "Morningdew",
     subtitle = "Sprite",
@@ -29313,7 +28596,6 @@ NS.RegisterNamedMob(140828, {
         { "Status", "Killable" },
     },
     summary = [=[Morningdew is a sprite located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244830,
@@ -29339,7 +28621,7 @@ NS.RegisterNamedMob(140828, {
 -- === END: 140828 ===
 
 -- === ENTRY: 152077 ===
--- generated: d04cf5b357e3
+-- generated: cb4b64204534
 NS.RegisterNamedMob(152077, {
     name = "Mooncaller Mozo'kas",
     subtitle = "Zandalari troll · Raptari",
@@ -29356,7 +28638,6 @@ NS.RegisterNamedMob(152077, {
     summary = [=[
         Mooncaller Mozo'kas is a Zandalari troll located in the Port of Zandalar in Dazar'alor. She and her Raptari team participate in Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292664,
@@ -29440,7 +28721,7 @@ NS.RegisterNamedMob(152077, {
 -- === END: 152077 ===
 
 -- === ENTRY: 139670 ===
--- generated: 29b628d44cd6
+-- generated: fb1f5ff5bb8b
 NS.RegisterNamedMob(139670, {
     name = "Morgok",
     subtitle = "Gorloc · Dampscale tribe",
@@ -29455,7 +28736,6 @@ NS.RegisterNamedMob(139670, {
         { "Status", "Killable" },
     },
     summary = [=[Morgok is a gorloc located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277109,
@@ -29490,7 +28770,7 @@ NS.RegisterNamedMob(139670, {
 -- === END: 139670 ===
 
 -- === ENTRY: 139601 ===
--- generated: 256472553b4b
+-- generated: 0a25fe325459
 NS.RegisterNamedMob(139601, {
     name = "High Shaman Morg",
     subtitle = "Ogre · Bloodfist",
@@ -29505,7 +28785,6 @@ NS.RegisterNamedMob(139601, {
         { "Status", "Killable" },
     },
     summary = [=[High Shaman Morg is an ogre located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164298,
@@ -29531,7 +28810,7 @@ NS.RegisterNamedMob(139601, {
 -- === END: 139601 ===
 
 -- === ENTRY: 139025 ===
--- generated: dc682ce2812f
+-- generated: 4b662c6fa2a4
 NS.RegisterNamedMob(139025, {
     name = "Moonsong (Island Expedition)",
     subtitle = "Wildkin",
@@ -29545,7 +28824,6 @@ NS.RegisterNamedMob(139025, {
         { "Status", "Killable" },
     },
     summary = [=[Moonsong is a wildkin located in Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -29566,7 +28844,7 @@ NS.RegisterNamedMob(139025, {
 -- === END: 139025 ===
 
 -- === ENTRY: 140426 ===
--- generated: e12da43f1227
+-- generated: d8890f408529
 NS.RegisterNamedMob(140426, {
     name = "Moonbeard",
     subtitle = "Goat",
@@ -29580,7 +28858,6 @@ NS.RegisterNamedMob(140426, {
         { "Status", "Killable" },
     },
     summary = [=[Moonbeard is a goat located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -29604,7 +28881,7 @@ NS.RegisterNamedMob(140426, {
 -- === END: 140426 ===
 
 -- === ENTRY: 135720 ===
--- generated: df0a0978e73e
+-- generated: dd815ecdfa8a
 NS.RegisterNamedMob(135720, {
     name = "Moon-Touched Huntress",
     subtitle = "Nightsaber",
@@ -29618,7 +28895,6 @@ NS.RegisterNamedMob(135720, {
         { "Status", "Killable" },
     },
     summary = [=[Moon-Touched Huntress is a nightsaber located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -29652,7 +28928,7 @@ NS.RegisterNamedMob(135720, {
 -- === END: 135720 ===
 
 -- === ENTRY: 140248 ===
--- generated: 805469e219d1
+-- generated: 4f4dc0bfdaae
 NS.RegisterNamedMob(140248, {
     name = "Moonchaser the Swift",
     subtitle = "Stag",
@@ -29666,7 +28942,6 @@ NS.RegisterNamedMob(140248, {
         { "Status", "Killable" },
     },
     summary = [=[Moonchaser the Swift is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -29690,7 +28965,7 @@ NS.RegisterNamedMob(140248, {
 -- === END: 140248 ===
 
 -- === ENTRY: 135723 ===
--- generated: 531473e1a4c2
+-- generated: 28445790bf42
 NS.RegisterNamedMob(135723, {
     name = "Moonclaw (Island Expedition)",
     subtitle = "Nightsaber",
@@ -29704,7 +28979,6 @@ NS.RegisterNamedMob(135723, {
         { "Status", "Killable" },
     },
     summary = [=[Moonclaw is a nightsaber located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -29738,7 +29012,7 @@ NS.RegisterNamedMob(135723, {
 -- === END: 135723 ===
 
 -- === ENTRY: 145060 ===
--- generated: 9fed86d9797b
+-- generated: c258f7cad881
 NS.RegisterNamedMob(145060, {
     name = "Monstrous Shadefeather",
     subtitle = "Dread raven",
@@ -29752,7 +29026,6 @@ NS.RegisterNamedMob(145060, {
         { "Status", "Killable" },
     },
     summary = [=[Monstrous Shadefeathers are dread ravens found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 287174,
@@ -29771,7 +29044,7 @@ NS.RegisterNamedMob(145060, {
 -- === END: 145060 ===
 
 -- === ENTRY: 132424 ===
--- generated: 70d19156f7e5
+-- generated: 0ad7f098ee24
 NS.RegisterNamedMob(132424, {
     name = "Mudwhisker Runt",
     subtitle = "Kobold · Mudwhisker",
@@ -29786,7 +29059,6 @@ NS.RegisterNamedMob(132424, {
         { "Status", "Killable" },
     },
     summary = [=[Mudwhisker Runts are kobolds located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261193,
@@ -29800,7 +29072,7 @@ NS.RegisterNamedMob(132424, {
 -- === END: 132424 ===
 
 -- === ENTRY: 135843 ===
--- generated: e10df31abc17
+-- generated: e68cf065db1a
 NS.RegisterNamedMob(135843, {
     name = "Lord Mudal",
     subtitle = "Djinn",
@@ -29814,7 +29086,6 @@ NS.RegisterNamedMob(135843, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Mudal is a djinn located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270205,
@@ -29838,7 +29109,7 @@ NS.RegisterNamedMob(135843, {
 -- === END: 135843 ===
 
 -- === ENTRY: 132431 ===
--- generated: d239a284c3ef
+-- generated: afa63cc56ab7
 NS.RegisterNamedMob(132431, {
     name = "Mudwhisker Earthtosser",
     subtitle = "Kobold · Mudwhisker",
@@ -29853,7 +29124,6 @@ NS.RegisterNamedMob(132431, {
         { "Status", "Killable" },
     },
     summary = [=[Mudwhisker Earthtossers are kobolds located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270241,
@@ -29872,7 +29142,7 @@ NS.RegisterNamedMob(132431, {
 -- === END: 132431 ===
 
 -- === ENTRY: 132446 ===
--- generated: 94ae9f159afc
+-- generated: 1232ff7bb7d8
 NS.RegisterNamedMob(132446, {
     name = "Mudwhisker Taskmaster",
     subtitle = "Kobold · Mudwhisker",
@@ -29887,7 +29157,6 @@ NS.RegisterNamedMob(132446, {
         { "Status", "Killable" },
     },
     summary = [=[Mudwhisker Taskmasters are kobolds located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -29901,7 +29170,7 @@ NS.RegisterNamedMob(132446, {
 -- === END: 132446 ===
 
 -- === ENTRY: 132429 ===
--- generated: 36f7a1ff18f7
+-- generated: 9bc8751c7fc3
 NS.RegisterNamedMob(132429, {
     name = "Mudwhisker Kobold",
     subtitle = "Kobold · Mudwhisker",
@@ -29916,7 +29185,6 @@ NS.RegisterNamedMob(132429, {
         { "Status", "Killable" },
     },
     summary = [=[Mudwhisker Kobolds are kobolds located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261179,
@@ -29930,7 +29198,7 @@ NS.RegisterNamedMob(132429, {
 -- === END: 132429 ===
 
 -- === ENTRY: 139671 ===
--- generated: 4c35eebe5027
+-- generated: befbbbdc2078
 NS.RegisterNamedMob(139671, {
     name = "Sharkslayer Mugluk",
     subtitle = "Gorloc · Dampscale tribe",
@@ -29945,7 +29213,6 @@ NS.RegisterNamedMob(139671, {
         { "Status", "Killable" },
     },
     summary = [=[Sharkslayer Mugluk is a gorloc located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277073,
@@ -29968,7 +29235,7 @@ NS.RegisterNamedMob(139671, {
 -- === END: 139671 ===
 
 -- === ENTRY: 138979 ===
--- generated: c4389bbed86e
+-- generated: 3be671850fc5
 NS.RegisterNamedMob(138979, {
     name = "Muckfin Tidecaller",
     subtitle = "Murloc · Muckfin",
@@ -29983,7 +29250,6 @@ NS.RegisterNamedMob(138979, {
         { "Status", "Killable" },
     },
     summary = [=[Muckfin Tidecallers are murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -30004,7 +29270,7 @@ NS.RegisterNamedMob(138979, {
 -- === END: 138979 ===
 
 -- === ENTRY: 138982 ===
--- generated: aab28403cdc4
+-- generated: c7c4a6c2329c
 NS.RegisterNamedMob(138982, {
     name = "Muckfin Murloc",
     subtitle = "Murloc · Muckfin",
@@ -30019,7 +29285,6 @@ NS.RegisterNamedMob(138982, {
         { "Status", "Killable" },
     },
     summary = [=[Muckfin Murlocs are murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -30033,7 +29298,7 @@ NS.RegisterNamedMob(138982, {
 -- === END: 138982 ===
 
 -- === ENTRY: 138983 ===
--- generated: e32bb3ed8aa2
+-- generated: 06a3a5bd04ed
 NS.RegisterNamedMob(138983, {
     name = "Muckfin Tidehunter",
     subtitle = "Murloc · Muckfin",
@@ -30048,7 +29313,6 @@ NS.RegisterNamedMob(138983, {
         { "Status", "Killable" },
     },
     summary = [=[Muckfin Tidehunters are murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274753,
@@ -30062,7 +29326,7 @@ NS.RegisterNamedMob(138983, {
 -- === END: 138983 ===
 
 -- === ENTRY: 136902 ===
--- generated: f3bda6fb7145
+-- generated: 291d7ddc18c9
 NS.RegisterNamedMob(136902, {
     name = "Mudwhisker Candlekeeper",
     subtitle = "Kobold · Mudwhisker",
@@ -30077,7 +29341,6 @@ NS.RegisterNamedMob(136902, {
         { "Status", "Killable" },
     },
     summary = [=[Mudwhisker Candlekeepers are kobolds located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270241,
@@ -30096,7 +29359,7 @@ NS.RegisterNamedMob(136902, {
 -- === END: 136902 ===
 
 -- === ENTRY: 132442 ===
--- generated: f7eeb5e4dc65
+-- generated: d04c00491f11
 NS.RegisterNamedMob(132442, {
     name = "Mudwhisker Digger",
     subtitle = "Kobold · Mudwhisker",
@@ -30111,7 +29374,6 @@ NS.RegisterNamedMob(132442, {
         { "Status", "Killable" },
     },
     summary = [=[Mudwhisker Diggers are kobolds located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261193,
@@ -30130,7 +29392,7 @@ NS.RegisterNamedMob(132442, {
 -- === END: 132442 ===
 
 -- === ENTRY: 132444 ===
--- generated: c9466cd7d0c6
+-- generated: d52656a294b3
 NS.RegisterNamedMob(132444, {
     name = "Mudwhisker Waxcaster",
     subtitle = "Kobold · Mudwhisker",
@@ -30145,7 +29407,6 @@ NS.RegisterNamedMob(132444, {
         { "Status", "Killable" },
     },
     summary = [=[Mudwhisker Waxcasters are kobolds located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270246,
@@ -30159,7 +29420,7 @@ NS.RegisterNamedMob(132444, {
 -- === END: 132444 ===
 
 -- === ENTRY: 138981 ===
--- generated: 48f70e90861a
+-- generated: 8cc704037baa
 NS.RegisterNamedMob(138981, {
     name = "Muckfin Oracle",
     subtitle = "Murloc · Muckfin",
@@ -30174,7 +29435,6 @@ NS.RegisterNamedMob(138981, {
         { "Status", "Killable" },
     },
     summary = [=[Muckfin Oracles are murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274087,
@@ -30209,7 +29469,7 @@ NS.RegisterNamedMob(138992, {
 -- === END: 138992 ===
 
 -- === ENTRY: 138980 ===
--- generated: 62cb1cda5e16
+-- generated: 3302eac9915c
 NS.RegisterNamedMob(138980, {
     name = "Muckfin Raider",
     subtitle = "Murloc · Muckfin",
@@ -30224,7 +29484,6 @@ NS.RegisterNamedMob(138980, {
         { "Status", "Killable" },
     },
     summary = [=[Muckfin Raiders are murlocs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -30243,7 +29502,7 @@ NS.RegisterNamedMob(138980, {
 -- === END: 138980 ===
 
 -- === ENTRY: 140183 ===
--- generated: b955e6e852ef
+-- generated: a0fd36a9f55b
 NS.RegisterNamedMob(140183, {
     name = "Old Muckhide",
     subtitle = "Helboar",
@@ -30257,7 +29516,6 @@ NS.RegisterNamedMob(140183, {
         { "Status", "Killable" },
     },
     summary = [=[Old Muckhide is a helboar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -30271,7 +29529,7 @@ NS.RegisterNamedMob(140183, {
 -- === END: 140183 ===
 
 -- === ENTRY: 140096 ===
--- generated: c5bdaf0ff1b7
+-- generated: 5719438b276f
 NS.RegisterNamedMob(140096, {
     name = "Mudsnout Boar",
     subtitle = "Boar",
@@ -30285,7 +29543,6 @@ NS.RegisterNamedMob(140096, {
         { "Status", "Killable" },
     },
     summary = [=[Mudsnout Boars are boars found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -30299,7 +29556,7 @@ NS.RegisterNamedMob(140096, {
 -- === END: 140096 ===
 
 -- === ENTRY: 140095 ===
--- generated: 3cad1b20b44b
+-- generated: 01abc869a377
 NS.RegisterNamedMob(140095, {
     name = "Mudsnout Gorer",
     subtitle = "Boar",
@@ -30313,7 +29570,6 @@ NS.RegisterNamedMob(140095, {
         { "Status", "Killable" },
     },
     summary = [=[Mudsnout Gorers are boars found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266286,
@@ -30347,7 +29603,7 @@ NS.RegisterNamedMob(132820, {
 -- === END: 132820 ===
 
 -- === ENTRY: 140094 ===
--- generated: a1347d6b8aac
+-- generated: 3f9b833fbab7
 NS.RegisterNamedMob(140094, {
     name = "Mudsnout Thornback",
     subtitle = "Boar",
@@ -30361,7 +29617,6 @@ NS.RegisterNamedMob(140094, {
         { "Status", "Killable" },
     },
     summary = [=[Mudsnout Thornbacks are boars found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -30375,7 +29630,7 @@ NS.RegisterNamedMob(140094, {
 -- === END: 140094 ===
 
 -- === ENTRY: 139387 ===
--- generated: 5249c2128574
+-- generated: c64293da6f7a
 NS.RegisterNamedMob(139387, {
     name = "Nassa the Cold-Blooded",
     subtitle = "Saurok",
@@ -30389,7 +29644,6 @@ NS.RegisterNamedMob(139387, {
         { "Status", "Killable" },
     },
     summary = [=[Nassa the Cold-Blooded is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277870,
@@ -30428,7 +29682,7 @@ NS.RegisterNamedMob(139387, {
 -- === END: 139387 ===
 
 -- === ENTRY: 146833 ===
--- generated: 567fdb8bef17
+-- generated: 7ca9f21124dd
 NS.RegisterNamedMob(146833, {
     name = "Necromancer Conjurer",
     subtitle = "Human",
@@ -30442,7 +29696,6 @@ NS.RegisterNamedMob(146833, {
         { "Status", "Killable" },
     },
     summary = [=[Necromancer Conjurers are humans located on the expedition islands. They summon Brittle Skeletons.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288210,
@@ -30461,7 +29714,7 @@ NS.RegisterNamedMob(146833, {
 -- === END: 146833 ===
 
 -- === ENTRY: 140065 ===
--- generated: 05554c4bd981
+-- generated: 6978ac0a2edc
 NS.RegisterNamedMob(140065, {
     name = "Muskhide",
     subtitle = "Bear",
@@ -30475,7 +29728,6 @@ NS.RegisterNamedMob(140065, {
         { "Status", "Killable" },
     },
     summary = [=[Muskhide is a bear located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275099,
@@ -30494,7 +29746,7 @@ NS.RegisterNamedMob(140065, {
 -- === END: 140065 ===
 
 -- === ENTRY: 151845 ===
--- generated: 54af25f2f415
+-- generated: 5fee029292d1
 NS.RegisterNamedMob(151845, {
     name = "Lieutenant N'ot",
     subtitle = "Orc · Kor'kron",
@@ -30509,7 +29761,6 @@ NS.RegisterNamedMob(151845, {
         { "Status", "Killable" },
     },
     summary = [=[Lieutenant N'ot is an orc ghost located in Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13737,
@@ -30542,7 +29793,7 @@ NS.RegisterNamedMob(151845, {
 -- === END: 151845 ===
 
 -- === ENTRY: 146834 ===
--- generated: f0794cc4e57f
+-- generated: adafb328c076
 NS.RegisterNamedMob(146834, {
     name = "Necromancer Master",
     subtitle = "Human",
@@ -30556,7 +29807,6 @@ NS.RegisterNamedMob(146834, {
         { "Status", "Killable" },
     },
     summary = [=[Necromancer Masters are humans located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288217,
@@ -30577,7 +29827,7 @@ NS.RegisterNamedMob(146834, {
 -- === END: 146834 ===
 
 -- === ENTRY: 139529 ===
--- generated: 7dae7d6fe047
+-- generated: 5b24bd462f52
 NS.RegisterNamedMob(139529, {
     name = "Muklai",
     subtitle = "Quilen · Stonebound",
@@ -30592,7 +29842,6 @@ NS.RegisterNamedMob(139529, {
         { "Status", "Killable" },
     },
     summary = [=[Muklai is a quilen encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -30611,7 +29860,7 @@ NS.RegisterNamedMob(139529, {
 -- === END: 139529 ===
 
 -- === ENTRY: 146832 ===
--- generated: 22a05d5c140e
+-- generated: 1513da64cb77
 NS.RegisterNamedMob(146832, {
     name = "Necromancer Disciple",
     subtitle = "Human",
@@ -30625,7 +29874,6 @@ NS.RegisterNamedMob(146832, {
         { "Status", "Killable" },
     },
     summary = [=[Necromancer Disciples are humans located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288210,
@@ -30639,7 +29887,7 @@ NS.RegisterNamedMob(146832, {
 -- === END: 146832 ===
 
 -- === ENTRY: 139349 ===
--- generated: 87033d5fdc35
+-- generated: 74c636af6d5a
 NS.RegisterNamedMob(139349, {
     name = "Grave-Caller Muja",
     subtitle = "Ice troll · Icetusk tribe",
@@ -30654,7 +29902,6 @@ NS.RegisterNamedMob(139349, {
         { "Status", "Killable" },
     },
     summary = [=[Grave-Caller Muja is an ice troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266144,
@@ -30692,7 +29939,7 @@ NS.RegisterNamedMob(139349, {
 -- === END: 139349 ===
 
 -- === ENTRY: 138565 ===
--- generated: fcab2287e301
+-- generated: d158380cbf0f
 NS.RegisterNamedMob(138565, {
     name = "My'lyth",
     subtitle = "N'raqi",
@@ -30706,7 +29953,6 @@ NS.RegisterNamedMob(138565, {
         { "Status", "Killable" },
     },
     summary = [=[My'lyth is a n'raqi located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -30734,7 +29980,7 @@ NS.RegisterNamedMob(138565, {
 -- === END: 138565 ===
 
 -- === ENTRY: 146873 ===
--- generated: 99a73e56da25
+-- generated: 0ac8f771e396
 NS.RegisterNamedMob(146873, {
     name = "Murderous Tempest",
     subtitle = "Air elemental",
@@ -30748,7 +29994,6 @@ NS.RegisterNamedMob(146873, {
         { "Status", "Killable" },
     },
     summary = [=[Murderous Tempest is an air elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57780,
@@ -30767,7 +30012,7 @@ NS.RegisterNamedMob(146873, {
 -- === END: 146873 ===
 
 -- === ENTRY: 140439 ===
--- generated: 4c87f6ffe802
+-- generated: 0c9ce592d845
 NS.RegisterNamedMob(140439, {
     name = "Muskflank Herdleader",
     subtitle = "Yak",
@@ -30781,7 +30026,6 @@ NS.RegisterNamedMob(140439, {
         { "Status", "Killable" },
     },
     summary = [=[Muskflank Herdleader is a yak located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275611,
@@ -30807,7 +30051,7 @@ NS.RegisterNamedMob(140439, {
 -- === END: 140439 ===
 
 -- === ENTRY: 146871 ===
--- generated: afbe56a0ef7b
+-- generated: 4687a30578af
 NS.RegisterNamedMob(146871, {
     name = "Matriarch Nas'naya",
     subtitle = "Taunka · Mistscorn",
@@ -30822,7 +30066,6 @@ NS.RegisterNamedMob(146871, {
         { "Status", "Killable" },
     },
     summary = [=[Matriarch Nas'naya is a taunka located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274087,
@@ -30858,7 +30101,7 @@ NS.RegisterNamedMob(146871, {
 -- === END: 146871 ===
 
 -- === ENTRY: 138431 ===
--- generated: abe907c5b85a
+-- generated: 866c63dce866
 NS.RegisterNamedMob(138431, {
     name = "Tidemistress Najula",
     subtitle = "Naga · Spitefin",
@@ -30873,7 +30116,6 @@ NS.RegisterNamedMob(138431, {
         { "Status", "Killable" },
     },
     summary = [=[Tidemistress Najula is a naga who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -30899,7 +30141,7 @@ NS.RegisterNamedMob(138431, {
 -- === END: 138431 ===
 
 -- === ENTRY: 140675 ===
--- generated: c31ca5ebf512
+-- generated: 1e0276a4cd0f
 NS.RegisterNamedMob(140675, {
     name = "Den Mother Mugo",
     subtitle = "Wendigo · Rockmane",
@@ -30914,7 +30156,6 @@ NS.RegisterNamedMob(140675, {
         { "Status", "Killable" },
     },
     summary = [=[Den Mother Mugo is a wendigo located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275680,
@@ -30968,7 +30209,7 @@ NS.RegisterNamedMob(137287, {
 -- === END: 137287 ===
 
 -- === ENTRY: 140441 ===
--- generated: b4dd54b1f15a
+-- generated: ebc1a5186f7f
 NS.RegisterNamedMob(140441, {
     name = "Muskflank Calf",
     subtitle = "Yak",
@@ -30982,7 +30223,6 @@ NS.RegisterNamedMob(140441, {
         { "Status", "Killable" },
     },
     summary = [=[Muskflank Calves are yaks found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275568,
@@ -30996,7 +30236,7 @@ NS.RegisterNamedMob(140441, {
 -- === END: 140441 ===
 
 -- === ENTRY: 140444 ===
--- generated: a4816e955e30
+-- generated: 82c92a7cdb5f
 NS.RegisterNamedMob(140444, {
     name = "Muskflank Bull",
     subtitle = "Yak",
@@ -31010,7 +30250,6 @@ NS.RegisterNamedMob(140444, {
         { "Status", "Killable" },
     },
     summary = [=[Muskflank Bulls are yaks found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275597,
@@ -31038,7 +30277,7 @@ NS.RegisterNamedMob(140444, {
 -- === END: 140444 ===
 
 -- === ENTRY: 140443 ===
--- generated: dfcec3e01e70
+-- generated: e6d01ecb11f0
 NS.RegisterNamedMob(140443, {
     name = "Muskflank Charger",
     subtitle = "Yak",
@@ -31052,7 +30291,6 @@ NS.RegisterNamedMob(140443, {
         { "Status", "Killable" },
     },
     summary = [=[Muskflank Chargers are yaks found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -31071,7 +30309,7 @@ NS.RegisterNamedMob(140443, {
 -- === END: 140443 ===
 
 -- === ENTRY: 140442 ===
--- generated: ef689f8dcd05
+-- generated: 44ebd546b72f
 NS.RegisterNamedMob(140442, {
     name = "Muskflank Yak",
     subtitle = "Yak",
@@ -31085,7 +30323,6 @@ NS.RegisterNamedMob(140442, {
         { "Status", "Killable" },
     },
     summary = [=[Muskflank Yaks are yaks found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -31106,7 +30343,7 @@ NS.RegisterNamedMob(140442, {
 -- === END: 140442 ===
 
 -- === ENTRY: 146119 ===
--- generated: 43491cf08f5e
+-- generated: ad36b89def08
 NS.RegisterNamedMob(146119, {
     name = "Needleback Brute",
     subtitle = "Porcupine",
@@ -31120,7 +30357,6 @@ NS.RegisterNamedMob(146119, {
         { "Status", "Killable" },
     },
     summary = [=[Needleback Brutes are porcupines found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256339,
@@ -31141,7 +30377,7 @@ NS.RegisterNamedMob(146119, {
 -- === END: 146119 ===
 
 -- === ENTRY: 139876 ===
--- generated: 3700627995c1
+-- generated: baf7dab84339
 NS.RegisterNamedMob(139876, {
     name = "Nightleech",
     subtitle = "Nerubian flyer",
@@ -31155,7 +30391,6 @@ NS.RegisterNamedMob(139876, {
         { "Status", "Killable" },
     },
     summary = [=[Nightleech is a nerubian flyer located in Skittering Hollow during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265735,
@@ -31174,7 +30409,7 @@ NS.RegisterNamedMob(139876, {
 -- === END: 139876 ===
 
 -- === ENTRY: 140337 ===
--- generated: 6ea69085baa7
+-- generated: f96981be9949
 NS.RegisterNamedMob(140337, {
     name = "Nightscale Hatchling",
     subtitle = "Wind serpent",
@@ -31188,7 +30423,6 @@ NS.RegisterNamedMob(140337, {
         { "Status", "Killable" },
     },
     summary = [=[Nightscale Hatchlings are wind serpents located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275340,
@@ -31202,7 +30436,7 @@ NS.RegisterNamedMob(140337, {
 -- === END: 140337 ===
 
 -- === ENTRY: 134904 ===
--- generated: 44b38d1961c5
+-- generated: 8e7aed97213c
 NS.RegisterNamedMob(134904, {
     name = "Nightlurker",
     subtitle = "Bone spider",
@@ -31216,7 +30450,6 @@ NS.RegisterNamedMob(134904, {
         { "Status", "Killable" },
     },
     summary = [=[Nightlurker is a bone spider located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265721,
@@ -31230,7 +30463,7 @@ NS.RegisterNamedMob(134904, {
 -- === END: 134904 ===
 
 -- === ENTRY: 138391 ===
--- generated: 1c7322083045
+-- generated: dce814a23a73
 NS.RegisterNamedMob(138391, {
     name = "Norko the Thrower",
     subtitle = "Hozen",
@@ -31244,7 +30477,6 @@ NS.RegisterNamedMob(138391, {
         { "Status", "Killable" },
     },
     summary = [=[Norko the Thrower is a hozen located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272379,
@@ -31267,7 +30499,7 @@ NS.RegisterNamedMob(138391, {
 -- === END: 138391 ===
 
 -- === ENTRY: 140335 ===
--- generated: 012093223073
+-- generated: 4dbe37db317c
 NS.RegisterNamedMob(140335, {
     name = "Nightscale Screecher",
     subtitle = "Wind serpent",
@@ -31281,7 +30513,6 @@ NS.RegisterNamedMob(140335, {
         { "Status", "Killable" },
     },
     summary = [=[Nightscale Screechers are wind serpents located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275340,
@@ -31305,7 +30536,7 @@ NS.RegisterNamedMob(140335, {
 -- === END: 140335 ===
 
 -- === ENTRY: 140334 ===
--- generated: 26004be31072
+-- generated: 79d71c5ad10f
 NS.RegisterNamedMob(140334, {
     name = "Nightscale Coilfang",
     subtitle = "Wind serpent",
@@ -31319,7 +30550,6 @@ NS.RegisterNamedMob(140334, {
         { "Status", "Killable" },
     },
     summary = [=[Nightscale Coilfangs are wind serpents located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275343,
@@ -31343,7 +30573,7 @@ NS.RegisterNamedMob(140334, {
 -- === END: 140334 ===
 
 -- === ENTRY: 140297 ===
--- generated: fff3c804963e
+-- generated: 1376ce99e611
 NS.RegisterNamedMob(140297, {
     name = "Nok-arak",
     subtitle = "Wolf",
@@ -31357,7 +30587,6 @@ NS.RegisterNamedMob(140297, {
         { "Status", "Killable" },
     },
     summary = [=[Nok-arak is a wolf located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275040,
@@ -31378,7 +30607,7 @@ NS.RegisterNamedMob(140297, {
 -- === END: 140297 ===
 
 -- === ENTRY: 138432 ===
--- generated: 1162d7526ee0
+-- generated: 70cbbece9a3b
 NS.RegisterNamedMob(138432, {
     name = "Tidemistress Nessa",
     subtitle = "Naga · Spitefin",
@@ -31393,7 +30622,6 @@ NS.RegisterNamedMob(138432, {
         { "Status", "Killable" },
     },
     summary = [=[Tidemistress Nessa is a naga who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -31430,7 +30658,7 @@ NS.RegisterNamedMob(138432, {
 -- === END: 138432 ===
 
 -- === ENTRY: 145928 ===
--- generated: 785a836dca1c
+-- generated: c12010e751ef
 NS.RegisterNamedMob(145928, {
     name = "Skavis Nightstalker",
     subtitle = "Worgen · Island pack",
@@ -31445,7 +30673,6 @@ NS.RegisterNamedMob(145928, {
         { "Status", "Killable" },
     },
     summary = [=[Skavis Nightstalker is a worgen located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275086,
@@ -31477,7 +30704,7 @@ NS.RegisterNamedMob(145928, {
 -- === END: 145928 ===
 
 -- === ENTRY: 138309 ===
--- generated: e0eae8f9761d
+-- generated: 653fe2ac378d
 NS.RegisterNamedMob(138309, {
     name = "Nibnub",
     subtitle = "Hozen · Saltfur tribe",
@@ -31492,7 +30719,6 @@ NS.RegisterNamedMob(138309, {
         { "Status", "Killable" },
     },
     summary = [=[Nibnub is a hozen located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255308,
@@ -31506,7 +30732,7 @@ NS.RegisterNamedMob(138309, {
 -- === END: 138309 ===
 
 -- === ENTRY: 136887 ===
--- generated: ac29de27b5e3
+-- generated: 1ba4744f41ed
 NS.RegisterNamedMob(136887, {
     name = "Needlemane",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -31521,7 +30747,6 @@ NS.RegisterNamedMob(136887, {
         { "Status", "Killable" },
     },
     summary = [=[Needlemane is a quilboar who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -31553,7 +30778,7 @@ NS.RegisterNamedMob(136887, {
 -- === END: 136887 ===
 
 -- === ENTRY: 118192 ===
--- generated: e5136053b15e
+-- generated: 1d326e877787
 NS.RegisterNamedMob(118192, {
     name = "Norgor",
     subtitle = "Ogre · Bloodfist",
@@ -31568,7 +30793,6 @@ NS.RegisterNamedMob(118192, {
         { "Status", "Killable" },
     },
     summary = [=[Norgor is an ogre captain of the Bloodfist located on the Molten Cay.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276992,
@@ -31603,7 +30827,7 @@ NS.RegisterNamedMob(118192, {
 -- === END: 118192 ===
 
 -- === ENTRY: 151686 ===
--- generated: 579ddbf7a7cf
+-- generated: 88825f6b47b7
 NS.RegisterNamedMob(151686, {
     name = "Nimblepaws the Thief",
     subtitle = "Virmen · Stinkfur",
@@ -31618,7 +30842,6 @@ NS.RegisterNamedMob(151686, {
         { "Status", "Killable" },
     },
     summary = [=[Nimblepaws the Thief is a virmen located in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294301,
@@ -31659,7 +30882,7 @@ NS.RegisterNamedMob(151686, {
 -- === END: 151686 ===
 
 -- === ENTRY: 140336 ===
--- generated: 23d587f85392
+-- generated: 4d50372a6bf3
 NS.RegisterNamedMob(140336, {
     name = "Nightscale Wind Serpent",
     subtitle = "Wind serpent",
@@ -31673,7 +30896,6 @@ NS.RegisterNamedMob(140336, {
         { "Status", "Killable" },
     },
     summary = [=[Nightscale Wind Serpents are wind serpents located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275340,
@@ -31692,7 +30914,7 @@ NS.RegisterNamedMob(140336, {
 -- === END: 140336 ===
 
 -- === ENTRY: 139024 ===
--- generated: 40a63c1c86e0
+-- generated: 56075b6ee585
 NS.RegisterNamedMob(139024, {
     name = "Nightfeather",
     subtitle = "Wildkin",
@@ -31706,7 +30928,6 @@ NS.RegisterNamedMob(139024, {
         { "Status", "Killable" },
     },
     summary = [=[Nightfeather is a wildkin located in Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -31725,7 +30946,7 @@ NS.RegisterNamedMob(139024, {
 -- === END: 139024 ===
 
 -- === ENTRY: 135718 ===
--- generated: fc84bb849676
+-- generated: e170f4402821
 NS.RegisterNamedMob(135718, {
     name = "Nightsaber Cub (Island Expedition)",
     subtitle = "Nightsaber",
@@ -31739,7 +30960,6 @@ NS.RegisterNamedMob(135718, {
         { "Status", "Killable" },
     },
     summary = [=[Nightsaber Cubs are nightsabers found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34189,
@@ -31753,7 +30973,7 @@ NS.RegisterNamedMob(135718, {
 -- === END: 135718 ===
 
 -- === ENTRY: 135716 ===
--- generated: 3cc96f1762dd
+-- generated: 993e2c010fae
 NS.RegisterNamedMob(135716, {
     name = "Nightsaber Hunter",
     subtitle = "Nightsaber",
@@ -31767,7 +30987,6 @@ NS.RegisterNamedMob(135716, {
         { "Status", "Killable" },
     },
     summary = [=[Nightsaber Hunters are nightsabers found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -31796,7 +31015,7 @@ NS.RegisterNamedMob(135716, {
 -- === END: 135716 ===
 
 -- === ENTRY: 146116 ===
--- generated: 532df370deb8
+-- generated: 06c115bee66e
 NS.RegisterNamedMob(146116, {
     name = "Needleback Forager",
     subtitle = "Porcupine",
@@ -31810,7 +31029,6 @@ NS.RegisterNamedMob(146116, {
         { "Status", "Killable" },
     },
     summary = [=[Needleback Foragers are porcupines found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256337,
@@ -31864,7 +31082,7 @@ NS.RegisterNamedMob(131115, {
 -- === END: 131115 ===
 
 -- === ENTRY: 138487 ===
--- generated: 3269e338c4ce
+-- generated: fe3f040b864f
 NS.RegisterNamedMob(138487, {
     name = "Obsidian Wing-Spreader",
     subtitle = "Dragonman · Black dragonflight",
@@ -31879,7 +31097,6 @@ NS.RegisterNamedMob(138487, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Wing-Spreader is a dragonman located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265720,
@@ -31898,7 +31115,7 @@ NS.RegisterNamedMob(138487, {
 -- === END: 138487 ===
 
 -- === ENTRY: 139761 ===
--- generated: f41bb039dd84
+-- generated: 18d5af21a6db
 NS.RegisterNamedMob(139761, {
     name = "Deckmaster O'Rourke",
     subtitle = "Human",
@@ -31912,7 +31129,6 @@ NS.RegisterNamedMob(139761, {
         { "Status", "Killable" },
     },
     summary = [=[Deckmaster O'Rourke is a human located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -31957,7 +31173,7 @@ NS.RegisterNamedMob(139761, {
 -- === END: 139761 ===
 
 -- === ENTRY: 138566 ===
--- generated: ea0ff32d9cdc
+-- generated: 778e9959d4b3
 NS.RegisterNamedMob(138566, {
     name = "Nyl'sozz",
     subtitle = "N'raqi",
@@ -31971,7 +31187,6 @@ NS.RegisterNamedMob(138566, {
         { "Status", "Killable" },
     },
     summary = [=[Nyl'sozz is a n'raqi located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -32004,7 +31219,7 @@ NS.RegisterNamedMob(138566, {
 -- === END: 138566 ===
 
 -- === ENTRY: 138467 ===
--- generated: 91bf9a625e97
+-- generated: 3610d844a1cb
 NS.RegisterNamedMob(138467, {
     name = "Obsidian Dragonkin",
     subtitle = "Black dragonspawn",
@@ -32018,7 +31233,6 @@ NS.RegisterNamedMob(138467, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Dragonkin are black dragonspawn located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275012,
@@ -32037,7 +31251,7 @@ NS.RegisterNamedMob(138467, {
 -- === END: 138467 ===
 
 -- === ENTRY: 138484 ===
--- generated: 825a19ce59d3
+-- generated: 30d040e04ae6
 NS.RegisterNamedMob(138484, {
     name = "Obsidian Prophet",
     subtitle = "Dragonspawn · Black dragonflight",
@@ -32052,7 +31266,6 @@ NS.RegisterNamedMob(138484, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Prophet is a dragonspawn located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270348,
@@ -32081,7 +31294,7 @@ NS.RegisterNamedMob(138484, {
 -- === END: 138484 ===
 
 -- === ENTRY: 139885 ===
--- generated: 533a5c274702
+-- generated: 0a4c13a2e6b9
 NS.RegisterNamedMob(139885, {
     name = "Prophet Nox'tir",
     subtitle = "Nerubian sage · Voru'kar",
@@ -32096,7 +31309,6 @@ NS.RegisterNamedMob(139885, {
         { "Status", "Killable" },
     },
     summary = [=[Prophet Nox'tir is a Voru'kar nerubian sage located on the Skittering Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274755,
@@ -32126,7 +31338,7 @@ NS.RegisterNamedMob(139885, {
 -- === END: 139885 ===
 
 -- === ENTRY: 138573 ===
--- generated: 88a0eff998ed
+-- generated: 60643bf820e6
 NS.RegisterNamedMob(138573, {
     name = "General Nu'aggth",
     subtitle = "C'Thrax",
@@ -32140,7 +31352,6 @@ NS.RegisterNamedMob(138573, {
         { "Status", "Killable" },
     },
     summary = [=[General Nu'aggth is a C'Thrax who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -32170,7 +31381,7 @@ NS.RegisterNamedMob(138573, {
 -- === END: 138573 ===
 
 -- === ENTRY: 138479 ===
--- generated: a71757175f88
+-- generated: 82a013a3f85b
 NS.RegisterNamedMob(138479, {
     name = "Obsidian Overlord",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -32185,7 +31396,6 @@ NS.RegisterNamedMob(138479, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Overlord is a black dragonspawn located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270285,
@@ -32259,7 +31469,7 @@ NS.RegisterNamedMob(152081, {
 -- === END: 152081 ===
 
 -- === ENTRY: 139473 ===
--- generated: b902f613b536
+-- generated: 9f7fce5d9209
 NS.RegisterNamedMob(139473, {
     name = "Stone Machinist Nu-Xin",
     subtitle = "Mogu · Stonebound",
@@ -32276,7 +31486,6 @@ NS.RegisterNamedMob(139473, {
     summary = [=[
         Stone Machinist Nu-Xin is a mogu of the Stonebound group encountered in the Unknown Crypt during Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -32326,7 +31535,7 @@ NS.RegisterNamedMob(139473, {
 -- === END: 139473 ===
 
 -- === ENTRY: 138483 ===
--- generated: 957c4a9efcf3
+-- generated: 23d87a007830
 NS.RegisterNamedMob(138483, {
     name = "Obsidian Monstrosity (Island Expedition)",
     subtitle = "Dragonman · Black dragonflight",
@@ -32341,7 +31550,6 @@ NS.RegisterNamedMob(138483, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Monstrosity is a dragonman located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275140,
@@ -32360,7 +31568,7 @@ NS.RegisterNamedMob(138483, {
 -- === END: 138483 ===
 
 -- === ENTRY: 134797 ===
--- generated: 6e09e07bf3c8
+-- generated: b5c73d84013b
 NS.RegisterNamedMob(134797, {
     name = "Ocean Recluse",
     subtitle = "Deepsea crab",
@@ -32374,7 +31582,6 @@ NS.RegisterNamedMob(134797, {
         { "Status", "Killable" },
     },
     summary = [=[Ocean Recluse is a deepsea crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -32398,7 +31605,7 @@ NS.RegisterNamedMob(134797, {
 -- === END: 134797 ===
 
 -- === ENTRY: 140371 ===
--- generated: f729a506157c
+-- generated: 4bcd3bf3d1e6
 NS.RegisterNamedMob(140371, {
     name = "Egg-Tender Ny'xik",
     subtitle = "Beetle",
@@ -32412,7 +31619,6 @@ NS.RegisterNamedMob(140371, {
         { "Status", "Killable" },
     },
     summary = [=[Egg-Tender Ny'xik is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275192,
@@ -32440,7 +31646,7 @@ NS.RegisterNamedMob(140371, {
 -- === END: 140371 ===
 
 -- === ENTRY: 138466 ===
--- generated: 87370946f40b
+-- generated: 9e0614e074c6
 NS.RegisterNamedMob(138466, {
     name = "Obsidian Whelp",
     subtitle = "Black whelp · Black dragonflight",
@@ -32455,7 +31661,6 @@ NS.RegisterNamedMob(138466, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Whelps are black whelps located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275983,
@@ -32469,7 +31674,7 @@ NS.RegisterNamedMob(138466, {
 -- === END: 138466 ===
 
 -- === ENTRY: 138485 ===
--- generated: b0b74a5bb64c
+-- generated: 920179047797
 NS.RegisterNamedMob(138485, {
     name = "Nuzoriak the Experimenter",
     subtitle = "Dragonman",
@@ -32483,7 +31688,6 @@ NS.RegisterNamedMob(138485, {
         { "Status", "Killable" },
     },
     summary = [=[Nuzoriak the Experimenter is a dragonman located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270360,
@@ -32511,7 +31715,7 @@ NS.RegisterNamedMob(138485, {
 -- === END: 138485 ===
 
 -- === ENTRY: 138470 ===
--- generated: 8ef3ca98ea33
+-- generated: ec3a6c71a09b
 NS.RegisterNamedMob(138470, {
     name = "Obsidian Drake",
     subtitle = "Black drake · Black dragonflight",
@@ -32526,7 +31730,6 @@ NS.RegisterNamedMob(138470, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Drakes are black drakes located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270285,
@@ -32545,7 +31748,7 @@ NS.RegisterNamedMob(138470, {
 -- === END: 138470 ===
 
 -- === ENTRY: 138472 ===
--- generated: 4322e4c6aecd
+-- generated: 0b888120aa7d
 NS.RegisterNamedMob(138472, {
     name = "Obsidian Captain",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -32560,7 +31763,6 @@ NS.RegisterNamedMob(138472, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Captains are black dragonspawn found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -32584,7 +31786,7 @@ NS.RegisterNamedMob(138472, {
 -- === END: 138472 ===
 
 -- === ENTRY: 138468 ===
--- generated: 61ad6c84a6d4
+-- generated: 27adf9f52283
 NS.RegisterNamedMob(138468, {
     name = "Obsidian Flamecaller",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -32599,7 +31801,6 @@ NS.RegisterNamedMob(138468, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Flamecallers are black dragonspawn found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270246,
@@ -32613,7 +31814,7 @@ NS.RegisterNamedMob(138468, {
 -- === END: 138468 ===
 
 -- === ENTRY: 138471 ===
--- generated: 479f16d5f745
+-- generated: 1324cb29c9aa
 NS.RegisterNamedMob(138471, {
     name = "Obsidian Wyrmguard",
     subtitle = "Black drakonid · Black dragonflight",
@@ -32628,7 +31829,6 @@ NS.RegisterNamedMob(138471, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Wyrmguards are black drakonid found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275571,
@@ -32647,7 +31847,7 @@ NS.RegisterNamedMob(138471, {
 -- === END: 138471 ===
 
 -- === ENTRY: 138469 ===
--- generated: e181c6e2506b
+-- generated: 796767fd1382
 NS.RegisterNamedMob(138469, {
     name = "Obsidian Scalebane",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -32662,7 +31862,6 @@ NS.RegisterNamedMob(138469, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Scalebanes are black dragonspawn found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275560,
@@ -32681,7 +31880,7 @@ NS.RegisterNamedMob(138469, {
 -- === END: 138469 ===
 
 -- === ENTRY: 136870 ===
--- generated: 29d1e0b81b9a
+-- generated: 126f0a9b4c58
 NS.RegisterNamedMob(136870, {
     name = "Oomgut Champion",
     subtitle = "Pygmy · Oomgut",
@@ -32696,7 +31895,6 @@ NS.RegisterNamedMob(136870, {
         { "Status", "Killable" },
     },
     summary = [=[Oomgut Champions are pygmies located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -32717,7 +31915,7 @@ NS.RegisterNamedMob(136870, {
 -- === END: 136870 ===
 
 -- === ENTRY: 136867 ===
--- generated: 5a7d92feb1f4
+-- generated: b361c40f9bb6
 NS.RegisterNamedMob(136867, {
     name = "Oomgut Shooter",
     subtitle = "Pygmy · Oomgut",
@@ -32732,7 +31930,6 @@ NS.RegisterNamedMob(136867, {
         { "Status", "Killable" },
     },
     summary = [=[Oomgut Shooters are pygmies located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273119,
@@ -32746,7 +31943,7 @@ NS.RegisterNamedMob(136867, {
 -- === END: 136867 ===
 
 -- === ENTRY: 140437 ===
--- generated: 8fd05b778a17
+-- generated: f862a0cf3faf
 NS.RegisterNamedMob(140437, {
     name = "Slow Olo",
     subtitle = "Yak",
@@ -32760,7 +31957,6 @@ NS.RegisterNamedMob(140437, {
         { "Status", "Killable" },
     },
     summary = [=[Slow Olo is a yak located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -32786,7 +31982,7 @@ NS.RegisterNamedMob(140437, {
 -- === END: 140437 ===
 
 -- === ENTRY: 139043 ===
--- generated: 83c640d809bd
+-- generated: 136f370697ec
 NS.RegisterNamedMob(139043, {
     name = "Tidestriker Ocho",
     subtitle = "Jinyu · Razorfin tribe",
@@ -32801,7 +31997,6 @@ NS.RegisterNamedMob(139043, {
         { "Status", "Killable" },
     },
     summary = [=[Tidestriker Ocho is a Razorfin jinyu located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -32869,7 +32064,7 @@ NS.RegisterNamedMob(138778, {
 -- === END: 138778 ===
 
 -- === ENTRY: 138831 ===
--- generated: b0a440a8403b
+-- generated: bcaf1924f2dc
 NS.RegisterNamedMob(138831, {
     name = "Horvuld Oceanscythe",
     subtitle = "Vrykul · Bloodwake",
@@ -32884,7 +32079,6 @@ NS.RegisterNamedMob(138831, {
         { "Status", "Killable" },
     },
     summary = [=[Horvuld Oceanscythe is a vrykul located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277038,
@@ -32938,7 +32132,7 @@ NS.RegisterNamedMob(138831, {
 -- === END: 138831 ===
 
 -- === ENTRY: 140390 ===
--- generated: 31a5aa32540f
+-- generated: ac8567728230
 NS.RegisterNamedMob(140390, {
     name = "Onyx Bilefeaster",
     subtitle = "Beetle",
@@ -32952,7 +32146,6 @@ NS.RegisterNamedMob(140390, {
         { "Status", "Killable" },
     },
     summary = [=[Onyx Bilefeaster is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275168,
@@ -33003,7 +32196,7 @@ NS.RegisterNamedMob(138772, {
 -- === END: 138772 ===
 
 -- === ENTRY: 140071 ===
--- generated: 8d33e9f4dcd0
+-- generated: 03291f663272
 NS.RegisterNamedMob(140071, {
     name = "Old One-Fang",
     subtitle = "Wolf",
@@ -33017,7 +32210,6 @@ NS.RegisterNamedMob(140071, {
         { "Status", "Killable" },
     },
     summary = [=[Old One-Fang is a wolf located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275012,
@@ -33045,7 +32237,7 @@ NS.RegisterNamedMob(140071, {
 -- === END: 140071 ===
 
 -- === ENTRY: 136852 ===
--- generated: 5ceeda1cff2c
+-- generated: 8e9230755d14
 NS.RegisterNamedMob(136852, {
     name = "Kilnkeeper Odo",
     subtitle = "Yaungol · Gulan tribe",
@@ -33060,7 +32252,6 @@ NS.RegisterNamedMob(136852, {
         { "Status", "Killable" },
     },
     summary = [=[Kilnkeeper Odo is a yaungol located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270264,
@@ -33097,7 +32288,7 @@ NS.RegisterNamedMob(138769, {
 -- === END: 138769 ===
 
 -- === ENTRY: 146844 ===
--- generated: 565df15bcfd1
+-- generated: 7c89c0a2f9bc
 NS.RegisterNamedMob(146844, {
     name = "Olfkrig the Indentured",
     subtitle = "Skeleton",
@@ -33111,7 +32302,6 @@ NS.RegisterNamedMob(146844, {
         { "Status", "Killable" },
     },
     summary = [=[Olfkrig the Indentured is a skeleton located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288368,
@@ -33137,7 +32327,7 @@ NS.RegisterNamedMob(146844, {
 -- === END: 146844 ===
 
 -- === ENTRY: 136871 ===
--- generated: a686faae0fd1
+-- generated: fc4bc061ea6d
 NS.RegisterNamedMob(136871, {
     name = "Oomgut Shaman",
     subtitle = "Pygmy · Oomgut",
@@ -33152,7 +32342,6 @@ NS.RegisterNamedMob(136871, {
         { "Status", "Killable" },
     },
     summary = [=[Oomgut Shaman are pygmies located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270246,
@@ -33171,7 +32360,7 @@ NS.RegisterNamedMob(136871, {
 -- === END: 136871 ===
 
 -- === ENTRY: 146870 ===
--- generated: bd64d8ec6ea2
+-- generated: c156f002225f
 NS.RegisterNamedMob(146870, {
     name = "Spellbinder Ohnazae",
     subtitle = "Taunka · Mistscorn",
@@ -33186,7 +32375,6 @@ NS.RegisterNamedMob(146870, {
         { "Status", "Killable" },
     },
     summary = [=[Spellbinder Ohnazae is a taunka located in Jorundall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -33221,7 +32409,7 @@ NS.RegisterNamedMob(146870, {
 -- === END: 146870 ===
 
 -- === ENTRY: 138308 ===
--- generated: 456d77454829
+-- generated: 682329dd975b
 NS.RegisterNamedMob(138308, {
     name = "Ook-Aak",
     subtitle = "Hozen",
@@ -33235,7 +32423,6 @@ NS.RegisterNamedMob(138308, {
         { "Status", "Killable" },
     },
     summary = [=[Ook-Aak is a hozen located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244987,
@@ -33253,7 +32440,7 @@ NS.RegisterNamedMob(138308, {
 -- === END: 138308 ===
 
 -- === ENTRY: 139218 ===
--- generated: 45bb020afaec
+-- generated: e0a259f46059
 NS.RegisterNamedMob(139218, {
     name = "Life-Tender Olvarius",
     subtitle = "Keeper of the grove",
@@ -33269,7 +32456,6 @@ NS.RegisterNamedMob(139218, {
     summary = [=[
         Life-Tender Olvarius is a keeper of the grove located in the Verdant Wilds during Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278175,
@@ -33304,7 +32490,7 @@ NS.RegisterNamedMob(139218, {
 -- === END: 139218 ===
 
 -- === ENTRY: 136869 ===
--- generated: c27f8a6442ef
+-- generated: 9ba54e4fa66c
 NS.RegisterNamedMob(136869, {
     name = "Oomgut Ambusher",
     subtitle = "Pygmy · Oomgut",
@@ -33319,7 +32505,6 @@ NS.RegisterNamedMob(136869, {
         { "Status", "Killable" },
     },
     summary = [=[Oomgut Ambushers are pygmies located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273124,
@@ -33335,7 +32520,7 @@ NS.RegisterNamedMob(136869, {
 -- === END: 136869 ===
 
 -- === ENTRY: 136868 ===
--- generated: 0d524deb17d0
+-- generated: f3af810278d5
 NS.RegisterNamedMob(136868, {
     name = "Oomgut Scrapper",
     subtitle = "Pygmy · Oomgut",
@@ -33350,7 +32535,6 @@ NS.RegisterNamedMob(136868, {
         { "Status", "Killable" },
     },
     summary = [=[Oomgut Scrappers are pygmies located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -33395,7 +32579,7 @@ NS.RegisterNamedMob(138776, {
 -- === END: 138776 ===
 
 -- === ENTRY: 132917 ===
--- generated: 224004971ae4
+-- generated: ea4a63a9a832
 NS.RegisterNamedMob(132917, {
     name = "Oomgut Scout",
     subtitle = "Pygmy · Oomgut",
@@ -33410,7 +32594,6 @@ NS.RegisterNamedMob(132917, {
         { "Status", "Killable" },
     },
     summary = [=[Oomgut Scouts are pygmies located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -33424,7 +32607,7 @@ NS.RegisterNamedMob(132917, {
 -- === END: 132917 ===
 
 -- === ENTRY: 151680 ===
--- generated: 898413e4dde0
+-- generated: 5467c50dee83
 NS.RegisterNamedMob(151680, {
     name = "Orangetooth",
     subtitle = "Virmen · Stinkfur",
@@ -33439,7 +32622,6 @@ NS.RegisterNamedMob(151680, {
         { "Status", "Killable" },
     },
     summary = [=[Orangetooth is a virmen located in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294094,
@@ -33465,7 +32647,7 @@ NS.RegisterNamedMob(151680, {
 -- === END: 151680 ===
 
 -- === ENTRY: 139666 ===
--- generated: 805f4b675d18
+-- generated: f7ed92cc2da2
 NS.RegisterNamedMob(139666, {
     name = "Orgl the Totemic",
     subtitle = "Gorloc · Dampscale tribe",
@@ -33480,7 +32662,6 @@ NS.RegisterNamedMob(139666, {
         { "Status", "Killable" },
     },
     summary = [=[Orgl the Totemic is a gorloc on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277106,
@@ -33519,7 +32700,7 @@ NS.RegisterNamedMob(139666, {
 -- === END: 139666 ===
 
 -- === ENTRY: 136811 ===
--- generated: a67aed0ea35d
+-- generated: 0868b57b5812
 NS.RegisterNamedMob(136811, {
     name = "Pebblestone Flinger",
     subtitle = "Trogg · Pebblestone",
@@ -33534,7 +32715,6 @@ NS.RegisterNamedMob(136811, {
         { "Status", "Killable" },
     },
     summary = [=[Pebblestone Flingers are troggs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244891,
@@ -33548,7 +32728,7 @@ NS.RegisterNamedMob(136811, {
 -- === END: 136811 ===
 
 -- === ENTRY: 136798 ===
--- generated: 8689a7379c3b
+-- generated: 8070a04f7f71
 NS.RegisterNamedMob(136798, {
     name = "Pebblestone Bonesnapper",
     subtitle = "Trogg · Pebblestone",
@@ -33563,7 +32743,6 @@ NS.RegisterNamedMob(136798, {
         { "Status", "Killable" },
     },
     summary = [=[Pebblestone Bonesnappers are troggs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -33584,7 +32763,7 @@ NS.RegisterNamedMob(136798, {
 -- === END: 136798 ===
 
 -- === ENTRY: 146246 ===
--- generated: 0cc08ee45166
+-- generated: 9a35075e3870
 NS.RegisterNamedMob(146246, {
     name = "Ovix the Toxic",
     subtitle = "Ravager wasp",
@@ -33598,7 +32777,6 @@ NS.RegisterNamedMob(146246, {
         { "Status", "Killable" },
     },
     summary = [=[Ovix the Toxic is a ravager wasp located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -33624,7 +32802,7 @@ NS.RegisterNamedMob(146246, {
 -- === END: 146246 ===
 
 -- === ENTRY: 132911 ===
--- generated: a9b99cae3163
+-- generated: be25a0a28d72
 NS.RegisterNamedMob(132911, {
     name = "Pebblestone Trogg",
     subtitle = "Trogg · Pebblestone",
@@ -33639,7 +32817,6 @@ NS.RegisterNamedMob(132911, {
         { "Status", "Killable" },
     },
     summary = [=[Pebblestone Troggs are troggs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -33653,7 +32830,7 @@ NS.RegisterNamedMob(132911, {
 -- === END: 132911 ===
 
 -- === ENTRY: 138999 ===
--- generated: 45f60615614f
+-- generated: 2bbe88bff691
 NS.RegisterNamedMob(138999, {
     name = "Elder Ordol",
     subtitle = "Furbolg · Wildlands tribe",
@@ -33668,7 +32845,6 @@ NS.RegisterNamedMob(138999, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Ordol is a furbolg located in Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182854,
@@ -33687,7 +32863,7 @@ NS.RegisterNamedMob(138999, {
 -- === END: 138999 ===
 
 -- === ENTRY: 137262 ===
--- generated: 407eadb35073
+-- generated: 6f1e3684e501
 NS.RegisterNamedMob(137262, {
     name = "Sunwalker Ordel",
     subtitle = "Tauren · Warbraves, Sunwalkers",
@@ -33707,7 +32883,6 @@ NS.RegisterNamedMob(137262, {
 
         Ordel appears at the celebration camp in Thistleshrub Valley in Tanaris during the Midsummer Fire Festival. He can be seen speaking with a Midsummer Celebrant.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267511,
@@ -33780,7 +32955,7 @@ NS.RegisterNamedMob(137262, {
 -- === END: 137262 ===
 
 -- === ENTRY: 136797 ===
--- generated: c76382ef76e4
+-- generated: 46d34adaa2eb
 NS.RegisterNamedMob(136797, {
     name = "Pebblestone Skullthumper",
     subtitle = "Trogg · Pebblestone",
@@ -33795,7 +32970,6 @@ NS.RegisterNamedMob(136797, {
         { "Status", "Killable" },
     },
     summary = [=[Pebblestone Skullthumpers are troggs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -33811,7 +32985,7 @@ NS.RegisterNamedMob(136797, {
 -- === END: 136797 ===
 
 -- === ENTRY: 136807 ===
--- generated: d04f3349ab19
+-- generated: 03f2af00a16d
 NS.RegisterNamedMob(136807, {
     name = "Pebblestone Scout",
     subtitle = "Trogg · Pebblestone",
@@ -33826,7 +33000,6 @@ NS.RegisterNamedMob(136807, {
         { "Status", "Killable" },
     },
     summary = [=[Pebblestone Scouts are troggs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -33840,7 +33013,7 @@ NS.RegisterNamedMob(136807, {
 -- === END: 136807 ===
 
 -- === ENTRY: 136862 ===
--- generated: 0a62b4383cd2
+-- generated: 34d41863f272
 NS.RegisterNamedMob(136862, {
     name = "Orgo",
     subtitle = "Dire troll · Sandscalp tribe",
@@ -33855,7 +33028,6 @@ NS.RegisterNamedMob(136862, {
         { "Status", "Killable" },
     },
     summary = [=[Orgo is a sand dire troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -33876,7 +33048,7 @@ NS.RegisterNamedMob(136862, {
 -- === END: 136862 ===
 
 -- === ENTRY: 138503 ===
--- generated: ee00a58736b0
+-- generated: 455e80edc3a9
 NS.RegisterNamedMob(138503, {
     name = "Overseer of Twilight",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -33893,7 +33065,6 @@ NS.RegisterNamedMob(138503, {
     summary = [=[
         The Overseer of Twilight is a twilight dragonspawn that can be encountered during Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274815,
@@ -33924,7 +33095,7 @@ NS.RegisterNamedMob(138503, {
 -- === END: 138503 ===
 
 -- === ENTRY: 139676 ===
--- generated: f84b3116a79f
+-- generated: e719c05e9d5b
 NS.RegisterNamedMob(139676, {
     name = "Wave-Speaker Ormrg",
     subtitle = "Deep sea murloc · Coldlight",
@@ -33939,7 +33110,6 @@ NS.RegisterNamedMob(139676, {
         { "Status", "Killable" },
     },
     summary = [=[Wave-Speaker Ormrg is a deep sea murloc located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277075,
@@ -33997,7 +33167,7 @@ NS.RegisterNamedMob(139599, {
 -- === END: 139599 ===
 
 -- === ENTRY: 137291 ===
--- generated: f6797297b1b4
+-- generated: 5c11fb1b85e3
 NS.RegisterNamedMob(137291, {
     name = "Moonscythe Pelani",
     subtitle = "Nightborne · The Highborne",
@@ -34015,7 +33185,6 @@ NS.RegisterNamedMob(137291, {
     summary = [=[
         Moonscythe Pelani is a nightborne located in the Port of Zandalar in Dazar'alor. She is a member of the The Highborne island expedition team.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262907,
@@ -34083,7 +33252,7 @@ NS.RegisterNamedMob(137291, {
 -- === END: 137291 ===
 
 -- === ENTRY: 136810 ===
--- generated: 4258537ce0d9
+-- generated: 5b1eb1106b05
 NS.RegisterNamedMob(136810, {
     name = "Pebblestone Earthrager",
     subtitle = "Trogg · Pebblestone",
@@ -34098,7 +33267,6 @@ NS.RegisterNamedMob(136810, {
         { "Status", "Killable" },
     },
     summary = [=[Pebblestone Earthragers are troggs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -34117,7 +33285,7 @@ NS.RegisterNamedMob(136810, {
 -- === END: 136810 ===
 
 -- === ENTRY: 136812 ===
--- generated: 968fd332c56e
+-- generated: 0a315d257c87
 NS.RegisterNamedMob(136812, {
     name = "Pebblestone Geomancer",
     subtitle = "Trogg · Pebblestone",
@@ -34132,7 +33300,6 @@ NS.RegisterNamedMob(136812, {
         { "Status", "Killable" },
     },
     summary = [=[Pebblestone Geomancers are troggs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270419,
@@ -34146,7 +33313,7 @@ NS.RegisterNamedMob(136812, {
 -- === END: 136812 ===
 
 -- === ENTRY: 144951 ===
--- generated: 3bae27183300
+-- generated: b52c50f775de
 NS.RegisterNamedMob(144951, {
     name = "Palefur Devourer",
     subtitle = "Bat",
@@ -34160,7 +33327,6 @@ NS.RegisterNamedMob(144951, {
         { "Status", "Killable" },
     },
     summary = [=[Palefur Devourer is a bat located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -34179,7 +33345,7 @@ NS.RegisterNamedMob(144951, {
 -- === END: 144951 ===
 
 -- === ENTRY: 136866 ===
--- generated: 206c0c84020a
+-- generated: d029b8b2d79a
 NS.RegisterNamedMob(136866, {
     name = "Oomgut Tribesman",
     subtitle = "Pygmy · Oomgut",
@@ -34194,7 +33360,6 @@ NS.RegisterNamedMob(136866, {
         { "Status", "Killable" },
     },
     summary = [=[Oomgut Tribesmen are pygmies located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -34228,7 +33393,7 @@ NS.RegisterNamedMob(143215, {
 -- === END: 143215 ===
 
 -- === ENTRY: 132797 ===
--- generated: 768bbb2b0cdf
+-- generated: 76b637ff9b16
 NS.RegisterNamedMob(132797, {
     name = "Pinegraze Calf",
     subtitle = "Deer",
@@ -34242,7 +33407,6 @@ NS.RegisterNamedMob(132797, {
         { "Status", "Killable" },
     },
     summary = [=[Pinegraze Calves are deer located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -34256,7 +33420,7 @@ NS.RegisterNamedMob(132797, {
 -- === END: 132797 ===
 
 -- === ENTRY: 149339 ===
--- generated: 75ec915bce56
+-- generated: d9d250aab212
 NS.RegisterNamedMob(149339, {
     name = "Permeated Azerite",
     subtitle = "Ooze",
@@ -34270,7 +33434,6 @@ NS.RegisterNamedMob(149339, {
         { "Status", "Killable" },
     },
     summary = [=[Permeated Azerite is an Azerite elemental oozeling located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -34289,7 +33452,7 @@ NS.RegisterNamedMob(149339, {
 -- === END: 149339 ===
 
 -- === ENTRY: 138631 ===
--- generated: 2ee05804f4fc
+-- generated: d663eb8ee88d
 NS.RegisterNamedMob(138631, {
     name = "Pathfinder Qadim",
     subtitle = "Tol'vir · Amathet",
@@ -34304,7 +33467,6 @@ NS.RegisterNamedMob(138631, {
         { "Status", "Killable" },
     },
     summary = [=[Pathfinder Qadim is a tol'vir encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277113,
@@ -34362,7 +33524,7 @@ NS.RegisterNamedMob(142336, {
 -- === END: 142336 ===
 
 -- === ENTRY: 139467 ===
--- generated: 089c417cc848
+-- generated: 4ccb3c2fab34
 NS.RegisterNamedMob(139467, {
     name = "Qinsu the Granite Fist",
     subtitle = "Mogu · Stonebound",
@@ -34377,7 +33539,6 @@ NS.RegisterNamedMob(139467, {
         { "Status", "Killable" },
     },
     summary = [=[Qinsu the Granite Fist is a mogu who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -34408,7 +33569,7 @@ NS.RegisterNamedMob(139467, {
 -- === END: 139467 ===
 
 -- === ENTRY: 139472 ===
--- generated: 4028d7ba5b91
+-- generated: 79977e3b359f
 NS.RegisterNamedMob(139472, {
     name = "Stone-Lord Qinsho",
     subtitle = "Terracotta warrior · Stonebound",
@@ -34423,7 +33584,6 @@ NS.RegisterNamedMob(139472, {
         { "Status", "Killable" },
     },
     summary = [=[Stone-Lord Qinsho is a terracotta warrior located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -34467,7 +33627,7 @@ NS.RegisterNamedMob(139472, {
 -- === END: 139472 ===
 
 -- === ENTRY: 140093 ===
--- generated: 539ee869e7f6
+-- generated: 86237b72c982
 NS.RegisterNamedMob(140093, {
     name = "Pinegraze Fawnmother",
     subtitle = "Deer",
@@ -34481,7 +33641,6 @@ NS.RegisterNamedMob(140093, {
         { "Status", "Killable" },
     },
     summary = [=[Pinegraze Fawnmothers are deer located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -34500,7 +33659,7 @@ NS.RegisterNamedMob(140093, {
 -- === END: 140093 ===
 
 -- === ENTRY: 140452 ===
--- generated: baf6a2a6948f
+-- generated: be6e5779795b
 NS.RegisterNamedMob(140452, {
     name = "Pikehorn the Sleeper",
     subtitle = "Musken",
@@ -34514,7 +33673,6 @@ NS.RegisterNamedMob(140452, {
         { "Status", "Killable" },
     },
     summary = [=[Pikehorn the Sleeper is a musken located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275611,
@@ -34540,7 +33698,7 @@ NS.RegisterNamedMob(140452, {
 -- === END: 140452 ===
 
 -- === ENTRY: 135925 ===
--- generated: cb226a4e4f89
+-- generated: ec847dc70c44
 NS.RegisterNamedMob(135925, {
     name = "Pyroblaze",
     subtitle = "Unbound fire elemental",
@@ -34554,7 +33712,6 @@ NS.RegisterNamedMob(135925, {
         { "Status", "Killable" },
     },
     summary = [=[Pyroblaze is an unbound fire elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270285,
@@ -34568,7 +33725,7 @@ NS.RegisterNamedMob(135925, {
 -- === END: 135925 ===
 
 -- === ENTRY: 140087 ===
--- generated: 208cd225116d
+-- generated: 5822a7b15086
 NS.RegisterNamedMob(140087, {
     name = "Pinegraze Doe",
     subtitle = "Deer",
@@ -34582,7 +33739,6 @@ NS.RegisterNamedMob(140087, {
         { "Status", "Killable" },
     },
     summary = [=[Pinegraze Does are deer located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270334,
@@ -34596,7 +33752,7 @@ NS.RegisterNamedMob(140087, {
 -- === END: 140087 ===
 
 -- === ENTRY: 140086 ===
--- generated: b911344946d4
+-- generated: 3ff1e7fc995f
 NS.RegisterNamedMob(140086, {
     name = "Pinegraze Courser",
     subtitle = "Deer",
@@ -34610,7 +33766,6 @@ NS.RegisterNamedMob(140086, {
         { "Status", "Killable" },
     },
     summary = [=[Pinegraze Coursers are deer located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -34629,7 +33784,7 @@ NS.RegisterNamedMob(140086, {
 -- === END: 140086 ===
 
 -- === ENTRY: 126205 ===
--- generated: 8ee5f6072745
+-- generated: c609c3f21e42
 NS.RegisterNamedMob(126205, {
     name = "Profit-O-Matic",
     subtitle = "Cannon · Venture Company",
@@ -34643,7 +33798,6 @@ NS.RegisterNamedMob(126205, {
         { "Location", "Island Expedition" },
     },
     summary = [=[Profit-O-Matics are cannons operated by Venture Goons on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248446,
@@ -34659,7 +33813,7 @@ NS.RegisterNamedMob(126205, {
 -- === END: 126205 ===
 
 -- === ENTRY: sneaky_pete ===
--- generated: c79f99693a1d
+-- generated: d4d3e7aa0709
 NS.RegisterNamedMob("sneaky_pete", {
     name = "Sneaky Pete",
     subtitle = "Forsaken · Greenbelly's Raiders, Forsaken kingdom",
@@ -34678,7 +33832,6 @@ NS.RegisterNamedMob("sneaky_pete", {
 
         Pete also appears in Western Spray on Mechagon Island, in search of treasure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257748,
@@ -34766,7 +33919,7 @@ NS.RegisterNamedMob("sneaky_pete", {
 -- === END: sneaky_pete ===
 
 -- === ENTRY: 140858 ===
--- generated: 53ef71a26389
+-- generated: 87fef25ed55f
 NS.RegisterNamedMob(140858, {
     name = "Pyrekin",
     subtitle = "Fire spirit",
@@ -34780,7 +33933,6 @@ NS.RegisterNamedMob(140858, {
         { "Status", "Killable" },
     },
     summary = [=[Pyrekin is a fire spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275789,
@@ -34806,7 +33958,7 @@ NS.RegisterNamedMob(140858, {
 -- === END: 140858 ===
 
 -- === ENTRY: 139008 ===
--- generated: d91b478486e1
+-- generated: af32187d56f8
 NS.RegisterNamedMob(139008, {
     name = "Primal Mauler",
     subtitle = "Night elf",
@@ -34820,7 +33972,6 @@ NS.RegisterNamedMob(139008, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Maulers are night elves located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -34848,7 +33999,7 @@ NS.RegisterNamedMob(139008, {
 -- === END: 139008 ===
 
 -- === ENTRY: 140849 ===
--- generated: 8c0d7671992a
+-- generated: e7196381784c
 NS.RegisterNamedMob(140849, {
     name = "Pernicious Stonekin",
     subtitle = "Pandaren spirit",
@@ -34862,7 +34013,6 @@ NS.RegisterNamedMob(140849, {
         { "Status", "Killable" },
     },
     summary = [=[Pernicious Stonekins are pandaren spirits found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275820,
@@ -34896,7 +34046,7 @@ NS.RegisterNamedMob(140251, {
 -- === END: 140251 ===
 
 -- === ENTRY: 140085 ===
--- generated: abe6ec9946cd
+-- generated: bb88ce1775c5
 NS.RegisterNamedMob(140085, {
     name = "Pinegraze Greatstag",
     subtitle = "Stag",
@@ -34910,7 +34060,6 @@ NS.RegisterNamedMob(140085, {
         { "Status", "Killable" },
     },
     summary = [=[Pinegraze Greatstags are stags found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -34934,7 +34083,7 @@ NS.RegisterNamedMob(140085, {
 -- === END: 140085 ===
 
 -- === ENTRY: 140250 ===
--- generated: 8334dd86773f
+-- generated: a72d2921db9d
 NS.RegisterNamedMob(140250, {
     name = "Pinegraze Stag",
     subtitle = "Stag",
@@ -34948,7 +34097,6 @@ NS.RegisterNamedMob(140250, {
         { "Status", "Killable" },
     },
     summary = [=[Pinegraze Stags are stags found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -34982,7 +34130,7 @@ NS.RegisterNamedMob(140845, {
 -- === END: 140845 ===
 
 -- === ENTRY: 134802 ===
--- generated: f1ba7b639802
+-- generated: b2ee9d0340f4
 NS.RegisterNamedMob(134802, {
     name = "Razorback",
     subtitle = "Dragon turtle",
@@ -34996,7 +34144,6 @@ NS.RegisterNamedMob(134802, {
         { "Status", "Killable" },
     },
     summary = [=[Razorback is a dragon turtle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250213,
@@ -35015,7 +34162,7 @@ NS.RegisterNamedMob(134802, {
 -- === END: 134802 ===
 
 -- === ENTRY: 139019 ===
--- generated: 349c74e3ab8f
+-- generated: df10cdb7891f
 NS.RegisterNamedMob(139019, {
     name = "Rageback",
     subtitle = "Night elf",
@@ -35029,7 +34176,6 @@ NS.RegisterNamedMob(139019, {
         { "Status", "Killable" },
     },
     summary = [=[Rageback is a night elf located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275092,
@@ -35048,7 +34194,7 @@ NS.RegisterNamedMob(139019, {
 -- === END: 139019 ===
 
 -- === ENTRY: 146140 ===
--- generated: f1566b7da280
+-- generated: 807e4c2e8a7d
 NS.RegisterNamedMob(146140, {
     name = "Quilldozer",
     subtitle = "Porcupine",
@@ -35062,7 +34208,6 @@ NS.RegisterNamedMob(146140, {
         { "Status", "Killable" },
     },
     summary = [=[Quilldozer is a porcupine located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286953,
@@ -35083,7 +34228,7 @@ NS.RegisterNamedMob(146140, {
 -- === END: 146140 ===
 
 -- === ENTRY: 144956 ===
--- generated: dcf88145755e
+-- generated: 381583fa432b
 NS.RegisterNamedMob(144956, {
     name = "Razorbite",
     subtitle = "Vampire bat",
@@ -35097,7 +34242,6 @@ NS.RegisterNamedMob(144956, {
         { "Status", "Killable" },
     },
     summary = [=[Razorbite is a vampire bat located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286546,
@@ -35121,7 +34265,7 @@ NS.RegisterNamedMob(144956, {
 -- === END: 144956 ===
 
 -- === ENTRY: 151918 ===
--- generated: 80aa3f42b066
+-- generated: 6afce8ebd02c
 NS.RegisterNamedMob(151918, {
     name = "Raz'kah of the North",
     subtitle = "Orc · Old Horde",
@@ -35136,7 +34280,6 @@ NS.RegisterNamedMob(151918, {
         { "Status", "Killable" },
     },
     summary = [=[Raz'kah of the North is an orc ghost located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294458,
@@ -35167,7 +34310,7 @@ NS.RegisterNamedMob(151918, {
 -- === END: 151918 ===
 
 -- === ENTRY: 140155 ===
--- generated: cfb1b930dceb
+-- generated: 7937b73a4554
 NS.RegisterNamedMob(140155, {
     name = "Rabid Rotclaw",
     subtitle = "Bear",
@@ -35181,7 +34324,6 @@ NS.RegisterNamedMob(140155, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Rotclaws are bears located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -35207,7 +34349,7 @@ NS.RegisterNamedMob(140155, {
 -- === END: 140155 ===
 
 -- === ENTRY: 139036 ===
--- generated: fb15f2c976ec
+-- generated: b0ec09eb7c23
 NS.RegisterNamedMob(139036, {
     name = "Razorfin Javelineer",
     subtitle = "Jinyu · Razorfin tribe",
@@ -35222,7 +34364,6 @@ NS.RegisterNamedMob(139036, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfin Javelineers are jinyu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274801,
@@ -35241,7 +34382,7 @@ NS.RegisterNamedMob(139036, {
 -- === END: 139036 ===
 
 -- === ENTRY: 137263 ===
--- generated: 266144d013c4
+-- generated: fe790a2d515a
 NS.RegisterNamedMob(137263, {
     name = "Spiritwalker Quura",
     subtitle = "Highmountain tauren · Warbraves",
@@ -35259,7 +34400,6 @@ NS.RegisterNamedMob(137263, {
     summary = [=[
         Spiritwalker Quura is a Highmountain tauren located in the Port of Zandalar in Dazar'alor. She is a member of the Warbraves island expedition team.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264122,
@@ -35317,7 +34457,7 @@ NS.RegisterNamedMob(137263, {
 -- === END: 137263 ===
 
 -- === ENTRY: 140073 ===
--- generated: b4ee4ef13b6e
+-- generated: eccb455ca1ce
 NS.RegisterNamedMob(140073, {
     name = "Rabidmaw",
     subtitle = "Wolf",
@@ -35331,7 +34471,6 @@ NS.RegisterNamedMob(140073, {
         { "Status", "Killable" },
     },
     summary = [=[Rabidmaw is a wolf located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -35355,7 +34494,7 @@ NS.RegisterNamedMob(140073, {
 -- === END: 140073 ===
 
 -- === ENTRY: 140659 ===
--- generated: a2c7c7e967f9
+-- generated: e9bd26b369d8
 NS.RegisterNamedMob(140659, {
     name = "Ragestomp",
     subtitle = "Yeti",
@@ -35369,7 +34508,6 @@ NS.RegisterNamedMob(140659, {
         { "Status", "Killable" },
     },
     summary = [=[Ragestomp is a yeti located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -35390,7 +34528,7 @@ NS.RegisterNamedMob(140659, {
 -- === END: 140659 ===
 
 -- === ENTRY: 140148 ===
--- generated: 6cb7451cf545
+-- generated: 11dce4ba90dd
 NS.RegisterNamedMob(140148, {
     name = "Rampaging Grizzlefur",
     subtitle = "Polar bear",
@@ -35404,7 +34542,6 @@ NS.RegisterNamedMob(140148, {
         { "Status", "Killable" },
     },
     summary = [=[Rampaging Grizzlefur is a polar bear located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -35430,7 +34567,7 @@ NS.RegisterNamedMob(140148, {
 -- === END: 140148 ===
 
 -- === ENTRY: 139034 ===
--- generated: 45e5af641d98
+-- generated: ab36212ffdc4
 NS.RegisterNamedMob(139034, {
     name = "Razorfin Impaler",
     subtitle = "Jinyu · Razorfin tribe",
@@ -35445,7 +34582,6 @@ NS.RegisterNamedMob(139034, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfin Impalers are jinyu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275571,
@@ -35464,7 +34600,7 @@ NS.RegisterNamedMob(139034, {
 -- === END: 139034 ===
 
 -- === ENTRY: 135959 ===
--- generated: 9754c93ce35d
+-- generated: 4c64b8155090
 NS.RegisterNamedMob(135959, {
     name = "Quakestomp the Rumbler",
     subtitle = "Earth fury",
@@ -35478,7 +34614,6 @@ NS.RegisterNamedMob(135959, {
         { "Status", "Killable" },
     },
     summary = [=[Quakestomp the Rumbler is an earth fury located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270457,
@@ -35492,7 +34627,7 @@ NS.RegisterNamedMob(135959, {
 -- === END: 135959 ===
 
 -- === ENTRY: 139474 ===
--- generated: 786722701324
+-- generated: 9f3cd2c0c154
 NS.RegisterNamedMob(139474, {
     name = "Qor-Xin the Earth-Caller",
     subtitle = "Terracotta warrior · Stonebound",
@@ -35509,7 +34644,6 @@ NS.RegisterNamedMob(139474, {
     summary = [=[
         Qor-Xin the Earth-Caller is a terracotta warrior of the Stonebound group encountered during Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -35542,7 +34676,7 @@ NS.RegisterNamedMob(139474, {
 -- === END: 139474 ===
 
 -- === ENTRY: 136819 ===
--- generated: debfda4a4037
+-- generated: 5de69999308f
 NS.RegisterNamedMob(136819, {
     name = "Overseer Rat-Tail",
     subtitle = "Kobold · Mudwhisker",
@@ -35557,7 +34691,6 @@ NS.RegisterNamedMob(136819, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Rat-Tail is a kobold located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270419,
@@ -35595,7 +34728,7 @@ NS.RegisterNamedMob(136819, {
 -- === END: 136819 ===
 
 -- === ENTRY: 140673 ===
--- generated: 2edc24c470d6
+-- generated: d05ac29768c8
 NS.RegisterNamedMob(140673, {
     name = "Ragesnarl",
     subtitle = "Wendigo · Rockmane",
@@ -35610,7 +34743,6 @@ NS.RegisterNamedMob(140673, {
         { "Status", "Killable" },
     },
     summary = [=[Ragesnarl is a wendigo that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275651,
@@ -35634,7 +34766,7 @@ NS.RegisterNamedMob(140673, {
 -- === END: 140673 ===
 
 -- === ENTRY: 139035 ===
--- generated: 8cdc443d7044
+-- generated: a10d5cfc0ad2
 NS.RegisterNamedMob(139035, {
     name = "Razorfin Aqualyte",
     subtitle = "Jinyu · Razorfin tribe",
@@ -35649,7 +34781,6 @@ NS.RegisterNamedMob(139035, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfin Aqualytes are jinyu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270603,
@@ -35663,7 +34794,7 @@ NS.RegisterNamedMob(139035, {
 -- === END: 139035 ===
 
 -- === ENTRY: 115226 ===
--- generated: 5577e38b1ad8
+-- generated: 3b3df645f514
 NS.RegisterNamedMob(115226, {
     name = "Ravenian (black dragon)",
     subtitle = "Black dragon · Black dragonflight",
@@ -35680,7 +34811,6 @@ NS.RegisterNamedMob(115226, {
     summary = [=[
         Ravenian is a black dragon who appears during the Island Expeditions. Like other "event bosses," he has a chance to spawn in multiple different islands. He shares spawns with fellow black dragons Tyrantion and Stygia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Blast",
@@ -35724,7 +34854,7 @@ NS.RegisterNamedMob(115226, {
 -- === END: 115226 ===
 
 -- === ENTRY: 126181 ===
--- generated: bc66a7c5193e
+-- generated: 290433554860
 NS.RegisterNamedMob(126181, {
     name = "Ramut the Black",
     subtitle = "Mogu",
@@ -35738,7 +34868,6 @@ NS.RegisterNamedMob(126181, {
         { "Status", "Killable" },
     },
     summary = [=[Ramut the Black is a mogu located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274756,
@@ -35787,7 +34916,7 @@ NS.RegisterNamedMob(140609, {
 -- === END: 140609 ===
 
 -- === ENTRY: 137276 ===
--- generated: 945d17a17c22
+-- generated: d02693ef054e
 NS.RegisterNamedMob(137276, {
     name = "Phoenix Mage Rhydras",
     subtitle = "Blood elf · Blazing Sunhawks",
@@ -35805,7 +34934,6 @@ NS.RegisterNamedMob(137276, {
     summary = [=[
         Phoenix Mage Rhydras is a blood elf located in the Port of Zandalar in Dazar'alor. He is a member of the Blazing Sunhawks island expedition team.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255714,
@@ -35867,7 +34995,7 @@ NS.RegisterNamedMob(137276, {
 -- === END: 137276 ===
 
 -- === ENTRY: 139033 ===
--- generated: 8542cb0d3887
+-- generated: 5bf10486ca62
 NS.RegisterNamedMob(139033, {
     name = "Razorfin Watershaper",
     subtitle = "Jinyu · Razorfin tribe",
@@ -35882,7 +35010,6 @@ NS.RegisterNamedMob(139033, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfin Watershapers are jinyu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -35903,7 +35030,7 @@ NS.RegisterNamedMob(139033, {
 -- === END: 139033 ===
 
 -- === ENTRY: 149351 ===
--- generated: 9dd251b9817a
+-- generated: 35ea56f8203d
 NS.RegisterNamedMob(149351, {
     name = "Rhodochrosite",
     subtitle = "Named Creature",
@@ -35915,7 +35042,6 @@ NS.RegisterNamedMob(149351, {
         { "Status", "Killable" },
     },
     summary = [=[Rhodochrosite is an Azerite elemental geode located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286862,
@@ -35960,7 +35086,7 @@ NS.RegisterNamedMob(137307, {
 -- === END: 137307 ===
 
 -- === ENTRY: 140102 ===
--- generated: ee479250170c
+-- generated: f84bdbff7134
 NS.RegisterNamedMob(140102, {
     name = "Razorhog",
     subtitle = "Boar",
@@ -35974,7 +35100,6 @@ NS.RegisterNamedMob(140102, {
         { "Status", "Killable" },
     },
     summary = [=[Razorhog is a boar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -35988,7 +35113,7 @@ NS.RegisterNamedMob(140102, {
 -- === END: 140102 ===
 
 -- === ENTRY: 138570 ===
--- generated: 44571fd56d16
+-- generated: 87438b3d3272
 NS.RegisterNamedMob(138570, {
     name = "Herald Razzaqi",
     subtitle = "N'raqi",
@@ -36002,7 +35127,6 @@ NS.RegisterNamedMob(138570, {
         { "Status", "Killable" },
     },
     summary = [=[Herald Razzaqi is a n'raqi located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -36035,7 +35159,7 @@ NS.RegisterNamedMob(138570, {
 -- === END: 138570 ===
 
 -- === ENTRY: 146143 ===
--- generated: 207ec077014a
+-- generated: e0200b340167
 NS.RegisterNamedMob(146143, {
     name = "Razorspike",
     subtitle = "Porcupine",
@@ -36049,7 +35173,6 @@ NS.RegisterNamedMob(146143, {
         { "Status", "Killable" },
     },
     summary = [=[Razorspike is a porcupine located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256314,
@@ -36070,7 +35193,7 @@ NS.RegisterNamedMob(146143, {
 -- === END: 146143 ===
 
 -- === ENTRY: 139032 ===
--- generated: a3dd8d7642db
+-- generated: 7febe8c88915
 NS.RegisterNamedMob(139032, {
     name = "Razorfin Waveguard",
     subtitle = "Jinyu · Razorfin tribe",
@@ -36085,7 +35208,6 @@ NS.RegisterNamedMob(139032, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfin Waveguards are jinyu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244835,
@@ -36106,7 +35228,7 @@ NS.RegisterNamedMob(139032, {
 -- === END: 139032 ===
 
 -- === ENTRY: 140669 ===
--- generated: 29b9f895a3ae
+-- generated: 22b96533c937
 NS.RegisterNamedMob(140669, {
     name = "Rockmane Howler",
     subtitle = "Wendigo · Rockmane",
@@ -36121,7 +35243,6 @@ NS.RegisterNamedMob(140669, {
         { "Status", "Killable" },
     },
     summary = [=[Rockmane Howlers are wendigo located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rocky Throw",
@@ -36139,7 +35260,7 @@ NS.RegisterNamedMob(140669, {
 -- === END: 140669 ===
 
 -- === ENTRY: 140300 ===
--- generated: a11a98187705
+-- generated: 2206b29e7c5e
 NS.RegisterNamedMob(140300, {
     name = "Ripshread",
     subtitle = "Wolf",
@@ -36153,7 +35274,6 @@ NS.RegisterNamedMob(140300, {
         { "Status", "Killable" },
     },
     summary = [=[Ripshread is a wolf located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -36177,7 +35297,7 @@ NS.RegisterNamedMob(140300, {
 -- === END: 140300 ===
 
 -- === ENTRY: 139037 ===
--- generated: 61b42ef3e03c
+-- generated: e562e52e6fef
 NS.RegisterNamedMob(139037, {
     name = "Razorfin Jinyu",
     subtitle = "Jinyu · Razorfin tribe",
@@ -36192,7 +35312,6 @@ NS.RegisterNamedMob(139037, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfin Jinyu are jinyu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271652,
@@ -36206,7 +35325,7 @@ NS.RegisterNamedMob(139037, {
 -- === END: 139037 ===
 
 -- === ENTRY: 139360 ===
--- generated: e95f934f8948
+-- generated: c1e811e2d8c9
 NS.RegisterNamedMob(139360, {
     name = "Risen Icetusk Brute",
     subtitle = "Scourge troll · Icetusk tribe",
@@ -36221,7 +35340,6 @@ NS.RegisterNamedMob(139360, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Icetusk Brutes are undead ice trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258825,
@@ -36235,7 +35353,7 @@ NS.RegisterNamedMob(139360, {
 -- === END: 139360 ===
 
 -- === ENTRY: 140153 ===
--- generated: 535980886577
+-- generated: a94bd18e3fd1
 NS.RegisterNamedMob(140153, {
     name = "Rotclaw Bear",
     subtitle = "Bear",
@@ -36249,7 +35367,6 @@ NS.RegisterNamedMob(140153, {
         { "Status", "Killable" },
     },
     summary = [=[Rotclaw Bears are bears located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275111,
@@ -36268,7 +35385,7 @@ NS.RegisterNamedMob(140153, {
 -- === END: 140153 ===
 
 -- === ENTRY: 138651 ===
--- generated: 2889db2ba004
+-- generated: c1e64827b1cd
 NS.RegisterNamedMob(138651, {
     name = "Sylveria Reefcaller",
     subtitle = "Kvaldir",
@@ -36282,7 +35399,6 @@ NS.RegisterNamedMob(138651, {
         { "Status", "Killable" },
     },
     summary = [=[Sylveria Reefcaller is a kvaldir who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277036,
@@ -36314,7 +35430,7 @@ NS.RegisterNamedMob(138651, {
 -- === END: 138651 ===
 
 -- === ENTRY: 132803 ===
--- generated: 0463e2e7cfae
+-- generated: 5343776cd9ee
 NS.RegisterNamedMob(132803, {
     name = "Rockmane Wendigo",
     subtitle = "Wendigo · Rockmane",
@@ -36329,7 +35445,6 @@ NS.RegisterNamedMob(132803, {
         { "Status", "Killable" },
     },
     summary = [=[Rockmane Wendigo are wendigo located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275651,
@@ -36348,7 +35463,7 @@ NS.RegisterNamedMob(132803, {
 -- === END: 132803 ===
 
 -- === ENTRY: 140343 ===
--- generated: 9bdc53d3bcc1
+-- generated: 5d92ca338040
 NS.RegisterNamedMob(140343, {
     name = "Razorwing (Island Expeditions)",
     subtitle = "Wind serpent",
@@ -36362,7 +35477,6 @@ NS.RegisterNamedMob(140343, {
         { "Status", "Killable" },
     },
     summary = [=[Razorwing is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275345,
@@ -36386,7 +35500,7 @@ NS.RegisterNamedMob(140343, {
 -- === END: 140343 ===
 
 -- === ENTRY: 151901 ===
--- generated: aeaf45db1e21
+-- generated: 0232750236a8
 NS.RegisterNamedMob(151901, {
     name = "Restless Spirit (Crestfall)",
     subtitle = "Orc · Old Horde",
@@ -36401,7 +35515,6 @@ NS.RegisterNamedMob(151901, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Spirits are brown-skinned orc ghosts located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294453,
@@ -36422,7 +35535,7 @@ NS.RegisterNamedMob(151901, {
 -- === END: 151901 ===
 
 -- === ENTRY: 135643 ===
--- generated: 92c592cb47f2
+-- generated: 3c753f49b1fb
 NS.RegisterNamedMob(135643, {
     name = "Ren'kiri",
     subtitle = "Tiger",
@@ -36436,7 +35549,6 @@ NS.RegisterNamedMob(135643, {
         { "Status", "Killable" },
     },
     summary = [=[Ren'kiri is a tiger located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266505,
@@ -36450,7 +35562,7 @@ NS.RegisterNamedMob(135643, {
 -- === END: 135643 ===
 
 -- === ENTRY: 151839 ===
--- generated: 0ba743b3cc28
+-- generated: 3f12107f355a
 NS.RegisterNamedMob(151839, {
     name = "Restless Soul (Crestfall)",
     subtitle = "Orc · Old Horde",
@@ -36465,7 +35577,6 @@ NS.RegisterNamedMob(151839, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Souls are brown-skinned orc ghosts located in Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -36486,7 +35597,7 @@ NS.RegisterNamedMob(151839, {
 -- === END: 151839 ===
 
 -- === ENTRY: 138659 ===
--- generated: 3e67deb35589
+-- generated: daf43742846a
 NS.RegisterNamedMob(138659, {
     name = "Risen Hound (Island Expedition)",
     subtitle = "Skeletal hound",
@@ -36500,7 +35611,6 @@ NS.RegisterNamedMob(138659, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Hounds are skeletal hounds located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277037,
@@ -36514,7 +35624,7 @@ NS.RegisterNamedMob(138659, {
 -- === END: 138659 ===
 
 -- === ENTRY: 140154 ===
--- generated: 50894bed9f0a
+-- generated: c45be83abffb
 NS.RegisterNamedMob(140154, {
     name = "Rotclaw Patriarch",
     subtitle = "Bear",
@@ -36528,7 +35638,6 @@ NS.RegisterNamedMob(140154, {
         { "Status", "Killable" },
     },
     summary = [=[Rotclaw Patriarchs are bears located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -36554,7 +35663,7 @@ NS.RegisterNamedMob(140154, {
 -- === END: 140154 ===
 
 -- === ENTRY: 140157 ===
--- generated: 40ac601113be
+-- generated: ce7c81881800
 NS.RegisterNamedMob(140157, {
     name = "Rotclaw Cub-Eater",
     subtitle = "Polar bear",
@@ -36568,7 +35677,6 @@ NS.RegisterNamedMob(140157, {
         { "Status", "Killable" },
     },
     summary = [=[Rotclaw Cub-Eater is a polar bear located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275099,
@@ -36601,7 +35709,7 @@ NS.RegisterNamedMob(140157, {
 -- === END: 140157 ===
 
 -- === ENTRY: 140260 ===
--- generated: 915eeead872f
+-- generated: 60f78942f910
 NS.RegisterNamedMob(140260, {
     name = "Runehoof Courser",
     subtitle = "Deer",
@@ -36615,7 +35723,6 @@ NS.RegisterNamedMob(140260, {
         { "Status", "Killable" },
     },
     summary = [=[Runehoof Coursers are deer located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -36636,7 +35743,7 @@ NS.RegisterNamedMob(140260, {
 -- === END: 140260 ===
 
 -- === ENTRY: 140259 ===
--- generated: 750fd9524776
+-- generated: 93fe54d6472e
 NS.RegisterNamedMob(140259, {
     name = "Runehoof Greatstag",
     subtitle = "Stag",
@@ -36650,7 +35757,6 @@ NS.RegisterNamedMob(140259, {
         { "Status", "Killable" },
     },
     summary = [=[Runehoof Greatstags are stags located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -36669,7 +35775,7 @@ NS.RegisterNamedMob(140259, {
 -- === END: 140259 ===
 
 -- === ENTRY: 140263 ===
--- generated: 50c8a605bd15
+-- generated: d7037229a123
 NS.RegisterNamedMob(140263, {
     name = "Runehoof Stag",
     subtitle = "Stag",
@@ -36683,7 +35789,6 @@ NS.RegisterNamedMob(140263, {
         { "Status", "Killable" },
     },
     summary = [=[Runehoof Stags are stags located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275140,
@@ -36697,7 +35802,7 @@ NS.RegisterNamedMob(140263, {
 -- === END: 140263 ===
 
 -- === ENTRY: 140262 ===
--- generated: 14d08baff94d
+-- generated: b61ad69073d0
 NS.RegisterNamedMob(140262, {
     name = "Runehoof Doe",
     subtitle = "Deer",
@@ -36711,7 +35816,6 @@ NS.RegisterNamedMob(140262, {
         { "Status", "Killable" },
     },
     summary = [=[Runehoof Does are deer located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275154,
@@ -36727,7 +35831,7 @@ NS.RegisterNamedMob(140262, {
 -- === END: 140262 ===
 
 -- === ENTRY: 140151 ===
--- generated: ffd52d3d315b
+-- generated: bcbec9be385b
 NS.RegisterNamedMob(140151, {
     name = "Rotclaw Cub",
     subtitle = "Bear",
@@ -36741,7 +35845,6 @@ NS.RegisterNamedMob(140151, {
         { "Status", "Killable" },
     },
     summary = [=[Rotclaw Cubs are bears located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275111,
@@ -36755,7 +35858,7 @@ NS.RegisterNamedMob(140151, {
 -- === END: 140151 ===
 
 -- === ENTRY: 140261 ===
--- generated: a2d747989a9e
+-- generated: 4999e016371f
 NS.RegisterNamedMob(140261, {
     name = "Runehoof Buck",
     subtitle = "Stag",
@@ -36769,7 +35872,6 @@ NS.RegisterNamedMob(140261, {
         { "Status", "Killable" },
     },
     summary = [=[Runehoof Bucks are stags located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -36788,7 +35890,7 @@ NS.RegisterNamedMob(140261, {
 -- === END: 140261 ===
 
 -- === ENTRY: 146849 ===
--- generated: a0fdf32204d3
+-- generated: f83970f9725e
 NS.RegisterNamedMob(146849, {
     name = "Spirit Master Rowena",
     subtitle = "Human",
@@ -36802,7 +35904,6 @@ NS.RegisterNamedMob(146849, {
         { "Status", "Killable" },
     },
     summary = [=[Spirit Master Rowena is a human located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288306,
@@ -36849,7 +35950,7 @@ NS.RegisterNamedMob(146849, {
 -- === END: 146849 ===
 
 -- === ENTRY: 140273 ===
--- generated: d89a1b487d88
+-- generated: 74bf8ab9bd35
 NS.RegisterNamedMob(140273, {
     name = "Runehoof Denkeeper",
     subtitle = "Deer",
@@ -36863,7 +35964,6 @@ NS.RegisterNamedMob(140273, {
         { "Status", "Killable" },
     },
     summary = [=[Runehoof Denkeepers are deer located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275154,
@@ -36884,7 +35984,7 @@ NS.RegisterNamedMob(140273, {
 -- === END: 140273 ===
 
 -- === ENTRY: 140388 ===
--- generated: d0de6932cb14
+-- generated: 68c1b16c605e
 NS.RegisterNamedMob(140388, {
     name = "Ruby Scavenger",
     subtitle = "Beetle",
@@ -36898,7 +35998,6 @@ NS.RegisterNamedMob(140388, {
         { "Status", "Killable" },
     },
     summary = [=[Ruby Scavengers are beetles located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275168,
@@ -36924,7 +36023,7 @@ NS.RegisterNamedMob(140388, {
 -- === END: 140388 ===
 
 -- === ENTRY: 140863 ===
--- generated: 898cc32c4cc7
+-- generated: 369e32c0975e
 NS.RegisterNamedMob(140863, {
     name = "Rubywind Prankster",
     subtitle = "Air spirit",
@@ -36938,7 +36037,6 @@ NS.RegisterNamedMob(140863, {
         { "Status", "Killable" },
     },
     summary = [=[Rubywind Prankster is an air spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275880,
@@ -36966,7 +36064,7 @@ NS.RegisterNamedMob(140863, {
 -- === END: 140863 ===
 
 -- === ENTRY: 126169 ===
--- generated: fbba6a0c14fa
+-- generated: 95ce6b464906
 NS.RegisterNamedMob(126169, {
     name = "Jungle King Runtu",
     subtitle = "Hozen",
@@ -36980,7 +36078,6 @@ NS.RegisterNamedMob(126169, {
         { "Status", "Killable" },
     },
     summary = [=[Jungle King Runtu is a hozen located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255276,
@@ -37012,7 +36109,7 @@ NS.RegisterNamedMob(126169, {
 -- === END: 126169 ===
 
 -- === ENTRY: 140152 ===
--- generated: 1f44f522891f
+-- generated: ba72340bcf48
 NS.RegisterNamedMob(140152, {
     name = "Rotclaw Mauler",
     subtitle = "Bear",
@@ -37026,7 +36123,6 @@ NS.RegisterNamedMob(140152, {
         { "Status", "Killable" },
     },
     summary = [=[Rotclaw Maulers are bears located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275112,
@@ -37047,7 +36143,7 @@ NS.RegisterNamedMob(140152, {
 -- === END: 140152 ===
 
 -- === ENTRY: 139417 ===
--- generated: 43c31e18bda4
+-- generated: 0d41761838ec
 NS.RegisterNamedMob(139417, {
     name = "Rotwood the Cursed",
     subtitle = "Saurok",
@@ -37061,7 +36157,6 @@ NS.RegisterNamedMob(139417, {
         { "Status", "Killable" },
     },
     summary = [=[Rotwood the Cursed is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277974,
@@ -37096,7 +36191,7 @@ NS.RegisterNamedMob(139417, {
 -- === END: 139417 ===
 
 -- === ENTRY: 123293 ===
--- generated: a02091a474ed
+-- generated: 220fe918da01
 NS.RegisterNamedMob(123293, {
     name = "Royal Sand Crab",
     subtitle = "Crab",
@@ -37110,7 +36205,6 @@ NS.RegisterNamedMob(123293, {
         { "Status", "Killable" },
     },
     summary = [=[Royal Sand Crab is a crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244776,
@@ -37129,7 +36223,7 @@ NS.RegisterNamedMob(123293, {
 -- === END: 123293 ===
 
 -- === ENTRY: 140995 ===
--- generated: 216ebe3fa7b4
+-- generated: 3844e61c1c08
 NS.RegisterNamedMob(140995, {
     name = "Ruinstalker",
     subtitle = "Jormungar",
@@ -37143,7 +36237,6 @@ NS.RegisterNamedMob(140995, {
         { "Status", "Killable" },
     },
     summary = [=[Ruinstalker is a jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275927,
@@ -37187,7 +36280,7 @@ NS.RegisterNamedMob(140264, {
 -- === END: 140264 ===
 
 -- === ENTRY: 135964 ===
--- generated: 16b6cfd78643
+-- generated: bc1f5244f2d2
 NS.RegisterNamedMob(135964, {
     name = "Rumbling Earth (Island Expedition)",
     subtitle = "Unbound earth elemental",
@@ -37201,7 +36294,6 @@ NS.RegisterNamedMob(135964, {
         { "Status", "Killable" },
     },
     summary = [=[Rumbling Earths are unbound earth elementals found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270419,
@@ -37215,7 +36307,7 @@ NS.RegisterNamedMob(135964, {
 -- === END: 135964 ===
 
 -- === ENTRY: 140067 ===
--- generated: 6a8502fbb7df
+-- generated: bbae6691b6f8
 NS.RegisterNamedMob(140067, {
     name = "Rustpelt Alpha",
     subtitle = "Wolf",
@@ -37229,7 +36321,6 @@ NS.RegisterNamedMob(140067, {
         { "Status", "Killable" },
     },
     summary = [=[Rustpelt Alphas are wolves found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -37250,7 +36341,7 @@ NS.RegisterNamedMob(140067, {
 -- === END: 140067 ===
 
 -- === ENTRY: 137275 ===
--- generated: d683c5dc5f6d
+-- generated: 9cc2717844d7
 NS.RegisterNamedMob(137275, {
     name = "Phoenix Mage Ryleia",
     subtitle = "Blood elf · Blazing Sunhawks",
@@ -37268,7 +36359,6 @@ NS.RegisterNamedMob(137275, {
     summary = [=[
         Phoenix Mage Ryleia is a blood elf located in the Port of Zandalar in Dazar'alor. She is a member of the Blazing Sunhawks island expedition team.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255714,
@@ -37332,7 +36422,7 @@ NS.RegisterNamedMob(137275, {
 -- === END: 137275 ===
 
 -- === ENTRY: 123276 ===
--- generated: 11ab57b0d7f7
+-- generated: b0e9e308dd35
 NS.RegisterNamedMob(123276, {
     name = "Saltfur Sandrunner",
     subtitle = "Hozen · Saltfur tribe",
@@ -37347,7 +36437,6 @@ NS.RegisterNamedMob(123276, {
         { "Status", "Killable" },
     },
     summary = [=[Saltfur Sandrunners are hozen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271652,
@@ -37361,7 +36450,7 @@ NS.RegisterNamedMob(123276, {
 -- === END: 123276 ===
 
 -- === ENTRY: 119103 ===
--- generated: 705943038b71
+-- generated: 3d94056bd273
 NS.RegisterNamedMob(119103, {
     name = "Sable Enforcer",
     subtitle = "Black drakonid · Black dragonflight",
@@ -37376,7 +36465,6 @@ NS.RegisterNamedMob(119103, {
         { "Status", "Killable" },
     },
     summary = [=[Sable Enforcer is a black drakonid located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -37408,7 +36496,7 @@ NS.RegisterNamedMob(119103, {
 -- === END: 119103 ===
 
 -- === ENTRY: 138447 ===
--- generated: f11cd477707e
+-- generated: 150c469e604a
 NS.RegisterNamedMob(138447, {
     name = "Battle-Maiden Salaria",
     subtitle = "Naga · Spitefin",
@@ -37423,7 +36511,6 @@ NS.RegisterNamedMob(138447, {
         { "Status", "Killable" },
     },
     summary = [=[Battle-Maiden Salaria is a naga located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -37480,7 +36567,7 @@ NS.RegisterNamedMob(137946, {
 -- === END: 137946 ===
 
 -- === ENTRY: 123271 ===
--- generated: 58aa55144f2c
+-- generated: 33933c75522e
 NS.RegisterNamedMob(123271, {
     name = "Saltfur Stick-Thrower",
     subtitle = "Hozen · Saltfur tribe",
@@ -37495,7 +36582,6 @@ NS.RegisterNamedMob(123271, {
         { "Status", "Killable" },
     },
     summary = [=[Saltfur Stick-Throwers are hozen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244811,
@@ -37509,7 +36595,7 @@ NS.RegisterNamedMob(123271, {
 -- === END: 123271 ===
 
 -- === ENTRY: 130581 ===
--- generated: 13da7d7c5582
+-- generated: 0c6dc3362ae0
 NS.RegisterNamedMob(130581, {
     name = "Sand-Eye",
     subtitle = "Basilisk",
@@ -37523,7 +36609,6 @@ NS.RegisterNamedMob(130581, {
         { "Status", "Killable" },
     },
     summary = [=[Sand-Eye is a basilisk located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258390,
@@ -37537,7 +36622,7 @@ NS.RegisterNamedMob(130581, {
 -- === END: 130581 ===
 
 -- === ENTRY: 136845 ===
--- generated: 37c2e497d61f
+-- generated: 257b38797eef
 NS.RegisterNamedMob(136845, {
     name = "Sandscalp Axe Thrower",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -37552,7 +36637,6 @@ NS.RegisterNamedMob(136845, {
         { "Status", "Killable" },
     },
     summary = [=[Sandscalp Axe Throwers are sand trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274780,
@@ -37571,7 +36655,7 @@ NS.RegisterNamedMob(136845, {
 -- === END: 136845 ===
 
 -- === ENTRY: 123275 ===
--- generated: 98e5c1f80865
+-- generated: 9f6c94e22460
 NS.RegisterNamedMob(123275, {
     name = "Saltfur Hozen",
     subtitle = "Hozen · Saltfur tribe",
@@ -37587,7 +36671,6 @@ NS.RegisterNamedMob(123275, {
         { "Status", "Killable" },
     },
     summary = [=[Saltfur Hozen are hozen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244812,
@@ -37601,7 +36684,7 @@ NS.RegisterNamedMob(123275, {
 -- === END: 123275 ===
 
 -- === ENTRY: 138374 ===
--- generated: e7d4695f52d4
+-- generated: 1fe507d1e435
 NS.RegisterNamedMob(138374, {
     name = "Sand Fur",
     subtitle = "Hozen",
@@ -37615,7 +36698,6 @@ NS.RegisterNamedMob(138374, {
         { "Status", "Killable" },
     },
     summary = [=[Sand Fur is a hozen located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258138,
@@ -37631,7 +36713,7 @@ NS.RegisterNamedMob(138374, {
 -- === END: 138374 ===
 
 -- === ENTRY: 138989 ===
--- generated: 8d14160aaf61
+-- generated: 8691f43ecafd
 NS.RegisterNamedMob(138989, {
     name = "Saltfin",
     subtitle = "Murloc · Muckfin",
@@ -37646,7 +36728,6 @@ NS.RegisterNamedMob(138989, {
         { "Status", "Killable" },
     },
     summary = [=[Saltfin is a murloc who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277077,
@@ -37674,7 +36755,7 @@ NS.RegisterNamedMob(138989, {
 -- === END: 138989 ===
 
 -- === ENTRY: 122265 ===
--- generated: 67eb91b45f12
+-- generated: 690b739a70e7
 NS.RegisterNamedMob(122265, {
     name = "Saltfur Smasher",
     subtitle = "Hozen · Saltfur tribe",
@@ -37689,7 +36770,6 @@ NS.RegisterNamedMob(122265, {
         { "Status", "Killable" },
     },
     summary = [=[Saltfur Smashers are hozen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244987,
@@ -37766,7 +36846,7 @@ NS.RegisterNamedMob(145732, {
 -- === END: 145732 ===
 
 -- === ENTRY: 123272 ===
--- generated: b99dcfcac5fe
+-- generated: 9f520aabe769
 NS.RegisterNamedMob(123272, {
     name = "Saltfur Fish-Sticker",
     subtitle = "Hozen · Saltfur tribe",
@@ -37781,7 +36861,6 @@ NS.RegisterNamedMob(123272, {
         { "Status", "Killable" },
     },
     summary = [=[Saltfur Fish-Stickers are hozen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244811,
@@ -37795,7 +36874,7 @@ NS.RegisterNamedMob(123272, {
 -- === END: 123272 ===
 
 -- === ENTRY: 123274 ===
--- generated: d45e76d852fe
+-- generated: 3d36d40c2f6b
 NS.RegisterNamedMob(123274, {
     name = "Saltfur Brawler",
     subtitle = "Hozen · Saltfur tribe",
@@ -37810,7 +36889,6 @@ NS.RegisterNamedMob(123274, {
         { "Status", "Killable" },
     },
     summary = [=[Saltfur Brawlers are hozen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244812,
@@ -37829,7 +36907,7 @@ NS.RegisterNamedMob(123274, {
 -- === END: 123274 ===
 
 -- === ENTRY: 132819 ===
--- generated: b7810921c17c
+-- generated: c9752eafdd28
 NS.RegisterNamedMob(132819, {
     name = "Rustpelt Pup",
     subtitle = "Wolf",
@@ -37843,7 +36921,6 @@ NS.RegisterNamedMob(132819, {
         { "Status", "Killable" },
     },
     summary = [=[Rustpelt Pups are wolves found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275012,
@@ -37857,7 +36934,7 @@ NS.RegisterNamedMob(132819, {
 -- === END: 132819 ===
 
 -- === ENTRY: 140068 ===
--- generated: 10da3265c7c3
+-- generated: e38e5ecdcb88
 NS.RegisterNamedMob(140068, {
     name = "Rustpelt Snarler",
     subtitle = "Wolf",
@@ -37871,7 +36948,6 @@ NS.RegisterNamedMob(140068, {
         { "Status", "Killable" },
     },
     summary = [=[Rustpelt Snarlers are wolves found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -37890,7 +36966,7 @@ NS.RegisterNamedMob(140068, {
 -- === END: 140068 ===
 
 -- === ENTRY: 140069 ===
--- generated: 3a07fe98ddc8
+-- generated: 4de0b8630079
 NS.RegisterNamedMob(140069, {
     name = "Rustpelt Wolf",
     subtitle = "Wolf",
@@ -37904,7 +36980,6 @@ NS.RegisterNamedMob(140069, {
         { "Status", "Killable" },
     },
     summary = [=[Rustpelt Wolves are wolves found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -37943,7 +37018,7 @@ NS.RegisterNamedMob(136598, {
 -- === END: 136598 ===
 
 -- === ENTRY: 136844 ===
--- generated: a08e67e03e53
+-- generated: 1cc14d416307
 NS.RegisterNamedMob(136844, {
     name = "Sandscalp Warrior",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -37958,7 +37033,6 @@ NS.RegisterNamedMob(136844, {
         { "Status", "Killable" },
     },
     summary = [=[Sandscalp Warriors are sand trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271652,
@@ -37972,7 +37046,7 @@ NS.RegisterNamedMob(136844, {
 -- === END: 136844 ===
 
 -- === ENTRY: lady_sena ===
--- generated: 0139fda5a839
+-- generated: 5d5b1b2cb52a
 NS.RegisterNamedMob("lady_sena", {
     name = "Lady Sena",
     subtitle = "Forsaken · Gazlowe's Greasemonkeys, Bilgewater Cartel, Forsaken kingdom",
@@ -37993,7 +37067,6 @@ NS.RegisterNamedMob("lady_sena", {
 
         Sena couldn't join the Greasemonkeys' expedition to the Siren Isle because she was excited for a new construction venture. She can be found at the Scrapshop, the Bilgewater Cartel's headquarters in the Undermine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261648,
@@ -38077,7 +37150,7 @@ NS.RegisterNamedMob("lady_sena", {
 -- === END: lady_sena ===
 
 -- === ENTRY: 136847 ===
--- generated: 3cd6bfe5ad96
+-- generated: 40edfb944177
 NS.RegisterNamedMob(136847, {
     name = "Sandscalp Shadow Hunter",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -38092,7 +37165,6 @@ NS.RegisterNamedMob(136847, {
         { "Status", "Killable" },
     },
     summary = [=[Sandscalp Shadow Hunters are sand trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274753,
@@ -38111,7 +37183,7 @@ NS.RegisterNamedMob(136847, {
 -- === END: 136847 ===
 
 -- === ENTRY: 136848 ===
--- generated: 2e2021308596
+-- generated: abd6ac39a63d
 NS.RegisterNamedMob(136848, {
     name = "Sandscalp Soothsayer",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -38126,7 +37198,6 @@ NS.RegisterNamedMob(136848, {
         { "Status", "Killable" },
     },
     summary = [=[Sandscalp Soothsayers are sand trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258139,
@@ -38147,7 +37218,7 @@ NS.RegisterNamedMob(136848, {
 -- === END: 136848 ===
 
 -- === ENTRY: 134768 ===
--- generated: d51da06d83a1
+-- generated: f11a53008a4b
 NS.RegisterNamedMob(134768, {
     name = "Sandskitter the Relentless",
     subtitle = "Crab",
@@ -38161,7 +37232,6 @@ NS.RegisterNamedMob(134768, {
         { "Status", "Killable" },
     },
     summary = [=[Sandskitter the Relentless is a crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244787,
@@ -38175,7 +37245,7 @@ NS.RegisterNamedMob(134768, {
 -- === END: 134768 ===
 
 -- === ENTRY: 122090 ===
--- generated: 4a790cbd5d8a
+-- generated: db26d0998f76
 NS.RegisterNamedMob(122090, {
     name = "Sarashas the Pillager",
     subtitle = "Saurok",
@@ -38189,7 +37259,6 @@ NS.RegisterNamedMob(122090, {
         { "Status", "Killable" },
     },
     summary = [=[Sarashas the Pillager is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -38225,7 +37294,7 @@ NS.RegisterNamedMob(122090, {
 -- === END: 122090 ===
 
 -- === ENTRY: 140424 ===
--- generated: c8a36bcbffb1
+-- generated: bae3203fe21c
 NS.RegisterNamedMob(140424, {
     name = "Scythehorn",
     subtitle = "Goat",
@@ -38239,7 +37308,6 @@ NS.RegisterNamedMob(140424, {
         { "Status", "Killable" },
     },
     summary = [=[Scythehorn is a goat located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275597,
@@ -38267,7 +37335,7 @@ NS.RegisterNamedMob(140424, {
 -- === END: 140424 ===
 
 -- === ENTRY: 140301 ===
--- generated: 6de1a51c9a87
+-- generated: 4a910bdf8907
 NS.RegisterNamedMob(140301, {
     name = "Scarpaw",
     subtitle = "Wolf",
@@ -38281,7 +37349,6 @@ NS.RegisterNamedMob(140301, {
         { "Status", "Killable" },
     },
     summary = [=[Scarpaw is a wolf located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -38305,7 +37372,7 @@ NS.RegisterNamedMob(140301, {
 -- === END: 140301 ===
 
 -- === ENTRY: 136846 ===
--- generated: 9b3c3c894996
+-- generated: 7247fda03fce
 NS.RegisterNamedMob(136846, {
     name = "Sandscalp Blood Drinker",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -38320,7 +37387,6 @@ NS.RegisterNamedMob(136846, {
         { "Status", "Killable" },
     },
     summary = [=[Sandscalp Blood Drinkers are sand trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274787,
@@ -38339,7 +37405,7 @@ NS.RegisterNamedMob(136846, {
 -- === END: 136846 ===
 
 -- === ENTRY: 138984 ===
--- generated: 6be97892366a
+-- generated: 4acffb956f14
 NS.RegisterNamedMob(138984, {
     name = "Scarscale",
     subtitle = "Murloc · Muckfin",
@@ -38354,7 +37420,6 @@ NS.RegisterNamedMob(138984, {
         { "Status", "Killable" },
     },
     summary = [=[Scarscale is a murloc located in Whispering Reef during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277077,
@@ -38375,7 +37440,7 @@ NS.RegisterNamedMob(138984, {
 -- === END: 138984 ===
 
 -- === ENTRY: 140835 ===
--- generated: 6cc8bf190a9e
+-- generated: a2be94308d68
 NS.RegisterNamedMob(140835, {
     name = "Scheming Flame",
     subtitle = "Pandaren spirit",
@@ -38390,7 +37455,6 @@ NS.RegisterNamedMob(140835, {
         { "Status", "Killable" },
     },
     summary = [=[Scheming Flames are pandaren spirits who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275789,
@@ -38420,7 +37484,7 @@ NS.RegisterNamedMob(140835, {
 -- === END: 140835 ===
 
 -- === ENTRY: 139390 ===
--- generated: c154b3d47cc5
+-- generated: 77014714d60b
 NS.RegisterNamedMob(139390, {
     name = "Scaleguard Sarrisz",
     subtitle = "Saurok",
@@ -38434,7 +37498,6 @@ NS.RegisterNamedMob(139390, {
         { "Status", "Killable" },
     },
     summary = [=[Scaleguard Sarrisz is a saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -38482,7 +37545,7 @@ NS.RegisterNamedMob(139390, {
 -- === END: 139390 ===
 
 -- === ENTRY: 136849 ===
--- generated: ccfb4fcb8e35
+-- generated: 32c6d3c7cfd8
 NS.RegisterNamedMob(136849, {
     name = "Sandscalp Berserker",
     subtitle = "Dire troll · Sandscalp tribe",
@@ -38497,7 +37560,6 @@ NS.RegisterNamedMob(136849, {
         { "Status", "Killable" },
     },
     summary = [=[Sandscalp Berserkers are sand dire trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244890,
@@ -38541,7 +37603,7 @@ NS.RegisterNamedMob(143011, {
 -- === END: 143011 ===
 
 -- === ENTRY: 132904 ===
--- generated: 9d30a7a4388b
+-- generated: d9bfdd9e5f0c
 NS.RegisterNamedMob(132904, {
     name = "Sandscalp Villager",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -38556,7 +37618,6 @@ NS.RegisterNamedMob(132904, {
         { "Status", "Killable" },
     },
     summary = [=[Sandscalp Villagers are sand trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -38570,7 +37631,7 @@ NS.RegisterNamedMob(132904, {
 -- === END: 132904 ===
 
 -- === ENTRY: 140794 ===
--- generated: 1c766d910670
+-- generated: 072467bb8e42
 NS.RegisterNamedMob(140794, {
     name = "Scartalon",
     subtitle = "Vulture",
@@ -38584,7 +37645,6 @@ NS.RegisterNamedMob(140794, {
         { "Status", "Killable" },
     },
     summary = [=[Scartalon is a vulture located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275110,
@@ -38603,7 +37663,7 @@ NS.RegisterNamedMob(140794, {
 -- === END: 140794 ===
 
 -- === ENTRY: 139010 ===
--- generated: af58c2b2861e
+-- generated: b2747f77d00f
 NS.RegisterNamedMob(139010, {
     name = "Savage Sharpclaw",
     subtitle = "Night elf",
@@ -38617,7 +37677,6 @@ NS.RegisterNamedMob(139010, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Sharpclaws are night elves who can be encountered in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -38666,7 +37725,7 @@ NS.RegisterNamedMob(140632, {
 -- === END: 140632 ===
 
 -- === ENTRY: 145061 ===
--- generated: 7f8a0287d09e
+-- generated: b97f33bb9b68
 NS.RegisterNamedMob(145061, {
     name = "Screeching Nightwing",
     subtitle = "Dread raven",
@@ -38680,7 +37739,6 @@ NS.RegisterNamedMob(145061, {
         { "Status", "Killable" },
     },
     summary = [=[Screeching Nightwings are dread ravens found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 287174,
@@ -38699,7 +37757,7 @@ NS.RegisterNamedMob(145061, {
 -- === END: 145061 ===
 
 -- === ENTRY: 139756 ===
--- generated: b90806239d87
+-- generated: 4f228684dc9f
 NS.RegisterNamedMob(139756, {
     name = "Cutthroat Sheila",
     subtitle = "Human · Southsea Freebooters",
@@ -38714,7 +37772,6 @@ NS.RegisterNamedMob(139756, {
         { "Status", "Killable" },
     },
     summary = [=[Cutthroat Sheila is a human who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -38752,7 +37809,7 @@ NS.RegisterNamedMob(139756, {
 -- === END: 139756 ===
 
 -- === ENTRY: 151916 ===
--- generated: d9078ce46c0d
+-- generated: 79b45d42cfe1
 NS.RegisterNamedMob(151916, {
     name = "Zaegra Sharpaxe",
     subtitle = "Orc · Old Horde",
@@ -38767,7 +37824,6 @@ NS.RegisterNamedMob(151916, {
         { "Status", "Killable" },
     },
     summary = [=[Zaegra Sharpaxe is an orc ghost located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13737,
@@ -38802,7 +37858,7 @@ NS.RegisterNamedMob(151916, {
 -- === END: 151916 ===
 
 -- === ENTRY: 134905 ===
--- generated: df9f1323d0f3
+-- generated: 63eeee4726ca
 NS.RegisterNamedMob(134905, {
     name = "Shadeweb Huntress",
     subtitle = "Tarantula",
@@ -38816,7 +37872,6 @@ NS.RegisterNamedMob(134905, {
         { "Status", "Killable" },
     },
     summary = [=[Shadeweb Huntress is a tarantula located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265724,
@@ -38863,7 +37918,7 @@ NS.RegisterNamedMob(137308, {
 -- === END: 137308 ===
 
 -- === ENTRY: 134910 ===
--- generated: e112d5dc135b
+-- generated: c0a30232d44a
 NS.RegisterNamedMob(134910, {
     name = "Shimmerweb",
     subtitle = "Spider",
@@ -38877,7 +37932,6 @@ NS.RegisterNamedMob(134910, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmerweb is a spider located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265725,
@@ -38920,7 +37974,7 @@ NS.RegisterNamedMob(130421, {
 -- === END: 130421 ===
 
 -- === ENTRY: 140074 ===
--- generated: 17a72bfd0d50
+-- generated: 2f7264ff42fe
 NS.RegisterNamedMob(140074, {
     name = "Sharptooth (Island Expeditions)",
     subtitle = "Wolf",
@@ -38934,7 +37988,6 @@ NS.RegisterNamedMob(140074, {
         { "Status", "Killable" },
     },
     summary = [=[Sharptooth is a wolf who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -38958,7 +38011,7 @@ NS.RegisterNamedMob(140074, {
 -- === END: 140074 ===
 
 -- === ENTRY: 144957 ===
--- generated: c50ef5183d6e
+-- generated: cf1c53097eb7
 NS.RegisterNamedMob(144957, {
     name = "Shali'i",
     subtitle = "Bat",
@@ -38972,7 +38025,6 @@ NS.RegisterNamedMob(144957, {
         { "Status", "Killable" },
     },
     summary = [=[Shali'i is a bat located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -38996,7 +38048,7 @@ NS.RegisterNamedMob(144957, {
 -- === END: 144957 ===
 
 -- === ENTRY: 139748 ===
--- generated: 57cf0ae8c7eb
+-- generated: 1c8a8abf34fb
 NS.RegisterNamedMob(139748, {
     name = "Shipwrecked Smuggler (Rotting Mire)",
     subtitle = "Human · Rotting Mire pirates",
@@ -39012,7 +38064,6 @@ NS.RegisterNamedMob(139748, {
         { "Status", "Killable" },
     },
     summary = [=[Shipwrecked Smugglers are humans located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246021,
@@ -39030,7 +38081,7 @@ NS.RegisterNamedMob(139748, {
 -- === END: 139748 ===
 
 -- === ENTRY: 139754 ===
--- generated: 054c026c72d4
+-- generated: 31fda6fafe44
 NS.RegisterNamedMob(139754, {
     name = "Shipwrecked Navigator",
     subtitle = "Human · Rotting Mire pirates",
@@ -39045,7 +38096,6 @@ NS.RegisterNamedMob(139754, {
         { "Status", "Killable" },
     },
     summary = [=[Shipwrecked Navigators are humans located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -39066,7 +38116,7 @@ NS.RegisterNamedMob(139754, {
 -- === END: 139754 ===
 
 -- === ENTRY: 134902 ===
--- generated: e6cdd1a417e5
+-- generated: 672a95199a44
 NS.RegisterNamedMob(134902, {
     name = "Shadow-Weaver",
     subtitle = "Bone spider",
@@ -39080,7 +38130,6 @@ NS.RegisterNamedMob(134902, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow-Weaver is a bone spider located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265725,
@@ -39099,7 +38148,7 @@ NS.RegisterNamedMob(134902, {
 -- === END: 134902 ===
 
 -- === ENTRY: 139747 ===
--- generated: e25c162b0261
+-- generated: faf410de5898
 NS.RegisterNamedMob(139747, {
     name = "Shipwrecked Pirate",
     subtitle = "Human · Rotting Mire pirates",
@@ -39114,7 +38163,6 @@ NS.RegisterNamedMob(139747, {
         { "Status", "Killable" },
     },
     summary = [=[Shipwrecked Pirates are humans located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277301,
@@ -39135,7 +38183,7 @@ NS.RegisterNamedMob(139747, {
 -- === END: 139747 ===
 
 -- === ENTRY: 140362 ===
--- generated: 21da1a4a15b2
+-- generated: 885b4f875e33
 NS.RegisterNamedMob(140362, {
     name = "Shimmerwing",
     subtitle = "Wind serpent",
@@ -39149,7 +38197,6 @@ NS.RegisterNamedMob(140362, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmerwing is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275344,
@@ -39173,7 +38220,7 @@ NS.RegisterNamedMob(140362, {
 -- === END: 140362 ===
 
 -- === ENTRY: 138567 ===
--- generated: 3e36e2c3b95f
+-- generated: c6813018284b
 NS.RegisterNamedMob(138567, {
     name = "Shathhoth the Punisher",
     subtitle = "N'raqi",
@@ -39187,7 +38234,6 @@ NS.RegisterNamedMob(138567, {
         { "Status", "Killable" },
     },
     summary = [=[Shathhoth the Punisher is a n'raqi located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250505,
@@ -39221,7 +38267,7 @@ NS.RegisterNamedMob(138567, {
 -- === END: 138567 ===
 
 -- === ENTRY: 132920 ===
--- generated: 305fa1ebf60b
+-- generated: 1b3692066327
 NS.RegisterNamedMob(132920, {
     name = "Shadow Serpent",
     subtitle = "Shadow serpent · Spitefin",
@@ -39236,7 +38282,6 @@ NS.RegisterNamedMob(132920, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Serpents are shadow serpents located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -39255,7 +38300,7 @@ NS.RegisterNamedMob(132920, {
 -- === END: 132920 ===
 
 -- === ENTRY: 139405 ===
--- generated: c13a2a1b5015
+-- generated: 0abedcb014df
 NS.RegisterNamedMob(139405, {
     name = "Wavebringer Sezzes'an",
     subtitle = "Saurok",
@@ -39269,7 +38314,6 @@ NS.RegisterNamedMob(139405, {
         { "Status", "Killable" },
     },
     summary = [=[Wavebringer Sezzes'an is a saurok located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277824,
@@ -39295,7 +38339,7 @@ NS.RegisterNamedMob(139405, {
 -- === END: 139405 ===
 
 -- === ENTRY: 128923 ===
--- generated: 63093336a3ac
+-- generated: e8fe2d2003bd
 NS.RegisterNamedMob(128923, {
     name = "Sha'khee",
     subtitle = "Tiger",
@@ -39309,7 +38353,6 @@ NS.RegisterNamedMob(128923, {
         { "Status", "Killable" },
     },
     summary = [=[Sha'khee is a tiger located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -39328,7 +38371,7 @@ NS.RegisterNamedMob(128923, {
 -- === END: 128923 ===
 
 -- === ENTRY: 140271 ===
--- generated: 4df2956ccffc
+-- generated: f48c9c6e64a5
 NS.RegisterNamedMob(140271, {
     name = "Severhorn",
     subtitle = "Stag",
@@ -39342,7 +38385,6 @@ NS.RegisterNamedMob(140271, {
         { "Status", "Killable" },
     },
     summary = [=[Severhorn is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -39381,7 +38423,7 @@ NS.RegisterNamedMob(145067, {
 -- === END: 145067 ===
 
 -- === ENTRY: 145058 ===
--- generated: 9d4cc9674f12
+-- generated: af245644f251
 NS.RegisterNamedMob(145058, {
     name = "Shadefeather Raven",
     subtitle = "Dread raven",
@@ -39395,7 +38437,6 @@ NS.RegisterNamedMob(145058, {
         { "Status", "Killable" },
     },
     summary = [=[Shadefeather Ravens are dread ravens found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275346,
@@ -39428,7 +38469,7 @@ NS.RegisterNamedMob(151989, {
 -- === END: 151989 ===
 
 -- === ENTRY: 140344 ===
--- generated: 39b5a2454efd
+-- generated: 9729f8aa534a
 NS.RegisterNamedMob(140344, {
     name = "Sky Viper",
     subtitle = "Wind serpent",
@@ -39442,7 +38483,6 @@ NS.RegisterNamedMob(140344, {
         { "Status", "Killable" },
     },
     summary = [=[Sky Viper is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275345,
@@ -39466,7 +38506,7 @@ NS.RegisterNamedMob(140344, {
 -- === END: 140344 ===
 
 -- === ENTRY: 151687 ===
--- generated: d6563ca3f4a6
+-- generated: 8c355e4d6371
 NS.RegisterNamedMob(151687, {
     name = "Shrieker (virmen)",
     subtitle = "Virmen · Stinkfur",
@@ -39481,7 +38521,6 @@ NS.RegisterNamedMob(151687, {
         { "Status", "Killable" },
     },
     summary = [=[Shrieker is a virmen located in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294543,
@@ -39515,7 +38554,7 @@ NS.RegisterNamedMob(151687, {
 -- === END: 151687 ===
 
 -- === ENTRY: 138568 ===
--- generated: 27df28e6058a
+-- generated: d81871e1a232
 NS.RegisterNamedMob(138568, {
     name = "Shuk'shuguun the Subjugator",
     subtitle = "N'raqi",
@@ -39529,7 +38568,6 @@ NS.RegisterNamedMob(138568, {
         { "Status", "Killable" },
     },
     summary = [=[Shuk'shuguun the Subjugator is a n'raqi located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -39560,7 +38598,7 @@ NS.RegisterNamedMob(138568, {
 -- === END: 138568 ===
 
 -- === ENTRY: 139602 ===
--- generated: 3d58b942e157
+-- generated: 01373a03d90a
 NS.RegisterNamedMob(139602, {
     name = "Skur the Unbroken",
     subtitle = "Ogre · Bloodfist",
@@ -39575,7 +38613,6 @@ NS.RegisterNamedMob(139602, {
         { "Status", "Killable" },
     },
     summary = [=[Skur the Unbroken is an ogre located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276991,
@@ -39601,7 +38638,7 @@ NS.RegisterNamedMob(139602, {
 -- === END: 139602 ===
 
 -- === ENTRY: 145232 ===
--- generated: 80d532c58bc6
+-- generated: f8c8768ce1c9
 NS.RegisterNamedMob(145232, {
     name = "Skulli",
     subtitle = "Storm drake",
@@ -39615,7 +38652,6 @@ NS.RegisterNamedMob(145232, {
         { "Status", "Killable" },
     },
     summary = [=[Skulli is a storm drake located in Jorundall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288057,
@@ -39648,7 +38684,7 @@ NS.RegisterNamedMob(145232, {
 -- === END: 145232 ===
 
 -- === ENTRY: 139433 ===
--- generated: b073bb0a3cc5
+-- generated: 72bd27110581
 NS.RegisterNamedMob(139433, {
     name = "Sister of Anguish",
     subtitle = "Mogu",
@@ -39662,7 +38698,6 @@ NS.RegisterNamedMob(139433, {
         { "Status", "Killable" },
     },
     summary = [=[The Sister of Anguish is a mogu ghost located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274968,
@@ -39685,7 +38720,7 @@ NS.RegisterNamedMob(139433, {
 -- === END: 139433 ===
 
 -- === ENTRY: 151690 ===
--- generated: a2922b0ce106
+-- generated: f822215826bf
 NS.RegisterNamedMob(151690, {
     name = "Singetooth",
     subtitle = "Virmen · Stinkfur",
@@ -39700,7 +38735,6 @@ NS.RegisterNamedMob(151690, {
         { "Status", "Killable" },
     },
     summary = [=[Singetooth is a virmen located in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294438,
@@ -39733,7 +38767,7 @@ NS.RegisterNamedMob(151690, {
 -- === END: 151690 ===
 
 -- === ENTRY: 135044 ===
--- generated: 1cef15e2f655
+-- generated: 7765e54ca53c
 NS.RegisterNamedMob(135044, {
     name = "Shredmaw the Voracious",
     subtitle = "Crocolisk",
@@ -39747,7 +38781,6 @@ NS.RegisterNamedMob(135044, {
         { "Status", "Killable" },
     },
     summary = [=[Shredmaw the Voracious is a crocolisk located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -39766,7 +38799,7 @@ NS.RegisterNamedMob(135044, {
 -- === END: 135044 ===
 
 -- === ENTRY: 126449 ===
--- generated: 112b8cc7f3d3
+-- generated: 997879f5d7fc
 NS.RegisterNamedMob(126449, {
     name = "Siltspitter",
     subtitle = "Crab",
@@ -39780,7 +38813,6 @@ NS.RegisterNamedMob(126449, {
         { "Status", "Killable" },
     },
     summary = [=[Siltspitter is a crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244808,
@@ -39794,7 +38826,7 @@ NS.RegisterNamedMob(126449, {
 -- === END: 126449 ===
 
 -- === ENTRY: 146245 ===
--- generated: e5056e62d56e
+-- generated: 63d9cce71c9f
 NS.RegisterNamedMob(146245, {
     name = "Skitterwing",
     subtitle = "Ravager wasp",
@@ -39808,7 +38840,6 @@ NS.RegisterNamedMob(146245, {
         { "Status", "Killable" },
     },
     summary = [=[Skitterwing is a ravager wasp located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -39834,7 +38865,7 @@ NS.RegisterNamedMob(146245, {
 -- === END: 146245 ===
 
 -- === ENTRY: 146840 ===
--- generated: 3ca575db36c6
+-- generated: 392e8dd0edc9
 NS.RegisterNamedMob(146840, {
     name = "Skeleton Guardian",
     subtitle = "Skeleton",
@@ -39849,7 +38880,6 @@ NS.RegisterNamedMob(146840, {
         { "Status", "Killable" },
     },
     summary = [=[Skeleton Guardians are skeletons who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277481,
@@ -39868,7 +38898,7 @@ NS.RegisterNamedMob(146840, {
 -- === END: 146840 ===
 
 -- === ENTRY: 139753 ===
--- generated: 967479cc1d95
+-- generated: 5e7e8e7d1b35
 NS.RegisterNamedMob(139753, {
     name = "Shipwrecked Strongarm",
     subtitle = "Human · Rotting Mire pirates",
@@ -39883,7 +38913,6 @@ NS.RegisterNamedMob(139753, {
         { "Status", "Killable" },
     },
     summary = [=[Shipwrecked Strongarms are humans located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -39918,7 +38947,7 @@ NS.RegisterNamedMob(139753, {
 -- === END: 139753 ===
 
 -- === ENTRY: 138575 ===
--- generated: 212d5f0df3ea
+-- generated: ad05846cf209
 NS.RegisterNamedMob(138575, {
     name = "General Shuul'aqar",
     subtitle = "C'Thrax",
@@ -39934,7 +38963,6 @@ NS.RegisterNamedMob(138575, {
     summary = [=[
         General Shuul'aqar is a C'Thrax who can be encountered in the Maw of Go'rath during Island Expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -39970,7 +38998,7 @@ NS.RegisterNamedMob(138575, {
 -- === END: 138575 ===
 
 -- === ENTRY: skaggit ===
--- generated: c9c5a11a206e
+-- generated: 26818b23307a
 NS.RegisterNamedMob("skaggit", {
     name = "Skaggit",
     subtitle = "Goblin · Gazlowe's Greasemonkeys, Bilgewater Cartel",
@@ -39987,7 +39015,6 @@ NS.RegisterNamedMob("skaggit", {
     summary = [=[
         Skaggit is a goblin assistant of Monte Gazlowe and serves him as part of Gazlowe's Greasemonkeys where he also manages his own crew. Senior Peon II was his assistant.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261507,
@@ -40157,7 +39184,7 @@ NS.RegisterNamedMob("skaggit", {
 -- === END: skaggit ===
 
 -- === ENTRY: 140553 ===
--- generated: c2acecfd087d
+-- generated: 6a0ab81cb127
 NS.RegisterNamedMob(140553, {
     name = "Broodqueen Shuzasz",
     subtitle = "Fire spider",
@@ -40171,7 +39198,6 @@ NS.RegisterNamedMob(140553, {
         { "Status", "Killable" },
     },
     summary = [=[Broodqueen Shuzasz is a fire spider encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270365,
@@ -40192,7 +39218,7 @@ NS.RegisterNamedMob(140553, {
 -- === END: 140553 ===
 
 -- === ENTRY: 138648 ===
--- generated: 201256c96fd3
+-- generated: c4b22be7a922
 NS.RegisterNamedMob(138648, {
     name = "Sigrid the Shroud-Weaver",
     subtitle = "Kvaldir · Helarjar",
@@ -40210,7 +39236,6 @@ NS.RegisterNamedMob(138648, {
     summary = [=[
         Sigrid the Shroud-Weaver is a kvaldir who can be encountered during Island Expeditions. She also has a chance to appear in Quarters of the Damned in the Naglfar during the expeditions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277042,
@@ -40261,7 +39286,7 @@ NS.RegisterNamedMob(138648, {
 -- === END: 138648 ===
 
 -- === ENTRY: 151681 ===
--- generated: 2e8f32f6f890
+-- generated: 2d2c922a01e8
 NS.RegisterNamedMob(151681, {
     name = "Shorttail the Chucker",
     subtitle = "Virmen · Stinkfur",
@@ -40276,7 +39301,6 @@ NS.RegisterNamedMob(151681, {
         { "Status", "Killable" },
     },
     summary = [=[Shorttail the Chucker is a virmen located in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294298,
@@ -40297,7 +39321,7 @@ NS.RegisterNamedMob(151681, {
 -- === END: 151681 ===
 
 -- === ENTRY: 139678 ===
--- generated: 65904e2d6f29
+-- generated: 5d1ac45d7ebc
 NS.RegisterNamedMob(139678, {
     name = "Shoal-Walker",
     subtitle = "Deep sea murloc · Coldlight",
@@ -40312,7 +39336,6 @@ NS.RegisterNamedMob(139678, {
         { "Status", "Killable" },
     },
     summary = [=[Shoal-Walker is a deep sea murloc located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277077,
@@ -40348,7 +39371,7 @@ NS.RegisterNamedMob(139678, {
 -- === END: 139678 ===
 
 -- === ENTRY: 130318 ===
--- generated: 7950f8188d7f
+-- generated: 0cec46b70868
 NS.RegisterNamedMob(130318, {
     name = "Slitherblade Prophet",
     subtitle = "Saurok · Slitherblade clan",
@@ -40363,7 +39386,6 @@ NS.RegisterNamedMob(130318, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Prophets are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277824,
@@ -40396,7 +39418,7 @@ NS.RegisterNamedMob(130318, {
 -- === END: 130318 ===
 
 -- === ENTRY: 139415 ===
--- generated: 37fc62528f61
+-- generated: 6c625566e726
 NS.RegisterNamedMob(139415, {
     name = "Slitherscale (Island Expedition)",
     subtitle = "Saurok · Mirelurk",
@@ -40411,7 +39433,6 @@ NS.RegisterNamedMob(139415, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherscale is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -40452,7 +39473,7 @@ NS.RegisterNamedMob(139415, {
 -- === END: 139415 ===
 
 -- === ENTRY: 138389 ===
--- generated: e59732a9967d
+-- generated: 314a44b90c9e
 NS.RegisterNamedMob(138389, {
     name = "Smasha",
     subtitle = "Hozen",
@@ -40466,7 +39487,6 @@ NS.RegisterNamedMob(138389, {
         { "Status", "Killable" },
     },
     summary = [=[Smasha is a hozen located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271401,
@@ -40488,7 +39508,7 @@ NS.RegisterNamedMob(138389, {
 -- === END: 138389 ===
 
 -- === ENTRY: 139018 ===
--- generated: a32749676552
+-- generated: 8a76795fc5b6
 NS.RegisterNamedMob(139018, {
     name = "Slumbering Mountain",
     subtitle = "Night elf",
@@ -40502,7 +39522,6 @@ NS.RegisterNamedMob(139018, {
         { "Status", "Killable" },
     },
     summary = [=[Slumbering Mountain is a night elf located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -40523,7 +39542,7 @@ NS.RegisterNamedMob(139018, {
 -- === END: 139018 ===
 
 -- === ENTRY: 134949 ===
--- generated: e18d7c7e3fb1
+-- generated: 35016e580f0d
 NS.RegisterNamedMob(134949, {
     name = "Slateskitter",
     subtitle = "Tarantula",
@@ -40537,7 +39556,6 @@ NS.RegisterNamedMob(134949, {
         { "Status", "Killable" },
     },
     summary = [=[Slateskitter is a tarantula located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265725,
@@ -40556,7 +39574,7 @@ NS.RegisterNamedMob(134949, {
 -- === END: 134949 ===
 
 -- === ENTRY: 140063 ===
--- generated: 7412d49a03ce
+-- generated: 550a381fb49f
 NS.RegisterNamedMob(140063, {
     name = "Smashmaw the Man-Eater",
     subtitle = "Bear",
@@ -40570,7 +39588,6 @@ NS.RegisterNamedMob(140063, {
         { "Status", "Killable" },
     },
     summary = [=[Smashmaw the Man-Eater is a bear located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275099,
@@ -40603,7 +39620,7 @@ NS.RegisterNamedMob(140063, {
 -- === END: 140063 ===
 
 -- === ENTRY: 140249 ===
--- generated: a633c068eeea
+-- generated: f4cc006a9da2
 NS.RegisterNamedMob(140249, {
     name = "Slatehide",
     subtitle = "Stag",
@@ -40617,7 +39634,6 @@ NS.RegisterNamedMob(140249, {
         { "Status", "Killable" },
     },
     summary = [=[Slatehide is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -40636,7 +39652,7 @@ NS.RegisterNamedMob(140249, {
 -- === END: 140249 ===
 
 -- === ENTRY: 122088 ===
--- generated: 1989f60c5043
+-- generated: 494dd2e686d4
 NS.RegisterNamedMob(122088, {
     name = "Slitherblade Skulker",
     subtitle = "Saurok · Slitherblade clan",
@@ -40651,7 +39667,6 @@ NS.RegisterNamedMob(122088, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Skulkers are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277829,
@@ -40680,7 +39695,7 @@ NS.RegisterNamedMob(122088, {
 -- === END: 122088 ===
 
 -- === ENTRY: 138307 ===
--- generated: 893bc0d1d8a1
+-- generated: 4aa30a1aa8a1
 NS.RegisterNamedMob(138307, {
     name = "Smashface",
     subtitle = "hozen",
@@ -40694,7 +39709,6 @@ NS.RegisterNamedMob(138307, {
         { "Status", "Killable" },
     },
     summary = [=[Smashface is a hozen located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255271,
@@ -40712,7 +39726,7 @@ NS.RegisterNamedMob(138307, {
 -- === END: 138307 ===
 
 -- === ENTRY: 144824 ===
--- generated: 6473c9dbd69a
+-- generated: 75814ec05e01
 NS.RegisterNamedMob(144824, {
     name = "Slimeskin Toad",
     subtitle = "Toad",
@@ -40726,7 +39740,6 @@ NS.RegisterNamedMob(144824, {
         { "Status", "Killable" },
     },
     summary = [=[Slimeskin Toads are toads located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179021,
@@ -40742,7 +39755,7 @@ NS.RegisterNamedMob(144824, {
 -- === END: 144824 ===
 
 -- === ENTRY: 126094 ===
--- generated: ec05f1f24409
+-- generated: d66ad40bf4e4
 NS.RegisterNamedMob(126094, {
     name = "Slitherblade Wavecaller",
     subtitle = "Saurok · Slitherblade clan",
@@ -40757,7 +39770,6 @@ NS.RegisterNamedMob(126094, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Wavecallers are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277822,
@@ -40771,7 +39783,7 @@ NS.RegisterNamedMob(126094, {
 -- === END: 126094 ===
 
 -- === ENTRY: 138375 ===
--- generated: 16f0902f5fb2
+-- generated: 05170cac5691
 NS.RegisterNamedMob(138375, {
     name = "Smoos",
     subtitle = "Hozen",
@@ -40785,7 +39797,6 @@ NS.RegisterNamedMob(138375, {
         { "Status", "Killable" },
     },
     summary = [=[Smoos is a hozen located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255308,
@@ -40807,7 +39818,7 @@ NS.RegisterNamedMob(138375, {
 -- === END: 138375 ===
 
 -- === ENTRY: 122086 ===
--- generated: 3502ab445e94
+-- generated: e37036c527de
 NS.RegisterNamedMob(122086, {
     name = "Slitherblade Ironscale",
     subtitle = "Saurok · Slitherblade clan",
@@ -40822,7 +39833,6 @@ NS.RegisterNamedMob(122086, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Ironscales are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277922,
@@ -40843,7 +39853,7 @@ NS.RegisterNamedMob(122086, {
 -- === END: 122086 ===
 
 -- === ENTRY: 139384 ===
--- generated: 2d3b08198be5
+-- generated: ab9f2610ffd1
 NS.RegisterNamedMob(139384, {
     name = "Slitherblade Striker",
     subtitle = "Saurok · Slitherblade clan",
@@ -40858,7 +39868,6 @@ NS.RegisterNamedMob(139384, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Strikers are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277900,
@@ -40882,7 +39891,7 @@ NS.RegisterNamedMob(139384, {
 -- === END: 139384 ===
 
 -- === ENTRY: 139486 ===
--- generated: 7f4c7c366b9b
+-- generated: d1b6426b04ee
 NS.RegisterNamedMob(139486, {
     name = "Skycrack",
     subtitle = "Cloud serpent · Zian-Ti -->",
@@ -40897,7 +39906,6 @@ NS.RegisterNamedMob(139486, {
         { "Status", "Killable" },
     },
     summary = [=[Skycrack is a cloud serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274972,
@@ -40920,7 +39928,7 @@ NS.RegisterNamedMob(139486, {
 -- === END: 139486 ===
 
 -- === ENTRY: 122089 ===
--- generated: 070ba104b09f
+-- generated: 3ff88ce5c3a6
 NS.RegisterNamedMob(122089, {
     name = "Slitherblade Oracle (saurok)",
     subtitle = "Saurok · Slitherblade clan",
@@ -40935,7 +39943,6 @@ NS.RegisterNamedMob(122089, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Oracles are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233421,
@@ -40954,7 +39961,7 @@ NS.RegisterNamedMob(122089, {
 -- === END: 122089 ===
 
 -- === ENTRY: 126092 ===
--- generated: ef84c1b4eee7
+-- generated: 5de225c3fac1
 NS.RegisterNamedMob(126092, {
     name = "Slitherblade Gladiator",
     subtitle = "Saurok · Slitherblade clan",
@@ -40969,7 +39976,6 @@ NS.RegisterNamedMob(126092, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Gladiators are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -40988,7 +39994,7 @@ NS.RegisterNamedMob(126092, {
 -- === END: 126092 ===
 
 -- === ENTRY: 130319 ===
--- generated: b01264bc4ef9
+-- generated: 69a12b586e86
 NS.RegisterNamedMob(130319, {
     name = "Slitherblade Phalanx",
     subtitle = "Saurok · Slitherblade clan",
@@ -41003,7 +40009,6 @@ NS.RegisterNamedMob(130319, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Phalanxes are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277922,
@@ -41031,7 +40036,7 @@ NS.RegisterNamedMob(130319, {
 -- === END: 130319 ===
 
 -- === ENTRY: 135926 ===
--- generated: 61275d58578b
+-- generated: 0e5e8bbb8ebd
 NS.RegisterNamedMob(135926, {
     name = "Smolderheart (Island Expedition)",
     subtitle = "Unbound fire elemental",
@@ -41045,7 +40050,6 @@ NS.RegisterNamedMob(135926, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderheart is an unbound fire elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270248,
@@ -41066,7 +40070,7 @@ NS.RegisterNamedMob(135926, {
 -- === END: 135926 ===
 
 -- === ENTRY: 126093 ===
--- generated: 4086f7e3d20b
+-- generated: 88a6e2bc8798
 NS.RegisterNamedMob(126093, {
     name = "Slitherblade Saurok",
     subtitle = "Saurok · Slitherblade clan",
@@ -41081,7 +40085,6 @@ NS.RegisterNamedMob(126093, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Saurok are saurok located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277901,
@@ -41095,7 +40098,7 @@ NS.RegisterNamedMob(126093, {
 -- === END: 126093 ===
 
 -- === ENTRY: 136816 ===
--- generated: f92c6a465b94
+-- generated: a333f69cd9c2
 NS.RegisterNamedMob(136816, {
     name = "Overseer Snorgle",
     subtitle = "Kobold · Mudwhisker",
@@ -41110,7 +40113,6 @@ NS.RegisterNamedMob(136816, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Snorgle is a kobold located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -41150,7 +40152,7 @@ NS.RegisterNamedMob(136816, {
 -- === END: 136816 ===
 
 -- === ENTRY: 122076 ===
--- generated: d3d4c7eb0be6
+-- generated: d95dff12240b
 NS.RegisterNamedMob(122076, {
     name = "Snow Orb",
     subtitle = "Animated object",
@@ -41163,7 +40165,6 @@ NS.RegisterNamedMob(122076, {
         { "Location", "Various" },
     },
     summary = [=[Snow Orbs are located on the isles of the Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Snow Orb",
@@ -41176,7 +40177,7 @@ NS.RegisterNamedMob(122076, {
 -- === END: 122076 ===
 
 -- === ENTRY: 140436 ===
--- generated: 8cd4874783b7
+-- generated: f2fe4561ec76
 NS.RegisterNamedMob(140436, {
     name = "Snorthoof",
     subtitle = "Yak",
@@ -41190,7 +40191,6 @@ NS.RegisterNamedMob(140436, {
         { "Status", "Killable" },
     },
     summary = [=[Snorthoof is a yak located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275611,
@@ -41214,7 +40214,7 @@ NS.RegisterNamedMob(140436, {
 -- === END: 140436 ===
 
 -- === ENTRY: 140091 ===
--- generated: 511b71db26c0
+-- generated: 522ec5b0516c
 NS.RegisterNamedMob(140091, {
     name = "Snowhoof",
     subtitle = "Stag",
@@ -41228,7 +40228,6 @@ NS.RegisterNamedMob(140091, {
         { "Status", "Killable" },
     },
     summary = [=[Snowhoof is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -41247,7 +40246,7 @@ NS.RegisterNamedMob(140091, {
 -- === END: 140091 ===
 
 -- === ENTRY: 140358 ===
--- generated: a5c36c4f0edb
+-- generated: 715392837a1a
 NS.RegisterNamedMob(140358, {
     name = "Sorrowcall",
     subtitle = "Wind serpent",
@@ -41261,7 +40260,6 @@ NS.RegisterNamedMob(140358, {
         { "Status", "Killable" },
     },
     summary = [=[Sorrowcall is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275347,
@@ -41307,7 +40305,7 @@ NS.RegisterNamedMob(140620, {
 -- === END: 140620 ===
 
 -- === ENTRY: 138441 ===
--- generated: f760bb4547f3
+-- generated: 2e2df1f2940b
 NS.RegisterNamedMob(138441, {
     name = "Songstress of the Deep",
     subtitle = "Naga · Spitefin",
@@ -41322,7 +40320,6 @@ NS.RegisterNamedMob(138441, {
         { "Status", "Killable" },
     },
     summary = [=[The Songstress of the Deep is a naga who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -41373,7 +40370,7 @@ NS.RegisterNamedMob(140631, {
 -- === END: 140631 ===
 
 -- === ENTRY: 138851 ===
--- generated: ff3311024921
+-- generated: 54e3321aa6a8
 NS.RegisterNamedMob(138851, {
     name = "Soul Hunter",
     subtitle = "Skeletal hound",
@@ -41387,7 +40384,6 @@ NS.RegisterNamedMob(138851, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Hunter is a skeletal hound located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277037,
@@ -41406,7 +40402,7 @@ NS.RegisterNamedMob(138851, {
 -- === END: 138851 ===
 
 -- === ENTRY: 123286 ===
--- generated: 85f7e822eac5
+-- generated: 5ed26a5be7e5
 NS.RegisterNamedMob(123286, {
     name = "Southsea Gambler",
     subtitle = "Human · Southsea Freebooters",
@@ -41421,7 +40417,6 @@ NS.RegisterNamedMob(123286, {
         { "Status", "Killable" },
     },
     summary = [=[Southsea Gamblers are humans located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277297,
@@ -41435,7 +40430,7 @@ NS.RegisterNamedMob(123286, {
 -- === END: 123286 ===
 
 -- === ENTRY: 145039 ===
--- generated: 0aeb34f62e97
+-- generated: d26cbe505195
 NS.RegisterNamedMob(145039, {
     name = "Snowstalker",
     subtitle = "Fox",
@@ -41449,7 +40444,6 @@ NS.RegisterNamedMob(145039, {
         { "Status", "Killable" },
     },
     summary = [=[Snowstalker is a fox that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -41473,7 +40467,7 @@ NS.RegisterNamedMob(145039, {
 -- === END: 145039 ===
 
 -- === ENTRY: 140294 ===
--- generated: 75675992213a
+-- generated: 841ada130c3d
 NS.RegisterNamedMob(140294, {
     name = "Snowfur Wolf",
     subtitle = "Wolf",
@@ -41487,7 +40481,6 @@ NS.RegisterNamedMob(140294, {
         { "Status", "Killable" },
     },
     summary = [=[Snowfur Wolves are wolves found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275012,
@@ -41506,7 +40499,7 @@ NS.RegisterNamedMob(140294, {
 -- === END: 140294 ===
 
 -- === ENTRY: 123285 ===
--- generated: 2d93c694de03
+-- generated: 4257e28ca647
 NS.RegisterNamedMob(123285, {
     name = "Southsea Swabbie (Island Expedition)",
     subtitle = "Human · Southsea Freebooters",
@@ -41521,7 +40514,6 @@ NS.RegisterNamedMob(123285, {
         { "Status", "Killable" },
     },
     summary = [=[Southsea Swabbies are humans found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246021,
@@ -41535,7 +40527,7 @@ NS.RegisterNamedMob(123285, {
 -- === END: 123285 ===
 
 -- === ENTRY: 140841 ===
--- generated: 427b8a2ee85b
+-- generated: 56d459b7df32
 NS.RegisterNamedMob(140841, {
     name = "Snickering Ripple",
     subtitle = "Pandaren spirit",
@@ -41549,7 +40541,6 @@ NS.RegisterNamedMob(140841, {
         { "Status", "Killable" },
     },
     summary = [=[Snickering Ripples are pandaren spirits found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275847,
@@ -41563,7 +40554,7 @@ NS.RegisterNamedMob(140841, {
 -- === END: 140841 ===
 
 -- === ENTRY: 140292 ===
--- generated: 626199f5f98c
+-- generated: 7b088bcd2fb8
 NS.RegisterNamedMob(140292, {
     name = "Snowfur Alpha",
     subtitle = "Wolf",
@@ -41577,7 +40568,6 @@ NS.RegisterNamedMob(140292, {
         { "Status", "Killable" },
     },
     summary = [=[Snowfur Alphas are wolves found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -41598,7 +40588,7 @@ NS.RegisterNamedMob(140292, {
 -- === END: 140292 ===
 
 -- === ENTRY: 140295 ===
--- generated: 02e7e763e69c
+-- generated: 3c555f362133
 NS.RegisterNamedMob(140295, {
     name = "Snowfur Pup",
     subtitle = "Wolf",
@@ -41612,7 +40602,6 @@ NS.RegisterNamedMob(140295, {
         { "Status", "Killable" },
     },
     summary = [=[Snowfur Pups are wolves found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275012,
@@ -41626,7 +40615,7 @@ NS.RegisterNamedMob(140295, {
 -- === END: 140295 ===
 
 -- === ENTRY: 140293 ===
--- generated: 2622d493cf58
+-- generated: a3800b8c1262
 NS.RegisterNamedMob(140293, {
     name = "Snowfur Snarler",
     subtitle = "Wolf",
@@ -41640,7 +40629,6 @@ NS.RegisterNamedMob(140293, {
         { "Status", "Killable" },
     },
     summary = [=[Snowfur Snarlers are wolves found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275037,
@@ -41661,7 +40649,7 @@ NS.RegisterNamedMob(140293, {
 -- === END: 140293 ===
 
 -- === ENTRY: 129000 ===
--- generated: 2cdc62b3dac5
+-- generated: 39366c2e1f46
 NS.RegisterNamedMob(129000, {
     name = "Southsea Brawler",
     subtitle = "Human · Southsea Freebooters",
@@ -41676,7 +40664,6 @@ NS.RegisterNamedMob(129000, {
         { "Status", "Killable" },
     },
     summary = [=[Southsea Brawlers are humans found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255627,
@@ -41697,7 +40684,7 @@ NS.RegisterNamedMob(129000, {
 -- === END: 129000 ===
 
 -- === ENTRY: 123288 ===
--- generated: c8400fdddc11
+-- generated: dcee7cf5fd88
 NS.RegisterNamedMob(123288, {
     name = "Southsea Cannoneer (Island Expedition)",
     subtitle = "Human · Southsea Freebooters",
@@ -41712,7 +40699,6 @@ NS.RegisterNamedMob(123288, {
         { "Status", "Killable" },
     },
     summary = [=[Southsea Cannoneers are humans found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -41745,7 +40731,7 @@ NS.RegisterNamedMob(123288, {
 -- === END: 123288 ===
 
 -- === ENTRY: 129016 ===
--- generated: 9f8c0a89ecbf
+-- generated: aa16fe4a363a
 NS.RegisterNamedMob(129016, {
     name = "Southsea Musketeer (Island Expedition)",
     subtitle = "Human · Southsea Freebooters",
@@ -41760,7 +40746,6 @@ NS.RegisterNamedMob(129016, {
         { "Status", "Killable" },
     },
     summary = [=[Southsea Musketeers are humans found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -41786,7 +40771,7 @@ NS.RegisterNamedMob(129016, {
 -- === END: 129016 ===
 
 -- === ENTRY: 123289 ===
--- generated: 14b72943125c
+-- generated: 81529f553873
 NS.RegisterNamedMob(123289, {
     name = "Sparkleshell Deathclaw",
     subtitle = "Crab",
@@ -41799,7 +40784,6 @@ NS.RegisterNamedMob(123289, {
         { "Location", "Island Expeditions" },
     },
     summary = [=[Sparkleshell Deathclaws are crabs that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244776,
@@ -41838,7 +40822,7 @@ NS.RegisterNamedMob(123292, {
 -- === END: 123292 ===
 
 -- === ENTRY: 138428 ===
--- generated: c6d8fee1e1a9
+-- generated: 6b5dd972ad6f
 NS.RegisterNamedMob(138428, {
     name = "Spitefin Myrmidon",
     subtitle = "Naga · Spitefin",
@@ -41853,7 +40837,6 @@ NS.RegisterNamedMob(138428, {
         { "Status", "Killable" },
     },
     summary = [=[Spitefin Myrmidons are naga located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -41874,7 +40857,7 @@ NS.RegisterNamedMob(138428, {
 -- === END: 138428 ===
 
 -- === ENTRY: 145733 ===
--- generated: 1907a44eed28
+-- generated: e91a1db7f6eb
 NS.RegisterNamedMob(145733, {
     name = "Spikey",
     subtitle = "Ravager · Draenor's Blood",
@@ -41889,7 +40872,6 @@ NS.RegisterNamedMob(145733, {
         { "Location", "Dazar'alor; Island Expeditions" },
     },
     summary = [=[Spikey is Nagtar Wolfsbane's faithful ravager located in Dazar'alor and the Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 282206,
@@ -41923,7 +40905,7 @@ NS.RegisterNamedMob(124581, {
 -- === END: 124581 ===
 
 -- === ENTRY: 138427 ===
--- generated: fb988d739a64
+-- generated: 3ceb5531a4ee
 NS.RegisterNamedMob(138427, {
     name = "Spitefin Harpooner",
     subtitle = "Naga · Spitefin",
@@ -41938,7 +40920,6 @@ NS.RegisterNamedMob(138427, {
         { "Status", "Killable" },
     },
     summary = [=[Spitefin Harpooners are naga located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274801,
@@ -41957,7 +40938,7 @@ NS.RegisterNamedMob(138427, {
 -- === END: 138427 ===
 
 -- === ENTRY: 146134 ===
--- generated: b490fd3cffc3
+-- generated: e9f792ca4455
 NS.RegisterNamedMob(146134, {
     name = "Speedy (Island Expedition)",
     subtitle = "Porcupine",
@@ -41971,7 +40952,6 @@ NS.RegisterNamedMob(146134, {
         { "Status", "Killable" },
     },
     summary = [=[Speedy is a porcupine located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256314,
@@ -41992,7 +40972,7 @@ NS.RegisterNamedMob(146134, {
 -- === END: 146134 ===
 
 -- === ENTRY: 132918 ===
--- generated: 1174b3ac1ba8
+-- generated: 9cacbfa6e4ea
 NS.RegisterNamedMob(132918, {
     name = "Spitefin Raider",
     subtitle = "Naga · Spitefin",
@@ -42007,7 +40987,6 @@ NS.RegisterNamedMob(132918, {
         { "Status", "Killable" },
     },
     summary = [=[Spitefin Raiders are naga located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258768,
@@ -42021,7 +41000,7 @@ NS.RegisterNamedMob(132918, {
 -- === END: 132918 ===
 
 -- === ENTRY: 132919 ===
--- generated: 1b78056ed7ba
+-- generated: a9457f0dca46
 NS.RegisterNamedMob(132919, {
     name = "Spitefin Behemoth",
     subtitle = "Naga brute · Spitefin",
@@ -42036,7 +41015,6 @@ NS.RegisterNamedMob(132919, {
         { "Status", "Killable" },
     },
     summary = [=[Spitefin Behemoths are naga brutes located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -42059,7 +41037,7 @@ NS.RegisterNamedMob(132919, {
 -- === END: 132919 ===
 
 -- === ENTRY: 135045 ===
--- generated: 12320f273132
+-- generated: ad066034722b
 NS.RegisterNamedMob(135045, {
     name = "Spinesnapper",
     subtitle = "Crocolisk",
@@ -42073,7 +41051,6 @@ NS.RegisterNamedMob(135045, {
         { "Status", "Killable" },
     },
     summary = [=[Spinesnapper is a crocolisk located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -42092,7 +41069,7 @@ NS.RegisterNamedMob(135045, {
 -- === END: 135045 ===
 
 -- === ENTRY: 122263 ===
--- generated: c117795451f0
+-- generated: 9dff39e47e59
 NS.RegisterNamedMob(122263, {
     name = "Spineshell Snapjaw",
     subtitle = "Dragon turtle",
@@ -42106,7 +41083,6 @@ NS.RegisterNamedMob(122263, {
         { "Status", "Killable" },
     },
     summary = [=[Spineshell Snapjaws are dragon turtles located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265445,
@@ -42125,7 +41101,7 @@ NS.RegisterNamedMob(122263, {
 -- === END: 122263 ===
 
 -- === ENTRY: 122266 ===
--- generated: 16def08ab5f5
+-- generated: 7297fbc09345
 NS.RegisterNamedMob(122266, {
     name = "Spineshell Turtle",
     subtitle = "Dragon turtle",
@@ -42139,7 +41115,6 @@ NS.RegisterNamedMob(122266, {
         { "Status", "Killable" },
     },
     summary = [=[Spineshell Turtles are dragon turtles located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250208,
@@ -42153,7 +41128,7 @@ NS.RegisterNamedMob(122266, {
 -- === END: 122266 ===
 
 -- === ENTRY: 123287 ===
--- generated: 3345966b76b4
+-- generated: b44e6a7fb3e0
 NS.RegisterNamedMob(123287, {
     name = "Southsea Swashbuckler (Island Expedition)",
     subtitle = "Human · Southsea Freebooters",
@@ -42168,7 +41143,6 @@ NS.RegisterNamedMob(123287, {
         { "Status", "Killable" },
     },
     summary = [=[Southsea Swashbucklers are humans found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246021,
@@ -42187,7 +41161,7 @@ NS.RegisterNamedMob(123287, {
 -- === END: 123287 ===
 
 -- === ENTRY: 134787 ===
--- generated: b9168e224f49
+-- generated: 49ea3636924b
 NS.RegisterNamedMob(134787, {
     name = "Spineclaw Crab",
     subtitle = "Deepsea crab",
@@ -42201,7 +41175,6 @@ NS.RegisterNamedMob(134787, {
         { "Status", "Killable" },
     },
     summary = [=[Spineclaw Crabs are deepsea crabs found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243563,
@@ -42235,7 +41208,7 @@ NS.RegisterNamedMob(134786, {
 -- === END: 134786 ===
 
 -- === ENTRY: 129015 ===
--- generated: 1bad6c4a9d2c
+-- generated: e046d0996a6a
 NS.RegisterNamedMob(129015, {
     name = "Southsea Third Mate",
     subtitle = "Human · Southsea Freebooters",
@@ -42250,7 +41223,6 @@ NS.RegisterNamedMob(129015, {
         { "Status", "Killable" },
     },
     summary = [=[Southsea Third Mates are humans found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255627,
@@ -42278,7 +41250,7 @@ NS.RegisterNamedMob(129015, {
 -- === END: 129015 ===
 
 -- === ENTRY: 123290 ===
--- generated: ebb803ba7e23
+-- generated: 45c7f3e8a1f2
 NS.RegisterNamedMob(123290, {
     name = "Sparkleshell Clacker",
     subtitle = "Crab",
@@ -42292,7 +41264,6 @@ NS.RegisterNamedMob(123290, {
         { "Status", "Killable" },
     },
     summary = [=[Sparkleshell Clackers are crabs found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244776,
@@ -42306,7 +41277,7 @@ NS.RegisterNamedMob(123290, {
 -- === END: 123290 ===
 
 -- === ENTRY: 123291 ===
--- generated: 90ff04db9e97
+-- generated: 6e5cc22d1eea
 NS.RegisterNamedMob(123291, {
     name = "Sparkleshell Crab",
     subtitle = "Crab",
@@ -42320,7 +41291,6 @@ NS.RegisterNamedMob(123291, {
         { "Status", "Killable" },
     },
     summary = [=[Sparkleshell Crabs are crabs found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 243563,
@@ -42334,7 +41304,7 @@ NS.RegisterNamedMob(123291, {
 -- === END: 123291 ===
 
 -- === ENTRY: 146843 ===
--- generated: a0f258b90581
+-- generated: 2b64255241ac
 NS.RegisterNamedMob(146843, {
     name = "Spiked Ghoul (Island Expedition)",
     subtitle = "Ghoul",
@@ -42348,7 +41318,6 @@ NS.RegisterNamedMob(146843, {
         { "Status", "Killable" },
     },
     summary = [=[Spiked Ghouls are ghouls found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -42362,7 +41331,7 @@ NS.RegisterNamedMob(146843, {
 -- === END: 146843 ===
 
 -- === ENTRY: 134788 ===
--- generated: 602698648582
+-- generated: ffede6af0222
 NS.RegisterNamedMob(134788, {
     name = "Spineclaw Rockshell",
     subtitle = "Deepsea crab",
@@ -42376,7 +41345,6 @@ NS.RegisterNamedMob(134788, {
         { "Status", "Killable" },
     },
     summary = [=[Spineclaw Rockshells are deepsea crabs found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265583,
@@ -42390,7 +41358,7 @@ NS.RegisterNamedMob(134788, {
 -- === END: 134788 ===
 
 -- === ENTRY: 139418 ===
--- generated: d773717445d2
+-- generated: 7ae7b1cc69dd
 NS.RegisterNamedMob(139418, {
     name = "Stagnant One",
     subtitle = "Saurok · Mirelurk",
@@ -42405,7 +41373,6 @@ NS.RegisterNamedMob(139418, {
         { "Status", "Killable" },
     },
     summary = [=[Stagnant One is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277974,
@@ -42431,7 +41398,7 @@ NS.RegisterNamedMob(139418, {
 -- === END: 139418 ===
 
 -- === ENTRY: 140988 ===
--- generated: ce2b4de2af77
+-- generated: 709811a741cf
 NS.RegisterNamedMob(140988, {
     name = "Steelshred",
     subtitle = "Jormungar",
@@ -42445,7 +41412,6 @@ NS.RegisterNamedMob(140988, {
         { "Status", "Killable" },
     },
     summary = [=[Steelshred is a jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275966,
@@ -42469,7 +41435,7 @@ NS.RegisterNamedMob(140988, {
 -- === END: 140988 ===
 
 -- === ENTRY: 136817 ===
--- generated: c6e47a192817
+-- generated: f5a86130831a
 NS.RegisterNamedMob(136817, {
     name = "Overseer Steelsnout",
     subtitle = "Kobold · Mudwhisker",
@@ -42484,7 +41450,6 @@ NS.RegisterNamedMob(136817, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Steelsnout is a kobold located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -42519,7 +41484,7 @@ NS.RegisterNamedMob(136817, {
 -- === END: 136817 ===
 
 -- === ENTRY: 151674 ===
--- generated: e32af4ca6f4c
+-- generated: 2c49cbcf0164
 NS.RegisterNamedMob(151674, {
     name = "Stinkfur Hopling",
     subtitle = "Virmen · Stinkfur",
@@ -42535,7 +41500,6 @@ NS.RegisterNamedMob(151674, {
         { "Status", "Killable" },
     },
     summary = [=[Stinkfur Hoplings are virmen summoned by Stinkfur Denmothers in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271652,
@@ -42549,7 +41513,7 @@ NS.RegisterNamedMob(151674, {
 -- === END: 151674 ===
 
 -- === ENTRY: 151676 ===
--- generated: cab1b05c04e5
+-- generated: 48879527c833
 NS.RegisterNamedMob(151676, {
     name = "Stinkfur Hooligan",
     subtitle = "Virmen · Stinkfur",
@@ -42564,7 +41528,6 @@ NS.RegisterNamedMob(151676, {
         { "Status", "Killable" },
     },
     summary = [=[Stinkfur Hooligans are virmen located in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294035,
@@ -42603,7 +41566,7 @@ NS.RegisterNamedMob(151677, {
 -- === END: 151677 ===
 
 -- === ENTRY: 151679 ===
--- generated: 114970d67dcd
+-- generated: 9273232ee2a2
 NS.RegisterNamedMob(151679, {
     name = "Stinkfur Thumper",
     subtitle = "Virmen · Stinkfur",
@@ -42618,7 +41581,6 @@ NS.RegisterNamedMob(151679, {
         { "Status", "Killable" },
     },
     summary = [=[Stinkfur Thumpers are virmen located in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294036,
@@ -42637,7 +41599,7 @@ NS.RegisterNamedMob(151679, {
 -- === END: 151679 ===
 
 -- === ENTRY: 132450 ===
--- generated: 1a16e2b81033
+-- generated: be49b20a4b2c
 NS.RegisterNamedMob(132450, {
     name = "Stinkboot",
     subtitle = "Kobold · Mudwhisker",
@@ -42652,7 +41614,6 @@ NS.RegisterNamedMob(132450, {
         { "Status", "Killable" },
     },
     summary = [=[Stinkboot is a kobold located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261003,
@@ -42694,7 +41655,7 @@ NS.RegisterNamedMob(132450, {
 -- === END: 132450 ===
 
 -- === ENTRY: 139463 ===
--- generated: a76206720de9
+-- generated: 08850ff6a273
 NS.RegisterNamedMob(139463, {
     name = "Stonebound Annihilator",
     subtitle = "Terracotta warrior · Stonebound",
@@ -42709,7 +41670,6 @@ NS.RegisterNamedMob(139463, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Annihilators are terracotta warriors located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -42725,7 +41685,7 @@ NS.RegisterNamedMob(139463, {
 -- === END: 139463 ===
 
 -- === ENTRY: 146244 ===
--- generated: c0ed3dd86f38
+-- generated: 721c020fcb9c
 NS.RegisterNamedMob(146244, {
     name = "Stinging Fiend",
     subtitle = "Ravager wasp",
@@ -42739,7 +41699,6 @@ NS.RegisterNamedMob(146244, {
         { "Status", "Killable" },
     },
     summary = [=[Stinging Fiend is a ravager wasp located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167130,
@@ -42760,7 +41719,7 @@ NS.RegisterNamedMob(146244, {
 -- === END: 146244 ===
 
 -- === ENTRY: 138843 ===
--- generated: 7d36bb8f3d7f
+-- generated: d9411eb56ba2
 NS.RegisterNamedMob(138843, {
     name = "Wingleader Srak'ik",
     subtitle = "Mantid · Zara'thik",
@@ -42775,7 +41734,6 @@ NS.RegisterNamedMob(138843, {
         { "Status", "Killable" },
     },
     summary = [=[Wingleader Srak'ik is a mantid that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276892,
@@ -42826,7 +41784,7 @@ NS.RegisterNamedMob(138843, {
 -- === END: 138843 ===
 
 -- === ENTRY: 138434 ===
--- generated: 8d5c2fd2442b
+-- generated: ae4f74239657
 NS.RegisterNamedMob(138434, {
     name = "Spitefin Tempest Witch",
     subtitle = "Naga · Spitefin",
@@ -42841,7 +41799,6 @@ NS.RegisterNamedMob(138434, {
         { "Status", "Killable" },
     },
     summary = [=[Spitefin Tempest Witches are naga located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -42862,7 +41819,7 @@ NS.RegisterNamedMob(138434, {
 -- === END: 138434 ===
 
 -- === ENTRY: 139476 ===
--- generated: e7186430f324
+-- generated: ecac2d25676a
 NS.RegisterNamedMob(139476, {
     name = "Stonebound Monstrosity",
     subtitle = "Mogu · Stonebound",
@@ -42877,7 +41834,6 @@ NS.RegisterNamedMob(139476, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Monstrosities are terracotta warriors located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -42896,7 +41852,7 @@ NS.RegisterNamedMob(139476, {
 -- === END: 139476 ===
 
 -- === ENTRY: 139460 ===
--- generated: 8a2908c39bb7
+-- generated: 71e864cc2c4a
 NS.RegisterNamedMob(139460, {
     name = "Stonebound Earthweaver",
     subtitle = "Terracotta warrior · Stonebound",
@@ -42911,7 +41867,6 @@ NS.RegisterNamedMob(139460, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Earthweavers are terracotta warriors located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250499,
@@ -42932,7 +41887,7 @@ NS.RegisterNamedMob(139460, {
 -- === END: 139460 ===
 
 -- === ENTRY: 140333 ===
--- generated: c2289a50c432
+-- generated: f68d7805fa2f
 NS.RegisterNamedMob(140333, {
     name = "Steelshell",
     subtitle = "Beetle",
@@ -42946,7 +41901,6 @@ NS.RegisterNamedMob(140333, {
         { "Status", "Killable" },
     },
     summary = [=[Steelshell is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275168,
@@ -42972,7 +41926,7 @@ NS.RegisterNamedMob(140333, {
 -- === END: 140333 ===
 
 -- === ENTRY: 151685 ===
--- generated: 6ddaa80a174b
+-- generated: f028ec1d9b17
 NS.RegisterNamedMob(151685, {
     name = "Stinkfur Denmother",
     subtitle = "Virmen · Stinkfur",
@@ -42987,7 +41941,6 @@ NS.RegisterNamedMob(151685, {
         { "Status", "Killable" },
     },
     summary = [=[Stinkfur Denmothers a virmen located in Snowblossom Village.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294031,
@@ -43018,7 +41971,7 @@ NS.RegisterNamedMob(151685, {
 -- === END: 151685 ===
 
 -- === ENTRY: 138429 ===
--- generated: cf2874ad3c24
+-- generated: fa432f86eb2c
 NS.RegisterNamedMob(138429, {
     name = "Spitefin Tidebinder",
     subtitle = "Naga · Spitefin",
@@ -43033,7 +41986,6 @@ NS.RegisterNamedMob(138429, {
         { "Status", "Killable" },
     },
     summary = [=[Spitefin Tidebinders are naga located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -43054,7 +42006,7 @@ NS.RegisterNamedMob(138429, {
 -- === END: 138429 ===
 
 -- === ENTRY: 136873 ===
--- generated: 0fb742fb75ed
+-- generated: 7538dade0796
 NS.RegisterNamedMob(136873, {
     name = "Spitshot",
     subtitle = "Pygmy · Oomgut",
@@ -43069,7 +42021,6 @@ NS.RegisterNamedMob(136873, {
         { "Status", "Killable" },
     },
     summary = [=[Spitshot is a pygmy who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273124,
@@ -43090,7 +42041,7 @@ NS.RegisterNamedMob(136873, {
 -- === END: 136873 ===
 
 -- === ENTRY: 132921 ===
--- generated: a77a8b942fb8
+-- generated: 42b91937973e
 NS.RegisterNamedMob(132921, {
     name = "Tidemistress Sser'ah",
     subtitle = "Naga · Spitefin",
@@ -43107,7 +42058,6 @@ NS.RegisterNamedMob(132921, {
     summary = [=[
         Tidemistress Sser'ah is a naga who can be encountered during Island Expeditions. She is accompanied by Shadow Serpents.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -43146,7 +42096,7 @@ NS.RegisterNamedMob(132921, {
 -- === END: 132921 ===
 
 -- === ENTRY: 138438 ===
--- generated: 202083917f9e
+-- generated: 5d1c6d314ed1
 NS.RegisterNamedMob(138438, {
     name = "Tidereaver Steelfang",
     subtitle = "Naga · Spitefin",
@@ -43161,7 +42111,6 @@ NS.RegisterNamedMob(138438, {
         { "Status", "Killable" },
     },
     summary = [=[Tidereaver Steelfang is a naga located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -43190,7 +42139,7 @@ NS.RegisterNamedMob(138438, {
 -- === END: 138438 ===
 
 -- === ENTRY: 139751 ===
--- generated: 5adeba8ea16d
+-- generated: 056303476f57
 NS.RegisterNamedMob(139751, {
     name = "Stranded Blockader",
     subtitle = "Human · Rotting Mire pirates",
@@ -43205,7 +42154,6 @@ NS.RegisterNamedMob(139751, {
         { "Status", "Killable" },
     },
     summary = [=[Stranded Blockaders are humans located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -43219,7 +42167,7 @@ NS.RegisterNamedMob(139751, {
 -- === END: 139751 ===
 
 -- === ENTRY: 139480 ===
--- generated: bb7fd44c9a85
+-- generated: 30ff5f71986b
 NS.RegisterNamedMob(139480, {
     name = "Stonebound Protector",
     subtitle = "Quilen · Stonebound",
@@ -43234,7 +42182,6 @@ NS.RegisterNamedMob(139480, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Protectors are quilen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -43253,7 +42200,7 @@ NS.RegisterNamedMob(139480, {
 -- === END: 139480 ===
 
 -- === ENTRY: 139457 ===
--- generated: 5b393a35307b
+-- generated: 84f226639310
 NS.RegisterNamedMob(139457, {
     name = "Stonebound Quilen (island expeditions)",
     subtitle = "Quilen · Stonebound",
@@ -43268,7 +42215,6 @@ NS.RegisterNamedMob(139457, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Quilen are quilen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -43282,7 +42228,7 @@ NS.RegisterNamedMob(139457, {
 -- === END: 139457 ===
 
 -- === ENTRY: 138649 ===
--- generated: 00c2ff655262
+-- generated: 41896aabf8b2
 NS.RegisterNamedMob(138649, {
     name = "Vulf Stormshore",
     subtitle = "Kvaldir",
@@ -43296,7 +42242,6 @@ NS.RegisterNamedMob(138649, {
         { "Status", "Killable" },
     },
     summary = [=[Vulf Stormshore is a kvaldir located in the Dread Chain during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277039,
@@ -43329,7 +42274,7 @@ NS.RegisterNamedMob(138649, {
 -- === END: 138649 ===
 
 -- === ENTRY: 139459 ===
--- generated: 4c008b4ce502
+-- generated: 0c46c85eb6e5
 NS.RegisterNamedMob(139459, {
     name = "Stonebound Soldier",
     subtitle = "Terracotta warrior · Stonebound",
@@ -43344,7 +42289,6 @@ NS.RegisterNamedMob(139459, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Soldiers are terracotta warriors located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -43358,7 +42302,7 @@ NS.RegisterNamedMob(139459, {
 -- === END: 139459 ===
 
 -- === ENTRY: 118175 ===
--- generated: e7a67f1ff5ea
+-- generated: c77aa8fe6860
 NS.RegisterNamedMob(118175, {
     name = "Storm Elemental (Island Expeditions)",
     subtitle = "Air elemental",
@@ -43372,7 +42316,6 @@ NS.RegisterNamedMob(118175, {
         { "Status", "Killable" },
     },
     summary = [=[Storm Elemental is an air elemental that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157534,
@@ -43393,7 +42336,7 @@ NS.RegisterNamedMob(118175, {
 -- === END: 118175 ===
 
 -- === ENTRY: 140088 ===
--- generated: ec4ff949cf46
+-- generated: ff4cc885bbf1
 NS.RegisterNamedMob(140088, {
     name = "Stonehorn the Charger",
     subtitle = "Stag",
@@ -43407,7 +42350,6 @@ NS.RegisterNamedMob(140088, {
         { "Status", "Killable" },
     },
     summary = [=[Stonehorn the Charger is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -43431,7 +42373,7 @@ NS.RegisterNamedMob(140088, {
 -- === END: 140088 ===
 
 -- === ENTRY: 139462 ===
--- generated: fa38f76fdfba
+-- generated: 021017e1a097
 NS.RegisterNamedMob(139462, {
     name = "Stonebound Shale-Speaker",
     subtitle = "Terracotta warrior · Stonebound",
@@ -43446,7 +42388,6 @@ NS.RegisterNamedMob(139462, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Shale-Speakers are terracotta warriors located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270431,
@@ -43467,7 +42408,7 @@ NS.RegisterNamedMob(139462, {
 -- === END: 139462 ===
 
 -- === ENTRY: 140112 ===
--- generated: 4995e07ab916
+-- generated: e3f264ac07d2
 NS.RegisterNamedMob(140112, {
     name = "Stonelash",
     subtitle = "Scorpid",
@@ -43481,7 +42422,6 @@ NS.RegisterNamedMob(140112, {
         { "Status", "Killable" },
     },
     summary = [=[Stonelash is a scorpid located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275082,
@@ -43502,7 +42442,7 @@ NS.RegisterNamedMob(140112, {
 -- === END: 140112 ===
 
 -- === ENTRY: 140345 ===
--- generated: a47d5e8602ec
+-- generated: ac81f9faa398
 NS.RegisterNamedMob(140345, {
     name = "Stormscreech",
     subtitle = "Wind serpent",
@@ -43516,7 +42456,6 @@ NS.RegisterNamedMob(140345, {
         { "Status", "Killable" },
     },
     summary = [=[Stormscreech is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275345,
@@ -43540,7 +42479,7 @@ NS.RegisterNamedMob(140345, {
 -- === END: 140345 ===
 
 -- === ENTRY: 136809 ===
--- generated: 029cb568a347
+-- generated: aab8cb220064
 NS.RegisterNamedMob(136809, {
     name = "Stonejaw the Rock-Eater",
     subtitle = "Trogg · Pebblestone",
@@ -43555,7 +42494,6 @@ NS.RegisterNamedMob(136809, {
         { "Status", "Killable" },
     },
     summary = [=[Stonejaw the Rock-Eater is a trogg located in Skittering Hollow during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -43576,7 +42514,7 @@ NS.RegisterNamedMob(136809, {
 -- === END: 136809 ===
 
 -- === ENTRY: 140327 ===
--- generated: 7733b40da204
+-- generated: 72038c760858
 NS.RegisterNamedMob(140327, {
     name = "Queen Stonehusk",
     subtitle = "Beetle",
@@ -43590,7 +42528,6 @@ NS.RegisterNamedMob(140327, {
         { "Status", "Killable" },
     },
     summary = [=[Queen Stonehusk is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -43616,7 +42553,7 @@ NS.RegisterNamedMob(140327, {
 -- === END: 140327 ===
 
 -- === ENTRY: 139429 ===
--- generated: 498a31677122
+-- generated: a3c0549b0d7b
 NS.RegisterNamedMob(139429, {
     name = "Stonebound Warrior",
     subtitle = "Terracotta warrior · Stonebound",
@@ -43631,7 +42568,6 @@ NS.RegisterNamedMob(139429, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Warriors are terracotta warriors located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -43645,7 +42581,7 @@ NS.RegisterNamedMob(139429, {
 -- === END: 139429 ===
 
 -- === ENTRY: 139461 ===
--- generated: d7a7e773d5ce
+-- generated: 054af6ad5b6f
 NS.RegisterNamedMob(139461, {
     name = "Stonebound Rockmaw",
     subtitle = "Quilen · Stonebound",
@@ -43660,7 +42596,6 @@ NS.RegisterNamedMob(139461, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebound Rockmaws are quilen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -43674,7 +42609,7 @@ NS.RegisterNamedMob(139461, {
 -- === END: 139461 ===
 
 -- === ENTRY: 140322 ===
--- generated: 8832c5843a34
+-- generated: 9006bf40120f
 NS.RegisterNamedMob(140322, {
     name = "Stonehusk Broodwatcher",
     subtitle = "Beetle",
@@ -43688,7 +42623,6 @@ NS.RegisterNamedMob(140322, {
         { "Status", "Killable" },
     },
     summary = [=[Stonehusk Broodwatchers are beetles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -43716,7 +42650,7 @@ NS.RegisterNamedMob(140322, {
 -- === END: 140322 ===
 
 -- === ENTRY: 140324 ===
--- generated: 06f886abe03c
+-- generated: 9c5c65cfc0e6
 NS.RegisterNamedMob(140324, {
     name = "Stonehusk Harvester",
     subtitle = "Beetle",
@@ -43730,7 +42664,6 @@ NS.RegisterNamedMob(140324, {
         { "Status", "Killable" },
     },
     summary = [=[Stonehusk Harvesters are beetles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275186,
@@ -43749,7 +42682,7 @@ NS.RegisterNamedMob(140324, {
 -- === END: 140324 ===
 
 -- === ENTRY: 140325 ===
--- generated: 0f7829bd3d51
+-- generated: 45e1ed817f5c
 NS.RegisterNamedMob(140325, {
     name = "Stonehusk Scarab",
     subtitle = "Beetle",
@@ -43763,7 +42696,6 @@ NS.RegisterNamedMob(140325, {
         { "Status", "Killable" },
     },
     summary = [=[Stonehusk Scarabs are beetles found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275168,
@@ -43784,7 +42716,7 @@ NS.RegisterNamedMob(140325, {
 -- === END: 140325 ===
 
 -- === ENTRY: 145975 ===
--- generated: ebf7b9b50fef
+-- generated: f0eb52c22ee5
 NS.RegisterNamedMob(145975, {
     name = "Stonehide Buck",
     subtitle = "Moose",
@@ -43798,7 +42730,6 @@ NS.RegisterNamedMob(145975, {
         { "Status", "Killable" },
     },
     summary = [=[Stonehide Bucks are moose found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197719,
@@ -43812,7 +42743,7 @@ NS.RegisterNamedMob(145975, {
 -- === END: 145975 ===
 
 -- === ENTRY: 145976 ===
--- generated: 05ce27f9d8e3
+-- generated: 2254a667b078
 NS.RegisterNamedMob(145976, {
     name = "Stonehide Bull",
     subtitle = "Moose",
@@ -43826,7 +42757,6 @@ NS.RegisterNamedMob(145976, {
         { "Status", "Killable" },
     },
     summary = [=[Stonehide Bulls are moose found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -43860,7 +42790,7 @@ NS.RegisterNamedMob(140326, {
 -- === END: 140326 ===
 
 -- === ENTRY: 146114 ===
--- generated: d9b2934df0e7
+-- generated: 59721d899dbb
 NS.RegisterNamedMob(146114, {
     name = "Surging Winds",
     subtitle = "Moose",
@@ -43874,7 +42804,6 @@ NS.RegisterNamedMob(146114, {
         { "Status", "Killable" },
     },
     summary = [=[Surging Winds is a moose located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197714,
@@ -43898,7 +42827,7 @@ NS.RegisterNamedMob(146114, {
 -- === END: 146114 ===
 
 -- === ENTRY: 135844 ===
--- generated: 6db2dc59da58
+-- generated: d9867ca2d5a4
 NS.RegisterNamedMob(135844, {
     name = "Lord Sumar",
     subtitle = "Djinn",
@@ -43912,7 +42841,6 @@ NS.RegisterNamedMob(135844, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Sumar is a djinn located through the Gusting Portal during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270205,
@@ -43936,7 +42864,7 @@ NS.RegisterNamedMob(135844, {
 -- === END: 135844 ===
 
 -- === ENTRY: 139695 ===
--- generated: cf0d77127ae3
+-- generated: e40fcb59d5c1
 NS.RegisterNamedMob(139695, {
     name = "Swipeclaw",
     subtitle = "Makrura · Brineshell",
@@ -43951,7 +42879,6 @@ NS.RegisterNamedMob(139695, {
         { "Status", "Killable" },
     },
     summary = [=[Swipeclaw is a makrura who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276165,
@@ -43977,7 +42904,7 @@ NS.RegisterNamedMob(139695, {
 -- === END: 139695 ===
 
 -- === ENTRY: 149346 ===
--- generated: 109db81524c2
+-- generated: d6842265c7bf
 NS.RegisterNamedMob(149346, {
     name = "Suffused Azerite",
     subtitle = "Azerite elemental",
@@ -43991,7 +42918,6 @@ NS.RegisterNamedMob(149346, {
         { "Status", "Killable" },
     },
     summary = [=[Suffused Azerite is an Azerite elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -44010,7 +42936,7 @@ NS.RegisterNamedMob(149346, {
 -- === END: 149346 ===
 
 -- === ENTRY: 138445 ===
--- generated: 2a2cfa58164a
+-- generated: 45e5a0a953bd
 NS.RegisterNamedMob(138445, {
     name = "Duke Szzull",
     subtitle = "Naga · Spitefin",
@@ -44025,7 +42951,6 @@ NS.RegisterNamedMob(138445, {
         { "Status", "Killable" },
     },
     summary = [=[Duke Szzull is a naga who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258768,
@@ -44053,7 +42978,7 @@ NS.RegisterNamedMob(138445, {
 -- === END: 138445 ===
 
 -- === ENTRY: 138473 ===
--- generated: 79f8866fe8be
+-- generated: 3894363661f3
 NS.RegisterNamedMob(138473, {
     name = "Stygia (black dragon)",
     subtitle = "Black dragon · Black dragonflight",
@@ -44068,7 +42993,6 @@ NS.RegisterNamedMob(138473, {
         { "Status", "Killable" },
     },
     summary = [=[Stygia is a black dragon that can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266151,
@@ -44114,7 +43038,7 @@ NS.RegisterNamedMob(138473, {
 -- === END: 138473 ===
 
 -- === ENTRY: 145226 ===
--- generated: f8b0c2690313
+-- generated: 4eced87d05fe
 NS.RegisterNamedMob(145226, {
     name = "Strofnir",
     subtitle = "Storm drake",
@@ -44128,7 +43052,6 @@ NS.RegisterNamedMob(145226, {
         { "Status", "Killable" },
     },
     summary = [=[Strofnir is a storm drake located in Jorundall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288057,
@@ -44156,7 +43079,7 @@ NS.RegisterNamedMob(145226, {
 -- === END: 145226 ===
 
 -- === ENTRY: 145041 ===
--- generated: 7f43ee370932
+-- generated: 62ccafb05e49
 NS.RegisterNamedMob(145041, {
     name = "Swifttail Stalker",
     subtitle = "Fox",
@@ -44170,7 +43093,6 @@ NS.RegisterNamedMob(145041, {
         { "Status", "Killable" },
     },
     summary = [=[Swifttail Stalker is a fox located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -44194,7 +43116,7 @@ NS.RegisterNamedMob(145041, {
 -- === END: 145041 ===
 
 -- === ENTRY: 137061 ===
--- generated: cd384efd1c38
+-- generated: 8b5c13eb901c
 NS.RegisterNamedMob(137061, {
     name = "Suluz Wind-Tamer",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -44209,7 +43131,6 @@ NS.RegisterNamedMob(137061, {
         { "Status", "Killable" },
     },
     summary = [=[Suluz Wind-Tamer is a sand troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269926,
@@ -44246,7 +43167,7 @@ NS.RegisterNamedMob(137061, {
 -- === END: 137061 ===
 
 -- === ENTRY: 140101 ===
--- generated: 82220909ec88
+-- generated: 269a91e84b48
 NS.RegisterNamedMob(140101, {
     name = "Swampwallow",
     subtitle = "Boar",
@@ -44260,7 +43181,6 @@ NS.RegisterNamedMob(140101, {
         { "Status", "Killable" },
     },
     summary = [=[Swampwallow is a boar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -44279,7 +43199,7 @@ NS.RegisterNamedMob(140101, {
 -- === END: 140101 ===
 
 -- === ENTRY: 139750 ===
--- generated: b774302c284e
+-- generated: f79e6e58e986
 NS.RegisterNamedMob(139750, {
     name = "Stranded Bruiser",
     subtitle = "Human · Rotting Mire pirates",
@@ -44294,7 +43214,6 @@ NS.RegisterNamedMob(139750, {
         { "Status", "Killable" },
     },
     summary = [=[Stranded Bruisers are humans located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277290,
@@ -44320,7 +43239,7 @@ NS.RegisterNamedMob(139750, {
 -- === END: 139750 ===
 
 -- === ENTRY: 140425 ===
--- generated: 1a32a9009795
+-- generated: 776302ddce65
 NS.RegisterNamedMob(140425, {
     name = "Surefoot",
     subtitle = "Goat",
@@ -44334,7 +43253,6 @@ NS.RegisterNamedMob(140425, {
         { "Status", "Killable" },
     },
     summary = [=[Surefoot is a goat located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -44360,7 +43278,7 @@ NS.RegisterNamedMob(140425, {
 -- === END: 140425 ===
 
 -- === ENTRY: 129032 ===
--- generated: cc8d181b59c1
+-- generated: 3538d2d12f07
 NS.RegisterNamedMob(129032, {
     name = "Stranded Crewman (Rotting Mire)",
     subtitle = "Human · Rotting Mire pirates",
@@ -44375,7 +43293,6 @@ NS.RegisterNamedMob(129032, {
         { "Status", "Killable" },
     },
     summary = [=[Stranded Crewmen are humans located in the Rotting Mire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246021,
@@ -44453,7 +43370,7 @@ NS.RegisterNamedMob(145728, {
 -- === END: 145728 ===
 
 -- === ENTRY: 140360 ===
--- generated: 83acd1b15eea
+-- generated: d6f5d05ddee0
 NS.RegisterNamedMob(140360, {
     name = "Sunback",
     subtitle = "Wind serpent",
@@ -44467,7 +43384,6 @@ NS.RegisterNamedMob(140360, {
         { "Status", "Killable" },
     },
     summary = [=[Sunback is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275347,
@@ -44491,7 +43407,7 @@ NS.RegisterNamedMob(140360, {
 -- === END: 140360 ===
 
 -- === ENTRY: 138437 ===
--- generated: f53d962e2f17
+-- generated: 231c471a7c76
 NS.RegisterNamedMob(138437, {
     name = "Szerris the Invader",
     subtitle = "Naga · Spitefin",
@@ -44506,7 +43422,6 @@ NS.RegisterNamedMob(138437, {
         { "Status", "Killable" },
     },
     summary = [=[Szerris the Invader is a naga located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -44537,7 +43452,7 @@ NS.RegisterNamedMob(138437, {
 -- === END: 138437 ===
 
 -- === ENTRY: 135839 ===
--- generated: 3ae18b2518a6
+-- generated: ca2c25eb0dab
 NS.RegisterNamedMob(135839, {
     name = "Swampgas",
     subtitle = "Bound air elemental",
@@ -44551,7 +43466,6 @@ NS.RegisterNamedMob(135839, {
         { "Status", "Killable" },
     },
     summary = [=[Swampgas is a bound air elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269901,
@@ -44576,7 +43490,7 @@ NS.RegisterNamedMob(135839, {
 -- === END: 135839 ===
 
 -- === ENTRY: 141058 ===
--- generated: 680249c04497
+-- generated: 3a0967d64cfb
 NS.RegisterNamedMob(141058, {
     name = "Tide Lord Szunis",
     subtitle = "Naga lord · Spitefin",
@@ -44591,7 +43505,6 @@ NS.RegisterNamedMob(141058, {
         { "Status", "Killable" },
     },
     summary = [=[Tide Lord Szunis is a naga lord who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -44624,7 +43537,7 @@ NS.RegisterNamedMob(141058, {
 -- === END: 141058 ===
 
 -- === ENTRY: 145026 ===
--- generated: 5c3da57e4697
+-- generated: 12994108497a
 NS.RegisterNamedMob(145026, {
     name = "Swifttail Scavenger",
     subtitle = "Fox",
@@ -44638,7 +43551,6 @@ NS.RegisterNamedMob(145026, {
         { "Status", "Killable" },
     },
     summary = [=[Swifttail Scavengers are foxes found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -44657,7 +43569,7 @@ NS.RegisterNamedMob(145026, {
 -- === END: 145026 ===
 
 -- === ENTRY: 145035 ===
--- generated: 68f2387ff501
+-- generated: ad6d2437bb8e
 NS.RegisterNamedMob(145035, {
     name = "Swifttail Courser",
     subtitle = "Fox",
@@ -44671,7 +43583,6 @@ NS.RegisterNamedMob(145035, {
         { "Status", "Killable" },
     },
     summary = [=[Swifttail Coursers are foxes found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -44690,7 +43601,7 @@ NS.RegisterNamedMob(145035, {
 -- === END: 145035 ===
 
 -- === ENTRY: 138842 ===
--- generated: 9a4ce2c35faa
+-- generated: 423d91621958
 NS.RegisterNamedMob(138842, {
     name = "Ta'kil the Resonator",
     subtitle = "Mantid · Zara'thik",
@@ -44705,7 +43616,6 @@ NS.RegisterNamedMob(138842, {
         { "Status", "Killable" },
     },
     summary = [=[Ta'kil the Resonator is a mantid that can be encountered during in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276871,
@@ -44745,7 +43655,7 @@ NS.RegisterNamedMob(138842, {
 -- === END: 138842 ===
 
 -- === ENTRY: 139880 ===
--- generated: f98f3033c076
+-- generated: 2be8d7aa14b4
 NS.RegisterNamedMob(139880, {
     name = "Broodwatcher Tal'nadix",
     subtitle = "Nerubian · Voru'kar",
@@ -44760,7 +43670,6 @@ NS.RegisterNamedMob(139880, {
         { "Status", "Killable" },
     },
     summary = [=[Broodwatcher Tal'nadix is a nerubian located in Skittering Hollow during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265735,
@@ -44779,7 +43688,7 @@ NS.RegisterNamedMob(139880, {
 -- === END: 139880 ===
 
 -- === ENTRY: 139022 ===
--- generated: a419f90c60ef
+-- generated: 8095c291032a
 NS.RegisterNamedMob(139022, {
     name = "Thornfur the Protector",
     subtitle = "Night elf",
@@ -44793,7 +43702,6 @@ NS.RegisterNamedMob(139022, {
         { "Status", "Killable" },
     },
     summary = [=[Thornfur the Protector is a night elf located in Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -44874,7 +43782,7 @@ NS.RegisterNamedMob(152080, {
 -- === END: 152080 ===
 
 -- === ENTRY: 139539 ===
--- generated: a035af6ccbca
+-- generated: 79b9d1c8f2bd
 NS.RegisterNamedMob(139539, {
     name = "Tavok, Hammer of the Empress",
     subtitle = "Kunchong · Zara'thik",
@@ -44889,7 +43797,6 @@ NS.RegisterNamedMob(139539, {
         { "Status", "Killable" },
     },
     summary = [=[Tavok, Hammer of the Empress is a kunchong who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276946,
@@ -44917,7 +43824,7 @@ NS.RegisterNamedMob(139539, {
 -- === END: 139539 ===
 
 -- === ENTRY: 139016 ===
--- generated: 1201b457d066
+-- generated: b22b40554173
 NS.RegisterNamedMob(139016, {
     name = "Thorncoat",
     subtitle = "Night elf",
@@ -44931,7 +43838,6 @@ NS.RegisterNamedMob(139016, {
         { "Status", "Killable" },
     },
     summary = [=[Thorncoat is a night elf located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244836,
@@ -44955,7 +43861,7 @@ NS.RegisterNamedMob(139016, {
 -- === END: 139016 ===
 
 -- === ENTRY: 136814 ===
--- generated: c16b71f36b40
+-- generated: fecc831d6bd0
 NS.RegisterNamedMob(136814, {
     name = "Tattertail",
     subtitle = "Kobold · Mudwhisker",
@@ -44970,7 +43876,6 @@ NS.RegisterNamedMob(136814, {
         { "Status", "Killable" },
     },
     summary = [=[Tattertail is a kobold located in Skittering Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270264,
@@ -44991,7 +43896,7 @@ NS.RegisterNamedMob(136814, {
 -- === END: 136814 ===
 
 -- === ENTRY: 138998 ===
--- generated: 9b641c69c2ea
+-- generated: 04ae2757050d
 NS.RegisterNamedMob(138998, {
     name = "Thick-Hide",
     subtitle = "Furbolg · Wildlands tribe",
@@ -45006,7 +43911,6 @@ NS.RegisterNamedMob(138998, {
         { "Status", "Killable" },
     },
     summary = [=[Thick-Hide is a furbolg located in Verdant Wilds during Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275099,
@@ -45034,7 +43938,7 @@ NS.RegisterNamedMob(138998, {
 -- === END: 138998 ===
 
 -- === ENTRY: 130788 ===
--- generated: 7d5dc2cf59f2
+-- generated: 54bfe6ceb64c
 NS.RegisterNamedMob(130788, {
     name = "Taghira",
     subtitle = "Tiger",
@@ -45048,7 +43952,6 @@ NS.RegisterNamedMob(130788, {
         { "Status", "Killable" },
     },
     summary = [=[Taghira is a tiger encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266505,
@@ -45129,7 +44032,7 @@ NS.RegisterNamedMob(145731, {
 -- === END: 145731 ===
 
 -- === ENTRY: 139881 ===
--- generated: b2917432d1ba
+-- generated: 073c4292df10
 NS.RegisterNamedMob(139881, {
     name = "Broodwatcher Taldim-Ra",
     subtitle = "Nerubian · Voru'kar",
@@ -45144,7 +44047,6 @@ NS.RegisterNamedMob(139881, {
         { "Status", "Killable" },
     },
     summary = [=[Broodwatcher Taldim-Ra is a nerubian located in Skittering Hollow during Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270457,
@@ -45163,7 +44065,7 @@ NS.RegisterNamedMob(139881, {
 -- === END: 139881 ===
 
 -- === ENTRY: 138512 ===
--- generated: f92ee8fa4cce
+-- generated: e52eff7a5f51
 NS.RegisterNamedMob(138512, {
     name = "Thorisiona",
     subtitle = "Twilight dragon · Twilight dragonflight",
@@ -45178,7 +44080,6 @@ NS.RegisterNamedMob(138512, {
         { "Status", "Killable" },
     },
     summary = [=[Thorisiona is a twilight dragon that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275343,
@@ -45212,7 +44113,7 @@ NS.RegisterNamedMob(138512, {
 -- === END: 138512 ===
 
 -- === ENTRY: 134948 ===
--- generated: d7b993b8c6c6
+-- generated: 9fa6185bb65b
 NS.RegisterNamedMob(134948, {
     name = "Thicket Stalker (Island Expedition)",
     subtitle = "Tarantula",
@@ -45226,7 +44127,6 @@ NS.RegisterNamedMob(134948, {
         { "Status", "Killable" },
     },
     summary = [=[Thicket Stalker is a tarantula located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265725,
@@ -45245,7 +44145,7 @@ NS.RegisterNamedMob(134948, {
 -- === END: 134948 ===
 
 -- === ENTRY: 149334 ===
--- generated: 65479dd22e70
+-- generated: f9267b25c881
 NS.RegisterNamedMob(149334, {
     name = "Tectonic Azerite",
     subtitle = "Azerite elemental",
@@ -45259,7 +44159,6 @@ NS.RegisterNamedMob(149334, {
         { "Status", "Killable" },
     },
     summary = [=[Tectonic Azerite is an Azerite elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -45285,7 +44184,7 @@ NS.RegisterNamedMob(149334, {
 -- === END: 149334 ===
 
 -- === ENTRY: 140449 ===
--- generated: 26babd3b5a65
+-- generated: 0175b9f0e8d6
 NS.RegisterNamedMob(140449, {
     name = "Thickflank",
     subtitle = "Musken",
@@ -45299,7 +44198,6 @@ NS.RegisterNamedMob(140449, {
         { "Status", "Killable" },
     },
     summary = [=[Thickflank is a musken located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275569,
@@ -45325,7 +44223,7 @@ NS.RegisterNamedMob(140449, {
 -- === END: 140449 ===
 
 -- === ENTRY: 138556 ===
--- generated: f32241a92182
+-- generated: 611ad5273484
 NS.RegisterNamedMob(138556, {
     name = "Tainted Ooze (Island Expedition)",
     subtitle = "Ooze",
@@ -45339,7 +44237,6 @@ NS.RegisterNamedMob(138556, {
         { "Status", "Killable" },
     },
     summary = [=[Tainted Oozes are oozes found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277245,
@@ -45355,7 +44252,7 @@ NS.RegisterNamedMob(138556, {
 -- === END: 138556 ===
 
 -- === ENTRY: 146118 ===
--- generated: 0621af925df3
+-- generated: b0f52e53a7cd
 NS.RegisterNamedMob(146118, {
     name = "Territorial Needleback",
     subtitle = "Porcupine",
@@ -45369,7 +44266,6 @@ NS.RegisterNamedMob(146118, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Needlebacks are porcupines found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256314,
@@ -45390,7 +44286,7 @@ NS.RegisterNamedMob(146118, {
 -- === END: 146118 ===
 
 -- === ENTRY: 144944 ===
--- generated: 6c543a624715
+-- generated: 95d05fd9be4d
 NS.RegisterNamedMob(144944, {
     name = "Thirsting Bloodsucker",
     subtitle = "Bat",
@@ -45404,7 +44300,6 @@ NS.RegisterNamedMob(144944, {
         { "Status", "Killable" },
     },
     summary = [=[Thirsting Bloodsuckers are bats found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256053,
@@ -45458,7 +44353,7 @@ NS.RegisterNamedMob(140825, {
 -- === END: 140825 ===
 
 -- === ENTRY: 145229 ===
--- generated: d7cbd836524e
+-- generated: a3c5f1c783de
 NS.RegisterNamedMob(145229, {
     name = "Throfnir",
     subtitle = "Storm drake",
@@ -45472,7 +44367,6 @@ NS.RegisterNamedMob(145229, {
         { "Status", "Killable" },
     },
     summary = [=[Throfnir is a storm drake located in Jorundall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288057,
@@ -45505,7 +44399,7 @@ NS.RegisterNamedMob(145229, {
 -- === END: 145229 ===
 
 -- === ENTRY: 145223 ===
--- generated: 6759ec907dfb
+-- generated: 85560209d2e3
 NS.RegisterNamedMob(145223, {
     name = "Thunderscale Adolescent",
     subtitle = "Storm drake",
@@ -45519,7 +44413,6 @@ NS.RegisterNamedMob(145223, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderscale Adolescents are storm drakes located in Jorundall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 290770,
@@ -45533,7 +44426,7 @@ NS.RegisterNamedMob(145223, {
 -- === END: 145223 ===
 
 -- === ENTRY: 140386 ===
--- generated: 05a87edaac9d
+-- generated: b8e5032f3428
 NS.RegisterNamedMob(140386, {
     name = "Topaz Borer",
     subtitle = "Beetle",
@@ -45547,7 +44440,6 @@ NS.RegisterNamedMob(140386, {
         { "Status", "Killable" },
     },
     summary = [=[Topaz Borer is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275168,
@@ -45573,7 +44465,7 @@ NS.RegisterNamedMob(140386, {
 -- === END: 140386 ===
 
 -- === ENTRY: 138830 ===
--- generated: f99dbdfd2325
+-- generated: 3039fb4054ea
 NS.RegisterNamedMob(138830, {
     name = "Thorvast, Guided by the Stars",
     subtitle = "Vrykul · Bloodwake",
@@ -45588,7 +44480,6 @@ NS.RegisterNamedMob(138830, {
         { "Status", "Killable" },
     },
     summary = [=[Thorvast, Guided by the Stars is a vrykul located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277569,
@@ -45623,7 +44514,7 @@ NS.RegisterNamedMob(138830, {
 -- === END: 138830 ===
 
 -- === ENTRY: 138650 ===
--- generated: 561ddcbf8db4
+-- generated: 99d6d2f03f88
 NS.RegisterNamedMob(138650, {
     name = "Tide-Lost Champion",
     subtitle = "Kvaldir",
@@ -45638,7 +44529,6 @@ NS.RegisterNamedMob(138650, {
         { "Status", "Killable" },
     },
     summary = [=[Tide-Lost Champion is a kvaldir encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277038,
@@ -45674,7 +44564,7 @@ NS.RegisterNamedMob(138650, {
 -- === END: 138650 ===
 
 -- === ENTRY: 119724 ===
--- generated: ba99ff0029e5
+-- generated: 787f8716863a
 NS.RegisterNamedMob(119724, {
     name = "Tidal Surger (Island Expeditions)",
     subtitle = "Unbound water elemental",
@@ -45688,7 +44578,6 @@ NS.RegisterNamedMob(119724, {
         { "Status", "Killable" },
     },
     summary = [=[Tidal Surgers are unbound water elementals that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270613,
@@ -45707,7 +44596,7 @@ NS.RegisterNamedMob(119724, {
 -- === END: 119724 ===
 
 -- === ENTRY: 145224 ===
--- generated: 12a1c5bb1731
+-- generated: 1854abaf842c
 NS.RegisterNamedMob(145224, {
     name = "Thunderscale Drake",
     subtitle = "Storm drake",
@@ -45721,7 +44610,6 @@ NS.RegisterNamedMob(145224, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderscale Drakes are storm drakes located in Jorundall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220127,
@@ -45740,7 +44628,7 @@ NS.RegisterNamedMob(145224, {
 -- === END: 145224 ===
 
 -- === ENTRY: 118176 ===
--- generated: 4facb56b34a7
+-- generated: 41f0b2b411c2
 NS.RegisterNamedMob(118176, {
     name = "Thundershock",
     subtitle = "Lightning elemental",
@@ -45754,7 +44642,6 @@ NS.RegisterNamedMob(118176, {
         { "Status", "Killable" },
     },
     summary = [=[Thundershock is an lightning elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -45775,7 +44662,7 @@ NS.RegisterNamedMob(118176, {
 -- === END: 118176 ===
 
 -- === ENTRY: 144829 ===
--- generated: 2dedf1e7370d
+-- generated: fdb02fad35d1
 NS.RegisterNamedMob(144829, {
     name = "Thundercroak",
     subtitle = "Toad",
@@ -45789,7 +44676,6 @@ NS.RegisterNamedMob(144829, {
         { "Status", "Killable" },
     },
     summary = [=[Thundercroak is a toad located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262538,
@@ -45803,7 +44689,7 @@ NS.RegisterNamedMob(144829, {
 -- === END: 144829 ===
 
 -- === ENTRY: 140359 ===
--- generated: 70278d15216c
+-- generated: 44c296921921
 NS.RegisterNamedMob(140359, {
     name = "Thunderhawk Devourer",
     subtitle = "Wind serpent",
@@ -45817,7 +44703,6 @@ NS.RegisterNamedMob(140359, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderhawk Devourer is a wind serpents located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275342,
@@ -45841,7 +44726,7 @@ NS.RegisterNamedMob(140359, {
 -- === END: 140359 ===
 
 -- === ENTRY: 138994 ===
--- generated: 438d54dc2f82
+-- generated: 48873d35a313
 NS.RegisterNamedMob(138994, {
     name = "Timberfist",
     subtitle = "Furbolg · Wildlands tribe",
@@ -45856,7 +44741,6 @@ NS.RegisterNamedMob(138994, {
         { "Status", "Killable" },
     },
     summary = [=[Timberfist is a furbolg encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266505,
@@ -45891,7 +44775,7 @@ NS.RegisterNamedMob(138994, {
 -- === END: 138994 ===
 
 -- === ENTRY: 140099 ===
--- generated: 84f807160d95
+-- generated: 9a03d67f8ed8
 NS.RegisterNamedMob(140099, {
     name = "Thundersnort the Loud",
     subtitle = "Boar",
@@ -45905,7 +44789,6 @@ NS.RegisterNamedMob(140099, {
         { "Status", "Killable" },
     },
     summary = [=[Thundersnort the Loud is a boar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -45924,7 +44807,7 @@ NS.RegisterNamedMob(140099, {
 -- === END: 140099 ===
 
 -- === ENTRY: 139438 ===
--- generated: 1c0ebaa183f7
+-- generated: 94d1558a552a
 NS.RegisterNamedMob(139438, {
     name = "Soul-Bringer Togan",
     subtitle = "Mogu · Zian-Ti",
@@ -45939,7 +44822,6 @@ NS.RegisterNamedMob(139438, {
         { "Status", "Killable" },
     },
     summary = [=[Soul-Bringer Togan is a mogu located in the Unknown Crypt during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -45983,7 +44865,7 @@ NS.RegisterNamedMob(139438, {
 -- === END: 139438 ===
 
 -- === ENTRY: 134804 ===
--- generated: a5e575691920
+-- generated: 6ca78a98d221
 NS.RegisterNamedMob(134804, {
     name = "Timeless Runeback",
     subtitle = "Dragon turtle",
@@ -45997,7 +44879,6 @@ NS.RegisterNamedMob(134804, {
         { "Status", "Killable" },
     },
     summary = [=[Timeless Runeback is a dragon turtle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250214,
@@ -46026,7 +44907,7 @@ NS.RegisterNamedMob(134804, {
 -- === END: 134804 ===
 
 -- === ENTRY: 123146 ===
--- generated: 95193911a7c0
+-- generated: abc6bf672fc9
 NS.RegisterNamedMob(123146, {
     name = "Torn Spirit",
     subtitle = "Mogu · Zian-Ti",
@@ -46041,7 +44922,6 @@ NS.RegisterNamedMob(123146, {
         { "Status", "Killable" },
     },
     summary = [=[Torn Spirits are mogu ghosts located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274968,
@@ -46057,7 +44937,7 @@ NS.RegisterNamedMob(123146, {
 -- === END: 123146 ===
 
 -- === ENTRY: 144825 ===
--- generated: 651e34ea963f
+-- generated: d949e3a55bf5
 NS.RegisterNamedMob(144825, {
     name = "Toxinbelly Croaker",
     subtitle = "Toad",
@@ -46071,7 +44951,6 @@ NS.RegisterNamedMob(144825, {
         { "Status", "Killable" },
     },
     summary = [=[Toxinbelly Croakers are toads located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278049,
@@ -46085,7 +44964,7 @@ NS.RegisterNamedMob(144825, {
 -- === END: 144825 ===
 
 -- === ENTRY: 146113 ===
--- generated: faab013026e2
+-- generated: 34ff87009b40
 NS.RegisterNamedMob(146113, {
     name = "Thunderhoof (Island Expeditions)",
     subtitle = "Moose",
@@ -46099,7 +44978,6 @@ NS.RegisterNamedMob(146113, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderhoof is a moose that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197714,
@@ -46138,7 +45016,7 @@ NS.RegisterNamedMob(145211, {
 -- === END: 145211 ===
 
 -- === ENTRY: 136841 ===
--- generated: 28fa3b88617e
+-- generated: 1c7358fcfd47
 NS.RegisterNamedMob(136841, {
     name = "Thu'zun the Vile",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -46153,7 +45031,6 @@ NS.RegisterNamedMob(136841, {
         { "Status", "Killable" },
     },
     summary = [=[Thu'zun the Vile is a jungle troll located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266129,
@@ -46172,7 +45049,7 @@ NS.RegisterNamedMob(136841, {
 -- === END: 136841 ===
 
 -- === ENTRY: 138652 ===
--- generated: ff80fa72a20b
+-- generated: 0c48acfe81c0
 NS.RegisterNamedMob(138652, {
     name = "Tide-Cursed Mistress",
     subtitle = "Kvaldir",
@@ -46187,7 +45064,6 @@ NS.RegisterNamedMob(138652, {
         { "Status", "Killable" },
     },
     summary = [=[Tide-Cursed Mistresses are kvaldir who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277042,
@@ -46219,7 +45095,7 @@ NS.RegisterNamedMob(138652, {
 -- === END: 138652 ===
 
 -- === ENTRY: 149335 ===
--- generated: b435c3e4c2c5
+-- generated: 0517740c7fdf
 NS.RegisterNamedMob(149335, {
     name = "Tumultuous Azerite",
     subtitle = "Azerite elemental",
@@ -46233,7 +45109,6 @@ NS.RegisterNamedMob(149335, {
         { "Status", "Killable" },
     },
     summary = [=[Tumultuous Azerite is an Azerite elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -46259,7 +45134,7 @@ NS.RegisterNamedMob(149335, {
 -- === END: 149335 ===
 
 -- === ENTRY: 135722 ===
--- generated: 910a82771ffe
+-- generated: 3e6b0c1778ec
 NS.RegisterNamedMob(135722, {
     name = "Twilight Prowler (Island Expeditions)",
     subtitle = "Nightsaber",
@@ -46273,7 +45148,6 @@ NS.RegisterNamedMob(135722, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Prowler is a nightsaber located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -46307,7 +45181,7 @@ NS.RegisterNamedMob(135722, {
 -- === END: 135722 ===
 
 -- === ENTRY: 138498 ===
--- generated: cc770d0a1bb7
+-- generated: 7883fbe493b0
 NS.RegisterNamedMob(138498, {
     name = "Twilight Drake (Island Expeditions)",
     subtitle = "Twilight drake · Twilight dragonflight",
@@ -46322,7 +45196,6 @@ NS.RegisterNamedMob(138498, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Drakes are twilight drakes that can be encountered during Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275995,
@@ -46336,7 +45209,7 @@ NS.RegisterNamedMob(138498, {
 -- === END: 138498 ===
 
 -- === ENTRY: 140182 ===
--- generated: 8c54f20d3ee2
+-- generated: 701ae6756ab5
 NS.RegisterNamedMob(140182, {
     name = "Trampleleaf the Jungle Quake",
     subtitle = "Boar",
@@ -46350,7 +45223,6 @@ NS.RegisterNamedMob(140182, {
         { "Status", "Killable" },
     },
     summary = [=[Trampleleaf the Jungle Quake is a boar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -46364,7 +45236,7 @@ NS.RegisterNamedMob(140182, {
 -- === END: 140182 ===
 
 -- === ENTRY: 138510 ===
--- generated: 1698fdda41e0
+-- generated: ad6141ec7649
 NS.RegisterNamedMob(138510, {
     name = "Twilight Doomcaller",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -46379,7 +45251,6 @@ NS.RegisterNamedMob(138510, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Doomcaller is a twilight dragonspawn that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275345,
@@ -46409,7 +45280,7 @@ NS.RegisterNamedMob(138510, {
 -- === END: 138510 ===
 
 -- === ENTRY: 139445 ===
--- generated: 06af0dfd5e34
+-- generated: dcd2c73765b2
 NS.RegisterNamedMob(139445, {
     name = "Tumat",
     subtitle = "Mogu · Zian-Ti",
@@ -46424,7 +45295,6 @@ NS.RegisterNamedMob(139445, {
         { "Status", "Killable" },
     },
     summary = [=[Tumat is a mogu of the Zian-Ti clan encountered in the Unknown Crypt during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245386,
@@ -46459,7 +45329,7 @@ NS.RegisterNamedMob(139445, {
 -- === END: 139445 ===
 
 -- === ENTRY: 138516 ===
--- generated: 7178ccc523bb
+-- generated: b3d66b5e189e
 NS.RegisterNamedMob(138516, {
     name = "Twilight Evolutionist",
     subtitle = "Dragonman · Twilight dragonflight",
@@ -46474,7 +45344,6 @@ NS.RegisterNamedMob(138516, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Evolutionist is a dragonman located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205187,
@@ -46508,7 +45377,7 @@ NS.RegisterNamedMob(138516, {
 -- === END: 138516 ===
 
 -- === ENTRY: 134914 ===
--- generated: 1d0c0a85fcdd
+-- generated: af3fb3d16aae
 NS.RegisterNamedMob(134914, {
     name = "Trapdoor Spider",
     subtitle = "Spider",
@@ -46522,7 +45391,6 @@ NS.RegisterNamedMob(134914, {
         { "Status", "Killable" },
     },
     summary = [=[Trapdoor Spiders are spiders encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265780,
@@ -46541,7 +45409,7 @@ NS.RegisterNamedMob(134914, {
 -- === END: 134914 ===
 
 -- === ENTRY: 136889 ===
--- generated: 6867eab12a58
+-- generated: 8131dd1e0074
 NS.RegisterNamedMob(136889, {
     name = "Razorcaller Tuk",
     subtitle = "Quilboar · Bristlemane tribe",
@@ -46556,7 +45424,6 @@ NS.RegisterNamedMob(136889, {
         { "Status", "Killable" },
     },
     summary = [=[Razorcaller Tuk is a quilboar who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258201,
@@ -46577,7 +45444,7 @@ NS.RegisterNamedMob(136889, {
 -- === END: 136889 ===
 
 -- === ENTRY: 140855 ===
--- generated: 85bffbf498ba
+-- generated: da580c272abc
 NS.RegisterNamedMob(140855, {
     name = "Trickle",
     subtitle = "Water spirit",
@@ -46591,7 +45458,6 @@ NS.RegisterNamedMob(140855, {
         { "Status", "Killable" },
     },
     summary = [=[Trickle is a water spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275865,
@@ -46617,7 +45483,7 @@ NS.RegisterNamedMob(140855, {
 -- === END: 140855 ===
 
 -- === ENTRY: 138496 ===
--- generated: 337a1037d2a5
+-- generated: 7e0b3cc8741c
 NS.RegisterNamedMob(138496, {
     name = "Twilight Drakonaar (Island Expeditions)",
     subtitle = "Twilight drakonid · Twilight dragonflight",
@@ -46632,7 +45498,6 @@ NS.RegisterNamedMob(138496, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Drakonaars are twilight drakonid located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270544,
@@ -46651,7 +45516,7 @@ NS.RegisterNamedMob(138496, {
 -- === END: 138496 ===
 
 -- === ENTRY: 138499 ===
--- generated: a30d01a1bfd4
+-- generated: f993611428b5
 NS.RegisterNamedMob(138499, {
     name = "Twilight Dragonkin (Island Expeditions)",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -46666,7 +45531,6 @@ NS.RegisterNamedMob(138499, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Dragonkin are twilight dragonspawn located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270544,
@@ -46680,7 +45544,7 @@ NS.RegisterNamedMob(138499, {
 -- === END: 138499 ===
 
 -- === ENTRY: 136891 ===
--- generated: 8505f170e93d
+-- generated: 0ef1362e5f57
 NS.RegisterNamedMob(136891, {
     name = "Tuskbreaker the Scarred",
     subtitle = "Quilboar brute",
@@ -46694,7 +45558,6 @@ NS.RegisterNamedMob(136891, {
         { "Status", "Killable" },
     },
     summary = [=[Tuskbreaker the Scarred is a quilboar brute who can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -46732,7 +45595,7 @@ NS.RegisterNamedMob(136891, {
 -- === END: 136891 ===
 
 -- === ENTRY: 146111 ===
--- generated: 0bc98eace297
+-- generated: 1d388476eb4c
 NS.RegisterNamedMob(146111, {
     name = "Twenty Points",
     subtitle = "Moose",
@@ -46746,7 +45609,6 @@ NS.RegisterNamedMob(146111, {
         { "Status", "Killable" },
     },
     summary = [=[Twenty Points is a moose located on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197719,
@@ -46791,7 +45653,7 @@ NS.RegisterNamedMob(138495, {
 -- === END: 138495 ===
 
 -- === ENTRY: 138500 ===
--- generated: 4263ea2c2009
+-- generated: b3842b36951c
 NS.RegisterNamedMob(138500, {
     name = "Twilight Scalesister (Island Expedition)",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -46806,7 +45668,6 @@ NS.RegisterNamedMob(138500, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Scalesisters are twilight dragonspawn located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275345,
@@ -46820,7 +45681,7 @@ NS.RegisterNamedMob(138500, {
 -- === END: 138500 ===
 
 -- === ENTRY: 134915 ===
--- generated: a2525fe2d715
+-- generated: 1450548a2409
 NS.RegisterNamedMob(134915, {
     name = "Trapdoor Ambusher (Island Expedition)",
     subtitle = "Spider",
@@ -46834,7 +45695,6 @@ NS.RegisterNamedMob(134915, {
         { "Status", "Killable" },
     },
     summary = [=[Trapdoor Ambushers are spiders found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265735,
@@ -46878,7 +45738,7 @@ NS.RegisterNamedMob(134913, {
 -- === END: 134913 ===
 
 -- === ENTRY: 134916 ===
--- generated: 111257c2514d
+-- generated: 2b2b0ff35478
 NS.RegisterNamedMob(134916, {
     name = "Trapdoor Hunter",
     subtitle = "Spider",
@@ -46892,7 +45752,6 @@ NS.RegisterNamedMob(134916, {
         { "Status", "Killable" },
     },
     summary = [=[Trapdoor Hunters are spiders found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265780,
@@ -46931,7 +45790,7 @@ NS.RegisterNamedMob(136600, {
 -- === END: 136600 ===
 
 -- === ENTRY: 138507 ===
--- generated: 96c705db8c4f
+-- generated: 5299947f1264
 NS.RegisterNamedMob(138507, {
     name = "Warlord Ultriss",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -46946,7 +45805,6 @@ NS.RegisterNamedMob(138507, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Ultriss is a twilight dragonspawn located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -46977,7 +45835,7 @@ NS.RegisterNamedMob(138507, {
 -- === END: 138507 ===
 
 -- === ENTRY: 136876 ===
--- generated: ede3647b1419
+-- generated: 2bf66dfeeacf
 NS.RegisterNamedMob(136876, {
     name = "Ugh the Feared",
     subtitle = "Pygmy · Oomgut",
@@ -46992,7 +45850,6 @@ NS.RegisterNamedMob(136876, {
         { "Status", "Killable" },
     },
     summary = [=[Ugh the Feared is a pygmy who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -47013,7 +45870,7 @@ NS.RegisterNamedMob(136876, {
 -- === END: 136876 ===
 
 -- === ENTRY: 139589 ===
--- generated: 95d4499b45a1
+-- generated: 15148f4eee0d
 NS.RegisterNamedMob(139589, {
     name = "Netherweaver Ukk",
     subtitle = "Ogre · Bloodfist",
@@ -47028,7 +45885,6 @@ NS.RegisterNamedMob(139589, {
         { "Status", "Killable" },
     },
     summary = [=[Netherweaver Ukk is an ogre located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277009,
@@ -47047,7 +45903,7 @@ NS.RegisterNamedMob(139589, {
 -- === END: 139589 ===
 
 -- === ENTRY: 136864 ===
--- generated: ecdf36207c4c
+-- generated: bc803f9253e1
 NS.RegisterNamedMob(136864, {
     name = "Uguu the Feared",
     subtitle = "Dire troll · Sandscalp tribe",
@@ -47062,7 +45918,6 @@ NS.RegisterNamedMob(136864, {
         { "Status", "Killable" },
     },
     summary = [=[Uguu the Feared is a sand dire troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -47081,7 +45936,7 @@ NS.RegisterNamedMob(136864, {
 -- === END: 136864 ===
 
 -- === ENTRY: 146850 ===
--- generated: 99ecf4be86ec
+-- generated: e4366290617b
 NS.RegisterNamedMob(146850, {
     name = "Grand Master Ulrich",
     subtitle = "Human",
@@ -47096,7 +45951,6 @@ NS.RegisterNamedMob(146850, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Master Ulrich is a human located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288306,
@@ -47147,7 +46001,7 @@ NS.RegisterNamedMob(146850, {
 -- === END: 146850 ===
 
 -- === ENTRY: 136857 ===
--- generated: d1abd3ce7711
+-- generated: 470d91d9ee02
 NS.RegisterNamedMob(136857, {
     name = "Undol the Herdmaster",
     subtitle = "Yaungol · Gulan tribe",
@@ -47162,7 +46016,6 @@ NS.RegisterNamedMob(136857, {
         { "Status", "Killable" },
     },
     summary = [=[Undol the Herdmaster is a yaungol located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -47191,7 +46044,7 @@ NS.RegisterNamedMob(136857, {
 -- === END: 136857 ===
 
 -- === ENTRY: 139227 ===
--- generated: 8c3a3411ccce
+-- generated: 1addf97791f5
 NS.RegisterNamedMob(139227, {
     name = "Keeper Undarius",
     subtitle = "Keeper of the grove",
@@ -47205,7 +46058,6 @@ NS.RegisterNamedMob(139227, {
         { "Status", "Killable" },
     },
     summary = [=[Keeper Undarius is a keeper of the grove located in the Verdant Wilds in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278175,
@@ -47233,7 +46085,7 @@ NS.RegisterNamedMob(139227, {
 -- === END: 139227 ===
 
 -- === ENTRY: 138497 ===
--- generated: ec97d25b38fe
+-- generated: cef2c053fafb
 NS.RegisterNamedMob(138497, {
     name = "Twilight Scalesworn",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -47248,7 +46100,6 @@ NS.RegisterNamedMob(138497, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Scalesworn are twilight dragonspawn located on expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272106,
@@ -47262,7 +46113,7 @@ NS.RegisterNamedMob(138497, {
 -- === END: 138497 ===
 
 -- === ENTRY: 140269 ===
--- generated: c7731bdb8ff9
+-- generated: aca5bf28ca3b
 NS.RegisterNamedMob(140269, {
     name = "Ulu'tale",
     subtitle = "Stag",
@@ -47276,7 +46127,6 @@ NS.RegisterNamedMob(140269, {
         { "Status", "Killable" },
     },
     summary = [=[Ulu'tale is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -47300,7 +46150,7 @@ NS.RegisterNamedMob(140269, {
 -- === END: 140269 ===
 
 -- === ENTRY: 138475 ===
--- generated: bc1f0fea6642
+-- generated: 0e5726a13711
 NS.RegisterNamedMob(138475, {
     name = "Tyrantion",
     subtitle = "Black dragon · Black dragonflight",
@@ -47315,7 +46165,6 @@ NS.RegisterNamedMob(138475, {
         { "Status", "Killable" },
     },
     summary = [=[Tyrantion is a black dragon that can be encountered on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236588,
@@ -47364,7 +46213,7 @@ NS.RegisterNamedMob(138475, {
 -- === END: 138475 ===
 
 -- === ENTRY: 139191 ===
--- generated: 8aa050dd3a83
+-- generated: 1b9dacc314cf
 NS.RegisterNamedMob(139191, {
     name = "Underbrush",
     subtitle = "Night elf",
@@ -47378,7 +46227,6 @@ NS.RegisterNamedMob(139191, {
         { "Status", "Killable" },
     },
     summary = [=[Underbrush is a night elf located in Verdant Wilds.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266505,
@@ -47397,7 +46245,7 @@ NS.RegisterNamedMob(139191, {
 -- === END: 139191 ===
 
 -- === ENTRY: 134823 ===
--- generated: 1eeec7a9ab57
+-- generated: c957b0984960
 NS.RegisterNamedMob(134823, {
     name = "Unbreakable Crystalspine",
     subtitle = "Basilisk",
@@ -47411,7 +46259,6 @@ NS.RegisterNamedMob(134823, {
         { "Status", "Killable" },
     },
     summary = [=[Unbreakable Crystalspine is a basilisk located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258371,
@@ -47425,7 +46272,7 @@ NS.RegisterNamedMob(134823, {
 -- === END: 134823 ===
 
 -- === ENTRY: 138509 ===
--- generated: 7b94352e4b13
+-- generated: db15b38332b3
 NS.RegisterNamedMob(138509, {
     name = "Spellbinder Ulura",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -47440,7 +46287,6 @@ NS.RegisterNamedMob(138509, {
         { "Status", "Killable" },
     },
     summary = [=[Spellbinder Ulura is a twilight dragonspawn that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274815,
@@ -47466,7 +46312,7 @@ NS.RegisterNamedMob(138509, {
 -- === END: 138509 ===
 
 -- === ENTRY: 139040 ===
--- generated: 58f1909e3d99
+-- generated: 61b921e9254d
 NS.RegisterNamedMob(139040, {
     name = "Deep Oracle Unani",
     subtitle = "Jinyu · Razorfin tribe",
@@ -47481,7 +46327,6 @@ NS.RegisterNamedMob(139040, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Oracle Unani is a jinyu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270814,
@@ -47519,7 +46364,7 @@ NS.RegisterNamedMob(139040, {
 -- === END: 139040 ===
 
 -- === ENTRY: 136875 ===
--- generated: 14fb7cd71920
+-- generated: cef756d41881
 NS.RegisterNamedMob(136875, {
     name = "Trader Udu",
     subtitle = "Pygmy · Oomgut",
@@ -47534,7 +46379,6 @@ NS.RegisterNamedMob(136875, {
         { "Status", "Killable" },
     },
     summary = [=[Trader Udu is a pygmy who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -47553,7 +46397,7 @@ NS.RegisterNamedMob(136875, {
 -- === END: 136875 ===
 
 -- === ENTRY: 139758 ===
--- generated: 63c89f509249
+-- generated: eddb42bf5e43
 NS.RegisterNamedMob(139758, {
     name = "Annie Two-Pistols",
     subtitle = "Human",
@@ -47567,7 +46411,6 @@ NS.RegisterNamedMob(139758, {
         { "Status", "Killable" },
     },
     summary = [=[Annie Two-Pistols is a human located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -47600,7 +46443,7 @@ NS.RegisterNamedMob(139758, {
 -- === END: 139758 ===
 
 -- === ENTRY: 138995 ===
--- generated: 3c5137267ef8
+-- generated: 817948ef675d
 NS.RegisterNamedMob(138995, {
     name = "Seed-Keeper Ungan",
     subtitle = "Furbolg · Wildlands tribe",
@@ -47615,7 +46458,6 @@ NS.RegisterNamedMob(138995, {
         { "Status", "Killable" },
     },
     summary = [=[Seed-Keeper Ungan is a furbolg located in the Verdant Wilds in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182854,
@@ -47641,7 +46483,7 @@ NS.RegisterNamedMob(138995, {
 -- === END: 138995 ===
 
 -- === ENTRY: 137269 ===
--- generated: e8a1aa96d3d0
+-- generated: 90506b390a29
 NS.RegisterNamedMob(137269, {
     name = "Witch Doctor Unbugu",
     subtitle = "Jungle troll · Headhunters, Darkspear tribe",
@@ -47659,7 +46501,6 @@ NS.RegisterNamedMob(137269, {
     summary = [=[
         Witch Doctor Unbugu is a jungle troll located at the Port of Zandalar in Dazar'alor. She is a member of the The Headhunters island expedition team. She is dancing to a Healing Ward.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258099,
@@ -47719,7 +46560,7 @@ NS.RegisterNamedMob(137269, {
 -- === END: 137269 ===
 
 -- === ENTRY: 138501 ===
--- generated: 0415b87c740b
+-- generated: 923ac610b5c9
 NS.RegisterNamedMob(138501, {
     name = "Twilight Whelp (Island Expeditions)",
     subtitle = "Twilight whelp · Twilight dragonflight",
@@ -47734,7 +46575,6 @@ NS.RegisterNamedMob(138501, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Whelps are twilight whelps located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78129,
@@ -47748,7 +46588,7 @@ NS.RegisterNamedMob(138501, {
 -- === END: 138501 ===
 
 -- === ENTRY: 137579 ===
--- generated: 9ca7522976de
+-- generated: d69a0f004ae2
 NS.RegisterNamedMob(137579, {
     name = "Unbound Azerite",
     subtitle = "Azerite elemental",
@@ -47762,7 +46602,6 @@ NS.RegisterNamedMob(137579, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Azerite are Azerite elementals appearing during the Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -47788,7 +46627,7 @@ NS.RegisterNamedMob(137579, {
 -- === END: 137579 ===
 
 -- === ENTRY: 146875 ===
--- generated: ee1bdcddc1cb
+-- generated: 20a04248b5bd
 NS.RegisterNamedMob(146875, {
     name = "Valimok the Vicious",
     subtitle = "Taunka · Mistscorn",
@@ -47803,7 +46642,6 @@ NS.RegisterNamedMob(146875, {
         { "Status", "Killable" },
     },
     summary = [=[Valimok the Vicious is a taunka located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244882,
@@ -47845,7 +46683,7 @@ NS.RegisterNamedMob(146875, {
 -- === END: 146875 ===
 
 -- === ENTRY: 134795 ===
--- generated: 15a3f1bb12dd
+-- generated: dd6a9b215462
 NS.RegisterNamedMob(134795, {
     name = "Veiled Hermit",
     subtitle = "Deepsea crab",
@@ -47859,7 +46697,6 @@ NS.RegisterNamedMob(134795, {
         { "Status", "Killable" },
     },
     summary = [=[The Veiled Hermit is a deepsea crab located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265582,
@@ -47883,7 +46720,7 @@ NS.RegisterNamedMob(134795, {
 -- === END: 134795 ===
 
 -- === ENTRY: 139414 ===
--- generated: b1f68415cb6e
+-- generated: c8f5737074ae
 NS.RegisterNamedMob(139414, {
     name = "Mire Priest Vassz",
     subtitle = "Saurok",
@@ -47897,7 +46734,6 @@ NS.RegisterNamedMob(139414, {
         { "Status", "Killable" },
     },
     summary = [=[Mire Priest Vassz is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233421,
@@ -47941,7 +46777,7 @@ NS.RegisterNamedMob(139414, {
 -- === END: 139414 ===
 
 -- === ENTRY: 139883 ===
--- generated: 807d570bb139
+-- generated: a66cd2995664
 NS.RegisterNamedMob(139883, {
     name = "Prophet Va'kiz'asha",
     subtitle = "Nerubian sage · Voru'kar",
@@ -47956,7 +46792,6 @@ NS.RegisterNamedMob(139883, {
         { "Status", "Killable" },
     },
     summary = [=[Prophet Va'kiz'asha is a nerubian sage located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274755,
@@ -47980,7 +46815,7 @@ NS.RegisterNamedMob(139883, {
 -- === END: 139883 ===
 
 -- === ENTRY: 136836 ===
--- generated: 696edcc9497e
+-- generated: 7c121c3db113
 NS.RegisterNamedMob(136836, {
     name = "Shadowbreaker Urzula",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -47995,7 +46830,6 @@ NS.RegisterNamedMob(136836, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowbreaker Urzula is a jungle troll located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -48030,7 +46864,7 @@ NS.RegisterNamedMob(136836, {
 -- === END: 136836 ===
 
 -- === ENTRY: 140267 ===
--- generated: c0b83a176d19
+-- generated: 94e1707aaf04
 NS.RegisterNamedMob(140267, {
     name = "Greathorn Uwanu",
     subtitle = "Stag",
@@ -48044,7 +46878,6 @@ NS.RegisterNamedMob(140267, {
         { "Status", "Killable" },
     },
     summary = [=[Greathorn Uwanu is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244888,
@@ -48063,7 +46896,7 @@ NS.RegisterNamedMob(140267, {
 -- === END: 140267 ===
 
 -- === ENTRY: 138889 ===
--- generated: 7eab6f729f35
+-- generated: c4262702c83c
 NS.RegisterNamedMob(138889, {
     name = "Uvuld the Forseer",
     subtitle = "Vrykul · Bloodwake",
@@ -48079,7 +46912,6 @@ NS.RegisterNamedMob(138889, {
         { "Status", "Killable" },
     },
     summary = [=[Uvuld the Forseer is a vrykul that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277643,
@@ -48127,7 +46959,7 @@ NS.RegisterNamedMob(138889, {
 -- === END: 138889 ===
 
 -- === ENTRY: 140339 ===
--- generated: 9b0faedaee47
+-- generated: c2a1d12959fa
 NS.RegisterNamedMob(140339, {
     name = "Vale Terror",
     subtitle = "Wind serpent",
@@ -48141,7 +46973,6 @@ NS.RegisterNamedMob(140339, {
         { "Status", "Killable" },
     },
     summary = [=[Vale Terror is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275343,
@@ -48170,7 +47001,7 @@ NS.RegisterNamedMob(140339, {
 -- === END: 140339 ===
 
 -- === ENTRY: 140661 ===
--- generated: 184f38869ddc
+-- generated: 6705e0f88d6d
 NS.RegisterNamedMob(140661, {
     name = "Valethunder",
     subtitle = "Yeti",
@@ -48184,7 +47015,6 @@ NS.RegisterNamedMob(140661, {
         { "Status", "Killable" },
     },
     summary = [=[Valethunder is a yeti located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276014,
@@ -48236,7 +47066,7 @@ NS.RegisterNamedMob(138439, {
 -- === END: 138439 ===
 
 -- === ENTRY: 136865 ===
--- generated: e83635337675
+-- generated: 91522af0bd7e
 NS.RegisterNamedMob(136865, {
     name = "Uzan the Sandreaver",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -48251,7 +47081,6 @@ NS.RegisterNamedMob(136865, {
         { "Status", "Killable" },
     },
     summary = [=[Uzan the Sandreaver is a sand troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269926,
@@ -48298,7 +47127,7 @@ NS.RegisterNamedMob(136865, {
 -- === END: 136865 ===
 
 -- === ENTRY: 138572 ===
--- generated: 1e49445de5a1
+-- generated: 22e2cc998a7e
 NS.RegisterNamedMob(138572, {
     name = "General Uvosh",
     subtitle = "C'Thrax",
@@ -48312,7 +47141,6 @@ NS.RegisterNamedMob(138572, {
         { "Status", "Killable" },
     },
     summary = [=[General Uvosh is a C'Thrax who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -48342,7 +47170,7 @@ NS.RegisterNamedMob(138572, {
 -- === END: 138572 ===
 
 -- === ENTRY: 145228 ===
--- generated: 7bc0b4aafd55
+-- generated: ff12ec7abf23
 NS.RegisterNamedMob(145228, {
     name = "Valja",
     subtitle = "Storm drake",
@@ -48356,7 +47184,6 @@ NS.RegisterNamedMob(145228, {
         { "Status", "Killable" },
     },
     summary = [=[Valja is a storm drake located in Jorundall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288057,
@@ -48384,7 +47211,7 @@ NS.RegisterNamedMob(145228, {
 -- === END: 145228 ===
 
 -- === ENTRY: 139353 ===
--- generated: 6e9935e03744
+-- generated: b2b59032060f
 NS.RegisterNamedMob(139353, {
     name = "Unliving Champion",
     subtitle = "Scourge troll · Icetusk tribe",
@@ -48399,7 +47226,6 @@ NS.RegisterNamedMob(139353, {
         { "Status", "Killable" },
     },
     summary = [=[Unliving Champions are Scourge trolls located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258825,
@@ -48413,7 +47239,7 @@ NS.RegisterNamedMob(139353, {
 -- === END: 139353 ===
 
 -- === ENTRY: 140147 ===
--- generated: 31e8a11eb100
+-- generated: a1f20ab49987
 NS.RegisterNamedMob(140147, {
     name = "Great Ursu",
     subtitle = "Polar bear",
@@ -48427,7 +47253,6 @@ NS.RegisterNamedMob(140147, {
         { "Status", "Killable" },
     },
     summary = [=[Great Ursu is a polar bear located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -48458,7 +47283,7 @@ NS.RegisterNamedMob(140147, {
 -- === END: 140147 ===
 
 -- === ENTRY: 138990 ===
--- generated: aea804734243
+-- generated: fd72c50749cb
 NS.RegisterNamedMob(138990, {
     name = "Urgl the Blind",
     subtitle = "Murloc · Muckfin",
@@ -48473,7 +47298,6 @@ NS.RegisterNamedMob(138990, {
         { "Status", "Killable" },
     },
     summary = [=[Urgl the Blind is a murloc located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274087,
@@ -48500,7 +47324,7 @@ NS.RegisterNamedMob(138990, {
 -- === END: 138990 ===
 
 -- === ENTRY: 131311 ===
--- generated: 1d7edd62a8b5
+-- generated: 3ca486e64bdf
 NS.RegisterNamedMob(131311, {
     name = "Unleashed Azerite",
     subtitle = "Azerite elemental",
@@ -48514,7 +47338,6 @@ NS.RegisterNamedMob(131311, {
         { "Status", "Killable" },
     },
     summary = [=[Unleashed Azerite are Azerite elementals encountered during the Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -48528,7 +47351,7 @@ NS.RegisterNamedMob(131311, {
 -- === END: 131311 ===
 
 -- === ENTRY: 139420 ===
--- generated: 65e7b337e93d
+-- generated: 613182e6198f
 NS.RegisterNamedMob(139420, {
     name = "Bog Defender Vaszash",
     subtitle = "Saurok",
@@ -48542,7 +47365,6 @@ NS.RegisterNamedMob(139420, {
         { "Status", "Killable" },
     },
     summary = [=[Bog Defender Vaszash is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277922,
@@ -48570,7 +47392,7 @@ NS.RegisterNamedMob(139420, {
 -- === END: 139420 ===
 
 -- === ENTRY: 135892 ===
--- generated: a2446e66dc53
+-- generated: b3b82b178e9c
 NS.RegisterNamedMob(135892, {
     name = "Unleashed Inferno",
     subtitle = "Unbound fire elemental",
@@ -48584,7 +47406,6 @@ NS.RegisterNamedMob(135892, {
         { "Status", "Killable" },
     },
     summary = [=[Unleashed Infernos are unbound fire elementals found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270246,
@@ -48605,7 +47426,7 @@ NS.RegisterNamedMob(135892, {
 -- === END: 135892 ===
 
 -- === ENTRY: 130307 ===
--- generated: b868d5e7b4d4
+-- generated: 29894dcc89e9
 NS.RegisterNamedMob(130307, {
     name = "Unstable Typhoon",
     subtitle = "Unbound water elemental",
@@ -48619,7 +47440,6 @@ NS.RegisterNamedMob(130307, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Typhoons are unbound water elementals found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -48638,7 +47458,7 @@ NS.RegisterNamedMob(130307, {
 -- === END: 130307 ===
 
 -- === ENTRY: 140113 ===
--- generated: 4781be9629e0
+-- generated: ef462c653163
 NS.RegisterNamedMob(140113, {
     name = "Venomlash",
     subtitle = "Scorpid",
@@ -48652,7 +47472,6 @@ NS.RegisterNamedMob(140113, {
         { "Status", "Killable" },
     },
     summary = [=[Venomlash is a scorpid located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275082,
@@ -48671,7 +47490,7 @@ NS.RegisterNamedMob(140113, {
 -- === END: 140113 ===
 
 -- === ENTRY: 139809 ===
--- generated: 36b22ac9c470
+-- generated: fd049aa67c2c
 NS.RegisterNamedMob(139809, {
     name = "Venture Acquisitions Specialist",
     subtitle = "Goblin · Venture Company",
@@ -48686,7 +47505,6 @@ NS.RegisterNamedMob(139809, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Acquisitions Specialist is a goblin located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277464,
@@ -48716,7 +47534,7 @@ NS.RegisterNamedMob(139809, {
 -- === END: 139809 ===
 
 -- === ENTRY: 139812 ===
--- generated: ce0c6d2792f8
+-- generated: 2acef4d47877
 NS.RegisterNamedMob(139812, {
     name = "Venture Producer",
     subtitle = "Goblin · Venture Company",
@@ -48731,7 +47549,6 @@ NS.RegisterNamedMob(139812, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Producer is a goblin located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277451,
@@ -48766,7 +47583,7 @@ NS.RegisterNamedMob(139812, {
 -- === END: 139812 ===
 
 -- === ENTRY: 138970 ===
--- generated: 50db99eb9162
+-- generated: e92b7f3238e4
 NS.RegisterNamedMob(138970, {
     name = "Vengeful Spirit (Island Expeditions)",
     subtitle = "Mogu · Zian-Ti",
@@ -48781,7 +47598,6 @@ NS.RegisterNamedMob(138970, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Spirits are mogu ghosts located on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274968,
@@ -48797,7 +47613,7 @@ NS.RegisterNamedMob(138970, {
 -- === END: 138970 ===
 
 -- === ENTRY: 139810 ===
--- generated: 1be499ca1c68
+-- generated: 51db0a0aab4f
 NS.RegisterNamedMob(139810, {
     name = "Venture Middle Manager",
     subtitle = "Goblin · Venture Company",
@@ -48812,7 +47628,6 @@ NS.RegisterNamedMob(139810, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Middle Manager is a goblin located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277462,
@@ -48846,7 +47661,7 @@ NS.RegisterNamedMob(139810, {
 -- === END: 139810 ===
 
 -- === ENTRY: 140357 ===
--- generated: a7f31716d7d7
+-- generated: 829caca8d07e
 NS.RegisterNamedMob(140357, {
     name = "Venomreaver (Island Expeditions)",
     subtitle = "Wind serpent",
@@ -48860,7 +47675,6 @@ NS.RegisterNamedMob(140357, {
         { "Status", "Killable" },
     },
     summary = [=[Venomreaver is a wind serpent located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275342,
@@ -48889,7 +47703,7 @@ NS.RegisterNamedMob(140357, {
 -- === END: 140357 ===
 
 -- === ENTRY: 131407 ===
--- generated: 0c287a60a481
+-- generated: 5962b159f760
 NS.RegisterNamedMob(131407, {
     name = "Venture Goon",
     subtitle = "Dwarf · Venture Company",
@@ -48904,7 +47718,6 @@ NS.RegisterNamedMob(131407, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Goons are dwarves that operate Profit-O-Matics on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277451,
@@ -48923,7 +47736,7 @@ NS.RegisterNamedMob(131407, {
 -- === END: 131407 ===
 
 -- === ENTRY: 139811 ===
--- generated: 9cde58a2b37c
+-- generated: 7ee18df07898
 NS.RegisterNamedMob(139811, {
     name = "Venture Sub-Lead",
     subtitle = "Goblin · Venture Company",
@@ -48938,7 +47751,6 @@ NS.RegisterNamedMob(139811, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Sub-Lead is a goblin located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -48975,7 +47787,7 @@ NS.RegisterNamedMob(139811, {
 -- === END: 139811 ===
 
 -- === ENTRY: 139210 ===
--- generated: c0645060ae90
+-- generated: 05375d9d90c7
 NS.RegisterNamedMob(139210, {
     name = "Venombulb",
     subtitle = "Spitter",
@@ -48989,7 +47801,6 @@ NS.RegisterNamedMob(139210, {
         { "Status", "Killable" },
     },
     summary = [=[Venombulb is a spitter located in Verdant Wilds in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278045,
@@ -49008,7 +47819,7 @@ NS.RegisterNamedMob(139210, {
 -- === END: 139210 ===
 
 -- === ENTRY: 136044 ===
--- generated: 731af9fd4897
+-- generated: 20bcd5b57df6
 NS.RegisterNamedMob(136044, {
     name = "Venomswell",
     subtitle = "Water elemental",
@@ -49022,7 +47833,6 @@ NS.RegisterNamedMob(136044, {
         { "Status", "Killable" },
     },
     summary = [=[Venomswell is a water elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270705,
@@ -49036,7 +47846,7 @@ NS.RegisterNamedMob(136044, {
 -- === END: 136044 ===
 
 -- === ENTRY: 131408 ===
--- generated: 78a2ffae0556
+-- generated: 5cbdc104421d
 NS.RegisterNamedMob(131408, {
     name = "Venture Muscle",
     subtitle = "Hobgoblin · Venture Company",
@@ -49051,7 +47861,6 @@ NS.RegisterNamedMob(131408, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Muscles are hobgoblins located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255523,
@@ -49075,7 +47884,7 @@ NS.RegisterNamedMob(131408, {
 -- === END: 131408 ===
 
 -- === ENTRY: 139806 ===
--- generated: 693f3f9ca4ac
+-- generated: 277643e4c28b
 NS.RegisterNamedMob(139806, {
     name = "Venture Demolitions Expert",
     subtitle = "Goblin · Venture Company",
@@ -49090,7 +47899,6 @@ NS.RegisterNamedMob(139806, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Demolitions Experts are goblins located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277462,
@@ -49116,7 +47924,7 @@ NS.RegisterNamedMob(139806, {
 -- === END: 139806 ===
 
 -- === ENTRY: 134900 ===
--- generated: 2fab382730dd
+-- generated: 88357f5c06bf
 NS.RegisterNamedMob(134900, {
     name = "Venomfang Spider (Island Expeditions)",
     subtitle = "Spider",
@@ -49130,7 +47938,6 @@ NS.RegisterNamedMob(134900, {
         { "Status", "Killable" },
     },
     summary = [=[Venomfang Spiders are spiders located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265722,
@@ -49144,7 +47951,7 @@ NS.RegisterNamedMob(134900, {
 -- === END: 134900 ===
 
 -- === ENTRY: 134899 ===
--- generated: 5fe813ddabca
+-- generated: b7387828a29d
 NS.RegisterNamedMob(134899, {
     name = "Venomfang Lurker",
     subtitle = "Spider",
@@ -49158,7 +47965,6 @@ NS.RegisterNamedMob(134899, {
         { "Status", "Killable" },
     },
     summary = [=[Venomfang Lurkers are spiders found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265722,
@@ -49172,7 +47978,7 @@ NS.RegisterNamedMob(134899, {
 -- === END: 134899 ===
 
 -- === ENTRY: 134898 ===
--- generated: ac1454b7d007
+-- generated: d4e0e298c507
 NS.RegisterNamedMob(134898, {
     name = "Venomfang Recluse",
     subtitle = "Spider",
@@ -49186,7 +47992,6 @@ NS.RegisterNamedMob(134898, {
         { "Status", "Killable" },
     },
     summary = [=[Venomfang Recluses are spiders found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265720,
@@ -49200,7 +48005,7 @@ NS.RegisterNamedMob(134898, {
 -- === END: 134898 ===
 
 -- === ENTRY: 132740 ===
--- generated: b0e07597795e
+-- generated: 2beb142a2b59
 NS.RegisterNamedMob(132740, {
     name = "Venomscale Hydra",
     subtitle = "Hydra",
@@ -49214,7 +48019,6 @@ NS.RegisterNamedMob(132740, {
         { "Status", "Killable" },
     },
     summary = [=[Venomscale Hydras are hydras found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254920,
@@ -49228,7 +48032,7 @@ NS.RegisterNamedMob(132740, {
 -- === END: 132740 ===
 
 -- === ENTRY: 131411 ===
--- generated: db1db997b2ca
+-- generated: 01d47877781f
 NS.RegisterNamedMob(131411, {
     name = "Venomscale Monitor",
     subtitle = "Hydra",
@@ -49242,7 +48046,6 @@ NS.RegisterNamedMob(131411, {
         { "Status", "Killable" },
     },
     summary = [=[Venomscale Monitors are hydras found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266129,
@@ -49256,7 +48059,7 @@ NS.RegisterNamedMob(131411, {
 -- === END: 131411 ===
 
 -- === ENTRY: 139804 ===
--- generated: 0064e9579d0a
+-- generated: 1c054a0a7c45
 NS.RegisterNamedMob(139804, {
     name = "Venture Inspector",
     subtitle = "Gnome · Venture Company",
@@ -49271,7 +48074,6 @@ NS.RegisterNamedMob(139804, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Inspectors are gnomes found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277451,
@@ -49290,7 +48092,7 @@ NS.RegisterNamedMob(139804, {
 -- === END: 139804 ===
 
 -- === ENTRY: 139203 ===
--- generated: 03d6c4200626
+-- generated: 277c593d54b0
 NS.RegisterNamedMob(139203, {
     name = "Verdant Treant",
     subtitle = "Treant",
@@ -49304,7 +48106,6 @@ NS.RegisterNamedMob(139203, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Treants are treants located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278182,
@@ -49330,7 +48131,7 @@ NS.RegisterNamedMob(139203, {
 -- === END: 139203 ===
 
 -- === ENTRY: 140697 ===
--- generated: fa61d28a55ec
+-- generated: f1cc2afcf351
 NS.RegisterNamedMob(140697, {
     name = "Vile Asp",
     subtitle = "Snake",
@@ -49344,7 +48145,6 @@ NS.RegisterNamedMob(140697, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Asp is a snake located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275752,
@@ -49372,7 +48172,7 @@ NS.RegisterNamedMob(140697, {
 -- === END: 140697 ===
 
 -- === ENTRY: 138654 ===
--- generated: 3bc1b87c329e
+-- generated: afdf8c923f12
 NS.RegisterNamedMob(138654, {
     name = "Vestar of the Tattered Sail",
     subtitle = "Kvaldir",
@@ -49386,7 +48186,6 @@ NS.RegisterNamedMob(138654, {
         { "Status", "Killable" },
     },
     summary = [=[Vestar of the Tattered Sail is a kvaldir located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277043,
@@ -49425,7 +48224,7 @@ NS.RegisterNamedMob(138654, {
 -- === END: 138654 ===
 
 -- === ENTRY: 135043 ===
--- generated: c9d91318aeaa
+-- generated: 6742537e3e67
 NS.RegisterNamedMob(135043, {
     name = "Vicious Vicejaw",
     subtitle = "Crocolisk",
@@ -49439,7 +48238,6 @@ NS.RegisterNamedMob(135043, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Vicejaw is a crocolisk located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -49453,7 +48251,7 @@ NS.RegisterNamedMob(135043, {
 -- === END: 135043 ===
 
 -- === ENTRY: 135834 ===
--- generated: 4272e43ac4ab
+-- generated: d8458d0e798e
 NS.RegisterNamedMob(135834, {
     name = "Vile Cloud",
     subtitle = "Bound air elemental",
@@ -49467,7 +48265,6 @@ NS.RegisterNamedMob(135834, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Cloud is a bound air elemental located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270030,
@@ -49483,7 +48280,7 @@ NS.RegisterNamedMob(135834, {
 -- === END: 135834 ===
 
 -- === ENTRY: 138433 ===
--- generated: d1056e874bb4
+-- generated: 8a215bb4732f
 NS.RegisterNamedMob(138433, {
     name = "Tidemistress Vessana",
     subtitle = "Naga · Spitefin",
@@ -49498,7 +48295,6 @@ NS.RegisterNamedMob(138433, {
         { "Status", "Killable" },
     },
     summary = [=[Tidemistress Vessana is a naga who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -49531,7 +48327,7 @@ NS.RegisterNamedMob(138433, {
 -- === END: 138433 ===
 
 -- === ENTRY: 140098 ===
--- generated: e340872423b0
+-- generated: 303883166be7
 NS.RegisterNamedMob(140098, {
     name = "Vicious Scarhide",
     subtitle = "Boar",
@@ -49545,7 +48341,6 @@ NS.RegisterNamedMob(140098, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Scarhide is a boar located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -49564,7 +48359,7 @@ NS.RegisterNamedMob(140098, {
 -- === END: 140098 ===
 
 -- === ENTRY: 151840 ===
--- generated: 8ef21e71059a
+-- generated: 5b42839ec8c6
 NS.RegisterNamedMob(151840, {
     name = "Vile Soul",
     subtitle = "Orc · Old Horde",
@@ -49579,7 +48374,6 @@ NS.RegisterNamedMob(151840, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Souls are brown-skinned orc ghosts located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -49612,7 +48406,7 @@ NS.RegisterNamedMob(151840, {
 -- === END: 151840 ===
 
 -- === ENTRY: 151902 ===
--- generated: 81f6650cf294
+-- generated: 1cb8d0d71eda
 NS.RegisterNamedMob(151902, {
     name = "Vile Spirit (Crestfall)",
     subtitle = "Orc · Old Horde",
@@ -49627,7 +48421,6 @@ NS.RegisterNamedMob(151902, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Spirits are brown-skinned orc ghosts located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294458,
@@ -49658,7 +48451,7 @@ NS.RegisterNamedMob(151902, {
 -- === END: 151902 ===
 
 -- === ENTRY: 138444 ===
--- generated: 4ef709086183
+-- generated: fb26da550e04
 NS.RegisterNamedMob(138444, {
     name = "General Vesparak",
     subtitle = "Naga · Spitefin",
@@ -49673,7 +48466,6 @@ NS.RegisterNamedMob(138444, {
         { "Status", "Killable" },
     },
     summary = [=[General Vesparak is a naga located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -49706,7 +48498,7 @@ NS.RegisterNamedMob(138444, {
 -- === END: 138444 ===
 
 -- === ENTRY: 139807 ===
--- generated: 0fcce9cd5b99
+-- generated: 57916789e1c4
 NS.RegisterNamedMob(139807, {
     name = "Venture Surveyor",
     subtitle = "Venture Company",
@@ -49719,7 +48511,6 @@ NS.RegisterNamedMob(139807, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Surveyors are found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277451,
@@ -49733,7 +48524,7 @@ NS.RegisterNamedMob(139807, {
 -- === END: 139807 ===
 
 -- === ENTRY: 130639 ===
--- generated: 5e7c4e05043d
+-- generated: 20baea5c2134
 NS.RegisterNamedMob(130639, {
     name = "Vicejaw Chomper",
     subtitle = "Crocolisk",
@@ -49747,7 +48538,6 @@ NS.RegisterNamedMob(130639, {
         { "Status", "Killable" },
     },
     summary = [=[Vicejaw Chompers are crocolisks found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266286,
@@ -49761,7 +48551,7 @@ NS.RegisterNamedMob(130639, {
 -- === END: 130639 ===
 
 -- === ENTRY: 130638 ===
--- generated: 9bc88d0f2960
+-- generated: 7fa0e94887c1
 NS.RegisterNamedMob(130638, {
     name = "Vicejaw Crocolisk",
     subtitle = "Crocolisk",
@@ -49775,7 +48565,6 @@ NS.RegisterNamedMob(130638, {
         { "Status", "Killable" },
     },
     summary = [=[Vicejaw Crocolisks are crocolisks found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -49789,7 +48578,7 @@ NS.RegisterNamedMob(130638, {
 -- === END: 130638 ===
 
 -- === ENTRY: 130640 ===
--- generated: 4f78604c395d
+-- generated: 556cbe3d7312
 NS.RegisterNamedMob(130640, {
     name = "Vicejaw Sawtooth",
     subtitle = "Crocolisk",
@@ -49803,7 +48592,6 @@ NS.RegisterNamedMob(130640, {
         { "Status", "Killable" },
     },
     summary = [=[Vicejaw Sawtooths are crocolisks found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -49817,7 +48605,7 @@ NS.RegisterNamedMob(130640, {
 -- === END: 130640 ===
 
 -- === ENTRY: 139223 ===
--- generated: 773aecc342cb
+-- generated: 496b89e3d679
 NS.RegisterNamedMob(139223, {
     name = "Verdant Dryad",
     subtitle = "Dryad",
@@ -49831,7 +48619,6 @@ NS.RegisterNamedMob(139223, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Dryads are dryads found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278178,
@@ -49847,7 +48634,7 @@ NS.RegisterNamedMob(139223, {
 -- === END: 139223 ===
 
 -- === ENTRY: 139200 ===
--- generated: aa9adc60f679
+-- generated: 7b047b3b7ed2
 NS.RegisterNamedMob(139200, {
     name = "Verdant Flytrap",
     subtitle = "Lasher",
@@ -49861,7 +48648,6 @@ NS.RegisterNamedMob(139200, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Flytraps are lashers found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278052,
@@ -49885,7 +48671,7 @@ NS.RegisterNamedMob(139200, {
 -- === END: 139200 ===
 
 -- === ENTRY: 139222 ===
--- generated: 06fab87b8b57
+-- generated: 429024264bcd
 NS.RegisterNamedMob(139222, {
     name = "Verdant Keeper",
     subtitle = "Keeper of the grove",
@@ -49899,7 +48685,6 @@ NS.RegisterNamedMob(139222, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Keepers are keepers of the grove found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278175,
@@ -49922,7 +48707,7 @@ NS.RegisterNamedMob(139222, {
 -- === END: 139222 ===
 
 -- === ENTRY: 139197 ===
--- generated: 8ad7f17cb591
+-- generated: e2fd6fdd5a6a
 NS.RegisterNamedMob(139197, {
     name = "Verdant Lasher",
     subtitle = "Lasher",
@@ -49936,7 +48721,6 @@ NS.RegisterNamedMob(139197, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Lashers are lashers found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278056,
@@ -49950,7 +48734,7 @@ NS.RegisterNamedMob(139197, {
 -- === END: 139197 ===
 
 -- === ENTRY: 139199 ===
--- generated: 5b5c3d509f7c
+-- generated: 87c94dcdadb3
 NS.RegisterNamedMob(139199, {
     name = "Verdant Spitter",
     subtitle = "Spitter",
@@ -49964,7 +48748,6 @@ NS.RegisterNamedMob(139199, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Spitters are spitters found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278188,
@@ -49983,7 +48766,7 @@ NS.RegisterNamedMob(139199, {
 -- === END: 139199 ===
 
 -- === ENTRY: 139202 ===
--- generated: 7f0ed353f6ff
+-- generated: 8a3641b9fa2c
 NS.RegisterNamedMob(139202, {
     name = "Verdant Tender",
     subtitle = "Treant",
@@ -49997,7 +48780,6 @@ NS.RegisterNamedMob(139202, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Tenders are treants found at the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278182,
@@ -50021,7 +48803,7 @@ NS.RegisterNamedMob(139202, {
 -- === END: 139202 ===
 
 -- === ENTRY: 140156 ===
--- generated: a607148b2eed
+-- generated: c92bfb1cd3f4
 NS.RegisterNamedMob(140156, {
     name = "Vilemaw",
     subtitle = "Plagued bear",
@@ -50035,7 +48817,6 @@ NS.RegisterNamedMob(140156, {
         { "Status", "Killable" },
     },
     summary = [=[Vilemaw is a plagued bear located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275087,
@@ -50068,7 +48849,7 @@ NS.RegisterNamedMob(140156, {
 -- === END: 140156 ===
 
 -- === ENTRY: 140559 ===
--- generated: 06d24c6e63e8
+-- generated: c8741650d86b
 NS.RegisterNamedMob(140559, {
     name = "Volcanor",
     subtitle = "Hell hound",
@@ -50082,7 +48863,6 @@ NS.RegisterNamedMob(140559, {
         { "Status", "Killable" },
     },
     summary = [=[Volcanor is a hell hound located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275452,
@@ -50110,7 +48890,7 @@ NS.RegisterNamedMob(140559, {
 -- === END: 140559 ===
 
 -- === ENTRY: 139389 ===
--- generated: 0cf466c037d8
+-- generated: 6930e1db6595
 NS.RegisterNamedMob(139389, {
     name = "Steelscale Volshasis",
     subtitle = "Saurok · Slitherblade clan",
@@ -50125,7 +48905,6 @@ NS.RegisterNamedMob(139389, {
         { "Status", "Killable" },
     },
     summary = [=[Steelscale Volshasis is a saurok of the Slitherblade clan encountered in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -50164,7 +48943,7 @@ NS.RegisterNamedMob(139389, {
 -- === END: 139389 ===
 
 -- === ENTRY: 134932 ===
--- generated: 8766b87e23fc
+-- generated: 75adc55ccec5
 NS.RegisterNamedMob(134932, {
     name = "Vileweb Broodqueen",
     subtitle = "Spider",
@@ -50178,7 +48957,6 @@ NS.RegisterNamedMob(134932, {
         { "Status", "Killable" },
     },
     summary = [=[Vileweb Broodqueen is a spider encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265720,
@@ -50197,7 +48975,7 @@ NS.RegisterNamedMob(134932, {
 -- === END: 134932 ===
 
 -- === ENTRY: 147965 ===
--- generated: b0353bded67a
+-- generated: 63525527e893
 NS.RegisterNamedMob(147965, {
     name = "Volatile Azerite (Azerite elemental)",
     subtitle = "Azerite elemental",
@@ -50211,7 +48989,6 @@ NS.RegisterNamedMob(147965, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Azerite are Azerite elementals located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -50237,7 +49014,7 @@ NS.RegisterNamedMob(147965, {
 -- === END: 147965 ===
 
 -- === ENTRY: 139410 ===
--- generated: 81856169d42f
+-- generated: a4fe772e7d3d
 NS.RegisterNamedMob(139410, {
     name = "Visz the Silent Blade",
     subtitle = "Saurok",
@@ -50251,7 +49028,6 @@ NS.RegisterNamedMob(139410, {
         { "Status", "Killable" },
     },
     summary = [=[Visz the Silent Blade is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277989,
@@ -50289,7 +49065,7 @@ NS.RegisterNamedMob(139410, {
 -- === END: 139410 ===
 
 -- === ENTRY: 134821 ===
--- generated: d6b588a31419
+-- generated: 934ee7f07751
 NS.RegisterNamedMob(134821, {
     name = "Vilegaze Petrifier",
     subtitle = "Basilisk",
@@ -50303,7 +49079,6 @@ NS.RegisterNamedMob(134821, {
         { "Status", "Killable" },
     },
     summary = [=[Vilegaze Petrifiers are basilisks located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258371,
@@ -50322,7 +49097,7 @@ NS.RegisterNamedMob(134821, {
 -- === END: 134821 ===
 
 -- === ENTRY: 139212 ===
--- generated: a201f65913bf
+-- generated: b92f6c87f644
 NS.RegisterNamedMob(139212, {
     name = "Vinelash",
     subtitle = "Lasher",
@@ -50336,7 +49111,6 @@ NS.RegisterNamedMob(139212, {
         { "Status", "Killable" },
     },
     summary = [=[Vinelash is a lasher located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278052,
@@ -50365,7 +49139,7 @@ NS.RegisterNamedMob(139212, {
 -- === END: 139212 ===
 
 -- === ENTRY: 139416 ===
--- generated: 56f62cb8c340
+-- generated: aa8714366d67
 NS.RegisterNamedMob(139416, {
     name = "Volshas",
     subtitle = "Saurok",
@@ -50379,7 +49153,6 @@ NS.RegisterNamedMob(139416, {
         { "Status", "Killable" },
     },
     summary = [=[Volshas is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -50419,7 +49192,7 @@ NS.RegisterNamedMob(139416, {
 -- === END: 139416 ===
 
 -- === ENTRY: 135932 ===
--- generated: b23dd33c0a5e
+-- generated: 903c34398a4e
 NS.RegisterNamedMob(135932, {
     name = "Volcanar",
     subtitle = "Molten giant",
@@ -50433,7 +49206,6 @@ NS.RegisterNamedMob(135932, {
         { "Status", "Killable" },
     },
     summary = [=[Volcanar is a molten giant located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270264,
@@ -50454,7 +49226,7 @@ NS.RegisterNamedMob(135932, {
 -- === END: 135932 ===
 
 -- === ENTRY: 137292 ===
--- generated: 7bb9300fdffe
+-- generated: a5845550a673
 NS.RegisterNamedMob(137292, {
     name = "Astralite Visara",
     subtitle = "Nightborne · The Highborne",
@@ -50472,7 +49244,6 @@ NS.RegisterNamedMob(137292, {
     summary = [=[
         Astralite Visara is a nightborne located in the Port of Zandalar in Dazar'alor. She is a member of the The Highborne island expedition team.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262799,
@@ -50540,7 +49311,7 @@ NS.RegisterNamedMob(137292, {
 -- === END: 137292 ===
 
 -- === ENTRY: 134912 ===
--- generated: e7acf3dfe694
+-- generated: 729974beea97
 NS.RegisterNamedMob(134912, {
     name = "Violet Creeper",
     subtitle = "Spider",
@@ -50554,7 +49325,6 @@ NS.RegisterNamedMob(134912, {
         { "Status", "Killable" },
     },
     summary = [=[Violet Creeper is a spider located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265722,
@@ -50568,7 +49338,7 @@ NS.RegisterNamedMob(134912, {
 -- === END: 134912 ===
 
 -- === ENTRY: 149338 ===
--- generated: f1abebc32635
+-- generated: f2da3e3ae23d
 NS.RegisterNamedMob(149338, {
     name = "Volatile Azerite (oozeling)",
     subtitle = "Ooze",
@@ -50582,7 +49352,6 @@ NS.RegisterNamedMob(149338, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Azerite is an Azerite elemental oozeling located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -50601,7 +49370,7 @@ NS.RegisterNamedMob(149338, {
 -- === END: 149338 ===
 
 -- === ENTRY: 149341 ===
--- generated: 1c9399d04b5c
+-- generated: 40744893f546
 NS.RegisterNamedMob(149341, {
     name = "Vitrified Azerite",
     subtitle = "Named Creature",
@@ -50613,7 +49382,6 @@ NS.RegisterNamedMob(149341, {
         { "Status", "Killable" },
     },
     summary = [=[Vitrified Azerite is an Azerite elemental oozeling located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -50637,7 +49405,7 @@ NS.RegisterNamedMob(149341, {
 -- === END: 149341 ===
 
 -- === ENTRY: 136855 ===
--- generated: e9f8d5b448bc
+-- generated: 94a45101f42a
 NS.RegisterNamedMob(136855, {
     name = "Molten Vordo",
     subtitle = "Yaungol · Gulan tribe",
@@ -50652,7 +49420,6 @@ NS.RegisterNamedMob(136855, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Vordo is a yaungol located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244880,
@@ -50678,7 +49445,7 @@ NS.RegisterNamedMob(136855, {
 -- === END: 136855 ===
 
 -- === ENTRY: 138569 ===
--- generated: 2ef2fbf36d68
+-- generated: 9ea3b7f42c79
 NS.RegisterNamedMob(138569, {
     name = "Harbinger Vor'zzyx",
     subtitle = "N'raqi",
@@ -50692,7 +49459,6 @@ NS.RegisterNamedMob(138569, {
         { "Status", "Killable" },
     },
     summary = [=[Harbinger Vor'zzyx is a n'raqi located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -50743,7 +49509,7 @@ NS.RegisterNamedMob(135763, {
 -- === END: 135763 ===
 
 -- === ENTRY: 138849 ===
--- generated: 80812a3d7054
+-- generated: 558bff869a0e
 NS.RegisterNamedMob(138849, {
     name = "Hivelord Vix'ick",
     subtitle = "Mantid · Zara'thik",
@@ -50758,7 +49524,6 @@ NS.RegisterNamedMob(138849, {
         { "Status", "Killable" },
     },
     summary = [=[Hivelord Vix'ick is a mantid located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276878,
@@ -50796,7 +49561,7 @@ NS.RegisterNamedMob(138849, {
 -- === END: 138849 ===
 
 -- === ENTRY: 134935 ===
--- generated: 0ab53cbd7877
+-- generated: 6e64ede6340d
 NS.RegisterNamedMob(134935, {
     name = "Mother Vishis",
     subtitle = "Spider",
@@ -50810,7 +49575,6 @@ NS.RegisterNamedMob(134935, {
         { "Status", "Killable" },
     },
     summary = [=[Mother Vishis is a spider located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265722,
@@ -50854,7 +49618,7 @@ NS.RegisterNamedMob(138562, {
 -- === END: 138562 ===
 
 -- === ENTRY: 139862 ===
--- generated: 4ebbecdc707d
+-- generated: 56e8d8971396
 NS.RegisterNamedMob(139862, {
     name = "Voru'kar Spitter",
     subtitle = "Nerubian flyer · Voru'kar",
@@ -50869,7 +49633,6 @@ NS.RegisterNamedMob(139862, {
         { "Status", "Killable" },
     },
     summary = [=[Voru'kar Spitters are nerubian flyers located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244803,
@@ -50883,7 +49646,7 @@ NS.RegisterNamedMob(139862, {
 -- === END: 139862 ===
 
 -- === ENTRY: 140546 ===
--- generated: 804670586880
+-- generated: 061efb2f44fa
 NS.RegisterNamedMob(140546, {
     name = "Broodqueen Vyl'tilac",
     subtitle = "Fire spider",
@@ -50898,7 +49661,6 @@ NS.RegisterNamedMob(140546, {
         { "Status", "Killable" },
     },
     summary = [=[Broodqueen Vyl'tilac is a fire spider encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275343,
@@ -50921,7 +49683,7 @@ NS.RegisterNamedMob(140546, {
 -- === END: 140546 ===
 
 -- === ENTRY: 139861 ===
--- generated: 67c8434513e1
+-- generated: f9470ddc7ad1
 NS.RegisterNamedMob(139861, {
     name = "Voru'kar Flyer",
     subtitle = "Nerubian flyer · Voru'kar",
@@ -50936,7 +49698,6 @@ NS.RegisterNamedMob(139861, {
         { "Status", "Killable" },
     },
     summary = [=[Voru'kar Flyers are nerubian flyers located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275346,
@@ -50950,7 +49711,7 @@ NS.RegisterNamedMob(139861, {
 -- === END: 139861 ===
 
 -- === ENTRY: 139858 ===
--- generated: 9351ff7e5a80
+-- generated: aae96c198a35
 NS.RegisterNamedMob(139858, {
     name = "Voru'kar Infector",
     subtitle = "Threadling · Voru'kar",
@@ -50965,7 +49726,6 @@ NS.RegisterNamedMob(139858, {
         { "Status", "Killable" },
     },
     summary = [=[Voru'kar Infectors are threadlings located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275752,
@@ -50986,7 +49746,7 @@ NS.RegisterNamedMob(139858, {
 -- === END: 139858 ===
 
 -- === ENTRY: 139870 ===
--- generated: a1f977ccd556
+-- generated: 05a7e9fd500f
 NS.RegisterNamedMob(139870, {
     name = "Voru'kar Swarmguard",
     subtitle = "Nerubian · Voru'kar",
@@ -51001,7 +49761,6 @@ NS.RegisterNamedMob(139870, {
         { "Status", "Killable" },
     },
     summary = [=[Voru'kar Swarmguards are nerubians located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265735,
@@ -51020,7 +49779,7 @@ NS.RegisterNamedMob(139870, {
 -- === END: 139870 ===
 
 -- === ENTRY: 138513 ===
--- generated: a72f21ad22d0
+-- generated: c8d7a78286d9
 NS.RegisterNamedMob(138513, {
     name = "Vyrantion",
     subtitle = "Twilight dragon",
@@ -51034,7 +49793,6 @@ NS.RegisterNamedMob(138513, {
         { "Status", "Killable" },
     },
     summary = [=[Vyrantion is a twilight dragon that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274972,
@@ -51070,7 +49828,7 @@ NS.RegisterNamedMob(138513, {
 -- === END: 138513 ===
 
 -- === ENTRY: 139889 ===
--- generated: 817cbbdcc5e2
+-- generated: 39344622c2a3
 NS.RegisterNamedMob(139889, {
     name = "Vorus'arak",
     subtitle = "Nerubian spiderlord · Voru'kar",
@@ -51091,7 +49849,6 @@ NS.RegisterNamedMob(139889, {
 
         During the Fourth War in 33 ADP, Alliance and the Horde adventurers encountered Vorus'arak during the Island Expeditions, and eventually defeated him. When the heroes brought Vorus'arak's Carapace to Kilix the Unraveler in Dragonblight, the nerubian sage thanked them for helping to preserve the history of their people.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276669,
@@ -51123,7 +49880,7 @@ NS.RegisterNamedMob(139889, {
 -- === END: 139889 ===
 
 -- === ENTRY: 139868 ===
--- generated: def3f439ca04
+-- generated: 8969657406d5
 NS.RegisterNamedMob(139868, {
     name = "Voru'kar Nerubian",
     subtitle = "Nerubian · Voru'kar",
@@ -51138,7 +49895,6 @@ NS.RegisterNamedMob(139868, {
         { "Status", "Killable" },
     },
     summary = [=[Voru'kar Nerubians are nerubians located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244803,
@@ -51157,7 +49913,7 @@ NS.RegisterNamedMob(139868, {
 -- === END: 139868 ===
 
 -- === ENTRY: 139869 ===
--- generated: 217d355a008f
+-- generated: 29838bdc0a49
 NS.RegisterNamedMob(139869, {
     name = "Voru'kar Web Winder",
     subtitle = "Nerubian sage · Voru'kar",
@@ -51172,7 +49928,6 @@ NS.RegisterNamedMob(139869, {
         { "Status", "Killable" },
     },
     summary = [=[Voru'kar Web Winders are nerubian sages located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274755,
@@ -51191,7 +49946,7 @@ NS.RegisterNamedMob(139869, {
 -- === END: 139869 ===
 
 -- === ENTRY: 138563 ===
--- generated: b395ad02a2a0
+-- generated: 2c6c439cd94d
 NS.RegisterNamedMob(138563, {
     name = "Vudax",
     subtitle = "N'raqi",
@@ -51205,7 +49960,6 @@ NS.RegisterNamedMob(138563, {
         { "Status", "Killable" },
     },
     summary = [=[Vudax is an n'raqi that can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250505,
@@ -51260,7 +50014,7 @@ NS.RegisterNamedMob(139892, {
 -- === END: 139892 ===
 
 -- === ENTRY: 139860 ===
--- generated: a578251b40f9
+-- generated: ba90b7dda898
 NS.RegisterNamedMob(139860, {
     name = "Voru'kar Skitterer",
     subtitle = "Threadling · Voru'kar",
@@ -51275,7 +50029,6 @@ NS.RegisterNamedMob(139860, {
         { "Status", "Killable" },
     },
     summary = [=[Voru'kar Skitterers are threadlings located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265725,
@@ -51289,7 +50042,7 @@ NS.RegisterNamedMob(139860, {
 -- === END: 139860 ===
 
 -- === ENTRY: 134805 ===
--- generated: 586b342c9b0b
+-- generated: b450f5d358b5
 NS.RegisterNamedMob(134805, {
     name = "Wandering Behemoth",
     subtitle = "Dragon turtle",
@@ -51303,7 +50056,6 @@ NS.RegisterNamedMob(134805, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Behemoth is a dragon turtle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250214,
@@ -51327,7 +50079,7 @@ NS.RegisterNamedMob(134805, {
 -- === END: 134805 ===
 
 -- === ENTRY: 126095 ===
--- generated: 37c2c8e00d7f
+-- generated: 1a6607087db6
 NS.RegisterNamedMob(126095, {
     name = "Vyliss",
     subtitle = "Saurok · Slitherblade clan",
@@ -51342,7 +50094,6 @@ NS.RegisterNamedMob(126095, {
         { "Status", "Killable" },
     },
     summary = [=[Vyliss is a saurok of the Slitherblade clan encountered in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250360,
@@ -51376,7 +50127,7 @@ NS.RegisterNamedMob(126095, {
 -- === END: 126095 ===
 
 -- === ENTRY: 141057 ===
--- generated: 79ea8dcaaeae
+-- generated: 822098c95c8b
 NS.RegisterNamedMob(141057, {
     name = "Tide Lord Vorshasz",
     subtitle = "Naga lord · Spitefin",
@@ -51391,7 +50142,6 @@ NS.RegisterNamedMob(141057, {
         { "Status", "Killable" },
     },
     summary = [=[Tide Lord Vorshasz is a naga lord located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -51431,7 +50181,7 @@ NS.RegisterNamedMob(141057, {
 -- === END: 141057 ===
 
 -- === ENTRY: 140329 ===
--- generated: f4b62df89637
+-- generated: 7a95592af324
 NS.RegisterNamedMob(140329, {
     name = "Vy'lix the Corpse-Mauler",
     subtitle = "Beetle",
@@ -51445,7 +50195,6 @@ NS.RegisterNamedMob(140329, {
         { "Status", "Killable" },
     },
     summary = [=[Vy'lix the Corpse-Mauler is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275174,
@@ -51473,7 +50222,7 @@ NS.RegisterNamedMob(140329, {
 -- === END: 140329 ===
 
 -- === ENTRY: 138508 ===
--- generated: 8ad36d645c8d
+-- generated: 6bf46f19b5e3
 NS.RegisterNamedMob(138508, {
     name = "Unbreakable Vortax",
     subtitle = "Twilight dragonspawn · Twilight dragonflight",
@@ -51488,7 +50237,6 @@ NS.RegisterNamedMob(138508, {
         { "Status", "Killable" },
     },
     summary = [=[Unbreakable Vortax is a twilight dragonspawn located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -51514,7 +50262,7 @@ NS.RegisterNamedMob(138508, {
 -- === END: 138508 ===
 
 -- === ENTRY: 136860 ===
--- generated: 8d2d0e667f85
+-- generated: acc14bb458c7
 NS.RegisterNamedMob(136860, {
     name = "Tracker Vu'ka",
     subtitle = "Sand troll · Sandscalp tribe",
@@ -51529,7 +50277,6 @@ NS.RegisterNamedMob(136860, {
         { "Status", "Killable" },
     },
     summary = [=[Tracker Vu'ka is a sand troll located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274801,
@@ -51557,7 +50304,7 @@ NS.RegisterNamedMob(136860, {
 -- === END: 136860 ===
 
 -- === ENTRY: 139867 ===
--- generated: 699aa209f93a
+-- generated: 9ab4fe8dc6cb
 NS.RegisterNamedMob(139867, {
     name = "Voru'kar Venomancer",
     subtitle = "Nerubian · Voru'kar",
@@ -51572,7 +50319,6 @@ NS.RegisterNamedMob(139867, {
         { "Status", "Killable" },
     },
     summary = [=[Voru'kar Venomancers are nerubian venomancers located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265720,
@@ -51586,7 +50332,7 @@ NS.RegisterNamedMob(139867, {
 -- === END: 139867 ===
 
 -- === ENTRY: 138477 ===
--- generated: 8ed606520c93
+-- generated: 74c172b30dc4
 NS.RegisterNamedMob(138477, {
     name = "Talonguard Vrykiss",
     subtitle = "Black drakonid · Black dragonflight",
@@ -51601,7 +50347,6 @@ NS.RegisterNamedMob(138477, {
         { "Status", "Killable" },
     },
     summary = [=[Talonguard Vrykiss is a black drakonid located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270285,
@@ -51629,7 +50374,7 @@ NS.RegisterNamedMob(138477, {
 -- === END: 138477 ===
 
 -- === ENTRY: 145372 ===
--- generated: d8a6dbde1617
+-- generated: a2ac0409662f
 NS.RegisterNamedMob(145372, {
     name = "Wild Mooncaller",
     subtitle = "Worgen",
@@ -51643,7 +50388,6 @@ NS.RegisterNamedMob(145372, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Mooncallers are worgen who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -51657,7 +50401,7 @@ NS.RegisterNamedMob(145372, {
 -- === END: 145372 ===
 
 -- === ENTRY: 145399 ===
--- generated: 2760c4659215
+-- generated: 225682b9a1fa
 NS.RegisterNamedMob(145399, {
     name = "Wild Starcaller",
     subtitle = "Worgen",
@@ -51673,7 +50417,6 @@ NS.RegisterNamedMob(145399, {
     summary = [=[
         Wild Starcallers are worgen located on the Havenswood, Dread Chain, Rotting Mire, and Jorundall isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277921,
@@ -51692,7 +50435,7 @@ NS.RegisterNamedMob(145399, {
 -- === END: 145399 ===
 
 -- === ENTRY: 151833 ===
--- generated: b1e364557bb9
+-- generated: 976499629540
 NS.RegisterNamedMob(151833, {
     name = "Wandering Soul (Crestfall)",
     subtitle = "Orc · Old Horde",
@@ -51707,7 +50450,6 @@ NS.RegisterNamedMob(151833, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Souls are brown-skinned orc ghosts located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294514,
@@ -51723,7 +50465,7 @@ NS.RegisterNamedMob(151833, {
 -- === END: 151833 ===
 
 -- === ENTRY: 139004 ===
--- generated: d25d27c774c1
+-- generated: 0319779e4dcf
 NS.RegisterNamedMob(139004, {
     name = "Wildlands Shaman",
     subtitle = "Furbolg · Wildlands tribe",
@@ -51738,7 +50480,6 @@ NS.RegisterNamedMob(139004, {
         { "Status", "Killable" },
     },
     summary = [=[Wildlands Shaman are furbolgs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182854,
@@ -51757,7 +50498,7 @@ NS.RegisterNamedMob(139004, {
 -- === END: 139004 ===
 
 -- === ENTRY: 151876 ===
--- generated: 70b667e3b658
+-- generated: 6c3d325a0661
 NS.RegisterNamedMob(151876, {
     name = "Wandering Spirit (Crestfall)",
     subtitle = "Orc · Old Horde",
@@ -51772,7 +50513,6 @@ NS.RegisterNamedMob(151876, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Spirits are brown-skinned orc ghosts located on Crestfall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294453,
@@ -51786,7 +50526,7 @@ NS.RegisterNamedMob(151876, {
 -- === END: 151876 ===
 
 -- === ENTRY: 146247 ===
--- generated: b1801b2ccb8f
+-- generated: 59ae30c10d20
 NS.RegisterNamedMob(146247, {
     name = "White Death",
     subtitle = "Ravager wasp",
@@ -51800,7 +50540,6 @@ NS.RegisterNamedMob(146247, {
         { "Status", "Killable" },
     },
     summary = [=[White Death is a ravager wasp located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -51826,7 +50565,7 @@ NS.RegisterNamedMob(146247, {
 -- === END: 146247 ===
 
 -- === ENTRY: 138442 ===
--- generated: 8201f6ebc7fb
+-- generated: 9b16a49ce93f
 NS.RegisterNamedMob(138442, {
     name = "Wavebreaker",
     subtitle = "Naga brute · Spitefin",
@@ -51841,7 +50580,6 @@ NS.RegisterNamedMob(138442, {
         { "Status", "Killable" },
     },
     summary = [=[Wavebreaker is a naga brute who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -51871,7 +50609,7 @@ NS.RegisterNamedMob(138442, {
 -- === END: 138442 ===
 
 -- === ENTRY: 134766 ===
--- generated: c98734c13955
+-- generated: b575d1a8b4f1
 NS.RegisterNamedMob(134766, {
     name = "Wavespitter",
     subtitle = "Crab",
@@ -51885,7 +50623,6 @@ NS.RegisterNamedMob(134766, {
         { "Status", "Killable" },
     },
     summary = [=[Wavespitter is a crab located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255499,
@@ -51904,7 +50641,7 @@ NS.RegisterNamedMob(134766, {
 -- === END: 134766 ===
 
 -- === ENTRY: 140270 ===
--- generated: 573f9f605973
+-- generated: 66dff5f130f9
 NS.RegisterNamedMob(140270, {
     name = "Wilderbuck",
     subtitle = "Stag",
@@ -51918,7 +50655,6 @@ NS.RegisterNamedMob(140270, {
         { "Status", "Killable" },
     },
     summary = [=[Wilderbuck is a stag located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272441,
@@ -51937,7 +50673,7 @@ NS.RegisterNamedMob(140270, {
 -- === END: 140270 ===
 
 -- === ENTRY: 130298 ===
--- generated: 8e70e90d42fc
+-- generated: cf6504e849be
 NS.RegisterNamedMob(130298, {
     name = "Water Elemental (Island Expeditions)",
     subtitle = "Water elemental",
@@ -51951,7 +50687,6 @@ NS.RegisterNamedMob(130298, {
         { "Status", "Killable" },
     },
     summary = [=[Water Elementals are water elementals who can be encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270606,
@@ -51965,7 +50700,7 @@ NS.RegisterNamedMob(130298, {
 -- === END: 130298 ===
 
 -- === ENTRY: 139002 ===
--- generated: 3edf226410c5
+-- generated: bb07c3fdc462
 NS.RegisterNamedMob(139002, {
     name = "Wildlands Totemic",
     subtitle = "Furbolg · Wildlands tribe",
@@ -51980,7 +50715,6 @@ NS.RegisterNamedMob(139002, {
         { "Status", "Killable" },
     },
     summary = [=[Wildlands Totemics are furbolgs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270210,
@@ -52004,7 +50738,7 @@ NS.RegisterNamedMob(139002, {
 -- === END: 139002 ===
 
 -- === ENTRY: 139006 ===
--- generated: 8e714341e2eb
+-- generated: d260756397e0
 NS.RegisterNamedMob(139006, {
     name = "Wildlands Furbolg",
     subtitle = "Furbolg · Wildlands tribe",
@@ -52019,7 +50753,6 @@ NS.RegisterNamedMob(139006, {
         { "Status", "Killable" },
     },
     summary = [=[Wildlands Furbolgs are furbolgs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275012,
@@ -52033,7 +50766,7 @@ NS.RegisterNamedMob(139006, {
 -- === END: 139006 ===
 
 -- === ENTRY: 144833 ===
--- generated: 7fcdcfcba301
+-- generated: 94c38782586e
 NS.RegisterNamedMob(144833, {
     name = "Whiptongue",
     subtitle = "Toad",
@@ -52047,7 +50780,6 @@ NS.RegisterNamedMob(144833, {
         { "Status", "Killable" },
     },
     summary = [=[Whiptongue is a toad located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278705,
@@ -52068,7 +50800,7 @@ NS.RegisterNamedMob(144833, {
 -- === END: 144833 ===
 
 -- === ENTRY: 146110 ===
--- generated: 48a3dfe3c43d
+-- generated: b79a279a3c6a
 NS.RegisterNamedMob(146110, {
     name = "Waxing Moon",
     subtitle = "Moose",
@@ -52082,7 +50814,6 @@ NS.RegisterNamedMob(146110, {
         { "Status", "Killable" },
     },
     summary = [=[Waxing Moon is a moose located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197719,
@@ -52101,7 +50832,7 @@ NS.RegisterNamedMob(146110, {
 -- === END: 146110 ===
 
 -- === ENTRY: 136853 ===
--- generated: d5c9a5563f30
+-- generated: 1245a93e7373
 NS.RegisterNamedMob(136853, {
     name = "Beefa Warbeard",
     subtitle = "Yaungol · Gulan tribe",
@@ -52116,7 +50847,6 @@ NS.RegisterNamedMob(136853, {
         { "Status", "Killable" },
     },
     summary = [=[Beefa Warbeard is a yaungol located in Molten Cay during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -52137,7 +50867,7 @@ NS.RegisterNamedMob(136853, {
 -- === END: 136853 ===
 
 -- === ENTRY: 140100 ===
--- generated: f13ffd8b8574
+-- generated: e55c84d28bf4
 NS.RegisterNamedMob(140100, {
     name = "Warsnort",
     subtitle = "Boar",
@@ -52151,7 +50881,6 @@ NS.RegisterNamedMob(140100, {
         { "Status", "Killable" },
     },
     summary = [=[Warsnort is a boar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266288,
@@ -52165,7 +50894,7 @@ NS.RegisterNamedMob(140100, {
 -- === END: 140100 ===
 
 -- === ENTRY: 135717 ===
--- generated: 7a0c15d0b2ee
+-- generated: 5b836759932a
 NS.RegisterNamedMob(135717, {
     name = "Wild Nightsaber (Island Expedition)",
     subtitle = "Nightsaber",
@@ -52179,7 +50908,6 @@ NS.RegisterNamedMob(135717, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Nightsabers are nightsabers located on Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244837,
@@ -52228,7 +50956,7 @@ NS.RegisterNamedMob(151978, {
 -- === END: 151978 ===
 
 -- === ENTRY: 140839 ===
--- generated: f0744340e60e
+-- generated: 9e99ee4c0a33
 NS.RegisterNamedMob(140839, {
     name = "Water Spirit (Island Expedition)",
     subtitle = "Pandaren spirit",
@@ -52242,7 +50970,6 @@ NS.RegisterNamedMob(140839, {
         { "Status", "Killable" },
     },
     summary = [=[Water Spirits are pandaren spirits found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275865,
@@ -52281,7 +51008,7 @@ NS.RegisterNamedMob(137954, {
 -- === END: 137954 ===
 
 -- === ENTRY: 139350 ===
--- generated: f4dad95ae38a
+-- generated: d8ba5a1efa85
 NS.RegisterNamedMob(139350, {
     name = "Anaha Witherbreath",
     subtitle = "Ice troll · Icetusk tribe",
@@ -52296,7 +51023,6 @@ NS.RegisterNamedMob(139350, {
         { "Status", "Killable" },
     },
     summary = [=[Anaha Witherbreath is an ice troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274755,
@@ -52334,7 +51060,7 @@ NS.RegisterNamedMob(139350, {
 -- === END: 139350 ===
 
 -- === ENTRY: 139001 ===
--- generated: c1be7d4bbf93
+-- generated: bc48da7a4f8c
 NS.RegisterNamedMob(139001, {
     name = "Wildlands Ursa",
     subtitle = "Furbolg · Wildlands tribe",
@@ -52349,7 +51075,6 @@ NS.RegisterNamedMob(139001, {
         { "Status", "Killable" },
     },
     summary = [=[Wildlands Ursas are furbolgs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -52375,7 +51100,7 @@ NS.RegisterNamedMob(139001, {
 -- === END: 139001 ===
 
 -- === ENTRY: 138844 ===
--- generated: 052d35f4d743
+-- generated: 21d3ae5bc4a9
 NS.RegisterNamedMob(138844, {
     name = "Ya'vik the Imperial Blade",
     subtitle = "Mantid · Zara'thik",
@@ -52390,7 +51115,6 @@ NS.RegisterNamedMob(138844, {
         { "Status", "Killable" },
     },
     summary = [=[Ya'vik the Imperial Blade is a mantid located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276903,
@@ -52437,7 +51161,7 @@ NS.RegisterNamedMob(138844, {
 -- === END: 138844 ===
 
 -- === ENTRY: 140975 ===
--- generated: 1baa6386c6f7
+-- generated: da8850070718
 NS.RegisterNamedMob(140975, {
     name = "Youngercraw",
     subtitle = "Jormungar",
@@ -52451,7 +51175,6 @@ NS.RegisterNamedMob(140975, {
         { "Status", "Killable" },
     },
     summary = [=[Youngercraw is a jormungar located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275927,
@@ -52475,7 +51198,7 @@ NS.RegisterNamedMob(140975, {
 -- === END: 140975 ===
 
 -- === ENTRY: 139017 ===
--- generated: 6df79d6ecc26
+-- generated: 16b2a04c0c95
 NS.RegisterNamedMob(139017, {
     name = "Wildmane (Island Expedition)",
     subtitle = "Night elf",
@@ -52489,7 +51212,6 @@ NS.RegisterNamedMob(139017, {
         { "Status", "Killable" },
     },
     summary = [=[Wildmane is a druid located in the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -52508,7 +51230,7 @@ NS.RegisterNamedMob(139017, {
 -- === END: 139017 ===
 
 -- === ENTRY: 139005 ===
--- generated: 5c4b06243815
+-- generated: edf9c3f9e76d
 NS.RegisterNamedMob(139005, {
     name = "Wildlands Tracker",
     subtitle = "Furbolg · Wildlands tribe",
@@ -52523,7 +51245,6 @@ NS.RegisterNamedMob(139005, {
         { "Status", "Killable" },
     },
     summary = [=[Wildlands Trackers are furbolgs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274753,
@@ -52537,7 +51258,7 @@ NS.RegisterNamedMob(139005, {
 -- === END: 139005 ===
 
 -- === ENTRY: 139470 ===
--- generated: 1956015bd9b5
+-- generated: f8434c405b70
 NS.RegisterNamedMob(139470, {
     name = "Serpent Master Xisho",
     subtitle = "Terracotta warrior · Stonebound",
@@ -52552,7 +51273,6 @@ NS.RegisterNamedMob(139470, {
         { "Status", "Killable" },
     },
     summary = [=[Serpent Master Xisho is a terracotta warrior encountered during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250499,
@@ -52586,7 +51306,7 @@ NS.RegisterNamedMob(139470, {
 -- === END: 139470 ===
 
 -- === ENTRY: 138502 ===
--- generated: a5980ad2c612
+-- generated: ab39cef3f146
 NS.RegisterNamedMob(138502, {
     name = "Naroviak Wyrm-Bender",
     subtitle = "Dragonman",
@@ -52600,7 +51320,6 @@ NS.RegisterNamedMob(138502, {
         { "Status", "Killable" },
     },
     summary = [=[Naroviak Wyrm-Bender is a dragonman located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250505,
@@ -52628,7 +51347,7 @@ NS.RegisterNamedMob(138502, {
 -- === END: 138502 ===
 
 -- === ENTRY: 136832 ===
--- generated: 41b2e30287e0
+-- generated: f2a9db565474
 NS.RegisterNamedMob(136832, {
     name = "Witherbranch Berserker",
     subtitle = "Dire troll · Witherbranch tribe",
@@ -52643,7 +51362,6 @@ NS.RegisterNamedMob(136832, {
         { "Status", "Killable" },
     },
     summary = [=[Witherbranch Berserkers are jungle dire trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -52666,7 +51384,7 @@ NS.RegisterNamedMob(136832, {
 -- === END: 136832 ===
 
 -- === ENTRY: 132903 ===
--- generated: 25edc5bf4c9b
+-- generated: 8d550fb1553f
 NS.RegisterNamedMob(132903, {
     name = "Witherbranch Villager",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -52681,7 +51399,6 @@ NS.RegisterNamedMob(132903, {
         { "Status", "Killable" },
     },
     summary = [=[Witherbranch Villagers are jungle trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -52695,7 +51412,7 @@ NS.RegisterNamedMob(132903, {
 -- === END: 132903 ===
 
 -- === ENTRY: 136831 ===
--- generated: ce22920e5633
+-- generated: c1b30b6ce07c
 NS.RegisterNamedMob(136831, {
     name = "Witherbranch Witch Doctor",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -52710,7 +51427,6 @@ NS.RegisterNamedMob(136831, {
         { "Status", "Killable" },
     },
     summary = [=[Witherbranch Witch Doctors are jungle trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274756,
@@ -52729,7 +51445,7 @@ NS.RegisterNamedMob(136831, {
 -- === END: 136831 ===
 
 -- === ENTRY: 145734 ===
--- generated: 984627814065
+-- generated: 616c418b0986
 NS.RegisterNamedMob(145734, {
     name = "Nagtar Wolfsbane",
     subtitle = "Mag'har orc · Draenor's Blood, alternate Mag'har, Laughing Skull Orcs",
@@ -52746,7 +51462,6 @@ NS.RegisterNamedMob(145734, {
     summary = [=[
         Nagtar Wolfsbane is a Mag'har orc hunter located at the Port of Zandalar in Dazar'alor. He and his team participate in the Island Expeditions. Spikey is his faithful ravager.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 285290,
@@ -52837,7 +51552,7 @@ NS.RegisterNamedMob(145734, {
 -- === END: 145734 ===
 
 -- === ENTRY: 136833 ===
--- generated: c3ec4aaeeadb
+-- generated: 8476a0609f24
 NS.RegisterNamedMob(136833, {
     name = "Witherbranch Venom Priest",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -52852,7 +51567,6 @@ NS.RegisterNamedMob(136833, {
         { "Status", "Killable" },
     },
     summary = [=[Witherbranch Venom Priests are jungle trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266144,
@@ -52871,7 +51585,7 @@ NS.RegisterNamedMob(136833, {
 -- === END: 136833 ===
 
 -- === ENTRY: 144830 ===
--- generated: 1e79f6772d4c
+-- generated: 63518d19dee6
 NS.RegisterNamedMob(144830, {
     name = "Yaz'za the Devourer",
     subtitle = "Toad",
@@ -52885,7 +51599,6 @@ NS.RegisterNamedMob(144830, {
         { "Status", "Killable" },
     },
     summary = [=[Yaz'za the Devourer is a toad located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286524,
@@ -52906,7 +51619,7 @@ NS.RegisterNamedMob(144830, {
 -- === END: 144830 ===
 
 -- === ENTRY: 136828 ===
--- generated: 42e47b56987e
+-- generated: 6215774e8c78
 NS.RegisterNamedMob(136828, {
     name = "Witherbranch Warrior",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -52921,7 +51634,6 @@ NS.RegisterNamedMob(136828, {
         { "Status", "Killable" },
     },
     summary = [=[Witherbranch Warriors are jungle trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271220,
@@ -52935,7 +51647,7 @@ NS.RegisterNamedMob(136828, {
 -- === END: 136828 ===
 
 -- === ENTRY: 139003 ===
--- generated: 212a65a55c3c
+-- generated: 2094a394c549
 NS.RegisterNamedMob(139003, {
     name = "Wildlands Warrior",
     subtitle = "Furbolg · Wildlands tribe",
@@ -52950,7 +51662,6 @@ NS.RegisterNamedMob(139003, {
         { "Status", "Killable" },
     },
     summary = [=[Wildlands Warriors are furbolgs located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275099,
@@ -52969,7 +51680,7 @@ NS.RegisterNamedMob(139003, {
 -- === END: 139003 ===
 
 -- === ENTRY: 136829 ===
--- generated: e203b36f1759
+-- generated: edcf4edf9588
 NS.RegisterNamedMob(136829, {
     name = "Witherbranch Axe Thrower",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -52984,7 +51695,6 @@ NS.RegisterNamedMob(136829, {
         { "Status", "Killable" },
     },
     summary = [=[Witherbranch Axe Throwers are jungle trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -53005,7 +51715,7 @@ NS.RegisterNamedMob(136829, {
 -- === END: 136829 ===
 
 -- === ENTRY: 142413 ===
--- generated: c4173f1885b1
+-- generated: 64504fef126e
 NS.RegisterNamedMob(142413, {
     name = "Wisp (Island Expedition)",
     subtitle = "Wisp",
@@ -53021,7 +51731,6 @@ NS.RegisterNamedMob(142413, {
     summary = [=[
         Wisp is a wisp summoned by Aluna Leaf-Sister, Nasira Morningfrost, Sister Anana, and Vya Crystalbloom in the Verdant Wilds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278188,
@@ -53035,7 +51744,7 @@ NS.RegisterNamedMob(142413, {
 -- === END: 142413 ===
 
 -- === ENTRY: 136830 ===
--- generated: d68ec3698600
+-- generated: 2c47309afa8d
 NS.RegisterNamedMob(136830, {
     name = "Witherbranch Headhunter",
     subtitle = "Jungle troll · Witherbranch tribe",
@@ -53050,7 +51759,6 @@ NS.RegisterNamedMob(136830, {
         { "Status", "Killable" },
     },
     summary = [=[Witherbranch Headhunters are jungle trolls located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -53071,7 +51779,7 @@ NS.RegisterNamedMob(136830, {
 -- === END: 136830 ===
 
 -- === ENTRY: 140844 ===
--- generated: 68ac3d58d9a6
+-- generated: 26f329699687
 NS.RegisterNamedMob(140844, {
     name = "Zephis",
     subtitle = "Air spirit",
@@ -53085,7 +51793,6 @@ NS.RegisterNamedMob(140844, {
         { "Status", "Killable" },
     },
     summary = [=[Zephis is an air spirit located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275880,
@@ -53113,7 +51820,7 @@ NS.RegisterNamedMob(140844, {
 -- === END: 140844 ===
 
 -- === ENTRY: 138840 ===
--- generated: fa85841f283d
+-- generated: 0cef45de3ff4
 NS.RegisterNamedMob(138840, {
     name = "Zara'thik Impaler",
     subtitle = "Mantid · Zara'thik",
@@ -53128,7 +51835,6 @@ NS.RegisterNamedMob(138840, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Impalers are mantid located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276892,
@@ -53147,7 +51853,7 @@ NS.RegisterNamedMob(138840, {
 -- === END: 138840 ===
 
 -- === ENTRY: 139817 ===
--- generated: 289df5a2156a
+-- generated: 56871a456302
 NS.RegisterNamedMob(139817, {
     name = "Chief Engineer Zazzy",
     subtitle = "Goblin · Venture Company",
@@ -53162,7 +51868,6 @@ NS.RegisterNamedMob(139817, {
         { "Status", "Killable" },
     },
     summary = [=[Chief Engineer Zazzy is a goblin located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277459,
@@ -53208,7 +51913,7 @@ NS.RegisterNamedMob(139817, {
 -- === END: 139817 ===
 
 -- === ENTRY: 139872 ===
--- generated: b1e4fa329ea6
+-- generated: 85107e5711a5
 NS.RegisterNamedMob(139872, {
     name = "Defender Zakar",
     subtitle = "Nerubian · Voru'kar",
@@ -53223,7 +51928,6 @@ NS.RegisterNamedMob(139872, {
         { "Status", "Killable" },
     },
     summary = [=[Defender Zakar is a nerubian located in Skittering Hollow in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265735,
@@ -53242,7 +51946,7 @@ NS.RegisterNamedMob(139872, {
 -- === END: 139872 ===
 
 -- === ENTRY: 138839 ===
--- generated: fd039c852daa
+-- generated: 2499ae282d7d
 NS.RegisterNamedMob(138839, {
     name = "Zara'thik Deathsinger",
     subtitle = "Mantid · Zara'thik",
@@ -53257,7 +51961,6 @@ NS.RegisterNamedMob(138839, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Deathsingers are mantid located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276892,
@@ -53283,7 +51986,7 @@ NS.RegisterNamedMob(138839, {
 -- === END: 138839 ===
 
 -- === ENTRY: 138837 ===
--- generated: 27173a36056b
+-- generated: 72569db262df
 NS.RegisterNamedMob(138837, {
     name = "Zara'thik Ambershaper",
     subtitle = "Mantid · Zara'thik",
@@ -53298,7 +52001,6 @@ NS.RegisterNamedMob(138837, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Ambershapers are mantid located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276903,
@@ -53324,7 +52026,7 @@ NS.RegisterNamedMob(138837, {
 -- === END: 138837 ===
 
 -- === ENTRY: 139537 ===
--- generated: 598d1d3e70e5
+-- generated: 4b34fde5070d
 NS.RegisterNamedMob(139537, {
     name = "Zara'thik Kunchong",
     subtitle = "Kunchong · Zara'thik",
@@ -53339,7 +52041,6 @@ NS.RegisterNamedMob(139537, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Kunchong are kunchong located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276946,
@@ -53367,7 +52068,7 @@ NS.RegisterNamedMob(139537, {
 -- === END: 139537 ===
 
 -- === ENTRY: 138841 ===
--- generated: f6ad6a7a7363
+-- generated: 4896e3ad6eb8
 NS.RegisterNamedMob(138841, {
     name = "Zara'thik Battlesinger",
     subtitle = "Mantid · Zara'thik",
@@ -53383,7 +52084,6 @@ NS.RegisterNamedMob(138841, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Battlesingers are mantid located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276884,
@@ -53401,7 +52101,7 @@ NS.RegisterNamedMob(138841, {
 -- === END: 138841 ===
 
 -- === ENTRY: 138838 ===
--- generated: 5fa256a0bb86
+-- generated: 344198ca99ba
 NS.RegisterNamedMob(138838, {
     name = "Zara'thik Mantid",
     subtitle = "Mantid · Zara'thik",
@@ -53416,7 +52116,6 @@ NS.RegisterNamedMob(138838, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Mantid are mantid located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276868,
@@ -53437,7 +52136,7 @@ NS.RegisterNamedMob(138838, {
 -- === END: 138838 ===
 
 -- === ENTRY: 144955 ===
--- generated: 66f590a18aff
+-- generated: 51581f9aef88
 NS.RegisterNamedMob(144955, {
     name = "Zal'zi the Bloodgorged",
     subtitle = "Vampire bat",
@@ -53451,7 +52150,6 @@ NS.RegisterNamedMob(144955, {
         { "Status", "Killable" },
     },
     summary = [=[Zal'zi the Bloodgorged is a vampire bat located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275013,
@@ -53475,7 +52173,7 @@ NS.RegisterNamedMob(144955, {
 -- === END: 144955 ===
 
 -- === ENTRY: 137273 ===
--- generated: 9fb3c10cdda0
+-- generated: a230779276dd
 NS.RegisterNamedMob(137273, {
     name = "Berserker Zar'ri",
     subtitle = "Zandalari troll · Headhunters",
@@ -53493,7 +52191,6 @@ NS.RegisterNamedMob(137273, {
     summary = [=[
         Zar'ri is a Zandalari troll berserker of the Headhunters located at the Port of Zandalar in Dazar'alor. She is interacting with a Serpent Ward.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258146,
@@ -53547,7 +52244,7 @@ NS.RegisterNamedMob(137273, {
 -- === END: 137273 ===
 
 -- === ENTRY: 136838 ===
--- generated: 89a81b1ba477
+-- generated: 5746880cecf0
 NS.RegisterNamedMob(136838, {
     name = "Zgordo the Brutalizer",
     subtitle = "Dire troll · Witherbranch tribe",
@@ -53562,7 +52259,6 @@ NS.RegisterNamedMob(136838, {
         { "Status", "Killable" },
     },
     summary = [=[Zgordo the Brutalizer is a jungle dire troll located in Un'gol Ruins.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -53585,7 +52281,7 @@ NS.RegisterNamedMob(136838, {
 -- === END: 136838 ===
 
 -- === ENTRY: 139388 ===
--- generated: 75d4567d8ae7
+-- generated: e9d435daed4e
 NS.RegisterNamedMob(139388, {
     name = "Zess'ez",
     subtitle = "Saurok",
@@ -53599,7 +52295,6 @@ NS.RegisterNamedMob(139388, {
         { "Status", "Killable" },
     },
     summary = [=[Zess'ez is a saurok located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277822,
@@ -53641,7 +52336,7 @@ NS.RegisterNamedMob(139388, {
 -- === END: 139388 ===
 
 -- === ENTRY: 140374 ===
--- generated: 4260cd98ff29
+-- generated: c369c71f0d25
 NS.RegisterNamedMob(140374, {
     name = "Hive Guardian Yx'nil",
     subtitle = "Beetle",
@@ -53655,7 +52350,6 @@ NS.RegisterNamedMob(140374, {
         { "Status", "Killable" },
     },
     summary = [=[Hive Guardian Yx'nil is a beetle located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275192,
@@ -53683,7 +52377,7 @@ NS.RegisterNamedMob(140374, {
 -- === END: 140374 ===
 
 -- === ENTRY: 138446 ===
--- generated: 419cfdeb62b1
+-- generated: c96957ccbcbf
 NS.RegisterNamedMob(138446, {
     name = "Fathom-Caller Zelissa",
     subtitle = "Naga · Spitefin",
@@ -53698,7 +52392,6 @@ NS.RegisterNamedMob(138446, {
         { "Status", "Killable" },
     },
     summary = [=[Fathom-Caller Zelissa is a naga located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189865,
@@ -53737,7 +52430,7 @@ NS.RegisterNamedMob(138446, {
 -- === END: 138446 ===
 
 -- === ENTRY: 138836 ===
--- generated: cb912b312e9a
+-- generated: 775a75bb290a
 NS.RegisterNamedMob(138836, {
     name = "Zara'thik Swarmguard",
     subtitle = "Mantid · Zara'thik",
@@ -53752,7 +52445,6 @@ NS.RegisterNamedMob(138836, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Swarmguards are mantid located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276878,
@@ -53780,7 +52472,7 @@ NS.RegisterNamedMob(138836, {
 -- === END: 138836 ===
 
 -- === ENTRY: 139000 ===
--- generated: ba4bfcf5643a
+-- generated: a6be1f73ab84
 NS.RegisterNamedMob(139000, {
     name = "Elder Yur",
     subtitle = "Furbolg · Wildlands tribe",
@@ -53795,7 +52487,6 @@ NS.RegisterNamedMob(139000, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Yur is a furbolg located in the Verdant Wilds during Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182854,
@@ -53814,7 +52505,7 @@ NS.RegisterNamedMob(139000, {
 -- === END: 139000 ===
 
 -- === ENTRY: 139430 ===
--- generated: 8b63742f3db7
+-- generated: 7e00998d25ac
 NS.RegisterNamedMob(139430, {
     name = "Zaliz' Eternal Hound",
     subtitle = "Quilen",
@@ -53828,7 +52519,6 @@ NS.RegisterNamedMob(139430, {
         { "Status", "Killable" },
     },
     summary = [=[Zaliz' Eternal Hound is a quilen located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -53847,7 +52537,7 @@ NS.RegisterNamedMob(139430, {
 -- === END: 139430 ===
 
 -- === ENTRY: 139536 ===
--- generated: cdfb65af3285
+-- generated: 4aaa4cce845a
 NS.RegisterNamedMob(139536, {
     name = "Zara'thik Drone",
     subtitle = "Mantid · Zara'thik",
@@ -53862,7 +52552,6 @@ NS.RegisterNamedMob(139536, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Drones are mantid located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276868,
@@ -53878,7 +52567,7 @@ NS.RegisterNamedMob(139536, {
 -- === END: 139536 ===
 
 -- === ENTRY: 135817 ===
--- generated: acabed56256c
+-- generated: 52eed2e7423b
 NS.RegisterNamedMob(135817, {
     name = "Zephyr (Island Expedition)",
     subtitle = "Unbound air elemental",
@@ -53892,7 +52581,6 @@ NS.RegisterNamedMob(135817, {
         { "Status", "Killable" },
     },
     summary = [=[Zephyrs are unbound air elementals found in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269901,
@@ -53906,7 +52594,7 @@ NS.RegisterNamedMob(135817, {
 -- === END: 135817 ===
 
 -- === ENTRY: 139469 ===
--- generated: 8220f987e1a8
+-- generated: b52c1aacfbc2
 NS.RegisterNamedMob(139469, {
     name = "Zu-Xan of Thunder",
     subtitle = "Mogu",
@@ -53920,7 +52608,6 @@ NS.RegisterNamedMob(139469, {
         { "Status", "Killable" },
     },
     summary = [=[Zu-Xan of Thunder is a mogu located in Island Expeditions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245131,
@@ -53954,7 +52641,7 @@ NS.RegisterNamedMob(139469, {
 -- === END: 139469 ===
 
 -- === ENTRY: 135997 ===
--- generated: ea13ee5692c4
+-- generated: e0a3501fe611
 NS.RegisterNamedMob(135997, {
     name = "Lord Zircon",
     subtitle = "Gemstone colossus",
@@ -53968,7 +52655,6 @@ NS.RegisterNamedMob(135997, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Zircon is a gemstone colossus located in Island Expedition.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270459,
@@ -53992,7 +52678,7 @@ NS.RegisterNamedMob(135997, {
 -- === END: 135997 ===
 
 -- === ENTRY: 126216 ===
--- generated: daf2bb106ab3
+-- generated: 2ba255c71645
 NS.RegisterNamedMob(126216, {
     name = "Zian-Ti Destroyer",
     subtitle = "Mogu · Zian-Ti",
@@ -54007,7 +52693,6 @@ NS.RegisterNamedMob(126216, {
         { "Status", "Killable" },
     },
     summary = [=[Zian-Ti Destroyers are mogu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273664,
@@ -54028,7 +52713,7 @@ NS.RegisterNamedMob(126216, {
 -- === END: 126216 ===
 
 -- === ENTRY: 139439 ===
--- generated: cbda12bae86f
+-- generated: a01367da2ca6
 NS.RegisterNamedMob(139439, {
     name = "Duskbinder Zuun",
     subtitle = "Mogu · Zian-Ti",
@@ -54043,7 +52728,6 @@ NS.RegisterNamedMob(139439, {
         { "Status", "Killable" },
     },
     summary = [=[Duskbinder Zuun is a mogu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -54085,7 +52769,7 @@ NS.RegisterNamedMob(139439, {
 -- === END: 139439 ===
 
 -- === ENTRY: 126190 ===
--- generated: dec69ccb1d58
+-- generated: 7e2cb40157cf
 NS.RegisterNamedMob(126190, {
     name = "Zian-Ti Brutalizer",
     subtitle = "Mogu · Zian-Ti",
@@ -54100,7 +52784,6 @@ NS.RegisterNamedMob(126190, {
         { "Status", "Killable" },
     },
     summary = [=[Zian-Ti Brutalizers are mogu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270457,
@@ -54114,7 +52797,7 @@ NS.RegisterNamedMob(126190, {
 -- === END: 126190 ===
 
 -- === ENTRY: 132807 ===
--- generated: df7a44cd053f
+-- generated: 400d46d0297b
 NS.RegisterNamedMob(132807, {
     name = "Zian-Ti Quilen",
     subtitle = "Quilen · Zian-Ti",
@@ -54129,7 +52812,6 @@ NS.RegisterNamedMob(132807, {
         { "Status", "Killable" },
     },
     summary = [=[Zian-Ti Quilen are quilen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -54143,7 +52825,7 @@ NS.RegisterNamedMob(132807, {
 -- === END: 132807 ===
 
 -- === ENTRY: 139444 ===
--- generated: a3213d7abb93
+-- generated: dcf05390a559
 NS.RegisterNamedMob(139444, {
     name = "Necrolord Zian",
     subtitle = "Mogu · Zian-Ti",
@@ -54158,7 +52840,6 @@ NS.RegisterNamedMob(139444, {
         { "Status", "Killable" },
     },
     summary = [=[Necrolord Zian is a mogu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245386,
@@ -54205,7 +52886,7 @@ NS.RegisterNamedMob(139444, {
 -- === END: 139444 ===
 
 -- === ENTRY: 126215 ===
--- generated: cd14344a5400
+-- generated: 9b8d8d52c395
 NS.RegisterNamedMob(126215, {
     name = "Zian-Ti Darkweaver",
     subtitle = "Mogu · Zian-Ti",
@@ -54220,7 +52901,6 @@ NS.RegisterNamedMob(126215, {
         { "Status", "Killable" },
     },
     summary = [=[Zian-Ti Darkweavers are mogu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274755,
@@ -54241,7 +52921,7 @@ NS.RegisterNamedMob(126215, {
 -- === END: 126215 ===
 
 -- === ENTRY: 138971 ===
--- generated: 7a55022d2f6d
+-- generated: 75e8d9d7d149
 NS.RegisterNamedMob(138971, {
     name = "Zian-Ti Serpent",
     subtitle = "Cloud serpent · Zian-Ti",
@@ -54256,7 +52936,6 @@ NS.RegisterNamedMob(138971, {
         { "Status", "Killable" },
     },
     summary = [=[Zian-Ti Serpents are cloud serpents located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274972,
@@ -54272,7 +52951,7 @@ NS.RegisterNamedMob(138971, {
 -- === END: 138971 ===
 
 -- === ENTRY: 139442 ===
--- generated: 085e3fc187e6
+-- generated: f1d158552421
 NS.RegisterNamedMob(139442, {
     name = "Backbreaker Zukan",
     subtitle = "Mogu · Zian-Ti",
@@ -54287,7 +52966,6 @@ NS.RegisterNamedMob(139442, {
         { "Status", "Killable" },
     },
     summary = [=[Backbreaker Zukan is a mogu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -54325,7 +53003,7 @@ NS.RegisterNamedMob(139442, {
 -- === END: 139442 ===
 
 -- === ENTRY: 138972 ===
--- generated: ecb9f92f5e77
+-- generated: 0d311d176ba4
 NS.RegisterNamedMob(138972, {
     name = "Zian-Ti Cloudbreaker",
     subtitle = "Cloud serpent · Zian-Ti",
@@ -54340,7 +53018,6 @@ NS.RegisterNamedMob(138972, {
         { "Status", "Killable" },
     },
     summary = [=[Zian-Ti Cloudbreakers are cloud serpents located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274972,
@@ -54356,7 +53033,7 @@ NS.RegisterNamedMob(138972, {
 -- === END: 138972 ===
 
 -- === ENTRY: 138848 ===
--- generated: 3f56a7de02a7
+-- generated: 9809f037dec5
 NS.RegisterNamedMob(138848, {
     name = "Blade-Dancer Zorlak",
     subtitle = "Mantid · Zara'thik",
@@ -54372,7 +53049,6 @@ NS.RegisterNamedMob(138848, {
         { "Status", "Killable" },
     },
     summary = [=[Blade-Dancer Zorlak is a mantid located on the expedition islands.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276878,
@@ -54433,7 +53109,7 @@ NS.RegisterNamedMob(138848, {
 -- === END: 138848 ===
 
 -- === ENTRY: 139464 ===
--- generated: 452c76f69cd8
+-- generated: 07bc2d39e917
 NS.RegisterNamedMob(139464, {
     name = "Zian-Ti Howler",
     subtitle = "Quilen · Zian-Ti",
@@ -54448,7 +53124,6 @@ NS.RegisterNamedMob(139464, {
         { "Status", "Killable" },
     },
     summary = [=[Zian-Ti Howlers are quilen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -54476,7 +53151,7 @@ NS.RegisterNamedMob(139464, {
 -- === END: 139464 ===
 
 -- === ENTRY: 138968 ===
--- generated: afdd7cf5432c
+-- generated: f399f9ac6fa8
 NS.RegisterNamedMob(138968, {
     name = "Zian-Ti Ironmaw",
     subtitle = "Quilen · Zian-Ti",
@@ -54491,7 +53166,6 @@ NS.RegisterNamedMob(138968, {
         { "Status", "Killable" },
     },
     summary = [=[Zian-Ti Ironmaws are quilen located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266285,
@@ -54505,7 +53179,7 @@ NS.RegisterNamedMob(138968, {
 -- === END: 138968 ===
 
 -- === ENTRY: 136840 ===
--- generated: 2edde608f589
+-- generated: c8a56bcccbca
 NS.RegisterNamedMob(136840, {
     name = "Zoga",
     subtitle = "Dire troll · Witherbranch tribe",
@@ -54520,7 +53194,6 @@ NS.RegisterNamedMob(136840, {
         { "Status", "Killable" },
     },
     summary = [=[Zoga is a jungle dire troll located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271369,
@@ -54541,7 +53214,7 @@ NS.RegisterNamedMob(136840, {
 -- === END: 136840 ===
 
 -- === ENTRY: 126185 ===
--- generated: a85dbf199b27
+-- generated: feeaeaffc5a8
 NS.RegisterNamedMob(126185, {
     name = "Zian-Ti Shadowcaster",
     subtitle = "Mogu · Zian-Ti",
@@ -54556,7 +53229,6 @@ NS.RegisterNamedMob(126185, {
         { "Status", "Killable" },
     },
     summary = [=[Zian-Ti Shadowcasters are mogu located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274755,
@@ -54575,7 +53247,7 @@ NS.RegisterNamedMob(126185, {
 -- === END: 126185 ===
 
 -- === ENTRY: 138969 ===
--- generated: c16739ca4382
+-- generated: 5f97d0344edf
 NS.RegisterNamedMob(138969, {
     name = "Zian-Ti Spirit",
     subtitle = "Mogu · Zian-Ti",
@@ -54590,7 +53262,6 @@ NS.RegisterNamedMob(138969, {
         { "Status", "Killable" },
     },
     summary = [=[Zian-Ti Spirits are mogu ghosts located on the expedition isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274968,

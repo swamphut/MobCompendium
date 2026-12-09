@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 107106 ===
--- generated: e55b81404324
+-- generated: 8aa633b7b98e
 NS.RegisterNamedMob(107106, {
     name = "Flamebringer Az'rothel",
     subtitle = "Doomguard · Burning Legion",
@@ -24,7 +24,6 @@ NS.RegisterNamedMob(107106, {
 
         He now appears during Invasion Points.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 249391,
@@ -57,7 +56,7 @@ NS.RegisterNamedMob(107106, {
 -- === END: 107106 ===
 
 -- === ENTRY: 125969 ===
--- generated: 6db281160fd7
+-- generated: c1dc54f965da
 NS.RegisterNamedMob(125969, {
     name = "Diabolical Chainwarden",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -72,7 +71,6 @@ NS.RegisterNamedMob(125969, {
         { "Status", "Killable" },
     },
     summary = [=[Diabolical Chainwardens are jailers located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253627,
@@ -134,7 +132,7 @@ NS.RegisterNamedMob(125969, {
 -- === END: 125969 ===
 
 -- === ENTRY: 125936 ===
--- generated: bfd7fff29842
+-- generated: 9d04bd2ab13e
 NS.RegisterNamedMob(125936, {
     name = "Burning Hound (Legion)",
     subtitle = "Skeletal hound · Burning Legion",
@@ -149,7 +147,6 @@ NS.RegisterNamedMob(125936, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Hounds are skeletal hounds located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Bite",
@@ -272,7 +269,7 @@ NS.RegisterNamedMob(107107, {
 -- === END: 107107 ===
 
 -- === ENTRY: 126275 ===
--- generated: 2b776711c0a0
+-- generated: 629c49866e7d
 NS.RegisterNamedMob(126275, {
     name = "Deep Terror (Invasion Points)",
     subtitle = "Tentacle",
@@ -286,7 +283,6 @@ NS.RegisterNamedMob(126275, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Terrors are tentacles located in Invasion Point: Sangua.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crush",
@@ -322,7 +318,7 @@ NS.RegisterNamedMob(125970, {
 -- === END: 125970 ===
 
 -- === ENTRY: 126025 ===
--- generated: f46e7d215ce9
+-- generated: 31c9e2f2e79d
 NS.RegisterNamedMob(126025, {
     name = "Congealed Plasma",
     subtitle = "Ooze",
@@ -336,7 +332,6 @@ NS.RegisterNamedMob(126025, {
         { "Status", "Killable" },
     },
     summary = [=[Congealed Plasmas are oozelings located in Invasion Point Sangua.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250262,
@@ -371,7 +366,7 @@ NS.RegisterNamedMob(127610, {
 -- === END: 127610 ===
 
 -- === ENTRY: 127214 ===
--- generated: a6bae115181f
+-- generated: bf383e549b61
 NS.RegisterNamedMob(127214, {
     name = "Bursting Elemental",
     subtitle = "Unbound fire elemental",
@@ -386,7 +381,6 @@ NS.RegisterNamedMob(127214, {
         { "Status", "Killable" },
     },
     summary = [=[Bursting Elementals are unbound fire elementals located in Cen'gar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251896,
@@ -414,7 +408,7 @@ NS.RegisterNamedMob(127214, {
 -- === END: 127214 ===
 
 -- === ENTRY: 125788 ===
--- generated: 709ce31b1303
+-- generated: d54390001329
 NS.RegisterNamedMob(125788, {
     name = "Bladesworn Disciple",
     subtitle = "Wrathguard · Burning Legion",
@@ -429,7 +423,6 @@ NS.RegisterNamedMob(125788, {
         { "Status", "Killable" },
     },
     summary = [=[Bladesworn Disciples are wrathguard located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238681,
@@ -468,7 +461,7 @@ NS.RegisterNamedMob(125788, {
 -- === END: 125788 ===
 
 -- === ENTRY: 125779 ===
--- generated: f9d457aa1322
+-- generated: 7d5a57eabd98
 NS.RegisterNamedMob(125779, {
     name = "Blacksoul Inquisitor",
     subtitle = "Inquisitor · Burning Legion",
@@ -483,7 +476,6 @@ NS.RegisterNamedMob(125779, {
         { "Status", "Killable" },
     },
     summary = [=[Blacksoul Inquisitors are inquisitors located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 249755,
@@ -510,7 +502,7 @@ NS.RegisterNamedMob(125779, {
 -- === END: 125779 ===
 
 -- === ENTRY: 125199 ===
--- generated: ca7d6c739f41
+-- generated: 54068f5b3cab
 NS.RegisterNamedMob(125199, {
     name = "Conquering Riftstalker",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -525,7 +517,6 @@ NS.RegisterNamedMob(125199, {
         { "Status", "Killable" },
     },
     summary = [=[Conquering Riftstalkers are eredar located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251896,
@@ -571,7 +562,7 @@ NS.RegisterNamedMob(125199, {
 -- === END: 125199 ===
 
 -- === ENTRY: 124625 ===
--- generated: d24ea64fd751
+-- generated: e978189ffb67
 NS.RegisterNamedMob(124625, {
     name = "Mistress Alluradel",
     subtitle = "Sayaad",
@@ -585,7 +576,6 @@ NS.RegisterNamedMob(124625, {
         { "Status", "Killable" },
     },
     summary = [=[Mistress Alluradel is a sayaad located on Bonich.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Beguiling Charm",
@@ -685,7 +675,7 @@ NS.RegisterNamedMob(124625, {
 -- === END: 124625 ===
 
 -- === ENTRY: 125755 ===
--- generated: fcc0b784e118
+-- generated: 5d078c7d95e8
 NS.RegisterNamedMob(125755, {
     name = "Felflame Invader",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -701,7 +691,6 @@ NS.RegisterNamedMob(125755, {
         { "Status", "Killable" },
     },
     summary = [=[Felflame Invaders are eredar located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251896,
@@ -754,7 +743,7 @@ NS.RegisterNamedMob(125755, {
 -- === END: 125755 ===
 
 -- === ENTRY: 126230 ===
--- generated: 815d7bcc7136
+-- generated: 44c9913d0ce1
 NS.RegisterNamedMob(126230, {
     name = "Crazed Corruptor",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -770,7 +759,6 @@ NS.RegisterNamedMob(126230, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Corruptors are eredar located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 249747,
@@ -803,7 +791,7 @@ NS.RegisterNamedMob(126230, {
 -- === END: 126230 ===
 
 -- === ENTRY: 124552 ===
--- generated: 71db2853cf07
+-- generated: 4bf978734b0e
 NS.RegisterNamedMob(124552, {
     name = "Felblaze Maniac",
     subtitle = "Imp · Burning Legion",
@@ -818,7 +806,6 @@ NS.RegisterNamedMob(124552, {
         { "Status", "Killable" },
     },
     summary = [=[Felblaze Maniacs are imps summoned by Matron Folnuna on Cen'gar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247411,
@@ -834,7 +821,7 @@ NS.RegisterNamedMob(124552, {
 -- === END: 124552 ===
 
 -- === ENTRY: 125939 ===
--- generated: 4b4e1aa10c7f
+-- generated: 0881c21518ea
 NS.RegisterNamedMob(125939, {
     name = "Noxious Shadowstalker",
     subtitle = "Aranasi · Burning Legion",
@@ -849,7 +836,6 @@ NS.RegisterNamedMob(125939, {
         { "Status", "Killable" },
     },
     summary = [=[Noxious Shadowstalkers are aranasi located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251896,
@@ -900,7 +886,7 @@ NS.RegisterNamedMob(125939, {
 -- === END: 125939 ===
 
 -- === ENTRY: 114755 ===
--- generated: 879f3eb42d33
+-- generated: 706ab0dad162
 NS.RegisterNamedMob(114755, {
     name = "Fel Lord Kaz'ral",
     subtitle = "Fel lord · Burning Legion",
@@ -920,7 +906,6 @@ NS.RegisterNamedMob(114755, {
 
         He was previously seen during the Battle for the Broken Shore. Later, he also appeared at Legion Invasion locations, acting as a Legion commander and attacking the regional capitals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217958,
@@ -939,7 +924,7 @@ NS.RegisterNamedMob(114755, {
 -- === END: 114755 ===
 
 -- === ENTRY: 125785 ===
--- generated: 800857fc5025
+-- generated: 4c2ceb8e76de
 NS.RegisterNamedMob(125785, {
     name = "Felfrenzy Berserker",
     subtitle = "Felguard · Burning Legion",
@@ -954,7 +939,6 @@ NS.RegisterNamedMob(125785, {
         { "Status", "Killable" },
     },
     summary = [=[Felfrenzy Berserkers are felguard located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251896,
@@ -984,7 +968,7 @@ NS.RegisterNamedMob(125785, {
 -- === END: 125785 ===
 
 -- === ENTRY: 124835 ===
--- generated: fef424d91a32
+-- generated: dcc501e20053
 NS.RegisterNamedMob(124835, {
     name = "Magma Giant",
     subtitle = "Magma giant",
@@ -1001,7 +985,6 @@ NS.RegisterNamedMob(124835, {
     summary = [=[
         The dormant Magma Giants are magma giants located at Invasion Point: Cen'gar. As the invasion progresses, they will turn into Molten Giants and become killable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251896,
@@ -1039,7 +1022,7 @@ NS.RegisterNamedMob(124835, {
 -- === END: 124835 ===
 
 -- === ENTRY: 125931 ===
--- generated: 8d8e060bd7b2
+-- generated: babbf9ea70c8
 NS.RegisterNamedMob(125931, {
     name = "Hateful Scamp",
     subtitle = "Imp · Burning Legion",
@@ -1054,7 +1037,6 @@ NS.RegisterNamedMob(125931, {
         { "Status", "Killable" },
     },
     summary = [=[Hateful Scamps are imps located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251896,
@@ -1087,7 +1069,7 @@ NS.RegisterNamedMob(125931, {
 -- === END: 125931 ===
 
 -- === ENTRY: mazgoroth ===
--- generated: b5b26427cacb
+-- generated: 23712b7bae5f
 NS.RegisterNamedMob("mazgoroth", {
     name = "Mazgoroth",
     subtitle = "Annihilan · Burning Legion",
@@ -1106,7 +1088,6 @@ NS.RegisterNamedMob("mazgoroth", {
 
         Later, he also appears at Legion Invasion locations, acting as a Legion commander and attacking the regional capitals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217559,
@@ -1155,7 +1136,7 @@ NS.RegisterNamedMob("mazgoroth", {
 -- === END: mazgoroth ===
 
 -- === ENTRY: 125933 ===
--- generated: 26bebb5c4c52
+-- generated: 37871dd54b74
 NS.RegisterNamedMob(125933, {
     name = "Frothing Razorwing",
     subtitle = "Felbat · Burning Legion",
@@ -1170,7 +1151,6 @@ NS.RegisterNamedMob(125933, {
         { "Status", "Killable" },
     },
     summary = [=[Frothing Razorwings are felbats located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Steps",
@@ -1235,7 +1215,7 @@ NS.RegisterNamedMob(125964, {
 -- === END: 125964 ===
 
 -- === ENTRY: 127982 ===
--- generated: 027c9b776168
+-- generated: f344b8300337
 NS.RegisterNamedMob(127982, {
     name = "Invasive Gazer",
     subtitle = "Observer",
@@ -1248,7 +1228,6 @@ NS.RegisterNamedMob(127982, {
         { "Location", "Invasion Point: Bonich" },
     },
     summary = [=[Invasive Gazers are observers located in Invasion Point: Bonich.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218969,
@@ -1274,7 +1253,7 @@ NS.RegisterNamedMob(127982, {
 -- === END: 127982 ===
 
 -- === ENTRY: 127098 ===
--- generated: d0272bd3ffb2
+-- generated: 2fc8f379796f
 NS.RegisterNamedMob(127098, {
     name = "Marsh Shambler",
     subtitle = "Mistlurker",
@@ -1291,7 +1270,6 @@ NS.RegisterNamedMob(127098, {
 
         Though it isn't seen in-game, some shamblers are fed and trained by members of an unknown race on Naigtal. Sergeant Krashj had a herd of shamblers which he would lead to the pits for combat, as part of a celebration called the Soltian festival.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251388,
@@ -1321,7 +1299,7 @@ NS.RegisterNamedMob(127098, {
 -- === END: 127098 ===
 
 -- === ENTRY: 125197 ===
--- generated: 4b5d931e69a1
+-- generated: 140a8f60ad43
 NS.RegisterNamedMob(125197, {
     name = "Felflame Subjugator",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1337,7 +1315,6 @@ NS.RegisterNamedMob(125197, {
         { "Status", "Killable" },
     },
     summary = [=[Felflame Subjugators are eredar located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -1369,7 +1346,7 @@ NS.RegisterNamedMob(125197, {
 -- === END: 125197 ===
 
 -- === ENTRY: 124514 ===
--- generated: 9717ab4b3ad5
+-- generated: 0d73f0a80ebc
 NS.RegisterNamedMob(124514, {
     name = "Matron Folnuna",
     subtitle = "Imp mother · Burning Legion",
@@ -1384,7 +1361,6 @@ NS.RegisterNamedMob(124514, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Folnuna is an imp mother located on Cen'gar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Infected Claws",
@@ -1528,7 +1504,7 @@ NS.RegisterNamedMob(125781, {
 -- === END: 125781 ===
 
 -- === ENTRY: 107110 ===
--- generated: c1c5dd06d4a3
+-- generated: 98d72b87c069
 NS.RegisterNamedMob(107110, {
     name = "Malphazel",
     subtitle = "Nathrezim · Burning Legion",
@@ -1548,7 +1524,6 @@ NS.RegisterNamedMob(107110, {
 
         He also appeared during the Legion Invasion#.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 249245,
@@ -1579,7 +1554,7 @@ NS.RegisterNamedMob(107110, {
 -- === END: 107110 ===
 
 -- === ENTRY: 125874 ===
--- generated: a4611b699ec2
+-- generated: 3ab0ae3d4251
 NS.RegisterNamedMob(125874, {
     name = "Legion Blood Drainer",
     subtitle = "Burning Legion",
@@ -1591,7 +1566,6 @@ NS.RegisterNamedMob(125874, {
         { "Location", "Invasion Point Sangua" },
     },
     summary = [=[Legion Blood Drainers are located in Invasion Point Sangua.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250221,
@@ -1605,7 +1579,7 @@ NS.RegisterNamedMob(125874, {
 -- === END: 125874 ===
 
 -- === ENTRY: 124592 ===
--- generated: bd2e6607fc93
+-- generated: 1c42e25330c3
 NS.RegisterNamedMob(124592, {
     name = "Inquisitor Meto",
     subtitle = "Inquisitor",
@@ -1619,7 +1593,6 @@ NS.RegisterNamedMob(124592, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Meto is an inquisitor boss located within a Greater Invasion Point on Naigtal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Reap",
@@ -1699,7 +1672,7 @@ NS.RegisterNamedMob(124592, {
 -- === END: 124592 ===
 
 -- === ENTRY: 124551 ===
--- generated: 14a0968fc33c
+-- generated: ce8c64186d6a
 NS.RegisterNamedMob(124551, {
     name = "Fiery Trickster (Invasion Points)",
     subtitle = "Imp · Burning Legion",
@@ -1714,7 +1687,6 @@ NS.RegisterNamedMob(124551, {
         { "Status", "Killable" },
     },
     summary = [=[Fiery Tricksters are imps summoned by Matron Folnuna on Cen'gar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 247423,
@@ -1728,7 +1700,7 @@ NS.RegisterNamedMob(124551, {
 -- === END: 124551 ===
 
 -- === ENTRY: 124555 ===
--- generated: 4eb45d53d458
+-- generated: 8cd5051449a1
 NS.RegisterNamedMob(124555, {
     name = "Sotanathor",
     subtitle = "Fel lord · Burning Legion",
@@ -1743,7 +1715,6 @@ NS.RegisterNamedMob(124555, {
         { "Status", "Killable" },
     },
     summary = [=[Sotanathor is a fel lord located on Sangua.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Silence",
@@ -1845,7 +1816,7 @@ NS.RegisterNamedMob(124555, {
 -- === END: 124555 ===
 
 -- === ENTRY: 124492 ===
--- generated: 71c84484d255
+-- generated: 057321f0cf46
 NS.RegisterNamedMob(124492, {
     name = "Occularus",
     subtitle = "Beholder",
@@ -1859,7 +1830,6 @@ NS.RegisterNamedMob(124492, {
         { "Status", "Killable" },
     },
     summary = [=[Occularus is an beholder boss located within a Greater Invasion Point on Val.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gushing Wound",
@@ -1945,7 +1915,7 @@ NS.RegisterNamedMob(124492, {
 -- === END: 124492 ===
 
 -- === ENTRY: 125756 ===
--- generated: a3da24c5f5ad
+-- generated: ac042c52168b
 NS.RegisterNamedMob(125756, {
     name = "Vengeful Conqueror",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1961,7 +1931,6 @@ NS.RegisterNamedMob(125756, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Conquerors are eredar located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238595,
@@ -2006,7 +1975,7 @@ NS.RegisterNamedMob(125856, {
 -- === END: 125856 ===
 
 -- === ENTRY: 125938 ===
--- generated: 0f4638f0c34d
+-- generated: 7245e2517077
 NS.RegisterNamedMob(125938, {
     name = "Searing Infernal (Invasion Points)",
     subtitle = "Infernal · Burning Legion",
@@ -2021,7 +1990,6 @@ NS.RegisterNamedMob(125938, {
         { "Status", "Killable" },
     },
     summary = [=[Searing Infernals are infernals located at the Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Abyssal Smash",
@@ -2057,7 +2025,7 @@ NS.RegisterNamedMob(125954, {
 -- === END: 125954 ===
 
 -- === ENTRY: 107111 ===
--- generated: 773e98b0cc87
+-- generated: 12d1f2afe25f
 NS.RegisterNamedMob(107111, {
     name = "Dreadbringer Valus",
     subtitle = "Nathrezim · Burning Legion",
@@ -2077,7 +2045,6 @@ NS.RegisterNamedMob(107111, {
 
         He later appeared in the Invasion Points.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251896,
@@ -2126,7 +2093,7 @@ NS.RegisterNamedMob(107111, {
 -- === END: 107111 ===
 
 -- === ENTRY: 125777 ===
--- generated: 3bbad7435326
+-- generated: c593e6643c39
 NS.RegisterNamedMob(125777, {
     name = "Wicked Corruptor",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2142,7 +2109,6 @@ NS.RegisterNamedMob(125777, {
         { "Status", "Killable" },
     },
     summary = [=[Wicked Corruptors are eredar located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 249747,
@@ -2221,7 +2187,7 @@ NS.RegisterNamedMob(125790, {
 -- === END: 125790 ===
 
 -- === ENTRY: 107112 ===
--- generated: dc9affaefeba
+-- generated: fe0e3670a732
 NS.RegisterNamedMob(107112, {
     name = "Vogrethar the Defiled",
     subtitle = "Nathrezim · Burning Legion",
@@ -2241,7 +2207,6 @@ NS.RegisterNamedMob(107112, {
 
         During the Legion Invasion, he attacked various locations on Azeroth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251896,
@@ -2366,7 +2331,7 @@ NS.RegisterNamedMob(125967, {
 -- === END: 125967 ===
 
 -- === ENTRY: 125865 ===
--- generated: 26d6fd968053
+-- generated: 570261e931b3
 NS.RegisterNamedMob(125865, {
     name = "Shadowsworn Heretic",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2381,7 +2346,6 @@ NS.RegisterNamedMob(125865, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowsworn Heretic are eredar located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252338,
@@ -2414,7 +2378,7 @@ NS.RegisterNamedMob(125865, {
 -- === END: 125865 ===
 
 -- === ENTRY: 125759 ===
--- generated: fef6ebbaa6a9
+-- generated: c3c080ae2832
 NS.RegisterNamedMob(125759, {
     name = "Shadowsworn Betrayer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2430,7 +2394,6 @@ NS.RegisterNamedMob(125759, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowsworn Betrayers are eredar located in Invasion Points.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251896,
@@ -2502,7 +2465,7 @@ NS.RegisterNamedMob(125963, {
 -- === END: 125963 ===
 
 -- === ENTRY: 124719 ===
--- generated: 037bd2d434b9
+-- generated: 7a9176058839
 NS.RegisterNamedMob(124719, {
     name = "Pit Lord Vilemus",
     subtitle = "Annihilan",
@@ -2516,7 +2479,6 @@ NS.RegisterNamedMob(124719, {
         { "Status", "Killable" },
     },
     summary = [=[Pit Lord Vilemus is an annihilan boss located within a Greater Invasion Point on Aurinor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drain",

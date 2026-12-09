@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 178132 ===
--- generated: 4102f09a2eb8
+-- generated: ac776dd3094f
 NS.RegisterNamedMob(178132, {
     name = "Lady Kisdranath",
     subtitle = "Nathrezim",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(178132, {
     summary = [=[
         Lady Kisdranath is a nathrezim located in Sinfall. She is the true guise of Nadras, a stoneborn who occasionally appears in the sanctum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353573,

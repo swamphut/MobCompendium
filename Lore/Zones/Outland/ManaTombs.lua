@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18429 ===
--- generated: b318550315b4
+-- generated: 3759c7f4b9e1
 NS.RegisterNamedMob(18429, {
     name = "Arcane Fiend",
     subtitle = "Arcane elemental",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(18429, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Fiends are arcane elementals found in the Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33860,
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(18429, {
 -- === END: 18429 ===
 
 -- === ENTRY: 18430 ===
--- generated: f6fe9e9bdf81
+-- generated: 39d8849cd373
 NS.RegisterNamedMob(18430, {
     name = "Ethereal Apprentice",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -49,7 +48,6 @@ NS.RegisterNamedMob(18430, {
     summary = [=[
         Ethereal Apprentices are ethereals that can be found in the Mana-Tombs. They are spawned if players don't kill the Ethereal Beacons summoned by Nexus-Prince Shaffar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32369,
@@ -68,7 +66,7 @@ NS.RegisterNamedMob(18430, {
 -- === END: 18430 ===
 
 -- === ENTRY: 19306 ===
--- generated: 12fc2728cb6b
+-- generated: 04b92cf8cc1c
 NS.RegisterNamedMob(19306, {
     name = "Mana Leech",
     subtitle = "Mana wyrm",
@@ -82,7 +80,6 @@ NS.RegisterNamedMob(19306, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Leeches are mana wyrms that can be found in Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34933,
@@ -108,7 +105,7 @@ NS.RegisterNamedMob(19306, {
 -- === END: 19306 ===
 
 -- === ENTRY: 18314 ===
--- generated: 9688e35fe6d8
+-- generated: 7c02e6a6cec3
 NS.RegisterNamedMob(18314, {
     name = "Nexus Stalker",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -123,7 +120,6 @@ NS.RegisterNamedMob(18314, {
         { "Status", "Killable" },
     },
     summary = [=[Nexus Stalkers are ethereals found in the Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34940,
@@ -162,7 +158,7 @@ NS.RegisterNamedMob(18314, {
 -- === END: 18314 ===
 
 -- === ENTRY: 18315 ===
--- generated: f1a1e092e1d8
+-- generated: 33b03298adac
 NS.RegisterNamedMob(18315, {
     name = "Ethereal Theurgist",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -177,7 +173,6 @@ NS.RegisterNamedMob(18315, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Theurgists are ethereals that can be found in the Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38064,
@@ -214,7 +209,7 @@ NS.RegisterNamedMob(18315, {
 -- === END: 18315 ===
 
 -- === ENTRY: 18341 ===
--- generated: 3b58e43d14f3
+-- generated: c758577b4a0c
 NS.RegisterNamedMob(18341, {
     name = "Pandemonius",
     subtitle = "Voidlord",
@@ -230,7 +225,6 @@ NS.RegisterNamedMob(18341, {
     summary = [=[
         Pandemonius is the first boss of the Mana-Tombs in Auchindoun. He is a gigantic armor-plated Voidlord.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Melee",
@@ -320,7 +314,7 @@ NS.RegisterNamedMob(18341, {
 -- === END: 18341 ===
 
 -- === ENTRY: 19307 ===
--- generated: 66e3905e4b5e
+-- generated: c1c60c6526ff
 NS.RegisterNamedMob(19307, {
     name = "Nexus Terror",
     subtitle = "Voidwraith",
@@ -336,7 +330,6 @@ NS.RegisterNamedMob(19307, {
     summary = [=[
         Nexus Terrors are voidwraiths that can be found in Mana-Tombs, when doing the quest Someone Else's Hard Work Pays Off.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34925,
@@ -369,7 +362,7 @@ NS.RegisterNamedMob(19307, {
 -- === END: 19307 ===
 
 -- === ENTRY: 18317 ===
--- generated: df8cbd6b2498
+-- generated: fc68182e021b
 NS.RegisterNamedMob(18317, {
     name = "Ethereal Priest",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -384,7 +377,6 @@ NS.RegisterNamedMob(18317, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Priests are ethereals that can be found in the Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heal (Holy)",
@@ -422,7 +414,7 @@ NS.RegisterNamedMob(18317, {
 -- === END: 18317 ===
 
 -- === ENTRY: 18394 ===
--- generated: 933fee5313a0
+-- generated: 8625ff4ade4c
 NS.RegisterNamedMob(18394, {
     name = "Ethereal Wraith",
     subtitle = "Arcane wraith",
@@ -438,7 +430,6 @@ NS.RegisterNamedMob(18394, {
     summary = [=[
         Ethereal Wraiths are arcane wraiths found in the Mana-Tombs. They are summoned by Ethereal Spellbinders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34934,
@@ -452,7 +443,7 @@ NS.RegisterNamedMob(18394, {
 -- === END: 18394 ===
 
 -- === ENTRY: 18331 ===
--- generated: 5937a4b6d496
+-- generated: c0ef4333f409
 NS.RegisterNamedMob(18331, {
     name = "Ethereal Darkcaster",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -467,7 +458,6 @@ NS.RegisterNamedMob(18331, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Darkcasters are ethereals that can be found in the Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mana Burn (Shadow)",
@@ -510,7 +500,7 @@ NS.RegisterNamedMob(18331, {
 -- === END: 18331 ===
 
 -- === ENTRY: 18343 ===
--- generated: 5ab63a65cee8
+-- generated: e4cb28c02cdb
 NS.RegisterNamedMob(18343, {
     name = "Tavarok",
     subtitle = "Colossus",
@@ -524,7 +514,6 @@ NS.RegisterNamedMob(18343, {
         { "Status", "Killable" },
     },
     summary = [=[Tavarok is the second boss of Mana-Tombs in Auchindoun. He is a light-blue colossus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crystal Prison",
@@ -584,7 +573,7 @@ NS.RegisterNamedMob(18343, {
 -- === END: 18343 ===
 
 -- === ENTRY: 18313 ===
--- generated: 52f60ad40e5d
+-- generated: 3c31573e9ba3
 NS.RegisterNamedMob(18313, {
     name = "Ethereal Sorcerer",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -599,7 +588,6 @@ NS.RegisterNamedMob(18313, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Sorcerers are ethereals that can be found in the Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15791,
@@ -638,7 +626,7 @@ NS.RegisterNamedMob(18313, {
 -- === END: 18313 ===
 
 -- === ENTRY: 18309 ===
--- generated: 4c195546943a
+-- generated: ebf48e56f812
 NS.RegisterNamedMob(18309, {
     name = "Ethereal Scavenger",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -653,7 +641,6 @@ NS.RegisterNamedMob(18309, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Scavengers are ethereals that can be found in the Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33871,
@@ -688,7 +675,7 @@ NS.RegisterNamedMob(18309, {
 -- === END: 18309 ===
 
 -- === ENTRY: 18312 ===
--- generated: 46ad99bf60d3
+-- generated: aa86651a664d
 NS.RegisterNamedMob(18312, {
     name = "Ethereal Spellbinder",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -703,7 +690,6 @@ NS.RegisterNamedMob(18312, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Spellbinders are ethereals that can be found in the Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Counterspell (Arcane)",
@@ -739,7 +725,7 @@ NS.RegisterNamedMob(18312, {
 -- === END: 18312 ===
 
 -- === ENTRY: 18431 ===
--- generated: 592564a526a7
+-- generated: c24cb7d3288b
 NS.RegisterNamedMob(18431, {
     name = "Ethereal Beacon",
     subtitle = "Spark · Shaffar's ethereals",
@@ -754,7 +740,6 @@ NS.RegisterNamedMob(18431, {
         { "Location", "Mana-Tombs" },
     },
     summary = [=[Ethereal Beacons are sparks that can be summoned by Nexus-Prince Shaffar in the Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15254,
@@ -768,7 +753,7 @@ NS.RegisterNamedMob(18431, {
 -- === END: 18431 ===
 
 -- === ENTRY: 18311 ===
--- generated: 10e098de4f20
+-- generated: 92739716c305
 NS.RegisterNamedMob(18311, {
     name = "Ethereal Crypt Raider",
     subtitle = "Ethereal · Shaffar's ethereals",
@@ -783,7 +768,6 @@ NS.RegisterNamedMob(18311, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Crypt Raider are ethereals that can be found in the Mana-Tombs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31403,
@@ -827,7 +811,7 @@ NS.RegisterNamedMob(18311, {
 -- === END: 18311 ===
 
 -- === ENTRY: 22930 ===
--- generated: efd3825eb107
+-- generated: 32134eeed845
 NS.RegisterNamedMob(22930, {
     name = "Yor",
     subtitle = "Void terror",
@@ -844,7 +828,6 @@ NS.RegisterNamedMob(22930, {
     summary = [=[
         Yor is a summoned boss in front of Nexus-Prince Shaffar in the Mana-Tombs in Auchindoun, and is only summonable in Heroic mode. After completing the quest The Mark of the Nexus-King and obtaining either Shaffar's Stasis Chamber Key or The Eye of Haramad, one can open Shaffar's Stasis Chamber.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stomp",

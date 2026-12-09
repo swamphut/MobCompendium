@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 76141 ===
--- generated: d3e7fd0bd1f3
+-- generated: 30699383373c
 NS.RegisterNamedMob(76141, {
     name = "Araknath",
     subtitle = "Apexis guardian",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(76141, {
         { "Status", "Killable" },
     },
     summary = [=[Araknath is the second boss of Skyreach in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Smash",
@@ -90,7 +89,7 @@ NS.RegisterNamedMob(76141, {
 -- === END: 76141 ===
 
 -- === ENTRY: 79467 ===
--- generated: 148ad57e8adc
+-- generated: 690c6c5f6811
 NS.RegisterNamedMob(79467, {
     name = "Adept of the Dawn",
     subtitle = "High arakkoa · Adherents of Rukhmar",
@@ -105,7 +104,6 @@ NS.RegisterNamedMob(79467, {
         { "Status", "Killable" },
     },
     summary = [=[Adepts of the Dawn are high arakkoa located in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153521,
@@ -143,7 +141,7 @@ NS.RegisterNamedMob(79467, {
 -- === END: 79467 ===
 
 -- === ENTRY: 79462 ===
--- generated: 7c432b4d1bf6
+-- generated: 48999e274433
 NS.RegisterNamedMob(79462, {
     name = "Blinding Sun Priestess",
     subtitle = "High arakkoa · Adherents of Rukhmar",
@@ -158,7 +156,6 @@ NS.RegisterNamedMob(79462, {
         { "Status", "Killable" },
     },
     summary = [=[Blinding Sun Priestesses are arakkoa located in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152953,
@@ -194,7 +191,7 @@ NS.RegisterNamedMob(79462, {
 -- === END: 79462 ===
 
 -- === ENTRY: 79466 ===
--- generated: 6df21ef69bef
+-- generated: abfed48d95af
 NS.RegisterNamedMob(79466, {
     name = "Initiate of the Rising Sun",
     subtitle = "High arakkoa · Adherents of Rukhmar",
@@ -209,7 +206,6 @@ NS.RegisterNamedMob(79466, {
         { "Status", "Killable" },
     },
     summary = [=[Initiates of the Rising Sun are arakkoa located in the Lower Quarter and Grand Spire in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153521,
@@ -246,7 +242,7 @@ NS.RegisterNamedMob(79466, {
 -- === END: 79466 ===
 
 -- === ENTRY: 78932 ===
--- generated: 7597d4bf19f3
+-- generated: 918f4d5f2f40
 NS.RegisterNamedMob(78932, {
     name = "Driving Gale-Caller",
     subtitle = "High arakkoa",
@@ -260,7 +256,6 @@ NS.RegisterNamedMob(78932, {
         { "Status", "Killable" },
     },
     summary = [=[Driving Gale-Callers are high arakkoa located in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153905,
@@ -298,7 +293,7 @@ NS.RegisterNamedMob(78932, {
 -- === END: 78932 ===
 
 -- === ENTRY: 75964 ===
--- generated: 577f5df43eb3
+-- generated: 0659be352936
 NS.RegisterNamedMob(75964, {
     name = "Ranjit",
     subtitle = "Arakkoa",
@@ -313,7 +308,6 @@ NS.RegisterNamedMob(75964, {
         { "Status", "Killable" },
     },
     summary = [=[Ranjit is the first boss of Skyreach in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Four Winds",
@@ -422,7 +416,7 @@ NS.RegisterNamedMob(75964, {
 -- === END: 75964 ===
 
 -- === ENTRY: 76205 ===
--- generated: dbf60b4477fb
+-- generated: 37593b9dd1f5
 NS.RegisterNamedMob(76205, {
     name = "Blooded Bladefeather",
     subtitle = "High arakkoa · Adherents of Rukhmar",
@@ -437,7 +431,6 @@ NS.RegisterNamedMob(76205, {
         { "Status", "Killable" },
     },
     summary = [=[Blooded Bladefeathers are arakkoa located in the Lower Quarter in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165733,
@@ -460,7 +453,7 @@ NS.RegisterNamedMob(76205, {
 -- === END: 76205 ===
 
 -- === ENTRY: 76116 ===
--- generated: 12ac7dd84a4f
+-- generated: 3bfc3d331428
 NS.RegisterNamedMob(76116, {
     name = "Diving Chakram Spinner",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -475,7 +468,6 @@ NS.RegisterNamedMob(76116, {
         { "Status", "Killable" },
     },
     summary = [=[Diving Chakram Spinners are arakkoa located in Lower Quarter in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158099,
@@ -520,7 +512,7 @@ NS.RegisterNamedMob(76116, {
 -- === END: 76116 ===
 
 -- === ENTRY: 79463 ===
--- generated: 835a58db7fc1
+-- generated: f05b86bdd442
 NS.RegisterNamedMob(79463, {
     name = "Radiant Supernova",
     subtitle = "High arakkoa · Adherents of Rukhmar",
@@ -535,7 +527,6 @@ NS.RegisterNamedMob(79463, {
         { "Status", "Killable" },
     },
     summary = [=[Radiant Supernovas are high arakkoa located in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152953,
@@ -563,7 +554,7 @@ NS.RegisterNamedMob(79463, {
 -- === END: 79463 ===
 
 -- === ENTRY: 79303 ===
--- generated: 6037c54eee94
+-- generated: c690382bc62e
 NS.RegisterNamedMob(79303, {
     name = "Adorned Bladetalon",
     subtitle = "High arakkoa · Adherents of Rukhmar",
@@ -578,7 +569,6 @@ NS.RegisterNamedMob(79303, {
         { "Status", "Killable" },
     },
     summary = [=[Adorned Bladetalons are high arakkoa located in the Grand Spire in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165733,
@@ -617,7 +607,7 @@ NS.RegisterNamedMob(79303, {
 -- === END: 79303 ===
 
 -- === ENTRY: 76376 ===
--- generated: e5ee0ce84187
+-- generated: 1b32029effe8
 NS.RegisterNamedMob(76376, {
     name = "Skyreach Arcanologist",
     subtitle = "High arakkoa",
@@ -631,7 +621,6 @@ NS.RegisterNamedMob(76376, {
         { "Status", "Killable" },
     },
     summary = [=[Skyreach Arcanologist is a high arakkoa located in the Grand Spire in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160288,
@@ -658,7 +647,7 @@ NS.RegisterNamedMob(76376, {
 -- === END: 76376 ===
 
 -- === ENTRY: 76253 ===
--- generated: 4b0ef1d146d8
+-- generated: a1dbf36099d4
 NS.RegisterNamedMob(76253, {
     name = "Dread Raven Hatchling",
     subtitle = "Dread raven",
@@ -672,7 +661,6 @@ NS.RegisterNamedMob(76253, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Raven Hatchlings are dread ravens located in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Excited",
@@ -689,7 +677,7 @@ NS.RegisterNamedMob(76253, {
 -- === END: 76253 ===
 
 -- === ENTRY: 76145 ===
--- generated: 292d3b51a045
+-- generated: 5515b782f5bd
 NS.RegisterNamedMob(76145, {
     name = "Grand Defense Construct",
     subtitle = "Apexis guardian · Adherents of Rukhmar",
@@ -704,7 +692,6 @@ NS.RegisterNamedMob(76145, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Defense Constructs are Apexis guardians located in the top Grand Spire in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152999,
@@ -725,7 +712,7 @@ NS.RegisterNamedMob(76145, {
 -- === END: 76145 ===
 
 -- === ENTRY: 76379 ===
--- generated: d6b7567bc9f7
+-- generated: fc631eb9b8eb
 NS.RegisterNamedMob(76379, {
     name = "Rukhran",
     subtitle = "Firehawk",
@@ -739,7 +726,6 @@ NS.RegisterNamedMob(76379, {
         { "Status", "Killable" },
     },
     summary = [=[Rukhran is the third boss of Skyreach in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pierce Armor",
@@ -840,7 +826,7 @@ NS.RegisterNamedMob(76379, {
 -- === END: 76379 ===
 
 -- === ENTRY: 75976 ===
--- generated: d84f3a37b03e
+-- generated: c975dae1727f
 NS.RegisterNamedMob(75976, {
     name = "Low-Born Arakkoa",
     subtitle = "Arakkoa",
@@ -857,7 +843,6 @@ NS.RegisterNamedMob(75976, {
     summary = [=[
         Low-Born Arakkoa are arakkoa that are held in chains by the Skyreach Overlord at the Lower Quarter in Skyreach. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154368,
@@ -876,7 +861,7 @@ NS.RegisterNamedMob(75976, {
 -- === END: 75976 ===
 
 -- === ENTRY: 76087 ===
--- generated: 4ffe8da12f24
+-- generated: 39152054862d
 NS.RegisterNamedMob(76087, {
     name = "Defense Construct (Skyreach)",
     subtitle = "Apexis guardian",
@@ -890,7 +875,6 @@ NS.RegisterNamedMob(76087, {
         { "Status", "Killable" },
     },
     summary = [=[The Defense Construct is an apexis guardian found at the Grand Spire in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152973,
@@ -916,7 +900,7 @@ NS.RegisterNamedMob(76087, {
 -- === END: 76087 ===
 
 -- === ENTRY: 76778 ===
--- generated: 0a24b869895a
+-- generated: e793bde16fd8
 NS.RegisterNamedMob(76778, {
     name = "Life-Pact Familiar",
     subtitle = "Phoenix",
@@ -935,7 +919,6 @@ NS.RegisterNamedMob(76778, {
         - Herald of Sunrise (Mythic only)
         - Radiant Supernova
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154923,
@@ -951,7 +934,7 @@ NS.RegisterNamedMob(76778, {
 -- === END: 76778 ===
 
 -- === ENTRY: 250992 ===
--- generated: f181f94b6551
+-- generated: eec901ee812d
 NS.RegisterNamedMob(250992, {
     name = "Raging Squall",
     subtitle = "Air elemental",
@@ -965,7 +948,6 @@ NS.RegisterNamedMob(250992, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Squalls are air elementals found in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1255922,
@@ -984,7 +966,7 @@ NS.RegisterNamedMob(250992, {
 -- === END: 250992 ===
 
 -- === ENTRY: 76142 ===
--- generated: 6f050cbc9080
+-- generated: 2b14ec8c477e
 NS.RegisterNamedMob(76142, {
     name = "Skyreach Sun Construct Prototype",
     subtitle = "Apexis guardian · Adherents of Rukhmar",
@@ -999,7 +981,6 @@ NS.RegisterNamedMob(76142, {
         { "Status", "Killable" },
     },
     summary = [=[Skyreach Sun Construct Prototypes are Apexis guardians located in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154149,
@@ -1022,7 +1003,7 @@ NS.RegisterNamedMob(76142, {
 -- === END: 76142 ===
 
 -- === ENTRY: 76266 ===
--- generated: 08f584e82b07
+-- generated: ff544c4bd738
 NS.RegisterNamedMob(76266, {
     name = "High Sage Viryx (tactics)",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -1037,7 +1018,6 @@ NS.RegisterNamedMob(76266, {
         { "Status", "Killable" },
     },
     summary = [=[High Sage Viryx is the final Boss of Skyreach in Spires of Arak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cast Down",
@@ -1153,7 +1133,7 @@ NS.RegisterNamedMob(76266, {
 -- === END: 76266 ===
 
 -- === ENTRY: 76154 ===
--- generated: 28fd95df6c23
+-- generated: 13d772f154cd
 NS.RegisterNamedMob(76154, {
     name = "Skyreach Raven Whisperer",
     subtitle = "High arakkoa",
@@ -1167,7 +1147,6 @@ NS.RegisterNamedMob(76154, {
         { "Status", "Killable" },
     },
     summary = [=[Skyreach Raven Whisperer is a high arakkoa located in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153926,
@@ -1186,7 +1165,7 @@ NS.RegisterNamedMob(76154, {
 -- === END: 76154 ===
 
 -- === ENTRY: 79469 ===
--- generated: f22a4dbb5796
+-- generated: f00559416bb1
 NS.RegisterNamedMob(79469, {
     name = "Whirling Dervish",
     subtitle = "High arakkoa · Adherents of Rukhmar",
@@ -1201,7 +1180,6 @@ NS.RegisterNamedMob(79469, {
         { "Status", "Killable" },
     },
     summary = [=[Whirling Dervishes are arakkoa located in Lower Quarter and Grand Spire in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153905,
@@ -1248,7 +1226,7 @@ NS.RegisterNamedMob(79469, {
 -- === END: 79469 ===
 
 -- === ENTRY: 76094 ===
--- generated: 3a2b8f96a3ea
+-- generated: a475e824e5a6
 NS.RegisterNamedMob(76094, {
     name = "Sun Trinket",
     subtitle = "Named Creature",
@@ -1259,7 +1237,6 @@ NS.RegisterNamedMob(76094, {
         { "Location", "Skyreach" },
     },
     summary = [=[Sun Trinkets are summoned by Adepts of the Dawn and Initiates of the Rising Sun in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154216,
@@ -1273,7 +1250,7 @@ NS.RegisterNamedMob(76094, {
 -- === END: 76094 ===
 
 -- === ENTRY: 79093 ===
--- generated: 0dcfb2a663a8
+-- generated: 12cd98a5ef93
 NS.RegisterNamedMob(79093, {
     name = "Suntalon",
     subtitle = "Kaliri",
@@ -1287,7 +1264,6 @@ NS.RegisterNamedMob(79093, {
         { "Status", "Killable" },
     },
     summary = [=[Suntalons are kaliri located in the Overlook in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152982,
@@ -1308,7 +1284,7 @@ NS.RegisterNamedMob(79093, {
 -- === END: 79093 ===
 
 -- === ENTRY: 76132 ===
--- generated: ef1ca7257c2a
+-- generated: fb534cb3df92
 NS.RegisterNamedMob(76132, {
     name = "Soaring Chakram Master",
     subtitle = "Arakkoa · Adherents of Rukhmar",
@@ -1323,7 +1299,6 @@ NS.RegisterNamedMob(76132, {
         { "Status", "Killable" },
     },
     summary = [=[Soaring Chakram Masters are arakkoa located in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade Dance",
@@ -1389,7 +1364,7 @@ NS.RegisterNamedMob(76227, {
 -- === END: 76227 ===
 
 -- === ENTRY: 75975 ===
--- generated: 3ecd20ff430a
+-- generated: 59ea601a6536
 NS.RegisterNamedMob(75975, {
     name = "Skyreach Overlord",
     subtitle = "Arakkoa",
@@ -1405,7 +1380,6 @@ NS.RegisterNamedMob(75975, {
     summary = [=[
         The Skyreach Overlord is an arakkoa found at the Lower Quarter in Skyreach. It holds several Low-Born Arakkoa in chains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153177,
@@ -1421,7 +1395,7 @@ NS.RegisterNamedMob(75975, {
 -- === END: 75975 ===
 
 -- === ENTRY: 77559 ===
--- generated: a9c1a292fc38
+-- generated: d5881967c3ca
 NS.RegisterNamedMob(77559, {
     name = "Solar Magnifier (Skyreach)",
     subtitle = "Apexis guardian",
@@ -1435,7 +1409,6 @@ NS.RegisterNamedMob(77559, {
         { "Status", "Killable" },
     },
     summary = [=[Solar Magnifiers are apexis guardians found at the Grand Spire in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152917,
@@ -1485,7 +1458,7 @@ NS.RegisterNamedMob(76267, {
 -- === END: 76267 ===
 
 -- === ENTRY: 76292 ===
--- generated: b0467f052e55
+-- generated: 481187cfd650
 NS.RegisterNamedMob(76292, {
     name = "Skyreach Shield Construct",
     subtitle = "Apexis guardian",
@@ -1501,7 +1474,6 @@ NS.RegisterNamedMob(76292, {
     summary = [=[
         Skyreach Shield Constructs are apexis guardians that are periodically summoned by High Sage Viryx at the Grand Spire in Skyreach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154055,
@@ -1515,7 +1487,7 @@ NS.RegisterNamedMob(76292, {
 -- === END: 76292 ===
 
 -- === ENTRY: 78933 ===
--- generated: 5032e5554bf0
+-- generated: cdbff2f14a8d
 NS.RegisterNamedMob(78933, {
     name = "Solar Elemental",
     subtitle = "Fire elemental",
@@ -1529,7 +1501,6 @@ NS.RegisterNamedMob(78933, {
         { "Status", "Killable" },
     },
     summary = [=[Solar Elementals are fire elementals found in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1258217,
@@ -1548,7 +1519,7 @@ NS.RegisterNamedMob(78933, {
 -- === END: 78933 ===
 
 -- === ENTRY: 251880 ===
--- generated: 4b8e92082827
+-- generated: 221f2aaa7280
 NS.RegisterNamedMob(251880, {
     name = "Solar Orb",
     subtitle = "Orb",
@@ -1562,7 +1533,6 @@ NS.RegisterNamedMob(251880, {
         { "Status", "Killable" },
     },
     summary = [=[Solar Orbs are orbs summoned by Solar Elementals in Skyreach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1254329,

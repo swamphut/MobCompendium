@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 29412 ===
--- generated: e21ebb2f2718
+-- generated: 31d460ea0ad5
 NS.RegisterNamedMob(29412, {
     name = "Crystalweb Spitter",
     subtitle = "Crystal spider",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(29412, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalweb Spitters are crystal spiders found inside Crystalweb Cavern in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57616,
@@ -41,7 +40,7 @@ NS.RegisterNamedMob(29412, {
 -- === END: 29412 ===
 
 -- === ENTRY: 30320 ===
--- generated: 831f069d9912
+-- generated: c2a243728222
 NS.RegisterNamedMob(30320, {
     name = "Battlescarred Frostworg",
     subtitle = "Worg · Sons of Hodir",
@@ -56,7 +55,6 @@ NS.RegisterNamedMob(30320, {
         { "Status", "Killable" },
     },
     summary = [=[Battlescarred Frostworgs are worgs located in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61572,
@@ -75,7 +73,7 @@ NS.RegisterNamedMob(30320, {
 -- === END: 30320 ===
 
 -- === ENTRY: 29411 ===
--- generated: 5c900fee26d1
+-- generated: c73a345f2087
 NS.RegisterNamedMob(29411, {
     name = "Crystalweb Weaver",
     subtitle = "Crystal spider",
@@ -89,7 +87,6 @@ NS.RegisterNamedMob(29411, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalweb Weavers are crystal spiders found inside Crystalweb Cavern in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47698,
@@ -107,7 +104,7 @@ NS.RegisterNamedMob(29411, {
 -- === END: 29411 ===
 
 -- === ENTRY: 30353 ===
--- generated: bf4c95f3041d
+-- generated: 4cd1aa98bc03
 NS.RegisterNamedMob(30353, {
     name = "Duronn the Runewrought",
     subtitle = "Iron golem",
@@ -121,7 +118,6 @@ NS.RegisterNamedMob(30353, {
         { "Status", "Killable" },
     },
     summary = [=[Duronn the Runewrought is an iron golem found at the Terrace of the Makers in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61315,
@@ -144,7 +140,7 @@ NS.RegisterNamedMob(30353, {
 -- === END: 30353 ===
 
 -- === ENTRY: 32500 ===
--- generated: 2b98dc8c369f
+-- generated: a9829ae36791
 NS.RegisterNamedMob(32500, {
     name = "Dirkee",
     subtitle = "Mechagnome",
@@ -157,7 +153,6 @@ NS.RegisterNamedMob(32500, {
         { "Location", "The Storm Peaks" },
     },
     summary = [=[Dirkee is a rare mechagnome that wanders the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61110,
@@ -224,7 +219,7 @@ NS.RegisterNamedMob("arctic_fox_kit", {
 -- === END: arctic_fox_kit ===
 
 -- === ENTRY: 149831 ===
--- generated: d5c00a8ddfa1
+-- generated: a06e8e40eef4
 NS.RegisterNamedMob(149831, {
     name = "Essence of Hati (Storm Peaks)",
     subtitle = "Wolf",
@@ -240,7 +235,6 @@ NS.RegisterNamedMob(149831, {
     summary = [=[
         The Essence of Hati is one part of the scattered essence of Thorim's pet wolf, Hati. In its madness, it had trapped Thorim in his throne. It was ultimately defeated by the Huntmaster of the Unseen Path and absorbed into the Thunderspark.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294373,
@@ -280,7 +274,7 @@ NS.RegisterNamedMob(149831, {
 -- === END: 149831 ===
 
 -- === ENTRY: 34920 ===
--- generated: a665e597fc1c
+-- generated: 7ff2c9ad4d10
 NS.RegisterNamedMob(34920, {
     name = "Deep Jormungar",
     subtitle = "Jormungar",
@@ -294,7 +288,6 @@ NS.RegisterNamedMob(34920, {
         { "Status", "Killable" },
     },
     summary = [=[Deep Jormungar are jormungar found at the Engine of the Makers in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61597,
@@ -379,7 +372,7 @@ NS.RegisterNamedMob(29427, {
 -- === END: 29427 ===
 
 -- === ENTRY: 30341 ===
--- generated: a062dc3ad385
+-- generated: 0ba6b3b2c66f
 NS.RegisterNamedMob(30341, {
     name = "Eisenfaust",
     subtitle = "Stone giant",
@@ -393,7 +386,6 @@ NS.RegisterNamedMob(30341, {
         { "Status", "Killable" },
     },
     summary = [=[Eisenfaust is a stone giant found in the Hall of the Shaper in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56490,
@@ -433,7 +425,7 @@ NS.RegisterNamedMob(30040, {
 -- === END: 30040 ===
 
 -- === ENTRY: 31797 ===
--- generated: 01f235497db2
+-- generated: 65297a62af35
 NS.RegisterNamedMob(31797, {
     name = "Ancient Sentinel (Storm Peaks)",
     subtitle = "Stone golem",
@@ -447,7 +439,6 @@ NS.RegisterNamedMob(31797, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Sentinels are stone golems located in Loken's Bargain in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12612,
@@ -493,7 +484,7 @@ NS.RegisterNamedMob(30164, {
 -- === END: 30164 ===
 
 -- === ENTRY: 30160 ===
--- generated: 8106a2b9a9fa
+-- generated: 19214ead6e77
 NS.RegisterNamedMob(30160, {
     name = "Brittle Revenant",
     subtitle = "Ice revenant",
@@ -509,7 +500,6 @@ NS.RegisterNamedMob(30160, {
     summary = [=[
         Brittle Revenants are ice revenants found on the frozen surface of Frostfield Lake in the Storm Peaks. They can be mined once killed, yielding Geodesic Fragments and the occasional Crystallized Earth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50731,
@@ -554,7 +544,7 @@ NS.RegisterNamedMob(30423, {
 -- === END: 30423 ===
 
 -- === ENTRY: 149790 ===
--- generated: bae32d934bef
+-- generated: 12e0791e8178
 NS.RegisterNamedMob(149790, {
     name = "Frenzied Drone",
     subtitle = "Silithid scarab",
@@ -570,7 +560,6 @@ NS.RegisterNamedMob(149790, {
     summary = [=[
         Frenzied Drones are silithid scarab projections that appear at the Inventor's Library in the Storm Peaks during Telemetry Online.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293052,
@@ -584,7 +573,7 @@ NS.RegisterNamedMob(149790, {
 -- === END: 149790 ===
 
 -- === ENTRY: 29793 ===
--- generated: 35c2c33f8593
+-- generated: 5ccb5b80ff12
 NS.RegisterNamedMob(29793, {
     name = "Frostfeather Witch",
     subtitle = "Harpy · Frostfeather",
@@ -601,7 +590,6 @@ NS.RegisterNamedMob(29793, {
     summary = [=[
         Frostfeather Witches are harpies located in the Rohemdal Pass area of the Storm Peaks. Glorthal Stiffbeard at Frosthold wants them killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51877,
@@ -666,7 +654,7 @@ NS.RegisterNamedMob(29426, {
 -- === END: 29426 ===
 
 -- === ENTRY: 29626 ===
--- generated: ec2299aee186
+-- generated: 6098f5812bad
 NS.RegisterNamedMob(29626, {
     name = "Tormar Frostgut",
     subtitle = "Magnataur",
@@ -682,7 +670,6 @@ NS.RegisterNamedMob(29626, {
     summary = [=[
         Tormar Frostgut is a magnataur who appears after planting the Hardpacked Explosive Bundle at Frostgut's Altar in Garm in the Storm Peaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50410,
@@ -709,7 +696,7 @@ NS.RegisterNamedMob(29626, {
 -- === END: 29626 ===
 
 -- === ENTRY: 29553 ===
--- generated: accdcc4f053f
+-- generated: 5be7ff608e4e
 NS.RegisterNamedMob(29553, {
     name = "Garm Watcher",
     subtitle = "Magnataur · Garm herd",
@@ -725,7 +712,6 @@ NS.RegisterNamedMob(29553, {
         { "Status", "Killable" },
     },
     summary = [=[Garm Watchers are magnataur located in Garm in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50413,
@@ -749,7 +735,7 @@ NS.RegisterNamedMob(29553, {
 -- === END: 29553 ===
 
 -- === ENTRY: 30167 ===
--- generated: 9379431e7429
+-- generated: 0b0e355fdc22
 NS.RegisterNamedMob(30167, {
     name = "Gimorak",
     subtitle = "Worg",
@@ -763,7 +749,6 @@ NS.RegisterNamedMob(30167, {
         { "Status", "Killable" },
     },
     summary = [=[Gimorak is a worg found within Gimorak's Den in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50047,
@@ -904,7 +889,7 @@ NS.RegisterNamedMob(30147, {
 -- === END: 30147 ===
 
 -- === ENTRY: 30003 ===
--- generated: 8261d70b12c6
+-- generated: d8427d9ea711
 NS.RegisterNamedMob(30003, {
     name = "Gnarlhide",
     subtitle = "Gnoll · Savage Hill tribe",
@@ -919,7 +904,6 @@ NS.RegisterNamedMob(30003, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlhide is a gnoll mystic and the leader of the Savage Hill gnolls in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60290,
@@ -956,7 +940,7 @@ NS.RegisterNamedMob(30003, {
 -- === END: 30003 ===
 
 -- === ENTRY: 149789 ===
--- generated: 8e72684a9126
+-- generated: 0cb6517daecc
 NS.RegisterNamedMob(149789, {
     name = "Hyldnir Drakerider",
     subtitle = "Frost vrykul · Hyldnir",
@@ -973,7 +957,6 @@ NS.RegisterNamedMob(149789, {
     summary = [=[
         Hyldnir Drakerider is a frost vrykul projection that appears at the Inventor's Library in the Storm Peaks during Telemetry Online.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293088,
@@ -1024,7 +1007,7 @@ NS.RegisterNamedMob(29619, {
 -- === END: 29619 ===
 
 -- === ENTRY: 30376 ===
--- generated: 234172f6c5c2
+-- generated: da435d357a66
 NS.RegisterNamedMob(30376, {
     name = "Halefnir the Windborn",
     subtitle = "Lightning revenant",
@@ -1040,7 +1023,6 @@ NS.RegisterNamedMob(30376, {
     summary = [=[
         Halefnir the Windborn is a lightning revenant found at the Terrace of the Makers in the Storm Peaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20831,
@@ -1101,7 +1083,7 @@ NS.RegisterNamedMob(29460, {
 -- === END: 29460 ===
 
 -- === ENTRY: 106737 ===
--- generated: 04065a313c98
+-- generated: 6286d41a1a80
 NS.RegisterNamedMob(106737, {
     name = "Fervent Stormcaller",
     subtitle = "Vrykul",
@@ -1117,7 +1099,6 @@ NS.RegisterNamedMob(106737, {
     summary = [=[
         Fervent Stormcallers are vrykul attacking the Temple of Storms in the Storm Peaks with Thunderous Proto-Drakes during Never Hunt Alone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212104,
@@ -1131,7 +1112,7 @@ NS.RegisterNamedMob(106737, {
 -- === END: 106737 ===
 
 -- === ENTRY: 149788 ===
--- generated: ec273305f3e1
+-- generated: b5a19922d8e1
 NS.RegisterNamedMob(149788, {
     name = "Frigid Proto-Whelp",
     subtitle = "Proto-dragon",
@@ -1147,7 +1128,6 @@ NS.RegisterNamedMob(149788, {
     summary = [=[
         Frigid Proto-Whelps are two proto-dragon whelp projections that appear at the Inventor's Library in the Storm Peaks during Telemetry Online.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293055,
@@ -1161,7 +1141,7 @@ NS.RegisterNamedMob(149788, {
 -- === END: 149788 ===
 
 -- === ENTRY: 29792 ===
--- generated: a22484818244
+-- generated: 0a263ff01fd8
 NS.RegisterNamedMob(29792, {
     name = "Frostfeather Screecher",
     subtitle = "Harpy · Frostfeather",
@@ -1178,7 +1158,6 @@ NS.RegisterNamedMob(29792, {
     summary = [=[
         Frostfeather Screechers are harpies located in the Rohemdal Pass area of Storm Peaks. Glorthal Stiffbeard at Frosthold wants them killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57815,
@@ -1196,7 +1175,7 @@ NS.RegisterNamedMob(29792, {
 -- === END: 29792 ===
 
 -- === ENTRY: 29794 ===
--- generated: 2154a96ec0ee
+-- generated: 5f924d4fea84
 NS.RegisterNamedMob(29794, {
     name = "Sirana Iceshriek",
     subtitle = "Harpy · Frostfeather",
@@ -1213,7 +1192,6 @@ NS.RegisterNamedMob(29794, {
     summary = [=[
         Sirana Iceshriek is a harpy located in the Rohemdal Pass in the Storm Peaks. She leads the Frostfeather matriarchy of harpies. Glorthal Stiffbeard wants her killed for her involvement in some recent harpy attacks against Frosthold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61211,
@@ -1251,7 +1229,7 @@ NS.RegisterNamedMob(29562, {
 -- === END: 29562 ===
 
 -- === ENTRY: 29461 ===
--- generated: 77d66e5c32f6
+-- generated: 281132d251ce
 NS.RegisterNamedMob(29461, {
     name = "Icetip Crawler",
     subtitle = "Crystal spider",
@@ -1265,7 +1243,6 @@ NS.RegisterNamedMob(29461, {
         { "Status", "Killable" },
     },
     summary = [=[Icetip Crawlers are crystal spiders found deeply Crystalweb Cavern in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57617,
@@ -1305,7 +1282,7 @@ NS.RegisterNamedMob(30064, {
 -- === END: 30064 ===
 
 -- === ENTRY: 30445 ===
--- generated: a5826741557e
+-- generated: c31b2298350b
 NS.RegisterNamedMob(30445, {
     name = "Ice Steppe Bull",
     subtitle = "Rhino",
@@ -1319,7 +1296,6 @@ NS.RegisterNamedMob(30445, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Steppe Bulls are rhinos located in the Foot Steppes in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55193,
@@ -1340,7 +1316,7 @@ NS.RegisterNamedMob(30445, {
 -- === END: 30445 ===
 
 -- === ENTRY: 29844 ===
--- generated: 0cf88be52d8f
+-- generated: fe50e5aadd64
 NS.RegisterNamedMob(29844, {
     name = "Icebound Revenant",
     subtitle = "Ice revenant",
@@ -1357,7 +1333,6 @@ NS.RegisterNamedMob(29844, {
     summary = [=[
         Icebound Revenants are ice revenants located at the entrance of and in the Frigid Tomb in the Storm Peaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55216,
@@ -1371,7 +1346,7 @@ NS.RegisterNamedMob(29844, {
 -- === END: 29844 ===
 
 -- === ENTRY: 29979 ===
--- generated: b68a1cbc9835
+-- generated: d3113eeb1800
 NS.RegisterNamedMob(29979, {
     name = "Iron Dwarf Magus",
     subtitle = "Iron dwarf",
@@ -1385,7 +1360,6 @@ NS.RegisterNamedMob(29979, {
         { "Status", "Killable" },
     },
     summary = [=[Iron Dwarf Magi are iron dwarves located in the Terrace of the Makers in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -1405,7 +1379,7 @@ NS.RegisterNamedMob(29979, {
 -- === END: 29979 ===
 
 -- === ENTRY: 30300 ===
--- generated: 07c9ea570e22
+-- generated: eda62e5c921e
 NS.RegisterNamedMob(30300, {
     name = "Iron Colossus",
     subtitle = "Iron giant",
@@ -1420,7 +1394,6 @@ NS.RegisterNamedMob(30300, {
     summary = [=[
         The Iron Colossus was built by the stormforged iron dwarves to reinforce Loken's army in Ulduar. The Iron Colossus was made in Narvir's Cradle and Nidavelir in the Storm Peaks, using saronite and iron ore. It also used the Heart of the Storm, without which its weapons would be much weaker. No matter how tough the colossus' armor was, it was still vulnerable to acid, a weakness that Bruor's men took advantage of with their trained, adult jormungar's acid breath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61673,
@@ -1438,7 +1411,7 @@ NS.RegisterNamedMob(30300, {
 -- === END: 30300 ===
 
 -- === ENTRY: 29694 ===
--- generated: 2dd0f55dbff8
+-- generated: 372a11aa84a2
 NS.RegisterNamedMob(29694, {
     name = "Hyldsmeet Drakerider",
     subtitle = "Frost vrykul · Hyldnir",
@@ -1455,7 +1428,6 @@ NS.RegisterNamedMob(29694, {
     summary = [=[
         Hyldsmeet Drakeriders are frost vrykul located in the Temple of Storms in the Storm Peaks. They are riding Hyldsmeet Proto-Drakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -1471,7 +1443,7 @@ NS.RegisterNamedMob(29694, {
 -- === END: 29694 ===
 
 -- === ENTRY: 30148 ===
--- generated: f82d090eb7ed
+-- generated: 24024ebd2602
 NS.RegisterNamedMob(30148, {
     name = "Infesting Jormungar",
     subtitle = "Jormungar",
@@ -1485,7 +1457,6 @@ NS.RegisterNamedMob(30148, {
         { "Status", "Killable" },
     },
     summary = [=[Infesting Jormungar are jormungar found in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56103,
@@ -1508,7 +1479,7 @@ NS.RegisterNamedMob(30148, {
 -- === END: 30148 ===
 
 -- === ENTRY: 29469 ===
--- generated: 7dd58eeda1ce
+-- generated: 3686f5958bcc
 NS.RegisterNamedMob(29469, {
     name = "Ice Steppe Rhino",
     subtitle = "Rhino",
@@ -1522,7 +1493,6 @@ NS.RegisterNamedMob(29469, {
         { "Status", "Killable" },
     },
     summary = [=[Ice Steppe Rhinos are rhinos located in the Foot Steppes in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55193,
@@ -1542,7 +1512,7 @@ NS.RegisterNamedMob(29469, {
 -- === END: 29469 ===
 
 -- === ENTRY: 29402 ===
--- generated: 3f89b6c57950
+-- generated: 99e7d3db48ff
 NS.RegisterNamedMob(29402, {
     name = "Ironwool Mammoth",
     subtitle = "Mammoth",
@@ -1558,7 +1528,6 @@ NS.RegisterNamedMob(29402, {
     summary = [=[
         Ironwool Mammoths are mammoths located in Garm's Bane and Snowblind Hills in the Storm Peaks. They can be blown to smithereens using a U.D.E.D. from the U.D.E.D. Dispenser next to Tore Rumblewrench. This messy action will leave behind a Mammoth Carcass and several chunks of Mammoth Meat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56356,
@@ -1581,7 +1550,7 @@ NS.RegisterNamedMob(29402, {
 -- === END: 29402 ===
 
 -- === ENTRY: 30142 ===
--- generated: c0a1cf78dc1f
+-- generated: d32cfe8f86a2
 NS.RegisterNamedMob(30142, {
     name = "The Iron Watcher",
     subtitle = "Iron giant",
@@ -1594,7 +1563,6 @@ NS.RegisterNamedMob(30142, {
         { "Location", "Storm Peaks" },
     },
     summary = [=[The Iron Watcher is an iron giant found in Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Thundering Stomp",
@@ -1621,7 +1589,7 @@ NS.RegisterNamedMob(30142, {
 -- === END: 30142 ===
 
 -- === ENTRY: 29984 ===
--- generated: 630cbfe7d86e
+-- generated: 44bffb9fb329
 NS.RegisterNamedMob(29984, {
     name = "Iron Sentinel",
     subtitle = "Iron giant",
@@ -1634,7 +1602,6 @@ NS.RegisterNamedMob(29984, {
         { "Location", "Terrace of the Makers, Storm Peaks" },
     },
     summary = [=[Iron Sentinels are iron giants located at the Terrace of the Makers in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56490,
@@ -1657,7 +1624,7 @@ NS.RegisterNamedMob(29984, {
 -- === END: 29984 ===
 
 -- === ENTRY: 29875 ===
--- generated: a385c7770799
+-- generated: 22e14d6cfa87
 NS.RegisterNamedMob(29875, {
     name = "Icemane Yeti",
     subtitle = "Yeti",
@@ -1671,7 +1638,6 @@ NS.RegisterNamedMob(29875, {
         { "Status", "Killable" },
     },
     summary = [=[Icemane Yetis are yetis found in the southern Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56402,
@@ -1754,7 +1720,7 @@ NS.RegisterNamedMob(149329, {
 -- === END: 149329 ===
 
 -- === ENTRY: 30174 ===
--- generated: 334a7b5bf061
+-- generated: 7295f42b8202
 NS.RegisterNamedMob(30174, {
     name = "Hyldsmeet Warbear",
     subtitle = "Polar bear",
@@ -1770,7 +1736,6 @@ NS.RegisterNamedMob(30174, {
     summary = [=[
         Hyldsmeet Warbears are polar bears ridden by Hyldsmeet Bear Riders in the pit of Brunnhildar Village in the Storm Peaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54460,
@@ -1820,7 +1785,7 @@ NS.RegisterNamedMob(29978, {
 -- === END: 29978 ===
 
 -- === ENTRY: 30144 ===
--- generated: b2e7fb6baf60
+-- generated: 844922856d77
 NS.RegisterNamedMob(30144, {
     name = "Restless Frostborn Ghost",
     subtitle = "Frostborn",
@@ -1835,7 +1800,6 @@ NS.RegisterNamedMob(30144, {
     summary = [=[
         Restless Frostborn Ghosts are Frostborn dwarves found in Thunderfall in the Storm Peaks. When they are laid to rest with Hodir's Horn, they will rise to the skies as Frostborn Floating Spirits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57456,
@@ -1915,7 +1879,7 @@ NS.RegisterNamedMob(29724, {
 -- === END: 29724 ===
 
 -- === ENTRY: 29570 ===
--- generated: 952321c58e9c
+-- generated: 359534b533a6
 NS.RegisterNamedMob(29570, {
     name = "Nascent Val'kyr",
     subtitle = "Val'kyr",
@@ -1930,7 +1894,6 @@ NS.RegisterNamedMob(29570, {
     summary = [=[
         Nascent Val'kyr can be found in Storm Peaks. They were originally aspirants of Valkyrion that were given the blessing of the Lich King for ascending beyond their aspirant status.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60991,
@@ -1953,7 +1916,7 @@ NS.RegisterNamedMob(29570, {
 -- === END: 29570 ===
 
 -- === ENTRY: 30135 ===
--- generated: 4234281f9959
+-- generated: 5455e504dd3d
 NS.RegisterNamedMob(30135, {
     name = "Restless Frostborn Warrior",
     subtitle = "Frostborn",
@@ -1968,7 +1931,6 @@ NS.RegisterNamedMob(30135, {
     summary = [=[
         Restless Frostborn Warriors are Frostborn dwarves found in Thunderfall in the Storm Peaks. When they are laid to rest with Hodir's Horn, they will rise to the skies as Frostborn Floating Spirits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57456,
@@ -2015,7 +1977,7 @@ NS.RegisterNamedMob(29775, {
 -- === END: 29775 ===
 
 -- === ENTRY: 149796 ===
--- generated: a2a4705786bb
+-- generated: 47fc45aba1e8
 NS.RegisterNamedMob(149796, {
     name = "Hivelord Karixx",
     subtitle = "Silithid reaver",
@@ -2031,7 +1993,6 @@ NS.RegisterNamedMob(149796, {
     summary = [=[
         Hivelord Karixx is a silithid reaver projection that appears at the Inventor's Library in the Storm Peaks during Telemetry Online.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293129,
@@ -2091,7 +2052,7 @@ NS.RegisterNamedMob(30299, {
 -- === END: 30299 ===
 
 -- === ENTRY: prustaga ===
--- generated: 50032c87f4d4
+-- generated: 148c4f3fbeb2
 NS.RegisterNamedMob("prustaga", {
     name = "Prustaga",
     subtitle = "Vrykul",
@@ -2107,7 +2068,6 @@ NS.RegisterNamedMob("prustaga", {
     summary = [=[
         Prustaga is a vrykul guide located at Shield's Rest in Stormheim, having met both Brann Bronzebeard and Grif Wildheart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212015,
@@ -2194,7 +2154,7 @@ NS.RegisterNamedMob(29605, {
 -- === END: 29605 ===
 
 -- === ENTRY: 30447 ===
--- generated: af39f5f71a3e
+-- generated: 67a8af832a02
 NS.RegisterNamedMob(30447, {
     name = "Romping Rhino",
     subtitle = "Rhino",
@@ -2208,7 +2168,6 @@ NS.RegisterNamedMob(30447, {
         { "Status", "Killable" },
     },
     summary = [=[Romping Rhinos are rhinos located in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57468,
@@ -2222,7 +2181,7 @@ NS.RegisterNamedMob(30447, {
 -- === END: 30447 ===
 
 -- === ENTRY: 30340 ===
--- generated: 33845b93fbb4
+-- generated: dba8f7827cfa
 NS.RegisterNamedMob(30340, {
     name = "Jorcuttar",
     subtitle = "Jormungar",
@@ -2236,7 +2195,6 @@ NS.RegisterNamedMob(30340, {
         { "Status", "Killable" },
     },
     summary = [=[Jorcuttar is a jormungar spawnmother found in Hibernal Cavern in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61597,
@@ -2263,7 +2221,7 @@ NS.RegisterNamedMob(30340, {
 -- === END: 30340 ===
 
 -- === ENTRY: 29974 ===
--- generated: 4bdb13d002db
+-- generated: 75d63fa428b7
 NS.RegisterNamedMob(29974, {
     name = "Niffelem Forefather",
     subtitle = "Frost giant",
@@ -2278,7 +2236,6 @@ NS.RegisterNamedMob(29974, {
     summary = [=[
         Niffelem Forefathers are frost giant ghosts found at Thunderfall in the Storm Peaks. When they are laid to rest with Hodir's Horn, they will rise to the skies as Frost Giant Floating Spirits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57454,
@@ -2343,7 +2300,7 @@ NS.RegisterNamedMob(149483, {
 -- === END: 149483 ===
 
 -- === ENTRY: 30448 ===
--- generated: ecc8d6204ce0
+-- generated: 368931e32f27
 NS.RegisterNamedMob(30448, {
     name = "Plains Mammoth",
     subtitle = "Mammoth",
@@ -2356,7 +2313,6 @@ NS.RegisterNamedMob(30448, {
         { "Location", "Plain of Echoes, Storm Peaks" },
     },
     summary = [=[Plains Mammoths are mammoths located in the Plain of Echoes in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50410,
@@ -2370,7 +2326,7 @@ NS.RegisterNamedMob(30448, {
 -- === END: 30448 ===
 
 -- === ENTRY: 214644 ===
--- generated: c9f660e0dc9a
+-- generated: 66ceb9a6f7cc
 NS.RegisterNamedMob(214644, {
     name = "Riftwalker Nilara",
     subtitle = "Void elf",
@@ -2386,7 +2342,6 @@ NS.RegisterNamedMob(214644, {
     summary = [=[
         Riftwalker Nilara is a void elf who, along with other Riftwalkers, were recently tasked to investigate Void fluctuations on Azeroth, and she was sent to investigate one such fluctuation in at Galakrond's Rest in Dragonblight. She did not report back to Magister Umbric with the other Riftwalkers, and he became concerned. Alleria and an adventurer went to search for her, and discovered tracks going north. Alleria sensed something in the north, and wondered if something was happening at Ulduar. Upon arrival to Ulduar, it was discovered that Nilara, persuaded by the Harbinger had given into the whispers and was summoning void forces. Alleria and the adventurer killed her, and Alleria lamented not getting to her before the Harbinger did. She looked up to the Windrunner sisters her entire life and considered it an honor of a lifetime to be able to work alongside Alleria.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444641,
@@ -2483,7 +2438,7 @@ NS.RegisterNamedMob(29618, {
 -- === END: 29618 ===
 
 -- === ENTRY: 29622 ===
--- generated: 8d94285c2b48
+-- generated: aab87373ced6
 NS.RegisterNamedMob(29622, {
     name = "Savage Hill Mystic",
     subtitle = "Gnoll · Savage Hill tribe",
@@ -2498,7 +2453,6 @@ NS.RegisterNamedMob(29622, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Hill Mystics are gnolls located in Snowblind Hills in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50273,
@@ -2564,7 +2518,7 @@ NS.RegisterNamedMob(30260, {
 -- === END: 30260 ===
 
 -- === ENTRY: 29504 ===
--- generated: f45684467e1d
+-- generated: 21a5c354b22e
 NS.RegisterNamedMob(29504, {
     name = "Seething Revenant",
     subtitle = "Fire revenant",
@@ -2578,7 +2532,6 @@ NS.RegisterNamedMob(29504, {
         { "Location", "Fjorn's Anvil, Storm Peaks" },
     },
     summary = [=[Seething Revenants are fire revenants found in Fjorn's Anvil in Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56620,
@@ -2615,7 +2568,7 @@ NS.RegisterNamedMob(29504, {
 -- === END: 29504 ===
 
 -- === ENTRY: 29554 ===
--- generated: 8acb70486a12
+-- generated: 3cad0e15cedd
 NS.RegisterNamedMob(29554, {
     name = "Snowblind Devotee",
     subtitle = "Snobold · Snowblind",
@@ -2632,7 +2585,6 @@ NS.RegisterNamedMob(29554, {
     summary = [=[
         Snowblind Devotees are snobolds located at Garm in the Storm Peaks, including inside the cave there. They only appear while completing the quest Know No Fear; Snowblind Worshipers generally occupy the cave otherwise. They and the other Snowblind snobolds are part of the Garm herd dominated by the local Garm magnataur.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56410,
@@ -2654,7 +2606,7 @@ NS.RegisterNamedMob(29554, {
 -- === END: 29554 ===
 
 -- === ENTRY: 35189 ===
--- generated: 1782df956f88
+-- generated: ef0e623a65b7
 NS.RegisterNamedMob(35189, {
     name = "Skoll",
     subtitle = "Storm worg",
@@ -2672,7 +2624,6 @@ NS.RegisterNamedMob(35189, {
 
         Following the war against the Jailer, the brothers Bronzebeard met Thorim at the Temple of Storms. When they asked him about Skoll, the Keeper sheepishly replied that he was sure Skoll would wander home soon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61186,
@@ -2698,7 +2649,7 @@ NS.RegisterNamedMob(35189, {
 -- === END: 35189 ===
 
 -- === ENTRY: 29808 ===
--- generated: d925c368e0e1
+-- generated: 206b8e2c4f18
 NS.RegisterNamedMob(29808, {
     name = "Stormcrest Hatchling",
     subtitle = "Eagle",
@@ -2715,7 +2666,6 @@ NS.RegisterNamedMob(29808, {
 
         The Frostborn breed these hatchlings nearby Frosthold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55079,
@@ -2729,7 +2679,7 @@ NS.RegisterNamedMob(29808, {
 -- === END: 29808 ===
 
 -- === ENTRY: 29407 ===
--- generated: ef130468f519
+-- generated: 913e33ef6606
 NS.RegisterNamedMob(29407, {
     name = "Snowblind Worshiper",
     subtitle = "Snobold · Snowblind",
@@ -2744,7 +2694,6 @@ NS.RegisterNamedMob(29407, {
         { "Status", "Killable" },
     },
     summary = [=[Snowblind Worshipers are snobolds located in Garm's Bane in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56410,
@@ -2787,7 +2736,7 @@ NS.RegisterNamedMob(30208, {
 -- === END: 30208 ===
 
 -- === ENTRY: 29323 ===
--- generated: 2fd89f344caa
+-- generated: d70e122c16ce
 NS.RegisterNamedMob(29323, {
     name = "Sifreldar Storm Maiden",
     subtitle = "Frost vrykul · Hyldnir",
@@ -2802,7 +2751,6 @@ NS.RegisterNamedMob(29323, {
         { "Status", "Killable" },
     },
     summary = [=[Sifreldar Storm Maidens are frost vrykul located in Sifreldar Village in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Storm Cloud",
@@ -2819,7 +2767,7 @@ NS.RegisterNamedMob(29323, {
 -- === END: 29323 ===
 
 -- === ENTRY: 29390 ===
--- generated: df1d1e041181
+-- generated: e6a2be49d795
 NS.RegisterNamedMob(29390, {
     name = "Snowdrift Jormungar",
     subtitle = "Jormungar",
@@ -2833,7 +2781,6 @@ NS.RegisterNamedMob(29390, {
         { "Status", "Killable" },
     },
     summary = [=[Snowdrift Jormungar are jormungars found in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50293,
@@ -2847,7 +2794,7 @@ NS.RegisterNamedMob(29390, {
 -- === END: 29390 ===
 
 -- === ENTRY: 29623 ===
--- generated: 5edcba879406
+-- generated: 1600aa31eda2
 NS.RegisterNamedMob(29623, {
     name = "Savage Hill Brute",
     subtitle = "Gnoll · Savage Hill tribe",
@@ -2862,7 +2809,6 @@ NS.RegisterNamedMob(29623, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Hill Brutes are gnolls located in Snowblind Hills in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54678,
@@ -2880,7 +2826,7 @@ NS.RegisterNamedMob(29623, {
 -- === END: 29623 ===
 
 -- === ENTRY: 29413 ===
--- generated: 66ef2c400b65
+-- generated: f89c54caed94
 NS.RegisterNamedMob(29413, {
     name = "Snowblind Digger",
     subtitle = "Snobold · Snowblind",
@@ -2899,7 +2845,6 @@ NS.RegisterNamedMob(29413, {
 
         Most of the diggers have fallen victim to the Crystalweb spiders that have infested the cavern, either being killed or cocooned in their webs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48374,
@@ -2944,7 +2889,7 @@ NS.RegisterNamedMob(30429, {
 -- === END: 30429 ===
 
 -- === ENTRY: 29404 ===
--- generated: 5f6bd5d61d12
+-- generated: cdf4a8741f68
 NS.RegisterNamedMob(29404, {
     name = "Savage Hill Scavenger",
     subtitle = "Gnoll · Savage Hill tribe",
@@ -2959,7 +2904,6 @@ NS.RegisterNamedMob(29404, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Hill Scavengers are gnolls located in Snowblind Hills in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50403,
@@ -2977,7 +2921,7 @@ NS.RegisterNamedMob(29404, {
 -- === END: 29404 ===
 
 -- === ENTRY: 30184 ===
--- generated: 73830b7eb658
+-- generated: 53740b3425a8
 NS.RegisterNamedMob(30184, {
     name = "Scion of Storm",
     subtitle = "Air revenant",
@@ -2991,7 +2935,6 @@ NS.RegisterNamedMob(30184, {
         { "Status", "Killable" },
     },
     summary = [=[The Scions of Storm are air revenants located in the Howling Hollow in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57480,
@@ -3050,7 +2993,7 @@ NS.RegisterNamedMob(29331, {
 -- === END: 29331 ===
 
 -- === ENTRY: shadowguard_ethereal_storm_peaks ===
--- generated: a792e9e737fc
+-- generated: 68b32f46aff7
 NS.RegisterNamedMob("shadowguard_ethereal_storm_peaks", {
     name = "Shadowguard Ethereal (Storm Peaks)",
     subtitle = "Void ethereal · Shadowguard",
@@ -3065,7 +3008,6 @@ NS.RegisterNamedMob("shadowguard_ethereal_storm_peaks", {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Ethereals are void ethereals located at the entrance to Ulduar in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443921,
@@ -3145,7 +3087,7 @@ NS.RegisterNamedMob(29376, {
 -- === END: 29376 ===
 
 -- === ENTRY: 29382 ===
--- generated: 0132eaaa606e
+-- generated: f660b780389b
 NS.RegisterNamedMob(29382, {
     name = "Stormforged Reaver",
     subtitle = "Iron golem",
@@ -3161,7 +3103,6 @@ NS.RegisterNamedMob(29382, {
     summary = [=[
         Stormforged Reavers are assisting the Stormforged Raiders that try to raid Bouldercrag's Refuge in the Storm Peaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55825,
@@ -3236,7 +3177,7 @@ NS.RegisterNamedMob(29652, {
 -- === END: 29652 ===
 
 -- === ENTRY: 30063 ===
--- generated: db55faead268
+-- generated: a335c0c0e36d
 NS.RegisterNamedMob(30063, {
     name = "Stormforged Decimator",
     subtitle = "Iron golem",
@@ -3250,7 +3191,6 @@ NS.RegisterNamedMob(30063, {
         { "Location", "Storm Peaks" },
     },
     summary = [=[Stormforged Decimators are iron golems found in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56352,
@@ -3296,7 +3236,7 @@ NS.RegisterNamedMob(29377, {
 -- === END: 29377 ===
 
 -- === ENTRY: 29370 ===
--- generated: b1d67b4e9ee9
+-- generated: a196c48d42ca
 NS.RegisterNamedMob(29370, {
     name = "Stormforged Champion",
     subtitle = "Iron Dwarf",
@@ -3310,7 +3250,6 @@ NS.RegisterNamedMob(29370, {
         { "Status", "Killable" },
     },
     summary = [=[Stormforged Champions are located at Nidavelir in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52701,
@@ -3358,7 +3297,7 @@ NS.RegisterNamedMob(29843, {
 -- === END: 29843 ===
 
 -- === ENTRY: 29861 ===
--- generated: 345d1c91089d
+-- generated: eeaa19abcad1
 NS.RegisterNamedMob(29861, {
     name = "Stormforged Eradicator",
     subtitle = "Iron golem · Stormforged",
@@ -3374,7 +3313,6 @@ NS.RegisterNamedMob(29861, {
     summary = [=[
         The Stormforged Eradicator assists the Stormforged Monitor in retrieving the core in Frostgrip's Hollow in the Storm Peaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56352,
@@ -3422,7 +3360,7 @@ NS.RegisterNamedMob(29586, {
 -- === END: 29586 ===
 
 -- === ENTRY: 30136 ===
--- generated: 0844e9b95954
+-- generated: ae64010c1cd8
 NS.RegisterNamedMob(30136, {
     name = "Stormforged Soldier",
     subtitle = "Iron dwarf",
@@ -3438,7 +3376,6 @@ NS.RegisterNamedMob(30136, {
     summary = [=[
         Stormforged Soldiers are Iron dwarf soldiers that want to prevent Brann Bronzebeard from returning the keystone to Frosthold. The player must fight them off the wing of Brann's Flying Machine as he flies out of the Engine of the Makers during the quest The Brothers Bronzebeard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56621,
@@ -3482,7 +3419,7 @@ NS.RegisterNamedMob(29374, {
 -- === END: 29374 ===
 
 -- === ENTRY: 29380 ===
--- generated: 28fc57b0c035
+-- generated: b41025ec5803
 NS.RegisterNamedMob(29380, {
     name = "Stormforged War Golem",
     subtitle = "Iron golem",
@@ -3498,7 +3435,6 @@ NS.RegisterNamedMob(29380, {
     summary = [=[
         Stormforged War Golem are iron golems located at Nidavelir and Narvir's Cradle both in the Storm Peaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56352,
@@ -3658,7 +3594,7 @@ NS.RegisterNamedMob(34915, {
 -- === END: 34915 ===
 
 -- === ENTRY: 29696 ===
--- generated: 937751f9a9be
+-- generated: f705ee4eaf90
 NS.RegisterNamedMob(29696, {
     name = "Stormforged Pursuer",
     subtitle = "Iron dwarf",
@@ -3674,7 +3610,6 @@ NS.RegisterNamedMob(29696, {
     summary = [=[
         Stormforged Pursuers are iron dwarves who pursue players at the Foot Steppes in the Storm Peaks during Sniffing Out the Perpetrator. They have to be netted and slowed using the special abilities of the Frosthound (Alliance) or Frostbite (Horde) that players ride on during the quest. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55007,
@@ -3688,7 +3623,7 @@ NS.RegisterNamedMob(29696, {
 -- === END: 29696 ===
 
 -- === ENTRY: 30591 ===
--- generated: 1ee86e9d0bbe
+-- generated: cb11ed45e2bf
 NS.RegisterNamedMob(30591, {
     name = "Stormforged Amplifier",
     subtitle = "Iron dwarf",
@@ -3705,7 +3640,6 @@ NS.RegisterNamedMob(30591, {
     summary = [=[
         Stormforged Amplifiers are iron dwarves who can be found fighting Frostborn Axemasters at the Foot Steppes in the Storm Peaks during Fury of the Frostborn King. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -3719,7 +3653,7 @@ NS.RegisterNamedMob(30591, {
 -- === END: 30591 ===
 
 -- === ENTRY: 149791 ===
--- generated: 1effe849ff73
+-- generated: a5dd5af5e5a6
 NS.RegisterNamedMob(149791, {
     name = "Swarming Barbspine",
     subtitle = "Silithid wasp",
@@ -3735,7 +3669,6 @@ NS.RegisterNamedMob(149791, {
     summary = [=[
         Swarming Barbspines are silithid wasp projections that appear at the Inventor's Library in the Storm Peaks during Telemetry Online.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293054,
@@ -3783,7 +3716,7 @@ NS.RegisterNamedMob(149478, {
 -- === END: 149478 ===
 
 -- === ENTRY: 29918 ===
--- generated: 731283800761
+-- generated: 89c8d593f3eb
 NS.RegisterNamedMob(29918, {
     name = "Warbear Matriarch",
     subtitle = "Polar bear",
@@ -3803,7 +3736,6 @@ NS.RegisterNamedMob(29918, {
         - Into the Pit
         - Back to the Pit
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee attack",
@@ -3841,7 +3773,7 @@ NS.RegisterNamedMob(29918, {
 -- === END: 29918 ===
 
 -- === ENTRY: 29368 ===
--- generated: ae092298824d
+-- generated: 447eec168a9e
 NS.RegisterNamedMob(29368, {
     name = "Valduran the Stormborn",
     subtitle = "Iron dwarf",
@@ -3854,7 +3786,6 @@ NS.RegisterNamedMob(29368, {
         { "Location", "Nidavelir, Storm Peaks" },
     },
     summary = [=[Valduran the Stormborn is summoned by the Bouldercrag's War Horn at Nidavelir in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56319,
@@ -3922,7 +3853,7 @@ NS.RegisterNamedMob(29695, {
 -- === END: 29695 ===
 
 -- === ENTRY: 32630 ===
--- generated: d7e55139e89c
+-- generated: 79ee53bd54d0
 NS.RegisterNamedMob(32630, {
     name = "Vyragosa",
     subtitle = "Blue dragon · Blue dragonflight",
@@ -3937,7 +3868,6 @@ NS.RegisterNamedMob(32630, {
         { "Status", "Killable" },
     },
     summary = [=[Vyragosa is a rare elite blue dragon located in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47425,
@@ -4013,7 +3943,7 @@ NS.RegisterNamedMob(30325, {
 -- === END: 30325 ===
 
 -- === ENTRY: 29755 ===
--- generated: cd7aa4102ceb
+-- generated: bea9b2a3984a
 NS.RegisterNamedMob(29755, {
     name = "Stormpeak Hatchling",
     subtitle = "Proto dragon",
@@ -4028,7 +3958,6 @@ NS.RegisterNamedMob(29755, {
     summary = [=[
         Stormpeak Hatchlings are proto dragon whelps located in the mountains surrounding Brunnhildar Village in the Storm Peaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61554,
@@ -4046,7 +3975,7 @@ NS.RegisterNamedMob(29755, {
 -- === END: 29755 ===
 
 -- === ENTRY: 29624 ===
--- generated: 04722e2455a6
+-- generated: 4c4c495e41b3
 NS.RegisterNamedMob(29624, {
     name = "Stormrider (elemental)",
     subtitle = "Lightning revenant",
@@ -4060,7 +3989,6 @@ NS.RegisterNamedMob(29624, {
         { "Status", "Killable" },
     },
     summary = [=[Stormriders are lightning revenants found in Snowdrift Plains in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12549,
@@ -4103,7 +4031,7 @@ NS.RegisterNamedMob(29518, {
 -- === END: 29518 ===
 
 -- === ENTRY: 30450 ===
--- generated: 6416d58acf7d
+-- generated: fd63d8dd9baa
 NS.RegisterNamedMob(30450, {
     name = "Wailing Winds",
     subtitle = "Spark",
@@ -4116,7 +4044,6 @@ NS.RegisterNamedMob(30450, {
         { "Location", "Frostfloe Deep, Storm Peaks" },
     },
     summary = [=[Wailing Winds appear to be spark elementals located in Frostfloe Deep in the Storm Peaks.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57488,
@@ -4152,7 +4079,7 @@ NS.RegisterNamedMob(29958, {
 -- === END: 29958 ===
 
 -- === ENTRY: thunderous_proto_drake ===
--- generated: 42fdcfe086dc
+-- generated: 818dba5a2a64
 NS.RegisterNamedMob("thunderous_proto_drake", {
     name = "Thunderous Proto-Drake",
     subtitle = "Proto-drake",
@@ -4168,7 +4095,6 @@ NS.RegisterNamedMob("thunderous_proto_drake", {
     summary = [=[
         Thunderous Proto-Drakes are proto-drakes attacking the Temple of Storms in the Storm Peaks with Fervent Stormcallers during Never Hunt Alone. During The Huntsman's Creed, they are seen dead next to the bodies of Raging Stormrider.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212026,
@@ -4187,7 +4113,7 @@ NS.RegisterNamedMob("thunderous_proto_drake", {
 -- === END: thunderous_proto_drake ===
 
 -- === ENTRY: 29753 ===
--- generated: c4cf137fb3d1
+-- generated: b6a6e235679e
 NS.RegisterNamedMob(29753, {
     name = "Stormpeak Wyrm",
     subtitle = "Proto-dragon",
@@ -4205,7 +4131,6 @@ NS.RegisterNamedMob(29753, {
 
         They can be seen at times grabbing rhinos and flying off with them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57833,
@@ -4271,7 +4196,7 @@ NS.RegisterNamedMob(29569, {
 -- === END: 29569 ===
 
 -- === ENTRY: 30060 ===
--- generated: b3bc1b690a55
+-- generated: 8ab7797695d0
 NS.RegisterNamedMob(30060, {
     name = "Stormforged Warmonger",
     subtitle = "Iron dwarf",
@@ -4288,7 +4213,6 @@ NS.RegisterNamedMob(30060, {
     summary = [=[
         Stormforged Warmongers are iron dwarves who can be found fighting Frostborn Axemasters at the Frigid Tomb and Foot Steppes in the Storm Peaks during Fury of the Frostborn King. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52701,
@@ -4309,7 +4233,7 @@ NS.RegisterNamedMob(30060, {
 -- === END: 30060 ===
 
 -- === ENTRY: 30046 ===
--- generated: 7eab802538b7
+-- generated: 940e45fc9395
 NS.RegisterNamedMob(30046, {
     name = "Yulda the Stormspeaker",
     subtitle = "Frost vrykul · Valkyrion Hyldnir, Scourge",
@@ -4326,7 +4250,6 @@ NS.RegisterNamedMob(30046, {
     summary = [=[
         Yulda the Stormspeaker is the leader of the frost vrykul in Valkyrion. Her village and the Brunnhildar Village hate each other because Yulda pledged allegiance to the Lich King and tried to convert other Hyldnir. She managed to escape Brunnhildar Village on the strength of her magic when they tried to kill her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32018,
@@ -4349,7 +4272,7 @@ NS.RegisterNamedMob(30046, {
 -- === END: 30046 ===
 
 -- === ENTRY: 30275 ===
--- generated: ea5fd86d717b
+-- generated: af83653a9541
 NS.RegisterNamedMob(30275, {
     name = "Wild Wyrm",
     subtitle = "Proto-dragon",
@@ -4362,7 +4285,6 @@ NS.RegisterNamedMob(30275, {
         { "Location", "Dun Niffelem, Storm Peaks" },
     },
     summary = [=[Wild Wyrms can be found west of Dun Niffelem and is the quest target of How To Slay Your Dragon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60533,

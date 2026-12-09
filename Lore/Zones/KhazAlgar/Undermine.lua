@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 234167 ===
--- generated: ad5861de7de1
+-- generated: ba9fffaa2b15
 NS.RegisterNamedMob(234167, {
     name = "Anti-Ethereal Unit",
     subtitle = "Clockwerk goblin",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(234167, {
     summary = [=[
         Anti-Ethereal Unit is a clockwerk goblin located in the Hovel Hill at the Vatworks in the Undermine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472532,
@@ -50,7 +49,7 @@ NS.RegisterNamedMob(234167, {
 -- === END: 234167 ===
 
 -- === ENTRY: 225823 ===
--- generated: b569526215be
+-- generated: 5d2ab9f04bdd
 NS.RegisterNamedMob(225823, {
     name = "Arrogant Intruder",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -65,7 +64,6 @@ NS.RegisterNamedMob(225823, {
         { "Status", "Killable" },
     },
     summary = [=[Arrogant Intruders are goblins located in the Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472047,
@@ -86,7 +84,7 @@ NS.RegisterNamedMob(225823, {
 -- === END: 225823 ===
 
 -- === ENTRY: 233432 ===
--- generated: b10e5a2a363c
+-- generated: de291d791af1
 NS.RegisterNamedMob(233432, {
     name = "Bloodarmed Tester",
     subtitle = "Goblin · Venture Company",
@@ -101,7 +99,6 @@ NS.RegisterNamedMob(233432, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodarmed Testers are goblins located in the Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470855,
@@ -129,7 +126,7 @@ NS.RegisterNamedMob(233432, {
 -- === END: 233432 ===
 
 -- === ENTRY: 233433 ===
--- generated: 19248851b19a
+-- generated: 5eeac2498d07
 NS.RegisterNamedMob(233433, {
     name = "Bloodfused Hoverturret",
     subtitle = "Goblin drone · Venture Company",
@@ -144,7 +141,6 @@ NS.RegisterNamedMob(233433, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfused Hoverturrets are goblin drones located in the Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472658,
@@ -167,7 +163,7 @@ NS.RegisterNamedMob(233433, {
 -- === END: 233433 ===
 
 -- === ENTRY: 233448 ===
--- generated: 46b3fd9cc941
+-- generated: edf2b607575e
 NS.RegisterNamedMob(233448, {
     name = "Bloodfueled Sapper",
     subtitle = "Clockwerk goblin · Venture Company",
@@ -183,7 +179,6 @@ NS.RegisterNamedMob(233448, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfueled Sappers are clockwerk goblins located at Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472510,
@@ -206,7 +201,7 @@ NS.RegisterNamedMob(233448, {
 -- === END: 233448 ===
 
 -- === ENTRY: 234675 ===
--- generated: 1bf72a182117
+-- generated: 6b38fc285a83
 NS.RegisterNamedMob(234675, {
     name = "Bloody Amalgam",
     subtitle = "Black blood elemental",
@@ -220,7 +215,6 @@ NS.RegisterNamedMob(234675, {
         { "Status", "Killable" },
     },
     summary = [=[The Bloody Amalgam is a black blood elemental located in the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1214362,
@@ -248,7 +242,7 @@ NS.RegisterNamedMob(234675, {
 -- === END: 234675 ===
 
 -- === ENTRY: 225814 ===
--- generated: f5ffb56dfd22
+-- generated: 3bdcd579a609
 NS.RegisterNamedMob(225814, {
     name = "Bloodfueled Junker",
     subtitle = "Shredder · Venture Company",
@@ -263,7 +257,6 @@ NS.RegisterNamedMob(225814, {
         { "Status", "Destroyable" },
     },
     summary = [=[Bloodfueled Junkers are shredders located at the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 473075,
@@ -327,7 +320,7 @@ NS.RegisterNamedMob(230378, {
 -- === END: 230378 ===
 
 -- === ENTRY: 225430 ===
--- generated: 52b531ef02a5
+-- generated: abe50c7feccb
 NS.RegisterNamedMob(225430, {
     name = "Acidic Salvage",
     subtitle = "Ooze",
@@ -341,7 +334,6 @@ NS.RegisterNamedMob(225430, {
         { "Status", "Killable" },
     },
     summary = [=[Acidic Salvage are oozes located in the Vatworks in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470392,
@@ -362,7 +354,7 @@ NS.RegisterNamedMob(225430, {
 -- === END: 225430 ===
 
 -- === ENTRY: 225433 ===
--- generated: ab17beb90b3f
+-- generated: d83b3221d20a
 NS.RegisterNamedMob(225433, {
     name = "Causticaria",
     subtitle = "Slime",
@@ -376,7 +368,6 @@ NS.RegisterNamedMob(225433, {
         { "Status", "Killable" },
     },
     summary = [=[Causticaria is a motherlode slime located in the Vatworks in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1215693,
@@ -406,7 +397,7 @@ NS.RegisterNamedMob(225433, {
 -- === END: 225433 ===
 
 -- === ENTRY: 230308 ===
--- generated: e49a246712b7
+-- generated: a12262a91bc9
 NS.RegisterNamedMob(230308, {
     name = "Jarvis Bonebreaker",
     subtitle = "Hobgoblin",
@@ -421,7 +412,6 @@ NS.RegisterNamedMob(230308, {
         { "Status", "Killable" },
     },
     summary = [=[Jarvis Bonebreaker is a hobgoblin located in the Barrelbottom Apartments in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1213641,
@@ -475,7 +465,7 @@ NS.RegisterNamedMob(231559, {
 -- === END: 231559 ===
 
 -- === ENTRY: 232330 ===
--- generated: 693a8320f673
+-- generated: 9c557a79affb
 NS.RegisterNamedMob(232330, {
     name = "Angry Collector",
     subtitle = "Hobgoblin",
@@ -489,7 +479,6 @@ NS.RegisterNamedMob(232330, {
         { "Status", "Killable" },
     },
     summary = [=[Angry Collector is a hobgoblin located in the Vatworks in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1213641,
@@ -516,7 +505,7 @@ NS.RegisterNamedMob(232330, {
 -- === END: 232330 ===
 
 -- === ENTRY: 226561 ===
--- generated: 751d44ff9bcb
+-- generated: adab52794ad0
 NS.RegisterNamedMob(226561, {
     name = "Blazefeather Peacock",
     subtitle = "Peafowl",
@@ -530,7 +519,6 @@ NS.RegisterNamedMob(226561, {
         { "Status", "Killable" },
     },
     summary = [=[Blazefeather Peacock is a peafowl located on the Bilgewater Flats in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216056,
@@ -599,7 +587,7 @@ NS.RegisterNamedMob(235133, {
 -- === END: 235133 ===
 
 -- === ENTRY: 238610 ===
--- generated: 860a40913fa5
+-- generated: 944863548fbe
 NS.RegisterNamedMob(238610, {
     name = "Armored Growler",
     subtitle = "Hyena",
@@ -613,7 +601,6 @@ NS.RegisterNamedMob(238610, {
         { "Status", "Killable" },
     },
     summary = [=[Armored Growlers are hyenas located in Hovel Hill in Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466308,
@@ -652,7 +639,7 @@ NS.RegisterNamedMob(231729, {
 -- === END: 231729 ===
 
 -- === ENTRY: 232573 ===
--- generated: 36b8a7de3d8a
+-- generated: 34e8bba2d1f9
 NS.RegisterNamedMob(232573, {
     name = "Code Enforcer",
     subtitle = "Goblin",
@@ -666,7 +653,6 @@ NS.RegisterNamedMob(232573, {
         { "Status", "Killable" },
     },
     summary = [=[Code Enforcers are goblins located in Pleasant Heights in Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471760,
@@ -691,7 +677,7 @@ NS.RegisterNamedMob(232573, {
 -- === END: 232573 ===
 
 -- === ENTRY: 233779 ===
--- generated: 55a9db59a231
+-- generated: 745a3a2e8e94
 NS.RegisterNamedMob(233779, {
     name = "Aerial Oppression Redistributor",
     subtitle = "Goblin drone · Darkfuse Enforcement",
@@ -707,7 +693,6 @@ NS.RegisterNamedMob(233779, {
         { "Status", "Destroyable" },
     },
     summary = [=[Aerial Oppression Redistributors are goblin drones located throughout Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472658,
@@ -726,7 +711,7 @@ NS.RegisterNamedMob(233779, {
 -- === END: 233779 ===
 
 -- === ENTRY: 225853 ===
--- generated: 3ea32aa5e236
+-- generated: ccc68aca816f
 NS.RegisterNamedMob(225853, {
     name = "Darkfuse Harasser",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -741,7 +726,6 @@ NS.RegisterNamedMob(225853, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Managers are goblins located in the Tailgate Park in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471423,
@@ -788,7 +772,7 @@ NS.RegisterNamedMob(225852, {
 -- === END: 225852 ===
 
 -- === ENTRY: 225854 ===
--- generated: 25d395dab3ef
+-- generated: 84cad75ffd8c
 NS.RegisterNamedMob(225854, {
     name = "Darkfuse Oppressor",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -803,7 +787,6 @@ NS.RegisterNamedMob(225854, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Oppressors are goblins located in the Tailgate Park in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471671,
@@ -825,7 +808,7 @@ NS.RegisterNamedMob(225854, {
 -- === END: 225854 ===
 
 -- === ENTRY: 231170 ===
--- generated: 9f780461fd2f
+-- generated: fd74c03e43c7
 NS.RegisterNamedMob(231170, {
     name = "Crusher Operator",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -840,7 +823,6 @@ NS.RegisterNamedMob(231170, {
         { "Status", "Killable" },
     },
     summary = [=[Depot Igniters are goblins located in the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471760,
@@ -865,7 +847,7 @@ NS.RegisterNamedMob(231170, {
 -- === END: 231170 ===
 
 -- === ENTRY: 226984 ===
--- generated: 61cf0d18b520
+-- generated: 9fba05e2d06a
 NS.RegisterNamedMob(226984, {
     name = "Cuisine Competitor",
     subtitle = "Goblin",
@@ -880,7 +862,6 @@ NS.RegisterNamedMob(226984, {
         { "Status", "Killable" },
     },
     summary = [=[Cuisine Competitors are goblins located in the Vatworks in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1219458,
@@ -959,7 +940,7 @@ NS.RegisterNamedMob(225690, {
 -- === END: 225690 ===
 
 -- === ENTRY: 225692 ===
--- generated: 60571e69c86b
+-- generated: b602d34d59e3
 NS.RegisterNamedMob(225692, {
     name = "Darkfuse \"Waiter\"",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -974,7 +955,6 @@ NS.RegisterNamedMob(225692, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse "Waiter" are goblins located in the Blackwater Marina in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471671,
@@ -1005,7 +985,7 @@ NS.RegisterNamedMob(225692, {
 -- === END: 225692 ===
 
 -- === ENTRY: 225685 ===
--- generated: 737c706b58f7
+-- generated: d2ffb1466251
 NS.RegisterNamedMob(225685, {
     name = "Darkfuse Mariner",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1021,7 +1001,6 @@ NS.RegisterNamedMob(225685, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Mariners are goblins located in the Blackwater Marina in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472047,
@@ -1047,7 +1026,7 @@ NS.RegisterNamedMob(225685, {
 -- === END: 225685 ===
 
 -- === ENTRY: 227798 ===
--- generated: fc439ab76176
+-- generated: d529f4eba796
 NS.RegisterNamedMob(227798, {
     name = "Darkfuse Dockworker",
     subtitle = "Hobgoblin · Darkfuse Enforcement",
@@ -1062,7 +1041,6 @@ NS.RegisterNamedMob(227798, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Dockworkers are hobgoblins located in the Blackwater Marina in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1213497,
@@ -1080,7 +1058,7 @@ NS.RegisterNamedMob(227798, {
 -- === END: 227798 ===
 
 -- === ENTRY: 233854 ===
--- generated: ae23fe7d1712
+-- generated: b29dcc2cd17e
 NS.RegisterNamedMob(233854, {
     name = "Darkfuse Junkmover",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1097,7 +1075,6 @@ NS.RegisterNamedMob(233854, {
     summary = [=[
         Darkfuse Junkmovers are goblins who rode the Bloodfueled Junkers located in the Heaps in the Undermine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472047,
@@ -1118,7 +1095,7 @@ NS.RegisterNamedMob(233854, {
 -- === END: 233854 ===
 
 -- === ENTRY: 234998 ===
--- generated: 27adc1f12fe8
+-- generated: 54bc53504672
 NS.RegisterNamedMob(234998, {
     name = "Darkfuse Crowd Gasser",
     subtitle = "Bombling · Darkfuse Enforcement",
@@ -1132,7 +1109,6 @@ NS.RegisterNamedMob(234998, {
         { "Location", "Undermine" },
     },
     summary = [=[Darkfuse Crowd Gasser is a bombling located in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 463554,
@@ -1150,7 +1126,7 @@ NS.RegisterNamedMob(234998, {
 -- === END: 234998 ===
 
 -- === ENTRY: 228192 ===
--- generated: 1f3e1b742c58
+-- generated: 01185a76216e
 NS.RegisterNamedMob(228192, {
     name = "Coursehare",
     subtitle = "Virmen",
@@ -1165,7 +1141,6 @@ NS.RegisterNamedMob(228192, {
         { "Status", "Killable" },
     },
     summary = [=[Coursehares are virmen located at the Emerald Hills Golf Course in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 459681,
@@ -1193,7 +1168,7 @@ NS.RegisterNamedMob(228192, {
 -- === END: 228192 ===
 
 -- === ENTRY: 231177 ===
--- generated: 866767ed6675
+-- generated: 956b26f344e1
 NS.RegisterNamedMob(231177, {
     name = "Crocodilian",
     subtitle = "Crocolisk",
@@ -1208,7 +1183,6 @@ NS.RegisterNamedMob(231177, {
         { "Status", "Killable" },
     },
     summary = [=[The Crocodilian is a crocolisk located at Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1217344,
@@ -1235,7 +1209,7 @@ NS.RegisterNamedMob(231177, {
 -- === END: 231177 ===
 
 -- === ENTRY: 230681 ===
--- generated: dd1854d6f801
+-- generated: d94998a49845
 NS.RegisterNamedMob(230681, {
     name = "Darkfuse Bully",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1250,7 +1224,6 @@ NS.RegisterNamedMob(230681, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Bullies are goblins located in the Vatworks in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472047,
@@ -1283,7 +1256,7 @@ NS.RegisterNamedMob(230681, {
 -- === END: 230681 ===
 
 -- === ENTRY: 235073 ===
--- generated: f3a53b68611e
+-- generated: 4563c2ad7710
 NS.RegisterNamedMob(235073, {
     name = "Madam Colada",
     subtitle = "Goblin",
@@ -1298,7 +1271,6 @@ NS.RegisterNamedMob(235073, {
     summary = [=[
         Madam Colada is the worldsoul memory of a goblin located in the Demolition Dome during Worldsoul Memory: Early Cartel Wars event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1214778,
@@ -1328,7 +1300,7 @@ NS.RegisterNamedMob(235073, {
 -- === END: 235073 ===
 
 -- === ENTRY: 239463 ===
--- generated: f4e4e4345b9a
+-- generated: f718c6ab791a
 NS.RegisterNamedMob(239463, {
     name = "Darkfuse Insurance",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1343,7 +1315,6 @@ NS.RegisterNamedMob(239463, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Insurances are goblins located in Blackwater Marina in Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472216,
@@ -1364,7 +1335,7 @@ NS.RegisterNamedMob(239463, {
 -- === END: 239463 ===
 
 -- === ENTRY: 234785 ===
--- generated: bfdd88a681a1
+-- generated: 12109eb16a75
 NS.RegisterNamedMob(234785, {
     name = "Darkfuse Drone",
     subtitle = "Goblin drone · Darkfuse Enforcement",
@@ -1380,7 +1351,6 @@ NS.RegisterNamedMob(234785, {
         { "Status", "Destroyable" },
     },
     summary = [=[Darkfuse Drones are goblin drones located in Castaway Cove in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472658,
@@ -1399,7 +1369,7 @@ NS.RegisterNamedMob(234785, {
 -- === END: 234785 ===
 
 -- === ENTRY: 234102 ===
--- generated: 4b0fe0bd7292
+-- generated: a61400ef2ab1
 NS.RegisterNamedMob(234102, {
     name = "Darkfuse Spy-copter",
     subtitle = "Goblin drone · Darkfuse Enforcement",
@@ -1413,7 +1383,6 @@ NS.RegisterNamedMob(234102, {
         { "Location", "Venturewood, Undermine" },
     },
     summary = [=[Darkfuse Spy-copters are the eyes of Gallywix located in the Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472658,
@@ -1439,7 +1408,7 @@ NS.RegisterNamedMob(234102, {
 -- === END: 234102 ===
 
 -- === ENTRY: 225779 ===
--- generated: 0b492faec86d
+-- generated: 3b6d75471747
 NS.RegisterNamedMob(225779, {
     name = "Depot Bruiser",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1454,7 +1423,6 @@ NS.RegisterNamedMob(225779, {
         { "Status", "Killable" },
     },
     summary = [=[Depot Bruisers are goblins located in the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472111,
@@ -1490,7 +1458,7 @@ NS.RegisterNamedMob(225779, {
 -- === END: 225779 ===
 
 -- === ENTRY: 225780 ===
--- generated: fb4f692e51d7
+-- generated: d484a994d282
 NS.RegisterNamedMob(225780, {
     name = "Depot Igniter",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1505,7 +1473,6 @@ NS.RegisterNamedMob(225780, {
         { "Status", "Killable" },
     },
     summary = [=[Depot Igniters are goblins located in the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471811,
@@ -1536,7 +1503,7 @@ NS.RegisterNamedMob(225780, {
 -- === END: 225780 ===
 
 -- === ENTRY: 233391 ===
--- generated: bacca5bf9221
+-- generated: 24909a535c7f
 NS.RegisterNamedMob(233391, {
     name = "Ethereal Mind-Scraper",
     subtitle = "Void ethereal · Shadowguard",
@@ -1551,7 +1518,6 @@ NS.RegisterNamedMob(233391, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Mind-Scrapers are void ethereals located in the Vatworks in Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195037,
@@ -1576,7 +1542,7 @@ NS.RegisterNamedMob(233391, {
 -- === END: 233391 ===
 
 -- === ENTRY: 228221 ===
--- generated: 1a72a56b75e9
+-- generated: 2fcb0bdea72f
 NS.RegisterNamedMob(228221, {
     name = "Ethereal Heartseeker",
     subtitle = "Void ethereal · Shadowguard",
@@ -1591,7 +1557,6 @@ NS.RegisterNamedMob(228221, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Heartseekers are void ethereals located in the Heaps in Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470903,
@@ -1611,7 +1576,7 @@ NS.RegisterNamedMob(228221, {
 -- === END: 228221 ===
 
 -- === ENTRY: 230940 ===
--- generated: 27e6974956e6
+-- generated: dcd6256ee2d9
 NS.RegisterNamedMob(230940, {
     name = "Tally Doublespeak",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1626,7 +1591,6 @@ NS.RegisterNamedMob(230940, {
         { "Status", "Killable" },
     },
     summary = [=[Tally Doublespeak is a goblin located at Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471423,
@@ -1662,7 +1626,7 @@ NS.RegisterNamedMob(230940, {
 -- === END: 230940 ===
 
 -- === ENTRY: 231310 ===
--- generated: 04f1438ad035
+-- generated: b0bbde4e25a8
 NS.RegisterNamedMob(231310, {
     name = "Darkfuse Precipitant",
     subtitle = "Water elemental",
@@ -1678,7 +1642,6 @@ NS.RegisterNamedMob(231310, {
     summary = [=[
         The Darkfuse Precipitant is a water elemental located in the Undermine. It is summoned by using the Canister of Darkfuse Solution from Sitch Lowdown on the De-Pollution Station X1119 pylon at .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slime Bolt",
@@ -1700,7 +1663,7 @@ NS.RegisterNamedMob(231310, {
 -- === END: 231310 ===
 
 -- === ENTRY: 225674 ===
--- generated: fbec43cf12a8
+-- generated: 00ac3c95484a
 NS.RegisterNamedMob(225674, {
     name = "Darkfuse Riotstomper",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1715,7 +1678,6 @@ NS.RegisterNamedMob(225674, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Riotstompers are goblins located in the Tailgate Park in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472047,
@@ -1738,7 +1700,7 @@ NS.RegisterNamedMob(225674, {
 -- === END: 225674 ===
 
 -- === ENTRY: 236528 ===
--- generated: 0d2bb9c9ee55
+-- generated: 06dd9b7a2ee4
 NS.RegisterNamedMob(236528, {
     name = "Darkfuse Watcherbot",
     subtitle = "Goblin drone · Darkfuse Enforcement",
@@ -1753,7 +1715,6 @@ NS.RegisterNamedMob(236528, {
         { "Location", "Tailgate Park, Undermine" },
     },
     summary = [=[Darkfuse Watcherbots are goblin drones located in the Tailgate Park in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472544,
@@ -1771,7 +1732,7 @@ NS.RegisterNamedMob(236528, {
 -- === END: 236528 ===
 
 -- === ENTRY: 232649 ===
--- generated: 19172b19a6e6
+-- generated: a194290fa15a
 NS.RegisterNamedMob(232649, {
     name = "Darkfuse Smashcaster",
     subtitle = "Hobgoblin · Darkfuse Enforcement",
@@ -1787,7 +1748,6 @@ NS.RegisterNamedMob(232649, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Smashcaster is a hobgoblin located in the Tailgate Park in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1213832,
@@ -1824,7 +1784,7 @@ NS.RegisterNamedMob(232649, {
 -- === END: 232649 ===
 
 -- === ENTRY: 233357 ===
--- generated: c1d8f96c702b
+-- generated: 3875dfe27e85
 NS.RegisterNamedMob(233357, {
     name = "Dockside Racketeer",
     subtitle = "Goblin · Venture Company",
@@ -1839,7 +1799,6 @@ NS.RegisterNamedMob(233357, {
         { "Status", "Killable" },
     },
     summary = [=[Dockside Racketeers are goblins located in the Blackwater Marina in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472126,
@@ -1862,7 +1821,7 @@ NS.RegisterNamedMob(233357, {
 -- === END: 233357 ===
 
 -- === ENTRY: 225819 ===
--- generated: 4d0839e36a82
+-- generated: 8d7366a5b9a6
 NS.RegisterNamedMob(225819, {
     name = "Darkfuse Taskmaster",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -1877,7 +1836,6 @@ NS.RegisterNamedMob(225819, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Taskmasters are goblins located at the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471671,
@@ -1989,7 +1947,7 @@ NS.RegisterNamedMob(230850, {
 -- === END: 230850 ===
 
 -- === ENTRY: 226576 ===
--- generated: f15ea8e2ddda
+-- generated: 5c6e9014ec7d
 NS.RegisterNamedMob(226576, {
     name = "Durgo the Vast",
     subtitle = "Hobgoblin",
@@ -2003,7 +1961,6 @@ NS.RegisterNamedMob(226576, {
         { "Status", "Killable" },
     },
     summary = [=[Durgo the Vast is a hobgoblin located in the Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1213641,
@@ -2026,7 +1983,7 @@ NS.RegisterNamedMob(226576, {
 -- === END: 226576 ===
 
 -- === ENTRY: 230569 ===
--- generated: bf044837c5db
+-- generated: e2c989f6a1dd
 NS.RegisterNamedMob(230569, {
     name = "Elixir Coagulant",
     subtitle = "Ooze",
@@ -2042,7 +1999,6 @@ NS.RegisterNamedMob(230569, {
     summary = [=[
         Elixir Coagulants are oozes located at the Vatworks in the Undermine. They were created by the Semi-Deluxe Noggenfogger Elixirs which are thrown at the Stationed Labguards during Potion Commotion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468002,
@@ -2081,7 +2037,7 @@ NS.RegisterNamedMob(239324, {
 -- === END: 239324 ===
 
 -- === ENTRY: 233784 ===
--- generated: 4a24f440efe2
+-- generated: 27c27e7eccd8
 NS.RegisterNamedMob(233784, {
     name = "Darkfuse Suppress-o-tron",
     subtitle = "Clockwerk goblin · Darkfuse Enforcement",
@@ -2096,7 +2052,6 @@ NS.RegisterNamedMob(233784, {
         { "Status", "Destroyable" },
     },
     summary = [=[Darkfuse Suppress-o-trons are clockwerk goblins located throughout the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472378,
@@ -2120,7 +2075,7 @@ NS.RegisterNamedMob(233784, {
 -- === END: 233784 ===
 
 -- === ENTRY: 233783 ===
--- generated: acdf3043f068
+-- generated: 683dbb0cbcad
 NS.RegisterNamedMob(233783, {
     name = "Darkfuse Suppression Slinger",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -2135,7 +2090,6 @@ NS.RegisterNamedMob(233783, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfuse Suppression Slingers are goblins located throughout the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471671,
@@ -2149,7 +2103,7 @@ NS.RegisterNamedMob(233783, {
 -- === END: 233783 ===
 
 -- === ENTRY: 225789 ===
--- generated: 6878bf719d6d
+-- generated: fa8848e25b70
 NS.RegisterNamedMob(225789, {
     name = "Guarding Junktooth",
     subtitle = "Hyena · Darkfuse Enforcement",
@@ -2164,7 +2118,6 @@ NS.RegisterNamedMob(225789, {
         { "Status", "Killable" },
     },
     summary = [=[Guarding Junktooths are hyenas located in the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466308,
@@ -2185,7 +2138,7 @@ NS.RegisterNamedMob(225789, {
 -- === END: 225789 ===
 
 -- === ENTRY: 225790 ===
--- generated: ddb09b3e6010
+-- generated: b249a2bb3c3b
 NS.RegisterNamedMob(225790, {
     name = "Heaps Crusher",
     subtitle = "Shredder · Darkfuse Enforcement",
@@ -2200,7 +2153,6 @@ NS.RegisterNamedMob(225790, {
         { "Status", "Killable" },
     },
     summary = [=[Heaps Crushers are shredders located in the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 473054,
@@ -2237,7 +2189,7 @@ NS.RegisterNamedMob(225790, {
 -- === END: 225790 ===
 
 -- === ENTRY: 225684 ===
--- generated: aaaf89853781
+-- generated: a3ed637fd12e
 NS.RegisterNamedMob(225684, {
     name = "Ethereal Warpblade",
     subtitle = "Void ethereal · Shadowguard",
@@ -2253,7 +2205,6 @@ NS.RegisterNamedMob(225684, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Warpblades are void ethereals located in the Vatworks in Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470903,
@@ -2295,7 +2246,7 @@ NS.RegisterNamedMob(239210, {
 -- === END: 239210 ===
 
 -- === ENTRY: 230946 ===
--- generated: 696f1290bffa
+-- generated: afb993ff2cef
 NS.RegisterNamedMob(230946, {
     name = "V.V. Goosworth",
     subtitle = "Goblin",
@@ -2309,7 +2260,6 @@ NS.RegisterNamedMob(230946, {
         { "Status", "Killable" },
     },
     summary = [=[V.V. Goosworth is a goblin located on the Vatworks in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472700,
@@ -2333,7 +2283,7 @@ NS.RegisterNamedMob(230946, {
 -- === END: 230946 ===
 
 -- === ENTRY: 231288 ===
--- generated: 3dec427b597f
+-- generated: e45ee95b49a7
 NS.RegisterNamedMob(231288, {
     name = "Swigs Farsight",
     subtitle = "Goblin",
@@ -2347,7 +2297,6 @@ NS.RegisterNamedMob(231288, {
         { "Status", "Killable" },
     },
     summary = [=[Swigs Farsight is a goblin located near Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472750,
@@ -2416,7 +2365,7 @@ NS.RegisterNamedMob(234499, {
 -- === END: 234499 ===
 
 -- === ENTRY: 230828 ===
--- generated: a186a0343383
+-- generated: 31a571d88f1c
 NS.RegisterNamedMob(230828, {
     name = "Chief Foreman Gutso",
     subtitle = "Shredder · Venture Company",
@@ -2431,7 +2380,6 @@ NS.RegisterNamedMob(230828, {
         { "Status", "Destroyable" },
     },
     summary = [=[Chief Foreman Gutso is a shredder located at the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 473075,
@@ -2470,7 +2418,7 @@ NS.RegisterNamedMob(230828, {
 -- === END: 230828 ===
 
 -- === ENTRY: 231017 ===
--- generated: afe8b30dc4e4
+-- generated: 14b0235de16c
 NS.RegisterNamedMob(231017, {
     name = "Grimewick",
     subtitle = "Bombshell crab",
@@ -2484,7 +2432,6 @@ NS.RegisterNamedMob(231017, {
         { "Status", "Killable" },
     },
     summary = [=[Grimewick is a bombshell crab located at Blackwater Marina in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470925,
@@ -2518,7 +2465,7 @@ NS.RegisterNamedMob(231017, {
 -- === END: 231017 ===
 
 -- === ENTRY: 225676 ===
--- generated: a08b779e0724
+-- generated: 61c14c078bd3
 NS.RegisterNamedMob(225676, {
     name = "Gatgloop",
     subtitle = "Slime giant",
@@ -2532,7 +2479,6 @@ NS.RegisterNamedMob(225676, {
         { "Status", "Killable" },
     },
     summary = [=[Gatgloop is an slime giant located at the Tailgate Park in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471662,
@@ -2555,7 +2501,7 @@ NS.RegisterNamedMob(225676, {
 -- === END: 225676 ===
 
 -- === ENTRY: 225726 ===
--- generated: 89b6f9f1230a
+-- generated: c6a65e31e29a
 NS.RegisterNamedMob(225726, {
     name = "Heckler",
     subtitle = "Hyena · Venture Company",
@@ -2570,7 +2516,6 @@ NS.RegisterNamedMob(225726, {
         { "Status", "Killable" },
     },
     summary = [=[Heckler is Underboss Paulie's hyena located in Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379033,
@@ -2584,7 +2529,7 @@ NS.RegisterNamedMob(225726, {
 -- === END: 225726 ===
 
 -- === ENTRY: 226714 ===
--- generated: 6fbfdc046666
+-- generated: 738d9b922d2e
 NS.RegisterNamedMob(226714, {
     name = "Grillmaster Evaluator",
     subtitle = "Goblin",
@@ -2598,7 +2543,6 @@ NS.RegisterNamedMob(226714, {
         { "Status", "Killable" },
     },
     summary = [=[Grillmaster Evaluators are goblins located in the Cheap Grillz Inc. in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471811,
@@ -2616,7 +2560,7 @@ NS.RegisterNamedMob(226714, {
 -- === END: 226714 ===
 
 -- === ENTRY: 234621 ===
--- generated: cb2cb6f03b26
+-- generated: e1f68fad745e
 NS.RegisterNamedMob(234621, {
     name = "Gallagio Garbage",
     subtitle = "Golem",
@@ -2633,7 +2577,6 @@ NS.RegisterNamedMob(234621, {
 
         After the hotfix, the spawn rate for the Gallagio Garbage was increased up to roughly 33% (from ~1%), so the rare is much more available. The rare does not have a daily lockout, so it can be repeatedly farmed on one character, and the mount can drop even if already learned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1218173,
@@ -2689,7 +2632,7 @@ NS.RegisterNamedMob(234621, {
 -- === END: 234621 ===
 
 -- === ENTRY: 230935 ===
--- generated: 2ab33788c318
+-- generated: 317da4a1efa4
 NS.RegisterNamedMob(230935, {
     name = "Grease",
     subtitle = "Virmen",
@@ -2703,7 +2646,6 @@ NS.RegisterNamedMob(230935, {
         { "Status", "Killable" },
     },
     summary = [=[Grimewick is a Virmen located at Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472327,
@@ -2717,7 +2659,7 @@ NS.RegisterNamedMob(230935, {
 -- === END: 230935 ===
 
 -- === ENTRY: 230936 ===
--- generated: 07195f103ada
+-- generated: 6a7040cd0d87
 NS.RegisterNamedMob(230936, {
     name = "Grime",
     subtitle = "Virmen",
@@ -2731,7 +2673,6 @@ NS.RegisterNamedMob(230936, {
         { "Status", "Killable" },
     },
     summary = [=[Grime is a Virmen located at Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472327,
@@ -2745,7 +2686,7 @@ NS.RegisterNamedMob(230936, {
 -- === END: 230936 ===
 
 -- === ENTRY: g_o_l_e_m ===
--- generated: d2ee287a978f
+-- generated: b1ba2d98f3e1
 NS.RegisterNamedMob("g_o_l_e_m", {
     name = "G.O.L.E.M.",
     subtitle = "Clockwerk goblin",
@@ -2761,7 +2702,6 @@ NS.RegisterNamedMob("g_o_l_e_m", {
     summary = [=[
         G.O.L.E.M. is a clockwerk goblin located at the Vatworks in Undermine. It was created by Old Man Lowe. Lowe sent an adventurer to take G.O.L.E.M., accompanied by his son Pitz, to aid the citizens in the area. When they found Gart Pocketz, the adventurer used the invention against Darkfuse bullies and then was spewed ooze on itself, and it got damaged. Pitz and the adventurer tried to fix it but failed. Instead, G.O.L.E.M. powered up and started causing chaos. Pitz ran after it, and his father worried for him, so the adventurer went after G.O.L.E.M. and destroyed it in order to save Pitz.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216193,
@@ -2791,7 +2731,7 @@ NS.RegisterNamedMob("g_o_l_e_m", {
 -- === END: g_o_l_e_m ===
 
 -- === ENTRY: 235074 ===
--- generated: 8a9797ae516f
+-- generated: 6e25d3936801
 NS.RegisterNamedMob(235074, {
     name = "Mookcenary Captain Freg",
     subtitle = "Hobgoblin",
@@ -2806,7 +2746,6 @@ NS.RegisterNamedMob(235074, {
     summary = [=[
         Mookcenary Captain Freg is the worldsoul memory of a hobgoblin located in the Demolition Dome during Worldsoul Memory: Early Cartel Wars event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Big Smashy",
@@ -2827,7 +2766,7 @@ NS.RegisterNamedMob(235074, {
 -- === END: 235074 ===
 
 -- === ENTRY: 235113 ===
--- generated: 8089b6f74eb4
+-- generated: 59c036d53493
 NS.RegisterNamedMob(235113, {
     name = "Deep-King Grobrosh",
     subtitle = "Trogg",
@@ -2842,7 +2781,6 @@ NS.RegisterNamedMob(235113, {
     summary = [=[
         Deep-King Grobrosh is the worldsoul memory of a trogg located in the Undermine during Worldsoul Memory: Kaja'mite Contact event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1214690,
@@ -2888,7 +2826,7 @@ NS.RegisterNamedMob(236487, {
 -- === END: 236487 ===
 
 -- === ENTRY: nikki_the_fixer ===
--- generated: f62d7bbd134e
+-- generated: 2128ca8809cb
 NS.RegisterNamedMob("nikki_the_fixer", {
     name = "Nikki the Fixer",
     subtitle = "Goblin · Venture Company, Jastor Gallywix",
@@ -2905,7 +2843,6 @@ NS.RegisterNamedMob("nikki_the_fixer", {
     summary = [=[
         Nikki the Fixer was a goblin and the Chairwoman of the Venture Company, succeeding the late Mogul Razdunk after the events of the MOTHERLODE!!. Years later, she aligned with Jastor Gallywix when he became the Overboss of Undermine, and was eventually killed by the adventurers during the Undermine revolution.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1215197,
@@ -2967,7 +2904,7 @@ NS.RegisterNamedMob("nikki_the_fixer", {
 -- === END: nikki_the_fixer ===
 
 -- === ENTRY: 225630 ===
--- generated: 04c4967bad6e
+-- generated: 1786260fbcd0
 NS.RegisterNamedMob(225630, {
     name = "Lead Foreman Krome",
     subtitle = "Goblin · Venture Company",
@@ -2984,7 +2921,6 @@ NS.RegisterNamedMob(225630, {
     summary = [=[
         Lead Foreman Krome is a goblin located at the Venture Plaza in the Undermine. He is one of the big bosses who organizes how Venture's workforce gets split up. In order to enter Kaja'Coast, Grimla Fizzlecrank asked adventurers to kill Krome and take his punch-card.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1214486,
@@ -3031,7 +2967,7 @@ NS.RegisterNamedMob(236330, {
 -- === END: 236330 ===
 
 -- === ENTRY: 234480 ===
--- generated: e67f12dae5af
+-- generated: f9cc78c5d9f5
 NS.RegisterNamedMob(234480, {
     name = "M.A.G.N.O.",
     subtitle = "Mechanical wolf",
@@ -3045,7 +2981,6 @@ NS.RegisterNamedMob(234480, {
         { "Status", "Killable" },
     },
     summary = [=[M.A.G.N.O. is a mechanical wolf located on the roof of the Scrapshop in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1218224,
@@ -3083,7 +3018,7 @@ NS.RegisterNamedMob(234480, {
 -- === END: 234480 ===
 
 -- === ENTRY: 230746 ===
--- generated: fabee07c904b
+-- generated: 148383cc08de
 NS.RegisterNamedMob(230746, {
     name = "Ephemeral Agent Lathyd",
     subtitle = "Void ethereal · Shadowguard",
@@ -3098,7 +3033,6 @@ NS.RegisterNamedMob(230746, {
         { "Status", "Killable" },
     },
     summary = [=[Ephemeral Agent Lathyd is an void ethereal located at the Vatworks in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470926,
@@ -3134,7 +3068,7 @@ NS.RegisterNamedMob(230746, {
 -- === END: 230746 ===
 
 -- === ENTRY: 233576 ===
--- generated: e1c06f148172
+-- generated: 1edcbd1e9837
 NS.RegisterNamedMob(233576, {
     name = "Loyalist Scrapper",
     subtitle = "Goblin · Venture Company",
@@ -3149,7 +3083,6 @@ NS.RegisterNamedMob(233576, {
         { "Status", "Killable" },
     },
     summary = [=[Loyalist Scrappers are goblins located in the Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471760,
@@ -3171,7 +3104,7 @@ NS.RegisterNamedMob(233576, {
 -- === END: 233576 ===
 
 -- === ENTRY: 231022 ===
--- generated: 3ad8d2b04837
+-- generated: be4f7c31f9c5
 NS.RegisterNamedMob(231022, {
     name = "Foreman Luddy",
     subtitle = "Goblin · Venture Company",
@@ -3189,7 +3122,6 @@ NS.RegisterNamedMob(231022, {
     summary = [=[
         Foreman Luddy is a goblin located at the Venturewood in the Undermine. He sided with Nikki the Fixer during the uprising against Gallywix.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1215532,
@@ -3216,7 +3148,7 @@ NS.RegisterNamedMob(231022, {
 -- === END: 231022 ===
 
 -- === ENTRY: 225824 ===
--- generated: 0366ef11550f
+-- generated: 80620029bac4
 NS.RegisterNamedMob(225824, {
     name = "Loyalist Tankfiller",
     subtitle = "Goblin · Venture Company",
@@ -3231,7 +3163,6 @@ NS.RegisterNamedMob(225824, {
         { "Status", "Killable" },
     },
     summary = [=[Loyalist Tankfillers are goblins located in the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471811,
@@ -3283,7 +3214,7 @@ NS.RegisterNamedMob(231610, {
 -- === END: 231610 ===
 
 -- === ENTRY: 226286 ===
--- generated: a87ca220bf07
+-- generated: 5b59e6dee142
 NS.RegisterNamedMob(226286, {
     name = "Commissioner Kudd Milktooth",
     subtitle = "Hobgoblin",
@@ -3298,7 +3229,6 @@ NS.RegisterNamedMob(226286, {
         { "Status", "Killable" },
     },
     summary = [=[Commissioner Kudd Milktooth is a hobgoblin located in the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1213641,
@@ -3341,7 +3271,7 @@ NS.RegisterNamedMob(231323, {
 -- === END: 231323 ===
 
 -- === ENTRY: 235116 ===
--- generated: 8412925d8214
+-- generated: ade8334a7baa
 NS.RegisterNamedMob(235116, {
     name = "Geomancer Keeri",
     subtitle = "Goblin",
@@ -3356,7 +3286,6 @@ NS.RegisterNamedMob(235116, {
     summary = [=[
         Geomancer Keeri is the worldsoul memory of a goblin located in the Undermine during Worldsoul Memory: Kaja'mite Contact event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burrowing Fissure",
@@ -3377,7 +3306,7 @@ NS.RegisterNamedMob(235116, {
 -- === END: 235116 ===
 
 -- === ENTRY: 235115 ===
--- generated: 0352394348d0
+-- generated: b2b08278898c
 NS.RegisterNamedMob(235115, {
     name = "Massive Kaja'mental",
     subtitle = "Kaja'mite elemental",
@@ -3393,7 +3322,6 @@ NS.RegisterNamedMob(235115, {
     summary = [=[
         Massive Kaja'mental is the worldsoul memory of a crystaline Kaja'mite elemental located in the Heaps in the Undermine during Worldsoul Memory: Kaja'mite Contact event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1218056,
@@ -3439,7 +3367,7 @@ NS.RegisterNamedMob(237282, {
 -- === END: 237282 ===
 
 -- === ENTRY: 230611 ===
--- generated: 4da96668d5aa
+-- generated: 3fda50d7616d
 NS.RegisterNamedMob(230611, {
     name = "Litter Nibbler",
     subtitle = "Virmen",
@@ -3453,7 +3381,6 @@ NS.RegisterNamedMob(230611, {
         { "Status", "Killable" },
     },
     summary = [=[Litter Nibblers are virmen located in the Vatworks in Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466308,
@@ -3521,7 +3448,7 @@ NS.RegisterNamedMob(240402, {
 -- === END: 240402 ===
 
 -- === ENTRY: 232791 ===
--- generated: 4b350a2d034b
+-- generated: 021607e80e09
 NS.RegisterNamedMob(232791, {
     name = "Ironclad Grapplebot",
     subtitle = "Clockwerk goblin",
@@ -3535,7 +3462,6 @@ NS.RegisterNamedMob(232791, {
         { "Status", "Destroyable" },
     },
     summary = [=[Ironclad Grapplebots are clockwerk goblins located in the Bilgewater Flats in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472378,
@@ -3598,7 +3524,7 @@ NS.RegisterNamedMob(240401, {
 -- === END: 240401 ===
 
 -- === ENTRY: 225826 ===
--- generated: a6e7a55110f7
+-- generated: 02bf3269de9b
 NS.RegisterNamedMob(225826, {
     name = "Propaganda Pusher",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -3613,7 +3539,6 @@ NS.RegisterNamedMob(225826, {
         { "Status", "Killable" },
     },
     summary = [=[Propaganda Pushers are goblins located in the Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1219477,
@@ -3634,7 +3559,7 @@ NS.RegisterNamedMob(225826, {
 -- === END: 225826 ===
 
 -- === ENTRY: 225827 ===
--- generated: 8551cd242c81
+-- generated: 9eec2a5bc435
 NS.RegisterNamedMob(225827, {
     name = "Recruitment Enforcer",
     subtitle = "Hobgoblin · Darkfuse Enforcement",
@@ -3649,7 +3574,6 @@ NS.RegisterNamedMob(225827, {
         { "Status", "Killable" },
     },
     summary = [=[Recruitment Enforcers are hobgoblins located in the Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1213641,
@@ -3675,7 +3599,7 @@ NS.RegisterNamedMob(225827, {
 -- === END: 225827 ===
 
 -- === ENTRY: 227737 ===
--- generated: 0955da61c474
+-- generated: a6a7de366db4
 NS.RegisterNamedMob(227737, {
     name = "Rebar",
     subtitle = "Hyena · Venture Company",
@@ -3690,7 +3614,6 @@ NS.RegisterNamedMob(227737, {
         { "Status", "Killable" },
     },
     summary = [=[Rebar is Lead Foreman Krome's hyena located in Venture Plaza in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466308,
@@ -3704,7 +3627,7 @@ NS.RegisterNamedMob(227737, {
 -- === END: 227737 ===
 
 -- === ENTRY: 230979 ===
--- generated: 17ffcb4eeadd
+-- generated: 16fcb01075b8
 NS.RegisterNamedMob(230979, {
     name = "S.A.L.",
     subtitle = "Clockwerk goblin",
@@ -3720,7 +3643,6 @@ NS.RegisterNamedMob(230979, {
     summary = [=[
         S.A.L. or the Super Augmented Laborer is a clockwerk goblin located at the Bilgewater Flats in the Undermine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472627,
@@ -3755,7 +3677,7 @@ NS.RegisterNamedMob(230979, {
 -- === END: 230979 ===
 
 -- === ENTRY: 230934 ===
--- generated: 6cc2a02f60ab
+-- generated: 9b00ee72a94e
 NS.RegisterNamedMob(230934, {
     name = "Ratspit",
     subtitle = "Virmen",
@@ -3769,7 +3691,6 @@ NS.RegisterNamedMob(230934, {
         { "Status", "Killable" },
     },
     summary = [=[Ratspit is a virmen located at Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472335,
@@ -3796,7 +3717,7 @@ NS.RegisterNamedMob(230934, {
 -- === END: 230934 ===
 
 -- === ENTRY: 230995 ===
--- generated: 0468213c82fc
+-- generated: 30a70823b01e
 NS.RegisterNamedMob(230995, {
     name = "Nitro",
     subtitle = "Hyena · Darkfuse Enforcement",
@@ -3811,7 +3732,6 @@ NS.RegisterNamedMob(230995, {
         { "Status", "Killable" },
     },
     summary = [=[Nitro is a hyena located at Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471287,
@@ -3865,7 +3785,7 @@ NS.RegisterNamedMob(236733, {
 -- === END: 236733 ===
 
 -- === ENTRY: 225725 ===
--- generated: 586d2e919ae5
+-- generated: 4eb1aca93306
 NS.RegisterNamedMob(225725, {
     name = "Underboss Paulie",
     subtitle = "Goblin · Venture Company",
@@ -3882,7 +3802,6 @@ NS.RegisterNamedMob(225725, {
     summary = [=[
         Underboss Paulie is a goblin located at the Venturewood in the Undermine. He sided with Nikki the Fixer during the uprising against Gallywix.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472154,
@@ -3915,7 +3834,7 @@ NS.RegisterNamedMob(225725, {
 -- === END: 225725 ===
 
 -- === ENTRY: 226713 ===
--- generated: 0d4c1d85478e
+-- generated: 5e297de5e2f4
 NS.RegisterNamedMob(226713, {
     name = "Prideful Machinist",
     subtitle = "Goblin",
@@ -3929,7 +3848,6 @@ NS.RegisterNamedMob(226713, {
         { "Status", "Killable" },
     },
     summary = [=[Prideful Machinists are goblins located in the Cheap Grillz Inc. in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472111,
@@ -3949,7 +3867,7 @@ NS.RegisterNamedMob(226713, {
 -- === END: 226713 ===
 
 -- === ENTRY: 228494 ===
--- generated: 552bb5796b77
+-- generated: d8b7c8624264
 NS.RegisterNamedMob(228494, {
     name = "Radioactive Rat",
     subtitle = "Rat",
@@ -3964,7 +3882,6 @@ NS.RegisterNamedMob(228494, {
         { "Status", "Killable" },
     },
     summary = [=[Radioactive Rat is a rat located at Hovel Hill in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216334,
@@ -3987,7 +3904,7 @@ NS.RegisterNamedMob(228494, {
 -- === END: 228494 ===
 
 -- === ENTRY: 235071 ===
--- generated: 734b06194230
+-- generated: 6da9a6780f7b
 NS.RegisterNamedMob(235071, {
     name = "Peet the Wheedler",
     subtitle = "Goblin",
@@ -4002,7 +3919,6 @@ NS.RegisterNamedMob(235071, {
     summary = [=[
         Peet the Wheedler is the worldsoul memory of a goblin located in the Demolition Dome during Worldsoul Memory: Early Cartel Wars event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1214736,
@@ -4039,7 +3955,7 @@ NS.RegisterNamedMob(235071, {
 -- === END: 235071 ===
 
 -- === ENTRY: 235072 ===
--- generated: 85050de7e61f
+-- generated: a30e30de3255
 NS.RegisterNamedMob(235072, {
     name = "Vynnie Samophlangus",
     subtitle = "Goblin",
@@ -4054,7 +3970,6 @@ NS.RegisterNamedMob(235072, {
     summary = [=[
         Vynnie Samophlangus is the worldsoul memory of a goblin located in the Demolition Dome during Worldsoul Memory: Early Cartel Wars event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1218635,
@@ -4080,7 +3995,7 @@ NS.RegisterNamedMob(235072, {
 -- === END: 235072 ===
 
 -- === ENTRY: 235112 ===
--- generated: d065037750f0
+-- generated: 41bd92eca34b
 NS.RegisterNamedMob(235112, {
     name = "Roxarix the Caveborer",
     subtitle = "Worm",
@@ -4095,7 +4010,6 @@ NS.RegisterNamedMob(235112, {
     summary = [=[
         Roxarix the Caveborer is the worldsoul memory of a worm located in the Undermine during Worldsoul Memory: Kaja'mite Contact event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1218051,
@@ -4123,7 +4037,7 @@ NS.RegisterNamedMob(235112, {
 -- === END: 235112 ===
 
 -- === ENTRY: 238611 ===
--- generated: 085a67b8b55e
+-- generated: de2a9fd4990a
 NS.RegisterNamedMob(238611, {
     name = "Off-Duty Sniffer",
     subtitle = "Hyena",
@@ -4139,7 +4053,6 @@ NS.RegisterNamedMob(238611, {
     summary = [=[
         Off-Duty Sniffers are hyenas located in front of Slam Central Station, in Hovel Hill, and the Vatworks in Undermine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466308,
@@ -4216,7 +4129,7 @@ NS.RegisterNamedMob(232475, {
 -- === END: 232475 ===
 
 -- === ENTRY: 232469 ===
--- generated: caf18d4651b9
+-- generated: 4cc11e76157a
 NS.RegisterNamedMob(232469, {
     name = "Scrap Harvester",
     subtitle = "Goblin drone · Venture Company",
@@ -4231,7 +4144,6 @@ NS.RegisterNamedMob(232469, {
         { "Status", "Destroyable" },
     },
     summary = [=[Scrap Harvesters are goblin drones located in the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472544,
@@ -4249,7 +4161,7 @@ NS.RegisterNamedMob(232469, {
 -- === END: 232469 ===
 
 -- === ENTRY: 235111 ===
--- generated: 4c10720c5959
+-- generated: 563811adae75
 NS.RegisterNamedMob(235111, {
     name = "Patented Jetcopter",
     subtitle = "Goblin drone",
@@ -4265,7 +4177,6 @@ NS.RegisterNamedMob(235111, {
     summary = [=[
         Patented Jetcopters are goblin drones located in Demolition Dome in the Undermine during Worldsoul Memories.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1217450,
@@ -4284,7 +4195,7 @@ NS.RegisterNamedMob(235111, {
 -- === END: 235111 ===
 
 -- === ENTRY: 238609 ===
--- generated: 81c09773e3fe
+-- generated: 6fca1da6b00d
 NS.RegisterNamedMob(238609, {
     name = "Salty Snarler",
     subtitle = "Hyena",
@@ -4298,7 +4209,6 @@ NS.RegisterNamedMob(238609, {
         { "Status", "Killable" },
     },
     summary = [=[Salty Snarlers are hyenas located in Blackwater Marina in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466308,
@@ -4312,7 +4222,7 @@ NS.RegisterNamedMob(238609, {
 -- === END: 238609 ===
 
 -- === ENTRY: 228465 ===
--- generated: 4f7cd41fe599
+-- generated: 1bcc8510cd45
 NS.RegisterNamedMob(228465, {
     name = "The Captain",
     subtitle = "Skipper",
@@ -4328,7 +4238,6 @@ NS.RegisterNamedMob(228465, {
     summary = [=[
         The Captain is a skipper located at the Heaps in the Undermine. Carried by The Captain's Conveyance, he also summons Lil' Skippers during the fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1217453,
@@ -4356,7 +4265,7 @@ NS.RegisterNamedMob(228465, {
 -- === END: 228465 ===
 
 -- === ENTRY: 230568 ===
--- generated: 7a7af02adda4
+-- generated: 23b1e055358f
 NS.RegisterNamedMob(230568, {
     name = "Splashed Droplet",
     subtitle = "Ooze",
@@ -4372,7 +4281,6 @@ NS.RegisterNamedMob(230568, {
     summary = [=[
         Splashed Droplets are oozes located at the Vatworks in the Undermine. They were created by the Semi-Deluxe Noggenfogger Elixirs which are thrown at the Stationed Labguards during Potion Commotion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468002,
@@ -4386,7 +4294,7 @@ NS.RegisterNamedMob(230568, {
 -- === END: 230568 ===
 
 -- === ENTRY: 233827 ===
--- generated: 73a5faf92049
+-- generated: 4e08e53ae709
 NS.RegisterNamedMob(233827, {
     name = "Sewer Slinker",
     subtitle = "Jawcrawler",
@@ -4400,7 +4308,6 @@ NS.RegisterNamedMob(233827, {
         { "Status", "Killable" },
     },
     summary = [=[The Sewer Slinker is a jawcrawler located in the Vatworks in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449290,
@@ -4471,7 +4378,7 @@ NS.RegisterNamedMob(230866, {
 -- === END: 230866 ===
 
 -- === ENTRY: 230931 ===
--- generated: 412f9db5bd4d
+-- generated: 1bad21f0ed19
 NS.RegisterNamedMob(230931, {
     name = "Scrapbeak",
     subtitle = "Crane",
@@ -4485,7 +4392,6 @@ NS.RegisterNamedMob(230931, {
         { "Status", "Killable" },
     },
     summary = [=[Scrapbeaks is a crane located on the Emerald Hills Golf Course in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472980,
@@ -4521,7 +4427,7 @@ NS.RegisterNamedMob(230931, {
 -- === END: 230931 ===
 
 -- === ENTRY: 231012 ===
--- generated: e07e002b165e
+-- generated: 15e303404d5e
 NS.RegisterNamedMob(231012, {
     name = "Candy Stickemup",
     subtitle = "Goblin",
@@ -4536,7 +4442,6 @@ NS.RegisterNamedMob(231012, {
         { "Status", "Killable" },
     },
     summary = [=[Candy Stickemup is a goblin located at the Vatworks in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472700,
@@ -4572,7 +4477,7 @@ NS.RegisterNamedMob(231012, {
 -- === END: 231012 ===
 
 -- === ENTRY: 230793 ===
--- generated: 34f7c539d9b8
+-- generated: f4f1724337f1
 NS.RegisterNamedMob(230793, {
     name = "The Junk-Wall",
     subtitle = "Crowd pummeler",
@@ -4586,7 +4491,6 @@ NS.RegisterNamedMob(230793, {
         { "Status", "Destroyable" },
     },
     summary = [=[The Junk-Wall is a crowd pummeler located at the Gallagio in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 473383,
@@ -4625,7 +4529,7 @@ NS.RegisterNamedMob(230793, {
 -- === END: 230793 ===
 
 -- === ENTRY: 233471 ===
--- generated: e51af65331ff
+-- generated: b74aadf693e2
 NS.RegisterNamedMob(233471, {
     name = "Scrapchewer",
     subtitle = "Jawcrawler",
@@ -4643,7 +4547,6 @@ NS.RegisterNamedMob(233471, {
 
         In order to summon this rare, players must be allied with the Cartel and bring Partially-Drained Battery to fill the bar above Scrapminer Krazzik by interacting with him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1218438,
@@ -4680,7 +4583,7 @@ NS.RegisterNamedMob(233471, {
 -- === END: 233471 ===
 
 -- === ENTRY: 230947 ===
--- generated: b11f4432c4e3
+-- generated: 8c6e8df7ccbc
 NS.RegisterNamedMob(230947, {
     name = "Slimesby",
     subtitle = "Ooze",
@@ -4694,7 +4597,6 @@ NS.RegisterNamedMob(230947, {
         { "Status", "Killable" },
     },
     summary = [=[Slimesby is an ooze located at the Vatworks in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472679,
@@ -4719,7 +4621,7 @@ NS.RegisterNamedMob(230947, {
 -- === END: 230947 ===
 
 -- === ENTRY: 230951 ===
--- generated: 0578eb366582
+-- generated: 16bfb5c9835a
 NS.RegisterNamedMob(230951, {
     name = "Thwack",
     subtitle = "Hobgoblin · Darkfuse Enforcement",
@@ -4734,7 +4636,6 @@ NS.RegisterNamedMob(230951, {
         { "Status", "Killable" },
     },
     summary = [=[Thwack is a hobgoblin located at Pleasant Heights in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 473165,
@@ -4778,7 +4679,7 @@ NS.RegisterNamedMob(230951, {
 -- === END: 230951 ===
 
 -- === ENTRY: 230800 ===
--- generated: 410a07ec6269
+-- generated: 410621cf6890
 NS.RegisterNamedMob(230800, {
     name = "Slugger the Smart",
     subtitle = "Hobgoblin · Darkfuse Enforcement",
@@ -4793,7 +4694,6 @@ NS.RegisterNamedMob(230800, {
         { "Status", "Killable" },
     },
     summary = [=[Slugger the Smart is a hobgoblin located in Tailgate Park in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 474335,
@@ -4828,7 +4728,7 @@ NS.RegisterNamedMob(230800, {
 -- === END: 230800 ===
 
 -- === ENTRY: 230840 ===
--- generated: 4d02beed0293
+-- generated: b8be9b678181
 NS.RegisterNamedMob(230840, {
     name = "Flyboy Snooty",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -4843,7 +4743,6 @@ NS.RegisterNamedMob(230840, {
         { "Status", "Killable" },
     },
     summary = [=[Flyboy Snooty is a goblin located on the Demolition Dome in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 474360,
@@ -4876,7 +4775,7 @@ NS.RegisterNamedMob(230840, {
 -- === END: 230840 ===
 
 -- === ENTRY: 231821 ===
--- generated: bcaac17e38c4
+-- generated: fddfd94366ef
 NS.RegisterNamedMob(231821, {
     name = "The Gobfather",
     subtitle = "Goblin shredder",
@@ -4893,7 +4792,6 @@ NS.RegisterNamedMob(231821, {
         The Gobfather is a world boss located at Demolition Dome in northern Undermine. Players are tasked with defeating him in the
         The Main Event world quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216505,
@@ -4961,7 +4859,7 @@ NS.RegisterNamedMob(231821, {
 -- === END: 231821 ===
 
 -- === ENTRY: 225706 ===
--- generated: 7437afc2176f
+-- generated: ec13ebf2295f
 NS.RegisterNamedMob(225706, {
     name = "Dockmaster Skeez",
     subtitle = "Hobgoblin · Darkfuse Enforcement",
@@ -4978,7 +4876,6 @@ NS.RegisterNamedMob(225706, {
     summary = [=[
         Dockmaster Skeez is a hobgoblin located in the Castaway Cove in the Undermine. He commandeered the loading dock of the Port Authority when the Blackwater Cartel fell under Darkfuse control.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1214897,
@@ -5055,7 +4952,7 @@ NS.RegisterNamedMob(234045, {
 -- === END: 234045 ===
 
 -- === ENTRY: 238608 ===
--- generated: efb6adf74342
+-- generated: b1b6f16688f5
 NS.RegisterNamedMob(238608, {
     name = "Trained Scrounger",
     subtitle = "Hyena",
@@ -5069,7 +4966,6 @@ NS.RegisterNamedMob(238608, {
         { "Status", "Killable" },
     },
     summary = [=[Trained Scroungers are hyenas located in the Vatworks in Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466308,
@@ -5083,7 +4979,7 @@ NS.RegisterNamedMob(238608, {
 -- === END: 238608 ===
 
 -- === ENTRY: 232790 ===
--- generated: 500554e4c33e
+-- generated: cd423503284b
 NS.RegisterNamedMob(232790, {
     name = "Skittish Bomb Bot",
     subtitle = "Bombling",
@@ -5097,7 +4993,6 @@ NS.RegisterNamedMob(232790, {
         { "Status", "Destroyable" },
     },
     summary = [=[Skittish Bomb Bots are bomblings located in the Bilgewater Flats in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470033,
@@ -5124,7 +5019,7 @@ NS.RegisterNamedMob(232790, {
 -- === END: 232790 ===
 
 -- === ENTRY: zirdo ===
--- generated: c19ad182ce92
+-- generated: 0e7259c99f5c
 NS.RegisterNamedMob("zirdo", {
     name = "Zirdo",
     subtitle = "Goblin · Darkfuse Enforcement,",
@@ -5139,7 +5034,6 @@ NS.RegisterNamedMob("zirdo", {
         { "Status", "Deceased (lore), Killable" },
     },
     summary = [=[Zirdo is a goblin located at the Gutterside Rocket Station in the Ringing Deeps.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1214943,
@@ -5172,7 +5066,7 @@ NS.RegisterNamedMob("zirdo", {
 -- === END: zirdo ===
 
 -- === ENTRY: 225748 ===
--- generated: 88f2b2d81a93
+-- generated: 6be4597ea956
 NS.RegisterNamedMob(225748, {
     name = "Ultra-Deluxe Riotguard",
     subtitle = "Goblin · Darkfuse Enforcement",
@@ -5188,7 +5082,6 @@ NS.RegisterNamedMob(225748, {
         { "Status", "Killable" },
     },
     summary = [=[Ultra-Deluxe Riotguards are goblins located in the Hoardroom in Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1214657,
@@ -5239,7 +5132,7 @@ NS.RegisterNamedMob(233472, {
 -- === END: 233472 ===
 
 -- === ENTRY: 233334 ===
--- generated: 1038171ffc76
+-- generated: a4a8a398d0d5
 NS.RegisterNamedMob(233334, {
     name = "Venture Cratemover",
     subtitle = "Goblin drone · Venture Company",
@@ -5256,7 +5149,6 @@ NS.RegisterNamedMob(233334, {
     summary = [=[
         Venture Cratemovers are the goblin drones located in the Tailgate Park and the Heaps in the Undermine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470434,
@@ -5277,7 +5169,7 @@ NS.RegisterNamedMob(233334, {
 -- === END: 233334 ===
 
 -- === ENTRY: 225677 ===
--- generated: 14ffd5ec9fa9
+-- generated: 1baff4af6e34
 NS.RegisterNamedMob(225677, {
     name = "Vile Refuse",
     subtitle = "Ooze",
@@ -5291,7 +5183,6 @@ NS.RegisterNamedMob(225677, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Refuse are oozes located at the Tailgate Park in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470403,
@@ -5309,7 +5200,7 @@ NS.RegisterNamedMob(225677, {
 -- === END: 225677 ===
 
 -- === ENTRY: 225728 ===
--- generated: 9004c319e9ff
+-- generated: 53065d9832a0
 NS.RegisterNamedMob(225728, {
     name = "Fusetwister Trish",
     subtitle = "Goblin · Venture Company",
@@ -5326,7 +5217,6 @@ NS.RegisterNamedMob(225728, {
     summary = [=[
         Fusetwister Trish is a goblin located at the Venturewood in the Undermine. She sided with Nikki the Fixer during the uprising against Gallywix.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1215577,
@@ -5349,7 +5239,7 @@ NS.RegisterNamedMob(225728, {
 -- === END: 225728 ===
 
 -- === ENTRY: 227771 ===
--- generated: 1bbf247e6566
+-- generated: 44628361f181
 NS.RegisterNamedMob(227771, {
     name = "Watchful Hyena",
     subtitle = "Hyena · Darkfuse Enforcement",
@@ -5364,7 +5254,6 @@ NS.RegisterNamedMob(227771, {
         { "Status", "Killable" },
     },
     summary = [=[Watchful Hyenas are hyenas located at the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466308,
@@ -5415,7 +5304,7 @@ NS.RegisterNamedMob(231568, {
 -- === END: 231568 ===
 
 -- === ENTRY: 228863 ===
--- generated: 93988366c497
+-- generated: 9809830697f1
 NS.RegisterNamedMob(228863, {
     name = "Underrider Pillager",
     subtitle = "Goblin · Underriders",
@@ -5430,7 +5319,6 @@ NS.RegisterNamedMob(228863, {
         { "Status", "Killable" },
     },
     summary = [=[Underrider Pillager are goblins located at Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471760,
@@ -5451,7 +5339,7 @@ NS.RegisterNamedMob(228863, {
 -- === END: 228863 ===
 
 -- === ENTRY: 230731 ===
--- generated: 732ab15bf162
+-- generated: c5ee77d1a1f6
 NS.RegisterNamedMob(230731, {
     name = "Underrider Brawler",
     subtitle = "Goblin · Underriders",
@@ -5466,7 +5354,6 @@ NS.RegisterNamedMob(230731, {
         { "Status", "Killable" },
     },
     summary = [=[Underrider Brawlers are goblins located at Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471760,
@@ -5487,7 +5374,7 @@ NS.RegisterNamedMob(230731, {
 -- === END: 230731 ===
 
 -- === ENTRY: 230665 ===
--- generated: b93240b6d08f
+-- generated: f4987183be0a
 NS.RegisterNamedMob(230665, {
     name = "Underrider Pyromaniac",
     subtitle = "Goblin · Underriders",
@@ -5502,7 +5389,6 @@ NS.RegisterNamedMob(230665, {
         { "Status", "Killable" },
     },
     summary = [=[Underrider Pyromaniacs are goblins located at Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464875,
@@ -5537,7 +5423,7 @@ NS.RegisterNamedMob(230665, {
 -- === END: 230665 ===
 
 -- === ENTRY: 230626 ===
--- generated: 9b50c4b4d975
+-- generated: 3750b82d2fc9
 NS.RegisterNamedMob(230626, {
     name = "Underrider Roadhog",
     subtitle = "Goblin · Underriders",
@@ -5553,7 +5439,6 @@ NS.RegisterNamedMob(230626, {
         { "Status", "Killable" },
     },
     summary = [=[Underrider Roadhogs are goblins located at Venturewood in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472111,
@@ -5662,7 +5547,7 @@ NS.RegisterNamedMob(231478, {
 -- === END: 231478 ===
 
 -- === ENTRY: 226516 ===
--- generated: 347b8b6e3d2a
+-- generated: 7c6034d6f04d
 NS.RegisterNamedMob(226516, {
     name = "Volo the Leg-Breaker",
     subtitle = "Hobgoblin · Cartels of Undermine",
@@ -5677,7 +5562,6 @@ NS.RegisterNamedMob(226516, {
         { "Status", "Killable" },
     },
     summary = [=[Volo the Leg-Breaker is a hobgoblin located in the Tailgate Park in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1213497,
@@ -5700,7 +5584,7 @@ NS.RegisterNamedMob(226516, {
 -- === END: 226516 ===
 
 -- === ENTRY: 235117 ===
--- generated: 687aace4347b
+-- generated: 0ee934106e51
 NS.RegisterNamedMob(235117, {
     name = "Taskmaster Zendu",
     subtitle = "Zandalari troll",
@@ -5715,7 +5599,6 @@ NS.RegisterNamedMob(235117, {
     summary = [=[
         Taskmaster Zendu is the worldsoul memory of a zandalari troll located in the Undermine during Worldsoul Memory: Kaja'mite Contact event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodlust",
@@ -5758,7 +5641,7 @@ NS.RegisterNamedMob(235842, {
 -- === END: 235842 ===
 
 -- === ENTRY: 232468 ===
--- generated: 7ecf74900924
+-- generated: 53ab8ade93fe
 NS.RegisterNamedMob(232468, {
     name = "Worn Scrapbot",
     subtitle = "Clockwerk goblin · Venture Company",
@@ -5773,7 +5656,6 @@ NS.RegisterNamedMob(232468, {
         { "Status", "Killable" },
     },
     summary = [=[Worn Scrapbots are clockwerk goblins located in the Heaps in the Undermine.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472378,

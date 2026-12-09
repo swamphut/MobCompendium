@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: eye_of_occuthar ===
--- generated: 5b8f69971bae
+-- generated: a47e06bc4018
 NS.RegisterNamedMob("eye_of_occuthar", {
     name = "Eye of Occu'thar",
     subtitle = "Eye",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob("eye_of_occuthar", {
 
         They previous appeared as roaming trash packs, having replaced the former trash mob, Demon Containment Unit, in patch 4.2.0 when Occu'thar was added to the instance. They were later replaced by Disciples of Hate in patch 4.3.2.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97028,
@@ -37,7 +36,7 @@ NS.RegisterNamedMob("eye_of_occuthar", {
 -- === END: eye_of_occuthar ===
 
 -- === ENTRY: 109981 ===
--- generated: 615d4c34c22c
+-- generated: ad4bd54c858d
 NS.RegisterNamedMob(109981, {
     name = "Occul'tharon",
     subtitle = "Void terror",
@@ -53,7 +52,6 @@ NS.RegisterNamedMob(109981, {
     summary = [=[
         Occul'tharon is a void terror located in Baradin Hold. While it was in the Twisting Nether, it devoured the Eye of Dalaran. During the Burning Legion's third invasion, it invaded Baradin Hold, and the warlocks of the Shadow Council, infiltrated by the leader of the Council of the Black Harvest, came to the prison in order to kill the void terror and get the eye.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221304,
@@ -76,7 +74,7 @@ NS.RegisterNamedMob(109981, {
 -- === END: 109981 ===
 
 -- === ENTRY: 55869 ===
--- generated: 34e84cd49c63
+-- generated: d6057a4aaa8b
 NS.RegisterNamedMob(55869, {
     name = "Alizabal",
     subtitle = "Shivarra",
@@ -92,7 +90,6 @@ NS.RegisterNamedMob(55869, {
     summary = [=[
         Alizabal is the third boss in Baradin Hold. Similar to Vault of Archavon, only the winning faction of Tol Barad has access to this boss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 104936,
@@ -195,7 +192,7 @@ NS.RegisterNamedMob(55869, {
 -- === END: 55869 ===
 
 -- === ENTRY: 52363 ===
--- generated: 6cb321c366e6
+-- generated: 1b36b5d37190
 NS.RegisterNamedMob(52363, {
     name = "Occu'thar",
     subtitle = "Void terror",
@@ -211,7 +208,6 @@ NS.RegisterNamedMob(52363, {
     summary = [=[
         Occu'thar is the second boss in Baradin Hold. Similar to Vault of Archavon, only the winning faction of Tol Barad has access to this boss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96884,
@@ -301,7 +297,7 @@ NS.RegisterNamedMob(52363, {
 -- === END: 52363 ===
 
 -- === ENTRY: 56350 ===
--- generated: bfa2b434d6c4
+-- generated: f04b359ff51e
 NS.RegisterNamedMob(56350, {
     name = "Disciple of Hate",
     subtitle = "Shivarra",
@@ -317,7 +313,6 @@ NS.RegisterNamedMob(56350, {
     summary = [=[
         Disciples of Hate are the shivarra minions of Alizabal, they replace the Eyes of Occu'thar who replaced the Demon Containment Units.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 105859,

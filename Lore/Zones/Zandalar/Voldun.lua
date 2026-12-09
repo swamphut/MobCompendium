@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 134690 ===
--- generated: 1daeb75cdcdf
+-- generated: b11193f79892
 NS.RegisterNamedMob(134690, {
     name = "Ambermane Gazelle",
     subtitle = "Gazelle",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(134690, {
     summary = [=[
         Ambermane Gazelles are gazelles found at the Eternal Spring in Vol'dun, sometimes accompanied by Ambermane Fawns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256382,
@@ -34,7 +33,7 @@ NS.RegisterNamedMob(134690, {
 -- === END: 134690 ===
 
 -- === ENTRY: 136997 ===
--- generated: e80d6474ab98
+-- generated: cb991d366637
 NS.RegisterNamedMob(136997, {
     name = "Ancient Exile",
     subtitle = "Skeletal troll",
@@ -48,7 +47,6 @@ NS.RegisterNamedMob(136997, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Exiles are skeletal trolls located in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272461,
@@ -66,7 +64,7 @@ NS.RegisterNamedMob(136997, {
 -- === END: 136997 ===
 
 -- === ENTRY: akunda_the_exalted ===
--- generated: f408416d7258
+-- generated: e4f0916a61da
 NS.RegisterNamedMob("akunda_the_exalted", {
     name = "Akunda the Exalted",
     subtitle = "Zandalari troll · Voldunai, Atal'Akunda",
@@ -83,7 +81,6 @@ NS.RegisterNamedMob("akunda_the_exalted", {
     summary = [=[
         Akunda the Exalted is a Zandalari troll follower of the loa Akunda at the Temple of Akunda in Vol'dun. In truth, he is a traitor and usurper: he poisoned the Eternal Spring with his abhorrent alchemy, sickening all who drank from it, including Akunda himself. He then drained the loa's power for himself, causing Akunda to forget who he was, and used the power to wipe the memories of any who opposed him. With the help of Meijani, the adventurer manages to repair Akunda's mind and uses the loa's power to kill Akunda the Exalted, freeing Akunda and allowing him to restore the memories of his followers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274100,
@@ -147,7 +144,7 @@ NS.RegisterNamedMob("akunda_the_exalted", {
 -- === END: akunda_the_exalted ===
 
 -- === ENTRY: 130439 ===
--- generated: 3c1aeb62af8b
+-- generated: 40c9ec96afa6
 NS.RegisterNamedMob(130439, {
     name = "Ashmane",
     subtitle = "Hyena",
@@ -163,7 +160,6 @@ NS.RegisterNamedMob(130439, {
     summary = [=[
         Ashmane is a hyena vignette located at the end of an outcropping in the Bouldered Bluffs in Vol'dun, surrounded by several dead Ringhorn Striders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272189,
@@ -200,7 +196,7 @@ NS.RegisterNamedMob(130439, {
 -- === END: 130439 ===
 
 -- === ENTRY: 124697 ===
--- generated: d9983ce9fbed
+-- generated: 4f0a1d5a56cb
 NS.RegisterNamedMob(124697, {
     name = "Ashvane Deckhand",
     subtitle = "Human · Ashvane Trading Company",
@@ -218,7 +214,6 @@ NS.RegisterNamedMob(124697, {
     summary = [=[
         Ashvane Deckhands are workers of the Ashvane Trading Company located in Redrock Harbor and aboard The Siren's Call in Vol'dun. They can mostly be seen working on The Siren's Call or swabbing the decks, while others stumble drunkenly around the harbor or stand down by the beach, fishing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261866,
@@ -258,7 +253,7 @@ NS.RegisterNamedMob(124697, {
 -- === END: 124697 ===
 
 -- === ENTRY: 124716 ===
--- generated: df94aeea3ffb
+-- generated: 32a1600a932a
 NS.RegisterNamedMob(124716, {
     name = "Alpaca Alpha",
     subtitle = "Alpaca",
@@ -275,7 +270,6 @@ NS.RegisterNamedMob(124716, {
     summary = [=[
         Alpaca Alphas are alpacas located southeast of Zul'Ahjin as well as on the Cracked Coast below the Terrace of the Devoted in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271762,
@@ -294,7 +288,7 @@ NS.RegisterNamedMob(124716, {
 -- === END: 124716 ===
 
 -- === ENTRY: 136472 ===
--- generated: 0472b0fd6dba
+-- generated: d6fb76b6c4d5
 NS.RegisterNamedMob(136472, {
     name = "Animated Treasure",
     subtitle = "Troll spectre",
@@ -308,7 +302,6 @@ NS.RegisterNamedMob(136472, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Treasures are troll spectres located on the Golden Isle in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271285,
@@ -354,7 +347,7 @@ NS.RegisterNamedMob("alpaca_npc", {
 -- === END: alpaca_npc ===
 
 -- === ENTRY: 124718 ===
--- generated: 4626b6f84a36
+-- generated: 5cee1226e925
 NS.RegisterNamedMob(124718, {
     name = "Alpaca Calf",
     subtitle = "Alpaca",
@@ -371,7 +364,6 @@ NS.RegisterNamedMob(124718, {
     summary = [=[
         Alpaca Calves are alpacas located southeast of Zul'Ahjin as well as on the Cracked Coast below the Terrace of the Devoted in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271759,
@@ -385,7 +377,7 @@ NS.RegisterNamedMob(124718, {
 -- === END: 124718 ===
 
 -- === ENTRY: 134108 ===
--- generated: d6b2ffc80b0d
+-- generated: 7c8db5dc1464
 NS.RegisterNamedMob(134108, {
     name = "Ahjani Vulture",
     subtitle = "Vulture",
@@ -399,7 +391,6 @@ NS.RegisterNamedMob(134108, {
         { "Status", "Killable" },
     },
     summary = [=[Ahjani Vultures are vultures located throughout Zul'Ahjin in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55079,
@@ -413,7 +404,7 @@ NS.RegisterNamedMob(134108, {
 -- === END: 134108 ===
 
 -- === ENTRY: 128846 ===
--- generated: 76aa425a256c
+-- generated: 31810d910e2b
 NS.RegisterNamedMob(128846, {
     name = "Quartermaster Anji'zari",
     subtitle = "Skeletal troll",
@@ -429,7 +420,6 @@ NS.RegisterNamedMob(128846, {
     summary = [=[
         Quartermaster Anji'zari is a skeletal troll tending to a stash of crates in the western Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -474,7 +464,7 @@ NS.RegisterNamedMob(128846, {
 -- === END: 128846 ===
 
 -- === ENTRY: 134698 ===
--- generated: 2775ff00b22f
+-- generated: d9ab0c8a6caf
 NS.RegisterNamedMob(134698, {
     name = "Ambermane Fawn",
     subtitle = "Gazelle",
@@ -490,7 +480,6 @@ NS.RegisterNamedMob(134698, {
     summary = [=[
         Ambermane Fawns are juvenile gazelles found at the Eternal Spring in Vol'dun, usually in the company of Ambermane Gazelles. Some can be seen chasing Vale Flutterbies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256382,
@@ -504,7 +493,7 @@ NS.RegisterNamedMob(134698, {
 -- === END: 134698 ===
 
 -- === ENTRY: 135852 ===
--- generated: 91c543af3ad5
+-- generated: d3ca50daaae6
 NS.RegisterNamedMob(135852, {
     name = "Ak'tar",
     subtitle = "Pterrordax",
@@ -520,7 +509,6 @@ NS.RegisterNamedMob(135852, {
     summary = [=[
         Ak'tar is a pterrordax vignette located on top of a mountain in Redrock Mesa in Vol'dun. Several Slateclaw Whelps are usually found in her nest next to her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260409,
@@ -550,7 +538,7 @@ NS.RegisterNamedMob(135852, {
 -- === END: 135852 ===
 
 -- === ENTRY: 134699 ===
--- generated: 02d8ab48435e
+-- generated: 3e26d032a220
 NS.RegisterNamedMob(134699, {
     name = "Ambermane Buck",
     subtitle = "Gazelle",
@@ -564,7 +552,6 @@ NS.RegisterNamedMob(134699, {
         { "Status", "Killable" },
     },
     summary = [=[Ambermane Bucks are gazelles found at the Eternal Spring in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256378,
@@ -588,7 +575,7 @@ NS.RegisterNamedMob(134699, {
 -- === END: 134699 ===
 
 -- === ENTRY: 124638 ===
--- generated: 896e62c381ec
+-- generated: 0347978f529a
 NS.RegisterNamedMob(124638, {
     name = "Ashvane Prospector",
     subtitle = "Human · Ashvane Trading Company",
@@ -605,7 +592,6 @@ NS.RegisterNamedMob(124638, {
     summary = [=[
         Ashvane Prospectors are members of the Ashvane Trading Company found mining rocks around the Ashvane Encampment in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271442,
@@ -655,7 +641,7 @@ NS.RegisterNamedMob(124638, {
 -- === END: 124638 ===
 
 -- === ENTRY: 124667 ===
--- generated: e42df92c2b6b
+-- generated: 8dd699764a6a
 NS.RegisterNamedMob(124667, {
     name = "Ashvane Overseer",
     subtitle = "Human · Ashvane Trading Company",
@@ -672,7 +658,6 @@ NS.RegisterNamedMob(124667, {
     summary = [=[
         Ashvane Overseers are members of the Ashvane Trading Company that patrol around the Ashvane Encampment and Redrock Harbor in Vol'dun. They have significantly more health than most of the other Ashvane forces in the area, and their Detector ability allows them to see through stealth, invisibility, and Ashvane Garb disguises. If a disguised player enters the radius around an Overseer, they will immediately begin casting Inspection, which — if successful — dispels the disguise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248705,
@@ -756,7 +741,7 @@ NS.RegisterNamedMob(134746, {
 -- === END: 134746 ===
 
 -- === ENTRY: 124593 ===
--- generated: bc0e9cc46497
+-- generated: 96736f019ee6
 NS.RegisterNamedMob(124593, {
     name = "Expedition Leader Augustus",
     subtitle = "Human · Ashvane Trading Company",
@@ -773,7 +758,6 @@ NS.RegisterNamedMob(124593, {
     summary = [=[
         Expedition Leader Augustus is a member of the Ashvane Trading Company sleeping next to a tent in the western part of the Ashvane Encampment in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271806,
@@ -823,7 +807,7 @@ NS.RegisterNamedMob(124593, {
 -- === END: 124593 ===
 
 -- === ENTRY: 128833 ===
--- generated: 643454189937
+-- generated: 2cf08c213ac3
 NS.RegisterNamedMob(128833, {
     name = "Shiny Benyani",
     subtitle = "Skeletal troll",
@@ -839,7 +823,6 @@ NS.RegisterNamedMob(128833, {
     summary = [=[
         Shiny Benyani is a skeletal troll located underwater between the western and central docks in the Port of Zem'lan in Vol'dun, seemingly skinning a dead Stoneshell Sea Turtle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -911,7 +894,7 @@ NS.RegisterNamedMob(124183, {
 -- === END: 124183 ===
 
 -- === ENTRY: 135806 ===
--- generated: 69544b430fb5
+-- generated: a483fece6f97
 NS.RegisterNamedMob(135806, {
     name = "Azerite Elemental",
     subtitle = "Azerite elemental",
@@ -925,7 +908,6 @@ NS.RegisterNamedMob(135806, {
         { "Status", "Killable" },
     },
     summary = [=[Azerite Elementals are located inside the Redrock Mines in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272343,
@@ -939,7 +921,7 @@ NS.RegisterNamedMob(135806, {
 -- === END: 135806 ===
 
 -- === ENTRY: 128553 ===
--- generated: c67c25558d75
+-- generated: eb25283f9688
 NS.RegisterNamedMob(128553, {
     name = "Azer'tor",
     subtitle = "Azerite elemental",
@@ -953,7 +935,6 @@ NS.RegisterNamedMob(128553, {
         { "Status", "Killable" },
     },
     summary = [=[Azer'tor is an Azerite elemental vignette located inside the Redrock Mines in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272348,
@@ -980,7 +961,7 @@ NS.RegisterNamedMob(128553, {
 -- === END: 128553 ===
 
 -- === ENTRY: 124187 ===
--- generated: 5a661f79409c
+-- generated: 4c617b701e5e
 NS.RegisterNamedMob(124187, {
     name = "Bilewing Queen",
     subtitle = "Wasp",
@@ -996,7 +977,6 @@ NS.RegisterNamedMob(124187, {
     summary = [=[
         The Bilewing Queen is a large wasp that flies around the Four Stingers in Vol'dun, accompanied by two Bilewing Cripplers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -1028,7 +1008,7 @@ NS.RegisterNamedMob(124187, {
 -- === END: 124187 ===
 
 -- === ENTRY: 124177 ===
--- generated: 0361ced12efd
+-- generated: 4aa23c7118f9
 NS.RegisterNamedMob(124177, {
     name = "Bilewing Creeper",
     subtitle = "Wasp",
@@ -1045,7 +1025,6 @@ NS.RegisterNamedMob(124177, {
     summary = [=[
         Bilewing Creepers are small wasps that fly around the Four Stingers in Vol'dun in groups. They can also spawn from destroying Loose Bilewing Hives and Bilewing Eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -1070,7 +1049,7 @@ NS.RegisterNamedMob(124177, {
 -- === END: 124177 ===
 
 -- === ENTRY: 136144 ===
--- generated: eb6b18c21b56
+-- generated: 243d12ba6569
 NS.RegisterNamedMob(136144, {
     name = "Atrivax Lashlet",
     subtitle = "Lasher",
@@ -1084,7 +1063,6 @@ NS.RegisterNamedMob(136144, {
         { "Status", "Killable" },
     },
     summary = [=[Atrivax Lashlets are tiny lashers located on the Cracked Coast in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273775,
@@ -1102,7 +1080,7 @@ NS.RegisterNamedMob(136144, {
 -- === END: 136144 ===
 
 -- === ENTRY: 124172 ===
--- generated: b1fc07aa120f
+-- generated: c1e97ba30bb1
 NS.RegisterNamedMob(124172, {
     name = "Bilewing Infester",
     subtitle = "Wasp",
@@ -1118,7 +1096,6 @@ NS.RegisterNamedMob(124172, {
     summary = [=[
         Bilewing Infesters are wasps located around the Four Stingers in Vol'dun. Some are seen tending to Loose Bilewing Hives or clutches of Bilewing Eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -1145,7 +1122,7 @@ NS.RegisterNamedMob(124172, {
 -- === END: 124172 ===
 
 -- === ENTRY: 128497 ===
--- generated: 8bba925d7475
+-- generated: 146cd6a8c94d
 NS.RegisterNamedMob(128497, {
     name = "Bajiani the Slick",
     subtitle = "Skeletal troll",
@@ -1162,7 +1139,6 @@ NS.RegisterNamedMob(128497, {
     summary = [=[
         Bajiani the Slick is a skeletal troll vignette located at the southern end of the western dock in the Port of Zem'lan in Vol'dun, among several kegs and troll skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272239,
@@ -1206,7 +1182,7 @@ NS.RegisterNamedMob(128497, {
 -- === END: 128497 ===
 
 -- === ENTRY: 137648 ===
--- generated: 999d891784da
+-- generated: 52f65ee277ff
 NS.RegisterNamedMob(137648, {
     name = "Azerite Shard",
     subtitle = "Named Creature",
@@ -1220,7 +1196,6 @@ NS.RegisterNamedMob(137648, {
     summary = [=[
         Azerite Shards are created by the Enraged Azermental on the Cracked Coast in Vol'dun during combat. They constantly emit Physical damage to nearby enemies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270685,
@@ -1236,7 +1211,7 @@ NS.RegisterNamedMob(137648, {
 -- === END: 137648 ===
 
 -- === ENTRY: 128540 ===
--- generated: 56414f8ec9ac
+-- generated: 8808bd0ce6dd
 NS.RegisterNamedMob(128540, {
     name = "Ashvane Taskmaster",
     subtitle = "Human · Ashvane Trading Company",
@@ -1253,7 +1228,6 @@ NS.RegisterNamedMob(128540, {
     summary = [=[
         Ashvane Taskmasters are members of the Ashvane Trading Company that mostly roam inside the Redrock Mines in Vol'dun, overseeing the Vulpera Captives that have been put to work mining Azerite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269996,
@@ -1303,7 +1277,7 @@ NS.RegisterNamedMob(128540, {
 -- === END: 128540 ===
 
 -- === ENTRY: 128825 ===
--- generated: 0b029e987adc
+-- generated: ca70ec06652b
 NS.RegisterNamedMob(128825, {
     name = "Rigger Balajai",
     subtitle = "Skeletal troll",
@@ -1319,7 +1293,6 @@ NS.RegisterNamedMob(128825, {
     summary = [=[
         Rigger Balajai is a skeletal troll who carries crates between an underwater stash located inbetween the western and central docks in the Port of Zem'lan in Vol'dun and another pile of crates deeper in the sea.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -1369,7 +1342,7 @@ NS.RegisterNamedMob(128825, {
 -- === END: 128825 ===
 
 -- === ENTRY: 136109 ===
--- generated: fa0ccce1cbac
+-- generated: 1a92c27b5cd5
 NS.RegisterNamedMob(136109, {
     name = "Atrivax Lasher",
     subtitle = "Lasher",
@@ -1383,7 +1356,6 @@ NS.RegisterNamedMob(136109, {
         { "Status", "Killable" },
     },
     summary = [=[Atrivax Lashers are lashers located on the Cracked Coast in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270599,
@@ -1401,7 +1373,7 @@ NS.RegisterNamedMob(136109, {
 -- === END: 136109 ===
 
 -- === ENTRY: 136693 ===
--- generated: 836ddc13ae26
+-- generated: 0180cca82335
 NS.RegisterNamedMob(136693, {
     name = "Sacker Bhatgo",
     subtitle = "Skeletal troll",
@@ -1417,7 +1389,6 @@ NS.RegisterNamedMob(136693, {
     summary = [=[
         Sacker Bhatgo is a skeletal troll conversing with Toe-Taker Jakko in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -1462,7 +1433,7 @@ NS.RegisterNamedMob(136693, {
 -- === END: 136693 ===
 
 -- === ENTRY: 137171 ===
--- generated: e53435f7c5b7
+-- generated: 73b2513af7fb
 NS.RegisterNamedMob(137171, {
     name = "Ashvane Smuggler",
     subtitle = "Human · Ashvane Trading Company",
@@ -1479,7 +1450,6 @@ NS.RegisterNamedMob(137171, {
     summary = [=[
         Ashvane Smugglers are members of the Ashvane Trading Company that can be freed from Jungleweb Victims on the Terrace of the Fang in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270697,
@@ -1522,7 +1492,7 @@ NS.RegisterNamedMob(137171, {
 -- === END: 137171 ===
 
 -- === ENTRY: 124536 ===
--- generated: d16e8ef61ae3
+-- generated: f3280250d33c
 NS.RegisterNamedMob(124536, {
     name = "Bilewing Crippler",
     subtitle = "Wasp",
@@ -1538,7 +1508,6 @@ NS.RegisterNamedMob(124536, {
     summary = [=[
         Bilewing Cripplers are wasps that fly around the Four Stingers in Vol'dun. Two of them accompany the Bilewing Queen around the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270831,
@@ -1556,7 +1525,7 @@ NS.RegisterNamedMob(124536, {
 -- === END: 124536 ===
 
 -- === ENTRY: 128346 ===
--- generated: 2852e0a0074b
+-- generated: c0a3276ad5fa
 NS.RegisterNamedMob(128346, {
     name = "Quartermaster Boonzali",
     subtitle = "Skeletal troll",
@@ -1572,7 +1541,6 @@ NS.RegisterNamedMob(128346, {
     summary = [=[
         Quartermaster Boonzali is a skeletal troll located near the central dock in the Port of Zem'lan in Vol'dun alongside a Subdued Exile. He holds the Idol of Binding, one of the three idols that were used by Pirate-King Zem'lan to curse his crew into skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135664,
@@ -1621,7 +1589,7 @@ NS.RegisterNamedMob(128346, {
 -- === END: 128346 ===
 
 -- === ENTRY: 136996 ===
--- generated: 4720a5eb4621
+-- generated: d4214bbe8cf8
 NS.RegisterNamedMob(136996, {
     name = "Brineclaw Pincer",
     subtitle = "Makrura · Brineclaw",
@@ -1636,7 +1604,6 @@ NS.RegisterNamedMob(136996, {
         { "Status", "Killable" },
     },
     summary = [=[Brineclaw Pincers are large Brineclaw makrura that roam Redsilt Wash in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271482,
@@ -1661,7 +1628,7 @@ NS.RegisterNamedMob(136996, {
 -- === END: 136996 ===
 
 -- === ENTRY: bonebeak_buzzard ===
--- generated: 409d0af5d631
+-- generated: 81a46bdc9231
 NS.RegisterNamedMob("bonebeak_buzzard", {
     name = "Bonebeak Buzzard",
     subtitle = "Buzzard",
@@ -1677,7 +1644,6 @@ NS.RegisterNamedMob("bonebeak_buzzard", {
     summary = [=[
         Bonebeak Buzzards are buzzards located along the Cracked Coast and in parts of the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259873,
@@ -1699,7 +1665,7 @@ NS.RegisterNamedMob("bonebeak_buzzard", {
 -- === END: bonebeak_buzzard ===
 
 -- === ENTRY: 137209 ===
--- generated: 0679361e10e2
+-- generated: ea8aaa456f85
 NS.RegisterNamedMob(137209, {
     name = "Bonebleach Buzzard",
     subtitle = "Buzzard",
@@ -1713,7 +1679,6 @@ NS.RegisterNamedMob(137209, {
         { "Status", "Killable" },
     },
     summary = [=[Bonebleach Buzzards are buzzards located west of Atul'Aman in Vol'dun during Wings and Stingers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259873,
@@ -1731,7 +1696,7 @@ NS.RegisterNamedMob(137209, {
 -- === END: 137209 ===
 
 -- === ENTRY: 130409 ===
--- generated: b7115a22f723
+-- generated: 0dbbeec6a365
 NS.RegisterNamedMob(130409, {
     name = "Bonebeak Fledgling",
     subtitle = "Vulture",
@@ -1747,7 +1712,6 @@ NS.RegisterNamedMob(130409, {
     summary = [=[
         Bonebeak Fledglings are small vultures located in Dead Man's Pass in Vol'dun. One group is eating a dead Faithless Trapper in the center of the pass, while another group is sitting atop the entrance to Kamid the Trapper's cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259873,
@@ -1761,7 +1725,7 @@ NS.RegisterNamedMob(130409, {
 -- === END: 130409 ===
 
 -- === ENTRY: 124681 ===
--- generated: 618bba03c98f
+-- generated: 216efefa58c9
 NS.RegisterNamedMob(124681, {
     name = "Bonepicker Stalker",
     subtitle = "Hyena",
@@ -1777,7 +1741,6 @@ NS.RegisterNamedMob(124681, {
     summary = [=[
         Bonepicker Stalkers are hyenas located in Bonetrail Gulch and the cliffs near the Cracked Coast in Vol'dun, guarding groups of sleepy Bonepicker Pups.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -1798,7 +1761,7 @@ NS.RegisterNamedMob(124681, {
 -- === END: 124681 ===
 
 -- === ENTRY: 136663 ===
--- generated: c90531480534
+-- generated: 71de91b325b3
 NS.RegisterNamedMob(136663, {
     name = "Bone Beetle",
     subtitle = "Carrion beetle",
@@ -1814,7 +1777,6 @@ NS.RegisterNamedMob(136663, {
     summary = [=[
         Bone Beetles are carrion beetles located on Bonepicker Summit, in Bonetrail Gulch, and in the Windswept Pass in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270380,
@@ -1828,7 +1790,7 @@ NS.RegisterNamedMob(136663, {
 -- === END: 136663 ===
 
 -- === ENTRY: 124019 ===
--- generated: 07f218b90f70
+-- generated: b7eb95dcdaf7
 NS.RegisterNamedMob(124019, {
     name = "Brine Beetle",
     subtitle = "Beetle",
@@ -1842,7 +1804,6 @@ NS.RegisterNamedMob(124019, {
         { "Status", "Killable" },
     },
     summary = [=[Brine Beetles are beetles located in the Brine Basin in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271077,
@@ -1863,7 +1824,7 @@ NS.RegisterNamedMob(124019, {
 -- === END: 124019 ===
 
 -- === ENTRY: 126909 ===
--- generated: 5b7e0b0bed04
+-- generated: 57b49b973866
 NS.RegisterNamedMob(126909, {
     name = "Bonebeak Vulture",
     subtitle = "Vulture",
@@ -1880,7 +1841,6 @@ NS.RegisterNamedMob(126909, {
     summary = [=[
         Bonebeak Vultures are vultures located in the Brine Basin, the Prisoners' Pass, and areas around the Verdant Plateau and Withering Gulch in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -1913,7 +1873,7 @@ NS.RegisterNamedMob(126909, {
 -- === END: 126909 ===
 
 -- === ENTRY: 134643 ===
--- generated: 17e9b13bf6c8
+-- generated: 7f88b4b71938
 NS.RegisterNamedMob(134643, {
     name = "Brgl-Lrgl the Basher",
     subtitle = "Murloc · Tideflat",
@@ -1930,7 +1890,6 @@ NS.RegisterNamedMob(134643, {
     summary = [=[
         Brgl-Lrgl the Basher is a huge murloc who appears inside a cave in the center of the Forgotten Marsh in Vol'dun while the world quest Brgl-Lrgl the Basher (quest) is available. According to Princess Talanji, he is the leader of the troublesome Tideflat murloc tribe and killing him will cause the tribe to fall apart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265557,
@@ -1970,7 +1929,7 @@ NS.RegisterNamedMob(134643, {
 -- === END: 134643 ===
 
 -- === ENTRY: 138258 ===
--- generated: 6029b38bb6a4
+-- generated: 62424bd6d2e0
 NS.RegisterNamedMob(138258, {
     name = "Bonepicker Scavenger",
     subtitle = "Vulture",
@@ -1984,7 +1943,6 @@ NS.RegisterNamedMob(138258, {
         { "Status", "Killable" },
     },
     summary = [=[Bonepicker Scavengers are vultures located on Bonepicker Summit in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259873,
@@ -2002,7 +1960,7 @@ NS.RegisterNamedMob(138258, {
 -- === END: 138258 ===
 
 -- === ENTRY: 129476 ===
--- generated: 456963e7b8f4
+-- generated: 4828ab7ff378
 NS.RegisterNamedMob(129476, {
     name = "Bloated Krolusk",
     subtitle = "Krolusk",
@@ -2018,7 +1976,6 @@ NS.RegisterNamedMob(129476, {
     summary = [=[
         The Bloated Krolusk is a krolusk vignette located at the southeastern end of the Bone Pit in Vol'dun. It is surrounded by several dead ranishu, and after it is killed, several ranishu can be seen emerging from its corpse and running off in various directions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261711,
@@ -2052,7 +2009,7 @@ NS.RegisterNamedMob(129476, {
 -- === END: 129476 ===
 
 -- === ENTRY: 136393 ===
--- generated: f731581c509f
+-- generated: 9f320c00951c
 NS.RegisterNamedMob(136393, {
     name = "Bloodwing Bonepicker",
     subtitle = "Vulture",
@@ -2068,7 +2025,6 @@ NS.RegisterNamedMob(136393, {
     summary = [=[
         The Bloodwing Bonepicker is a vulture vignette that spawns at the top of Bonepicker Summit in Vol'dun after the player attempts to interact with the Enormous Egg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -2105,7 +2061,7 @@ NS.RegisterNamedMob(136393, {
 -- === END: 136393 ===
 
 -- === ENTRY: 124287 ===
--- generated: d31720209e79
+-- generated: 9d312c9a870c
 NS.RegisterNamedMob(124287, {
     name = "Bonepicker Hyena",
     subtitle = "Hyena",
@@ -2122,7 +2078,6 @@ NS.RegisterNamedMob(124287, {
     summary = [=[
         Bonepicker Hyenas are hyenas found in various locations in Vol'dun, mainly Bonetrail Gulch, the dried-out riverbed south of Redsilt Wash, the cliffs near the Cracked Coast, and the slopes on the south side of the Crackling Ridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -2138,7 +2093,7 @@ NS.RegisterNamedMob(124287, {
 -- === END: 124287 ===
 
 -- === ENTRY: 124683 ===
--- generated: 048acc3d201e
+-- generated: 70022e7a8701
 NS.RegisterNamedMob(124683, {
     name = "Bonepicker Pup",
     subtitle = "Hyena",
@@ -2154,7 +2109,6 @@ NS.RegisterNamedMob(124683, {
     summary = [=[
         Bonepicker Pups are juvenile hyenas found in various locations in Vol'dun, mainly Bonetrail Gulch, the dried-out riverbed south of Redsilt Wash, and the cliffs near the Cracked Coast. They are mostly found sleeping under the protection of Bonepicker Stalkers, but two Pups near Redsilt Wash are instead seen racing around the riverbed with an adult Bonepicker Hyena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -2173,7 +2127,7 @@ NS.RegisterNamedMob(124683, {
 -- === END: 124683 ===
 
 -- === ENTRY: 136994 ===
--- generated: 17026a6e1403
+-- generated: 39504104649d
 NS.RegisterNamedMob(136994, {
     name = "Brineclaw Snapper",
     subtitle = "Makrura · Brineclaw",
@@ -2188,7 +2142,6 @@ NS.RegisterNamedMob(136994, {
         { "Status", "Killable" },
     },
     summary = [=[Brineclaw Snappers are Brineclaw makrura that roam Redsilt Wash in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271484,
@@ -2208,7 +2161,7 @@ NS.RegisterNamedMob(136994, {
 -- === END: 136994 ===
 
 -- === ENTRY: 136995 ===
--- generated: ae852e0aadba
+-- generated: efe7e8d4a164
 NS.RegisterNamedMob(136995, {
     name = "Brineclaw Oracle",
     subtitle = "Makrura · Brineclaw",
@@ -2223,7 +2176,6 @@ NS.RegisterNamedMob(136995, {
         { "Status", "Killable" },
     },
     summary = [=[Brineclaw Oracles are Brineclaw makrura that roam Redsilt Wash in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271485,
@@ -2255,7 +2207,7 @@ NS.RegisterNamedMob(136995, {
 -- === END: 136995 ===
 
 -- === ENTRY: 133853 ===
--- generated: 477f7c3e80c8
+-- generated: 41c57d3e1340
 NS.RegisterNamedMob(133853, {
     name = "Bloodcrest",
     subtitle = "Saurolisk",
@@ -2271,7 +2223,6 @@ NS.RegisterNamedMob(133853, {
     summary = [=[
         Bloodcrest is a large saurolisk located on the southern ridge overlooking Whistlebloom Oasis in Vol'dun. Man'zul asks for one of the beast's ribs so he can make it look like a gold tusk and plant it above the entrance to the Goldtusk Inn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83622,
@@ -2299,7 +2250,7 @@ NS.RegisterNamedMob(133853, {
 -- === END: 133853 ===
 
 -- === ENTRY: bonebeak_scavenger ===
--- generated: 87b653828ab4
+-- generated: cf7bc0a0dd6a
 NS.RegisterNamedMob("bonebeak_scavenger", {
     name = "Bonebeak Scavenger",
     subtitle = "Carrion bird",
@@ -2313,7 +2264,6 @@ NS.RegisterNamedMob("bonebeak_scavenger", {
         { "Status", "Killable" },
     },
     summary = [=[Bonebeak Scavengers are carrion birds found all throughout Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259873,
@@ -2327,7 +2277,7 @@ NS.RegisterNamedMob("bonebeak_scavenger", {
 -- === END: bonebeak_scavenger ===
 
 -- === ENTRY: 128868 ===
--- generated: 5af720dc3ffd
+-- generated: d0d48434528a
 NS.RegisterNamedMob(128868, {
     name = "Bun'zia the Hacker",
     subtitle = "Skeletal troll",
@@ -2343,7 +2293,6 @@ NS.RegisterNamedMob(128868, {
     summary = [=[
         Bun'zia the Hacker is a skeletal troll located in the northwestern Port of Zem'lan in Vol'dun alongside a Soulspitter Cobra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254721,
@@ -2388,7 +2337,7 @@ NS.RegisterNamedMob(128868, {
 -- === END: 128868 ===
 
 -- === ENTRY: 123814 ===
--- generated: fc237b93f548
+-- generated: e620d100eb73
 NS.RegisterNamedMob(123814, {
     name = "Clampclaw Clacker",
     subtitle = "Crab",
@@ -2402,7 +2351,6 @@ NS.RegisterNamedMob(123814, {
         { "Status", "Killable" },
     },
     summary = [=[Clampclaw Clackers are crabs that roam Darkwood Shoal in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256069,
@@ -2425,7 +2373,7 @@ NS.RegisterNamedMob(123814, {
 -- === END: 123814 ===
 
 -- === ENTRY: 137681 ===
--- generated: 65a82e310ea7
+-- generated: 18212feb2307
 NS.RegisterNamedMob(137681, {
     name = "King Clickyclack",
     subtitle = "Hermit crab",
@@ -2439,7 +2387,6 @@ NS.RegisterNamedMob(137681, {
         { "Status", "Killable" },
     },
     summary = [=[King Clickyclack is a huge hermit crab vignette located in a cave in Bonetrail Gulch in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271799,
@@ -2493,7 +2440,7 @@ NS.RegisterNamedMob(128574, {
 -- === END: 128574 ===
 
 -- === ENTRY: 124722 ===
--- generated: b75086b7de31
+-- generated: 77e6fa888fd3
 NS.RegisterNamedMob(124722, {
     name = "Commodore Calhoun",
     subtitle = "Human · Ashvane Trading Company",
@@ -2510,7 +2457,6 @@ NS.RegisterNamedMob(124722, {
     summary = [=[
         Commodore Calhoun is a human vignette and member of the Ashvane Trading Company standing at the end of a wooden platform high up among the cliffs of southern Redrock Harbor in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271457,
@@ -2560,7 +2506,7 @@ NS.RegisterNamedMob(124722, {
 -- === END: 124722 ===
 
 -- === ENTRY: 130514 ===
--- generated: 9cd6b00cc69e
+-- generated: a0a18c26f1ba
 NS.RegisterNamedMob(130514, {
     name = "Champion Aspirant",
     subtitle = "Sethrak · Faithless",
@@ -2577,7 +2523,6 @@ NS.RegisterNamedMob(130514, {
     summary = [=[
         Champion Aspirants are sethrak sparring against Training Dummies in the western part of the Thundering Terrace in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -2598,7 +2543,7 @@ NS.RegisterNamedMob(130514, {
 -- === END: 130514 ===
 
 -- === ENTRY: 128996 ===
--- generated: f77fbdfbb35e
+-- generated: 76dc04bc1a44
 NS.RegisterNamedMob(128996, {
     name = "Brineshell Crab",
     subtitle = "Crab",
@@ -2614,7 +2559,6 @@ NS.RegisterNamedMob(128996, {
     summary = [=[
         Brineshell Crabs are crabs located in the Forgotten Marsh and on the unnamed island southeast of the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256069,
@@ -2633,7 +2577,7 @@ NS.RegisterNamedMob(128996, {
 -- === END: 128996 ===
 
 -- === ENTRY: 129868 ===
--- generated: f60b9ba3c866
+-- generated: c3bb2c58eddf
 NS.RegisterNamedMob(129868, {
     name = "Canyon Vulture",
     subtitle = "Vulture",
@@ -2650,7 +2594,6 @@ NS.RegisterNamedMob(129868, {
     summary = [=[
         Canyon Vultures are vultures located around the Crackling Ridge in Vol'dun, usually perched on top of boulders or dead trees.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259873,
@@ -2664,7 +2607,7 @@ NS.RegisterNamedMob(129868, {
 -- === END: 129868 ===
 
 -- === ENTRY: 135807 ===
--- generated: 5db24be2d6ed
+-- generated: 049c8f7ef3f2
 NS.RegisterNamedMob(135807, {
     name = "Bubbling Azerite (Vol'dun)",
     subtitle = "Azerite elemental",
@@ -2678,7 +2621,6 @@ NS.RegisterNamedMob(135807, {
         { "Status", "Killable" },
     },
     summary = [=[Bubbling Azerite are Azerite elemental oozelings located inside the Redrock Mines in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272342,
@@ -2692,7 +2634,7 @@ NS.RegisterNamedMob(135807, {
 -- === END: 135807 ===
 
 -- === ENTRY: 127152 ===
--- generated: bce1a4d02bcd
+-- generated: 051f89ee36c0
 NS.RegisterNamedMob(127152, {
     name = "Carnivorous Seedling",
     subtitle = "Lasher",
@@ -2706,7 +2648,6 @@ NS.RegisterNamedMob(127152, {
         { "Status", "Killable" },
     },
     summary = [=[Carnivorous Seedlings are lashers that roam the Withering Gulch in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270594,
@@ -2746,7 +2687,7 @@ NS.RegisterNamedMob(134826, {
 -- === END: 134826 ===
 
 -- === ENTRY: 134562 ===
--- generated: 3600547fd0ec
+-- generated: 310d4e3a77ef
 NS.RegisterNamedMob(134562, {
     name = "Captured Krolusk",
     subtitle = "Krolusk · Faithless",
@@ -2764,7 +2705,6 @@ NS.RegisterNamedMob(134562, {
     summary = [=[
         Captured Krolusks are krolusks that are periodically delivered by Faithless Raiders to the Crater of Conquerors in Vol'dun. Raiders will periodically appear, dragging a Captured Krolusk in chains, and leave it in one of the stalls just inside the crater's western entrance. The Krolusk will subsequently fall asleep and despawn shortly after. If a Raider transporting a Captured Krolusk is attacked, the Krolusk will join the Raider in attacking the player and will remain hostile even if its captor dies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255595,
@@ -2785,7 +2725,7 @@ NS.RegisterNamedMob(134562, {
 -- === END: 134562 ===
 
 -- === ENTRY: 128454 ===
--- generated: 267a02f6e0a4
+-- generated: 024e8df1ba84
 NS.RegisterNamedMob(128454, {
     name = "Da Cabin Boy",
     subtitle = "Dire troll",
@@ -2801,7 +2741,6 @@ NS.RegisterNamedMob(128454, {
     summary = [=[
         Da Cabin Boy is an undead dire troll located in the northwestern Port of Zem'lan in Vol'dun. He holds the Idol of Immortality, one of the three idols that were used by Pirate-King Zem'lan to curse his crew into skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272461,
@@ -2833,7 +2772,7 @@ NS.RegisterNamedMob(128454, {
 -- === END: 128454 ===
 
 -- === ENTRY: 128253 ===
--- generated: 35e7f5b15a3f
+-- generated: 8fefb57ad160
 NS.RegisterNamedMob(128253, {
     name = "Captured Tiger",
     subtitle = "Tiger",
@@ -2847,7 +2786,6 @@ NS.RegisterNamedMob(128253, {
         { "Status", "Killable" },
     },
     summary = [=[A Captured Tiger is sleeping inside a large alcove in the Port of Zem'lan in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161222,
@@ -2866,7 +2804,7 @@ NS.RegisterNamedMob(128253, {
 -- === END: 128253 ===
 
 -- === ENTRY: 128252 ===
--- generated: 474d9ee9b917
+-- generated: c2f780cf3557
 NS.RegisterNamedMob(128252, {
     name = "Captured Beetle",
     subtitle = "Beetle",
@@ -2880,7 +2818,6 @@ NS.RegisterNamedMob(128252, {
         { "Status", "Killable" },
     },
     summary = [=[A Captured Beetle is located inside a large alcove in the Port of Zem'lan in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -2894,7 +2831,7 @@ NS.RegisterNamedMob(128252, {
 -- === END: 128252 ===
 
 -- === ENTRY: 126817 ===
--- generated: d6ae116b96ed
+-- generated: 9b721c4bd679
 NS.RegisterNamedMob(126817, {
     name = "Carnivorous Thistlevine",
     subtitle = "Lasher",
@@ -2908,7 +2845,6 @@ NS.RegisterNamedMob(126817, {
         { "Status", "Killable" },
     },
     summary = [=[Carnivorous Thistlevines are lashers that roam the Withering Gulch in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270404,
@@ -2926,7 +2862,7 @@ NS.RegisterNamedMob(126817, {
 -- === END: 126817 ===
 
 -- === ENTRY: 133896 ===
--- generated: 00211640c1d1
+-- generated: 6138b62847a4
 NS.RegisterNamedMob(133896, {
     name = "Defiant Riverbeast",
     subtitle = "Riverbeast",
@@ -2942,7 +2878,6 @@ NS.RegisterNamedMob(133896, {
     summary = [=[
         The Defiant Riverbeast is a huge riverbeast standing in the central pool in Whistlebloom Oasis in Vol'dun. It constantly protects the two Thirsty Calves in the pool behind it; whenever a pair of Whistlebloom Impalers periodically approach the pool, the riverbeast will drive them away by stomping the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260425,
@@ -2956,7 +2891,7 @@ NS.RegisterNamedMob(133896, {
 -- === END: 133896 ===
 
 -- === ENTRY: 128469 ===
--- generated: 5cde783b6082
+-- generated: 5337be7d7891
 NS.RegisterNamedMob(128469, {
     name = "First Mate Drakul",
     subtitle = "Skeletal troll",
@@ -2972,7 +2907,6 @@ NS.RegisterNamedMob(128469, {
     summary = [=[
         First Mate Drakul is a skeletal troll guarding Captain Gulnaku's Treasure Map in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -3023,7 +2957,7 @@ NS.RegisterNamedMob(137417, {
 -- === END: 137417 ===
 
 -- === ENTRY: 138601 ===
--- generated: 634053016e3d
+-- generated: 79e31c95ae02
 NS.RegisterNamedMob(138601, {
     name = "Crypt Fungarian",
     subtitle = "Fungarian",
@@ -3037,7 +2971,6 @@ NS.RegisterNamedMob(138601, {
         { "Status", "Killable" },
     },
     summary = [=[Crypt Fungarians are fungarians located at the Blood Font below Atul'Aman in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269909,
@@ -3056,7 +2989,7 @@ NS.RegisterNamedMob(138601, {
 -- === END: 138601 ===
 
 -- === ENTRY: 123571 ===
--- generated: 9ae03b754b9e
+-- generated: f1d4de91a719
 NS.RegisterNamedMob(123571, {
     name = "Deathsnap Carver",
     subtitle = "Scorpid",
@@ -3070,7 +3003,6 @@ NS.RegisterNamedMob(123571, {
         { "Status", "Killable" },
     },
     summary = [=[Deathsnap Carvers are scorpids located in Dead Man's Pass in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261886,
@@ -3093,7 +3025,7 @@ NS.RegisterNamedMob(123571, {
 -- === END: 123571 ===
 
 -- === ENTRY: 127169 ===
--- generated: 42b296887db8
+-- generated: 46dac1945548
 NS.RegisterNamedMob(127169, {
     name = "Colossal Water Cobra",
     subtitle = "Snake",
@@ -3109,7 +3041,6 @@ NS.RegisterNamedMob(127169, {
     summary = [=[
         The Colossal Water Cobra is a huge snake that spawns atop the Verdant Plateau in Vol'dun after the player moves the Loose Boulder during The Source of the Problem.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271764,
@@ -3134,7 +3065,7 @@ NS.RegisterNamedMob(127169, {
 -- === END: 127169 ===
 
 -- === ENTRY: 125098 ===
--- generated: 7262295f651e
+-- generated: d5d07bf7f364
 NS.RegisterNamedMob(125098, {
     name = "Cove Seagull (Vol'dun)",
     subtitle = "Seagull",
@@ -3150,7 +3081,6 @@ NS.RegisterNamedMob(125098, {
     summary = [=[
         Cove Seagulls are large seagulls that fly around the Forgotten Marsh, Redrock Harbor, Shatterstone Harbor, and Shrouded Shore in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196189,
@@ -3164,7 +3094,7 @@ NS.RegisterNamedMob(125098, {
 -- === END: 125098 ===
 
 -- === ENTRY: 138594 ===
--- generated: 5fa0efb68f61
+-- generated: cf4f0e07030d
 NS.RegisterNamedMob(138594, {
     name = "Crypt Fungling",
     subtitle = "Fungarian",
@@ -3180,7 +3110,6 @@ NS.RegisterNamedMob(138594, {
     summary = [=[
         Crypt Funglings are fungarians located in the Blood Font and Fetid Crypt below Atul'Aman in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269897,
@@ -3194,7 +3123,7 @@ NS.RegisterNamedMob(138594, {
 -- === END: 138594 ===
 
 -- === ENTRY: 122749 ===
--- generated: 12eb23d0d814
+-- generated: 7f6cf6c90e2a
 NS.RegisterNamedMob(122749, {
     name = "Deathsnap Caretaker",
     subtitle = "Scorpid",
@@ -3210,7 +3139,6 @@ NS.RegisterNamedMob(122749, {
     summary = [=[
         Deathsnap Caretakers are scorpids located in Dead Man's Pass in Vol'dun. Most of them are seen carrying two Deathsnap Hatchlings on their backs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261886,
@@ -3228,7 +3156,7 @@ NS.RegisterNamedMob(122749, {
 -- === END: 122749 ===
 
 -- === ENTRY: 141931 ===
--- generated: 6645b7633fbe
+-- generated: a87cccd9425f
 NS.RegisterNamedMob(141931, {
     name = "Warlord Dagu",
     subtitle = "Troll spectre",
@@ -3244,7 +3172,6 @@ NS.RegisterNamedMob(141931, {
     summary = [=[
         Warlord Dagu is a troll spectre siphoning power from Azerite in a cave on the northwestern coast of Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277399,
@@ -3279,7 +3206,7 @@ NS.RegisterNamedMob(141931, {
 -- === END: 141931 ===
 
 -- === ENTRY: 137046 ===
--- generated: 5fee8527cff5
+-- generated: 118e0a6dfc09
 NS.RegisterNamedMob(137046, {
     name = "Crimson Gnarlvine",
     subtitle = "Lasher",
@@ -3293,7 +3220,6 @@ NS.RegisterNamedMob(137046, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Gnarlvines are lashers located in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272518,
@@ -3323,7 +3249,7 @@ NS.RegisterNamedMob(137046, {
 -- === END: 137046 ===
 
 -- === ENTRY: 129259 ===
--- generated: 86db72afdb25
+-- generated: 580f60c52e59
 NS.RegisterNamedMob(129259, {
     name = "Deathsnap Elder",
     subtitle = "Scorpid",
@@ -3337,7 +3263,6 @@ NS.RegisterNamedMob(129259, {
         { "Status", "Killable" },
     },
     summary = [=[Deathsnap Elders are scorpids located in Dead Man's Pass in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261886,
@@ -3360,7 +3285,7 @@ NS.RegisterNamedMob(129259, {
 -- === END: 129259 ===
 
 -- === ENTRY: 122750 ===
--- generated: 06eaf6a8a6ab
+-- generated: 4cc5dece7c3c
 NS.RegisterNamedMob(122750, {
     name = "Deathsnap Hatchling",
     subtitle = "Scorpid",
@@ -3377,7 +3302,6 @@ NS.RegisterNamedMob(122750, {
     summary = [=[
         Deathsnap Hatchlings are scorpid hatchlings found in groups in Dead Man's Pass in Vol'dun. Deathsnap Caretakers usually carry two Deathsnap Hatchlings on their backs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270434,
@@ -3395,7 +3319,7 @@ NS.RegisterNamedMob(122750, {
 -- === END: 122750 ===
 
 -- === ENTRY: 136673 ===
--- generated: 49bc8cd3a6d6
+-- generated: 31e2eed3d37d
 NS.RegisterNamedMob(136673, {
     name = "Tamer Dukazi",
     subtitle = "Skeletal troll",
@@ -3411,7 +3335,6 @@ NS.RegisterNamedMob(136673, {
     summary = [=[
         Tamer Dukazi is a skeletal troll sparring against a Tiki Target in the western Port of Zem'lan in Vol'dun with a Soulspitter Cobra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -3483,7 +3406,7 @@ NS.RegisterNamedMob(144611, {
 -- === END: 144611 ===
 
 -- === ENTRY: 128866 ===
--- generated: 38a4fb6c4fa2
+-- generated: b61cdc001ff4
 NS.RegisterNamedMob(128866, {
     name = "Cutthroat Dubsun",
     subtitle = "Skeletal troll",
@@ -3497,7 +3420,6 @@ NS.RegisterNamedMob(128866, {
         { "Status", "Killable" },
     },
     summary = [=[Cutthroat Dubsun is a skeletal troll located in the northern Port of Zem'lan in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -3542,7 +3464,7 @@ NS.RegisterNamedMob(128866, {
 -- === END: 128866 ===
 
 -- === ENTRY: 138198 ===
--- generated: 55691067b1e2
+-- generated: 3b92c0c891c2
 NS.RegisterNamedMob(138198, {
     name = "Distorted Memory",
     subtitle = "Ghost elemental",
@@ -3559,7 +3481,6 @@ NS.RegisterNamedMob(138198, {
     summary = [=[
         Distorted Memories are physical manifestations of the most haunting memories of Akunda's followers, sealed away in the Valley of Sorrows in Vol'dun until they were recently unleashed. They are mostly found roaming the valley, but one also spawns during Repairing the Past.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272344,
@@ -3577,7 +3498,7 @@ NS.RegisterNamedMob(138198, {
 -- === END: 138198 ===
 
 -- === ENTRY: 124029 ===
--- generated: cf405bb90206
+-- generated: b59c98f726bb
 NS.RegisterNamedMob(124029, {
     name = "Dune Louse",
     subtitle = "Beetle",
@@ -3593,7 +3514,6 @@ NS.RegisterNamedMob(124029, {
     summary = [=[
         Dune Lice are beetles that roam various locations in Vol'dun, including the Abandoned Burrows and the areas around Vulpera Hideaway and the Scorched Sands Outpost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270686,
@@ -3607,7 +3527,7 @@ NS.RegisterNamedMob(124029, {
 -- === END: 124029 ===
 
 -- === ENTRY: 124647 ===
--- generated: 392b42215345
+-- generated: 2afbbe66813f
 NS.RegisterNamedMob(124647, {
     name = "Gunner Erikson",
     subtitle = "Human · Ashvane Trading Company",
@@ -3624,7 +3544,6 @@ NS.RegisterNamedMob(124647, {
     summary = [=[
         Gunner Erikson is a member of the Ashvane Trading Company standing under a pavilion in the western part of the Ashvane Encampment in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271806,
@@ -3664,7 +3583,7 @@ NS.RegisterNamedMob(124647, {
 -- === END: 124647 ===
 
 -- === ENTRY: faithless_champion ===
--- generated: 3f881082b4ca
+-- generated: a401d59b362a
 NS.RegisterNamedMob("faithless_champion", {
     name = "Faithless Champion",
     subtitle = "Sethrak · Faithless",
@@ -3681,7 +3600,6 @@ NS.RegisterNamedMob("faithless_champion", {
     summary = [=[
         Faithless Champions are Faithless sethrak located at the Serpent's Maw and the Thundering Terrace in Vol'dun. The ones at the Serpent's Maw roam the area mounted on krolusks but dismount upon reaching around 50% health. Two Champions guard the huge stair in the center of the Thundering Terrace leading up to the Skycallers' Spire, while others patrol around the west and east parts of the terrace and the main bridge spanning the Slithering Gulch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -3728,7 +3646,7 @@ NS.RegisterNamedMob("faithless_champion", {
 -- === END: faithless_champion ===
 
 -- === ENTRY: 134560 ===
--- generated: 01557e027926
+-- generated: 5e3e5ebd7e31
 NS.RegisterNamedMob(134560, {
     name = "Faithless Auditor",
     subtitle = "Sethrak · Faithless",
@@ -3745,7 +3663,6 @@ NS.RegisterNamedMob(134560, {
     summary = [=[
         Faithless Auditors are Faithless sethrak located in the Crater of Conquerors in Vol'dun. Some of them are normally mounted on krolusks but dismount when attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261612,
@@ -3802,7 +3719,7 @@ NS.RegisterNamedMob(129784, {
 -- === END: 129784 ===
 
 -- === ENTRY: 129774 ===
--- generated: 96c8c894e078
+-- generated: 02bf40a91aae
 NS.RegisterNamedMob(129774, {
     name = "Faithless Centurion",
     subtitle = "Sethrak · Faithless",
@@ -3820,7 +3737,6 @@ NS.RegisterNamedMob(129774, {
     summary = [=[
         Faithless Centurions are Faithless sethrak that roam the southeastern cliffs of the Slithering Gulch and the northeastern outskirts of the Serpent's Maw in Vol'dun. They are normally mounted on krolusks but dismount upon reaching around 55% health. Several dead, unmounted Faithless Centurions are lying around Bwoljin's Fall, apparently killed by Defiant Scrappers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -3859,7 +3775,7 @@ NS.RegisterNamedMob(129774, {
 -- === END: 129774 ===
 
 -- === ENTRY: faithless_aggressor ===
--- generated: 8c67e1890281
+-- generated: 36797b523aae
 NS.RegisterNamedMob("faithless_aggressor", {
     name = "Faithless Aggressor",
     subtitle = "Sethrak · Faithless",
@@ -3876,7 +3792,6 @@ NS.RegisterNamedMob("faithless_aggressor", {
     summary = [=[
         Faithless Aggressors are Faithless sethrak located at the Serpent's Maw and the Terrace of the Devoted in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -3909,7 +3824,7 @@ NS.RegisterNamedMob("faithless_aggressor", {
 -- === END: faithless_aggressor ===
 
 -- === ENTRY: 136335 ===
--- generated: c16e77f33fad
+-- generated: 4c5573cb3e1c
 NS.RegisterNamedMob(136335, {
     name = "Enraged Krolusk",
     subtitle = "Krolusk",
@@ -3925,7 +3840,6 @@ NS.RegisterNamedMob(136335, {
     summary = [=[
         The Enraged Krolusk is a krolusk vignette located at the east end of the Brine Basin in Vol'dun, where it is struggling against a pair of Sethrak Krolusk Trappers attempting to restrain it with chains. Upon aggro, the krolusk breaks free of its chains, prompting the sethrak to flee.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261732,
@@ -3957,7 +3871,7 @@ NS.RegisterNamedMob(136335, {
 -- === END: 136335 ===
 
 -- === ENTRY: 129650 ===
--- generated: 502c7e0420d1
+-- generated: 5a0521facfeb
 NS.RegisterNamedMob(129650, {
     name = "Faithless Beastlord",
     subtitle = "Sethrak · Faithless",
@@ -3973,7 +3887,6 @@ NS.RegisterNamedMob(129650, {
         { "Status", "Killable" },
     },
     summary = [=[Faithless Beastlords are Faithless sethrak located around the Feeding Pits in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261612,
@@ -4003,7 +3916,7 @@ NS.RegisterNamedMob(129650, {
 -- === END: 129650 ===
 
 -- === ENTRY: 130406 ===
--- generated: 3733ae2355ba
+-- generated: 0187bb56ee5c
 NS.RegisterNamedMob(130406, {
     name = "Dustmane Pack Leader",
     subtitle = "Hyena",
@@ -4020,7 +3933,6 @@ NS.RegisterNamedMob(130406, {
     summary = [=[
         Dustmane Pack Leaders are hyenas located in the Bouldered Bluffs, parts of Redrock Mesa, and the Windswept Pass in Vol'dun. They are usually accompanied by two Dustmane Howlers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -4041,7 +3953,7 @@ NS.RegisterNamedMob(130406, {
 -- === END: 130406 ===
 
 -- === ENTRY: 130513 ===
--- generated: 06578a8c3e44
+-- generated: 564f37855524
 NS.RegisterNamedMob(130513, {
     name = "Faithless Acolyte",
     subtitle = "Sethrak · Faithless",
@@ -4059,7 +3971,6 @@ NS.RegisterNamedMob(130513, {
     summary = [=[
         Faithless Guardians are Faithless sethrak located in the Sacred Sands and the Skycallers' Spire in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258889,
@@ -4101,7 +4012,7 @@ NS.RegisterNamedMob(130513, {
 -- === END: 130513 ===
 
 -- === ENTRY: 142755 ===
--- generated: 4e0d58b13448
+-- generated: 6de9ed84cc5c
 NS.RegisterNamedMob(142755, {
     name = "Dustmane Howler",
     subtitle = "Hyena",
@@ -4118,7 +4029,6 @@ NS.RegisterNamedMob(142755, {
     summary = [=[
         Dustmane Howlers are hyenas located in the Bouldered Bluffs, parts of Redrock Mesa, and the Windswept Pass in Vol'dun. Ashmane can summon them in combat, and Dustmane Pack Leaders are usually accompanied by two Howlers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270424,
@@ -4132,7 +4042,7 @@ NS.RegisterNamedMob(142755, {
 -- === END: 142755 ===
 
 -- === ENTRY: 134716 ===
--- generated: 11a7105dec2c
+-- generated: 042edbc1cedf
 NS.RegisterNamedMob(134716, {
     name = "Faithless Commander",
     subtitle = "Sethrak · Faithless",
@@ -4149,7 +4059,6 @@ NS.RegisterNamedMob(134716, {
     summary = [=[
         Faithless Commanders are Faithless sethrak located in the eastern part of the Skycallers' Spire in Vol'dun. They are normally mounted on krolusks but dismount when attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -4174,7 +4083,7 @@ NS.RegisterNamedMob(134716, {
 -- === END: 134716 ===
 
 -- === ENTRY: 128683 ===
--- generated: 5160b68427ce
+-- generated: 0646d5cd21e8
 NS.RegisterNamedMob(128683, {
     name = "Faithless Bonepicker",
     subtitle = "Sethrak · Faithless",
@@ -4189,7 +4098,6 @@ NS.RegisterNamedMob(128683, {
         { "Status", "Killable" },
     },
     summary = [=[Faithless Bonepickers are Faithless sethrak located in the Temple Incursion in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255754,
@@ -4260,7 +4168,7 @@ NS.RegisterNamedMob(126903, {
 -- === END: 126903 ===
 
 -- === ENTRY: 126893 ===
--- generated: df418f9d5ac3
+-- generated: 0cb1853e9d46
 NS.RegisterNamedMob(126893, {
     name = "Dune Beetle",
     subtitle = "Beetle",
@@ -4276,7 +4184,6 @@ NS.RegisterNamedMob(126893, {
     summary = [=[
         Dune Beetles are small beetles located on the Terrace of the Devoted and in the Withering Gulch in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -4290,7 +4197,7 @@ NS.RegisterNamedMob(126893, {
 -- === END: 126893 ===
 
 -- === ENTRY: 135349 ===
--- generated: f2dfe484295d
+-- generated: d3a89b458285
 NS.RegisterNamedMob(135349, {
     name = "Enraged Azermental",
     subtitle = "Azerite elemental",
@@ -4306,7 +4213,6 @@ NS.RegisterNamedMob(135349, {
     summary = [=[
         The Enraged Azermental is a large Azerite elemental normally found submerged in the ground on the Cracked Coast in Vol'dun, with a Blue Sandstorm raging above it. On approach, the sandstorm disappears and the elemental emerges from the ground to attack the intruders. During combat, it periodically creates Azerite Shards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265794,
@@ -4329,7 +4235,7 @@ NS.RegisterNamedMob(135349, {
 -- === END: 135349 ===
 
 -- === ENTRY: 135676 ===
--- generated: 16c5bacd372d
+-- generated: fdd4ec3ba660
 NS.RegisterNamedMob(135676, {
     name = "Faceless Tendril",
     subtitle = "Tentacle",
@@ -4343,7 +4249,6 @@ NS.RegisterNamedMob(135676, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Tendrils are tentacles located in the Fetid Crypt below Atul'Aman in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271498,
@@ -4362,7 +4267,7 @@ NS.RegisterNamedMob(135676, {
 -- === END: 135676 ===
 
 -- === ENTRY: 128972 ===
--- generated: 7c62641aba4d
+-- generated: 67e7372ac5c6
 NS.RegisterNamedMob(128972, {
     name = "Faithless Egg-Tender",
     subtitle = "Sethrak · Faithless",
@@ -4379,7 +4284,6 @@ NS.RegisterNamedMob(128972, {
     summary = [=[
         The Faithless Egg-Tenders are two Faithless sethrak standing next to a pool filled with large eggs in the Temple Incursion in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261477,
@@ -4393,7 +4297,7 @@ NS.RegisterNamedMob(128972, {
 -- === END: 128972 ===
 
 -- === ENTRY: 129652 ===
--- generated: ecb28559a63e
+-- generated: 208a6d21f676
 NS.RegisterNamedMob(129652, {
     name = "Faithless Dervish",
     subtitle = "Sethrak · Faithless",
@@ -4410,7 +4314,6 @@ NS.RegisterNamedMob(129652, {
     summary = [=[
         Faithless Dervishes are Faithless sethrak located around the southeastern cliffs of the Slithering Gulch in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261477,
@@ -4428,7 +4331,7 @@ NS.RegisterNamedMob(129652, {
 -- === END: 129652 ===
 
 -- === ENTRY: 134561 ===
--- generated: 8b2c7fc1ad19
+-- generated: a855b87fad05
 NS.RegisterNamedMob(134561, {
     name = "Faithless Raider",
     subtitle = "Sethrak · Faithless",
@@ -4450,7 +4353,6 @@ NS.RegisterNamedMob(134561, {
         - The Raiders dragging Captured Exiles will leave their prisoner near some cages just inside the crater's entrance before running out and despawning. The Exile will kneel down, but shortly after falls over on the ground and despawns. If a Raider transporting an Exile is attacked, the Exile will immediately break free of its chains, run away, and disappear.
         - The Raiders transporting a Captured Krolusk will leave the creature in one of the stalls just inside the crater's entrance before running out and despawning. The Krolusk promptly falls asleep and despawns shortly after. If a Raider transporting a Krolusk is attacked, the Krolusk will join the Raider in attacking the player, and will remain hostile and continue attacking even if its captor dies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256007,
@@ -4475,7 +4377,7 @@ NS.RegisterNamedMob(134561, {
 -- === END: 134561 ===
 
 -- === ENTRY: faithless_skycaller ===
--- generated: 5ade5084b824
+-- generated: a3fa9db9c1c6
 NS.RegisterNamedMob("faithless_skycaller", {
     name = "Faithless Skycaller",
     subtitle = "Sethrak · Faithless",
@@ -4492,7 +4394,6 @@ NS.RegisterNamedMob("faithless_skycaller", {
     summary = [=[
         Faithless Skycallers are Faithless sethrak located at the Terrace of the Devoted, the Temple Incursion, the Thundering Terrace, the Skycallers' Spire, the Slithering Gulch, and the Serpent's Maw in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258889,
@@ -4533,7 +4434,7 @@ NS.RegisterNamedMob("faithless_skycaller", {
 -- === END: faithless_skycaller ===
 
 -- === ENTRY: 128682 ===
--- generated: bbb00b9a544b
+-- generated: 3d8f9c9fea8c
 NS.RegisterNamedMob(128682, {
     name = "Faithless Defender",
     subtitle = "Sethrak · Faithless",
@@ -4548,7 +4449,6 @@ NS.RegisterNamedMob(128682, {
         { "Status", "Killable" },
     },
     summary = [=[Faithless Defenders are Faithless sethrak located in the Temple Incursion in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -4569,7 +4469,7 @@ NS.RegisterNamedMob(128682, {
 -- === END: 128682 ===
 
 -- === ENTRY: faithless_ravager ===
--- generated: 6dbfe85222da
+-- generated: 319f0fe858e0
 NS.RegisterNamedMob("faithless_ravager", {
     name = "Faithless Ravager",
     subtitle = "Sethrak · Faithless",
@@ -4586,7 +4486,6 @@ NS.RegisterNamedMob("faithless_ravager", {
     summary = [=[
         Faithless Ravagers are Faithless sethrak located at the Serpent's Maw and the Terrace of the Devoted in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -4623,7 +4522,7 @@ NS.RegisterNamedMob("faithless_ravager", {
 -- === END: faithless_ravager ===
 
 -- === ENTRY: 123866 ===
--- generated: 5471d46e96c0
+-- generated: a7cb7d75b205
 NS.RegisterNamedMob(123866, {
     name = "Faithless Flayer",
     subtitle = "Sethrak · Faithless",
@@ -4640,7 +4539,6 @@ NS.RegisterNamedMob(123866, {
     summary = [=[
         The Faithless Flayer is a Faithless sethrak sitting in front of a fire pit in the eastern part of the Serpent's Maw camp in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255754,
@@ -4695,7 +4593,7 @@ NS.RegisterNamedMob(123866, {
 -- === END: 123866 ===
 
 -- === ENTRY: faithless_scrollkeeper ===
--- generated: 64730d0ac383
+-- generated: 42be32c95066
 NS.RegisterNamedMob("faithless_scrollkeeper", {
     name = "Faithless Scrollkeeper",
     subtitle = "Sethrak · Faithless",
@@ -4710,7 +4608,6 @@ NS.RegisterNamedMob("faithless_scrollkeeper", {
         { "Status", "Killable" },
     },
     summary = [=[Faithless Scrollkeepers are Faithless sethrak located around the Sacred Sands in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261612,
@@ -4743,7 +4640,7 @@ NS.RegisterNamedMob("faithless_scrollkeeper", {
 -- === END: faithless_scrollkeeper ===
 
 -- === ENTRY: 129772 ===
--- generated: 927f87211ad3
+-- generated: 226850f904dd
 NS.RegisterNamedMob(129772, {
     name = "Faithless Deadeye",
     subtitle = "Sethrak · Faithless",
@@ -4758,7 +4655,6 @@ NS.RegisterNamedMob(129772, {
         { "Status", "Killable" },
     },
     summary = [=[Faithless Deadeyes are Faithless sethrak located around the Feeding Pits in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256007,
@@ -4783,7 +4679,7 @@ NS.RegisterNamedMob(129772, {
 -- === END: 129772 ===
 
 -- === ENTRY: 122782 ===
--- generated: f6b0416b7597
+-- generated: 195be2ce224f
 NS.RegisterNamedMob(122782, {
     name = "Faithless Mender",
     subtitle = "Sethrak · Faithless",
@@ -4801,7 +4697,6 @@ NS.RegisterNamedMob(122782, {
     summary = [=[
         Faithless Menders are Faithless sethrak located at the Serpent's Maw and the Temple Incursion in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261612,
@@ -4837,7 +4732,7 @@ NS.RegisterNamedMob(122782, {
 -- === END: 122782 ===
 
 -- === ENTRY: 135287 ===
--- generated: 55d4e5eb7b68
+-- generated: 80eb0e223e58
 NS.RegisterNamedMob(135287, {
     name = "Faithless Guardian",
     subtitle = "Sethrak · Faithless",
@@ -4854,7 +4749,6 @@ NS.RegisterNamedMob(135287, {
     summary = [=[
         Faithless Guardians are Faithless sethrak located in the eastern part of the Skycallers' Spire in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -4886,7 +4780,7 @@ NS.RegisterNamedMob(135287, {
 -- === END: 135287 ===
 
 -- === ENTRY: 134556 ===
--- generated: f8e3f561ce61
+-- generated: 3777e3f9e327
 NS.RegisterNamedMob(134556, {
     name = "Faithless Dealer",
     subtitle = "Sethrak · Faithless",
@@ -4904,7 +4798,6 @@ NS.RegisterNamedMob(134556, {
     summary = [=[
         Faithless Dealers are Faithless sethrak located throughout the bottom of the Slithering Gulch in Vol'dun. Many can be seen working at tables and fire pits in the gulch's market stalls; others, however, are instead holding slave markets at , , and , auctioning off Vulpera Slaves or Tortollan Slaves to groups of Faithless Citizens. If one such Dealer is killed, the slaves will escape to freedom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255754,
@@ -4974,7 +4867,7 @@ NS.RegisterNamedMob(134556, {
 -- === END: 134556 ===
 
 -- === ENTRY: 129776 ===
--- generated: 726112aa73b6
+-- generated: 27e0da139282
 NS.RegisterNamedMob(129776, {
     name = "Faithless Spireguard",
     subtitle = "Sethrak · Faithless",
@@ -4992,7 +4885,6 @@ NS.RegisterNamedMob(129776, {
     summary = [=[
         Faithless Spireguards are Faithless sethrak standing guard in various spots around the Sacred Sands and the central part of the Skycallers' Spire in Vol'dun. A few of them are seen manning Sethrak Cannons on the westernmost edge of the Sacred Sands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -5020,7 +4912,7 @@ NS.RegisterNamedMob(129776, {
 -- === END: 129776 ===
 
 -- === ENTRY: 129903 ===
--- generated: b7f681f3e41d
+-- generated: 5e0cd05f5e02
 NS.RegisterNamedMob(129903, {
     name = "Faithless Muzzler",
     subtitle = "Sethrak · Faithless",
@@ -5035,7 +4927,6 @@ NS.RegisterNamedMob(129903, {
         { "Status", "Killable" },
     },
     summary = [=[Faithless Muzzlers are sethrak located in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -5060,7 +4951,7 @@ NS.RegisterNamedMob(129903, {
 -- === END: 129903 ===
 
 -- === ENTRY: 135990 ===
--- generated: 7f6e14a877ec
+-- generated: 4e187316b407
 NS.RegisterNamedMob(135990, {
     name = "Faithless Eradicator",
     subtitle = "Sethrak · Faithless",
@@ -5075,7 +4966,6 @@ NS.RegisterNamedMob(135990, {
         { "Status", "Killable" },
     },
     summary = [=[Faithless Eradicators are sethrak located in the Sacred Sands in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -5103,7 +4993,7 @@ NS.RegisterNamedMob(135990, {
 -- === END: 135990 ===
 
 -- === ENTRY: 134555 ===
--- generated: 768f2a98b9aa
+-- generated: 1e90472ece0a
 NS.RegisterNamedMob(134555, {
     name = "Faithless Gunner",
     subtitle = "Sethrak · Faithless",
@@ -5121,7 +5011,6 @@ NS.RegisterNamedMob(134555, {
     summary = [=[
         Faithless Gunners are Faithless sethrak manning large cannons around the southeastern cliffs of the Slithering Gulch in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -5146,7 +5035,7 @@ NS.RegisterNamedMob(134555, {
 -- === END: 134555 ===
 
 -- === ENTRY: 138209 ===
--- generated: 3fc6b9177c30
+-- generated: 6680d2d12f29
 NS.RegisterNamedMob(138209, {
     name = "Faithless Oppressor",
     subtitle = "Sethrak · Faithless",
@@ -5164,7 +5053,6 @@ NS.RegisterNamedMob(138209, {
     summary = [=[
         Faithless Oppressors are Faithless sethrak located in the Crater of Conquerors and on one of the southeastern cliffs of the Slithering Gulch in Vol'dun. Some of the ones in the Crater of Conquerors can be seen overseeing the Maimed Krolusks or beating a Captured Exile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261477,
@@ -5191,7 +5079,7 @@ NS.RegisterNamedMob(138209, {
 -- === END: 138209 ===
 
 -- === ENTRY: 134559 ===
--- generated: 536fcccc389d
+-- generated: a86272c30ba0
 NS.RegisterNamedMob(134559, {
     name = "Faithless Slaver",
     subtitle = "Sethrak · Faithless",
@@ -5209,7 +5097,6 @@ NS.RegisterNamedMob(134559, {
     summary = [=[
         Faithless Slavers are Faithless sethrak that roam the Crater of Conquerors in Vol'dun. Several can be seen sparring against training dummies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -5237,7 +5124,7 @@ NS.RegisterNamedMob(134559, {
 -- === END: 134559 ===
 
 -- === ENTRY: 129008 ===
--- generated: c6b9c0ae7e91
+-- generated: 72b13730715e
 NS.RegisterNamedMob(129008, {
     name = "Faithless Sandscout",
     subtitle = "Sethrak · Faithless",
@@ -5255,7 +5142,6 @@ NS.RegisterNamedMob(129008, {
     summary = [=[
         Faithless Sandscouts are Faithless sethrak located at the Serpent's Maw and on the road southeast of the Terrace of the Devoted in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268072,
@@ -5299,7 +5185,7 @@ NS.RegisterNamedMob(129008, {
 -- === END: 129008 ===
 
 -- === ENTRY: 128664 ===
--- generated: 6cacead22c33
+-- generated: fc25594ce055
 NS.RegisterNamedMob(128664, {
     name = "Faithless Sentry",
     subtitle = "Sethrak · Faithless",
@@ -5317,7 +5203,6 @@ NS.RegisterNamedMob(128664, {
     summary = [=[
         Faithless Sentries are Faithless sethrak located on the Terrace of the Devoted as well as on the road southeast of the terrace in Vol'dun. Some of them are mounted on krolusks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -5353,7 +5238,7 @@ NS.RegisterNamedMob(128664, {
 -- === END: 128664 ===
 
 -- === ENTRY: 138199 ===
--- generated: d277ef61ea52
+-- generated: 0b444024a618
 NS.RegisterNamedMob(138199, {
     name = "Fractured Memory",
     subtitle = "Haunt",
@@ -5370,7 +5255,6 @@ NS.RegisterNamedMob(138199, {
     summary = [=[
         Fractured Memories are physical manifestations of the most haunting memories of Akunda's followers, sealed away in the Valley of Sorrows in Vol'dun until they were recently unleashed. They are mostly found roaming the valley, but they can also spawn from Unwanted Memories during Memory Breach and several of them spawn in sequence during Repairing the Past.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272345,
@@ -5388,7 +5272,7 @@ NS.RegisterNamedMob(138199, {
 -- === END: 138199 ===
 
 -- === ENTRY: 128823 ===
--- generated: ecfa9bf3568d
+-- generated: ecfeb8f5c18c
 NS.RegisterNamedMob(128823, {
     name = "Jublaya Four-Fingers",
     subtitle = "Skeletal troll",
@@ -5404,7 +5288,6 @@ NS.RegisterNamedMob(128823, {
     summary = [=[
         Jublaya Four-Fingers is a skeletal troll who walks back and forth between the shore and an underwater alcove between the western and central docks in the Port of Zem'lan in Vol'dun, carrying crates from underwater up onto dry land.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -5454,7 +5337,7 @@ NS.RegisterNamedMob(128823, {
 -- === END: 128823 ===
 
 -- === ENTRY: 128684 ===
--- generated: 7d6704a33f21
+-- generated: 1989527d5574
 NS.RegisterNamedMob(128684, {
     name = "Faithless Stormforger",
     subtitle = "Sethrak · Faithless",
@@ -5471,7 +5354,6 @@ NS.RegisterNamedMob(128684, {
     summary = [=[
         Faithless Stormforgers are Faithless sethrak located in the Temple Incursion in Vol'dun, where they can often be seen tinkering with weapon racks or working on weapons at the small anvil in the east part of the incursion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256209,
@@ -5495,7 +5377,7 @@ NS.RegisterNamedMob(128684, {
 -- === END: 128684 ===
 
 -- === ENTRY: faithless_warbringer ===
--- generated: 74570212b2e1
+-- generated: 0f7c196b30b2
 NS.RegisterNamedMob("faithless_warbringer", {
     name = "Faithless Warbringer",
     subtitle = "Sethrak · Faithless",
@@ -5514,7 +5396,6 @@ NS.RegisterNamedMob("faithless_warbringer", {
 
         One Warbringer is found locked inside a cage next to Zareen in the Sanctuary of the Devoted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -5542,7 +5423,7 @@ NS.RegisterNamedMob("faithless_warbringer", {
 -- === END: faithless_warbringer ===
 
 -- === ENTRY: 128870 ===
--- generated: 4070b1b029a3
+-- generated: a24e6ebe4a16
 NS.RegisterNamedMob(128870, {
     name = "Master Gunner Garna",
     subtitle = "Skeletal troll",
@@ -5558,7 +5439,6 @@ NS.RegisterNamedMob(128870, {
     summary = [=[
         Master Gunner Garna is a skeletal troll who wanders back and forth in the northwestern Port of Zem'lan in Vol'dun alongside a Soulspitter Cobra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -5610,7 +5490,7 @@ NS.RegisterNamedMob(128870, {
 -- === END: 128870 ===
 
 -- === ENTRY: 128851 ===
--- generated: 8d542b663a00
+-- generated: c46e17cf674b
 NS.RegisterNamedMob(128851, {
     name = "Captain Ghun'tha",
     subtitle = "Skeletal troll",
@@ -5626,7 +5506,6 @@ NS.RegisterNamedMob(128851, {
     summary = [=[
         Captain Ghun'tha is a skeletal troll conversing with Vujaca the Greaser in the western Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -5671,7 +5550,7 @@ NS.RegisterNamedMob(128851, {
 -- === END: 128851 ===
 
 -- === ENTRY: 129647 ===
--- generated: 689f18c46b0c
+-- generated: ff3a035adbcc
 NS.RegisterNamedMob(129647, {
     name = "Faithless Stalker",
     subtitle = "Sethrak · Faithless",
@@ -5688,7 +5567,6 @@ NS.RegisterNamedMob(129647, {
     summary = [=[
         Faithless Stalkers are Faithless sethrak located at the bottom of the Slithering Gulch in Vol'dun, standing in Stealth or tinkering with various objects in stalls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -5718,7 +5596,7 @@ NS.RegisterNamedMob(129647, {
 -- === END: 129647 ===
 
 -- === ENTRY: faithless_trapper ===
--- generated: 7f5f94230107
+-- generated: 92fe3d67cbe1
 NS.RegisterNamedMob("faithless_trapper", {
     name = "Faithless Trapper",
     subtitle = "Sethrak · Faithless",
@@ -5737,7 +5615,6 @@ NS.RegisterNamedMob("faithless_trapper", {
 
         A number of dead Trappers are found in other locations in western Vol'dun, including Dead Man's Pass, Chief Expedition Officer McCormick's camp, and Taz'raka the Traitor's ruins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256007,
@@ -5758,7 +5635,7 @@ NS.RegisterNamedMob("faithless_trapper", {
 -- === END: faithless_trapper ===
 
 -- === ENTRY: 136477 ===
--- generated: 690fb447b631
+-- generated: 84fd7a0d49b0
 NS.RegisterNamedMob(136477, {
     name = "Gnarlvine Lashling",
     subtitle = "Lasher",
@@ -5772,7 +5649,6 @@ NS.RegisterNamedMob(136477, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlvine Lashlings are lashers located on the Shrouded Shore in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270594,
@@ -5788,7 +5664,7 @@ NS.RegisterNamedMob(136477, {
 -- === END: 136477 ===
 
 -- === ENTRY: 126502 ===
--- generated: 40ed6f286d74
+-- generated: 53ce2f080b08
 NS.RegisterNamedMob(126502, {
     name = "Fattened Buzzard",
     subtitle = "Buzzard",
@@ -5802,7 +5678,6 @@ NS.RegisterNamedMob(126502, {
         { "Status", "Killable" },
     },
     summary = [=[Fattened Buzzards are buzzards located around the Scorched Sands Arena in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259873,
@@ -5841,7 +5716,7 @@ NS.RegisterNamedMob(141895, {
 -- === END: 141895 ===
 
 -- === ENTRY: 135338 ===
--- generated: b84ab67028b9
+-- generated: 07b1bb44fc83
 NS.RegisterNamedMob(135338, {
     name = "Gnarl (hyena)",
     subtitle = "Hyena",
@@ -5857,7 +5732,6 @@ NS.RegisterNamedMob(135338, {
     summary = [=[
         Gnarl is one of Tongo's pet hyenas, along with Snarl. The two are located at Tongo's Hideout in Vol'dun, feasting on a dead Zandalari Exile while Tongo looks on.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -5873,7 +5747,7 @@ NS.RegisterNamedMob(135338, {
 -- === END: 135338 ===
 
 -- === ENTRY: 125082 ===
--- generated: cee3833eb526
+-- generated: b1e22e8f5c39
 NS.RegisterNamedMob(125082, {
     name = "Frenzied Thresher",
     subtitle = "Thresher shark",
@@ -5889,7 +5763,6 @@ NS.RegisterNamedMob(125082, {
     summary = [=[
         Frenzied Threshers are thresher sharks swimming in the waters around the unnamed isle between the Port of Zem'lan and Redrock Harbor in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270591,
@@ -5908,7 +5781,7 @@ NS.RegisterNamedMob(125082, {
 -- === END: 125082 ===
 
 -- === ENTRY: 136476 ===
--- generated: 403e4d6b229d
+-- generated: 2f6d61eb07df
 NS.RegisterNamedMob(136476, {
     name = "Gnarlvine Lasher",
     subtitle = "Lasher",
@@ -5922,7 +5795,6 @@ NS.RegisterNamedMob(136476, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlvine Lashers are lashers located on the Shrouded Shore in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270404,
@@ -5936,7 +5808,7 @@ NS.RegisterNamedMob(136476, {
 -- === END: 136476 ===
 
 -- === ENTRY: 128662 ===
--- generated: 57f3957c053e
+-- generated: 95c56869afb7
 NS.RegisterNamedMob(128662, {
     name = "Faithless Warden",
     subtitle = "Sethrak · Faithless",
@@ -5951,7 +5823,6 @@ NS.RegisterNamedMob(128662, {
         { "Status", "Killable" },
     },
     summary = [=[Faithless Wardens are Faithless sethrak located on the Terrace of the Devoted in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261612,
@@ -5984,7 +5855,7 @@ NS.RegisterNamedMob(128662, {
 -- === END: 128662 ===
 
 -- === ENTRY: 136191 ===
--- generated: 3417140e6fe0
+-- generated: 90ef21ded16a
 NS.RegisterNamedMob(136191, {
     name = "Faithless Suppressor",
     subtitle = "Sethrak · Faithless",
@@ -6001,7 +5872,6 @@ NS.RegisterNamedMob(136191, {
     summary = [=[
         Faithless Suppressors are Faithless sethrak located in and around Crawg Tamer Traskniss' cave at the Feeding Pits in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258889,
@@ -6022,7 +5892,7 @@ NS.RegisterNamedMob(136191, {
 -- === END: 136191 ===
 
 -- === ENTRY: 135123 ===
--- generated: 72c23e5b540b
+-- generated: 85270a81ae57
 NS.RegisterNamedMob(135123, {
     name = "Faithless Watcher",
     subtitle = "Sethrak · Faithless",
@@ -6039,7 +5909,6 @@ NS.RegisterNamedMob(135123, {
     summary = [=[
         Faithless Watchers are Faithless sethrak that roam the lower parts of the Slithering Gulch in Vol'dun. They are normally mounted on krolusks but dismount when attacked. Some, but not all, can see through Stealth and invisibility.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261477,
@@ -6062,7 +5931,7 @@ NS.RegisterNamedMob(135123, {
 -- === END: 135123 ===
 
 -- === ENTRY: 137208 ===
--- generated: b261cb85c710
+-- generated: c9b7ac29c84c
 NS.RegisterNamedMob(137208, {
     name = "Frenzied Ranishu",
     subtitle = "Ranishu",
@@ -6078,7 +5947,6 @@ NS.RegisterNamedMob(137208, {
     summary = [=[
         Frenzied Ranishu are ranishu found feasting on slabs of meat near the three dead Brutosaurs in the Eastern Dunes in Vol'dun while the world quest Ranishu Feeding Frenzy is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270997,
@@ -6121,7 +5989,7 @@ NS.RegisterNamedMob(138611, {
 -- === END: 138611 ===
 
 -- === ENTRY: 128820 ===
--- generated: 9f26a12324bc
+-- generated: 4503fda050ef
 NS.RegisterNamedMob(128820, {
     name = "Inspector Gan'wam",
     subtitle = "Skeletal troll",
@@ -6137,7 +6005,6 @@ NS.RegisterNamedMob(128820, {
     summary = [=[
         Inspector Gan'wam is a skeletal troll kneeling next to an overturned crate filled with gold just northeast of the central dock in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -6182,7 +6049,7 @@ NS.RegisterNamedMob(128820, {
 -- === END: 128820 ===
 
 -- === ENTRY: 129027 ===
--- generated: f5772f29a42b
+-- generated: 53e1b877ccc8
 NS.RegisterNamedMob(129027, {
     name = "Golanar",
     subtitle = "Hydra",
@@ -6198,7 +6065,6 @@ NS.RegisterNamedMob(129027, {
     summary = [=[
         Golanar is a huge hydra who wanders back and forth along the northernmost parts of the Shrouded Shore in Vol'dun while the world quest Golanar (quest) is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272356,
@@ -6235,7 +6101,7 @@ NS.RegisterNamedMob(129027, {
 -- === END: 129027 ===
 
 -- === ENTRY: 128674 ===
--- generated: aa3329fd6b69
+-- generated: 21593f7da885
 NS.RegisterNamedMob(128674, {
     name = "Gut-Gut the Glutton",
     subtitle = "Ranishu",
@@ -6251,7 +6117,6 @@ NS.RegisterNamedMob(128674, {
     summary = [=[
         Gut-Gut the Glutton is a ranishu vignette located in a cave atop a mountain in eastern Vol'dun, directly east of Vulpera Hideaway. It is feasting on a corpse of some sort.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272192,
@@ -6281,7 +6146,7 @@ NS.RegisterNamedMob(128674, {
 -- === END: 128674 ===
 
 -- === ENTRY: 128800 ===
--- generated: 512abf7be30c
+-- generated: 2d096ffd43a4
 NS.RegisterNamedMob(128800, {
     name = "Tamer Gonja",
     subtitle = "Skeletal troll",
@@ -6297,7 +6162,6 @@ NS.RegisterNamedMob(128800, {
     summary = [=[
         Tamer Gonja is a skeletal troll standing with a Soultainted Cobra next to a dead Riverbeast Guardian in the western Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -6342,7 +6206,7 @@ NS.RegisterNamedMob(128800, {
 -- === END: 128800 ===
 
 -- === ENTRY: 128748 ===
--- generated: 0954232e0f2f
+-- generated: 86ba15a0e16d
 NS.RegisterNamedMob(128748, {
     name = "Quartermaster Gran",
     subtitle = "Skeletal troll",
@@ -6360,7 +6224,6 @@ NS.RegisterNamedMob(128748, {
 
         A Vision of Quartermaster Gran appears during The First Time I Died as one of the pirates who gathered at the Cursed Altar of Zem'lan to witness the ritual in which Pirate-King Zem'lan cursed his crew into skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -6405,7 +6268,7 @@ NS.RegisterNamedMob(128748, {
 -- === END: 128748 ===
 
 -- === ENTRY: 128840 ===
--- generated: ac56faa322b9
+-- generated: bf4f80184495
 NS.RegisterNamedMob(128840, {
     name = "Lookout Gronula",
     subtitle = "Skeletal troll",
@@ -6421,7 +6284,6 @@ NS.RegisterNamedMob(128840, {
     summary = [=[
         Lookout Gronula is a skeletal troll located near the southern end of the western dock in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -6466,7 +6328,7 @@ NS.RegisterNamedMob(128840, {
 -- === END: 128840 ===
 
 -- === ENTRY: 138383 ===
--- generated: d57935f7418d
+-- generated: 57afdfae15fe
 NS.RegisterNamedMob(138383, {
     name = "Greater Tide Elemental",
     subtitle = "Unbound water elemental",
@@ -6482,7 +6344,6 @@ NS.RegisterNamedMob(138383, {
     summary = [=[
         The Greater Tide Elemental is an unbound water elemental that accompanies Summoner Mepjila in the spirit realm version of the Terrace of the Fang in Vol'dun during The Curse of Mepjila.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280840,
@@ -6508,7 +6369,7 @@ NS.RegisterNamedMob(138383, {
 -- === END: 138383 ===
 
 -- === ENTRY: 136487 ===
--- generated: ca7c99e063c7
+-- generated: d21e97972f61
 NS.RegisterNamedMob(136487, {
     name = "Goldeater",
     subtitle = "Beetle",
@@ -6524,7 +6385,6 @@ NS.RegisterNamedMob(136487, {
     summary = [=[
         Goldeaters are small beetles that are seemingly eating from the treasure piles on the Golden Isle in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -6538,7 +6398,7 @@ NS.RegisterNamedMob(136487, {
 -- === END: 136487 ===
 
 -- === ENTRY: 138596 ===
--- generated: a2f48a5b4a14
+-- generated: cbce807ca7ff
 NS.RegisterNamedMob(138596, {
     name = "Gutgut",
     subtitle = "Vulture · Faithless",
@@ -6555,7 +6415,6 @@ NS.RegisterNamedMob(138596, {
     summary = [=[
         Gutgut is the vulture pet of Shath'kar, located near the eastern end of the Slithering Gulch in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259873,
@@ -6569,7 +6428,7 @@ NS.RegisterNamedMob(138596, {
 -- === END: 138596 ===
 
 -- === ENTRY: 128791 ===
--- generated: ef3cb981105b
+-- generated: 513aa879989e
 NS.RegisterNamedMob(128791, {
     name = "Basher Hak'anjin",
     subtitle = "Skeletal troll",
@@ -6587,7 +6446,6 @@ NS.RegisterNamedMob(128791, {
 
         A Vision of Basher Hak'anjin appears during The First Time I Died as one of the pirates who gathered at the Cursed Altar of Zem'lan to witness the ritual in which Pirate-King Zem'lan cursed his crew into skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254721,
@@ -6632,7 +6490,7 @@ NS.RegisterNamedMob(128791, {
 -- === END: 128791 ===
 
 -- === ENTRY: 136466 ===
--- generated: bf4f4c104205
+-- generated: 61c276a53df8
 NS.RegisterNamedMob(136466, {
     name = "Goldslave",
     subtitle = "Skeletal troll",
@@ -6649,7 +6507,6 @@ NS.RegisterNamedMob(136466, {
     summary = [=[
         Goldslaves are skeletal trolls that roam the Golden Isle in Vol'dun. They are former members of Pirate-King Zem'lan's crew who attempted to steal some of the Pirate-King's treasure for themselves and were punished by being turned into mindless drones and forced to tend to Zem'lan's treasures for all eternity. First Mate Jamboya, a member of Zem'lan's cursed crew, describes the goldslaves as "de only fate worse than ours".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271291,
@@ -6691,7 +6548,7 @@ NS.RegisterNamedMob(136466, {
 -- === END: 136466 ===
 
 -- === ENTRY: 126697 ===
--- generated: 183d763e118f
+-- generated: 3e900e4045b6
 NS.RegisterNamedMob(126697, {
     name = "Grozztok the Blackheart",
     subtitle = "Zandalari troll · General Jakra'zet",
@@ -6708,7 +6565,6 @@ NS.RegisterNamedMob(126697, {
     summary = [=[
         Grozztok the Blackheart is a Zandalari troll hired by General Jakra'zet to kill Zandalari exiles in Vol'dun. He led the attack on the exile caravan that included Jorak and Warguard Rakera. Grozztok is encountered alongside Jakra'zet at Atul'Aman, discussing how to break the magical seal on the pyramid until they're discovered by an adventurer, at which point the general orders Grozztok to kill the intruder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272466,
@@ -6733,7 +6589,7 @@ NS.RegisterNamedMob(126697, {
 -- === END: 126697 ===
 
 -- === ENTRY: 128844 ===
--- generated: 87ad80f73825
+-- generated: 4780ce0204ac
 NS.RegisterNamedMob(128844, {
     name = "Lookout Gol'thuwa",
     subtitle = "Skeletal troll",
@@ -6749,7 +6605,6 @@ NS.RegisterNamedMob(128844, {
     summary = [=[
         Lookout Gol'thuwa is a skeletal troll located just northeast of the central dock in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -6796,7 +6651,7 @@ NS.RegisterNamedMob(128844, {
 -- === END: 128844 ===
 
 -- === ENTRY: 130603 ===
--- generated: 3026a21726df
+-- generated: 0dc14d1a154c
 NS.RegisterNamedMob(130603, {
     name = "Beastbreaker Hakid",
     subtitle = "Sethrak · Faithless",
@@ -6813,7 +6668,6 @@ NS.RegisterNamedMob(130603, {
     summary = [=[
         Beastbreaker Hakid is a sethrak located inside a cave on the Crackling Ridge in Vol'dun, in front of a Wounded Pterrordax and surrounded by several other dead pterrordaxes. The Scion of Rakjan is locked in the Beastbreaker Cage next to him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -6849,7 +6703,7 @@ NS.RegisterNamedMob(130603, {
 -- === END: 130603 ===
 
 -- === ENTRY: 128841 ===
--- generated: 65c2521ebfaa
+-- generated: 1233940a2cdd
 NS.RegisterNamedMob(128841, {
     name = "Navigator Haantha",
     subtitle = "Skeletal troll",
@@ -6865,7 +6719,6 @@ NS.RegisterNamedMob(128841, {
     summary = [=[
         Navigator Haantha is a skeletal troll sitting on the ground and drinking by herself in the western Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -6910,7 +6763,7 @@ NS.RegisterNamedMob(128841, {
 -- === END: 128841 ===
 
 -- === ENTRY: 128741 ===
--- generated: fed24e2452b5
+-- generated: a94029fce484
 NS.RegisterNamedMob(128741, {
     name = "Blackeye Gunt",
     subtitle = "Skeletal troll",
@@ -6926,7 +6779,6 @@ NS.RegisterNamedMob(128741, {
     summary = [=[
         Blackeye Gunt is a skeletal troll conversing with Sek'thun next to a pile of crates in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -6971,7 +6823,7 @@ NS.RegisterNamedMob(128741, {
 -- === END: 128741 ===
 
 -- === ENTRY: 128723 ===
--- generated: da69c5dca584
+-- generated: 05f1fc3c7e11
 NS.RegisterNamedMob(128723, {
     name = "Grunka (skeleton)",
     subtitle = "Skeletal troll",
@@ -6985,7 +6837,6 @@ NS.RegisterNamedMob(128723, {
         { "Status", "Killable" },
     },
     summary = [=[Grunka is a skeletal troll located in the southern Port of Zem'lan in Vol'dun, along with Thunka.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -7032,7 +6883,7 @@ NS.RegisterNamedMob(128723, {
 -- === END: 128723 ===
 
 -- === ENTRY: 128869 ===
--- generated: 248e03ac9253
+-- generated: 870974900ffb
 NS.RegisterNamedMob(128869, {
     name = "Coxswain Growna",
     subtitle = "Skeletal troll",
@@ -7048,7 +6899,6 @@ NS.RegisterNamedMob(128869, {
     summary = [=[
         Coxswain Growna is a skeletal troll kneeling in front of a building that formerly served as Pirate-King Zem'lan's throne room in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -7093,7 +6943,7 @@ NS.RegisterNamedMob(128869, {
 -- === END: 128869 ===
 
 -- === ENTRY: 128826 ===
--- generated: 543acbfabef7
+-- generated: 13ca903b74ba
 NS.RegisterNamedMob(128826, {
     name = "Blindeye Gwanma",
     subtitle = "Skeletal troll",
@@ -7109,7 +6959,6 @@ NS.RegisterNamedMob(128826, {
     summary = [=[
         Blindeye Gwanma is a skeletal troll located on the seafloor beneath the central dock in the Port of Zem'lan in Vol'dun, brandishing his spear. A Sandshell Sea Turtle constantly swims in the area around him; whenever it gets too close, Gwanma runs over to and pokes it with his spear to drive it away momentarily.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -7159,7 +7008,7 @@ NS.RegisterNamedMob(128826, {
 -- === END: 128826 ===
 
 -- === ENTRY: 128299 ===
--- generated: 2c98ce33ff8e
+-- generated: 1248305790fe
 NS.RegisterNamedMob(128299, {
     name = "Captain Gulnaku",
     subtitle = "Skeletal troll",
@@ -7175,7 +7024,6 @@ NS.RegisterNamedMob(128299, {
     summary = [=[
         Captain Gulnaku is a skeletal troll guarding a personal treasure chest on the west side of the western dock in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269996,
@@ -7212,7 +7060,7 @@ NS.RegisterNamedMob(128299, {
 -- === END: 128299 ===
 
 -- === ENTRY: 133924 ===
--- generated: 4f2d98c75bcb
+-- generated: e5214b1ebd77
 NS.RegisterNamedMob(133924, {
     name = "Gozda'kun the Slaver",
     subtitle = "Sand troll · Sandfury tribe",
@@ -7229,7 +7077,6 @@ NS.RegisterNamedMob(133924, {
     summary = [=[
         Gozda'kun the Slaver is the leader of the Sandfury troll bandits at the Sandfury Hideout in Vol'dun. A sadistic slaver, he leads the Sandfury attack on the Goldtusk Inn, causing Rhan'ka to later ask adventurers to kill him. At the hideout, he can be seen throwing spears at a group of Kidnapped Mind Slaves while verbally taunting them, in addition to yelling commands to his fellow Sandfury. When Gozda'kun is killed, the vulpera mind slaves are freed and run away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38051,
@@ -7292,7 +7139,7 @@ NS.RegisterNamedMob(128448, {
 -- === END: 128448 ===
 
 -- === ENTRY: 136691 ===
--- generated: 2a2e636aa4d1
+-- generated: 11912dd4b8d4
 NS.RegisterNamedMob(136691, {
     name = "Toe-Taker Jakko",
     subtitle = "Skeletal troll",
@@ -7308,7 +7155,6 @@ NS.RegisterNamedMob(136691, {
     summary = [=[
         Toe-Taker Jakko is a skeletal troll conversing with Sacker Bhatgo in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -7353,7 +7199,7 @@ NS.RegisterNamedMob(136691, {
 -- === END: 136691 ===
 
 -- === ENTRY: 128765 ===
--- generated: c8667128ae68
+-- generated: d6809faa1ee0
 NS.RegisterNamedMob(128765, {
     name = "Hana'shi",
     subtitle = "Skeletal troll",
@@ -7369,7 +7215,6 @@ NS.RegisterNamedMob(128765, {
     summary = [=[
         Hana'shi is a skeletal troll sleeping next to a bottle of Zem'lan Blackeye Brew in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -7414,7 +7259,7 @@ NS.RegisterNamedMob(128765, {
 -- === END: 128765 ===
 
 -- === ENTRY: 128862 ===
--- generated: cf92380e5f28
+-- generated: 7b7aa5b235af
 NS.RegisterNamedMob(128862, {
     name = "Smuggler Hemalu",
     subtitle = "Skeletal troll",
@@ -7430,7 +7275,6 @@ NS.RegisterNamedMob(128862, {
     summary = [=[
         Smuggler Hemalu is a skeletal troll kneeling among several crates near the western dock in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -7475,7 +7319,7 @@ NS.RegisterNamedMob(128862, {
 -- === END: 128862 ===
 
 -- === ENTRY: 136340 ===
--- generated: c24b830e8910
+-- generated: 892d8f110c05
 NS.RegisterNamedMob(136340, {
     name = "Relic Hunter Hazaak",
     subtitle = "Sethrak · Faithless",
@@ -7490,7 +7334,6 @@ NS.RegisterNamedMob(136340, {
         { "Status", "Killable" },
     },
     summary = [=[Relic Hunter Hazaak is a sethrak vignette located in Zul'Ahjin in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258889,
@@ -7535,7 +7378,7 @@ NS.RegisterNamedMob(136340, {
 -- === END: 136340 ===
 
 -- === ENTRY: 124648 ===
--- generated: 84258b89793d
+-- generated: b9f8b23760f8
 NS.RegisterNamedMob(124648, {
     name = "Boatswain Hendricks",
     subtitle = "Human · Ashvane Trading Company",
@@ -7552,7 +7395,6 @@ NS.RegisterNamedMob(124648, {
     summary = [=[
         Boatswain Hendricks is a member of the Ashvane Trading Company located in the eastern part of the Ashvane Encampment in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271806,
@@ -7619,7 +7461,7 @@ NS.RegisterNamedMob(129856, {
 -- === END: 129856 ===
 
 -- === ENTRY: 129848 ===
--- generated: b0fc018b3209
+-- generated: 8236d9fa1bb4
 NS.RegisterNamedMob(129848, {
     name = "Fangcaller Hrillik",
     subtitle = "Sethrak · Faithless",
@@ -7636,7 +7478,6 @@ NS.RegisterNamedMob(129848, {
     summary = [=[
         Fangcaller Hrillik is a Faithless sethrak commander normally found circling above Rakjan's Peak in Vol'dun on the back of his pterrordax mount. He and his mount can be pulled to the ground in Forced Grounding.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256209,
@@ -7674,7 +7515,7 @@ NS.RegisterNamedMob(129848, {
 -- === END: 129848 ===
 
 -- === ENTRY: 139164 ===
--- generated: 43d2c34d655f
+-- generated: aacea9488e56
 NS.RegisterNamedMob(139164, {
     name = "Captain Hartford",
     subtitle = "Human · Ashvane Trading Company",
@@ -7691,7 +7532,6 @@ NS.RegisterNamedMob(139164, {
     summary = [=[
         Captain Hartford is a member of the Ashvane Trading Company and the commander of The Siren's Call in Vol'dun. Randall Redmond asks adventurers to murder Hartford in exchange for the code to the captain's lockbox. Redmond claims that this is because he plans on deserting the company and will be hunted down by Hartford should he find out but after Hartford's death, Redmond admits that it was actually so that he could climb the ranks of the company and take Hartford's place as the captain of The Siren's Call.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271440,
@@ -7734,7 +7574,7 @@ NS.RegisterNamedMob(139164, {
 -- === END: 139164 ===
 
 -- === ENTRY: 129180 ===
--- generated: a4eb6d1ad841
+-- generated: fd9b5360d703
 NS.RegisterNamedMob(129180, {
     name = "Warbringer Hozzik",
     subtitle = "Sethrak · Faithless",
@@ -7749,7 +7589,6 @@ NS.RegisterNamedMob(129180, {
         { "Status", "Killable" },
     },
     summary = [=[Warbringer Hozzik is a sethrak vignette located in the Temple Incursion in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260886,
@@ -7798,7 +7637,7 @@ NS.RegisterNamedMob(129180, {
 -- === END: 129180 ===
 
 -- === ENTRY: 128796 ===
--- generated: 07be28db169b
+-- generated: 92396aae05bd
 NS.RegisterNamedMob(128796, {
     name = "Hula'mon",
     subtitle = "Skeletal troll",
@@ -7816,7 +7655,6 @@ NS.RegisterNamedMob(128796, {
 
         A Vision of Hula'mon appears during The First Time I Died as one of the pirates who gathered at the Cursed Altar of Zem'lan to witness the ritual in which Pirate-King Zem'lan cursed his crew into skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -7861,7 +7699,7 @@ NS.RegisterNamedMob(128796, {
 -- === END: 128796 ===
 
 -- === ENTRY: 138292 ===
--- generated: 71ecbd9d994f
+-- generated: f133bf4a488a
 NS.RegisterNamedMob(138292, {
     name = "Inner Demon (Vol'dun)",
     subtitle = "Named Creature",
@@ -7875,7 +7713,6 @@ NS.RegisterNamedMob(138292, {
     summary = [=[
         The Inner Demon spawns after meditating at the Shrine of Thunder at the Eternal Spring in Vol'dun during Cleanse the Mind. Visually, it is a red-tinted, translucent copy of the player character's model.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272347,
@@ -7898,7 +7735,7 @@ NS.RegisterNamedMob(138292, {
 -- === END: 138292 ===
 
 -- === ENTRY: general_jakrazet ===
--- generated: c7914a117da1
+-- generated: e2ad743ba0c0
 NS.RegisterNamedMob("general_jakrazet", {
     name = "General Jakra'zet",
     subtitle = "Sand troll · Sandfury tribe,\nFaithless (as ally)",
@@ -7915,7 +7752,6 @@ NS.RegisterNamedMob("general_jakrazet", {
     summary = [=[
         General Jakra'zet is a sand troll member of the Zanchuli Council. A decorated Sandfury soldier, Jakra'zet joined the coalition of forces under the banner of the Prophet Zul during the Pandaria campaign. Eventually, Zul petitioned to promote Jakra'zet to the role of general of the Zandalari army. Under Zul's instructions, he conspired with the Faithless in Vol'dun to bring back Mythrax the Unraveler.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274284,
@@ -8001,7 +7837,7 @@ NS.RegisterNamedMob("general_jakrazet", {
 -- === END: general_jakrazet ===
 
 -- === ENTRY: 129507 ===
--- generated: 5c5a262f9102
+-- generated: 930f55147159
 NS.RegisterNamedMob(129507, {
     name = "Specter of Jam'jen",
     subtitle = "Troll spectre",
@@ -8017,7 +7853,6 @@ NS.RegisterNamedMob(129507, {
     summary = [=[
         The Specter of Jam'jen is a troll spectre located inside a storehouse on the eastern side of the Court of Zak'rajan in Vol'dun, among several sethrak corpses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271007,
@@ -8054,7 +7889,7 @@ NS.RegisterNamedMob(129507, {
 -- === END: 129507 ===
 
 -- === ENTRY: horde_scout_voldun ===
--- generated: 453552ca3b90
+-- generated: e84b8a344427
 NS.RegisterNamedMob("horde_scout_voldun", {
     name = "Horde Scout (Vol'dun)",
     subtitle = "Named Creature",
@@ -8066,7 +7901,6 @@ NS.RegisterNamedMob("horde_scout_voldun", {
         { "Status", "Killable" },
     },
     summary = [=[Horde Scouts are tauren, Forsaken, goblin, and blood elf scouts located in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274090,
@@ -8108,7 +7942,7 @@ NS.RegisterNamedMob("horde_scout_voldun", {
 -- === END: horde_scout_voldun ===
 
 -- === ENTRY: 136689 ===
--- generated: 67b962aa5ccb
+-- generated: bb4efc12b199
 NS.RegisterNamedMob(136689, {
     name = "Gunner Khudal",
     subtitle = "Skeletal troll",
@@ -8124,7 +7958,6 @@ NS.RegisterNamedMob(136689, {
     summary = [=[
         Gunner Khudal is a skeletal troll who walks around the southern end of the western dock in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -8171,7 +8004,7 @@ NS.RegisterNamedMob(136689, {
 -- === END: 136689 ===
 
 -- === ENTRY: 174205 ===
--- generated: 5913227f6f34
+-- generated: a800360090c9
 NS.RegisterNamedMob(174205, {
     name = "Skycaller Jorthok",
     subtitle = "Sethrak · Faithless",
@@ -8186,7 +8019,6 @@ NS.RegisterNamedMob(174205, {
         { "Status", "Killable" },
     },
     summary = [=[Skycaller Jorthok is a sethrak located at Skycallers' Spire in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258889,
@@ -8250,7 +8082,7 @@ NS.RegisterNamedMob(123826, {
 -- === END: 123826 ===
 
 -- === ENTRY: 128733 ===
--- generated: 0adb0fde1226
+-- generated: ebf6a103794b
 NS.RegisterNamedMob(128733, {
     name = "Kana (skeleton)",
     subtitle = "Skeletal troll",
@@ -8266,7 +8098,6 @@ NS.RegisterNamedMob(128733, {
     summary = [=[
         Kana is a skeletal troll sleeping in Innkeeper Rakakan's inn in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -8311,7 +8142,7 @@ NS.RegisterNamedMob(128733, {
 -- === END: 128733 ===
 
 -- === ENTRY: 128873 ===
--- generated: 41fa88446c54
+-- generated: 1d1c7214da64
 NS.RegisterNamedMob(128873, {
     name = "First Mate Kiffa",
     subtitle = "Skeletal troll",
@@ -8327,7 +8158,6 @@ NS.RegisterNamedMob(128873, {
     summary = [=[
         First Mate Kiffa is a skeletal troll located next to Captain Zhonga in the northwestern Port of Zem'lan in Vol'dun, overlooking a pile of Freshly Dug Sand and some Slaughtered Vulpera.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -8372,7 +8202,7 @@ NS.RegisterNamedMob(128873, {
 -- === END: 128873 ===
 
 -- === ENTRY: emperor_korthek ===
--- generated: fa339df624a3
+-- generated: 0b3d69e60915
 NS.RegisterNamedMob("emperor_korthek", {
     name = "Emperor Korthek",
     subtitle = "Sethrak · Faithless",
@@ -8389,7 +8219,6 @@ NS.RegisterNamedMob("emperor_korthek", {
     summary = [=[
         Emperor Korthek is the self-proclaimed ruler of the Faithless sethrak. He was once one of the Keepers entrusted to protect Mythrax the Unraveler's tomb of Atul'Aman, and he and Keeper Vorrik co-ruled the sethrak. However, Korthek eventually grew powerhungry, created the Faithless, declared himself emperor, and allied with General Jakra'zet in an effort to resurrect Mythrax and use him to conquer all of Zandalar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260886,
@@ -8441,7 +8270,7 @@ NS.RegisterNamedMob("emperor_korthek", {
 -- === END: emperor_korthek ===
 
 -- === ENTRY: 123813 ===
--- generated: 09940766acbe
+-- generated: 6d9951d5475f
 NS.RegisterNamedMob(123813, {
     name = "Jungleweb Crawler",
     subtitle = "Tarantula",
@@ -8455,7 +8284,6 @@ NS.RegisterNamedMob(123813, {
         { "Status", "Killable" },
     },
     summary = [=[Jungleweb Crawlers are tarantulas located on the Terrace of the Fang in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -8482,7 +8310,7 @@ NS.RegisterNamedMob(123813, {
 -- === END: 123813 ===
 
 -- === ENTRY: 128686 ===
--- generated: efad2a307cb8
+-- generated: bb081a11c659
 NS.RegisterNamedMob(128686, {
     name = "Kamid the Trapper",
     subtitle = "Sethrak · Faithless",
@@ -8499,7 +8327,6 @@ NS.RegisterNamedMob(128686, {
     summary = [=[
         Kamid the Trapper is a sethrak vignette located in a cave high up in Dead Man's Pass in Vol'dun. A Zandalari Exile is hanging in front of the entrance, and several Bonebeak Fledglings are seen around the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261773,
@@ -8548,7 +8375,7 @@ NS.RegisterNamedMob(128686, {
 -- === END: 128686 ===
 
 -- === ENTRY: kidnapped_mind_slave ===
--- generated: 18b2726eadc1
+-- generated: a9afd9e43752
 NS.RegisterNamedMob("kidnapped_mind_slave", {
     name = "Kidnapped Mind Slave",
     subtitle = "Named Creature",
@@ -8562,7 +8389,6 @@ NS.RegisterNamedMob("kidnapped_mind_slave", {
     summary = [=[
         Kidnapped Mind Slaves are vulpera and Zandalari trolls being mind-controlled by Sandfury Mindthieves in the Sandfury Hideout in Vol'dun. Some are being forced to fight each other for the entertainment of Sandfury Bandits, while Gozda'kun the Slaver uses another group of Mind Slaves (living and dead both) as targets to throw spears at. If a Mindthief is attacked, the Mind Slaves under their control will turn and attack the player, but if the Mindthief is killed, the slaves will immediately turn , attack and kill any other nearby Sandfury trolls, and then run away into the desert and despawn. Similarly, Gozda'kun's Mind Slaves will turn friendly and flee as soon as the Slaver is killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270982,
@@ -8591,7 +8417,7 @@ NS.RegisterNamedMob("kidnapped_mind_slave", {
 -- === END: kidnapped_mind_slave ===
 
 -- === ENTRY: 134408 ===
--- generated: 731f1911caf0
+-- generated: 7494bb4827dc
 NS.RegisterNamedMob(134408, {
     name = "Foreman Jethek",
     subtitle = "Sethrak · Faithless",
@@ -8606,7 +8432,6 @@ NS.RegisterNamedMob(134408, {
         { "Status", "Killable" },
     },
     summary = [=[Foreman Jethek is a sethrak that wanders around central Zul'Ahjin in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261477,
@@ -8666,7 +8491,7 @@ NS.RegisterNamedMob(134713, {
 -- === END: 134713 ===
 
 -- === ENTRY: 128738 ===
--- generated: 69be76a82345
+-- generated: ed048692cbdf
 NS.RegisterNamedMob(128738, {
     name = "Useless Krak",
     subtitle = "Skeletal troll",
@@ -8682,7 +8507,6 @@ NS.RegisterNamedMob(128738, {
     summary = [=[
         Useless Krak is a skeletal troll located in the central Port of Zem'lan in Vol'dun, drinking with Vinchanta the Unsteady next to a Souldrained Refugee. A bottle of Zem'lan Blackeye Brew is sitting between them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -8727,7 +8551,7 @@ NS.RegisterNamedMob(128738, {
 -- === END: 128738 ===
 
 -- === ENTRY: 128744 ===
--- generated: 0bd0a3c29bad
+-- generated: 1d587d1d0b96
 NS.RegisterNamedMob(128744, {
     name = "Jammo",
     subtitle = "Skeletal troll",
@@ -8743,7 +8567,6 @@ NS.RegisterNamedMob(128744, {
     summary = [=[
         Jammo is a skeletal troll conversing with Quartermaster Gran in a large alcove in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -8788,7 +8611,7 @@ NS.RegisterNamedMob(128744, {
 -- === END: 128744 ===
 
 -- === ENTRY: 136341 ===
--- generated: 748a2d16524b
+-- generated: 2e5cbf6d7f0c
 NS.RegisterNamedMob(136341, {
     name = "Jungleweb Hunter",
     subtitle = "Tarantula",
@@ -8804,7 +8627,6 @@ NS.RegisterNamedMob(136341, {
     summary = [=[
         The Jungleweb Hunter is a tarantula vignette located at the southern end of the Terrace of the Fang in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272242,
@@ -8838,7 +8660,7 @@ NS.RegisterNamedMob(136341, {
 -- === END: 136341 ===
 
 -- === ENTRY: 128839 ===
--- generated: 7bf1d56a96a2
+-- generated: e9afb440be32
 NS.RegisterNamedMob(128839, {
     name = "Khulena the Mute",
     subtitle = "Skeletal troll",
@@ -8854,7 +8676,6 @@ NS.RegisterNamedMob(128839, {
     summary = [=[
         Khulena the Mute is a skeletal troll sitting on the edge of western dock in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -8899,7 +8720,7 @@ NS.RegisterNamedMob(128839, {
 -- === END: 128839 ===
 
 -- === ENTRY: 128794 ===
--- generated: 06fe1b0f3fc7
+-- generated: 2d76075c76e2
 NS.RegisterNamedMob(128794, {
     name = "Lookout Jumgan",
     subtitle = "Skeletal troll",
@@ -8915,7 +8736,6 @@ NS.RegisterNamedMob(128794, {
     summary = [=[
         Lookout Jumgan is a skeletal troll located at the top of the southwestern stairs near the central dock in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -8991,7 +8811,7 @@ NS.RegisterNamedMob(137167, {
 -- === END: 137167 ===
 
 -- === ENTRY: 129283 ===
--- generated: 60c7cd4d03e2
+-- generated: 98c1225a3309
 NS.RegisterNamedMob(129283, {
     name = "Jumbo Sandsnapper",
     subtitle = "Crab",
@@ -9007,7 +8827,6 @@ NS.RegisterNamedMob(129283, {
     summary = [=[
         The Jumbo Sandsnapper is a crab vignette that floats around in an underwater bubble near the shore in southern Vol'dun, between the Port of Zem'lan and Deadwood Cove.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274360,
@@ -9044,7 +8863,7 @@ NS.RegisterNamedMob(129283, {
 -- === END: 129283 ===
 
 -- === ENTRY: 128786 ===
--- generated: 962b89d73de3
+-- generated: a752bc88b1d0
 NS.RegisterNamedMob(128786, {
     name = "Robba Klobba",
     subtitle = "Skeletal troll",
@@ -9060,7 +8879,6 @@ NS.RegisterNamedMob(128786, {
     summary = [=[
         Robba Klobba is a skeletal troll that roams back and forth between two piles of Souldrained Refugees in the southern Port of Zem'lan in Vol'dun. When she reaches one pile, she will stop and laugh for a moment before walking back to the other.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -9105,7 +8923,7 @@ NS.RegisterNamedMob(128786, {
 -- === END: 128786 ===
 
 -- === ENTRY: 128801 ===
--- generated: e3cb1cc6890c
+-- generated: e800585288c2
 NS.RegisterNamedMob(128801, {
     name = "Tamer Khuwaza",
     subtitle = "Skeletal troll",
@@ -9121,7 +8939,6 @@ NS.RegisterNamedMob(128801, {
     summary = [=[
         Tamer Khuwaza is a skeletal troll located in the northwestern Port of Zem'lan in Vol'dun with a Soulspitter Cobra, near a Tiki Target.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -9193,7 +9010,7 @@ NS.RegisterNamedMob(133904, {
 -- === END: 133904 ===
 
 -- === ENTRY: 136936 ===
--- generated: 2f186ad5848b
+-- generated: 49b1ffa18dc2
 NS.RegisterNamedMob(136936, {
     name = "Krolusk Packbeast",
     subtitle = "Krolusk · Faithless",
@@ -9210,7 +9027,6 @@ NS.RegisterNamedMob(136936, {
     summary = [=[
         Krolusk Packbeasts are krolusks located in Shatterstone Harbor in Vol'dun prior to the Alliance's takeover of the port. They can only be seen by Alliance players that have yet to complete Ooh Rah!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86606,
@@ -9228,7 +9044,7 @@ NS.RegisterNamedMob(136936, {
 -- === END: 136936 ===
 
 -- === ENTRY: 128828 ===
--- generated: d0439ecaaa9b
+-- generated: deb06fc277c5
 NS.RegisterNamedMob(128828, {
     name = "Kuzzambi of the Deep",
     subtitle = "Skeletal troll",
@@ -9244,7 +9060,6 @@ NS.RegisterNamedMob(128828, {
     summary = [=[
         Kuzzambi of the Deep is a skeletal troll located underwater between the western and central docks in the Port of Zem'lan in Vol'dun. She alternates between sitting on top of a rock and looking off into the deeper ocean and walking over to and inspecting a nearby pile of crates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -9314,7 +9129,7 @@ NS.RegisterNamedMob(130270, {
 -- === END: 130270 ===
 
 -- === ENTRY: 135582 ===
--- generated: 7b959f83457c
+-- generated: f1adfba3d836
 NS.RegisterNamedMob(135582, {
     name = "Krolusk Sandhunter",
     subtitle = "Krolusk",
@@ -9330,7 +9145,6 @@ NS.RegisterNamedMob(135582, {
     summary = [=[
         Krolusk Sandhunters are krolusks that roam the dune areas north and east of Atul'Aman in Vol'dun. They regularly submerge themselves beneath the sand, only to emerge again to attack prey.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266164,
@@ -9365,7 +9179,7 @@ NS.RegisterNamedMob(135582, {
 -- === END: 135582 ===
 
 -- === ENTRY: 130443 ===
--- generated: c5f15cf24ed5
+-- generated: 3b0fba19d1c9
 NS.RegisterNamedMob(130443, {
     name = "Hivemother Kraxi",
     subtitle = "Wasp",
@@ -9381,7 +9195,6 @@ NS.RegisterNamedMob(130443, {
     summary = [=[
         Hivemother Kraxi is a wasp vignette located in a large cave accessed from the Prickly Grove in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -9420,7 +9233,7 @@ NS.RegisterNamedMob(130443, {
 -- === END: 130443 ===
 
 -- === ENTRY: 128714 ===
--- generated: bd70a12837e4
+-- generated: a1b2d2b42c0d
 NS.RegisterNamedMob(128714, {
     name = "Kuntho",
     subtitle = "Skeletal troll",
@@ -9436,7 +9249,6 @@ NS.RegisterNamedMob(128714, {
     summary = [=[
         Kuntho is a skeletal troll located next to a toppled building in the northeastern outskirts of the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -9511,7 +9323,7 @@ NS.RegisterNamedMob(139361, {
 -- === END: 139361 ===
 
 -- === ENTRY: 130415 ===
--- generated: 2dfd5ef33330
+-- generated: 5ff8c5b56103
 NS.RegisterNamedMob(130415, {
     name = "Krolusk Warcrawler",
     subtitle = "Krolusk · Faithless",
@@ -9529,7 +9341,6 @@ NS.RegisterNamedMob(130415, {
     summary = [=[
         Krolusk Warcrawlers are krolusks located at the Sandscar Breach in Zuldazar as well as in Shatterstone Harbor in Vol'dun prior to the Alliance's takeover of the port. In the latter, they are used as mounts by Sethrak Battle Riders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255595,
@@ -9568,7 +9379,7 @@ NS.RegisterNamedMob(130415, {
 -- === END: 130415 ===
 
 -- === ENTRY: 126627 ===
--- generated: daad4adfed3c
+-- generated: d012cdaebee7
 NS.RegisterNamedMob(126627, {
     name = "Lost Alpaca",
     subtitle = "Alpaca",
@@ -9585,7 +9396,6 @@ NS.RegisterNamedMob(126627, {
     summary = [=[
         Lost Alpacas are alpacas that roam in a large area northeast of the Port of Zem'lan in Vol'dun. They're escapees from Mugjabu's herd at the Scorched Sands Outpost. The one stationed at Deadwood Cove is unattackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270381,
@@ -9606,7 +9416,7 @@ NS.RegisterNamedMob(126627, {
 -- === END: 126627 ===
 
 -- === ENTRY: 134745 ===
--- generated: 1ed8ed50191d
+-- generated: fbbc9b81951c
 NS.RegisterNamedMob(134745, {
     name = "Skycarver Krakit",
     subtitle = "Sethrak · Faithless",
@@ -9626,7 +9436,6 @@ NS.RegisterNamedMob(134745, {
 
         He was encountered by Horde champions when they rescued the captured vulpera Dust.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261792,
@@ -9679,7 +9488,7 @@ NS.RegisterNamedMob(134745, {
 -- === END: 134745 ===
 
 -- === ENTRY: 133234 ===
--- generated: 84d8b9abbb73
+-- generated: 3bec4e6a2596
 NS.RegisterNamedMob(133234, {
     name = "Krolusk Dunemite",
     subtitle = "Krolusk",
@@ -9694,7 +9503,6 @@ NS.RegisterNamedMob(133234, {
         { "Status", "Killable" },
     },
     summary = [=[Krolusk Dunemites are krolusks following Saltspine Krolusks in the Brine Basin in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261711,
@@ -9721,7 +9529,7 @@ NS.RegisterNamedMob(133234, {
 -- === END: 133234 ===
 
 -- === ENTRY: 128827 ===
--- generated: 94680edbdfa3
+-- generated: 38fafe0a08d3
 NS.RegisterNamedMob(128827, {
     name = "Lookout Kuzu'juzu",
     subtitle = "Skeletal troll",
@@ -9737,7 +9545,6 @@ NS.RegisterNamedMob(128827, {
     summary = [=[
         Lookout Kuzu'juzu is a skeletal troll located on the west side of the central dock in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -9782,7 +9589,7 @@ NS.RegisterNamedMob(128827, {
 -- === END: 128827 ===
 
 -- === ENTRY: 137553 ===
--- generated: 1dd2b152536a
+-- generated: 8bed95208c2f
 NS.RegisterNamedMob(137553, {
     name = "General Krathax",
     subtitle = "Sethrak · Faithless",
@@ -9799,7 +9606,6 @@ NS.RegisterNamedMob(137553, {
     summary = [=[
         General Krathax is a sethrak who appears at or in the Blistering Wastes in Vol'dun while the world quest Azerite Mining (Vol'dun) is available. He is seen using a group of Vulpera Slaves to mine a large Azerite crystal, and he appears to be the leader of the Faithless' Azerite mining operations in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -9841,7 +9647,7 @@ NS.RegisterNamedMob(137553, {
 -- === END: 137553 ===
 
 -- === ENTRY: krolusk_dunecrawler ===
--- generated: 3bcbdba413d0
+-- generated: bc445b0571d0
 NS.RegisterNamedMob("krolusk_dunecrawler", {
     name = "Krolusk Dunecrawler",
     subtitle = "Krolusk",
@@ -9855,7 +9661,6 @@ NS.RegisterNamedMob("krolusk_dunecrawler", {
         { "Status", "Killable" },
     },
     summary = [=[Krolusk Dunecrawlers are krolusks located all over Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255595,
@@ -9950,7 +9755,7 @@ NS.RegisterNamedMob(138794, {
 -- === END: 138794 ===
 
 -- === ENTRY: 128753 ===
--- generated: 338b5cdc0984
+-- generated: a92f7a24916a
 NS.RegisterNamedMob(128753, {
     name = "Kulaka the Sharp",
     subtitle = "Skeletal troll",
@@ -9966,7 +9771,6 @@ NS.RegisterNamedMob(128753, {
     summary = [=[
         Kulaka the Sharp is a skeletal troll standing on top of a wall in the northern Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -10013,7 +9817,7 @@ NS.RegisterNamedMob(128753, {
 -- === END: 128753 ===
 
 -- === ENTRY: 128829 ===
--- generated: cae34773f86c
+-- generated: 9bcee1ee0eac
 NS.RegisterNamedMob(128829, {
     name = "Kwanuhna the Scavenger",
     subtitle = "Skeletal troll",
@@ -10029,7 +9833,6 @@ NS.RegisterNamedMob(128829, {
     summary = [=[
         Kwanuhna the Scavenger is a skeletal troll who walks around inspecting various underwater piles of crates between the western and central docks in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -10079,7 +9882,7 @@ NS.RegisterNamedMob(128829, {
 -- === END: 128829 ===
 
 -- === ENTRY: 138124 ===
--- generated: 0ed40ba59b6f
+-- generated: 7e138f5914a1
 NS.RegisterNamedMob(138124, {
     name = "Mojambo",
     subtitle = "Zandalari troll",
@@ -10098,7 +9901,6 @@ NS.RegisterNamedMob(138124, {
 
         While the adventurer helps Razgaji's outcasts make various preparations, Mojambo allies with another gang led by Tongo. Razgaji sends the hero to steal various supplies from Tongo's crew and kill Tongo himself, since if Mojambo expects reinforcements that will never arrive, it could give Razgaji's outcasts an advantage in the coming battle. Just as the adventurer finishes arming the outpost's outcasts using weapons taken from Tongo's crew, Mojambo and his henchmons attack the arena. The adventurer uses Tongo's severed head to challenge Mojambo to a duel and succeeds in killing the troll, causing Mojambo's thugs to flee and thus saving the outpost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261712,
@@ -10140,7 +9942,7 @@ NS.RegisterNamedMob(138124, {
 -- === END: 138124 ===
 
 -- === ENTRY: 145148 ===
--- generated: 223e5a904f06
+-- generated: e678d46a49ef
 NS.RegisterNamedMob(145148, {
     name = "Chief Expedition Officer McCormick",
     subtitle = "Dwarf · Venture Company",
@@ -10157,7 +9959,6 @@ NS.RegisterNamedMob(145148, {
     summary = [=[
         Chief Expedition Officer McCormick is a dwarf located in Vol'dun. He is a member of the Venture Company who led an expedition into this desert region. At some point, the expedition got attacked by Faithless Trappers, and his shredder got damaged during the fight. Furthermore, McCormick had his lackeys kill Dataguru Gryzix and steal the Encrypted Ub3r-Spanner Schematic from him. He was later confronted by the engineer adventurer that Dataguru had been helping out to decrypt the schematic and defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294649,
@@ -10182,7 +9983,7 @@ NS.RegisterNamedMob(145148, {
 -- === END: 145148 ===
 
 -- === ENTRY: 129506 ===
--- generated: dc123474ab41
+-- generated: 9252a43e9cae
 NS.RegisterNamedMob(129506, {
     name = "Specter of Mugabu",
     subtitle = "Troll spectre",
@@ -10198,7 +9999,6 @@ NS.RegisterNamedMob(129506, {
     summary = [=[
         The Specter of Mugabu is a troll spectre located inside a storehouse in the northwestern corner of the Court of Zak'rajan in Vol'dun, performing some kind of magic on an inanimate Zandalari golem.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271007,
@@ -10235,7 +10035,7 @@ NS.RegisterNamedMob(129506, {
 -- === END: 129506 ===
 
 -- === ENTRY: 128418 ===
--- generated: 5d75cc2bd562
+-- generated: ac7628b41dac
 NS.RegisterNamedMob(128418, {
     name = "Overseer Morrison",
     subtitle = "Human · Ashvane Trading Company",
@@ -10252,7 +10052,6 @@ NS.RegisterNamedMob(128418, {
     summary = [=[
         Overseer Morrison is a member of the Ashvane Trading Company who oversees the Azerite-mining operation in the Redrock Mines in Vol'dun. She holds a master key that can open any lock in the surrounding compound. She is constantly yelling at the vulpera captives in the mine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269996,
@@ -10318,7 +10117,7 @@ NS.RegisterNamedMob(128675, {
 -- === END: 128675 ===
 
 -- === ENTRY: 138923 ===
--- generated: 1b4eabce91a6
+-- generated: cfbc3b871347
 NS.RegisterNamedMob(138923, {
     name = "Malfunctioning Golem",
     subtitle = "Zandalari golem",
@@ -10334,7 +10133,6 @@ NS.RegisterNamedMob(138923, {
     summary = [=[
         The Malfunctioning Golem is a Zandalari golem that runs erratically around a shallow pool of water in the eastern part of the Bone Pit in Vol'dun. When it is destroyed, a group of Released Spirits emerge from it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270993,
@@ -10365,7 +10163,7 @@ NS.RegisterNamedMob(138923, {
 -- === END: 138923 ===
 
 -- === ENTRY: 128830 ===
--- generated: 1c8fb49a4f45
+-- generated: 1c060fc1aef5
 NS.RegisterNamedMob(128830, {
     name = "Mugambi",
     subtitle = "Skeletal troll",
@@ -10381,7 +10179,6 @@ NS.RegisterNamedMob(128830, {
     summary = [=[
         Mugambi is a skeletal troll sitting on the south side of the western dock in the Port of Zem'lan in Vol'dun, eating.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -10431,7 +10228,7 @@ NS.RegisterNamedMob(128830, {
 -- === END: 128830 ===
 
 -- === ENTRY: 128859 ===
--- generated: c868683343bd
+-- generated: 8f84adbad71b
 NS.RegisterNamedMob(128859, {
     name = "Master Bos'n Maalzahn",
     subtitle = "Skeletal troll",
@@ -10447,7 +10244,6 @@ NS.RegisterNamedMob(128859, {
     summary = [=[
         Master Bos'n Maalzahn is a skeletal troll overseeing a large underwater stash of crates between the western and central docks in the Port of Zem'lan in Vol'dun. Jublaya Four-Fingers, Rigger Unjaazi, and Zalnon'mak transport crates between the stash and a smaller pile on the shore, while Rigger Balajai and Seshu the Slave carry crates between Maalzahn's stash and another pile farther out into the sea.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -10497,7 +10293,7 @@ NS.RegisterNamedMob(128859, {
 -- === END: 128859 ===
 
 -- === ENTRY: 128348 ===
--- generated: 8942d9e22eb6
+-- generated: 387b8b56453f
 NS.RegisterNamedMob(128348, {
     name = "Mindless Exile",
     subtitle = "Named Creature",
@@ -10511,7 +10307,6 @@ NS.RegisterNamedMob(128348, {
     summary = [=[
         Mindless Exiles are dire troll zombies that wander around the northern outskirts of the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270469,
@@ -10525,7 +10320,7 @@ NS.RegisterNamedMob(128348, {
 -- === END: 128348 ===
 
 -- === ENTRY: morfani_the_exile ===
--- generated: fb40dab1e302
+-- generated: 33c8ec7b99ff
 NS.RegisterNamedMob("morfani_the_exile", {
     name = "Mor'fani the Exile",
     subtitle = "Zandalari troll",
@@ -10541,7 +10336,6 @@ NS.RegisterNamedMob("morfani_the_exile", {
     summary = [=[
         Mor'fani the Exile is a Zandalari troll who appears inside the ruined tower on a small unnamed island off the southern coast of Vol'dun while the world quest Mor'fani the Exile (quest) is available. A recent exile, he has been terrorizing the vulpera, and both Princess Talanji and Halford Wyrmbane ask that adventurers kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265522,
@@ -10677,7 +10471,7 @@ NS.RegisterNamedMob("mythrax", {
 -- === END: mythrax ===
 
 -- === ENTRY: 134149 ===
--- generated: c79b613d64e4
+-- generated: e534f2a5877d
 NS.RegisterNamedMob(134149, {
     name = "Naga Invader",
     subtitle = "Naga",
@@ -10693,7 +10487,6 @@ NS.RegisterNamedMob(134149, {
     summary = [=[
         Naga Invaders are ghostly naga seen in the spirit realm version of the Terrace of the Fang in Vol'dun during The Curse of Mepjila, fighting Temple Defenders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -10707,7 +10500,7 @@ NS.RegisterNamedMob(134149, {
 -- === END: 134149 ===
 
 -- === ENTRY: 144366 ===
--- generated: b904a03e783e
+-- generated: 417407e43f7c
 NS.RegisterNamedMob(144366, {
     name = "Luminous Grouper",
     subtitle = "Grouper",
@@ -10721,7 +10514,6 @@ NS.RegisterNamedMob(144366, {
         { "Status", "Killable" },
     },
     summary = [=[Luminous Groupers are groupers located off the coast of Vol'dun and Zuldazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117892,
@@ -10735,7 +10527,7 @@ NS.RegisterNamedMob(144366, {
 -- === END: 144366 ===
 
 -- === ENTRY: 134557 ===
--- generated: 8753140339e0
+-- generated: f385033fca0e
 NS.RegisterNamedMob(134557, {
     name = "Maimed Krolusk",
     subtitle = "Krolusk · Faithless",
@@ -10752,7 +10544,6 @@ NS.RegisterNamedMob(134557, {
     summary = [=[
         Maimed Krolusks are wounded krolusks standing or sleeping in pens in the western end of the Crater of Conquerors in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255595,
@@ -10772,7 +10563,7 @@ NS.RegisterNamedMob(134557, {
 -- === END: 134557 ===
 
 -- === ENTRY: 136304 ===
--- generated: c10b21e4b4c7
+-- generated: 6a799c5361ed
 NS.RegisterNamedMob(136304, {
     name = "Songstress Nahjeen",
     subtitle = "Naga · Stormcoil",
@@ -10789,7 +10580,6 @@ NS.RegisterNamedMob(136304, {
     summary = [=[
         Songstress Nahjeen is a naga siren vignette located at the eastern end of Darkwood Shoal in Vol'dun, entrancing a Tortaka Refugee.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271810,
@@ -10838,7 +10628,7 @@ NS.RegisterNamedMob(136304, {
 -- === END: 136304 ===
 
 -- === ENTRY: 128946 ===
--- generated: 61515c5134c0
+-- generated: 13e6425cef23
 NS.RegisterNamedMob(128946, {
     name = "N'raqi Eradicator",
     subtitle = "N'raqi",
@@ -10852,7 +10642,6 @@ NS.RegisterNamedMob(128946, {
         { "Status", "Killable" },
     },
     summary = [=[N'raqi Eradicators are n'raqi that roam the Fetid Crypt below Atul'Aman in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272283,
@@ -10873,7 +10662,7 @@ NS.RegisterNamedMob(128946, {
 -- === END: 128946 ===
 
 -- === ENTRY: 131633 ===
--- generated: 54c419d2b75f
+-- generated: 97561a074c37
 NS.RegisterNamedMob(131633, {
     name = "Summoner Mepjila",
     subtitle = "Naga",
@@ -10891,7 +10680,6 @@ NS.RegisterNamedMob(131633, {
 
         Hundreds of years later, the Tortaka tribe of tortollans became threatened by the Stormcoil naga and sought refuge with Kimbul. However, before he could accept new followers, the loa sent an adventurer into the spirit realm to free the captive souls of his ancient followers by slaying Mepjila's spirit and breaking her curse. The adventurer succeeded, and Kimbul's ancient followers found peace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262983,
@@ -10931,7 +10719,7 @@ NS.RegisterNamedMob(131633, {
 -- === END: 131633 ===
 
 -- === ENTRY: 145345 ===
--- generated: a319ea912d76
+-- generated: 8d82b4fd8303
 NS.RegisterNamedMob(145345, {
     name = "McCormick's Shredder",
     subtitle = "Shredder · Venture Company",
@@ -10948,7 +10736,6 @@ NS.RegisterNamedMob(145345, {
     summary = [=[
         McCormick's Shredder is a shredder located in Vol'dun. It belongs to Chief Expedition Officer McCormick and is being repaired by Venture Co. Laborers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294619,
@@ -10962,7 +10749,7 @@ NS.RegisterNamedMob(145345, {
 -- === END: 145345 ===
 
 -- === ENTRY: 128745 ===
--- generated: 9b1f57545ddf
+-- generated: 319f1c578741
 NS.RegisterNamedMob(128745, {
     name = "Oggo the Peddler",
     subtitle = "Skeletal troll",
@@ -10978,7 +10765,6 @@ NS.RegisterNamedMob(128745, {
     summary = [=[
         Oggo the Peddler is a skeletal troll standing in front of a large alcove in the Port of Zem'lan in Vol'dun, seemingly advertising an auction found inside.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -11029,7 +10815,7 @@ NS.RegisterNamedMob(128745, {
 -- === END: 128745 ===
 
 -- === ENTRY: 128832 ===
--- generated: 0cbda38dd78e
+-- generated: b53cd13d7b62
 NS.RegisterNamedMob(128832, {
     name = "Shaky Ragnan",
     subtitle = "Skeletal troll",
@@ -11045,7 +10831,6 @@ NS.RegisterNamedMob(128832, {
     summary = [=[
         Shaky Ragnan is a skeletal troll located underwater between the central and southern docks in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -11095,7 +10880,7 @@ NS.RegisterNamedMob(128832, {
 -- === END: 128832 ===
 
 -- === ENTRY: 137198 ===
--- generated: 9854d2676ed3
+-- generated: 3b407eb4b4c2
 NS.RegisterNamedMob(137198, {
     name = "Oasis Stalker",
     subtitle = "Scorpid",
@@ -11109,7 +10894,6 @@ NS.RegisterNamedMob(137198, {
         { "Status", "Killable" },
     },
     summary = [=[Oasis Stalkers are scorpids located west of Atul'Aman in Vol'dun during Wings and Stingers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270434,
@@ -11127,7 +10911,7 @@ NS.RegisterNamedMob(137198, {
 -- === END: 137198 ===
 
 -- === ENTRY: 124650 ===
--- generated: 4200eb7d2596
+-- generated: 841a334b8391
 NS.RegisterNamedMob(124650, {
     name = "First Mate Perry",
     subtitle = "Human · Ashvane Trading Company",
@@ -11144,7 +10928,6 @@ NS.RegisterNamedMob(124650, {
     summary = [=[
         First Mate Perry is a member of the Ashvane Trading Company located in the southwestern part of the Ashvane Encampment in Vol'dun, reading a map.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271806,
@@ -11188,7 +10971,7 @@ NS.RegisterNamedMob(124650, {
 -- === END: 124650 ===
 
 -- === ENTRY: 139236 ===
--- generated: 90d9fc7ae8c9
+-- generated: bab7f2b7070c
 NS.RegisterNamedMob(139236, {
     name = "Orc Peon (Vol'dun)",
     subtitle = "Orc",
@@ -11202,7 +10985,6 @@ NS.RegisterNamedMob(139236, {
         { "Status", "Killable" },
     },
     summary = [=[Orc Peons are orcs located in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273551,
@@ -11216,7 +10998,7 @@ NS.RegisterNamedMob(139236, {
 -- === END: 139236 ===
 
 -- === ENTRY: 128951 ===
--- generated: 52165cfc948a
+-- generated: 4e4fdfeed43f
 NS.RegisterNamedMob(128951, {
     name = "Nez'ara",
     subtitle = "Naga",
@@ -11232,7 +11014,6 @@ NS.RegisterNamedMob(128951, {
     summary = [=[
         Nez'ara is a captured naga being held in a cave by (presumably) the nearby Ashvane pirates. She can be attacked after all four stakes are released.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262983,
@@ -11279,7 +11060,7 @@ NS.RegisterNamedMob(128951, {
 -- === END: 128951 ===
 
 -- === ENTRY: 128747 ===
--- generated: 54cc058a9be6
+-- generated: 0b5e834fffae
 NS.RegisterNamedMob(128747, {
     name = "Patches (skeleton)",
     subtitle = "Skeletal troll",
@@ -11293,7 +11074,6 @@ NS.RegisterNamedMob(128747, {
         { "Status", "Killable" },
     },
     summary = [=[Patches is a skeletal troll standing in a large alcove in the Port of Zem'lan in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -11338,7 +11118,7 @@ NS.RegisterNamedMob(128747, {
 -- === END: 128747 ===
 
 -- === ENTRY: 136346 ===
--- generated: 7c7c5b8df48f
+-- generated: e777933b80ca
 NS.RegisterNamedMob(136346, {
     name = "Captain Stef \"Marrow\" Quin",
     subtitle = "Human",
@@ -11354,7 +11134,6 @@ NS.RegisterNamedMob(136346, {
     summary = [=[
         Captain Stef "Marrow" Quin is a human vignette located on a narrow sand bank at the Redsilt Wash in Vol'dun with her parrot companion First Mate Swainbeak. She was apparently the victim of a mutiny aboard a ship called the Great Horn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138439,
@@ -11424,7 +11203,7 @@ NS.RegisterNamedMob(136346, {
 -- === END: 136346 ===
 
 -- === ENTRY: 128871 ===
--- generated: 06176be58449
+-- generated: 939baa18463f
 NS.RegisterNamedMob(128871, {
     name = "Master Gunner Nahkek",
     subtitle = "Skeletal troll",
@@ -11440,7 +11219,6 @@ NS.RegisterNamedMob(128871, {
     summary = [=[
         Master Gunner Nahkek is a skeletal troll that wanders around a small area in the northwestern Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -11509,7 +11287,7 @@ NS.RegisterNamedMob(126894, {
 -- === END: 126894 ===
 
 -- === ENTRY: 128766 ===
--- generated: 48d9eec783ac
+-- generated: 363873856c4e
 NS.RegisterNamedMob(128766, {
     name = "Nim'ra the Facestomper",
     subtitle = "Skeletal troll",
@@ -11525,7 +11303,6 @@ NS.RegisterNamedMob(128766, {
     summary = [=[
         Nim'ra the Facestomper is a skeletal troll that wanders around a square in the southeastern Port of Zem'lan in Vol'dun, stomping the faces of Souldrained Defenders and Souldrained Refugees.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -11570,7 +11347,7 @@ NS.RegisterNamedMob(128766, {
 -- === END: 128766 ===
 
 -- === ENTRY: 143313 ===
--- generated: eefdbd71afc4
+-- generated: 48f69428409d
 NS.RegisterNamedMob(143313, {
     name = "Portakillo",
     subtitle = "Fungarian",
@@ -11586,7 +11363,6 @@ NS.RegisterNamedMob(143313, {
     summary = [=[
         Portakillo is a fungarian located on the Shrouded Shore, just south of the Terrace of the Fang, in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269909,
@@ -11622,7 +11398,7 @@ NS.RegisterNamedMob(143313, {
 -- === END: 143313 ===
 
 -- === ENTRY: 128715 ===
--- generated: 22b78c9cc706
+-- generated: c5e4e6e58053
 NS.RegisterNamedMob(128715, {
     name = "Ninsan",
     subtitle = "Skeletal troll",
@@ -11638,7 +11414,6 @@ NS.RegisterNamedMob(128715, {
     summary = [=[
         Ninsan is a skeletal troll located next to a toppled building in the northeastern outskirts of the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -11685,7 +11460,7 @@ NS.RegisterNamedMob(128715, {
 -- === END: 128715 ===
 
 -- === ENTRY: 136679 ===
--- generated: 8ed0da25573f
+-- generated: 04a01c06a96d
 NS.RegisterNamedMob(136679, {
     name = "Gunner Navo",
     subtitle = "Skeletal troll",
@@ -11701,7 +11476,6 @@ NS.RegisterNamedMob(136679, {
     summary = [=[
         Gunner Navo is a skeletal troll sparring against a Tiki Target on the Port of Zem'lan's western dock in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -11748,7 +11522,7 @@ NS.RegisterNamedMob(136679, {
 -- === END: 136679 ===
 
 -- === ENTRY: 128732 ===
--- generated: ed54ea16135c
+-- generated: 02d435e5d71c
 NS.RegisterNamedMob(128732, {
     name = "Innkeeper Rakakan",
     subtitle = "Skeletal troll",
@@ -11764,7 +11538,6 @@ NS.RegisterNamedMob(128732, {
     summary = [=[
         Innkeeper Rakakan is a skeletal troll tending to a firepit in a building in the central Port of Zem'lan in Vol'dun. Several Souldrained Refugees and bottles of Zem'lan Blackeye Brew are strewn about his inn. Kana is sleeping on a carpet next to Rakakan, while Navigator Rama'xu is sitting outside the building, drinking.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131577,
@@ -11814,7 +11587,7 @@ NS.RegisterNamedMob(128732, {
 -- === END: 128732 ===
 
 -- === ENTRY: 137217 ===
--- generated: fb746812a820
+-- generated: 6282b9ec7118
 NS.RegisterNamedMob(137217, {
     name = "Oasis Deathstrike",
     subtitle = "Scorpid",
@@ -11828,7 +11601,6 @@ NS.RegisterNamedMob(137217, {
         { "Status", "Killable" },
     },
     summary = [=[Oasis Deathstrikes are scorpids located west of Atul'Aman in Vol'dun during Wings and Stingers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261886,
@@ -11851,7 +11623,7 @@ NS.RegisterNamedMob(137217, {
 -- === END: 137217 ===
 
 -- === ENTRY: 134121 ===
--- generated: d5dc71be59d1
+-- generated: d79c0756e263
 NS.RegisterNamedMob(134121, {
     name = "Overseer Nerzet",
     subtitle = "Sethrak · Faithless",
@@ -11868,7 +11640,6 @@ NS.RegisterNamedMob(134121, {
     summary = [=[
         Overseer Nerzet is the overseer of the Faithless sethrak forces searching for Sulthis' keystone in Zul'Ahjin in Vol'dun. She is cruel and driven but is also easily angered when things go missing, move, or change, much to the amusement of the vulpera excavators in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256111,
@@ -11916,7 +11687,7 @@ NS.RegisterNamedMob(134121, {
 -- === END: 134121 ===
 
 -- === ENTRY: 128736 ===
--- generated: 12fe4768d899
+-- generated: cb585fb773e0
 NS.RegisterNamedMob(128736, {
     name = "Navigator Rama'xu",
     subtitle = "Skeletal troll",
@@ -11932,7 +11703,6 @@ NS.RegisterNamedMob(128736, {
     summary = [=[
         Navigator Rama'xu is a skeletal troll drinking outside Innkeeper Rakakan's inn in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -11977,7 +11747,7 @@ NS.RegisterNamedMob(128736, {
 -- === END: 128736 ===
 
 -- === ENTRY: 139650 ===
--- generated: 8b5284a43867
+-- generated: 90b9384fc39e
 NS.RegisterNamedMob(139650, {
     name = "Ranishu Servant",
     subtitle = "Ranishu",
@@ -11993,7 +11763,6 @@ NS.RegisterNamedMob(139650, {
     summary = [=[
         Ranishu Servants are ranishu that can be summoned by King Rakataka in Bonetrail Gulch in Vol'dun while the world quest Feeding Frenzy (quest) is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270997,
@@ -12007,7 +11776,7 @@ NS.RegisterNamedMob(139650, {
 -- === END: 139650 ===
 
 -- === ENTRY: 130434 ===
--- generated: e352d932131b
+-- generated: 0f60b2042fad
 NS.RegisterNamedMob(130434, {
     name = "Ranishu Scorcher",
     subtitle = "Ranishu",
@@ -12024,7 +11793,6 @@ NS.RegisterNamedMob(130434, {
     summary = [=[
         The Ranishu Scorcher is a ranishu located inside a small cave in Bonetrail Gulch in Vol'dun, feasting on a dead Bonepicker Hyena alongside a Ranishu Devourer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271337,
@@ -12043,7 +11811,7 @@ NS.RegisterNamedMob(130434, {
 -- === END: 130434 ===
 
 -- === ENTRY: 139614 ===
--- generated: 828d6999e957
+-- generated: 9598b7b0c40b
 NS.RegisterNamedMob(139614, {
     name = "Ravenous Ranishu",
     subtitle = "Ranishu",
@@ -12057,7 +11825,6 @@ NS.RegisterNamedMob(139614, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Ranishu are ranishu summoned by Dunegorger Kraulok in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275996,
@@ -12083,7 +11850,7 @@ NS.RegisterNamedMob(139614, {
 -- === END: 139614 ===
 
 -- === ENTRY: 128750 ===
--- generated: 8f86478617c1
+-- generated: 3facdb3ffd30
 NS.RegisterNamedMob(128750, {
     name = "Lookout Rakana",
     subtitle = "Skeletal troll",
@@ -12099,7 +11866,6 @@ NS.RegisterNamedMob(128750, {
     summary = [=[
         Lookout Rakana is a skeletal troll that wanders on the south side of the central dock in the Port of Zem'lan in Vol'dun, along with a Soulspitter Cobra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254721,
@@ -12144,7 +11910,7 @@ NS.RegisterNamedMob(128750, {
 -- === END: 128750 ===
 
 -- === ENTRY: redrock_laborer ===
--- generated: f4c29b10c610
+-- generated: 5262a2315dfb
 NS.RegisterNamedMob("redrock_laborer", {
     name = "Redrock Laborer",
     subtitle = "Human · Ashvane Trading Company",
@@ -12161,7 +11927,6 @@ NS.RegisterNamedMob("redrock_laborer", {
     summary = [=[
         Redrock Laborers are workers of the Ashvane Trading Company found all over the Ashvane Encampment and Redrock Harbor in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271451,
@@ -12218,7 +11983,7 @@ NS.RegisterNamedMob("redrock_laborer", {
 -- === END: redrock_laborer ===
 
 -- === ENTRY: 136653 ===
--- generated: f7bf742c2c9c
+-- generated: 34c7bf236b6b
 NS.RegisterNamedMob(136653, {
     name = "Ravenous Sandworm",
     subtitle = "Worm",
@@ -12234,7 +11999,6 @@ NS.RegisterNamedMob(136653, {
     summary = [=[
         Ravenous Sandworms are worms that can spawn upon using the Sandfishing ability in the Eastern Dunes in Vol'dun during the world quest Sandfishing. According to Kiro, sandworms are dangerous and savage predators that lurk beneath the dunes, but their fangs are valuable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271782,
@@ -12268,7 +12032,7 @@ NS.RegisterNamedMob(136653, {
 -- === END: 136653 ===
 
 -- === ENTRY: 134744 ===
--- generated: ec820e411f73
+-- generated: 11235b12e81b
 NS.RegisterNamedMob(134744, {
     name = "Redrock Howler",
     subtitle = "Hyena",
@@ -12282,7 +12046,6 @@ NS.RegisterNamedMob(134744, {
         { "Status", "Killable" },
     },
     summary = [=[Redrock Howlers are hyenas located at the Eternal Spring in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -12332,7 +12095,7 @@ NS.RegisterNamedMob(137194, {
 -- === END: 137194 ===
 
 -- === ENTRY: 130427 ===
--- generated: c3fc1945b3f2
+-- generated: cd2ae6293a33
 NS.RegisterNamedMob(130427, {
     name = "Ranishu Devourer",
     subtitle = "Ranishu",
@@ -12347,7 +12110,6 @@ NS.RegisterNamedMob(130427, {
         { "Status", "Killable" },
     },
     summary = [=[Ranishu Devourers are ranishu located in Bonetrail Gulch in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270997,
@@ -12361,7 +12123,7 @@ NS.RegisterNamedMob(130427, {
 -- === END: 130427 ===
 
 -- === ENTRY: 137069 ===
--- generated: 65749fb8f5f3
+-- generated: 66cb5c679d55
 NS.RegisterNamedMob(137069, {
     name = "King Rakataka",
     subtitle = "Ranishu",
@@ -12377,7 +12139,6 @@ NS.RegisterNamedMob(137069, {
     summary = [=[
         King Rakataka is a huge ranishu that wanders around Bonetrail Gulch in Vol'dun while the world quest Feeding Frenzy (quest) is available. The quest tasks players with feeding Rakataka to death by throwing Gulch Beetles at him until he vomits and dies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274255,
@@ -12405,7 +12166,7 @@ NS.RegisterNamedMob(137069, {
 -- === END: 137069 ===
 
 -- === ENTRY: ranishu_gorger ===
--- generated: 59f3fcabcac8
+-- generated: d957ac93d2ff
 NS.RegisterNamedMob("ranishu_gorger", {
     name = "Ranishu Gorger",
     subtitle = "Ranishu",
@@ -12419,7 +12180,6 @@ NS.RegisterNamedMob("ranishu_gorger", {
         { "Status", "Killable" },
     },
     summary = [=[Ranishu Gorgers are ranishu located in Redrock Mesa in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270997,
@@ -12440,7 +12200,7 @@ NS.RegisterNamedMob("ranishu_gorger", {
 -- === END: ranishu_gorger ===
 
 -- === ENTRY: 128716 ===
--- generated: 46b4964c00c2
+-- generated: 8ff935bb720a
 NS.RegisterNamedMob(128716, {
     name = "Lazy Ranson",
     subtitle = "Skeletal troll",
@@ -12456,7 +12216,6 @@ NS.RegisterNamedMob(128716, {
     summary = [=[
         Lazy Ranson is a skeletal troll sleeping on top of a broken wall fragment in the northeastern outskirts of the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -12501,7 +12260,7 @@ NS.RegisterNamedMob(128716, {
 -- === END: 128716 ===
 
 -- === ENTRY: ranishu_swarmer ===
--- generated: 0db7a82cf0bf
+-- generated: 26c29851cc89
 NS.RegisterNamedMob("ranishu_swarmer", {
     name = "Ranishu Swarmer",
     subtitle = "Ranishu",
@@ -12517,7 +12276,6 @@ NS.RegisterNamedMob("ranishu_swarmer", {
     summary = [=[
         Ranishu Swarmers are ranishu found in various locations in Vol'dun, including Bonetrail Gulch as well as Redrock Mesa and Redrock Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -12536,7 +12294,7 @@ NS.RegisterNamedMob("ranishu_swarmer", {
 -- === END: ranishu_swarmer ===
 
 -- === ENTRY: 129474 ===
--- generated: 6d68422c3f11
+-- generated: 04edb721798e
 NS.RegisterNamedMob(129474, {
     name = "Ranishu Ravager",
     subtitle = "Ranishu",
@@ -12553,7 +12311,6 @@ NS.RegisterNamedMob(129474, {
     summary = [=[
         Ranishu Ravagers are ranishu located around the Bone Pit and the southern outskirts of the Court of Zak'rajan in Vol'dun. Unlike the smaller Ranishu Nibblers, they are usually found alone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270997,
@@ -12582,7 +12339,7 @@ NS.RegisterNamedMob(129474, {
 -- === END: 129474 ===
 
 -- === ENTRY: 134718 ===
--- generated: 7af32ac48cb5
+-- generated: b57c41158346
 NS.RegisterNamedMob(134718, {
     name = "Redrock Scavenger",
     subtitle = "Hyena",
@@ -12596,7 +12353,6 @@ NS.RegisterNamedMob(134718, {
         { "Status", "Killable" },
     },
     summary = [=[Redrock Scavengers are hyenas located at the Eternal Spring in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -12641,7 +12397,7 @@ NS.RegisterNamedMob(127908, {
 -- === END: 127908 ===
 
 -- === ENTRY: 129464 ===
--- generated: cefbc6e112c8
+-- generated: cc065f443503
 NS.RegisterNamedMob(129464, {
     name = "Ranishu Nibbler",
     subtitle = "Ranishu",
@@ -12658,7 +12414,6 @@ NS.RegisterNamedMob(129464, {
     summary = [=[
         Ranishu Nibblers are ranishu located around the Bone Pit and the southern outskirts of the Court of Zak'rajan in Vol'dun. Smaller than the Ranishu Ravagers, they often travel around the pit in groups.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -12687,7 +12442,7 @@ NS.RegisterNamedMob(129464, {
 -- === END: 129464 ===
 
 -- === ENTRY: 136678 ===
--- generated: 32cbf87509d5
+-- generated: 4a57f912f5bb
 NS.RegisterNamedMob(136678, {
     name = "Gunner Rawalu",
     subtitle = "Skeletal troll",
@@ -12703,7 +12458,6 @@ NS.RegisterNamedMob(136678, {
     summary = [=[
         Gunner Rawalu is a skeletal troll sparring against a Tiki Target on the Port of Zem'lan's western dock in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -12750,7 +12504,7 @@ NS.RegisterNamedMob(136678, {
 -- === END: 136678 ===
 
 -- === ENTRY: 145461 ===
--- generated: cfa006914570
+-- generated: f05a25f1d1ea
 NS.RegisterNamedMob(145461, {
     name = "Reconfigured Perimeter Sentry",
     subtitle = "Named Creature",
@@ -12762,7 +12516,6 @@ NS.RegisterNamedMob(145461, {
         { "Status", "Killable" },
     },
     summary = [=[Reconfigured Perimeter Sentries are summoned by Warlord Surgios at Scalefang Outpost in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 283005,
@@ -12776,7 +12529,7 @@ NS.RegisterNamedMob(145461, {
 -- === END: 145461 ===
 
 -- === ENTRY: 141720 ===
--- generated: 412bf854bfdb
+-- generated: d00c2806d318
 NS.RegisterNamedMob(141720, {
     name = "Ridge Crawler",
     subtitle = "Beetle",
@@ -12792,7 +12545,6 @@ NS.RegisterNamedMob(141720, {
     summary = [=[
         Ridge Crawlers are large beetles mainly located on Carapace Ridge in Vol'dun, but a few are also seen further up the Cracked Coast near the Terrace of the Devoted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270380,
@@ -12806,7 +12558,7 @@ NS.RegisterNamedMob(141720, {
 -- === END: 141720 ===
 
 -- === ENTRY: 129831 ===
--- generated: b4d23c91e623
+-- generated: 28985a3e3fdc
 NS.RegisterNamedMob(129831, {
     name = "Ridge Subjugator",
     subtitle = "Sethrak · Faithless",
@@ -12823,7 +12575,6 @@ NS.RegisterNamedMob(129831, {
     summary = [=[
         Ridge Subjugators are sethrak that ride around the Crackling Ridge in Vol'dun on the backs of Subjugated Pterrordax.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261477,
@@ -12841,7 +12592,7 @@ NS.RegisterNamedMob(129831, {
 -- === END: 129831 ===
 
 -- === ENTRY: 130317 ===
--- generated: 6d6fd57637d1
+-- generated: 606d521fb5eb
 NS.RegisterNamedMob(130317, {
     name = "Ringhorn Fawn",
     subtitle = "Gazelle",
@@ -12857,7 +12608,6 @@ NS.RegisterNamedMob(130317, {
     summary = [=[
         Ringhorn Fawns are juvenile gazelles located on the Verdant Plateau and in the areas surrounding the Shrouded Shore in Vol'dun, usually in the company of Ringhorn Stags and/or Ringhorn Striders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256382,
@@ -12875,7 +12625,7 @@ NS.RegisterNamedMob(130317, {
 -- === END: 130317 ===
 
 -- === ENTRY: 129927 ===
--- generated: f328982a38fd
+-- generated: fb4626f96429
 NS.RegisterNamedMob(129927, {
     name = "Ridge Skycaller",
     subtitle = "Sethrak · Faithless",
@@ -12892,7 +12642,6 @@ NS.RegisterNamedMob(129927, {
     summary = [=[
         Ridge Skycallers are sethrak located on the Crackling Ridge in Vol'dun. They can sometimes be observed empowering themselves or other sethrak with the Stormtouched and Skycaller's Blessing spells, respectively. Many of them are also seen subduing Imprisoned Pterrordax with the Skycaller's Subjugation spell; the pterrordax are freed if the corresponding skycallers are killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248922,
@@ -12940,7 +12689,7 @@ NS.RegisterNamedMob(128567, {
 -- === END: 128567 ===
 
 -- === ENTRY: 130316 ===
--- generated: e02a45cf18e1
+-- generated: 6b5f6a4568b0
 NS.RegisterNamedMob(130316, {
     name = "Ringhorn Strider",
     subtitle = "Gazelle",
@@ -12956,7 +12705,6 @@ NS.RegisterNamedMob(130316, {
     summary = [=[
         Ringhorn Striders are gazelles located on the Verdant Plateau and in the areas surrounding the Shrouded Shore in Vol'dun. They are sometimes accompanied by Ringhorn Fawns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256378,
@@ -12984,7 +12732,7 @@ NS.RegisterNamedMob(130316, {
 -- === END: 130316 ===
 
 -- === ENTRY: 129821 ===
--- generated: 3d408218ee6c
+-- generated: 9acea2baf33a
 NS.RegisterNamedMob(129821, {
     name = "Ridge Muzzler",
     subtitle = "Sethrak · Faithless",
@@ -13002,7 +12750,6 @@ NS.RegisterNamedMob(129821, {
     summary = [=[
         Ridge Muzzlers are sethrak located on the Crackling Ridge in Vol'dun. They are accompanied by Tamed Pterrordax Hatchlings. They are also present during Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256007,
@@ -13032,7 +12779,7 @@ NS.RegisterNamedMob(129821, {
 -- === END: 129821 ===
 
 -- === ENTRY: 129811 ===
--- generated: 76718c68fe7b
+-- generated: a677f56b7d29
 NS.RegisterNamedMob(129811, {
     name = "Ridge Beastbreaker",
     subtitle = "Sethrak · Faithless",
@@ -13047,7 +12794,6 @@ NS.RegisterNamedMob(129811, {
         { "Status", "Killable" },
     },
     summary = [=[Ridge Beastbreakers are sethrak located on the Crackling Ridge in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -13072,7 +12818,7 @@ NS.RegisterNamedMob(129811, {
 -- === END: 129811 ===
 
 -- === ENTRY: 128755 ===
--- generated: 12b1fdb07e3e
+-- generated: a26a738dc889
 NS.RegisterNamedMob(128755, {
     name = "Lookout Ronaku",
     subtitle = "Skeletal troll",
@@ -13090,7 +12836,6 @@ NS.RegisterNamedMob(128755, {
 
         A Vision of Ronaku appears during The Day the Port Fell as one of the pirates who held off a group of refugees that sought passage on Pirate-King Zem'lan's ships.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -13135,7 +12880,7 @@ NS.RegisterNamedMob(128755, {
 -- === END: 128755 ===
 
 -- === ENTRY: 128861 ===
--- generated: 45c6bfa29df4
+-- generated: 30f1b08fb9a8
 NS.RegisterNamedMob(128861, {
     name = "Navigator Roka'kan",
     subtitle = "Skeletal troll",
@@ -13149,7 +12894,6 @@ NS.RegisterNamedMob(128861, {
         { "Status", "Killable" },
     },
     summary = [=[Navigator Roka'kan is a skeletal troll sitting in the central Port of Zem'lan in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -13194,7 +12938,7 @@ NS.RegisterNamedMob(128861, {
 -- === END: 128861 ===
 
 -- === ENTRY: 134052 ===
--- generated: cf55750d7e21
+-- generated: 2b5749b17256
 NS.RegisterNamedMob(134052, {
     name = "Rorgog the Devourer",
     subtitle = "Ranishu",
@@ -13210,7 +12954,6 @@ NS.RegisterNamedMob(134052, {
     summary = [=[
         Rorgog the Devourer is a huge ranishu located in the back of the Redrock Cavern in Vol'dun, where he can be seen cannibalizing his fellow ranishu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272351,
@@ -13239,7 +12982,7 @@ NS.RegisterNamedMob(134052, {
 -- === END: 134052 ===
 
 -- === ENTRY: 174206 ===
--- generated: ce53481e61d5
+-- generated: a221a3c13528
 NS.RegisterNamedMob(174206, {
     name = "Commander Revok",
     subtitle = "Sethrak · Faithless",
@@ -13254,7 +12997,6 @@ NS.RegisterNamedMob(174206, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Revok is a sethrak located at Skycallers' Spire in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -13303,7 +13045,7 @@ NS.RegisterNamedMob(174206, {
 -- === END: 174206 ===
 
 -- === ENTRY: 130321 ===
--- generated: 03cce291d657
+-- generated: 9e2c23202e73
 NS.RegisterNamedMob(130321, {
     name = "Ringhorn Stag",
     subtitle = "Gazelle",
@@ -13319,7 +13061,6 @@ NS.RegisterNamedMob(130321, {
     summary = [=[
         Ringhorn Stags are gazelles located on the Verdant Plateau and in the areas surrounding the Shrouded Shore in Vol'dun. They are sometimes accompanied by Ringhorn Fawns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256378,
@@ -13347,7 +13088,7 @@ NS.RegisterNamedMob(130321, {
 -- === END: 130321 ===
 
 -- === ENTRY: 129410 ===
--- generated: 9528fc42cde0
+-- generated: 52f6b482cebc
 NS.RegisterNamedMob(129410, {
     name = "Risen Ravasaur",
     subtitle = "Skeletal raptor",
@@ -13364,7 +13105,6 @@ NS.RegisterNamedMob(129410, {
     summary = [=[
         Risen Ravasaurs are skeletal ravasaurs located in the western parts of the Bone Pit in Vol'dun. Two of them serve as minions of Zunashi the Exile in his cave below the pit, and others can be summoned by the Ravasaur Skull Bijou to assist the player in combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263144,
@@ -13383,7 +13123,7 @@ NS.RegisterNamedMob(129410, {
 -- === END: 129410 ===
 
 -- === ENTRY: 141755 ===
--- generated: 9a1017f24d6b
+-- generated: f7bf40e55699
 NS.RegisterNamedMob(141755, {
     name = "Ridge Skimmer",
     subtitle = "Beetle",
@@ -13399,7 +13139,6 @@ NS.RegisterNamedMob(141755, {
     summary = [=[
         Ridge Skimmers are small beetles located on Carapace Ridge in Vol'dun. Many are seen feasting on dead Cracked Pricklevines or Ridge Lashlets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270380,
@@ -13413,7 +13152,7 @@ NS.RegisterNamedMob(141755, {
 -- === END: 141755 ===
 
 -- === ENTRY: 135742 ===
--- generated: 3744a43cf7fc
+-- generated: 23450236b769
 NS.RegisterNamedMob(135742, {
     name = "Risen Anklebiter",
     subtitle = "Skeletal raptor",
@@ -13427,7 +13166,6 @@ NS.RegisterNamedMob(135742, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Anklebiters are small skeletal raptors that run around the Bone Pit in Vol'dun in groups.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263144,
@@ -13441,7 +13179,7 @@ NS.RegisterNamedMob(135742, {
 -- === END: 135742 ===
 
 -- === ENTRY: 124211 ===
--- generated: d73f64da8ae4
+-- generated: 5180e66c03a0
 NS.RegisterNamedMob(124211, {
     name = "Ruincrawler",
     subtitle = "Beetle",
@@ -13458,7 +13196,6 @@ NS.RegisterNamedMob(124211, {
     summary = [=[
         Ruincrawlers are beetles located in the Court of Zak'rajan (where they are often found in groups around Buried Artifacts) and on the Shrouded Shore east of the Terrace of the Fang in Vol'dun. They are also present during Faction Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -13479,7 +13216,7 @@ NS.RegisterNamedMob(124211, {
 -- === END: 124211 ===
 
 -- === ENTRY: 128547 ===
--- generated: 2829b765a431
+-- generated: 05ac8ede5f6b
 NS.RegisterNamedMob(128547, {
     name = "Redrock Screecher",
     subtitle = "Bat",
@@ -13493,7 +13230,6 @@ NS.RegisterNamedMob(128547, {
         { "Status", "Killable" },
     },
     summary = [=[Redrock Screechers are bats that fly around inside the Redrock Mines in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256053,
@@ -13512,7 +13248,7 @@ NS.RegisterNamedMob(128547, {
 -- === END: 128547 ===
 
 -- === ENTRY: 124016 ===
--- generated: 43128e1d6fe6
+-- generated: f535b06d8129
 NS.RegisterNamedMob(124016, {
     name = "Saltspine Krolusk",
     subtitle = "Krolusk",
@@ -13527,7 +13263,6 @@ NS.RegisterNamedMob(124016, {
         { "Status", "Killable" },
     },
     summary = [=[Saltspine Krolusks are krolusks located in Bonetrail Gulch and the Brine Basin in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255595,
@@ -13612,7 +13347,7 @@ NS.RegisterNamedMob(129499, {
 -- === END: 129499 ===
 
 -- === ENTRY: 129500 ===
--- generated: 14cd2207463b
+-- generated: 11ef7c771542
 NS.RegisterNamedMob(129500, {
     name = "Sandspinner Stalker",
     subtitle = "Bone spider",
@@ -13628,7 +13363,6 @@ NS.RegisterNamedMob(129500, {
     summary = [=[
         Sandspinner Stalkers are bone spiders located in the Court of Zak'rajan in Vol'dun. They are normally stealthed and will ambush players that get too close to them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -13655,7 +13389,7 @@ NS.RegisterNamedMob(129500, {
 -- === END: 129500 ===
 
 -- === ENTRY: 128667 ===
--- generated: 692eadf793e2
+-- generated: 9f2913ed4b20
 NS.RegisterNamedMob(128667, {
     name = "Sandscale Riverbeast",
     subtitle = "Riverbeast",
@@ -13671,7 +13405,6 @@ NS.RegisterNamedMob(128667, {
     summary = [=[
         Sandscale Riverbeasts are riverbeasts located on the eastern coast of Vol'dun, south of Darkwood Shoal. Some are accompanied by Sandscale Calves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260425,
@@ -13729,7 +13462,7 @@ NS.RegisterNamedMob(130023, {
 -- === END: 130023 ===
 
 -- === ENTRY: 129497 ===
--- generated: cdc6be98c435
+-- generated: 7bee2f7e1a6e
 NS.RegisterNamedMob(129497, {
     name = "Sandspinner Spiderling",
     subtitle = "Bone spider",
@@ -13746,7 +13479,6 @@ NS.RegisterNamedMob(129497, {
     summary = [=[
         Sandspinner Spiderlings are juvenile bone spiders located in groups in the Court of Zak'rajan in Vol'dun. They can also spawn from destroying Sandspinner Eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -13788,7 +13520,7 @@ NS.RegisterNamedMob(139303, {
 -- === END: 139303 ===
 
 -- === ENTRY: 133929 ===
--- generated: 4a4233e40114
+-- generated: 9d6829a850cc
 NS.RegisterNamedMob(133929, {
     name = "Sandfury Bandit",
     subtitle = "Sand troll · Sandfury tribe",
@@ -13804,7 +13536,6 @@ NS.RegisterNamedMob(133929, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Bandits are Sandfury trolls located around the Sandfury Hideout in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270698,
@@ -13843,7 +13574,7 @@ NS.RegisterNamedMob(133929, {
 -- === END: 133929 ===
 
 -- === ENTRY: 129505 ===
--- generated: 4c4e92f29271
+-- generated: dbf0f9a8a444
 NS.RegisterNamedMob(129505, {
     name = "Sandspinner Hunter",
     subtitle = "Bone spider",
@@ -13860,7 +13591,6 @@ NS.RegisterNamedMob(129505, {
     summary = [=[
         Sandspinner Hunters are bone spiders located in the Arid Basin and on the western outskirts of the Court of Zak'rajan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -13887,7 +13617,7 @@ NS.RegisterNamedMob(129505, {
 -- === END: 129505 ===
 
 -- === ENTRY: 129496 ===
--- generated: 9b98782c3455
+-- generated: 6a89ecaca652
 NS.RegisterNamedMob(129496, {
     name = "Sandspinner Weaver",
     subtitle = "Bone spider",
@@ -13904,7 +13634,6 @@ NS.RegisterNamedMob(129496, {
     summary = [=[
         Sandspinner Weavers are bone spiders located in the Arid Basin and the Court of Zak'rajan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -13931,7 +13660,7 @@ NS.RegisterNamedMob(129496, {
 -- === END: 129496 ===
 
 -- === ENTRY: 137053 ===
--- generated: 3f197956ad9e
+-- generated: 40262fd0cc48
 NS.RegisterNamedMob(137053, {
     name = "Sandstinger Collector",
     subtitle = "Ravager wasp",
@@ -13947,7 +13676,6 @@ NS.RegisterNamedMob(137053, {
     summary = [=[
         Sandstinger Collectors are ravager wasps located in the Verdant Plateau in Vol'dun during Kiro's Desert Flower.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258222,
@@ -13961,7 +13689,7 @@ NS.RegisterNamedMob(137053, {
 -- === END: 137053 ===
 
 -- === ENTRY: 130022 ===
--- generated: a03d8e3dabc8
+-- generated: a7e65054f6fc
 NS.RegisterNamedMob(130022, {
     name = "Saltscale Riverbeast",
     subtitle = "Riverbeast",
@@ -13977,7 +13705,6 @@ NS.RegisterNamedMob(130022, {
     summary = [=[
         Saltscale Riverbeasts are riverbeasts located across the Shrouded Shore as well as below the Terrace of the Devoted in Vol'dun. Some are accompanied by Saltscale Calves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260425,
@@ -14011,7 +13738,7 @@ NS.RegisterNamedMob(136986, {
 -- === END: 136986 ===
 
 -- === ENTRY: 124567 ===
--- generated: 8ece6a7a4fa9
+-- generated: 43f8faf7bb00
 NS.RegisterNamedMob(124567, {
     name = "Sand Scuttler",
     subtitle = "Crab",
@@ -14025,7 +13752,6 @@ NS.RegisterNamedMob(124567, {
         { "Status", "Killable" },
     },
     summary = [=[Sand Scuttlers are crabs that roam Redrock Harbor in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256069,
@@ -14048,7 +13774,7 @@ NS.RegisterNamedMob(124567, {
 -- === END: 124567 ===
 
 -- === ENTRY: 133930 ===
--- generated: 1983571e2a64
+-- generated: f076dcd23adb
 NS.RegisterNamedMob(133930, {
     name = "Sandfury Mindthief",
     subtitle = "Sand troll · Sandfury tribe",
@@ -14065,7 +13791,6 @@ NS.RegisterNamedMob(133930, {
     summary = [=[
         Sandfury Mindthieves are Sandfury trolls located around the Sandfury Hideout in Vol'dun, mostly found mind-controlling Kidnapped Mind Slaves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15587,
@@ -14135,7 +13860,7 @@ NS.RegisterNamedMob(130997, {
 -- === END: 130997 ===
 
 -- === ENTRY: 128554 ===
--- generated: a1f8df4592ff
+-- generated: 617d270685dd
 NS.RegisterNamedMob(128554, {
     name = "Scalefang Tech-Thief",
     subtitle = "Sethrak · Faithless",
@@ -14151,7 +13876,6 @@ NS.RegisterNamedMob(128554, {
         { "Status", "Killable" },
     },
     summary = [=[Scalefang Tech-Thieves are sethrak that roam Scalefang Outpost in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294540,
@@ -14212,7 +13936,7 @@ NS.RegisterNamedMob(139717, {
 -- === END: 139717 ===
 
 -- === ENTRY: 137211 ===
--- generated: f23b8419d5e8
+-- generated: 10cb6ae27656
 NS.RegisterNamedMob(137211, {
     name = "Scorched Roc",
     subtitle = "Vulture",
@@ -14226,7 +13950,6 @@ NS.RegisterNamedMob(137211, {
         { "Status", "Killable" },
     },
     summary = [=[Scorched Rocs are vultures located west of Atul'Aman in Vol'dun during Wings and Stingers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -14251,7 +13974,7 @@ NS.RegisterNamedMob(137211, {
 -- === END: 137211 ===
 
 -- === ENTRY: 128860 ===
--- generated: 8aa1e6011274
+-- generated: ef16a52df817
 NS.RegisterNamedMob(128860, {
     name = "Master Bos'n Segazea",
     subtitle = "Skeletal troll",
@@ -14267,7 +13990,6 @@ NS.RegisterNamedMob(128860, {
     summary = [=[
         Master Bos'n Segazea is a skeletal troll standing on the shore between the western and central docks in the Port of Zem'lan in Vol'dun alongside a Subdued Exile. She is seemingly overseeing the efforts of Jublaya Four-Fingers, Rigger Unjaazi, and Zalnon'mak, who are carrying crates onto the shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161718,
@@ -14317,7 +14039,7 @@ NS.RegisterNamedMob(128860, {
 -- === END: 128860 ===
 
 -- === ENTRY: 137332 ===
--- generated: 68c2f49a4ea2
+-- generated: 745fe4c4ad9e
 NS.RegisterNamedMob(137332, {
     name = "Scorpashi Duneclaw",
     subtitle = "Scorpid",
@@ -14333,7 +14055,6 @@ NS.RegisterNamedMob(137332, {
     summary = [=[
         Scorpashi Duneclaws are scorpids located in several regions of southwestern Vol'dun, specifically the Arid Basin, the dunes northwest of the Scorched Sands Arena, and Scorpox's ridge near the mountains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270434,
@@ -14347,7 +14068,7 @@ NS.RegisterNamedMob(137332, {
 -- === END: 137332 ===
 
 -- === ENTRY: 128749 ===
--- generated: d07b76edf834
+-- generated: 118f508d9dea
 NS.RegisterNamedMob(128749, {
     name = "Scalefang Warguard",
     subtitle = "Sethrak · Faithless",
@@ -14364,7 +14085,6 @@ NS.RegisterNamedMob(128749, {
     summary = [=[
         Scalefang Warguards are sethrak located at Scalefang Outpost in Vol'dun. Several are seen standing next to and occasionally beating Enslaved Helper-Bots attemping to repair dormant Mecha-Golems.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294540,
@@ -14405,7 +14125,7 @@ NS.RegisterNamedMob(128749, {
 -- === END: 128749 ===
 
 -- === ENTRY: sandstinger_drone ===
--- generated: 1a5f826dfca4
+-- generated: 7d01bf9483e7
 NS.RegisterNamedMob("sandstinger_drone", {
     name = "Sandstinger Drone",
     subtitle = "Wasp",
@@ -14421,7 +14141,6 @@ NS.RegisterNamedMob("sandstinger_drone", {
     summary = [=[
         Sandstinger Drones are wasps located in the Prickly Grove in Vol'dun. They also appear in the Verdant Plateau during Kiro's Desert Flower.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -14446,7 +14165,7 @@ NS.RegisterNamedMob("sandstinger_drone", {
 -- === END: sandstinger_drone ===
 
 -- === ENTRY: 128251 ===
--- generated: 8c641cbe5d40
+-- generated: 85d579a34a36
 NS.RegisterNamedMob(128251, {
     name = "Sedated Saurolisk Hatchling",
     subtitle = "Saurolisk",
@@ -14460,7 +14179,6 @@ NS.RegisterNamedMob(128251, {
         { "Status", "Killable" },
     },
     summary = [=[A Sedated Saurolisk Hatchling is located inside a large alcove in the Port of Zem'lan in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256350,
@@ -14476,7 +14194,7 @@ NS.RegisterNamedMob(128251, {
 -- === END: 128251 ===
 
 -- === ENTRY: 126984 ===
--- generated: a217413dd506
+-- generated: 0ee3c9c4cfd3
 NS.RegisterNamedMob(126984, {
     name = "Scaleclaw Saurolisk",
     subtitle = "Saurolisk",
@@ -14490,7 +14208,6 @@ NS.RegisterNamedMob(126984, {
         { "Status", "Killable" },
     },
     summary = [=[Scaleclaw Saurolisks are saurolisks located in the Arid Basin in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254843,
@@ -14508,7 +14225,7 @@ NS.RegisterNamedMob(126984, {
 -- === END: 126984 ===
 
 -- === ENTRY: 124642 ===
--- generated: 1ec08550a5e6
+-- generated: 8fe6c2cd1024
 NS.RegisterNamedMob(124642, {
     name = "Saurolisk Hatchling (Vol'dun)",
     subtitle = "Saurolisk",
@@ -14525,7 +14242,6 @@ NS.RegisterNamedMob(124642, {
     summary = [=[
         Saurolisk Hatchlings are juvenile saurolisks located in the Arid Basin and the outcroppings surrounding the Vulpera Hideaway in Vol'dun. A few dead Hatchlings are lying around Bonepicker Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256350,
@@ -14541,7 +14257,7 @@ NS.RegisterNamedMob(124642, {
 -- === END: 124642 ===
 
 -- === ENTRY: 136336 ===
--- generated: 9eda93a93603
+-- generated: 12fcac9194e0
 NS.RegisterNamedMob(136336, {
     name = "Scorpox",
     subtitle = "Scorpid",
@@ -14557,7 +14273,6 @@ NS.RegisterNamedMob(136336, {
     summary = [=[
         Scorpox is a scorpid vignette located on a ridge in southwestern Vol'dun along with several Scorpashi Duneclaws.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261886,
@@ -14587,7 +14302,7 @@ NS.RegisterNamedMob(136336, {
 -- === END: 136336 ===
 
 -- === ENTRY: 125882 ===
--- generated: 8653c41a4453
+-- generated: 27f9cb0f0695
 NS.RegisterNamedMob(125882, {
     name = "Scorpashi Venomtail",
     subtitle = "Scorpid",
@@ -14604,7 +14319,6 @@ NS.RegisterNamedMob(125882, {
     summary = [=[
         Scorpashi Venomtails are scorpids located in Zul'Ahjin and the areas near Exiles' Enclave in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261886,
@@ -14627,7 +14341,7 @@ NS.RegisterNamedMob(125882, {
 -- === END: 125882 ===
 
 -- === ENTRY: 124810 ===
--- generated: 1125a77f92b2
+-- generated: 5e118ee2f3c6
 NS.RegisterNamedMob(124810, {
     name = "Scorpid Hatchling",
     subtitle = "Scorpid",
@@ -14644,7 +14358,6 @@ NS.RegisterNamedMob(124810, {
     summary = [=[
         Scorpid Hatchlings are juvenile scorpids located in the western parts of the Arid Basin and around the edges of the Scorched Sands Arena in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270434,
@@ -14658,7 +14371,7 @@ NS.RegisterNamedMob(124810, {
 -- === END: 124810 ===
 
 -- === ENTRY: 127776 ===
--- generated: 0e405d4e8839
+-- generated: b75ae23086de
 NS.RegisterNamedMob(127776, {
     name = "Scaleclaw Broodmother",
     subtitle = "Saurolisk",
@@ -14674,7 +14387,6 @@ NS.RegisterNamedMob(127776, {
     summary = [=[
         The Scaleclaw Broodmother is a saurolisk vignette located at the eastern end of the Arid Basin in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270410,
@@ -14707,7 +14419,7 @@ NS.RegisterNamedMob(127776, {
 -- === END: 127776 ===
 
 -- === ENTRY: 128557 ===
--- generated: 4593f6de87be
+-- generated: 8de3839548e9
 NS.RegisterNamedMob(128557, {
     name = "Scalefang Stormbringer",
     subtitle = "Sethrak · Faithless",
@@ -14724,7 +14436,6 @@ NS.RegisterNamedMob(128557, {
     summary = [=[
         Scalefang Stormbringers are sethrak located at Scalefang Outpost in Vol'dun. Many are seen standing next to dormant Mecha-Golems, apparently trying to empower them with lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294540,
@@ -14774,7 +14485,7 @@ NS.RegisterNamedMob(130019, {
 -- === END: 130019 ===
 
 -- === ENTRY: 128802 ===
--- generated: e5b841e4956d
+-- generated: e74c70cc3d4b
 NS.RegisterNamedMob(128802, {
     name = "Tamer Sejuuma",
     subtitle = "Skeletal troll",
@@ -14790,7 +14501,6 @@ NS.RegisterNamedMob(128802, {
     summary = [=[
         Tamer Sejuuma is a skeletal troll standing near the northwestern outskirts of the Port of Zem'lan in Vol'dun with a Soulspitter Cobra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -14842,7 +14552,7 @@ NS.RegisterNamedMob(128802, {
 -- === END: 128802 ===
 
 -- === ENTRY: 128831 ===
--- generated: e047a05a319c
+-- generated: cb21f0c153dc
 NS.RegisterNamedMob(128831, {
     name = "Seshu the Slave",
     subtitle = "Skeletal troll",
@@ -14858,7 +14568,6 @@ NS.RegisterNamedMob(128831, {
     summary = [=[
         Seshu the Slave is a skeletal troll who carries crates between an underwater stash located inbetween the western and central docks in the Port of Zem'lan in Vol'dun and another pile of crates deeper in the sea.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -14908,7 +14617,7 @@ NS.RegisterNamedMob(128831, {
 -- === END: 128831 ===
 
 -- === ENTRY: sethrak_sandscout ===
--- generated: c0419cc037fd
+-- generated: 92a8cc19b33f
 NS.RegisterNamedMob("sethrak_sandscout", {
     name = "Sethrak Sandscout",
     subtitle = "Sethrak · Faithless",
@@ -14923,7 +14632,6 @@ NS.RegisterNamedMob("sethrak_sandscout", {
         { "Status", "Killable" },
     },
     summary = [=[Sethrak Sandscouts are sethrak located at the Abandoned Burrows in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -14951,7 +14659,7 @@ NS.RegisterNamedMob("sethrak_sandscout", {
 -- === END: sethrak_sandscout ===
 
 -- === ENTRY: 136727 ===
--- generated: 2fa23d24e53a
+-- generated: 18fca6bdac00
 NS.RegisterNamedMob(136727, {
     name = "Sethrak Battle Rider",
     subtitle = "Sethrak · Faithless",
@@ -14968,7 +14676,6 @@ NS.RegisterNamedMob(136727, {
     summary = [=[
         Sethrak Battle Riders are sethrak that ride Krolusk Warcrawlers around Shatterstone Harbor in Vol'dun prior to the Alliance's takeover of the port. They can only be seen by Alliance players that have yet to complete Ooh Rah!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -14993,7 +14700,7 @@ NS.RegisterNamedMob(136727, {
 -- === END: 136727 ===
 
 -- === ENTRY: 134103 ===
--- generated: 37e85ca790ab
+-- generated: fa77eaba2f40
 NS.RegisterNamedMob(134103, {
     name = "Sethrak Site Guardian",
     subtitle = "Sethrak · Faithless",
@@ -15008,7 +14715,6 @@ NS.RegisterNamedMob(134103, {
         { "Status", "Killable" },
     },
     summary = [=[Sethrak Site Guardians are sethrak located in Zul'Ahjin in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -15070,7 +14776,7 @@ NS.RegisterNamedMob(134103, {
 -- === END: 134103 ===
 
 -- === ENTRY: 128743 ===
--- generated: b63cca7538e4
+-- generated: 0bb5264abe54
 NS.RegisterNamedMob(128743, {
     name = "Sek'thun",
     subtitle = "Skeletal troll",
@@ -15086,7 +14792,6 @@ NS.RegisterNamedMob(128743, {
     summary = [=[
         Sek'thun is a skeletal troll conversing with Blackeye Gunt next to a pile of crates in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -15131,7 +14836,7 @@ NS.RegisterNamedMob(128743, {
 -- === END: 128743 ===
 
 -- === ENTRY: 127406 ===
--- generated: b65edff5955b
+-- generated: 839051f2cd2b
 NS.RegisterNamedMob(127406, {
     name = "Sethrak Relic Hunter",
     subtitle = "Sethrak · Faithless",
@@ -15148,7 +14853,6 @@ NS.RegisterNamedMob(127406, {
     summary = [=[
         Sethrak Relic Hunters are sethrak located in Zul'Ahjin in Vol'dun, where they are mostly seen digging from the rubble among the ruins in search of Sulthis' keystone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -15211,7 +14915,7 @@ NS.RegisterNamedMob(127406, {
 -- === END: 127406 ===
 
 -- === ENTRY: 123358 ===
--- generated: cfefa128583e
+-- generated: 5915290be61d
 NS.RegisterNamedMob(123358, {
     name = "Serpent Hatchling",
     subtitle = "Snake",
@@ -15227,7 +14931,6 @@ NS.RegisterNamedMob(123358, {
     summary = [=[
         A group of Serpent Hatchlings spawn inside a large alcove in the Port of Zem'lan in Vol'dun upon interacting with the Hissing Crate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271288,
@@ -15245,7 +14948,7 @@ NS.RegisterNamedMob(123358, {
 -- === END: 123358 ===
 
 -- === ENTRY: sethrak_cannon ===
--- generated: 314cc228d4e7
+-- generated: 2ccb4aaae731
 NS.RegisterNamedMob("sethrak_cannon", {
     name = "Sethrak Cannon",
     subtitle = "Cannon",
@@ -15261,7 +14964,6 @@ NS.RegisterNamedMob("sethrak_cannon", {
     summary = [=[
         Sethrak Cannons are Faithless sethrak cannons located in various areas of Vol'dun, including the western edge of the Sacred Sands (where they are manned by Faithless Spireguards) and on the Terrace of the Devoted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268755,
@@ -15312,7 +15014,7 @@ NS.RegisterNamedMob(136720, {
 -- === END: 136720 ===
 
 -- === ENTRY: 137170 ===
--- generated: dc6063e07808
+-- generated: a1ac2ec2ccbc
 NS.RegisterNamedMob(137170, {
     name = "Sethrak Fangstalker",
     subtitle = "Sethrak · Faithless",
@@ -15330,7 +15032,6 @@ NS.RegisterNamedMob(137170, {
     summary = [=[
         Sethrak Fangstalkers are sethrak that can be freed from Jungleweb Victims on the Terrace of the Fang in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -15351,7 +15052,7 @@ NS.RegisterNamedMob(137170, {
 -- === END: 137170 ===
 
 -- === ENTRY: 123774 ===
--- generated: 15bbb5308f8a
+-- generated: 7977b1162513
 NS.RegisterNamedMob(123774, {
     name = "Sethrak Aggressor",
     subtitle = "Sethrak · Faithless",
@@ -15367,7 +15068,6 @@ NS.RegisterNamedMob(123774, {
         { "Status", "Killable" },
     },
     summary = [=[Sethrak Aggressors are sethrak located at the Abandoned Burrows in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -15395,7 +15095,7 @@ NS.RegisterNamedMob(123774, {
 -- === END: 123774 ===
 
 -- === ENTRY: 128856 ===
--- generated: addc3b02c62d
+-- generated: ed5e881016f6
 NS.RegisterNamedMob(128856, {
     name = "Hagglin' Senjilak",
     subtitle = "Skeletal troll",
@@ -15411,7 +15111,6 @@ NS.RegisterNamedMob(128856, {
     summary = [=[
         Hagglin' Senjilak is a skeletal troll facing Xu'nanji over an overturned crate filled with treasure, between the western and central docks in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -15456,7 +15155,7 @@ NS.RegisterNamedMob(128856, {
 -- === END: 128856 ===
 
 -- === ENTRY: 122869 ===
--- generated: 913cfbb83c61
+-- generated: c41c662638a4
 NS.RegisterNamedMob(122869, {
     name = "Sethrak Mender",
     subtitle = "Sethrak · Faithless",
@@ -15474,7 +15173,6 @@ NS.RegisterNamedMob(122869, {
     summary = [=[
         Sethrak Menders are sethrak located in Shatterstone Harbor in Vol'dun prior to the Alliance's takeover of the port. They can only be seen by Alliance players that have yet to complete Ooh Rah!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261612,
@@ -15504,7 +15202,7 @@ NS.RegisterNamedMob(122869, {
 -- === END: 122869 ===
 
 -- === ENTRY: 136916 ===
--- generated: 05fc425c19c0
+-- generated: 6ff0a1a5bf94
 NS.RegisterNamedMob(136916, {
     name = "Sethrak Raider",
     subtitle = "Sethrak · Faithless",
@@ -15521,7 +15219,6 @@ NS.RegisterNamedMob(136916, {
     summary = [=[
         Sethrak Raiders are sethrak located in Shatterstone Harbor in Vol'dun prior to the Alliance's takeover of the port. They can only be seen by Alliance players that have yet to complete Ooh Rah!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -15546,7 +15243,7 @@ NS.RegisterNamedMob(136916, {
 -- === END: 136916 ===
 
 -- === ENTRY: 174255 ===
--- generated: 3bf402cabb57
+-- generated: 44d03cc970cf
 NS.RegisterNamedMob(174255, {
     name = "Sethrak Acolyte",
     subtitle = "Sethrak",
@@ -15562,7 +15259,6 @@ NS.RegisterNamedMob(174255, {
     summary = [=[
         Sethrak Acolytes are sethrak found at the Skycallers' Spire in Vol'dun during Ember Court: Maldraxxus Army.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261612,
@@ -15592,7 +15288,7 @@ NS.RegisterNamedMob(174255, {
 -- === END: 174255 ===
 
 -- === ENTRY: 174266 ===
--- generated: b73715bb98de
+-- generated: d93baa5cd695
 NS.RegisterNamedMob(174266, {
     name = "Sethrak Commander",
     subtitle = "Sethrak",
@@ -15608,7 +15304,6 @@ NS.RegisterNamedMob(174266, {
     summary = [=[
         Sethrak Commanders are sethrak found at the Skycallers' Spire in Vol'dun during Ember Court: Maldraxxus Army.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -15633,7 +15328,7 @@ NS.RegisterNamedMob(174266, {
 -- === END: 174266 ===
 
 -- === ENTRY: 174265 ===
--- generated: b1583bd606ef
+-- generated: dc9ace3ee844
 NS.RegisterNamedMob(174265, {
     name = "Sethrak Guardian",
     subtitle = "Sethrak",
@@ -15649,7 +15344,6 @@ NS.RegisterNamedMob(174265, {
     summary = [=[
         Sethrak Guardians are sethrak found at the Skycallers' Spire in Vol'dun during Ember Court: Maldraxxus Army.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -15676,7 +15370,7 @@ NS.RegisterNamedMob(174265, {
 -- === END: 174265 ===
 
 -- === ENTRY: 174256 ===
--- generated: 7c4265712313
+-- generated: 25a350eef329
 NS.RegisterNamedMob(174256, {
     name = "Sethrak Scrollkeeper",
     subtitle = "Sethrak",
@@ -15692,7 +15386,6 @@ NS.RegisterNamedMob(174256, {
     summary = [=[
         Sethrak Scrollkeepers are sethrak found at the Skycallers' Spire in Vol'dun during Ember Court: Maldraxxus Army.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258889,
@@ -15710,7 +15403,7 @@ NS.RegisterNamedMob(174256, {
 -- === END: 174256 ===
 
 -- === ENTRY: 135006 ===
--- generated: fcd19555055f
+-- generated: 69aabcb1e98c
 NS.RegisterNamedMob(135006, {
     name = "Siroccan",
     subtitle = "Sandstorm elemental",
@@ -15724,7 +15417,6 @@ NS.RegisterNamedMob(135006, {
         { "Status", "Killable" },
     },
     summary = [=[Siroccans are sandstorm elementals that roam the Cracked Coast in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261894,
@@ -15744,7 +15436,7 @@ NS.RegisterNamedMob(135006, {
 -- === END: 135006 ===
 
 -- === ENTRY: 136732 ===
--- generated: 0ef5437f44bf
+-- generated: 624e373d07d5
 NS.RegisterNamedMob(136732, {
     name = "Skithis the Infused",
     subtitle = "Sethrak · Faithless",
@@ -15761,7 +15453,6 @@ NS.RegisterNamedMob(136732, {
     summary = [=[
         Skithis the Infused is a sethrak found siphoning power from a large Azerite crystal in the Blistering Wastes in Vol'dun while the world quest Azerite Empowerment (Skithis the Infused) is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277192,
@@ -15803,7 +15494,7 @@ NS.RegisterNamedMob(136732, {
 -- === END: 136732 ===
 
 -- === ENTRY: 128795 ===
--- generated: 396aa57a6b5c
+-- generated: a802cda9b30b
 NS.RegisterNamedMob(128795, {
     name = "Cook Shak'mak",
     subtitle = "Skeletal troll",
@@ -15819,7 +15510,6 @@ NS.RegisterNamedMob(128795, {
     summary = [=[
         Cook Shak'mak is a skeletal troll kneeling next to a dead Scorpashi Bladetail on the northwestern outskirts of the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -15864,7 +15554,7 @@ NS.RegisterNamedMob(128795, {
 -- === END: 128795 ===
 
 -- === ENTRY: 128757 ===
--- generated: 15efa2ff3af1
+-- generated: 8c4d859b03e4
 NS.RegisterNamedMob(128757, {
     name = "Lookout Sezza",
     subtitle = "Skeletal troll",
@@ -15882,7 +15572,6 @@ NS.RegisterNamedMob(128757, {
 
         A Vision of Sezza appears during The First Time I Died as one of the pirates who gathered at the Cursed Altar of Zem'lan to witness the ritual in which Pirate-King Zem'lan cursed his crew into skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -15927,7 +15616,7 @@ NS.RegisterNamedMob(128757, {
 -- === END: 128757 ===
 
 -- === ENTRY: 128404 ===
--- generated: 2fbe9e64d013
+-- generated: 437488c774ef
 NS.RegisterNamedMob(128404, {
     name = "Shackled Beetle",
     subtitle = "Beetle",
@@ -15941,7 +15630,6 @@ NS.RegisterNamedMob(128404, {
         { "Status", "Killable" },
     },
     summary = [=[Shackled Beetles are beetles found across the Port of Zem'lan in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270380,
@@ -15955,7 +15643,7 @@ NS.RegisterNamedMob(128404, {
 -- === END: 128404 ===
 
 -- === ENTRY: 128617 ===
--- generated: 04752fff67ca
+-- generated: 7d6d31e64793
 NS.RegisterNamedMob(128617, {
     name = "Shady Deckhand",
     subtitle = "Human · Ashvane Trading Company",
@@ -15972,7 +15660,6 @@ NS.RegisterNamedMob(128617, {
     summary = [=[
         Shady Deckhands are members of the Ashvane Trading Company located across Redrock Harbor and aboard The Siren's Call in Vol'dun. Some are sneaking around in Stealth and inspecting the supplies around the area, while others are out in the open conversing with one another. There are reports that they've been stealing supplies from the company, and Dockmaster Herrington asks adventurers (disguised with Ashvane Garb) to confront them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271443,
@@ -16019,7 +15706,7 @@ NS.RegisterNamedMob(128617, {
 -- === END: 128617 ===
 
 -- === ENTRY: 135298 ===
--- generated: b8798fbd4b2c
+-- generated: 65d44b149740
 NS.RegisterNamedMob(135298, {
     name = "Skycaller Apprentice",
     subtitle = "Sethrak · Faithless",
@@ -16034,7 +15721,6 @@ NS.RegisterNamedMob(135298, {
         { "Status", "Killable" },
     },
     summary = [=[Skycaller Apprentices are sethrak that roam the eastern part of the Thundering Terrace in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258889,
@@ -16048,7 +15734,7 @@ NS.RegisterNamedMob(135298, {
 -- === END: 135298 ===
 
 -- === ENTRY: 136225 ===
--- generated: 94b0bee0f896
+-- generated: 68039b1cc2d5
 NS.RegisterNamedMob(136225, {
     name = "Sirocite",
     subtitle = "Sandstorm elemental",
@@ -16062,7 +15748,6 @@ NS.RegisterNamedMob(136225, {
         { "Status", "Killable" },
     },
     summary = [=[Sirocites are sandstorm elementals that roam the Cracked Coast in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271777,
@@ -16087,7 +15772,7 @@ NS.RegisterNamedMob(136225, {
 -- === END: 136225 ===
 
 -- === ENTRY: 136338 ===
--- generated: b7cb56653c77
+-- generated: 21e8becf5d17
 NS.RegisterNamedMob(136338, {
     name = "Sirokar",
     subtitle = "Sandstorm elemental",
@@ -16103,7 +15788,6 @@ NS.RegisterNamedMob(136338, {
     summary = [=[
         Sirokar is a sandstorm elemental vignette located at the end of a cliff on the Cracked Coast in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261928,
@@ -16137,7 +15821,7 @@ NS.RegisterNamedMob(136338, {
 -- === END: 136338 ===
 
 -- === ENTRY: 136593 ===
--- generated: 31ee83286d51
+-- generated: 7fd03cff198d
 NS.RegisterNamedMob(136593, {
     name = "Sevriss",
     subtitle = "Snake",
@@ -16153,7 +15837,6 @@ NS.RegisterNamedMob(136593, {
     summary = [=[
         Sevriss is a large elite snake that roams the dunes north of Whistlebloom Oasis in Vol'dun. The Goldtusk Inn's "Giant Deadly Unstoppable Killer Cobra Experience" activity challenges participants to travel into the dunes and try not to be killed by Sevriss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270836,
@@ -16178,7 +15861,7 @@ NS.RegisterNamedMob(136593, {
 -- === END: 136593 ===
 
 -- === ENTRY: 129754 ===
--- generated: 455a2d5496ca
+-- generated: 5fb849476eae
 NS.RegisterNamedMob(129754, {
     name = "Shath'kar",
     subtitle = "Sethrak · Faithless",
@@ -16195,7 +15878,6 @@ NS.RegisterNamedMob(129754, {
     summary = [=[
         Shath'kar is a sethrak located near the eastern end of the Slithering Gulch in Vol'dun. He is a sadistic trapper who enjoys watching prisoners suffer, and is in the process of torturing several Zandalari and vulpera captives.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -16233,7 +15915,7 @@ NS.RegisterNamedMob(129754, {
 -- === END: 129754 ===
 
 -- === ENTRY: 135494 ===
--- generated: 0460dd8df6a8
+-- generated: a138d3bb8040
 NS.RegisterNamedMob(135494, {
     name = "Slateclaw Shrieker",
     subtitle = "Pterrordax",
@@ -16249,7 +15931,6 @@ NS.RegisterNamedMob(135494, {
     summary = [=[
         Slateclaw Shriekers are pterrordax located in Redrock Mesa in Vol'dun, mainly atop the mesa's main peak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260409,
@@ -16263,7 +15944,7 @@ NS.RegisterNamedMob(135494, {
 -- === END: 135494 ===
 
 -- === ENTRY: 128762 ===
--- generated: 9d63a3171a8b
+-- generated: 0124965afdaf
 NS.RegisterNamedMob(128762, {
     name = "Bonebender Shu'mu",
     subtitle = "Skeletal troll",
@@ -16279,7 +15960,6 @@ NS.RegisterNamedMob(128762, {
     summary = [=[
         Bonebender Shu'mu is a skeletal troll located in the southern Port of Zem'lan in Vol'dun, accompanied by a Subdued Exile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161718,
@@ -16329,7 +16009,7 @@ NS.RegisterNamedMob(128762, {
 -- === END: 128762 ===
 
 -- === ENTRY: 174257 ===
--- generated: 66d231880962
+-- generated: 9b16f3e4a551
 NS.RegisterNamedMob(174257, {
     name = "Sethrak Spireguard",
     subtitle = "Sethrak",
@@ -16345,7 +16025,6 @@ NS.RegisterNamedMob(174257, {
     summary = [=[
         Sethrak Spireguards are sethrak found at the Skycallers' Spire in Vol'dun during Ember Court: Maldraxxus Army.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -16396,7 +16075,7 @@ NS.RegisterNamedMob(174260, {
 -- === END: 174260 ===
 
 -- === ENTRY: 144610 ===
--- generated: 8824d1f2e40b
+-- generated: 8b7f279d56fc
 NS.RegisterNamedMob(144610, {
     name = "Silverskin Remora (Vol'dun)",
     subtitle = "Giant remora",
@@ -16410,7 +16089,6 @@ NS.RegisterNamedMob(144610, {
         { "Status", "Killable" },
     },
     summary = [=[Silverskin Remoras are giant remoras found along the western coast of Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -16424,7 +16102,7 @@ NS.RegisterNamedMob(144610, {
 -- === END: 144610 ===
 
 -- === ENTRY: 136475 ===
--- generated: 93220498e302
+-- generated: f3189af16137
 NS.RegisterNamedMob(136475, {
     name = "Speckled Bullfrog",
     subtitle = "Frog",
@@ -16440,7 +16118,6 @@ NS.RegisterNamedMob(136475, {
     summary = [=[
         Speckled Bullfrogs are frogs that roam Darkwood Shoal, the Shrouded Shore, and their surrounding areas in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259235,
@@ -16454,7 +16131,7 @@ NS.RegisterNamedMob(136475, {
 -- === END: 136475 ===
 
 -- === ENTRY: 174207 ===
--- generated: 723353b27cc0
+-- generated: 725bbe12995f
 NS.RegisterNamedMob(174207, {
     name = "Fangcaller Srillik the Twelfth",
     subtitle = "Sethrak · Faithless",
@@ -16469,7 +16146,6 @@ NS.RegisterNamedMob(174207, {
         { "Status", "Killable" },
     },
     summary = [=[Fangcaller Srillik the Twelfth is a sethrak located at Skycallers' Spire in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -16553,7 +16229,7 @@ NS.RegisterNamedMob(137424, {
 -- === END: 137424 ===
 
 -- === ENTRY: 126644 ===
--- generated: 2661aebd6669
+-- generated: 5526cef74210
 NS.RegisterNamedMob(126644, {
     name = "Snarltooth",
     subtitle = "Hyena",
@@ -16569,7 +16245,6 @@ NS.RegisterNamedMob(126644, {
     summary = [=[
         Snarltooth is a hyena located inside the Snarlfang Den in Vol'dun. He frequently attacks the alpacas at the nearby Scorched Sands Outpost at night, laughing maniacally as he slaughters his prey.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -16594,7 +16269,7 @@ NS.RegisterNamedMob(126644, {
 -- === END: 126644 ===
 
 -- === ENTRY: 126643 ===
--- generated: 581ee1fdb6ce
+-- generated: 7250b0754a97
 NS.RegisterNamedMob(126643, {
     name = "Snarlfang Hyena",
     subtitle = "Hyena",
@@ -16610,7 +16285,6 @@ NS.RegisterNamedMob(126643, {
     summary = [=[
         Snarlfang Hyenas are hyenas located in the Arid Basin in Vol'dun, specifically in and around the Snarlfang Den. Many are seen feasting on dead Alpacas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -16626,7 +16300,7 @@ NS.RegisterNamedMob(126643, {
 -- === END: 126643 ===
 
 -- === ENTRY: 128356 ===
--- generated: ba920045732b
+-- generated: 45ca42670725
 NS.RegisterNamedMob(128356, {
     name = "Soulspitter Cobra",
     subtitle = "Snake",
@@ -16642,7 +16316,6 @@ NS.RegisterNamedMob(128356, {
     summary = [=[
         Soulspitter Cobras are snakes that accompany Basher Hak'anjin, Bun'zia the Hacker, Gunner Zol'jabu, Lookout Rakana, Lookout Ungalra, Master Gunner Garna, Tamer Dukazi, Tamer Khuwaza, Tamer Sejuuma, Umbo the Sneak, and Zuk'su in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270549,
@@ -16660,7 +16333,7 @@ NS.RegisterNamedMob(128356, {
 -- === END: 128356 ===
 
 -- === ENTRY: 130042 ===
--- generated: 80c9e18dc2d5
+-- generated: 01a8ab5853a4
 NS.RegisterNamedMob(130042, {
     name = "Stoneclaw Crab",
     subtitle = "Crab",
@@ -16676,7 +16349,6 @@ NS.RegisterNamedMob(130042, {
     summary = [=[
         Stoneclaw Crabs are crabs located in several coastline areas in Vol'dun, including the Forgotten Marsh and parts of the Shrouded Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256069,
@@ -16695,7 +16367,7 @@ NS.RegisterNamedMob(130042, {
 -- === END: 130042 ===
 
 -- === ENTRY: 128763 ===
--- generated: 486b5b200599
+-- generated: 343d192a5e63
 NS.RegisterNamedMob(128763, {
     name = "Bos'n Sno",
     subtitle = "Skeletal troll",
@@ -16713,7 +16385,6 @@ NS.RegisterNamedMob(128763, {
 
         A Vision of Bos'n Sno appears during The First Time I Died as one of the pirates who gathered at the Cursed Altar of Zem'lan to witness the ritual in which Pirate-King Zem'lan cursed his crew into skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -16780,7 +16451,7 @@ NS.RegisterNamedMob(135853, {
 -- === END: 135853 ===
 
 -- === ENTRY: 129436 ===
--- generated: e83822d9f44d
+-- generated: 57652bdc57cd
 NS.RegisterNamedMob(129436, {
     name = "Soul-Trapped Guardian",
     subtitle = "Zandalari golem",
@@ -16796,7 +16467,6 @@ NS.RegisterNamedMob(129436, {
     summary = [=[
         Soul-Trapped Guardians are Zandalari golems that roam the Court of Zak'rajan in Vol'dun. When one is destroyed, a Released Spirit emerges from it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270993,
@@ -16832,7 +16502,7 @@ NS.RegisterNamedMob(129436, {
 -- === END: 129436 ===
 
 -- === ENTRY: 135339 ===
--- generated: dc4fecffc71c
+-- generated: ef267bce6ee2
 NS.RegisterNamedMob(135339, {
     name = "Snarl (hyena)",
     subtitle = "Hyena",
@@ -16848,7 +16518,6 @@ NS.RegisterNamedMob(135339, {
     summary = [=[
         Snarl is one of Tongo's pet hyenas, along with Gnarl. The two are located at Tongo's Hideout in Vol'dun, feasting on a dead Zandalari Exile while Tongo looks on.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270424,
@@ -16862,7 +16531,7 @@ NS.RegisterNamedMob(135339, {
 -- === END: 135339 ===
 
 -- === ENTRY: 130466 ===
--- generated: cb3a31372af0
+-- generated: 4261025cc510
 NS.RegisterNamedMob(130466, {
     name = "Fangcaller Sraka",
     subtitle = "Sethrak · Faithless",
@@ -16879,7 +16548,6 @@ NS.RegisterNamedMob(130466, {
     summary = [=[
         Fangcaller Sraka is the leader of the Faithless sethrak's attack on the Abandoned Burrows in Vol'dun. Nisha asks adventurers to help her kill Sraka, who is in possession of a strategic map drawn by Nisha.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255741,
@@ -16926,7 +16594,7 @@ NS.RegisterNamedMob(130466, {
 -- === END: 130466 ===
 
 -- === ENTRY: 125299 ===
--- generated: 905defdd2328
+-- generated: f52e7cf32088
 NS.RegisterNamedMob(125299, {
     name = "Soultainted Cobra",
     subtitle = "Snake",
@@ -16942,7 +16610,6 @@ NS.RegisterNamedMob(125299, {
     summary = [=[
         Soultainted Cobras are large snakes mostly found burrowing underground in the western outskirts of the Port of Zem'lan in Vol'dun. They are also seen accompanying Tamer Gonja and Tamer Zalo'bin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270546,
@@ -16962,7 +16629,7 @@ NS.RegisterNamedMob(125299, {
 -- === END: 125299 ===
 
 -- === ENTRY: 137714 ===
--- generated: 698d0b232c39
+-- generated: eaf2554933ec
 NS.RegisterNamedMob(137714, {
     name = "Starving Hornet",
     subtitle = "Wasp",
@@ -16978,7 +16645,6 @@ NS.RegisterNamedMob(137714, {
     summary = [=[
         Starving Hornets are wasps that attack the Akunda's Bite Sapling in Vol'dun during Giving Back to Nature.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258222,
@@ -16992,7 +16658,7 @@ NS.RegisterNamedMob(137714, {
 -- === END: 137714 ===
 
 -- === ENTRY: 140050 ===
--- generated: 2ee58acbeaad
+-- generated: 91581c0ff441
 NS.RegisterNamedMob(140050, {
     name = "Territorial Hydra",
     subtitle = "Mandragora",
@@ -17006,7 +16672,6 @@ NS.RegisterNamedMob(140050, {
         { "Status", "Killable" },
     },
     summary = [=[The Territorial Hydra is a mandragora located among the cliffs on the Cracked Coast in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161509,
@@ -17047,7 +16712,7 @@ NS.RegisterNamedMob(140050, {
 -- === END: 140050 ===
 
 -- === ENTRY: 128351 ===
--- generated: bc86efedc2ca
+-- generated: d4c1614c600e
 NS.RegisterNamedMob(128351, {
     name = "Subdued Exile",
     subtitle = "Named Creature",
@@ -17062,7 +16727,6 @@ NS.RegisterNamedMob(128351, {
     summary = [=[
         Subdued Exiles are dire troll zombies that accompany Bonebender Shu'mu, Bonebender Sun'la, Bonebender Wonashi, Master Bos'n Segazea, and Quartermaster Boonzali in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270469,
@@ -17080,7 +16744,7 @@ NS.RegisterNamedMob(128351, {
 -- === END: 128351 ===
 
 -- === ENTRY: 128835 ===
--- generated: 08f0039ac58f
+-- generated: d2510a15e5c1
 NS.RegisterNamedMob(128835, {
     name = "Bos'n Tayadur",
     subtitle = "Skeletal troll",
@@ -17096,7 +16760,6 @@ NS.RegisterNamedMob(128835, {
     summary = [=[
         Bos'n Tayadur is a skeletal troll sleeping on the north side of the southern dock in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -17141,7 +16804,7 @@ NS.RegisterNamedMob(128835, {
 -- === END: 128835 ===
 
 -- === ENTRY: 136680 ===
--- generated: d554d586b37f
+-- generated: c148d327f58a
 NS.RegisterNamedMob(136680, {
     name = "Gunner Sumanko",
     subtitle = "Skeletal troll",
@@ -17157,7 +16820,6 @@ NS.RegisterNamedMob(136680, {
     summary = [=[
         Gunner Sumanko is a skeletal troll sparring against a Tiki Target on the Port of Zem'lan's western dock in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -17204,7 +16866,7 @@ NS.RegisterNamedMob(136680, {
 -- === END: 136680 ===
 
 -- === ENTRY: 135880 ===
--- generated: 8a289325a3af
+-- generated: bce3fe60c7af
 NS.RegisterNamedMob(135880, {
     name = "Stormcoil Tide-Hunter",
     subtitle = "Naga · Stormcoil",
@@ -17221,7 +16883,6 @@ NS.RegisterNamedMob(135880, {
     summary = [=[
         Stormcoil Tide-Hunters are Stormcoil naga that accompany the Stormcoil army in invading the Shrouded Shore in Vol'dun during Wrath of the Tiger.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -17274,7 +16935,7 @@ NS.RegisterNamedMob(129761, {
 -- === END: 129761 ===
 
 -- === ENTRY: 136595 ===
--- generated: 889205cc0ca5
+-- generated: 494c6d35a625
 NS.RegisterNamedMob(136595, {
     name = "Taz'raka the Traitor",
     subtitle = "Skeletal troll",
@@ -17290,7 +16951,6 @@ NS.RegisterNamedMob(136595, {
     summary = [=[
         Taz'raka the Traitor is a skeletal troll located inside a building in some ruins north of the Port of Zem'lan in Vol'dun, sitting among several skeletons. A known criminal, he has been ambushing travelers on the road, and several caravans have combined resources to offer a reward for his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270486,
@@ -17359,7 +17019,7 @@ NS.RegisterNamedMob(133897, {
 -- === END: 133897 ===
 
 -- === ENTRY: 136464 ===
--- generated: 63afa0eff91f
+-- generated: de9d2539fe5b
 NS.RegisterNamedMob(136464, {
     name = "Stormcoil Berserker",
     subtitle = "Naga brute · Stormcoil",
@@ -17377,7 +17037,6 @@ NS.RegisterNamedMob(136464, {
     summary = [=[
         Stormcoil Berserkers are Stormcoil naga brutes located in Darkwood Shoal in Vol'dun. During Wrath of the Tiger, several of them are part of the Stormcoil army that invade the Shrouded Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217238,
@@ -17402,7 +17061,7 @@ NS.RegisterNamedMob(136464, {
 -- === END: 136464 ===
 
 -- === ENTRY: 128847 ===
--- generated: 2e9ff06de0a5
+-- generated: 087481d11b3d
 NS.RegisterNamedMob(128847, {
     name = "Quartermaster Tasunya",
     subtitle = "Skeletal troll",
@@ -17418,7 +17077,6 @@ NS.RegisterNamedMob(128847, {
     summary = [=[
         Quartermaster Tasunya is a skeletal troll that wanders around an area in the central Port of Zem'lan in Vol'dun, carrying crates back and forth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -17463,7 +17121,7 @@ NS.RegisterNamedMob(128847, {
 -- === END: 128847 ===
 
 -- === ENTRY: 134062 ===
--- generated: 5364cb436893
+-- generated: 6aea3f4d2ac9
 NS.RegisterNamedMob(134062, {
     name = "Stormcoil Tidecaller",
     subtitle = "Naga · Stormcoil",
@@ -17481,7 +17139,6 @@ NS.RegisterNamedMob(134062, {
     summary = [=[
         Stormcoil Tidecallers are Stormcoil naga located in Darkwood Shoal in Vol'dun. They are accompanied by Bound Tide Elementals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259329,
@@ -17525,7 +17182,7 @@ NS.RegisterNamedMob(134062, {
 -- === END: 134062 ===
 
 -- === ENTRY: 134068 ===
--- generated: b1f52e1fe957
+-- generated: 9a5c2ff9d6d7
 NS.RegisterNamedMob(134068, {
     name = "Stormcoil Dragoon",
     subtitle = "Naga · Stormcoil",
@@ -17543,7 +17200,6 @@ NS.RegisterNamedMob(134068, {
     summary = [=[
         Stormcoil Dragoons are Stormcoil naga located in Darkwood Shoal in Vol'dun. During Wrath of the Tiger, many of them are part of the Stormcoil army that invade the Shrouded Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -17587,7 +17243,7 @@ NS.RegisterNamedMob(134068, {
 -- === END: 134068 ===
 
 -- === ENTRY: 128864 ===
--- generated: d18bd96a9de2
+-- generated: 26749c1e3db1
 NS.RegisterNamedMob(128864, {
     name = "Bonebender Sun'la",
     subtitle = "Skeletal troll",
@@ -17603,7 +17259,6 @@ NS.RegisterNamedMob(128864, {
     summary = [=[
         Bonebender Sun'la is a skeletal troll subjugating a group of Subdued Exiles in an alcove in the northwestern Port of Zem'lan in Vol'dun. Bonebender Wonashi is standing nearby, doing the same.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161718,
@@ -17653,7 +17308,7 @@ NS.RegisterNamedMob(128864, {
 -- === END: 128864 ===
 
 -- === ENTRY: 134571 ===
--- generated: c2946630acce
+-- generated: 30ce5d7e5de5
 NS.RegisterNamedMob(134571, {
     name = "Skycaller Teskris",
     subtitle = "Sethrak · Faithless",
@@ -17670,7 +17325,6 @@ NS.RegisterNamedMob(134571, {
     summary = [=[
         Skycaller Teskris is a sethrak vignette located inside a large unnamed cave just east of Redsilt Wash in northwestern Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274110,
@@ -17766,7 +17420,7 @@ NS.RegisterNamedMob(129638, {
 -- === END: 129638 ===
 
 -- === ENTRY: 133843 ===
--- generated: 1b4215b00c3d
+-- generated: 881bd3826b43
 NS.RegisterNamedMob(133843, {
     name = "First Mate Swainbeak",
     subtitle = "Parrot",
@@ -17787,7 +17441,6 @@ NS.RegisterNamedMob(133843, {
 
         Swainbeak can also be summoned by wearing Marrow's Sash and having Salty Dog Crackers in your bag to briefly accompany the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256403,
@@ -17847,7 +17500,7 @@ NS.RegisterNamedMob(133843, {
 -- === END: 133843 ===
 
 -- === ENTRY: 145280 ===
--- generated: 55adb1a0f193
+-- generated: d3f76f0d6eaa
 NS.RegisterNamedMob(145280, {
     name = "Warlord Surgios",
     subtitle = "Sethrak · Faithless",
@@ -17864,7 +17517,6 @@ NS.RegisterNamedMob(145280, {
     summary = [=[
         Warlord Surgios is the leader of Scalefang Outpost in Vol'dun. He loves shiny, rotating things and has stolen Dataguru Gryzix's "mind enhancer" helmet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294565,
@@ -17902,7 +17554,7 @@ NS.RegisterNamedMob(145280, {
 -- === END: 145280 ===
 
 -- === ENTRY: 134059 ===
--- generated: a121b5abfe77
+-- generated: 9f8750c20686
 NS.RegisterNamedMob(134059, {
     name = "Stormcoil Sorceress",
     subtitle = "Naga · Stormcoil",
@@ -17918,7 +17570,6 @@ NS.RegisterNamedMob(134059, {
         { "Status", "Killable" },
     },
     summary = [=[Stormcoil Sorceresses are Stormcoil naga located in Darkwood Shoal in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262760,
@@ -17985,7 +17636,7 @@ NS.RegisterNamedMob(129762, {
 -- === END: 129762 ===
 
 -- === ENTRY: 136926 ===
--- generated: 6744f7d2d166
+-- generated: 83a10be7947f
 NS.RegisterNamedMob(136926, {
     name = "Tideflat Seer",
     subtitle = "Murloc · Tideflat",
@@ -18002,7 +17653,6 @@ NS.RegisterNamedMob(136926, {
     summary = [=[
         Tideflat Seers are Tideflat murlocs located in the Forgotten Marsh in Vol'dun, often in the company of the larger Tideflat Gillmongers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15586,
@@ -18025,7 +17675,7 @@ NS.RegisterNamedMob(136926, {
 -- === END: 136926 ===
 
 -- === ENTRY: 129672 ===
--- generated: 4ede927daeff
+-- generated: c333d6c19ab4
 NS.RegisterNamedMob(129672, {
     name = "Tortured Spirit (Vol'dun)",
     subtitle = "Zandalari troll",
@@ -18041,7 +17691,6 @@ NS.RegisterNamedMob(129672, {
     summary = [=[
         Tortured Spirits are Zandalari troll ghosts that roam the Bone Pit and the southern outskirts of the Court of Zak'rajan in Vol'dun, often near Lifeless Golems. They are evidently souls who have managed to escape from being trapped inside Zak'rajan the Undying's golems.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258179,
@@ -18085,7 +17734,7 @@ NS.RegisterNamedMob(129672, {
 -- === END: 129672 ===
 
 -- === ENTRY: 128758 ===
--- generated: 09b1a873a1a4
+-- generated: f338e7e6b2ba
 NS.RegisterNamedMob(128758, {
     name = "Lookout Ungalra",
     subtitle = "Skeletal troll",
@@ -18103,7 +17752,6 @@ NS.RegisterNamedMob(128758, {
 
         A Vision of Shredder Ungalra appears during The Day the Port Fell as one of the pirates who held off a group of refugees that sought passage on Pirate-King Zem'lan's ships.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -18155,7 +17803,7 @@ NS.RegisterNamedMob(128758, {
 -- === END: 128758 ===
 
 -- === ENTRY: 128850 ===
--- generated: 2ab1ea168a4e
+-- generated: dd1aeb6d1f16
 NS.RegisterNamedMob(128850, {
     name = "Apprentice Valin'ini",
     subtitle = "Skeletal troll",
@@ -18171,7 +17819,6 @@ NS.RegisterNamedMob(128850, {
     summary = [=[
         Apprentice Valin'ini is a skeletal troll that carries crates back and forth in the northwestern Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131577,
@@ -18221,7 +17868,7 @@ NS.RegisterNamedMob(128850, {
 -- === END: 128850 ===
 
 -- === ENTRY: 128858 ===
--- generated: 5a4c800b0094
+-- generated: 42da380ea2b4
 NS.RegisterNamedMob(128858, {
     name = "Lazy Tzushu",
     subtitle = "Skeletal troll",
@@ -18237,7 +17884,6 @@ NS.RegisterNamedMob(128858, {
     summary = [=[
         Lazy Tzushu is a skeletal troll sitting among several bottles and drinking on the south side of the western dock in the Port of Zem'lan in Vol'dun. He will occasionally yell taunting lines directed to Master Bos'n Segazea and the three workers — Jublaya Four-Fingers, Rigger Unjaazi, and Zalnon'mak — carrying crates onto the shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -18289,7 +17935,7 @@ NS.RegisterNamedMob(128858, {
 -- === END: 128858 ===
 
 -- === ENTRY: 127758 ===
--- generated: b6d9c7d834f4
+-- generated: 7f28a7aa5d4f
 NS.RegisterNamedMob(127758, {
     name = "Thornspine Saurolisk",
     subtitle = "Saurolisk",
@@ -18305,7 +17951,6 @@ NS.RegisterNamedMob(127758, {
     summary = [=[
         Thornspine Saurolisks are saurolisks located in the Blistering Wastes and the outcroppings surrounding the Prickly Grove and Vulpera Hideaway in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256350,
@@ -18353,7 +17998,7 @@ NS.RegisterNamedMob(134700, {
 -- === END: 134700 ===
 
 -- === ENTRY: 128822 ===
--- generated: 9d50e28d6f73
+-- generated: 2378667acd97
 NS.RegisterNamedMob(128822, {
     name = "Rigger Unjaazi",
     subtitle = "Skeletal troll",
@@ -18369,7 +18014,6 @@ NS.RegisterNamedMob(128822, {
     summary = [=[
         Rigger Unjaazi is a skeletal troll who walks back and forth between the shore and an underwater alcove between the western and central docks in the Port of Zem'lan in Vol'dun, carrying crates from underwater up onto dry land.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -18419,7 +18063,7 @@ NS.RegisterNamedMob(128822, {
 -- === END: 128822 ===
 
 -- === ENTRY: 136925 ===
--- generated: 047bd460dbd2
+-- generated: 0d84f1cfa3f9
 NS.RegisterNamedMob(136925, {
     name = "Tideflat Gillmonger",
     subtitle = "Murloc · Tideflat",
@@ -18434,7 +18078,6 @@ NS.RegisterNamedMob(136925, {
         { "Status", "Killable" },
     },
     summary = [=[Tideflat Gillmongers are Tideflat murlocs located in the Forgotten Marsh in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271856,
@@ -18459,7 +18102,7 @@ NS.RegisterNamedMob(136925, {
 -- === END: 136925 ===
 
 -- === ENTRY: 130401 ===
--- generated: 95d7dea5765f
+-- generated: 73c8eccbd1af
 NS.RegisterNamedMob(130401, {
     name = "Vathikur",
     subtitle = "Snake",
@@ -18475,7 +18118,6 @@ NS.RegisterNamedMob(130401, {
     summary = [=[
         Vathikur is a snake vignette that emerges from the ground in an enclosed area in southeastern Vol'dun after all of the Pit Snakes in the area have been killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272250,
@@ -18507,7 +18149,7 @@ NS.RegisterNamedMob(130401, {
 -- === END: 130401 ===
 
 -- === ENTRY: 136446 ===
--- generated: fa2f20d21c8f
+-- generated: afc002168686
 NS.RegisterNamedMob(136446, {
     name = "Master Gunner Torwec",
     subtitle = "Skeletal troll",
@@ -18523,7 +18165,6 @@ NS.RegisterNamedMob(136446, {
     summary = [=[
         Master Gunner Torwec is a skeletal troll who wanders along the western dock in the Port of Zem'lan in Vol'dun. He holds the Idol of Sacrifice, one of the three idols that were used by Pirate-King Zem'lan to curse his crew into skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274294,
@@ -18569,7 +18210,7 @@ NS.RegisterNamedMob(136446, {
 -- === END: 136446 ===
 
 -- === ENTRY: 138540 ===
--- generated: 3fa16f734298
+-- generated: e6ada9115add
 NS.RegisterNamedMob(138540, {
     name = "Venomous Cobra",
     subtitle = "Snake",
@@ -18585,7 +18226,6 @@ NS.RegisterNamedMob(138540, {
     summary = [=[
         Venomous Cobras are small snakes that can be summoned by Fangcaller Xorreth in the Slithering Gulch in Vol'dun while the world quest Fangcaller Xorreth (quest) is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270836,
@@ -18606,7 +18246,7 @@ NS.RegisterNamedMob(138540, {
 -- === END: 138540 ===
 
 -- === ENTRY: 135326 ===
--- generated: 7b4490ff5682
+-- generated: c3cc5924bf11
 NS.RegisterNamedMob(135326, {
     name = "Tongo",
     subtitle = "Zandalari troll",
@@ -18622,7 +18262,6 @@ NS.RegisterNamedMob(135326, {
     summary = [=[
         Tongo is the leader of a gang of exiled Zandalari trolls in Vol'dun. He is a cruel and sadistic marauder, and his gang is notorious for torturing their prey. He and his gang have been hired by Mojambo to act as reinforcements for Mojambo's attack on the Scorched Sands Outpost, and so the outpost's leader Razgaji asks adventurers to kill Tongo at his hideout and collect his head. Said head is later used by adventurers to provoke Mojambo into a duel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260291,
@@ -18659,7 +18298,7 @@ NS.RegisterNamedMob(135326, {
 -- === END: 135326 ===
 
 -- === ENTRY: 135042 ===
--- generated: 7dff400525fa
+-- generated: 431c6b4d8ed9
 NS.RegisterNamedMob(135042, {
     name = "Crawg Tamer Traskniss",
     subtitle = "Sethrak · Faithless",
@@ -18676,7 +18315,6 @@ NS.RegisterNamedMob(135042, {
     summary = [=[
         Crawg Tamer Traskniss is a sethrak located in a cave at the Feeding Pits in Vol'dun, conducting a ritual to subjugate a group of Suppressed Crawgs through use of a magical Suppression Gate. Upon Traskniss' death, the gate dissipates, causing the crawgs to become Released Crawgs and stampede out of the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260886,
@@ -18711,7 +18349,7 @@ NS.RegisterNamedMob(135042, {
 -- === END: 135042 ===
 
 -- === ENTRY: 128724 ===
--- generated: e470ce1df830
+-- generated: eac172ab72c3
 NS.RegisterNamedMob(128724, {
     name = "Thunka",
     subtitle = "Skeletal troll",
@@ -18725,7 +18363,6 @@ NS.RegisterNamedMob(128724, {
         { "Status", "Killable" },
     },
     summary = [=[Thunka is a skeletal troll located in the southern Port of Zem'lan in Vol'dun, along with Grunka.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -18793,7 +18430,7 @@ NS.RegisterNamedMob(128287, {
 -- === END: 128287 ===
 
 -- === ENTRY: 128787 ===
--- generated: d3051cd1807c
+-- generated: 9d2118474961
 NS.RegisterNamedMob(128787, {
     name = "Umbo the Sneak",
     subtitle = "Skeletal troll",
@@ -18809,7 +18446,6 @@ NS.RegisterNamedMob(128787, {
     summary = [=[
         Umbo the Sneak is a skeletal troll located in the northeastern Port of Zem'lan in Vol'dun, accompanied by a Soulspitter Cobra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -18861,7 +18497,7 @@ NS.RegisterNamedMob(128787, {
 -- === END: 128787 ===
 
 -- === ENTRY: 128834 ===
--- generated: 57247b40f641
+-- generated: 36fcb98f0e54
 NS.RegisterNamedMob(128834, {
     name = "Tonga the Frisk",
     subtitle = "Skeletal troll",
@@ -18877,7 +18513,6 @@ NS.RegisterNamedMob(128834, {
     summary = [=[
         Tonga the Frisk is a skeletal troll sitting on an underwater crate and drinking between the western and central docks in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -18927,7 +18562,7 @@ NS.RegisterNamedMob(128834, {
 -- === END: 128834 ===
 
 -- === ENTRY: 147493 ===
--- generated: afc3523e3ec9
+-- generated: b6a8df18a0c1
 NS.RegisterNamedMob(147493, {
     name = "Toatana",
     subtitle = "Makrura",
@@ -18946,7 +18581,6 @@ NS.RegisterNamedMob(147493, {
 
         Xal'atath had been observing Toatana during her time stuck in Atal'Gral and challenged her for The Tempest Crown.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276785,
@@ -18983,7 +18617,7 @@ NS.RegisterNamedMob(147493, {
 -- === END: 147493 ===
 
 -- === ENTRY: 136548 ===
--- generated: e4a1ae1f30b2
+-- generated: d6f72034900f
 NS.RegisterNamedMob(136548, {
     name = "War Krolusk",
     subtitle = "Krolusk · Faithless",
@@ -19000,7 +18634,6 @@ NS.RegisterNamedMob(136548, {
     summary = [=[
         War Krolusks are small krolusks that accompany the Faithless forces in the Blistering Wastes (while Azerite Mining (Vol'dun) is available) and the dunes near the southwestern mountains in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261712,
@@ -19053,7 +18686,7 @@ NS.RegisterNamedMob(129288, {
 -- === END: 129288 ===
 
 -- === ENTRY: 133901 ===
--- generated: 3231254f8a1e
+-- generated: 4154f44cf65a
 NS.RegisterNamedMob(133901, {
     name = "Whistlebloom Impaler",
     subtitle = "Wasp",
@@ -19069,7 +18702,6 @@ NS.RegisterNamedMob(133901, {
     summary = [=[
         Whistlebloom Impalers are wasps that periodically approach the central pool in Whistlebloom Oasis in Vol'dun before being driven off by the Defiant Riverbeast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258222,
@@ -19090,7 +18722,7 @@ NS.RegisterNamedMob(133901, {
 -- === END: 133901 ===
 
 -- === ENTRY: 128853 ===
--- generated: 554d2151081e
+-- generated: dbfa6b59b445
 NS.RegisterNamedMob(128853, {
     name = "Vujaca the Greaser",
     subtitle = "Skeletal troll",
@@ -19106,7 +18738,6 @@ NS.RegisterNamedMob(128853, {
     summary = [=[
         Vujaca the Greaser is a skeletal troll conversing with Captain Ghun'tha in the western Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -19151,7 +18782,7 @@ NS.RegisterNamedMob(128853, {
 -- === END: 128853 ===
 
 -- === ENTRY: 128760 ===
--- generated: cd48ba732a17
+-- generated: f0e3d5a08afa
 NS.RegisterNamedMob(128760, {
     name = "Lookout Vor'sul",
     subtitle = "Skeletal troll",
@@ -19169,7 +18800,6 @@ NS.RegisterNamedMob(128760, {
 
         A Vision of Vor'sul appears during The Day the Port Fell as one of the pirates who held off a group of refugees that sought passage on Pirate-King Zem'lan's ships.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -19214,7 +18844,7 @@ NS.RegisterNamedMob(128760, {
 -- === END: 128760 ===
 
 -- === ENTRY: 134625 ===
--- generated: 6b9e0774023a
+-- generated: 7a032579d3c1
 NS.RegisterNamedMob(134625, {
     name = "Warmother Captive",
     subtitle = "Dire troll",
@@ -19230,7 +18860,6 @@ NS.RegisterNamedMob(134625, {
     summary = [=[
         The Warmother Captive is a dire blood troll vignette that's been captured by the Faithless and is found chained to a rock on the west side of the Thundering Terrace in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272273,
@@ -19270,7 +18899,7 @@ NS.RegisterNamedMob(134625, {
 -- === END: 134625 ===
 
 -- === ENTRY: 136596 ===
--- generated: 6d2a4c65f9a9
+-- generated: 9a6ce1d8b3e4
 NS.RegisterNamedMob(136596, {
     name = "Sandscout Vesarik",
     subtitle = "Sethrak · Faithless",
@@ -19287,7 +18916,6 @@ NS.RegisterNamedMob(136596, {
     summary = [=[
         Sandscout Vesarik is a sethrak that rides a krolusk around an area in the northwestern dunes in Vol'dun, south of Bwoljin's Fall and west of the Court of Zak'rajan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261773,
@@ -19322,7 +18950,7 @@ NS.RegisterNamedMob(136596, {
 -- === END: 136596 ===
 
 -- === ENTRY: 133887 ===
--- generated: b66e4076fb9a
+-- generated: c6e3f59a0b5f
 NS.RegisterNamedMob(133887, {
     name = "Whistlebloom Hatchling",
     subtitle = "Saurolisk",
@@ -19339,7 +18967,6 @@ NS.RegisterNamedMob(133887, {
     summary = [=[
         Whistlebloom Hatchlings are juvenile saurolisks located on the ridges around Whistlebloom Oasis in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256350,
@@ -19367,7 +18994,7 @@ NS.RegisterNamedMob(133887, {
 -- === END: 133887 ===
 
 -- === ENTRY: 145137 ===
--- generated: 2cd86745002b
+-- generated: 864546b8a7a8
 NS.RegisterNamedMob(145137, {
     name = "Venture Co. Repossesor",
     subtitle = "Jungle troll · Venture Company",
@@ -19382,7 +19009,6 @@ NS.RegisterNamedMob(145137, {
         { "Status", "Killable" },
     },
     summary = [=[Venture Co. Repossesors are jungle trolls located in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294882,
@@ -19408,7 +19034,7 @@ NS.RegisterNamedMob(145137, {
 -- === END: 145137 ===
 
 -- === ENTRY: 126645 ===
--- generated: 9826e3521d3e
+-- generated: 3bd89a526f4a
 NS.RegisterNamedMob(126645, {
     name = "Vol'duni Dunecrawler",
     subtitle = "Beetle",
@@ -19422,7 +19048,6 @@ NS.RegisterNamedMob(126645, {
         { "Status", "Killable" },
     },
     summary = [=[Vol'duni Dunecrawlers are beetles found around Exiles' Enclave in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270380,
@@ -19440,7 +19065,7 @@ NS.RegisterNamedMob(126645, {
 -- === END: 126645 ===
 
 -- === ENTRY: 129299 ===
--- generated: 2a5714384ad4
+-- generated: 48ed56893161
 NS.RegisterNamedMob(129299, {
     name = "Whistlebloom Egg",
     subtitle = "Egg",
@@ -19456,7 +19081,6 @@ NS.RegisterNamedMob(129299, {
     summary = [=[
         Whistlebloom Eggs are wasp eggs clinging to Infested Saurolisk corpses around Whistlebloom Oasis in Vol'dun. Destroying them releases Whistlebloom Drones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256127,
@@ -19470,7 +19094,7 @@ NS.RegisterNamedMob(129299, {
 -- === END: 129299 ===
 
 -- === ENTRY: 129287 ===
--- generated: f78bdb8d5a93
+-- generated: 9676125a48b5
 NS.RegisterNamedMob(129287, {
     name = "Whistlebloom Drone",
     subtitle = "Wasp",
@@ -19487,7 +19111,6 @@ NS.RegisterNamedMob(129287, {
     summary = [=[
         Whistlebloom Drones are small wasps that fly around Whistlebloom Oasis in Vol'dun in groups. They can also spawn from destroying Loose Whistlebloom Hives and Whistlebloom Eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256469,
@@ -19510,7 +19133,7 @@ NS.RegisterNamedMob(129287, {
 -- === END: 129287 ===
 
 -- === ENTRY: 129289 ===
--- generated: 0aa31ce4df79
+-- generated: 2827661f5496
 NS.RegisterNamedMob(129289, {
     name = "Whistlebloom Harvester",
     subtitle = "Wasp",
@@ -19526,7 +19149,6 @@ NS.RegisterNamedMob(129289, {
     summary = [=[
         Whistlebloom Harvesters are wasps that fly around Whistlebloom Oasis in Vol'dun. Some are seen tending to Loose Whistlebloom Hives or clutches of Whistlebloom Eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270831,
@@ -19547,7 +19169,7 @@ NS.RegisterNamedMob(129289, {
 -- === END: 129289 ===
 
 -- === ENTRY: 136695 ===
--- generated: 93740b543731
+-- generated: cfa17706b501
 NS.RegisterNamedMob(136695, {
     name = "Navigator Vocawa",
     subtitle = "Skeletal troll",
@@ -19561,7 +19183,6 @@ NS.RegisterNamedMob(136695, {
         { "Status", "Killable" },
     },
     summary = [=[Navigator Vocawa is a skeletal troll located in the southeastern Port of Zem'lan in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -19606,7 +19227,7 @@ NS.RegisterNamedMob(136695, {
 -- === END: 136695 ===
 
 -- === ENTRY: 130396 ===
--- generated: b142acbb50e0
+-- generated: 2248a9bcabbe
 NS.RegisterNamedMob(130396, {
     name = "Appraiser Versik",
     subtitle = "Sethrak · Faithless",
@@ -19623,7 +19244,6 @@ NS.RegisterNamedMob(130396, {
     summary = [=[
         Appraiser Versik is a sethrak located atop a platform in the Crater of Conquerors in Vol'dun, inspecting a group of Vulpera Kids to determine how much he can sell them for. Meerah asks adventurers to kill Versik and rescue the children.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261612,
@@ -19671,7 +19291,7 @@ NS.RegisterNamedMob(130396, {
 -- === END: 130396 ===
 
 -- === ENTRY: 133888 ===
--- generated: 843a6c4ca112
+-- generated: 7c1bb8645ac9
 NS.RegisterNamedMob(133888, {
     name = "Whistlebloom Hunter",
     subtitle = "Saurolisk",
@@ -19687,7 +19307,6 @@ NS.RegisterNamedMob(133888, {
     summary = [=[
         Whistlebloom Hunters are saurolisks located on the ridges around Whistlebloom Oasis in Vol'dun. Some are seen eating dead Zandalari Exiles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256409,
@@ -19713,7 +19332,7 @@ NS.RegisterNamedMob(133888, {
 -- === END: 133888 ===
 
 -- === ENTRY: 122678 ===
--- generated: 5336676f48a3
+-- generated: 41c044e6b3c7
 NS.RegisterNamedMob(122678, {
     name = "Venomous Sandstinger",
     subtitle = "Wasp",
@@ -19730,7 +19349,6 @@ NS.RegisterNamedMob(122678, {
     summary = [=[
         Venomous Sandstingers are wasps located in the Prickly Grove in Vol'dun. Some are accompanied by Sandstinger Drones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270831,
@@ -19748,7 +19366,7 @@ NS.RegisterNamedMob(122678, {
 -- === END: 122678 ===
 
 -- === ENTRY: 135061 ===
--- generated: 912e8d4ba4a9
+-- generated: d52b2dedb450
 NS.RegisterNamedMob(135061, {
     name = "Water Serpent",
     subtitle = "Snake",
@@ -19764,7 +19382,6 @@ NS.RegisterNamedMob(135061, {
     summary = [=[
         Water Serpents are small snakes that slither around in the puddles on the Verdant Plateau in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271288,
@@ -19778,7 +19395,7 @@ NS.RegisterNamedMob(135061, {
 -- === END: 135061 ===
 
 -- === ENTRY: 128739 ===
--- generated: 5a48f623e436
+-- generated: e8aae0db9047
 NS.RegisterNamedMob(128739, {
     name = "Vinchanta the Unsteady",
     subtitle = "Skeletal troll",
@@ -19794,7 +19411,6 @@ NS.RegisterNamedMob(128739, {
     summary = [=[
         Vinchanta the Unsteady is a skeletal troll located in the central Port of Zem'lan in Vol'dun, drinking with Useless Krak next to a Souldrained Refugee. A bottle of Zem'lan Blackeye Brew is sitting between them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -19839,7 +19455,7 @@ NS.RegisterNamedMob(128739, {
 -- === END: 128739 ===
 
 -- === ENTRY: 128824 ===
--- generated: 17f1bae29380
+-- generated: a23cb17b4c1e
 NS.RegisterNamedMob(128824, {
     name = "Zalnon'mak",
     subtitle = "Skeletal troll",
@@ -19857,7 +19473,6 @@ NS.RegisterNamedMob(128824, {
 
         Lazy Tzushu stole his hat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271283,
@@ -19907,7 +19522,7 @@ NS.RegisterNamedMob(128824, {
 -- === END: 128824 ===
 
 -- === ENTRY: 128878 ===
--- generated: f31e543fb5fe
+-- generated: 1aa2e44d9389
 NS.RegisterNamedMob(128878, {
     name = "Zenanju",
     subtitle = "Skeletal troll",
@@ -19923,7 +19538,6 @@ NS.RegisterNamedMob(128878, {
     summary = [=[
         Zenanju is a skeletal troll who spawns upon interacting with Freshly Dug Sand in the Port of Zem'lan in Vol'dun during Captain Gulnaku's Treasure (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -19947,7 +19561,7 @@ NS.RegisterNamedMob(128878, {
 -- === END: 128878 ===
 
 -- === ENTRY: 128453 ===
--- generated: 00bbddb2c9a5
+-- generated: 9938f454dcd3
 NS.RegisterNamedMob(128453, {
     name = "Witchdoctor Yoksa",
     subtitle = "Skeletal troll",
@@ -19965,7 +19579,6 @@ NS.RegisterNamedMob(128453, {
 
         According to Zem'lan's Bloody Notes, after First Mate Jamboya found three powerful cursed idols, Yoksa believed that he could use the objects to perform a powerful ritual and planned to test them on one of the refugees in the port. It is not stated exactly what happened next, but the results were apparently even better than Pirate-King Zem'lan expected, leading to Zem'lan conducting the ritual that turned his entire crew into undead skeletons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131577,
@@ -20041,7 +19654,7 @@ NS.RegisterNamedMob(139740, {
 -- === END: 139740 ===
 
 -- === ENTRY: 136601 ===
--- generated: b73e805b6505
+-- generated: 87c04b411cc8
 NS.RegisterNamedMob(136601, {
     name = "Za'roco the Grifter",
     subtitle = "Zandalari troll",
@@ -20057,7 +19670,6 @@ NS.RegisterNamedMob(136601, {
     summary = [=[
         Za'roco the Grifter is a Zandalari troll located inside a hollow in northeastern Zul'Ahjin in Vol'dun. He is described as a liar and thief who has betrayed his fellow exiles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270450,
@@ -20097,7 +19709,7 @@ NS.RegisterNamedMob(136601, {
 -- === END: 136601 ===
 
 -- === ENTRY: 129434 ===
--- generated: 46767cd82b59
+-- generated: 029b150e21c2
 NS.RegisterNamedMob(129434, {
     name = "Zak'rajan the Undying",
     subtitle = "Troll spectre",
@@ -20115,7 +19727,6 @@ NS.RegisterNamedMob(129434, {
 
         Zak'rajan is found in his throne room at the top of the court, where he is normally protected by a Spirit Shield — powered by the souls of his followers — that shields him from all damage. However, a trio of vulpera scavengers — Kenzou, Omi, and Tacha — along with a Horde adventurer eventually confront Zak'rajan in order to plunder the powerful artifacts from his throne room. Using a soulcatcher totem filled with souls drained from the golems in the ruins, Tacha unleashes a barrage of spirits that dispels Zak'rajan's shield and exposes him to attack. The vulpera and the adventurer then kill Zak'rajan and ransack his treasures. With his dying words, Zak'rajan pleads for Bwonsamdi to "let him die this time".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256716,
@@ -20150,7 +19761,7 @@ NS.RegisterNamedMob(129434, {
 -- === END: 129434 ===
 
 -- === ENTRY: withered_lashling ===
--- generated: 9410dea1c6fd
+-- generated: 9b475eeea82f
 NS.RegisterNamedMob("withered_lashling", {
     name = "Withered Lashling",
     subtitle = "Lasher",
@@ -20164,7 +19775,6 @@ NS.RegisterNamedMob("withered_lashling", {
         { "Status", "Killable" },
     },
     summary = [=[Withered Lashlings are lashers found in various locations in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270594,
@@ -20184,7 +19794,7 @@ NS.RegisterNamedMob("withered_lashling", {
 -- === END: withered_lashling ===
 
 -- === ENTRY: 127025 ===
--- generated: 3836a9c84016
+-- generated: 13a2b9b41ad5
 NS.RegisterNamedMob(127025, {
     name = "Pirate-King Zem'lan",
     subtitle = "Skeletal troll",
@@ -20200,7 +19810,6 @@ NS.RegisterNamedMob(127025, {
     summary = [=[
         Pirate-King Zem'lan is the tyrannical master of the Port of Zem'lan in Vol'dun, which he rules over with his crew of the eternal damned. Ages ago, when the port was threatened by sethrak, Zem'lan cursed his crew into undead monsters and forced them to serve him for eternity.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270488,
@@ -20243,7 +19852,7 @@ NS.RegisterNamedMob(127025, {
 -- === END: 127025 ===
 
 -- === ENTRY: 128793 ===
--- generated: 5ad313848624
+-- generated: 61183637ad6b
 NS.RegisterNamedMob(128793, {
     name = "Tamer Zalo'bin",
     subtitle = "Skeletal troll",
@@ -20259,7 +19868,6 @@ NS.RegisterNamedMob(128793, {
     summary = [=[
         Tamer Zalo'bin is a skeletal troll located on the western outskirt of the Port of Zem'lan in Vol'dun with a Soultainted Cobra next to two dead Riverbeast Calves. He appears to be trying to train the cobra to attack the sethrak by teaching it to attack the dead riverbeasts, but isn't having much success.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -20310,7 +19918,7 @@ NS.RegisterNamedMob(128793, {
 -- === END: 128793 ===
 
 -- === ENTRY: 128865 ===
--- generated: e3266560b2e3
+-- generated: 384450b82e9b
 NS.RegisterNamedMob(128865, {
     name = "Bonebender Wonashi",
     subtitle = "Skeletal troll",
@@ -20326,7 +19934,6 @@ NS.RegisterNamedMob(128865, {
     summary = [=[
         Bonebender Wonashi is a skeletal troll subjugating a group of Subdued Exiles in an alcove in the northwestern Port of Zem'lan in Vol'dun. Bonebender Sun'la is standing nearby, doing the same.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161718,
@@ -20376,7 +19983,7 @@ NS.RegisterNamedMob(128865, {
 -- === END: 128865 ===
 
 -- === ENTRY: withered_lasher ===
--- generated: f0c9f5d01c9b
+-- generated: 0ea489f03712
 NS.RegisterNamedMob("withered_lasher", {
     name = "Withered Lasher",
     subtitle = "Lasher",
@@ -20390,7 +19997,6 @@ NS.RegisterNamedMob("withered_lasher", {
         { "Status", "Killable" },
     },
     summary = [=[Withered Lashers are lashers found in various locations in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270404,
@@ -20408,7 +20014,7 @@ NS.RegisterNamedMob("withered_lasher", {
 -- === END: withered_lasher ===
 
 -- === ENTRY: 128857 ===
--- generated: c8ceeb11529c
+-- generated: 15a34cc3307d
 NS.RegisterNamedMob(128857, {
     name = "Xu'nanji",
     subtitle = "Skeletal troll",
@@ -20424,7 +20030,6 @@ NS.RegisterNamedMob(128857, {
     summary = [=[
         Xu'nanji is a skeletal troll facing Hagglin' Senjilak over an overturned crate filled with treasure, between the western and central docks in the Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -20469,7 +20074,7 @@ NS.RegisterNamedMob(128857, {
 -- === END: 128857 ===
 
 -- === ENTRY: 134250 ===
--- generated: ec2ecddd0dd9
+-- generated: 256bd4ba34be
 NS.RegisterNamedMob(134250, {
     name = "Overseer Zarjish",
     subtitle = "Naga · Stormcoil",
@@ -20486,7 +20091,6 @@ NS.RegisterNamedMob(134250, {
     summary = [=[
         Overseer Zarjish is the apparent leader of the Stormcoil naga in Darkwood Shoal in Vol'dun. He was ordered by Queen Azshara to search the region for the Ring of Tides.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271858,
@@ -20526,7 +20130,7 @@ NS.RegisterNamedMob(134250, {
 -- === END: 134250 ===
 
 -- === ENTRY: 128854 ===
--- generated: ea5e12ce44fb
+-- generated: da2e7a2689c9
 NS.RegisterNamedMob(128854, {
     name = "Yahlwei",
     subtitle = "Skeletal troll",
@@ -20542,7 +20146,6 @@ NS.RegisterNamedMob(128854, {
     summary = [=[
         Yahlwei is a skeletal troll sitting next to Zul the Cuddly in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -20640,7 +20243,7 @@ NS.RegisterNamedMob(128717, {
 -- === END: 128717 ===
 
 -- === ENTRY: 128872 ===
--- generated: c96b2108ce3e
+-- generated: c600ec921197
 NS.RegisterNamedMob(128872, {
     name = "Captain Zhonga",
     subtitle = "Skeletal troll",
@@ -20656,7 +20259,6 @@ NS.RegisterNamedMob(128872, {
     summary = [=[
         Captain Zhonga is a skeletal troll located next to First Mate Kiffa in the northwestern Port of Zem'lan in Vol'dun, overlooking a pile of Freshly Dug Sand and some Slaughtered Vulpera.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270473,
@@ -20686,7 +20288,7 @@ NS.RegisterNamedMob(128872, {
 -- === END: 128872 ===
 
 -- === ENTRY: zandalari_exile ===
--- generated: 1b10992840bb
+-- generated: b1919f7d9bbe
 NS.RegisterNamedMob("zandalari_exile", {
     name = "Zandalari Exile",
     subtitle = "Zandalari troll · Zandalari Empire (several)",
@@ -20702,7 +20304,6 @@ NS.RegisterNamedMob("zandalari_exile", {
     summary = [=[
         Zandalari Exiles are, as the name suggests, Zandalari trolls that have been banished to Vol'dun. They can be found all over the zone in numerous different locations and situations. Some wander across the zone with Alpacas, lie dead from various causes, sit imprisoned in Faithless or Ashvane Trading Company cages, or are part of various hostile gangs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260291,
@@ -20753,7 +20354,7 @@ NS.RegisterNamedMob("zandalari_exile", {
 -- === END: zandalari_exile ===
 
 -- === ENTRY: 136323 ===
--- generated: b98e9f745353
+-- generated: 2277368b4de8
 NS.RegisterNamedMob(136323, {
     name = "Fangcaller Xorreth",
     subtitle = "Sethrak · Faithless",
@@ -20770,7 +20371,6 @@ NS.RegisterNamedMob(136323, {
     summary = [=[
         Fangcaller Xorreth is a sethrak who appears in a clearing on the southeastern cliffs of the Slithering Gulch in Vol'dun while the world quest Fangcaller Xorreth (quest) is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272473,
@@ -20850,7 +20450,7 @@ NS.RegisterNamedMob(139787, {
 -- === END: 139787 ===
 
 -- === ENTRY: 128789 ===
--- generated: 036829b00d7d
+-- generated: ac81757b0417
 NS.RegisterNamedMob(128789, {
     name = "Zulazi",
     subtitle = "Skeletal troll",
@@ -20866,7 +20466,6 @@ NS.RegisterNamedMob(128789, {
     summary = [=[
         Zulazi is a skeletal troll sitting on the ground and drinking in the southeastern Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -20911,7 +20510,7 @@ NS.RegisterNamedMob(128789, {
 -- === END: 128789 ===
 
 -- === ENTRY: 129411 ===
--- generated: 1702a0f799f3
+-- generated: 629bafa05328
 NS.RegisterNamedMob(129411, {
     name = "Zunashi the Exile",
     subtitle = "Zandalari troll",
@@ -20927,7 +20526,6 @@ NS.RegisterNamedMob(129411, {
     summary = [=[
         Zunashi the Exile is a Zandalari troll vignette located inside a bone-filled cave below the Bone Pit in Vol'dun. The cave is accessed through a hole in the ground inside a huge devilsaur skull in the western end of the pit. Zunashi is flanked by two inanimate Risen Ravasaurs; when he enters combat, he raises the ravasaurs to fight for him until either he or his attacker dies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272279,
@@ -20969,7 +20567,7 @@ NS.RegisterNamedMob(129411, {
 -- === END: 129411 ===
 
 -- === ENTRY: 128297 ===
--- generated: 06ae086a2384
+-- generated: 559dce3852c1
 NS.RegisterNamedMob(128297, {
     name = "Zul the Cuddly",
     subtitle = "Tiger",
@@ -20985,7 +20583,6 @@ NS.RegisterNamedMob(128297, {
     summary = [=[
         Zul the Cuddly is an extremely small tiger sleeping next to Yahlwei in the central Port of Zem'lan in Vol'dun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162248,
@@ -20999,7 +20596,7 @@ NS.RegisterNamedMob(128297, {
 -- === END: 128297 ===
 
 -- === ENTRY: 128845 ===
--- generated: ae8afb64d273
+-- generated: 7d220df6565f
 NS.RegisterNamedMob(128845, {
     name = "Gunner Zol'jabu",
     subtitle = "Skeletal troll",
@@ -21015,7 +20612,6 @@ NS.RegisterNamedMob(128845, {
     summary = [=[
         Gunner Zol'jabu is a skeletal troll seemingly skinning a Riverbeast Guardian on the south side of the central dock in the Port of Zem'lan in Vol'dun. He is accompanied by a Soulspitter Cobra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254721,
@@ -21060,7 +20656,7 @@ NS.RegisterNamedMob(128845, {
 -- === END: 128845 ===
 
 -- === ENTRY: 128788 ===
--- generated: f48ad83534f6
+-- generated: dce546ca7ad0
 NS.RegisterNamedMob(128788, {
     name = "Zuk'su",
     subtitle = "Skeletal troll",
@@ -21076,7 +20672,6 @@ NS.RegisterNamedMob(128788, {
     summary = [=[
         Zuk'su is a skeletal troll sitting next to a dead Riverbeast Calf on the north side of the southern dock in the Port of Zem'lan in Vol'dun, along with a Soulspitter Cobra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254721,
@@ -21121,7 +20716,7 @@ NS.RegisterNamedMob(128788, {
 -- === END: 128788 ===
 
 -- === ENTRY: 134638 ===
--- generated: 81c84b4bcefb
+-- generated: 759fab9750b0
 NS.RegisterNamedMob(134638, {
     name = "Warlord Zothix",
     subtitle = "Sethrak · Faithless",
@@ -21139,7 +20734,6 @@ NS.RegisterNamedMob(134638, {
     summary = [=[
         Warlord Zothix is a sethrak vignette located at the eastern center of the Terrace of the Devoted in Vol'dun. He appears to be the leader of the Faithless assault on the terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261792,
@@ -21190,7 +20784,7 @@ NS.RegisterNamedMob(134638, {
 -- === END: 134638 ===
 
 -- === ENTRY: 128855 ===
--- generated: 01f4c83cd252
+-- generated: 07515f5465c8
 NS.RegisterNamedMob(128855, {
     name = "Zununbar",
     subtitle = "Skeletal troll",
@@ -21204,7 +20798,6 @@ NS.RegisterNamedMob(128855, {
         { "Status", "Killable" },
     },
     summary = [=[Zununbar is a skeletal troll walking around the western Port of Zem'lan in Vol'dun.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -21249,7 +20842,7 @@ NS.RegisterNamedMob(128855, {
 -- === END: 128855 ===
 
 -- === ENTRY: 128843 ===
--- generated: cc86d54aaa95
+-- generated: b09e98d086d5
 NS.RegisterNamedMob(128843, {
     name = "Zulashi",
     subtitle = "Skeletal troll",
@@ -21265,7 +20858,6 @@ NS.RegisterNamedMob(128843, {
     summary = [=[
         Zulashi is a skeletal troll sitting at the southern end of the Port of Zem'lan's central dock in Vol'dun, along with Lifeboat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,
@@ -21310,7 +20902,7 @@ NS.RegisterNamedMob(128843, {
 -- === END: 128843 ===
 
 -- === ENTRY: 128764 ===
--- generated: e72735237491
+-- generated: e07a7cdebd99
 NS.RegisterNamedMob(128764, {
     name = "Ugly Zul",
     subtitle = "Skeletal troll",
@@ -21328,7 +20920,6 @@ NS.RegisterNamedMob(128764, {
 
         A Vision of Ugly Zul appears during The First Time I Died as one of the pirates who gathered at the Cursed Altar of Zem'lan to witness the ritual in which Pirate-King Zem'lan cursed his crew into skeletons. When First Mate Jamboya was turned into a skeleton, Zul was seen cowering in fear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270478,

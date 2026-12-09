@@ -44,7 +44,7 @@ NS.RegisterNamedMob(126492, {
 -- === END: 126492 ===
 
 -- === ENTRY: 126788 ===
--- generated: b85644c6ea1d
+-- generated: 90a1567b8c93
 NS.RegisterNamedMob(126788, {
     name = "Shadowy Voidwyrm",
     subtitle = "Mana wyrm",
@@ -58,7 +58,6 @@ NS.RegisterNamedMob(126788, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowy Voidwyrms are mana wyrms located in Telogrus Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260235,
@@ -91,7 +90,7 @@ NS.RegisterNamedMob(132970, {
 -- === END: 132970 ===
 
 -- === ENTRY: 126559 ===
--- generated: 7962141fad64
+-- generated: e40d71fe1bcb
 NS.RegisterNamedMob(126559, {
     name = "Dark Manifestation",
     subtitle = "Voidwraith",
@@ -105,7 +104,6 @@ NS.RegisterNamedMob(126559, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Manifestations are voidwraiths located in Telogrus Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34216,
@@ -139,7 +137,7 @@ NS.RegisterNamedMob(126491, {
 -- === END: 126491 ===
 
 -- === ENTRY: 126799 ===
--- generated: 5b2898a23616
+-- generated: c55761363747
 NS.RegisterNamedMob(126799, {
     name = "Coruscating Voidlord",
     subtitle = "Voidwalker",
@@ -152,7 +150,6 @@ NS.RegisterNamedMob(126799, {
         { "Location", "Telogrus Rift" },
     },
     summary = [=[Coruscating Voidlords are voidwalkers located in Telogrus Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245754,
@@ -171,7 +168,7 @@ NS.RegisterNamedMob(126799, {
 -- === END: 126799 ===
 
 -- === ENTRY: 126489 ===
--- generated: 839c7bddd9fb
+-- generated: 971f92b9e330
 NS.RegisterNamedMob(126489, {
     name = "Creeping Void",
     subtitle = "Fleshbeast",
@@ -185,7 +182,6 @@ NS.RegisterNamedMob(126489, {
         { "Status", "Killable" },
     },
     summary = [=[Creeping Voids are fleshbeasts located in the Sunwell and Telogrus Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lingering Void",
@@ -200,7 +196,7 @@ NS.RegisterNamedMob(126489, {
 -- === END: 126489 ===
 
 -- === ENTRY: 126470 ===
--- generated: 537a7a09c6fc
+-- generated: 255c4613113c
 NS.RegisterNamedMob(126470, {
     name = "Nether-Prince Durzaan",
     subtitle = "Void ethereal · Netherguard",
@@ -216,7 +212,6 @@ NS.RegisterNamedMob(126470, {
         { "Status", "Killable" },
     },
     summary = [=[Nether-Prince Durzaan is a void ethereal located in Telogrus Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252695,
@@ -239,7 +234,7 @@ NS.RegisterNamedMob(126470, {
 -- === END: 126470 ===
 
 -- === ENTRY: 126589 ===
--- generated: b848495cac40
+-- generated: 3a26ce47b39e
 NS.RegisterNamedMob(126589, {
     name = "Nhr'ghesh",
     subtitle = "Void revenant",
@@ -253,7 +248,6 @@ NS.RegisterNamedMob(126589, {
         { "Status", "Killable" },
     },
     summary = [=[Nhr'ghesh is a void revenant located in Telogrus Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260218,
@@ -276,7 +270,7 @@ NS.RegisterNamedMob(126589, {
 -- === END: 126589 ===
 
 -- === ENTRY: 214869 ===
--- generated: 947b894edaac
+-- generated: bb1d916bceda
 NS.RegisterNamedMob(214869, {
     name = "Modgud (Telogrus Rift)",
     subtitle = "Projection · Xal'atath",
@@ -293,7 +287,6 @@ NS.RegisterNamedMob(214869, {
     summary = [=[
         A memory of Modgud is located on Fathom's Edge in Telogrus Rift during the quest Defend Telogrus Rift.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157874,
@@ -324,7 +317,7 @@ NS.RegisterNamedMob(214869, {
 -- === END: 214869 ===
 
 -- === ENTRY: 214870 ===
--- generated: 28af0c071a32
+-- generated: b2e7dac500a2
 NS.RegisterNamedMob(214870, {
     name = "Zan'do (Telogrus Rift)",
     subtitle = "Projection",
@@ -340,7 +333,6 @@ NS.RegisterNamedMob(214870, {
     summary = [=[
         A memory of Zan'do is located on the northernmost island of Telogrus Rift during the quest Defend Telogrus Rift.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15587,
@@ -366,7 +358,7 @@ NS.RegisterNamedMob(214870, {
 -- === END: 214870 ===
 
 -- === ENTRY: 214871 ===
--- generated: ccfd3eac0b24
+-- generated: a12814541ca2
 NS.RegisterNamedMob(214871, {
     name = "Natalie Seline (Telogrus Rift)",
     subtitle = "Projection",
@@ -382,7 +374,6 @@ NS.RegisterNamedMob(214871, {
     summary = [=[
         A memory of Natalie Seline is located on the Cosmic Horizon in Telogrus Rift during the quest Defend Telogrus Rift.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79822,
@@ -429,7 +420,7 @@ NS.RegisterNamedMob(214871, {
 -- === END: 214871 ===
 
 -- === ENTRY: 216260 ===
--- generated: 716b1c4e1992
+-- generated: 029b14fdb9be
 NS.RegisterNamedMob(216260, {
     name = "Darklost Brute",
     subtitle = "Voidscarred",
@@ -446,7 +437,6 @@ NS.RegisterNamedMob(216260, {
     summary = [=[
         Darklost Brutes are voidscarred located on Telogrus Rift during Defend Telogrus Rift. They are first seen at the entrance to Ulduar in the Storm Peaks during Walk a Mile in Her Shadows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448910,
@@ -464,7 +454,7 @@ NS.RegisterNamedMob(216260, {
 -- === END: 216260 ===
 
 -- === ENTRY: 216262 ===
--- generated: f37f91d495af
+-- generated: c0c5884f1d04
 NS.RegisterNamedMob(216262, {
     name = "Shadowguard Phaseblade (Telogrus Rift)",
     subtitle = "Void ethereal · Shadowguard",
@@ -480,7 +470,6 @@ NS.RegisterNamedMob(216262, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Phaseblades are void ethereals located in Telogrus Rift during Defend Telogrus Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260213,
@@ -503,7 +492,7 @@ NS.RegisterNamedMob(216262, {
 -- === END: 216262 ===
 
 -- === ENTRY: 216263 ===
--- generated: 0ca049fb6eac
+-- generated: 2ebdbfb1443f
 NS.RegisterNamedMob(216263, {
     name = "Shadowguard Adept (Telogrus Rift)",
     subtitle = "Void ethereal · Shadowguard",
@@ -519,7 +508,6 @@ NS.RegisterNamedMob(216263, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowguard Adepts are void ethereals located in Telogrus Rift during Defend Telogrus Rift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448912,
@@ -537,7 +525,7 @@ NS.RegisterNamedMob(216263, {
 -- === END: 216263 ===
 
 -- === ENTRY: 214616 ===
--- generated: 24508a9a3754
+-- generated: 81339d60df05
 NS.RegisterNamedMob(214616, {
     name = "Corrupted Memory of Turalyon",
     subtitle = "Projection",
@@ -553,7 +541,6 @@ NS.RegisterNamedMob(214616, {
     summary = [=[
         Corrupted Memory of Turalyon is a projection located in Telogrus Rift. Summoned by Xal'atath, it was hunted down by Alleria Windrunner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443354,
@@ -597,7 +584,7 @@ NS.RegisterNamedMob(214616, {
 -- === END: 214616 ===
 
 -- === ENTRY: 127295 ===
--- generated: 8806ac59a66d
+-- generated: 8cb01651f1c0
 NS.RegisterNamedMob(127295, {
     name = "Void Image (Telogrus Rift)",
     subtitle = "Projection",
@@ -613,7 +600,6 @@ NS.RegisterNamedMob(127295, {
     summary = [=[
         Void Images are void ethereal projections summoned when Nether-Prince Durzaan casts Void Slip in Telogrus Rift.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253207,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 91797 ===
--- generated: 5df440bf42f4
+-- generated: 35e0c1dd73c7
 NS.RegisterNamedMob(91797, {
     name = "King Deepbeard",
     subtitle = "Sea giant · Nazjatar",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(91797, {
     summary = [=[
         King Deepbeard is a sea giant boss located at the Deepbeard's Cove in Eye of Azshara. He is the father of Prince Oceanus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call the Seas",
@@ -140,7 +139,7 @@ NS.RegisterNamedMob(91797, {
 -- === END: 91797 ===
 
 -- === ENTRY: 111643 ===
--- generated: 988f6f8f8843
+-- generated: 18753eee81d1
 NS.RegisterNamedMob(111643, {
     name = "Cove Seagull",
     subtitle = "Seagull",
@@ -155,7 +154,6 @@ NS.RegisterNamedMob(111643, {
         { "Status", "Killable" },
     },
     summary = [=[Cove Seagulls are seagulls located in the instanced and uninstanced versions of Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195561,
@@ -212,7 +210,7 @@ NS.RegisterNamedMob(179588, {
 -- === END: 179588 ===
 
 -- === ENTRY: 97269 ===
--- generated: ca800a507b20
+-- generated: 6d6bb7392887
 NS.RegisterNamedMob(97269, {
     name = "Hatecoil Crestrider",
     subtitle = "Naga · Hatecoil",
@@ -229,7 +227,6 @@ NS.RegisterNamedMob(97269, {
     summary = [=[
         Hatecoil Crestriders are naga located at the Hatecoil Encampment of the Eye of Azshara. They are summoned by Warlord Parjesh to defend him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Strike",
@@ -248,7 +245,7 @@ NS.RegisterNamedMob(97269, {
 -- === END: 97269 ===
 
 -- === ENTRY: 101411 ===
--- generated: 0e9899e857b0
+-- generated: b2cc6b780282
 NS.RegisterNamedMob(101411, {
     name = "Gom Crabbar",
     subtitle = "Deepsea crab",
@@ -264,7 +261,6 @@ NS.RegisterNamedMob(101411, {
     summary = [=[
         Gom Crabbar is a deepsea crab located at the Shipwreck Shoals in Eye of Azshara. It is surrounded by Bitterbrine Scavengers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199847,
@@ -293,7 +289,7 @@ NS.RegisterNamedMob(101411, {
 -- === END: 101411 ===
 
 -- === ENTRY: 100250 ===
--- generated: bba9e414c32a
+-- generated: 300294ab809f
 NS.RegisterNamedMob(100250, {
     name = "Binder Ashioi",
     subtitle = "Naga · Hatecoil",
@@ -308,7 +304,6 @@ NS.RegisterNamedMob(100250, {
         { "Status", "Killable" },
     },
     summary = [=[Binder Ashioi is a naga located in Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bomb",
@@ -348,7 +343,7 @@ NS.RegisterNamedMob(100250, {
 -- === END: 100250 ===
 
 -- === ENTRY: 91789 ===
--- generated: 61e016233461
+-- generated: e91d50309d05
 NS.RegisterNamedMob(91789, {
     name = "Lady Hatecoil",
     subtitle = "Naga · Hatecoil, Nazjatar",
@@ -363,7 +358,6 @@ NS.RegisterNamedMob(91789, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Hatecoil is a naga boss located at the Whispering Willows in Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Static Nova",
@@ -488,7 +482,7 @@ NS.RegisterNamedMob(91789, {
 -- === END: 91789 ===
 
 -- === ENTRY: 108541 ===
--- generated: edeec6492bce
+-- generated: d23de7c2c1f1
 NS.RegisterNamedMob(108541, {
     name = "Dread Corsair",
     subtitle = "Skeleton",
@@ -502,7 +496,6 @@ NS.RegisterNamedMob(108541, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Corsair is a skeleton located in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215693,
@@ -527,7 +520,7 @@ NS.RegisterNamedMob(108541, {
 -- === END: 108541 ===
 
 -- === ENTRY: 97171 ===
--- generated: 0db773b85699
+-- generated: 5c8ac8426102
 NS.RegisterNamedMob(97171, {
     name = "Hatecoil Arcanist",
     subtitle = "Naga · Hatecoil",
@@ -542,7 +535,6 @@ NS.RegisterNamedMob(97171, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Arcanists are naga located in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aqua Spout",
@@ -574,7 +566,7 @@ NS.RegisterNamedMob(97171, {
 -- === END: 97171 ===
 
 -- === ENTRY: 111642 ===
--- generated: 10fb787af386
+-- generated: a94db0a10f41
 NS.RegisterNamedMob(111642, {
     name = "Gritslime Snail",
     subtitle = "Snail",
@@ -589,7 +581,6 @@ NS.RegisterNamedMob(111642, {
         { "Status", "Killable" },
     },
     summary = [=[Gritslime Snails are snails located in the instanced and uninstanced version of Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Abrasive Slime",
@@ -627,7 +618,7 @@ NS.RegisterNamedMob(182152, {
 -- === END: 182152 ===
 
 -- === ENTRY: 106785 ===
--- generated: 05ba97abd03b
+-- generated: 99fe0baecce9
 NS.RegisterNamedMob(106785, {
     name = "Bitterbrine Slave",
     subtitle = "Gilgoblin · Bitterbrine",
@@ -643,7 +634,6 @@ NS.RegisterNamedMob(106785, {
         { "Status", "Killable" },
     },
     summary = [=[Bitterbrine Slaves are gilgoblins found at Deepbeard's Cove in the Eye of Azshara dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196058,
@@ -673,7 +663,7 @@ NS.RegisterNamedMob(106785, {
 -- === END: 106785 ===
 
 -- === ENTRY: 95940 ===
--- generated: cf5758d92fdf
+-- generated: 112d5de4a1ec
 NS.RegisterNamedMob(95940, {
     name = "Bitterbrine Scavenger",
     subtitle = "Gilgoblin · Bitterbrine",
@@ -691,7 +681,6 @@ NS.RegisterNamedMob(95940, {
     summary = [=[
         Bitterbrine Scavengers are gilgoblins found near the shipwrecks at the Shipwreck Shoals in the Eye of Azshara dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196058,
@@ -741,7 +730,7 @@ NS.RegisterNamedMob(100688, {
 -- === END: 100688 ===
 
 -- === ENTRY: 97259 ===
--- generated: f0c1891a43d0
+-- generated: 5fb956991013
 NS.RegisterNamedMob(97259, {
     name = "Blazing Hydra Spawn",
     subtitle = "Hydra",
@@ -757,7 +746,6 @@ NS.RegisterNamedMob(97259, {
     summary = [=[
         Blazing Hydra Spawns are hydras summoned by Serpentrix at the Shipwreck Shoals in the Eye of Azshara dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192003,
@@ -771,7 +759,7 @@ NS.RegisterNamedMob(97259, {
 -- === END: 97259 ===
 
 -- === ENTRY: 97260 ===
--- generated: 5cf30636b857
+-- generated: d74a2ba6dd1e
 NS.RegisterNamedMob(97260, {
     name = "Arcane Hydra Spawn",
     subtitle = "Hydra",
@@ -787,7 +775,6 @@ NS.RegisterNamedMob(97260, {
     summary = [=[
         Arcane Hydra Spawns are hydras summoned by Serpentrix at the Shipwreck Shoals in the Eye of Azshara dungeon on Heroic and Mythic difficulties.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192005,
@@ -806,7 +793,7 @@ NS.RegisterNamedMob(97260, {
 -- === END: 97260 ===
 
 -- === ENTRY: 95920 ===
--- generated: abff8f5679ad
+-- generated: 34beabdb3d0c
 NS.RegisterNamedMob(95920, {
     name = "Animated Storm",
     subtitle = "Water elemental",
@@ -822,7 +809,6 @@ NS.RegisterNamedMob(95920, {
     summary = [=[
         Animated Storms are water elementals found alongside Hatecoil Wavebinders at the Whispering Willows in the Eye of Azshara dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195528,
@@ -838,7 +824,7 @@ NS.RegisterNamedMob(95920, {
 -- === END: 95920 ===
 
 -- === ENTRY: 95861 ===
--- generated: d7b0fafda246
+-- generated: 63171550f490
 NS.RegisterNamedMob(95861, {
     name = "Hatecoil Oracle",
     subtitle = "Naga · Hatecoil",
@@ -854,7 +840,6 @@ NS.RegisterNamedMob(95861, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Oracles are naga located in the instanced and uninstanced versions of the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -902,7 +887,7 @@ NS.RegisterNamedMob(121625, {
 -- === END: 121625 ===
 
 -- === ENTRY: 97170 ===
--- generated: a43231580871
+-- generated: 41a01f1c2301
 NS.RegisterNamedMob(97170, {
     name = "Hatecoil Wavebinder",
     subtitle = "Naga · Hatecoil",
@@ -917,7 +902,6 @@ NS.RegisterNamedMob(97170, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Wavebinders are naga located in the Eye of Azshara. They summon water elementals.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bubble Shield",
@@ -944,7 +928,7 @@ NS.RegisterNamedMob(97170, {
 -- === END: 97170 ===
 
 -- === ENTRY: 100248 ===
--- generated: d73807f676da
+-- generated: 03f15baa9aa3
 NS.RegisterNamedMob(100248, {
     name = "Ritualist Lesha",
     subtitle = "Naga · Hatecoil",
@@ -959,7 +943,6 @@ NS.RegisterNamedMob(100248, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Lesha is a naga located in Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aqua Spout",
@@ -1001,7 +984,7 @@ NS.RegisterNamedMob(100248, {
 -- === END: 100248 ===
 
 -- === ENTRY: 100216 ===
--- generated: 05200e17abda
+-- generated: 711f4e0b1cd4
 NS.RegisterNamedMob(100216, {
     name = "Hatecoil Wrangler",
     subtitle = "Naga · Hatecoil",
@@ -1019,7 +1002,6 @@ NS.RegisterNamedMob(100216, {
     summary = [=[
         Hatecoil Wranglers are naga located in the instanced and uninstanced versions of the Eye of Azshara. They have spears.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hooked Net",
@@ -1053,7 +1035,7 @@ NS.RegisterNamedMob(100216, {
 -- === END: 100216 ===
 
 -- === ENTRY: 91782 ===
--- generated: 81eac6c7115b
+-- generated: 43a8e4c6b008
 NS.RegisterNamedMob(91782, {
     name = "Hatecoil Crusher",
     subtitle = "Naga brute · Hatecoil",
@@ -1071,7 +1053,6 @@ NS.RegisterNamedMob(91782, {
     summary = [=[
         Hatecoil Crushers are naga brutes located in the instanced and uninstanced versions of the Eye of Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mighty Slam",
@@ -1095,7 +1076,7 @@ NS.RegisterNamedMob(91782, {
 -- === END: 91782 ===
 
 -- === ENTRY: 91790 ===
--- generated: 09cd8e169abd
+-- generated: e821ecda1b4f
 NS.RegisterNamedMob(91790, {
     name = "Mak'rana Siltwalker",
     subtitle = "Makrura · Mak'rana",
@@ -1113,7 +1094,6 @@ NS.RegisterNamedMob(91790, {
     summary = [=[
         Mak'rana Siltwalkers are makrura located in the instanced and uninstanced version of the Eye of Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blinding Sands",
@@ -1136,7 +1116,7 @@ NS.RegisterNamedMob(91790, {
 -- === END: 91790 ===
 
 -- === ENTRY: 91784 ===
--- generated: 9b1ad93c335e
+-- generated: 825cd72c8f94
 NS.RegisterNamedMob(91784, {
     name = "Warlord Parjesh",
     subtitle = "Naga · Hatecoil",
@@ -1155,7 +1135,6 @@ NS.RegisterNamedMob(91784, {
 
         As a top warlord, Parjesh wears the grandest armor the naga can produce, his hauberk being one of legend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crashing Wave",
@@ -1310,7 +1289,7 @@ NS.RegisterNamedMob(91784, {
 -- === END: 91784 ===
 
 -- === ENTRY: 91783 ===
--- generated: a7c63b049636
+-- generated: e08ff747ced4
 NS.RegisterNamedMob(91783, {
     name = "Hatecoil Stormweaver",
     subtitle = "Naga · Hatecoil",
@@ -1328,7 +1307,6 @@ NS.RegisterNamedMob(91783, {
     summary = [=[
         Hatecoil Stormweavers are naga located in the instanced and uninstanced versions of the Eye of Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Lightning",
@@ -1360,7 +1338,7 @@ NS.RegisterNamedMob(91783, {
 -- === END: 91783 ===
 
 -- === ENTRY: 97173 ===
--- generated: 191c1025c447
+-- generated: dac5f1311f9f
 NS.RegisterNamedMob(97173, {
     name = "Restless Tides",
     subtitle = "Unbound water elemental",
@@ -1377,7 +1355,6 @@ NS.RegisterNamedMob(97173, {
     summary = [=[
         Restless Tides are unbound water elementals located in the instanced and uninstanced versions of Eye of Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Imprisoning Bubble",
@@ -1422,7 +1399,7 @@ NS.RegisterNamedMob(180017, {
 -- === END: 180017 ===
 
 -- === ENTRY: 101467 ===
--- generated: 6d78608b303a
+-- generated: 7de0886e99b7
 NS.RegisterNamedMob(101467, {
     name = "Jaggen-Ra",
     subtitle = "Turtle",
@@ -1436,7 +1413,6 @@ NS.RegisterNamedMob(101467, {
         { "Status", "Killable" },
     },
     summary = [=[Jaggen-Ra is a turtle located in the Deepbeard's Cove in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200626,
@@ -1554,7 +1530,7 @@ NS.RegisterNamedMob(111573, {
 -- === END: 111573 ===
 
 -- === ENTRY: 91781 ===
--- generated: 68b0f8790b44
+-- generated: 121c42508586
 NS.RegisterNamedMob(91781, {
     name = "Hatecoil Warrior",
     subtitle = "Naga · Hatecoil",
@@ -1570,7 +1546,6 @@ NS.RegisterNamedMob(91781, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Warriors are naga located in the instanced and uninstanced versions of the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Coral Slash",
@@ -1600,7 +1575,7 @@ NS.RegisterNamedMob(91781, {
 -- === END: 91781 ===
 
 -- === ENTRY: 97264 ===
--- generated: 95722f6156b0
+-- generated: 95310ede6dcf
 NS.RegisterNamedMob(97264, {
     name = "Hatecoil Shellbreaker",
     subtitle = "Naga · Hatecoil",
@@ -1617,7 +1592,6 @@ NS.RegisterNamedMob(97264, {
     summary = [=[
         Hatecoil Shellbreakers are hostile naga that assist Warlord Parjesh during his encounter in the Eye of Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bellowing Roar",
@@ -1658,7 +1632,7 @@ NS.RegisterNamedMob(121624, {
 -- === END: 121624 ===
 
 -- === ENTRY: 101070 ===
--- generated: 5fb5e1ed1b24
+-- generated: 73dd161eda5b
 NS.RegisterNamedMob(101070, {
     name = "Razormaw Shark",
     subtitle = "Shark",
@@ -1674,7 +1648,6 @@ NS.RegisterNamedMob(101070, {
     summary = [=[
         Razormaw Sharks are sharks located in the Eye of Azshara. They appear and eat players straying too far from shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199306,
@@ -1688,7 +1661,7 @@ NS.RegisterNamedMob(101070, {
 -- === END: 101070 ===
 
 -- === ENTRY: 95947 ===
--- generated: b231c0fff1d9
+-- generated: f2720ba2451f
 NS.RegisterNamedMob(95947, {
     name = "Mak'rana Hardshell",
     subtitle = "Makrura · Mak'rana",
@@ -1703,7 +1676,6 @@ NS.RegisterNamedMob(95947, {
         { "Status", "Killable" },
     },
     summary = [=[Mak'rana Hardshells are makrura found at the Shipwreck Shoals in the Eye of Azshara dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196175,
@@ -1748,7 +1720,7 @@ NS.RegisterNamedMob(121623, {
 -- === END: 121623 ===
 
 -- === ENTRY: 179737 ===
--- generated: 2f468fd40e31
+-- generated: 75ba43e13d47
 NS.RegisterNamedMob(179737, {
     name = "Violetsail Bruisebringer",
     subtitle = "Human · Violetsail",
@@ -1763,7 +1735,6 @@ NS.RegisterNamedMob(179737, {
         { "Status", "Killable" },
     },
     summary = [=[Violetsail Bruisebringers are humans located in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223933,
@@ -1795,7 +1766,7 @@ NS.RegisterNamedMob(179737, {
 -- === END: 179737 ===
 
 -- === ENTRY: 91794 ===
--- generated: 83db79e1ea12
+-- generated: 20f7d66222ae
 NS.RegisterNamedMob(91794, {
     name = "Saltscale Lurker",
     subtitle = "Murloc · Saltscale",
@@ -1811,7 +1782,6 @@ NS.RegisterNamedMob(91794, {
         { "Status", "Killable" },
     },
     summary = [=[Saltscale Lurkers are murlocs located in the instanced and uninstanced versions of Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196064,
@@ -1829,7 +1799,7 @@ NS.RegisterNamedMob(91794, {
 -- === END: 91794 ===
 
 -- === ENTRY: 91792 ===
--- generated: c1924d80dd6a
+-- generated: bc832cfd1b0a
 NS.RegisterNamedMob(91792, {
     name = "Stormwake Hydra",
     subtitle = "Hydra",
@@ -1843,7 +1813,6 @@ NS.RegisterNamedMob(91792, {
         { "Status", "Killable" },
     },
     summary = [=[Stormwake Hydra is a hydra located in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196290,
@@ -1878,7 +1847,7 @@ NS.RegisterNamedMob(91792, {
 -- === END: 91792 ===
 
 -- === ENTRY: 179936 ===
--- generated: 050636f9bbdf
+-- generated: efbfcbb731cc
 NS.RegisterNamedMob(179936, {
     name = "Violetsail Scavenger",
     subtitle = "Human · Violetsail",
@@ -1893,7 +1862,6 @@ NS.RegisterNamedMob(179936, {
         { "Status", "Killable" },
     },
     summary = [=[Violetsail Scavengers are humans located in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255614,
@@ -1916,7 +1884,7 @@ NS.RegisterNamedMob(179936, {
 -- === END: 179936 ===
 
 -- === ENTRY: 91788 ===
--- generated: 28eab8c90d19
+-- generated: 4493db79fda7
 NS.RegisterNamedMob(91788, {
     name = "Shellmaw",
     subtitle = "Snail",
@@ -1930,7 +1898,6 @@ NS.RegisterNamedMob(91788, {
         { "Status", "Killable" },
     },
     summary = [=[Shellmaw is a snail located at Whispering Willows in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195473,
@@ -1959,7 +1926,7 @@ NS.RegisterNamedMob(91788, {
 -- === END: 91788 ===
 
 -- === ENTRY: 113111 ===
--- generated: d122d8f19cfd
+-- generated: d3660d25ff7d
 NS.RegisterNamedMob(113111, {
     name = "Saltscale Swarmer",
     subtitle = "Murloc · Saltscale tribe",
@@ -1974,7 +1941,6 @@ NS.RegisterNamedMob(113111, {
         { "Status", "Killable" },
     },
     summary = [=[Saltscale Swarmers are murlocs located in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196064,
@@ -2012,7 +1978,7 @@ NS.RegisterNamedMob(95939, {
 -- === END: 95939 ===
 
 -- === ENTRY: 101414 ===
--- generated: c0f55bf59526
+-- generated: d8787290c2a2
 NS.RegisterNamedMob(101414, {
     name = "Saltscale Skulker",
     subtitle = "Murloc · Saltscale tribe",
@@ -2027,7 +1993,6 @@ NS.RegisterNamedMob(101414, {
         { "Status", "Killable" },
     },
     summary = [=[Saltscale Skulkers are murlocs located in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196064,
@@ -2041,7 +2006,7 @@ NS.RegisterNamedMob(101414, {
 -- === END: 101414 ===
 
 -- === ENTRY: 100249 ===
--- generated: 2b86689af764
+-- generated: 7adb44ff7b34
 NS.RegisterNamedMob(100249, {
     name = "Channeler Varisz",
     subtitle = "Naga · Hatecoil",
@@ -2056,7 +2021,6 @@ NS.RegisterNamedMob(100249, {
         { "Status", "Killable" },
     },
     summary = [=[Channeler Varisz is a naga located in Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bomb",
@@ -2096,7 +2060,7 @@ NS.RegisterNamedMob(100249, {
 -- === END: 100249 ===
 
 -- === ENTRY: 111647 ===
--- generated: f082a5b0f495
+-- generated: fccd1021fb86
 NS.RegisterNamedMob(111647, {
     name = "Seaspray Crab",
     subtitle = "Deepsea crab",
@@ -2113,7 +2077,6 @@ NS.RegisterNamedMob(111647, {
     summary = [=[
         Seaspray Crabs are deepsea crabs located in the instanced and uninstanced versions of the Eye of Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196111,
@@ -2133,7 +2096,7 @@ NS.RegisterNamedMob(111647, {
 -- === END: 111647 ===
 
 -- === ENTRY: 98173 ===
--- generated: 12b7653c0ec4
+-- generated: cf45b92768c6
 NS.RegisterNamedMob(98173, {
     name = "Mystic Ssa'veh",
     subtitle = "Naga · Hatecoil",
@@ -2148,7 +2111,6 @@ NS.RegisterNamedMob(98173, {
         { "Status", "Killable" },
     },
     summary = [=[Mystic Ssa'veh is a naga located in Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bomb",
@@ -2190,7 +2152,7 @@ NS.RegisterNamedMob(98173, {
 -- === END: 98173 ===
 
 -- === ENTRY: 91808 ===
--- generated: 444f9d19144c
+-- generated: ac019e574964
 NS.RegisterNamedMob(91808, {
     name = "Serpentrix",
     subtitle = "Hydra",
@@ -2204,7 +2166,6 @@ NS.RegisterNamedMob(91808, {
         { "Status", "Killable" },
     },
     summary = [=[Serpentrix is a hydra boss located at the Shipwreck Shoals in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poison Spit",
@@ -2299,7 +2260,7 @@ NS.RegisterNamedMob(91808, {
 -- === END: 91808 ===
 
 -- === ENTRY: 91796 ===
--- generated: 3ea2ee4381dc
+-- generated: 8478b33c683f
 NS.RegisterNamedMob(91796, {
     name = "Skrog Wavecrasher",
     subtitle = "Sea giant",
@@ -2315,7 +2276,6 @@ NS.RegisterNamedMob(91796, {
     summary = [=[
         Skrog Wavecrashers are sea giants located in the instanced and uninstanced versions of the Eye of Azshara. The Court of Farondis and the Wardens want them killed, with Sira Moonwarden enlisting adventurers to kill them along with Saltscale Lurkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rising Fury",
@@ -2338,7 +2298,7 @@ NS.RegisterNamedMob(91796, {
 -- === END: 91796 ===
 
 -- === ENTRY: 179736 ===
--- generated: c01f2a0b2d21
+-- generated: 88a25a12d5fc
 NS.RegisterNamedMob(179736, {
     name = "Violetsail Swiftshot",
     subtitle = "Blood elf · Violetsail",
@@ -2353,7 +2313,6 @@ NS.RegisterNamedMob(179736, {
         { "Status", "Killable" },
     },
     summary = [=[Violetsail Swiftshots are blood elves located in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358645,
@@ -2387,7 +2346,7 @@ NS.RegisterNamedMob(179736, {
 -- === END: 179736 ===
 
 -- === ENTRY: 179606 ===
--- generated: 77bec6d7153a
+-- generated: d4743480e862
 NS.RegisterNamedMob(179606, {
     name = "Violetsail Cutthroat",
     subtitle = "Human · Violetsail",
@@ -2402,7 +2361,6 @@ NS.RegisterNamedMob(179606, {
         { "Status", "Killable" },
     },
     summary = [=[Violetsail Cutthroats are humans located in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358642,
@@ -2434,7 +2392,7 @@ NS.RegisterNamedMob(179606, {
 -- === END: 179606 ===
 
 -- === ENTRY: 111641 ===
--- generated: f10fdec28bc0
+-- generated: 7acfd7f2d6fb
 NS.RegisterNamedMob(111641, {
     name = "Saltsea Droplet",
     subtitle = "Ooze",
@@ -2451,7 +2409,6 @@ NS.RegisterNamedMob(111641, {
     summary = [=[
         Saltsea Droplets are oozelings located in the instanced and uninstanced versions of the Eye of Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Watery Splash",
@@ -2470,7 +2427,7 @@ NS.RegisterNamedMob(111641, {
 -- === END: 111641 ===
 
 -- === ENTRY: 108543 ===
--- generated: d5ee9ff32b44
+-- generated: 000722efa7b0
 NS.RegisterNamedMob(108543, {
     name = "Dread Captain Thedon",
     subtitle = "Skeleton",
@@ -2486,7 +2443,6 @@ NS.RegisterNamedMob(108543, {
     summary = [=[
         Dread Captain Thedon is a skeleton located in the Eye of Azshara. He is the captain of the Dread Ship Krazatoa. He and his ship are summoned with the Ghostly Brazier.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gut Slash",
@@ -2541,7 +2497,7 @@ NS.RegisterNamedMob(99908, {
 -- === END: 99908 ===
 
 -- === ENTRY: 98293 ===
--- generated: bd6d24453343
+-- generated: 09cd76079980
 NS.RegisterNamedMob(98293, {
     name = "Saltsea Globule",
     subtitle = "Ooze",
@@ -2557,7 +2513,6 @@ NS.RegisterNamedMob(98293, {
     summary = [=[
         Saltsea Globules are oozes summoned by Lady Hatecoil at the Whispering Willows in the Eye of Azshara dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193636,
@@ -2573,7 +2528,7 @@ NS.RegisterNamedMob(98293, {
 -- === END: 98293 ===
 
 -- === ENTRY: 96028 ===
--- generated: 312d49318fe7
+-- generated: ae0a40336a05
 NS.RegisterNamedMob(96028, {
     name = "Wrath of Azshara",
     subtitle = "Arcanamental · Nazjatar Empire",
@@ -2590,7 +2545,6 @@ NS.RegisterNamedMob(96028, {
     summary = [=[
         The Wrath of Azshara is the last boss in Eye of Azshara. The Hatecoil created the Wrath of Azshara through the Tidestone of Golganneth after Parjesh's failure to repel the class orders. Lysande, one of Azshara's most loyal handmaidens so loved her Queen that she sacrificed herself to become vengeance incarnate, in order to protect her. Her frozen soul now resides within the Frozen Soul Pendant, an ancient amulet that was created by the Queen herself, and which offers tremendous power to those who channel the power of frost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Massive Deluge",
@@ -2763,7 +2717,7 @@ NS.RegisterNamedMob(96028, {
 -- === END: 96028 ===
 
 -- === ENTRY: 99300 ===
--- generated: d0290578db8f
+-- generated: a59de82d68a9
 NS.RegisterNamedMob(99300, {
     name = "Water Elemental (Eye of Azshara)",
     subtitle = "Water elemental",
@@ -2777,7 +2731,6 @@ NS.RegisterNamedMob(99300, {
         { "Status", "Killable" },
     },
     summary = [=[Water Elementals are water elementals summoned by Hatecoil Wavebinder in the Eye of Azshara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Water Ball",
@@ -2790,7 +2743,7 @@ NS.RegisterNamedMob(99300, {
 -- === END: 99300 ===
 
 -- === ENTRY: 91785 ===
--- generated: 351e708ef807
+-- generated: 7801b1cbf109
 NS.RegisterNamedMob(91785, {
     name = "Wandering Shellback",
     subtitle = "Dragon turtle",
@@ -2807,7 +2760,6 @@ NS.RegisterNamedMob(91785, {
     summary = [=[
         Wandering Shellbacks are dragon turtles located in the instanced and non-instanced versions of the Eye of Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195105,

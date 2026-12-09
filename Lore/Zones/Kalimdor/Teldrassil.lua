@@ -24,7 +24,7 @@ NS.RegisterNamedMob(2020, {
 -- === END: 2020 ===
 
 -- === ENTRY: 3535 ===
--- generated: 14728848552b
+-- generated: 2059af0c6a41
 NS.RegisterNamedMob(3535, {
     name = "Blackmoss the Fetid",
     subtitle = "Timberling",
@@ -42,7 +42,6 @@ NS.RegisterNamedMob(3535, {
 
         Before the Cataclysm, he appeared by the river next to Oracle Glade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5567,
@@ -64,7 +63,7 @@ NS.RegisterNamedMob(3535, {
 -- === END: 3535 ===
 
 -- === ENTRY: 2162 ===
--- generated: 84c919dd93d6
+-- generated: 3db980bfa187
 NS.RegisterNamedMob(2162, {
     name = "Agal",
     subtitle = "Furbolg",
@@ -78,7 +77,6 @@ NS.RegisterNamedMob(2162, {
         { "Status", "Killable" },
     },
     summary = [=[Agal is a rare furbolg located in Ban'ethil Hollow in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -112,7 +110,7 @@ NS.RegisterNamedMob(2017, {
 -- === END: 2017 ===
 
 -- === ENTRY: 2015 ===
--- generated: 67359258b4c5
+-- generated: a09aa06475d1
 NS.RegisterNamedMob(2015, {
     name = "Bloodfeather Harpy",
     subtitle = "Harpy · Bloodfeather harpies",
@@ -127,7 +125,6 @@ NS.RegisterNamedMob(2015, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfeather Harpies are harpies found in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6958,
@@ -167,7 +164,7 @@ NS.RegisterNamedMob(34522, {
 -- === END: 34522 ===
 
 -- === ENTRY: 14430 ===
--- generated: bb854ae32b90
+-- generated: 151bbd9beaa0
 NS.RegisterNamedMob(14430, {
     name = "Duskstalker",
     subtitle = "Frostsaber",
@@ -185,7 +182,6 @@ NS.RegisterNamedMob(14430, {
 
         It is on a 1-2 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -203,7 +199,7 @@ NS.RegisterNamedMob(14430, {
 -- === END: 14430 ===
 
 -- === ENTRY: 2018 ===
--- generated: bb8e54bf8dd2
+-- generated: ba03011faff3
 NS.RegisterNamedMob(2018, {
     name = "Bloodfeather Sorceress",
     subtitle = "Harpy · Bloodfeather harpies",
@@ -218,7 +214,6 @@ NS.RegisterNamedMob(2018, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodfeather Sorceresses are harpies found in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -258,7 +253,7 @@ NS.RegisterNamedMob(2018, {
 -- === END: 2018 ===
 
 -- === ENTRY: 2004 ===
--- generated: 40541b3b4852
+-- generated: 144bc2e41667
 NS.RegisterNamedMob(2004, {
     name = "Dark Sprite",
     subtitle = "Grell",
@@ -272,7 +267,6 @@ NS.RegisterNamedMob(2004, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Sprites are grell which can be found at Fel Rock in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5514,
@@ -443,7 +437,7 @@ NS.RegisterNamedMob("crested_owl", {
 -- === END: crested_owl ===
 
 -- === ENTRY: 2011 ===
--- generated: 5c205c3ce3b3
+-- generated: 06504f6ab91c
 NS.RegisterNamedMob(2011, {
     name = "Gnarlpine Augur",
     subtitle = "Furbolg",
@@ -457,7 +451,6 @@ NS.RegisterNamedMob(2011, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlpine Augurs are furbolgs found in Ban'ethil Barrow Den in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17227,
@@ -491,7 +484,7 @@ NS.RegisterNamedMob(2011, {
 -- === END: 2011 ===
 
 -- === ENTRY: 2030 ===
--- generated: 22ad5c7326c9
+-- generated: 08c4456183de
 NS.RegisterNamedMob(2030, {
     name = "Elder Timberling",
     subtitle = "Timberling",
@@ -505,7 +498,6 @@ NS.RegisterNamedMob(2030, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Timberlings are timberlings located at the northern end of Wellspring River in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332,
@@ -537,7 +529,7 @@ NS.RegisterNamedMob(2030, {
 -- === END: 2030 ===
 
 -- === ENTRY: 2012 ===
--- generated: f56f71a7cef5
+-- generated: 8a72121414b5
 NS.RegisterNamedMob(2012, {
     name = "Gnarlpine Pathfinder",
     subtitle = "Furbolg · Gnarlpine tribe",
@@ -552,7 +544,6 @@ NS.RegisterNamedMob(2012, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlpine Pathfinders are furbolgs found in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5628,
@@ -571,7 +562,7 @@ NS.RegisterNamedMob(2012, {
 -- === END: 2012 ===
 
 -- === ENTRY: 2034 ===
--- generated: d6fe39c0a99d
+-- generated: acbd49785a0b
 NS.RegisterNamedMob(2034, {
     name = "Feral Nightsaber",
     subtitle = "Nightsaber",
@@ -585,7 +576,6 @@ NS.RegisterNamedMob(2034, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Nightsabers are nightsabers found in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12166,
@@ -599,7 +589,7 @@ NS.RegisterNamedMob(2034, {
 -- === END: 2034 ===
 
 -- === ENTRY: 2009 ===
--- generated: 28b554eaacf0
+-- generated: 9c527a784859
 NS.RegisterNamedMob(2009, {
     name = "Gnarlpine Shaman",
     subtitle = "Furbolg",
@@ -613,7 +603,6 @@ NS.RegisterNamedMob(2009, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlpine Shaman are furbolgs found in Ban'ethil Barrow Den on Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332,
@@ -661,7 +650,7 @@ NS.RegisterNamedMob(49598, {
 -- === END: 49598 ===
 
 -- === ENTRY: 7234 ===
--- generated: 8a1c26748b91
+-- generated: ca08a1905667
 NS.RegisterNamedMob(7234, {
     name = "Ferocitas the Dream Eater",
     subtitle = "Furbolg",
@@ -679,7 +668,6 @@ NS.RegisterNamedMob(7234, {
 
         Ferocitas has an emerald stolen from Tallonkai Swiftroot's dreamcatcher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78921,
@@ -701,7 +689,7 @@ NS.RegisterNamedMob(7234, {
 -- === END: 7234 ===
 
 -- === ENTRY: 7235 ===
--- generated: 08fc6fcc60b9
+-- generated: a1c9d4d6a1bf
 NS.RegisterNamedMob(7235, {
     name = "Gnarlpine Mystic",
     subtitle = "Furbolg",
@@ -715,7 +703,6 @@ NS.RegisterNamedMob(7235, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlpine Mystics are furbolgs found in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12160,
@@ -840,7 +827,7 @@ NS.RegisterNamedMob(2001, {
 -- === END: 2001 ===
 
 -- === ENTRY: 1994 ===
--- generated: a65ec6dcd4b4
+-- generated: 44a7750a7696
 NS.RegisterNamedMob(1994, {
     name = "Githyiss the Vile",
     subtitle = "Tarantula",
@@ -855,7 +842,6 @@ NS.RegisterNamedMob(1994, {
     summary = [=[
         Githyiss the Vile is a named fel-corrupted tarantula lurking in the Shadowthread Cave in Teldrassil. She and her brood were corrupted by a totem belonging to the Gnarlpine tribe, who were corrupted by Fel Moss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -873,7 +859,7 @@ NS.RegisterNamedMob(1994, {
 -- === END: 1994 ===
 
 -- === ENTRY: 2008 ===
--- generated: 80a0f8111422
+-- generated: d6c76ae3581c
 NS.RegisterNamedMob(2008, {
     name = "Gnarlpine Warrior",
     subtitle = "Furbolg",
@@ -887,7 +873,6 @@ NS.RegisterNamedMob(2008, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlpine Warriors are furbolgs found around Starbreeze Village in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 41056,
@@ -985,7 +970,7 @@ NS.RegisterNamedMob(1989, {
 -- === END: 1989 ===
 
 -- === ENTRY: 14429 ===
--- generated: 00c659613026
+-- generated: f4e55f8378ea
 NS.RegisterNamedMob(14429, {
     name = "Grimmaw",
     subtitle = "Furbolg · Gnarlpine tribe",
@@ -1002,7 +987,6 @@ NS.RegisterNamedMob(14429, {
     summary = [=[
         Grimmaw is a rare furbolg who patrols the Cleft in Teldrassil. He is on a 1.5-2.5 hour respawn timer. Before the Cataclysm, he was patroling Gnarlpine camps in Gnarlpine Hold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19319,
@@ -1020,7 +1004,7 @@ NS.RegisterNamedMob(14429, {
 -- === END: 14429 ===
 
 -- === ENTRY: 1993 ===
--- generated: 91aa075e3343
+-- generated: fb495c54ed59
 NS.RegisterNamedMob(1993, {
     name = "Greenpaw",
     subtitle = "Furbolg",
@@ -1036,7 +1020,6 @@ NS.RegisterNamedMob(1993, {
     summary = [=[
         Greenpaw is a furbolg found in Ban'ethil Barrow Den in Teldrassil. He protects the Chest of the Black Feather containing the Black Feather Quill that is required for the quest The Relics of Wakening.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12160,
@@ -1083,7 +1066,7 @@ NS.RegisterNamedMob(2166, {
 -- === END: 2166 ===
 
 -- === ENTRY: 2003 ===
--- generated: 204428759456
+-- generated: d9b7054b9448
 NS.RegisterNamedMob(2003, {
     name = "Shadow Sprite",
     subtitle = "Sprite",
@@ -1097,7 +1080,6 @@ NS.RegisterNamedMob(2003, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Sprites are grells located in Teldrassil, just to the northwest of Dolanaar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -1217,7 +1199,7 @@ NS.RegisterNamedMob(1988, {
 -- === END: 1988 ===
 
 -- === ENTRY: 2038 ===
--- generated: c8cb3ede6c77
+-- generated: ecea1630251f
 NS.RegisterNamedMob(2038, {
     name = "Lord Melenas",
     subtitle = "Satyr",
@@ -1233,7 +1215,6 @@ NS.RegisterNamedMob(2038, {
     summary = [=[
         Lord Melenas is a satyr found deep in Fel Rock in Teldrassil. He is a vicious Satyr, who managed to amass a small army of grells led by Threggil, to protect him in his chosen lair of Fel Rock, just north of Dolanaar. Tallonkai Swiftroot wants Melenas' head for his practices.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5759,
@@ -1351,7 +1332,7 @@ NS.RegisterNamedMob(6909, {
 -- === END: 6909 ===
 
 -- === ENTRY: 7318 ===
--- generated: 2a97867a82e6
+-- generated: 2704f71f6b1c
 NS.RegisterNamedMob(7318, {
     name = "Rageclaw",
     subtitle = "Night elf · Druids of the Claw",
@@ -1370,7 +1351,6 @@ NS.RegisterNamedMob(7318, {
 
         Rageclaw is the soulless body of Oben Rageclaw. Oben Rageclaw wants his body, Rageclaw, killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7090,
@@ -1395,7 +1375,7 @@ NS.RegisterNamedMob(7318, {
 -- === END: 7318 ===
 
 -- === ENTRY: 2002 ===
--- generated: 15773ffe39ac
+-- generated: 629183f1428a
 NS.RegisterNamedMob(2002, {
     name = "Rascal Sprite",
     subtitle = "Grell",
@@ -1409,7 +1389,6 @@ NS.RegisterNamedMob(2002, {
         { "Status", "Killable" },
     },
     summary = [=[Rascal Sprite are grells found in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6950,
@@ -1423,7 +1402,7 @@ NS.RegisterNamedMob(2002, {
 -- === END: 2002 ===
 
 -- === ENTRY: 2000 ===
--- generated: b77d735fceae
+-- generated: c3f84c37045c
 NS.RegisterNamedMob(2000, {
     name = "Webwood Silkspinner",
     subtitle = "Tarantula",
@@ -1436,7 +1415,6 @@ NS.RegisterNamedMob(2000, {
         { "Location", "Teldrassil" },
     },
     summary = [=[Webwood Silkspinners are tarantulas found in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -1455,7 +1433,7 @@ NS.RegisterNamedMob(2000, {
 -- === END: 2000 ===
 
 -- === ENTRY: 14432 ===
--- generated: 75cbef6133c1
+-- generated: a1427efe03b3
 NS.RegisterNamedMob(14432, {
     name = "Threggil",
     subtitle = "Grell",
@@ -1471,7 +1449,6 @@ NS.RegisterNamedMob(14432, {
     summary = [=[
         Threggil is a rare grell who runs around water in the western section of Fel Rock in Teldrassil. He is on a 1-2 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -1489,7 +1466,7 @@ NS.RegisterNamedMob(14432, {
 -- === END: 14432 ===
 
 -- === ENTRY: 2005 ===
--- generated: 1969fdc97169
+-- generated: 9d4c480af9f2
 NS.RegisterNamedMob(2005, {
     name = "Vicious Grell",
     subtitle = "Grell",
@@ -1505,7 +1482,6 @@ NS.RegisterNamedMob(2005, {
     summary = [=[
         Vicious Grell can be found in and around Fel Rock on Teldrassil. Syral Bladeleaf considers them to be far beyond redemption.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5515,
@@ -1581,7 +1557,7 @@ NS.RegisterNamedMob(6128, {
 -- === END: 6128 ===
 
 -- === ENTRY: 14431 ===
--- generated: 990b8bae542b
+-- generated: 716990fa3885
 NS.RegisterNamedMob(14431, {
     name = "Fury Shelda",
     subtitle = "Harpy",
@@ -1597,7 +1573,6 @@ NS.RegisterNamedMob(14431, {
     summary = [=[
         Fury Shelda is a rare mob harpy located near the harpy camps west of the road southwest of the Oracle Glade in Teldrassil. She is on a 1-2 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3589,
@@ -1682,7 +1657,7 @@ NS.RegisterNamedMob(1996, {
 -- === END: 1996 ===
 
 -- === ENTRY: 2025 ===
--- generated: 9d9a2505729e
+-- generated: e5ee63403bd4
 NS.RegisterNamedMob(2025, {
     name = "Timberling Bark Ripper",
     subtitle = "Timberling",
@@ -1696,7 +1671,6 @@ NS.RegisterNamedMob(2025, {
         { "Status", "Killable" },
     },
     summary = [=[Timberling Bark Rippers are timberlings located at Lake Al'Ameth in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -1714,7 +1688,7 @@ NS.RegisterNamedMob(2025, {
 -- === END: 2025 ===
 
 -- === ENTRY: 1986 ===
--- generated: 14b0114cf3b5
+-- generated: 3944a7ee7c6b
 NS.RegisterNamedMob(1986, {
     name = "Webwood Spider",
     subtitle = "Tarantula",
@@ -1730,7 +1704,6 @@ NS.RegisterNamedMob(1986, {
     summary = [=[
         Webwood Spiders are fel-corrupted tarantulas that live in and around the Shadowthread Cave in northwestern Shadowglen. The corruption these spiders suffer from is not simply surface deep. It cannot be magic or subtle mal intent. It is bred into them. Their broodmother, Githyiss the Vile, was corrupted by a totem belonging to the Gnarlpine tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6751,
@@ -1748,7 +1721,7 @@ NS.RegisterNamedMob(1986, {
 -- === END: 1986 ===
 
 -- === ENTRY: 14428 ===
--- generated: 276664d685be
+-- generated: ce3eba07f646
 NS.RegisterNamedMob(14428, {
     name = "Uruson",
     subtitle = "Furbolg · Gnarlpine tribe",
@@ -1765,7 +1738,6 @@ NS.RegisterNamedMob(14428, {
     summary = [=[
         Uruson is a rare furbolg who patrols the road in Starbreeze Village in Teldrassil. He is on a 1-2 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15971,
@@ -1783,7 +1755,7 @@ NS.RegisterNamedMob(14428, {
 -- === END: 14428 ===
 
 -- === ENTRY: 2039 ===
--- generated: c0d0776a4069
+-- generated: 5c29c80673a3
 NS.RegisterNamedMob(2039, {
     name = "Ursal the Mauler",
     subtitle = "Furbolg · Gnarlpine tribe",
@@ -1798,7 +1770,6 @@ NS.RegisterNamedMob(2039, {
         { "Status", "Killable (in game), Deceased (lore)" },
     },
     summary = [=[Ursal the Mauler is a furbolg found in Gnarlpine Hold in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15793,
@@ -1826,7 +1797,7 @@ NS.RegisterNamedMob(2039, {
 -- === END: 2039 ===
 
 -- === ENTRY: 1998 ===
--- generated: c02069e48ed3
+-- generated: 4490a7f1189f
 NS.RegisterNamedMob(1998, {
     name = "Webwood Lurker",
     subtitle = "Tarantula",
@@ -1840,7 +1811,6 @@ NS.RegisterNamedMob(1998, {
         { "Status", "Killable" },
     },
     summary = [=[Webwood Lurkers are tarantulas found in the areas around Dolanaar in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -1862,7 +1832,7 @@ NS.RegisterNamedMob(1998, {
 -- === END: 1998 ===
 
 -- === ENTRY: 2029 ===
--- generated: 585f2640b839
+-- generated: 499c74dadbdb
 NS.RegisterNamedMob(2029, {
     name = "Timberling Mire Beast",
     subtitle = "Timberling",
@@ -1876,7 +1846,6 @@ NS.RegisterNamedMob(2029, {
         { "Status", "Killable" },
     },
     summary = [=[Timberling Mire Beasts are timberlings found in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5567,
@@ -1901,7 +1870,7 @@ NS.RegisterNamedMob(2029, {
 -- === END: 2029 ===
 
 -- === ENTRY: 2027 ===
--- generated: 7c7817c0fe6b
+-- generated: 47a354e9ef45
 NS.RegisterNamedMob(2027, {
     name = "Timberling Trampler",
     subtitle = "Timberling",
@@ -1915,7 +1884,6 @@ NS.RegisterNamedMob(2027, {
         { "Status", "Killable" },
     },
     summary = [=[Timberling Tramplers are timberlings found in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5568,
@@ -2039,7 +2007,7 @@ NS.RegisterNamedMob(2031, {
 -- === END: 2031 ===
 
 -- === ENTRY: 1999 ===
--- generated: 77fcf6bb83e7
+-- generated: b0c14745d53f
 NS.RegisterNamedMob(1999, {
     name = "Webwood Venomfang",
     subtitle = "Tarantula",
@@ -2053,7 +2021,6 @@ NS.RegisterNamedMob(1999, {
         { "Status", "Killable" },
     },
     summary = [=[Webwood Venomfangs are tarantulas found in Teldrassil.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,

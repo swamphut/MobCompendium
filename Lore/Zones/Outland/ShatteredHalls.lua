@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 16809 ===
--- generated: b1abba5d64a0
+-- generated: 65cdcac68046
 NS.RegisterNamedMob(16809, {
     name = "Warbringer O'mrogg",
     subtitle = "Ogre mage · Fel Horde, Illidari",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(16809, {
     summary = [=[
         Warbringer O'mrogg is a two-headed ogre. He is the second boss in the Shattered Halls wing of the Hellfire Citadel instance. Attempting to skip O'mrogg and move on to Kargath Bladefist causes O'mrogg to add to the Kargath event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23931,
@@ -174,7 +173,7 @@ NS.RegisterNamedMob(17427, {
 -- === END: 17427 ===
 
 -- === ENTRY: 17356 ===
--- generated: da5f6510ce2c
+-- generated: 961378047afb
 NS.RegisterNamedMob(17356, {
     name = "Creeping Ooze",
     subtitle = "ooze",
@@ -187,7 +186,6 @@ NS.RegisterNamedMob(17356, {
         { "Location", "Shattered Halls" },
     },
     summary = [=[Creeping Oozes are oozes found in the Shattered Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30494,
@@ -201,7 +199,7 @@ NS.RegisterNamedMob(17356, {
 -- === END: 17356 ===
 
 -- === ENTRY: 16594 ===
--- generated: 2a009d4cb2cc
+-- generated: 38f9f7e56687
 NS.RegisterNamedMob(16594, {
     name = "Shadowmoon Acolyte",
     subtitle = "Fel orc · Shadowmoon clan, Fel Horde",
@@ -218,7 +216,6 @@ NS.RegisterNamedMob(16594, {
     summary = [=[
         Shadowmoon Acolytes are fel orcs found in the Hall of the Fathers and Sparring Hall in the Shattered Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31516,
@@ -261,7 +258,7 @@ NS.RegisterNamedMob(16594, {
 -- === END: 16594 ===
 
 -- === ENTRY: 20923 ===
--- generated: 7ce65cff321a
+-- generated: c2376515fcde
 NS.RegisterNamedMob(20923, {
     name = "Blood Guard Porung",
     subtitle = "Fel orc · Fel Horde, Illidari",
@@ -276,7 +273,6 @@ NS.RegisterNamedMob(20923, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Guard Porung is the second boss of the Shattered Halls on Heroic mode only.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 57790,
@@ -323,7 +319,7 @@ NS.RegisterNamedMob(20923, {
 -- === END: 20923 ===
 
 -- === ENTRY: 17622 ===
--- generated: 6c09eff45827
+-- generated: 07a46dbce607
 NS.RegisterNamedMob(17622, {
     name = "Sharpshooter Guard",
     subtitle = "Fel orc · Fel Horde",
@@ -338,7 +334,6 @@ NS.RegisterNamedMob(17622, {
         { "Status", "Killable" },
     },
     summary = [=[Sharpshooter Guards are fel orcs located in Shattered Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Scatter Shot",
@@ -382,7 +377,7 @@ NS.RegisterNamedMob(17695, {
 -- === END: 17695 ===
 
 -- === ENTRY: 16807 ===
--- generated: f3fb7ad6202f
+-- generated: 9ae5297a0a2c
 NS.RegisterNamedMob(16807, {
     name = "Grand Warlock Nethekurse",
     subtitle = "Fel orc · Fel Horde, Illidari",
@@ -399,7 +394,6 @@ NS.RegisterNamedMob(16807, {
     summary = [=[
         Grand Warlock Nethekurse, a fel orc warlock, is the first boss of the Shattered Halls of Hellfire Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Cleave",
@@ -530,7 +524,7 @@ NS.RegisterNamedMob(16593, {
 -- === END: 16593 ===
 
 -- === ENTRY: 17621 ===
--- generated: 2375d247c450
+-- generated: b09f8fe3c6c0
 NS.RegisterNamedMob(17621, {
     name = "Heathen Guard",
     subtitle = "Fel orc · Fel Horde",
@@ -547,7 +541,6 @@ NS.RegisterNamedMob(17621, {
     summary = [=[
         Heathen Guard is a fel orc located in the Hall of Blades in the Shattered Halls during the Kargath Bladefist encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30474,
@@ -600,7 +593,7 @@ NS.RegisterNamedMob(17461, {
 -- === END: 17461 ===
 
 -- === ENTRY: 17669 ===
--- generated: e1eb9ad3fd46
+-- generated: f273fc5286ca
 NS.RegisterNamedMob(17669, {
     name = "Rabid Warhound",
     subtitle = "Wolf · Fel Horde",
@@ -617,7 +610,6 @@ NS.RegisterNamedMob(17669, {
     summary = [=[
         Rabid Warhounds are wolves located in the Hall of the Fathers and Sparring Hall in the Shattered Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30639,
@@ -640,7 +632,7 @@ NS.RegisterNamedMob(17669, {
 -- === END: 17669 ===
 
 -- === ENTRY: 17357 ===
--- generated: 4f238bda539f
+-- generated: 6cb088db1c55
 NS.RegisterNamedMob(17357, {
     name = "Creeping Oozeling",
     subtitle = "Ooze",
@@ -653,7 +645,6 @@ NS.RegisterNamedMob(17357, {
         { "Location", "Shattered Halls" },
     },
     summary = [=[Creeping Oozelings are oozelings found in the Shattered Halls]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30494,
@@ -667,7 +658,7 @@ NS.RegisterNamedMob(17357, {
 -- === END: 17357 ===
 
 -- === ENTRY: 16808 ===
--- generated: e53b4416591e
+-- generated: acbfe3b0dff2
 NS.RegisterNamedMob(16808, {
     name = "Warchief Kargath Bladefist",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -685,7 +676,6 @@ NS.RegisterNamedMob(16808, {
     summary = [=[
         Warchief Kargath Bladefist is the final boss of the Shattered Halls, the third wing of Hellfire Citadel in Outland's Hellfire Peninsula.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sweeping Strikes",
@@ -860,7 +850,7 @@ NS.RegisterNamedMob(16808, {
 -- === END: 16808 ===
 
 -- === ENTRY: 17623 ===
--- generated: 116fd3660a92
+-- generated: f0edddd411c6
 NS.RegisterNamedMob(17623, {
     name = "Reaver Guard",
     subtitle = "Fel orc",
@@ -873,7 +863,6 @@ NS.RegisterNamedMob(17623, {
         { "Location", "Shattered Halls" },
     },
     summary = [=[Reaver Guard is an fel orc located in The Shattered Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -894,7 +883,7 @@ NS.RegisterNamedMob(17623, {
 -- === END: 17623 ===
 
 -- === ENTRY: 17083 ===
--- generated: 04f81d8b7f4a
+-- generated: 920f1ff6148a
 NS.RegisterNamedMob(17083, {
     name = "Fel Orc Convert",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -911,7 +900,6 @@ NS.RegisterNamedMob(17083, {
     summary = [=[
         Fel Orc Converts are fel orcs located in the Hall of the Fathers and Throne of the Damned in the Shattered Halls. They are found in a few trash packs and are summoned by Shattered Hand Legionnaires.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30478,
@@ -925,7 +913,7 @@ NS.RegisterNamedMob(17083, {
 -- === END: 17083 ===
 
 -- === ENTRY: 17465 ===
--- generated: aced1506deed
+-- generated: 5cd5d920cd84
 NS.RegisterNamedMob(17465, {
     name = "Shattered Hand Centurion",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -940,7 +928,6 @@ NS.RegisterNamedMob(17465, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Centurion are fel orcs found in the Shattered Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31403,
@@ -988,7 +975,7 @@ NS.RegisterNamedMob(17465, {
 -- === END: 17465 ===
 
 -- === ENTRY: 17694 ===
--- generated: c951fb93d10b
+-- generated: 67e1b6ec9949
 NS.RegisterNamedMob(17694, {
     name = "Shadowmoon Darkcaster",
     subtitle = "Fel orc · Shadowmoon clan, Fel Horde",
@@ -1005,7 +992,6 @@ NS.RegisterNamedMob(17694, {
     summary = [=[
         Shadowmoon Darkcasters are fel orcs found in the Hall of the Fathers and Sparring Hall in the Shattered Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12542,
@@ -1052,7 +1038,7 @@ NS.RegisterNamedMob(17694, {
 -- === END: 17694 ===
 
 -- === ENTRY: 16507 ===
--- generated: acc1c3612701
+-- generated: 45db56bb90c4
 NS.RegisterNamedMob(16507, {
     name = "Shattered Hand Sentry",
     subtitle = "Fel orc · Shattered Hand clan",
@@ -1067,7 +1053,6 @@ NS.RegisterNamedMob(16507, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Sentries are fel orcs located in the Shattered Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22911,
@@ -1090,7 +1075,7 @@ NS.RegisterNamedMob(16507, {
 -- === END: 16507 ===
 
 -- === ENTRY: 17462 ===
--- generated: 5e4b046c5d5a
+-- generated: e57573c4bdda
 NS.RegisterNamedMob(17462, {
     name = "Shattered Hand Zealot",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1105,7 +1090,6 @@ NS.RegisterNamedMob(17462, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Zealots are fel orcs found in the Shattered Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30989,
@@ -1244,7 +1228,7 @@ NS.RegisterNamedMob(17464, {
 -- === END: 17464 ===
 
 -- === ENTRY: 17670 ===
--- generated: a9906333cd14
+-- generated: 4b390821c9fe
 NS.RegisterNamedMob(17670, {
     name = "Shattered Hand Houndmaster",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1261,7 +1245,6 @@ NS.RegisterNamedMob(17670, {
     summary = [=[
         Shattered Hand Houndmasters are fel orcs located in the Hall of the Fathers, Sparring Hall, and Warbringer's Ring in the Shattered Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30932,
@@ -1293,7 +1276,7 @@ NS.RegisterNamedMob(17670, {
 -- === END: 17670 ===
 
 -- === ENTRY: 16523 ===
--- generated: ae3c0b7dd683
+-- generated: ed1607c16328
 NS.RegisterNamedMob(16523, {
     name = "Shattered Hand Savage",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1310,7 +1293,6 @@ NS.RegisterNamedMob(16523, {
     summary = [=[
         Shattered Hand Savages are fel orcs found in the Hall of the Fathers and Sparring Hall in the Shattered Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36023,
@@ -1348,7 +1330,7 @@ NS.RegisterNamedMob(16523, {
 -- === END: 16523 ===
 
 -- === ENTRY: 16700 ===
--- generated: 907a3d42208b
+-- generated: d381600f0f4b
 NS.RegisterNamedMob(16700, {
     name = "Shattered Hand Legionnaire",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1363,7 +1345,6 @@ NS.RegisterNamedMob(16700, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Legionnaires are fel orcs located in the Shattered Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30472,
@@ -1433,7 +1414,7 @@ NS.RegisterNamedMob(16700, {
 -- === END: 16700 ===
 
 -- === ENTRY: 17671 ===
--- generated: e9913372d3d0
+-- generated: d62be776ff61
 NS.RegisterNamedMob(17671, {
     name = "Shattered Hand Champion",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1448,7 +1429,6 @@ NS.RegisterNamedMob(17671, {
         { "Status", "Killable" },
     },
     summary = [=[Shattered Hand Champions are fel orcs found in the Shattered Halls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32588,
@@ -1521,7 +1501,7 @@ NS.RegisterNamedMob(17693, {
 -- === END: 17693 ===
 
 -- === ENTRY: 16699 ===
--- generated: 865d206a9586
+-- generated: 84aa9e0de44a
 NS.RegisterNamedMob(16699, {
     name = "Shattered Hand Reaver",
     subtitle = "Fel orc · Shattered Hand clan, Fel Horde",
@@ -1538,7 +1518,6 @@ NS.RegisterNamedMob(16699, {
     summary = [=[
         Shattered Hand Reavers are fel orcs located in the Hall of the Fathers and Sparring Hall in the Shattered Halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,

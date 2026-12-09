@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 94250 ===
--- generated: bf85ebafa1dd
+-- generated: 856b18003782
 NS.RegisterNamedMob(94250, {
     name = "Stonebinder Agrogg",
     subtitle = "Drogbar · Bitestone",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(94250, {
         { "Status", "Killable" },
     },
     summary = [=[Stonebinder Agrogg is a drogbar located in Bitestone Enclave in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191834,
@@ -101,7 +100,7 @@ NS.RegisterNamedMob(102773, {
 -- === END: 102773 ===
 
 -- === ENTRY: 117066 ===
--- generated: d03e7014b947
+-- generated: 8917a73c7926
 NS.RegisterNamedMob(117066, {
     name = "Balinar the Culler",
     subtitle = "Fel lord",
@@ -117,7 +116,6 @@ NS.RegisterNamedMob(117066, {
     summary = [=[
         Balinar the Culler is a fel lord located at Oro's Overlook in Highmountain during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223447,
@@ -149,7 +147,7 @@ NS.RegisterNamedMob(117066, {
 -- === END: 117066 ===
 
 -- === ENTRY: 96021 ===
--- generated: 3d691af88788
+-- generated: 4961c60b2fdd
 NS.RegisterNamedMob(96021, {
     name = "King Azureback",
     subtitle = "Scorpid",
@@ -163,7 +161,6 @@ NS.RegisterNamedMob(96021, {
         { "Status", "Killable" },
     },
     summary = [=[King Azureback is a scorpion located in Neltharion's Vault in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127943,
@@ -192,7 +189,7 @@ NS.RegisterNamedMob(96021, {
 -- === END: 96021 ===
 
 -- === ENTRY: 99216 ===
--- generated: e5a645396abb
+-- generated: cdd2c304bb2a
 NS.RegisterNamedMob(99216, {
     name = "Arxas",
     subtitle = "Worm",
@@ -210,7 +207,6 @@ NS.RegisterNamedMob(99216, {
 
         While fighting Arxas, adventurers are aided by members of the Skyhorn tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197173,
@@ -264,7 +260,7 @@ NS.RegisterNamedMob(108009, {
 -- === END: 108009 ===
 
 -- === ENTRY: 97220 ===
--- generated: 4543ed1ffea0
+-- generated: 78c9d2dd4e8f
 NS.RegisterNamedMob(97220, {
     name = "Arru",
     subtitle = "Bear",
@@ -282,7 +278,6 @@ NS.RegisterNamedMob(97220, {
 
         After taming Arru, Pao'lek runs off with his new pet. Going back inside Arru's cave will reveal some Thunder Totem Stolen Goods, which can be looted for some meat and a random Artifact Power item.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -369,7 +364,7 @@ NS.RegisterNamedMob(97220, {
 -- === END: 97220 ===
 
 -- === ENTRY: 108014 ===
--- generated: d0159828e155
+-- generated: dff3804ce288
 NS.RegisterNamedMob(108014, {
     name = "Azureback Broodmother",
     subtitle = "Scorpion",
@@ -383,7 +378,6 @@ NS.RegisterNamedMob(108014, {
         { "Status", "Killable" },
     },
     summary = [=[Azureback Broodmothers are scorpions located in Neltharion's Vault in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128064,
@@ -436,7 +430,7 @@ NS.RegisterNamedMob(100230, {
 -- === END: 100230 ===
 
 -- === ENTRY: 104311 ===
--- generated: 909ba5604b2b
+-- generated: 8c6e369b8e90
 NS.RegisterNamedMob(104311, {
     name = "Agna the Fowl",
     subtitle = "Harpy · Crawliac",
@@ -453,7 +447,6 @@ NS.RegisterNamedMob(104311, {
     summary = [=[
         Agna the Fowl is a Crawliac harpy found atop Windripper Peak in Highmountain and attempting to claim the Skyhorn while the World Quest Retake the Skyhorn is available. She has a roc companion named Skawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220247,
@@ -493,7 +486,7 @@ NS.RegisterNamedMob(104311, {
 -- === END: 104311 ===
 
 -- === ENTRY: 95693 ===
--- generated: 17300e937da6
+-- generated: a93ce4cbd88a
 NS.RegisterNamedMob(95693, {
     name = "Hexweaver Akara",
     subtitle = "Harpy · Crawliac, Vilewing",
@@ -510,7 +503,6 @@ NS.RegisterNamedMob(95693, {
     summary = [=[
         Hexweaver Akara is the leader of the harpies who have invaded the Screeching Crag in Highmountain. She summons Bound Prowlers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194242,
@@ -549,7 +541,7 @@ NS.RegisterNamedMob(95693, {
 -- === END: 95693 ===
 
 -- === ENTRY: 97642 ===
--- generated: 1b98504521b2
+-- generated: af3ddd95fa4b
 NS.RegisterNamedMob(97642, {
     name = "Emissary Azathar",
     subtitle = "Doomguard",
@@ -563,7 +555,6 @@ NS.RegisterNamedMob(97642, {
         { "Status", "Killable" },
     },
     summary = [=[Emissary Azathar is a doomguard located in Pinerock Basin in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185493,
@@ -589,7 +580,7 @@ NS.RegisterNamedMob(97642, {
 -- === END: 97642 ===
 
 -- === ENTRY: 151248 ===
--- generated: c0ba92fb57ed
+-- generated: 2daa81d92352
 NS.RegisterNamedMob(151248, {
     name = "Bassline",
     subtitle = "Grouper",
@@ -603,7 +594,6 @@ NS.RegisterNamedMob(151248, {
         { "Status", "Killable" },
     },
     summary = [=[Bassline is a grouper located in Rockaway Shelf in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222038,
@@ -628,7 +618,7 @@ NS.RegisterNamedMob(151248, {
 -- === END: 151248 ===
 
 -- === ENTRY: 104481 ===
--- generated: c1c8850c878c
+-- generated: a82d52e7469b
 NS.RegisterNamedMob(104481, {
     name = "Ala'washte",
     subtitle = "Roc",
@@ -644,7 +634,6 @@ NS.RegisterNamedMob(104481, {
     summary = [=[
         Ala'washte is a roc found at Ala'washte's Nest in Highmountain while the World Quest DANGER: Ala'washte is available. Upon spawning, it initially circles above the area before descending to the ground and landing in its nest. Fierce Hatchlings will also spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206795,
@@ -667,7 +656,7 @@ NS.RegisterNamedMob(104481, {
 -- === END: 104481 ===
 
 -- === ENTRY: 102107 ===
--- generated: 6b82e5cc9cd7
+-- generated: 65eb2882d9fa
 NS.RegisterNamedMob(102107, {
     name = "Chompkeeper Baggrul",
     subtitle = "Drogbar · Greystone tribe",
@@ -682,7 +671,6 @@ NS.RegisterNamedMob(102107, {
         { "Status", "Killable" },
     },
     summary = [=[Chompkeeper Baggrul is a drogbar located in Underslog in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220713,
@@ -711,7 +699,7 @@ NS.RegisterNamedMob(102107, {
 -- === END: 102107 ===
 
 -- === ENTRY: 102501 ===
--- generated: 4c603592d12f
+-- generated: 45beca1eaf61
 NS.RegisterNamedMob(102501, {
     name = "Shardmaster Azurrogg",
     subtitle = "Drogbar · Greystone",
@@ -728,7 +716,6 @@ NS.RegisterNamedMob(102501, {
     summary = [=[
         Shardmaster Azurrogg is a drogbar located inside the Crystal Fissure in Highmountain. He summons Rogg Shards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195320,
@@ -751,7 +738,7 @@ NS.RegisterNamedMob(102501, {
 -- === END: 102501 ===
 
 -- === ENTRY: 96265 ===
--- generated: 9b7e99dabed5
+-- generated: b1259d49ee3a
 NS.RegisterNamedMob(96265, {
     name = "Ashpaw Fox",
     subtitle = "Fox",
@@ -765,7 +752,6 @@ NS.RegisterNamedMob(96265, {
         { "Status", "Killable" },
     },
     summary = [=[Ashpaw Foxes are foxes found in the Path of Huln and Whitewater Wash in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115083,
@@ -779,7 +765,7 @@ NS.RegisterNamedMob(96265, {
 -- === END: 96265 ===
 
 -- === ENTRY: 110685 ===
--- generated: e4973c8e053c
+-- generated: 18dc39777e4f
 NS.RegisterNamedMob(110685, {
     name = "Degar Bloodtotem",
     subtitle = "Highmountain tauren · Bloodtotem tribe",
@@ -796,7 +782,6 @@ NS.RegisterNamedMob(110685, {
     summary = [=[
         Degar Bloodtotem is a Highmountain tauren of the Bloodtotem tribe who appears in the Bartering Cave at Spiritwatch Point in Highmountain during The Eagle Spirit's Blessing. Using lashers and plant tentacles to attack the Point, Degar has imprisoned the Wild God Ohn'ahra inside the Bartering Cave in an attempt to subjugate her and discover the location of Talonclaw in order to claim it for the Bloodtotem. When Apata Highmountain and a hunter adventurer fly to Spiritwatch in search of Ohn'ahra, Degar pulls Apata down into the cave with his magic and imprisons her as well, forcing the hunter to journey into the cave and kill Degar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223019,
@@ -831,7 +816,7 @@ NS.RegisterNamedMob(110685, {
 -- === END: 110685 ===
 
 -- === ENTRY: 102274 ===
--- generated: c3f7a20f2d3b
+-- generated: ada51e6ab885
 NS.RegisterNamedMob(102274, {
     name = "Bitestone Raider",
     subtitle = "Drogbar · Bitestone",
@@ -846,7 +831,6 @@ NS.RegisterNamedMob(102274, {
         { "Status", "Killable" },
     },
     summary = [=[Bitestone Raiders are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201873,
@@ -877,7 +861,7 @@ NS.RegisterNamedMob(102274, {
 -- === END: 102274 ===
 
 -- === ENTRY: torok_bloodtotem ===
--- generated: 406fea72e330
+-- generated: 5b17920fe8a5
 NS.RegisterNamedMob("torok_bloodtotem", {
     name = "Torok Bloodtotem",
     subtitle = "Highmountain tauren · Bloodtotem tribe, Burning Legion",
@@ -896,7 +880,6 @@ NS.RegisterNamedMob("torok_bloodtotem", {
 
         Torok has a son named Mellok, who, like his father, eventually becomes a Feltotem.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197450,
@@ -961,7 +944,7 @@ NS.RegisterNamedMob("torok_bloodtotem", {
 -- === END: torok_bloodtotem ===
 
 -- === ENTRY: 95270 ===
--- generated: 6ff475c35c06
+-- generated: c0b653d6e674
 NS.RegisterNamedMob(95270, {
     name = "Bewitched Bear",
     subtitle = "Bear",
@@ -975,7 +958,6 @@ NS.RegisterNamedMob(95270, {
         { "Status", "Killable" },
     },
     summary = [=[Bewitched Bears are bears located in the Witchwood in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Maul",
@@ -1027,7 +1009,7 @@ NS.RegisterNamedMob("tugar_bloodtotem", {
 -- === END: tugar_bloodtotem ===
 
 -- === ENTRY: 94261 ===
--- generated: 04d1c121c7d1
+-- generated: dfd14f23b9a2
 NS.RegisterNamedMob(94261, {
     name = "Bitestone Rockbeater",
     subtitle = "Drogbar · Bitestone",
@@ -1043,7 +1025,6 @@ NS.RegisterNamedMob(94261, {
         { "Status", "Killable" },
     },
     summary = [=[Bitestone Rockbeaters are drogbar located in Bitestone Enclave in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201873,
@@ -1089,7 +1070,7 @@ NS.RegisterNamedMob(94261, {
 -- === END: 94261 ===
 
 -- === ENTRY: 98884 ===
--- generated: a895f1071176
+-- generated: 5c4f25e70925
 NS.RegisterNamedMob(98884, {
     name = "Bewitched Elderhorn",
     subtitle = "Moose",
@@ -1103,7 +1084,6 @@ NS.RegisterNamedMob(98884, {
         { "Status", "Killable" },
     },
     summary = [=[Bewitched Elderhorns are moose located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Smash",
@@ -1116,7 +1096,7 @@ NS.RegisterNamedMob(98884, {
 -- === END: 98884 ===
 
 -- === ENTRY: 95083 ===
--- generated: 4fb16654bb47
+-- generated: dc067d097b5c
 NS.RegisterNamedMob(95083, {
     name = "Bitestone Roadhog",
     subtitle = "Drogbar · Bitestone",
@@ -1131,7 +1111,6 @@ NS.RegisterNamedMob(95083, {
         { "Status", "Killable" },
     },
     summary = [=[Bitestone Roadhogs are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213375,
@@ -1150,7 +1129,7 @@ NS.RegisterNamedMob(95083, {
 -- === END: 95083 ===
 
 -- === ENTRY: 103067 ===
--- generated: 5df884d01765
+-- generated: f573c78f378a
 NS.RegisterNamedMob(103067, {
     name = "Bitestone Slinger",
     subtitle = "Drogbar · Bitestone",
@@ -1165,7 +1144,6 @@ NS.RegisterNamedMob(103067, {
         { "Status", "Killable" },
     },
     summary = [=[Bitestone Slingers are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203719,
@@ -1248,7 +1226,7 @@ NS.RegisterNamedMob("bloodtotem_warmonger", {
 -- === END: bloodtotem_warmonger ===
 
 -- === ENTRY: 102347 ===
--- generated: 7aba5a6697d7
+-- generated: 23c16c75d770
 NS.RegisterNamedMob(102347, {
     name = "Bitestone Fishbrul",
     subtitle = "Drogbar · Bitestone",
@@ -1264,7 +1242,6 @@ NS.RegisterNamedMob(102347, {
         { "Status", "Killable" },
     },
     summary = [=[Bitestone Fishbruls are drogbar located in Bitestone Enclave in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194056,
@@ -1309,7 +1286,7 @@ NS.RegisterNamedMob(102347, {
 -- === END: 102347 ===
 
 -- === ENTRY: 104690 ===
--- generated: 1e6359acf03f
+-- generated: 03de72989631
 NS.RegisterNamedMob(104690, {
     name = "Beamer (basilisk)",
     subtitle = "Basilisk · Gunksnout",
@@ -1324,7 +1301,6 @@ NS.RegisterNamedMob(104690, {
         { "Status", "Killable" },
     },
     summary = [=[Beamer is a basilisk located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219347,
@@ -1391,7 +1367,7 @@ NS.RegisterNamedMob(94846, {
 -- === END: 94846 ===
 
 -- === ENTRY: 99384 ===
--- generated: fdc7590b98fb
+-- generated: 18117ba9d266
 NS.RegisterNamedMob(99384, {
     name = "Blistering Geode",
     subtitle = "Geode",
@@ -1407,7 +1383,6 @@ NS.RegisterNamedMob(99384, {
     summary = [=[
         Blistering Geodes are geodes located in Lifespring Cavern in Highmountain. They are summoned by Drogbar Manathirsters and Gelmogg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195346,
@@ -1421,7 +1396,7 @@ NS.RegisterNamedMob(99384, {
 -- === END: 99384 ===
 
 -- === ENTRY: 102284 ===
--- generated: 6557f4e6066d
+-- generated: 86cfd80ca1d8
 NS.RegisterNamedMob(102284, {
     name = "Bitestone Snailsman",
     subtitle = "Drogbar · Bitestone",
@@ -1436,7 +1411,6 @@ NS.RegisterNamedMob(102284, {
         { "Status", "Killable" },
     },
     summary = [=[Bitestone Snailsmen are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201687,
@@ -1468,7 +1442,7 @@ NS.RegisterNamedMob(102284, {
 -- === END: 102284 ===
 
 -- === ENTRY: 104660 ===
--- generated: 6c366ab20e5e
+-- generated: d41638101d7a
 NS.RegisterNamedMob(104660, {
     name = "Blargrul the Siegebrul",
     subtitle = "Drogbar · Greystone",
@@ -1483,7 +1457,6 @@ NS.RegisterNamedMob(104660, {
         { "Status", "Killable" },
     },
     summary = [=[Blargrul the Siegebrul is a drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Boulder Barrage",
@@ -1648,7 +1621,7 @@ NS.RegisterNamedMob(102736, {
 -- === END: 102736 ===
 
 -- === ENTRY: 97976 ===
--- generated: 22dcadd9e82b
+-- generated: f5e3553780f8
 NS.RegisterNamedMob(97976, {
     name = "Bonebeak Hawk",
     subtitle = "Hawk",
@@ -1663,7 +1636,6 @@ NS.RegisterNamedMob(97976, {
         { "Status", "Killable" },
     },
     summary = [=[Bonebeak Hawks are hawks located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196189,
@@ -1720,7 +1692,7 @@ NS.RegisterNamedMob(104243, {
 -- === END: 104243 ===
 
 -- === ENTRY: 100328 ===
--- generated: bd37dc0b840f
+-- generated: 08b5f9a17c1f
 NS.RegisterNamedMob(100328, {
     name = "Bound Prowler",
     subtitle = "Nightsaber",
@@ -1734,7 +1706,6 @@ NS.RegisterNamedMob(100328, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Prowlers are nightsabers summoned by Hexweaver Akara in Screeching Crag in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195520,
@@ -1881,7 +1852,7 @@ NS.RegisterNamedMob(96774, {
 -- === END: 96774 ===
 
 -- === ENTRY: 119279 ===
--- generated: dcf0f744d3a9
+-- generated: 10bc3308d375
 NS.RegisterNamedMob(119279, {
     name = "Bluewax Guardian",
     subtitle = "Kobold · Bluewax",
@@ -1896,7 +1867,6 @@ NS.RegisterNamedMob(119279, {
         { "Status", "Killable" },
     },
     summary = [=[Bluewax Guardians are kobolds located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236804,
@@ -1982,7 +1952,7 @@ NS.RegisterNamedMob(104597, {
 -- === END: 104597 ===
 
 -- === ENTRY: 108145 ===
--- generated: 6e17cdcae21e
+-- generated: 3e77a2940469
 NS.RegisterNamedMob(108145, {
     name = "Bluewax Drumtaker",
     subtitle = "Kobold · Bluewax",
@@ -1996,7 +1966,6 @@ NS.RegisterNamedMob(108145, {
         { "Location", "Thunder Totem, Highmountain" },
     },
     summary = [=[Bluewax Drumtakers are kobolds located in Thunder Totem in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214761,
@@ -2112,7 +2081,7 @@ NS.RegisterNamedMob("bluewax_ratcatcher", {
 -- === END: bluewax_ratcatcher ===
 
 -- === ENTRY: 98299 ===
--- generated: d01199b6a933
+-- generated: 45d40aa1119f
 NS.RegisterNamedMob(98299, {
     name = "Bodash the Hoarder",
     subtitle = "Sea giant",
@@ -2126,7 +2095,6 @@ NS.RegisterNamedMob(98299, {
         { "Status", "Killable" },
     },
     summary = [=[Bodash the Hoarder is a sea giant located at the Rockaway Coast in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cascading Slam",
@@ -2212,7 +2180,7 @@ NS.RegisterNamedMob(101012, {
 -- === END: 101012 ===
 
 -- === ENTRY: 97572 ===
--- generated: 10e4d914248b
+-- generated: 3c0dff36db2d
 NS.RegisterNamedMob(97572, {
     name = "Cavern Eel",
     subtitle = "Eel",
@@ -2225,7 +2193,6 @@ NS.RegisterNamedMob(97572, {
         { "Location", "Thunder Totem, Highmountain" },
     },
     summary = [=[The Cavern Eel is an eel located in an underwater cave below Thunder Totem in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slithering Slime",
@@ -2264,7 +2231,7 @@ NS.RegisterNamedMob(104585, {
 -- === END: 104585 ===
 
 -- === ENTRY: 97449 ===
--- generated: 43a9dc59f3a8
+-- generated: 11b8209c0d0c
 NS.RegisterNamedMob(97449, {
     name = "Bristlemaul",
     subtitle = "Bear",
@@ -2280,7 +2247,6 @@ NS.RegisterNamedMob(97449, {
     summary = [=[
         Bristlemaul is a bear vignette found inside a small cave in the southeastern part of the Fields of An'she in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225395,
@@ -2388,7 +2354,7 @@ NS.RegisterNamedMob(97449, {
 -- === END: 97449 ===
 
 -- === ENTRY: 104589 ===
--- generated: cbba1982eb96
+-- generated: bcc8aef1dc74
 NS.RegisterNamedMob(104589, {
     name = "Clackbrine Pincer",
     subtitle = "Makrura · Clackbrine",
@@ -2406,7 +2372,6 @@ NS.RegisterNamedMob(104589, {
     summary = [=[
         Clackbrine Pincers are makrura found on the Gloaming Reef islands off the coast of Val'sharah, and at Shipwreck Cove in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197350,
@@ -2431,7 +2396,7 @@ NS.RegisterNamedMob(104589, {
 -- === END: 104589 ===
 
 -- === ENTRY: brulworm ===
--- generated: 84d6efc4d0ba
+-- generated: 3a529008db9b
 NS.RegisterNamedMob("brulworm", {
     name = "Brulworm",
     subtitle = "Worm",
@@ -2445,7 +2410,6 @@ NS.RegisterNamedMob("brulworm", {
         { "Status", "Killable" },
     },
     summary = [=[Brulworms are worms located in Thunder Totem in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devastate",
@@ -2494,7 +2458,7 @@ NS.RegisterNamedMob(94182, {
 -- === END: 94182 ===
 
 -- === ENTRY: 104590 ===
--- generated: ff5f13af2623
+-- generated: de4c6b8bbd7f
 NS.RegisterNamedMob(104590, {
     name = "Clackbrine Matron",
     subtitle = "Makrura · Clackbrine",
@@ -2512,7 +2476,6 @@ NS.RegisterNamedMob(104590, {
     summary = [=[
         Clackbrine Matrons are makrura found on the Gloaming Reef islands off the coast of Val'sharah, and at Shipwreck Cove in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197350,
@@ -2537,7 +2500,7 @@ NS.RegisterNamedMob(104590, {
 -- === END: 104590 ===
 
 -- === ENTRY: 98809 ===
--- generated: 936771922f9b
+-- generated: cf29e934dfd1
 NS.RegisterNamedMob(98809, {
     name = "Clawdayshus",
     subtitle = "Makrura · Cavemoss",
@@ -2554,7 +2517,6 @@ NS.RegisterNamedMob(98809, {
     summary = [=[
         Clawdayshus is the leader of the Cavemoss makrura, found inside the Murkloc Cave in Highmountain. King Mrgl-Mrgl asks adventurers to mindmeld with Murky and kill him in order to claim the cave for the Murkloc tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197359,
@@ -2574,7 +2536,7 @@ NS.RegisterNamedMob(98809, {
 -- === END: 98809 ===
 
 -- === ENTRY: 96853 ===
--- generated: 6bb0a10a96e0
+-- generated: b5f822ba9d61
 NS.RegisterNamedMob(96853, {
     name = "The Candleking",
     subtitle = "Kobold · Bluewax",
@@ -2591,7 +2553,6 @@ NS.RegisterNamedMob(96853, {
     summary = [=[
         The Candleking is the ruler of the Bluewax kobolds of Candle Rock in Highmountain. He is wearing the stolen skull of a long-dead Highmountain tauren named Oenia Skyhorn, whose ghost asks adventurers to kill the Candleking and take back her skull so that she can go back to rest. Before adventurers are allowed entry into the Candleking's inner chamber by the Bluewax Gatekeeper, however, they need to perform several minor tasks for the kobolds in the cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196788,
@@ -2627,7 +2588,7 @@ NS.RegisterNamedMob(96853, {
 -- === END: 96853 ===
 
 -- === ENTRY: 104582 ===
--- generated: ac77d11539e3
+-- generated: c66b9dd72cba
 NS.RegisterNamedMob(104582, {
     name = "Clackbrine Snapper",
     subtitle = "Makrura · Clackbrine",
@@ -2645,7 +2606,6 @@ NS.RegisterNamedMob(104582, {
     summary = [=[
         Clackbrine Snappers are makrura found on the Gloaming Reef islands off the coast of Val'sharah, and at Shipwreck Cove in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197350,
@@ -2670,7 +2630,7 @@ NS.RegisterNamedMob(104582, {
 -- === END: 104582 ===
 
 -- === ENTRY: 119522 ===
--- generated: 7d379528ac51
+-- generated: b2a1df52479c
 NS.RegisterNamedMob(119522, {
     name = "Burning Trickster",
     subtitle = "Imp · Burning Legion",
@@ -2686,7 +2646,6 @@ NS.RegisterNamedMob(119522, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Tricksters are imps located in Highmountain and Val'sharah during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203368,
@@ -2707,7 +2666,7 @@ NS.RegisterNamedMob(119522, {
 -- === END: 119522 ===
 
 -- === ENTRY: 102385 ===
--- generated: d71badcd252c
+-- generated: e36b0fc6c7de
 NS.RegisterNamedMob(102385, {
     name = "Bristlefur Bear",
     subtitle = "Bear",
@@ -2721,7 +2680,6 @@ NS.RegisterNamedMob(102385, {
         { "Status", "Killable" },
     },
     summary = [=[Bristlefur Bears are bears located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Savage Maul",
@@ -2747,7 +2705,7 @@ NS.RegisterNamedMob(102385, {
 -- === END: 102385 ===
 
 -- === ENTRY: 117421 ===
--- generated: 9dd6ef8a5e29
+-- generated: aeb2f6cd3836
 NS.RegisterNamedMob(117421, {
     name = "Brutal Punisher",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -2765,7 +2723,6 @@ NS.RegisterNamedMob(117421, {
     summary = [=[
         Brutal Punishers are mo'arg brutes attacking the Thunder Totem in Highmountain during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hateful Smash",
@@ -2808,7 +2765,7 @@ NS.RegisterNamedMob(98310, {
 -- === END: 98310 ===
 
 -- === ENTRY: 98957 ===
--- generated: ee76f5f37daa
+-- generated: be42ceba25ce
 NS.RegisterNamedMob(98957, {
     name = "Coldscale Deatheye",
     subtitle = "Basilisk",
@@ -2822,7 +2779,6 @@ NS.RegisterNamedMob(98957, {
         { "Status", "Killable" },
     },
     summary = [=[Coldscale Deatheyes are basilisks located in Neltharion's Vault in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196591,
@@ -2845,7 +2801,7 @@ NS.RegisterNamedMob(98957, {
 -- === END: 98957 ===
 
 -- === ENTRY: 94877 ===
--- generated: 583ee75823c1
+-- generated: cfce123bbbb5
 NS.RegisterNamedMob(94877, {
     name = "Brogrul the Mighty",
     subtitle = "Drogbar · Bitestone",
@@ -2862,7 +2818,6 @@ NS.RegisterNamedMob(94877, {
     summary = [=[
         Brogrul the Mighty is a drogbar vignette found at a tauren watchtower in the Snowblind Cliffs in Highmountain. He is surrounded by several dead Skyhorn Interceptors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189920,
@@ -2911,7 +2866,7 @@ NS.RegisterNamedMob(96989, {
 -- === END: 96989 ===
 
 -- === ENTRY: 96878 ===
--- generated: 89eb462da7c1
+-- generated: 9c6e96533c57
 NS.RegisterNamedMob(96878, {
     name = "Catacomb Gazecrawler",
     subtitle = "Named Creature",
@@ -2923,7 +2878,6 @@ NS.RegisterNamedMob(96878, {
         { "Status", "Killable" },
     },
     summary = [=[Catacomb Gazecrawlers are basilisks found inside Candle Rock in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219167,
@@ -2943,7 +2897,7 @@ NS.RegisterNamedMob(96878, {
 -- === END: 96878 ===
 
 -- === ENTRY: 98194 ===
--- generated: 91cc16b2b2a8
+-- generated: d079cec340f7
 NS.RegisterNamedMob(98194, {
     name = "Cavemoss Clacker",
     subtitle = "Cavemoss",
@@ -2958,7 +2912,6 @@ NS.RegisterNamedMob(98194, {
     summary = [=[
         Cavemoss Clackers are makrura found at the Shipwreck Cove and initially inside Murkloc Cave in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197350,
@@ -2976,7 +2929,7 @@ NS.RegisterNamedMob(98194, {
 -- === END: 98194 ===
 
 -- === ENTRY: 102412 ===
--- generated: fe104c4b5896
+-- generated: 66f93f0093bf
 NS.RegisterNamedMob(102412, {
     name = "Clattering Soldier",
     subtitle = "Named Creature",
@@ -2988,7 +2941,6 @@ NS.RegisterNamedMob(102412, {
         { "Status", "Killable" },
     },
     summary = [=[Clattering Soldiers are skeletons found at the Blind Marshlands in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202071,
@@ -3035,7 +2987,7 @@ NS.RegisterNamedMob(98427, {
 -- === END: 98427 ===
 
 -- === ENTRY: 108185 ===
--- generated: 3e4cb5840fa8
+-- generated: 4cf1be9011aa
 NS.RegisterNamedMob(108185, {
     name = "Coldscale Gazecrawler",
     subtitle = "Basilisk",
@@ -3049,7 +3001,6 @@ NS.RegisterNamedMob(108185, {
         { "Status", "Killable" },
     },
     summary = [=[Coldscale Gazecrawlers are basilisks located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196591,
@@ -3067,7 +3018,7 @@ NS.RegisterNamedMob(108185, {
 -- === END: 108185 ===
 
 -- === ENTRY: 108052 ===
--- generated: 0f7ea9a35858
+-- generated: 2b5da054aa56
 NS.RegisterNamedMob(108052, {
     name = "Coven Hag",
     subtitle = "Harpy · Coven",
@@ -3082,7 +3033,6 @@ NS.RegisterNamedMob(108052, {
         { "Status", "Killable" },
     },
     summary = [=[Coven Hags are harpies that attack Thunder Totem in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Foul Blast",
@@ -3121,7 +3071,7 @@ NS.RegisterNamedMob(111716, {
 -- === END: 111716 ===
 
 -- === ENTRY: 96298 ===
--- generated: 7be5d8600ed6
+-- generated: f0c3ac698b91
 NS.RegisterNamedMob(96298, {
     name = "Conjured Defender",
     subtitle = "Constellar",
@@ -3135,7 +3085,6 @@ NS.RegisterNamedMob(96298, {
         { "Status", "Killable" },
     },
     summary = [=[Conjured Defenders are constellar located in Neltharion's Vault in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196663,
@@ -3217,7 +3166,7 @@ NS.RegisterNamedMob(95435, {
 -- === END: 95435 ===
 
 -- === ENTRY: 97345 ===
--- generated: ced715b7f996
+-- generated: 96ef13d02948
 NS.RegisterNamedMob(97345, {
     name = "Crawshuk the Hungry",
     subtitle = "Roc · Crawliac",
@@ -3232,7 +3181,6 @@ NS.RegisterNamedMob(97345, {
         { "Status", "Killable" },
     },
     summary = [=[Crawshuk the Hungry is a roc vignette found in Darkfeather Valley in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -3400,7 +3348,7 @@ NS.RegisterNamedMob(101982, {
 -- === END: 101982 ===
 
 -- === ENTRY: 104302 ===
--- generated: 400f2b73d717
+-- generated: e7ae9ac53700
 NS.RegisterNamedMob(104302, {
     name = "Crawliac Bloodscreamer",
     subtitle = "Crawliac",
@@ -3413,7 +3361,6 @@ NS.RegisterNamedMob(104302, {
         { "Status", "Killable" },
     },
     summary = [=[Crawliac Bloodscreamers are harpies found at Windripper Peak in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194684,
@@ -3436,7 +3383,7 @@ NS.RegisterNamedMob(104302, {
 -- === END: 104302 ===
 
 -- === ENTRY: 95174 ===
--- generated: d4f32bf6614d
+-- generated: 42a042f3955a
 NS.RegisterNamedMob(95174, {
     name = "Crawliac Cinderwitch",
     subtitle = "Crawliac",
@@ -3449,7 +3396,6 @@ NS.RegisterNamedMob(95174, {
         { "Status", "Killable" },
     },
     summary = [=[Crawliac Cinderwitches are harpies found attacking Skyhorn in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189227,
@@ -3481,7 +3427,7 @@ NS.RegisterNamedMob(95174, {
 -- === END: 95174 ===
 
 -- === ENTRY: 95265 ===
--- generated: 70b6479aba76
+-- generated: 21b5a336130c
 NS.RegisterNamedMob(95265, {
     name = "Crawliac Deathscreamer",
     subtitle = "Crawliac",
@@ -3495,7 +3441,6 @@ NS.RegisterNamedMob(95265, {
         { "Status", "Killable" },
     },
     summary = [=[Crawliac Deathscreamers are harpies found at the Haglands in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194684,
@@ -3530,7 +3475,7 @@ NS.RegisterNamedMob(95265, {
 -- === END: 95265 ===
 
 -- === ENTRY: 94984 ===
--- generated: 302f90111d5e
+-- generated: 234be8468e84
 NS.RegisterNamedMob(94984, {
     name = "Crawliac Doomwailer",
     subtitle = "Crawliac",
@@ -3543,7 +3488,6 @@ NS.RegisterNamedMob(94984, {
         { "Status", "Killable" },
     },
     summary = [=[Crawliac Doomwailers are harpies found at the Darkfeather Valley in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194616,
@@ -3583,7 +3527,7 @@ NS.RegisterNamedMob(94984, {
 -- === END: 94984 ===
 
 -- === ENTRY: 95266 ===
--- generated: 6f59a06c7a93
+-- generated: d8d9a035eba1
 NS.RegisterNamedMob(95266, {
     name = "Crawliac Hagfeather",
     subtitle = "Crawliac",
@@ -3597,7 +3541,6 @@ NS.RegisterNamedMob(95266, {
         { "Status", "Killable" },
     },
     summary = [=[Crawliac Hagfeathers are harpies found at the Haglands in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194356,
@@ -3631,7 +3574,7 @@ NS.RegisterNamedMob(95266, {
 -- === END: 95266 ===
 
 -- === ENTRY: 94983 ===
--- generated: 8a6f5a9fafd5
+-- generated: f3502bdac9d7
 NS.RegisterNamedMob(94983, {
     name = "Crawliac Skywitch",
     subtitle = "Crawliac",
@@ -3644,7 +3587,6 @@ NS.RegisterNamedMob(94983, {
         { "Status", "Killable" },
     },
     summary = [=[Crawliac Skywitches are harpies found at the Darkfeather Valley in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194242,
@@ -3722,7 +3664,7 @@ NS.RegisterNamedMob(104580, {
 -- === END: 104580 ===
 
 -- === ENTRY: 104513 ===
--- generated: a5abb07938f7
+-- generated: d99e7353243a
 NS.RegisterNamedMob(104513, {
     name = "Defilia",
     subtitle = "Harpy",
@@ -3736,7 +3678,6 @@ NS.RegisterNamedMob(104513, {
         { "Status", "Killable" },
     },
     summary = [=[Defilia is a harpy located at Skyhorn in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207729,
@@ -3806,7 +3747,7 @@ NS.RegisterNamedMob(104872, {
 -- === END: 104872 ===
 
 -- === ENTRY: 97999 ===
--- generated: 38d02c2d99ea
+-- generated: d6b177ff6ab6
 NS.RegisterNamedMob(97999, {
     name = "Deeprock Wormtamer",
     subtitle = "Drogbar · Deeprock",
@@ -3821,7 +3762,6 @@ NS.RegisterNamedMob(97999, {
         { "Status", "Killable" },
     },
     summary = [=[Deeprock Wormtamers are drogbar located in Rockcrawler Chasm in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196501,
@@ -3897,7 +3837,7 @@ NS.RegisterNamedMob("dargrul", {
 -- === END: dargrul ===
 
 -- === ENTRY: 109501 ===
--- generated: c0d0fa3b258d
+-- generated: ac3a223cdb39
 NS.RegisterNamedMob(109501, {
     name = "Darkful",
     subtitle = "Night elf",
@@ -3913,7 +3853,6 @@ NS.RegisterNamedMob(109501, {
     summary = [=[
         Darkful is a night elf mage and one of the five Unethical Adventurers that appear in a cave on the Snowblind Mesa in Highmountain after a player attempts to loot the Seemingly Unguarded Treasure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224297,
@@ -4005,7 +3944,7 @@ NS.RegisterNamedMob(119435, {
 -- === END: 119435 ===
 
 -- === ENTRY: 100477 ===
--- generated: b28200fb3234
+-- generated: fbb6d6e34bcc
 NS.RegisterNamedMob(100477, {
     name = "Deeprock Pitfighter",
     subtitle = "Drogbar · Deeprock",
@@ -4020,7 +3959,6 @@ NS.RegisterNamedMob(100477, {
         { "Status", "Killable" },
     },
     summary = [=[Deeprock Pitfighters are drogbar located in the Rockcrawler Chasm in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194019,
@@ -4039,7 +3977,7 @@ NS.RegisterNamedMob(100477, {
 -- === END: 100477 ===
 
 -- === ENTRY: 100445 ===
--- generated: 0ea4498d0355
+-- generated: cdade55cb7f8
 NS.RegisterNamedMob(100445, {
     name = "Darkshard Crystal",
     subtitle = "Earth elemental",
@@ -4054,7 +3992,6 @@ NS.RegisterNamedMob(100445, {
         { "Status", "Killable" },
     },
     summary = [=[The Darkshard Crystal is an earth elemental located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220139,
@@ -4076,7 +4013,7 @@ NS.RegisterNamedMob(100445, {
 -- === END: 100445 ===
 
 -- === ENTRY: 95195 ===
--- generated: 7adf21f0e54f
+-- generated: 84007a9a7fb3
 NS.RegisterNamedMob(95195, {
     name = "Agara Deathsong",
     subtitle = "Harpy · Crawliac",
@@ -4093,7 +4030,6 @@ NS.RegisterNamedMob(95195, {
     summary = [=[
         Agara Deathsong is a Crawliac harpy and one of High Crawliac's three lieutenants, found in the Haglands in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194228,
@@ -4111,7 +4047,7 @@ NS.RegisterNamedMob(95195, {
 -- === END: 95195 ===
 
 -- === ENTRY: 94386 ===
--- generated: c42145fe18d6
+-- generated: 2a78e8a26e68
 NS.RegisterNamedMob(94386, {
     name = "Cursed Elderhorn",
     subtitle = "Moose",
@@ -4125,7 +4061,6 @@ NS.RegisterNamedMob(94386, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Elderhorn are moose located in Screeching Crag in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207601,
@@ -4151,7 +4086,7 @@ NS.RegisterNamedMob(94386, {
 -- === END: 94386 ===
 
 -- === ENTRY: 94196 ===
--- generated: 0d44e59e1168
+-- generated: 2e200c83d173
 NS.RegisterNamedMob(94196, {
     name = "Cursed Prowler",
     subtitle = "Nightsaber",
@@ -4165,7 +4100,6 @@ NS.RegisterNamedMob(94196, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Prowlers are nightsabers located in the Screeching Crag in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195520,
@@ -4193,7 +4127,7 @@ NS.RegisterNamedMob(94196, {
 -- === END: 94196 ===
 
 -- === ENTRY: 95753 ===
--- generated: 21a806b674ec
+-- generated: 7bec8b17a851
 NS.RegisterNamedMob(95753, {
     name = "Deepcavern Murloc",
     subtitle = "Deep sea murloc",
@@ -4209,7 +4143,6 @@ NS.RegisterNamedMob(95753, {
     summary = [=[
         Deepcavern Murlocs are deep sea murlocs wandering around the easternmost lower level of the Stonedark Grotto in Highmountain. They are led by a large murloc named Guhruhlruhlruh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215810,
@@ -4229,7 +4162,7 @@ NS.RegisterNamedMob(95753, {
 -- === END: 95753 ===
 
 -- === ENTRY: 98743 ===
--- generated: c3398b433570
+-- generated: 995f0be016cf
 NS.RegisterNamedMob(98743, {
     name = "Cursedwing Guardian",
     subtitle = "Roc",
@@ -4243,7 +4176,6 @@ NS.RegisterNamedMob(98743, {
         { "Status", "Killable" },
     },
     summary = [=[Cursedwing Guardians are rocs summoned by High Crawliac in the Haglands in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194317,
@@ -4257,7 +4189,7 @@ NS.RegisterNamedMob(98743, {
 -- === END: 98743 ===
 
 -- === ENTRY: 98003 ===
--- generated: f2aa82beec7b
+-- generated: 6a1ee8e78e52
 NS.RegisterNamedMob(98003, {
     name = "Deeprock Scrapper",
     subtitle = "Drogbar · Deeprock",
@@ -4272,7 +4204,6 @@ NS.RegisterNamedMob(98003, {
         { "Status", "Killable" },
     },
     summary = [=[Deeprock Scrappers are drogbar located in Rockcrawler Chasm in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194019,
@@ -4342,7 +4273,7 @@ NS.RegisterNamedMob(109129, {
 -- === END: 109129 ===
 
 -- === ENTRY: 102524 ===
--- generated: 0c92e377c603
+-- generated: 8ce6c12fe2af
 NS.RegisterNamedMob(102524, {
     name = "Darkshard Crawler",
     subtitle = "Shale spider",
@@ -4358,7 +4289,6 @@ NS.RegisterNamedMob(102524, {
     summary = [=[
         Darkshard Crawlers are shale spiders found at the Crystal Fissure in Highmountain while a player rides Rageshard during Fury Road.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202447,
@@ -4409,7 +4339,7 @@ NS.RegisterNamedMob(94688, {
 -- === END: 94688 ===
 
 -- === ENTRY: 117212 ===
--- generated: 7fc7172c0ade
+-- generated: 3b7bb3717ce9
 NS.RegisterNamedMob(117212, {
     name = "Dread Warbringer (Highmountain)",
     subtitle = "Wrathguard · Burning Legion",
@@ -4426,7 +4356,6 @@ NS.RegisterNamedMob(117212, {
     summary = [=[
         Dread Warbringers are wrathguard found at the Howling Hills in Highmountain during Legion Assaults when Wolves of the Legion is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204087,
@@ -4445,7 +4374,7 @@ NS.RegisterNamedMob(117212, {
 -- === END: 117212 ===
 
 -- === ENTRY: 100495 ===
--- generated: ae8f17551217
+-- generated: bcbdba011dca
 NS.RegisterNamedMob(100495, {
     name = "Devouring Darkness",
     subtitle = "Voidwraith",
@@ -4461,7 +4390,6 @@ NS.RegisterNamedMob(100495, {
     summary = [=[
         Devouring Darkness is a voidwraith vignette that spawns in Candle Rock in Highmountain after interacting with the circle of Kobold Candles. Per Deal With It Personally, it used to be held captive by Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -4559,7 +4487,7 @@ NS.RegisterNamedMob(88281, {
 -- === END: 88281 ===
 
 -- === ENTRY: 95866 ===
--- generated: 5fe1894466c1
+-- generated: 9a8ebdcfddd4
 NS.RegisterNamedMob(95866, {
     name = "Drogbar Manathirster",
     subtitle = "Drogbar",
@@ -4575,7 +4503,6 @@ NS.RegisterNamedMob(95866, {
     summary = [=[
         Drogbar Manathirsters are drogbar located in Lifespring Cavern in Highmountain. They summon Blistering Geodes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195344,
@@ -4616,7 +4543,7 @@ NS.RegisterNamedMob(95866, {
 -- === END: 95866 ===
 
 -- === ENTRY: 106752 ===
--- generated: f3992a55c7b4
+-- generated: 04f9ca2acc13
 NS.RegisterNamedMob(106752, {
     name = "Dorgrub the Cruel",
     subtitle = "Drogbar · Frostcrag tribe",
@@ -4633,7 +4560,6 @@ NS.RegisterNamedMob(106752, {
     summary = [=[
         Dorgrub the Cruel is a Frostcrag drogbar found inside a cave at the Highmountain Summit in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195344,
@@ -4656,7 +4582,7 @@ NS.RegisterNamedMob(106752, {
 -- === END: 106752 ===
 
 -- === ENTRY: 95013 ===
--- generated: 87130e03446b
+-- generated: cbfd6f67dffc
 NS.RegisterNamedMob(95013, {
     name = "Drogbar Wormhook",
     subtitle = "Drogbar",
@@ -4670,7 +4596,6 @@ NS.RegisterNamedMob(95013, {
         { "Status", "Killable" },
     },
     summary = [=[Drogbar Wormhooks are drogbar located in Whitewater Wash in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194019,
@@ -4737,7 +4662,7 @@ NS.RegisterNamedMob(119509, {
 -- === END: 119509 ===
 
 -- === ENTRY: 110378 ===
--- generated: 8adf67c41f24
+-- generated: 42d8bc98b97e
 NS.RegisterNamedMob(110378, {
     name = "Drugon the Frostblood",
     subtitle = "Ettin",
@@ -4750,7 +4675,6 @@ NS.RegisterNamedMob(110378, {
         { "Location", "Highmountain" },
     },
     summary = [=[Drugon the Frostblood is an ettin who can be found in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ice Hurl",
@@ -4823,7 +4747,7 @@ NS.RegisterNamedMob(110378, {
 -- === END: 110378 ===
 
 -- === ENTRY: 119881 ===
--- generated: 807964793afe
+-- generated: b23044c8d6da
 NS.RegisterNamedMob(119881, {
     name = "Digsite Devourer",
     subtitle = "Worm",
@@ -4839,7 +4763,6 @@ NS.RegisterNamedMob(119881, {
     summary = [=[
         Digsite Devourers are elite worm mobs that can sometimes appear upon discovery of a Highmountain Tauren Archaeology Find in Highmountain. Unlike Angry Tauren Spirits, they do not appear immediately. Instead, they are summoned by the player upon inspecting the Gnawed Tauren Horn left on the ground after a dig is collected.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197232,
@@ -4874,7 +4797,7 @@ NS.RegisterNamedMob(119881, {
 -- === END: 119881 ===
 
 -- === ENTRY: 119654 ===
--- generated: 026e2581b77c
+-- generated: f6606d7d63a5
 NS.RegisterNamedMob(119654, {
     name = "Emberscale Jailer",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -4889,7 +4812,6 @@ NS.RegisterNamedMob(119654, {
         { "Status", "Killable" },
     },
     summary = [=[Emberscale Jailers are jailers located in Highmountain during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drain Life",
@@ -4919,7 +4841,7 @@ NS.RegisterNamedMob(119654, {
 -- === END: 119654 ===
 
 -- === ENTRY: 96072 ===
--- generated: 93ff9d06e6b4
+-- generated: 1c3ebb28db82
 NS.RegisterNamedMob(96072, {
     name = "Durguth",
     subtitle = "Ettin",
@@ -4933,7 +4855,6 @@ NS.RegisterNamedMob(96072, {
         { "Status", "Killable" },
     },
     summary = [=[Durguth is a rare elite ettin located at the Path of Huln in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203671,
@@ -4967,7 +4888,7 @@ NS.RegisterNamedMob(96072, {
 -- === END: 96072 ===
 
 -- === ENTRY: 96124 ===
--- generated: 30a6f67cb4fe
+-- generated: 2f0e4f532608
 NS.RegisterNamedMob(96124, {
     name = "Drogbar Rivertroller",
     subtitle = "Drogbar",
@@ -4981,7 +4902,6 @@ NS.RegisterNamedMob(96124, {
         { "Status", "Killable" },
     },
     summary = [=[Drogbar Rivertrollers are drogbar located in Whitewater Wash in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194019,
@@ -5021,7 +4941,7 @@ NS.RegisterNamedMob(96124, {
 -- === END: 96124 ===
 
 -- === ENTRY: 97895 ===
--- generated: cb98071c1c88
+-- generated: 729b964d2d27
 NS.RegisterNamedMob(97895, {
     name = "Duskwing Shrieker",
     subtitle = "Named Creature",
@@ -5033,7 +4953,6 @@ NS.RegisterNamedMob(97895, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwing Shriekers are bats found flying inside the Mucksnout Den in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197013,
@@ -5054,7 +4973,7 @@ NS.RegisterNamedMob(97895, {
 -- === END: 97895 ===
 
 -- === ENTRY: 110830 ===
--- generated: 5fc4e5441dc7
+-- generated: 30f4105da3f7
 NS.RegisterNamedMob(110830, {
     name = "Disturbed Frost Elemental",
     subtitle = "Ice elemental",
@@ -5070,7 +4989,6 @@ NS.RegisterNamedMob(110830, {
     summary = [=[
         Disturbed Frost Elementals are ice elementals found at the Snowblind Cliffs in Highmountain during The Eagle Spirit's Blessing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165416,
@@ -5086,7 +5004,7 @@ NS.RegisterNamedMob(110830, {
 -- === END: 110830 ===
 
 -- === ENTRY: 119148 ===
--- generated: 5c7666466c03
+-- generated: b77482512040
 NS.RegisterNamedMob(119148, {
     name = "Felbound Deathguard",
     subtitle = "Fel lord · Burning Legion",
@@ -5101,7 +5019,6 @@ NS.RegisterNamedMob(119148, {
         { "Status", "Killable" },
     },
     summary = [=[Felbound Deathguards are fel lords located in Highmountain during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcing Smash",
@@ -5114,7 +5031,7 @@ NS.RegisterNamedMob(119148, {
 -- === END: 119148 ===
 
 -- === ENTRY: 94507 ===
--- generated: ec49f6f8d248
+-- generated: 779d048d7ebc
 NS.RegisterNamedMob(94507, {
     name = "Enraged Ambershard",
     subtitle = "Earth fury",
@@ -5128,7 +5045,6 @@ NS.RegisterNamedMob(94507, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Ambershards are crystal furies located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crystal Shards",
@@ -5153,7 +5069,7 @@ NS.RegisterNamedMob(94507, {
 -- === END: 94507 ===
 
 -- === ENTRY: 119701 ===
--- generated: 0bb96b4550b7
+-- generated: 8bd81cb4cd6b
 NS.RegisterNamedMob(119701, {
     name = "Emberscale Sentry",
     subtitle = "Felguard · Burning Legion",
@@ -5168,7 +5084,6 @@ NS.RegisterNamedMob(119701, {
         { "Status", "Killable" },
     },
     summary = [=[Emberscale Sentries are felguard located in Highmountain during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Strike",
@@ -5213,7 +5128,7 @@ NS.RegisterNamedMob(101808, {
 -- === END: 101808 ===
 
 -- === ENTRY: 97181 ===
--- generated: fb07337e22fb
+-- generated: 1df558537b76
 NS.RegisterNamedMob(97181, {
     name = "Ezerak",
     subtitle = "Wrathguard",
@@ -5229,7 +5144,6 @@ NS.RegisterNamedMob(97181, {
     summary = [=[
         Ezerak is a wrathguard who escaped from imprisonment in a Soul Chamber and can now be found standing in front of several fel rock formations in the northernmost part of the Mucksnout Den in Highmountain. He is one of several demons which Apprentice Rosalyn asks adventurers to help her contain once again.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171236,
@@ -5260,7 +5174,7 @@ NS.RegisterNamedMob(97181, {
 -- === END: 97181 ===
 
 -- === ENTRY: 92943 ===
--- generated: 732bb68af2c6
+-- generated: beedc8116629
 NS.RegisterNamedMob(92943, {
     name = "Eredar Tormentor",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -5278,7 +5192,6 @@ NS.RegisterNamedMob(92943, {
     summary = [=[
         Eredar Tormentors are eredar that appeared at the Legion Invasion locations. They also appear in the Highmountain Burial Ground in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180395,
@@ -5335,7 +5248,7 @@ NS.RegisterNamedMob(101807, {
 -- === END: 101807 ===
 
 -- === ENTRY: 120099 ===
--- generated: 7752852dc03d
+-- generated: 4c99c3d645fd
 NS.RegisterNamedMob(120099, {
     name = "Fel-crazed Magus",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -5350,7 +5263,6 @@ NS.RegisterNamedMob(120099, {
         { "Status", "Killable" },
     },
     summary = [=[Fel-crazed Magi are man'ari eredar located in Highmountain during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -5371,7 +5283,7 @@ NS.RegisterNamedMob(120099, {
 -- === END: 120099 ===
 
 -- === ENTRY: 102468 ===
--- generated: ab154b92295d
+-- generated: ed7d10e29054
 NS.RegisterNamedMob(102468, {
     name = "Enraged Umbralshard",
     subtitle = "Earth fury",
@@ -5385,7 +5297,6 @@ NS.RegisterNamedMob(102468, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Umbralshards are earth elemental crystal furies located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Violent Slam",
@@ -5407,7 +5318,7 @@ NS.RegisterNamedMob(102468, {
 -- === END: 102468 ===
 
 -- === ENTRY: 117338 ===
--- generated: b632d42817c3
+-- generated: 70b1f605b0c7
 NS.RegisterNamedMob(117338, {
     name = "Felbound Chaos Mage",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -5424,7 +5335,6 @@ NS.RegisterNamedMob(117338, {
     summary = [=[
         Felbound Chaos Magi are man'ari eredar located in Highmountain attacking Thunder Totem during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -5493,7 +5403,7 @@ NS.RegisterNamedMob(119579, {
 -- === END: 119579 ===
 
 -- === ENTRY: 102728 ===
--- generated: c5e7879530cf
+-- generated: 1ff044dc6027
 NS.RegisterNamedMob(102728, {
     name = "Eredar Shadowguard",
     subtitle = "Man'ari eredar",
@@ -5507,7 +5417,6 @@ NS.RegisterNamedMob(102728, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Shadowguards are man'ari eredar located in Highmountain Burial Ground in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Bonding",
@@ -5529,7 +5438,7 @@ NS.RegisterNamedMob(102728, {
 -- === END: 102728 ===
 
 -- === ENTRY: 119860 ===
--- generated: 1094ac23d9f8
+-- generated: e587ea906bdb
 NS.RegisterNamedMob(119860, {
     name = "Fel-touched Pyromage",
     subtitle = "Burning Legion",
@@ -5544,7 +5453,6 @@ NS.RegisterNamedMob(119860, {
     summary = [=[
         Fel-touched Pyromage are man'ari eredar that spawn on the bottom floor of Thunder Totem and are found on Fel Commander Erixtol's Legion ship in Highmountain during Battle for Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -5569,7 +5477,7 @@ NS.RegisterNamedMob(119860, {
 -- === END: 119860 ===
 
 -- === ENTRY: 117344 ===
--- generated: 407c892d0232
+-- generated: 5fa59c405ec5
 NS.RegisterNamedMob(117344, {
     name = "Fel Infused Wormling",
     subtitle = "Named Creature",
@@ -5581,7 +5489,6 @@ NS.RegisterNamedMob(117344, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Infused Wormlings are small jormungar found inside the Feltotem Caverns in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50293,
@@ -5600,7 +5507,7 @@ NS.RegisterNamedMob(117344, {
 -- === END: 117344 ===
 
 -- === ENTRY: 104587 ===
--- generated: f350d3b63cf2
+-- generated: 19bb4cf22187
 NS.RegisterNamedMob(104587, {
     name = "Ensouled Frost",
     subtitle = "Named Creature",
@@ -5614,7 +5521,6 @@ NS.RegisterNamedMob(104587, {
     summary = [=[
         Ensouled Frosts are ice elementals found at the Snowblind Cliffs in Highmountain when DANGER: Mawat'aki is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204735,
@@ -5628,7 +5534,7 @@ NS.RegisterNamedMob(104587, {
 -- === END: 104587 ===
 
 -- === ENTRY: 102743 ===
--- generated: e1f8d0b4f53f
+-- generated: fd4bf4ca83a2
 NS.RegisterNamedMob(102743, {
     name = "Engourged Ambershard",
     subtitle = "Earth fury",
@@ -5644,7 +5550,6 @@ NS.RegisterNamedMob(102743, {
     summary = [=[
         Engourged Ambershards are earth furies found at the Crystal Fissure in Highmountain while a player rides Rageshard during Fury Road.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215699,
@@ -5663,7 +5568,7 @@ NS.RegisterNamedMob(102743, {
 -- === END: 102743 ===
 
 -- === ENTRY: 97093 ===
--- generated: eee42428610b
+-- generated: 2c1712265029
 NS.RegisterNamedMob(97093, {
     name = "Shara Felbreath",
     subtitle = "Highmountain tauren · Feltotem tribe, Burning Legion",
@@ -5680,7 +5585,6 @@ NS.RegisterNamedMob(97093, {
     summary = [=[
         Shara Felbreath is a Highmountain tauren vignette and a warlock of the Feltotem tribe found at an isolated hut east of Torok's Bluff in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215762,
@@ -5786,7 +5690,7 @@ NS.RegisterNamedMob(104323, {
 -- === END: 104323 ===
 
 -- === ENTRY: 119185 ===
--- generated: 7325defcdde1
+-- generated: 2a9784144514
 NS.RegisterNamedMob(119185, {
     name = "Felbound Desecrator",
     subtitle = "Man'ari eredar",
@@ -5802,7 +5706,6 @@ NS.RegisterNamedMob(119185, {
     summary = [=[
         Felbound Desecrators are man'ari eredar found at the Howling Hills in Highmountain during the Legion Assaults when Wolves of the Legion is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -5888,7 +5791,7 @@ NS.RegisterNamedMob(104328, {
 -- === END: 104328 ===
 
 -- === ENTRY: 117353 ===
--- generated: 661da99feb8c
+-- generated: e50a4ef3283a
 NS.RegisterNamedMob(117353, {
     name = "Feltotem Infuser",
     subtitle = "Highmountain tauren · Feltotem tribe",
@@ -5905,7 +5808,6 @@ NS.RegisterNamedMob(117353, {
     summary = [=[
         Feltotem Infusers are Highmountain tauren located in the Feltotem village in Highmountain. They also appear during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195813,
@@ -6044,7 +5946,7 @@ NS.RegisterNamedMob("feltotem_initiate", {
 -- === END: feltotem_initiate ===
 
 -- === ENTRY: 117335 ===
--- generated: 3e3d54c54f28
+-- generated: ad0e57605821
 NS.RegisterNamedMob(117335, {
     name = "Felbound Magus",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -6060,7 +5962,6 @@ NS.RegisterNamedMob(117335, {
         { "Status", "Killable" },
     },
     summary = [=[Felbound Magi are man'ari eredar located in Highmountain during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -6077,7 +5978,7 @@ NS.RegisterNamedMob(117335, {
 -- === END: 117335 ===
 
 -- === ENTRY: feltotem_bloodsinger ===
--- generated: 0073c5144857
+-- generated: 12977b120d05
 NS.RegisterNamedMob("feltotem_bloodsinger", {
     name = "Feltotem Bloodsinger",
     subtitle = "Highmountain tauren · Feltotem tribe",
@@ -6094,7 +5995,6 @@ NS.RegisterNamedMob("feltotem_bloodsinger", {
     summary = [=[
         Feltotem Bloodsingers are Highmountain tauren located in the Feltotem village, Highmountain Burial Ground, and Bloodhunt Highland in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238988,
@@ -6175,7 +6075,7 @@ NS.RegisterNamedMob("feltotem_bloodsinger", {
 -- === END: feltotem_bloodsinger ===
 
 -- === ENTRY: 119716 ===
--- generated: d0ecb5b096e1
+-- generated: ec97a00f1947
 NS.RegisterNamedMob(119716, {
     name = "Felbound Ritualist",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -6190,7 +6090,6 @@ NS.RegisterNamedMob(119716, {
         { "Status", "Killable" },
     },
     summary = [=[Felbound Ritualists are man'ari eredar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Bargain",
@@ -6207,7 +6106,7 @@ NS.RegisterNamedMob(119716, {
 -- === END: 119716 ===
 
 -- === ENTRY: 120060 ===
--- generated: 01ed90394e5b
+-- generated: 49d0f296f78a
 NS.RegisterNamedMob(120060, {
     name = "Felstone Wrathguard",
     subtitle = "Burning Legion",
@@ -6222,7 +6121,6 @@ NS.RegisterNamedMob(120060, {
     summary = [=[
         Felstone Wrathguard are wrathguard that spawn on the bottom floor of Thunder Totem and are found on Fel Commander Erixtol's Legion ship in Highmountain during Battle for Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222906,
@@ -6247,7 +6145,7 @@ NS.RegisterNamedMob(120060, {
 -- === END: 120060 ===
 
 -- === ENTRY: feltotem_warmonger ===
--- generated: c63c20c0c5fc
+-- generated: 5d7d231f23d9
 NS.RegisterNamedMob("feltotem_warmonger", {
     name = "Feltotem Warmonger",
     subtitle = "Highmountain tauren · Feltotem tribe",
@@ -6264,7 +6162,6 @@ NS.RegisterNamedMob("feltotem_warmonger", {
     summary = [=[
         Feltotem Warmongers are Highmountain tauren located in various areas of Highmountain such as Bloodhunt Highland, Misty Coast, Cave of the Blood Trial, Highmountain Burial Ground and Feltotem.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195813,
@@ -6344,7 +6241,7 @@ NS.RegisterNamedMob(104827, {
 -- === END: 104827 ===
 
 -- === ENTRY: 103235 ===
--- generated: 119222b4e5ac
+-- generated: 7f558011d239
 NS.RegisterNamedMob(103235, {
     name = "Taskmaster Filthwhisker",
     subtitle = "Kobold · Gunksnout",
@@ -6359,7 +6256,6 @@ NS.RegisterNamedMob(103235, {
         { "Status", "Killable" },
     },
     summary = [=[Taskmaster Filthwhisker is a kobold located in Echoing Halls in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196788,
@@ -6377,7 +6273,7 @@ NS.RegisterNamedMob(103235, {
 -- === END: 103235 ===
 
 -- === ENTRY: 119677 ===
--- generated: 733aac48f005
+-- generated: ff7cfd0c7bcf
 NS.RegisterNamedMob(119677, {
     name = "Felwing Horror",
     subtitle = "Felbat · Burning Legion",
@@ -6392,7 +6288,6 @@ NS.RegisterNamedMob(119677, {
         { "Status", "Killable" },
     },
     summary = [=[Felwing Horrors are felbats located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -6409,7 +6304,7 @@ NS.RegisterNamedMob(119677, {
 -- === END: 119677 ===
 
 -- === ENTRY: 99929 ===
--- generated: 09a2a47a0ad1
+-- generated: 7063bf7f7a46
 NS.RegisterNamedMob(99929, {
     name = "Flotsam",
     subtitle = "Sea giant",
@@ -6422,7 +6317,6 @@ NS.RegisterNamedMob(99929, {
         { "Location", "Highmountain" },
     },
     summary = [=[Flotsam can be found in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Jetsam",
@@ -6524,7 +6418,7 @@ NS.RegisterNamedMob(132099, {
 -- === END: 132099 ===
 
 -- === ENTRY: 106111 ===
--- generated: e2d75373b2de
+-- generated: 53b6fcfa5178
 NS.RegisterNamedMob(106111, {
     name = "Frostcrag Stonecaller",
     subtitle = "Drogbar · Frostcrag tribe",
@@ -6539,7 +6433,6 @@ NS.RegisterNamedMob(106111, {
         { "Status", "Killable" },
     },
     summary = [=[Frostcrag Stonecallers are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crystal Spike",
@@ -6592,7 +6485,7 @@ NS.RegisterNamedMob(98038, {
 -- === END: 98038 ===
 
 -- === ENTRY: 97203 ===
--- generated: 17f179a7580a
+-- generated: 4412268a0063
 NS.RegisterNamedMob(97203, {
     name = "Tenpak Flametotem",
     subtitle = "Highmountain tauren",
@@ -6608,7 +6501,6 @@ NS.RegisterNamedMob(97203, {
     summary = [=[
         Tenpak Flametotem is a Highmountain tauren vignette found at the western edge of the Haglands in Highmountain. He is standing amidst several charred animal corpses next to a burning building.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215808,
@@ -6650,7 +6542,7 @@ NS.RegisterNamedMob(97203, {
 -- === END: 97203 ===
 
 -- === ENTRY: 94986 ===
--- generated: 806b55f24b75
+-- generated: 283569dbbc3b
 NS.RegisterNamedMob(94986, {
     name = "Fleshrender Roc",
     subtitle = "Roc · Crawliac",
@@ -6665,7 +6557,6 @@ NS.RegisterNamedMob(94986, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshrender Rocs are rocs found in Darkfeather Valley and in the Haglands in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207581,
@@ -6689,7 +6580,7 @@ NS.RegisterNamedMob(94986, {
 -- === END: 94986 ===
 
 -- === ENTRY: 106109 ===
--- generated: 3c7d8a981e17
+-- generated: 0c4b81a672a6
 NS.RegisterNamedMob(106109, {
     name = "Frostcrag Crusher",
     subtitle = "Drogbar · Frostcrag tribe",
@@ -6704,7 +6595,6 @@ NS.RegisterNamedMob(106109, {
         { "Status", "Killable" },
     },
     summary = [=[Frostcrag Crushers are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194019,
@@ -6779,7 +6669,7 @@ NS.RegisterNamedMob(119495, {
 -- === END: 119495 ===
 
 -- === ENTRY: 97793 ===
--- generated: 1c3ba0d40476
+-- generated: 1f369661421f
 NS.RegisterNamedMob(97793, {
     name = "Flamescale",
     subtitle = "Grouper",
@@ -6793,7 +6683,6 @@ NS.RegisterNamedMob(97793, {
         { "Status", "Killable" },
     },
     summary = [=[Flamescale is a grouper located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216152,
@@ -6851,7 +6740,7 @@ NS.RegisterNamedMob(110499, {
 -- === END: 110499 ===
 
 -- === ENTRY: 101649 ===
--- generated: d0fde1f3b974
+-- generated: 5a748439e998
 NS.RegisterNamedMob(101649, {
     name = "Frostshard",
     subtitle = "Earth elemental",
@@ -6867,7 +6756,6 @@ NS.RegisterNamedMob(101649, {
     summary = [=[
         Frostshard is a large earth elemental found wandering in the ravine between Frosthoof Watch and Highmountain Peak in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220197,
@@ -6883,7 +6771,7 @@ NS.RegisterNamedMob(101649, {
 -- === END: 101649 ===
 
 -- === ENTRY: 94248 ===
--- generated: cbf5bd393e82
+-- generated: 7538e1bbf408
 NS.RegisterNamedMob(94248, {
     name = "Stonebinder Gorgrogg",
     subtitle = "Drogbar · Bitestone",
@@ -6900,7 +6788,6 @@ NS.RegisterNamedMob(94248, {
     summary = [=[
         Stonebinder Gorgrogg is a drogbar located in Bitestone Enclave in Highmountain. He summons Plaguecloud Idols.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191795,
@@ -6918,7 +6805,7 @@ NS.RegisterNamedMob(94248, {
 -- === END: 94248 ===
 
 -- === ENTRY: 104248 ===
--- generated: 0229f0434afc
+-- generated: f46224e34b63
 NS.RegisterNamedMob(104248, {
     name = "Gazarogg the Stonespeaker",
     subtitle = "Drogbar",
@@ -6934,7 +6821,6 @@ NS.RegisterNamedMob(104248, {
     summary = [=[
         Gazarogg the Stonespeaker is a drogbar located in the Deep Roads of Highmountain. He is guarded by a Bound Elemental.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220604,
@@ -6986,7 +6872,7 @@ NS.RegisterNamedMob("gelgothar", {
 -- === END: gelgothar ===
 
 -- === ENTRY: 103656 ===
--- generated: fe52243aff5c
+-- generated: a53bcf44c949
 NS.RegisterNamedMob(103656, {
     name = "Gornoth the Lost",
     subtitle = "Ettin",
@@ -7000,7 +6886,6 @@ NS.RegisterNamedMob(103656, {
         { "Status", "Killable" },
     },
     summary = [=[Gornoth the Lost is an enormous ettin wandering around the Witchwood in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203348,
@@ -7046,7 +6931,7 @@ NS.RegisterNamedMob(120080, {
 -- === END: 120080 ===
 
 -- === ENTRY: 104979 ===
--- generated: aa7a65886a18
+-- generated: 9c4dd491dc2c
 NS.RegisterNamedMob(104979, {
     name = "Frozen Mist",
     subtitle = "Unbound air elemental · Necrodark",
@@ -7061,7 +6946,6 @@ NS.RegisterNamedMob(104979, {
         { "Status", "Killable" },
     },
     summary = [=[Frozen Mists are unbound air elementals located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chilling Darkness",
@@ -7116,7 +7000,7 @@ NS.RegisterNamedMob(119503, {
 -- === END: 119503 ===
 
 -- === ENTRY: 108490 ===
--- generated: c66d5b4b987f
+-- generated: ab9385bbc775
 NS.RegisterNamedMob(108490, {
     name = "Goldsnuffle Lookout",
     subtitle = "Kobold · Goldsnuffle",
@@ -7131,7 +7015,6 @@ NS.RegisterNamedMob(108490, {
         { "Status", "Killable" },
     },
     summary = [=[Goldsnuffle Lookouts are kobolds located in Neltharion's Vault in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196788,
@@ -7154,7 +7037,7 @@ NS.RegisterNamedMob(108490, {
 -- === END: 108490 ===
 
 -- === ENTRY: 96287 ===
--- generated: e82756d078f7
+-- generated: 9a6368834b5b
 NS.RegisterNamedMob(96287, {
     name = "Great Cavernbat",
     subtitle = "Bat",
@@ -7168,7 +7051,6 @@ NS.RegisterNamedMob(96287, {
         { "Status", "Killable" },
     },
     summary = [=[Great Cavernbats are bats located in Neltharion's Vault in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166347,
@@ -7242,7 +7124,7 @@ NS.RegisterNamedMob(100025, {
 -- === END: 100025 ===
 
 -- === ENTRY: 108489 ===
--- generated: b017cdd89c6e
+-- generated: 261a0de03f52
 NS.RegisterNamedMob(108489, {
     name = "Goldsnuffle Scavenger",
     subtitle = "Kobold · Goldsnuffle",
@@ -7257,7 +7139,6 @@ NS.RegisterNamedMob(108489, {
         { "Status", "Killable" },
     },
     summary = [=[Goldsnuffle Scavengers are kobolds located in Neltharion's Vault in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219146,
@@ -7293,7 +7174,7 @@ NS.RegisterNamedMob(101614, {
 -- === END: 101614 ===
 
 -- === ENTRY: 120941 ===
--- generated: 03cb342dd50e
+-- generated: 5379c554d88a
 NS.RegisterNamedMob(120941, {
     name = "Gaze of the Inquisition",
     subtitle = "Guardian eye · Burning Legion",
@@ -7310,7 +7191,6 @@ NS.RegisterNamedMob(120941, {
     summary = [=[
         Gazes of the Inquisition are guardian eyes located in Val'sharah and Highmountain during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239564,
@@ -7326,7 +7206,7 @@ NS.RegisterNamedMob(120941, {
 -- === END: 120941 ===
 
 -- === ENTRY: 95881 ===
--- generated: 66366c024f84
+-- generated: 5e4f3df85cda
 NS.RegisterNamedMob(95881, {
     name = "Gelmogg",
     subtitle = "Drogbar",
@@ -7343,7 +7223,6 @@ NS.RegisterNamedMob(95881, {
     summary = [=[
         Gelmogg is a drogbar stonecaster found on the upper level of Lifespring Cavern in Highmountain. He aims to draw the cavern's power into himself, forcing Jale Rivermane, an adventurer and a group of Rivermane tauren to try to destroy him before he gets too powerful. Halfway through the battle, however, Dargrul the Underking arrives and petrifies the combatants before transforming Gelmogg into a large, crystalline earth fury and then running off.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195344,
@@ -7385,7 +7264,7 @@ NS.RegisterNamedMob(95881, {
 -- === END: 95881 ===
 
 -- === ENTRY: 119959 ===
--- generated: 5e8c1eee861e
+-- generated: 8cb6447d83ef
 NS.RegisterNamedMob(119959, {
     name = "Fel Champion Gargath",
     subtitle = "Named Creature",
@@ -7399,7 +7278,6 @@ NS.RegisterNamedMob(119959, {
     summary = [=[
         Fel Champion Gargath is a wrathguard that spawns on the bottom floor of Thunder Totem in Highmountain during stage 4 of Battle for Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222906,
@@ -7462,7 +7340,7 @@ NS.RegisterNamedMob(98095, {
 -- === END: 98095 ===
 
 -- === ENTRY: 101812 ===
--- generated: 0c09332f7639
+-- generated: b37d9f07e04d
 NS.RegisterNamedMob(101812, {
     name = "Greystone Slinger",
     subtitle = "Drogbar · Greystone tribe",
@@ -7477,7 +7355,6 @@ NS.RegisterNamedMob(101812, {
         { "Status", "Killable" },
     },
     summary = [=[Greystone Slingers are drogbar located in Highmountain Peak in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bash",
@@ -7501,7 +7378,7 @@ NS.RegisterNamedMob(101812, {
 -- === END: 101812 ===
 
 -- === ENTRY: 102918 ===
--- generated: 3f48d3b2f84b
+-- generated: b9571995872c
 NS.RegisterNamedMob(102918, {
     name = "Harvest Worm",
     subtitle = "Rockworm",
@@ -7515,7 +7392,6 @@ NS.RegisterNamedMob(102918, {
         { "Status", "Killable" },
     },
     summary = [=[Harvest Worms are rockworms located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Infectious Bite",
@@ -7530,7 +7406,7 @@ NS.RegisterNamedMob(102918, {
 -- === END: 102918 ===
 
 -- === ENTRY: 110142 ===
--- generated: 182794e41d7b
+-- generated: 16d11364a9b0
 NS.RegisterNamedMob(110142, {
     name = "Greystone Shardfinder",
     subtitle = "Drogbar · Greystone tribe",
@@ -7545,7 +7421,6 @@ NS.RegisterNamedMob(110142, {
         { "Status", "Killable" },
     },
     summary = [=[Greystone Shardfinders are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Double Swing",
@@ -7558,7 +7433,7 @@ NS.RegisterNamedMob(110142, {
 -- === END: 110142 ===
 
 -- === ENTRY: 103177 ===
--- generated: 973d5e50bec7
+-- generated: 1e08ba429cb4
 NS.RegisterNamedMob(103177, {
     name = "Gunksnout Runt",
     subtitle = "Kobold · Gunksnout",
@@ -7573,7 +7448,6 @@ NS.RegisterNamedMob(103177, {
         { "Status", "Killable" },
     },
     summary = [=[Gunksnout Runts are kobolds located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196788,
@@ -7628,7 +7502,7 @@ NS.RegisterNamedMob(97933, {
 -- === END: 97933 ===
 
 -- === ENTRY: 103178 ===
--- generated: 838b0a5e67d8
+-- generated: bc00e60fccb1
 NS.RegisterNamedMob(103178, {
     name = "Gunksnout Scavenger",
     subtitle = "Kobold · Gunksnout",
@@ -7643,7 +7517,6 @@ NS.RegisterNamedMob(103178, {
         { "Status", "Killable" },
     },
     summary = [=[Gunksnout Scavengers are kobolds located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204334,
@@ -7661,7 +7534,7 @@ NS.RegisterNamedMob(103178, {
 -- === END: 103178 ===
 
 -- === ENTRY: 102218 ===
--- generated: 9ec84188d3f1
+-- generated: d1bfbb63610f
 NS.RegisterNamedMob(102218, {
     name = "Greystone Snailsman",
     subtitle = "Drogbar · Greystone tribe",
@@ -7676,7 +7549,6 @@ NS.RegisterNamedMob(102218, {
         { "Status", "Killable" },
     },
     summary = [=[Greystone Snailsmen are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flesh Eating Snails",
@@ -7693,7 +7565,7 @@ NS.RegisterNamedMob(102218, {
 -- === END: 102218 ===
 
 -- === ENTRY: 101813 ===
--- generated: 6b34553150dc
+-- generated: 385fe15fd04b
 NS.RegisterNamedMob(101813, {
     name = "Greystone Chompkeeper",
     subtitle = "Drogbar · Greystone tribe",
@@ -7708,7 +7580,6 @@ NS.RegisterNamedMob(101813, {
         { "Status", "Killable" },
     },
     summary = [=[Greystone Chompkeepers are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stone Disc",
@@ -7732,7 +7603,7 @@ NS.RegisterNamedMob(101813, {
 -- === END: 101813 ===
 
 -- === ENTRY: 101645 ===
--- generated: 656e64fb2c69
+-- generated: 30e59c783c8c
 NS.RegisterNamedMob(101645, {
     name = "Greystone Trencher",
     subtitle = "Drogbar · Greystone tribe",
@@ -7747,7 +7618,6 @@ NS.RegisterNamedMob(101645, {
         { "Status", "Killable" },
     },
     summary = [=[Greystone Trenchers are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Double Swing",
@@ -7773,7 +7643,7 @@ NS.RegisterNamedMob(101645, {
 -- === END: 101645 ===
 
 -- === ENTRY: 97326 ===
--- generated: f814942a1906
+-- generated: 71d9171df258
 NS.RegisterNamedMob(97326, {
     name = "Hartli the Snatcher",
     subtitle = "Harpy",
@@ -7789,7 +7659,6 @@ NS.RegisterNamedMob(97326, {
     summary = [=[
         Hartli the Snatcher is a harpy vignette found atop Windripper Peak in Highmountain corrupting a Captured Eagle. Upon killing her, the eagle is freed and flies away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215286,
@@ -7846,7 +7715,7 @@ NS.RegisterNamedMob(97326, {
 -- === END: 97326 ===
 
 -- === ENTRY: 103179 ===
--- generated: c84cab76ef65
+-- generated: 99ea6b938e6f
 NS.RegisterNamedMob(103179, {
     name = "Gunksnout Geomancer",
     subtitle = "Kobold · Gunksnout",
@@ -7861,7 +7730,6 @@ NS.RegisterNamedMob(103179, {
         { "Status", "Killable" },
     },
     summary = [=[Gunksnout Geomancers are kobolds located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219091,
@@ -7879,7 +7747,7 @@ NS.RegisterNamedMob(103179, {
 -- === END: 103179 ===
 
 -- === ENTRY: 101644 ===
--- generated: cf6b23abab5d
+-- generated: 9904caaf6c49
 NS.RegisterNamedMob(101644, {
     name = "Greystone Shardmaster",
     subtitle = "Drogbar · Greystone tribe",
@@ -7894,7 +7762,6 @@ NS.RegisterNamedMob(101644, {
         { "Status", "Killable" },
     },
     summary = [=[Greystone Shardmaster is a drogbar located in Highmountain. They summon Rogg Shards.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crystal Shards",
@@ -7932,7 +7799,7 @@ NS.RegisterNamedMob(101644, {
 -- === END: 101644 ===
 
 -- === ENTRY: 103090 ===
--- generated: d39c96169c3a
+-- generated: 921c431af1f7
 NS.RegisterNamedMob(103090, {
     name = "Greystone Fishbrul",
     subtitle = "Drogbar · Greystone tribe",
@@ -7947,7 +7814,6 @@ NS.RegisterNamedMob(103090, {
         { "Status", "Killable" },
     },
     summary = [=[Greystone Fishbruls are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bash",
@@ -7971,7 +7837,7 @@ NS.RegisterNamedMob(103090, {
 -- === END: 103090 ===
 
 -- === ENTRY: 104691 ===
--- generated: 34a809397de9
+-- generated: 9b8b5d6f39df
 NS.RegisterNamedMob(104691, {
     name = "Gunksnout Backstabber",
     subtitle = "Kobold · Gunksnout",
@@ -7986,7 +7852,6 @@ NS.RegisterNamedMob(104691, {
         { "Status", "Killable" },
     },
     summary = [=[Gunksnout Backstabbers are kobolds located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204334,
@@ -8004,7 +7869,7 @@ NS.RegisterNamedMob(104691, {
 -- === END: 104691 ===
 
 -- === ENTRY: 104615 ===
--- generated: e3a23e3ac830
+-- generated: ddce32bd1835
 NS.RegisterNamedMob(104615, {
     name = "Greystone Flanker",
     subtitle = "Drogbar · Greystone tribe",
@@ -8020,7 +7885,6 @@ NS.RegisterNamedMob(104615, {
         { "Status", "Killable" },
     },
     summary = [=[Greystone Flankers are drogbar attacking Thunder Totem in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194019,
@@ -8051,7 +7915,7 @@ NS.RegisterNamedMob(104615, {
 -- === END: 104615 ===
 
 -- === ENTRY: 102297 ===
--- generated: 72fb6b15f4c7
+-- generated: f52968e3becb
 NS.RegisterNamedMob(102297, {
     name = "Heavy Brewbrul",
     subtitle = "Drogbar · Bitestone",
@@ -8066,7 +7930,6 @@ NS.RegisterNamedMob(102297, {
         { "Status", "Killable" },
     },
     summary = [=[Heavy Brewbruls are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203575,
@@ -8092,7 +7955,7 @@ NS.RegisterNamedMob(102297, {
 -- === END: 102297 ===
 
 -- === ENTRY: 111184 ===
--- generated: 74ff6d9fcff3
+-- generated: 24c18e5184ad
 NS.RegisterNamedMob(111184, {
     name = "Greystone Shardcaster",
     subtitle = "Drogbar · Greystone tribe",
@@ -8107,7 +7970,6 @@ NS.RegisterNamedMob(111184, {
         { "Status", "Killable" },
     },
     summary = [=[Greystone Shardcasters are drogbar attacking Thunder Totem in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221312,
@@ -8138,7 +8000,7 @@ NS.RegisterNamedMob(111184, {
 -- === END: 111184 ===
 
 -- === ENTRY: 95780 ===
--- generated: a7f68b372430
+-- generated: 0f27ecdb175b
 NS.RegisterNamedMob(95780, {
     name = "Guhruhlruhlruh",
     subtitle = "Deep sea murloc",
@@ -8154,7 +8016,6 @@ NS.RegisterNamedMob(95780, {
     summary = [=[
         Guhruhlruhlruh is a deep sea murloc and the leader of the Deepcavern murlocs found in the Stonedark Grotto in Highmountain. Damrul the Stronk wants it killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215820,
@@ -8246,7 +8107,7 @@ NS.RegisterNamedMob(108500, {
 -- === END: 108500 ===
 
 -- === ENTRY: 97957 ===
--- generated: 16f5bfb92075
+-- generated: 421e3b024927
 NS.RegisterNamedMob(97957, {
     name = "Icefang Packleader",
     subtitle = "Wolf",
@@ -8260,7 +8121,6 @@ NS.RegisterNamedMob(97957, {
         { "Status", "Killable" },
     },
     summary = [=[Icefang Packleaders are wolves located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196255,
@@ -8298,7 +8158,7 @@ NS.RegisterNamedMob(97957, {
 -- === END: 97957 ===
 
 -- === ENTRY: 95762 ===
--- generated: 29c78854f375
+-- generated: 6e92421d4d75
 NS.RegisterNamedMob(95762, {
     name = "Irewing",
     subtitle = "Roc",
@@ -8316,7 +8176,6 @@ NS.RegisterNamedMob(95762, {
 
         After killing the beast, Hemet says that the encounter will make a fine chapter in his next novel, and Addie, who is also Nesingwary's ghostwriter, says that the party should return to Nesingwary's Retreat while the kill is still fresh in her mind. Back at camp, Hemet admits that he's not sure if he and his companions could've killed the roc without the aid of Addie and the adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197383,
@@ -8339,7 +8198,7 @@ NS.RegisterNamedMob(95762, {
 -- === END: 95762 ===
 
 -- === ENTRY: 94687 ===
--- generated: 7976e47f2d0d
+-- generated: 4f228669759e
 NS.RegisterNamedMob(94687, {
     name = "Infectious Worm",
     subtitle = "Rockworm",
@@ -8353,7 +8212,6 @@ NS.RegisterNamedMob(94687, {
         { "Location", "Highmountain" },
     },
     summary = [=[Infectious Worms are rockworms located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Infectious Bite",
@@ -8431,7 +8289,7 @@ NS.RegisterNamedMob(98065, {
 -- === END: 98065 ===
 
 -- === ENTRY: 111036 ===
--- generated: 340b34375c69
+-- generated: d24134c9d5ca
 NS.RegisterNamedMob(111036, {
     name = "Ix'dreloth",
     subtitle = "Fel lord",
@@ -8450,7 +8308,6 @@ NS.RegisterNamedMob(111036, {
 
         He previously appeared during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223447,
@@ -8482,7 +8339,7 @@ NS.RegisterNamedMob(111036, {
 -- === END: 111036 ===
 
 -- === ENTRY: 120102 ===
--- generated: 2a161304df82
+-- generated: 3117374b3fc3
 NS.RegisterNamedMob(120102, {
     name = "Infernal Crusher",
     subtitle = "Infernal · Burning Legion",
@@ -8498,7 +8355,6 @@ NS.RegisterNamedMob(120102, {
         { "Status", "Killable" },
     },
     summary = [=[Infernal Crushers are infernals located in Highmountain during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238648,
@@ -8518,7 +8374,7 @@ NS.RegisterNamedMob(120102, {
 -- === END: 120102 ===
 
 -- === ENTRY: 95937 ===
--- generated: 5663e98b86e1
+-- generated: 9adec973bd14
 NS.RegisterNamedMob(95937, {
     name = "Hill Ettin",
     subtitle = "Ettin",
@@ -8535,7 +8391,6 @@ NS.RegisterNamedMob(95937, {
     summary = [=[
         Hill Ettins are ettins found at the Path of Huln and the Ettinwalk, heading down to the Rockaway Coast in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203348,
@@ -8599,7 +8454,7 @@ NS.RegisterNamedMob(115132, {
 -- === END: 115132 ===
 
 -- === ENTRY: 99571 ===
--- generated: d586e72d49f0
+-- generated: 73489747aa9a
 NS.RegisterNamedMob(99571, {
     name = "Insatiable Bristlefur",
     subtitle = "Bear",
@@ -8613,7 +8468,6 @@ NS.RegisterNamedMob(99571, {
         { "Status", "Killable" },
     },
     summary = [=[Insatiable Bristlefur is a bear located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Insatiable Bite",
@@ -8641,7 +8495,7 @@ NS.RegisterNamedMob(99571, {
 -- === END: 99571 ===
 
 -- === ENTRY: 99636 ===
--- generated: 7945d17c7c51
+-- generated: 9a067ccd99fd
 NS.RegisterNamedMob(99636, {
     name = "Highpeak Goat",
     subtitle = "Goat",
@@ -8657,7 +8511,6 @@ NS.RegisterNamedMob(99636, {
     summary = [=[
         Highpeak Goats are goats located in Highmountain Peak in Highmountain. They come in four color variants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185409,
@@ -8671,7 +8524,7 @@ NS.RegisterNamedMob(99636, {
 -- === END: 99636 ===
 
 -- === ENTRY: 95268 ===
--- generated: 4c6071f0509b
+-- generated: d30bd3edb81b
 NS.RegisterNamedMob(95268, {
     name = "Highland Elderhorn",
     subtitle = "Moose",
@@ -8685,7 +8538,6 @@ NS.RegisterNamedMob(95268, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Elderhorns are moose located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Smash",
@@ -8721,7 +8573,7 @@ NS.RegisterNamedMob(103079, {
 -- === END: 103079 ===
 
 -- === ENTRY: 95153 ===
--- generated: ef435d0e9912
+-- generated: 1a60900e2cc9
 NS.RegisterNamedMob(95153, {
     name = "High Crawliac",
     subtitle = "Harpy · Crawliac",
@@ -8738,7 +8590,6 @@ NS.RegisterNamedMob(95153, {
     summary = [=[
         High Crawliac, the Witchqueen, is the ruler of the Crawliac harpies of Highmountain, found at her throne on the summit of the Haglands. According to Lasan Skyhorn, "one does not become queen of the harpies through kindness", and High Crawliac has killed, betrayed and tormented countless tauren, harpies, kobolds and anything else she had to in order to secure her position as queen. When she seized control of the harpies, she placed three powerful and deadly witches in charge of the covens under her command: Ragi the Hexxer, Agara Deathsong and Ugla the Hag. Recently, she has taught her witches how to curse Highmountain's giant eagles into vile rocs to attack the Skyhorn tauren tribe who dwell in the area below the Haglands. Lasan, the Skyhorn chieftain, thus tells the adventurer that he will not send any forces to assist the Highmountain Tribe in Thunder Totem until High Crawliac has been killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192287,
@@ -8779,7 +8630,7 @@ NS.RegisterNamedMob(95153, {
 -- === END: 95153 ===
 
 -- === ENTRY: 109500 ===
--- generated: 14b778753926
+-- generated: 7f1fad816a23
 NS.RegisterNamedMob(109500, {
     name = "Jak",
     subtitle = "Human",
@@ -8795,7 +8646,6 @@ NS.RegisterNamedMob(109500, {
     summary = [=[
         Jak is a human rogue and one of the five Unethical Adventurers that appear in a cave on the Snowblind Mesa in Highmountain after a player attempts to loot the Seemingly Unguarded Treasure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172029,
@@ -8816,7 +8666,7 @@ NS.RegisterNamedMob(109500, {
 -- === END: 109500 ===
 
 -- === ENTRY: 92386 ===
--- generated: 1f4a37ab38ce
+-- generated: d1b77eb8df64
 NS.RegisterNamedMob(92386, {
     name = "Iroxus",
     subtitle = "Annihilan · Burning Legion",
@@ -8836,7 +8686,6 @@ NS.RegisterNamedMob(92386, {
 
         He previously appeared during the Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240095,
@@ -8863,7 +8712,7 @@ NS.RegisterNamedMob(92386, {
 -- === END: 92386 ===
 
 -- === ENTRY: 102741 ===
--- generated: 746278575b71
+-- generated: 06c14dcadf4b
 NS.RegisterNamedMob(102741, {
     name = "Highcliff Gull",
     subtitle = "Named Creature",
@@ -8875,7 +8724,6 @@ NS.RegisterNamedMob(102741, {
         { "Status", "Killable" },
     },
     summary = [=[Highcliff Gulls are seagulls found at the Rockaway Shallows in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -8893,7 +8741,7 @@ NS.RegisterNamedMob(102741, {
 -- === END: 102741 ===
 
 -- === ENTRY: 94098 ===
--- generated: eb27dc9b8d05
+-- generated: 99ab9b1acfcd
 NS.RegisterNamedMob(94098, {
     name = "Icefang Howler",
     subtitle = "Named Creature",
@@ -8908,7 +8756,6 @@ NS.RegisterNamedMob(94098, {
     summary = [=[
         Icefang Howlers are wolves found at the Howling Hills in Highmountain. Two of them are found alongside each Icefang Packleader.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201518,
@@ -8975,7 +8822,7 @@ NS.RegisterNamedMob(97735, {
 -- === END: 97735 ===
 
 -- === ENTRY: 94051 ===
--- generated: fdab34996c4d
+-- generated: 9b71740dbdba
 NS.RegisterNamedMob(94051, {
     name = "Tamer Korgrul",
     subtitle = "Drogbar · Deeprock",
@@ -8992,7 +8839,6 @@ NS.RegisterNamedMob(94051, {
     summary = [=[
         Tamer Korgrul is a drogbar responsible for turning the fledgling rockcrawlers of the Rockcrawler Chasm in Highmountain into the monstrous siege worms that the drogbar ride into battle. Oren Windstrider wants him killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196560,
@@ -9056,7 +8902,7 @@ NS.RegisterNamedMob(103604, {
 -- === END: 103604 ===
 
 -- === ENTRY: 98024 ===
--- generated: 530ebff95b63
+-- generated: c85b39e401dd
 NS.RegisterNamedMob(98024, {
     name = "Luggut the Eggeater",
     subtitle = "Worm",
@@ -9070,7 +8916,6 @@ NS.RegisterNamedMob(98024, {
         { "Status", "Killable" },
     },
     summary = [=[Luggut the Eggeater is a worm vignette found in the Rockcrawler Chasm in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213232,
@@ -9121,7 +8966,7 @@ NS.RegisterNamedMob(93021, {
 -- === END: 93021 ===
 
 -- === ENTRY: 97418 ===
--- generated: 78d15cdff2eb
+-- generated: 548f947053b4
 NS.RegisterNamedMob(97418, {
     name = "Marakhan",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -9140,7 +8985,6 @@ NS.RegisterNamedMob(97418, {
 
         He instantly kills Oakin Ironbull, but the now-freed Navarrogg aids the player in defeating the eredar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197670,
@@ -9209,7 +9053,7 @@ NS.RegisterNamedMob(96410, {
 -- === END: 96410 ===
 
 -- === ENTRY: mellok_son_of_torok ===
--- generated: 7c3ff4b6c6e0
+-- generated: bccefe39ac78
 NS.RegisterNamedMob("mellok_son_of_torok", {
     name = "Mellok, Son of Torok",
     subtitle = "Highmountain tauren · Bloodtotem tribe, Burning Legion",
@@ -9226,7 +9070,6 @@ NS.RegisterNamedMob("mellok_son_of_torok", {
     summary = [=[
         Mellok, Son of Torok is the son of Torok Bloodtotem, chieftain of the Bloodtotem tribe of Highmountain tauren. He is first seen at Thunder Totem, but later joins his father and the rest of his tribe in swearing allegiance to the Burning Legion and transforming into Feltotem, and is found as a killable vignette at Torok's Bluff. The Wardens want the Illidari to deal with him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219037,
@@ -9281,7 +9124,7 @@ NS.RegisterNamedMob("mellok_son_of_torok", {
 -- === END: mellok_son_of_torok ===
 
 -- === ENTRY: 97184 ===
--- generated: 8232610127f9
+-- generated: 70ba93b2467c
 NS.RegisterNamedMob(97184, {
     name = "Lozar",
     subtitle = "Imp",
@@ -9297,7 +9140,6 @@ NS.RegisterNamedMob(97184, {
     summary = [=[
         Lozar is an imp who escaped from imprisonment in a Soul Chamber and can now be found wandering around the southwesternmost corner of the Mucksnout Den in Highmountain. He is one of several demons which Apprentice Rosalyn asks adventurers to help her contain once again.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196956,
@@ -9319,7 +9161,7 @@ NS.RegisterNamedMob(97184, {
 -- === END: 97184 ===
 
 -- === ENTRY: 104517 ===
--- generated: 2fd12e92674d
+-- generated: b5b8fd85e346
 NS.RegisterNamedMob(104517, {
     name = "Mawat'aki",
     subtitle = "Ice elemental",
@@ -9333,7 +9175,6 @@ NS.RegisterNamedMob(104517, {
         { "Status", "Killable" },
     },
     summary = [=[Mawat'aki is an ice elemental located at the Snowblind Cliffs in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207072,
@@ -9365,7 +9206,7 @@ NS.RegisterNamedMob(104517, {
 -- === END: 104517 ===
 
 -- === ENTRY: 106197 ===
--- generated: a197e2ebc96e
+-- generated: f404ded89eb0
 NS.RegisterNamedMob(106197, {
     name = "Jorhuttam",
     subtitle = "Jormungar",
@@ -9381,7 +9222,6 @@ NS.RegisterNamedMob(106197, {
     summary = [=[
         Jorhuttam is a jormungar summoned by Frostcrag Drums at Jorhuttam's Feeding Mound in Highmountain Summit in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194860,
@@ -9409,7 +9249,7 @@ NS.RegisterNamedMob(106197, {
 -- === END: 106197 ===
 
 -- === ENTRY: 98653 ===
--- generated: b546a9668990
+-- generated: df1d7e78fc21
 NS.RegisterNamedMob(98653, {
     name = "Manaspine Basilisk",
     subtitle = "Basilisk",
@@ -9423,7 +9263,6 @@ NS.RegisterNamedMob(98653, {
         { "Location", "Bitestone Enclave, Highmountain" },
     },
     summary = [=[Manaspine Basilisks are basilisks located in Bitestone Enclave in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202568,
@@ -9454,7 +9293,7 @@ NS.RegisterNamedMob(98653, {
 -- === END: 98653 ===
 
 -- === ENTRY: 112419 ===
--- generated: 6873ac5b726f
+-- generated: 1c09a3b69ca0
 NS.RegisterNamedMob(112419, {
     name = "Kuglaroth",
     subtitle = "Annihilan · Burning Legion",
@@ -9471,7 +9310,6 @@ NS.RegisterNamedMob(112419, {
     summary = [=[
         Kuglaroth is a pit lord conjured by the Feltotem tribe in the Lair of the Devout on Highmountain's western coast. Marius Felbane considers it a creature of great evil and beyond his and Tehd Shoemaker's ability to defeat on their own, and so he asks adventurers to help them defeat it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186780,
@@ -9496,7 +9334,7 @@ NS.RegisterNamedMob(112419, {
 -- === END: 112419 ===
 
 -- === ENTRY: 110644 ===
--- generated: d7549bca4647
+-- generated: fd99c2385ba4
 NS.RegisterNamedMob(110644, {
     name = "Larthogg",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -9516,7 +9354,6 @@ NS.RegisterNamedMob(110644, {
 
         He previously appeared at Darrow Hill in the Hillsbrad Foothills and in Azshara during the Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238586,
@@ -9534,7 +9371,7 @@ NS.RegisterNamedMob(110644, {
 -- === END: 110644 ===
 
 -- === ENTRY: 117484 ===
--- generated: 49d5abce0817
+-- generated: b971dfdfb70a
 NS.RegisterNamedMob(117484, {
     name = "Jormog the Behemoth",
     subtitle = "Carrion worm",
@@ -9549,7 +9386,6 @@ NS.RegisterNamedMob(117484, {
         { "Status", "Killable" },
     },
     summary = [=[Jormog the Behemoth is a carrion worm located in the Cave of the Bloodtotem in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78391,
@@ -9589,7 +9425,7 @@ NS.RegisterNamedMob(117484, {
 -- === END: 117484 ===
 
 -- === ENTRY: 97812 ===
--- generated: cec58b4d1b9f
+-- generated: 3a9be388d3c7
 NS.RegisterNamedMob(97812, {
     name = "Mucksnout Hoarder",
     subtitle = "Kobold",
@@ -9604,7 +9440,6 @@ NS.RegisterNamedMob(97812, {
         { "Status", "Killable" },
     },
     summary = [=[Mucksnout Hoarders are kobolds located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219162,
@@ -9657,7 +9492,7 @@ NS.RegisterNamedMob(94147, {
 -- === END: 94147 ===
 
 -- === ENTRY: 94694 ===
--- generated: 735e85600435
+-- generated: 51ce236397be
 NS.RegisterNamedMob(94694, {
     name = "Morashu",
     subtitle = "Moose",
@@ -9678,7 +9513,6 @@ NS.RegisterNamedMob(94694, {
 
         Laeni Silvershot asks the adventurer to kill Morashu and take his magical antlers as a trophy to hang from the walls of the Trueshot Lodge. When he dies, Morashu's spirit can be seen ascending into the sky in a pillar of light, with Maltha saying that his spirit has been reborn and that he will once again be able to guide other animals back to nature.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197714,
@@ -9725,7 +9559,7 @@ NS.RegisterNamedMob(96068, {
 -- === END: 96068 ===
 
 -- === ENTRY: 97103 ===
--- generated: 71da79b0547e
+-- generated: ddafbbf47a50
 NS.RegisterNamedMob(97103, {
     name = "Mucksnout Collector",
     subtitle = "Kobold · Mucksnout",
@@ -9740,7 +9574,6 @@ NS.RegisterNamedMob(97103, {
         { "Status", "Killable" },
     },
     summary = [=[Mucksnout Collectors are kobolds located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191754,
@@ -9775,7 +9608,7 @@ NS.RegisterNamedMob(97103, {
 -- === END: 97103 ===
 
 -- === ENTRY: 96691 ===
--- generated: c87a81b9bd6d
+-- generated: 3b07b643ee5e
 NS.RegisterNamedMob(96691, {
     name = "Mightstone Slinger",
     subtitle = "Drogbar · Mightstone tribe",
@@ -9790,7 +9623,6 @@ NS.RegisterNamedMob(96691, {
         { "Status", "Killable" },
     },
     summary = [=[Mightstone Slingers are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stone Disc",
@@ -9820,7 +9652,7 @@ NS.RegisterNamedMob(96691, {
 -- === END: 96691 ===
 
 -- === ENTRY: 97661 ===
--- generated: 6b7dd6698b48
+-- generated: 52716088e5f1
 NS.RegisterNamedMob(97661, {
     name = "Mucksnout Aggressor",
     subtitle = "Kobold · Mucksnout",
@@ -9835,7 +9667,6 @@ NS.RegisterNamedMob(97661, {
         { "Status", "Killable" },
     },
     summary = [=[Mucksnout Aggressors are kobolds located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196788,
@@ -9853,7 +9684,7 @@ NS.RegisterNamedMob(97661, {
 -- === END: 97661 ===
 
 -- === ENTRY: 96690 ===
--- generated: 97c152a44702
+-- generated: 4a69a44d5dbf
 NS.RegisterNamedMob(96690, {
     name = "Mightstone Flanker",
     subtitle = "Drogbar · Mightstone tribe",
@@ -9868,7 +9699,6 @@ NS.RegisterNamedMob(96690, {
         { "Status", "Killable" },
     },
     summary = [=[Mightstone Flankers are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bash",
@@ -9989,7 +9819,7 @@ NS.RegisterNamedMob(97731, {
 -- === END: 97731 ===
 
 -- === ENTRY: 106195 ===
--- generated: 1edfbc8ac143
+-- generated: 33bdc62ac5f9
 NS.RegisterNamedMob(106195, {
     name = "Mightstone Berserker",
     subtitle = "Drogbar · Mightstone tribe",
@@ -10006,7 +9836,6 @@ NS.RegisterNamedMob(106195, {
     summary = [=[
         Mightstone Berserkers are drogbar that appear in Snowmane Village in Highmountain during the attack on Snowblind Mesa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194019,
@@ -10033,7 +9862,7 @@ NS.RegisterNamedMob(106195, {
 -- === END: 106195 ===
 
 -- === ENTRY: 116861 ===
--- generated: 14f7ef83643a
+-- generated: b34023294fb6
 NS.RegisterNamedMob(116861, {
     name = "Mischievous Sprite",
     subtitle = "Sprite",
@@ -10049,7 +9878,6 @@ NS.RegisterNamedMob(116861, {
     summary = [=[
         Mischievous Sprites are sprites disguising as Soothoof Hillstriders in the Ettinwalk in Highmountain. They are revealed when the hillstriders are dispelled.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240144,
@@ -10067,7 +9895,7 @@ NS.RegisterNamedMob(116861, {
 -- === END: 116861 ===
 
 -- === ENTRY: 98311 ===
--- generated: 43eaf4b6f111
+-- generated: fff3c84754ec
 NS.RegisterNamedMob(98311, {
     name = "Mrrklr",
     subtitle = "Murloc · Swamprock tribe",
@@ -10084,7 +9912,6 @@ NS.RegisterNamedMob(98311, {
     summary = [=[
         Mrrklr is a Swamprock murloc that appears in the northern part of Shipwreck Cove in Highmountain after a player frees Sloppy "Sloppy Joe" Joe from captivity.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215237,
@@ -10151,7 +9978,7 @@ NS.RegisterNamedMob(93856, {
 -- === END: 93856 ===
 
 -- === ENTRY: 108499 ===
--- generated: 1353013f98c4
+-- generated: 2909a991e628
 NS.RegisterNamedMob(108499, {
     name = "Mountain Grizzly",
     subtitle = "Bear",
@@ -10167,7 +9994,6 @@ NS.RegisterNamedMob(108499, {
     summary = [=[
         Mountain Grizzlies are bears located at the Rockaway Coast and the Ettinwalk in Highmountain. They are sometimes accompanied by Grizzly Cubs, and can be found eating the corpse of a Soothoof Hillstrider.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195724,
@@ -10183,7 +10009,7 @@ NS.RegisterNamedMob(108499, {
 -- === END: 108499 ===
 
 -- === ENTRY: 96268 ===
--- generated: bed413a1c012
+-- generated: f7dcf5682393
 NS.RegisterNamedMob(96268, {
     name = "Mountain Prowler",
     subtitle = "Mountain lion",
@@ -10197,7 +10023,6 @@ NS.RegisterNamedMob(96268, {
         { "Status", "Killable" },
     },
     summary = [=[Mountain Prowlers are mountain lions found just north of Thunder Totem in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215056,
@@ -10211,7 +10036,7 @@ NS.RegisterNamedMob(96268, {
 -- === END: 96268 ===
 
 -- === ENTRY: 104565 ===
--- generated: 0845cde508a0
+-- generated: 0a89a2969a6c
 NS.RegisterNamedMob(104565, {
     name = "Necrodark Greysworn",
     subtitle = "Drogbar · Necrodark",
@@ -10226,7 +10051,6 @@ NS.RegisterNamedMob(104565, {
         { "Status", "Killable" },
     },
     summary = [=[Necrodark Greysworns are drogbar located in Highmountain Summit in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201203,
@@ -10261,7 +10085,7 @@ NS.RegisterNamedMob(104565, {
 -- === END: 104565 ===
 
 -- === ENTRY: 104890 ===
--- generated: 1292907d164c
+-- generated: b4bec224f6c2
 NS.RegisterNamedMob(104890, {
     name = "Necrogg the Darkspeaker",
     subtitle = "Drogbar · Necrodark",
@@ -10278,7 +10102,6 @@ NS.RegisterNamedMob(104890, {
     summary = [=[
         Necrogg the Darkspeaker is the drogbar leader of the Necrodark servants of Uul'gyneth in Snowmane Village in Highmountain. He was killed by Huln Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260483,
@@ -10308,7 +10131,7 @@ NS.RegisterNamedMob(104890, {
 -- === END: 104890 ===
 
 -- === ENTRY: 95204 ===
--- generated: ed44ea711612
+-- generated: 4df771fd3660
 NS.RegisterNamedMob(95204, {
     name = "Oubdob da Smasher",
     subtitle = "Ettin",
@@ -10324,7 +10147,6 @@ NS.RegisterNamedMob(95204, {
     summary = [=[
         Oubdob da Smasher is an ettin located in Highmountain. He only spawned during the world quest that required his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207863,
@@ -10469,7 +10291,7 @@ NS.RegisterNamedMob(118051, {
 -- === END: 118051 ===
 
 -- === ENTRY: 96242 ===
--- generated: b58c4371f9c5
+-- generated: d0870b953c78
 NS.RegisterNamedMob(96242, {
     name = "Obsidian Reclaimer",
     subtitle = "Stone dragon",
@@ -10485,7 +10307,6 @@ NS.RegisterNamedMob(96242, {
     summary = [=[
         The Obsidian Reclaimers are three petrified stone dragons found guarding a batch of black dragon eggs on an upper ledge of Neltharion's Vault in Highmountain. During the flashback in An Ancient Secret, the guardians awaken one by one to defend the eggs from Huln Highmountain and Igrul the Scalebane, as well as the adventurer participating in the vision.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196673,
@@ -10504,7 +10325,7 @@ NS.RegisterNamedMob(96242, {
 -- === END: 96242 ===
 
 -- === ENTRY: 108596 ===
--- generated: 2642752821cb
+-- generated: 62144bfb927a
 NS.RegisterNamedMob(108596, {
     name = "Orgrokk",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -10524,7 +10345,6 @@ NS.RegisterNamedMob(108596, {
 
         He previously appeared during the Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238586,
@@ -10542,7 +10362,7 @@ NS.RegisterNamedMob(108596, {
 -- === END: 108596 ===
 
 -- === ENTRY: 95935 ===
--- generated: dacfbf9bf112
+-- generated: 6afa92c23ccd
 NS.RegisterNamedMob(95935, {
     name = "Ormgul the Pestilent",
     subtitle = "Drogbar",
@@ -10556,7 +10376,6 @@ NS.RegisterNamedMob(95935, {
         { "Status", "Killable" },
     },
     summary = [=[Ormgul the Pestilent is the leader of the drogbar attack on Earthmother's Bounty in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190419,
@@ -10581,7 +10400,7 @@ NS.RegisterNamedMob(95935, {
 -- === END: 95935 ===
 
 -- === ENTRY: 104484 ===
--- generated: 746b24eb4e83
+-- generated: 85cce6393c49
 NS.RegisterNamedMob(104484, {
     name = "Olokk the Shipbreaker",
     subtitle = "Sea giant",
@@ -10595,7 +10414,6 @@ NS.RegisterNamedMob(104484, {
         { "Status", "Killable" },
     },
     summary = [=[Olokk the Shipbreaker is a sea giant located in the Misty Coast in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207002,
@@ -10655,7 +10473,7 @@ NS.RegisterNamedMob(101609, {
 -- === END: 101609 ===
 
 -- === ENTRY: 102283 ===
--- generated: bbc5bc5cadc7
+-- generated: 9ffc70b6e1a6
 NS.RegisterNamedMob(102283, {
     name = "Mushroom Merchant (Highmountain)",
     subtitle = "Drogbar · Bitestone, Greystone",
@@ -10671,7 +10489,6 @@ NS.RegisterNamedMob(102283, {
         { "Status", "Killable" },
     },
     summary = [=[Mushroom Merchant is a drogbar located in Bitestone Enclave and Greystone Enclave in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201781,
@@ -10712,7 +10529,7 @@ NS.RegisterNamedMob(102283, {
 -- === END: 102283 ===
 
 -- === ENTRY: 118050 ===
--- generated: 8630c5cf683c
+-- generated: ae5811f4679a
 NS.RegisterNamedMob(118050, {
     name = "Novice Acolyte",
     subtitle = "Highmountain tauren · Feltotem tribe",
@@ -10729,7 +10546,6 @@ NS.RegisterNamedMob(118050, {
     summary = [=[
         Novice Acolytes are Highmountain tauren located in Feltotem Caverns in Highmountain. They can be seen casting Portals or reading Demonic Tomes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195813,
@@ -10775,7 +10591,7 @@ NS.RegisterNamedMob(118050, {
 -- === END: 118050 ===
 
 -- === ENTRY: 125951 ===
--- generated: 47d7dcae729f
+-- generated: 4e1390e804ac
 NS.RegisterNamedMob(125951, {
     name = "Obsidian Deathwarder",
     subtitle = "Named Creature",
@@ -10787,7 +10603,6 @@ NS.RegisterNamedMob(125951, {
         { "Status", "Killable" },
     },
     summary = [=[The Obsidian Deathwarder is located in the Slave Enclave of the Path of Huln cave in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207298,
@@ -10826,7 +10641,7 @@ NS.RegisterNamedMob(125951, {
 -- === END: 125951 ===
 
 -- === ENTRY: 104524 ===
--- generated: f570af19efd5
+-- generated: 009b361fed13
 NS.RegisterNamedMob(104524, {
     name = "Ormagrogg",
     subtitle = "Drogbar",
@@ -10840,7 +10655,6 @@ NS.RegisterNamedMob(104524, {
         { "Status", "Killable" },
     },
     summary = [=[Ormagrogg is a drogbar located in a cave of Snowblind Mesa in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207344,
@@ -10878,7 +10692,7 @@ NS.RegisterNamedMob(104524, {
 -- === END: 104524 ===
 
 -- === ENTRY: 97546 ===
--- generated: b2c7a62515dc
+-- generated: 478af86836e2
 NS.RegisterNamedMob(97546, {
     name = "Siegebrul Olgrul",
     subtitle = "Drogbar · Mightstone tribe",
@@ -10895,7 +10709,6 @@ NS.RegisterNamedMob(97546, {
     summary = [=[
         Siegebrul Olgrul is the master of worms for the Mightstone drogbar attacking Snowblind Mesa in Highmountain. Navarrogg describes him as a sadistic brute who torments all who serve him, saying that "There are evil drogbar, and there is this foul monster". Navarrogg also scoffs at Olgrul's title of "Siegebrul", saying that there was no need for such titles before the war.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194019,
@@ -10918,7 +10731,7 @@ NS.RegisterNamedMob(97546, {
 -- === END: 97546 ===
 
 -- === ENTRY: 104888 ===
--- generated: e6fd28a3f942
+-- generated: e2d69a74b3a9
 NS.RegisterNamedMob(104888, {
     name = "Necrodark Defiler",
     subtitle = "Drogbar · Necrodark",
@@ -10933,7 +10746,6 @@ NS.RegisterNamedMob(104888, {
         { "Status", "Killable" },
     },
     summary = [=[Necrodark Defilers are drogbar located in Snowblind Mesa and Highmountain Summit in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207816,
@@ -10959,7 +10771,7 @@ NS.RegisterNamedMob(104888, {
 -- === END: 104888 ===
 
 -- === ENTRY: 94691 ===
--- generated: 6fcc583760ee
+-- generated: b43510230eae
 NS.RegisterNamedMob(94691, {
     name = "Overgrown Larva",
     subtitle = "Rockworm",
@@ -10973,7 +10785,6 @@ NS.RegisterNamedMob(94691, {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Larvae are rockworms located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acid Spit",
@@ -10993,7 +10804,7 @@ NS.RegisterNamedMob(94691, {
 -- === END: 94691 ===
 
 -- === ENTRY: 99217 ===
--- generated: 9df8f2a84fe2
+-- generated: 23030e03f825
 NS.RegisterNamedMob(99217, {
     name = "Naxa",
     subtitle = "Worm",
@@ -11011,7 +10822,6 @@ NS.RegisterNamedMob(99217, {
 
         While fighting Naxa, adventurers are aided by members of the Rivermane tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197232,
@@ -11060,7 +10870,7 @@ NS.RegisterNamedMob(97075, {
 -- === END: 97075 ===
 
 -- === ENTRY: 108850 ===
--- generated: 5d2de896740c
+-- generated: 4b8874defc38
 NS.RegisterNamedMob(108850, {
     name = "Pulsing Crystal (Highmountain)",
     subtitle = "Crystal",
@@ -11073,7 +10883,6 @@ NS.RegisterNamedMob(108850, {
         { "Location", "Highmountain" },
     },
     summary = [=[Pulsing Crystal is a crystal located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216184,
@@ -11087,7 +10896,7 @@ NS.RegisterNamedMob(108850, {
 -- === END: 108850 ===
 
 -- === ENTRY: 95867 ===
--- generated: 228d47e3c77c
+-- generated: 042c96feaaa9
 NS.RegisterNamedMob(95867, {
     name = "Rabbit (mechanical)",
     subtitle = "Mechanical rabbit",
@@ -11100,7 +10909,6 @@ NS.RegisterNamedMob(95867, {
         { "Location", "Highmountain" },
     },
     summary = [=[Rabbits are mechanical rabbits located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204120,
@@ -11114,7 +10922,7 @@ NS.RegisterNamedMob(95867, {
 -- === END: 95867 ===
 
 -- === ENTRY: pinerock_hunter ===
--- generated: dde7a6e19aeb
+-- generated: 5e13b929f5da
 NS.RegisterNamedMob("pinerock_hunter", {
     name = "Pinerock Hunter",
     subtitle = "Named Creature",
@@ -11126,7 +10934,6 @@ NS.RegisterNamedMob("pinerock_hunter", {
         { "Status", "Killable" },
     },
     summary = [=[Pinerock Hunters are human, orcs, dwarves, and blood elves located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192568,
@@ -11173,7 +10980,7 @@ NS.RegisterNamedMob(119491, {
 -- === END: 119491 ===
 
 -- === ENTRY: 95194 ===
--- generated: 6a43197f384c
+-- generated: 40ee5608e133
 NS.RegisterNamedMob(95194, {
     name = "Ragi the Hexxer",
     subtitle = "Harpy · Crawliac",
@@ -11192,7 +10999,6 @@ NS.RegisterNamedMob(95194, {
 
         Ragi is surrounded by several Hexxed Skyhorns. Upon her death, the hex is removed and the Skyhorn return to their tauren forms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192111,
@@ -11210,7 +11016,7 @@ NS.RegisterNamedMob(95194, {
 -- === END: 95194 ===
 
 -- === ENTRY: 94151 ===
--- generated: 372589ed36ae
+-- generated: c1a242f4f954
 NS.RegisterNamedMob(94151, {
     name = "Pinerock Elderhorn",
     subtitle = "Moose",
@@ -11224,7 +11030,6 @@ NS.RegisterNamedMob(94151, {
         { "Status", "Killable" },
     },
     summary = [=[Pinerock Elderhorns are moose located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Smash",
@@ -11241,7 +11046,7 @@ NS.RegisterNamedMob(94151, {
 -- === END: 94151 ===
 
 -- === ENTRY: 97454 ===
--- generated: de169eac9dbe
+-- generated: 38768f48e722
 NS.RegisterNamedMob(97454, {
     name = "Rashar",
     subtitle = "Mountain lion",
@@ -11257,7 +11062,6 @@ NS.RegisterNamedMob(97454, {
     summary = [=[
         Rashar is a large, purple mountain lion found inside a small cave in the northwestern part of Pinerock Basin in Highmountain. Ellias once encountered the magical beast and found himself entranced by its amber eyes; only when Rashar pounced on him did the stupor break. When Ellias told Hemet Nesingwary of the encounter, Hemet simply laughed, and so Ellias sends adventurers to kill Rashar and take the beast's eye in order to prove its existence to Hemet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197737,
@@ -11282,7 +11086,7 @@ NS.RegisterNamedMob(97454, {
 -- === END: 97454 ===
 
 -- === ENTRY: 96266 ===
--- generated: 26d088220708
+-- generated: 8b20a8e8b663
 NS.RegisterNamedMob(96266, {
     name = "Pale Elderhorn",
     subtitle = "Moose",
@@ -11296,7 +11100,6 @@ NS.RegisterNamedMob(96266, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Elderhorns are moose located at Sylvan Falls and Riverbend in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195694,
@@ -11330,7 +11133,7 @@ NS.RegisterNamedMob(106082, {
 -- === END: 106082 ===
 
 -- === ENTRY: 97102 ===
--- generated: d61e0f87d4fd
+-- generated: 89dac5c0d1d3
 NS.RegisterNamedMob(97102, {
     name = "Ram'Pag",
     subtitle = "Worm",
@@ -11346,7 +11149,6 @@ NS.RegisterNamedMob(97102, {
     summary = [=[
         Ram'Pag, the Treasure Worm, is a giant worm that burrows out of the ground to attack the player when they attempt to loot the Totally Safe Treasure Chest on the summit of Reflection Peak in Highmountain. After killing Ram'Pag, the Actually Safe Treasure Chest containing an Offering to Ram'Pag appears on the ground instead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216088,
@@ -11369,7 +11171,7 @@ NS.RegisterNamedMob(97102, {
 -- === END: 97102 ===
 
 -- === ENTRY: 100302 ===
--- generated: cc7d3fc77b59
+-- generated: 4e433ff212d0
 NS.RegisterNamedMob(100302, {
     name = "Puck",
     subtitle = "Gnome",
@@ -11385,7 +11187,6 @@ NS.RegisterNamedMob(100302, {
     summary = [=[
         Puck is a gnome hunter and one of the five Unethical Adventurers that appear in a cave on the Snowblind Mesa in Highmountain after a player attempts to loot the Seemingly Unguarded Treasure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224265,
@@ -11435,7 +11236,7 @@ NS.RegisterNamedMob(101611, {
 -- === END: 101611 ===
 
 -- === ENTRY: 94149 ===
--- generated: fca3577f85b4
+-- generated: a2a800c9d7bc
 NS.RegisterNamedMob(94149, {
     name = "Pinerock Prowler",
     subtitle = "Mountain lion",
@@ -11449,7 +11250,6 @@ NS.RegisterNamedMob(94149, {
         { "Status", "Killable" },
     },
     summary = [=[Pinerock Prowlers are mountain lions located in Pinerock Basin in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195720,
@@ -11467,7 +11267,7 @@ NS.RegisterNamedMob(94149, {
 -- === END: 94149 ===
 
 -- === ENTRY: 99481 ===
--- generated: a9ddc9c5dc01
+-- generated: 9e3dc8078f3d
 NS.RegisterNamedMob(99481, {
     name = "Pinerock Stalker",
     subtitle = "Mountain lion",
@@ -11481,7 +11281,6 @@ NS.RegisterNamedMob(99481, {
         { "Status", "Killable" },
     },
     summary = [=[Pinerock Stalkers are mountain lions located in Pinerock Basin in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195720,
@@ -11499,7 +11298,7 @@ NS.RegisterNamedMob(99481, {
 -- === END: 99481 ===
 
 -- === ENTRY: 106192 ===
--- generated: ef8e009a683e
+-- generated: 7566dd9af5b4
 NS.RegisterNamedMob(106192, {
     name = "Pale Icecarver",
     subtitle = "Named Creature",
@@ -11511,7 +11310,6 @@ NS.RegisterNamedMob(106192, {
         { "Status", "Killable" },
     },
     summary = [=[Pale Icecarvers are jormungar found at Highmountain Summit in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194860,
@@ -11597,7 +11395,7 @@ NS.RegisterNamedMob(101833, {
 -- === END: 101833 ===
 
 -- === ENTRY: 120453 ===
--- generated: 60b6f7b14dff
+-- generated: 37bbe2f3c7b2
 NS.RegisterNamedMob(120453, {
     name = "Tarn Riverhorn",
     subtitle = "Tauren",
@@ -11613,7 +11411,6 @@ NS.RegisterNamedMob(120453, {
     summary = [=[
         Tarn Riverhorn is a tauren spirit that can be summoned by Water Totem Figurine on Akule Riverhorn's canoe at Thunder Totem in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79925,
@@ -11636,7 +11433,7 @@ NS.RegisterNamedMob(120453, {
 -- === END: 120453 ===
 
 -- === ENTRY: 102060 ===
--- generated: 5c46124d29fe
+-- generated: 00600df8199c
 NS.RegisterNamedMob(102060, {
     name = "Rimescale Hulk",
     subtitle = "Naga brute · Rimescale",
@@ -11651,7 +11448,6 @@ NS.RegisterNamedMob(102060, {
         { "Status", "Killable" },
     },
     summary = [=[Rimescale Hulks are naga brutes located in Stormheim and Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Slam",
@@ -11673,7 +11469,7 @@ NS.RegisterNamedMob(102060, {
 -- === END: 102060 ===
 
 -- === ENTRY: 102123 ===
--- generated: 4baea4c07fb0
+-- generated: 3aaf16bf2397
 NS.RegisterNamedMob(102123, {
     name = "Ronir Wrangler",
     subtitle = "Drogbar · Greystone",
@@ -11688,7 +11484,6 @@ NS.RegisterNamedMob(102123, {
         { "Status", "Killable" },
     },
     summary = [=[Ronir Wrangler is a drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Double Crush",
@@ -11765,7 +11560,7 @@ NS.RegisterNamedMob(102078, {
 -- === END: 102078 ===
 
 -- === ENTRY: 108523 ===
--- generated: 1f8a88cc8452
+-- generated: e7e87890eb14
 NS.RegisterNamedMob(108523, {
     name = "Rocksnap Clacker",
     subtitle = "Makrura · Rocksnap",
@@ -11780,7 +11575,6 @@ NS.RegisterNamedMob(108523, {
         { "Status", "Killable" },
     },
     summary = [=[Rocksnap Clackers are makrura located at Misty Coast and Rockaway Coast in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197350,
@@ -11833,7 +11627,7 @@ NS.RegisterNamedMob(108524, {
 -- === END: 108524 ===
 
 -- === ENTRY: 96069 ===
--- generated: d56fb40f4ef0
+-- generated: da9700a75515
 NS.RegisterNamedMob(96069, {
     name = "Hill Prince Ruggu",
     subtitle = "Ettin",
@@ -11847,7 +11641,6 @@ NS.RegisterNamedMob(96069, {
         { "Status", "Killable" },
     },
     summary = [=[Hill Prince Ruggu is an ettin located at the Path of Huln in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203712,
@@ -11990,7 +11783,7 @@ NS.RegisterNamedMob(102047, {
 -- === END: 102047 ===
 
 -- === ENTRY: 101974 ===
--- generated: c08279d3ea35
+-- generated: 58ffba6a3e36
 NS.RegisterNamedMob(101974, {
     name = "Rimescale Sentry",
     subtitle = "Naga · Rimescale",
@@ -12005,7 +11798,6 @@ NS.RegisterNamedMob(101974, {
         { "Status", "Killable" },
     },
     summary = [=[Rimescale Sentries are naga located in Highmountain and Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Defensive Shield",
@@ -12081,7 +11873,7 @@ NS.RegisterNamedMob(102625, {
 -- === END: 102625 ===
 
 -- === ENTRY: 96267 ===
--- generated: b240a0972f8e
+-- generated: e47b5f223f1d
 NS.RegisterNamedMob(96267, {
     name = "Rockhorn Stag",
     subtitle = "Moose",
@@ -12095,7 +11887,6 @@ NS.RegisterNamedMob(96267, {
         { "Status", "Killable" },
     },
     summary = [=[Rockhorn Stags are moose located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hoof Stomp",
@@ -12176,7 +11967,7 @@ NS.RegisterNamedMob(101869, {
 -- === END: 101869 ===
 
 -- === ENTRY: 112128 ===
--- generated: eee003c476be
+-- generated: 3731650b67e3
 NS.RegisterNamedMob(112128, {
     name = "Regurgitated Marshstomper",
     subtitle = "Named Creature",
@@ -12188,7 +11979,6 @@ NS.RegisterNamedMob(112128, {
         { "Status", "Killable" },
     },
     summary = [=[Regurgitated Marshstompers are murlocs summoned by Flotsam at the Shipwreck Cove in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223355,
@@ -12232,7 +12022,7 @@ NS.RegisterNamedMob(98808, {
 -- === END: 98808 ===
 
 -- === ENTRY: 102634 ===
--- generated: 9bf67684eb61
+-- generated: e71d21c58a45
 NS.RegisterNamedMob(102634, {
     name = "Scalewhisker Cavalry",
     subtitle = "Kobold · Gunksnout",
@@ -12247,7 +12037,6 @@ NS.RegisterNamedMob(102634, {
         { "Status", "Killable" },
     },
     summary = [=[Scalewhisker Cavalry are kobolds located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219146,
@@ -12265,7 +12054,7 @@ NS.RegisterNamedMob(102634, {
 -- === END: 102634 ===
 
 -- === ENTRY: 101077 ===
--- generated: b85ba2992068
+-- generated: 2ef5b9b44bbd
 NS.RegisterNamedMob(101077, {
     name = "Sekhan",
     subtitle = "Nightsaber",
@@ -12280,7 +12069,6 @@ NS.RegisterNamedMob(101077, {
     summary = [=[
         Sekhan is a nightsaber vignette who wanders around the area northwest of Thunder Totem in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225395,
@@ -12355,7 +12143,7 @@ NS.RegisterNamedMob(101077, {
 -- === END: 101077 ===
 
 -- === ENTRY: 105069 ===
--- generated: 6c339f370238
+-- generated: 4d57783d4459
 NS.RegisterNamedMob(105069, {
     name = "Shadow Lurker",
     subtitle = "Mistlurker",
@@ -12370,7 +12158,6 @@ NS.RegisterNamedMob(105069, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Lurkers are mistlurkers located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of the Mists",
@@ -12390,7 +12177,7 @@ NS.RegisterNamedMob(105069, {
 -- === END: 105069 ===
 
 -- === ENTRY: 102054 ===
--- generated: d155ee5e8564
+-- generated: aa555136a0f1
 NS.RegisterNamedMob(102054, {
     name = "Seafury Elemental",
     subtitle = "Water elemental · Rimescale",
@@ -12405,7 +12192,6 @@ NS.RegisterNamedMob(102054, {
         { "Status", "Killable" },
     },
     summary = [=[Seafury Elementals are water elementals located in Highmountain and Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203200,
@@ -12449,7 +12235,7 @@ NS.RegisterNamedMob(102231, {
 -- === END: 102231 ===
 
 -- === ENTRY: 102226 ===
--- generated: f17b17fff04e
+-- generated: 9dfa70e2fdd1
 NS.RegisterNamedMob(102226, {
     name = "Seabound Soldier",
     subtitle = "Night elf",
@@ -12463,7 +12249,6 @@ NS.RegisterNamedMob(102226, {
         { "Status", "Killable" },
     },
     summary = [=[Seabound Soldiers are night elf ghosts located at the Blind Marshlands in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201737,
@@ -12486,7 +12271,7 @@ NS.RegisterNamedMob(102226, {
 -- === END: 102226 ===
 
 -- === ENTRY: 102727 ===
--- generated: 546652cf0f7d
+-- generated: b7e981e9799a
 NS.RegisterNamedMob(102727, {
     name = "Shadowsworn Defiler",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -12504,7 +12289,6 @@ NS.RegisterNamedMob(102727, {
     summary = [=[
         Shadowsworn Defilers are eredar that appeared at the Legion Invasion locations. They also appear in Highmountain Burial Ground in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202703,
@@ -12558,7 +12342,7 @@ NS.RegisterNamedMob(102518, {
 -- === END: 102518 ===
 
 -- === ENTRY: 132090 ===
--- generated: 59aa2de01ca9
+-- generated: 674bd16460be
 NS.RegisterNamedMob(132090, {
     name = "Shadow of the Darkness",
     subtitle = "Mistlurker",
@@ -12574,7 +12358,6 @@ NS.RegisterNamedMob(132090, {
     summary = [=[
         The Shadow of the Darkness is a mistlurker located in Highmountain. The shadow summons Fragments of Uul and Tendrils of Uul during the encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260467,
@@ -12606,7 +12389,7 @@ NS.RegisterNamedMob(132090, {
 -- === END: 132090 ===
 
 -- === ENTRY: 102038 ===
--- generated: 880c31752e3a
+-- generated: 04ff3abfe582
 NS.RegisterNamedMob(102038, {
     name = "Seabound Reaver",
     subtitle = "Kvaldir · Helarjar",
@@ -12621,7 +12404,6 @@ NS.RegisterNamedMob(102038, {
         { "Status", "Killable" },
     },
     summary = [=[Seabound Reavers are kvaldir located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195575,
@@ -12647,7 +12429,7 @@ NS.RegisterNamedMob(102038, {
 -- === END: 102038 ===
 
 -- === ENTRY: 130418 ===
--- generated: 2c9c4d6aac0b
+-- generated: d417abb10dc2
 NS.RegisterNamedMob(130418, {
     name = "Shadowy Tendril",
     subtitle = "Tentacle",
@@ -12661,7 +12443,6 @@ NS.RegisterNamedMob(130418, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowy Tendrils are tentacles located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hurl the Void",
@@ -12695,7 +12476,7 @@ NS.RegisterNamedMob(108529, {
 -- === END: 108529 ===
 
 -- === ENTRY: 102513 ===
--- generated: 770e60ad1413
+-- generated: 85276384a7a2
 NS.RegisterNamedMob(102513, {
     name = "Seabound Despoiler",
     subtitle = "Named Creature",
@@ -12707,7 +12488,6 @@ NS.RegisterNamedMob(102513, {
         { "Status", "Killable" },
     },
     summary = [=[Seabound Despoilers are kvaldir found at the Blind Marshlands in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195575,
@@ -12735,7 +12515,7 @@ NS.RegisterNamedMob(102513, {
 -- === END: 102513 ===
 
 -- === ENTRY: 109122 ===
--- generated: 565c30a4e185
+-- generated: 43a632c631b6
 NS.RegisterNamedMob(109122, {
     name = "Shadepaw Fox",
     subtitle = "Fox",
@@ -12751,7 +12531,6 @@ NS.RegisterNamedMob(109122, {
     summary = [=[
         The Shadepaw Fox is a fox found guarding the Foxflower Cluster near Riverbend in Highmountain when Foxflower Cluster (quest) is up at that location.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215056,
@@ -12847,7 +12626,7 @@ NS.RegisterNamedMob(119490, {
 -- === END: 119490 ===
 
 -- === ENTRY: 103234 ===
--- generated: b5f7153bc06b
+-- generated: a66921123581
 NS.RegisterNamedMob(103234, {
     name = "Taskmaster Skraggletail",
     subtitle = "Kobold · Gunksnout",
@@ -12862,7 +12641,6 @@ NS.RegisterNamedMob(103234, {
         { "Status", "Killable" },
     },
     summary = [=[Taskmaster Skraggletail is a kobold located in Echoing Halls in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191754,
@@ -12885,7 +12663,7 @@ NS.RegisterNamedMob(103234, {
 -- === END: 103234 ===
 
 -- === ENTRY: 99848 ===
--- generated: c2c0aa09d77c
+-- generated: feeaf50170a1
 NS.RegisterNamedMob(99848, {
     name = "Snapping Rockcrawler",
     subtitle = "Carrion worm",
@@ -12901,7 +12679,6 @@ NS.RegisterNamedMob(99848, {
     summary = [=[
         Snapping Rockcrawlers are carrion worms summoned by Tamer Korgrul in Rockcrawler Chasm in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194860,
@@ -12915,7 +12692,7 @@ NS.RegisterNamedMob(99848, {
 -- === END: 99848 ===
 
 -- === ENTRY: 106753 ===
--- generated: 627d7cb7fbbe
+-- generated: 2bb923bd1f90
 NS.RegisterNamedMob(106753, {
     name = "Ugrul Skullcleaver",
     subtitle = "Drogbar · Frostcrag tribe",
@@ -12932,7 +12709,6 @@ NS.RegisterNamedMob(106753, {
     summary = [=[
         Ugrul Skullcleaver is a Frostcrag drogbar found inside a cave at the Highmountain Summit in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194019,
@@ -12957,7 +12733,7 @@ NS.RegisterNamedMob(106753, {
 -- === END: 106753 ===
 
 -- === ENTRY: 94258 ===
--- generated: 3ca3a9f45960
+-- generated: 4f7ec45bce95
 NS.RegisterNamedMob(94258, {
     name = "Shel'zuul",
     subtitle = "Nathrezim · Burning Legion",
@@ -12977,7 +12753,6 @@ NS.RegisterNamedMob(94258, {
 
         He previously appeared at Legion Invasion locations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240006,
@@ -12995,7 +12770,7 @@ NS.RegisterNamedMob(94258, {
 -- === END: 94258 ===
 
 -- === ENTRY: 95872 ===
--- generated: 621604415658
+-- generated: 984893ee0675
 NS.RegisterNamedMob(95872, {
     name = "Skullhat",
     subtitle = "Kobold · Skywhisker, Crawliac (allied)",
@@ -13012,7 +12787,6 @@ NS.RegisterNamedMob(95872, {
     summary = [=[
         Skullhat is a kobold vignette and the apparent leader of the Skywhisker, found inside a cave in the Haglands in Highmountain along with three Skywhisker Scrappers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191724,
@@ -13068,7 +12842,7 @@ NS.RegisterNamedMob(116982, {
 -- === END: 116982 ===
 
 -- === ENTRY: 102091 ===
--- generated: babf5454300c
+-- generated: e3e81e8c042e
 NS.RegisterNamedMob(102091, {
     name = "Slithering Swampserpent",
     subtitle = "Snake",
@@ -13082,7 +12856,6 @@ NS.RegisterNamedMob(102091, {
         { "Status", "Killable" },
     },
     summary = [=[Slithering Swampserpents are snakes located in the Blind Marshlands in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202245,
@@ -13100,7 +12873,7 @@ NS.RegisterNamedMob(102091, {
 -- === END: 102091 ===
 
 -- === ENTRY: 115673 ===
--- generated: b99d251b2287
+-- generated: abb88c105384
 NS.RegisterNamedMob(115673, {
     name = "Snowfeather Matriarch",
     subtitle = "Falcosaur",
@@ -13116,7 +12889,6 @@ NS.RegisterNamedMob(115673, {
     summary = [=[
         The Snowfeather Matriarch is a falcosaur located at Misty Coast in Highmountain. She is the leader of the flock and can be found guarding the Snowfeather Matriarch's Nest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229904,
@@ -13205,7 +12977,7 @@ NS.RegisterNamedMob(95277, {
 -- === END: 95277 ===
 
 -- === ENTRY: 104310 ===
--- generated: 058b2c53fcc4
+-- generated: 4eb9cfc5c946
 NS.RegisterNamedMob(104310, {
     name = "Skawn",
     subtitle = "Roc · Crawliac",
@@ -13222,7 +12994,6 @@ NS.RegisterNamedMob(104310, {
     summary = [=[
         Skawn is the roc companion of Agna the Fowl, found atop Windripper Peak in Highmountain while the World Quest Retake the Skyhorn is available.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220332,
@@ -13301,7 +13072,7 @@ NS.RegisterNamedMob(102214, {
 -- === END: 102214 ===
 
 -- === ENTRY: 98890 ===
--- generated: 4a439cb2b40c
+-- generated: 7d7543402b17
 NS.RegisterNamedMob(98890, {
     name = "Slumber",
     subtitle = "Bear",
@@ -13315,7 +13086,6 @@ NS.RegisterNamedMob(98890, {
         { "Status", "Killable" },
     },
     summary = [=[Slumber is a bear vignette found sleeping in the center of the Witchwood in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225395,
@@ -13413,7 +13183,7 @@ NS.RegisterNamedMob(98890, {
 -- === END: 98890 ===
 
 -- === ENTRY: 99214 ===
--- generated: d3b3aa8e5f16
+-- generated: c83ddf0c1faf
 NS.RegisterNamedMob(99214, {
     name = "Siege Worm",
     subtitle = "Named Creature",
@@ -13427,7 +13197,6 @@ NS.RegisterNamedMob(99214, {
     summary = [=[
         Siege Worms are two worms found just behind Siegebrul Olgrul at the Snowblind Mesa in Highmountain. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197582,
@@ -13446,7 +13215,7 @@ NS.RegisterNamedMob(99214, {
 -- === END: 99214 ===
 
 -- === ENTRY: 102745 ===
--- generated: 17557ccbbd13
+-- generated: bc697733a2af
 NS.RegisterNamedMob(102745, {
     name = "Silverskin Remora",
     subtitle = "Named Creature",
@@ -13458,7 +13227,6 @@ NS.RegisterNamedMob(102745, {
         { "Status", "Killable" },
     },
     summary = [=[Silverskin Remoras are giant remoras found at the Rockaway Shallows in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -13472,7 +13240,7 @@ NS.RegisterNamedMob(102745, {
 -- === END: 102745 ===
 
 -- === ENTRY: 110502 ===
--- generated: 3cc399116d51
+-- generated: c5c9d0b110fe
 NS.RegisterNamedMob(110502, {
     name = "Snowstrider Bull",
     subtitle = "Moose",
@@ -13486,7 +13254,6 @@ NS.RegisterNamedMob(110502, {
         { "Status", "Killable" },
     },
     summary = [=[Snowstrider Bulls are moose located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Foul Smash",
@@ -13499,7 +13266,7 @@ NS.RegisterNamedMob(110502, {
 -- === END: 110502 ===
 
 -- === ENTRY: stormwing_drake ===
--- generated: a6f94b09e99c
+-- generated: c928d666fd0f
 NS.RegisterNamedMob("stormwing_drake", {
     name = "Stormwing Drake",
     subtitle = "Storm drake",
@@ -13515,7 +13282,6 @@ NS.RegisterNamedMob("stormwing_drake", {
     summary = [=[
         Stormwing Drakes are storm drakes located in Stormheim. Some of them are with the Tideskorn Drekirjar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ball Lightning",
@@ -13549,7 +13315,7 @@ NS.RegisterNamedMob("stormwing_drake", {
 -- === END: stormwing_drake ===
 
 -- === ENTRY: 100841 ===
--- generated: b0039986ec64
+-- generated: c80072be395c
 NS.RegisterNamedMob(100841, {
     name = "Spinesever",
     subtitle = "Basilisk",
@@ -13562,7 +13328,6 @@ NS.RegisterNamedMob(100841, {
         { "Location", "Rockaway Coast, Highmountain" },
     },
     summary = [=[Spinesever is a basilisk located at the Rockaway Coast in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214388,
@@ -13587,7 +13352,7 @@ NS.RegisterNamedMob(100841, {
 -- === END: 100841 ===
 
 -- === ENTRY: 115665 ===
--- generated: d33056b5c08e
+-- generated: 50f2092d5b27
 NS.RegisterNamedMob(115665, {
     name = "Snowfeather Nest-Keeper",
     subtitle = "Falcosaur",
@@ -13600,7 +13365,6 @@ NS.RegisterNamedMob(115665, {
         { "Location", "Misty Coast, Highmountain" },
     },
     summary = [=[Snowfeather Nest-Keepers are falcosaurs located at Misty Coast in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229904,
@@ -13646,7 +13410,7 @@ NS.RegisterNamedMob(115679, {
 -- === END: 115679 ===
 
 -- === ENTRY: 107503 ===
--- generated: eb03c5a777bd
+-- generated: 32ac2303c437
 NS.RegisterNamedMob(107503, {
     name = "Spinetusk Piglet",
     subtitle = "Boar",
@@ -13660,7 +13424,6 @@ NS.RegisterNamedMob(107503, {
         { "Status", "Killable" },
     },
     summary = [=[Spinetusk Piglets are boars located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217738,
@@ -13678,7 +13441,7 @@ NS.RegisterNamedMob(107503, {
 -- === END: 107503 ===
 
 -- === ENTRY: 116187 ===
--- generated: 3e41b19d55d8
+-- generated: 487bf5b0509e
 NS.RegisterNamedMob(116187, {
     name = "Striking Tentacle",
     subtitle = "Tentacle",
@@ -13693,7 +13456,6 @@ NS.RegisterNamedMob(116187, {
     summary = [=[
         Striking Tentacles are tentacles summoned by the Vision of Helya at the Rockaway Coast in Highmountain when Helarjar Landing: Rockaway Coast is up. They are immune to damage. After they use their Tentacle Slam ability, they will disappear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231298,
@@ -13709,7 +13471,7 @@ NS.RegisterNamedMob(116187, {
 -- === END: 116187 ===
 
 -- === ENTRY: 102623 ===
--- generated: fb88fb5cd647
+-- generated: 7f4c7c6339ac
 NS.RegisterNamedMob(102623, {
     name = "Stonefist Brawler",
     subtitle = "Drogbar · Brick's Bruls, Stonefist tribe",
@@ -13724,7 +13486,6 @@ NS.RegisterNamedMob(102623, {
         { "Status", "Killable" },
     },
     summary = [=[Stonefist Brawlers are drogbar located in the Darkbrul Arena in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202772,
@@ -13755,7 +13516,7 @@ NS.RegisterNamedMob(102623, {
 -- === END: 102623 ===
 
 -- === ENTRY: 97919 ===
--- generated: 8ff48e6c30ba
+-- generated: 79ffb25bffd9
 NS.RegisterNamedMob(97919, {
     name = "Swamprock Marshstomper",
     subtitle = "Murloc · Swamprock",
@@ -13773,7 +13534,6 @@ NS.RegisterNamedMob(97919, {
     summary = [=[
         Swamprock Marshstompers are murlocs located at Shipwreck Cove in Highmountain. Dead ones are found at Rockaway Coast, seemingly killed by Spinesever.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197335,
@@ -13843,7 +13603,7 @@ NS.RegisterNamedMob(98210, {
 -- === END: 98210 ===
 
 -- === ENTRY: 94198 ===
--- generated: 273cf56d8fd4
+-- generated: 35629ef7b55d
 NS.RegisterNamedMob(94198, {
     name = "Soothoof Hillstrider",
     subtitle = "Goat",
@@ -13860,7 +13620,6 @@ NS.RegisterNamedMob(94198, {
     summary = [=[
         Soothoof Hillstriders are goats located in Pinerock Basin, Whitewater Wash, and Path of Huln in Highmountain. The ones at the Ettinwalk are actually disguised Mischievous Sprites.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185409,
@@ -13878,7 +13637,7 @@ NS.RegisterNamedMob(94198, {
 -- === END: 94198 ===
 
 -- === ENTRY: 99647 ===
--- generated: c573c7eabc63
+-- generated: 19293683217c
 NS.RegisterNamedMob(99647, {
     name = "Snowfoot Fox",
     subtitle = "Fox",
@@ -13892,7 +13651,6 @@ NS.RegisterNamedMob(99647, {
         { "Status", "Killable" },
     },
     summary = [=[Snowfoot Foxes are foxes located in Highmountain Peak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215056,
@@ -13906,7 +13664,7 @@ NS.RegisterNamedMob(99647, {
 -- === END: 99647 ===
 
 -- === ENTRY: 115669 ===
--- generated: 6e0bceebba36
+-- generated: 3b2b79386a9d
 NS.RegisterNamedMob(115669, {
     name = "Snowfeather Patriarch",
     subtitle = "Falcosaur",
@@ -13920,7 +13678,6 @@ NS.RegisterNamedMob(115669, {
         { "Status", "Killable" },
     },
     summary = [=[Snowfeather Patriarchs are falcosaurs located at Misty Coast in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229888,
@@ -13938,7 +13695,7 @@ NS.RegisterNamedMob(115669, {
 -- === END: 115669 ===
 
 -- === ENTRY: 110501 ===
--- generated: 3948bd7552f8
+-- generated: 6cdad766111b
 NS.RegisterNamedMob(110501, {
     name = "Snowrunner Fox",
     subtitle = "Named Creature",
@@ -13950,7 +13707,6 @@ NS.RegisterNamedMob(110501, {
         { "Status", "Killable" },
     },
     summary = [=[Snowrunner Foxes are foxes found at the Snowblind Mesa in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215056,
@@ -13990,7 +13746,7 @@ NS.RegisterNamedMob(96274, {
 -- === END: 96274 ===
 
 -- === ENTRY: 101785 ===
--- generated: 8d875b704dfd
+-- generated: 2905bde8c28f
 NS.RegisterNamedMob(101785, {
     name = "Steelgaze Basilisk",
     subtitle = "Named Creature",
@@ -14002,7 +13758,6 @@ NS.RegisterNamedMob(101785, {
         { "Status", "Killable" },
     },
     summary = [=[Steelgaze Basilisks are basilisks found inside the Echoing Halls in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219167,
@@ -14027,7 +13782,7 @@ NS.RegisterNamedMob(101785, {
 -- === END: 101785 ===
 
 -- === ENTRY: 97928 ===
--- generated: 67043d020ac5
+-- generated: 1478b7866534
 NS.RegisterNamedMob(97928, {
     name = "Tamed Coralback",
     subtitle = "Deepsea crab · Swamprock tribe",
@@ -14044,7 +13799,6 @@ NS.RegisterNamedMob(97928, {
     summary = [=[
         The Tamed Coralback is a large deepsea crab being used as a mount by Crab Rider Grmlrml at Shipwreck Cove in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215232,
@@ -14065,7 +13819,7 @@ NS.RegisterNamedMob(97928, {
 -- === END: 97928 ===
 
 -- === ENTRY: swamprock_reedweaver ===
--- generated: 5e1422c91ac3
+-- generated: ed0032d6e6cd
 NS.RegisterNamedMob("swamprock_reedweaver", {
     name = "Swamprock Reedweaver",
     subtitle = "Murloc · Swamprock",
@@ -14082,7 +13836,6 @@ NS.RegisterNamedMob("swamprock_reedweaver", {
     summary = [=[
         Swamprock Reedweavers are murlocs located at the Shipwreck Cove in Highmountain. Dead ones are found in the Rockaway Coast, seemingly killed by Spinesever.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197346,
@@ -14105,7 +13858,7 @@ NS.RegisterNamedMob("swamprock_reedweaver", {
 -- === END: swamprock_reedweaver ===
 
 -- === ENTRY: 132100 ===
--- generated: aa3fd14e672c
+-- generated: dedcd03d6212
 NS.RegisterNamedMob(132100, {
     name = "Tendril of Uul",
     subtitle = "Tentacle",
@@ -14119,7 +13872,6 @@ NS.RegisterNamedMob(132100, {
         { "Status", "Killable" },
     },
     summary = [=[Tendrils of Uul are tentacles summoned by the Shadow of the Darkness in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260463,
@@ -14135,7 +13887,7 @@ NS.RegisterNamedMob(132100, {
 -- === END: 132100 ===
 
 -- === ENTRY: 100427 ===
--- generated: ba2a96b23ddd
+-- generated: d9956e96c351
 NS.RegisterNamedMob(100427, {
     name = "Turbulent Lifefury",
     subtitle = "Water elemental",
@@ -14149,7 +13901,6 @@ NS.RegisterNamedMob(100427, {
         { "Status", "Killable" },
     },
     summary = [=[Turbulent Lifefury is a water elemental located in Thunder Totem in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195378,
@@ -14259,7 +14010,7 @@ NS.RegisterNamedMob(107432, {
 -- === END: 107432 ===
 
 -- === ENTRY: 97593 ===
--- generated: e8655ca0874b
+-- generated: 0ef2ca04c233
 NS.RegisterNamedMob(97593, {
     name = "Mynta Talonscreech",
     subtitle = "Harpy · Vilewing, Crawliac",
@@ -14276,7 +14027,6 @@ NS.RegisterNamedMob(97593, {
     summary = [=[
         Mynta Talonscreech is a harpy who spawns at the summit of the Heymanhoof Slope in Highmountain as the final part of the Scout Harefoot vignette.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215297,
@@ -14319,7 +14069,7 @@ NS.RegisterNamedMob(97593, {
 -- === END: 97593 ===
 
 -- === ENTRY: 106074 ===
--- generated: fa53c6add430
+-- generated: dcaebfcaa19c
 NS.RegisterNamedMob(106074, {
     name = "Taurnash the Heretic",
     subtitle = "Highmountain tauren · Feltotem tribe",
@@ -14334,7 +14084,6 @@ NS.RegisterNamedMob(106074, {
         { "Status", "Killable" },
     },
     summary = [=[Taurnash the Heretic is a Highmountain tauren located in Feltotem in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217439,
@@ -14363,7 +14112,7 @@ NS.RegisterNamedMob(106074, {
 -- === END: 106074 ===
 
 -- === ENTRY: 103850 ===
--- generated: ff823fc60a7a
+-- generated: 65d3b92199b6
 NS.RegisterNamedMob(103850, {
     name = "Tideskorn Stormbringer",
     subtitle = "Vrykul · Tideskorn",
@@ -14378,7 +14127,6 @@ NS.RegisterNamedMob(103850, {
         { "Status", "Killable" },
     },
     summary = [=[Tideskorn Stormbringers are vrykul located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187207,
@@ -14396,7 +14144,7 @@ NS.RegisterNamedMob(103850, {
 -- === END: 103850 ===
 
 -- === ENTRY: 103173 ===
--- generated: 4c53aca2b900
+-- generated: d7bff8388325
 NS.RegisterNamedMob(103173, {
     name = "Taken Drogbar",
     subtitle = "Drogbar",
@@ -14410,7 +14158,6 @@ NS.RegisterNamedMob(103173, {
         { "Status", "Killable" },
     },
     summary = [=[Taken Drogbar are drogbar located in the Echoing Halls of Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Taken",
@@ -14459,7 +14206,7 @@ NS.RegisterNamedMob(100231, {
 -- === END: 100231 ===
 
 -- === ENTRY: 103886 ===
--- generated: dec358dea7a2
+-- generated: 6e420d0ee986
 NS.RegisterNamedMob(103886, {
     name = "Twilight Orelifter",
     subtitle = "Drogbar · Twilight's Hammer",
@@ -14474,7 +14221,6 @@ NS.RegisterNamedMob(103886, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Orelifters are drogbar located in the Deep Roads in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205810,
@@ -14517,7 +14263,7 @@ NS.RegisterNamedMob(103886, {
 -- === END: 103886 ===
 
 -- === ENTRY: 103837 ===
--- generated: f90bb97ccf3f
+-- generated: 8420cb8fd439
 NS.RegisterNamedMob(103837, {
     name = "Tideskorn Raider",
     subtitle = "Vrykul · Tideskorn",
@@ -14533,7 +14279,6 @@ NS.RegisterNamedMob(103837, {
         { "Status", "Killable" },
     },
     summary = [=[Tideskorn Raiders are vrykul located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186480,
@@ -14579,7 +14324,7 @@ NS.RegisterNamedMob(111927, {
 -- === END: 111927 ===
 
 -- === ENTRY: 103876 ===
--- generated: 77e05faec7cb
+-- generated: f55cd429d045
 NS.RegisterNamedMob(103876, {
     name = "Twilight Shardkeeper",
     subtitle = "Drogbar · Twilight's Hammer",
@@ -14594,7 +14339,6 @@ NS.RegisterNamedMob(103876, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Shardkeepers are drogbar located in Deep Roads in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220604,
@@ -14736,7 +14480,7 @@ NS.RegisterNamedMob(101616, {
 -- === END: 101616 ===
 
 -- === ENTRY: 126001 ===
--- generated: 36dff366c70a
+-- generated: e370163aaf2a
 NS.RegisterNamedMob(126001, {
     name = "Uul'gyneth",
     subtitle = "C'Thrax · Necrodark",
@@ -14755,7 +14499,6 @@ NS.RegisterNamedMob(126001, {
 
         Long ago, the Old Gods sought to claim Highmountain. Their campaign was led by Uul'gyneth. Huln Highmountain gathered heroes from among the tribes, and fought against Uul'gyneth's servants, the Necrodark. Yet the forces of shadow were too great to overcome. So Huln devised another plan. Wards were placed to lock away the Old Gods' influence. Though the general survived, Uul'gyneth's essence was trapped. Years later, when Ebyssian left Highmountain for a feast in Thunder Bluff, the wards began to weaken just enough for the Darkness to seep through, and the Necrodark began to summon Uul'gyneth into the physical realm. Though Uul'gyneth did manage to incarnate itself, it was defeated by a Horde adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260550,
@@ -14798,7 +14541,7 @@ NS.RegisterNamedMob(126001, {
 -- === END: 126001 ===
 
 -- === ENTRY: 97241 ===
--- generated: 33cf1f10f60d
+-- generated: fec5f1f747d2
 NS.RegisterNamedMob(97241, {
     name = "Understone Breacher",
     subtitle = "Drogbar · Understone tribe",
@@ -14813,7 +14556,6 @@ NS.RegisterNamedMob(97241, {
         { "Status", "Killable" },
     },
     summary = [=[Understone Breachers are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bash",
@@ -14838,7 +14580,7 @@ NS.RegisterNamedMob(97241, {
 -- === END: 97241 ===
 
 -- === ENTRY: 97235 ===
--- generated: e00273641e43
+-- generated: f7da4fff746a
 NS.RegisterNamedMob(97235, {
     name = "Understone Rocklord",
     subtitle = "Drogbar · Understone tribe",
@@ -14853,7 +14595,6 @@ NS.RegisterNamedMob(97235, {
         { "Status", "Killable" },
     },
     summary = [=[Understone Rocklords are drogbar located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crystal Spike",
@@ -14870,7 +14611,7 @@ NS.RegisterNamedMob(97235, {
 -- === END: 97235 ===
 
 -- === ENTRY: 109513 ===
--- generated: 185d61e11c55
+-- generated: aca3e74e523b
 NS.RegisterNamedMob(109513, {
     name = "Ulgrom",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -14890,7 +14631,6 @@ NS.RegisterNamedMob(109513, {
 
         He previously appeared at the Orgrimmar Rear Gate in Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238586,
@@ -14908,7 +14648,7 @@ NS.RegisterNamedMob(109513, {
 -- === END: 109513 ===
 
 -- === ENTRY: 95916 ===
--- generated: b12c1cd32270
+-- generated: cbcb0b5f029c
 NS.RegisterNamedMob(95916, {
     name = "Violent Crageater",
     subtitle = "Earth fury",
@@ -14922,7 +14662,6 @@ NS.RegisterNamedMob(95916, {
         { "Status", "Killable" },
     },
     summary = [=[Violent Crageaters are earth furies located in Lifespring Cavern in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219913,
@@ -14944,7 +14683,7 @@ NS.RegisterNamedMob(95916, {
 -- === END: 95916 ===
 
 -- === ENTRY: 97217 ===
--- generated: 0763987aad82
+-- generated: e11a645019b6
 NS.RegisterNamedMob(97217, {
     name = "Understone Earthrender",
     subtitle = "Earth elemental · Understone tribe",
@@ -14959,7 +14698,6 @@ NS.RegisterNamedMob(97217, {
         { "Status", "Killable" },
     },
     summary = [=[Understone Earthrenders are earth elemental furies located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Raging Fury",
@@ -14976,7 +14714,7 @@ NS.RegisterNamedMob(97217, {
 -- === END: 97217 ===
 
 -- === ENTRY: 94153 ===
--- generated: 38f45bad64f2
+-- generated: 9c7995ffd318
 NS.RegisterNamedMob(94153, {
     name = "Vilewing Screecher",
     subtitle = "Harpy · Vilewing",
@@ -14991,7 +14729,6 @@ NS.RegisterNamedMob(94153, {
         { "Status", "Killable" },
     },
     summary = [=[Vilewing Screechers are harpies located in Screeching Crag in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207596,
@@ -15032,7 +14769,7 @@ NS.RegisterNamedMob(94153, {
 -- === END: 94153 ===
 
 -- === ENTRY: 103174 ===
--- generated: 2ec7c37da69e
+-- generated: 249cdcadb66f
 NS.RegisterNamedMob(103174, {
     name = "Unbound Mist",
     subtitle = "Unbound air elemental",
@@ -15046,7 +14783,6 @@ NS.RegisterNamedMob(103174, {
         { "Status", "Killable" },
     },
     summary = [=[Unbound Mists are unbound air elementals located in the Echoing Halls of Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chilling Darkness",
@@ -15063,7 +14799,7 @@ NS.RegisterNamedMob(103174, {
 -- === END: 103174 ===
 
 -- === ENTRY: 97591 ===
--- generated: eaaedba6c857
+-- generated: 81bd9d85e3db
 NS.RegisterNamedMob(97591, {
     name = "Vilewing Ambusher",
     subtitle = "Harpy · Vilewing, Crawliac",
@@ -15079,7 +14815,6 @@ NS.RegisterNamedMob(97591, {
     summary = [=[
         Vilewing Ambushers are Vilewing harpies that spawn in waves during the Scout Harefoot vignette on the Heymanhoof Slope in Highmountain. There are two waves, consisting of three ambushers each, and after fending off both, Mynta Talonscreech appears.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215297,
@@ -15110,7 +14845,7 @@ NS.RegisterNamedMob(97591, {
 -- === END: 97591 ===
 
 -- === ENTRY: 104244 ===
--- generated: dd3a70a686c7
+-- generated: 0e6859c86518
 NS.RegisterNamedMob(104244, {
     name = "Uzgarogg the Seer",
     subtitle = "Drogbar",
@@ -15124,7 +14859,6 @@ NS.RegisterNamedMob(104244, {
         { "Status", "Killable" },
     },
     summary = [=[Uzgarogg the Seer is a drogbar located in the Deep Roads in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220607,
@@ -15157,7 +14891,7 @@ NS.RegisterNamedMob(104244, {
 -- === END: 104244 ===
 
 -- === ENTRY: 94152 ===
--- generated: ea49ba68ed23
+-- generated: faf547d72ec5
 NS.RegisterNamedMob(94152, {
     name = "Vilewing Hexer",
     subtitle = "Harpy · Vilewing",
@@ -15173,7 +14907,6 @@ NS.RegisterNamedMob(94152, {
         { "Status", "Killable" },
     },
     summary = [=[Vilewing Hexers are harpies located in Screeching Crag in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194356,
@@ -15203,7 +14936,7 @@ NS.RegisterNamedMob(94152, {
 -- === END: 94152 ===
 
 -- === ENTRY: 95196 ===
--- generated: d59e8d3b72e3
+-- generated: 6f58e9a92f00
 NS.RegisterNamedMob(95196, {
     name = "Ugla the Hag",
     subtitle = "Harpy · Crawliac",
@@ -15220,7 +14953,6 @@ NS.RegisterNamedMob(95196, {
     summary = [=[
         Ugla the Hag is a Crawliac harpy and one of High Crawliac's three lieutenants, found in the Haglands in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191955,
@@ -15265,7 +14997,7 @@ NS.RegisterNamedMob(96070, {
 -- === END: 96070 ===
 
 -- === ENTRY: 107925 ===
--- generated: b36ad5bb581b
+-- generated: c9725f20c952
 NS.RegisterNamedMob(107925, {
     name = "Unmasked Tormentor",
     subtitle = "Imp",
@@ -15278,7 +15010,6 @@ NS.RegisterNamedMob(107925, {
         { "Location", "Val'sharah; Highmountain" },
     },
     summary = [=[Unmasked Tormentors are imps located in Val'sharah and Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222196,
@@ -15312,7 +15043,7 @@ NS.RegisterNamedMob(110827, {
 -- === END: 110827 ===
 
 -- === ENTRY: 110825 ===
--- generated: b843d89ec221
+-- generated: b165887a4d08
 NS.RegisterNamedMob(110825, {
     name = "Twisted Treeguard",
     subtitle = "Named Creature",
@@ -15326,7 +15057,6 @@ NS.RegisterNamedMob(110825, {
     summary = [=[
         Twisted Treeguards are treants that spawn at the Snowblind Cliffs in Highmountain during The Eagle Spirit's Blessing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194982,
@@ -15340,7 +15070,7 @@ NS.RegisterNamedMob(110825, {
 -- === END: 110825 ===
 
 -- === ENTRY: 108618 ===
--- generated: 76731cf3d38f
+-- generated: b86bbd83991b
 NS.RegisterNamedMob(108618, {
     name = "Unstable Elemental",
     subtitle = "Fire elemental",
@@ -15356,7 +15086,6 @@ NS.RegisterNamedMob(108618, {
     summary = [=[
         Unstable Elementals are fire elementals summoned by Tenpak Flametotem at the Haglands in Highmountain. They will fixate on a player, and explode upon reaching them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215694,
@@ -15375,7 +15104,7 @@ NS.RegisterNamedMob(108618, {
 -- === END: 108618 ===
 
 -- === ENTRY: 101844 ===
--- generated: 2e1ac49e8f21
+-- generated: 224c517c4d3c
 NS.RegisterNamedMob(101844, {
     name = "Weeping Banshee (Stormheim)",
     subtitle = "Banshee",
@@ -15389,7 +15118,6 @@ NS.RegisterNamedMob(101844, {
         { "Status", "Killable" },
     },
     summary = [=[Weeping Banshees are banshees located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Weeping Gale",
@@ -15427,7 +15155,7 @@ NS.RegisterNamedMob(103227, {
 -- === END: 103227 ===
 
 -- === ENTRY: 95310 ===
--- generated: 40e987bf80e7
+-- generated: f5eccccb23e5
 NS.RegisterNamedMob(95310, {
     name = "Witchwood Hag",
     subtitle = "Harpy",
@@ -15442,7 +15170,6 @@ NS.RegisterNamedMob(95310, {
         { "Status", "Killable" },
     },
     summary = [=[Witchwood Hags are harpies located in the Witchwood in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194243,
@@ -15500,7 +15227,7 @@ NS.RegisterNamedMob(102883, {
 -- === END: 102883 ===
 
 -- === ENTRY: 95311 ===
--- generated: 51d55be119cd
+-- generated: 041564e6629a
 NS.RegisterNamedMob(95311, {
     name = "Witch of the Wood",
     subtitle = "Harpy",
@@ -15516,7 +15243,6 @@ NS.RegisterNamedMob(95311, {
     summary = [=[
         The Witch of the Wood is a harpy mother who has recently descended with her followers into the Witchwood in Highmountain. She can be seen bewitching an elderhorn. Oakin Ironbull directs the adventurer towards killing her in order to secure an audience with Torok Bloodtotem, and the harpy's corpse is used during Cave of the Blood Trial (quest) as a way to initiate a traditional Bloodtotem rite of passage in the Cave of the Blood Trial, placing it on an altar there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190074,
@@ -15588,7 +15314,7 @@ NS.RegisterNamedMob(117473, {
 -- === END: 117473 ===
 
 -- === ENTRY: 94509 ===
--- generated: bd1136213bc9
+-- generated: 2f9d030888bf
 NS.RegisterNamedMob(94509, {
     name = "Wrathshard",
     subtitle = "Earth elemental",
@@ -15604,7 +15330,6 @@ NS.RegisterNamedMob(94509, {
     summary = [=[
         Wrathshard is a large earth elemental found inside the Crystal Fissure in Highmountain. Summoned by the drogbar to destroy Thunder Totem, Wrathshard is a servant of Dargrul and is driving elementals out of the mountain down upon the Highmountain tauren, and thus Warbrave Nava asks adventurers to kill it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 191435,
@@ -15629,7 +15354,7 @@ NS.RegisterNamedMob(94509, {
 -- === END: 94509 ===
 
 -- === ENTRY: 90633 ===
--- generated: ef6dfde90ee5
+-- generated: f2ee4ddb59fe
 NS.RegisterNamedMob(90633, {
     name = "Wrathguard (Highmountain)",
     subtitle = "Wrathguard",
@@ -15645,7 +15370,6 @@ NS.RegisterNamedMob(90633, {
     summary = [=[
         Wrathguard are wrathguard summoned by Revenant Chieftains and Risen Chieftains at Highmountain Burial Ground in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,
@@ -15661,7 +15385,7 @@ NS.RegisterNamedMob(90633, {
 -- === END: 90633 ===
 
 -- === ENTRY: 101827 ===
--- generated: af4354faef50
+-- generated: 74ab1d042377
 NS.RegisterNamedMob(101827, {
     name = "Wrathguard Servitor",
     subtitle = "Wrathguard",
@@ -15675,7 +15399,6 @@ NS.RegisterNamedMob(101827, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Servitors are wrathguard located at Highmountain Burial Ground in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204087,
@@ -15705,7 +15428,7 @@ NS.RegisterNamedMob(101827, {
 -- === END: 101827 ===
 
 -- === ENTRY: 102093 ===
--- generated: 9b7d5f7d361b
+-- generated: 5b5b0b306e55
 NS.RegisterNamedMob(102093, {
     name = "Winged Swampserpent",
     subtitle = "Wind serpent",
@@ -15719,7 +15442,6 @@ NS.RegisterNamedMob(102093, {
         { "Status", "Killable" },
     },
     summary = [=[Winged Swampserpents are located at the Blind Marshlands in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201722,
@@ -15733,7 +15455,7 @@ NS.RegisterNamedMob(102093, {
 -- === END: 102093 ===
 
 -- === ENTRY: 110841 ===
--- generated: 108823383cdb
+-- generated: 6ca73ba39d2f
 NS.RegisterNamedMob(110841, {
     name = "Weird Growth",
     subtitle = "Vine",
@@ -15748,7 +15470,6 @@ NS.RegisterNamedMob(110841, {
         { "Status", "Killable" },
     },
     summary = [=[Weird Growths are vines located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spore Blast",
@@ -15761,7 +15482,7 @@ NS.RegisterNamedMob(110841, {
 -- === END: 110841 ===
 
 -- === ENTRY: 101870 ===
--- generated: 760b4165a6f1
+-- generated: 57538545e07f
 NS.RegisterNamedMob(101870, {
     name = "Weeping Necrolith",
     subtitle = "Night elf",
@@ -15779,7 +15500,6 @@ NS.RegisterNamedMob(101870, {
 
         They are stationary so long as you face them, but they move towards you at an incredibly high speed if you look away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201747,
@@ -15800,7 +15520,7 @@ NS.RegisterNamedMob(101870, {
 -- === END: 101870 ===
 
 -- === ENTRY: 103681 ===
--- generated: cda9e896f1b7
+-- generated: 27e7b4840687
 NS.RegisterNamedMob(103681, {
     name = "Well-Fed Ironhorn Bull",
     subtitle = "Moose",
@@ -15814,7 +15534,6 @@ NS.RegisterNamedMob(103681, {
         { "Status", "Killable" },
     },
     summary = [=[Well-Fed Ironhorn Bulls are moose located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enrage",
@@ -15839,7 +15558,7 @@ NS.RegisterNamedMob(103681, {
 -- === END: 103681 ===
 
 -- === ENTRY: 97266 ===
--- generated: 8ac276244c3f
+-- generated: fd31ff5daf34
 NS.RegisterNamedMob(97266, {
     name = "Wrath of Dargrul",
     subtitle = "Earth fury",
@@ -15853,7 +15572,6 @@ NS.RegisterNamedMob(97266, {
         { "Status", "Killable" },
     },
     summary = [=[Wrath of Dargrul is a earth fury located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192269,
@@ -15885,7 +15603,7 @@ NS.RegisterNamedMob(97266, {
 -- === END: 97266 ===
 
 -- === ENTRY: 102113 ===
--- generated: 961c044130d7
+-- generated: 6b18a87c8a98
 NS.RegisterNamedMob(102113, {
     name = "Weeping Wisp",
     subtitle = "Wisp",
@@ -15901,7 +15619,6 @@ NS.RegisterNamedMob(102113, {
     summary = [=[
         Weeping Wisps are wisps located at the Blind Marshlands in Highmountain. They are quite shy and will attempt to flee when approached.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201521,
@@ -15922,7 +15639,7 @@ NS.RegisterNamedMob(102113, {
 -- === END: 102113 ===
 
 -- === ENTRY: 102633 ===
--- generated: 12c1f87548da
+-- generated: f4ee02a513bb
 NS.RegisterNamedMob(102633, {
     name = "Waxeye Glazer",
     subtitle = "Basilisk · Gunksnout",
@@ -15937,7 +15654,6 @@ NS.RegisterNamedMob(102633, {
         { "Status", "Killable" },
     },
     summary = [=[Waxeye Glazers are basilisks located in Echoing Halls in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194140,
@@ -15955,7 +15671,7 @@ NS.RegisterNamedMob(102633, {
 -- === END: 102633 ===
 
 -- === ENTRY: 101843 ===
--- generated: 92e57868279b
+-- generated: 1dd3522c3122
 NS.RegisterNamedMob(101843, {
     name = "Weeping Wraith",
     subtitle = "Spectre",
@@ -15969,7 +15685,6 @@ NS.RegisterNamedMob(101843, {
         { "Status", "Killable" },
     },
     summary = [=[Weeping Wraiths are spectres located in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201494,
@@ -15995,7 +15710,7 @@ NS.RegisterNamedMob(101843, {
 -- === END: 101843 ===
 
 -- === ENTRY: 115133 ===
--- generated: d9e3de52c96a
+-- generated: 7e128ce9f85d
 NS.RegisterNamedMob(115133, {
     name = "Vision of Helya",
     subtitle = "Projection",
@@ -16011,7 +15726,6 @@ NS.RegisterNamedMob(115133, {
     summary = [=[
         The Vision of Helya is a projection of Helya found at the Rockaway Coast in Highmountain when Helarjar Landing: Rockaway Coast is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231340,
@@ -16042,7 +15756,7 @@ NS.RegisterNamedMob(115133, {
 -- === END: 115133 ===
 
 -- === ENTRY: 100303 ===
--- generated: 5ff9db2ea08e
+-- generated: 46b6bb96e3b6
 NS.RegisterNamedMob(100303, {
     name = "Zenobia",
     subtitle = "High elf",
@@ -16058,7 +15772,6 @@ NS.RegisterNamedMob(100303, {
     summary = [=[
         Zenobia is a high elf priest and one of the five Unethical Adventurers that appear in a cave on the Snowblind Mesa in Highmountain after a player attempts to loot the Seemingly Unguarded Treasure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224267,
@@ -16083,7 +15796,7 @@ NS.RegisterNamedMob(100303, {
 -- === END: 100303 ===
 
 -- === ENTRY: 105900 ===
--- generated: ac438d00aa2e
+-- generated: 79d60a37f39c
 NS.RegisterNamedMob(105900, {
     name = "Zar'vok",
     subtitle = "Doomguard · Burning Legion",
@@ -16103,7 +15816,6 @@ NS.RegisterNamedMob(105900, {
 
         He previously appeared at Legion Invasion locations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240009,
@@ -16167,7 +15879,7 @@ NS.RegisterNamedMob(115677, {
 -- === END: 115677 ===
 
 -- === ENTRY: 109498 ===
--- generated: b06f7c6b58ce
+-- generated: bdcbac331ef9
 NS.RegisterNamedMob(109498, {
     name = "Xaander",
     subtitle = "Draenei",
@@ -16183,7 +15895,6 @@ NS.RegisterNamedMob(109498, {
     summary = [=[
         Xaander is a draenei paladin and one of the five Unethical Adventurers that appear in a cave on the Snowblind Mesa in Highmountain after a player attempts to loot the Seemingly Unguarded Treasure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221719,
@@ -16206,7 +15917,7 @@ NS.RegisterNamedMob(109498, {
 -- === END: 109498 ===
 
 -- === ENTRY: 101826 ===
--- generated: 8cd84ca21dc5
+-- generated: 0773c651a732
 NS.RegisterNamedMob(101826, {
     name = "Wyrmtongue Deathsearcher",
     subtitle = "Wyrmtongue",
@@ -16219,7 +15930,6 @@ NS.RegisterNamedMob(101826, {
         { "Location", "Highmountain Burial Ground, Highmountain" },
     },
     summary = [=[Wyrmtongue Deathsearchers are located at the Highmountain Burial Ground in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cursed Skull",
@@ -16243,7 +15953,7 @@ NS.RegisterNamedMob(101826, {
 -- === END: 101826 ===
 
 -- === ENTRY: 97013 ===
--- generated: f624e8fa4469
+-- generated: df133bd8802d
 NS.RegisterNamedMob(97013, {
     name = "Xist",
     subtitle = "Worm",
@@ -16261,7 +15971,6 @@ NS.RegisterNamedMob(97013, {
 
         While fighting Xist, adventurers are aided by members of the Stonedark clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197238,
@@ -16291,7 +16000,7 @@ NS.RegisterNamedMob(97013, {
 -- === END: 97013 ===
 
 -- === ENTRY: 106163 ===
--- generated: b2846cbe5bfc
+-- generated: 708b0a1045d0
 NS.RegisterNamedMob(106163, {
     name = "Zargrom",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -16309,7 +16018,6 @@ NS.RegisterNamedMob(106163, {
     summary = [=[
         Zargrom is a mo'arg brute that appeared at the Legion Invasion locations. He also appears in Snowblind Mesa in Highmountain during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238586,
@@ -16331,7 +16039,7 @@ NS.RegisterNamedMob(106163, {
 -- === END: 106163 ===
 
 -- === ENTRY: 93228 ===
--- generated: 09c4cb0b2c8e
+-- generated: 1d4c9539171a
 NS.RegisterNamedMob(93228, {
     name = "Commander Zarthak",
     subtitle = "Doomguard · Burning Legion",
@@ -16351,7 +16059,6 @@ NS.RegisterNamedMob(93228, {
 
         He previously appeared during the Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240009,
@@ -16421,7 +16128,7 @@ NS.RegisterNamedMob(110503, {
 -- === END: 110503 ===
 
 -- === ENTRY: 97183 ===
--- generated: efef63099183
+-- generated: 8c218cf9a977
 NS.RegisterNamedMob(97183, {
     name = "Xorias",
     subtitle = "Doomguard",
@@ -16437,7 +16144,6 @@ NS.RegisterNamedMob(97183, {
     summary = [=[
         Xorias is a doomguard who escaped from imprisonment in a Soul Chamber and can now be found standing in a lava pool atop a ledge in the western part of Mucksnout Den in Highmountain. He is one of several demons which Apprentice Rosalyn asks adventurers to help her contain once again.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196914,

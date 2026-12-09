@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 27734 ===
--- generated: b8ad05c3b8ae
+-- generated: 438406a8fd2e
 NS.RegisterNamedMob(27734, {
     name = "Crypt Fiend",
     subtitle = "Crypt fiend · Scourge",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(27734, {
         { "Location", "Culling of Stratholme" },
     },
     summary = [=[Crypt Fiends are crypt fiends located in Culling of Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crypt Scarabs",
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(27734, {
 -- === END: 27734 ===
 
 -- === ENTRY: 27729 ===
--- generated: 4c2550be6a44
+-- generated: 22d1d5e5f973
 NS.RegisterNamedMob(27729, {
     name = "Enraging Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -55,7 +54,6 @@ NS.RegisterNamedMob(27729, {
 
         They also appear in The Deaths of Chromie dropping Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52461,
@@ -71,7 +69,7 @@ NS.RegisterNamedMob(27729, {
 -- === END: 27729 ===
 
 -- === ENTRY: 28200 ===
--- generated: bfc9c012eba7
+-- generated: 4f44f3869350
 NS.RegisterNamedMob(28200, {
     name = "Dark Necromancer",
     subtitle = "Human · Cult of the Damned",
@@ -91,7 +89,6 @@ NS.RegisterNamedMob(28200, {
 
         They also appear in The Deaths of Chromie dropping Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52498,
@@ -117,7 +114,7 @@ NS.RegisterNamedMob(28200, {
 -- === END: 28200 ===
 
 -- === ENTRY: 28249 ===
--- generated: e17a88c67d1d
+-- generated: 5a1bcb5a275d
 NS.RegisterNamedMob(28249, {
     name = "Devouring Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -137,7 +134,6 @@ NS.RegisterNamedMob(28249, {
 
         They also appear in The Deaths of Chromie dropping Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52352,
@@ -161,7 +157,7 @@ NS.RegisterNamedMob(28249, {
 -- === END: 28249 ===
 
 -- === ENTRY: 27744 ===
--- generated: 70ad46dd431b
+-- generated: 6f01f0a2e513
 NS.RegisterNamedMob(27744, {
     name = "Infinite Agent",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -176,7 +172,6 @@ NS.RegisterNamedMob(27744, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Agents are infinite dragonspawn located in the Culling of Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58817,
@@ -201,7 +196,7 @@ NS.RegisterNamedMob(27744, {
 -- === END: 27744 ===
 
 -- === ENTRY: 27732 ===
--- generated: d198b82283f7
+-- generated: 50ae70273c3a
 NS.RegisterNamedMob(27732, {
     name = "Master Necromancer",
     subtitle = "Human",
@@ -214,7 +209,6 @@ NS.RegisterNamedMob(27732, {
         { "Location", "Culling of Stratholme" },
     },
     summary = [=[Master Necromancers are humans found in the Culling of Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61558,
@@ -233,7 +227,7 @@ NS.RegisterNamedMob(27732, {
 -- === END: 27732 ===
 
 -- === ENTRY: 26532 ===
--- generated: a35e7861de2f
+-- generated: baace8ee79ed
 NS.RegisterNamedMob(26532, {
     name = "Chrono-Lord Epoch",
     subtitle = "Drakonid · Infinite dragonflight",
@@ -250,7 +244,6 @@ NS.RegisterNamedMob(26532, {
     summary = [=[
         Chrono-Lord Epoch is sent by the leader of the Infinite dragonflight to make sure he mixes the past events in Old Stratholme. In World of Warcraft, he is the third boss of the Culling of Stratholme; an instance introduced in .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Time Warp",
@@ -326,7 +319,7 @@ NS.RegisterNamedMob(26532, {
 -- === END: 26532 ===
 
 -- === ENTRY: 27742 ===
--- generated: 1507bfc73885
+-- generated: 8f70c5d15a99
 NS.RegisterNamedMob(27742, {
     name = "Infinite Adversary",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -341,7 +334,6 @@ NS.RegisterNamedMob(27742, {
         { "Location", "Culling of Stratholme" },
     },
     summary = [=[Infinite Adversaries are infinite dragonspawn located in the Culling of Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52634,
@@ -362,7 +354,7 @@ NS.RegisterNamedMob(27742, {
 -- === END: 27742 ===
 
 -- === ENTRY: 27743 ===
--- generated: 24fb17323b67
+-- generated: 9b2b873b227f
 NS.RegisterNamedMob(27743, {
     name = "Infinite Hunter",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -377,7 +369,6 @@ NS.RegisterNamedMob(27743, {
         { "Location", "Culling of Stratholme" },
     },
     summary = [=[Infinite Hunters are infinite dragonspawn located in the Culling of Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52635,
@@ -396,7 +387,7 @@ NS.RegisterNamedMob(27743, {
 -- === END: 27743 ===
 
 -- === ENTRY: 32273 ===
--- generated: 9b6b9dad68ce
+-- generated: 0d85026dc71b
 NS.RegisterNamedMob(32273, {
     name = "Infinite Corruptor",
     subtitle = "Dragonspawn · Infinite dragonflight",
@@ -417,7 +408,6 @@ NS.RegisterNamedMob(32273, {
 
         He is only present in heroic mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60588,
@@ -463,7 +453,7 @@ NS.RegisterNamedMob(32273, {
 -- === END: 32273 ===
 
 -- === ENTRY: 26533 ===
--- generated: e35037b9bf2a
+-- generated: 201a8141deab
 NS.RegisterNamedMob(26533, {
     name = "Mal'Ganis (tactics)",
     subtitle = "Nathrezim",
@@ -477,7 +467,6 @@ NS.RegisterNamedMob(26533, {
         { "Status", "Defeatable" },
     },
     summary = [=[Mal'Ganis is the last boss of the Culling of Stratholme instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sleep",
@@ -555,7 +544,7 @@ NS.RegisterNamedMob(26533, {
 -- === END: 26533 ===
 
 -- === ENTRY: 27736 ===
--- generated: 1614d3134f17
+-- generated: 5b7e82f42faf
 NS.RegisterNamedMob(27736, {
     name = "Patchwork Construct",
     subtitle = "Abomination · Scourge",
@@ -570,7 +559,6 @@ NS.RegisterNamedMob(27736, {
         { "Status", "Killable" },
     },
     summary = [=[Patchwork Constructs are abominations located in the Culling of Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58808,
@@ -586,7 +574,7 @@ NS.RegisterNamedMob(27736, {
 -- === END: 27736 ===
 
 -- === ENTRY: 28201 ===
--- generated: e4cca6300733
+-- generated: fcb4539ce0c7
 NS.RegisterNamedMob(28201, {
     name = "Bile Golem",
     subtitle = "Abomination · Scourge",
@@ -606,7 +594,6 @@ NS.RegisterNamedMob(28201, {
 
         They are also found in The Deaths of Chromie and drop Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58810,
@@ -622,7 +609,7 @@ NS.RegisterNamedMob(28201, {
 -- === END: 28201 ===
 
 -- === ENTRY: 27731 ===
--- generated: 5d597b9d99fd
+-- generated: 9c3432754d73
 NS.RegisterNamedMob(27731, {
     name = "Acolyte",
     subtitle = "Human · Cult of the Damned",
@@ -636,7 +623,6 @@ NS.RegisterNamedMob(27731, {
         { "Location", "Culling of Stratholme" },
     },
     summary = [=[Acolytes can be found in the Culling of Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20828,
@@ -745,7 +731,7 @@ NS.RegisterNamedMob("stratholme_citizen", {
 -- === END: stratholme_citizen ===
 
 -- === ENTRY: 177592 ===
--- generated: 3881511a0e07
+-- generated: 755988d3b889
 NS.RegisterNamedMob(177592, {
     name = "Silver Hand Betrayer",
     subtitle = "Human · Knights of the Silver Hand",
@@ -764,7 +750,6 @@ NS.RegisterNamedMob(177592, {
 
         In the corrupted memories of Uther the Lightbringer, they are followers of Arthas Menethil who torched the city on his orders when he started his purge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184048,
@@ -915,7 +900,7 @@ NS.RegisterNamedMob("stratholme_resident", {
 -- === END: stratholme_resident ===
 
 -- === ENTRY: 205958 ===
--- generated: 71e97b5852a1
+-- generated: 36f349eb0985
 NS.RegisterNamedMob(205958, {
     name = "Zombie Horror",
     subtitle = "Plague eruptor",
@@ -931,7 +916,6 @@ NS.RegisterNamedMob(205958, {
     summary = [=[
         Zombie Horrors are plague eruptors found in the Beta and Gamma difficulties of the Titan Rune version of the Culling of Stratholme dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394608,

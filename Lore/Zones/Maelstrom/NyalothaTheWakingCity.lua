@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 162432 ===
--- generated: 1f34f4fb92c3
+-- generated: 65fef192c2f3
 NS.RegisterNamedMob(162432, {
     name = "Awakened Terror",
     subtitle = "Voidwraith · Black Empire",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(162432, {
         { "Status", "Killable" },
     },
     summary = [=[Awakened Terrors are voidwraiths located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316211,
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(162432, {
 -- === END: 162432 ===
 
 -- === ENTRY: 163841 ===
--- generated: 831e912c92fd
+-- generated: 65128389e30a
 NS.RegisterNamedMob(163841, {
     name = "Amalgamation of Flesh (Ny'alotha, the Waking City)",
     subtitle = "Fleshbeast · Black Empire",
@@ -50,7 +49,6 @@ NS.RegisterNamedMob(163841, {
         { "Status", "Killable" },
     },
     summary = [=[Amalgamations of Flesh are fleshbeasts located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307042,
@@ -83,7 +81,7 @@ NS.RegisterNamedMob(163841, {
 -- === END: 163841 ===
 
 -- === ENTRY: 162303 ===
--- generated: d6acca9128a9
+-- generated: e8bb62469ddc
 NS.RegisterNamedMob(162303, {
     name = "Aqir Swarmkeeper",
     subtitle = "Aqir caster · Black Empire",
@@ -98,7 +96,6 @@ NS.RegisterNamedMob(162303, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Swarmkeepers are aqir casters located in Ny'alotha in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316663,
@@ -131,7 +128,7 @@ NS.RegisterNamedMob(162303, {
 -- === END: 162303 ===
 
 -- === ENTRY: 162305 ===
--- generated: 6924287931ff
+-- generated: 46687d7eb099
 NS.RegisterNamedMob(162305, {
     name = "Aqir Heartpiercer",
     subtitle = "Aqir drone · Black Empire",
@@ -146,7 +143,6 @@ NS.RegisterNamedMob(162305, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Heartpiercers are aqir drones located in Ny'alotha in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316496,
@@ -167,7 +163,7 @@ NS.RegisterNamedMob(162305, {
 -- === END: 162305 ===
 
 -- === ENTRY: 157256 ===
--- generated: c6b8b120224d
+-- generated: 6df10f108605
 NS.RegisterNamedMob(157256, {
     name = "Aqir Darter",
     subtitle = "Aqir drone · Black Empire",
@@ -182,7 +178,6 @@ NS.RegisterNamedMob(157256, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Darters are aqir drones located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307217,
@@ -208,7 +203,7 @@ NS.RegisterNamedMob(157256, {
 -- === END: 157256 ===
 
 -- === ENTRY: 157255 ===
--- generated: 604aad56fb23
+-- generated: dd94d1dd3567
 NS.RegisterNamedMob(157255, {
     name = "Aqir Drone",
     subtitle = "Aqir drone · Black Empire",
@@ -224,7 +219,6 @@ NS.RegisterNamedMob(157255, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Drones are aqir drones located in Ny'alotha in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307637,
@@ -279,7 +273,7 @@ NS.RegisterNamedMob(157255, {
 -- === END: 157255 ===
 
 -- === ENTRY: 161217 ===
--- generated: b7741abfb97f
+-- generated: 80e1c566a187
 NS.RegisterNamedMob(161217, {
     name = "Aqir Skitterer",
     subtitle = "Aqir scarab · Black Empire",
@@ -294,7 +288,6 @@ NS.RegisterNamedMob(161217, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Skitterers are aqir scarabs located in Ny'alotha and the Hive in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308360,
@@ -313,7 +306,7 @@ NS.RegisterNamedMob(161217, {
 -- === END: 161217 ===
 
 -- === ENTRY: 160291 ===
--- generated: b0a073e5a8e0
+-- generated: 641a0503128d
 NS.RegisterNamedMob(160291, {
     name = "Ashwalker Assassin",
     subtitle = "Blood elf · Black Empire",
@@ -328,7 +321,6 @@ NS.RegisterNamedMob(160291, {
         { "Status", "Killable" },
     },
     summary = [=[Ashwalker Assassins are blood elves located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314373,
@@ -356,7 +348,7 @@ NS.RegisterNamedMob(160291, {
 -- === END: 160291 ===
 
 -- === ENTRY: 158367 ===
--- generated: 85ffe4d7e5b4
+-- generated: f1932207bd3a
 NS.RegisterNamedMob(158367, {
     name = "Basher Tentacle",
     subtitle = "Tentacle · Black Empire",
@@ -371,7 +363,6 @@ NS.RegisterNamedMob(158367, {
         { "Status", "Killable" },
     },
     summary = [=[Basher Tentacles are tentacles located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318714,
@@ -549,7 +540,7 @@ NS.RegisterNamedMob(157439, {
 -- === END: 157439 ===
 
 -- === ENTRY: 161173 ===
--- generated: 513f6e6f92b4
+-- generated: ca2da3e1b0cd
 NS.RegisterNamedMob(161173, {
     name = "Abyssal Watcher",
     subtitle = "Anubisath · Black Empire",
@@ -564,7 +555,6 @@ NS.RegisterNamedMob(161173, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Watchers are anubisaths located in the Terrace of Desolation in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316286,
@@ -663,7 +653,7 @@ NS.RegisterNamedMob(161471, {
 -- === END: 161471 ===
 
 -- === ENTRY: anubisath_sentinel_nyalotha_the_waking_city ===
--- generated: e77bd7dbdfb0
+-- generated: 38bba76c7299
 NS.RegisterNamedMob("anubisath_sentinel_nyalotha_the_waking_city", {
     name = "Anubisath Sentinel (Ny'alotha, the Waking City)",
     subtitle = "Anubisath · Black Empire",
@@ -678,7 +668,6 @@ NS.RegisterNamedMob("anubisath_sentinel_nyalotha_the_waking_city", {
         { "Status", "Killable" },
     },
     summary = [=[Anubisath Sentinels are anubisaths located in the Annex of Prophecy in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316133,
@@ -756,7 +745,7 @@ NS.RegisterNamedMob("anubisath_sentinel_nyalotha_the_waking_city", {
 -- === END: anubisath_sentinel_nyalotha_the_waking_city ===
 
 -- === ENTRY: 159320 ===
--- generated: 65320de39540
+-- generated: 40509be3daf4
 NS.RegisterNamedMob(159320, {
     name = "Amahtet",
     subtitle = "Obsidian destroyer · Black Empire",
@@ -771,7 +760,6 @@ NS.RegisterNamedMob(159320, {
         { "Status", "Killable" },
     },
     summary = [=[Amahtet is an obsidian destroyer located in the Annex of Prophecy in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314909,
@@ -811,7 +799,7 @@ NS.RegisterNamedMob(159320, {
 -- === END: 159320 ===
 
 -- === ENTRY: 161218 ===
--- generated: d7337c3d6c61
+-- generated: 0684fd05729d
 NS.RegisterNamedMob(161218, {
     name = "Aqir Crusher",
     subtitle = "Aqir goliath · Black Empire",
@@ -826,7 +814,6 @@ NS.RegisterNamedMob(161218, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Crushers are aqir goliaths located in the Hive in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313938,
@@ -845,7 +832,7 @@ NS.RegisterNamedMob(161218, {
 -- === END: 161218 ===
 
 -- === ENTRY: 159514 ===
--- generated: 3ca123d6ecd5
+-- generated: 119376a3dcb7
 NS.RegisterNamedMob(159514, {
     name = "Blood of Ny'alotha",
     subtitle = "Ooze · Black Empire",
@@ -860,7 +847,6 @@ NS.RegisterNamedMob(159514, {
         { "Status", "Killable" },
     },
     summary = [=[The Blood of Ny'alotha is a blood oozeling located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317672,
@@ -902,7 +888,7 @@ NS.RegisterNamedMob(159514, {
 -- === END: 159514 ===
 
 -- === ENTRY: 162664 ===
--- generated: ca203ccb4454
+-- generated: cf5b0958b112
 NS.RegisterNamedMob(162664, {
     name = "Aqir Swarmer (Ny'alotha)",
     subtitle = "Aqir scarab · Black Empire",
@@ -917,7 +903,6 @@ NS.RegisterNamedMob(162664, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Swarmers are aqir scarab located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308360,
@@ -941,7 +926,7 @@ NS.RegisterNamedMob(162664, {
 -- === END: 162664 ===
 
 -- === ENTRY: 161229 ===
--- generated: 054552124fe0
+-- generated: 520051a5d520
 NS.RegisterNamedMob(161229, {
     name = "Aqir Venomweaver (Ny'alotha)",
     subtitle = "Aqir caster · Black Empire",
@@ -956,7 +941,6 @@ NS.RegisterNamedMob(161229, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Venomweavers are aqir casters located in the Hive in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -982,7 +966,7 @@ NS.RegisterNamedMob(161229, {
 -- === END: 161229 ===
 
 -- === ENTRY: 161416 ===
--- generated: eae2724ac408
+-- generated: 3de00eb03b82
 NS.RegisterNamedMob(161416, {
     name = "Aqir Shadowcrafter",
     subtitle = "Aqir dominator · Black Empire",
@@ -999,7 +983,6 @@ NS.RegisterNamedMob(161416, {
     summary = [=[
         Aqir Shadowcrafters are aqir dominators located at the Obsidian Overlook in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315013,
@@ -1038,7 +1021,7 @@ NS.RegisterNamedMob(161416, {
 -- === END: 161416 ===
 
 -- === ENTRY: 158375 ===
--- generated: 2e2df4ab5870
+-- generated: 7b503a353f94
 NS.RegisterNamedMob(158375, {
     name = "Corruptor Tentacle (Ny'alotha, the Waking City)",
     subtitle = "Eye stalk · Black Empire",
@@ -1053,7 +1036,6 @@ NS.RegisterNamedMob(158375, {
         { "Status", "Killable" },
     },
     summary = [=[Corruptor Tentacles are eye stalks located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313400,
@@ -1090,7 +1072,7 @@ NS.RegisterNamedMob(158375, {
 -- === END: 158375 ===
 
 -- === ENTRY: 161573 ===
--- generated: e62f18515402
+-- generated: e5c68bec8848
 NS.RegisterNamedMob(161573, {
     name = "Disciple of the Prophet",
     subtitle = "Aqir caster · Black Empire",
@@ -1108,7 +1090,6 @@ NS.RegisterNamedMob(161573, {
     summary = [=[
         Disciples of the Prophet are aqir casters located in the Annex of Prophecy in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316623,
@@ -1129,7 +1110,7 @@ NS.RegisterNamedMob(161573, {
 -- === END: 161573 ===
 
 -- === ENTRY: 156650 ===
--- generated: b96c0cc778e1
+-- generated: 2863d0c8fc00
 NS.RegisterNamedMob(156650, {
     name = "Dark Manifestation (Ny'alotha)",
     subtitle = "Voidwalker",
@@ -1143,7 +1124,6 @@ NS.RegisterNamedMob(156650, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Manifestations are voidwalkers located in Obsidian Overlook in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305675,
@@ -1190,7 +1170,7 @@ NS.RegisterNamedMob(156650, {
 -- === END: 156650 ===
 
 -- === ENTRY: 160663 ===
--- generated: e3bf2733ccf6
+-- generated: e313e10cecce
 NS.RegisterNamedMob(160663, {
     name = "Essence of Nightmare (Ny'alotha)",
     subtitle = "Black Empire, Emerald Nightmare",
@@ -1202,7 +1182,6 @@ NS.RegisterNamedMob(160663, {
         { "Location", "Ny'alotha, the Waking City" },
     },
     summary = [=[Essences of Nightmare are located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312750,
@@ -1324,7 +1303,7 @@ NS.RegisterNamedMob(156980, {
 -- === END: 156980 ===
 
 -- === ENTRY: 161312 ===
--- generated: a2c02c804ad4
+-- generated: 443f2334fc4e
 NS.RegisterNamedMob(161312, {
     name = "Crushing Tendril",
     subtitle = "Tentacle · Black Empire",
@@ -1341,7 +1320,6 @@ NS.RegisterNamedMob(161312, {
     summary = [=[
         Crushing Tendrals are tentacles located in the Maw of Gor'ma in Ny'alotha, the Waking City. They will wait underground and burst forth when approached.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314326,
@@ -1355,7 +1333,7 @@ NS.RegisterNamedMob(161312, {
 -- === END: 161312 ===
 
 -- === ENTRY: 159417 ===
--- generated: f76eb9bb5661
+-- generated: 9c3e70f1cd87
 NS.RegisterNamedMob(159417, {
     name = "Demented Knife-Twister",
     subtitle = "Gnome · Black Empire",
@@ -1372,7 +1350,6 @@ NS.RegisterNamedMob(159417, {
     summary = [=[
         Demented Knife-Twisters are gnomes located in Ny'alotha in Ny'alotha, the Waking City. They are stealthed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310834,
@@ -1418,7 +1395,7 @@ NS.RegisterNamedMob(159417, {
 -- === END: 159417 ===
 
 -- === ENTRY: 158327 ===
--- generated: 5e2206c92dcd
+-- generated: 3b09c6c66b29
 NS.RegisterNamedMob(158327, {
     name = "Crackling Shard (Ny'alotha, the Waking City)",
     subtitle = "Black Empire",
@@ -1432,7 +1409,6 @@ NS.RegisterNamedMob(158327, {
     summary = [=[
         Crackling Shards are summoned from Molten Pools during the Maut encounter in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313175,
@@ -1451,7 +1427,7 @@ NS.RegisterNamedMob(158327, {
 -- === END: 158327 ===
 
 -- === ENTRY: 161286 ===
--- generated: 6a68ea62d9ab
+-- generated: e91157a0dda7
 NS.RegisterNamedMob(161286, {
     name = "Dark Ritualist (Ny'alotha, the Waking City)",
     subtitle = "Named Creature",
@@ -1463,7 +1439,6 @@ NS.RegisterNamedMob(161286, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Ritualists are humans and orcs located in the Ritual Chamber in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311091,
@@ -1489,7 +1464,7 @@ NS.RegisterNamedMob(161286, {
 -- === END: 161286 ===
 
 -- === ENTRY: 162828 ===
--- generated: 7263bbf987c9
+-- generated: dbf1e3d17027
 NS.RegisterNamedMob(162828, {
     name = "Corrosive Digester",
     subtitle = "Fleshbeast · Black Empire",
@@ -1504,7 +1479,6 @@ NS.RegisterNamedMob(162828, {
         { "Status", "Killable" },
     },
     summary = [=[Corrosive Digesters are fleshbeasts located in the Maw of Gor'ma in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316959,
@@ -1530,7 +1504,7 @@ NS.RegisterNamedMob(162828, {
 -- === END: 162828 ===
 
 -- === ENTRY: 162331 ===
--- generated: c33914b30564
+-- generated: 598362c3463b
 NS.RegisterNamedMob(162331, {
     name = "Corrupted Neuron",
     subtitle = "Black Empire",
@@ -1542,7 +1516,6 @@ NS.RegisterNamedMob(162331, {
         { "Location", "Ny'alotha, the Waking City" },
     },
     summary = [=[Corrupted Neurons are located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309991,
@@ -1558,7 +1531,7 @@ NS.RegisterNamedMob(162331, {
 -- === END: 162331 ===
 
 -- === ENTRY: 159768 ===
--- generated: f0c8c2073296
+-- generated: 0865243a751c
 NS.RegisterNamedMob(159768, {
     name = "Deresh of the Nothingness",
     subtitle = "Aqir dominator · Black Empire",
@@ -1573,7 +1546,6 @@ NS.RegisterNamedMob(159768, {
         { "Status", "Killable" },
     },
     summary = [=[Deresh of the Nothingness is an aqir dominator located in Ny'alotha in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311378,
@@ -1606,7 +1578,7 @@ NS.RegisterNamedMob(159768, {
 -- === END: 159768 ===
 
 -- === ENTRY: 163712 ===
--- generated: 15d37d23f15e
+-- generated: 18583583e1d8
 NS.RegisterNamedMob(163712, {
     name = "Dying Voidspawn",
     subtitle = "Fleshbeast · Black Empire",
@@ -1623,7 +1595,6 @@ NS.RegisterNamedMob(163712, {
     summary = [=[
         Dying Voidspawn are fleshbeasts summoned by Umbral Gatekeepers in the Annex of Prophecy in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308360,
@@ -1647,7 +1618,7 @@ NS.RegisterNamedMob(163712, {
 -- === END: 163712 ===
 
 -- === ENTRY: 161251 ===
--- generated: de7cb4975110
+-- generated: 8b18bb883b5a
 NS.RegisterNamedMob(161251, {
     name = "Cultist Sycophant",
     subtitle = "Human · Black Empire",
@@ -1662,7 +1633,6 @@ NS.RegisterNamedMob(161251, {
         { "Status", "Killable" },
     },
     summary = [=[Cultist Sycophants are humans located in the Ritual Chamber in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313994,
@@ -1681,7 +1651,7 @@ NS.RegisterNamedMob(161251, {
 -- === END: 161251 ===
 
 -- === ENTRY: 157365 ===
--- generated: bded2c306ed0
+-- generated: 0fbb6e3bb06b
 NS.RegisterNamedMob(157365, {
     name = "Crackling Stalker",
     subtitle = "Air elemental",
@@ -1694,7 +1664,6 @@ NS.RegisterNamedMob(157365, {
         { "Location", "Ny'alotha, the Waking City" },
     },
     summary = [=[Crackling Stalkers are air elementals located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309439,
@@ -1710,7 +1679,7 @@ NS.RegisterNamedMob(157365, {
 -- === END: 157365 ===
 
 -- === ENTRY: 161745 ===
--- generated: 0c6769afca2e
+-- generated: 998b820cdd0e
 NS.RegisterNamedMob(161745, {
     name = "Hepthys",
     subtitle = "Obsidian destroyer · Black Empire",
@@ -1725,7 +1694,6 @@ NS.RegisterNamedMob(161745, {
         { "Status", "Killable" },
     },
     summary = [=[Hepthys is an obsidian destroyer located in the Annex of Prophecy in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314909,
@@ -1765,7 +1733,7 @@ NS.RegisterNamedMob(161745, {
 -- === END: 161745 ===
 
 -- === ENTRY: evolved_specimen ===
--- generated: 60983b78eb37
+-- generated: 626c64c4fba6
 NS.RegisterNamedMob("evolved_specimen", {
     name = "Evolved Specimen",
     subtitle = "Fleshbeast · Black Empire",
@@ -1780,7 +1748,6 @@ NS.RegisterNamedMob("evolved_specimen", {
         { "Status", "Killable" },
     },
     summary = [=[Evolved Specimens are fleshbeasts located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315041,
@@ -1800,7 +1767,7 @@ NS.RegisterNamedMob("evolved_specimen", {
 -- === END: evolved_specimen ===
 
 -- === ENTRY: 162718 ===
--- generated: 7bc47f72ace9
+-- generated: c2e498287a0b
 NS.RegisterNamedMob(162718, {
     name = "Iron-Willed Enforcer",
     subtitle = "Cult of the Void, Black Empire",
@@ -1816,7 +1783,6 @@ NS.RegisterNamedMob(162718, {
     summary = [=[
         Iron-Willed Enforcers are Kul Tiran humans and tauren located in the Twilight Landing in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315932,
@@ -1912,7 +1878,7 @@ NS.RegisterNamedMob(157253, {
 -- === END: 157253 ===
 
 -- === ENTRY: 159224 ===
--- generated: 9cc094f63a2b
+-- generated: 8065f0530e1c
 NS.RegisterNamedMob(159224, {
     name = "Gryth'ax the Executioner",
     subtitle = "C'Thrax · Black Empire",
@@ -1929,7 +1895,6 @@ NS.RegisterNamedMob(159224, {
     summary = [=[
         Gryth'ax the Executioner is a C'Thrax located in the Annex of Prophecy in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314847,
@@ -1966,7 +1931,7 @@ NS.RegisterNamedMob(159224, {
 -- === END: 159224 ===
 
 -- === ENTRY: 157612 ===
--- generated: 59fb51e2ad2f
+-- generated: 87720e1a9661
 NS.RegisterNamedMob(157612, {
     name = "Eye of Drest'agath",
     subtitle = "Tentacle · Black Empire",
@@ -1983,7 +1948,6 @@ NS.RegisterNamedMob(157612, {
     summary = [=[
         Eyes of Drest'agath are tentacles located next to Drest'agath in the Warren of Decay in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308953,
@@ -2020,7 +1984,7 @@ NS.RegisterNamedMob(157612, {
 -- === END: 157612 ===
 
 -- === ENTRY: 162715 ===
--- generated: 6cef2801f771
+-- generated: 8d01f322249f
 NS.RegisterNamedMob(162715, {
     name = "Fanatical Cultist",
     subtitle = "Cult of the Void",
@@ -2036,7 +2000,6 @@ NS.RegisterNamedMob(162715, {
     summary = [=[
         Fanatical Cultists are humans and orcs located in the Twilight Landing in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307729,
@@ -2052,7 +2015,7 @@ NS.RegisterNamedMob(162715, {
 -- === END: 162715 ===
 
 -- === ENTRY: 159490 ===
--- generated: 8b2d516cf181
+-- generated: 57013490fabc
 NS.RegisterNamedMob(159490, {
     name = "Glyphed Obelisk",
     subtitle = "Named Creature",
@@ -2064,7 +2027,6 @@ NS.RegisterNamedMob(159490, {
         { "Status", "Killable" },
     },
     summary = [=[Glyphed Obelisks are located in Ny'alotha, the Waking City. They buff nearby allies.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310959,
@@ -2078,7 +2040,7 @@ NS.RegisterNamedMob(159490, {
 -- === END: 159490 ===
 
 -- === ENTRY: 159764 ===
--- generated: c96d4150642b
+-- generated: db3043c7a8e5
 NS.RegisterNamedMob(159764, {
     name = "Jesh'ra",
     subtitle = "N'raqi · Black Empire",
@@ -2095,7 +2057,6 @@ NS.RegisterNamedMob(159764, {
     summary = [=[
         Jesh'ra is a n'raqi located in Ny'alotha in Ny'alotha, the Waking City. Jesh'ra drops 200 Corrupted Mementos per week when killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311552,
@@ -2144,7 +2105,7 @@ NS.RegisterNamedMob(157486, {
 -- === END: 157486 ===
 
 -- === ENTRY: 157442 ===
--- generated: d844f2fe6fbd
+-- generated: b90399c7e4e2
 NS.RegisterNamedMob(157442, {
     name = "Gaze of Madness",
     subtitle = "Eye stalk · Black Empire",
@@ -2159,7 +2120,6 @@ NS.RegisterNamedMob(157442, {
         { "Status", "Killable" },
     },
     summary = [=[Gaze of Madness is an eye stalk located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307011,
@@ -2180,7 +2140,7 @@ NS.RegisterNamedMob(157442, {
 -- === END: 157442 ===
 
 -- === ENTRY: 160183 ===
--- generated: 65e6317dcf5a
+-- generated: 97ad0dff53b5
 NS.RegisterNamedMob(160183, {
     name = "Fanatical Lackey",
     subtitle = "Black Empire",
@@ -2193,7 +2153,6 @@ NS.RegisterNamedMob(160183, {
         { "Status", "Killable" },
     },
     summary = [=[Fanatical Lackeys are goblins and gnomes located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311073,
@@ -2207,7 +2166,7 @@ NS.RegisterNamedMob(160183, {
 -- === END: 160183 ===
 
 -- === ENTRY: 159578 ===
--- generated: 779764ca0a3c
+-- generated: 96685603d90d
 NS.RegisterNamedMob(159578, {
     name = "Exposed Synapse",
     subtitle = "Tentacle · Black Empire",
@@ -2222,7 +2181,6 @@ NS.RegisterNamedMob(159578, {
         { "Status", "Killable" },
     },
     summary = [=[Exposed Synapses are tentacles located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318769,
@@ -2250,7 +2208,7 @@ NS.RegisterNamedMob(159578, {
 -- === END: 159578 ===
 
 -- === ENTRY: 159510 ===
--- generated: 5c4e570254a1
+-- generated: 3f4a99ad2420
 NS.RegisterNamedMob(159510, {
     name = "Eye of the Depths",
     subtitle = "Eye · Black Empire",
@@ -2268,7 +2226,6 @@ NS.RegisterNamedMob(159510, {
     summary = [=[
         Eyes of the Depths are eyes located in the Annex of Prophecy, Ny'alotha, and Maw of Gor'ma in Ny'alotha, the Waking City. When they spot enemies, they will attempt to transform into a Sightless Watcher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311928,
@@ -2311,7 +2268,7 @@ NS.RegisterNamedMob(159510, {
 -- === END: 159510 ===
 
 -- === ENTRY: 160990 ===
--- generated: f14d2b69214e
+-- generated: a70614e27c0c
 NS.RegisterNamedMob(160990, {
     name = "Image of Absolution",
     subtitle = "Aqir · Black Empire",
@@ -2326,7 +2283,6 @@ NS.RegisterNamedMob(160990, {
         { "Location", "Ny'alotha, the Waking City" },
     },
     summary = [=[Images of Absolution are aqir projections located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313208,
@@ -2340,7 +2296,7 @@ NS.RegisterNamedMob(160990, {
 -- === END: 160990 ===
 
 -- === ENTRY: 161334 ===
--- generated: e84628876a99
+-- generated: f4edcd3fb82c
 NS.RegisterNamedMob(161334, {
     name = "Gnashing Terror",
     subtitle = "Tentacle · Black Empire",
@@ -2357,7 +2313,6 @@ NS.RegisterNamedMob(161334, {
     summary = [=[
         Gnashing Terrors are tentacles located in the Maw of Gor'ma in Ny'alotha, the Waking City. They will wait underground and burst forth when approached.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314195,
@@ -2394,7 +2349,7 @@ NS.RegisterNamedMob(163109, {
 -- === END: 163109 ===
 
 -- === ENTRY: 159321 ===
--- generated: a1422e9d4265
+-- generated: 1c38d3e126ca
 NS.RegisterNamedMob(159321, {
     name = "Khateph",
     subtitle = "Obsidian destroyer · Black Empire",
@@ -2409,7 +2364,6 @@ NS.RegisterNamedMob(159321, {
         { "Status", "Killable" },
     },
     summary = [=[Khateph is an obsidian destroyer located at the Annex of Prophecy in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314909,
@@ -2593,7 +2547,7 @@ NS.RegisterNamedMob(156523, {
 -- === END: 156523 ===
 
 -- === ENTRY: 158376 ===
--- generated: 0b434d1ba533
+-- generated: cc8af069c3dd
 NS.RegisterNamedMob(158376, {
     name = "Psychus",
     subtitle = "C'Thrax · Black Empire",
@@ -2612,7 +2566,6 @@ NS.RegisterNamedMob(158376, {
 
         Psychus has the same C'Thrax-like model as the Fury of N'Zoth fought in the preceding Carapace of N'Zoth encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316711,
@@ -2663,7 +2616,7 @@ NS.RegisterNamedMob(158376, {
 -- === END: 158376 ===
 
 -- === ENTRY: 157461 ===
--- generated: 52f2075f06de
+-- generated: a1bfc202ab83
 NS.RegisterNamedMob(157461, {
     name = "Mycelial Cyst",
     subtitle = "Black Empire",
@@ -2677,7 +2630,6 @@ NS.RegisterNamedMob(157461, {
         { "Status", "Killable" },
     },
     summary = [=[Mycelial Cysts are located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317164,
@@ -2700,7 +2652,7 @@ NS.RegisterNamedMob(157461, {
 -- === END: 157461 ===
 
 -- === ENTRY: 157452 ===
--- generated: 24e76ed08257
+-- generated: 9a336be983e6
 NS.RegisterNamedMob(157452, {
     name = "Nightmare Antigen",
     subtitle = "Fleshbeast · Black Empire",
@@ -2715,7 +2667,6 @@ NS.RegisterNamedMob(157452, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Antigens are fleshbeasts located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307042,
@@ -2743,7 +2694,7 @@ NS.RegisterNamedMob(157452, {
 -- === END: 157452 ===
 
 -- === ENTRY: 159312 ===
--- generated: 71ae0ae0a851
+-- generated: f85c9083e6ab
 NS.RegisterNamedMob(159312, {
     name = "Living Blood (Ny'alotha, the Waking City)",
     subtitle = "Ooze · Black Empire",
@@ -2760,7 +2711,6 @@ NS.RegisterNamedMob(159312, {
     summary = [=[
         Living Blood are oozelings located in the Maw of Gor'ma and Spawning Pit in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314400,
@@ -2783,7 +2733,7 @@ NS.RegisterNamedMob(159312, {
 -- === END: 159312 ===
 
 -- === ENTRY: 158343 ===
--- generated: ae2f3afb3147
+-- generated: 30b137feab29
 NS.RegisterNamedMob(158343, {
     name = "Organ of Corruption",
     subtitle = "Black Empire",
@@ -2795,7 +2745,6 @@ NS.RegisterNamedMob(158343, {
         { "Location", "Ny'alotha, the Waking City" },
     },
     summary = [=[The Organ of Corruption is located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310788,
@@ -2811,7 +2760,7 @@ NS.RegisterNamedMob(158343, {
 -- === END: 158343 ===
 
 -- === ENTRY: 163947 ===
--- generated: 68eef492ddf5
+-- generated: 9f0d0beeb699
 NS.RegisterNamedMob(163947, {
     name = "Psychophage",
     subtitle = "Fleshbeast · Black Empire",
@@ -2827,7 +2776,6 @@ NS.RegisterNamedMob(163947, {
         { "Status", "Killable" },
     },
     summary = [=[Psychophages are fleshbeasts located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318771,
@@ -2850,7 +2798,7 @@ NS.RegisterNamedMob(163947, {
 -- === END: 163947 ===
 
 -- === ENTRY: 159425 ===
--- generated: 5cc09160fb45
+-- generated: bb3dd401e2ad
 NS.RegisterNamedMob(159425, {
     name = "Occult Shadowmender",
     subtitle = "Black Empire",
@@ -2865,7 +2813,6 @@ NS.RegisterNamedMob(159425, {
     summary = [=[
         Occult Shadowmenders are night elves and nightborne located in the Annex of Prophecy in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310845,
@@ -2907,7 +2854,7 @@ NS.RegisterNamedMob(159425, {
 -- === END: 159425 ===
 
 -- === ENTRY: 157613 ===
--- generated: 1299147515cf
+-- generated: 1e8d711ae9b6
 NS.RegisterNamedMob(157613, {
     name = "Maw of Drest'agath",
     subtitle = "Tentacle · Black Empire",
@@ -2922,7 +2869,6 @@ NS.RegisterNamedMob(157613, {
         { "Status", "Killable" },
     },
     summary = [=[Maws of Drest'agath are tentacles located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310580,
@@ -2971,7 +2917,7 @@ NS.RegisterNamedMob(157613, {
 -- === END: 157613 ===
 
 -- === ENTRY: 160937 ===
--- generated: 4de1d0b21f19
+-- generated: 761b20c60d4d
 NS.RegisterNamedMob(160937, {
     name = "Night Terror (Ny'alotha)",
     subtitle = "Haunt · Black Empire, Emerald Nightmare",
@@ -2986,7 +2932,6 @@ NS.RegisterNamedMob(160937, {
         { "Status", "Killable" },
     },
     summary = [=[Night Terrors are haunts located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316913,
@@ -3002,7 +2947,7 @@ NS.RegisterNamedMob(160937, {
 -- === END: 160937 ===
 
 -- === ENTRY: 159767 ===
--- generated: b275d8a0ac43
+-- generated: cd30180b0d76
 NS.RegisterNamedMob(159767, {
     name = "Sanguimar",
     subtitle = "Blood elemental",
@@ -3018,7 +2963,6 @@ NS.RegisterNamedMob(159767, {
     summary = [=[
         Sanguimar is a blood elemental located in the Maw of Gor'ma in Ny'alotha, the Waking City. It patrols up and down the walkway of the maw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311508,
@@ -3046,7 +2990,7 @@ NS.RegisterNamedMob(159767, {
 -- === END: 159767 ===
 
 -- === ENTRY: 159305 ===
--- generated: a0cceda136b0
+-- generated: 77c151e71468
 NS.RegisterNamedMob(159305, {
     name = "Maddened Conscript",
     subtitle = "Black Empire",
@@ -3061,7 +3005,6 @@ NS.RegisterNamedMob(159305, {
     summary = [=[
         Maddened Conscripts are Kul Tiran humans and tauren located in the Annex of Prophecy and Ny'alotha in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311084,
@@ -3095,7 +3038,7 @@ NS.RegisterNamedMob(159305, {
 -- === END: 159305 ===
 
 -- === ENTRY: 158041 ===
--- generated: e1257b689374
+-- generated: 22454c06ceba
 NS.RegisterNamedMob(158041, {
     name = "N'Zoth the Corruptor",
     subtitle = "Old God",
@@ -3110,7 +3053,6 @@ NS.RegisterNamedMob(158041, {
     summary = [=[
         N'Zoth the Corruptor is the final boss of Ny'alotha, the Waking City and of the expansion. Fought in the Locus of Infinite Truths inside N'Zoth's body, the encounter takes place across two realms: players need to contend with N'Zoth's tentacles in the physical realm, and also periodically shift into the Old God's mind and brave the visions he presents in order to allow them to inflict enough damage on his body for Magni Bronzebeard and MOTHER to finish him off with the Forge of Origination. Throughout the encounter, players need to preserve their Sanity, avoiding abilities that drain it and refilling it when necessary with the Heart of Azeroth, to avoid being mind-controlled.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308997,
@@ -3522,7 +3464,7 @@ NS.RegisterNamedMob(156866, {
 -- === END: 156866 ===
 
 -- === ENTRY: 161746 ===
--- generated: 33ed8c80d384
+-- generated: b7abe00a4641
 NS.RegisterNamedMob(161746, {
     name = "Ossirat",
     subtitle = "Obsidian destroyer · Black Empire",
@@ -3537,7 +3479,6 @@ NS.RegisterNamedMob(161746, {
         { "Status", "Killable" },
     },
     summary = [=[Ossirat is an obsidian destroyer located in the Annex of Prophecy in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314909,
@@ -3600,7 +3541,7 @@ NS.RegisterNamedMob(162159, {
 -- === END: 162159 ===
 
 -- === ENTRY: 163708 ===
--- generated: 7a669bf76b5b
+-- generated: fbca96768af4
 NS.RegisterNamedMob(163708, {
     name = "Umbral Gatekeeper",
     subtitle = "N'raqi · Black Empire",
@@ -3615,7 +3556,6 @@ NS.RegisterNamedMob(163708, {
         { "Status", "Killable" },
     },
     summary = [=[Umbral Gatekeepers are n'raqi located in the Annex of Prophecy in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318534,
@@ -3629,7 +3569,7 @@ NS.RegisterNamedMob(163708, {
 -- === END: 163708 ===
 
 -- === ENTRY: 157450 ===
--- generated: ae013bf855b0
+-- generated: a41e23165529
 NS.RegisterNamedMob(157450, {
     name = "Spellbound Ritualist",
     subtitle = "Cult of the Void, Black Empire",
@@ -3645,7 +3585,6 @@ NS.RegisterNamedMob(157450, {
     summary = [=[
         Spellbound Ritualists are night elves and jungle trolls located in the Twilight Landing in Ny'alotha, the Waking City. Some of them are transformed into Void Ascendants by Vexiona.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316009,
@@ -3677,7 +3616,7 @@ NS.RegisterNamedMob(157450, {
 -- === END: 157450 ===
 
 -- === ENTRY: 160249 ===
--- generated: acb3987b7893
+-- generated: 1b9157b9efa3
 NS.RegisterNamedMob(160249, {
     name = "Spike Tentacle",
     subtitle = "Tentacle · Black Empire",
@@ -3692,7 +3631,6 @@ NS.RegisterNamedMob(160249, {
         { "Status", "Killable" },
     },
     summary = [=[Spike Tentacles are tentacles located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64238,
@@ -3725,7 +3663,7 @@ NS.RegisterNamedMob(160249, {
 -- === END: 160249 ===
 
 -- === ENTRY: 162933 ===
--- generated: b4ccf689a31b
+-- generated: 621fd15d0653
 NS.RegisterNamedMob(162933, {
     name = "Thought Harvester",
     subtitle = "N'raqi · Black Empire",
@@ -3740,7 +3678,6 @@ NS.RegisterNamedMob(162933, {
         { "Status", "Killable" },
     },
     summary = [=[Thought Harvester is a n'raqi located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64238,
@@ -3768,7 +3705,7 @@ NS.RegisterNamedMob(162933, {
 -- === END: 162933 ===
 
 -- === ENTRY: 162717 ===
--- generated: 204acd655ac8
+-- generated: 72a9b1c5a99a
 NS.RegisterNamedMob(162717, {
     name = "Sinister Soulcarver",
     subtitle = "Cult of the Void, Black Empire",
@@ -3784,7 +3721,6 @@ NS.RegisterNamedMob(162717, {
     summary = [=[
         Sinister Soulcarvers are goblins and gnomes located in the Twilight Landing in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307396,
@@ -3800,7 +3736,7 @@ NS.RegisterNamedMob(162717, {
 -- === END: 162717 ===
 
 -- === ENTRY: 160182 ===
--- generated: 110575018cfd
+-- generated: 0543e4436099
 NS.RegisterNamedMob(160182, {
     name = "Void Initiate (Ny'alotha, the Waking City)",
     subtitle = "Black Empire",
@@ -3815,7 +3751,6 @@ NS.RegisterNamedMob(160182, {
     summary = [=[
         Fanatical Initiates are humans and orcs located in the Annex of Prophecy and Ny'alotha in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311073,
@@ -3839,7 +3774,7 @@ NS.RegisterNamedMob(160182, {
 -- === END: 160182 ===
 
 -- === ENTRY: 161335 ===
--- generated: 47435d104fd8
+-- generated: 081f0c56e1a3
 NS.RegisterNamedMob(161335, {
     name = "Void Horror (Ny'alotha, the Waking City)",
     subtitle = "Eye stalk · Black Empire",
@@ -3856,7 +3791,6 @@ NS.RegisterNamedMob(161335, {
     summary = [=[
         Void Horrors are eye stalks located in the Maw of Gor'ma in Ny'alotha, the Waking City. They will wait underground and burst forth when approached.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314188,
@@ -3872,7 +3806,7 @@ NS.RegisterNamedMob(161335, {
 -- === END: 161335 ===
 
 -- === ENTRY: 163690 ===
--- generated: f3187ace6e74
+-- generated: 0794f0d69dac
 NS.RegisterNamedMob(163690, {
     name = "Shath'Yar Scribe",
     subtitle = "Black Empire",
@@ -3887,7 +3821,6 @@ NS.RegisterNamedMob(163690, {
     summary = [=[
         Shath'Yar Scribes are night elves and jungle trolls located in the Annex of Prophecy in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318409,
@@ -4031,7 +3964,7 @@ NS.RegisterNamedMob(157238, {
 -- === END: 157238 ===
 
 -- === ENTRY: 157614 ===
--- generated: ace6608fded1
+-- generated: 76b1ff24daaf
 NS.RegisterNamedMob(157614, {
     name = "Tentacle of Drest'agath",
     subtitle = "Tentacle · Black Empire",
@@ -4046,7 +3979,6 @@ NS.RegisterNamedMob(157614, {
         { "Status", "Killable" },
     },
     summary = [=[Tentacles of Drest'agath are tentacles located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 310614,
@@ -4216,7 +4148,7 @@ NS.RegisterNamedMob(157354, {
 -- === END: 157354 ===
 
 -- === ENTRY: 157475 ===
--- generated: ee3719c0e886
+-- generated: be5e5fc3dc09
 NS.RegisterNamedMob(157475, {
     name = "Synthesis Growth",
     subtitle = "Black Empire",
@@ -4230,7 +4162,6 @@ NS.RegisterNamedMob(157475, {
         { "Status", "Killable" },
     },
     summary = [=[Synthesis Growths are located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307071,
@@ -4250,7 +4181,7 @@ NS.RegisterNamedMob(157475, {
 -- === END: 157475 ===
 
 -- === ENTRY: 157467 ===
--- generated: 55135e072431
+-- generated: 9599e6dcbdd2
 NS.RegisterNamedMob(157467, {
     name = "Void Ascendant",
     subtitle = "Void revenant · Cult of the Void",
@@ -4268,7 +4199,6 @@ NS.RegisterNamedMob(157467, {
     summary = [=[
         The Void Ascendant is a Spellbound Ritualist who has turned into a void revenant, located in Twilight Landing in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307403,
@@ -4289,7 +4219,7 @@ NS.RegisterNamedMob(157467, {
 -- === END: 157467 ===
 
 -- === ENTRY: 157231 ===
--- generated: d0cef347b502
+-- generated: 8da05d1071ea
 NS.RegisterNamedMob(157231, {
     name = "Shad'har the Insatiable",
     subtitle = "Void hound · Black Empire",
@@ -4305,7 +4235,6 @@ NS.RegisterNamedMob(157231, {
         { "Status", "Killable" },
     },
     summary = [=[Shad'har the Insatiable is a void hound located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hungry",
@@ -4434,7 +4363,7 @@ NS.RegisterNamedMob(157231, {
 -- === END: 157231 ===
 
 -- === ENTRY: 157366 ===
--- generated: e82e3bf61091
+-- generated: 1a6144b7024b
 NS.RegisterNamedMob(157366, {
     name = "Void Hunter",
     subtitle = "Voidwraith",
@@ -4448,7 +4377,6 @@ NS.RegisterNamedMob(157366, {
         { "Status", "Killable" },
     },
     summary = [=[Void Hunters are voidwraiths located in the Terrace of Desolation in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306881,
@@ -4469,7 +4397,7 @@ NS.RegisterNamedMob(157366, {
 -- === END: 157366 ===
 
 -- === ENTRY: 159416 ===
--- generated: 98e4a868f3bd
+-- generated: 593efcfea790
 NS.RegisterNamedMob(159416, {
     name = "Spiked Tentacle (Ny'alotha, the Waking City)",
     subtitle = "Tentacle",
@@ -4483,7 +4411,6 @@ NS.RegisterNamedMob(159416, {
         { "Status", "Killable" },
     },
     summary = [=[Spiked Tentacles are tentacles located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311116,
@@ -4555,7 +4482,7 @@ NS.RegisterNamedMob(157254, {
 -- === END: 157254 ===
 
 -- === ENTRY: 159308 ===
--- generated: 5e2e4834efdc
+-- generated: 36a7bed76a4a
 NS.RegisterNamedMob(159308, {
     name = "Zealous Adherent",
     subtitle = "Black Empire",
@@ -4570,7 +4497,6 @@ NS.RegisterNamedMob(159308, {
     summary = [=[
         Zealous Adherents are humans and jungle trolls located in Ny'alotha and the Terrace of Desolation in Ny'alotha, the Waking City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311091,
@@ -4604,7 +4530,7 @@ NS.RegisterNamedMob(159308, {
 -- === END: 159308 ===
 
 -- === ENTRY: 163612 ===
--- generated: 5b493311b4f4
+-- generated: 2c4b84097d77
 NS.RegisterNamedMob(163612, {
     name = "Voidspawn Annihilator",
     subtitle = "N'raqi · Black Empire",
@@ -4619,7 +4545,6 @@ NS.RegisterNamedMob(163612, {
         { "Status", "Killable" },
     },
     summary = [=[Voidspawn Annihilators are n'raqi located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 318459,
@@ -4788,7 +4713,7 @@ NS.RegisterNamedMob(156818, {
 -- === END: 156818 ===
 
 -- === ENTRY: 162647 ===
--- generated: 0a0ab966110e
+-- generated: a50b3355fe52
 NS.RegisterNamedMob(162647, {
     name = "Willing Sacrifice",
     subtitle = "Human · Black Empire",
@@ -4804,7 +4729,6 @@ NS.RegisterNamedMob(162647, {
         { "Status", "Killable" },
     },
     summary = [=[Willing Sacrifices are humans located in the Annex of Prophecy in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 311023,

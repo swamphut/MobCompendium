@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 245569 ===
--- generated: 1abe2c0b0d5d
+-- generated: 40bf5856a63a
 NS.RegisterNamedMob(245569, {
     name = "Chimaerus",
     subtitle = "Named Creature",
@@ -16,7 +16,6 @@ NS.RegisterNamedMob(245569, {
         { "Status", "Killable" },
     },
     summary = [=[Chimaerus is a boss in the Dreamrift.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1267201,

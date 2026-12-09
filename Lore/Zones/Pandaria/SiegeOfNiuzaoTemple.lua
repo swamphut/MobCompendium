@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 61485 ===
--- generated: 3ffb86c68020
+-- generated: 548e87df7aec
 NS.RegisterNamedMob(61485, {
     name = "General Pa'valak",
     subtitle = "Mantid · Sik'thik",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(61485, {
         { "Status", "Killable" },
     },
     summary = [=[General Pa'valak is the third boss of Siege of Niuzao Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade Rush",
@@ -296,7 +295,7 @@ NS.RegisterNamedMob(61623, {
 -- === END: 61623 ===
 
 -- === ENTRY: 62205 ===
--- generated: 42a017a82654
+-- generated: 80c59db78a99
 NS.RegisterNamedMob(62205, {
     name = "Wing Leader Ner'onok",
     subtitle = "Mantid · Sik'thik",
@@ -315,7 +314,6 @@ NS.RegisterNamedMob(62205, {
 
         Ner'onok was known as a master tactician. He and his forces worked to cross the chasm to the other side. Shado-Master Chum Kiu sent adventurers to stop him before the mantid could reconstruct the bridge. When the mantid attacked Niuzao Temple, Ner'onok took the relic Tolakesh from the temple and used it as a weapon. When adventurers slew Ner'onok, they took Tolakesh back and returned it to the Niuzao Sentinels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121762,
@@ -404,7 +402,7 @@ NS.RegisterNamedMob(62205, {
 -- === END: 62205 ===
 
 -- === ENTRY: 61567 ===
--- generated: 6769fa70c23d
+-- generated: eafa6ac2abbb
 NS.RegisterNamedMob(61567, {
     name = "Vizier Jin'bak",
     subtitle = "Mantid · Sik'thik",
@@ -419,7 +417,6 @@ NS.RegisterNamedMob(61567, {
         { "Status", "Killable" },
     },
     summary = [=[Vizier Jin'bak is the first boss of Siege of Niuzao Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sap Puddle",
@@ -492,7 +489,7 @@ NS.RegisterNamedMob(61567, {
 -- === END: 61567 ===
 
 -- === ENTRY: 61670 ===
--- generated: b70d5a34e432
+-- generated: 62957fc79c3f
 NS.RegisterNamedMob(61670, {
     name = "Sik'thik Demolisher",
     subtitle = "Mantid · Sik'thik",
@@ -509,7 +506,6 @@ NS.RegisterNamedMob(61670, {
     summary = [=[
         Sik'thik Demolishers are mantid who are part of the Commander Vo'jak encounter at the Rear Staging Area in the Siege of Niuzao Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Unstable Blast",
@@ -546,7 +542,7 @@ NS.RegisterNamedMob(62795, {
 -- === END: 62795 ===
 
 -- === ENTRY: 61448 ===
--- generated: 669a9a7cc2e6
+-- generated: 63c24cab414e
 NS.RegisterNamedMob(61448, {
     name = "Sik'thik Soldier",
     subtitle = "Mantid · Sik'thik",
@@ -564,7 +560,6 @@ NS.RegisterNamedMob(61448, {
     summary = [=[
         Sik'thik Soldiers are mantid who are part of the General Pa'valak encounter at the Forward Assault Camp in the Siege of Niuzao Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Serrated Blade",
@@ -599,7 +594,7 @@ NS.RegisterNamedMob(62091, {
 -- === END: 62091 ===
 
 -- === ENTRY: 61701 ===
--- generated: 816aa0045ce4
+-- generated: 69ba8a1e14d1
 NS.RegisterNamedMob(61701, {
     name = "Sik'thik Warrior",
     subtitle = "Mantid · Sik'thik",
@@ -616,7 +611,6 @@ NS.RegisterNamedMob(61701, {
     summary = [=[
         Sik'thik Warriors are mantid who are part of the Commander Vo'jak encounter at the Rear Staging Area in the Siege of Niuzao Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120778,
@@ -652,7 +646,7 @@ NS.RegisterNamedMob(67093, {
 -- === END: 67093 ===
 
 -- === ENTRY: 61699 ===
--- generated: 4f7652ddaf1e
+-- generated: 393d77eb42a2
 NS.RegisterNamedMob(61699, {
     name = "Sik'thik Amberwing",
     subtitle = "Mantid · Sik'thik",
@@ -669,7 +663,6 @@ NS.RegisterNamedMob(61699, {
     summary = [=[
         Sik'thik Amberwings are mantid who are part of the Commander Vo'jak encounter at the Rear Staging Area in the Siege of Niuzao Temple.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bombard",
@@ -728,7 +721,7 @@ NS.RegisterNamedMob(63106, {
 -- === END: 63106 ===
 
 -- === ENTRY: 61436 ===
--- generated: f2d771879f2d
+-- generated: dcda063f2064
 NS.RegisterNamedMob(61436, {
     name = "Sik'thik Bladedancer",
     subtitle = "Mantid · Sik'thik",
@@ -742,7 +735,6 @@ NS.RegisterNamedMob(61436, {
         { "Location", "Forward Assault Camp, Siege of Niuzao Temple" },
     },
     summary = [=[Sik'thik Bladedancers are mantid located at the Forward Assault Camp in the Siege of Niuzao Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124253,
@@ -844,7 +836,7 @@ NS.RegisterNamedMob(61434, {
 -- === END: 61434 ===
 
 -- === ENTRY: 61910 ===
--- generated: 38e062388a63
+-- generated: 9fec2614df99
 NS.RegisterNamedMob(61910, {
     name = "Resin Flake",
     subtitle = "Ooze",
@@ -858,7 +850,6 @@ NS.RegisterNamedMob(61910, {
         { "Status", "Killable" },
     },
     summary = [=[Resin Flakes are oozelings located in the Hollowed Out Tree in the Siege of Niuzao Temple.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120938,

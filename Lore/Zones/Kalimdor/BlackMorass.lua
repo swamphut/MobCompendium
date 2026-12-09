@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 17879 ===
--- generated: b32094ac394d
+-- generated: f473a88c4f00
 NS.RegisterNamedMob(17879, {
     name = "Chrono Lord Deja",
     subtitle = "Drakonid · Infinite dragonflight",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(17879, {
     summary = [=[
         Chrono Lord Deja is a drakonid of the Infinite dragonflight and the first mini-boss of the Opening of the Dark Portal event in the Caverns of Time. He spawns upon the opening of the sixth portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Blast",
@@ -86,7 +85,7 @@ NS.RegisterNamedMob(17879, {
 -- === END: 17879 ===
 
 -- === ENTRY: 18983 ===
--- generated: 27e167613b1f
+-- generated: 85c93532b03b
 NS.RegisterNamedMob(18983, {
     name = "Blackfang Tarantula",
     subtitle = "Tarantula",
@@ -102,7 +101,6 @@ NS.RegisterNamedMob(18983, {
     summary = [=[
         Blackfang Tarantulas are tarantulas that appear in the Caverns of Time instance Opening of the Dark Portal set in the Black Morass. Some have been frozen in time outside of the instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34366,
@@ -116,7 +114,7 @@ NS.RegisterNamedMob(18983, {
 -- === END: 18983 ===
 
 -- === ENTRY: 21697 ===
--- generated: 6c11af9431f5
+-- generated: 89cc91ef2e54
 NS.RegisterNamedMob(21697, {
     name = "Infinite Chrono-Lord",
     subtitle = "Drakonid · Infinite dragonflight",
@@ -132,7 +130,6 @@ NS.RegisterNamedMob(21697, {
     summary = [=[
         Infinite Chrono-Lord is a substitute for Chrono Lord Deja in Opening of the Dark Portal. An Infinite Chrono Lord will spawn during the sixth wave of the event if Chrono Lord Deja has already been defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Blast",
@@ -159,7 +156,7 @@ NS.RegisterNamedMob(21697, {
 -- === END: 21697 ===
 
 -- === ENTRY: 18982 ===
--- generated: 623ce48c2640
+-- generated: 2ca721c7f53d
 NS.RegisterNamedMob(18982, {
     name = "Sable Jaguar",
     subtitle = "Jaguar",
@@ -175,7 +172,6 @@ NS.RegisterNamedMob(18982, {
     summary = [=[
         Sable Jaguar are jaguars located in the Black Morass. Some have been frozen in time outside of the instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22766,
@@ -209,7 +205,7 @@ NS.RegisterNamedMob(21818, {
 -- === END: 21818 ===
 
 -- === ENTRY: 17892 ===
--- generated: 90d8e99fe707
+-- generated: 23cbac37897d
 NS.RegisterNamedMob(17892, {
     name = "Infinite Chronomancer",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -224,7 +220,6 @@ NS.RegisterNamedMob(17892, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Chronomancers are infinite dragonspawn found in the Black Morass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15230,
@@ -287,7 +282,7 @@ NS.RegisterNamedMob(21698, {
 -- === END: 21698 ===
 
 -- === ENTRY: 18994 ===
--- generated: c5d96948824e
+-- generated: 18d1428ac64c
 NS.RegisterNamedMob(18994, {
     name = "Infinite Executioner",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -302,7 +297,6 @@ NS.RegisterNamedMob(18994, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Executioners are infinite dragonspawn located in the Black Morass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17198,
@@ -333,7 +327,7 @@ NS.RegisterNamedMob(18994, {
 -- === END: 18994 ===
 
 -- === ENTRY: 17881 ===
--- generated: 15909bc3f1f1
+-- generated: 73ea4ae116e6
 NS.RegisterNamedMob(17881, {
     name = "Aeonus",
     subtitle = "Infinite dragon · Infinite dragonflight",
@@ -353,7 +347,6 @@ NS.RegisterNamedMob(17881, {
 
         The adventurers sent to halt the infinites were successful when they triumphed over the time-stop spell work of Aeonus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31422,
@@ -458,7 +451,7 @@ NS.RegisterNamedMob(17881, {
 -- === END: 17881 ===
 
 -- === ENTRY: 17839 ===
--- generated: 38ea2f05c939
+-- generated: 097f2c6fe74c
 NS.RegisterNamedMob(17839, {
     name = "Rift Lord",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -473,7 +466,6 @@ NS.RegisterNamedMob(17839, {
         { "Status", "Killable" },
     },
     summary = [=[Rift Lords are infinite dragonspawn located in the Black Morass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -526,7 +518,7 @@ NS.RegisterNamedMob(17839, {
 -- === END: 17839 ===
 
 -- === ENTRY: 17835 ===
--- generated: 9bebd81c8f0e
+-- generated: 4eb4de921a52
 NS.RegisterNamedMob(17835, {
     name = "Infinite Assassin",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -541,7 +533,6 @@ NS.RegisterNamedMob(17835, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Assassins are infinite dragonspawn found in the Black Morass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15657,
@@ -577,7 +568,7 @@ NS.RegisterNamedMob(17835, {
 -- === END: 17835 ===
 
 -- === ENTRY: 21104 ===
--- generated: 5659a463ebc0
+-- generated: dbd1f22fe517
 NS.RegisterNamedMob(21104, {
     name = "Rift Keeper",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -592,7 +583,6 @@ NS.RegisterNamedMob(21104, {
         { "Status", "Killable" },
     },
     summary = [=[Rift Keepers are infinite dragonspawn located in the Black Morass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36276,
@@ -641,7 +631,7 @@ NS.RegisterNamedMob(21104, {
 -- === END: 21104 ===
 
 -- === ENTRY: 18995 ===
--- generated: a1501505b7c4
+-- generated: 50fdda1108c4
 NS.RegisterNamedMob(18995, {
     name = "Infinite Vanquisher",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -657,7 +647,6 @@ NS.RegisterNamedMob(18995, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Vanquishers are infinite dragonspawn found in the Black Morass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32197,
@@ -697,7 +686,7 @@ NS.RegisterNamedMob(18995, {
 -- === END: 18995 ===
 
 -- === ENTRY: 17952 ===
--- generated: 6d04ce3034a4
+-- generated: aece101272c7
 NS.RegisterNamedMob(17952, {
     name = "Darkwater Crocolisk",
     subtitle = "Crocolisk",
@@ -713,7 +702,6 @@ NS.RegisterNamedMob(17952, {
     summary = [=[
         Darkwater Crocolisks are crocolisks located in the Black Morass. Some have been frozen in time outside of the instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34370,

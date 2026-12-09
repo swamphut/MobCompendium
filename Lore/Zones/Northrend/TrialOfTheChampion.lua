@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 35052 ===
--- generated: 807d296fa97c
+-- generated: bd3f820e7a33
 NS.RegisterNamedMob(35052, {
     name = "Memory of Algalon",
     subtitle = "Projection",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(35052, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Algalon can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -42,7 +41,7 @@ NS.RegisterNamedMob(35052, {
 -- === END: 35052 ===
 
 -- === ENTRY: 34701 ===
--- generated: b7f78d6d234d
+-- generated: 371996c0398a
 NS.RegisterNamedMob(34701, {
     name = "Colosos (tactics)",
     subtitle = "Draenei · Alliance",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob(34701, {
     summary = [=[
         Colosos is a boss of the Trial of the Champion in the Crusaders' Coliseum. Like every Alliance champion, he is only encountered by Horde players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Healing Wave",
@@ -109,7 +107,7 @@ NS.RegisterNamedMob(34701, {
 -- === END: 34701 ===
 
 -- === ENTRY: 34657 ===
--- generated: 918b4ad76251
+-- generated: 5d674be67865
 NS.RegisterNamedMob(34657, {
     name = "Jaelyne Evensong (tactics)",
     subtitle = "Night elf · Alliance",
@@ -128,7 +126,6 @@ NS.RegisterNamedMob(34657, {
 
         Like every Alliance champion, she is only encountered by Horde players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shoot",
@@ -176,7 +173,7 @@ NS.RegisterNamedMob(34657, {
 -- === END: 34657 ===
 
 -- === ENTRY: 35305 ===
--- generated: a72535547e66
+-- generated: a15c6920d8e8
 NS.RegisterNamedMob(35305, {
     name = "Argent Monk",
     subtitle = "Human · Argent Crusade",
@@ -193,7 +190,6 @@ NS.RegisterNamedMob(35305, {
     summary = [=[
         Argent Monks are one of three adds who appear along with either Eadric the Pure or Argent Confessor Paletress in the 5-man dungeon, Trial of the Champion, at the Argent Tournament.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee",
@@ -220,7 +216,7 @@ NS.RegisterNamedMob(35305, {
 -- === END: 35305 ===
 
 -- === ENTRY: 33560 ===
--- generated: aa748c049dbb
+-- generated: ca5703b8dcd2
 NS.RegisterNamedMob(33560, {
     name = "Exodar Champion",
     subtitle = "Draenei · Exodar",
@@ -240,7 +236,6 @@ NS.RegisterNamedMob(33560, {
 
         They defended the grounds during Death Rising.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63010,
@@ -275,7 +270,7 @@ NS.RegisterNamedMob(33560, {
 -- === END: 33560 ===
 
 -- === ENTRY: 35044 ===
--- generated: b10c0cbeef3c
+-- generated: e2da72cba500
 NS.RegisterNamedMob(35044, {
     name = "Memory of Entropius",
     subtitle = "Projection",
@@ -288,7 +283,6 @@ NS.RegisterNamedMob(35044, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Entropius can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -313,7 +307,7 @@ NS.RegisterNamedMob(35044, {
 -- === END: 35044 ===
 
 -- === ENTRY: 35119 ===
--- generated: 6935c0ddaa23
+-- generated: 0e0b12796fc1
 NS.RegisterNamedMob(35119, {
     name = "Eadric the Pure (tactics)",
     subtitle = "Human · Argent Crusade",
@@ -332,7 +326,6 @@ NS.RegisterNamedMob(35119, {
 
         Either he or Argent Confessor Paletress will be encountered after defeating the three grand champions of the opposite faction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Vengeance",
@@ -433,7 +426,7 @@ NS.RegisterNamedMob(35119, {
 -- === END: 35119 ===
 
 -- === ENTRY: 35451 ===
--- generated: 75abae6151f8
+-- generated: 480dd05c70c6
 NS.RegisterNamedMob(35451, {
     name = "The Black Knight (tactics)",
     subtitle = "Undead · Cult of the Damned",
@@ -452,7 +445,6 @@ NS.RegisterNamedMob(35451, {
 
         He is encountered by all players, after they have defeated three grand champions of the opposite faction, and Argent Confessor Paletress or Eadric the Pure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 67724,
@@ -634,7 +626,7 @@ NS.RegisterNamedMob(35451, {
 -- === END: 35451 ===
 
 -- === ENTRY: 34702 ===
--- generated: df96586292bb
+-- generated: 12bfcc64153d
 NS.RegisterNamedMob(34702, {
     name = "Ambrose Boltspark (tactics)",
     subtitle = "Gnome · Alliance",
@@ -652,7 +644,6 @@ NS.RegisterNamedMob(34702, {
         Ambrose Boltspark is a boss of the Trial of the Champion in the Crusaders' Coliseum.
         Like every Alliance champion, he is only encountered by Horde players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball",
@@ -727,7 +718,7 @@ NS.RegisterNamedMob(35491, {
 -- === END: 35491 ===
 
 -- === ENTRY: 35309 ===
--- generated: 3d73bdd198b7
+-- generated: a03948c84d0b
 NS.RegisterNamedMob(35309, {
     name = "Argent Lightwielder",
     subtitle = "Human",
@@ -742,7 +733,6 @@ NS.RegisterNamedMob(35309, {
     summary = [=[
         Argent Lightwielders are holy warriors in the service of Argent Confessor Paletress & Eadric the Pure inside Trial of the Champion. They spawn as one in three groups of the Argent Lightwielder him/herself, an Argent Monk and Argent Priestess.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Light",
@@ -767,7 +757,7 @@ NS.RegisterNamedMob(35309, {
 -- === END: 35309 ===
 
 -- === ENTRY: 35307 ===
--- generated: 714c6efbffd9
+-- generated: a64981b6179c
 NS.RegisterNamedMob(35307, {
     name = "Argent Priestess",
     subtitle = "Human · Argent Crusade",
@@ -783,7 +773,6 @@ NS.RegisterNamedMob(35307, {
     summary = [=[
         The Argent Priestess is one of three adds who appear along with either Eadric the Pure or Argent Confessor Paletress in the 5-man dungeon, Trial of the Champion, which was introduced in patch 3.2.0 at the Argent Tournaments Trial of the Champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 67194,
@@ -823,7 +812,7 @@ NS.RegisterNamedMob(35307, {
 -- === END: 35307 ===
 
 -- === ENTRY: 35046 ===
--- generated: 279ade1bebe6
+-- generated: 65ee5901df8a
 NS.RegisterNamedMob(35046, {
     name = "Memory of Cyanigosa",
     subtitle = "Projection",
@@ -836,7 +825,6 @@ NS.RegisterNamedMob(35046, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Cyanigosa can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -861,7 +849,7 @@ NS.RegisterNamedMob(35046, {
 -- === END: 35046 ===
 
 -- === ENTRY: 35043 ===
--- generated: b761626d2a5a
+-- generated: 27a7a5aa80fd
 NS.RegisterNamedMob(35043, {
     name = "Memory of Delrissa",
     subtitle = "Projection",
@@ -874,7 +862,6 @@ NS.RegisterNamedMob(35043, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Delrissa can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -899,7 +886,7 @@ NS.RegisterNamedMob(35043, {
 -- === END: 35043 ===
 
 -- === ENTRY: 35041 ===
--- generated: 5e0f623525c3
+-- generated: e2df86f5b5a4
 NS.RegisterNamedMob(35041, {
     name = "Memory of Archimonde",
     subtitle = "Projection",
@@ -914,7 +901,6 @@ NS.RegisterNamedMob(35041, {
     summary = [=[
         The Memory of Archimonde can be summoned by Argent Confessor Paletress in the Trial of the Champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -939,7 +925,7 @@ NS.RegisterNamedMob(35041, {
 -- === END: 35041 ===
 
 -- === ENTRY: 33738 ===
--- generated: 627a68858f00
+-- generated: 1ece4a77017f
 NS.RegisterNamedMob(33738, {
     name = "Darnassus Champion",
     subtitle = "Night elf · Darnassus",
@@ -959,7 +945,6 @@ NS.RegisterNamedMob(33738, {
 
         They defended the grounds during Death Rising using bows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63010,
@@ -993,7 +978,7 @@ NS.RegisterNamedMob(33738, {
 -- === END: 33738 ===
 
 -- === ENTRY: 35569 ===
--- generated: 95f810d549df
+-- generated: 2838820587fc
 NS.RegisterNamedMob(35569, {
     name = "Eressea Dawnsinger (tactics)",
     subtitle = "Blood elf · Horde",
@@ -1012,7 +997,6 @@ NS.RegisterNamedMob(35569, {
 
         Like every Horde champion, she is only encountered by Alliance players. Her carbon copy encountered by horde players is Ambrose Boltspark, a male gnome.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball",
@@ -1064,7 +1048,7 @@ NS.RegisterNamedMob(35569, {
 -- === END: 35569 ===
 
 -- === ENTRY: 35033 ===
--- generated: 2e31e9ab0fbe
+-- generated: 019eb5f2f9ed
 NS.RegisterNamedMob(35033, {
     name = "Memory of Chromaggus",
     subtitle = "Projection",
@@ -1079,7 +1063,6 @@ NS.RegisterNamedMob(35033, {
     summary = [=[
         The Memory of Chromaggus can be summoned by Argent Confessor Paletress in the Trial of the Champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -1104,7 +1087,7 @@ NS.RegisterNamedMob(35033, {
 -- === END: 35033 ===
 
 -- === ENTRY: 35047 ===
--- generated: 9fe83c6287ad
+-- generated: 1d3e36ad0f6c
 NS.RegisterNamedMob(35047, {
     name = "Memory of Eck",
     subtitle = "Projection",
@@ -1118,7 +1101,6 @@ NS.RegisterNamedMob(35047, {
         { "Status", "Killable" },
     },
     summary = [=[The Memory of Eck can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66552,
@@ -1146,7 +1128,7 @@ NS.RegisterNamedMob(35047, {
 -- === END: 35047 ===
 
 -- === ENTRY: 34705 ===
--- generated: ce9dd28969ea
+-- generated: 73d7e532f931
 NS.RegisterNamedMob(34705, {
     name = "Marshal Jacob Alerius (tactics)",
     subtitle = "Human · Alliance",
@@ -1165,7 +1147,6 @@ NS.RegisterNamedMob(34705, {
 
         Like every Alliance champion, he is only encountered by Horde players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 67540,
@@ -1248,7 +1229,7 @@ NS.RegisterNamedMob(35564, {
 -- === END: 35564 ===
 
 -- === ENTRY: 33462 ===
--- generated: 58f4871bd1b7
+-- generated: e8851967d629
 NS.RegisterNamedMob(33462, {
     name = "Gnomeregan Champion",
     subtitle = "Gnome · Gnomeregan",
@@ -1268,7 +1249,6 @@ NS.RegisterNamedMob(33462, {
 
         They defended the grounds when the Scourge resurged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63010,
@@ -1304,7 +1284,7 @@ NS.RegisterNamedMob(33462, {
 -- === END: 33462 ===
 
 -- === ENTRY: 35590 ===
--- generated: fec61619368e
+-- generated: d2572913785f
 NS.RegisterNamedMob(35590, {
     name = "Risen Champion (Trial of the Champion)",
     subtitle = "Ghoul · Scourge",
@@ -1319,7 +1299,6 @@ NS.RegisterNamedMob(35590, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Champions are ghouls located in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 67774,
@@ -1338,7 +1317,7 @@ NS.RegisterNamedMob(35590, {
 -- === END: 35590 ===
 
 -- === ENTRY: 35042 ===
--- generated: f896a02424d9
+-- generated: 48b076f35e50
 NS.RegisterNamedMob(35042, {
     name = "Memory of Illidan",
     subtitle = "Projection",
@@ -1351,7 +1330,6 @@ NS.RegisterNamedMob(35042, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Illidan can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -1376,7 +1354,7 @@ NS.RegisterNamedMob(35042, {
 -- === END: 35042 ===
 
 -- === ENTRY: 35030 ===
--- generated: 305d48f77ea0
+-- generated: 844744730251
 NS.RegisterNamedMob(35030, {
     name = "Memory of Herod",
     subtitle = "Projection",
@@ -1389,7 +1367,6 @@ NS.RegisterNamedMob(35030, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Herod can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -1414,7 +1391,7 @@ NS.RegisterNamedMob(35030, {
 -- === END: 35030 ===
 
 -- === ENTRY: 35029 ===
--- generated: 588bc9830934
+-- generated: a97ad6b3a6d9
 NS.RegisterNamedMob(35029, {
     name = "Memory of Mutanus",
     subtitle = "Projection",
@@ -1427,7 +1404,6 @@ NS.RegisterNamedMob(35029, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Mutanus can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -1452,7 +1428,7 @@ NS.RegisterNamedMob(35029, {
 -- === END: 35029 ===
 
 -- === ENTRY: 35045 ===
--- generated: 9cb59394610e
+-- generated: 967a95b64f99
 NS.RegisterNamedMob(35045, {
     name = "Memory of Ingvar",
     subtitle = "Projection",
@@ -1465,7 +1441,6 @@ NS.RegisterNamedMob(35045, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Ingvar can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -1490,7 +1465,7 @@ NS.RegisterNamedMob(35045, {
 -- === END: 35045 ===
 
 -- === ENTRY: orgrimmar_champion ===
--- generated: 74b3ba0c778e
+-- generated: 2928f907edb2
 NS.RegisterNamedMob("orgrimmar_champion", {
     name = "Orgrimmar Champion",
     subtitle = "Orc · Orgrimmar",
@@ -1509,7 +1484,6 @@ NS.RegisterNamedMob("orgrimmar_champion", {
 
         They defended the grounds during Death Rising.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63010,
@@ -1544,7 +1518,7 @@ NS.RegisterNamedMob("orgrimmar_champion", {
 -- === END: orgrimmar_champion ===
 
 -- === ENTRY: 35049 ===
--- generated: f8a1514a6143
+-- generated: 8364122d93dd
 NS.RegisterNamedMob(35049, {
     name = "Memory of Heigan",
     subtitle = "Projection",
@@ -1557,7 +1531,6 @@ NS.RegisterNamedMob(35049, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Heigan can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -1582,7 +1555,7 @@ NS.RegisterNamedMob(35049, {
 -- === END: 35049 ===
 
 -- === ENTRY: 34942 ===
--- generated: b641f27ab9ef
+-- generated: 813258134cb5
 NS.RegisterNamedMob(34942, {
     name = "Memory of Hogger",
     subtitle = "Gnoll",
@@ -1597,7 +1570,6 @@ NS.RegisterNamedMob(34942, {
     summary = [=[
         The Memory of Hogger is a projection that can be summoned by Argent Confessor Paletress in the Trial of the Champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -1622,7 +1594,7 @@ NS.RegisterNamedMob(34942, {
 -- === END: 34942 ===
 
 -- === ENTRY: 35038 ===
--- generated: b263b6578c47
+-- generated: 0f41cc4f9025
 NS.RegisterNamedMob(35038, {
     name = "Memory of Malchezaar",
     subtitle = "Projection",
@@ -1637,7 +1609,6 @@ NS.RegisterNamedMob(35038, {
     summary = [=[
         The Memory of Malchezaar can be summoned by Argent Confessor Paletress in the Trial of the Champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -1662,7 +1633,7 @@ NS.RegisterNamedMob(35038, {
 -- === END: 35038 ===
 
 -- === ENTRY: 35037 ===
--- generated: 382e212cd7db
+-- generated: d047b19b3a9c
 NS.RegisterNamedMob(35037, {
     name = "Memory of Kalithresh",
     subtitle = "Projection",
@@ -1677,7 +1648,6 @@ NS.RegisterNamedMob(35037, {
     summary = [=[
         The Memory of Kalithresh can be summoned by Argent Confessor Paletress in the Trial of the Champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66552,
@@ -1705,7 +1675,7 @@ NS.RegisterNamedMob(35037, {
 -- === END: 35037 ===
 
 -- === ENTRY: 35050 ===
--- generated: 620dc8604535
+-- generated: a1301f48758b
 NS.RegisterNamedMob(35050, {
     name = "Memory of Ignis",
     subtitle = "Projection",
@@ -1718,7 +1688,6 @@ NS.RegisterNamedMob(35050, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Ignis can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -1743,7 +1712,7 @@ NS.RegisterNamedMob(35050, {
 -- === END: 35050 ===
 
 -- === ENTRY: 35039 ===
--- generated: b84245c6f6c1
+-- generated: 9e704a4477ac
 NS.RegisterNamedMob(35039, {
     name = "Memory of Gruul",
     subtitle = "Projection",
@@ -1756,7 +1725,6 @@ NS.RegisterNamedMob(35039, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Gruul can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -1781,7 +1749,7 @@ NS.RegisterNamedMob(35039, {
 -- === END: 35039 ===
 
 -- === ENTRY: 35572 ===
--- generated: 211041d9362a
+-- generated: 95a324ead23d
 NS.RegisterNamedMob(35572, {
     name = "Mokra the Skullcrusher (tactics)",
     subtitle = "Orc · Horde",
@@ -1800,7 +1768,6 @@ NS.RegisterNamedMob(35572, {
 
         Like every horde champion, he is only encountered by alliance players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 67540,
@@ -1858,7 +1825,7 @@ NS.RegisterNamedMob(35572, {
 -- === END: 35572 ===
 
 -- === ENTRY: 34928 ===
--- generated: ebe6bdaa5a48
+-- generated: 513e5d63b812
 NS.RegisterNamedMob(34928, {
     name = "Argent Confessor Paletress (tactics)",
     subtitle = "Human · Argent Crusade",
@@ -1877,7 +1844,6 @@ NS.RegisterNamedMob(34928, {
 
         Either she or Eadric the Pure will be encountered after defeating the three grand champions of the opposite faction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Holy Smite",
@@ -2019,7 +1985,7 @@ NS.RegisterNamedMob(34928, {
 -- === END: 34928 ===
 
 -- === ENTRY: 35031 ===
--- generated: 8a6529246b9b
+-- generated: a1e7e75f68a8
 NS.RegisterNamedMob(35031, {
     name = "Memory of Lucifron",
     subtitle = "Projection",
@@ -2032,7 +1998,6 @@ NS.RegisterNamedMob(35031, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Lucifron can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -2057,7 +2022,7 @@ NS.RegisterNamedMob(35031, {
 -- === END: 35031 ===
 
 -- === ENTRY: ironforge_champion ===
--- generated: 0f2d660aff99
+-- generated: d5fff46a3c27
 NS.RegisterNamedMob("ironforge_champion", {
     name = "Ironforge Champion",
     subtitle = "Dwarf · Ironforge",
@@ -2076,7 +2041,6 @@ NS.RegisterNamedMob("ironforge_champion", {
 
         They defended the grounds during Death Rising.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63010,
@@ -2114,7 +2078,7 @@ NS.RegisterNamedMob("ironforge_champion", {
 -- === END: ironforge_champion ===
 
 -- === ENTRY: 35034 ===
--- generated: 6dd195af40d8
+-- generated: 8ac05ba87f92
 NS.RegisterNamedMob(35034, {
     name = "Memory of Hakkar",
     subtitle = "Projection",
@@ -2127,7 +2091,6 @@ NS.RegisterNamedMob(35034, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Hakkar can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -2152,7 +2115,7 @@ NS.RegisterNamedMob(35034, {
 -- === END: 35034 ===
 
 -- === ENTRY: 35048 ===
--- generated: 0f1cce23d8b5
+-- generated: 3917dfe283af
 NS.RegisterNamedMob(35048, {
     name = "Memory of Onyxia",
     subtitle = "Projection",
@@ -2165,7 +2128,6 @@ NS.RegisterNamedMob(35048, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Onyxia can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -2190,7 +2152,7 @@ NS.RegisterNamedMob(35048, {
 -- === END: 35048 ===
 
 -- === ENTRY: 35040 ===
--- generated: 073d3b668e25
+-- generated: bafbe10980da
 NS.RegisterNamedMob(35040, {
     name = "Memory of Vashj",
     subtitle = "Projection",
@@ -2203,7 +2165,6 @@ NS.RegisterNamedMob(35040, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Vashj can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -2228,7 +2189,7 @@ NS.RegisterNamedMob(35040, {
 -- === END: 35040 ===
 
 -- === ENTRY: 34703 ===
--- generated: 717028215462
+-- generated: 3939df2de91f
 NS.RegisterNamedMob(34703, {
     name = "Lana Stouthammer (tactics)",
     subtitle = "Dwarf · Alliance",
@@ -2247,7 +2208,6 @@ NS.RegisterNamedMob(34703, {
 
         Like every Alliance champion, she is only encountered by Horde players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Deadly Poison",
@@ -2297,7 +2257,7 @@ NS.RegisterNamedMob(34703, {
 -- === END: 34703 ===
 
 -- === ENTRY: 35032 ===
--- generated: fc4f75c92b48
+-- generated: fd122d1b1c55
 NS.RegisterNamedMob(35032, {
     name = "Memory of Thunderaan",
     subtitle = "Projection",
@@ -2312,7 +2272,6 @@ NS.RegisterNamedMob(35032, {
     summary = [=[
         The Memory of Thunderaan can be summoned by Argent Confessor Paletress in the Trial of the Champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -2337,7 +2296,7 @@ NS.RegisterNamedMob(35032, {
 -- === END: 35032 ===
 
 -- === ENTRY: 35036 ===
--- generated: 1b06863b3d79
+-- generated: b4e8186f6a1e
 NS.RegisterNamedMob(35036, {
     name = "Memory of Vek'nilash",
     subtitle = "Projection",
@@ -2352,7 +2311,6 @@ NS.RegisterNamedMob(35036, {
     summary = [=[
         The Memory of Vek'nilash can be summoned by Argent Confessor Paletress in the Trial of the Champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -2377,7 +2335,7 @@ NS.RegisterNamedMob(35036, {
 -- === END: 35036 ===
 
 -- === ENTRY: 33745 ===
--- generated: b75ba08da7f2
+-- generated: b68a8f050f15
 NS.RegisterNamedMob(33745, {
     name = "Sen'jin Champion",
     subtitle = "Jungle troll · Darkspear Trolls",
@@ -2397,7 +2355,6 @@ NS.RegisterNamedMob(33745, {
 
         They defended the grounds during Death Rising.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63010,
@@ -2431,7 +2388,7 @@ NS.RegisterNamedMob(33745, {
 -- === END: 33745 ===
 
 -- === ENTRY: 33746 ===
--- generated: 620c18f552fe
+-- generated: 0bfac2deec78
 NS.RegisterNamedMob(33746, {
     name = "Silvermoon Champion",
     subtitle = "Blood elf · Silvermoon City",
@@ -2451,7 +2408,6 @@ NS.RegisterNamedMob(33746, {
 
         They defended the grounds during Death Rising.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63010,
@@ -2486,7 +2442,7 @@ NS.RegisterNamedMob(33746, {
 -- === END: 33746 ===
 
 -- === ENTRY: 35570 ===
--- generated: c044de947520
+-- generated: fa9cd4820556
 NS.RegisterNamedMob(35570, {
     name = "Zul'tore (tactics)",
     subtitle = "Jungle troll · Horde",
@@ -2505,7 +2461,6 @@ NS.RegisterNamedMob(35570, {
 
         Like every horde champion, he is only encountered by alliance players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shoot",
@@ -2553,7 +2508,7 @@ NS.RegisterNamedMob(35570, {
 -- === END: 35570 ===
 
 -- === ENTRY: 35617 ===
--- generated: 4ef9a7a0e25c
+-- generated: 507c345ef356
 NS.RegisterNamedMob(35617, {
     name = "Deathstalker Visceri (tactics)",
     subtitle = "Forsaken · Horde",
@@ -2572,7 +2527,6 @@ NS.RegisterNamedMob(35617, {
 
         Like every Horde champion, he is only encountered by Alliance players. His Alliance counterpart is Lana Stouthammer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Deadly Poison",
@@ -2622,7 +2576,7 @@ NS.RegisterNamedMob(35617, {
 -- === END: 35617 ===
 
 -- === ENTRY: 35028 ===
--- generated: ba8ccc12e8a0
+-- generated: 9aa29749c3c1
 NS.RegisterNamedMob(35028, {
     name = "Memory of VanCleef",
     subtitle = "Projection",
@@ -2637,7 +2591,6 @@ NS.RegisterNamedMob(35028, {
     summary = [=[
         The Memory of VanCleef is a ghostly simulacrum of the late Edwin VanCleef, leader of the Defias Brotherhood. It can be summoned by Argent Confessor Paletress in the Trial of the Champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -2662,7 +2615,7 @@ NS.RegisterNamedMob(35028, {
 -- === END: 35028 ===
 
 -- === ENTRY: stormwind_champion ===
--- generated: 9bf170fafd07
+-- generated: 0c4e230ceccf
 NS.RegisterNamedMob("stormwind_champion", {
     name = "Stormwind Champion",
     subtitle = "Human · Stormwind",
@@ -2681,7 +2634,6 @@ NS.RegisterNamedMob("stormwind_champion", {
 
         They defended the grounds during Death Rising.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63010,
@@ -2716,7 +2668,7 @@ NS.RegisterNamedMob("stormwind_champion", {
 -- === END: stormwind_champion ===
 
 -- === ENTRY: 33749 ===
--- generated: 0cdbeed05e69
+-- generated: 31ed52886b55
 NS.RegisterNamedMob(33749, {
     name = "Undercity Champion",
     subtitle = "Forsaken · Undercity, Forsaken kingdom",
@@ -2736,7 +2688,6 @@ NS.RegisterNamedMob(33749, {
 
         They defended the grounds during Death Rising.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63010,
@@ -2771,7 +2722,7 @@ NS.RegisterNamedMob(33749, {
 -- === END: 33749 ===
 
 -- === ENTRY: 35545 ===
--- generated: e231953179e0
+-- generated: bfdbb02648a6
 NS.RegisterNamedMob(35545, {
     name = "Risen Jaeren Sunsworn",
     subtitle = "Ghoul · Scourge",
@@ -2788,7 +2739,6 @@ NS.RegisterNamedMob(35545, {
     summary = [=[
         Risen Jaeren Sunsworn is a ghoul encountered during the fight against The Black Knight for Horde players in Trial of the Champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 67774,
@@ -2812,7 +2762,7 @@ NS.RegisterNamedMob(35545, {
 -- === END: 35545 ===
 
 -- === ENTRY: 35571 ===
--- generated: d396ca43accb
+-- generated: 645a3a309483
 NS.RegisterNamedMob(35571, {
     name = "Runok Wildmane (tactics)",
     subtitle = "Tauren · Horde",
@@ -2831,7 +2781,6 @@ NS.RegisterNamedMob(35571, {
 
         Like every horde champion, he is only encountered by alliance players.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Healing Wave",
@@ -2881,7 +2830,7 @@ NS.RegisterNamedMob(35571, {
 -- === END: 35571 ===
 
 -- === ENTRY: 35051 ===
--- generated: 9204df3dc60c
+-- generated: 2c73c9cd0ece
 NS.RegisterNamedMob(35051, {
     name = "Memory of Vezax",
     subtitle = "Projection",
@@ -2894,7 +2843,6 @@ NS.RegisterNamedMob(35051, {
         { "Location", "Trial of the Champion" },
     },
     summary = [=[The Memory of Vezax can be summoned by Argent Confessor Paletress in the Trial of the Champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Waking Nightmare",
@@ -2919,7 +2867,7 @@ NS.RegisterNamedMob(35051, {
 -- === END: 35051 ===
 
 -- === ENTRY: 33748 ===
--- generated: 5ad247f8fd53
+-- generated: cbb6829684e4
 NS.RegisterNamedMob(33748, {
     name = "Thunder Bluff Champion",
     subtitle = "Tauren · United tauren tribes",
@@ -2939,7 +2887,6 @@ NS.RegisterNamedMob(33748, {
 
         They defended the grounds during Death Rising. They would transform into their bear form, revealing they are druids.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63010,

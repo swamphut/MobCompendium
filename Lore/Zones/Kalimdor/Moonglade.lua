@@ -77,7 +77,7 @@ NS.RegisterNamedMob(15466, {
 -- === END: 15466 ===
 
 -- === ENTRY: 120031 ===
--- generated: 17610a8cbe8b
+-- generated: a68214c141f8
 NS.RegisterNamedMob(120031, {
     name = "Felsorrow Conqueror",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -95,7 +95,6 @@ NS.RegisterNamedMob(120031, {
     summary = [=[
         Felsorrow Conquerors are man'ari eredar located at the Stormrage Barrow Dens in Moonglade and on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowstrike",
@@ -132,7 +131,7 @@ NS.RegisterNamedMob(120031, {
 -- === END: 120031 ===
 
 -- === ENTRY: 120029 ===
--- generated: c6800f931aa4
+-- generated: 5d98f327a099
 NS.RegisterNamedMob(120029, {
     name = "Felsorrow Portal-Keeper",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -147,7 +146,6 @@ NS.RegisterNamedMob(120029, {
         { "Status", "Killable" },
     },
     summary = [=[Felsorrow Portal-Keepers are man'ari eredar located in the Stormrage Barrow Dens in Moonglade.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -214,7 +212,7 @@ NS.RegisterNamedMob(122603, {
 -- === END: 122603 ===
 
 -- === ENTRY: 122609 ===
--- generated: 7f81e85c9597
+-- generated: c3ff1aa0f883
 NS.RegisterNamedMob(122609, {
     name = "Xavinox",
     subtitle = "Satyr · Jadefire",
@@ -231,7 +229,6 @@ NS.RegisterNamedMob(122609, {
     summary = [=[
         Xavinox is a satyr located at the Stormrage Barrow Dens in Moonglade. He can only be fought after Clookle has been cured.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244403,
@@ -287,7 +284,7 @@ NS.RegisterNamedMob(22902, {
 -- === END: 22902 ===
 
 -- === ENTRY: 120030 ===
--- generated: f4287ac376f3
+-- generated: dc0c767de63b
 NS.RegisterNamedMob(120030, {
     name = "Felsorrow Corruptor",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -305,7 +302,6 @@ NS.RegisterNamedMob(120030, {
     summary = [=[
         Felsorrow Corruptors are man'ari eredar located on the Broken Shore where they are accompanied by voidwalkers. They also appear at the Stormrage Barrow Dens in Moonglade where they are attempting to corrupt the Wild God Goldrinn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Felscorch",

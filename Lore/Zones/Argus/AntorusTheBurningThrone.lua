@@ -231,7 +231,7 @@ NS.RegisterNamedMob(124691, {
 -- === END: 124691 ===
 
 -- === ENTRY: 123480 ===
--- generated: 53d04bc06902
+-- generated: fa8fd07895d9
 NS.RegisterNamedMob(123480, {
     name = "Antoran Champion",
     subtitle = "Doommaiden · Burning Legion",
@@ -247,7 +247,6 @@ NS.RegisterNamedMob(123480, {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Champions are doommaidens located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245888,
@@ -263,7 +262,7 @@ NS.RegisterNamedMob(123480, {
 -- === END: 123480 ===
 
 -- === ENTRY: 123532 ===
--- generated: 2d993d9e3329
+-- generated: 0a5c07d0b26a
 NS.RegisterNamedMob(123532, {
     name = "Dark Keeper",
     subtitle = "Titanic watcher · Burning Legion",
@@ -278,7 +277,6 @@ NS.RegisterNamedMob(123532, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Keepers are keepers located at the Burning Throne in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 249436,
@@ -307,7 +305,7 @@ NS.RegisterNamedMob(123532, {
 -- === END: 123532 ===
 
 -- === ENTRY: 122778 ===
--- generated: bd2bc9c65e29
+-- generated: 43f70126db8c
 NS.RegisterNamedMob(122778, {
     name = "Annihilator (Antorus)",
     subtitle = "Cannon · Burning Legion",
@@ -321,7 +319,6 @@ NS.RegisterNamedMob(122778, {
         { "Location", "Antorus, the Burning Throne" },
     },
     summary = [=[Annihilator is a cannon located in Antorus, the Burning Throne on Garothi Worldbreaker's shoulder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244294,
@@ -503,7 +500,7 @@ NS.RegisterNamedMob(122367, {
 -- === END: 122367 ===
 
 -- === ENTRY: 127723 ===
--- generated: 0445cd24948b
+-- generated: 7f6b14ffdde4
 NS.RegisterNamedMob(127723, {
     name = "Imperator Deconix",
     subtitle = "Fel lord · Burning Legion",
@@ -518,7 +515,6 @@ NS.RegisterNamedMob(127723, {
         { "Status", "Killable" },
     },
     summary = [=[Imperator Deconix is a fel lord located at the Gaze of the Legion in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254509,
@@ -546,7 +542,7 @@ NS.RegisterNamedMob(127723, {
 -- === END: 127723 ===
 
 -- === ENTRY: 123477 ===
--- generated: 4a4dfa96592b
+-- generated: 589ccb0061d9
 NS.RegisterNamedMob(123477, {
     name = "Antoran Doomguard",
     subtitle = "Doomguard · Burning Legion",
@@ -561,7 +557,6 @@ NS.RegisterNamedMob(123477, {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Doomguard are doomguard located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245868,
@@ -577,7 +572,7 @@ NS.RegisterNamedMob(123477, {
 -- === END: 123477 ===
 
 -- === ENTRY: 122212 ===
--- generated: 3af3ce0d44fc
+-- generated: a0a3385dd069
 NS.RegisterNamedMob(122212, {
     name = "Lady Dacidion",
     subtitle = "Aranasi · Burning Legion",
@@ -594,7 +589,6 @@ NS.RegisterNamedMob(122212, {
     summary = [=[
         Lady Dacidion is an aranasi summoned from Rancora to the Halls of the Boundless Reach in Antorus, the Burning Throne by Portal Keeper Hasabel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Felsilk Wrap",
@@ -672,7 +666,7 @@ NS.RegisterNamedMob(122467, {
 -- === END: 122467 ===
 
 -- === ENTRY: 123680 ===
--- generated: c64b136e810d
+-- generated: c034e7b57468
 NS.RegisterNamedMob(123680, {
     name = "Dark Keeper Aedis",
     subtitle = "Titanic watcher · Burning Legion",
@@ -687,7 +681,6 @@ NS.RegisterNamedMob(123680, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Keeper Aedis is a keeper located at the World Soul in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246444,
@@ -729,7 +722,7 @@ NS.RegisterNamedMob(123680, {
 -- === END: 123680 ===
 
 -- === ENTRY: 126767 ===
--- generated: 9f3317ba8ace
+-- generated: 3b0f850a12fe
 NS.RegisterNamedMob(126767, {
     name = "Clubfist Beastlord",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -744,7 +737,6 @@ NS.RegisterNamedMob(126767, {
         { "Status", "Killable" },
     },
     summary = [=[Clubfist Beastlords are mo'arg brutes located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251626,
@@ -765,7 +757,7 @@ NS.RegisterNamedMob(126767, {
 -- === END: 126767 ===
 
 -- === ENTRY: antoran_felguard ===
--- generated: 2c51a74febda
+-- generated: aaa54c0ceabe
 NS.RegisterNamedMob("antoran_felguard", {
     name = "Antoran Felguard",
     subtitle = "Felguard · Burning Legion",
@@ -780,7 +772,6 @@ NS.RegisterNamedMob("antoran_felguard", {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Felguard are felguard located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245857,
@@ -1208,7 +1199,7 @@ NS.RegisterNamedMob(122469, {
 -- === END: 122469 ===
 
 -- === ENTRY: 125545 ===
--- generated: 044ac297c60c
+-- generated: e19ba3e16368
 NS.RegisterNamedMob(125545, {
     name = "Blazing Imp (Antorus, the Burning Throne)",
     subtitle = "Imp",
@@ -1225,7 +1216,6 @@ NS.RegisterNamedMob(125545, {
     summary = [=[
         Blazing Imps are imps located in the Halls of the Boundless Reach in Antorus, the Burning Throne. They are also summoned by Portal Keeper Hasabel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244709,
@@ -1241,7 +1231,7 @@ NS.RegisterNamedMob(125545, {
 -- === END: 125545 ===
 
 -- === ENTRY: 127192 ===
--- generated: eee4c7b3d41a
+-- generated: ace014e299da
 NS.RegisterNamedMob(127192, {
     name = "Constellar Designate",
     subtitle = "Constellar",
@@ -1257,7 +1247,6 @@ NS.RegisterNamedMob(127192, {
     summary = [=[
         Constellar Designates are constellars located in the Seat of the Pantheon in the Antorus, the Burning Throne instance during the Argus the Unmaker encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Vulnerability",
@@ -1338,7 +1327,7 @@ NS.RegisterNamedMob(127192, {
 -- === END: 127192 ===
 
 -- === ENTRY: 126764 ===
--- generated: a4a74a450c99
+-- generated: 28b0570b6bd4
 NS.RegisterNamedMob(126764, {
     name = "Bladesworn Ravager",
     subtitle = "Wrathguard · Burning Legion",
@@ -1353,7 +1342,6 @@ NS.RegisterNamedMob(126764, {
         { "Status", "Killable" },
     },
     summary = [=[Bladesworn Ravagers are wrathguard located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 251611,
@@ -1400,7 +1388,7 @@ NS.RegisterNamedMob(122773, {
 -- === END: 122773 ===
 
 -- === ENTRY: 127732 ===
--- generated: 05fb29c08884
+-- generated: e861ef5a9f6f
 NS.RegisterNamedMob(127732, {
     name = "Clobex",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1415,7 +1403,6 @@ NS.RegisterNamedMob(127732, {
         { "Status", "Killable" },
     },
     summary = [=[Clobex is a man'ari eredar located at Gaze of the Legion in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257802,
@@ -1449,7 +1436,7 @@ NS.RegisterNamedMob(127732, {
 -- === END: 127732 ===
 
 -- === ENTRY: 123702 ===
--- generated: 6bdaa0b89f8e
+-- generated: b388158ea444
 NS.RegisterNamedMob(123702, {
     name = "Feltouched Skitterer",
     subtitle = "Aranasi spiderling",
@@ -1466,7 +1453,6 @@ NS.RegisterNamedMob(123702, {
     summary = [=[
         Feltouched Skitterers are aranasi spiderlings located in the Halls of the Boundless Reach in Antorus, the Burning Throne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246208,
@@ -1482,7 +1468,7 @@ NS.RegisterNamedMob(123702, {
 -- === END: 123702 ===
 
 -- === ENTRY: 123760 ===
--- generated: 92f63e938e55
+-- generated: 634e01ed9840
 NS.RegisterNamedMob(123760, {
     name = "Fel-Infused Destructor",
     subtitle = "Fel reaver · Burning Legion",
@@ -1499,7 +1485,6 @@ NS.RegisterNamedMob(123760, {
     summary = [=[
         Fel-Infused Destructors are fel reavers located in Elarian Sanctuary in Antorus, the Burning Throne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254769,
@@ -1513,7 +1498,7 @@ NS.RegisterNamedMob(123760, {
 -- === END: 123760 ===
 
 -- === ENTRY: 121985 ===
--- generated: 8316cbd3d5bd
+-- generated: 11a0a1ceb319
 NS.RegisterNamedMob(121985, {
     name = "Flame of Taeshalach",
     subtitle = "Fire elemental",
@@ -1529,7 +1514,6 @@ NS.RegisterNamedMob(121985, {
     summary = [=[
         Flames of Taeshalach are fire elementals located in The World Soul of Antorus, the Burning Throne during the Aggramar encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Catalyzing Presence",
@@ -1550,7 +1534,7 @@ NS.RegisterNamedMob(121985, {
 -- === END: 121985 ===
 
 -- === ENTRY: 127724 ===
--- generated: df2cee6f7d65
+-- generated: 5d345234d431
 NS.RegisterNamedMob(127724, {
     name = "Fanatical Pyromancer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1566,7 +1550,6 @@ NS.RegisterNamedMob(127724, {
         { "Status", "Killable" },
     },
     summary = [=[Fanatical Pyromancers are man'ari eredar located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246505,
@@ -1624,7 +1607,7 @@ NS.RegisterNamedMob(123451, {
 -- === END: 123451 ===
 
 -- === ENTRY: 127725 ===
--- generated: af55470ee670
+-- generated: 3d8d2b40634c
 NS.RegisterNamedMob(127725, {
     name = "Felblade Shocktrooper",
     subtitle = "Felguard · Burning Legion",
@@ -1642,7 +1625,6 @@ NS.RegisterNamedMob(127725, {
     summary = [=[
         Felblade Shocktroopers are felguard located in the Gaze of the Legion in Antorus, the Burning Throne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253038,
@@ -1661,7 +1643,7 @@ NS.RegisterNamedMob(127725, {
 -- === END: 127725 ===
 
 -- === ENTRY: 122213 ===
--- generated: f88dbd84fbd1
+-- generated: 3d9823742057
 NS.RegisterNamedMob(122213, {
     name = "Lord Eilgar",
     subtitle = "Nathrezim · Burning Legion",
@@ -1679,7 +1661,6 @@ NS.RegisterNamedMob(122213, {
     summary = [=[
         Lord Eilgar is a nathrezim summoned from Nathreza to the Halls of the Boundless Reach in Antorus, the Burning Throne by Portal Keeper Hasabel. He is partially obscured from view by the "Mind Fog" effect shrouding his platform.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245050,
@@ -1737,7 +1718,7 @@ NS.RegisterNamedMob(122213, {
 -- === END: 122213 ===
 
 -- === ENTRY: 122532 ===
--- generated: 5f5931be799d
+-- generated: 3863d5cd80a6
 NS.RegisterNamedMob(122532, {
     name = "Ember of Taeshalach",
     subtitle = "Fire elemental",
@@ -1753,7 +1734,6 @@ NS.RegisterNamedMob(122532, {
     summary = [=[
         Embers of Taeshalach are fire elementals located in The World Soul of Antorus, the Burning Throne during the Aggramar encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Eruption",
@@ -1790,7 +1770,7 @@ NS.RegisterNamedMob(122532, {
 -- === END: 122532 ===
 
 -- === ENTRY: 131561 ===
--- generated: 0497eb498fa3
+-- generated: a698eed425a5
 NS.RegisterNamedMob(131561, {
     name = "Eonar the Life-Binder",
     subtitle = "Titan",
@@ -1806,7 +1786,6 @@ NS.RegisterNamedMob(131561, {
     summary = [=[
         Eonar the Life-Binder is a tower defense-like encounter in Antorus, the Burning Throne, located at the Elarian Sanctuary on Elunaria. Players must defend the Essence of Eonar against waves of Burning Legion forces from the Paraxis until she can deal enough damage to the ship to destroy it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Essence of the Lifebinder",
@@ -2002,7 +1981,7 @@ NS.RegisterNamedMob(131561, {
 -- === END: 131561 ===
 
 -- === ENTRY: 125612 ===
--- generated: fd24b4ed3279
+-- generated: 7b20d99d4f52
 NS.RegisterNamedMob(125612, {
     name = "Felguard (Antorus, the Burning Throne)",
     subtitle = "Felguard · Burning Legion",
@@ -2019,7 +1998,6 @@ NS.RegisterNamedMob(125612, {
     summary = [=[
         Felguard can be found battling Lightforged Centurions along the Broken Cliffs in Antorus, the Burning Throne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245857,
@@ -2035,7 +2013,7 @@ NS.RegisterNamedMob(125612, {
 -- === END: 125612 ===
 
 -- === ENTRY: 126916 ===
--- generated: 0328669d0201
+-- generated: bae98e15ddd8
 NS.RegisterNamedMob(126916, {
     name = "Felhounds of Sargeras",
     subtitle = "Burning Legion",
@@ -2050,7 +2028,6 @@ NS.RegisterNamedMob(126916, {
     summary = [=[
         Felhounds of Sargeras is a boss encounter in Antorus, the Burning Throne. The two hounds are F'harg and Shatug.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Maw",
@@ -2315,7 +2292,7 @@ NS.RegisterNamedMob(126916, {
 -- === END: 126916 ===
 
 -- === ENTRY: 124207 ===
--- generated: f74517279fe6
+-- generated: c9c184066ae5
 NS.RegisterNamedMob(124207, {
     name = "Fel-Charged Obfuscator",
     subtitle = "Apexis guardian",
@@ -2331,7 +2308,6 @@ NS.RegisterNamedMob(124207, {
     summary = [=[
         Fel-Charged Obfuscators are apexis guardians located in Elarian Sanctuary in Antorus, the Burning Throne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246753,
@@ -2345,7 +2321,7 @@ NS.RegisterNamedMob(124207, {
 -- === END: 124207 ===
 
 -- === ENTRY: 123726 ===
--- generated: 0a2346bdf55b
+-- generated: f652e37e17c4
 NS.RegisterNamedMob(123726, {
     name = "Fel-Powered Purifier",
     subtitle = "Vigilant",
@@ -2358,7 +2334,6 @@ NS.RegisterNamedMob(123726, {
         { "Location", "Elarian Sanctuary, Antorus, the Burning Throne" },
     },
     summary = [=[Fel-Powered Purifiers are vigilants located in Elarian Sanctuary in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250701,
@@ -2379,7 +2354,7 @@ NS.RegisterNamedMob(123726, {
 -- === END: 123726 ===
 
 -- === ENTRY: 123398 ===
--- generated: c64cdc3bc28b
+-- generated: 1f84dd11181c
 NS.RegisterNamedMob(123398, {
     name = "Garothi Annihilator",
     subtitle = "Fel reaver · Burning Legion",
@@ -2397,7 +2372,6 @@ NS.RegisterNamedMob(123398, {
     summary = [=[
         Garothi Annihilators are fel reavers located at the Edge of Discord and the Hallowed Felworks in Antorus, the Burning Throne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245807,
@@ -2420,7 +2394,7 @@ NS.RegisterNamedMob(123398, {
 -- === END: 123398 ===
 
 -- === ENTRY: 127233 ===
--- generated: d53d4b9af2de
+-- generated: 1bd2a1d87704
 NS.RegisterNamedMob(127233, {
     name = "Flameweaver",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2435,7 +2409,6 @@ NS.RegisterNamedMob(127233, {
         { "Status", "Killable" },
     },
     summary = [=[Flameweavers are eredar located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252621,
@@ -2471,7 +2444,7 @@ NS.RegisterNamedMob(127233, {
 -- === END: 127233 ===
 
 -- === ENTRY: 126333 ===
--- generated: 157e2500deeb
+-- generated: f0000bdd5b72
 NS.RegisterNamedMob(126333, {
     name = "Felseeker Ritualist",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2486,7 +2459,6 @@ NS.RegisterNamedMob(126333, {
         { "Status", "Killable" },
     },
     summary = [=[Felseeker Ritualists are man'ari eredar located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 249224,
@@ -2542,7 +2514,7 @@ NS.RegisterNamedMob(123452, {
 -- === END: 123452 ===
 
 -- === ENTRY: 127809 ===
--- generated: a8c6258a051c
+-- generated: 1f6d9cd21e49
 NS.RegisterNamedMob(127809, {
     name = "Reorigination Module",
     subtitle = "Titan orb",
@@ -2557,7 +2529,6 @@ NS.RegisterNamedMob(127809, {
     summary = [=[
         Reorigination Modules spawn at the Seat of the Pantheon in Antorus, the Burning Throne during the Argus the Unmaker encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Reorigination Modules",
@@ -2592,7 +2563,7 @@ NS.RegisterNamedMob(127809, {
 -- === END: 127809 ===
 
 -- === ENTRY: 123402 ===
--- generated: 6b7aa3560b86
+-- generated: 249314ca8147
 NS.RegisterNamedMob(123402, {
     name = "Garothi Decimator",
     subtitle = "Fel reaver · Burning Legion",
@@ -2608,7 +2579,6 @@ NS.RegisterNamedMob(123402, {
         { "Status", "Killable" },
     },
     summary = [=[Garothi Decimators are fel reavers located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246687,
@@ -2631,7 +2601,7 @@ NS.RegisterNamedMob(123402, {
 -- === END: 123402 ===
 
 -- === ENTRY: 125535 ===
--- generated: 9be54725df53
+-- generated: 24565ab810ab
 NS.RegisterNamedMob(125535, {
     name = "Riftworld Assistant",
     subtitle = "Doommaiden · Burning Legion",
@@ -2647,7 +2617,6 @@ NS.RegisterNamedMob(125535, {
         { "Status", "Killable" },
     },
     summary = [=[Riftworld Assistants are doommaidens located in Antorus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 249252,
@@ -2676,7 +2645,7 @@ NS.RegisterNamedMob(125535, {
 -- === END: 125535 ===
 
 -- === ENTRY: 123371 ===
--- generated: 66aa6d5780fb
+-- generated: 1b524917937f
 NS.RegisterNamedMob(123371, {
     name = "Garothi Worldbreaker",
     subtitle = "Fel reaver · Burning Legion",
@@ -2691,7 +2660,6 @@ NS.RegisterNamedMob(123371, {
         { "Status", "Killable" },
     },
     summary = [=[Garothi Worldbreaker is the first boss in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Bombardment",
@@ -2866,7 +2834,7 @@ NS.RegisterNamedMob(123371, {
 -- === END: 123371 ===
 
 -- === ENTRY: 128060 ===
--- generated: 2556307a07ff
+-- generated: 7d477d89c690
 NS.RegisterNamedMob(128060, {
     name = "Priestess of Delirium",
     subtitle = "Shivarra · Burning Legion",
@@ -2883,7 +2851,6 @@ NS.RegisterNamedMob(128060, {
     summary = [=[
         Priestesses of Delirium are shivarra located in the Temple of Anguish in Antorus, the Burning Throne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254122,
@@ -2925,7 +2892,7 @@ NS.RegisterNamedMob(125012, {
 -- === END: 125012 ===
 
 -- === ENTRY: 123476 ===
--- generated: 3eff3156b563
+-- generated: 410e8fed8dce
 NS.RegisterNamedMob(123476, {
     name = "Hulking Demolisher",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -2941,7 +2908,6 @@ NS.RegisterNamedMob(123476, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Demolishers are demonic tyrants located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245866,
@@ -3397,7 +3363,7 @@ NS.RegisterNamedMob(126915, {
 -- === END: 126915 ===
 
 -- === ENTRY: 128069 ===
--- generated: 8b57234b713e
+-- generated: edc469d63c95
 NS.RegisterNamedMob(128069, {
     name = "Screaming Shrike",
     subtitle = "Felbat · Burning Legion",
@@ -3411,7 +3377,6 @@ NS.RegisterNamedMob(128069, {
         { "Location", "Antorus, the Burning Throne" },
     },
     summary = [=[Screaming Shrike is a felbat located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Extract Interloper",
@@ -3426,7 +3391,7 @@ NS.RegisterNamedMob(128069, {
 -- === END: 128069 ===
 
 -- === ENTRY: 129635 ===
--- generated: 85cfb053ee78
+-- generated: 80ace9b54959
 NS.RegisterNamedMob(129635, {
     name = "Hungering Soul",
     subtitle = "Haunt",
@@ -3440,7 +3405,6 @@ NS.RegisterNamedMob(129635, {
         { "Location", "Antorus, the Burning Throne" },
     },
     summary = [=[Hungering Souls are located in the Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Detonation",
@@ -3475,7 +3439,7 @@ NS.RegisterNamedMob(127235, {
 -- === END: 127235 ===
 
 -- === ENTRY: 125549 ===
--- generated: 50ad614cde23
+-- generated: e2ed30dfe172
 NS.RegisterNamedMob(125549, {
     name = "Hungering Stalker (Antorus)",
     subtitle = "Felstalker · Burning Legion",
@@ -3491,7 +3455,6 @@ NS.RegisterNamedMob(125549, {
         { "Status", "Killable" },
     },
     summary = [=[Hungering Stalkers are felstalkers located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 245504,
@@ -3735,7 +3698,7 @@ NS.RegisterNamedMob(124393, {
 -- === END: 124393 ===
 
 -- === ENTRY: 128095 ===
--- generated: 7bf9c7432401
+-- generated: 024e6a796856
 NS.RegisterNamedMob(128095, {
     name = "Sister of the Lash",
     subtitle = "Sayaad · Burning Legion",
@@ -3750,7 +3713,6 @@ NS.RegisterNamedMob(128095, {
         { "Status", "Killable" },
     },
     summary = [=[Sisters of the Lash are sayaad located in the Temple of Anguish in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254176,
@@ -3789,7 +3751,7 @@ NS.RegisterNamedMob(122468, {
 -- === END: 122468 ===
 
 -- === ENTRY: 126776 ===
--- generated: 4ead33355390
+-- generated: dfcc75378dd9
 NS.RegisterNamedMob(126776, {
     name = "Slobbering Fiend",
     subtitle = "Vilefiend · Burning Legion",
@@ -3805,7 +3767,6 @@ NS.RegisterNamedMob(126776, {
         { "Status", "Killable" },
     },
     summary = [=[Slobbering Fiends are vilefiends located in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252637,
@@ -3856,7 +3817,7 @@ NS.RegisterNamedMob(125436, {
 -- === END: 125436 ===
 
 -- === ENTRY: 122211 ===
--- generated: b90f42c2ec8a
+-- generated: c4242f259a3a
 NS.RegisterNamedMob(122211, {
     name = "Vulcanar",
     subtitle = "Infernal · Burning Legion",
@@ -3874,7 +3835,6 @@ NS.RegisterNamedMob(122211, {
     summary = [=[
         Vulcanar is an infernal summoned from Xoroth to the Halls of the Boundless Reach in Antorus, the Burning Throne by Portal Keeper Hasabel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aegis of Flames",
@@ -3927,7 +3887,7 @@ NS.RegisterNamedMob(122211, {
 -- === END: 122211 ===
 
 -- === ENTRY: 123533 ===
--- generated: daab33f03016
+-- generated: 72f63754e66c
 NS.RegisterNamedMob(123533, {
     name = "Tarneth",
     subtitle = "Titanic watcher · Burning Legion",
@@ -3942,7 +3902,6 @@ NS.RegisterNamedMob(123533, {
         { "Status", "Killable" },
     },
     summary = [=[Tarneth is a keeper located at the Burning Throne in Antorus, the Burning Throne.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 246903,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 62299 ===
--- generated: b996a0edd2a3
+-- generated: 3f32f5ba3615
 NS.RegisterNamedMob(62299, {
     name = "Amani Berserker (Kun-Lai Summit)",
     subtitle = "Forest troll · Amani tribe, Zandalari Invaders",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(62299, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Berserkers are part of the Zandalari Invaders at the Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge",
@@ -143,7 +142,7 @@ NS.RegisterNamedMob(64790, {
 -- === END: 64790 ===
 
 -- === ENTRY: baruk_stoneshaper ===
--- generated: e889cc23f517
+-- generated: c63d2358c5f3
 NS.RegisterNamedMob("baruk_stoneshaper", {
     name = "Baruk Stoneshaper",
     subtitle = "Mogu · Baruk clan",
@@ -160,7 +159,6 @@ NS.RegisterNamedMob("baruk_stoneshaper", {
     summary = [=[
         Baruk Stoneshapers are mogu located in the Yaungol Advance and Mogujia in Kun-Lai Summit and the Vale of Eternal Blossoms during Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309055,
@@ -225,7 +223,7 @@ NS.RegisterNamedMob("baruk_stoneshaper", {
 -- === END: baruk_stoneshaper ===
 
 -- === ENTRY: 67684 ===
--- generated: 5c7313d360f8
+-- generated: 31e48c5410c5
 NS.RegisterNamedMob(67684, {
     name = "Angerling",
     subtitle = "Sha",
@@ -239,7 +237,6 @@ NS.RegisterNamedMob(67684, {
         { "Status", "Killable" },
     },
     summary = [=[Angerlings are sha found at Mogujia in Kun-Lai Summit during the Landfall campaign.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135698,
@@ -259,7 +256,7 @@ NS.RegisterNamedMob(67684, {
 -- === END: 67684 ===
 
 -- === ENTRY: 64639 ===
--- generated: 8b336a0c9ef9
+-- generated: b21f48720d34
 NS.RegisterNamedMob(64639, {
     name = "Amani Outrider",
     subtitle = "Forest troll · Amani tribe, Zandalari Invaders",
@@ -276,7 +273,6 @@ NS.RegisterNamedMob(64639, {
     summary = [=[
         Amani Outriders are forest trolls located on the Isle of Reckoning in Kun-Lai Summit. They ride Gurubashi Riding Raptors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126257,
@@ -299,7 +295,7 @@ NS.RegisterNamedMob(64639, {
 -- === END: 64639 ===
 
 -- === ENTRY: 59148 ===
--- generated: fe42addac28b
+-- generated: 1ef2382acf57
 NS.RegisterNamedMob(59148, {
     name = "Bataari Flamecaller",
     subtitle = "Yaungol · Bataari tribe",
@@ -315,7 +311,6 @@ NS.RegisterNamedMob(59148, {
         { "Status", "Killable" },
     },
     summary = [=[Bataari Flamecallers are yaungol located in Kun-Lai Pass in Kun-Lai Summit]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -419,7 +414,7 @@ NS.RegisterNamedMob(59083, {
 -- === END: 59083 ===
 
 -- === ENTRY: 60370 ===
--- generated: 3bc9084075e8
+-- generated: 2076c1361c98
 NS.RegisterNamedMob(60370, {
     name = "Angry Monkey Totem",
     subtitle = "Totem · Broketooth tribe",
@@ -434,7 +429,6 @@ NS.RegisterNamedMob(60370, {
         { "Status", "Destroyable" },
     },
     summary = [=[Angry Monkey Totem is a totem summoned by Dak Dak located in the Deeper in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116472,
@@ -452,7 +446,7 @@ NS.RegisterNamedMob(60370, {
 -- === END: 60370 ===
 
 -- === ENTRY: 66165 ===
--- generated: c9c6f36b5e16
+-- generated: 9acdc94f0e15
 NS.RegisterNamedMob(66165, {
     name = "Amani Skirmisher",
     subtitle = "Forest troll · Amani tribe, Zandalari Invaders",
@@ -467,7 +461,6 @@ NS.RegisterNamedMob(66165, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Skirmishers are forest trolls attacking in Zouchin Village in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97164,
@@ -486,7 +479,7 @@ NS.RegisterNamedMob(66165, {
 -- === END: 66165 ===
 
 -- === ENTRY: 64203 ===
--- generated: f32d1b5f383e
+-- generated: bbac0d17013f
 NS.RegisterNamedMob(64203, {
     name = "Amani Behemoth",
     subtitle = "Dire troll · Amani tribe, Zandalari Invaders",
@@ -502,7 +495,6 @@ NS.RegisterNamedMob(64203, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Behemoths are dire trolls located near Zouchin Village in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48697,
@@ -520,7 +512,7 @@ NS.RegisterNamedMob(64203, {
 -- === END: 64203 ===
 
 -- === ENTRY: 157222 ===
--- generated: a3f126b66272
+-- generated: 64ef3b3f7a2b
 NS.RegisterNamedMob(157222, {
     name = "Baruk Bladeward",
     subtitle = "Terracotta warrior · Baruk clan",
@@ -536,7 +528,6 @@ NS.RegisterNamedMob(157222, {
         { "Status", "Killable" },
     },
     summary = [=[Baruk Bladewards are terracotta warriors located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309703,
@@ -587,7 +578,7 @@ NS.RegisterNamedMob(157222, {
 -- === END: 157222 ===
 
 -- === ENTRY: 63722 ===
--- generated: 2d5522116ca1
+-- generated: e4d656600b9d
 NS.RegisterNamedMob(63722, {
     name = "Azure Prickly Crawler",
     subtitle = "Deepsea crab",
@@ -602,7 +593,6 @@ NS.RegisterNamedMob(63722, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Prickly Crawlers are deepsea crabs located at Zouchin Strand in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79175,
@@ -636,7 +626,7 @@ NS.RegisterNamedMob(63722, {
 -- === END: 63722 ===
 
 -- === ENTRY: 59523 ===
--- generated: 3bfa2e0b7b1b
+-- generated: 0a1561792fb8
 NS.RegisterNamedMob(59523, {
     name = "Bataari Battleyak",
     subtitle = "Yak · Bataari tribe",
@@ -653,7 +643,6 @@ NS.RegisterNamedMob(59523, {
     summary = [=[
         Bataari Battleyaks are yaks located at Kun-Lai Pass in Kun-Lai Summit. They are fighting against Binan Warriors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97164,
@@ -693,7 +682,7 @@ NS.RegisterNamedMob(64791, {
 -- === END: 64791 ===
 
 -- === ENTRY: 60580 ===
--- generated: eb87c9bcf741
+-- generated: 5258a9ff77a8
 NS.RegisterNamedMob(60580, {
     name = "Amani Skullbreaker",
     subtitle = "Forest troll · Amani tribe, Zandalari Invaders",
@@ -708,7 +697,6 @@ NS.RegisterNamedMob(60580, {
         { "Status", "Killable" },
     },
     summary = [=[Amani Skullbreakers are forest trolls located in Zouchin Province in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bash Skull",
@@ -736,7 +724,7 @@ NS.RegisterNamedMob(60580, {
 -- === END: 60580 ===
 
 -- === ENTRY: 60482 ===
--- generated: 93610603af36
+-- generated: 58c92b1e9708
 NS.RegisterNamedMob(60482, {
     name = "Auburn Rascal",
     subtitle = "Sprite",
@@ -750,7 +738,6 @@ NS.RegisterNamedMob(60482, {
         { "Status", "Killable" },
     },
     summary = [=[Auburn Rascals are sprites located in Auburn Bluffs in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120776,
@@ -764,7 +751,7 @@ NS.RegisterNamedMob(60482, {
 -- === END: 60482 ===
 
 -- === ENTRY: 60032 ===
--- generated: 5639893c08a6
+-- generated: 6f3af254df67
 NS.RegisterNamedMob(60032, {
     name = "Akonu the Embercaller",
     subtitle = "Yaungol · Ordo tribe",
@@ -779,7 +766,6 @@ NS.RegisterNamedMob(60032, {
         { "Status", "Killable" },
     },
     summary = [=[Akonu the Embercaller is a yaungol located at Fire Camp Ordo in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80996,
@@ -802,7 +788,7 @@ NS.RegisterNamedMob(60032, {
 -- === END: 60032 ===
 
 -- === ENTRY: 60745 ===
--- generated: 62bcf975301b
+-- generated: a991693fb757
 NS.RegisterNamedMob(60745, {
     name = "Broketooth Tosser",
     subtitle = "Hozen · Broketooth tribe",
@@ -818,7 +804,6 @@ NS.RegisterNamedMob(60745, {
         { "Status", "Killable" },
     },
     summary = [=[Broketooth Tossers are hozen located in the Burlap Trail in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121249,
@@ -889,7 +874,7 @@ NS.RegisterNamedMob(59384, {
 -- === END: 59384 ===
 
 -- === ENTRY: 60846 ===
--- generated: 7f211e7af88a
+-- generated: c80c0ef35950
 NS.RegisterNamedMob(60846, {
     name = "Blackmane Pillager",
     subtitle = "Gnoll · Blackmane Mercenaries, Zandalar tribe",
@@ -904,7 +889,6 @@ NS.RegisterNamedMob(60846, {
         { "Status", "Killable" },
     },
     summary = [=[Blackmane Pillagers are gnolls located at Zouchin Strand in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -951,7 +935,7 @@ NS.RegisterNamedMob(50944, {
 -- === END: 50944 ===
 
 -- === ENTRY: 59414 ===
--- generated: 7ca6faa51a62
+-- generated: 9891e7f9d48c
 NS.RegisterNamedMob(59414, {
     name = "Broketooth Charger",
     subtitle = "Hozen · Broketooth tribe",
@@ -967,7 +951,6 @@ NS.RegisterNamedMob(59414, {
         { "Status", "Killable" },
     },
     summary = [=[Broketooth Chargers are hozen located at Camp Broketooth in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -993,7 +976,7 @@ NS.RegisterNamedMob(59414, {
 -- === END: 59414 ===
 
 -- === ENTRY: 60090 ===
--- generated: 5f47a44c154f
+-- generated: 704a9a7fae2e
 NS.RegisterNamedMob(60090, {
     name = "Cho Cho the Wicked",
     subtitle = "Hozen",
@@ -1007,7 +990,6 @@ NS.RegisterNamedMob(60090, {
         { "Status", "Killable" },
     },
     summary = [=[Cho Cho the Wicked is a hozen found in Knucklethump Hole in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120947,
@@ -1030,7 +1012,7 @@ NS.RegisterNamedMob(60090, {
 -- === END: 60090 ===
 
 -- === ENTRY: 61224 ===
--- generated: ac6d49e5b069
+-- generated: 37299873e4b8
 NS.RegisterNamedMob(61224, {
     name = "Blind Rage",
     subtitle = "Sha",
@@ -1046,7 +1028,6 @@ NS.RegisterNamedMob(61224, {
     summary = [=[
         Blind Rages are sha manifestations in the Firebough Nook of Kun-Lai Summit. Shado-Master Chong sends adventurers to collect their essence, which he will then craft into a trap for the yaungol leader Kobai.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121246,
@@ -1064,7 +1045,7 @@ NS.RegisterNamedMob(61224, {
 -- === END: 61224 ===
 
 -- === ENTRY: 60560 ===
--- generated: 6c0d8f305fb0
+-- generated: 8f05d8e4a3f4
 NS.RegisterNamedMob(60560, {
     name = "Blackmane Brigand",
     subtitle = "Gnoll · Blackmane Mercenaries, Zandalar tribe",
@@ -1079,7 +1060,6 @@ NS.RegisterNamedMob(60560, {
         { "Status", "Killable" },
     },
     summary = [=[Blackmane Brigands are gnolls located at Zouchin Strand in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79866,
@@ -1107,7 +1087,7 @@ NS.RegisterNamedMob(60560, {
 -- === END: 60560 ===
 
 -- === ENTRY: 98286 ===
--- generated: aefd927f581c
+-- generated: 739ea38704d4
 NS.RegisterNamedMob(98286, {
     name = "Chaos Minion",
     subtitle = "Imp · Burning Legion",
@@ -1124,7 +1104,6 @@ NS.RegisterNamedMob(98286, {
     summary = [=[
         Chaos Minions are imps attacking the Peak of Serenity in Kun-Lai Summit during Before the Storm (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -1138,7 +1117,7 @@ NS.RegisterNamedMob(98286, {
 -- === END: 98286 ===
 
 -- === ENTRY: 60434 ===
--- generated: 5ce1c5888c98
+-- generated: 8b7be32651b9
 NS.RegisterNamedMob(60434, {
     name = "Blackmane Tracker",
     subtitle = "Gnoll · Blackmane Mercenaries, Zandalar tribe",
@@ -1155,7 +1134,6 @@ NS.RegisterNamedMob(60434, {
     summary = [=[
         Blackmane Trackers are gnolls located at Zouchin Strand in Kun-Lai Summit. They have Tamed Hyenas as a pet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80020,
@@ -1211,7 +1189,7 @@ NS.RegisterNamedMob(59443, {
 -- === END: 59443 ===
 
 -- === ENTRY: 60170 ===
--- generated: 95e1377c809c
+-- generated: 6aee67726223
 NS.RegisterNamedMob(60170, {
     name = "Big Gladiator Chief",
     subtitle = "Hozen · Ookin tribe",
@@ -1226,7 +1204,6 @@ NS.RegisterNamedMob(60170, {
         { "Status", "Killable" },
     },
     summary = [=[Big Gladiator Chief is a hozen found at Dooker Dome in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1245,7 +1222,7 @@ NS.RegisterNamedMob(60170, {
 -- === END: 60170 ===
 
 -- === ENTRY: 59803 ===
--- generated: 98a17baf652d
+-- generated: ff1a311df369
 NS.RegisterNamedMob(59803, {
     name = "Broketooth Leaper",
     subtitle = "Hozen · Broketooth tribe",
@@ -1261,7 +1238,6 @@ NS.RegisterNamedMob(59803, {
         { "Status", "Killable" },
     },
     summary = [=[Broketooth Leapers are hozen located at the Burlap Trail in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78622,
@@ -1322,7 +1298,7 @@ NS.RegisterNamedMob(59170, {
 -- === END: 59170 ===
 
 -- === ENTRY: 59802 ===
--- generated: ed9a56aa66b3
+-- generated: dd879b78a461
 NS.RegisterNamedMob(59802, {
     name = "Broketooth Ravager",
     subtitle = "Hozen · Broketooth tribe",
@@ -1338,7 +1314,6 @@ NS.RegisterNamedMob(59802, {
         { "Status", "Killable" },
     },
     summary = [=[Broketooth Ravagers are hozen located at the Burlap Trail in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119580,
@@ -1371,7 +1346,7 @@ NS.RegisterNamedMob(59802, {
 -- === END: 59802 ===
 
 -- === ENTRY: bataari_yaungol ===
--- generated: 5e7c867c1c8b
+-- generated: 576e4d24da0c
 NS.RegisterNamedMob("bataari_yaungol", {
     name = "Bataari Yaungol",
     subtitle = "Yaungol · Bataari tribe",
@@ -1386,7 +1361,6 @@ NS.RegisterNamedMob("bataari_yaungol", {
         { "Status", "Killable" },
     },
     summary = [=[Bataari Yaungol are yaungol who attack Kun-Lai Pass in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1419,7 +1393,7 @@ NS.RegisterNamedMob("bataari_yaungol", {
 -- === END: bataari_yaungol ===
 
 -- === ENTRY: 59335 ===
--- generated: 43cefaf1dac7
+-- generated: 33160b98bd97
 NS.RegisterNamedMob(59335, {
     name = "Burilgi Despoiler",
     subtitle = "Yaungol · Burilgi",
@@ -1437,7 +1411,6 @@ NS.RegisterNamedMob(59335, {
     summary = [=[
         Burilgi Despoilers are yaungol located in Muskpaw Ranch in Kun-Lai Summit. They chase, frighten and sometimes ride Escaped Yaks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -1482,7 +1455,7 @@ NS.RegisterNamedMob(59335, {
 -- === END: 59335 ===
 
 -- === ENTRY: 60195 ===
--- generated: ccd721fb19bf
+-- generated: 7a7b134024fc
 NS.RegisterNamedMob(60195, {
     name = "Broketooth Sneaker",
     subtitle = "Hozen · Broketooth tribe",
@@ -1499,7 +1472,6 @@ NS.RegisterNamedMob(60195, {
     summary = [=[
         Broketooth Sneakers are hozen located in Kun-Lai Summit. Alongside Broketooth Spear-Havers, they ambush the grummel caravans traveling on The Burlap Trail.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123429,
@@ -1533,7 +1505,7 @@ NS.RegisterNamedMob(60946, {
 -- === END: 60946 ===
 
 -- === ENTRY: 100322 ===
--- generated: 5bcaac730953
+-- generated: 7f30dbf6ea49
 NS.RegisterNamedMob(100322, {
     name = "Cloud Serpent (Li Li Stormstout)",
     subtitle = "Cloud serpent",
@@ -1549,7 +1521,6 @@ NS.RegisterNamedMob(100322, {
     summary = [=[
         Cloud Serpent is a cloud serpent summoned by Li Li Stormstout in the Temple of the White Tiger in Kun-Lai Summit during The Voice of Thunder. She also summons it during the Battle for the Exodar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197397,
@@ -1568,7 +1539,7 @@ NS.RegisterNamedMob(100322, {
 -- === END: 100322 ===
 
 -- === ENTRY: 61130 ===
--- generated: 9a51195f01fd
+-- generated: a8e213d985b1
 NS.RegisterNamedMob(61130, {
     name = "Enraged Blacksmith",
     subtitle = "Jinyu · Inkgill tribe",
@@ -1583,7 +1554,6 @@ NS.RegisterNamedMob(61130, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Blacksmiths are jinyu located in Inkgill Mere in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121445,
@@ -1619,7 +1589,7 @@ NS.RegisterNamedMob(61130, {
 -- === END: 61130 ===
 
 -- === ENTRY: 59424 ===
--- generated: c614b4355f8a
+-- generated: bf56d24d4f00
 NS.RegisterNamedMob(59424, {
     name = "Dak Dak",
     subtitle = "Hozen · Broketooth tribe",
@@ -1635,7 +1605,6 @@ NS.RegisterNamedMob(59424, {
         { "Status", "Killable" },
     },
     summary = [=[Dak Dak is the high legend chief of the Broketooth hozen in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116470,
@@ -1664,7 +1633,7 @@ NS.RegisterNamedMob(59424, {
 -- === END: 59424 ===
 
 -- === ENTRY: 68504 ===
--- generated: 616fe414222d
+-- generated: 26db76fec475
 NS.RegisterNamedMob(68504, {
     name = "Dreadweaver Avartu",
     subtitle = "Mogu · Korune clan",
@@ -1684,7 +1653,6 @@ NS.RegisterNamedMob(68504, {
 
         Long ago, he was present when Shan Kien hid the Divine Bell. Instead of retreating with their workers and warriors, Shan Kien left them in the ruins and kicked Avartu back as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135843,
@@ -1725,7 +1693,7 @@ NS.RegisterNamedMob(59419, {
 -- === END: 59419 ===
 
 -- === ENTRY: 60995 ===
--- generated: b42d19e5ecbc
+-- generated: 6c3d89e9b2ea
 NS.RegisterNamedMob(60995, {
     name = "Enraged Enforcer",
     subtitle = "Jinyu · Inkgill tribe",
@@ -1740,7 +1708,6 @@ NS.RegisterNamedMob(60995, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Enforcers are jinyu found at Inkgill Mere in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79877,
@@ -1795,7 +1762,7 @@ NS.RegisterNamedMob(60995, {
 -- === END: 60995 ===
 
 -- === ENTRY: 66707 ===
--- generated: ec67c63ac837
+-- generated: 9c9c9576d078
 NS.RegisterNamedMob(66707, {
     name = "Drakkari Frostweaver",
     subtitle = "Ice troll · Drakkari tribe, Zandalari Invaders",
@@ -1810,7 +1777,6 @@ NS.RegisterNamedMob(66707, {
         { "Status", "Killable" },
     },
     summary = [=[Drakkari Frostweavers are ice trolls located in Zouchin Province in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11831,
@@ -1836,7 +1802,7 @@ NS.RegisterNamedMob(66707, {
 -- === END: 66707 ===
 
 -- === ENTRY: 156877 ===
--- generated: aa05e41af9d7
+-- generated: ef0bc5c412f1
 NS.RegisterNamedMob(156877, {
     name = "Dokani Shadowblade",
     subtitle = "Mogu · Dokani clan",
@@ -1852,7 +1818,6 @@ NS.RegisterNamedMob(156877, {
         { "Status", "Killable" },
     },
     summary = [=[Dokani Shadowblades are mogu located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80576,
@@ -1886,7 +1851,7 @@ NS.RegisterNamedMob(156877, {
 -- === END: 156877 ===
 
 -- === ENTRY: 62165 ===
--- generated: 5b22c3908c3e
+-- generated: 618bef41587a
 NS.RegisterNamedMob(62165, {
     name = "Gong Da",
     subtitle = "Yaungol · Osul tribe",
@@ -1902,7 +1867,6 @@ NS.RegisterNamedMob(62165, {
         { "Status", "Killable" },
     },
     summary = [=[Gong Da is a yaungol located in Shado-Li Basin in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120371,
@@ -1927,7 +1891,7 @@ NS.RegisterNamedMob(62165, {
 -- === END: 62165 ===
 
 -- === ENTRY: 156321 ===
--- generated: 0ef52841efc2
+-- generated: d10c21437f48
 NS.RegisterNamedMob(156321, {
     name = "Dokani Bloodbinder",
     subtitle = "Mogu · Dokani clan",
@@ -1943,7 +1907,6 @@ NS.RegisterNamedMob(156321, {
         { "Status", "Killable" },
     },
     summary = [=[Dokani Bloodbinders are mogu located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309768,
@@ -1989,7 +1952,7 @@ NS.RegisterNamedMob(156321, {
 -- === END: 156321 ===
 
 -- === ENTRY: 59165 ===
--- generated: bd6708c2b82a
+-- generated: bbfee680c729
 NS.RegisterNamedMob(59165, {
     name = "Enraged Spearman",
     subtitle = "Jinyu · Inkgill tribe",
@@ -2004,7 +1967,6 @@ NS.RegisterNamedMob(59165, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Spearmen are jinyu found at Inkgill Mere in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121479,
@@ -2045,7 +2007,7 @@ NS.RegisterNamedMob(59165, {
 -- === END: 59165 ===
 
 -- === ENTRY: 156318 ===
--- generated: 4d9c64f6421c
+-- generated: 24b35e69d21c
 NS.RegisterNamedMob(156318, {
     name = "Dokani Warframe",
     subtitle = "Blood golem · Dokani clan",
@@ -2061,7 +2023,6 @@ NS.RegisterNamedMob(156318, {
         { "Status", "Destroyable" },
     },
     summary = [=[Dokani Warframes are blood golems located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308352,
@@ -2084,7 +2045,7 @@ NS.RegisterNamedMob(156318, {
 -- === END: 156318 ===
 
 -- === ENTRY: 61537 ===
--- generated: 9cb589c8a2d7
+-- generated: a7c883a19281
 NS.RegisterNamedMob(61537, {
     name = "Enraged Cavalier",
     subtitle = "Jinyu · Inkgill tribe",
@@ -2101,7 +2062,6 @@ NS.RegisterNamedMob(61537, {
     summary = [=[
         Enraged Cavaliers are jinyu found at Inkgill Mere in Kun-Lai Summit. They ride Inkgill Strider Mounts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64062,
@@ -2124,7 +2084,7 @@ NS.RegisterNamedMob(61537, {
 -- === END: 61537 ===
 
 -- === ENTRY: 143504 ===
--- generated: 4cbb4bbabcaa
+-- generated: a184cbda117f
 NS.RegisterNamedMob(143504, {
     name = "Echo of Warlord Zaela",
     subtitle = "Orc",
@@ -2140,7 +2100,6 @@ NS.RegisterNamedMob(143504, {
     summary = [=[
         Echo of Warlord Zaela is a projection of Zaela appearing in the Temple of the White Tiger in Kun-Lai Summit during Echo of Warlord Zaela (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280122,
@@ -2168,7 +2127,7 @@ NS.RegisterNamedMob(143504, {
 -- === END: 143504 ===
 
 -- === ENTRY: 59166 ===
--- generated: cb6abe5e8a63
+-- generated: 400e78b26400
 NS.RegisterNamedMob(59166, {
     name = "Enraged Priest",
     subtitle = "Jinyu · Inkgill tribe",
@@ -2183,7 +2142,6 @@ NS.RegisterNamedMob(59166, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Priests are jinyu found at Inkgill Mere in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31516,
@@ -2232,7 +2190,7 @@ NS.RegisterNamedMob(59166, {
 -- === END: 59166 ===
 
 -- === ENTRY: 64551 ===
--- generated: deea5233bdee
+-- generated: 26d34fd33c8b
 NS.RegisterNamedMob(64551, {
     name = "Duskwing Crow",
     subtitle = "Crow",
@@ -2246,7 +2204,6 @@ NS.RegisterNamedMob(64551, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwing Crows are crows located on the Isle of Reckoning in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126223,
@@ -2312,7 +2269,7 @@ NS.RegisterNamedMob(120827, {
 -- === END: 120827 ===
 
 -- === ENTRY: 120797 ===
--- generated: 407dbc084035
+-- generated: 52e243cf1256
 NS.RegisterNamedMob(120797, {
     name = "Dookya",
     subtitle = "Hozen",
@@ -2326,7 +2283,6 @@ NS.RegisterNamedMob(120797, {
         { "Status", "Killable" },
     },
     summary = [=[Dookya is a hozen located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125311,
@@ -2354,7 +2310,7 @@ NS.RegisterNamedMob(120797, {
 -- === END: 120797 ===
 
 -- === ENTRY: 64726 ===
--- generated: c2b9c7ad0dfa
+-- generated: 5ccf77bbb333
 NS.RegisterNamedMob(64726, {
     name = "Elder Shoreshell Snapper",
     subtitle = "Dragon turtle",
@@ -2368,7 +2324,6 @@ NS.RegisterNamedMob(64726, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Shoreshell Snappers are dragon turtles located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125350,
@@ -2394,7 +2349,7 @@ NS.RegisterNamedMob(64726, {
 -- === END: 64726 ===
 
 -- === ENTRY: 66169 ===
--- generated: fe15af618cb2
+-- generated: 083aef45502a
 NS.RegisterNamedMob(66169, {
     name = "Farraki Dervish",
     subtitle = "Sand troll · Farraki, Zandalari Invaders",
@@ -2409,7 +2364,6 @@ NS.RegisterNamedMob(66169, {
         { "Status", "Killable" },
     },
     summary = [=[Farraki Dervishes are sand trolls located in Zouchin Village in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Potion of Crazy Speed",
@@ -2424,7 +2378,7 @@ NS.RegisterNamedMob(66169, {
 -- === END: 66169 ===
 
 -- === ENTRY: 98785 ===
--- generated: f7cf082a250d
+-- generated: b235faf91230
 NS.RegisterNamedMob(98785, {
     name = "Felblood Packhound",
     subtitle = "Felstalker · Burning Legion",
@@ -2441,7 +2395,6 @@ NS.RegisterNamedMob(98785, {
     summary = [=[
         Felblood Packhounds are felstalkers attacking the Peak of Serenity in Kun-Lai Summit during Before the Storm (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203401,
@@ -2460,7 +2413,7 @@ NS.RegisterNamedMob(98785, {
 -- === END: 98785 ===
 
 -- === ENTRY: 97966 ===
--- generated: 602cf9c369ef
+-- generated: e92c319d496d
 NS.RegisterNamedMob(97966, {
     name = "Felblade Destroyer",
     subtitle = "Felguard · Burning Legion",
@@ -2477,7 +2430,6 @@ NS.RegisterNamedMob(97966, {
     summary = [=[
         Felblade Destroyers are felguard attacking the Peak of Serenity in Kun-Lai Summit during Before the Storm (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182505,
@@ -2491,7 +2443,7 @@ NS.RegisterNamedMob(97966, {
 -- === END: 97966 ===
 
 -- === ENTRY: 64202 ===
--- generated: 24c554bc91e7
+-- generated: 264508774244
 NS.RegisterNamedMob(64202, {
     name = "Gurubashi Hexxer (Zandalar Invaders)",
     subtitle = "Jungle troll · Gurubashi tribe, Zandalari Invaders",
@@ -2506,7 +2458,6 @@ NS.RegisterNamedMob(64202, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Hexxers are jungle trolls located in Zouchin Province in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126241,
@@ -2541,7 +2492,7 @@ NS.RegisterNamedMob(64202, {
 -- === END: 64202 ===
 
 -- === ENTRY: 63673 ===
--- generated: 1548b9ed2b9f
+-- generated: 57aff1f50ef3
 NS.RegisterNamedMob(63673, {
     name = "Farraki Sand-Stormer",
     subtitle = "Sand troll · Farraki tribe, Zandalari Invaders",
@@ -2556,7 +2507,6 @@ NS.RegisterNamedMob(63673, {
         { "Status", "Killable" },
     },
     summary = [=[Farraki Sand-Stormers are sand trolls located in Zouchin Strand in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Winds",
@@ -2594,7 +2544,7 @@ NS.RegisterNamedMob(155985, {
 -- === END: 155985 ===
 
 -- === ENTRY: 66349 ===
--- generated: be11dfde6258
+-- generated: 10b1d40c76ec
 NS.RegisterNamedMob(66349, {
     name = "Gurubashi Bat Rider (Kun-Lai Summit)",
     subtitle = "Jungle troll · Gurubashi tribe, Zandalari Invaders",
@@ -2609,7 +2559,6 @@ NS.RegisterNamedMob(66349, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Bat Riders are jungle trolls located in Zouchin Village in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24024,
@@ -2623,7 +2572,7 @@ NS.RegisterNamedMob(66349, {
 -- === END: 66349 ===
 
 -- === ENTRY: 60459 ===
--- generated: e8d3d3a33daa
+-- generated: c78694a9ffb8
 NS.RegisterNamedMob(60459, {
     name = "Flame Rider",
     subtitle = "Yaungol · Yongqi tribe",
@@ -2638,7 +2587,6 @@ NS.RegisterNamedMob(60459, {
         { "Status", "Killable" },
     },
     summary = [=[Flame Riders are yaungol located at Fire Camp Yongqi in Kun-Lai Summit. They are riding mushan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120939,
@@ -2659,7 +2607,7 @@ NS.RegisterNamedMob(60459, {
 -- === END: 60459 ===
 
 -- === ENTRY: 59181 ===
--- generated: d0afa177b03d
+-- generated: 0fee09d898dd
 NS.RegisterNamedMob(59181, {
     name = "Enraged Tideweaver",
     subtitle = "Jinyu · Inkgill tribe",
@@ -2674,7 +2622,6 @@ NS.RegisterNamedMob(59181, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Tideweavers are jinyu found at Inkgill Mere in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118525,
@@ -2752,7 +2699,7 @@ NS.RegisterNamedMob(62362, {
 -- === END: 62362 ===
 
 -- === ENTRY: 61530 ===
--- generated: c9c3a81b2f12
+-- generated: ff6121a26a79
 NS.RegisterNamedMob(61530, {
     name = "Explosive Hatred",
     subtitle = "Sha",
@@ -2767,7 +2714,6 @@ NS.RegisterNamedMob(61530, {
         { "Status", "Killable" },
     },
     summary = [=[Explosive Hatreds are small sha located in Inkgill Ritual Island at Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120932,
@@ -2820,7 +2766,7 @@ NS.RegisterNamedMob(66174, {
 -- === END: 66174 ===
 
 -- === ENTRY: 63372 ===
--- generated: 813a2dea3594
+-- generated: 357088a3e502
 NS.RegisterNamedMob(63372, {
     name = "Guardian of the Peak",
     subtitle = "Pandaren",
@@ -2837,7 +2783,6 @@ NS.RegisterNamedMob(63372, {
     summary = [=[
         Guardians of the Peak are pandaren guards hired by the grummles to guard their most important settlements, such as the Grummle Bazaar. They are apparently natives to Kun-Lai Summit. They are paid to supplant the Shado-Pan, usual protectors of the grummles, now busy with fighting the mantid and the sha corrupting them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -2875,7 +2820,7 @@ NS.RegisterNamedMob(63372, {
 -- === END: 63372 ===
 
 -- === ENTRY: 64643 ===
--- generated: d5483d436785
+-- generated: 3f7d5a5e9c8a
 NS.RegisterNamedMob(64643, {
     name = "Gurubashi Headsplitter",
     subtitle = "Jungle troll · Gurubashi tribe, Zandalari Invaders",
@@ -2890,7 +2835,6 @@ NS.RegisterNamedMob(64643, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Headsplitters are jungle trolls located on the Isle of Reckoning in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126295,
@@ -2913,7 +2857,7 @@ NS.RegisterNamedMob(64643, {
 -- === END: 64643 ===
 
 -- === ENTRY: 69943 ===
--- generated: 19945a3197a0
+-- generated: 60ad9c139fd3
 NS.RegisterNamedMob(69943, {
     name = "Gumi",
     subtitle = "Porcupine",
@@ -2927,7 +2871,6 @@ NS.RegisterNamedMob(69943, {
         { "Status", "Killable" },
     },
     summary = [=[Gumi is a porcupine located at the northwest of One Keg in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138472,
@@ -2989,7 +2932,7 @@ NS.RegisterNamedMob(60775, {
 -- === END: 60775 ===
 
 -- === ENTRY: 105256 ===
--- generated: 4756cc469831
+-- generated: 1625b63eda93
 NS.RegisterNamedMob(105256, {
     name = "Eye of Keletress",
     subtitle = "Eye of Kilrogg",
@@ -3004,7 +2947,6 @@ NS.RegisterNamedMob(105256, {
         { "Status", "Killable" },
     },
     summary = [=[Eyes of Keletress are Lady Keletress' eyes of Kilrogg located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213146,
@@ -3028,7 +2970,7 @@ NS.RegisterNamedMob(105256, {
 -- === END: 105256 ===
 
 -- === ENTRY: 66570 ===
--- generated: 31ba93d2bde5
+-- generated: 39e195e94dd5
 NS.RegisterNamedMob(66570, {
     name = "Farraki Assassin",
     subtitle = "Sand troll · Farraki, Zandalari Invaders",
@@ -3044,7 +2986,6 @@ NS.RegisterNamedMob(66570, {
         { "Status", "Killable" },
     },
     summary = [=[Farraki Assassins are sand trolls located in Zouchin Province in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131565,
@@ -3058,7 +2999,7 @@ NS.RegisterNamedMob(66570, {
 -- === END: 66570 ===
 
 -- === ENTRY: 97950 ===
--- generated: e84896e6a03e
+-- generated: dfb7fd916b70
 NS.RegisterNamedMob(97950, {
     name = "Felflame Dreadhound",
     subtitle = "Felstalker · Burning Legion",
@@ -3075,7 +3016,6 @@ NS.RegisterNamedMob(97950, {
     summary = [=[
         Felflame Dreadhounds are felstalkers found at the Peak of Serenity in Kun-Lai Summit during Before the Storm (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182566,
@@ -3096,7 +3036,7 @@ NS.RegisterNamedMob(97950, {
 -- === END: 97950 ===
 
 -- === ENTRY: 64642 ===
--- generated: da7a340ec5d9
+-- generated: 6a7290b41540
 NS.RegisterNamedMob(64642, {
     name = "Gurubashi Worshipper",
     subtitle = "Jungle troll · Zandalari Invaders",
@@ -3111,7 +3051,6 @@ NS.RegisterNamedMob(64642, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Worshippers are jungle trolls located on the Isle of Reckoning in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126297,
@@ -3139,7 +3078,7 @@ NS.RegisterNamedMob(64642, {
 -- === END: 64642 ===
 
 -- === ENTRY: 59670 ===
--- generated: 77e9be516cb7
+-- generated: 279de9bb86b7
 NS.RegisterNamedMob(59670, {
     name = "Highlands Mushan",
     subtitle = "Mushan",
@@ -3158,7 +3097,6 @@ NS.RegisterNamedMob(59670, {
 
         They are also present during the events of the Assault in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125384,
@@ -3178,7 +3116,7 @@ NS.RegisterNamedMob(59670, {
 -- === END: 59670 ===
 
 -- === ENTRY: 60826 ===
--- generated: b657ca111a1e
+-- generated: 92c638b7709e
 NS.RegisterNamedMob(60826, {
     name = "Imperial Guard",
     subtitle = "Mogu · Emperor's Shield",
@@ -3194,7 +3132,6 @@ NS.RegisterNamedMob(60826, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Guards are level 87 mogu found within the Tomb of Secrets at Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129085,
@@ -3241,7 +3178,7 @@ NS.RegisterNamedMob(59367, {
 -- === END: 59367 ===
 
 -- === ENTRY: 120798 ===
--- generated: 6f35d6a72863
+-- generated: 9345de90e2a3
 NS.RegisterNamedMob(120798, {
     name = "Hozen Crag-Leaper",
     subtitle = "Hozen",
@@ -3255,7 +3192,6 @@ NS.RegisterNamedMob(120798, {
         { "Status", "Killable" },
     },
     summary = [=[Hozen Crag-Leapers are hozen located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115006,
@@ -3273,7 +3209,7 @@ NS.RegisterNamedMob(120798, {
 -- === END: 120798 ===
 
 -- === ENTRY: 59540 ===
--- generated: dab62767a3ae
+-- generated: b53dde833c26
 NS.RegisterNamedMob(59540, {
     name = "Hungry Yeti",
     subtitle = "Yeti",
@@ -3287,7 +3223,6 @@ NS.RegisterNamedMob(59540, {
         { "Status", "Killable" },
     },
     summary = [=[Hungry Yetis are yetis found in Kun-Lai Summit. They are holding fish.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84709,
@@ -3310,7 +3245,7 @@ NS.RegisterNamedMob(59540, {
 -- === END: 59540 ===
 
 -- === ENTRY: 120799 ===
--- generated: dc40c55e9d5d
+-- generated: b2c1d1e35073
 NS.RegisterNamedMob(120799, {
     name = "Hozen Snowthumper",
     subtitle = "Hozen",
@@ -3324,7 +3259,6 @@ NS.RegisterNamedMob(120799, {
         { "Status", "Killable" },
     },
     summary = [=[Hozen Snowthumpers are hozen located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115006,
@@ -3347,7 +3281,7 @@ NS.RegisterNamedMob(120799, {
 -- === END: 120799 ===
 
 -- === ENTRY: 98217 ===
--- generated: b4cf0f691af6
+-- generated: a2158e5e16c9
 NS.RegisterNamedMob(98217, {
     name = "Portal Master Jorvinax",
     subtitle = "Fel lord · Burning Legion",
@@ -3362,7 +3296,6 @@ NS.RegisterNamedMob(98217, {
         { "Status", "Killable" },
     },
     summary = [=[Portal Master Jorvinax is a fel lord located at the Peak of Serenity.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194300,
@@ -3381,7 +3314,7 @@ NS.RegisterNamedMob(98217, {
 -- === END: 98217 ===
 
 -- === ENTRY: 61571 ===
--- generated: 7d09074cd39f
+-- generated: 360c42fb1f06
 NS.RegisterNamedMob(61571, {
     name = "Imperial Soul-Harvester",
     subtitle = "Mogu",
@@ -3395,7 +3328,6 @@ NS.RegisterNamedMob(61571, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Soul-Harvesters are mogu located in the Tomb of Shadows in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120787,
@@ -3423,7 +3355,7 @@ NS.RegisterNamedMob(61571, {
 -- === END: 61571 ===
 
 -- === ENTRY: 68005 ===
--- generated: 3f11fda12f6a
+-- generated: badf9d222d9b
 NS.RegisterNamedMob(68005, {
     name = "The Jade Warlord",
     subtitle = "Mogu",
@@ -3437,7 +3369,6 @@ NS.RegisterNamedMob(68005, {
         { "Status", "Killable" },
     },
     summary = [=[The Jade Warlord was a powerful mogu spellcaster.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133976,
@@ -3500,7 +3431,7 @@ NS.RegisterNamedMob(50354, {
 -- === END: 50354 ===
 
 -- === ENTRY: 60030 ===
--- generated: 730550e5279b
+-- generated: a745577ed338
 NS.RegisterNamedMob(60030, {
     name = "Harala the Firespeaker",
     subtitle = "Yaungol · Ordo tribe",
@@ -3515,7 +3446,6 @@ NS.RegisterNamedMob(60030, {
         { "Status", "Killable" },
     },
     summary = [=[Harala the Firespeaker is a yaungol located at Fire Camp Ordo in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -3560,7 +3490,7 @@ NS.RegisterNamedMob(64630, {
 -- === END: 64630 ===
 
 -- === ENTRY: 64631 ===
--- generated: 69fcdd8c648a
+-- generated: 984b1b6fb712
 NS.RegisterNamedMob(64631, {
     name = "Gurubashi Witch Doctor",
     subtitle = "Jungle troll · Gurubashi tribe, Zandalari Invaders",
@@ -3575,7 +3505,6 @@ NS.RegisterNamedMob(64631, {
         { "Status", "Killable" },
     },
     summary = [=[Gurubashi Witch Doctors are jungle trolls located on the Isle of Reckoning in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126241,
@@ -3612,7 +3541,7 @@ NS.RegisterNamedMob(64631, {
 -- === END: 64631 ===
 
 -- === ENTRY: 156420 ===
--- generated: c1d700ce187b
+-- generated: 766f49446056
 NS.RegisterNamedMob(156420, {
     name = "Huo the Lightning-Fist",
     subtitle = "Mogu · Zan-Tien clan",
@@ -3627,7 +3556,6 @@ NS.RegisterNamedMob(156420, {
         { "Status", "Killable" },
     },
     summary = [=[Huo the Lightning-Fist is a mogu located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306873,
@@ -3724,7 +3652,7 @@ NS.RegisterNamedMob(61641, {
 -- === END: 61641 ===
 
 -- === ENTRY: 98011 ===
--- generated: 92e25562172d
+-- generated: ac8f215441b4
 NS.RegisterNamedMob(98011, {
     name = "Infernal Destroyer (Kun-Lai Summit)",
     subtitle = "Infernal · Burning Legion",
@@ -3741,7 +3669,6 @@ NS.RegisterNamedMob(98011, {
     summary = [=[
         Infernal Destroyer is an infernal who attacked Initiate Chuang in the Shrine of the Ox in Kun-Lai Summit during Before the Storm (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205259,
@@ -3755,7 +3682,7 @@ NS.RegisterNamedMob(98011, {
 -- === END: 98011 ===
 
 -- === ENTRY: 59671 ===
--- generated: 9b74b3153b26
+-- generated: 125b6ab7a724
 NS.RegisterNamedMob(59671, {
     name = "Highlands Calf",
     subtitle = "Mushan",
@@ -3774,7 +3701,6 @@ NS.RegisterNamedMob(59671, {
 
         They are present during the events of the Assault in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128114,
@@ -3799,7 +3725,7 @@ NS.RegisterNamedMob(59671, {
 -- === END: 59671 ===
 
 -- === ENTRY: 98496 ===
--- generated: 3d737a497632
+-- generated: 77c674b67e8f
 NS.RegisterNamedMob(98496, {
     name = "Infernal Invader (Kun-Lai Summit)",
     subtitle = "Infernal · Burning Legion",
@@ -3816,7 +3742,6 @@ NS.RegisterNamedMob(98496, {
     summary = [=[
         The Infernal Invader is an infernal that spawns at the Peak of Serenity in Kun-Lai Summit during Before the Storm (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205259,
@@ -3830,7 +3755,7 @@ NS.RegisterNamedMob(98496, {
 -- === END: 98496 ===
 
 -- === ENTRY: 60564 ===
--- generated: 782332fd42ca
+-- generated: 79b5fec59566
 NS.RegisterNamedMob(60564, {
     name = "Kafa-Crazed Yeti",
     subtitle = "Yeti",
@@ -3846,7 +3771,6 @@ NS.RegisterNamedMob(60564, {
     summary = [=[
         Kafa-Crazed Yetis are yetis located on Kota Peak in Kun-Lai Summit. They have become aggressively addicted to kafa as a result of eating the Kafa-Crazed Mountain Goats. Uncle Keenbean wants them killed before they come down from the mountain in search of more kafa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116953,
@@ -3874,7 +3798,7 @@ NS.RegisterNamedMob(60564, {
 -- === END: 60564 ===
 
 -- === ENTRY: 68401 ===
--- generated: 80240e35a42d
+-- generated: fd5f9600045d
 NS.RegisterNamedMob(68401, {
     name = "Korune Mutilator",
     subtitle = "Mogu · Korune clan",
@@ -3889,7 +3813,6 @@ NS.RegisterNamedMob(68401, {
         { "Status", "Killable" },
     },
     summary = [=[Korune Mutilators are mogu located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135300,
@@ -3910,7 +3833,7 @@ NS.RegisterNamedMob(68401, {
 -- === END: 68401 ===
 
 -- === ENTRY: 66933 ===
--- generated: 797ecbb333f4
+-- generated: 1b9567b94cce
 NS.RegisterNamedMob(66933, {
     name = "Kishak",
     subtitle = "Makrura",
@@ -3924,7 +3847,6 @@ NS.RegisterNamedMob(66933, {
         { "Status", "Killable" },
     },
     summary = [=[Kishak is an elite makrura that patrols the beach of the northern coast of Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81219,
@@ -3962,7 +3884,7 @@ NS.RegisterNamedMob(66933, {
 -- === END: 66933 ===
 
 -- === ENTRY: 66472 ===
--- generated: 0d724249faa1
+-- generated: 59d2ebf2242c
 NS.RegisterNamedMob(66472, {
     name = "King Spineclaw",
     subtitle = "Deepsea crab",
@@ -3976,7 +3898,6 @@ NS.RegisterNamedMob(66472, {
         { "Status", "Killable" },
     },
     summary = [=[King Spineclaws are deepsea crabs located on the northern coast of Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117380,
@@ -3990,7 +3911,7 @@ NS.RegisterNamedMob(66472, {
 -- === END: 66472 ===
 
 -- === ENTRY: 61541 ===
--- generated: fb46db1c21da
+-- generated: 7b9557a83659
 NS.RegisterNamedMob(61541, {
     name = "Prophet Khar'zul",
     subtitle = "Zandalari troll · Zandalari Empire, Zandalari Invaders",
@@ -4008,7 +3929,6 @@ NS.RegisterNamedMob(61541, {
     summary = [=[
         Prophet Khar'zul is the leader of Zandalari expedition in Pandaria. He resides at Thunder's Call on the northern end of Isle of Reckoning and plans to resurrect the first emperor of the mogu, Lei Shen - the "Thunder King".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120377,
@@ -4040,7 +3960,7 @@ NS.RegisterNamedMob(61541, {
 -- === END: 61541 ===
 
 -- === ENTRY: 61303 ===
--- generated: e7571ca22d74
+-- generated: aead641b1ef0
 NS.RegisterNamedMob(61303, {
     name = "Kobai",
     subtitle = "Yaungol · Malevolent Fury",
@@ -4057,7 +3977,6 @@ NS.RegisterNamedMob(61303, {
     summary = [=[
         Kobai is a yaungol leader located in the Firebough Nook of Kun-Lai Summit. He is possessed through a magical mask by the sha known as Malevolent Fury. Shado-Master Chong had adventurers defeat Blind Rages to collect their essence which he would then craft into a Blinding Rage Trap for Kobai. Trapped, Kobai's mask was able to be removed and the sha would instead try and take control of the adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Recklessness",
@@ -4083,7 +4002,7 @@ NS.RegisterNamedMob(61303, {
 -- === END: 61303 ===
 
 -- === ENTRY: 67574 ===
--- generated: f7c99b3a166c
+-- generated: ec554f7b60a8
 NS.RegisterNamedMob(67574, {
     name = "Korune Guardian",
     subtitle = "Quilen · Korune clan",
@@ -4098,7 +4017,6 @@ NS.RegisterNamedMob(67574, {
         { "Status", "Killable" },
     },
     summary = [=[Korune Guardians are quilen located in Mogujia in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129091,
@@ -4228,7 +4146,7 @@ NS.RegisterNamedMob(68410, {
 -- === END: 68410 ===
 
 -- === ENTRY: 60493 ===
--- generated: de968e198506
+-- generated: c1fcf42125d7
 NS.RegisterNamedMob(60493, {
     name = "Kafa-Crazed Mountain Goat",
     subtitle = "Goat",
@@ -4244,7 +4162,6 @@ NS.RegisterNamedMob(60493, {
     summary = [=[
         Kafa-Crazed Mountain Goats are goats located on Kota Peak in Kun-Lai Summit. They have become aggressively addicted to kafa as a result of being overfed with kafa berries by Cousin Gootfur as part of his "Kafa'goot" scheme.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116866,
@@ -4272,7 +4189,7 @@ NS.RegisterNamedMob(60493, {
 -- === END: 60493 ===
 
 -- === ENTRY: shan_kien ===
--- generated: ce76a58a828d
+-- generated: e87b1c822dfb
 NS.RegisterNamedMob("shan_kien", {
     name = "Shan Kien",
     subtitle = "Mogu · Korune clan",
@@ -4293,7 +4210,6 @@ NS.RegisterNamedMob("shan_kien", {
 
         This is the last time Shan Kien is seen, and it's unknown what became of him, though he was likely killed by Garrosh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134826,
@@ -4326,7 +4242,7 @@ NS.RegisterNamedMob("shan_kien", {
 -- === END: shan_kien ===
 
 -- === ENTRY: 59430 ===
--- generated: 449cb4da6100
+-- generated: f187260d7305
 NS.RegisterNamedMob(59430, {
     name = "Hateful Ko Ko",
     subtitle = "Hozen · Broketooth tribe",
@@ -4342,7 +4258,6 @@ NS.RegisterNamedMob(59430, {
         { "Status", "Killable" },
     },
     summary = [=[Hateful Ko Ko is a hozen found in the Deeper in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12555,
@@ -4379,7 +4294,7 @@ NS.RegisterNamedMob(59430, {
 -- === END: 59430 ===
 
 -- === ENTRY: 68550 ===
--- generated: c6c48195d578
+-- generated: 3a0fc633f32e
 NS.RegisterNamedMob(68550, {
     name = "Korune Spirit",
     subtitle = "Mogu · Korune clan",
@@ -4397,7 +4312,6 @@ NS.RegisterNamedMob(68550, {
     summary = [=[
         Korune Spirits are mogu ghosts located in the Ruins of Korune in Kun-Lai Summit during The Divine Bell (Alliance). They are in packs of 6-7.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135607,
@@ -4417,7 +4331,7 @@ NS.RegisterNamedMob(68550, {
 -- === END: 68550 ===
 
 -- === ENTRY: 59410 ===
--- generated: 244d729474cf
+-- generated: 21488e528ec3
 NS.RegisterNamedMob(59410, {
     name = "Knucklethump Smasher",
     subtitle = "Hozen · Knucklethump tribe",
@@ -4433,7 +4347,6 @@ NS.RegisterNamedMob(59410, {
         { "Status", "Killable" },
     },
     summary = [=[Knucklethump Smashers are hozen found at the Knucklethump Hole in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121285,
@@ -4477,7 +4390,7 @@ NS.RegisterNamedMob(59410, {
 -- === END: 59410 ===
 
 -- === ENTRY: 59682 ===
--- generated: a2ff069d36c6
+-- generated: d28c825eadca
 NS.RegisterNamedMob(59682, {
     name = "Knucklethump Snatcher",
     subtitle = "Hozen · Knucklethump tribe",
@@ -4492,7 +4405,6 @@ NS.RegisterNamedMob(59682, {
         { "Status", "Killable" },
     },
     summary = [=[Knucklethump Snatchers are hozen located in the Burlap Trail in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114249,
@@ -4565,7 +4477,7 @@ NS.RegisterNamedMob(60138, {
 -- === END: 60138 ===
 
 -- === ENTRY: 59412 ===
--- generated: 3f52d464ef3e
+-- generated: 5e708b412473
 NS.RegisterNamedMob(59412, {
     name = "Knucklethump Jibstabber",
     subtitle = "Hozen · Knucklethump tribe",
@@ -4580,7 +4492,6 @@ NS.RegisterNamedMob(59412, {
         { "Status", "Killable" },
     },
     summary = [=[Knucklethump Jibstabbers are hozen located in Knucklethump Hole in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121249,
@@ -4603,7 +4514,7 @@ NS.RegisterNamedMob(59412, {
 -- === END: 59412 ===
 
 -- === ENTRY: 60804 ===
--- generated: d076f88745ce
+-- generated: 50db06ff9331
 NS.RegisterNamedMob(60804, {
     name = "Lightfooted Snapclaw",
     subtitle = "Water strider",
@@ -4617,7 +4528,6 @@ NS.RegisterNamedMob(60804, {
         { "Status", "Killable" },
     },
     summary = [=[Lightfooted Snapclaws are water striders located at Zouchin Strand in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118385,
@@ -4635,7 +4545,7 @@ NS.RegisterNamedMob(60804, {
 -- === END: 60804 ===
 
 -- === ENTRY: 61843 ===
--- generated: f130604ad13d
+-- generated: 3fb5a7be07b5
 NS.RegisterNamedMob(61843, {
     name = "Kun-Lai Corpsepicker",
     subtitle = "Condor",
@@ -4649,7 +4559,6 @@ NS.RegisterNamedMob(61843, {
         { "Status", "Killable" },
     },
     summary = [=[Kun-Lai Corpsepickers are condors located in Shado-Li Basin in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117516,
@@ -4695,7 +4604,7 @@ NS.RegisterNamedMob(60008, {
 -- === END: 60008 ===
 
 -- === ENTRY: 60572 ===
--- generated: 228b4ac3dca5
+-- generated: 38e39f1af6ee
 NS.RegisterNamedMob(60572, {
     name = "Nakk'rakas",
     subtitle = "Zandalari troll",
@@ -4709,7 +4618,6 @@ NS.RegisterNamedMob(60572, {
         { "Status", "Killable" },
     },
     summary = [=[Nakk'rakas is a Zandalari troll located in the Tomb of Secrets in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120300,
@@ -4756,7 +4664,7 @@ NS.RegisterNamedMob(60572, {
 -- === END: 60572 ===
 
 -- === ENTRY: 59797 ===
--- generated: bc00ffc8d699
+-- generated: 86cff67d245d
 NS.RegisterNamedMob(59797, {
     name = "Mogujia Soul-Caller",
     subtitle = "Mogu",
@@ -4774,7 +4682,6 @@ NS.RegisterNamedMob(59797, {
 
         Elder Tsulan and Elder Shiao send Alliance and Horde adventurers to end his life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84533,
@@ -4808,7 +4715,7 @@ NS.RegisterNamedMob(59797, {
 -- === END: 59797 ===
 
 -- === ENTRY: 59969 ===
--- generated: c2a520287c07
+-- generated: 2de700d66ffe
 NS.RegisterNamedMob(59969, {
     name = "Musaan the Blazecaster",
     subtitle = "Yaungol · Ordo tribe",
@@ -4823,7 +4730,6 @@ NS.RegisterNamedMob(59969, {
         { "Status", "Killable" },
     },
     summary = [=[Musaan the Blazecaster is a yaungol located at Fire Camp Ordo in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -4846,7 +4752,7 @@ NS.RegisterNamedMob(59969, {
 -- === END: 59969 ===
 
 -- === ENTRY: 59805 ===
--- generated: b1de11ab36dc
+-- generated: d7ac02fefc86
 NS.RegisterNamedMob(59805, {
     name = "Mo Mo",
     subtitle = "Hozen",
@@ -4860,7 +4766,6 @@ NS.RegisterNamedMob(59805, {
         { "Status", "Killable" },
     },
     summary = [=[Mo Mo is a hozen located at Broketooth Outpost in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120926,
@@ -4908,7 +4813,7 @@ NS.RegisterNamedMob(59805, {
 -- === END: 59805 ===
 
 -- === ENTRY: 65423 ===
--- generated: 44457e88513d
+-- generated: 70b7c6e6c576
 NS.RegisterNamedMob(65423, {
     name = "Lost Soul (Kun-Lai Summit)",
     subtitle = "Mogu",
@@ -4922,7 +4827,6 @@ NS.RegisterNamedMob(65423, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Souls are mogu ghosts located in the Path of Conquerors in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32651,
@@ -4945,7 +4849,7 @@ NS.RegisterNamedMob(65423, {
 -- === END: 65423 ===
 
 -- === ENTRY: 97811 ===
--- generated: 456e0539593c
+-- generated: 9236c806e226
 NS.RegisterNamedMob(97811, {
     name = "Morvath the Reaver",
     subtitle = "Wrathguard",
@@ -4959,7 +4863,6 @@ NS.RegisterNamedMob(97811, {
         { "Status", "Killable" },
     },
     summary = [=[Morvath the Reaver is a wrathguard located at the Peak of Serenity in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193026,
@@ -5035,7 +4938,7 @@ NS.RegisterNamedMob(64745, {
 -- === END: 64745 ===
 
 -- === ENTRY: 60769 ===
--- generated: 2ad10c43d4f5
+-- generated: a43b4a0d7b7e
 NS.RegisterNamedMob(60769, {
     name = "General Sho Lien",
     subtitle = "Mogu",
@@ -5051,7 +4954,6 @@ NS.RegisterNamedMob(60769, {
     summary = [=[
         General Sho Lien is a mogu who appears after interacting with an Abandoned Wreckage on the road to Mount Neverest in Kun-Lai Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128954,
@@ -5083,7 +4985,7 @@ NS.RegisterNamedMob(60769, {
 -- === END: 60769 ===
 
 -- === ENTRY: 55593 ===
--- generated: 9c860ce844aa
+-- generated: 1a17930691a5
 NS.RegisterNamedMob(55593, {
     name = "Needle Sprite",
     subtitle = "Sprite",
@@ -5099,7 +5001,6 @@ NS.RegisterNamedMob(55593, {
     summary = [=[
         Needle Sprites are sprites located in groups of three at the Autumn Plains and Pranksters' Hollow in Kun-Lai Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127889,
@@ -5129,7 +5030,7 @@ NS.RegisterNamedMob(55593, {
 -- === END: 55593 ===
 
 -- === ENTRY: 67587 ===
--- generated: 5fe188221bde
+-- generated: 2a08e8592437
 NS.RegisterNamedMob(67587, {
     name = "Korune Warden",
     subtitle = "Mogu · Korune clan",
@@ -5144,7 +5045,6 @@ NS.RegisterNamedMob(67587, {
         { "Status", "Killable" },
     },
     summary = [=[Korune Mutilators are mogu located in Mogujia in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129091,
@@ -5212,7 +5112,7 @@ NS.RegisterNamedMob(59693, {
 -- === END: 59693 ===
 
 -- === ENTRY: 61333 ===
--- generated: 717822cd4e56
+-- generated: d7e83b83102e
 NS.RegisterNamedMob(61333, {
     name = "Malevolent Fury",
     subtitle = "Sha",
@@ -5228,7 +5128,6 @@ NS.RegisterNamedMob(61333, {
     summary = [=[
         Malevolent Fury is a sha in Firebough Nook of Kun-Lai Summit who corrupted the yaungol leader Kobai through a magical mask. Shado-Master Chong had adventurers defeat Blind Rages to collect their essence which he would then craft into a Blinding Rage Trap for Kobai. Trapped, Kobai's mask was able to be removed and Malevolent Fury would instead try and take control of the adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Overwhelming Fury",
@@ -5253,7 +5152,7 @@ NS.RegisterNamedMob(61333, {
 -- === END: 61333 ===
 
 -- === ENTRY: 59645 ===
--- generated: b17a3a0b1fdc
+-- generated: 1dfc6d26f54c
 NS.RegisterNamedMob(59645, {
     name = "Cookie McYaungol",
     subtitle = "Yaungol · Ordo tribe",
@@ -5268,7 +5167,6 @@ NS.RegisterNamedMob(59645, {
         { "Status", "Killable" },
     },
     summary = [=[Cookie McYaungol is a yaungol located at Chow Farmstead in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31046,
@@ -5331,7 +5229,7 @@ NS.RegisterNamedMob("kun_lai_runt", {
 -- === END: kun_lai_runt ===
 
 -- === ENTRY: 105183 ===
--- generated: 29b773cf3a10
+-- generated: f389ac3bfd59
 NS.RegisterNamedMob(105183, {
     name = "Lord Kra'vos",
     subtitle = "Doomlord · Burning Legion",
@@ -5351,7 +5249,6 @@ NS.RegisterNamedMob(105183, {
 
         He later appeared in Kun-Lai Summit, attacking the Temple of the White Tiger.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201027,
@@ -5369,7 +5266,7 @@ NS.RegisterNamedMob(105183, {
 -- === END: 105183 ===
 
 -- === ENTRY: 59968 ===
--- generated: 3657dc7258d9
+-- generated: edeb288fac8a
 NS.RegisterNamedMob(59968, {
     name = "Ordo Marauder",
     subtitle = "Yaungol · Ordo tribe",
@@ -5384,7 +5281,6 @@ NS.RegisterNamedMob(59968, {
         { "Status", "Killable" },
     },
     summary = [=[Ordo Marauders are yaungol located in Fire Camp Ordo in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79877,
@@ -5415,7 +5311,7 @@ NS.RegisterNamedMob(59968, {
 -- === END: 59968 ===
 
 -- === ENTRY: 60752 ===
--- generated: 315d3565193f
+-- generated: 65704e7f491a
 NS.RegisterNamedMob(60752, {
     name = "Ookin Shaman",
     subtitle = "Hozen · Ookin tribe",
@@ -5431,7 +5327,6 @@ NS.RegisterNamedMob(60752, {
         { "Status", "Killable" },
     },
     summary = [=[Ookin Shaman are hozen found in Burlap Trail in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15501,
@@ -5497,7 +5392,7 @@ NS.RegisterNamedMob(50789, {
 -- === END: 50789 ===
 
 -- === ENTRY: 59700 ===
--- generated: 0173f21fbee9
+-- generated: 4727f589fa48
 NS.RegisterNamedMob(59700, {
     name = "Northwind Hawk",
     subtitle = "Hawk",
@@ -5516,7 +5411,6 @@ NS.RegisterNamedMob(59700, {
 
         Some were seen flying around the Temple of the White Tiger during the Burning Legion's third invasion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117516,
@@ -5592,7 +5486,7 @@ NS.RegisterNamedMob(60483, {
 -- === END: 60483 ===
 
 -- === ENTRY: 60188 ===
--- generated: 275078109450
+-- generated: f232dde65250
 NS.RegisterNamedMob(60188, {
     name = "The Ook of Dook",
     subtitle = "Hozen · Knucklethump tribe",
@@ -5612,7 +5506,6 @@ NS.RegisterNamedMob(60188, {
 
         Eventually, the grummles retaliated with the help of the Alliance and Horde, scaring Chomp Chomp away, and attacking the Ook of Dook.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118072,
@@ -5645,7 +5538,7 @@ NS.RegisterNamedMob(60188, {
 -- === END: 60188 ===
 
 -- === ENTRY: 65928 ===
--- generated: 4fd6608067fe
+-- generated: 20502236ce63
 NS.RegisterNamedMob(65928, {
     name = "Ordo Raider",
     subtitle = "Yaungol · Ordo tribe",
@@ -5660,7 +5553,6 @@ NS.RegisterNamedMob(65928, {
         { "Status", "Killable" },
     },
     summary = [=[Ordo Raiders are yaungol located in Chow Farmstead in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131512,
@@ -5683,7 +5575,7 @@ NS.RegisterNamedMob(65928, {
 -- === END: 65928 ===
 
 -- === ENTRY: 60127 ===
--- generated: 979addaa45ed
+-- generated: 1a17a2e259ce
 NS.RegisterNamedMob(60127, {
     name = "Ordo Warbringer",
     subtitle = "Yaungol · Ordo tribe",
@@ -5700,7 +5592,6 @@ NS.RegisterNamedMob(60127, {
     summary = [=[
         Ordo Warbringer is yaungol found at Fire Camp Ordo in Kun-Lai Summit. He is the leader of the Ordo tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79890,
@@ -5754,7 +5645,7 @@ NS.RegisterNamedMob(60127, {
 -- === END: 60127 ===
 
 -- === ENTRY: 61886 ===
--- generated: 8454f7f77378
+-- generated: 7319ff1762d7
 NS.RegisterNamedMob(61886, {
     name = "Osul Veteran Archer",
     subtitle = "Yaungol · Osul tribe",
@@ -5769,7 +5660,6 @@ NS.RegisterNamedMob(61886, {
         { "Status", "Killable" },
     },
     summary = [=[Osul Veteran Archers are yaungol located at Ox Gate in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118228,
@@ -5836,7 +5726,7 @@ NS.RegisterNamedMob(65773, {
 -- === END: 65773 ===
 
 -- === ENTRY: 59972 ===
--- generated: 47e61bcf0452
+-- generated: 9f6da0b0feea
 NS.RegisterNamedMob(59972, {
     name = "Ordo Warrior",
     subtitle = "Yaungol · Ordo tribe",
@@ -5851,7 +5741,6 @@ NS.RegisterNamedMob(59972, {
         { "Status", "Killable" },
     },
     summary = [=[Ordo Warriors are yaungol located in Fire Camp Ordo in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114890,
@@ -5901,7 +5790,7 @@ NS.RegisterNamedMob(68421, {
 -- === END: 68421 ===
 
 -- === ENTRY: 60753 ===
--- generated: a73c8f633d37
+-- generated: a22c9e401962
 NS.RegisterNamedMob(60753, {
     name = "Ookin Marauder",
     subtitle = "Hozen · Ookin tribe",
@@ -5917,7 +5806,6 @@ NS.RegisterNamedMob(60753, {
         { "Status", "Killable" },
     },
     summary = [=[Ookin Marauders are hozen found in Burlap Trail in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121289,
@@ -5940,7 +5828,7 @@ NS.RegisterNamedMob(60753, {
 -- === END: 60753 ===
 
 -- === ENTRY: osul_invader ===
--- generated: 6846e129faee
+-- generated: 42286951d225
 NS.RegisterNamedMob("osul_invader", {
     name = "Osul Invader",
     subtitle = "Yaungol · Osul tribe",
@@ -5955,7 +5843,6 @@ NS.RegisterNamedMob("osul_invader", {
         { "Status", "Killable" },
     },
     summary = [=[Osul Invaders are yaungol located at Shado-Li Basin in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -5990,7 +5877,7 @@ NS.RegisterNamedMob("osul_invader", {
 -- === END: osul_invader ===
 
 -- === ENTRY: 59580 ===
--- generated: 2aa94e9f0240
+-- generated: 19d2ed01a7eb
 NS.RegisterNamedMob(59580, {
     name = "Ordo Overseer",
     subtitle = "Yaungol · Ordo tribe",
@@ -6008,7 +5895,6 @@ NS.RegisterNamedMob(59580, {
     summary = [=[
         Ordo Overseers are yaungol located in Chow Farmstead in Kun-Lai Summit. They are controlling Farmstead Slaves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58504,
@@ -6041,7 +5927,7 @@ NS.RegisterNamedMob(59580, {
 -- === END: 59580 ===
 
 -- === ENTRY: 64444 ===
--- generated: a85d64b6b741
+-- generated: bbbe1a64818b
 NS.RegisterNamedMob(64444, {
     name = "Northwater Hunter",
     subtitle = "Hammerhead shark",
@@ -6057,7 +5943,6 @@ NS.RegisterNamedMob(64444, {
     summary = [=[
         Northwater Hunters are hammerhead sharks located in the waters of the northern shore of Kun-Lai Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -6093,7 +5978,7 @@ NS.RegisterNamedMob(59970, {
 -- === END: 59970 ===
 
 -- === ENTRY: 59180 ===
--- generated: a9f13bd52d26
+-- generated: 26607f026b93
 NS.RegisterNamedMob(59180, {
     name = "Orachi",
     subtitle = "Jinyu · Inkgill tribe",
@@ -6108,7 +5993,6 @@ NS.RegisterNamedMob(59180, {
         { "Status", "Killable" },
     },
     summary = [=[Orachi is a jinyu found at Inkgill Mere in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -6164,7 +6048,7 @@ NS.RegisterNamedMob(59180, {
 -- === END: 59180 ===
 
 -- === ENTRY: 66476 ===
--- generated: c82fd8ad368d
+-- generated: 157b77337d1c
 NS.RegisterNamedMob(66476, {
     name = "Reef Pincher",
     subtitle = "Deepsea crab",
@@ -6180,7 +6064,6 @@ NS.RegisterNamedMob(66476, {
     summary = [=[
         Reef Pinchers are deepsea crabs located in the water south of Niuzao Temple in Townlong Steppes and on the western coast of Kun-Lai Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79174,
@@ -6206,7 +6089,7 @@ NS.RegisterNamedMob(66476, {
 -- === END: 66476 ===
 
 -- === ENTRY: 59790 ===
--- generated: 78716a9d592b
+-- generated: 4d50260ab326
 NS.RegisterNamedMob(59790, {
     name = "Ruqin Infantry",
     subtitle = "Yaungol · Ruqin tribe",
@@ -6224,7 +6107,6 @@ NS.RegisterNamedMob(59790, {
     summary = [=[
         Ruqin Infantries are yaungol found at Fire Camp Ruqin of Kun-Lai Summit. Some of them are guarding Tankiss and his group.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43519,
@@ -6310,7 +6192,7 @@ NS.RegisterNamedMob(59694, {
 -- === END: 59694 ===
 
 -- === ENTRY: 156419 ===
--- generated: 9d8195f41d97
+-- generated: 428f0b58087c
 NS.RegisterNamedMob(156419, {
     name = "Rui of the Sharpened Blade",
     subtitle = "Mogu · Zan-Tien clan",
@@ -6325,7 +6207,6 @@ NS.RegisterNamedMob(156419, {
         { "Status", "Killable" },
     },
     summary = [=[Rui of the Sharpened Blade is a mogu located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306873,
@@ -6406,7 +6287,7 @@ NS.RegisterNamedMob(50831, {
 -- === END: 50831 ===
 
 -- === ENTRY: 59538 ===
--- generated: b07fde34b97a
+-- generated: 0ff8514ec341
 NS.RegisterNamedMob(59538, {
     name = "Ruqin Outrider",
     subtitle = "Yaungol · Ruqin tribe",
@@ -6421,7 +6302,6 @@ NS.RegisterNamedMob(59538, {
         { "Status", "Killable" },
     },
     summary = [=[Ruqin Outriders are yaungol located at Fire Camp Ruqin in Kun-Lai Summit. They ride Raider Mushans.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -6444,7 +6324,7 @@ NS.RegisterNamedMob(59538, {
 -- === END: 59538 ===
 
 -- === ENTRY: 156421 ===
--- generated: 3591a51492e5
+-- generated: dc03b083f3f4
 NS.RegisterNamedMob(156421, {
     name = "Pai the Lifedrainer",
     subtitle = "Mogu · Dokani clan",
@@ -6459,7 +6339,6 @@ NS.RegisterNamedMob(156421, {
         { "Status", "Killable" },
     },
     summary = [=[Pai the Lifedrainer is a mogu located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309768,
@@ -6501,7 +6380,7 @@ NS.RegisterNamedMob(156421, {
 -- === END: 156421 ===
 
 -- === ENTRY: 59826 ===
--- generated: eba03d8f6935
+-- generated: b3c9d4f48c22
 NS.RegisterNamedMob(59826, {
     name = "Ruqin Elder",
     subtitle = "Yaungol · Ruqin tribe",
@@ -6516,7 +6395,6 @@ NS.RegisterNamedMob(59826, {
         { "Status", "Killable" },
     },
     summary = [=[Ruqin Elders are yaungol located at Fire Camp Ruqin in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129084,
@@ -6573,7 +6451,7 @@ NS.RegisterNamedMob(65839, {
 -- === END: 65839 ===
 
 -- === ENTRY: 156326 ===
--- generated: 9c924d1e66a6
+-- generated: 91befd9bf548
 NS.RegisterNamedMob(156326, {
     name = "Saurok Laborer",
     subtitle = "Saurok",
@@ -6588,7 +6466,6 @@ NS.RegisterNamedMob(156326, {
         { "Status", "Killable" },
     },
     summary = [=[Saurok Laborers are saurok located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307289,
@@ -6611,7 +6488,7 @@ NS.RegisterNamedMob(156326, {
 -- === END: 156326 ===
 
 -- === ENTRY: 60491 ===
--- generated: deb00b23d2a6
+-- generated: 35fec5ba7434
 NS.RegisterNamedMob(60491, {
     name = "Sha of Anger",
     subtitle = "Sha",
@@ -6631,7 +6508,6 @@ NS.RegisterNamedMob(60491, {
 
         His respawn timer is random and varies from kill to kill between 10 and 20 minutes unlike other Pandaria world bosses' typical 15-minute spawn timers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Seethe",
@@ -6752,7 +6628,7 @@ NS.RegisterNamedMob(60491, {
 -- === END: 60491 ===
 
 -- === ENTRY: 61875 ===
--- generated: 7bbfd0f1d8b0
+-- generated: 7128ef909b54
 NS.RegisterNamedMob(61875, {
     name = "Raider Mushan",
     subtitle = "Mushan · Ruqin tribe",
@@ -6770,7 +6646,6 @@ NS.RegisterNamedMob(61875, {
     summary = [=[
         Raider Mushan are mushan located Fire Camp Ruqin in Kun-Lai Summit. They are ridden by Ruqin Outriders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125384,
@@ -6863,7 +6738,7 @@ NS.RegisterNamedMob(64792, {
 -- === END: 64792 ===
 
 -- === ENTRY: 60767 ===
--- generated: f9b8f18d2eab
+-- generated: 6ee7f02add3c
 NS.RegisterNamedMob(60767, {
     name = "Captain Ripflesh",
     subtitle = "Gnoll · Blackmane Mercenaries, Zandalari Invaders",
@@ -6880,7 +6755,6 @@ NS.RegisterNamedMob(60767, {
     summary = [=[
         Captain Ripflesh is the leader of an all-gnoll mercenary group, the Blackmane Mercenaries. He and his men were hired by the Zandalar tribe in their assault on the Zouchin Strand, where he callously murdered the villagers after his men were done pillaging. If his purchasing the Gnoll Decoys from the Darkmoon Faire is any indication, he isn't very intelligent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80003,
@@ -6941,7 +6815,7 @@ NS.RegisterNamedMob(60767, {
 -- === END: 60767 ===
 
 -- === ENTRY: 60031 ===
--- generated: 0caf08755511
+-- generated: a6f6cf595131
 NS.RegisterNamedMob(60031, {
     name = "Pao-kun the Pyromancer",
     subtitle = "Yaungol · Ordo tribe",
@@ -6956,7 +6830,6 @@ NS.RegisterNamedMob(60031, {
         { "Status", "Killable" },
     },
     summary = [=[Pao-kun the Pyromancer is a yaungol located at Fire Camp Ordo in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -6981,7 +6854,7 @@ NS.RegisterNamedMob(60031, {
 -- === END: 60031 ===
 
 -- === ENTRY: 61069 ===
--- generated: 30d161e14e5a
+-- generated: 51c2b38e25fb
 NS.RegisterNamedMob(61069, {
     name = "Shai Hu",
     subtitle = "Jinyu · Inkgill tribe",
@@ -6998,7 +6871,6 @@ NS.RegisterNamedMob(61069, {
     summary = [=[
         Shai Hu is a jinyu warrior found in Inkgill Ritual Island in Kun-Lai Summit. He was once an elder of Inkgill Mere that was corrupted by the sha when, for unknown reasons, he decided to drink from the newly-corrupted mere and forced many others of the town to do so. Once Waterspeaker Gorai cleansed the mere with an adventurer's help, he had no choice but to send them to kill Shai Hu in order to ensure that the corruption would not continue to spread.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enraged Empowerment",
@@ -7021,7 +6893,7 @@ NS.RegisterNamedMob(61069, {
 -- === END: 61069 ===
 
 -- === ENTRY: 64757 ===
--- generated: 6a8e450eab03
+-- generated: 8e27ae0f8153
 NS.RegisterNamedMob(64757, {
     name = "Shonuf",
     subtitle = "Yaungol · Yongqi tribe",
@@ -7038,7 +6910,6 @@ NS.RegisterNamedMob(64757, {
     summary = [=[
         Shonuf is a yaungol that sought training at the Temple of the White Tiger, but was turned away. In retaliation, he sacked Yinying Village. He seems to consider himself the "master" of fireweaving. Considering that Yinying was sacked on his orders, he may lead the Yongqi tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "The Glow",
@@ -7072,7 +6943,7 @@ NS.RegisterNamedMob(64757, {
 -- === END: 64757 ===
 
 -- === ENTRY: 59672 ===
--- generated: 10da3a1af17f
+-- generated: 781079403695
 NS.RegisterNamedMob(59672, {
     name = "Summit Bonestripper",
     subtitle = "Vulture",
@@ -7091,7 +6962,6 @@ NS.RegisterNamedMob(59672, {
 
         They are also present during the events of the Assault in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117516,
@@ -7142,7 +7012,7 @@ NS.RegisterNamedMob(63155, {
 -- === END: 63155 ===
 
 -- === ENTRY: 64684 ===
--- generated: 243bd923625a
+-- generated: c6e5dcd81732
 NS.RegisterNamedMob(64684, {
     name = "Spirit of Anger",
     subtitle = "Sha",
@@ -7158,7 +7028,6 @@ NS.RegisterNamedMob(64684, {
     summary = [=[
         Spirit of Anger is a sha which manifested into the adventurer appearance and is located in Kun-Lai Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sha Corruption",
@@ -7185,7 +7054,7 @@ NS.RegisterNamedMob(64684, {
 -- === END: 64684 ===
 
 -- === ENTRY: 64436 ===
--- generated: e91e1ce8334a
+-- generated: 528e36ef01a5
 NS.RegisterNamedMob(64436, {
     name = "Spineclaw Scuttler",
     subtitle = "Deepsea crab",
@@ -7199,7 +7068,6 @@ NS.RegisterNamedMob(64436, {
         { "Status", "Killable" },
     },
     summary = [=[Spineclaw Scuttlers are deepsea crabs located along the northern coast of Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117380,
@@ -7213,7 +7081,7 @@ NS.RegisterNamedMob(64436, {
 -- === END: 64436 ===
 
 -- === ENTRY: 64656 ===
--- generated: d06e41aced2a
+-- generated: 2d80ee6312b4
 NS.RegisterNamedMob(64656, {
     name = "Spirit of Violence",
     subtitle = "Sha",
@@ -7229,7 +7097,6 @@ NS.RegisterNamedMob(64656, {
     summary = [=[
         Spirit of Violence is a sha which manifested into the adventurer appearance and is located in Kun-Lai Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sha Corruption",
@@ -7280,7 +7147,7 @@ NS.RegisterNamedMob(50733, {
 -- === END: 50733 ===
 
 -- === ENTRY: 71277 ===
--- generated: 0cacd3347222
+-- generated: 6841739ecf8c
 NS.RegisterNamedMob(71277, {
     name = "Summit Guster",
     subtitle = "Geode",
@@ -7293,7 +7160,6 @@ NS.RegisterNamedMob(71277, {
         { "Location", "Kun-Lai Summit" },
     },
     summary = [=[Summit Gusters are located in Kun-Lai Summit during Path of the Last Emperor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frigid Gust",
@@ -7314,7 +7180,7 @@ NS.RegisterNamedMob(71277, {
 -- === END: 71277 ===
 
 -- === ENTRY: 60131 ===
--- generated: 41521aede101
+-- generated: 96d6ce51aa3c
 NS.RegisterNamedMob(60131, {
     name = "Spirit Worg",
     subtitle = "Worg",
@@ -7330,7 +7196,6 @@ NS.RegisterNamedMob(60131, {
     summary = [=[
         Spirit Worgs are located at Fire Camp Ordo in Kun-Lai Summit. They are summoned by the Ordo Warbringer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38056,
@@ -7360,7 +7225,7 @@ NS.RegisterNamedMob(60131, {
 -- === END: 60131 ===
 
 -- === ENTRY: 63950 ===
--- generated: e03e3203b987
+-- generated: 9be8531433c3
 NS.RegisterNamedMob(63950, {
     name = "Stonebound Quilen",
     subtitle = "Quilen",
@@ -7377,7 +7242,6 @@ NS.RegisterNamedMob(63950, {
     summary = [=[
         Stonebound Quilen are quilen located in Kun-Lai Summit. They also used to be located in Mistfall Village in the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127157,
@@ -7425,7 +7289,7 @@ NS.RegisterNamedMob("summit_kid", {
 -- === END: summit_kid ===
 
 -- === ENTRY: sarannha_skyglaive ===
--- generated: 453e91049b37
+-- generated: 6ae741122761
 NS.RegisterNamedMob("sarannha_skyglaive", {
     name = "Sarannha Skyglaive",
     subtitle = "Night elf · Darnassus, Sentinels",
@@ -7444,7 +7308,6 @@ NS.RegisterNamedMob("sarannha_skyglaive", {
 
         Her team could first be seen at Mogujia, guarding the Explorer's League as they excavate the Horde-occupied mogu ruins. She ordered the deaths of blood elves at the ruins. She then moved to the Shrine of Seven Stars where the Alliance leaders spoke about the pros and cons of the sha power. After the Divine Bell was discovered within the Ruins of Korune, Skyglaive personally entered the ruins and defeated the mogu guardians within. When the Horde arrived not long after to take the bell, Skyglaive's team held the ruins until the bell was safely transferred to Darnassus. Skyglaive died combating the leader of the Horde assault, Ishi.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135591,
@@ -7513,7 +7376,7 @@ NS.RegisterNamedMob(50998, {
 -- === END: 50998 ===
 
 -- === ENTRY: 60746 ===
--- generated: 8b1fc5918aa7
+-- generated: d14a16e8e614
 NS.RegisterNamedMob(60746, {
     name = "Silverback Piker",
     subtitle = "Hozen · Silverback tribe",
@@ -7528,7 +7391,6 @@ NS.RegisterNamedMob(60746, {
         { "Status", "Killable" },
     },
     summary = [=[Silverback Pikers are hozen located in the Burlap Trail in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121249,
@@ -7554,7 +7416,7 @@ NS.RegisterNamedMob(60746, {
 -- === END: 60746 ===
 
 -- === ENTRY: 64742 ===
--- generated: 5a808c1f3d23
+-- generated: 3d34b1e042bd
 NS.RegisterNamedMob(64742, {
     name = "Spirit of Hatred",
     subtitle = "Sha",
@@ -7568,7 +7430,6 @@ NS.RegisterNamedMob(64742, {
         { "Status", "Killable" },
     },
     summary = [=[Spirit of Hatred is a sha which manifested into a form of Varian Wrynn located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sha Corruption",
@@ -7648,7 +7509,7 @@ NS.RegisterNamedMob(60747, {
 -- === END: 60747 ===
 
 -- === ENTRY: silvermoon_runeseeker ===
--- generated: 98f6147e3191
+-- generated: 1cce0cc43462
 NS.RegisterNamedMob("silvermoon_runeseeker", {
     name = "Silvermoon Runeseeker",
     subtitle = "Blood elf · Reliquary",
@@ -7667,7 +7528,6 @@ NS.RegisterNamedMob("silvermoon_runeseeker", {
 
         Several of them were killed by the Mercurial Guardian and Korune mogu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13446,
@@ -7693,7 +7553,7 @@ NS.RegisterNamedMob("silvermoon_runeseeker", {
 -- === END: silvermoon_runeseeker ===
 
 -- === ENTRY: 64725 ===
--- generated: 9ae6c0cb0091
+-- generated: dee4331ce6a7
 NS.RegisterNamedMob(64725, {
     name = "Shoreshell Snapper",
     subtitle = "Dragon turtle",
@@ -7707,7 +7567,6 @@ NS.RegisterNamedMob(64725, {
         { "Status", "Killable" },
     },
     summary = [=[Shoreshell Snappers are dragon turtles located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125353,
@@ -7795,7 +7654,7 @@ NS.RegisterNamedMob(60523, {
 -- === END: 60523 ===
 
 -- === ENTRY: 59758 ===
--- generated: e3784b74339e
+-- generated: 6b6831d28541
 NS.RegisterNamedMob(59758, {
     name = "Terracotta Warrior",
     subtitle = "Terracotta warrior",
@@ -7811,7 +7670,6 @@ NS.RegisterNamedMob(59758, {
     summary = [=[
         Terrocotta Warriors are terracotta warriors found in Mogujia within the Kun-Lai Summit. They have been animated through some unknown means, though Mogujia Soul-Caller is hinted to have been behind their reanimation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129091,
@@ -7925,7 +7783,7 @@ NS.RegisterNamedMob(60800, {
 -- === END: 60800 ===
 
 -- === ENTRY: 156418 ===
--- generated: 516e75c0d945
+-- generated: c6c65110e220
 NS.RegisterNamedMob(156418, {
     name = "Ti-Qiang the Bulwark",
     subtitle = "Terracotta warrior · Baruk clan",
@@ -7940,7 +7798,6 @@ NS.RegisterNamedMob(156418, {
         { "Status", "Killable" },
     },
     summary = [=[Ti-Qiang the Bulwark is a terracotta warrior located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309703,
@@ -8019,7 +7876,7 @@ NS.RegisterNamedMob(64795, {
 -- === END: 64795 ===
 
 -- === ENTRY: 59534 ===
--- generated: c06d4b0a018c
+-- generated: c71d473ee873
 NS.RegisterNamedMob(59534, {
     name = "Summit Prowler",
     subtitle = "Tiger",
@@ -8035,7 +7892,6 @@ NS.RegisterNamedMob(59534, {
     summary = [=[
         Summit Prowlers are tigers found in Kun-Lai Summit. They can be found sleeping, hunting, or watching over their cubs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119578,
@@ -8054,7 +7910,7 @@ NS.RegisterNamedMob(59534, {
 -- === END: 59534 ===
 
 -- === ENTRY: 59958 ===
--- generated: 714d93d9ccfe
+-- generated: 8e87ad523641
 NS.RegisterNamedMob(59958, {
     name = "Tak Tak",
     subtitle = "Hozen · Broketooth tribe",
@@ -8070,7 +7926,6 @@ NS.RegisterNamedMob(59958, {
         { "Status", "Killable" },
     },
     summary = [=[Tak Tak is the High Leader Chief of the Broketooth hozen in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119511,
@@ -8099,7 +7954,7 @@ NS.RegisterNamedMob(59958, {
 -- === END: 59958 ===
 
 -- === ENTRY: 59967 ===
--- generated: 9814b1e842d9
+-- generated: 4bcea052a11c
 NS.RegisterNamedMob(59967, {
     name = "Suspicious Snow Pile",
     subtitle = "Elemental",
@@ -8114,7 +7969,6 @@ NS.RegisterNamedMob(59967, {
     summary = [=[
         Suspicious Snow Piles are located in Howlingwind Cavern in Kun-Lai Summit. Mischievous Snow Sprites are in them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121291,
@@ -8134,7 +7988,7 @@ NS.RegisterNamedMob(59967, {
 -- === END: 59967 ===
 
 -- === ENTRY: 60573 ===
--- generated: 04a4f5194420
+-- generated: c37de5a18de7
 NS.RegisterNamedMob(60573, {
     name = "Terracotta Defender",
     subtitle = "Quilen",
@@ -8148,7 +8002,6 @@ NS.RegisterNamedMob(60573, {
         { "Status", "Killable" },
     },
     summary = [=[Terracotta Defenders are quilen located in the Tomb of Conquerors in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Petrifying Strike",
@@ -8163,7 +8016,7 @@ NS.RegisterNamedMob(60573, {
 -- === END: 60573 ===
 
 -- === ENTRY: 61835 ===
--- generated: 1d7d36e2ef55
+-- generated: a844728bf0ef
 NS.RegisterNamedMob(61835, {
     name = "Tomb Watcher",
     subtitle = "Mogu",
@@ -8177,7 +8030,6 @@ NS.RegisterNamedMob(61835, {
         { "Status", "Killable" },
     },
     summary = [=[Tomb Watchers are undead mogu located in the Tomb of Shadows in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120810,
@@ -8197,7 +8049,7 @@ NS.RegisterNamedMob(61835, {
 -- === END: 61835 ===
 
 -- === ENTRY: 59656 ===
--- generated: f2737c047343
+-- generated: aabc86292187
 NS.RegisterNamedMob(59656, {
     name = "The Fearmaster",
     subtitle = "Yaungol · Burilgi",
@@ -8214,7 +8066,6 @@ NS.RegisterNamedMob(59656, {
     summary = [=[
         The Fearmaster is a yaungol located in Muskpaw Ranch in Kun-Lai Summit. Lao Muskpaw asks adventurers to kill the Fearmaster.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 97933,
@@ -8275,7 +8126,7 @@ NS.RegisterNamedMob(59339, {
 -- === END: 59339 ===
 
 -- === ENTRY: 60912 ===
--- generated: b9d884da02ee
+-- generated: b37938383d37
 NS.RegisterNamedMob(60912, {
     name = "Tomb Guardian",
     subtitle = "Mogu",
@@ -8291,7 +8142,6 @@ NS.RegisterNamedMob(60912, {
     summary = [=[
         Tomb Guardians are mogu located in the Tomb of Shadows in Kun-Lai Summit. Some of them have been frozen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120869,
@@ -8310,7 +8160,7 @@ NS.RegisterNamedMob(60912, {
 -- === END: 60912 ===
 
 -- === ENTRY: 60475 ===
--- generated: d2efe8dbe5e8
+-- generated: 0c5034df9be2
 NS.RegisterNamedMob(60475, {
     name = "Terrorbane",
     subtitle = "Yaungol",
@@ -8324,7 +8174,6 @@ NS.RegisterNamedMob(60475, {
         { "Status", "Killable" },
     },
     summary = [=[Terrorbane is a yaungol located at the Yaungol Advance in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120945,
@@ -8343,7 +8192,7 @@ NS.RegisterNamedMob(60475, {
 -- === END: 60475 ===
 
 -- === ENTRY: 60582 ===
--- generated: 450a3cfe0edd
+-- generated: 7df1fcffa043
 NS.RegisterNamedMob(60582, {
     name = "Terracotta Champion",
     subtitle = "Terracotta warrior",
@@ -8358,7 +8207,6 @@ NS.RegisterNamedMob(60582, {
         { "Status", "Killable" },
     },
     summary = [=[Terracotta Champions are terracotta warriors located in the Tomb of Shadows in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115015,
@@ -8385,7 +8233,7 @@ NS.RegisterNamedMob(60582, {
 -- === END: 60582 ===
 
 -- === ENTRY: 65629 ===
--- generated: 5a8358269ae6
+-- generated: 77bfca0eaa23
 NS.RegisterNamedMob(65629, {
     name = "Upland Raven",
     subtitle = "Raven",
@@ -8401,7 +8249,6 @@ NS.RegisterNamedMob(65629, {
     summary = [=[
         Upland Ravens are ravens located in the central mountain pass near the Valley of Emperors in Kun-Lai Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114881,
@@ -8453,7 +8300,7 @@ NS.RegisterNamedMob(50332, {
 -- === END: 50332 ===
 
 -- === ENTRY: vilthik_quickblade ===
--- generated: 86b64a05275f
+-- generated: c2cc3934eb87
 NS.RegisterNamedMob("vilthik_quickblade", {
     name = "Vil'thik Quickblade",
     subtitle = "Mantid · Vil'thik",
@@ -8468,7 +8315,6 @@ NS.RegisterNamedMob("vilthik_quickblade", {
         { "Status", "Killable" },
     },
     summary = [=[Vil'thik Quickblades are mantid located in the Vale of Eternal Blossoms and Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -8503,7 +8349,7 @@ NS.RegisterNamedMob("vilthik_quickblade", {
 -- === END: vilthik_quickblade ===
 
 -- === ENTRY: 68345 ===
--- generated: 5b47e6980357
+-- generated: c9c9880c4ea1
 NS.RegisterNamedMob(68345, {
     name = "Vengeful Soul (Kun-Lai Summit)",
     subtitle = "Mogu",
@@ -8517,7 +8363,6 @@ NS.RegisterNamedMob(68345, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Souls are mogu ghosts located in Path of Conquerors of Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135606,
@@ -8561,7 +8406,7 @@ NS.RegisterNamedMob(61848, {
 -- === END: 61848 ===
 
 -- === ENTRY: 60866 ===
--- generated: 0ab181909e5a
+-- generated: 24fc15a6478b
 NS.RegisterNamedMob(60866, {
     name = "Upland Eagle",
     subtitle = "Eagle",
@@ -8575,7 +8420,6 @@ NS.RegisterNamedMob(60866, {
         { "Status", "Killable" },
     },
     summary = [=[Upland Eagles are eagles located throughout Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114881,
@@ -8618,7 +8462,7 @@ NS.RegisterNamedMob(68907, {
 -- === END: 68907 ===
 
 -- === ENTRY: 59483 ===
--- generated: b2393f986001
+-- generated: 90e02095a05e
 NS.RegisterNamedMob(59483, {
     name = "Ur-Bataar",
     subtitle = "Yaungol · Bataari tribe",
@@ -8633,7 +8477,6 @@ NS.RegisterNamedMob(59483, {
         { "Status", "Killable" },
     },
     summary = [=[Ur-Bataar is a yaungol located at Fire Camp Bataar in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -8689,7 +8532,7 @@ NS.RegisterNamedMob(60511, {
 -- === END: 60511 ===
 
 -- === ENTRY: 59655 ===
--- generated: 991153754249
+-- generated: 7ff6f67286cf
 NS.RegisterNamedMob(59655, {
     name = "Wascally Wirmen",
     subtitle = "Virmen",
@@ -8703,7 +8546,6 @@ NS.RegisterNamedMob(59655, {
         { "Status", "Killable" },
     },
     summary = [=[Wascally Wirmen are virmen burrowing through Chow Farmstead in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107936,
@@ -8726,7 +8568,7 @@ NS.RegisterNamedMob(59655, {
 -- === END: 59655 ===
 
 -- === ENTRY: 60458 ===
--- generated: 51e9e9ecaf02
+-- generated: 3920477ff5f8
 NS.RegisterNamedMob(60458, {
     name = "Tribal Alchemist",
     subtitle = "Yaungol · Yongqi tribe",
@@ -8741,7 +8583,6 @@ NS.RegisterNamedMob(60458, {
         { "Status", "Killable" },
     },
     summary = [=[Tribal Alchemists are yaungol located at Fire Camp Yongqi in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120124,
@@ -8902,7 +8743,7 @@ NS.RegisterNamedMob(59610, {
 -- === END: 59610 ===
 
 -- === ENTRY: 97968 ===
--- generated: 6756f3fbaa3f
+-- generated: 06a79b1dd89f
 NS.RegisterNamedMob(97968, {
     name = "Vizznak",
     subtitle = "Imp · Burning Legion",
@@ -8917,7 +8758,6 @@ NS.RegisterNamedMob(97968, {
         { "Status", "Killable" },
     },
     summary = [=[Vizznak is an imp located at the Peak of Serenity in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193227,
@@ -8952,7 +8792,7 @@ NS.RegisterNamedMob(97968, {
 -- === END: 97968 ===
 
 -- === ENTRY: 60825 ===
--- generated: 5875db8c987e
+-- generated: 364eb5900df0
 NS.RegisterNamedMob(60825, {
     name = "Tormented Spirit (Kun-Lai Summit)",
     subtitle = "Ghost",
@@ -8966,7 +8806,6 @@ NS.RegisterNamedMob(60825, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Spirits are mogu ghosts located in the Valley of Emperors in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32651,
@@ -9029,7 +8868,7 @@ NS.RegisterNamedMob(64412, {
 -- === END: 64412 ===
 
 -- === ENTRY: 66261 ===
--- generated: 36d58c5df73a
+-- generated: ca0b6724f99c
 NS.RegisterNamedMob(66261, {
     name = "Zandalari Champion",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -9044,7 +8883,6 @@ NS.RegisterNamedMob(66261, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Champions are Zandalari trolls located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heroic Leap",
@@ -9078,7 +8916,7 @@ NS.RegisterNamedMob(66261, {
 -- === END: 66261 ===
 
 -- === ENTRY: 66693 ===
--- generated: 5affb19f87e5
+-- generated: f1903bbfb80b
 NS.RegisterNamedMob(66693, {
     name = "Zandalari Overlord",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -9095,7 +8933,6 @@ NS.RegisterNamedMob(66693, {
     summary = [=[
         The Zandalari Overlord is a Zandalari troll from the Zandalari Invaders overseeing the Blackmane Mercenaries at the Zouchin Strand in Kun-Lai Summit. He frequently yells threats and orders to them. He is associated with no quests and drops no notable loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131577,
@@ -9131,7 +8968,7 @@ NS.RegisterNamedMob(66693, {
 -- === END: 66693 ===
 
 -- === ENTRY: 60431 ===
--- generated: cee369f523f0
+-- generated: 0d2a9e6834b7
 NS.RegisterNamedMob(60431, {
     name = "Yongqi Brute",
     subtitle = "Yaungol · Yongqi tribe",
@@ -9146,7 +8983,6 @@ NS.RegisterNamedMob(60431, {
         { "Status", "Killable" },
     },
     summary = [=[Yongqi Brutes are yaungol located at Fire Camp Yongqi in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 43519,
@@ -9198,7 +9034,7 @@ NS.RegisterNamedMob(61306, {
 -- === END: 61306 ===
 
 -- === ENTRY: 59385 ===
--- generated: 953afadd24a5
+-- generated: da3131616fca
 NS.RegisterNamedMob(59385, {
     name = "Yongqi Scout",
     subtitle = "Yaungol · Yongqi tribe",
@@ -9213,7 +9049,6 @@ NS.RegisterNamedMob(59385, {
         { "Status", "Killable" },
     },
     summary = [=[Yongqi Scouts are yaungol located at Fire Camp Yongqi in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75934,
@@ -9293,7 +9128,7 @@ NS.RegisterNamedMob(64411, {
 -- === END: 64411 ===
 
 -- === ENTRY: 156325 ===
--- generated: 21e9c8948138
+-- generated: 47febfae8601
 NS.RegisterNamedMob(156325, {
     name = "Zan-Tien Pikeman",
     subtitle = "Mogu · Zan-Tien clan",
@@ -9309,7 +9144,6 @@ NS.RegisterNamedMob(156325, {
         { "Status", "Killable" },
     },
     summary = [=[Zan-Tien Pikemen are mogu located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309757,
@@ -9345,7 +9179,7 @@ NS.RegisterNamedMob(156325, {
 -- === END: 156325 ===
 
 -- === ENTRY: 65875 ===
--- generated: 442372028902
+-- generated: 40b1a1f439b7
 NS.RegisterNamedMob(65875, {
     name = "Yongqi Flamerider",
     subtitle = "Yaungol · Yongqi tribe",
@@ -9362,7 +9196,6 @@ NS.RegisterNamedMob(65875, {
     summary = [=[
         Yongqi Flameriders are yaungol located in Yinying Village in Kun-Lai Summit. They are riding on mushan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120939,
@@ -9383,7 +9216,7 @@ NS.RegisterNamedMob(65875, {
 -- === END: 65875 ===
 
 -- === ENTRY: 61842 ===
--- generated: a490da5a1a2f
+-- generated: e19feedb17c5
 NS.RegisterNamedMob(61842, {
     name = "Zandalari Warrior (Kun-Lai Summit)",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -9401,7 +9234,6 @@ NS.RegisterNamedMob(61842, {
     summary = [=[
         Zandalari Warriors are found in the Tomb of Conquerors in Kun-Lai Summit after completing the quest Lessons from History.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120371,
@@ -9461,7 +9293,7 @@ NS.RegisterNamedMob("zan_tien_quilen", {
 -- === END: zan_tien_quilen ===
 
 -- === ENTRY: 60479 ===
--- generated: 3c1dd238641f
+-- generated: d50f9589dd25
 NS.RegisterNamedMob(60479, {
     name = "Yongqi Looter",
     subtitle = "Yaungol · Yongqi tribe",
@@ -9476,7 +9308,6 @@ NS.RegisterNamedMob(60479, {
         { "Status", "Killable" },
     },
     summary = [=[Yongqi Looters are yaungol located in Yinying Village in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120198,
@@ -9499,7 +9330,7 @@ NS.RegisterNamedMob(60479, {
 -- === END: 60479 ===
 
 -- === ENTRY: 60524 ===
--- generated: 9d9ebf3b99e3
+-- generated: abecdc1f41f1
 NS.RegisterNamedMob(60524, {
     name = "Zandalari Shadow-Hunter",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -9516,7 +9347,6 @@ NS.RegisterNamedMob(60524, {
     summary = [=[
         Zandalari Shadow-Hunters are Zandalari trolls found in the Valley of Emperors, the Tomb of Shadows, and Tomb of Secrets in Kun-Lai Summit, trying to activate Frozen Tomb Guardians.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120300,
@@ -9561,7 +9391,7 @@ NS.RegisterNamedMob(60860, {
 -- === END: 60860 ===
 
 -- === ENTRY: 61600 ===
--- generated: 7b7e28902a28
+-- generated: 712d6111963b
 NS.RegisterNamedMob(61600, {
     name = "Zandalari Nomad",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -9578,7 +9408,6 @@ NS.RegisterNamedMob(61600, {
     summary = [=[
         Zandalari Nomads are Zandalari trolls located in the Valley of Emperors and the Tomb of Shadows in Kun-Lai Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115028,
@@ -9592,7 +9421,7 @@ NS.RegisterNamedMob(61600, {
 -- === END: 61600 ===
 
 -- === ENTRY: 66700 ===
--- generated: 42bd017bcd42
+-- generated: 8eccbf71717d
 NS.RegisterNamedMob(66700, {
     name = "Zandalari Diviner",
     subtitle = "Zandalari troll · Zandalari Invaders",
@@ -9607,7 +9436,6 @@ NS.RegisterNamedMob(66700, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Diviners are Zandalari trolls located in Zandalari Vanguard in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22883,
@@ -9631,7 +9459,7 @@ NS.RegisterNamedMob(66700, {
 -- === END: 66700 ===
 
 -- === ENTRY: 156323 ===
--- generated: 5f8c9cd5ed8e
+-- generated: 6e23955df3d8
 NS.RegisterNamedMob(156323, {
     name = "Zan-Tien Conjurer",
     subtitle = "Mogu · Zan-Tien clan",
@@ -9647,7 +9475,6 @@ NS.RegisterNamedMob(156323, {
         { "Status", "Killable" },
     },
     summary = [=[Zan-Tien Conjurers are mogu located in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 306873,
@@ -9695,7 +9522,7 @@ NS.RegisterNamedMob(156323, {
 -- === END: 156323 ===
 
 -- === ENTRY: 66164 ===
--- generated: 20e06d1b3143
+-- generated: 74ee9c9bec0c
 NS.RegisterNamedMob(66164, {
     name = "Zouchin Tiger",
     subtitle = "Tiger",
@@ -9709,7 +9536,6 @@ NS.RegisterNamedMob(66164, {
         { "Status", "Killable" },
     },
     summary = [=[Zouchin Tigers are tigers located in Zouchin Province in Kun-Lai Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24331,
@@ -9749,7 +9575,7 @@ NS.RegisterNamedMob(64797, {
 -- === END: 64797 ===
 
 -- === ENTRY: 66464 ===
--- generated: 17b10453d990
+-- generated: f9b23e166a1c
 NS.RegisterNamedMob(66464, {
     name = "Zhing",
     subtitle = "Goat",
@@ -9765,7 +9591,6 @@ NS.RegisterNamedMob(66464, {
     summary = [=[
         Zhing is a goat found in Kun-Lai Summit. It is accompanied by Wild Mountain Goats and Wild Mountain Kids.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -9793,7 +9618,7 @@ NS.RegisterNamedMob(66464, {
 -- === END: 66464 ===
 
 -- === ENTRY: 61305 ===
--- generated: c00c72809116
+-- generated: b60b7766644e
 NS.RegisterNamedMob(61305, {
     name = "Reclaimer Zuan",
     subtitle = "Mogu",
@@ -9809,7 +9634,6 @@ NS.RegisterNamedMob(61305, {
     summary = [=[
         Reclaimer Zuan is a mogu located at Seeker's Point in Kun-Lai Summit. He came to attack Lorewalker Cho.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115430,

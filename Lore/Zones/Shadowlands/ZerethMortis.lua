@@ -30,7 +30,7 @@ NS.RegisterNamedMob(185270, {
 -- === END: 185270 ===
 
 -- === ENTRY: 184059 ===
--- generated: ba08339bd507
+-- generated: 7ccbc8c67582
 NS.RegisterNamedMob(184059, {
     name = "Alerted Servitor",
     subtitle = "Automa",
@@ -45,7 +45,6 @@ NS.RegisterNamedMob(184059, {
     summary = [=[
         Genesis Servitors are automa located at the Genesis Vestibule in Zereth Mortis. Previously seen as Automa Servitors, they turn hostile during Give Me A Hand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359203,
@@ -63,7 +62,7 @@ NS.RegisterNamedMob(184059, {
 -- === END: 184059 ===
 
 -- === ENTRY: 184060 ===
--- generated: 52e84968d2f9
+-- generated: f5d3903c53fd
 NS.RegisterNamedMob(184060, {
     name = "Alerted Genesis Guardian",
     subtitle = "Automa",
@@ -78,7 +77,6 @@ NS.RegisterNamedMob(184060, {
     summary = [=[
         Genesis Guardians are automa located at the Genesis Vestibule in Zereth Mortis. Previously seen as Genesis Guardians, they turn hostile during Give Me A Hand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359538,
@@ -101,7 +99,7 @@ NS.RegisterNamedMob(184060, {
 -- === END: 184060 ===
 
 -- === ENTRY: 179005 ===
--- generated: 20ffcaaa2f6b
+-- generated: 6aca415ee8fb
 NS.RegisterNamedMob(179005, {
     name = "Annelid Mudborer",
     subtitle = "Annelid",
@@ -116,7 +114,6 @@ NS.RegisterNamedMob(179005, {
         { "Status", "Killable" },
     },
     summary = [=[Annelid Mudborers are annelids located at Untamed Verdure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360775,
@@ -139,7 +136,7 @@ NS.RegisterNamedMob(179005, {
 -- === END: 179005 ===
 
 -- === ENTRY: 184061 ===
--- generated: 86d91050b426
+-- generated: fe7caa038eab
 NS.RegisterNamedMob(184061, {
     name = "Alerted Colossus",
     subtitle = "Automa",
@@ -154,7 +151,6 @@ NS.RegisterNamedMob(184061, {
     summary = [=[
         The Genesis Colossus is an automa located at the Genesis Vestibule in Zereth Mortis. Previously an Automa Colossus, this automa turns hostile during Give Me A Hand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360228,
@@ -185,7 +181,7 @@ NS.RegisterNamedMob(184061, {
 -- === END: 184061 ===
 
 -- === ENTRY: 183366 ===
--- generated: abaeb2e4498e
+-- generated: f656965c2d34
 NS.RegisterNamedMob(183366, {
     name = "Agitated Overgrowth",
     subtitle = "Lasher",
@@ -199,7 +195,6 @@ NS.RegisterNamedMob(183366, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Overgrowths are lashers located at the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362480,
@@ -224,7 +219,7 @@ NS.RegisterNamedMob(183366, {
 -- === END: 183366 ===
 
 -- === ENTRY: 178831 ===
--- generated: 8a68d895eb69
+-- generated: c7a58acf67b0
 NS.RegisterNamedMob(178831, {
     name = "Accelerated Helicid",
     subtitle = "Helicid",
@@ -239,7 +234,6 @@ NS.RegisterNamedMob(178831, {
         { "Status", "Killable" },
     },
     summary = [=[Accelerated Helicids are helicids located in the Lexical Glade in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361447,
@@ -262,7 +256,7 @@ NS.RegisterNamedMob(178831, {
 -- === END: 178831 ===
 
 -- === ENTRY: 185312 ===
--- generated: 87ce2acdc7ed
+-- generated: 109c246a9b90
 NS.RegisterNamedMob(185312, {
     name = "Ancient Hopper",
     subtitle = "Bufonid",
@@ -277,7 +271,6 @@ NS.RegisterNamedMob(185312, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Hoppers are bufonids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365365,
@@ -298,7 +291,7 @@ NS.RegisterNamedMob(185312, {
 -- === END: 185312 ===
 
 -- === ENTRY: 184161 ===
--- generated: b4f56f42bf64
+-- generated: ce43dcc6795c
 NS.RegisterNamedMob(184161, {
     name = "Agitated Geomental",
     subtitle = "Geomental",
@@ -314,7 +307,6 @@ NS.RegisterNamedMob(184161, {
     summary = [=[
         The Agitated Geomental is a geomental that spawns upon interacting with the Blocked Door in the Endless Sands in Zereth Mortis during Aggressive Excavation. Killing it causes the boulders blocking the door to disappear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360577,
@@ -344,7 +336,7 @@ NS.RegisterNamedMob(184161, {
 -- === END: 184161 ===
 
 -- === ENTRY: 179959 ===
--- generated: bd242a38f38a
+-- generated: 5c7d73c7bf0b
 NS.RegisterNamedMob(179959, {
     name = "Aged Mauler",
     subtitle = "Automa",
@@ -359,7 +351,6 @@ NS.RegisterNamedMob(179959, {
         { "Status", "Killable" },
     },
     summary = [=[Aged Maulers are automa located in Blooming Foundry in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359203,
@@ -385,7 +376,7 @@ NS.RegisterNamedMob(179959, {
 -- === END: 179959 ===
 
 -- === ENTRY: 178803 ===
--- generated: 483edc9fbae6
+-- generated: 89a8044e56ed
 NS.RegisterNamedMob(178803, {
     name = "Accelerated Bufonid",
     subtitle = "Bufonid",
@@ -400,7 +391,6 @@ NS.RegisterNamedMob(178803, {
         { "Status", "Killable" },
     },
     summary = [=[Accelerated Bufonids are bufonids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360472,
@@ -425,7 +415,7 @@ NS.RegisterNamedMob(178803, {
 -- === END: 178803 ===
 
 -- === ENTRY: 179006 ===
--- generated: 13ce8fadbe32
+-- generated: 3d2caae1e0ff
 NS.RegisterNamedMob(179006, {
     name = "Akkaris",
     subtitle = "Annelid",
@@ -439,7 +429,6 @@ NS.RegisterNamedMob(179006, {
         { "Status", "Killable" },
     },
     summary = [=[Akkaris is an annelid located at the Arrangement Index in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360835,
@@ -477,7 +466,7 @@ NS.RegisterNamedMob(179006, {
 -- === END: 179006 ===
 
 -- === ENTRY: 183651 ===
--- generated: b960d4d3774e
+-- generated: 8ce4de6b035f
 NS.RegisterNamedMob(183651, {
     name = "Anima Seeker",
     subtitle = "Shadehound · Mawsworn",
@@ -493,7 +482,6 @@ NS.RegisterNamedMob(183651, {
         { "Status", "Killable" },
     },
     summary = [=[Anima Seekers are shadehounds located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363530,
@@ -516,7 +504,7 @@ NS.RegisterNamedMob(183651, {
 -- === END: 183651 ===
 
 -- === ENTRY: 180706 ===
--- generated: a9bbc181f61c
+-- generated: a9ffa2f4baf7
 NS.RegisterNamedMob(180706, {
     name = "Annelid Duneborer",
     subtitle = "Annelid",
@@ -530,7 +518,6 @@ NS.RegisterNamedMob(180706, {
         { "Status", "Killable" },
     },
     summary = [=[Annelid Duneborers are annelids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360775,
@@ -546,7 +533,7 @@ NS.RegisterNamedMob(180706, {
 -- === END: 180706 ===
 
 -- === ENTRY: 184660 ===
--- generated: 6a4038bc10fd
+-- generated: 6a34847fdd72
 NS.RegisterNamedMob(184660, {
     name = "Adrift Core",
     subtitle = "Automa",
@@ -560,7 +547,6 @@ NS.RegisterNamedMob(184660, {
         { "Status", "Killable" },
     },
     summary = [=[Adrift Cores are automa located in the Untamed Verdure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360644,
@@ -578,7 +564,7 @@ NS.RegisterNamedMob(184660, {
 -- === END: 184660 ===
 
 -- === ENTRY: 182363 ===
--- generated: 3d57c5047925
+-- generated: 98e932d7270a
 NS.RegisterNamedMob(182363, {
     name = "Annelid Loamroamer",
     subtitle = "Annelid",
@@ -592,7 +578,6 @@ NS.RegisterNamedMob(182363, {
         { "Status", "Killable" },
     },
     summary = [=[Annelid Loamroamers are annelids located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360775,
@@ -638,7 +623,7 @@ NS.RegisterNamedMob(183270, {
 -- === END: 183270 ===
 
 -- === ENTRY: 181971 ===
--- generated: b627147009ed
+-- generated: eff7383f75c4
 NS.RegisterNamedMob(181971, {
     name = "Agitated Servitor",
     subtitle = "Automa",
@@ -652,7 +637,6 @@ NS.RegisterNamedMob(181971, {
         { "Status", "Destroyable" },
     },
     summary = [=[Agitated Servitors are automa found at the Catalyst Gardens in Zereth Mortis during Flora Frenzy.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359313,
@@ -724,7 +708,7 @@ NS.RegisterNamedMob(182247, {
 -- === END: 182247 ===
 
 -- === ENTRY: 181957 ===
--- generated: 71204ed73a88
+-- generated: f79552ad229f
 NS.RegisterNamedMob(181957, {
     name = "Bloomthorn Sentry",
     subtitle = "Automa",
@@ -739,7 +723,6 @@ NS.RegisterNamedMob(181957, {
         { "Status", "Killable" },
     },
     summary = [=[Bloomthorn Sentries are automa located in Catalyst Wards and Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359282,
@@ -771,7 +754,7 @@ NS.RegisterNamedMob(181957, {
 -- === END: 181957 ===
 
 -- === ENTRY: 182466 ===
--- generated: 7bb749d4ef3a
+-- generated: a9387d216ad3
 NS.RegisterNamedMob(182466, {
     name = "Antros",
     subtitle = "Automa",
@@ -785,7 +768,6 @@ NS.RegisterNamedMob(182466, {
         { "Status", "Killable" },
     },
     summary = [=[Antros is an automa world boss located on the Antecedent Isle in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361632,
@@ -870,7 +852,7 @@ NS.RegisterNamedMob(177693, {
 -- === END: 177693 ===
 
 -- === ENTRY: 181352 ===
--- generated: 96cde3ff03cf
+-- generated: e87b0be7c982
 NS.RegisterNamedMob(181352, {
     name = "Bitterbeak",
     subtitle = "Raptora",
@@ -886,7 +868,6 @@ NS.RegisterNamedMob(181352, {
     summary = [=[
         Bitterbeak is a raptora located in Provis Fauna in Zereth Mortis. Firim in Exile, Part 2 is found in its nest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -911,7 +892,7 @@ NS.RegisterNamedMob(181352, {
 -- === END: 181352 ===
 
 -- === ENTRY: 182688 ===
--- generated: 9538cac24f02
+-- generated: 266b3e9b78f6
 NS.RegisterNamedMob(182688, {
     name = "Aurelid",
     subtitle = "Aurelid",
@@ -927,7 +908,6 @@ NS.RegisterNamedMob(182688, {
     summary = [=[
         Aurelids are aurelids that spawn in central Zereth Mortis after pulling a Drifting Aurelid to the surface during Fish Eyes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366387,
@@ -950,7 +930,7 @@ NS.RegisterNamedMob(182688, {
 -- === END: 182688 ===
 
 -- === ENTRY: bloated_hunter ===
--- generated: 5ac9f5c5effb
+-- generated: 71fc0ad8c4c6
 NS.RegisterNamedMob("bloated_hunter", {
     name = "Bloated Hunter",
     subtitle = "Devourer",
@@ -964,7 +944,6 @@ NS.RegisterNamedMob("bloated_hunter", {
         { "Status", "Killable" },
     },
     summary = [=[Bloated Hunters are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360721,
@@ -992,7 +971,7 @@ NS.RegisterNamedMob("bloated_hunter", {
 -- === END: bloated_hunter ===
 
 -- === ENTRY: 179004 ===
--- generated: 4ce35f77c969
+-- generated: d634f2f46617
 NS.RegisterNamedMob(179004, {
     name = "Basal Raptora",
     subtitle = "Raptora",
@@ -1007,7 +986,6 @@ NS.RegisterNamedMob(179004, {
         { "Status", "Killable" },
     },
     summary = [=[Basal Raptora are raptora located at the Untamed Vendure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -1023,7 +1001,7 @@ NS.RegisterNamedMob(179004, {
 -- === END: 179004 ===
 
 -- === ENTRY: 181221 ===
--- generated: 8ecd8b7d0e64
+-- generated: 363a704951ab
 NS.RegisterNamedMob(181221, {
     name = "Bygone Geomental",
     subtitle = "Geomental",
@@ -1041,7 +1019,6 @@ NS.RegisterNamedMob(181221, {
 
         They occasionally spawn in place of Overgrown Geomentals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360577,
@@ -1066,7 +1043,7 @@ NS.RegisterNamedMob(181221, {
 -- === END: 181221 ===
 
 -- === ENTRY: 181958 ===
--- generated: 90cc221c2835
+-- generated: 9bc854ef85bb
 NS.RegisterNamedMob(181958, {
     name = "Bloomthorn Protector",
     subtitle = "Automa",
@@ -1080,7 +1057,6 @@ NS.RegisterNamedMob(181958, {
         { "Status", "Killable" },
     },
     summary = [=[Bloomthorn Protectors are automa located in Catalyst Wards in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359313,
@@ -1103,7 +1079,7 @@ NS.RegisterNamedMob(181958, {
 -- === END: 181958 ===
 
 -- === ENTRY: 182686 ===
--- generated: 7f6ad21b19b8
+-- generated: f439d008e417
 NS.RegisterNamedMob(182686, {
     name = "Blind Souldrinker",
     subtitle = "Soul seeker · Mawsworn",
@@ -1119,7 +1095,6 @@ NS.RegisterNamedMob(182686, {
         { "Status", "Killable" },
     },
     summary = [=[Blind Souldrinkers are soul seekers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336068,
@@ -1162,7 +1137,7 @@ NS.RegisterNamedMob("automa_bulwark", {
 -- === END: automa_bulwark ===
 
 -- === ENTRY: bloated_mite ===
--- generated: d20fc54ab3b6
+-- generated: eea2100b49a9
 NS.RegisterNamedMob("bloated_mite", {
     name = "Bloated Mite",
     subtitle = "Devourer",
@@ -1176,7 +1151,6 @@ NS.RegisterNamedMob("bloated_mite", {
         { "Status", "Killable" },
     },
     summary = [=[Bloated Mites are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360767,
@@ -1214,7 +1188,7 @@ NS.RegisterNamedMob(177691, {
 -- === END: 177691 ===
 
 -- === ENTRY: 179962 ===
--- generated: e0e2209aa290
+-- generated: e7f086c7049d
 NS.RegisterNamedMob(179962, {
     name = "Annelid Roamer",
     subtitle = "Annelid",
@@ -1228,7 +1202,6 @@ NS.RegisterNamedMob(179962, {
         { "Status", "Killable" },
     },
     summary = [=[Annelid Roamers are annelids located at the Untamed Vendure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363123,
@@ -1307,7 +1280,7 @@ NS.RegisterNamedMob(181361, {
 -- === END: 181361 ===
 
 -- === ENTRY: 181986 ===
--- generated: eac208b2c714
+-- generated: 4d860a388bc3
 NS.RegisterNamedMob(181986, {
     name = "Bloated Smasher",
     subtitle = "Devourer",
@@ -1324,7 +1297,6 @@ NS.RegisterNamedMob(181986, {
     summary = [=[
         Bloated Smashers are devourers found at the Resonant Peaks in Zereth Mortis during You Light Up My Life.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360721,
@@ -1413,7 +1385,7 @@ NS.RegisterNamedMob(185675, {
 -- === END: 185675 ===
 
 -- === ENTRY: 185677 ===
--- generated: db60195405e0
+-- generated: 8eea04f87878
 NS.RegisterNamedMob(185677, {
     name = "Brood Sack",
     subtitle = "Egg",
@@ -1429,7 +1401,6 @@ NS.RegisterNamedMob(185677, {
     summary = [=[
         Brood Sacks are tarachnid eggs summoned by Mother Phestis inside a structure at the Deserted Overlook in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368037,
@@ -1443,7 +1414,7 @@ NS.RegisterNamedMob(185677, {
 -- === END: 185677 ===
 
 -- === ENTRY: 181349 ===
--- generated: 528411ccb20b
+-- generated: fa7abc6316b8
 NS.RegisterNamedMob(181349, {
     name = "Cipherclad",
     subtitle = "Cervid",
@@ -1457,7 +1428,6 @@ NS.RegisterNamedMob(181349, {
         { "Status", "Killable" },
     },
     summary = [=[Cipherclad is a cervid located in Great Veldt in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362409,
@@ -1485,7 +1455,7 @@ NS.RegisterNamedMob(181349, {
 -- === END: 181349 ===
 
 -- === ENTRY: 178099 ===
--- generated: 747b9f0b931a
+-- generated: ffb9d37f5171
 NS.RegisterNamedMob(178099, {
     name = "Cervid Protector",
     subtitle = "Cervid",
@@ -1500,7 +1470,6 @@ NS.RegisterNamedMob(178099, {
         { "Status", "Killable" },
     },
     summary = [=[Cervid Protectors are cervids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190329,
@@ -1519,7 +1488,7 @@ NS.RegisterNamedMob(178099, {
 -- === END: 178099 ===
 
 -- === ENTRY: 181981 ===
--- generated: 0d84e57d1fae
+-- generated: c60c8740976a
 NS.RegisterNamedMob(181981, {
     name = "Catalyst Defender",
     subtitle = "Automa",
@@ -1534,7 +1503,6 @@ NS.RegisterNamedMob(181981, {
         { "Status", "Killable" },
     },
     summary = [=[Catalyst Defenders are automa located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359743,
@@ -1572,7 +1540,7 @@ NS.RegisterNamedMob(181981, {
 -- === END: 181981 ===
 
 -- === ENTRY: 183387 ===
--- generated: 7eb24c41201f
+-- generated: e77985349679
 NS.RegisterNamedMob(183387, {
     name = "Catalyst Sentry",
     subtitle = "Automa",
@@ -1587,7 +1555,6 @@ NS.RegisterNamedMob(183387, {
         { "Status", "Killable" },
     },
     summary = [=[Catalyst Sentries are automa located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359282,
@@ -1601,7 +1568,7 @@ NS.RegisterNamedMob(183387, {
 -- === END: 183387 ===
 
 -- === ENTRY: 183283 ===
--- generated: c85c3b302ccc
+-- generated: b2c23a36a223
 NS.RegisterNamedMob(183283, {
     name = "Cliff Battler",
     subtitle = "Geomental",
@@ -1615,7 +1582,6 @@ NS.RegisterNamedMob(183283, {
         { "Status", "Killable" },
     },
     summary = [=[Cliff Battlers are geomentals located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360577,
@@ -1636,7 +1602,7 @@ NS.RegisterNamedMob(183283, {
 -- === END: 183283 ===
 
 -- === ENTRY: 181093 ===
--- generated: 9fa01c4c4ab8
+-- generated: 6a76f48a067d
 NS.RegisterNamedMob(181093, {
     name = "Cartel Xy Researcher",
     subtitle = "Broker · Cartel Xy",
@@ -1651,7 +1617,6 @@ NS.RegisterNamedMob(181093, {
         { "Status", "Killable" },
     },
     summary = [=[Cartel Xy Researchers are brokers located in the Felicitous Glade in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361027,
@@ -1688,7 +1653,7 @@ NS.RegisterNamedMob(181093, {
 -- === END: 181093 ===
 
 -- === ENTRY: 182296 ===
--- generated: ceb91805a133
+-- generated: 169dc9ac58f1
 NS.RegisterNamedMob(182296, {
     name = "Chained Construct",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -1703,7 +1668,6 @@ NS.RegisterNamedMob(182296, {
         { "Status", "Killable" },
     },
     summary = [=[Chained Constructs are Mawsworn constructs located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -1787,7 +1751,7 @@ NS.RegisterNamedMob(181005, {
 -- === END: 181005 ===
 
 -- === ENTRY: 181007 ===
--- generated: aea27f81c5c8
+-- generated: 5fc872032db6
 NS.RegisterNamedMob(181007, {
     name = "Cartel Xy Plunderer",
     subtitle = "Broker · Cartel Xy",
@@ -1803,7 +1767,6 @@ NS.RegisterNamedMob(181007, {
         { "Status", "Killable" },
     },
     summary = [=[Cartel Xy Plunderers are brokers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359525,
@@ -1845,7 +1808,7 @@ NS.RegisterNamedMob(181007, {
 -- === END: 181007 ===
 
 -- === ENTRY: carnivorous_overgrowth ===
--- generated: cd8eeb1e9716
+-- generated: dfcefc13527e
 NS.RegisterNamedMob("carnivorous_overgrowth", {
     name = "Carnivorous Overgrowth",
     subtitle = "Lasher",
@@ -1861,7 +1824,6 @@ NS.RegisterNamedMob("carnivorous_overgrowth", {
     summary = [=[
         Carnivorous Overgrowths are lashers located in and near the entrance of the Catalyst Gardens in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362480,
@@ -1888,7 +1850,7 @@ NS.RegisterNamedMob("carnivorous_overgrowth", {
 -- === END: carnivorous_overgrowth ===
 
 -- === ENTRY: 183225 ===
--- generated: 7712a4d2a129
+-- generated: 513bc434874d
 NS.RegisterNamedMob(183225, {
     name = "Cliff Reclaimer",
     subtitle = "Geomental",
@@ -1902,7 +1864,6 @@ NS.RegisterNamedMob(183225, {
         { "Status", "Killable" },
     },
     summary = [=[Cliff Reclaimers are geomentals located in Fissured Breach in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360577,
@@ -1923,7 +1884,7 @@ NS.RegisterNamedMob(183225, {
 -- === END: 183225 ===
 
 -- === ENTRY: 178754 ===
--- generated: e9db9eff9391
+-- generated: ac3b046fb45f
 NS.RegisterNamedMob(178754, {
     name = "Carnivorous Mutations",
     subtitle = "Lasher",
@@ -1938,7 +1899,6 @@ NS.RegisterNamedMob(178754, {
         { "Status", "Killable" },
     },
     summary = [=[Carnivorous Mutations are lashers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362480,
@@ -1981,7 +1941,7 @@ NS.RegisterNamedMob(182269, {
 -- === END: 182269 ===
 
 -- === ENTRY: 182292 ===
--- generated: 74e33c0c31d2
+-- generated: 3c71428d7dbc
 NS.RegisterNamedMob(182292, {
     name = "Chained Ritualist",
     subtitle = "Maw caster · Mawsworn",
@@ -1996,7 +1956,6 @@ NS.RegisterNamedMob(182292, {
         { "Status", "Killable" },
     },
     summary = [=[Chained Ritualist is a Maw caster located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -2044,7 +2003,7 @@ NS.RegisterNamedMob("cervid_grazer", {
 -- === END: cervid_grazer ===
 
 -- === ENTRY: 181800 ===
--- generated: 698f68890df2
+-- generated: bf1bf6c5abeb
 NS.RegisterNamedMob(181800, {
     name = "Chainbound Construct",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -2059,7 +2018,6 @@ NS.RegisterNamedMob(181800, {
         { "Status", "Killable" },
     },
     summary = [=[Chainbound Constructs are Mawsworn constructs located in Provis Strata in Zereth Mortis]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -2091,7 +2049,7 @@ NS.RegisterNamedMob(181800, {
 -- === END: 181800 ===
 
 -- === ENTRY: 183596 ===
--- generated: 093965d37a69
+-- generated: d27285ab3be2
 NS.RegisterNamedMob(183596, {
     name = "Chitali the Eldest",
     subtitle = "Cervid",
@@ -2105,7 +2063,6 @@ NS.RegisterNamedMob(183596, {
         { "Status", "Killable" },
     },
     summary = [=[Chitali the Eldest is a cervid located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364628,
@@ -2142,7 +2099,7 @@ NS.RegisterNamedMob(183596, {
 -- === END: 183596 ===
 
 -- === ENTRY: 180778 ===
--- generated: ae287de955e1
+-- generated: c1659ebf581b
 NS.RegisterNamedMob(180778, {
     name = "Charged Constructor",
     subtitle = "Automa",
@@ -2157,7 +2114,6 @@ NS.RegisterNamedMob(180778, {
         { "Status", "Killable" },
     },
     summary = [=[Charged Constructors are automa located in Blooming Foundry in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359743,
@@ -2197,7 +2153,7 @@ NS.RegisterNamedMob(180778, {
 -- === END: 180778 ===
 
 -- === ENTRY: 185752 ===
--- generated: 8d857a2f2f5b
+-- generated: 9dcc127cc106
 NS.RegisterNamedMob(185752, {
     name = "Charged Sentry",
     subtitle = "Orb",
@@ -2211,7 +2167,6 @@ NS.RegisterNamedMob(185752, {
         { "Status", "Destroyable" },
     },
     summary = [=[Charged Sentries are summoned by the Corrupted Architect at the Circle of Thought in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368294,
@@ -2225,7 +2180,7 @@ NS.RegisterNamedMob(185752, {
 -- === END: 185752 ===
 
 -- === ENTRY: 181290 ===
--- generated: 90227dab9a09
+-- generated: b36ec29e848e
 NS.RegisterNamedMob(181290, {
     name = "Corrupted Runehoarder",
     subtitle = "Jiro",
@@ -2239,7 +2194,6 @@ NS.RegisterNamedMob(181290, {
         { "Status", "Killable" },
     },
     summary = [=[The Corrupted Runehoarder is a jiro located in Provis Fauna in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362326,
@@ -2263,7 +2217,7 @@ NS.RegisterNamedMob(181290, {
 -- === END: 181290 ===
 
 -- === ENTRY: 182326 ===
--- generated: 2ee4a4d417c4
+-- generated: 15a51b73b7e4
 NS.RegisterNamedMob(182326, {
     name = "Creeping Brambles (Zereth Mortis)",
     subtitle = "Vine",
@@ -2280,7 +2234,6 @@ NS.RegisterNamedMob(182326, {
     summary = [=[
         Creeping Brambles are vines located in and near the entrance of the Catalyst Gardens in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362934,
@@ -2298,7 +2251,7 @@ NS.RegisterNamedMob(182326, {
 -- === END: 182326 ===
 
 -- === ENTRY: 182155 ===
--- generated: f3f68cd4e658
+-- generated: 46a42b419aee
 NS.RegisterNamedMob(182155, {
     name = "High Reaver Damaris",
     subtitle = "Husk · Mawsworn",
@@ -2315,7 +2268,6 @@ NS.RegisterNamedMob(182155, {
     summary = [=[
         High Reaver Damaris is a husk located in the Endless Sands in Zereth Mortis. He rides upon Edra, the Will Grazer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360659,
@@ -2375,7 +2327,7 @@ NS.RegisterNamedMob(182155, {
 -- === END: 182155 ===
 
 -- === ENTRY: 181834 ===
--- generated: 888717c4fb96
+-- generated: 9107e1320666
 NS.RegisterNamedMob(181834, {
     name = "Defective Protector",
     subtitle = "Automa",
@@ -2389,7 +2341,6 @@ NS.RegisterNamedMob(181834, {
         { "Status", "Killable" },
     },
     summary = [=[Defective Protectors are automa located at the Plain of Actualization in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359203,
@@ -2407,7 +2358,7 @@ NS.RegisterNamedMob(181834, {
 -- === END: 181834 ===
 
 -- === ENTRY: 184270 ===
--- generated: 085af5dba3a5
+-- generated: ec591663d863
 NS.RegisterNamedMob(184270, {
     name = "Converted Guardian",
     subtitle = "Automa · Mawsworn",
@@ -2425,7 +2376,6 @@ NS.RegisterNamedMob(184270, {
     summary = [=[
         The Converted Guardian is an automa constructor first seen being dominated by Kin'tessa in Provis Strata in Zereth Mortis during Scour the Sands. During In Plain Sight (quest), Kin'tessa and the guardian move to Provis Flora, where she uses the automa to destroy one of the obelisks of the Forge of Afterlives before setting it loose on Darion Mograine and the player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359743,
@@ -2453,7 +2403,7 @@ NS.RegisterNamedMob(184270, {
 -- === END: 184270 ===
 
 -- === ENTRY: 185080 ===
--- generated: b5014aaf2035
+-- generated: 618d99589e16
 NS.RegisterNamedMob(185080, {
     name = "Compressed Mite",
     subtitle = "Devourer",
@@ -2468,7 +2418,6 @@ NS.RegisterNamedMob(185080, {
     summary = [=[
         Compressed Mites are devourers located in the Genesis Fields in Zereth Mortis. They are released from the Gnawed Valise upon opening the chest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355541,
@@ -2482,7 +2431,7 @@ NS.RegisterNamedMob(185080, {
 -- === END: 185080 ===
 
 -- === ENTRY: 182409 ===
--- generated: b800bbcce33c
+-- generated: 8103a3cf0ac3
 NS.RegisterNamedMob(182409, {
     name = "Crispin (automa)",
     subtitle = "Automa",
@@ -2496,7 +2445,6 @@ NS.RegisterNamedMob(182409, {
         { "Status", "Killable" },
     },
     summary = [=[Crispin is an automa located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359945,
@@ -2514,7 +2462,7 @@ NS.RegisterNamedMob(182409, {
 -- === END: 182409 ===
 
 -- === ENTRY: 183242 ===
--- generated: 5fc4d6e753ad
+-- generated: a475a852f715
 NS.RegisterNamedMob(183242, {
     name = "Cliff Reforger",
     subtitle = "Geomental",
@@ -2528,7 +2476,6 @@ NS.RegisterNamedMob(183242, {
         { "Status", "Killable" },
     },
     summary = [=[Cliff Reforgers are geomentals located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360577,
@@ -2554,7 +2501,7 @@ NS.RegisterNamedMob(183242, {
 -- === END: 183242 ===
 
 -- === ENTRY: 181652 ===
--- generated: 77b8b3e8e4a5
+-- generated: 2215ec9ec173
 NS.RegisterNamedMob(181652, {
     name = "The Cultivator",
     subtitle = "Automa",
@@ -2570,7 +2517,6 @@ NS.RegisterNamedMob(181652, {
     summary = [=[
         The Cultivator is an overgrown automa roaming the innermost room of the Catalyst Wards in Zereth Mortis. It periodically drains power from a console at the center of the room, causing it to temporarily grow in size and glow with energy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365850,
@@ -2608,7 +2554,7 @@ NS.RegisterNamedMob(181652, {
 -- === END: 181652 ===
 
 -- === ENTRY: 185755 ===
--- generated: 9a58bb8377a5
+-- generated: 64c991c9bafe
 NS.RegisterNamedMob(185755, {
     name = "Custos",
     subtitle = "Automa · Mawsworn",
@@ -2623,7 +2569,6 @@ NS.RegisterNamedMob(185755, {
         { "Status", "Killable" },
     },
     summary = [=[Custos is a Mawsworn automa located at the Plain of Actualization in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359734,
@@ -2656,7 +2601,7 @@ NS.RegisterNamedMob(185755, {
 -- === END: 185755 ===
 
 -- === ENTRY: 181839 ===
--- generated: 4ccda933f708
+-- generated: 1e32db62c0cf
 NS.RegisterNamedMob(181839, {
     name = "Defective Colossus",
     subtitle = "Automa",
@@ -2670,7 +2615,6 @@ NS.RegisterNamedMob(181839, {
         { "Status", "Killable" },
     },
     summary = [=[Defective Colossi are automa located at the Plain of Actualization in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360228,
@@ -2700,7 +2644,7 @@ NS.RegisterNamedMob(181839, {
 -- === END: 181839 ===
 
 -- === ENTRY: 184272 ===
--- generated: 0446148a6786
+-- generated: b9738ac03ad5
 NS.RegisterNamedMob(184272, {
     name = "The Culler",
     subtitle = "Devourer",
@@ -2716,7 +2660,6 @@ NS.RegisterNamedMob(184272, {
     summary = [=[
         The Culler is a devourer controller that spawns in the Cradle of Nascence in Zereth Mortis during A Mysterious Voice. Immediately upon entering the Cradle, it harvests the energy of the two Automa Defenders, killing them and turning it into a mutated version of itself.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360719,
@@ -2758,7 +2701,7 @@ NS.RegisterNamedMob(184272, {
 -- === END: 184272 ===
 
 -- === ENTRY: 181691 ===
--- generated: 1dde2ed79a8c
+-- generated: d9aeb56789b8
 NS.RegisterNamedMob(181691, {
     name = "Darkseer Corrupter",
     subtitle = "Nathrezim · Mawsworn",
@@ -2778,7 +2721,6 @@ NS.RegisterNamedMob(181691, {
 
         During Acquaintances Forgotten, one of the Automa Scryers reveals itself to be a disguised Darkseer Corrupter, who summons the Echo of Argus to disrupt Saezurah's ritual before subsequently dying.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353573,
@@ -2817,7 +2759,7 @@ NS.RegisterNamedMob(181691, {
 -- === END: 181691 ===
 
 -- === ENTRY: 183953 ===
--- generated: c0e5e471790d
+-- generated: 095dfb824b6a
 NS.RegisterNamedMob(183953, {
     name = "Corrupted Architect",
     subtitle = "Automa",
@@ -2832,7 +2774,6 @@ NS.RegisterNamedMob(183953, {
     summary = [=[
         The Corrupted Architect is a deactivated automa located at the Circle of Thought in Zereth Mortis. Xy'azam and Xy'kina are working on reactivating it. Aggroing the brokers will activate the architect.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368295,
@@ -2925,7 +2866,7 @@ NS.RegisterNamedMob(185267, {
 -- === END: 185267 ===
 
 -- === ENTRY: 183884 ===
--- generated: 9fb6c32a7e13
+-- generated: 5a5bbc8b79da
 NS.RegisterNamedMob(183884, {
     name = "Climbing Brambles",
     subtitle = "Vine",
@@ -2939,7 +2880,6 @@ NS.RegisterNamedMob(183884, {
         { "Status", "Killable" },
     },
     summary = [=[Climbing Brambles are vines found on a hill at in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362934,
@@ -2960,7 +2900,7 @@ NS.RegisterNamedMob(183884, {
 -- === END: 183884 ===
 
 -- === ENTRY: 183804 ===
--- generated: afb8b6a5e922
+-- generated: 59e27e215045
 NS.RegisterNamedMob(183804, {
     name = "Coalesced Corruption",
     subtitle = "Death elemental",
@@ -2976,7 +2916,6 @@ NS.RegisterNamedMob(183804, {
     summary = [=[
         The Coalesced Corruption is a death elemental that spawns at Provis Fauna in Zereth Mortis after the Progenitor Orb is purified during Forcing the Cycle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367211,
@@ -3004,7 +2943,7 @@ NS.RegisterNamedMob(183804, {
 -- === END: 183804 ===
 
 -- === ENTRY: 185612 ===
--- generated: f0fe20265999
+-- generated: 2fff628ed67f
 NS.RegisterNamedMob(185612, {
     name = "Cosmic Formation",
     subtitle = "Geomental",
@@ -3018,7 +2957,6 @@ NS.RegisterNamedMob(185612, {
         { "Status", "Killable" },
     },
     summary = [=[Cosmic Formations are geomentals summoned by Tethos at in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360569,
@@ -3032,7 +2970,7 @@ NS.RegisterNamedMob(185612, {
 -- === END: 185612 ===
 
 -- === ENTRY: 184465 ===
--- generated: beb2e0f510cd
+-- generated: 091c20285487
 NS.RegisterNamedMob(184465, {
     name = "Deceitful Image",
     subtitle = "Varies",
@@ -3048,7 +2986,6 @@ NS.RegisterNamedMob(184465, {
     summary = [=[
         Deceitful Images are mirror images of players summoned by General Zarathura at the Dread Portal in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323720,
@@ -3086,7 +3023,7 @@ NS.RegisterNamedMob(181111, {
 -- === END: 181111 ===
 
 -- === ENTRY: 180917 ===
--- generated: 204194dbbc4e
+-- generated: 0bc2c3d8b777
 NS.RegisterNamedMob(180917, {
     name = "Destabilized Core",
     subtitle = "Automa",
@@ -3100,7 +3037,6 @@ NS.RegisterNamedMob(180917, {
         { "Status", "Killable" },
     },
     summary = [=[Destabilized Core is an automa located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360644,
@@ -3142,7 +3078,7 @@ NS.RegisterNamedMob(180917, {
 -- === END: 180917 ===
 
 -- === ENTRY: 181116 ===
--- generated: 30a6a3babfe8
+-- generated: 511dd1aee920
 NS.RegisterNamedMob(181116, {
     name = "Dematerializing Worldeater",
     subtitle = "Devourer",
@@ -3157,7 +3093,6 @@ NS.RegisterNamedMob(181116, {
         { "Status", "Killable" },
     },
     summary = [=[Dematerializing Worldeaters are devourers located at Zovaal's Grasp in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360778,
@@ -3198,7 +3133,7 @@ NS.RegisterNamedMob(181116, {
 -- === END: 181116 ===
 
 -- === ENTRY: 181045 ===
--- generated: 3bb831b3752a
+-- generated: 1a349959141c
 NS.RegisterNamedMob(181045, {
     name = "Dominated Architect",
     subtitle = "Automa · Mawsworn",
@@ -3215,7 +3150,6 @@ NS.RegisterNamedMob(181045, {
     summary = [=[
         The Dominated Architect is an automa located within the Chamber of Shaping in Zereth Mortis. Initially known as the Proto Architect, it had since been corrupted by the Mawsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361016,
@@ -3257,7 +3191,7 @@ NS.RegisterNamedMob(181045, {
 -- === END: 181045 ===
 
 -- === ENTRY: 178238 ===
--- generated: df558608ca40
+-- generated: 157e7be36d8f
 NS.RegisterNamedMob(178238, {
     name = "Desert Raptora",
     subtitle = "Raptora",
@@ -3272,7 +3206,6 @@ NS.RegisterNamedMob(178238, {
         { "Status", "Killable" },
     },
     summary = [=[Desert Raptora are raptora located at the Fissured Breach in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -3311,7 +3244,7 @@ NS.RegisterNamedMob(183408, {
 -- === END: 183408 ===
 
 -- === ENTRY: 184268 ===
--- generated: a94142635de0
+-- generated: 88da3076d0ef
 NS.RegisterNamedMob(184268, {
     name = "Discordant Sentry",
     subtitle = "Automa",
@@ -3325,7 +3258,6 @@ NS.RegisterNamedMob(184268, {
         { "Status", "Killable" },
     },
     summary = [=[Discordant Sentries are automa located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359282,
@@ -3348,7 +3280,7 @@ NS.RegisterNamedMob(184268, {
 -- === END: 184268 ===
 
 -- === ENTRY: 181862 ===
--- generated: dc2544218082
+-- generated: d89030e0f04c
 NS.RegisterNamedMob(181862, {
     name = "Defective Reformatter",
     subtitle = "Automa",
@@ -3362,7 +3294,6 @@ NS.RegisterNamedMob(181862, {
         { "Status", "Killable" },
     },
     summary = [=[Defective Reformatters are automa located at the Plain of Actualization in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359374,
@@ -3405,7 +3336,7 @@ NS.RegisterNamedMob(183284, {
 -- === END: 183284 ===
 
 -- === ENTRY: 184819 ===
--- generated: 205c29d961ee
+-- generated: 54d0e8b6ef61
 NS.RegisterNamedMob(184819, {
     name = "Dominated Irregular",
     subtitle = "Automa",
@@ -3423,7 +3354,6 @@ NS.RegisterNamedMob(184819, {
 
         They occasionally spawn in place of Dominated Laborers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360947,
@@ -3437,7 +3367,7 @@ NS.RegisterNamedMob(184819, {
 -- === END: 184819 ===
 
 -- === ENTRY: 181490 ===
--- generated: 0e5754db31fd
+-- generated: f98bccc66b84
 NS.RegisterNamedMob(181490, {
     name = "Dormant Protector",
     subtitle = "Automa",
@@ -3452,7 +3382,6 @@ NS.RegisterNamedMob(181490, {
         { "Status", "Killable" },
     },
     summary = [=[Dormant Protector is an automa located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359203,
@@ -3490,7 +3419,7 @@ NS.RegisterNamedMob(181086, {
 -- === END: 181086 ===
 
 -- === ENTRY: 183249 ===
--- generated: f9c834a2f921
+-- generated: 6ac970ea4b60
 NS.RegisterNamedMob(183249, {
     name = "Dominated Worldbreaker",
     subtitle = "Automa · Mawsworn",
@@ -3505,7 +3434,6 @@ NS.RegisterNamedMob(183249, {
         { "Status", "Killable" },
     },
     summary = [=[Domianted Worldbreakers are automa located on the Antecedent Isle in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359743,
@@ -3529,7 +3457,7 @@ NS.RegisterNamedMob(183249, {
 -- === END: 183249 ===
 
 -- === ENTRY: 183184 ===
--- generated: b548e3c8db96
+-- generated: 618d6b760335
 NS.RegisterNamedMob(183184, {
     name = "Dominated Laborer",
     subtitle = "Automa · Mawsworn",
@@ -3544,7 +3472,6 @@ NS.RegisterNamedMob(183184, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Laborers are automa located on the Antecedent Isle in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360947,
@@ -3578,7 +3505,7 @@ NS.RegisterNamedMob(183274, {
 -- === END: 183274 ===
 
 -- === ENTRY: 184425 ===
--- generated: 08ebf2c2ffca
+-- generated: 330904e9dee1
 NS.RegisterNamedMob(184425, {
     name = "Dominated Jiro",
     subtitle = "Jiro",
@@ -3592,7 +3519,6 @@ NS.RegisterNamedMob(184425, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Jiro are jiro located at the Fisurred Breach in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362313,
@@ -3615,7 +3541,7 @@ NS.RegisterNamedMob(184425, {
 -- === END: 184425 ===
 
 -- === ENTRY: 181690 ===
--- generated: 79790c3cc195
+-- generated: 54bcc4a22501
 NS.RegisterNamedMob(181690, {
     name = "Dominated Automa",
     subtitle = "Automa · Mawsworn",
@@ -3631,7 +3557,6 @@ NS.RegisterNamedMob(181690, {
     summary = [=[
         Dominated Automa roam the lower parts of the Crypts of the Eternal in Zereth Mortis. They despawn upon acceptance of As Foretold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359800,
@@ -3654,7 +3579,7 @@ NS.RegisterNamedMob(181690, {
 -- === END: 181690 ===
 
 -- === ENTRY: 185314 ===
--- generated: f7cf3f5093ff
+-- generated: 693778884a86
 NS.RegisterNamedMob(185314, {
     name = "Dominated Sentinel",
     subtitle = "Automa · Mawsworn",
@@ -3669,7 +3594,6 @@ NS.RegisterNamedMob(185314, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Sentinels are automa located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360856,
@@ -3700,7 +3624,7 @@ NS.RegisterNamedMob(185314, {
 -- === END: 185314 ===
 
 -- === ENTRY: 181028 ===
--- generated: 44b7f755e0dd
+-- generated: 577ed2e820b7
 NS.RegisterNamedMob(181028, {
     name = "Dormant Architect",
     subtitle = "Automa",
@@ -3714,7 +3638,6 @@ NS.RegisterNamedMob(181028, {
         { "Status", "Killable" },
     },
     summary = [=[Dormant Architect is an automa located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359374,
@@ -3737,7 +3660,7 @@ NS.RegisterNamedMob(181028, {
 -- === END: 181028 ===
 
 -- === ENTRY: 183253 ===
--- generated: d4ad95dd3685
+-- generated: 6e0f1fff5903
 NS.RegisterNamedMob(183253, {
     name = "Dominated Runeshaper",
     subtitle = "Automa · Mawsworn",
@@ -3752,7 +3675,6 @@ NS.RegisterNamedMob(183253, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Runeshapers are automa located on the Antecedent Isle in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361016,
@@ -3776,7 +3698,7 @@ NS.RegisterNamedMob(183253, {
 -- === END: 183253 ===
 
 -- === ENTRY: 181797 ===
--- generated: 5cbb3aeff553
+-- generated: 454e6dd42273
 NS.RegisterNamedMob(181797, {
     name = "Dreadlord Commander",
     subtitle = "Nathrezim",
@@ -3790,7 +3712,6 @@ NS.RegisterNamedMob(181797, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadlord Commanders are nathrezim located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365477,
@@ -3822,7 +3743,7 @@ NS.RegisterNamedMob(181797, {
 -- === END: 181797 ===
 
 -- === ENTRY: ebon_chainguard ===
--- generated: db630e66aed5
+-- generated: eb7960c69993
 NS.RegisterNamedMob("ebon_chainguard", {
     name = "Ebon Chainguard",
     subtitle = "Maw guard · Mawsworn",
@@ -3837,7 +3758,6 @@ NS.RegisterNamedMob("ebon_chainguard", {
         { "Status", "Killable" },
     },
     summary = [=[Ebon Chainguards are Maw guards located in Zereth Mortis and the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -3863,7 +3783,7 @@ NS.RegisterNamedMob("ebon_chainguard", {
 -- === END: ebon_chainguard ===
 
 -- === ENTRY: 180722 ===
--- generated: db5003e08b4f
+-- generated: a412fba3935f
 NS.RegisterNamedMob(180722, {
     name = "Engorged Annelid",
     subtitle = "Annelid",
@@ -3878,7 +3798,6 @@ NS.RegisterNamedMob(180722, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Annelids are annelids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361452,
@@ -3913,7 +3832,7 @@ NS.RegisterNamedMob(180722, {
 -- === END: 180722 ===
 
 -- === ENTRY: 182096 ===
--- generated: 1e014e2c1826
+-- generated: 4a1655e74dc5
 NS.RegisterNamedMob(182096, {
     name = "Enhanced Avian",
     subtitle = "Proto avian",
@@ -3928,7 +3847,6 @@ NS.RegisterNamedMob(182096, {
         { "Status", "Killable" },
     },
     summary = [=[Enhanced Avians are proto avians located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -3944,7 +3862,7 @@ NS.RegisterNamedMob(182096, {
 -- === END: 182096 ===
 
 -- === ENTRY: 184409 ===
--- generated: a0bead1e5f7b
+-- generated: a079d7f89d9d
 NS.RegisterNamedMob(184409, {
     name = "Euv'ouk",
     subtitle = "Automa · Mawsworn",
@@ -3958,7 +3876,6 @@ NS.RegisterNamedMob(184409, {
         { "Location", "Provis Strata, Zereth Mortis" },
     },
     summary = [=[Euv'ouk is an automa located in Provis Strata in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365011,
@@ -4002,7 +3919,7 @@ NS.RegisterNamedMob(184409, {
 -- === END: 184409 ===
 
 -- === ENTRY: 181057 ===
--- generated: 10bc87a5d805
+-- generated: c13f9cd6fc19
 NS.RegisterNamedMob(181057, {
     name = "Echo of Argus",
     subtitle = "Titan",
@@ -4018,7 +3935,6 @@ NS.RegisterNamedMob(181057, {
     summary = [=[
         The Echo of Argus is an echo of Argus the Unmaker summoned in the Crypts of the Eternal in Zereth Mortis. It is brought forth by a Darkseer Corrupter during Acquaintances Forgotten. His arrival incapacitates the player's allies, but as the player completes each of the echo's "Unmake" phases, Firim, Saezurah, Kleia, Pelagos, and Pocopoc join the fight and aid in his defeat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364643,
@@ -4068,7 +3984,7 @@ NS.RegisterNamedMob(181057, {
 -- === END: 181057 ===
 
 -- === ENTRY: 182293 ===
--- generated: 229c85a76db7
+-- generated: 3550320ec83e
 NS.RegisterNamedMob(182293, {
     name = "Dreadsworn Sharpshooter",
     subtitle = "Maw guard · Mawsworn",
@@ -4083,7 +3999,6 @@ NS.RegisterNamedMob(182293, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadsworn Sharpshooters are Maw guards located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329706,
@@ -4101,7 +4016,7 @@ NS.RegisterNamedMob(182293, {
 -- === END: 182293 ===
 
 -- === ENTRY: 181796 ===
--- generated: 52f059b1465c
+-- generated: c3b3cd0e1448
 NS.RegisterNamedMob(181796, {
     name = "Ebon Deadeye",
     subtitle = "Maw guard · Mawsworn",
@@ -4116,7 +4031,6 @@ NS.RegisterNamedMob(181796, {
         { "Status", "Killable" },
     },
     summary = [=[Ebon Deadeyes are Maw guards located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329706,
@@ -4134,7 +4048,7 @@ NS.RegisterNamedMob(181796, {
 -- === END: 181796 ===
 
 -- === ENTRY: 181668 ===
--- generated: fe941657c1a5
+-- generated: abea5446b6d7
 NS.RegisterNamedMob(181668, {
     name = "Dreadlord Saboteur",
     subtitle = "Nathrezim · Mawsworn",
@@ -4150,7 +4064,6 @@ NS.RegisterNamedMob(181668, {
     summary = [=[
         Dreadlord Saboteurs are nathrezim first seen at Provis Flora in Zereth Mortis in In Plain Sight (quest), in which they disguise themselves as Knights of the Ebon Blade before revealing themselves and attacking Darion Mograine and the player. During Nothing is True, the player uses a Tonal Jammer to reveal Archaic Curators and Jiro Curators in Provis Fauna to be Dreadlord Saboteurs as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365477,
@@ -4192,7 +4105,7 @@ NS.RegisterNamedMob(181668, {
 -- === END: 181668 ===
 
 -- === ENTRY: 182284 ===
--- generated: 857385495b11
+-- generated: 912023156566
 NS.RegisterNamedMob(182284, {
     name = "Dreadsworn Guard",
     subtitle = "Maw guard · Mawsworn",
@@ -4207,7 +4120,6 @@ NS.RegisterNamedMob(182284, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadsworn Guards are Maw guards located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -4252,7 +4164,7 @@ NS.RegisterNamedMob(184417, {
 -- === END: 184417 ===
 
 -- === ENTRY: 181208 ===
--- generated: 8d6af20fbf52
+-- generated: 4ed939ce6ae8
 NS.RegisterNamedMob(181208, {
     name = "Enchained Servitor",
     subtitle = "Automa",
@@ -4266,7 +4178,6 @@ NS.RegisterNamedMob(181208, {
         { "Status", "Killable" },
     },
     summary = [=[Enchained Servitors are automa located in the Endless Sands in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359313,
@@ -4309,7 +4220,7 @@ NS.RegisterNamedMob(184760, {
 -- === END: 184760 ===
 
 -- === ENTRY: 182289 ===
--- generated: 040e129f9565
+-- generated: 25cb58ac30a6
 NS.RegisterNamedMob(182289, {
     name = "Dreadsworn Dominator",
     subtitle = "Maw caster · Mawsworn",
@@ -4324,7 +4235,6 @@ NS.RegisterNamedMob(182289, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadsworn Dominators are Maw casters located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -4347,7 +4257,7 @@ NS.RegisterNamedMob(182289, {
 -- === END: 182289 ===
 
 -- === ENTRY: 181115 ===
--- generated: beabeeb3cf7d
+-- generated: 46ed99fd012e
 NS.RegisterNamedMob(181115, {
     name = "Engorged Mite",
     subtitle = "Devourer",
@@ -4362,7 +4272,6 @@ NS.RegisterNamedMob(181115, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Mites are devourers located at Zovaal's Grasp in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360721,
@@ -4422,7 +4331,7 @@ NS.RegisterNamedMob(182692, {
 -- === END: 182692 ===
 
 -- === ENTRY: 182156 ===
--- generated: 56d15ee721d7
+-- generated: dbf7c5291d7b
 NS.RegisterNamedMob(182156, {
     name = "Edra, the Will Grazer",
     subtitle = "Mawhorse · Mawsworn",
@@ -4439,7 +4348,6 @@ NS.RegisterNamedMob(182156, {
     summary = [=[
         Edra, the Will Grazer is a Mawhorse located in the Endless Sands in Zereth Mortis. It carries High Reaver Damaris.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360692,
@@ -4453,7 +4361,7 @@ NS.RegisterNamedMob(182156, {
 -- === END: 182156 ===
 
 -- === ENTRY: 181801 ===
--- generated: 73f43684b9f2
+-- generated: 1a9ce1b901bf
 NS.RegisterNamedMob(181801, {
     name = "Ebon Dominator",
     subtitle = "Maw caster · Mawsworn",
@@ -4469,7 +4377,6 @@ NS.RegisterNamedMob(181801, {
         { "Status", "Killable" },
     },
     summary = [=[Ebon Dominators are Maw casters located in Provis Strata in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -4558,7 +4465,7 @@ NS.RegisterNamedMob(182375, {
 -- === END: 182375 ===
 
 -- === ENTRY: 185315 ===
--- generated: 4a452a7d6ec3
+-- generated: 30ab2d244939
 NS.RegisterNamedMob(185315, {
     name = "Ebon Sharpshooter",
     subtitle = "Maw guard · Mawsworn",
@@ -4573,7 +4480,6 @@ NS.RegisterNamedMob(185315, {
         { "Status", "Killable" },
     },
     summary = [=[Ebon Sharpshooters are Maw guards found at the Sepulcher of the First Ones in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329706,
@@ -4587,7 +4493,7 @@ NS.RegisterNamedMob(185315, {
 -- === END: 185315 ===
 
 -- === ENTRY: 181968 ===
--- generated: 4bc185c525af
+-- generated: 3ba3c60c23d3
 NS.RegisterNamedMob(181968, {
     name = "Generated Automental",
     subtitle = "Geomental",
@@ -4602,7 +4508,6 @@ NS.RegisterNamedMob(181968, {
         { "Status", "Killable" },
     },
     summary = [=[Generated Automentals are geomentals located in the Plain of Actualization in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362294,
@@ -4632,7 +4537,7 @@ NS.RegisterNamedMob(181968, {
 -- === END: 181968 ===
 
 -- === ENTRY: frothing_gorger ===
--- generated: 78aaeb7d0ab0
+-- generated: 955e411338f5
 NS.RegisterNamedMob("frothing_gorger", {
     name = "Frothing Gorger",
     subtitle = "Devourer",
@@ -4646,7 +4551,6 @@ NS.RegisterNamedMob("frothing_gorger", {
         { "Status", "Killable" },
     },
     summary = [=[Frothing Gorgers are devourers located in the Genesis Fields in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -4673,7 +4577,7 @@ NS.RegisterNamedMob("frothing_gorger", {
 -- === END: frothing_gorger ===
 
 -- === ENTRY: 181967 ===
--- generated: a0e543b3e155
+-- generated: 1e20bd301284
 NS.RegisterNamedMob(181967, {
     name = "Generated Oracle",
     subtitle = "Automa",
@@ -4688,7 +4592,6 @@ NS.RegisterNamedMob(181967, {
         { "Status", "Killable" },
     },
     summary = [=[Generated Oracles are automa located in Plain of Actualization in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359338,
@@ -4735,7 +4638,7 @@ NS.RegisterNamedMob(181967, {
 -- === END: 181967 ===
 
 -- === ENTRY: 181964 ===
--- generated: b069b0a71f72
+-- generated: 44916dd849ba
 NS.RegisterNamedMob(181964, {
     name = "Generated Shapesmith",
     subtitle = "Automa",
@@ -4750,7 +4653,6 @@ NS.RegisterNamedMob(181964, {
         { "Status", "Killable" },
     },
     summary = [=[Generated Shapesmiths are automa located in the Plain of Actualization in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359374,
@@ -4778,7 +4680,7 @@ NS.RegisterNamedMob(181964, {
 -- === END: 181964 ===
 
 -- === ENTRY: 178229 ===
--- generated: d8f2af2e4945
+-- generated: 5bf24b89022b
 NS.RegisterNamedMob(178229, {
     name = "Feasting",
     subtitle = "Vespoid",
@@ -4792,7 +4694,6 @@ NS.RegisterNamedMob(178229, {
         { "Status", "Killable" },
     },
     summary = [=[Feasting is a vespoid located at the Droning Precipice in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363400,
@@ -4831,7 +4732,7 @@ NS.RegisterNamedMob(178229, {
 -- === END: 178229 ===
 
 -- === ENTRY: 182430 ===
--- generated: e07d2be4d085
+-- generated: 68af84b173e1
 NS.RegisterNamedMob(182430, {
     name = "Fettered Gunner",
     subtitle = "Automa",
@@ -4846,7 +4747,6 @@ NS.RegisterNamedMob(182430, {
         { "Status", "Killable" },
     },
     summary = [=[Fettered Gunners are automa located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359282,
@@ -4870,7 +4770,7 @@ NS.RegisterNamedMob(182430, {
 -- === END: 182430 ===
 
 -- === ENTRY: 183646 ===
--- generated: 8d6b8a20a303
+-- generated: 320026aa397a
 NS.RegisterNamedMob(183646, {
     name = "Furidian",
     subtitle = "Annelid",
@@ -4886,7 +4786,6 @@ NS.RegisterNamedMob(183646, {
     summary = [=[
         Furidian is an annelid found locked in the Suspiciously Angry Vault at the Droning Precipice in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368399,
@@ -4924,7 +4823,7 @@ NS.RegisterNamedMob(183646, {
 -- === END: 183646 ===
 
 -- === ENTRY: 180924 ===
--- generated: d0e7010924a2
+-- generated: a47fe786aa01
 NS.RegisterNamedMob(180924, {
     name = "Garudeon",
     subtitle = "Raptora",
@@ -4940,7 +4839,6 @@ NS.RegisterNamedMob(180924, {
     summary = [=[
         Garudeon is a raptora located at Garudeon's Nest in Zereth Mortis. While initially unattackable, the raptora will descend after the three nearby Hungry Nestlings have been fed with Energizing Leporid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368506,
@@ -4975,7 +4873,7 @@ NS.RegisterNamedMob(180924, {
 -- === END: 180924 ===
 
 -- === ENTRY: 180930 ===
--- generated: 7f4742081a88
+-- generated: aba58109635f
 NS.RegisterNamedMob(180930, {
     name = "Forgotten Geomental",
     subtitle = "Geomental",
@@ -4990,7 +4888,6 @@ NS.RegisterNamedMob(180930, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Geomentals are geomentals located in the Untamed Verdure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360577,
@@ -5038,7 +4935,7 @@ NS.RegisterNamedMob("gardens_avian", {
 -- === END: gardens_avian ===
 
 -- === ENTRY: 181963 ===
--- generated: dd1f76f0ddde
+-- generated: 8e35df12251d
 NS.RegisterNamedMob(181963, {
     name = "Generated Dire Vombata",
     subtitle = "Vombata",
@@ -5053,7 +4950,6 @@ NS.RegisterNamedMob(181963, {
         { "Status", "Killable" },
     },
     summary = [=[Generated Dire Vombata are vombata located in Plain of Actualization in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355418,
@@ -5092,7 +4988,7 @@ NS.RegisterNamedMob(181963, {
 -- === END: 181963 ===
 
 -- === ENTRY: 185486 ===
--- generated: 65419da5d6c2
+-- generated: cf74b045b6b5
 NS.RegisterNamedMob(185486, {
     name = "Furious Vespoid",
     subtitle = "Vespoid",
@@ -5106,7 +5002,6 @@ NS.RegisterNamedMob(185486, {
         { "Status", "Killable" },
     },
     summary = [=[Furious Vespoids are vespoids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363400,
@@ -5120,7 +5015,7 @@ NS.RegisterNamedMob(185486, {
 -- === END: 185486 ===
 
 -- === ENTRY: 181223 ===
--- generated: 9402f2c8cfd5
+-- generated: 8ad5b1d9a687
 NS.RegisterNamedMob(181223, {
     name = "Gaiagantic",
     subtitle = "Geomental",
@@ -5134,7 +5029,6 @@ NS.RegisterNamedMob(181223, {
         { "Status", "Killable" },
     },
     summary = [=[Gaiagantic is a geomental located in the Untamed Verdure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23114,
@@ -5160,7 +5054,7 @@ NS.RegisterNamedMob(181223, {
 -- === END: 181223 ===
 
 -- === ENTRY: 182392 ===
--- generated: fbe47ea4dcc6
+-- generated: 38babc9959b3
 NS.RegisterNamedMob(182392, {
     name = "Fettered Warden",
     subtitle = "Automa",
@@ -5175,7 +5069,6 @@ NS.RegisterNamedMob(182392, {
         { "Status", "Killable" },
     },
     summary = [=[Fettered Wardens are automa located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360856,
@@ -5201,7 +5094,7 @@ NS.RegisterNamedMob(182392, {
 -- === END: 182392 ===
 
 -- === ENTRY: 181961 ===
--- generated: ef964c0f178a
+-- generated: 9f49175b6239
 NS.RegisterNamedMob(181961, {
     name = "Generated Bulwark",
     subtitle = "Automa",
@@ -5216,7 +5109,6 @@ NS.RegisterNamedMob(181961, {
         { "Status", "Killable" },
     },
     summary = [=[Generated Bulwarks are automa located in the Plain of Actualization in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359538,
@@ -5249,7 +5141,7 @@ NS.RegisterNamedMob(181961, {
 -- === END: 181961 ===
 
 -- === ENTRY: 180819 ===
--- generated: 3b57c41aae62
+-- generated: b846284a02ce
 NS.RegisterNamedMob(180819, {
     name = "Forgotten Caretaker",
     subtitle = "Automa",
@@ -5263,7 +5155,6 @@ NS.RegisterNamedMob(180819, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Caretakers are automa located in Blooming Foundry in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359313,
@@ -5305,7 +5196,7 @@ NS.RegisterNamedMob(180825, {
 -- === END: 180825 ===
 
 -- === ENTRY: 182820 ===
--- generated: d297e91f700e
+-- generated: 96ec59b57d4b
 NS.RegisterNamedMob(182820, {
     name = "Florid Burrower",
     subtitle = "Scarabid",
@@ -5321,7 +5212,6 @@ NS.RegisterNamedMob(182820, {
     summary = [=[
         Florid Burrowers are scarabids that spawn from looting Chromatic Rosids in south-central Zereth Mortis during Look Who I Found!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -5355,7 +5245,7 @@ NS.RegisterNamedMob(178093, {
 -- === END: 178093 ===
 
 -- === ENTRY: 178913 ===
--- generated: 4e2be7050da2
+-- generated: e0cb4a606094
 NS.RegisterNamedMob(178913, {
     name = "Grasslands Vombata",
     subtitle = "Vombata",
@@ -5370,7 +5260,6 @@ NS.RegisterNamedMob(178913, {
         { "Status", "Killable" },
     },
     summary = [=[Grasslands Vombata are vombata located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359629,
@@ -5389,7 +5278,7 @@ NS.RegisterNamedMob(178913, {
 -- === END: 178913 ===
 
 -- === ENTRY: 180978 ===
--- generated: 3444e1deab72
+-- generated: 894b8a91663a
 NS.RegisterNamedMob(180978, {
     name = "Hirukon",
     subtitle = "Aurelid",
@@ -5405,7 +5294,6 @@ NS.RegisterNamedMob(180978, {
     summary = [=[
         Hirukon is an aurelid located in the Dimensional Falls in Zereth Mortis. He is summoned by using Aurelid Lure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366387,
@@ -5447,7 +5335,7 @@ NS.RegisterNamedMob(180978, {
 -- === END: 180978 ===
 
 -- === ENTRY: 178963 ===
--- generated: 643b25942aea
+-- generated: 4b5055c93057
 NS.RegisterNamedMob(178963, {
     name = "Gorkek",
     subtitle = "Bufonid",
@@ -5461,7 +5349,6 @@ NS.RegisterNamedMob(178963, {
         { "Status", "Killable" },
     },
     summary = [=[Gorkek is a bufonid located at the Sepulcher of the First Ones in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360472,
@@ -5502,7 +5389,7 @@ NS.RegisterNamedMob(178963, {
 -- === END: 178963 ===
 
 -- === ENTRY: 184056 ===
--- generated: d74706f3d295
+-- generated: 4d0769506a47
 NS.RegisterNamedMob(184056, {
     name = "Genesis Guardian",
     subtitle = "Automa",
@@ -5518,7 +5405,6 @@ NS.RegisterNamedMob(184056, {
     summary = [=[
         Genesis Guardians are automa located at the Genesis Vestibule in Zereth Mortis. One is found within the Genesis Alcove as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368715,
@@ -5556,7 +5442,7 @@ NS.RegisterNamedMob(184056, {
 -- === END: 184056 ===
 
 -- === ENTRY: 178778 ===
--- generated: 95a5ece0a4d6
+-- generated: abb0d8c364ca
 NS.RegisterNamedMob(178778, {
     name = "Gluttonous Overgrowth",
     subtitle = "Lasher",
@@ -5572,7 +5458,6 @@ NS.RegisterNamedMob(178778, {
     summary = [=[
         Gluttonous Overgrowth is a lasher located in the Catalyst Gardens in Zereth Mortis. Five Bulging Roots need to be pulled in order to attack the rare mob.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367379,
@@ -5611,7 +5496,7 @@ NS.RegisterNamedMob(178778, {
 -- === END: 178778 ===
 
 -- === ENTRY: 178563 ===
--- generated: 88d528bdae06
+-- generated: 13650976ef08
 NS.RegisterNamedMob(178563, {
     name = "Hadeon the Stonebreaker",
     subtitle = "Scarabid",
@@ -5625,7 +5510,6 @@ NS.RegisterNamedMob(178563, {
         { "Status", "Killable" },
     },
     summary = [=[Hadeon the Stonebreaker is a scarabid located at the Resonant Peaks in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365215,
@@ -5660,7 +5544,7 @@ NS.RegisterNamedMob(178563, {
 -- === END: 178563 ===
 
 -- === ENTRY: 183323 ===
--- generated: 849d59a2fc2a
+-- generated: 2c43713efbc9
 NS.RegisterNamedMob(183323, {
     name = "Invading Vermin",
     subtitle = "Mawrat · Mawsworn",
@@ -5675,7 +5559,6 @@ NS.RegisterNamedMob(183323, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Vermins are mawrats located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -5689,7 +5572,7 @@ NS.RegisterNamedMob(183323, {
 -- === END: 183323 ===
 
 -- === ENTRY: 180052 ===
--- generated: 28c691980634
+-- generated: 66e658195dfa
 NS.RegisterNamedMob(180052, {
     name = "Grasslands Raptora",
     subtitle = "Raptora",
@@ -5703,7 +5586,6 @@ NS.RegisterNamedMob(180052, {
         { "Status", "Killable" },
     },
     summary = [=[Grasslands Raptora are raptora located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -5719,7 +5601,7 @@ NS.RegisterNamedMob(180052, {
 -- === END: 180052 ===
 
 -- === ENTRY: insatiable_scavenger ===
--- generated: 37ea14eac918
+-- generated: 460c520bcb60
 NS.RegisterNamedMob("insatiable_scavenger", {
     name = "Insatiable Scavenger",
     subtitle = "Devourer",
@@ -5733,7 +5615,6 @@ NS.RegisterNamedMob("insatiable_scavenger", {
         { "Status", "Killable" },
     },
     summary = [=[Insatiable Scavengers are devourers located in the Genesis Fields in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355392,
@@ -5751,7 +5632,7 @@ NS.RegisterNamedMob("insatiable_scavenger", {
 -- === END: insatiable_scavenger ===
 
 -- === ENTRY: 184588 ===
--- generated: 9bb89bc4c2ec
+-- generated: 43230c995de1
 NS.RegisterNamedMob(184588, {
     name = "Insatiable Mite",
     subtitle = "Devourer",
@@ -5766,7 +5647,6 @@ NS.RegisterNamedMob(184588, {
         { "Status", "Killable" },
     },
     summary = [=[Insatiable Mites are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -5813,7 +5693,7 @@ NS.RegisterNamedMob(182769, {
 -- === END: 182769 ===
 
 -- === ENTRY: 178560 ===
--- generated: d87639c5c2df
+-- generated: 974057d07660
 NS.RegisterNamedMob(178560, {
     name = "Hulking Geomental",
     subtitle = "Geomental",
@@ -5828,7 +5708,6 @@ NS.RegisterNamedMob(178560, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Geomentals are geomentals located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360577,
@@ -5854,7 +5733,7 @@ NS.RegisterNamedMob(178560, {
 -- === END: 178560 ===
 
 -- === ENTRY: 184804 ===
--- generated: 9859d51af28e
+-- generated: 8cb5694f597b
 NS.RegisterNamedMob(184804, {
     name = "Helmix",
     subtitle = "Annelid",
@@ -5872,7 +5751,6 @@ NS.RegisterNamedMob(184804, {
         Helmix is the name shared by three annelids located in the Untamed Verdure in Zereth Mortis. Annelid Mudborers must be killed to make it spawn. When it appears, the following message appears:
         "The ground vibrates... something burrows beneath the surface!"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366858,
@@ -5928,7 +5806,7 @@ NS.RegisterNamedMob(184804, {
 -- === END: 184804 ===
 
 -- === ENTRY: 183921 ===
--- generated: 75f89a0e2db0
+-- generated: 41e474186458
 NS.RegisterNamedMob(183921, {
     name = "Irritated Vespoid Drone",
     subtitle = "Vespoid",
@@ -5942,7 +5820,6 @@ NS.RegisterNamedMob(183921, {
         { "Status", "Killable" },
     },
     summary = [=[Irritated Vespoid Drones are vespoids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363400,
@@ -5966,7 +5843,7 @@ NS.RegisterNamedMob(183921, {
 -- === END: 183921 ===
 
 -- === ENTRY: 184002 ===
--- generated: b5e3dd676544
+-- generated: f217f97c4d6a
 NS.RegisterNamedMob(184002, {
     name = "Ilgaz the Plunderer",
     subtitle = "Maw guard · Mawsworn",
@@ -5981,7 +5858,6 @@ NS.RegisterNamedMob(184002, {
         { "Status", "Killable" },
     },
     summary = [=[Ilgaz the Plunderer is a Maw guard located at the Arrangement Index in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347225,
@@ -6028,7 +5904,7 @@ NS.RegisterNamedMob(184002, {
 -- === END: 184002 ===
 
 -- === ENTRY: 183714 ===
--- generated: afa0d8727d91
+-- generated: d1a57bff26d0
 NS.RegisterNamedMob(183714, {
     name = "Graktho the Automa-eater",
     subtitle = "Devourer",
@@ -6044,7 +5920,6 @@ NS.RegisterNamedMob(183714, {
     summary = [=[
         Graktho the Automa-eater is a mutated devourer worldeater that spawns at the summit of the Resonant Peaks in Zereth Mortis during You Light Up My Life. Upon arrival, it pulls Pocopoc toward itself, and the player needs to collect the Cosmic Orbs created by Graktho's "Crush of the Infinite" ability and give them to Pocopoc in order to let them escape. Despite being , Graktho will ignore the player even if they try to attack it, allowing for safe collection of the orbs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362985,
@@ -6065,7 +5940,7 @@ NS.RegisterNamedMob(183714, {
 -- === END: 183714 ===
 
 -- === ENTRY: 181287 ===
--- generated: 02e956e5fa25
+-- generated: 37df11aa12ad
 NS.RegisterNamedMob(181287, {
     name = "Gorged Runefeaster",
     subtitle = "Devourer",
@@ -6079,7 +5954,6 @@ NS.RegisterNamedMob(181287, {
         { "Status", "Killable" },
     },
     summary = [=[Gorged Runefeaster is a devourer located in the Terrace of Formation in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -6107,7 +5981,7 @@ NS.RegisterNamedMob(181287, {
 -- === END: 181287 ===
 
 -- === ENTRY: 181108 ===
--- generated: 413ed5868d98
+-- generated: 55b0c3ab7c91
 NS.RegisterNamedMob(181108, {
     name = "Insatiable Breaker",
     subtitle = "Devourer",
@@ -6120,7 +5994,6 @@ NS.RegisterNamedMob(181108, {
         { "Location", "Terrace of Formation, Zereth Mortis" },
     },
     summary = [=[Insatiable Breakers are devourers located at the Terrace of Formation in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -6156,7 +6029,7 @@ NS.RegisterNamedMob(181108, {
 -- === END: 181108 ===
 
 -- === ENTRY: 183927 ===
--- generated: a349a49915cd
+-- generated: 372f7139a9c4
 NS.RegisterNamedMob(183927, {
     name = "Sand Matriarch Ileus",
     subtitle = "Scarabid",
@@ -6170,7 +6043,6 @@ NS.RegisterNamedMob(183927, {
         { "Status", "Killable" },
     },
     summary = [=[Sand Matriarch Ileus is a scarabid located at Provis Esper in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366074,
@@ -6203,7 +6075,7 @@ NS.RegisterNamedMob(183927, {
 -- === END: 183927 ===
 
 -- === ENTRY: 184426 ===
--- generated: 60071e92e7e7
+-- generated: 09b3a99f463e
 NS.RegisterNamedMob(184426, {
     name = "Leashkeeper Helzid",
     subtitle = "Tormenter · Mawsworn",
@@ -6218,7 +6090,6 @@ NS.RegisterNamedMob(184426, {
         { "Status", "Killable" },
     },
     summary = [=[Leashkeeper Helzid is a tormenter located in the Fissured Breach in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355947,
@@ -6252,7 +6123,7 @@ NS.RegisterNamedMob(184426, {
 -- === END: 184426 ===
 
 -- === ENTRY: 185488 ===
--- generated: 4ef3305846d2
+-- generated: 0adbae98416e
 NS.RegisterNamedMob(185488, {
     name = "Languid Bufonid",
     subtitle = "Bufonid",
@@ -6266,7 +6137,6 @@ NS.RegisterNamedMob(185488, {
         { "Status", "Killable" },
     },
     summary = [=[Languid Bufonids are bufonids located just south of Haven in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360472,
@@ -6287,7 +6157,7 @@ NS.RegisterNamedMob(185488, {
 -- === END: 185488 ===
 
 -- === ENTRY: 181879 ===
--- generated: 18bed586e4c0
+-- generated: 2938fa09a2c9
 NS.RegisterNamedMob(181879, {
     name = "Lured Mite (Zereth Mortis)",
     subtitle = "Devourer",
@@ -6301,7 +6171,6 @@ NS.RegisterNamedMob(181879, {
         { "Status", "Killable" },
     },
     summary = [=[Lured Mites are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360185,
@@ -6351,7 +6220,7 @@ NS.RegisterNamedMob(184754, {
 -- === END: 184754 ===
 
 -- === ENTRY: 184670 ===
--- generated: 53f1353a432c
+-- generated: 0ddaaecd23fe
 NS.RegisterNamedMob(184670, {
     name = "Mawsworn Aggressor",
     subtitle = "Maw guard · Mawsworn",
@@ -6366,7 +6235,6 @@ NS.RegisterNamedMob(184670, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Aggressors are Maw guards located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355792,
@@ -6399,7 +6267,7 @@ NS.RegisterNamedMob(184670, {
 -- === END: 184670 ===
 
 -- === ENTRY: 183580 ===
--- generated: 6f5cd0f9aec0
+-- generated: af2eedccd634
 NS.RegisterNamedMob(183580, {
     name = "Lured Smasher",
     subtitle = "Devourer",
@@ -6414,7 +6282,6 @@ NS.RegisterNamedMob(183580, {
         { "Status", "Killable" },
     },
     summary = [=[Lured Smashers are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360185,
@@ -6470,7 +6337,7 @@ NS.RegisterNamedMob(182761, {
 -- === END: 182761 ===
 
 -- === ENTRY: 179939 ===
--- generated: 68f4c6499e92
+-- generated: 8945b7b8074f
 NS.RegisterNamedMob(179939, {
     name = "Maw-Frenzied Lupine",
     subtitle = "Lupine",
@@ -6486,7 +6353,6 @@ NS.RegisterNamedMob(179939, {
     summary = [=[
         The Maw-Frenzied Lupine is a lupine located in the Choral Residium in Zereth Mortis. During Surveying Cyphers, it is seen threatening the Mysterious Automa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364982,
@@ -6518,7 +6384,7 @@ NS.RegisterNamedMob(179939, {
 -- === END: 179939 ===
 
 -- === ENTRY: lupine_animate ===
--- generated: aa9d3e1a6c94
+-- generated: a677819b987d
 NS.RegisterNamedMob("lupine_animate", {
     name = "Lupine Animate",
     subtitle = "Lupine",
@@ -6532,7 +6398,6 @@ NS.RegisterNamedMob("lupine_animate", {
         { "Status", "Killable" },
     },
     summary = [=[Lupine Animates are lupines located in the Great Veldt in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359668,
@@ -6571,7 +6436,7 @@ NS.RegisterNamedMob(185291, {
 -- === END: 185291 ===
 
 -- === ENTRY: 182214 ===
--- generated: f84adf325698
+-- generated: 4818d56d6a66
 NS.RegisterNamedMob(182214, {
     name = "Mawsworn Annihilator",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -6589,7 +6454,6 @@ NS.RegisterNamedMob(182214, {
     summary = [=[
         Mawsworn Annihilators are Mawsworn constructs located in Provis Strata in Zereth Mortis. They are also found in Genesis Cradle and Ephemeral Plains in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -6624,7 +6488,7 @@ NS.RegisterNamedMob(182214, {
 -- === END: 182214 ===
 
 -- === ENTRY: 181324 ===
--- generated: f33f4c10a752
+-- generated: ea1017420102
 NS.RegisterNamedMob(181324, {
     name = "Lexicon Librarian",
     subtitle = "Automa",
@@ -6639,7 +6503,6 @@ NS.RegisterNamedMob(181324, {
     summary = [=[
         The Lexicon Librarian is an automa located in the Lexical Grotto in Zereth Mortis. Elder Eru has Maw Walkers infuse First One phrases into it and then use the Helm of Domination on it, turning it hostile, as a way of testing the language's resistance to Domination. After the librarian is killed, Eru says that another automa will take its place since "There must always be a librarian".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362084,
@@ -6687,7 +6550,7 @@ NS.RegisterNamedMob(183227, {
 -- === END: 183227 ===
 
 -- === ENTRY: 182114 ===
--- generated: 694e933a28d5
+-- generated: de16557479e3
 NS.RegisterNamedMob(182114, {
     name = "Iska, Outrider of Ruin",
     subtitle = "Kyrian · Mawsworn",
@@ -6704,7 +6567,6 @@ NS.RegisterNamedMob(182114, {
     summary = [=[
         Iska, Outrider of Ruin is a Mawsworn kyrian located in the Endless Sands in Zereth Mortis. To get Iska to spawn, keep killing rares, even rares that have already been killed and no longer show up as rares.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360589,
@@ -6769,7 +6631,7 @@ NS.RegisterNamedMob(182114, {
 -- === END: 182114 ===
 
 -- === ENTRY: 184403 ===
--- generated: b07e7cf45ec8
+-- generated: 2c75938929a9
 NS.RegisterNamedMob(184403, {
     name = "Lupine Beta",
     subtitle = "Vexis",
@@ -6783,7 +6645,6 @@ NS.RegisterNamedMob(184403, {
         { "Status", "Killable" },
     },
     summary = [=[Lupine Betas are lupines summoned by Vexis in the Great Veldt in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359668,
@@ -6797,7 +6658,7 @@ NS.RegisterNamedMob(184403, {
 -- === END: 184403 ===
 
 -- === ENTRY: 183566 ===
--- generated: ce5e3b8edc98
+-- generated: 2c3094e1c86e
 NS.RegisterNamedMob(183566, {
     name = "Lured Hunter",
     subtitle = "Devourer",
@@ -6811,7 +6672,6 @@ NS.RegisterNamedMob(183566, {
         { "Status", "Killable" },
     },
     summary = [=[Lured Hunters are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360185,
@@ -6832,7 +6692,7 @@ NS.RegisterNamedMob(183566, {
 -- === END: 183566 ===
 
 -- === ENTRY: 181870 ===
--- generated: 62e0327f53b2
+-- generated: 9d709c7ecdbb
 NS.RegisterNamedMob(181870, {
     name = "Malfunctioned Constructor",
     subtitle = "Automa",
@@ -6846,7 +6706,6 @@ NS.RegisterNamedMob(181870, {
         { "Status", "Killable" },
     },
     summary = [=[The Malfunctioned Constructor is an automa located at the Plain of Actualization in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359743,
@@ -6874,7 +6733,7 @@ NS.RegisterNamedMob(181870, {
 -- === END: 181870 ===
 
 -- === ENTRY: 182563 ===
--- generated: 0626f2086842
+-- generated: 9c5df1288532
 NS.RegisterNamedMob(182563, {
     name = "Punisher Makaris",
     subtitle = "Maw caster · Mawsworn",
@@ -6889,7 +6748,6 @@ NS.RegisterNamedMob(182563, {
         { "Status", "Killable" },
     },
     summary = [=[Punisher Makaris is a Maw caster located at Ageless Shards in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362489,
@@ -6954,7 +6812,7 @@ NS.RegisterNamedMob(184752, {
 -- === END: 184752 ===
 
 -- === ENTRY: 182158 ===
--- generated: 29d95d69d762
+-- generated: 1272ade875ff
 NS.RegisterNamedMob(182158, {
     name = "Reanimatrox Marzan",
     subtitle = "Maw necromancer · Mawsworn",
@@ -6971,7 +6829,6 @@ NS.RegisterNamedMob(182158, {
     summary = [=[
         Reanimatrox Marzan is a Maw necromancer located in the Endless Sands in Zereth Mortis. He rides atop Phalangax, the Final Grasp.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360536,
@@ -7022,7 +6879,7 @@ NS.RegisterNamedMob(182158, {
 -- === END: 182158 ===
 
 -- === ENTRY: 181061 ===
--- generated: eed63fa68856
+-- generated: ab0a3e5aa975
 NS.RegisterNamedMob(181061, {
     name = "Mawsworn Plunderer",
     subtitle = "Maw guard · Mawsworn",
@@ -7038,7 +6895,6 @@ NS.RegisterNamedMob(181061, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Plunderers are Maw guards located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166766,
@@ -7087,7 +6943,7 @@ NS.RegisterNamedMob(181061, {
 -- === END: 181061 ===
 
 -- === ENTRY: 181407 ===
--- generated: 4f6aa46fd3aa
+-- generated: c4e540bd29b5
 NS.RegisterNamedMob(181407, {
     name = "Mawsworn Striker",
     subtitle = "Maw guard · Mawsworn",
@@ -7102,7 +6958,6 @@ NS.RegisterNamedMob(181407, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Strikers are Maw guards located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -7149,7 +7004,7 @@ NS.RegisterNamedMob(181407, {
 -- === END: 181407 ===
 
 -- === ENTRY: 183653 ===
--- generated: 439b174b7e10
+-- generated: 22d8d9d8486d
 NS.RegisterNamedMob(183653, {
     name = "Mawsworn Commander (Zereth Mortis)",
     subtitle = "Maw caster · Mawsworn",
@@ -7164,7 +7019,6 @@ NS.RegisterNamedMob(183653, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Commanders are Maw casters located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -7187,7 +7041,7 @@ NS.RegisterNamedMob(183653, {
 -- === END: 183653 ===
 
 -- === ENTRY: 183649 ===
--- generated: df1faa3b142e
+-- generated: cd3887a7c3dd
 NS.RegisterNamedMob(183649, {
     name = "Mawsworn Charger",
     subtitle = "Maw guard · Mawsworn",
@@ -7203,7 +7057,6 @@ NS.RegisterNamedMob(183649, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Chargers are Maw guards located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -7226,7 +7079,7 @@ NS.RegisterNamedMob(183649, {
 -- === END: 183649 ===
 
 -- === ENTRY: 181782 ===
--- generated: 2b223789ea63
+-- generated: 1c3bb5880174
 NS.RegisterNamedMob(181782, {
     name = "Mawsworn Converter",
     subtitle = "Maw caster · Mawsworn",
@@ -7242,7 +7095,6 @@ NS.RegisterNamedMob(181782, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Converters are Maw casters located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360382,
@@ -7266,7 +7118,7 @@ NS.RegisterNamedMob(181782, {
 -- === END: 181782 ===
 
 -- === ENTRY: mawsworn_hulk ===
--- generated: 19d14348e7f2
+-- generated: d835facfe0dd
 NS.RegisterNamedMob("mawsworn_hulk", {
     name = "Mawsworn Hulk",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -7281,7 +7133,6 @@ NS.RegisterNamedMob("mawsworn_hulk", {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Hulks are Mawsworn constructs located at the Endless Sands in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -7331,7 +7182,7 @@ NS.RegisterNamedMob("mawsworn_hulk", {
 -- === END: mawsworn_hulk ===
 
 -- === ENTRY: 185855 ===
--- generated: e2237466b147
+-- generated: 74181c4b2292
 NS.RegisterNamedMob(185855, {
     name = "Mawsworn Disruptor",
     subtitle = "Maw caster · Mawsworn",
@@ -7347,7 +7198,6 @@ NS.RegisterNamedMob(185855, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Disruptors are Maw casters located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166766,
@@ -7370,7 +7220,7 @@ NS.RegisterNamedMob(185855, {
 -- === END: 185855 ===
 
 -- === ENTRY: mawsworn_binder ===
--- generated: 671c50ae3b8e
+-- generated: fd6e71e12826
 NS.RegisterNamedMob("mawsworn_binder", {
     name = "Mawsworn Binder",
     subtitle = "Maw caster · Mawsworn",
@@ -7387,7 +7237,6 @@ NS.RegisterNamedMob("mawsworn_binder", {
     summary = [=[
         Mawsworn Binders are Maw casters located in the Great Veldt and in the cave with Otaris the Provoked in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363530,
@@ -7442,7 +7291,7 @@ NS.RegisterNamedMob("mawsworn_binder", {
 -- === END: mawsworn_binder ===
 
 -- === ENTRY: mawsworn_deadeye_zereth_mortis ===
--- generated: d6b60aeec8b5
+-- generated: 11e1e14d082d
 NS.RegisterNamedMob("mawsworn_deadeye_zereth_mortis", {
     name = "Mawsworn Deadeye (Zereth Mortis)",
     subtitle = "Maw guard · Mawsworn",
@@ -7457,7 +7306,6 @@ NS.RegisterNamedMob("mawsworn_deadeye_zereth_mortis", {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Deadeyes are Maw guards located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363530,
@@ -7480,7 +7328,7 @@ NS.RegisterNamedMob("mawsworn_deadeye_zereth_mortis", {
 -- === END: mawsworn_deadeye_zereth_mortis ===
 
 -- === ENTRY: 181186 ===
--- generated: e73fec6a7bca
+-- generated: 1621fa62d47a
 NS.RegisterNamedMob(181186, {
     name = "Mawsworn Oppressor",
     subtitle = "Maw guard · Mawsworn",
@@ -7496,7 +7344,6 @@ NS.RegisterNamedMob(181186, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Oppressors are Maw guards located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -7529,7 +7376,7 @@ NS.RegisterNamedMob(181186, {
 -- === END: 181186 ===
 
 -- === ENTRY: 181406 ===
--- generated: f21abfb6b952
+-- generated: 9929b6e41d94
 NS.RegisterNamedMob(181406, {
     name = "Mawsworn Provoker",
     subtitle = "Maw caster · Mawsworn",
@@ -7545,7 +7392,6 @@ NS.RegisterNamedMob(181406, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Provokers are Maw casters located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -7582,7 +7428,7 @@ NS.RegisterNamedMob(181406, {
 -- === END: 181406 ===
 
 -- === ENTRY: 181403 ===
--- generated: b239a319460f
+-- generated: 39a02e7b79d2
 NS.RegisterNamedMob(181403, {
     name = "Mawsworn Inquisitor",
     subtitle = "Maw caster · Mawsworn",
@@ -7598,7 +7444,6 @@ NS.RegisterNamedMob(181403, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Inquisitors are Maw casters located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355979,
@@ -7624,7 +7469,7 @@ NS.RegisterNamedMob(181403, {
 -- === END: 181403 ===
 
 -- === ENTRY: 181346 ===
--- generated: 67cc359d8c45
+-- generated: 2ffdfc290b9b
 NS.RegisterNamedMob(181346, {
     name = "Mawsworn Cryptoseer",
     subtitle = "Maw caster · Mawsworn",
@@ -7639,7 +7484,6 @@ NS.RegisterNamedMob(181346, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Cryptoseers are Maw casters located in the Great Veldt in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355887,
@@ -7688,7 +7532,7 @@ NS.RegisterNamedMob(181346, {
 -- === END: 181346 ===
 
 -- === ENTRY: 181408 ===
--- generated: 57cce22fddea
+-- generated: 61861356a9f4
 NS.RegisterNamedMob(181408, {
     name = "Mawsworn Herald",
     subtitle = "Kyrian · Mawsworn",
@@ -7704,7 +7548,6 @@ NS.RegisterNamedMob(181408, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Heralds are Mawsworn kyrian located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368890,
@@ -7746,7 +7589,7 @@ NS.RegisterNamedMob(181408, {
 -- === END: 181408 ===
 
 -- === ENTRY: 181044 ===
--- generated: 3baab531b784
+-- generated: 92164dbf2dad
 NS.RegisterNamedMob(181044, {
     name = "Mawsworn Defiler",
     subtitle = "Maw caster · Mawsworn",
@@ -7761,7 +7604,6 @@ NS.RegisterNamedMob(181044, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Defilers are Maw casters located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355947,
@@ -7821,7 +7663,7 @@ NS.RegisterNamedMob(181044, {
 -- === END: 181044 ===
 
 -- === ENTRY: 183131 ===
--- generated: 3edf023f8ecb
+-- generated: 55c413cddcea
 NS.RegisterNamedMob(183131, {
     name = "Mawsworn Myrmidon (Zereth Mortis)",
     subtitle = "Kyrian · Mawsworn",
@@ -7837,7 +7679,6 @@ NS.RegisterNamedMob(183131, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Myrmidons are kyrian located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356088,
@@ -7888,7 +7729,7 @@ NS.RegisterNamedMob(183131, {
 -- === END: 183131 ===
 
 -- === ENTRY: 183652 ===
--- generated: 91701ade6815
+-- generated: 66d4fb85dff9
 NS.RegisterNamedMob(183652, {
     name = "Mawsworn Purger",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -7904,7 +7745,6 @@ NS.RegisterNamedMob(183652, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Purgers are Mawsworn construct located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -7937,7 +7777,7 @@ NS.RegisterNamedMob(183652, {
 -- === END: 183652 ===
 
 -- === ENTRY: 181674 ===
--- generated: 1e017adfc7f3
+-- generated: ca48f690dc22
 NS.RegisterNamedMob(181674, {
     name = "Mawsworn Ruiner (Zereth Mortis)",
     subtitle = "Maw caster · Mawsworn",
@@ -7954,7 +7794,6 @@ NS.RegisterNamedMob(181674, {
     summary = [=[
         Mawsworn Ruiners are Maw casters found at the Endless Sands in Zereth Mortis during Knocking On Death's Door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335680,
@@ -7977,7 +7816,7 @@ NS.RegisterNamedMob(181674, {
 -- === END: 181674 ===
 
 -- === ENTRY: 182891 ===
--- generated: c00c197a66cf
+-- generated: d43cb6049d52
 NS.RegisterNamedMob(182891, {
     name = "Mawsworn Shackler (Zereth Mortis)",
     subtitle = "Maw guard · Mawsworn",
@@ -7994,7 +7833,6 @@ NS.RegisterNamedMob(182891, {
     summary = [=[
         Mawsworn Shacklers are Maw guards that spawn at the Protoform Repository in Zereth Mortis during The Final Song.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166766,
@@ -8017,7 +7855,7 @@ NS.RegisterNamedMob(182891, {
 -- === END: 182891 ===
 
 -- === ENTRY: 181805 ===
--- generated: 4b42aa29cbef
+-- generated: e4b979947216
 NS.RegisterNamedMob(181805, {
     name = "Mawsworn Torturer (Zereth Mortis)",
     subtitle = "Maw caster · Mawsworn",
@@ -8032,7 +7870,6 @@ NS.RegisterNamedMob(181805, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Torturers are Maw casters located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -8060,7 +7897,7 @@ NS.RegisterNamedMob(181805, {
 -- === END: 181805 ===
 
 -- === ENTRY: 181219 ===
--- generated: fe8416e61d9f
+-- generated: f8005e3d15f3
 NS.RegisterNamedMob(181219, {
     name = "Moss-Choked Guardian",
     subtitle = "Automa",
@@ -8074,7 +7911,6 @@ NS.RegisterNamedMob(181219, {
         { "Status", "Killable" },
     },
     summary = [=[Moss-Choked Guardians are automa located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359313,
@@ -8093,7 +7929,7 @@ NS.RegisterNamedMob(181219, {
 -- === END: 181219 ===
 
 -- === ENTRY: 184606 ===
--- generated: f2f7486b78e5
+-- generated: 5aa719d2b72d
 NS.RegisterNamedMob(184606, {
     name = "Monstrous Riftcrasher",
     subtitle = "Devourer",
@@ -8107,7 +7943,6 @@ NS.RegisterNamedMob(184606, {
         { "Status", "Killable" },
     },
     summary = [=[Monstrous Riftcrasher is a devourer located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -8173,7 +8008,7 @@ NS.RegisterNamedMob(181292, {
 -- === END: 181292 ===
 
 -- === ENTRY: 182368 ===
--- generated: 7ed7d90fab87
+-- generated: be0946442b12
 NS.RegisterNamedMob(182368, {
     name = "Nascent Servitor",
     subtitle = "Automa",
@@ -8189,7 +8024,6 @@ NS.RegisterNamedMob(182368, {
     summary = [=[
         Nascent Servitors are automa located at the Catalyst Gardens in Zereth Mortis. They are involved with the Bushel of Progenitor Produce treasure.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359203,
@@ -8208,7 +8042,7 @@ NS.RegisterNamedMob(182368, {
 -- === END: 182368 ===
 
 -- === ENTRY: 181484 ===
--- generated: 4c9a3096d660
+-- generated: fc57d1097b17
 NS.RegisterNamedMob(181484, {
     name = "Mawtouched Animate",
     subtitle = "Lupine",
@@ -8223,7 +8057,6 @@ NS.RegisterNamedMob(181484, {
         { "Status", "Killable" },
     },
     summary = [=[Mawtouched Animates are lupines located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359668,
@@ -8242,7 +8075,7 @@ NS.RegisterNamedMob(181484, {
 -- === END: 181484 ===
 
 -- === ENTRY: 181383 ===
--- generated: 7e703df091c7
+-- generated: 8ac8d2e619e5
 NS.RegisterNamedMob(181383, {
     name = "Mawtouched Grazer",
     subtitle = "Cervid",
@@ -8256,7 +8089,6 @@ NS.RegisterNamedMob(181383, {
         { "Status", "Killable" },
     },
     summary = [=[Mawtouched Grazers are cervids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360294,
@@ -8270,7 +8102,7 @@ NS.RegisterNamedMob(181383, {
 -- === END: 181383 ===
 
 -- === ENTRY: 181260 ===
--- generated: f72321ee02ec
+-- generated: 1b295b49eadf
 NS.RegisterNamedMob(181260, {
     name = "Native Cervid",
     subtitle = "Cervid",
@@ -8286,7 +8118,6 @@ NS.RegisterNamedMob(181260, {
     summary = [=[
         Native Cervids are cervids located between the Untamed Verdure and Catalyst Gardens in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359532,
@@ -8302,7 +8133,7 @@ NS.RegisterNamedMob(181260, {
 -- === END: 181260 ===
 
 -- === ENTRY: 179043 ===
--- generated: 236fa575f80b
+-- generated: 09ed22db7660
 NS.RegisterNamedMob(179043, {
     name = "Orixal",
     subtitle = "Helicid",
@@ -8318,7 +8149,6 @@ NS.RegisterNamedMob(179043, {
     summary = [=[
         Orixal is a helicid located in the Lexical Glade in Zereth Mortis. It spawns after enough Overgrown Helicids have been killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360351,
@@ -8355,7 +8185,7 @@ NS.RegisterNamedMob(179043, {
 -- === END: 179043 ===
 
 -- === ENTRY: 182426 ===
--- generated: 7a56c1ed7287
+-- generated: 02d85972cb7d
 NS.RegisterNamedMob(182426, {
     name = "Nathrezim Arcanist",
     subtitle = "Nathrezim · Mawsworn",
@@ -8371,7 +8201,6 @@ NS.RegisterNamedMob(182426, {
     summary = [=[
         Nathrezim Arcanists are nathrezim located throughout the Endless Sands in Zereth Mortis. Several of them can be seen hovering in front of units of Mawsworn Strikers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353573,
@@ -8397,7 +8226,7 @@ NS.RegisterNamedMob(182426, {
 -- === END: 182426 ===
 
 -- === ENTRY: 181359 ===
--- generated: b72fa9a270b5
+-- generated: 8852712dd235
 NS.RegisterNamedMob(181359, {
     name = "Mawtouched Bull",
     subtitle = "Vombata · Mawsworn",
@@ -8412,7 +8241,6 @@ NS.RegisterNamedMob(181359, {
         { "Status", "Killable" },
     },
     summary = [=[Mawtouched Bulls are vombata located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360294,
@@ -8433,7 +8261,7 @@ NS.RegisterNamedMob(181359, {
 -- === END: 181359 ===
 
 -- === ENTRY: 183814 ===
--- generated: 91959300382b
+-- generated: 1227c72705ee
 NS.RegisterNamedMob(183814, {
     name = "Otaris the Provoked",
     subtitle = "Automa",
@@ -8449,7 +8277,6 @@ NS.RegisterNamedMob(183814, {
     summary = [=[
         Otaris the Provoked is an automa located in Zereth Mortis. Initially tormented by two Mawsworn Binders, the automa will become attackable once the Mawsworn have been dealt with.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368166,
@@ -8509,7 +8336,7 @@ NS.RegisterNamedMob(181555, {
 -- === END: 181555 ===
 
 -- === ENTRY: 185944 ===
--- generated: fc09488985f0
+-- generated: 2e7ed6bab75f
 NS.RegisterNamedMob(185944, {
     name = "Menacing Vespoid Worker",
     subtitle = "Vespoid",
@@ -8524,7 +8351,6 @@ NS.RegisterNamedMob(185944, {
         { "Status", "Killable" },
     },
     summary = [=[Menacing Vespoid Workers are vespoids located in Zovaal's Grasp in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368802,
@@ -8543,7 +8369,7 @@ NS.RegisterNamedMob(185944, {
 -- === END: 185944 ===
 
 -- === ENTRY: 182690 ===
--- generated: 22486d47691a
+-- generated: 1a8ef30b39e2
 NS.RegisterNamedMob(182690, {
     name = "Octolus",
     subtitle = "Soul seeker · Mawsworn",
@@ -8559,7 +8385,6 @@ NS.RegisterNamedMob(182690, {
         { "Status", "Killable" },
     },
     summary = [=[Octolus is a soul seeker located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362507,
@@ -8620,7 +8445,7 @@ NS.RegisterNamedMob(182569, {
 -- === END: 182569 ===
 
 -- === ENTRY: 181330 ===
--- generated: db041f751e74
+-- generated: 64dc2db50551
 NS.RegisterNamedMob(181330, {
     name = "Mawtouched Avian",
     subtitle = "Proto avian · Mawsworn",
@@ -8635,7 +8460,6 @@ NS.RegisterNamedMob(181330, {
         { "Status", "Killable" },
     },
     summary = [=[Mawtouched Avians are proto avians located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -8689,7 +8513,7 @@ NS.RegisterNamedMob(183231, {
 -- === END: 183231 ===
 
 -- === ENTRY: 182356 ===
--- generated: d1340487e504
+-- generated: 5cc1c71e3bf5
 NS.RegisterNamedMob(182356, {
     name = "Obsolete Servitor",
     subtitle = "Automa",
@@ -8704,7 +8528,6 @@ NS.RegisterNamedMob(182356, {
         { "Status", "Destroyable" },
     },
     summary = [=[Obsolete Servitors are automa found at the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359203,
@@ -8718,7 +8541,7 @@ NS.RegisterNamedMob(182356, {
 -- === END: 182356 ===
 
 -- === ENTRY: 182161 ===
--- generated: fe4ba422f881
+-- generated: 163af7dcd1c3
 NS.RegisterNamedMob(182161, {
     name = "Phalangax, the Final Grasp",
     subtitle = "Crawling hand · Mawsworn",
@@ -8735,7 +8558,6 @@ NS.RegisterNamedMob(182161, {
     summary = [=[
         Phalangax, the Final Grasp is a crawling hand located in the Endless Sands in Zereth Mortis. It carries Reanimatrox Marzan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361211,
@@ -8749,7 +8571,7 @@ NS.RegisterNamedMob(182161, {
 -- === END: 182161 ===
 
 -- === ENTRY: 185487 ===
--- generated: 3f0bc4855624
+-- generated: 51650791f3eb
 NS.RegisterNamedMob(185487, {
     name = "Overgrown Helicid",
     subtitle = "Helicid",
@@ -8763,7 +8585,6 @@ NS.RegisterNamedMob(185487, {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Helicids are helicids located west of Untamed Verdure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361447,
@@ -8802,7 +8623,7 @@ NS.RegisterNamedMob(185836, {
 -- === END: 185836 ===
 
 -- === ENTRY: 182362 ===
--- generated: 2aae5ff1f356
+-- generated: cc18da590993
 NS.RegisterNamedMob(182362, {
     name = "Overgrown Bufonid",
     subtitle = "Bufonid",
@@ -8816,7 +8637,6 @@ NS.RegisterNamedMob(182362, {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Bufonids are bufonids located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360472,
@@ -8841,7 +8661,7 @@ NS.RegisterNamedMob(182362, {
 -- === END: 182362 ===
 
 -- === ENTRY: 182364 ===
--- generated: d5238285e25f
+-- generated: 514c25a5d1dc
 NS.RegisterNamedMob(182364, {
     name = "Overgrown Drifter",
     subtitle = "Automa",
@@ -8855,7 +8675,6 @@ NS.RegisterNamedMob(182364, {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Drifters are automa located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359374,
@@ -8883,7 +8702,7 @@ NS.RegisterNamedMob(182364, {
 -- === END: 182364 ===
 
 -- === ENTRY: 182272 ===
--- generated: aac2d38c03e5
+-- generated: f490b4e64443
 NS.RegisterNamedMob(182272, {
     name = "Ravenous Cervid",
     subtitle = "Cervid",
@@ -8897,7 +8716,6 @@ NS.RegisterNamedMob(182272, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Cervid are cervids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190329,
@@ -8947,7 +8765,7 @@ NS.RegisterNamedMob(183293, {
 -- === END: 183293 ===
 
 -- === ENTRY: 185510 ===
--- generated: d9f4e4fb8b42
+-- generated: 5bafe43c76be
 NS.RegisterNamedMob(185510, {
     name = "Pureshell Helicid",
     subtitle = "Helicid",
@@ -8961,7 +8779,6 @@ NS.RegisterNamedMob(185510, {
         { "Status", "Killable" },
     },
     summary = [=[Pureshell Helicids are helicids located near the Untamed Verdure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361447,
@@ -8980,7 +8797,7 @@ NS.RegisterNamedMob(185510, {
 -- === END: 185510 ===
 
 -- === ENTRY: overgrown_bulwark ===
--- generated: 37cc3c9d9158
+-- generated: 434509eb0ee4
 NS.RegisterNamedMob("overgrown_bulwark", {
     name = "Overgrown Bulwark",
     subtitle = "Automa",
@@ -8994,7 +8811,6 @@ NS.RegisterNamedMob("overgrown_bulwark", {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Bulwarks are automa located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359538,
@@ -9030,7 +8846,7 @@ NS.RegisterNamedMob("overgrown_bulwark", {
 -- === END: overgrown_bulwark ===
 
 -- === ENTRY: 183746 ===
--- generated: b7ee4bc5a748
+-- generated: 8606acf7e4b7
 NS.RegisterNamedMob(183746, {
     name = "Otiosen",
     subtitle = "Ambystan",
@@ -9044,7 +8860,6 @@ NS.RegisterNamedMob(183746, {
         { "Status", "Killable" },
     },
     summary = [=[Otiosen is an ambystan located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365155,
@@ -9083,7 +8898,7 @@ NS.RegisterNamedMob(183746, {
 -- === END: 183746 ===
 
 -- === ENTRY: 178508 ===
--- generated: a60f434c1d43
+-- generated: 93343fc8456b
 NS.RegisterNamedMob(178508, {
     name = "Mother Phestis",
     subtitle = "Tarachnid",
@@ -9097,7 +8912,6 @@ NS.RegisterNamedMob(178508, {
         { "Status", "Killable" },
     },
     summary = [=[Mother Phestis is a tarachnid located within a structure in the Deserted Overlook in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361556,
@@ -9144,7 +8958,7 @@ NS.RegisterNamedMob(178508, {
 -- === END: 178508 ===
 
 -- === ENTRY: 181982 ===
--- generated: e0a45843f5d7
+-- generated: 987d6b0c6fd1
 NS.RegisterNamedMob(181982, {
     name = "Overgrown Colossus",
     subtitle = "Automa",
@@ -9159,7 +8973,6 @@ NS.RegisterNamedMob(181982, {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Colossi are automa located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359945,
@@ -9197,7 +9010,7 @@ NS.RegisterNamedMob(181982, {
 -- === END: 181982 ===
 
 -- === ENTRY: 179007 ===
--- generated: 804e9d0c156e
+-- generated: b439b8a6708b
 NS.RegisterNamedMob(179007, {
     name = "Overgrown Geomental",
     subtitle = "Geomental",
@@ -9211,7 +9024,6 @@ NS.RegisterNamedMob(179007, {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Geomentals are geomentals located in the Untamed Verdure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360577,
@@ -9236,7 +9048,7 @@ NS.RegisterNamedMob(179007, {
 -- === END: 179007 ===
 
 -- === ENTRY: 180746 ===
--- generated: 0055f6c15ad6
+-- generated: 365d018d0149
 NS.RegisterNamedMob(180746, {
     name = "Protector of the First Ones",
     subtitle = "Automa",
@@ -9252,7 +9064,6 @@ NS.RegisterNamedMob(180746, {
     summary = [=[
         The Protector of the First Ones is an automa located in a cave at Zovaal's Grasp in Zereth Mortis. The cave is blocked by a barrier controlled by two Barrier Control Consoles. Removing the barrier requires two players using four Mysterious Sigils on the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368478,
@@ -9310,7 +9121,7 @@ NS.RegisterNamedMob(182354, {
 -- === END: 182354 ===
 
 -- === ENTRY: 183291 ===
--- generated: 028aa84f6539
+-- generated: 4d894656cf2a
 NS.RegisterNamedMob(183291, {
     name = "Proto-Ancient Raptora",
     subtitle = "Raptora",
@@ -9324,7 +9135,6 @@ NS.RegisterNamedMob(183291, {
         { "Status", "Killable" },
     },
     summary = [=[Proto-Ancient Raptora are raptora located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -9376,7 +9186,7 @@ NS.RegisterNamedMob(182259, {
 -- === END: 182259 ===
 
 -- === ENTRY: overgrown_protector ===
--- generated: ed62761dec74
+-- generated: 4ea70ab5d966
 NS.RegisterNamedMob("overgrown_protector", {
     name = "Overgrown Protector",
     subtitle = "Automa",
@@ -9390,7 +9200,6 @@ NS.RegisterNamedMob("overgrown_protector", {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Protectors are automa located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359313,
@@ -9421,7 +9230,7 @@ NS.RegisterNamedMob("overgrown_protector", {
 -- === END: overgrown_protector ===
 
 -- === ENTRY: 181222 ===
--- generated: 864ddc531d51
+-- generated: 90cbc15f9ded
 NS.RegisterNamedMob(181222, {
     name = "Over-charged Vespoid",
     subtitle = "Vespoid",
@@ -9437,7 +9246,6 @@ NS.RegisterNamedMob(181222, {
     summary = [=[
         Over-charged Vespoid is a vespoid that can spawn in any swarm at or near Droning Precipice in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363400,
@@ -9482,7 +9290,7 @@ NS.RegisterNamedMob(178094, {
 -- === END: 178094 ===
 
 -- === ENTRY: 178835 ===
--- generated: 56f42e60b447
+-- generated: cc5727a4c976
 NS.RegisterNamedMob(178835, {
     name = "Sharpeye Collector",
     subtitle = "Proto avian",
@@ -9497,7 +9305,6 @@ NS.RegisterNamedMob(178835, {
         { "Status", "Killable" },
     },
     summary = [=[Sharpeye Collectors are proto avians located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -9513,7 +9320,7 @@ NS.RegisterNamedMob(178835, {
 -- === END: 178835 ===
 
 -- === ENTRY: scarabid_burrower ===
--- generated: 736c61131a7a
+-- generated: 372ef25b72ea
 NS.RegisterNamedMob("scarabid_burrower", {
     name = "Scarabid Burrower",
     subtitle = "Scarabid",
@@ -9529,7 +9336,6 @@ NS.RegisterNamedMob("scarabid_burrower", {
     summary = [=[
         Scarabid Burrowers are scarabids located in northern Zereth Mortis. A group are found dead at Zovaal's Grasp, having crossed into the territory of Zatojin. Their husks can be inspected for clues on how to take down the vespoid looming above.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -9547,7 +9353,7 @@ NS.RegisterNamedMob("scarabid_burrower", {
 -- === END: scarabid_burrower ===
 
 -- === ENTRY: 183515 ===
--- generated: ed23d9368817
+-- generated: 02f4e1004fe3
 NS.RegisterNamedMob(183515, {
     name = "Ravenous Mite (Zereth Mortis)",
     subtitle = "Devourer",
@@ -9561,7 +9367,6 @@ NS.RegisterNamedMob(183515, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Mites are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -9577,7 +9382,7 @@ NS.RegisterNamedMob(183515, {
 -- === END: 183515 ===
 
 -- === ENTRY: 181197 ===
--- generated: 58fd33b134e2
+-- generated: 4e0d7dab8c95
 NS.RegisterNamedMob(181197, {
     name = "Scarabid Crawler",
     subtitle = "Scarabid",
@@ -9591,7 +9396,6 @@ NS.RegisterNamedMob(181197, {
         { "Status", "Killable" },
     },
     summary = [=[Scarabid Crawlers are scarabids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272382,
@@ -9605,7 +9409,7 @@ NS.RegisterNamedMob(181197, {
 -- === END: 181197 ===
 
 -- === ENTRY: 183513 ===
--- generated: 0ccfe1aa9bd1
+-- generated: eeb57f885585
 NS.RegisterNamedMob(183513, {
     name = "Ravenous Mauler",
     subtitle = "Devourer",
@@ -9619,7 +9423,6 @@ NS.RegisterNamedMob(183513, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Maulers are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355392,
@@ -9633,7 +9436,7 @@ NS.RegisterNamedMob(183513, {
 -- === END: 183513 ===
 
 -- === ENTRY: 185511 ===
--- generated: 87e52ac33e33
+-- generated: ecde2cbff698
 NS.RegisterNamedMob(185511, {
     name = "Sandskim Serpent",
     subtitle = "Viperid",
@@ -9647,7 +9450,6 @@ NS.RegisterNamedMob(185511, {
         { "Status", "Killable" },
     },
     summary = [=[Sandskim Serpents are viperids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360775,
@@ -9663,7 +9465,7 @@ NS.RegisterNamedMob(185511, {
 -- === END: 185511 ===
 
 -- === ENTRY: 182373 ===
--- generated: 93593b7f96fc
+-- generated: ba081ba505ce
 NS.RegisterNamedMob(182373, {
     name = "Scavenging Raptora",
     subtitle = "Raptora",
@@ -9677,7 +9479,6 @@ NS.RegisterNamedMob(182373, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Raptora are raptora located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -9693,7 +9494,7 @@ NS.RegisterNamedMob(182373, {
 -- === END: 182373 ===
 
 -- === ENTRY: 181344 ===
--- generated: 55b2891f48c0
+-- generated: b13d36b77e31
 NS.RegisterNamedMob(181344, {
     name = "Runefur",
     subtitle = "Lupine",
@@ -9707,7 +9508,6 @@ NS.RegisterNamedMob(181344, {
         { "Status", "Killable" },
     },
     summary = [=[Runefur is a lupine located in Great Veldt in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362413,
@@ -9730,7 +9530,7 @@ NS.RegisterNamedMob(181344, {
 -- === END: 181344 ===
 
 -- === ENTRY: 182561 ===
--- generated: 2a30d6f97665
+-- generated: 4404507981b5
 NS.RegisterNamedMob(182561, {
     name = "Reinforced Metacarpus",
     subtitle = "Crawling hand · Mawsworn",
@@ -9747,7 +9547,6 @@ NS.RegisterNamedMob(182561, {
     summary = [=[
         Reinforced Metacarpi are crawling hands summoned by Reanimatrox Marzan in the Endless Sands in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361228,
@@ -9789,7 +9588,7 @@ NS.RegisterNamedMob(182759, {
 -- === END: 182759 ===
 
 -- === ENTRY: 181110 ===
--- generated: 3e4b39aea849
+-- generated: 2a4f5e9f526f
 NS.RegisterNamedMob(181110, {
     name = "Scavenging Mite",
     subtitle = "Devourer",
@@ -9803,7 +9602,6 @@ NS.RegisterNamedMob(181110, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Mites are devourers located at the Terrace of Formation in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -9826,7 +9624,7 @@ NS.RegisterNamedMob(181110, {
 -- === END: 181110 ===
 
 -- === ENTRY: 181294 ===
--- generated: 5ffd7f533548
+-- generated: 95072cb2e1a1
 NS.RegisterNamedMob(181294, {
     name = "Runegorged Bufonid",
     subtitle = "Bufonid",
@@ -9840,7 +9638,6 @@ NS.RegisterNamedMob(181294, {
         { "Status", "Killable" },
     },
     summary = [=[Runegorged Bufonid is a bufonid located in Provis Fauna in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360472,
@@ -9861,7 +9658,7 @@ NS.RegisterNamedMob(181294, {
 -- === END: 181294 ===
 
 -- === ENTRY: 184185 ===
--- generated: 004a8785d60e
+-- generated: 7eff3e27c164
 NS.RegisterNamedMob(184185, {
     name = "Reality Breacher",
     subtitle = "Devourer",
@@ -9875,7 +9672,6 @@ NS.RegisterNamedMob(184185, {
         { "Status", "Killable" },
     },
     summary = [=[Reality Breachers are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355380,
@@ -9948,7 +9744,7 @@ NS.RegisterNamedMob(182120, {
 -- === END: 182120 ===
 
 -- === ENTRY: 183514 ===
--- generated: 9cc724a6b014
+-- generated: 1fb6bccabc4a
 NS.RegisterNamedMob(183514, {
     name = "Ravenous Gorger (Zereth Mortis)",
     subtitle = "Devourer",
@@ -9962,7 +9758,6 @@ NS.RegisterNamedMob(183514, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Gorgers are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -9990,7 +9785,7 @@ NS.RegisterNamedMob(183514, {
 -- === END: 183514 ===
 
 -- === ENTRY: 182863 ===
--- generated: b5e7c56b5f25
+-- generated: 84a51ad58dc6
 NS.RegisterNamedMob(182863, {
     name = "Sav'thul",
     subtitle = "Nathrezim",
@@ -10006,7 +9801,6 @@ NS.RegisterNamedMob(182863, {
     summary = [=[
         Sav'thul is a nathrezim found on Antecedent Isle in Zereth Mortis. She is corrupting the automa Antros.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353573,
@@ -10031,7 +9825,7 @@ NS.RegisterNamedMob(182863, {
 -- === END: 182863 ===
 
 -- === ENTRY: sentient_overgrowth ===
--- generated: db7e529a3424
+-- generated: dc6a82de9f61
 NS.RegisterNamedMob("sentient_overgrowth", {
     name = "Sentient Overgrowth",
     subtitle = "Lasher",
@@ -10047,7 +9841,6 @@ NS.RegisterNamedMob("sentient_overgrowth", {
     summary = [=[
         Sentient Overgrowths are lashers located in and near the entrance of the Catalyst Gardens in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158982,
@@ -10074,7 +9867,7 @@ NS.RegisterNamedMob("sentient_overgrowth", {
 -- === END: sentient_overgrowth ===
 
 -- === ENTRY: 185506 ===
--- generated: 766246a6d9b8
+-- generated: 8e4121ec695b
 NS.RegisterNamedMob(185506, {
     name = "Rift Mite",
     subtitle = "Devourer",
@@ -10090,7 +9883,6 @@ NS.RegisterNamedMob(185506, {
     summary = [=[
         Rift Mites are devourers that spawn when Devourer Fissures are closed at the Terrace of Formation in Zereth Mortis during Stomp It Now.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -10155,7 +9947,7 @@ NS.RegisterNamedMob(182295, {
 -- === END: 182295 ===
 
 -- === ENTRY: 183516 ===
--- generated: 2dadf4efcb04
+-- generated: 176d1d4ed2ea
 NS.RegisterNamedMob(183516, {
     name = "The Engulfer",
     subtitle = "Devourer",
@@ -10171,7 +9963,6 @@ NS.RegisterNamedMob(183516, {
     summary = [=[
         The Engulfer is a devourer located in the Genesis Fields in Zereth Mortis. It will appear after The Matriarch has been helped defeating enough waves of devourers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368378,
@@ -10225,7 +10016,7 @@ NS.RegisterNamedMob(183516, {
 -- === END: 183516 ===
 
 -- === ENTRY: 184472 ===
--- generated: 5873a05941a8
+-- generated: 1192f778fddb
 NS.RegisterNamedMob(184472, {
     name = "Soaring Raptora",
     subtitle = "Raptora",
@@ -10239,7 +10030,6 @@ NS.RegisterNamedMob(184472, {
         { "Status", "Killable" },
     },
     summary = [=[Soaring Raptora are raptora located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -10255,7 +10045,7 @@ NS.RegisterNamedMob(184472, {
 -- === END: 184472 ===
 
 -- === ENTRY: 184767 ===
--- generated: af5b92bcec3b
+-- generated: 89982feaa126
 NS.RegisterNamedMob(184767, {
     name = "Subjugated Colossus",
     subtitle = "Automa · Mawsworn",
@@ -10271,7 +10061,6 @@ NS.RegisterNamedMob(184767, {
     summary = [=[
         Subjugated Colossi are dominated automa colossi patrolling the road between the Endless Sands and Pilgrim's Grace in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360228,
@@ -10337,7 +10126,7 @@ NS.RegisterNamedMob(185266, {
 -- === END: 185266 ===
 
 -- === ENTRY: 184413 ===
--- generated: cdc6f4a98a66
+-- generated: 43dc83e35d5d
 NS.RegisterNamedMob(184413, {
     name = "Shifting Stargorger",
     subtitle = "Devourer",
@@ -10351,7 +10140,6 @@ NS.RegisterNamedMob(184413, {
         { "Status", "Killable" },
     },
     summary = [=[Shifting Stargorger is a devourer located at Zovaal's Grasp in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365426,
@@ -10401,7 +10189,7 @@ NS.RegisterNamedMob(184413, {
 -- === END: 184413 ===
 
 -- === ENTRY: 183722 ===
--- generated: a988e3204fe4
+-- generated: c5a192b3b6cc
 NS.RegisterNamedMob(183722, {
     name = "Sorranos",
     subtitle = "Vombata",
@@ -10415,7 +10203,6 @@ NS.RegisterNamedMob(183722, {
         { "Status", "Killable" },
     },
     summary = [=[Sorranos is a vombata located just south of Haven in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368034,
@@ -10464,7 +10251,7 @@ NS.RegisterNamedMob(183722, {
 -- === END: 183722 ===
 
 -- === ENTRY: 181249 ===
--- generated: 00c54e60377e
+-- generated: 486bd4703230
 NS.RegisterNamedMob(181249, {
     name = "Tethos",
     subtitle = "Geomental",
@@ -10478,7 +10265,6 @@ NS.RegisterNamedMob(181249, {
         { "Status", "Killable" },
     },
     summary = [=[Tethos is a geomental located southwest of the Untamed Verdure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367781,
@@ -10514,7 +10300,7 @@ NS.RegisterNamedMob(181249, {
 -- === END: 181249 ===
 
 -- === ENTRY: 181687 ===
--- generated: 5cb267dee9b6
+-- generated: 86163a25cc5f
 NS.RegisterNamedMob(181687, {
     name = "Tarachnid Hatchling",
     subtitle = "Tarachnid",
@@ -10528,7 +10314,6 @@ NS.RegisterNamedMob(181687, {
         { "Status", "Killable" },
     },
     summary = [=[Tarachnid Hatchlings are tarachnids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361556,
@@ -10546,7 +10331,7 @@ NS.RegisterNamedMob(181687, {
 -- === END: 181687 ===
 
 -- === ENTRY: 181685 ===
--- generated: cede84a79ec8
+-- generated: c9628f683d81
 NS.RegisterNamedMob(181685, {
     name = "Tarachnid",
     subtitle = "Tarachnid",
@@ -10560,7 +10345,6 @@ NS.RegisterNamedMob(181685, {
         { "Status", "Killable" },
     },
     summary = [=[Tarachnids are tarachnids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361556,
@@ -10578,7 +10362,7 @@ NS.RegisterNamedMob(181685, {
 -- === END: 181685 ===
 
 -- === ENTRY: 183925 ===
--- generated: d379fc7ca230
+-- generated: d3a7ece2ef66
 NS.RegisterNamedMob(183925, {
     name = "Tahkwitz",
     subtitle = "Raptora",
@@ -10592,7 +10376,6 @@ NS.RegisterNamedMob(183925, {
         { "Status", "Killable" },
     },
     summary = [=[Tahkwitz is a raptora located at the Fissured Breach in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359587,
@@ -10640,7 +10423,7 @@ NS.RegisterNamedMob(183925, {
 -- === END: 183925 ===
 
 -- === ENTRY: 184198 ===
--- generated: cad4887892ba
+-- generated: b3d809eaf0d9
 NS.RegisterNamedMob(184198, {
     name = "Soul-Parched Gorger",
     subtitle = "Devourer",
@@ -10654,7 +10437,6 @@ NS.RegisterNamedMob(184198, {
         { "Status", "Killable" },
     },
     summary = [=[Soul-Parched Gorgers are devourers located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -10710,7 +10492,7 @@ NS.RegisterNamedMob(182474, {
 -- === END: 182474 ===
 
 -- === ENTRY: 181064 ===
--- generated: cda4134e448b
+-- generated: 432827a933c3
 NS.RegisterNamedMob(181064, {
     name = "Stygian Behemoth",
     subtitle = "Charred behemoth · Mawsworn",
@@ -10726,7 +10508,6 @@ NS.RegisterNamedMob(181064, {
         { "Status", "Killable" },
     },
     summary = [=[Stygian Behemoths are charred behemoths located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335485,
@@ -10778,7 +10559,7 @@ NS.RegisterNamedMob(182438, {
 -- === END: 182438 ===
 
 -- === ENTRY: 183399 ===
--- generated: c77015949955
+-- generated: a7ded217f3a9
 NS.RegisterNamedMob(183399, {
     name = "Suppression Conduit",
     subtitle = "Totem",
@@ -10792,7 +10573,6 @@ NS.RegisterNamedMob(183399, {
         { "Status", "Destroyable" },
     },
     summary = [=[Suppression Conduits are totems summoned by Gaiagantic and Remnants of Creation in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362336,
@@ -10806,7 +10586,7 @@ NS.RegisterNamedMob(183399, {
 -- === END: 183399 ===
 
 -- === ENTRY: 182319 ===
--- generated: d5d4d1ca3ad5
+-- generated: abc013b91e77
 NS.RegisterNamedMob(182319, {
     name = "Skittering Nibbler",
     subtitle = "Devourer",
@@ -10820,7 +10600,6 @@ NS.RegisterNamedMob(182319, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Nibblers are devourers located at the Genesis Fields in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355541,
@@ -10838,7 +10617,7 @@ NS.RegisterNamedMob(182319, {
 -- === END: 182319 ===
 
 -- === ENTRY: 182374 ===
--- generated: 315b2e0b3766
+-- generated: 1428f08f5a0d
 NS.RegisterNamedMob(182374, {
     name = "Time-Scarred Geomental",
     subtitle = "Geomental",
@@ -10852,7 +10631,6 @@ NS.RegisterNamedMob(182374, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Scarred Geomentals are geomentals located in the Ageless Shards in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360577,
@@ -10882,7 +10660,7 @@ NS.RegisterNamedMob(182374, {
 -- === END: 182374 ===
 
 -- === ENTRY: 183461 ===
--- generated: df654eadd6d4
+-- generated: c166356f5c32
 NS.RegisterNamedMob(183461, {
     name = "Stygian Hound",
     subtitle = "Shadehound · Mawsworn",
@@ -10899,7 +10677,6 @@ NS.RegisterNamedMob(183461, {
     summary = [=[
         Stygian Hounds are shadehounds that spawn at the Protoform Repository in Zereth Mortis during The Final Song.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336803,
@@ -10939,7 +10716,7 @@ NS.RegisterNamedMob(183466, {
 -- === END: 183466 ===
 
 -- === ENTRY: 178158 ===
--- generated: 8a178151e673
+-- generated: ad6d7bfbfc89
 NS.RegisterNamedMob(178158, {
     name = "Vespoid Worker",
     subtitle = "Vespoid",
@@ -10954,7 +10731,6 @@ NS.RegisterNamedMob(178158, {
         { "Status", "Killable" },
     },
     summary = [=[Vespoid Workers are vespoids located throughout Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363400,
@@ -10977,7 +10753,7 @@ NS.RegisterNamedMob(178158, {
 -- === END: 178158 ===
 
 -- === ENTRY: 183265 ===
--- generated: 34500d75388a
+-- generated: 792d1c2ad460
 NS.RegisterNamedMob(183265, {
     name = "Vespoid Hive Leader",
     subtitle = "Vespoid",
@@ -10991,7 +10767,6 @@ NS.RegisterNamedMob(183265, {
         { "Status", "Killable" },
     },
     summary = [=[Vespoid Hive Leader is a vespoid located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265722,
@@ -11010,7 +10785,7 @@ NS.RegisterNamedMob(183265, {
 -- === END: 183265 ===
 
 -- === ENTRY: 181145 ===
--- generated: 24e33e98e0ac
+-- generated: 1c1c0fd07884
 NS.RegisterNamedMob(181145, {
     name = "The Unraveller",
     subtitle = "Devourer",
@@ -11024,7 +10799,6 @@ NS.RegisterNamedMob(181145, {
         { "Status", "Killable" },
     },
     summary = [=[The Unraveller is a devourer located in the Devourered Cache in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360721,
@@ -11074,7 +10848,7 @@ NS.RegisterNamedMob(178936, {
 -- === END: 178936 ===
 
 -- === ENTRY: 182728 ===
--- generated: 24aa5ea1c092
+-- generated: 398cef5d82b0
 NS.RegisterNamedMob(182728, {
     name = "Twisted World Burster",
     subtitle = "Devourer",
@@ -11088,7 +10862,6 @@ NS.RegisterNamedMob(182728, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted World Burster is a devourer located at Zovaal's Grasp in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360721,
@@ -11121,7 +10894,7 @@ NS.RegisterNamedMob(182728, {
 -- === END: 182728 ===
 
 -- === ENTRY: 182798 ===
--- generated: 4ed56408a10e
+-- generated: d30b8be3fa38
 NS.RegisterNamedMob(182798, {
     name = "Twisted Warpcrafter",
     subtitle = "Devourer",
@@ -11135,7 +10908,6 @@ NS.RegisterNamedMob(182798, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Warpcrafter is a devourer located at Zovaal's Grasp in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355381,
@@ -11165,7 +10937,7 @@ NS.RegisterNamedMob(182798, {
 -- === END: 182798 ===
 
 -- === ENTRY: 178935 ===
--- generated: b8593b8c1980
+-- generated: e98b54fa1a37
 NS.RegisterNamedMob(178935, {
     name = "Vombata Matron",
     subtitle = "Vombata",
@@ -11179,7 +10951,6 @@ NS.RegisterNamedMob(178935, {
         { "Status", "Killable" },
     },
     summary = [=[Vombata Matrons are vombata located at Genesis Fields and the Great Veldt in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359629,
@@ -11219,7 +10990,7 @@ NS.RegisterNamedMob(182218, {
 -- === END: 182218 ===
 
 -- === ENTRY: 183747 ===
--- generated: bb10245ee6a0
+-- generated: 323ef488b3a4
 NS.RegisterNamedMob(183747, {
     name = "Vitiane",
     subtitle = "Automa",
@@ -11233,7 +11004,6 @@ NS.RegisterNamedMob(183747, {
         { "Status", "Killable" },
     },
     summary = [=[Vitiane is an automa located at Provis Terra in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363999,
@@ -11276,7 +11046,7 @@ NS.RegisterNamedMob(183747, {
 -- === END: 183747 ===
 
 -- === ENTRY: 183287 ===
--- generated: d4c351b87ead
+-- generated: c8ed080da865
 NS.RegisterNamedMob(183287, {
     name = "Vespoid Fighter",
     subtitle = "Vespoid",
@@ -11290,7 +11060,6 @@ NS.RegisterNamedMob(183287, {
         { "Status", "Killable" },
     },
     summary = [=[Vespoid Fighters are vespoids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149416,
@@ -11335,7 +11104,7 @@ NS.RegisterNamedMob(182245, {
 -- === END: 182245 ===
 
 -- === ENTRY: 182350 ===
--- generated: 2f57d956b9fc
+-- generated: b8b29ac5704e
 NS.RegisterNamedMob(182350, {
     name = "Vine-Choked Protector",
     subtitle = "Automa",
@@ -11350,7 +11119,6 @@ NS.RegisterNamedMob(182350, {
         { "Status", "Killable" },
     },
     summary = [=[Vine-Choked Protectors are automa located in the Catalyst Gardens in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359313,
@@ -11373,7 +11141,7 @@ NS.RegisterNamedMob(182350, {
 -- === END: 182350 ===
 
 -- === ENTRY: 183257 ===
--- generated: 9add9a558719
+-- generated: 65fa9630bb74
 NS.RegisterNamedMob(183257, {
     name = "Vespoid Drone",
     subtitle = "Vespoid",
@@ -11388,7 +11156,6 @@ NS.RegisterNamedMob(183257, {
         { "Status", "Killable" },
     },
     summary = [=[Vespoid Drones are vespoids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363400,
@@ -11416,7 +11183,7 @@ NS.RegisterNamedMob(183257, {
 -- === END: 183257 ===
 
 -- === ENTRY: 181360 ===
--- generated: 97e08590a6ba
+-- generated: 03b0344a6609
 NS.RegisterNamedMob(181360, {
     name = "Vexis",
     subtitle = "Lupine",
@@ -11432,7 +11199,6 @@ NS.RegisterNamedMob(181360, {
     summary = [=[
         Vexis is a lupine located in the Great Veldt in Zereth Mortis. He summons Lupine Betas during combat to aid him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364986,
@@ -11478,7 +11244,7 @@ NS.RegisterNamedMob(181360, {
 -- === END: 181360 ===
 
 -- === ENTRY: 183268 ===
--- generated: 57f08f359ffc
+-- generated: fca05b3f94b6
 NS.RegisterNamedMob(183268, {
     name = "Vespoid Overseer",
     subtitle = "Vespoid",
@@ -11492,7 +11258,6 @@ NS.RegisterNamedMob(183268, {
         { "Status", "Killable" },
     },
     summary = [=[Vespoid Overseers are vespoids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258915,
@@ -11511,7 +11276,7 @@ NS.RegisterNamedMob(183268, {
 -- === END: 183268 ===
 
 -- === ENTRY: 178558 ===
--- generated: 436bde8ad291
+-- generated: 28c38dc0b6b9
 NS.RegisterNamedMob(178558, {
     name = "Unstable Geomental",
     subtitle = "Geomental",
@@ -11526,7 +11291,6 @@ NS.RegisterNamedMob(178558, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Geomentals are geomentals located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360577,
@@ -11547,7 +11311,7 @@ NS.RegisterNamedMob(178558, {
 -- === END: 178558 ===
 
 -- === ENTRY: 184395 ===
--- generated: a611425a5fce
+-- generated: 65ef42ec9089
 NS.RegisterNamedMob(184395, {
     name = "Toadious",
     subtitle = "Bufonid",
@@ -11561,7 +11325,6 @@ NS.RegisterNamedMob(184395, {
         { "Status", "Killable" },
     },
     summary = [=[Toadious is a bufonid located in the Untamed Verdure in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367214,
@@ -11622,7 +11385,7 @@ NS.RegisterNamedMob(183143, {
 -- === END: 183143 ===
 
 -- === ENTRY: 185505 ===
--- generated: 589f942a8cf6
+-- generated: 0f9b43b3a3f0
 NS.RegisterNamedMob(185505, {
     name = "Vespoid Hatchling",
     subtitle = "Vespoid",
@@ -11636,7 +11399,6 @@ NS.RegisterNamedMob(185505, {
         { "Status", "Killable" },
     },
     summary = [=[Vespoid Hatchlings are vespoids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368155,
@@ -11679,7 +11441,7 @@ NS.RegisterNamedMob(182016, {
 -- === END: 182016 ===
 
 -- === ENTRY: 181114 ===
--- generated: 0c3e71363efb
+-- generated: 9b71a97562a0
 NS.RegisterNamedMob(181114, {
     name = "Warped Pack Hunter",
     subtitle = "Devourer",
@@ -11696,7 +11458,6 @@ NS.RegisterNamedMob(181114, {
     summary = [=[
         Warped Pack Hunters are mutated devourers roaming Zovaal's Grasp in Zereth Mortis in packs of three.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360719,
@@ -11726,7 +11487,7 @@ NS.RegisterNamedMob(181114, {
 -- === END: 181114 ===
 
 -- === ENTRY: 180088 ===
--- generated: b0d9654c9d6f
+-- generated: f5379fe6ff5f
 NS.RegisterNamedMob(180088, {
     name = "Xy'anath",
     subtitle = "Broker · Cartel Xy",
@@ -11743,7 +11504,6 @@ NS.RegisterNamedMob(180088, {
     summary = [=[
         Xy'anath is one of the broker assassins sent by Cartel Xy to kill Firim in Zereth Mortis, seen during Unseen Agents. They are located in the northernmost part of the Great Veldt, near the border with the Terrace of Formation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364426,
@@ -11781,7 +11541,7 @@ NS.RegisterNamedMob(180088, {
 -- === END: 180088 ===
 
 -- === ENTRY: 183958 ===
--- generated: 1c4fec878d3e
+-- generated: e492c4372bf6
 NS.RegisterNamedMob(183958, {
     name = "Xy'azam",
     subtitle = "Broker · Cartel Xy",
@@ -11798,7 +11558,6 @@ NS.RegisterNamedMob(183958, {
     summary = [=[
         Xy'azam is a broker located at the Circle of Thought in Zereth Mortis. Together with Xy'kina, he is working on a Corrupted Architect. Aggroing the brokers will activate the architect.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 342317,
@@ -11817,7 +11576,7 @@ NS.RegisterNamedMob(183958, {
 -- === END: 183958 ===
 
 -- === ENTRY: 183229 ===
--- generated: 2499139468cd
+-- generated: 0e79532e3dec
 NS.RegisterNamedMob(183229, {
     name = "Xarenak the Soulstealer",
     subtitle = "Automa · Mawsworn",
@@ -11834,7 +11593,6 @@ NS.RegisterNamedMob(183229, {
     summary = [=[
         Xarenak the Soulstealer is a Dominated automa roaming the southwestern edge of Provis Esper in Zereth Mortis, surrounded by dead uncorrupted automa and carrying a Conduction Remnant in its hand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362710,
@@ -11869,7 +11627,7 @@ NS.RegisterNamedMob(183229, {
 -- === END: 183229 ===
 
 -- === ENTRY: 180089 ===
--- generated: b9fdb1243064
+-- generated: 7307ace923c9
 NS.RegisterNamedMob(180089, {
     name = "Xy'bok",
     subtitle = "Broker · Cartel Xy",
@@ -11886,7 +11644,6 @@ NS.RegisterNamedMob(180089, {
     summary = [=[
         Xy'bok is one of the broker assassins sent by Cartel Xy to kill Firim in Zereth Mortis, seen during Unseen Agents. They are roaming an oblong area in the northeastern part of the Great Veldt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364445,
@@ -11921,7 +11678,7 @@ NS.RegisterNamedMob(180089, {
 -- === END: 180089 ===
 
 -- === ENTRY: 181112 ===
--- generated: 0da6e93eb529
+-- generated: 6d024ada6322
 NS.RegisterNamedMob(181112, {
     name = "Warped Mastermind",
     subtitle = "Devourer",
@@ -11936,7 +11693,6 @@ NS.RegisterNamedMob(181112, {
         { "Status", "Killable" },
     },
     summary = [=[Warped Masterminds are devourers located at Zovaal's Grasp in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360721,
@@ -11988,7 +11744,7 @@ NS.RegisterNamedMob(181112, {
 -- === END: 181112 ===
 
 -- === ENTRY: 183961 ===
--- generated: 94662f61f4fb
+-- generated: 1bdcdbc92ee2
 NS.RegisterNamedMob(183961, {
     name = "Xy'kina",
     subtitle = "Broker · Cartel Xy",
@@ -12005,7 +11761,6 @@ NS.RegisterNamedMob(183961, {
     summary = [=[
         Xy'kina is a broker located at the Circle of Thought in Zereth Mortis. Together with Xy'azam, he is working on a Corrupted Architect. Aggroing the brokers will activate the architect.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361027,
@@ -12019,7 +11774,7 @@ NS.RegisterNamedMob(183961, {
 -- === END: 183961 ===
 
 -- === ENTRY: 185037 ===
--- generated: ea87ef2537bf
+-- generated: 0d90f28e0294
 NS.RegisterNamedMob(185037, {
     name = "Xelleth the Souldrinker",
     subtitle = "Devourer",
@@ -12033,7 +11788,6 @@ NS.RegisterNamedMob(185037, {
         { "Status", "Killable" },
     },
     summary = [=[Xelleth the Souldrinker is a devourer located in Locrian Esper in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364811,
@@ -12064,7 +11818,7 @@ NS.RegisterNamedMob(185037, {
 -- === END: 185037 ===
 
 -- === ENTRY: 184324 ===
--- generated: 8100b9a3125a
+-- generated: 58cc9ddfbe3a
 NS.RegisterNamedMob(184324, {
     name = "Wiggling Annelid",
     subtitle = "Annelid",
@@ -12078,7 +11832,6 @@ NS.RegisterNamedMob(184324, {
         { "Status", "Killable" },
     },
     summary = [=[Wiggling Annelids are annelids located in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360775,
@@ -12094,7 +11847,7 @@ NS.RegisterNamedMob(184324, {
 -- === END: 184324 ===
 
 -- === ENTRY: 181109 ===
--- generated: eeebebb2e2cb
+-- generated: a18d104862b2
 NS.RegisterNamedMob(181109, {
     name = "Voracious Stalker",
     subtitle = "Devourer",
@@ -12108,7 +11861,6 @@ NS.RegisterNamedMob(181109, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Stalkers are devourers located at the Terrace of Formation in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355392,
@@ -12130,7 +11882,7 @@ NS.RegisterNamedMob(181109, {
 -- === END: 181109 ===
 
 -- === ENTRY: 181295 ===
--- generated: 6d9fb5c004b2
+-- generated: 8e096f6bcee2
 NS.RegisterNamedMob(181295, {
     name = "Runethief Xy'lora",
     subtitle = "Broker · Cartel Xy",
@@ -12145,7 +11897,6 @@ NS.RegisterNamedMob(181295, {
         { "Status", "Killable" },
     },
     summary = [=[Runethief Xy'lora is a broker located in Pilgrim's Grace in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272016,
@@ -12164,7 +11915,7 @@ NS.RegisterNamedMob(181295, {
 -- === END: 181295 ===
 
 -- === ENTRY: 181626 ===
--- generated: e672804252f3
+-- generated: 52766ee9bbc8
 NS.RegisterNamedMob(181626, {
     name = "Oracle Voraxxi",
     subtitle = "Automa · Mawsworn",
@@ -12182,7 +11933,6 @@ NS.RegisterNamedMob(181626, {
     summary = [=[
         Oracle Voraxxi is a Dominated automa oracle located on a platform overlooking the southern Endless Sands in Zereth Mortis. Along with Oracle Zoketh, she predicts the actions of the Maw Walkers and their allies on behalf of the Mawsworn, so Secutor Mevix wants her killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359688,
@@ -12226,7 +11976,7 @@ NS.RegisterNamedMob(181626, {
 -- === END: 181626 ===
 
 -- === ENTRY: 181146 ===
--- generated: 1ff3cb878156
+-- generated: d18aba148b8e
 NS.RegisterNamedMob(181146, {
     name = "Warped Goliath",
     subtitle = "Devourer",
@@ -12241,7 +11991,6 @@ NS.RegisterNamedMob(181146, {
         { "Status", "Killable" },
     },
     summary = [=[Warped Goliaths are devourers located in the Devourered Cache in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360721,
@@ -12296,7 +12045,7 @@ NS.RegisterNamedMob(181874, {
 -- === END: 181874 ===
 
 -- === ENTRY: 183737 ===
--- generated: 7e074116a275
+-- generated: 0ff597cd4248
 NS.RegisterNamedMob(183737, {
     name = "Xy'rath the Covetous",
     subtitle = "Broker · Cartel Xy",
@@ -12313,7 +12062,6 @@ NS.RegisterNamedMob(183737, {
     summary = [=[
         Xy'rath the Covetous is a broker located next to three Misfortunate Pilgrims at the Ageless Shards in Zereth Mortis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364891,
@@ -12365,7 +12113,7 @@ NS.RegisterNamedMob(183737, {
 -- === END: 183737 ===
 
 -- === ENTRY: 180085 ===
--- generated: fc03a36f5a38
+-- generated: 493c6d8a530d
 NS.RegisterNamedMob(180085, {
     name = "Xy'varek",
     subtitle = "Broker · Cartel Xy",
@@ -12382,7 +12130,6 @@ NS.RegisterNamedMob(180085, {
     summary = [=[
         Xy'varek is one of the broker assassins sent by Cartel Xy to kill Firim in Zereth Mortis, seen during Unseen Agents. They are located in the Great Veldt, interfering with one of Firim's Triggered Traps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364429,
@@ -12420,7 +12167,7 @@ NS.RegisterNamedMob(180085, {
 -- === END: 180085 ===
 
 -- === ENTRY: 181113 ===
--- generated: 336825c4cee4
+-- generated: 34ca1b096945
 NS.RegisterNamedMob(181113, {
     name = "Warped Orb Smasher",
     subtitle = "Devourer",
@@ -12435,7 +12182,6 @@ NS.RegisterNamedMob(181113, {
         { "Status", "Killable" },
     },
     summary = [=[Warped Orb Smashers are devourers located at Zovaal's Grasp in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360721,
@@ -12475,7 +12221,7 @@ NS.RegisterNamedMob(181113, {
 -- === END: 181113 ===
 
 -- === ENTRY: 181027 ===
--- generated: ad97b79321e4
+-- generated: f925c1128de7
 NS.RegisterNamedMob(181027, {
     name = "Xy'kaz",
     subtitle = "Broker · Cartel Xy",
@@ -12491,7 +12237,6 @@ NS.RegisterNamedMob(181027, {
         { "Status", "Killable" },
     },
     summary = [=[Xy'kaz is a broker located in the Slumbering Vault in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363126,
@@ -12559,7 +12304,7 @@ NS.RegisterNamedMob(183378, {
 -- === END: 183378 ===
 
 -- === ENTRY: 181625 ===
--- generated: fb3105af9a67
+-- generated: 0a07aa4ccb79
 NS.RegisterNamedMob(181625, {
     name = "Oracle Zoketh",
     subtitle = "Automa · Mawsworn",
@@ -12576,7 +12321,6 @@ NS.RegisterNamedMob(181625, {
     summary = [=[
         Oracle Zoketh is a dominated automa oracle located just south of the Dread Portal in Zereth Mortis. Along with Oracle Voraxxi, she predicts the actions of the Maw Walkers and their allies on behalf of the Mawsworn, so Secutor Mevix wants her killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360270,
@@ -12620,7 +12364,7 @@ NS.RegisterNamedMob(181625, {
 -- === END: 181625 ===
 
 -- === ENTRY: 184860 ===
--- generated: 14128c3473e1
+-- generated: 71b09862cade
 NS.RegisterNamedMob(184860, {
     name = "Yggdreth the Despoiler",
     subtitle = "Maw caster · Mawsworn",
@@ -12637,7 +12381,6 @@ NS.RegisterNamedMob(184860, {
     summary = [=[
         Yggdreth the Despoiler is a Maw caster located at the bottom of the Genesis Repository in Zereth Mortis during A Mutual Exchange, trying to claim the Primordial Core. They are surrounded by untargetable automa corpses and most of their health is missing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365905,
@@ -12677,7 +12420,7 @@ NS.RegisterNamedMob(184860, {
 -- === END: 184860 ===
 
 -- === ENTRY: 182318 ===
--- generated: 211985b25993
+-- generated: c00bec8cda98
 NS.RegisterNamedMob(182318, {
     name = "General Zarathura",
     subtitle = "Nathrezim · Army of the Endless",
@@ -12692,7 +12435,6 @@ NS.RegisterNamedMob(182318, {
         { "Status", "Killable" },
     },
     summary = [=[General Zarathura is a nathrezim located at the Dread Portal in Zereth Mortis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365026,
@@ -12742,7 +12484,7 @@ NS.RegisterNamedMob(182318, {
 -- === END: 182318 ===
 
 -- === ENTRY: 183764 ===
--- generated: ec3619c6bd2b
+-- generated: 11db1a508fec
 NS.RegisterNamedMob(183764, {
     name = "Zatojin",
     subtitle = "Vespoid",
@@ -12758,7 +12500,6 @@ NS.RegisterNamedMob(183764, {
     summary = [=[
         Zatojin is a vespoid found flying above Zovaal's Grasp in Zereth Mortis. While not immediately attackable, a group of dead Scarabid Burrowers provide clues to how to coax this bug within range. Nearby Menacing Vespoid Workers are found to have a paralytic poison sting. With 20 stacks of their debuffs, the adventurer will be paralyzed for a few moments, and Zatojin will descend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368528,

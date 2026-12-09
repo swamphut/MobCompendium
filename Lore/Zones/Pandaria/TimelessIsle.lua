@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 72045 ===
--- generated: f115ca984e2c
+-- generated: 9443e47a0a2b
 NS.RegisterNamedMob(72045, {
     name = "Chelon",
     subtitle = "Dragon turtle",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(72045, {
     summary = [=[
         Chelon is a rare dragon turtle found by interacting with the Conspicuously Empty Shell found between Huojin Landing and the Misty Strand on the northwestern coast of Timeless Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147572,
@@ -54,7 +53,7 @@ NS.RegisterNamedMob(72045, {
 -- === END: 72045 ===
 
 -- === ENTRY: 71952 ===
--- generated: 73926a12a16a
+-- generated: 535811d51b50
 NS.RegisterNamedMob(71952, {
     name = "Chi-Ji (tactics)",
     subtitle = "Crane",
@@ -68,7 +67,6 @@ NS.RegisterNamedMob(71952, {
         { "Status", "Defeatable" },
     },
     summary = [=[Chi-Ji is a world boss in the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Inspiring Song",
@@ -164,7 +162,7 @@ NS.RegisterNamedMob(71952, {
 -- === END: 71952 ===
 
 -- === ENTRY: 73171 ===
--- generated: 366f2a3427cd
+-- generated: 636c02f8ee34
 NS.RegisterNamedMob(73171, {
     name = "Champion of the Black Flame",
     subtitle = "Yaungol · Ordon",
@@ -179,7 +177,6 @@ NS.RegisterNamedMob(73171, {
         { "Status", "Killable" },
     },
     summary = [=[The Champions of the Black Flame patrol the Blazing Way in a group of three.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147704,
@@ -222,7 +219,7 @@ NS.RegisterNamedMob(73171, {
 -- === END: 73171 ===
 
 -- === ENTRY: 72897 ===
--- generated: 4c478b56191c
+-- generated: e8ee90b53d45
 NS.RegisterNamedMob(72897, {
     name = "Blazebound Chanter",
     subtitle = "Yaungol · Ordon",
@@ -237,7 +234,6 @@ NS.RegisterNamedMob(72897, {
         { "Status", "Killable" },
     },
     summary = [=[Blazebound Chanters are yaungol located at Firewalkers' Path of Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148002,
@@ -284,7 +280,7 @@ NS.RegisterNamedMob(72897, {
 -- === END: 72897 ===
 
 -- === ENTRY: 71986 ===
--- generated: 73e5a6645df6
+-- generated: 395704dd426b
 NS.RegisterNamedMob(71986, {
     name = "Cove Shark",
     subtitle = "Shark",
@@ -300,7 +296,6 @@ NS.RegisterNamedMob(71986, {
     summary = [=[
         Cove Sharks are sharks found on the Timeless Shore on the Timeless Isle. They come in regular and hammerhead variations.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126062,
@@ -323,7 +318,7 @@ NS.RegisterNamedMob(71986, {
 -- === END: 71986 ===
 
 -- === ENTRY: 72895 ===
--- generated: 5bb95f19515e
+-- generated: 031a2a7fc145
 NS.RegisterNamedMob(72895, {
     name = "Burning Berserker",
     subtitle = "Yaungol · Ordon",
@@ -338,7 +333,6 @@ NS.RegisterNamedMob(72895, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Berserkers are yaungol found at the Blazing Way on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147704,
@@ -387,7 +381,7 @@ NS.RegisterNamedMob(72895, {
 -- === END: 72895 ===
 
 -- === ENTRY: 73175 ===
--- generated: 72e6af1e609c
+-- generated: 9da267feccde
 NS.RegisterNamedMob(73175, {
     name = "Cinderfall",
     subtitle = "Unbound fire elemental",
@@ -401,7 +395,6 @@ NS.RegisterNamedMob(73175, {
         { "Status", "Killable" },
     },
     summary = [=[Cinderfall is a Rare Elite unbound fire elemental found on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147885,
@@ -450,7 +443,7 @@ NS.RegisterNamedMob(73175, {
 -- === END: 73175 ===
 
 -- === ENTRY: 72762 ===
--- generated: 345369656705
+-- generated: fb262866a781
 NS.RegisterNamedMob(72762, {
     name = "Brilliant Windfeather",
     subtitle = "Crane",
@@ -464,7 +457,6 @@ NS.RegisterNamedMob(72762, {
         { "Status", "Killable" },
     },
     summary = [=[Brilliant Windfeathers are cranes located on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147306,
@@ -493,7 +485,7 @@ NS.RegisterNamedMob(72762, {
 -- === END: 72762 ===
 
 -- === ENTRY: 72049 ===
--- generated: 6cbf50c16cd1
+-- generated: ab085f5511f9
 NS.RegisterNamedMob(72049, {
     name = "Cranegnasher",
     subtitle = "Tiger",
@@ -511,7 +503,6 @@ NS.RegisterNamedMob(72049, {
 
         This clue in mind, head south to the beach and kite another Fishgorged Crane to the location of the dead one, and Cranegnasher will appear out of the shadows.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147400,
@@ -593,7 +584,7 @@ NS.RegisterNamedMob(72807, {
 -- === END: 72807 ===
 
 -- === ENTRY: 71920 ===
--- generated: f649c7f820c3
+-- generated: 62aae0c95e6c
 NS.RegisterNamedMob(71920, {
     name = "Cursed Hozen Swabby",
     subtitle = "Hozen",
@@ -608,7 +599,6 @@ NS.RegisterNamedMob(71920, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Hozen Swabbies are hozen located in a sunken hozen ship on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cursed Diving Helmet",
@@ -631,7 +621,7 @@ NS.RegisterNamedMob(71920, {
 -- === END: 71920 ===
 
 -- === ENTRY: 72876 ===
--- generated: beeb8dbeef44
+-- generated: fcf55966c554
 NS.RegisterNamedMob(72876, {
     name = "Crimsonscale Firestorm",
     subtitle = "Cloud serpent",
@@ -645,7 +635,6 @@ NS.RegisterNamedMob(72876, {
         { "Status", "Killable" },
     },
     summary = [=[Crimsonscale Firestorms are cloud serpents located in the Blazing Way on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Breath",
@@ -670,7 +659,7 @@ NS.RegisterNamedMob(72876, {
 -- === END: 72876 ===
 
 -- === ENTRY: 72877 ===
--- generated: 97422444f054
+-- generated: 1ae003c598c1
 NS.RegisterNamedMob(72877, {
     name = "Ashleaf Sprite",
     subtitle = "Sprite",
@@ -684,7 +673,6 @@ NS.RegisterNamedMob(72877, {
         { "Status", "Killable" },
     },
     summary = [=[Ashleaf Sprites are level 91 sprites located at Blazing Way of Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Great Wrath",
@@ -716,7 +704,7 @@ NS.RegisterNamedMob(72877, {
 -- === END: 72877 ===
 
 -- === ENTRY: 71824 ===
--- generated: 6376152d3312
+-- generated: de6335e2afa3
 NS.RegisterNamedMob(71824, {
     name = "Angry Sprite",
     subtitle = "Sprite",
@@ -732,7 +720,6 @@ NS.RegisterNamedMob(71824, {
     summary = [=[
         Angry Sprites spawn after a player interacts with the Neverending Spritewood that spawns at around , east of the tree surrounded by Nice Sprites. At the same time, Scary Sprites spawn as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nature's Wrath",
@@ -755,7 +742,7 @@ NS.RegisterNamedMob(71824, {
 -- === END: 71824 ===
 
 -- === ENTRY: 72766 ===
--- generated: a0542b79f269
+-- generated: b16ccb912a2d
 NS.RegisterNamedMob(72766, {
     name = "Ancient Spineclaw",
     subtitle = "Deepsea crab",
@@ -769,7 +756,6 @@ NS.RegisterNamedMob(72766, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Spineclaws are deepsea crabs located at Timeless Shore of Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147557,
@@ -791,7 +777,7 @@ NS.RegisterNamedMob(72766, {
 -- === END: 72766 ===
 
 -- === ENTRY: 72775 ===
--- generated: 51716575e5ef
+-- generated: 7285f83364c8
 NS.RegisterNamedMob(72775, {
     name = "Bufo",
     subtitle = "Frog",
@@ -805,7 +791,6 @@ NS.RegisterNamedMob(72775, {
         { "Status", "Killable" },
     },
     summary = [=[Bufo is a frog located at Croaking Hollow of Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147655,
@@ -839,7 +824,7 @@ NS.RegisterNamedMob(72775, {
 -- === END: 72775 ===
 
 -- === ENTRY: 73174 ===
--- generated: e3aa3dd2a9b0
+-- generated: 65b2b366ac0d
 NS.RegisterNamedMob(73174, {
     name = "Archiereus of Flame",
     subtitle = "Yaungol · Ordon",
@@ -857,7 +842,6 @@ NS.RegisterNamedMob(73174, {
     summary = [=[
         An Archiereus of Flame is a rare elite yaungol that is frequently located at the Ordon Sanctuary of Timeless Isle and can also be summoned using a Scroll of Challenge at the Three-Breeze Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148004,
@@ -916,7 +900,7 @@ NS.RegisterNamedMob(73174, {
 -- === END: 73174 ===
 
 -- === ENTRY: 217564 ===
--- generated: 67d65de1ebc6
+-- generated: b3a1a0f252ad
 NS.RegisterNamedMob(217564, {
     name = "Archaios the Artificer",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -933,7 +917,6 @@ NS.RegisterNamedMob(217564, {
     summary = [=[
         Archaios the Artificer is an infinite dragonspawn summoned from the Unstable Rift near the Timeless Shore on Timeless Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389269,
@@ -963,7 +946,7 @@ NS.RegisterNamedMob(217564, {
 -- === END: 217564 ===
 
 -- === ENTRY: 72771 ===
--- generated: f7ed6f2f1a94
+-- generated: b2d7b452d95e
 NS.RegisterNamedMob(72771, {
     name = "Damp Shambler",
     subtitle = "Mistlurker",
@@ -977,7 +960,6 @@ NS.RegisterNamedMob(72771, {
         { "Status", "Killable" },
     },
     summary = [=[Damp Shamblers are mistlurkers located in the Cavern of Lost Spirits on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147805,
@@ -1044,7 +1026,7 @@ NS.RegisterNamedMob(73547, {
 -- === END: 73547 ===
 
 -- === ENTRY: 73279 ===
--- generated: 52990e0daf36
+-- generated: 1694a25bc0ee
 NS.RegisterNamedMob(73279, {
     name = "Evermaw",
     subtitle = "Whale shark",
@@ -1058,7 +1040,6 @@ NS.RegisterNamedMob(73279, {
         { "Status", "Killable" },
     },
     summary = [=[Evermaw is a whale shark circling Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devour",
@@ -1101,7 +1082,7 @@ NS.RegisterNamedMob(73279, {
 -- === END: 73279 ===
 
 -- === ENTRY: 73281 ===
--- generated: 20bf93e94e07
+-- generated: 98ced8dc7b90
 NS.RegisterNamedMob(73281, {
     name = "Dread Ship Vazuvius",
     subtitle = "Ship",
@@ -1119,7 +1100,6 @@ NS.RegisterNamedMob(73281, {
 
         J. M. Harrington is part of its crew.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eerie Fog",
@@ -1183,7 +1163,7 @@ NS.RegisterNamedMob(73281, {
 -- === END: 73281 ===
 
 -- === ENTRY: 73161 ===
--- generated: ecf01432341f
+-- generated: 92903735d31a
 NS.RegisterNamedMob(73161, {
     name = "Great Turtle Furyshell",
     subtitle = "Dragon turtle",
@@ -1197,7 +1177,6 @@ NS.RegisterNamedMob(73161, {
         { "Status", "Killable" },
     },
     summary = [=[Great Turtle Furyshells are dragon turtles located in Timeless Shore on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 53148,
@@ -1249,7 +1228,7 @@ NS.RegisterNamedMob(73161, {
 -- === END: 73161 ===
 
 -- === ENTRY: 73158 ===
--- generated: fee4c85b07e7
+-- generated: 5005e771c1d8
 NS.RegisterNamedMob(73158, {
     name = "Emerald Gander",
     subtitle = "Crane",
@@ -1265,7 +1244,6 @@ NS.RegisterNamedMob(73158, {
     summary = [=[
         The Emerald Gander is a rare crane found in the woods west of the Celestial Court on the Timeless Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147310,
@@ -1328,7 +1306,7 @@ NS.RegisterNamedMob(73527, {
 -- === END: 73527 ===
 
 -- === ENTRY: 72841 ===
--- generated: 55f29760c585
+-- generated: 369564b84c55
 NS.RegisterNamedMob(72841, {
     name = "Death Adder",
     subtitle = "Snake",
@@ -1342,7 +1320,6 @@ NS.RegisterNamedMob(72841, {
         { "Status", "Killable" },
     },
     summary = [=[Death Adders are snakes located on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Huge Fang",
@@ -1363,7 +1340,7 @@ NS.RegisterNamedMob(72841, {
 -- === END: 72841 ===
 
 -- === ENTRY: 72095 ===
--- generated: a52baa758839
+-- generated: a52fff1b52d1
 NS.RegisterNamedMob(72095, {
     name = "Fishgorged Crane",
     subtitle = "Crane",
@@ -1384,7 +1361,6 @@ NS.RegisterNamedMob(72095, {
 
         Fishgorged Cranes are one of a handful of non-rares on the isle that are not an objective of the Killing Time achievement.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147306,
@@ -1409,7 +1385,7 @@ NS.RegisterNamedMob(72095, {
 -- === END: 72095 ===
 
 -- === ENTRY: 73528 ===
--- generated: b3f601277c31
+-- generated: 555db7717eaf
 NS.RegisterNamedMob(73528, {
     name = "Eternal Kiln",
     subtitle = "Named Creature",
@@ -1423,7 +1399,6 @@ NS.RegisterNamedMob(73528, {
     summary = [=[
         Eternal Kilns are summoned by Eternal Kilnmasters, High Priests of Ordos, Flintlord Gairan, and the Archiereus of Flame, all found predominantly at Ordon Sanctuary on the Timeless Isle, but may also be found at the Shrine of the Black Flame and summoned at Three-Breeze Terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148005,
@@ -1439,7 +1414,7 @@ NS.RegisterNamedMob(73528, {
 -- === END: 73528 ===
 
 -- === ENTRY: 73162 ===
--- generated: c09542d920af
+-- generated: 54006c81ad42
 NS.RegisterNamedMob(73162, {
     name = "Foreboding Flame",
     subtitle = "Fire spirit",
@@ -1453,7 +1428,6 @@ NS.RegisterNamedMob(73162, {
         { "Status", "Killable" },
     },
     summary = [=[Foreboding Flames are fire spirits located in the Cavern of Lost Spirits on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147446,
@@ -1483,7 +1457,7 @@ NS.RegisterNamedMob(73162, {
 -- === END: 73162 ===
 
 -- === ENTRY: 72765 ===
--- generated: 276626176b0b
+-- generated: 117f30de4a17
 NS.RegisterNamedMob(72765, {
     name = "Elder Great Turtle",
     subtitle = "Dragon turtle",
@@ -1497,7 +1471,6 @@ NS.RegisterNamedMob(72765, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Great Turtles are dragon turtles located in Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147573,
@@ -1539,7 +1512,7 @@ NS.RegisterNamedMob(72765, {
 -- === END: 72765 ===
 
 -- === ENTRY: 73172 ===
--- generated: b82e0c281396
+-- generated: 4dc8257ec4be
 NS.RegisterNamedMob(73172, {
     name = "Flintlord Gairan",
     subtitle = "Yaungol · Ordon",
@@ -1556,7 +1529,6 @@ NS.RegisterNamedMob(73172, {
     summary = [=[
         Flintlord Gairan is a yaungol located at various locations outside the Ordon Sanctuary of Timeless Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148004,
@@ -1595,7 +1567,7 @@ NS.RegisterNamedMob(73172, {
 -- === END: 73172 ===
 
 -- === ENTRY: 72896 ===
--- generated: d5776d052dba
+-- generated: 8eac18ff1cef
 NS.RegisterNamedMob(72896, {
     name = "Eternal Kilnmaster",
     subtitle = "Yaungol · Ordon",
@@ -1612,7 +1584,6 @@ NS.RegisterNamedMob(72896, {
     summary = [=[
         Eternal Kilnmasters are Elite Ordon Yaungol on the Timeless Isle. They are infamous for 1-shotting players with their Blazing Blow ability and their Fiery Charge making kiting dangerous.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148004,
@@ -1660,7 +1631,7 @@ NS.RegisterNamedMob(72896, {
 -- === END: 72896 ===
 
 -- === ENTRY: 73282 ===
--- generated: e59dc7f3abc4
+-- generated: ff14f701d57c
 NS.RegisterNamedMob(73282, {
     name = "Garnia",
     subtitle = "Water spirit",
@@ -1674,7 +1645,6 @@ NS.RegisterNamedMob(73282, {
         { "Status", "Killable" },
     },
     summary = [=[Garnia is a water spirit located at Ruby Lake on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ruby Bolt",
@@ -1722,7 +1692,7 @@ NS.RegisterNamedMob(73828, {
 -- === END: 73828 ===
 
 -- === ENTRY: 72809 ===
--- generated: 57fa7faef5f2
+-- generated: 12b9fe0438d1
 NS.RegisterNamedMob(72809, {
     name = "Eroded Cliffdweller",
     subtitle = "Colossus",
@@ -1736,7 +1706,6 @@ NS.RegisterNamedMob(72809, {
         { "Status", "Killable" },
     },
     summary = [=[]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Boulder",
@@ -1776,7 +1745,7 @@ NS.RegisterNamedMob(72809, {
 -- === END: 72809 ===
 
 -- === ENTRY: 217190 ===
--- generated: e7adf632facc
+-- generated: 21993b1f55b7
 NS.RegisterNamedMob(217190, {
     name = "Eratus, the Unwoven Paradox",
     subtitle = "Sand elemental",
@@ -1790,7 +1759,6 @@ NS.RegisterNamedMob(217190, {
         { "Status", "Killable" },
     },
     summary = [=[Eratus, the Unwoven Paradox is a sand elemental located in the Timeless Shore on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 436117,
@@ -1866,7 +1834,7 @@ NS.RegisterNamedMob(217189, {
 -- === END: 217189 ===
 
 -- === ENTRY: 217558 ===
--- generated: d644b5409a12
+-- generated: b45938ce2807
 NS.RegisterNamedMob(217558, {
     name = "Displaced Tick",
     subtitle = "Nether ray",
@@ -1880,7 +1848,6 @@ NS.RegisterNamedMob(217558, {
         { "Status", "Killable" },
     },
     summary = [=[Displaced Ticks are nether rays located in the Timeless Shore on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384473,
@@ -1894,7 +1861,7 @@ NS.RegisterNamedMob(217558, {
 -- === END: 217558 ===
 
 -- === ENTRY: 72193 ===
--- generated: ad7bfacfdee8
+-- generated: 7c8afed4da45
 NS.RegisterNamedMob(72193, {
     name = "Karkanos",
     subtitle = "Kraken",
@@ -1917,7 +1884,6 @@ NS.RegisterNamedMob(72193, {
         "Fin Longpaw"
         "Fin Longpaw"
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147843,
@@ -1939,7 +1905,7 @@ NS.RegisterNamedMob(72193, {
 -- === END: 72193 ===
 
 -- === ENTRY: 73160 ===
--- generated: a43843bb4cd9
+-- generated: 674007e6cc90
 NS.RegisterNamedMob(73160, {
     name = "Ironfur Steelhorn",
     subtitle = "Yak",
@@ -1953,7 +1919,6 @@ NS.RegisterNamedMob(73160, {
         { "Status", "Killable" },
     },
     summary = [=[Ironfur Steelhorn is a yak located on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147384,
@@ -1996,7 +1961,7 @@ NS.RegisterNamedMob(73160, {
 -- === END: 73160 ===
 
 -- === ENTRY: 72764 ===
--- generated: fb3906412e84
+-- generated: bd1024edb19e
 NS.RegisterNamedMob(72764, {
     name = "Great Turtle",
     subtitle = "Dragon turtle",
@@ -2010,7 +1975,6 @@ NS.RegisterNamedMob(72764, {
         { "Status", "Killable" },
     },
     summary = [=[Great Turtles are dragon turtles located on the Timeless Shore on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147571,
@@ -2038,7 +2002,7 @@ NS.RegisterNamedMob(72764, {
 -- === END: 72764 ===
 
 -- === ENTRY: 73169 ===
--- generated: 8ad43875a943
+-- generated: 0cc9a0a8b5b5
 NS.RegisterNamedMob(73169, {
     name = "Jakur of Ordon",
     subtitle = "Yaungol · Ordon",
@@ -2053,7 +2017,6 @@ NS.RegisterNamedMob(73169, {
         { "Status", "Killable" },
     },
     summary = [=[Jakur of Ordon is a yaungol located in the Firewalker Ruins on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147674,
@@ -2094,7 +2057,7 @@ NS.RegisterNamedMob(73169, {
 -- === END: 73169 ===
 
 -- === ENTRY: 72777 ===
--- generated: 709ddf8c0202
+-- generated: 5c65bdffc9b6
 NS.RegisterNamedMob(72777, {
     name = "Gulp Frog",
     subtitle = "Frog",
@@ -2110,7 +2073,6 @@ NS.RegisterNamedMob(72777, {
     summary = [=[
         Gulp Frogs are large frogs found in Croaking Hollow on the Timeless Isle. They can feast upon prey several times larger than themselves by slowly digesting the victim externally with a toxic slime.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147654,
@@ -2136,7 +2098,7 @@ NS.RegisterNamedMob(72777, {
 -- === END: 72777 ===
 
 -- === ENTRY: 72898 ===
--- generated: df637ca74a43
+-- generated: 30d28ca709b5
 NS.RegisterNamedMob(72898, {
     name = "High Priest of Ordos",
     subtitle = "Yaungol · Ordon",
@@ -2155,7 +2117,6 @@ NS.RegisterNamedMob(72898, {
 
         Their abilities are identical to that of the Archiereus of Flame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148004,
@@ -2210,7 +2171,7 @@ NS.RegisterNamedMob(72898, {
 -- === END: 72898 ===
 
 -- === ENTRY: 72970 ===
--- generated: cd9dabb993a2
+-- generated: e825e1108d05
 NS.RegisterNamedMob(72970, {
     name = "Golganarr",
     subtitle = "Colossus",
@@ -2226,7 +2187,6 @@ NS.RegisterNamedMob(72970, {
     summary = [=[
         Golganarr is a rare colossus found in the Red Stone Run of Timeless Isle. Unlike most of the other "rare" mobs on the isle, Golganarr's spawn timer is in the 12-24 hour range, and is not affected by killing the non-rare colossi in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Boulder",
@@ -2270,7 +2230,7 @@ NS.RegisterNamedMob(72970, {
 -- === END: 72970 ===
 
 -- === ENTRY: 72767 ===
--- generated: ded830d93f52
+-- generated: d4468f102d9d
 NS.RegisterNamedMob(72767, {
     name = "Jademist Dancer",
     subtitle = "Air spirit",
@@ -2286,7 +2246,6 @@ NS.RegisterNamedMob(72767, {
     summary = [=[
         Jademist Dancers are air spirits located on the Misty Strand on the Timeless Isle. They have a curious attraction to the steam vents of the northwestern shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147863,
@@ -2314,7 +2273,7 @@ NS.RegisterNamedMob(72767, {
 -- === END: 72767 ===
 
 -- === ENTRY: 73163 ===
--- generated: 1f15626a6092
+-- generated: 8aad8a6f9747
 NS.RegisterNamedMob(73163, {
     name = "Imperial Python",
     subtitle = "Snake",
@@ -2330,7 +2289,6 @@ NS.RegisterNamedMob(73163, {
     summary = [=[
         The Imperial Python is a snake found in the woods surrounding the Celestial Court on the Timeless Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147290,
@@ -2355,7 +2313,7 @@ NS.RegisterNamedMob(73163, {
 -- === END: 73163 ===
 
 -- === ENTRY: 72763 ===
--- generated: ebbb220e1146
+-- generated: b7a47fa0dbef
 NS.RegisterNamedMob(72763, {
     name = "Great Turtle Hatchling",
     subtitle = "Dragon turtle",
@@ -2370,7 +2328,6 @@ NS.RegisterNamedMob(72763, {
         { "Status", "Killable" },
     },
     summary = [=[Great Turtle Hatchlings are dragon turtles located in the Timeless Shore on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147568,
@@ -2388,7 +2345,7 @@ NS.RegisterNamedMob(72763, {
 -- === END: 72763 ===
 
 -- === ENTRY: 72843 ===
--- generated: a4b6c4862686
+-- generated: 13c9bb3538ee
 NS.RegisterNamedMob(72843, {
     name = "Ironfur Grazer",
     subtitle = "Yak",
@@ -2402,7 +2359,6 @@ NS.RegisterNamedMob(72843, {
         { "Status", "Killable" },
     },
     summary = [=[Ironfur Grazers are yaks found at the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147382,
@@ -2431,7 +2387,7 @@ NS.RegisterNamedMob(72843, {
 -- === END: 72843 ===
 
 -- === ENTRY: 72888 ===
--- generated: 494d2ed6795d
+-- generated: 992cf468b243
 NS.RegisterNamedMob(72888, {
     name = "Molten Guardian",
     subtitle = "Unbound fire elemental",
@@ -2445,7 +2401,6 @@ NS.RegisterNamedMob(72888, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Guardians are Elite unbound fire elementals found on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147878,
@@ -2486,7 +2441,7 @@ NS.RegisterNamedMob(72888, {
 -- === END: 72888 ===
 
 -- === ENTRY: 72844 ===
--- generated: 1017f29e0699
+-- generated: 92e2f29d018c
 NS.RegisterNamedMob(72844, {
     name = "Ironfur Great Bull",
     subtitle = "Yak",
@@ -2500,7 +2455,6 @@ NS.RegisterNamedMob(72844, {
         { "Status", "Killable" },
     },
     summary = [=[Ironfur Great Bulls are yaks located on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147368,
@@ -2531,7 +2485,7 @@ NS.RegisterNamedMob(72844, {
 -- === END: 72844 ===
 
 -- === ENTRY: 72909 ===
--- generated: eaf41452fbc6
+-- generated: 9c73867487cf
 NS.RegisterNamedMob(72909, {
     name = "Gu'chi the Swarmbringer",
     subtitle = "Silkworm",
@@ -2545,7 +2499,6 @@ NS.RegisterNamedMob(72909, {
         { "Status", "Killable" },
     },
     summary = [=[Gu'chi the Swarmbringer is a silkworm located in Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147535,
@@ -2570,7 +2523,7 @@ NS.RegisterNamedMob(72909, {
 -- === END: 72909 ===
 
 -- === ENTRY: 73277 ===
--- generated: 5f32df6f2391
+-- generated: e20b7b987a46
 NS.RegisterNamedMob(73277, {
     name = "Leafmender",
     subtitle = "Sprite",
@@ -2584,7 +2537,6 @@ NS.RegisterNamedMob(73277, {
         { "Status", "Killable" },
     },
     summary = [=[Leafmender is a sprite located on Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147562,
@@ -2623,7 +2575,7 @@ NS.RegisterNamedMob(73277, {
 -- === END: 73277 ===
 
 -- === ENTRY: 73167 ===
--- generated: e4d22ce3eb9a
+-- generated: 2ba00aae04e9
 NS.RegisterNamedMob(73167, {
     name = "Huolon",
     subtitle = "Cloud serpent",
@@ -2637,7 +2589,6 @@ NS.RegisterNamedMob(73167, {
         { "Status", "Killable" },
     },
     summary = [=[Huolon is a cloud serpent flying above the Firewalkers' Path on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Breath",
@@ -2674,7 +2625,7 @@ NS.RegisterNamedMob(73167, {
 -- === END: 73167 ===
 
 -- === ENTRY: 72842 ===
--- generated: 34f17f5932f7
+-- generated: 5cc00dce4d9c
 NS.RegisterNamedMob(72842, {
     name = "Ironfur Herdling",
     subtitle = "Yak",
@@ -2688,7 +2639,6 @@ NS.RegisterNamedMob(72842, {
         { "Status", "Killable" },
     },
     summary = [=[Ironfur Herdlings are yaks located on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147354,
@@ -2750,7 +2700,7 @@ NS.RegisterNamedMob(73531, {
 -- === END: 73531 ===
 
 -- === ENTRY: 218433 ===
--- generated: 4368b96e86a2
+-- generated: a50cc2dff3cc
 NS.RegisterNamedMob(218433, {
     name = "Infinite Ravager",
     subtitle = "Infinite dragonspawn · Infinite dragonflight",
@@ -2766,7 +2716,6 @@ NS.RegisterNamedMob(218433, {
         { "Status", "Killable" },
     },
     summary = [=[Infinite Ravagers are infinite dragonspawn located in Timeless Shore on Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387186,
@@ -2807,7 +2756,7 @@ NS.RegisterNamedMob(218433, {
 -- === END: 218433 ===
 
 -- === ENTRY: 71954 ===
--- generated: eb28d56d5857
+-- generated: f99c85c04fa7
 NS.RegisterNamedMob(71954, {
     name = "Niuzao (tactics)",
     subtitle = "Yak",
@@ -2821,7 +2770,6 @@ NS.RegisterNamedMob(71954, {
         { "Status", "Defeatable" },
     },
     summary = [=[Niuzao is a world boss in Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Headbutt",
@@ -2903,7 +2851,7 @@ NS.RegisterNamedMob(71954, {
 -- === END: 71954 ===
 
 -- === ENTRY: 72057 ===
--- generated: 59422d91c9d3
+-- generated: e1a8e163f4cc
 NS.RegisterNamedMob(72057, {
     name = "Ordos",
     subtitle = "Ordon",
@@ -2922,7 +2870,6 @@ NS.RegisterNamedMob(72057, {
 
         With the limited time WoW Remix: Mists of Pandaria event, characters that did not obtain one of the original legendary cloaks can now access Ordos after completing the event achievement Infinite Power XII.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Magma Crush",
@@ -3014,7 +2961,7 @@ NS.RegisterNamedMob(72057, {
 -- === END: 72057 ===
 
 -- === ENTRY: 72033 ===
--- generated: b22172f05822
+-- generated: b65f3ecfadee
 NS.RegisterNamedMob(72033, {
     name = "Rattling Mariner",
     subtitle = "Human",
@@ -3030,7 +2977,6 @@ NS.RegisterNamedMob(72033, {
     summary = [=[
         Rattling Mariner are human ghosts found in combat with Spectral Swashbucklers during the Battle of the Barnacle at The Barnacle off the coast of the Timeless Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149406,
@@ -3044,7 +2990,7 @@ NS.RegisterNamedMob(72033, {
 -- === END: 72033 ===
 
 -- === ENTRY: 71883 ===
--- generated: f3eaa43a58d8
+-- generated: b84f93acc3ed
 NS.RegisterNamedMob(71883, {
     name = "Playful Water Spirit",
     subtitle = "Water spirit",
@@ -3060,7 +3006,6 @@ NS.RegisterNamedMob(71883, {
     summary = [=[
         Playful Water Spirits are mischievous water spirits that spawn with Zesqua to protect him and probable to have some fun.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147444,
@@ -3086,7 +3031,7 @@ NS.RegisterNamedMob(71883, {
 -- === END: 71883 ===
 
 -- === ENTRY: 72805 ===
--- generated: 487058c36da6
+-- generated: cf8720667b8c
 NS.RegisterNamedMob(72805, {
     name = "Primal Stalker",
     subtitle = "Tiger",
@@ -3100,7 +3045,6 @@ NS.RegisterNamedMob(72805, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Stalkers are tigers located at Red Stone Run on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147650,
@@ -3139,7 +3083,7 @@ NS.RegisterNamedMob(72805, {
 -- === END: 72805 ===
 
 -- === ENTRY: 73170 ===
--- generated: 7049c4a94009
+-- generated: cded1cf030a7
 NS.RegisterNamedMob(73170, {
     name = "Watcher Osu",
     subtitle = "Yaungol · Ordon",
@@ -3154,7 +3098,6 @@ NS.RegisterNamedMob(73170, {
         { "Status", "Killable" },
     },
     summary = [=[Watcher Osu is a yaungol located at the Firewalker Ruins of Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147723,
@@ -3190,7 +3133,7 @@ NS.RegisterNamedMob(73170, {
 -- === END: 73170 ===
 
 -- === ENTRY: 71908 ===
--- generated: cd5577088d07
+-- generated: ae244220c23e
 NS.RegisterNamedMob(71908, {
     name = "Skunky Brew Alemental",
     subtitle = "Alemental",
@@ -3206,7 +3149,6 @@ NS.RegisterNamedMob(71908, {
     summary = [=[
         Skunky Brew Alementals spawn during the Really Skunky Beer event that takes place at Old Pi'jiu. Ten must be killed to spawn Zhu-Gon the Sour.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147345,
@@ -3233,7 +3175,7 @@ NS.RegisterNamedMob(71908, {
 -- === END: 71908 ===
 
 -- === ENTRY: 72048 ===
--- generated: 1ff0e40cf213
+-- generated: cfa9ac1f08f7
 NS.RegisterNamedMob(72048, {
     name = "Rattleskew",
     subtitle = "Human",
@@ -3249,7 +3191,6 @@ NS.RegisterNamedMob(72048, {
     summary = [=[
         Rattleskew is a human ghost located at the Barnacle on the Timeless Isle. He spawns as the third wave of the Battle of the Barnacle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38048,
@@ -3295,7 +3236,7 @@ NS.RegisterNamedMob(72048, {
 -- === END: 72048 ===
 
 -- === ENTRY: 73018 ===
--- generated: 8591fd8f9a42
+-- generated: 233f2bc11d01
 NS.RegisterNamedMob(73018, {
     name = "Spectral Brewmaster",
     subtitle = "Pandaren",
@@ -3309,7 +3250,6 @@ NS.RegisterNamedMob(73018, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Brewmasters are pandaren ghosts located at Old Pi'jiu on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146948,
@@ -3341,7 +3281,7 @@ NS.RegisterNamedMob(73018, {
 -- === END: 73018 ===
 
 -- === ENTRY: 73025 ===
--- generated: 953dffda9bba
+-- generated: c0291234d6b8
 NS.RegisterNamedMob(73025, {
     name = "Spectral Mistweaver",
     subtitle = "Pandaren",
@@ -3355,7 +3295,6 @@ NS.RegisterNamedMob(73025, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Mistweavers are pandaren ghosts located at Old Pi'jiu on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146948,
@@ -3385,7 +3324,7 @@ NS.RegisterNamedMob(73025, {
 -- === END: 73025 ===
 
 -- === ENTRY: 71826 ===
--- generated: f6a730e19018
+-- generated: 2051ce2e5385
 NS.RegisterNamedMob(71826, {
     name = "Scary Sprite",
     subtitle = "Sprite",
@@ -3401,7 +3340,6 @@ NS.RegisterNamedMob(71826, {
     summary = [=[
         Scary Sprites spawn after a player interacts with the Neverending Spritewood that spawns at around , east of the tree surrounded by Nice Sprites. At the same time, Nice Sprites turn in to Angry Sprites.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nature's Wrath",
@@ -3448,7 +3386,7 @@ NS.RegisterNamedMob(73718, {
 -- === END: 73718 ===
 
 -- === ENTRY: 73157 ===
--- generated: a59d8625f86f
+-- generated: 2d2720bb5292
 NS.RegisterNamedMob(73157, {
     name = "Rock Moss",
     subtitle = "Mistlurker",
@@ -3462,7 +3400,6 @@ NS.RegisterNamedMob(73157, {
         { "Status", "Killable" },
     },
     summary = [=[Rock Moss is a mistlurker located in the Cavern of Lost Spirits on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Murky Cloud",
@@ -3490,7 +3427,7 @@ NS.RegisterNamedMob(73157, {
 -- === END: 73157 ===
 
 -- === ENTRY: 72894 ===
--- generated: c2eb221e460c
+-- generated: 0383c4f58b41
 NS.RegisterNamedMob(72894, {
     name = "Ordon Fire-Watcher",
     subtitle = "Yaungol · Ordon",
@@ -3505,7 +3442,6 @@ NS.RegisterNamedMob(72894, {
         { "Status", "Killable" },
     },
     summary = [=[Ordon Fire-Watchers are yaungol located in the Firewalker Ruins on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147723,
@@ -3541,7 +3477,7 @@ NS.RegisterNamedMob(72894, {
 -- === END: 72894 ===
 
 -- === ENTRY: 72875 ===
--- generated: 25651618a2e1
+-- generated: dfa1bf91c6f1
 NS.RegisterNamedMob(72875, {
     name = "Ordon Candlekeeper",
     subtitle = "Yaungol · Ordon",
@@ -3556,7 +3492,6 @@ NS.RegisterNamedMob(72875, {
         { "Status", "Killable" },
     },
     summary = [=[Ordon Candlekeepers are yaungol located at Firewalker Ruins on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147416,
@@ -3642,7 +3577,7 @@ NS.RegisterNamedMob(73703, {
 -- === END: 73703 ===
 
 -- === ENTRY: 73166 ===
--- generated: 734ad80d3718
+-- generated: c064636adbc8
 NS.RegisterNamedMob(73166, {
     name = "Monstrous Spineclaw",
     subtitle = "Deepsea crab",
@@ -3660,7 +3595,6 @@ NS.RegisterNamedMob(73166, {
 
         Unlike most of the other Timeless Champions on the isle, the Monstrous Spineclaw does not have a fixed spawn location or spawn on a timer. To get it to spawn, kill non-rare crabs until one appears.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147560,
@@ -3689,7 +3623,7 @@ NS.RegisterNamedMob(73166, {
 -- === END: 73166 ===
 
 -- === ENTRY: 72892 ===
--- generated: 851ae72c5e64
+-- generated: 75a0fdc5eef0
 NS.RegisterNamedMob(72892, {
     name = "Ordon Oathguard",
     subtitle = "Yaungol · Ordon",
@@ -3704,7 +3638,6 @@ NS.RegisterNamedMob(72892, {
         { "Status", "Killable" },
     },
     summary = [=[Ordon Oathguards are yaungol located in the Firewalker Ruins on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147674,
@@ -3742,7 +3675,7 @@ NS.RegisterNamedMob(72892, {
 -- === END: 72892 ===
 
 -- === ENTRY: 71919 ===
--- generated: b7a50101f197
+-- generated: 4761c7f2301a
 NS.RegisterNamedMob(71919, {
     name = "Zhu-Gon the Sour",
     subtitle = "Alemental",
@@ -3758,7 +3691,6 @@ NS.RegisterNamedMob(71919, {
     summary = [=[
         Spawns after ten Skunky Brew Alementals are killed during the Really Skunky Beer event at Old Pi'jiu.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brew Bolt",
@@ -3787,7 +3719,7 @@ NS.RegisterNamedMob(71919, {
 -- === END: 71919 ===
 
 -- === ENTRY: 71955 ===
--- generated: b4176fb42e0b
+-- generated: 6a5415276b72
 NS.RegisterNamedMob(71955, {
     name = "Yu'lon (tactics)",
     subtitle = "Cloud serpent",
@@ -3803,7 +3735,6 @@ NS.RegisterNamedMob(71955, {
     summary = [=[
         Yu'lon is a world boss in Timeless Isle, she represents wisdom and faith where the battle is based on this premise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 144630,
@@ -3891,7 +3822,7 @@ NS.RegisterNamedMob(71955, {
 -- === END: 71955 ===
 
 -- === ENTRY: 73173 ===
--- generated: ba7c51db1985
+-- generated: 628a86e2c645
 NS.RegisterNamedMob(73173, {
     name = "Urdur the Cauterizer",
     subtitle = "Yaungol · Ordon",
@@ -3906,7 +3837,6 @@ NS.RegisterNamedMob(73173, {
         { "Status", "Killable" },
     },
     summary = [=[Urdur the Cauterizer is a yaungol located in Ordon Sanctuary on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 148002,
@@ -3952,7 +3882,7 @@ NS.RegisterNamedMob(73173, {
 -- === END: 73173 ===
 
 -- === ENTRY: 71953 ===
--- generated: 64840aec33e9
+-- generated: 57121484eec1
 NS.RegisterNamedMob(71953, {
     name = "Xuen (tactics)",
     subtitle = "Tiger",
@@ -3966,7 +3896,6 @@ NS.RegisterNamedMob(71953, {
         { "Status", "Defeatable" },
     },
     summary = [=[Xuen is a world boss in Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spectral Swipe",
@@ -4083,7 +4012,7 @@ NS.RegisterNamedMob(72245, {
 -- === END: 72245 ===
 
 -- === ENTRY: 71143 ===
--- generated: 0c80d2a03d26
+-- generated: 0d119ab4ac7b
 NS.RegisterNamedMob(71143, {
     name = "Windfeather Chick",
     subtitle = "Crane",
@@ -4097,7 +4026,6 @@ NS.RegisterNamedMob(71143, {
         { "Status", "Killable" },
     },
     summary = [=[Windfeather Chicks are cranes located on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147306,
@@ -4115,7 +4043,7 @@ NS.RegisterNamedMob(71143, {
 -- === END: 71143 ===
 
 -- === ENTRY: 72908 ===
--- generated: 8d85622c5de7
+-- generated: 39ca6ce2228a
 NS.RegisterNamedMob(72908, {
     name = "Spotted Swarmer",
     subtitle = "Silkworm",
@@ -4129,7 +4057,6 @@ NS.RegisterNamedMob(72908, {
         { "Status", "Killable" },
     },
     summary = [=[Spotted Swarmer is a silkworm located at Old Pi'jiu of Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147496,
@@ -4151,7 +4078,7 @@ NS.RegisterNamedMob(72908, {
 -- === END: 72908 ===
 
 -- === ENTRY: 72761 ===
--- generated: 361b1b896902
+-- generated: 2398904c0300
 NS.RegisterNamedMob(72761, {
     name = "Windfeather Nestkeeper",
     subtitle = "Crane",
@@ -4167,7 +4094,6 @@ NS.RegisterNamedMob(72761, {
     summary = [=[
         Windfeather Nestkeepers are cranes found in the immediate areas surrounding the Celestial Court in Timeless Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147309,
@@ -4189,7 +4115,7 @@ NS.RegisterNamedMob(72761, {
 -- === END: 72761 ===
 
 -- === ENTRY: 71987 ===
--- generated: 1e2e092b3178
+-- generated: 62aa1efd8e33
 NS.RegisterNamedMob(71987, {
     name = "Spectral Pirate",
     subtitle = "Human",
@@ -4207,7 +4133,6 @@ NS.RegisterNamedMob(71987, {
 
         If the chest has already been looted for the week, the pirates will be friendly rather than hostile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128049,
@@ -4241,7 +4166,7 @@ NS.RegisterNamedMob(71987, {
 -- === END: 71987 ===
 
 -- === ENTRY: 71864 ===
--- generated: 81cdf9ddb46e
+-- generated: 753396c74534
 NS.RegisterNamedMob(71864, {
     name = "Spelurk",
     subtitle = "Mistlurker",
@@ -4258,7 +4183,6 @@ NS.RegisterNamedMob(71864, {
 
         In order to summon the mistlurker, players must find one of the Timeless Legends on the isle, and use the provided bonus ability on the Cave-In. Should players somehow find themselves locked inside the mysterious den, there is a Rock-breaking Hammer on the inside that can be used to break the cave-in as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147805,
@@ -4290,7 +4214,7 @@ NS.RegisterNamedMob(71864, {
 -- === END: 71864 ===
 
 -- === ENTRY: 72808 ===
--- generated: 830f5d7e0470
+-- generated: e14eb167d415
 NS.RegisterNamedMob(72808, {
     name = "Tsavo'ka",
     subtitle = "Tiger",
@@ -4304,7 +4228,6 @@ NS.RegisterNamedMob(72808, {
         { "Status", "Killable" },
     },
     summary = [=[Tsavo'ka is a tiger located in Tsavo'ka's Den on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pounce",
@@ -4335,7 +4258,7 @@ NS.RegisterNamedMob(72808, {
 -- === END: 72808 ===
 
 -- === ENTRY: 73021 ===
--- generated: b55b35bbb010
+-- generated: 7cdf610e6207
 NS.RegisterNamedMob(73021, {
     name = "Spectral Windwalker",
     subtitle = "Pandaren",
@@ -4349,7 +4272,6 @@ NS.RegisterNamedMob(73021, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Windwalkers are pandaren ghosts located at Old Pi'jiu on the Timeless Isle.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 146948,
@@ -4379,7 +4301,7 @@ NS.RegisterNamedMob(73021, {
 -- === END: 73021 ===
 
 -- === ENTRY: 71868 ===
--- generated: 39bca144f9c1
+-- generated: 513b0080f192
 NS.RegisterNamedMob(71868, {
     name = "Timeless Spirit",
     subtitle = "Mogu",
@@ -4395,7 +4317,6 @@ NS.RegisterNamedMob(71868, {
     summary = [=[
         Timeless Spirits are mogu ghosts located in the Spirit Realm version of the Cavern of Lost Spirits on the Timeless Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147495,
@@ -4418,7 +4339,7 @@ NS.RegisterNamedMob(71868, {
 -- === END: 71868 ===
 
 -- === ENTRY: 72769 ===
--- generated: c86f8718a3cb
+-- generated: 5493553168d4
 NS.RegisterNamedMob(72769, {
     name = "Spirit of Jadefire",
     subtitle = "Fire spirit",
@@ -4434,7 +4355,6 @@ NS.RegisterNamedMob(72769, {
     summary = [=[
         The Spirit of Jadefire is a rare fire spirit that has a number of static spawn points inside the Cavern of Lost Spirits on Timeless Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 147454,
@@ -4464,7 +4384,7 @@ NS.RegisterNamedMob(72769, {
 -- === END: 72769 ===
 
 -- === ENTRY: 73704 ===
--- generated: e1d96ebe70e7
+-- generated: 701ad1e569a8
 NS.RegisterNamedMob(73704, {
     name = "Stinkbraid",
     subtitle = "Human · Southsea Freebooters",
@@ -4479,7 +4399,6 @@ NS.RegisterNamedMob(73704, {
         { "Status", "Killable" },
     },
     summary = [=[Stinkbraid is a human Southsea pirate. He is the author of the Savory Deviate Delight recipe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83622,

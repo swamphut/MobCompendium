@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 252959 ===
--- generated: 5ee46861c367
+-- generated: b0acb199ef43
 NS.RegisterNamedMob(252959, {
     name = "Nymrissa Wavecaller",
     subtitle = "Naga",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(252959, {
         { "Location", "Tidebound Grotto" },
     },
     summary = [=[Nymrissa Wavecaller is a world boss in the Tidebound Grotto.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257717,

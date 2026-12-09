@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 16067 ===
--- generated: 177b65f7c618
+-- generated: 350e11427901
 NS.RegisterNamedMob(16067, {
     name = "Deathcharger Steed",
     subtitle = "Deathcharger · Scourge",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(16067, {
         { "Status", "Killable" },
     },
     summary = [=[Deathcharger Steed are deathchargers found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55317,
@@ -33,7 +32,7 @@ NS.RegisterNamedMob(16067, {
 -- === END: 16067 ===
 
 -- === ENTRY: 15978 ===
--- generated: fb4274613278
+-- generated: 406c8177cd35
 NS.RegisterNamedMob(15978, {
     name = "Crypt Reaver",
     subtitle = "Crypt fiend · Scourge",
@@ -48,7 +47,6 @@ NS.RegisterNamedMob(15978, {
         { "Status", "Killable" },
     },
     summary = [=[Crypt Reavers are crypt fiends found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -105,7 +103,7 @@ NS.RegisterNamedMob(15975, {
 -- === END: 15975 ===
 
 -- === ENTRY: 16163 ===
--- generated: 89de13a67c42
+-- generated: b9857be6fb16
 NS.RegisterNamedMob(16163, {
     name = "Death Knight Cavalier",
     subtitle = "Human · Scourge",
@@ -122,7 +120,6 @@ NS.RegisterNamedMob(16163, {
     summary = [=[
         Death Knight Cavaliers are humans found in Naxxramas. After killing them, you will then have to fight the Deathcharger Steeds that they ride.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55315,
@@ -277,7 +274,7 @@ NS.RegisterNamedMob(16698, {
 -- === END: 16698 ===
 
 -- === ENTRY: 16145 ===
--- generated: 954b8da79209
+-- generated: fd344b491fb3
 NS.RegisterNamedMob(16145, {
     name = "Death Knight Captain",
     subtitle = "Scourge",
@@ -290,7 +287,6 @@ NS.RegisterNamedMob(16145, {
         { "Status", "Killable" },
     },
     summary = [=[Death Knight Captains are night elves, tauren, and blood elves found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Whirlwind",
@@ -335,7 +331,7 @@ NS.RegisterNamedMob(16145, {
 -- === END: 16145 ===
 
 -- === ENTRY: 16803 ===
--- generated: 1f915db7ee2e
+-- generated: ef3a3be00547
 NS.RegisterNamedMob(16803, {
     name = "Death Knight Understudy",
     subtitle = "Human · Scourge",
@@ -352,7 +348,6 @@ NS.RegisterNamedMob(16803, {
     summary = [=[
         Death Knight Understudies are humans encountered during the fight with Instructor Razuvious in Naxxramas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 61696,
@@ -408,7 +403,7 @@ NS.RegisterNamedMob(16056, {
 -- === END: 16056 ===
 
 -- === ENTRY: 16573 ===
--- generated: 15eeed208811
+-- generated: b4366fac6bc1
 NS.RegisterNamedMob(16573, {
     name = "Crypt Guard",
     subtitle = "Crypt fiend · Scourge",
@@ -423,7 +418,6 @@ NS.RegisterNamedMob(16573, {
         { "Status", "Killable" },
     },
     summary = [=[Crypt Guards are crypt fiends found in the Arachnid Quarter in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28969,
@@ -447,7 +441,7 @@ NS.RegisterNamedMob(16573, {
 -- === END: 16573 ===
 
 -- === ENTRY: 16167 ===
--- generated: a90fd8f69803
+-- generated: 18b74a29ad38
 NS.RegisterNamedMob(16167, {
     name = "Bony Construct",
     subtitle = "Bone golem · Scourge",
@@ -462,7 +456,6 @@ NS.RegisterNamedMob(16167, {
         { "Status", "Killable" },
     },
     summary = [=[Bony Constructs are bone golems found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55319,
@@ -492,7 +485,7 @@ NS.RegisterNamedMob(16167, {
 -- === END: 16167 ===
 
 -- === ENTRY: 16156 ===
--- generated: 627d26a92059
+-- generated: 743bd7cb0361
 NS.RegisterNamedMob(16156, {
     name = "Dark Touched Warrior",
     subtitle = "Scourge",
@@ -505,7 +498,6 @@ NS.RegisterNamedMob(16156, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Touched Warriors are orcs and humans found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55266,
@@ -555,7 +547,7 @@ NS.RegisterNamedMob(16142, {
 -- === END: 16142 ===
 
 -- === ENTRY: 16146 ===
--- generated: 8e9f019db8d8
+-- generated: c952a4a6187c
 NS.RegisterNamedMob(16146, {
     name = "Death Knight",
     subtitle = "Scourge",
@@ -570,7 +562,6 @@ NS.RegisterNamedMob(16146, {
     summary = [=[
         Tall, gaunt undead, the Death Knight appears more like a normal human than most undead. Heavily armored, they swing two-handed swords.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55212,
@@ -629,7 +620,7 @@ NS.RegisterNamedMob(16146, {
 -- === END: 16146 ===
 
 -- === ENTRY: 16018 ===
--- generated: ca0d384b9a83
+-- generated: f4d1ac31b6bd
 NS.RegisterNamedMob(16018, {
     name = "Bile Retcher",
     subtitle = "Abomination · Scourge",
@@ -644,7 +635,6 @@ NS.RegisterNamedMob(16018, {
         { "Status", "Killable" },
     },
     summary = [=[Bile Retchers are abominations found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27807,
@@ -856,7 +846,7 @@ NS.RegisterNamedMob(15953, {
 -- === END: 15953 ===
 
 -- === ENTRY: 16244 ===
--- generated: 987c595d403f
+-- generated: 3805fefa0dfd
 NS.RegisterNamedMob(16244, {
     name = "Infectious Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -871,7 +861,6 @@ NS.RegisterNamedMob(16244, {
         { "Status", "Killable" },
     },
     summary = [=[Infectious Ghouls are ghouls found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rend",
@@ -1578,7 +1567,7 @@ NS.RegisterNamedMob(16290, {
 -- === END: 16290 ===
 
 -- === ENTRY: 16036 ===
--- generated: 8412edcacf24
+-- generated: d522502e99a7
 NS.RegisterNamedMob(16036, {
     name = "Frenzied Bat",
     subtitle = "Bat",
@@ -1591,7 +1580,6 @@ NS.RegisterNamedMob(16036, {
         { "Location", "Plague Quarter, Naxxramas" },
     },
     summary = [=[Frenzied Bats are bats located in the Plague Quarter in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54781,
@@ -2208,7 +2196,7 @@ NS.RegisterNamedMob(16441, {
 -- === END: 16441 ===
 
 -- === ENTRY: 16236 ===
--- generated: 81ac1ce02780
+-- generated: 3cf6d1de300e
 NS.RegisterNamedMob(16236, {
     name = "Eye Stalk",
     subtitle = "Eye stalk · Scourge",
@@ -2223,7 +2211,6 @@ NS.RegisterNamedMob(16236, {
         { "Status", "Killable" },
     },
     summary = [=[Eye Stalks can be found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29407,
@@ -2237,7 +2224,7 @@ NS.RegisterNamedMob(16236, {
 -- === END: 16236 ===
 
 -- === ENTRY: 15981 ===
--- generated: 1eedd2678b20
+-- generated: 28bffaeb1dd3
 NS.RegisterNamedMob(15981, {
     name = "Naxxramas Acolyte",
     subtitle = "Human · Cult of the Damned",
@@ -2252,7 +2239,6 @@ NS.RegisterNamedMob(15981, {
         { "Status", "Killable" },
     },
     summary = [=[Naxxramas Acolytes are humans found in the Arachnid Quarter in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Explosion",
@@ -2277,7 +2263,7 @@ NS.RegisterNamedMob(15981, {
 -- === END: 15981 ===
 
 -- === ENTRY: 17055 ===
--- generated: fbf3d2ed3f9d
+-- generated: ad8f69928394
 NS.RegisterNamedMob(17055, {
     name = "Maexxna Spiderling",
     subtitle = "Spider",
@@ -2291,7 +2277,6 @@ NS.RegisterNamedMob(17055, {
         { "Status", "Killable" },
     },
     summary = [=[Maexxna Spiderling are spiders spawning during the battle with Maexxna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28776,
@@ -2305,7 +2290,7 @@ NS.RegisterNamedMob(17055, {
 -- === END: 17055 ===
 
 -- === ENTRY: 16021 ===
--- generated: df2213b19d57
+-- generated: 96ee81af8304
 NS.RegisterNamedMob(16021, {
     name = "Living Monstrosity",
     subtitle = "Wight",
@@ -2318,7 +2303,6 @@ NS.RegisterNamedMob(16021, {
         { "Location", "Naxxramas" },
     },
     summary = [=[Living Monstrosities can be found in the Construct Quarter of Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Lightning",
@@ -2356,7 +2340,7 @@ NS.RegisterNamedMob(16021, {
 -- === END: 16021 ===
 
 -- === ENTRY: 30083 ===
--- generated: be10c9a4176f
+-- generated: 086a8dcce737
 NS.RegisterNamedMob(30083, {
     name = "Marauding Geist",
     subtitle = "Geist · Scourge",
@@ -2373,7 +2357,6 @@ NS.RegisterNamedMob(30083, {
     summary = [=[
         Marauding Geists are geists roaming in packs in the corridor before Thaddius in Naxxramas, and will do a synchronized pounce on the first person to aggro.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56729,
@@ -2387,7 +2370,7 @@ NS.RegisterNamedMob(30083, {
 -- === END: 30083 ===
 
 -- === ENTRY: 15980 ===
--- generated: 2dcf88eadc38
+-- generated: 5bff596cd986
 NS.RegisterNamedMob(15980, {
     name = "Naxxramas Cultist",
     subtitle = "Human · Cult of the Damned",
@@ -2402,7 +2385,6 @@ NS.RegisterNamedMob(15980, {
         { "Status", "Killable" },
     },
     summary = [=[Naxxramas Cultists are humans found in the Arachnid Quarter in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Burst",
@@ -2419,7 +2401,7 @@ NS.RegisterNamedMob(15980, {
 -- === END: 15980 ===
 
 -- === ENTRY: 16165 ===
--- generated: 0a38115182dc
+-- generated: 6c7ce8414299
 NS.RegisterNamedMob(16165, {
     name = "Necro Knight",
     subtitle = "Skeletal mage · Scourge",
@@ -2434,7 +2416,6 @@ NS.RegisterNamedMob(16165, {
         { "Status", "Killable" },
     },
     summary = [=[Necro Knights are skeletal mages found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15453,
@@ -2474,7 +2455,7 @@ NS.RegisterNamedMob(16165, {
 -- === END: 16165 ===
 
 -- === ENTRY: 16027 ===
--- generated: bb0aaf5b6862
+-- generated: f8917d9eb97a
 NS.RegisterNamedMob(16027, {
     name = "Living Poison",
     subtitle = "Ooze",
@@ -2489,7 +2470,6 @@ NS.RegisterNamedMob(16027, {
     summary = [=[
         Living Poison are untargetable oozelings found crossing the pathway between Patchwerk and Grobbulus in Naxxramas. Touching one of these causes it to explode dealing upwards of 30.000 damage and most likely killing anyone instantly. Being untargetable they cannot be killed, and must therefore be avoided by anyone wanting to get past them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28433,
@@ -2503,7 +2483,7 @@ NS.RegisterNamedMob(16027, {
 -- === END: 16027 ===
 
 -- === ENTRY: 16506 ===
--- generated: 86c26abffc95
+-- generated: eabbbc957069
 NS.RegisterNamedMob(16506, {
     name = "Naxxramas Worshipper",
     subtitle = "Human · Cult of the Damned",
@@ -2520,7 +2500,6 @@ NS.RegisterNamedMob(16506, {
     summary = [=[
         Naxxramas Worshippers are elite humans found in the Arachnid Quarter of Naxxramas, as part of the Grand Widow Faerlina encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54095,
@@ -2539,7 +2518,7 @@ NS.RegisterNamedMob(16506, {
 -- === END: 16506 ===
 
 -- === ENTRY: 16297 ===
--- generated: cadee433e685
+-- generated: fec28d2eebc2
 NS.RegisterNamedMob(16297, {
     name = "Mutated Grub",
     subtitle = "Carrion grub",
@@ -2552,7 +2531,6 @@ NS.RegisterNamedMob(16297, {
         { "Location", "Plague Quarter, Naxxramas" },
     },
     summary = [=[Mutated Grubs are carrion grubs found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slime Burst",
@@ -2573,7 +2551,7 @@ NS.RegisterNamedMob(16297, {
 -- === END: 16297 ===
 
 -- === ENTRY: 16505 ===
--- generated: 69793681a5cf
+-- generated: 8a6eb8806277
 NS.RegisterNamedMob(16505, {
     name = "Naxxramas Follower",
     subtitle = "Human · Cult of the Damned",
@@ -2590,7 +2568,6 @@ NS.RegisterNamedMob(16505, {
     summary = [=[
         Naxxramas Followers are humans found in Naxxramas, as part of the Grand Widow Faerlina encounter in 25-player mode. They are best killed as soon as possible.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56107,
@@ -2995,7 +2972,7 @@ NS.RegisterNamedMob("noth_the_plaguebringer", {
 -- === END: noth_the_plaguebringer ===
 
 -- === ENTRY: 16983 ===
--- generated: c94f85d9fa87
+-- generated: 834e9003218e
 NS.RegisterNamedMob(16983, {
     name = "Plagued Champion",
     subtitle = "Skeleton · Scourge",
@@ -3010,7 +2987,6 @@ NS.RegisterNamedMob(16983, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Champions are skeletons located in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32736,
@@ -3195,7 +3171,7 @@ NS.RegisterNamedMob(15989, {
 -- === END: 15989 ===
 
 -- === ENTRY: 16154 ===
--- generated: f7b97a33c174
+-- generated: 7e3f207ad00e
 NS.RegisterNamedMob(16154, {
     name = "Risen Squire",
     subtitle = "Undead · Scourge",
@@ -3210,7 +3186,6 @@ NS.RegisterNamedMob(16154, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Squires are found in the Military Quarter of Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55318,
@@ -3224,7 +3199,7 @@ NS.RegisterNamedMob(16154, {
 -- === END: 16154 ===
 
 -- === ENTRY: 16447 ===
--- generated: 8fea8b5e95df
+-- generated: bf8ea5e5eb7f
 NS.RegisterNamedMob(16447, {
     name = "Plagued Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -3239,7 +3214,6 @@ NS.RegisterNamedMob(16447, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Ghouls are ghouls found in the Outer Ring of Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55876,
@@ -3528,7 +3502,7 @@ NS.RegisterNamedMob(16061, {
 -- === END: 16061 ===
 
 -- === ENTRY: 16984 ===
--- generated: 7da6636e82e7
+-- generated: f04daf42f251
 NS.RegisterNamedMob(16984, {
     name = "Plagued Warrior",
     subtitle = "Skeleton · Scourge",
@@ -3543,7 +3517,6 @@ NS.RegisterNamedMob(16984, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Warriors are skeletons found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -3557,7 +3530,7 @@ NS.RegisterNamedMob(16984, {
 -- === END: 16984 ===
 
 -- === ENTRY: 16034 ===
--- generated: 4f43e99cf53f
+-- generated: e05c504fd3fb
 NS.RegisterNamedMob(16034, {
     name = "Plague Beast",
     subtitle = "Scourge",
@@ -3570,7 +3543,6 @@ NS.RegisterNamedMob(16034, {
         { "Status", "Killable" },
     },
     summary = [=[Plague Beasts are plague eruptors found in Naxxramas. In the version, they're bog beasts instead.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 30110,
@@ -3601,7 +3573,7 @@ NS.RegisterNamedMob(16034, {
 -- === END: 16034 ===
 
 -- === ENTRY: 16017 ===
--- generated: cf974aef2f22
+-- generated: d6f55e0991b9
 NS.RegisterNamedMob(16017, {
     name = "Patchwork Golem",
     subtitle = "Abomination · Scourge",
@@ -3616,7 +3588,6 @@ NS.RegisterNamedMob(16017, {
         { "Status", "Killable" },
     },
     summary = [=[Patchwork Golems are abominations located in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27794,
@@ -3655,7 +3626,7 @@ NS.RegisterNamedMob(16017, {
 -- === END: 16017 ===
 
 -- === ENTRY: 16243 ===
--- generated: 79ff8d49a3fa
+-- generated: 2e73cd771eff
 NS.RegisterNamedMob(16243, {
     name = "Plague Slime",
     subtitle = "Ooze",
@@ -3668,7 +3639,6 @@ NS.RegisterNamedMob(16243, {
         { "Location", "Plague Quarter, Naxxramas" },
     },
     summary = [=[Plague Slimes are oozes found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Plague Slime (Black)",
@@ -3693,7 +3663,7 @@ NS.RegisterNamedMob(16243, {
 -- === END: 16243 ===
 
 -- === ENTRY: 16037 ===
--- generated: 1fdd95f2b71f
+-- generated: c2b8234715bd
 NS.RegisterNamedMob(16037, {
     name = "Plagued Bat",
     subtitle = "Bat",
@@ -3706,7 +3676,6 @@ NS.RegisterNamedMob(16037, {
         { "Location", "Naxxramas" },
     },
     summary = [=[Plagued Bats are elite bats found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54772,
@@ -3748,7 +3717,7 @@ NS.RegisterNamedMob(16982, {
 -- === END: 16982 ===
 
 -- === ENTRY: 16286 ===
--- generated: 0cdb8489bc17
+-- generated: ace624cbaf10
 NS.RegisterNamedMob(16286, {
     name = "Spore (Naxxramas)",
     subtitle = "Spore",
@@ -3762,7 +3731,6 @@ NS.RegisterNamedMob(16286, {
         { "Status", "Killable" },
     },
     summary = [=[Spores are large bacterial elementals that appear during the fight with Loatheb in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29232,
@@ -3785,7 +3753,7 @@ NS.RegisterNamedMob(16286, {
 -- === END: 16286 ===
 
 -- === ENTRY: 16427 ===
--- generated: 87a2cea92ac1
+-- generated: 3f11fb74e7a0
 NS.RegisterNamedMob(16427, {
     name = "Soldier of the Frozen Wastes",
     subtitle = "Skeleton · Scourge",
@@ -3800,7 +3768,6 @@ NS.RegisterNamedMob(16427, {
         { "Status", "Killable" },
     },
     summary = [=[Soldiers of the Frozen Wastes are skeletons summoned during the Kel'Thuzad encounter in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Blast",
@@ -3815,7 +3782,7 @@ NS.RegisterNamedMob(16427, {
 -- === END: 16427 ===
 
 -- === ENTRY: 16149 ===
--- generated: 6bfc17379a5d
+-- generated: be519f9e00ec
 NS.RegisterNamedMob(16149, {
     name = "Spectral Horse",
     subtitle = "Deathcharger · Scourge",
@@ -3830,7 +3797,6 @@ NS.RegisterNamedMob(16149, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Horses are deathchargers located in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27993,
@@ -3846,7 +3812,7 @@ NS.RegisterNamedMob(16149, {
 -- === END: 16149 ===
 
 -- === ENTRY: 16193 ===
--- generated: b0d7a57d5df3
+-- generated: b16aa48d980f
 NS.RegisterNamedMob(16193, {
     name = "Skeletal Smith",
     subtitle = "Skeleton · Scourge",
@@ -3861,7 +3827,6 @@ NS.RegisterNamedMob(16193, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Smiths are skeletons located in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33661,
@@ -3887,7 +3852,7 @@ NS.RegisterNamedMob(16193, {
 -- === END: 16193 ===
 
 -- === ENTRY: 16022 ===
--- generated: d69e1893f085
+-- generated: 2c0de6dfd27e
 NS.RegisterNamedMob(16022, {
     name = "Surgical Assistant",
     subtitle = "Undead gnome · Scourge",
@@ -3902,7 +3867,6 @@ NS.RegisterNamedMob(16022, {
         { "Status", "Killable" },
     },
     summary = [=[Surgical Assistants are leper gnomes who are in the service of the Scourge in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54339,
@@ -3929,7 +3893,7 @@ NS.RegisterNamedMob(16022, {
 -- === END: 16022 ===
 
 -- === ENTRY: 16429 ===
--- generated: d00020d0e019
+-- generated: 014c8ed91346
 NS.RegisterNamedMob(16429, {
     name = "Soul Weaver",
     subtitle = "Banshee · Scourge",
@@ -3944,7 +3908,6 @@ NS.RegisterNamedMob(16429, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Weavers are banshees summoned during the Kel'Thuzad encounter in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wail of Souls",
@@ -3957,7 +3920,7 @@ NS.RegisterNamedMob(16429, {
 -- === END: 16429 ===
 
 -- === ENTRY: 16127 ===
--- generated: 8d7ca2ebdd3e
+-- generated: f969b4dc489e
 NS.RegisterNamedMob(16127, {
     name = "Spectral Trainee",
     subtitle = "Wraith · Scourge",
@@ -3972,7 +3935,6 @@ NS.RegisterNamedMob(16127, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Trainees are wraiths located in Naxxramas. They are a part of the Gothik encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56407,
@@ -3993,7 +3955,7 @@ NS.RegisterNamedMob(16127, {
 -- === END: 16127 ===
 
 -- === ENTRY: 16148 ===
--- generated: e47efed6bb8b
+-- generated: 46181f3be3dd
 NS.RegisterNamedMob(16148, {
     name = "Spectral Death Knight",
     subtitle = "Human · Scourge",
@@ -4008,7 +3970,6 @@ NS.RegisterNamedMob(16148, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Death Knights are humans located in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 56408,
@@ -4056,7 +4017,7 @@ NS.RegisterNamedMob(30071, {
 -- === END: 30071 ===
 
 -- === ENTRY: 15979 ===
--- generated: a3713c857b77
+-- generated: d106a669b843
 NS.RegisterNamedMob(15979, {
     name = "Tomb Horror",
     subtitle = "Crypt fiend · Scourge",
@@ -4071,7 +4032,6 @@ NS.RegisterNamedMob(15979, {
         { "Status", "Killable" },
     },
     summary = [=[Tomb Horrors are crypt fiends located in the Arachnid Quarter in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crypt Scarabs",
@@ -4096,7 +4056,7 @@ NS.RegisterNamedMob(15979, {
 -- === END: 15979 ===
 
 -- === ENTRY: 16029 ===
--- generated: 20e4b422a036
+-- generated: e2480b2bf81b
 NS.RegisterNamedMob(16029, {
     name = "Sludge Belcher",
     subtitle = "Abomination · Scourge",
@@ -4111,7 +4071,6 @@ NS.RegisterNamedMob(16029, {
         { "Status", "Killable" },
     },
     summary = [=[Sludge Belchers are abominations found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27891,
@@ -4137,7 +4096,7 @@ NS.RegisterNamedMob(16029, {
 -- === END: 16029 ===
 
 -- === ENTRY: 16025 ===
--- generated: 5310c10db868
+-- generated: f60a57b81ba9
 NS.RegisterNamedMob(16025, {
     name = "Stitched Giant",
     subtitle = "Flesh giant · Scourge",
@@ -4152,7 +4111,6 @@ NS.RegisterNamedMob(16025, {
         { "Status", "Killable" },
     },
     summary = [=[Stitched Giants are flesh giants found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28405,
@@ -4173,7 +4131,7 @@ NS.RegisterNamedMob(16025, {
 -- === END: 16025 ===
 
 -- === ENTRY: 16150 ===
--- generated: 30558d8d4e0b
+-- generated: fba44da728e2
 NS.RegisterNamedMob(16150, {
     name = "Spectral Rider",
     subtitle = "Human · Scourge",
@@ -4188,7 +4146,6 @@ NS.RegisterNamedMob(16150, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Riders are humans located in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 27994,
@@ -4214,7 +4171,7 @@ NS.RegisterNamedMob(16150, {
 -- === END: 16150 ===
 
 -- === ENTRY: 16375 ===
--- generated: 1cbdfcd8c0e4
+-- generated: 1bddb7e5d393
 NS.RegisterNamedMob(16375, {
     name = "Sewage Slime",
     subtitle = "Ooze",
@@ -4228,7 +4185,6 @@ NS.RegisterNamedMob(16375, {
         { "Status", "Killable" },
     },
     summary = [=[Sewage Slimes are oozelings found at the Construct Quarter in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28156,
@@ -4253,7 +4209,7 @@ NS.RegisterNamedMob(16375, {
 -- === END: 16375 ===
 
 -- === ENTRY: 16164 ===
--- generated: 6b1192af4a42
+-- generated: aeeb229abe33
 NS.RegisterNamedMob(16164, {
     name = "Shade of Naxxramas",
     subtitle = "Shade · Scourge",
@@ -4268,7 +4224,6 @@ NS.RegisterNamedMob(16164, {
         { "Status", "Killable" },
     },
     summary = [=[Shade of Naxxramas are shades found in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28383,
@@ -4295,7 +4250,7 @@ NS.RegisterNamedMob(16164, {
 -- === END: 16164 ===
 
 -- === ENTRY: 15976 ===
--- generated: c8a63a42b30e
+-- generated: 56a518dea7a8
 NS.RegisterNamedMob(15976, {
     name = "Venom Stalker",
     subtitle = "Spider",
@@ -4308,7 +4263,6 @@ NS.RegisterNamedMob(15976, {
         { "Location", "Arachnid Quarter, Naxxramas" },
     },
     summary = [=[Venom Stalkers are spiders found in the Arachnid Quarter in Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 53809,
@@ -4324,7 +4278,7 @@ NS.RegisterNamedMob(15976, {
 -- === END: 15976 ===
 
 -- === ENTRY: 16125 ===
--- generated: be129d4db57a
+-- generated: bca87d13bc59
 NS.RegisterNamedMob(16125, {
     name = "Unrelenting Death Knight",
     subtitle = "Human · Scourge",
@@ -4341,7 +4295,6 @@ NS.RegisterNamedMob(16125, {
     summary = [=[
         Unrelenting Death Knights are humans located in Naxxramas. They summon Spectral Trainees and Spectral Death Knights.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Mark",
@@ -4509,7 +4462,7 @@ NS.RegisterNamedMob(16126, {
 -- === END: 16126 ===
 
 -- === ENTRY: 30085 ===
--- generated: fb31becfbbec
+-- generated: 6670a3048f83
 NS.RegisterNamedMob(30085, {
     name = "Vigilant Shade",
     subtitle = "Shade · Scourge",
@@ -4524,7 +4477,6 @@ NS.RegisterNamedMob(30085, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Shades are shades found patrolling the Outer Ring of Naxxramas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Invisibility",
@@ -4549,7 +4501,7 @@ NS.RegisterNamedMob(30085, {
 -- === END: 30085 ===
 
 -- === ENTRY: 16428 ===
--- generated: 50c5edfa5e8e
+-- generated: 382e018e842f
 NS.RegisterNamedMob(16428, {
     name = "Unstoppable Abomination",
     subtitle = "Abomination · Scourge",
@@ -4567,7 +4519,6 @@ NS.RegisterNamedMob(16428, {
     summary = [=[
         Unstoppable Abominations are abominations summoned in Kel'Thuzad's Chamber during the Kel'Thuzad encounter of Naxxramas. This mob is also for the achievement Just Can't Get Enough (10 player)/Just Can't Get Enough (25 player).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frenzy",

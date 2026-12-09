@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 17906 ===
--- generated: b17351bd64f0
+-- generated: e57a90b8ad6f
 NS.RegisterNamedMob(17906, {
     name = "Gargoyle (Hyjal Summit)",
     subtitle = "Gargoyle · Scourge, Burning Legion",
@@ -23,7 +23,6 @@ NS.RegisterNamedMob(17906, {
 
         The Gargoyles will start in the air, out of melee range. However, if they aggro someone and that person goes out of Gargoyle Strike range, they will land and follow by ground and remain grounded. They can be shackled, trapped, or feared.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31664,
@@ -37,7 +36,7 @@ NS.RegisterNamedMob(17906, {
 -- === END: 17906 ===
 
 -- === ENTRY: 17897 ===
--- generated: 55af8b52e9cb
+-- generated: 3a3bc065e7ef
 NS.RegisterNamedMob(17897, {
     name = "Crypt Fiend (Hyjal Summit)",
     subtitle = "Crypt fiend",
@@ -50,7 +49,6 @@ NS.RegisterNamedMob(17897, {
         { "Location", "Battle for Mount Hyjal" },
     },
     summary = [=[Crypt Fiends can be found in the Battle for Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Web",
@@ -63,7 +61,7 @@ NS.RegisterNamedMob(17897, {
 -- === END: 17897 ===
 
 -- === ENTRY: 17899 ===
--- generated: 9ff033239431
+-- generated: 7db483568a41
 NS.RegisterNamedMob(17899, {
     name = "Shadowy Necromancer",
     subtitle = "Human · Cult of the Damned, Burning Legion",
@@ -78,7 +76,6 @@ NS.RegisterNamedMob(17899, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowy Necromancers can be found in the Battle for Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31617,
@@ -116,7 +113,7 @@ NS.RegisterNamedMob(17899, {
 -- === END: 17899 ===
 
 -- === ENTRY: 17898 ===
--- generated: c86d73b4fa28
+-- generated: 9f69d78d9dd8
 NS.RegisterNamedMob(17898, {
     name = "Abomination (Hyjal Summit)",
     subtitle = "Abomination · Scourge",
@@ -131,7 +128,6 @@ NS.RegisterNamedMob(17898, {
         { "Status", "Killable" },
     },
     summary = [=[Abominations can be found in the Battle for Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31607,
@@ -169,7 +165,7 @@ NS.RegisterNamedMob(17903, {
 -- === END: 17903 ===
 
 -- === ENTRY: 17895 ===
--- generated: c8199d92461c
+-- generated: 609c4723707c
 NS.RegisterNamedMob(17895, {
     name = "Ghoul (Hyjal Summit)",
     subtitle = "Ghoul · Scourge, Burning Legion",
@@ -184,7 +180,6 @@ NS.RegisterNamedMob(17895, {
         { "Status", "Killable" },
     },
     summary = [=[Ghouls can be found in the Battle for Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31537,
@@ -205,7 +200,7 @@ NS.RegisterNamedMob(17895, {
 -- === END: 17895 ===
 
 -- === ENTRY: 17767 ===
--- generated: f03ac5f1ceef
+-- generated: bf40a6b2fcc6
 NS.RegisterNamedMob(17767, {
     name = "Rage Winterchill (tactics)",
     subtitle = "Lich · Burning Legion, Scourge",
@@ -222,7 +217,6 @@ NS.RegisterNamedMob(17767, {
     summary = [=[
         Rage Winterchill is the first boss of the Caverns of Time raid, Battle of Mount Hyjal. The fight is a DPS race.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee",
@@ -302,7 +296,7 @@ NS.RegisterNamedMob(17767, {
 -- === END: 17767 ===
 
 -- === ENTRY: 17818 ===
--- generated: 86459b9241f5
+-- generated: a646869010a4
 NS.RegisterNamedMob(17818, {
     name = "Towering Infernal",
     subtitle = "Infernal",
@@ -316,7 +310,6 @@ NS.RegisterNamedMob(17818, {
         { "Status", "Killable" },
     },
     summary = [=[Towering Infernals are summoned during the fight with Anetheron.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31302,
@@ -330,7 +323,7 @@ NS.RegisterNamedMob(17818, {
 -- === END: 17818 ===
 
 -- === ENTRY: 17864 ===
--- generated: a8b0fbae3e45
+-- generated: 8c4350d05b21
 NS.RegisterNamedMob(17864, {
     name = "Lesser Doomguard",
     subtitle = "Doomguard · Burning Legion",
@@ -345,7 +338,6 @@ NS.RegisterNamedMob(17864, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Doomguard are doomguard located in Hyjal Summit. They are summoned by Azgalor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31406,
@@ -386,7 +378,7 @@ NS.RegisterNamedMob(17902, {
 -- === END: 17902 ===
 
 -- === ENTRY: 17908 ===
--- generated: c366afe0ca43
+-- generated: 5b5681e39ad3
 NS.RegisterNamedMob(17908, {
     name = "Giant Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -401,7 +393,6 @@ NS.RegisterNamedMob(17908, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Infernals can be found in the Battle for Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31724,
@@ -415,7 +406,7 @@ NS.RegisterNamedMob(17908, {
 -- === END: 17908 ===
 
 -- === ENTRY: 17907 ===
--- generated: 8181cf49b7b7
+-- generated: 7fb37213538d
 NS.RegisterNamedMob(17907, {
     name = "Frost Wyrm (Hyjal Summit)",
     subtitle = "Frost wyrm",
@@ -432,7 +423,6 @@ NS.RegisterNamedMob(17907, {
 
         Frost Wyrms do not immediately appear during waves. Instead, they succeed an initial group of Gargoyles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Breath",
@@ -447,7 +437,7 @@ NS.RegisterNamedMob(17907, {
 -- === END: 17907 ===
 
 -- === ENTRY: 17968 ===
--- generated: e1b094b62dac
+-- generated: c0cde7c79cc2
 NS.RegisterNamedMob(17968, {
     name = "Archimonde (tactics)",
     subtitle = "Eredar · Burning Legion",
@@ -464,7 +454,6 @@ NS.RegisterNamedMob(17968, {
     summary = [=[
         Archimonde is the final boss in the Battle for Mount Hyjal. The fight is a major battle for survival; even a single player's death can easily result in a wipe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32014,
@@ -636,7 +625,7 @@ NS.RegisterNamedMob(17968, {
 -- === END: 17968 ===
 
 -- === ENTRY: 17916 ===
--- generated: 70fd5ca27d6b
+-- generated: 3b963a953fe8
 NS.RegisterNamedMob(17916, {
     name = "Fel Stalker (Hyjal Summit)",
     subtitle = "Felhound",
@@ -650,7 +639,6 @@ NS.RegisterNamedMob(17916, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Stalkers can be found in Hyjal Summit.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31729,
@@ -773,7 +761,7 @@ NS.RegisterNamedMob(17842, {
 -- === END: 17842 ===
 
 -- === ENTRY: 17888 ===
--- generated: 27155eca9bfe
+-- generated: 59c7bf5197de
 NS.RegisterNamedMob(17888, {
     name = "Kaz'rogal",
     subtitle = "Doomlord · Burning Legion",
@@ -788,7 +776,6 @@ NS.RegisterNamedMob(17888, {
         { "Status", "Defeatable" },
     },
     summary = [=[The third boss in the Battle for Mount Hyjal, Kaz'rogal is a rather tough DPS race.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee",
@@ -885,7 +872,7 @@ NS.RegisterNamedMob(17888, {
 -- === END: 17888 ===
 
 -- === ENTRY: 17905 ===
--- generated: 7a1dd739db52
+-- generated: 0a15dfa34ae3
 NS.RegisterNamedMob(17905, {
     name = "Banshee (Hyjal Summit)",
     subtitle = "Banshee · Scourge, Burning Legion",
@@ -900,7 +887,6 @@ NS.RegisterNamedMob(17905, {
         { "Status", "Killable" },
     },
     summary = [=[Banshees can be found in the Battle for Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31662,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 209333 ===
--- generated: 0e5025e09da2
+-- generated: 9856aa88418d
 NS.RegisterNamedMob(209333, {
     name = "Gnarlroot (tactics)",
     subtitle = "Named Creature",
@@ -16,7 +16,6 @@ NS.RegisterNamedMob(209333, {
         { "Status", "Killable" },
     },
     summary = [=[Gnarlroot is a boss in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 421898,
@@ -243,7 +242,7 @@ NS.RegisterNamedMob(209333, {
 -- === END: 209333 ===
 
 -- === ENTRY: 200926 ===
--- generated: 42ec023faa24
+-- generated: 70ce544ce77a
 NS.RegisterNamedMob(200926, {
     name = "Igira the Cruel",
     subtitle = "Djaradin",
@@ -257,7 +256,6 @@ NS.RegisterNamedMob(200926, {
         { "Status", "Killable" },
     },
     summary = [=[Igira the Cruel is a boss in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 423108,
@@ -444,7 +442,7 @@ NS.RegisterNamedMob(200926, {
 -- === END: 200926 ===
 
 -- === ENTRY: 208363 ===
--- generated: 93d06f189144
+-- generated: 4b50247ece71
 NS.RegisterNamedMob(208363, {
     name = "Council of Dreams",
     subtitle = "Named Creature",
@@ -455,7 +453,6 @@ NS.RegisterNamedMob(208363, {
         { "Status", "Defeatable" },
     },
     summary = [=[Council of Dreams is a boss in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425389,
@@ -662,7 +659,7 @@ NS.RegisterNamedMob(208363, {
 -- === END: 208363 ===
 
 -- === ENTRY: 206172 ===
--- generated: 04fb073f8823
+-- generated: f5c994db0dbe
 NS.RegisterNamedMob(206172, {
     name = "Nymue",
     subtitle = "Named Creature",
@@ -674,7 +671,6 @@ NS.RegisterNamedMob(206172, {
         { "Status", "Killable" },
     },
     summary = [=[Nymue, Weaver of the Cycle is a boss in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418423,
@@ -934,7 +930,7 @@ NS.RegisterNamedMob(206172, {
 -- === END: 206172 ===
 
 -- === ENTRY: 204931 ===
--- generated: 085f5b91ce24
+-- generated: a93ebb28fee5
 NS.RegisterNamedMob(204931, {
     name = "Fyrakk the Blazing",
     subtitle = "Proto-dragon",
@@ -950,7 +946,6 @@ NS.RegisterNamedMob(204931, {
     summary = [=[
         Fyrakk the Blazing is the final boss in Amirdrassil, the Dream's Hope and the last boss of World of Warcraft: Dragonflight. Having lost sight of the Incarnates' original mission, Fyrakk now seeks to use the corrupting power of shadowflame to twist Amirdrassil to burn Azeroth to ash and remake it in his own horrifying image. During the battle, the spirits of the Kaldorei within Amirdrassil's seed, killed during the Fourth War and rescued from the Maw, fight to resist Fyrakk's foul influence.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425346,
@@ -1577,7 +1572,7 @@ NS.RegisterNamedMob(204931, {
 -- === END: 204931 ===
 
 -- === ENTRY: 208445 ===
--- generated: d4a4127a0ee7
+-- generated: c3b7b0a36faa
 NS.RegisterNamedMob(208445, {
     name = "Larodar, Keeper of the Flame",
     subtitle = "Keeper of the Grove",
@@ -1591,7 +1586,6 @@ NS.RegisterNamedMob(208445, {
         { "Status", "Killable" },
     },
     summary = [=[Larodar, Keeper of the Flame is a boss in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425889,
@@ -1849,7 +1843,7 @@ NS.RegisterNamedMob(208445, {
 -- === END: 208445 ===
 
 -- === ENTRY: 210423 ===
--- generated: 5af95cf1e53b
+-- generated: 50b61651f265
 NS.RegisterNamedMob(210423, {
     name = "Keeper of the Dream",
     subtitle = "Keeper of the grove",
@@ -1865,7 +1859,6 @@ NS.RegisterNamedMob(210423, {
     summary = [=[
         Keepers of the Dream are Keepers of the grove located in the Verdant Terrace in Amirdrassil, the Dream's Hope.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428077,
@@ -1911,7 +1904,7 @@ NS.RegisterNamedMob(210423, {
 -- === END: 210423 ===
 
 -- === ENTRY: 210150 ===
--- generated: d108fb0629a3
+-- generated: f6e2acd4d360
 NS.RegisterNamedMob(210150, {
     name = "Flametouched Enforcer",
     subtitle = "Night elf · Druids of the Flame",
@@ -1929,7 +1922,6 @@ NS.RegisterNamedMob(210150, {
     summary = [=[
         Flametouched Enforcers are night elves located in the Wellspring Atrium in Amirdrassil, the Dream's Hope.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424646,
@@ -1943,7 +1935,7 @@ NS.RegisterNamedMob(210150, {
 -- === END: 210150 ===
 
 -- === ENTRY: 210147 ===
--- generated: 9879a19a2cc0
+-- generated: 53e017b2b012
 NS.RegisterNamedMob(210147, {
     name = "Harbinger of Incineration",
     subtitle = "Night elf · Druids of the Flame",
@@ -1960,7 +1952,6 @@ NS.RegisterNamedMob(210147, {
     summary = [=[
         Harbingers of Incineration are night elves located in the Wellspring Atrium in Amirdrassil, the Dream's Hope.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424771,
@@ -1989,7 +1980,7 @@ NS.RegisterNamedMob(210147, {
 -- === END: 210147 ===
 
 -- === ENTRY: 213696 ===
--- generated: 899d6b772df4
+-- generated: c609771d1714
 NS.RegisterNamedMob(213696, {
     name = "Molten Scorpid",
     subtitle = "Flame scorpion",
@@ -2003,7 +1994,6 @@ NS.RegisterNamedMob(213696, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Scorpids are flame scorpions located in the Scorched Hall in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428345,
@@ -2019,7 +2009,7 @@ NS.RegisterNamedMob(213696, {
 -- === END: 213696 ===
 
 -- === ENTRY: 210290 ===
--- generated: 4021d1d85ab9
+-- generated: fd008f708f5e
 NS.RegisterNamedMob(210290, {
     name = "Firelands Flameguard",
     subtitle = "Fire elemental",
@@ -2035,7 +2025,6 @@ NS.RegisterNamedMob(210290, {
     summary = [=[
         Firelands Flameguards are fire elementals located in the Scorched Hall in Amirdrassil, the Dream's Hope.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425381,
@@ -2051,7 +2040,7 @@ NS.RegisterNamedMob(210290, {
 -- === END: 210290 ===
 
 -- === ENTRY: 210295 ===
--- generated: 7c040c37e62c
+-- generated: 4bdb68f78464
 NS.RegisterNamedMob(210295, {
     name = "Flamewaker Infernoguard",
     subtitle = "Flamewaker",
@@ -2067,7 +2056,6 @@ NS.RegisterNamedMob(210295, {
     summary = [=[
         Flamewaker Infernoguards are flamewakers located in the Scorched Hall in Amirdrassil, the Dream's Hope.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425392,
@@ -2096,7 +2084,7 @@ NS.RegisterNamedMob(210295, {
 -- === END: 210295 ===
 
 -- === ENTRY: 210288 ===
--- generated: 5e2af6a18f8f
+-- generated: 593c098328c4
 NS.RegisterNamedMob(210288, {
     name = "Ancient Core Hound (Amirdrassil, the Dream's Hope)",
     subtitle = "Core hound",
@@ -2111,7 +2099,6 @@ NS.RegisterNamedMob(210288, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Core Hounds are core hounds located in the Scorched Hall in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425107,
@@ -2141,7 +2128,7 @@ NS.RegisterNamedMob(210288, {
 -- === END: 210288 ===
 
 -- === ENTRY: 211339 ===
--- generated: 4a0ff14d8255
+-- generated: 5d1ad5c546af
 NS.RegisterNamedMob(211339, {
     name = "Dream Seedling",
     subtitle = "Podling",
@@ -2155,7 +2142,6 @@ NS.RegisterNamedMob(211339, {
         { "Status", "Killable" },
     },
     summary = [=[Dream Seedlings are podlings located in Verdant Terrace in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 426574,
@@ -2176,7 +2162,7 @@ NS.RegisterNamedMob(211339, {
 -- === END: 211339 ===
 
 -- === ENTRY: 208365 ===
--- generated: ed372192a719
+-- generated: d229994e3133
 NS.RegisterNamedMob(208365, {
     name = "Aerwynn",
     subtitle = "Dryad",
@@ -2190,7 +2176,6 @@ NS.RegisterNamedMob(208365, {
         { "Status", "Killable" },
     },
     summary = [=[Aerwynn is a dryad located in Sylvan Conservatory in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 421292,
@@ -2243,7 +2228,7 @@ NS.RegisterNamedMob(208365, {
 -- === END: 208365 ===
 
 -- === ENTRY: 214075 ===
--- generated: 37a109497f9f
+-- generated: f8062a5b5354
 NS.RegisterNamedMob(214075, {
     name = "Cycle Warden",
     subtitle = "Ancient",
@@ -2260,7 +2245,6 @@ NS.RegisterNamedMob(214075, {
     summary = [=[
         Cycle Wardens ancients located in the Dream's Tapestry in Amirdrassil, the Dream's Hope. More are summoned by Nymue when fighting her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428983,
@@ -2295,7 +2279,7 @@ NS.RegisterNamedMob(214075, {
 -- === END: 214075 ===
 
 -- === ENTRY: 210293 ===
--- generated: 3479f1788778
+-- generated: cfa960ceded0
 NS.RegisterNamedMob(210293, {
     name = "Firelands Destroyer",
     subtitle = "Molten Giant",
@@ -2311,7 +2295,6 @@ NS.RegisterNamedMob(210293, {
     summary = [=[
         Firelands Destroyers are molten giants located in the Scorched Hall in Amirdrassil, the Dream's Hope.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 428358,
@@ -2334,7 +2317,7 @@ NS.RegisterNamedMob(210293, {
 -- === END: 210293 ===
 
 -- === ENTRY: 210294 ===
--- generated: d6e0a48c47bf
+-- generated: 7c41f9fd307c
 NS.RegisterNamedMob(210294, {
     name = "Flamespreader",
     subtitle = "Grell",
@@ -2348,7 +2331,6 @@ NS.RegisterNamedMob(210294, {
         { "Status", "Killable" },
     },
     summary = [=[Flamespreaders are grells located in the Pit of Volcoross in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425379,
@@ -2362,7 +2344,7 @@ NS.RegisterNamedMob(210294, {
 -- === END: 210294 ===
 
 -- === ENTRY: tindral_sageswift ===
--- generated: 53589865f7b6
+-- generated: 93625e557398
 NS.RegisterNamedMob("tindral_sageswift", {
     name = "Tindral Sageswift",
     subtitle = "Night elf · Druids of the Flame",
@@ -2377,7 +2359,6 @@ NS.RegisterNamedMob("tindral_sageswift", {
         { "Status", "Killable" },
     },
     summary = [=[Tindral Sageswift is a boss in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 424495,
@@ -2984,7 +2965,7 @@ NS.RegisterNamedMob("tindral_sageswift", {
 -- === END: tindral_sageswift ===
 
 -- === ENTRY: 200927 ===
--- generated: eceec90629f5
+-- generated: 07991c064a6e
 NS.RegisterNamedMob(200927, {
     name = "Smolderon (tactics)",
     subtitle = "Fire elemental",
@@ -2998,7 +2979,6 @@ NS.RegisterNamedMob(200927, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderon is a boss in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 421343,
@@ -3218,7 +3198,7 @@ NS.RegisterNamedMob(200927, {
 -- === END: 200927 ===
 
 -- === ENTRY: 208478 ===
--- generated: c31797c8cc2f
+-- generated: f6f98d22b6d0
 NS.RegisterNamedMob(208478, {
     name = "Volcoross",
     subtitle = "Magma serpent",
@@ -3232,7 +3212,6 @@ NS.RegisterNamedMob(208478, {
         { "Status", "Killable" },
     },
     summary = [=[Volcoross is a boss in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 420934,
@@ -3395,7 +3374,7 @@ NS.RegisterNamedMob(208478, {
 -- === END: 208478 ===
 
 -- === ENTRY: 210437 ===
--- generated: d09ddbdab661
+-- generated: 15738fb0a766
 NS.RegisterNamedMob(210437, {
     name = "Verdant Boughwalker",
     subtitle = "Treant",
@@ -3410,7 +3389,6 @@ NS.RegisterNamedMob(210437, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Boughwalkers are treants located in the Verdant Terrace in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425970,
@@ -3424,7 +3402,7 @@ NS.RegisterNamedMob(210437, {
 -- === END: 210437 ===
 
 -- === ENTRY: 210172 ===
--- generated: 6a2956d27e48
+-- generated: bbdeae7f715f
 NS.RegisterNamedMob(210172, {
     name = "Zaqali Juggernaut",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -3439,7 +3417,6 @@ NS.RegisterNamedMob(210172, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Juggernauts are djaradin located in the Wellspring Atrium in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425149,
@@ -3460,7 +3437,7 @@ NS.RegisterNamedMob(210172, {
 -- === END: 210172 ===
 
 -- === ENTRY: 210173 ===
--- generated: 2561b53133eb
+-- generated: d3aff14d5dbf
 NS.RegisterNamedMob(210173, {
     name = "Zaqali Steelshaper",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -3475,7 +3452,6 @@ NS.RegisterNamedMob(210173, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Steelshapers are djaradin located in the Wellspring Atrium in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425062,
@@ -3496,7 +3472,7 @@ NS.RegisterNamedMob(210173, {
 -- === END: 210173 ===
 
 -- === ENTRY: 210170 ===
--- generated: a23cbbd5fb4e
+-- generated: e3faf76ab5c3
 NS.RegisterNamedMob(210170, {
     name = "Zaqali Flamemancer",
     subtitle = "Djaradin · Zaqali tribe, Primalists",
@@ -3512,7 +3488,6 @@ NS.RegisterNamedMob(210170, {
         { "Status", "Killable" },
     },
     summary = [=[Zaqali Flamemancers are djaradin located in the Wellspring Atrium in Amirdrassil, the Dream's Hope.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425300,
@@ -3528,7 +3503,7 @@ NS.RegisterNamedMob(210170, {
 -- === END: 210170 ===
 
 -- === ENTRY: 208367 ===
--- generated: 49dd0f200fab
+-- generated: 305f7e92e0f0
 NS.RegisterNamedMob(208367, {
     name = "Pip (faerie dragon)",
     subtitle = "Faerie dragon",
@@ -3544,7 +3519,6 @@ NS.RegisterNamedMob(208367, {
     summary = [=[
         Pip is a faerie dragon located in the Sylvan Conservatory in Amirdrassil, the Dream's Hope. He is a member of the Council of Dreams.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 421029,
@@ -3617,7 +3591,7 @@ NS.RegisterNamedMob(208367, {
 -- === END: 208367 ===
 
 -- === ENTRY: 210507 ===
--- generated: af25206ff9fa
+-- generated: e9f91f9c6437
 NS.RegisterNamedMob(210507, {
     name = "Stalwart Bristlebruin",
     subtitle = "Bristlebruin",
@@ -3633,7 +3607,6 @@ NS.RegisterNamedMob(210507, {
     summary = [=[
         Stalwart Bristlebruins are two bristlebruins summoned by Urctos upon entering the Sylvan Conservatory in Amirdrassil, the Dream's Hope.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 427581,
@@ -3666,7 +3639,7 @@ NS.RegisterNamedMob(210507, {
 -- === END: 210507 ===
 
 -- === ENTRY: 210231 ===
--- generated: 465240a12738
+-- generated: bde0465b6b7c
 NS.RegisterNamedMob(210231, {
     name = "Tainted Lasher",
     subtitle = "Lasher",
@@ -3682,7 +3655,6 @@ NS.RegisterNamedMob(210231, {
     summary = [=[
         Tainted Lashers are lashers summoned by Gnarlroot in the Wellspring Atrium in Amirdrassil, the Dream's Hope.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422053,
@@ -3717,7 +3689,7 @@ NS.RegisterNamedMob(210231, {
 -- === END: 210231 ===
 
 -- === ENTRY: 211904 ===
--- generated: b22cf98e81bf
+-- generated: 8ee8d9f440c1
 NS.RegisterNamedMob(211904, {
     name = "Tainted Treant",
     subtitle = "Corrupted treant",
@@ -3733,7 +3705,6 @@ NS.RegisterNamedMob(211904, {
     summary = [=[
         Tainted Treants are corrupted treants summoned by Gnarlroot in the Wellspring Atrium in Amirdrassil, the Dream's Hope.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425816,

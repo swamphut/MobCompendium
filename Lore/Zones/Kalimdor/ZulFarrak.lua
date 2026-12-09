@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 10080 ===
--- generated: 2add22b5df7c
+-- generated: 293da138d234
 NS.RegisterNamedMob(10080, {
     name = "Sandarr Dunereaver",
     subtitle = "Sand troll · Sandfury tribe",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(10080, {
         { "Status", "Killable" },
     },
     summary = [=[Sandarr Dunereaver is an elite rare sand troll found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13730,
@@ -73,7 +72,7 @@ NS.RegisterNamedMob(7787, {
 -- === END: 7787 ===
 
 -- === ENTRY: 8127 ===
--- generated: eb1c8f17eec5
+-- generated: 616944ba7ff6
 NS.RegisterNamedMob(8127, {
     name = "Antu'sul",
     subtitle = "Sand troll · Sandfury tribe",
@@ -88,7 +87,6 @@ NS.RegisterNamedMob(8127, {
         { "Status", "Killable" },
     },
     summary = [=[Antu'sul is an elite named sand troll found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Healing Wave",
@@ -190,7 +188,7 @@ NS.RegisterNamedMob(8127, {
 -- === END: 8127 ===
 
 -- === ENTRY: 10081 ===
--- generated: a8a711cbbb05
+-- generated: f5cb26775372
 NS.RegisterNamedMob(10081, {
     name = "Dustwraith",
     subtitle = "Sand troll · Sandfury tribe",
@@ -205,7 +203,6 @@ NS.RegisterNamedMob(10081, {
         { "Status", "Killable" },
     },
     summary = [=[Dustwraith is an elite rare mob sand troll found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15667,
@@ -228,7 +225,7 @@ NS.RegisterNamedMob(10081, {
 -- === END: 10081 ===
 
 -- === ENTRY: 7274 ===
--- generated: 9a4c173d0bbb
+-- generated: 32474cf83384
 NS.RegisterNamedMob(7274, {
     name = "Sandfury Executioner",
     subtitle = "Sand troll · Sandfury tribe",
@@ -245,7 +242,6 @@ NS.RegisterNamedMob(7274, {
     summary = [=[
         The Sandfury Executioner is an elite sand troll found in Zul'Farrak. He waits with the prisoners atop the Pyramid. The executioner has a potent cleave attack but otherwise is not particularly dangerous.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -294,7 +290,7 @@ NS.RegisterNamedMob(7788, {
 -- === END: 7788 ===
 
 -- === ENTRY: 7796 ===
--- generated: 849af9b094b7
+-- generated: c91caf3b45de
 NS.RegisterNamedMob(7796, {
     name = "Nekrum Gutchewer",
     subtitle = "Sand troll · Sandfury tribe",
@@ -315,7 +311,6 @@ NS.RegisterNamedMob(7796, {
 
         Seeing how Sharpbeak has escaped and is all grown up, it would imply that Nekrum was taken down.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8600,
@@ -343,7 +338,7 @@ NS.RegisterNamedMob(7796, {
 -- === END: 7796 ===
 
 -- === ENTRY: 7246 ===
--- generated: 19b90296800c
+-- generated: 3c8803696b9e
 NS.RegisterNamedMob(7246, {
     name = "Sandfury Shadowhunter",
     subtitle = "Sand troll · Sandfury tribe",
@@ -363,7 +358,6 @@ NS.RegisterNamedMob(7246, {
 
         They helped Hydromancer Kulratha and tried to protect Kai'ju Gahz'rilla during the Elemental Unrest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11641,
@@ -390,7 +384,7 @@ NS.RegisterNamedMob(7246, {
 -- === END: 7246 ===
 
 -- === ENTRY: 7797 ===
--- generated: 818d8fe235ea
+-- generated: 995c54fea0cb
 NS.RegisterNamedMob(7797, {
     name = "Ruuzlu",
     subtitle = "Sand troll · Sandfury tribe",
@@ -407,7 +401,6 @@ NS.RegisterNamedMob(7797, {
     summary = [=[
         Ruuzlu is an elite sand troll found in Zul'Farrak. He accompanies his comrade and friend, Chief Ukorz Sandscalp. He is the right hand of the chief. He planned to use scarabs, sul'lithuz basilisks, and troll zombies to retake Tanaris for the Sandfury empire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",
@@ -430,7 +423,7 @@ NS.RegisterNamedMob(7797, {
 -- === END: 7797 ===
 
 -- === ENTRY: 5648 ===
--- generated: 3bc10196f1bf
+-- generated: 9e97c18a2599
 NS.RegisterNamedMob(5648, {
     name = "Sandfury Shadowcaster",
     subtitle = "Sand troll · Sandfury tribe",
@@ -446,7 +439,6 @@ NS.RegisterNamedMob(5648, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Shadowcasters are Sandfury sand trolls found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20798,
@@ -475,7 +467,7 @@ NS.RegisterNamedMob(5648, {
 -- === END: 5648 ===
 
 -- === ENTRY: 8876 ===
--- generated: ea91e68e9085
+-- generated: a24c399f1f57
 NS.RegisterNamedMob(8876, {
     name = "Sandfury Acolyte",
     subtitle = "Sand troll · Sandfury tribe",
@@ -490,7 +482,6 @@ NS.RegisterNamedMob(8876, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Acolytes are sand trolls located in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -521,7 +512,7 @@ NS.RegisterNamedMob(8876, {
 -- === END: 8876 ===
 
 -- === ENTRY: 5650 ===
--- generated: d3026b2c216c
+-- generated: 6e15b046c4b0
 NS.RegisterNamedMob(5650, {
     name = "Sandfury Witch Doctor",
     subtitle = "Sand troll · Sandfury tribe",
@@ -541,7 +532,6 @@ NS.RegisterNamedMob(5650, {
 
         They assisted Hydromancer Kulratha and tried to protect Kai'ju Gahz'rilla during the Elemental Unrest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17843,
@@ -567,7 +557,7 @@ NS.RegisterNamedMob(5650, {
 -- === END: 5650 ===
 
 -- === ENTRY: 7268 ===
--- generated: 645b905dc49d
+-- generated: 20aacd03fc09
 NS.RegisterNamedMob(7268, {
     name = "Sandfury Guardian",
     subtitle = "Serpent",
@@ -581,7 +571,6 @@ NS.RegisterNamedMob(7268, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Guardians are snakes found in Zul'Farrak, just before arriving at Chief Ukorz Sandscalp.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -600,7 +589,7 @@ NS.RegisterNamedMob(7268, {
 -- === END: 7268 ===
 
 -- === ENTRY: 8877 ===
--- generated: 859b4cf4fc99
+-- generated: 9674f7246a1a
 NS.RegisterNamedMob(8877, {
     name = "Sandfury Zealot",
     subtitle = "Sand troll · Sandfury tribe",
@@ -615,7 +604,6 @@ NS.RegisterNamedMob(8877, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Zealots are sand trolls found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -629,7 +617,7 @@ NS.RegisterNamedMob(8877, {
 -- === END: 8877 ===
 
 -- === ENTRY: 7247 ===
--- generated: c480bda02be2
+-- generated: 804e7b38093d
 NS.RegisterNamedMob(7247, {
     name = "Sandfury Soul Eater",
     subtitle = "Sand troll · Sandfury tribe",
@@ -644,7 +632,6 @@ NS.RegisterNamedMob(7247, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Soul Eaters are sand trolls found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7154,
@@ -671,7 +658,7 @@ NS.RegisterNamedMob(7247, {
 -- === END: 7247 ===
 
 -- === ENTRY: sandfury_blood_drinker ===
--- generated: b4e64a5e42cd
+-- generated: 3acca5e22dcf
 NS.RegisterNamedMob("sandfury_blood_drinker", {
     name = "Sandfury Blood Drinker",
     subtitle = "Sand troll · Sandfury tribe",
@@ -690,7 +677,6 @@ NS.RegisterNamedMob("sandfury_blood_drinker", {
 
         They assisted Hydromancer Kulratha and tried to protect Kai'ju Gahz'rilla during the Elemental Unrest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11898,
@@ -704,7 +690,7 @@ NS.RegisterNamedMob("sandfury_blood_drinker", {
 -- === END: sandfury_blood_drinker ===
 
 -- === ENTRY: 7789 ===
--- generated: b7f89ec4b69d
+-- generated: 649800aff7b8
 NS.RegisterNamedMob(7789, {
     name = "Sandfury Cretin",
     subtitle = "Sand troll · Sandfury tribe",
@@ -719,7 +705,6 @@ NS.RegisterNamedMob(7789, {
         { "Status", "Killable" },
     },
     summary = [=[Sandfury Cretin are sand trolls found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20798,
@@ -767,7 +752,7 @@ NS.RegisterNamedMob(8130, {
 -- === END: 8130 ===
 
 -- === ENTRY: 7267 ===
--- generated: 31ad59704ed7
+-- generated: 5d3ced402652
 NS.RegisterNamedMob(7267, {
     name = "Chief Ukorz Sandscalp",
     subtitle = "Sand troll · Sandfury tribe",
@@ -788,7 +773,6 @@ NS.RegisterNamedMob(7267, {
 
         When Mazoga betrayed the adventurer for Sul'thraze, Ukorz killed Mazoga. In turn, Mazoga's spirit asked the raiding adventurers to kill Ukorz.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -860,7 +844,7 @@ NS.RegisterNamedMob(7267, {
 -- === END: 7267 ===
 
 -- === ENTRY: 7271 ===
--- generated: de9552782300
+-- generated: 6be2fd9e41d5
 NS.RegisterNamedMob(7271, {
     name = "Witch Doctor Zum'rah",
     subtitle = "Sand troll · Sandfury tribe",
@@ -877,7 +861,6 @@ NS.RegisterNamedMob(7271, {
     summary = [=[
         Witch Doctor Zum'rah is an elite sand troll found in Zul'Farrak. Zum'rah is friendly at first, but when you move near to him he will turn hostile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Awaken Zul'farrak Zombie",
@@ -957,7 +940,7 @@ NS.RegisterNamedMob(7271, {
 -- === END: 7271 ===
 
 -- === ENTRY: 7272 ===
--- generated: 614c3e159eaf
+-- generated: b0441b8b980b
 NS.RegisterNamedMob(7272, {
     name = "Theka the Martyr",
     subtitle = "Sand troll · Sandfury tribe",
@@ -974,7 +957,6 @@ NS.RegisterNamedMob(7272, {
     summary = [=[
         Theka the Martyr is an elite undead sand troll mini-boss found in Zul'Farrak. A historical figure in Sandfury society who sacrificed himself for the benefit of his people, those who persecuted him were forever cursed into the form of scarabs. Yeh'kinya wants the tablet that Theka possesses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8600,
@@ -1033,7 +1015,7 @@ NS.RegisterNamedMob(8138, {
 -- === END: 8138 ===
 
 -- === ENTRY: 8095 ===
--- generated: bde46de664e4
+-- generated: 594dc3ecdd6f
 NS.RegisterNamedMob(8095, {
     name = "Sul'lithuz Sandcrawler",
     subtitle = "Basilisk",
@@ -1047,7 +1029,6 @@ NS.RegisterNamedMob(8095, {
         { "Status", "Killable" },
     },
     summary = [=[Sul'lithuz Sandcrawlers are basilisks found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11020,
@@ -1080,7 +1061,7 @@ NS.RegisterNamedMob(7786, {
 -- === END: 7786 ===
 
 -- === ENTRY: 7275 ===
--- generated: e4d3b4751453
+-- generated: 33809d9de05a
 NS.RegisterNamedMob(7275, {
     name = "Shadowpriest Sezz'ziz",
     subtitle = "Sand troll · Sandfury tribe",
@@ -1097,7 +1078,6 @@ NS.RegisterNamedMob(7275, {
     summary = [=[
         Shadowpriest Sezz'ziz is an elite sand troll found in Zul'Farrak. He co-leads the 100 troll assault on the pyramid with Nekrum Gutchewer. He is probably an important religious icon to the Sandfury.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12739,
@@ -1159,7 +1139,7 @@ NS.RegisterNamedMob(7286, {
 -- === END: 7286 ===
 
 -- === ENTRY: 8156 ===
--- generated: db2f642bfcf4
+-- generated: ad88fc8e9cfc
 NS.RegisterNamedMob(8156, {
     name = "Servant of Antu'sul",
     subtitle = "Basilisk",
@@ -1173,7 +1153,6 @@ NS.RegisterNamedMob(8156, {
         { "Status", "Killable" },
     },
     summary = [=[Servants of Antu'sul are basilisks found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11020,
@@ -1187,7 +1166,7 @@ NS.RegisterNamedMob(8156, {
 -- === END: 8156 ===
 
 -- === ENTRY: 7795 ===
--- generated: 639d7bf51fbc
+-- generated: 6ef286e5d571
 NS.RegisterNamedMob(7795, {
     name = "Hydromancer Velratha",
     subtitle = "Sand troll · Sandfury tribe",
@@ -1206,7 +1185,6 @@ NS.RegisterNamedMob(7795, {
 
         Apparently after being killed by adventurers for Tabetha and Yeh'kinya, her sister Kulratha succeeded her. However, due to Kulratha working with Cho'Gall, she also followed her sister's fate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119575,
@@ -1245,7 +1223,7 @@ NS.RegisterNamedMob(7795, {
 -- === END: 7795 ===
 
 -- === ENTRY: 10082 ===
--- generated: 76b556205a9d
+-- generated: 1ecf37dfb927
 NS.RegisterNamedMob(10082, {
     name = "Zerillis",
     subtitle = "Sand troll · Sandfury tribe",
@@ -1260,7 +1238,6 @@ NS.RegisterNamedMob(10082, {
         { "Status", "Killable" },
     },
     summary = [=[Zerillis is a rare elite sand troll found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12551,
@@ -1284,7 +1261,7 @@ NS.RegisterNamedMob(10082, {
 -- === END: 10082 ===
 
 -- === ENTRY: 7276 ===
--- generated: 052c38b7a956
+-- generated: 2294245f81aa
 NS.RegisterNamedMob(7276, {
     name = "Zul'Farrak Dead Hero",
     subtitle = "Sand troll · Sandfury tribe",
@@ -1299,7 +1276,6 @@ NS.RegisterNamedMob(7276, {
         { "Status", "Killable" },
     },
     summary = [=[Zul'Farrak Dead Heroes have a chance to spawn when you try to loot Shallow Graves in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -1313,7 +1289,7 @@ NS.RegisterNamedMob(7276, {
 -- === END: 7276 ===
 
 -- === ENTRY: 7269 ===
--- generated: ff6a5a5b3664
+-- generated: 0e936fe9547b
 NS.RegisterNamedMob(7269, {
     name = "Scarab",
     subtitle = "Beetle",
@@ -1326,7 +1302,6 @@ NS.RegisterNamedMob(7269, {
         { "Location", "Zul'Farrak" },
     },
     summary = [=[Scarabs are beetles found in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3256,
@@ -1340,7 +1315,7 @@ NS.RegisterNamedMob(7269, {
 -- === END: 7269 ===
 
 -- === ENTRY: 8120 ===
--- generated: 68bae9c6f78a
+-- generated: 981a3044b3c7
 NS.RegisterNamedMob(8120, {
     name = "Sul'lithuz Abomination",
     subtitle = "Basilisk",
@@ -1354,7 +1329,6 @@ NS.RegisterNamedMob(8120, {
         { "Status", "Killable" },
     },
     summary = [=[Sul'lithuz Abominations are basilisks located in Zul'Farrak.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11020,

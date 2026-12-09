@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 136353 ===
--- generated: 00e812d08fef
+-- generated: a9cd3c0ee0f0
 NS.RegisterNamedMob(136353, {
     name = "Colossal Tentacle",
     subtitle = "Tentacle",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(136353, {
     summary = [=[
         Colossal Tentacles are tentacles summoned by Abyssal Cultists in the Blessed Path in the Shrine of the Storm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268348,
@@ -77,7 +76,7 @@ NS.RegisterNamedMob(134056, {
 -- === END: 134056 ===
 
 -- === ENTRY: 139799 ===
--- generated: 698e7bd5b823
+-- generated: e92f1b1d2298
 NS.RegisterNamedMob(139799, {
     name = "Ironhull Apprentice",
     subtitle = "Human · Tidesages",
@@ -94,7 +93,6 @@ NS.RegisterNamedMob(139799, {
     summary = [=[
         Ironhull Apprentices are humans located in the Tidewater Sanctum and Fonts of Cleansing in the Shrine of the Storm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274631,
@@ -118,7 +116,7 @@ NS.RegisterNamedMob(139799, {
 -- === END: 139799 ===
 
 -- === ENTRY: 139800 ===
--- generated: e1fc37caec0d
+-- generated: 97d4a87cc7c6
 NS.RegisterNamedMob(139800, {
     name = "Galecaller Apprentice",
     subtitle = "Human · Tidesages",
@@ -135,7 +133,6 @@ NS.RegisterNamedMob(139800, {
     summary = [=[
         Galecaller Apprentices are humans located in the Tidewater Sanctum and Fonts of Cleansing in the Shrine of the Storm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274434,
@@ -161,7 +158,7 @@ NS.RegisterNamedMob(139800, {
 -- === END: 139800 ===
 
 -- === ENTRY: 134514 ===
--- generated: b44b72c86017
+-- generated: 8384509163bf
 NS.RegisterNamedMob(134514, {
     name = "Abyssal Cultist",
     subtitle = "K'thir",
@@ -175,7 +172,6 @@ NS.RegisterNamedMob(134514, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Cultists are k'thir located in the Blessed Path in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276767,
@@ -211,7 +207,7 @@ NS.RegisterNamedMob(134514, {
 -- === END: 134514 ===
 
 -- === ENTRY: 134063 ===
--- generated: b9efe54df163
+-- generated: 8bf63d688579
 NS.RegisterNamedMob(134063, {
     name = "Brother Ironhull",
     subtitle = "Human · Tidesage Council",
@@ -226,7 +222,6 @@ NS.RegisterNamedMob(134063, {
         { "Status", "Killable" },
     },
     summary = [=[Brother Ironhull is a human located in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267901,
@@ -287,7 +282,7 @@ NS.RegisterNamedMob(137051, {
 -- === END: 137051 ===
 
 -- === ENTRY: 136249 ===
--- generated: c91d0b64790b
+-- generated: 61e01b74290f
 NS.RegisterNamedMob(136249, {
     name = "Guardian Elemental",
     subtitle = "Lightning elemental",
@@ -303,7 +298,6 @@ NS.RegisterNamedMob(136249, {
     summary = [=[
         Guardian Elementals are lightning elementals located in the Fonts of Cleansing in the Shrine of the Storm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268233,
@@ -324,7 +318,7 @@ NS.RegisterNamedMob(136249, {
 -- === END: 136249 ===
 
 -- === ENTRY: 136214 ===
--- generated: 28465f120872
+-- generated: e0ad44b0fafe
 NS.RegisterNamedMob(136214, {
     name = "Windspeaker Heldis",
     subtitle = "Human · Tidesages",
@@ -339,7 +333,6 @@ NS.RegisterNamedMob(136214, {
         { "Status", "Killable" },
     },
     summary = [=[Windspeaker Heldis is a human located in Tidewater Sanctum in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268187,
@@ -367,7 +360,7 @@ NS.RegisterNamedMob(136214, {
 -- === END: 136214 ===
 
 -- === ENTRY: 134423 ===
--- generated: ad2c4c6b4cf3
+-- generated: aae1ef40c6d2
 NS.RegisterNamedMob(134423, {
     name = "Abyss Dweller",
     subtitle = "Tentacle",
@@ -383,7 +376,6 @@ NS.RegisterNamedMob(134423, {
     summary = [=[
         Abyss Dwellers are tentacles located on the Blessed Path and Storm's End in the Shrine of the Storm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268315,
@@ -404,7 +396,7 @@ NS.RegisterNamedMob(134423, {
 -- === END: 134423 ===
 
 -- === ENTRY: 137805 ===
--- generated: 75f2d7f5a859
+-- generated: 88ec7b359e85
 NS.RegisterNamedMob(137805, {
     name = "Black Blood",
     subtitle = "Ooze",
@@ -418,7 +410,6 @@ NS.RegisterNamedMob(137805, {
         { "Status", "Killable" },
     },
     summary = [=[The Black Blood is an ooze located in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271172,
@@ -438,7 +429,7 @@ NS.RegisterNamedMob(137805, {
 -- === END: 137805 ===
 
 -- === ENTRY: 134418 ===
--- generated: 71e089362d07
+-- generated: f45d7610e1b0
 NS.RegisterNamedMob(134418, {
     name = "Drowned Depthbringer",
     subtitle = "K'thir",
@@ -452,7 +443,6 @@ NS.RegisterNamedMob(134418, {
         { "Status", "Killable" },
     },
     summary = [=[Drowned Depthbringer is a k'thir located in the Blessed Path in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274212,
@@ -481,7 +471,7 @@ NS.RegisterNamedMob(134418, {
 -- === END: 134418 ===
 
 -- === ENTRY: 134417 ===
--- generated: a37a4a7d8c20
+-- generated: d9f6d4a72091
 NS.RegisterNamedMob(134417, {
     name = "Deepsea Ritualist",
     subtitle = "Human · Tidesages",
@@ -498,7 +488,6 @@ NS.RegisterNamedMob(134417, {
     summary = [=[
         Deepsea Ritualists are humans located in the Fonts of Cleansing and Blessed Path in the Shrine of the Storm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268309,
@@ -539,7 +528,7 @@ NS.RegisterNamedMob(134173, {
 -- === END: 134173 ===
 
 -- === ENTRY: 134828 ===
--- generated: 7f1aa7c19712
+-- generated: fbdede6239ba
 NS.RegisterNamedMob(134828, {
     name = "Aqualing",
     subtitle = "Water elemental",
@@ -553,7 +542,6 @@ NS.RegisterNamedMob(134828, {
         { "Status", "Killable" },
     },
     summary = [=[Aqualings are water elementals located in the Tidewater Sanctum in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264560,
@@ -590,7 +578,7 @@ NS.RegisterNamedMob(134828, {
 -- === END: 134828 ===
 
 -- === ENTRY: 134058 ===
--- generated: dbdb07816bf0
+-- generated: 30dc9169b72d
 NS.RegisterNamedMob(134058, {
     name = "Galecaller Faye",
     subtitle = "Human · Tidesage Council",
@@ -605,7 +593,6 @@ NS.RegisterNamedMob(134058, {
         { "Status", "Killable" },
     },
     summary = [=[Galecaller Faye is a human located in Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267830,
@@ -652,7 +639,7 @@ NS.RegisterNamedMob(134058, {
 -- === END: 134058 ===
 
 -- === ENTRY: 136297 ===
--- generated: 79acab096796
+-- generated: 7750f4753ec3
 NS.RegisterNamedMob(136297, {
     name = "Forgotten Denizen (Shrine of the Storm)",
     subtitle = "Merciless one",
@@ -667,7 +654,6 @@ NS.RegisterNamedMob(136297, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Denizens are merciless ones located in the Shrine of Shadows in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267809,
@@ -683,7 +669,7 @@ NS.RegisterNamedMob(136297, {
 -- === END: 136297 ===
 
 -- === ENTRY: 139626 ===
--- generated: 7fae43bd2eba
+-- generated: 0cdfbcd2e779
 NS.RegisterNamedMob(139626, {
     name = "Dredged Sailor",
     subtitle = "Skeleton",
@@ -699,7 +685,6 @@ NS.RegisterNamedMob(139626, {
     summary = [=[
         Dredged Sailors are skeletons located in the Fonts of Cleansing and Blessed Path in the Shrine of the Storm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274210,
@@ -713,7 +698,7 @@ NS.RegisterNamedMob(139626, {
 -- === END: 139626 ===
 
 -- === ENTRY: 140038 ===
--- generated: 0e0a97ada4b0
+-- generated: 2827b66dc46d
 NS.RegisterNamedMob(140038, {
     name = "Abyssal Eel (shadow serpent)",
     subtitle = "Shadow serpent",
@@ -727,7 +712,6 @@ NS.RegisterNamedMob(140038, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Eels are shadow serpents located in the Shrine of Shadows in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274720,
@@ -741,7 +725,7 @@ NS.RegisterNamedMob(140038, {
 -- === END: 140038 ===
 
 -- === ENTRY: 134612 ===
--- generated: 2a32db0069ba
+-- generated: 959eb4484d8b
 NS.RegisterNamedMob(134612, {
     name = "Grasping Tentacles",
     subtitle = "Tentacle",
@@ -755,7 +739,6 @@ NS.RegisterNamedMob(134612, {
         { "Status", "Killable" },
     },
     summary = [=[Grasping Tentacles are tentacles located in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264526,
@@ -771,7 +754,7 @@ NS.RegisterNamedMob(134612, {
 -- === END: 134612 ===
 
 -- === ENTRY: 134338 ===
--- generated: 6f3adc41b82e
+-- generated: 56ed12ffa8d6
 NS.RegisterNamedMob(134338, {
     name = "Tidesage Enforcer",
     subtitle = "Human · Tidesages",
@@ -788,7 +771,6 @@ NS.RegisterNamedMob(134338, {
     summary = [=[
         Tidesage Enforcers are humans located in the Fonts of Cleansing and the Blessed Path in the Shrine of the Storm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268273,
@@ -804,7 +786,7 @@ NS.RegisterNamedMob(134338, {
 -- === END: 134338 ===
 
 -- === ENTRY: 134137 ===
--- generated: 4305f9891e09
+-- generated: 28a5f74b73f9
 NS.RegisterNamedMob(134137, {
     name = "Temple Attendant",
     subtitle = "Human · Tidesages",
@@ -819,7 +801,6 @@ NS.RegisterNamedMob(134137, {
         { "Status", "Killable" },
     },
     summary = [=[Temple Attendants are humans located in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267973,
@@ -838,7 +819,7 @@ NS.RegisterNamedMob(134137, {
 -- === END: 134137 ===
 
 -- === ENTRY: 134139 ===
--- generated: ae0e5ed14cbb
+-- generated: 6e7d12dd766e
 NS.RegisterNamedMob(134139, {
     name = "Shrine Templar",
     subtitle = "Human",
@@ -852,7 +833,6 @@ NS.RegisterNamedMob(134139, {
         { "Status", "Killable" },
     },
     summary = [=[Shrine Templar are humans located in the Tidewater Sanctum in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276268,
@@ -876,7 +856,7 @@ NS.RegisterNamedMob(134139, {
 -- === END: 134139 ===
 
 -- === ENTRY: 134150 ===
--- generated: 84076c9f2887
+-- generated: 5bd0e9f418c6
 NS.RegisterNamedMob(134150, {
     name = "Runecarver Sorn",
     subtitle = "Human",
@@ -890,7 +870,6 @@ NS.RegisterNamedMob(134150, {
         { "Status", "Killable" },
     },
     summary = [=[Runecarver Sorn is a human located in the Tidewater Sanctum in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268214,
@@ -911,7 +890,7 @@ NS.RegisterNamedMob(134150, {
 -- === END: 134150 ===
 
 -- === ENTRY: 135903 ===
--- generated: eadef8ca64f7
+-- generated: 027c6f970d59
 NS.RegisterNamedMob(135903, {
     name = "Manifestation of the Deep",
     subtitle = "Haunt",
@@ -925,7 +904,6 @@ NS.RegisterNamedMob(135903, {
         { "Status", "Killable" },
     },
     summary = [=[Manifestations of the Deep are haunts located in the Shrine of Shadows in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267310,
@@ -1061,7 +1039,7 @@ NS.RegisterNamedMob(141585, {
 -- === END: 141585 ===
 
 -- === ENTRY: 136186 ===
--- generated: 8f7d669e5043
+-- generated: ab20dd5b0add
 NS.RegisterNamedMob(136186, {
     name = "Tidesage Spiritualist",
     subtitle = "Human · Tidesages",
@@ -1076,7 +1054,6 @@ NS.RegisterNamedMob(136186, {
         { "Status", "Killable" },
     },
     summary = [=[Tidesage Spiritualists are humans located in the Tidewater Sanctum in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268059,
@@ -1104,7 +1081,7 @@ NS.RegisterNamedMob(136186, {
 -- === END: 136186 ===
 
 -- === ENTRY: 136295 ===
--- generated: d42ae5ed0ae1
+-- generated: a353f501a380
 NS.RegisterNamedMob(136295, {
     name = "Sunken Denizen",
     subtitle = "Haunt",
@@ -1119,7 +1096,6 @@ NS.RegisterNamedMob(136295, {
         { "Status", "Killable" },
     },
     summary = [=[Sunken Denizens are haunts located in the Shrine of Shadows in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267548,
@@ -1133,7 +1109,7 @@ NS.RegisterNamedMob(136295, {
 -- === END: 136295 ===
 
 -- === ENTRY: 134144 ===
--- generated: 9d02f9d4ecbd
+-- generated: 50469ae21732
 NS.RegisterNamedMob(134144, {
     name = "Living Current",
     subtitle = "Water elemental",
@@ -1147,7 +1123,6 @@ NS.RegisterNamedMob(134144, {
         { "Status", "Killable" },
     },
     summary = [=[Living Currents are water elementals located in the Tidewater Sanctum in the Shrine of the Storm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268028,

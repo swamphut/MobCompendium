@@ -30,7 +30,7 @@ NS.RegisterNamedMob(222327, {
 -- === END: 222327 ===
 
 -- === ENTRY: 214151 ===
--- generated: 1f632f6025a3
+-- generated: 9e436c03f0dc
 NS.RegisterNamedMob(214151, {
     name = "Ahg'zagall",
     subtitle = "Jawcrawler",
@@ -44,7 +44,6 @@ NS.RegisterNamedMob(214151, {
         { "Status", "Killable" },
     },
     summary = [=[Ahg'zagall is a rare jawcrawler located in the Wormlands in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455377,
@@ -75,7 +74,7 @@ NS.RegisterNamedMob(214151, {
 -- === END: 214151 ===
 
 -- === ENTRY: 216578 ===
--- generated: fff23cc700b1
+-- generated: 9370640bd8e8
 NS.RegisterNamedMob(216578, {
     name = "Swarm-Maven Donmiss",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -90,7 +89,6 @@ NS.RegisterNamedMob(216578, {
         { "Status", "Killable" },
     },
     summary = [=[Swarm-Maven Donmiss is an ascended nerubian found in the Burrows in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445866,
@@ -149,7 +147,7 @@ NS.RegisterNamedMob(216578, {
 -- === END: 216578 ===
 
 -- === ENTRY: 222180 ===
--- generated: 96509a8cb69e
+-- generated: 43da912e7966
 NS.RegisterNamedMob(222180, {
     name = "Mother Aza'na",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -164,7 +162,6 @@ NS.RegisterNamedMob(222180, {
         { "Status", "Killable" },
     },
     summary = [=[Mother Aza'na is an ascended nerubian located in Arathi's End in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442998,
@@ -198,7 +195,7 @@ NS.RegisterNamedMob(222180, {
 -- === END: 222180 ===
 
 -- === ENTRY: 222185 ===
--- generated: 14e37c0db961
+-- generated: cb9fa066f70c
 NS.RegisterNamedMob(222185, {
     name = "Anub'ilith",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -213,7 +210,6 @@ NS.RegisterNamedMob(222185, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ilith is a nerubian spiderlord located in Arathi's End in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431744,
@@ -237,7 +233,7 @@ NS.RegisterNamedMob(222185, {
 -- === END: 222185 ===
 
 -- === ENTRY: 221557 ===
--- generated: 12739a31cb84
+-- generated: d388ef281fb7
 NS.RegisterNamedMob(221557, {
     name = "Grand Overspinner Antourix",
     subtitle = "Nerubian sage",
@@ -251,7 +247,6 @@ NS.RegisterNamedMob(221557, {
         { "Location", "Rak-Ahat, Azj-Kahet" },
     },
     summary = [=[Grand Overspinner Antourix is a nerubian sage located in Rak-Ahat in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453879,
@@ -285,7 +280,7 @@ NS.RegisterNamedMob(221557, {
 -- === END: 221557 ===
 
 -- === ENTRY: 216560 ===
--- generated: 4830ceb4e7e1
+-- generated: ae2c6ac59f66
 NS.RegisterNamedMob(216560, {
     name = "Al'haggro",
     subtitle = "Undercrawler · Azj-Kahet",
@@ -300,7 +295,6 @@ NS.RegisterNamedMob(216560, {
         { "Status", "Killable" },
     },
     summary = [=[Al'haggro is an undercrawler found in the Burrows in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451793,
@@ -332,7 +326,7 @@ NS.RegisterNamedMob(216560, {
 -- === END: 216560 ===
 
 -- === ENTRY: 226238 ===
--- generated: 610b364e4c97
+-- generated: ff7b86b32938
 NS.RegisterNamedMob(226238, {
     name = "Anub'ixhet",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -347,7 +341,6 @@ NS.RegisterNamedMob(226238, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ixhet is a nerubian spiderlord that can be found patrolling the Hanging Gateway in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432127,
@@ -379,7 +372,7 @@ NS.RegisterNamedMob(226238, {
 -- === END: 226238 ===
 
 -- === ENTRY: 211564 ===
--- generated: a0658d6a6b48
+-- generated: 76b61e9f9562
 NS.RegisterNamedMob(211564, {
     name = "Diu'mik",
     subtitle = "Nerubian · Azj-Kahet",
@@ -394,7 +387,6 @@ NS.RegisterNamedMob(211564, {
         { "Status", "Killable" },
     },
     summary = [=[Diu'mik is a nerubian located in Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448347,
@@ -434,7 +426,7 @@ NS.RegisterNamedMob(211564, {
 -- === END: 211564 ===
 
 -- === ENTRY: 216042 ===
--- generated: d0acf6b2417d
+-- generated: cfeb1099dedb
 NS.RegisterNamedMob(216042, {
     name = "Cha'tak",
     subtitle = "Jawcrawler",
@@ -448,7 +440,6 @@ NS.RegisterNamedMob(216042, {
         { "Status", "Killable" },
     },
     summary = [=[Cha'tak is a jawcrawler located in a cave at the Trickling Abyss in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449290,
@@ -492,7 +483,7 @@ NS.RegisterNamedMob(216042, {
 -- === END: 216042 ===
 
 -- === ENTRY: 219359 ===
--- generated: 6eb5aea577fe
+-- generated: e4ee2f36b5eb
 NS.RegisterNamedMob(219359, {
     name = "Deepwater Gar",
     subtitle = "Grouper",
@@ -506,7 +497,6 @@ NS.RegisterNamedMob(219359, {
         { "Status", "Killable" },
     },
     summary = [=[Deepwater Gars are groupers located in the waters throughout Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446154,
@@ -522,7 +512,7 @@ NS.RegisterNamedMob(219359, {
 -- === END: 219359 ===
 
 -- === ENTRY: 219780 ===
--- generated: 731cd8869ec3
+-- generated: eb0e39778651
 NS.RegisterNamedMob(219780, {
     name = "Chasm Snail",
     subtitle = "Rock snail",
@@ -537,7 +527,6 @@ NS.RegisterNamedMob(219780, {
         { "Status", "Killable" },
     },
     summary = [=[Chasm Snails are rock snails located in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401209,
@@ -556,7 +545,7 @@ NS.RegisterNamedMob(219780, {
 -- === END: 219780 ===
 
 -- === ENTRY: 220712 ===
--- generated: 6a6f786a8338
+-- generated: c57e945ba583
 NS.RegisterNamedMob(220712, {
     name = "Black Blood Harvester",
     subtitle = "Nerubian · Azj-Kahet",
@@ -572,7 +561,6 @@ NS.RegisterNamedMob(220712, {
         { "Status", "Killable" },
     },
     summary = [=[Black Blood Harvesters are nerubians located in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431639,
@@ -606,7 +594,7 @@ NS.RegisterNamedMob(220712, {
 -- === END: 220712 ===
 
 -- === ENTRY: 218010 ===
--- generated: 7b75f4f7f45e
+-- generated: 471cad98888c
 NS.RegisterNamedMob(218010, {
     name = "Broodmother Jawcrawler",
     subtitle = "Jawcrawler",
@@ -620,7 +608,6 @@ NS.RegisterNamedMob(218010, {
         { "Status", "Killable" },
     },
     summary = [=[Broodmother Jawcrawlers are jawcrawlers located in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -641,7 +628,7 @@ NS.RegisterNamedMob(218010, {
 -- === END: 218010 ===
 
 -- === ENTRY: 222670 ===
--- generated: 359a739628ab
+-- generated: 682ecc9431d2
 NS.RegisterNamedMob(222670, {
     name = "Azerite Manefestation",
     subtitle = "Azerite elemental",
@@ -658,7 +645,6 @@ NS.RegisterNamedMob(222670, {
     summary = [=[
         Azerite Manefestation is an azerite elemental located in Azj-Kahet during Worldsoul Memory: A Wounded Soul event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Azerite Barrage",
@@ -679,7 +665,7 @@ NS.RegisterNamedMob(222670, {
 -- === END: 222670 ===
 
 -- === ENTRY: 222658 ===
--- generated: 6a33c072aafe
+-- generated: 4f5a7e3a877d
 NS.RegisterNamedMob(222658, {
     name = "Dregbile",
     subtitle = "Haunt",
@@ -694,7 +680,6 @@ NS.RegisterNamedMob(222658, {
         { "Status", "Killable" },
     },
     summary = [=[Dregbile is a haunt located in Azj-Kahet during Worldsoul Memory: A Wounded Soul event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454927,
@@ -763,7 +748,7 @@ NS.RegisterNamedMob(219912, {
 -- === END: 219912 ===
 
 -- === ENTRY: 216541 ===
--- generated: e3bc7e308035
+-- generated: 519e4e76380d
 NS.RegisterNamedMob(216541, {
     name = "Threadmaestro Fothis",
     subtitle = "Ascended nerubian · Sureki",
@@ -778,7 +763,6 @@ NS.RegisterNamedMob(216541, {
         { "Status", "Killable" },
     },
     summary = [=[Threadmaestro Fothis is an ascended nerubian found in the Burrows in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452111,
@@ -810,7 +794,7 @@ NS.RegisterNamedMob(216541, {
 -- === END: 216541 ===
 
 -- === ENTRY: 216041 ===
--- generated: 6dd6475677cf
+-- generated: 1480aa28081a
 NS.RegisterNamedMob(216041, {
     name = "Webspeaker Grik'ik",
     subtitle = "Nerubian sage · Azj-Kahet",
@@ -827,7 +811,6 @@ NS.RegisterNamedMob(216041, {
     summary = [=[
         Webspeaker Grik'ik is a rare nerubian sage located inside a small building at Rak-Zakaz in Azj-Kahet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431714,
@@ -873,7 +856,7 @@ NS.RegisterNamedMob(216041, {
 -- === END: 216041 ===
 
 -- === ENTRY: 215545 ===
--- generated: ed8c2ab760fe
+-- generated: bac19307a105
 NS.RegisterNamedMob(215545, {
     name = "Agaricus Festerbloom",
     subtitle = "Fungarian",
@@ -887,7 +870,6 @@ NS.RegisterNamedMob(215545, {
         { "Status", "Killable" },
     },
     summary = [=[Agaricus Festerbloom is a fungarian located in Pillar-nest Vosh in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -907,7 +889,7 @@ NS.RegisterNamedMob(215545, {
 -- === END: 215545 ===
 
 -- === ENTRY: 217747 ===
--- generated: 9f827b1493ee
+-- generated: 5e3ebba5a6be
 NS.RegisterNamedMob(217747, {
     name = "Grand Gluttony",
     subtitle = "Kobyss · Gutter tribe",
@@ -924,7 +906,6 @@ NS.RegisterNamedMob(217747, {
     summary = [=[
         Grand Gluttony is a kobyss located in the Salien Gutters in Azj-Kahet and the leader of the kobyss tribe found in there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449585,
@@ -944,7 +925,7 @@ NS.RegisterNamedMob(217747, {
 -- === END: 217747 ===
 
 -- === ENTRY: 216555 ===
--- generated: 142b143fcb51
+-- generated: b682785e5210
 NS.RegisterNamedMob(216555, {
     name = "Heelripper",
     subtitle = "Threadling · Azj-Kahet",
@@ -959,7 +940,6 @@ NS.RegisterNamedMob(216555, {
         { "Status", "Killable" },
     },
     summary = [=[Heelrippers are threadlings found in the Burrows in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445808,
@@ -975,7 +955,7 @@ NS.RegisterNamedMob(216555, {
 -- === END: 216555 ===
 
 -- === ENTRY: 216561 ===
--- generated: a9e392dfa3ae
+-- generated: 0b37dccc0f38
 NS.RegisterNamedMob(216561, {
     name = "Gahn'dante",
     subtitle = "Undercrawler · Azj-Kahet",
@@ -990,7 +970,6 @@ NS.RegisterNamedMob(216561, {
         { "Status", "Killable" },
     },
     summary = [=[Gahn'dante is an undercrawlers found in the Burrows in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451793,
@@ -1022,7 +1001,7 @@ NS.RegisterNamedMob(216561, {
 -- === END: 216561 ===
 
 -- === ENTRY: 216045 ===
--- generated: df3eccc5f399
+-- generated: 7865c15f7db5
 NS.RegisterNamedMob(216045, {
     name = "Enduring Gutterface",
     subtitle = "Kobyss",
@@ -1038,7 +1017,6 @@ NS.RegisterNamedMob(216045, {
     summary = [=[
         Enduring Gutterface is a kobyss located at the bottom of a waterfall in the Salien Gutters in Azj-Kahet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449585,
@@ -1072,7 +1050,7 @@ NS.RegisterNamedMob(216045, {
 -- === END: 216045 ===
 
 -- === ENTRY: 211591 ===
--- generated: a92f9d69fa3b
+-- generated: 041b20f3b08c
 NS.RegisterNamedMob(211591, {
     name = "Hevo'myk",
     subtitle = "Nerubian sage · Azj-Kahet",
@@ -1087,7 +1065,6 @@ NS.RegisterNamedMob(211591, {
         { "Status", "Killable" },
     },
     summary = [=[Hevo'myk is a nerubian sage located at Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448599,
@@ -1127,7 +1104,7 @@ NS.RegisterNamedMob(211591, {
 -- === END: 211591 ===
 
 -- === ENTRY: 216038 ===
--- generated: 0277324c0017
+-- generated: 70be6f08bbe2
 NS.RegisterNamedMob(216038, {
     name = "The Groundskeeper",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -1144,7 +1121,6 @@ NS.RegisterNamedMob(216038, {
     summary = [=[
         The Groundskeeper is a nerubian spiderlord located at the Skeins in the City of Threads in Azj-Kahet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431734,
@@ -1197,7 +1173,7 @@ NS.RegisterNamedMob(216038, {
 -- === END: 216038 ===
 
 -- === ENTRY: 216281 ===
--- generated: 3b36b39a91db
+-- generated: 774cffb19ef5
 NS.RegisterNamedMob(216281, {
     name = "Encroaching Fungarian",
     subtitle = "Fungarian",
@@ -1213,7 +1189,6 @@ NS.RegisterNamedMob(216281, {
     summary = [=[
         Encroaching Fungarians are fungarians that have a chance of appearing when digging up Disturbed Earth throughout Khaz Algar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440187,
@@ -1253,7 +1228,7 @@ NS.RegisterNamedMob(216282, {
 -- === END: 216282 ===
 
 -- === ENTRY: 225698 ===
--- generated: 8a5534f2869c
+-- generated: 2db3ca9ed58a
 NS.RegisterNamedMob(225698, {
     name = "Emerald Stagshell",
     subtitle = "Stagshell",
@@ -1268,7 +1243,6 @@ NS.RegisterNamedMob(225698, {
         { "Status", "Killable" },
     },
     summary = [=[Emerald Stagshells are stagshells located in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431544,
@@ -1306,7 +1280,7 @@ NS.RegisterNamedMob("fathom_ray_azj_kahet", {
 -- === END: fathom_ray_azj_kahet ===
 
 -- === ENTRY: 225489 ===
--- generated: 5688dfb90160
+-- generated: 4e3f0f8f59eb
 NS.RegisterNamedMob(225489, {
     name = "Fungari Myconite",
     subtitle = "Fungarian",
@@ -1320,7 +1294,6 @@ NS.RegisterNamedMob(225489, {
         { "Status", "Killable" },
     },
     summary = [=[Fungari Myconites are fungarians located outside the Wormlands in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440185,
@@ -1341,7 +1314,7 @@ NS.RegisterNamedMob(225489, {
 -- === END: 225489 ===
 
 -- === ENTRY: 219921 ===
--- generated: a6eafbabf8a0
+-- generated: 43c7402677e4
 NS.RegisterNamedMob(219921, {
     name = "Fungari Mycomancer",
     subtitle = "Fungarian",
@@ -1355,7 +1328,6 @@ NS.RegisterNamedMob(219921, {
         { "Status", "Killable" },
     },
     summary = [=[Fungari Mycomancers are fungarians located outside the Wormlands in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440181,
@@ -1369,7 +1341,7 @@ NS.RegisterNamedMob(219921, {
 -- === END: 219921 ===
 
 -- === ENTRY: 225476 ===
--- generated: de45e0054570
+-- generated: b8b3bc3f00a3
 NS.RegisterNamedMob(225476, {
     name = "Glowcap Sporebinder",
     subtitle = "Fungarian",
@@ -1383,7 +1355,6 @@ NS.RegisterNamedMob(225476, {
         { "Status", "Killable" },
     },
     summary = [=[Glowcap Sporebinders are fungarians located outside Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440185,
@@ -1404,7 +1375,7 @@ NS.RegisterNamedMob(225476, {
 -- === END: 225476 ===
 
 -- === ENTRY: 225892 ===
--- generated: 0016d5436641
+-- generated: 301cb2b7fb3d
 NS.RegisterNamedMob(225892, {
     name = "Glowcap Fungalfist",
     subtitle = "Fungarian",
@@ -1418,7 +1389,6 @@ NS.RegisterNamedMob(225892, {
         { "Status", "Killable" },
     },
     summary = [=[Glowcap Fungalfists are fungarians located outside the Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -1434,7 +1404,7 @@ NS.RegisterNamedMob(225892, {
 -- === END: 225892 ===
 
 -- === ENTRY: 225448 ===
--- generated: a714a2e742da
+-- generated: 31638c13975f
 NS.RegisterNamedMob(225448, {
     name = "Gloomblight Sporbit",
     subtitle = "Spore",
@@ -1450,7 +1420,6 @@ NS.RegisterNamedMob(225448, {
     summary = [=[
         Gloomblight Sporbits are spores located just outside of Siegehold in Azj-Kahet. They travel alongside the Glowcap Sporebinders that wander the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444925,
@@ -1466,7 +1435,7 @@ NS.RegisterNamedMob(225448, {
 -- === END: 225448 ===
 
 -- === ENTRY: 220713 ===
--- generated: 4ebd9e11b6c1
+-- generated: 73f7bd217808
 NS.RegisterNamedMob(220713, {
     name = "Harvest Overseer",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -1482,7 +1451,6 @@ NS.RegisterNamedMob(220713, {
         { "Status", "Killable" },
     },
     summary = [=[Harvest Overseers are ascended nerubians located in the Twitching Gorge in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443027,
@@ -1516,7 +1484,7 @@ NS.RegisterNamedMob(220713, {
 -- === END: 220713 ===
 
 -- === ENTRY: 222667 ===
--- generated: d2833d3d45f4
+-- generated: 5ba60a9b9e46
 NS.RegisterNamedMob(222667, {
     name = "Heartsear",
     subtitle = "Azerite elemental",
@@ -1533,7 +1501,6 @@ NS.RegisterNamedMob(222667, {
     summary = [=[
         Heartsear is an azerite elemental located in Azj-Kahet during Worldsoul Memory: A Wounded Soul event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454388,
@@ -1554,7 +1521,7 @@ NS.RegisterNamedMob(222667, {
 -- === END: 222667 ===
 
 -- === ENTRY: 216582 ===
--- generated: c13b6800a155
+-- generated: f91a44a28467
 NS.RegisterNamedMob(216582, {
     name = "Kx",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -1569,7 +1536,6 @@ NS.RegisterNamedMob(216582, {
         { "Status", "Killable" },
     },
     summary = [=[Kx is an ascended nerubian found in the Burrows in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455351,
@@ -1606,7 +1572,7 @@ NS.RegisterNamedMob(216582, {
 -- === END: 216582 ===
 
 -- === ENTRY: 214153 ===
--- generated: fc973cb57ef4
+-- generated: 0bcc1c436b7d
 NS.RegisterNamedMob(214153, {
     name = "Wormcaller Iz'tikrine",
     subtitle = "Nerubian",
@@ -1622,7 +1588,6 @@ NS.RegisterNamedMob(214153, {
     summary = [=[
         Wormcaller Iz'tikrine is a nerubian located at the bottom of a cave (entrance at ) in the Wormlands in Azj-Kahet, where he is channeling on an Ancient Resonance Pylon. He is a great admirer of jawcrawlers, having authored a three-volume essay on the topic, and claims to have mastered the art of using sound magic to summon and control them. Greenspeaker Na'layro wants him killed and the gem he is using to summon the jawcrawlers retrieved.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432871,
@@ -1665,7 +1630,7 @@ NS.RegisterNamedMob(214153, {
 -- === END: 214153 ===
 
 -- === ENTRY: 220644 ===
--- generated: c1456f3efa61
+-- generated: 8be0309a6f75
 NS.RegisterNamedMob(220644, {
     name = "Harvest Warden Izk'tilak",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -1680,7 +1645,6 @@ NS.RegisterNamedMob(220644, {
         { "Status", "Killable" },
     },
     summary = [=[Harvest Warden Izk'tilak is an ascended nerubian located in the Maddening Deep in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452261,
@@ -1712,7 +1676,7 @@ NS.RegisterNamedMob(220644, {
 -- === END: 220644 ===
 
 -- === ENTRY: 217743 ===
--- generated: a0df79cc7ed9
+-- generated: 65b502c066ce
 NS.RegisterNamedMob(217743, {
     name = "Leg Chewer",
     subtitle = "Salamanther · Gutter tribe",
@@ -1727,7 +1691,6 @@ NS.RegisterNamedMob(217743, {
         { "Status", "Killable" },
     },
     summary = [=[Leg Chewer is a salamanther located in the Salien Gutters in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388963,
@@ -1747,7 +1710,7 @@ NS.RegisterNamedMob(217743, {
 -- === END: 217743 ===
 
 -- === ENTRY: 216546 ===
--- generated: a5fd5b27c8dd
+-- generated: a1ad710f0e3c
 NS.RegisterNamedMob(216546, {
     name = "Kra'jhendo",
     subtitle = "Undercrawler · Azj-Kahet",
@@ -1762,7 +1725,6 @@ NS.RegisterNamedMob(216546, {
         { "Status", "Killable" },
     },
     summary = [=[Kra'jhendo is an undercrawler found in the Burrows in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452118,
@@ -1787,7 +1749,7 @@ NS.RegisterNamedMob(216546, {
 -- === END: 216546 ===
 
 -- === ENTRY: 216048 ===
--- generated: 9ff32adbee5b
+-- generated: 2fff4dad32a3
 NS.RegisterNamedMob(216048, {
     name = "Jix'ak the Crazed",
     subtitle = "Nerubian · Azj-Kahet",
@@ -1802,7 +1764,6 @@ NS.RegisterNamedMob(216048, {
         { "Status", "Killable" },
     },
     summary = [=[Jix'ak the Crazed is a nerubian located in the Maddening Deep in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457987,
@@ -1856,7 +1817,7 @@ NS.RegisterNamedMob(216048, {
 -- === END: 216048 ===
 
 -- === ENTRY: 221327 ===
--- generated: 1c953077a5d3
+-- generated: 869c32a3c7da
 NS.RegisterNamedMob(221327, {
     name = "Kaheti Silk Hauler",
     subtitle = "Stagshell",
@@ -1872,7 +1833,6 @@ NS.RegisterNamedMob(221327, {
     summary = [=[
         Kaheti Silk Hauler is a stagshell that walks back and forth between Rak-Zakaz and the Crawling Chasm in Azj-Kahet. It is escorted by two Kaheti Silk Guards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431674,
@@ -1920,7 +1880,7 @@ NS.RegisterNamedMob(221327, {
 -- === END: 221327 ===
 
 -- === ENTRY: 216032 ===
--- generated: 87c19155b616
+-- generated: 7fe9ef0a5e3f
 NS.RegisterNamedMob(216032, {
     name = "Khak'ik",
     subtitle = "Nerubian · Azj-Kahet",
@@ -1935,7 +1895,6 @@ NS.RegisterNamedMob(216032, {
         { "Status", "Killable" },
     },
     summary = [=[Khak'ik is a nerubian that patrols the Silken Path in Azj-Kahet alongside Rhak'ik.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454888,
@@ -1970,7 +1929,7 @@ NS.RegisterNamedMob(216032, {
 -- === END: 216032 ===
 
 -- === ENTRY: 215711 ===
--- generated: 03685b4788af
+-- generated: 3a5d4320c14f
 NS.RegisterNamedMob(215711, {
     name = "Kaheti Silksinger",
     subtitle = "Nerubian · Azj-Kahet",
@@ -1985,7 +1944,6 @@ NS.RegisterNamedMob(215711, {
         { "Status", "Killable" },
     },
     summary = [=[Kaheti Silksingers are nerubians located at the Ruptured Lake in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431552,
@@ -2026,7 +1984,7 @@ NS.RegisterNamedMob(215711, {
 -- === END: 215711 ===
 
 -- === ENTRY: 215170 ===
--- generated: 267d354228a1
+-- generated: 8455b42794c5
 NS.RegisterNamedMob(215170, {
     name = "Kaheti Preysnatcher",
     subtitle = "Nerubian · Azj-Kahet",
@@ -2042,7 +2000,6 @@ NS.RegisterNamedMob(215170, {
         { "Status", "Killable" },
     },
     summary = [=[Kaheti Preysnatchers are nerubians located at the Ruptured Lake in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431639,
@@ -2083,7 +2040,7 @@ NS.RegisterNamedMob(215170, {
 -- === END: 215170 ===
 
 -- === ENTRY: 215708 ===
--- generated: b80136729395
+-- generated: 31f0372d4eab
 NS.RegisterNamedMob(215708, {
     name = "Kaheti War-Weaver",
     subtitle = "Nerubian · Azj-Kahet",
@@ -2098,7 +2055,6 @@ NS.RegisterNamedMob(215708, {
         { "Status", "Killable" },
     },
     summary = [=[Kaheti War-Weavers are nerubians located at the Ruptured Lake in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432142,
@@ -2144,7 +2100,7 @@ NS.RegisterNamedMob(215708, {
 -- === END: 215708 ===
 
 -- === ENTRY: 226007 ===
--- generated: ae2e6a960b85
+-- generated: ea520f343432
 NS.RegisterNamedMob(226007, {
     name = "Leechwing Swarmite",
     subtitle = "Nerubian flyer · Azj-Kahet",
@@ -2159,7 +2115,6 @@ NS.RegisterNamedMob(226007, {
         { "Status", "Killable" },
     },
     summary = [=[Leechwing Swarmites are nerubian flyers located at the Ruptured Lake in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449522,
@@ -2181,7 +2136,7 @@ NS.RegisterNamedMob(226007, {
 -- === END: 226007 ===
 
 -- === ENTRY: 215538 ===
--- generated: 3ef812ade893
+-- generated: 918405fe2671
 NS.RegisterNamedMob(215538, {
     name = "Invasive Sporemancer",
     subtitle = "Fungarian",
@@ -2195,7 +2150,6 @@ NS.RegisterNamedMob(215538, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Sporemancers are fungarians located in Pillar-nest Vosh in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 441333,
@@ -2214,7 +2168,7 @@ NS.RegisterNamedMob(215538, {
 -- === END: 215538 ===
 
 -- === ENTRY: 216304 ===
--- generated: 811cfb1c8452
+-- generated: 5c3a8314750d
 NS.RegisterNamedMob(216304, {
     name = "Invasive Fungalbruiser",
     subtitle = "Fungarian",
@@ -2228,7 +2182,6 @@ NS.RegisterNamedMob(216304, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Fungalbruisers are fungarians located in Pillar-nest Vosh in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -2244,7 +2197,7 @@ NS.RegisterNamedMob(216304, {
 -- === END: 216304 ===
 
 -- === ENTRY: 215598 ===
--- generated: 7d78613f7b3c
+-- generated: 2617529b0b8d
 NS.RegisterNamedMob(215598, {
     name = "Kaheti Siegelord",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -2260,7 +2213,6 @@ NS.RegisterNamedMob(215598, {
         { "Status", "Killable" },
     },
     summary = [=[Kaheti Siegelords are nerubian spiderlords located at Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432127,
@@ -2292,7 +2244,7 @@ NS.RegisterNamedMob(215598, {
 -- === END: 215598 ===
 
 -- === ENTRY: 226216 ===
--- generated: 387ddd91411d
+-- generated: d72e08152700
 NS.RegisterNamedMob(226216, {
     name = "Hungry Jawcrawler",
     subtitle = "Jawcrawler",
@@ -2306,7 +2258,6 @@ NS.RegisterNamedMob(226216, {
         { "Status", "Killable" },
     },
     summary = [=[Hungry Jawcrawlers are jawcrawlers located near Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -2320,7 +2271,7 @@ NS.RegisterNamedMob(226216, {
 -- === END: 226216 ===
 
 -- === ENTRY: 219074 ===
--- generated: 032b38b8c2bf
+-- generated: e579b3a1f4c8
 NS.RegisterNamedMob(219074, {
     name = "Incensed Fungus",
     subtitle = "Lashroom",
@@ -2335,7 +2286,6 @@ NS.RegisterNamedMob(219074, {
         { "Status", "Killable" },
     },
     summary = [=[Incensed Fungi are lashrooms located outside Rak-Ush in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -2399,7 +2349,7 @@ NS.RegisterNamedMob(241235, {
 -- === END: 241235 ===
 
 -- === ENTRY: 216246 ===
--- generated: b78451c327c7
+-- generated: a0a7b189e567
 NS.RegisterNamedMob(216246, {
     name = "Lashroom (Khaz Algar)",
     subtitle = "Lashroom",
@@ -2413,7 +2363,6 @@ NS.RegisterNamedMob(216246, {
         { "Status", "Killable" },
     },
     summary = [=[Lashrooms are lashrooms who appear when interacting with Disturbed Earths throughout Khaz Algar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -2457,7 +2406,7 @@ NS.RegisterNamedMob(225702, {
 -- === END: 225702 ===
 
 -- === ENTRY: 216247 ===
--- generated: 609164aecf99
+-- generated: ff2978649bf0
 NS.RegisterNamedMob(216247, {
     name = "Nerubian Ambusher",
     subtitle = "Nerubian · Azj-Kahet",
@@ -2473,7 +2422,6 @@ NS.RegisterNamedMob(216247, {
         { "Status", "Killable" },
     },
     summary = [=[Nerubian Ambushers are nerubians who appear when interacting with Disturbed Earths in Khaz Algar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432142,
@@ -2504,7 +2452,7 @@ NS.RegisterNamedMob(216247, {
 -- === END: 216247 ===
 
 -- === ENTRY: 216049 ===
--- generated: a52d2f4ad8a6
+-- generated: ea8f0e889703
 NS.RegisterNamedMob(216049, {
     name = "The Oozekhan",
     subtitle = "Slime giant",
@@ -2518,7 +2466,6 @@ NS.RegisterNamedMob(216049, {
         { "Status", "Killable" },
     },
     summary = [=[The Oozekhan is a rare slime giant located in the Maddening Deep in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446843,
@@ -2563,7 +2510,7 @@ NS.RegisterNamedMob(216049, {
 -- === END: 216049 ===
 
 -- === ENTRY: 222150 ===
--- generated: d837b2db9b7f
+-- generated: 79eb8f75e847
 NS.RegisterNamedMob(222150, {
     name = "Colormancer Nirethi",
     subtitle = "Nerubian sage",
@@ -2577,7 +2524,6 @@ NS.RegisterNamedMob(222150, {
         { "Status", "Killable" },
     },
     summary = [=[Colormancer Nirethi is a nerubian sage located in Rak-Ahat in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431702,
@@ -2597,7 +2543,7 @@ NS.RegisterNamedMob(222150, {
 -- === END: 222150 ===
 
 -- === ENTRY: 217744 ===
--- generated: 57cfbd7893e2
+-- generated: b7ed1741ea60
 NS.RegisterNamedMob(217744, {
     name = "Liverseeker",
     subtitle = "Kobyss · Gutter tribe",
@@ -2612,7 +2558,6 @@ NS.RegisterNamedMob(217744, {
         { "Status", "Killable" },
     },
     summary = [=[Liverseeker is a kobyss located in the Salien Gutters in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451608,
@@ -2641,7 +2586,7 @@ NS.RegisterNamedMob(217744, {
 -- === END: 217744 ===
 
 -- === ENTRY: 224663 ===
--- generated: 86d21ef4cc15
+-- generated: ea706eda61f1
 NS.RegisterNamedMob(224663, {
     name = "Mesmerized Flyer",
     subtitle = "Nerubian flyer · Azj-Kahet",
@@ -2658,7 +2603,6 @@ NS.RegisterNamedMob(224663, {
     summary = [=[
         Mesmerized Flyer is a nerubian flyer found in Azj-Kahet. They are summoned by Swarm-Maven Donmiss and encountered during Kaheti Hospitality.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458508,
@@ -2672,7 +2616,7 @@ NS.RegisterNamedMob(224663, {
 -- === END: 224663 ===
 
 -- === ENTRY: 229678 ===
--- generated: 876ed3b47f9e
+-- generated: d62c676e91ef
 NS.RegisterNamedMob(229678, {
     name = "Malfunctioning Defense Turret",
     subtitle = "Cogwalker",
@@ -2687,7 +2631,6 @@ NS.RegisterNamedMob(229678, {
     summary = [=[
         Malfunctioning Defense Turrets are cogwalkers that have a chance to appear when collecting Odd Glob of Wax and launch a cone of fire at the adventurers direction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 462782,
@@ -2701,7 +2644,7 @@ NS.RegisterNamedMob(229678, {
 -- === END: 229678 ===
 
 -- === ENTRY: 211582 ===
--- generated: 30375bef854a
+-- generated: 396cbbd04804
 NS.RegisterNamedMob(211582, {
     name = "Mi'thk",
     subtitle = "Nerubian",
@@ -2715,7 +2658,6 @@ NS.RegisterNamedMob(211582, {
         { "Status", "Killable" },
     },
     summary = [=[Mi'thk is a nerubian located in Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 448897,
@@ -2756,7 +2698,7 @@ NS.RegisterNamedMob(211582, {
 -- === END: 211582 ===
 
 -- === ENTRY: 216050 ===
--- generated: 5715618d13e4
+-- generated: df3d0b90928d
 NS.RegisterNamedMob(216050, {
     name = "Harvester Qixt",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -2771,7 +2713,6 @@ NS.RegisterNamedMob(216050, {
         { "Status", "Killable" },
     },
     summary = [=[Harvester Qixt is an ascended nerubian located in the Maddening Deep in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456317,
@@ -2813,7 +2754,7 @@ NS.RegisterNamedMob(216050, {
 -- === END: 216050 ===
 
 -- === ENTRY: 216044 ===
--- generated: a86011926e6d
+-- generated: 2432ebfd976b
 NS.RegisterNamedMob(216044, {
     name = "Maddened Siegebomber",
     subtitle = "Stagshell",
@@ -2827,7 +2768,6 @@ NS.RegisterNamedMob(216044, {
         { "Status", "Killable" },
     },
     summary = [=[Maddened Siegebomber is a stagshell that flies around the Salien Gutters in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449640,
@@ -2868,7 +2808,7 @@ NS.RegisterNamedMob(216044, {
 -- === END: 216044 ===
 
 -- === ENTRY: 216043 ===
--- generated: 1df91a7e3203
+-- generated: 9d31d9563fbc
 NS.RegisterNamedMob(216043, {
     name = "Monstrous Lasharoth",
     subtitle = "Lashroom",
@@ -2882,7 +2822,6 @@ NS.RegisterNamedMob(216043, {
         { "Status", "Killable" },
     },
     summary = [=[Monstrous Lasharoth is a lashroom located east of the Salien Gutters in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -2916,7 +2855,7 @@ NS.RegisterNamedMob(216043, {
 -- === END: 216043 ===
 
 -- === ENTRY: 216051 ===
--- generated: 2f4010c880f4
+-- generated: a198d78f9287
 NS.RegisterNamedMob(216051, {
     name = "Umbraclaw Matra",
     subtitle = "Stagshell · Azj-Kahet",
@@ -2933,7 +2872,6 @@ NS.RegisterNamedMob(216051, {
     summary = [=[
         Umbraclaw Matra is a stagshell located at Arathi's End in Azj-Kahet. It is standing surrounded by Lamplighter Recruits and can be seen eating one of them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456258,
@@ -2998,7 +2936,7 @@ NS.RegisterNamedMob(221067, {
 -- === END: 221067 ===
 
 -- === ENTRY: 219764 ===
--- generated: 4ef0745d76ff
+-- generated: 764eed56c9ee
 NS.RegisterNamedMob(219764, {
     name = "Phosphorescent Lampyrid",
     subtitle = "Glowmite",
@@ -3013,7 +2951,6 @@ NS.RegisterNamedMob(219764, {
         { "Status", "Killable" },
     },
     summary = [=[Phosphorescent Lampyrids are glowmites located throughout Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 452204,
@@ -3033,7 +2970,7 @@ NS.RegisterNamedMob(219764, {
 -- === END: 219764 ===
 
 -- === ENTRY: 214081 ===
--- generated: 08edd05e1149
+-- generated: da3efa953b94
 NS.RegisterNamedMob(214081, {
     name = "Razormouth Devourer",
     subtitle = "Jawcrawler",
@@ -3047,7 +2984,6 @@ NS.RegisterNamedMob(214081, {
         { "Status", "Killable" },
     },
     summary = [=[Razormouth Devourers are jawcrawlers located in the Wormlands in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -3072,7 +3008,7 @@ NS.RegisterNamedMob(214081, {
 -- === END: 214081 ===
 
 -- === ENTRY: 214285 ===
--- generated: 5edaefa2ff73
+-- generated: adad339dda51
 NS.RegisterNamedMob(214285, {
     name = "Razormouth Wormling",
     subtitle = "Jawcrawler",
@@ -3089,7 +3025,6 @@ NS.RegisterNamedMob(214285, {
     summary = [=[
         Razormouth Wormling are jawcrawlers located in the various caves throughout the Wormlands in Azj-Kahet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432920,
@@ -3103,7 +3038,7 @@ NS.RegisterNamedMob(214285, {
 -- === END: 214285 ===
 
 -- === ENTRY: 229563 ===
--- generated: cb4c2a54b948
+-- generated: 3c540d2be798
 NS.RegisterNamedMob(229563, {
     name = "Noxious Mycelium",
     subtitle = "Lashroom",
@@ -3118,7 +3053,6 @@ NS.RegisterNamedMob(229563, {
         { "Status", "Killable" },
     },
     summary = [=[Noxious Myceliums are lashrooms located outside Rak-Ush in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -3134,7 +3068,7 @@ NS.RegisterNamedMob(229563, {
 -- === END: 229563 ===
 
 -- === ENTRY: 225488 ===
--- generated: b3ae603979e4
+-- generated: da131fd07417
 NS.RegisterNamedMob(225488, {
     name = "Mycotic Jawcrawler",
     subtitle = "Jawcrawler",
@@ -3149,7 +3083,6 @@ NS.RegisterNamedMob(225488, {
         { "Status", "Killable" },
     },
     summary = [=[Mycotic Jawcrawlers are jawcrawlers located in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -3196,7 +3129,7 @@ NS.RegisterNamedMob(223749, {
 -- === END: 223749 ===
 
 -- === ENTRY: 241228 ===
--- generated: aabef8416203
+-- generated: 485f2da7a3ab
 NS.RegisterNamedMob(241228, {
     name = "Dissenter Oathland",
     subtitle = "Arathi · Order of Night",
@@ -3211,7 +3144,6 @@ NS.RegisterNamedMob(241228, {
         { "Status", "Killable" },
     },
     summary = [=[Dissenter Oathland is an Arathi located in Rak-Zakaz in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1226948,
@@ -3239,7 +3171,7 @@ NS.RegisterNamedMob(241228, {
 -- === END: 241228 ===
 
 -- === ENTRY: 218065 ===
--- generated: cecdea2e436c
+-- generated: 0ee44a8a6362
 NS.RegisterNamedMob(218065, {
     name = "Scalpel of Xishirra",
     subtitle = "Undercrawler",
@@ -3253,7 +3185,6 @@ NS.RegisterNamedMob(218065, {
         { "Status", "Killable" },
     },
     summary = [=[Scalpel of Xishirra is an undercrawler that spawns in Pillar-nest Xesh in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440372,
@@ -3273,7 +3204,7 @@ NS.RegisterNamedMob(218065, {
 -- === END: 218065 ===
 
 -- === ENTRY: 221550 ===
--- generated: 40874c9899c0
+-- generated: d1819df62ed6
 NS.RegisterNamedMob(221550, {
     name = "Ren'khat",
     subtitle = "Ascended nerubian",
@@ -3287,7 +3218,6 @@ NS.RegisterNamedMob(221550, {
         { "Location", "Rak-Ahat, Azj-Kahet" },
     },
     summary = [=[Ren'khat is an ascended nerubian located in Rak-Ahat in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453894,
@@ -3321,7 +3251,7 @@ NS.RegisterNamedMob(221550, {
 -- === END: 221550 ===
 
 -- === ENTRY: 223834 ===
--- generated: bc05a3cfdcec
+-- generated: 1cf40594c37c
 NS.RegisterNamedMob(223834, {
     name = "Shyalude",
     subtitle = "Jawcrawler",
@@ -3335,7 +3265,6 @@ NS.RegisterNamedMob(223834, {
         { "Status", "Killable" },
     },
     summary = [=[Shyalude is a jawcrawler located in Rak-Ush in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449290,
@@ -3367,7 +3296,7 @@ NS.RegisterNamedMob(223834, {
 -- === END: 223834 ===
 
 -- === ENTRY: 222660 ===
--- generated: 9dde574ed9ab
+-- generated: 4c05102fb3c1
 NS.RegisterNamedMob(222660, {
     name = "Shard of Gorribal",
     subtitle = "Ice elemental",
@@ -3384,7 +3313,6 @@ NS.RegisterNamedMob(222660, {
     summary = [=[
         Shard of Gorribal is an ice elemental located in Azj-Kahet during Worldsoul Memory: A Wounded Soul event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456193,
@@ -3412,7 +3340,7 @@ NS.RegisterNamedMob(222660, {
 -- === END: 222660 ===
 
 -- === ENTRY: 221032 ===
--- generated: 5905d3a46857
+-- generated: f87fe1982f8c
 NS.RegisterNamedMob(221032, {
     name = "Rhak'ik",
     subtitle = "Nerubian · Azj-Kahet",
@@ -3427,7 +3355,6 @@ NS.RegisterNamedMob(221032, {
         { "Status", "Killable" },
     },
     summary = [=[Rhak'ik is a nerubian that patrols the Silken Path in Azj-Kahet alongside Khak'ik.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454877,
@@ -3453,7 +3380,7 @@ NS.RegisterNamedMob(221032, {
 -- === END: 221032 ===
 
 -- === ENTRY: 216052 ===
--- generated: b483f9a75e71
+-- generated: 513e142b9b01
 NS.RegisterNamedMob(216052, {
     name = "Skirmisher Sa'zryk",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -3468,7 +3395,6 @@ NS.RegisterNamedMob(216052, {
         { "Status", "Killable" },
     },
     summary = [=[Skirmisher Sa'zryk is an ascended nerubian located at Arathi's End in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 458106,
@@ -3517,7 +3443,7 @@ NS.RegisterNamedMob(216052, {
 -- === END: 216052 ===
 
 -- === ENTRY: 217997 ===
--- generated: 8d1dbe6331d0
+-- generated: c108cb53664e
 NS.RegisterNamedMob(217997, {
     name = "Slam Scavenger",
     subtitle = "Skitterling · Azj-Kahet",
@@ -3532,7 +3458,6 @@ NS.RegisterNamedMob(217997, {
         { "Status", "Killable" },
     },
     summary = [=[Slam Scavengers are skitterlings located at the Ruptured Lake in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 442627,
@@ -3566,7 +3491,7 @@ NS.RegisterNamedMob(217997, {
 -- === END: 217997 ===
 
 -- === ENTRY: 215592 ===
--- generated: 7a2aba04d4cc
+-- generated: b7f00e7cfdda
 NS.RegisterNamedMob(215592, {
     name = "Siegehold Fortifier",
     subtitle = "Nerubian · Azj-Kahet",
@@ -3582,7 +3507,6 @@ NS.RegisterNamedMob(215592, {
         { "Status", "Killable" },
     },
     summary = [=[Siegehold Fortifiers are nerubians located at Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431639,
@@ -3610,7 +3534,7 @@ NS.RegisterNamedMob(215592, {
 -- === END: 215592 ===
 
 -- === ENTRY: 215594 ===
--- generated: 521c1c9ad813
+-- generated: 45ed62bca70a
 NS.RegisterNamedMob(215594, {
     name = "Siegehold Spinstitch",
     subtitle = "Nerubian · Azj-Kahet",
@@ -3625,7 +3549,6 @@ NS.RegisterNamedMob(215594, {
         { "Status", "Killable" },
     },
     summary = [=[Siegehold Spinstitches are nerubians located at Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431552,
@@ -3649,7 +3572,7 @@ NS.RegisterNamedMob(215594, {
 -- === END: 215594 ===
 
 -- === ENTRY: 226005 ===
--- generated: 0a5d4ce5bea6
+-- generated: e414d1d56ad5
 NS.RegisterNamedMob(226005, {
     name = "Scavenger Stagshell",
     subtitle = "Stagshell",
@@ -3664,7 +3587,6 @@ NS.RegisterNamedMob(226005, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenger Stagshells are stagshells located in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401209,
@@ -3678,7 +3600,7 @@ NS.RegisterNamedMob(226005, {
 -- === END: 226005 ===
 
 -- === ENTRY: 225449 ===
--- generated: ad3b0c1123d4
+-- generated: e6011a935481
 NS.RegisterNamedMob(225449, {
     name = "Scattering Sporbit",
     subtitle = "Spore",
@@ -3692,7 +3614,6 @@ NS.RegisterNamedMob(225449, {
         { "Status", "Killable" },
     },
     summary = [=[Scattering Sporbits are spores located just outside of Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 444909,
@@ -3708,7 +3629,7 @@ NS.RegisterNamedMob(225449, {
 -- === END: 225449 ===
 
 -- === ENTRY: 225525 ===
--- generated: 68a2b697024d
+-- generated: 2e9f125fa0f2
 NS.RegisterNamedMob(225525, {
     name = "Spined Bilespitter",
     subtitle = "Eel",
@@ -3723,7 +3644,6 @@ NS.RegisterNamedMob(225525, {
         { "Status", "Killable" },
     },
     summary = [=[Spined Bilespitters are eels located in the Lightless Channels in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388349,
@@ -3744,7 +3664,7 @@ NS.RegisterNamedMob(225525, {
 -- === END: 225525 ===
 
 -- === ENTRY: 229596 ===
--- generated: 2a0d0634bdba
+-- generated: cc06c2bde714
 NS.RegisterNamedMob(229596, {
     name = "Rotglow Settler",
     subtitle = "Fungarian",
@@ -3758,7 +3678,6 @@ NS.RegisterNamedMob(229596, {
         { "Status", "Killable" },
     },
     summary = [=[Rotglow Settlers are fungarians located inside Deepwalker Pass in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -3794,7 +3713,7 @@ NS.RegisterNamedMob(229597, {
 -- === END: 229597 ===
 
 -- === ENTRY: 218009 ===
--- generated: 3c91dd4fa4d2
+-- generated: a56eda8fc14b
 NS.RegisterNamedMob(218009, {
     name = "Snapjaw Ploughworm",
     subtitle = "Jawcrawler",
@@ -3809,7 +3728,6 @@ NS.RegisterNamedMob(218009, {
         { "Status", "Killable" },
     },
     summary = [=[Snapjaw Ploughworms are jawcrawlers located in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -3823,7 +3741,7 @@ NS.RegisterNamedMob(218009, {
 -- === END: 218009 ===
 
 -- === ENTRY: 229595 ===
--- generated: f74c6f10e296
+-- generated: 5a47c3cf3293
 NS.RegisterNamedMob(229595, {
     name = "Rotglow Sporeslinger",
     subtitle = "Fungarian · Rotglow",
@@ -3838,7 +3756,6 @@ NS.RegisterNamedMob(229595, {
         { "Status", "Killable" },
     },
     summary = [=[Rotglow Sporeslingers are fungarians located inside Deepwalker Pass in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440181,
@@ -3852,7 +3769,7 @@ NS.RegisterNamedMob(229595, {
 -- === END: 229595 ===
 
 -- === ENTRY: 229594 ===
--- generated: 1d81415ca4b3
+-- generated: 87a53073626e
 NS.RegisterNamedMob(229594, {
     name = "Rotglow Pathkeeper",
     subtitle = "Fungarian · Rotglow",
@@ -3867,7 +3784,6 @@ NS.RegisterNamedMob(229594, {
         { "Status", "Killable" },
     },
     summary = [=[Rotglow Pathkeepers are fungarians located inside Deepwalker Pass in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440162,
@@ -3883,7 +3799,7 @@ NS.RegisterNamedMob(229594, {
 -- === END: 229594 ===
 
 -- === ENTRY: 224282 ===
--- generated: 9506763f8a33
+-- generated: c4dd7bfd8106
 NS.RegisterNamedMob(224282, {
     name = "Soulboil",
     subtitle = "Haunt",
@@ -3898,7 +3814,6 @@ NS.RegisterNamedMob(224282, {
         { "Status", "Killable" },
     },
     summary = [=[Soulboil is a haunt located in Azj-Kahet during Worldsoul Memory: A Wounded Soul event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455013,
@@ -3947,7 +3862,7 @@ NS.RegisterNamedMob(222350, {
 -- === END: 222350 ===
 
 -- === ENTRY: 215991 ===
--- generated: d0a0cd1b00b4
+-- generated: eee2365272c3
 NS.RegisterNamedMob(215991, {
     name = "Seige Sniffer",
     subtitle = "Stagshell",
@@ -3961,7 +3876,6 @@ NS.RegisterNamedMob(215991, {
         { "Status", "Killable" },
     },
     summary = [=[Seige Sniffers are stagshells located in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431544,
@@ -3975,7 +3889,7 @@ NS.RegisterNamedMob(215991, {
 -- === END: 215991 ===
 
 -- === ENTRY: 222190 ===
--- generated: fde13b7f43c8
+-- generated: 664c7fb1d972
 NS.RegisterNamedMob(222190, {
     name = "Surek'Tak the Sundered",
     subtitle = "Nerubian hulk · Azj-Kahet",
@@ -3990,7 +3904,6 @@ NS.RegisterNamedMob(222190, {
         { "Status", "Killable" },
     },
     summary = [=[Surek'Tak the Sundered is a nerubian hulk located in the Sundered's Crucible in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 446646,
@@ -4017,7 +3930,7 @@ NS.RegisterNamedMob(222190, {
 -- === END: 222190 ===
 
 -- === ENTRY: 221932 ===
--- generated: 1aac2332814b
+-- generated: 7fc704bdfa58
 NS.RegisterNamedMob(221932, {
     name = "Webwarper Tath'rhiz",
     subtitle = "Nerubian",
@@ -4031,7 +3944,6 @@ NS.RegisterNamedMob(221932, {
         { "Status", "Killable" },
     },
     summary = [=[Webwarper Tath'rhiz is a nerubian located in Rak-Ahat in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431612,
@@ -4058,7 +3970,7 @@ NS.RegisterNamedMob(221932, {
 -- === END: 221932 ===
 
 -- === ENTRY: 216544 ===
--- generated: 86ae20e240bd
+-- generated: 48bdd3e0c28f
 NS.RegisterNamedMob(216544, {
     name = "Sureki String Leader",
     subtitle = "Nerubian · Azj-Kahet, Sureki",
@@ -4073,7 +3985,6 @@ NS.RegisterNamedMob(216544, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki String Leaders are nerubians found in the Burrows in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445808,
@@ -4119,7 +4030,7 @@ NS.RegisterNamedMob(216544, {
 -- === END: 216544 ===
 
 -- === ENTRY: 216554 ===
--- generated: 9a1b2d9f0b24
+-- generated: a6202faaa4da
 NS.RegisterNamedMob(216554, {
     name = "Sureki String Conductor",
     subtitle = "Nerubian sage · Azj-Kahet, Sureki",
@@ -4134,7 +4045,6 @@ NS.RegisterNamedMob(216554, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki String Conductors are nerubian sages found in the Burrows in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431691,
@@ -4177,7 +4087,7 @@ NS.RegisterNamedMob(216554, {
 -- === END: 216554 ===
 
 -- === ENTRY: 215987 ===
--- generated: 528b7bce2cc7
+-- generated: 0f9bfcb28b71
 NS.RegisterNamedMob(215987, {
     name = "Siege Marshal Tekhzok",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -4194,7 +4104,6 @@ NS.RegisterNamedMob(215987, {
     summary = [=[
         Siege Marshal Tekhzok is a nerubian spiderlord located in the Eastern Span in Azj-Kahet. He was overseeing the preparations in the area until he was targeted for assassination by Lilian Voss who sent adventurers to throw pheromones at Tekhzok, causing nearby nerubians to attack him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 431744,
@@ -4221,7 +4130,7 @@ NS.RegisterNamedMob(215987, {
 -- === END: 215987 ===
 
 -- === ENTRY: 216047 ===
--- generated: d3120c271f69
+-- generated: 471719975aef
 NS.RegisterNamedMob(216047, {
     name = "The One Left",
     subtitle = "Deepwalker",
@@ -4235,7 +4144,6 @@ NS.RegisterNamedMob(216047, {
         { "Status", "Killable" },
     },
     summary = [=[The One Left is a deepwalker located in a cave in Deepwalker Pass in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454463,
@@ -4273,7 +4181,7 @@ NS.RegisterNamedMob(216047, {
 -- === END: 216047 ===
 
 -- === ENTRY: 224218 ===
--- generated: 69aba62b12cd
+-- generated: a9da99bdf373
 NS.RegisterNamedMob(224218, {
     name = "Territorial Deepwalker",
     subtitle = "Deepwalker",
@@ -4287,7 +4195,6 @@ NS.RegisterNamedMob(224218, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Deepwalkers are deepwalkers located in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 451837,
@@ -4306,7 +4213,7 @@ NS.RegisterNamedMob(224218, {
 -- === END: 224218 ===
 
 -- === ENTRY: 221954 ===
--- generated: 45ae75a06ff2
+-- generated: 356bf7b79580
 NS.RegisterNamedMob(221954, {
     name = "Sunken River Eel",
     subtitle = "Eel",
@@ -4321,7 +4228,6 @@ NS.RegisterNamedMob(221954, {
         { "Status", "Killable" },
     },
     summary = [=[Sunken River Eels are eels located in the waters surrounding the Weaver's Lair in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385264,
@@ -4340,7 +4246,7 @@ NS.RegisterNamedMob(221954, {
 -- === END: 221954 ===
 
 -- === ENTRY: 225520 ===
--- generated: 11f821299b4f
+-- generated: e2621801a937
 NS.RegisterNamedMob(225520, {
     name = "Spined Slitherer",
     subtitle = "Eel",
@@ -4354,7 +4260,6 @@ NS.RegisterNamedMob(225520, {
         { "Status", "Killable" },
     },
     summary = [=[Spined Slitherers are eels located in the Lightless Channels in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445236,
@@ -4368,7 +4273,7 @@ NS.RegisterNamedMob(225520, {
 -- === END: 225520 ===
 
 -- === ENTRY: 229624 ===
--- generated: d1f067bbf94c
+-- generated: e493584db728
 NS.RegisterNamedMob(229624, {
     name = "Territorial Lasher",
     subtitle = "Lashroom",
@@ -4382,7 +4287,6 @@ NS.RegisterNamedMob(229624, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Lashers are lashrooms located in Deepwalker Pass in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 440912,
@@ -4555,7 +4459,7 @@ NS.RegisterNamedMob(240637, {
 -- === END: 240637 ===
 
 -- === ENTRY: 215599 ===
--- generated: 759ff661904b
+-- generated: 953e40d3e4e0
 NS.RegisterNamedMob(215599, {
     name = "Sureki Siegelord",
     subtitle = "Nerubian spiderlord · Sureki, Azj-Kahet",
@@ -4570,7 +4474,6 @@ NS.RegisterNamedMob(215599, {
         { "Status", "Killable" },
     },
     summary = [=[Sureki Siegelords are nerubian spiderlords located in Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449896,
@@ -4614,7 +4517,7 @@ NS.RegisterNamedMob(241230, {
 -- === END: 241230 ===
 
 -- === ENTRY: 222654 ===
--- generated: ff57b780e280
+-- generated: 960f94d841bf
 NS.RegisterNamedMob(222654, {
     name = "Spiz'na the Traitor",
     subtitle = "Nerubian spiderlord",
@@ -4630,7 +4533,6 @@ NS.RegisterNamedMob(222654, {
     summary = [=[
         Spiz'na the Traitor is the worldsoul memory of a nerubian spiderlord located in Azj-Kahet during Worldsoul Memory: Old Gods Forsaken event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456124,
@@ -4657,7 +4559,7 @@ NS.RegisterNamedMob(222654, {
 -- === END: 222654 ===
 
 -- === ENTRY: 216046 ===
--- generated: 6965874d6e5b
+-- generated: b49b8603643c
 NS.RegisterNamedMob(216046, {
     name = "Tka'ktath",
     subtitle = "Skyrazor · Azj-Kahet",
@@ -4674,7 +4576,6 @@ NS.RegisterNamedMob(216046, {
     summary = [=[
         Tka'ktath is a skyrazor found in the Salien Gutters in Azj-Kahet. It spawns with a zone-wide emote: "The shadow of a hungering beast moves over the city." After the emote appears, it takes nearly three minutes to fly to the rest location in the Salien Gutters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454765,
@@ -4718,7 +4619,7 @@ NS.RegisterNamedMob(216046, {
 -- === END: 216046 ===
 
 -- === ENTRY: 222895 ===
--- generated: a50a48b625f7
+-- generated: 46676d8dd7e4
 NS.RegisterNamedMob(222895, {
     name = "Vexidal",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -4733,7 +4634,6 @@ NS.RegisterNamedMob(222895, {
         { "Status", "Killable" },
     },
     summary = [=[Vexidal is an ascended nerubian found in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 443027,
@@ -4774,7 +4674,7 @@ NS.RegisterNamedMob(217209, {
 -- === END: 217209 ===
 
 -- === ENTRY: 215600 ===
--- generated: 12e46a5c1d5d
+-- generated: 40fbec7c975d
 NS.RegisterNamedMob(215600, {
     name = "Tij'allet",
     subtitle = "Ascended nerubian · Azj-Kahet",
@@ -4789,7 +4689,6 @@ NS.RegisterNamedMob(215600, {
         { "Status", "Killable" },
     },
     summary = [=[Tij'allet is an Ascended nerubian located in Siegehold in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449017,
@@ -4837,7 +4736,7 @@ NS.RegisterNamedMob(215600, {
 -- === END: 215600 ===
 
 -- === ENTRY: 216037 ===
--- generated: 9ba4e8f5b258
+-- generated: 58f4c65f84c1
 NS.RegisterNamedMob(216037, {
     name = "Vilewing",
     subtitle = "Nerubian flyer · Azj-Kahet",
@@ -4852,7 +4751,6 @@ NS.RegisterNamedMob(216037, {
         { "Status", "Killable" },
     },
     summary = [=[Vilewing is a nerubian flyer located at the Ruptured Lake in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 449817,
@@ -4891,7 +4789,7 @@ NS.RegisterNamedMob(216037, {
 -- === END: 216037 ===
 
 -- === ENTRY: 216034 ===
--- generated: ff9d87c6cea6
+-- generated: 790a5b2fcaf1
 NS.RegisterNamedMob(216034, {
     name = "XT-Minecrusher 8700",
     subtitle = "Extractor",
@@ -4905,7 +4803,6 @@ NS.RegisterNamedMob(216034, {
         { "Status", "Killable" },
     },
     summary = [=[The Groundskeeper is an extractor located in a cave near Mmarl in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455203,
@@ -4946,7 +4843,7 @@ NS.RegisterNamedMob(216034, {
 -- === END: 216034 ===
 
 -- === ENTRY: 222624 ===
--- generated: ef4d8d6749ca
+-- generated: 3e4fe0eba790
 NS.RegisterNamedMob(222624, {
     name = "Deepcrawler Tx'kesh",
     subtitle = "Nerubian spiderlord · Azj-Kahet",
@@ -4961,7 +4858,6 @@ NS.RegisterNamedMob(222624, {
         { "Status", "Killable" },
     },
     summary = [=[Deepcrawler Tx'kesh is a nerubian spiderlord located at Arathi's End in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455939,
@@ -4998,7 +4894,7 @@ NS.RegisterNamedMob(222624, {
 -- === END: 222624 ===
 
 -- === ENTRY: 213922 ===
--- generated: 62b26f012c63
+-- generated: 71364f4cfe4f
 NS.RegisterNamedMob(213922, {
     name = "Wild Razormouth",
     subtitle = "Jawcrawler",
@@ -5014,7 +4910,6 @@ NS.RegisterNamedMob(213922, {
     summary = [=[
         Wild Razormouths are jawcrawlers located in the Wormlands in Azj-Kahet. They can't be seen initially, but upon entering the Wormlands, a bar will appear on the player's screen called "Tremorsense" that says, "Something is hearing you move. Stand still or on thick rocks to avoid detection." Partially filling the bar will make them appear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 445984,
@@ -5103,7 +4998,7 @@ NS.RegisterNamedMob(241239, {
 -- === END: 241239 ===
 
 -- === ENTRY: 222616 ===
--- generated: 8837ac5ffe6e
+-- generated: bedce018d3ae
 NS.RegisterNamedMob(222616, {
     name = "The Rebellious Queen",
     subtitle = "Nerubian queen",
@@ -5119,7 +5014,6 @@ NS.RegisterNamedMob(222616, {
     summary = [=[
         The Rebellious Queen is the worldsoul memory of a nerubian queen located in Azj-Kahet during Worldsoul Memory: Old Gods Forsaken event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456326,
@@ -5151,7 +5045,7 @@ NS.RegisterNamedMob(222616, {
 -- === END: 222616 ===
 
 -- === ENTRY: 222630 ===
--- generated: 5b24040401a8
+-- generated: dda297da4ceb
 NS.RegisterNamedMob(222630, {
     name = "Vin'ris the Corruptor",
     subtitle = "Aqir",
@@ -5167,7 +5061,6 @@ NS.RegisterNamedMob(222630, {
     summary = [=[
         Vin'ris the Corruptor is the worldsoul memory of a aqir located in the Old Sacrificial Pit in the City of Threads during Worldsoul Memory: Old Gods Forsaken event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 455415,
@@ -5194,7 +5087,7 @@ NS.RegisterNamedMob(222630, {
 -- === END: 222630 ===
 
 -- === ENTRY: 222626 ===
--- generated: 54e63313956b
+-- generated: ff52faf71288
 NS.RegisterNamedMob(222626, {
     name = "Vil'vim the Mindtwister",
     subtitle = "N'raqi",
@@ -5210,7 +5103,6 @@ NS.RegisterNamedMob(222626, {
     summary = [=[
         Vil'vim the Mindtwister is the worldsoul memory of a n'raqi located in Azj-Kahet during Worldsoul Memory: Old Gods Forsaken event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456044,
@@ -5235,7 +5127,7 @@ NS.RegisterNamedMob(222626, {
 -- === END: 222626 ===
 
 -- === ENTRY: 222628 ===
--- generated: 1db183319256
+-- generated: 69026b55a8be
 NS.RegisterNamedMob(222628, {
     name = "Yoh'nath the Ender",
     subtitle = "C'Thrax",
@@ -5251,7 +5143,6 @@ NS.RegisterNamedMob(222628, {
     summary = [=[
         Yoh'nath the Ender is the worldsoul memory of a c'thrax located in Azj-Kahet during Worldsoul Memory: Old Gods Forsaken event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 456803,
@@ -5276,7 +5167,7 @@ NS.RegisterNamedMob(222628, {
 -- === END: 222628 ===
 
 -- === ENTRY: 222671 ===
--- generated: de8b55ea728b
+-- generated: 498fabed6823
 NS.RegisterNamedMob(222671, {
     name = "Widowcore",
     subtitle = "Fire spider",
@@ -5291,7 +5182,6 @@ NS.RegisterNamedMob(222671, {
         { "Status", "Killable" },
     },
     summary = [=[Widowcore is a fire spider located in Azj-Kahet during Worldsoul Memory: A Wounded Soul event.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lava Blast",
@@ -5388,7 +5278,7 @@ NS.RegisterNamedMob(222343, {
 -- === END: 222343 ===
 
 -- === ENTRY: 221934 ===
--- generated: 543a8bbfd5f0
+-- generated: 846187b22839
 NS.RegisterNamedMob(221934, {
     name = "Seam Reaper Zhir'ix",
     subtitle = "Nerubian",
@@ -5402,7 +5292,6 @@ NS.RegisterNamedMob(221934, {
         { "Status", "Killable" },
     },
     summary = [=[Seam Reaper Zhir'ix is a nerubian located in Rak-Ahat in Azj-Kahet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 432142,
@@ -5427,7 +5316,7 @@ NS.RegisterNamedMob(221934, {
 -- === END: 221934 ===
 
 -- === ENTRY: 215988 ===
--- generated: c35dd79dca01
+-- generated: 6970903d7b31
 NS.RegisterNamedMob(215988, {
     name = "Royal Quartermaster Ze'erik",
     subtitle = "Ascended nerubian · Sureki",
@@ -5444,7 +5333,6 @@ NS.RegisterNamedMob(215988, {
     summary = [=[
         Royal Quartermaster Ze'erik is an ascended nerubian located in the Eastern Span in Azj-Kahet. He was overseeing the preparations in the area until he was targeted for assassination by Lilian Voss who sent adventurers to throw pheromones at Ze'erik, causing nearby nerubians to attack him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 453509,

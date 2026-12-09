@@ -31,7 +31,7 @@ NS.RegisterNamedMob(26272, {
 -- === END: 26272 ===
 
 -- === ENTRY: 55112 ===
--- generated: 75a0a92d637f
+-- generated: ff35bdf63126
 NS.RegisterNamedMob(55112, {
     name = "Twilight Bruiser",
     subtitle = "Orc · Twilight's Hammer",
@@ -46,7 +46,6 @@ NS.RegisterNamedMob(55112, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Bruisers are orcs found in Galakrond's Rest in Hour of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 103001,
@@ -78,7 +77,7 @@ NS.RegisterNamedMob(55112, {
 -- === END: 55112 ===
 
 -- === ENTRY: 55106 ===
--- generated: 2471e84af909
+-- generated: 9e2561256f80
 NS.RegisterNamedMob(55106, {
     name = "Twilight Assassin",
     subtitle = "Blood elf · Twilight's Hammer",
@@ -95,7 +94,6 @@ NS.RegisterNamedMob(55106, {
     summary = [=[
         Twilight Assassins are blood elves of the Twilight's Hammer found at Galakrond's Rest in the Hour of Twilight. They hide discreetly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102924,
@@ -136,7 +134,7 @@ NS.RegisterNamedMob(55106, {
 -- === END: 55106 ===
 
 -- === ENTRY: 54646 ===
--- generated: bf1c0bdce153
+-- generated: 927af7db5cb3
 NS.RegisterNamedMob(54646, {
     name = "Corrupted Slime",
     subtitle = "Ooze",
@@ -150,7 +148,6 @@ NS.RegisterNamedMob(54646, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Slimes are oozelings found in the Hour of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102226,
@@ -164,7 +161,7 @@ NS.RegisterNamedMob(54646, {
 -- === END: 54646 ===
 
 -- === ENTRY: 55107 ===
--- generated: af847c817691
+-- generated: 0b7ad57b37af
 NS.RegisterNamedMob(55107, {
     name = "Twilight Ranger",
     subtitle = "Human · Twilight's Hammer",
@@ -181,7 +178,6 @@ NS.RegisterNamedMob(55107, {
     summary = [=[
         Twilight Rangers are humans found in Galakrond's Rest in Hour of Twilight. They are rangers of the Twilight's Hammer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102975,
@@ -237,7 +233,7 @@ NS.RegisterNamedMob(54995, {
 -- === END: 54995 ===
 
 -- === ENTRY: 55559 ===
--- generated: d1792a8e05b0
+-- generated: aae822e6f4fa
 NS.RegisterNamedMob(55559, {
     name = "Crystalline Elemental",
     subtitle = "Bound water elemental",
@@ -251,7 +247,6 @@ NS.RegisterNamedMob(55559, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Elementals are ice elementals found in the Crystal Vice in Hour of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 104019,
@@ -265,7 +260,7 @@ NS.RegisterNamedMob(55559, {
 -- === END: 55559 ===
 
 -- === ENTRY: 54590 ===
--- generated: 495b91b1110e
+-- generated: 44596ef7b920
 NS.RegisterNamedMob(54590, {
     name = "Arcurion",
     subtitle = "Ice ascendant · Twilight's Hammer",
@@ -280,7 +275,6 @@ NS.RegisterNamedMob(54590, {
         { "Status", "Killable" },
     },
     summary = [=[Arcurion is the first boss who appears in the Crystal Vice in the Hour of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hand of Frost",
@@ -544,7 +538,7 @@ NS.RegisterNamedMob(54938, {
 -- === END: 54938 ===
 
 -- === ENTRY: 26295 ===
--- generated: 73855d4b21fc
+-- generated: 679debb8c471
 NS.RegisterNamedMob(26295, {
     name = "Magnataur Patriarch",
     subtitle = "Magnataur",
@@ -560,7 +554,6 @@ NS.RegisterNamedMob(26295, {
     summary = [=[
         Magnataur Patriarchs are the leaders of the local magnataur in the Dragon Wastes in the Dragonblight. They also appear in Dragonblight in the Hour of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38556,
@@ -603,7 +596,7 @@ NS.RegisterNamedMob(54686, {
 -- === END: 54686 ===
 
 -- === ENTRY: 26293 ===
--- generated: 220c4920216c
+-- generated: af0f2d0377b3
 NS.RegisterNamedMob(26293, {
     name = "Hulking Jormungar",
     subtitle = "Jormungar",
@@ -619,7 +612,6 @@ NS.RegisterNamedMob(26293, {
     summary = [=[
         Hulking Jormungar are jormungar located in the Dragon Wastes in Dragonblight. They can also be seen in Hour of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50293,
@@ -725,7 +717,7 @@ NS.RegisterNamedMob(54555, {
 -- === END: 54555 ===
 
 -- === ENTRY: 55111 ===
--- generated: fb72ac9f391e
+-- generated: a8a09f6d5f38
 NS.RegisterNamedMob(55111, {
     name = "Twilight Thug",
     subtitle = "Dark Iron dwarf · Twilight's Hammer",
@@ -740,7 +732,6 @@ NS.RegisterNamedMob(55111, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Thugs are Dark Iron dwarves found in Galakrond's Rest in Hour of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102990,
@@ -763,7 +754,7 @@ NS.RegisterNamedMob(55111, {
 -- === END: 55111 ===
 
 -- === ENTRY: 26493 ===
--- generated: 0f5c2dd814da
+-- generated: 420333abcab1
 NS.RegisterNamedMob(26493, {
     name = "Wastes Taskmaster",
     subtitle = "Human · Cult of the Damned",
@@ -780,7 +771,6 @@ NS.RegisterNamedMob(26493, {
     summary = [=[
         Wastes Taskmasters are Cultists of the Damned located at Galakrond's Rest in the Dragonblight. They also appear in the Hour of Twilight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 51202,
@@ -831,7 +821,7 @@ NS.RegisterNamedMob(55466, {
 -- === END: 55466 ===
 
 -- === ENTRY: 55109 ===
--- generated: 5fef1625da85
+-- generated: e9cf4e85c005
 NS.RegisterNamedMob(55109, {
     name = "Twilight Shadow-Walker",
     subtitle = "Jungle troll · Twilight's Hammer",
@@ -846,7 +836,6 @@ NS.RegisterNamedMob(55109, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Shadow-Walkers are jungle trolls found in Galakrond's Rest in the Hour of Twilight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 103024,

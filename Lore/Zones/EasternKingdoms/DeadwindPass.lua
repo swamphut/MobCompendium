@@ -60,7 +60,7 @@ NS.RegisterNamedMob(57893, {
 -- === END: 57893 ===
 
 -- === ENTRY: 12378 ===
--- generated: 6912262020a3
+-- generated: 13a9b5ded769
 NS.RegisterNamedMob(12378, {
     name = "Damned Soul",
     subtitle = "Wraith",
@@ -75,7 +75,6 @@ NS.RegisterNamedMob(12378, {
     summary = [=[
         Damned Souls are the wraiths of former people living in the small settlement below Karazhan in Deadwind Pass. They also inhabit the Master's Cellar below the village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13748,
@@ -98,7 +97,7 @@ NS.RegisterNamedMob(12378, {
 -- === END: 12378 ===
 
 -- === ENTRY: 101163 ===
--- generated: 0c5214074063
+-- generated: 9b08cf6bcbf0
 NS.RegisterNamedMob(101163, {
     name = "Cursed Guardian",
     subtitle = "Skeleton",
@@ -113,7 +112,6 @@ NS.RegisterNamedMob(101163, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Guardians are skeletons located in Karazhan Catacombs in Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201651,
@@ -156,7 +154,7 @@ NS.RegisterNamedMob(101257, {
 -- === END: 101257 ===
 
 -- === ENTRY: 7379 ===
--- generated: e30328b8d64b
+-- generated: 7f2eb1753d51
 NS.RegisterNamedMob(7379, {
     name = "Deadwind Ogre Mage",
     subtitle = "Ogre mage · Deadwind tribe",
@@ -170,7 +168,6 @@ NS.RegisterNamedMob(7379, {
         { "Location", "The Vice, Deadwind Pass" },
     },
     summary = [=[Deadwind Ogre Magi are ogre magi that can be found in the Vice in Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6742,
@@ -229,7 +226,7 @@ NS.RegisterNamedMob(7369, {
 -- === END: 7369 ===
 
 -- === ENTRY: ariden ===
--- generated: 4b2105740ad1
+-- generated: dfa73136aee9
 NS.RegisterNamedMob("ariden", {
     name = "Ariden",
     subtitle = "Human · Dark Riders",
@@ -244,7 +241,6 @@ NS.RegisterNamedMob("ariden", {
         { "Status", "Deceased (lore), Killable" },
     },
     summary = [=[Ariden was a human and the leader of the Dark Riders of Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204897,
@@ -353,7 +349,7 @@ NS.RegisterNamedMob(57892, {
 -- === END: 57892 ===
 
 -- === ENTRY: 107707 ===
--- generated: 5d95d3da19b3
+-- generated: c7e2e6831bbb
 NS.RegisterNamedMob(107707, {
     name = "Arcane Abomination",
     subtitle = "Arcane elemental",
@@ -369,7 +365,6 @@ NS.RegisterNamedMob(107707, {
     summary = [=[
         The Arcane Abomination is an arcane elemental found in the northern part of the Abandoned Kirin Tor Camp in Deadwind Pass.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215999,
@@ -388,7 +383,7 @@ NS.RegisterNamedMob(107707, {
 -- === END: 107707 ===
 
 -- === ENTRY: 107684 ===
--- generated: 1422cdb29a8f
+-- generated: 59342f2eef19
 NS.RegisterNamedMob(107684, {
     name = "Arcane Hunter",
     subtitle = "Arcane elemental",
@@ -404,7 +399,6 @@ NS.RegisterNamedMob(107684, {
     summary = [=[
         Arcane Hunters are arcane elementals that wander around the Abandoned Kirin Tor Camp in Deadwind Pass.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215999,
@@ -456,7 +450,7 @@ NS.RegisterNamedMob(57883, {
 -- === END: 57883 ===
 
 -- === ENTRY: dark_rider_mob ===
--- generated: 1ae8cb49d3a1
+-- generated: 5f2d1fdaba46
 NS.RegisterNamedMob("dark_rider_mob", {
     name = "Dark Rider",
     subtitle = "Human · Dark Riders",
@@ -473,7 +467,6 @@ NS.RegisterNamedMob("dark_rider_mob", {
     summary = [=[
         Dark Riders are humans who follow the adventurer and Revil Kost in Duskwood and Deadwind Pass. They serve Ariden and were originally merchants who tried to trick Medivh when he was possessed by Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201830,
@@ -501,7 +494,7 @@ NS.RegisterNamedMob("dark_rider_mob", {
 -- === END: dark_rider_mob ===
 
 -- === ENTRY: 51983 ===
--- generated: f7de62884c78
+-- generated: f8248ddead88
 NS.RegisterNamedMob(51983, {
     name = "Deadwind Widow",
     subtitle = "Spider",
@@ -516,7 +509,6 @@ NS.RegisterNamedMob(51983, {
         { "Status", "Killable" },
     },
     summary = [=[Deadwind Widows are spiders found in the Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6751,
@@ -530,7 +522,7 @@ NS.RegisterNamedMob(51983, {
 -- === END: 51983 ===
 
 -- === ENTRY: 103554 ===
--- generated: 6d98f4f0d5f1
+-- generated: f96eef8f9cfa
 NS.RegisterNamedMob(103554, {
     name = "Bileflinger",
     subtitle = "Ghoul",
@@ -544,7 +536,6 @@ NS.RegisterNamedMob(103554, {
         { "Status", "Killable" },
     },
     summary = [=[Bileflingers are ghouls located in Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204913,
@@ -558,7 +549,7 @@ NS.RegisterNamedMob(103554, {
 -- === END: 103554 ===
 
 -- === ENTRY: 7372 ===
--- generated: 0a72604b7a57
+-- generated: d795bbf1a4ad
 NS.RegisterNamedMob(7372, {
     name = "Deadwind Warlock",
     subtitle = "Ogre mage · Deadwind tribe",
@@ -572,7 +563,6 @@ NS.RegisterNamedMob(7372, {
         { "Location", "The Vice, Deadwind Pass" },
     },
     summary = [=[Deadwind Warlocks are ogre magi found in the Vice in Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -604,7 +594,7 @@ NS.RegisterNamedMob(7372, {
 -- === END: 7372 ===
 
 -- === ENTRY: 7371 ===
--- generated: 01e1f285cfd0
+-- generated: f2c090587a21
 NS.RegisterNamedMob(7371, {
     name = "Deadwind Mauler",
     subtitle = "Ogre · Deadwind tribe",
@@ -618,7 +608,6 @@ NS.RegisterNamedMob(7371, {
         { "Location", "Vice, Deadwind Pass" },
     },
     summary = [=[Deadwind Maulers are ogres located in the Vice in Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10966,
@@ -651,7 +640,7 @@ NS.RegisterNamedMob(17672, {
 -- === END: 17672 ===
 
 -- === ENTRY: 115179 ===
--- generated: 4746005d617b
+-- generated: 12e286cd8d3a
 NS.RegisterNamedMob(115179, {
     name = "Elux'ara Darkscorn",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -665,7 +654,6 @@ NS.RegisterNamedMob(115179, {
         { "Location", "Master's Cellar, Deadwind Pass" },
     },
     summary = [=[Elux'ara Darkscorn is a man'ari eredar located in the Master's Cellar in Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229444,
@@ -788,7 +776,7 @@ NS.RegisterNamedMob("felfire_imp", {
 -- === END: felfire_imp ===
 
 -- === ENTRY: 103517 ===
--- generated: 5ac3ba43dd6c
+-- generated: c7cb8a21ad2c
 NS.RegisterNamedMob(103517, {
     name = "Fetid Deathstalker",
     subtitle = "Ghoul",
@@ -802,7 +790,6 @@ NS.RegisterNamedMob(103517, {
         { "Status", "Killable" },
     },
     summary = [=[Fetid Deathstalkers are ghouls summoned by Ariden in Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204911,
@@ -816,7 +803,7 @@ NS.RegisterNamedMob(103517, {
 -- === END: 103517 ===
 
 -- === ENTRY: 102260 ===
--- generated: ce6f9a391c36
+-- generated: d901198f8b4f
 NS.RegisterNamedMob(102260, {
     name = "Phantom Scythe",
     subtitle = "Animated object",
@@ -829,7 +816,6 @@ NS.RegisterNamedMob(102260, {
         { "Location", "Deadwind Pass" },
     },
     summary = [=[Phantom Scythe is summoned by Ariden in the Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201831,
@@ -843,7 +829,7 @@ NS.RegisterNamedMob(102260, {
 -- === END: 102260 ===
 
 -- === ENTRY: 112887 ===
--- generated: a9e8c47f8258
+-- generated: cba41c925daf
 NS.RegisterNamedMob(112887, {
     name = "Phantom Executioner",
     subtitle = "Named Creature",
@@ -855,7 +841,6 @@ NS.RegisterNamedMob(112887, {
         { "Status", "Killable" },
     },
     summary = [=[Phantom Executioner is summoned by Sataiel in the Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224727,
@@ -894,7 +879,7 @@ NS.RegisterNamedMob(115006, {
 -- === END: 115006 ===
 
 -- === ENTRY: 7370 ===
--- generated: 44902a63ec8e
+-- generated: 5543732d7eb9
 NS.RegisterNamedMob(7370, {
     name = "Restless Shade",
     subtitle = "Shade",
@@ -909,7 +894,6 @@ NS.RegisterNamedMob(7370, {
     summary = [=[
         Restless Shades are the shades of former people living in the small settlement below Karazhan in Deadwind Pass. They are level 68-69 and also inhabit the Master's Cellar below the village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38240,
@@ -932,7 +916,7 @@ NS.RegisterNamedMob(7370, {
 -- === END: 7370 ===
 
 -- === ENTRY: 27765 ===
--- generated: 965e2a019e9f
+-- generated: 059e1a69cffd
 NS.RegisterNamedMob(27765, {
     name = "Nalice",
     subtitle = "Black dragon · Blackwyrm Cult, Black dragonflight (Old Gods' forces)",
@@ -950,7 +934,6 @@ NS.RegisterNamedMob(27765, {
     summary = [=[
         Nalice was a black dragon found at Wyrmrest Temple and later in the Master's Cellar of Deadwind Pass. She was killed by an adventurer seeking the Fangs of the Father, tasked by Wrathion to obtain a vial of her blood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Infused Armor",
@@ -1078,7 +1061,7 @@ NS.RegisterNamedMob("erduun", {
 -- === END: erduun ===
 
 -- === ENTRY: feral_nightbane ===
--- generated: 5327bef7d354
+-- generated: 427e6ecaecf1
 NS.RegisterNamedMob("feral_nightbane", {
     name = "Feral Nightbane",
     subtitle = "Worgen · Nightbane pack",
@@ -1093,7 +1076,6 @@ NS.RegisterNamedMob("feral_nightbane", {
         { "Status", "Killable" },
     },
     summary = [=[Feral Nightbanes are worgen located in Duskwood and Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204764,
@@ -1107,7 +1089,7 @@ NS.RegisterNamedMob("feral_nightbane", {
 -- === END: feral_nightbane ===
 
 -- === ENTRY: 107682 ===
--- generated: 4ab9af101736
+-- generated: 76f5704d7098
 NS.RegisterNamedMob(107682, {
     name = "Excited Mana Scavenger",
     subtitle = "Mana wyrm",
@@ -1123,7 +1105,6 @@ NS.RegisterNamedMob(107682, {
     summary = [=[
         Excited Mana Scavengers are mana wyrms that roam around the Abandoned Kirin Tor Camp in Deadwind Pass in packs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215993,
@@ -1137,7 +1118,7 @@ NS.RegisterNamedMob(107682, {
 -- === END: 107682 ===
 
 -- === ENTRY: 105569 ===
--- generated: fc93281e2c7f
+-- generated: b8e224f9d898
 NS.RegisterNamedMob(105569, {
     name = "Feltongue Corruptor",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1157,7 +1138,6 @@ NS.RegisterNamedMob(105569, {
 
         They accompanied the Legion forces when they invaded Karazhan in Deadwind Pass.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -1241,7 +1221,7 @@ NS.RegisterNamedMob(115024, {
 -- === END: 115024 ===
 
 -- === ENTRY: 114314 ===
--- generated: 55ed4585284d
+-- generated: 6cd392397ef0
 NS.RegisterNamedMob(114314, {
     name = "Eredar Portal-Keeper",
     subtitle = "Man'ari eredar",
@@ -1258,7 +1238,6 @@ NS.RegisterNamedMob(114314, {
     summary = [=[
         Eredar Portal-Keepers are eredar located in the Master's Cellar in Deadwind Pass. They also appear during the Legion Assaults of Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -1315,7 +1294,7 @@ NS.RegisterNamedMob(107730, {
 -- === END: 107730 ===
 
 -- === ENTRY: 12377 ===
--- generated: 7d69b2d837eb
+-- generated: 79ba6a0b7518
 NS.RegisterNamedMob(12377, {
     name = "Wailing Spectre",
     subtitle = "Wraith",
@@ -1330,7 +1309,6 @@ NS.RegisterNamedMob(12377, {
     summary = [=[
         Wailing Spectres are the wraiths of former people living in the small settlement below Karazhan in Deadwind Pass. They are level 69-70 and also inhabit the Master's Cellar below the village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32938,
@@ -1406,7 +1384,7 @@ NS.RegisterNamedMob(57894, {
 -- === END: 57894 ===
 
 -- === ENTRY: sataiel ===
--- generated: f05aabb2330c
+-- generated: 63010fccc46f
 NS.RegisterNamedMob("sataiel", {
     name = "Sataiel",
     subtitle = "Man'ari eredar",
@@ -1422,7 +1400,6 @@ NS.RegisterNamedMob("sataiel", {
     summary = [=[
         Sataiel was the first necrolyte to walk the world of Azeroth, and was given the scythe known as Ulthalesh, the Deadwind Harvester by the titan Sargeras himself. The Harvester earned its name as Sataiel methodically drained all life from the hapless inhabitants of Deadwind Pass, creating a potent magical nexus there in the process. Hunting down Sataiel, the Guardian of Tirisfal turned the scythe on her, sending her soul to join those of her victims.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224725,
@@ -1471,7 +1448,7 @@ NS.RegisterNamedMob("sataiel", {
 -- === END: sataiel ===
 
 -- === ENTRY: 100735 ===
--- generated: ea3601cc6adf
+-- generated: 4d0df1c95405
 NS.RegisterNamedMob(100735, {
     name = "Wrathful Memory",
     subtitle = "Voidwraith",
@@ -1487,7 +1464,6 @@ NS.RegisterNamedMob(100735, {
     summary = [=[
         Wrathful Memories are voidwraiths that appear after interacting with the Battered Journal in Ariden's Camp in Deadwind Pass.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201681,
@@ -1511,7 +1487,7 @@ NS.RegisterNamedMob(100735, {
 -- === END: 100735 ===
 
 -- === ENTRY: 12379 ===
--- generated: 84f3f553887b
+-- generated: 17f6053efb18
 NS.RegisterNamedMob(12379, {
     name = "Unliving Caretaker",
     subtitle = "Human",
@@ -1529,7 +1505,6 @@ NS.RegisterNamedMob(12379, {
 
         Since the Burning Legion's third invasion and the attack on Karazhan, the ghosts has been killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38621,
@@ -1554,7 +1529,7 @@ NS.RegisterNamedMob(12379, {
 -- === END: 12379 ===
 
 -- === ENTRY: 115172 ===
--- generated: 63af0315937b
+-- generated: 8ec2f4e065a5
 NS.RegisterNamedMob(115172, {
     name = "Thar'zul",
     subtitle = "Fel lord · Burning Legion",
@@ -1574,7 +1549,6 @@ NS.RegisterNamedMob(115172, {
 
         He later appeared at the Master's Cellar in Deadwind Pass.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223630,
@@ -1614,7 +1588,7 @@ NS.RegisterNamedMob(115172, {
 -- === END: 115172 ===
 
 -- === ENTRY: 154858 ===
--- generated: be8f846f93bd
+-- generated: e86e6a47d513
 NS.RegisterNamedMob(154858, {
     name = "X'korr the Compelling",
     subtitle = "N'raqi · Black Empire",
@@ -1631,7 +1605,6 @@ NS.RegisterNamedMob(154858, {
     summary = [=[
         X'korr the Compelling is a n'raqi servant of N'Zoth located in the Karazhan Catacombs during On the Trail of the Black Prince.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303519,
@@ -1666,7 +1639,7 @@ NS.RegisterNamedMob(154858, {
 -- === END: 154858 ===
 
 -- === ENTRY: firecaller_rokduun ===
--- generated: 941fb1bdaaae
+-- generated: bdd98f1f1947
 NS.RegisterNamedMob("firecaller_rokduun", {
     name = "Firecaller Rok'duun",
     subtitle = "Doomguard · Burning Legion",
@@ -1685,7 +1658,6 @@ NS.RegisterNamedMob("firecaller_rokduun", {
 
         He previously appeared at Gol'Bolar Quarry in Dun Morogh during the Legion Invasions and attacked Dalaran when it was above Deadwind Pass.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221159,
@@ -1720,7 +1692,7 @@ NS.RegisterNamedMob("firecaller_rokduun", {
 -- === END: firecaller_rokduun ===
 
 -- === ENTRY: 7376 ===
--- generated: 2b373aa1b9de
+-- generated: be09fa6186c6
 NS.RegisterNamedMob(7376, {
     name = "Sky Shadow",
     subtitle = "Vulture",
@@ -1733,7 +1705,6 @@ NS.RegisterNamedMob(7376, {
         { "Location", "Deadwind Pass" },
     },
     summary = [=[Sky Shadows are vultures found in Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -1783,7 +1754,7 @@ NS.RegisterNamedMob(114374, {
 -- === END: 114374 ===
 
 -- === ENTRY: 100761 ===
--- generated: d6e5d52bed59
+-- generated: 08489d0acb60
 NS.RegisterNamedMob(100761, {
     name = "Restless Spirit (Deadwind Pass)",
     subtitle = "Wraith",
@@ -1797,7 +1768,6 @@ NS.RegisterNamedMob(100761, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Spirits are wraiths located at Morgan's Plot in Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201686,
@@ -1811,7 +1781,7 @@ NS.RegisterNamedMob(100761, {
 -- === END: 100761 ===
 
 -- === ENTRY: 12380 ===
--- generated: 97cdf11b44bc
+-- generated: f8788e44aef9
 NS.RegisterNamedMob(12380, {
     name = "Unliving Resident",
     subtitle = "Human",
@@ -1829,7 +1799,6 @@ NS.RegisterNamedMob(12380, {
 
         Since the Burning Legion's third invasion and the attack on Karazhan, the ghosts has been killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -1850,7 +1819,7 @@ NS.RegisterNamedMob(12380, {
 -- === END: 12380 ===
 
 -- === ENTRY: 154909 ===
--- generated: 548f700a9363
+-- generated: a1d497c77744
 NS.RegisterNamedMob(154909, {
     name = "Sleepless Voidseeker",
     subtitle = "Void elf · Black Empire",
@@ -1865,7 +1834,6 @@ NS.RegisterNamedMob(154909, {
         { "Status", "Killable" },
     },
     summary = [=[Sleepless Voidseekers are void elves located in Karazhan Catacombs in Deadwind Pass.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 286296,
@@ -1902,7 +1870,7 @@ NS.RegisterNamedMob(154909, {
 -- === END: 154909 ===
 
 -- === ENTRY: 102261 ===
--- generated: af4099264b06
+-- generated: 335e2707f937
 NS.RegisterNamedMob(102261, {
     name = "Shard of Wrath",
     subtitle = "Voidwraith",
@@ -1918,7 +1886,6 @@ NS.RegisterNamedMob(102261, {
     summary = [=[
         Shards of Wrath are voidwraiths summoned by Ariden inside the Karazhan Catacombs in Deadwind Pass during The Dark Riders (warlock). They will move in a circle around the room in groups of six, periodically stopping to cast Dark Wrath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202074,

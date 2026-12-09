@@ -25,7 +25,7 @@ NS.RegisterNamedMob(120768, {
 -- === END: 120768 ===
 
 -- === ENTRY: 56719 ===
--- generated: 1d391fedd12e
+-- generated: fd357d55caa1
 NS.RegisterNamedMob(56719, {
     name = "Sha of Violence",
     subtitle = "Sha",
@@ -42,7 +42,6 @@ NS.RegisterNamedMob(56719, {
     summary = [=[
         The Sha of Violence is one of the sha primes sealed away by Emperor Shaohao beneath the Shado-Pan Monastery along the Sha of Hatred and Sha of Anger. Unlike the other two, it was unable to escape the monastery before being slain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Disorienting Smash",
@@ -124,7 +123,7 @@ NS.RegisterNamedMob(56719, {
 -- === END: 56719 ===
 
 -- === ENTRY: 56764 ===
--- generated: b8df7e7ebfcd
+-- generated: c5d24bed69d8
 NS.RegisterNamedMob(56764, {
     name = "Consuming Sha",
     subtitle = "Sha",
@@ -138,7 +137,6 @@ NS.RegisterNamedMob(56764, {
         { "Status", "Killable" },
     },
     summary = [=[Consuming Sha are sha in the Shado-Pan Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106925,
@@ -178,7 +176,7 @@ NS.RegisterNamedMob(58812, {
 -- === END: 58812 ===
 
 -- === ENTRY: 56472 ===
--- generated: b522fb3e6cc6
+-- generated: 7b64e0143e56
 NS.RegisterNamedMob(56472, {
     name = "Fragrant Lotus",
     subtitle = "Pandaren · Shado-Pan",
@@ -195,7 +193,6 @@ NS.RegisterNamedMob(56472, {
     summary = [=[
         Fragrant Lotus is a pandaren monk of the Shado-Pan who takes part in the beginning of Master Snowdrift's encounter in the Shado-Pan Monastery. She creates damaging spheres and animates her Jade Staff to attack independently. She is apparently one of Snowdrift's best students.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 113760,
@@ -228,7 +225,7 @@ NS.RegisterNamedMob(56472, {
 -- === END: 56472 ===
 
 -- === ENTRY: 56754 ===
--- generated: 331fcc3d9c5b
+-- generated: bbd9b6c90590
 NS.RegisterNamedMob(56754, {
     name = "Azure Serpent",
     subtitle = "Cloud serpent",
@@ -242,7 +239,6 @@ NS.RegisterNamedMob(56754, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Serpent is part of the Gu Cloudstrike encounter in the Shado-Pan Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Static Field",
@@ -273,7 +269,7 @@ NS.RegisterNamedMob(56754, {
 -- === END: 56754 ===
 
 -- === ENTRY: 56763 ===
--- generated: 9a6154a40679
+-- generated: e0f16a0615ed
 NS.RegisterNamedMob(56763, {
     name = "Regenerating Sha",
     subtitle = "Sha",
@@ -287,7 +283,6 @@ NS.RegisterNamedMob(56763, {
         { "Status", "Killable" },
     },
     summary = [=[Regenerating Shas are sha in the Shado-Pan Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106920,
@@ -301,7 +296,7 @@ NS.RegisterNamedMob(56763, {
 -- === END: 56763 ===
 
 -- === ENTRY: 120759 ===
--- generated: 3d0231ce98ba
+-- generated: ae231d6cbcd6
 NS.RegisterNamedMob(120759, {
     name = "Remnant of Anger",
     subtitle = "Sha",
@@ -316,7 +311,6 @@ NS.RegisterNamedMob(120759, {
     summary = [=[
         Remnants of Anger are sha found in the Grove of Falling Blossoms in the Shado-Pan Monastery during the quest Clean-up on Aisle Sha.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240621,
@@ -332,7 +326,7 @@ NS.RegisterNamedMob(120759, {
 -- === END: 120759 ===
 
 -- === ENTRY: 59804 ===
--- generated: fac08a96c3a5
+-- generated: fee2793b067d
 NS.RegisterNamedMob(59804, {
     name = "Gripping Hatred",
     subtitle = "Orb",
@@ -345,7 +339,6 @@ NS.RegisterNamedMob(59804, {
         { "Location", "Shado-Pan Monastery" },
     },
     summary = [=[Gripping Hatred are orbs in the Shado-Pan Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 112929,
@@ -368,7 +361,7 @@ NS.RegisterNamedMob(59804, {
 -- === END: 59804 ===
 
 -- === ENTRY: 65414 ===
--- generated: 076059f038d8
+-- generated: b824e11242a1
 NS.RegisterNamedMob(65414, {
     name = "Ethereal Sha",
     subtitle = "Sha",
@@ -382,7 +375,6 @@ NS.RegisterNamedMob(65414, {
         { "Status", "Killable" },
     },
     summary = [=[Ethereal Sha are sha found in Cloudstrike Dojo in the Shado-Pan Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128339,
@@ -408,7 +400,7 @@ NS.RegisterNamedMob(65414, {
 -- === END: 65414 ===
 
 -- === ENTRY: 59752 ===
--- generated: 14e14c16130b
+-- generated: ba50e5ab698b
 NS.RegisterNamedMob(59752, {
     name = "Shado-Pan Ambusher",
     subtitle = "Pandaren · Shado-Pan",
@@ -424,7 +416,6 @@ NS.RegisterNamedMob(59752, {
     summary = [=[
         Shado-Pan Ambushers are pandaren found on the upper rims in Cloudstrike Dojo in the Shado-Pan Monastery. They are called out down by Shado-Pan Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128248,
@@ -443,7 +434,7 @@ NS.RegisterNamedMob(59752, {
 -- === END: 59752 ===
 
 -- === ENTRY: 58198 ===
--- generated: de709d8b50d7
+-- generated: ff9c3dc72b66
 NS.RegisterNamedMob(58198, {
     name = "Shado-Pan Disciple",
     subtitle = "Pandaren · Shado-Pan",
@@ -459,7 +450,6 @@ NS.RegisterNamedMob(58198, {
     summary = [=[
         Shado-Pan Disciples are pandaren located outside Cloudstrike Dojo in the Shado-Pan Monastery. After being defeated, they turn .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106421,
@@ -505,7 +495,7 @@ NS.RegisterNamedMob(58810, {
 -- === END: 58810 ===
 
 -- === ENTRY: 56473 ===
--- generated: 775b330a640e
+-- generated: d1c7e9b27dac
 NS.RegisterNamedMob(56473, {
     name = "Flying Snow",
     subtitle = "Pandaren · Shado-Pan",
@@ -522,7 +512,6 @@ NS.RegisterNamedMob(56473, {
     summary = [=[
         Flying Snow is a pandaren warrior of the Shado-Pan encountered during the beginning of Master Snowdrift's encounter in the Shado-Pan Monastery. She wields two blades in battle and has a Bladestorm-like ability called Whirling Steel. She is apparently one of Snowdrift's best students.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106646,
@@ -635,7 +624,7 @@ NS.RegisterNamedMob(56747, {
 -- === END: 56747 ===
 
 -- === ENTRY: 58201 ===
--- generated: 4ac77328d5d6
+-- generated: a75c34ee4722
 NS.RegisterNamedMob(58201, {
     name = "Sha Manifestation",
     subtitle = "Sha",
@@ -650,7 +639,6 @@ NS.RegisterNamedMob(58201, {
     summary = [=[
         Sha Manifestations are sha during the Sha of Violence encounter in the Sealed Chambers in the Shado-Pan Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 110117,
@@ -718,7 +706,7 @@ NS.RegisterNamedMob(58803, {
 -- === END: 58803 ===
 
 -- === ENTRY: 56765 ===
--- generated: c94d1224bc15
+-- generated: 8f8c6d70f250
 NS.RegisterNamedMob(56765, {
     name = "Destroying Sha",
     subtitle = "Sha",
@@ -732,7 +720,6 @@ NS.RegisterNamedMob(56765, {
         { "Status", "Killable" },
     },
     summary = [=[Destroying Sha are sha in the Shado-Pan Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106942,
@@ -765,7 +752,7 @@ NS.RegisterNamedMob(66652, {
 -- === END: 66652 ===
 
 -- === ENTRY: 65415 ===
--- generated: 41e196bbca38
+-- generated: 222534749586
 NS.RegisterNamedMob(65415, {
     name = "Void Sha",
     subtitle = "Sha",
@@ -779,7 +766,6 @@ NS.RegisterNamedMob(65415, {
         { "Status", "Killable" },
     },
     summary = [=[Void Sha are sha found in the Shado-Pan Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128343,
@@ -793,7 +779,7 @@ NS.RegisterNamedMob(65415, {
 -- === END: 65415 ===
 
 -- === ENTRY: 56395 ===
--- generated: 38b2b8782c92
+-- generated: 8a2dd8f8c123
 NS.RegisterNamedMob(56395, {
     name = "Shado-Pan Novice",
     subtitle = "Pandaren · Shado-Pan",
@@ -810,7 +796,6 @@ NS.RegisterNamedMob(56395, {
     summary = [=[
         Shado-Pan Novices are pandaren encountered before Master Snowdrift's encounter in the Shado-Pan Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106547,
@@ -856,7 +841,7 @@ NS.RegisterNamedMob(56395, {
 -- === END: 56395 ===
 
 -- === ENTRY: 59751 ===
--- generated: 4195c6ca432d
+-- generated: 080d0b816bb8
 NS.RegisterNamedMob(59751, {
     name = "Shado-Pan Warden",
     subtitle = "Pandaren · Shado-Pan",
@@ -871,7 +856,6 @@ NS.RegisterNamedMob(59751, {
         { "Location", "Cloudstrike Dojo, Shado-Pan Monastery" },
     },
     summary = [=[Shado-Pan Wardens are pandaren that patrol the entrance of the Shado-Pan Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115509,
@@ -1026,7 +1010,7 @@ NS.RegisterNamedMob(56541, {
 -- === END: 56541 ===
 
 -- === ENTRY: 64549 ===
--- generated: 7d3df287ceeb
+-- generated: 390c1f9f5794
 NS.RegisterNamedMob(64549, {
     name = "Shado-Pan Ice Archer",
     subtitle = "Pandaren · Shado-Pan",
@@ -1042,7 +1026,6 @@ NS.RegisterNamedMob(64549, {
     summary = [=[
         Shado-Pan Ice Archers are pandaren encountered in the Shado-Pan Monastery between the Cloudstrike and Snowdrift Dojos. They rain ice arrows down upon players moving through the area, but will retreat once the Snowdrift Dojo is reached.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126115,
@@ -1056,7 +1039,7 @@ NS.RegisterNamedMob(64549, {
 -- === END: 64549 ===
 
 -- === ENTRY: 56767 ===
--- generated: 83861f55cc53
+-- generated: c0232b43301c
 NS.RegisterNamedMob(56767, {
     name = "Shado-Pan Fire Archer",
     subtitle = "Pandaren · Shado-Pan",
@@ -1072,7 +1055,6 @@ NS.RegisterNamedMob(56767, {
     summary = [=[
         Shado-Pan Fire Archers are pandaren encountered in the Shado-Pan Monastery between the Snowdrift Dojo and the Sealed Chambers. They rain fire arrows down upon players moving through the area, but will retreat once the Sealed Chambers are reached.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131241,
@@ -1088,7 +1070,7 @@ NS.RegisterNamedMob(56767, {
 -- === END: 56767 ===
 
 -- === ENTRY: 56766 ===
--- generated: 24b0fe2b4425
+-- generated: 20d0cd0bad0a
 NS.RegisterNamedMob(56766, {
     name = "Volatile Energy",
     subtitle = "Sha",
@@ -1102,7 +1084,6 @@ NS.RegisterNamedMob(56766, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Energies are sha found in the Shado-Pan Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 106966,
@@ -1116,7 +1097,7 @@ NS.RegisterNamedMob(56766, {
 -- === END: 56766 ===
 
 -- === ENTRY: 56884 ===
--- generated: d39c038d9d04
+-- generated: 1c5fb8eb99cb
 NS.RegisterNamedMob(56884, {
     name = "Corrupted Taran Zhu",
     subtitle = "Pandaren",
@@ -1132,7 +1113,6 @@ NS.RegisterNamedMob(56884, {
     summary = [=[
         Taran Zhu is the leader of the Shado-pan, corrupted by the power of the Sha of Hatred, and is the last boss of Shado-Pan Monastery.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hatred",
@@ -1241,7 +1221,7 @@ NS.RegisterNamedMob(56884, {
 -- === END: 56884 ===
 
 -- === ENTRY: 59808 ===
--- generated: 12b3a975227f
+-- generated: 3dfdf2abbd55
 NS.RegisterNamedMob(59808, {
     name = "Shado-Pan Stormbringer",
     subtitle = "Pandaren",
@@ -1255,7 +1235,6 @@ NS.RegisterNamedMob(59808, {
         { "Status", "Killable" },
     },
     summary = [=[Shado-Pan Stormbringers are pandaren located in Cloudstrike Dojo in the Shado-Pan Monastery.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115009,

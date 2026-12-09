@@ -25,7 +25,7 @@ NS.RegisterNamedMob(127270, {
 -- === END: 127270 ===
 
 -- === ENTRY: 120637 ===
--- generated: 70a2d932194e
+-- generated: a065e4c88eea
 NS.RegisterNamedMob(120637, {
     name = "Burning Fiend",
     subtitle = "Vilefiend · Burning Legion",
@@ -43,7 +43,6 @@ NS.RegisterNamedMob(120637, {
     summary = [=[
         Burning Fiend are vilefiends located in the Annihilan Pits in Krokuun. They can also be summoned by Aggonar during A Strike at the Heart. They are also in Antoran Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rotting Bite",
@@ -74,7 +73,7 @@ NS.RegisterNamedMob(120637, {
 -- === END: 120637 ===
 
 -- === ENTRY: 127164 ===
--- generated: 169ee4df84b4
+-- generated: 46138f58616c
 NS.RegisterNamedMob(127164, {
     name = "Dreadgaze Soulspinner",
     subtitle = "Inquisitor",
@@ -89,7 +88,6 @@ NS.RegisterNamedMob(127164, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadgaze Soulspinners are inquisitors located in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blast Wave",
@@ -133,7 +131,7 @@ NS.RegisterNamedMob(126193, {
 -- === END: 126193 ===
 
 -- === ENTRY: 127162 ===
--- generated: 262cc0936d7d
+-- generated: 8d4182570d86
 NS.RegisterNamedMob(127162, {
     name = "Antoran Soulshaper",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -149,7 +147,6 @@ NS.RegisterNamedMob(127162, {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Soulshapers are man'ari eredar located in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252689,
@@ -203,7 +200,7 @@ NS.RegisterNamedMob(127162, {
 -- === END: 127162 ===
 
 -- === ENTRY: 126943 ===
--- generated: 811668dd7d42
+-- generated: 349482cccd37
 NS.RegisterNamedMob(126943, {
     name = "Antoran Soul Harvester",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -220,7 +217,6 @@ NS.RegisterNamedMob(126943, {
     summary = [=[
         Antoran Soul Harvesters are jailers located at the Spirit Crucible and Defiled Path in Antoran Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Anguished Souls",
@@ -245,7 +241,7 @@ NS.RegisterNamedMob(126943, {
 -- === END: 126943 ===
 
 -- === ENTRY: 126071 ===
--- generated: 37a6f5407f53
+-- generated: 4b45e6613e63
 NS.RegisterNamedMob(126071, {
     name = "Ancient Brood Mother",
     subtitle = "Imp mother · Burning Legion",
@@ -260,7 +256,6 @@ NS.RegisterNamedMob(126071, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Brood Mothers are imp mothers located in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Blast",
@@ -318,7 +313,7 @@ NS.RegisterNamedMob(127280, {
 -- === END: 127280 ===
 
 -- === ENTRY: 126111 ===
--- generated: bd27dfcafe1e
+-- generated: 39151becbd68
 NS.RegisterNamedMob(126111, {
     name = "Brood of Ven'orn",
     subtitle = "Aranasi spiderling · Burning Legion",
@@ -333,7 +328,6 @@ NS.RegisterNamedMob(126111, {
         { "Status", "Killable" },
     },
     summary = [=[Brood of Ven'orn are aranasi spiderlings located in Ven'orn's Lair in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190616,
@@ -351,7 +345,7 @@ NS.RegisterNamedMob(126111, {
 -- === END: 126111 ===
 
 -- === ENTRY: 122958 ===
--- generated: 5a1500bfc619
+-- generated: 68b65e4efeaf
 NS.RegisterNamedMob(122958, {
     name = "Blistermaw",
     subtitle = "Vilefiend",
@@ -365,7 +359,6 @@ NS.RegisterNamedMob(122958, {
         { "Status", "Killable" },
     },
     summary = [=[Blistermaw is a vilefiend located at Defiled Path in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blistering Wave",
@@ -492,7 +485,7 @@ NS.RegisterNamedMob(127266, {
 -- === END: 127266 ===
 
 -- === ENTRY: 127116 ===
--- generated: 1eaab0c7c53c
+-- generated: 59ae36288cef
 NS.RegisterNamedMob(127116, {
     name = "Eredar Bonebreaker",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -507,7 +500,6 @@ NS.RegisterNamedMob(127116, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Bonebreakers are demonic tyrants located at Fiend's Run in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203956,
@@ -526,7 +518,7 @@ NS.RegisterNamedMob(127116, {
 -- === END: 127116 ===
 
 -- === ENTRY: 126284 ===
--- generated: 2522a0d0f599
+-- generated: 35939cd74071
 NS.RegisterNamedMob(126284, {
     name = "Dreadborne Seer (Antoran Wastes)",
     subtitle = "Inquisitor · Burning Legion",
@@ -541,7 +533,6 @@ NS.RegisterNamedMob(126284, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadborne Seers are inquisitors located at the Terminus in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Expulse Shadows",
@@ -568,7 +559,7 @@ NS.RegisterNamedMob(126284, {
 -- === END: 126284 ===
 
 -- === ENTRY: 127188 ===
--- generated: e17031559f48
+-- generated: 107710f0f5ef
 NS.RegisterNamedMob(127188, {
     name = "Antoran Felslinger",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -583,7 +574,6 @@ NS.RegisterNamedMob(127188, {
         { "Status", "Killable" },
     },
     summary = [=[Antoran Felslingers are man'ari eredar found at Felsiege Rise in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -604,7 +594,7 @@ NS.RegisterNamedMob(127188, {
 -- === END: 127188 ===
 
 -- === ENTRY: 127189 ===
--- generated: e06c3c8b90d5
+-- generated: 1cbb30c020ae
 NS.RegisterNamedMob(127189, {
     name = "Assault Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -619,7 +609,6 @@ NS.RegisterNamedMob(127189, {
         { "Status", "Killable" },
     },
     summary = [=[Assault Infernals are infernals found at Felsiege Rise in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252503,
@@ -633,7 +622,7 @@ NS.RegisterNamedMob(127189, {
 -- === END: 127189 ===
 
 -- === ENTRY: 126941 ===
--- generated: a6ce6666aa97
+-- generated: c3eabacb558f
 NS.RegisterNamedMob(126941, {
     name = "Eredar Soulflayer (Antoran Wastes)",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -648,7 +637,6 @@ NS.RegisterNamedMob(126941, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Soulflayers are man'ari eredar found at the Spirit Crucible in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202277,
@@ -709,7 +697,7 @@ NS.RegisterNamedMob(126244, {
 -- === END: 126244 ===
 
 -- === ENTRY: 126197 ===
--- generated: ecded632b07c
+-- generated: ce662b73f0e9
 NS.RegisterNamedMob(126197, {
     name = "Felfang Basilisk",
     subtitle = "Basilisk",
@@ -723,7 +711,6 @@ NS.RegisterNamedMob(126197, {
         { "Status", "Killable" },
     },
     summary = [=[Felfang Basilisk are basilisks located in the Shattered Chasm in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214388,
@@ -744,7 +731,7 @@ NS.RegisterNamedMob(126197, {
 -- === END: 126197 ===
 
 -- === ENTRY: felslag_imp ===
--- generated: 77d9e36a5973
+-- generated: a0bf11f8e21a
 NS.RegisterNamedMob("felslag_imp", {
     name = "Felslag Imp",
     subtitle = "Imp · Burning Legion",
@@ -761,7 +748,6 @@ NS.RegisterNamedMob("felslag_imp", {
     summary = [=[
         Felslag Imps are imps appearing during the battle for the Broken Shore, Legion Invasion locations, Assault on Broken Shore, and Antoran Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203611,
@@ -787,7 +773,7 @@ NS.RegisterNamedMob("felslag_imp", {
 -- === END: felslag_imp ===
 
 -- === ENTRY: 127097 ===
--- generated: a8fd8fbb1e58
+-- generated: a6c9567a0d59
 NS.RegisterNamedMob(127097, {
     name = "Everburning Doombringer",
     subtitle = "Infernal · Burning Legion",
@@ -803,7 +789,6 @@ NS.RegisterNamedMob(127097, {
         { "Status", "Killable" },
     },
     summary = [=[The Everburning Doombringer is an infernal located at the Altar of Darkest Rites in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blistering Fel",
@@ -832,7 +817,7 @@ NS.RegisterNamedMob(127097, {
 -- === END: 127097 ===
 
 -- === ENTRY: 126341 ===
--- generated: 4094f7f830f3
+-- generated: 6e2f77f9c088
 NS.RegisterNamedMob(126341, {
     name = "Fel Shrieker",
     subtitle = "Felbat · Burning Legion",
@@ -848,7 +833,6 @@ NS.RegisterNamedMob(126341, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Shriekers are felbats located in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Spit",
@@ -887,7 +871,7 @@ NS.RegisterNamedMob(126233, {
 -- === END: 126233 ===
 
 -- === ENTRY: 126072 ===
--- generated: 784c12dadc70
+-- generated: 7d58c6916bab
 NS.RegisterNamedMob(126072, {
     name = "Felspawn Soulstalker",
     subtitle = "Skeletal hound",
@@ -901,7 +885,6 @@ NS.RegisterNamedMob(126072, {
         { "Status", "Killable" },
     },
     summary = [=[Felspawn Soulstalkers are skeletal hounds located in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flaming Bite",
@@ -918,7 +901,7 @@ NS.RegisterNamedMob(126072, {
 -- === END: 126072 ===
 
 -- === ENTRY: 126942 ===
--- generated: 61aff61e65ce
+-- generated: 5fa319f962f2
 NS.RegisterNamedMob(126942, {
     name = "Felguard Warden",
     subtitle = "Felguard · Burning Legion",
@@ -933,7 +916,6 @@ NS.RegisterNamedMob(126942, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Warden are felguard located at the Spirit Crucible and Defiled Path in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -977,7 +959,7 @@ NS.RegisterNamedMob(127012, {
 -- === END: 127012 ===
 
 -- === ENTRY: 126168 ===
--- generated: 182cdc129539
+-- generated: cd90ef093317
 NS.RegisterNamedMob(126168, {
     name = "Felsworn Myrmidon (Antoran Wastes)",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -993,7 +975,6 @@ NS.RegisterNamedMob(126168, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Myrmidons are eredar located at the Terminus in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250551,
@@ -1023,7 +1004,7 @@ NS.RegisterNamedMob(126168, {
 -- === END: 126168 ===
 
 -- === ENTRY: 126164 ===
--- generated: 951feb6ad0b3
+-- generated: 4a985991fabb
 NS.RegisterNamedMob(126164, {
     name = "Hadrox",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -1038,7 +1019,6 @@ NS.RegisterNamedMob(126164, {
         { "Status", "Killable" },
     },
     summary = [=[Hadrox is a demonic tyrant located at the Stasis Core in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203956,
@@ -1074,7 +1054,7 @@ NS.RegisterNamedMob(126164, {
 -- === END: 126164 ===
 
 -- === ENTRY: 127374 ===
--- generated: abe5467b3261
+-- generated: 07444e93acc5
 NS.RegisterNamedMob(127374, {
     name = "Filthy Assistant",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -1090,7 +1070,6 @@ NS.RegisterNamedMob(127374, {
         { "Status", "Killable" },
     },
     summary = [=[Filthy Assistants are wyrmtongues located at Putrid Laboratory in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Retched Belch",
@@ -1117,7 +1096,7 @@ NS.RegisterNamedMob(127374, {
 -- === END: 127374 ===
 
 -- === ENTRY: 122947 ===
--- generated: 4f1f08278f75
+-- generated: 3e26b09c9940
 NS.RegisterNamedMob(122947, {
     name = "Mistress Il'thendra",
     subtitle = "Shivarra · Burning Legion",
@@ -1133,7 +1112,6 @@ NS.RegisterNamedMob(122947, {
         { "Status", "Killable" },
     },
     summary = [=[Mistress Il'thendra is a shivarra located at the Spirit Crucible in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238984,
@@ -1166,7 +1144,7 @@ NS.RegisterNamedMob(122947, {
 -- === END: 122947 ===
 
 -- === ENTRY: 122999 ===
--- generated: 2f9532f6ac79
+-- generated: c66d61fbc8d3
 NS.RegisterNamedMob(122999, {
     name = "Gar'zoth",
     subtitle = "Annihilan",
@@ -1181,7 +1159,6 @@ NS.RegisterNamedMob(122999, {
         { "Status", "Killable" },
     },
     summary = [=[Gar'zoth is an annihilan located in Fiend's Run in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 244623,
@@ -1251,7 +1228,7 @@ NS.RegisterNamedMob(126336, {
 -- === END: 126336 ===
 
 -- === ENTRY: 126457 ===
--- generated: 7b16ea6f596c
+-- generated: 658da3b382a6
 NS.RegisterNamedMob(126457, {
     name = "Felsworn Excavator",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1266,7 +1243,6 @@ NS.RegisterNamedMob(126457, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Excavators are man'ari eredar located at the Pits of Punishment in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -1304,7 +1280,7 @@ NS.RegisterNamedMob(126457, {
 -- === END: 126457 ===
 
 -- === ENTRY: 127173 ===
--- generated: 27aaa50c5c1b
+-- generated: 7b2de88c3aaa
 NS.RegisterNamedMob(127173, {
     name = "Fiendish Imp (Antoran Wastes)",
     subtitle = "Imp · Burning Legion",
@@ -1319,7 +1295,6 @@ NS.RegisterNamedMob(127173, {
         { "Status", "Killable" },
     },
     summary = [=[Fiendish Imps are imps found at the Defiled Path and Fiend's Run in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239500,
@@ -1346,7 +1321,7 @@ NS.RegisterNamedMob(127173, {
 -- === END: 127173 ===
 
 -- === ENTRY: plagued_imp ===
--- generated: 9b0ec287f451
+-- generated: baee3dcd6f8e
 NS.RegisterNamedMob("plagued_imp", {
     name = "Plagued Imp",
     subtitle = "Imp",
@@ -1364,7 +1339,6 @@ NS.RegisterNamedMob("plagued_imp", {
 
         They previously appeared during the Legion Invasion event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182096,
@@ -1418,7 +1392,7 @@ NS.RegisterNamedMob(126337, {
 -- === END: 126337 ===
 
 -- === ENTRY: 127118 ===
--- generated: dbc4033818d5
+-- generated: c8488abcce55
 NS.RegisterNamedMob(127118, {
     name = "Worldsplitter Skuul",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1434,7 +1408,6 @@ NS.RegisterNamedMob(127118, {
         { "Status", "Killable" },
     },
     summary = [=[Worldsplitter Skuul is an eredar riding an ur'zul mount at Fiend's Run in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202821,
@@ -1476,7 +1449,7 @@ NS.RegisterNamedMob(127118, {
 -- === END: 127118 ===
 
 -- === ENTRY: 127585 ===
--- generated: 0665c2292689
+-- generated: 516a86b218f2
 NS.RegisterNamedMob(127585, {
     name = "Potion Researcher",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -1492,7 +1465,6 @@ NS.RegisterNamedMob(127585, {
         { "Status", "Killable" },
     },
     summary = [=[Potion Researchers are wyrmtongues located in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Retched Belch",
@@ -1519,7 +1491,7 @@ NS.RegisterNamedMob(127585, {
 -- === END: 127585 ===
 
 -- === ENTRY: 126196 ===
--- generated: 8376a13797a7
+-- generated: 9a51ec4d7002
 NS.RegisterNamedMob(126196, {
     name = "Radix",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -1534,7 +1506,6 @@ NS.RegisterNamedMob(126196, {
         { "Status", "Killable" },
     },
     summary = [=[Radix is a demonic tyrant located at the Stasis Core in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218121,
@@ -1569,7 +1540,7 @@ NS.RegisterNamedMob(126196, {
 -- === END: 126196 ===
 
 -- === ENTRY: 127090 ===
--- generated: 70d86e0606d3
+-- generated: b0d1b58e68d5
 NS.RegisterNamedMob(127090, {
     name = "Admiral Rel'var",
     subtitle = "Demonic tyrant · Burning Legion",
@@ -1586,7 +1557,6 @@ NS.RegisterNamedMob(127090, {
     summary = [=[
         Admiral Rel'var is a demonic tyrant located at the Terminus in the Antoran Wastes where he coordinates Legion movements.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203956,
@@ -1628,7 +1598,7 @@ NS.RegisterNamedMob(127090, {
 -- === END: 127090 ===
 
 -- === ENTRY: 127706 ===
--- generated: 3fbf4bfd41f2
+-- generated: 6adcde6347d1
 NS.RegisterNamedMob(127706, {
     name = "Rezira the Seer",
     subtitle = "Darkglare · Burning Legion",
@@ -1645,7 +1615,6 @@ NS.RegisterNamedMob(127706, {
     summary = [=[
         Rezira the Seer is a darkglare located in the Observer's Locus in the Antoran Wastes. Can be reached through the use of the Observer's Locus Resonator.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eye Sore",
@@ -1682,7 +1651,7 @@ NS.RegisterNamedMob(127706, {
 -- === END: 127706 ===
 
 -- === ENTRY: 127155 ===
--- generated: d2e55d80e007
+-- generated: df0542fbd5b7
 NS.RegisterNamedMob(127155, {
     name = "Summoned Ur'zul Fiend",
     subtitle = "Ur'zul · Burning Legion",
@@ -1697,7 +1666,6 @@ NS.RegisterNamedMob(127155, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Ur'zul Fiends are ur'zul located in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devour Essence",
@@ -1710,7 +1678,7 @@ NS.RegisterNamedMob(127155, {
 -- === END: 127155 ===
 
 -- === ENTRY: 127703 ===
--- generated: 8faaf1796ac5
+-- generated: 94822b3748bd
 NS.RegisterNamedMob(127703, {
     name = "Doomcaster Suprax",
     subtitle = "Doomguard",
@@ -1726,7 +1694,6 @@ NS.RegisterNamedMob(127703, {
     summary = [=[
         Doomcaster Suprax is a doomguard located in Antoran Wastes. To summon him, three player characters are needed to stand on runes at the Altar of Darkest Rites.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253563,
@@ -1787,7 +1754,7 @@ NS.RegisterNamedMob(127557, {
 -- === END: 127557 ===
 
 -- === ENTRY: 127376 ===
--- generated: 6c57112fb4ea
+-- generated: 8ba854f28416
 NS.RegisterNamedMob(127376, {
     name = "Chief Alchemist Munculus",
     subtitle = "Wyrmtongue",
@@ -1801,7 +1768,6 @@ NS.RegisterNamedMob(127376, {
         { "Status", "Killable" },
     },
     summary = [=[Chief Alchemist Munculus is a wyrmtongue located in the Putrid Laboratory in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241919,
@@ -1844,7 +1810,7 @@ NS.RegisterNamedMob(127376, {
 -- === END: 127376 ===
 
 -- === ENTRY: 127579 ===
--- generated: 25736683456c
+-- generated: 6733d6ef762e
 NS.RegisterNamedMob(127579, {
     name = "Nether Acolyte",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1860,7 +1826,6 @@ NS.RegisterNamedMob(127579, {
         { "Status", "Killable" },
     },
     summary = [=[Nether Acolytes are man'ari eredar located at the Altar of Darkest Rites in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202833,
@@ -1888,7 +1853,7 @@ NS.RegisterNamedMob(127579, {
 -- === END: 127579 ===
 
 -- === ENTRY: 126140 ===
--- generated: 3497d59164f8
+-- generated: 06074d43f346
 NS.RegisterNamedMob(126140, {
     name = "Ravenous Scavenger",
     subtitle = "Vilefiend · Burning Legion",
@@ -1903,7 +1868,6 @@ NS.RegisterNamedMob(126140, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Scavengers are vilefiends located in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239523,
@@ -1917,7 +1881,7 @@ NS.RegisterNamedMob(126140, {
 -- === END: 126140 ===
 
 -- === ENTRY: 127084 ===
--- generated: a13b05a15a82
+-- generated: 83c22029ed01
 NS.RegisterNamedMob(127084, {
     name = "Commander Texlaz",
     subtitle = "Overfiend · Burning Legion",
@@ -1932,7 +1896,6 @@ NS.RegisterNamedMob(127084, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Texlaz is an overfiend located at the Terminus in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 233163,
@@ -1986,7 +1949,7 @@ NS.RegisterNamedMob(127183, {
 -- === END: 127183 ===
 
 -- === ENTRY: 127288 ===
--- generated: 80a8152bd21e
+-- generated: cd5d5a10a1b3
 NS.RegisterNamedMob(127288, {
     name = "Houndmaster Kerrax",
     subtitle = "Fel lord · Burning Legion",
@@ -2001,7 +1964,6 @@ NS.RegisterNamedMob(127288, {
         { "Status", "Killable" },
     },
     summary = [=[Houndmaster Kerrax is a fel lord located inside a cave at the Defiled Path in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Leap",
@@ -2084,7 +2046,7 @@ NS.RegisterNamedMob(127705, {
 -- === END: 127705 ===
 
 -- === ENTRY: 127601 ===
--- generated: 2c2597f508ec
+-- generated: 7c7b844710dd
 NS.RegisterNamedMob(127601, {
     name = "Shivarra Destroyer (Antoran Wastes)",
     subtitle = "Shivarra · Burning Legion",
@@ -2100,7 +2062,6 @@ NS.RegisterNamedMob(127601, {
         { "Status", "Killable" },
     },
     summary = [=[Shivarra Destroyers are shivarra located in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melt Flesh",
@@ -2113,7 +2074,7 @@ NS.RegisterNamedMob(127601, {
 -- === END: 127601 ===
 
 -- === ENTRY: 126040 ===
--- generated: a1edcc3d10fa
+-- generated: 2a2a3407f591
 NS.RegisterNamedMob(126040, {
     name = "Puscilla",
     subtitle = "Imp mother",
@@ -2127,7 +2088,6 @@ NS.RegisterNamedMob(126040, {
         { "Status", "Killable" },
     },
     summary = [=[Puscilla is an imp mother located in a cave in the northern Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185777,
@@ -2167,7 +2127,7 @@ NS.RegisterNamedMob(126040, {
 -- === END: 126040 ===
 
 -- === ENTRY: 127787 ===
--- generated: 870a4f98ef34
+-- generated: 238301427791
 NS.RegisterNamedMob(127787, {
     name = "Rebellious Imp",
     subtitle = "Imp · Burning Legion",
@@ -2182,7 +2142,6 @@ NS.RegisterNamedMob(127787, {
         { "Status", "Killable" },
     },
     summary = [=[Rebellious Imps are imps summoned by Mother Rosula inside a cave in northeastern Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -2217,7 +2176,7 @@ NS.RegisterNamedMob(126335, {
 -- === END: 126335 ===
 
 -- === ENTRY: 127700 ===
--- generated: 321d38643c46
+-- generated: ae57da2747a7
 NS.RegisterNamedMob(127700, {
     name = "Squadron Commander Vishax",
     subtitle = "Fel lord · Immortal Squadron, Burning Legion",
@@ -2234,7 +2193,6 @@ NS.RegisterNamedMob(127700, {
     summary = [=[
         Squadron Commander Vishax is a fel lord located on an unnamed Legion ship parked near Terminus in Antoran Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253531,
@@ -2282,7 +2240,7 @@ NS.RegisterNamedMob(127700, {
 -- === END: 127700 ===
 
 -- === ENTRY: 126171 ===
--- generated: 62a59183649d
+-- generated: cef7d91cb9c4
 NS.RegisterNamedMob(126171, {
     name = "Tormented Ritualist",
     subtitle = "Inquisitor · Burning Legion",
@@ -2297,7 +2255,6 @@ NS.RegisterNamedMob(126171, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Ritualists are inquisitors located in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corruption",
@@ -2335,7 +2292,7 @@ NS.RegisterNamedMob(126109, {
 -- === END: 126109 ===
 
 -- === ENTRY: 126115 ===
--- generated: 45ff7427a8c5
+-- generated: 992a09322908
 NS.RegisterNamedMob(126115, {
     name = "Ven'orn",
     subtitle = "Aranasi · Burning Legion",
@@ -2350,7 +2307,6 @@ NS.RegisterNamedMob(126115, {
         { "Status", "Killable" },
     },
     summary = [=[Ven'orn is an aranasi located in Ven'orn's Lair in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217385,
@@ -2385,7 +2341,7 @@ NS.RegisterNamedMob(126115, {
 -- === END: 126115 ===
 
 -- === ENTRY: 127581 ===
--- generated: 319bd048ac15
+-- generated: 647ed3802b2f
 NS.RegisterNamedMob(127581, {
     name = "The Many-Faced Devourer",
     subtitle = "Ur'zul · Burning Legion",
@@ -2402,7 +2358,6 @@ NS.RegisterNamedMob(127581, {
     summary = [=[
         The Many-Faced Devourer is an ur'zul located in the Scavenger's Boneyard in the Antoran Wastes. It is summoned with the Bone Effigy created with the Call of the Devourer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253504,
@@ -2446,7 +2401,7 @@ NS.RegisterNamedMob(127581, {
 -- === END: 127581 ===
 
 -- === ENTRY: 126174 ===
--- generated: a79a193e2e62
+-- generated: c6d821ab079d
 NS.RegisterNamedMob(126174, {
     name = "Voracious Scavenger",
     subtitle = "Vilefiend · Burning Legion",
@@ -2461,7 +2416,6 @@ NS.RegisterNamedMob(126174, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Scavengers are vilefiends located at the Scavenger's Boneyard in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31358,
@@ -2489,7 +2443,7 @@ NS.RegisterNamedMob(126174, {
 -- === END: 126174 ===
 
 -- === ENTRY: 126114 ===
--- generated: 051093f0e64b
+-- generated: 83a1ca52a30d
 NS.RegisterNamedMob(126114, {
     name = "Vile Felspitter",
     subtitle = "Felbat · Burning Legion",
@@ -2504,7 +2458,6 @@ NS.RegisterNamedMob(126114, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Felspitters are felbats located in Ven'orn's Lair in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting Bite",
@@ -2521,7 +2474,7 @@ NS.RegisterNamedMob(126114, {
 -- === END: 126114 ===
 
 -- === ENTRY: 126458 ===
--- generated: 67a1fe22fa01
+-- generated: f85095f648bc
 NS.RegisterNamedMob(126458, {
     name = "Tormented Krokul",
     subtitle = "Broken · Burning Legion",
@@ -2536,7 +2489,6 @@ NS.RegisterNamedMob(126458, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Krokul are krokul located at the Pits of Punishment in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238595,
@@ -2554,7 +2506,7 @@ NS.RegisterNamedMob(126458, {
 -- === END: 126458 ===
 
 -- === ENTRY: 126207 ===
--- generated: b335681d2525
+-- generated: 90beea637ada
 NS.RegisterNamedMob(126207, {
     name = "Vile Thrasher",
     subtitle = "Felbat · Burning Legion",
@@ -2569,7 +2521,6 @@ NS.RegisterNamedMob(126207, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Thrashers are felbats located in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -2582,7 +2533,7 @@ NS.RegisterNamedMob(126207, {
 -- === END: 126207 ===
 
 -- === ENTRY: 126946 ===
--- generated: 29df17f64e33
+-- generated: bb13a068a4c8
 NS.RegisterNamedMob(126946, {
     name = "Inquisitor Vethroz",
     subtitle = "Inquisitor · Burning Legion",
@@ -2597,7 +2548,6 @@ NS.RegisterNamedMob(126946, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Vethroz is an inquisitor located at Defiler's Overlook in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237308,
@@ -2632,7 +2582,7 @@ NS.RegisterNamedMob(126946, {
 -- === END: 126946 ===
 
 -- === ENTRY: 127300 ===
--- generated: 1edfc22c4c07
+-- generated: da7a8baafa03
 NS.RegisterNamedMob(127300, {
     name = "Void Warden Valsuran",
     subtitle = "Doommaiden · Burning Legion",
@@ -2647,7 +2597,6 @@ NS.RegisterNamedMob(127300, {
         { "Status", "Killable" },
     },
     summary = [=[Void Warden Valsuran is a doommaiden located at the Altar of Darkest Rites in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Rend",
@@ -2709,7 +2658,7 @@ NS.RegisterNamedMob(127272, {
 -- === END: 127272 ===
 
 -- === ENTRY: 126208 ===
--- generated: 0f7a141bd9f9
+-- generated: dfdd20df0b7c
 NS.RegisterNamedMob(126208, {
     name = "Varga",
     subtitle = "Panthara",
@@ -2723,7 +2672,6 @@ NS.RegisterNamedMob(126208, {
         { "Status", "Killable" },
     },
     summary = [=[Varga is a panthara located in the Den of Despair in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253102,
@@ -2754,7 +2702,7 @@ NS.RegisterNamedMob(126208, {
 -- === END: 126208 ===
 
 -- === ENTRY: 127582 ===
--- generated: 71ec5d9ee774
+-- generated: d681e1b71a1b
 NS.RegisterNamedMob(127582, {
     name = "Wrathguard Overseer",
     subtitle = "Wrathguard · Burning Legion",
@@ -2770,7 +2718,6 @@ NS.RegisterNamedMob(127582, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Overseers are wrathguard located in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bladestorm",
@@ -2812,7 +2759,7 @@ NS.RegisterNamedMob(127244, {
 -- === END: 127244 ===
 
 -- === ENTRY: 126198 ===
--- generated: 3decb67bbcbd
+-- generated: 4efb725546c7
 NS.RegisterNamedMob(126198, {
     name = "Trench Stalker",
     subtitle = "Panthara",
@@ -2826,7 +2773,6 @@ NS.RegisterNamedMob(126198, {
         { "Status", "Killable" },
     },
     summary = [=[Trench Stalkers are panthara located in the Den of Despair in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239783,
@@ -2842,7 +2788,7 @@ NS.RegisterNamedMob(126198, {
 -- === END: 126198 ===
 
 -- === ENTRY: 127110 ===
--- generated: 96f8f9e5f5ff
+-- generated: d98745edb067
 NS.RegisterNamedMob(127110, {
     name = "Ur'zul Fiend",
     subtitle = "Ur'zul",
@@ -2856,7 +2802,6 @@ NS.RegisterNamedMob(127110, {
         { "Status", "Killable" },
     },
     summary = [=[Ur'zul Fiends are ur'zul located at Fiend's Run in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 252498,
@@ -2880,7 +2825,7 @@ NS.RegisterNamedMob(127110, {
 -- === END: 127110 ===
 
 -- === ENTRY: 126199 ===
--- generated: f29d36b18d9a
+-- generated: 57d44d0c6cd6
 NS.RegisterNamedMob(126199, {
     name = "Vrax'thul",
     subtitle = "Inquisitor · Burning Legion",
@@ -2895,7 +2840,6 @@ NS.RegisterNamedMob(126199, {
         { "Status", "Killable" },
     },
     summary = [=[Vrax'thul is an inquisitor located in Scavenger's Boneyard in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 253068,
@@ -2931,7 +2875,7 @@ NS.RegisterNamedMob(126199, {
 -- === END: 126199 ===
 
 -- === ENTRY: 126254 ===
--- generated: 328f79e97533
+-- generated: 65ff2f50a382
 NS.RegisterNamedMob(126254, {
     name = "Lieutenant Xakaar",
     subtitle = "Fel lord · Burning Legion",
@@ -2949,7 +2893,6 @@ NS.RegisterNamedMob(126254, {
     summary = [=[
         Lieutenant Xakaar is a fel lord located at the Felfire Armory in the Antoran Wastes. He is talking to a projection of Admiral Svirax.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176048,
@@ -2979,7 +2922,7 @@ NS.RegisterNamedMob(126254, {
 -- === END: 126254 ===
 
 -- === ENTRY: 126338 ===
--- generated: a3eb7e9c4890
+-- generated: e87807595ef4
 NS.RegisterNamedMob(126338, {
     name = "Wrath-Lord Yarez",
     subtitle = "Wrathguard · Burning Legion",
@@ -2994,7 +2937,6 @@ NS.RegisterNamedMob(126338, {
         { "Status", "Killable" },
     },
     summary = [=[Wrath-Lord Yarez is a wrathguard located at the Felfire Armory in the Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238681,
@@ -3032,7 +2974,7 @@ NS.RegisterNamedMob(126338, {
 -- === END: 126338 ===
 
 -- === ENTRY: 127096 ===
--- generated: 559e7b9e0cfd
+-- generated: 01ad53217e0d
 NS.RegisterNamedMob(127096, {
     name = "All-Seer Xanarian",
     subtitle = "Inquisitor · Burning Legion",
@@ -3049,7 +2991,6 @@ NS.RegisterNamedMob(127096, {
     summary = [=[
         All-Seer Xanarian is an inquisitor located at the Terminus in the Antoran Wastes. He has two Eredar War-Minds guarding him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38064,
@@ -3081,7 +3022,7 @@ NS.RegisterNamedMob(127096, {
 -- === END: 127096 ===
 
 -- === ENTRY: 126456 ===
--- generated: 57e0eff7a2d3
+-- generated: 6972510bea5d
 NS.RegisterNamedMob(126456, {
     name = "Wyrmtongue Scrounger",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -3096,7 +3037,6 @@ NS.RegisterNamedMob(126456, {
         { "Status", "Killable" },
     },
     summary = [=[Wyrmtongue Scroungers are wyrmtongues located at the Pits of Punishment in Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225321,

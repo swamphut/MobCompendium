@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 181861 ===
--- generated: 7daa409b46e0
+-- generated: ea0bd645a907
 NS.RegisterNamedMob(181861, {
     name = "Magmatusk",
     subtitle = "Magmammoth",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(181861, {
     summary = [=[
         Magmatusk is a magmammoth located in the Ravaged Rookery in Neltharus. Initially handled by two Qalashi Mammoth Trainers, High Thaumaturge Fural feeds the beast an experimental concoction, causing an explosive reaction leaving the djaradin dead. Magmatusk has increased drastically in size, and now sports a set of fiery tentacles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374365,
@@ -121,7 +120,7 @@ NS.RegisterNamedMob(181861, {
 -- === END: 181861 ===
 
 -- === ENTRY: lava_snail ===
--- generated: 234fb4e6fe6f
+-- generated: dcef5517882f
 NS.RegisterNamedMob("lava_snail", {
     name = "Lava Snail",
     subtitle = "Magma snail",
@@ -135,7 +134,6 @@ NS.RegisterNamedMob("lava_snail", {
         { "Status", "Killable" },
     },
     summary = [=[Lava Snails are magma snails located in lava areas of the Waking Shores and in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377512,
@@ -155,7 +153,7 @@ NS.RegisterNamedMob("lava_snail", {
 -- === END: lava_snail ===
 
 -- === ENTRY: 189471 ===
--- generated: b1b4b985af52
+-- generated: 59cb2ffb4aa1
 NS.RegisterNamedMob(189471, {
     name = "Qalashi Blacksmith",
     subtitle = "Djaradin · Qalashi",
@@ -170,7 +168,6 @@ NS.RegisterNamedMob(189471, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Blacksmiths are djaradin located in the Chamber of Flames in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384623,
@@ -191,7 +188,7 @@ NS.RegisterNamedMob(189471, {
 -- === END: 189471 ===
 
 -- === ENTRY: 189472 ===
--- generated: 3a163a31f98a
+-- generated: 24cbce009b89
 NS.RegisterNamedMob(189472, {
     name = "Qalashi Lavabearer",
     subtitle = "Djaradin · Qalashi tribe",
@@ -208,7 +205,6 @@ NS.RegisterNamedMob(189472, {
     summary = [=[
         Qalashi Lavabearers are djaradin located in the Chamber of Flames and the Burning Cauldron in Neltharus and in the Vault of the Incarnates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372211,
@@ -222,7 +218,7 @@ NS.RegisterNamedMob(189472, {
 -- === END: 189472 ===
 
 -- === ENTRY: 189235 ===
--- generated: b09846d2570d
+-- generated: f83a6356f1a0
 NS.RegisterNamedMob(189235, {
     name = "Overseer Lahar",
     subtitle = "Djaradin · Qalashi",
@@ -237,7 +233,6 @@ NS.RegisterNamedMob(189235, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Lahar is a djaradin located in the Smoldering Barracks in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372472,
@@ -263,7 +258,7 @@ NS.RegisterNamedMob(189235, {
 -- === END: 189235 ===
 
 -- === ENTRY: 189265 ===
--- generated: 50340586615c
+-- generated: 2f645f265b0b
 NS.RegisterNamedMob(189265, {
     name = "Qalashi Bonetender",
     subtitle = "Djaradin · Qalashi",
@@ -278,7 +273,6 @@ NS.RegisterNamedMob(189265, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Bonetenders are djaradin located in the Smoldering Barracks in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372226,
@@ -302,7 +296,7 @@ NS.RegisterNamedMob(189265, {
 -- === END: 189265 ===
 
 -- === ENTRY: 189467 ===
--- generated: 106ff69c85cb
+-- generated: 08a0c7eec450
 NS.RegisterNamedMob(189467, {
     name = "Qalashi Bonesplitter",
     subtitle = "Djaradin · Qalashi",
@@ -317,7 +311,6 @@ NS.RegisterNamedMob(189467, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Bonesplitters are djaradin located in the Chamber of Flames in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372225,
@@ -338,7 +331,7 @@ NS.RegisterNamedMob(189467, {
 -- === END: 189467 ===
 
 -- === ENTRY: 189340 ===
--- generated: d4c003c71f7a
+-- generated: 1d4d39ceec34
 NS.RegisterNamedMob(189340, {
     name = "Chargath, Bane of Scales",
     subtitle = "Djaradin · Qalashi tribe",
@@ -355,7 +348,6 @@ NS.RegisterNamedMob(189340, {
     summary = [=[
         Chargath, Bane of Scales is a djaradin located in the Smoldering Barracks in Neltharus. He has been hunting dragons since the War of the Scaleborn 20,000 years ago. While he went by the title "Terror of the Waking Shores," the drakes defending the Life-Binder Conservatory considered him insignificant. Following the rewakening of the Dragon Isles, he joined Warlord Sargha's conquest of the Obsidian Citadel and was defeated by adventurers while defending their stronghold in Neltharus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373424,
@@ -466,7 +458,7 @@ NS.RegisterNamedMob(189340, {
 -- === END: 189340 ===
 
 -- === ENTRY: 189466 ===
--- generated: bd8120f4e865
+-- generated: 2d7f006cb20d
 NS.RegisterNamedMob(189466, {
     name = "Irontorch Commander",
     subtitle = "Djaradin · Qalashi tribe",
@@ -481,7 +473,6 @@ NS.RegisterNamedMob(189466, {
         { "Status", "Killable" },
     },
     summary = [=[Irontorch Commander is a djaradin located in the Chamber of Flames in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372296,
@@ -504,7 +495,7 @@ NS.RegisterNamedMob(189466, {
 -- === END: 189466 ===
 
 -- === ENTRY: 192781 ===
--- generated: 87099d9e6c02
+-- generated: c82766cd2484
 NS.RegisterNamedMob(192781, {
     name = "Ore Elemental",
     subtitle = "Earth elemental",
@@ -520,7 +511,6 @@ NS.RegisterNamedMob(192781, {
     summary = [=[
         Ore Elementals are earth elementals located in the Ravaged Rookery in Neltharus. During the Magmatusk encounter, they turn into Molten Elementals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378149,
@@ -555,7 +545,7 @@ NS.RegisterNamedMob(192781, {
 -- === END: 192781 ===
 
 -- === ENTRY: 193291 ===
--- generated: 50b1f981cab7
+-- generated: dfd739e28cd3
 NS.RegisterNamedMob(193291, {
     name = "Apex Blazewing",
     subtitle = "Dread raven",
@@ -569,7 +559,6 @@ NS.RegisterNamedMob(193291, {
         { "Status", "Killable" },
     },
     summary = [=[Apex Blazewings are fire dread ravens located in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381663,
@@ -596,7 +585,7 @@ NS.RegisterNamedMob(193291, {
 -- === END: 193291 ===
 
 -- === ENTRY: 189227 ===
--- generated: e348688ae070
+-- generated: 040b6f5a77fb
 NS.RegisterNamedMob(189227, {
     name = "Qalashi Hunter",
     subtitle = "Djaradin · Qalashi",
@@ -611,7 +600,6 @@ NS.RegisterNamedMob(189227, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Hunters are djaradin located in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372561,
@@ -641,7 +629,7 @@ NS.RegisterNamedMob(189227, {
 -- === END: 189227 ===
 
 -- === ENTRY: 189464 ===
--- generated: e85d16d8e230
+-- generated: ca551c868ecd
 NS.RegisterNamedMob(189464, {
     name = "Qalashi Irontorch",
     subtitle = "Djaradin · Qalashi",
@@ -656,7 +644,6 @@ NS.RegisterNamedMob(189464, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Irontorch is a djaradin located in the Chamber of Flames in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384161,
@@ -679,7 +666,7 @@ NS.RegisterNamedMob(189464, {
 -- === END: 189464 ===
 
 -- === ENTRY: 193944 ===
--- generated: 75da81386dbc
+-- generated: 08ab4bf73a7c
 NS.RegisterNamedMob(193944, {
     name = "Qalashi Lavamancer",
     subtitle = "Djaradin · Qalashi tribe",
@@ -694,7 +681,6 @@ NS.RegisterNamedMob(193944, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Lavamancers are djaradin located in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383231,
@@ -746,7 +732,7 @@ NS.RegisterNamedMob(191498, {
 -- === END: 191498 ===
 
 -- === ENTRY: 189478 ===
--- generated: 2896cf9ae255
+-- generated: a65ca886852f
 NS.RegisterNamedMob(189478, {
     name = "Forgemaster Gorek",
     subtitle = "Djaradin · Qalashi",
@@ -761,7 +747,6 @@ NS.RegisterNamedMob(189478, {
         { "Status", "Killable" },
     },
     summary = [=[Forgemaster Gorek is a boss in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374635,
@@ -865,7 +850,7 @@ NS.RegisterNamedMob(189478, {
 -- === END: 189478 ===
 
 -- === ENTRY: 197149 ===
--- generated: e3afab1f25de
+-- generated: 7df5e639ab67
 NS.RegisterNamedMob(197149, {
     name = "Qalashi Lavamancer (Vault of the Incarnates)",
     subtitle = "Djaradin · Qalashi tribe",
@@ -880,7 +865,6 @@ NS.RegisterNamedMob(197149, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Lavamancers are djaradin located in the Elemental Conclave in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396925,
@@ -899,7 +883,7 @@ NS.RegisterNamedMob(197149, {
 -- === END: 197149 ===
 
 -- === ENTRY: 189470 ===
--- generated: 6a0481485056
+-- generated: d02755dd3e7c
 NS.RegisterNamedMob(189470, {
     name = "Lava Flare",
     subtitle = "Lava elemental",
@@ -913,7 +897,6 @@ NS.RegisterNamedMob(189470, {
         { "Status", "Killable" },
     },
     summary = [=[Lava Flares are lava elementals located in the Chamber of Flames in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372538,
@@ -927,7 +910,7 @@ NS.RegisterNamedMob(189470, {
 -- === END: 189470 ===
 
 -- === ENTRY: 194816 ===
--- generated: 6e9b76c27198
+-- generated: 755287656d78
 NS.RegisterNamedMob(194816, {
     name = "Forgewrought Monstrosity",
     subtitle = "Lava elemental",
@@ -941,7 +924,6 @@ NS.RegisterNamedMob(194816, {
         { "Status", "Killable" },
     },
     summary = [=[Forgewrought Monstrosities are lava elementals located in the Chamber of Flames in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384663,
@@ -957,7 +939,7 @@ NS.RegisterNamedMob(194816, {
 -- === END: 194816 ===
 
 -- === ENTRY: 193293 ===
--- generated: d646b2f20b13
+-- generated: 6395ebaf0d15
 NS.RegisterNamedMob(193293, {
     name = "Qalashi Warden",
     subtitle = "Djaradin · Qalashi",
@@ -972,7 +954,6 @@ NS.RegisterNamedMob(193293, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Wardens are djaradin located at the Burning Cauldron and the Dragon's Hoard in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384597,
@@ -991,7 +972,7 @@ NS.RegisterNamedMob(193293, {
 -- === END: 193293 ===
 
 -- === ENTRY: 189247 ===
--- generated: 62a39b1b7a8c
+-- generated: e4323c73698a
 NS.RegisterNamedMob(189247, {
     name = "Tamed Phoenix",
     subtitle = "Molten phoenix",
@@ -1006,7 +987,6 @@ NS.RegisterNamedMob(189247, {
         { "Status", "Killable" },
     },
     summary = [=[Tamed Phoenixes are molten phoenixes located in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372615,
@@ -1020,7 +1000,7 @@ NS.RegisterNamedMob(189247, {
 -- === END: 189247 ===
 
 -- === ENTRY: 192786 ===
--- generated: b32a7d2d5e7b
+-- generated: 3c23a18c8e0b
 NS.RegisterNamedMob(192786, {
     name = "Qalashi Plunderer",
     subtitle = "Djaradin · Qalashi",
@@ -1037,7 +1017,6 @@ NS.RegisterNamedMob(192786, {
     summary = [=[
         Qalashi Plunderers are djaradin located in the Burning Cauldron and the Ravaged Rookery in Neltharus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378827,
@@ -1057,7 +1036,7 @@ NS.RegisterNamedMob(192786, {
 -- === END: 192786 ===
 
 -- === ENTRY: 189901 ===
--- generated: 018ec92bc683
+-- generated: 48bb2ceebea3
 NS.RegisterNamedMob(189901, {
     name = "Warlord Sargha",
     subtitle = "Djaradin · Qalashi",
@@ -1074,7 +1053,6 @@ NS.RegisterNamedMob(189901, {
     summary = [=[
         Warlord Sargha is a boss in Neltharus. She has been a warlord of the Qalashi tribe for at least 20,000 years, and was considered a notable threat by the dragons of the Waking Shores. When the Dragon Isles reawakened in 40 ADP, she lead a force of djaradin into the undefended Obsidian Citadel by breaking into the vaults below. While her forces spread across the citadel, she remained in Neltharus to investigate the secrets of Neltharion and seek out sources of power, before being defeated by adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391762,
@@ -1232,7 +1210,7 @@ NS.RegisterNamedMob(189901, {
 -- === END: 189901 ===
 
 -- === ENTRY: 192787 ===
--- generated: 154a875304ca
+-- generated: 525b87a4a8c4
 NS.RegisterNamedMob(192787, {
     name = "Qalashi Spinecrusher",
     subtitle = "Djaradin · Qalashi",
@@ -1247,7 +1225,6 @@ NS.RegisterNamedMob(192787, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Spinecrushers are djaradin located in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378847,
@@ -1265,7 +1242,7 @@ NS.RegisterNamedMob(192787, {
 -- === END: 192787 ===
 
 -- === ENTRY: 192788 ===
--- generated: 2181e030f14b
+-- generated: 761bf1024549
 NS.RegisterNamedMob(192788, {
     name = "Qalashi Thaumaturge",
     subtitle = "Djaradin · Qalashi",
@@ -1282,7 +1259,6 @@ NS.RegisterNamedMob(192788, {
     summary = [=[
         Qalashi Thaumaturges are djaradin located in the Burning Cauldron and the Ravaged Rookery in Neltharus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378818,
@@ -1307,7 +1283,7 @@ NS.RegisterNamedMob(192788, {
 -- === END: 192788 ===
 
 -- === ENTRY: 189266 ===
--- generated: 8f9664460149
+-- generated: f814105de7cd
 NS.RegisterNamedMob(189266, {
     name = "Qalashi Trainee (Neltharus)",
     subtitle = "Djaradin · Qalashi tribe",
@@ -1322,7 +1298,6 @@ NS.RegisterNamedMob(189266, {
         { "Status", "Killable" },
     },
     summary = [=[Qalashi Trainees are djaradin located in the Smoldering Barracks in Neltharus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371875,

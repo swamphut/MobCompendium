@@ -184,7 +184,7 @@ NS.RegisterNamedMob(13321, {
 -- === END: 13321 ===
 
 -- === ENTRY: 22816 ===
--- generated: 072d7c054eca
+-- generated: b39d90c5b185
 NS.RegisterNamedMob(22816, {
     name = "Black Cat",
     subtitle = "House cat",
@@ -198,7 +198,6 @@ NS.RegisterNamedMob(22816, {
     summary = [=[
         Black Cats are critters that can be found during the Hallow's End holiday event. Killing one will result in the Bad Luck debuff, which doesn't seem to have any effect.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39477,
@@ -1355,7 +1354,7 @@ NS.RegisterNamedMob(48692, {
 -- === END: 48692 ===
 
 -- === ENTRY: 10441 ===
--- generated: 6516c1b3f4ac
+-- generated: b677391b579c
 NS.RegisterNamedMob(10441, {
     name = "Plagued Rat",
     subtitle = "Rat",
@@ -1368,7 +1367,6 @@ NS.RegisterNamedMob(10441, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Rats can be found in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16448,
@@ -1382,7 +1380,7 @@ NS.RegisterNamedMob(10441, {
 -- === END: 10441 ===
 
 -- === ENTRY: 10461 ===
--- generated: d862f4aed0a2
+-- generated: c2bd28b74af3
 NS.RegisterNamedMob(10461, {
     name = "Plagued Insect",
     subtitle = "Named Creature",
@@ -1394,7 +1392,6 @@ NS.RegisterNamedMob(10461, {
     summary = [=[
         Plagued Insects can spawn out of the Supply Crates in Stratholme if they have no loot. Occasionally, they will glitch and spawn even if the box wasn't opened. These too can appear at one of the gates, and in Icecrown Citadel.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16460,
@@ -1430,7 +1427,7 @@ NS.RegisterNamedMob(194269, {
 -- === END: 194269 ===
 
 -- === ENTRY: 15010 ===
--- generated: e5c131059769
+-- generated: 3667cf571b17
 NS.RegisterNamedMob(15010, {
     name = "Jungle Toad (Zul'Gurub)",
     subtitle = "Toad",
@@ -1443,7 +1440,6 @@ NS.RegisterNamedMob(15010, {
     summary = [=[
         Jungle Toads are critters summoned by Hakkari Witch Doctors. They were also summoned by the original Hakkari Witch Doctors in the raid version of Zul'Gurub.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24063,
@@ -3009,7 +3005,7 @@ NS.RegisterNamedMob(131631, {
 -- === END: 131631 ===
 
 -- === ENTRY: 137416 ===
--- generated: 4e13cde4f522
+-- generated: 95dfb7fa826d
 NS.RegisterNamedMob(137416, {
     name = "Canyon Racer",
     subtitle = "Snake",
@@ -3021,7 +3017,6 @@ NS.RegisterNamedMob(137416, {
         { "Status", "Killable" },
     },
     summary = [=[Canyon Racers are snakes located throughout Vol'dun and in the Temple of Sethraliss.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260792,
@@ -4396,7 +4391,7 @@ NS.RegisterNamedMob(40034, {
 -- === END: 40034 ===
 
 -- === ENTRY: 52195 ===
--- generated: 6846a388e52d
+-- generated: a2b0ba500a97
 NS.RegisterNamedMob(52195, {
     name = "Angry Little Squirrel",
     subtitle = "Squirrel",
@@ -4409,7 +4404,6 @@ NS.RegisterNamedMob(52195, {
         { "Location", "Mount Hyjal" },
     },
     summary = [=[Angry Little Squirrels are squirrels located in Mount Hyjal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96514,
@@ -4631,7 +4625,7 @@ NS.RegisterNamedMob(173355, {
 -- === END: 173355 ===
 
 -- === ENTRY: 70402 ===
--- generated: 8b94908b2883
+-- generated: e52a5c960209
 NS.RegisterNamedMob(70402, {
     name = "Ashen Weaver",
     subtitle = "Bone spider",
@@ -4644,7 +4638,6 @@ NS.RegisterNamedMob(70402, {
         { "Location", "Troves of the Thunder King" },
     },
     summary = [=[Ashen Weavers are bone spiders in the Trove of the Thunder King Scenario.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140642,
@@ -4734,7 +4727,7 @@ NS.RegisterNamedMob(32793, {
 -- === END: 32793 ===
 
 -- === ENTRY: 35162 ===
--- generated: 8fe2de86d669
+-- generated: 24d9dcbbd43c
 NS.RegisterNamedMob(35162, {
     name = "Azshara Sapling",
     subtitle = "Tree",
@@ -4745,7 +4738,6 @@ NS.RegisterNamedMob(35162, {
         { "Creature Type", "Critter" },
     },
     summary = [=[Azshara Saplings are trees located near Lake Mennar in Azshara. Talrendis Snipers are on them.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66822,
@@ -5492,7 +5484,7 @@ NS.RegisterNamedMob(77270, {
 -- === END: 77270 ===
 
 -- === ENTRY: 73973 ===
--- generated: 2f982c29d12c
+-- generated: b419089ea40b
 NS.RegisterNamedMob(73973, {
     name = "Captured Critter",
     subtitle = "Named Creature",
@@ -5507,7 +5499,6 @@ NS.RegisterNamedMob(73973, {
     summary = [=[
         Captured Critters are squirrels and rabbits located in alternate Shadowmoon Valley. Upon being rescued, they follow the adventurer as their Critter Buddies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 149001,
@@ -6442,7 +6433,7 @@ NS.RegisterNamedMob(34306, {
 -- === END: 34306 ===
 
 -- === ENTRY: dalaran_sewer_rat ===
--- generated: 4b2fe5f4acd3
+-- generated: 10c3b459de79
 NS.RegisterNamedMob("dalaran_sewer_rat", {
     name = "Dalaran Sewer Rat",
     subtitle = "Rat",
@@ -6460,7 +6451,6 @@ NS.RegisterNamedMob("dalaran_sewer_rat", {
 
         After the fall of Dalaran, the rat was gravely wounded and could be seen with one of the turtles nearby on the Tranquil Strand and Freywold Village on the Isle of Dorn. Later, it appears in Dornogal. Further on, the rat and the turtles show up in Undermine, with April Cameraflash. They also face off against The Slicer and his Red-Foot Rats.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 434087,
@@ -7089,7 +7079,7 @@ NS.RegisterNamedMob(117138, {
 -- === END: 117138 ===
 
 -- === ENTRY: 193775 ===
--- generated: 294813cafb40
+-- generated: 013e644416d5
 NS.RegisterNamedMob(193775, {
     name = "Dusty (Valdrakken)",
     subtitle = "Arcane elemental",
@@ -7101,7 +7091,6 @@ NS.RegisterNamedMob(193775, {
         { "Status", "Alive" },
     },
     summary = [=[Dusty is an arcane elemental located at the Artisan's Market in Valdrakken.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382259,
@@ -9751,7 +9740,7 @@ NS.RegisterNamedMob(28100, {
 -- === END: 28100 ===
 
 -- === ENTRY: 147208 ===
--- generated: 39d51cc0f1f3
+-- generated: 59ef550d2058
 NS.RegisterNamedMob(147208, {
     name = "Kul Tiran Clucker",
     subtitle = "Chicken · Kul Tiras",
@@ -9763,7 +9752,6 @@ NS.RegisterNamedMob(147208, {
         { "Affiliation", "Kul Tiras" },
     },
     summary = [=[Kul Tiran Clucker is a chicken located in Xibala in Zuldazar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255975,
@@ -10807,7 +10795,7 @@ NS.RegisterNamedMob(174236, {
 -- === END: 174236 ===
 
 -- === ENTRY: 257049 ===
--- generated: 679dbc219e92
+-- generated: 2dc77337e873
 NS.RegisterNamedMob(257049, {
     name = "Mischevious Chick",
     subtitle = "Dragonhawk",
@@ -10822,7 +10810,6 @@ NS.RegisterNamedMob(257049, {
     summary = [=[
         The Mischevious Chick is a dragonhawk located next to the Rookery Cache at the Sunwing Rookery in Silvermoon City. It has stolen the Rookery Cache Key but can be convinced to part with it, by placing a plate of Tasty Meat in front of the chick.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1270736,
@@ -10836,7 +10823,7 @@ NS.RegisterNamedMob(257049, {
 -- === END: 257049 ===
 
 -- === ENTRY: 189481 ===
--- generated: eddb09f3a4ce
+-- generated: b5831f32f80e
 NS.RegisterNamedMob(189481, {
     name = "Chef Morsel",
     subtitle = "Duck",
@@ -10852,7 +10839,6 @@ NS.RegisterNamedMob(189481, {
 
         Morsel was also present at the gathering in Amirdrassil when it bloomed on the Dragon Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372263,
@@ -12220,7 +12206,7 @@ NS.RegisterNamedMob(113391, {
 -- === END: 113391 ===
 
 -- === ENTRY: 161375 ===
--- generated: db557af30a90
+-- generated: eb49e5591828
 NS.RegisterNamedMob(161375, {
     name = "Promising Specimen",
     subtitle = "Larva",
@@ -12232,7 +12218,6 @@ NS.RegisterNamedMob(161375, {
         { "Creature Type", "Critter" },
     },
     summary = [=[Promising Specimens are larvae located in Ny'alotha, the Waking City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315036,
@@ -12440,7 +12425,7 @@ NS.RegisterNamedMob(202982, {
 -- === END: 202982 ===
 
 -- === ENTRY: 222048 ===
--- generated: 6de121ac200b
+-- generated: feedc10dad42
 NS.RegisterNamedMob(222048, {
     name = "Recalled Lake Frog",
     subtitle = "Frog",
@@ -12457,7 +12442,6 @@ NS.RegisterNamedMob(222048, {
 
         Players need to kiss a total of 50 frogs to complete the "A Blade fit for a Champion" memory. The final frog will turn into the Maiden of Ashwood Lake.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 62537,
@@ -13650,7 +13634,7 @@ NS.RegisterNamedMob(140865, {
 -- === END: 140865 ===
 
 -- === ENTRY: 64538 ===
--- generated: e50e8150f0f4
+-- generated: 2c1f3ea76363
 NS.RegisterNamedMob(64538, {
     name = "Sneaky Snow Marmot",
     subtitle = "Marmot",
@@ -13665,7 +13649,6 @@ NS.RegisterNamedMob(64538, {
     summary = [=[
         Sneaky Marmots are stealthed marmots found hidden in Shado-Pan Monastery. They can be seen with Detection and the Extra-Dimensional Ghost Revealer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hide",
@@ -14761,7 +14744,7 @@ NS.RegisterNamedMob(61611, {
 -- === END: 61611 ===
 
 -- === ENTRY: 219209 ===
--- generated: a0f1fe8b30ba
+-- generated: 583234731daf
 NS.RegisterNamedMob(219209, {
     name = "Tiny Sewer Rat",
     subtitle = "Rat",
@@ -14775,7 +14758,6 @@ NS.RegisterNamedMob(219209, {
     summary = [=[
         The Tiny Sewer Rat is a rat found accompanying a Displaced Rogue and a Giant Sewer Rat at the back of the Fissure in Dornogal. Interacting with the rat will cause it to sit on the player's shoulder for 10 minutes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 438887,
@@ -15308,7 +15290,7 @@ NS.RegisterNamedMob(215357, {
 -- === END: 215357 ===
 
 -- === ENTRY: 152765 ===
--- generated: 82d865229cd4
+-- generated: 779307c9ed7c
 NS.RegisterNamedMob(152765, {
     name = "Venomscale Scorpling",
     subtitle = "Scorpid",
@@ -15324,7 +15306,6 @@ NS.RegisterNamedMob(152765, {
     summary = [=[
         Venomscale Scorplings are scorpids found at a rumbling crack in the ground at in Uldum. They can not be attacked, but running over them will squish them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296614,
@@ -15888,7 +15869,7 @@ NS.RegisterNamedMob(243137, {
 -- === END: 243137 ===
 
 -- === ENTRY: 243063 ===
--- generated: e833fceac00c
+-- generated: c1af65c077ca
 NS.RegisterNamedMob(243063, {
     name = "Zuzu",
     subtitle = "House cat",
@@ -15900,7 +15881,6 @@ NS.RegisterNamedMob(243063, {
         { "Status", "Alive" },
     },
     summary = [=[Zuzu is a house cat found sleeping in Fairbreeze Village in Eversong Woods.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189855,

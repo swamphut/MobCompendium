@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 177910 ===
--- generated: 6cce5aabbba8
+-- generated: fbe569f28e1e
 NS.RegisterNamedMob(177910, {
     name = "Ensydius the Defiler",
     subtitle = "Kyrian · Mawsworn",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(177910, {
     summary = [=[
         Ensydius the Defiler is a Mawsworn kyrian located on a small rise overlooking the Seeker's Quorum in southern Korthia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358574,
@@ -60,7 +59,7 @@ NS.RegisterNamedMob(178820, {
 -- === END: 178820 ===
 
 -- === ENTRY: 177395 ===
--- generated: 910f1e85056a
+-- generated: f04acb676201
 NS.RegisterNamedMob(177395, {
     name = "Corrupted Colossus",
     subtitle = "Centurion · Mawsworn",
@@ -75,7 +74,6 @@ NS.RegisterNamedMob(177395, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Colossi are centurions located at the Vault of Secrets in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356100,
@@ -107,7 +105,7 @@ NS.RegisterNamedMob(177395, {
 -- === END: 177395 ===
 
 -- === ENTRY: 179769 ===
--- generated: 41c02662414d
+-- generated: f92fbaa646ad
 NS.RegisterNamedMob(179769, {
     name = "Consumption (Korthia)",
     subtitle = "Death elemental",
@@ -131,7 +129,6 @@ NS.RegisterNamedMob(179769, {
 
         Either rare version is worth 5% progress toward Shaping Fate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355249,
@@ -184,7 +181,7 @@ NS.RegisterNamedMob(179769, {
 -- === END: 179769 ===
 
 -- === ENTRY: 177335 ===
--- generated: 34455987f14f
+-- generated: c584576ba410
 NS.RegisterNamedMob(177335, {
     name = "Flashy Gromit",
     subtitle = "Gromit",
@@ -198,7 +195,6 @@ NS.RegisterNamedMob(177335, {
         { "Status", "Killable" },
     },
     summary = [=[Flashy Gromits are gromits located in the Gromit Hollow of the Windswept Aerie in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355450,
@@ -237,7 +233,7 @@ NS.RegisterNamedMob(179812, {
 -- === END: 179812 ===
 
 -- === ENTRY: 177187 ===
--- generated: c27033a4b82c
+-- generated: ac1286f97a3f
 NS.RegisterNamedMob(177187, {
     name = "Empowered Ravager",
     subtitle = "Husk · Mawsworn",
@@ -253,7 +249,6 @@ NS.RegisterNamedMob(177187, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Ravagers are husks located at the Seeker's Quorum in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347073,
@@ -283,7 +278,7 @@ NS.RegisterNamedMob(177187, {
 -- === END: 177187 ===
 
 -- === ENTRY: 177903 ===
--- generated: 53bf394675b1
+-- generated: 7a2d133baca3
 NS.RegisterNamedMob(177903, {
     name = "Dominated Protector",
     subtitle = "Attendant",
@@ -299,7 +294,6 @@ NS.RegisterNamedMob(177903, {
     summary = [=[
         The Dominated Protector is a rare attendant located at the Sanctuary of Guidance in Korthia. One of the Korthian vignettes required for Conquering Korthia, the protector drops ~21-23 Relic Fragment, 5-8x uncommon anima items (35-40 anima), and 5% progress toward Shaping Fate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357871,
@@ -334,7 +328,7 @@ NS.RegisterNamedMob(177903, {
 -- === END: 177903 ===
 
 -- === ENTRY: 179391 ===
--- generated: 2ee70e834fe7
+-- generated: 9725716e60a7
 NS.RegisterNamedMob(179391, {
     name = "Azodius",
     subtitle = "Nathrezim",
@@ -351,7 +345,6 @@ NS.RegisterNamedMob(179391, {
     summary = [=[
         Azodius is a nathrezim, summoned by Kin'tessa, who dupes the Maw Walker into leading him to Fatescribe Roh-Kalo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355542,
@@ -374,7 +367,7 @@ NS.RegisterNamedMob(179391, {
 -- === END: 179391 ===
 
 -- === ENTRY: 177295 ===
--- generated: c11e93b176f5
+-- generated: b6960e80ad54
 NS.RegisterNamedMob(177295, {
     name = "Colossal Worldeater",
     subtitle = "Devourer",
@@ -388,7 +381,6 @@ NS.RegisterNamedMob(177295, {
         { "Status", "Killable" },
     },
     summary = [=[Colossal Worldeaters are large worldeater devourers located at the Estuary of Awakening in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -451,7 +443,7 @@ NS.RegisterNamedMob(179365, {
 -- === END: 179365 ===
 
 -- === ENTRY: 179424 ===
--- generated: 37f95badc23d
+-- generated: 5f90772adac5
 NS.RegisterNamedMob(179424, {
     name = "Apate",
     subtitle = "Maw caster · Mawsworn",
@@ -466,7 +458,6 @@ NS.RegisterNamedMob(179424, {
         { "Status", "Killable" },
     },
     summary = [=[Apate is a Maw caster located in Hope's Ascent in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358577,
@@ -503,7 +494,7 @@ NS.RegisterNamedMob(179424, {
 -- === END: 179424 ===
 
 -- === ENTRY: 177917 ===
--- generated: a992550503d6
+-- generated: 1f1ef4bf001b
 NS.RegisterNamedMob(177917, {
     name = "Lord Azzorak",
     subtitle = "Nathrezim",
@@ -519,7 +510,6 @@ NS.RegisterNamedMob(177917, {
     summary = [=[
         Lord Azzorak is a nathrezim located at the Vault of Secrets in Korthia. Xy'lonu at Keeper's Respite is offering a bounty for Azzorak in the daily group quest Broker's Bounty: Lord Azzorak.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355542,
@@ -564,7 +554,7 @@ NS.RegisterNamedMob(179369, {
 -- === END: 179369 ===
 
 -- === ENTRY: 179913 ===
--- generated: 38c9c58916ce
+-- generated: 1ede1b43e680
 NS.RegisterNamedMob(179913, {
     name = "Deadsoul Hatcher",
     subtitle = "Maw fog beast",
@@ -587,7 +577,6 @@ NS.RegisterNamedMob(179913, {
 
          It also drops ~14x Relic Fragment, ~6x uncommon-quality anima items (30 anima), Stolen Korthian Supplies (item) and rarely the Girdle of the Deadsoul. The fog beast also grants credit for Conquering Korthia and Shaping Fate
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336556,
@@ -620,7 +609,7 @@ NS.RegisterNamedMob(179913, {
 -- === END: 179913 ===
 
 -- === ENTRY: 178528 ===
--- generated: 1de822c96f98
+-- generated: 584a5ca8a6f8
 NS.RegisterNamedMob(178528, {
     name = "Fierce Gromit",
     subtitle = "Gromit",
@@ -634,7 +623,6 @@ NS.RegisterNamedMob(178528, {
         { "Status", "Killable" },
     },
     summary = [=[Fierce Gromits are gromits located in Mauler's Outlook in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355450,
@@ -681,7 +669,7 @@ NS.RegisterNamedMob(179373, {
 -- === END: 179373 ===
 
 -- === ENTRY: 177398 ===
--- generated: 17f2625753a2
+-- generated: 146ce33445a5
 NS.RegisterNamedMob(177398, {
     name = "Conjured Misery",
     subtitle = "Manifestation",
@@ -695,7 +683,6 @@ NS.RegisterNamedMob(177398, {
         { "Status", "Killable" },
     },
     summary = [=[Conjured Miseries are manifestations located at the Vault of Secrets in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356032,
@@ -709,7 +696,7 @@ NS.RegisterNamedMob(177398, {
 -- === END: 177398 ===
 
 -- === ENTRY: 179993 ===
--- generated: a3f7fdfb872f
+-- generated: a13eba1466ee
 NS.RegisterNamedMob(179993, {
     name = "Conjured Hunger",
     subtitle = "Manifestation",
@@ -725,7 +712,6 @@ NS.RegisterNamedMob(179993, {
     summary = [=[
         Conjured Hungers are small manifestations that spawn at the Vault of Secrets in Korthia during the event to repair the Broken Gatecrasher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356032,
@@ -739,7 +725,7 @@ NS.RegisterNamedMob(179993, {
 -- === END: 179993 ===
 
 -- === ENTRY: 177913 ===
--- generated: dda9553b3c04
+-- generated: e1ad6189f34a
 NS.RegisterNamedMob(177913, {
     name = "Hungering Behemoth",
     subtitle = "Devourer",
@@ -755,7 +741,6 @@ NS.RegisterNamedMob(177913, {
     summary = [=[
         The Hungering Behemoth is a worldeater devourer that spawns near the center of the Estuary of Awakening in southwestern Korthia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -792,7 +777,7 @@ NS.RegisterNamedMob(177913, {
 -- === END: 177913 ===
 
 -- === ENTRY: 177683 ===
--- generated: c45dbce5c56a
+-- generated: 73b28e84cdc7
 NS.RegisterNamedMob(177683, {
     name = "Hungering Mite",
     subtitle = "Devourer",
@@ -809,7 +794,6 @@ NS.RegisterNamedMob(177683, {
     summary = [=[
         Hungering Mites are devourers located at the Sanctuary of Guidance and the Estuary of Awakening in Korthia. Riddling the skies of Korthia, these aberrations swarm targets and drain them of their life-essence.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355541,
@@ -832,7 +816,7 @@ NS.RegisterNamedMob(177683, {
 -- === END: 177683 ===
 
 -- === ENTRY: 179931 ===
--- generated: fa34d0df96a1
+-- generated: 35ac6b37a285
 NS.RegisterNamedMob(179931, {
     name = "Relic Breaker Krelva",
     subtitle = "Kyrian · Mawsworn",
@@ -851,7 +835,6 @@ NS.RegisterNamedMob(179931, {
 
          Krelva also drops 10-12x Relic Fragment, 5-9x uncommon-quality anima items (25-45 anima), ~, and 5% progress toward Shaping Fate. Krelva may also rarely drop the Relic Breaker's Drape.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355864,
@@ -916,7 +899,7 @@ NS.RegisterNamedMob(176665, {
 -- === END: 176665 ===
 
 -- === ENTRY: 180524 ===
--- generated: c9b78bceeeb2
+-- generated: 479cea990060
 NS.RegisterNamedMob(180524, {
     name = "Hollow Gromit",
     subtitle = "Gromit",
@@ -932,7 +915,6 @@ NS.RegisterNamedMob(180524, {
     summary = [=[
         Hollow Gromits are gromits located in the Gromit Hollow of Korthia. General Draven wants them taken out in his Sweep the Windswept Aerie daily quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357787,
@@ -951,7 +933,7 @@ NS.RegisterNamedMob(180524, {
 -- === END: 180524 ===
 
 -- === ENTRY: 180045 ===
--- generated: af8484635323
+-- generated: 71df8a92aca8
 NS.RegisterNamedMob(180045, {
     name = "Invading Scavenger",
     subtitle = "Devourer",
@@ -965,7 +947,6 @@ NS.RegisterNamedMob(180045, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Scavengers are devourers located in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355392,
@@ -983,7 +964,7 @@ NS.RegisterNamedMob(180045, {
 -- === END: 180045 ===
 
 -- === ENTRY: 178666 ===
--- generated: 6be6ba04df71
+-- generated: 401488575bf6
 NS.RegisterNamedMob(178666, {
     name = "Kizesh",
     subtitle = "Maw guard · Mawsworn",
@@ -1000,7 +981,6 @@ NS.RegisterNamedMob(178666, {
     summary = [=[
         Kizesh is a maw guard that spawns in the Chamber of Tranquility of the Seeker's Quorum in Korthia. On The Last Place You Look, Kizesh spawns in after players interact with the Burned Incense and must be defeated to continue.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355910,
@@ -1029,7 +1009,7 @@ NS.RegisterNamedMob(178666, {
 -- === END: 178666 ===
 
 -- === ENTRY: 177805 ===
--- generated: 1582f4621b8f
+-- generated: 8a6483a4288d
 NS.RegisterNamedMob(177805, {
     name = "Kavelox the Corruptor",
     subtitle = "Maw caster · Mawsworn",
@@ -1044,7 +1024,6 @@ NS.RegisterNamedMob(177805, {
         { "Status", "Killable" },
     },
     summary = [=[Kavelox the Corruptor is a Maw caster located at the Seeker's Quorum in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355947,
@@ -1080,7 +1059,7 @@ NS.RegisterNamedMob(177805, {
 -- === END: 177805 ===
 
 -- === ENTRY: 180044 ===
--- generated: 13431029fb80
+-- generated: 982f464d6747
 NS.RegisterNamedMob(180044, {
     name = "Invading Mite (Korthia)",
     subtitle = "Devourer",
@@ -1094,7 +1073,6 @@ NS.RegisterNamedMob(180044, {
         { "Status", "Killable" },
     },
     summary = [=[Invading Mites are devourers that appear with Konthrogz the Obliterator in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355541,
@@ -1133,7 +1111,7 @@ NS.RegisterNamedMob(178906, {
 -- === END: 178906 ===
 
 -- === ENTRY: 179472 ===
--- generated: d91555446758
+-- generated: 9a52315e3f12
 NS.RegisterNamedMob(179472, {
     name = "Konthrogz the Obliterator",
     subtitle = "Devourer",
@@ -1151,7 +1129,6 @@ NS.RegisterNamedMob(179472, {
 
         Loot the devourer for 50x Relic Fragment, 8-14 rare-quality anima items (280-490 anima), and 5% progress for Shaping Fate. It also has a slim chance to drop the Rampaging Mauler mount, the Bound Worldeater Tendrils, Vambraces of the In-Between, Konthrogz's Scaled Handguards, and Visage of the Obliterator.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -1214,7 +1191,7 @@ NS.RegisterNamedMob(179472, {
 -- === END: 179472 ===
 
 -- === ENTRY: 180678 ===
--- generated: 6f40265ffbf7
+-- generated: 0766e74a6906
 NS.RegisterNamedMob(180678, {
     name = "Keensnout Gromit",
     subtitle = "Gromit",
@@ -1230,7 +1207,6 @@ NS.RegisterNamedMob(180678, {
     summary = [=[
         Keensnout Gromits are gromits located in northeastern Korthia, mainly along the road between Keeper's Respite and the Sanctuary of Guidance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355450,
@@ -1244,7 +1220,7 @@ NS.RegisterNamedMob(180678, {
 -- === END: 180678 ===
 
 -- === ENTRY: 179552 ===
--- generated: 738c20db24a2
+-- generated: 98afeb23896f
 NS.RegisterNamedMob(179552, {
     name = "Kraxis",
     subtitle = "Charred behemoth · Mawsworn",
@@ -1258,7 +1234,6 @@ NS.RegisterNamedMob(179552, {
         { "Location", "Windswept Aerie, Korthia" },
     },
     summary = [=[Kraxis is a charred behemoth located in the Windswept Aerie of Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358623,
@@ -1283,7 +1258,7 @@ NS.RegisterNamedMob(179552, {
 -- === END: 179552 ===
 
 -- === ENTRY: frenzied_razorwing ===
--- generated: 16c7029922c3
+-- generated: f38320361706
 NS.RegisterNamedMob("frenzied_razorwing", {
     name = "Frenzied Razorwing",
     subtitle = "Razorwing",
@@ -1299,7 +1274,6 @@ NS.RegisterNamedMob("frenzied_razorwing", {
     summary = [=[
         Frenzied Razorwings are razorwings located at the Windswept Aerie in Korthia. Solitary predators, razorwings are feared for their grisly hunting tactics: they swoop down on a target and savagely eviscerate unsuspecting prey.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355416,
@@ -1357,7 +1331,7 @@ NS.RegisterNamedMob("kintessa", {
 -- === END: kintessa ===
 
 -- === ENTRY: 177399 ===
--- generated: ffbfec1190fc
+-- generated: 3702f00ee8aa
 NS.RegisterNamedMob(177399, {
     name = "Howling Shade",
     subtitle = "Shade · Mawsworn",
@@ -1375,7 +1349,6 @@ NS.RegisterNamedMob(177399, {
     summary = [=[
         Howling Shades are shades located in Korthia and the Maw. They can be summoned by Mawsworn Shadetwisters and Mawsworn Stonetwisters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356032,
@@ -1393,7 +1366,7 @@ NS.RegisterNamedMob(177399, {
 -- === END: 177399 ===
 
 -- === ENTRY: 180042 ===
--- generated: cb5523d7062a
+-- generated: c9325e8b4ca6
 NS.RegisterNamedMob(180042, {
     name = "Fleshwing",
     subtitle = "Corpsefly",
@@ -1409,7 +1382,6 @@ NS.RegisterNamedMob(180042, {
     summary = [=[
         Fleshwing spawns at the end of the Corpse Heap vignette in Korthia. Kill the rare for 5% progress towards Shaping Fate, Conquering Korthia, and loot it for roughly 11x Relic Fragment and 10-11x uncommon-quality anima items (50-55 anima). It may also rarely drop the Miasma Filtering Headpiece for cloth wearers, the Lord of the Corpseflies mount for Necrolord Covenant players, and Small Corpsefly Egg.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358312,
@@ -1475,7 +1447,7 @@ NS.RegisterNamedMob(180042, {
 -- === END: 180042 ===
 
 -- === ENTRY: 178757 ===
--- generated: 35c95c316aea
+-- generated: b231b6fc4bf2
 NS.RegisterNamedMob(178757, {
     name = "Hungering Manifestation",
     subtitle = "Shade",
@@ -1490,7 +1462,6 @@ NS.RegisterNamedMob(178757, {
     summary = [=[
         Hungering Manifestations are shades located in The Rift of the Shadowlands. Margrave Sin'dane asks the Maw Walker to slay eight manifestations during the Night Fae Assault quest A Shady Place.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358030,
@@ -1527,7 +1498,7 @@ NS.RegisterNamedMob(178757, {
 -- === END: 178757 ===
 
 -- === ENTRY: 180046 ===
--- generated: 160feb63ebe3
+-- generated: 06cd1b7fe21c
 NS.RegisterNamedMob(180046, {
     name = "Invading Horror",
     subtitle = "Manifestation",
@@ -1543,7 +1514,6 @@ NS.RegisterNamedMob(180046, {
     summary = [=[
         Invading Horrors are small manifestations that spawn in Korthia during the event to spawn the Towering Exterminator.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356032,
@@ -1557,7 +1527,7 @@ NS.RegisterNamedMob(180046, {
 -- === END: 180046 ===
 
 -- === ENTRY: 180053 ===
--- generated: 409de220a624
+-- generated: d2c99477b4fc
 NS.RegisterNamedMob(180053, {
     name = "Invading Shade",
     subtitle = "Shade",
@@ -1573,7 +1543,6 @@ NS.RegisterNamedMob(180053, {
     summary = [=[
         Invading Shades are shades that spawn in Korthia during the event to spawn the Towering Exterminator.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356032,
@@ -1587,7 +1556,7 @@ NS.RegisterNamedMob(180053, {
 -- === END: 180053 ===
 
 -- === ENTRY: 177830 ===
--- generated: 334c35821f7f
+-- generated: b9aac96be476
 NS.RegisterNamedMob(177830, {
     name = "Mawsworn Gatekeeper",
     subtitle = "Maw necromancer · Mawsworn",
@@ -1602,7 +1571,6 @@ NS.RegisterNamedMob(177830, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Gatekeepers are Maw necromancers located at the Path of Understanding in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -1629,7 +1597,7 @@ NS.RegisterNamedMob(177830, {
 -- === END: 177830 ===
 
 -- === ENTRY: 179108 ===
--- generated: cfad940459f0
+-- generated: 7351a418c912
 NS.RegisterNamedMob(179108, {
     name = "Kroke the Tormented",
     subtitle = "Charred behemoth",
@@ -1648,7 +1616,6 @@ NS.RegisterNamedMob(179108, {
 
         An objective of Conquering Korthia, defeat the behemoth for ~17x Relic Fragment, 4-6x rare-quality anima items (140-210 anima), and 5% progress toward Shaping Fate. The behemoth may also occasionally drop Kroke's Gleaming Spaulders, Kroke's Wingspiked Pauldrons, and Tormented Giant's Legplates.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335505,
@@ -1674,7 +1641,7 @@ NS.RegisterNamedMob(179108, {
 -- === END: 179108 ===
 
 -- === ENTRY: 180313 ===
--- generated: 1a6db666fb7e
+-- generated: 237919f8902e
 NS.RegisterNamedMob(180313, {
     name = "Mawsworn Guard (Korthia)",
     subtitle = "Maw guard · Mawsworn",
@@ -1689,7 +1656,6 @@ NS.RegisterNamedMob(180313, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Guards are Maw guards located in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355792,
@@ -1734,7 +1700,7 @@ NS.RegisterNamedMob(179347, {
 -- === END: 179347 ===
 
 -- === ENTRY: 179307 ===
--- generated: d0e00764c6d6
+-- generated: 707007625535
 NS.RegisterNamedMob(179307, {
     name = "Mawsworn Skystrafer",
     subtitle = "Kyrian · Mawsworn",
@@ -1749,7 +1715,6 @@ NS.RegisterNamedMob(179307, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Skystrafers are kyrian located at the Path of Understanding in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304948,
@@ -1848,7 +1813,7 @@ NS.RegisterNamedMob(177292, {
 -- === END: 177292 ===
 
 -- === ENTRY: 177389 ===
--- generated: 6f12d593396f
+-- generated: 2fe2c62f8d00
 NS.RegisterNamedMob(177389, {
     name = "Mawsworn Cleaver",
     subtitle = "Maw guard · Mawsworn",
@@ -1864,7 +1829,6 @@ NS.RegisterNamedMob(177389, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Cleavers are Maw guards located at the Vault of Secrets in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304948,
@@ -1892,7 +1856,7 @@ NS.RegisterNamedMob(177389, {
 -- === END: 177389 ===
 
 -- === ENTRY: 177397 ===
--- generated: 7fed4871ff13
+-- generated: 5f768467c7cc
 NS.RegisterNamedMob(177397, {
     name = "Mawsworn Eyeripper",
     subtitle = "Maw guard · Mawsworn",
@@ -1908,7 +1872,6 @@ NS.RegisterNamedMob(177397, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Eyerippers are Maw guards located at the Vault of Secrets in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 352914,
@@ -1944,7 +1907,7 @@ NS.RegisterNamedMob(177397, {
 -- === END: 177397 ===
 
 -- === ENTRY: 177204 ===
--- generated: 941390bd7be2
+-- generated: 95ad4fb3983c
 NS.RegisterNamedMob(177204, {
     name = "Mawsworn Interrogator",
     subtitle = "Maw necromancer · Mawsworn",
@@ -1960,7 +1923,6 @@ NS.RegisterNamedMob(177204, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Interrogators are Maw necromancers located in the Seeker's Quorum of Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355811,
@@ -2024,7 +1986,7 @@ NS.RegisterNamedMob(179305, {
 -- === END: 179305 ===
 
 -- === ENTRY: 179684 ===
--- generated: 1cc69d9ef362
+-- generated: 365c76778dc9
 NS.RegisterNamedMob(179684, {
     name = "Malbog",
     subtitle = "Shardhide",
@@ -2039,7 +2001,6 @@ NS.RegisterNamedMob(179684, {
     summary = [=[
         Malbog is a rare shardhide located at the Mauler's Outlook in Korthia. It can only be summoned when Caretaker Kah-Kay is present in Keeper's Respite.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357920,
@@ -2092,7 +2053,7 @@ NS.RegisterNamedMob(179684, {
 -- === END: 179684 ===
 
 -- === ENTRY: 179771 ===
--- generated: d511998beea8
+-- generated: d1515b94bcf6
 NS.RegisterNamedMob(179771, {
     name = "Mawsworn Ruiner",
     subtitle = "Maw guard · Mawsworn",
@@ -2109,7 +2070,6 @@ NS.RegisterNamedMob(179771, {
     summary = [=[
         Mawsworn Ruiners are Maw guards located in central Korthia, just north of the Seeker's Quorum. Two spawn during the Consumption vignette, one of the many required for Conquering Korthia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -2141,7 +2101,7 @@ NS.RegisterNamedMob(179771, {
 -- === END: 179771 ===
 
 -- === ENTRY: 177291 ===
--- generated: 7e61228fa5a8
+-- generated: a611ca7bf67c
 NS.RegisterNamedMob(177291, {
     name = "Mawsworn Corruptor",
     subtitle = "Maw necromancer · Mawsworn",
@@ -2157,7 +2117,6 @@ NS.RegisterNamedMob(177291, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Corruptors are Maw necromancers located in Scholar's Den in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355811,
@@ -2192,7 +2151,7 @@ NS.RegisterNamedMob(177291, {
 -- === END: 177291 ===
 
 -- === ENTRY: 177394 ===
--- generated: 9e096eb1875c
+-- generated: 645ba72c6aa7
 NS.RegisterNamedMob(177394, {
     name = "Mawsworn Shadetwister",
     subtitle = "Maw caster · Mawsworn",
@@ -2207,7 +2166,6 @@ NS.RegisterNamedMob(177394, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Shadetwisters are Maw casters located at the Vault of Secrets in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356072,
@@ -2234,7 +2192,7 @@ NS.RegisterNamedMob(177394, {
 -- === END: 177394 ===
 
 -- === ENTRY: 179445 ===
--- generated: b6ed4eec9ade
+-- generated: 6d5385c55b75
 NS.RegisterNamedMob(179445, {
     name = "Mawsworn Assailer",
     subtitle = "Maw guard · Mawsworn",
@@ -2249,7 +2207,6 @@ NS.RegisterNamedMob(179445, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Assailers are Maw guards found in central Korthia during Charge of the Wild Hunt.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329706,
@@ -2349,7 +2306,7 @@ NS.RegisterNamedMob(180319, {
 -- === END: 180319 ===
 
 -- === ENTRY: 180599 ===
--- generated: 009b88d695ca
+-- generated: fddfd2002986
 NS.RegisterNamedMob(180599, {
     name = "Mawsworn Drudge",
     subtitle = "Maw guard · Mawsworn",
@@ -2366,7 +2323,6 @@ NS.RegisterNamedMob(180599, {
     summary = [=[
         Mawsworn Drudges are Maw guards found in and just outside the cave at in Korthia when Old Tricks Work Best is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355872,
@@ -2387,7 +2343,7 @@ NS.RegisterNamedMob(180599, {
 -- === END: 180599 ===
 
 -- === ENTRY: 179423 ===
--- generated: 15a7a11ac889
+-- generated: 02ae583cca20
 NS.RegisterNamedMob(179423, {
     name = "Moros",
     subtitle = "Kyrian · Mawsworn",
@@ -2402,7 +2358,6 @@ NS.RegisterNamedMob(179423, {
         { "Status", "Killable" },
     },
     summary = [=[Moros is a Mawsworn kyrian located in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358574,
@@ -2432,7 +2387,7 @@ NS.RegisterNamedMob(179423, {
 -- === END: 179423 ===
 
 -- === ENTRY: 177646 ===
--- generated: b2c412ee4535
+-- generated: c5ec8f36d172
 NS.RegisterNamedMob(177646, {
     name = "Mindseize Controller",
     subtitle = "Devourer",
@@ -2446,7 +2401,6 @@ NS.RegisterNamedMob(177646, {
         { "Status", "Killable" },
     },
     summary = [=[Mindseize Controllers are devourers located at the Sanctuary of Guidance in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355380,
@@ -2491,7 +2445,7 @@ NS.RegisterNamedMob(177646, {
 -- === END: 177646 ===
 
 -- === ENTRY: ravenous_scavenger_korthia ===
--- generated: ee9ce5ced9a3
+-- generated: c70222d1b05e
 NS.RegisterNamedMob("ravenous_scavenger_korthia", {
     name = "Ravenous Scavenger (Korthia)",
     subtitle = "Devourer",
@@ -2507,7 +2461,6 @@ NS.RegisterNamedMob("ravenous_scavenger_korthia", {
     summary = [=[
         Ravenous Scavengers are devourers located in the Estuary of Awakening on Korthia. Insatiable hunger drives these creatures to relentlessly pursue their next quarry, either by stealing scraps from other creatures or devouring hapless prey that cross their paths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355824,
@@ -2534,7 +2487,7 @@ NS.RegisterNamedMob("ravenous_scavenger_korthia", {
 -- === END: ravenous_scavenger_korthia ===
 
 -- === ENTRY: 177374 ===
--- generated: cb6898f507a1
+-- generated: c41fad913629
 NS.RegisterNamedMob(177374, {
     name = "Razorwing Hatchling",
     subtitle = "Razorwing",
@@ -2552,7 +2505,6 @@ NS.RegisterNamedMob(177374, {
 
         After completing Razorwing Egg Rescue for Dreamweaver at Keeper's Respite, a friendly hatchling spawns near him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355664,
@@ -2570,7 +2522,7 @@ NS.RegisterNamedMob(177374, {
 -- === END: 177374 ===
 
 -- === ENTRY: 177293 ===
--- generated: ace7362f5453
+-- generated: 42fa58fc5a9b
 NS.RegisterNamedMob(177293, {
     name = "Mawsworn Torturer",
     subtitle = "Maw caster · Mawsworn",
@@ -2585,7 +2537,6 @@ NS.RegisterNamedMob(177293, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Torturers are Maw casters located in Scholar's Den in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355805,
@@ -2609,7 +2560,7 @@ NS.RegisterNamedMob(177293, {
 -- === END: 177293 ===
 
 -- === ENTRY: 179422 ===
--- generated: fca36ba87c4a
+-- generated: 0bdc85cad3cb
 NS.RegisterNamedMob(179422, {
     name = "Oizys",
     subtitle = "Maw caster · Mawsworn",
@@ -2624,7 +2575,6 @@ NS.RegisterNamedMob(179422, {
         { "Status", "Killable" },
     },
     summary = [=[Oizys is a Maw caster located in the Path of Understanding in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355887,
@@ -2659,7 +2609,7 @@ NS.RegisterNamedMob(179422, {
 -- === END: 179422 ===
 
 -- === ENTRY: 177201 ===
--- generated: 3581833488d0
+-- generated: 24f6e4028370
 NS.RegisterNamedMob(177201, {
     name = "Mawsworn Warden (Korthia)",
     subtitle = "Maw guard · Mawsworn",
@@ -2675,7 +2625,6 @@ NS.RegisterNamedMob(177201, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Wardens are Maw guards located in the Seeker's Quorum of Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355872,
@@ -2703,7 +2652,7 @@ NS.RegisterNamedMob(177201, {
 -- === END: 177201 ===
 
 -- === ENTRY: 177245 ===
--- generated: f7a563b7f99b
+-- generated: a5f6a3aa5baa
 NS.RegisterNamedMob(177245, {
     name = "Ravenous Gorger (Korthia)",
     subtitle = "Devourer",
@@ -2717,7 +2666,6 @@ NS.RegisterNamedMob(177245, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Gorgers are devourers located in the Estuary of Awakening in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -2752,7 +2700,7 @@ NS.RegisterNamedMob(177245, {
 -- === END: 177245 ===
 
 -- === ENTRY: 177319 ===
--- generated: 020c013ea9d9
+-- generated: 269d10efc7a9
 NS.RegisterNamedMob(177319, {
     name = "Predatory Razorwing",
     subtitle = "Razorwing",
@@ -2767,7 +2715,6 @@ NS.RegisterNamedMob(177319, {
     summary = [=[
         Predatory Razorwings are razorwings located in between the Scholar's Den and Path of Understanding in southeastern Korthia. Plague Deviser Marileth wants a Razorwing Spine from one of them in Local Reagents.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355415,
@@ -2781,7 +2728,7 @@ NS.RegisterNamedMob(177319, {
 -- === END: 177319 ===
 
 -- === ENTRY: 177334 ===
--- generated: b8143e154d56
+-- generated: 31e6712682d6
 NS.RegisterNamedMob(177334, {
     name = "Nyemi",
     subtitle = "Shardhide",
@@ -2794,7 +2741,6 @@ NS.RegisterNamedMob(177334, {
         { "Location", "Windswept Aerie, Korthia" },
     },
     summary = [=[Nyemi is a shardhide located at the Windswept Aerie in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356384,
@@ -2819,7 +2765,7 @@ NS.RegisterNamedMob(177334, {
 -- === END: 177334 ===
 
 -- === ENTRY: 177582 ===
--- generated: ad133b48b4b5
+-- generated: 0785326ad0ec
 NS.RegisterNamedMob(177582, {
     name = "Nimble Scavenger",
     subtitle = "Devourer",
@@ -2834,7 +2780,6 @@ NS.RegisterNamedMob(177582, {
         { "Status", "Killable" },
     },
     summary = [=[Nimble Scavenger are devourers located at the Sanctuary of Guidance in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355392,
@@ -2884,7 +2829,7 @@ NS.RegisterNamedMob(178648, {
 -- === END: 178648 ===
 
 -- === ENTRY: 177356 ===
--- generated: 3b5866fec264
+-- generated: b10757e7ba5a
 NS.RegisterNamedMob(177356, {
     name = "Razorwing Gnasher",
     subtitle = "Razorwing",
@@ -2899,7 +2844,6 @@ NS.RegisterNamedMob(177356, {
         { "Status", "Killable" },
     },
     summary = [=[Razorwing Gnashers are razorwings located at Hope's Ascent in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355664,
@@ -2939,7 +2883,7 @@ NS.RegisterNamedMob(177356, {
 -- === END: 177356 ===
 
 -- === ENTRY: 176669 ===
--- generated: c4fb442a7e71
+-- generated: dc1f89e14323
 NS.RegisterNamedMob(176669, {
     name = "Nocturnus the Unraveler",
     subtitle = "Maw necromancer · Mawsworn",
@@ -2956,7 +2900,6 @@ NS.RegisterNamedMob(176669, {
     summary = [=[
         Nocturnus the Unraveler is an elite Maw necromancer located in a cave adjacent to the Scholar's Den in Korthia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355887,
@@ -2986,7 +2929,7 @@ NS.RegisterNamedMob(176669, {
 -- === END: 176669 ===
 
 -- === ENTRY: 177645 ===
--- generated: 0fbce2b01435
+-- generated: 298b54ccb57f
 NS.RegisterNamedMob(177645, {
     name = "Melded Gorger",
     subtitle = "Devourer",
@@ -3001,7 +2944,6 @@ NS.RegisterNamedMob(177645, {
         { "Status", "Killable" },
     },
     summary = [=[Melded Gorger are devourers located at the Sanctuary of Guidance in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -3037,7 +2979,7 @@ NS.RegisterNamedMob(177645, {
 -- === END: 177645 ===
 
 -- === ENTRY: 179992 ===
--- generated: cfeec92adf61
+-- generated: 2a4896e89ab8
 NS.RegisterNamedMob(179992, {
     name = "Mawsworn Stonetwister",
     subtitle = "Maw caster · Mawsworn",
@@ -3054,7 +2996,6 @@ NS.RegisterNamedMob(179992, {
     summary = [=[
         Mawsworn Stonetwisters are Maw casters that spawn at the Vault of Secrets in Korthia during the event to repair the Broken Gatecrasher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356072,
@@ -3077,7 +3018,7 @@ NS.RegisterNamedMob(179992, {
 -- === END: 179992 ===
 
 -- === ENTRY: 180030 ===
--- generated: 9ac56a076f83
+-- generated: c6fed08ab693
 NS.RegisterNamedMob(180030, {
     name = "Opportunistic Corruptor",
     subtitle = "Maw necromancer · Mawsworn",
@@ -3094,7 +3035,6 @@ NS.RegisterNamedMob(180030, {
     summary = [=[
         Opportunistic Corruptors are Maw necromancers that spawn in Korthia during the Popo's Potion Patrol event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355811,
@@ -3131,7 +3071,7 @@ NS.RegisterNamedMob(180030, {
 -- === END: 180030 ===
 
 -- === ENTRY: 180029 ===
--- generated: fa8d404e5f8d
+-- generated: fdc03a350e19
 NS.RegisterNamedMob(180029, {
     name = "Opportunistic Mutilator",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -3148,7 +3088,6 @@ NS.RegisterNamedMob(180029, {
     summary = [=[
         Opportunistic Mutilators are Mawsworn constructs that spawn in Korthia during the Popo's Potion Patrol event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355792,
@@ -3178,7 +3117,7 @@ NS.RegisterNamedMob(180029, {
 -- === END: 180029 ===
 
 -- === ENTRY: 180031 ===
--- generated: ceacdaf04d8b
+-- generated: 742c2bc435ef
 NS.RegisterNamedMob(180031, {
     name = "Opportunistic Torturer",
     subtitle = "Maw caster · Mawsworn",
@@ -3195,7 +3134,6 @@ NS.RegisterNamedMob(180031, {
     summary = [=[
         Opportunistic Torturers are Maw casters that spawn in Korthia during the Popo's Potion Patrol event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355811,
@@ -3261,7 +3199,7 @@ NS.RegisterNamedMob(179359, {
 -- === END: 179359 ===
 
 -- === ENTRY: 178660 ===
--- generated: fc0bd48f8be9
+-- generated: 8b3f8ac033c9
 NS.RegisterNamedMob(178660, {
     name = "Shadecoat Ridgeback",
     subtitle = "Soul eater · Mawsworn",
@@ -3276,7 +3214,6 @@ NS.RegisterNamedMob(178660, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Gatekeepers are soul eaters located at the Seeker's Quorum in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335413,
@@ -3299,7 +3236,7 @@ NS.RegisterNamedMob(178660, {
 -- === END: 178660 ===
 
 -- === ENTRY: 177196 ===
--- generated: 23b48455ed23
+-- generated: 5f175d20151a
 NS.RegisterNamedMob(177196, {
     name = "Razorwing Nestguard",
     subtitle = "Razorwing",
@@ -3313,7 +3250,6 @@ NS.RegisterNamedMob(177196, {
         { "Status", "Killable" },
     },
     summary = [=[Razorwing Nestguards are razorwings located at the Windswept Aerie in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355416,
@@ -3353,7 +3289,7 @@ NS.RegisterNamedMob(180111, {
 -- === END: 180111 ===
 
 -- === ENTRY: 177385 ===
--- generated: 54f8e9d50a72
+-- generated: d41d7e7b0820
 NS.RegisterNamedMob(177385, {
     name = "Shardhide Pulverizer",
     subtitle = "Shardhide",
@@ -3368,7 +3304,6 @@ NS.RegisterNamedMob(177385, {
         { "Status", "Killable" },
     },
     summary = [=[The Shardhide Pulverizer is a shardhide located at Hope's Ascent in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356386,
@@ -3398,7 +3333,7 @@ NS.RegisterNamedMob(177385, {
 -- === END: 177385 ===
 
 -- === ENTRY: 177567 ===
--- generated: 4d1e2bb6ff3a
+-- generated: dd38abce5eee
 NS.RegisterNamedMob(177567, {
     name = "Remnants of Kalvez",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -3415,7 +3350,6 @@ NS.RegisterNamedMob(177567, {
     summary = [=[
         The Remnants of Kalvez is a Mawsworn construct that appears alongside Xalvez the Collector in the Chamber of the Sigil during Into the Vault. The two are bound together, so both must be killed before either one is defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Defiling Slam",
@@ -3435,7 +3369,7 @@ NS.RegisterNamedMob(177567, {
 -- === END: 177567 ===
 
 -- === ENTRY: 178907 ===
--- generated: 16ece02a62e8
+-- generated: 8c79b94543b7
 NS.RegisterNamedMob(178907, {
     name = "Ripmaul",
     subtitle = "Shardhide",
@@ -3449,7 +3383,6 @@ NS.RegisterNamedMob(178907, {
         { "Status", "Killable" },
     },
     summary = [=[Ripmaul is a shardhide located in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356386,
@@ -3479,7 +3412,7 @@ NS.RegisterNamedMob(178907, {
 -- === END: 178907 ===
 
 -- === ENTRY: 178547 ===
--- generated: 3429d4845018
+-- generated: b179528a793f
 NS.RegisterNamedMob(178547, {
     name = "Shardhide Growler",
     subtitle = "Shardhide",
@@ -3496,7 +3429,6 @@ NS.RegisterNamedMob(178547, {
     summary = [=[
         Shardhide Growlers are shardhides located at the Seeker's Quorum, Mauler's Outlook and at western Windswept Aerie in Korthia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355416,
@@ -3518,7 +3450,7 @@ NS.RegisterNamedMob(178547, {
 -- === END: 178547 ===
 
 -- === ENTRY: 177353 ===
--- generated: dd4739fa7224
+-- generated: 7fe2fee44f3c
 NS.RegisterNamedMob(177353, {
     name = "Shardhide Scraper",
     subtitle = "Shardhide",
@@ -3533,7 +3465,6 @@ NS.RegisterNamedMob(177353, {
         { "Status", "Killable" },
     },
     summary = [=[Shardhide Scrapers are shardhides located at Hope's Ascent in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355416,
@@ -3551,7 +3482,7 @@ NS.RegisterNamedMob(177353, {
 -- === END: 177353 ===
 
 -- === ENTRY: 178527 ===
--- generated: 16471c2ff7fd
+-- generated: 6c56194bec1c
 NS.RegisterNamedMob(178527, {
     name = "Shardhide Alpha",
     subtitle = "Shardhide",
@@ -3566,7 +3497,6 @@ NS.RegisterNamedMob(178527, {
         { "Status", "Killable" },
     },
     summary = [=[Shardhide Alphas are shardhides located at the Mauler's Outlook in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355416,
@@ -3612,7 +3542,7 @@ NS.RegisterNamedMob(179823, {
 -- === END: 179823 ===
 
 -- === ENTRY: 177352 ===
--- generated: bf7e88667ebf
+-- generated: 563058b76209
 NS.RegisterNamedMob(177352, {
     name = "Shardhide Mauler",
     subtitle = "Shardhide",
@@ -3628,7 +3558,6 @@ NS.RegisterNamedMob(177352, {
     summary = [=[
         Shardhide Maulers are shardhides located on Hope's Ascent in western Korthia. Enveloped in calloused hides and armed with vicious claws, these lumbering beasts ferociously fight any who encroach on their territory. While Spill the Tea is active, some of the shardhides will be "unfriendly" rather than "hostile".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355416,
@@ -3670,7 +3599,7 @@ NS.RegisterNamedMob(179565, {
 -- === END: 179565 ===
 
 -- === ENTRY: 178894 ===
--- generated: 6764fa13cd6f
+-- generated: 73ea455cd4fb
 NS.RegisterNamedMob(178894, {
     name = "Razorwing Matriarch",
     subtitle = "Razorwing",
@@ -3684,7 +3613,6 @@ NS.RegisterNamedMob(178894, {
         { "Status", "Killable" },
     },
     summary = [=[Razorwing Matriarchs are razorwings located at the Windswept Aerie in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355416,
@@ -3705,7 +3633,7 @@ NS.RegisterNamedMob(178894, {
 -- === END: 178894 ===
 
 -- === ENTRY: 180160 ===
--- generated: e5688780f9b4
+-- generated: d30f79760341
 NS.RegisterNamedMob(180160, {
     name = "Reliwik the Defiant",
     subtitle = "Razorwing",
@@ -3721,7 +3649,6 @@ NS.RegisterNamedMob(180160, {
     summary = [=[
         Reliwik the Defiant is a rare razorwing that can be made to spawn at the Vault of Secrets in southern Korthia. On the northeastern end of the Vault floating island is a large nest. Interact with the Uncorrupted Razorwing Egg to aggro the razorwing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219182,
@@ -3756,7 +3683,7 @@ NS.RegisterNamedMob(180160, {
 -- === END: 180160 ===
 
 -- === ENTRY: 177296 ===
--- generated: 923c163c7fb5
+-- generated: e69f315beb75
 NS.RegisterNamedMob(177296, {
     name = "Shardhide Brute",
     subtitle = "Shardhide",
@@ -3770,7 +3697,6 @@ NS.RegisterNamedMob(177296, {
         { "Status", "Killable" },
     },
     summary = [=[Shardhide Brutes are shardhides located in the western part of the Windswept Aerie in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355416,
@@ -3788,7 +3714,7 @@ NS.RegisterNamedMob(177296, {
 -- === END: 177296 ===
 
 -- === ENTRY: 178526 ===
--- generated: 3aec3a32f0db
+-- generated: 5292cfdd961c
 NS.RegisterNamedMob(178526, {
     name = "Shardhide Cub",
     subtitle = "Shardhide",
@@ -3802,7 +3728,6 @@ NS.RegisterNamedMob(178526, {
         { "Status", "Killable" },
     },
     summary = [=[Shardhide Cubs are shardhides located at the Mauler's Outlook in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355432,
@@ -3820,7 +3745,7 @@ NS.RegisterNamedMob(178526, {
 -- === END: 178526 ===
 
 -- === ENTRY: 179608 ===
--- generated: 14c2f123ddbf
+-- generated: 3c759414ba50
 NS.RegisterNamedMob(179608, {
     name = "Screaming Shade",
     subtitle = "Shade",
@@ -3843,7 +3768,6 @@ NS.RegisterNamedMob(179608, {
 
         Be prepared to stay in combat with the shade before interacting with it, as it'll escape back to the Rift should it reset. Once it's in the normal phase, all players can defeat it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354841,
@@ -3895,7 +3819,7 @@ NS.RegisterNamedMob(179608, {
 -- === END: 179608 ===
 
 -- === ENTRY: 177354 ===
--- generated: 055af8da00bf
+-- generated: 75195df4637d
 NS.RegisterNamedMob(177354, {
     name = "Shardhide Dominator",
     subtitle = "Shardhide",
@@ -3910,7 +3834,6 @@ NS.RegisterNamedMob(177354, {
         { "Status", "Killable" },
     },
     summary = [=[Shardhide Dominators are shardhides located at Hope's Ascent in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355418,
@@ -3935,7 +3858,7 @@ NS.RegisterNamedMob(177354, {
 -- === END: 177354 ===
 
 -- === ENTRY: 178525 ===
--- generated: f8ef733fb867
+-- generated: e436405f16c4
 NS.RegisterNamedMob(178525, {
     name = "Shardhide Den Mother",
     subtitle = "Shardhide",
@@ -3949,7 +3872,6 @@ NS.RegisterNamedMob(178525, {
         { "Status", "Killable" },
     },
     summary = [=[Shardhide Den Mothers are shardhides located at the Mauler's Outlook in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355416,
@@ -3967,7 +3889,7 @@ NS.RegisterNamedMob(178525, {
 -- === END: 178525 ===
 
 -- === ENTRY: 177911 ===
--- generated: dc8ddfdbb979
+-- generated: d23ff64c8bc7
 NS.RegisterNamedMob(177911, {
     name = "Valdinar the Curseborn",
     subtitle = "Maw caster · Mawsworn",
@@ -3982,7 +3904,6 @@ NS.RegisterNamedMob(177911, {
         { "Status", "Killable" },
     },
     summary = [=[Valdinar the Curseborn is a Maw caster located in the Seeker's Quorum of Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358582,
@@ -4002,7 +3923,7 @@ NS.RegisterNamedMob(177911, {
 -- === END: 177911 ===
 
 -- === ENTRY: 179832 ===
--- generated: 5050ea2c89e4
+-- generated: 5929d7fcb839
 NS.RegisterNamedMob(179832, {
     name = "Skittering Shadow",
     subtitle = "Death elemental",
@@ -4015,7 +3936,6 @@ NS.RegisterNamedMob(179832, {
         { "Location", "The Rift, Maw and Korthia" },
     },
     summary = [=[Skittering Shadows are death elementals located The Rift of Maw and Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356032,
@@ -4029,7 +3949,7 @@ NS.RegisterNamedMob(179832, {
 -- === END: 179832 ===
 
 -- === ENTRY: 177804 ===
--- generated: 1f4597dec53c
+-- generated: 09ade8086e61
 NS.RegisterNamedMob(177804, {
     name = "Tezzerak",
     subtitle = "Maw caster · Mawsworn",
@@ -4046,7 +3966,6 @@ NS.RegisterNamedMob(177804, {
     summary = [=[
         Tezzerak is a Maw caster located in the Seeker's Quorum of Korthia. Tezzerak drops the Lodestaff Head for The Sundered Staff, and grants progress for Continued Efforts: Seeker's Quorum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355979,
@@ -4075,7 +3994,7 @@ NS.RegisterNamedMob(177804, {
 -- === END: 177804 ===
 
 -- === ENTRY: swagsnout_gromit ===
--- generated: 29adb0c3d8ee
+-- generated: d25383302909
 NS.RegisterNamedMob("swagsnout_gromit", {
     name = "Swagsnout Gromit",
     subtitle = "Gromit",
@@ -4093,7 +4012,6 @@ NS.RegisterNamedMob("swagsnout_gromit", {
 
         Players can also purchase a Trained Gromit Carrier from Archivist Roh-Suir to summon a swagsnout gromit of their own for an hour. See the gromit carrier article for more information.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355450,
@@ -4107,7 +4025,7 @@ NS.RegisterNamedMob("swagsnout_gromit", {
 -- === END: swagsnout_gromit ===
 
 -- === ENTRY: 180096 ===
--- generated: b49373c0357a
+-- generated: a76ed2a8e71c
 NS.RegisterNamedMob(180096, {
     name = "Swarming Corpsefly",
     subtitle = "Corpsefly",
@@ -4121,7 +4039,6 @@ NS.RegisterNamedMob(180096, {
         { "Status", "Killable" },
     },
     summary = [=[Swarming Corpseflies are corpseflies located at Seeker's Quorum in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340649,
@@ -4139,7 +4056,7 @@ NS.RegisterNamedMob(180096, {
 -- === END: 180096 ===
 
 -- === ENTRY: 177390 ===
--- generated: 7b653f42fa1a
+-- generated: 82662441e1d1
 NS.RegisterNamedMob(177390, {
     name = "Stygian Bombarder",
     subtitle = "Death elemental",
@@ -4154,7 +4071,6 @@ NS.RegisterNamedMob(177390, {
         { "Status", "Killable" },
     },
     summary = [=[Stygian Bombarders are death elementals located at the Vault of Secrets in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356088,
@@ -4201,7 +4117,7 @@ NS.RegisterNamedMob(179289, {
 -- === END: 179289 ===
 
 -- === ENTRY: 179911 ===
--- generated: 8750c322dbc0
+-- generated: 8aee2b816061
 NS.RegisterNamedMob(179911, {
     name = "Silent Soulstalker",
     subtitle = "Soul seeker",
@@ -4218,7 +4134,6 @@ NS.RegisterNamedMob(179911, {
 
          The soulstalker also drops ~60x Relic Fragment, ~10-11x uncommon-quality anima items (50-55 anima), Rift-Touched Bindings, and Silent Soulstalker Sabatons, and is worth 5% progress toward Shaping Fate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330793,
@@ -4254,7 +4169,7 @@ NS.RegisterNamedMob(179911, {
 -- === END: 179911 ===
 
 -- === ENTRY: 179985 ===
--- generated: 99ab4545d148
+-- generated: 7161b158ecb1
 NS.RegisterNamedMob(179985, {
     name = "Stygian Stonecrusher",
     subtitle = "Death elemental",
@@ -4270,7 +4185,6 @@ NS.RegisterNamedMob(179985, {
     summary = [=[
         Stygian Stonecrusher is a rare death elemental located at the Vault of Secrets in Korthia. The stonecrusher is the boss of the "No Stoneborn Left Behind" vignette, required for Conquering Korthia.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356088,
@@ -4356,7 +4270,7 @@ NS.RegisterNamedMob(180104, {
 -- === END: 180104 ===
 
 -- === ENTRY: 179308 ===
--- generated: 8bb641de8551
+-- generated: 0376ae0e4aab
 NS.RegisterNamedMob(179308, {
     name = "Voracious Mawrat",
     subtitle = "Mawrat",
@@ -4370,7 +4284,6 @@ NS.RegisterNamedMob(179308, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Mawrats are mawrats located in the Path of Understanding in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332656,
@@ -4388,7 +4301,7 @@ NS.RegisterNamedMob(179308, {
 -- === END: 179308 ===
 
 -- === ENTRY: 179029 ===
--- generated: 0500bcb84919
+-- generated: b3d7761d87b7
 NS.RegisterNamedMob(179029, {
     name = "Tormented Demolisher",
     subtitle = "Charred behemoth",
@@ -4404,7 +4317,6 @@ NS.RegisterNamedMob(179029, {
     summary = [=[
         Tormented Demolishers are charred behemoths that occasionally spawn in the Scholar's Den and inside the Caverns of Contemplation of Korthia. Defeat them and the actual rare-elite Kroke the Tormented may spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335485,
@@ -4449,7 +4361,7 @@ NS.RegisterNamedMob(179852, {
 -- === END: 179852 ===
 
 -- === ENTRY: 177803 ===
--- generated: e7bef4f6d41d
+-- generated: 2ce185cf7730
 NS.RegisterNamedMob(177803, {
     name = "Painbringer Volklana",
     subtitle = "Maw caster · Mawsworn",
@@ -4466,7 +4378,6 @@ NS.RegisterNamedMob(177803, {
     summary = [=[
         Painbringer Volklana is a Maw caster located in the Seeker's Quorum of Korthia. Volklana drops the Lodestaff Shaft for The Sundered Staff and also grants progress for Continued Efforts: Seeker's Quorum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355887,
@@ -4498,7 +4409,7 @@ NS.RegisterNamedMob(177803, {
 -- === END: 177803 ===
 
 -- === ENTRY: verayn ===
--- generated: 93152a94e8c1
+-- generated: 3c831739294e
 NS.RegisterNamedMob("verayn", {
     name = "Ve'rayn",
     subtitle = "Broker · Cartel Ve",
@@ -4515,7 +4426,6 @@ NS.RegisterNamedMob("verayn", {
     summary = [=[
         Ve'rayn is a broker who briefly appears at the Ring of Transference in Oribos after players accept Explore Torghast, where she starts Trust Issues as part of the Torghast storyline. In patch 9.1, she appears in Korthia as part of the Pop Quiz vignette.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358320,
@@ -4583,7 +4493,7 @@ NS.RegisterNamedMob(178727, {
 -- === END: 178727 ===
 
 -- === ENTRY: 177355 ===
--- generated: 6e7569868069
+-- generated: cbec76a2d4c9
 NS.RegisterNamedMob(177355, {
     name = "Voracious Razorwing",
     subtitle = "Razorwing",
@@ -4597,7 +4507,6 @@ NS.RegisterNamedMob(177355, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Razorwings are razorwings located on Hope's Ascent in Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355664,
@@ -4640,7 +4549,7 @@ NS.RegisterNamedMob(178789, {
 -- === END: 178789 ===
 
 -- === ENTRY: 179760 ===
--- generated: 7335064723ed
+-- generated: 7fd8aa4b4b17
 NS.RegisterNamedMob(179760, {
     name = "Towering Exterminator",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -4659,7 +4568,6 @@ NS.RegisterNamedMob(179760, {
 
         It drops 50x Relic Fragment, ~14 rare-quality anima items (~500 anima), ~100-130 Stygia, +150 reputation with Ve'nari, and . It may also drop some Korthian Armaments, some cosmetic items including: Cold Burden of the Damned, Exterminator's Crest of the Damned, and Watchful Eye of the Damned. Additionally, the Soul-Enveloping Leggings, Mawsworn Lieutenant's Treads, Sabatons of the Towering Construct, and Mawsworn Exterminator's Hauberk are on the loot table.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358327,
@@ -4717,7 +4625,7 @@ NS.RegisterNamedMob(179760, {
 -- === END: 179760 ===
 
 -- === ENTRY: 180303 ===
--- generated: 5c856b369eac
+-- generated: 9dc7063937fb
 NS.RegisterNamedMob(180303, {
     name = "Uncontrolled Behemoth",
     subtitle = "Charred behemoth · Mawsworn",
@@ -4734,7 +4642,6 @@ NS.RegisterNamedMob(180303, {
     summary = [=[
         Uncontrolled Behemoths are charred behemoths found at the Seeker's Quorum in Korthia during Strength to Weakness.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335485,
@@ -4752,7 +4659,7 @@ NS.RegisterNamedMob(180303, {
 -- === END: 180303 ===
 
 -- === ENTRY: 180032 ===
--- generated: aa5db2a91f8d
+-- generated: 36f451f939ea
 NS.RegisterNamedMob(180032, {
     name = "Wild Worldcracker",
     subtitle = "Devourer",
@@ -4770,7 +4677,6 @@ NS.RegisterNamedMob(180032, {
 
         Loot the devourer for 10-11x Relic Fragment, 7-9 uncommon-quality anima items (35-45 anima), Devourer Hide Belt, and 5% progress toward Shaping Fate. It also rarely drops the Vesper of Harmony (item) for all players, and the Intact Aquilon Core (item) for Kyrian Covenant players only.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -4850,7 +4756,7 @@ NS.RegisterNamedMob(180032, {
 -- === END: 180032 ===
 
 -- === ENTRY: 178191 ===
--- generated: deb50d928e71
+-- generated: ab4f11e426be
 NS.RegisterNamedMob(178191, {
     name = "Xalvez the Collector",
     subtitle = "Maw caster · Mawsworn",
@@ -4868,7 +4774,6 @@ NS.RegisterNamedMob(178191, {
     summary = [=[
         Xalvez the Collector is a Maw caster who appears twice in the "The Last Sigil" chapter of the Chains of Domination campaign. He first appears during Let the Anima Flow, where he attacks the Maw Walker and Bonesmith Heirmir in the Caverns of Contemplation and teleports away at the last second when defeated. He reappears in Into the Vault, where he enters the Chamber of the Sigil accompanied by the Remnants of Kalvez and tries to claim the sigil of the Primus, before being killed for good by the Maw Walker and Heirmir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335720,
@@ -4889,7 +4794,7 @@ NS.RegisterNamedMob(178191, {
 -- === END: 178191 ===
 
 -- === ENTRY: 177336 ===
--- generated: 6f9a4a6a480f
+-- generated: 0f30372d9adf
 NS.RegisterNamedMob(177336, {
     name = "Zelnithop",
     subtitle = "Gromit",
@@ -4905,7 +4810,6 @@ NS.RegisterNamedMob(177336, {
     summary = [=[
         Zelnithop is a rare gromit located in the back of Gromit Hollow of the Windswept Aerie in Korthia. It drops ~11x Relic Fragment, 5 uncommon-quality anima items (25 anima), and rarely the Velvet Gromit Handwraps, and Korthian Specimen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357926,
@@ -4957,7 +4861,7 @@ NS.RegisterNamedMob(179374, {
 -- === END: 179374 ===
 
 -- === ENTRY: 179802 ===
--- generated: db0b7a595b49
+-- generated: 158772644849
 NS.RegisterNamedMob(179802, {
     name = "Yarxhov the Pillager",
     subtitle = "Maw caster · Mawsworn",
@@ -4980,7 +4884,6 @@ NS.RegisterNamedMob(179802, {
 
         Xyraxz scales up to raid-boss levels of health, so bring a tank and a healer!
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355947,
@@ -5013,7 +4916,7 @@ NS.RegisterNamedMob(179802, {
 -- === END: 179802 ===
 
 -- === ENTRY: 177537 ===
--- generated: b6f4abdd222a
+-- generated: 8f3a8583e31e
 NS.RegisterNamedMob(177537, {
     name = "Xorul the Insatiable",
     subtitle = "Devourer",
@@ -5027,7 +4930,6 @@ NS.RegisterNamedMob(177537, {
         { "Status", "Killable" },
     },
     summary = [=[Xorul the Insatiable is a devourer located on the floating island off the western edge of Korthia.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -5064,7 +4966,7 @@ NS.RegisterNamedMob(177537, {
 -- === END: 177537 ===
 
 -- === ENTRY: 178294 ===
--- generated: 45fe56bf42eb
+-- generated: 1c2a401f5305
 NS.RegisterNamedMob(178294, {
     name = "Lieutenant Voxiferus",
     subtitle = "Maw guard",
@@ -5079,7 +4981,6 @@ NS.RegisterNamedMob(178294, {
     summary = [=[
         Lieutenant Voxiferus is a Maw guard located in Korthia. The lieutenant spawns on the western north-south road in Korthia and patrols to Seeker's Quorum. When Nadjia the Mistblade offers Mawsworn Battle Plans, Voxiferus drops the Mawsworn Battle Plans (item).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357370,
@@ -5141,7 +5042,7 @@ NS.RegisterNamedMob(179368, {
 -- === END: 179368 ===
 
 -- === ENTRY: 179859 ===
--- generated: f4e6ec373cc6
+-- generated: f9d7a776d006
 NS.RegisterNamedMob(179859, {
     name = "Xyraxz the Unknowable",
     subtitle = "Devourer",
@@ -5161,7 +5062,6 @@ NS.RegisterNamedMob(179859, {
 
         Xyraxz scales up to raid-boss levels of health, so bring a group including a tank and a healer!
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -5201,7 +5101,7 @@ NS.RegisterNamedMob(179859, {
 -- === END: 179859 ===
 
 -- === ENTRY: 179914 ===
--- generated: 6b123be9b7f0
+-- generated: 13de43018e82
 NS.RegisterNamedMob(179914, {
     name = "Observer Yorik",
     subtitle = "Soul seeker",
@@ -5224,7 +5124,6 @@ NS.RegisterNamedMob(179914, {
         Spawn
         "Observer Yorik watches your every move from the Rift..."
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358274,

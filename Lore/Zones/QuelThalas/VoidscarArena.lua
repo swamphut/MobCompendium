@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 248015 ===
--- generated: b9da04e2a39a
+-- generated: 3f8d9fe3d8eb
 NS.RegisterNamedMob(248015, {
     name = "Charonus",
     subtitle = "Domanaar",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(248015, {
         { "Status", "Killable" },
     },
     summary = [=[Charonus is a boss in the Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1223298,
@@ -108,7 +107,7 @@ NS.RegisterNamedMob(248015, {
 -- === END: 248015 ===
 
 -- === ENTRY: 239008 ===
--- generated: 17ddbe7e3150
+-- generated: b07ed67d138a
 NS.RegisterNamedMob(239008, {
     name = "Atroxus",
     subtitle = "Ultradon",
@@ -123,7 +122,6 @@ NS.RegisterNamedMob(239008, {
         { "Status", "Killable" },
     },
     summary = [=[Atroxus is a boss in the Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1222371,
@@ -273,7 +271,7 @@ NS.RegisterNamedMob(238883, {
 -- === END: 238883 ===
 
 -- === ENTRY: 241496 ===
--- generated: f9895a73e7c2
+-- generated: 2332c9996eb5
 NS.RegisterNamedMob(241496, {
     name = "Enthralled Shaman",
     subtitle = "Ogre",
@@ -288,7 +286,6 @@ NS.RegisterNamedMob(241496, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Shaman are ogres located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1228176,
@@ -307,7 +304,7 @@ NS.RegisterNamedMob(241496, {
 -- === END: 241496 ===
 
 -- === ENTRY: 252053 ===
--- generated: 24c8b4c38e36
+-- generated: 86fcdcdd3536
 NS.RegisterNamedMob(252053, {
     name = "Brutal Overseer",
     subtitle = "Ogre",
@@ -322,7 +319,6 @@ NS.RegisterNamedMob(252053, {
         { "Status", "Killable" },
     },
     summary = [=[Brutal Overseers are ogres located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1267082,
@@ -343,7 +339,7 @@ NS.RegisterNamedMob(252053, {
 -- === END: 252053 ===
 
 -- === ENTRY: 243988 ===
--- generated: 78ca0dacae55
+-- generated: 3f692ca40128
 NS.RegisterNamedMob(243988, {
     name = "Feral Saberon",
     subtitle = "Saberon",
@@ -357,7 +353,6 @@ NS.RegisterNamedMob(243988, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Saberon are saberon located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1267754,
@@ -373,7 +368,7 @@ NS.RegisterNamedMob(243988, {
 -- === END: 243988 ===
 
 -- === ENTRY: 243985 ===
--- generated: fdd968bc884b
+-- generated: 037fd2584a29
 NS.RegisterNamedMob(243985, {
     name = "Longtooth Tuskarr",
     subtitle = "Tuskarr",
@@ -387,7 +382,6 @@ NS.RegisterNamedMob(243985, {
         { "Status", "Killable" },
     },
     summary = [=[Longtooth Tuskarr are tuskarr located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1250189,
@@ -403,7 +397,7 @@ NS.RegisterNamedMob(243985, {
 -- === END: 243985 ===
 
 -- === ENTRY: 243996 ===
--- generated: a39382850a3b
+-- generated: fba91987a412
 NS.RegisterNamedMob(243996, {
     name = "Lost Sethrak",
     subtitle = "Sethrak",
@@ -417,7 +411,6 @@ NS.RegisterNamedMob(243996, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Sethrak are sethrak located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1250640,
@@ -433,7 +426,7 @@ NS.RegisterNamedMob(243996, {
 -- === END: 243996 ===
 
 -- === ENTRY: 244260 ===
--- generated: dac6d2a758eb
+-- generated: 7ae5abcc02ce
 NS.RegisterNamedMob(244260, {
     name = "Chitigoth",
     subtitle = "Kunchong",
@@ -447,7 +440,6 @@ NS.RegisterNamedMob(244260, {
         { "Status", "Killable" },
     },
     summary = [=[Chitigoth is a kunchong located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1234855,
@@ -475,7 +467,7 @@ NS.RegisterNamedMob(244260, {
 -- === END: 244260 ===
 
 -- === ENTRY: 249608 ===
--- generated: 883fbcdba500
+-- generated: 489a4e66d600
 NS.RegisterNamedMob(249608, {
     name = "Raging Raptor",
     subtitle = "Raptor",
@@ -489,7 +481,6 @@ NS.RegisterNamedMob(249608, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Raptors are raptors located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1249661,
@@ -503,7 +494,7 @@ NS.RegisterNamedMob(249608, {
 -- === END: 249608 ===
 
 -- === ENTRY: 244309 ===
--- generated: 42bc13a52718
+-- generated: 63e6908763bd
 NS.RegisterNamedMob(244309, {
     name = "Brutok",
     subtitle = "Gronnling",
@@ -517,7 +508,6 @@ NS.RegisterNamedMob(244309, {
         { "Status", "Killable" },
     },
     summary = [=[Brutok is a gronnling located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1269284,
@@ -543,7 +533,7 @@ NS.RegisterNamedMob(244309, {
 -- === END: 244309 ===
 
 -- === ENTRY: 249461 ===
--- generated: acfdc5428f4d
+-- generated: 9e4f758339c3
 NS.RegisterNamedMob(249461, {
     name = "Abducted Drakonid",
     subtitle = "Red drakonid · Red dragonflight",
@@ -558,7 +548,6 @@ NS.RegisterNamedMob(249461, {
         { "Status", "Killable" },
     },
     summary = [=[Abducted Drakonid are red drakonid located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1249236,
@@ -574,7 +563,7 @@ NS.RegisterNamedMob(249461, {
 -- === END: 249461 ===
 
 -- === ENTRY: 249590 ===
--- generated: 9dfac7dceb47
+-- generated: 1f6b5b024f98
 NS.RegisterNamedMob(249590, {
     name = "Angry Krolusk",
     subtitle = "Krolusk",
@@ -588,7 +577,6 @@ NS.RegisterNamedMob(249590, {
         { "Status", "Killable" },
     },
     summary = [=[Angry Krolusks are krolusks located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1249621,
@@ -604,7 +592,7 @@ NS.RegisterNamedMob(249590, {
 -- === END: 249590 ===
 
 -- === ENTRY: 243766 ===
--- generated: 0fa87e354b04
+-- generated: 4e8796126cf9
 NS.RegisterNamedMob(243766, {
     name = "Kilivore Screamer",
     subtitle = "Kilivore",
@@ -618,7 +606,6 @@ NS.RegisterNamedMob(243766, {
         { "Status", "Killable" },
     },
     summary = [=[Kilivore Screamers are kilivores located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1233398,
@@ -634,7 +621,7 @@ NS.RegisterNamedMob(243766, {
 -- === END: 243766 ===
 
 -- === ENTRY: 243802 ===
--- generated: 4e4d08ba342e
+-- generated: b5a5da275422
 NS.RegisterNamedMob(243802, {
     name = "Agitated Voidscythe",
     subtitle = "Voidscythe",
@@ -649,7 +636,6 @@ NS.RegisterNamedMob(243802, {
         { "Status", "Killable" },
     },
     summary = [=[Agitated Voidscythes are voidscythes located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1289258,
@@ -672,7 +658,7 @@ NS.RegisterNamedMob(243802, {
 -- === END: 243802 ===
 
 -- === ENTRY: 244091 ===
--- generated: f63fcbf7f87c
+-- generated: 1a28cda6a29f
 NS.RegisterNamedMob(244091, {
     name = "Burrowing Creeper (Voidscar Arena)",
     subtitle = "Creeper",
@@ -686,7 +672,6 @@ NS.RegisterNamedMob(244091, {
         { "Status", "Killable" },
     },
     summary = [=[Burrowing Creepers are creepers located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1233184,
@@ -702,7 +687,7 @@ NS.RegisterNamedMob(244091, {
 -- === END: 244091 ===
 
 -- === ENTRY: 243894 ===
--- generated: 09b94952da68
+-- generated: 5a63cc80b747
 NS.RegisterNamedMob(243894, {
     name = "Obliron",
     subtitle = "Voidlord",
@@ -718,7 +703,6 @@ NS.RegisterNamedMob(243894, {
     summary = [=[
         Obliron is a voidlord located in Voidscar Arena. Along with Vexaroth, Nullatros, and Nyxovar, it must be slain in order to reach Charonus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1282959,
@@ -737,7 +721,7 @@ NS.RegisterNamedMob(243894, {
 -- === END: 243894 ===
 
 -- === ENTRY: 243919 ===
--- generated: ba49e41707e0
+-- generated: 0604acb67315
 NS.RegisterNamedMob(243919, {
     name = "Nullatros",
     subtitle = "Voidcaller",
@@ -753,7 +737,6 @@ NS.RegisterNamedMob(243919, {
     summary = [=[
         Nullatros is a voidcaller located in Voidscar Arena. Along with Vexaroth, Obliron, and Nyxovar, it must be slain in order to reach Charonus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1282959,
@@ -786,7 +769,7 @@ NS.RegisterNamedMob(243919, {
 -- === END: 243919 ===
 
 -- === ENTRY: 243913 ===
--- generated: 20a3fca6d060
+-- generated: a868b0ca176b
 NS.RegisterNamedMob(243913, {
     name = "Nyxovar",
     subtitle = "Voidwraith",
@@ -802,7 +785,6 @@ NS.RegisterNamedMob(243913, {
     summary = [=[
         Nyxovar is a voidwraith located in Voidscar Arena. Along with Vexaroth, Nullatros, and Obliron, it must be slain in order to reach Charonus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1282959,
@@ -831,7 +813,7 @@ NS.RegisterNamedMob(243913, {
 -- === END: 243913 ===
 
 -- === ENTRY: 238887 ===
--- generated: 0b051a1f2ccb
+-- generated: b1882643a69c
 NS.RegisterNamedMob(238887, {
     name = "Taz'Rah",
     subtitle = "Void ethereal",
@@ -845,7 +827,6 @@ NS.RegisterNamedMob(238887, {
         { "Status", "Killable" },
     },
     summary = [=[Taz'Rah is a boss in the Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1222199,
@@ -924,7 +905,7 @@ NS.RegisterNamedMob(238887, {
 -- === END: 238887 ===
 
 -- === ENTRY: 243860 ===
--- generated: 663c78f86cc3
+-- generated: 8f286af5f942
 NS.RegisterNamedMob(243860, {
     name = "Vexaroth",
     subtitle = "Arcane elemental",
@@ -940,7 +921,6 @@ NS.RegisterNamedMob(243860, {
     summary = [=[
         Vexaroth is an arcane elemental in the Voidscar Arena. Along with Nullatros, Obliron, and Nyxovar, it must be slain in order to reach Charonus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1233606,
@@ -993,7 +973,7 @@ NS.RegisterNamedMob(241997, {
 -- === END: 241997 ===
 
 -- === ENTRY: 260847 ===
--- generated: 98f0de2cfca7
+-- generated: 4898745cc39b
 NS.RegisterNamedMob(260847, {
     name = "Voidtouched Magi",
     subtitle = "Ogre",
@@ -1008,7 +988,6 @@ NS.RegisterNamedMob(260847, {
         { "Status", "Killable" },
     },
     summary = [=[Voidtouched Magi are ogres located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1254910,
@@ -1029,7 +1008,7 @@ NS.RegisterNamedMob(260847, {
 -- === END: 260847 ===
 
 -- === ENTRY: 243983 ===
--- generated: 6031bc8a60b7
+-- generated: 051e46874d71
 NS.RegisterNamedMob(243983, {
     name = "Sycophantic Tarasek",
     subtitle = "Tarasek",
@@ -1043,7 +1022,6 @@ NS.RegisterNamedMob(243983, {
         { "Status", "Killable" },
     },
     summary = [=[Sycophantic Tarasek are tarasek located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1250043,
@@ -1059,7 +1037,7 @@ NS.RegisterNamedMob(243983, {
 -- === END: 243983 ===
 
 -- === ENTRY: 243835 ===
--- generated: 07717888ad92
+-- generated: daff4ebd30f4
 NS.RegisterNamedMob(243835, {
     name = "Savage Shredclaw",
     subtitle = "Shredclaw",
@@ -1074,7 +1052,6 @@ NS.RegisterNamedMob(243835, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Shredclaws are shredclaws located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1233535,
@@ -1088,7 +1065,7 @@ NS.RegisterNamedMob(243835, {
 -- === END: 243835 ===
 
 -- === ENTRY: 245953 ===
--- generated: f5c2d282c0df
+-- generated: 02acca4bf14d
 NS.RegisterNamedMob(245953, {
     name = "Watchful Harrower",
     subtitle = "Harrower",
@@ -1103,7 +1080,6 @@ NS.RegisterNamedMob(245953, {
         { "Status", "Killable" },
     },
     summary = [=[Watchful Harrowers are harrowers located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1239831,
@@ -1124,7 +1100,7 @@ NS.RegisterNamedMob(245953, {
 -- === END: 245953 ===
 
 -- === ENTRY: 244708 ===
--- generated: 803c86e930bd
+-- generated: 5916beca263d
 NS.RegisterNamedMob(244708, {
     name = "Voidminder",
     subtitle = "Voidwalker",
@@ -1138,7 +1114,6 @@ NS.RegisterNamedMob(244708, {
         { "Status", "Killable" },
     },
     summary = [=[Voidminders are voidwalkers located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1250719,
@@ -1152,7 +1127,7 @@ NS.RegisterNamedMob(244708, {
 -- === END: 244708 ===
 
 -- === ENTRY: 252508 ===
--- generated: 6fea872abfc1
+-- generated: db18f191f572
 NS.RegisterNamedMob(252508, {
     name = "Scavenging Siphoid",
     subtitle = "Siphoid",
@@ -1166,7 +1141,6 @@ NS.RegisterNamedMob(252508, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Siphoids are siphoids located in Voidscar Arena.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1269866,

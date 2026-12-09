@@ -26,7 +26,7 @@ NS.RegisterNamedMob(12199, {
 -- === END: 12199 ===
 
 -- === ENTRY: 50746 ===
--- generated: f908198fd74e
+-- generated: decbab964d0f
 NS.RegisterNamedMob(50746, {
     name = "Bornix the Burrower",
     subtitle = "Silithid colossus",
@@ -42,7 +42,6 @@ NS.RegisterNamedMob(50746, {
     summary = [=[
         Bornix the Burrower is a rare silithid colossus found in the southern part of the tunnel system of Hive'Regal in Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12097,
@@ -56,7 +55,7 @@ NS.RegisterNamedMob(50746, {
 -- === END: 50746 ===
 
 -- === ENTRY: 14479 ===
--- generated: e89b033b5059
+-- generated: b707e64391f0
 NS.RegisterNamedMob(14479, {
     name = "Twilight Lord Everun",
     subtitle = "Human · Twilight's Hammer, Twilight Council",
@@ -75,7 +74,6 @@ NS.RegisterNamedMob(14479, {
 
         During the Call of the Scarab micro-holiday, he scales with the player from level 60 up to max level.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19816,
@@ -102,7 +100,7 @@ NS.RegisterNamedMob(14479, {
 -- === END: 14479 ===
 
 -- === ENTRY: 15196 ===
--- generated: 5909ac5ea48e
+-- generated: 44dfb3b40750
 NS.RegisterNamedMob(15196, {
     name = "Deathclasp",
     subtitle = "Scorpid",
@@ -118,7 +116,6 @@ NS.RegisterNamedMob(15196, {
     summary = [=[
         Deathclasp is a large scorpid found in Silithus. Deathclasp used to be guarded by two other scorpids until Patch 4.0.3a.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18670,
@@ -147,7 +144,7 @@ NS.RegisterNamedMob(15196, {
 -- === END: 15196 ===
 
 -- === ENTRY: 14477 ===
--- generated: 6aafb5c5e468
+-- generated: 4d83392de06c
 NS.RegisterNamedMob(14477, {
     name = "Grubthor",
     subtitle = "Rock borer",
@@ -161,7 +158,6 @@ NS.RegisterNamedMob(14477, {
         { "Status", "Killable" },
     },
     summary = [=[Grubthor is a rare rock borer found in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5568,
@@ -175,7 +171,7 @@ NS.RegisterNamedMob(14477, {
 -- === END: 14477 ===
 
 -- === ENTRY: 11740 ===
--- generated: cf80c34e45be
+-- generated: 17bbb2f0e132
 NS.RegisterNamedMob(11740, {
     name = "Dredge Striker",
     subtitle = "Rock borer",
@@ -189,7 +185,6 @@ NS.RegisterNamedMob(11740, {
         { "Status", "Killable" },
     },
     summary = [=[Dredge Strikers are rock borers found in northeastern Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66954,
@@ -211,7 +206,7 @@ NS.RegisterNamedMob(11740, {
 -- === END: 11740 ===
 
 -- === ENTRY: 11741 ===
--- generated: 6ec11f5da41d
+-- generated: e80e1dd4d1d9
 NS.RegisterNamedMob(11741, {
     name = "Dredge Crusher",
     subtitle = "Rock borer",
@@ -225,7 +220,6 @@ NS.RegisterNamedMob(11741, {
         { "Status", "Killable" },
     },
     summary = [=[Dredge Crushers are rock borers found all over the central parts of Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33126,
@@ -252,7 +246,7 @@ NS.RegisterNamedMob(11741, {
 -- === END: 11741 ===
 
 -- === ENTRY: 11747 ===
--- generated: dbe2c50e0e6c
+-- generated: a24f4c849232
 NS.RegisterNamedMob(11747, {
     name = "Desert Rager",
     subtitle = "Earth elemental",
@@ -266,7 +260,6 @@ NS.RegisterNamedMob(11747, {
         { "Status", "Killable" },
     },
     summary = [=[Desert Ragers are earth elementals found in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13728,
@@ -282,7 +275,7 @@ NS.RegisterNamedMob(11747, {
 -- === END: 11747 ===
 
 -- === ENTRY: 14472 ===
--- generated: 254b6a7e8f5d
+-- generated: 0508b208cc8c
 NS.RegisterNamedMob(14472, {
     name = "Gretheer",
     subtitle = "Tarantula",
@@ -295,7 +288,6 @@ NS.RegisterNamedMob(14472, {
         { "Location", "Silithus" },
     },
     summary = [=[Gretheer is a rare tarantula found in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21787,
@@ -314,7 +306,7 @@ NS.RegisterNamedMob(14472, {
 -- === END: 14472 ===
 
 -- === ENTRY: 11746 ===
--- generated: 3f0ebac7d890
+-- generated: 5733cdd71123
 NS.RegisterNamedMob(11746, {
     name = "Desert Rumbler",
     subtitle = "Earth elemental",
@@ -328,7 +320,6 @@ NS.RegisterNamedMob(11746, {
         { "Status", "Killable" },
     },
     summary = [=[Desert Rumblers are earth elementals found in northwestern Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5568,
@@ -346,7 +337,7 @@ NS.RegisterNamedMob(11746, {
 -- === END: 11746 ===
 
 -- === ENTRY: 50737 ===
--- generated: 91d1d572ad1a
+-- generated: cefc6895f78a
 NS.RegisterNamedMob(50737, {
     name = "Acroniss",
     subtitle = "Mana wyrm",
@@ -360,7 +351,6 @@ NS.RegisterNamedMob(50737, {
         { "Status", "Killable" },
     },
     summary = [=[Acroniss is a rare mana wyrm found deep inside Twilight's Run in Silithus, next to Vyral the Vile.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7992,
@@ -374,7 +364,7 @@ NS.RegisterNamedMob(50737, {
 -- === END: 50737 ===
 
 -- === ENTRY: 50897 ===
--- generated: 16d24785b881
+-- generated: 1351c6054f82
 NS.RegisterNamedMob(50897, {
     name = "Ffexk the Dunestalker",
     subtitle = "Silithid wasp",
@@ -387,7 +377,6 @@ NS.RegisterNamedMob(50897, {
         { "Location", "Hive'Zora, Silithus" },
     },
     summary = [=[Ffexk the Dunestalker is a rare silithid wasp found in Hive'Zora in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -420,7 +409,7 @@ NS.RegisterNamedMob(329, {
 -- === END: 329 ===
 
 -- === ENTRY: 11803 ===
--- generated: fb58ea2f54c4
+-- generated: 2cf70485c5b1
 NS.RegisterNamedMob(11803, {
     name = "Twilight Keeper Exeter",
     subtitle = "Human · Twilight's Hammer",
@@ -439,7 +428,6 @@ NS.RegisterNamedMob(11803, {
 
         Some of the Twilight's Hammer Cult cultists carry around little papers with gibberish written on them. To decipher them, a the book is used by their scribes to encode secret messages: the Twilight Lexicon. It's such an important tool that they keep its three chapters in different locations. The officers entrusted with the Lexicon are known as Twilight Keepers. He is guarding the second chapter of the book in the camp in the southwest of North Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22427,
@@ -464,7 +452,7 @@ NS.RegisterNamedMob(11803, {
 -- === END: 11803 ===
 
 -- === ENTRY: 11744 ===
--- generated: 7870b4dd6f5d
+-- generated: 77ffe3bdde81
 NS.RegisterNamedMob(11744, {
     name = "Dust Stormer",
     subtitle = "Air elemental",
@@ -480,7 +468,6 @@ NS.RegisterNamedMob(11744, {
     summary = [=[
         Dust Stormers are air elementals found in the Crystal Vale in Silithus. They give 5 reputation per kill for the Hydraxian Waterlords.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19513,
@@ -503,7 +490,7 @@ NS.RegisterNamedMob(11744, {
 -- === END: 11744 ===
 
 -- === ENTRY: 26215 ===
--- generated: d9834b70cbf9
+-- generated: 4701942e88e9
 NS.RegisterNamedMob(26215, {
     name = "Glacial Lieutenant",
     subtitle = "Ice giant",
@@ -519,7 +506,6 @@ NS.RegisterNamedMob(26215, {
     summary = [=[
         The Glacial Lieutenant is a summoned ice giant in Silithus. He can be summoned by touching an Ice Stone as part of the Midsummer Fire Festival. As an ice giant, it is intrinsically immune to spells in the frost school.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14907,
@@ -598,7 +584,7 @@ NS.RegisterNamedMob(11724, {
 -- === END: 11724 ===
 
 -- === ENTRY: 11804 ===
--- generated: 7ad14af90ac8
+-- generated: 054a594e36c1
 NS.RegisterNamedMob(11804, {
     name = "Twilight Keeper Havunth",
     subtitle = "Orc · Twilight's Hammer",
@@ -617,7 +603,6 @@ NS.RegisterNamedMob(11804, {
 
         Some of the Twilight's Hammer cultists carry around little papers with gibberish written on them. To decipher them, a the book is used by their scribes to encode secret messages: the Twilight Lexicon. It's such an important tool that they keep its three chapters in different locations. The officers entrusted with the Lexicon are known as Twilight Keepers. He is guarding the third chapter of the Twilight Lexicon in the Twilight main base just southwest of Cenarion Hold. He wrote one of the articles of the True Believer deciphered by Hermit Ortell.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13339,
@@ -664,7 +649,7 @@ NS.RegisterNamedMob(11698, {
 -- === END: 11698 ===
 
 -- === ENTRY: 11728 ===
--- generated: fede8fff745c
+-- generated: e26a291ef251
 NS.RegisterNamedMob(11728, {
     name = "Hive'Zora Reaver",
     subtitle = "Silithid reaver",
@@ -683,7 +668,6 @@ NS.RegisterNamedMob(11728, {
 
         Corpses of Hive'Zora Reavers can be seen at the ruins of the hive after Sargeras stabs Azeroth through Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -732,7 +716,7 @@ NS.RegisterNamedMob(11725, {
 -- === END: 11725 ===
 
 -- === ENTRY: 11729 ===
--- generated: 8f217d0faa61
+-- generated: 0b03b5cc82a5
 NS.RegisterNamedMob(11729, {
     name = "Hive'Zora Hive Sister",
     subtitle = "Silithid worker",
@@ -746,7 +730,6 @@ NS.RegisterNamedMob(11729, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Zora Hive Sisters are silithid worker found in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7951,
@@ -768,7 +751,7 @@ NS.RegisterNamedMob(11729, {
 -- === END: 11729 ===
 
 -- === ENTRY: 11723 ===
--- generated: d98f1f9a4b59
+-- generated: b7232ad3eceb
 NS.RegisterNamedMob(11723, {
     name = "Hive'Ashi Sandstalker",
     subtitle = "Silithid reaver",
@@ -782,7 +765,6 @@ NS.RegisterNamedMob(11723, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Ashi Sandstalkers are silithid reavers found in Hive'Ashi in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22766,
@@ -833,7 +815,7 @@ NS.RegisterNamedMob(11731, {
 -- === END: 11731 ===
 
 -- === ENTRY: 11722 ===
--- generated: f7c1d81d4186
+-- generated: 057812e94328
 NS.RegisterNamedMob(11722, {
     name = "Hive'Ashi Defender",
     subtitle = "Silithid worker",
@@ -847,7 +829,6 @@ NS.RegisterNamedMob(11722, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Ashi Defenders are silithid workers found into the Hive'Ashi in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -919,7 +900,7 @@ NS.RegisterNamedMob(50370, {
 -- === END: 50370 ===
 
 -- === ENTRY: 11732 ===
--- generated: cb2879d96d74
+-- generated: fda721079d20
 NS.RegisterNamedMob(11732, {
     name = "Hive'Regal Spitfire",
     subtitle = "Silithid wasp",
@@ -933,7 +914,6 @@ NS.RegisterNamedMob(11732, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Regal Spitfires are silithid wasps found in Hive'Regal in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21047,
@@ -959,7 +939,7 @@ NS.RegisterNamedMob(11732, {
 -- === END: 11732 ===
 
 -- === ENTRY: 11734 ===
--- generated: 69ad8eeac82e
+-- generated: 4e52a9d2bcaa
 NS.RegisterNamedMob(11734, {
     name = "Hive'Regal Hive Lord",
     subtitle = "Silithid reaver",
@@ -973,7 +953,6 @@ NS.RegisterNamedMob(11734, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Regal Hive Lords are silithid reavers found in Hive'Regal in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19471,
@@ -1020,7 +999,7 @@ NS.RegisterNamedMob(11726, {
 -- === END: 11726 ===
 
 -- === ENTRY: 14478 ===
--- generated: c6ea437c18d5
+-- generated: 3ab580408e81
 NS.RegisterNamedMob(14478, {
     name = "Huricanian",
     subtitle = "Air elemental",
@@ -1035,7 +1014,6 @@ NS.RegisterNamedMob(14478, {
     summary = [=[
         Huricanian is a rare mob air elemental found patrolling the mountain just southeast of the Crystal Vale in Silithus. Killing it grants 25 reputation with the Hydraxian Waterlords.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15659,
@@ -1055,7 +1033,7 @@ NS.RegisterNamedMob(14478, {
 -- === END: 14478 ===
 
 -- === ENTRY: 11733 ===
--- generated: cd386535d609
+-- generated: d05f0151c44d
 NS.RegisterNamedMob(11733, {
     name = "Hive'Regal Slavemaker",
     subtitle = "Silithid worker",
@@ -1069,7 +1047,6 @@ NS.RegisterNamedMob(11733, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Regal Slavemakers are silithid workers found in Hive'Regal in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19469,
@@ -1095,7 +1072,7 @@ NS.RegisterNamedMob(11733, {
 -- === END: 11733 ===
 
 -- === ENTRY: 11730 ===
--- generated: dd20c1922ae5
+-- generated: e381a73cc87a
 NS.RegisterNamedMob(11730, {
     name = "Hive'Regal Ambusher",
     subtitle = "Silithid reaver",
@@ -1111,7 +1088,6 @@ NS.RegisterNamedMob(11730, {
     summary = [=[
         Hive'Regal Ambushers are silithid reavers found in Hive'Regal in Silithus. They are ubiquitous, and easily found around the perimeter of the hive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1163,7 +1139,7 @@ NS.RegisterNamedMob(11721, {
 -- === END: 11721 ===
 
 -- === ENTRY: 11727 ===
--- generated: f35aeb737efe
+-- generated: ed6351478a29
 NS.RegisterNamedMob(11727, {
     name = "Hive'Zora Wasp",
     subtitle = "Silithid wasp",
@@ -1177,7 +1153,6 @@ NS.RegisterNamedMob(11727, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Zora Wasps are silithid wasps found in Hive'Zora in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19448,
@@ -1195,7 +1170,7 @@ NS.RegisterNamedMob(11727, {
 -- === END: 11727 ===
 
 -- === ENTRY: 15541 ===
--- generated: cda502ed6741
+-- generated: 5b585b8f4f97
 NS.RegisterNamedMob(15541, {
     name = "Twilight Marauder Morna",
     subtitle = "Human",
@@ -1213,7 +1188,6 @@ NS.RegisterNamedMob(15541, {
 
         Windcaller Proudhorn wants Morna killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16856,
@@ -1245,7 +1219,7 @@ NS.RegisterNamedMob(15541, {
 -- === END: 15541 ===
 
 -- === ENTRY: 50742 ===
--- generated: 01d31753ad99
+-- generated: a2b3b07cec7d
 NS.RegisterNamedMob(50742, {
     name = "Qem",
     subtitle = "Silithid colossus",
@@ -1260,7 +1234,6 @@ NS.RegisterNamedMob(50742, {
     summary = [=[
         Qem is a rare silithid colossus found in the northwestern part of the tunnel system of Hive'Ashi in Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -1299,7 +1272,7 @@ NS.RegisterNamedMob("qiraji_guardling", {
 -- === END: qiraji_guardling ===
 
 -- === ENTRY: 15200 ===
--- generated: 411be1405643
+-- generated: 78746dc9aff0
 NS.RegisterNamedMob(15200, {
     name = "Twilight Keeper Mayna",
     subtitle = "Human · Twilight's Hammer",
@@ -1318,7 +1291,6 @@ NS.RegisterNamedMob(15200, {
 
         Some of the Twilight's Hammer cultists carry around little papers with gibberish written on them. To decipher them, a the book is used by their scribes to encode secret messages: the Twilight Lexicon. It's such an important tool that they keep its three chapters in different locations. The officers entrusted with the Lexicon are known as Twilight Keepers. She is guarding the first chapter of the book in the camp in the far west of Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17165,
@@ -1346,7 +1318,7 @@ NS.RegisterNamedMob(15200, {
 -- === END: 15200 ===
 
 -- === ENTRY: 50743 ===
--- generated: 910440416ab8
+-- generated: 6f919b6eb19b
 NS.RegisterNamedMob(50743, {
     name = "Manax",
     subtitle = "Silithid colossus",
@@ -1361,7 +1333,6 @@ NS.RegisterNamedMob(50743, {
     summary = [=[
         Manax is a rare silithid colossus found in the eastern part of the tunnel system of Hive'Regal in Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -1380,7 +1351,7 @@ NS.RegisterNamedMob(50743, {
 -- === END: 50743 ===
 
 -- === ENTRY: 14475 ===
--- generated: acfc9597be93
+-- generated: dd772e5f2dfe
 NS.RegisterNamedMob(14475, {
     name = "Rex Ashil",
     subtitle = "Silithid wasp",
@@ -1394,7 +1365,6 @@ NS.RegisterNamedMob(14475, {
         { "Status", "Killable" },
     },
     summary = [=[Rex Ashil is a rare mob silithid wasp found in Hive'Ashi in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12097,
@@ -1408,7 +1378,7 @@ NS.RegisterNamedMob(14475, {
 -- === END: 14475 ===
 
 -- === ENTRY: 50745 ===
--- generated: 073f4991d70a
+-- generated: dda26853518e
 NS.RegisterNamedMob(50745, {
     name = "Losaj",
     subtitle = "Silithid colossus",
@@ -1423,7 +1393,6 @@ NS.RegisterNamedMob(50745, {
     summary = [=[
         Losaj is a rare silithid colossus found in the eastern part of the tunnel system of Hive'Zora in Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66954,
@@ -1437,7 +1406,7 @@ NS.RegisterNamedMob(50745, {
 -- === END: 50745 ===
 
 -- === ENTRY: 15215 ===
--- generated: 9ba9a6158774
+-- generated: 5b9e375810ac
 NS.RegisterNamedMob(15215, {
     name = "Natalia Mar'alith",
     subtitle = "Night elf · Old Gods' forces\n C'Thun\n Qiraji",
@@ -1456,7 +1425,6 @@ NS.RegisterNamedMob(15215, {
 
         Natalia is the wife of Commander Mar'alith, and like him, was a member of the Cenarion Circle expedition to Silithus. She ventured with Brann Bronzebeard, Rutgar Glyphshaper and Frankal Stonebridge to Hive'Regal, where they stumbled upon a silithid crystal covered in glyphs of Qiraji origin. As she inspected the crystal closer, its power ultimately brainwashed her into servitude of C'Thun. Now, she resides at the hive, guarding the crystal from intruders. Rutgar and Frankal at the Bronzebeard Encampment recount the tale of their venture and Natalia's corruption.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44415,
@@ -1508,7 +1476,7 @@ NS.RegisterNamedMob(15215, {
 -- === END: 15215 ===
 
 -- === ENTRY: 14473 ===
--- generated: 631d662ed074
+-- generated: e18f836c6aa8
 NS.RegisterNamedMob(14473, {
     name = "Lapress",
     subtitle = "Silithid",
@@ -1521,7 +1489,6 @@ NS.RegisterNamedMob(14473, {
         { "Location", "Hive'Regal, Silithus" },
     },
     summary = [=[Lapress is a rare mob Silithid located in Hive'Regal in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -1559,7 +1526,7 @@ NS.RegisterNamedMob(131896, {
 -- === END: 131896 ===
 
 -- === ENTRY: 14476 ===
--- generated: f66461d4d323
+-- generated: a76a5b950a6f
 NS.RegisterNamedMob(14476, {
     name = "Krellack",
     subtitle = "Scorpid",
@@ -1572,7 +1539,6 @@ NS.RegisterNamedMob(14476, {
         { "Location", "Silithus" },
     },
     summary = [=[Krellack is a rare mob scorpid in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17170,
@@ -1588,7 +1554,7 @@ NS.RegisterNamedMob(14476, {
 -- === END: 14476 ===
 
 -- === ENTRY: 11739 ===
--- generated: 69e903b06aa1
+-- generated: 8e2ba4661a66
 NS.RegisterNamedMob(11739, {
     name = "Rock Stalker",
     subtitle = "Spider",
@@ -1601,7 +1567,6 @@ NS.RegisterNamedMob(11739, {
         { "Location", "Silithus" },
     },
     summary = [=[Rock Stalkers are spiders found in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1624,7 +1589,7 @@ NS.RegisterNamedMob(11739, {
 -- === END: 11739 ===
 
 -- === ENTRY: 50744 ===
--- generated: 4d5b5a9454c5
+-- generated: 75175a4011e1
 NS.RegisterNamedMob(50744, {
     name = "Qu'rik",
     subtitle = "Silithid colossus",
@@ -1640,7 +1605,6 @@ NS.RegisterNamedMob(50744, {
     summary = [=[
         Qu'rik is a rare silithid colossus found in the southeastern part of the tunnel system of Hive'Ashi in Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -1661,7 +1625,7 @@ NS.RegisterNamedMob(50744, {
 -- === END: 50744 ===
 
 -- === ENTRY: 14471 ===
--- generated: 8a5cf55e26bf
+-- generated: 360057fc648c
 NS.RegisterNamedMob(14471, {
     name = "Setis",
     subtitle = "Anubisath",
@@ -1675,7 +1639,6 @@ NS.RegisterNamedMob(14471, {
         { "Status", "Killable" },
     },
     summary = [=[Setis is a rare mob anubisath who spawns every 24–36 hours, at the Scarab Wall in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10887,
@@ -1700,7 +1663,7 @@ NS.RegisterNamedMob(14471, {
 -- === END: 14471 ===
 
 -- === ENTRY: 11738 ===
--- generated: 03a81d034d24
+-- generated: 414f4e39a958
 NS.RegisterNamedMob(11738, {
     name = "Sand Skitterer",
     subtitle = "Tarantula",
@@ -1714,7 +1677,6 @@ NS.RegisterNamedMob(11738, {
         { "Status", "Killable" },
     },
     summary = [=[Sand Skitterers are tarantulas found in northern Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1732,7 +1694,7 @@ NS.RegisterNamedMob(11738, {
 -- === END: 11738 ===
 
 -- === ENTRY: 11735 ===
--- generated: d5ec9d314925
+-- generated: ff16a8677a02
 NS.RegisterNamedMob(11735, {
     name = "Stonelash Scorpid",
     subtitle = "Scorpid",
@@ -1746,7 +1708,6 @@ NS.RegisterNamedMob(11735, {
         { "Status", "Killable" },
     },
     summary = [=[Stonelash Scorpids are scorpids found in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5416,
@@ -1766,7 +1727,7 @@ NS.RegisterNamedMob(11735, {
 -- === END: 11735 ===
 
 -- === ENTRY: 51004 ===
--- generated: ca6aac717569
+-- generated: bd457121bc53
 NS.RegisterNamedMob(51004, {
     name = "Toxx",
     subtitle = "Scorpid",
@@ -1780,7 +1741,6 @@ NS.RegisterNamedMob(51004, {
         { "Status", "Killable" },
     },
     summary = [=[Toxx is a rare scorpid found to the northwest of Hive'Ashi in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79607,
@@ -1794,7 +1754,7 @@ NS.RegisterNamedMob(51004, {
 -- === END: 51004 ===
 
 -- === ENTRY: 11737 ===
--- generated: cff51fd267f5
+-- generated: 13c011c22409
 NS.RegisterNamedMob(11737, {
     name = "Stonelash Flayer",
     subtitle = "Scorpid",
@@ -1808,7 +1768,6 @@ NS.RegisterNamedMob(11737, {
         { "Status", "Killable" },
     },
     summary = [=[Stonelash Flayers are scorpids found in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -1833,7 +1792,7 @@ NS.RegisterNamedMob(11737, {
 -- === END: 11737 ===
 
 -- === ENTRY: 11881 ===
--- generated: ebeda819af47
+-- generated: 37247d549d35
 NS.RegisterNamedMob(11881, {
     name = "Twilight Geolord",
     subtitle = "Twilight's Hammer",
@@ -1848,7 +1807,6 @@ NS.RegisterNamedMob(11881, {
     summary = [=[
         Twilight Geolords can be found at the Twilight camps in Silithus. During the Call of the Scarab, they can drop pieces of the Twilight set, which are used during the event to summon bosses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9483,
@@ -1882,7 +1840,7 @@ NS.RegisterNamedMob(11881, {
 -- === END: 11881 ===
 
 -- === ENTRY: 15308 ===
--- generated: 4c163aa40d3f
+-- generated: cf30639ec9a7
 NS.RegisterNamedMob(15308, {
     name = "Twilight Prophet (Silithus)",
     subtitle = "Human · Twilight's Hammer",
@@ -1901,7 +1859,6 @@ NS.RegisterNamedMob(15308, {
 
         Commander Mar'alith wants the battle orders carried by the Prophet. The Prophet also always carries a large number of Encrypted Twilight Text, usually 7 or 8.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15305,
@@ -1940,7 +1897,7 @@ NS.RegisterNamedMob(15308, {
 -- === END: 15308 ===
 
 -- === ENTRY: 15542 ===
--- generated: a61f74488c8b
+-- generated: 67978ad195cc
 NS.RegisterNamedMob(15542, {
     name = "Twilight Marauder",
     subtitle = "Human",
@@ -1958,7 +1915,6 @@ NS.RegisterNamedMob(15542, {
 
         Killing them will result in +1 reputation with Cenarion Circle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1981,7 +1937,7 @@ NS.RegisterNamedMob(15542, {
 -- === END: 15542 ===
 
 -- === ENTRY: 11883 ===
--- generated: f45e488deaa2
+-- generated: a57d2d2743a7
 NS.RegisterNamedMob(11883, {
     name = "Twilight Master",
     subtitle = "Twilight's Hammer",
@@ -1996,7 +1952,6 @@ NS.RegisterNamedMob(11883, {
     summary = [=[
         Twilight Masters are Twilight mobs located at the Twilight Outpost in southwestern in Silithus. During the Call of the Scarab, they can drop pieces of the Twilight set, which are used during the event to summon bosses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -2036,7 +1991,7 @@ NS.RegisterNamedMob(11883, {
 -- === END: 11883 ===
 
 -- === ENTRY: 15201 ===
--- generated: 180939db0c65
+-- generated: d4d701a728a5
 NS.RegisterNamedMob(15201, {
     name = "Twilight Flamereaver",
     subtitle = "Twilight's Hammer",
@@ -2048,7 +2003,6 @@ NS.RegisterNamedMob(15201, {
         { "Location", "Twilight's Run, Silithus" },
     },
     summary = [=[Twilight Flamereavers are Twilight mobs located in Twilight's Run in northeastern Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15732,
@@ -2071,7 +2025,7 @@ NS.RegisterNamedMob(15201, {
 -- === END: 15201 ===
 
 -- === ENTRY: 12178 ===
--- generated: ebded36d8ba2
+-- generated: 1f79441c2b8c
 NS.RegisterNamedMob(12178, {
     name = "Tortured Druid",
     subtitle = "Night elf",
@@ -2085,7 +2039,6 @@ NS.RegisterNamedMob(12178, {
         { "Status", "Killable" },
     },
     summary = [=[Tortured Druids are night elf ghosts found in Southwind Village in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23381,
@@ -2115,7 +2068,7 @@ NS.RegisterNamedMob(12178, {
 -- === END: 12178 ===
 
 -- === ENTRY: 11880 ===
--- generated: d4b094e50a69
+-- generated: 0022a84b6455
 NS.RegisterNamedMob(11880, {
     name = "Twilight Avenger",
     subtitle = "Twilight's Hammer",
@@ -2132,7 +2085,6 @@ NS.RegisterNamedMob(11880, {
 
         Some of them escorted the Twilight Prophet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2258,7 +2210,7 @@ NS.RegisterNamedMob("thunderaan", {
 -- === END: thunderaan ===
 
 -- === ENTRY: 11882 ===
--- generated: 68bd0f641cbe
+-- generated: 4593b455d557
 NS.RegisterNamedMob(11882, {
     name = "Twilight Stonecaller",
     subtitle = "Human · Twilight's Hammer",
@@ -2274,7 +2226,6 @@ NS.RegisterNamedMob(11882, {
     summary = [=[
         Twilight Stonecaller are Twilight mobs located in Silithus. During the Call of the Scarab, they can drop pieces of the Twilight set, which are used during the event to summon bosses.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -2307,7 +2258,7 @@ NS.RegisterNamedMob(11882, {
 -- === END: 11882 ===
 
 -- === ENTRY: 15202 ===
--- generated: 5f8345bc4e08
+-- generated: ecc06874487b
 NS.RegisterNamedMob(15202, {
     name = "Vyral the Vile",
     subtitle = "Human · Twilight's Hammer",
@@ -2324,7 +2275,6 @@ NS.RegisterNamedMob(15202, {
     summary = [=[
         Vyral the Vile is a human found at Twilight's Run in Silithus. He leads the Twilight's Hammer in Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19816,
@@ -2373,7 +2323,7 @@ NS.RegisterNamedMob(14474, {
 -- === END: 14474 ===
 
 -- === ENTRY: 11736 ===
--- generated: 65418f9958e5
+-- generated: 10d300d6cfee
 NS.RegisterNamedMob(11736, {
     name = "Stonelash Pincer",
     subtitle = "Scorpid",
@@ -2387,7 +2337,6 @@ NS.RegisterNamedMob(11736, {
         { "Status", "Killable" },
     },
     summary = [=[Stonelash Pincers are scorpids found in Silithus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3604,
@@ -2441,7 +2390,7 @@ NS.RegisterNamedMob(12179, {
 -- === END: 12179 ===
 
 -- === ENTRY: 15213 ===
--- generated: 101f3054a452
+-- generated: 9c1d6a2e8415
 NS.RegisterNamedMob(15213, {
     name = "Twilight Overlord",
     subtitle = "Twilight's Hammer",
@@ -2456,7 +2405,6 @@ NS.RegisterNamedMob(15213, {
     summary = [=[
         Twilight Overlords are Twilight mobs located at Staghelm Point and Twilight's Run in northeastern Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12058,
@@ -2496,7 +2444,7 @@ NS.RegisterNamedMob(15213, {
 -- === END: 15213 ===
 
 -- === ENTRY: 137904 ===
--- generated: 106fa057758d
+-- generated: 1c6c06e75155
 NS.RegisterNamedMob(137904, {
     name = "Minor Azerite Infused Elemental (Silithus)",
     subtitle = "Azerite elemental",
@@ -2510,7 +2458,6 @@ NS.RegisterNamedMob(137904, {
         { "Status", "Killable" },
     },
     summary = [=[Minor Azerite Infused Elementals are Azerite elemental oozelings located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -2557,7 +2504,7 @@ NS.RegisterNamedMob(131903, {
 -- === END: 131903 ===
 
 -- === ENTRY: 161812 ===
--- generated: b85865aafb6e
+-- generated: ba8750d4653b
 NS.RegisterNamedMob(161812, {
     name = "Faceless Ruiner",
     subtitle = "N'raqi · Black Empire",
@@ -2572,7 +2519,6 @@ NS.RegisterNamedMob(161812, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Ruiners are n'raqi located in the Chamber of Heart.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -2599,7 +2545,7 @@ NS.RegisterNamedMob(161812, {
 -- === END: 161812 ===
 
 -- === ENTRY: 131895 ===
--- generated: 6fed1a354e83
+-- generated: 7b07969d6f79
 NS.RegisterNamedMob(131895, {
     name = "Silithid Spitfire",
     subtitle = "Silithid wasp",
@@ -2613,7 +2559,6 @@ NS.RegisterNamedMob(131895, {
         { "Status", "Killable" },
     },
     summary = [=[Silithid Spitfires are silithid wasps located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261921,
@@ -2633,7 +2578,7 @@ NS.RegisterNamedMob(131895, {
 -- === END: 131895 ===
 
 -- === ENTRY: 137905 ===
--- generated: e4c924ef9169
+-- generated: 3af379b15a27
 NS.RegisterNamedMob(137905, {
     name = "Azerite-Infused Elemental (Silithus)",
     subtitle = "Azerite elemental",
@@ -2647,7 +2592,6 @@ NS.RegisterNamedMob(137905, {
         { "Status", "Killable" },
     },
     summary = [=[Azerite-Infused Elementals are Azerite elementals located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270515,
@@ -2665,7 +2609,7 @@ NS.RegisterNamedMob(137905, {
 -- === END: 137905 ===
 
 -- === ENTRY: 132526 ===
--- generated: c8c6435449a3
+-- generated: a315b2bfc4a2
 NS.RegisterNamedMob(132526, {
     name = "Fleshripper Vulture (Silithus)",
     subtitle = "Condor",
@@ -2679,7 +2623,6 @@ NS.RegisterNamedMob(132526, {
         { "Status", "Killable" },
     },
     summary = [=[Fleshripper Vultures are condors located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173299,
@@ -2693,7 +2636,7 @@ NS.RegisterNamedMob(132526, {
 -- === END: 132526 ===
 
 -- === ENTRY: 161813 ===
--- generated: 2a9f23d38e90
+-- generated: b6a2f50c14be
 NS.RegisterNamedMob(161813, {
     name = "K'thir Assassin",
     subtitle = "K'thir",
@@ -2708,7 +2651,6 @@ NS.RegisterNamedMob(161813, {
         { "Status", "Killable" },
     },
     summary = [=[K'thir Assassins are k'thir located in the Chamber of Heart.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -2733,7 +2675,7 @@ NS.RegisterNamedMob(161813, {
 -- === END: 161813 ===
 
 -- === ENTRY: 137906 ===
--- generated: 3793a7854afb
+-- generated: 0c3aa9950798
 NS.RegisterNamedMob(137906, {
     name = "Infused Bedrock (Silithus)",
     subtitle = "Azerite elemental",
@@ -2747,7 +2689,6 @@ NS.RegisterNamedMob(137906, {
         { "Status", "Killable" },
     },
     summary = [=[Infused Bedrocks are Azerite elementals located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -2777,7 +2718,7 @@ NS.RegisterNamedMob(137906, {
 -- === END: 137906 ===
 
 -- === ENTRY: 131893 ===
--- generated: 9a024a78cae0
+-- generated: e175307d5bfe
 NS.RegisterNamedMob(131893, {
     name = "Silithid Drone",
     subtitle = "Silithid worker",
@@ -2791,7 +2732,6 @@ NS.RegisterNamedMob(131893, {
         { "Status", "Killable" },
     },
     summary = [=[Silithid Drones are silithid workers located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261892,
@@ -2809,7 +2749,7 @@ NS.RegisterNamedMob(131893, {
 -- === END: 131893 ===
 
 -- === ENTRY: 131906 ===
--- generated: 146cbe03035a
+-- generated: be70296acd40
 NS.RegisterNamedMob(131906, {
     name = "Sand Stormer",
     subtitle = "Sand elemental",
@@ -2823,7 +2763,6 @@ NS.RegisterNamedMob(131906, {
         { "Status", "Killable" },
     },
     summary = [=[Sand Stormers are sand elementals located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181157,
@@ -2839,7 +2778,7 @@ NS.RegisterNamedMob(131906, {
 -- === END: 131906 ===
 
 -- === ENTRY: 132580 ===
--- generated: 45d0583d056f
+-- generated: e21ee6faf966
 NS.RegisterNamedMob(132580, {
     name = "Ssinkrix",
     subtitle = "Silithid reaver",
@@ -2853,7 +2792,6 @@ NS.RegisterNamedMob(132580, {
         { "Status", "Killable" },
     },
     summary = [=[Ssinkrix is a rare silithid reaver located at the ruins of Hive'Regal in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261976,
@@ -2887,7 +2825,7 @@ NS.RegisterNamedMob(132580, {
 -- === END: 132580 ===
 
 -- === ENTRY: 131890 ===
--- generated: 5dfeb155b729
+-- generated: 3dc60905596e
 NS.RegisterNamedMob(131890, {
     name = "Rock Stalker (The Wound)",
     subtitle = "Spider",
@@ -2901,7 +2839,6 @@ NS.RegisterNamedMob(131890, {
         { "Status", "Killable" },
     },
     summary = [=[Rock Stalkers are spiders found in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165658,
@@ -2920,7 +2857,7 @@ NS.RegisterNamedMob(131890, {
 -- === END: 131890 ===
 
 -- === ENTRY: 132591 ===
--- generated: 1ecafd78d863
+-- generated: 7704c5f601a0
 NS.RegisterNamedMob(132591, {
     name = "Ogmot the Mad",
     subtitle = "Ogre · Twilight's Hammer",
@@ -2937,7 +2874,6 @@ NS.RegisterNamedMob(132591, {
     summary = [=[
         Ogmot the Mad (also known as Ogmot the Steadfast) is an ogre located in the Twilight Outpost of the post-sword version of Silithus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12471,
@@ -2977,7 +2913,7 @@ NS.RegisterNamedMob(132591, {
 -- === END: 132591 ===
 
 -- === ENTRY: 132578 ===
--- generated: 88329aa25222
+-- generated: 60d471dbf448
 NS.RegisterNamedMob(132578, {
     name = "Qroshekx",
     subtitle = "Silithid reaver",
@@ -2991,7 +2927,6 @@ NS.RegisterNamedMob(132578, {
         { "Status", "Killable" },
     },
     summary = [=[Qroshekx is a rare silithid reaver located at ruins of Hive'Ashi in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261976,
@@ -3020,7 +2955,7 @@ NS.RegisterNamedMob(132578, {
 -- === END: 132578 ===
 
 -- === ENTRY: 161815 ===
--- generated: 64129543f0f1
+-- generated: ee73e949513c
 NS.RegisterNamedMob(161815, {
     name = "K'thir Voidcaller",
     subtitle = "K'thir",
@@ -3034,7 +2969,6 @@ NS.RegisterNamedMob(161815, {
         { "Status", "Killable" },
     },
     summary = [=[K'thir Voidcallers are k'thir located in the Chamber of Heart.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314033,
@@ -3062,7 +2996,7 @@ NS.RegisterNamedMob(161815, {
 -- === END: 161815 ===
 
 -- === ENTRY: 131897 ===
--- generated: cc34555b72fb
+-- generated: b3349fee31f0
 NS.RegisterNamedMob(131897, {
     name = "Stonelash Pincer (The Wound)",
     subtitle = "Scorpid",
@@ -3076,7 +3010,6 @@ NS.RegisterNamedMob(131897, {
         { "Status", "Killable" },
     },
     summary = [=[Stonelash Pincers are scorpids found in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261886,
@@ -3090,7 +3023,7 @@ NS.RegisterNamedMob(131897, {
 -- === END: 131897 ===
 
 -- === ENTRY: 137907 ===
--- generated: 6d53e3e9ae92
+-- generated: e5d79ca89fe6
 NS.RegisterNamedMob(137907, {
     name = "Infused Crag (Silithus)",
     subtitle = "Azerite elemental",
@@ -3104,7 +3037,6 @@ NS.RegisterNamedMob(137907, {
         { "Status", "Killable" },
     },
     summary = [=[Infused Crags are Azerite elementals located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270513,
@@ -3131,7 +3063,7 @@ NS.RegisterNamedMob(137907, {
 -- === END: 137907 ===
 
 -- === ENTRY: 149903 ===
--- generated: 05503594442c
+-- generated: 9715822d0015
 NS.RegisterNamedMob(149903, {
     name = "Essence of Hati (Silithus)",
     subtitle = "Wolf",
@@ -3147,7 +3079,6 @@ NS.RegisterNamedMob(149903, {
     summary = [=[
         The Essence of Hati is one part of the scattered essence of Thorim's pet wolf, Hati. It was eventually absorbed into the Thunderspark.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294373,
@@ -3184,7 +3115,7 @@ NS.RegisterNamedMob(149903, {
 -- === END: 149903 ===
 
 -- === ENTRY: 131892 ===
--- generated: 1dee8cdfaebe
+-- generated: eb3eeed0d6de
 NS.RegisterNamedMob(131892, {
     name = "Silithid Sentinel",
     subtitle = "Silithid reaver",
@@ -3198,7 +3129,6 @@ NS.RegisterNamedMob(131892, {
         { "Status", "Killable" },
     },
     summary = [=[Silithid Sentinels are silithid reavers located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261904,
@@ -3221,7 +3151,7 @@ NS.RegisterNamedMob(131892, {
 -- === END: 131892 ===
 
 -- === ENTRY: 131907 ===
--- generated: 19b21c73265f
+-- generated: 31de6c6b20b8
 NS.RegisterNamedMob(131907, {
     name = "Twilight Ritualist",
     subtitle = "Twilight's Hammer",
@@ -3235,7 +3165,6 @@ NS.RegisterNamedMob(131907, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Ritualists are humans and blood elves located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91997,
@@ -3271,7 +3200,7 @@ NS.RegisterNamedMob(131907, {
 -- === END: 131907 ===
 
 -- === ENTRY: 132584 ===
--- generated: 77e69b9cd42d
+-- generated: cabf5ff8e08e
 NS.RegisterNamedMob(132584, {
     name = "Xaarshej",
     subtitle = "Silithid reaver",
@@ -3285,7 +3214,6 @@ NS.RegisterNamedMob(132584, {
         { "Status", "Killable" },
     },
     summary = [=[Xaarshej is a rare silithid reaver located at the ruins of Hive'Zora in the Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261976,
@@ -3310,7 +3238,7 @@ NS.RegisterNamedMob(132584, {
 -- === END: 132584 ===
 
 -- === ENTRY: 131908 ===
--- generated: 00d718b77799
+-- generated: 53ba04248489
 NS.RegisterNamedMob(131908, {
     name = "Twilight Survivor",
     subtitle = "Twilight's Hammer",
@@ -3326,7 +3254,6 @@ NS.RegisterNamedMob(131908, {
     summary = [=[
         Twilight Survivors are Twilight's Hammer members located in Twilight Outpost in Silithus: The Wound.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261659,
@@ -3364,7 +3291,7 @@ NS.RegisterNamedMob(131908, {
 -- === END: 131908 ===
 
 -- === ENTRY: 132199 ===
--- generated: fd63b3384d97
+-- generated: d8132c2eda18
 NS.RegisterNamedMob(132199, {
     name = "Twilight Earthbreaker",
     subtitle = "Ogre · Twilight's Hammer",
@@ -3380,7 +3307,6 @@ NS.RegisterNamedMob(132199, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Earthbreakers are ogres located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261677,
@@ -3418,7 +3344,7 @@ NS.RegisterNamedMob(132199, {
 -- === END: 132199 ===
 
 -- === ENTRY: 132203 ===
--- generated: cb9839c180d1
+-- generated: f1e95d610953
 NS.RegisterNamedMob(132203, {
     name = "Michiel Voidstrider",
     subtitle = "Human · Twilight's Hammer",
@@ -3435,7 +3361,6 @@ NS.RegisterNamedMob(132203, {
     summary = [=[
         Michiel Voidstrider (real name Percival Humperdunk) is a human located in Silithus: The Wound. When Sargeras destroyed Silithus in a last-ditch attempt to kill Azeroth, most of the local Twilight's Hammer cultists were killed in the attack. However, a few still survived and were led by Michiel. Michiel was killed by adventurers before he could rally the cult into action.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 261646,
@@ -3464,7 +3389,7 @@ NS.RegisterNamedMob(132203, {
 -- === END: 132203 ===
 
 -- === ENTRY: 131909 ===
--- generated: 5b41ba2c96bf
+-- generated: 5ca4e180fc05
 NS.RegisterNamedMob(131909, {
     name = "Wasteland Crusher",
     subtitle = "Unbound earth elemental",
@@ -3478,7 +3403,6 @@ NS.RegisterNamedMob(131909, {
         { "Status", "Killable" },
     },
     summary = [=[Wasteland Crushers are unbound earth elementals located in Silithus: The Wound.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194220,

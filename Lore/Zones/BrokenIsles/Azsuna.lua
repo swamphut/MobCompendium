@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 108338 ===
--- generated: 2e3a5281fc3b
+-- generated: d7bf7c74c865
 NS.RegisterNamedMob(108338, {
     name = "Ancient Arcanist",
     subtitle = "Banshee",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(108338, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Arcanists are banshees located in Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221519,
@@ -36,7 +35,7 @@ NS.RegisterNamedMob(108338, {
 -- === END: 108338 ===
 
 -- === ENTRY: 115638 ===
--- generated: 3a31e56eadca
+-- generated: bd30b07aabbc
 NS.RegisterNamedMob(115638, {
     name = "Agatha (demon)",
     subtitle = "Imp mother · Burning Legion",
@@ -56,7 +55,6 @@ NS.RegisterNamedMob(115638, {
 
         In the Fiendish Vault, she is required for the Mage Tower challenge to unlock the hidden Artifact appearances.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170852,
@@ -118,7 +116,7 @@ NS.RegisterNamedMob(115638, {
 -- === END: 115638 ===
 
 -- === ENTRY: 120217 ===
--- generated: 5107753dfa84
+-- generated: 3f926aadd297
 NS.RegisterNamedMob(120217, {
     name = "All-Seeing Eye (Azsuna)",
     subtitle = "Guardian eye · Burning Legion",
@@ -135,7 +133,6 @@ NS.RegisterNamedMob(120217, {
     summary = [=[
         All-Seeing Eyes are guardian eyes summoned by Portal-Keeper V'thaal from the Twisting Nether at the Temple of a Thousand Lights in Azsuna during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239564,
@@ -151,7 +148,7 @@ NS.RegisterNamedMob(120217, {
 -- === END: 120217 ===
 
 -- === ENTRY: 104640 ===
--- generated: eb1d4a1ed88e
+-- generated: ad4e220a4b75
 NS.RegisterNamedMob(104640, {
     name = "Ancient Sentry Construct",
     subtitle = "Arcane golem",
@@ -167,7 +164,6 @@ NS.RegisterNamedMob(104640, {
     summary = [=[
         Ancient Sentry Constructs are two arcane golems located in the Ruins of Nar'thalas in Azsuna. One is disabled, the second one is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181477,
@@ -236,7 +232,7 @@ NS.RegisterNamedMob(90173, {
 -- === END: 90173 ===
 
 -- === ENTRY: 108334 ===
--- generated: ef2855339ab4
+-- generated: 2e1d1eea32ef
 NS.RegisterNamedMob(108334, {
     name = "Ancient Spellweaver",
     subtitle = "Spectre",
@@ -250,7 +246,6 @@ NS.RegisterNamedMob(108334, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Spellweavers are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221510,
@@ -275,7 +270,7 @@ NS.RegisterNamedMob(108334, {
 -- === END: 108334 ===
 
 -- === ENTRY: 106788 ===
--- generated: 9768d20f3b57
+-- generated: d11d480374e5
 NS.RegisterNamedMob(106788, {
     name = "Animated Construct",
     subtitle = "Nightborne construct",
@@ -289,7 +284,6 @@ NS.RegisterNamedMob(106788, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Constructs are nightborne constructs located at the Ruined Sanctum in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Invigoration",
@@ -318,7 +312,7 @@ NS.RegisterNamedMob(106788, {
 -- === END: 106788 ===
 
 -- === ENTRY: 108340 ===
--- generated: 2aaef7dd484a
+-- generated: acb458cd0572
 NS.RegisterNamedMob(108340, {
     name = "Ancient Chillwitch",
     subtitle = "Banshee",
@@ -334,7 +328,6 @@ NS.RegisterNamedMob(108340, {
     summary = [=[
         Ancient Chillwitches are found at the Temple of a Thousand Lights in Azsuna. They are accompanied by Icy Familiars.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12611,
@@ -368,7 +361,7 @@ NS.RegisterNamedMob(108340, {
 -- === END: 108340 ===
 
 -- === ENTRY: 107739 ===
--- generated: 0853af0940ce
+-- generated: dbbf54ae997e
 NS.RegisterNamedMob(107739, {
     name = "Animated Fel",
     subtitle = "Ooze · Burning Legion",
@@ -384,7 +377,6 @@ NS.RegisterNamedMob(107739, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Fels are oozelings located in Faronaar of Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9459,
@@ -436,7 +428,7 @@ NS.RegisterNamedMob(107715, {
 -- === END: 107715 ===
 
 -- === ENTRY: 90267 ===
--- generated: c9355a416f9c
+-- generated: 21da2b2f4819
 NS.RegisterNamedMob(90267, {
     name = "Ael'Yith",
     subtitle = "Nightborne",
@@ -457,7 +449,6 @@ NS.RegisterNamedMob(90267, {
 
         He later resurfaces during the attack on Azurewing Repose, utilizing his ley construct Orbyth to drain power from Senegos. Ael'Yith finally meets his end here at the hands of the adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181500,
@@ -514,7 +505,7 @@ NS.RegisterNamedMob(90267, {
 -- === END: 90267 ===
 
 -- === ENTRY: 108337 ===
--- generated: b8cc91faf4c1
+-- generated: b39ec06e78ec
 NS.RegisterNamedMob(108337, {
     name = "Ancient Frostwhisperer",
     subtitle = "Spectre",
@@ -528,7 +519,6 @@ NS.RegisterNamedMob(108337, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Frostwhisperers are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221446,
@@ -648,7 +638,7 @@ NS.RegisterNamedMob(107960, {
 -- === END: 107960 ===
 
 -- === ENTRY: 108335 ===
--- generated: 67d9fa2cc005
+-- generated: 202662cfd5f6
 NS.RegisterNamedMob(108335, {
     name = "Ancient Flamewraith",
     subtitle = "Spectre",
@@ -662,7 +652,6 @@ NS.RegisterNamedMob(108335, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Flamewraiths are spectres located in Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221493,
@@ -685,7 +674,7 @@ NS.RegisterNamedMob(108335, {
 -- === END: 108335 ===
 
 -- === ENTRY: 89834 ===
--- generated: b175239272fd
+-- generated: eb5a57e1e3b1
 NS.RegisterNamedMob(89834, {
     name = "Ancient Tome (Azsuna)",
     subtitle = "Flying tome",
@@ -699,7 +688,6 @@ NS.RegisterNamedMob(89834, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Tomes are flying tomes located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217092,
@@ -731,7 +719,7 @@ NS.RegisterNamedMob(89834, {
 -- === END: 89834 ===
 
 -- === ENTRY: 116025 ===
--- generated: b67ff35444dd
+-- generated: cb2bd1bba5fe
 NS.RegisterNamedMob(116025, {
     name = "Abyssal Devourer",
     subtitle = "Observer",
@@ -745,7 +733,6 @@ NS.RegisterNamedMob(116025, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Devourers are observers located in Azsuna during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240314,
@@ -795,7 +782,7 @@ NS.RegisterNamedMob(102777, {
 -- === END: 102777 ===
 
 -- === ENTRY: 109053 ===
--- generated: 25ec58cc8a2d
+-- generated: 5964941616e1
 NS.RegisterNamedMob(109053, {
     name = "Aethril-Crazed Murloc",
     subtitle = "Murloc",
@@ -811,7 +798,6 @@ NS.RegisterNamedMob(109053, {
     summary = [=[
         Aethril-Crazed Murlocs are murlocs found guarding the Aethril Cluster at the Hatecoil Warcamp in Azsuna when Aethril Cluster (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -825,7 +811,7 @@ NS.RegisterNamedMob(109053, {
 -- === END: 109053 ===
 
 -- === ENTRY: 90244 ===
--- generated: 06518fe63841
+-- generated: 33e640bb7dc2
 NS.RegisterNamedMob(90244, {
     name = "Arcavellus",
     subtitle = "Arcane elemental",
@@ -841,7 +827,6 @@ NS.RegisterNamedMob(90244, {
     summary = [=[
         Arcavellus is an arcane elemental located at the Ley-Ruins of Zarkhenar in Azsuna. It's described as a ley-creature.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182837,
@@ -879,7 +864,7 @@ NS.RegisterNamedMob(90244, {
 -- === END: 90244 ===
 
 -- === ENTRY: athissa ===
--- generated: 076c33a602ea
+-- generated: c494cdae9bd5
 NS.RegisterNamedMob("athissa", {
     name = "Athissa",
     subtitle = "Naga · Hatecoil, Nazjatar Empire",
@@ -896,7 +881,6 @@ NS.RegisterNamedMob("athissa", {
     summary = [=[
         Tidemistress Athissa is a general of Queen Azshara and Tidemistress of the Hatecoil naga. Queen Azshara, former leader of the ancient night elves, rules the naga with supreme authority. Her servants are many, but few can match the fanatical devotion of Athissa. At her queen's command, she is poised to lead a massive naga army into Azsuna, a region rumored to hold a long-lost titan relic of power. Nothing will stand between Athissa and this prize - not the cursed night elf spirits who haunt the land nor the Horde and Alliance forces that are gathering on the Broken Isles.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125160,
@@ -966,7 +950,7 @@ NS.RegisterNamedMob("athissa", {
 -- === END: athissa ===
 
 -- === ENTRY: 108168 ===
--- generated: 6771ff0e5c51
+-- generated: 8177ecb92466
 NS.RegisterNamedMob(108168, {
     name = "Balaadur",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -984,7 +968,6 @@ NS.RegisterNamedMob(108168, {
     summary = [=[
         Balaadur, the Hunter of Mages, is a powerful eredar of the Burning Legion who has been using deadly ambushes to kill mortal magic users for untold ages. During the last such ambush, Balaadur and his minions killed the human mage Arrexis and claimed his staff, Ebonchill.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216719,
@@ -1057,7 +1040,7 @@ NS.RegisterNamedMob(108168, {
 -- === END: 108168 ===
 
 -- === ENTRY: 89393 ===
--- generated: 1808e19b68fb
+-- generated: ec3aa2e841a4
 NS.RegisterNamedMob(89393, {
     name = "Azsuna Mana Wyrm",
     subtitle = "Mana wyrm",
@@ -1072,7 +1055,6 @@ NS.RegisterNamedMob(89393, {
         { "Status", "Killable" },
     },
     summary = [=[Azsuna Mana Wyrms are mana wyrms located at the Ley-Ruins of Zarkhenar in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181438,
@@ -1096,7 +1078,7 @@ NS.RegisterNamedMob(89393, {
 -- === END: 89393 ===
 
 -- === ENTRY: 106583 ===
--- generated: bfcf0317109f
+-- generated: 5a57f47fcfa5
 NS.RegisterNamedMob(106583, {
     name = "Arkethrax",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1118,7 +1100,6 @@ NS.RegisterNamedMob(106583, {
 
         After the Assault on Broken Shore, he was encountered by Class Order champions when they scouted the gates of the Tomb of Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade of Flames",
@@ -1152,7 +1133,7 @@ NS.RegisterNamedMob(106583, {
 -- === END: 106583 ===
 
 -- === ENTRY: 91187 ===
--- generated: 76132a05c6c4
+-- generated: f22b4da69c62
 NS.RegisterNamedMob(91187, {
     name = "Beacher",
     subtitle = "Sand elemental",
@@ -1166,7 +1147,6 @@ NS.RegisterNamedMob(91187, {
         { "Status", "Killable" },
     },
     summary = [=[Beacher can be found patrolling the Grey Shoals in Azsuna with its sons.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181167,
@@ -1193,7 +1173,7 @@ NS.RegisterNamedMob(91187, {
 -- === END: 91187 ===
 
 -- === ENTRY: 112010 ===
--- generated: 585a788bc216
+-- generated: 84029a30c6e5
 NS.RegisterNamedMob(112010, {
     name = "Azurewing Protector",
     subtitle = "Owl",
@@ -1207,7 +1187,6 @@ NS.RegisterNamedMob(112010, {
         { "Status", "Killable" },
     },
     summary = [=[Azurewing Protectors are owls located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Talon Rake",
@@ -1220,7 +1199,7 @@ NS.RegisterNamedMob(112010, {
 -- === END: 112010 ===
 
 -- === ENTRY: 99598 ===
--- generated: 2f5822a3368e
+-- generated: 77d02ad75aa7
 NS.RegisterNamedMob(99598, {
     name = "Axetail Basilisk Matriarch",
     subtitle = "Basilisk",
@@ -1234,7 +1213,6 @@ NS.RegisterNamedMob(99598, {
         { "Status", "Killable" },
     },
     summary = [=[Axetail Basilisk Matriarch is a basilisk located in a cave in Llothien in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -1259,7 +1237,7 @@ NS.RegisterNamedMob(99598, {
 -- === END: 99598 ===
 
 -- === ENTRY: 116436 ===
--- generated: 438eddded0e7
+-- generated: 62ba798a5467
 NS.RegisterNamedMob(116436, {
     name = "Arinor the Portalmaster",
     subtitle = "Man'ari eredar",
@@ -1275,7 +1253,6 @@ NS.RegisterNamedMob(116436, {
     summary = [=[
         Arinor the Portalmaster is a man'ari eredar located at the Ruined Sanctum in Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202833,
@@ -1309,7 +1286,7 @@ NS.RegisterNamedMob(116436, {
 -- === END: 116436 ===
 
 -- === ENTRY: 89013 ===
--- generated: b25c5b034de6
+-- generated: 93211197703d
 NS.RegisterNamedMob(89013, {
     name = "Azsuna Lion Seal",
     subtitle = "Lion seal",
@@ -1323,7 +1300,6 @@ NS.RegisterNamedMob(89013, {
         { "Status", "Killable" },
     },
     summary = [=[Azsuna Lion Seals are lion seals found in Grey Shoals in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185729,
@@ -1351,7 +1327,7 @@ NS.RegisterNamedMob(89013, {
 -- === END: 89013 ===
 
 -- === ENTRY: 109641 ===
--- generated: 39519c5db73e
+-- generated: d1e051e69956
 NS.RegisterNamedMob(109641, {
     name = "Arcanor Prime",
     subtitle = "Arcane golem",
@@ -1365,7 +1341,6 @@ NS.RegisterNamedMob(109641, {
         { "Status", "Killable" },
     },
     summary = [=[Arcanor Prime is an arcane golem located at the Ley-Ruins of Zarkhenar in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219090,
@@ -1400,7 +1375,7 @@ NS.RegisterNamedMob(109641, {
 -- === END: 109641 ===
 
 -- === ENTRY: 119453 ===
--- generated: 5c5b65ac11a5
+-- generated: 044f981a5afa
 NS.RegisterNamedMob(119453, {
     name = "Felweaver Axtris",
     subtitle = "Man'ari eredar",
@@ -1414,7 +1389,6 @@ NS.RegisterNamedMob(119453, {
         { "Status", "Killable" },
     },
     summary = [=[Felweaver Axtris is a man'ari eredar located in Azsuna during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Flamestrike",
@@ -1464,7 +1438,7 @@ NS.RegisterNamedMob(111488, {
 -- === END: 111488 ===
 
 -- === ENTRY: 105316 ===
--- generated: 50b0f0d1e5d2
+-- generated: 568f68b93472
 NS.RegisterNamedMob(105316, {
     name = "Questioner Arev'naal",
     subtitle = "Inquisitor · Burning Legion",
@@ -1482,7 +1456,6 @@ NS.RegisterNamedMob(105316, {
     summary = [=[
         Questioner Arev'naal is an inquisitor located in the Despair Ridge on Mardum being interrogated by Allari the Souleater. She later subdued him in Azsuna inside her scythe. He is accompanied by Felshade Oculi.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183135,
@@ -1532,7 +1505,7 @@ NS.RegisterNamedMob(90694, {
 -- === END: 90694 ===
 
 -- === ENTRY: 89385 ===
--- generated: 74b61046d77d
+-- generated: ff920b0fa6d7
 NS.RegisterNamedMob(89385, {
     name = "Azsuna Fox",
     subtitle = "Fox",
@@ -1546,7 +1519,6 @@ NS.RegisterNamedMob(89385, {
         { "Status", "Killable" },
     },
     summary = [=[Azsuna Foxes are foxes found at the Azurewing Whelplands and the Old Coast Path in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -1585,7 +1557,7 @@ NS.RegisterNamedMob(89015, {
 -- === END: 89015 ===
 
 -- === ENTRY: 91715 ===
--- generated: ed9de756cd93
+-- generated: 30b86d46b6f8
 NS.RegisterNamedMob(91715, {
     name = "Azsunian Kingfeather",
     subtitle = "Hawk",
@@ -1601,7 +1573,6 @@ NS.RegisterNamedMob(91715, {
     summary = [=[
         Azsunian Kingfeathers are hawks found in groups along with four Azsunian Olivebacks at various areas in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171180,
@@ -1620,7 +1591,7 @@ NS.RegisterNamedMob(91715, {
 -- === END: 91715 ===
 
 -- === ENTRY: 91717 ===
--- generated: 0d23626a8371
+-- generated: f50404f45c33
 NS.RegisterNamedMob(91717, {
     name = "Azsunian Oliveback",
     subtitle = "Hawk",
@@ -1636,7 +1607,6 @@ NS.RegisterNamedMob(91717, {
     summary = [=[
         Azsunian Olivebacks are hawks found in groups consisting of four Olivebacks along with one Azsunian Kingfeather at various areas in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -1650,7 +1620,7 @@ NS.RegisterNamedMob(91717, {
 -- === END: 91717 ===
 
 -- === ENTRY: 108139 ===
--- generated: 8222bceeeb17
+-- generated: 26cfd775fd93
 NS.RegisterNamedMob(108139, {
     name = "Blacksail Keelhauler",
     subtitle = "Blacksail Crew",
@@ -1663,7 +1633,6 @@ NS.RegisterNamedMob(108139, {
         { "Status", "Killable" },
     },
     summary = [=[Blacksail Keelhaulers are blood elves, humans, and orcs located in the Dead Man's Bay in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164325,
@@ -1686,7 +1655,7 @@ NS.RegisterNamedMob(108139, {
 -- === END: 108139 ===
 
 -- === ENTRY: 106990 ===
--- generated: 2e1b59e9cf88
+-- generated: 83b70b3b2f80
 NS.RegisterNamedMob(106990, {
     name = "Chief Bitterbrine",
     subtitle = "Gilgoblin · Bitterbrine",
@@ -1701,7 +1670,6 @@ NS.RegisterNamedMob(106990, {
         { "Status", "Killable" },
     },
     summary = [=[Chief Bitterbrine is a gilgoblin located inside Queen's Reprisal in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213537,
@@ -1785,7 +1753,7 @@ NS.RegisterNamedMob(118165, {
 -- === END: 118165 ===
 
 -- === ENTRY: 108146 ===
--- generated: b5823e7141b1
+-- generated: 1ec21756239d
 NS.RegisterNamedMob(108146, {
     name = "Blacksail Gunner",
     subtitle = "Blacksail Crew",
@@ -1798,7 +1766,6 @@ NS.RegisterNamedMob(108146, {
         { "Status", "Killable" },
     },
     summary = [=[Blacksail Gunners are goblins, gnomes, and humans located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221308,
@@ -1821,7 +1788,7 @@ NS.RegisterNamedMob(108146, {
 -- === END: 108146 ===
 
 -- === ENTRY: 118821 ===
--- generated: 054faaa47b47
+-- generated: be08a743e030
 NS.RegisterNamedMob(118821, {
     name = "Blazing Infernal (Legion)",
     subtitle = "Infernal · Burning Legion",
@@ -1839,7 +1806,6 @@ NS.RegisterNamedMob(118821, {
     summary = [=[
         Blazing Infernals are infernals attacking Dalaran while it's above Deadwind Pass. They are also seen in Violet Hold and in Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Hellfire",
@@ -1882,7 +1848,7 @@ NS.RegisterNamedMob(118821, {
 -- === END: 118821 ===
 
 -- === ENTRY: 108153 ===
--- generated: 3c3e6767467f
+-- generated: 2b18f4cde02f
 NS.RegisterNamedMob(108153, {
     name = "Blacksail Salvage \"Expert\"",
     subtitle = "Ogre · Blacksail Crew",
@@ -1897,7 +1863,6 @@ NS.RegisterNamedMob(108153, {
         { "Status", "Killable" },
     },
     summary = [=[Blacksail Salvage "Experts" are ogres located in the Dead Man's Bay in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221293,
@@ -1920,7 +1885,7 @@ NS.RegisterNamedMob(108153, {
 -- === END: 108153 ===
 
 -- === ENTRY: 111454 ===
--- generated: badd7678f607
+-- generated: 834f5cf21f15
 NS.RegisterNamedMob(111454, {
     name = "Bestrix",
     subtitle = "Aranasi",
@@ -1934,7 +1899,6 @@ NS.RegisterNamedMob(111454, {
         { "Status", "Killable" },
     },
     summary = [=[Bestrix is an aranasi located on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223101,
@@ -1968,7 +1932,7 @@ NS.RegisterNamedMob(111454, {
 -- === END: 111454 ===
 
 -- === ENTRY: 108133 ===
--- generated: d5de0901bea0
+-- generated: 92738de982d9
 NS.RegisterNamedMob(108133, {
     name = "Blacksail Salvor",
     subtitle = "Blacksail Crew",
@@ -1983,7 +1947,6 @@ NS.RegisterNamedMob(108133, {
     summary = [=[
         Blacksail Salvors are blood elves, humans, orcs, and goblins located in the Dead Man's Bay in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164561,
@@ -2013,7 +1976,7 @@ NS.RegisterNamedMob(108133, {
 -- === END: 108133 ===
 
 -- === ENTRY: 107327 ===
--- generated: 47e9f7c0faee
+-- generated: 5f5760ce420f
 NS.RegisterNamedMob(107327, {
     name = "Bilebrain",
     subtitle = "Wyrmtongue",
@@ -2029,7 +1992,6 @@ NS.RegisterNamedMob(107327, {
     summary = [=[
         Bilebrain is a wyrmtongue located in Trickster's Cut in Azsuna. He has an imp assistant, Ishpip, which roams around the outdoor area outside his tower.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219586,
@@ -2079,7 +2041,7 @@ NS.RegisterNamedMob(107327, {
 -- === END: 107327 ===
 
 -- === ENTRY: 106798 ===
--- generated: 9b1086969ec2
+-- generated: da8e30e99a3f
 NS.RegisterNamedMob(106798, {
     name = "Nora Blackfire",
     subtitle = "Human · Empyrean Society",
@@ -2094,7 +2056,6 @@ NS.RegisterNamedMob(106798, {
         { "Status", "Killable" },
     },
     summary = [=[Nora Blackfire is a human mage located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219506,
@@ -2117,7 +2078,7 @@ NS.RegisterNamedMob(106798, {
 -- === END: 106798 ===
 
 -- === ENTRY: 91194 ===
--- generated: 191c4b0a4149
+-- generated: f51e09aa0051
 NS.RegisterNamedMob(91194, {
     name = "Bitterbrine Raider",
     subtitle = "Gilgoblin · Bitterbrine",
@@ -2132,7 +2093,6 @@ NS.RegisterNamedMob(91194, {
         { "Location", "Azsuna" },
     },
     summary = [=[Bitterbrine Raiders are gilgoblins located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lethargic Toxin",
@@ -2177,7 +2137,7 @@ NS.RegisterNamedMob(106582, {
 -- === END: 106582 ===
 
 -- === ENTRY: 106636 ===
--- generated: 31684b9ef7a9
+-- generated: 0d01aee69b4e
 NS.RegisterNamedMob(106636, {
     name = "Marlan Blackfire",
     subtitle = "Human · Empyrean Society",
@@ -2194,7 +2154,6 @@ NS.RegisterNamedMob(106636, {
     summary = [=[
         Marlan Blackfire is a human mage located in Azsuna. Marlan evaluates the relics brought to him by others looking to join the Empyrean Society.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219341,
@@ -2217,7 +2176,7 @@ NS.RegisterNamedMob(106636, {
 -- === END: 106636 ===
 
 -- === ENTRY: 105175 ===
--- generated: 8c2fc4ed16b8
+-- generated: db925bff3ac3
 NS.RegisterNamedMob(105175, {
     name = "Blerg",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -2237,7 +2196,6 @@ NS.RegisterNamedMob(105175, {
 
         Later he also appears in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216847,
@@ -2269,7 +2227,7 @@ NS.RegisterNamedMob(105175, {
 -- === END: 105175 ===
 
 -- === ENTRY: 89283 ===
--- generated: bcfb0cab1541
+-- generated: 093574527a7d
 NS.RegisterNamedMob(89283, {
     name = "Bitterbrine Venomer",
     subtitle = "Gilgoblin · Bitterbrine",
@@ -2284,7 +2242,6 @@ NS.RegisterNamedMob(89283, {
         { "Status", "Killable" },
     },
     summary = [=[Bitterbrine Venomers are gilgoblins located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Spear",
@@ -2338,7 +2295,7 @@ NS.RegisterNamedMob(113804, {
 -- === END: 113804 ===
 
 -- === ENTRY: 108174 ===
--- generated: 92e6b1237581
+-- generated: b4af5f92afd1
 NS.RegisterNamedMob(108174, {
     name = "Bilgerat",
     subtitle = "Kobold · Blacksail Crew",
@@ -2353,7 +2310,6 @@ NS.RegisterNamedMob(108174, {
         { "Status", "Killable" },
     },
     summary = [=[Bilgerat is a kobold located in a cave in Dead Man's Bay in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219002,
@@ -2385,7 +2341,7 @@ NS.RegisterNamedMob(108174, {
 -- === END: 108174 ===
 
 -- === ENTRY: 110114 ===
--- generated: 871c0e9d1815
+-- generated: 85c0b071733a
 NS.RegisterNamedMob(110114, {
     name = "Bitterbrine Miner",
     subtitle = "Gilgoblin · Bitterbrine",
@@ -2402,7 +2358,6 @@ NS.RegisterNamedMob(110114, {
     summary = [=[
         Bitterbrine Miners are gilgoblins found at the Gleaming Leystone Outcropping at Mak'rana in Azsuna when Gleaming Leystone Outcropping (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140106,
@@ -2420,7 +2375,7 @@ NS.RegisterNamedMob(110114, {
 -- === END: 110114 ===
 
 -- === ENTRY: 89284 ===
--- generated: 778565c62672
+-- generated: e33cc8f6a3fb
 NS.RegisterNamedMob(89284, {
     name = "Bitterbrine Saltcaster",
     subtitle = "Gilgoblin · Bitterbrine",
@@ -2435,7 +2390,6 @@ NS.RegisterNamedMob(89284, {
         { "Status", "Killable" },
     },
     summary = [=[Bitterbrine Saltcasters are gilgoblins found at Mak'rana in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12550,
@@ -2485,7 +2439,7 @@ NS.RegisterNamedMob(89284, {
 -- === END: 89284 ===
 
 -- === ENTRY: 109331 ===
--- generated: 441970b4c9d1
+-- generated: 4d27eb91d7c4
 NS.RegisterNamedMob(109331, {
     name = "Calamir",
     subtitle = "Water elemental",
@@ -2498,7 +2452,6 @@ NS.RegisterNamedMob(109331, {
         { "Location", "Isle of the Watchers, Azsuna" },
     },
     summary = [=[Calamir is found on the western Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ancient Rage: Fire",
@@ -2602,7 +2555,7 @@ NS.RegisterNamedMob(109331, {
 -- === END: 109331 ===
 
 -- === ENTRY: 111487 ===
--- generated: 71774dc976a3
+-- generated: 8bc6f2bcf690
 NS.RegisterNamedMob(111487, {
     name = "Bloodthirsty Fox",
     subtitle = "Fox",
@@ -2618,7 +2571,6 @@ NS.RegisterNamedMob(111487, {
     summary = [=[
         Bloodthirsty Foxes are foxes located on Rhut'van Peak in Azsuna. They appear during Bloody Note (quest), where a pair are encroaching on a Gravely Wounded Soldier.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Evasion",
@@ -2655,7 +2607,7 @@ NS.RegisterNamedMob(102239, {
 -- === END: 102239 ===
 
 -- === ENTRY: 116217 ===
--- generated: 9d6a9862b001
+-- generated: b625c924808f
 NS.RegisterNamedMob(116217, {
     name = "Bound Soul",
     subtitle = "Night elf · Burning Legion",
@@ -2672,7 +2624,6 @@ NS.RegisterNamedMob(116217, {
     summary = [=[
         Bound Souls are night elf souls located at the Nor'Danil Wellspring in Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Touch of the Occult",
@@ -2701,7 +2652,7 @@ NS.RegisterNamedMob(116217, {
 -- === END: 116217 ===
 
 -- === ENTRY: 93714 ===
--- generated: 4454646c2c1a
+-- generated: 3abe2e2189e1
 NS.RegisterNamedMob(93714, {
     name = "Blog the Pale",
     subtitle = "Naga brute · Hatecoil",
@@ -2716,7 +2667,6 @@ NS.RegisterNamedMob(93714, {
         { "Status", "Killable" },
     },
     summary = [=[Blog the Pale is a naga brute located in Hatecoil Warcamp of Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182359,
@@ -2744,7 +2694,7 @@ NS.RegisterNamedMob(93714, {
 -- === END: 93714 ===
 
 -- === ENTRY: 90660 ===
--- generated: f9fd49e15e25
+-- generated: 06e23fb36440
 NS.RegisterNamedMob(90660, {
     name = "Burning Hellion",
     subtitle = "Imp · Burning Legion",
@@ -2760,7 +2710,6 @@ NS.RegisterNamedMob(90660, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Hellions are imps located in Azsuna, the Broken Shore, and Antoran Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185794,
@@ -2820,7 +2769,7 @@ NS.RegisterNamedMob(111492, {
 -- === END: 111492 ===
 
 -- === ENTRY: 108453 ===
--- generated: b5b03ccc34c6
+-- generated: fa295c3972d9
 NS.RegisterNamedMob(108453, {
     name = "Brilliant Familiar",
     subtitle = "Arcane elemental",
@@ -2834,7 +2783,6 @@ NS.RegisterNamedMob(108453, {
         { "Status", "Killable" },
     },
     summary = [=[Brilliant Familiars are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221405,
@@ -2880,7 +2828,7 @@ NS.RegisterNamedMob(115674, {
 -- === END: 115674 ===
 
 -- === ENTRY: 93237 ===
--- generated: 7b486b5a6f8b
+-- generated: 75c635955935
 NS.RegisterNamedMob(93237, {
     name = "Brimstone Destroyer",
     subtitle = "Infernal · Burning Legion",
@@ -2897,7 +2845,6 @@ NS.RegisterNamedMob(93237, {
     summary = [=[
         Brimstone Destroyers are infernals located in Val'sharah, Azsuna, Stormheim, Highmountain and Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205259,
@@ -2915,7 +2862,7 @@ NS.RegisterNamedMob(93237, {
 -- === END: 93237 ===
 
 -- === ENTRY: 107127 ===
--- generated: d4647a08d376
+-- generated: 10d95aa5566a
 NS.RegisterNamedMob(107127, {
     name = "Brawlgoth",
     subtitle = "Naga brute · Hatecoil",
@@ -2932,7 +2879,6 @@ NS.RegisterNamedMob(107127, {
     summary = [=[
         Brawlgoth is a rare naga brute located at the Ruins of Nar'thalas in Azsuna. He stands in front of the main building.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213856,
@@ -3048,7 +2994,7 @@ NS.RegisterNamedMob(113805, {
 -- === END: 113805 ===
 
 -- === ENTRY: 111766 ===
--- generated: 07a6f0b44b08
+-- generated: f9ee14d68e08
 NS.RegisterNamedMob(111766, {
     name = "Burning Fiend (Azsuna)",
     subtitle = "Imp · Burning Legion",
@@ -3066,7 +3012,6 @@ NS.RegisterNamedMob(111766, {
     summary = [=[
         Burning Fiends are imps located on the Isle of the Watchers in Azsuna. They also appear in the Ruined Sanctum during Legion Assaults of Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222572,
@@ -3095,7 +3040,7 @@ NS.RegisterNamedMob(111766, {
 -- === END: 111766 ===
 
 -- === ENTRY: 106630 ===
--- generated: 0b7145adff26
+-- generated: 6c16839afca6
 NS.RegisterNamedMob(106630, {
     name = "Burrowing Leyworm",
     subtitle = "Gyreworm",
@@ -3109,7 +3054,6 @@ NS.RegisterNamedMob(106630, {
         { "Status", "Killable" },
     },
     summary = [=[Burrowing Leyworms are gyreworms located in Leyhollow in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9591,
@@ -3136,7 +3080,7 @@ NS.RegisterNamedMob(106630, {
 -- === END: 106630 ===
 
 -- === ENTRY: 115666 ===
--- generated: bb3a6abbe34b
+-- generated: 46971f643193
 NS.RegisterNamedMob(115666, {
     name = "Bloodgazer Nest-Keeper",
     subtitle = "Falcosaur",
@@ -3150,7 +3094,6 @@ NS.RegisterNamedMob(115666, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodgazer Nest-Keepers are falcosaurs found at Alluvanon's Delta in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229904,
@@ -3173,7 +3116,7 @@ NS.RegisterNamedMob(115666, {
 -- === END: 115666 ===
 
 -- === ENTRY: 115670 ===
--- generated: 957eb80e1945
+-- generated: 05cb670a6bc7
 NS.RegisterNamedMob(115670, {
     name = "Bloodgazer Patriarch",
     subtitle = "Falcosaur",
@@ -3187,7 +3130,6 @@ NS.RegisterNamedMob(115670, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodgazer Patriarchs are falcosaurs found at Alluvanon's Delta in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229888,
@@ -3205,7 +3147,7 @@ NS.RegisterNamedMob(115670, {
 -- === END: 115670 ===
 
 -- === ENTRY: 107172 ===
--- generated: dc3cfbf72c8b
+-- generated: eadc8d8422e7
 NS.RegisterNamedMob(107172, {
     name = "Bloodstained Ritualist",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -3220,7 +3162,6 @@ NS.RegisterNamedMob(107172, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodstained Ritualists are man'ari eredar found at the Altar of End Times in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254256,
@@ -3248,7 +3189,7 @@ NS.RegisterNamedMob(107172, {
 -- === END: 107172 ===
 
 -- === ENTRY: 111889 ===
--- generated: 6bffa300ac3f
+-- generated: d6e16f0ab281
 NS.RegisterNamedMob(111889, {
     name = "Brimstone Wrathguard",
     subtitle = "Wrathguard · Burning Legion",
@@ -3263,7 +3204,6 @@ NS.RegisterNamedMob(111889, {
         { "Status", "Killable" },
     },
     summary = [=[Brimstone Wrathguard are wrathguard found on the Isle of the Watchers in Azsuna. They drop no loot.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222906,
@@ -3309,7 +3249,7 @@ NS.RegisterNamedMob(107108, {
 -- === END: 107108 ===
 
 -- === ENTRY: 116664 ===
--- generated: abd445511ec9
+-- generated: 1689b8f9f6b0
 NS.RegisterNamedMob(116664, {
     name = "Corrupted Brute",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -3324,7 +3264,6 @@ NS.RegisterNamedMob(116664, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Brutes are mo'arg brutes located in Azsuna during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hateful Smash",
@@ -3373,7 +3312,7 @@ NS.RegisterNamedMob(108255, {
 -- === END: 108255 ===
 
 -- === ENTRY: 89386 ===
--- generated: ccc8fef78fb6
+-- generated: d0bf88e81327
 NS.RegisterNamedMob(89386, {
     name = "Cliffwing Hippogryph",
     subtitle = "Hippogryph",
@@ -3389,7 +3328,6 @@ NS.RegisterNamedMob(89386, {
     summary = [=[
         Cliffwing Hippogryphs are large blue-yellow hippogryphs which dwell throughout Azsuna. Most are found flying in the sky, while others are tending to their foals. They sometimes brawl with the bears of the Llothien Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eye Peck",
@@ -3408,7 +3346,7 @@ NS.RegisterNamedMob(89386, {
 -- === END: 89386 ===
 
 -- === ENTRY: 118893 ===
--- generated: 29c3e2fac059
+-- generated: e72415f8b14f
 NS.RegisterNamedMob(118893, {
     name = "Corrupted Prowler",
     subtitle = "Owlcat",
@@ -3422,7 +3360,6 @@ NS.RegisterNamedMob(118893, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Prowlers are owlcats located in Azsuna during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screech",
@@ -3435,7 +3372,7 @@ NS.RegisterNamedMob(118893, {
 -- === END: 118893 ===
 
 -- === ENTRY: 107667 ===
--- generated: ec2c510c86cb
+-- generated: f8c240788d39
 NS.RegisterNamedMob(107667, {
     name = "Crimson Rockshell",
     subtitle = "Deepsea crab",
@@ -3452,7 +3389,6 @@ NS.RegisterNamedMob(107667, {
     summary = [=[
         Crimson Rockshells are deepsea crabs located on the coasts of Stormheim, Azsuna, and the Eye of Azshara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214053,
@@ -3490,7 +3426,7 @@ NS.RegisterNamedMob(113799, {
 -- === END: 113799 ===
 
 -- === ENTRY: 121055 ===
--- generated: d7c7847463e2
+-- generated: 36a60247a9a4
 NS.RegisterNamedMob(121055, {
     name = "Cragtalon Hag",
     subtitle = "Harpy · Cragtalon",
@@ -3506,7 +3442,6 @@ NS.RegisterNamedMob(121055, {
     summary = [=[
         Cragtalon Hags are harpies located at Rhut'van Peak in Azsuna during the quest You Can't Take the Sky from Me. They are transformed by Infazzar the Shade into Feltalon Hags.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Corruption",
@@ -3531,7 +3466,7 @@ NS.RegisterNamedMob(121055, {
 -- === END: 121055 ===
 
 -- === ENTRY: 121054 ===
--- generated: 340266ce2ba7
+-- generated: e8f9967049ab
 NS.RegisterNamedMob(121054, {
     name = "Cragtalon Ripper",
     subtitle = "Harpy · Cragtalon",
@@ -3547,7 +3482,6 @@ NS.RegisterNamedMob(121054, {
     summary = [=[
         Cragtalon Rippers are harpies located at Rhut'van Peak in Azsuna during the quest You Can't Take the Sky from Me. They are transformed by Infazzar the Shade into Feltalon Rippers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Corruption",
@@ -3574,7 +3508,7 @@ NS.RegisterNamedMob(121054, {
 -- === END: 121054 ===
 
 -- === ENTRY: 89097 ===
--- generated: 554aefc52c3d
+-- generated: 4c3d7dd4ed0f
 NS.RegisterNamedMob(89097, {
     name = "Cove Skrog",
     subtitle = "Sea giant",
@@ -3588,7 +3522,6 @@ NS.RegisterNamedMob(89097, {
         { "Status", "Killable" },
     },
     summary = [=[Cove Skrogs are sea giants located in Oceanus Cove in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182670,
@@ -3632,7 +3565,7 @@ NS.RegisterNamedMob(89097, {
 -- === END: 89097 ===
 
 -- === ENTRY: 115883 ===
--- generated: b7a4177dc961
+-- generated: 3c31148b94e8
 NS.RegisterNamedMob(115883, {
     name = "Corrine",
     subtitle = "Cult of the Green Flame, Burning Legion",
@@ -3648,7 +3581,6 @@ NS.RegisterNamedMob(115883, {
     summary = [=[
         Corrine is a dreadlord disguising as a female human Corrine the Devout, leader of the Cult of the Green Flame who tried to steal the powers of Kanrethad Ebonlocke. Upon being killed by the Netherlord, Corrine's true form as Corrine the Deceiver is revealed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240410,
@@ -3678,7 +3610,7 @@ NS.RegisterNamedMob(115883, {
 -- === END: 115883 ===
 
 -- === ENTRY: 108212 ===
--- generated: 972209171604
+-- generated: ca7db8730448
 NS.RegisterNamedMob(108212, {
     name = "Second Mate Cilieth",
     subtitle = "Night elf · Blacksail Crew",
@@ -3693,7 +3625,6 @@ NS.RegisterNamedMob(108212, {
         { "Status", "Killable" },
     },
     summary = [=[Second Mate Cilieth is a night elf located in a cave in Dead Man's Bay in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164324,
@@ -3757,7 +3688,7 @@ NS.RegisterNamedMob(89380, {
 -- === END: 89380 ===
 
 -- === ENTRY: 111674 ===
--- generated: 63624bf0d4b9
+-- generated: 1dd248ae0235
 NS.RegisterNamedMob(111674, {
     name = "Cinderwing",
     subtitle = "Felbat · Burning Legion",
@@ -3772,7 +3703,6 @@ NS.RegisterNamedMob(111674, {
         { "Status", "Killable" },
     },
     summary = [=[Cinderwing is a felbat located on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cinderwing's Gaze",
@@ -3840,7 +3770,7 @@ NS.RegisterNamedMob(113803, {
 -- === END: 113803 ===
 
 -- === ENTRY: 107323 ===
--- generated: 29bde17cebe7
+-- generated: 22afbf6c0d28
 NS.RegisterNamedMob(107323, {
     name = "Chattering Devil",
     subtitle = "Imp · Burning Legion",
@@ -3855,7 +3785,6 @@ NS.RegisterNamedMob(107323, {
         { "Status", "Killable" },
     },
     summary = [=[Chattering Devils are imps located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203368,
@@ -3915,7 +3844,7 @@ NS.RegisterNamedMob(111376, {
 -- === END: 111376 ===
 
 -- === ENTRY: 92447 ===
--- generated: dd00b4d00908
+-- generated: 2937d82c52b5
 NS.RegisterNamedMob(92447, {
     name = "Chaos Spawn",
     subtitle = "Imp · Burning Legion",
@@ -3930,7 +3859,6 @@ NS.RegisterNamedMob(92447, {
         { "Status", "Killable" },
     },
     summary = [=[Chaos Spawns are imps found at the Felblaze Ingress in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182096,
@@ -3969,7 +3897,7 @@ NS.RegisterNamedMob(92447, {
 -- === END: 92447 ===
 
 -- === ENTRY: 112008 ===
--- generated: 93b5edfb670b
+-- generated: 8605dfcedaa6
 NS.RegisterNamedMob(112008, {
     name = "Cliffdweller Fox",
     subtitle = "Fox",
@@ -3985,7 +3913,6 @@ NS.RegisterNamedMob(112008, {
     summary = [=[
         Cliffdweller Foxes are foxes found immediately south of the Watchers' Aerie on the Isle of the Watchers in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -4004,7 +3931,7 @@ NS.RegisterNamedMob(112008, {
 -- === END: 112008 ===
 
 -- === ENTRY: 115031 ===
--- generated: 5653a3f02acc
+-- generated: 745c066fa7a9
 NS.RegisterNamedMob(115031, {
     name = "Cursed Rigger",
     subtitle = "Kvaldir · Helarjar",
@@ -4019,7 +3946,6 @@ NS.RegisterNamedMob(115031, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Riggers are kvaldir located at Grey Shoals in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Foul Slash",
@@ -4054,7 +3980,7 @@ NS.RegisterNamedMob(115031, {
 -- === END: 115031 ===
 
 -- === ENTRY: 112637 ===
--- generated: 682b3804ecab
+-- generated: d183e6fc2758
 NS.RegisterNamedMob(112637, {
     name = "Devious Sunrunner",
     subtitle = "Unicorn",
@@ -4068,7 +3994,6 @@ NS.RegisterNamedMob(112637, {
         { "Status", "Killable" },
     },
     summary = [=[The Devious Sunrunner is one of the Treacherous Stallions located atop El'dranil Peak in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aura of Shimmering Heat",
@@ -4099,7 +4024,7 @@ NS.RegisterNamedMob(112637, {
 -- === END: 112637 ===
 
 -- === ENTRY: 90648 ===
--- generated: 151e9c7b70ce
+-- generated: 18962b6e7213
 NS.RegisterNamedMob(90648, {
     name = "Deathly Vintage",
     subtitle = "Ooze",
@@ -4113,7 +4038,6 @@ NS.RegisterNamedMob(90648, {
         { "Status", "Killable" },
     },
     summary = [=[Deathly Vintages are oozelings located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182794,
@@ -4131,7 +4055,7 @@ NS.RegisterNamedMob(90648, {
 -- === END: 90648 ===
 
 -- === ENTRY: 109702 ===
--- generated: c33483a9c9d4
+-- generated: ac19aee065ac
 NS.RegisterNamedMob(109702, {
     name = "Deepclaw",
     subtitle = "Deepsea crab",
@@ -4145,7 +4069,6 @@ NS.RegisterNamedMob(109702, {
         { "Status", "Killable" },
     },
     summary = [=[Deepclaw is a deepsea crab located in the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219182,
@@ -4207,7 +4130,7 @@ NS.RegisterNamedMob(90402, {
 -- === END: 90402 ===
 
 -- === ENTRY: 90057 ===
--- generated: 7db3d0649914
+-- generated: b3fa0f386c8b
 NS.RegisterNamedMob(90057, {
     name = "Daggerbeak",
     subtitle = "Hippogryph",
@@ -4221,7 +4144,6 @@ NS.RegisterNamedMob(90057, {
         { "Status", "Killable" },
     },
     summary = [=[Daggerbeak is a hippogryph located in the Llothien Highlands in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186303,
@@ -4258,7 +4180,7 @@ NS.RegisterNamedMob(90057, {
 -- === END: 90057 ===
 
 -- === ENTRY: 121045 ===
--- generated: c77c1b1ef0a4
+-- generated: a3e880200a61
 NS.RegisterNamedMob(121045, {
     name = "Doomflame Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -4275,7 +4197,6 @@ NS.RegisterNamedMob(121045, {
     summary = [=[
         Doomflame Infernals are infernals located in Highmountain, Val'sharah, and Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Abyssal Smash",
@@ -4294,7 +4215,7 @@ NS.RegisterNamedMob(121045, {
 -- === END: 121045 ===
 
 -- === ENTRY: 117743 ===
--- generated: 1c082a69dfe3
+-- generated: c28853315827
 NS.RegisterNamedMob(117743, {
     name = "Cursed Servant",
     subtitle = "Inquisitor · Burning Legion",
@@ -4312,7 +4233,6 @@ NS.RegisterNamedMob(117743, {
     summary = [=[
         Cursed Servants are inquisitors found in Azsuna and Stormheim during Legion Assaults when Presence of Power and Their Eyes Are Upon Us are up respectively.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238584,
@@ -4352,7 +4272,7 @@ NS.RegisterNamedMob(107027, {
 -- === END: 107027 ===
 
 -- === ENTRY: 100345 ===
--- generated: b970a29f6221
+-- generated: d088d843e7a4
 NS.RegisterNamedMob(100345, {
     name = "Damaged Construct (Suramar)",
     subtitle = "Arcane golem",
@@ -4365,7 +4285,6 @@ NS.RegisterNamedMob(100345, {
         { "Location", "Azsuna" },
     },
     summary = [=[Damaged Constructs are arcane golems located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181477,
@@ -4392,7 +4311,7 @@ NS.RegisterNamedMob(100345, {
 -- === END: 100345 ===
 
 -- === ENTRY: 111756 ===
--- generated: ebecb972b620
+-- generated: 8890729b0028
 NS.RegisterNamedMob(111756, {
     name = "Debilitating Eye",
     subtitle = "Guardian eye · Burning Legion",
@@ -4411,7 +4330,6 @@ NS.RegisterNamedMob(111756, {
 
         Dread Auditors on the Dreadex above the Broken Shore is accompanied by them. They are also summoned by Inquisitor Chillbane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222526,
@@ -4429,7 +4347,7 @@ NS.RegisterNamedMob(111756, {
 -- === END: 111756 ===
 
 -- === ENTRY: devoted_occultist ===
--- generated: d99d815d5796
+-- generated: fa5c906eeb4d
 NS.RegisterNamedMob("devoted_occultist", {
     name = "Devoted Occultist",
     subtitle = "Cult of the Green Flame",
@@ -4442,7 +4360,6 @@ NS.RegisterNamedMob("devoted_occultist", {
         { "Status", "Killable" },
     },
     summary = [=[Devoted Occultists are warlocks located in Felfire Cavern in Azsuna and on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -4494,7 +4411,7 @@ NS.RegisterNamedMob("devoted_occultist", {
 -- === END: devoted_occultist ===
 
 -- === ENTRY: 103975 ===
--- generated: ac313ccacee4
+-- generated: 639dc03d8eef
 NS.RegisterNamedMob(103975, {
     name = "Jade Darkhaven",
     subtitle = "Night elf · Felsworn",
@@ -4509,7 +4426,6 @@ NS.RegisterNamedMob(103975, {
         { "Status", "Killable" },
     },
     summary = [=[Jade Darkhaven is a night elf located in a tower on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222676,
@@ -4542,7 +4458,7 @@ NS.RegisterNamedMob(103975, {
 -- === END: 103975 ===
 
 -- === ENTRY: 120964 ===
--- generated: 627036b80bd0
+-- generated: 0ee9ac56212e
 NS.RegisterNamedMob(120964, {
     name = "Doomblade Overseer",
     subtitle = "Doomguard · Burning Legion",
@@ -4559,7 +4475,6 @@ NS.RegisterNamedMob(120964, {
     summary = [=[
         Doomblade Overseers are doomguard found in Azsuna, Stormheim, and Val'sharah during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239513,
@@ -4580,7 +4495,7 @@ NS.RegisterNamedMob(120964, {
 -- === END: 120964 ===
 
 -- === ENTRY: 111508 ===
--- generated: b3faffed9e37
+-- generated: 21eb48b458cf
 NS.RegisterNamedMob(111508, {
     name = "Darkfire Felwing",
     subtitle = "Felbat · Burning Legion",
@@ -4596,7 +4511,6 @@ NS.RegisterNamedMob(111508, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfire Felwings are felbats located on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222473,
@@ -4621,7 +4535,7 @@ NS.RegisterNamedMob(111508, {
 -- === END: 111508 ===
 
 -- === ENTRY: 102256 ===
--- generated: fb41913c247e
+-- generated: ea5c8d6b95eb
 NS.RegisterNamedMob(102256, {
     name = "First Mate DeGauza",
     subtitle = "Skeletal orc · Dread Fleet",
@@ -4639,7 +4553,6 @@ NS.RegisterNamedMob(102256, {
     summary = [=[
         First Mate DeGauza is a skeleton located on the Horizon's Edge in Dead Man's Bay and at the courtyard of the Temple of A Thousand Lights holding Lord Brinebeard captured during The Dreadblades (quest). When Lord Brinebeard is released to attack the Shadow of the Uncrowned, the giant kills DeGauza.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208007,
@@ -4687,7 +4600,7 @@ NS.RegisterNamedMob(119865, {
 -- === END: 119865 ===
 
 -- === ENTRY: 89391 ===
--- generated: 2f7f065fa423
+-- generated: 1775fd938f5d
 NS.RegisterNamedMob(89391, {
     name = "Cursefeather Owl",
     subtitle = "Owl",
@@ -4700,7 +4613,6 @@ NS.RegisterNamedMob(89391, {
         { "Location", "Azsuna" },
     },
     summary = [=[Cursefeather Owls are owls located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Talon Rake",
@@ -4713,7 +4625,7 @@ NS.RegisterNamedMob(89391, {
 -- === END: 89391 ===
 
 -- === ENTRY: 117739 ===
--- generated: f3c346e0e315
+-- generated: 5944abefe42c
 NS.RegisterNamedMob(117739, {
     name = "Darksworn Ritualist",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -4730,7 +4642,6 @@ NS.RegisterNamedMob(117739, {
     summary = [=[
         Darksworn Ritualists are man'ari eredar found at the Temple of a Thousand Lights in Azsuna during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238591,
@@ -4749,7 +4660,7 @@ NS.RegisterNamedMob(117739, {
 -- === END: 117739 ===
 
 -- === ENTRY: dread_crewman ===
--- generated: bdc25b14e593
+-- generated: 4c884731cb10
 NS.RegisterNamedMob("dread_crewman", {
     name = "Dread Crewman",
     subtitle = "Dread Fleet",
@@ -4762,7 +4673,6 @@ NS.RegisterNamedMob("dread_crewman", {
         { "Status", "Killable" },
     },
     summary = [=[Dread Crewmen are skeletal orcs and deceased humans located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Leaping Cleave",
@@ -4788,7 +4698,7 @@ NS.RegisterNamedMob("dread_crewman", {
 -- === END: dread_crewman ===
 
 -- === ENTRY: 116282 ===
--- generated: 80d4ac23545a
+-- generated: 91ce36fe40cc
 NS.RegisterNamedMob(116282, {
     name = "Doomsworn Sorcerer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -4805,7 +4715,6 @@ NS.RegisterNamedMob(116282, {
     summary = [=[
         Doomsworn Sorcerers are man'ari eredar located at the Nor'Danil Wellspring of Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -4859,7 +4768,7 @@ NS.RegisterNamedMob(92630, {
 -- === END: 92630 ===
 
 -- === ENTRY: dread_harpooner ===
--- generated: a8292d673edb
+-- generated: 5b14731eca12
 NS.RegisterNamedMob("dread_harpooner", {
     name = "Dread Harpooner",
     subtitle = "Dread Fleet",
@@ -4872,7 +4781,6 @@ NS.RegisterNamedMob("dread_harpooner", {
         { "Status", "Killable" },
     },
     summary = [=[Dread Harpooners are skeletal orcs and deceased orcs located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Phantom Lance",
@@ -4898,7 +4806,7 @@ NS.RegisterNamedMob("dread_harpooner", {
 -- === END: dread_harpooner ===
 
 -- === ENTRY: 116281 ===
--- generated: 0282bc6be207
+-- generated: 36834f43326d
 NS.RegisterNamedMob(116281, {
     name = "Doomsworn Harbinger",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -4916,7 +4824,6 @@ NS.RegisterNamedMob(116281, {
     summary = [=[
         Doomsworn Harbingers are man'ari eredar located in Nor'Danil Wellspring in Azsuna and Val'sharah during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Defiled Consecration",
@@ -4950,7 +4857,7 @@ NS.RegisterNamedMob(116281, {
 -- === END: 116281 ===
 
 -- === ENTRY: 116433 ===
--- generated: 129cb1359714
+-- generated: a5b066ab0820
 NS.RegisterNamedMob(116433, {
     name = "Dreadflame Magus",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -4965,7 +4872,6 @@ NS.RegisterNamedMob(116433, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadflame Magi are eredar located in the Ruined Sanctum of Azsuna during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238984,
@@ -5031,7 +4937,7 @@ NS.RegisterNamedMob(102191, {
 -- === END: 102191 ===
 
 -- === ENTRY: 102305 ===
--- generated: fc5fb46eab7f
+-- generated: bd5b4facf16c
 NS.RegisterNamedMob(102305, {
     name = "Dreadguard (skeleton)",
     subtitle = "Skeletal orc · Dread Fleet",
@@ -5046,7 +4952,6 @@ NS.RegisterNamedMob(102305, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadguards are skeletal orcs located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bone Shield",
@@ -5115,7 +5020,7 @@ NS.RegisterNamedMob(102192, {
 -- === END: 102192 ===
 
 -- === ENTRY: 89891 ===
--- generated: 8c2246660dd9
+-- generated: 966e8d576122
 NS.RegisterNamedMob(89891, {
     name = "Dragon Turtle (Azsuna)",
     subtitle = "Dragon turtle",
@@ -5131,7 +5036,6 @@ NS.RegisterNamedMob(89891, {
     summary = [=[
         Dragon Turtles are dragon turtles located in Hatecoil Warcamp in Azsuna. Some of them accompany the Hatecoil naga while others were killed by their enslaved Salteye murlocs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -5159,7 +5063,7 @@ NS.RegisterNamedMob(89891, {
 -- === END: 89891 ===
 
 -- === ENTRY: 102252 ===
--- generated: 568c211026a2
+-- generated: 3e24539a296d
 NS.RegisterNamedMob(102252, {
     name = "Dread Lookout",
     subtitle = "Dread Fleet",
@@ -5173,7 +5077,6 @@ NS.RegisterNamedMob(102252, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Lookouts are skeletal orcs and deceased humans located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201785,
@@ -5187,7 +5090,7 @@ NS.RegisterNamedMob(102252, {
 -- === END: 102252 ===
 
 -- === ENTRY: 102298 ===
--- generated: ca5295b05782
+-- generated: b2888adc5fbe
 NS.RegisterNamedMob(102298, {
     name = "Dread Squallshaper",
     subtitle = "Skeletal orc · Dread Fleet",
@@ -5204,7 +5107,6 @@ NS.RegisterNamedMob(102298, {
     summary = [=[
         Dread Squallshapers are skeletal orcs located in the Temple of a Thousand Lights in Azsuna. Four of them maintain the Raging Current.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208094,
@@ -5229,7 +5131,7 @@ NS.RegisterNamedMob(102298, {
 -- === END: 102298 ===
 
 -- === ENTRY: 117063 ===
--- generated: c6d76b8cf7e1
+-- generated: 06cbdf610c4f
 NS.RegisterNamedMob(117063, {
     name = "Dreadflame Corruptor",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -5247,7 +5149,6 @@ NS.RegisterNamedMob(117063, {
     summary = [=[
         Dreadflame Corruptors are man'ari eredar found in Azsuna and Stormheim during the Legion Assaults when On Unhallowed Grounds and An Invasion of... Murlocs? are up respectively.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -5301,7 +5202,7 @@ NS.RegisterNamedMob(117063, {
 -- === END: 117063 ===
 
 -- === ENTRY: 119466 ===
--- generated: 8bb6f9da88d7
+-- generated: 3b529fe314b9
 NS.RegisterNamedMob(119466, {
     name = "Dread Captor",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -5316,7 +5217,6 @@ NS.RegisterNamedMob(119466, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Captors are jailers located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Manacles",
@@ -5359,7 +5259,7 @@ NS.RegisterNamedMob(119466, {
 -- === END: 119466 ===
 
 -- === ENTRY: 116428 ===
--- generated: e7479108fb4a
+-- generated: 6eaca3bff8f2
 NS.RegisterNamedMob(116428, {
     name = "Dreadflame Champion",
     subtitle = "Wrathguard · Burning Legion",
@@ -5376,7 +5276,6 @@ NS.RegisterNamedMob(116428, {
     summary = [=[
         Dreadflame Champions are wrathguard located in the Ruined Sanctum in Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dread Blades",
@@ -5437,7 +5336,7 @@ NS.RegisterNamedMob(119819, {
 -- === END: 119819 ===
 
 -- === ENTRY: 246711 ===
--- generated: e8c497103c8d
+-- generated: 7dd31ac84d07
 NS.RegisterNamedMob(246711, {
     name = "Doomguard Challenger",
     subtitle = "Doomguard",
@@ -5453,7 +5352,6 @@ NS.RegisterNamedMob(246711, {
     summary = [=[
         Doomguard Challengers are doomguard summoned by Timewarped Obelisks with the Offering of the Challenger in during WoW Remix: Legion. Each one spawns with a different set of abilities. Some spawn as , others as .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221246,
@@ -5490,7 +5388,7 @@ NS.RegisterNamedMob(246711, {
 -- === END: 246711 ===
 
 -- === ENTRY: 120853 ===
--- generated: 367badb57072
+-- generated: 57cfe0e09277
 NS.RegisterNamedMob(120853, {
     name = "Doomsworn Chaosweaver",
     subtitle = "Burning Legion",
@@ -5505,7 +5403,6 @@ NS.RegisterNamedMob(120853, {
     summary = [=[
         Doomsworn Chaosweavers are man'ari eredar found in Azsuna, Highmountain, and Val'sharah during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238984,
@@ -5524,7 +5421,7 @@ NS.RegisterNamedMob(120853, {
 -- === END: 120853 ===
 
 -- === ENTRY: 91308 ===
--- generated: 9bc52c8031fb
+-- generated: f82219e4250c
 NS.RegisterNamedMob(91308, {
     name = "Equine Sunrunner",
     subtitle = "Unicorn",
@@ -5538,7 +5435,6 @@ NS.RegisterNamedMob(91308, {
         { "Status", "Killable" },
     },
     summary = [=[Equine Sunrunners are unicorns located throughout Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -5634,7 +5530,7 @@ NS.RegisterNamedMob(90661, {
 -- === END: 90661 ===
 
 -- === ENTRY: 106356 ===
--- generated: 8ad0ab90ef77
+-- generated: c72a38f03008
 NS.RegisterNamedMob(106356, {
     name = "Empyrean Conjuror",
     subtitle = "Empyrean Society",
@@ -5649,7 +5545,6 @@ NS.RegisterNamedMob(106356, {
     summary = [=[
         Empyrean Conjurors are humans, blood elves, and gnomes located in the Empyrean Society Enclave in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219336,
@@ -5693,7 +5588,7 @@ NS.RegisterNamedMob(106356, {
 -- === END: 106356 ===
 
 -- === ENTRY: 106514 ===
--- generated: 190a09896882
+-- generated: 41b4f119c51c
 NS.RegisterNamedMob(106514, {
     name = "Empyrean Disciple",
     subtitle = "Human · Empyrean Society",
@@ -5708,7 +5603,6 @@ NS.RegisterNamedMob(106514, {
         { "Status", "Killable" },
     },
     summary = [=[Empyrean Disciples are humans located in the Empyrean Society Enclave in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217210,
@@ -5767,7 +5661,7 @@ NS.RegisterNamedMob(98389, {
 -- === END: 98389 ===
 
 -- === ENTRY: 107267 ===
--- generated: 97c0ef98ad45
+-- generated: 5aa3f699e26c
 NS.RegisterNamedMob(107267, {
     name = "Eredar Navigator",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -5782,7 +5676,6 @@ NS.RegisterNamedMob(107267, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Navigators are man'ari eredar located in the Soulrender in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180395,
@@ -5810,7 +5703,7 @@ NS.RegisterNamedMob(107267, {
 -- === END: 107267 ===
 
 -- === ENTRY: 107251 ===
--- generated: 921857ee8412
+-- generated: f862d6790d93
 NS.RegisterNamedMob(107251, {
     name = "Fathom-Commander Eksis",
     subtitle = "Naga · Hatecoil",
@@ -5829,7 +5722,6 @@ NS.RegisterNamedMob(107251, {
 
         He is a commander responsible for slaying many of the night elves before retreating into shadows and commanding his naga troops from the cave. He is attacked and killed by a class order leader and Alynblaze.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Serpent Charge",
@@ -5846,7 +5738,7 @@ NS.RegisterNamedMob(107251, {
 -- === END: 107251 ===
 
 -- === ENTRY: 106516 ===
--- generated: 33c8efad325c
+-- generated: 7677013bb01d
 NS.RegisterNamedMob(106516, {
     name = "Empyrean Astrologer",
     subtitle = "Empyrean Society",
@@ -5861,7 +5753,6 @@ NS.RegisterNamedMob(106516, {
     summary = [=[
         Empyrean Astrologers are humans, blood elves, and goblins located in the Empyrean Society Enclave in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219336,
@@ -5982,7 +5873,7 @@ NS.RegisterNamedMob(91758, {
 -- === END: 91758 ===
 
 -- === ENTRY: 106511 ===
--- generated: 0ac7eb13163e
+-- generated: 9a5b1ccacf79
 NS.RegisterNamedMob(106511, {
     name = "Empyrean Water Elemental",
     subtitle = "Unbound water elemental · Empyrean Society",
@@ -5997,7 +5888,6 @@ NS.RegisterNamedMob(106511, {
         { "Status", "Killable" },
     },
     summary = [=[Empyrean Water Elementals are unbound water elementals located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83669,
@@ -6011,7 +5901,7 @@ NS.RegisterNamedMob(106511, {
 -- === END: 106511 ===
 
 -- === ENTRY: 117649 ===
--- generated: a8e05d335538
+-- generated: af6a10af4cdd
 NS.RegisterNamedMob(117649, {
     name = "Dreadsworn Annihilator",
     subtitle = "Fel lord · Burning Legion",
@@ -6029,7 +5919,6 @@ NS.RegisterNamedMob(117649, {
     summary = [=[
         Dreadsworn Annihilators are fel lords found in Azsuna and Stormheim during Legion Assaults when Presence of Power and Their Eyes Are Upon Us are up respectively.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187341,
@@ -6078,7 +5967,7 @@ NS.RegisterNamedMob(87368, {
 -- === END: 87368 ===
 
 -- === ENTRY: 107743 ===
--- generated: 1172169008bb
+-- generated: 6221ffeb9008
 NS.RegisterNamedMob(107743, {
     name = "Eredar Enforcer",
     subtitle = "Man'ari eredar",
@@ -6093,7 +5982,6 @@ NS.RegisterNamedMob(107743, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Enforcers are man'ari eredar located in Faronaar in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Defiled Consecration",
@@ -6118,7 +6006,7 @@ NS.RegisterNamedMob(107743, {
 -- === END: 107743 ===
 
 -- === ENTRY: drozek ===
--- generated: b44a5b6df51a
+-- generated: 0711d58166a7
 NS.RegisterNamedMob("drozek", {
     name = "Dro'zek",
     subtitle = "Doomguard · Burning Legion",
@@ -6137,7 +6025,6 @@ NS.RegisterNamedMob("drozek", {
 
         He can be summoned in the Fel Hammer. He also appears during the Legion Assaults of Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221186,
@@ -6194,7 +6081,7 @@ NS.RegisterNamedMob("drozek", {
 -- === END: drozek ===
 
 -- === ENTRY: 92450 ===
--- generated: 48112a98cc3b
+-- generated: 80e8a9c74ff2
 NS.RegisterNamedMob(92450, {
     name = "Eredar Riftweaver",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -6210,7 +6097,6 @@ NS.RegisterNamedMob(92450, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Riftweavers are man'ari eredar located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chaos Bolt",
@@ -6253,7 +6139,7 @@ NS.RegisterNamedMob(92450, {
 -- === END: 92450 ===
 
 -- === ENTRY: 120692 ===
--- generated: edbfb60a0064
+-- generated: 11687d91f4c6
 NS.RegisterNamedMob(120692, {
     name = "Eredar Doomchanter",
     subtitle = "Burning Legion",
@@ -6266,7 +6152,6 @@ NS.RegisterNamedMob(120692, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Doomchanters are man'ari eredar found on the Broken Isles during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238591,
@@ -6285,7 +6170,7 @@ NS.RegisterNamedMob(120692, {
 -- === END: 120692 ===
 
 -- === ENTRY: 107331 ===
--- generated: f0a67bc68cca
+-- generated: 778892fb0d0f
 NS.RegisterNamedMob(107331, {
     name = "Eredar Souleater",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -6302,7 +6187,6 @@ NS.RegisterNamedMob(107331, {
     summary = [=[
         Eredar Souleaters are man'ari eredar found standing around an Unpowered Greater Portal at the Altar of End Times in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202833,
@@ -6349,7 +6233,7 @@ NS.RegisterNamedMob(111697, {
 -- === END: 111697 ===
 
 -- === ENTRY: 120078 ===
--- generated: 32b0f0187119
+-- generated: ee286bea76df
 NS.RegisterNamedMob(120078, {
     name = "Felcrawler Broodmother",
     subtitle = "Aranasi",
@@ -6363,7 +6247,6 @@ NS.RegisterNamedMob(120078, {
         { "Status", "Killable" },
     },
     summary = [=[Felcrawler Broodmothers are Aranasi located in Azsuna during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -6382,7 +6265,7 @@ NS.RegisterNamedMob(120078, {
 -- === END: 120078 ===
 
 -- === ENTRY: 120074 ===
--- generated: 47a2c85fea46
+-- generated: 90ff794bfc9f
 NS.RegisterNamedMob(120074, {
     name = "Felcrawler Chaosweaver",
     subtitle = "Aranasi",
@@ -6396,7 +6279,6 @@ NS.RegisterNamedMob(120074, {
         { "Status", "Killable" },
     },
     summary = [=[Felcrawler Chaosweavers are aranasi located in Azsuna during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190616,
@@ -6470,7 +6352,7 @@ NS.RegisterNamedMob(120024, {
 -- === END: 120024 ===
 
 -- === ENTRY: 120071 ===
--- generated: d7d3e3391e18
+-- generated: 1c0b6bc4f455
 NS.RegisterNamedMob(120071, {
     name = "Felcrawler Dreadfang",
     subtitle = "Aranasi spiderling",
@@ -6484,7 +6366,6 @@ NS.RegisterNamedMob(120071, {
         { "Status", "Killable" },
     },
     summary = [=[Felcrawler Dreadfangs are aranasi spiderlings located in Azsuna during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -6533,7 +6414,7 @@ NS.RegisterNamedMob(89056, {
 -- === END: 89056 ===
 
 -- === ENTRY: 105167 ===
--- generated: 75dd5f514558
+-- generated: 9b0d4c2db73d
 NS.RegisterNamedMob(105167, {
     name = "Imp Mother Fecunda",
     subtitle = "Imp mother · Burning Legion",
@@ -6553,7 +6434,6 @@ NS.RegisterNamedMob(105167, {
 
         Later she appeared in Azsuna and again at the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185777,
@@ -6586,7 +6466,7 @@ NS.RegisterNamedMob(105167, {
 -- === END: 105167 ===
 
 -- === ENTRY: 120535 ===
--- generated: f22f6dda1ef6
+-- generated: 5731fddf9c1a
 NS.RegisterNamedMob(120535, {
     name = "Felblaze Imp (Legion Assaults)",
     subtitle = "Imp",
@@ -6602,7 +6482,6 @@ NS.RegisterNamedMob(120535, {
     summary = [=[
         Felblaze Imps are imps located in Azsuna, Val'sharah, Highmountain, and Stormheim during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203368,
@@ -6616,7 +6495,7 @@ NS.RegisterNamedMob(120535, {
 -- === END: 120535 ===
 
 -- === ENTRY: 106920 ===
--- generated: 5a467e7b0f59
+-- generated: fc3b0f0ed04f
 NS.RegisterNamedMob(106920, {
     name = "Feathered Prowler",
     subtitle = "Owlcat",
@@ -6631,7 +6510,6 @@ NS.RegisterNamedMob(106920, {
     summary = [=[
         Feathered Prowlers are large gold-red owlcats that dwell in eastern Azsuna, often preying on the unicorns that share the same area. They can only be captured by hunters who have the secrets of taming feathermanes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Screech",
@@ -6648,7 +6526,7 @@ NS.RegisterNamedMob(106920, {
 -- === END: 106920 ===
 
 -- === ENTRY: 91756 ===
--- generated: 68a1ed0b5016
+-- generated: 2089aa679b2d
 NS.RegisterNamedMob(91756, {
     name = "Eternal Guardian (Azsuna)",
     subtitle = "Spectre",
@@ -6662,7 +6540,6 @@ NS.RegisterNamedMob(91756, {
         { "Status", "Killable" },
     },
     summary = [=[Eternal Guardians are spectres located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167012,
@@ -6690,7 +6567,7 @@ NS.RegisterNamedMob(91756, {
 -- === END: 91756 ===
 
 -- === ENTRY: 89731 ===
--- generated: 9debbba91e41
+-- generated: 21955cb95c46
 NS.RegisterNamedMob(89731, {
     name = "Fel Seeker",
     subtitle = "Felstalker · Burning Legion",
@@ -6706,7 +6583,6 @@ NS.RegisterNamedMob(89731, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Seekers are felstalkers located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Maw",
@@ -6735,7 +6611,7 @@ NS.RegisterNamedMob(89731, {
 -- === END: 89731 ===
 
 -- === ENTRY: 91074 ===
--- generated: 918ac1ea575d
+-- generated: bb5fbf4c32e2
 NS.RegisterNamedMob(91074, {
     name = "Fallen Priestess (Azsuna)",
     subtitle = "Banshee",
@@ -6749,7 +6625,6 @@ NS.RegisterNamedMob(91074, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Priestesses are banshees located in the Garden of Elune in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169476,
@@ -6781,7 +6656,7 @@ NS.RegisterNamedMob(91074, {
 -- === END: 91074 ===
 
 -- === ENTRY: 118290 ===
--- generated: 4e2c5e9a877c
+-- generated: 98de99db8284
 NS.RegisterNamedMob(118290, {
     name = "Eye of Torment",
     subtitle = "Guardian eye · Burning Legion",
@@ -6798,7 +6673,6 @@ NS.RegisterNamedMob(118290, {
     summary = [=[
         Eyes of Torment are guardian eyes located in Highmountain, Val'sharah, and Azsuna during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Torment",
@@ -6889,7 +6763,7 @@ NS.RegisterNamedMob("eye_of_observation_guardian_eye", {
 -- === END: eye_of_observation_guardian_eye ===
 
 -- === ENTRY: 108451 ===
--- generated: d7ef8fab6d35
+-- generated: bd74b7aa4ac8
 NS.RegisterNamedMob(108451, {
     name = "Ever-burning Familiar",
     subtitle = "Unbound fire elemental",
@@ -6903,7 +6777,6 @@ NS.RegisterNamedMob(108451, {
         { "Status", "Killable" },
     },
     summary = [=[Ever-burning Familiars are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221571,
@@ -6952,7 +6825,7 @@ NS.RegisterNamedMob(111763, {
 -- === END: 111763 ===
 
 -- === ENTRY: 104895 ===
--- generated: 067dbb90533c
+-- generated: 7643a62806ee
 NS.RegisterNamedMob(104895, {
     name = "Felslate Basilisk",
     subtitle = "Basilisk",
@@ -6967,7 +6840,6 @@ NS.RegisterNamedMob(104895, {
         { "Status", "Killable" },
     },
     summary = [=[Felslate Basilisks are basilisks located on the Broken Isles.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -7021,7 +6893,7 @@ NS.RegisterNamedMob(121178, {
 -- === END: 121178 ===
 
 -- === ENTRY: felsiege_infernal ===
--- generated: a944fd9f7f7b
+-- generated: c945676dd618
 NS.RegisterNamedMob("felsiege_infernal", {
     name = "Felsiege Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -7038,7 +6910,6 @@ NS.RegisterNamedMob("felsiege_infernal", {
     summary = [=[
         Felsiege Infernals are infernals located in Snowblind Mesa in Highmountain, Old Coast Path in Azsuna, and near Bradensbrook in Val'sharah during Legion Assaults. They also appear on the Broken Shore as well as in Shattered Fields in Krokuun and at the Shattered Chasm in Antoran Wastes on Argus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238648,
@@ -7093,7 +6964,7 @@ NS.RegisterNamedMob("felsiege_infernal", {
 -- === END: felsiege_infernal ===
 
 -- === ENTRY: 107168 ===
--- generated: 47b8dd8bf176
+-- generated: 5c20e7f9234a
 NS.RegisterNamedMob(107168, {
     name = "Felguard Sentinel",
     subtitle = "Felguard · Burning Legion",
@@ -7108,7 +6979,6 @@ NS.RegisterNamedMob(107168, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Sentinels are felguard located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204227,
@@ -7144,7 +7014,7 @@ NS.RegisterNamedMob(107168, {
 -- === END: 107168 ===
 
 -- === ENTRY: 107102 ===
--- generated: 4e00bc63bfbc
+-- generated: 2d01d33e5964
 NS.RegisterNamedMob(107102, {
     name = "Felsurge Spiderling",
     subtitle = "Aranasi spiderling · Burning Legion",
@@ -7160,7 +7030,6 @@ NS.RegisterNamedMob(107102, {
         { "Status", "Killable" },
     },
     summary = [=[Felsurge Spiderlings are aranasi spiderlings located in Felsurge Nest in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213758,
@@ -7178,7 +7047,7 @@ NS.RegisterNamedMob(107102, {
 -- === END: 107102 ===
 
 -- === ENTRY: 113987 ===
--- generated: b07e0f9f4505
+-- generated: af31fc5595e8
 NS.RegisterNamedMob(113987, {
     name = "Felsurge Broodmother",
     subtitle = "Aranasi · Burning Legion",
@@ -7193,7 +7062,6 @@ NS.RegisterNamedMob(113987, {
         { "Status", "Killable" },
     },
     summary = [=[Felsurge Broodmothers are aranasi found in the Felsurge Nest in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219364,
@@ -7246,7 +7114,7 @@ NS.RegisterNamedMob(113345, {
 -- === END: 113345 ===
 
 -- === ENTRY: 108242 ===
--- generated: 12589bd75988
+-- generated: b558e65cefdf
 NS.RegisterNamedMob(108242, {
     name = "Felhound Fledgling",
     subtitle = "Felhound",
@@ -7259,7 +7127,6 @@ NS.RegisterNamedMob(108242, {
         { "Location", "Azsuna" },
     },
     summary = [=[Felhound Fledgling are felhounds located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Hunger",
@@ -7272,7 +7139,7 @@ NS.RegisterNamedMob(108242, {
 -- === END: 108242 ===
 
 -- === ENTRY: 97847 ===
--- generated: 5b79e888faf7
+-- generated: b447dea05d5c
 NS.RegisterNamedMob(97847, {
     name = "Overseer Felorax",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -7289,7 +7156,6 @@ NS.RegisterNamedMob(97847, {
     summary = [=[
         Overseer Felorax is the commander controlling the chaos at Felblaze Ingress in Azsuna. He is cloaked in the shadows and can only be revealed by destroying his warding crystal or using Spectral Sight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Anguished Soul",
@@ -7325,7 +7191,7 @@ NS.RegisterNamedMob(97847, {
 -- === END: 97847 ===
 
 -- === ENTRY: 107440 ===
--- generated: de5e2417f608
+-- generated: 212908aae82c
 NS.RegisterNamedMob(107440, {
     name = "Felsurge Hunter",
     subtitle = "Aranasi spiderling · Burning Legion",
@@ -7341,7 +7207,6 @@ NS.RegisterNamedMob(107440, {
         { "Status", "Killable" },
     },
     summary = [=[Felsurge Hunters are aranasi spiderlings located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrosive Fel Poison",
@@ -7430,7 +7295,7 @@ NS.RegisterNamedMob(103675, {
 -- === END: 103675 ===
 
 -- === ENTRY: 107335 ===
--- generated: e06e92a074f2
+-- generated: 565ab4fe88f6
 NS.RegisterNamedMob(107335, {
     name = "Felflame Imp",
     subtitle = "Imp",
@@ -7443,7 +7308,6 @@ NS.RegisterNamedMob(107335, {
         { "Location", "Trickster's Cut, Azsuna" },
     },
     summary = [=[Felflame Imps are imps found in the Trickster's Cut in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203368,
@@ -7461,7 +7325,7 @@ NS.RegisterNamedMob(107335, {
 -- === END: 107335 ===
 
 -- === ENTRY: 107103 ===
--- generated: 9b7fd0296853
+-- generated: 967f24abf306
 NS.RegisterNamedMob(107103, {
     name = "Felsurge Webspinner",
     subtitle = "Aranasi spiderling · Burning Legion",
@@ -7477,7 +7341,6 @@ NS.RegisterNamedMob(107103, {
         { "Status", "Killable" },
     },
     summary = [=[Felsurge Webspinners are aranasi spiderlings located in Felsurge Nest in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165669,
@@ -7528,7 +7391,7 @@ NS.RegisterNamedMob(257031, {
 -- === END: 257031 ===
 
 -- === ENTRY: 116027 ===
--- generated: a4652f6f0d97
+-- generated: 313df19bee92
 NS.RegisterNamedMob(116027, {
     name = "Felhound (Azsuna)",
     subtitle = "Burning Legion",
@@ -7543,7 +7406,6 @@ NS.RegisterNamedMob(116027, {
     summary = [=[
         Felhounds are felhounds found at Farondale in Azsuna during Legion Assaults when Release the Wardens! is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204885,
@@ -7568,7 +7430,7 @@ NS.RegisterNamedMob(116027, {
 -- === END: 116027 ===
 
 -- === ENTRY: 120528 ===
--- generated: 59a4914efef8
+-- generated: 849245f68b21
 NS.RegisterNamedMob(120528, {
     name = "Felguard Marauder (Legion Assaults)",
     subtitle = "Burning Legion",
@@ -7581,7 +7443,6 @@ NS.RegisterNamedMob(120528, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Marauders are felguard found on the Broken Isles during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238681,
@@ -7595,7 +7456,7 @@ NS.RegisterNamedMob(120528, {
 -- === END: 120528 ===
 
 -- === ENTRY: 101943 ===
--- generated: 49138a7318f2
+-- generated: 8a2a7300de41
 NS.RegisterNamedMob(101943, {
     name = "Felguard Shocktrooper",
     subtitle = "Felguard · Burning Legion",
@@ -7611,7 +7472,6 @@ NS.RegisterNamedMob(101943, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Shocktroopers are felguard found at the Faronaar Front in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204179,
@@ -7649,7 +7509,7 @@ NS.RegisterNamedMob(101943, {
 -- === END: 101943 ===
 
 -- === ENTRY: felwing_terror ===
--- generated: 836f9e7437c2
+-- generated: a517fb509b12
 NS.RegisterNamedMob("felwing_terror", {
     name = "Felwing Terror",
     subtitle = "Felbat · Burning Legion",
@@ -7666,7 +7526,6 @@ NS.RegisterNamedMob("felwing_terror", {
     summary = [=[
         Felwing Terrors are felbats located in Old Coast Path and Farondale in Azsuna and around Thunder Totem in Highmountain during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -7687,7 +7546,7 @@ NS.RegisterNamedMob("felwing_terror", {
 -- === END: felwing_terror ===
 
 -- === ENTRY: 116429 ===
--- generated: 8e2d57554de4
+-- generated: 11e0edff4d4d
 NS.RegisterNamedMob(116429, {
     name = "Filthy Pilferer",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -7702,7 +7561,6 @@ NS.RegisterNamedMob(116429, {
         { "Status", "Killable" },
     },
     summary = [=[Filthy Pilferers are wyrmtongues located in the Ruined Sanctum in Azsuna during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Jar of Spiders",
@@ -7733,7 +7591,7 @@ NS.RegisterNamedMob(116429, {
 -- === END: 116429 ===
 
 -- === ENTRY: 121403 ===
--- generated: 5b12f5f71f95
+-- generated: a3174f1f3d2c
 NS.RegisterNamedMob(121403, {
     name = "Feltalon Matron",
     subtitle = "Harpy · Feltalon",
@@ -7750,7 +7608,6 @@ NS.RegisterNamedMob(121403, {
     summary = [=[
         The Feltalon Matron is a harpy located on Infazzar the Shade's Legion ship above Rhut'van Peak in Azsuna during the quest You Can't Take the Sky from Me.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Rush",
@@ -7775,7 +7632,7 @@ NS.RegisterNamedMob(121403, {
 -- === END: 121403 ===
 
 -- === ENTRY: 91905 ===
--- generated: 7a461a26e401
+-- generated: 166f4829304f
 NS.RegisterNamedMob(91905, {
     name = "Felsworn Defiler",
     subtitle = "Felstalker · Burning Legion",
@@ -7791,7 +7648,6 @@ NS.RegisterNamedMob(91905, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Defilers are felstalkers located on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222487,
@@ -7861,7 +7717,7 @@ NS.RegisterNamedMob(97290, {
 -- === END: 97290 ===
 
 -- === ENTRY: 89884 ===
--- generated: eb820e37ccd0
+-- generated: 6ab993dc39b7
 NS.RegisterNamedMob(89884, {
     name = "Flog the Captain-Eater",
     subtitle = "Sea giant",
@@ -7877,7 +7733,6 @@ NS.RegisterNamedMob(89884, {
     summary = [=[
         Flog the Captain-Eater is a sea giant located in Oceanus Cove, in Azsuna. He can can be found locked in combat with Captain Blindside and his crew of Southsea Smugglers after having thrown his anchor at their ship.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181573,
@@ -7945,7 +7800,7 @@ NS.RegisterNamedMob(121053, {
 -- === END: 121053 ===
 
 -- === ENTRY: 105197 ===
--- generated: 9ffd8addb552
+-- generated: 99adecf98f4e
 NS.RegisterNamedMob(105197, {
     name = "Felwing",
     subtitle = "Felbat · Burning Legion",
@@ -7965,7 +7820,6 @@ NS.RegisterNamedMob(105197, {
 
         Later, it also appears in Rhut'van Divide in Azsuna, being hunted by Tehd Shoemaker and Marius Felbane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213598,
@@ -7993,7 +7847,7 @@ NS.RegisterNamedMob(105197, {
 -- === END: 105197 ===
 
 -- === ENTRY: 107098 ===
--- generated: 135922404a29
+-- generated: 65cbd4a5f44c
 NS.RegisterNamedMob(107098, {
     name = "Flashwyrm",
     subtitle = "Mana wyrm",
@@ -8007,7 +7861,6 @@ NS.RegisterNamedMob(107098, {
         { "Status", "Killable" },
     },
     summary = [=[Flashwyrms are mana wyrms located in Azurewing Repose in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181438,
@@ -8021,7 +7874,7 @@ NS.RegisterNamedMob(107098, {
 -- === END: 107098 ===
 
 -- === ENTRY: 109584 ===
--- generated: dc80c12ab636
+-- generated: bb82e3fca513
 NS.RegisterNamedMob(109584, {
     name = "Fjordun",
     subtitle = "Sea giant",
@@ -8035,7 +7888,6 @@ NS.RegisterNamedMob(109584, {
         { "Status", "Killable" },
     },
     summary = [=[Fjordun is a sea giant located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218555,
@@ -8076,7 +7928,7 @@ NS.RegisterNamedMob(109584, {
 -- === END: 109584 ===
 
 -- === ENTRY: 102059 ===
--- generated: 275bfb7ff8f6
+-- generated: ae6e5b1bfca3
 NS.RegisterNamedMob(102059, {
     name = "Felsworn Adept",
     subtitle = "Burning Legion",
@@ -8092,7 +7944,6 @@ NS.RegisterNamedMob(102059, {
     summary = [=[
         Felsworn Adepts are nigh elven and blood elven felsworn demon hunters located on the Isle of the Watchers in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222604,
@@ -8163,7 +8014,7 @@ NS.RegisterNamedMob(97291, {
 -- === END: 97291 ===
 
 -- === ENTRY: 103643 ===
--- generated: 0318ce466831
+-- generated: 4f6544b97f9c
 NS.RegisterNamedMob(103643, {
     name = "Festering Inquisitor",
     subtitle = "Inquisitor · Burning Legion",
@@ -8178,7 +8029,6 @@ NS.RegisterNamedMob(103643, {
         { "Status", "Killable" },
     },
     summary = [=[Festering Inquisitors are inquisitors located in the areas of the Broken Isles corrupting herbs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Plague",
@@ -8206,7 +8056,7 @@ NS.RegisterNamedMob(103643, {
 -- === END: 103643 ===
 
 -- === ENTRY: 119515 ===
--- generated: c78d809409e4
+-- generated: 857609e377ff
 NS.RegisterNamedMob(119515, {
     name = "Foul Dreadbringer",
     subtitle = "Doomguard · Burning Legion",
@@ -8221,7 +8071,6 @@ NS.RegisterNamedMob(119515, {
         { "Status", "Killable" },
     },
     summary = [=[Foul Dreadbringers are doomguard located in Illidari Stand in Azsuna during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Slash",
@@ -8262,7 +8111,7 @@ NS.RegisterNamedMob(119515, {
 -- === END: 119515 ===
 
 -- === ENTRY: 103972 ===
--- generated: f91e29349acd
+-- generated: 7dedd2b2479e
 NS.RegisterNamedMob(103972, {
     name = "Felsworn Betrayer",
     subtitle = "Night elf · Burning Legion",
@@ -8280,7 +8129,6 @@ NS.RegisterNamedMob(103972, {
     summary = [=[
         Felsworn Betrayers are night elven felsworn demon hunters located on the Isle of the Watchers in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222620,
@@ -8313,7 +8161,7 @@ NS.RegisterNamedMob(103972, {
 -- === END: 103972 ===
 
 -- === ENTRY: 116219 ===
--- generated: 4bf04be76f6e
+-- generated: 94b2136ba442
 NS.RegisterNamedMob(116219, {
     name = "Foul Soulkeeper",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -8329,7 +8177,6 @@ NS.RegisterNamedMob(116219, {
         { "Status", "Killable" },
     },
     summary = [=[Foul Soulkeepers are jailers located in Azsuna during the Legion Assaults and on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drain Life",
@@ -8379,7 +8226,7 @@ NS.RegisterNamedMob(111787, {
 -- === END: 111787 ===
 
 -- === ENTRY: 89653 ===
--- generated: 6a024e13b51c
+-- generated: 1e3fa4675066
 NS.RegisterNamedMob(89653, {
     name = "Gangamesh",
     subtitle = "Hydra",
@@ -8393,7 +8240,6 @@ NS.RegisterNamedMob(89653, {
         { "Status", "Killable" },
     },
     summary = [=[Gangamesh is a hydra found guarding the Eggs of Gangamesh in Gangamesh's Den in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161933,
@@ -8413,7 +8259,7 @@ NS.RegisterNamedMob(89653, {
 -- === END: 89653 ===
 
 -- === ENTRY: 119467 ===
--- generated: 601618bbdaf4
+-- generated: 946c0736fc08
 NS.RegisterNamedMob(119467, {
     name = "Grand Inquisitor",
     subtitle = "Inquisitor",
@@ -8430,7 +8276,6 @@ NS.RegisterNamedMob(119467, {
     summary = [=[
         Grand Inquisitors are inquisitors located in Azsuna, Highmountain, and Val'sharah during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Bomb",
@@ -8492,7 +8337,7 @@ NS.RegisterNamedMob(119517, {
 -- === END: 119517 ===
 
 -- === ENTRY: 108454 ===
--- generated: 016e7101d45f
+-- generated: b0a096c2833d
 NS.RegisterNamedMob(108454, {
     name = "Glacial Familiar",
     subtitle = "Unbound water elemental",
@@ -8506,7 +8351,6 @@ NS.RegisterNamedMob(108454, {
         { "Status", "Killable" },
     },
     summary = [=[Glacial Familiars are unbound water elementals found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221567,
@@ -8529,7 +8373,7 @@ NS.RegisterNamedMob(108454, {
 -- === END: 108454 ===
 
 -- === ENTRY: 105621 ===
--- generated: d6f0cd0a67d3
+-- generated: 62904b7f070e
 NS.RegisterNamedMob(105621, {
     name = "Grim Oculus",
     subtitle = "Guardian eye · Burning Legion",
@@ -8543,7 +8387,6 @@ NS.RegisterNamedMob(105621, {
         { "Location", "Azsuna" },
     },
     summary = [=[Grim Oculi are guardian eyes summoned by Grim Inquisitors in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Gaze",
@@ -8556,7 +8399,7 @@ NS.RegisterNamedMob(105621, {
 -- === END: 105621 ===
 
 -- === ENTRY: 103231 ===
--- generated: fafe59987e72
+-- generated: 6ed00a3c7f9d
 NS.RegisterNamedMob(103231, {
     name = "Grim Inquisitor",
     subtitle = "Inquisitor · Burning Legion",
@@ -8571,7 +8414,6 @@ NS.RegisterNamedMob(103231, {
         { "Status", "Killable" },
     },
     summary = [=[Grim Inquisitors are inquisitors located in Legion Camp: Chaos in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Gaze",
@@ -8608,7 +8450,7 @@ NS.RegisterNamedMob(103231, {
 -- === END: 103231 ===
 
 -- === ENTRY: 121082 ===
--- generated: 11c06be09843
+-- generated: aa308456b8c8
 NS.RegisterNamedMob(121082, {
     name = "Foulwing Swarmer",
     subtitle = "Felbat · Burning Legion",
@@ -8623,7 +8465,6 @@ NS.RegisterNamedMob(121082, {
         { "Status", "Killable" },
     },
     summary = [=[Foulwing Swarmers are felbats located in Azsuna and Highmountain during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -8636,7 +8477,7 @@ NS.RegisterNamedMob(121082, {
 -- === END: 121082 ===
 
 -- === ENTRY: 110579 ===
--- generated: 34cf5481bf66
+-- generated: c7470dac763c
 NS.RegisterNamedMob(110579, {
     name = "Stefan Frostbeard",
     subtitle = "Vrykul",
@@ -8652,7 +8493,6 @@ NS.RegisterNamedMob(110579, {
     summary = [=[
         Stefan Frostbeard is a vrykul found at Oceanus Cove in Azsuna when Huge Cursed Queenfish (quest) is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48193,
@@ -8682,7 +8522,7 @@ NS.RegisterNamedMob(110579, {
 -- === END: 110579 ===
 
 -- === ENTRY: 89816 ===
--- generated: 6534f66f6500
+-- generated: 43bfe5ab4f6a
 NS.RegisterNamedMob(89816, {
     name = "Golza the Iron Fin",
     subtitle = "Naga brute · Hatecoil",
@@ -8699,7 +8539,6 @@ NS.RegisterNamedMob(89816, {
     summary = [=[
         Golza the Iron Fin is a naga brute located in Hatecoil Warcamp in Azsuna. He is accompanied by Hatecoil Deepsingers and Hatecoil Reservists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213742,
@@ -8730,7 +8569,7 @@ NS.RegisterNamedMob(89816, {
 -- === END: 89816 ===
 
 -- === ENTRY: 89014 ===
--- generated: f9e92369b578
+-- generated: d750a665addb
 NS.RegisterNamedMob(89014, {
     name = "Grassland Heron",
     subtitle = "Crane",
@@ -8744,7 +8583,6 @@ NS.RegisterNamedMob(89014, {
         { "Status", "Killable" },
     },
     summary = [=[Grassland Herons are cranes located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -8780,7 +8618,7 @@ NS.RegisterNamedMob(106937, {
 -- === END: 106937 ===
 
 -- === ENTRY: 90547 ===
--- generated: 07a02ea29a48
+-- generated: 693b88df2245
 NS.RegisterNamedMob(90547, {
     name = "Grand Vintner Valiana",
     subtitle = "Banshee",
@@ -8794,7 +8632,6 @@ NS.RegisterNamedMob(90547, {
         { "Status", "Killable" },
     },
     summary = [=[Grand Vintner Valiana is a banshee located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Age Spirits",
@@ -8872,7 +8709,7 @@ NS.RegisterNamedMob(111784, {
 -- === END: 111784 ===
 
 -- === ENTRY: 97896 ===
--- generated: 32e909b201b3
+-- generated: 862fbff17f11
 NS.RegisterNamedMob(97896, {
     name = "Garthulak the Crusher",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -8890,7 +8727,6 @@ NS.RegisterNamedMob(97896, {
     summary = [=[
         Garthulak the Crusher is a mo'arg brute that appeared at Corrahn's Dagger in the Hillsbrad Foothills. He also appears in the Greenway of Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hateful Smash",
@@ -8934,7 +8770,7 @@ NS.RegisterNamedMob(113811, {
 -- === END: 113811 ===
 
 -- === ENTRY: 88870 ===
--- generated: ba6d094b52a1
+-- generated: 46f2957040fd
 NS.RegisterNamedMob(88870, {
     name = "Hatecoil Ambusher",
     subtitle = "Naga · Hatecoil",
@@ -8949,7 +8785,6 @@ NS.RegisterNamedMob(88870, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Ambushers are naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Serpent Charge",
@@ -8966,7 +8801,7 @@ NS.RegisterNamedMob(88870, {
 -- === END: 88870 ===
 
 -- === ENTRY: 89802 ===
--- generated: bd0e65e09133
+-- generated: 662f3b9a35bb
 NS.RegisterNamedMob(89802, {
     name = "Hatecoil Skrog",
     subtitle = "Sea giant · Hatecoil",
@@ -8982,7 +8817,6 @@ NS.RegisterNamedMob(89802, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Skrogs are sea giants located Hatecoil Warcamp in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181536,
@@ -9010,7 +8844,7 @@ NS.RegisterNamedMob(89802, {
 -- === END: 89802 ===
 
 -- === ENTRY: 108441 ===
--- generated: 593b69f43cea
+-- generated: 0cb4b3f00aab
 NS.RegisterNamedMob(108441, {
     name = "Grulk",
     subtitle = "Naga brute · Hatecoil",
@@ -9025,7 +8859,6 @@ NS.RegisterNamedMob(108441, {
         { "Status", "Killable" },
     },
     summary = [=[Grulk is a naga brute located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201279,
@@ -9051,7 +8884,7 @@ NS.RegisterNamedMob(108441, {
 -- === END: 108441 ===
 
 -- === ENTRY: 111438 ===
--- generated: 4a16055fa5b4
+-- generated: 9e3857c96718
 NS.RegisterNamedMob(111438, {
     name = "Hatecoil Ravager",
     subtitle = "Naga brute · Hatecoil",
@@ -9066,7 +8899,6 @@ NS.RegisterNamedMob(111438, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Ravagers are naga brutes located on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Headbutt",
@@ -9083,7 +8915,7 @@ NS.RegisterNamedMob(111438, {
 -- === END: 111438 ===
 
 -- === ENTRY: 120375 ===
--- generated: e90662804394
+-- generated: 305ed0652574
 NS.RegisterNamedMob(120375, {
     name = "Hatecoil Spirit",
     subtitle = "Naga · Hatecoil",
@@ -9102,7 +8934,6 @@ NS.RegisterNamedMob(120375, {
 
         Once killed, the water around her can be fished for Fragmented Enchantment.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aqua Spout",
@@ -9137,7 +8968,7 @@ NS.RegisterNamedMob(120375, {
 -- === END: 120375 ===
 
 -- === ENTRY: 109154 ===
--- generated: 39b51b55ac28
+-- generated: ee53f1819d5c
 NS.RegisterNamedMob(109154, {
     name = "Hatecoil Gargantuan",
     subtitle = "Naga brute · Hatecoil",
@@ -9152,7 +8983,6 @@ NS.RegisterNamedMob(109154, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Gargantuans are naga brutes located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182359,
@@ -9177,7 +9007,7 @@ NS.RegisterNamedMob(109154, {
 -- === END: 109154 ===
 
 -- === ENTRY: 111481 ===
--- generated: fd528ee76d54
+-- generated: 595b431b3d0e
 NS.RegisterNamedMob(111481, {
     name = "Hatecoil Guardian",
     subtitle = "Naga · Hatecoil",
@@ -9192,7 +9022,6 @@ NS.RegisterNamedMob(111481, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Guardians are naga located on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcing Strike",
@@ -9209,7 +9038,7 @@ NS.RegisterNamedMob(111481, {
 -- === END: 111481 ===
 
 -- === ENTRY: 90778 ===
--- generated: fee0b0f8dbb2
+-- generated: 533ebdb53696
 NS.RegisterNamedMob(90778, {
     name = "Hatecoil Reservist",
     subtitle = "Naga · Hatecoil",
@@ -9224,7 +9053,6 @@ NS.RegisterNamedMob(90778, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Reservists are naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Coral Cut",
@@ -9249,7 +9077,7 @@ NS.RegisterNamedMob(90778, {
 -- === END: 90778 ===
 
 -- === ENTRY: hatecoil_enchantress ===
--- generated: 809f55d73e55
+-- generated: e5b8022cb04f
 NS.RegisterNamedMob("hatecoil_enchantress", {
     name = "Hatecoil Enchantress",
     subtitle = "Naga · Hatecoil",
@@ -9264,7 +9092,6 @@ NS.RegisterNamedMob("hatecoil_enchantress", {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Enchantresses are naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179101,
@@ -9300,7 +9127,7 @@ NS.RegisterNamedMob("hatecoil_enchantress", {
 -- === END: hatecoil_enchantress ===
 
 -- === ENTRY: 107447 ===
--- generated: ad14b61b6b88
+-- generated: f00934f08e91
 NS.RegisterNamedMob(107447, {
     name = "Hatecoil Harpooner",
     subtitle = "Naga · Hatecoil",
@@ -9315,7 +9142,6 @@ NS.RegisterNamedMob(107447, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Harpooners are naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Harpoon Barrage",
@@ -9332,7 +9158,7 @@ NS.RegisterNamedMob(107447, {
 -- === END: 107447 ===
 
 -- === ENTRY: 88084 ===
--- generated: 36a23987d025
+-- generated: 9998f61e8d80
 NS.RegisterNamedMob(88084, {
     name = "Hatecoil Raider",
     subtitle = "Naga · Hatecoil",
@@ -9348,7 +9174,6 @@ NS.RegisterNamedMob(88084, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Raiders are naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179017,
@@ -9371,7 +9196,7 @@ NS.RegisterNamedMob(88084, {
 -- === END: 88084 ===
 
 -- === ENTRY: 115461 ===
--- generated: 555136647a38
+-- generated: 88448880c7c9
 NS.RegisterNamedMob(115461, {
     name = "Harpy Drawing",
     subtitle = "Harpy",
@@ -9385,7 +9210,6 @@ NS.RegisterNamedMob(115461, {
         { "Status", "Killable" },
     },
     summary = [=[Harpy Drawings are harpies located in the Hall of Arcane Learning in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Foul Blast",
@@ -9408,7 +9232,7 @@ NS.RegisterNamedMob(115461, {
 -- === END: 115461 ===
 
 -- === ENTRY: 90774 ===
--- generated: b918b98e70ca
+-- generated: 577c7ae6d95b
 NS.RegisterNamedMob(90774, {
     name = "Hatecoil Deepsinger",
     subtitle = "Naga · Hatecoil",
@@ -9423,7 +9247,6 @@ NS.RegisterNamedMob(90774, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Deepsingers are naga located in Azsuna. They accompany Golza the Iron Fin.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call Lightning",
@@ -9453,7 +9276,7 @@ NS.RegisterNamedMob(90774, {
 -- === END: 90774 ===
 
 -- === ENTRY: 90109 ===
--- generated: e015982cd085
+-- generated: 71d3af75c9c4
 NS.RegisterNamedMob(90109, {
     name = "Hatecoil Slavemaster",
     subtitle = "Naga · Hatecoil",
@@ -9468,7 +9291,6 @@ NS.RegisterNamedMob(90109, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Slavemasters are naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Coral Cut",
@@ -9513,7 +9335,7 @@ NS.RegisterNamedMob(90109, {
 -- === END: 90109 ===
 
 -- === ENTRY: 88086 ===
--- generated: 1cff50e47b06
+-- generated: 4f8272df6723
 NS.RegisterNamedMob(88086, {
     name = "Hatecoil Riptail",
     subtitle = "Naga · Hatecoil",
@@ -9528,7 +9350,6 @@ NS.RegisterNamedMob(88086, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Riptails are naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Coral Cut",
@@ -9560,7 +9381,7 @@ NS.RegisterNamedMob(88086, {
 -- === END: 88086 ===
 
 -- === ENTRY: 89025 ===
--- generated: f8370baa69ed
+-- generated: 5084b29565ba
 NS.RegisterNamedMob(89025, {
     name = "Hatecoil Spitespeaker",
     subtitle = "Naga · Hatecoil",
@@ -9578,7 +9399,6 @@ NS.RegisterNamedMob(89025, {
     summary = [=[
         Hatecoil Spitespeakers are naga located in Hatecoil Warcamp in Azsuna. Some of them can be seen corrupting the souls of Subjugated Murlocs with corrupting waters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrupting Waters",
@@ -9618,7 +9438,7 @@ NS.RegisterNamedMob(89025, {
 -- === END: 89025 ===
 
 -- === ENTRY: 89024 ===
--- generated: 28f0144b04e6
+-- generated: 444318e84b22
 NS.RegisterNamedMob(89024, {
     name = "Hatecoil Fathom-Stalker",
     subtitle = "Naga · Hatecoil",
@@ -9633,7 +9453,6 @@ NS.RegisterNamedMob(89024, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Fathom-Stalkers are naga located in Hatecoil Warcamp in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -9666,7 +9485,7 @@ NS.RegisterNamedMob(89024, {
 -- === END: 89024 ===
 
 -- === ENTRY: hatecoil_myrmidon ===
--- generated: 489718c831e3
+-- generated: d01b1ebd2b4b
 NS.RegisterNamedMob("hatecoil_myrmidon", {
     name = "Hatecoil Myrmidon",
     subtitle = "Naga · Hatecoil",
@@ -9681,7 +9500,6 @@ NS.RegisterNamedMob("hatecoil_myrmidon", {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Myrmidons are naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Serpent Charge",
@@ -9721,7 +9539,7 @@ NS.RegisterNamedMob("hatecoil_myrmidon", {
 -- === END: hatecoil_myrmidon ===
 
 -- === ENTRY: 107367 ===
--- generated: f79a97a8998b
+-- generated: c3887bb5b64f
 NS.RegisterNamedMob(107367, {
     name = "Hatecoil Slaver",
     subtitle = "Naga · Hatecoil",
@@ -9736,7 +9554,6 @@ NS.RegisterNamedMob(107367, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Slavers are naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Tidal Spear",
@@ -9763,7 +9580,7 @@ NS.RegisterNamedMob(107367, {
 -- === END: 107367 ===
 
 -- === ENTRY: 118753 ===
--- generated: bd8aa582e1f4
+-- generated: b7441e083e20
 NS.RegisterNamedMob(118753, {
     name = "Corruptor Hel'drath",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -9778,7 +9595,6 @@ NS.RegisterNamedMob(118753, {
         { "Status", "Killable" },
     },
     summary = [=[Corruptor Hel'drath is a man'ari eredar located in Farondale in Azsuna during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239547,
@@ -9835,7 +9651,7 @@ NS.RegisterNamedMob(102303, {
 -- === END: 102303 ===
 
 -- === ENTRY: 115460 ===
--- generated: 4359666fd0b7
+-- generated: 4277d659442a
 NS.RegisterNamedMob(115460, {
     name = "Hydra Drawing",
     subtitle = "Hydra",
@@ -9849,7 +9665,6 @@ NS.RegisterNamedMob(115460, {
         { "Status", "Killable" },
     },
     summary = [=[Hydra Drawing is a hydra located in the Hall of Arcane Learning in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Roiling Storm",
@@ -9868,7 +9683,7 @@ NS.RegisterNamedMob(115460, {
 -- === END: 115460 ===
 
 -- === ENTRY: 88087 ===
--- generated: df8adfb91289
+-- generated: af215daffab1
 NS.RegisterNamedMob(88087, {
     name = "Hatecoil Stormcaller",
     subtitle = "Naga · Hatecoil",
@@ -9883,7 +9698,6 @@ NS.RegisterNamedMob(88087, {
         { "Status", "Killable" },
     },
     summary = [=[Hatecoil Stormcallers are naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call Lightning",
@@ -9917,7 +9731,7 @@ NS.RegisterNamedMob(88087, {
 -- === END: 88087 ===
 
 -- === ENTRY: 115025 ===
--- generated: 5ad2024002a3
+-- generated: 157d36ff7646
 NS.RegisterNamedMob(115025, {
     name = "Helarjar Raider",
     subtitle = "Kvaldir · Helarjar",
@@ -9932,7 +9746,6 @@ NS.RegisterNamedMob(115025, {
         { "Status", "Killable" },
     },
     summary = [=[Helarjar Raiders are kvaldir located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Battle Rage",
@@ -9979,7 +9792,7 @@ NS.RegisterNamedMob(106689, {
 -- === END: 106689 ===
 
 -- === ENTRY: 90797 ===
--- generated: 720a09201bee
+-- generated: 667fca29ef18
 NS.RegisterNamedMob(90797, {
     name = "Infernal (Azsuna)",
     subtitle = "Infernal · Burning Legion",
@@ -9994,7 +9807,6 @@ NS.RegisterNamedMob(90797, {
         { "Status", "Killable" },
     },
     summary = [=[Infernals are infernals located in Faronaar in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213763,
@@ -10010,7 +9822,7 @@ NS.RegisterNamedMob(90797, {
 -- === END: 90797 ===
 
 -- === ENTRY: 111457 ===
--- generated: cda22a19d4d6
+-- generated: b53f494e0a94
 NS.RegisterNamedMob(111457, {
     name = "Hatecoil Stormspeaker",
     subtitle = "Naga · Hatecoil",
@@ -10027,7 +9839,6 @@ NS.RegisterNamedMob(111457, {
     summary = [=[
         Hatecoil Stormspeakers are naga located on the Isle of the Watchers of Azsuna. They use spells of lightning.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Lightning",
@@ -10054,7 +9865,7 @@ NS.RegisterNamedMob(111457, {
 -- === END: 111457 ===
 
 -- === ENTRY: infazzar_the_shade ===
--- generated: 7beb55b93099
+-- generated: 7fbc84de8bb0
 NS.RegisterNamedMob("infazzar_the_shade", {
     name = "Infazzar the Shade",
     subtitle = "Nathrezim · Burning Legion",
@@ -10073,7 +9884,6 @@ NS.RegisterNamedMob("infazzar_the_shade", {
 
         After infiltrating the Shrine of Aviana in disguise as the druid Skylord Shadegrove, he stole the Idol of Aviana allowing druids to assume their flight form. He headed to Rhut'van Peak in Azsuna and used the idol to corrupt the Cragtalon harpies there in order to use them to assault Dalaran, but was slain aboard his ship by Thisalee Crow and the Archdruid of the Dreamgrove.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242470,
@@ -10107,7 +9917,7 @@ NS.RegisterNamedMob("infazzar_the_shade", {
 -- === END: infazzar_the_shade ===
 
 -- === ENTRY: 109630 ===
--- generated: e26caa7a9ab0
+-- generated: 78fa683c7259
 NS.RegisterNamedMob(109630, {
     name = "Immolian",
     subtitle = "Infernal · Burning Legion",
@@ -10122,7 +9932,6 @@ NS.RegisterNamedMob(109630, {
         { "Status", "Killable" },
     },
     summary = [=[Immolian is an infernal located at the Altar of End Times in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218960,
@@ -10201,7 +10010,7 @@ NS.RegisterNamedMob(90803, {
 -- === END: 90803 ===
 
 -- === ENTRY: 118827 ===
--- generated: dcc35892d7cc
+-- generated: e4816c92d107
 NS.RegisterNamedMob(118827, {
     name = "Hatefire the Burning",
     subtitle = "Infernal · Burning Legion",
@@ -10216,7 +10025,6 @@ NS.RegisterNamedMob(118827, {
         { "Status", "Killable" },
     },
     summary = [=[Hatefire the Burning is an infernal located in Old Coast Path in Azsuna during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205259,
@@ -10251,7 +10059,7 @@ NS.RegisterNamedMob(118827, {
 -- === END: 118827 ===
 
 -- === ENTRY: 115864 ===
--- generated: 8b116588100f
+-- generated: 02b1d3be5d8a
 NS.RegisterNamedMob(115864, {
     name = "Hulking Wretch",
     subtitle = "Withered",
@@ -10267,7 +10075,6 @@ NS.RegisterNamedMob(115864, {
     summary = [=[
         Hulking Wretches are withered located in a cave in Ley-Ruins of Zarkhenar in Azsuna during The Art of Flow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232080,
@@ -10281,7 +10088,7 @@ NS.RegisterNamedMob(115864, {
 -- === END: 115864 ===
 
 -- === ENTRY: 107169 ===
--- generated: e564060b0bf5
+-- generated: 26acc157bfa4
 NS.RegisterNamedMob(107169, {
     name = "Horux",
     subtitle = "Felstalker · Burning Legion",
@@ -10298,7 +10105,6 @@ NS.RegisterNamedMob(107169, {
     summary = [=[
         Horux is a felstalker located in the Felbeast Dens part of Faronaar in Azsuna. They are the companion of Houndmaster Stroxis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210173,
@@ -10314,7 +10120,7 @@ NS.RegisterNamedMob(107169, {
 -- === END: 107169 ===
 
 -- === ENTRY: helhound_skeletal_hound ===
--- generated: d9230b2301b2
+-- generated: 83e78698efcd
 NS.RegisterNamedMob("helhound_skeletal_hound", {
     name = "Helhound (skeletal hound)",
     subtitle = "Skeletal hound · Helarjar",
@@ -10329,7 +10135,6 @@ NS.RegisterNamedMob("helhound_skeletal_hound", {
         { "Status", "Killable" },
     },
     summary = [=[Helhounds are skeletal hounds located in Stormheim, Helheim, Azsuna, and in the Trial of Valor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rotting Bite",
@@ -10362,7 +10167,7 @@ NS.RegisterNamedMob("helhound_skeletal_hound", {
 -- === END: helhound_skeletal_hound ===
 
 -- === ENTRY: 115816 ===
--- generated: 496c9f8beeba
+-- generated: ef4b0e9f23b9
 NS.RegisterNamedMob(115816, {
     name = "Hungering Wretch",
     subtitle = "Withered",
@@ -10378,7 +10183,6 @@ NS.RegisterNamedMob(115816, {
     summary = [=[
         Hungering Wretches are withered located in a cave in Ley-Ruins of Zarkhenar in Azsuna during The Art of Flow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213988,
@@ -10392,7 +10196,7 @@ NS.RegisterNamedMob(115816, {
 -- === END: 115816 ===
 
 -- === ENTRY: 116205 ===
--- generated: 121a38883e52
+-- generated: 7e03cdac7161
 NS.RegisterNamedMob(116205, {
     name = "Hellwing Doombringer",
     subtitle = "Doomguard · Burning Legion",
@@ -10408,7 +10212,6 @@ NS.RegisterNamedMob(116205, {
         { "Status", "Killable" },
     },
     summary = [=[Hellwing Doombringers are doomguard located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowflame",
@@ -10437,7 +10240,7 @@ NS.RegisterNamedMob(116205, {
 -- === END: 116205 ===
 
 -- === ENTRY: 89696 ===
--- generated: 29e68d372ad5
+-- generated: a093f920c3c4
 NS.RegisterNamedMob(89696, {
     name = "Horned Leatherback",
     subtitle = "Dragon turtle",
@@ -10451,7 +10254,6 @@ NS.RegisterNamedMob(89696, {
         { "Status", "Killable" },
     },
     summary = [=[Horned Leatherbacks are dragon turtles located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -10472,7 +10274,7 @@ NS.RegisterNamedMob(89696, {
 -- === END: 89696 ===
 
 -- === ENTRY: 108349 ===
--- generated: c71d6d8aed6e
+-- generated: 94d06a4eff1b
 NS.RegisterNamedMob(108349, {
     name = "Icy Familiar",
     subtitle = "Water elemental",
@@ -10486,7 +10288,6 @@ NS.RegisterNamedMob(108349, {
         { "Status", "Killable" },
     },
     summary = [=[Icy Familiars are water elementals found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32984,
@@ -10500,7 +10301,7 @@ NS.RegisterNamedMob(108349, {
 -- === END: 108349 ===
 
 -- === ENTRY: 111731 ===
--- generated: a2edc492bd44
+-- generated: 026fa4075cf6
 NS.RegisterNamedMob(111731, {
     name = "Karthax",
     subtitle = "Wrathguard · Burning Legion",
@@ -10515,7 +10316,6 @@ NS.RegisterNamedMob(111731, {
         { "Status", "Killable" },
     },
     summary = [=[Karthax is a wrathguard located on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214500,
@@ -10561,7 +10361,7 @@ NS.RegisterNamedMob(111377, {
 -- === END: 111377 ===
 
 -- === ENTRY: 116297 ===
--- generated: b6faf867cdc6
+-- generated: 323b7b0268e0
 NS.RegisterNamedMob(116297, {
     name = "Doom Lord Kro'nak",
     subtitle = "Doomguard",
@@ -10577,7 +10377,6 @@ NS.RegisterNamedMob(116297, {
     summary = [=[
         Doom Lord Kro'nak is a doomguard located at the Nor'Danil Wellspring in Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239513,
@@ -10611,7 +10410,7 @@ NS.RegisterNamedMob(116297, {
 -- === END: 116297 ===
 
 -- === ENTRY: 109427 ===
--- generated: 2d42e44f1c59
+-- generated: 2573a1090e23
 NS.RegisterNamedMob(109427, {
     name = "Jarvox",
     subtitle = "Fel lord · Burning Legion",
@@ -10630,7 +10429,6 @@ NS.RegisterNamedMob(109427, {
 
         Jarvox tells the paladins that one of their own is being held captive and is rescued by the Highlord as well as being defeated by them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217554,
@@ -10664,7 +10462,7 @@ NS.RegisterNamedMob(109427, {
 -- === END: 109427 ===
 
 -- === ENTRY: 107776 ===
--- generated: c181471b2208
+-- generated: fc29e7db02c5
 NS.RegisterNamedMob(107776, {
     name = "Kazruul",
     subtitle = "Fel lord",
@@ -10683,7 +10481,6 @@ NS.RegisterNamedMob(107776, {
 
         He previously appeared during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187341,
@@ -10701,7 +10498,7 @@ NS.RegisterNamedMob(107776, {
 -- === END: 107776 ===
 
 -- === ENTRY: 110468 ===
--- generated: bc4e4afc4660
+-- generated: 7d1d6a726fec
 NS.RegisterNamedMob(110468, {
     name = "Kroniss",
     subtitle = "Naga brute · Timeworn",
@@ -10716,7 +10513,6 @@ NS.RegisterNamedMob(110468, {
         { "Status", "Killable" },
     },
     summary = [=[Kroniss is a naga brute located in the Timeworn Strand of Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Torrent",
@@ -10764,7 +10560,7 @@ NS.RegisterNamedMob(97289, {
 -- === END: 97289 ===
 
 -- === ENTRY: 90389 ===
--- generated: 9fbd5c38b0a8
+-- generated: 7add71593736
 NS.RegisterNamedMob(90389, {
     name = "Ishkaneth",
     subtitle = "Nightborne",
@@ -10777,7 +10573,6 @@ NS.RegisterNamedMob(90389, {
         { "Location", "Ley-Ruins of Zarkhenar, Azsuna" },
     },
     summary = [=[Ishkaneth is a nightborne found at the Ley-Ruins of Zarkhenar in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185863,
@@ -10821,7 +10616,7 @@ NS.RegisterNamedMob(90389, {
 -- === END: 90389 ===
 
 -- === ENTRY: 91128 ===
--- generated: 3b2d56b14bf8
+-- generated: 197ca13ec4ff
 NS.RegisterNamedMob(91128, {
     name = "Lagoon Basilisk",
     subtitle = "Basilisk",
@@ -10837,7 +10632,6 @@ NS.RegisterNamedMob(91128, {
     summary = [=[
         Lagoon Basilisks are basilisks located at El'dranil Shallows in Azsuna. They petrified a naga and a sea skrog.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200431,
@@ -10853,7 +10647,7 @@ NS.RegisterNamedMob(91128, {
 -- === END: 91128 ===
 
 -- === ENTRY: 111380 ===
--- generated: 72292ec85cc3
+-- generated: b480abfab730
 NS.RegisterNamedMob(111380, {
     name = "Killer Orca",
     subtitle = "Orca",
@@ -10867,7 +10661,6 @@ NS.RegisterNamedMob(111380, {
         { "Status", "Killable" },
     },
     summary = [=[Killer Orcas are orcas located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221425,
@@ -10910,7 +10703,7 @@ NS.RegisterNamedMob(113806, {
 -- === END: 113806 ===
 
 -- === ENTRY: 89287 ===
--- generated: c379e08fdd14
+-- generated: ea6b4e69438f
 NS.RegisterNamedMob(89287, {
     name = "Queen Kraklaa",
     subtitle = "Makrura · Mak'rana",
@@ -10927,7 +10720,6 @@ NS.RegisterNamedMob(89287, {
     summary = [=[
         Queen Kraklaa was the queen of the makrura in Azsuna who was being controlled by Oublion the Jailer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cavitation Blast",
@@ -10955,7 +10747,7 @@ NS.RegisterNamedMob(89287, {
 -- === END: 89287 ===
 
 -- === ENTRY: 107485 ===
--- generated: 967449786449
+-- generated: 434c919357e5
 NS.RegisterNamedMob(107485, {
     name = "Ishpip",
     subtitle = "Imp",
@@ -10971,7 +10763,6 @@ NS.RegisterNamedMob(107485, {
     summary = [=[
         Ishpip is an imp located in Azsuna. He is the assistant of Bilebrain, and can be found wandering around outside of his master's tower.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203603,
@@ -11001,7 +10792,7 @@ NS.RegisterNamedMob(107485, {
 -- === END: 107485 ===
 
 -- === ENTRY: 109677 ===
--- generated: adf4c061996c
+-- generated: ab87aeedb428
 NS.RegisterNamedMob(109677, {
     name = "Chief Treasurer Jabrill",
     subtitle = "Goblin · Blacksail Crew",
@@ -11016,7 +10807,6 @@ NS.RegisterNamedMob(109677, {
         { "Status", "Killable" },
     },
     summary = [=[Chief Treasurer Jabrill is a goblin located in Dead Man's Bay in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219237,
@@ -11046,7 +10836,7 @@ NS.RegisterNamedMob(109677, {
 -- === END: 109677 ===
 
 -- === ENTRY: 112350 ===
--- generated: 452e3de6135f
+-- generated: 7030aa37d528
 NS.RegisterNamedMob(112350, {
     name = "Withered J'im",
     subtitle = "Nightfallen",
@@ -11059,7 +10849,6 @@ NS.RegisterNamedMob(112350, {
         { "Location", "Isle of the Watchers, Azsuna" },
     },
     summary = [=[Withered J'im is a nightfallen world boss found in a cave on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "More... MORE MORE MORE!",
@@ -11189,7 +10978,7 @@ NS.RegisterNamedMob(105189, {
 -- === END: 105189 ===
 
 -- === ENTRY: 88934 ===
--- generated: 032a519e75f4
+-- generated: 66da015b14e6
 NS.RegisterNamedMob(88934, {
     name = "Kul Tiras Marine (Azsuna)",
     subtitle = "Human · Kul Tiras",
@@ -11204,7 +10993,6 @@ NS.RegisterNamedMob(88934, {
         { "Status", "Killable" },
     },
     summary = [=[Kul Tiras Marines are captured humans from Kul Tiras located in Oceanus Cove in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shield Wall",
@@ -11221,7 +11009,7 @@ NS.RegisterNamedMob(88934, {
 -- === END: 88934 ===
 
 -- === ENTRY: 110909 ===
--- generated: 38d7edf4fec2
+-- generated: c5e2cb214c02
 NS.RegisterNamedMob(110909, {
     name = "Kol'roz the Everburning",
     subtitle = "Doomguard · Burning Legion",
@@ -11236,7 +11024,6 @@ NS.RegisterNamedMob(110909, {
         { "Status", "Killable" },
     },
     summary = [=[Kol'roz the Everburning is a doomguard found in the Felsurge Nest in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170802,
@@ -11264,7 +11051,7 @@ NS.RegisterNamedMob(110909, {
 -- === END: 110909 ===
 
 -- === ENTRY: kobold_drawing ===
--- generated: 64eeba6873d1
+-- generated: 42865abc71e0
 NS.RegisterNamedMob("kobold_drawing", {
     name = "Kobold Drawing",
     subtitle = "Kobold",
@@ -11277,7 +11064,6 @@ NS.RegisterNamedMob("kobold_drawing", {
         { "Location", "Azsuna" },
     },
     summary = [=[Kobold Drawing is a kobold located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219002,
@@ -11352,7 +11138,7 @@ NS.RegisterNamedMob(109326, {
 -- === END: 109326 ===
 
 -- === ENTRY: 90537 ===
--- generated: 550b6a5aa46a
+-- generated: 34ff43e91763
 NS.RegisterNamedMob(90537, {
     name = "Vintner Liastrin",
     subtitle = "Banshee",
@@ -11366,7 +11152,6 @@ NS.RegisterNamedMob(90537, {
         { "Status", "Killable" },
     },
     summary = [=[Vintner Liastrin is a banshee located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Taste Spirits",
@@ -11406,7 +11191,7 @@ NS.RegisterNamedMob(90537, {
 -- === END: 90537 ===
 
 -- === ENTRY: 107105 ===
--- generated: fe00072e6af6
+-- generated: ab060dc9057a
 NS.RegisterNamedMob(107105, {
     name = "Broodmother Lizax",
     subtitle = "Aranasi · Burning Legion",
@@ -11421,7 +11206,6 @@ NS.RegisterNamedMob(107105, {
         { "Status", "Killable" },
     },
     summary = [=[Broodmother Lizax is an aranasi located in Felsurge Nest in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219374,
@@ -11493,7 +11277,7 @@ NS.RegisterNamedMob(107525, {
 -- === END: 107525 ===
 
 -- === ENTRY: 90134 ===
--- generated: c912b08f0ac2
+-- generated: a3c0d802a35e
 NS.RegisterNamedMob(90134, {
     name = "Llothien Grizzly",
     subtitle = "Bear",
@@ -11509,7 +11293,6 @@ NS.RegisterNamedMob(90134, {
     summary = [=[
         Llothien Grizzlies are huge bears that dwell east and west of the ruined town of Llothien in central Azsuna. They prey on the unicorns and sometimes brawl with the hippogryphs in the Llothien Highlands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181346,
@@ -11538,7 +11321,7 @@ NS.RegisterNamedMob(90134, {
 -- === END: 90134 ===
 
 -- === ENTRY: 107216 ===
--- generated: cc5eef86d4dc
+-- generated: 2d99c347c7c8
 NS.RegisterNamedMob(107216, {
     name = "Legion Jailer",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -11554,7 +11337,6 @@ NS.RegisterNamedMob(107216, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Jailers are jailers located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Manacles",
@@ -11584,7 +11366,7 @@ NS.RegisterNamedMob(107216, {
 -- === END: 107216 ===
 
 -- === ENTRY: 91269 ===
--- generated: a2b54c13d8b7
+-- generated: e0f57a473646
 NS.RegisterNamedMob(91269, {
     name = "Llothien Owl",
     subtitle = "Owl",
@@ -11598,7 +11380,6 @@ NS.RegisterNamedMob(91269, {
         { "Status", "Killable" },
     },
     summary = [=[Llothien Owls are owls found in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -11612,7 +11393,7 @@ NS.RegisterNamedMob(91269, {
 -- === END: 91269 ===
 
 -- === ENTRY: 107201 ===
--- generated: 73ffc7c79604
+-- generated: 5c804c05fa31
 NS.RegisterNamedMob(107201, {
     name = "Legion Willbreaker",
     subtitle = "Inquisitor · Burning Legion",
@@ -11628,7 +11409,6 @@ NS.RegisterNamedMob(107201, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Willbreakers are inquisitors located in the Soulrender in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Gaze",
@@ -11657,7 +11437,7 @@ NS.RegisterNamedMob(107201, {
 -- === END: 107201 ===
 
 -- === ENTRY: 116424 ===
--- generated: 0566a23d1532
+-- generated: f50e02e68c02
 NS.RegisterNamedMob(116424, {
     name = "Legion Brutallizer",
     subtitle = "Fel lord · Burning Legion",
@@ -11672,7 +11452,6 @@ NS.RegisterNamedMob(116424, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Brutallizers are fel lords located in the Ruined Sanctum in Azsuna during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187341,
@@ -11759,7 +11538,7 @@ NS.RegisterNamedMob(90507, {
 -- === END: 90507 ===
 
 -- === ENTRY: 100846 ===
--- generated: 56ff521a0a7b
+-- generated: c0d89cc30354
 NS.RegisterNamedMob(100846, {
     name = "Leytusk",
     subtitle = "Boar",
@@ -11773,7 +11552,6 @@ NS.RegisterNamedMob(100846, {
         { "Status", "Killable" },
     },
     summary = [=[Leytusk is a ley infused boar located in northern Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36718,
@@ -11803,7 +11581,7 @@ NS.RegisterNamedMob(100846, {
 -- === END: 100846 ===
 
 -- === ENTRY: 90659 ===
--- generated: 673261afabe6
+-- generated: a1d9b0f2b14f
 NS.RegisterNamedMob(90659, {
     name = "Legion Skyterror",
     subtitle = "Felbat · Burning Legion",
@@ -11818,7 +11596,6 @@ NS.RegisterNamedMob(90659, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Skyterrors are felbats located in Faronaar in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting Bite",
@@ -11846,7 +11623,7 @@ NS.RegisterNamedMob(90659, {
 -- === END: 90659 ===
 
 -- === ENTRY: 108829 ===
--- generated: 42a3d51c2275
+-- generated: a319d33a110e
 NS.RegisterNamedMob(108829, {
     name = "Levantus",
     subtitle = "Kraken",
@@ -11860,7 +11637,6 @@ NS.RegisterNamedMob(108829, {
         { "Status", "Killable" },
     },
     summary = [=[Levantus can be found in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Gust of Wind",
@@ -11942,7 +11718,7 @@ NS.RegisterNamedMob(108829, {
 -- === END: 108829 ===
 
 -- === ENTRY: 115817 ===
--- generated: 1364f1da8880
+-- generated: 057ea578ef79
 NS.RegisterNamedMob(115817, {
     name = "Ley-Ruins Thirster",
     subtitle = "Withered",
@@ -11958,7 +11734,6 @@ NS.RegisterNamedMob(115817, {
     summary = [=[
         Ley-Ruins Thirsters are withered located in a cave in Ley-Ruins of Zarkhenar in Azsuna during The Art of Flow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nether Touch",
@@ -11977,7 +11752,7 @@ NS.RegisterNamedMob(115817, {
 -- === END: 115817 ===
 
 -- === ENTRY: 91265 ===
--- generated: abf5d4a6ab0b
+-- generated: d07419ad3e76
 NS.RegisterNamedMob(91265, {
     name = "Llothien Fox",
     subtitle = "Fox",
@@ -11991,7 +11766,6 @@ NS.RegisterNamedMob(91265, {
         { "Status", "Killable" },
     },
     summary = [=[Llothien Foxes are foxes found in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -12066,7 +11840,7 @@ NS.RegisterNamedMob(91267, {
 -- === END: 91267 ===
 
 -- === ENTRY: 90901 ===
--- generated: 5cffac4e7b9f
+-- generated: 34b9776c5ced
 NS.RegisterNamedMob(90901, {
     name = "Pridelord Meowl",
     subtitle = "Owlcat",
@@ -12082,7 +11856,6 @@ NS.RegisterNamedMob(90901, {
     summary = [=[
         Pridelord Meowl is a large owlcat who can be seen sleeping in a medium-sized house in Llothien, east of Azurewing Repose in central Azsuna. He is the alpha male of the ruins' carnivorous owlcats. Farondis doesn't like him, and demands that he be taken down.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213822,
@@ -12159,7 +11932,7 @@ NS.RegisterNamedMob(109653, {
 -- === END: 109653 ===
 
 -- === ENTRY: 107200 ===
--- generated: aca9e9ba99d5
+-- generated: d5bdf7b556fb
 NS.RegisterNamedMob(107200, {
     name = "Mal'serus",
     subtitle = "Nathrezim · Burning Legion",
@@ -12179,7 +11952,6 @@ NS.RegisterNamedMob(107200, {
 
         He previously attacked Gadgetzan in Tanaris during the Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240006,
@@ -12197,7 +11969,7 @@ NS.RegisterNamedMob(107200, {
 -- === END: 107200 ===
 
 -- === ENTRY: 86535 ===
--- generated: 54991f09a8e7
+-- generated: 931f5a55e633
 NS.RegisterNamedMob(86535, {
     name = "Overseer Lykill",
     subtitle = "Jailer (demon)",
@@ -12216,7 +11988,6 @@ NS.RegisterNamedMob(86535, {
 
         He later appeared in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185900,
@@ -12261,7 +12032,7 @@ NS.RegisterNamedMob(113810, {
 -- === END: 113810 ===
 
 -- === ENTRY: 120939 ===
--- generated: 2fbe75c36043
+-- generated: 6013dbad9f19
 NS.RegisterNamedMob(120939, {
     name = "Maleficent Inquisitor",
     subtitle = "Inquisitor · Burning Legion",
@@ -12278,7 +12049,6 @@ NS.RegisterNamedMob(120939, {
     summary = [=[
         Maleficent Inquisitors are inquisitors located in Azsuna, Val'sharah and Highmountain during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mindwrack",
@@ -12300,7 +12070,7 @@ NS.RegisterNamedMob(120939, {
 -- === END: 120939 ===
 
 -- === ENTRY: 109070 ===
--- generated: b8b8d091adb2
+-- generated: e012c0c3f10d
 NS.RegisterNamedMob(109070, {
     name = "Lost Gatherer",
     subtitle = "Spectre",
@@ -12314,7 +12084,6 @@ NS.RegisterNamedMob(109070, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Gatherers are spectres located in Azsuna. They guard an Aethril Cluster.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Leech Vitality",
@@ -12331,7 +12100,7 @@ NS.RegisterNamedMob(109070, {
 -- === END: 109070 ===
 
 -- === ENTRY: moarg_bonecrusher ===
--- generated: 1b351128f5fd
+-- generated: d7c91cb651b3
 NS.RegisterNamedMob("moarg_bonecrusher", {
     name = "Mo'arg Bonecrusher",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -12348,7 +12117,6 @@ NS.RegisterNamedMob("moarg_bonecrusher", {
     summary = [=[
         Mo'arg Bonecrushers are mo'arg brutes that appear at the Legion Invasion locations, Legion Assaults locations and on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238586,
@@ -12367,7 +12135,7 @@ NS.RegisterNamedMob("moarg_bonecrusher", {
 -- === END: moarg_bonecrusher ===
 
 -- === ENTRY: 107135 ===
--- generated: f0bc37fab437
+-- generated: 9f0935b07687
 NS.RegisterNamedMob(107135, {
     name = "Manastalker",
     subtitle = "Felstalker · Burning Legion",
@@ -12383,7 +12151,6 @@ NS.RegisterNamedMob(107135, {
         { "Status", "Killable" },
     },
     summary = [=[Manastalkers are felstalkers located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Infected",
@@ -12415,7 +12182,7 @@ NS.RegisterNamedMob(107135, {
 -- === END: 107135 ===
 
 -- === ENTRY: 90526 ===
--- generated: 2bfdbebd5b6a
+-- generated: 2bbe366fb557
 NS.RegisterNamedMob(90526, {
     name = "Lost Laborer",
     subtitle = "Spectre",
@@ -12430,7 +12197,6 @@ NS.RegisterNamedMob(90526, {
         { "Status", "Killable" },
     },
     summary = [=[Lost Laborers are spectres located in the Lost Orchard in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160372,
@@ -12485,7 +12251,7 @@ NS.RegisterNamedMob(109324, {
 -- === END: 109324 ===
 
 -- === ENTRY: 90985 ===
--- generated: cbb52d9f29ea
+-- generated: bed63de32777
 NS.RegisterNamedMob(90985, {
     name = "Lost Tormenter",
     subtitle = "Spectre",
@@ -12501,7 +12267,6 @@ NS.RegisterNamedMob(90985, {
     summary = [=[
         Lost Tormenters are spectres located in the Lost Orchard in Azsuna. They can be found attacking Tormented Stagwing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 160372,
@@ -12541,7 +12306,7 @@ NS.RegisterNamedMob(90985, {
 -- === END: 90985 ===
 
 -- === ENTRY: 90313 ===
--- generated: 6261a743aba3
+-- generated: fe6eff4d33e1
 NS.RegisterNamedMob(90313, {
     name = "Llothien Prowler",
     subtitle = "Owlcat",
@@ -12557,7 +12322,6 @@ NS.RegisterNamedMob(90313, {
     summary = [=[
         The Llothien Prowlers are large owlcats that live in the ruined town of Llothien, near the Azurewing Repose in central Azsuna. Farondis dislikes these carnivores, and wants a set number of them thinned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 36332,
@@ -12647,7 +12411,7 @@ NS.RegisterNamedMob(244780, {
 -- === END: 244780 ===
 
 -- === ENTRY: 108535 ===
--- generated: f8bd5e4f6d6b
+-- generated: 263c9fc1d661
 NS.RegisterNamedMob(108535, {
     name = "Marsh Hydra",
     subtitle = "Hydra",
@@ -12664,7 +12428,6 @@ NS.RegisterNamedMob(108535, {
     summary = [=[
         Marsh Hydras are hydras found at the Sundered Shoals in Suramar and asleep at the Tidal Marsh in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161577,
@@ -12702,7 +12465,7 @@ NS.RegisterNamedMob(108535, {
 -- === END: 108535 ===
 
 -- === ENTRY: 89286 ===
--- generated: a25d6bf6b610
+-- generated: a4b414bf411f
 NS.RegisterNamedMob(89286, {
     name = "Mak'rana Elder",
     subtitle = "Makrura · Mak'rana",
@@ -12717,7 +12480,6 @@ NS.RegisterNamedMob(89286, {
         { "Status", "Killable" },
     },
     summary = [=[Mak'rana Elders are makrura found at Mak'rana in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174793,
@@ -12748,7 +12510,7 @@ NS.RegisterNamedMob(89286, {
 -- === END: 89286 ===
 
 -- === ENTRY: 89053 ===
--- generated: 641acfc85ade
+-- generated: b7a2364e604e
 NS.RegisterNamedMob(89053, {
     name = "Mak'rana Warrior",
     subtitle = "Makrura · Mak'rana",
@@ -12763,7 +12525,6 @@ NS.RegisterNamedMob(89053, {
         { "Status", "Killable" },
     },
     summary = [=[Mak'rana Warriors are makrura found at Mak'rana in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181394,
@@ -12787,7 +12548,7 @@ NS.RegisterNamedMob(89053, {
 -- === END: 89053 ===
 
 -- === ENTRY: 90621 ===
--- generated: bb46a76fd818
+-- generated: 26cde86e5b79
 NS.RegisterNamedMob(90621, {
     name = "Nightglaive the Traitor",
     subtitle = "Night elf · Burning Legion",
@@ -12802,7 +12563,6 @@ NS.RegisterNamedMob(90621, {
         { "Status", "Killable" },
     },
     summary = [=[Nightglaive the Traitor is a night elf demon located at Traitor's Overlook in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209317,
@@ -12847,7 +12607,7 @@ NS.RegisterNamedMob(90621, {
 -- === END: 90621 ===
 
 -- === ENTRY: 107328 ===
--- generated: 36c9846d7a7a
+-- generated: 2a8064fd8488
 NS.RegisterNamedMob(107328, {
     name = "Netherflame Infernal",
     subtitle = "Infernal",
@@ -12862,7 +12622,6 @@ NS.RegisterNamedMob(107328, {
         { "Status", "Killable" },
     },
     summary = [=[Netherflame Infernals are infernals located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218625,
@@ -12890,7 +12649,7 @@ NS.RegisterNamedMob(107328, {
 -- === END: 107328 ===
 
 -- === ENTRY: 90164 ===
--- generated: 475db338f34f
+-- generated: d62009903f1c
 NS.RegisterNamedMob(90164, {
     name = "Warbringer Mox'na",
     subtitle = "Wrathguard · Burning Legion",
@@ -12905,7 +12664,6 @@ NS.RegisterNamedMob(90164, {
         { "Status", "Killable" },
     },
     summary = [=[Warbringer Mox'na is a wrathguard located in Old Coast Path in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Legion Command",
@@ -12932,7 +12690,7 @@ NS.RegisterNamedMob(90164, {
 -- === END: 90164 ===
 
 -- === ENTRY: 103176 ===
--- generated: d28d878492bf
+-- generated: 59a6e1496dfb
 NS.RegisterNamedMob(103176, {
     name = "Mo'arg Crusher",
     subtitle = "Mo'arg brute",
@@ -12946,7 +12704,6 @@ NS.RegisterNamedMob(103176, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Crushers are mo'arg brutes located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Obliterate",
@@ -12983,7 +12740,7 @@ NS.RegisterNamedMob(103176, {
 -- === END: 103176 ===
 
 -- === ENTRY: 109826 ===
--- generated: 6e734c61dfac
+-- generated: bd169a3d744b
 NS.RegisterNamedMob(109826, {
     name = "Nightfallen Hungerer",
     subtitle = "Named Creature",
@@ -12997,7 +12754,6 @@ NS.RegisterNamedMob(109826, {
     summary = [=[
         Nightfallen Hungerers are nightfallen located in the Ley-Ruins of Zarkhenar in Azsuna. Some of them transform into withered and run away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181500,
@@ -13039,7 +12795,7 @@ NS.RegisterNamedMob(109826, {
 -- === END: 109826 ===
 
 -- === ENTRY: 89865 ===
--- generated: 2ad8369778fc
+-- generated: 3030ee7d6289
 NS.RegisterNamedMob(89865, {
     name = "Mrrgrl the Tide Reaver",
     subtitle = "Murloc",
@@ -13053,7 +12809,6 @@ NS.RegisterNamedMob(89865, {
         { "Status", "Killable" },
     },
     summary = [=[Mrrgrl the Tide Reaver is a murloc located in El'dranil Shallows in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186639,
@@ -13094,7 +12849,7 @@ NS.RegisterNamedMob(89865, {
 -- === END: 89865 ===
 
 -- === ENTRY: 102066 ===
--- generated: cb821170474e
+-- generated: 1edff81f32f2
 NS.RegisterNamedMob(102066, {
     name = "Ocean Guardian",
     subtitle = "Sea giant",
@@ -13108,7 +12863,6 @@ NS.RegisterNamedMob(102066, {
         { "Status", "Killable" },
     },
     summary = [=[Ocean Guardians are sea giants located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Punt",
@@ -13133,7 +12887,7 @@ NS.RegisterNamedMob(102066, {
 -- === END: 102066 ===
 
 -- === ENTRY: 108136 ===
--- generated: 025e9ad1be69
+-- generated: 46445b768bdb
 NS.RegisterNamedMob(108136, {
     name = "The Muscle",
     subtitle = "Ogre · Blacksail Crew",
@@ -13148,7 +12902,6 @@ NS.RegisterNamedMob(108136, {
         { "Status", "Killable" },
     },
     summary = [=[The Muscle is an ogre located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163773,
@@ -13187,7 +12940,7 @@ NS.RegisterNamedMob(108136, {
 -- === END: 108136 ===
 
 -- === ENTRY: 93622 ===
--- generated: 83a783d25088
+-- generated: f9ad637e9369
 NS.RegisterNamedMob(93622, {
     name = "Mortiferous",
     subtitle = "Nathrezim · Burning Legion",
@@ -13204,7 +12957,6 @@ NS.RegisterNamedMob(93622, {
     summary = [=[
         Mortiferous is a nathrezim found on the Faronaar Front in Azsuna. He is convinced that the Burning Legion will inevitably win and that there is nothing anyone can do to stop it. As he is seen issuing orders to the demons within the Faronaar Front, he is presumably their leader. Although always present, he can only be attacked while the world quest DANGER: Mortiferous is available; at all other times, he appears transparent and invulnerable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186620,
@@ -13263,7 +13015,7 @@ NS.RegisterNamedMob(93622, {
 -- === END: 93622 ===
 
 -- === ENTRY: 91459 ===
--- generated: 472992e92628
+-- generated: df4e69e09c29
 NS.RegisterNamedMob(91459, {
     name = "Naga Brute",
     subtitle = "Naga brute · Hatecoil",
@@ -13278,7 +13030,6 @@ NS.RegisterNamedMob(91459, {
         { "Status", "Killable" },
     },
     summary = [=[Naga Brutes are naga brutes located in Nar'thalas Academy of Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slam",
@@ -13295,7 +13046,7 @@ NS.RegisterNamedMob(91459, {
 -- === END: 91459 ===
 
 -- === ENTRY: 90005 ===
--- generated: 6cafc394b4e5
+-- generated: 0cd327467c16
 NS.RegisterNamedMob(90005, {
     name = "Nightfallen Construct",
     subtitle = "Arcane golem",
@@ -13310,7 +13061,6 @@ NS.RegisterNamedMob(90005, {
         { "Status", "Killable" },
     },
     summary = [=[Nightfallen Constructs are arcane golems located in Azsuna and Falanaar in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181477,
@@ -13335,7 +13085,7 @@ NS.RegisterNamedMob(90005, {
 -- === END: 90005 ===
 
 -- === ENTRY: 90616 ===
--- generated: 5a6a377327e2
+-- generated: 3d01ab89a077
 NS.RegisterNamedMob(90616, {
     name = "Nightfallen Overseer",
     subtitle = "Nightfallen",
@@ -13349,7 +13099,6 @@ NS.RegisterNamedMob(90616, {
         { "Status", "Killable" },
     },
     summary = [=[Nightfallen Overseers are nightfallen located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energy Drain",
@@ -13378,7 +13127,7 @@ NS.RegisterNamedMob(90616, {
 -- === END: 90616 ===
 
 -- === ENTRY: 106695 ===
--- generated: a0d22bb53e5a
+-- generated: c1f0631676ec
 NS.RegisterNamedMob(106695, {
     name = "Nightborne Animator",
     subtitle = "Nightborne",
@@ -13392,7 +13141,6 @@ NS.RegisterNamedMob(106695, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Animators are nightborne located at The Ruined Sanctum in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -13520,7 +13268,7 @@ NS.RegisterNamedMob("normantis", {
 -- === END: normantis ===
 
 -- === ENTRY: 16875 ===
--- generated: 0712d5e8cca2
+-- generated: 62c4e430dc70
 NS.RegisterNamedMob(16875, {
     name = "Netherbeak",
     subtitle = "Hippogryph",
@@ -13536,7 +13284,6 @@ NS.RegisterNamedMob(16875, {
     summary = [=[
         Netherbeak is a large purple-violet hippogryph found flying high in west central Azsuna, west of Azurewing Repose. Only hunters who have the secrets of taming Feathermanes can coax it down from stealth mode. He, however, is very aggressive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stealth",
@@ -13549,7 +13296,7 @@ NS.RegisterNamedMob(16875, {
 -- === END: 16875 ===
 
 -- === ENTRY: 106782 ===
--- generated: 65a1b27e4da7
+-- generated: 36eabb3ecb4e
 NS.RegisterNamedMob(106782, {
     name = "Nightborne Foehunter",
     subtitle = "Nightborne",
@@ -13563,7 +13310,6 @@ NS.RegisterNamedMob(106782, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Foehunters are nightborne located at the Ruined Sanctum in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -13593,7 +13339,7 @@ NS.RegisterNamedMob(106782, {
 -- === END: 106782 ===
 
 -- === ENTRY: 117819 ===
--- generated: f65de4640bf2
+-- generated: ec253a9a1e07
 NS.RegisterNamedMob(117819, {
     name = "Nightwing Terror",
     subtitle = "Felbat · Burning Legion",
@@ -13608,7 +13354,6 @@ NS.RegisterNamedMob(117819, {
         { "Status", "Killable" },
     },
     summary = [=[Nightwing Terrors are felbats located in Azsuna during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -13641,7 +13386,7 @@ NS.RegisterNamedMob(113802, {
 -- === END: 113802 ===
 
 -- === ENTRY: 120786 ===
--- generated: d4bf24ef797c
+-- generated: ba14207638af
 NS.RegisterNamedMob(120786, {
     name = "Observant Eye",
     subtitle = "Guardian eye · Burning Legion",
@@ -13658,7 +13403,6 @@ NS.RegisterNamedMob(120786, {
     summary = [=[
         Observant Eyes are guardian eyes located on the Broken Shore, and in Azshara and Stormheim during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Demonic Insight",
@@ -13719,7 +13463,7 @@ NS.RegisterNamedMob(89101, {
 -- === END: 89101 ===
 
 -- === ENTRY: 111754 ===
--- generated: 2d36c0341438
+-- generated: 5e2371890006
 NS.RegisterNamedMob(111754, {
     name = "Outpouring Eye",
     subtitle = "Guardian eye · Burning Legion",
@@ -13734,7 +13478,6 @@ NS.RegisterNamedMob(111754, {
         { "Status", "Killable" },
     },
     summary = [=[Outpouring Eyes are guardian eyes located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Outpouring Eye",
@@ -13749,7 +13492,7 @@ NS.RegisterNamedMob(111754, {
 -- === END: 111754 ===
 
 -- === ENTRY: 89350 ===
--- generated: 068ae2e830cc
+-- generated: 778f45a8e422
 NS.RegisterNamedMob(89350, {
     name = "Oublion",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -13769,7 +13512,6 @@ NS.RegisterNamedMob(89350, {
 
         He later traveled to Azsuna where he corrupts the makrura and gilgoblins into attacking the region.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183020,
@@ -13805,7 +13547,7 @@ NS.RegisterNamedMob(89350, {
 -- === END: 89350 ===
 
 -- === ENTRY: 108348 ===
--- generated: 68922d48a7ed
+-- generated: b2891ae93243
 NS.RegisterNamedMob(108348, {
     name = "Potent Familiar",
     subtitle = "Arcane elemental",
@@ -13819,7 +13561,6 @@ NS.RegisterNamedMob(108348, {
         { "Status", "Killable" },
     },
     summary = [=[Potent Familiars are arcane elementals found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221405,
@@ -13857,7 +13598,7 @@ NS.RegisterNamedMob(104258, {
 -- === END: 104258 ===
 
 -- === ENTRY: 117792 ===
--- generated: 71b5e5a95d8e
+-- generated: ba62288cba5d
 NS.RegisterNamedMob(117792, {
     name = "Qixgor the Hungerer",
     subtitle = "Beholder · Burning Legion",
@@ -13872,7 +13613,6 @@ NS.RegisterNamedMob(117792, {
         { "Status", "Killable" },
     },
     summary = [=[Qixgor the Hungerer is a beholder located in Farondale in Azsuna during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175212,
@@ -13940,7 +13680,7 @@ NS.RegisterNamedMob(89390, {
 -- === END: 89390 ===
 
 -- === ENTRY: cailyn_paledoom ===
--- generated: b1a538f6cd66
+-- generated: a893f3a80ad3
 NS.RegisterNamedMob("cailyn_paledoom", {
     name = "Cailyn Paledoom",
     subtitle = "Blood elf · Burning Legion",
@@ -13959,7 +13699,6 @@ NS.RegisterNamedMob("cailyn_paledoom", {
 
         Years later, he was among those freed during the Burning Legion's assault on the Vault of the Wardens. He eventually made his way to Azsuna, where he left the Illidari and became a Felsworn after being tempted by Cordana Felsong.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197641,
@@ -14001,7 +13740,7 @@ NS.RegisterNamedMob("cailyn_paledoom", {
 -- === END: cailyn_paledoom ===
 
 -- === ENTRY: 99087 ===
--- generated: a80760f19c5b
+-- generated: 8082966e8474
 NS.RegisterNamedMob(99087, {
     name = "Ranaris",
     subtitle = "Night elf",
@@ -14017,7 +13756,6 @@ NS.RegisterNamedMob(99087, {
     summary = [=[
         Ranaris is a night elf located in El'dranil Shallows in Azsuna. He betrayed and abandoned Celea and her partner during the fallout of the Great Sundering, which had them killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167012,
@@ -14040,7 +13778,7 @@ NS.RegisterNamedMob(99087, {
 -- === END: 99087 ===
 
 -- === ENTRY: 91155 ===
--- generated: 24b65f2a1dd7
+-- generated: e3d6f2bea184
 NS.RegisterNamedMob(91155, {
     name = "Orbyth",
     subtitle = "Nightborne construct",
@@ -14057,7 +13795,6 @@ NS.RegisterNamedMob(91155, {
     summary = [=[
         Orbyth is a broken nightborne construct located at the Ley-Ruins of Zarkhenar in Azsuna. It later is reactivated to fight Senegos at Azurewing Repose.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216478,
@@ -14084,7 +13821,7 @@ NS.RegisterNamedMob(91155, {
 -- === END: 91155 ===
 
 -- === ENTRY: 110619 ===
--- generated: de906e1d6b54
+-- generated: 8691fd6929fd
 NS.RegisterNamedMob(110619, {
     name = "Mother Ozram",
     subtitle = "Imp mother · Burning Legion",
@@ -14099,7 +13836,6 @@ NS.RegisterNamedMob(110619, {
         { "Status", "Killable" },
     },
     summary = [=[Mother Ozram is an Imp mother located in Trickster's Cut in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200393,
@@ -14122,7 +13858,7 @@ NS.RegisterNamedMob(110619, {
 -- === END: 110619 ===
 
 -- === ENTRY: 108137 ===
--- generated: 09e43eb6363d
+-- generated: d6134931cb78
 NS.RegisterNamedMob(108137, {
     name = "First Mate Oxswain",
     subtitle = "Tauren · Blacksail Crew",
@@ -14137,7 +13873,6 @@ NS.RegisterNamedMob(108137, {
         { "Status", "Killable" },
     },
     summary = [=[First Mate Oxswain is a tauren located on a ship in Dead Man's Bay in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221348,
@@ -14165,7 +13900,7 @@ NS.RegisterNamedMob(108137, {
 -- === END: 108137 ===
 
 -- === ENTRY: 115242 ===
--- generated: 54188772e7b2
+-- generated: 9e4ad6b7aa94
 NS.RegisterNamedMob(115242, {
     name = "Master Gunner Prix",
     subtitle = "Gnome · Blacksail Crew",
@@ -14180,7 +13915,6 @@ NS.RegisterNamedMob(115242, {
         { "Status", "Killable" },
     },
     summary = [=[Master Gunner Prix is a gnome located at the Dead Man's Bay of Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240075,
@@ -14220,7 +13954,7 @@ NS.RegisterNamedMob(115242, {
 -- === END: 115242 ===
 
 -- === ENTRY: 99846 ===
--- generated: be9f6d902b0a
+-- generated: 58dbe917b02e
 NS.RegisterNamedMob(99846, {
     name = "Raging Earth",
     subtitle = "Earth elemental",
@@ -14236,7 +13970,6 @@ NS.RegisterNamedMob(99846, {
     summary = [=[
         Raging Earths are earth elementals located in Azsuna, Val'sharah, and Bloodhunt Highland in Highmountain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223963,
@@ -14272,7 +14005,7 @@ NS.RegisterNamedMob(102300, {
 -- === END: 102300 ===
 
 -- === ENTRY: 109504 ===
--- generated: 4d0e362cc137
+-- generated: 93acd91324c0
 NS.RegisterNamedMob(109504, {
     name = "Ragemaw",
     subtitle = "Fel beast · Burning Legion",
@@ -14287,7 +14020,6 @@ NS.RegisterNamedMob(109504, {
         { "Status", "Killable" },
     },
     summary = [=[Ragemaw is a fel beast found in the Fiendish Vault in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39425,
@@ -14319,7 +14051,7 @@ NS.RegisterNamedMob(109504, {
 -- === END: 109504 ===
 
 -- === ENTRY: 91371 ===
--- generated: 4683c7f0fa25
+-- generated: 3692b910399c
 NS.RegisterNamedMob(91371, {
     name = "Old 'n' Oil",
     subtitle = "Ooze",
@@ -14333,7 +14065,6 @@ NS.RegisterNamedMob(91371, {
         { "Status", "Killable" },
     },
     summary = [=[Old 'n' Oil are oozes coming up from Mystically Sealed Olive Oils in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Splash of Spirits",
@@ -14353,7 +14084,7 @@ NS.RegisterNamedMob(91371, {
 -- === END: 91371 ===
 
 -- === ENTRY: 111088 ===
--- generated: ccc7285e5472
+-- generated: e7b8b353c018
 NS.RegisterNamedMob(111088, {
     name = "Lord Perdition",
     subtitle = "Fel lord · Burning Legion",
@@ -14373,7 +14104,6 @@ NS.RegisterNamedMob(111088, {
 
         Later he appears in Faronaar in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185827,
@@ -14414,7 +14144,7 @@ NS.RegisterNamedMob(111088, {
 -- === END: 111088 ===
 
 -- === ENTRY: 109124 ===
--- generated: 58b10e8ef370
+-- generated: 784980263fee
 NS.RegisterNamedMob(109124, {
     name = "Pondswallow Frog",
     subtitle = "Frog",
@@ -14428,7 +14158,6 @@ NS.RegisterNamedMob(109124, {
         { "Status", "Killable" },
     },
     summary = [=[Pondswallow Frogs are frogs found at various areas in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158499,
@@ -14444,7 +14173,7 @@ NS.RegisterNamedMob(109124, {
 -- === END: 109124 ===
 
 -- === ENTRY: 88100 ===
--- generated: 2c60ffb1b27d
+-- generated: 97bfdce13fe1
 NS.RegisterNamedMob(88100, {
     name = "Salteye Shoresprinter",
     subtitle = "Murloc · Salteye",
@@ -14459,7 +14188,6 @@ NS.RegisterNamedMob(88100, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Shoresprinters are murlocs located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7357,
@@ -14475,7 +14203,7 @@ NS.RegisterNamedMob(88100, {
 -- === END: 88100 ===
 
 -- === ENTRY: 88099 ===
--- generated: aaac5ef72315
+-- generated: 74766d0fee1e
 NS.RegisterNamedMob(88099, {
     name = "Salteye Hookblade",
     subtitle = "Murloc · Salteye",
@@ -14491,7 +14219,6 @@ NS.RegisterNamedMob(88099, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Hookblades are murlocs located in El'dranil Shallows in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181533,
@@ -14558,7 +14285,7 @@ NS.RegisterNamedMob(119880, {
 -- === END: 119880 ===
 
 -- === ENTRY: 89016 ===
--- generated: 2ee2dcf001d1
+-- generated: e0b2acc610a4
 NS.RegisterNamedMob(89016, {
     name = "Ravyn-Drath",
     subtitle = "Lion seal",
@@ -14572,7 +14299,6 @@ NS.RegisterNamedMob(89016, {
         { "Status", "Killable" },
     },
     summary = [=[Ravyn-Drath is a lion seal located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185741,
@@ -14642,7 +14368,7 @@ NS.RegisterNamedMob(108088, {
 -- === END: 108088 ===
 
 -- === ENTRY: 90243 ===
--- generated: 960c6dfba704
+-- generated: 3fa9005fd0dc
 NS.RegisterNamedMob(90243, {
     name = "Rift Wraith",
     subtitle = "Arcane elemental",
@@ -14656,7 +14382,6 @@ NS.RegisterNamedMob(90243, {
         { "Status", "Killable" },
     },
     summary = [=[Rift Wraiths are arcane elementals located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Resonance",
@@ -14682,7 +14407,7 @@ NS.RegisterNamedMob(90243, {
 -- === END: 90243 ===
 
 -- === ENTRY: 113796 ===
--- generated: 169108b5b536
+-- generated: 90c0869b74bc
 NS.RegisterNamedMob(113796, {
     name = "Alex Ringe",
     subtitle = "Human",
@@ -14698,7 +14423,6 @@ NS.RegisterNamedMob(113796, {
     summary = [=[
         Alex Ringe is a human located at the Old Coast Path in Azsuna. He is part of a group of pirates who are stationed on the hills above. They protect their treasure in the cave nearby and will attack anyone who steals it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 60842,
@@ -14736,7 +14460,7 @@ NS.RegisterNamedMob(113801, {
 -- === END: 113801 ===
 
 -- === ENTRY: 110573 ===
--- generated: dbdd02e0c44f
+-- generated: 12a52e813d37
 NS.RegisterNamedMob(110573, {
     name = "Salteye Fishmonger",
     subtitle = "Murloc · Salteye",
@@ -14753,7 +14477,6 @@ NS.RegisterNamedMob(110573, {
     summary = [=[
         Salteye Fishmongers are murlocs found throwing rocks into the Huge Cursed Queenfish School at the El'dranil Shallows in Azsuna when Huge Cursed Queenfish (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181533,
@@ -14774,7 +14497,7 @@ NS.RegisterNamedMob(110573, {
 -- === END: 110573 ===
 
 -- === ENTRY: 113866 ===
--- generated: f93e3a1c4bf2
+-- generated: cd09db24151f
 NS.RegisterNamedMob(113866, {
     name = "Salteye Clam Vanquisher",
     subtitle = "Murloc · Salteye",
@@ -14789,7 +14512,6 @@ NS.RegisterNamedMob(113866, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Clam Vanquishers are murlocs located in El'dranil Shallows in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181533,
@@ -14832,7 +14554,7 @@ NS.RegisterNamedMob(102248, {
 -- === END: 102248 ===
 
 -- === ENTRY: 111630 ===
--- generated: 56ec055e002b
+-- generated: 56d265762bd0
 NS.RegisterNamedMob(111630, {
     name = "Salteye Beast-Tamer",
     subtitle = "Murloc · Salteye",
@@ -14847,7 +14569,6 @@ NS.RegisterNamedMob(111630, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Warriors are murlocs found on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222343,
@@ -14866,7 +14587,7 @@ NS.RegisterNamedMob(111630, {
 -- === END: 111630 ===
 
 -- === ENTRY: 102338 ===
--- generated: e15e4570c418
+-- generated: 7f1eb064ea77
 NS.RegisterNamedMob(102338, {
     name = "Salteye Skrog-Hunter",
     subtitle = "Murloc · Salteye",
@@ -14881,7 +14602,6 @@ NS.RegisterNamedMob(102338, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Skrog-Hunters are attracted to players in Azsuna carrying the Skrog Toenail.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181533,
@@ -14901,7 +14621,7 @@ NS.RegisterNamedMob(102338, {
 -- === END: 102338 ===
 
 -- === ENTRY: 111598 ===
--- generated: 42de6b047f24
+-- generated: 4a50d96e572b
 NS.RegisterNamedMob(111598, {
     name = "Salteye Oracle",
     subtitle = "Murloc · Salteye",
@@ -14916,7 +14636,6 @@ NS.RegisterNamedMob(111598, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Oracles are murlocs found on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222242,
@@ -14935,7 +14654,7 @@ NS.RegisterNamedMob(111598, {
 -- === END: 111598 ===
 
 -- === ENTRY: 107439 ===
--- generated: 03d9e3204b4d
+-- generated: 2c93c192273a
 NS.RegisterNamedMob(107439, {
     name = "Salteye Beastfeeder",
     subtitle = "Murloc · Salteye",
@@ -14950,7 +14669,6 @@ NS.RegisterNamedMob(107439, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Beastfeeders are murlocs located in El'dranil Shallows in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181533,
@@ -14978,7 +14696,7 @@ NS.RegisterNamedMob(107439, {
 -- === END: 107439 ===
 
 -- === ENTRY: 90242 ===
--- generated: e314fd059073
+-- generated: 7da0bd24032f
 NS.RegisterNamedMob(90242, {
     name = "Rift Wyrm",
     subtitle = "Mana wyrm",
@@ -14993,7 +14711,6 @@ NS.RegisterNamedMob(90242, {
         { "Status", "Killable" },
     },
     summary = [=[Rift Wyrms are mana wyrms located at the Ley-Ruins of Zarkhenar in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182835,
@@ -15014,7 +14731,7 @@ NS.RegisterNamedMob(90242, {
 -- === END: 90242 ===
 
 -- === ENTRY: 105838 ===
--- generated: b1bb2815917e
+-- generated: f60c4386d0bb
 NS.RegisterNamedMob(105838, {
     name = "Redcrested Heron",
     subtitle = "Crane",
@@ -15028,7 +14745,6 @@ NS.RegisterNamedMob(105838, {
         { "Status", "Killable" },
     },
     summary = [=[Redcrested Herons are cranes found at the Olivian Veil in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -15042,7 +14758,7 @@ NS.RegisterNamedMob(105838, {
 -- === END: 105838 ===
 
 -- === ENTRY: 102666 ===
--- generated: 3052ab27237b
+-- generated: 6504bdecc163
 NS.RegisterNamedMob(102666, {
     name = "Reef Ravager",
     subtitle = "Shark",
@@ -15056,7 +14772,6 @@ NS.RegisterNamedMob(102666, {
         { "Status", "Killable" },
     },
     summary = [=[Reef Ravagers are sharks found at Lithduin Reef in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -15090,7 +14805,7 @@ NS.RegisterNamedMob(104575, {
 -- === END: 104575 ===
 
 -- === ENTRY: 88888 ===
--- generated: 05cd8fd75dea
+-- generated: cf45ecb52b00
 NS.RegisterNamedMob(88888, {
     name = "Sentry Brute",
     subtitle = "Sea giant",
@@ -15104,7 +14819,6 @@ NS.RegisterNamedMob(88888, {
         { "Status", "Killable" },
     },
     summary = [=[Sentry Brutes are sea giants located at Shipwreck Arena in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182670,
@@ -15134,7 +14848,7 @@ NS.RegisterNamedMob(88888, {
 -- === END: 88888 ===
 
 -- === ENTRY: 115751 ===
--- generated: ef564247f494
+-- generated: 36832e5af28f
 NS.RegisterNamedMob(115751, {
     name = "Seirdr",
     subtitle = "Vrykul · Helarjar",
@@ -15149,7 +14863,6 @@ NS.RegisterNamedMob(115751, {
         { "Status", "Killable" },
     },
     summary = [=[Seirdr is a vrykul found at Grey Shoals in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brackish Bolt",
@@ -15211,7 +14924,7 @@ NS.RegisterNamedMob(111414, {
 -- === END: 111414 ===
 
 -- === ENTRY: 88871 ===
--- generated: 9805de6dde9e
+-- generated: 6b71d07a8178
 NS.RegisterNamedMob(88871, {
     name = "Salteye Spearwaver",
     subtitle = "Murloc · Salteye",
@@ -15226,7 +14939,6 @@ NS.RegisterNamedMob(88871, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Spearwavers are murlocs located south of El'dranil Shallows in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179088,
@@ -15245,7 +14957,7 @@ NS.RegisterNamedMob(88871, {
 -- === END: 88871 ===
 
 -- === ENTRY: sea_skrog_drawing ===
--- generated: f4a07ffca118
+-- generated: 150d7bb67d2f
 NS.RegisterNamedMob("sea_skrog_drawing", {
     name = "Sea Skrog Drawing",
     subtitle = "Sea giant",
@@ -15258,7 +14970,6 @@ NS.RegisterNamedMob("sea_skrog_drawing", {
         { "Location", "Azsuna" },
     },
     summary = [=[Sea Skrog Drawings are sea giants located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crushing Waters",
@@ -15297,7 +15008,7 @@ NS.RegisterNamedMob("sea_skrog_drawing", {
 -- === END: sea_skrog_drawing ===
 
 -- === ENTRY: savage_dreadstalker ===
--- generated: ff8943afd896
+-- generated: fd3876da96b9
 NS.RegisterNamedMob("savage_dreadstalker", {
     name = "Savage Dreadstalker",
     subtitle = "Felstalker · Burning Legion",
@@ -15314,7 +15025,6 @@ NS.RegisterNamedMob("savage_dreadstalker", {
     summary = [=[
         Savage Dreadstalkers are felstalkers located at Nor'Danil Wellspring in Azsuna, Val'sharah, and Highmountain during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Contaminate",
@@ -15335,7 +15045,7 @@ NS.RegisterNamedMob("savage_dreadstalker", {
 -- === END: savage_dreadstalker ===
 
 -- === ENTRY: 88101 ===
--- generated: 0366ff0bd1da
+-- generated: e27589cf1ea1
 NS.RegisterNamedMob(88101, {
     name = "Salteye Tide-Shaman",
     subtitle = "Murloc · Salteye",
@@ -15351,7 +15061,6 @@ NS.RegisterNamedMob(88101, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Tide-Shaman are murlocs located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182327,
@@ -15387,7 +15096,7 @@ NS.RegisterNamedMob(88101, {
 -- === END: 88101 ===
 
 -- === ENTRY: 111586 ===
--- generated: 984fee0e139a
+-- generated: ff23100e5862
 NS.RegisterNamedMob(111586, {
     name = "Salteye Warrior",
     subtitle = "Murloc · Salteye",
@@ -15402,7 +15111,6 @@ NS.RegisterNamedMob(111586, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Warriors are murlocs found on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222211,
@@ -15421,7 +15129,7 @@ NS.RegisterNamedMob(111586, {
 -- === END: 111586 ===
 
 -- === ENTRY: 111939 ===
--- generated: 3659d54227b0
+-- generated: 53e8e1c18c34
 NS.RegisterNamedMob(111939, {
     name = "Lysanis Shadesoul",
     subtitle = "Blood elf · Burning Legion",
@@ -15438,7 +15146,6 @@ NS.RegisterNamedMob(111939, {
     summary = [=[
         Lysanis Shadesoul is a blood elven demon hunter of the Burning Legion located in a tower on the Isle of the Watchers in Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Strike",
@@ -15455,7 +15162,7 @@ NS.RegisterNamedMob(111939, {
 -- === END: 111939 ===
 
 -- === ENTRY: 109174 ===
--- generated: 0778efed82cb
+-- generated: c309a74b6b15
 NS.RegisterNamedMob(109174, {
     name = "Salteye Spearguard",
     subtitle = "Murloc · Salteye",
@@ -15470,7 +15177,6 @@ NS.RegisterNamedMob(109174, {
         { "Status", "Killable" },
     },
     summary = [=[Salteye Spearguards are murlocs located in El'dranil Shallows in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179088,
@@ -15515,7 +15221,7 @@ NS.RegisterNamedMob(111404, {
 -- === END: 111404 ===
 
 -- === ENTRY: 93556 ===
--- generated: b9cb269c3902
+-- generated: 6150e361dc89
 NS.RegisterNamedMob(93556, {
     name = "Savage Felbat",
     subtitle = "Felbat · Burning Legion",
@@ -15534,7 +15240,6 @@ NS.RegisterNamedMob(93556, {
 
         They also attacked Val'sharah's Temple of Elune.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Caustic Bite",
@@ -15565,7 +15270,7 @@ NS.RegisterNamedMob(93556, {
 -- === END: 93556 ===
 
 -- === ENTRY: 111682 ===
--- generated: d8abf05bab06
+-- generated: e0ee7123b6a0
 NS.RegisterNamedMob(111682, {
     name = "Savage Great White",
     subtitle = "Great white shark",
@@ -15582,7 +15287,6 @@ NS.RegisterNamedMob(111682, {
     summary = [=[
         Savage Great Whites are great white sharks located in the Great Sea off the shores of the Broken Isles. They are usually acompanied by a few Isle Remora Sharks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -15596,7 +15300,7 @@ NS.RegisterNamedMob(111682, {
 -- === END: 111682 ===
 
 -- === ENTRY: 105919 ===
--- generated: 72f0b5f06fc3
+-- generated: 4be64990df83
 NS.RegisterNamedMob(105919, {
     name = "Screaming Felbat",
     subtitle = "Felbat · Burning Legion",
@@ -15611,7 +15315,6 @@ NS.RegisterNamedMob(105919, {
         { "Status", "Killable" },
     },
     summary = [=[Screaming Felbats are felbats located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Caustic Bite",
@@ -15632,7 +15335,7 @@ NS.RegisterNamedMob(105919, {
 -- === END: 105919 ===
 
 -- === ENTRY: 113408 ===
--- generated: aead81de1b26
+-- generated: f7b4e623f0a0
 NS.RegisterNamedMob(113408, {
     name = "Salty (eagle)",
     subtitle = "Eagle",
@@ -15646,7 +15349,6 @@ NS.RegisterNamedMob(113408, {
         { "Status", "Killable" },
     },
     summary = [=[Salty is an eagle found on Seabreak Isle in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171180,
@@ -15665,7 +15367,7 @@ NS.RegisterNamedMob(113408, {
 -- === END: 113408 ===
 
 -- === ENTRY: sea_skrog ===
--- generated: d8d96b783728
+-- generated: a452e1faeece
 NS.RegisterNamedMob("sea_skrog", {
     name = "Sea Skrog",
     subtitle = "Sea giant · Hatecoil",
@@ -15680,7 +15382,6 @@ NS.RegisterNamedMob("sea_skrog", {
         { "Status", "Killable" },
     },
     summary = [=[Sea Skrogs are sea giants located in Azsuna, Highmountain, Val'sharah, and Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Smash",
@@ -15718,7 +15419,7 @@ NS.RegisterNamedMob("sea_skrog", {
 -- === END: sea_skrog ===
 
 -- === ENTRY: senegos_drawing ===
--- generated: 987796bb5c13
+-- generated: b6e415993ad9
 NS.RegisterNamedMob("senegos_drawing", {
     name = "Senegos Drawing",
     subtitle = "Blue dragon",
@@ -15731,7 +15432,6 @@ NS.RegisterNamedMob("senegos_drawing", {
         { "Location", "Azsuna" },
     },
     summary = [=[Senegos Drawings are dragons located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219029,
@@ -15754,7 +15454,7 @@ NS.RegisterNamedMob("senegos_drawing", {
 -- === END: senegos_drawing ===
 
 -- === ENTRY: 108163 ===
--- generated: 29fb1248506f
+-- generated: e46fe8c8acf9
 NS.RegisterNamedMob(108163, {
     name = "Scumshell Crab",
     subtitle = "Deepsea crab",
@@ -15768,7 +15468,6 @@ NS.RegisterNamedMob(108163, {
         { "Status", "Killable" },
     },
     summary = [=[Scumshell Crabs are deepsea crabs found at Dead Man's Bay and El'dranil Shallows in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181386,
@@ -15784,7 +15483,7 @@ NS.RegisterNamedMob(108163, {
 -- === END: 108163 ===
 
 -- === ENTRY: 89288 ===
--- generated: c025e91f6264
+-- generated: 85695379cc16
 NS.RegisterNamedMob(89288, {
     name = "Scuttleback Pincher",
     subtitle = "Deepsea crab",
@@ -15798,7 +15497,6 @@ NS.RegisterNamedMob(89288, {
         { "Status", "Killable" },
     },
     summary = [=[Scuttleback Pinchers are small deepsea crabs found at Mak'rana in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181386,
@@ -15814,7 +15512,7 @@ NS.RegisterNamedMob(89288, {
 -- === END: 89288 ===
 
 -- === ENTRY: 121185 ===
--- generated: 51d7faffa9d5
+-- generated: 248d00a79072
 NS.RegisterNamedMob(121185, {
     name = "Savage Felhound",
     subtitle = "Felstalker · Burning Legion",
@@ -15831,7 +15529,6 @@ NS.RegisterNamedMob(121185, {
     summary = [=[
         Savage Felhounds are felstalkers found at various locations in Azsuna and Stormheim during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204896,
@@ -15852,7 +15549,7 @@ NS.RegisterNamedMob(121185, {
 -- === END: 121185 ===
 
 -- === ENTRY: 91188 ===
--- generated: ee77f628a9eb
+-- generated: 588b3b5d5776
 NS.RegisterNamedMob(91188, {
     name = "Son of Beacher",
     subtitle = "Sand elemental",
@@ -15866,7 +15563,6 @@ NS.RegisterNamedMob(91188, {
         { "Status", "Killable" },
     },
     summary = [=[The Sons of Beacher can be found patrolling the Grey Shoals in Azsuna with Beacher.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181157,
@@ -15891,7 +15587,7 @@ NS.RegisterNamedMob(91188, {
 -- === END: 91188 ===
 
 -- === ENTRY: 111571 ===
--- generated: 6066c0f4ee6c
+-- generated: 97aec9728e98
 NS.RegisterNamedMob(111571, {
     name = "Siltshore Crab",
     subtitle = "Deepsea crab",
@@ -15905,7 +15601,6 @@ NS.RegisterNamedMob(111571, {
         { "Status", "Killable" },
     },
     summary = [=[Siltshore Crabs are deepsea crabs found on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222180,
@@ -15943,7 +15638,7 @@ NS.RegisterNamedMob(117178, {
 -- === END: 117178 ===
 
 -- === ENTRY: 90541 ===
--- generated: 929a0d68838e
+-- generated: 87cfbf4f9e68
 NS.RegisterNamedMob(90541, {
     name = "Vintner Shalrala",
     subtitle = "Banshee",
@@ -15957,7 +15652,6 @@ NS.RegisterNamedMob(90541, {
         { "Status", "Killable" },
     },
     summary = [=[Vintner Shalrala is a banshee located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Age Spirits",
@@ -16019,7 +15713,7 @@ NS.RegisterNamedMob(111469, {
 -- === END: 111469 ===
 
 -- === ENTRY: 119524 ===
--- generated: 1027983e7f40
+-- generated: fb8c29931222
 NS.RegisterNamedMob(119524, {
     name = "Shrieking Hellbat",
     subtitle = "Felbat · Burning Legion",
@@ -16037,7 +15731,6 @@ NS.RegisterNamedMob(119524, {
     summary = [=[
         Shrieking Hellbats are felbats located in Azsuna, Val'sharah, and Stormheim during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rend",
@@ -16110,7 +15803,7 @@ NS.RegisterNamedMob(107657, {
 -- === END: 107657 ===
 
 -- === ENTRY: 121525 ===
--- generated: 303c684cbce8
+-- generated: 8258b3ef55e6
 NS.RegisterNamedMob(121525, {
     name = "Shadowflame Trickster",
     subtitle = "Imp · Burning Legion",
@@ -16127,7 +15820,6 @@ NS.RegisterNamedMob(121525, {
     summary = [=[
         Shadowflame Tricksters are imps summoned by Arinor the Portalmaster in Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242643,
@@ -16143,7 +15835,7 @@ NS.RegisterNamedMob(121525, {
 -- === END: 121525 ===
 
 -- === ENTRY: 107266 ===
--- generated: 6c2f9e5d33d4
+-- generated: 98213225f79a
 NS.RegisterNamedMob(107266, {
     name = "Commander Soraax",
     subtitle = "Wrathguard · Burning Legion",
@@ -16160,7 +15852,6 @@ NS.RegisterNamedMob(107266, {
     summary = [=[
         Commander Soraax is a wrathguard located at the Soulrender in Azsuna. There is a portal to his ship in the Pits of Despair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218404,
@@ -16187,7 +15878,7 @@ NS.RegisterNamedMob(107266, {
 -- === END: 107266 ===
 
 -- === ENTRY: 112636 ===
--- generated: 6400f3fd9e3f
+-- generated: b549b4ed307c
 NS.RegisterNamedMob(112636, {
     name = "Sinister Leyrunner",
     subtitle = "Unicorn",
@@ -16201,7 +15892,6 @@ NS.RegisterNamedMob(112636, {
         { "Status", "Killable" },
     },
     summary = [=[The Sinister Leyrunner is one of the Treacherous Stallions located atop El'dranil Peak in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221744,
@@ -16263,7 +15953,7 @@ NS.RegisterNamedMob(93725, {
 -- === END: 93725 ===
 
 -- === ENTRY: 91184 ===
--- generated: 99c59cff1707
+-- generated: c3d5c24eefa8
 NS.RegisterNamedMob(91184, {
     name = "Sharazaan",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -16280,7 +15970,6 @@ NS.RegisterNamedMob(91184, {
     summary = [=[
         Sharazaan is an eredar warlock. He had an imp named Daglop who betrayed him, summoned him in Gloombound Barrow of Azsuna and with the help of his minion, the class order leader defeated the demon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168985,
@@ -16305,7 +15994,7 @@ NS.RegisterNamedMob(91184, {
 -- === END: 91184 ===
 
 -- === ENTRY: 110435 ===
--- generated: 7453f45897fb
+-- generated: 40f02dedc8bf
 NS.RegisterNamedMob(110435, {
     name = "Shoalfin Slave",
     subtitle = "Murloc · Shoalfin",
@@ -16321,7 +16010,6 @@ NS.RegisterNamedMob(110435, {
         { "Status", "Killable" },
     },
     summary = [=[Shoalfin Slaves are murlocs located in Timeworn Strand in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -16339,7 +16027,7 @@ NS.RegisterNamedMob(110435, {
 -- === END: 110435 ===
 
 -- === ENTRY: 110566 ===
--- generated: d5907f2b1fb5
+-- generated: b7ac19df801e
 NS.RegisterNamedMob(110566, {
     name = "Skrog Fisherman",
     subtitle = "Sea giant",
@@ -16355,7 +16043,6 @@ NS.RegisterNamedMob(110566, {
     summary = [=[
         Skrog Fisherman is a sea giant located on the banks above El'dranil Shallows in Azsuna. He only spawns when Huge Cursed Queenfish (quest) is active.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219847,
@@ -16432,7 +16119,7 @@ NS.RegisterNamedMob(93513, {
 -- === END: 93513 ===
 
 -- === ENTRY: 110110 ===
--- generated: 6ae73d99f8ac
+-- generated: 639baba22241
 NS.RegisterNamedMob(110110, {
     name = "Shoalfin Warrior",
     subtitle = "Murloc · Shoalfin",
@@ -16450,7 +16137,6 @@ NS.RegisterNamedMob(110110, {
     summary = [=[
         Shoalfin Warriors are murlocs located in Timeworn Strand in Azsuna. They are equipped with a spear and shield on their back, and also wield a hatchet and another shield in their hands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196289,
@@ -16468,7 +16154,7 @@ NS.RegisterNamedMob(110110, {
 -- === END: 110110 ===
 
 -- === ENTRY: 108343 ===
--- generated: b1413f77c77a
+-- generated: 831cec84bb74
 NS.RegisterNamedMob(108343, {
     name = "Smoldering Familiar",
     subtitle = "Fire elemental",
@@ -16482,7 +16168,6 @@ NS.RegisterNamedMob(108343, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldering Familiars are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221397,
@@ -16496,7 +16181,7 @@ NS.RegisterNamedMob(108343, {
 -- === END: 108343 ===
 
 -- === ENTRY: 89652 ===
--- generated: 361ae3b9817d
+-- generated: ae21bf074550
 NS.RegisterNamedMob(89652, {
     name = "Shallows Heron",
     subtitle = "Crane",
@@ -16510,7 +16195,6 @@ NS.RegisterNamedMob(89652, {
         { "Status", "Killable" },
     },
     summary = [=[Shallows Herons are cranes found at the El'dranil Shallows in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39068,
@@ -16531,7 +16215,7 @@ NS.RegisterNamedMob(89652, {
 -- === END: 89652 ===
 
 -- === ENTRY: 113388 ===
--- generated: 0788a48a8df7
+-- generated: 0d2f64baae5b
 NS.RegisterNamedMob(113388, {
     name = "Squigglefin Crablord",
     subtitle = "Murloc · Squigglefin tribe",
@@ -16546,7 +16230,6 @@ NS.RegisterNamedMob(113388, {
         { "Status", "Killable" },
     },
     summary = [=[Squigglefin Crablords are murlocs found on Seabreak Isle in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225516,
@@ -16585,7 +16268,7 @@ NS.RegisterNamedMob(120335, {
 -- === END: 120335 ===
 
 -- === ENTRY: 115462 ===
--- generated: d09aca56796d
+-- generated: d20a79737323
 NS.RegisterNamedMob(115462, {
     name = "Squallhunter Drawing",
     subtitle = "Storm drake · Brood of Nithogg",
@@ -16600,7 +16283,6 @@ NS.RegisterNamedMob(115462, {
         { "Status", "Killable" },
     },
     summary = [=[Squallhunter Drawing is a storm drake located in the Hall of Arcane Learning in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Storm Breath",
@@ -16671,7 +16353,7 @@ NS.RegisterNamedMob(103363, {
 -- === END: 103363 ===
 
 -- === ENTRY: 113387 ===
--- generated: 0e41d059871b
+-- generated: ce8fd5c70d2d
 NS.RegisterNamedMob(113387, {
     name = "Squigglefin Wavecaller",
     subtitle = "Murloc · Squigglefin tribe",
@@ -16686,7 +16368,6 @@ NS.RegisterNamedMob(113387, {
         { "Status", "Killable" },
     },
     summary = [=[Squigglefin Wavecallers are murlocs found on Seabreak Isle in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165772,
@@ -16712,7 +16393,7 @@ NS.RegisterNamedMob(113387, {
 -- === END: 113387 ===
 
 -- === ENTRY: 91431 ===
--- generated: ec58da1712a8
+-- generated: f4b440bf326f
 NS.RegisterNamedMob(91431, {
     name = "Spectral Student",
     subtitle = "Spectre",
@@ -16726,7 +16407,6 @@ NS.RegisterNamedMob(91431, {
         { "Status", "Killable" },
     },
     summary = [=[Spectral Students are spectres located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ghastly Wail",
@@ -16750,7 +16430,7 @@ NS.RegisterNamedMob(91431, {
 -- === END: 91431 ===
 
 -- === ENTRY: 89811 ===
--- generated: d49016e248d9
+-- generated: dae83b7336bc
 NS.RegisterNamedMob(89811, {
     name = "Subjugated Murloc",
     subtitle = "Murloc · Hatecoil, Salteye",
@@ -16767,7 +16447,6 @@ NS.RegisterNamedMob(89811, {
     summary = [=[
         Subjugated Murlocs are murlocs located in Hatecoil Warcamp in Azsuna. Some of them are seen caged and have their souls corrupted by Hatecoil Spitespeakers with corrupting waters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -16788,7 +16467,7 @@ NS.RegisterNamedMob(89811, {
 -- === END: 89811 ===
 
 -- === ENTRY: 101554 ===
--- generated: 42127c27f168
+-- generated: ee3d6f062b7a
 NS.RegisterNamedMob(101554, {
     name = "Spikebacked Scuttler",
     subtitle = "Deepsea crab",
@@ -16802,7 +16481,6 @@ NS.RegisterNamedMob(101554, {
         { "Status", "Killable" },
     },
     summary = [=[Spikebacked Scuttlers are deepsea crabs found on the beaches throughout Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181386,
@@ -16818,7 +16496,7 @@ NS.RegisterNamedMob(101554, {
 -- === END: 101554 ===
 
 -- === ENTRY: 110111 ===
--- generated: 4600f55d5cbb
+-- generated: 41ab29f30568
 NS.RegisterNamedMob(110111, {
     name = "Squigglefin Sandrunner",
     subtitle = "Murloc · Squigglefin tribe",
@@ -16833,7 +16511,6 @@ NS.RegisterNamedMob(110111, {
         { "Status", "Killable" },
     },
     summary = [=[Squigglefin Sandrunners are murlocs found on Seabreak Isle in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19643,
@@ -16849,7 +16526,7 @@ NS.RegisterNamedMob(110111, {
 -- === END: 110111 ===
 
 -- === ENTRY: 104878 ===
--- generated: bec06d98541e
+-- generated: 33f54ea40efa
 NS.RegisterNamedMob(104878, {
     name = "Narashi Spitescale",
     subtitle = "Naga · Hatecoil",
@@ -16864,7 +16541,6 @@ NS.RegisterNamedMob(104878, {
         { "Status", "Killable" },
     },
     summary = [=[Narashi Spitescale is a naga located in Hatecoil Warcamp in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call Lightning",
@@ -16920,7 +16596,7 @@ NS.RegisterNamedMob("squirky", {
 -- === END: squirky ===
 
 -- === ENTRY: 90505 ===
--- generated: 34699b2eea7d
+-- generated: ddf2355f9f39
 NS.RegisterNamedMob(90505, {
     name = "Syphonus",
     subtitle = "Nightborne construct",
@@ -16934,7 +16610,6 @@ NS.RegisterNamedMob(90505, {
         { "Status", "Killable" },
     },
     summary = [=[Syphonus is a nightborne construct located at the Ruined Sanctum in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -17091,7 +16766,7 @@ NS.RegisterNamedMob(111456, {
 -- === END: 111456 ===
 
 -- === ENTRY: 107136 ===
--- generated: 4b2bc27b3a5a
+-- generated: 657dbc6fddf1
 NS.RegisterNamedMob(107136, {
     name = "Houndmaster Stroxis",
     subtitle = "Felguard · Burning Legion",
@@ -17108,7 +16783,6 @@ NS.RegisterNamedMob(107136, {
     summary = [=[
         Houndmaster Stroxis is a felguard located in the Felbeast Dens part of Faronaar in Azsuna. He is accompanied by two felstalkers, Horux and Zorux.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207942,
@@ -17139,7 +16813,7 @@ NS.RegisterNamedMob(107136, {
 -- === END: 107136 ===
 
 -- === ENTRY: 89199 ===
--- generated: a6c69d1c7ff9
+-- generated: 3e4902ce3f08
 NS.RegisterNamedMob(89199, {
     name = "Lady Sssurine",
     subtitle = "Naga · Hatecoil",
@@ -17154,7 +16828,6 @@ NS.RegisterNamedMob(89199, {
         { "Status", "Killable" },
     },
     summary = [=[Lady Sssurine is a naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182734,
@@ -17188,7 +16861,7 @@ NS.RegisterNamedMob(89199, {
 -- === END: 89199 ===
 
 -- === ENTRY: 109594 ===
--- generated: 5123c0157589
+-- generated: 5e967c11e42d
 NS.RegisterNamedMob(109594, {
     name = "Stormfeather",
     subtitle = "Hippogryph",
@@ -17202,7 +16875,6 @@ NS.RegisterNamedMob(109594, {
         { "Status", "Killable" },
     },
     summary = [=[Stormfeather is a hippogryph found at Forever Rise in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218853,
@@ -17231,7 +16903,7 @@ NS.RegisterNamedMob(109594, {
 -- === END: 109594 ===
 
 -- === ENTRY: 109338 ===
--- generated: 1edfa4ff2234
+-- generated: 4a5b63cd3724
 NS.RegisterNamedMob(109338, {
     name = "Sorcerite",
     subtitle = "Geode",
@@ -17245,7 +16917,6 @@ NS.RegisterNamedMob(109338, {
         { "Status", "Killable" },
     },
     summary = [=[Sorcerite are geodes located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crystalize",
@@ -17278,7 +16949,7 @@ NS.RegisterNamedMob(257032, {
 -- === END: 257032 ===
 
 -- === ENTRY: 107362 ===
--- generated: 90f938b2df82
+-- generated: cceefad12e20
 NS.RegisterNamedMob(107362, {
     name = "Soulreaver",
     subtitle = "Felguard · Burning Legion",
@@ -17294,7 +16965,6 @@ NS.RegisterNamedMob(107362, {
         { "Status", "Killable" },
     },
     summary = [=[Soulreavers are felguard found at Soul Engine: Apocalypse in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204227,
@@ -17324,7 +16994,7 @@ NS.RegisterNamedMob(107362, {
 -- === END: 107362 ===
 
 -- === ENTRY: 108439 ===
--- generated: 93949bdefc5c
+-- generated: adb7b4e7e23c
 NS.RegisterNamedMob(108439, {
     name = "Timeless Flamespeaker",
     subtitle = "Spectre",
@@ -17338,7 +17008,6 @@ NS.RegisterNamedMob(108439, {
         { "Status", "Killable" },
     },
     summary = [=[Timeless Flamespeakers are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90215,
@@ -17375,7 +17044,7 @@ NS.RegisterNamedMob(108439, {
 -- === END: 108439 ===
 
 -- === ENTRY: 89803 ===
--- generated: cfe4fc96270c
+-- generated: 39c7c44e2bf5
 NS.RegisterNamedMob(89803, {
     name = "Tide Breaker",
     subtitle = "Naga brute · Hatecoil",
@@ -17390,7 +17059,6 @@ NS.RegisterNamedMob(89803, {
         { "Status", "Killable" },
     },
     summary = [=[Tide Breakers are naga brutes located at the Hatecoil Warcamp in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182359,
@@ -17426,7 +17094,7 @@ NS.RegisterNamedMob(89803, {
 -- === END: 89803 ===
 
 -- === ENTRY: 91113 ===
--- generated: 6164eb9c6e7c
+-- generated: dec8bbf48ff4
 NS.RegisterNamedMob(91113, {
     name = "Tide Behemoth",
     subtitle = "Hydra",
@@ -17441,7 +17109,6 @@ NS.RegisterNamedMob(91113, {
         { "Status", "Killable" },
     },
     summary = [=[Tide Behemoth is a hydra found in Mak'rana in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181269,
@@ -17478,7 +17145,7 @@ NS.RegisterNamedMob(91113, {
 -- === END: 91113 ===
 
 -- === ENTRY: 89850 ===
--- generated: 1aa7c29ba747
+-- generated: 723888156fd1
 NS.RegisterNamedMob(89850, {
     name = "The Oracle",
     subtitle = "Banshee",
@@ -17494,7 +17161,6 @@ NS.RegisterNamedMob(89850, {
     summary = [=[
         The Oracle is a banshee located in Azsuna. She is an undead night elf sorceress and priestess of Elune that dislikes the arcane-based focus of other pre-Sundering night elves (such as the mages at the much larger Temple of a Thousand Lights next door). If on the relevant world quest, she drops the Oracle's Scrying Orb.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181425,
@@ -17537,7 +17203,7 @@ NS.RegisterNamedMob(89850, {
 -- === END: 89850 ===
 
 -- === ENTRY: 117056 ===
--- generated: 984c875a8c49
+-- generated: 5298b2a31e40
 NS.RegisterNamedMob(117056, {
     name = "Felcaller Thalezra",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -17554,7 +17220,6 @@ NS.RegisterNamedMob(117056, {
     summary = [=[
         Felcaller Thalezra is a man'ari that appears above the Shipwreck Arena in Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 235855,
@@ -17577,7 +17242,7 @@ NS.RegisterNamedMob(117056, {
 -- === END: 117056 ===
 
 -- === ENTRY: 108450 ===
--- generated: f36a2a0000a7
+-- generated: 54b8616a1b87
 NS.RegisterNamedMob(108450, {
     name = "Timeless Coldwight",
     subtitle = "Banshee",
@@ -17591,7 +17256,6 @@ NS.RegisterNamedMob(108450, {
         { "Status", "Killable" },
     },
     summary = [=[Timeless Coldwights are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221446,
@@ -17626,7 +17290,7 @@ NS.RegisterNamedMob(108450, {
 -- === END: 108450 ===
 
 -- === ENTRY: 107696 ===
--- generated: d2245628088d
+-- generated: 69da7dd9b967
 NS.RegisterNamedMob(107696, {
     name = "Lord Tash'irel",
     subtitle = "Spectre",
@@ -17640,7 +17304,6 @@ NS.RegisterNamedMob(107696, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Tash'irel is a spectre located at Nor'Danil Wellspring in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167012,
@@ -17681,7 +17344,7 @@ NS.RegisterNamedMob(107696, {
 -- === END: 107696 ===
 
 -- === ENTRY: 99370 ===
--- generated: 866020d2d4b5
+-- generated: 5f821710d745
 NS.RegisterNamedMob(99370, {
     name = "Thaz'gul",
     subtitle = "Doomguard · Burning Legion",
@@ -17701,7 +17364,6 @@ NS.RegisterNamedMob(99370, {
 
         He previously appeared during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240009,
@@ -17754,7 +17416,7 @@ NS.RegisterNamedMob(108680, {
 -- === END: 108680 ===
 
 -- === ENTRY: 108447 ===
--- generated: 7874dc2eb3f5
+-- generated: e0995919c050
 NS.RegisterNamedMob(108447, {
     name = "Timeless Pyromancer",
     subtitle = "Banshee",
@@ -17768,7 +17430,6 @@ NS.RegisterNamedMob(108447, {
         { "Status", "Killable" },
     },
     summary = [=[Timeless Pyromancers are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90215,
@@ -17813,7 +17474,7 @@ NS.RegisterNamedMob(108447, {
 -- === END: 108447 ===
 
 -- === ENTRY: 109620 ===
--- generated: b8d5ea2312fb
+-- generated: ab1b6a3f5108
 NS.RegisterNamedMob(109620, {
     name = "The Whisperer",
     subtitle = "Banshee",
@@ -17827,7 +17488,6 @@ NS.RegisterNamedMob(109620, {
         { "Status", "Killable" },
     },
     summary = [=[The Whisperer is a banshee located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218871,
@@ -17858,7 +17518,7 @@ NS.RegisterNamedMob(109620, {
 -- === END: 109620 ===
 
 -- === ENTRY: 108446 ===
--- generated: 41181f314eea
+-- generated: b7421ba4c959
 NS.RegisterNamedMob(108446, {
     name = "Timeless Leymage",
     subtitle = "Banshee",
@@ -17872,7 +17532,6 @@ NS.RegisterNamedMob(108446, {
         { "Status", "Killable" },
     },
     summary = [=[Timeless Leymages are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221510,
@@ -17910,7 +17569,7 @@ NS.RegisterNamedMob(108446, {
 -- === END: 108446 ===
 
 -- === ENTRY: 108438 ===
--- generated: af284217885b
+-- generated: 13339b38e3a6
 NS.RegisterNamedMob(108438, {
     name = "Timeless Spellshaper",
     subtitle = "Spectre",
@@ -17924,7 +17583,6 @@ NS.RegisterNamedMob(108438, {
         { "Status", "Killable" },
     },
     summary = [=[Timeless Spellshapers are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221510,
@@ -17944,7 +17602,7 @@ NS.RegisterNamedMob(108438, {
 -- === END: 108438 ===
 
 -- === ENTRY: 90542 ===
--- generated: d62e812b2f71
+-- generated: 73b2f76ea9a5
 NS.RegisterNamedMob(90542, {
     name = "The Royal Taster",
     subtitle = "Banshee",
@@ -17958,7 +17616,6 @@ NS.RegisterNamedMob(90542, {
         { "Status", "Killable" },
     },
     summary = [=[The Royal Taster is a banshee located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Banshee's Curse",
@@ -17986,7 +17643,7 @@ NS.RegisterNamedMob(90542, {
 -- === END: 90542 ===
 
 -- === ENTRY: 111434 ===
--- generated: f699418a3210
+-- generated: 7fc7340526be
 NS.RegisterNamedMob(111434, {
     name = "Sea King Tidross",
     subtitle = "Sea giant",
@@ -18000,7 +17657,6 @@ NS.RegisterNamedMob(111434, {
         { "Status", "Killable" },
     },
     summary = [=[Sea King Tidross is a sea giant found on the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222504,
@@ -18028,7 +17684,7 @@ NS.RegisterNamedMob(111434, {
 -- === END: 111434 ===
 
 -- === ENTRY: 111755 ===
--- generated: a36ed7815a90
+-- generated: b89861e181af
 NS.RegisterNamedMob(111755, {
     name = "Tidespawn",
     subtitle = "Water elemental",
@@ -18042,7 +17698,6 @@ NS.RegisterNamedMob(111755, {
         { "Status", "Killable" },
     },
     summary = [=[Tidespawn are water elementals summoned by Sea King Tidross in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222472,
@@ -18079,7 +17734,7 @@ NS.RegisterNamedMob(111631, {
 -- === END: 111631 ===
 
 -- === ENTRY: 108440 ===
--- generated: 3db96536b0cd
+-- generated: 73fd18b00ac2
 NS.RegisterNamedMob(108440, {
     name = "Timeless Frostsoul",
     subtitle = "Spectre",
@@ -18093,7 +17748,6 @@ NS.RegisterNamedMob(108440, {
         { "Status", "Killable" },
     },
     summary = [=[Timeless Frostsouls are found at the Temple of a Thousand Lights in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12611,
@@ -18174,7 +17828,7 @@ NS.RegisterNamedMob(109351, {
 -- === END: 109351 ===
 
 -- === ENTRY: 90480 ===
--- generated: 4c24cf3272aa
+-- generated: 52db3c866acb
 NS.RegisterNamedMob(90480, {
     name = "Tormented Stagwing",
     subtitle = "Hippogryph",
@@ -18188,7 +17842,6 @@ NS.RegisterNamedMob(90480, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Stagwings are hippogryphs located in the Lost Orchard in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81680,
@@ -18262,7 +17915,7 @@ NS.RegisterNamedMob(89650, {
 -- === END: 89650 ===
 
 -- === ENTRY: 105360 ===
--- generated: 0aa165f90cdf
+-- generated: c54f9ea3b533
 NS.RegisterNamedMob(105360, {
     name = "Timeworn Raider",
     subtitle = "Naga · Timeworn",
@@ -18277,7 +17930,6 @@ NS.RegisterNamedMob(105360, {
         { "Status", "Killable" },
     },
     summary = [=[Timeworn Raiders are naga located in Timeworn Strand in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179017,
@@ -18304,7 +17956,7 @@ NS.RegisterNamedMob(105360, {
 -- === END: 105360 ===
 
 -- === ENTRY: 105362 ===
--- generated: dbc4545ca36c
+-- generated: 6e6a3ced21da
 NS.RegisterNamedMob(105362, {
     name = "Timeworn Stormcaller",
     subtitle = "Naga · Timeworn",
@@ -18319,7 +17971,6 @@ NS.RegisterNamedMob(105362, {
         { "Status", "Killable" },
     },
     summary = [=[Timeworn Stormcallers are naga located in Timeworn Strand in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157534,
@@ -18366,7 +18017,7 @@ NS.RegisterNamedMob(105362, {
 -- === END: 105362 ===
 
 -- === ENTRY: 105361 ===
--- generated: 97deb447dbef
+-- generated: 8f7644b648a3
 NS.RegisterNamedMob(105361, {
     name = "Timeworn Riptail",
     subtitle = "Naga · Timeworn",
@@ -18381,7 +18032,6 @@ NS.RegisterNamedMob(105361, {
         { "Status", "Killable" },
     },
     summary = [=[Timeworn Riptails are naga located in Timeworn Strand in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182330,
@@ -18408,7 +18058,7 @@ NS.RegisterNamedMob(105361, {
 -- === END: 105361 ===
 
 -- === ENTRY: 109575 ===
--- generated: efbf65b2810c
+-- generated: 931ba7f398aa
 NS.RegisterNamedMob(109575, {
     name = "Valakar the Thirsty",
     subtitle = "Withered",
@@ -18422,7 +18072,6 @@ NS.RegisterNamedMob(109575, {
         { "Status", "Killable" },
     },
     summary = [=[Valakar the Thirsty is a withered located in Farondale in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mana Flare",
@@ -18464,7 +18113,7 @@ NS.RegisterNamedMob(109575, {
 -- === END: 109575 ===
 
 -- === ENTRY: 117647 ===
--- generated: 700c73fde1e2
+-- generated: 68359a14b644
 NS.RegisterNamedMob(117647, {
     name = "Portal-Keeper V'thaal",
     subtitle = "Inquisitor · Burning Legion",
@@ -18481,7 +18130,6 @@ NS.RegisterNamedMob(117647, {
     summary = [=[
         Portal-Keeper V'thaal is an inquisitor located in Azsuna during the Legion Assaults. He summons guardian eyes from the Twisting Nether.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238984,
@@ -18504,7 +18152,7 @@ NS.RegisterNamedMob(117647, {
 -- === END: 117647 ===
 
 -- === ENTRY: 102064 ===
--- generated: de82568ebf91
+-- generated: 82d04593e361
 NS.RegisterNamedMob(102064, {
     name = "Torrentius",
     subtitle = "Water elemental",
@@ -18518,7 +18166,6 @@ NS.RegisterNamedMob(102064, {
         { "Status", "Killable" },
     },
     summary = [=[Torrentius is a water elemental found at the Isle of the Watchers in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222530,
@@ -18555,7 +18202,7 @@ NS.RegisterNamedMob(102064, {
 -- === END: 102064 ===
 
 -- === ENTRY: 110436 ===
--- generated: c224cd98232f
+-- generated: bfc1eee816a5
 NS.RegisterNamedMob(110436, {
     name = "Timeworn Warrior",
     subtitle = "Naga · Timeworn",
@@ -18570,7 +18217,6 @@ NS.RegisterNamedMob(110436, {
         { "Status", "Killable" },
     },
     summary = [=[Timeworn Warriors are naga located in Timeworn Strand in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -18604,7 +18250,7 @@ NS.RegisterNamedMob(110436, {
 -- === END: 110436 ===
 
 -- === ENTRY: 106665 ===
--- generated: 4b2483e133af
+-- generated: 540a128a6177
 NS.RegisterNamedMob(106665, {
     name = "Ualair",
     subtitle = "Gyreworm",
@@ -18618,7 +18264,6 @@ NS.RegisterNamedMob(106665, {
         { "Status", "Killable" },
     },
     summary = [=[Ualair is a gyreworm found in Leyhollow in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9591,
@@ -18641,7 +18286,7 @@ NS.RegisterNamedMob(106665, {
 -- === END: 106665 ===
 
 -- === ENTRY: 107269 ===
--- generated: 2193ddce31b4
+-- generated: e572c7ee25db
 NS.RegisterNamedMob(107269, {
     name = "Inquisitor Tivos",
     subtitle = "Inquisitor · Burning Legion",
@@ -18658,7 +18303,6 @@ NS.RegisterNamedMob(107269, {
     summary = [=[
         Inquisitor Tivos is an inquisitor located in the lower level of the Soulrender in Azsuna, accessed by a Legion Portal in the Pits of Despair.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drain",
@@ -18692,7 +18336,7 @@ NS.RegisterNamedMob(107269, {
 -- === END: 107269 ===
 
 -- === ENTRY: 94357 ===
--- generated: 4132f9e0ece5
+-- generated: a290851e8abe
 NS.RegisterNamedMob(94357, {
     name = "Subjugator Val'rek",
     subtitle = "Nathrezim · Burning Legion",
@@ -18712,7 +18356,6 @@ NS.RegisterNamedMob(94357, {
 
         He also appears at the Lost Orchard in Azsuna during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240105,
@@ -18737,7 +18380,7 @@ NS.RegisterNamedMob(94357, {
 -- === END: 94357 ===
 
 -- === ENTRY: 110838 ===
--- generated: 72d823f4f669
+-- generated: adea86fc1ba9
 NS.RegisterNamedMob(110838, {
     name = "Timeworn Greatshell",
     subtitle = "Dragon turtle · Timeworn",
@@ -18752,7 +18395,6 @@ NS.RegisterNamedMob(110838, {
         { "Status", "Killable" },
     },
     summary = [=[Timeworn Greatshells are dragon turtles located in Timeworn Strand in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80604,
@@ -18770,7 +18412,7 @@ NS.RegisterNamedMob(110838, {
 -- === END: 110838 ===
 
 -- === ENTRY: 90390 ===
--- generated: 7af257d18a0b
+-- generated: 68c8945e0cd6
 NS.RegisterNamedMob(90390, {
     name = "Tyndrissen",
     subtitle = "Nightborne",
@@ -18784,7 +18426,6 @@ NS.RegisterNamedMob(90390, {
         { "Status", "Killable" },
     },
     summary = [=[Tyndrissen is a nightborne found at the Ley-Ruins of Zarkhenar in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185868,
@@ -18826,7 +18467,7 @@ NS.RegisterNamedMob(90390, {
 -- === END: 90390 ===
 
 -- === ENTRY: 110073 ===
--- generated: fede0c17c0c5
+-- generated: 7a6e6d865801
 NS.RegisterNamedMob(110073, {
     name = "Ursaaj",
     subtitle = "Naga · Timeworn",
@@ -18841,7 +18482,6 @@ NS.RegisterNamedMob(110073, {
         { "Status", "Killable" },
     },
     summary = [=[Ursaaj is a naga located in the Timeworn Strand in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Ursaaj",
@@ -18880,7 +18520,7 @@ NS.RegisterNamedMob(110073, {
 -- === END: 110073 ===
 
 -- === ENTRY: 109349 ===
--- generated: 01d53016e99e
+-- generated: ca32f8a37964
 NS.RegisterNamedMob(109349, {
     name = "Veil Shadowrunner",
     subtitle = "Unicorn",
@@ -18894,7 +18534,6 @@ NS.RegisterNamedMob(109349, {
         { "Status", "Killable" },
     },
     summary = [=[Veil Shadowrunners are unicorns located in Olivian Veil in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221738,
@@ -18917,7 +18556,7 @@ NS.RegisterNamedMob(109349, {
 -- === END: 109349 ===
 
 -- === ENTRY: 110347 ===
--- generated: fccdc1086933
+-- generated: f3dd96ba9aeb
 NS.RegisterNamedMob(110347, {
     name = "Timeworn Taskmaster",
     subtitle = "Naga · Timeworn",
@@ -18932,7 +18571,6 @@ NS.RegisterNamedMob(110347, {
         { "Status", "Killable" },
     },
     summary = [=[Timeworn Taskmaster is a naga located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Serpentine Lunge",
@@ -18960,7 +18598,7 @@ NS.RegisterNamedMob(110347, {
 -- === END: 110347 ===
 
 -- === ENTRY: 87369 ===
--- generated: 59d6ae4275aa
+-- generated: 0156c0c33d32
 NS.RegisterNamedMob(87369, {
     name = "Unbreathing Soul",
     subtitle = "Banshee",
@@ -18976,7 +18614,6 @@ NS.RegisterNamedMob(87369, {
     summary = [=[
         The Unbreathing Soul is a banshee that spawns at the Ruins of Nar'thalas in Azsuna during The Walk of Shame.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181375,
@@ -18999,7 +18636,7 @@ NS.RegisterNamedMob(87369, {
 -- === END: 87369 ===
 
 -- === ENTRY: 112313 ===
--- generated: 78213267c1e1
+-- generated: 0afa52bc4460
 NS.RegisterNamedMob(112313, {
     name = "Unstable Resonance",
     subtitle = "Arcane elemental",
@@ -19015,7 +18652,6 @@ NS.RegisterNamedMob(112313, {
     summary = [=[
         Unstable Resonances are arcane elementals that spawn if Withered J'im is damaged while Resonance is up on him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223653,
@@ -19031,7 +18667,7 @@ NS.RegisterNamedMob(112313, {
 -- === END: 112313 ===
 
 -- === ENTRY: vengeful_soul ===
--- generated: 304adfaf0b85
+-- generated: d8ffcd467efa
 NS.RegisterNamedMob("vengeful_soul", {
     name = "Vengeful Soul",
     subtitle = "Named Creature",
@@ -19045,7 +18681,6 @@ NS.RegisterNamedMob("vengeful_soul", {
     summary = [=[
         Vengeful Souls are night elven ghosts that turn into either banshees or spectres when attacked. They are located at Nor'Danil Wellspring of Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163671,
@@ -19117,7 +18752,7 @@ NS.RegisterNamedMob(113808, {
 -- === END: 113808 ===
 
 -- === ENTRY: 91430 ===
--- generated: 4d8a563a6265
+-- generated: 34495945c6cf
 NS.RegisterNamedMob(91430, {
     name = "Weeping Banshee",
     subtitle = "Banshee",
@@ -19131,7 +18766,6 @@ NS.RegisterNamedMob(91430, {
         { "Status", "Killable" },
     },
     summary = [=[Weeping Banshees are banshees located in Nar'thalas Academy in Azsuna and in Highmountain.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181473,
@@ -19176,7 +18810,7 @@ NS.RegisterNamedMob(91430, {
 -- === END: 91430 ===
 
 -- === ENTRY: 89384 ===
--- generated: 348f403b2ee3
+-- generated: 1f278ecc6c07
 NS.RegisterNamedMob(89384, {
     name = "Wild Manarunner",
     subtitle = "Unicorn",
@@ -19190,7 +18824,6 @@ NS.RegisterNamedMob(89384, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Manarunners are unicorns located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aura of Celerity",
@@ -19235,7 +18868,7 @@ NS.RegisterNamedMob(88916, {
 -- === END: 88916 ===
 
 -- === ENTRY: 90241 ===
--- generated: 7b44f8e487ea
+-- generated: ebc6e867a024
 NS.RegisterNamedMob(90241, {
     name = "Vile Stalker",
     subtitle = "Felstalker · Burning Legion",
@@ -19251,7 +18884,6 @@ NS.RegisterNamedMob(90241, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Stalkers are felstalkers located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bone Rattling Howl",
@@ -19297,7 +18929,7 @@ NS.RegisterNamedMob(110351, {
 -- === END: 110351 ===
 
 -- === ENTRY: 114280 ===
--- generated: dbcebc136bcb
+-- generated: 06a323158628
 NS.RegisterNamedMob(114280, {
     name = "Vizuul the Twisted",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -19315,7 +18947,6 @@ NS.RegisterNamedMob(114280, {
     summary = [=[
         Vizuul the Twisted was an eredar who participated in the battle for the Broken Shore. He summoned three Legion ships to attack the Horde. He was later summoned to Faronaar in Azsuna by adventurers seeking to empower their artifacts through his Twisted Runebindings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224679,
@@ -19390,7 +19021,7 @@ NS.RegisterNamedMob(120206, {
 -- === END: 120206 ===
 
 -- === ENTRY: 103784 ===
--- generated: 4f6e513b3e82
+-- generated: 633dce92f732
 NS.RegisterNamedMob(103784, {
     name = "Well-Fed Lion Seal",
     subtitle = "Lion seal",
@@ -19406,7 +19037,6 @@ NS.RegisterNamedMob(103784, {
     summary = [=[
         The Well-Fed Lion Seal is a lion seal that appears in Challiane's Terrace, on the coast south of the Ruined Sanctum, or in a cave on a small isle on the western coast of Azsuna.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222022,
@@ -19479,7 +19109,7 @@ NS.RegisterNamedMob(113797, {
 -- === END: 113797 ===
 
 -- === ENTRY: 90379 ===
--- generated: e0dec765e2b5
+-- generated: 1d2c5eda8cf9
 NS.RegisterNamedMob(90379, {
     name = "Withered Exile",
     subtitle = "Withered",
@@ -19494,7 +19124,6 @@ NS.RegisterNamedMob(90379, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Exiles are withered located in Azsuna and Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181500,
@@ -19527,7 +19156,7 @@ NS.RegisterNamedMob(90379, {
 -- === END: 90379 ===
 
 -- === ENTRY: 89846 ===
--- generated: 9997f6f3050d
+-- generated: ad3982dad22f
 NS.RegisterNamedMob(89846, {
     name = "Captain Volo'ren",
     subtitle = "Night elf",
@@ -19541,7 +19170,6 @@ NS.RegisterNamedMob(89846, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Volo'ren is a night elf ghost located in the Ruins of Nar'thalas in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -19639,7 +19267,7 @@ NS.RegisterNamedMob(89846, {
 -- === END: 89846 ===
 
 -- === ENTRY: 103180 ===
--- generated: 4c99c2190c1b
+-- generated: 1ad26d4daa51
 NS.RegisterNamedMob(103180, {
     name = "Vile Doombringer",
     subtitle = "Doomguard · Burning Legion",
@@ -19654,7 +19282,6 @@ NS.RegisterNamedMob(103180, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Doombringers are doomguard located in Legion Camp: Chaos in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Slash",
@@ -19695,7 +19322,7 @@ NS.RegisterNamedMob(103180, {
 -- === END: 103180 ===
 
 -- === ENTRY: 120640 ===
--- generated: 3c9102d59869
+-- generated: 88230baf74f9
 NS.RegisterNamedMob(120640, {
     name = "Vile Mother",
     subtitle = "Imp mother · Burning Legion",
@@ -19713,7 +19340,6 @@ NS.RegisterNamedMob(120640, {
     summary = [=[
         Vile Mothers are imp mothers located on the Broken Shore, Azsuna, Dalaran, Highmountain, Stormheim, and Val'sharah during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chaos Nova",
@@ -19782,7 +19408,7 @@ NS.RegisterNamedMob(107113, {
 -- === END: 107113 ===
 
 -- === ENTRY: 90318 ===
--- generated: 3d56307e2c60
+-- generated: dd30bd73ccb5
 NS.RegisterNamedMob(90318, {
     name = "Withered Fanatic",
     subtitle = "Withered",
@@ -19796,7 +19422,6 @@ NS.RegisterNamedMob(90318, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Fanatics are withered located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energy Drain",
@@ -19824,7 +19449,7 @@ NS.RegisterNamedMob(90318, {
 -- === END: 90318 ===
 
 -- === ENTRY: 90380 ===
--- generated: f8550404ad5e
+-- generated: 174905754b89
 NS.RegisterNamedMob(90380, {
     name = "Withered Mana-Rager",
     subtitle = "Withered",
@@ -19838,7 +19463,6 @@ NS.RegisterNamedMob(90380, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Mana-Ragers are withered located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energy Drain",
@@ -19887,7 +19511,7 @@ NS.RegisterNamedMob(103515, {
 -- === END: 103515 ===
 
 -- === ENTRY: 88932 ===
--- generated: 45d79ce54e78
+-- generated: d8707a3bd028
 NS.RegisterNamedMob(88932, {
     name = "Golden Xue",
     subtitle = "Jinyu",
@@ -19902,7 +19526,6 @@ NS.RegisterNamedMob(88932, {
         { "Status", "Killable" },
     },
     summary = [=[Golden Xue is a jinyu located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6434,
@@ -19930,7 +19553,7 @@ NS.RegisterNamedMob(88932, {
 -- === END: 88932 ===
 
 -- === ENTRY: 117648 ===
--- generated: c9979d14cf63
+-- generated: 4c6f8a2cada9
 NS.RegisterNamedMob(117648, {
     name = "Zor'thaduun",
     subtitle = "Darkglare",
@@ -19946,7 +19569,6 @@ NS.RegisterNamedMob(117648, {
     summary = [=[
         Zor'thaduun is a darkglare located inside the Temple of a Thousand Lights in Azsuna during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 175212,
@@ -19978,7 +19600,7 @@ NS.RegisterNamedMob(117648, {
 -- === END: 117648 ===
 
 -- === ENTRY: 102778 ===
--- generated: 87a4b9691d1c
+-- generated: 039a72707452
 NS.RegisterNamedMob(102778, {
     name = "Wyrmtongue Collector",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -19994,7 +19616,6 @@ NS.RegisterNamedMob(102778, {
     summary = [=[
         Wyrmtongue Collectors are wyrmtongue that can appear after locating a Demonic Archaeology Find or after using Petrified Wyrmtongue.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219569,
@@ -20019,7 +19640,7 @@ NS.RegisterNamedMob(102778, {
 -- === END: 102778 ===
 
 -- === ENTRY: 88090 ===
--- generated: ef56168b80f0
+-- generated: 2b8c4d9ee5d2
 NS.RegisterNamedMob(88090, {
     name = "Fathom-Commander Zarrin",
     subtitle = "Naga lord · Hatecoil",
@@ -20034,7 +19655,6 @@ NS.RegisterNamedMob(88090, {
         { "Status", "Killable" },
     },
     summary = [=[Fathom-Commander Zarrin is a naga lord located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Coral Cut",
@@ -20067,7 +19687,7 @@ NS.RegisterNamedMob(88090, {
 -- === END: 88090 ===
 
 -- === ENTRY: 121022 ===
--- generated: ac9f09f6d1c2
+-- generated: 197be1e5dede
 NS.RegisterNamedMob(121022, {
     name = "Wretched Looter",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -20085,7 +19705,6 @@ NS.RegisterNamedMob(121022, {
     summary = [=[
         Wretched Looters are wyrmtongues located in Val'sharah, Azsuna, Highmountain, and Stormheim during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Retched Belch",
@@ -20108,7 +19727,7 @@ NS.RegisterNamedMob(121022, {
 -- === END: 121022 ===
 
 -- === ENTRY: 98232 ===
--- generated: 35f92b9ffbd5
+-- generated: 44feb56ae63d
 NS.RegisterNamedMob(98232, {
     name = "Withered Hungerer",
     subtitle = "Withered",
@@ -20123,7 +19742,6 @@ NS.RegisterNamedMob(98232, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Hungerers are withered located in Azsuna, Suramar, and on the Broken Shore.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wither",
@@ -20143,7 +19761,7 @@ NS.RegisterNamedMob(98232, {
 -- === END: 98232 ===
 
 -- === ENTRY: 118975 ===
--- generated: 515bece64b83
+-- generated: b62f6d74f8e0
 NS.RegisterNamedMob(118975, {
     name = "Xeritas",
     subtitle = "Fel lord · Burning Legion",
@@ -20162,7 +19780,6 @@ NS.RegisterNamedMob(118975, {
 
         Xeritas is ultimately slain on his Legion ship in order to liberate Azsuna from the Legion's Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cataclysmic Force Nova",
@@ -20199,7 +19816,7 @@ NS.RegisterNamedMob(118975, {
 -- === END: 118975 ===
 
 -- === ENTRY: 91157 ===
--- generated: 6a2bfa923e5c
+-- generated: efaebdfc2761
 NS.RegisterNamedMob(91157, {
     name = "Withered Outcast",
     subtitle = "Withered",
@@ -20213,7 +19830,6 @@ NS.RegisterNamedMob(91157, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Outcasts are withered located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181500,
@@ -20233,7 +19849,7 @@ NS.RegisterNamedMob(91157, {
 -- === END: 91157 ===
 
 -- === ENTRY: 89801 ===
--- generated: 67dadb165a0b
+-- generated: e7c0c9865612
 NS.RegisterNamedMob(89801, {
     name = "Withered Scavenger",
     subtitle = "Withered",
@@ -20247,7 +19863,6 @@ NS.RegisterNamedMob(89801, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Scavengers are withered located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energy Drain",
@@ -20303,7 +19918,7 @@ NS.RegisterNamedMob(90377, {
 -- === END: 90377 ===
 
 -- === ENTRY: 110102 ===
--- generated: 3fe3ae7d3906
+-- generated: 3b4de8681363
 NS.RegisterNamedMob(110102, {
     name = "Withered Ravager",
     subtitle = "Withered",
@@ -20317,7 +19932,6 @@ NS.RegisterNamedMob(110102, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Ravagers are withered located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energy Drain",
@@ -20342,7 +19956,7 @@ NS.RegisterNamedMob(110102, {
 -- === END: 110102 ===
 
 -- === ENTRY: 103208 ===
--- generated: 312818227a66
+-- generated: 42e7a8a8faa8
 NS.RegisterNamedMob(103208, {
     name = "Withered Skulker",
     subtitle = "Withered",
@@ -20356,7 +19970,6 @@ NS.RegisterNamedMob(103208, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Skulkers are withered located in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energy Drain",
@@ -20375,7 +19988,7 @@ NS.RegisterNamedMob(103208, {
 -- === END: 103208 ===
 
 -- === ENTRY: 108186 ===
--- generated: 1455120bbc6e
+-- generated: ea527e51c9eb
 NS.RegisterNamedMob(108186, {
     name = "Quartermaster Zolix",
     subtitle = "Goblin · Blacksail Crew",
@@ -20390,7 +20003,6 @@ NS.RegisterNamedMob(108186, {
         { "Status", "Killable" },
     },
     summary = [=[Quartermaster Zolix is a goblin located in Dead Man's Bay in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183485,
@@ -20421,7 +20033,7 @@ NS.RegisterNamedMob(108186, {
 -- === END: 108186 ===
 
 -- === ENTRY: 100083 ===
--- generated: 3d5b6cb8b450
+-- generated: b9856b7a55d9
 NS.RegisterNamedMob(100083, {
     name = "Young Shark",
     subtitle = "Shark",
@@ -20435,7 +20047,6 @@ NS.RegisterNamedMob(100083, {
         { "Status", "Killable" },
     },
     summary = [=[Young Sharks are sharks located in Azsuna and Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -20449,7 +20060,7 @@ NS.RegisterNamedMob(100083, {
 -- === END: 100083 ===
 
 -- === ENTRY: 116026 ===
--- generated: feff73ea84ea
+-- generated: 80099cefa33b
 NS.RegisterNamedMob(116026, {
     name = "Wrathguard Doomblade",
     subtitle = "Burning Legion",
@@ -20464,7 +20075,6 @@ NS.RegisterNamedMob(116026, {
     summary = [=[
         Wrathguard Doomblades are wrathguard found at Farondale in Azsuna during Legion Assaults when Release the Wardens! is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,
@@ -20521,7 +20131,7 @@ NS.RegisterNamedMob(115675, {
 -- === END: 115675 ===
 
 -- === ENTRY: 107133 ===
--- generated: 9b25fe0888bf
+-- generated: c10925ed0353
 NS.RegisterNamedMob(107133, {
     name = "Wrathguard (Azsuna)",
     subtitle = "Wrathguard · Burning Legion",
@@ -20537,7 +20147,6 @@ NS.RegisterNamedMob(107133, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard are wrathguard found at the western part of Faronaar in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,
@@ -20557,7 +20166,7 @@ NS.RegisterNamedMob(107133, {
 -- === END: 107133 ===
 
 -- === ENTRY: 90230 ===
--- generated: e2cb30acd2b9
+-- generated: 181cd35bbdce
 NS.RegisterNamedMob(90230, {
     name = "Wrathguard Invader (Azsuna)",
     subtitle = "Wrathguard · Burning Legion",
@@ -20573,7 +20182,6 @@ NS.RegisterNamedMob(90230, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Invaders are wrathguard found at the Faronaar Front in Azsuna.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182115,
@@ -20614,7 +20222,7 @@ NS.RegisterNamedMob(90230, {
 -- === END: 90230 ===
 
 -- === ENTRY: 107170 ===
--- generated: e55e7ac4a06a
+-- generated: ca16a8924e81
 NS.RegisterNamedMob(107170, {
     name = "Zorux",
     subtitle = "Felstalker · Burning Legion",
@@ -20631,7 +20239,6 @@ NS.RegisterNamedMob(107170, {
     summary = [=[
         Zorux is a felstalker located in Felbeast Dens in Azsuna. They are the companion of Houndmaster Stroxis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217462,
@@ -20647,7 +20254,7 @@ NS.RegisterNamedMob(107170, {
 -- === END: 107170 ===
 
 -- === ENTRY: 92034 ===
--- generated: 64eb220e6158
+-- generated: cd4fafdd21a1
 NS.RegisterNamedMob(92034, {
     name = "Slavehunter Zsanesh",
     subtitle = "Naga · Hatecoil",
@@ -20664,7 +20271,6 @@ NS.RegisterNamedMob(92034, {
     summary = [=[
         Slavehunter Zsanesh is a naga located in the Shipwreck Arena in Azsuna. He can be found guarding a small treasure chest containing Sternfathom's Pet Journal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Serpent Charge",
@@ -20684,7 +20290,7 @@ NS.RegisterNamedMob(92034, {
 -- === END: 92034 ===
 
 -- === ENTRY: 107402 ===
--- generated: 4b9ec455b287
+-- generated: a67f05d49313
 NS.RegisterNamedMob(107402, {
     name = "Zoth",
     subtitle = "Inquisitor · Burning Legion",
@@ -20701,7 +20307,6 @@ NS.RegisterNamedMob(107402, {
     summary = [=[
         Zoth is an inquisitor located in Felblaze Ingress in Azsuna. He is accompanied by his guardian eyes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Expulse Shadows",

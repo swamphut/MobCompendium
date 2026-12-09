@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 45369 ===
--- generated: 6814ae402141
+-- generated: ee5169c186e0
 NS.RegisterNamedMob(45369, {
     name = "Morick Darkbrew",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(45369, {
     summary = [=[
         Morick Darkbrew is a rare Dark Iron dwarf found in Loch Modan. As a courier, he works alongside infiltrator Gorick Guzzledraught. He may be one of the messengers referenced in the text of Gorick's Stash List.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37591,
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(45369, {
 -- === END: 45369 ===
 
 -- === ENTRY: 1398 ===
--- generated: 292c7cea1e8c
+-- generated: d81f787cee57
 NS.RegisterNamedMob(1398, {
     name = "Boss Galgosh",
     subtitle = "Trogg · Stonesplinter tribe",
@@ -64,7 +63,6 @@ NS.RegisterNamedMob(1398, {
     summary = [=[
         Boss Galgosh is a rare trogg found wandering Ironband's Excavation Site in Loch Modan. He patrols the site, enforcing his legion of troggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -107,7 +105,7 @@ NS.RegisterNamedMob(1398, {
 -- === END: 1398 ===
 
 -- === ENTRY: 42230 ===
--- generated: fa9171ca7ff5
+-- generated: 675bf4001080
 NS.RegisterNamedMob(42230, {
     name = "Grawmug",
     subtitle = "Trogg · Stonesplinter tribe",
@@ -127,7 +125,6 @@ NS.RegisterNamedMob(42230, {
 
         He was previously protected by Brawler and Gnasher.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -168,7 +165,7 @@ NS.RegisterNamedMob(42230, {
 -- === END: 42230 ===
 
 -- === ENTRY: 44292 ===
--- generated: 887d1412e531
+-- generated: 643a38aef03c
 NS.RegisterNamedMob(44292, {
     name = "Bluegill Mudskipper",
     subtitle = "Murloc · Bluegill tribe",
@@ -183,7 +180,6 @@ NS.RegisterNamedMob(44292, {
         { "Status", "Killable" },
     },
     summary = [=[Bluegill Mudskippers are murlocs located at the shores of The Loch in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -203,7 +199,7 @@ NS.RegisterNamedMob(44292, {
 -- === END: 44292 ===
 
 -- === ENTRY: 1186 ===
--- generated: bce78827bdd9
+-- generated: 9299a3f023b2
 NS.RegisterNamedMob(1186, {
     name = "Black Bear (Loch Modan)",
     subtitle = "Bear",
@@ -219,7 +215,6 @@ NS.RegisterNamedMob(1186, {
     summary = [=[
         Black Bears are bear mobs that can be found in Loch Modan, throughout the area west of the Loch. They're especially common just south of the Silver Stream Mine. The dwarves in the area prize these bears for their meat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84868,
@@ -248,7 +243,7 @@ NS.RegisterNamedMob(1186, {
 -- === END: 1186 ===
 
 -- === ENTRY: 44188 ===
--- generated: 5befedd877d5
+-- generated: a11394f103b5
 NS.RegisterNamedMob(44188, {
     name = "Bobcat",
     subtitle = "Lynx",
@@ -262,7 +257,6 @@ NS.RegisterNamedMob(44188, {
         { "Status", "Killable" },
     },
     summary = [=[Bobcats are lynxes found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75002,
@@ -280,7 +274,7 @@ NS.RegisterNamedMob(44188, {
 -- === END: 44188 ===
 
 -- === ENTRY: 1195 ===
--- generated: ef3403964634
+-- generated: 68454d14b5ff
 NS.RegisterNamedMob(1195, {
     name = "Forest Lurker",
     subtitle = "Tarantula",
@@ -294,7 +288,6 @@ NS.RegisterNamedMob(1195, {
         { "Status", "Killable" },
     },
     summary = [=[Forest Lurkers are tarantulas found in west Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -347,7 +340,7 @@ NS.RegisterNamedMob(1981, {
 -- === END: 1981 ===
 
 -- === ENTRY: 45398 ===
--- generated: d69603aec917
+-- generated: f93745ef2b5b
 NS.RegisterNamedMob(45398, {
     name = "Grizlak",
     subtitle = "Kobold · Tunnel Rat",
@@ -362,7 +355,6 @@ NS.RegisterNamedMob(45398, {
         { "Status", "Killable" },
     },
     summary = [=[Grizlak is a rare kobold found roaming around in Silver Stream Mine in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80146,
@@ -400,7 +392,7 @@ NS.RegisterNamedMob(45398, {
 -- === END: 45398 ===
 
 -- === ENTRY: 14267 ===
--- generated: d9d9c6a5884e
+-- generated: 4a42c902e4f9
 NS.RegisterNamedMob(14267, {
     name = "Emogg the Crusher",
     subtitle = "Ogre · Mo'grosh",
@@ -415,7 +407,6 @@ NS.RegisterNamedMob(14267, {
         { "Status", "Killable" },
     },
     summary = [=[Emogg the Crusher is a rare Mo'grosh ogre in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -446,7 +437,7 @@ NS.RegisterNamedMob(14267, {
 -- === END: 14267 ===
 
 -- === ENTRY: 45380 ===
--- generated: 7bfb07d44e80
+-- generated: 79482d46a61b
 NS.RegisterNamedMob(45380, {
     name = "Ashtail",
     subtitle = "Fox",
@@ -460,7 +451,6 @@ NS.RegisterNamedMob(45380, {
         { "Status", "Killable" },
     },
     summary = [=[Ashtail is a rare fox found in eastern Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78826,
@@ -500,7 +490,7 @@ NS.RegisterNamedMob(45380, {
 -- === END: 45380 ===
 
 -- === ENTRY: 14268 ===
--- generated: 8786b717e649
+-- generated: 6fde4ddcd90c
 NS.RegisterNamedMob(14268, {
     name = "Lord Condar",
     subtitle = "Condor",
@@ -516,7 +506,6 @@ NS.RegisterNamedMob(14268, {
     summary = [=[
         Lord Condar is a rare condor found southwest of Farstrider Lodge in Loch Modan. He is on a 2-3 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -544,7 +533,7 @@ NS.RegisterNamedMob(14268, {
 -- === END: 14268 ===
 
 -- === ENTRY: 44628 ===
--- generated: 9010a893b3f5
+-- generated: 9b9ebce68274
 NS.RegisterNamedMob(44628, {
     name = "Golden Eagle",
     subtitle = "Eagle",
@@ -560,7 +549,6 @@ NS.RegisterNamedMob(44628, {
     summary = [=[
         Golden Eagles are eagles found in Loch Modan. Interestingly, they seem to be able to cast Light spells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84869,
@@ -583,7 +571,7 @@ NS.RegisterNamedMob(44628, {
 -- === END: 44628 ===
 
 -- === ENTRY: 44176 ===
--- generated: e6a2cfbbc575
+-- generated: 0b42e5dc244c
 NS.RegisterNamedMob(44176, {
     name = "Bluegill Wanderer",
     subtitle = "Murloc · Bluegill tribe",
@@ -598,7 +586,6 @@ NS.RegisterNamedMob(44176, {
         { "Status", "Killable" },
     },
     summary = [=[Bluegill Wanderers are murlocs located at the shores of The Loch in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83669,
@@ -616,7 +603,7 @@ NS.RegisterNamedMob(44176, {
 -- === END: 44176 ===
 
 -- === ENTRY: 2476 ===
--- generated: 5ef279c46e87
+-- generated: 24a924a1d909
 NS.RegisterNamedMob(2476, {
     name = "Gosh-Haldir",
     subtitle = "Crocolisk",
@@ -632,7 +619,6 @@ NS.RegisterNamedMob(2476, {
     summary = [=[
         Gosh-Haldir is a mid-size crocolisk found in the southern part of the Loch in Loch Modan. She is also the broodmother of the crocolisks that are found there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54663,
@@ -663,7 +649,7 @@ NS.RegisterNamedMob(2476, {
 -- === END: 2476 ===
 
 -- === ENTRY: 44771 ===
--- generated: 9cff5b318940
+-- generated: e3ecb9244697
 NS.RegisterNamedMob(44771, {
     name = "Gor'kresh",
     subtitle = "Ogre mage · Mo'grosh, Twilight's Hammer",
@@ -680,7 +666,6 @@ NS.RegisterNamedMob(44771, {
     summary = [=[
         Gor'kresh is a two-headed ogre located in a cave in Mo'grosh Stronghold. He is a devoted disciple of Cho'gall. When Chok'sul met his end, Gor'kresh rallied them under the Twilight's Hammer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -727,7 +712,7 @@ NS.RegisterNamedMob(44263, {
 -- === END: 44263 ===
 
 -- === ENTRY: 45336 ===
--- generated: d5e96c0696fd
+-- generated: f404b2e3a693
 NS.RegisterNamedMob(45336, {
     name = "Burning Invader",
     subtitle = "Fire elemental",
@@ -741,7 +726,6 @@ NS.RegisterNamedMob(45336, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Invaders are fire elementals that can be found in southern Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82664,
@@ -778,7 +762,7 @@ NS.RegisterNamedMob("little_black_ram", {
 -- === END: little_black_ram ===
 
 -- === ENTRY: 33456 ===
--- generated: 41dba0263164
+-- generated: 0c97102dc6dc
 NS.RegisterNamedMob(33456, {
     name = "Gorick Guzzledraught",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -795,7 +779,6 @@ NS.RegisterNamedMob(33456, {
     summary = [=[
         Gorick Guzzledraught is a Dark Iron dwarf spy that can be found hiding out in a cave in Grizzlepaw Ridge in Loch Modan. He infiltrated Thelsamar and stole an important document from the Explorers' League, before fleeing to his hideout, where he can now be found sitting in front of a campfire, keeping the document he stole close by; courier Morick Darkbrew can sometimes be found nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37591,
@@ -827,7 +810,7 @@ NS.RegisterNamedMob(33456, {
 -- === END: 33456 ===
 
 -- === ENTRY: 44184 ===
--- generated: c167d3eb41b1
+-- generated: ceee25a604aa
 NS.RegisterNamedMob(44184, {
     name = "Loch Buzzard",
     subtitle = "Condor",
@@ -841,7 +824,6 @@ NS.RegisterNamedMob(44184, {
         { "Status", "Killable" },
     },
     summary = [=[Loch Buzzards are condors found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81179,
@@ -859,7 +841,7 @@ NS.RegisterNamedMob(44184, {
 -- === END: 44184 ===
 
 -- === ENTRY: 1425 ===
--- generated: 002bba8130ff
+-- generated: 2f09aca6a5e7
 NS.RegisterNamedMob(1425, {
     name = "Kubb",
     subtitle = "Kobold · Tunnel Rat",
@@ -876,7 +858,6 @@ NS.RegisterNamedMob(1425, {
     summary = [=[
         Kubb is a rare kobold located south of Algaz Station, by the cave where "Commander" Nazrim dwells. He is part of the Tunnel Rats.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81252,
@@ -902,7 +883,7 @@ NS.RegisterNamedMob(1425, {
 -- === END: 1425 ===
 
 -- === ENTRY: 44161 ===
--- generated: 32599bac7b00
+-- generated: b38b023222dc
 NS.RegisterNamedMob(44161, {
     name = "Mosshide Scout",
     subtitle = "Gnoll · Mosshide tribe",
@@ -917,7 +898,6 @@ NS.RegisterNamedMob(44161, {
         { "Status", "Killable" },
     },
     summary = [=[Mosshide Scouts are gnolls located west of Thelsamar in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8852,
@@ -940,7 +920,7 @@ NS.RegisterNamedMob(44161, {
 -- === END: 44161 ===
 
 -- === ENTRY: 44162 ===
--- generated: 903e20ab0f45
+-- generated: dcee156862ab
 NS.RegisterNamedMob(44162, {
     name = "Mosshide Basher",
     subtitle = "Gnoll · Mosshide tribe",
@@ -955,7 +935,6 @@ NS.RegisterNamedMob(44162, {
         { "Status", "Killable" },
     },
     summary = [=[Mosshide Bashers are gnolls located west of Thelsamar in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80146,
@@ -980,7 +959,7 @@ NS.RegisterNamedMob(44162, {
 -- === END: 44162 ===
 
 -- === ENTRY: 44620 ===
--- generated: 31d0e0ec9654
+-- generated: e2fc8598c618
 NS.RegisterNamedMob(44620, {
     name = "Marsh Wasp",
     subtitle = "Firefly",
@@ -994,7 +973,6 @@ NS.RegisterNamedMob(44620, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Wasps are fireflies found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84872,
@@ -1014,7 +992,7 @@ NS.RegisterNamedMob(44620, {
 -- === END: 44620 ===
 
 -- === ENTRY: 44626 ===
--- generated: 68bba9b6c5b6
+-- generated: 2344a2ae407a
 NS.RegisterNamedMob(44626, {
     name = "Lakebed Snapper",
     subtitle = "Turtle",
@@ -1028,7 +1006,6 @@ NS.RegisterNamedMob(44626, {
         { "Status", "Killable" },
     },
     summary = [=[Lakebed Snappers are turtles found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83488,
@@ -1062,7 +1039,7 @@ NS.RegisterNamedMob(33497, {
 -- === END: 33497 ===
 
 -- === ENTRY: 44616 ===
--- generated: 839390a88e27
+-- generated: 33e2a83204a1
 NS.RegisterNamedMob(44616, {
     name = "Haywire Battle-Chicken",
     subtitle = "Mechanical chicken",
@@ -1078,7 +1055,6 @@ NS.RegisterNamedMob(44616, {
     summary = [=[
         Haywire Battle-Chickens are mechanical chickens created by Bingles Blastenheimer who rebelled with jealousy when he was working on his new invention, the Skystrider. They are encountered in Ironwing Cavern while on Bird is the Word.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49865,
@@ -1129,7 +1105,7 @@ NS.RegisterNamedMob(44758, {
 -- === END: 44758 ===
 
 -- === ENTRY: 44635 ===
--- generated: ffa5e972f50d
+-- generated: 8eb0002a98aa
 NS.RegisterNamedMob(44635, {
     name = "Hill Fox",
     subtitle = "Fox",
@@ -1143,7 +1119,6 @@ NS.RegisterNamedMob(44635, {
         { "Status", "Killable" },
     },
     summary = [=[Hill Foxes are foxes found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78826,
@@ -1161,7 +1136,7 @@ NS.RegisterNamedMob(44635, {
 -- === END: 44635 ===
 
 -- === ENTRY: 44760 ===
--- generated: 23a050af5726
+-- generated: db8e024eaa1e
 NS.RegisterNamedMob(44760, {
     name = "Mo'grosh Earthbender",
     subtitle = "Ogre mage · Mo'grosh",
@@ -1176,7 +1151,6 @@ NS.RegisterNamedMob(44760, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'grosh Earthbenders are ogre mages located in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82723,
@@ -1203,7 +1177,7 @@ NS.RegisterNamedMob(44760, {
 -- === END: 44760 ===
 
 -- === ENTRY: 1693 ===
--- generated: 3bda503f6e12
+-- generated: c4996a2e6ad7
 NS.RegisterNamedMob(1693, {
     name = "Loch Crocolisk",
     subtitle = "Crocolisk",
@@ -1217,7 +1191,6 @@ NS.RegisterNamedMob(1693, {
         { "Status", "Killable" },
     },
     summary = [=[Loch Crocolisks are crocolisks found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -1266,7 +1239,7 @@ NS.RegisterNamedMob(44262, {
 -- === END: 44262 ===
 
 -- === ENTRY: 44638 ===
--- generated: 53bd5d521900
+-- generated: c1918f52d149
 NS.RegisterNamedMob(44638, {
     name = "Hill Grizzly",
     subtitle = "Grizzly bear",
@@ -1280,7 +1253,6 @@ NS.RegisterNamedMob(44638, {
         { "Status", "Killable" },
     },
     summary = [=[Hill Grizzlies are grizzly bears found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84867,
@@ -1296,7 +1268,7 @@ NS.RegisterNamedMob(44638, {
 -- === END: 44638 ===
 
 -- === ENTRY: 1399 ===
--- generated: 80beeb9c5ef3
+-- generated: 7da4431096f1
 NS.RegisterNamedMob(1399, {
     name = "Magosh",
     subtitle = "Trogg · Stonesplinter tribe",
@@ -1313,7 +1285,6 @@ NS.RegisterNamedMob(1399, {
     summary = [=[
         Magosh is a rare trogg found with two Stonesplinter Diggers on a hilltop in the center of Ironband's Excavation Site in Loch Modan. He can also be found in Stonesplinter Valley, without his bodyguards. He is on a 4-6 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79927,
@@ -1366,7 +1337,7 @@ NS.RegisterNamedMob(1399, {
 -- === END: 1399 ===
 
 -- === ENTRY: 45404 ===
--- generated: 5271bc3ccf4a
+-- generated: 8d70e536f980
 NS.RegisterNamedMob(45404, {
     name = "Geoshaper Maren",
     subtitle = "Human · Twilight's Hammer",
@@ -1381,7 +1352,6 @@ NS.RegisterNamedMob(45404, {
         { "Status", "Killable" },
     },
     summary = [=[Geoshaper Maren is a rare human located at the northside of The Loch in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15039,
@@ -1405,7 +1375,7 @@ NS.RegisterNamedMob(45404, {
 -- === END: 45404 ===
 
 -- === ENTRY: 44198 ===
--- generated: e67193eb6bba
+-- generated: aca18f4fe3f1
 NS.RegisterNamedMob(44198, {
     name = "Foreman Sharpsneer",
     subtitle = "Gnoll · Mosshide tribe",
@@ -1422,7 +1392,6 @@ NS.RegisterNamedMob(44198, {
     summary = [=[
         Foreman Sharpsneer is a gnoll located at the Silver Stream Mine. He is part of the Mosshide tribe and the foreman of the Silver Stream Mine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80146,
@@ -1555,7 +1524,7 @@ NS.RegisterNamedMob(45373, {
 -- === END: 45373 ===
 
 -- === ENTRY: 45399 ===
--- generated: f888a2b3a5bc
+-- generated: 647c59ccc3f2
 NS.RegisterNamedMob(45399, {
     name = "Optimo",
     subtitle = "Mechanostrider",
@@ -1571,7 +1540,6 @@ NS.RegisterNamedMob(45399, {
     summary = [=[
         Optimo is a rare mechanostrider, a creation of Bingles Blastenheimer who rebelled with jealousy when he was working on his new invention, the Skystrider. It is rarely encountered in Ironwing Cavern while on Bird is the Word.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80572,
@@ -1595,7 +1563,7 @@ NS.RegisterNamedMob(45399, {
 -- === END: 45399 ===
 
 -- === ENTRY: 14266 ===
--- generated: a641900c4c3a
+-- generated: 9d9766f9fc4a
 NS.RegisterNamedMob(14266, {
     name = "Shanda the Spinner",
     subtitle = "Tarantula",
@@ -1611,7 +1579,6 @@ NS.RegisterNamedMob(14266, {
     summary = [=[
         Shanda the Spinner is a rare tarantula, found in a cave in Loch Modan. She is on a 4-6 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11918,
@@ -1634,7 +1601,7 @@ NS.RegisterNamedMob(14266, {
 -- === END: 14266 ===
 
 -- === ENTRY: 1225 ===
--- generated: 3752bc98d203
+-- generated: ecab8f518936
 NS.RegisterNamedMob(1225, {
     name = "Ol' Sooty",
     subtitle = "Black bear",
@@ -1652,7 +1619,6 @@ NS.RegisterNamedMob(1225, {
 
         He used to be seen in the Hillsbrad Foothills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84867,
@@ -1672,7 +1638,7 @@ NS.RegisterNamedMob(1225, {
 -- === END: 1225 ===
 
 -- === ENTRY: 45384 ===
--- generated: 7af772dbfdcd
+-- generated: ebd9eedaec30
 NS.RegisterNamedMob(45384, {
     name = "Sagepaw",
     subtitle = "Gnoll · Mosshide tribe",
@@ -1687,7 +1653,6 @@ NS.RegisterNamedMob(45384, {
         { "Status", "Killable" },
     },
     summary = [=[Sagepaw is a rare gnoll located west of Thelsamar. He is the leader of the Mosshide gnolls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79924,
@@ -1711,7 +1676,7 @@ NS.RegisterNamedMob(45384, {
 -- === END: 45384 ===
 
 -- === ENTRY: 44627 ===
--- generated: 910f4a04e8e7
+-- generated: 00388a93cd5e
 NS.RegisterNamedMob(44627, {
     name = "Mudbelly Boar",
     subtitle = "Boar",
@@ -1725,7 +1690,6 @@ NS.RegisterNamedMob(44627, {
         { "Status", "Killable" },
     },
     summary = [=[Mudbelly Boars are boars found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79581,
@@ -1748,7 +1712,7 @@ NS.RegisterNamedMob(44627, {
 -- === END: 44627 ===
 
 -- === ENTRY: 44197 ===
--- generated: 41ce94258423
+-- generated: cb2b6686be66
 NS.RegisterNamedMob(44197, {
     name = "\"Commander\" Nazrim",
     subtitle = "Kobold · Tunnel Rat",
@@ -1765,7 +1729,6 @@ NS.RegisterNamedMob(44197, {
     summary = [=[
         "Commander" Nazrim is a kobold located south of Algaz Station, inside a cave. He is part of the Tunnel Rat and appears to be the leader of the kobolds west of Thelsamar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80146,
@@ -1795,7 +1758,7 @@ NS.RegisterNamedMob(44197, {
 -- === END: 44197 ===
 
 -- === ENTRY: 45402 ===
--- generated: dfc802469d16
+-- generated: 6695a1a0adf8
 NS.RegisterNamedMob(45402, {
     name = "Nix",
     subtitle = "Firefly",
@@ -1809,7 +1772,6 @@ NS.RegisterNamedMob(45402, {
         { "Status", "Killable" },
     },
     summary = [=[Nix is a rare firefly found in The Loch at Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84872,
@@ -1834,7 +1796,7 @@ NS.RegisterNamedMob(45402, {
 -- === END: 45402 ===
 
 -- === ENTRY: 44576 ===
--- generated: ee0b1644cede
+-- generated: e33d9250275e
 NS.RegisterNamedMob(44576, {
     name = "Proto-Strider",
     subtitle = "Mechanostrider",
@@ -1850,7 +1812,6 @@ NS.RegisterNamedMob(44576, {
     summary = [=[
         Proto-Striders are creations of Bingles Blastenheimer who rebelled with jealousy when he was working on his new invention, the Skystrider. They are encountered in Ironwing Cavern while on Bird is the Word.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84878,
@@ -1869,7 +1830,7 @@ NS.RegisterNamedMob(44576, {
 -- === END: 44576 ===
 
 -- === ENTRY: 1167 ===
--- generated: 8a391b29db53
+-- generated: 3d730eb67cb9
 NS.RegisterNamedMob(1167, {
     name = "Stonesplinter Digger",
     subtitle = "Trogg · Stonesplinter tribe",
@@ -1884,7 +1845,6 @@ NS.RegisterNamedMob(1167, {
         { "Status", "Killable" },
     },
     summary = [=[Stonesplinter Diggers are troggs found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80382,
@@ -1935,7 +1895,7 @@ NS.RegisterNamedMob(1167, {
 -- === END: 1167 ===
 
 -- === ENTRY: 1162 ===
--- generated: 7c38d9678c43
+-- generated: b1d6a904671b
 NS.RegisterNamedMob(1162, {
     name = "Stonesplinter Scout",
     subtitle = "Trogg · Stonesplinter tribe",
@@ -1950,7 +1910,6 @@ NS.RegisterNamedMob(1162, {
         { "Status", "Killable" },
     },
     summary = [=[Stonesplinter Scouts are troggs found in Stonesplinter Valley in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84857,
@@ -1986,7 +1945,7 @@ NS.RegisterNamedMob(1162, {
 -- === END: 1162 ===
 
 -- === ENTRY: 44163 ===
--- generated: 341ecbb9af9b
+-- generated: 1d53a2e1f97f
 NS.RegisterNamedMob(44163, {
     name = "Stonesplinter Worker",
     subtitle = "Trogg · Stonesplinter",
@@ -2001,7 +1960,6 @@ NS.RegisterNamedMob(44163, {
         { "Status", "Killable" },
     },
     summary = [=[Stonesplinter Workers are troggs located in Silver Stream Mine in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -2015,7 +1973,7 @@ NS.RegisterNamedMob(44163, {
 -- === END: 44163 ===
 
 -- === ENTRY: 1174 ===
--- generated: d60e8faadb14
+-- generated: bedcd7ad8544
 NS.RegisterNamedMob(1174, {
     name = "Tunnel Rat Geomancer",
     subtitle = "Kobold · Tunnel Rat",
@@ -2032,7 +1990,6 @@ NS.RegisterNamedMob(1174, {
     summary = [=[
         Tunnel Rat Geomancers are kobolds found at the Silver Stream Mine in Loch Modan. They are forcing troggs to dig for them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81305,
@@ -2109,7 +2066,7 @@ NS.RegisterNamedMob(44264, {
 -- === END: 44264 ===
 
 -- === ENTRY: 1197 ===
--- generated: 0a77b7f8d4c1
+-- generated: 9988ee8344db
 NS.RegisterNamedMob(1197, {
     name = "Stonesplinter Shaman",
     subtitle = "Trogg · Stonesplinter tribe",
@@ -2124,7 +2081,6 @@ NS.RegisterNamedMob(1197, {
         { "Status", "Killable" },
     },
     summary = [=[Stonesplinter Shaman are troggs found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79927,
@@ -2176,7 +2132,7 @@ NS.RegisterNamedMob(1197, {
 -- === END: 1197 ===
 
 -- === ENTRY: 45401 ===
--- generated: 96843d9132fa
+-- generated: df8a82992ed6
 NS.RegisterNamedMob(45401, {
     name = "Whitefin",
     subtitle = "Murloc · Bluegill tribe",
@@ -2193,7 +2149,6 @@ NS.RegisterNamedMob(45401, {
     summary = [=[
         Whitefin is a rare murloc located west of The Loch. He appears to be the leader of the murlocs in Loch Modan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -2219,7 +2174,7 @@ NS.RegisterNamedMob(45401, {
 -- === END: 45401 ===
 
 -- === ENTRY: 1177 ===
--- generated: 28bcbe15f9b2
+-- generated: 6b98826433e4
 NS.RegisterNamedMob(1177, {
     name = "Tunnel Rat Surveyor",
     subtitle = "Kobold · Tunnel Rat",
@@ -2234,7 +2189,6 @@ NS.RegisterNamedMob(1177, {
         { "Status", "Killable" },
     },
     summary = [=[Tunnel Rat Surveyors are kobolds located in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80382,
@@ -2272,7 +2226,7 @@ NS.RegisterNamedMob(1177, {
 -- === END: 1177 ===
 
 -- === ENTRY: 1176 ===
--- generated: 9eede5f31f06
+-- generated: e0a71b72f853
 NS.RegisterNamedMob(1176, {
     name = "Tunnel Rat Forager",
     subtitle = "Kobold · Tunnel Rat",
@@ -2287,7 +2241,6 @@ NS.RegisterNamedMob(1176, {
         { "Status", "Killable" },
     },
     summary = [=[Tunnel Rat Foragers are kobolds found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7365,
@@ -2320,7 +2273,7 @@ NS.RegisterNamedMob(1176, {
 -- === END: 1176 ===
 
 -- === ENTRY: 1173 ===
--- generated: 6b6a3f42c66b
+-- generated: 9aad2674518e
 NS.RegisterNamedMob(1173, {
     name = "Tunnel Rat Scout",
     subtitle = "Kobold · Tunnel Rat",
@@ -2335,7 +2288,6 @@ NS.RegisterNamedMob(1173, {
         { "Status", "Killable" },
     },
     summary = [=[Tunnel Rat Scouts are kobolds found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82708,
@@ -2365,7 +2317,7 @@ NS.RegisterNamedMob(1173, {
 -- === END: 1173 ===
 
 -- === ENTRY: 1165 ===
--- generated: d98f06209673
+-- generated: ad19e0cdc3d1
 NS.RegisterNamedMob(1165, {
     name = "Stonesplinter Geomancer",
     subtitle = "Trogg · Stonesplinter tribe",
@@ -2380,7 +2332,6 @@ NS.RegisterNamedMob(1165, {
         { "Status", "Killable" },
     },
     summary = [=[Stonesplinter Geomancers are troggs found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79927,
@@ -2426,7 +2377,7 @@ NS.RegisterNamedMob(1165, {
 -- === END: 1165 ===
 
 -- === ENTRY: 44729 ===
--- generated: fe739b14a73b
+-- generated: c94c56b35193
 NS.RegisterNamedMob(44729, {
     name = "Twilight Encroacher",
     subtitle = "Human · Twilight's Hammer",
@@ -2443,7 +2394,6 @@ NS.RegisterNamedMob(44729, {
     summary = [=[
         Twilight Encroachers are humans of the Twilight's Hammer found at the Twilight Camp in northern Loch Modan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78160,
@@ -2457,7 +2407,7 @@ NS.RegisterNamedMob(44729, {
 -- === END: 44729 ===
 
 -- === ENTRY: 1164 ===
--- generated: d627a737fef5
+-- generated: 68bfec774f60
 NS.RegisterNamedMob(1164, {
     name = "Stonesplinter Bonesnapper",
     subtitle = "Trogg · Stonesplinter tribe",
@@ -2472,7 +2422,6 @@ NS.RegisterNamedMob(1164, {
         { "Status", "Killable" },
     },
     summary = [=[Stonesplinter Bonesnappers are troggs found in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82625,
@@ -2513,7 +2462,7 @@ NS.RegisterNamedMob(1164, {
 -- === END: 1164 ===
 
 -- === ENTRY: 1172 ===
--- generated: dc7de18d9b6d
+-- generated: 1e5a85cadb68
 NS.RegisterNamedMob(1172, {
     name = "Tunnel Rat Vermin",
     subtitle = "Kobold · Tunnel Rat",
@@ -2528,7 +2477,6 @@ NS.RegisterNamedMob(1172, {
         { "Status", "Killable" },
     },
     summary = [=[Tunnel Rat Vermin are kobolds located in Loch Modan.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84863,
@@ -2553,7 +2501,7 @@ NS.RegisterNamedMob(1172, {
 -- === END: 1172 ===
 
 -- === ENTRY: 44724 ===
--- generated: 4dfeb7fb92f7
+-- generated: 8237a5d8080f
 NS.RegisterNamedMob(44724, {
     name = "Twilight Landshaper",
     subtitle = "Twilight's Hammer",
@@ -2567,7 +2515,6 @@ NS.RegisterNamedMob(44724, {
     summary = [=[
         Twilight Landshaper is some kind of artifact capable of changing the land around it. It's found at the Twilight Camp in the northern area of the lake of Loch Modan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84883,

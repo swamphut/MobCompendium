@@ -34,7 +34,7 @@ NS.RegisterNamedMob(166382, {
 -- === END: 166382 ===
 
 -- === ENTRY: 170723 ===
--- generated: 241982f86e28
+-- generated: 8356291bdb14
 NS.RegisterNamedMob(170723, {
     name = "Anima-Gorged Feaster",
     subtitle = "Necroray",
@@ -48,7 +48,6 @@ NS.RegisterNamedMob(170723, {
         { "Status", "Killable" },
     },
     summary = [=[Anima-Gorged Feasters are necrorays located in the Shattered Grove.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,
@@ -128,7 +127,7 @@ NS.RegisterNamedMob(163594, {
 -- === END: 163594 ===
 
 -- === ENTRY: 163591 ===
--- generated: 29c411881215
+-- generated: 98dc413a9268
 NS.RegisterNamedMob(163591, {
     name = "Scrounging Animite",
     subtitle = "Devourer",
@@ -142,7 +141,6 @@ NS.RegisterNamedMob(163591, {
         { "Status", "Killable" },
     },
     summary = [=[Scrounging Animites are devourers located in the Shattered Grove.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 333600,

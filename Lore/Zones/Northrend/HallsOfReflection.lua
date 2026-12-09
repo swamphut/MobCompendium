@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 38177 ===
--- generated: 593ec85bb40d
+-- generated: a8d1659f97ec
 NS.RegisterNamedMob(38177, {
     name = "Shadowy Mercenary",
     subtitle = "Human",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(38177, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowy Mercenaries are human ghosts found in Sword's Rest of the Halls of Reflection.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72326,
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(38177, {
 -- === END: 38177 ===
 
 -- === ENTRY: 36941 ===
--- generated: c3087c6a2c74
+-- generated: 3efda14a8894
 NS.RegisterNamedMob(36941, {
     name = "Risen Witch Doctor",
     subtitle = "Vargul",
@@ -63,7 +62,6 @@ NS.RegisterNamedMob(36941, {
     summary = [=[
         Risen Witch Doctors can be found in the Hidden Passage of the Halls of Reflection. The Lich King will summon them in 2 - 3 ice gate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -86,7 +84,7 @@ NS.RegisterNamedMob(36941, {
 -- === END: 36941 ===
 
 -- === ENTRY: 37226 ===
--- generated: 3b989504efa5
+-- generated: fa594b4f4fec
 NS.RegisterNamedMob(37226, {
     name = "Escape from Arthas",
     subtitle = "Human",
@@ -102,7 +100,6 @@ NS.RegisterNamedMob(37226, {
     summary = [=[
         Escape from Arthas is the final boss encounter in Halls of Reflection, and thus of the Frozen Halls, in Icecrown Citadel. Players must escape from the Lich King at the the Shadow Throne through the Hidden Passage in order to complete the encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69780,
@@ -302,7 +299,7 @@ NS.RegisterNamedMob(37226, {
 -- === END: 37226 ===
 
 -- === ENTRY: 37068 ===
--- generated: 5fc65fbedbbb
+-- generated: d96630484b72
 NS.RegisterNamedMob(37068, {
     name = "Spiritual Reflection",
     subtitle = "Varies",
@@ -319,7 +316,6 @@ NS.RegisterNamedMob(37068, {
     summary = [=[
         Spiritual Reflections are mirror images of the players in the party, they are summoned by the Frostsworn General and can be found in the hall between Sword's Rest and the Shadow Throne of the Halls of Reflection.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69933,
@@ -338,7 +334,7 @@ NS.RegisterNamedMob(37068, {
 -- === END: 37068 ===
 
 -- === ENTRY: 38567 ===
--- generated: 378d63860b72
+-- generated: cc710370f2b7
 NS.RegisterNamedMob(38567, {
     name = "Phantom Hallucination",
     subtitle = "Human",
@@ -355,7 +351,6 @@ NS.RegisterNamedMob(38567, {
     summary = [=[
         Phantom Hallucinations are projections found in Sword's Rest of the Halls of Reflection. They are summoned in by Phantom Mages at the same percentage of health as the mage. They take twice the normal amount of damage dealt to them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72163,
@@ -393,7 +388,7 @@ NS.RegisterNamedMob(38567, {
 -- === END: 38567 ===
 
 -- === ENTRY: 36940 ===
--- generated: 872e14c94c1b
+-- generated: b42f8d2be3db
 NS.RegisterNamedMob(36940, {
     name = "Raging Ghoul",
     subtitle = "Ghoul · Scourge",
@@ -410,7 +405,6 @@ NS.RegisterNamedMob(36940, {
     summary = [=[
         Raging Ghouls are ghouls found in the Hidden Passage of the Halls of Reflection. They are summoned in groups to attack the party.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 70150,
@@ -424,7 +418,7 @@ NS.RegisterNamedMob(36940, {
 -- === END: 36940 ===
 
 -- === ENTRY: 38176 ===
--- generated: fd76d3db2a14
+-- generated: 7eb156019c96
 NS.RegisterNamedMob(38176, {
     name = "Tortured Rifleman",
     subtitle = "Dwarf · Scourge",
@@ -441,7 +435,6 @@ NS.RegisterNamedMob(38176, {
     summary = [=[
         Tortured Riflemen are dwarf ghosts found in Sword's Rest of the Halls of Reflection. They were members of the 1st Legion who accompanied Arthas Menethil in his campaign to Northrend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72208,
@@ -482,7 +475,7 @@ NS.RegisterNamedMob(38176, {
 -- === END: 38176 ===
 
 -- === ENTRY: 37069 ===
--- generated: b3ad6db572cd
+-- generated: 610e404d37b5
 NS.RegisterNamedMob(37069, {
     name = "Lumbering Abomination",
     subtitle = "Abomination · Scourge",
@@ -499,7 +492,6 @@ NS.RegisterNamedMob(37069, {
     summary = [=[
         Lumbering Abominations are abominations found in the Hidden Passage of the Halls of Reflection. The Lich King spawns these masive horrors to slow the parties escape.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -520,7 +512,7 @@ NS.RegisterNamedMob(37069, {
 -- === END: 37069 ===
 
 -- === ENTRY: 38172 ===
--- generated: b1c5caefd919
+-- generated: ddf5c40c2394
 NS.RegisterNamedMob(38172, {
     name = "Phantom Mage",
     subtitle = "Human · Scourge",
@@ -537,7 +529,6 @@ NS.RegisterNamedMob(38172, {
     summary = [=[
         Phantom Mages are human ghosts found in Sword's Rest of the Halls of Reflection in Icecrown Citadel. They were members of the 1st Legion who accompanied Arthas Menethil in his campaign to Northrend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72163,
@@ -592,7 +583,7 @@ NS.RegisterNamedMob(38172, {
 -- === END: 38172 ===
 
 -- === ENTRY: 38175 ===
--- generated: 27751b7620bd
+-- generated: b4709d5dae0e
 NS.RegisterNamedMob(38175, {
     name = "Ghostly Priest",
     subtitle = "High elf · Scourge",
@@ -609,7 +600,6 @@ NS.RegisterNamedMob(38175, {
     summary = [=[
         Ghostly Priests are high elf ghosts found in Sword's Rest of the Halls of Reflection. They were members of the 1st Legion who accompanied Arthas Menethil in his campaign to Northrend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72318,
@@ -650,7 +640,7 @@ NS.RegisterNamedMob(38175, {
 -- === END: 38175 ===
 
 -- === ENTRY: 38173 ===
--- generated: 5f3d9173dc91
+-- generated: 6bd03132296c
 NS.RegisterNamedMob(38173, {
     name = "Spectral Footman",
     subtitle = "Human · Scourge",
@@ -667,7 +657,6 @@ NS.RegisterNamedMob(38173, {
     summary = [=[
         Spectral Footmen are human ghosts found in Sword's Rest of the Halls of Reflection. They were members of the 1st Legion who accompanied Arthas Menethil in his campaign to Northrend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 72198,
@@ -705,7 +694,7 @@ NS.RegisterNamedMob(38173, {
 -- === END: 38173 ===
 
 -- === ENTRY: 38113 ===
--- generated: 27e22fe8b6fd
+-- generated: 7cecde0ff810
 NS.RegisterNamedMob(38113, {
     name = "Marwyn (tactics)",
     subtitle = "Human · Scourge",
@@ -724,7 +713,6 @@ NS.RegisterNamedMob(38113, {
 
         Marwyn becomes active on the tenth and final wave of the gauntlet of ghosts spawned to block intruders (which are also based on Human units from Warcraft III), and must be defeated in order to proceed to the Shadow Throne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Obliterate",
@@ -815,7 +803,7 @@ NS.RegisterNamedMob(38113, {
 -- === END: 38113 ===
 
 -- === ENTRY: 38112 ===
--- generated: 3515aec44749
+-- generated: 777e9804fd0d
 NS.RegisterNamedMob(38112, {
     name = "Falric (tactics)",
     subtitle = "Human · Scourge",
@@ -834,7 +822,6 @@ NS.RegisterNamedMob(38112, {
 
         Falric becomes active on the fifth wave of the gauntlet of ghosts (based on Human units, "Lordaeron soldiers", from Warcraft III) spawned to block intruders, and must be defeated in order to continue the gauntlet to the final battle with Marwyn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Quivering Strike",
@@ -927,7 +914,7 @@ NS.RegisterNamedMob(38112, {
 -- === END: 38112 ===
 
 -- === ENTRY: 36723 ===
--- generated: ed7ef9c113bc
+-- generated: 9d7094111da3
 NS.RegisterNamedMob(36723, {
     name = "Frostsworn General",
     subtitle = "Skeleton · Scourge",
@@ -944,7 +931,6 @@ NS.RegisterNamedMob(36723, {
     summary = [=[
         The Frostsworn General is a skeleton found in the hallway between Sword's Rest and the Shadow Throne of the Halls of Reflection. He acts as a sort of miniboss before the players reach the Lich King.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69222,

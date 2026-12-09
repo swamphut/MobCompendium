@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 181312 ===
--- generated: d6ed27be8035
+-- generated: 3bc4231bb5ae
 NS.RegisterNamedMob(181312, {
     name = "Amberfur Slyvern",
     subtitle = "Slyvern",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(181312, {
     summary = [=[
         Amberfur Slyverns are slyverns located at the Aerie Chasm and near Stormsunder Crater in the Forbidden Reach. Some are found fighting Giant Ocean Ottuk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375988,
@@ -35,7 +34,7 @@ NS.RegisterNamedMob(181312, {
 -- === END: 181312 ===
 
 -- === ENTRY: 192473 ===
--- generated: 1fa8bddc1d2c
+-- generated: 37cf857ecfa9
 NS.RegisterNamedMob(192473, {
     name = "Amberfur Alpha",
     subtitle = "Slyvern",
@@ -50,7 +49,6 @@ NS.RegisterNamedMob(192473, {
         { "Status", "Killable" },
     },
     summary = [=[Amberfur Alphas are slyverns located at the Aerie Chasm in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375988,
@@ -64,7 +62,7 @@ NS.RegisterNamedMob(192473, {
 -- === END: 192473 ===
 
 -- === ENTRY: 201013 ===
--- generated: b16e9754059c
+-- generated: 36149d98fd5b
 NS.RegisterNamedMob(201013, {
     name = "Wyrmslayer Angvardi",
     subtitle = "Vrykul",
@@ -80,7 +78,6 @@ NS.RegisterNamedMob(201013, {
     summary = [=[
         Wyrmslayer Angvardi is a rare elite vrykul found atop the Froststone Peak tower in north-central Forbidden Reach alongside his companion Nidharr. He guards the Words of the Wyrmslayer book on some crates nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400439,
@@ -129,7 +126,7 @@ NS.RegisterNamedMob(201013, {
 -- === END: 201013 ===
 
 -- === ENTRY: ancient_construct ===
--- generated: 9f66665b8c32
+-- generated: 62691cbe35a4
 NS.RegisterNamedMob("ancient_construct", {
     name = "Ancient Construct",
     subtitle = "Crystal elemental · Blue dragonflight",
@@ -146,7 +143,6 @@ NS.RegisterNamedMob("ancient_construct", {
     summary = [=[
         Ancient Constructs are crystal elementals located in the War Creche in the Forbidden Reach. They separate into Ancient Splinters upon death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369107,
@@ -180,7 +176,7 @@ NS.RegisterNamedMob("ancient_construct", {
 -- === END: ancient_construct ===
 
 -- === ENTRY: 201823 ===
--- generated: c23284baf510
+-- generated: 6fa341a5ef8d
 NS.RegisterNamedMob(201823, {
     name = "Failed Scalecommander Abereth",
     subtitle = "Dracthyr",
@@ -196,7 +192,6 @@ NS.RegisterNamedMob(201823, {
     summary = [=[
         Failed Scalecommander Abereth is a dracthyr located on Dragonskull Island in the Forbidden Reach. He was once a promising young dracthyr, but was assassinated on Neltharion's order for unknown reasons. Thousands of years later, Scalecommander Emberthal and an adventurer fought his risen skeleton in a cave in Dragonskull Island.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396775,
@@ -254,7 +249,7 @@ NS.RegisterNamedMob(191454, {
 -- === END: 191454 ===
 
 -- === ENTRY: 198666 ===
--- generated: 09a20b5dc8a0
+-- generated: d57ab52c5b7f
 NS.RegisterNamedMob(198666, {
     name = "Ancient Threshadon",
     subtitle = "Threshadon",
@@ -269,7 +264,6 @@ NS.RegisterNamedMob(198666, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Threshadons are threshadons located off the coast of the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388473,
@@ -283,7 +277,7 @@ NS.RegisterNamedMob(198666, {
 -- === END: 198666 ===
 
 -- === ENTRY: 200711 ===
--- generated: 7eda8d36bf20
+-- generated: ad92cd8de7b5
 NS.RegisterNamedMob(200711, {
     name = "Adept Stormbringer",
     subtitle = "Jungle troll",
@@ -299,7 +293,6 @@ NS.RegisterNamedMob(200711, {
     summary = [=[
         Adept Stormbringers are jungle trolls located at Stormsunder Crater in the Forbidden Reach. Scalecommander Azurathel is looking for their death in Sunder the Crater.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377765,
@@ -326,7 +319,7 @@ NS.RegisterNamedMob(200711, {
 -- === END: 200711 ===
 
 -- === ENTRY: 201300 ===
--- generated: 29ef907641c7
+-- generated: 90abe6dd28a0
 NS.RegisterNamedMob(201300, {
     name = "Agitated Shroom",
     subtitle = "Fungarian",
@@ -342,7 +335,6 @@ NS.RegisterNamedMob(201300, {
     summary = [=[
         Agitated Shrooms are fungarians located in the Forbidden Reach who guard a Forbidden Hoard alongside Hufungus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269900,
@@ -421,7 +413,7 @@ NS.RegisterNamedMob(182006, {
 -- === END: 182006 ===
 
 -- === ENTRY: 208311 ===
--- generated: 3da84581459b
+-- generated: a3f21f847673
 NS.RegisterNamedMob(208311, {
     name = "Aggressive Surf",
     subtitle = "Water elemental",
@@ -435,7 +427,6 @@ NS.RegisterNamedMob(208311, {
         { "Status", "Killable" },
     },
     summary = [=[Aggressive Surfs are water elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372862,
@@ -449,7 +440,7 @@ NS.RegisterNamedMob(208311, {
 -- === END: 208311 ===
 
 -- === ENTRY: 199727 ===
--- generated: c4ff20d6cd71
+-- generated: 48030faa98e9
 NS.RegisterNamedMob(199727, {
     name = "Air Elemental (Forbidden Reach)",
     subtitle = "Air elemental",
@@ -464,7 +455,6 @@ NS.RegisterNamedMob(199727, {
         { "Status", "Killable" },
     },
     summary = [=[Air Elementals are air elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391380,
@@ -483,7 +473,7 @@ NS.RegisterNamedMob(199727, {
 -- === END: 199727 ===
 
 -- === ENTRY: 200743 ===
--- generated: 997b5d078601
+-- generated: ccf6da3dad35
 NS.RegisterNamedMob(200743, {
     name = "Amephyst",
     subtitle = "Crystal fury",
@@ -497,7 +487,6 @@ NS.RegisterNamedMob(200743, {
         { "Status", "Killable" },
     },
     summary = [=[Amephyst is a crystal fury located in Zskera Vaults in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396069,
@@ -534,7 +523,7 @@ NS.RegisterNamedMob(200743, {
 -- === END: 200743 ===
 
 -- === ENTRY: 192152 ===
--- generated: 3bf89fc42948
+-- generated: 170e6b2beb1b
 NS.RegisterNamedMob(192152, {
     name = "Ancient Mantacorn",
     subtitle = "Mantacorn",
@@ -551,7 +540,6 @@ NS.RegisterNamedMob(192152, {
     summary = [=[
         Ancient Mantacorns are mantacorn swimming in the water southwest of the Waking Shores and around the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396796,
@@ -594,7 +582,7 @@ NS.RegisterNamedMob(202681, {
 -- === END: 202681 ===
 
 -- === ENTRY: 198786 ===
--- generated: ece3ef24de15
+-- generated: 65f549e40e40
 NS.RegisterNamedMob(198786, {
     name = "Animated Reef",
     subtitle = "Algan",
@@ -608,7 +596,6 @@ NS.RegisterNamedMob(198786, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Reefs are algan located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372495,
@@ -622,7 +609,7 @@ NS.RegisterNamedMob(198786, {
 -- === END: 198786 ===
 
 -- === ENTRY: animated_riches ===
--- generated: 9daf09ecf28e
+-- generated: 8932ecfa9f16
 NS.RegisterNamedMob("animated_riches", {
     name = "Animated Riches",
     subtitle = "Golem",
@@ -636,7 +623,6 @@ NS.RegisterNamedMob("animated_riches", {
         { "Status", "Killable" },
     },
     summary = [=[Animated Riches is a golem located in Zskera Vaults in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405493,
@@ -703,7 +689,7 @@ NS.RegisterNamedMob(176300, {
 -- === END: 176300 ===
 
 -- === ENTRY: 183829 ===
--- generated: 648af0a1adf2
+-- generated: 492a9eb2578e
 NS.RegisterNamedMob(183829, {
     name = "Awakening Tarasek",
     subtitle = "Tarasek",
@@ -720,7 +706,6 @@ NS.RegisterNamedMob(183829, {
     summary = [=[
         Awakening Tarasek are tarasek located in the Burrow of the Faithful in the Forbidden Reach. Several are found kneeling in the presence of Tazenrath, while others are burrowing around underneath the ground in the cave.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381519,
@@ -771,7 +756,7 @@ NS.RegisterNamedMob(191521, {
 -- === END: 191521 ===
 
 -- === ENTRY: 201181 ===
--- generated: cb8137003b4c
+-- generated: 45bda1b14da1
 NS.RegisterNamedMob(201181, {
     name = "Mad-Eye Carrey",
     subtitle = "Human · Irontide Raiders",
@@ -788,7 +773,6 @@ NS.RegisterNamedMob(201181, {
     summary = [=[
         Mad-Eye Carrey is a rare elite human found in the Hoard of Shimmermaw of Hornswog Grounds in northeastern Forbidden Reach. Alongside First Mate Ovdah and Navigator Bi-Yun, they collectively serve as the Mad-Eye Carrey vignette.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404922,
@@ -850,7 +834,7 @@ NS.RegisterNamedMob(201181, {
 -- === END: 201181 ===
 
 -- === ENTRY: 201184 ===
--- generated: be1bbcde6a4a
+-- generated: 7e6792fd0f1f
 NS.RegisterNamedMob(201184, {
     name = "Navigator Bi-Yun",
     subtitle = "Pandaren · Irontide Raiders",
@@ -867,7 +851,6 @@ NS.RegisterNamedMob(201184, {
     summary = [=[
         Navigator Bi-Yun is a pandaren found in the Hoard of Shimmermaw of Hornswog Grounds in northeastern Forbidden Reach. Alongside Mad-Eye Carrey and First Mate Ovdah, they collectively serve as the Mad-Eye Carrey vignette.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404748,
@@ -886,7 +869,7 @@ NS.RegisterNamedMob(201184, {
 -- === END: 201184 ===
 
 -- === ENTRY: 200740 ===
--- generated: 8d79ae716520
+-- generated: af998501de61
 NS.RegisterNamedMob(200740, {
     name = "Agni Blazehoof",
     subtitle = "Tauren · Primalists",
@@ -901,7 +884,6 @@ NS.RegisterNamedMob(200740, {
         { "Status", "Killable" },
     },
     summary = [=[Agni Blazehoof is a tauren located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368983,
@@ -996,7 +978,7 @@ NS.RegisterNamedMob(191500, {
 -- === END: 191500 ===
 
 -- === ENTRY: 200720 ===
--- generated: f9f178696d6d
+-- generated: c015c682a3f0
 NS.RegisterNamedMob(200720, {
     name = "Arcane Revenant",
     subtitle = "Arcane revenant",
@@ -1011,7 +993,6 @@ NS.RegisterNamedMob(200720, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Revenants are arcane revenants located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399025,
@@ -1029,7 +1010,7 @@ NS.RegisterNamedMob(200720, {
 -- === END: 200720 ===
 
 -- === ENTRY: 200737 ===
--- generated: fd5fed905242
+-- generated: 438e33793ec8
 NS.RegisterNamedMob(200737, {
     name = "Arcantrix",
     subtitle = "Mana wyrm",
@@ -1043,7 +1024,6 @@ NS.RegisterNamedMob(200737, {
         { "Status", "Killable" },
     },
     summary = [=[Arcantrix is a mana wyrm located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387300,
@@ -1078,7 +1058,7 @@ NS.RegisterNamedMob(200737, {
 -- === END: 200737 ===
 
 -- === ENTRY: 203641 ===
--- generated: 1764cd0aed40
+-- generated: 00ed915a96a2
 NS.RegisterNamedMob(203641, {
     name = "Banana Bomber",
     subtitle = "Hozen · Irontide Raiders",
@@ -1095,7 +1075,6 @@ NS.RegisterNamedMob(203641, {
     summary = [=[
         Banana Bomber is a hozen accompanying Ookbeard on a small isle past the Shrouded Coast in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406527,
@@ -1131,7 +1110,7 @@ NS.RegisterNamedMob(200671, {
 -- === END: 200671 ===
 
 -- === ENTRY: 203472 ===
--- generated: f36c92a28007
+-- generated: f0daa730cb88
 NS.RegisterNamedMob(203472, {
     name = "Blazing Bones",
     subtitle = "Bone golem",
@@ -1145,7 +1124,6 @@ NS.RegisterNamedMob(203472, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Bones are bone golems located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400941,
@@ -1161,7 +1139,7 @@ NS.RegisterNamedMob(203472, {
 -- === END: 203472 ===
 
 -- === ENTRY: 201796 ===
--- generated: fb8463f9e47f
+-- generated: c104c4526884
 NS.RegisterNamedMob(201796, {
     name = "Charged Drake",
     subtitle = "Wylderdrake",
@@ -1175,7 +1153,6 @@ NS.RegisterNamedMob(201796, {
         { "Status", "Killable" },
     },
     summary = [=[Charged Drake is a wylderdrake located in the Frosted Spine of the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396423,
@@ -1210,7 +1187,7 @@ NS.RegisterNamedMob(201796, {
 -- === END: 201796 ===
 
 -- === ENTRY: 203436 ===
--- generated: 4e85356c04b7
+-- generated: 6243557a4241
 NS.RegisterNamedMob(203436, {
     name = "Blazing Archflame",
     subtitle = "Fire elemental",
@@ -1224,7 +1201,6 @@ NS.RegisterNamedMob(203436, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Archflames are fire elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370013,
@@ -1254,7 +1230,7 @@ NS.RegisterNamedMob(203436, {
 -- === END: 203436 ===
 
 -- === ENTRY: 203434 ===
--- generated: d19c9ad2ec40
+-- generated: 5352bae5488d
 NS.RegisterNamedMob(203434, {
     name = "Arcane Behemoth",
     subtitle = "Crystal elemental",
@@ -1269,7 +1245,6 @@ NS.RegisterNamedMob(203434, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Behemoths are crystal elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396861,
@@ -1305,7 +1280,7 @@ NS.RegisterNamedMob(203434, {
 -- === END: 203434 ===
 
 -- === ENTRY: 198915 ===
--- generated: 0ae6f783e9db
+-- generated: 44d20fa19fbb
 NS.RegisterNamedMob(198915, {
     name = "Khirna Cragheart",
     subtitle = "Orc · Primalists",
@@ -1322,7 +1297,6 @@ NS.RegisterNamedMob(198915, {
     summary = [=[
         Khirna Cragheart is an orc boss during the earth Froststone Vault Primal Storm event located just outside the Froststone Vault in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403210,
@@ -1388,7 +1362,7 @@ NS.RegisterNamedMob(187163, {
 -- === END: 187163 ===
 
 -- === ENTRY: 191729 ===
--- generated: 0189a1eb697f
+-- generated: d0822f53378b
 NS.RegisterNamedMob(191729, {
     name = "Deathrip",
     subtitle = "Slyvern",
@@ -1402,7 +1376,6 @@ NS.RegisterNamedMob(191729, {
         { "Status", "Killable" },
     },
     summary = [=[Deathrip is a slyvern located in a cave in the Aerie Chasm in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378063,
@@ -1444,7 +1417,7 @@ NS.RegisterNamedMob(191729, {
 -- === END: 191729 ===
 
 -- === ENTRY: 186853 ===
--- generated: caa5e45349ce
+-- generated: 9f7829faacd7
 NS.RegisterNamedMob(186853, {
     name = "Conjured Guardian",
     subtitle = "Arcane revenant",
@@ -1461,7 +1434,6 @@ NS.RegisterNamedMob(186853, {
     summary = [=[
         Conjured Guardians are arcane revenants located in the War Creche in the Forbidden Reach. They appear after approaching a Rune of Guardians.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392337,
@@ -1527,7 +1499,7 @@ NS.RegisterNamedMob(190531, {
 -- === END: 190531 ===
 
 -- === ENTRY: 182394 ===
--- generated: e7c008821d93
+-- generated: c60013dbfda0
 NS.RegisterNamedMob(182394, {
     name = "Deatheater Scythid",
     subtitle = "Scythid",
@@ -1542,7 +1514,6 @@ NS.RegisterNamedMob(182394, {
         { "Status", "Killable" },
     },
     summary = [=[Deatheater Scythid are scythid located in the Lair of the Scythid in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375919,
@@ -1563,7 +1534,7 @@ NS.RegisterNamedMob(182394, {
 -- === END: 182394 ===
 
 -- === ENTRY: 181840 ===
--- generated: 55d595236b4d
+-- generated: 784b42e0cc7a
 NS.RegisterNamedMob(181840, {
     name = "Conjured Stormling",
     subtitle = "Water elemental",
@@ -1580,7 +1551,6 @@ NS.RegisterNamedMob(181840, {
     summary = [=[
         Conjured Stormlings are water elementals located at Stormsunder Crater in the Forbidden Reach. Some serve as minions for Trueborn Rainmakers in the Lost Atheneum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376426,
@@ -1618,7 +1588,7 @@ NS.RegisterNamedMob(192471, {
 -- === END: 192471 ===
 
 -- === ENTRY: 201786 ===
--- generated: b625fca9938e
+-- generated: 44714cfb7f5a
 NS.RegisterNamedMob(201786, {
     name = "Charged Drakelings",
     subtitle = "Cloud serpent",
@@ -1632,7 +1602,6 @@ NS.RegisterNamedMob(201786, {
         { "Status", "Killable" },
     },
     summary = [=[Charged Drakeling is a cloud serpent located in the Frosted Spine of the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401491,
@@ -1655,7 +1624,7 @@ NS.RegisterNamedMob(201786, {
 -- === END: 201786 ===
 
 -- === ENTRY: 201794 ===
--- generated: 405f57162308
+-- generated: 0c39dc5dc7a6
 NS.RegisterNamedMob(201794, {
     name = "Charged Stormcrow",
     subtitle = "Galeorn",
@@ -1669,7 +1638,6 @@ NS.RegisterNamedMob(201794, {
         { "Status", "Killable" },
     },
     summary = [=[Charged Stormcrow is a galeorn located in the Frosted Spine of the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386745,
@@ -1718,7 +1686,7 @@ NS.RegisterNamedMob(203146, {
 -- === END: 203146 ===
 
 -- === ENTRY: 202654 ===
--- generated: 5f8e6fde3301
+-- generated: 921997e68cb2
 NS.RegisterNamedMob(202654, {
     name = "Claim Jumper Mk. 3",
     subtitle = "Shredder · Venture Company",
@@ -1732,7 +1700,6 @@ NS.RegisterNamedMob(202654, {
         { "Location", "Forbidden Reach" },
     },
     summary = [=[Claim Jumper Mk. 3 is a goblin shredder located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405531,
@@ -1777,7 +1744,7 @@ NS.RegisterNamedMob(198771, {
 -- === END: 198771 ===
 
 -- === ENTRY: 202922 ===
--- generated: 529592cf9d4d
+-- generated: 795e10de97f4
 NS.RegisterNamedMob(202922, {
     name = "Damned Warrior",
     subtitle = "Skeletal vrykul",
@@ -1793,7 +1760,6 @@ NS.RegisterNamedMob(202922, {
     summary = [=[
         Damned Warriors are skeletal vrykul summoned by Reisa the Drowned in the Shrouded Coast in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404415,
@@ -1807,7 +1773,7 @@ NS.RegisterNamedMob(202922, {
 -- === END: 202922 ===
 
 -- === ENTRY: 203470 ===
--- generated: 80306357204b
+-- generated: bf555cf7e527
 NS.RegisterNamedMob(203470, {
     name = "Dampened Bones",
     subtitle = "Bone golem",
@@ -1821,7 +1787,6 @@ NS.RegisterNamedMob(203470, {
         { "Status", "Killable" },
     },
     summary = [=[Dampened Bones are bone golems located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400941,
@@ -1837,7 +1802,7 @@ NS.RegisterNamedMob(203470, {
 -- === END: 203470 ===
 
 -- === ENTRY: 200260 ===
--- generated: 7d62a479dc6a
+-- generated: 235d84674b5a
 NS.RegisterNamedMob(200260, {
     name = "Toadstool Danner",
     subtitle = "Human · Irontide Raiders",
@@ -1852,7 +1817,6 @@ NS.RegisterNamedMob(200260, {
         { "Status", "Killable" },
     },
     summary = [=[Toadstool Danner is a human located in the Zskera Vaults in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271443,
@@ -1879,7 +1843,7 @@ NS.RegisterNamedMob(200260, {
 -- === END: 200260 ===
 
 -- === ENTRY: 190974 ===
--- generated: 56f371f1e4fe
+-- generated: 4bc11e68bd91
 NS.RegisterNamedMob(190974, {
     name = "Ekrazathal",
     subtitle = "Proto-dragon · Primalists",
@@ -1897,7 +1861,6 @@ NS.RegisterNamedMob(190974, {
     summary = [=[
         Ekrazathal is a proto-dragon located at the Stormsunder Crater in the Forbidden Reach. He kept the Ebon Scales trapped in their creche until the other dracthyr attacked and distracted him, allowing Sarkareth and his followers join the attack on Ekrazathal, killing him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374914,
@@ -1915,7 +1878,7 @@ NS.RegisterNamedMob(190974, {
 -- === END: 190974 ===
 
 -- === ENTRY: 200610 ===
--- generated: cdaddbb2dc0e
+-- generated: 4b67d8f73fa7
 NS.RegisterNamedMob(200610, {
     name = "Duzalgor",
     subtitle = "Scythid",
@@ -1931,7 +1894,6 @@ NS.RegisterNamedMob(200610, {
     summary = [=[
         Duzalgor, the Guardian of the Noxious Brood, controls the Support Creche of the Caldera of the Menders in northwestern Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377154,
@@ -1988,7 +1950,7 @@ NS.RegisterNamedMob(199939, {
 -- === END: 199939 ===
 
 -- === ENTRY: 201820 ===
--- generated: 5975f5f50a9e
+-- generated: 80607f637826
 NS.RegisterNamedMob(201820, {
     name = "Failed Scalecommander Elarthresh",
     subtitle = "Dracthyr",
@@ -2005,7 +1967,6 @@ NS.RegisterNamedMob(201820, {
     summary = [=[
         Failed Scalecommander Elarthresh is a dracthyr located on Dragonskull Island in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394680,
@@ -2040,7 +2001,7 @@ NS.RegisterNamedMob(201820, {
 -- === END: 201820 ===
 
 -- === ENTRY: 193857 ===
--- generated: beee8cae9aa1
+-- generated: 7ebd07c396b9
 NS.RegisterNamedMob(193857, {
     name = "Elusive Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -2056,7 +2017,6 @@ NS.RegisterNamedMob(193857, {
     summary = [=[
         Elusive Proto-Dragons are proto-dragons summoned by Elusive Creature Bait in the Waking Shores and the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -2090,7 +2050,7 @@ NS.RegisterNamedMob(193857, {
 -- === END: 193857 ===
 
 -- === ENTRY: 203930 ===
--- generated: 195ad4ed0a82
+-- generated: 77e36cedea63
 NS.RegisterNamedMob(203930, {
     name = "Earth Elemental (Forbidden Reach)",
     subtitle = "Earth elemental",
@@ -2105,7 +2065,6 @@ NS.RegisterNamedMob(203930, {
         { "Status", "Killable" },
     },
     summary = [=[Earth Elementals are earth elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381535,
@@ -2134,7 +2093,7 @@ NS.RegisterNamedMob(203930, {
 -- === END: 203930 ===
 
 -- === ENTRY: 198658 ===
--- generated: 1065cabc2b71
+-- generated: 0c553dc8ed7e
 NS.RegisterNamedMob(198658, {
     name = "Elder Sea Turtle",
     subtitle = "Sea turtle",
@@ -2151,7 +2110,6 @@ NS.RegisterNamedMob(198658, {
     summary = [=[
         Elder Sea Turtles are sea turtles located off the coast of the Forbidden Reach and the northern shores of the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389271,
@@ -2202,7 +2160,7 @@ NS.RegisterNamedMob(187833, {
 -- === END: 187833 ===
 
 -- === ENTRY: 194063 ===
--- generated: 76a248d2014a
+-- generated: 51927423c266
 NS.RegisterNamedMob(194063, {
     name = "Elusive Prime Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -2218,7 +2176,6 @@ NS.RegisterNamedMob(194063, {
     summary = [=[
         Elusive Prime Proto-Dragon is a proto-dragon summoned by Elusive Creature Bait in the Waking Shores and the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -2257,7 +2214,7 @@ NS.RegisterNamedMob(194063, {
 -- === END: 194063 ===
 
 -- === ENTRY: 187131 ===
--- generated: 00110c993dca
+-- generated: eeba600cd746
 NS.RegisterNamedMob(187131, {
     name = "Drakonid Crechebound",
     subtitle = "Blue drakonid · Spellsworn",
@@ -2275,7 +2232,6 @@ NS.RegisterNamedMob(187131, {
     summary = [=[
         Drakonid Crechebound are blue drakonid located in the Earth-Warder's Cauldron in the Forbidden Reach. Many are found squaring off against Dracthyr Talons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375296,
@@ -2304,7 +2260,7 @@ NS.RegisterNamedMob(187131, {
 -- === END: 187131 ===
 
 -- === ENTRY: earthshatter_elemental ===
--- generated: 834ace7ea767
+-- generated: fc63ccbcc646
 NS.RegisterNamedMob("earthshatter_elemental", {
     name = "Earthshatter Elemental",
     subtitle = "Earth elemental",
@@ -2320,7 +2276,6 @@ NS.RegisterNamedMob("earthshatter_elemental", {
     summary = [=[
         Earthshatter Elementals are earth elementals located on Dragonskull Island in the Forbidden Reach. They are also found at the Crumbling Cliffs in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364694,
@@ -2356,7 +2311,7 @@ NS.RegisterNamedMob("earthshatter_elemental", {
 -- === END: earthshatter_elemental ===
 
 -- === ENTRY: 201298 ===
--- generated: 8bfa86eda469
+-- generated: 919fbf043f62
 NS.RegisterNamedMob(201298, {
     name = "Drowned Pillager",
     subtitle = "Skeletal vrykul",
@@ -2370,7 +2325,6 @@ NS.RegisterNamedMob(201298, {
         { "Status", "Killable" },
     },
     summary = [=[Drowned Pillagers are skeletal vrykul located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396709,
@@ -2424,7 +2378,7 @@ NS.RegisterNamedMob(202580, {
 -- === END: 202580 ===
 
 -- === ENTRY: 202506 ===
--- generated: c0b501839ae6
+-- generated: 82e99c725294
 NS.RegisterNamedMob(202506, {
     name = "Elusive Argali",
     subtitle = "Argali",
@@ -2438,7 +2392,6 @@ NS.RegisterNamedMob(202506, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Argali are argali summoned by Elusive Creature Bait in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -2456,7 +2409,7 @@ NS.RegisterNamedMob(202506, {
 -- === END: 202506 ===
 
 -- === ENTRY: 202441 ===
--- generated: 2800a6e4d941
+-- generated: 4301609a5333
 NS.RegisterNamedMob(202441, {
     name = "Elusive Auric Argali",
     subtitle = "Argali",
@@ -2470,7 +2423,6 @@ NS.RegisterNamedMob(202441, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Auric Argali is an argali summoned by Elusive Creature Bait in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396599,
@@ -2522,7 +2474,7 @@ NS.RegisterNamedMob(202441, {
 -- === END: 202441 ===
 
 -- === ENTRY: 202510 ===
--- generated: cf12838e76b3
+-- generated: f521314c9c1d
 NS.RegisterNamedMob(202510, {
     name = "Elusive Elder Argali",
     subtitle = "Argali",
@@ -2536,7 +2488,6 @@ NS.RegisterNamedMob(202510, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Elder Argali are argali summoned by Elusive Creature Bait in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396600,
@@ -2561,7 +2512,7 @@ NS.RegisterNamedMob(202510, {
 -- === END: 202510 ===
 
 -- === ENTRY: 202436 ===
--- generated: 2b58a9745d45
+-- generated: b2c53665e272
 NS.RegisterNamedMob(202436, {
     name = "Elusive Frenzied Amberfur",
     subtitle = "Slyvern",
@@ -2575,7 +2526,6 @@ NS.RegisterNamedMob(202436, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Frenzied Amberfur is a slyvern summoned by Elusive Creature Bait in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377421,
@@ -2618,7 +2568,7 @@ NS.RegisterNamedMob(202436, {
 -- === END: 202436 ===
 
 -- === ENTRY: 193873 ===
--- generated: de310b995edb
+-- generated: b3dc2fda4061
 NS.RegisterNamedMob(193873, {
     name = "Elusive Snapdragon",
     subtitle = "Snapdragon",
@@ -2634,7 +2584,6 @@ NS.RegisterNamedMob(193873, {
     summary = [=[
         Elusive Snapdragons are snapdragons summoned by Elusive Creature Bait in the Waking Shores and the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385048,
@@ -2674,7 +2623,7 @@ NS.RegisterNamedMob(193873, {
 -- === END: 193873 ===
 
 -- === ENTRY: 200960 ===
--- generated: 87776d2d546a
+-- generated: d009bb4b323c
 NS.RegisterNamedMob(200960, {
     name = "Warden Entrix",
     subtitle = "Blue drakonid · Spellsworn",
@@ -2693,7 +2642,6 @@ NS.RegisterNamedMob(200960, {
 
         To get to Entrix, enter the War Creche at , then clear a path to the western side of the micro-dungeon, where a Spellsworn Gateway is located at . Take the gateway to reach the start of the upper path at , then follow the path counterclockwise to reach Entrix. Watch out for the Runes of Guardians, which spawn additional Conjured Guardians when approached.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403601,
@@ -2752,7 +2700,7 @@ NS.RegisterNamedMob(200960, {
 -- === END: 200960 ===
 
 -- === ENTRY: 201491 ===
--- generated: ce9663f6500e
+-- generated: 4ba7665b0d59
 NS.RegisterNamedMob(201491, {
     name = "Experimental Trial",
     subtitle = "Slime giant",
@@ -2767,7 +2715,6 @@ NS.RegisterNamedMob(201491, {
     summary = [=[
         The Experimental Trial is a slime giant located in the central room of Zskera Vault: Ur in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374569,
@@ -2790,7 +2737,7 @@ NS.RegisterNamedMob(201491, {
 -- === END: 201491 ===
 
 -- === ENTRY: 198916 ===
--- generated: d9d2cffb3314
+-- generated: d8e44c278913
 NS.RegisterNamedMob(198916, {
     name = "Fael'lin",
     subtitle = "Blood elf · Primalists",
@@ -2807,7 +2754,6 @@ NS.RegisterNamedMob(198916, {
     summary = [=[
         Fael'lin is a blood elf boss during the fire Froststone Vault Primal Storm event located just outside the Froststone Vault in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403565,
@@ -2852,7 +2798,7 @@ NS.RegisterNamedMob(198916, {
 -- === END: 198916 ===
 
 -- === ENTRY: 200488 ===
--- generated: 2e26e558e752
+-- generated: d205b4df97e0
 NS.RegisterNamedMob(200488, {
     name = "Farscale Tidelord",
     subtitle = "Naga lord · Farscale",
@@ -2867,7 +2813,6 @@ NS.RegisterNamedMob(200488, {
         { "Status", "Killable" },
     },
     summary = [=[Farscale Tidelord are naga lords located around the Burrow of the Faithful in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399073,
@@ -2904,7 +2849,7 @@ NS.RegisterNamedMob(200488, {
 -- === END: 200488 ===
 
 -- === ENTRY: 201809 ===
--- generated: 4c1856d0acc9
+-- generated: 58ca7462a5c9
 NS.RegisterNamedMob(201809, {
     name = "Empowered Flame",
     subtitle = "Bound fire elemental",
@@ -2919,7 +2864,6 @@ NS.RegisterNamedMob(201809, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Flames are bound fire elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407381,
@@ -2940,7 +2884,7 @@ NS.RegisterNamedMob(201809, {
 -- === END: 201809 ===
 
 -- === ENTRY: 202988 ===
--- generated: 53a42e81860e
+-- generated: 18791546a2b5
 NS.RegisterNamedMob(202988, {
     name = "Enraged Gust",
     subtitle = "Air elemental",
@@ -2954,7 +2898,6 @@ NS.RegisterNamedMob(202988, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Gusts are air elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396313,
@@ -2973,7 +2916,7 @@ NS.RegisterNamedMob(202988, {
 -- === END: 202988 ===
 
 -- === ENTRY: 201598 ===
--- generated: dabaafa456df
+-- generated: 1e3881bd2d5d
 NS.RegisterNamedMob(201598, {
     name = "Entropic Diruption",
     subtitle = "Air revenant",
@@ -2987,7 +2930,6 @@ NS.RegisterNamedMob(201598, {
         { "Status", "Killable" },
     },
     summary = [=[Entropic Diruptions are air revenants located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396313,
@@ -3001,7 +2943,7 @@ NS.RegisterNamedMob(201598, {
 -- === END: 201598 ===
 
 -- === ENTRY: 199947 ===
--- generated: 61918521bdf6
+-- generated: 82b2aa49da85
 NS.RegisterNamedMob(199947, {
     name = "Eratin the Barber",
     subtitle = "Ettin",
@@ -3015,7 +2957,6 @@ NS.RegisterNamedMob(199947, {
         { "Status", "Killable" },
     },
     summary = [=[Eratin the Barber is an ettin located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275882,
@@ -3031,7 +2972,7 @@ NS.RegisterNamedMob(199947, {
 -- === END: 199947 ===
 
 -- === ENTRY: 202651 ===
--- generated: 800f381380b5
+-- generated: d30f905a8a34
 NS.RegisterNamedMob(202651, {
     name = "Evolved Sample",
     subtitle = "Slime giant",
@@ -3045,7 +2986,6 @@ NS.RegisterNamedMob(202651, {
         { "Status", "Killable" },
     },
     summary = [=[Evolved Samples are slime giants located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340301,
@@ -3064,7 +3004,7 @@ NS.RegisterNamedMob(202651, {
 -- === END: 202651 ===
 
 -- === ENTRY: 199859 ===
--- generated: 1aef34cae48b
+-- generated: b7744ae1bf9f
 NS.RegisterNamedMob(199859, {
     name = "Experimental Misstep",
     subtitle = "Ooze",
@@ -3079,7 +3019,6 @@ NS.RegisterNamedMob(199859, {
         { "Status", "Killable" },
     },
     summary = [=[Experimental Missteps are oozes located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 327233,
@@ -3098,7 +3037,7 @@ NS.RegisterNamedMob(199859, {
 -- === END: 199859 ===
 
 -- === ENTRY: 202592 ===
--- generated: d31835941a19
+-- generated: 6b30ed4b8fc0
 NS.RegisterNamedMob(202592, {
     name = "Expulsion Drone",
     subtitle = "Titan orb",
@@ -3112,7 +3051,6 @@ NS.RegisterNamedMob(202592, {
         { "Status", "Killable" },
     },
     summary = [=[Expulsion Drones are titan orbs summoned by Ishyra in Skyward Watch in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403309,
@@ -3151,7 +3089,7 @@ NS.RegisterNamedMob(201135, {
 -- === END: 201135 ===
 
 -- === ENTRY: 202677 ===
--- generated: b3cdf0785324
+-- generated: b1556a7a8e63
 NS.RegisterNamedMob(202677, {
     name = "Farscale Brute",
     subtitle = "Naga brute · Farscale",
@@ -3167,7 +3105,6 @@ NS.RegisterNamedMob(202677, {
         { "Status", "Killable" },
     },
     summary = [=[Farscale Brutes are naga brutes located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399024,
@@ -3192,7 +3129,7 @@ NS.RegisterNamedMob(202677, {
 -- === END: 202677 ===
 
 -- === ENTRY: 200484 ===
--- generated: ec5708c2bfe1
+-- generated: 1722e75a3535
 NS.RegisterNamedMob(200484, {
     name = "Farscale Hunter",
     subtitle = "Naga · Farscale",
@@ -3207,7 +3144,6 @@ NS.RegisterNamedMob(200484, {
         { "Status", "Killable" },
     },
     summary = [=[Farscale Hunters are naga located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398782,
@@ -3225,7 +3161,7 @@ NS.RegisterNamedMob(200484, {
 -- === END: 200484 ===
 
 -- === ENTRY: 200485 ===
--- generated: 1a8a9f9f015c
+-- generated: 1505e63a5df6
 NS.RegisterNamedMob(200485, {
     name = "Farscale Myrmidon",
     subtitle = "Naga · Farscale",
@@ -3240,7 +3176,6 @@ NS.RegisterNamedMob(200485, {
         { "Status", "Killable" },
     },
     summary = [=[Farscale Myrmidons are naga located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398780,
@@ -3272,7 +3207,7 @@ NS.RegisterNamedMob(200485, {
 -- === END: 200485 ===
 
 -- === ENTRY: 202653 ===
--- generated: de6769d452af
+-- generated: e788954b1926
 NS.RegisterNamedMob(202653, {
     name = "Farscale Overseer",
     subtitle = "Naga · Farscale",
@@ -3287,7 +3222,6 @@ NS.RegisterNamedMob(202653, {
         { "Status", "Killable" },
     },
     summary = [=[Farscale Overseer is a naga located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 179089,
@@ -3305,7 +3239,7 @@ NS.RegisterNamedMob(202653, {
 -- === END: 202653 ===
 
 -- === ENTRY: 201301 ===
--- generated: a5726a913167
+-- generated: 262b8566070d
 NS.RegisterNamedMob(201301, {
     name = "Farscale Raider",
     subtitle = "Naga · Farscale",
@@ -3320,7 +3254,6 @@ NS.RegisterNamedMob(201301, {
         { "Status", "Killable" },
     },
     summary = [=[Farscale Raiders are naga located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303160,
@@ -3355,7 +3288,7 @@ NS.RegisterNamedMob(201301, {
 -- === END: 201301 ===
 
 -- === ENTRY: 200483 ===
--- generated: e27d3b632f5a
+-- generated: e061e4de1618
 NS.RegisterNamedMob(200483, {
     name = "Farscale Siren",
     subtitle = "Naga · Farscale",
@@ -3371,7 +3304,6 @@ NS.RegisterNamedMob(200483, {
         { "Status", "Killable" },
     },
     summary = [=[Farscale Sirens are naga located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -3393,7 +3325,7 @@ NS.RegisterNamedMob(200483, {
 -- === END: 200483 ===
 
 -- === ENTRY: 204007 ===
--- generated: 7ef77be91e45
+-- generated: 25a06ae862c3
 NS.RegisterNamedMob(204007, {
     name = "Farscale Skirmisher",
     subtitle = "Naga · Farscale",
@@ -3408,7 +3340,6 @@ NS.RegisterNamedMob(204007, {
         { "Status", "Killable" },
     },
     summary = [=[Farscale Skirmishers are naga located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398780,
@@ -3422,7 +3353,7 @@ NS.RegisterNamedMob(204007, {
 -- === END: 204007 ===
 
 -- === ENTRY: 204005 ===
--- generated: 88eace474b91
+-- generated: b39f12f8f373
 NS.RegisterNamedMob(204005, {
     name = "Farscale Titan",
     subtitle = "Naga brute · Farscale",
@@ -3437,7 +3368,6 @@ NS.RegisterNamedMob(204005, {
         { "Status", "Killable" },
     },
     summary = [=[Farscale Titans are naga brutes located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399024,
@@ -3479,7 +3409,7 @@ NS.RegisterNamedMob(186707, {
 -- === END: 186707 ===
 
 -- === ENTRY: 181363 ===
--- generated: 7412ffe7b375
+-- generated: 54cc88294e7e
 NS.RegisterNamedMob(181363, {
     name = "Fledgling Thunder Lizard",
     subtitle = "Thunder lizard",
@@ -3496,7 +3426,6 @@ NS.RegisterNamedMob(181363, {
     summary = [=[
         Fledgling Thunder Lizards are thunder lizards located at the Old Weyrn Grounds in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392381,
@@ -3510,7 +3439,7 @@ NS.RegisterNamedMob(181363, {
 -- === END: 181363 ===
 
 -- === ENTRY: 200537 ===
--- generated: 66bd6abaf962
+-- generated: 354bed964c1c
 NS.RegisterNamedMob(200537, {
     name = "Gahz'raxes",
     subtitle = "Hydra",
@@ -3526,7 +3455,6 @@ NS.RegisterNamedMob(200537, {
     summary = [=[
         Gahz'raxes, spawn of Gahz'ragon, is a rare elite hydra located in an underwater cave in the Tempest Cove of western Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388696,
@@ -3563,7 +3491,7 @@ NS.RegisterNamedMob(200537, {
 -- === END: 200537 ===
 
 -- === ENTRY: 185433 ===
--- generated: 6cf1a5f0403a
+-- generated: 25eb851b444e
 NS.RegisterNamedMob(185433, {
     name = "Ferocious Tarasek",
     subtitle = "Tarasek",
@@ -3578,7 +3506,6 @@ NS.RegisterNamedMob(185433, {
         { "Status", "Killable" },
     },
     summary = [=[Ferocious Tarasek are tarasek located at the Talonlords' Perch in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381519,
@@ -3601,7 +3528,7 @@ NS.RegisterNamedMob(185433, {
 -- === END: 185433 ===
 
 -- === ENTRY: 200717 ===
--- generated: 7d35eace76cb
+-- generated: 51e46bb6ef57
 NS.RegisterNamedMob(200717, {
     name = "Galakhad",
     subtitle = "Proto-dragon",
@@ -3617,7 +3544,6 @@ NS.RegisterNamedMob(200717, {
     summary = [=[
         Galakhad is a rare elite proto-dragon that spawns in the southwestern portion of the Frosted Spine in southwestern Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404465,
@@ -3652,7 +3578,7 @@ NS.RegisterNamedMob(200717, {
 -- === END: 200717 ===
 
 -- === ENTRY: 192041 ===
--- generated: 0b5e7095a32f
+-- generated: 403f1c27609c
 NS.RegisterNamedMob(192041, {
     name = "Fracturing Rumbler",
     subtitle = "Earth elemental",
@@ -3667,7 +3593,6 @@ NS.RegisterNamedMob(192041, {
         { "Status", "Killable" },
     },
     summary = [=[Fracturing Rumblers are earth elementals located on Dragonskull Island in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381570,
@@ -3686,7 +3611,7 @@ NS.RegisterNamedMob(192041, {
 -- === END: 192041 ===
 
 -- === ENTRY: 186149 ===
--- generated: 4ea22a53935f
+-- generated: 64dc8b8d0f05
 NS.RegisterNamedMob(186149, {
     name = "Galedoom Drake",
     subtitle = "Proto-dragon · Primalists",
@@ -3702,7 +3627,6 @@ NS.RegisterNamedMob(186149, {
         { "Status", "Killable" },
     },
     summary = [=[Galedoom Drakes are proto-dragons located at the Lost Atheneum in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366224,
@@ -3722,7 +3646,7 @@ NS.RegisterNamedMob(186149, {
 -- === END: 186149 ===
 
 -- === ENTRY: 191675 ===
--- generated: 571dab5d2da0
+-- generated: 44ec90eb6521
 NS.RegisterNamedMob(191675, {
     name = "Fused Tarasek",
     subtitle = "Tarasek · Primalists",
@@ -3737,7 +3661,6 @@ NS.RegisterNamedMob(191675, {
         { "Status", "Killable" },
     },
     summary = [=[Fused Tarasek are tarasek located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375694,
@@ -3756,7 +3679,7 @@ NS.RegisterNamedMob(191675, {
 -- === END: 191675 ===
 
 -- === ENTRY: 200725 ===
--- generated: 0201a0c015b2
+-- generated: 1d8982a6fcdc
 NS.RegisterNamedMob(200725, {
     name = "Faunos",
     subtitle = "Argali",
@@ -3772,7 +3695,6 @@ NS.RegisterNamedMob(200725, {
     summary = [=[
         Faunos is an argali summoned by placing a Razor-Sharp Animal Bone on Raw Argali Pelts in the Caldera of the Menders in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396599,
@@ -3811,7 +3733,7 @@ NS.RegisterNamedMob(200725, {
 -- === END: 200725 ===
 
 -- === ENTRY: 200722 ===
--- generated: 03ac741417ee
+-- generated: 9020b7008cca
 NS.RegisterNamedMob(200722, {
     name = "Gareed",
     subtitle = "Ohuna",
@@ -3827,7 +3749,6 @@ NS.RegisterNamedMob(200722, {
     summary = [=[
         Gareed is a rare ohuna summoned by placing a Traditional Morqut Kite on Tuskarr Kite Post in Morqut Islet in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394838,
@@ -3864,7 +3785,7 @@ NS.RegisterNamedMob(200722, {
 -- === END: 200722 ===
 
 -- === ENTRY: 202660 ===
--- generated: 42d3263b54bb
+-- generated: 44fc22c71191
 NS.RegisterNamedMob(202660, {
     name = "Fungi Forager",
     subtitle = "Fungarian",
@@ -3878,7 +3799,6 @@ NS.RegisterNamedMob(202660, {
         { "Status", "Killable" },
     },
     summary = [=[Fungi Foragers are fungarians located in the Zskera Vaults in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328177,
@@ -3892,7 +3812,7 @@ NS.RegisterNamedMob(202660, {
 -- === END: 202660 ===
 
 -- === ENTRY: 191763 ===
--- generated: f066cf4862f4
+-- generated: ff3772649d75
 NS.RegisterNamedMob(191763, {
     name = "Frightened Argali",
     subtitle = "Argali",
@@ -3907,7 +3827,6 @@ NS.RegisterNamedMob(191763, {
         { "Status", "Killable" },
     },
     summary = [=[Frightened Argali are argali located at the Stormsunder Crater in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -3921,7 +3840,7 @@ NS.RegisterNamedMob(191763, {
 -- === END: 191763 ===
 
 -- === ENTRY: 204004 ===
--- generated: dbbe1c40ee69
+-- generated: c7e0fb36a177
 NS.RegisterNamedMob(204004, {
     name = "Farscale Witch",
     subtitle = "Naga · Farscale",
@@ -3936,7 +3855,6 @@ NS.RegisterNamedMob(204004, {
         { "Status", "Killable" },
     },
     summary = [=[Farscale Witches are naga located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -3950,7 +3868,7 @@ NS.RegisterNamedMob(204004, {
 -- === END: 204004 ===
 
 -- === ENTRY: 200739 ===
--- generated: 292491567fd8
+-- generated: 5c202ec5122d
 NS.RegisterNamedMob(200739, {
     name = "Fimbol",
     subtitle = "Ice elemental",
@@ -3964,7 +3882,6 @@ NS.RegisterNamedMob(200739, {
         { "Status", "Killable" },
     },
     summary = [=[Fimbol is an ice elemental located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377608,
@@ -3998,7 +3915,7 @@ NS.RegisterNamedMob(200739, {
 -- === END: 200739 ===
 
 -- === ENTRY: 199729 ===
--- generated: 1c74c6c663e1
+-- generated: 2ca35349650b
 NS.RegisterNamedMob(199729, {
     name = "Fire Elemental (Forbidden Reach)",
     subtitle = "Fire elemental",
@@ -4012,7 +3929,6 @@ NS.RegisterNamedMob(199729, {
         { "Status", "Killable" },
     },
     summary = [=[Fire Elementals are fire elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370013,
@@ -4038,7 +3954,7 @@ NS.RegisterNamedMob(199729, {
 -- === END: 199729 ===
 
 -- === ENTRY: 202683 ===
--- generated: 48300e7cadef
+-- generated: 6cffeb115083
 NS.RegisterNamedMob(202683, {
     name = "Flare Elemental",
     subtitle = "Fire elemental",
@@ -4052,7 +3968,6 @@ NS.RegisterNamedMob(202683, {
         { "Status", "Killable" },
     },
     summary = [=[Flare Elementals are fire elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372093,
@@ -4071,7 +3986,7 @@ NS.RegisterNamedMob(202683, {
 -- === END: 202683 ===
 
 -- === ENTRY: 202446 ===
--- generated: c08388a84e53
+-- generated: 9d2100c5b27f
 NS.RegisterNamedMob(202446, {
     name = "Forgotten Research",
     subtitle = "Haunt",
@@ -4086,7 +4001,6 @@ NS.RegisterNamedMob(202446, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Research is a haunt located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340414,
@@ -4107,7 +4021,7 @@ NS.RegisterNamedMob(202446, {
 -- === END: 202446 ===
 
 -- === ENTRY: frozen_guardian ===
--- generated: 38fc319b2da3
+-- generated: 1f1cd64b3fab
 NS.RegisterNamedMob("frozen_guardian", {
     name = "Frozen Guardian",
     subtitle = "Ice elemental",
@@ -4121,7 +4035,6 @@ NS.RegisterNamedMob("frozen_guardian", {
         { "Status", "Killable" },
     },
     summary = [=[Frozen Guardians are ice elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377608,
@@ -4144,7 +4057,7 @@ NS.RegisterNamedMob("frozen_guardian", {
 -- === END: frozen_guardian ===
 
 -- === ENTRY: 198914 ===
--- generated: 02a52f2e8e9a
+-- generated: 533b6e742e2f
 NS.RegisterNamedMob(198914, {
     name = "Han'thul",
     subtitle = "Jungle troll · Primalists",
@@ -4161,7 +4074,6 @@ NS.RegisterNamedMob(198914, {
     summary = [=[
         Han'thul is a jungle troll boss during the air Froststone Vault Primal Storm event located just outside the Froststone Vault in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404639,
@@ -4221,7 +4133,7 @@ NS.RegisterNamedMob(198914, {
 -- === END: 198914 ===
 
 -- === ENTRY: 202147 ===
--- generated: 420a0cd1a40d
+-- generated: b58dc9813f49
 NS.RegisterNamedMob(202147, {
     name = "Inhuman Test Subject",
     subtitle = "Ooze",
@@ -4236,7 +4148,6 @@ NS.RegisterNamedMob(202147, {
     summary = [=[
         The Inhuman Test Subject is an ooze located in the central room of Zskera Vault: Ur in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 300840,
@@ -4257,7 +4168,7 @@ NS.RegisterNamedMob(202147, {
 -- === END: 202147 ===
 
 -- === ENTRY: 191456 ===
--- generated: a9d64b41a7d4
+-- generated: f2619b0650e4
 NS.RegisterNamedMob(191456, {
     name = "Giant Ocean Ottuk",
     subtitle = "Ottuk · Morqut tribe",
@@ -4275,7 +4186,6 @@ NS.RegisterNamedMob(191456, {
     summary = [=[
         Giant Ocean Ottuks are ottuks located in the Aerie Chasm and on Morqut Islet in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -4308,7 +4218,7 @@ NS.RegisterNamedMob(201797, {
 -- === END: 201797 ===
 
 -- === ENTRY: 201822 ===
--- generated: bce85ac05cc0
+-- generated: 79f7890b82ee
 NS.RegisterNamedMob(201822, {
     name = "Failed Scalecommander Haerothal",
     subtitle = "Dracthyr",
@@ -4322,7 +4232,6 @@ NS.RegisterNamedMob(201822, {
         { "Status", "Killable" },
     },
     summary = [=[Failed Scalecommander Haerothal is a dracthyr located on Dragonskull Island in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391898,
@@ -4385,7 +4294,7 @@ NS.RegisterNamedMob(187164, {
 -- === END: 187164 ===
 
 -- === ENTRY: 201493 ===
--- generated: 87464ccfd7e3
+-- generated: 88c2387f118f
 NS.RegisterNamedMob(201493, {
     name = "Horrible Error",
     subtitle = "Slime giant",
@@ -4400,7 +4309,6 @@ NS.RegisterNamedMob(201493, {
     summary = [=[
         The Horrible Error is a slime giant located in the central room of Zskera Vault: Ur in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390210,
@@ -4414,7 +4322,7 @@ NS.RegisterNamedMob(201493, {
 -- === END: 201493 ===
 
 -- === ENTRY: 200721 ===
--- generated: 80c143d6f9a0
+-- generated: 06f6a33f82d7
 NS.RegisterNamedMob(200721, {
     name = "Grugoth the Hullcrusher",
     subtitle = "Ettin · Irontide Raiders",
@@ -4431,7 +4339,6 @@ NS.RegisterNamedMob(200721, {
     summary = [=[
         Grugoth the Hullcrusher is a rare elite ettin spawning in a small cove on the Broken Seaboard of the southern shore of the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404815,
@@ -4489,7 +4396,7 @@ NS.RegisterNamedMob(191457, {
 -- === END: 191457 ===
 
 -- === ENTRY: 181310 ===
--- generated: 0df89aca6229
+-- generated: ad958067f4ee
 NS.RegisterNamedMob(181310, {
     name = "Infused Tarasek",
     subtitle = "Tarasek",
@@ -4503,7 +4410,6 @@ NS.RegisterNamedMob(181310, {
         { "Status", "Killable" },
     },
     summary = [=[Infused Tarasek are tarasek located at Stormsunder Crater in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373617,
@@ -4554,7 +4460,7 @@ NS.RegisterNamedMob(192441, {
 -- === END: 192441 ===
 
 -- === ENTRY: 181831 ===
--- generated: 5786d0f8432b
+-- generated: 67aee5c760f4
 NS.RegisterNamedMob(181831, {
     name = "Invasive Hornswog",
     subtitle = "Hornswog",
@@ -4569,7 +4475,6 @@ NS.RegisterNamedMob(181831, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Hornswogs are hornswogs located at the Hornswog Grounds in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378222,
@@ -4583,7 +4488,7 @@ NS.RegisterNamedMob(181831, {
 -- === END: 181831 ===
 
 -- === ENTRY: 199533 ===
--- generated: 5a2182f5756b
+-- generated: b7bd618acbf9
 NS.RegisterNamedMob(199533, {
     name = "Invasive Scalecrawler",
     subtitle = "Beetle",
@@ -4597,7 +4502,6 @@ NS.RegisterNamedMob(199533, {
         { "Status", "Killable" },
     },
     summary = [=[Invasive Scalecrawlers are large beetles located in the Lost Atheneum in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -4615,7 +4519,7 @@ NS.RegisterNamedMob(199533, {
 -- === END: 199533 ===
 
 -- === ENTRY: 203316 ===
--- generated: 91a60cc8326a
+-- generated: a3a7e4000032
 NS.RegisterNamedMob(203316, {
     name = "Hufungus",
     subtitle = "Fungarian",
@@ -4631,7 +4535,6 @@ NS.RegisterNamedMob(203316, {
     summary = [=[
         Hufungus is a fungarian located in a small unnamed cave north of the Lost Atheneum in the Forbidden Reach who guards a Forbidden Hoard alongside a group of Agitated Shrooms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302224,
@@ -4657,7 +4560,7 @@ NS.RegisterNamedMob(203316, {
 -- === END: 203316 ===
 
 -- === ENTRY: 203164 ===
--- generated: 256de51e6c1e
+-- generated: c775f06a77f8
 NS.RegisterNamedMob(203164, {
     name = "Ice Elemental (Forbidden Reach)",
     subtitle = "Ice Elemental",
@@ -4674,7 +4577,6 @@ NS.RegisterNamedMob(203164, {
     summary = [=[
         Ice Elementals are ice elementals located in the Frosted Spine and Froststone Vault in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372310,
@@ -4699,7 +4601,7 @@ NS.RegisterNamedMob(203164, {
 -- === END: 203164 ===
 
 -- === ENTRY: 192123 ===
--- generated: 9b4b79b43095
+-- generated: d9d78c35a4eb
 NS.RegisterNamedMob(192123, {
     name = "Hermit Crab (Dragon Isles)",
     subtitle = "Hermit crab",
@@ -4714,7 +4616,6 @@ NS.RegisterNamedMob(192123, {
         { "Status", "Killable" },
     },
     summary = [=[Hermit Crabs are hermit crabs located in the Waking Shores and the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -4728,7 +4629,7 @@ NS.RegisterNamedMob(192123, {
 -- === END: 192123 ===
 
 -- === ENTRY: 192919 ===
--- generated: 1375d1d7c211
+-- generated: 52b4e3008bab
 NS.RegisterNamedMob(192919, {
     name = "Gigantic Thresher",
     subtitle = "Shark",
@@ -4742,7 +4643,6 @@ NS.RegisterNamedMob(192919, {
         { "Status", "Killable" },
     },
     summary = [=[Gigantic Threshers are sharks located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377971,
@@ -4756,7 +4656,7 @@ NS.RegisterNamedMob(192919, {
 -- === END: 192919 ===
 
 -- === ENTRY: 199776 ===
--- generated: c8230d8af10f
+-- generated: 7d79d03b449e
 NS.RegisterNamedMob(199776, {
     name = "Hermit Crawler",
     subtitle = "Hermit crab",
@@ -4770,7 +4670,6 @@ NS.RegisterNamedMob(199776, {
         { "Status", "Killable" },
     },
     summary = [=[Hermit Crawlers are hermit crabs located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -4784,7 +4683,7 @@ NS.RegisterNamedMob(199776, {
 -- === END: 199776 ===
 
 -- === ENTRY: 200853 ===
--- generated: 50f95697b688
+-- generated: e2c13b4f7ffe
 NS.RegisterNamedMob(200853, {
     name = "Irontide Brinecaster (Forbidden Reach)",
     subtitle = "Human · Irontide Raiders",
@@ -4800,7 +4699,6 @@ NS.RegisterNamedMob(200853, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Brinecasters are humans located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371584,
@@ -4831,7 +4729,7 @@ NS.RegisterNamedMob(200853, {
 -- === END: 200853 ===
 
 -- === ENTRY: 190508 ===
--- generated: d894455d8ce1
+-- generated: 35a5205a8b29
 NS.RegisterNamedMob(190508, {
     name = "Kretchenwrath",
     subtitle = "Proto-dragon · Primalists",
@@ -4848,7 +4746,6 @@ NS.RegisterNamedMob(190508, {
     summary = [=[
         Kretchenwrath is a proto-dragon flying at Froststone Vault and Scaleborn Pass in the Forbidden Reach. Later, he serves as the boss of the Suffusion Camp: Cinderwind during Fyrakk Assaults. Killing him allows players to loot the Head of Kretchenwrath, which starts Disciple of Fyrakk: Kretchenwrath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366224,
@@ -4864,7 +4761,7 @@ NS.RegisterNamedMob(190508, {
 -- === END: 190508 ===
 
 -- === ENTRY: 203988 ===
--- generated: b0c8c6c50a49
+-- generated: 335f80bd29de
 NS.RegisterNamedMob(203988, {
     name = "Irontide Muscle",
     subtitle = "Irontide Raiders",
@@ -4877,7 +4774,6 @@ NS.RegisterNamedMob(203988, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Muscles are humans and hobgoblins located in Broken Seaboard in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398719,
@@ -4913,7 +4809,7 @@ NS.RegisterNamedMob(203988, {
 -- === END: 203988 ===
 
 -- === ENTRY: 199401 ===
--- generated: 8e7370134d9f
+-- generated: a2161b4929b1
 NS.RegisterNamedMob(199401, {
     name = "Winglord Iyazael",
     subtitle = "Dracthyr · Sundered Flame",
@@ -4928,7 +4824,6 @@ NS.RegisterNamedMob(199401, {
         { "Status", "Killable" },
     },
     summary = [=[Winglord Iyazael is a dracthyr located in High Creche in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394680,
@@ -4971,7 +4866,7 @@ NS.RegisterNamedMob(199401, {
 -- === END: 199401 ===
 
 -- === ENTRY: 200907 ===
--- generated: e5505fa4432d
+-- generated: ea890737bb17
 NS.RegisterNamedMob(200907, {
     name = "Karkinus the Capsizer",
     subtitle = "Hermit crab",
@@ -4987,7 +4882,6 @@ NS.RegisterNamedMob(200907, {
     summary = [=[
         Karkinus the Capsizer is a hermit crab that spawns at the southern end of Sharpscale Coast in southwestern Forbidden Reach. This hermit crab destroyed the Dragonscale Expedition boat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260651,
@@ -5005,7 +4899,7 @@ NS.RegisterNamedMob(200907, {
 -- === END: 200907 ===
 
 -- === ENTRY: 200738 ===
--- generated: 191de85f0527
+-- generated: 1059b9d266a0
 NS.RegisterNamedMob(200738, {
     name = "Kangalo",
     subtitle = "Water strider",
@@ -5023,7 +4917,6 @@ NS.RegisterNamedMob(200738, {
 
         It drops herbs. The summoner who planted the seeds is granted bonus loot: 5x Artisan's Mettle and an Undigested Hochenblume Petal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396690,
@@ -5051,7 +4944,7 @@ NS.RegisterNamedMob(200738, {
 -- === END: 200738 ===
 
 -- === ENTRY: 200579 ===
--- generated: 505cd8bc367f
+-- generated: 226f0f5d9d91
 NS.RegisterNamedMob(200579, {
     name = "Ishyra",
     subtitle = "Titanic watcher",
@@ -5067,7 +4960,6 @@ NS.RegisterNamedMob(200579, {
     summary = [=[
         Ishyra, the Maiden of Discernment, keeps her watch at the Skyward Watch off the northwestern shore of the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403201,
@@ -5116,7 +5008,7 @@ NS.RegisterNamedMob(200579, {
 -- === END: 200579 ===
 
 -- === ENTRY: 191746 ===
--- generated: 4277bcdbf3c0
+-- generated: d48da0d052c9
 NS.RegisterNamedMob(191746, {
     name = "Ketess the Pillager",
     subtitle = "Tarasek",
@@ -5130,7 +5022,6 @@ NS.RegisterNamedMob(191746, {
         { "Status", "Killable" },
     },
     summary = [=[Ketess the Pillager is a tarasek located at the Talonlords' Perch in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378995,
@@ -5162,7 +5053,7 @@ NS.RegisterNamedMob(191746, {
 -- === END: 191746 ===
 
 -- === ENTRY: 200850 ===
--- generated: 7f6a711ceb39
+-- generated: 8f6bfeef2a4f
 NS.RegisterNamedMob(200850, {
     name = "Irontide Bulwark",
     subtitle = "Irontide Raiders",
@@ -5177,7 +5068,6 @@ NS.RegisterNamedMob(200850, {
     summary = [=[
         Irontide Bulwarks are humans and hobgoblins located in Broken Seaboard and the Tempest Coast in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398719,
@@ -5222,7 +5112,7 @@ NS.RegisterNamedMob(200850, {
 -- === END: 200850 ===
 
 -- === ENTRY: 203910 ===
--- generated: 2d9e326d2aed
+-- generated: 271aca3528c4
 NS.RegisterNamedMob(203910, {
     name = "Irontide Scallywag",
     subtitle = "Human · Irontide Raiders",
@@ -5239,7 +5129,6 @@ NS.RegisterNamedMob(203910, {
     summary = [=[
         Irontide Scallywags are humans located in the Broken Seaboard and the Shrouded Coast in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398677,
@@ -5268,7 +5157,7 @@ NS.RegisterNamedMob(203910, {
 -- === END: 203910 ===
 
 -- === ENTRY: 202398 ===
--- generated: a97e20427767
+-- generated: 87d6c8a61b1b
 NS.RegisterNamedMob(202398, {
     name = "Irontide Coin Counter",
     subtitle = "Hobgoblin · Irontide Raiders",
@@ -5283,7 +5172,6 @@ NS.RegisterNamedMob(202398, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Coin Counters are hobgoblins located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 145552,
@@ -5297,7 +5185,7 @@ NS.RegisterNamedMob(202398, {
 -- === END: 202398 ===
 
 -- === ENTRY: 200852 ===
--- generated: 268637cd099f
+-- generated: 28bc3647de6c
 NS.RegisterNamedMob(200852, {
     name = "Irontide Crackshot (Forbidden Reach)",
     subtitle = "Human · Irontide Raiders",
@@ -5312,7 +5200,6 @@ NS.RegisterNamedMob(200852, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Crackshots are humans located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398634,
@@ -5355,7 +5242,7 @@ NS.RegisterNamedMob(200852, {
 -- === END: 200852 ===
 
 -- === ENTRY: 200858 ===
--- generated: 94b729c07828
+-- generated: f2fa19207deb
 NS.RegisterNamedMob(200858, {
     name = "Irontide Crusher (Forbidden Reach)",
     subtitle = "Ettin · Irontide Raiders",
@@ -5370,7 +5257,6 @@ NS.RegisterNamedMob(200858, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Crushers are ettins located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399063,
@@ -5406,7 +5292,7 @@ NS.RegisterNamedMob(200858, {
 -- === END: 200858 ===
 
 -- === ENTRY: 200849 ===
--- generated: 23581ba2deaa
+-- generated: 871ac9f1f4ee
 NS.RegisterNamedMob(200849, {
     name = "Irontide Cutthroat (Forbidden Reach)",
     subtitle = "Human · Irontide Raiders",
@@ -5421,7 +5307,6 @@ NS.RegisterNamedMob(200849, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Cutthroats are humans located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398677,
@@ -5450,7 +5335,7 @@ NS.RegisterNamedMob(200849, {
 -- === END: 200849 ===
 
 -- === ENTRY: 203914 ===
--- generated: af93f0819725
+-- generated: bb1949fd5178
 NS.RegisterNamedMob(203914, {
     name = "Irontide Deadshot",
     subtitle = "Human · Irontide Raiders",
@@ -5465,7 +5350,6 @@ NS.RegisterNamedMob(203914, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Deadshots are humans located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398634,
@@ -5489,7 +5373,7 @@ NS.RegisterNamedMob(203914, {
 -- === END: 203914 ===
 
 -- === ENTRY: 201309 ===
--- generated: bbc3fe2a6a7f
+-- generated: 2d2eecc6704e
 NS.RegisterNamedMob(201309, {
     name = "Irontide Freebooter",
     subtitle = "Human · Irontide Raiders",
@@ -5504,7 +5388,6 @@ NS.RegisterNamedMob(201309, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Freebooters are humans located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398719,
@@ -5529,7 +5412,7 @@ NS.RegisterNamedMob(201309, {
 -- === END: 201309 ===
 
 -- === ENTRY: 203922 ===
--- generated: a25bf1132e68
+-- generated: 174b5d93c715
 NS.RegisterNamedMob(203922, {
     name = "Irontide Hozen",
     subtitle = "Hozen · Irontide Raiders",
@@ -5544,7 +5427,6 @@ NS.RegisterNamedMob(203922, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Hozen are hozen located in Shrouded Coast in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407250,
@@ -5568,7 +5450,7 @@ NS.RegisterNamedMob(203922, {
 -- === END: 203922 ===
 
 -- === ENTRY: 199963 ===
--- generated: 80b4f08718d0
+-- generated: d61468e4f3cb
 NS.RegisterNamedMob(199963, {
     name = "Irontide Pillager (Forbidden Reach)",
     subtitle = "Human · Irontide Raiders",
@@ -5583,7 +5465,6 @@ NS.RegisterNamedMob(199963, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Pillagers are humans located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398634,
@@ -5635,7 +5516,7 @@ NS.RegisterNamedMob(200857, {
 -- === END: 200857 ===
 
 -- === ENTRY: 201294 ===
--- generated: db453151e6e8
+-- generated: 224da06a5590
 NS.RegisterNamedMob(201294, {
     name = "Irontide Swooper",
     subtitle = "Parrot · Irontide Raiders",
@@ -5650,7 +5531,6 @@ NS.RegisterNamedMob(201294, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Swoopers are parrots located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264208,
@@ -5747,7 +5627,7 @@ NS.RegisterNamedMob(203353, {
 -- === END: 203353 ===
 
 -- === ENTRY: 186854 ===
--- generated: 982c6c3815e8
+-- generated: 797774cd6879
 NS.RegisterNamedMob(186854, {
     name = "Lapisagos",
     subtitle = "Spellsworn",
@@ -5764,7 +5644,6 @@ NS.RegisterNamedMob(186854, {
 
         When the dracthyr awoke from their stasis millennia later, Lapisagos quickly commanded to contain them, but once they broke free from their chambers, he rallied his followers to slay them. Threatening to collapse the creche, the dracthyr retaliated, seeking escape. Lapisagos barred the exit and fought against the dracthyr soldiers. They were soon joined by Scalecommander Azurathel, Scalecommander Cindrethresh, an evoker, and their companions who collectively managed to kill Lapisagos and escape the creche.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 370072,
@@ -5791,7 +5670,7 @@ NS.RegisterNamedMob(186854, {
 -- === END: 186854 ===
 
 -- === ENTRY: 200681 ===
--- generated: 54a73f3c7524
+-- generated: f3a8af013d57
 NS.RegisterNamedMob(200681, {
     name = "Bonesifter Marwak",
     subtitle = "Tarasek",
@@ -5807,7 +5686,6 @@ NS.RegisterNamedMob(200681, {
     summary = [=[
         Bonesifter Marwak is a rare tarasek who spawns in the Skyfox Den on the southern face of the Aerie Chasm in western Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400300,
@@ -5861,7 +5739,7 @@ NS.RegisterNamedMob(200681, {
 -- === END: 200681 ===
 
 -- === ENTRY: 201623 ===
--- generated: 207c3cbd8622
+-- generated: 39518ea5caff
 NS.RegisterNamedMob(201623, {
     name = "Nesting Creche Crawler",
     subtitle = "Tarantula",
@@ -5877,7 +5755,6 @@ NS.RegisterNamedMob(201623, {
     summary = [=[
         The Nesting Creche Crawler is a tarantula located in a pile of Suspicious Rubble in the Lost Atheneum in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369424,
@@ -5896,7 +5773,7 @@ NS.RegisterNamedMob(201623, {
 -- === END: 201623 ===
 
 -- === ENTRY: 201310 ===
--- generated: 573fd98d7d81
+-- generated: be8553d5e016
 NS.RegisterNamedMob(201310, {
     name = "Nidharr",
     subtitle = "Proto-dragon · Primalists",
@@ -5911,7 +5788,6 @@ NS.RegisterNamedMob(201310, {
         { "Status", "Killable" },
     },
     summary = [=[Nidharr is a proto-dragon located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400407,
@@ -5969,7 +5845,7 @@ NS.RegisterNamedMob("ottuk_pup", {
 -- === END: ottuk_pup ===
 
 -- === ENTRY: 192410 ===
--- generated: 85894baa681e
+-- generated: c1351524e815
 NS.RegisterNamedMob(192410, {
     name = "Mature Scalecrawler",
     subtitle = "Beetle",
@@ -5984,7 +5860,6 @@ NS.RegisterNamedMob(192410, {
         { "Status", "Killable" },
     },
     summary = [=[Mature Scalecrawlers are beetles located at the Old Weyrn Grounds in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -6002,7 +5877,7 @@ NS.RegisterNamedMob(192410, {
 -- === END: 192410 ===
 
 -- === ENTRY: 200956 ===
--- generated: ba79ceda79eb
+-- generated: bda102de16cc
 NS.RegisterNamedMob(200956, {
     name = "Ookbeard",
     subtitle = "Hozen · Irontide Raiders",
@@ -6019,7 +5894,6 @@ NS.RegisterNamedMob(200956, {
     summary = [=[
         Ookbeard is a rare elite hozen that spawns on a small island off the Shrouded Coast in northwestern Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406572,
@@ -6070,7 +5944,7 @@ NS.RegisterNamedMob(200956, {
 -- === END: 200956 ===
 
 -- === ENTRY: 192469 ===
--- generated: c678426d838a
+-- generated: 48fdadf2cfce
 NS.RegisterNamedMob(192469, {
     name = "Massive Threshadon",
     subtitle = "Threshadon",
@@ -6085,7 +5959,6 @@ NS.RegisterNamedMob(192469, {
         { "Status", "Killable" },
     },
     summary = [=[Massive Threshadons are threshadons located in the waters of the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388473,
@@ -6104,7 +5977,7 @@ NS.RegisterNamedMob(192469, {
 -- === END: 192469 ===
 
 -- === ENTRY: 201182 ===
--- generated: 8e7ae6251164
+-- generated: 82bb4abd0bc9
 NS.RegisterNamedMob(201182, {
     name = "First Mate Ovdah",
     subtitle = "Mag'har orc · Irontide Raiders",
@@ -6121,7 +5994,6 @@ NS.RegisterNamedMob(201182, {
     summary = [=[
         First Mate Ovdah is a rare elite Mag'har orc found in the Hoard of Shimmermaw of Hornswog Grounds in northeastern Forbidden Reach. Alongside Mad-Eye Carrey and Navigator Bi-Yun, they collectively serve as the Mad-Eye Carrey vignette.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404739,
@@ -6149,7 +6021,7 @@ NS.RegisterNamedMob(201182, {
 -- === END: 201182 ===
 
 -- === ENTRY: 203734 ===
--- generated: b7650c23cdc9
+-- generated: 4453aff57c84
 NS.RegisterNamedMob(203734, {
     name = "Mana Wyrm (Forbidden Reach)",
     subtitle = "Mana wyrm",
@@ -6163,7 +6035,6 @@ NS.RegisterNamedMob(203734, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Wyrms are mana wyrms located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387300,
@@ -6181,7 +6052,7 @@ NS.RegisterNamedMob(203734, {
 -- === END: 203734 ===
 
 -- === ENTRY: 192702 ===
--- generated: 6cbfbcd228d7
+-- generated: 30c9ebcb9916
 NS.RegisterNamedMob(192702, {
     name = "Menial Attendant",
     subtitle = "Refti",
@@ -6198,7 +6069,6 @@ NS.RegisterNamedMob(192702, {
     summary = [=[
         Menial Attendants are refti located in Tyrhold in Thaldraszus and in Skyward Watch in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385905,
@@ -6232,7 +6102,7 @@ NS.RegisterNamedMob(192702, {
 -- === END: 192702 ===
 
 -- === ENTRY: 199844 ===
--- generated: ad01527c144c
+-- generated: b0c18d8c72f5
 NS.RegisterNamedMob(199844, {
     name = "Mature Scalerender",
     subtitle = "Beetle",
@@ -6247,7 +6117,6 @@ NS.RegisterNamedMob(199844, {
         { "Status", "Killable" },
     },
     summary = [=[Mature Scalerenders are beetles located at the Caldera of the Menders in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -6261,7 +6130,7 @@ NS.RegisterNamedMob(199844, {
 -- === END: 199844 ===
 
 -- === ENTRY: 200742 ===
--- generated: e2cadeee036e
+-- generated: 40fa35df0d7a
 NS.RegisterNamedMob(200742, {
     name = "Luttrok",
     subtitle = "Ottuk",
@@ -6275,7 +6144,6 @@ NS.RegisterNamedMob(200742, {
         { "Status", "Killable" },
     },
     summary = [=[Luttrok is an ottuk located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392304,
@@ -6326,7 +6194,7 @@ NS.RegisterNamedMob(201715, {
 -- === END: 201715 ===
 
 -- === ENTRY: 200621 ===
--- generated: c03f1e3f267e
+-- generated: fcdfa11b8187
 NS.RegisterNamedMob(200621, {
     name = "Manathema",
     subtitle = "Arcane elemental",
@@ -6340,7 +6208,6 @@ NS.RegisterNamedMob(200621, {
         { "Status", "Killable" },
     },
     summary = [=[Manathema is an arcane elemental located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387452,
@@ -6410,7 +6277,7 @@ NS.RegisterNamedMob(188197, {
 -- === END: 188197 ===
 
 -- === ENTRY: 200589 ===
--- generated: 6acec240dc9f
+-- generated: 343d23f6067b
 NS.RegisterNamedMob(200589, {
     name = "Primal Blaze",
     subtitle = "Fire elemental · Primalists",
@@ -6426,7 +6293,6 @@ NS.RegisterNamedMob(200589, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Blazes are fire elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383872,
@@ -6447,7 +6313,7 @@ NS.RegisterNamedMob(200589, {
 -- === END: 200589 ===
 
 -- === ENTRY: 201036 ===
--- generated: 5a06ed3d5832
+-- generated: 7e8f20af5464
 NS.RegisterNamedMob(201036, {
     name = "Primalist Hailcrasher",
     subtitle = "Primalists",
@@ -6463,7 +6329,6 @@ NS.RegisterNamedMob(201036, {
     summary = [=[
         Primalist Hailcrashers are draenei and tauren located in the Froststone Vault in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386700,
@@ -6499,7 +6364,7 @@ NS.RegisterNamedMob(201036, {
 -- === END: 201036 ===
 
 -- === ENTRY: 200542 ===
--- generated: 01528364921b
+-- generated: 5d83adc37fd6
 NS.RegisterNamedMob(200542, {
     name = "Primalist Galestriker",
     subtitle = "Primalists",
@@ -6512,7 +6377,6 @@ NS.RegisterNamedMob(200542, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Galestrikers are tauren and jungle trolls located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377771,
@@ -6542,7 +6406,7 @@ NS.RegisterNamedMob(200542, {
 -- === END: 200542 ===
 
 -- === ENTRY: 200546 ===
--- generated: 5ae7b5d1a0ce
+-- generated: 31bd19ab0c53
 NS.RegisterNamedMob(200546, {
     name = "Primalist Stonewarder",
     subtitle = "Named Creature",
@@ -6554,7 +6418,6 @@ NS.RegisterNamedMob(200546, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Stonewarders are tauren and jungle trolls located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379134,
@@ -6580,7 +6443,7 @@ NS.RegisterNamedMob(200546, {
 -- === END: 200546 ===
 
 -- === ENTRY: 200894 ===
--- generated: f3288d75ab46
+-- generated: 3f272456ab6f
 NS.RegisterNamedMob(200894, {
     name = "Primal Frostback",
     subtitle = "Proto-dragon · Primalists",
@@ -6596,7 +6459,6 @@ NS.RegisterNamedMob(200894, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Frostbacks are proto-dragons located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -6619,7 +6481,7 @@ NS.RegisterNamedMob(200894, {
 -- === END: 200894 ===
 
 -- === ENTRY: 200583 ===
--- generated: 1c9fd5293bab
+-- generated: 28a12b48bf87
 NS.RegisterNamedMob(200583, {
     name = "Primal Stormtalon",
     subtitle = "Proto-dragon · Primalists",
@@ -6635,7 +6497,6 @@ NS.RegisterNamedMob(200583, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Stormtalons are proto-dragons located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396423,
@@ -6660,7 +6521,7 @@ NS.RegisterNamedMob(200583, {
 -- === END: 200583 ===
 
 -- === ENTRY: 200581 ===
--- generated: c0b87a015464
+-- generated: d461fce6fa47
 NS.RegisterNamedMob(200581, {
     name = "Primal Stonescale",
     subtitle = "Proto-dragon · Primalists",
@@ -6676,7 +6537,6 @@ NS.RegisterNamedMob(200581, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Stonescales are proto-dragons located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -6694,7 +6554,7 @@ NS.RegisterNamedMob(200581, {
 -- === END: 200581 ===
 
 -- === ENTRY: 200978 ===
--- generated: e22ec138b7ff
+-- generated: fce5841ab3a4
 NS.RegisterNamedMob(200978, {
     name = "Pyrachniss",
     subtitle = "Lava spider",
@@ -6712,7 +6572,6 @@ NS.RegisterNamedMob(200978, {
 
         To reach Pyrachniss, enter the War Creche at , then look for the whirlwind at at the edge of the lava lake. Use it to gain a controllable slow fall down to the platform. After defeating the lava spider, consider using the Gemstone of Return in the lava at to return to the stairs at .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404400,
@@ -6750,7 +6609,7 @@ NS.RegisterNamedMob(200978, {
 -- === END: 200978 ===
 
 -- === ENTRY: primal_magmawing ===
--- generated: c65e5400d050
+-- generated: 6d5b74915a29
 NS.RegisterNamedMob("primal_magmawing", {
     name = "Primal Magmawing",
     subtitle = "Proto-dragon · Primalists",
@@ -6765,7 +6624,6 @@ NS.RegisterNamedMob("primal_magmawing", {
         { "Status", "Killable" },
     },
     summary = [=[Primal Magmawings are proto-dragons located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -6796,7 +6654,7 @@ NS.RegisterNamedMob("primal_magmawing", {
 -- === END: primal_magmawing ===
 
 -- === ENTRY: 200543 ===
--- generated: 2174c5e1fc2f
+-- generated: 6df857783225
 NS.RegisterNamedMob(200543, {
     name = "Primalist Windweaver",
     subtitle = "Primalists",
@@ -6809,7 +6667,6 @@ NS.RegisterNamedMob(200543, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Windweavers are night elves and vulpera located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377765,
@@ -6837,7 +6694,7 @@ NS.RegisterNamedMob(200543, {
 -- === END: 200543 ===
 
 -- === ENTRY: 181364 ===
--- generated: 1dd717aebf99
+-- generated: 3090e6821a5c
 NS.RegisterNamedMob(181364, {
     name = "Primal Thunder Lizard",
     subtitle = "Thunder lizard",
@@ -6852,7 +6709,6 @@ NS.RegisterNamedMob(181364, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Thunder Lizards are thunder lizards located at the Old Weyrn Grounds in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377490,
@@ -6873,7 +6729,7 @@ NS.RegisterNamedMob(181364, {
 -- === END: 181364 ===
 
 -- === ENTRY: 200545 ===
--- generated: 1f59771f28e4
+-- generated: e071129dbe2c
 NS.RegisterNamedMob(200545, {
     name = "Primalist Rockfury",
     subtitle = "Primalists",
@@ -6886,7 +6742,6 @@ NS.RegisterNamedMob(200545, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Rockfuries are dwarves, orcs, and night elves located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -6915,7 +6770,7 @@ NS.RegisterNamedMob(200545, {
 -- === END: 200545 ===
 
 -- === ENTRY: 192482 ===
--- generated: 308f309e2a07
+-- generated: 56ac9208a162
 NS.RegisterNamedMob(192482, {
     name = "Prime Tarasek",
     subtitle = "Tarasek",
@@ -6929,7 +6784,6 @@ NS.RegisterNamedMob(192482, {
         { "Status", "Killable" },
     },
     summary = [=[Prime Tarasek are tarasek located at the Talonlords' Perch in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369157,
@@ -6945,7 +6799,7 @@ NS.RegisterNamedMob(192482, {
 -- === END: 192482 ===
 
 -- === ENTRY: 200547 ===
--- generated: 53ba104b0753
+-- generated: c51f6d44c6d1
 NS.RegisterNamedMob(200547, {
     name = "Primal Boulder",
     subtitle = "Earth elemental · Primalists",
@@ -6961,7 +6815,6 @@ NS.RegisterNamedMob(200547, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Boulders are earth elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378454,
@@ -6977,7 +6830,7 @@ NS.RegisterNamedMob(200547, {
 -- === END: 200547 ===
 
 -- === ENTRY: 201033 ===
--- generated: 06e4632c6977
+-- generated: 1bf067f1c633
 NS.RegisterNamedMob(201033, {
     name = "Primalist Frostslinger",
     subtitle = "Primalists",
@@ -6992,7 +6845,6 @@ NS.RegisterNamedMob(201033, {
     summary = [=[
         Primalist Frostslingers are jungle trolls and night elves located in the Froststone Vault in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -7026,7 +6878,7 @@ NS.RegisterNamedMob(201033, {
 -- === END: 201033 ===
 
 -- === ENTRY: 198651 ===
--- generated: 8cb4886c5586
+-- generated: ffff41ae04d2
 NS.RegisterNamedMob(198651, {
     name = "Predatory Thresher",
     subtitle = "Thresher shark",
@@ -7043,7 +6895,6 @@ NS.RegisterNamedMob(198651, {
     summary = [=[
         Predatory Threshers are thresher sharks located off the coast of the Forbidden Reach and the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -7062,7 +6913,7 @@ NS.RegisterNamedMob(198651, {
 -- === END: 198651 ===
 
 -- === ENTRY: 200910 ===
--- generated: e596c242b356
+-- generated: eda8f5569055
 NS.RegisterNamedMob(200910, {
     name = "Pestilent Pincher",
     subtitle = "Beetle",
@@ -7077,7 +6928,6 @@ NS.RegisterNamedMob(200910, {
         { "Status", "Killable" },
     },
     summary = [=[Pestilent Pinchers are beetles located in the Support Creche in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387348,
@@ -7095,7 +6945,7 @@ NS.RegisterNamedMob(200910, {
 -- === END: 200910 ===
 
 -- === ENTRY: 200390 ===
--- generated: 6592d41fb9b3
+-- generated: 1bd1b4089e67
 NS.RegisterNamedMob(200390, {
     name = "Raging Windlord",
     subtitle = "Air elemental",
@@ -7110,7 +6960,6 @@ NS.RegisterNamedMob(200390, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Windlords are air elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407378,
@@ -7134,7 +6983,7 @@ NS.RegisterNamedMob(200390, {
 -- === END: 200390 ===
 
 -- === ENTRY: 200620 ===
--- generated: 5b0c86bc390e
+-- generated: c2cf7ea7261e
 NS.RegisterNamedMob(200620, {
     name = "Sir Pinchalot",
     subtitle = "Hermit crab",
@@ -7150,7 +6999,6 @@ NS.RegisterNamedMob(200620, {
     summary = [=[
         Sir Pinchalot is a hermit crab located in Morqut Islet in the Forbidden Reach. It appears after interacting with an Empty Crab Trap next to a Morqut Villager.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396492,
@@ -7183,7 +7031,7 @@ NS.RegisterNamedMob(200620, {
 -- === END: 200620 ===
 
 -- === ENTRY: 192470 ===
--- generated: a3a1e2741fd2
+-- generated: 892094ae540e
 NS.RegisterNamedMob(192470, {
     name = "Salty Thresher",
     subtitle = "Thresher shark",
@@ -7198,7 +7046,6 @@ NS.RegisterNamedMob(192470, {
         { "Status", "Killable" },
     },
     summary = [=[Salty Threshers are thresher sharks located in the waters of the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192470,
@@ -7212,7 +7059,7 @@ NS.RegisterNamedMob(192470, {
 -- === END: 192470 ===
 
 -- === ENTRY: 200600 ===
--- generated: 5d8801554cf6
+-- generated: 5b021dbbe050
 NS.RegisterNamedMob(200600, {
     name = "Reisa the Drowned",
     subtitle = "Kvaldir",
@@ -7228,7 +7075,6 @@ NS.RegisterNamedMob(200600, {
     summary = [=[
         Reisa the Drowned is a rare elite Kvaldir in a small cave at the eastern end of the Shrouded Coast in northern Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404394,
@@ -7278,7 +7124,7 @@ NS.RegisterNamedMob(200600, {
 -- === END: 200600 ===
 
 -- === ENTRY: 198917 ===
--- generated: 63400290b66c
+-- generated: 3f4c2bc0d90a
 NS.RegisterNamedMob(198917, {
     name = "Shukoro Rapidstamer",
     subtitle = "Tauren · Primalists",
@@ -7295,7 +7141,6 @@ NS.RegisterNamedMob(198917, {
     summary = [=[
         Shukoro Rapidstamer is a tauren boss during the water Froststone Vault Primal Storm event located just outside the Froststone Vault in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404914,
@@ -7372,7 +7217,7 @@ NS.RegisterNamedMob(201883, {
 -- === END: 201883 ===
 
 -- === ENTRY: scalecrawler_beetle ===
--- generated: d55798766fb8
+-- generated: b51559549095
 NS.RegisterNamedMob("scalecrawler_beetle", {
     name = "Scalecrawler Beetle",
     subtitle = "Beetle",
@@ -7386,7 +7231,6 @@ NS.RegisterNamedMob("scalecrawler_beetle", {
         { "Status", "Killable" },
     },
     summary = [=[Scalecrawler Beetles are beetles located at the Old Weyrn Grounds in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -7404,7 +7248,7 @@ NS.RegisterNamedMob("scalecrawler_beetle", {
 -- === END: scalecrawler_beetle ===
 
 -- === ENTRY: river_ottuk ===
--- generated: c82d0c36fe0b
+-- generated: b5c8e740c4fb
 NS.RegisterNamedMob("river_ottuk", {
     name = "River Ottuk",
     subtitle = "Ottuk",
@@ -7420,7 +7264,6 @@ NS.RegisterNamedMob("river_ottuk", {
     summary = [=[
         River Ottuks are ottuks located at the Lost Atheneum in the Forbidden Reach, the Waking Shores, and the Ohn'ahran Plains.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -7455,7 +7298,7 @@ NS.RegisterNamedMob(182007, {
 -- === END: 182007 ===
 
 -- === ENTRY: scavenging_tarantula ===
--- generated: 4cab3fce5825
+-- generated: bc857dff5b0b
 NS.RegisterNamedMob("scavenging_tarantula", {
     name = "Scavenging Tarantula",
     subtitle = "Tarantula",
@@ -7471,7 +7314,6 @@ NS.RegisterNamedMob("scavenging_tarantula", {
     summary = [=[
         The Scavenging Tarantula is a large tarantula located in the High Creche in the Forbidden Reach. The Edict: The Adamant Vigil can be found close by.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377908,
@@ -7494,7 +7336,7 @@ NS.RegisterNamedMob("scavenging_tarantula", {
 -- === END: scavenging_tarantula ===
 
 -- === ENTRY: 202673 ===
--- generated: 535998ad83aa
+-- generated: b75095f1973d
 NS.RegisterNamedMob(202673, {
     name = "Scavenging Opportunist",
     subtitle = "Goblin · Venture Company",
@@ -7509,7 +7351,6 @@ NS.RegisterNamedMob(202673, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Opportunists are goblins located in Zskera Vaults in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271371,
@@ -7557,7 +7398,7 @@ NS.RegisterNamedMob(186351, {
 -- === END: 186351 ===
 
 -- === ENTRY: 201463 ===
--- generated: b7b6a12cfd58
+-- generated: fbb2fcd55b75
 NS.RegisterNamedMob(201463, {
     name = "Rampant Tide",
     subtitle = "Water elemental",
@@ -7571,7 +7412,6 @@ NS.RegisterNamedMob(201463, {
         { "Status", "Killable" },
     },
     summary = [=[Rampant Tide is a water elemental located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400889,
@@ -7597,7 +7437,7 @@ NS.RegisterNamedMob(201463, {
 -- === END: 201463 ===
 
 -- === ENTRY: 201295 ===
--- generated: 1acdaacd15c6
+-- generated: 72e85f694b4b
 NS.RegisterNamedMob(201295, {
     name = "Refti Confiscator",
     subtitle = "Refti",
@@ -7611,7 +7451,6 @@ NS.RegisterNamedMob(201295, {
         { "Status", "Killable" },
     },
     summary = [=[Refti Confiscators are refti located in the Skyward Watch in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385383,
@@ -7670,7 +7509,7 @@ NS.RegisterNamedMob(201953, {
 -- === END: 201953 ===
 
 -- === ENTRY: 202424 ===
--- generated: b84348ac5370
+-- generated: 176118d92133
 NS.RegisterNamedMob(202424, {
     name = "Ruinous Flames",
     subtitle = "Fire elemental",
@@ -7684,7 +7523,6 @@ NS.RegisterNamedMob(202424, {
         { "Status", "Killable" },
     },
     summary = [=[Ruinous Flames are fire elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406283,
@@ -7703,7 +7541,7 @@ NS.RegisterNamedMob(202424, {
 -- === END: 202424 ===
 
 -- === ENTRY: 199784 ===
--- generated: 5ae3c46f61bb
+-- generated: 795294880f1d
 NS.RegisterNamedMob(199784, {
     name = "Saltwhisker Ottuk",
     subtitle = "Ottuk",
@@ -7717,7 +7555,6 @@ NS.RegisterNamedMob(199784, {
         { "Status", "Killable" },
     },
     summary = [=[Saltwhisker Ottuks are ottuks located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381357,
@@ -7731,7 +7568,7 @@ NS.RegisterNamedMob(199784, {
 -- === END: 199784 ===
 
 -- === ENTRY: 200067 ===
--- generated: 6bf16722e22a
+-- generated: 0e34dda7c167
 NS.RegisterNamedMob(200067, {
     name = "Salvage Overseer",
     subtitle = "Refti",
@@ -7745,7 +7582,6 @@ NS.RegisterNamedMob(200067, {
         { "Status", "Killable" },
     },
     summary = [=[Salvage Overseer is a refti located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398055,
@@ -7773,7 +7609,7 @@ NS.RegisterNamedMob(200067, {
 -- === END: 200067 ===
 
 -- === ENTRY: 201660 ===
--- generated: da8dba2bd893
+-- generated: f4879cce556c
 NS.RegisterNamedMob(201660, {
     name = "Scattered Bones",
     subtitle = "Bone golem",
@@ -7787,7 +7623,6 @@ NS.RegisterNamedMob(201660, {
         { "Status", "Killable" },
     },
     summary = [=[Scattered Bones are bone golems located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400941,
@@ -7803,7 +7638,7 @@ NS.RegisterNamedMob(201660, {
 -- === END: 201660 ===
 
 -- === ENTRY: 200949 ===
--- generated: e79c717725f6
+-- generated: f6b7a5a516cd
 NS.RegisterNamedMob(200949, {
     name = "Scavenging Pincher",
     subtitle = "Hermit crab",
@@ -7817,7 +7652,6 @@ NS.RegisterNamedMob(200949, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Pinchers are hermit crabs located in the Sharpscale Coast in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388897,
@@ -7831,7 +7665,7 @@ NS.RegisterNamedMob(200949, {
 -- === END: 200949 ===
 
 -- === ENTRY: 191713 ===
--- generated: 02560e7e9175
+-- generated: 084efce88861
 NS.RegisterNamedMob(191713, {
     name = "Scytherin",
     subtitle = "Scythid",
@@ -7845,7 +7679,6 @@ NS.RegisterNamedMob(191713, {
         { "Status", "Killable" },
     },
     summary = [=[Scytherin is a scythid located at the Lair of the Scythid in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378781,
@@ -7877,7 +7710,7 @@ NS.RegisterNamedMob(191713, {
 -- === END: 191713 ===
 
 -- === ENTRY: 182008 ===
--- generated: b92176e9d523
+-- generated: 65d6afb249a2
 NS.RegisterNamedMob(182008, {
     name = "Scythid Steamstalker",
     subtitle = "Scythid",
@@ -7894,7 +7727,6 @@ NS.RegisterNamedMob(182008, {
     summary = [=[
         Scythid Steamstalkers are scythid located at the Caldera of the Menders and in the Lost Grotto in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371238,
@@ -7922,7 +7754,7 @@ NS.RegisterNamedMob(182008, {
 -- === END: 182008 ===
 
 -- === ENTRY: 181833 ===
--- generated: 6ee9b1fdfdbf
+-- generated: 58f56f761c7a
 NS.RegisterNamedMob(181833, {
     name = "Shimmermaw",
     subtitle = "Hornswog",
@@ -7938,7 +7770,6 @@ NS.RegisterNamedMob(181833, {
     summary = [=[
         Shimmermaw is a hornswog located in the Hoard of Shimmermaw in the Forbidden Reach. A Treasure Hoard is found right nearby. It drops the Gilded Key to open the hoard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378206,
@@ -7978,7 +7809,7 @@ NS.RegisterNamedMob(198655, {
 -- === END: 198655 ===
 
 -- === ENTRY: 200885 ===
--- generated: 82ed438523f9
+-- generated: ee7b48659964
 NS.RegisterNamedMob(200885, {
     name = "Lady Shaz'ra",
     subtitle = "Naga · Farscale",
@@ -7995,7 +7826,6 @@ NS.RegisterNamedMob(200885, {
     summary = [=[
         Lady Shaz'ra is a rare elite naga located in a sea-level cave between the Old Weyrn Grounds and the Talonlords' Perch in central Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405366,
@@ -8037,7 +7867,7 @@ NS.RegisterNamedMob(200885, {
 -- === END: 200885 ===
 
 -- === ENTRY: 199238 ===
--- generated: d060f4f83003
+-- generated: 6efbb2342e8c
 NS.RegisterNamedMob(199238, {
     name = "Skittering Ruinstalker",
     subtitle = "Tarantula",
@@ -8053,7 +7883,6 @@ NS.RegisterNamedMob(199238, {
     summary = [=[
         Skittering Ruinstalker is a large tarantula located in the Lost Atheneum in the Forbidden Reach. The spider managed to wound Talon Arrosh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377908,
@@ -8080,7 +7909,7 @@ NS.RegisterNamedMob(199238, {
 -- === END: 199238 ===
 
 -- === ENTRY: 198654 ===
--- generated: 140d4246e18c
+-- generated: 9476c927b61a
 NS.RegisterNamedMob(198654, {
     name = "Smoothfin Mantacorn",
     subtitle = "Mantacorn",
@@ -8097,7 +7926,6 @@ NS.RegisterNamedMob(198654, {
     summary = [=[
         Smoothfin Mantacorn are mantacorn located in the waters of the Forbidden Reach and the Restless Wetlands in the Waking Shores.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384474,
@@ -8116,7 +7944,7 @@ NS.RegisterNamedMob(198654, {
 -- === END: 198654 ===
 
 -- === ENTRY: 200622 ===
--- generated: 9c4016f3ab7e
+-- generated: 41f42e73f932
 NS.RegisterNamedMob(200622, {
     name = "Snarfang",
     subtitle = "Slyvern",
@@ -8132,7 +7960,6 @@ NS.RegisterNamedMob(200622, {
     summary = [=[
         Snarfang is a rare slyvern summoned by placing a Reinforced Pristine Leather on Tuskarr Tanning Rack in Tempest Coast in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377707,
@@ -8179,7 +8006,7 @@ NS.RegisterNamedMob(200622, {
 -- === END: 200622 ===
 
 -- === ENTRY: 201308 ===
--- generated: 2e0d27141d4c
+-- generated: 23f8dfe47f43
 NS.RegisterNamedMob(201308, {
     name = "Scythid Aggressor",
     subtitle = "Scythid",
@@ -8193,7 +8020,6 @@ NS.RegisterNamedMob(201308, {
         { "Status", "Killable" },
     },
     summary = [=[Scythid Aggressors are scythid located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377154,
@@ -8223,7 +8049,7 @@ NS.RegisterNamedMob(201308, {
 -- === END: 201308 ===
 
 -- === ENTRY: 200598 ===
--- generated: 380287f2dbc7
+-- generated: 7571e475125d
 NS.RegisterNamedMob(200598, {
     name = "Spellsworn Construct",
     subtitle = "Crystal elemental · Spellsworn",
@@ -8239,7 +8065,6 @@ NS.RegisterNamedMob(200598, {
         { "Status", "Killable" },
     },
     summary = [=[Spellsworn Constructs are crystal elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399721,
@@ -8274,7 +8099,7 @@ NS.RegisterNamedMob(200598, {
 -- === END: 200598 ===
 
 -- === ENTRY: spellsworn_crechebound ===
--- generated: eb3a7949734a
+-- generated: 50b68737e0ff
 NS.RegisterNamedMob("spellsworn_crechebound", {
     name = "Spellsworn Crechebound",
     subtitle = "Blue drakonid · Spellsworn",
@@ -8291,7 +8116,6 @@ NS.RegisterNamedMob("spellsworn_crechebound", {
     summary = [=[
         Spellsworn Crechebounds are blue drakonid located in the Forbidden Reach. Some are summoned by Warp Crystals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375296,
@@ -8328,7 +8152,7 @@ NS.RegisterNamedMob("spellsworn_crechebound", {
 -- === END: spellsworn_crechebound ===
 
 -- === ENTRY: 203368 ===
--- generated: d1b406713610
+-- generated: aa7dca5cb19c
 NS.RegisterNamedMob(203368, {
     name = "Spellsworn Crecheguard",
     subtitle = "Blue drakonid · Spellsworn",
@@ -8343,7 +8167,6 @@ NS.RegisterNamedMob(203368, {
         { "Status", "Killable" },
     },
     summary = [=[Spellsworn Crecheguards are blue drakonid located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -8361,7 +8184,7 @@ NS.RegisterNamedMob(203368, {
 -- === END: 203368 ===
 
 -- === ENTRY: 201305 ===
--- generated: b32dc9670a78
+-- generated: 37e36bf4e763
 NS.RegisterNamedMob(201305, {
     name = "Spellsworn Guard",
     subtitle = "Blue drakonid · Spellsworn",
@@ -8376,7 +8199,6 @@ NS.RegisterNamedMob(201305, {
         { "Status", "Killable" },
     },
     summary = [=[Spellsworn Guards are blue drakonid located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396854,
@@ -8408,7 +8230,7 @@ NS.RegisterNamedMob(201305, {
 -- === END: 201305 ===
 
 -- === ENTRY: 200284 ===
--- generated: 9482aebfc3d5
+-- generated: 558bf8cd7a39
 NS.RegisterNamedMob(200284, {
     name = "Spellsworn Keeper",
     subtitle = "Blue drakonid · Spellsworn",
@@ -8423,7 +8245,6 @@ NS.RegisterNamedMob(200284, {
         { "Status", "Killable" },
     },
     summary = [=[Spellsworn Keepers are blue drakonid located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396854,
@@ -8475,7 +8296,7 @@ NS.RegisterNamedMob(200284, {
 -- === END: 200284 ===
 
 -- === ENTRY: 203389 ===
--- generated: c400aacbb4b2
+-- generated: ab9f67685b5a
 NS.RegisterNamedMob(203389, {
     name = "Spellsworn Laborer",
     subtitle = "Blue drakonid · Spellsworn",
@@ -8490,7 +8311,6 @@ NS.RegisterNamedMob(203389, {
         { "Status", "Killable" },
     },
     summary = [=[Spellsworn Laborers are blue drakonid located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375296,
@@ -8517,7 +8337,7 @@ NS.RegisterNamedMob(203389, {
 -- === END: 203389 ===
 
 -- === ENTRY: 203736 ===
--- generated: fcec09cfe9a4
+-- generated: d9980f2b559a
 NS.RegisterNamedMob(203736, {
     name = "Spellsworn Mender",
     subtitle = "Blue dragonspawn · Spellsworn",
@@ -8532,7 +8352,6 @@ NS.RegisterNamedMob(203736, {
         { "Status", "Killable" },
     },
     summary = [=[Spellsworn Menders are blue dragonspawn located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382101,
@@ -8578,7 +8397,7 @@ NS.RegisterNamedMob(198653, {
 -- === END: 198653 ===
 
 -- === ENTRY: 181377 ===
--- generated: 74344888fc88
+-- generated: 1068f0bb3ee7
 NS.RegisterNamedMob(181377, {
     name = "Tarasek Shockbringer",
     subtitle = "Tarasek · Primalists",
@@ -8596,7 +8415,6 @@ NS.RegisterNamedMob(181377, {
     summary = [=[
         Tarasek Shockbringers are tarasek located at Stormsunder Crater and Froststone Vault in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375694,
@@ -8664,7 +8482,7 @@ NS.RegisterNamedMob(203738, {
 -- === END: 203738 ===
 
 -- === ENTRY: 201369 ===
--- generated: 5b0b1f798dba
+-- generated: 770781704c95
 NS.RegisterNamedMob(201369, {
     name = "Spellsworn Wingcatcher",
     subtitle = "Blue drakonid · Spellsworn",
@@ -8681,7 +8499,6 @@ NS.RegisterNamedMob(201369, {
     summary = [=[
         The Spellsworn Wingcatcher is standing over the corpses of three Escaped Dracthyr between the Old Weyrn Grounds and the Talonlords' Perch just south of the river in central Forbidden Reach. Treysh is looking for the wingcatcher's demise in Still Within Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382102,
@@ -8721,7 +8538,7 @@ NS.RegisterNamedMob(201369, {
 -- === END: 201369 ===
 
 -- === ENTRY: 181427 ===
--- generated: 72f79f2e51a4
+-- generated: 3008b5d5bcc3
 NS.RegisterNamedMob(181427, {
     name = "Stormspine",
     subtitle = "Thunder lizard",
@@ -8735,7 +8552,6 @@ NS.RegisterNamedMob(181427, {
         { "Status", "Killable" },
     },
     summary = [=[Stormspine is a thunder lizard located in a cave at the Old Weyrn Grounds in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392665,
@@ -8767,7 +8583,7 @@ NS.RegisterNamedMob(181427, {
 -- === END: 181427 ===
 
 -- === ENTRY: 191224 ===
--- generated: f0308649821a
+-- generated: 7ab5be6ca3cb
 NS.RegisterNamedMob(191224, {
     name = "Tarasek Shockshaman",
     subtitle = "Tarasek · Primalists",
@@ -8783,7 +8599,6 @@ NS.RegisterNamedMob(191224, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Shockshaman are tarasek located at Stormsunder Crater in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363783,
@@ -8827,7 +8642,7 @@ NS.RegisterNamedMob(191543, {
 -- === END: 191543 ===
 
 -- === ENTRY: 200460 ===
--- generated: 400a8d9766cb
+-- generated: 85feea4c0fe8
 NS.RegisterNamedMob(200460, {
     name = "Tarasek Scavenger",
     subtitle = "Tarasek",
@@ -8841,7 +8656,6 @@ NS.RegisterNamedMob(200460, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Scavengers are tarasek located in the Lost Atheneum in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381519,
@@ -8861,7 +8675,7 @@ NS.RegisterNamedMob(200460, {
 -- === END: 200460 ===
 
 -- === ENTRY: 203737 ===
--- generated: b7f9aac9612d
+-- generated: 2397475accba
 NS.RegisterNamedMob(203737, {
     name = "Spellsworn Warder",
     subtitle = "Blue dragonspawn · Spellsworn",
@@ -8876,7 +8690,6 @@ NS.RegisterNamedMob(203737, {
         { "Status", "Killable" },
     },
     summary = [=[Spellsworn Warders are blue dragonspawn located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382101,
@@ -8919,7 +8732,7 @@ NS.RegisterNamedMob(200421, {
 -- === END: 200421 ===
 
 -- === ENTRY: 202847 ===
--- generated: bd91f5aa917e
+-- generated: 174aa1231f12
 NS.RegisterNamedMob(202847, {
     name = "Static Charge (Forbidden Reach)",
     subtitle = "Air elemental",
@@ -8933,7 +8746,6 @@ NS.RegisterNamedMob(202847, {
         { "Status", "Killable" },
     },
     summary = [=[Static Charges are air elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404188,
@@ -8947,7 +8759,7 @@ NS.RegisterNamedMob(202847, {
 -- === END: 202847 ===
 
 -- === ENTRY: 202418 ===
--- generated: ebbcd0270812
+-- generated: e8dd1ee2417a
 NS.RegisterNamedMob(202418, {
     name = "Stone Sentinel (Forbidden Reach)",
     subtitle = "Earth elemental",
@@ -8961,7 +8773,6 @@ NS.RegisterNamedMob(202418, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Sentinels are earth elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407385,
@@ -8980,7 +8791,7 @@ NS.RegisterNamedMob(202418, {
 -- === END: 202418 ===
 
 -- === ENTRY: 201644 ===
--- generated: 59c6e1042728
+-- generated: b117d439dcb9
 NS.RegisterNamedMob(201644, {
     name = "Suffocating Menace",
     subtitle = "Water elemental",
@@ -8994,7 +8805,6 @@ NS.RegisterNamedMob(201644, {
         { "Status", "Killable" },
     },
     summary = [=[Suffocating Menace is a water elemental located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400908,
@@ -9008,7 +8818,7 @@ NS.RegisterNamedMob(201644, {
 -- === END: 201644 ===
 
 -- === ENTRY: 201307 ===
--- generated: 6bc864c3fcbe
+-- generated: b5fa5397c530
 NS.RegisterNamedMob(201307, {
     name = "Sundered Despoiler",
     subtitle = "Dracthyr · Sundered Flame",
@@ -9023,7 +8833,6 @@ NS.RegisterNamedMob(201307, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Despoilers are dracthyr located at Talonlords' Perch in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389424,
@@ -9046,7 +8855,7 @@ NS.RegisterNamedMob(201307, {
 -- === END: 201307 ===
 
 -- === ENTRY: 199374 ===
--- generated: ce4d1d3c0b15
+-- generated: cf89d951cf8f
 NS.RegisterNamedMob(199374, {
     name = "Sundered Pillager",
     subtitle = "Dracthyr · Sundered Flame",
@@ -9061,7 +8870,6 @@ NS.RegisterNamedMob(199374, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Pillagers are dracthyr located in the High Creche in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392734,
@@ -9098,7 +8906,7 @@ NS.RegisterNamedMob(199374, {
 -- === END: 199374 ===
 
 -- === ENTRY: 199379 ===
--- generated: a2d8a6305ea1
+-- generated: 3695e5818111
 NS.RegisterNamedMob(199379, {
     name = "Sundered Ruinstalker",
     subtitle = "Dracthyr · Sundered Flame",
@@ -9113,7 +8921,6 @@ NS.RegisterNamedMob(199379, {
         { "Status", "Killable" },
     },
     summary = [=[Sundered Ruinstalkers are dracthyr located in the High Creche in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374892,
@@ -9164,7 +8971,7 @@ NS.RegisterNamedMob(203994, {
 -- === END: 203994 ===
 
 -- === ENTRY: 200063 ===
--- generated: 580b22fb3824
+-- generated: e9575cd21ac8
 NS.RegisterNamedMob(200063, {
     name = "Tarasek Cacherobber",
     subtitle = "Tarasek · Sundered Flame",
@@ -9179,7 +8986,6 @@ NS.RegisterNamedMob(200063, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Cacherobbers are tarasek located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369157,
@@ -9195,7 +9001,7 @@ NS.RegisterNamedMob(200063, {
 -- === END: 200063 ===
 
 -- === ENTRY: 201035 ===
--- generated: 00a15321755e
+-- generated: 085b7e21b599
 NS.RegisterNamedMob(201035, {
     name = "Tarasek Frostclaw",
     subtitle = "Tarasek",
@@ -9210,7 +9016,6 @@ NS.RegisterNamedMob(201035, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Frostclaws are tarasek located in the Froststone Vault in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399335,
@@ -9255,7 +9060,7 @@ NS.RegisterNamedMob(201035, {
 -- === END: 201035 ===
 
 -- === ENTRY: 201292 ===
--- generated: cc1c3e549ff5
+-- generated: aa802f28523a
 NS.RegisterNamedMob(201292, {
     name = "Tarasek Plunderer",
     subtitle = "Tarasek",
@@ -9271,7 +9076,6 @@ NS.RegisterNamedMob(201292, {
     summary = [=[
         Tarasek Plunderers are tarasek guarding several Forbidden Hoards at Lost Atheneum, Old Weyrn Grounds, and Froststone Vault in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396360,
@@ -9296,7 +9100,7 @@ NS.RegisterNamedMob(201292, {
 -- === END: 201292 ===
 
 -- === ENTRY: 200594 ===
--- generated: a43657230845
+-- generated: 3b097dd5a547
 NS.RegisterNamedMob(200594, {
     name = "Veteran Flameguard",
     subtitle = "Primalists",
@@ -9311,7 +9115,6 @@ NS.RegisterNamedMob(200594, {
     summary = [=[
         Veteran Flameguards are Dark Iron dwarves, jungle trolls, and tauren located in Stormsunder Crater and Siege Creche in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378150,
@@ -9343,7 +9146,7 @@ NS.RegisterNamedMob(200594, {
 -- === END: 200594 ===
 
 -- === ENTRY: 186355 ===
--- generated: a1ff5e151cac
+-- generated: 3fce7f76ec2a
 NS.RegisterNamedMob(186355, {
     name = "Tripletath the Lost",
     subtitle = "Hydra",
@@ -9359,7 +9162,6 @@ NS.RegisterNamedMob(186355, {
     summary = [=[
         Tripletath the Lost is a hydra located in a cave beneath the Old Weyrn Grounds in the Forbidden Reach. The cave is accessible from the water in the eastern parts of the river.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 380730,
@@ -9384,7 +9186,7 @@ NS.RegisterNamedMob(186355, {
 -- === END: 186355 ===
 
 -- === ENTRY: 188300 ===
--- generated: 0272b399160a
+-- generated: 9661afea85a3
 NS.RegisterNamedMob(188300, {
     name = "Territorial Argali",
     subtitle = "Argali",
@@ -9399,7 +9201,6 @@ NS.RegisterNamedMob(188300, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Argali are argali located at the Caldera of the Menders on the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -9413,7 +9214,7 @@ NS.RegisterNamedMob(188300, {
 -- === END: 188300 ===
 
 -- === ENTRY: trueborn_rainmaker ===
--- generated: 148ea901a2ed
+-- generated: 24af61557dc8
 NS.RegisterNamedMob("trueborn_rainmaker", {
     name = "Trueborn Rainmaker",
     subtitle = "Tarasek · Primalists",
@@ -9430,7 +9231,6 @@ NS.RegisterNamedMob("trueborn_rainmaker", {
     summary = [=[
         Trueborn Rainmakers are tarasek located at the Stormsunder Crater, Froststone Vault, and Lost Atheneum in the Forbidden Reach. Some ride Windscourge Drakes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375504,
@@ -9458,7 +9258,7 @@ NS.RegisterNamedMob("trueborn_rainmaker", {
 -- === END: trueborn_rainmaker ===
 
 -- === ENTRY: 201490 ===
--- generated: 3254c6790eff
+-- generated: f346af49f729
 NS.RegisterNamedMob(201490, {
     name = "Vengeful Research",
     subtitle = "Water elemental",
@@ -9474,7 +9274,6 @@ NS.RegisterNamedMob(201490, {
     summary = [=[
         The Vengeful Research is a large polluted water elemental located in the central room of Zskera Vault: Ur in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 402237,
@@ -9507,7 +9306,7 @@ NS.RegisterNamedMob(201490, {
 -- === END: 201490 ===
 
 -- === ENTRY: 182280 ===
--- generated: 517f3ddfe0f8
+-- generated: 675a5a7035b6
 NS.RegisterNamedMob(182280, {
     name = "Tazenrath",
     subtitle = "Proto-dragon · Primal Incarnates",
@@ -9524,7 +9323,6 @@ NS.RegisterNamedMob(182280, {
     summary = [=[
         Tazenrath is a proto-dragon located in the Burrow of the Faithful in the Forbidden Reach. Several Awakening Tarasek are found kneeling nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381405,
@@ -9569,7 +9367,7 @@ NS.RegisterNamedMob(182280, {
 -- === END: 182280 ===
 
 -- === ENTRY: 200593 ===
--- generated: c8b117209704
+-- generated: 0de7f9504e38
 NS.RegisterNamedMob(200593, {
     name = "Veteran Cauterizer",
     subtitle = "Primalists",
@@ -9584,7 +9382,6 @@ NS.RegisterNamedMob(200593, {
     summary = [=[
         Veteran Cauterizers are blood elves and night elves located in Stormsunder Crater and Siege Creche in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368982,
@@ -9616,7 +9413,7 @@ NS.RegisterNamedMob(200593, {
 -- === END: 200593 ===
 
 -- === ENTRY: vault_lurker ===
--- generated: 7fdebf502fef
+-- generated: b8921ba137b0
 NS.RegisterNamedMob("vault_lurker", {
     name = "Vault Lurker",
     subtitle = "Spider",
@@ -9632,7 +9429,6 @@ NS.RegisterNamedMob("vault_lurker", {
     summary = [=[
         Vault Lurkers are spiders located in the Zskera Vaults in the Forbidden Reach. They can be found guarding locked rooms full of Spun Webs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328772,
@@ -9666,7 +9462,7 @@ NS.RegisterNamedMob("vault_lurker", {
 -- === END: vault_lurker ===
 
 -- === ENTRY: 200904 ===
--- generated: 1636e43fdac6
+-- generated: 1ed95f3ba51d
 NS.RegisterNamedMob(200904, {
     name = "Veltrax",
     subtitle = "Drakonid · Primalists",
@@ -9683,7 +9479,6 @@ NS.RegisterNamedMob(200904, {
     summary = [=[
         Veltrax is a rare elite drakonid inside the Burrow of the Faithful of the Stormsunder Crater in eastern Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403943,
@@ -9740,7 +9535,7 @@ NS.RegisterNamedMob(200904, {
 -- === END: 200904 ===
 
 -- === ENTRY: 200375 ===
--- generated: 525083b0d608
+-- generated: 99eada80b77f
 NS.RegisterNamedMob(200375, {
     name = "Vault Weaver",
     subtitle = "Spider",
@@ -9753,7 +9548,6 @@ NS.RegisterNamedMob(200375, {
         { "Location", "Zskera Vaults, Forbidden Reach" },
     },
     summary = [=[Vault Weavers are spiders located in the Zskera Vaults in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328772,
@@ -9777,7 +9571,7 @@ NS.RegisterNamedMob(200375, {
 -- === END: 200375 ===
 
 -- === ENTRY: 200349 ===
--- generated: 3c0cc29440b0
+-- generated: 66a3a369d203
 NS.RegisterNamedMob(200349, {
     name = "Terrorachna",
     subtitle = "Bone spider",
@@ -9794,7 +9588,6 @@ NS.RegisterNamedMob(200349, {
     summary = [=[
         Terrorachna is an elite bone spider inside Zskera Vault: Az. Pathfinder Jeb wants the spider defeated to secure the vault in Zskera Vault: Az.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265721,
@@ -9808,7 +9601,7 @@ NS.RegisterNamedMob(200349, {
 -- === END: 200349 ===
 
 -- === ENTRY: 186703 ===
--- generated: 53c24f62398e
+-- generated: 46e64a5894a7
 NS.RegisterNamedMob(186703, {
     name = "Trueborn Tempest-Warrior",
     subtitle = "Tarasek · Primalists",
@@ -9823,7 +9616,6 @@ NS.RegisterNamedMob(186703, {
         { "Status", "Killable" },
     },
     summary = [=[Trueborn Tempest-Warriors are tarasek located at the Lost Atheneum in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375694,
@@ -9842,7 +9634,7 @@ NS.RegisterNamedMob(186703, {
 -- === END: 186703 ===
 
 -- === ENTRY: 200461 ===
--- generated: dde32dd41179
+-- generated: fa90376227b7
 NS.RegisterNamedMob(200461, {
     name = "Tarasek Stormcaller",
     subtitle = "Tarasek",
@@ -9856,7 +9648,6 @@ NS.RegisterNamedMob(200461, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Stormcallers are tarasek located in the Lost Atheneum in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369050,
@@ -9874,7 +9665,7 @@ NS.RegisterNamedMob(200461, {
 -- === END: 200461 ===
 
 -- === ENTRY: 202658 ===
--- generated: d1f03f57c335
+-- generated: ad8298c054aa
 NS.RegisterNamedMob(202658, {
     name = "Titanic Fungus",
     subtitle = "Fungarian",
@@ -9888,7 +9679,6 @@ NS.RegisterNamedMob(202658, {
         { "Status", "Killable" },
     },
     summary = [=[Titanic Fungus is a fungarian located in the Zskera Vaults in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 327995,
@@ -9914,7 +9704,7 @@ NS.RegisterNamedMob(202658, {
 -- === END: 202658 ===
 
 -- === ENTRY: 201304 ===
--- generated: c19242bb2f72
+-- generated: 4cd2c67290fa
 NS.RegisterNamedMob(201304, {
     name = "Territorial Proto-Drake",
     subtitle = "Proto-dragon",
@@ -9928,7 +9718,6 @@ NS.RegisterNamedMob(201304, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Proto-Drakes are proto-dragons located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -9951,7 +9740,7 @@ NS.RegisterNamedMob(201304, {
 -- === END: 201304 ===
 
 -- === ENTRY: 200211 ===
--- generated: 4725fbc51e65
+-- generated: fbdfb7ef6942
 NS.RegisterNamedMob(200211, {
     name = "Tarasek Skullbreaker",
     subtitle = "Tarasek · Sundered Flame",
@@ -9966,7 +9755,6 @@ NS.RegisterNamedMob(200211, {
         { "Status", "Killable" },
     },
     summary = [=[Tarasek Skullbreakers are tarasek located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369157,
@@ -9982,7 +9770,7 @@ NS.RegisterNamedMob(200211, {
 -- === END: 200211 ===
 
 -- === ENTRY: 200619 ===
--- generated: aae8f047e64d
+-- generated: ec2ab7ace3d8
 NS.RegisterNamedMob(200619, {
     name = "Tectonus",
     subtitle = "Earth elemental",
@@ -9998,7 +9786,6 @@ NS.RegisterNamedMob(200619, {
     summary = [=[
         Tectonus is an earth elemental located in Featherfur Roost in the Forbidden Reach. He is summoned using the Amplified Quaking Stone on the Rumbling Deposit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381570,
@@ -10038,7 +9825,7 @@ NS.RegisterNamedMob(200619, {
 -- === END: 200619 ===
 
 -- === ENTRY: 201586 ===
--- generated: 177871fafc71
+-- generated: 209ec189119a
 NS.RegisterNamedMob(201586, {
     name = "Unfinished Stone Golem",
     subtitle = "Golem",
@@ -10053,7 +9840,6 @@ NS.RegisterNamedMob(201586, {
         { "Status", "Killable" },
     },
     summary = [=[Unfinished Stone Golems are golems located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257656,
@@ -10081,7 +9867,7 @@ NS.RegisterNamedMob(201586, {
 -- === END: 201586 ===
 
 -- === ENTRY: 200777 ===
--- generated: d1b42bcb10b0
+-- generated: 3c5f484487d7
 NS.RegisterNamedMob(200777, {
     name = "Unleashed Earth",
     subtitle = "Earth elemental",
@@ -10095,7 +9881,6 @@ NS.RegisterNamedMob(200777, {
         { "Status", "Killable" },
     },
     summary = [=[Unleashed Earths is a earth elemental located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407385,
@@ -10119,7 +9904,7 @@ NS.RegisterNamedMob(200777, {
 -- === END: 200777 ===
 
 -- === ENTRY: wild_ohuna ===
--- generated: 3994dcc98467
+-- generated: 9eab1007ccdd
 NS.RegisterNamedMob("wild_ohuna", {
     name = "Wild Ohuna",
     subtitle = "Ohuna",
@@ -10133,7 +9918,6 @@ NS.RegisterNamedMob("wild_ohuna", {
         { "Status", "Killable" },
     },
     summary = [=[Wild Ohuna are ohuna located in the Forbidden Reach, Ohn'ahran Plains, and Nokhud Offensive.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385492,
@@ -10154,7 +9938,7 @@ NS.RegisterNamedMob("wild_ohuna", {
 -- === END: wild_ohuna ===
 
 -- === ENTRY: windscourge_drake ===
--- generated: 41b0ae7ba612
+-- generated: 96955b6d71eb
 NS.RegisterNamedMob("windscourge_drake", {
     name = "Windscourge Drake",
     subtitle = "Proto-drake · Primalists",
@@ -10171,7 +9955,6 @@ NS.RegisterNamedMob("windscourge_drake", {
     summary = [=[
         Windscourge Drakes are proto-drakes located flying around the Stormsunder Crater in the Forbidden Reach. Some are ridden by Trueborn Rainmakers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366224,
@@ -10194,7 +9977,7 @@ NS.RegisterNamedMob("windscourge_drake", {
 -- === END: windscourge_drake ===
 
 -- === ENTRY: 200911 ===
--- generated: 2f66b42e93bb
+-- generated: 35defa7c84a3
 NS.RegisterNamedMob(200911, {
     name = "Volcanakk",
     subtitle = "Proto-dragon · Primalists",
@@ -10211,7 +9994,6 @@ NS.RegisterNamedMob(200911, {
     summary = [=[
         Volcanakk is a rare elite proto-dragon inside the Siege Creche of the Stormsunder Crater in eastern Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 405691,
@@ -10252,7 +10034,7 @@ NS.RegisterNamedMob(200911, {
 -- === END: 200911 ===
 
 -- === ENTRY: 200584 ===
--- generated: 6571b7d17375
+-- generated: 8ebd55cfd723
 NS.RegisterNamedMob(200584, {
     name = "Vraken the Hunter",
     subtitle = "Tarasek",
@@ -10268,7 +10050,6 @@ NS.RegisterNamedMob(200584, {
     summary = [=[
         Vraken the Hunter is a rare elite tarasek located in an unnnamed cave north of the Old Weyrn Grounds and south of the Froststone Vault in east-central Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400335,
@@ -10323,7 +10104,7 @@ NS.RegisterNamedMob(200584, {
 -- === END: 200584 ===
 
 -- === ENTRY: 198414 ===
--- generated: a6e47be10e4d
+-- generated: 5eae3d29e959
 NS.RegisterNamedMob(198414, {
     name = "Vorquin (Forbidden Reach)",
     subtitle = "Vorquin",
@@ -10340,7 +10121,6 @@ NS.RegisterNamedMob(198414, {
     summary = [=[
         Vorquin are vorquin located in the Scaleborn Pass in the Forbidden Reach. Some are accompanied by Vorquin Foals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -10359,7 +10139,7 @@ NS.RegisterNamedMob(198414, {
 -- === END: 198414 ===
 
 -- === ENTRY: 192076 ===
--- generated: 23bb10bdaa87
+-- generated: a06f09c648ed
 NS.RegisterNamedMob(192076, {
     name = "Volatile Remnant",
     subtitle = "Arcane elemental",
@@ -10375,7 +10155,6 @@ NS.RegisterNamedMob(192076, {
     summary = [=[
         Volatile Remnants are arcane elementals summoned by Lapisagos in the War Creche in the Forbidden Reach during The Dragon at the Door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377024,
@@ -10394,7 +10173,7 @@ NS.RegisterNamedMob(192076, {
 -- === END: 192076 ===
 
 -- === ENTRY: windscourge_dragon ===
--- generated: 9a56b1a6f037
+-- generated: 3194676827be
 NS.RegisterNamedMob("windscourge_dragon", {
     name = "Windscourge Dragon",
     subtitle = "Proto-dragon · Primalists",
@@ -10409,7 +10188,6 @@ NS.RegisterNamedMob("windscourge_dragon", {
         { "Status", "Killable" },
     },
     summary = [=[Windscourge Dragons are proto-dragons located in Froststone Vault in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366224,
@@ -10429,7 +10207,7 @@ NS.RegisterNamedMob("windscourge_dragon", {
 -- === END: windscourge_dragon ===
 
 -- === ENTRY: wild_proto_drake ===
--- generated: dcfed04ac8bf
+-- generated: 8c41280e84fe
 NS.RegisterNamedMob("wild_proto_drake", {
     name = "Wild Proto-Drake",
     subtitle = "Proto-dragon",
@@ -10447,7 +10225,6 @@ NS.RegisterNamedMob("wild_proto_drake", {
 
         In the Waking Shores, the green, red, black, and blue varieties can be found throughout the Wild Preserve, and most attack with fire breath, though some green individuals use Toxic Fume. In Thaldraszus, bronze, blue, and red varieties are located on floating islands north of Algeth'ar Academy and along Steelcliff Passage, and primarily use Chill Breath. In the Forbidden Reach, exclusively white individuals can be found on the peaks south of the Old Weyrn Grounds and can use Crashing Thunder in battle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387049,
@@ -10505,7 +10282,7 @@ NS.RegisterNamedMob("wild_proto_drake", {
 -- === END: wild_proto_drake ===
 
 -- === ENTRY: wild_argali_forbidden_reach ===
--- generated: 0aa5bef437ea
+-- generated: 973079428339
 NS.RegisterNamedMob("wild_argali_forbidden_reach", {
     name = "Wild Argali (Forbidden Reach)",
     subtitle = "Argali",
@@ -10519,7 +10296,6 @@ NS.RegisterNamedMob("wild_argali_forbidden_reach", {
         { "Status", "Killable" },
     },
     summary = [=[Wild Argali are argali located throughout the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -10623,7 +10399,7 @@ NS.RegisterNamedMob(185644, {
 -- === END: 185644 ===
 
 -- === ENTRY: 200736 ===
--- generated: 40708a2dc56c
+-- generated: c262466a80e7
 NS.RegisterNamedMob(200736, {
     name = "Weyrn Spellslinger",
     subtitle = "Blue dragonspawn · Blue dragonflight",
@@ -10639,7 +10415,6 @@ NS.RegisterNamedMob(200736, {
         { "Status", "Killable" },
     },
     summary = [=[Weyrn Spellslingers are blue dragonspawn located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399033,
@@ -10663,7 +10438,7 @@ NS.RegisterNamedMob(200736, {
 -- === END: 200736 ===
 
 -- === ENTRY: 201718 ===
--- generated: b88de208f65b
+-- generated: 0d01e0ecf24b
 NS.RegisterNamedMob(201718, {
     name = "Water Guardian (Forbidden Reach)",
     subtitle = "Water revenant",
@@ -10678,7 +10453,6 @@ NS.RegisterNamedMob(201718, {
         { "Status", "Killable" },
     },
     summary = [=[Water Guardians are water revenants located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 407378,
@@ -10704,7 +10478,7 @@ NS.RegisterNamedMob(201718, {
 -- === END: 201718 ===
 
 -- === ENTRY: 201082 ===
--- generated: cd938ead323f
+-- generated: a767cd75e79f
 NS.RegisterNamedMob(201082, {
     name = "Warp Crystal",
     subtitle = "Crystal · Spellsworn",
@@ -10721,7 +10495,6 @@ NS.RegisterNamedMob(201082, {
     summary = [=[
         Warp Crystals are crystals summoned by Spellsworn Constructs and Warden Entrix in the Forbidden Reach. The crystals will summon Spellsworn Crechebound if left intact.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399746,
@@ -10755,7 +10528,7 @@ NS.RegisterNamedMob(201776, {
 -- === END: 201776 ===
 
 -- === ENTRY: 201922 ===
--- generated: 6b554a4a09aa
+-- generated: 2ab5d5b4ad48
 NS.RegisterNamedMob(201922, {
     name = "Watchful Spirit",
     subtitle = "Water elemental",
@@ -10769,7 +10542,6 @@ NS.RegisterNamedMob(201922, {
         { "Status", "Killable" },
     },
     summary = [=[Watchful Spirits are water elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396313,
@@ -10788,7 +10560,7 @@ NS.RegisterNamedMob(201922, {
 -- === END: 201922 ===
 
 -- === ENTRY: 199730 ===
--- generated: 093ecc6b8d84
+-- generated: 0154d4f45942
 NS.RegisterNamedMob(199730, {
     name = "Water Elemental (Forbidden Reach)",
     subtitle = "Water elemental",
@@ -10802,7 +10574,6 @@ NS.RegisterNamedMob(199730, {
         { "Status", "Killable" },
     },
     summary = [=[Water Elementals are water elementals located in the Forbidden Reach.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396084,
@@ -10825,7 +10596,7 @@ NS.RegisterNamedMob(199730, {
 -- === END: 199730 ===
 
 -- === ENTRY: 186230 ===
--- generated: 27d0678e0825
+-- generated: d1a6d658f16f
 NS.RegisterNamedMob(186230, {
     name = "Wizened Stormrider",
     subtitle = "Proto-dragon · Primalists",
@@ -10843,7 +10614,6 @@ NS.RegisterNamedMob(186230, {
     summary = [=[
         Wizened Stormriders are proto-dragons located with Kurog Grimtotem at Stormsunder Crater in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396423,
@@ -10876,7 +10646,7 @@ NS.RegisterNamedMob(186230, {
 -- === END: 186230 ===
 
 -- === ENTRY: 200730 ===
--- generated: 98c32bc36b71
+-- generated: 48293267fd54
 NS.RegisterNamedMob(200730, {
     name = "Tidesmith Zarviss",
     subtitle = "Naga",
@@ -10892,7 +10662,6 @@ NS.RegisterNamedMob(200730, {
     summary = [=[
         Tidesmith Zarviss is a rare naga summoned by placing a Ancient Ceremonial Trident on the Farscale Shrine in Darksand Hollow in the Forbidden Reach.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385383,

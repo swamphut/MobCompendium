@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 101099 ===
--- generated: 82183149cc1f
+-- generated: ceaf4d731e08
 NS.RegisterNamedMob(101099, {
     name = "Kaeled",
     subtitle = "Elemental ascendant",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(101099, {
     summary = [=[
         Kaeled is an elemental ascendant and servant of Typhinius located at Skywall. His master sent him to attack Li Li Stormstout and the monk adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201101,
@@ -34,7 +33,7 @@ NS.RegisterNamedMob(101099, {
 -- === END: 101099 ===
 
 -- === ENTRY: 101092 ===
--- generated: 29d163043fca
+-- generated: c4446134023b
 NS.RegisterNamedMob(101092, {
     name = "Melezan",
     subtitle = "Elemental ascendant",
@@ -50,7 +49,6 @@ NS.RegisterNamedMob(101092, {
     summary = [=[
         Melezan is an elemental ascendant located at Skywall. His master sent him to attack Li Li Stormstout and the monk adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201297,
@@ -64,7 +62,7 @@ NS.RegisterNamedMob(101092, {
 -- === END: 101092 ===
 
 -- === ENTRY: zaurac ===
--- generated: 535d1b547e3d
+-- generated: 599e10735d98
 NS.RegisterNamedMob("zaurac", {
     name = "Zaurac",
     subtitle = "Elemental dragon",
@@ -80,7 +78,6 @@ NS.RegisterNamedMob("zaurac", {
     summary = [=[
         Zaurac is an elemental dragon summoned by Typhinius to attack Li Li Stormstout and the monk adventurer in Skywall. After being defeated, the dragon lands on the platform and is used by the adventurer to fly them to the next platform with Typhinius, upon which the dragon flies away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201088,
@@ -99,7 +96,7 @@ NS.RegisterNamedMob("zaurac", {
 -- === END: zaurac ===
 
 -- === ENTRY: 100769 ===
--- generated: 952f0de648a7
+-- generated: ae5227570e9c
 NS.RegisterNamedMob(100769, {
     name = "Howling Winds",
     subtitle = "Unbound air elemental",
@@ -113,7 +110,6 @@ NS.RegisterNamedMob(100769, {
         { "Status", "Killable" },
     },
     summary = [=[Howling Winds are unbound air elementals located in Skywall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200908,
@@ -127,7 +123,7 @@ NS.RegisterNamedMob(100769, {
 -- === END: 100769 ===
 
 -- === ENTRY: 101098 ===
--- generated: beb29b09c50f
+-- generated: acac5be8033c
 NS.RegisterNamedMob(101098, {
     name = "Na'ser",
     subtitle = "Elemental ascendant",
@@ -143,7 +139,6 @@ NS.RegisterNamedMob(101098, {
     summary = [=[
         Na'ser is an elemental ascendant located at Skywall. His master sent him to attack Li Li Stormstout and the monk adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201117,
@@ -157,7 +152,7 @@ NS.RegisterNamedMob(101098, {
 -- === END: 101098 ===
 
 -- === ENTRY: 100770 ===
--- generated: 07c527e99a79
+-- generated: c8f7c74a4c87
 NS.RegisterNamedMob(100770, {
     name = "Lesser Sandling",
     subtitle = "Sand elemental",
@@ -171,7 +166,6 @@ NS.RegisterNamedMob(100770, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Sandling is a sand elemental located in Skywall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200907,
@@ -185,7 +179,7 @@ NS.RegisterNamedMob(100770, {
 -- === END: 100770 ===
 
 -- === ENTRY: 100760 ===
--- generated: 73fc80764657
+-- generated: b606eb7381d8
 NS.RegisterNamedMob(100760, {
     name = "Typhinius",
     subtitle = "Djinn",
@@ -201,7 +195,6 @@ NS.RegisterNamedMob(100760, {
     summary = [=[
         Typhinius is a djinn located at Skywall. Typhinius wields both Al'burq and Alra'ed, the Fists of the Heavens. He is slain by the new Grandmaster and Li Li Stormstout in the finale of Into The Heavens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201301,
@@ -251,7 +244,7 @@ NS.RegisterNamedMob(100760, {
 -- === END: 100760 ===
 
 -- === ENTRY: 100647 ===
--- generated: 6bbe12c9e274
+-- generated: 73800ca7e418
 NS.RegisterNamedMob(100647, {
     name = "Scion of Typhinius",
     subtitle = "Air elemental",
@@ -266,7 +259,6 @@ NS.RegisterNamedMob(100647, {
         { "Status", "Killable" },
     },
     summary = [=[Scions of Typhinius are air elementals located in Skywall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12167,
@@ -285,7 +277,7 @@ NS.RegisterNamedMob(100647, {
 -- === END: 100647 ===
 
 -- === ENTRY: 100824 ===
--- generated: aaac3469d8a2
+-- generated: 1d5b221d9985
 NS.RegisterNamedMob(100824, {
     name = "Storm Cloud",
     subtitle = "Unbound air elemental",
@@ -299,7 +291,6 @@ NS.RegisterNamedMob(100824, {
         { "Status", "Killable" },
     },
     summary = [=[Storm Clouds are unbound air elementals located in Skywall.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213239,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 176556 ===
--- generated: ce53ff6633f4
+-- generated: 0af694266a94
 NS.RegisterNamedMob(176556, {
     name = "Alcruux",
     subtitle = "Devourer",
@@ -17,7 +17,6 @@ NS.RegisterNamedMob(176556, {
         { "Location", "Grand Menagerie, Tazavesh, the Veiled Market" },
     },
     summary = [=[Alcruux is a devourer boss located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 349627,
@@ -133,7 +132,7 @@ NS.RegisterNamedMob(176556, {
 -- === END: 176556 ===
 
 -- === ENTRY: 178165 ===
--- generated: 6d45ca7de41c
+-- generated: 71c29d22d291
 NS.RegisterNamedMob(178165, {
     name = "Coastwalker Goliath",
     subtitle = "Sea giant",
@@ -147,7 +146,6 @@ NS.RegisterNamedMob(178165, {
         { "Status", "Killable" },
     },
     summary = [=[Coastwalker Goliath is a sea giant located in Stormheim in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355464,
@@ -194,7 +192,7 @@ NS.RegisterNamedMob(179893, {
 -- === END: 179893 ===
 
 -- === ENTRY: 177500 ===
--- generated: f762c6ef85cb
+-- generated: 468751a66d89
 NS.RegisterNamedMob(177500, {
     name = "Corsair Brute",
     subtitle = "Human · The Hourglass",
@@ -210,7 +208,6 @@ NS.RegisterNamedMob(177500, {
         { "Status", "Killable" },
     },
     summary = [=[Corsair Brutes are humans located in Boralus Harbor in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355179,
@@ -224,7 +221,7 @@ NS.RegisterNamedMob(177500, {
 -- === END: 177500 ===
 
 -- === ENTRY: 178388 ===
--- generated: 06f515b2ae50
+-- generated: e723e0aa98ab
 NS.RegisterNamedMob(178388, {
     name = "Bazaar Strongarm",
     subtitle = "Broker",
@@ -239,7 +236,6 @@ NS.RegisterNamedMob(178388, {
         { "Status", "Killable" },
     },
     summary = [=[Bazaar Strongarms are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351956,
@@ -271,7 +267,7 @@ NS.RegisterNamedMob(178388, {
 -- === END: 178388 ===
 
 -- === ENTRY: 177808 ===
--- generated: 8e795e06fcdc
+-- generated: 635d961dd870
 NS.RegisterNamedMob(177808, {
     name = "Armored Overseer",
     subtitle = "Broker · Cartel Zo",
@@ -287,7 +283,6 @@ NS.RegisterNamedMob(177808, {
         { "Status", "Killable" },
     },
     summary = [=[Armored Overseers are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356001,
@@ -307,7 +302,7 @@ NS.RegisterNamedMob(177808, {
 -- === END: 177808 ===
 
 -- === ENTRY: 180015 ===
--- generated: 2a703e976a04
+-- generated: 5263dede5c57
 NS.RegisterNamedMob(180015, {
     name = "Burly Deckhand (Tazavesh)",
     subtitle = "Human · The Hourglass",
@@ -323,7 +318,6 @@ NS.RegisterNamedMob(180015, {
         { "Status", "Killable" },
     },
     summary = [=[Burly Deckhands are humans located in Boralus Harbor in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358344,
@@ -349,7 +343,7 @@ NS.RegisterNamedMob(180015, {
 -- === END: 180015 ===
 
 -- === ENTRY: 180091 ===
--- generated: 405c46587413
+-- generated: dc4d3a1ce6da
 NS.RegisterNamedMob(180091, {
     name = "Ancient Core Hound (Tazavesh, the Veiled Market)",
     subtitle = "Core hound",
@@ -363,7 +357,6 @@ NS.RegisterNamedMob(180091, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Core Hounds are core hounds located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356407,
@@ -393,7 +386,7 @@ NS.RegisterNamedMob(180091, {
 -- === END: 180091 ===
 
 -- === ENTRY: 176302 ===
--- generated: 398154ade61b
+-- generated: 5b19e8f80b6a
 NS.RegisterNamedMob(176302, {
     name = "Corsair Cannoneer",
     subtitle = "Human · The Hourglass",
@@ -409,7 +402,6 @@ NS.RegisterNamedMob(176302, {
         { "Status", "Killable" },
     },
     summary = [=[Corsair Cannoneers are humans located in Boralus Harbor in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347371,
@@ -435,7 +427,7 @@ NS.RegisterNamedMob(176302, {
 -- === END: 176302 ===
 
 -- === ENTRY: 179386 ===
--- generated: 983f5e9927b2
+-- generated: 1ab978175b8f
 NS.RegisterNamedMob(179386, {
     name = "Corsair Officer",
     subtitle = "Human · The Hourglass",
@@ -453,7 +445,6 @@ NS.RegisterNamedMob(179386, {
     summary = [=[
         Corsair Officers are humans located at Boralus Harbor in Tazavesh, the Veiled Market. Up on the walls of Boralus, several can be seen fighting Boralus Guards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356162,
@@ -482,7 +473,7 @@ NS.RegisterNamedMob(179386, {
 -- === END: 179386 ===
 
 -- === ENTRY: 179842 ===
--- generated: e263f4e1e4a2
+-- generated: 850c3d74295a
 NS.RegisterNamedMob(179842, {
     name = "Commerce Enforcer",
     subtitle = "Broker · Cartel Zo",
@@ -497,7 +488,6 @@ NS.RegisterNamedMob(179842, {
         { "Status", "Killable" },
     },
     summary = [=[Commerce Enforcer are brokers located at Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355783,
@@ -525,7 +515,7 @@ NS.RegisterNamedMob(179842, {
 -- === END: 179842 ===
 
 -- === ENTRY: 180429 ===
--- generated: 2c6836aa475c
+-- generated: 0115ad4def9e
 NS.RegisterNamedMob(180429, {
     name = "Adorned Starseer",
     subtitle = "Broker · Cartel So",
@@ -540,7 +530,6 @@ NS.RegisterNamedMob(180429, {
         { "Status", "Killable" },
     },
     summary = [=[Adorned Starseers are brokers located at the Opulent Nexus in the dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357226,
@@ -559,7 +548,7 @@ NS.RegisterNamedMob(180429, {
 -- === END: 180429 ===
 
 -- === ENTRY: 180336 ===
--- generated: b279cf7874b2
+-- generated: 5e77aa2b994b
 NS.RegisterNamedMob(180336, {
     name = "Cartel Wiseguy",
     subtitle = "Broker",
@@ -573,7 +562,6 @@ NS.RegisterNamedMob(180336, {
         { "Status", "Killable" },
     },
     summary = [=[Cartel Wiseguys are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354297,
@@ -594,7 +582,7 @@ NS.RegisterNamedMob(180336, {
 -- === END: 180336 ===
 
 -- === ENTRY: 232394 ===
--- generated: 83fa7e0c5055
+-- generated: 5fa763b353ea
 NS.RegisterNamedMob(232394, {
     name = "Bakishroth the Empowered",
     subtitle = "Observer",
@@ -609,7 +597,6 @@ NS.RegisterNamedMob(232394, {
         { "Status", "Killable" },
     },
     summary = [=[Bakishroth the Empowered is an observer located in Tazavesh on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227962,
@@ -653,7 +640,7 @@ NS.RegisterNamedMob(232394, {
 -- === END: 232394 ===
 
 -- === ENTRY: 232098 ===
--- generated: 52ee6c0ab31f
+-- generated: 1dee301b3194
 NS.RegisterNamedMob(232098, {
     name = "\"Chowdar\"",
     subtitle = "Crawg",
@@ -667,7 +654,6 @@ NS.RegisterNamedMob(232098, {
         { "Status", "Killable" },
     },
     summary = [=["Chowdar" is a crawg located in the desert near Tazavesh on K'aresh.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232610,
@@ -706,7 +692,7 @@ NS.RegisterNamedMob(232098, {
 -- === END: 232098 ===
 
 -- === ENTRY: 176555 ===
--- generated: 44709a4421ce
+-- generated: 322cdc2b3544
 NS.RegisterNamedMob(176555, {
     name = "Achillite",
     subtitle = "Centurion",
@@ -722,7 +708,6 @@ NS.RegisterNamedMob(176555, {
     summary = [=[
         Achillite is a centurion that is one of the bosses comprising The Grand Menagerie encounter in the Tazavesh, the Veiled Market dungeon. It will activate when Alcruux reaches 40% health.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 349987,
@@ -759,7 +744,7 @@ NS.RegisterNamedMob(176555, {
 -- === END: 176555 ===
 
 -- === ENTRY: 176562 ===
--- generated: 78cf6af13117
+-- generated: 5db8e01c70e0
 NS.RegisterNamedMob(176562, {
     name = "Brawling Patron",
     subtitle = "Broker",
@@ -776,7 +761,6 @@ NS.RegisterNamedMob(176562, {
     summary = [=[
         Brawling Patrons are brokers that spawn during the Myza's Oasis encounter in the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353706,
@@ -795,7 +779,7 @@ NS.RegisterNamedMob(176562, {
 -- === END: 176562 ===
 
 -- === ENTRY: 178394 ===
--- generated: b7a813ad2cad
+-- generated: 5b7313d2ff79
 NS.RegisterNamedMob(178394, {
     name = "Cartel Lackey",
     subtitle = "Broker",
@@ -809,7 +793,6 @@ NS.RegisterNamedMob(178394, {
         { "Status", "Killable" },
     },
     summary = [=[Cartel Lackeys are brokers found in the Tazavesh, the Veiled Market dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1242960,
@@ -825,7 +808,7 @@ NS.RegisterNamedMob(178394, {
 -- === END: 178394 ===
 
 -- === ENTRY: 180348 ===
--- generated: 013205d33ad8
+-- generated: 9197e1fe1edb
 NS.RegisterNamedMob(180348, {
     name = "Cartel Muscle",
     subtitle = "Broker",
@@ -839,7 +822,6 @@ NS.RegisterNamedMob(180348, {
         { "Status", "Killable" },
     },
     summary = [=[Cartel Muscles are brokers found in the Tazavesh, the Veiled Market dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357229,
@@ -858,7 +840,7 @@ NS.RegisterNamedMob(180348, {
 -- === END: 180348 ===
 
 -- === ENTRY: 180335 ===
--- generated: b43b4937b716
+-- generated: 9fffd673f035
 NS.RegisterNamedMob(180335, {
     name = "Cartel Smuggler",
     subtitle = "Broker",
@@ -872,7 +854,6 @@ NS.RegisterNamedMob(180335, {
         { "Status", "Killable" },
     },
     summary = [=[Cartel Smugglers are brokers found in the Tazavesh, the Veiled Market dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357029,
@@ -913,7 +894,7 @@ NS.RegisterNamedMob("curious_purrkin", {
 -- === END: curious_purrkin ===
 
 -- === ENTRY: 176396 ===
--- generated: 183e2d50f2f3
+-- generated: 13274cff1714
 NS.RegisterNamedMob(176396, {
     name = "Defective Sorter",
     subtitle = "Cogwalker",
@@ -928,7 +909,6 @@ NS.RegisterNamedMob(176396, {
         { "Status", "Destroyable" },
     },
     summary = [=[Defective Sorters are cogwalkers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347814,
@@ -953,7 +933,7 @@ NS.RegisterNamedMob(176396, {
 -- === END: 176396 ===
 
 -- === ENTRY: 177816 ===
--- generated: f6d66fdc25bc
+-- generated: cd39767422bd
 NS.RegisterNamedMob(177816, {
     name = "Interrogation Specialist",
     subtitle = "Broker · Cartel Zo",
@@ -969,7 +949,6 @@ NS.RegisterNamedMob(177816, {
         { "Status", "Killable" },
     },
     summary = [=[Interrogation Specialists are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355915,
@@ -1005,7 +984,7 @@ NS.RegisterNamedMob(177816, {
 -- === END: 177816 ===
 
 -- === ENTRY: 177807 ===
--- generated: 44c64e2ca7f9
+-- generated: e8ab5730ce87
 NS.RegisterNamedMob(177807, {
     name = "Customs Security",
     subtitle = "Broker · Cartel Zo",
@@ -1020,7 +999,6 @@ NS.RegisterNamedMob(177807, {
         { "Status", "Killable" },
     },
     summary = [=[Customs Securities are brokers located at Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355900,
@@ -1048,7 +1026,7 @@ NS.RegisterNamedMob(177807, {
 -- === END: 177807 ===
 
 -- === ENTRY: 176705 ===
--- generated: 14352073ae0e
+-- generated: 688e95e06c4e
 NS.RegisterNamedMob(176705, {
     name = "Venza Goldfuse",
     subtitle = "Goblin",
@@ -1062,7 +1040,6 @@ NS.RegisterNamedMob(176705, {
         { "Status", "Killable" },
     },
     summary = [=[Venza Goldfuse is a goblin located in the Grand Menagerie in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 350090,
@@ -1105,7 +1082,7 @@ NS.RegisterNamedMob(176705, {
 -- === END: 176705 ===
 
 -- === ENTRY: 180495 ===
--- generated: 40d04a3fa29e
+-- generated: a18223b3f724
 NS.RegisterNamedMob(180495, {
     name = "Enraged Direhorn",
     subtitle = "Direhorn",
@@ -1121,7 +1098,6 @@ NS.RegisterNamedMob(180495, {
     summary = [=[
         The Enraged Direhorn is a direhorn located shortly before the Grand Menagerie in Tazavesh, the Veiled Market.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frenzied Charge",
@@ -1179,7 +1155,7 @@ NS.RegisterNamedMob(179399, {
 -- === END: 179399 ===
 
 -- === ENTRY: 179388 ===
--- generated: e6b20127c4d1
+-- generated: 539d4a65014e
 NS.RegisterNamedMob(179388, {
     name = "Hourglass Tidesage",
     subtitle = "Human · The Hourglass",
@@ -1194,7 +1170,6 @@ NS.RegisterNamedMob(179388, {
         { "Status", "Killable" },
     },
     summary = [=[Hourglass Tidesages are humans located in Boralus Harbor in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356843,
@@ -1378,7 +1353,7 @@ NS.RegisterNamedMob(175546, {
 -- === END: 175546 ===
 
 -- === ENTRY: 180432 ===
--- generated: dba12f34cd8e
+-- generated: bcb53aea83ae
 NS.RegisterNamedMob(180432, {
     name = "Devoted Accomplice",
     subtitle = "Broker · Cartel So",
@@ -1393,7 +1368,6 @@ NS.RegisterNamedMob(180432, {
         { "Status", "Killable" },
     },
     summary = [=[Devoted Accomplices are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357281,
@@ -1421,7 +1395,7 @@ NS.RegisterNamedMob(180432, {
 -- === END: 180432 ===
 
 -- === ENTRY: 180431 ===
--- generated: 6689ac99a139
+-- generated: 149f338fba4f
 NS.RegisterNamedMob(180431, {
     name = "Focused Ritualist",
     subtitle = "Broker · Cartel So",
@@ -1436,7 +1410,6 @@ NS.RegisterNamedMob(180431, {
         { "Status", "Killable" },
     },
     summary = [=[Focused Ritualists are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354297,
@@ -1455,7 +1428,7 @@ NS.RegisterNamedMob(180431, {
 -- === END: 180431 ===
 
 -- === ENTRY: 179840 ===
--- generated: 918e914079c9
+-- generated: e6b360dbf340
 NS.RegisterNamedMob(179840, {
     name = "Market Peacekeeper",
     subtitle = "Broker · Cartel Zo",
@@ -1470,7 +1443,6 @@ NS.RegisterNamedMob(179840, {
         { "Status", "Killable" },
     },
     summary = [=[Market Peacekeepers are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355640,
@@ -1493,7 +1465,7 @@ NS.RegisterNamedMob(179840, {
 -- === END: 179840 ===
 
 -- === ENTRY: 234300 ===
--- generated: 33e811908523
+-- generated: 42144c030038
 NS.RegisterNamedMob(234300, {
     name = "Enchanted Ledger",
     subtitle = "Flying tome",
@@ -1507,7 +1479,6 @@ NS.RegisterNamedMob(234300, {
         { "Status", "Killable" },
     },
     summary = [=[Enchanted Ledgers are flying tomes located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1243446,
@@ -1525,7 +1496,7 @@ NS.RegisterNamedMob(234300, {
 -- === END: 234300 ===
 
 -- === ENTRY: 176565 ===
--- generated: c5f4bd60548a
+-- generated: dc5c54131373
 NS.RegisterNamedMob(176565, {
     name = "Disruptive Patron",
     subtitle = "Broker",
@@ -1541,7 +1512,6 @@ NS.RegisterNamedMob(176565, {
     summary = [=[
         Disruptive Patrons are brokers that spawn during the Myza's Oasis encounter in the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353836,
@@ -1572,7 +1542,7 @@ NS.RegisterNamedMob(176565, {
 -- === END: 176565 ===
 
 -- === ENTRY: 178141 ===
--- generated: 5e3233b631b1
+-- generated: 2f47f63601fa
 NS.RegisterNamedMob(178141, {
     name = "Murkbrine Scalebinder",
     subtitle = "Murloc · Murkbrine",
@@ -1589,7 +1559,6 @@ NS.RegisterNamedMob(178141, {
     summary = [=[
         Murkbrine Scalebinders are murlocs located in Stormheim during the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355147,
@@ -1612,7 +1581,7 @@ NS.RegisterNamedMob(178141, {
 -- === END: 178141 ===
 
 -- === ENTRY: 178139 ===
--- generated: cc0e8bc796bb
+-- generated: 1dec6e0d3147
 NS.RegisterNamedMob(178139, {
     name = "Murkbrine Shellcrusher",
     subtitle = "Murloc · Murkbrine",
@@ -1629,7 +1598,6 @@ NS.RegisterNamedMob(178139, {
     summary = [=[
         Murkbrine Shellcrushers are murlocs located in Stormheim during the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355057,
@@ -1655,7 +1623,7 @@ NS.RegisterNamedMob(178139, {
 -- === END: 178139 ===
 
 -- === ENTRY: 176395 ===
--- generated: 52548706ac0c
+-- generated: be691115b427
 NS.RegisterNamedMob(176395, {
     name = "Overloaded Mailemental",
     subtitle = "Arcane elemental",
@@ -1670,7 +1638,6 @@ NS.RegisterNamedMob(176395, {
         { "Status", "Killable" },
     },
     summary = [=[Overloaded Mailementals are arcane elementals located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347903,
@@ -1689,7 +1656,7 @@ NS.RegisterNamedMob(176395, {
 -- === END: 176395 ===
 
 -- === ENTRY: 178142 ===
--- generated: 0ca483fb610c
+-- generated: 425cfb0969d3
 NS.RegisterNamedMob(178142, {
     name = "Murkbrine Fishmancer",
     subtitle = "Murloc · Murkbrine",
@@ -1706,7 +1673,6 @@ NS.RegisterNamedMob(178142, {
     summary = [=[
         Murkbrine Fishmancers are murlocs located in Stormheim during the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355147,
@@ -1734,7 +1700,7 @@ NS.RegisterNamedMob(178142, {
 -- === END: 178142 ===
 
 -- === ENTRY: 176394 ===
--- generated: 94b8994662d9
+-- generated: f7a384d4e174
 NS.RegisterNamedMob(176394, {
     name = "P.O.S.T. Worker",
     subtitle = "Mechagon mechagnome",
@@ -1749,7 +1715,6 @@ NS.RegisterNamedMob(176394, {
         { "Status", "Killable" },
     },
     summary = [=[P.O.S.T. Workers are Mechagon mechagnomes located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347716,
@@ -1859,7 +1824,7 @@ NS.RegisterNamedMob(175646, {
 -- === END: 175646 ===
 
 -- === ENTRY: 178163 ===
--- generated: 2347e3056b45
+-- generated: ea42d89c97dc
 NS.RegisterNamedMob(178163, {
     name = "Murkbrine Shorerunner",
     subtitle = "Murloc · Murkbrine",
@@ -1876,7 +1841,6 @@ NS.RegisterNamedMob(178163, {
     summary = [=[
         Murkbrine Shorerunners are murlocs located in Stormheim during the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355147,
@@ -1892,7 +1856,7 @@ NS.RegisterNamedMob(178163, {
 -- === END: 178163 ===
 
 -- === ENTRY: 178133 ===
--- generated: cb8ce97820c9
+-- generated: 9b1dbfa89db5
 NS.RegisterNamedMob(178133, {
     name = "Murkbrine Wavejumper",
     subtitle = "Murloc · Murkbrine",
@@ -1909,7 +1873,6 @@ NS.RegisterNamedMob(178133, {
     summary = [=[
         Murkbrine Wavejumpers are murlocs located in Stormheim during the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355147,
@@ -1955,7 +1918,7 @@ NS.RegisterNamedMob("silver_purrkin", {
 -- === END: silver_purrkin ===
 
 -- === ENTRY: 177716 ===
--- generated: 28f4afe5e69e
+-- generated: 962006010415
 NS.RegisterNamedMob(177716, {
     name = "So' Cartel Assassin",
     subtitle = "Broker · Cartel So",
@@ -1970,7 +1933,6 @@ NS.RegisterNamedMob(177716, {
         { "Status", "Killable" },
     },
     summary = [=[So' Cartel Assassins are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351119,
@@ -1986,7 +1948,7 @@ NS.RegisterNamedMob(177716, {
 -- === END: 177716 ===
 
 -- === ENTRY: 234533 ===
--- generated: 58245f2c6042
+-- generated: 4337cc052664
 NS.RegisterNamedMob(234533, {
     name = "Nyz'raal the Umbral Blade",
     subtitle = "Ethereal · Shadowguard",
@@ -2003,7 +1965,6 @@ NS.RegisterNamedMob(234533, {
     summary = [=[
         Nyz'raal the Umbral Blade is an ethereal who attacks Locus-Walker and Alleria Windrunner in the P.O.S.T. in Tazavesh, the Veiled Market during The Darkness Among Us.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232964,
@@ -2026,7 +1987,7 @@ NS.RegisterNamedMob(234533, {
 -- === END: 234533 ===
 
 -- === ENTRY: shadowguard_infiltrator ===
--- generated: e477ad179595
+-- generated: d139c648e3be
 NS.RegisterNamedMob("shadowguard_infiltrator", {
     name = "Shadowguard Infiltrator",
     subtitle = "Ethereal · Shadowguard",
@@ -2043,7 +2004,6 @@ NS.RegisterNamedMob("shadowguard_infiltrator", {
     summary = [=[
         Shadowguard Infiltrators are ethereals attacking Alleria Windrunner and Locus-Walker in the P.O.S.T. in Tazavesh, the Veiled Market during The Darkness Among Us.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232621,
@@ -2073,7 +2033,7 @@ NS.RegisterNamedMob("shadowguard_infiltrator", {
 -- === END: shadowguard_infiltrator ===
 
 -- === ENTRY: 246331 ===
--- generated: a7200b408171
+-- generated: 20f582fce7ee
 NS.RegisterNamedMob(246331, {
     name = "Shadowguard Dreadnaught",
     subtitle = "K'areshi automaton · Shadowguard",
@@ -2089,7 +2049,6 @@ NS.RegisterNamedMob(246331, {
         { "Status", "Destroyable" },
     },
     summary = [=[Shadowguard Dreadnaughts are K'areshi automatons located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dazing Gauntlet",
@@ -2114,7 +2073,7 @@ NS.RegisterNamedMob(246331, {
 -- === END: 246331 ===
 
 -- === ENTRY: 232500 ===
--- generated: f570b28594b6
+-- generated: 1c21ddeb6e79
 NS.RegisterNamedMob(232500, {
     name = "Respleth the Hungerer",
     subtitle = "Devourer",
@@ -2130,7 +2089,6 @@ NS.RegisterNamedMob(232500, {
     summary = [=[
         Respleth the Hungerer is a devourer located on the northwestern edge of the desert island surrounding Tazavesh, the Veiled Market on K'aresh.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216003,
@@ -2165,7 +2123,7 @@ NS.RegisterNamedMob(232500, {
 -- === END: 232500 ===
 
 -- === ENTRY: 179269 ===
--- generated: e408a474550c
+-- generated: ead6885ea8dc
 NS.RegisterNamedMob(179269, {
     name = "Oasis Security",
     subtitle = "Broker",
@@ -2181,7 +2139,6 @@ NS.RegisterNamedMob(179269, {
     summary = [=[
         Oasis Securities are brokers that spawn during the Myza's Oasis encounter in the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 350922,
@@ -2205,7 +2162,7 @@ NS.RegisterNamedMob(179269, {
 -- === END: 179269 ===
 
 -- === ENTRY: 175677 ===
--- generated: 0b70c598ebe8
+-- generated: 4149e9361269
 NS.RegisterNamedMob(175677, {
     name = "Smuggled Creature",
     subtitle = "Named Creature",
@@ -2219,7 +2176,6 @@ NS.RegisterNamedMob(175677, {
     summary = [=[
         Smuggled Creatures are darkhounds, gargons, teroclaws, and vulpin found in the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347840,
@@ -2259,7 +2215,7 @@ NS.RegisterNamedMob(178544, {
 -- === END: 178544 ===
 
 -- === ENTRY: unruly_patron ===
--- generated: 28ff05f2960b
+-- generated: 5103774a2dec
 NS.RegisterNamedMob("unruly_patron", {
     name = "Unruly Patron",
     subtitle = "Broker",
@@ -2273,7 +2229,6 @@ NS.RegisterNamedMob("unruly_patron", {
         { "Status", "Killable" },
     },
     summary = [=[Unruly Patrons are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359222,
@@ -2310,7 +2265,7 @@ NS.RegisterNamedMob("unruly_patron", {
 -- === END: unruly_patron ===
 
 -- === ENTRY: 179334 ===
--- generated: f2b9bc3e3c18
+-- generated: 468070b3c28f
 NS.RegisterNamedMob(179334, {
     name = "Portalmancer Zo'honn",
     subtitle = "Broker · Cartel Zo",
@@ -2325,7 +2280,6 @@ NS.RegisterNamedMob(179334, {
         { "Status", "Killable" },
     },
     summary = [=[Portalmancer Zo'honn is a broker found in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356324,
@@ -2507,7 +2461,7 @@ NS.RegisterNamedMob(177269, {
 -- === END: 177269 ===
 
 -- === ENTRY: 178392 ===
--- generated: 8ebd37821e6c
+-- generated: 9000255a4de7
 NS.RegisterNamedMob(178392, {
     name = "Gatewarden Zo'mazz",
     subtitle = "Broker · Cartel Zo",
@@ -2522,7 +2476,6 @@ NS.RegisterNamedMob(178392, {
         { "Status", "Killable" },
     },
     summary = [=[Gatewarden Zo'mazz is a broker located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356548,
@@ -2570,7 +2523,7 @@ NS.RegisterNamedMob(178788, {
 -- === END: 178788 ===
 
 -- === ENTRY: 177817 ===
--- generated: 8d430cd56eee
+-- generated: b62057a7d308
 NS.RegisterNamedMob(177817, {
     name = "Support Officer",
     subtitle = "Broker · Cartel Zo",
@@ -2586,7 +2539,6 @@ NS.RegisterNamedMob(177817, {
         { "Status", "Killable" },
     },
     summary = [=[Support Officers are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355934,
@@ -2614,7 +2566,7 @@ NS.RegisterNamedMob(177817, {
 -- === END: 177817 ===
 
 -- === ENTRY: 179837 ===
--- generated: ebaf9004c82f
+-- generated: 94cc27f5a36a
 NS.RegisterNamedMob(179837, {
     name = "Tracker Zo'korss",
     subtitle = "Broker · Cartel Zo",
@@ -2631,7 +2583,6 @@ NS.RegisterNamedMob(179837, {
     summary = [=[
         Tracker Zo'korss is a broker located at the bridge leading to the Grand Menagerie in Tazavesh, the Veiled Market.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 356001,
@@ -2659,7 +2610,7 @@ NS.RegisterNamedMob(179837, {
 -- === END: 179837 ===
 
 -- === ENTRY: 179821 ===
--- generated: 5ccc03f71a6f
+-- generated: e28a7b8188a4
 NS.RegisterNamedMob(179821, {
     name = "Commander Zo'far",
     subtitle = "Broker · Cartel Zo",
@@ -2674,7 +2625,6 @@ NS.RegisterNamedMob(179821, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Zo'far is a broker located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355479,
@@ -2702,7 +2652,7 @@ NS.RegisterNamedMob(179821, {
 -- === END: 179821 ===
 
 -- === ENTRY: 179841 ===
--- generated: 938d19fe2bb0
+-- generated: 1774e353f8b8
 NS.RegisterNamedMob(179841, {
     name = "Veteran Sparkcaster",
     subtitle = "Broker · Cartel Zo",
@@ -2717,7 +2667,6 @@ NS.RegisterNamedMob(179841, {
         { "Status", "Killable" },
     },
     summary = [=[Veteran Sparkcasters are brokers located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355642,
@@ -2738,7 +2687,7 @@ NS.RegisterNamedMob(179841, {
 -- === END: 179841 ===
 
 -- === ENTRY: 231553 ===
--- generated: f52922c0fd95
+-- generated: 445d93fc513c
 NS.RegisterNamedMob(231553, {
     name = "Unstable Mote",
     subtitle = "Arcane elemental",
@@ -2753,7 +2702,6 @@ NS.RegisterNamedMob(231553, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Motes are arcane elementals located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232578,
@@ -2773,7 +2721,7 @@ NS.RegisterNamedMob(231553, {
 -- === END: 231553 ===
 
 -- === ENTRY: 231558 ===
--- generated: 6074edcadfda
+-- generated: 4441f879bc99
 NS.RegisterNamedMob(231558, {
     name = "Unstable Manifestation",
     subtitle = "Arcane elemental",
@@ -2787,7 +2735,6 @@ NS.RegisterNamedMob(231558, {
         { "Status", "Killable" },
     },
     summary = [=[Unstable Manifestations are arcane elementals located in Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1227029,
@@ -2812,7 +2759,7 @@ NS.RegisterNamedMob(231558, {
 -- === END: 231558 ===
 
 -- === ENTRY: 235104 ===
--- generated: 82f5eb9aa01c
+-- generated: 237ed22a65b6
 NS.RegisterNamedMob(235104, {
     name = "The Wallbreaker",
     subtitle = "Devourer",
@@ -2828,7 +2775,6 @@ NS.RegisterNamedMob(235104, {
     summary = [=[
         The Wallbreaker is a devourer that periodically attacks Tazavesh on K'aresh. It will only appear once enough other devourers are slain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1216003,
@@ -2888,7 +2834,7 @@ NS.RegisterNamedMob(235104, {
 -- === END: 235104 ===
 
 -- === ENTRY: 238479 ===
--- generated: bf440e9cdce3
+-- generated: 8296a3f9ad6a
 NS.RegisterNamedMob(238479, {
     name = "Untethered Bumpskull",
     subtitle = "Devourer",
@@ -2904,7 +2850,6 @@ NS.RegisterNamedMob(238479, {
     summary = [=[
         Untethered Bumpskulls are devourers located in Tazavesh on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232601,
@@ -2925,7 +2870,7 @@ NS.RegisterNamedMob(238479, {
 -- === END: 238479 ===
 
 -- === ENTRY: 238478 ===
--- generated: b0bd25beee44
+-- generated: 67975abd87e8
 NS.RegisterNamedMob(238478, {
     name = "Untethered Jawhead",
     subtitle = "Crawg",
@@ -2941,7 +2886,6 @@ NS.RegisterNamedMob(238478, {
     summary = [=[
         Untethered Jawheads are crawgs located in Tazavesh on K'aresh. They can only be seen while Phase Diving.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1232610,
@@ -2979,7 +2923,7 @@ NS.RegisterNamedMob(238478, {
 -- === END: 238478 ===
 
 -- === ENTRY: 176551 ===
--- generated: 048edf9561e0
+-- generated: 5af4d4240b53
 NS.RegisterNamedMob(176551, {
     name = "Vault Purifier",
     subtitle = "Iron vrykul",
@@ -2995,7 +2939,6 @@ NS.RegisterNamedMob(176551, {
     summary = [=[
         Vault Purifiers are iron vrykul summoned by Hylbrande in Stormheim when players travel there to stop So'leah in Tazavesh, the Veiled Market.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 346980,
@@ -3019,7 +2962,7 @@ NS.RegisterNamedMob(176551, {
 -- === END: 176551 ===
 
 -- === ENTRY: 180640 ===
--- generated: 65c0eef5b80d
+-- generated: ea1bf8bdbe11
 NS.RegisterNamedMob(180640, {
     name = "Stormbound Breaker",
     subtitle = "Iron dwarf",
@@ -3035,7 +2978,6 @@ NS.RegisterNamedMob(180640, {
     summary = [=[
         Stormbound Breakers are iron dwarves that spawn during the Hylbrande encounter on hard mode at the Vault of Aggramar in the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358131,
@@ -3051,7 +2993,7 @@ NS.RegisterNamedMob(180640, {
 -- === END: 180640 ===
 
 -- === ENTRY: 178171 ===
--- generated: 4f25d2a4e87c
+-- generated: 4862e9ccc308
 NS.RegisterNamedMob(178171, {
     name = "Stormforged Guardian",
     subtitle = "Iron vrykul",
@@ -3067,7 +3009,6 @@ NS.RegisterNamedMob(178171, {
     summary = [=[
         Stormforged Guardians are iron vrykul found at the Vault of Aggramar in the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355584,
@@ -3090,7 +3031,7 @@ NS.RegisterNamedMob(178171, {
 -- === END: 178171 ===
 
 -- === ENTRY: 180433 ===
--- generated: d96f19aa5a69
+-- generated: 7e3a757d974e
 NS.RegisterNamedMob(180433, {
     name = "Wandering Pulsar",
     subtitle = "Named Creature",
@@ -3104,7 +3045,6 @@ NS.RegisterNamedMob(180433, {
     summary = [=[
         Wandering Pulsars are summoned by Adorned Starseers at the Opulent Nexus in the Tazavesh, the Veiled Market dungeon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 357243,
@@ -3118,7 +3058,7 @@ NS.RegisterNamedMob(180433, {
 -- === END: 180433 ===
 
 -- === ENTRY: 175616 ===
--- generated: 2140ad7e86d4
+-- generated: d7059a1972d7
 NS.RegisterNamedMob(175616, {
     name = "Zo'phex",
     subtitle = "Broker · Cartel Zo",
@@ -3132,7 +3072,6 @@ NS.RegisterNamedMob(175616, {
         { "Location", "Tazavesh Customs Enforcement, Tazavesh, the Veiled Market" },
     },
     summary = [=[Zo'phex is the first boss of Tazavesh, the Veiled Market.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Interrogation",

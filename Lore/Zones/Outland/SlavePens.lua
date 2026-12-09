@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 17940 ===
--- generated: 04e5448138a1
+-- generated: a138b6e0cba4
 NS.RegisterNamedMob(17940, {
     name = "Coilfang Technician",
     subtitle = "Naga · Coilfang tribe",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(17940, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Technicians are naga located in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21096,
@@ -67,7 +66,7 @@ NS.RegisterNamedMob(17940, {
 -- === END: 17940 ===
 
 -- === ENTRY: 17942 ===
--- generated: 688a4ace8b61
+-- generated: f7b75b043200
 NS.RegisterNamedMob(17942, {
     name = "Quagmirran",
     subtitle = "Fungal giant",
@@ -83,7 +82,6 @@ NS.RegisterNamedMob(17942, {
     summary = [=[
         Third and final boss of The Slave Pens in Coilfang Reservoir, Quagmirran is a fungal giant; an ancient bog lord who has presumably resided for a great length of time within the natural cave systems that the Coilfang naga appropriated as their domain. He along with Rokmar the Crackler resided in the caverns for many years until the arrival of the naga where they were enslaved.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poison Bolt Volley",
@@ -160,7 +158,7 @@ NS.RegisterNamedMob(17942, {
 -- === END: 17942 ===
 
 -- === ENTRY: 17938 ===
--- generated: 7aaf5df16f7e
+-- generated: de89b1d30b4e
 NS.RegisterNamedMob(17938, {
     name = "Coilfang Observer",
     subtitle = "Naga",
@@ -174,7 +172,6 @@ NS.RegisterNamedMob(17938, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Observers are naga located in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heavy Dynamite",
@@ -213,7 +210,7 @@ NS.RegisterNamedMob(17938, {
 -- === END: 17938 ===
 
 -- === ENTRY: 17957 ===
--- generated: 9cc2584a5f2c
+-- generated: 04d4f63cb59f
 NS.RegisterNamedMob(17957, {
     name = "Coilfang Champion",
     subtitle = "Naga · Coilfang tribe",
@@ -228,7 +225,6 @@ NS.RegisterNamedMob(17957, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Champions are naga located in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -279,7 +275,7 @@ NS.RegisterNamedMob(17957, {
 -- === END: 17957 ===
 
 -- === ENTRY: 17962 ===
--- generated: e36c3e7d67ee
+-- generated: 07b1bb344bbb
 NS.RegisterNamedMob(17962, {
     name = "Coilfang Collaborator",
     subtitle = "Broken · Coilfang tribe",
@@ -294,7 +290,6 @@ NS.RegisterNamedMob(17962, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Collaborators are Broken located in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33787,
@@ -336,7 +331,7 @@ NS.RegisterNamedMob(17962, {
 -- === END: 17962 ===
 
 -- === ENTRY: 17816 ===
--- generated: 8773b0537551
+-- generated: 3e0a34e12247
 NS.RegisterNamedMob(17816, {
     name = "Bogstrok",
     subtitle = "Lobstrok",
@@ -350,7 +345,6 @@ NS.RegisterNamedMob(17816, {
         { "Status", "Killable" },
     },
     summary = [=[Bogstrok are lobstrok found in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31551,
@@ -364,7 +358,7 @@ NS.RegisterNamedMob(17816, {
 -- === END: 17816 ===
 
 -- === ENTRY: 25756 ===
--- generated: 5306758771ac
+-- generated: 3154fa05f2be
 NS.RegisterNamedMob(25756, {
     name = "Ahunite Coldwave",
     subtitle = "Water elemental",
@@ -379,7 +373,6 @@ NS.RegisterNamedMob(25756, {
     summary = [=[
         Ahunite Coldwaves are water elementals summoned by Ahune in the Slave Pens of Coilfang Reservoir during the Midsummer Fire Festival. They attack with frostbolts and melee hits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46887,
@@ -393,7 +386,7 @@ NS.RegisterNamedMob(25756, {
 -- === END: 25756 ===
 
 -- === ENTRY: 21127 ===
--- generated: 160073ea6795
+-- generated: d085f4ee200c
 NS.RegisterNamedMob(21127, {
     name = "Coilfang Tempest",
     subtitle = "Naga",
@@ -407,7 +400,6 @@ NS.RegisterNamedMob(21127, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Tempests are naga located in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15667,
@@ -433,7 +425,7 @@ NS.RegisterNamedMob(21127, {
 -- === END: 21127 ===
 
 -- === ENTRY: 21126 ===
--- generated: 6bb288f3d072
+-- generated: 4f9d59ff05c1
 NS.RegisterNamedMob(21126, {
     name = "Coilfang Scale-Healer",
     subtitle = "Naga · Coilfang tribe",
@@ -448,7 +440,6 @@ NS.RegisterNamedMob(21126, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Scale-Healers are naga located in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Power Word",
@@ -487,7 +478,7 @@ NS.RegisterNamedMob(21126, {
 -- === END: 21126 ===
 
 -- === ENTRY: 25755 ===
--- generated: e5d9d13d5cb7
+-- generated: 728ff9111e3d
 NS.RegisterNamedMob(25755, {
     name = "Ahunite Hailstone",
     subtitle = "Ice elemental",
@@ -500,7 +491,6 @@ NS.RegisterNamedMob(25755, {
         { "Location", "Slave Pens" },
     },
     summary = [=[Ahunite Hailstones are ice elementals summoned by Lord Ahune.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chilling Aura",
@@ -517,7 +507,7 @@ NS.RegisterNamedMob(25755, {
 -- === END: 25755 ===
 
 -- === ENTRY: 17959 ===
--- generated: 470454037229
+-- generated: bae4c0ea658e
 NS.RegisterNamedMob(17959, {
     name = "Coilfang Slavehandler",
     subtitle = "Naga",
@@ -533,7 +523,6 @@ NS.RegisterNamedMob(17959, {
     summary = [=[
         Coilfang Slavehandlers are naga located in the Slave Pens. They will ask for the aid of nearby Wastewalker Workers upon entering combat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -565,7 +554,7 @@ NS.RegisterNamedMob(17959, {
 -- === END: 17959 ===
 
 -- === ENTRY: 17941 ===
--- generated: d8d45deaccf4
+-- generated: 5c52bd74fa04
 NS.RegisterNamedMob(17941, {
     name = "Mennu the Betrayer",
     subtitle = "Broken · Lady Vashj",
@@ -582,7 +571,6 @@ NS.RegisterNamedMob(17941, {
     summary = [=[
         After betraying his kind to the naga under Lady Vashj's rule, Mennu the Betrayer and many fellow Broken subordinates now guard the Slave Pens in Coilfang Reservoir. It is likely that many of the Broken found in cages throughout Coilfang Reservoir are there because of Mennu's treachery. Mennu is an example of a Broken who has found a way to turn Illidan's reign of terror to their advantage, by betraying his fellow draenei he gained favor with his naga overlords. His betrayal has tainted his shaman training, and he now wields corrupted totems, which make him a formidable opponent for any group. He is the first of the three bosses in the Slave Pens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Bolt",
@@ -657,7 +645,7 @@ NS.RegisterNamedMob(17941, {
 -- === END: 17941 ===
 
 -- === ENTRY: 17960 ===
--- generated: 62462d57fc58
+-- generated: 72b0bf8aca21
 NS.RegisterNamedMob(17960, {
     name = "Coilfang Soothsayer",
     subtitle = "Naga · Coilfang tribe",
@@ -672,7 +660,6 @@ NS.RegisterNamedMob(17960, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Soothsayers are naga located in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15791,
@@ -763,7 +750,7 @@ NS.RegisterNamedMob(17961, {
 -- === END: 17961 ===
 
 -- === ENTRY: 21128 ===
--- generated: 1d5e635dc809
+-- generated: ba963cee0d44
 NS.RegisterNamedMob(21128, {
     name = "Coilfang Ray",
     subtitle = "Nether ray",
@@ -776,7 +763,6 @@ NS.RegisterNamedMob(21128, {
         { "Location", "Slave Pens" },
     },
     summary = [=[Coilfang Rays are nether rays located in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Terror",
@@ -801,7 +787,7 @@ NS.RegisterNamedMob(21128, {
 -- === END: 21128 ===
 
 -- === ENTRY: 17958 ===
--- generated: f7a16337d482
+-- generated: 2e10e21eefff
 NS.RegisterNamedMob(17958, {
     name = "Coilfang Defender",
     subtitle = "Naga · Coilfang tribe",
@@ -816,7 +802,6 @@ NS.RegisterNamedMob(17958, {
         { "Status", "Killable" },
     },
     summary = [=[Coilfang Defenders are naga located in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15655,
@@ -865,7 +850,7 @@ NS.RegisterNamedMob(17958, {
 -- === END: 17958 ===
 
 -- === ENTRY: 25757 ===
--- generated: 3f194fac6b19
+-- generated: 3395d4c2c07b
 NS.RegisterNamedMob(25757, {
     name = "Ahunite Frostwind",
     subtitle = "Air elemental",
@@ -878,7 +863,6 @@ NS.RegisterNamedMob(25757, {
         { "Location", "Slave Pens" },
     },
     summary = [=[Ahunite Frostwinds are air elementals summoned by Lord Ahune.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Shield",
@@ -897,7 +881,7 @@ NS.RegisterNamedMob(25757, {
 -- === END: 25757 ===
 
 -- === ENTRY: 17817 ===
--- generated: c82390507893
+-- generated: cc01e28f9099
 NS.RegisterNamedMob(17817, {
     name = "Greater Bogstrok",
     subtitle = "Lobstrok",
@@ -910,7 +894,6 @@ NS.RegisterNamedMob(17817, {
         { "Location", "Slave Pens" },
     },
     summary = [=[Greater Bogstrok are lobstrok found in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35760,
@@ -932,7 +915,7 @@ NS.RegisterNamedMob(17817, {
 -- === END: 17817 ===
 
 -- === ENTRY: 17964 ===
--- generated: 6b1b759093fe
+-- generated: cd37f596b115
 NS.RegisterNamedMob(17964, {
     name = "Wastewalker Worker",
     subtitle = "Broken · Wastewalker tribe",
@@ -946,7 +929,6 @@ NS.RegisterNamedMob(17964, {
         { "Location", "Slave Pens" },
     },
     summary = [=[Wastewalker Workers are Broken who assist Coilfang Slavehandlers in combat in the Slave Pens.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13738,
@@ -1015,7 +997,7 @@ NS.RegisterNamedMob(22421, {
 -- === END: 22421 ===
 
 -- === ENTRY: 17991 ===
--- generated: a094f65df3a6
+-- generated: 22a0f989f152
 NS.RegisterNamedMob(17991, {
     name = "Rokmar the Crackler",
     subtitle = "Lobstrok",
@@ -1031,7 +1013,6 @@ NS.RegisterNamedMob(17991, {
     summary = [=[
         Rokmar the Crackler, lord of the Zangarmarsh lobstrok resides in The Slave Pens. Somehow, Rokmar has grown to insane proportions for a lobstrok. The naga have somehow subjugated him into protecting their subterranean domain, or perhaps they have simply allowed him to remain and sate his notorious rage on intruders. If threatened, he will engage and kill any creature that does not belong in his domain by using his tearing claws and water blasting abilities.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grievous Wound",

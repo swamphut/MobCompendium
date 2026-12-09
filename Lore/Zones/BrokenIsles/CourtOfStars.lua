@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 108701 ===
--- generated: 67b831b8cdc0
+-- generated: 160aecccce50
 NS.RegisterNamedMob(108701, {
     name = "Ataxius",
     subtitle = "Arcane elemental",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(108701, {
     summary = [=[
         Ataxius is an arcane elemental located in Court of Stars. It is out of control arcane elemental, whom the nightborne had lost control over judging by the corpses of a Duskwatch Arcanist and Duskwatch Guard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215891,
@@ -52,7 +51,7 @@ NS.RegisterNamedMob(108701, {
 -- === END: 108701 ===
 
 -- === ENTRY: 104278 ===
--- generated: 0559d5d5ea9b
+-- generated: c9b76ea38415
 NS.RegisterNamedMob(104278, {
     name = "Felbound Enforcer",
     subtitle = "Man'ari eredar",
@@ -66,7 +65,6 @@ NS.RegisterNamedMob(104278, {
         { "Status", "Killable" },
     },
     summary = [=[Felbound Enforcers are man'ari eredar located in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Detonation",
@@ -92,7 +90,7 @@ NS.RegisterNamedMob(104278, {
 -- === END: 104278 ===
 
 -- === ENTRY: 104270 ===
--- generated: 5feef3d26e81
+-- generated: 54341a8cd074
 NS.RegisterNamedMob(104270, {
     name = "Guardian Construct",
     subtitle = "Nightborne construct · Suramar",
@@ -109,7 +107,6 @@ NS.RegisterNamedMob(104270, {
     summary = [=[
         Guardian Constructs are Nightborne constructs located in the Moonlit Landing and Gilded Market in the Court of Stars.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209495,
@@ -153,7 +150,7 @@ NS.RegisterNamedMob(104270, {
 -- === END: 104270 ===
 
 -- === ENTRY: talixae_flamewreath ===
--- generated: 8830719e15e6
+-- generated: 6830a241d2af
 NS.RegisterNamedMob("talixae_flamewreath", {
     name = "Talixae Flamewreath",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -172,7 +169,6 @@ NS.RegisterNamedMob("talixae_flamewreath", {
 
         During the Battle for the Broken Shore, Talixae was summoned by alternate Gul'dan in front of the Tomb of Sargeras.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Infernal Eruption",
@@ -354,7 +350,7 @@ NS.RegisterNamedMob(104274, {
 -- === END: 104274 ===
 
 -- === ENTRY: 108151 ===
--- generated: 55f03e25b434
+-- generated: c8a62e3c7403
 NS.RegisterNamedMob(108151, {
     name = "Gerenth the Vile",
     subtitle = "Nathrezim · Burning Legion",
@@ -369,7 +365,6 @@ NS.RegisterNamedMob(108151, {
         { "Status", "Killable" },
     },
     summary = [=[Gerenth the Vile is a nathrezim located at The Jeweled Estate in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214688,
@@ -399,7 +394,7 @@ NS.RegisterNamedMob(108151, {
 -- === END: 108151 ===
 
 -- === ENTRY: 104215 ===
--- generated: ce87b33f44fa
+-- generated: c692724d8af5
 NS.RegisterNamedMob(104215, {
     name = "Patrol Captain Gerdo",
     subtitle = "Nightborne · Duskwatch",
@@ -414,7 +409,6 @@ NS.RegisterNamedMob(104215, {
         { "Status", "Killable" },
     },
     summary = [=[Patrol Captain Gerdo is the first boss in Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Resonant Slash",
@@ -521,7 +515,7 @@ NS.RegisterNamedMob(104215, {
 -- === END: 104215 ===
 
 -- === ENTRY: 107073 ===
--- generated: 34cb4b9a6fe0
+-- generated: 0eeaa1ee0654
 NS.RegisterNamedMob(107073, {
     name = "Duskwatch Reinforcement",
     subtitle = "Nightborne · Duskwatch",
@@ -536,7 +530,6 @@ NS.RegisterNamedMob(107073, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Reinforcements are nightborne located in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212773,
@@ -570,7 +563,7 @@ NS.RegisterNamedMob(104275, {
 -- === END: 104275 ===
 
 -- === ENTRY: 104246 ===
--- generated: 383edf4d015c
+-- generated: f75094309b46
 NS.RegisterNamedMob(104246, {
     name = "Duskwatch Guard",
     subtitle = "Nightborne · Duskwatch",
@@ -588,7 +581,6 @@ NS.RegisterNamedMob(104246, {
     summary = [=[
         Duskwatch Guards are nightborne located in the Moonlit Landing and Gilded Market in the Court of Stars. Some are accompanied by Mana Sabers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209033,
@@ -609,7 +601,7 @@ NS.RegisterNamedMob(104246, {
 -- === END: 104246 ===
 
 -- === ENTRY: 112668 ===
--- generated: c22a4c83e447
+-- generated: 22a29f4eb219
 NS.RegisterNamedMob(112668, {
     name = "Infernal Imp",
     subtitle = "Imp · Burning Legion",
@@ -624,7 +616,6 @@ NS.RegisterNamedMob(112668, {
         { "Status", "Killable" },
     },
     summary = [=[Infernal Imps are imps located in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224375,
@@ -665,7 +656,7 @@ NS.RegisterNamedMob(104273, {
 -- === END: 104273 ===
 
 -- === ENTRY: 104247 ===
--- generated: 9dd8f76e9057
+-- generated: ba86c1741b79
 NS.RegisterNamedMob(104247, {
     name = "Duskwatch Arcanist",
     subtitle = "Nightborne · Duskwatch",
@@ -680,7 +671,6 @@ NS.RegisterNamedMob(104247, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Arcanists are nightborne located in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209410,
@@ -705,7 +695,7 @@ NS.RegisterNamedMob(104247, {
 -- === END: 104247 ===
 
 -- === ENTRY: 105705 ===
--- generated: 5cb6bb906573
+-- generated: 3564663e04bb
 NS.RegisterNamedMob(105705, {
     name = "Bound Energy",
     subtitle = "Arcane elemental",
@@ -719,7 +709,6 @@ NS.RegisterNamedMob(105705, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Energies are arcane elementals located in the Gilded Market in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212031,
@@ -735,7 +724,7 @@ NS.RegisterNamedMob(105705, {
 -- === END: 105705 ===
 
 -- === ENTRY: 104277 ===
--- generated: 6ac94e04b2cf
+-- generated: 07a72f15ab87
 NS.RegisterNamedMob(104277, {
     name = "Legion Hound (Court of Stars)",
     subtitle = "Felstalker · Burning Legion",
@@ -750,7 +739,6 @@ NS.RegisterNamedMob(104277, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Hounds are felstalkers located in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211384,
@@ -776,7 +764,7 @@ NS.RegisterNamedMob(104277, {
 -- === END: 104277 ===
 
 -- === ENTRY: 105704 ===
--- generated: 760f2bb5e647
+-- generated: 4da4ee842e3c
 NS.RegisterNamedMob(105704, {
     name = "Arcane Manifestation",
     subtitle = "Arcane elemental",
@@ -790,7 +778,6 @@ NS.RegisterNamedMob(105704, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Manifestations are arcane elementals found in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209485,
@@ -806,7 +793,7 @@ NS.RegisterNamedMob(105704, {
 -- === END: 105704 ===
 
 -- === ENTRY: 105699 ===
--- generated: 6221c9a31ce5
+-- generated: 65cefd51c1a7
 NS.RegisterNamedMob(105699, {
     name = "Mana Saber (Court of Stars)",
     subtitle = "Manasaber",
@@ -822,7 +809,6 @@ NS.RegisterNamedMob(105699, {
     summary = [=[
         Mana Sabers are manasabers located in the Moonlit Landing and Gilded Market in the Court of Stars. They are accompanying Duskwatch Guards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209516,
@@ -838,7 +824,7 @@ NS.RegisterNamedMob(105699, {
 -- === END: 105699 ===
 
 -- === ENTRY: 104918 ===
--- generated: d4db12248b3c
+-- generated: faef7d07a1f6
 NS.RegisterNamedMob(104918, {
     name = "Vigilant Duskwatch",
     subtitle = "Nightborne · Duskwatch",
@@ -853,7 +839,6 @@ NS.RegisterNamedMob(104918, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Duskwatchs are nightborne located in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215204,
@@ -867,7 +852,7 @@ NS.RegisterNamedMob(104918, {
 -- === END: 104918 ===
 
 -- === ENTRY: 108740 ===
--- generated: 7e42c0461996
+-- generated: d738534fd8d4
 NS.RegisterNamedMob(108740, {
     name = "Velimar",
     subtitle = "Void hound · Burning Legion",
@@ -882,7 +867,6 @@ NS.RegisterNamedMob(108740, {
         { "Status", "Killable" },
     },
     summary = [=[Velimar is an elite void hound located at the Jeweled Estate in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216000,
@@ -916,7 +900,7 @@ NS.RegisterNamedMob(108740, {
 -- === END: 108740 ===
 
 -- === ENTRY: advisor_melandrus ===
--- generated: fe1da809f8c9
+-- generated: 1e54ee23a889
 NS.RegisterNamedMob("advisor_melandrus", {
     name = "Advisor Melandrus",
     subtitle = "Nightborne · Burning Legion",
@@ -933,7 +917,6 @@ NS.RegisterNamedMob("advisor_melandrus", {
     summary = [=[
         Advisor Melandrus, First Blade of Grand Magistrix Elisande, is a high-ranking nightborne and the final boss of the Court of Stars. He was the one responsible for betraying First Arcanist Thalyssra when she attempted to prevent Elisande from allying with Burning Legion, leading to Thalyssra's exile and transformation into a nightfallen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade Surge",
@@ -1073,7 +1056,7 @@ NS.RegisterNamedMob("advisor_melandrus", {
 -- === END: advisor_melandrus ===
 
 -- === ENTRY: 108796 ===
--- generated: 52f6b79af924
+-- generated: 1afdf748fb9d
 NS.RegisterNamedMob(108796, {
     name = "Arcanist Malrodi",
     subtitle = "Nightborne · Suramar",
@@ -1090,7 +1073,6 @@ NS.RegisterNamedMob(108796, {
     summary = [=[
         Arcanist Malrodi is a nightborne found at The Gilded Market in the Court of Stars while the world quest Court of Stars: The Deceitful Student is available. Once a student of First Arcanist Thalyssra, Malrodi betrayed her former mistress. She was later assassinated by agents of Thalyssra.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216110,
@@ -1115,7 +1097,7 @@ NS.RegisterNamedMob(108796, {
 -- === END: 108796 ===
 
 -- === ENTRY: 105715 ===
--- generated: b693786f9e22
+-- generated: 78605d51f7c6
 NS.RegisterNamedMob(105715, {
     name = "Watchful Inquisitor",
     subtitle = "Inquisitor · Burning Legion",
@@ -1130,7 +1112,6 @@ NS.RegisterNamedMob(105715, {
         { "Status", "Killable" },
     },
     summary = [=[Watchful Inquisitors are inquisitors located in Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eye Storm",
@@ -1149,7 +1130,7 @@ NS.RegisterNamedMob(105715, {
 -- === END: 105715 ===
 
 -- === ENTRY: 105703 ===
--- generated: 0770093e71c4
+-- generated: 68a2ec57f728
 NS.RegisterNamedMob(105703, {
     name = "Mana Wyrm (Court of Stars)",
     subtitle = "Mana wyrm",
@@ -1163,7 +1144,6 @@ NS.RegisterNamedMob(105703, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Wyrms are mana wyrms located in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209477,
@@ -1177,7 +1157,7 @@ NS.RegisterNamedMob(105703, {
 -- === END: 105703 ===
 
 -- === ENTRY: 104300 ===
--- generated: 021e5c8f34a8
+-- generated: d7afc41a2aa6
 NS.RegisterNamedMob(104300, {
     name = "Shadow Mistress",
     subtitle = "Sayaad · Burning Legion",
@@ -1192,7 +1172,6 @@ NS.RegisterNamedMob(104300, {
         { "Status", "Killable" },
     },
     summary = [=[Shadow Mistresses are sayaad found in the Court of Stars.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211470,

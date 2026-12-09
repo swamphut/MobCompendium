@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 131819 ===
--- generated: 578fca008277
+-- generated: 5ef4a89395be
 NS.RegisterNamedMob(131819, {
     name = "Coven Diviner",
     subtitle = "Witch · Heartsbane Coven",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(131819, {
         { "Status", "Killable" },
     },
     summary = [=[Coven Diviners are witches located in the Cellar in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264387,
@@ -65,7 +64,7 @@ NS.RegisterNamedMob(131819, {
 -- === END: 131819 ===
 
 -- === ENTRY: 135552 ===
--- generated: 029f95c2bb86
+-- generated: 0fb8257b72be
 NS.RegisterNamedMob(135552, {
     name = "Deathtouched Slaver",
     subtitle = "Drust",
@@ -81,7 +80,6 @@ NS.RegisterNamedMob(135552, {
     summary = [=[
         Deathtouched Slavers are Drust located in the Rupture in Waycrest Manor as part of the Gorak Tul encounter. They can't be killed in normal manners. In order to kill them, one needs to be burned with alchemical fire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273658,
@@ -109,7 +107,7 @@ NS.RegisterNamedMob(135552, {
 -- === END: 135552 ===
 
 -- === ENTRY: 134112 ===
--- generated: 27d924943e38
+-- generated: 4afa92dbd028
 NS.RegisterNamedMob(134112, {
     name = "Matron Christiane",
     subtitle = "Matron",
@@ -123,7 +121,6 @@ NS.RegisterNamedMob(134112, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Christiane is a matron located in the Catacombs in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265877,
@@ -176,7 +173,7 @@ NS.RegisterNamedMob(134112, {
 -- === END: 134112 ===
 
 -- === ENTRY: 131821 ===
--- generated: cb2b22e7ab66
+-- generated: cf33681deaea
 NS.RegisterNamedMob(131821, {
     name = "Faceless Maiden",
     subtitle = "Human",
@@ -190,7 +187,6 @@ NS.RegisterNamedMob(131821, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Maidens are humans located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264407,
@@ -213,7 +209,7 @@ NS.RegisterNamedMob(131821, {
 -- === END: 131821 ===
 
 -- === ENTRY: 135052 ===
--- generated: b3b02f310e18
+-- generated: 3275841c2511
 NS.RegisterNamedMob(135052, {
     name = "Blight Toad",
     subtitle = "Toad",
@@ -227,7 +223,6 @@ NS.RegisterNamedMob(135052, {
         { "Status", "Killable" },
     },
     summary = [=[Blight Toads are toads located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265364,
@@ -246,7 +241,7 @@ NS.RegisterNamedMob(135052, {
 -- === END: 135052 ===
 
 -- === ENTRY: 136945 ===
--- generated: a60d0e6f8bd3
+-- generated: 8fa9b2062421
 NS.RegisterNamedMob(136945, {
     name = "Corvus (Waycrest Manor)",
     subtitle = "Raven",
@@ -260,7 +255,6 @@ NS.RegisterNamedMob(136945, {
         { "Status", "Killable" },
     },
     summary = [=[Corvus is a raven located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278672,
@@ -316,7 +310,7 @@ NS.RegisterNamedMob(131825, {
 -- === END: 131825 ===
 
 -- === ENTRY: 131666 ===
--- generated: 932611a35833
+-- generated: 6f9bd77eeed3
 NS.RegisterNamedMob(131666, {
     name = "Coven Thornshaper",
     subtitle = "Witch · Heartsbane Coven",
@@ -331,7 +325,6 @@ NS.RegisterNamedMob(131666, {
         { "Status", "Killable" },
     },
     summary = [=[Coven Thornshapers are witches located in the Grand Foyer in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278474,
@@ -386,7 +379,7 @@ NS.RegisterNamedMob(131666, {
 -- === END: 131666 ===
 
 -- === ENTRY: 131586 ===
--- generated: 20cc46773d77
+-- generated: 2925037cc068
 NS.RegisterNamedMob(131586, {
     name = "Banquet Steward",
     subtitle = "Human",
@@ -400,7 +393,6 @@ NS.RegisterNamedMob(131586, {
         { "Status", "Killable" },
     },
     summary = [=[Banquet Stewards are humans located in the Banquet Hall in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265407,
@@ -419,7 +411,7 @@ NS.RegisterNamedMob(131586, {
 -- === END: 131586 ===
 
 -- === ENTRY: 135329 ===
--- generated: a911070f147e
+-- generated: 9b722fa42163
 NS.RegisterNamedMob(135329, {
     name = "Matron Bryndle",
     subtitle = "Matron",
@@ -433,7 +425,6 @@ NS.RegisterNamedMob(135329, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Bryndle is a matron located in the Grand Foyer in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265741,
@@ -474,7 +465,7 @@ NS.RegisterNamedMob(135329, {
 -- === END: 135329 ===
 
 -- === ENTRY: 135049 ===
--- generated: 28992f037ed4
+-- generated: dce18f4950e5
 NS.RegisterNamedMob(135049, {
     name = "Dreadwing Raven",
     subtitle = "Raven",
@@ -488,7 +479,6 @@ NS.RegisterNamedMob(135049, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadwing Ravens are ravens located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265346,
@@ -507,7 +497,7 @@ NS.RegisterNamedMob(135049, {
 -- === END: 135049 ===
 
 -- === ENTRY: 131587 ===
--- generated: 582fa5561ad4
+-- generated: 25b913d03d16
 NS.RegisterNamedMob(131587, {
     name = "Bewitched Captain",
     subtitle = "Human · Heartsbane Coven",
@@ -522,7 +512,6 @@ NS.RegisterNamedMob(131587, {
         { "Status", "Killable" },
     },
     summary = [=[Bewitched Captains are humans located in the Grand Foyer in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265371,
@@ -550,7 +539,7 @@ NS.RegisterNamedMob(131587, {
 -- === END: 131587 ===
 
 -- === ENTRY: 134024 ===
--- generated: 0752018923bf
+-- generated: ec76e8b6f3b4
 NS.RegisterNamedMob(134024, {
     name = "Devouring Maggot (Waycrest Manor)",
     subtitle = "Larva",
@@ -565,7 +554,6 @@ NS.RegisterNamedMob(134024, {
         { "Status", "Killable" },
     },
     summary = [=[Devouring Maggots are larvae located in the Hunting Lodge in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278444,
@@ -591,7 +579,7 @@ NS.RegisterNamedMob(134024, {
 -- === END: 134024 ===
 
 -- === ENTRY: 139269 ===
--- generated: 4bff285f4ce2
+-- generated: 45e03887a648
 NS.RegisterNamedMob(139269, {
     name = "Gloom Horror",
     subtitle = "Drust",
@@ -605,7 +593,6 @@ NS.RegisterNamedMob(139269, {
         { "Status", "Killable" },
     },
     summary = [=[Gloom Horrors are Drust located in the Catacombs in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273657,
@@ -626,7 +613,7 @@ NS.RegisterNamedMob(139269, {
 -- === END: 139269 ===
 
 -- === ENTRY: 131849 ===
--- generated: e130f78e0c27
+-- generated: 3a696eb9c76b
 NS.RegisterNamedMob(131849, {
     name = "Crazed Marksman",
     subtitle = "Human",
@@ -640,7 +627,6 @@ NS.RegisterNamedMob(131849, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Marksmen are humans located in the Hunting Lodge in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264510,
@@ -661,7 +647,7 @@ NS.RegisterNamedMob(131849, {
 -- === END: 131849 ===
 
 -- === ENTRY: 131585 ===
--- generated: 4e4144cb0ec0
+-- generated: e445eb834755
 NS.RegisterNamedMob(131585, {
     name = "Enthralled Guard",
     subtitle = "Human",
@@ -675,7 +661,6 @@ NS.RegisterNamedMob(131585, {
         { "Status", "Killable" },
     },
     summary = [=[Enthralled Guards are humans located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265371,
@@ -696,7 +681,7 @@ NS.RegisterNamedMob(131585, {
 -- === END: 131585 ===
 
 -- === ENTRY: 135365 ===
--- generated: 143a2a37267e
+-- generated: 48440a9f6a52
 NS.RegisterNamedMob(135365, {
     name = "Matron Alma",
     subtitle = "Matron",
@@ -710,7 +695,6 @@ NS.RegisterNamedMob(135365, {
         { "Status", "Killable" },
     },
     summary = [=[Matron Alma is a matron located in the Cellar in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265881,
@@ -759,7 +743,7 @@ NS.RegisterNamedMob(135365, {
 -- === END: 135365 ===
 
 -- === ENTRY: 136541 ===
--- generated: 576dc1469af3
+-- generated: d4efccd76ca3
 NS.RegisterNamedMob(136541, {
     name = "Bile Oozeling",
     subtitle = "Ooze",
@@ -773,7 +757,6 @@ NS.RegisterNamedMob(136541, {
         { "Status", "Killable" },
     },
     summary = [=[Bile Oozelings are oozelings summoned by Raal the Gluttonous in Banquet Hall in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268234,
@@ -787,7 +770,7 @@ NS.RegisterNamedMob(136541, {
 -- === END: 136541 ===
 
 -- === ENTRY: 131601 ===
--- generated: 0b62d091f4fc
+-- generated: 9a01015eba74
 NS.RegisterNamedMob(131601, {
     name = "Executive Chef Daniel",
     subtitle = "Human",
@@ -801,7 +784,6 @@ NS.RegisterNamedMob(131601, {
         { "Status", "Killable" },
     },
     summary = [=[Executive Chef Daniel is a human located in the Grand Foyer in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259938,
@@ -826,7 +808,7 @@ NS.RegisterNamedMob(131601, {
 -- === END: 131601 ===
 
 -- === ENTRY: 135234 ===
--- generated: 8dbfa984315a
+-- generated: 98f591f5851f
 NS.RegisterNamedMob(135234, {
     name = "Diseased Mastiff",
     subtitle = "Mastiff",
@@ -840,7 +822,6 @@ NS.RegisterNamedMob(135234, {
         { "Status", "Killable" },
     },
     summary = [=[Diseased Mastiffs are mastiffs located in the Hunting Lodge in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265642,
@@ -854,7 +835,7 @@ NS.RegisterNamedMob(135234, {
 -- === END: 135234 ===
 
 -- === ENTRY: 131611 ===
--- generated: 05b1ab2535e4
+-- generated: 869214bcc7bd
 NS.RegisterNamedMob(131611, {
     name = "Roast Chef Rhonda",
     subtitle = "Human",
@@ -868,7 +849,6 @@ NS.RegisterNamedMob(131611, {
         { "Status", "Killable" },
     },
     summary = [=[Roast Chef Rhonda is a human located in the Grand Foyer in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259866,
@@ -895,7 +875,7 @@ NS.RegisterNamedMob(131611, {
 -- === END: 131611 ===
 
 -- === ENTRY: 131617 ===
--- generated: b68a4e4fb9c4
+-- generated: 264463494efe
 NS.RegisterNamedMob(131617, {
     name = "Groundskeeper Lilith",
     subtitle = "Human",
@@ -911,7 +891,6 @@ NS.RegisterNamedMob(131617, {
     summary = [=[
         Groundskeeper Lilith is a human located in the Grand Foyer in Waycrest Manor. Characters with Herbalism can summon her by interacting with a Vile Pod.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259848,
@@ -939,7 +918,7 @@ NS.RegisterNamedMob(131617, {
 -- === END: 131617 ===
 
 -- === ENTRY: 135360 ===
--- generated: 949e849ac09d
+-- generated: c9fb9eba742a
 NS.RegisterNamedMob(135360, {
     name = "Heartsbane Triad",
     subtitle = "Witch · Heartsbane Coven",
@@ -956,7 +935,6 @@ NS.RegisterNamedMob(135360, {
     summary = [=[
         The Heartsbane Triad is the first boss of Waycrest Manor. It is composed of Sister Malady, Sister Solena, and Sister Briar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Focusing Iris",
@@ -1102,7 +1080,7 @@ NS.RegisterNamedMob(135360, {
 -- === END: 135360 ===
 
 -- === ENTRY: 131527 ===
--- generated: 9498ff1d320b
+-- generated: 6f6e14e7a266
 NS.RegisterNamedMob(131527, {
     name = "Lord and Lady Waycrest",
     subtitle = "Named Creature",
@@ -1114,7 +1092,6 @@ NS.RegisterNamedMob(131527, {
         { "Status", "Killable" },
     },
     summary = [=[Lord and Lady Waycrest are the fourth boss encounter of Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wracking Chord",
@@ -1221,7 +1198,7 @@ NS.RegisterNamedMob(131527, {
 -- === END: 131527 ===
 
 -- === ENTRY: 131818 ===
--- generated: 087b8d11bafa
+-- generated: c6a17ad4b9f4
 NS.RegisterNamedMob(131818, {
     name = "Marked Sister",
     subtitle = "Witch · Heartsbane Coven",
@@ -1236,7 +1213,6 @@ NS.RegisterNamedMob(131818, {
         { "Status", "Killable" },
     },
     summary = [=[Marked Sisters are witches located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264110,
@@ -1296,7 +1272,7 @@ NS.RegisterNamedMob(131823, {
 -- === END: 131823 ===
 
 -- === ENTRY: 131863 ===
--- generated: 0401a9ef0972
+-- generated: ad86f2b64cce
 NS.RegisterNamedMob(131863, {
     name = "Raal the Gluttonous",
     subtitle = "Beastman",
@@ -1310,7 +1286,6 @@ NS.RegisterNamedMob(131863, {
         { "Status", "Killable" },
     },
     summary = [=[Raal the Gluttonous is the third boss of Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consume All",
@@ -1405,7 +1380,7 @@ NS.RegisterNamedMob(131863, {
 -- === END: 131863 ===
 
 -- === ENTRY: 131615 ===
--- generated: 2f7fd4f76f70
+-- generated: 05afd9f33bb6
 NS.RegisterNamedMob(131615, {
     name = "Head Vintner Justin",
     subtitle = "Human",
@@ -1421,7 +1396,6 @@ NS.RegisterNamedMob(131615, {
     summary = [=[
         Head Vintner Justin is a human located in the Cellar in Waycrest Manor. Characters with Cooking can summon him by interacting with a Vinegared Wine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260431,
@@ -1451,7 +1425,7 @@ NS.RegisterNamedMob(131615, {
 -- === END: 131615 ===
 
 -- === ENTRY: 137830 ===
--- generated: e827244424c1
+-- generated: 80509220bdd9
 NS.RegisterNamedMob(137830, {
     name = "Pallid Gorger",
     subtitle = "Beastman",
@@ -1465,7 +1439,6 @@ NS.RegisterNamedMob(137830, {
         { "Status", "Killable" },
     },
     summary = [=[Pallid Gorgers are beastmen located in the Grand Foyer in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271175,
@@ -1488,7 +1461,7 @@ NS.RegisterNamedMob(137830, {
 -- === END: 137830 ===
 
 -- === ENTRY: 131853 ===
--- generated: 77259aee1c16
+-- generated: 2c8cbc3c7910
 NS.RegisterNamedMob(131853, {
     name = "Huntmaster Grath",
     subtitle = "Human",
@@ -1502,7 +1475,6 @@ NS.RegisterNamedMob(131853, {
         { "Status", "Killable" },
     },
     summary = [=[Huntmaster Grath is a human located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269048,
@@ -1531,7 +1503,7 @@ NS.RegisterNamedMob(131853, {
 -- === END: 131853 ===
 
 -- === ENTRY: 131669 ===
--- generated: 73a53821dab2
+-- generated: 5acf62b0969d
 NS.RegisterNamedMob(131669, {
     name = "Jagged Hound",
     subtitle = "Wicker beast",
@@ -1545,7 +1517,6 @@ NS.RegisterNamedMob(131669, {
         { "Status", "Killable" },
     },
     summary = [=[Jagged Hounds are wicker beasts located in the Grand Foyer in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264140,
@@ -1566,7 +1537,7 @@ NS.RegisterNamedMob(131669, {
 -- === END: 131669 ===
 
 -- === ENTRY: 135048 ===
--- generated: 632eed25cb91
+-- generated: c03596a40a53
 NS.RegisterNamedMob(135048, {
     name = "Gorestained Piglet",
     subtitle = "Pig",
@@ -1582,7 +1553,6 @@ NS.RegisterNamedMob(135048, {
     summary = [=[
         Gorestained Piglets are pigs located in the Hunting Lodge and the Banquet Hall in Waycrest Manor. Upon death, they turn into Drustvar Villagers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265337,
@@ -1596,7 +1566,7 @@ NS.RegisterNamedMob(135048, {
 -- === END: 135048 ===
 
 -- === ENTRY: 131619 ===
--- generated: b83e263bd480
+-- generated: 07d08e8bed3b
 NS.RegisterNamedMob(131619, {
     name = "Seamstress Johanna",
     subtitle = "Human",
@@ -1612,7 +1582,6 @@ NS.RegisterNamedMob(131619, {
     summary = [=[
         Seamstress Johanna is a human located in the Hunting Lodge in Waycrest Manor. To summon her, Cursed Loom needs to be interacted with by tailors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260293,
@@ -1639,7 +1608,7 @@ NS.RegisterNamedMob(131619, {
 -- === END: 131619 ===
 
 -- === ENTRY: 134041 ===
--- generated: 25d3c4b419f1
+-- generated: d3b9e74b1116
 NS.RegisterNamedMob(134041, {
     name = "Infected Peasant",
     subtitle = "Human",
@@ -1655,7 +1624,6 @@ NS.RegisterNamedMob(134041, {
     summary = [=[
         Infected Peasants are humans located in Waycrest Manor. Upon death, Devouring Maggots will burst from their corpse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266008,
@@ -1669,7 +1637,7 @@ NS.RegisterNamedMob(134041, {
 -- === END: 134041 ===
 
 -- === ENTRY: 131670 ===
--- generated: 340550f94d66
+-- generated: a631f7446fe2
 NS.RegisterNamedMob(131670, {
     name = "Heartsbane Vinetwister",
     subtitle = "Witch · Heartsbane Coven",
@@ -1685,7 +1653,6 @@ NS.RegisterNamedMob(131670, {
         { "Status", "Killable" },
     },
     summary = [=[Heartsbane Vinetwisters are witches located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263891,
@@ -1731,7 +1698,7 @@ NS.RegisterNamedMob(131670, {
 -- === END: 131670 ===
 
 -- === ENTRY: 131677 ===
--- generated: 328d2fa4a93a
+-- generated: 813e88677172
 NS.RegisterNamedMob(131677, {
     name = "Heartsbane Runeweaver",
     subtitle = "Witch · Heartsbane Coven",
@@ -1747,7 +1714,6 @@ NS.RegisterNamedMob(131677, {
         { "Status", "Killable" },
     },
     summary = [=[Heartsbane Runeweavers are witches located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263943,
@@ -1793,7 +1759,7 @@ NS.RegisterNamedMob(131677, {
 -- === END: 131677 ===
 
 -- === ENTRY: 131812 ===
--- generated: 15985a7dc33d
+-- generated: 33621365119f
 NS.RegisterNamedMob(131812, {
     name = "Heartsbane Soulcharmer",
     subtitle = "Witch · Heartsbane Coven",
@@ -1808,7 +1774,6 @@ NS.RegisterNamedMob(131812, {
         { "Status", "Killable" },
     },
     summary = [=[Heartsbane Soulcharmers are witches located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264024,
@@ -1852,7 +1817,7 @@ NS.RegisterNamedMob(131812, {
 -- === END: 131812 ===
 
 -- === ENTRY: 131850 ===
--- generated: 69ea8b2339c2
+-- generated: 2b48ee31f9c2
 NS.RegisterNamedMob(131850, {
     name = "Maddened Survivalist",
     subtitle = "Human",
@@ -1866,7 +1831,6 @@ NS.RegisterNamedMob(131850, {
         { "Status", "Killable" },
     },
     summary = [=[Maddened Survivalists are humans located in the Hunting Lodge in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278463,
@@ -1896,7 +1860,7 @@ NS.RegisterNamedMob(131850, {
 -- === END: 131850 ===
 
 -- === ENTRY: 131847 ===
--- generated: 265cf88a46a1
+-- generated: 0951f867b741
 NS.RegisterNamedMob(131847, {
     name = "Waycrest Reveler",
     subtitle = "Human",
@@ -1910,7 +1874,6 @@ NS.RegisterNamedMob(131847, {
         { "Status", "Killable" },
     },
     summary = [=[Waycrest Revelers are humans located in the Banquet Hall in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265410,
@@ -1924,7 +1887,7 @@ NS.RegisterNamedMob(131847, {
 -- === END: 131847 ===
 
 -- === ENTRY: 131731 ===
--- generated: 4420a9bd3c07
+-- generated: 7f87264676f3
 NS.RegisterNamedMob(131731, {
     name = "Sown Lasher",
     subtitle = "Lasher",
@@ -1938,7 +1901,6 @@ NS.RegisterNamedMob(131731, {
         { "Status", "Killable" },
     },
     summary = [=[Sown Lashers are lashers summoned by Groundskeeper Lilith in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272566,
@@ -1952,7 +1914,7 @@ NS.RegisterNamedMob(131731, {
 -- === END: 131731 ===
 
 -- === ENTRY: 135474 ===
--- generated: a5d423388560
+-- generated: 76938ac71922
 NS.RegisterNamedMob(135474, {
     name = "Thistle Acolyte",
     subtitle = "Human · Heartsbane Coven",
@@ -1968,7 +1930,6 @@ NS.RegisterNamedMob(135474, {
         { "Status", "Killable" },
     },
     summary = [=[Thistle Acolytes are humans located in the Grand Foyer in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278504,
@@ -2026,7 +1987,7 @@ NS.RegisterNamedMob(135474, {
 -- === END: 135474 ===
 
 -- === ENTRY: 131667 ===
--- generated: b9ce4e6e5ba6
+-- generated: 9c6dbd5ae83b
 NS.RegisterNamedMob(131667, {
     name = "Soulbound Goliath",
     subtitle = "Wicker behemoth · Heartsbane Coven",
@@ -2041,7 +2002,6 @@ NS.RegisterNamedMob(131667, {
         { "Status", "Killable" },
     },
     summary = [=[Soulbound Goliath is the second boss of Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Harvest",
@@ -2144,7 +2104,7 @@ NS.RegisterNamedMob(131667, {
 -- === END: 131667 ===
 
 -- === ENTRY: 131858 ===
--- generated: 07cd4e1a834e
+-- generated: 8a04ffbe198a
 NS.RegisterNamedMob(131858, {
     name = "Thornguard",
     subtitle = "Wicker man",
@@ -2158,7 +2118,6 @@ NS.RegisterNamedMob(131858, {
         { "Status", "Killable" },
     },
     summary = [=[Thornguards are wicker men located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257260,
@@ -2186,7 +2145,7 @@ NS.RegisterNamedMob(131858, {
 -- === END: 131858 ===
 
 -- === ENTRY: 134115 ===
--- generated: 0062fd9d9810
+-- generated: 89a809f278c1
 NS.RegisterNamedMob(134115, {
     name = "Sacrificial Acolyte",
     subtitle = "Human",
@@ -2200,7 +2159,6 @@ NS.RegisterNamedMob(134115, {
         { "Status", "Killable" },
     },
     summary = [=[Sacrificial Acolytes are humans summoned by Matron Christiane in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263469,
@@ -2310,7 +2268,7 @@ NS.RegisterNamedMob(144324, {
 -- === END: 144324 ===
 
 -- === ENTRY: 131595 ===
--- generated: 7eb406dc08a4
+-- generated: 6972e722addd
 NS.RegisterNamedMob(131595, {
     name = "Governess Tabitha",
     subtitle = "Human",
@@ -2326,7 +2284,6 @@ NS.RegisterNamedMob(131595, {
     summary = [=[
         Governess Tabitha is a human located in the Grand Foyer in Waycrest Manor. Characters with Inscription need to interact with the Ancient Tome in order to summon her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 260004,
@@ -2363,7 +2320,7 @@ NS.RegisterNamedMob(131595, {
 -- === END: 131595 ===
 
 -- === ENTRY: 131607 ===
--- generated: ace85ccab583
+-- generated: 0617d626f34a
 NS.RegisterNamedMob(131607, {
     name = "Sauciere Samuel",
     subtitle = "Human",
@@ -2377,7 +2334,6 @@ NS.RegisterNamedMob(131607, {
         { "Status", "Killable" },
     },
     summary = [=[Sauciere Samuel is a human located in the Grand Foyer in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259903,
@@ -2414,7 +2370,7 @@ NS.RegisterNamedMob(136330, {
 -- === END: 136330 ===
 
 -- === ENTRY: 131685 ===
--- generated: bdc6ff9edcf9
+-- generated: 34265fd7d0c1
 NS.RegisterNamedMob(131685, {
     name = "Runic Disciple",
     subtitle = "Human · Heartsbane Coven",
@@ -2430,7 +2386,6 @@ NS.RegisterNamedMob(131685, {
         { "Status", "Killable" },
     },
     summary = [=[Runic Disciples are humans located in Waycrest Manor.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278504,
@@ -2475,7 +2430,7 @@ NS.RegisterNamedMob(131685, {
 -- === END: 131685 ===
 
 -- === ENTRY: 135240 ===
--- generated: 1011321c035f
+-- generated: 1572913b0939
 NS.RegisterNamedMob(135240, {
     name = "Soul Essence",
     subtitle = "Named Creature",
@@ -2487,7 +2442,6 @@ NS.RegisterNamedMob(135240, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Essences are located in Waycrest Manor. They assault Beguiled Villagers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267824,

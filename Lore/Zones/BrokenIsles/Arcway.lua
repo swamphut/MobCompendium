@@ -28,7 +28,7 @@ NS.RegisterNamedMob("eredar_chaosbringer", {
 -- === END: eredar_chaosbringer ===
 
 -- === ENTRY: 105876 ===
--- generated: 08810462cb9a
+-- generated: 4c6393ebb16c
 NS.RegisterNamedMob(105876, {
     name = "Enchanted Broodling",
     subtitle = "Spider",
@@ -42,7 +42,6 @@ NS.RegisterNamedMob(105876, {
         { "Status", "Killable" },
     },
     summary = [=[Enchanted Broodlings are spiders located in Nal'tira's Lair in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211501,
@@ -56,7 +55,7 @@ NS.RegisterNamedMob(105876, {
 -- === END: 105876 ===
 
 -- === ENTRY: 113191 ===
--- generated: ebf95cb22d8b
+-- generated: c26ef6d35502
 NS.RegisterNamedMob(113191, {
     name = "Duskwatch Archivist",
     subtitle = "Nightborne · Duskwatch",
@@ -71,7 +70,6 @@ NS.RegisterNamedMob(113191, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Archivists are nightborne located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -94,7 +92,7 @@ NS.RegisterNamedMob(113191, {
 -- === END: 113191 ===
 
 -- === ENTRY: 113166 ===
--- generated: 9e773b0ffd09
+-- generated: f07db0e7d143
 NS.RegisterNamedMob(113166, {
     name = "Duskwatch Arcblade",
     subtitle = "Nightborne · Duskwatch",
@@ -111,7 +109,6 @@ NS.RegisterNamedMob(113166, {
     summary = [=[
         Duskwatch Arcblades are nightborne located at the Nightflow Conduit and Forgotten Library in the Arcway.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -152,7 +149,7 @@ NS.RegisterNamedMob(113166, {
 -- === END: 113166 ===
 
 -- === ENTRY: 106546 ===
--- generated: 1050ea8cca7f
+-- generated: c4c4cb2b8a22
 NS.RegisterNamedMob(106546, {
     name = "Astral Spark",
     subtitle = "Spark · Suramar",
@@ -166,7 +163,6 @@ NS.RegisterNamedMob(106546, {
         { "Location", "Arcway" },
     },
     summary = [=[Astral Sparks are sparks located in Arcway, summoned by Arcane Anomalies.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Destructive Wake",
@@ -179,7 +175,7 @@ NS.RegisterNamedMob(106546, {
 -- === END: 106546 ===
 
 -- === ENTRY: 106757 ===
--- generated: 1c432e58f720
+-- generated: c8fe9bf70bb4
 NS.RegisterNamedMob(106757, {
     name = "Eye of the Beast (guardian eye)",
     subtitle = "Guardian eye · Burning Legion",
@@ -194,7 +190,6 @@ NS.RegisterNamedMob(106757, {
         { "Status", "Killable" },
     },
     summary = [=[Eyes of the Beast are guardian eyes summoned by Dreadborne Seers in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Optic Blast",
@@ -251,7 +246,7 @@ NS.RegisterNamedMob("felguard_destroyer_legion", {
 -- === END: felguard_destroyer_legion ===
 
 -- === ENTRY: 105651 ===
--- generated: 7afffd895b5d
+-- generated: b0bc6e177a45
 NS.RegisterNamedMob(105651, {
     name = "Dreadborne Seer",
     subtitle = "Inquisitor · Burning Legion",
@@ -266,7 +261,6 @@ NS.RegisterNamedMob(105651, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadborne Seers are inquisitors located in the halls of the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211775,
@@ -309,7 +303,7 @@ NS.RegisterNamedMob(98779, {
 -- === END: 98779 ===
 
 -- === ENTRY: 113172 ===
--- generated: a1846e33f3fe
+-- generated: c935c75a0b18
 NS.RegisterNamedMob(113172, {
     name = "Duskwatch Rune Scribe",
     subtitle = "Nightborne · Duskwatch",
@@ -324,7 +318,6 @@ NS.RegisterNamedMob(113172, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Rune Scribes are nightborne located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -352,7 +345,7 @@ NS.RegisterNamedMob(113172, {
 -- === END: 113172 ===
 
 -- === ENTRY: 98776 ===
--- generated: 80ea28059368
+-- generated: 1d95c0d6bd60
 NS.RegisterNamedMob(98776, {
     name = "Felswarm Imp",
     subtitle = "Imp",
@@ -365,7 +358,6 @@ NS.RegisterNamedMob(98776, {
         { "Location", "Arcway" },
     },
     summary = [=[Felswarm Imps are imps located in Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211769,
@@ -379,7 +371,7 @@ NS.RegisterNamedMob(98776, {
 -- === END: 98776 ===
 
 -- === ENTRY: 113168 ===
--- generated: 5138f3b3b822
+-- generated: f54d8ed6758e
 NS.RegisterNamedMob(113168, {
     name = "Duskwatch Ley-Warden",
     subtitle = "Nightborne · Duskwatch",
@@ -394,7 +386,6 @@ NS.RegisterNamedMob(113168, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Ley-Wardens are nightborne located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224738,
@@ -421,7 +412,7 @@ NS.RegisterNamedMob(113168, {
 -- === END: 113168 ===
 
 -- === ENTRY: dread_felbat ===
--- generated: b0b69467f7a2
+-- generated: facfa6cd8085
 NS.RegisterNamedMob("dread_felbat", {
     name = "Dread Felbat",
     subtitle = "Felbat · Burning Legion",
@@ -438,7 +429,6 @@ NS.RegisterNamedMob("dread_felbat", {
     summary = [=[
         Dread Felbats can be found in the Arcway dungeon as well as in the Assault on Broken Shore scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183275,
@@ -469,7 +459,7 @@ NS.RegisterNamedMob("dread_felbat", {
 -- === END: dread_felbat ===
 
 -- === ENTRY: 98205 ===
--- generated: b765a50cc195
+-- generated: 2777deeada78
 NS.RegisterNamedMob(98205, {
     name = "Corstilax",
     subtitle = "Nightborne construct",
@@ -483,7 +473,6 @@ NS.RegisterNamedMob(98205, {
         { "Status", "Killable" },
     },
     summary = [=[Corstilax is a boss located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Quarantine",
@@ -556,7 +545,7 @@ NS.RegisterNamedMob(98205, {
 -- === END: 98205 ===
 
 -- === ENTRY: 113699 ===
--- generated: 7974a0f9b9e4
+-- generated: 26b195ae7d87
 NS.RegisterNamedMob(113699, {
     name = "Forgotten Spirit",
     subtitle = "Banshee",
@@ -570,7 +559,6 @@ NS.RegisterNamedMob(113699, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Spirits are banshees located throughout the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226269,
@@ -586,7 +574,7 @@ NS.RegisterNamedMob(113699, {
 -- === END: 113699 ===
 
 -- === ENTRY: 98756 ===
--- generated: d29ae95f4af8
+-- generated: 30bc428af63d
 NS.RegisterNamedMob(98756, {
     name = "Arcane Anomaly (Arcway)",
     subtitle = "Arcane elemental",
@@ -600,7 +588,6 @@ NS.RegisterNamedMob(98756, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Anomalies are arcane elementals located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Reconstitution",
@@ -621,7 +608,7 @@ NS.RegisterNamedMob(98756, {
 -- === END: 98756 ===
 
 -- === ENTRY: 98728 ===
--- generated: b1f4e0dcee3c
+-- generated: 0382128adaa7
 NS.RegisterNamedMob(98728, {
     name = "Acidic Bile",
     subtitle = "Ooze",
@@ -635,7 +622,6 @@ NS.RegisterNamedMob(98728, {
         { "Status", "Killable" },
     },
     summary = [=[Acidic Biles are oozes located in the Grand Hall in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202223,
@@ -678,7 +664,7 @@ NS.RegisterNamedMob(102849, {
 -- === END: 102849 ===
 
 -- === ENTRY: 113585 ===
--- generated: c4360578c0de
+-- generated: 6a38096e9a9a
 NS.RegisterNamedMob(113585, {
     name = "Arcway Reclaimer",
     subtitle = "Nightborne construct",
@@ -694,7 +680,6 @@ NS.RegisterNamedMob(113585, {
     summary = [=[
         Arcway Reclaimers are nightborne constructs found at the Nightflow Conduit in the Arcway during All In.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 174464,
@@ -738,7 +723,7 @@ NS.RegisterNamedMob(113178, {
 -- === END: 113178 ===
 
 -- === ENTRY: 98425 ===
--- generated: 4cc3e870c263
+-- generated: 11c47d594e9a
 NS.RegisterNamedMob(98425, {
     name = "Unstable Amalgamation",
     subtitle = "Ooze",
@@ -754,7 +739,6 @@ NS.RegisterNamedMob(98425, {
     summary = [=[
         Unstable Amalgamations are oozes located in the Grand Hall in the Arcway. When killed, they will split into four Unstable Oozes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193938,
@@ -777,7 +761,7 @@ NS.RegisterNamedMob(98425, {
 -- === END: 98425 ===
 
 -- === ENTRY: 111057 ===
--- generated: 685534864ccb
+-- generated: e0d5e0c6119b
 NS.RegisterNamedMob(111057, {
     name = "The Rat King",
     subtitle = "Undead",
@@ -791,7 +775,6 @@ NS.RegisterNamedMob(111057, {
         { "Status", "Killable" },
     },
     summary = [=[The Rat King is an undead located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221401,
@@ -851,7 +834,7 @@ NS.RegisterNamedMob(111021, {
 -- === END: 111021 ===
 
 -- === ENTRY: 106059 ===
--- generated: f6386af864ee
+-- generated: 72ae33485e31
 NS.RegisterNamedMob(106059, {
     name = "Warp Shade",
     subtitle = "Arcane elemental",
@@ -865,7 +848,6 @@ NS.RegisterNamedMob(106059, {
         { "Status", "Killable" },
     },
     summary = [=[Warp Shades are arcane elementals located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Reconstitution",
@@ -886,7 +868,7 @@ NS.RegisterNamedMob(106059, {
 -- === END: 106059 ===
 
 -- === ENTRY: 98759 ===
--- generated: c5d99a71a3d8
+-- generated: af964c64449c
 NS.RegisterNamedMob(98759, {
     name = "Vicious Manafang",
     subtitle = "Spider",
@@ -901,7 +883,6 @@ NS.RegisterNamedMob(98759, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Manafangs are spiders located in Nal'tira's Lair in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224425,
@@ -917,7 +898,7 @@ NS.RegisterNamedMob(98759, {
 -- === END: 98759 ===
 
 -- === ENTRY: 98426 ===
--- generated: da84d9ff7d25
+-- generated: 3de53a56294b
 NS.RegisterNamedMob(98426, {
     name = "Unstable Ooze",
     subtitle = "Ooze",
@@ -933,7 +914,6 @@ NS.RegisterNamedMob(98426, {
     summary = [=[
         Unstable Oozes are oozes located in the Grand Hall in the Arcway. They are formed when an Unstable Amalgamation is killed. When killed they themselves split into four Unstable Oozelings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 193938,
@@ -949,7 +929,7 @@ NS.RegisterNamedMob(98426, {
 -- === END: 98426 ===
 
 -- === ENTRY: 105915 ===
--- generated: 3d06ca023da5
+-- generated: f2b298820f58
 NS.RegisterNamedMob(105915, {
     name = "Nightborne Reclaimer",
     subtitle = "Nightborne · Suramar",
@@ -964,7 +944,6 @@ NS.RegisterNamedMob(105915, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Reclaimers are nightborne located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -983,7 +962,7 @@ NS.RegisterNamedMob(105915, {
 -- === END: 105915 ===
 
 -- === ENTRY: 103130 ===
--- generated: c250fae0f933
+-- generated: 65e9763bedbe
 NS.RegisterNamedMob(103130, {
     name = "Timeless Wraith",
     subtitle = "Arcane elemental",
@@ -996,7 +975,6 @@ NS.RegisterNamedMob(103130, {
         { "Location", "The Arcway" },
     },
     summary = [=[Timeless Wraiths are arcane elementals found within The Arcway dungeon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203957,
@@ -1010,7 +988,7 @@ NS.RegisterNamedMob(103130, {
 -- === END: 103130 ===
 
 -- === ENTRY: 98207 ===
--- generated: def50ec914b6
+-- generated: c2601e5eef55
 NS.RegisterNamedMob(98207, {
     name = "Nal'tira",
     subtitle = "Spider",
@@ -1024,7 +1002,6 @@ NS.RegisterNamedMob(98207, {
         { "Status", "Killable" },
     },
     summary = [=[Nal'tira is a spider located in Nal'tira's Lair in The Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blink Strikes",
@@ -1085,7 +1062,7 @@ NS.RegisterNamedMob(98207, {
 -- === END: 98207 ===
 
 -- === ENTRY: 98435 ===
--- generated: 4a56fba66b52
+-- generated: cf30e2030211
 NS.RegisterNamedMob(98435, {
     name = "Unstable Oozeling",
     subtitle = "Ooze",
@@ -1101,7 +1078,6 @@ NS.RegisterNamedMob(98435, {
     summary = [=[
         Unstable Oozelings are oozelings formed when an Unstable Ooze is killed in the Grand Hall in the Arcway.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Necrotic Rot",
@@ -1116,7 +1092,7 @@ NS.RegisterNamedMob(98435, {
 -- === END: 98435 ===
 
 -- === ENTRY: 102351 ===
--- generated: 375795cc7706
+-- generated: b1a302f36da5
 NS.RegisterNamedMob(102351, {
     name = "Mana Wyrm (Arcway)",
     subtitle = "Mana wyrm",
@@ -1130,7 +1106,6 @@ NS.RegisterNamedMob(102351, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Wyrms are mana wyrms located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211476,
@@ -1146,7 +1121,7 @@ NS.RegisterNamedMob(102351, {
 -- === END: 102351 ===
 
 -- === ENTRY: 105921 ===
--- generated: 602924a19f6f
+-- generated: 4c8035787717
 NS.RegisterNamedMob(105921, {
     name = "Nightborne Spellsword",
     subtitle = "Nightborne · Suramar",
@@ -1161,7 +1136,6 @@ NS.RegisterNamedMob(105921, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Spellswords are nightborne located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Barrier",
@@ -1180,7 +1154,7 @@ NS.RegisterNamedMob(105921, {
 -- === END: 105921 ===
 
 -- === ENTRY: 111052 ===
--- generated: d6480ae3188a
+-- generated: 4001b495081b
 NS.RegisterNamedMob(111052, {
     name = "Silver Serpent",
     subtitle = "Mana wyrm",
@@ -1196,7 +1170,6 @@ NS.RegisterNamedMob(111052, {
     summary = [=[
         The Silver Serpent is a mana wyrm located at the Grand Hall in the Arcway during the world quest The Arcway: Silver Serpent.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221174,
@@ -1233,7 +1206,7 @@ NS.RegisterNamedMob(111052, {
 -- === END: 111052 ===
 
 -- === ENTRY: 105706 ===
--- generated: 666c519b3e37
+-- generated: bc7b28210bd0
 NS.RegisterNamedMob(105706, {
     name = "Priestess of Misery",
     subtitle = "Shivarra · Burning Legion",
@@ -1248,7 +1221,6 @@ NS.RegisterNamedMob(105706, {
         { "Status", "Killable" },
     },
     summary = [=[Priestesses of Misery are shivarra located in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bladestorm",
@@ -1271,7 +1243,7 @@ NS.RegisterNamedMob(105706, {
 -- === END: 105706 ===
 
 -- === ENTRY: 98732 ===
--- generated: 7ffc464e1f2e
+-- generated: 158695d20bf8
 NS.RegisterNamedMob(98732, {
     name = "Plagued Rat (The Arcway)",
     subtitle = "Rat",
@@ -1286,7 +1258,6 @@ NS.RegisterNamedMob(98732, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Rats are rats located in the Grand Hall in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203592,
@@ -1300,7 +1271,7 @@ NS.RegisterNamedMob(98732, {
 -- === END: 98732 ===
 
 -- === ENTRY: 98203 ===
--- generated: 87a5b2dd17a6
+-- generated: 3e3e272e8a79
 NS.RegisterNamedMob(98203, {
     name = "Ivanyr",
     subtitle = "Nightfallen",
@@ -1314,7 +1285,6 @@ NS.RegisterNamedMob(98203, {
         { "Status", "Killable" },
     },
     summary = [=[Ivanyr is a nightfallen located in the Forgotten Library within the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Blast",
@@ -1405,7 +1375,7 @@ NS.RegisterNamedMob(98203, {
 -- === END: 98203 ===
 
 -- === ENTRY: 98208 ===
--- generated: 3c74f8cf0932
+-- generated: 015ae175ce44
 NS.RegisterNamedMob(98208, {
     name = "Advisor Vandros",
     subtitle = "Nightborne · Burning Legion",
@@ -1421,7 +1391,6 @@ NS.RegisterNamedMob(98208, {
         { "Status", "Killable, Deceased (lore)" },
     },
     summary = [=[Advisor Vandros is a high-ranking nightborne and the final boss of the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Accelerating Blast",
@@ -1603,7 +1572,7 @@ NS.RegisterNamedMob(111066, {
 -- === END: 111066 ===
 
 -- === ENTRY: 113332 ===
--- generated: b2ce2860d717
+-- generated: b510326fc176
 NS.RegisterNamedMob(113332, {
     name = "Mana Hunter",
     subtitle = "Manasaber",
@@ -1617,7 +1586,6 @@ NS.RegisterNamedMob(113332, {
         { "Status", "Killable" },
     },
     summary = [=[Mana Hunters are manasabers found at the Nightflow Conduit in the Arcway during All In.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181435,
@@ -1660,7 +1628,7 @@ NS.RegisterNamedMob(113202, {
 -- === END: 113202 ===
 
 -- === ENTRY: 105952 ===
--- generated: a5d29e43519f
+-- generated: 5dc3f0073101
 NS.RegisterNamedMob(105952, {
     name = "Withered Manawraith",
     subtitle = "Withered",
@@ -1674,7 +1642,6 @@ NS.RegisterNamedMob(105952, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Manawraiths are withered located throughout the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210688,
@@ -1704,7 +1671,7 @@ NS.RegisterNamedMob(105952, {
 -- === END: 105952 ===
 
 -- === ENTRY: 98733 ===
--- generated: 393a7a6521b5
+-- generated: d043430b67f2
 NS.RegisterNamedMob(98733, {
     name = "Withered Fiend",
     subtitle = "Withered",
@@ -1718,7 +1685,6 @@ NS.RegisterNamedMob(98733, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Fiends are withered located throughout the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210645,
@@ -1742,7 +1708,7 @@ NS.RegisterNamedMob(98733, {
 -- === END: 98733 ===
 
 -- === ENTRY: 98206 ===
--- generated: 10aa32d94f7d
+-- generated: 74767dda43e9
 NS.RegisterNamedMob(98206, {
     name = "General Xakal",
     subtitle = "Fel lord",
@@ -1756,7 +1722,6 @@ NS.RegisterNamedMob(98206, {
         { "Status", "Killable" },
     },
     summary = [=[General Xakal is a fel lord located in the Fel Breach in the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fissure",
@@ -1870,7 +1835,7 @@ NS.RegisterNamedMob(98206, {
 -- === END: 98206 ===
 
 -- === ENTRY: 98770 ===
--- generated: 65e1b26ce6e6
+-- generated: d0ccd0387fa5
 NS.RegisterNamedMob(98770, {
     name = "Wrathguard Felblade",
     subtitle = "Wrathguard · Burning Legion",
@@ -1885,7 +1850,6 @@ NS.RegisterNamedMob(98770, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Felblades are wrathguard located in the halls of the Arcway.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211744,

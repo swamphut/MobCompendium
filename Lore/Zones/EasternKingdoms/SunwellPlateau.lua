@@ -203,7 +203,7 @@ NS.RegisterNamedMob(24850, {
 -- === END: 24850 ===
 
 -- === ENTRY: 25038 ===
--- generated: 2c6d240b980d
+-- generated: 86e312a88906
 NS.RegisterNamedMob(25038, {
     name = "Felmyst",
     subtitle = "Fel dragon",
@@ -219,7 +219,6 @@ NS.RegisterNamedMob(25038, {
     summary = [=[
         Felmyst is a fel dragon and the third boss of the Sunwell Plateau raid. She is raised from the corpse of the blue dragon Madrigosa when the blood of the slain pit lord Brutallus seeps into the ground and flows beneath her body. Felmyst is the final boss encounter before reaching Agamath, the First Gate. Felmyst drops the last of the 8 tier 6 tokens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Melee",
@@ -343,7 +342,7 @@ NS.RegisterNamedMob(25038, {
 -- === END: 25038 ===
 
 -- === ENTRY: 25948 ===
--- generated: 9eebf3e379fc
+-- generated: d2e8428a5b6a
 NS.RegisterNamedMob(25948, {
     name = "Doomfire Shard",
     subtitle = "Abyssal · Burning Legion",
@@ -360,7 +359,6 @@ NS.RegisterNamedMob(25948, {
     summary = [=[
         Doomfire Shards are elite abyssals summoned by Doomfire Destroyers in the Sunwell Plateau of the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46305,
@@ -374,7 +372,7 @@ NS.RegisterNamedMob(25948, {
 -- === END: 25948 ===
 
 -- === ENTRY: 25592 ===
--- generated: 5a236251b39e
+-- generated: 918cf061287d
 NS.RegisterNamedMob(25592, {
     name = "Doomfire Destroyer",
     subtitle = "Abyssal · Burning Legion",
@@ -389,7 +387,6 @@ NS.RegisterNamedMob(25592, {
         { "Status", "Killable" },
     },
     summary = [=[Doomfire Destroyers are elite abyssals located in the Sunwell Plateau of the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46306,
@@ -403,7 +400,7 @@ NS.RegisterNamedMob(25592, {
 -- === END: 25592 ===
 
 -- === ENTRY: 25593 ===
--- generated: b91a51186033
+-- generated: 06742a518fcb
 NS.RegisterNamedMob(25593, {
     name = "Apocalypse Guard",
     subtitle = "Terrorguard · Burning Legion",
@@ -421,7 +418,6 @@ NS.RegisterNamedMob(25593, {
     summary = [=[
         Apocalypse Guards are elite terrorguards located in the Sunwell Plateau of the Isle of Quel'Danas. They can also be seen from the Magisters' Terrace by watching a short cutscene via the Scrying Orb located at The Solar Vigil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -611,7 +607,7 @@ NS.RegisterNamedMob(25840, {
 -- === END: 25840 ===
 
 -- === ENTRY: 26101 ===
--- generated: 56111c8e7dd6
+-- generated: 6dc0d378a717
 NS.RegisterNamedMob(26101, {
     name = "Fire Fiend",
     subtitle = "Fel imp · Burning Legion",
@@ -626,7 +622,6 @@ NS.RegisterNamedMob(26101, {
         { "Status", "Killable" },
     },
     summary = [=[Fire Fiends are fel imps summoned by Sunblade Cabalists in Sunwell Plateau.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46551,
@@ -803,7 +798,7 @@ NS.RegisterNamedMob(25315, {
 -- === END: 25315 ===
 
 -- === ENTRY: 25588 ===
--- generated: 1cc4aeea56da
+-- generated: 513f61106b93
 NS.RegisterNamedMob(25588, {
     name = "Hand of the Deceiver",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -823,7 +818,6 @@ NS.RegisterNamedMob(25588, {
 
         After their death, the fight against Kil'jaeden will start.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46875,
@@ -944,7 +938,7 @@ NS.RegisterNamedMob("grand_warlock_alythess", {
 -- === END: grand_warlock_alythess ===
 
 -- === ENTRY: 25597 ===
--- generated: 018d67d61a1b
+-- generated: d5c4173fa206
 NS.RegisterNamedMob(25597, {
     name = "Oblivion Mage",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -959,7 +953,6 @@ NS.RegisterNamedMob(25597, {
         { "Status", "Killable" },
     },
     summary = [=[Oblivion Mages are elite man'ari eredar located in the Sunwell Plateau of the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Seed of Corruption",
@@ -988,7 +981,7 @@ NS.RegisterNamedMob(25597, {
 -- === END: 25597 ===
 
 -- === ENTRY: 25599 ===
--- generated: 6d7ffca7a1a6
+-- generated: 7572ea980b34
 NS.RegisterNamedMob(25599, {
     name = "Cataclysm Hound",
     subtitle = "Void hound · Burning Legion",
@@ -1006,7 +999,6 @@ NS.RegisterNamedMob(25599, {
     summary = [=[
         Cataclysm Hounds are elite void hounds located in the Sunwell Plateau. They can also be spotted from the Magisters' Terrace by using the Scrying Orb located at the Solar Vigil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47399,
@@ -1071,7 +1063,7 @@ NS.RegisterNamedMob(25599, {
 -- === END: 25599 ===
 
 -- === ENTRY: 25591 ===
--- generated: 2dd5f48dc41f
+-- generated: 850393d1619a
 NS.RegisterNamedMob(25591, {
     name = "Painbringer (wrathguard)",
     subtitle = "Wrathguard · Burning Legion",
@@ -1088,7 +1080,6 @@ NS.RegisterNamedMob(25591, {
     summary = [=[
         Painbringers are wrathguard located in the Sunwell Plateau of the Isle of Quel'Danas. They are stationed on the 2nd part of the terrace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46278,
@@ -1218,7 +1209,7 @@ NS.RegisterNamedMob(25741, {
 -- === END: 25741 ===
 
 -- === ENTRY: 25595 ===
--- generated: 3059bb6b5ef3
+-- generated: dd951e472c1e
 NS.RegisterNamedMob(25595, {
     name = "Chaos Gazer",
     subtitle = "Observer · Burning Legion",
@@ -1236,7 +1227,6 @@ NS.RegisterNamedMob(25595, {
     summary = [=[
         Chaos Gazers are elite Observers located in the Sunwell Plateau of the Isle of Quel'Danas. They can also be spotted from the Magisters' Terrace by using the Scrying Orb located at The Solar Vigil.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46291,
@@ -1260,7 +1250,7 @@ NS.RegisterNamedMob(25595, {
 -- === END: 25595 ===
 
 -- === ENTRY: 25744 ===
--- generated: 46ca5c082a07
+-- generated: eb3ebfe54089
 NS.RegisterNamedMob(25744, {
     name = "Dark Fiend",
     subtitle = "Floating skull",
@@ -1274,7 +1264,6 @@ NS.RegisterNamedMob(25744, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Fiends are seen during the M'uru encounter in Sunwell Plateau.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45944,
@@ -1310,7 +1299,7 @@ NS.RegisterNamedMob(25864, {
 -- === END: 25864 ===
 
 -- === ENTRY: 25799 ===
--- generated: 4b3eb505f5a4
+-- generated: 5a58300e4646
 NS.RegisterNamedMob(25799, {
     name = "Shadowsword Fury Mage",
     subtitle = "Felblood elf · Shadowsword",
@@ -1327,7 +1316,6 @@ NS.RegisterNamedMob(25799, {
     summary = [=[
         Shadowsword Fury Mages are elite felblood elves located in the Shrine of the Eclipse in the Sunwell Plateau. They appear throughout the encounter with M'uru.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46101,
@@ -1346,7 +1334,7 @@ NS.RegisterNamedMob(25799, {
 -- === END: 25799 ===
 
 -- === ENTRY: 25509 ===
--- generated: efa177221576
+-- generated: c4badca95d1b
 NS.RegisterNamedMob(25509, {
     name = "Priestess of Torment",
     subtitle = "Shivarra · Burning Legion",
@@ -1361,7 +1349,6 @@ NS.RegisterNamedMob(25509, {
         { "Status", "Killable" },
     },
     summary = [=[Priestesses of Torment are elite shivarra located in the Sunwell Plateau of the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46270,
@@ -1382,7 +1369,7 @@ NS.RegisterNamedMob(25509, {
 -- === END: 25509 ===
 
 -- === ENTRY: 25837 ===
--- generated: 4af6b3d6e159
+-- generated: e568dd737889
 NS.RegisterNamedMob(25837, {
     name = "Shadowsword Commander",
     subtitle = "Felblood elf · Shadowsword",
@@ -1399,7 +1386,6 @@ NS.RegisterNamedMob(25837, {
     summary = [=[
         Shadowsword Commanders are elite felblood elves located in the Sunwell Plateau of the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46763,
@@ -1422,7 +1408,7 @@ NS.RegisterNamedMob(25837, {
 -- === END: 25837 ===
 
 -- === ENTRY: 25506 ===
--- generated: ebd1b45eb22f
+-- generated: 31be06938d1e
 NS.RegisterNamedMob(25506, {
     name = "Shadowsword Lifeshaper",
     subtitle = "Felblood elf · Shadowsword",
@@ -1439,7 +1425,6 @@ NS.RegisterNamedMob(25506, {
     summary = [=[
         Shadowsword Lifeshapers are elite Felblood elves located in the Sunwell Plateau of the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46466,
@@ -1453,7 +1438,7 @@ NS.RegisterNamedMob(25506, {
 -- === END: 25506 ===
 
 -- === ENTRY: 25485 ===
--- generated: 38a61deebdc2
+-- generated: a5aa0e5c90df
 NS.RegisterNamedMob(25485, {
     name = "Shadowsword Deathbringer",
     subtitle = "Felblood elf · Shadowsword",
@@ -1470,7 +1455,6 @@ NS.RegisterNamedMob(25485, {
     summary = [=[
         Shadowsword Deathbringers are elite felblood elves located in the Sunwell Plateau of the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46481,
@@ -1568,7 +1552,7 @@ NS.RegisterNamedMob("lady_sacrolash", {
 -- === END: lady_sacrolash ===
 
 -- === ENTRY: 25367 ===
--- generated: c945cd777959
+-- generated: b2051c163215
 NS.RegisterNamedMob(25367, {
     name = "Sunblade Arch Mage",
     subtitle = "Blood elf · Sunblade",
@@ -1583,7 +1567,6 @@ NS.RegisterNamedMob(25367, {
         { "Status", "Killable" },
     },
     summary = [=[Sunblade Arch Mages are elite blood elves located in the Sunwell Plateau of the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46553,
@@ -1609,7 +1592,7 @@ NS.RegisterNamedMob(25367, {
 -- === END: 25367 ===
 
 -- === ENTRY: 25373 ===
--- generated: 830c4caacc2f
+-- generated: b732a6c435df
 NS.RegisterNamedMob(25373, {
     name = "Shadowsword Soulbinder",
     subtitle = "Felblood elf · Shadowsword",
@@ -1626,7 +1609,6 @@ NS.RegisterNamedMob(25373, {
     summary = [=[
         Shadowsword Soulbinders are elite felblood elves located in the Sunwell Plateau of the Isle of Quel'Danas. They summon Blazing Infernals and Felguard Slayers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46434,
@@ -1650,7 +1632,7 @@ NS.RegisterNamedMob(25373, {
 -- === END: 25373 ===
 
 -- === ENTRY: 25370 ===
--- generated: 6ad903a9bb2a
+-- generated: a94e3cffb42d
 NS.RegisterNamedMob(25370, {
     name = "Sunblade Dusk Priest",
     subtitle = "Blood elf · Sunblade",
@@ -1667,7 +1649,6 @@ NS.RegisterNamedMob(25370, {
     summary = [=[
         Sunblade Dusk Priests are elite blood elves located in the Sunwell Plateau of the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46561,
@@ -1697,7 +1678,7 @@ NS.RegisterNamedMob(25370, {
 -- === END: 25370 ===
 
 -- === ENTRY: 25371 ===
--- generated: 5ab990c56095
+-- generated: 1ab165e1382a
 NS.RegisterNamedMob(25371, {
     name = "Sunblade Dawn Priest",
     subtitle = "Blood elf · Sunblade",
@@ -1714,7 +1695,6 @@ NS.RegisterNamedMob(25371, {
     summary = [=[
         Sunblade Dawn Priests are elite blood elves located in the Sunwell Plateau of the Isle of Quel'Danas. They form groups with other NPCs, serving as healers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46564,
@@ -1742,7 +1722,7 @@ NS.RegisterNamedMob(25371, {
 -- === END: 25371 ===
 
 -- === ENTRY: 25486 ===
--- generated: 1149a6bb2663
+-- generated: d063409942da
 NS.RegisterNamedMob(25486, {
     name = "Shadowsword Vanquisher",
     subtitle = "Felblood elf · Shadowsword",
@@ -1759,7 +1739,6 @@ NS.RegisterNamedMob(25486, {
     summary = [=[
         Shadowsword Vanquishers are elite felblood elves located in the Sunwell Plateau of the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46468,
@@ -1782,7 +1761,7 @@ NS.RegisterNamedMob(25486, {
 -- === END: 25486 ===
 
 -- === ENTRY: 25363 ===
--- generated: 8ee758f2f6e6
+-- generated: 48ed23ab642a
 NS.RegisterNamedMob(25363, {
     name = "Sunblade Cabalist",
     subtitle = "Blood elf · Sunblade",
@@ -1799,7 +1778,6 @@ NS.RegisterNamedMob(25363, {
     summary = [=[
         Sunblade Cabalists are elite blood elves located in the Parhelion Plaza and throughout the Sunwell Plateau.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46543,
@@ -1825,7 +1803,7 @@ NS.RegisterNamedMob(25363, {
 -- === END: 25363 ===
 
 -- === ENTRY: 25508 ===
--- generated: e3ebba736a33
+-- generated: ac7d152be819
 NS.RegisterNamedMob(25508, {
     name = "Shadowsword Guardian",
     subtitle = "Fel reaver · Shadowsword",
@@ -1843,7 +1821,6 @@ NS.RegisterNamedMob(25508, {
     summary = [=[
         Shadowsword Guardians are fel reavers located in the Sunwell Plateau under the control of the Shadowsword, a faction of Kael'thas Sunstrider' felblood elves. They patrol the hallway between M'uru and Kil'jaeden. They are extremely dangerous to non-plate wearers because of their charge ability.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46239,
@@ -1864,7 +1841,7 @@ NS.RegisterNamedMob(25508, {
 -- === END: 25508 ===
 
 -- === ENTRY: 25502 ===
--- generated: 2ca3c8e994cd
+-- generated: 4cca30e4175a
 NS.RegisterNamedMob(25502, {
     name = "Shield Orb",
     subtitle = "Orb",
@@ -1877,7 +1854,6 @@ NS.RegisterNamedMob(25502, {
         { "Location", "Sunwell Plateau" },
     },
     summary = [=[Shield Orbs are located in the Sunwell Plateau. They spawn during the fight with Kil'jaeden.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45680,
@@ -1891,7 +1867,7 @@ NS.RegisterNamedMob(25502, {
 -- === END: 25502 ===
 
 -- === ENTRY: 25867 ===
--- generated: 42c220821983
+-- generated: 91baf33243ac
 NS.RegisterNamedMob(25867, {
     name = "Sunblade Dragonhawk",
     subtitle = "Dragonhawk · Sunblade",
@@ -1908,7 +1884,6 @@ NS.RegisterNamedMob(25867, {
     summary = [=[
         Sunblade Dragonhawks are elite dragonhawks located in the Sunwell Plateau of the Isle of Quel'Danas. They can be tamed, but their placement in their trash groups will prove a nuisance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47251,
@@ -1922,7 +1897,7 @@ NS.RegisterNamedMob(25867, {
 -- === END: 25867 ===
 
 -- === ENTRY: 25484 ===
--- generated: 531dae9cdb8a
+-- generated: dfebd718fd91
 NS.RegisterNamedMob(25484, {
     name = "Shadowsword Assassin",
     subtitle = "Felblood elf · Shadowsword",
@@ -1939,7 +1914,6 @@ NS.RegisterNamedMob(25484, {
     summary = [=[
         Shadowsword Assassins are elite felblood elves located in the Sunwell Plateau of the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46460,
@@ -1988,7 +1962,7 @@ NS.RegisterNamedMob(25708, {
 -- === END: 25708 ===
 
 -- === ENTRY: 25798 ===
--- generated: c8e35ce18a03
+-- generated: 8e339ac6b718
 NS.RegisterNamedMob(25798, {
     name = "Shadowsword Berserker",
     subtitle = "Felblood elf · Shadowsword",
@@ -2005,7 +1979,6 @@ NS.RegisterNamedMob(25798, {
     summary = [=[
         Shadowsword Berserkers are elite felblood elves located in the Shrine of the Eclipse in the Sunwell Plateau. They appear throughout the encounter with M'uru.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46160,
@@ -2019,7 +1992,7 @@ NS.RegisterNamedMob(25798, {
 -- === END: 25798 ===
 
 -- === ENTRY: 25483 ===
--- generated: bb4ef19ea0ba
+-- generated: 58b054e28919
 NS.RegisterNamedMob(25483, {
     name = "Shadowsword Manafiend",
     subtitle = "Felblood elf · Shadowsword",
@@ -2036,7 +2009,6 @@ NS.RegisterNamedMob(25483, {
     summary = [=[
         Shadowsword Manafiends are elite felblood elves located in the Sunwell Plateau of the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46457,
@@ -2060,7 +2032,7 @@ NS.RegisterNamedMob(25483, {
 -- === END: 25483 ===
 
 -- === ENTRY: 25598 ===
--- generated: 0a6939309b80
+-- generated: cbd95dab37c3
 NS.RegisterNamedMob(25598, {
     name = "Volatile Felfire Fiend",
     subtitle = "Fel imp · Burning Legion",
@@ -2078,7 +2050,6 @@ NS.RegisterNamedMob(25598, {
     summary = [=[
         Volatile Felfire Fiends are elite Fel imps located in the Sunwell Plateau of the Isle of Quel'Danas. They can also be spotted from the Magisters' Terrace by using the Scrying Orb located at The Solar Vigil. In the Sunwell Plateau they guard the stretch before M'uru.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45779,
@@ -2092,7 +2063,7 @@ NS.RegisterNamedMob(25598, {
 -- === END: 25598 ===
 
 -- === ENTRY: 25507 ===
--- generated: f07a38ce5eaa
+-- generated: 06269dba1adb
 NS.RegisterNamedMob(25507, {
     name = "Sunblade Protector",
     subtitle = "Fel golem · Sunblade",
@@ -2107,7 +2078,6 @@ NS.RegisterNamedMob(25507, {
         { "Status", "Destroyable" },
     },
     summary = [=[Sunblade Protectors are elite fel golems located in the Sunwell Plateau of the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46480,
@@ -2142,7 +2112,7 @@ NS.RegisterNamedMob(25507, {
 -- === END: 25507 ===
 
 -- === ENTRY: 25369 ===
--- generated: 94ff88cad173
+-- generated: 54651903874d
 NS.RegisterNamedMob(25369, {
     name = "Sunblade Vindicator",
     subtitle = "Blood elf · Sunblade",
@@ -2159,7 +2129,6 @@ NS.RegisterNamedMob(25369, {
     summary = [=[
         Sunblade Vindicators are elite blood elves located at the Sunwell Plateau on the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58460,
@@ -2184,7 +2153,7 @@ NS.RegisterNamedMob(25369, {
 -- === END: 25369 ===
 
 -- === ENTRY: 25372 ===
--- generated: f0e45ce43f0b
+-- generated: 701f0e6df49f
 NS.RegisterNamedMob(25372, {
     name = "Sunblade Scout",
     subtitle = "Blood elf · Sunblade",
@@ -2199,7 +2168,6 @@ NS.RegisterNamedMob(25372, {
         { "Status", "Killable" },
     },
     summary = [=[Sunblade Scouts are elite blood elves located in the Sunwell Plateau of the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46558,
@@ -2234,7 +2202,7 @@ NS.RegisterNamedMob(25372, {
 -- === END: 25372 ===
 
 -- === ENTRY: 25851 ===
--- generated: 021dfeb1b7a4
+-- generated: d2df53275dc0
 NS.RegisterNamedMob(25851, {
     name = "Volatile Fiend",
     subtitle = "Fel imp · Burning Legion",
@@ -2251,7 +2219,6 @@ NS.RegisterNamedMob(25851, {
     summary = [=[
         Volatile Fiends are elite Fel imps located in the Sunwell Plateau of the Isle of Quel'Danas. They are found near the entrance and terrace, and also spawn endlessly at the gauntlet area after Felmyst.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 47287,
@@ -2270,7 +2237,7 @@ NS.RegisterNamedMob(25851, {
 -- === END: 25851 ===
 
 -- === ENTRY: 25368 ===
--- generated: fce39eb9af94
+-- generated: 0cf28720fd96
 NS.RegisterNamedMob(25368, {
     name = "Sunblade Slayer",
     subtitle = "Blood elf · Sunblade",
@@ -2285,7 +2252,6 @@ NS.RegisterNamedMob(25368, {
         { "Status", "Killable" },
     },
     summary = [=[Sunblade Slayers are elite blood elves located in the Sunwell Plateau of the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46681,
@@ -2313,7 +2279,7 @@ NS.RegisterNamedMob(25368, {
 -- === END: 25368 ===
 
 -- === ENTRY: 25772 ===
--- generated: 18bc9f5b7653
+-- generated: 8cdd2a8edd24
 NS.RegisterNamedMob(25772, {
     name = "Void Sentinel",
     subtitle = "Voidcaller",
@@ -2327,7 +2293,6 @@ NS.RegisterNamedMob(25772, {
         { "Status", "Killable" },
     },
     summary = [=[Void Sentinels are elite voidwalkers located in the Sunwell Plateau of the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46087,
@@ -2367,7 +2332,7 @@ NS.RegisterNamedMob(25268, {
 -- === END: 25268 ===
 
 -- === ENTRY: 25824 ===
--- generated: 1af6694f2ad2
+-- generated: f32f8d9da2c1
 NS.RegisterNamedMob(25824, {
     name = "Void Spawn",
     subtitle = "Voidwalker",
@@ -2381,7 +2346,6 @@ NS.RegisterNamedMob(25824, {
         { "Status", "Killable" },
     },
     summary = [=[Void Spawns are elite voidwalkers located in the Sunwell Plateau of the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 46082,

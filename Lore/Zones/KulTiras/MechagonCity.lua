@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 151649 ===
--- generated: 9595f4b27a6e
+-- generated: 71280481acbc
 NS.RegisterNamedMob(151649, {
     name = "Defense Bot Mk I",
     subtitle = "Gnomebot · Arcforged",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(151649, {
         { "Status", "Killable" },
     },
     summary = [=[Defense Bots Mk I are gnomebots located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294195,
@@ -48,7 +47,7 @@ NS.RegisterNamedMob(151649, {
 -- === END: 151649 ===
 
 -- === ENTRY: 155094 ===
--- generated: 1ba7a64b490c
+-- generated: 663d7055820b
 NS.RegisterNamedMob(155094, {
     name = "Mechagon Trooper",
     subtitle = "Mechagon mechagnome · Arcforged",
@@ -64,7 +63,6 @@ NS.RegisterNamedMob(155094, {
         { "Status", "Killable" },
     },
     summary = [=[Mechagon Troopers are mechagnomes located in Operation: Mechagon.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299502,
@@ -101,7 +99,7 @@ NS.RegisterNamedMob(155094, {
 -- === END: 155094 ===
 
 -- === ENTRY: 160087 ===
--- generated: 657a31dcafb1
+-- generated: 5ad5c076b2ac
 NS.RegisterNamedMob(160087, {
     name = "Blastatron X-81",
     subtitle = "Mechano-tank",
@@ -115,7 +113,6 @@ NS.RegisterNamedMob(160087, {
         { "Status", "Destroyable" },
     },
     summary = [=[Blastatron X-81 is a mechano-tank located in Mechagon City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295169,

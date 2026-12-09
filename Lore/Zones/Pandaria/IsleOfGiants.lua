@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: primal_direhorn_hatchling ===
--- generated: a073ee22a439
+-- generated: 6931b7b52c8a
 NS.RegisterNamedMob("primal_direhorn_hatchling", {
     name = "Primal Direhorn Hatchling",
     subtitle = "Direhorn",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob("primal_direhorn_hatchling", {
         { "Status", "Killable" },
     },
     summary = [=[Primal Direhorn Hatchlings are direhorns found on the Isle of Giants.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138769,
@@ -46,7 +45,7 @@ NS.RegisterNamedMob("primal_direhorn_hatchling", {
 -- === END: primal_direhorn_hatchling ===
 
 -- === ENTRY: primal_devilsaur ===
--- generated: beac045ad519
+-- generated: 600ed50da849
 NS.RegisterNamedMob("primal_devilsaur", {
     name = "Primal Devilsaur",
     subtitle = "Devilsaur",
@@ -60,7 +59,6 @@ NS.RegisterNamedMob("primal_devilsaur", {
         { "Status", "Killable" },
     },
     summary = [=[Primal Devilsaurs are devilsaurs found on the Isle of Giants.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138765,
@@ -85,7 +83,7 @@ NS.RegisterNamedMob("primal_devilsaur", {
 -- === END: primal_devilsaur ===
 
 -- === ENTRY: 69925 ===
--- generated: 7432de94a404
+-- generated: a8876ec15c23
 NS.RegisterNamedMob(69925, {
     name = "Zandalari Dinomancer",
     subtitle = "Zandalari troll",
@@ -100,7 +98,6 @@ NS.RegisterNamedMob(69925, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Dinomancers are found on the Isle of Giants.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138771,
@@ -139,7 +136,7 @@ NS.RegisterNamedMob(69925, {
 -- === END: 69925 ===
 
 -- === ENTRY: 70021 ===
--- generated: 8b9a0eeb42ce
+-- generated: 65e150dc9e85
 NS.RegisterNamedMob(70021, {
     name = "Pterrorwing Skyscreamer",
     subtitle = "Skyscreamer",
@@ -154,7 +151,6 @@ NS.RegisterNamedMob(70021, {
         { "Status", "Killable" },
     },
     summary = [=[Pterrorwing Skyscreamers can be found flying on the Isle of Giants.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138817,
@@ -172,7 +168,7 @@ NS.RegisterNamedMob(70021, {
 -- === END: 70021 ===
 
 -- === ENTRY: 70096 ===
--- generated: e4af38ac397b
+-- generated: a8663c1719b2
 NS.RegisterNamedMob(70096, {
     name = "War-God Dokah",
     subtitle = "Zandalari troll · Zandalari Beast Ward",
@@ -189,7 +185,6 @@ NS.RegisterNamedMob(70096, {
     summary = [=[
         War-God Dokah is a rare Zandalari warlord. He is a leading member of the Zandalari Beast Ward, a division of the Zandalari military dedicated to breeding, supplying and empowering beasts of war for conquest. He is found on a boat off the coast of the Isle of Giants surrounded by Zandalari Dinomancers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138040,
@@ -268,7 +263,7 @@ NS.RegisterNamedMob(69926, {
 -- === END: 69926 ===
 
 -- === ENTRY: young_primal_devilsaur ===
--- generated: 51b746ac0b39
+-- generated: b4d408ce3c82
 NS.RegisterNamedMob("young_primal_devilsaur", {
     name = "Young Primal Devilsaur",
     subtitle = "Devilsaur",
@@ -282,7 +277,6 @@ NS.RegisterNamedMob("young_primal_devilsaur", {
         { "Status", "Killable" },
     },
     summary = [=[Young Primal Devilsaurs are devilsaurs found on the Isle of Giants.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138765,
@@ -300,7 +294,7 @@ NS.RegisterNamedMob("young_primal_devilsaur", {
 -- === END: young_primal_devilsaur ===
 
 -- === ENTRY: primal_direhorn ===
--- generated: b3a8936573e9
+-- generated: d5d0ce1bee73
 NS.RegisterNamedMob("primal_direhorn", {
     name = "Primal Direhorn",
     subtitle = "Direhorn",
@@ -314,7 +308,6 @@ NS.RegisterNamedMob("primal_direhorn", {
         { "Status", "Killable" },
     },
     summary = [=[Primal Direhorns are direhorns found on the Isle of Giants.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138772,

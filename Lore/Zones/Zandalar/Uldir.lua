@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 141266 ===
--- generated: d061aff4b14e
+-- generated: 27ea27256a9e
 NS.RegisterNamedMob(141266, {
     name = "C'Thraxxi Breaker",
     subtitle = "C'Thrax",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(141266, {
         { "Status", "Killable" },
     },
     summary = [=[The C'Thraxxi Breaker is a C'Thrax located in the Archives of Eternity in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277548,
@@ -39,7 +38,7 @@ NS.RegisterNamedMob(141266, {
 -- === END: 141266 ===
 
 -- === ENTRY: 134635 ===
--- generated: 929da8d4df39
+-- generated: d7b0e1a3c5cd
 NS.RegisterNamedMob(134635, {
     name = "Dark Young",
     subtitle = "Blood abomination",
@@ -54,7 +53,6 @@ NS.RegisterNamedMob(134635, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Young are blood abominations that spawn during the G'huun encounter in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273406,
@@ -84,7 +82,7 @@ NS.RegisterNamedMob(134635, {
 -- === END: 134635 ===
 
 -- === ENTRY: 139195 ===
--- generated: aaf0b4d5be06
+-- generated: 50fa67a3fbfb
 NS.RegisterNamedMob(139195, {
     name = "Animated Ichor",
     subtitle = "Ooze",
@@ -98,7 +96,6 @@ NS.RegisterNamedMob(139195, {
         { "Status", "Killable" },
     },
     summary = [=[Animated Ichors are oozes summoned by Nazmani Bloodhexer in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274396,
@@ -119,7 +116,7 @@ NS.RegisterNamedMob(139195, {
 -- === END: 139195 ===
 
 -- === ENTRY: 136510 ===
--- generated: 15de1e457c13
+-- generated: 81836bf23cb0
 NS.RegisterNamedMob(136510, {
     name = "Faceless Devourer",
     subtitle = "N'raqi",
@@ -133,7 +130,6 @@ NS.RegisterNamedMob(136510, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Devourers are n'raqi located along the Ring of Containment in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277085,
@@ -167,7 +163,7 @@ NS.RegisterNamedMob(134590, {
 -- === END: 134590 ===
 
 -- === ENTRY: 150136 ===
--- generated: c73f96d515b3
+-- generated: d49fd394a8d3
 NS.RegisterNamedMob(150136, {
     name = "Faceless Render",
     subtitle = "N'raqi",
@@ -181,7 +177,6 @@ NS.RegisterNamedMob(150136, {
         { "Status", "Killable" },
     },
     summary = [=[The Faceless Render is a n'raqi located at the Oblivion Door in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293931,
@@ -201,7 +196,7 @@ NS.RegisterNamedMob(150136, {
 -- === END: 150136 ===
 
 -- === ENTRY: 150818 ===
--- generated: 520907b1a063
+-- generated: 81d5fe757c68
 NS.RegisterNamedMob(150818, {
     name = "Disturbed Blood Globule",
     subtitle = "Ooze",
@@ -216,7 +211,6 @@ NS.RegisterNamedMob(150818, {
     summary = [=[
         Disturbed Blood Globules are oozelings located at the Oblivion Door in Uldir. A few of them spawn after activating a Waygate Console during Necessity is the MOTHER.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185017,
@@ -271,7 +265,7 @@ NS.RegisterNamedMob(136509, {
 -- === END: 136509 ===
 
 -- === ENTRY: 140490 ===
--- generated: 4c4353ba5e09
+-- generated: 162faba0d27f
 NS.RegisterNamedMob(140490, {
     name = "Blood-Engorged Larva",
     subtitle = "Dreadtick",
@@ -285,7 +279,6 @@ NS.RegisterNamedMob(140490, {
         { "Status", "Killable" },
     },
     summary = [=[Blood-Engorged Larvae are dreadticks located in the Hall of Sanitation in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275065,
@@ -304,7 +297,7 @@ NS.RegisterNamedMob(140490, {
 -- === END: 140490 ===
 
 -- === ENTRY: 136507 ===
--- generated: b5c874495b26
+-- generated: c5302d30f91a
 NS.RegisterNamedMob(136507, {
     name = "Coagulated Blood (Uldir)",
     subtitle = "Ooze",
@@ -318,7 +311,6 @@ NS.RegisterNamedMob(136507, {
         { "Location", "Ring of Containment, Uldir" },
     },
     summary = [=[Coagulated Bloods are oozes located along the Ring of Containment in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277155,
@@ -332,7 +324,7 @@ NS.RegisterNamedMob(136507, {
 -- === END: 136507 ===
 
 -- === ENTRY: 139059 ===
--- generated: 2af5ff0eb4b6
+-- generated: ed7ba08b7a87
 NS.RegisterNamedMob(139059, {
     name = "Bloodthirsty Crawg",
     subtitle = "Crawg",
@@ -346,7 +338,6 @@ NS.RegisterNamedMob(139059, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodthirsty Crawgs are crawgs located at the Oblivion Door in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276434,
@@ -374,7 +365,7 @@ NS.RegisterNamedMob(139059, {
 -- === END: 139059 ===
 
 -- === ENTRY: 140478 ===
--- generated: d8f9a056a753
+-- generated: 90bf9cfb09ba
 NS.RegisterNamedMob(140478, {
     name = "Engorged Parasite",
     subtitle = "Dreadtick",
@@ -388,7 +379,6 @@ NS.RegisterNamedMob(140478, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Parasites are dreadticks located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275156,
@@ -412,7 +402,7 @@ NS.RegisterNamedMob(140478, {
 -- === END: 140478 ===
 
 -- === ENTRY: 150137 ===
--- generated: d59877375ae0
+-- generated: a7e6f8f6cfe0
 NS.RegisterNamedMob(150137, {
     name = "Faceless Subduer",
     subtitle = "N'raqi",
@@ -428,7 +418,6 @@ NS.RegisterNamedMob(150137, {
     summary = [=[
         Faceless Subduers are n'raqi located at the Oblivion Door in Uldir during A One-Way Ticket to the Heart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293947,
@@ -446,7 +435,7 @@ NS.RegisterNamedMob(150137, {
 -- === END: 150137 ===
 
 -- === ENTRY: 136493 ===
--- generated: 6130c16c643f
+-- generated: 0d1150c5dfe3
 NS.RegisterNamedMob(136493, {
     name = "Corrupted Watcher (Uldir)",
     subtitle = "Titanic watcher",
@@ -461,7 +450,6 @@ NS.RegisterNamedMob(136493, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Watchers are titanic watchers located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277048,
@@ -487,7 +475,7 @@ NS.RegisterNamedMob(136493, {
 -- === END: 136493 ===
 
 -- === ENTRY: 138959 ===
--- generated: c7f60a2c3735
+-- generated: 735f31c93bba
 NS.RegisterNamedMob(138959, {
     name = "Coalesced Blood",
     subtitle = "Mawfiend",
@@ -501,7 +489,6 @@ NS.RegisterNamedMob(138959, {
         { "Status", "Killable" },
     },
     summary = [=[Coalesced Bloods are mawfiends located in Ruin's Descent in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275686,
@@ -522,7 +509,7 @@ NS.RegisterNamedMob(138959, {
 -- === END: 138959 ===
 
 -- === ENTRY: 140599 ===
--- generated: 065d44026956
+-- generated: a369c7bdeb40
 NS.RegisterNamedMob(140599, {
     name = "Faceless Voidseeker",
     subtitle = "N'raqi",
@@ -536,7 +523,6 @@ NS.RegisterNamedMob(140599, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Voidseekers are n'raqi located in the Archives of Eternity in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277468,
@@ -555,7 +541,7 @@ NS.RegisterNamedMob(140599, {
 -- === END: 140599 ===
 
 -- === ENTRY: amorphous_cyst ===
--- generated: 2584d71f2128
+-- generated: f6272874da5f
 NS.RegisterNamedMob("amorphous_cyst", {
     name = "Amorphous Cyst",
     subtitle = "Named Creature",
@@ -569,7 +555,6 @@ NS.RegisterNamedMob("amorphous_cyst", {
     summary = [=[
         Amorphous Cysts are found at the Festering Core in Uldir, both regularly and during the G'huun encounter. They slow players in a radius around them, damaging them will reduce that radius. They can not be destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 263217,
@@ -597,7 +582,7 @@ NS.RegisterNamedMob("amorphous_cyst", {
 -- === END: amorphous_cyst ===
 
 -- === ENTRY: 133492 ===
--- generated: c3449ac84041
+-- generated: bc7a17824836
 NS.RegisterNamedMob(133492, {
     name = "Corruption Corpuscle",
     subtitle = "Named Creature",
@@ -611,7 +596,6 @@ NS.RegisterNamedMob(133492, {
     summary = [=[
         Corruption Corpuscles are summoned during the Fetid Devourer encounter at the Gallery of Failures in Uldir. If not destroyed quickly enough, the Fetid Devourer will move to them and consume them, healing and gaining energy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262364,
@@ -625,7 +609,7 @@ NS.RegisterNamedMob(133492, {
 -- === END: 133492 ===
 
 -- === ENTRY: 141267 ===
--- generated: 402f4bbc2e17
+-- generated: 30af1c032a35
 NS.RegisterNamedMob(141267, {
     name = "Forgotten One (Uldir)",
     subtitle = "Merciless one",
@@ -639,7 +623,6 @@ NS.RegisterNamedMob(141267, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Ones are merciless ones located in the Archives of Eternity in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277358,
@@ -662,7 +645,7 @@ NS.RegisterNamedMob(141267, {
 -- === END: 141267 ===
 
 -- === ENTRY: 133298 ===
--- generated: f5f27b8fefc8
+-- generated: 3a8a9f6d4e10
 NS.RegisterNamedMob(133298, {
     name = "Fetid Devourer",
     subtitle = "Named Creature",
@@ -676,7 +659,6 @@ NS.RegisterNamedMob(133298, {
     summary = [=[
         The Fetid Devourer is a boss in Uldir. It is a hydra-like creature made from the corpses of leonine, reptilian, avian, and equine loa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262256,
@@ -824,7 +806,7 @@ NS.RegisterNamedMob(133298, {
 -- === END: 133298 ===
 
 -- === ENTRY: 150139 ===
--- generated: 5f584dd5e7d1
+-- generated: c1095c142768
 NS.RegisterNamedMob(150139, {
     name = "K'thxx the Void Hunter",
     subtitle = "C'Thrax",
@@ -840,7 +822,6 @@ NS.RegisterNamedMob(150139, {
     summary = [=[
         K'thxx the Void Hunter is a C'Thrax located at the Oblivion Door in Uldir during A One-Way Ticket to the Heart.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293980,
@@ -865,7 +846,7 @@ NS.RegisterNamedMob(150139, {
 -- === END: 150139 ===
 
 -- === ENTRY: 142150 ===
--- generated: e855742e25d4
+-- generated: 0203d21fb17c
 NS.RegisterNamedMob(142150, {
     name = "Nazmani Defiler",
     subtitle = "Blood troll · Nazmani tribe",
@@ -880,7 +861,6 @@ NS.RegisterNamedMob(142150, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Defilers are blood trolls located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277809,
@@ -899,7 +879,7 @@ NS.RegisterNamedMob(142150, {
 -- === END: 142150 ===
 
 -- === ENTRY: 136499 ===
--- generated: 2607693f337b
+-- generated: 15c8c0958ac4
 NS.RegisterNamedMob(136499, {
     name = "Nazmani Ascendant",
     subtitle = "Blood troll · Nazmani tribe",
@@ -914,7 +894,6 @@ NS.RegisterNamedMob(136499, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Ascendants are blood trolls located along the Ring of Containment in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276435,
@@ -933,7 +912,7 @@ NS.RegisterNamedMob(136499, {
 -- === END: 136499 ===
 
 -- === ENTRY: 134010 ===
--- generated: 2c6eeb398231
+-- generated: 773b78395450
 NS.RegisterNamedMob(134010, {
     name = "Gibbering Horror",
     subtitle = "Mawfiend",
@@ -947,7 +926,6 @@ NS.RegisterNamedMob(134010, {
         { "Status", "Killable" },
     },
     summary = [=[Gibbering Horrors are mawfiends located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blood Might",
@@ -968,7 +946,7 @@ NS.RegisterNamedMob(134010, {
 -- === END: 134010 ===
 
 -- === ENTRY: 142219 ===
--- generated: b6adf9a4e252
+-- generated: fe70f46ceb16
 NS.RegisterNamedMob(142219, {
     name = "Malformed Creation",
     subtitle = "Ooze",
@@ -985,7 +963,6 @@ NS.RegisterNamedMob(142219, {
     summary = [=[
         Malformed Creations are oozes located in the Gallery of Failures in Uldir. They periodically assume one of three animal forms—Malformed Lions, Malformed Raptors, and Malformed Vultures—each with different abilities. The transformation lasts until the Creation runs out of energy, which depletes from 100 at a rate of 4 per second, giving each form an effective duration of 25 seconds. When the transformation expires, the Creation immediately starts assuming its next form.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277775,
@@ -1046,7 +1023,7 @@ NS.RegisterNamedMob(142219, {
 -- === END: 142219 ===
 
 -- === ENTRY: 139051 ===
--- generated: 0c3e69a35861
+-- generated: 5a8553fcd848
 NS.RegisterNamedMob(139051, {
     name = "Nazmani Crusher",
     subtitle = "Dire troll · Nazmani tribe",
@@ -1061,7 +1038,6 @@ NS.RegisterNamedMob(139051, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Crushers are blood dire trolls located at the Oblivion Door in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273316,
@@ -1089,7 +1065,7 @@ NS.RegisterNamedMob(139051, {
 -- === END: 139051 ===
 
 -- === ENTRY: 140853 ===
--- generated: d12629cf5d7a
+-- generated: ed94ae7badb1
 NS.RegisterNamedMob(140853, {
     name = "MOTHER (tactics)",
     subtitle = "Titanic watcher",
@@ -1104,7 +1080,6 @@ NS.RegisterNamedMob(140853, {
         { "Status", "Active" },
     },
     summary = [=[MOTHER is the second boss of Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267821,
@@ -1305,7 +1280,7 @@ NS.RegisterNamedMob(140853, {
 -- === END: 140853 ===
 
 -- === ENTRY: 136383 ===
--- generated: 7c59f1a282fa
+-- generated: bb0f548c1e4e
 NS.RegisterNamedMob(136383, {
     name = "Mythrax the Unraveler",
     subtitle = "C'Thrax",
@@ -1319,7 +1294,6 @@ NS.RegisterNamedMob(136383, {
         { "Status", "Killable" },
     },
     summary = [=[Mythrax the Unraveler is the seventh boss in Uldir in the Heart of Corruption wing.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272336,
@@ -1457,7 +1431,7 @@ NS.RegisterNamedMob(136383, {
 -- === END: 136383 ===
 
 -- === ENTRY: 139057 ===
--- generated: 570cbd962ce8
+-- generated: 23ff611003cc
 NS.RegisterNamedMob(139057, {
     name = "Nazmani Bloodhexer",
     subtitle = "Blood troll · Nazmani tribe",
@@ -1472,7 +1446,6 @@ NS.RegisterNamedMob(139057, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Bloodhexers are blood trolls located at the Oblivion Door in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273350,
@@ -1758,7 +1731,7 @@ NS.RegisterNamedMob(132998, {
 -- === END: 132998 ===
 
 -- === ENTRY: 141749 ===
--- generated: 7c265e636d5e
+-- generated: 9796d4591bec
 NS.RegisterNamedMob(141749, {
     name = "Living Infection",
     subtitle = "Mawfiend",
@@ -1772,7 +1745,6 @@ NS.RegisterNamedMob(141749, {
         { "Status", "Killable" },
     },
     summary = [=[Living Infections are mawfiends located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277120,
@@ -1786,7 +1758,7 @@ NS.RegisterNamedMob(141749, {
 -- === END: 141749 ===
 
 -- === ENTRY: 142802 ===
--- generated: 7e0e97d176d8
+-- generated: cababa6daa85
 NS.RegisterNamedMob(142802, {
     name = "Nazmani Dominator",
     subtitle = "Dire troll · Nazmani tribe",
@@ -1801,7 +1773,6 @@ NS.RegisterNamedMob(142802, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Dominators are blood dire trolls located at the Oblivion Door in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278990,
@@ -1829,7 +1800,7 @@ NS.RegisterNamedMob(142802, {
 -- === END: 142802 ===
 
 -- === ENTRY: 142801 ===
--- generated: 255168c4c32b
+-- generated: 3fa4b97c1974
 NS.RegisterNamedMob(142801, {
     name = "Nazmani Bloodweaver",
     subtitle = "Blood troll · Nazmani tribe",
@@ -1845,7 +1816,6 @@ NS.RegisterNamedMob(142801, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Bloodweavers are blood trolls located at the Oblivion Door in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276435,
@@ -1873,7 +1843,7 @@ NS.RegisterNamedMob(142801, {
 -- === END: 142801 ===
 
 -- === ENTRY: 136496 ===
--- generated: 6e9696ff233b
+-- generated: 1b0b93762092
 NS.RegisterNamedMob(136496, {
     name = "Nazmani Chosen",
     subtitle = "Blood troll · Nazmani tribe",
@@ -1889,7 +1859,6 @@ NS.RegisterNamedMob(136496, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Chosen are blood trolls located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 254901,
@@ -1910,7 +1879,7 @@ NS.RegisterNamedMob(136496, {
 -- === END: 136496 ===
 
 -- === ENTRY: 139381 ===
--- generated: 7ace763eb7b7
+-- generated: 22c3c9612bdd
 NS.RegisterNamedMob(139381, {
     name = "N'raqi Destroyer",
     subtitle = "N'raqi",
@@ -1924,7 +1893,6 @@ NS.RegisterNamedMob(139381, {
         { "Status", "Killable" },
     },
     summary = [=[N'raqi Destroyers are n'raqi located in the Festering Core in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273282,
@@ -1945,7 +1913,7 @@ NS.RegisterNamedMob(139381, {
 -- === END: 139381 ===
 
 -- === ENTRY: 135083 ===
--- generated: b85f68b510fc
+-- generated: 8347173f575e
 NS.RegisterNamedMob(135083, {
     name = "Guardian of Yogg-Saron (Uldir)",
     subtitle = "N'raqi",
@@ -1961,7 +1929,6 @@ NS.RegisterNamedMob(135083, {
     summary = [=[
         Guardians of Yogg-Saron are n'raqi summoned during the Zek'voz encounter at the Archives of Eternity in Uldir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265374,
@@ -1975,7 +1942,7 @@ NS.RegisterNamedMob(135083, {
 -- === END: 135083 ===
 
 -- === ENTRY: 139866 ===
--- generated: 6e2293b15b78
+-- generated: 6a261a7472eb
 NS.RegisterNamedMob(139866, {
     name = "Mutated Mass",
     subtitle = "Named Creature",
@@ -1989,7 +1956,6 @@ NS.RegisterNamedMob(139866, {
     summary = [=[
         Mutated Masses are summoned during the Fetid Devourer encounter at the Gallery of Failures in Uldir on Mythic difficulty. This is a larger version of Corruption Corpuscles that is summoned earlier. If not destroyed quickly enough, the Fetid Devourer will move to them and consume them, healing and gaining energy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262364,
@@ -2003,7 +1969,7 @@ NS.RegisterNamedMob(139866, {
 -- === END: 139866 ===
 
 -- === ENTRY: 140616 ===
--- generated: f51896335744
+-- generated: ef44e4a21be5
 NS.RegisterNamedMob(140616, {
     name = "Rot-Fused Nazmani",
     subtitle = "Nazmani tribe",
@@ -2016,7 +1982,6 @@ NS.RegisterNamedMob(140616, {
         { "Status", "Killable" },
     },
     summary = [=[Rot-Fused Nazmani are risen dire troll zombies located in the Hall of Sanitation in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277547,
@@ -2030,7 +1995,7 @@ NS.RegisterNamedMob(140616, {
 -- === END: 140616 ===
 
 -- === ENTRY: 135824 ===
--- generated: 6114be2eccd5
+-- generated: c5d8294b3ab0
 NS.RegisterNamedMob(135824, {
     name = "Nerubian Voidweaver",
     subtitle = "Nerubian sage",
@@ -2044,7 +2009,6 @@ NS.RegisterNamedMob(135824, {
         { "Status", "Killable" },
     },
     summary = [=[Nerubian Voidweavers are nerubian sages located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267180,
@@ -2063,7 +2027,7 @@ NS.RegisterNamedMob(135824, {
 -- === END: 135824 ===
 
 -- === ENTRY: 140393 ===
--- generated: 75ae8c5c9182
+-- generated: b54dd1d6243a
 NS.RegisterNamedMob(140393, {
     name = "Tendril of Gore",
     subtitle = "Tentacle",
@@ -2077,7 +2041,6 @@ NS.RegisterNamedMob(140393, {
         { "Status", "Killable" },
     },
     summary = [=[Tendrils of Gore are tentacles located in Ruin's Descent in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275027,
@@ -2098,7 +2061,7 @@ NS.RegisterNamedMob(140393, {
 -- === END: 140393 ===
 
 -- === ENTRY: 142148 ===
--- generated: ac054bdbc6a9
+-- generated: 17baa7718d15
 NS.RegisterNamedMob(142148, {
     name = "Warmother Rakkali",
     subtitle = "Dire troll",
@@ -2112,7 +2075,6 @@ NS.RegisterNamedMob(142148, {
         { "Status", "Killable" },
     },
     summary = [=[Warmother Rakkali is a blood dire troll located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277813,
@@ -2149,7 +2111,7 @@ NS.RegisterNamedMob(142148, {
 -- === END: 142148 ===
 
 -- === ENTRY: 136461 ===
--- generated: ecb4d9c24799
+-- generated: 5e600a08b904
 NS.RegisterNamedMob(136461, {
     name = "Spawn of G'huun",
     subtitle = "Worm",
@@ -2164,7 +2126,6 @@ NS.RegisterNamedMob(136461, {
         { "Status", "Killable" },
     },
     summary = [=[Spawns of G'huun spawns during the encounter with G'huun in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 267813,
@@ -2187,7 +2148,7 @@ NS.RegisterNamedMob(136461, {
 -- === END: 136461 ===
 
 -- === ENTRY: 141935 ===
--- generated: 3a92551150e0
+-- generated: 270ac6287b7b
 NS.RegisterNamedMob(141935, {
     name = "Thrashing Crawg",
     subtitle = "Crawg",
@@ -2201,7 +2162,6 @@ NS.RegisterNamedMob(141935, {
         { "Status", "Killable" },
     },
     summary = [=[Thrashing Crawgs are crawgs located in the Hall of Sanitation in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277501,
@@ -2346,7 +2306,7 @@ NS.RegisterNamedMob(137119, {
 -- === END: 137119 ===
 
 -- === ENTRY: 134503 ===
--- generated: 07105282db09
+-- generated: 601ccd734b44
 NS.RegisterNamedMob(134503, {
     name = "Silithid Warrior",
     subtitle = "Silithid reaver",
@@ -2360,7 +2320,6 @@ NS.RegisterNamedMob(134503, {
         { "Status", "Killable" },
     },
     summary = [=[Silithid Warriors are silithid reavers located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264210,
@@ -2374,7 +2333,7 @@ NS.RegisterNamedMob(134503, {
 -- === END: 134503 ===
 
 -- === ENTRY: 142149 ===
--- generated: 0069c60bcbca
+-- generated: 0fdd28383cb0
 NS.RegisterNamedMob(142149, {
     name = "Nazmani Supplicant",
     subtitle = "Blood troll · Nazmani tribe",
@@ -2391,7 +2350,6 @@ NS.RegisterNamedMob(142149, {
     summary = [=[
         Nazmani Supplicants are blood trolls located in the Plague Vault in Uldir. They are transformed into Unworthy Vessels by Vectis.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277774,
@@ -2407,7 +2365,7 @@ NS.RegisterNamedMob(142149, {
 -- === END: 142149 ===
 
 -- === ENTRY: 135016 ===
--- generated: e24c365c7091
+-- generated: 40a97895ec7f
 NS.RegisterNamedMob(135016, {
     name = "Plague Amalgam",
     subtitle = "Mawfiend",
@@ -2421,7 +2379,6 @@ NS.RegisterNamedMob(135016, {
         { "Status", "Killable" },
     },
     summary = [=[Plague Amalgams are mawfiends created by Vectis in the Plague Vault in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265206,
@@ -2435,7 +2392,7 @@ NS.RegisterNamedMob(135016, {
 -- === END: 135016 ===
 
 -- === ENTRY: 142207 ===
--- generated: 8c52b802b8c6
+-- generated: ddd7d6250ce7
 NS.RegisterNamedMob(142207, {
     name = "Speaker Obara",
     subtitle = "Blood troll · Nazmani tribe",
@@ -2450,7 +2407,6 @@ NS.RegisterNamedMob(142207, {
         { "Status", "Killable" },
     },
     summary = [=[Speaker Obara is a blood troll located in the Plague Vault in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277813,
@@ -2504,7 +2460,7 @@ NS.RegisterNamedMob(142210, {
 -- === END: 142210 ===
 
 -- === ENTRY: 143067 ===
--- generated: ccab7a35f385
+-- generated: 8cc9f72838c9
 NS.RegisterNamedMob(143067, {
     name = "Resistant Bacterium",
     subtitle = "Mawfiend",
@@ -2518,7 +2474,6 @@ NS.RegisterNamedMob(143067, {
         { "Status", "Killable" },
     },
     summary = [=[Resistant Bacteria are mawfiends located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279669,
@@ -2534,7 +2489,7 @@ NS.RegisterNamedMob(143067, {
 -- === END: 143067 ===
 
 -- === ENTRY: 136502 ===
--- generated: 824bf2087a12
+-- generated: 6994a723ba19
 NS.RegisterNamedMob(136502, {
     name = "Nazmani Warmother",
     subtitle = "Dire troll · Nazmani tribe",
@@ -2549,7 +2504,6 @@ NS.RegisterNamedMob(136502, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Warmothers are blood dire trolls located along the Ring of Containment in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276710,
@@ -2568,7 +2522,7 @@ NS.RegisterNamedMob(136502, {
 -- === END: 136502 ===
 
 -- === ENTRY: 136495 ===
--- generated: 1fd3e416d2ee
+-- generated: 348705eca698
 NS.RegisterNamedMob(136495, {
     name = "Nazmani Reaver",
     subtitle = "Blood troll · Nazmani tribe",
@@ -2583,7 +2537,6 @@ NS.RegisterNamedMob(136495, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Reavers are blood trolls located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274802,
@@ -2607,7 +2560,7 @@ NS.RegisterNamedMob(136495, {
 -- === END: 136495 ===
 
 -- === ENTRY: 140591 ===
--- generated: 11e6987aeae5
+-- generated: a73f56d30012
 NS.RegisterNamedMob(140591, {
     name = "Qiraji Scarab (Uldir)",
     subtitle = "Beetle",
@@ -2621,7 +2574,6 @@ NS.RegisterNamedMob(140591, {
         { "Status", "Killable" },
     },
     summary = [=[Qiraji Scarabs are beetles located in the Archives of Eternity in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277440,
@@ -2635,7 +2587,7 @@ NS.RegisterNamedMob(140591, {
 -- === END: 140591 ===
 
 -- === ENTRY: 142800 ===
--- generated: 2b14150eaf8d
+-- generated: 60461ae919e6
 NS.RegisterNamedMob(142800, {
     name = "Nazmani Veinsplitter",
     subtitle = "Blood troll · Nazmani tribe",
@@ -2651,7 +2603,6 @@ NS.RegisterNamedMob(142800, {
         { "Status", "Killable" },
     },
     summary = [=[Nazmani Veinsplitters are blood trolls located at the Oblivion Door in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278866,
@@ -2674,7 +2625,7 @@ NS.RegisterNamedMob(142800, {
 -- === END: 142800 ===
 
 -- === ENTRY: 140594 ===
--- generated: 107020959963
+-- generated: a9ba6d446b93
 NS.RegisterNamedMob(140594, {
     name = "Silithid Hunter-Killer",
     subtitle = "Silithid wasp",
@@ -2688,7 +2639,6 @@ NS.RegisterNamedMob(140594, {
         { "Status", "Killable" },
     },
     summary = [=[Silithid Hunter-Killers are silithid wasps located in the Archives of Eternity in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277431,
@@ -2707,7 +2657,7 @@ NS.RegisterNamedMob(140594, {
 -- === END: 140594 ===
 
 -- === ENTRY: 136315 ===
--- generated: 6612e0342bd0
+-- generated: 5bac796439e6
 NS.RegisterNamedMob(136315, {
     name = "Remnant of Corruption (Uldir)",
     subtitle = "Ooze",
@@ -2723,7 +2673,6 @@ NS.RegisterNamedMob(136315, {
     summary = [=[
         Remnants of Corruption are oozes summoned during the MOTHER encounter at the Hall of Sanitation in Uldir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268198,
@@ -2739,7 +2688,7 @@ NS.RegisterNamedMob(136315, {
 -- === END: 136315 ===
 
 -- === ENTRY: 134442 ===
--- generated: 6a32dc3f0b03
+-- generated: bb61eeae42e0
 NS.RegisterNamedMob(134442, {
     name = "Vectis",
     subtitle = "Blood elemental",
@@ -2753,7 +2702,6 @@ NS.RegisterNamedMob(134442, {
         { "Status", "Killable" },
     },
     summary = [=[Vectis is a boss in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265129,
@@ -2905,7 +2853,7 @@ NS.RegisterNamedMob(134442, {
 -- === END: 134442 ===
 
 -- === ENTRY: 151653 ===
--- generated: 5d1bbc7e9288
+-- generated: 02ab4f3aa25f
 NS.RegisterNamedMob(151653, {
     name = "Void Tentacle",
     subtitle = "Tentacle",
@@ -2921,7 +2869,6 @@ NS.RegisterNamedMob(151653, {
     summary = [=[
         Void Tentacles are tentacles summoned by Faceless Subduers and K'thxx the Void Hunter at the Oblivion Door in Uldir.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293954,
@@ -3081,7 +3028,7 @@ NS.RegisterNamedMob(138967, {
 -- === END: 138967 ===
 
 -- === ENTRY: 142243 ===
--- generated: 368742e241ca
+-- generated: bdf5b850dd3e
 NS.RegisterNamedMob(142243, {
     name = "Warmother Van'ji",
     subtitle = "Dire troll",
@@ -3095,7 +3042,6 @@ NS.RegisterNamedMob(142243, {
         { "Status", "Killable" },
     },
     summary = [=[Warmother Van'ji is a blood dire troll located along the Ring of Containment in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262375,
@@ -3121,7 +3067,7 @@ NS.RegisterNamedMob(142243, {
 -- === END: 142243 ===
 
 -- === ENTRY: 138530 ===
--- generated: 37b046a28443
+-- generated: 454f675c0ccd
 NS.RegisterNamedMob(138530, {
     name = "Volatile Droplet",
     subtitle = "Ooze",
@@ -3135,7 +3081,6 @@ NS.RegisterNamedMob(138530, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Droplets are oozes located in Ruin's Descent in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272584,
@@ -3156,7 +3101,7 @@ NS.RegisterNamedMob(138530, {
 -- === END: 138530 ===
 
 -- === ENTRY: 134445 ===
--- generated: d9f521a597ec
+-- generated: 58d2d9b4cee1
 NS.RegisterNamedMob(134445, {
     name = "Zek'voz",
     subtitle = "Aqir goliath · Old Gods",
@@ -3171,7 +3116,6 @@ NS.RegisterNamedMob(134445, {
         { "Status", "Killable" },
     },
     summary = [=[Zek'voz is a boss in Uldir, fought in the Archives of Eternity.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 264954,
@@ -3348,7 +3292,7 @@ NS.RegisterNamedMob(134445, {
 -- === END: 134445 ===
 
 -- === ENTRY: 138324 ===
--- generated: 0f0d022478cf
+-- generated: 55c648bbd443
 NS.RegisterNamedMob(138324, {
     name = "Xalzaix",
     subtitle = "Merciless one",
@@ -3364,7 +3308,6 @@ NS.RegisterNamedMob(138324, {
     summary = [=[
         Xalzaix is a merciless one that belonged to the C'Thrax known as Mythrax the Unraveler. Defeated by the snake loa Sethraliss, Mythrax was resurrected millennia later during the Fourth War. Channeling his power into Xalzaix, the faceless general destroyed the Great Seal at the heart of the great pyramid of Dazar'alor. He used it once more when confronted in Uldir, but was killed by brave adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276922,
@@ -3399,7 +3342,7 @@ NS.RegisterNamedMob(138324, {
 -- === END: 138324 ===
 
 -- === ENTRY: 143065 ===
--- generated: cb8fd732968a
+-- generated: e053c191751f
 NS.RegisterNamedMob(143065, {
     name = "Viral Contagion",
     subtitle = "Blood orb",
@@ -3413,7 +3356,6 @@ NS.RegisterNamedMob(143065, {
         { "Status", "Killable" },
     },
     summary = [=[Viral Contagion is a blood orb located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279660,
@@ -3429,7 +3371,7 @@ NS.RegisterNamedMob(143065, {
 -- === END: 143065 ===
 
 -- === ENTRY: 142242 ===
--- generated: ab2df2d4ef14
+-- generated: f60badb64997
 NS.RegisterNamedMob(142242, {
     name = "Warmother Ye'du",
     subtitle = "Dire troll",
@@ -3443,7 +3385,6 @@ NS.RegisterNamedMob(142242, {
         { "Status", "Killable" },
     },
     summary = [=[Warmother Ye'du is a blood dire troll located in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276710,
@@ -3469,7 +3410,7 @@ NS.RegisterNamedMob(142242, {
 -- === END: 142242 ===
 
 -- === ENTRY: 139487 ===
--- generated: 5eabfe627a10
+-- generated: 64d1baff2f6f
 NS.RegisterNamedMob(139487, {
     name = "Vision of Madness",
     subtitle = "Voidwraith",
@@ -3483,7 +3424,6 @@ NS.RegisterNamedMob(139487, {
         { "Status", "Killable" },
     },
     summary = [=[Visions of Madness are voidwraiths located in the Festering Core in Uldir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 274019,

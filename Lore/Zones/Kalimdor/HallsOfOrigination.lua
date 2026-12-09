@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 39731 ===
--- generated: 8131a9ab6826
+-- generated: 3ee6b190c209
 NS.RegisterNamedMob(39731, {
     name = "Ammunae",
     subtitle = "Titanic watcher",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(39731, {
         { "Status", "Killable (WoW), Deceased (lore)" },
     },
     summary = [=[Ammunae, Construct of Life, is a boss in Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wither",
@@ -135,7 +134,7 @@ NS.RegisterNamedMob(39731, {
 -- === END: 39731 ===
 
 -- === ENTRY: 40620 ===
--- generated: d4e71eb6a625
+-- generated: 278f7760a80e
 NS.RegisterNamedMob(40620, {
     name = "Bloodpetal Blossom",
     subtitle = "Lasher",
@@ -151,7 +150,6 @@ NS.RegisterNamedMob(40620, {
     summary = [=[
         Bloodpetal Blossom is created during the Ammunae encounter in the Halls of Origination when he infuses a Seedling Pod with Life Energy.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76044,
@@ -167,7 +165,7 @@ NS.RegisterNamedMob(40620, {
 -- === END: 40620 ===
 
 -- === ENTRY: 154554 ===
--- generated: 3f54c2dd2417
+-- generated: b198c2d76c10
 NS.RegisterNamedMob(154554, {
     name = "Amathet Guardian (Halls of Origination)",
     subtitle = "Tol'vir · Amathet",
@@ -182,7 +180,6 @@ NS.RegisterNamedMob(154554, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Guardians are tol'vir located in the Halls of Origination during The Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312978,
@@ -198,7 +195,7 @@ NS.RegisterNamedMob(154554, {
 -- === END: 154554 ===
 
 -- === ENTRY: 39721 ===
--- generated: 9bb8408bf194
+-- generated: 00ad1f868a5b
 NS.RegisterNamedMob(39721, {
     name = "Celestial Call",
     subtitle = "Titanic watcher",
@@ -213,7 +210,6 @@ NS.RegisterNamedMob(39721, {
     summary = [=[
         Celestial Call is one of the three aspects that appears during the fight against Isiset in the Halls of Origination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Barrage",
@@ -226,7 +222,7 @@ NS.RegisterNamedMob(39721, {
 -- === END: 39721 ===
 
 -- === ENTRY: 40787 ===
--- generated: 4033f36952ba
+-- generated: 2fd7a1b5f80e
 NS.RegisterNamedMob(40787, {
     name = "Dustbone Horror",
     subtitle = "Skeleton",
@@ -239,7 +235,6 @@ NS.RegisterNamedMob(40787, {
         { "Location", "Halls of Origination" },
     },
     summary = [=[Dustbone Horrors are skeletons found in Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 75453,
@@ -253,7 +248,7 @@ NS.RegisterNamedMob(40787, {
 -- === END: 40787 ===
 
 -- === ENTRY: 39720 ===
--- generated: 4b7a1e65eb86
+-- generated: 53ada196cddc
 NS.RegisterNamedMob(39720, {
     name = "Astral Rain",
     subtitle = "Titanic watcher",
@@ -268,7 +263,6 @@ NS.RegisterNamedMob(39720, {
     summary = [=[
         Astral Rain is one of the three aspects that appears during the fight against Isiset in the Halls of Origination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Astral Rain",
@@ -281,7 +275,7 @@ NS.RegisterNamedMob(39720, {
 -- === END: 39720 ===
 
 -- === ENTRY: 39788 ===
--- generated: ccebd6f987a0
+-- generated: 76ac4484de9b
 NS.RegisterNamedMob(39788, {
     name = "Anraphet",
     subtitle = "Uldum watcher",
@@ -297,7 +291,6 @@ NS.RegisterNamedMob(39788, {
     summary = [=[
         Anraphet is a boss in the Halls of Origination. He emerges from the control room in the far end of the Vault of Lights after players have opened the door by defeating the Water Warden, Earth Warden, Air Warden, and Flame Warden. Anraphet needs to be defeated in order to allow access to the second floor of the Maker's Rise from the Maker's Lift Controller (and with it the last four bosses of the instance).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nemesis Strike",
@@ -404,7 +397,7 @@ NS.RegisterNamedMob(158168, {
 -- === END: 158168 ===
 
 -- === ENTRY: 158169 ===
--- generated: 85076f8b4d1d
+-- generated: 3abf3c872a6b
 NS.RegisterNamedMob(158169, {
     name = "Devout Disciple",
     subtitle = "K'thir",
@@ -417,7 +410,6 @@ NS.RegisterNamedMob(158169, {
         { "Location", "Halls of Origination" },
     },
     summary = [=[Devout Disciples are k'thir located in the Halls of Origination during Deeper Into the Darkness.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298025,
@@ -431,7 +423,7 @@ NS.RegisterNamedMob(158169, {
 -- === END: 158169 ===
 
 -- === ENTRY: 39795 ===
--- generated: 0778e1edfd12
+-- generated: 2e9477d17470
 NS.RegisterNamedMob(39795, {
     name = "Celestial Familiar",
     subtitle = "Spark",
@@ -444,7 +436,6 @@ NS.RegisterNamedMob(39795, {
         { "Location", "Seat of Magic, Halls of Origination" },
     },
     summary = [=[Celestial Familiars are sparks located in the Seat of Magic in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74374,
@@ -458,7 +449,7 @@ NS.RegisterNamedMob(39795, {
 -- === END: 39795 ===
 
 -- === ENTRY: 154552 ===
--- generated: 056ac934e251
+-- generated: a72211d2a6a9
 NS.RegisterNamedMob(154552, {
     name = "Amathet Zealot (Halls of Origination)",
     subtitle = "Tol'vir · Amathet",
@@ -473,7 +464,6 @@ NS.RegisterNamedMob(154552, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Zealots are tol'vir located in the Halls of Origination during The Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312413,
@@ -511,7 +501,7 @@ NS.RegisterNamedMob(40669, {
 -- === END: 40669 ===
 
 -- === ENTRY: 40310 ===
--- generated: 2803222dd330
+-- generated: a175ff022e95
 NS.RegisterNamedMob(40310, {
     name = "Blistering Scarab",
     subtitle = "Beetle",
@@ -524,7 +514,6 @@ NS.RegisterNamedMob(40310, {
         { "Location", "Halls of Origination" },
     },
     summary = [=[Blistering Scarabs are beetles found in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrosive Spray",
@@ -545,7 +534,7 @@ NS.RegisterNamedMob(40310, {
 -- === END: 40310 ===
 
 -- === ENTRY: 39425 ===
--- generated: ac94269bd861
+-- generated: ee815a8bb8c6
 NS.RegisterNamedMob(39425, {
     name = "Temple Guardian Anhuur",
     subtitle = "Tol'vir",
@@ -559,7 +548,6 @@ NS.RegisterNamedMob(39425, {
         { "Status", "Killable" },
     },
     summary = [=[Temple Guardian Anhuur is a boss of the Halls of Origination in World of Warcraft: Cataclysm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Light",
@@ -655,7 +643,7 @@ NS.RegisterNamedMob(39425, {
 -- === END: 39425 ===
 
 -- === ENTRY: 154555 ===
--- generated: 46e54b7d47ec
+-- generated: 866b10a79747
 NS.RegisterNamedMob(154555, {
     name = "Amathet Artificer (Halls of Origination)",
     subtitle = "Tol'vir · Amathet",
@@ -670,7 +658,6 @@ NS.RegisterNamedMob(154555, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Artificers are tol'vir located in the Halls of Origination during The Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312973,
@@ -691,7 +678,7 @@ NS.RegisterNamedMob(154555, {
 -- === END: 154555 ===
 
 -- === ENTRY: 154550 ===
--- generated: 7675b668e787
+-- generated: ca4e5dc4066f
 NS.RegisterNamedMob(154550, {
     name = "Amathet Sun Priest (Halls of Origination)",
     subtitle = "Tol'vir · Amathet",
@@ -708,7 +695,6 @@ NS.RegisterNamedMob(154550, {
     summary = [=[
         Amathet Sun Priests are tol'vir located in the Halls of Origination during The Halls of Origination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313151,
@@ -734,7 +720,7 @@ NS.RegisterNamedMob(154550, {
 -- === END: 154550 ===
 
 -- === ENTRY: 39803 ===
--- generated: 127a8cf5c26f
+-- generated: 8b23f9116224
 NS.RegisterNamedMob(39803, {
     name = "Air Warden",
     subtitle = "Unbound air elemental",
@@ -748,7 +734,6 @@ NS.RegisterNamedMob(39803, {
         { "Status", "Killable" },
     },
     summary = [=[Air Warden is an unbound air elemental found in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77334,
@@ -783,7 +768,7 @@ NS.RegisterNamedMob(40630, {
 -- === END: 40630 ===
 
 -- === ENTRY: 154619 ===
--- generated: 6da21ea849aa
+-- generated: 1cb81d7bd068
 NS.RegisterNamedMob(154619, {
     name = "Watcher Aum-ka",
     subtitle = "Uldum watcher",
@@ -799,7 +784,6 @@ NS.RegisterNamedMob(154619, {
     summary = [=[
         Watcher Aum-ka is an Uldum watcher located at the Maker's Rise in the Halls of Origination during The Halls of Origination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317595,
@@ -839,7 +823,7 @@ NS.RegisterNamedMob(40106, {
 -- === END: 40106 ===
 
 -- === ENTRY: 40170 ===
--- generated: 42d2707ed707
+-- generated: 2a0e1e8cc23b
 NS.RegisterNamedMob(40170, {
     name = "Spatial Anomaly",
     subtitle = "Arcane elemental",
@@ -852,7 +836,6 @@ NS.RegisterNamedMob(40170, {
         { "Location", "Halls of Origination" },
     },
     summary = [=[Spatial Anomalies are arcane elementals found in Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74888,
@@ -871,7 +854,7 @@ NS.RegisterNamedMob(40170, {
 -- === END: 40170 ===
 
 -- === ENTRY: 39801 ===
--- generated: 1c5f1ebb7255
+-- generated: fca889cfe4c8
 NS.RegisterNamedMob(39801, {
     name = "Earth Warden",
     subtitle = "Unbound earth elemental",
@@ -885,7 +868,6 @@ NS.RegisterNamedMob(39801, {
         { "Status", "Killable" },
     },
     summary = [=[Earth Warden is an unbound earth elemental found in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77235,
@@ -925,7 +907,7 @@ NS.RegisterNamedMob(40668, {
 -- === END: 40668 ===
 
 -- === ENTRY: 39732 ===
--- generated: 4294cd2aa08d
+-- generated: 8318d30880f9
 NS.RegisterNamedMob(39732, {
     name = "Setesh",
     subtitle = "Titanic watcher",
@@ -942,7 +924,6 @@ NS.RegisterNamedMob(39732, {
     summary = [=[
         Setesh, Construct of Destruction, is a boss of the Halls of Origination in World of Warcraft: Cataclysm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chaos Bolt",
@@ -1066,7 +1047,7 @@ NS.RegisterNamedMob(39732, {
 -- === END: 39732 ===
 
 -- === ENTRY: 161953 ===
--- generated: bb0ed2cf5740
+-- generated: 59e9d4facee5
 NS.RegisterNamedMob(161953, {
     name = "Inimot, the Radiant Blade",
     subtitle = "Tol'vir · Amathet",
@@ -1081,7 +1062,6 @@ NS.RegisterNamedMob(161953, {
         { "Status", "Killable" },
     },
     summary = [=[Inimot, the Radiant Blade is a tol'vir located in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313085,
@@ -1123,7 +1103,7 @@ NS.RegisterNamedMob(161953, {
 -- === END: 161953 ===
 
 -- === ENTRY: 39587 ===
--- generated: 125656054ba7
+-- generated: d7bd2e2af6a4
 NS.RegisterNamedMob(39587, {
     name = "Isiset",
     subtitle = "Titanic watcher",
@@ -1138,7 +1118,6 @@ NS.RegisterNamedMob(39587, {
         { "Status", "Killable (WoW), Deceased (lore)" },
     },
     summary = [=[Isiset, Construct of Magic, is a boss of the Halls of Origination in World of Warcraft: Cataclysm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Supernova",
@@ -1241,7 +1220,7 @@ NS.RegisterNamedMob(39587, {
 -- === END: 39587 ===
 
 -- === ENTRY: 39800 ===
--- generated: 264896052069
+-- generated: f5872a081ae6
 NS.RegisterNamedMob(39800, {
     name = "Flame Warden (fire elemental)",
     subtitle = "Unbound fire elemental",
@@ -1255,7 +1234,6 @@ NS.RegisterNamedMob(39800, {
         { "Status", "Killable" },
     },
     summary = [=[Flame Wardens are unbound fire elementals in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77273,
@@ -1281,7 +1259,7 @@ NS.RegisterNamedMob(39800, {
 -- === END: 39800 ===
 
 -- === ENTRY: 39444 ===
--- generated: 0abe0a7853bf
+-- generated: e3b8d8f45e12
 NS.RegisterNamedMob(39444, {
     name = "Pit Viper",
     subtitle = "Snake",
@@ -1294,7 +1272,6 @@ NS.RegisterNamedMob(39444, {
         { "Location", "Chamber of Prophecy, Halls of Origination" },
     },
     summary = [=[Pit Vipers are snakes found in the Chamber of Prophecy in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 74538,
@@ -1346,7 +1323,7 @@ NS.RegisterNamedMob(40033, {
 -- === END: 40033 ===
 
 -- === ENTRY: 163423 ===
--- generated: cfd0789b34d9
+-- generated: b950426448d6
 NS.RegisterNamedMob(163423, {
     name = "Radiating Blade",
     subtitle = "Animated object",
@@ -1361,7 +1338,6 @@ NS.RegisterNamedMob(163423, {
     summary = [=[
         Radiating Blade is an animated weapon summoned by Inimot, the Radiant Blade in the Halls of Origination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317857,
@@ -1377,7 +1353,7 @@ NS.RegisterNamedMob(163423, {
 -- === END: 163423 ===
 
 -- === ENTRY: 39428 ===
--- generated: d83c10d41179
+-- generated: f5f887582a63
 NS.RegisterNamedMob(39428, {
     name = "Earthrager Ptah",
     subtitle = "Bone wraith",
@@ -1396,7 +1372,6 @@ NS.RegisterNamedMob(39428, {
 
         It reappears in a vision of N'Zoth as Ptah the Corrupted, being surrounded by Devout Disciples in the Tomb of the Earthrager.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77370,
@@ -1518,7 +1493,7 @@ NS.RegisterNamedMob(40585, {
 -- === END: 40585 ===
 
 -- === ENTRY: 158171 ===
--- generated: 900a6621587e
+-- generated: 6172318e2df1
 NS.RegisterNamedMob(158171, {
     name = "Faceless Destroyer (Halls of Origination)",
     subtitle = "N'raqi · Black Empire",
@@ -1533,7 +1508,6 @@ NS.RegisterNamedMob(158171, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Destroyers are n'raqi located in the Halls of Origination during Deeper Into the Darkness.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296718,
@@ -1561,7 +1535,7 @@ NS.RegisterNamedMob(158171, {
 -- === END: 158171 ===
 
 -- === ENTRY: 39378 ===
--- generated: 76df52034c05
+-- generated: b0847d460538
 NS.RegisterNamedMob(39378, {
     name = "Rajh",
     subtitle = "Titanic watcher",
@@ -1580,7 +1554,6 @@ NS.RegisterNamedMob(39378, {
 
         He is arguably the final boss of the dungeon as killing him awards the dungeon achievement, despite the four watchers being kill-able in any order. It is also impossible to kick players from the party using the "vote to kick" feature or to find replacements using the Dungeon Finder after defeating him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sun Strike",
@@ -1695,7 +1668,7 @@ NS.RegisterNamedMob(39378, {
 -- === END: 39378 ===
 
 -- === ENTRY: 161562 ===
--- generated: d1fbcbe11efe
+-- generated: e680d7ac86c6
 NS.RegisterNamedMob(161562, {
     name = "General Shar'az",
     subtitle = "N'raqi · Black Empire",
@@ -1714,7 +1687,6 @@ NS.RegisterNamedMob(161562, {
 
         In the vision during Deeper Into the Darkness, a Faceless Destroyer appears in his place.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296718,
@@ -1735,7 +1707,7 @@ NS.RegisterNamedMob(161562, {
 -- === END: 161562 ===
 
 -- === ENTRY: 51329 ===
--- generated: 9463c353bbd1
+-- generated: 263b2963e867
 NS.RegisterNamedMob(51329, {
     name = "Seedling Pod",
     subtitle = "Spore",
@@ -1748,7 +1720,6 @@ NS.RegisterNamedMob(51329, {
         { "Location", "Halls of Origination" },
     },
     summary = [=[Seedling Pod is part of the Ammunae encounter in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Energize",
@@ -1826,7 +1797,7 @@ NS.RegisterNamedMob(40252, {
 -- === END: 40252 ===
 
 -- === ENTRY: 48139 ===
--- generated: c35e7ac0fe3e
+-- generated: 0357c7f93ebf
 NS.RegisterNamedMob(48139, {
     name = "Temple Swiftstalker",
     subtitle = "Tol'vir",
@@ -1841,7 +1812,6 @@ NS.RegisterNamedMob(48139, {
     summary = [=[
         Temple Swiftstalkers are tol'vir mobs inside the Halls of Origination. Because of their annoying and dangerous ranged abilities, they are best suited CC'ed and killed last.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charged Shot",
@@ -1864,7 +1834,7 @@ NS.RegisterNamedMob(48139, {
 -- === END: 48139 ===
 
 -- === ENTRY: 157137 ===
--- generated: b9e8f243db0a
+-- generated: dc3c01bfe571
 NS.RegisterNamedMob(157137, {
     name = "Terror Tendril",
     subtitle = "Tentacle · Black Empire",
@@ -1881,7 +1851,6 @@ NS.RegisterNamedMob(157137, {
     summary = [=[
         The Terror Tendril is a tentacle that appears at the Maker's Rise in the Halls of Origination during Deeper Into the Darkness.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292828,
@@ -1902,7 +1871,7 @@ NS.RegisterNamedMob(157137, {
 -- === END: 157137 ===
 
 -- === ENTRY: 48143 ===
--- generated: 3852e0ef9dc2
+-- generated: 1acfdf35fa62
 NS.RegisterNamedMob(48143, {
     name = "Temple Fireshaper",
     subtitle = "Tol'vir",
@@ -1915,7 +1884,6 @@ NS.RegisterNamedMob(48143, {
         { "Location", "Halls of Origination" },
     },
     summary = [=[Temple Fireshapers are tol'vir inside the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Eruption",
@@ -2002,7 +1970,7 @@ NS.RegisterNamedMob(39369, {
 -- === END: 39369 ===
 
 -- === ENTRY: 48141 ===
--- generated: ce21905c9d74
+-- generated: 8816a1a2192d
 NS.RegisterNamedMob(48141, {
     name = "Temple Shadowlancer",
     subtitle = "Tol'vir",
@@ -2015,7 +1983,6 @@ NS.RegisterNamedMob(48141, {
         { "Location", "Halls of Origination" },
     },
     summary = [=[Temple Shadowlancers are tol'vir mobs inside the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89560,
@@ -2088,7 +2055,7 @@ NS.RegisterNamedMob(41371, {
 -- === END: 41371 ===
 
 -- === ENTRY: 39373 ===
--- generated: 710acbd2380a
+-- generated: 7ea2ed559426
 NS.RegisterNamedMob(39373, {
     name = "Sun-Touched Speaker",
     subtitle = "Anubisath",
@@ -2102,7 +2069,6 @@ NS.RegisterNamedMob(39373, {
         { "Status", "Killable" },
     },
     summary = [=[The Sun-Touched Speaker is an anubisath found in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 73861,
@@ -2148,7 +2114,7 @@ NS.RegisterNamedMob(40251, {
 -- === END: 40251 ===
 
 -- === ENTRY: 39722 ===
--- generated: 6c85e9cf18a4
+-- generated: fe3bbb850b16
 NS.RegisterNamedMob(39722, {
     name = "Veil of Sky",
     subtitle = "Titanic watcher",
@@ -2163,7 +2129,6 @@ NS.RegisterNamedMob(39722, {
     summary = [=[
         Veil of Sky is one of the three aspects that appears during the fight against Isiset in the Halls of Origination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Veil of Sky",
@@ -2178,7 +2143,7 @@ NS.RegisterNamedMob(39722, {
 -- === END: 39722 ===
 
 -- === ENTRY: 39440 ===
--- generated: ec2c7341574c
+-- generated: c75d811b023a
 NS.RegisterNamedMob(39440, {
     name = "Venomous Skitterer",
     subtitle = "Beetle",
@@ -2193,7 +2158,6 @@ NS.RegisterNamedMob(39440, {
     summary = [=[
         Venomous Skitterers are beetles found in the Halls of Origination. This beetle has a unique purple skin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blinding Toxin",
@@ -2239,7 +2203,7 @@ NS.RegisterNamedMob(41374, {
 -- === END: 41374 ===
 
 -- === ENTRY: 41364 ===
--- generated: 736a6ef868b0
+-- generated: 4a1bb2d0cf2c
 NS.RegisterNamedMob(41364, {
     name = "Void Lord (Halls of Origination)",
     subtitle = "Void god",
@@ -2255,7 +2219,6 @@ NS.RegisterNamedMob(41364, {
     summary = [=[
         Void Lord is a void god who appears at the Seat of Destruction in the Halls of Origination, restrained within an Anti-Magic Prison by two of Setesh's Void Seekers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt Volley",
@@ -2276,7 +2239,7 @@ NS.RegisterNamedMob(41364, {
 -- === END: 41364 ===
 
 -- === ENTRY: 41208 ===
--- generated: 53e079db874f
+-- generated: 10019bf8d1a0
 NS.RegisterNamedMob(41208, {
     name = "Void Sentinel (Halls of Origination)",
     subtitle = "Arcane golem",
@@ -2289,7 +2252,6 @@ NS.RegisterNamedMob(41208, {
         { "Location", "Halls of Origination" },
     },
     summary = [=[Void Sentinels are found in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Barrier",
@@ -2308,7 +2270,7 @@ NS.RegisterNamedMob(41208, {
 -- === END: 41208 ===
 
 -- === ENTRY: 154727 ===
--- generated: 7b2a4fe3a0ae
+-- generated: 6999a7901d8d
 NS.RegisterNamedMob(154727, {
     name = "Sun Prophet Tenhamen",
     subtitle = "Amathet, Black Empire",
@@ -2324,7 +2286,6 @@ NS.RegisterNamedMob(154727, {
     summary = [=[
         Sun Prophet Tenhamen is a tol'vir located in the Vault of Lights in the Halls of Origination during The Halls of Origination. Once weakened, he will reveal his true form, Shith'rus the Manipulator, a n'raqi.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166139,
@@ -2372,7 +2333,7 @@ NS.RegisterNamedMob(154727, {
 -- === END: 154727 ===
 
 -- === ENTRY: 48140 ===
--- generated: 41ae68a72087
+-- generated: 19b0f7bbc574
 NS.RegisterNamedMob(48140, {
     name = "Temple Runecaster",
     subtitle = "Tol'vir",
@@ -2387,7 +2348,6 @@ NS.RegisterNamedMob(48140, {
     summary = [=[
         Temple Runecasters are tol'vir mobs inside the Halls of Origination. Their healing ability makes them an interrupt priority.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of the Runecaster",
@@ -2429,7 +2389,7 @@ NS.RegisterNamedMob(39802, {
 -- === END: 39802 ===
 
 -- === ENTRY: 157483 ===
--- generated: 551ae0d9718a
+-- generated: c9cc38d7dda6
 NS.RegisterNamedMob(157483, {
     name = "Ysedra the Darkener",
     subtitle = "Human · Black Empire",
@@ -2444,7 +2404,6 @@ NS.RegisterNamedMob(157483, {
         { "Status", "Killable" },
     },
     summary = [=[Ysedra the Darkener is a human located atop the Maker's Rise in the Halls of Origination.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130260,

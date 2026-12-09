@@ -197,7 +197,7 @@ NS.RegisterNamedMob(11262, {
 -- === END: 11262 ===
 
 -- === ENTRY: 36561 ===
--- generated: 8d74686a57b5
+-- generated: 130a877d7009
 NS.RegisterNamedMob(36561, {
     name = "Onyxian Lair Guard",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -214,7 +214,6 @@ NS.RegisterNamedMob(36561, {
     summary = [=[
         Onyxian Lair Guard are black dragonspawn found in Onyxia's Lair. They will spawn periodically during the second phase of the Onyxia encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68958,
@@ -239,7 +238,7 @@ NS.RegisterNamedMob(36561, {
 -- === END: 36561 ===
 
 -- === ENTRY: 12129 ===
--- generated: 483cef06c111
+-- generated: 7be7acbf2479
 NS.RegisterNamedMob(12129, {
     name = "Onyxian Warder",
     subtitle = "Black dragonspawn · Black dragonflight",
@@ -254,7 +253,6 @@ NS.RegisterNamedMob(12129, {
         { "Location", "Onyxia's Lair" },
     },
     summary = [=[Onyxian Warder can be found in Onyxia's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cleave",

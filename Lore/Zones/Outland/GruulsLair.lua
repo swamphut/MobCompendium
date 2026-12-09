@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 18835 ===
--- generated: a059a5e12783
+-- generated: 8b1fa51c6ec1
 NS.RegisterNamedMob(18835, {
     name = "Kiggler the Crazed",
     subtitle = "Ogre mage · Bladespire clan",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(18835, {
         { "Status", "Killable" },
     },
     summary = [=[Kiggler the Crazed is part of the High King Maulgar boss encounter in Gruul's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33237,
@@ -81,7 +80,7 @@ NS.RegisterNamedMob(18847, {
 -- === END: 18847 ===
 
 -- === ENTRY: 18832 ===
--- generated: 13669d61053c
+-- generated: e2fc4e5ddd2e
 NS.RegisterNamedMob(18832, {
     name = "Krosh Firehand",
     subtitle = "Ogre mage · Bladespire clan",
@@ -96,7 +95,6 @@ NS.RegisterNamedMob(18832, {
         { "Status", "Killable" },
     },
     summary = [=[Krosh Firehand is an ogre-magi that belongs to High King Maulgar's council of ogres.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33061,
@@ -405,7 +403,7 @@ NS.RegisterNamedMob(18831, {
 -- === END: 18831 ===
 
 -- === ENTRY: 18836 ===
--- generated: 2e357d2bb81f
+-- generated: 6c73deea01a0
 NS.RegisterNamedMob(18836, {
     name = "Blindeye the Seer",
     subtitle = "Ogre mage · Bladespire clan",
@@ -420,7 +418,6 @@ NS.RegisterNamedMob(18836, {
         { "Status", "Killable" },
     },
     summary = [=[Blindeye the Seer is part of the High King Maulgar boss encounter in Gruul's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Greater Power Word",
@@ -461,7 +458,7 @@ NS.RegisterNamedMob(18836, {
 -- === END: 18836 ===
 
 -- === ENTRY: 21350 ===
--- generated: 0ebc5d4e16eb
+-- generated: 91dd60242981
 NS.RegisterNamedMob(21350, {
     name = "Gronn-Priest",
     subtitle = "Ogre mage · Bladespire clan",
@@ -475,7 +472,6 @@ NS.RegisterNamedMob(21350, {
         { "Location", "Gruul's Lair" },
     },
     summary = [=[Gronn-Priests are ogres found in Gruul's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Heal",
@@ -502,7 +498,7 @@ NS.RegisterNamedMob(21350, {
 -- === END: 21350 ===
 
 -- === ENTRY: 19044 ===
--- generated: d57ff32b9cd0
+-- generated: 54eaee7d17ea
 NS.RegisterNamedMob(19044, {
     name = "Gruul the Dragonkiller (tactics)",
     subtitle = "Gronn · Himself, Illidari",
@@ -517,7 +513,6 @@ NS.RegisterNamedMob(19044, {
         { "Status", "Killable" },
     },
     summary = [=[Gruul the Dragonkiller is the final boss in his lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Basic Melee",
@@ -657,7 +652,7 @@ NS.RegisterNamedMob(19044, {
 -- === END: 19044 ===
 
 -- === ENTRY: 19389 ===
--- generated: f9fae7bf4172
+-- generated: 548215d78312
 NS.RegisterNamedMob(19389, {
     name = "Lair Brute",
     subtitle = "Ogre · Bladespire clan",
@@ -671,7 +666,6 @@ NS.RegisterNamedMob(19389, {
         { "Location", "Gruul's Lair" },
     },
     summary = [=[Lair Brutes are ogres located in Gruul's Lair.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge",

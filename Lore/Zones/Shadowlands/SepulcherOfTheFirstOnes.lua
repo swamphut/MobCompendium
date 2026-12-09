@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 184737 ===
--- generated: 036770f48a0b
+-- generated: 208400b171b1
 NS.RegisterNamedMob(184737, {
     name = "Acquisitions Automa",
     subtitle = "Geomental",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(184737, {
         { "Status", "Killable" },
     },
     summary = [=[Acquisitions Automa are geomentals located in Endless Foundry in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364330,
@@ -49,7 +48,7 @@ NS.RegisterNamedMob(184737, {
 -- === END: 184737 ===
 
 -- === ENTRY: 184539 ===
--- generated: bb7a687d30e4
+-- generated: 3a344a114bb4
 NS.RegisterNamedMob(184539, {
     name = "Automated Eliminator",
     subtitle = "Automa",
@@ -63,7 +62,6 @@ NS.RegisterNamedMob(184539, {
         { "Location", "Eternal Watch, Sepulcher of the First Ones" },
     },
     summary = [=[Automated Eliminators are automa located at the Eternal Watch in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359282,
@@ -92,7 +90,7 @@ NS.RegisterNamedMob(184539, {
 -- === END: 184539 ===
 
 -- === ENTRY: 183416 ===
--- generated: 96d202050772
+-- generated: 1636ffb49b88
 NS.RegisterNamedMob(183416, {
     name = "Bound Realmbreaker",
     subtitle = "Automa · Mawsworn",
@@ -107,7 +105,6 @@ NS.RegisterNamedMob(183416, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Realmbreakers are automa located in the Genesis Cradle in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365953,
@@ -161,7 +158,7 @@ NS.RegisterNamedMob(184005, {
 -- === END: 184005 ===
 
 -- === ENTRY: 181011 ===
--- generated: b053d1766dbb
+-- generated: 1089aa79ebf7
 NS.RegisterNamedMob(181011, {
     name = "Ancient Guardian (Sepulcher of the First Ones)",
     subtitle = "Geomental",
@@ -175,7 +172,6 @@ NS.RegisterNamedMob(181011, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Guardians are geomentals located in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366102,
@@ -224,7 +220,7 @@ NS.RegisterNamedMob(184921, {
 -- === END: 184921 ===
 
 -- === ENTRY: 183398 ===
--- generated: cf5e2ccc0129
+-- generated: 264c2f64f182
 NS.RegisterNamedMob(183398, {
     name = "Ancient Sentinel (Sepulcher of the First Ones)",
     subtitle = "Automa",
@@ -238,7 +234,6 @@ NS.RegisterNamedMob(183398, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Sentinels are automa located in Genesis Cradle in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365168,
@@ -266,7 +261,7 @@ NS.RegisterNamedMob(183398, {
 -- === END: 183398 ===
 
 -- === ENTRY: 184603 ===
--- generated: 0cb7817ba708
+-- generated: cfdef18b110d
 NS.RegisterNamedMob(184603, {
     name = "Ancient Bufonid",
     subtitle = "Bufonid",
@@ -280,7 +275,6 @@ NS.RegisterNamedMob(184603, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Bufonids are bufonids located at the Eternal Watch in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365365,
@@ -301,7 +295,7 @@ NS.RegisterNamedMob(184603, {
 -- === END: 184603 ===
 
 -- === ENTRY: 184954 ===
--- generated: 03c1a9d8c711
+-- generated: 86656f4c899b
 NS.RegisterNamedMob(184954, {
     name = "Ancient Shaper",
     subtitle = "Automa",
@@ -316,7 +310,6 @@ NS.RegisterNamedMob(184954, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Shapers are automa located in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365626,
@@ -548,7 +541,7 @@ NS.RegisterNamedMob(181954, {
 -- === END: 181954 ===
 
 -- === ENTRY: 183928 ===
--- generated: 256814fd75a9
+-- generated: 7f9a655c7f9e
 NS.RegisterNamedMob(183928, {
     name = "Automated Defense Matrix",
     subtitle = "Automa",
@@ -564,7 +557,6 @@ NS.RegisterNamedMob(183928, {
     summary = [=[
         Automated Defense Matrix is an automa located at the Eternal Watch in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360404,
@@ -578,7 +570,7 @@ NS.RegisterNamedMob(183928, {
 -- === END: 183928 ===
 
 -- === ENTRY: 183839 ===
--- generated: 6ab57bc0c8f7
+-- generated: 78fd5fc99ec6
 NS.RegisterNamedMob(183839, {
     name = "Cartel Plunderer",
     subtitle = "Broker · Cartel Xy",
@@ -594,7 +586,6 @@ NS.RegisterNamedMob(183839, {
         { "Status", "Killable" },
     },
     summary = [=[Cartel Plunderers are brokers located in Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363575,
@@ -617,7 +608,7 @@ NS.RegisterNamedMob(183839, {
 -- === END: 183839 ===
 
 -- === ENTRY: 184792 ===
--- generated: 40372d31a425
+-- generated: b2f8a45e6b8b
 NS.RegisterNamedMob(184792, {
     name = "Cartel Overseer",
     subtitle = "Broker · Cartel Xy",
@@ -631,7 +622,6 @@ NS.RegisterNamedMob(184792, {
         { "Location", "Sepulcher of the First Ones" },
     },
     summary = [=[Cartel Overseers are brokers located in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365682,
@@ -654,7 +644,7 @@ NS.RegisterNamedMob(184792, {
 -- === END: 184792 ===
 
 -- === ENTRY: 183438 ===
--- generated: 26c29831e491
+-- generated: 81280d7a2f94
 NS.RegisterNamedMob(183438, {
     name = "Chainbound Construct (Sepulcher of the First Ones)",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -671,7 +661,6 @@ NS.RegisterNamedMob(183438, {
     summary = [=[
         Chainbound Constructs are Mawsworn constructs located in the Genesis Cradle in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365723,
@@ -685,7 +674,7 @@ NS.RegisterNamedMob(183438, {
 -- === END: 183438 ===
 
 -- === ENTRY: 182778 ===
--- generated: 2bbc5da13485
+-- generated: 55c6de159e28
 NS.RegisterNamedMob(182778, {
     name = "Collapsing Quasar",
     subtitle = "Named Creature",
@@ -699,7 +688,6 @@ NS.RegisterNamedMob(182778, {
     summary = [=[
         Collapsing Quasars are summoned by Rygelon at the Blind Watcher in the Sepulcher of the First Ones. They will path towards him, granting him Quasar Radiation when they reach him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364569,
@@ -722,7 +710,7 @@ NS.RegisterNamedMob(182778, {
 -- === END: 182778 ===
 
 -- === ENTRY: 184520 ===
--- generated: 84b36bcee223
+-- generated: 335b3dd4ce8c
 NS.RegisterNamedMob(184520, {
     name = "Anduin's Despair",
     subtitle = "Shade",
@@ -738,7 +726,6 @@ NS.RegisterNamedMob(184520, {
     summary = [=[
         Anduin's Despairs are shades that spawn during the Anduin Wrynn encounter at Domination's Grasp in the Sepulcher of the First Ones. Defeating one will grant Anduin 18 willpower.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362391,
@@ -776,7 +763,7 @@ NS.RegisterNamedMob(184494, {
 -- === END: 184494 ===
 
 -- === ENTRY: 185274 ===
--- generated: a56442b241c5
+-- generated: 847c3afa5e8c
 NS.RegisterNamedMob(185274, {
     name = "Astral Particle",
     subtitle = "Named Creature",
@@ -788,7 +775,6 @@ NS.RegisterNamedMob(185274, {
         { "Status", "Killable" },
     },
     summary = [=[Astral Particles are found at the Grand Design in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366731,
@@ -809,7 +795,7 @@ NS.RegisterNamedMob(185274, {
 -- === END: 185274 ===
 
 -- === ENTRY: eternal_forger ===
--- generated: 720c06847e73
+-- generated: d6a6664343b5
 NS.RegisterNamedMob("eternal_forger", {
     name = "Eternal Forger",
     subtitle = "Automa",
@@ -825,7 +811,6 @@ NS.RegisterNamedMob("eternal_forger", {
     summary = [=[
         Eternal Forgers are automa located in Genesis Cradle and Ephemeral Plains in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365626,
@@ -859,7 +844,7 @@ NS.RegisterNamedMob("eternal_forger", {
 -- === END: eternal_forger ===
 
 -- === ENTRY: 184735 ===
--- generated: 4f0e084cd987
+-- generated: 64b7c6ea4024
 NS.RegisterNamedMob(184735, {
     name = "Degeneration Automa",
     subtitle = "Automa",
@@ -874,7 +859,6 @@ NS.RegisterNamedMob(184735, {
         { "Status", "Killable" },
     },
     summary = [=[Degeneration Automa are automa located in Endless Foundry in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364073,
@@ -904,7 +888,7 @@ NS.RegisterNamedMob(184735, {
 -- === END: 184735 ===
 
 -- === ENTRY: 183406 ===
--- generated: a0ce9c1fee9e
+-- generated: b810b30f0c91
 NS.RegisterNamedMob(183406, {
     name = "Colossal Realmcrafter",
     subtitle = "Automa · Mawsworn",
@@ -919,7 +903,6 @@ NS.RegisterNamedMob(183406, {
         { "Status", "Killable" },
     },
     summary = [=[Colossal Realmcrafters are automa located in Genesis Cradle in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365953,
@@ -959,7 +942,7 @@ NS.RegisterNamedMob(183406, {
 -- === END: 183406 ===
 
 -- === ENTRY: 183412 ===
--- generated: 4c6ae49daa4b
+-- generated: c38c235b1f86
 NS.RegisterNamedMob(183412, {
     name = "Dominated Saboteur",
     subtitle = "Automa · Mawsworn",
@@ -975,7 +958,6 @@ NS.RegisterNamedMob(183412, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Saboteurs are automa located in Genesis Cradle in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365895,
@@ -989,7 +971,7 @@ NS.RegisterNamedMob(183412, {
 -- === END: 183412 ===
 
 -- === ENTRY: 183496 ===
--- generated: d359f8a53307
+-- generated: cf8c2d3f3b64
 NS.RegisterNamedMob(183496, {
     name = "Foul Gorger",
     subtitle = "Devourer",
@@ -1003,7 +985,6 @@ NS.RegisterNamedMob(183496, {
         { "Status", "Killable" },
     },
     summary = [=[Foul Gorgers are devourers located in Ephemeral Plains in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367489,
@@ -1033,7 +1014,7 @@ NS.RegisterNamedMob(183496, {
 -- === END: 183496 ===
 
 -- === ENTRY: 184530 ===
--- generated: 9c02c3d72e9c
+-- generated: 9fd288b68024
 NS.RegisterNamedMob(184530, {
     name = "Eternal Sentry",
     subtitle = "Automa",
@@ -1048,7 +1029,6 @@ NS.RegisterNamedMob(184530, {
         { "Status", "Killable" },
     },
     summary = [=[Eternal Sentries are automa located at the Eternal Watch in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365168,
@@ -1076,7 +1056,7 @@ NS.RegisterNamedMob(184530, {
 -- === END: 184530 ===
 
 -- === ENTRY: dominated_eradicator ===
--- generated: 38dbd2944dc1
+-- generated: 2cd0afe3ac38
 NS.RegisterNamedMob("dominated_eradicator", {
     name = "Dominated Eradicator",
     subtitle = "Automa · Mawsworn",
@@ -1091,7 +1071,6 @@ NS.RegisterNamedMob("dominated_eradicator", {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Eradicators are automa located in Genesis Cradle in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365903,
@@ -1125,7 +1104,7 @@ NS.RegisterNamedMob("dominated_eradicator", {
 -- === END: dominated_eradicator ===
 
 -- === ENTRY: 184742 ===
--- generated: 891f11fa30b6
+-- generated: c4ae0bb52328
 NS.RegisterNamedMob(184742, {
     name = "Dominated Shaper",
     subtitle = "Automa · Mawsworn",
@@ -1141,7 +1120,6 @@ NS.RegisterNamedMob(184742, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Shapers are automa located at the Immortal Hearth in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365576,
@@ -1334,7 +1312,7 @@ NS.RegisterNamedMob(181224, {
 -- === END: 181224 ===
 
 -- === ENTRY: 183407 ===
--- generated: 62b105edb1c6
+-- generated: 0ea4b7a4b565
 NS.RegisterNamedMob(183407, {
     name = "Eternal Artisan",
     subtitle = "Automa",
@@ -1348,7 +1326,6 @@ NS.RegisterNamedMob(183407, {
         { "Location", "Genesis Cradle, Sepulcher of the First Ones" },
     },
     summary = [=[Eternal Artisans are automa located in Genesis Cradle in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365835,
@@ -1367,7 +1344,7 @@ NS.RegisterNamedMob(183407, {
 -- === END: 183407 ===
 
 -- === ENTRY: 184659 ===
--- generated: d6acadd17eba
+-- generated: 8edd89ff5fbf
 NS.RegisterNamedMob(184659, {
     name = "Dominated Sentinel (Sepulcher of the First Ones)",
     subtitle = "Automa · Mawsworn",
@@ -1382,7 +1359,6 @@ NS.RegisterNamedMob(184659, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Sentinels are automa located at the Immortal Hearth in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365715,
@@ -1408,7 +1384,7 @@ NS.RegisterNamedMob(184659, {
 -- === END: 184659 ===
 
 -- === ENTRY: 183497 ===
--- generated: fdfd1a2706fd
+-- generated: 2eeb2d035244
 NS.RegisterNamedMob(183497, {
     name = "Foul Controller",
     subtitle = "Devourer",
@@ -1423,7 +1399,6 @@ NS.RegisterNamedMob(183497, {
         { "Status", "Killable" },
     },
     summary = [=[Foul Controllers are devourers located in Ephemeral Plains in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367496,
@@ -1446,7 +1421,7 @@ NS.RegisterNamedMob(183497, {
 -- === END: 183497 ===
 
 -- === ENTRY: 184880 ===
--- generated: 830500b727fd
+-- generated: a05337af50ac
 NS.RegisterNamedMob(184880, {
     name = "Dominated Disrupter",
     subtitle = "Automa · Mawsworn",
@@ -1462,7 +1437,6 @@ NS.RegisterNamedMob(184880, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Disrupters are automa located in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365919,
@@ -1490,7 +1464,7 @@ NS.RegisterNamedMob(184880, {
 -- === END: 184880 ===
 
 -- === ENTRY: 184733 ===
--- generated: 06678c1eeb99
+-- generated: 996d54a73695
 NS.RegisterNamedMob(184733, {
     name = "Dominated Grunt",
     subtitle = "Automa · Mawsworn",
@@ -1507,7 +1481,6 @@ NS.RegisterNamedMob(184733, {
     summary = [=[
         Dominated Grunts are Mawsworn automa located at the Immortal Hearth in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365572,
@@ -1521,7 +1494,7 @@ NS.RegisterNamedMob(184733, {
 -- === END: 184733 ===
 
 -- === ENTRY: 185582 ===
--- generated: b300e30eb80b
+-- generated: 45a5ab8c796f
 NS.RegisterNamedMob(185582, {
     name = "Eternal Assembler",
     subtitle = "Automa",
@@ -1538,7 +1511,6 @@ NS.RegisterNamedMob(185582, {
     summary = [=[
         Eternal Assemblers are automa located in Genesis Cradle and Ephemeral Plains in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365866,
@@ -1564,7 +1536,7 @@ NS.RegisterNamedMob(185582, {
 -- === END: 185582 ===
 
 -- === ENTRY: 186127 ===
--- generated: 5aab4b87a7c1
+-- generated: cd21d32c7fee
 NS.RegisterNamedMob(186127, {
     name = "Ebonsteel Construct",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -1581,7 +1553,6 @@ NS.RegisterNamedMob(186127, {
     summary = [=[
         Ebonsteel Constructs are Mawsworn constructs located in the Grand Design of the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366689,
@@ -1602,7 +1573,7 @@ NS.RegisterNamedMob(186127, {
 -- === END: 186127 ===
 
 -- === ENTRY: 184759 ===
--- generated: 2421733e26e3
+-- generated: d956469f85bd
 NS.RegisterNamedMob(184759, {
     name = "Depleted Automa",
     subtitle = "Automa",
@@ -1618,7 +1589,6 @@ NS.RegisterNamedMob(184759, {
     summary = [=[
         The Depleted Automa is an automa found on a small platform floating in mid air on the right side of the Eternal Watch in the Sepulcher of the First Ones. Initially it is inactive and immune to damage. For Power ON, adds during the Vigilant Guardian encounter have to be killed close to the Depleted Automa in order to power it up. This is made easier by having a death knight Death Grip the Depleted Automa to the boss area prior to the encounter. When it is fully powered up, it will activate and can be damaged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365637,
@@ -1634,7 +1604,7 @@ NS.RegisterNamedMob(184759, {
 -- === END: 184759 ===
 
 -- === ENTRY: 181244 ===
--- generated: e0cb26ca925a
+-- generated: ff57b12adbf2
 NS.RegisterNamedMob(181244, {
     name = "Domination Core",
     subtitle = "Automa",
@@ -1650,7 +1620,6 @@ NS.RegisterNamedMob(181244, {
     summary = [=[
         Domination Cores are automa summoned by Dausegne at the Genesis Cradle in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362726,
@@ -1678,7 +1647,7 @@ NS.RegisterNamedMob(181244, {
 -- === END: 181244 ===
 
 -- === ENTRY: 184126 ===
--- generated: 781ce4c8bae0
+-- generated: b6b1c6d3bbde
 NS.RegisterNamedMob(184126, {
     name = "Defense Matrix Automa",
     subtitle = "Automa",
@@ -1694,7 +1663,6 @@ NS.RegisterNamedMob(184126, {
     summary = [=[
         The Defense Matrix Automa is an automa spawned by Lihuvim at the Keeper's Bastion in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364312,
@@ -1717,7 +1685,7 @@ NS.RegisterNamedMob(184126, {
 -- === END: 184126 ===
 
 -- === ENTRY: 183669 ===
--- generated: 4b3089991ad7
+-- generated: 511b507192d7
 NS.RegisterNamedMob(183669, {
     name = "Fiendish Soul",
     subtitle = "Ghoul",
@@ -1733,7 +1701,6 @@ NS.RegisterNamedMob(183669, {
     summary = [=[
         Fiendish Souls are ghoul souls that spawn during the Anduin Wrynn encounter at Domination's Grasp in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363020,
@@ -1756,7 +1723,7 @@ NS.RegisterNamedMob(183669, {
 -- === END: 183669 ===
 
 -- === ENTRY: 182045 ===
--- generated: ba2eb041c550
+-- generated: 358732391cc0
 NS.RegisterNamedMob(182045, {
     name = "Necrotic Ritualist (Sepulcher of the First Ones)",
     subtitle = "Lich",
@@ -1770,7 +1737,6 @@ NS.RegisterNamedMob(182045, {
         { "Status", "Killable" },
     },
     summary = [=[Necrotic Ritualists are liches located in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366159,
@@ -1793,7 +1759,7 @@ NS.RegisterNamedMob(182045, {
 -- === END: 182045 ===
 
 -- === ENTRY: 184738 ===
--- generated: 74e5b3490e19
+-- generated: c6e165e8d6bb
 NS.RegisterNamedMob(184738, {
     name = "Guardian Automa",
     subtitle = "Automa",
@@ -1807,7 +1773,6 @@ NS.RegisterNamedMob(184738, {
         { "Location", "Endless Foundry, Sepulcher of the First Ones" },
     },
     summary = [=[Guardian Automa are automa located in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368868,
@@ -1821,7 +1786,7 @@ NS.RegisterNamedMob(184738, {
 -- === END: 184738 ===
 
 -- === ENTRY: 183499 ===
--- generated: faced30434e1
+-- generated: ed47e6157c5c
 NS.RegisterNamedMob(183499, {
     name = "Hired Muscle",
     subtitle = "Broker · Cartel Xy",
@@ -1836,7 +1801,6 @@ NS.RegisterNamedMob(183499, {
         { "Status", "Killable" },
     },
     summary = [=[Hired Muscles are brokers located in Ephemeral Plains in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366187,
@@ -1855,7 +1819,7 @@ NS.RegisterNamedMob(183499, {
 -- === END: 183499 ===
 
 -- === ENTRY: 181856 ===
--- generated: 22899cc50037
+-- generated: fb1079ce90e2
 NS.RegisterNamedMob(181856, {
     name = "Point Defense Drone",
     subtitle = "Automa",
@@ -1869,7 +1833,6 @@ NS.RegisterNamedMob(181856, {
         { "Status", "Killable" },
     },
     summary = [=[Point Defense Drones are automa located in the Eternal Watch in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360176,
@@ -2013,7 +1976,7 @@ NS.RegisterNamedMob(181398, {
 -- === END: 181398 ===
 
 -- === ENTRY: 185363 ===
--- generated: 793fd5b9875f
+-- generated: e9933fdd783f
 NS.RegisterNamedMob(185363, {
     name = "Manifestor Krugan",
     subtitle = "Maw caster · Mawsworn",
@@ -2030,7 +1993,6 @@ NS.RegisterNamedMob(185363, {
     summary = [=[
         Manifestor Krugan is a Maw caster located in the Genesis Cradle in the Sepulcher of the First Ones. Dominated Eradicators will continuously spawn around him until he is slain.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366845,
@@ -2196,7 +2158,7 @@ NS.RegisterNamedMob(184915, {
 -- === END: 184915 ===
 
 -- === ENTRY: overthrown_protector ===
--- generated: 50881869aef1
+-- generated: 3a6cfcd03f8a
 NS.RegisterNamedMob("overthrown_protector", {
     name = "Overthrown Protector",
     subtitle = "Automa",
@@ -2210,7 +2172,6 @@ NS.RegisterNamedMob("overthrown_protector", {
         { "Status", "Killable" },
     },
     summary = [=[Overthrown Protectors are automa located in the Grand Design in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365686,
@@ -2241,7 +2202,7 @@ NS.RegisterNamedMob("overthrown_protector", {
 -- === END: overthrown_protector ===
 
 -- === ENTRY: 182169 ===
--- generated: e1db8b91b1e1
+-- generated: 29b237a80650
 NS.RegisterNamedMob(182169, {
     name = "Lihuvim",
     subtitle = "Automa",
@@ -2257,7 +2218,6 @@ NS.RegisterNamedMob(182169, {
     summary = [=[
         Lihuvim, Principal Architect, is the fifth boss of the Sepulcher of the First Ones. After Lihuvim is defeated, a replacement body is manufactured on the spot for their spirit to use, replacing the slain body.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362624,
@@ -2564,7 +2524,7 @@ NS.RegisterNamedMob(182169, {
 -- === END: 182169 ===
 
 -- === ENTRY: 184535 ===
--- generated: 0e6039dbd1c0
+-- generated: 0c6bd5f760e6
 NS.RegisterNamedMob(184535, {
     name = "Overthrown Artisan",
     subtitle = "Automa",
@@ -2579,7 +2539,6 @@ NS.RegisterNamedMob(184535, {
         { "Status", "Killable" },
     },
     summary = [=[Overthrown Artisans are automa located in the Grand Design in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365895,
@@ -2600,7 +2559,7 @@ NS.RegisterNamedMob(184535, {
 -- === END: 184535 ===
 
 -- === ENTRY: 183498 ===
--- generated: 6c551033aeee
+-- generated: 8f6433db8793
 NS.RegisterNamedMob(183498, {
     name = "Illicit Collector",
     subtitle = "Broker · Cartel Xy",
@@ -2615,7 +2574,6 @@ NS.RegisterNamedMob(183498, {
         { "Status", "Killable" },
     },
     summary = [=[Illicit Collectors are brokers located in Ephemeral Plains in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366183,
@@ -2639,7 +2597,7 @@ NS.RegisterNamedMob(183498, {
 -- === END: 183498 ===
 
 -- === ENTRY: 184143 ===
--- generated: d3934f1a01a7
+-- generated: ba55da5b65e9
 NS.RegisterNamedMob(184143, {
     name = "Hyperlight Archon",
     subtitle = "Broker · Cartel Xy",
@@ -2654,7 +2612,6 @@ NS.RegisterNamedMob(184143, {
         { "Status", "Killable" },
     },
     summary = [=[Hyperlight Archons are brokers located in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365682,
@@ -2670,7 +2627,7 @@ NS.RegisterNamedMob(184143, {
 -- === END: 184143 ===
 
 -- === ENTRY: 185275 ===
--- generated: b44f495e7b00
+-- generated: 17b468c6f4c8
 NS.RegisterNamedMob(185275, {
     name = "Kelmortos",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -2687,7 +2644,6 @@ NS.RegisterNamedMob(185275, {
     summary = [=[
         Kelmortos is a Mawsworn construct located in the Grand Design of the Sepulcher of the First Ones. It guards the door into the Heart of Eternity.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366818,
@@ -2708,7 +2664,7 @@ NS.RegisterNamedMob(185275, {
 -- === END: 185275 ===
 
 -- === ENTRY: 184962 ===
--- generated: e80dc9466ffe
+-- generated: 2155d8a9d3b1
 NS.RegisterNamedMob(184962, {
     name = "Gnarled Scavenger",
     subtitle = "Devourer",
@@ -2724,7 +2680,6 @@ NS.RegisterNamedMob(184962, {
     summary = [=[
         Gnarled Scavengers are devourers found at the Devouring Pit and Ephemeral Plains in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367428,
@@ -2768,7 +2723,7 @@ NS.RegisterNamedMob(184961, {
 -- === END: 184961 ===
 
 -- === ENTRY: 184622 ===
--- generated: 3c860f44ea80
+-- generated: b01b71e74add
 NS.RegisterNamedMob(184622, {
     name = "Incarnation of Torment",
     subtitle = "Shade",
@@ -2784,7 +2739,6 @@ NS.RegisterNamedMob(184622, {
     summary = [=[
         Incarnations of Torment are shades summoned by the Jailer at the Heart of Eternity in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365385,
@@ -2800,7 +2754,7 @@ NS.RegisterNamedMob(184622, {
 -- === END: 184622 ===
 
 -- === ENTRY: 183671 ===
--- generated: c9372246d2dc
+-- generated: e203eb0c3f3c
 NS.RegisterNamedMob(183671, {
     name = "Monstrous Soul",
     subtitle = "Abomination",
@@ -2816,7 +2770,6 @@ NS.RegisterNamedMob(183671, {
     summary = [=[
         Monstrous Souls are abomination souls that spawn during the Anduin Wrynn encounter at Domination's Grasp in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363024,
@@ -2839,7 +2792,7 @@ NS.RegisterNamedMob(183671, {
 -- === END: 183671 ===
 
 -- === ENTRY: 183033 ===
--- generated: a84ee4eaaf49
+-- generated: e08df74cdc6b
 NS.RegisterNamedMob(183033, {
     name = "Grim Reflection",
     subtitle = "Projection",
@@ -2855,7 +2808,6 @@ NS.RegisterNamedMob(183033, {
     summary = [=[
         Grim Reflections are projections that spawn during the Anduin Wrynn encounter at Domination's Grasp in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367932,
@@ -2876,7 +2828,7 @@ NS.RegisterNamedMob(183033, {
 -- === END: 183033 ===
 
 -- === ENTRY: 183138 ===
--- generated: b9d6f82f5abf
+-- generated: 318a048c62e6
 NS.RegisterNamedMob(183138, {
     name = "Inchoate Shadow",
     subtitle = "Wraith",
@@ -2892,7 +2844,6 @@ NS.RegisterNamedMob(183138, {
     summary = [=[
         Inchoate Shadows are wraiths that spawn during the Lords of Dread encounter at the Dread Hall in the Sepulcher of the First Ones. They start at 1 health, being immune and casting Ravenous Hunger to heal themselves. When they reach max health, their name changes to Corporeal Shadow and they can be damaged.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362585,
@@ -3180,7 +3131,7 @@ NS.RegisterNamedMob(185610, {
 -- === END: 185610 ===
 
 -- === ENTRY: 183495 ===
--- generated: d9683d21e41a
+-- generated: c8aa0ebae1af
 NS.RegisterNamedMob(183495, {
     name = "Twisted Worldeater",
     subtitle = "Devourer",
@@ -3197,7 +3148,6 @@ NS.RegisterNamedMob(183495, {
     summary = [=[
         Twisted Worldeaters are devourers located in Ephemeral Plains and Devouring Pit in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366199,
@@ -3325,7 +3275,7 @@ NS.RegisterNamedMob(182777, {
 -- === END: 182777 ===
 
 -- === ENTRY: 182311 ===
--- generated: c447a5f29521
+-- generated: ff711b1777b7
 NS.RegisterNamedMob(182311, {
     name = "Pre-Fabricated Sentry",
     subtitle = "Automa",
@@ -3340,7 +3290,6 @@ NS.RegisterNamedMob(182311, {
         { "Status", "Killable" },
     },
     summary = [=[Pre-Fabricated Sentries are automa located in the Eternal Watch in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364447,
@@ -3686,7 +3635,7 @@ NS.RegisterNamedMob(181395, {
 -- === END: 181395 ===
 
 -- === ENTRY: 181551 ===
--- generated: f60a09c27089
+-- generated: 70cd7c3db386
 NS.RegisterNamedMob(181551, {
     name = "Prototype of Duty",
     subtitle = "Eternal One",
@@ -3702,7 +3651,6 @@ NS.RegisterNamedMob(181551, {
     summary = [=[
         The Prototype of Duty is an Eternal One located in the Genesis Cradle in the Sepulcher of the First Ones as part of the Prototype Pantheon encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361278,
@@ -3787,7 +3735,7 @@ NS.RegisterNamedMob(181551, {
 -- === END: 181551 ===
 
 -- === ENTRY: 181549 ===
--- generated: 5dbcc0981a4a
+-- generated: a689f7a29212
 NS.RegisterNamedMob(181549, {
     name = "Prototype of War",
     subtitle = "Eternal One",
@@ -3803,7 +3751,6 @@ NS.RegisterNamedMob(181549, {
     summary = [=[
         The Prototype of War is an Eternal One located in the Genesis Cradle in the Sepulcher of the First Ones as part of the Prototype Pantheon encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360295,
@@ -3860,7 +3807,7 @@ NS.RegisterNamedMob(181549, {
 -- === END: 181549 ===
 
 -- === ENTRY: 181546 ===
--- generated: 6818955d27e1
+-- generated: 47cc8d35de72
 NS.RegisterNamedMob(181546, {
     name = "Prototype of Renewal",
     subtitle = "Eternal One",
@@ -3876,7 +3823,6 @@ NS.RegisterNamedMob(181546, {
     summary = [=[
         The Prototype of Renewal is an Eternal One located in the Sepulcher of the First Ones as part of the Prototype Pantheon encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361305,
@@ -3958,7 +3904,7 @@ NS.RegisterNamedMob(181546, {
 -- === END: 181546 ===
 
 -- === ENTRY: 181548 ===
--- generated: 8b43480bdd6f
+-- generated: 182e39fed367
 NS.RegisterNamedMob(181548, {
     name = "Prototype of Absolution",
     subtitle = "Eternal One",
@@ -3974,7 +3920,6 @@ NS.RegisterNamedMob(181548, {
     summary = [=[
         The Prototype of Absolution is an Eternal One located in the Sepulcher of the First Ones as part of the Prototype Pantheon encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361783,
@@ -4073,7 +4018,7 @@ NS.RegisterNamedMob(181548, {
 -- === END: 181548 ===
 
 -- === ENTRY: 184522 ===
--- generated: 21fe20df3d1d
+-- generated: ba347edc839a
 NS.RegisterNamedMob(184522, {
     name = "Vigilant Custodian",
     subtitle = "Automa",
@@ -4087,7 +4032,6 @@ NS.RegisterNamedMob(184522, {
         { "Status", "Killable" },
     },
     summary = [=[Vigilant Custodian is an automa located in the Eternal Watch in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364447,
@@ -4110,7 +4054,7 @@ NS.RegisterNamedMob(184522, {
 -- === END: 184522 ===
 
 -- === ENTRY: 184734 ===
--- generated: f7211f0fac63
+-- generated: 8ba8579bee23
 NS.RegisterNamedMob(184734, {
     name = "Sacred Matrix Automa",
     subtitle = "Automa",
@@ -4124,7 +4068,6 @@ NS.RegisterNamedMob(184734, {
         { "Status", "Killable" },
     },
     summary = [=[Sacred Matrix Automa are automa located in Endless Foundry in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365953,
@@ -4152,7 +4095,7 @@ NS.RegisterNamedMob(184734, {
 -- === END: 184734 ===
 
 -- === ENTRY: 183500 ===
--- generated: ee39ca798622
+-- generated: bbdf034fdb00
 NS.RegisterNamedMob(183500, {
     name = "Thieving Agent",
     subtitle = "Broker · Cartel Xy",
@@ -4167,7 +4110,6 @@ NS.RegisterNamedMob(183500, {
         { "Status", "Killable" },
     },
     summary = [=[Thieving Agents are brokers located in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hardlight Stikes",
@@ -4188,7 +4130,7 @@ NS.RegisterNamedMob(183500, {
 -- === END: 183500 ===
 
 -- === ENTRY: 185271 ===
--- generated: cc4a3bb6ebd4
+-- generated: d3be1df0569c
 NS.RegisterNamedMob(185271, {
     name = "Stellar Mote",
     subtitle = "Named Creature",
@@ -4201,7 +4143,6 @@ NS.RegisterNamedMob(185271, {
         { "Status", "Killable" },
     },
     summary = [=[Stellar Motes are found at the Grand Design in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366685,
@@ -4215,7 +4156,7 @@ NS.RegisterNamedMob(185271, {
 -- === END: 185271 ===
 
 -- === ENTRY: 185423 ===
--- generated: a6ad7400018c
+-- generated: 24f4c84f4c20
 NS.RegisterNamedMob(185423, {
     name = "Reaving Automa: Neo",
     subtitle = "Shredder",
@@ -4231,7 +4172,6 @@ NS.RegisterNamedMob(185423, {
     summary = [=[
         Reaving Automa: Neo is a fel reaver-shredder that is spawned during the Lihuvim encounter at the Keeper's Bastion in the Sepulcher of the First Ones. In order to spawn it, an engineer has to place Reaves near one of the unsynthesized automa in the room. This will cause Reaving Automa: Neo to spawn during the Synthesize phase instead of that automa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367411,
@@ -4261,7 +4201,7 @@ NS.RegisterNamedMob(185423, {
 -- === END: 185423 ===
 
 -- === ENTRY: 183463 ===
--- generated: 43d9504d927d
+-- generated: 7badc3b2cffd
 NS.RegisterNamedMob(183463, {
     name = "Remnant of a Fallen King",
     subtitle = "Projection",
@@ -4277,7 +4217,6 @@ NS.RegisterNamedMob(183463, {
     summary = [=[
         The Remnant of a Fallen King is a projection of the Lich King that spawns during the Anduin Wrynn encounter at Domination's Grasp in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 362862,
@@ -4317,7 +4256,7 @@ NS.RegisterNamedMob(183463, {
 -- === END: 183463 ===
 
 -- === ENTRY: 183347 ===
--- generated: afaa78edaf27
+-- generated: ac88c726abe3
 NS.RegisterNamedMob(183347, {
     name = "Unstable Core",
     subtitle = "Named Creature",
@@ -4331,7 +4270,6 @@ NS.RegisterNamedMob(183347, {
     summary = [=[
         Unstable Cores spawn during the Rygelon encounter at the Blind Watcher in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364386,
@@ -4503,7 +4441,7 @@ NS.RegisterNamedMob(180773, {
 -- === END: 180773 ===
 
 -- === ENTRY: 184651 ===
--- generated: f7678fe27667
+-- generated: 1a1b302fcef8
 NS.RegisterNamedMob(184651, {
     name = "Subjugator Zeltoth",
     subtitle = "Maw caster · Mawsworn",
@@ -4520,7 +4458,6 @@ NS.RegisterNamedMob(184651, {
     summary = [=[
         Subjugator Zeltoth is a Maw caster located at the Immortal Hearth in the Sepulcher of the First Ones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 365466,
@@ -4573,7 +4510,7 @@ NS.RegisterNamedMob(184651, {
 -- === END: 184651 ===
 
 -- === ENTRY: 185032 ===
--- generated: d639f689d834
+-- generated: 8b9eb2aa35a1
 NS.RegisterNamedMob(185032, {
     name = "Taskmaster Xy'pro",
     subtitle = "Broker · Cartel Xy",
@@ -4590,7 +4527,6 @@ NS.RegisterNamedMob(185032, {
     summary = [=[
         Taskmaster Xy'pro is a broker located in Ephemeral Plains in the Sepulcher of the First Ones. They will drop a Security Override Orb if killed with three stacks of the Synergy buff.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366287,
@@ -4776,7 +4712,7 @@ NS.RegisterNamedMob(183501, {
 -- === END: 183501 ===
 
 -- === ENTRY: 183707 ===
--- generated: dba141e59d01
+-- generated: 40983aa74044
 NS.RegisterNamedMob(183707, {
     name = "Xy Spellslinger",
     subtitle = "Broker · Cartel Xy",
@@ -4790,7 +4726,6 @@ NS.RegisterNamedMob(183707, {
         { "Location", "Sepulcher of the First Ones" },
     },
     summary = [=[Xy Spellslingers are brokers located in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364030,
@@ -4806,7 +4741,7 @@ NS.RegisterNamedMob(183707, {
 -- === END: 183707 ===
 
 -- === ENTRY: 184140 ===
--- generated: f161ff6e7893
+-- generated: 51f1a625fc0a
 NS.RegisterNamedMob(184140, {
     name = "Xy Acolyte",
     subtitle = "Broker · Cartel Xy",
@@ -4821,7 +4756,6 @@ NS.RegisterNamedMob(184140, {
         { "Status", "Killable" },
     },
     summary = [=[Xy Acolytes are brokers located in Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 364040,
@@ -4844,7 +4778,7 @@ NS.RegisterNamedMob(184140, {
 -- === END: 184140 ===
 
 -- === ENTRY: 185008 ===
--- generated: e0c4f38125db
+-- generated: b19a0c954169
 NS.RegisterNamedMob(185008, {
     name = "Volatile Sentry",
     subtitle = "Named Creature",
@@ -4856,7 +4790,6 @@ NS.RegisterNamedMob(185008, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Sentries are found at the Ephemeral Plains in the Sepulcher of the First Ones.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 366267,

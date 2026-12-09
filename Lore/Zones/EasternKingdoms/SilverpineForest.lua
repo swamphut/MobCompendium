@@ -24,7 +24,7 @@ NS.RegisterNamedMob(50141, {
 -- === END: 50141 ===
 
 -- === ENTRY: 1914 ===
--- generated: 29c7269e5f77
+-- generated: 29d92e20d2bf
 NS.RegisterNamedMob(1914, {
     name = "Ambermill Magister",
     subtitle = "Human · Alliance",
@@ -39,7 +39,6 @@ NS.RegisterNamedMob(1914, {
         { "Status", "Killable" },
     },
     summary = [=[Ambermill Magisters are human mages that can be found in Ambermill of Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79856,
@@ -63,7 +62,7 @@ NS.RegisterNamedMob(1914, {
 -- === END: 1914 ===
 
 -- === ENTRY: 1920 ===
--- generated: cbb39809c30c
+-- generated: 6b16b52cca97
 NS.RegisterNamedMob(1920, {
     name = "Ambermill Spellscribe",
     subtitle = "Human · Dalaran",
@@ -78,7 +77,6 @@ NS.RegisterNamedMob(1920, {
         { "Status", "Killable" },
     },
     summary = [=[The Ambermill Spellscribe is a rare human found in Ambermill in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -111,7 +109,7 @@ NS.RegisterNamedMob(1920, {
 -- === END: 1920 ===
 
 -- === ENTRY: archmage_ataeric ===
--- generated: 3d31b0aaeebb
+-- generated: 9bcb8f957798
 NS.RegisterNamedMob("archmage_ataeric", {
     name = "Archmage Ataeric",
     subtitle = "Forsaken · Undercity",
@@ -128,7 +126,6 @@ NS.RegisterNamedMob("archmage_ataeric", {
     summary = [=[
         Archmage Ataeric was originally a human member of the Kirin Tor in Ambermill in Silverpine Forest. His death and staff were required by Shadow Priest Allister. After the Cataclysm, he continued trying to defend Ambermill but was killed and raised into undeath as a Forsaken.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87253,
@@ -209,7 +206,7 @@ NS.RegisterNamedMob("archmage_ataeric", {
 -- === END: archmage_ataeric ===
 
 -- === ENTRY: 45860 ===
--- generated: 9d57c8f5176c
+-- generated: b70b7b736710
 NS.RegisterNamedMob(45860, {
     name = "Bloodfang Berserker",
     subtitle = "Worgen · Bloodfang",
@@ -228,7 +225,6 @@ NS.RegisterNamedMob(45860, {
 
         Bloodfang Berserkers can be found in Shadowfang Keep as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63227,
@@ -252,7 +248,7 @@ NS.RegisterNamedMob(45860, {
 -- === END: 45860 ===
 
 -- === ENTRY: 47009 ===
--- generated: b2d1d73ef932
+-- generated: f3b73c46eaf6
 NS.RegisterNamedMob(47009, {
     name = "Aquarius the Unbound",
     subtitle = "Unbound water elemental",
@@ -266,7 +262,6 @@ NS.RegisterNamedMob(47009, {
         { "Status", "Killable" },
     },
     summary = [=[Aquarius the Unbound is a rare unbound water elemental located near Ambermill in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -303,7 +298,7 @@ NS.RegisterNamedMob(47009, {
 -- === END: 47009 ===
 
 -- === ENTRY: 1889 ===
--- generated: d213c84c700e
+-- generated: 9d4fae6b37ad
 NS.RegisterNamedMob(1889, {
     name = "Ambermill Witchalok",
     subtitle = "Human · Alliance",
@@ -319,7 +314,6 @@ NS.RegisterNamedMob(1889, {
     summary = [=[
         Ambermill Witchaloks are humans found in Ambermill of Silverpine Forest. These casters are capable of summoning Wolfoids, which are friendly to players, or the powerfully elite Doomskull.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87225,
@@ -356,7 +350,7 @@ NS.RegisterNamedMob(1889, {
 -- === END: 1889 ===
 
 -- === ENTRY: 3578 ===
--- generated: ba4ac4a27e86
+-- generated: 2fad8adcf6ee
 NS.RegisterNamedMob(3578, {
     name = "Ambermill Miner",
     subtitle = "Human · Alliance",
@@ -370,7 +364,6 @@ NS.RegisterNamedMob(3578, {
         { "Location", "Ambermill, Silverpine Forest" },
     },
     summary = [=[The Ambermill Miner is a human located in Ambermill in the Forsaken zone of Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39214,
@@ -388,7 +381,7 @@ NS.RegisterNamedMob(3578, {
 -- === END: 3578 ===
 
 -- === ENTRY: 3577 ===
--- generated: 68b125f1082e
+-- generated: 0a3fe8939f90
 NS.RegisterNamedMob(3577, {
     name = "Ambermill Brewmaster",
     subtitle = "Human · Alliance",
@@ -404,7 +397,6 @@ NS.RegisterNamedMob(3577, {
     summary = [=[
         The Ambermill Brewmaster is a human brewmaster located in Ambermill in the Forsaken zone of Silverpine Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37591,
@@ -420,7 +412,7 @@ NS.RegisterNamedMob(3577, {
 -- === END: 3577 ===
 
 -- === ENTRY: 50814 ===
--- generated: 2a2b7145e58c
+-- generated: 9965783c30a6
 NS.RegisterNamedMob(50814, {
     name = "Corpsefeeder",
     subtitle = "Condor",
@@ -434,7 +426,6 @@ NS.RegisterNamedMob(50814, {
         { "Status", "Killable" },
     },
     summary = [=[Corpsefeeder is a rare condor located near the Forsaken Front in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -448,7 +439,7 @@ NS.RegisterNamedMob(50814, {
 -- === END: 50814 ===
 
 -- === ENTRY: 1888 ===
--- generated: 4a1a74892ad5
+-- generated: cc86eb3161eb
 NS.RegisterNamedMob(1888, {
     name = "Ambermill Watcher",
     subtitle = "Human · Alliance",
@@ -462,7 +453,6 @@ NS.RegisterNamedMob(1888, {
         { "Location", "Ambermill, Silverpine Forest" },
     },
     summary = [=[Ambermill Watchers are human priests found in Ambermill of Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17140,
@@ -492,7 +482,7 @@ NS.RegisterNamedMob(1888, {
 -- === END: 1888 ===
 
 -- === ENTRY: lorna_crowley ===
--- generated: 643df7461b70
+-- generated: 59ab8e209ab5
 NS.RegisterNamedMob("lorna_crowley", {
     name = "Lorna Crowley",
     subtitle = "Human · Gilneas Brigade, Gilneas Liberation Front, Gilnean military, Kingdom of Gilneas, Alliance",
@@ -509,7 +499,6 @@ NS.RegisterNamedMob("lorna_crowley", {
     summary = [=[
         Lorna Crowley is the daughter of Lord Darius Crowley, who was one of the principal leaders during the Northgate Rebellion. After the retaking of Gilneas City, she joined her father as commander of the Gilneas Liberation Front. When the Burning Legion returned to assault Azeroth, Lorna and Darius joined Genn Greymane on the Skyfire as part of his army forces.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15657,
@@ -744,7 +733,7 @@ NS.RegisterNamedMob("lorna_crowley", {
 -- === END: lorna_crowley ===
 
 -- === ENTRY: 47003 ===
--- generated: 84db3f6a05f4
+-- generated: b5ac81e4065f
 NS.RegisterNamedMob(47003, {
     name = "Bolgaff",
     subtitle = "Dwarf",
@@ -759,7 +748,6 @@ NS.RegisterNamedMob(47003, {
         { "Status", "Killable" },
     },
     summary = [=[Bolgaff is a rare dwarf found wandering outside the Forsaken Rear Guard in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79721,
@@ -785,7 +773,7 @@ NS.RegisterNamedMob(47003, {
 -- === END: 47003 ===
 
 -- === ENTRY: 45766 ===
--- generated: c91353b955b3
+-- generated: a0272f327239
 NS.RegisterNamedMob(45766, {
     name = "Arcane Fiend (Silverpine Forest)",
     subtitle = "Arcane elemental",
@@ -800,7 +788,6 @@ NS.RegisterNamedMob(45766, {
     summary = [=[
         Arcane Fiends are arcane elementals summoned by Archmage Ataeric in Ambermill in Silverpine Forest during Transdimensional Warfare: Chapter III.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87249,
@@ -816,7 +803,7 @@ NS.RegisterNamedMob(45766, {
 -- === END: 45766 ===
 
 -- === ENTRY: 1913 ===
--- generated: 7d8ca4f5c9b8
+-- generated: 854e401a67c6
 NS.RegisterNamedMob(1913, {
     name = "Ambermill Warder",
     subtitle = "Human · Alliance",
@@ -830,7 +817,6 @@ NS.RegisterNamedMob(1913, {
         { "Location", "Ambermill, Silverpine Forest" },
     },
     summary = [=[Ambermill Warders are human guards found in Ambermill of Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3248,
@@ -853,7 +839,7 @@ NS.RegisterNamedMob(1913, {
 -- === END: 1913 ===
 
 -- === ENTRY: 45883 ===
--- generated: 1a207bb08c03
+-- generated: 16cd5d0b865d
 NS.RegisterNamedMob(45883, {
     name = "7th Legion Scout",
     subtitle = "7th Legion",
@@ -869,7 +855,6 @@ NS.RegisterNamedMob(45883, {
     summary = [=[
         7th Legion Scouts are located in Pyrewood Village in Silverpine Forest, during the invasion of Gilneas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84442,
@@ -902,7 +887,7 @@ NS.RegisterNamedMob(45883, {
 -- === END: 45883 ===
 
 -- === ENTRY: 46992 ===
--- generated: 0f2f12616bf5
+-- generated: 730b77488a51
 NS.RegisterNamedMob(46992, {
     name = "Berard the Moon-Crazed",
     subtitle = "Worgen",
@@ -916,7 +901,6 @@ NS.RegisterNamedMob(46992, {
         { "Status", "Killable" },
     },
     summary = [=[Berard the Moon-Crazed is a rare worgen found in a camp in Olsen's Farthing in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -945,7 +929,7 @@ NS.RegisterNamedMob(46992, {
 -- === END: 46992 ===
 
 -- === ENTRY: 199889 ===
--- generated: 809d37636dbc
+-- generated: 1e266b93cd12
 NS.RegisterNamedMob(199889, {
     name = "Alert Hound",
     subtitle = "Mastiff · Scarlet Crusade",
@@ -961,7 +945,6 @@ NS.RegisterNamedMob(199889, {
         { "Status", "Killable" },
     },
     summary = [=[Alert Hounds are mastiffs located on Fenris Isle in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 255852,
@@ -979,7 +962,7 @@ NS.RegisterNamedMob(199889, {
 -- === END: 199889 ===
 
 -- === ENTRY: 47012 ===
--- generated: 166549924d1e
+-- generated: eef3a22cfe76
 NS.RegisterNamedMob(47012, {
     name = "Effritus",
     subtitle = "Gargoyle",
@@ -995,7 +978,6 @@ NS.RegisterNamedMob(47012, {
     summary = [=[
         Effritus is a rare gargoyle sometimes spotted near and road heading to Shadowfang Keep in Silverpine Forest. It is characterized by its grey and white skin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -1059,7 +1041,7 @@ NS.RegisterNamedMob("loremaster_dibbs", {
 -- === END: loremaster_dibbs ===
 
 -- === ENTRY: 114279 ===
--- generated: b6ab0c0727a2
+-- generated: df5d5f99209e
 NS.RegisterNamedMob(114279, {
     name = "Exploited Crown Intern",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -1076,7 +1058,6 @@ NS.RegisterNamedMob(114279, {
     summary = [=[
         Exploited Crown Interns are Forsaken located in Pyrewood Village in Silverpine Forest during the Love is in the Air event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231823,
@@ -1111,7 +1092,7 @@ NS.RegisterNamedMob(114279, {
 -- === END: 114279 ===
 
 -- === ENTRY: 50949 ===
--- generated: 4697d8907408
+-- generated: 0fb957624c27
 NS.RegisterNamedMob(50949, {
     name = "Finn's Gambit",
     subtitle = "Boar",
@@ -1125,7 +1106,6 @@ NS.RegisterNamedMob(50949, {
         { "Status", "Killable" },
     },
     summary = [=[Finn's Gambit is a rare armored boar located to the east of Deep Elem Mine in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -1159,7 +1139,7 @@ NS.RegisterNamedMob(46846, {
 -- === END: 46846 ===
 
 -- === ENTRY: 1797 ===
--- generated: d3d19adab8b8
+-- generated: 1e07f6e37117
 NS.RegisterNamedMob(1797, {
     name = "Giant Rabid Bear",
     subtitle = "Plagued bear",
@@ -1173,7 +1153,6 @@ NS.RegisterNamedMob(1797, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Rabid Bears are black plagued bears found in northern Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84868,
@@ -1198,7 +1177,7 @@ NS.RegisterNamedMob(1797, {
 -- === END: 1797 ===
 
 -- === ENTRY: 51026 ===
--- generated: 694d8e679fc4
+-- generated: ca18c061cc4c
 NS.RegisterNamedMob(51026, {
     name = "Gnath",
     subtitle = "Rock borer",
@@ -1214,7 +1193,6 @@ NS.RegisterNamedMob(51026, {
     summary = [=[
         Gnath is a rare rock borer located underneath the bridge of the main path just southwest of Valgan's Field in Silverpine Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32738,
@@ -1228,7 +1206,7 @@ NS.RegisterNamedMob(51026, {
 -- === END: 51026 ===
 
 -- === ENTRY: 45855 ===
--- generated: 8e467e7ea789
+-- generated: 65de05ef9867
 NS.RegisterNamedMob(45855, {
     name = "Dwarven Infantry",
     subtitle = "Dwarf · 7th Legion",
@@ -1245,7 +1223,6 @@ NS.RegisterNamedMob(45855, {
     summary = [=[
         Dwarven Infantry are elite mobs who can be found in the 7th Legion Base Camp during the Silverpine Forest storyline. Lord Walden orders the Forsaken adventurer to slay Dwarven Infantry in order to find the 7th Legion Battle Plan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7020,
@@ -1264,7 +1241,7 @@ NS.RegisterNamedMob(45855, {
 -- === END: 45855 ===
 
 -- === ENTRY: 46575 ===
--- generated: 4e47902f8b13
+-- generated: 40803e4bcff1
 NS.RegisterNamedMob(46575, {
     name = "Darktusk Boar",
     subtitle = "Boar",
@@ -1278,7 +1255,6 @@ NS.RegisterNamedMob(46575, {
         { "Status", "Killable" },
     },
     summary = [=[Darktusk Boars are boars found at Olsen's Farthing and Ambermill in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6268,
@@ -1297,7 +1273,7 @@ NS.RegisterNamedMob(46575, {
 -- === END: 46575 ===
 
 -- === ENTRY: 44367 ===
--- generated: be6fa1781d8d
+-- generated: 4a15b620b53d
 NS.RegisterNamedMob(44367, {
     name = "Forest Ettin",
     subtitle = "Ettin",
@@ -1311,7 +1287,6 @@ NS.RegisterNamedMob(44367, {
         { "Status", "Killable" },
     },
     summary = [=[Forest Ettins are ettins found at North Tide's Beachhead in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80146,
@@ -1338,7 +1313,7 @@ NS.RegisterNamedMob(44367, {
 -- === END: 44367 ===
 
 -- === ENTRY: 114275 ===
--- generated: 392b8b0e97d5
+-- generated: aecf6c315ce1
 NS.RegisterNamedMob(114275, {
     name = "Crown Technician",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -1355,7 +1330,6 @@ NS.RegisterNamedMob(114275, {
     summary = [=[
         Crown Technicians are undead of the Crown Chemical Company found in Pyrewood Village in Silverpine Forest, guarding the Chemical Wagons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -1382,7 +1356,7 @@ NS.RegisterNamedMob(114275, {
 -- === END: 114275 ===
 
 -- === ENTRY: 1778 ===
--- generated: 408b5c7ff81e
+-- generated: 6f8d3c9d5626
 NS.RegisterNamedMob(1778, {
     name = "Ferocious Grizzled Bear",
     subtitle = "Brown bear",
@@ -1396,7 +1370,6 @@ NS.RegisterNamedMob(1778, {
         { "Status", "Killable" },
     },
     summary = [=[Ferocious Grizzled Bears are brown bears found in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84868,
@@ -1520,7 +1493,7 @@ NS.RegisterNamedMob("bartolo_ginsetti", {
 -- === END: bartolo_ginsetti ===
 
 -- === ENTRY: 199912 ===
--- generated: 31a7aacb0747
+-- generated: aa28925059c2
 NS.RegisterNamedMob(199912, {
     name = "Scarlet Commander Forsythe",
     subtitle = "Human · Scarlet Crusade",
@@ -1537,7 +1510,6 @@ NS.RegisterNamedMob(199912, {
     summary = [=[
         Scarlet Commander Forsythe is a human located in Fenris Keep in Silverpine Forest during the Heritage of Lordaeron. Leader of the Crusade force that aimed to drive away the Forsaken from the Ruins of Lordaeron, he and his soldiers were attacked by the undead counterattack that comprised of the Forsaken champion and Lilian Voss who personally knew Forsythe from before her resurrection as an undead. After his defeat, the Forsaken celebrated their victory over the Crusade on Fenris Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134822,
@@ -1572,7 +1544,7 @@ NS.RegisterNamedMob(199912, {
 -- === END: 199912 ===
 
 -- === ENTRY: 46981 ===
--- generated: ceced446856a
+-- generated: 309eb7d19bbe
 NS.RegisterNamedMob(46981, {
     name = "Nightlash",
     subtitle = "Banshee · Thule Ravenclaw",
@@ -1592,7 +1564,6 @@ NS.RegisterNamedMob(46981, {
 
         Before the Shattering, she lead the band of Rot Hide gnolls that occupied the Dead Field. She could be found wandering the center of the crop field, surrounded by her gnoll minions. If she was not present, killing her minions would eventually summon her. High Executor Hadrec wanted Nightlash destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 28993,
@@ -1627,7 +1598,7 @@ NS.RegisterNamedMob(46981, {
 -- === END: 46981 ===
 
 -- === ENTRY: magistrate_henry_maleb ===
--- generated: 83d94aff9dd9
+-- generated: 4412445ebce1
 NS.RegisterNamedMob("magistrate_henry_maleb", {
     name = "Magistrate Henry Maleb",
     subtitle = "Stormwind, Refugee Leadership",
@@ -1640,7 +1611,6 @@ NS.RegisterNamedMob("magistrate_henry_maleb", {
         { "Status", "Unknown" },
     },
     summary = [=[Magistrate Henry Maleb is an elite worgen located inside Shadowfang Keep, in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6136,
@@ -1718,7 +1688,7 @@ NS.RegisterNamedMob("magistrate_henry_maleb", {
 -- === END: magistrate_henry_maleb ===
 
 -- === ENTRY: 50330 ===
--- generated: 906a5f9ab64a
+-- generated: 391430745175
 NS.RegisterNamedMob(50330, {
     name = "Kree",
     subtitle = "Bat",
@@ -1732,7 +1702,6 @@ NS.RegisterNamedMob(50330, {
         { "Status", "Killable" },
     },
     summary = [=[Kree is a rare bat located near Forsaken High Command in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83001,
@@ -1746,7 +1715,7 @@ NS.RegisterNamedMob(50330, {
 -- === END: 50330 ===
 
 -- === ENTRY: 51037 ===
--- generated: e64dfbf15bb5
+-- generated: f70981a7fe9f
 NS.RegisterNamedMob(51037, {
     name = "Lost Gilnean Wardog",
     subtitle = "Mastiff",
@@ -1762,7 +1731,6 @@ NS.RegisterNamedMob(51037, {
     summary = [=[
         Lost Gilnean Wardog is a rare mastiff running back and forth between two abandoned campsites to the northeast of Deep Elem Mine in Silverpine Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33912,
@@ -1776,7 +1744,7 @@ NS.RegisterNamedMob(51037, {
 -- === END: 51037 ===
 
 -- === ENTRY: 45995 ===
--- generated: 27dde8d3e297
+-- generated: 2bbbd10d0fb7
 NS.RegisterNamedMob(45995, {
     name = "General Marstone",
     subtitle = "Wildhammer dwarf · Wildhammer clan, 7th Legion",
@@ -1795,7 +1763,6 @@ NS.RegisterNamedMob(45995, {
 
         After his death at the hands of the Horde adventurers, he was succeeded by Horran Redmane.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79913,
@@ -1826,7 +1793,7 @@ NS.RegisterNamedMob(45995, {
 -- === END: 45995 ===
 
 -- === ENTRY: 47015 ===
--- generated: a18eeb9792bd
+-- generated: a686ac1e999c
 NS.RegisterNamedMob(47015, {
     name = "Lost Son of Arugal",
     subtitle = "Worgen",
@@ -1843,7 +1810,6 @@ NS.RegisterNamedMob(47015, {
 
         The debuff A Chill Runs Up Your Spine appears whenever the Lost Son is nearby, making it relatively easy to spot (and avoid, if necessary).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7124,
@@ -1897,7 +1863,7 @@ NS.RegisterNamedMob("phin_odelic", {
 -- === END: phin_odelic ===
 
 -- === ENTRY: 12433 ===
--- generated: 86a43bf9182e
+-- generated: 5ad488776b6d
 NS.RegisterNamedMob(12433, {
     name = "Krethis the Shadowspinner",
     subtitle = "Spider",
@@ -1913,7 +1879,6 @@ NS.RegisterNamedMob(12433, {
     summary = [=[
         Krethis the Shadowspinner is a rare spider found roaming in and around the cave in the Skittering Dark in Silverpine Forest. She is on a 1.5-2.5 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82715,
@@ -1982,7 +1947,7 @@ NS.RegisterNamedMob(10780, {
 -- === END: 10780 ===
 
 -- === ENTRY: 1870 ===
--- generated: c60a5a852195
+-- generated: c19dd13bea71
 NS.RegisterNamedMob(1870, {
     name = "Hand of Ravenclaw",
     subtitle = "Skeletal warrior · Thule Ravenclaw",
@@ -2001,7 +1966,6 @@ NS.RegisterNamedMob(1870, {
 
         They used to be located near the Decrepit Ferry on Fenris Isle in Silverpine Forest, but with Thule's eviction from the island by the worgen, they are no longer present there.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3263,
@@ -2015,7 +1979,7 @@ NS.RegisterNamedMob(1870, {
 -- === END: 1870 ===
 
 -- === ENTRY: 45896 ===
--- generated: d289004485fb
+-- generated: 6465adc7d48b
 NS.RegisterNamedMob(45896, {
     name = "Marsh Crocolisk",
     subtitle = "Crocolisk",
@@ -2029,7 +1993,6 @@ NS.RegisterNamedMob(45896, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Crocolisks are crocolisks found in southern Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -2058,7 +2021,7 @@ NS.RegisterNamedMob(45896, {
 -- === END: 45896 ===
 
 -- === ENTRY: 12431 ===
--- generated: d19015d8b957
+-- generated: f92f0a8d18b3
 NS.RegisterNamedMob(12431, {
     name = "Gorefang (worg)",
     subtitle = "Worg",
@@ -2074,7 +2037,6 @@ NS.RegisterNamedMob(12431, {
     summary = [=[
         Gorefang is a rare worg found roaming between the Forsaken High Command and Valgan's Field in Silverpine Forest. It is characterized by its grey and white pelt, a unique trait among the more commonly seen black worgs that inhabit the forest. Before the Cataclysm, the worg was found at the Dead Field.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2102,7 +2064,7 @@ NS.RegisterNamedMob(12431, {
 -- === END: 12431 ===
 
 -- === ENTRY: 45750 ===
--- generated: 96efe0c2758c
+-- generated: fa8afd2e0818
 NS.RegisterNamedMob(45750, {
     name = "Inconspicuous Bear",
     subtitle = "Worgen · Gilneas",
@@ -2123,7 +2085,6 @@ NS.RegisterNamedMob(45750, {
 
         They can be found by both factions as they appear outside of the phasing as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87185,
@@ -2151,7 +2112,7 @@ NS.RegisterNamedMob(45750, {
 -- === END: 45750 ===
 
 -- === ENTRY: 199797 ===
--- generated: 70608f9f9d5a
+-- generated: 65e5c8c60967
 NS.RegisterNamedMob(199797, {
     name = "Lieutenant Hawlsey",
     subtitle = "Human · Scarlet Crusade",
@@ -2168,7 +2129,6 @@ NS.RegisterNamedMob(199797, {
     summary = [=[
         Lieutenant Hawlsey is a human located at Valgan's Field in Silverpine Forest. He supervises the training of new recruits for the Scarlet Crusade for their war against the Forsaken. Seeking to stop the crusade, Calia Menethil sent Forsaken champions to acquire his armor. In his dying breath, Hawlsey warned that the crusade would always rally more.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115519,
@@ -2229,7 +2189,7 @@ NS.RegisterNamedMob(2173, {
 -- === END: 2173 ===
 
 -- === ENTRY: 116285 ===
--- generated: 8d2c914a92ca
+-- generated: 10fd298182c5
 NS.RegisterNamedMob(116285, {
     name = "Overspritzed Guard",
     subtitle = "Plague eruptor · Crown Chemical Company",
@@ -2246,7 +2206,6 @@ NS.RegisterNamedMob(116285, {
     summary = [=[
         Overspritzed Guards are plague eruptors located in Pyrewood Village in Silverpine Forest during the Love is in the Air event.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231901,
@@ -2285,7 +2244,7 @@ NS.RegisterNamedMob(116285, {
 -- === END: 116285 ===
 
 -- === ENTRY: 199770 ===
--- generated: 33f17df2682c
+-- generated: 9029b7941fce
 NS.RegisterNamedMob(199770, {
     name = "Plagued Bear",
     subtitle = "Bear",
@@ -2301,7 +2260,6 @@ NS.RegisterNamedMob(199770, {
     summary = [=[
         Plagued Bears are bears located in Olsen's Farthing in Silverpine Forest during the Heritage of Lordaeron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -2341,7 +2299,7 @@ NS.RegisterNamedMob(197750, {
 -- === END: 197750 ===
 
 -- === ENTRY: 2283 ===
--- generated: e6bf7fbf7064
+-- generated: 54f608862a27
 NS.RegisterNamedMob(2283, {
     name = "Ravenclaw Regent",
     subtitle = "Skeletal warrior",
@@ -2359,7 +2317,6 @@ NS.RegisterNamedMob(2283, {
 
         He is located at Beren's Peril in Silverpine Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7645,
@@ -2387,7 +2344,7 @@ NS.RegisterNamedMob(2283, {
 -- === END: 2283 ===
 
 -- === ENTRY: 12123 ===
--- generated: d1fefd036d54
+-- generated: c756d32090de
 NS.RegisterNamedMob(12123, {
     name = "Reef Shark",
     subtitle = "Shark",
@@ -2403,7 +2360,6 @@ NS.RegisterNamedMob(12123, {
     summary = [=[
         Reef Sharks are sharks found off the coasts of Westfall, Ashenvale and Silverpine Forest. Their appearance varies between normal sharks and hammerhead sharks. They can be skinned for Light Leather, Ruined Leather Scraps, or Light Hide.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -2417,7 +2373,7 @@ NS.RegisterNamedMob(12123, {
 -- === END: 12123 ===
 
 -- === ENTRY: 47023 ===
--- generated: c568c3ca3e4b
+-- generated: 7c20aa814d8f
 NS.RegisterNamedMob(47023, {
     name = "Thule Ravenclaw",
     subtitle = "Human · Scourge",
@@ -2433,7 +2389,6 @@ NS.RegisterNamedMob(47023, {
         { "Status", "Killable" },
     },
     summary = [=[Thule Ravenclaw was a young mage with great promise in the years before the Third War.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7655,
@@ -2527,7 +2482,7 @@ NS.RegisterNamedMob(47023, {
 -- === END: 47023 ===
 
 -- === ENTRY: 1766 ===
--- generated: 5cca63d5c071
+-- generated: 6c5fa6e76aff
 NS.RegisterNamedMob(1766, {
     name = "Rabid Worg",
     subtitle = "Worg",
@@ -2541,7 +2496,6 @@ NS.RegisterNamedMob(1766, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Worgs are worgs found in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3150,
@@ -2561,7 +2515,7 @@ NS.RegisterNamedMob(1766, {
 -- === END: 1766 ===
 
 -- === ENTRY: 199799 ===
--- generated: feccacc4cb34
+-- generated: 068b00ee5a97
 NS.RegisterNamedMob(199799, {
     name = "Scarlet Recruit",
     subtitle = "Human · Scarlet Crusade",
@@ -2577,7 +2531,6 @@ NS.RegisterNamedMob(199799, {
         { "Status", "Killable" },
     },
     summary = [=[Scarlet Recruits are humans located at the Decrepit Fields and Valgan's Field in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114184,
@@ -2654,7 +2607,7 @@ NS.RegisterNamedMob("scarlet_archmage_heritage", {
 -- === END: scarlet_archmage_heritage ===
 
 -- === ENTRY: 199890 ===
--- generated: 3e10a25c00d8
+-- generated: 25623bc54855
 NS.RegisterNamedMob(199890, {
     name = "Scarlet Confessor",
     subtitle = "Human · Scarlet Crusade",
@@ -2672,7 +2625,6 @@ NS.RegisterNamedMob(199890, {
     summary = [=[
         Scarlet Confessors are humans located in Fenris Isle in Silverpine Forest during the Heritage of Lordaeron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38209,
@@ -2709,7 +2661,7 @@ NS.RegisterNamedMob(199890, {
 -- === END: 199890 ===
 
 -- === ENTRY: 199891 ===
--- generated: 7060189bd128
+-- generated: 8dd1a6fb48cf
 NS.RegisterNamedMob(199891, {
     name = "Scarlet Footsoldier",
     subtitle = "Human · Scarlet Crusade",
@@ -2727,7 +2679,6 @@ NS.RegisterNamedMob(199891, {
     summary = [=[
         Scarlet Footsoldiers are humans located in Fenris Isle in Silverpine Forest during the Heritage of Lordaeron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114184,
@@ -2763,7 +2714,7 @@ NS.RegisterNamedMob(199891, {
 -- === END: 199891 ===
 
 -- === ENTRY: 199888 ===
--- generated: 42650d389194
+-- generated: 67b8aa17a9a0
 NS.RegisterNamedMob(199888, {
     name = "Scarlet Tracker",
     subtitle = "Human · Scarlet Crusade",
@@ -2781,7 +2732,6 @@ NS.RegisterNamedMob(199888, {
     summary = [=[
         Scarlet Trackers are humans located in Fenris Isle in Silverpine Forest during the Heritage of Lordaeron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185857,
@@ -2815,7 +2765,7 @@ NS.RegisterNamedMob(199888, {
 -- === END: 199888 ===
 
 -- === ENTRY: 203481 ===
--- generated: 859143fb5f8f
+-- generated: 16d5d718ba08
 NS.RegisterNamedMob(203481, {
     name = "Scarlet Trainer",
     subtitle = "Human · Scarlet Crusade",
@@ -2832,7 +2782,6 @@ NS.RegisterNamedMob(203481, {
     summary = [=[
         Scarlet Trainers are humans located at Valgan's Field in Silverpine Forest during the Heritage of Lordaeron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50420,
@@ -2870,7 +2819,7 @@ NS.RegisterNamedMob(203481, {
 -- === END: 203481 ===
 
 -- === ENTRY: 199771 ===
--- generated: dc8cc5bd6b44
+-- generated: c2284d9503a8
 NS.RegisterNamedMob(199771, {
     name = "Plagued Wolf",
     subtitle = "Wolf",
@@ -2886,7 +2835,6 @@ NS.RegisterNamedMob(199771, {
     summary = [=[
         Plagued Wolves are wolves located in Olsen's Farthing in Silverpine Forest during the Heritage of Lordaeron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359668,
@@ -2904,7 +2852,7 @@ NS.RegisterNamedMob(199771, {
 -- === END: 199771 ===
 
 -- === ENTRY: scarlet_champion_heritage ===
--- generated: 8c7a1bedeb5b
+-- generated: 03d22412604b
 NS.RegisterNamedMob("scarlet_champion_heritage", {
     name = "Scarlet Champion (heritage)",
     subtitle = "Human · Scarlet Crusade",
@@ -2921,7 +2869,6 @@ NS.RegisterNamedMob("scarlet_champion_heritage", {
     summary = [=[
         Scarlet Champions are humans located in Fenris Isle in Silverpine Forest during the Heritage of Lordaeron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17143,
@@ -2957,7 +2904,7 @@ NS.RegisterNamedMob("scarlet_champion_heritage", {
 -- === END: scarlet_champion_heritage ===
 
 -- === ENTRY: 1780 ===
--- generated: 781448673cd1
+-- generated: b741746b3bf5
 NS.RegisterNamedMob(1780, {
     name = "Skitterweb Striker",
     subtitle = "Bone spider",
@@ -2971,7 +2918,6 @@ NS.RegisterNamedMob(1780, {
         { "Status", "Killable" },
     },
     summary = [=[Skitterweb Strikers are bone spiders found at the Skittering Dark in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87081,
@@ -2996,7 +2942,7 @@ NS.RegisterNamedMob(1780, {
 -- === END: 1780 ===
 
 -- === ENTRY: 1781 ===
--- generated: d2201242cf15
+-- generated: e6b0bbfe9787
 NS.RegisterNamedMob(1781, {
     name = "Skitterweb Lurker",
     subtitle = "Bone spider",
@@ -3010,7 +2956,6 @@ NS.RegisterNamedMob(1781, {
         { "Status", "Killable" },
     },
     summary = [=[Skitterweb Lurkers are bone spiders found at the Skittering Dark in Silverpine Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 82715,
@@ -3063,7 +3008,7 @@ NS.RegisterNamedMob(46751, {
 -- === END: 46751 ===
 
 -- === ENTRY: 44906 ===
--- generated: 3f2414f0255c
+-- generated: 06cabc543fc9
 NS.RegisterNamedMob(44906, {
     name = "Skitterweb Matriarch",
     subtitle = "Bone spider",
@@ -3078,7 +3023,6 @@ NS.RegisterNamedMob(44906, {
     summary = [=[
         Skitterweb Matriarch is a bone spider found in the deep of the Skittering Dark in Silverpine Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87084,
@@ -3101,7 +3045,7 @@ NS.RegisterNamedMob(44906, {
 -- === END: 44906 ===
 
 -- === ENTRY: caretaker_smithers ===
--- generated: fe5bc3cc4e7a
+-- generated: 5c8ec01284ef
 NS.RegisterNamedMob("caretaker_smithers", {
     name = "Caretaker Smithers",
     subtitle = "Worgen · Gilneas, Refugee Leadership",
@@ -3118,7 +3062,6 @@ NS.RegisterNamedMob("caretaker_smithers", {
     summary = [=[
         Caretaker Smithers was a human standing around outside the graveyard close to Southshore, until he fled with the others when the Forsaken destroyed the town. Smithers and the other Southshore townsfolk traveled to Fenris Keep where they were convinced that the only way to avoid becoming part of the undead was to become a worgen. Ultimately, he is killed at Olsen's Farthing when he tried to ambush the Forsaken adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frenzy",
@@ -3159,7 +3102,7 @@ NS.RegisterNamedMob("caretaker_smithers", {
 -- === END: caretaker_smithers ===
 
 -- === ENTRY: 47008 ===
--- generated: 32500b775b95
+-- generated: 02e234106aa2
 NS.RegisterNamedMob(47008, {
     name = "Fenwick Thatros",
     subtitle = "Undead",
@@ -3178,7 +3121,6 @@ NS.RegisterNamedMob(47008, {
 
         Ever since Thule Ravenclaw was removed from power, Fenwick appears to have separated himself from Thule and now tries to fish in peace and quiet. He stands next to Killian Sanatha, who does nothing to help him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54633,
@@ -3223,7 +3165,7 @@ NS.RegisterNamedMob(47008, {
 -- === END: 47008 ===
 
 -- === ENTRY: 1948 ===
--- generated: 819f7c095cc3
+-- generated: ddcbe6e3fc40
 NS.RegisterNamedMob(1948, {
     name = "Snarlmane",
     subtitle = "Gnoll · Rot Hide",
@@ -3240,7 +3182,6 @@ NS.RegisterNamedMob(1948, {
     summary = [=[
         Snarlmane is a rare undead gnoll found in the basement of Fenris Keep in Silverpine Forest, being scared of its new occupiers. He is on a 4-6 hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3387,
@@ -3260,7 +3201,7 @@ NS.RegisterNamedMob(1948, {
 -- === END: 1948 ===
 
 -- === ENTRY: 1768 ===
--- generated: f1bbc6958463
+-- generated: b8998f603601
 NS.RegisterNamedMob(1768, {
     name = "Vile Fin Tidehunter",
     subtitle = "Murloc · Vile Fin tribe",
@@ -3278,7 +3219,6 @@ NS.RegisterNamedMob(1768, {
     summary = [=[
         Vile Fin Tidehunters are murlocs located at the Dawning Isles and the south-western shore of Lordamere Lake in Silverpine Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78542,
@@ -3302,7 +3242,7 @@ NS.RegisterNamedMob(1768, {
 -- === END: 1768 ===
 
 -- === ENTRY: 1908 ===
--- generated: 361e1923714c
+-- generated: aa554edd607b
 NS.RegisterNamedMob(1908, {
     name = "Vile Fin Oracle",
     subtitle = "Murloc · Vile Fin",
@@ -3320,7 +3260,6 @@ NS.RegisterNamedMob(1908, {
     summary = [=[
         Vile Fin Oracles are murlocs located at the south-western shore of Lordamere Lake as well as the Dawning Isles in Silverpine Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9734,
@@ -3338,7 +3277,7 @@ NS.RegisterNamedMob(1908, {
 -- === END: 1908 ===
 
 -- === ENTRY: 201224 ===
--- generated: 7acef2d25d94
+-- generated: 1a2a8ad61a7c
 NS.RegisterNamedMob(201224, {
     name = "Sickly Deer (Silverpine Forest)",
     subtitle = "Deer",
@@ -3354,7 +3293,6 @@ NS.RegisterNamedMob(201224, {
     summary = [=[
         Sickly Deer are deer located in Olsen's Farthing in Silverpine Forest during the Heritage of Lordaeron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 269906,
@@ -3497,7 +3435,7 @@ NS.RegisterNamedMob(1765, {
 -- === END: 1765 ===
 
 -- === ENTRY: 45996 ===
--- generated: 53c3e7043e50
+-- generated: d224f82d1a55
 NS.RegisterNamedMob(45996, {
     name = "Worgen Warbringer",
     subtitle = "Worgen · Gilneas Liberation Front",
@@ -3518,7 +3456,6 @@ NS.RegisterNamedMob(45996, {
 
         Note: They can be found only during the Silverpine Forest storyline phasing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 63227,
@@ -3537,7 +3474,7 @@ NS.RegisterNamedMob(45996, {
 -- === END: 45996 ===
 
 -- === ENTRY: 45861 ===
--- generated: 9c18f8c4c593
+-- generated: bc000b3b685b
 NS.RegisterNamedMob(45861, {
     name = "Worgen Commando",
     subtitle = "Worgen · Gilneas Liberation Front",
@@ -3556,7 +3493,6 @@ NS.RegisterNamedMob(45861, {
 
         They are located there only during the Silverpine Forest storyline phasing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80003,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 128969 ===
--- generated: ec06d6cbbfa7
+-- generated: 2e6c957af27f
 NS.RegisterNamedMob(128969, {
     name = "Ashvane Commander",
     subtitle = "Human · Ashvane Trading Company",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(128969, {
     summary = [=[
         Ashvane Commanders are humans located in Ashvane Company Yards, Dampwick Ward, and Unity Square in the Siege of Boralus instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454438,
@@ -61,7 +60,7 @@ NS.RegisterNamedMob(128969, {
 -- === END: 128969 ===
 
 -- === ENTRY: 129367 ===
--- generated: 3105f74db6f9
+-- generated: f5e956a957e0
 NS.RegisterNamedMob(129367, {
     name = "Bilge Rat Tempest",
     subtitle = "Saurok · Bilge Rats, Brinescale",
@@ -76,7 +75,6 @@ NS.RegisterNamedMob(129367, {
         { "Status", "Killable" },
     },
     summary = [=[Bilge Rat Tempests are saurok located in Upton Borough in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272571,
@@ -102,7 +100,7 @@ NS.RegisterNamedMob(129367, {
 -- === END: 129367 ===
 
 -- === ENTRY: 141637 ===
--- generated: 201672d83e2e
+-- generated: a5b0d5a7a2e1
 NS.RegisterNamedMob(141637, {
     name = "Krowl Darkmane",
     subtitle = "Worgen",
@@ -116,7 +114,6 @@ NS.RegisterNamedMob(141637, {
         { "Status", "Killable" },
     },
     summary = [=[Krowl Darkmane is a worgen located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265679,
@@ -141,7 +138,7 @@ NS.RegisterNamedMob(141637, {
 -- === END: 141637 ===
 
 -- === ENTRY: 141800 ===
--- generated: 9ab9354e2a46
+-- generated: 443e6620b538
 NS.RegisterNamedMob(141800, {
     name = "Brutik Blackanvil",
     subtitle = "Human",
@@ -157,7 +154,6 @@ NS.RegisterNamedMob(141800, {
     summary = [=[
         Brutik Blackanvil is a human located in Upton Borough in the Siege of Boralus. Only a character with blacksmithing can summon him by interacting with a Worn Auto Hammer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277305,
@@ -178,7 +174,7 @@ NS.RegisterNamedMob(141800, {
 -- === END: 141800 ===
 
 -- === ENTRY: 137511 ===
--- generated: a60cd3c82338
+-- generated: 6d408fa9b2f6
 NS.RegisterNamedMob(137511, {
     name = "Bilge Rat Cutthroat",
     subtitle = "Vulpera · Bilge Rats",
@@ -193,7 +189,6 @@ NS.RegisterNamedMob(137511, {
         { "Status", "Killable" },
     },
     summary = [=[Bilge Rat Cutthroats are vulpera located in Upton Borough in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272588,
@@ -209,7 +204,7 @@ NS.RegisterNamedMob(137511, {
 -- === END: 137511 ===
 
 -- === ENTRY: 141634 ===
--- generated: 9f12338cd095
+-- generated: c810ebed3883
 NS.RegisterNamedMob(141634, {
     name = "Olson Brightshield",
     subtitle = "Human",
@@ -223,7 +218,6 @@ NS.RegisterNamedMob(141634, {
         { "Status", "Killable" },
     },
     summary = [=[Olson Brightshield is a human located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271992,
@@ -246,7 +240,7 @@ NS.RegisterNamedMob(141634, {
 -- === END: 141634 ===
 
 -- === ENTRY: 128442 ===
--- generated: 61d6be6d750d
+-- generated: a2b8234b33ea
 NS.RegisterNamedMob(128442, {
     name = "Ashvane Cannoneer",
     subtitle = "Human · Ashvane Trading Company",
@@ -264,7 +258,6 @@ NS.RegisterNamedMob(128442, {
     summary = [=[
         Ashvane Cannoneers are members of the Ashvane Trading Company located on the northeastern ridge overlooking Redrock Harbor in Vol'dun as well as in the Siege of Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271310,
@@ -314,7 +307,7 @@ NS.RegisterNamedMob(128442, {
 -- === END: 128442 ===
 
 -- === ENTRY: 135241 ===
--- generated: 54c48807af25
+-- generated: f36025ec01ee
 NS.RegisterNamedMob(135241, {
     name = "Bilge Rat Pillager",
     subtitle = "Deep sea murloc · Bilge Rats",
@@ -329,7 +322,6 @@ NS.RegisterNamedMob(135241, {
         { "Status", "Killable" },
     },
     summary = [=[Bilge Rat Pillagers are deep sea murlocs located in Upton Borough in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 454440,
@@ -350,7 +342,7 @@ NS.RegisterNamedMob(135241, {
 -- === END: 135241 ===
 
 -- === ENTRY: 135245 ===
--- generated: dd1a78894280
+-- generated: 09b1987d0269
 NS.RegisterNamedMob(135245, {
     name = "Bilge Rat Demolisher",
     subtitle = "Ettin · Bilge Rats",
@@ -365,7 +357,6 @@ NS.RegisterNamedMob(135245, {
         { "Status", "Killable" },
     },
     summary = [=[Bilge Rat Demolishers are ettins located in Upton Borough in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272711,
@@ -384,7 +375,7 @@ NS.RegisterNamedMob(135245, {
 -- === END: 135245 ===
 
 -- === ENTRY: 129372 ===
--- generated: 6b9b8ae4fdb9
+-- generated: 6f182300b452
 NS.RegisterNamedMob(129372, {
     name = "Blacktar Bomber",
     subtitle = "Human",
@@ -398,7 +389,6 @@ NS.RegisterNamedMob(129372, {
         { "Status", "Killable" },
     },
     summary = [=[Blacktar Bombers are humans located in the Tradewinds Market at the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256640,
@@ -442,7 +432,7 @@ NS.RegisterNamedMob(129372, {
 -- === END: 129372 ===
 
 -- === ENTRY: ashvane_spotter ===
--- generated: e23ac89d958e
+-- generated: 1927075749f5
 NS.RegisterNamedMob("ashvane_spotter", {
     name = "Ashvane Spotter",
     subtitle = "Human · Ashvane Trading Company",
@@ -457,7 +447,6 @@ NS.RegisterNamedMob("ashvane_spotter", {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Spotters are humans located in Tol Dagor and in the Siege of Boralus instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185857,
@@ -582,7 +571,7 @@ NS.RegisterNamedMob(128651, {
 -- === END: 128651 ===
 
 -- === ENTRY: 137517 ===
--- generated: 4ad2cd0e743d
+-- generated: 8edb294ff598
 NS.RegisterNamedMob(137517, {
     name = "Ashvane Destroyer",
     subtitle = "Human · Ashvane Trading Company",
@@ -598,7 +587,6 @@ NS.RegisterNamedMob(137517, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Destroyers are humans located in the Unity Square in the Siege of Boralus instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272888,
@@ -623,7 +611,7 @@ NS.RegisterNamedMob(137517, {
 -- === END: 137517 ===
 
 -- === ENTRY: 137627 ===
--- generated: 19da8d7055d4
+-- generated: f68317464c90
 NS.RegisterNamedMob(137627, {
     name = "Constricting Terror",
     subtitle = "Tentacle",
@@ -637,7 +625,6 @@ NS.RegisterNamedMob(137627, {
         { "Status", "Killable" },
     },
     summary = [=[Constricting Terrors are tentacles located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 280485,
@@ -651,7 +638,7 @@ NS.RegisterNamedMob(137627, {
 -- === END: 137627 ===
 
 -- === ENTRY: 136483 ===
--- generated: 84f7da8cb85c
+-- generated: d19db775e2b4
 NS.RegisterNamedMob(136483, {
     name = "Ashvane Deckhand (Siege of Boralus)",
     subtitle = "Human · Ashvane Trading Company",
@@ -669,7 +656,6 @@ NS.RegisterNamedMob(136483, {
     summary = [=[
         Ashvane Deckhands are humans located between the Siege of Boralus Bridge and Upton Borough in the Siege of Boralus instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268230,
@@ -692,7 +678,7 @@ NS.RegisterNamedMob(136483, {
 -- === END: 136483 ===
 
 -- === ENTRY: 128967 ===
--- generated: 379d0ee12ee6
+-- generated: f38ef8faea47
 NS.RegisterNamedMob(128967, {
     name = "Ashvane Sniper",
     subtitle = "Human · Ashvane Trading Company",
@@ -708,7 +694,6 @@ NS.RegisterNamedMob(128967, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Snipers are humans located in the Upton Borough and Unity Square in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272542,
@@ -738,7 +723,7 @@ NS.RegisterNamedMob(128967, {
 -- === END: 128967 ===
 
 -- === ENTRY: 137516 ===
--- generated: 99a75fdf971f
+-- generated: 5b77f04f0c30
 NS.RegisterNamedMob(137516, {
     name = "Ashvane Invader",
     subtitle = "Human · Ashvane Trading Company",
@@ -753,7 +738,6 @@ NS.RegisterNamedMob(137516, {
         { "Status", "Killable" },
     },
     summary = [=[Ashvane Invaders are humans located in the Unity Square in the Siege of Boralus instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275835,
@@ -780,7 +764,7 @@ NS.RegisterNamedMob(137516, {
 -- === END: 137516 ===
 
 -- === ENTRY: 141284 ===
--- generated: daba6ed2a635
+-- generated: f014b05341cf
 NS.RegisterNamedMob(141284, {
     name = "Kul Tiran Wavetender",
     subtitle = "Human",
@@ -795,7 +779,6 @@ NS.RegisterNamedMob(141284, {
         { "Status", "Killable" },
     },
     summary = [=[Kul Tiran Wavetenders are humans located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257063,
@@ -816,7 +799,7 @@ NS.RegisterNamedMob(141284, {
 -- === END: 141284 ===
 
 -- === ENTRY: 138247 ===
--- generated: efaf2b9e7913
+-- generated: 1a54da41da58
 NS.RegisterNamedMob(138247, {
     name = "Irontide Curseblade",
     subtitle = "Human · Irontide Raiders",
@@ -834,7 +817,6 @@ NS.RegisterNamedMob(138247, {
     summary = [=[
         Irontide Curseblades are humans located in Ashvane Company Yards, Dampwick Ward, and past the Siege of Boralus Bridge in the Siege of Boralus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257168,
@@ -848,7 +830,7 @@ NS.RegisterNamedMob(138247, {
 -- === END: 138247 ===
 
 -- === ENTRY: 141285 ===
--- generated: 74d699d4ea82
+-- generated: 90e152934b91
 NS.RegisterNamedMob(141285, {
     name = "Kul Tiran Marksman",
     subtitle = "Human · Proudmoore Admiralty",
@@ -864,7 +846,6 @@ NS.RegisterNamedMob(141285, {
         { "Status", "Killable" },
     },
     summary = [=[Kul Tiran Marksmen are humans located by Ashvane Docks in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257641,
@@ -878,7 +859,7 @@ NS.RegisterNamedMob(141285, {
 -- === END: 141285 ===
 
 -- === ENTRY: 141631 ===
--- generated: b592f38c4a17
+-- generated: 682054e63e77
 NS.RegisterNamedMob(141631, {
     name = "Boro Ironhoof",
     subtitle = "Tauren · United tauren tribes",
@@ -893,7 +874,6 @@ NS.RegisterNamedMob(141631, {
         { "Status", "Killable" },
     },
     summary = [=[Boro Ironhoof is a tauren located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276160,
@@ -920,7 +900,7 @@ NS.RegisterNamedMob(141631, {
 -- === END: 141631 ===
 
 -- === ENTRY: 144071 ===
--- generated: 856a8cbd9481
+-- generated: 5e5777ed70ef
 NS.RegisterNamedMob(144071, {
     name = "Irontide Waveshaper",
     subtitle = "Human · Irontide Raiders",
@@ -936,7 +916,6 @@ NS.RegisterNamedMob(144071, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Waveshapers are humans located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257063,
@@ -957,7 +936,7 @@ NS.RegisterNamedMob(144071, {
 -- === END: 144071 ===
 
 -- === ENTRY: 129373 ===
--- generated: ce707c690837
+-- generated: e6696554faeb
 NS.RegisterNamedMob(129373, {
     name = "Dockhound Packmaster",
     subtitle = "Human",
@@ -971,7 +950,6 @@ NS.RegisterNamedMob(129373, {
         { "Status", "Killable" },
     },
     summary = [=[Dockhound Packmasters are humans located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256986,
@@ -1013,7 +991,7 @@ NS.RegisterNamedMob(137405, {
 -- === END: 137405 ===
 
 -- === ENTRY: 141636 ===
--- generated: 470a87c756c9
+-- generated: 8f2d1172c810
 NS.RegisterNamedMob(141636, {
     name = "Alaria Nightwind",
     subtitle = "Draenei",
@@ -1027,7 +1005,6 @@ NS.RegisterNamedMob(141636, {
         { "Status", "Killable" },
     },
     summary = [=[Alaria Nightwind is a draenei located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273769,
@@ -1098,7 +1075,7 @@ NS.RegisterNamedMob(129208, {
 -- === END: 129208 ===
 
 -- === ENTRY: demolishing_terror ===
--- generated: d7f87dd284db
+-- generated: 05ad8aa4cb28
 NS.RegisterNamedMob("demolishing_terror", {
     name = "Demolishing Terror",
     subtitle = "Tentacle",
@@ -1112,7 +1089,6 @@ NS.RegisterNamedMob("demolishing_terror", {
         { "Status", "Killable" },
     },
     summary = [=[Demolishing Terrors are tentacles located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270590,
@@ -1172,7 +1148,7 @@ NS.RegisterNamedMob(128650, {
 -- === END: 128650 ===
 
 -- === ENTRY: 141625 ===
--- generated: 28dd36804256
+-- generated: e43ceef0589c
 NS.RegisterNamedMob(141625, {
     name = "Thrak Ironfang",
     subtitle = "Orc",
@@ -1186,7 +1162,6 @@ NS.RegisterNamedMob(141625, {
         { "Status", "Killable" },
     },
     summary = [=[Thrak Ironfang is an orc located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276985,
@@ -1211,7 +1186,7 @@ NS.RegisterNamedMob(141625, {
 -- === END: 141625 ===
 
 -- === ENTRY: 129369 ===
--- generated: 1a81cbab6b23
+-- generated: ae207a37bbbe
 NS.RegisterNamedMob(129369, {
     name = "Irontide Raider (Siege of Boralus)",
     subtitle = "Human · Irontide Raiders",
@@ -1226,7 +1201,6 @@ NS.RegisterNamedMob(129369, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Raiders are humans located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272662,
@@ -1255,7 +1229,7 @@ NS.RegisterNamedMob(129369, {
 -- === END: 129369 ===
 
 -- === ENTRY: irontide_powdershot ===
--- generated: 3ee0c5885de8
+-- generated: 3f14716993fd
 NS.RegisterNamedMob("irontide_powdershot", {
     name = "Irontide Powdershot",
     subtitle = "Human · Irontide Raiders",
@@ -1270,7 +1244,6 @@ NS.RegisterNamedMob("irontide_powdershot", {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Powdershots are humans located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257326,
@@ -1296,7 +1269,7 @@ NS.RegisterNamedMob("irontide_powdershot", {
 -- === END: irontide_powdershot ===
 
 -- === ENTRY: 129879 ===
--- generated: 519bd299ae07
+-- generated: 6c83f9a59e69
 NS.RegisterNamedMob(129879, {
     name = "Irontide Cleaver",
     subtitle = "Human · Irontide Raiders",
@@ -1312,7 +1285,6 @@ NS.RegisterNamedMob(129879, {
         { "Status", "Killable" },
     },
     summary = [=[Irontide Cleavers are humans located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257326,
@@ -1340,7 +1312,7 @@ NS.RegisterNamedMob(129879, {
 -- === END: 129879 ===
 
 -- === ENTRY: 141283 ===
--- generated: 49c0d6398988
+-- generated: 93dc9e9ee1f3
 NS.RegisterNamedMob(141283, {
     name = "Kul Tiran Halberd",
     subtitle = "Human · Proudmoore Admiralty",
@@ -1355,7 +1327,6 @@ NS.RegisterNamedMob(141283, {
         { "Status", "Killable" },
     },
     summary = [=[Kul Tiran Halberds are humans located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257732,
@@ -1376,7 +1347,7 @@ NS.RegisterNamedMob(141283, {
 -- === END: 141283 ===
 
 -- === ENTRY: kul_tiran_vanguard ===
--- generated: 0897ec87c4b7
+-- generated: aa34fe67ed12
 NS.RegisterNamedMob("kul_tiran_vanguard", {
     name = "Kul Tiran Vanguard",
     subtitle = "Human · Proudmoore Admiralty",
@@ -1390,7 +1361,6 @@ NS.RegisterNamedMob("kul_tiran_vanguard", {
         { "Location", "Unity Square, Siege of Boralus" },
     },
     summary = [=[Kul Tiran Vanguards are humans located in Unity Square in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257292,
@@ -1406,7 +1376,7 @@ NS.RegisterNamedMob("kul_tiran_vanguard", {
 -- === END: kul_tiran_vanguard ===
 
 -- === ENTRY: 129371 ===
--- generated: d80c9f297725
+-- generated: efcb96922e02
 NS.RegisterNamedMob(129371, {
     name = "Riptide Shredder",
     subtitle = "Dwarf",
@@ -1420,7 +1390,6 @@ NS.RegisterNamedMob(129371, {
         { "Status", "Killable" },
     },
     summary = [=[Riptide Shredders are dwarves located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257270,
@@ -1439,7 +1408,7 @@ NS.RegisterNamedMob(129371, {
 -- === END: 129371 ===
 
 -- === ENTRY: 141805 ===
--- generated: e393fb7dc623
+-- generated: c9d13cb6c712
 NS.RegisterNamedMob(141805, {
     name = "Threshanator 3000",
     subtitle = "Harvest golem",
@@ -1454,7 +1423,6 @@ NS.RegisterNamedMob(141805, {
         { "Status", "Killable" },
     },
     summary = [=[Threshanator 3000 is a harvest golem located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277310,
@@ -1472,7 +1440,7 @@ NS.RegisterNamedMob(141805, {
 -- === END: 141805 ===
 
 -- === ENTRY: 141629 ===
--- generated: 28beb445ad00
+-- generated: 560b31fa79b5
 NS.RegisterNamedMob(141629, {
     name = "Zuwana Vileblade",
     subtitle = "Zandalari troll",
@@ -1486,7 +1454,6 @@ NS.RegisterNamedMob(141629, {
         { "Status", "Killable" },
     },
     summary = [=[Zuwana Vileblade is a Zandalari troll located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265679,
@@ -1511,7 +1478,7 @@ NS.RegisterNamedMob(141629, {
 -- === END: 141629 ===
 
 -- === ENTRY: 141633 ===
--- generated: 414077f55e3a
+-- generated: 480b06feaa95
 NS.RegisterNamedMob(141633, {
     name = "Mance Sunfury",
     subtitle = "Blood elf",
@@ -1525,7 +1492,6 @@ NS.RegisterNamedMob(141633, {
         { "Status", "Killable" },
     },
     summary = [=[Mance Sunfury is a blood elf located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277015,
@@ -1552,7 +1518,7 @@ NS.RegisterNamedMob(141633, {
 -- === END: 141633 ===
 
 -- === ENTRY: 141792 ===
--- generated: 1c3534397a09
+-- generated: c7974673c0c7
 NS.RegisterNamedMob(141792, {
     name = "Liz Vilepot",
     subtitle = "Goblin",
@@ -1566,7 +1532,6 @@ NS.RegisterNamedMob(141792, {
         { "Status", "Killable" },
     },
     summary = [=[Liz Vilepot is a goblin located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270439,
@@ -1598,7 +1563,7 @@ NS.RegisterNamedMob(141792, {
 -- === END: 141792 ===
 
 -- === ENTRY: 141635 ===
--- generated: 3fb55cee84f3
+-- generated: b4d99003497f
 NS.RegisterNamedMob(141635, {
     name = "Fiz Silvercog",
     subtitle = "Gnome · 7th Legion",
@@ -1613,7 +1578,6 @@ NS.RegisterNamedMob(141635, {
         { "Status", "Killable" },
     },
     summary = [=[Fiz Silvercog is a gnome located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276997,
@@ -1642,7 +1606,7 @@ NS.RegisterNamedMob(141635, {
 -- === END: 141635 ===
 
 -- === ENTRY: tara_swiftblade ===
--- generated: 756ab7e749d1
+-- generated: 9290bba4c10a
 NS.RegisterNamedMob("tara_swiftblade", {
     name = "Tara Swiftblade",
     subtitle = "Human",
@@ -1656,7 +1620,6 @@ NS.RegisterNamedMob("tara_swiftblade", {
         { "Status", "Killable" },
     },
     summary = [=[Tara Swiftblade is a Kul Tiran human located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 268352,
@@ -1683,7 +1646,7 @@ NS.RegisterNamedMob("tara_swiftblade", {
 -- === END: tara_swiftblade ===
 
 -- === ENTRY: 141639 ===
--- generated: 762b5f316061
+-- generated: 8569457c3c26
 NS.RegisterNamedMob(141639, {
     name = "Ryla Sunwalker",
     subtitle = "Human",
@@ -1697,7 +1660,6 @@ NS.RegisterNamedMob(141639, {
         { "Status", "Killable" },
     },
     summary = [=[Ryla Sunwalker is a human located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277015,
@@ -1720,7 +1682,7 @@ NS.RegisterNamedMob(141639, {
 -- === END: 141639 ===
 
 -- === ENTRY: 129374 ===
--- generated: bf4994b0c5b9
+-- generated: 2b32d55d7523
 NS.RegisterNamedMob(129374, {
     name = "Scrimshaw Enforcer",
     subtitle = "Human · Scrimshaw",
@@ -1735,7 +1697,6 @@ NS.RegisterNamedMob(129374, {
         { "Status", "Killable" },
     },
     summary = [=[Scrimshaw Enforcers are humans located in the Tradewinds Market at the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 257732,
@@ -1756,7 +1717,7 @@ NS.RegisterNamedMob(129374, {
 -- === END: 129374 ===
 
 -- === ENTRY: 129640 ===
--- generated: aa259596ba25
+-- generated: 88b0e4fef47c
 NS.RegisterNamedMob(129640, {
     name = "Snarling Dockhound",
     subtitle = "Mastiff",
@@ -1770,7 +1731,6 @@ NS.RegisterNamedMob(129640, {
         { "Status", "Killable" },
     },
     summary = [=[Snarling Dockhounds are mastiffs located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256969,
@@ -1784,7 +1744,7 @@ NS.RegisterNamedMob(129640, {
 -- === END: 129640 ===
 
 -- === ENTRY: scrimshaw_gutter ===
--- generated: 595a9ba02141
+-- generated: 0e9821d5066f
 NS.RegisterNamedMob("scrimshaw_gutter", {
     name = "Scrimshaw Gutter",
     subtitle = "Human · Scrimshaw",
@@ -1799,7 +1759,6 @@ NS.RegisterNamedMob("scrimshaw_gutter", {
         { "Status", "Killable" },
     },
     summary = [=[Scrimshaw Gutters are humans located in the Tradewinds Market at the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256616,
@@ -1825,7 +1784,7 @@ NS.RegisterNamedMob("scrimshaw_gutter", {
 -- === END: scrimshaw_gutter ===
 
 -- === ENTRY: 141627 ===
--- generated: 84d99c52617a
+-- generated: e2ae8bdfd86d
 NS.RegisterNamedMob(141627, {
     name = "Blix Rocketspark",
     subtitle = "Goblin",
@@ -1839,7 +1798,6 @@ NS.RegisterNamedMob(141627, {
         { "Status", "Killable" },
     },
     summary = [=[Blix Rocketspark is a goblin located in the Siege of Boralus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276997,

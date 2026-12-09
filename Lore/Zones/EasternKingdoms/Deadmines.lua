@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 48522 ===
--- generated: eeb840fda78e
+-- generated: f7da31dcf077
 NS.RegisterNamedMob(48522, {
     name = "Defias Pirate",
     subtitle = "Human · Defias Brotherhood",
@@ -22,7 +22,6 @@ NS.RegisterNamedMob(48522, {
     summary = [=[
         Defias Pirates are part of the Defias Brotherhood and are located in the Deadmines. They used to have Defias Companion pets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90906,
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(48522, {
 -- === END: 48522 ===
 
 -- === ENTRY: 47403 ===
--- generated: 239bd24fa829
+-- generated: 0146ddf615b4
 NS.RegisterNamedMob(47403, {
     name = "Defias Reaper",
     subtitle = "Harvest golem",
@@ -64,7 +63,6 @@ NS.RegisterNamedMob(47403, {
 
         When damaged to below ~30% health, the golems catch fire allowing players to take control. The fire will slowly damage the golem and eventually destroy it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90981,
@@ -111,7 +109,7 @@ NS.RegisterNamedMob(47403, {
 -- === END: 47403 ===
 
 -- === ENTRY: 48417 ===
--- generated: 4c19e7ac9891
+-- generated: cff5bc8b8238
 NS.RegisterNamedMob(48417, {
     name = "Defias Blood Wizard",
     subtitle = "Human · Defias Brotherhood",
@@ -128,7 +126,6 @@ NS.RegisterNamedMob(48417, {
     summary = [=[
         Defias Blood Wizards are wizards in the service of Vanessa VanCleef. They are found in the tunnel after the Goblin Foundry and before Ironclad Cove, and during the fight Vanessa in the Deadmines. They use blood magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90938,
@@ -172,7 +169,7 @@ NS.RegisterNamedMob(48417, {
 -- === END: 48417 ===
 
 -- === ENTRY: 48521 ===
--- generated: dbbb910507d0
+-- generated: 401bff6ec84e
 NS.RegisterNamedMob(48521, {
     name = "Defias Squallshaper",
     subtitle = "Human · Defias Brotherhood",
@@ -190,7 +187,6 @@ NS.RegisterNamedMob(48521, {
     summary = [=[
         Defias Squallshapers are part of the Defias Brotherhood and are located in the Ironclad Cove, Deadmines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90912,
@@ -224,7 +220,7 @@ NS.RegisterNamedMob(48521, {
 -- === END: 48521 ===
 
 -- === ENTRY: 48418 ===
--- generated: 595bb1f8c886
+-- generated: 0def60a2ed8e
 NS.RegisterNamedMob(48418, {
     name = "Defias Envoker",
     subtitle = "Human · Defias Brotherhood",
@@ -241,7 +237,6 @@ NS.RegisterNamedMob(48418, {
     summary = [=[
         Defias Envokers are humans found in the Deadmines tunnels after the Mast Room leading up to the Goblin Foundry.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91005,
@@ -269,7 +264,7 @@ NS.RegisterNamedMob(48418, {
 -- === END: 48418 ===
 
 -- === ENTRY: 47739 ===
--- generated: 96a8d53423e9
+-- generated: f9aefd81e2a0
 NS.RegisterNamedMob(47739, {
     name = "\"Captain\" Cookie",
     subtitle = "Murloc · Defias Brotherhood",
@@ -289,7 +284,6 @@ NS.RegisterNamedMob(47739, {
 
         Cookie survived his encounter and went to Talador to make some fine Legion Chili. After meeting his demise at the hands of adventurers, his soul was sent to Maldraxxus where he became an abomination leftover.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Food",
@@ -357,7 +351,7 @@ NS.RegisterNamedMob(47739, {
 -- === END: 47739 ===
 
 -- === ENTRY: 48502 ===
--- generated: 554adc7a52de
+-- generated: 2813a21dc3c8
 NS.RegisterNamedMob(48502, {
     name = "Defias Enforcer",
     subtitle = "Human · Defias Brotherhood",
@@ -375,7 +369,6 @@ NS.RegisterNamedMob(48502, {
     summary = [=[
         Defias Enforcers are humans of the Defias Brotherhood found in the Deadmines tunnels after the Goblin Foundry leading up to the Ironclad Cove.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90925,
@@ -419,7 +412,7 @@ NS.RegisterNamedMob(119754, {
 -- === END: 119754 ===
 
 -- === ENTRY: 48505 ===
--- generated: dc624608ecce
+-- generated: 1c5cf1d0bca7
 NS.RegisterNamedMob(48505, {
     name = "Defias Shadowguard",
     subtitle = "Human · Defias Brotherhood",
@@ -437,7 +430,6 @@ NS.RegisterNamedMob(48505, {
     summary = [=[
         Defias Shadowguards are humans part of the Defias Brotherhood found in the Deadmines tunnels after the Goblin Foundry leading up to the Ironclad Cove.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90955,
@@ -512,7 +504,7 @@ NS.RegisterNamedMob(119342, {
 -- === END: 119342 ===
 
 -- === ENTRY: 48420 ===
--- generated: 3a338bea95fc
+-- generated: 2cfd1b406ac5
 NS.RegisterNamedMob(48420, {
     name = "Defias Digger",
     subtitle = "Human · Defias Brotherhood",
@@ -530,7 +522,6 @@ NS.RegisterNamedMob(48420, {
     summary = [=[
         Defias Diggers can be found in the Deadmines tunnels after the Mast Room leading up to the Goblin Foundry.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90995,
@@ -582,7 +573,7 @@ NS.RegisterNamedMob(119407, {
 -- === END: 119407 ===
 
 -- === ENTRY: 48419 ===
--- generated: 545112418a86
+-- generated: 10c6dba3be06
 NS.RegisterNamedMob(48419, {
     name = "Defias Miner",
     subtitle = "Human · Defias Brotherhood",
@@ -600,7 +591,6 @@ NS.RegisterNamedMob(48419, {
     summary = [=[
         Defias Miners can be found in the Deadmines tunnels after the Mast Room leading up to the Goblin Foundry.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90995,
@@ -650,7 +640,7 @@ NS.RegisterNamedMob(119756, {
 -- === END: 119756 ===
 
 -- === ENTRY: 47404 ===
--- generated: 3a972724869d
+-- generated: 693c0e1008cf
 NS.RegisterNamedMob(47404, {
     name = "Defias Watcher",
     subtitle = "Harvest golem · Defias Brotherhood",
@@ -671,7 +661,6 @@ NS.RegisterNamedMob(47404, {
 
         They are also seen in Deadmines: Pet Edition.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90981,
@@ -718,7 +707,7 @@ NS.RegisterNamedMob(47404, {
 -- === END: 47404 ===
 
 -- === ENTRY: 48448 ===
--- generated: 610a40944578
+-- generated: 05a6fc6f4158
 NS.RegisterNamedMob(48448, {
     name = "Albino Eyegouger",
     subtitle = "Parrot · Defias Brotherhood",
@@ -732,7 +721,6 @@ NS.RegisterNamedMob(48448, {
         { "Location", "Ironclad Cove, Deadmines" },
     },
     summary = [=[Albino Eyegougers can be found flying within the Ironclad Cove in the Deadmines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90918,
@@ -751,7 +739,7 @@ NS.RegisterNamedMob(48448, {
 -- === END: 48448 ===
 
 -- === ENTRY: 48449 ===
--- generated: b17cfa0f4468
+-- generated: ff653569767f
 NS.RegisterNamedMob(48449, {
     name = "Brilliant Macaw",
     subtitle = "Parrot · Defias Brotherhood",
@@ -765,7 +753,6 @@ NS.RegisterNamedMob(48449, {
         { "Location", "Ironclad Cove, Deadmines" },
     },
     summary = [=[Brilliant Macaws can be found flying within the Ironclad Cove in the Deadmines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90918,
@@ -869,7 +856,7 @@ NS.RegisterNamedMob(49532, {
 -- === END: 49532 ===
 
 -- === ENTRY: mining_monkey ===
--- generated: ca4a08bce92c
+-- generated: faabb70f9bc7
 NS.RegisterNamedMob("mining_monkey", {
     name = "Mining Monkey",
     subtitle = "Monkey",
@@ -885,7 +872,6 @@ NS.RegisterNamedMob("mining_monkey", {
     summary = [=[
         Mining Monkeys are found just after Glubtok's room, in the tunnels leading up to the Mast Room of the Deadmines. They're being forced by the Defias to mine the caverns for them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91038,
@@ -1008,7 +994,7 @@ NS.RegisterNamedMob("glubtok", {
 -- === END: glubtok ===
 
 -- === ENTRY: 43778 ===
--- generated: ebb2572e9e9c
+-- generated: 97ba450e19fe
 NS.RegisterNamedMob(43778, {
     name = "Foe Reaper 5000",
     subtitle = "Harvest golem",
@@ -1024,7 +1010,6 @@ NS.RegisterNamedMob(43778, {
     summary = [=[
         Foe Reaper 5000 is an elite harvest golem and the third boss of Deadmines. It is an upgraded model of the Foe Reaper 4000 golem that can be found roaming Westfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Reaper Strike",
@@ -1164,7 +1149,7 @@ NS.RegisterNamedMob(43778, {
 -- === END: 43778 ===
 
 -- === ENTRY: 48229 ===
--- generated: 7b33b831fa42
+-- generated: 0ab9a5b2888e
 NS.RegisterNamedMob(48229, {
     name = "Kobold Digger (Deadmines)",
     subtitle = "Kobold · Defias Brotherhood, Kobolds of Elwynn Forest",
@@ -1181,7 +1166,6 @@ NS.RegisterNamedMob(48229, {
     summary = [=[
         Kobold Diggers are kobolds found within the entrance section of the Deadmines. Sometimes the candles atop their heads are used by the to light their cannons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89663,
@@ -1195,7 +1179,7 @@ NS.RegisterNamedMob(48229, {
 -- === END: 48229 ===
 
 -- === ENTRY: 48279 ===
--- generated: b514e8bbdcc5
+-- generated: de3a661639d2
 NS.RegisterNamedMob(48279, {
     name = "Goblin Overseer",
     subtitle = "Goblin · Defias Brotherhood",
@@ -1212,7 +1196,6 @@ NS.RegisterNamedMob(48279, {
     summary = [=[
         Goblin Overseers are goblins found within the tunnels of the Deadmines leading up to the Mast Room. They are the slave masters of the Mining Monkeys and keep them motivated so that they keep on working. They are refreshed by the occasional Mine Bunny passing by.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91036,
@@ -1240,7 +1223,7 @@ NS.RegisterNamedMob(48279, {
 -- === END: 48279 ===
 
 -- === ENTRY: 47297 ===
--- generated: 221ec4b16088
+-- generated: f73380af795a
 NS.RegisterNamedMob(47297, {
     name = "Lumbering Oaf (Deadmines)",
     subtitle = "Hobgoblin · Defias Brotherhood",
@@ -1256,7 +1239,6 @@ NS.RegisterNamedMob(47297, {
     summary = [=[
         The Lumbering Oaf is Helix Gearbreaker's favorite hobgoblin and also his bodyguard. He is found in the Mast Room of the Deadmines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88288,
@@ -1335,7 +1317,7 @@ NS.RegisterNamedMob(48957, {
 -- === END: 48957 ===
 
 -- === ENTRY: 3586 ===
--- generated: e84983b1448f
+-- generated: ca6d97dd2e8f
 NS.RegisterNamedMob(3586, {
     name = "Miner Johnson",
     subtitle = "Human · Defias Brotherhood",
@@ -1352,7 +1334,6 @@ NS.RegisterNamedMob(3586, {
     summary = [=[
         Miner Johnson is a rare elite human found in the Deadmines. He is located before the shredder in a little alcove to the left with all the other miners. He is a random spawn, meaning he may not always appear in the instance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -1373,7 +1354,7 @@ NS.RegisterNamedMob(3586, {
 -- === END: 3586 ===
 
 -- === ENTRY: 48338 ===
--- generated: 5bf17dff682d
+-- generated: 3e0d1b82792a
 NS.RegisterNamedMob(48338, {
     name = "Mine Bunny",
     subtitle = "Goblin · Defias Brotherhood",
@@ -1389,7 +1370,6 @@ NS.RegisterNamedMob(48338, {
     summary = [=[
         Mine Bunnies are goblin waitresses that serve refreshing drinks to the Goblin Overseers within the tunnels leading up to the Mast Room.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91032,
@@ -1552,7 +1532,7 @@ NS.RegisterNamedMob(49138, {
 -- === END: 49138 ===
 
 -- === ENTRY: 48230 ===
--- generated: c9ccc1c2a7ba
+-- generated: 73a3d9dace59
 NS.RegisterNamedMob(48230, {
     name = "Ogre Henchman",
     subtitle = "Ogre · Defias Brotherhood",
@@ -1568,7 +1548,6 @@ NS.RegisterNamedMob(48230, {
     summary = [=[
         Ogre Henchmen are ogres located within the first section of the Deadmines, sometimes using the candles atop Kobold Diggers' heads to light their cannons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89652,
@@ -1600,7 +1579,7 @@ NS.RegisterNamedMob(48230, {
 -- === END: 48230 ===
 
 -- === ENTRY: 48445 ===
--- generated: d1b6e808f4dd
+-- generated: 2b605604200c
 NS.RegisterNamedMob(48445, {
     name = "Oaf Lackey",
     subtitle = "Hobgoblin · Defias Brotherhood",
@@ -1614,7 +1593,6 @@ NS.RegisterNamedMob(48445, {
         { "Location", "Mast Room, Deadmines" },
     },
     summary = [=[Oaf Lackeys can be found in the Mast Room guarding their boss Helix Gearbreaker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90098,
@@ -1633,7 +1611,7 @@ NS.RegisterNamedMob(48445, {
 -- === END: 48445 ===
 
 -- === ENTRY: 47714 ===
--- generated: 7892ba794371
+-- generated: c6926a405ce5
 NS.RegisterNamedMob(47714, {
     name = "Vapor",
     subtitle = "Steam elemental",
@@ -1646,7 +1624,6 @@ NS.RegisterNamedMob(47714, {
         { "Location", "Ironclad Cove, Deadmines" },
     },
     summary = [=[Vapors spawn during the Admiral Ripsnarl encounter in the Deadmines, when the fog rolls in.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 92013,
@@ -1694,7 +1671,7 @@ NS.RegisterNamedMob(47714, {
 -- === END: 47714 ===
 
 -- === ENTRY: 48262 ===
--- generated: 24cf56f6e05e
+-- generated: a8c4f32aac0f
 NS.RegisterNamedMob(48262, {
     name = "Ogre Bodyguard",
     subtitle = "Ogre · Defias Brotherhood",
@@ -1709,7 +1686,6 @@ NS.RegisterNamedMob(48262, {
         { "Status", "Killable" },
     },
     summary = [=[Ogre Bodyguards are ogres found guarding the door leading to Glubtok's room in the Deadmines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91050,
@@ -1751,7 +1727,7 @@ NS.RegisterNamedMob(48262, {
 -- === END: 48262 ===
 
 -- === ENTRY: 48450 ===
--- generated: ffb871197eb9
+-- generated: 70bf46ed2375
 NS.RegisterNamedMob(48450, {
     name = "Sunwing Squawker",
     subtitle = "Parrot · Defias Brotherhood",
@@ -1765,7 +1741,6 @@ NS.RegisterNamedMob(48450, {
         { "Location", "Ironclad Cove, Deadmines" },
     },
     summary = [=[Sunwing Squawkers can be found flying within the Ironclad Cove in the Deadmines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90918,
@@ -1784,7 +1759,7 @@ NS.RegisterNamedMob(48450, {
 -- === END: 48450 ===
 
 -- === ENTRY: 48447 ===
--- generated: cf0434b6c56e
+-- generated: 6d0d8bac302f
 NS.RegisterNamedMob(48447, {
     name = "Monstrous Parrot",
     subtitle = "Parrot · Defias Brotherhood",
@@ -1798,7 +1773,6 @@ NS.RegisterNamedMob(48447, {
         { "Location", "Ironclad Cove, Deadmines" },
     },
     summary = [=[Monstrous Parrots can be found flying within the Ironclad Cove in the Deadmines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90918,
@@ -1817,7 +1791,7 @@ NS.RegisterNamedMob(48447, {
 -- === END: 48447 ===
 
 -- === ENTRY: 48451 ===
--- generated: d1303a13399e
+-- generated: 350d4db6bd95
 NS.RegisterNamedMob(48451, {
     name = "Ol' Beaky",
     subtitle = "Parrot · Defias Brotherhood",
@@ -1833,7 +1807,6 @@ NS.RegisterNamedMob(48451, {
     summary = [=[
         Ol' Beaky is a parrot that can be found on a small island within the Ironclad Cove in the Deadmines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90918,
@@ -1928,7 +1901,7 @@ NS.RegisterNamedMob(49208, {
 -- === END: 49208 ===
 
 -- === ENTRY: 49541 ===
--- generated: 90b3c5a42647
+-- generated: c74ca2fe89f8
 NS.RegisterNamedMob(49541, {
     name = "Vanessa VanCleef (tactics)",
     subtitle = "Human · Defias Brotherhood",
@@ -1947,7 +1920,6 @@ NS.RegisterNamedMob(49541, {
 
         Her fight starts after interacting with A Note From Vanessa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Deflection",
@@ -2295,7 +2267,7 @@ NS.RegisterNamedMob(47626, {
 -- === END: 47626 ===
 
 -- === ENTRY: 49229 ===
--- generated: 6bcd9138a470
+-- generated: 1d84bf286045
 NS.RegisterNamedMob(49229, {
     name = "Molten Slag",
     subtitle = "Fire revenant",
@@ -2311,7 +2283,6 @@ NS.RegisterNamedMob(49229, {
     summary = [=[
         Molten Slags spawn at the bottom of the Goblin Foundry near the ramp during the Foe Reaper 5000 boss fight in the Deadmines.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91830,
@@ -2336,7 +2307,7 @@ NS.RegisterNamedMob(49229, {
 -- === END: 49229 ===
 
 -- === ENTRY: 48284 ===
--- generated: 911080a363e2
+-- generated: 767a707e5914
 NS.RegisterNamedMob(48284, {
     name = "Mining Powder",
     subtitle = "Barrel",
@@ -2349,7 +2320,6 @@ NS.RegisterNamedMob(48284, {
         { "Location", "Deadmines" },
     },
     summary = [=[Mining Powders are barrels located in the Deadmines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89769,

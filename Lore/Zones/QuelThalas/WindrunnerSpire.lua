@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 231636 ===
--- generated: 24e405702b1a
+-- generated: 5244549c04da
 NS.RegisterNamedMob(231636, {
     name = "Restless Heart",
     subtitle = "Projection",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(231636, {
     summary = [=[
         Restless Heart is a boss in Windrunner Spire. It is an amalgamation of the feelings of the Windrunner sisters Alleria, Sylvanas, and Vereesa.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468429,
@@ -180,7 +179,7 @@ NS.RegisterNamedMob(231636, {
 -- === END: 231636 ===
 
 -- === ENTRY: 231631 ===
--- generated: 6955abf7acaf
+-- generated: 9f9f291dbd18
 NS.RegisterNamedMob(231631, {
     name = "Commander Kroluk",
     subtitle = "Orc · Old Horde",
@@ -195,7 +194,6 @@ NS.RegisterNamedMob(231631, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Kroluk is a boss in Windrunner Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 472043,
@@ -324,7 +322,7 @@ NS.RegisterNamedMob(231631, {
 -- === END: 231631 ===
 
 -- === ENTRY: 231626 ===
--- generated: 2a659b05b551
+-- generated: 90b44efd9aa2
 NS.RegisterNamedMob(231626, {
     name = "Derelict Duo",
     subtitle = "Named Creature",
@@ -337,7 +335,6 @@ NS.RegisterNamedMob(231626, {
         { "Status", "Killable" },
     },
     summary = [=[The Derelict Duo are bosses in Windrunner Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1219551,
@@ -480,7 +477,7 @@ NS.RegisterNamedMob(231626, {
 -- === END: 231626 ===
 
 -- === ENTRY: 231606 ===
--- generated: ff7993c694c9
+-- generated: cb885a60ebb9
 NS.RegisterNamedMob(231606, {
     name = "Emberdawn",
     subtitle = "Dragonhawk",
@@ -494,7 +491,6 @@ NS.RegisterNamedMob(231606, {
         { "Status", "Defeatable" },
     },
     summary = [=[Emberdawn is a boss in Windrunner Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465904,

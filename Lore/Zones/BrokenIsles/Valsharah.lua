@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 95247 ===
--- generated: 46cd55bc2079
+-- generated: 81c2ed9b6c70
 NS.RegisterNamedMob(95247, {
     name = "Black Rook Spectral Officer",
     subtitle = "Night elf · Rooksguard",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(95247, {
         { "Status", "Killable" },
     },
     summary = [=[Black Rook Spectral Officers are night elf ghosts located in the Darkpens of Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189052,
@@ -64,7 +63,7 @@ NS.RegisterNamedMob(95247, {
 -- === END: 95247 ===
 
 -- === ENTRY: 93319 ===
--- generated: 1496489fd438
+-- generated: b99527ec244a
 NS.RegisterNamedMob(93319, {
     name = "Ashmaw Cub",
     subtitle = "Bear",
@@ -78,7 +77,6 @@ NS.RegisterNamedMob(93319, {
         { "Status", "Killable" },
     },
     summary = [=[Ashmaw Cubs are bears located in the Crescent Vale in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194861,
@@ -135,7 +133,7 @@ NS.RegisterNamedMob(93318, {
 -- === END: 93318 ===
 
 -- === ENTRY: 105933 ===
--- generated: 9de4aa8ce84c
+-- generated: 17180ef70308
 NS.RegisterNamedMob(105933, {
     name = "Apostle of Lyrathos",
     subtitle = "Night elf · Darkgrove",
@@ -150,7 +148,6 @@ NS.RegisterNamedMob(105933, {
         { "Status", "Killable" },
     },
     summary = [=[The Apostle of Lyrathos is a night elf found in the Darkgrove Cavern in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15798,
@@ -183,7 +180,7 @@ NS.RegisterNamedMob(105933, {
 -- === END: 105933 ===
 
 -- === ENTRY: 111281 ===
--- generated: f16c54c9f708
+-- generated: ab4267c2148b
 NS.RegisterNamedMob(111281, {
     name = "Bay Thresher",
     subtitle = "Thresher shark",
@@ -197,7 +194,6 @@ NS.RegisterNamedMob(111281, {
         { "Status", "Killable" },
     },
     summary = [=[Bay Threshers are thresher sharks found in the waters of the Emerald Bay in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -216,7 +212,7 @@ NS.RegisterNamedMob(111281, {
 -- === END: 111281 ===
 
 -- === ENTRY: black_rook_falcon ===
--- generated: 59ac99bba067
+-- generated: ddd08c2c4340
 NS.RegisterNamedMob("black_rook_falcon", {
     name = "Black Rook Falcon",
     subtitle = "Falcon · Rooksguard",
@@ -233,7 +229,6 @@ NS.RegisterNamedMob("black_rook_falcon", {
     summary = [=[
         Black Rook Falcons are skeletal falcons located at Marl's Stead, Bradensbrook, and the Temple of Elune in Val'sharah. They also appear during the Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188270,
@@ -291,7 +286,7 @@ NS.RegisterNamedMob(80484, {
 -- === END: 80484 ===
 
 -- === ENTRY: 111509 ===
--- generated: 09d2739e2d4f
+-- generated: 7c7457d14ee6
 NS.RegisterNamedMob(111509, {
     name = "Arcane Servitor",
     subtitle = "Arcane elemental",
@@ -307,7 +302,6 @@ NS.RegisterNamedMob(111509, {
     summary = [=[
         The Arcane Servitor is a arcane elemental in a well-hidden cave in southern Val'sharah. A Hungering Orb is located nearby.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222084,
@@ -392,7 +386,7 @@ NS.RegisterNamedMob(117833, {
 -- === END: 117833 ===
 
 -- === ENTRY: 110896 ===
--- generated: 09eec5e571b3
+-- generated: 189d1125caba
 NS.RegisterNamedMob(110896, {
     name = "Ancient Annihilator",
     subtitle = "Corrupted ancient · Emerald Nightmare",
@@ -407,7 +401,6 @@ NS.RegisterNamedMob(110896, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Annihilators are Nightmare-corrupted ancients located at the Temple of Elune in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194500,
@@ -442,7 +435,7 @@ NS.RegisterNamedMob(110896, {
 -- === END: 110896 ===
 
 -- === ENTRY: 94226 ===
--- generated: 23c5d96b6854
+-- generated: d5d88aa2b11f
 NS.RegisterNamedMob(94226, {
     name = "Abyssal Monstrosity",
     subtitle = "Infernal · Burning Legion",
@@ -462,7 +455,6 @@ NS.RegisterNamedMob(94226, {
 
         He previously appeared during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205258,
@@ -490,7 +482,7 @@ NS.RegisterNamedMob(94226, {
 -- === END: 94226 ===
 
 -- === ENTRY: 110562 ===
--- generated: 0e6898a4df9e
+-- generated: b55df7e63a83
 NS.RegisterNamedMob(110562, {
     name = "Bahagar",
     subtitle = "Nightsaber",
@@ -504,7 +496,6 @@ NS.RegisterNamedMob(110562, {
         { "Status", "Killable" },
     },
     summary = [=[Bahagar is a nightsaber located at the Marrowden in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219858,
@@ -559,7 +550,7 @@ NS.RegisterNamedMob(110562, {
 -- === END: 110562 ===
 
 -- === ENTRY: agmozuul ===
--- generated: 565c868fcaf3
+-- generated: 88df52c117bd
 NS.RegisterNamedMob("agmozuul", {
     name = "Agmozuul",
     subtitle = "Annihilan · Burning Legion",
@@ -576,7 +567,6 @@ NS.RegisterNamedMob("agmozuul", {
     summary = [=[
         Agmozuul is an annihilan that first appeared during the Legion Invasions. He later participated in the Legion Assaults of Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238586,
@@ -601,7 +591,7 @@ NS.RegisterNamedMob("agmozuul", {
 -- === END: agmozuul ===
 
 -- === ENTRY: 92419 ===
--- generated: ec4757bae0fa
+-- generated: 011f120c5a79
 NS.RegisterNamedMob(92419, {
     name = "Araxxas",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -616,7 +606,6 @@ NS.RegisterNamedMob(92419, {
         { "Status", "Killable" },
     },
     summary = [=[Araxxas is a jailer located in the Darkpens area of Ravencourt at Black Rook Hold in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188818,
@@ -719,7 +708,7 @@ NS.RegisterNamedMob(106358, {
 -- === END: 106358 ===
 
 -- === ENTRY: 108641 ===
--- generated: be5cbbf5771a
+-- generated: bf06fe3bf959
 NS.RegisterNamedMob(108641, {
     name = "Boneflux",
     subtitle = "Wildkin",
@@ -733,7 +722,6 @@ NS.RegisterNamedMob(108641, {
         { "Status", "Killable" },
     },
     summary = [=[Boneflux is a wildkin located in the Undergorge in Val'sharah. It summons Undulating Boneslimes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bone Boil",
@@ -806,7 +794,7 @@ NS.RegisterNamedMob(109947, {
 -- === END: 109947 ===
 
 -- === ENTRY: 106419 ===
--- generated: 72050fff80cb
+-- generated: 83120df0615d
 NS.RegisterNamedMob(106419, {
     name = "Bloodspike Needler",
     subtitle = "Sprite",
@@ -822,7 +810,6 @@ NS.RegisterNamedMob(106419, {
     summary = [=[
         Bloodspike Needlers are sprites located in Sylvan Vale in Val'sharah. They are found when Out of the Woodwork is active, causing havoc and terrorizing the local Vale Bears.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172714,
@@ -891,7 +878,7 @@ NS.RegisterNamedMob(112856, {
 -- === END: 112856 ===
 
 -- === ENTRY: 109714 ===
--- generated: 443c2261b823
+-- generated: 36207c8a4004
 NS.RegisterNamedMob(109714, {
     name = "Crazed Undergrell",
     subtitle = "Grell",
@@ -907,7 +894,6 @@ NS.RegisterNamedMob(109714, {
     summary = [=[
         Crazed Undergrell are grells encountered at Bladesong's Retreat in Val'sharah. They are fought during the "Undergrell Attack" rare mob encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -938,7 +924,7 @@ NS.RegisterNamedMob(109714, {
 -- === END: 109714 ===
 
 -- === ENTRY: 80498 ===
--- generated: b20f0c20bf30
+-- generated: added1882ba8
 NS.RegisterNamedMob(80498, {
     name = "Brock the Crazed",
     subtitle = "Worgen · Alliance",
@@ -958,7 +944,6 @@ NS.RegisterNamedMob(80498, {
 
         In Ashran, Brock or another random Alliance Captain will spawn each time the Alliance reinforcements total reaches 200 or 100.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164452,
@@ -1052,7 +1037,7 @@ NS.RegisterNamedMob(94460, {
 -- === END: 94460 ===
 
 -- === ENTRY: 106369 ===
--- generated: ed0a00c9181a
+-- generated: f2059296fe3c
 NS.RegisterNamedMob(106369, {
     name = "Cragtalon Huntress",
     subtitle = "Harpy · Cragtalon",
@@ -1069,7 +1054,6 @@ NS.RegisterNamedMob(106369, {
     summary = [=[
         Cragtalon Huntresses are harpies found at the Field of Dreamers in Val'sharah when Hags and Hexes is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220470,
@@ -1106,7 +1090,7 @@ NS.RegisterNamedMob(106369, {
 -- === END: 106369 ===
 
 -- === ENTRY: 106384 ===
--- generated: 447144ed79ba
+-- generated: 5be05ca60882
 NS.RegisterNamedMob(106384, {
     name = "Cragtalon Witchmother",
     subtitle = "Harpy · Cragtalon",
@@ -1123,7 +1107,6 @@ NS.RegisterNamedMob(106384, {
     summary = [=[
         The Cragtalon Witchmother is a harpy found at the Field of Dreamers in Val'sharah when Hags and Hexes is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220575,
@@ -1163,7 +1146,7 @@ NS.RegisterNamedMob(106384, {
 -- === END: 106384 ===
 
 -- === ENTRY: 105897 ===
--- generated: db19036ff925
+-- generated: 70ab3ecb3444
 NS.RegisterNamedMob(105897, {
     name = "Darkfiend Raider",
     subtitle = "Satyr · Darkfiend",
@@ -1181,7 +1164,6 @@ NS.RegisterNamedMob(105897, {
     summary = [=[
         Darkfiend Raiders are satyrs located in Malorne's Refuge in Val'sharah. One captured Sylendra Gladesong.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183233,
@@ -1207,7 +1189,7 @@ NS.RegisterNamedMob(105897, {
 -- === END: 105897 ===
 
 -- === ENTRY: 105793 ===
--- generated: 17012b043084
+-- generated: 021a3af45704
 NS.RegisterNamedMob(105793, {
     name = "Creeping Nightmare",
     subtitle = "Haunt · Emerald Nightmare",
@@ -1223,7 +1205,6 @@ NS.RegisterNamedMob(105793, {
         { "Status", "Killable" },
     },
     summary = [=[Creeping Nightmares are haunts located in the Wildwood in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209951,
@@ -1241,7 +1222,7 @@ NS.RegisterNamedMob(105793, {
 -- === END: 105793 ===
 
 -- === ENTRY: 91645 ===
--- generated: a9b516673ac1
+-- generated: 428e8b367ea6
 NS.RegisterNamedMob(91645, {
     name = "Darkfiend Dreamworg",
     subtitle = "Felstalker · Emerald Nightmare",
@@ -1256,7 +1237,6 @@ NS.RegisterNamedMob(91645, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfiend Dreamworgs are located in Sleeper's Barrow in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Consuming Bite",
@@ -1360,7 +1340,7 @@ NS.RegisterNamedMob("creeping_deathblossom", {
 -- === END: creeping_deathblossom ===
 
 -- === ENTRY: 106842 ===
--- generated: 8e094b99676e
+-- generated: 328e85b69eae
 NS.RegisterNamedMob(106842, {
     name = "Creeping Horror",
     subtitle = "Ooze · Emerald Nightmare",
@@ -1375,7 +1355,6 @@ NS.RegisterNamedMob(106842, {
         { "Status", "Killable" },
     },
     summary = [=[Creeping Horrors are oozes located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Creeping Amalgamation",
@@ -1421,7 +1400,7 @@ NS.RegisterNamedMob(105932, {
 -- === END: 105932 ===
 
 -- === ENTRY: 95727 ===
--- generated: 75fa3850ac1f
+-- generated: 98e32e61e92e
 NS.RegisterNamedMob(95727, {
     name = "Darkfiend Corruptor",
     subtitle = "Satyr · Darkfiend",
@@ -1437,7 +1416,6 @@ NS.RegisterNamedMob(95727, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfiend Corruptors are satyrs located in Moonclaw Vale in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183625,
@@ -1498,7 +1476,7 @@ NS.RegisterNamedMob(95727, {
 -- === END: 95727 ===
 
 -- === ENTRY: 92789 ===
--- generated: a79b4c8867fe
+-- generated: 474dc0fa863e
 NS.RegisterNamedMob(92789, {
     name = "Darkfiend Dreadbringer",
     subtitle = "Satyr · Darkfiend",
@@ -1514,7 +1492,6 @@ NS.RegisterNamedMob(92789, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfiend Dreadbringers are satyrs located in the Garden of the Moon in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188907,
@@ -1564,7 +1541,7 @@ NS.RegisterNamedMob(92789, {
 -- === END: 92789 ===
 
 -- === ENTRY: darkfiend_zealot ===
--- generated: d0f39daa126f
+-- generated: e4303c7d4c40
 NS.RegisterNamedMob("darkfiend_zealot", {
     name = "Darkfiend Zealot",
     subtitle = "Satyr · Darkfiend",
@@ -1579,7 +1556,6 @@ NS.RegisterNamedMob("darkfiend_zealot", {
         { "Status", "Killable" },
     },
     summary = [=[Darkfiend Zealot is a satyr located in Moonclaw Vale in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183678,
@@ -1629,7 +1605,7 @@ NS.RegisterNamedMob("darkfiend_zealot", {
 -- === END: darkfiend_zealot ===
 
 -- === ENTRY: 93111 ===
--- generated: f1626dc01396
+-- generated: 282c90523920
 NS.RegisterNamedMob(93111, {
     name = "Darkfiend Defiler",
     subtitle = "Satyr · Darkfiend",
@@ -1645,7 +1621,6 @@ NS.RegisterNamedMob(93111, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfiend Defilers are satyrs located in Shala'nir in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9613,
@@ -1700,7 +1675,7 @@ NS.RegisterNamedMob(93111, {
 -- === END: 93111 ===
 
 -- === ENTRY: 91044 ===
--- generated: 89fb3a4e9773
+-- generated: bdd240462164
 NS.RegisterNamedMob(91044, {
     name = "Darkfiend Tormentor",
     subtitle = "Satyr · Darkfiend",
@@ -1715,7 +1690,6 @@ NS.RegisterNamedMob(91044, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfiend Tormentors are satyrs located in Sleeper's Barrow in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188673,
@@ -1743,7 +1717,7 @@ NS.RegisterNamedMob(91044, {
 -- === END: 91044 ===
 
 -- === ENTRY: lyrathos_darkgrove ===
--- generated: 90f3ea90cdbf
+-- generated: a96308cdde06
 NS.RegisterNamedMob("lyrathos_darkgrove", {
     name = "Lyrathos Darkgrove",
     subtitle = "Night elf · Darkgrove, Emerald Nightmare",
@@ -1760,7 +1734,6 @@ NS.RegisterNamedMob("lyrathos_darkgrove", {
     summary = [=[
         Lyrathos Darkgrove is a night elf located at Moonrest, Andu'talah, and Darkgrove Cavern in Val'sharah. He was once a druid, but was corrupted by the Emerald Nightmare and now serves Xavius.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9739,
@@ -1795,7 +1768,7 @@ NS.RegisterNamedMob("lyrathos_darkgrove", {
 -- === END: lyrathos_darkgrove ===
 
 -- === ENTRY: 92788 ===
--- generated: 7b557ec49417
+-- generated: 38220ede3254
 NS.RegisterNamedMob(92788, {
     name = "Darkfiend Dreamtwister",
     subtitle = "Satyr · Darkfiend",
@@ -1811,7 +1784,6 @@ NS.RegisterNamedMob(92788, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfiend Dreamtwisters are satyrs located in the Garden of the Moon in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188927,
@@ -1857,7 +1829,7 @@ NS.RegisterNamedMob(92788, {
 -- === END: 92788 ===
 
 -- === ENTRY: 92965 ===
--- generated: b2badf2961a6
+-- generated: 74480741ff73
 NS.RegisterNamedMob(92965, {
     name = "Darkshade",
     subtitle = "Spectral saber",
@@ -1873,7 +1845,6 @@ NS.RegisterNamedMob(92965, {
     summary = [=[
         Darkshade, Saber Matriarch, is a spectral nightsaber located at Ravencourt in Black Rook Hold in Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189187,
@@ -1949,7 +1920,7 @@ NS.RegisterNamedMob(107468, {
 -- === END: 107468 ===
 
 -- === ENTRY: 106026 ===
--- generated: d3598d77624a
+-- generated: 331fbad1886c
 NS.RegisterNamedMob(106026, {
     name = "Darkfiend Assassin",
     subtitle = "Satyr · Darkfiend",
@@ -1967,7 +1938,6 @@ NS.RegisterNamedMob(106026, {
     summary = [=[
         Darkfiend Assassins are satyrs that spawn at the Field of Dreamers in Val'sharah during Tracking the Enemy. One is also fought during Oculus Preparations: A Nightmarish Situation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183678,
@@ -2000,7 +1970,7 @@ NS.RegisterNamedMob(106026, {
 -- === END: 106026 ===
 
 -- === ENTRY: 105942 ===
--- generated: 60d466a0047c
+-- generated: 2e7eb1f50bb0
 NS.RegisterNamedMob(105942, {
     name = "Darkfiend Lieutenant",
     subtitle = "Satyr · Darkfiend",
@@ -2017,7 +1987,6 @@ NS.RegisterNamedMob(105942, {
     summary = [=[
         The Darkfiend Lieutenant is a satyr that spawns upon examining the Altar of Malorne at Malorne's Refuge in Val'sharah during Grip of Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183625,
@@ -2086,7 +2055,7 @@ NS.RegisterNamedMob(111207, {
 -- === END: 111207 ===
 
 -- === ENTRY: 112021 ===
--- generated: 637714276a63
+-- generated: b344e342425b
 NS.RegisterNamedMob(112021, {
     name = "Dreadheart Ruiner",
     subtitle = "Night elf · Emerald Nightmare",
@@ -2101,7 +2070,6 @@ NS.RegisterNamedMob(112021, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadheart Ruiners are night elves located in Shala'nir in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223100,
@@ -2122,7 +2090,7 @@ NS.RegisterNamedMob(112021, {
 -- === END: 112021 ===
 
 -- === ENTRY: 115658 ===
--- generated: d5bf5bce2a96
+-- generated: 708fa45b5cff
 NS.RegisterNamedMob(115658, {
     name = "Doomsworn Inquisitor",
     subtitle = "Inquisitor · Burning Legion",
@@ -2137,7 +2105,6 @@ NS.RegisterNamedMob(115658, {
         { "Status", "Killable" },
     },
     summary = [=[Doomsworn Inquisitors are inquisitors located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mindwrack",
@@ -2234,7 +2201,7 @@ NS.RegisterNamedMob("taylor_dewland", {
 -- === END: taylor_dewland ===
 
 -- === ENTRY: 95951 ===
--- generated: c5e14ccdaae9
+-- generated: b56f2f7c70e1
 NS.RegisterNamedMob(95951, {
     name = "Dreadsting Lurker",
     subtitle = "Ravager wasp · Emerald Nightmare",
@@ -2250,7 +2217,6 @@ NS.RegisterNamedMob(95951, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadsting Lurkers are ravager wasps located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sting",
@@ -2275,7 +2241,7 @@ NS.RegisterNamedMob(95951, {
 -- === END: 95951 ===
 
 -- === ENTRY: 97517 ===
--- generated: abae447aa102
+-- generated: 3a44e3ba1804
 NS.RegisterNamedMob(97517, {
     name = "Dreadbog",
     subtitle = "Mistlurker · Emerald Nightmare",
@@ -2290,7 +2256,6 @@ NS.RegisterNamedMob(97517, {
         { "Status", "Killable" },
     },
     summary = [=[The Dreadbog can be found in Oakheart in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -2423,7 +2388,7 @@ NS.RegisterNamedMob(109809, {
 -- === END: 109809 ===
 
 -- === ENTRY: 93159 ===
--- generated: a67c28ecdc25
+-- generated: 1252dbdbae17
 NS.RegisterNamedMob(93159, {
     name = "Desecrated Ancient",
     subtitle = "Corrupted ancient · Emerald Nightmare",
@@ -2440,7 +2405,6 @@ NS.RegisterNamedMob(93159, {
     summary = [=[
         Desecrated Ancients are corrupted ancients located at Andu'talah, Tangled Cleft, and Shala'nir in Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194500,
@@ -2477,7 +2441,7 @@ NS.RegisterNamedMob(93159, {
 -- === END: 93159 ===
 
 -- === ENTRY: defiled_grovewalker ===
--- generated: 82bf45790ab2
+-- generated: b424b3f5160b
 NS.RegisterNamedMob("defiled_grovewalker", {
     name = "Defiled Grovewalker",
     subtitle = "Corrupted treant · Emerald Nightmare",
@@ -2494,7 +2458,6 @@ NS.RegisterNamedMob("defiled_grovewalker", {
     summary = [=[
         Defiled Grovewalkers are corrupted treants located at Andu'talah, Garden of the Moon, Tangled Cleft, and Shala'nir in Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194401,
@@ -2549,7 +2512,7 @@ NS.RegisterNamedMob(115470, {
 -- === END: 115470 ===
 
 -- === ENTRY: 115657 ===
--- generated: 202960b50e13
+-- generated: 8e88bc3a20da
 NS.RegisterNamedMob(115657, {
     name = "Doomsworn Overseer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2566,7 +2529,6 @@ NS.RegisterNamedMob(115657, {
     summary = [=[
         Doomsworn Overseers are man'ari eredar found at Black Rook Hold in Val'sharah during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239008,
@@ -2589,7 +2551,7 @@ NS.RegisterNamedMob(115657, {
 -- === END: 115657 ===
 
 -- === ENTRY: 117908 ===
--- generated: c17092ec9bdf
+-- generated: 180490c50473
 NS.RegisterNamedMob(117908, {
     name = "Dread Houndmaster",
     subtitle = "Felguard · Burning Legion",
@@ -2606,7 +2568,6 @@ NS.RegisterNamedMob(117908, {
     summary = [=[
         Dread Houndmasters are felguard found at Black Rook Hold in Val'sharah during the Battle for Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 234397,
@@ -2678,7 +2639,7 @@ NS.RegisterNamedMob(109927, {
 -- === END: 109927 ===
 
 -- === ENTRY: 94414 ===
--- generated: f807e0277ea5
+-- generated: 6886594395d9
 NS.RegisterNamedMob(94414, {
     name = "Kiranys Duskwhisper",
     subtitle = "Night elf",
@@ -2694,7 +2655,6 @@ NS.RegisterNamedMob(94414, {
     summary = [=[
         Kiranys Duskwhisper is a night elf ghost that spawns after interacting with the Vibrating Arcane Trap in Bradensbrook in Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -2817,7 +2777,7 @@ NS.RegisterNamedMob(94414, {
 -- === END: 94414 ===
 
 -- === ENTRY: 119214 ===
--- generated: eb9bc2e2dcb4
+-- generated: d899ca413228
 NS.RegisterNamedMob(119214, {
     name = "Darkbinder Elissath",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2832,7 +2792,6 @@ NS.RegisterNamedMob(119214, {
         { "Status", "Killable" },
     },
     summary = [=[Darkbinder Elissath is a man'ari eredar located in Moonrest in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -2867,7 +2826,7 @@ NS.RegisterNamedMob(119214, {
 -- === END: 119214 ===
 
 -- === ENTRY: 115015 ===
--- generated: 8aaebb1bc073
+-- generated: 1b9ddaf49ec0
 NS.RegisterNamedMob(115015, {
     name = "Eredar Blood Mage",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -2882,7 +2841,6 @@ NS.RegisterNamedMob(115015, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Blood Magi are man'ari eredar located in Val'sharah during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Nova",
@@ -2901,7 +2859,7 @@ NS.RegisterNamedMob(115015, {
 -- === END: 115015 ===
 
 -- === ENTRY: 120304 ===
--- generated: 085f180e4c9e
+-- generated: 7526322f5f37
 NS.RegisterNamedMob(120304, {
     name = "Drol'maz",
     subtitle = "Nathrezim",
@@ -2919,7 +2877,6 @@ NS.RegisterNamedMob(120304, {
 
         He is accompanied by two Dark Ritualists.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240006,
@@ -2937,7 +2894,7 @@ NS.RegisterNamedMob(120304, {
 -- === END: 120304 ===
 
 -- === ENTRY: 100409 ===
--- generated: 67f945a9ffb6
+-- generated: ad1a9bd8a5ac
 NS.RegisterNamedMob(100409, {
     name = "Dusky Howler",
     subtitle = "Wolf",
@@ -2951,7 +2908,6 @@ NS.RegisterNamedMob(100409, {
         { "Status", "Killable" },
     },
     summary = [=[Dusky Howlers are wolves located in at the Howling Dale in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194896,
@@ -2995,7 +2951,7 @@ NS.RegisterNamedMob(109752, {
 -- === END: 109752 ===
 
 -- === ENTRY: 110367 ===
--- generated: 00ae7f038f3f
+-- generated: f9028f8a26cd
 NS.RegisterNamedMob(110367, {
     name = "Ealdis",
     subtitle = "Keeper of the grove · Emerald Nightmare",
@@ -3010,7 +2966,6 @@ NS.RegisterNamedMob(110367, {
         { "Status", "Killable" },
     },
     summary = [=[Ealdis is a keeper of the grove located in Oakheart in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219507,
@@ -3044,7 +2999,7 @@ NS.RegisterNamedMob(110367, {
 -- === END: 110367 ===
 
 -- === ENTRY: 98242 ===
--- generated: dd8203542344
+-- generated: 798d571e618b
 NS.RegisterNamedMob(98242, {
     name = "Fallen Moonfeather",
     subtitle = "Moonkin · Emerald Nightmare",
@@ -3059,7 +3014,6 @@ NS.RegisterNamedMob(98242, {
         { "Status", "Killable" },
     },
     summary = [=[Fallen Moonfeathers are moonkin located in Shala'nir in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183569,
@@ -3108,7 +3062,7 @@ NS.RegisterNamedMob(109926, {
 -- === END: 109926 ===
 
 -- === ENTRY: 107535 ===
--- generated: 2a41dfb8eedf
+-- generated: 3af96efb4e69
 NS.RegisterNamedMob(107535, {
     name = "Eredar Soul Lasher",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -3125,7 +3079,6 @@ NS.RegisterNamedMob(107535, {
     summary = [=[
         Eredar Soul Lashers are man'ari eredar located in Mistvale in Val'sharah. They are tormenting Ashen Druids.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180395,
@@ -3160,7 +3113,7 @@ NS.RegisterNamedMob(107535, {
 -- === END: 107535 ===
 
 -- === ENTRY: 109073 ===
--- generated: 2bbe0c5cef37
+-- generated: a16e65d28058
 NS.RegisterNamedMob(109073, {
     name = "Enderkind",
     subtitle = "Grell",
@@ -3174,7 +3127,6 @@ NS.RegisterNamedMob(109073, {
         { "Status", "Killable" },
     },
     summary = [=[Enderkind is a grell located in Grizzleweald in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -3220,7 +3172,7 @@ NS.RegisterNamedMob(109073, {
 -- === END: 109073 ===
 
 -- === ENTRY: 115443 ===
--- generated: b661dbbc6f98
+-- generated: b133b6e75cd4
 NS.RegisterNamedMob(115443, {
     name = "Eredar Felweaver",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -3235,7 +3187,6 @@ NS.RegisterNamedMob(115443, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Felweavers are man'ari eredar located in Val'sharah during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Fireball",
@@ -3303,7 +3254,7 @@ NS.RegisterNamedMob("kaz_endsky", {
 -- === END: kaz_endsky ===
 
 -- === ENTRY: 120302 ===
--- generated: 79c36929dd1a
+-- generated: f7397c6da4a2
 NS.RegisterNamedMob(120302, {
     name = "Eredar Incantator",
     subtitle = "Burning Legion",
@@ -3318,7 +3269,6 @@ NS.RegisterNamedMob(120302, {
     summary = [=[
         Eredar Incantators are man'ari eredar found at the Sylvan Vale in Val'sharah during Legion Assaults when The Fel and the Fawns is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238591,
@@ -3354,7 +3304,7 @@ NS.RegisterNamedMob(120302, {
 -- === END: 120302 ===
 
 -- === ENTRY: 115891 ===
--- generated: 5369bea54b4c
+-- generated: 525425e9200b
 NS.RegisterNamedMob(115891, {
     name = "Eredar Soulflayer",
     subtitle = "Burning Legion",
@@ -3369,7 +3319,6 @@ NS.RegisterNamedMob(115891, {
     summary = [=[
         Eredar Soulflayers are man'ari eredar found at the Emerald Bay in Val'sharah during Legion Assaults when Defense of Emerald Bay is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202861,
@@ -3397,7 +3346,7 @@ NS.RegisterNamedMob(115891, {
 -- === END: 115891 ===
 
 -- === ENTRY: 120451 ===
--- generated: 1b3f8c5cdae9
+-- generated: 3ed6da7b875f
 NS.RegisterNamedMob(120451, {
     name = "Enormous Globule",
     subtitle = "Ooze",
@@ -3413,7 +3362,6 @@ NS.RegisterNamedMob(120451, {
     summary = [=[
         Enormous Globules are oozes summoned by using Disgusting Ooze, which has a chance to be fished up from the waters near Keeper Raynae when she is up at Lorlathil in Val'sharah. Upon killing it the waters will be buffed so that players will fish up Corrupted Globule with every cast for 90 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201226,
@@ -3432,7 +3380,7 @@ NS.RegisterNamedMob(120451, {
 -- === END: 120451 ===
 
 -- === ENTRY: 107548 ===
--- generated: 3a255a569a50
+-- generated: 7308701638bb
 NS.RegisterNamedMob(107548, {
     name = "Felflame Minion",
     subtitle = "Imp · Burning Legion",
@@ -3447,7 +3395,6 @@ NS.RegisterNamedMob(107548, {
         { "Status", "Killable" },
     },
     summary = [=[Felflame Minions are imps located in Mistvale in Val'sharah. They kill several Sylvan Owls.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -3461,7 +3408,7 @@ NS.RegisterNamedMob(107548, {
 -- === END: 107548 ===
 
 -- === ENTRY: 115656 ===
--- generated: dd02058f81aa
+-- generated: ce7ba5e20192
 NS.RegisterNamedMob(115656, {
     name = "Filthy Drudge",
     subtitle = "Wyrmtongue",
@@ -3475,7 +3422,6 @@ NS.RegisterNamedMob(115656, {
         { "Status", "Killable" },
     },
     summary = [=[Filthy Drudges are wyrmtongues located in Val'sharah during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Black Bile",
@@ -3500,7 +3446,7 @@ NS.RegisterNamedMob(115656, {
 -- === END: 115656 ===
 
 -- === ENTRY: 110032 ===
--- generated: 6a2cf7b8e1a3
+-- generated: 8be8719341f8
 NS.RegisterNamedMob(110032, {
     name = "Festering Eye",
     subtitle = "Eye · Emerald Nightmare",
@@ -3515,7 +3461,6 @@ NS.RegisterNamedMob(110032, {
         { "Status", "Killable" },
     },
     summary = [=[Festering Eyes are eyes located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fear",
@@ -3532,7 +3477,7 @@ NS.RegisterNamedMob(110032, {
 -- === END: 110032 ===
 
 -- === ENTRY: 118426 ===
--- generated: 80392c90a5ae
+-- generated: 5077109c27ea
 NS.RegisterNamedMob(118426, {
     name = "Fiendish Henchman",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -3547,7 +3492,6 @@ NS.RegisterNamedMob(118426, {
         { "Status", "Killable" },
     },
     summary = [=[Fiendish Henchmen are wyrmtongues located in Val'sharah during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Junk",
@@ -3560,7 +3504,7 @@ NS.RegisterNamedMob(118426, {
 -- === END: 118426 ===
 
 -- === ENTRY: feral_worgen_valsharah ===
--- generated: 16b954dd5adc
+-- generated: 40abbc4c82f1
 NS.RegisterNamedMob("feral_worgen_valsharah", {
     name = "Feral Worgen (Val'sharah)",
     subtitle = "Worgen",
@@ -3575,7 +3519,6 @@ NS.RegisterNamedMob("feral_worgen_valsharah", {
     summary = [=[
         Feral Worgen are worgen located in various parts of Val'sharah. Using the Scythe of Elune (artifact) will free them from their feral state.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224133,
@@ -3612,7 +3555,7 @@ NS.RegisterNamedMob("feral_worgen_valsharah", {
 -- === END: feral_worgen_valsharah ===
 
 -- === ENTRY: 115010 ===
--- generated: a2c9e483d929
+-- generated: 5f095d100d12
 NS.RegisterNamedMob(115010, {
     name = "Felblade Warrior",
     subtitle = "Felguard · Burning Legion",
@@ -3627,7 +3570,6 @@ NS.RegisterNamedMob(115010, {
         { "Status", "Killable" },
     },
     summary = [=[Felblade Warriors are felguard located in Val'sharah during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Strike",
@@ -3648,7 +3590,7 @@ NS.RegisterNamedMob(115010, {
 -- === END: 115010 ===
 
 -- === ENTRY: 107568 ===
--- generated: 1363d75b89d2
+-- generated: 0971e161abc7
 NS.RegisterNamedMob(107568, {
     name = "Felflame Skyterror",
     subtitle = "Felbat · Burning Legion",
@@ -3663,7 +3605,6 @@ NS.RegisterNamedMob(107568, {
         { "Status", "Killable" },
     },
     summary = [=[Felflame Skyterrors are felbats located in Mistvale in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166347,
@@ -3682,7 +3623,7 @@ NS.RegisterNamedMob(107568, {
 -- === END: 107568 ===
 
 -- === ENTRY: 92971 ===
--- generated: a4351ec09d44
+-- generated: a96cc1c91a53
 NS.RegisterNamedMob(92971, {
     name = "Kester Farseeker",
     subtitle = "Night elf",
@@ -3698,7 +3639,6 @@ NS.RegisterNamedMob(92971, {
     summary = [=[
         Kester Farseeker is an undead night elf located at Ravencourt in Val'sharah. In life, he was one of Kur'talos Ravencrest's officers at Black Rook Hold and captain of the guard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189068,
@@ -3741,7 +3681,7 @@ NS.RegisterNamedMob(92971, {
 -- === END: 92971 ===
 
 -- === ENTRY: 109694 ===
--- generated: d6a5540db7e9
+-- generated: 0b40e093a11e
 NS.RegisterNamedMob(109694, {
     name = "Frantic Mauler",
     subtitle = "Bear",
@@ -3757,7 +3697,6 @@ NS.RegisterNamedMob(109694, {
     summary = [=[
         Frantic Mauler is a bear attacking Elandris Bladesong in Bladesong's Retreat in Val'sharah during the Undergrell attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115355,
@@ -3771,7 +3710,7 @@ NS.RegisterNamedMob(109694, {
 -- === END: 109694 ===
 
 -- === ENTRY: 120341 ===
--- generated: 750b3b2c679e
+-- generated: bfd5a6c4b98e
 NS.RegisterNamedMob(120341, {
     name = "Felflame Trickster",
     subtitle = "Burning Legion",
@@ -3786,7 +3725,6 @@ NS.RegisterNamedMob(120341, {
     summary = [=[
         Felflame Tricksters are imps found at the Sylvan Vale in Val'sharah during Legion Assaults when The Fel and the Fawns is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203368,
@@ -3833,7 +3771,7 @@ NS.RegisterNamedMob(118077, {
 -- === END: 118077 ===
 
 -- === ENTRY: 93679 ===
--- generated: 62119f7b6c90
+-- generated: 89ead889fb54
 NS.RegisterNamedMob(93679, {
     name = "Gathenak the Subjugator",
     subtitle = "Satyr",
@@ -3849,7 +3787,6 @@ NS.RegisterNamedMob(93679, {
     summary = [=[
         Gathenak the Subjugator is a satyr located in Howling Dale in Val'sharah. He is being hunted by Marius Felbane and Tehd Shoemaker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Agony",
@@ -3924,7 +3861,7 @@ NS.RegisterNamedMob("shani_freezewind", {
 -- === END: shani_freezewind ===
 
 -- === ENTRY: 118180 ===
--- generated: 7d34ee44399c
+-- generated: 3679f55c1bad
 NS.RegisterNamedMob(118180, {
     name = "Dread Vizier Gra'tork",
     subtitle = "Darkglare · Burning Legion",
@@ -3941,7 +3878,6 @@ NS.RegisterNamedMob(118180, {
     summary = [=[
         Dread Vizier Gra'tork is the darkglare in charge of the Assault on Val'sharah. Dread Vizier Gra'tork is ultimately slain on his Legion ship in order to liberate Val'sharah from the Legion's Assault.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 234660,
@@ -3983,7 +3919,7 @@ NS.RegisterNamedMob(118180, {
 -- === END: 118180 ===
 
 -- === ENTRY: 93314 ===
--- generated: c1efbbe1490a
+-- generated: c798286d7fa3
 NS.RegisterNamedMob(93314, {
     name = "Gleamhoof Doe",
     subtitle = "Deer",
@@ -3998,7 +3934,6 @@ NS.RegisterNamedMob(93314, {
         { "Status", "Killable" },
     },
     summary = [=[Gleamhoof Does are deer located throughout Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194062,
@@ -4016,7 +3951,7 @@ NS.RegisterNamedMob(93314, {
 -- === END: 93314 ===
 
 -- === ENTRY: 109695 ===
--- generated: abde657beefb
+-- generated: 6e4386b502a2
 NS.RegisterNamedMob(109695, {
     name = "Frantic Stag",
     subtitle = "Stag",
@@ -4030,7 +3965,6 @@ NS.RegisterNamedMob(109695, {
         { "Status", "Killable" },
     },
     summary = [=[Frantic Stags are stags located in Bladesong's Retreat in Val'sharah during the Undergrell attack.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194038,
@@ -4065,7 +3999,7 @@ NS.RegisterNamedMob(93331, {
 -- === END: 93331 ===
 
 -- === ENTRY: 93329 ===
--- generated: c54024f59f1a
+-- generated: 3c81e36de56d
 NS.RegisterNamedMob(93329, {
     name = "Frenzybound Doe",
     subtitle = "Deer",
@@ -4080,7 +4014,6 @@ NS.RegisterNamedMob(93329, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzybound Does are Nightmare-corrupted deer located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194062,
@@ -4103,7 +4036,7 @@ NS.RegisterNamedMob(93329, {
 -- === END: 93329 ===
 
 -- === ENTRY: 92117 ===
--- generated: a4bf4dc8f9b7
+-- generated: bbb2011a437e
 NS.RegisterNamedMob(92117, {
     name = "Gorebeak",
     subtitle = "Condor",
@@ -4119,7 +4052,6 @@ NS.RegisterNamedMob(92117, {
     summary = [=[
         Gorebeak is a condor located in Whispering Bluffs in Val'sharah. It is tainted by the Emerald Nightmare and became a danger to the local owls. Therefore, Lorel Sagefeather and Tiris Rainshadow lured the Gorebeak for the adventurer to eliminate it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212742,
@@ -4213,7 +4145,7 @@ NS.RegisterNamedMob(109818, {
 -- === END: 109818 ===
 
 -- === ENTRY: 151252 ===
--- generated: 56a26b12af44
+-- generated: 3253c9dd1f95
 NS.RegisterNamedMob(151252, {
     name = "Gluttonous Hydra",
     subtitle = "Hydra",
@@ -4229,7 +4161,6 @@ NS.RegisterNamedMob(151252, {
     summary = [=[
         The Gluttonous Hydra is a hydra located at the Gloaming Reef in Val'sharah. It can be found wounded and feasting on the corpses of three night elves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161577,
@@ -4254,7 +4185,7 @@ NS.RegisterNamedMob(151252, {
 -- === END: 151252 ===
 
 -- === ENTRY: 108477 ===
--- generated: d8e58bed9418
+-- generated: d019106f1fb7
 NS.RegisterNamedMob(108477, {
     name = "Gelthrak",
     subtitle = "Doomguard · Burning Legion",
@@ -4274,7 +4205,6 @@ NS.RegisterNamedMob(108477, {
 
         He previously appeared during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221235,
@@ -4339,7 +4269,7 @@ NS.RegisterNamedMob(111384, {
 -- === END: 111384 ===
 
 -- === ENTRY: 93327 ===
--- generated: 547746f9f16d
+-- generated: 5512802c8f51
 NS.RegisterNamedMob(93327, {
     name = "Frenzybound Stag",
     subtitle = "Stag",
@@ -4353,7 +4283,6 @@ NS.RegisterNamedMob(93327, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzybound Stags are Nightmare-corrupted stags located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194118,
@@ -4372,7 +4301,7 @@ NS.RegisterNamedMob(93327, {
 -- === END: 93327 ===
 
 -- === ENTRY: 93313 ===
--- generated: ab0823166b93
+-- generated: 870cbb1b2a42
 NS.RegisterNamedMob(93313, {
     name = "Gleamhoof Stag",
     subtitle = "Stag",
@@ -4387,7 +4316,6 @@ NS.RegisterNamedMob(93313, {
         { "Status", "Killable" },
     },
     summary = [=[Gleamhoof Stags are stags located throughout Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194038,
@@ -4445,7 +4373,7 @@ NS.RegisterNamedMob(80494, {
 -- === END: 80494 ===
 
 -- === ENTRY: 93316 ===
--- generated: 3ea24016750d
+-- generated: a1983fce929a
 NS.RegisterNamedMob(93316, {
     name = "Gleamhoof Fawn (beast)",
     subtitle = "Deer",
@@ -4459,7 +4387,6 @@ NS.RegisterNamedMob(93316, {
         { "Status", "Killable" },
     },
     summary = [=[Gleamhoof Fawn are deer located throughout Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194062,
@@ -4477,7 +4404,7 @@ NS.RegisterNamedMob(93316, {
 -- === END: 93316 ===
 
 -- === ENTRY: 93330 ===
--- generated: 0978fa44d539
+-- generated: 3d7bec83b0b5
 NS.RegisterNamedMob(93330, {
     name = "Gorecrazed Mauler",
     subtitle = "Bear",
@@ -4493,7 +4420,6 @@ NS.RegisterNamedMob(93330, {
     summary = [=[
         Gorecrazed Maulers are bears found at Oakheart and just south of Moonrest in Val'sharah. Upon attacking them, they will sometimes change into a small haunt called Nightmare Horror. Upon killing the Horror, the corpse will change back to that of the bear. Upon taming them, they will lose their nightmare-corrupted skin effect.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194612,
@@ -4512,7 +4438,7 @@ NS.RegisterNamedMob(93330, {
 -- === END: 93330 ===
 
 -- === ENTRY: 94766 ===
--- generated: 7149fb5eb603
+-- generated: 7668b37ab016
 NS.RegisterNamedMob(94766, {
     name = "Gravewalker",
     subtitle = "Spectre",
@@ -4526,7 +4452,6 @@ NS.RegisterNamedMob(94766, {
         { "Status", "Killable" },
     },
     summary = [=[Gravewalkers are spectres located at Heroes' Rest in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189040,
@@ -4554,7 +4479,7 @@ NS.RegisterNamedMob(94766, {
 -- === END: 94766 ===
 
 -- === ENTRY: 85138 ===
--- generated: 1447bfa95272
+-- generated: 902f27067acd
 NS.RegisterNamedMob(85138, {
     name = "Razor Guerra",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -4574,7 +4499,6 @@ NS.RegisterNamedMob(85138, {
 
         In Ashran, Guerra or another random Horde Captain will spawn each time the Horde reinforcements total reaches 200 or 100.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178058,
@@ -4704,7 +4628,7 @@ NS.RegisterNamedMob(80495, {
 -- === END: 80495 ===
 
 -- === ENTRY: 95221 ===
--- generated: e675eed119c3
+-- generated: e995e0ba1330
 NS.RegisterNamedMob(95221, {
     name = "Mad Henryk",
     subtitle = "Named Creature",
@@ -4716,7 +4640,6 @@ NS.RegisterNamedMob(95221, {
         { "Status", "Killable" },
     },
     summary = [=[Mad Henry is a worgen hunter who's gone mad located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213127,
@@ -4763,7 +4686,7 @@ NS.RegisterNamedMob(95221, {
 -- === END: 95221 ===
 
 -- === ENTRY: 91318 ===
--- generated: 6a8f58b5c058
+-- generated: 78a22f0a8a5e
 NS.RegisterNamedMob(91318, {
     name = "Chieftain Graw",
     subtitle = "Furbolg · Smolderhide tribe",
@@ -4780,7 +4703,6 @@ NS.RegisterNamedMob(91318, {
     summary = [=[
         Chieftain Graw is a furbolg located in Smolderhide Thicket in Val'sharah. He succumbed to the Nightmare corruption.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188491,
@@ -4824,7 +4746,7 @@ NS.RegisterNamedMob(91318, {
 -- === END: 91318 ===
 
 -- === ENTRY: 105182 ===
--- generated: d27cb1585cef
+-- generated: e1546214a4d2
 NS.RegisterNamedMob(105182, {
     name = "Gravax the Desecrator",
     subtitle = "Doomguard · Burning Legion",
@@ -4844,7 +4766,6 @@ NS.RegisterNamedMob(105182, {
 
         He then appeared at Garden of the Moon in Val'sharah. Presumably, he is the leader of the assault on the Temple of Elune. He is the only obvious agent of the Legion in Val'sharah. His death is not required for the main storyline, but he does drop a quest item that leads to a reward.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185493,
@@ -4907,7 +4828,7 @@ NS.RegisterNamedMob(105182, {
 -- === END: 105182 ===
 
 -- === ENTRY: 95123 ===
--- generated: bb21eae5b74f
+-- generated: afc37bd0178b
 NS.RegisterNamedMob(95123, {
     name = "Grelda the Hag",
     subtitle = "Harpy · Wormtalon",
@@ -4922,7 +4843,6 @@ NS.RegisterNamedMob(95123, {
         { "Status", "Killable" },
     },
     summary = [=[Grelda the Hag is the harpy leader of the Wormtalon, located in a cave in Shadowfen in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burrowing Grubs",
@@ -4968,7 +4888,7 @@ NS.RegisterNamedMob(95123, {
 -- === END: 95123 ===
 
 -- === ENTRY: jared_v_hellstrike ===
--- generated: b120d9883ff0
+-- generated: 6933c39813e2
 NS.RegisterNamedMob("jared_v_hellstrike", {
     name = "Jared V. Hellstrike",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -4987,7 +4907,6 @@ NS.RegisterNamedMob("jared_v_hellstrike", {
 
         In Ashran, Hellstrike or another random Horde Captain will spawn each time the Horde reinforcements total reaches 200 or 100.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164394,
@@ -5031,7 +4950,7 @@ NS.RegisterNamedMob("jared_v_hellstrike", {
 -- === END: jared_v_hellstrike ===
 
 -- === ENTRY: 105826 ===
--- generated: 3c43ff7314aa
+-- generated: 43e35fc46fd1
 NS.RegisterNamedMob(105826, {
     name = "Harbinger of Nightmare",
     subtitle = "Haunt · Emerald Nightmare",
@@ -5046,7 +4965,6 @@ NS.RegisterNamedMob(105826, {
         { "Status", "Killable" },
     },
     summary = [=[The Harbingers of Nightmare can be found in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nightmare Wounds",
@@ -5089,7 +5007,7 @@ NS.RegisterNamedMob(105104, {
 -- === END: 105104 ===
 
 -- === ENTRY: 110361 ===
--- generated: ccd49c2fc206
+-- generated: a89d89950682
 NS.RegisterNamedMob(110361, {
     name = "Harbinger of Screams",
     subtitle = "Haunt · Emerald Nightmare",
@@ -5104,7 +5022,6 @@ NS.RegisterNamedMob(110361, {
         { "Status", "Killable" },
     },
     summary = [=[The Harbinger of Screams is a haunt located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219807,
@@ -5132,7 +5049,7 @@ NS.RegisterNamedMob(110361, {
 -- === END: 110361 ===
 
 -- === ENTRY: 109648 ===
--- generated: 99360dd5ad67
+-- generated: 2625bda77bbc
 NS.RegisterNamedMob(109648, {
     name = "Witchdoctor Grgl-Brgl",
     subtitle = "Deep sea murloc",
@@ -5146,7 +5063,6 @@ NS.RegisterNamedMob(109648, {
         { "Status", "Killable" },
     },
     summary = [=[Witchdoctor Grgl-Brgl is a deep sea murloc located in a cave at the Gloaming Reef in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218245,
@@ -5176,7 +5092,7 @@ NS.RegisterNamedMob(109648, {
 -- === END: 109648 ===
 
 -- === ENTRY: 92701 ===
--- generated: ac994e7f3f90
+-- generated: 2ace5663afde
 NS.RegisterNamedMob(92701, {
     name = "Grovetender",
     subtitle = "Firefly",
@@ -5190,7 +5106,6 @@ NS.RegisterNamedMob(92701, {
         { "Status", "Killable" },
     },
     summary = [=[Grovetenders are fireflies located at Thas'talah in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Reverence",
@@ -5203,7 +5118,7 @@ NS.RegisterNamedMob(92701, {
 -- === END: 92701 ===
 
 -- === ENTRY: kimilyn ===
--- generated: f8099c230e16
+-- generated: 8a82b74f3d53
 NS.RegisterNamedMob("kimilyn", {
     name = "Kimilyn",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -5222,7 +5137,6 @@ NS.RegisterNamedMob("kimilyn", {
 
         She later went on to appear at Raven's Glory, the Black Rook Hold arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164452,
@@ -5277,7 +5191,7 @@ NS.RegisterNamedMob("kimilyn", {
 -- === END: kimilyn ===
 
 -- === ENTRY: 115008 ===
--- generated: 52bf1b8d99b1
+-- generated: ed9f37c3e53b
 NS.RegisterNamedMob(115008, {
     name = "Legion Vanguard (Legion Assaults)",
     subtitle = "Felguard · Burning Legion",
@@ -5293,7 +5207,6 @@ NS.RegisterNamedMob(115008, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Vanguards are felguard located in Val'sharah during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Swipe",
@@ -5324,7 +5237,7 @@ NS.RegisterNamedMob(115008, {
 -- === END: 115008 ===
 
 -- === ENTRY: 109125 ===
--- generated: f90fa0f825a1
+-- generated: 71a6bb410008
 NS.RegisterNamedMob(109125, {
     name = "Kathaw the Savage",
     subtitle = "Furbolg · Smolderhide tribe",
@@ -5339,7 +5252,6 @@ NS.RegisterNamedMob(109125, {
         { "Status", "Killable" },
     },
     summary = [=[Kathaw the Savage is a furbolg located in Smolderhide Thicket in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217002,
@@ -5399,7 +5311,7 @@ NS.RegisterNamedMob(93686, {
 -- === END: 93686 ===
 
 -- === ENTRY: 93030 ===
--- generated: 586872ed26d3
+-- generated: f48b05c8c961
 NS.RegisterNamedMob(93030, {
     name = "Ironbranch",
     subtitle = "Ancient of war · Emerald Nightmare",
@@ -5414,7 +5326,6 @@ NS.RegisterNamedMob(93030, {
         { "Status", "Killable" },
     },
     summary = [=[Ironbranch is a Nightmare-corrupted Ancient of War located at Shala'nir in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194500,
@@ -5467,7 +5378,7 @@ NS.RegisterNamedMob(93030, {
 -- === END: 93030 ===
 
 -- === ENTRY: 108879 ===
--- generated: f3cf5dd35af9
+-- generated: 101147785a0e
 NS.RegisterNamedMob(108879, {
     name = "Humongris",
     subtitle = "Sea giant",
@@ -5482,7 +5393,6 @@ NS.RegisterNamedMob(108879, {
     summary = [=[
         Humongris can be found on the largest Gloaming Reef island off the coast of Val'sharah. He wields the mage Padawsen in his hand like a wand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fire Boom",
@@ -5576,7 +5486,7 @@ NS.RegisterNamedMob("kaldorei_windgryph", {
 -- === END: kaldorei_windgryph ===
 
 -- === ENTRY: 106042 ===
--- generated: 1d92377f2eb9
+-- generated: 45b581d32a78
 NS.RegisterNamedMob(106042, {
     name = "Kalazzius the Guileful",
     subtitle = "Satyr · Darkfiend",
@@ -5592,7 +5502,6 @@ NS.RegisterNamedMob(106042, {
         { "Status", "Killable" },
     },
     summary = [=[Kalazzius the Guileful is a satyr located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Agony",
@@ -5657,7 +5566,7 @@ NS.RegisterNamedMob(111253, {
 -- === END: 111253 ===
 
 -- === ENTRY: 95320 ===
--- generated: 6afb9e953656
+-- generated: 6b7180aae3ec
 NS.RegisterNamedMob(95320, {
     name = "Kagraxxis the Corruptor",
     subtitle = "Satyr · Burning Legion",
@@ -5674,7 +5583,6 @@ NS.RegisterNamedMob(95320, {
     summary = [=[
         Kagraxxis the Corruptor is a satyr located inside Moonclaw Cavern in Moonclaw Vale. He took great pleasure in corrupting the places that he once called home during the War of the Ancients.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14868,
@@ -5722,7 +5630,7 @@ NS.RegisterNamedMob(95320, {
 -- === END: 95320 ===
 
 -- === ENTRY: 97671 ===
--- generated: cb3028ed0328
+-- generated: a6c9f3b54d83
 NS.RegisterNamedMob(97671, {
     name = "Wingterror Ikzil",
     subtitle = "Man'ari eredar",
@@ -5736,7 +5644,6 @@ NS.RegisterNamedMob(97671, {
         { "Status", "Killable" },
     },
     summary = [=[Wingterror Ikzil is an eredar located at Andu'talah in Val'sharah. He rides atop a Fel Bat.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186262,
@@ -5760,7 +5667,7 @@ NS.RegisterNamedMob(97671, {
 -- === END: 97671 ===
 
 -- === ENTRY: 92332 ===
--- generated: 03afd4ebc75b
+-- generated: e9d194676056
 NS.RegisterNamedMob(92332, {
     name = "Hulking Gnarlvine",
     subtitle = "Mandragora",
@@ -5775,7 +5682,6 @@ NS.RegisterNamedMob(92332, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Gnarlvines are mandragoras found in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161533,
@@ -5831,7 +5737,7 @@ NS.RegisterNamedMob(111496, {
 -- === END: 111496 ===
 
 -- === ENTRY: 118066 ===
--- generated: 4c4f87052c1a
+-- generated: 1acafe1928c6
 NS.RegisterNamedMob(118066, {
     name = "Mischief-Maker Ix'blat",
     subtitle = "Imp · Burning Legion",
@@ -5846,7 +5752,6 @@ NS.RegisterNamedMob(118066, {
         { "Status", "Killable" },
     },
     summary = [=[Mischief-Maker Ix'blat is an imp located in Val'sharah during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203625,
@@ -5950,7 +5855,7 @@ NS.RegisterNamedMob(85129, {
 -- === END: 85129 ===
 
 -- === ENTRY: 109692 ===
--- generated: e787a7ea024a
+-- generated: 74ed36bc7928
 NS.RegisterNamedMob(109692, {
     name = "Lytheron",
     subtitle = "Hydra",
@@ -5964,7 +5869,6 @@ NS.RegisterNamedMob(109692, {
         { "Status", "Killable" },
     },
     summary = [=[Lytheron is a hydra located in the Gloomscale Coast in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218385,
@@ -6015,7 +5919,7 @@ NS.RegisterNamedMob(109692, {
 -- === END: 109692 ===
 
 -- === ENTRY: 109281 ===
--- generated: 8fd3bc9ba326
+-- generated: 502d7b68b3e3
 NS.RegisterNamedMob(109281, {
     name = "Malisandra",
     subtitle = "Harpy",
@@ -6029,7 +5933,6 @@ NS.RegisterNamedMob(109281, {
         { "Status", "Killable" },
     },
     summary = [=[Malisandra is a harpy located at Wretched Hollow in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Bolt",
@@ -6050,7 +5953,7 @@ NS.RegisterNamedMob(109281, {
 -- === END: 109281 ===
 
 -- === ENTRY: 80497 ===
--- generated: f1375f0e0e9b
+-- generated: fb00cabefb32
 NS.RegisterNamedMob(80497, {
     name = "Lord Mes",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -6069,7 +5972,6 @@ NS.RegisterNamedMob(80497, {
 
         In Ashran, Mes or another random Horde Captain will spawn each time the Horde reinforcements total reaches 200 or 100.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164327,
@@ -6175,7 +6077,7 @@ NS.RegisterNamedMob(118980, {
 -- === END: 118980 ===
 
 -- === ENTRY: 115021 ===
--- generated: 3ad0954299cc
+-- generated: 808275b25ec3
 NS.RegisterNamedMob(115021, {
     name = "Macabre Scavenger",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -6190,7 +6092,6 @@ NS.RegisterNamedMob(115021, {
         { "Status", "Killable" },
     },
     summary = [=[Macabre Scavengers are wyrmtongues located in Val'sharah during Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Black Bile",
@@ -6219,7 +6120,7 @@ NS.RegisterNamedMob(115021, {
 -- === END: 115021 ===
 
 -- === ENTRY: 92707 ===
--- generated: fa5de7ebe988
+-- generated: a5777df3522d
 NS.RegisterNamedMob(92707, {
     name = "Lowlands Goat",
     subtitle = "Goat",
@@ -6233,7 +6134,6 @@ NS.RegisterNamedMob(92707, {
         { "Status", "Killable" },
     },
     summary = [=[Lowlands Goats are goats found in Bradensbrook and Marl's Stead in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185409,
@@ -6247,7 +6147,7 @@ NS.RegisterNamedMob(92707, {
 -- === END: 92707 ===
 
 -- === ENTRY: 92321 ===
--- generated: 97d3edd20ba6
+-- generated: d2bb53553a5d
 NS.RegisterNamedMob(92321, {
     name = "Mature Deathblossom",
     subtitle = "Lasher",
@@ -6262,7 +6162,6 @@ NS.RegisterNamedMob(92321, {
         { "Status", "Killable" },
     },
     summary = [=[Mature Deathblossoms are lashers located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acidic Strike",
@@ -6282,7 +6181,7 @@ NS.RegisterNamedMob(92321, {
 -- === END: 92321 ===
 
 -- === ENTRY: 97030 ===
--- generated: d435df1565cd
+-- generated: d57a1837ef28
 NS.RegisterNamedMob(97030, {
     name = "Leygazer",
     subtitle = "Basilisk",
@@ -6296,7 +6195,6 @@ NS.RegisterNamedMob(97030, {
         { "Status", "Killable" },
     },
     summary = [=[Leygazer is a basilisk located in Leygazer's Den in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -6317,7 +6215,7 @@ NS.RegisterNamedMob(97030, {
 -- === END: 97030 ===
 
 -- === ENTRY: 110423 ===
--- generated: 9d27bce3137d
+-- generated: 2f4dd4aa5303
 NS.RegisterNamedMob(110423, {
     name = "Magoria",
     subtitle = "Mistlurker · Emerald Nightmare",
@@ -6332,7 +6230,6 @@ NS.RegisterNamedMob(110423, {
         { "Status", "Killable" },
     },
     summary = [=[Magoria is a mistlurker located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eye of Dread",
@@ -6354,7 +6251,7 @@ NS.RegisterNamedMob(110423, {
 -- === END: 110423 ===
 
 -- === ENTRY: 91130 ===
--- generated: abd45acbff0d
+-- generated: fdf38415289d
 NS.RegisterNamedMob(91130, {
     name = "Magula",
     subtitle = "Harpy · Stoneblood",
@@ -6369,7 +6266,6 @@ NS.RegisterNamedMob(91130, {
         { "Status", "Killable" },
     },
     summary = [=[Magula is a harpy located in a cave in the Wretched Hollow in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9532,
@@ -6413,7 +6309,7 @@ NS.RegisterNamedMob(91130, {
 -- === END: 91130 ===
 
 -- === ENTRY: 111383 ===
--- generated: 0ccf276360f7
+-- generated: 0fe6400fa1a6
 NS.RegisterNamedMob(111383, {
     name = "Lytheron Gloomscale",
     subtitle = "Hydra",
@@ -6429,7 +6325,6 @@ NS.RegisterNamedMob(111383, {
     summary = [=[
         Lytheron Gloomscales are hydras found at the Gloomscale Coast in Val'sharah. They watch over clutches of Gloomscale Eggs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161577,
@@ -6475,7 +6370,7 @@ NS.RegisterNamedMob(111383, {
 -- === END: 111383 ===
 
 -- === ENTRY: 115841 ===
--- generated: 2a45a1d88d53
+-- generated: 003547269787
 NS.RegisterNamedMob(115841, {
     name = "Mo'arg Obliterator",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -6490,7 +6385,6 @@ NS.RegisterNamedMob(115841, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'arg Obliterators are mo'arg brutes located in Val'sharah during the Legion Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hateful Smash",
@@ -6537,7 +6431,7 @@ NS.RegisterNamedMob(93684, {
 -- === END: 93684 ===
 
 -- === ENTRY: 80489 ===
--- generated: aba27f17e64d
+-- generated: 6a844e92edb9
 NS.RegisterNamedMob(80489, {
     name = "Soulbrewer Nadagast",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -6556,7 +6450,6 @@ NS.RegisterNamedMob(80489, {
 
         In Ashran, Nadagast or another random Horde Captain will spawn each time the Horde reinforcements total reaches 200 or 100.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178076,
@@ -6624,7 +6517,7 @@ NS.RegisterNamedMob(85133, {
 -- === END: 85133 ===
 
 -- === ENTRY: thaon_moonclaw ===
--- generated: d59570a62083
+-- generated: 63d90f75baaf
 NS.RegisterNamedMob("thaon_moonclaw", {
     name = "Thaon Moonclaw",
     subtitle = "Night elf · Dreamweavers",
@@ -6641,7 +6534,6 @@ NS.RegisterNamedMob("thaon_moonclaw", {
     summary = [=[
         Thaon Moonclaw ( ) is a night elf quest giver located at Moonclaw Vale in Val'sharah. He is one of three ancient Archdruids of Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183571,
@@ -6826,7 +6718,7 @@ NS.RegisterNamedMob(108629, {
 -- === END: 108629 ===
 
 -- === ENTRY: 98241 ===
--- generated: 78989cebd813
+-- generated: e366acd9179a
 NS.RegisterNamedMob(98241, {
     name = "Lyrath Moonfeather",
     subtitle = "Night elf · Emerald Nightmare",
@@ -6843,7 +6735,6 @@ NS.RegisterNamedMob(98241, {
     summary = [=[
         Lyrath Moonfeather is a night elf located in Shala'nir in Val'sharah. Before succumbing to the Nightmare, he used to embody balance and harmony.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183569,
@@ -6921,7 +6812,7 @@ NS.RegisterNamedMob(108675, {
 -- === END: 108675 ===
 
 -- === ENTRY: nightmare_imp ===
--- generated: 863260faa049
+-- generated: 6101acc9ebd7
 NS.RegisterNamedMob("nightmare_imp", {
     name = "Nightmare Imp",
     subtitle = "Imp · Emerald Nightmare",
@@ -6936,7 +6827,6 @@ NS.RegisterNamedMob("nightmare_imp", {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Imps are imps located in the Moonclaw Vale and Shala'nir in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217923,
@@ -6964,7 +6854,7 @@ NS.RegisterNamedMob("nightmare_imp", {
 -- === END: nightmare_imp ===
 
 -- === ENTRY: 110401 ===
--- generated: 57e48190eb4d
+-- generated: 77c3ef4e0eec
 NS.RegisterNamedMob(110401, {
     name = "T'rel Moonblade",
     subtitle = "Night elf · Rooksguard",
@@ -6981,7 +6871,6 @@ NS.RegisterNamedMob(110401, {
     summary = [=[
         T'rel Moonblade is located at Heroes' Rest in Black Rook Hold in Val'sharah. He is an ancestor of Valeera Sanguinar. He was a member of the Rooksguard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79897,
@@ -7035,7 +6924,7 @@ NS.RegisterNamedMob(110401, {
 -- === END: 110401 ===
 
 -- === ENTRY: 91045 ===
--- generated: 8a447c457fe1
+-- generated: d7a92f94fb73
 NS.RegisterNamedMob(91045, {
     name = "Morphael",
     subtitle = "Satyr",
@@ -7049,7 +6938,6 @@ NS.RegisterNamedMob(91045, {
         { "Status", "Killable" },
     },
     summary = [=[Morphael is a satyr located in Sleeper's Barrow in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nightmare Torment",
@@ -7078,7 +6966,7 @@ NS.RegisterNamedMob(91045, {
 -- === END: 91045 ===
 
 -- === ENTRY: 101967 ===
--- generated: bf137a3f0b43
+-- generated: 815faf9b7ddb
 NS.RegisterNamedMob(101967, {
     name = "Murkwater Slaver",
     subtitle = "Naga · Murkwater",
@@ -7093,7 +6981,6 @@ NS.RegisterNamedMob(101967, {
         { "Status", "Killable" },
     },
     summary = [=[Murkwater Slavers are naga located in Kal'delar in Val'sharah. They drag Underlight Slaves.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Serpentine Lunge",
@@ -7122,7 +7009,7 @@ NS.RegisterNamedMob(101967, {
 -- === END: 101967 ===
 
 -- === ENTRY: 92792 ===
--- generated: 9123a1a3be96
+-- generated: aa38cee4f4a7
 NS.RegisterNamedMob(92792, {
     name = "Nightmare Rider",
     subtitle = "Satyr · Emerald Nightmare",
@@ -7138,7 +7025,6 @@ NS.RegisterNamedMob(92792, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Riders are satyrs located in the Garden of the Moon in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nightmare Bomb",
@@ -7178,7 +7064,7 @@ NS.RegisterNamedMob(92792, {
 -- === END: 92792 ===
 
 -- === ENTRY: 102166 ===
--- generated: c05ef6fa0096
+-- generated: 628a2510959b
 NS.RegisterNamedMob(102166, {
     name = "Murkwater Warrior",
     subtitle = "Naga · Murkwater",
@@ -7193,7 +7079,6 @@ NS.RegisterNamedMob(102166, {
         { "Status", "Killable" },
     },
     summary = [=[Murkwater Warriors are naga located in Kal'delar in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flurry",
@@ -7225,7 +7110,7 @@ NS.RegisterNamedMob(102166, {
 -- === END: 102166 ===
 
 -- === ENTRY: 102622 ===
--- generated: f0fa58c3cb07
+-- generated: b57f84b83cb8
 NS.RegisterNamedMob(102622, {
     name = "Murkwater Oracle",
     subtitle = "Naga · Murkwater",
@@ -7240,7 +7125,6 @@ NS.RegisterNamedMob(102622, {
         { "Status", "Killable" },
     },
     summary = [=[Murkwater Oracles are naga located in Kal'delar of Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Holy Smite",
@@ -7296,7 +7180,7 @@ NS.RegisterNamedMob(105807, {
 -- === END: 105807 ===
 
 -- === ENTRY: 108259 ===
--- generated: bfa0ec26a952
+-- generated: 2cf0c05f525b
 NS.RegisterNamedMob(108259, {
     name = "Moonlost Owlbeast",
     subtitle = "Wildkin",
@@ -7309,7 +7193,6 @@ NS.RegisterNamedMob(108259, {
         { "Location", "Val'sharah" },
     },
     summary = [=[Moonlost Owlbeasts are wildkin located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bone Boil",
@@ -7331,7 +7214,7 @@ NS.RegisterNamedMob(108259, {
 -- === END: 108259 ===
 
 -- === ENTRY: 98234 ===
--- generated: 1307f9a745f2
+-- generated: 8ea0d164cd31
 NS.RegisterNamedMob(98234, {
     name = "Nightmare Creeper",
     subtitle = "Lasher",
@@ -7347,7 +7230,6 @@ NS.RegisterNamedMob(98234, {
     summary = [=[
         Nightmare Creepers are Nightmare-corrupted lashers that appear after picking a Nightmare Dreamleaf in Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184416,
@@ -7365,7 +7247,7 @@ NS.RegisterNamedMob(98234, {
 -- === END: 98234 ===
 
 -- === ENTRY: 102204 ===
--- generated: ac329093657e
+-- generated: b6f860802929
 NS.RegisterNamedMob(102204, {
     name = "Murkwater Behemoth",
     subtitle = "Naga brute · Murkwater",
@@ -7380,7 +7262,6 @@ NS.RegisterNamedMob(102204, {
         { "Status", "Killable" },
     },
     summary = [=[Murkwater Behemoths are naga brutes located in Kal'delar in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201646,
@@ -7414,7 +7295,7 @@ NS.RegisterNamedMob(102204, {
 -- === END: 102204 ===
 
 -- === ENTRY: 109198 ===
--- generated: b0a42250118f
+-- generated: ef83da78b769
 NS.RegisterNamedMob(109198, {
     name = "Nightmare Corrupter",
     subtitle = "Lasher",
@@ -7430,7 +7311,6 @@ NS.RegisterNamedMob(109198, {
     summary = [=[
         The Nightmare Corrupter is a lasher found guarding the Dreamleaf Cluster at the Wretched Hollow in Val'sharah when Dreamleaf Cluster (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207764,
@@ -7589,7 +7469,7 @@ NS.RegisterNamedMob(80491, {
 -- === END: 80491 ===
 
 -- === ENTRY: 98141 ===
--- generated: 215a055c849e
+-- generated: 45d05c228ab9
 NS.RegisterNamedMob(98141, {
     name = "Razzok",
     subtitle = "Felstalker",
@@ -7603,7 +7483,6 @@ NS.RegisterNamedMob(98141, {
         { "Status", "Killable" },
     },
     summary = [=[Razzok is a felstalker companion of Perrexx located in Moonclaw Vale in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204337,
@@ -7628,7 +7507,7 @@ NS.RegisterNamedMob(98141, {
 -- === END: 98141 ===
 
 -- === ENTRY: 110342 ===
--- generated: a99c7c9c42bc
+-- generated: dd4612df44f2
 NS.RegisterNamedMob(110342, {
     name = "Rabxach",
     subtitle = "Satyr",
@@ -7642,7 +7521,6 @@ NS.RegisterNamedMob(110342, {
         { "Status", "Killable" },
     },
     summary = [=[Rabxach is a satyr located at Andu'talah in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219717,
@@ -7670,7 +7548,7 @@ NS.RegisterNamedMob(110342, {
 -- === END: 110342 ===
 
 -- === ENTRY: 110400 ===
--- generated: 3151b7e5131d
+-- generated: c66991be3c96
 NS.RegisterNamedMob(110400, {
     name = "Mandrel Nightsbane",
     subtitle = "Spectre",
@@ -7686,7 +7564,6 @@ NS.RegisterNamedMob(110400, {
     summary = [=[
         Mandrel Nightsbane is located at Heroes' Rest in Black Rook Hold in Val'sharah. He is an ancestor of Valeera Sanguinar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224197,
@@ -7733,7 +7610,7 @@ NS.RegisterNamedMob(110400, {
 -- === END: 110400 ===
 
 -- === ENTRY: 91860 ===
--- generated: 5017c60a071f
+-- generated: e6b08ff3bd9c
 NS.RegisterNamedMob(91860, {
     name = "Reanimated Archer",
     subtitle = "Night elf · Rooksguard",
@@ -7748,7 +7625,6 @@ NS.RegisterNamedMob(91860, {
         { "Status", "Killable" },
     },
     summary = [=[Reanimated Archers are undead night elves located at Ravencourt in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Acrobatic Strike",
@@ -7819,7 +7695,7 @@ NS.RegisterNamedMob("nightmare_totem", {
 -- === END: nightmare_totem ===
 
 -- === ENTRY: 109990 ===
--- generated: 5ba29ced2828
+-- generated: 75358d67b2a1
 NS.RegisterNamedMob(109990, {
     name = "Nylaathria the Forgotten",
     subtitle = "Banshee",
@@ -7833,7 +7709,6 @@ NS.RegisterNamedMob(109990, {
         { "Status", "Killable" },
     },
     summary = [=[Nylaathria the Forgotten is a banshee located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219108,
@@ -7870,7 +7745,7 @@ NS.RegisterNamedMob(109990, {
 -- === END: 109990 ===
 
 -- === ENTRY: 95318 ===
--- generated: 2e09b1870408
+-- generated: 056116de342d
 NS.RegisterNamedMob(95318, {
     name = "Perrexx",
     subtitle = "Satyr",
@@ -7886,7 +7761,6 @@ NS.RegisterNamedMob(95318, {
     summary = [=[
         Perrexx is a satyr located in Moonclaw Vale in Val'sharah, accompanied by their felstalker named Razzok. In front of him are three dead Moonclaw Druids.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -7986,7 +7860,7 @@ NS.RegisterNamedMob(95318, {
 -- === END: 95318 ===
 
 -- === ENTRY: 105823 ===
--- generated: 5316c2e8caff
+-- generated: 15b70abec367
 NS.RegisterNamedMob(105823, {
     name = "Nightmare Tendril",
     subtitle = "Tentacle · Emerald Nightmare",
@@ -8001,7 +7875,6 @@ NS.RegisterNamedMob(105823, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Tendrils are tentacles located in Sundersong Glade and the Wildwood in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213187,
@@ -8022,7 +7895,7 @@ NS.RegisterNamedMob(105823, {
 -- === END: 105823 ===
 
 -- === ENTRY: 94485 ===
--- generated: d082204428a1
+-- generated: 0644bbb34a7d
 NS.RegisterNamedMob(94485, {
     name = "Pollous the Fetid",
     subtitle = "Water elemental · Emerald Nightmare",
@@ -8039,7 +7912,6 @@ NS.RegisterNamedMob(94485, {
     summary = [=[
         Pollous the Fetid is a Emerald Nightmare-corrupted water elemental located in Dreadroot in Val'sharah. He appears when Filandras Mistcaller tries to clean the water with the light of Elune and is formed with Fetid Marsh Drops and Fetid Marsh Sprays.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212920,
@@ -8079,7 +7951,7 @@ NS.RegisterNamedMob(94485, {
 -- === END: 94485 ===
 
 -- === ENTRY: 112453 ===
--- generated: 978c0c2ffd2f
+-- generated: d4a5fb6aedcc
 NS.RegisterNamedMob(112453, {
     name = "Black Phillip",
     subtitle = "Goat",
@@ -8095,7 +7967,6 @@ NS.RegisterNamedMob(112453, {
     summary = [=[
         Black Phillip is a goat standing at the edge of a cliff at the northwestern edge of Bradensbrook in Val'sharah, near the Haunted Manor vignette. A Note can be found next to him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185409,
@@ -8153,7 +8024,7 @@ NS.RegisterNamedMob(85140, {
 -- === END: 85140 ===
 
 -- === ENTRY: 110525 ===
--- generated: 7427434aa8ec
+-- generated: 82bd2eac3ca0
 NS.RegisterNamedMob(110525, {
     name = "Plagued Dryad",
     subtitle = "Dryad · Emerald Nightmare",
@@ -8168,7 +8039,6 @@ NS.RegisterNamedMob(110525, {
         { "Status", "Killable" },
     },
     summary = [=[Plagued Dryads are Nightmare-corrupted dryads located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spear of Anguish",
@@ -8183,7 +8053,7 @@ NS.RegisterNamedMob(110525, {
 -- === END: 110525 ===
 
 -- === ENTRY: 106331 ===
--- generated: a55c692a293d
+-- generated: 339450b360a4
 NS.RegisterNamedMob(106331, {
     name = "Poisonous Slime",
     subtitle = "Ooze",
@@ -8198,7 +8068,6 @@ NS.RegisterNamedMob(106331, {
         { "Status", "Killable" },
     },
     summary = [=[Poisonous Slimes are oozelings located in Mistvale in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34969,
@@ -8216,7 +8085,7 @@ NS.RegisterNamedMob(106331, {
 -- === END: 106331 ===
 
 -- === ENTRY: 117909 ===
--- generated: b0cebdafe2f9
+-- generated: a344e11b26e3
 NS.RegisterNamedMob(117909, {
     name = "Ravenous Felhunter",
     subtitle = "Felstalker · Burning Legion",
@@ -8233,7 +8102,6 @@ NS.RegisterNamedMob(117909, {
     summary = [=[
         Ravenous Felhunters are felstalkers found at Black Rook Hold in Val'sharah during the Battle for Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 234385,
@@ -8256,7 +8124,7 @@ NS.RegisterNamedMob(117909, {
 -- === END: 117909 ===
 
 -- === ENTRY: 94383 ===
--- generated: c95287893c0c
+-- generated: 64da8b5393dc
 NS.RegisterNamedMob(94383, {
     name = "Rotbeak",
     subtitle = "Falcon",
@@ -8272,7 +8140,6 @@ NS.RegisterNamedMob(94383, {
     summary = [=[
         Rotbeak is an undead falcon located at Radcliffe Landing in Val'sharah. It is responsible for the death of Papa Radcliffe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90789,
@@ -8297,7 +8164,7 @@ NS.RegisterNamedMob(94383, {
 -- === END: 94383 ===
 
 -- === ENTRY: 92383 ===
--- generated: d16346f2c866
+-- generated: 98853147e47a
 NS.RegisterNamedMob(92383, {
     name = "Rotwood Creeper",
     subtitle = "Corrupted treant · Emerald Nightmare",
@@ -8312,7 +8179,6 @@ NS.RegisterNamedMob(92383, {
         { "Status", "Killable" },
     },
     summary = [=[Rotwood Creepers are corrupted treants located in Dreadroot in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194982,
@@ -8334,7 +8200,7 @@ NS.RegisterNamedMob(92383, {
 -- === END: 92383 ===
 
 -- === ENTRY: 91847 ===
--- generated: 8d7511feb5fa
+-- generated: 2251142d32c7
 NS.RegisterNamedMob(91847, {
     name = "Risen Hound",
     subtitle = "Skeletal hound",
@@ -8349,7 +8215,6 @@ NS.RegisterNamedMob(91847, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Hounds are skeletal hounds located around Bradensbrook in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90789,
@@ -8375,7 +8240,7 @@ NS.RegisterNamedMob(91847, {
 -- === END: 91847 ===
 
 -- === ENTRY: 114442 ===
--- generated: c923bacbcedc
+-- generated: ce7ea72d2b93
 NS.RegisterNamedMob(114442, {
     name = "Risen Soldier",
     subtitle = "Night elf · Rooksguard",
@@ -8391,7 +8256,6 @@ NS.RegisterNamedMob(114442, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Soldiers are undead night elves located at the Ravencourt in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189108,
@@ -8545,7 +8409,7 @@ NS.RegisterNamedMob(92180, {
 -- === END: 92180 ===
 
 -- === ENTRY: 118757 ===
--- generated: 409cb3cd2588
+-- generated: b01c1fd2bc6e
 NS.RegisterNamedMob(118757, {
     name = "Risen Scout (Val'sharah)",
     subtitle = "Night elf · Rooksguard",
@@ -8560,7 +8424,6 @@ NS.RegisterNamedMob(118757, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Scouts are undead night elves located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ethereal Thrust",
@@ -8588,7 +8451,7 @@ NS.RegisterNamedMob(118757, {
 -- === END: 118757 ===
 
 -- === ENTRY: 94046 ===
--- generated: 0ff82d6f0636
+-- generated: 62ad5241fa23
 NS.RegisterNamedMob(94046, {
     name = "Risen Assassin",
     subtitle = "Night elf · Rooksguard",
@@ -8603,7 +8466,6 @@ NS.RegisterNamedMob(94046, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Assassins are undead night elves located around Bradensbrook and Marl's Stead in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188291,
@@ -8639,7 +8501,7 @@ NS.RegisterNamedMob(94046, {
 -- === END: 94046 ===
 
 -- === ENTRY: 102515 ===
--- generated: d5c3df78558e
+-- generated: d7a394157f27
 NS.RegisterNamedMob(102515, {
     name = "Saltbeak Snapper",
     subtitle = "Turtle",
@@ -8652,7 +8514,6 @@ NS.RegisterNamedMob(102515, {
         { "Location", "Gloaming Reef, Val'sharah" },
     },
     summary = [=[Saltbeak Snappers can be found on the Gloaming Reef islands off the coast of Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crushing Bite",
@@ -8669,7 +8530,7 @@ NS.RegisterNamedMob(102515, {
 -- === END: 102515 ===
 
 -- === ENTRY: 93061 ===
--- generated: 0dce24eef97c
+-- generated: 48c24dabfbd2
 NS.RegisterNamedMob(93061, {
     name = "Risen Saber",
     subtitle = "Spectral saber",
@@ -8683,7 +8544,6 @@ NS.RegisterNamedMob(93061, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Sabers are spectral nightsaber located in Ravencourt in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189150,
@@ -8725,7 +8585,7 @@ NS.RegisterNamedMob(93694, {
 -- === END: 93694 ===
 
 -- === ENTRY: 118759 ===
--- generated: 34cc510a8204
+-- generated: a7f1366af9d9
 NS.RegisterNamedMob(118759, {
     name = "Risen Archer (Val'sharah)",
     subtitle = "Night elf · Rooksguard",
@@ -8742,7 +8602,6 @@ NS.RegisterNamedMob(118759, {
     summary = [=[
         Risen Archers are undead night elves found at Bradensbrook in Val'sharah during Quieting the Spirits.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189116,
@@ -8776,7 +8635,7 @@ NS.RegisterNamedMob(118759, {
 -- === END: 118759 ===
 
 -- === ENTRY: 108876 ===
--- generated: 5ff772a524f0
+-- generated: d5748c1eb41a
 NS.RegisterNamedMob(108876, {
     name = "Risen Vanguard",
     subtitle = "Night elf · Rooksguard",
@@ -8794,7 +8653,6 @@ NS.RegisterNamedMob(108876, {
     summary = [=[
         Risen Vanguards are undead night elves found on the bridge and along the road near the eastern entrance of Black Rook Hold in Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189108,
@@ -8858,7 +8716,7 @@ NS.RegisterNamedMob(110536, {
 -- === END: 110536 ===
 
 -- === ENTRY: 105960 ===
--- generated: fb2e4a75e119
+-- generated: 2356e529f382
 NS.RegisterNamedMob(105960, {
     name = "Slumbering Nightmare",
     subtitle = "Haunt · Emerald Nightmare",
@@ -8873,7 +8731,6 @@ NS.RegisterNamedMob(105960, {
         { "Status", "Killable" },
     },
     summary = [=[Slumbering Nightmares are located in Sleeper's Barrow in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nightmare Wounds",
@@ -8916,7 +8773,7 @@ NS.RegisterNamedMob(92410, {
 -- === END: 92410 ===
 
 -- === ENTRY: 109825 ===
--- generated: 731b14b5bf13
+-- generated: 424a1285314b
 NS.RegisterNamedMob(109825, {
     name = "Aria Sorrowheart",
     subtitle = "Banshee",
@@ -8932,7 +8789,6 @@ NS.RegisterNamedMob(109825, {
     summary = [=[
         Aria Sorrowheart is a banshee located outside Bradensbrook in Val'sharah. She was hanged and buried, along with her sisters, at the Crooked Tree. Hat of the First Sister belonged to her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218599,
@@ -8967,7 +8823,7 @@ NS.RegisterNamedMob(109825, {
 -- === END: 109825 ===
 
 -- === ENTRY: 93654 ===
--- generated: 91be0490f1d8
+-- generated: 5d065306a023
 NS.RegisterNamedMob(93654, {
     name = "Skul'vrax",
     subtitle = "Satyr",
@@ -8981,7 +8837,6 @@ NS.RegisterNamedMob(93654, {
         { "Status", "Killable" },
     },
     summary = [=[Skul'vrax is a satyr located in Val'sharah. He killed Swiftflight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Amplified",
@@ -9072,7 +8927,7 @@ NS.RegisterNamedMob(93654, {
 -- === END: 93654 ===
 
 -- === ENTRY: 92326 ===
--- generated: e899b6913598
+-- generated: 29c62625ab6b
 NS.RegisterNamedMob(92326, {
     name = "Shimmering Oleander",
     subtitle = "Lasher · Emerald Nightmare",
@@ -9088,7 +8943,6 @@ NS.RegisterNamedMob(92326, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmering Oleanders are lashers located at Andu'talah and Moonrest in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184416,
@@ -9113,7 +8967,7 @@ NS.RegisterNamedMob(92326, {
 -- === END: 92326 ===
 
 -- === ENTRY: 108678 ===
--- generated: 57a63ebd4317
+-- generated: 91d9f931baaf
 NS.RegisterNamedMob(108678, {
     name = "Shar'thos",
     subtitle = "nightmare dragon · Nightmare dragonflight",
@@ -9127,7 +8981,6 @@ NS.RegisterNamedMob(108678, {
         { "Location", "Val'sharah" },
     },
     summary = [=[Shar'thos can be found in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nightmare Breath",
@@ -9194,7 +9047,7 @@ NS.RegisterNamedMob(108678, {
 -- === END: 108678 ===
 
 -- === ENTRY: 92966 ===
--- generated: 4d68dcf31a3e
+-- generated: 8200c16eb2a9
 NS.RegisterNamedMob(92966, {
     name = "Trelan Shieldbreaker",
     subtitle = "Night elf",
@@ -9212,7 +9065,6 @@ NS.RegisterNamedMob(92966, {
 
         He likely was in charge of or at least plied his craft at the Midnight Forge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189517,
@@ -9250,7 +9102,7 @@ NS.RegisterNamedMob(92966, {
 -- === END: 92966 ===
 
 -- === ENTRY: 95430 ===
--- generated: 6573ba308905
+-- generated: 6d879c059f64
 NS.RegisterNamedMob(95430, {
     name = "Servant of Ravencrest",
     subtitle = "Night elf · Rooksguard",
@@ -9265,7 +9117,6 @@ NS.RegisterNamedMob(95430, {
         { "Status", "Killable" },
     },
     summary = [=[The Servants of Ravencrest are undead night elves located at Ravencourt in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189517,
@@ -9291,7 +9142,7 @@ NS.RegisterNamedMob(95430, {
 -- === END: 95430 ===
 
 -- === ENTRY: 104523 ===
--- generated: 644afb9a218a
+-- generated: f70a2c15fd81
 NS.RegisterNamedMob(104523, {
     name = "Shalas'aman",
     subtitle = "Night elf",
@@ -9305,7 +9156,6 @@ NS.RegisterNamedMob(104523, {
         { "Status", "Killable" },
     },
     summary = [=[Shalas'aman is a night elf located at Tangled Cleft in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207460,
@@ -9339,7 +9189,7 @@ NS.RegisterNamedMob(104523, {
 -- === END: 104523 ===
 
 -- === ENTRY: 115672 ===
--- generated: cda072e35103
+-- generated: fc892abff27d
 NS.RegisterNamedMob(115672, {
     name = "Sharptalon Matriarch",
     subtitle = "Falcosaur",
@@ -9353,7 +9203,6 @@ NS.RegisterNamedMob(115672, {
         { "Status", "Killable" },
     },
     summary = [=[The Sharptalon Matriarch is a falcosaur found at the Verdant Cliffs in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229904,
@@ -9386,7 +9235,7 @@ NS.RegisterNamedMob(115672, {
 -- === END: 115672 ===
 
 -- === ENTRY: 115664 ===
--- generated: 6a131908aa2e
+-- generated: 8c6465226329
 NS.RegisterNamedMob(115664, {
     name = "Sharptalon Nest-Keeper",
     subtitle = "Falcosaur",
@@ -9400,7 +9249,6 @@ NS.RegisterNamedMob(115664, {
         { "Status", "Killable" },
     },
     summary = [=[Sharptalon Nest-Keepers are falcosaurs found at the Verdant Cliffs in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229904,
@@ -9428,7 +9276,7 @@ NS.RegisterNamedMob(115664, {
 -- === END: 115664 ===
 
 -- === ENTRY: 115668 ===
--- generated: 1729bd6d173e
+-- generated: 1b46e277fc41
 NS.RegisterNamedMob(115668, {
     name = "Sharptalon Patriarch",
     subtitle = "Falcosaur",
@@ -9442,7 +9290,6 @@ NS.RegisterNamedMob(115668, {
         { "Status", "Killable" },
     },
     summary = [=[Sharptalon Patriarchs are falcosaurs found at the Verdant Cliffs in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229888,
@@ -9465,7 +9312,7 @@ NS.RegisterNamedMob(115668, {
 -- === END: 115668 ===
 
 -- === ENTRY: 100496 ===
--- generated: 986c33502555
+-- generated: f96d23b87867
 NS.RegisterNamedMob(100496, {
     name = "Silvered Streaker",
     subtitle = "Owl",
@@ -9479,7 +9326,6 @@ NS.RegisterNamedMob(100496, {
         { "Status", "Killable" },
     },
     summary = [=[Silvered Streakers are owls found at the Wildwood in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24331,
@@ -9493,7 +9339,7 @@ NS.RegisterNamedMob(100496, {
 -- === END: 100496 ===
 
 -- === ENTRY: 93577 ===
--- generated: cce813bf84e4
+-- generated: 800f49bf76e1
 NS.RegisterNamedMob(93577, {
     name = "Smolderhide Chanter",
     subtitle = "Furbolg · Smolderhide tribe",
@@ -9508,7 +9354,6 @@ NS.RegisterNamedMob(93577, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderhide Chanters are furbolgs found at the Smolderhide Thicket in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188489,
@@ -9548,7 +9393,7 @@ NS.RegisterNamedMob(93577, {
 -- === END: 93577 ===
 
 -- === ENTRY: 93578 ===
--- generated: c7895e87c35e
+-- generated: bded2ec1fd31
 NS.RegisterNamedMob(93578, {
     name = "Smolderhide Hunter",
     subtitle = "Furbolg · Smolderhide tribe",
@@ -9565,7 +9410,6 @@ NS.RegisterNamedMob(93578, {
     summary = [=[
         Smolderhide Hunters are furbolgs found at the Smolderhide Thicket in Val'sharah. They have Stinger Wasp pets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 176718,
@@ -9605,7 +9449,7 @@ NS.RegisterNamedMob(93578, {
 -- === END: 93578 ===
 
 -- === ENTRY: 91288 ===
--- generated: 3b00334f2cb7
+-- generated: a5cc0af4d2b8
 NS.RegisterNamedMob(91288, {
     name = "Smolderhide Warrior",
     subtitle = "Furbolg · Smolderhide tribe",
@@ -9620,7 +9464,6 @@ NS.RegisterNamedMob(91288, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderhide Warriors are furbolgs found at the Smolderhide Thicket in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85415,
@@ -9655,7 +9498,7 @@ NS.RegisterNamedMob(91288, {
 -- === END: 91288 ===
 
 -- === ENTRY: 93031 ===
--- generated: ffbf10841820
+-- generated: 20b2b54507fb
 NS.RegisterNamedMob(93031, {
     name = "Desdel Stareye",
     subtitle = "Night elf · Kaldorei Empire, Kaldorei Resistance",
@@ -9672,7 +9515,6 @@ NS.RegisterNamedMob(93031, {
     summary = [=[
         Desdel Stareye was a conservative Kaldorei commander who assumed command of the Kaldorei Resistance upon the death of Lord Kur'talos Ravencrest. Stareye was bitterly xenophobic and refused to use the tauren, furbolg, and earthen forces to their abilities. Stareye was so despotic that he refused the counsel of Rhonin and Krasus on the grounds that they were not night elves. When Stareye was killed by the Burning Legion during a disastrous tactic on the front lines, his loss was not mourned. Jarod Shadowsong assumed command and was so successful in erasing Stareye's mistakes that he can be credited for improved night elf relations with the other races.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182710,
@@ -9734,7 +9576,7 @@ NS.RegisterNamedMob(93031, {
 -- === END: 93031 ===
 
 -- === ENTRY: 118950 ===
--- generated: c9443ef18d27
+-- generated: f72e4bc5c490
 NS.RegisterNamedMob(118950, {
     name = "Nethos Starwalker",
     subtitle = "Night elf",
@@ -9748,7 +9590,6 @@ NS.RegisterNamedMob(118950, {
         { "Status", "Killable" },
     },
     summary = [=[Nethos Starwalker is a night elf located at Radcliffe Landing in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241069,
@@ -9812,7 +9653,7 @@ NS.RegisterNamedMob(99402, {
 -- === END: 99402 ===
 
 -- === ENTRY: 92328 ===
--- generated: cad58adabdbd
+-- generated: ef92a7b00bd8
 NS.RegisterNamedMob(92328, {
     name = "Tainted Vine",
     subtitle = "Vine · Emerald Nightmare",
@@ -9828,7 +9669,6 @@ NS.RegisterNamedMob(92328, {
         { "Status", "Killable" },
     },
     summary = [=[Tainted Vines are vines located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nightmare Blast",
@@ -9848,7 +9688,7 @@ NS.RegisterNamedMob(92328, {
 -- === END: 92328 ===
 
 -- === ENTRY: 110399 ===
--- generated: 88be4009c0da
+-- generated: f21f5b37d61b
 NS.RegisterNamedMob(110399, {
     name = "Cesta Stargazer",
     subtitle = "Banshee",
@@ -9864,7 +9704,6 @@ NS.RegisterNamedMob(110399, {
     summary = [=[
         Cesta Stargazer is a banshee located next to her tombstone at Heroes' Rest in Black Rook Hold in Val'sharah. She is an ancestor of Valeera Sanguinar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189040,
@@ -9901,7 +9740,7 @@ NS.RegisterNamedMob(110399, {
 -- === END: 110399 ===
 
 -- === ENTRY: 106288 ===
--- generated: 1899a2bc3a9e
+-- generated: 278f185b9573
 NS.RegisterNamedMob(106288, {
     name = "Sylvan Bear",
     subtitle = "Bear",
@@ -9918,7 +9757,6 @@ NS.RegisterNamedMob(106288, {
     summary = [=[
         Sylvan Bears are bears located in Mistvale in Val'sharah. They are also present in the Ashamane's Fall arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 195724,
@@ -9934,7 +9772,7 @@ NS.RegisterNamedMob(106288, {
 -- === END: 106288 ===
 
 -- === ENTRY: 94366 ===
--- generated: 4c1268d40290
+-- generated: d95603bbc5c5
 NS.RegisterNamedMob(94366, {
     name = "Lelyn Swiftshadow",
     subtitle = "Night elf · Rooksguard",
@@ -9951,7 +9789,6 @@ NS.RegisterNamedMob(94366, {
     summary = [=[
         Lelyn Swiftshadow is an undead night elf who patrols the path from Marl's Stead to Heathrow Manor in Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188296,
@@ -9986,7 +9823,7 @@ NS.RegisterNamedMob(94366, {
 -- === END: 94366 ===
 
 -- === ENTRY: 94208 ===
--- generated: c828f5d3e926
+-- generated: a6773fc9ceec
 NS.RegisterNamedMob(94208, {
     name = "Stoneblood Elderwitch",
     subtitle = "Harpy · Stoneblood",
@@ -10002,7 +9839,6 @@ NS.RegisterNamedMob(94208, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneblood Elderwitches are harpies located in Wretched Hollow and Thas'talah Basin in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183160,
@@ -10118,7 +9954,7 @@ NS.RegisterNamedMob(120136, {
 -- === END: 120136 ===
 
 -- === ENTRY: 92963 ===
--- generated: 6d4d91de343e
+-- generated: 54dbc00d7b84
 NS.RegisterNamedMob(92963, {
     name = "Starlys Strongbow",
     subtitle = "Night elf",
@@ -10134,7 +9970,6 @@ NS.RegisterNamedMob(92963, {
     summary = [=[
         Starlys Strongbow is an undead night elf located at Ravencourt in Val'sharah. In life, she was one of Kur'talos Ravencrest's officers at Black Rook Hold and her prowess was such that she could split arrows while blindfolded.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189114,
@@ -10181,7 +10016,7 @@ NS.RegisterNamedMob(92963, {
 -- === END: 92963 ===
 
 -- === ENTRY: 106309 ===
--- generated: 64061445b126
+-- generated: 5f5525b8401d
 NS.RegisterNamedMob(106309, {
     name = "Sylvan Strider",
     subtitle = "Water strider",
@@ -10198,7 +10033,6 @@ NS.RegisterNamedMob(106309, {
     summary = [=[
         Sylvan Striders are water striders located in Mistvale in Val'sharah. They are also present in the Ashamane's Fall arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 118385,
@@ -10212,7 +10046,7 @@ NS.RegisterNamedMob(106309, {
 -- === END: 106309 ===
 
 -- === ENTRY: sylvan_owl ===
--- generated: ece94db84b79
+-- generated: c6aaf6d903cd
 NS.RegisterNamedMob("sylvan_owl", {
     name = "Sylvan Owl",
     subtitle = "Owl",
@@ -10227,7 +10061,6 @@ NS.RegisterNamedMob("sylvan_owl", {
     summary = [=[
         Sylvan Owls are owls located in Mistvale and Sylvan Vale in Val'sharah. They are terrorized by Cragtalon harpies. Some were killed by Felflame Minions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158498,
@@ -10255,7 +10088,7 @@ NS.RegisterNamedMob("sylvan_owl", {
 -- === END: sylvan_owl ===
 
 -- === ENTRY: 91121 ===
--- generated: a61fdab70ecd
+-- generated: ead709243fce
 NS.RegisterNamedMob(91121, {
     name = "Stoneblood Ravager",
     subtitle = "Harpy · Stoneblood",
@@ -10271,7 +10104,6 @@ NS.RegisterNamedMob(91121, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneblood Ravagers are harpies located in Wretched Hollow and Thas'talah Basin in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -10317,7 +10149,7 @@ NS.RegisterNamedMob(91121, {
 -- === END: 91121 ===
 
 -- === ENTRY: 91598 ===
--- generated: 632fb55d51f9
+-- generated: b1194cad61b4
 NS.RegisterNamedMob(91598, {
     name = "Stoneblood Temptress",
     subtitle = "Harpy · Stoneblood",
@@ -10332,7 +10164,6 @@ NS.RegisterNamedMob(91598, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneblood Temptresses are harpies located in Wretched Hollow and Thas'talah Basin in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182836,
@@ -10371,7 +10202,7 @@ NS.RegisterNamedMob(91598, {
 -- === END: 91598 ===
 
 -- === ENTRY: 118951 ===
--- generated: 50e5904ad07f
+-- generated: ec4a5348d8ae
 NS.RegisterNamedMob(118951, {
     name = "Tael'thos the Cutter",
     subtitle = "Night elf",
@@ -10385,7 +10216,6 @@ NS.RegisterNamedMob(118951, {
         { "Status", "Killable" },
     },
     summary = [=[Tael'thos the Cutter is a night elf located at Marl's Stead in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236720,
@@ -10413,7 +10243,7 @@ NS.RegisterNamedMob(118951, {
 -- === END: 118951 ===
 
 -- === ENTRY: mindbender_talbadar ===
--- generated: a7cb3d3ed308
+-- generated: 557fad1ae6bb
 NS.RegisterNamedMob("mindbender_talbadar", {
     name = "Mindbender Talbadar",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -10431,7 +10261,6 @@ NS.RegisterNamedMob("mindbender_talbadar", {
 
         In Ashran, Talbadar or another random Horde Captain will spawn each time the Horde reinforcements total reaches 200 or 100.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Word",
@@ -10477,7 +10306,7 @@ NS.RegisterNamedMob(91118, {
 -- === END: 91118 ===
 
 -- === ENTRY: 91474 ===
--- generated: 2b992925ff39
+-- generated: c2521cd5ac66
 NS.RegisterNamedMob(91474, {
     name = "Thistleleaf Ruffian",
     subtitle = "Sprite · Thistleleaf",
@@ -10493,7 +10322,6 @@ NS.RegisterNamedMob(91474, {
         { "Status", "Killable" },
     },
     summary = [=[Thistleleaf Ruffians are sprites located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Malevolence",
@@ -10536,7 +10364,7 @@ NS.RegisterNamedMob(91474, {
 -- === END: 91474 ===
 
 -- === ENTRY: thistleleaf_menace ===
--- generated: 7c78be39f6d7
+-- generated: 0f666b31be4d
 NS.RegisterNamedMob("thistleleaf_menace", {
     name = "Thistleleaf Menace",
     subtitle = "Sprite · Thistleleaf",
@@ -10551,7 +10379,6 @@ NS.RegisterNamedMob("thistleleaf_menace", {
         { "Status", "Killable" },
     },
     summary = [=[Thistleleaf Menaces are sprites located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172714,
@@ -10622,7 +10449,7 @@ NS.RegisterNamedMob("thistleleaf_menace", {
 -- === END: thistleleaf_menace ===
 
 -- === ENTRY: 92104 ===
--- generated: a0879c987292
+-- generated: 0df22719ef1b
 NS.RegisterNamedMob(92104, {
     name = "Thistleleaf Rascal",
     subtitle = "Sprite · Thistleleaf",
@@ -10639,7 +10466,6 @@ NS.RegisterNamedMob(92104, {
     summary = [=[
         The Thistleleaf Rascals are five sprites that appear when a player interacts with the Unguarded Thistleleaf Treasure in Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188453,
@@ -10670,7 +10496,7 @@ NS.RegisterNamedMob(92104, {
 -- === END: 92104 ===
 
 -- === ENTRY: 109189 ===
--- generated: 03b73ba7e32f
+-- generated: 321337851195
 NS.RegisterNamedMob(109189, {
     name = "Captain Tevaris",
     subtitle = "Night elf · Rooksguard",
@@ -10689,7 +10515,6 @@ NS.RegisterNamedMob(109189, {
 
         When he threatened Bradensbrook with his Risen Hounds, Hudson Crawford tasked the Huntmaster of the Unseen Path to trap Tevaris in Marl's Stead, in order to slay the spirit and his minions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blade Barrage",
@@ -10769,7 +10594,7 @@ NS.RegisterNamedMob(110350, {
 -- === END: 110350 ===
 
 -- === ENTRY: 92423 ===
--- generated: a329c0dbd418
+-- generated: 01bc210c7189
 NS.RegisterNamedMob(92423, {
     name = "Theryssia",
     subtitle = "Banshee · Queen's Royal Guard, Rooksguard",
@@ -10787,7 +10612,6 @@ NS.RegisterNamedMob(92423, {
     summary = [=[
         Theryssia is a rare elite banshee located at Heroes' Rest in Black Rook Hold in Val'sharah. She was once contained by the Wardens.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189157,
@@ -10835,7 +10659,7 @@ NS.RegisterNamedMob(92423, {
 -- === END: 92423 ===
 
 -- === ENTRY: 111279 ===
--- generated: 57bb3e3ad3e9
+-- generated: 1f4813260ac7
 NS.RegisterNamedMob(111279, {
     name = "Thistleleaf Twigsnapper",
     subtitle = "Sprite · Thistleleaf",
@@ -10850,7 +10674,6 @@ NS.RegisterNamedMob(111279, {
         { "Status", "Killable" },
     },
     summary = [=[Thistleleaf Twigsnappers are sprites located at the Emerald Bay in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121580,
@@ -10887,7 +10710,7 @@ NS.RegisterNamedMob(111279, {
 -- === END: 111279 ===
 
 -- === ENTRY: 111278 ===
--- generated: fd2be01d765e
+-- generated: a5488a8d479c
 NS.RegisterNamedMob(111278, {
     name = "Thistleleaf Lilydancer",
     subtitle = "Sprite · Thistleleaf",
@@ -10903,7 +10726,6 @@ NS.RegisterNamedMob(111278, {
     summary = [=[
         Thistleleaf Lilydancers are sprites located at the Emerald Bay in Val'sharah. They are throwing Hypnotic Water Lilies into the water, lulling the Druids of the Fin into a forced sleep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 113967,
@@ -10944,7 +10766,7 @@ NS.RegisterNamedMob(111278, {
 -- === END: 111278 ===
 
 -- === ENTRY: 93155 ===
--- generated: ff72f01dc66f
+-- generated: 450332209a65
 NS.RegisterNamedMob(93155, {
     name = "Tormented Dryad",
     subtitle = "Dryad · Emerald Nightmare",
@@ -10959,7 +10781,6 @@ NS.RegisterNamedMob(93155, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Dryads are dryads located in Ash'theran in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194604,
@@ -11017,7 +10838,7 @@ NS.RegisterNamedMob(97338, {
 -- === END: 97338 ===
 
 -- === ENTRY: 102516 ===
--- generated: 3a3c2bfa215e
+-- generated: 67f4a1f1b174
 NS.RegisterNamedMob(102516, {
     name = "Tidescuttler",
     subtitle = "Deepsea crab",
@@ -11031,7 +10852,6 @@ NS.RegisterNamedMob(102516, {
         { "Status", "Killable" },
     },
     summary = [=[Tidescuttlers can be found on the Gloaming Reef islands off the coast of Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181386,
@@ -11085,7 +10905,7 @@ NS.RegisterNamedMob(93444, {
 -- === END: 93444 ===
 
 -- === ENTRY: 109492 ===
--- generated: f591af913806
+-- generated: a42ab4281bd3
 NS.RegisterNamedMob(109492, {
     name = "Thal'xur",
     subtitle = "Fel lord · Burning Legion",
@@ -11105,7 +10925,6 @@ NS.RegisterNamedMob(109492, {
 
         He previously appeared during Legion Invasions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223447,
@@ -11137,7 +10956,7 @@ NS.RegisterNamedMob(109492, {
 -- === END: 109492 ===
 
 -- === ENTRY: 118982 ===
--- generated: 398392ce04b9
+-- generated: b10dfe84243e
 NS.RegisterNamedMob(118982, {
     name = "Lord Erdris Thorn",
     subtitle = "Night elf · Rooksguard",
@@ -11155,7 +10974,6 @@ NS.RegisterNamedMob(118982, {
     summary = [=[
         Lord Erdris Thorn is a night elf located at Black Rook Hold. He was a key commander of Kur'talos Ravencrest's forces during the War of the Ancients, and Jarod Shadowsong apparently regarded him as a friend.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Corruption",
@@ -11182,7 +11000,7 @@ NS.RegisterNamedMob(118982, {
 -- === END: 118982 ===
 
 -- === ENTRY: 111280 ===
--- generated: c8adadb2a73a
+-- generated: 6d5eda07bdbb
 NS.RegisterNamedMob(111280, {
     name = "Thistleleaf Petalpeeler",
     subtitle = "Sprite · Thistleleaf",
@@ -11197,7 +11015,6 @@ NS.RegisterNamedMob(111280, {
         { "Status", "Killable" },
     },
     summary = [=[Thistleleaf Petalpeelers are sprites found at the Emerald Bay in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172714,
@@ -11232,7 +11049,7 @@ NS.RegisterNamedMob(111280, {
 -- === END: 111280 ===
 
 -- === ENTRY: 93205 ===
--- generated: 7d3f2eb18c66
+-- generated: d2a2f46ada7b
 NS.RegisterNamedMob(93205, {
     name = "Thondrax",
     subtitle = "Satyr · Darkgrove",
@@ -11247,7 +11064,6 @@ NS.RegisterNamedMob(93205, {
         { "Status", "Killable" },
     },
     summary = [=[Thondrax is a satyr found in Dreadroot in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -11367,7 +11183,7 @@ NS.RegisterNamedMob("terrorfiend_bat", {
 -- === END: terrorfiend_bat ===
 
 -- === ENTRY: 109215 ===
--- generated: 0d639c47e527
+-- generated: 2550e89feeec
 NS.RegisterNamedMob(109215, {
     name = "Thistleleaf Oracle",
     subtitle = "Sprite · Thistleleaf",
@@ -11384,7 +11200,6 @@ NS.RegisterNamedMob(109215, {
     summary = [=[
         The Thistleleaf Oracle is a sprite found guarding the Dreamleaf Cluster along with three Thistleleaf Worshippers at the Lunarwing Shallows in Val'sharah when Dreamleaf Cluster (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121580,
@@ -11402,7 +11217,7 @@ NS.RegisterNamedMob(109215, {
 -- === END: 109215 ===
 
 -- === ENTRY: 109214 ===
--- generated: 9f9d5bd8fac9
+-- generated: 439e1a63dd0d
 NS.RegisterNamedMob(109214, {
     name = "Thistleleaf Worshipper",
     subtitle = "Sprite · Thistleleaf",
@@ -11419,7 +11234,6 @@ NS.RegisterNamedMob(109214, {
     summary = [=[
         Thistleleaf Worshippers are sprites found guarding the Dreamleaf Cluster along with the Thistleleaf Oracle at the Lunarwing Shallows in Val'sharah when Dreamleaf Cluster (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 121580,
@@ -11460,7 +11274,7 @@ NS.RegisterNamedMob(110803, {
 -- === END: 110803 ===
 
 -- === ENTRY: 106340 ===
--- generated: 441a6e78bc74
+-- generated: 0d7e40d19d2c
 NS.RegisterNamedMob(106340, {
     name = "Maelisandra Venitox",
     subtitle = "Night elf",
@@ -11476,7 +11290,6 @@ NS.RegisterNamedMob(106340, {
     summary = [=[
         Maelisandra Venitox is a night elf located in a cave in Mistvale in Val'sharah. A corrupt druid, Celestine of the Harvest asks adventurers to end her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -11545,7 +11358,7 @@ NS.RegisterNamedMob(120310, {
 -- === END: 120310 ===
 
 -- === ENTRY: 111211 ===
--- generated: 4974e75ea9be
+-- generated: e94d079269d5
 NS.RegisterNamedMob(111211, {
     name = "Underlight Slave",
     subtitle = "Murloc · Underlight, Murkwater (enslaved)",
@@ -11563,7 +11376,6 @@ NS.RegisterNamedMob(111211, {
     summary = [=[
         Underlight Slaves are murlocs found in Kal'delar in Val'sharah. They are being dragged along by Murkwater Slavers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7357,
@@ -11579,7 +11391,7 @@ NS.RegisterNamedMob(111211, {
 -- === END: 111211 ===
 
 -- === ENTRY: 111460 ===
--- generated: 03e4930bde10
+-- generated: 6a6041802bf9
 NS.RegisterNamedMob(111460, {
     name = "Underlight Crusader",
     subtitle = "Murloc",
@@ -11594,7 +11406,6 @@ NS.RegisterNamedMob(111460, {
         { "Status", "Killable" },
     },
     summary = [=[Underlight Crusaders are murlocs found on the Gloaming Reef islands off the coast of Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 197335,
@@ -11614,7 +11425,7 @@ NS.RegisterNamedMob(111460, {
 -- === END: 111460 ===
 
 -- === ENTRY: 98142 ===
--- generated: ecd67fb0bab6
+-- generated: a95e10166dd5
 NS.RegisterNamedMob(98142, {
     name = "Tur'xoran",
     subtitle = "Satyr",
@@ -11630,7 +11441,6 @@ NS.RegisterNamedMob(98142, {
     summary = [=[
         Tur'xoran is a satyr located at Shala'nir in Val'sharah. He is summoned with the Tur'xoran's Summoning Stone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183625,
@@ -11662,7 +11472,7 @@ NS.RegisterNamedMob(98142, {
 -- === END: 98142 ===
 
 -- === ENTRY: 92989 ===
--- generated: 9c63be7ad5a6
+-- generated: 1570db14317b
 NS.RegisterNamedMob(92989, {
     name = "Varethos",
     subtitle = "Keeper of the grove · Emerald Nightmare",
@@ -11679,7 +11489,6 @@ NS.RegisterNamedMob(92989, {
     summary = [=[
         Varethos is a corrupted Keeper of the Grove located in Val'sharah. Prior to being corrupted by the Emerald Nightmare, he had worked alongside his long-time friend Elothir to protect the surrounding forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183571,
@@ -11714,7 +11523,7 @@ NS.RegisterNamedMob(92989, {
 -- === END: 92989 ===
 
 -- === ENTRY: 109708 ===
--- generated: 0ab9040101e1
+-- generated: 747fb0218973
 NS.RegisterNamedMob(109708, {
     name = "Undergrell Ringleader",
     subtitle = "Grell",
@@ -11730,7 +11539,6 @@ NS.RegisterNamedMob(109708, {
     summary = [=[
         Undergrell Ringleader is a grell encountered at Bladesong's Retreat in Val'sharah as part of the Undergrell Attack vignette.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -11849,7 +11657,7 @@ NS.RegisterNamedMob(106467, {
 -- === END: 106467 ===
 
 -- === ENTRY: 120147 ===
--- generated: bfac748696c7
+-- generated: ef95c3a545e6
 NS.RegisterNamedMob(120147, {
     name = "Vile Alchemist",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -11866,7 +11674,6 @@ NS.RegisterNamedMob(120147, {
     summary = [=[
         Vile Alchemists are wyrmtongues found at Bradensbrook in Val'sharah during Legion Assaults when The Taste of Corruption is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192598,
@@ -11918,7 +11725,7 @@ NS.RegisterNamedMob(111461, {
 -- === END: 111461 ===
 
 -- === ENTRY: 97337 ===
--- generated: 7f8e34376119
+-- generated: d036924969c4
 NS.RegisterNamedMob(97337, {
     name = "Twisted Keeper",
     subtitle = "Keeper of the grove · Emerald Nightmare",
@@ -11933,7 +11740,6 @@ NS.RegisterNamedMob(97337, {
         { "Status", "Killable" },
     },
     summary = [=[Twisted Keepers are keepers of the grove located in Ash'theran in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dreadfire",
@@ -11954,7 +11760,7 @@ NS.RegisterNamedMob(97337, {
 -- === END: 97337 ===
 
 -- === ENTRY: 80493 ===
--- generated: 4ab786cc9c80
+-- generated: 7f1b2fdee7b1
 NS.RegisterNamedMob(80493, {
     name = "Elliott Van Rook",
     subtitle = "Forsaken · Forsaken kingdom",
@@ -11974,7 +11780,6 @@ NS.RegisterNamedMob(80493, {
 
         He later went on to appear at Raven's Glory, the Black Rook Hold arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blizzard",
@@ -12009,7 +11814,7 @@ NS.RegisterNamedMob(80493, {
 -- === END: 80493 ===
 
 -- === ENTRY: 118949 ===
--- generated: 2621238e92b7
+-- generated: 49681384a298
 NS.RegisterNamedMob(118949, {
     name = "Disa Trueshaft",
     subtitle = "Night elf",
@@ -12023,7 +11828,6 @@ NS.RegisterNamedMob(118949, {
         { "Status", "Killable" },
     },
     summary = [=[Disa Trueshaft is a night elf located just west of Marl's Stead in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241066,
@@ -12048,7 +11852,7 @@ NS.RegisterNamedMob(118949, {
 -- === END: 118949 ===
 
 -- === ENTRY: 111459 ===
--- generated: e7329c0863b9
+-- generated: 10016691975f
 NS.RegisterNamedMob(111459, {
     name = "Underlight Sentry",
     subtitle = "Murloc",
@@ -12063,7 +11867,6 @@ NS.RegisterNamedMob(111459, {
         { "Status", "Killable" },
     },
     summary = [=[Underlight Sentries are murlocs found on the Gloaming Reef islands off the coast of Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7357,
@@ -12083,7 +11886,7 @@ NS.RegisterNamedMob(111459, {
 -- === END: 111459 ===
 
 -- === ENTRY: 110678 ===
--- generated: 6b245b60ea5d
+-- generated: 479c210df324
 NS.RegisterNamedMob(110678, {
     name = "Unruly Fisherman",
     subtitle = "Human",
@@ -12099,7 +11902,6 @@ NS.RegisterNamedMob(110678, {
     summary = [=[
         Unruly Fishermen are humans who sometimes spawn at the Emerald Bay in Val'sharah during Huge Mossgill Perch (quest). They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 95826,
@@ -12113,7 +11915,7 @@ NS.RegisterNamedMob(110678, {
 -- === END: 110678 ===
 
 -- === ENTRY: 71739 ===
--- generated: 4062028129ab
+-- generated: bb5a530d8560
 NS.RegisterNamedMob(71739, {
     name = "Windgore",
     subtitle = "Hawk",
@@ -12127,7 +11929,6 @@ NS.RegisterNamedMob(71739, {
         { "Status", "Killable" },
     },
     summary = [=[Windgore is a hawk that appears beside Lelyn Swiftshadow when its master is attacked.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rip",
@@ -12140,7 +11941,7 @@ NS.RegisterNamedMob(71739, {
 -- === END: 71739 ===
 
 -- === ENTRY: 109045 ===
--- generated: 80794c83391d
+-- generated: cfd89e61ff82
 NS.RegisterNamedMob(109045, {
     name = "Wildeyed Undergrell",
     subtitle = "Grell",
@@ -12154,7 +11955,6 @@ NS.RegisterNamedMob(109045, {
         { "Status", "Killable" },
     },
     summary = [=[Wildeyed Undergrell are grells located in Grizzleweald of Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21067,
@@ -12183,7 +11983,7 @@ NS.RegisterNamedMob(109045, {
 -- === END: 109045 ===
 
 -- === ENTRY: 109807 ===
--- generated: f8487c8dd53e
+-- generated: a2d9f38e1663
 NS.RegisterNamedMob(109807, {
     name = "Wild Nightsaber",
     subtitle = "Nightsaber",
@@ -12197,7 +11997,6 @@ NS.RegisterNamedMob(109807, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Nightsabers are nightsabers located in southern Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215056,
@@ -12277,7 +12076,7 @@ NS.RegisterNamedMob(120321, {
 -- === END: 120321 ===
 
 -- === ENTRY: 107551 ===
--- generated: 8c91dbfaec86
+-- generated: 89d2a377ede7
 NS.RegisterNamedMob(107551, {
     name = "Wrathblade Invader",
     subtitle = "Wrathguard · Burning Legion",
@@ -12295,7 +12094,6 @@ NS.RegisterNamedMob(107551, {
     summary = [=[
         Wrathblade Invaders are wrathguard located in Mistvale in Val'sharah. Two are found dead at Ashamane's Gate.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,
@@ -12320,7 +12118,7 @@ NS.RegisterNamedMob(107551, {
 -- === END: 107551 ===
 
 -- === ENTRY: 97504 ===
--- generated: cbbc5ed82320
+-- generated: e2edbbd77cea
 NS.RegisterNamedMob(97504, {
     name = "Wraithtalon",
     subtitle = "Hippogryph",
@@ -12336,7 +12134,6 @@ NS.RegisterNamedMob(97504, {
     summary = [=[
         Wraithtalon is a hippogryph located at Ash'theran in Val'sharah. He appears to be corrupted by the Emerald Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223954,
@@ -12379,7 +12176,7 @@ NS.RegisterNamedMob(97504, {
 -- === END: 97504 ===
 
 -- === ENTRY: 105973 ===
--- generated: d4ac5475197f
+-- generated: a087e4895f38
 NS.RegisterNamedMob(105973, {
     name = "Waking Nightmare",
     subtitle = "Haunt · Emerald Nightmare",
@@ -12394,7 +12191,6 @@ NS.RegisterNamedMob(105973, {
         { "Status", "Killable" },
     },
     summary = [=[Waking Nightmare is located in Sleeper's Barrow in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nightmare Nova",
@@ -12451,7 +12247,7 @@ NS.RegisterNamedMob(95152, {
 -- === END: 95152 ===
 
 -- === ENTRY: 112052 ===
--- generated: ba262c454d24
+-- generated: ec88ab3a6e9a
 NS.RegisterNamedMob(112052, {
     name = "Vilepetal Rooter",
     subtitle = "Lasher · Emerald Nightmare",
@@ -12466,7 +12262,6 @@ NS.RegisterNamedMob(112052, {
         { "Status", "Killable" },
     },
     summary = [=[Vilepetal Rooters are lashers located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Plague Seed",
@@ -12486,7 +12281,7 @@ NS.RegisterNamedMob(112052, {
 -- === END: 112052 ===
 
 -- === ENTRY: 110346 ===
--- generated: e036ccadca1e
+-- generated: c90ca30f7816
 NS.RegisterNamedMob(110346, {
     name = "Aodh Witherpetal",
     subtitle = "Dryad · Emerald Nightmare",
@@ -12501,7 +12296,6 @@ NS.RegisterNamedMob(110346, {
         { "Status", "Killable" },
     },
     summary = [=[Aodh Witherpetal is a Nightmare-corrupted dryad located in the Garden of the Moon in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219627,
@@ -12536,7 +12330,7 @@ NS.RegisterNamedMob(110346, {
 -- === END: 110346 ===
 
 -- === ENTRY: 109819 ===
--- generated: aca0f5b4e1a8
+-- generated: 7604664ecfce
 NS.RegisterNamedMob(109819, {
     name = "Wild Dreamrunner",
     subtitle = "Unicorn",
@@ -12554,7 +12348,6 @@ NS.RegisterNamedMob(109819, {
 
         Mages must polymorph a Wild Dreamrunner as part of the hidden requirements to obtain The Woolomancer's Charge, which unlocks an appearance for Aluneth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219873,
@@ -12714,7 +12507,7 @@ NS.RegisterNamedMob(95138, {
 -- === END: 95138 ===
 
 -- === ENTRY: 120303 ===
--- generated: fca7679218d7
+-- generated: b2006aadecb6
 NS.RegisterNamedMob(120303, {
     name = "Wrathguard Chaosblade",
     subtitle = "Burning Legion",
@@ -12729,7 +12522,6 @@ NS.RegisterNamedMob(120303, {
     summary = [=[
         Wrathguard Chaosblades are wrathguard found at the Sylvan Vale in Val'sharah during Legion Assaults when The Fel and the Fawns is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,
@@ -12762,7 +12554,7 @@ NS.RegisterNamedMob(120303, {
 -- === END: 120303 ===
 
 -- === ENTRY: rifthunter_yoske ===
--- generated: 5b70cd72d16c
+-- generated: 64c0f7d32ed9
 NS.RegisterNamedMob("rifthunter_yoske", {
     name = "Rifthunter Yoske",
     subtitle = "Orc · Horde",
@@ -12780,7 +12572,6 @@ NS.RegisterNamedMob("rifthunter_yoske", {
 
         In Ashran, Yoske or another random Horde Captain will spawn each time the Horde reinforcements total reaches 200 or 100.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164340,
@@ -12836,7 +12627,7 @@ NS.RegisterNamedMob("rifthunter_yoske", {
 -- === END: rifthunter_yoske ===
 
 -- === ENTRY: 109280 ===
--- generated: b1233a7e16a3
+-- generated: c2880b5bf97a
 NS.RegisterNamedMob(109280, {
     name = "Zar'teth",
     subtitle = "Fel lord · Burning Legion",
@@ -12854,7 +12645,6 @@ NS.RegisterNamedMob(109280, {
     summary = [=[
         Zar'teth is a fel lord that appeared in Tarren Mill during Legion Invasions. He is also present in Val'sharah during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223447,
@@ -12886,7 +12676,7 @@ NS.RegisterNamedMob(109280, {
 -- === END: 109280 ===
 
 -- === ENTRY: 115603 ===
--- generated: e4dffa7d8ed2
+-- generated: dafe395b86e1
 NS.RegisterNamedMob(115603, {
     name = "General Zeonar",
     subtitle = "Annihilan",
@@ -12902,7 +12692,6 @@ NS.RegisterNamedMob(115603, {
     summary = [=[
         General Zeonar is an annihilan general of the Burning Legion located in Black Rook Hold in Val'sharah during the Legion's assault on Val'sharah.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223333,
@@ -12940,7 +12729,7 @@ NS.RegisterNamedMob(115603, {
 -- === END: 115603 ===
 
 -- === ENTRY: 110648 ===
--- generated: 8d89fa00c127
+-- generated: d431c00301d7
 NS.RegisterNamedMob(110648, {
     name = "Zagmothar",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -12958,7 +12747,6 @@ NS.RegisterNamedMob(110648, {
     summary = [=[
         Zagmothar is a mo'arg brute that appeared at the Legion Invasion locations. He also appears in Val'sharah during Legion Assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238586,
@@ -12985,7 +12773,7 @@ NS.RegisterNamedMob(110648, {
 -- === END: 110648 ===
 
 -- === ENTRY: 95319 ===
--- generated: 7663f9c15b38
+-- generated: aec739e0d18e
 NS.RegisterNamedMob(95319, {
     name = "Xandris the Dishonored",
     subtitle = "Satyr · Burning Legion",
@@ -13002,7 +12790,6 @@ NS.RegisterNamedMob(95319, {
     summary = [=[
         Xandris the Dishonored is a satyr located at Moonclaw Vale in Val'sharah. He was among the first to betray his brethren and accept what later came to be referred to as the "curse of Xavius". During the War of the Ancients, Xandris slew many of Thaon Moonclaw's comrades and was last seen fleeing from Thaon when they encountered each other on the battlefield during that war.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188907,
@@ -13067,7 +12854,7 @@ NS.RegisterNamedMob(109930, {
 -- === END: 109930 ===
 
 -- === ENTRY: 109797 ===
--- generated: 0b0711eedb2f
+-- generated: 502027b6c543
 NS.RegisterNamedMob(109797, {
     name = "Yellowfin Queenfish",
     subtitle = "Grouper",
@@ -13081,7 +12868,6 @@ NS.RegisterNamedMob(109797, {
         { "Status", "Killable" },
     },
     summary = [=[Yellowfin Queenfish are groupers located in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222038,
@@ -13102,7 +12888,7 @@ NS.RegisterNamedMob(109797, {
 -- === END: 109797 ===
 
 -- === ENTRY: 85137 ===
--- generated: 861a8112b5b3
+-- generated: 8c2f2fe13863
 NS.RegisterNamedMob(85137, {
     name = "Mathias Zunn",
     subtitle = "Human",
@@ -13121,7 +12907,6 @@ NS.RegisterNamedMob(85137, {
 
         He later went on to appear at Raven's Glory, the Black Rook Hold arena.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 164452,
@@ -13179,7 +12964,7 @@ NS.RegisterNamedMob(85137, {
 -- === END: 85137 ===
 
 -- === ENTRY: 115676 ===
--- generated: 82c54f49359c
+-- generated: e8a8ce4da231
 NS.RegisterNamedMob(115676, {
     name = "Young Sharptalon",
     subtitle = "Falcosaur",
@@ -13193,7 +12978,6 @@ NS.RegisterNamedMob(115676, {
         { "Status", "Killable" },
     },
     summary = [=[Young Sharptalons are falcosaurs found at the Verdant Cliffs in Val'sharah.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229923,
@@ -13232,7 +13016,7 @@ NS.RegisterNamedMob(104515, {
 -- === END: 104515 ===
 
 -- === ENTRY: 110391 ===
--- generated: a6d2b42dac91
+-- generated: 85ce4bccb32f
 NS.RegisterNamedMob(110391, {
     name = "Malevolent Lasher",
     subtitle = "Lasher",
@@ -13246,7 +13030,6 @@ NS.RegisterNamedMob(110391, {
         { "Status", "Killable" },
     },
     summary = [=[The Malevolent Lasher is a lasher that spawns at the Dreamgrove during Dire Growth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184416,
@@ -13264,7 +13047,7 @@ NS.RegisterNamedMob(110391, {
 -- === END: 110391 ===
 
 -- === ENTRY: 104514 ===
--- generated: 81fa3d89a466
+-- generated: aa37a5cc7beb
 NS.RegisterNamedMob(104514, {
     name = "Tainted Tender",
     subtitle = "Treant",
@@ -13278,7 +13061,6 @@ NS.RegisterNamedMob(104514, {
         { "Status", "Killable" },
     },
     summary = [=[Tainted Tenders are treants found at the Dreamgrove during In Deep Slumber.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186456,

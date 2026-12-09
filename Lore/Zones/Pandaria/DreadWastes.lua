@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 63348 ===
--- generated: 36356bb5b180
+-- generated: 6cf8671aaf82
 NS.RegisterNamedMob(63348, {
     name = "Briny Clacker",
     subtitle = "Makrura",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(63348, {
         { "Status", "Killable" },
     },
     summary = [=[Briny Clackers are makrura located at the Muckscale Shallows in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117380,
@@ -41,7 +40,7 @@ NS.RegisterNamedMob(63348, {
 -- === END: 63348 ===
 
 -- === ENTRY: 63018 ===
--- generated: 893822a4a389
+-- generated: 7fa37aeda77f
 NS.RegisterNamedMob(63018, {
     name = "Brinyfin Trumpeter",
     subtitle = "Seahorse",
@@ -55,7 +54,6 @@ NS.RegisterNamedMob(63018, {
         { "Status", "Killable" },
     },
     summary = [=[Brinyfin Trumpeter is a seahorse located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128085,
@@ -135,7 +133,7 @@ NS.RegisterNamedMob(62765, {
 -- === END: 62765 ===
 
 -- === ENTRY: 65386 ===
--- generated: ecda2de23cf6
+-- generated: 78a3774bdb30
 NS.RegisterNamedMob(65386, {
     name = "Brinyfin Patriarch",
     subtitle = "Seahorse",
@@ -149,7 +147,6 @@ NS.RegisterNamedMob(65386, {
         { "Status", "Killable" },
     },
     summary = [=[Brinyfin Patriarch is a seahorse located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128085,
@@ -168,7 +165,7 @@ NS.RegisterNamedMob(65386, {
 -- === END: 65386 ===
 
 -- === ENTRY: 64983 ===
--- generated: 9c8e47ef313a
+-- generated: b5a392edc43d
 NS.RegisterNamedMob(64983, {
     name = "Amber-Fed Hatchling",
     subtitle = "Scorpid",
@@ -181,7 +178,6 @@ NS.RegisterNamedMob(64983, {
         { "Location", "Dread Wastes" },
     },
     summary = [=[Amber-Fed Hatchlings are scorpids found in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128103,
@@ -241,7 +237,7 @@ NS.RegisterNamedMob(63725, {
 -- === END: 63725 ===
 
 -- === ENTRY: 65450 ===
--- generated: 90440caf75ae
+-- generated: 08449380c77c
 NS.RegisterNamedMob(65450, {
     name = "Ancient Guardian (Dread Wastes)",
     subtitle = "Quilen",
@@ -255,7 +251,6 @@ NS.RegisterNamedMob(65450, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Guardians are quilen located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127157,
@@ -299,7 +294,7 @@ NS.RegisterNamedMob(63347, {
 -- === END: 63347 ===
 
 -- === ENTRY: 66605 ===
--- generated: 73fcc5de50e5
+-- generated: 145aaa0a26c9
 NS.RegisterNamedMob(66605, {
     name = "Ancient Stag",
     subtitle = "Stag",
@@ -313,7 +308,6 @@ NS.RegisterNamedMob(66605, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Stags are stags located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131139,
@@ -327,7 +321,7 @@ NS.RegisterNamedMob(66605, {
 -- === END: 66605 ===
 
 -- === ENTRY: 66783 ===
--- generated: 49e68356613d
+-- generated: 2ebdd4f7aa13
 NS.RegisterNamedMob(66783, {
     name = "Akkolon",
     subtitle = "Kunchong",
@@ -341,7 +335,6 @@ NS.RegisterNamedMob(66783, {
         { "Status", "Killable" },
     },
     summary = [=[Akkolon is a kunchong located outside the Heart of Fear in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128022,
@@ -409,7 +402,7 @@ NS.RegisterNamedMob(63980, {
 -- === END: 63980 ===
 
 -- === ENTRY: 63981 ===
--- generated: 71a46cf9fbbb
+-- generated: b34f9278aae8
 NS.RegisterNamedMob(63981, {
     name = "Brineshell Snapper",
     subtitle = "Dragon turtle",
@@ -424,7 +417,6 @@ NS.RegisterNamedMob(63981, {
         { "Status", "Killable" },
     },
     summary = [=[Brineshell Snappers are dragon turtles located in the Briny Muck in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83488,
@@ -447,7 +439,7 @@ NS.RegisterNamedMob(63981, {
 -- === END: 63981 ===
 
 -- === ENTRY: 63729 ===
--- generated: 70b44e673380
+-- generated: 54ccd3ec8c42
 NS.RegisterNamedMob(63729, {
     name = "Bluehide Mushan",
     subtitle = "Mushan",
@@ -461,7 +453,6 @@ NS.RegisterNamedMob(63729, {
         { "Status", "Killable" },
     },
     summary = [=[Bluehide Mushan are mushan located near Lake of Stars in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117586,
@@ -485,7 +476,7 @@ NS.RegisterNamedMob(63729, {
 -- === END: 63729 ===
 
 -- === ENTRY: 63019 ===
--- generated: 15bc3e9f53a2
+-- generated: 59e7afb1f20f
 NS.RegisterNamedMob(63019, {
     name = "Brinyfin Darter",
     subtitle = "Seahorse",
@@ -499,7 +490,6 @@ NS.RegisterNamedMob(63019, {
         { "Status", "Killable" },
     },
     summary = [=[Brinyfin Darter is a seahorse located in Dread Wastes. They are summoned by Brinyfin Patriarchs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128085,
@@ -574,7 +564,7 @@ NS.RegisterNamedMob(66184, {
 -- === END: 66184 ===
 
 -- === ENTRY: 62008 ===
--- generated: ca1ddd538d75
+-- generated: a47df94432c9
 NS.RegisterNamedMob(62008, {
     name = "Coldbite Matriarch",
     subtitle = "Crocolisk",
@@ -590,7 +580,6 @@ NS.RegisterNamedMob(62008, {
     summary = [=[
         The Coldbite Matriarch is a crocolisk located in Coldbite Burrow under Kypari Zar in the Dread Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124840,
@@ -625,7 +614,7 @@ NS.RegisterNamedMob(62008, {
 -- === END: 62008 ===
 
 -- === ENTRY: 65389 ===
--- generated: d129101eac22
+-- generated: b0ae6b182f9f
 NS.RegisterNamedMob(65389, {
     name = "Colossal Seacarp",
     subtitle = "Carp",
@@ -639,7 +628,6 @@ NS.RegisterNamedMob(65389, {
         { "Status", "Killable" },
     },
     summary = [=[Colossal Seacarp is a carp located in Dread Wastes. Appears when Gokk'lok is at 10% health.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78742,
@@ -682,7 +670,7 @@ NS.RegisterNamedMob(64803, {
 -- === END: 64803 ===
 
 -- === ENTRY: 50334 ===
--- generated: 6028d89273fe
+-- generated: 134264305ae7
 NS.RegisterNamedMob(50334, {
     name = "Dak the Breaker",
     subtitle = "Yaungol",
@@ -698,7 +686,6 @@ NS.RegisterNamedMob(50334, {
     summary = [=[
         Dak the Breaker is a yaungol rare mob found in Dread Wastes. Dak the Breaker is a Pandarian champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127373,
@@ -723,7 +710,7 @@ NS.RegisterNamedMob(50334, {
 -- === END: 50334 ===
 
 -- === ENTRY: 64717 ===
--- generated: 3299b1da82cd
+-- generated: e70f50b90771
 NS.RegisterNamedMob(64717, {
     name = "Dread Kunchong",
     subtitle = "Kunchong",
@@ -737,7 +724,6 @@ NS.RegisterNamedMob(64717, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Kunchong are kunchong located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dread Slash",
@@ -756,7 +742,7 @@ NS.RegisterNamedMob(64717, {
 -- === END: 64717 ===
 
 -- === ENTRY: 63375 ===
--- generated: 3e2cc2f50aa4
+-- generated: 815757120593
 NS.RegisterNamedMob(63375, {
     name = "Dreadmaw Grouper",
     subtitle = "Grouper",
@@ -770,7 +756,6 @@ NS.RegisterNamedMob(63375, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadmaw Groupers are groupers swimming around Lonesome Cove in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128075,
@@ -814,7 +799,7 @@ NS.RegisterNamedMob(63353, {
 -- === END: 63353 ===
 
 -- === ENTRY: 62228 ===
--- generated: 1a3b8ac3ee53
+-- generated: 53d6e4810c6e
 NS.RegisterNamedMob(62228, {
     name = "Coldbite Spawn",
     subtitle = "Crocolisk",
@@ -830,7 +815,6 @@ NS.RegisterNamedMob(62228, {
     summary = [=[
         Coldbite Spawn are baby crocolisks located in Dread Wastes. They spawn when the player steps on the pink eggs in Coldbite Burrow, beneath Kypari Zar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124832,
@@ -844,7 +828,7 @@ NS.RegisterNamedMob(62228, {
 -- === END: 62228 ===
 
 -- === ENTRY: 62023 ===
--- generated: c408672a4404
+-- generated: afcffc494c4e
 NS.RegisterNamedMob(62023, {
     name = "Coldbite Crocolisk",
     subtitle = "Crocolisk",
@@ -858,7 +842,6 @@ NS.RegisterNamedMob(62023, {
         { "Status", "Killable" },
     },
     summary = [=[Coldbite Crocolisks are crocolisks located at the Lake of Stars in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -885,7 +868,7 @@ NS.RegisterNamedMob(62023, {
 -- === END: 62023 ===
 
 -- === ENTRY: 66187 ===
--- generated: 491ed01279f6
+-- generated: c897c63a5ea8
 NS.RegisterNamedMob(66187, {
     name = "Dread Matriarch",
     subtitle = "Tiger",
@@ -898,7 +881,6 @@ NS.RegisterNamedMob(66187, {
         { "Location", "Dread Wastes" },
     },
     summary = [=[Dread Matriarchs are tigers located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119578,
@@ -942,7 +924,7 @@ NS.RegisterNamedMob(155560, {
 -- === END: 155560 ===
 
 -- === ENTRY: 66935 ===
--- generated: 8363706a6142
+-- generated: 0b9360ff480a
 NS.RegisterNamedMob(66935, {
     name = "Clamstok",
     subtitle = "Makrura",
@@ -956,7 +938,6 @@ NS.RegisterNamedMob(66935, {
         { "Status", "Killable" },
     },
     summary = [=[Clamstok is a makrura located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90325,
@@ -977,7 +958,7 @@ NS.RegisterNamedMob(66935, {
 -- === END: 66935 ===
 
 -- === ENTRY: 63587 ===
--- generated: 47c78fa57430
+-- generated: 89c2f1e845f7
 NS.RegisterNamedMob(63587, {
     name = "Dread Scarab",
     subtitle = "Beetle",
@@ -991,7 +972,6 @@ NS.RegisterNamedMob(63587, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Scarabs are beetles located at Venomous Ledge in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128072,
@@ -1016,7 +996,7 @@ NS.RegisterNamedMob(63587, {
 -- === END: 63587 ===
 
 -- === ENTRY: 62751 ===
--- generated: f87bd306b3b0
+-- generated: 098bdc6cc181
 NS.RegisterNamedMob(62751, {
     name = "Dread Lurker",
     subtitle = "Sha",
@@ -1035,7 +1015,6 @@ NS.RegisterNamedMob(62751, {
 
         One is held captured by brokers in a containment field in the Challenger's Promenade in Maldraxxus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128026,
@@ -1055,7 +1034,7 @@ NS.RegisterNamedMob(62751, {
 -- === END: 62751 ===
 
 -- === ENTRY: 62160 ===
--- generated: eaafd68c371a
+-- generated: 6a44306dbe2b
 NS.RegisterNamedMob(62160, {
     name = "Chillwater Turtle",
     subtitle = "Dragon turtle",
@@ -1069,7 +1048,6 @@ NS.RegisterNamedMob(62160, {
         { "Status", "Killable" },
     },
     summary = [=[Chillwater Turtles are dragon turtles located at the Lake of Stars in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131084,
@@ -1129,7 +1107,7 @@ NS.RegisterNamedMob(65496, {
 -- === END: 65496 ===
 
 -- === ENTRY: 63928 ===
--- generated: a6c71b1f86e2
+-- generated: 0a832f94f989
 NS.RegisterNamedMob(63928, {
     name = "Coldbite Hatchling",
     subtitle = "Crocolisk",
@@ -1145,7 +1123,6 @@ NS.RegisterNamedMob(63928, {
     summary = [=[
         Coldbite Hatchlings are baby crocolisks spawned by the Coldbite Matriarch inside the Coldbite Burrow in the Dread Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124832,
@@ -1228,7 +1205,7 @@ NS.RegisterNamedMob(66852, {
 -- === END: 66852 ===
 
 -- === ENTRY: 61981 ===
--- generated: e00d9736962a
+-- generated: ed01ae8f1dbc
 NS.RegisterNamedMob(61981, {
     name = "Dreadspinner Tender",
     subtitle = "Bone spider",
@@ -1242,7 +1219,6 @@ NS.RegisterNamedMob(61981, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadspinner Tenders are bone spiders located at the Terrace of Gurthan in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128079,
@@ -1265,7 +1241,7 @@ NS.RegisterNamedMob(61981, {
 -- === END: 61981 ===
 
 -- === ENTRY: 65391 ===
--- generated: a99fc5e608e4
+-- generated: 696817243c3f
 NS.RegisterNamedMob(65391, {
     name = "Elder Spindlegrin",
     subtitle = "Giant remora",
@@ -1279,7 +1255,6 @@ NS.RegisterNamedMob(65391, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Spindlegrin is a giant remora located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32323,
@@ -1339,7 +1314,7 @@ NS.RegisterNamedMob(62767, {
 -- === END: 62767 ===
 
 -- === ENTRY: 50739 ===
--- generated: 06bc1a7f8143
+-- generated: 6c58f68368ef
 NS.RegisterNamedMob(50739, {
     name = "Gar'lok",
     subtitle = "Mantid",
@@ -1353,7 +1328,6 @@ NS.RegisterNamedMob(50739, {
         { "Status", "Killable" },
     },
     summary = [=[Gar'lok is a rare mantid found in the Dread Wastes. He is a Pandarian champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127373,
@@ -1378,7 +1352,7 @@ NS.RegisterNamedMob(50739, {
 -- === END: 50739 ===
 
 -- === ENTRY: 62073 ===
--- generated: 5ccf32b90356
+-- generated: 1963e9b94d85
 NS.RegisterNamedMob(62073, {
     name = "Adjunct Ek'vem",
     subtitle = "Mantid",
@@ -1392,7 +1366,6 @@ NS.RegisterNamedMob(62073, {
         { "Status", "Killable" },
     },
     summary = [=[Adjunct Ek'vem is a mantid located outside the Heart of Fear in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124955,
@@ -1442,7 +1415,7 @@ NS.RegisterNamedMob(62000, {
 -- === END: 62000 ===
 
 -- === ENTRY: 62760 ===
--- generated: 294220265203
+-- generated: a75a754a95fd
 NS.RegisterNamedMob(62760, {
     name = "Frightened Mushan",
     subtitle = "Mushan",
@@ -1456,7 +1429,6 @@ NS.RegisterNamedMob(62760, {
         { "Status", "Killable" },
     },
     summary = [=[Frightened Mushan are mushan located in the Horrid March in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131169,
@@ -1516,7 +1488,7 @@ NS.RegisterNamedMob(62143, {
 -- === END: 62143 ===
 
 -- === ENTRY: 63103 ===
--- generated: 0cd0bb22b5ce
+-- generated: c4654f4dbd6c
 NS.RegisterNamedMob(63103, {
     name = "Adjunct G'kkal",
     subtitle = "Mantid",
@@ -1530,7 +1502,6 @@ NS.RegisterNamedMob(63103, {
         { "Status", "Killable" },
     },
     summary = [=[Adjunct G'kkal is a mantid found at the Amber Hibernal in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128031,
@@ -1585,7 +1556,7 @@ NS.RegisterNamedMob(63329, {
 -- === END: 63329 ===
 
 -- === ENTRY: 64641 ===
--- generated: d792e0778130
+-- generated: cea0fa289341
 NS.RegisterNamedMob(64641, {
     name = "Fen Stalker",
     subtitle = "Mistlurker",
@@ -1599,7 +1570,6 @@ NS.RegisterNamedMob(64641, {
         { "Status", "Killable" },
     },
     summary = [=[Fen Stalkers are mistlurkers located in Duskroot Fen in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bog Gas",
@@ -1708,7 +1678,7 @@ NS.RegisterNamedMob(65489, {
 -- === END: 65489 ===
 
 -- === ENTRY: 62029 ===
--- generated: 86ce4fd599e4
+-- generated: 1485224ba8d2
 NS.RegisterNamedMob(62029, {
     name = "Greatback Mushan",
     subtitle = "Mushan",
@@ -1724,7 +1694,6 @@ NS.RegisterNamedMob(62029, {
     summary = [=[
         Greatback Mushan are mushan found at the Thundering Run in the Dread Wastes. A dead one can also be found at the southern end of the Lake of Stars.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128119,
@@ -1744,7 +1713,7 @@ NS.RegisterNamedMob(62029, {
 -- === END: 62029 ===
 
 -- === ENTRY: 66599 ===
--- generated: 9a396b471b52
+-- generated: e823256d7c75
 NS.RegisterNamedMob(66599, {
     name = "Greatback Calf",
     subtitle = "Mushan",
@@ -1758,7 +1727,6 @@ NS.RegisterNamedMob(66599, {
         { "Status", "Killable" },
     },
     summary = [=[Greatback Calves are mushan found at the Thundering Run in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131172,
@@ -1776,7 +1744,7 @@ NS.RegisterNamedMob(66599, {
 -- === END: 66599 ===
 
 -- === ENTRY: 62162 ===
--- generated: 2372aa16ec12
+-- generated: cbc241c39b36
 NS.RegisterNamedMob(62162, {
     name = "Horrorscale Scorpid",
     subtitle = "Scorpid",
@@ -1790,7 +1758,6 @@ NS.RegisterNamedMob(62162, {
         { "Status", "Killable" },
     },
     summary = [=[Horrorscale Scorpids are scorpids located at the Lake of Stars and Kypari Zar in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128268,
@@ -1808,7 +1775,7 @@ NS.RegisterNamedMob(62162, {
 -- === END: 62162 ===
 
 -- === ENTRY: 62686 ===
--- generated: ed680b76defb
+-- generated: fff8d9a53438
 NS.RegisterNamedMob(62686, {
     name = "Hulking Kor'thik Fleshrender",
     subtitle = "Mantid · Kor'thik",
@@ -1825,7 +1792,6 @@ NS.RegisterNamedMob(62686, {
     summary = [=[
         Hulking Kor'thik Fleshrender is a mantid located in the Dread Wastes. One appears as the final encounter during The Taking of Dusklight Bridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124800,
@@ -1848,7 +1814,7 @@ NS.RegisterNamedMob(62686, {
 -- === END: 62686 ===
 
 -- === ENTRY: 64831 ===
--- generated: 0546311d6263
+-- generated: 132ac9e19bdf
 NS.RegisterNamedMob(64831, {
     name = "Ik'thik Swarmborn",
     subtitle = "Mantid · Ik'thik",
@@ -1863,7 +1829,6 @@ NS.RegisterNamedMob(64831, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Swarmborn are mantid located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131203,
@@ -1913,7 +1878,7 @@ NS.RegisterNamedMob(63998, {
 -- === END: 63998 ===
 
 -- === ENTRY: 65685 ===
--- generated: 38c8ddb8d8cd
+-- generated: 1e1a8eb9b38a
 NS.RegisterNamedMob(65685, {
     name = "Ik'thik Raider",
     subtitle = "Mantid · Ik'thik",
@@ -1928,7 +1893,6 @@ NS.RegisterNamedMob(65685, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Raiders are mantid located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131190,
@@ -1965,7 +1929,7 @@ NS.RegisterNamedMob(65584, {
 -- === END: 65584 ===
 
 -- === ENTRY: 63176 ===
--- generated: 570d507ab4ca
+-- generated: 081f0be97bc7
 NS.RegisterNamedMob(63176, {
     name = "Ik'thik Egg-Drone",
     subtitle = "Mantid · Ik'thik",
@@ -1980,7 +1944,6 @@ NS.RegisterNamedMob(63176, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Egg-Drones are mantid located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -2045,7 +2008,7 @@ NS.RegisterNamedMob(63728, {
 -- === END: 63728 ===
 
 -- === ENTRY: 65646 ===
--- generated: 0c7722422555
+-- generated: e94553fbe744
 NS.RegisterNamedMob(65646, {
     name = "Ik'thik Fear-Shaper",
     subtitle = "Mantid · Ik'thik",
@@ -2060,7 +2023,6 @@ NS.RegisterNamedMob(65646, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Fear-Shapers are mantid located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122034,
@@ -2101,7 +2063,7 @@ NS.RegisterNamedMob(63294, {
 -- === END: 63294 ===
 
 -- === ENTRY: 65502 ===
--- generated: abe089c465bf
+-- generated: c3a5db798fed
 NS.RegisterNamedMob(65502, {
     name = "Warlord Gurthan",
     subtitle = "Mogu · Gurthan clan",
@@ -2120,7 +2082,6 @@ NS.RegisterNamedMob(65502, {
 
         In life, Warlord Gurthan was a beast tamer and leader of the mogu. As an in-game opponent, he has a typical mogu mix of melee attacks and shadow spells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crushing Shadows",
@@ -2177,7 +2138,7 @@ NS.RegisterNamedMob(65502, {
 -- === END: 65502 ===
 
 -- === ENTRY: 66465 ===
--- generated: 279485d85215
+-- generated: 4520c17ca77a
 NS.RegisterNamedMob(66465, {
     name = "Ik'thik Clutch-Guard",
     subtitle = "Mantid · Ik'thik",
@@ -2192,7 +2153,6 @@ NS.RegisterNamedMob(66465, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Clutch-Guards are mantid located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131174,
@@ -2211,7 +2171,7 @@ NS.RegisterNamedMob(66465, {
 -- === END: 66465 ===
 
 -- === ENTRY: 50805 ===
--- generated: 8e42c748c5ba
+-- generated: 31fbab979e08
 NS.RegisterNamedMob(50805, {
     name = "Omnis Grinlok",
     subtitle = "Saurok · Muckscale tribe",
@@ -2228,7 +2188,6 @@ NS.RegisterNamedMob(50805, {
     summary = [=[
         Omnis Grinlok is a rare saurok found in the Briny Muck of the Dread Wastes, guarded by a Muckscale Slayer, Muckscale Shaman, Muckscale Ripper, Muckscale Flesh-Hunter, and Trained Brineshell Snapper. Omnis Grinlok is a Pandarian champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127373,
@@ -2293,7 +2252,7 @@ NS.RegisterNamedMob(65632, {
 -- === END: 65632 ===
 
 -- === ENTRY: 63257 ===
--- generated: 5af0c0e9f807
+-- generated: 30805d40ed3e
 NS.RegisterNamedMob(63257, {
     name = "Ik'thik Genemancer",
     subtitle = "Mantid · Ik'thik",
@@ -2308,7 +2267,6 @@ NS.RegisterNamedMob(63257, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Genemancers are mantid located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128276,
@@ -2333,7 +2291,7 @@ NS.RegisterNamedMob(63257, {
 -- === END: 63257 ===
 
 -- === ENTRY: 64622 ===
--- generated: ec4d2f0952eb
+-- generated: b153ae26780c
 NS.RegisterNamedMob(64622, {
     name = "Ik'thik Whisperer",
     subtitle = "Mantid · Ik'thik",
@@ -2348,7 +2306,6 @@ NS.RegisterNamedMob(64622, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Whisperers are mantid located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131640,
@@ -2366,7 +2323,7 @@ NS.RegisterNamedMob(64622, {
 -- === END: 64622 ===
 
 -- === ENTRY: 63206 ===
--- generated: 54d1b4dbc4d8
+-- generated: bc5f94bd0116
 NS.RegisterNamedMob(63206, {
     name = "Ik'thik Harvester",
     subtitle = "Mantid · Ik'thik",
@@ -2381,7 +2338,6 @@ NS.RegisterNamedMob(63206, {
         { "Status", "Killable" },
     },
     summary = [=[Ik'thik Harvesters are mantid located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131085,
@@ -2448,7 +2404,7 @@ NS.RegisterNamedMob(67041, {
 -- === END: 67041 ===
 
 -- === ENTRY: 62843 ===
--- generated: c76bf98c17f3
+-- generated: 7089883356d4
 NS.RegisterNamedMob(62843, {
     name = "Azzix K'tai",
     subtitle = "Mantid",
@@ -2462,7 +2418,6 @@ NS.RegisterNamedMob(62843, {
         { "Status", "Killable" },
     },
     summary = [=[Azzix K'tai is a mantid located in the Amber Vault in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127947,
@@ -2487,7 +2442,7 @@ NS.RegisterNamedMob(62843, {
 -- === END: 62843 ===
 
 -- === ENTRY: 62833 ===
--- generated: ebf598f8161d
+-- generated: f368bbb20ba0
 NS.RegisterNamedMob(62833, {
     name = "Ilikkax",
     subtitle = "Mantid",
@@ -2501,7 +2456,6 @@ NS.RegisterNamedMob(62833, {
         { "Status", "Killable" },
     },
     summary = [=[Ilikkax is a mantid located at the Fear Clutch in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128134,
@@ -2530,7 +2484,7 @@ NS.RegisterNamedMob(62833, {
 -- === END: 62833 ===
 
 -- === ENTRY: 62680 ===
--- generated: 5b9bf5604edd
+-- generated: eeabcd2970e4
 NS.RegisterNamedMob(62680, {
     name = "Kor'thik Bloodletter",
     subtitle = "Mantid · Kor'thik",
@@ -2547,7 +2501,6 @@ NS.RegisterNamedMob(62680, {
     summary = [=[
         Kor'thik Bloodletters are mantid located in Dread Wastes. They appear in waves during The Taking of Dusklight Bridge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124800,
@@ -2570,7 +2523,7 @@ NS.RegisterNamedMob(62680, {
 -- === END: 62680 ===
 
 -- === ENTRY: 50836 ===
--- generated: 2a48a59418d0
+-- generated: a0b419c8033d
 NS.RegisterNamedMob(50836, {
     name = "Ik-Ik the Nimble",
     subtitle = "Hozen",
@@ -2584,7 +2537,6 @@ NS.RegisterNamedMob(50836, {
         { "Status", "Killable" },
     },
     summary = [=[Ik-Ik the Nimble is a rare hozen found in a burrow in the Dread Wastes. He is a Pandarian champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127373,
@@ -2609,7 +2561,7 @@ NS.RegisterNamedMob(50836, {
 -- === END: 50836 ===
 
 -- === ENTRY: 62755 ===
--- generated: d182f7ff2824
+-- generated: 2a31367f6b61
 NS.RegisterNamedMob(62755, {
     name = "Kor'thik Resonator",
     subtitle = "Mantid · Kor'thik",
@@ -2624,7 +2576,6 @@ NS.RegisterNamedMob(62755, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Resonators are mantid located in the Amber Vault in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128381,
@@ -2638,7 +2589,7 @@ NS.RegisterNamedMob(62755, {
 -- === END: 62755 ===
 
 -- === ENTRY: 65551 ===
--- generated: 4f44661fa6dd
+-- generated: c28a2b08dcdf
 NS.RegisterNamedMob(65551, {
     name = "Kor'thik Siegesmith",
     subtitle = "Mantid · Kor'thik",
@@ -2653,7 +2604,6 @@ NS.RegisterNamedMob(65551, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Siegesmiths are mantid located in the Horrid March in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131614,
@@ -2667,7 +2617,7 @@ NS.RegisterNamedMob(65551, {
 -- === END: 65551 ===
 
 -- === ENTRY: 62754 ===
--- generated: 5b94b7822975
+-- generated: bf49494660e2
 NS.RegisterNamedMob(62754, {
     name = "Kor'thik Warcaller",
     subtitle = "Mantid · Kor'thik",
@@ -2682,7 +2632,6 @@ NS.RegisterNamedMob(62754, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Warcallers are mantid found in the Amber Vault in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127811,
@@ -2701,7 +2650,7 @@ NS.RegisterNamedMob(62754, {
 -- === END: 62754 ===
 
 -- === ENTRY: 155555 ===
--- generated: 97d7c71953e2
+-- generated: dd07c601a806
 NS.RegisterNamedMob(155555, {
     name = "Kor'thik Deepblade",
     subtitle = "Mantid · Kor'thik",
@@ -2716,7 +2665,6 @@ NS.RegisterNamedMob(155555, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Deepblades are mantid located at Kor'vess in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312413,
@@ -2760,7 +2708,7 @@ NS.RegisterNamedMob(155555, {
 -- === END: 155555 ===
 
 -- === ENTRY: 155557 ===
--- generated: a45433a12551
+-- generated: 4c2bc886d000
 NS.RegisterNamedMob(155557, {
     name = "Kor'thik Ravager",
     subtitle = "Wasp · Kor'thik",
@@ -2775,7 +2723,6 @@ NS.RegisterNamedMob(155557, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Ravagers are wasps located at Kor'vess in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 177576,
@@ -2803,7 +2750,7 @@ NS.RegisterNamedMob(155557, {
 -- === END: 155557 ===
 
 -- === ENTRY: 50347 ===
--- generated: 90cf034dc5ae
+-- generated: f519358ccb3d
 NS.RegisterNamedMob(50347, {
     name = "Karr the Darkener",
     subtitle = "Mogu",
@@ -2819,7 +2766,6 @@ NS.RegisterNamedMob(50347, {
     summary = [=[
         Karr the Darkener is a mogu located at the Terrace of Gurthan in the Dread Wastes. Karr is a Pandarian champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127373,
@@ -2844,7 +2790,7 @@ NS.RegisterNamedMob(50347, {
 -- === END: 50347 ===
 
 -- === ENTRY: 155556 ===
--- generated: af6872270fa2
+-- generated: 399a3e77b031
 NS.RegisterNamedMob(155556, {
     name = "Kor'thik Saptender",
     subtitle = "Mantid · Kor'thik",
@@ -2859,7 +2805,6 @@ NS.RegisterNamedMob(155556, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Saptenders are mantid located at Kor'vess in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312091,
@@ -2903,7 +2848,7 @@ NS.RegisterNamedMob(155556, {
 -- === END: 155556 ===
 
 -- === ENTRY: 62756 ===
--- generated: a43807a4bcf0
+-- generated: 8eafb8335337
 NS.RegisterNamedMob(62756, {
     name = "Kor'thik Chitinel",
     subtitle = "Mantid · Kor'thik",
@@ -2918,7 +2863,6 @@ NS.RegisterNamedMob(62756, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Chitinel are mantid located at Kor'vess in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127171,
@@ -2936,7 +2880,7 @@ NS.RegisterNamedMob(62756, {
 -- === END: 62756 ===
 
 -- === ENTRY: 155554 ===
--- generated: ff37f1591f03
+-- generated: 87396811f9fa
 NS.RegisterNamedMob(155554, {
     name = "Kor'thik Wingguard",
     subtitle = "Mantid · Kor'thik",
@@ -2951,7 +2895,6 @@ NS.RegisterNamedMob(155554, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Wingguards are mantid located at Kor'vess in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 258908,
@@ -2992,7 +2935,7 @@ NS.RegisterNamedMob(155554, {
 -- === END: 155554 ===
 
 -- === ENTRY: 62759 ===
--- generated: 6d95af1e5f3e
+-- generated: af81a4c1d191
 NS.RegisterNamedMob(62759, {
     name = "Kor'thik Scorpid",
     subtitle = "Amber scorpion · Kor'thik",
@@ -3007,7 +2950,6 @@ NS.RegisterNamedMob(62759, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Scorpids are amber scorpions located near Kor'vess in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127938,
@@ -3021,7 +2963,7 @@ NS.RegisterNamedMob(62759, {
 -- === END: 62759 ===
 
 -- === ENTRY: 62757 ===
--- generated: d1dec6048eb3
+-- generated: 6a9e7f14680b
 NS.RegisterNamedMob(62757, {
     name = "Kor'thik Havoc",
     subtitle = "Mantid · Kor'thik",
@@ -3036,7 +2978,6 @@ NS.RegisterNamedMob(62757, {
         { "Status", "Killable" },
     },
     summary = [=[Kor'thik Havocs are mantid located at Kor'vess in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -3064,7 +3005,7 @@ NS.RegisterNamedMob(62757, {
 -- === END: 62757 ===
 
 -- === ENTRY: 64273 ===
--- generated: 5869e32de0d0
+-- generated: 45da04a798da
 NS.RegisterNamedMob(64273, {
     name = "Jiao Spawn",
     subtitle = "Merciless one",
@@ -3083,7 +3024,6 @@ NS.RegisterNamedMob(64273, {
 
         Master Angler Ju Lien has strung up a group of them on his fishing rack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127954,
@@ -3130,7 +3070,7 @@ NS.RegisterNamedMob(62758, {
 -- === END: 62758 ===
 
 -- === ENTRY: 64724 ===
--- generated: e982de9c0cbc
+-- generated: 57db5330f68b
 NS.RegisterNamedMob(64724, {
     name = "Karanosh",
     subtitle = "Kunchong · Shek'zeer",
@@ -3145,7 +3085,6 @@ NS.RegisterNamedMob(64724, {
         { "Status", "Killable" },
     },
     summary = [=[Karanosh is a kunchong located outside the Heart of Fear in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128425,
@@ -3188,7 +3127,7 @@ NS.RegisterNamedMob(66789, {
 -- === END: 66789 ===
 
 -- === ENTRY: 63007 ===
--- generated: 163d94b94399
+-- generated: 88cc407641f5
 NS.RegisterNamedMob(63007, {
     name = "Kyparite",
     subtitle = "Gyreworm",
@@ -3204,7 +3143,6 @@ NS.RegisterNamedMob(63007, {
     summary = [=[
         Kyparites are gyreworms located in Rikkilea in the Dread Wastes. They will occasionally hunt Rikkilea Striders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128050,
@@ -3268,7 +3206,7 @@ NS.RegisterNamedMob(63615, {
 -- === END: 63615 ===
 
 -- === ENTRY: 50356 ===
--- generated: 387f8d22f77a
+-- generated: 50fee0ffa554
 NS.RegisterNamedMob(50356, {
     name = "Krol the Blade",
     subtitle = "Mogu",
@@ -3282,7 +3220,6 @@ NS.RegisterNamedMob(50356, {
         { "Status", "Killable" },
     },
     summary = [=[Krol the Blade is a rare mogu found in the Dread Wastes. He is a Pandarian champion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127373,
@@ -3307,7 +3244,7 @@ NS.RegisterNamedMob(50356, {
 -- === END: 50356 ===
 
 -- === ENTRY: 61970 ===
--- generated: 7a81a2c76923
+-- generated: 5290cb93643c
 NS.RegisterNamedMob(61970, {
     name = "Mistblade Ripper",
     subtitle = "Saurok",
@@ -3321,7 +3258,6 @@ NS.RegisterNamedMob(61970, {
         { "Status", "Killable" },
     },
     summary = [=[Mistblade Rippers are saurok that live in Lake of Stars located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowstep",
@@ -3374,7 +3310,7 @@ NS.RegisterNamedMob(61970, {
 -- === END: 61970 ===
 
 -- === ENTRY: 65229 ===
--- generated: 2dcd6caaa658
+-- generated: 4da5e71deb8c
 NS.RegisterNamedMob(65229, {
     name = "Kypa'rak",
     subtitle = "Kyparite worm",
@@ -3388,7 +3324,6 @@ NS.RegisterNamedMob(65229, {
         { "Status", "Killable" },
     },
     summary = [=[Kypa'rak is a gyreworm located at the Briny Muck in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128104,
@@ -3448,7 +3383,7 @@ NS.RegisterNamedMob(63972, {
 -- === END: 63972 ===
 
 -- === ENTRY: 65231 ===
--- generated: 6788548bb53f
+-- generated: 902bc8a13d56
 NS.RegisterNamedMob(65231, {
     name = "Kypari Crawler",
     subtitle = "Kyparite worm",
@@ -3462,7 +3397,6 @@ NS.RegisterNamedMob(65231, {
         { "Status", "Killable" },
     },
     summary = [=[Kypari Crawlers are Kyparite worms located in the Briny Muck in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131182,
@@ -3534,7 +3468,7 @@ NS.RegisterNamedMob(63613, {
 -- === END: 63613 ===
 
 -- === ENTRY: 62832 ===
--- generated: 495d5d9e3a5a
+-- generated: 54e6b461ac2b
 NS.RegisterNamedMob(62832, {
     name = "Kz'Kzik",
     subtitle = "Mantid",
@@ -3548,7 +3482,6 @@ NS.RegisterNamedMob(62832, {
         { "Status", "Killable" },
     },
     summary = [=[Kz'Kzik is a mantid located at the Horrid March in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128086,
@@ -3652,7 +3585,7 @@ NS.RegisterNamedMob(63625, {
 -- === END: 63625 ===
 
 -- === ENTRY: 63944 ===
--- generated: 1c74a8a3cbd0
+-- generated: d2c98e26200b
 NS.RegisterNamedMob(63944, {
     name = "Longfin Thresher",
     subtitle = "Shark",
@@ -3666,7 +3599,6 @@ NS.RegisterNamedMob(63944, {
         { "Status", "Killable" },
     },
     summary = [=[Longfin Threshers are sharks located on the Shelf of Mazu in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127987,
@@ -3684,7 +3616,7 @@ NS.RegisterNamedMob(63944, {
 -- === END: 63944 ===
 
 -- === ENTRY: 63731 ===
--- generated: e47c0625ab62
+-- generated: e6a89578ca12
 NS.RegisterNamedMob(63731, {
     name = "Mire Beast",
     subtitle = "Mistlurker",
@@ -3698,7 +3630,6 @@ NS.RegisterNamedMob(63731, {
         { "Status", "Killable" },
     },
     summary = [=[Mire Beasts are mistlurkers located in the Forgotten Mire in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128124,
@@ -3716,7 +3647,7 @@ NS.RegisterNamedMob(63731, {
 -- === END: 63731 ===
 
 -- === ENTRY: 70323 ===
--- generated: d7611d46d22b
+-- generated: 600f142ba076
 NS.RegisterNamedMob(70323, {
     name = "Krakkanon",
     subtitle = "Kraken",
@@ -3734,7 +3665,6 @@ NS.RegisterNamedMob(70323, {
 
         The fishing pool has a roughly three hour respawn timer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139525,
@@ -3814,7 +3744,7 @@ NS.RegisterNamedMob(66880, {
 -- === END: 66880 ===
 
 -- === ENTRY: 66785 ===
--- generated: 7672dadb7ec0
+-- generated: e78d0f4f655d
 NS.RegisterNamedMob(66785, {
     name = "Manifestation of Terror",
     subtitle = "Sha",
@@ -3828,7 +3758,6 @@ NS.RegisterNamedMob(66785, {
         { "Status", "Killable" },
     },
     summary = [=[The Manifestation of Terror is a sha located outside the Heart of Fear in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128026,
@@ -3858,7 +3787,7 @@ NS.RegisterNamedMob(66785, {
 -- === END: 66785 ===
 
 -- === ENTRY: 64195 ===
--- generated: 4feaa52729ef
+-- generated: c96484267308
 NS.RegisterNamedMob(64195, {
     name = "Muckscale Shaman",
     subtitle = "Saurok · Muckscale tribe",
@@ -3874,7 +3803,6 @@ NS.RegisterNamedMob(64195, {
         { "Status", "Killable" },
     },
     summary = [=[Muckscale Shaman are saurok located in the Briny Muck in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127945,
@@ -3936,7 +3864,7 @@ NS.RegisterNamedMob(64196, {
 -- === END: 64196 ===
 
 -- === ENTRY: 64890 ===
--- generated: 1207b9d0983e
+-- generated: 32da15436311
 NS.RegisterNamedMob(64890, {
     name = "Vess-Guard Na'kal",
     subtitle = "Mantid · Shek'zeer",
@@ -3955,7 +3883,6 @@ NS.RegisterNamedMob(64890, {
 
         Rik'kal the Dissector asks that adventurers end him
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90783,
@@ -4036,7 +3963,7 @@ NS.RegisterNamedMob(62766, {
 -- === END: 62766 ===
 
 -- === ENTRY: 64197 ===
--- generated: 6af5abdd78a5
+-- generated: c7a03eba2cc7
 NS.RegisterNamedMob(64197, {
     name = "Muckscale Ripper",
     subtitle = "Saurok · Muckscale tribe",
@@ -4054,7 +3981,6 @@ NS.RegisterNamedMob(64197, {
     summary = [=[
         Muckscale Rippers are saurok located in the Briny Muck in the Dread Wastes. They are seen picking up Muck Sifters, carrying them off.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15583,
@@ -4148,7 +4074,7 @@ NS.RegisterNamedMob(65118, {
 -- === END: 65118 ===
 
 -- === ENTRY: 63339 ===
--- generated: 867dece8a2e0
+-- generated: 6e527ad76577
 NS.RegisterNamedMob(63339, {
     name = "Muckscale Skinflayer",
     subtitle = "Saurok · Muckscale tribe",
@@ -4163,7 +4089,6 @@ NS.RegisterNamedMob(63339, {
         { "Status", "Killable" },
     },
     summary = [=[Muckscale Skinflayers are saurok located in Muckscale Grotto in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15583,
@@ -4186,7 +4111,7 @@ NS.RegisterNamedMob(63339, {
 -- === END: 63339 ===
 
 -- === ENTRY: 63726 ===
--- generated: ad38d5e7b53d
+-- generated: b3641334d335
 NS.RegisterNamedMob(63726, {
     name = "Mutating Scorpid",
     subtitle = "Scorpid",
@@ -4200,7 +4125,6 @@ NS.RegisterNamedMob(63726, {
         { "Status", "Killable" },
     },
     summary = [=[Mutating Scorpids are scorpids located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128035,
@@ -4261,7 +4185,7 @@ NS.RegisterNamedMob(63179, {
 -- === END: 63179 ===
 
 -- === ENTRY: 65790 ===
--- generated: 0a1d17ab6bc7
+-- generated: 6353d7473bf6
 NS.RegisterNamedMob(65790, {
     name = "Muck Sifter",
     subtitle = "Deepsea crab",
@@ -4275,7 +4199,6 @@ NS.RegisterNamedMob(65790, {
         { "Status", "Killable" },
     },
     summary = [=[Muck Sifters are deepsea crabs located in the Briny Muck in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129427,
@@ -4299,7 +4222,7 @@ NS.RegisterNamedMob(65790, {
 -- === END: 65790 ===
 
 -- === ENTRY: 62768 ===
--- generated: dd6d580dc44b
+-- generated: ff6ee94d7251
 NS.RegisterNamedMob(62768, {
     name = "Overgrown Seacarp",
     subtitle = "Carp",
@@ -4314,7 +4237,6 @@ NS.RegisterNamedMob(62768, {
         { "Status", "Killable" },
     },
     summary = [=[Overgrown Seacarp is a carp located in Gokk'lok's Grotto in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79442,
@@ -4328,7 +4250,7 @@ NS.RegisterNamedMob(62768, {
 -- === END: 62768 ===
 
 -- === ENTRY: 63586 ===
--- generated: 057f4bb79931
+-- generated: b8d9de30b429
 NS.RegisterNamedMob(63586, {
     name = "Onyx Venomtail",
     subtitle = "Scorpid",
@@ -4342,7 +4264,6 @@ NS.RegisterNamedMob(63586, {
         { "Status", "Killable" },
     },
     summary = [=[Onyx Venomtails are scorpids located in Venomous Ledge in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88876,
@@ -4384,7 +4305,7 @@ NS.RegisterNamedMob(65996, {
 -- === END: 65996 ===
 
 -- === ENTRY: 63466 ===
--- generated: befed4737dbd
+-- generated: dce6b866208c
 NS.RegisterNamedMob(63466, {
     name = "Muckscale Serpentus",
     subtitle = "Saurok · Muckscale tribe",
@@ -4400,7 +4321,6 @@ NS.RegisterNamedMob(63466, {
         { "Status", "Killable" },
     },
     summary = [=[Muckscale Serpentus is a saurok located in Muckscale Grotto in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125062,
@@ -4431,7 +4351,7 @@ NS.RegisterNamedMob(63466, {
 -- === END: 63466 ===
 
 -- === ENTRY: 66587 ===
--- generated: 6bf711c4d4c4
+-- generated: 7447cbb0dad7
 NS.RegisterNamedMob(66587, {
     name = "Pengsong",
     subtitle = "Yak",
@@ -4445,7 +4365,6 @@ NS.RegisterNamedMob(66587, {
         { "Status", "Killable" },
     },
     summary = [=[Pengsong is a yak found at Mazu's Overlook in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -4489,7 +4408,7 @@ NS.RegisterNamedMob(64400, {
 -- === END: 64400 ===
 
 -- === ENTRY: 63465 ===
--- generated: a320ac713bc9
+-- generated: cd5ffe26692d
 NS.RegisterNamedMob(63465, {
     name = "Muckscale Flesheater",
     subtitle = "Saurok · Muckscale tribe",
@@ -4506,7 +4425,6 @@ NS.RegisterNamedMob(63465, {
     summary = [=[
         Muckscale Flesheaters are saurok that spawn inside the Muckscale Grotto in the Dread Wastes during The Scent of Blood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127872,
@@ -4601,7 +4519,7 @@ NS.RegisterNamedMob(69773, {
 -- === END: 69773 ===
 
 -- === ENTRY: 63588 ===
--- generated: 2497c8cea4ae
+-- generated: 1f1d2dbcc136
 NS.RegisterNamedMob(63588, {
     name = "Ruby Venomtail",
     subtitle = "Scorpid",
@@ -4615,7 +4533,6 @@ NS.RegisterNamedMob(63588, {
         { "Status", "Killable" },
     },
     summary = [=[Ruby Venomtails are scorpids located in Venomous Ledge in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128064,
@@ -4633,7 +4550,7 @@ NS.RegisterNamedMob(63588, {
 -- === END: 63588 ===
 
 -- === ENTRY: 63470 ===
--- generated: 155d4fa5aea4
+-- generated: 99223eb86f95
 NS.RegisterNamedMob(63470, {
     name = "Sea Monarch",
     subtitle = "Carp",
@@ -4647,7 +4564,6 @@ NS.RegisterNamedMob(63470, {
         { "Status", "Killable" },
     },
     summary = [=[Sea Monarchs are giant carp swimming around Lonesome Cove in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131626,
@@ -4712,7 +4628,7 @@ NS.RegisterNamedMob(64014, {
 -- === END: 64014 ===
 
 -- === ENTRY: 64995 ===
--- generated: b2941c16051a
+-- generated: da3edc2f7b4e
 NS.RegisterNamedMob(64995, {
     name = "Adjunct Sek'ot",
     subtitle = "Mantid · Zan'thik",
@@ -4729,7 +4645,6 @@ NS.RegisterNamedMob(64995, {
     summary = [=[
         Adjunct Sek'ot is a mantid found at Zan'vess of Dread Wastes. He maintains communication with the empress at the Whispering Stones.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127922,
@@ -4765,7 +4680,7 @@ NS.RegisterNamedMob(64995, {
 -- === END: 64995 ===
 
 -- === ENTRY: 62763 ===
--- generated: 46a071d76911
+-- generated: abc6a39ab852
 NS.RegisterNamedMob(62763, {
     name = "Rikkilea Strider",
     subtitle = "Gazelle",
@@ -4781,7 +4696,6 @@ NS.RegisterNamedMob(62763, {
     summary = [=[
         Rikkilea Striders are gazelles located at Rikkitun Village in the Dread Wastes. They are occasionally hunted by nearby Kyparites.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29577,
@@ -4795,7 +4709,7 @@ NS.RegisterNamedMob(62763, {
 -- === END: 62763 ===
 
 -- === ENTRY: 63369 ===
--- generated: 63f21787b80e
+-- generated: 2d37dfc24a75
 NS.RegisterNamedMob(63369, {
     name = "Rockshell Snapclaw",
     subtitle = "Makrura · Rockshell",
@@ -4813,7 +4727,6 @@ NS.RegisterNamedMob(63369, {
     summary = [=[
         Rockshell Snapclaws are makrura located on the Shelf of Mazu in the Dread Wastes. Some are accompanied by Rockshell Clackers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88859,
@@ -4836,7 +4749,7 @@ NS.RegisterNamedMob(63369, {
 -- === END: 63369 ===
 
 -- === ENTRY: 155551 ===
--- generated: 07a9bc925108
+-- generated: b11e83007dbe
 NS.RegisterNamedMob(155551, {
     name = "Shal'xik the Nameless",
     subtitle = "N'raqi · Black Empire",
@@ -4853,7 +4766,6 @@ NS.RegisterNamedMob(155551, {
     summary = [=[
         Shal'xik the Nameless is a n'raqi located in the Morrowchamber in the Dread Wastes during Rotten at the Roots.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312884,
@@ -4890,7 +4802,7 @@ NS.RegisterNamedMob(155551, {
 -- === END: 155551 ===
 
 -- === ENTRY: 155550 ===
--- generated: 58012d50b20d
+-- generated: 82f2c948cb56
 NS.RegisterNamedMob(155550, {
     name = "Ri'lij the Dreamer",
     subtitle = "N'raqi · Black Empire",
@@ -4905,7 +4817,6 @@ NS.RegisterNamedMob(155550, {
         { "Status", "Killable" },
     },
     summary = [=[Ri'lij the Dreamer is a n'raqi located in the Morrowchamber in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312680,
@@ -4940,7 +4851,7 @@ NS.RegisterNamedMob(155550, {
 -- === END: 155550 ===
 
 -- === ENTRY: 65388 ===
--- generated: 4229398c896f
+-- generated: 907c30824d88
 NS.RegisterNamedMob(65388, {
     name = "Seacarp",
     subtitle = "Carp",
@@ -4954,7 +4865,6 @@ NS.RegisterNamedMob(65388, {
         { "Status", "Killable" },
     },
     summary = [=[Seacarp is a carp located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80362,
@@ -4996,7 +4906,7 @@ NS.RegisterNamedMob(62386, {
 -- === END: 62386 ===
 
 -- === ENTRY: 63368 ===
--- generated: 3c198a84539a
+-- generated: 4d24b12c0906
 NS.RegisterNamedMob(63368, {
     name = "Rockshell Clacker",
     subtitle = "Makrura · Rockshell",
@@ -5013,7 +4923,6 @@ NS.RegisterNamedMob(63368, {
     summary = [=[
         Rockshell Clackers are small makrura seen accompanying Rockshell Snapclaws on the Shelf of Mazu in the Dread Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128087,
@@ -5027,7 +4936,7 @@ NS.RegisterNamedMob(63368, {
 -- === END: 63368 ===
 
 -- === ENTRY: 62563 ===
--- generated: a3d82e8dc340
+-- generated: d99d67fcf5b0
 NS.RegisterNamedMob(62563, {
     name = "Shek'zeer Bladesworn",
     subtitle = "Mantid · Shek'zeer",
@@ -5044,7 +4953,6 @@ NS.RegisterNamedMob(62563, {
     summary = [=[
         Shek'zeer Bladesworn are mantid warriors of the Shek'zeer found at the Clutches of Shek'zeer in the Dread Wastes. They are sometimes seen patrolling on amber scorpids. Their Amber Blades are some of the finest weapons of the empire, and they carry them with pride.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bladestorm",
@@ -5069,7 +4977,7 @@ NS.RegisterNamedMob(62563, {
 -- === END: 62563 ===
 
 -- === ENTRY: 62863 ===
--- generated: 8758e2669d29
+-- generated: cbdcd6c4db86
 NS.RegisterNamedMob(62863, {
     name = "Qi'tar the Deathcaller",
     subtitle = "Mantid",
@@ -5087,7 +4995,6 @@ NS.RegisterNamedMob(62863, {
 
         In his time, he was known as a legendary hero.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128865,
@@ -5147,7 +5054,7 @@ NS.RegisterNamedMob(66868, {
 -- === END: 66868 ===
 
 -- === ENTRY: 63871 ===
--- generated: 2e7db78d5a7f
+-- generated: e3a38abecda3
 NS.RegisterNamedMob(63871, {
     name = "Ringtail Bandit",
     subtitle = "Raccoon",
@@ -5163,7 +5070,6 @@ NS.RegisterNamedMob(63871, {
     summary = [=[
         Ringtail Bandits are raccoons found on some of the trees that contain Amber Collectors at the Stinging Trail in the Dread Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 124735,
@@ -5223,7 +5129,7 @@ NS.RegisterNamedMob(62075, {
 -- === END: 62075 ===
 
 -- === ENTRY: 65390 ===
--- generated: 99fa490cfbf0
+-- generated: 33e4b8dba7aa
 NS.RegisterNamedMob(65390, {
     name = "Spindlegrin Hatchling",
     subtitle = "Giant remora",
@@ -5237,7 +5143,6 @@ NS.RegisterNamedMob(65390, {
         { "Status", "Killable" },
     },
     summary = [=[Spindlegrin Hatchling is a giant remora located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22120,
@@ -5251,7 +5156,7 @@ NS.RegisterNamedMob(65390, {
 -- === END: 65390 ===
 
 -- === ENTRY: 65486 ===
--- generated: 03721d8a3b52
+-- generated: 7f23ea8a424e
 NS.RegisterNamedMob(65486, {
     name = "Shek'zeer Wingblade",
     subtitle = "Mantid · Shek'zeer",
@@ -5266,7 +5171,6 @@ NS.RegisterNamedMob(65486, {
         { "Status", "Killable" },
     },
     summary = [=[Shek'zeer Wingblades are mantid located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131061,
@@ -5304,7 +5208,7 @@ NS.RegisterNamedMob(66988, {
 -- === END: 66988 ===
 
 -- === ENTRY: 63755 ===
--- generated: 91282311d97f
+-- generated: ef3bea58b430
 NS.RegisterNamedMob(63755, {
     name = "Swamp Strider",
     subtitle = "Water strider",
@@ -5320,7 +5224,6 @@ NS.RegisterNamedMob(63755, {
     summary = [=[
         Swamp Striders are water striders located in the Forgotten Mire and at the Terrace of Gurthan in the Dread Wastes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127907,
@@ -5336,7 +5239,7 @@ NS.RegisterNamedMob(63755, {
 -- === END: 63755 ===
 
 -- === ENTRY: 62076 ===
--- generated: 61a4f11c5b4e
+-- generated: 0a2002639993
 NS.RegisterNamedMob(62076, {
     name = "Adjunct Tzikzi",
     subtitle = "Mantid",
@@ -5350,7 +5253,6 @@ NS.RegisterNamedMob(62076, {
         { "Status", "Killable" },
     },
     summary = [=[Adjunct Tzikzi is a mantid located outside the Heart of Fear in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 125010,
@@ -5375,7 +5277,7 @@ NS.RegisterNamedMob(62076, {
 -- === END: 62076 ===
 
 -- === ENTRY: 64970 ===
--- generated: 5230f5a60453
+-- generated: b7816dbb5d01
 NS.RegisterNamedMob(64970, {
     name = "Thought-Bound Miner",
     subtitle = "Yaungol · Zan'thik",
@@ -5389,7 +5291,6 @@ NS.RegisterNamedMob(64970, {
         { "Location", "Zan'vess; Dread Wastes" },
     },
     summary = [=[Thought-Bound Miners are yaungol found at Zan'vess of Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16172,
@@ -5447,7 +5348,7 @@ NS.RegisterNamedMob(62748, {
 -- === END: 62748 ===
 
 -- === ENTRY: 65404 ===
--- generated: 90447c3eda49
+-- generated: 0ca3fee7e6f9
 NS.RegisterNamedMob(65404, {
     name = "Shuffling Mistlurker",
     subtitle = "Mistlurker",
@@ -5461,7 +5362,6 @@ NS.RegisterNamedMob(65404, {
         { "Status", "Killable" },
     },
     summary = [=[Shuffling Mistlurker are mistlurkers located in Rikkitun Village and Rikkilea in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128283,
@@ -5484,7 +5384,7 @@ NS.RegisterNamedMob(65404, {
 -- === END: 65404 ===
 
 -- === ENTRY: 50821 ===
--- generated: a948bc0b2268
+-- generated: a52b4a1f0184
 NS.RegisterNamedMob(50821, {
     name = "Ai-Li Skymirror",
     subtitle = "Pandaren",
@@ -5500,7 +5400,6 @@ NS.RegisterNamedMob(50821, {
     summary = [=[
         Ai-Li Skymirrior is a rare pandaren monk found at Rikkilea in the Dread Wastes. Ai-Li is a Pandarian champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127373,
@@ -5551,7 +5450,7 @@ NS.RegisterNamedMob(65330, {
 -- === END: 65330 ===
 
 -- === ENTRY: 63020 ===
--- generated: 1fc25c892ff2
+-- generated: 618d0744636a
 NS.RegisterNamedMob(63020, {
     name = "Spindlegrin Remora",
     subtitle = "Giant remora",
@@ -5565,7 +5464,6 @@ NS.RegisterNamedMob(63020, {
         { "Status", "Killable" },
     },
     summary = [=[Spindlegrin Remora is a giant remora located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127905,
@@ -5584,7 +5482,7 @@ NS.RegisterNamedMob(63020, {
 -- === END: 63020 ===
 
 -- === ENTRY: 64720 ===
--- generated: 997cdb5f4b5d
+-- generated: c1bfb5899c46
 NS.RegisterNamedMob(64720, {
     name = "Shek'zeer Manipulator",
     subtitle = "Mantid · Shek'zeer",
@@ -5599,7 +5497,6 @@ NS.RegisterNamedMob(64720, {
         { "Status", "Killable" },
     },
     summary = [=[Shek'zeer Manipulators are mantid located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128172,
@@ -5651,7 +5548,7 @@ NS.RegisterNamedMob(66784, {
 -- === END: 66784 ===
 
 -- === ENTRY: 64714 ===
--- generated: f83cc591641d
+-- generated: 3742dc32f36c
 NS.RegisterNamedMob(64714, {
     name = "Shek'zeer Needler",
     subtitle = "Mantid · Shek'zeer",
@@ -5666,7 +5563,6 @@ NS.RegisterNamedMob(64714, {
         { "Status", "Killable" },
     },
     summary = [=[Shek'zeer Needlers are mantid located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Multi-Shot",
@@ -5790,7 +5686,7 @@ NS.RegisterNamedMob(70136, {
 -- === END: 70136 ===
 
 -- === ENTRY: 66867 ===
--- generated: 076e60026725
+-- generated: 2e456c0b0718
 NS.RegisterNamedMob(66867, {
     name = "Wild Seahorse",
     subtitle = "Seahorse",
@@ -5803,7 +5699,6 @@ NS.RegisterNamedMob(66867, {
         { "Location", "Dread Wastes" },
     },
     summary = [=[Wild Seahorses are seahorses located in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bubble Charge",
@@ -5816,7 +5711,7 @@ NS.RegisterNamedMob(66867, {
 -- === END: 66867 ===
 
 -- === ENTRY: 64626 ===
--- generated: e9665eb21d8a
+-- generated: 5ffc628600ce
 NS.RegisterNamedMob(64626, {
     name = "Wake of Horror",
     subtitle = "Sha",
@@ -5830,7 +5725,6 @@ NS.RegisterNamedMob(64626, {
         { "Status", "Killable" },
     },
     summary = [=[The Wake of Horror is a sha located in Kypari Vor in Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128099,
@@ -5850,7 +5744,7 @@ NS.RegisterNamedMob(64626, {
 -- === END: 64626 ===
 
 -- === ENTRY: 64979 ===
--- generated: 23e49b721924
+-- generated: 5a5e0a8f7255
 NS.RegisterNamedMob(64979, {
     name = "Vess-Guard Vik'az",
     subtitle = "Mantid · Zan'thik",
@@ -5866,7 +5760,6 @@ NS.RegisterNamedMob(64979, {
     summary = [=[
         Vess-Guard Vik'az is a mantid found at Zan'vess in the Dread Wastes. He co-ordinates the defenses at Zan'vess, and is said to be worth ten mantid in battle, inspiring his fellow soldiers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128025,
@@ -5896,7 +5789,7 @@ NS.RegisterNamedMob(64979, {
 -- === END: 64979 ===
 
 -- === ENTRY: 50776 ===
--- generated: e3a7648bafa2
+-- generated: 8bfb595cc61e
 NS.RegisterNamedMob(50776, {
     name = "Nalash Verdantis",
     subtitle = "Jinyu",
@@ -5912,7 +5805,6 @@ NS.RegisterNamedMob(50776, {
     summary = [=[
         Nalash Verdantis is a rare jinyu found in the center of the Lake of Stars in the Dread Wastes. He is notable for dropping Hollow Reed, source of the Aqua Strider companion. Nalash is a pandarian champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127373,
@@ -5975,7 +5867,7 @@ NS.RegisterNamedMob(65575, {
 -- === END: 65575 ===
 
 -- === ENTRY: 64982 ===
--- generated: 4afde406cdc5
+-- generated: 2ece7da6834d
 NS.RegisterNamedMob(64982, {
     name = "Zan'thik Amberhusk",
     subtitle = "Amber scorpion · Zan'thik",
@@ -5991,7 +5883,6 @@ NS.RegisterNamedMob(64982, {
     summary = [=[
         Zan'thik Amberhusks are level 90 amber scorpions found at Zan'vess of Dread Wastes. They are fed sap when they are young, causing Kyparite to fuse with their natural armor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127500,
@@ -6064,7 +5955,7 @@ NS.RegisterNamedMob(66549, {
 -- === END: 66549 ===
 
 -- === ENTRY: 68117 ===
--- generated: b252ce29d704
+-- generated: 9c63fde8ab3b
 NS.RegisterNamedMob(68117, {
     name = "Untamed Ambertail",
     subtitle = "Amber scorpion",
@@ -6080,7 +5971,6 @@ NS.RegisterNamedMob(68117, {
     summary = [=[
         The Untamed Ambertail is an amber scorpion located at the Chittering Coast in the Dread Wastes. It appears after the Untamed Amber object has been interacted with.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85625,
@@ -6135,7 +6025,7 @@ NS.RegisterNamedMob(62813, {
 -- === END: 62813 ===
 
 -- === ENTRY: 155471 ===
--- generated: 19ab3eb81ab1
+-- generated: ece05cb6cdc7
 NS.RegisterNamedMob(155471, {
     name = "Watcher Vl'thax",
     subtitle = "N'raqi · Black Empire",
@@ -6151,7 +6041,6 @@ NS.RegisterNamedMob(155471, {
         { "Status", "Killable" },
     },
     summary = [=[Watcher Vl'thax is a n'raqi located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312934,
@@ -6216,7 +6105,7 @@ NS.RegisterNamedMob(65452, {
 -- === END: 65452 ===
 
 -- === ENTRY: 62814 ===
--- generated: 410afc149a72
+-- generated: 20f53528b42c
 NS.RegisterNamedMob(62814, {
     name = "Vor'thik Fear-Shaper",
     subtitle = "Mantid · Vor'thik",
@@ -6231,7 +6120,6 @@ NS.RegisterNamedMob(62814, {
         { "Status", "Killable" },
     },
     summary = [=[Vor'thik Fear-Shapers are mantid located at Kypari Vor in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128098,
@@ -6324,7 +6212,7 @@ NS.RegisterNamedMob(66595, {
 -- === END: 66595 ===
 
 -- === ENTRY: 155548 ===
--- generated: 0dc9c63ab5cb
+-- generated: 7498a94d3ecb
 NS.RegisterNamedMob(155548, {
     name = "Caller Vzj'ax",
     subtitle = "N'raqi · Black Empire",
@@ -6339,7 +6227,6 @@ NS.RegisterNamedMob(155548, {
         { "Status", "Killable" },
     },
     summary = [=[Caller Vzj'ax is a n'raqi located in the Morrowchamber in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -6371,7 +6258,7 @@ NS.RegisterNamedMob(155548, {
 -- === END: 155548 ===
 
 -- === ENTRY: 63827 ===
--- generated: 1b509405f809
+-- generated: 3659e39e6924
 NS.RegisterNamedMob(63827, {
     name = "Young Bluehide Mushan",
     subtitle = "Mushan",
@@ -6385,7 +6272,6 @@ NS.RegisterNamedMob(63827, {
         { "Status", "Killable" },
     },
     summary = [=[Young Bluehide Mushan are mushan located in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80362,
@@ -6399,7 +6285,7 @@ NS.RegisterNamedMob(63827, {
 -- === END: 63827 ===
 
 -- === ENTRY: 66194 ===
--- generated: 2a45d36c1aaf
+-- generated: dfa85c92b301
 NS.RegisterNamedMob(66194, {
     name = "Waste Scavenger",
     subtitle = "Firefly",
@@ -6415,7 +6301,6 @@ NS.RegisterNamedMob(66194, {
     summary = [=[
         Waste Scavengers are small fireflies found in groups of 8 in the Dread Wastes and the Shallowstep Pass in the Townlong Steppes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131589,
@@ -6429,7 +6314,7 @@ NS.RegisterNamedMob(66194, {
 -- === END: 66194 ===
 
 -- === ENTRY: 155542 ===
--- generated: 31b66d1b4eac
+-- generated: e2d57f6a8e77
 NS.RegisterNamedMob(155542, {
     name = "Zara'thik Ambersinger",
     subtitle = "Mantid · Zara'thik",
@@ -6444,7 +6329,6 @@ NS.RegisterNamedMob(155542, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Ambersingers are mantid located in the Morrowchamber in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312680,
@@ -6525,7 +6409,7 @@ NS.RegisterNamedMob(65273, {
 -- === END: 65273 ===
 
 -- === ENTRY: 155544 ===
--- generated: 99e19be4c007
+-- generated: cc90a11df495
 NS.RegisterNamedMob(155544, {
     name = "Zara'thik Rootguard",
     subtitle = "Mantid · Zara'thik",
@@ -6540,7 +6424,6 @@ NS.RegisterNamedMob(155544, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Rootguards are mantid located in the Morrowchamber in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312413,
@@ -6623,7 +6506,7 @@ NS.RegisterNamedMob(155852, {
 -- === END: 155852 ===
 
 -- === ENTRY: 155545 ===
--- generated: 2ee4e8004c07
+-- generated: 2ba2a8742929
 NS.RegisterNamedMob(155545, {
     name = "Zara'thik Havoc",
     subtitle = "Mantid · Zara'thik",
@@ -6638,7 +6521,6 @@ NS.RegisterNamedMob(155545, {
         { "Status", "Killable" },
     },
     summary = [=[Zara'thik Havocs are mantid located in the Morrowchamber in the Dread Wastes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 127373,
@@ -6684,7 +6566,7 @@ NS.RegisterNamedMob(155545, {
 -- === END: 155545 ===
 
 -- === ENTRY: 69768 ===
--- generated: 612220a0f037
+-- generated: 95443452d1eb
 NS.RegisterNamedMob(69768, {
     name = "Zandalari Warscout",
     subtitle = "Zandalari troll",
@@ -6702,7 +6584,6 @@ NS.RegisterNamedMob(69768, {
 
         Zandalari Warscouts appear in the Woods of the Lost in the Jade Forest on a Silentstrike Pterrorwing. The Pterrorwing approaches the cliff to allow the scout to dismount.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138040,
@@ -6748,7 +6629,7 @@ NS.RegisterNamedMob(69768, {
 -- === END: 69768 ===
 
 -- === ENTRY: 155547 ===
--- generated: 23b5a6193781
+-- generated: a3d86bddc472
 NS.RegisterNamedMob(155547, {
     name = "Binder Zz'jalix",
     subtitle = "N'raqi · Black Empire",
@@ -6765,7 +6646,6 @@ NS.RegisterNamedMob(155547, {
     summary = [=[
         Binder Zz'jalix is a n'raqi located in the Morrowchamber in the Dread Wastes during Rotten at the Roots.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312908,
@@ -6837,7 +6717,7 @@ NS.RegisterNamedMob(65478, {
 -- === END: 65478 ===
 
 -- === ENTRY: 69769 ===
--- generated: 9857b6386dde
+-- generated: 2fb0a7c18910
 NS.RegisterNamedMob(69769, {
     name = "Zandalari Warbringer",
     subtitle = "Zandalari troll",
@@ -6854,7 +6734,6 @@ NS.RegisterNamedMob(69769, {
     summary = [=[
         Zandalari Warbringers are members of the Zandalari/Mogu armies of Lei Shen, the Thunder King. They lead brigades of Zandalari trolls onto the shores of Pandaria to begin the invasion. They are accompanied by Silentstrike Pterrorwings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138040,

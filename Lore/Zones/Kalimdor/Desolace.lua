@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 14229 ===
--- generated: 45010327425f
+-- generated: 166f33576c1e
 NS.RegisterNamedMob(14229, {
     name = "Accursed Slitherblade",
     subtitle = "Naga · Slitherblade",
@@ -23,7 +23,6 @@ NS.RegisterNamedMob(14229, {
 
         Aggro will be "friendly" whilst under the effects of Slitherblade Charm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7947,
@@ -46,7 +45,7 @@ NS.RegisterNamedMob(14229, {
 -- === END: 14229 ===
 
 -- === ENTRY: 11781 ===
--- generated: 5df53c8d4911
+-- generated: 58c014a905c0
 NS.RegisterNamedMob(11781, {
     name = "Ambershard Crusher",
     subtitle = "Earth elemental",
@@ -60,7 +59,6 @@ NS.RegisterNamedMob(11781, {
         { "Status", "Killable" },
     },
     summary = [=[Ambershard Crushers are earth elementals located in the Foulspore Pools in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21055,
@@ -76,7 +74,7 @@ NS.RegisterNamedMob(11781, {
 -- === END: 11781 ===
 
 -- === ENTRY: 36206 ===
--- generated: 31de6436e11d
+-- generated: cccc01f9f6f0
 NS.RegisterNamedMob(36206, {
     name = "Blubbergut",
     subtitle = "Orca",
@@ -92,7 +90,6 @@ NS.RegisterNamedMob(36206, {
     summary = [=[
         Blubbergut is an orca that swims around the Sar'theris Strand near Shadowprey Village in Desolace. He's causing trouble for the trolls of the nearby village, and has become too big for their spears to handle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77962,
@@ -156,7 +153,7 @@ NS.RegisterNamedMob(4666, {
 -- === END: 4666 ===
 
 -- === ENTRY: 4667 ===
--- generated: 98a4fd6d3cf4
+-- generated: 40bfe3c9536d
 NS.RegisterNamedMob(4667, {
     name = "Burning Blade Shadowmage",
     subtitle = "Burning Blade clan",
@@ -171,7 +168,6 @@ NS.RegisterNamedMob(4667, {
     summary = [=[
         Burning Blade Shadowmages are orcs, humans, and Forsaken located in Thunder Axe Fortress in Desolace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9657,
@@ -220,7 +216,7 @@ NS.RegisterNamedMob(13836, {
 -- === END: 13836 ===
 
 -- === ENTRY: 5760 ===
--- generated: 20e4d9347450
+-- generated: 9626bf2557ef
 NS.RegisterNamedMob(5760, {
     name = "Lord Azrethoc",
     subtitle = "Doomguard · Burning Legion",
@@ -239,7 +235,6 @@ NS.RegisterNamedMob(5760, {
 
         He is a powerful demon who seeks to gain influence with the Burning Blade cult by signing a number of demonic contracts with its members.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68541,
@@ -272,7 +267,7 @@ NS.RegisterNamedMob(5760, {
 -- === END: 5760 ===
 
 -- === ENTRY: 36442 ===
--- generated: 71ee6af083a0
+-- generated: 27d567ab5941
 NS.RegisterNamedMob(36442, {
     name = "Agogridon",
     subtitle = "Annihilan",
@@ -288,7 +283,6 @@ NS.RegisterNamedMob(36442, {
     summary = [=[
         Agogridon is an annihilan located at the top of Shadowbreak Ravine in Desolace during Death to Agogridon. Players kill him with the help of Khan Leh'Prah, Khan Kammah, and Khan Shodo in order to defeat the Burning Blade army in Shok'Thokar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20812,
@@ -386,7 +380,7 @@ NS.RegisterNamedMob(4705, {
 -- === END: 4705 ===
 
 -- === ENTRY: 11785 ===
--- generated: 5cecdea1cf0c
+-- generated: f15abf04a473
 NS.RegisterNamedMob(11785, {
     name = "Ambereye Basilisk",
     subtitle = "Basilisk",
@@ -400,7 +394,6 @@ NS.RegisterNamedMob(11785, {
         { "Status", "Killable" },
     },
     summary = [=[Ambereye Basilisks are basilisks located in the Foulspore Pools in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11020,
@@ -414,7 +407,7 @@ NS.RegisterNamedMob(11785, {
 -- === END: 11785 ===
 
 -- === ENTRY: 4664 ===
--- generated: 492a292f3fa7
+-- generated: aaecef163800
 NS.RegisterNamedMob(4664, {
     name = "Burning Blade Reaver",
     subtitle = "Burning Blade",
@@ -427,7 +420,6 @@ NS.RegisterNamedMob(4664, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Blade Reavers are orcs, Forsaken, and humans located in Thunder Axe Fortress in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77666,
@@ -459,7 +451,7 @@ NS.RegisterNamedMob(4664, {
 -- === END: 4664 ===
 
 -- === ENTRY: 4665 ===
--- generated: 925278ed5cf3
+-- generated: 012e1a130fea
 NS.RegisterNamedMob(4665, {
     name = "Burning Blade Adept",
     subtitle = "Burning Blade",
@@ -474,7 +466,6 @@ NS.RegisterNamedMob(4665, {
     summary = [=[
         Burning Blade Adepts are human, orc, and Forsaken members of the Burning Blade located in Thunder Axe Fortress in Desolace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77695,
@@ -535,7 +526,7 @@ NS.RegisterNamedMob(4688, {
 -- === END: 4688 ===
 
 -- === ENTRY: 11786 ===
--- generated: 2ef55911fc5d
+-- generated: 0357e236c1d7
 NS.RegisterNamedMob(11786, {
     name = "Ambereye Reaver",
     subtitle = "Basilisk",
@@ -549,7 +540,6 @@ NS.RegisterNamedMob(11786, {
         { "Status", "Killable" },
     },
     summary = [=[Ambereye Reavers are basilisks located in the Foulspore Pools in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -568,7 +558,7 @@ NS.RegisterNamedMob(11786, {
 -- === END: 11786 ===
 
 -- === ENTRY: 11782 ===
--- generated: ce1fd56336cb
+-- generated: 8ccee79df542
 NS.RegisterNamedMob(11782, {
     name = "Ambershard Destroyer",
     subtitle = "Earth elemental",
@@ -582,7 +572,6 @@ NS.RegisterNamedMob(11782, {
         { "Status", "Killable" },
     },
     summary = [=[Ambershard Destroyers are earth elementals located in the Foulspore Pools in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19701,
@@ -629,7 +618,7 @@ NS.RegisterNamedMob(4702, {
 -- === END: 4702 ===
 
 -- === ENTRY: 4668 ===
--- generated: fbe5841be90c
+-- generated: 734fc8918563
 NS.RegisterNamedMob(4668, {
     name = "Burning Blade Summoner",
     subtitle = "Burning Blade clan",
@@ -643,7 +632,6 @@ NS.RegisterNamedMob(4668, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Blade Summoners are orcs, Forsaken, and humans found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20825,
@@ -670,7 +658,7 @@ NS.RegisterNamedMob(4668, {
 -- === END: 4668 ===
 
 -- === ENTRY: 4663 ===
--- generated: c0d572f11a9c
+-- generated: d502f2a772e4
 NS.RegisterNamedMob(4663, {
     name = "Burning Blade Augur",
     subtitle = "Burning Blade",
@@ -683,7 +671,6 @@ NS.RegisterNamedMob(4663, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Blade Augurs are Burning Blade orcs located in the Thunder Axe Fortress in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77645,
@@ -745,7 +732,7 @@ NS.RegisterNamedMob(35752, {
 -- === END: 35752 ===
 
 -- === ENTRY: 18241 ===
--- generated: c23993f598dd
+-- generated: 9e9d8656e9e5
 NS.RegisterNamedMob(18241, {
     name = "Crusty",
     subtitle = "Crab",
@@ -763,7 +750,6 @@ NS.RegisterNamedMob(18241, {
 
         Crusty is a rare crab found off the coast of Sar'theris Strand in Desolace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78744,
@@ -808,7 +794,7 @@ NS.RegisterNamedMob(4677, {
 -- === END: 4677 ===
 
 -- === ENTRY: 11937 ===
--- generated: acd279a848f1
+-- generated: 392b0d63eebe
 NS.RegisterNamedMob(11937, {
     name = "Demon Portal Guardian",
     subtitle = "Felguard · Burning Legion",
@@ -825,7 +811,6 @@ NS.RegisterNamedMob(11937, {
     summary = [=[
         Demon Portal Guardian is a felguard in charge of guarding the demon portals in southern Desolace from being destroyed. When someone attempts to do so, they come through the portal to attack the offender.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77522,
@@ -843,7 +828,7 @@ NS.RegisterNamedMob(11937, {
 -- === END: 11937 ===
 
 -- === ENTRY: 4695 ===
--- generated: 35803525b7f0
+-- generated: 7dcaceb1f9d8
 NS.RegisterNamedMob(4695, {
     name = "Carrion Horror",
     subtitle = "Vulture",
@@ -857,7 +842,6 @@ NS.RegisterNamedMob(4695, {
         { "Status", "Killable" },
     },
     summary = [=[Carrion Horrors are vultures found at the Kodo Graveyard in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3427,
@@ -871,7 +855,7 @@ NS.RegisterNamedMob(4695, {
 -- === END: 4695 ===
 
 -- === ENTRY: 35454 ===
--- generated: d367efbba536
+-- generated: fbac8aa15e02
 NS.RegisterNamedMob(35454, {
     name = "Doomguard Invader",
     subtitle = "Doomguard · Burning Legion",
@@ -887,7 +871,6 @@ NS.RegisterNamedMob(35454, {
         { "Status", "Killable" },
     },
     summary = [=[Doomguard Invaders are doomguard located in Shok'Thokar in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20812,
@@ -971,7 +954,7 @@ NS.RegisterNamedMob(49835, {
 -- === END: 49835 ===
 
 -- === ENTRY: 4693 ===
--- generated: 59fb5aecb2ec
+-- generated: 432cdc889df7
 NS.RegisterNamedMob(4693, {
     name = "Dread Flyer",
     subtitle = "Vulture",
@@ -985,7 +968,6 @@ NS.RegisterNamedMob(4693, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Flyers are vultures found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -999,7 +981,7 @@ NS.RegisterNamedMob(4693, {
 -- === END: 4693 ===
 
 -- === ENTRY: 4680 ===
--- generated: 8a5f1860b447
+-- generated: 57f3890a0623
 NS.RegisterNamedMob(4680, {
     name = "Doomwarder Captain",
     subtitle = "Felguard · Burning Legion",
@@ -1018,7 +1000,6 @@ NS.RegisterNamedMob(4680, {
 
         They have a fire-based magic debuff.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6192,
@@ -1064,7 +1045,7 @@ NS.RegisterNamedMob(4686, {
 -- === END: 4686 ===
 
 -- === ENTRY: 35452 ===
--- generated: 965fb62299af
+-- generated: 050da76fb105
 NS.RegisterNamedMob(35452, {
     name = "Burning Blade Warlock",
     subtitle = "Burning Blade",
@@ -1080,7 +1061,6 @@ NS.RegisterNamedMob(35452, {
     summary = [=[
         Burning Blade Warlocks are orcs, Forsaken, and humans located in Shok'Thokar and Shadowbreak Ravine in Desolace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -1113,7 +1093,7 @@ NS.RegisterNamedMob(35452, {
 -- === END: 35452 ===
 
 -- === ENTRY: 11688 ===
--- generated: c34dd751c951
+-- generated: 1d7602636a8f
 NS.RegisterNamedMob(11688, {
     name = "Cursed Centaur",
     subtitle = "Centaur",
@@ -1127,7 +1107,6 @@ NS.RegisterNamedMob(11688, {
         { "Status", "Killable" },
     },
     summary = [=[The Cursed Centaur is a rare centaur who roams the tunnels outside Maraudon in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 21048,
@@ -1141,7 +1120,7 @@ NS.RegisterNamedMob(11688, {
 -- === END: 11688 ===
 
 -- === ENTRY: 41329 ===
--- generated: 7e2e9fb84bee
+-- generated: 9bfa3eec3928
 NS.RegisterNamedMob(41329, {
     name = "Burning Minion",
     subtitle = "Imp · Demon",
@@ -1158,7 +1137,6 @@ NS.RegisterNamedMob(41329, {
     summary = [=[
         Burning Minions are imps located at Sargeron in Desolace. They are summoned by Hatefury Hellcallers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77428,
@@ -1174,7 +1152,7 @@ NS.RegisterNamedMob(41329, {
 -- === END: 41329 ===
 
 -- === ENTRY: 36441 ===
--- generated: 6c8b5f93ecc6
+-- generated: d233ae26b634
 NS.RegisterNamedMob(36441, {
     name = "Doomguard Defender",
     subtitle = "Doomguard · Burning Legion",
@@ -1191,7 +1169,6 @@ NS.RegisterNamedMob(36441, {
     summary = [=[
         Doomguard Defenders are doomguard that can be found at the Shadowbreak Ravine in Desolace. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -1219,7 +1196,7 @@ NS.RegisterNamedMob(36441, {
 -- === END: 36441 ===
 
 -- === ENTRY: 41443 ===
--- generated: b1e576805fc2
+-- generated: 57e420534c8e
 NS.RegisterNamedMob(41443, {
     name = "Chained Thunder",
     subtitle = "Air elemental",
@@ -1235,7 +1212,6 @@ NS.RegisterNamedMob(41443, {
     summary = [=[
         Chained Thunders are air elementals that are summoned by Magram Windchasers and Maraudine Windchasers in Desolace. They do a Thunderstorm attack, and then die.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77556,
@@ -1251,7 +1227,7 @@ NS.RegisterNamedMob(41443, {
 -- === END: 41443 ===
 
 -- === ENTRY: 11562 ===
--- generated: 2818975f2051
+-- generated: 567b459b43bc
 NS.RegisterNamedMob(11562, {
     name = "Drysnap Crawler",
     subtitle = "Makrura · Drysnap",
@@ -1265,7 +1241,6 @@ NS.RegisterNamedMob(11562, {
         { "Location", "Desolace" },
     },
     summary = [=[Drysnap Crawler can be found in near the coastline of Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12544,
@@ -1334,7 +1309,7 @@ NS.RegisterNamedMob(4661, {
 -- === END: 4661 ===
 
 -- === ENTRY: 4692 ===
--- generated: 913c13e852b6
+-- generated: 96efcf210235
 NS.RegisterNamedMob(4692, {
     name = "Dread Swoop",
     subtitle = "Vulture",
@@ -1348,7 +1323,6 @@ NS.RegisterNamedMob(4692, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Swoops are vultures found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77522,
@@ -1366,7 +1340,7 @@ NS.RegisterNamedMob(4692, {
 -- === END: 4692 ===
 
 -- === ENTRY: 4646 ===
--- generated: 91bdacfcce4b
+-- generated: 311304b4f5df
 NS.RegisterNamedMob(4646, {
     name = "Gelkis Outrunner",
     subtitle = "Centaur · Gelkis Clan Centaur",
@@ -1380,7 +1354,6 @@ NS.RegisterNamedMob(4646, {
         { "Location", "Desolace" },
     },
     summary = [=[Gelkis Outrunners are centaur found at the Gelkis Village in southern Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 66060,
@@ -1410,7 +1383,7 @@ NS.RegisterNamedMob(4646, {
 -- === END: 4646 ===
 
 -- === ENTRY: 4652 ===
--- generated: d943bccb097f
+-- generated: ede3d4ec3ca9
 NS.RegisterNamedMob(4652, {
     name = "Gelkis Mauler",
     subtitle = "Centaur · Gelkis Clan Centaur",
@@ -1424,7 +1397,6 @@ NS.RegisterNamedMob(4652, {
         { "Location", "Desolace" },
     },
     summary = [=[Gelkis Maulers are centaur found at the Gelkis Village in southern Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -1449,7 +1421,7 @@ NS.RegisterNamedMob(4652, {
 -- === END: 4652 ===
 
 -- === ENTRY: 4648 ===
--- generated: c50bba9f7671
+-- generated: 46dd6c9c2aa2
 NS.RegisterNamedMob(4648, {
     name = "Gelkis Stamper",
     subtitle = "Centaur · Gelkis Clan Centaur",
@@ -1463,7 +1435,6 @@ NS.RegisterNamedMob(4648, {
         { "Location", "Desolace" },
     },
     summary = [=[Gelkis Stampers are centaur found at the Gelkis Village in southern Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5568,
@@ -1550,7 +1521,7 @@ NS.RegisterNamedMob(4701, {
 -- === END: 4701 ===
 
 -- === ENTRY: 4647 ===
--- generated: e4d0b9c15d53
+-- generated: 3eececcc840c
 NS.RegisterNamedMob(4647, {
     name = "Gelkis Scout",
     subtitle = "Centaur · Gelkis Clan Centaur",
@@ -1564,7 +1535,6 @@ NS.RegisterNamedMob(4647, {
         { "Location", "Desolace" },
     },
     summary = [=[Gelkis Scouts are centaur found at the Gelkis Village in southern Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -1589,7 +1559,7 @@ NS.RegisterNamedMob(4647, {
 -- === END: 4647 ===
 
 -- === ENTRY: 4653 ===
--- generated: 0c477428dfe2
+-- generated: 7c9e31d28194
 NS.RegisterNamedMob(4653, {
     name = "Gelkis Marauder",
     subtitle = "Centaur · Gelkis Clan Centaur",
@@ -1603,7 +1573,6 @@ NS.RegisterNamedMob(4653, {
         { "Location", "Desolace" },
     },
     summary = [=[Gelkis Marauders are centaur found at the Gelkis Village in southern Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7366,
@@ -1633,7 +1602,7 @@ NS.RegisterNamedMob(4653, {
 -- === END: 4653 ===
 
 -- === ENTRY: 36094 ===
--- generated: 6947a463c5ea
+-- generated: a87ca071e617
 NS.RegisterNamedMob(36094, {
     name = "Enraged Kodo",
     subtitle = "Kodo",
@@ -1647,7 +1616,6 @@ NS.RegisterNamedMob(36094, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Kodo are kodo located in the Cenarion Wildlands in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18501,
@@ -1674,7 +1642,7 @@ NS.RegisterNamedMob(36094, {
 -- === END: 36094 ===
 
 -- === ENTRY: 11563 ===
--- generated: 6bca0793182b
+-- generated: 0e28d630409b
 NS.RegisterNamedMob(11563, {
     name = "Drysnap Pincer",
     subtitle = "Makrura · Drysnap",
@@ -1688,7 +1656,6 @@ NS.RegisterNamedMob(11563, {
         { "Location", "Desolace" },
     },
     summary = [=[Drysnap Pincer can be found in near the coastline of Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13443,
@@ -1713,7 +1680,7 @@ NS.RegisterNamedMob(11563, {
 -- === END: 11563 ===
 
 -- === ENTRY: 4727 ===
--- generated: 7634559aeda5
+-- generated: 28c970082db5
 NS.RegisterNamedMob(4727, {
     name = "Elder Thunder Lizard",
     subtitle = "Thunder lizard",
@@ -1726,7 +1693,6 @@ NS.RegisterNamedMob(4727, {
         { "Location", "Desolace" },
     },
     summary = [=[Elder Thunder Lizards are old Thunder lizards that roam the plains of Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lizard Bolt",
@@ -1758,7 +1724,7 @@ NS.RegisterNamedMob(12347, {
 -- === END: 12347 ===
 
 -- === ENTRY: 4651 ===
--- generated: 2fb8fd82bcbb
+-- generated: f75954a5bb9d
 NS.RegisterNamedMob(4651, {
     name = "Gelkis Earthcaller",
     subtitle = "Centaur · Gelkis Clan Centaur",
@@ -1772,7 +1738,6 @@ NS.RegisterNamedMob(4651, {
         { "Location", "Desolace" },
     },
     summary = [=[Gelkis Earthcallers are centaur found at the Gelkis Village in southern Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20815,
@@ -1802,7 +1767,7 @@ NS.RegisterNamedMob(4651, {
 -- === END: 4651 ===
 
 -- === ENTRY: 4694 ===
--- generated: 6855486d142e
+-- generated: 4821187894c6
 NS.RegisterNamedMob(4694, {
     name = "Dread Ripper",
     subtitle = "Vulture",
@@ -1816,7 +1781,6 @@ NS.RegisterNamedMob(4694, {
         { "Status", "Killable" },
     },
     summary = [=[Dread Rippers are vultures found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3147,
@@ -1830,7 +1794,7 @@ NS.RegisterNamedMob(4694, {
 -- === END: 4694 ===
 
 -- === ENTRY: 4670 ===
--- generated: 7701fabd9c6f
+-- generated: a4757b2dcd97
 NS.RegisterNamedMob(4670, {
     name = "Hatefury Rogue",
     subtitle = "Satyr · Hatefury",
@@ -1845,7 +1809,6 @@ NS.RegisterNamedMob(4670, {
         { "Status", "Killable" },
     },
     summary = [=[Hatefury Rogues can be found at Sargeron in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77806,
@@ -1891,7 +1854,7 @@ NS.RegisterNamedMob(4729, {
 -- === END: 4729 ===
 
 -- === ENTRY: 11687 ===
--- generated: ce3d8beae430
+-- generated: ab5a89620c8f
 NS.RegisterNamedMob(11687, {
     name = "Ghostly Marauder",
     subtitle = "Centaur",
@@ -1905,7 +1868,6 @@ NS.RegisterNamedMob(11687, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostly Marauders are undead centaurs located in the tunnels outside Maraudon in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -1919,7 +1881,7 @@ NS.RegisterNamedMob(11687, {
 -- === END: 11687 ===
 
 -- === ENTRY: 4675 ===
--- generated: 306232ad90a5
+-- generated: bd0d20a5c3fa
 NS.RegisterNamedMob(4675, {
     name = "Hatefury Hellcaller",
     subtitle = "Satyr · Hatefury",
@@ -1934,7 +1896,6 @@ NS.RegisterNamedMob(4675, {
         { "Status", "Killable" },
     },
     summary = [=[Hatefury Hellcallers can be found at Sargeron in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77425,
@@ -1965,7 +1926,7 @@ NS.RegisterNamedMob(4675, {
 -- === END: 4675 ===
 
 -- === ENTRY: 26178 ===
--- generated: 595548a32574
+-- generated: 53b15678368a
 NS.RegisterNamedMob(26178, {
     name = "Hailstone Lieutenant",
     subtitle = "Water elemental",
@@ -1981,7 +1942,6 @@ NS.RegisterNamedMob(26178, {
     summary = [=[
         The Hailstone Lieutenant is a summoned water elemental in Desolace. He can be summoned by touching an Ice Stone as part of the Midsummer Fire Festival. As a water elemental, it is intrinsically immune to spells in the frost school.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5276,
@@ -2004,7 +1964,7 @@ NS.RegisterNamedMob(26178, {
 -- === END: 26178 ===
 
 -- === ENTRY: 4674 ===
--- generated: 605aff0846a2
+-- generated: 8e43b09d4f08
 NS.RegisterNamedMob(4674, {
     name = "Hatefury Shadowstalker",
     subtitle = "Satyr · Hatefury",
@@ -2019,7 +1979,6 @@ NS.RegisterNamedMob(4674, {
         { "Status", "Killable" },
     },
     summary = [=[Hatefury Shadowstalkers can be found at Sargeron in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77471,
@@ -2042,7 +2001,7 @@ NS.RegisterNamedMob(4674, {
 -- === END: 4674 ===
 
 -- === ENTRY: 14227 ===
--- generated: 5e9937376fec
+-- generated: 5b9d7cd887c6
 NS.RegisterNamedMob(14227, {
     name = "Hissperak",
     subtitle = "Basilisk",
@@ -2056,7 +2015,6 @@ NS.RegisterNamedMob(14227, {
         { "Status", "Killable" },
     },
     summary = [=[Hissperak is a rare basilisk found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77503,
@@ -2074,7 +2032,7 @@ NS.RegisterNamedMob(14227, {
 -- === END: 14227 ===
 
 -- === ENTRY: 11686 ===
--- generated: 71666c7c5567
+-- generated: 1cf09ef1b129
 NS.RegisterNamedMob(11686, {
     name = "Ghostly Raider",
     subtitle = "Centaur",
@@ -2088,7 +2046,6 @@ NS.RegisterNamedMob(11686, {
         { "Status", "Killable" },
     },
     summary = [=[Ghostly Raiders are undead centaur found in the tunnels outside Maraudon in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17174,
@@ -2112,7 +2069,7 @@ NS.RegisterNamedMob(11686, {
 -- === END: 11686 ===
 
 -- === ENTRY: 4649 ===
--- generated: 0972b82c4bbb
+-- generated: f283e5b1440f
 NS.RegisterNamedMob(4649, {
     name = "Gelkis Windchaser",
     subtitle = "Centaur · Gelkis Clan Centaur",
@@ -2126,7 +2083,6 @@ NS.RegisterNamedMob(4649, {
         { "Location", "Desolace" },
     },
     summary = [=[Gelkis Windchasers are centaur found at the Gelkis Village in southern Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 959,
@@ -2156,7 +2112,7 @@ NS.RegisterNamedMob(4649, {
 -- === END: 4649 ===
 
 -- === ENTRY: 36183 ===
--- generated: 1d494e56a410
+-- generated: c5b77b865c1b
 NS.RegisterNamedMob(36183, {
     name = "Jorreth",
     subtitle = "Centaur · Gelkis clan",
@@ -2171,7 +2127,6 @@ NS.RegisterNamedMob(36183, {
         { "Status", "Killable" },
     },
     summary = [=[Jorreth is a centaur located at the Gelkis Village in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77522,
@@ -2189,7 +2144,7 @@ NS.RegisterNamedMob(36183, {
 -- === END: 36183 ===
 
 -- === ENTRY: 26166 ===
--- generated: 4cb4302dc8ea
+-- generated: db205682a6a1
 NS.RegisterNamedMob(26166, {
     name = "Heretic Crystal Guard",
     subtitle = "Naga · Skar'this",
@@ -2206,7 +2161,6 @@ NS.RegisterNamedMob(26166, {
     summary = [=[
         Heretic Crystal Guards are naga located in Ethel Rethor in Desolace during the Midsummer Fire Festival.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9080,
@@ -2242,7 +2196,7 @@ NS.RegisterNamedMob(26166, {
 -- === END: 26166 ===
 
 -- === ENTRY: 4672 ===
--- generated: 5e1a98804fd0
+-- generated: 89503a6d0a34
 NS.RegisterNamedMob(4672, {
     name = "Hatefury Felsworn",
     subtitle = "Satyr · Hatefury",
@@ -2257,7 +2211,6 @@ NS.RegisterNamedMob(4672, {
         { "Status", "Killable" },
     },
     summary = [=[Hatefury Felsworn are satyr found at Sargeron in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77469,
@@ -2283,7 +2236,7 @@ NS.RegisterNamedMob(4672, {
 -- === END: 4672 ===
 
 -- === ENTRY: 14228 ===
--- generated: e21b09d3a4c9
+-- generated: 53aaa83aa895
 NS.RegisterNamedMob(14228, {
     name = "Giggler",
     subtitle = "Hyena",
@@ -2297,7 +2250,6 @@ NS.RegisterNamedMob(14228, {
         { "Status", "Killable" },
     },
     summary = [=[Giggler is a rare hyena found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3150,
@@ -2317,7 +2269,7 @@ NS.RegisterNamedMob(14228, {
 -- === END: 14228 ===
 
 -- === ENTRY: 5771 ===
--- generated: 30f57b0c53ed
+-- generated: 7f44c1ec0b2e
 NS.RegisterNamedMob(5771, {
     name = "Jugkar Grim'rod",
     subtitle = "Orc · Burning Blade clan",
@@ -2337,7 +2289,6 @@ NS.RegisterNamedMob(5771, {
 
         Maurin Bonesplitter and Takata Steelblade agree that Jugkar should be killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12741,
@@ -2369,7 +2320,7 @@ NS.RegisterNamedMob(5771, {
 -- === END: 5771 ===
 
 -- === ENTRY: 4728 ===
--- generated: 55a28638b4ff
+-- generated: 41102f2b11fb
 NS.RegisterNamedMob(4728, {
     name = "Gritjaw Basilisk",
     subtitle = "Basilisk",
@@ -2383,7 +2334,6 @@ NS.RegisterNamedMob(4728, {
         { "Status", "Killable" },
     },
     summary = [=[Gritjaw Basilisks are basilisks found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77503,
@@ -2401,7 +2351,7 @@ NS.RegisterNamedMob(4728, {
 -- === END: 4728 ===
 
 -- === ENTRY: 4673 ===
--- generated: 020d836de062
+-- generated: 7a2890d779a9
 NS.RegisterNamedMob(4673, {
     name = "Hatefury Betrayer",
     subtitle = "Satyr · Hatefury",
@@ -2416,7 +2366,6 @@ NS.RegisterNamedMob(4673, {
         { "Status", "Killable" },
     },
     summary = [=[Hatefury Betrayers can be found at Sargeron in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2447,7 +2396,7 @@ NS.RegisterNamedMob(4673, {
 -- === END: 4673 ===
 
 -- === ENTRY: 4671 ===
--- generated: 2656aece90f2
+-- generated: 6a2e61ff73d3
 NS.RegisterNamedMob(4671, {
     name = "Hatefury Trickster",
     subtitle = "Satyr · Hatefury",
@@ -2462,7 +2411,6 @@ NS.RegisterNamedMob(4671, {
         { "Status", "Killable" },
     },
     summary = [=[Hatefury Tricksters can be found at Sargeron in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77457,
@@ -2528,7 +2476,7 @@ NS.RegisterNamedMob(41336, {
 -- === END: 41336 ===
 
 -- === ENTRY: 14225 ===
--- generated: 0222efa669f1
+-- generated: bd98de8acd50
 NS.RegisterNamedMob(14225, {
     name = "Prince Kellen",
     subtitle = "Satyr · Hatefury, Burning Legion",
@@ -2547,7 +2495,6 @@ NS.RegisterNamedMob(14225, {
 
         He is known to be a very easy kill for a low level 30s person.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -2574,7 +2521,7 @@ NS.RegisterNamedMob(14225, {
 -- === END: 14225 ===
 
 -- === ENTRY: 14226 ===
--- generated: cde453ac723c
+-- generated: bdd5bb9b7f4d
 NS.RegisterNamedMob(14226, {
     name = "Kaskk",
     subtitle = "Felguard · Burning Legion",
@@ -2589,7 +2536,6 @@ NS.RegisterNamedMob(14226, {
         { "Status", "Killable" },
     },
     summary = [=[Kaskk is a rare felguard found at Mannoroc Coven in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22859,
@@ -2613,7 +2559,7 @@ NS.RegisterNamedMob(14226, {
 -- === END: 14226 ===
 
 -- === ENTRY: 4656 ===
--- generated: 08ad1f3d0257
+-- generated: 2500648c549a
 NS.RegisterNamedMob(4656, {
     name = "Maraudine Mauler",
     subtitle = "Centaur · Maraudine Clan Centaur",
@@ -2628,7 +2574,6 @@ NS.RegisterNamedMob(4656, {
         { "Status", "Killable" },
     },
     summary = [=[Maraudine Maulers are centaur found in the Valley of Spears in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -2662,7 +2607,7 @@ NS.RegisterNamedMob(4656, {
 -- === END: 4656 ===
 
 -- === ENTRY: 4644 ===
--- generated: 473b1d9fc821
+-- generated: 0a4909d55bf6
 NS.RegisterNamedMob(4644, {
     name = "Magram Marauder",
     subtitle = "Centaur · Magram Clan Centaur",
@@ -2676,7 +2621,6 @@ NS.RegisterNamedMob(4644, {
         { "Location", "Desolace" },
     },
     summary = [=[Magram Marauders are centaur found at the Magram Village in southeast Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7366,
@@ -2728,7 +2672,7 @@ NS.RegisterNamedMob(11521, {
 -- === END: 11521 ===
 
 -- === ENTRY: 36134 ===
--- generated: 8a466223a39f
+-- generated: 6846320ffabd
 NS.RegisterNamedMob(36134, {
     name = "Magram Warden",
     subtitle = "Centaur · Magram clan",
@@ -2745,7 +2689,6 @@ NS.RegisterNamedMob(36134, {
     summary = [=[
         The Magram Warden is a centaur who guards a pen full of Kolkar Prisoners south of Magram Territory in Desolace. Aggroing him automatically aggros two nearby Magram Wranglers as well. When the Warden is killed, the Kolkar Prisoners immediately run away to freedom.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7165,
@@ -2775,7 +2718,7 @@ NS.RegisterNamedMob(36134, {
 -- === END: 36134 ===
 
 -- === ENTRY: 11685 ===
--- generated: 77cb84b0c252
+-- generated: afa7b920a8f8
 NS.RegisterNamedMob(11685, {
     name = "Maraudine Priest",
     subtitle = "Centaur · Maraudine clan",
@@ -2790,7 +2733,6 @@ NS.RegisterNamedMob(11685, {
         { "Status", "Killable" },
     },
     summary = [=[Maraudine Priests are centaurs found in the tunnels outside Maraudon in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16568,
@@ -2809,7 +2751,7 @@ NS.RegisterNamedMob(11685, {
 -- === END: 11685 ===
 
 -- === ENTRY: 11560 ===
--- generated: 00c6bc6fc1e1
+-- generated: b2c52ab105b5
 NS.RegisterNamedMob(11560, {
     name = "Magrami Spectre",
     subtitle = "Centaur · Magram clan",
@@ -2826,7 +2768,6 @@ NS.RegisterNamedMob(11560, {
     summary = [=[
         Magrami Spectres are centaur ghosts that spawn after placing the Crate of Ghost Magnets in Desolace's Valley of Bones during Ghost-o-plasm Round Up. They are initially and walk toward the magnet, but turn after a few seconds within 5 yards of the magnet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12531,
@@ -2861,7 +2802,7 @@ NS.RegisterNamedMob(11560, {
 -- === END: 11560 ===
 
 -- === ENTRY: 4681 ===
--- generated: cf30932ef8fc
+-- generated: 411519306e74
 NS.RegisterNamedMob(4681, {
     name = "Mage Hunter",
     subtitle = "Felhound · Burning Legion",
@@ -2876,7 +2817,6 @@ NS.RegisterNamedMob(4681, {
         { "Status", "Killable" },
     },
     summary = [=[Mage Hunters are felhounds located in the Mannoroc Coven in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3429,
@@ -2898,7 +2838,7 @@ NS.RegisterNamedMob(4681, {
 -- === END: 4681 ===
 
 -- === ENTRY: 36144 ===
--- generated: 7f3b9169a7bc
+-- generated: b51bcd550768
 NS.RegisterNamedMob(36144, {
     name = "Kolkar Centaur",
     subtitle = "Centaur · Kolkar clan",
@@ -2917,7 +2857,6 @@ NS.RegisterNamedMob(36144, {
 
         Other hostile Kolkar Centaur appear outside Maraudon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 68385,
@@ -2949,7 +2888,7 @@ NS.RegisterNamedMob(36144, {
 -- === END: 36144 ===
 
 -- === ENTRY: 36159 ===
--- generated: 58fed7ac98f1
+-- generated: 56fefc0b6e55
 NS.RegisterNamedMob(36159, {
     name = "Magram Defender",
     subtitle = "Centaur · Magram clan",
@@ -2965,7 +2904,6 @@ NS.RegisterNamedMob(36159, {
     summary = [=[
         Magram Defenders are centaur who rapidly spawn to attack the Spear of the Kolkar Khan in Desolace's Magram Territory during Delicate Negotiations. The player needs to hold them off with the help of the Kolkar Warmongers to keep the spear from being destroyed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7366,
@@ -2984,7 +2922,7 @@ NS.RegisterNamedMob(36159, {
 -- === END: 36159 ===
 
 -- === ENTRY: 4642 ===
--- generated: 6b7512a35378
+-- generated: 2a9cc7dee65e
 NS.RegisterNamedMob(4642, {
     name = "Magram Stormer",
     subtitle = "Centaur · Magram Clan Centaur",
@@ -2998,7 +2936,6 @@ NS.RegisterNamedMob(4642, {
         { "Location", "Desolace" },
     },
     summary = [=[Magram Stormers are centaur found at the Magram Village in southeast Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6535,
@@ -3032,7 +2969,7 @@ NS.RegisterNamedMob(4642, {
 -- === END: 4642 ===
 
 -- === ENTRY: 35591 ===
--- generated: 75e3b15983a5
+-- generated: 95edeccd2c0f
 NS.RegisterNamedMob(35591, {
     name = "Lesser Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -3048,7 +2985,6 @@ NS.RegisterNamedMob(35591, {
         { "Status", "Killable" },
     },
     summary = [=[Lesser Infernals are infernals found in Mannoroc Coven in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2601,
@@ -3076,7 +3012,7 @@ NS.RegisterNamedMob(35591, {
 -- === END: 35591 ===
 
 -- === ENTRY: 4641 ===
--- generated: b77255aeaa63
+-- generated: 04b83f133eda
 NS.RegisterNamedMob(4641, {
     name = "Magram Windchaser",
     subtitle = "Centaur · Magram Clan Centaur",
@@ -3092,7 +3028,6 @@ NS.RegisterNamedMob(4641, {
     summary = [=[
         Magram Windchasers are centaur found at the Magram Territory in eastern Desolace. Dead ones are found in Shok'Thokar, slain by the Burning Blade. Prior to the Cataclysm, they were found at the Magram Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77160,
@@ -3132,7 +3067,7 @@ NS.RegisterNamedMob(4641, {
 -- === END: 4641 ===
 
 -- === ENTRY: 4645 ===
--- generated: 5bcc1cdccc47
+-- generated: a7abd01028d8
 NS.RegisterNamedMob(4645, {
     name = "Magram Mauler",
     subtitle = "Centaur · Magram Clan Centaur",
@@ -3148,7 +3083,6 @@ NS.RegisterNamedMob(4645, {
     summary = [=[
         Magram Maulers are centaur found at the Magram Territory in eastern Desolace. Dead ones are found in Shok'Thokar, slain by the Burning Blade. Prior to the Cataclysm, they were found at the Magram Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,
@@ -3173,7 +3107,7 @@ NS.RegisterNamedMob(4645, {
 -- === END: 4645 ===
 
 -- === ENTRY: 4638 ===
--- generated: 0a4dda79054d
+-- generated: 81efa872e82c
 NS.RegisterNamedMob(4638, {
     name = "Magram Scout",
     subtitle = "Centaur · Magram Clan Centaur",
@@ -3189,7 +3123,6 @@ NS.RegisterNamedMob(4638, {
     summary = [=[
         Magram Scouts are centaur found in Magram Territory in southeast Desolace. Dead ones are found in Shok'Thokar, slain by the Burning Blade. Before the Cataclysm, they were found at the Magram Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83540,
@@ -3226,7 +3159,7 @@ NS.RegisterNamedMob(4638, {
 -- === END: 4638 ===
 
 -- === ENTRY: 4659 ===
--- generated: 2be5d9c7a389
+-- generated: 308074c3b638
 NS.RegisterNamedMob(4659, {
     name = "Maraudine Marauder",
     subtitle = "Centaur · Maraudine Clan Centaur",
@@ -3240,7 +3173,6 @@ NS.RegisterNamedMob(4659, {
         { "Location", "Desolace" },
     },
     summary = [=[Maraudine Marauders are found in the Valley of Spears]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7366,
@@ -3266,7 +3198,7 @@ NS.RegisterNamedMob(4659, {
 -- === END: 4659 ===
 
 -- === ENTRY: 4640 ===
--- generated: a867f6d44681
+-- generated: 9a28e474490f
 NS.RegisterNamedMob(4640, {
     name = "Magram Wrangler",
     subtitle = "Centaur · Magram Clan Centaur",
@@ -3280,7 +3212,6 @@ NS.RegisterNamedMob(4640, {
         { "Location", "Desolace" },
     },
     summary = [=[Magram Wranglers are centaur found at the Magram Village in southeast Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -3305,7 +3236,7 @@ NS.RegisterNamedMob(4640, {
 -- === END: 4640 ===
 
 -- === ENTRY: 35632 ===
--- generated: a0895b678de5
+-- generated: 5ae6183e29f6
 NS.RegisterNamedMob(35632, {
     name = "Kohor",
     subtitle = "Orc · Burning Blade",
@@ -3324,7 +3255,6 @@ NS.RegisterNamedMob(35632, {
 
         In his dying breath, he mentioned that the Burning Blade had a way to summon a powerful demon that would bring about their victory.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9657,
@@ -3356,7 +3286,7 @@ NS.RegisterNamedMob(35632, {
 -- === END: 35632 ===
 
 -- === ENTRY: 4658 ===
--- generated: d0214ca138eb
+-- generated: 50ecb757b1db
 NS.RegisterNamedMob(4658, {
     name = "Maraudine Stormer",
     subtitle = "Centaur · Maraudine Clan Centaur",
@@ -3370,7 +3300,6 @@ NS.RegisterNamedMob(4658, {
         { "Location", "Desolace" },
     },
     summary = [=[Maraudine Stormers are centaur found in the Valley of Spears in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6535,
@@ -3423,7 +3352,7 @@ NS.RegisterNamedMob(4658, {
 -- === END: 4658 ===
 
 -- === ENTRY: 4726 ===
--- generated: 8d255a98fc5a
+-- generated: c57259380223
 NS.RegisterNamedMob(4726, {
     name = "Raging Thunder Lizard",
     subtitle = "Thunder lizard",
@@ -3437,7 +3366,6 @@ NS.RegisterNamedMob(4726, {
         { "Status", "Killable" },
     },
     summary = [=[Raging Thunder Lizards are thunder lizards found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -3456,7 +3384,7 @@ NS.RegisterNamedMob(4726, {
 -- === END: 4726 ===
 
 -- === ENTRY: 4654 ===
--- generated: fcd911517f7c
+-- generated: dd912f7133d1
 NS.RegisterNamedMob(4654, {
     name = "Maraudine Scout",
     subtitle = "Centaur · Maraudine Clan Centaur",
@@ -3471,7 +3399,6 @@ NS.RegisterNamedMob(4654, {
         { "Status", "Killable" },
     },
     summary = [=[Maraudine Scouts are centaur found in the Valley of Spears in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -3492,7 +3419,7 @@ NS.RegisterNamedMob(4654, {
 -- === END: 4654 ===
 
 -- === ENTRY: 35409 ===
--- generated: 9eaad23895d1
+-- generated: 26a41c65816b
 NS.RegisterNamedMob(35409, {
     name = "Revitalized Basilisk",
     subtitle = "Basilisk",
@@ -3506,7 +3433,6 @@ NS.RegisterNamedMob(35409, {
         { "Status", "Killable" },
     },
     summary = [=[Revitalized Basilisks are basilisks located in Cenarion Wildlands in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77593,
@@ -3529,7 +3455,7 @@ NS.RegisterNamedMob(35409, {
 -- === END: 35409 ===
 
 -- === ENTRY: 13718 ===
--- generated: d1b7160bffd3
+-- generated: dd7a6ccd96bf
 NS.RegisterNamedMob(13718, {
     name = "The Nameless Prophet",
     subtitle = "Centaur",
@@ -3547,7 +3473,6 @@ NS.RegisterNamedMob(13718, {
 
         The Prophet is the highest of any tribe in spiritual matters and is one of the oldest of any tribe. He is powerful, and communicates with the spirits of centaur ancestors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16098,
@@ -3577,7 +3502,7 @@ NS.RegisterNamedMob(13718, {
 -- === END: 13718 ===
 
 -- === ENTRY: 36181 ===
--- generated: 4a3f9dff6a89
+-- generated: 8561fdbe5150
 NS.RegisterNamedMob(36181, {
     name = "Rhoho",
     subtitle = "Centaur · Gelkis clan",
@@ -3592,7 +3517,6 @@ NS.RegisterNamedMob(36181, {
         { "Status", "Killable" },
     },
     summary = [=[Rhoho is a centaur located at the Gelkis Village in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77558,
@@ -3612,7 +3536,7 @@ NS.RegisterNamedMob(36181, {
 -- === END: 36181 ===
 
 -- === ENTRY: 4657 ===
--- generated: 8cb019c7ed9c
+-- generated: 4284f0a37ca3
 NS.RegisterNamedMob(4657, {
     name = "Maraudine Windchaser",
     subtitle = "Centaur · Maraudine Clan Centaur",
@@ -3627,7 +3551,6 @@ NS.RegisterNamedMob(4657, {
         { "Status", "Killable" },
     },
     summary = [=[Maraudine Stormers are centaur found in the Valley of Spears in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77160,
@@ -3670,7 +3593,7 @@ NS.RegisterNamedMob(4657, {
 -- === END: 4657 ===
 
 -- === ENTRY: 35434 ===
--- generated: 5195e8d3c059
+-- generated: bcfa9d05fde0
 NS.RegisterNamedMob(35434, {
     name = "Recovering Kodo",
     subtitle = "Kodo",
@@ -3684,7 +3607,6 @@ NS.RegisterNamedMob(35434, {
         { "Status", "Killable" },
     },
     summary = [=[Recovering Kodo are kodo located in Cenarion Wildlands in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5568,
@@ -3698,7 +3620,7 @@ NS.RegisterNamedMob(35434, {
 -- === END: 35434 ===
 
 -- === ENTRY: 4679 ===
--- generated: a3b49d2553ae
+-- generated: c1d5aaa23b61
 NS.RegisterNamedMob(4679, {
     name = "Nether Maiden",
     subtitle = "Sayaad · Burning Legion",
@@ -3713,7 +3635,6 @@ NS.RegisterNamedMob(4679, {
         { "Status", "Killable" },
     },
     summary = [=[Nether Maidens are sayaad located in Mannoroc Coven in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 78026,
@@ -3740,7 +3661,7 @@ NS.RegisterNamedMob(4679, {
 -- === END: 4679 ===
 
 -- === ENTRY: 4655 ===
--- generated: 3a7772080e38
+-- generated: 6093eef42782
 NS.RegisterNamedMob(4655, {
     name = "Maraudine Wrangler",
     subtitle = "Centaur · Maraudine Clan Centaur",
@@ -3755,7 +3676,6 @@ NS.RegisterNamedMob(4655, {
         { "Status", "Killable" },
     },
     summary = [=[Maraudine Wranglers are centaur found in the Valley of Spears in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8379,
@@ -3815,7 +3735,7 @@ NS.RegisterNamedMob(35506, {
 -- === END: 35506 ===
 
 -- === ENTRY: 4690 ===
--- generated: 2a45b2ecbd14
+-- generated: 03d2e2f727fd
 NS.RegisterNamedMob(4690, {
     name = "Rabid Bonepaw",
     subtitle = "Hyena",
@@ -3829,7 +3749,6 @@ NS.RegisterNamedMob(4690, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Bonepaws are hyenas found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3150,
@@ -3899,7 +3818,7 @@ NS.RegisterNamedMob(35510, {
 -- === END: 35510 ===
 
 -- === ENTRY: 35412 ===
--- generated: 55db0126d527
+-- generated: e63c9e3c6a5f
 NS.RegisterNamedMob(35412, {
     name = "Rejuvenated Thunder Lizard",
     subtitle = "Thunder lizard",
@@ -3912,7 +3831,6 @@ NS.RegisterNamedMob(35412, {
         { "Location", "Cenarion Wildlands, Desolace" },
     },
     summary = [=[Rejuvenated Thunder Lizards are thunder lizards found in Cenarion Wildlands of Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77593,
@@ -3936,7 +3854,7 @@ NS.RegisterNamedMob(35412, {
 -- === END: 35412 ===
 
 -- === ENTRY: 11559 ===
--- generated: c95668e92521
+-- generated: 82ca1d10654b
 NS.RegisterNamedMob(11559, {
     name = "Outcast Necromancer",
     subtitle = "Centaur",
@@ -3952,7 +3870,6 @@ NS.RegisterNamedMob(11559, {
     summary = [=[
         Outcast Necromancers are centaur located in the Valley of Bones in Desolace. They can summon Undead Ravagers in battle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 20298,
@@ -3979,7 +3896,7 @@ NS.RegisterNamedMob(11559, {
 -- === END: 11559 ===
 
 -- === ENTRY: 4714 ===
--- generated: 1f1d7194b662
+-- generated: 497334826196
 NS.RegisterNamedMob(4714, {
     name = "Slitherblade Myrmidon",
     subtitle = "Naga · Slitherblade",
@@ -3996,7 +3913,6 @@ NS.RegisterNamedMob(4714, {
     summary = [=[
         Slitherblade Myrmidons are naga located at Ethel Rethor, Sar'theris Strand, and Ranazjar Isle in Desolace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7947,
@@ -4022,7 +3938,7 @@ NS.RegisterNamedMob(4714, {
 -- === END: 4714 ===
 
 -- === ENTRY: 36047 ===
--- generated: 079c3584f408
+-- generated: a2777777baa5
 NS.RegisterNamedMob(36047, {
     name = "Shadowprey Orca",
     subtitle = "Orca",
@@ -4038,7 +3954,6 @@ NS.RegisterNamedMob(36047, {
     summary = [=[
         Shadowprey Orcas are orcas found in the waters near Shadowprey Village in Desolace. They can be seen from the shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50169,
@@ -4072,7 +3987,7 @@ NS.RegisterNamedMob(36068, {
 -- === END: 36068 ===
 
 -- === ENTRY: 36182 ===
--- generated: 4b9d2457ff5b
+-- generated: 6eb0443af7a5
 NS.RegisterNamedMob(36182, {
     name = "Sherik",
     subtitle = "Centaur · Gelkis clan",
@@ -4087,7 +4002,6 @@ NS.RegisterNamedMob(36182, {
         { "Status", "Killable" },
     },
     summary = [=[Sherik is a centaur located at the Gelkis Village in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77993,
@@ -4105,7 +4019,7 @@ NS.RegisterNamedMob(36182, {
 -- === END: 36182 ===
 
 -- === ENTRY: 4718 ===
--- generated: 71f69d68a683
+-- generated: a47eb6801364
 NS.RegisterNamedMob(4718, {
     name = "Slitherblade Oracle",
     subtitle = "Naga · Slitherblade",
@@ -4120,7 +4034,6 @@ NS.RegisterNamedMob(4718, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Oracles are naga found at the Slitherblade Shore in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5605,
@@ -4149,7 +4062,7 @@ NS.RegisterNamedMob(4718, {
 -- === END: 4718 ===
 
 -- === ENTRY: 4715 ===
--- generated: 6c0941b22d93
+-- generated: 4688059c359d
 NS.RegisterNamedMob(4715, {
     name = "Slitherblade Razortail",
     subtitle = "Naga · Slitherblade",
@@ -4164,7 +4077,6 @@ NS.RegisterNamedMob(4715, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Razortails are naga located at Ethel Rethor and Sar'theris Strand in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Localized Toxin",
@@ -4185,7 +4097,7 @@ NS.RegisterNamedMob(4715, {
 -- === END: 4715 ===
 
 -- === ENTRY: 11788 ===
--- generated: 16f4d5f5a080
+-- generated: 2a7c58e862c2
 NS.RegisterNamedMob(11788, {
     name = "Rock Worm",
     subtitle = "Rock borer",
@@ -4199,7 +4111,6 @@ NS.RegisterNamedMob(11788, {
         { "Status", "Killable" },
     },
     summary = [=[Rock Worms are rock borers located in the upper Wicked Tunnels in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44477,
@@ -4233,7 +4144,7 @@ NS.RegisterNamedMob(90, {
 -- === END: 90 ===
 
 -- === ENTRY: 35842 ===
--- generated: 5034acc6bdb7
+-- generated: db61bbfce5bd
 NS.RegisterNamedMob(35842, {
     name = "Servant of Neptulon (Desolace)",
     subtitle = "Water elemental",
@@ -4247,7 +4158,6 @@ NS.RegisterNamedMob(35842, {
         { "Status", "Killable" },
     },
     summary = [=[Servants of Neptulon are water elementals located in Slitherblade Shore in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79571,
@@ -4280,7 +4190,7 @@ NS.RegisterNamedMob(35842, {
 -- === END: 35842 ===
 
 -- === ENTRY: 11777 ===
--- generated: b79e44b7b666
+-- generated: 8553a3453289
 NS.RegisterNamedMob(11777, {
     name = "Shadowshard Rumbler",
     subtitle = "Earth elemental",
@@ -4293,7 +4203,6 @@ NS.RegisterNamedMob(11777, {
         { "Location", "Wicked Tunnels, Desolace" },
     },
     summary = [=[Shadowshard Rumblers are earth elementals located in the upper Wicked Tunnels in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5568,
@@ -4311,7 +4220,7 @@ NS.RegisterNamedMob(11777, {
 -- === END: 11777 ===
 
 -- === ENTRY: 11778 ===
--- generated: a55bf5661352
+-- generated: 83331d434bec
 NS.RegisterNamedMob(11778, {
     name = "Shadowshard Smasher",
     subtitle = "Earth elemental",
@@ -4324,7 +4233,6 @@ NS.RegisterNamedMob(11778, {
         { "Location", "Wicked Tunnels, Desolace" },
     },
     summary = [=[Shadowshard Smashers are earth elementals located in the upper Wicked Tunnels in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10101,
@@ -4347,7 +4255,7 @@ NS.RegisterNamedMob(11778, {
 -- === END: 11778 ===
 
 -- === ENTRY: 4697 ===
--- generated: b8e7d31d2b79
+-- generated: cb6db1dc241f
 NS.RegisterNamedMob(4697, {
     name = "Scorpashi Lasher",
     subtitle = "Scorpid",
@@ -4361,7 +4269,6 @@ NS.RegisterNamedMob(4697, {
         { "Status", "Killable" },
     },
     summary = [=[Scorpashi Lashers are scorpions found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5416,
@@ -4381,7 +4288,7 @@ NS.RegisterNamedMob(4697, {
 -- === END: 4697 ===
 
 -- === ENTRY: 35605 ===
--- generated: 38b3dff0a4c3
+-- generated: 9d1b8803c968
 NS.RegisterNamedMob(35605, {
     name = "Slitherblade Invader",
     subtitle = "Naga · Slitherblade",
@@ -4396,7 +4303,6 @@ NS.RegisterNamedMob(35605, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Invaders are naga located in Slitherblade Shore in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7947,
@@ -4419,7 +4325,7 @@ NS.RegisterNamedMob(35605, {
 -- === END: 35605 ===
 
 -- === ENTRY: 11787 ===
--- generated: 533183399d53
+-- generated: e0d510a63048
 NS.RegisterNamedMob(11787, {
     name = "Rock Borer",
     subtitle = "Rock borer",
@@ -4433,7 +4339,6 @@ NS.RegisterNamedMob(11787, {
         { "Status", "Killable" },
     },
     summary = [=[Rock Borers are rock borers located in the upper Wicked Tunnels in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14120,
@@ -4449,7 +4354,7 @@ NS.RegisterNamedMob(11787, {
 -- === END: 11787 ===
 
 -- === ENTRY: 4696 ===
--- generated: b5916ea04e70
+-- generated: a6f7ab2550fe
 NS.RegisterNamedMob(4696, {
     name = "Scorpashi Snapper",
     subtitle = "Scorpion",
@@ -4463,7 +4368,6 @@ NS.RegisterNamedMob(4696, {
         { "Status", "Killable" },
     },
     summary = [=[Scorpashi Snappers are scorpions found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77517,
@@ -4485,7 +4389,7 @@ NS.RegisterNamedMob(4696, {
 -- === END: 4696 ===
 
 -- === ENTRY: 4699 ===
--- generated: 523ad73dbc27
+-- generated: 22c2e38ce504
 NS.RegisterNamedMob(4699, {
     name = "Scorpashi Venomlash",
     subtitle = "Scorpion",
@@ -4498,7 +4402,6 @@ NS.RegisterNamedMob(4699, {
         { "Location", "Desolace" },
     },
     summary = [=[Scorpashi Venomlashes are scorpions found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5416,
@@ -4518,7 +4421,7 @@ NS.RegisterNamedMob(4699, {
 -- === END: 4699 ===
 
 -- === ENTRY: 4711 ===
--- generated: a3fb4224d578
+-- generated: 57ec12912bb0
 NS.RegisterNamedMob(4711, {
     name = "Slitherblade Naga",
     subtitle = "Naga · Slitherblade",
@@ -4533,7 +4436,6 @@ NS.RegisterNamedMob(4711, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Naga are naga located in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Localized Toxin",
@@ -4580,7 +4482,7 @@ NS.RegisterNamedMob(11576, {
 -- === END: 11576 ===
 
 -- === ENTRY: 35606 ===
--- generated: 3e6ad3aca45c
+-- generated: ad49e5aca193
 NS.RegisterNamedMob(35606, {
     name = "Slitherblade Siren",
     subtitle = "Naga · Slitherblade",
@@ -4595,7 +4497,6 @@ NS.RegisterNamedMob(35606, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Sirens are naga located in Slitherblade Shore in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77921,
@@ -4618,7 +4519,7 @@ NS.RegisterNamedMob(35606, {
 -- === END: 35606 ===
 
 -- === ENTRY: 4712 ===
--- generated: 7a5536b9353e
+-- generated: c85e4af39b69
 NS.RegisterNamedMob(4712, {
     name = "Slitherblade Sorceress",
     subtitle = "Naga · Slitherblade",
@@ -4633,7 +4534,6 @@ NS.RegisterNamedMob(4712, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Sorceresses are naga located in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slitherstrike",
@@ -4678,7 +4578,7 @@ NS.RegisterNamedMob(4689, {
 -- === END: 4689 ===
 
 -- === ENTRY: 11577 ===
--- generated: dd9f735288f8
+-- generated: c81e7139e519
 NS.RegisterNamedMob(11577, {
     name = "Whirlwind Stormwalker",
     subtitle = "Air elemental",
@@ -4694,7 +4594,6 @@ NS.RegisterNamedMob(11577, {
     summary = [=[
         Whirlwind Stormwalkers are air elementals in Desolace. Their presence prevent the Desolace oasis from spreading its plants - a problem Karnum Marshweaver tends to by having adventurers slay the Stormwalkers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11824,
@@ -4767,7 +4666,7 @@ NS.RegisterNamedMob(35453, {
 -- === END: 35453 ===
 
 -- === ENTRY: 11561 ===
--- generated: 4e3bf8da1451
+-- generated: 111af400bbda
 NS.RegisterNamedMob(11561, {
     name = "Undead Ravager",
     subtitle = "Skeleton",
@@ -4784,7 +4683,6 @@ NS.RegisterNamedMob(11561, {
 
         The Outcast Necromancers' ability to summon them calls them Magram Ravager, indicating that they are intended to be undead centaur of the Magram clan, even though they use the normal two-legged skeleton model.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -4806,7 +4704,7 @@ NS.RegisterNamedMob(11561, {
 -- === END: 11561 ===
 
 -- === ENTRY: 4719 ===
--- generated: e2eac24f3be4
+-- generated: f34d1262c427
 NS.RegisterNamedMob(4719, {
     name = "Slitherblade Sea Witch",
     subtitle = "Naga",
@@ -4820,7 +4718,6 @@ NS.RegisterNamedMob(4719, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Sea Witches are naga found in northwestern Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slitherstrike",
@@ -4845,7 +4742,7 @@ NS.RegisterNamedMob(4719, {
 -- === END: 4719 ===
 
 -- === ENTRY: 35750 ===
--- generated: 8b8a2f8cb896
+-- generated: 04911e329bc9
 NS.RegisterNamedMob(35750, {
     name = "Snapjaw Basilisk",
     subtitle = "Basilisk",
@@ -4861,7 +4758,6 @@ NS.RegisterNamedMob(35750, {
     summary = [=[
         Snapjaw Basilisks are basilisks located in Desolace. They may appear after Swoop Eggs have been placed in an empty Swoop Nest during Early Adoption.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77503,
@@ -4875,7 +4771,7 @@ NS.RegisterNamedMob(35750, {
 -- === END: 35750 ===
 
 -- === ENTRY: 4713 ===
--- generated: 155f55cef5b3
+-- generated: 800d9dca1c9a
 NS.RegisterNamedMob(4713, {
     name = "Slitherblade Warrior",
     subtitle = "Naga · Slitherblade",
@@ -4890,7 +4786,6 @@ NS.RegisterNamedMob(4713, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Warriors are naga located in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hamstring",
@@ -4939,7 +4834,7 @@ NS.RegisterNamedMob("succubus_minion", {
 -- === END: succubus_minion ===
 
 -- === ENTRY: 36062 ===
--- generated: 8f1edf1602d9
+-- generated: 2932dd606de8
 NS.RegisterNamedMob(36062, {
     name = "Uprooted Lasher",
     subtitle = "Lasher",
@@ -4953,7 +4848,6 @@ NS.RegisterNamedMob(36062, {
         { "Status", "Killable" },
     },
     summary = [=[Uprooted Lashers are lashers located in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77603,
@@ -4971,7 +4865,7 @@ NS.RegisterNamedMob(36062, {
 -- === END: 36062 ===
 
 -- === ENTRY: 4716 ===
--- generated: e55f60144e47
+-- generated: 1d726beda9f2
 NS.RegisterNamedMob(4716, {
     name = "Slitherblade Tidehunter",
     subtitle = "Naga · Slitherblade",
@@ -4986,7 +4880,6 @@ NS.RegisterNamedMob(4716, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherblade Tidehunters are naga found in Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slitherstrike",
@@ -5006,7 +4899,7 @@ NS.RegisterNamedMob(4716, {
 -- === END: 4716 ===
 
 -- === ENTRY: 11578 ===
--- generated: 67e35364356d
+-- generated: 9d9a7c17e1dc
 NS.RegisterNamedMob(11578, {
     name = "Whirlwind Shredder",
     subtitle = "Air elemental",
@@ -5020,7 +4913,6 @@ NS.RegisterNamedMob(11578, {
         { "Status", "Killable" },
     },
     summary = [=[Whirlwind Shredders are air elementals located in southern Desolace.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77498,

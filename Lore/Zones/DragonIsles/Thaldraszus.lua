@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 187792 ===
--- generated: ff653e57ae05
+-- generated: f363f096284b
 NS.RegisterNamedMob(187792, {
     name = "Angry Droplet",
     subtitle = "Water elemental",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(187792, {
         { "Status", "Killable" },
     },
     summary = [=[Angry Droplets are water elementals located at the Gardens of Unity in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376426,
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(187792, {
 -- === END: 187792 ===
 
 -- === ENTRY: 189050 ===
--- generated: b74dee34067c
+-- generated: efad18cda0d6
 NS.RegisterNamedMob(189050, {
     name = "Amphibious Siltcrawler",
     subtitle = "Salamanther",
@@ -46,7 +45,6 @@ NS.RegisterNamedMob(189050, {
         { "Status", "Killable" },
     },
     summary = [=[Amphibious Siltcrawlers are salamanthers located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -62,7 +60,7 @@ NS.RegisterNamedMob(189050, {
 -- === END: 189050 ===
 
 -- === ENTRY: 193341 ===
--- generated: 24007595a39b
+-- generated: fc160341d4ef
 NS.RegisterNamedMob(193341, {
     name = "Angen",
     subtitle = "Ohuna",
@@ -78,7 +76,6 @@ NS.RegisterNamedMob(193341, {
     summary = [=[
         Angen is an ohuna that spawns at the Cascades in Thaldraszus during Grand Hunts. It spawns after a player approaches the Vorquin Foal there. It will then grab the foal and hold it in its claws. After Angen is killed, the foal will run away and then despawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390861,
@@ -98,7 +95,7 @@ NS.RegisterNamedMob(193341, {
 -- === END: 193341 ===
 
 -- === ENTRY: 195319 ===
--- generated: ab2847af9a9e
+-- generated: 1eaeabb871cb
 NS.RegisterNamedMob(195319, {
     name = "Ageless Rockfang",
     subtitle = "Rockfang",
@@ -112,7 +109,6 @@ NS.RegisterNamedMob(195319, {
         { "Status", "Killable" },
     },
     summary = [=[Ageless Rockfangs are rockfangs located in Temporal Conflux in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -132,7 +128,7 @@ NS.RegisterNamedMob(195319, {
 -- === END: 195319 ===
 
 -- === ENTRY: 208640 ===
--- generated: fa99986f2217
+-- generated: da8280f4836a
 NS.RegisterNamedMob(208640, {
     name = "Amerinth",
     subtitle = "Green drakonid",
@@ -149,7 +145,6 @@ NS.RegisterNamedMob(208640, {
     summary = [=[
         Amerinth is a green drakonid located at Vakthros in the Azure Span. She is found frozen solid near the Unveiled Tablet. Nearby, two Expedition Laborers, an Expedition Conjuror and an Expedition Mender are found dead. She is released from the ice when the Torch of Pyrreth is used. Later, teamed up with Tithris, she attacks the adventurer in Tyrhold but is defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422745,
@@ -174,7 +169,7 @@ NS.RegisterNamedMob(208640, {
 -- === END: 208640 ===
 
 -- === ENTRY: 192516 ===
--- generated: 1db6956dc510
+-- generated: 5270cbf6d98c
 NS.RegisterNamedMob(192516, {
     name = "Ancient Timekeeper",
     subtitle = "Sand elemental",
@@ -188,7 +183,6 @@ NS.RegisterNamedMob(192516, {
         { "Status", "Killable" },
     },
     summary = [=[The Ancient Timekeeper is a sand elemental located at the Sand-Lost Sanctum in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389364,
@@ -211,7 +205,7 @@ NS.RegisterNamedMob(192516, {
 -- === END: 192516 ===
 
 -- === ENTRY: 197403 ===
--- generated: 4f8fdf117ca7
+-- generated: 1b869c172a22
 NS.RegisterNamedMob(197403, {
     name = "Alpha Sleepless Fickleshell",
     subtitle = "Turtle",
@@ -225,7 +219,6 @@ NS.RegisterNamedMob(197403, {
         { "Status", "Killable" },
     },
     summary = [=[Alpha Sleepless Fickleshells are turtles located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -264,7 +257,7 @@ NS.RegisterNamedMob(187687, {
 -- === END: 187687 ===
 
 -- === ENTRY: 199248 ===
--- generated: 9efadb0ea200
+-- generated: 6ad4e5cb3154
 NS.RegisterNamedMob(199248, {
     name = "Academy Monarch",
     subtitle = "Butterfly",
@@ -278,7 +271,6 @@ NS.RegisterNamedMob(199248, {
         { "Status", "Killable" },
     },
     summary = [=[Academy Monarchs are butterflies located south at Algeth'ar Academy in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373526,
@@ -292,7 +284,7 @@ NS.RegisterNamedMob(199248, {
 -- === END: 199248 ===
 
 -- === ENTRY: 206006 ===
--- generated: 27b2319df9ba
+-- generated: eed862da7366
 NS.RegisterNamedMob(206006, {
     name = "Anub'ar Champion (Time Rifts)",
     subtitle = "Crypt fiend · Anub'ar",
@@ -307,7 +299,6 @@ NS.RegisterNamedMob(206006, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Champions are crypt fiends located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 416745,
@@ -326,7 +317,7 @@ NS.RegisterNamedMob(206006, {
 -- === END: 206006 ===
 
 -- === ENTRY: 207823 ===
--- generated: acf65a3748e8
+-- generated: 699a896c2209
 NS.RegisterNamedMob(207823, {
     name = "Queen Angerboda (Time Rifts)",
     subtitle = "Frost vrykul",
@@ -340,7 +331,6 @@ NS.RegisterNamedMob(207823, {
         { "Status", "Killable" },
     },
     summary = [=[Queen Angerboda is a frost vrykul located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418333,
@@ -364,7 +354,7 @@ NS.RegisterNamedMob(207823, {
 -- === END: 207823 ===
 
 -- === ENTRY: 199246 ===
--- generated: c35a980b5e7a
+-- generated: 227881bd729f
 NS.RegisterNamedMob(199246, {
     name = "Academy Peafowl",
     subtitle = "Peafowl",
@@ -378,7 +368,6 @@ NS.RegisterNamedMob(199246, {
         { "Status", "Killable" },
     },
     summary = [=[Academy Peafowl are peafowl located south of Algeth'ar Academy in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -482,7 +471,7 @@ NS.RegisterNamedMob(208018, {
 -- === END: 208018 ===
 
 -- === ENTRY: 193243 ===
--- generated: 9f5c57a981d8
+-- generated: 872872285a07
 NS.RegisterNamedMob(193243, {
     name = "Acrosoth",
     subtitle = "Proto-dragon",
@@ -498,7 +487,6 @@ NS.RegisterNamedMob(193243, {
     summary = [=[
         Acrosoth is a proto-dragon located at Pleasant Hill in Thaldraszus. It patrols around the area before landing briefly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -525,7 +513,7 @@ NS.RegisterNamedMob(193243, {
 -- === END: 193243 ===
 
 -- === ENTRY: 193664 ===
--- generated: 7e9ca52f1e3c
+-- generated: ab0bc382f7c6
 NS.RegisterNamedMob(193664, {
     name = "Ancient Protector (Thaldraszus)",
     subtitle = "Titan watcher",
@@ -539,7 +527,6 @@ NS.RegisterNamedMob(193664, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Protector is a titan watcher located in Tyrhold in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387708,
@@ -593,7 +580,7 @@ NS.RegisterNamedMob(195014, {
 -- === END: 195014 ===
 
 -- === ENTRY: 207912 ===
--- generated: e3cbd0554987
+-- generated: 4d28f2668cd9
 NS.RegisterNamedMob(207912, {
     name = "Aqir Destroyer",
     subtitle = "Aqir goliath",
@@ -607,7 +594,6 @@ NS.RegisterNamedMob(207912, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Destroyers are aqir goliaths located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401361,
@@ -626,7 +612,7 @@ NS.RegisterNamedMob(207912, {
 -- === END: 207912 ===
 
 -- === ENTRY: 207893 ===
--- generated: 6f3b91244f0f
+-- generated: 156751ca4fcb
 NS.RegisterNamedMob(207893, {
     name = "Aqir Shadowcaster",
     subtitle = "Aqir caster",
@@ -640,7 +626,6 @@ NS.RegisterNamedMob(207893, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Shadowcasters are aqir casters located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417737,
@@ -654,7 +639,7 @@ NS.RegisterNamedMob(207893, {
 -- === END: 207893 ===
 
 -- === ENTRY: 205685 ===
--- generated: 9f7a51b4aedf
+-- generated: aaad039ab31d
 NS.RegisterNamedMob(205685, {
     name = "Apex Tiger",
     subtitle = "Tiger",
@@ -668,7 +653,6 @@ NS.RegisterNamedMob(205685, {
         { "Status", "Killable" },
     },
     summary = [=[Apex Tigers are tigers located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374029,
@@ -692,7 +676,7 @@ NS.RegisterNamedMob(205685, {
 -- === END: 205685 ===
 
 -- === ENTRY: 205684 ===
--- generated: 37d40ed36ffc
+-- generated: 54efd88ca9b9
 NS.RegisterNamedMob(205684, {
     name = "Apex Raptor",
     subtitle = "Ravasaur",
@@ -706,7 +690,6 @@ NS.RegisterNamedMob(205684, {
         { "Status", "Killable" },
     },
     summary = [=[Apex Raptors are ravasaurs located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -772,7 +755,7 @@ NS.RegisterNamedMob(205884, {
 -- === END: 205884 ===
 
 -- === ENTRY: 193220 ===
--- generated: 940eb346db88
+-- generated: 69d599d4e4c4
 NS.RegisterNamedMob(193220, {
     name = "Broodweaver Araznae",
     subtitle = "Tarantula",
@@ -788,7 +771,6 @@ NS.RegisterNamedMob(193220, {
     summary = [=[
         Broodweaver Araznae is a tarantula located in a building accessed from the Passage of Time or around the area in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389515,
@@ -825,7 +807,7 @@ NS.RegisterNamedMob(193220, {
 -- === END: 193220 ===
 
 -- === ENTRY: 205686 ===
--- generated: 0f2875a05dd6
+-- generated: 6b5bded4fb40
 NS.RegisterNamedMob(205686, {
     name = "Apex Pterrordax",
     subtitle = "Pterrordax",
@@ -839,7 +821,6 @@ NS.RegisterNamedMob(205686, {
         { "Status", "Killable" },
     },
     summary = [=[Apex Pterrordax are pterrordax located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -860,7 +841,7 @@ NS.RegisterNamedMob(205686, {
 -- === END: 205686 ===
 
 -- === ENTRY: 207896 ===
--- generated: 4664613011e8
+-- generated: 0b03d4f13a34
 NS.RegisterNamedMob(207896, {
     name = "Aqir Fanatic",
     subtitle = "Aqir dominator",
@@ -874,7 +855,6 @@ NS.RegisterNamedMob(207896, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Fanatics are aqir dominators located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418621,
@@ -888,7 +868,7 @@ NS.RegisterNamedMob(207896, {
 -- === END: 207896 ===
 
 -- === ENTRY: 207910 ===
--- generated: 8e307a90bf36
+-- generated: 2008ac0b020a
 NS.RegisterNamedMob(207910, {
     name = "Aqir Scarab (Time Rifts)",
     subtitle = "Named Creature",
@@ -900,7 +880,6 @@ NS.RegisterNamedMob(207910, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Scarabs are aqir scarabs located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418622,
@@ -934,7 +913,7 @@ NS.RegisterNamedMob(207911, {
 -- === END: 207911 ===
 
 -- === ENTRY: 206007 ===
--- generated: 29616bdca7dd
+-- generated: a76eeeaa2b35
 NS.RegisterNamedMob(206007, {
     name = "Anub'ar Shadowcaster (Time Rifts)",
     subtitle = "Crypt fiend · Anub'ar",
@@ -951,7 +930,6 @@ NS.RegisterNamedMob(206007, {
     summary = [=[
         Anub'ar Shadowcasters are crypt fiends located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389433,
@@ -965,7 +943,7 @@ NS.RegisterNamedMob(206007, {
 -- === END: 206007 ===
 
 -- === ENTRY: 184847 ===
--- generated: cb72f58652c7
+-- generated: 00d5d4bf257e
 NS.RegisterNamedMob(184847, {
     name = "Matriarch Avethyra",
     subtitle = "Harpy · Screechflight",
@@ -984,7 +962,6 @@ NS.RegisterNamedMob(184847, {
 
         Leading the Screechflight harpies, she ordered her hexwitches to curse the local roc eggs in order to eat them and gain their innate powers. Made stronger with every meal, her objective was next to start devouring dragons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385979,
@@ -1026,7 +1003,7 @@ NS.RegisterNamedMob(207063, {
 -- === END: 207063 ===
 
 -- === ENTRY: 197411 ===
--- generated: 95799241639d
+-- generated: e08feee0b156
 NS.RegisterNamedMob(197411, {
     name = "Astray Splasher",
     subtitle = "Water elemental",
@@ -1040,7 +1017,6 @@ NS.RegisterNamedMob(197411, {
         { "Status", "Killable" },
     },
     summary = [=[Astray Splashers are water elementals located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396084,
@@ -1070,7 +1046,7 @@ NS.RegisterNamedMob(197411, {
 -- === END: 197411 ===
 
 -- === ENTRY: 197690 ===
--- generated: 4abe7853fab9
+-- generated: e2f9946a8a3d
 NS.RegisterNamedMob(197690, {
     name = "Arcane Elemental (Thaldraszus)",
     subtitle = "Arcane elemental",
@@ -1084,7 +1060,6 @@ NS.RegisterNamedMob(197690, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Elementals are arcane elementals located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378850,
@@ -1138,7 +1113,7 @@ NS.RegisterNamedMob(199304, {
 -- === END: 199304 ===
 
 -- === ENTRY: 207583 ===
--- generated: 415c104aee0a
+-- generated: 25437020e84f
 NS.RegisterNamedMob(207583, {
     name = "Blood Horde Shaman",
     subtitle = "Orc · Blood Horde",
@@ -1156,7 +1131,6 @@ NS.RegisterNamedMob(207583, {
     summary = [=[
         Blood Horde Shaman are orcs located in Tyrhold Reservoir in Thaldraszus and in the Warlands during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372235,
@@ -1188,7 +1162,7 @@ NS.RegisterNamedMob(207583, {
 -- === END: 207583 ===
 
 -- === ENTRY: 207584 ===
--- generated: 7f1cd54883fc
+-- generated: 8966b69421b5
 NS.RegisterNamedMob(207584, {
     name = "Blood Horde Bomber",
     subtitle = "Goblin · Blood Horde",
@@ -1204,7 +1178,6 @@ NS.RegisterNamedMob(207584, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Horde Bombers are goblins located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390927,
@@ -1231,7 +1204,7 @@ NS.RegisterNamedMob(207584, {
 -- === END: 207584 ===
 
 -- === ENTRY: 205374 ===
--- generated: e92dd61d4ced
+-- generated: b5e0d25c7480
 NS.RegisterNamedMob(205374, {
     name = "Azmerloth Bubblemancer",
     subtitle = "Murloc",
@@ -1245,7 +1218,6 @@ NS.RegisterNamedMob(205374, {
         { "Status", "Killable" },
     },
     summary = [=[Azmerloth Bubblemancers are murlocs located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 411169,
@@ -1261,7 +1233,7 @@ NS.RegisterNamedMob(205374, {
 -- === END: 205374 ===
 
 -- === ENTRY: 195764 ===
--- generated: 413ccbe35ffa
+-- generated: d3e218e2a874
 NS.RegisterNamedMob(195764, {
     name = "Vadne Bleakheart",
     subtitle = "Draenei · Primalists",
@@ -1278,7 +1250,6 @@ NS.RegisterNamedMob(195764, {
     summary = [=[
         Vadne Bleakheart is a draenei of the Primalists located in a cave in the Serene Dreams Spa in Thaldraszus. She leads the Primalist force and summons elementals to disrupt the spa, and Quilius asks for adventurers to kill her.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394045,
@@ -1308,7 +1279,7 @@ NS.RegisterNamedMob(195764, {
 -- === END: 195764 ===
 
 -- === ENTRY: blood_horde_grunt ===
--- generated: 748751d9f135
+-- generated: 257c62c43ff0
 NS.RegisterNamedMob("blood_horde_grunt", {
     name = "Blood Horde Grunt",
     subtitle = "Orc · Blood Horde",
@@ -1325,7 +1296,6 @@ NS.RegisterNamedMob("blood_horde_grunt", {
     summary = [=[
         Blood Horde Grunts are orcs located in Tyrhold Reservoir in Thaldraszus and in the Warlands during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -1361,7 +1331,7 @@ NS.RegisterNamedMob("blood_horde_grunt", {
 -- === END: blood_horde_grunt ===
 
 -- === ENTRY: 189043 ===
--- generated: 7f588e9260ba
+-- generated: cd1b270ae6e4
 NS.RegisterNamedMob(189043, {
     name = "Blazing Inferno",
     subtitle = "Fire elemental",
@@ -1376,7 +1346,6 @@ NS.RegisterNamedMob(189043, {
         { "Status", "Killable" },
     },
     summary = [=[The Blazing Inferno is an enormous fire elemental located at the Gardens of Unity in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -1396,7 +1365,7 @@ NS.RegisterNamedMob(189043, {
 -- === END: 189043 ===
 
 -- === ENTRY: 207585 ===
--- generated: 199cca147840
+-- generated: 50da70f77f85
 NS.RegisterNamedMob(207585, {
     name = "Blood Horde Reaver",
     subtitle = "Orc · Blood Horde",
@@ -1414,7 +1383,6 @@ NS.RegisterNamedMob(207585, {
     summary = [=[
         Blood Horde Reavers are orcs located in Tyrhold Reservoir in Thaldraszus and in the Warlands during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417227,
@@ -1471,7 +1439,7 @@ NS.RegisterNamedMob(207099, {
 -- === END: 207099 ===
 
 -- === ENTRY: 207597 ===
--- generated: 001bcf460400
+-- generated: 440166eb8e8c
 NS.RegisterNamedMob(207597, {
     name = "Blood Horde Engineer",
     subtitle = "Goblin · Blood Horde",
@@ -1487,7 +1455,6 @@ NS.RegisterNamedMob(207597, {
         { "Status", "Killable" },
     },
     summary = [=[Blood Horde Engineers are goblins located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390927,
@@ -1514,7 +1481,7 @@ NS.RegisterNamedMob(207597, {
 -- === END: 207597 ===
 
 -- === ENTRY: 207589 ===
--- generated: be1ffc9104a9
+-- generated: 13b4dae78cc5
 NS.RegisterNamedMob(207589, {
     name = "Ankura Bloodhewer",
     subtitle = "Orc · Blood Horde",
@@ -1529,7 +1496,6 @@ NS.RegisterNamedMob(207589, {
         { "Status", "Killable" },
     },
     summary = [=[Ankura Bloodhewer is an orc located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417409,
@@ -1571,7 +1537,7 @@ NS.RegisterNamedMob(207589, {
 -- === END: 207589 ===
 
 -- === ENTRY: 207277 ===
--- generated: 2bcdbc1b236a
+-- generated: e2a4b94eb907
 NS.RegisterNamedMob(207277, {
     name = "Barbed Net",
     subtitle = "Trap",
@@ -1584,7 +1550,6 @@ NS.RegisterNamedMob(207277, {
         { "Location", "Tyrhold Reservoir, Thaldraszus" },
     },
     summary = [=[Barbed Nets are traps located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414465,
@@ -1598,7 +1563,7 @@ NS.RegisterNamedMob(207277, {
 -- === END: 207277 ===
 
 -- === ENTRY: 207599 ===
--- generated: 706d09f4e2af
+-- generated: 70963b4e96ff
 NS.RegisterNamedMob(207599, {
     name = "Blessed Inquisitor",
     subtitle = "Human · Great Glorious Alliance",
@@ -1613,7 +1578,6 @@ NS.RegisterNamedMob(207599, {
         { "Status", "Killable" },
     },
     summary = [=[Blessed Inquisitors are humans located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415304,
@@ -1691,7 +1655,7 @@ NS.RegisterNamedMob(207686, {
 -- === END: 207686 ===
 
 -- === ENTRY: 194939 ===
--- generated: ce1d2f7b2050
+-- generated: 88fa40ec9f1f
 NS.RegisterNamedMob(194939, {
     name = "Cascade Proto-Drake",
     subtitle = "Proto-dragon",
@@ -1705,7 +1669,6 @@ NS.RegisterNamedMob(194939, {
         { "Status", "Killable" },
     },
     summary = [=[Cascade Proto-Drakes are proto-dragons located at the Cascades in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386993,
@@ -1719,7 +1682,7 @@ NS.RegisterNamedMob(194939, {
 -- === END: 194939 ===
 
 -- === ENTRY: 189859 ===
--- generated: 9a2f171180f7
+-- generated: dd59c4e5baad
 NS.RegisterNamedMob(189859, {
     name = "Cavern Lurker (Thaldraszus)",
     subtitle = "Tarantula",
@@ -1733,7 +1696,6 @@ NS.RegisterNamedMob(189859, {
         { "Status", "Killable" },
     },
     summary = [=[Cavern Lurkers are tarantulas located in a cave in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378768,
@@ -1749,7 +1711,7 @@ NS.RegisterNamedMob(189859, {
 -- === END: 189859 ===
 
 -- === ENTRY: 188723 ===
--- generated: 43a047a8f7ac
+-- generated: 0074dc4c3f18
 NS.RegisterNamedMob(188723, {
     name = "Bluescale",
     subtitle = "Tarasek · Embertooth",
@@ -1766,7 +1728,6 @@ NS.RegisterNamedMob(188723, {
     summary = [=[
         Bluescale is a tarasek located in the Passage of Time in Thaldraszus. The Embertooth follow him. Waywatcher Alvi wants Bluescale killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394660,
@@ -1795,7 +1756,7 @@ NS.RegisterNamedMob(188723, {
 -- === END: 188723 ===
 
 -- === ENTRY: 205851 ===
--- generated: 24faf218530b
+-- generated: 395f8f997af1
 NS.RegisterNamedMob(205851, {
     name = "Cenrrrn Cirrgl Mooncaller",
     subtitle = "Murloc · Cenrrrn Cirrgl",
@@ -1812,7 +1773,6 @@ NS.RegisterNamedMob(205851, {
     summary = [=[
         Cenrrrn Cirrgl Mooncallers are murlocs located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413803,
@@ -1826,7 +1786,7 @@ NS.RegisterNamedMob(205851, {
 -- === END: 205851 ===
 
 -- === ENTRY: cascadia_fickleshell ===
--- generated: 75ca64042de4
+-- generated: 8d37af1f0c95
 NS.RegisterNamedMob("cascadia_fickleshell", {
     name = "Cascadia Fickleshell",
     subtitle = "Turtle",
@@ -1840,7 +1800,6 @@ NS.RegisterNamedMob("cascadia_fickleshell", {
         { "Status", "Killable" },
     },
     summary = [=[Cascadia Fickleshells are turtles located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -1854,7 +1813,7 @@ NS.RegisterNamedMob("cascadia_fickleshell", {
 -- === END: cascadia_fickleshell ===
 
 -- === ENTRY: 199194 ===
--- generated: 8e57bd83b6bb
+-- generated: e45c70fe239b
 NS.RegisterNamedMob(199194, {
     name = "Cave Basilisk",
     subtitle = "Basilisk",
@@ -1868,7 +1827,6 @@ NS.RegisterNamedMob(199194, {
         { "Status", "Killable" },
     },
     summary = [=[Cave Basilisks are basilisks located in a cave southeast of Algeth'era in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373521,
@@ -1903,7 +1861,7 @@ NS.RegisterNamedMob(208116, {
 -- === END: 208116 ===
 
 -- === ENTRY: 205852 ===
--- generated: 051a41d7e5f8
+-- generated: 6acb9a5a0698
 NS.RegisterNamedMob(205852, {
     name = "Cenrrrn Cirrgl Mender",
     subtitle = "Murloc · Cenrrrn Cirrgl",
@@ -1918,7 +1876,6 @@ NS.RegisterNamedMob(205852, {
         { "Status", "Killable" },
     },
     summary = [=[Cenrrrn Cirrgl Menders are murlocs located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413804,
@@ -1958,7 +1915,7 @@ NS.RegisterNamedMob(196609, {
 -- === END: 196609 ===
 
 -- === ENTRY: 196420 ===
--- generated: d684de54ab3c
+-- generated: 1a69d7777e05
 NS.RegisterNamedMob(196420, {
     name = "Cavern Hunter",
     subtitle = "Proto-dragon",
@@ -1972,7 +1929,6 @@ NS.RegisterNamedMob(196420, {
         { "Status", "Killable" },
     },
     summary = [=[Cavern Hunters are proto-dragons located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396572,
@@ -1991,7 +1947,7 @@ NS.RegisterNamedMob(196420, {
 -- === END: 196420 ===
 
 -- === ENTRY: 195002 ===
--- generated: fb14aa1034e6
+-- generated: 9cab019bb5af
 NS.RegisterNamedMob(195002, {
     name = "Bright Gustfeather",
     subtitle = "Ohuna",
@@ -2008,7 +1964,6 @@ NS.RegisterNamedMob(195002, {
     summary = [=[
         Bright Gustfeathers are ohuna located at Rhuzast's Roost in Thaldraszus. Most are found fighting Cloying Gales.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -2024,7 +1979,7 @@ NS.RegisterNamedMob(195002, {
 -- === END: 195002 ===
 
 -- === ENTRY: 199197 ===
--- generated: 9804f19acb75
+-- generated: 8285d99564a5
 NS.RegisterNamedMob(199197, {
     name = "Cavernous Tyrant",
     subtitle = "Basilisk",
@@ -2038,7 +1993,6 @@ NS.RegisterNamedMob(199197, {
         { "Status", "Killable" },
     },
     summary = [=[Cavernous Tyrants are basilisks located in a cave southeast of Algeth'era in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374152,
@@ -2133,7 +2087,7 @@ NS.RegisterNamedMob(184151, {
 -- === END: 184151 ===
 
 -- === ENTRY: 191458 ===
--- generated: 8d48c81264fe
+-- generated: 4ad4d018fa25
 NS.RegisterNamedMob(191458, {
     name = "Brightail Monarch",
     subtitle = "Butterfly",
@@ -2147,7 +2101,6 @@ NS.RegisterNamedMob(191458, {
         { "Status", "Killable" },
     },
     summary = [=[Brightail Monarchs are butterflies located in South Hold Gate in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373526,
@@ -2181,7 +2134,7 @@ NS.RegisterNamedMob(191196, {
 -- === END: 191196 ===
 
 -- === ENTRY: 199548 ===
--- generated: 6ea2b7f832d4
+-- generated: 5c4576e9bc2a
 NS.RegisterNamedMob(199548, {
     name = "Cave Faerie",
     subtitle = "Faerie dragon",
@@ -2195,7 +2148,6 @@ NS.RegisterNamedMob(199548, {
         { "Status", "Killable" },
     },
     summary = [=[Cave Faeries are faerie dragons located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373573,
@@ -2209,7 +2161,7 @@ NS.RegisterNamedMob(199548, {
 -- === END: 199548 ===
 
 -- === ENTRY: 199510 ===
--- generated: c4b9c4474d32
+-- generated: e5d746d75922
 NS.RegisterNamedMob(199510, {
     name = "Conjured Timeshift",
     subtitle = "Sand elemental",
@@ -2223,7 +2175,6 @@ NS.RegisterNamedMob(199510, {
         { "Status", "Killable" },
     },
     summary = [=[Conjured Timeshift is a sand elemental located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378850,
@@ -2237,7 +2188,7 @@ NS.RegisterNamedMob(199510, {
 -- === END: 199510 ===
 
 -- === ENTRY: 204516 ===
--- generated: 0e3488feef87
+-- generated: efe2321098ad
 NS.RegisterNamedMob(204516, {
     name = "Cenrrrn Cirrgl Tideshifter",
     subtitle = "Murloc · Cenrrrn Cirrgl",
@@ -2255,7 +2206,6 @@ NS.RegisterNamedMob(204516, {
     summary = [=[
         Cenrrrn Cirrgl Tideshifters are murlocs located in Tyrhold Reservoir in Thaldraszus during Time Rifts. They can shapeshift into Sharks, which suggests that murlocs can be druids, at least in this timeline. Whether the murlocs of Azeroth can also become druids is not known.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413806,
@@ -2279,7 +2229,7 @@ NS.RegisterNamedMob(204516, {
 -- === END: 204516 ===
 
 -- === ENTRY: 193658 ===
--- generated: d72cc9a27856
+-- generated: 87587e38437d
 NS.RegisterNamedMob(193658, {
     name = "Corrupted Proto-Dragon",
     subtitle = "Proto-dragon",
@@ -2293,7 +2243,6 @@ NS.RegisterNamedMob(193658, {
         { "Status", "Killable" },
     },
     summary = [=[The Corrupted Proto-Dragon is a rare proto-dragon found in a building in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394803,
@@ -2330,7 +2279,7 @@ NS.RegisterNamedMob(193658, {
 -- === END: 193658 ===
 
 -- === ENTRY: 187318 ===
--- generated: a29d398cb88d
+-- generated: 787e9419da8e
 NS.RegisterNamedMob(187318, {
     name = "Churning Splash",
     subtitle = "Water elemental",
@@ -2344,7 +2293,6 @@ NS.RegisterNamedMob(187318, {
         { "Status", "Killable" },
     },
     summary = [=[Churning Splashes are water elementals located at the Gardens of Unity in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372862,
@@ -2358,7 +2306,7 @@ NS.RegisterNamedMob(187318, {
 -- === END: 187318 ===
 
 -- === ENTRY: 199195 ===
--- generated: eede7abc4b4d
+-- generated: 42417c1b4002
 NS.RegisterNamedMob(199195, {
     name = "Cobalt Basilisk",
     subtitle = "Basilisk",
@@ -2372,7 +2320,6 @@ NS.RegisterNamedMob(199195, {
         { "Status", "Killable" },
     },
     summary = [=[Cobalt Basilisks are basilisks located in a cave southeast of Algeth'era in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374152,
@@ -2400,7 +2347,7 @@ NS.RegisterNamedMob(199195, {
 -- === END: 199195 ===
 
 -- === ENTRY: 194880 ===
--- generated: d1d4df240e91
+-- generated: f4ea0cfe53d3
 NS.RegisterNamedMob(194880, {
     name = "Confusion Manifest",
     subtitle = "Air revenant",
@@ -2416,7 +2363,6 @@ NS.RegisterNamedMob(194880, {
     summary = [=[
         Confusion Manifest is an air revenant located at Algeth'era Court in Thaldraszus. It is only visible while under the effect of the Curious Glyph.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386745,
@@ -2441,7 +2387,7 @@ NS.RegisterNamedMob(194880, {
 -- === END: 194880 ===
 
 -- === ENTRY: 187404 ===
--- generated: f7f36611cd68
+-- generated: 39ff5afa2fcb
 NS.RegisterNamedMob(187404, {
     name = "Charred Cinderling",
     subtitle = "Fire elemental",
@@ -2455,7 +2401,6 @@ NS.RegisterNamedMob(187404, {
         { "Status", "Killable" },
     },
     summary = [=[Charred Cinderlings are fire elementals located at the Gardens of Unity in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -2471,7 +2416,7 @@ NS.RegisterNamedMob(187404, {
 -- === END: 187404 ===
 
 -- === ENTRY: 198126 ===
--- generated: 831499126a9f
+-- generated: 9ac11a15de01
 NS.RegisterNamedMob(198126, {
     name = "Cloying Gale",
     subtitle = "Air elemental",
@@ -2487,7 +2432,6 @@ NS.RegisterNamedMob(198126, {
     summary = [=[
         Cloying Gales are air elementals located at Rhuzast's Roost in Thaldraszus. Most are found fighting Bright Gustfeathers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391958,
@@ -2501,7 +2445,7 @@ NS.RegisterNamedMob(198126, {
 -- === END: 198126 ===
 
 -- === ENTRY: 193663 ===
--- generated: d0b908f5beb8
+-- generated: b0845bf8de95
 NS.RegisterNamedMob(193663, {
     name = "Craggravated Elemental",
     subtitle = "Earth elemental",
@@ -2515,7 +2459,6 @@ NS.RegisterNamedMob(193663, {
         { "Status", "Killable" },
     },
     summary = [=[Craggravated Elemental is an earth elemental located in a cave in southern Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378428,
@@ -2550,7 +2493,7 @@ NS.RegisterNamedMob(193663, {
 -- === END: 193663 ===
 
 -- === ENTRY: 208212 ===
--- generated: 2057b3b63222
+-- generated: 445d5655147b
 NS.RegisterNamedMob(208212, {
     name = "Cho'gall (Time Rifts)",
     subtitle = "Ogre mage",
@@ -2564,7 +2507,6 @@ NS.RegisterNamedMob(208212, {
         { "Status", "Killable" },
     },
     summary = [=[Cho'gall is an ogre mage located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419221,
@@ -2614,7 +2556,7 @@ NS.RegisterNamedMob(195845, {
 -- === END: 195845 ===
 
 -- === ENTRY: 192694 ===
--- generated: 15fd20109e37
+-- generated: 3eee37db3990
 NS.RegisterNamedMob(192694, {
     name = "Custodial Protector",
     subtitle = "Stone golem",
@@ -2628,7 +2570,6 @@ NS.RegisterNamedMob(192694, {
         { "Status", "Killable" },
     },
     summary = [=[Custodial Protectors are stone golems located in Tyrhold in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396430,
@@ -2666,7 +2607,7 @@ NS.RegisterNamedMob(195305, {
 -- === END: 195305 ===
 
 -- === ENTRY: 206474 ===
--- generated: a98b93882919
+-- generated: 0ddca0a80085
 NS.RegisterNamedMob(206474, {
     name = "Dark Prophet",
     subtitle = "Human",
@@ -2682,7 +2623,6 @@ NS.RegisterNamedMob(206474, {
     summary = [=[
         Dark Prophets are humans from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418208,
@@ -2698,7 +2638,7 @@ NS.RegisterNamedMob(206474, {
 -- === END: 206474 ===
 
 -- === ENTRY: 194224 ===
--- generated: b53646b4ab56
+-- generated: de832c2cc346
 NS.RegisterNamedMob(194224, {
     name = "Crazed Alpha",
     subtitle = "Bear",
@@ -2712,7 +2652,6 @@ NS.RegisterNamedMob(194224, {
         { "Status", "Killable" },
     },
     summary = [=[Crazed Alpha is a bear located in a cave in the Flowing Forest in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392663,
@@ -2757,7 +2696,7 @@ NS.RegisterNamedMob(205887, {
 -- === END: 205887 ===
 
 -- === ENTRY: 193234 ===
--- generated: 23147a299c5f
+-- generated: d04b0315616b
 NS.RegisterNamedMob(193234, {
     name = "Eldoren the Reborn",
     subtitle = "Molten phoenix",
@@ -2771,7 +2710,6 @@ NS.RegisterNamedMob(193234, {
         { "Status", "Killable" },
     },
     summary = [=[Eldoren the Reborn is a molten phoenix located in Steelcliff Passage in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394785,
@@ -2804,7 +2742,7 @@ NS.RegisterNamedMob(193234, {
 -- === END: 193234 ===
 
 -- === ENTRY: 195398 ===
--- generated: 945f4cad3925
+-- generated: 0460290b787b
 NS.RegisterNamedMob(195398, {
     name = "Destructive Proto-Drake",
     subtitle = "Proto-dragon",
@@ -2820,7 +2758,6 @@ NS.RegisterNamedMob(195398, {
     summary = [=[
         Destructive Proto-Drakes are proto-dragons that spawn at the Steelcliff Passage in Thaldraszus during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392281,
@@ -2839,7 +2776,7 @@ NS.RegisterNamedMob(195398, {
 -- === END: 195398 ===
 
 -- === ENTRY: 195431 ===
--- generated: c97bce09589b
+-- generated: e8991d627006
 NS.RegisterNamedMob(195431, {
     name = "Diluu",
     subtitle = "Proto-dragon",
@@ -2853,7 +2790,6 @@ NS.RegisterNamedMob(195431, {
         { "Status", "Killable" },
     },
     summary = [=[Diluu is a proto-dragon located in Thaldraszus during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392097,
@@ -2898,7 +2834,7 @@ NS.RegisterNamedMob(195613, {
 -- === END: 195613 ===
 
 -- === ENTRY: 196457 ===
--- generated: e2941b97f7ae
+-- generated: 79a7349c1b54
 NS.RegisterNamedMob(196457, {
     name = "Orian Darkwater",
     subtitle = "Blue dragonspawn · Flightless, Primalists",
@@ -2915,7 +2851,6 @@ NS.RegisterNamedMob(196457, {
     summary = [=[
         Orian Darkwater is a blue dragonspawn rebel found in the Misty Vale in Thaldraszus. He was granting elemental blessings to allow his fellows to pass through barriers. When Maldra Flametongue wanted to leave the rebels, she became Orian's prisoner, and he used elemental bonds to hold her. Investigator Erima arrived to the camp in order to disrupt the Primalists and rescue Maldra, so he sent an adventurer to kill Orian. With Orian gone, she easily broke the chains. Later, Maldra replicated the same elemental magic that Orian used on her and enchanted her ring with that spell.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391825,
@@ -2943,7 +2878,7 @@ NS.RegisterNamedMob(196457, {
 -- === END: 196457 ===
 
 -- === ENTRY: 189042 ===
--- generated: c8cebc5aec42
+-- generated: 30e7793d4737
 NS.RegisterNamedMob(189042, {
     name = "Disquieted Frost",
     subtitle = "Ice elemental",
@@ -2957,7 +2892,6 @@ NS.RegisterNamedMob(189042, {
         { "Status", "Killable" },
     },
     summary = [=[Disquieted Frost are ice elementals located at Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375671,
@@ -2975,7 +2909,7 @@ NS.RegisterNamedMob(189042, {
 -- === END: 189042 ===
 
 -- === ENTRY: 189231 ===
--- generated: af59eac57fa8
+-- generated: 3a53665cff82
 NS.RegisterNamedMob(189231, {
     name = "Earthshaker Marauder",
     subtitle = "Primalists",
@@ -2989,7 +2923,6 @@ NS.RegisterNamedMob(189231, {
         { "Status", "Killable" },
     },
     summary = [=[Earthshaker Marauders are dwarves orcs, and night elves located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -3029,7 +2962,7 @@ NS.RegisterNamedMob(189231, {
 -- === END: 189231 ===
 
 -- === ENTRY: 189230 ===
--- generated: 9cfcfd863ca7
+-- generated: e1bc3edfa679
 NS.RegisterNamedMob(189230, {
     name = "Earthshaker Theurgist",
     subtitle = "Primalists",
@@ -3043,7 +2976,6 @@ NS.RegisterNamedMob(189230, {
         { "Status", "Killable" },
     },
     summary = [=[Earthshaker Theurgists are tauren and jungle trolls located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379134,
@@ -3103,7 +3035,7 @@ NS.RegisterNamedMob(208517, {
 -- === END: 208517 ===
 
 -- === ENTRY: 196587 ===
--- generated: b088abc3adfc
+-- generated: e962fa46c686
 NS.RegisterNamedMob(196587, {
     name = "Darkclaw Scythid",
     subtitle = "Scythid",
@@ -3118,7 +3050,6 @@ NS.RegisterNamedMob(196587, {
         { "Status", "Killable" },
     },
     summary = [=[Darkclaw Scythid are scythid located at the Veiled Ossuary in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375919,
@@ -3132,7 +3063,7 @@ NS.RegisterNamedMob(196587, {
 -- === END: 196587 ===
 
 -- === ENTRY: 207925 ===
--- generated: 0ebb572261c1
+-- generated: bc86ba1482e9
 NS.RegisterNamedMob(207925, {
     name = "Drest'Agath the Corrupted",
     subtitle = "Named Creature",
@@ -3144,7 +3075,6 @@ NS.RegisterNamedMob(207925, {
         { "Status", "Killable" },
     },
     summary = [=[Drest'Agath the Corrupted is located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417704,
@@ -3193,7 +3123,7 @@ NS.RegisterNamedMob(182599, {
 -- === END: 182599 ===
 
 -- === ENTRY: 195518 ===
--- generated: f5f9b29bb653
+-- generated: 97f342594092
 NS.RegisterNamedMob(195518, {
     name = "Elusive Cliffdweller Vorquin",
     subtitle = "Vorquin",
@@ -3207,7 +3137,6 @@ NS.RegisterNamedMob(195518, {
         { "Status", "Killable" },
     },
     summary = [=[Elusive Cliffdweller Vorquin is a vorquin summoned by Elusive Creature Bait in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -3245,7 +3174,7 @@ NS.RegisterNamedMob(195518, {
 -- === END: 195518 ===
 
 -- === ENTRY: 193734 ===
--- generated: 2661b166a7bf
+-- generated: d92830ed2a87
 NS.RegisterNamedMob(193734, {
     name = "Dusty Timepiece",
     subtitle = "Sand elemental",
@@ -3259,7 +3188,6 @@ NS.RegisterNamedMob(193734, {
         { "Status", "Killable" },
     },
     summary = [=[Dusty Timepieces are sand elementals located Sand-Lost Sanctum in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378850,
@@ -3273,7 +3201,7 @@ NS.RegisterNamedMob(193734, {
 -- === END: 193734 ===
 
 -- === ENTRY: 195472 ===
--- generated: e92a666168b6
+-- generated: 2224e3573125
 NS.RegisterNamedMob(195472, {
     name = "Elusive Ferocious Titanfang",
     subtitle = "Rockfang",
@@ -3289,7 +3217,6 @@ NS.RegisterNamedMob(195472, {
     summary = [=[
         The Elusive Ferocious Titanfang is a rockfang spawned when using Elusive Creature Bait at the Steelcliff Passage in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396639,
@@ -3327,7 +3254,7 @@ NS.RegisterNamedMob(195472, {
 -- === END: 195472 ===
 
 -- === ENTRY: 193367 ===
--- generated: b220f0e7a052
+-- generated: 66a5cec92966
 NS.RegisterNamedMob(193367, {
     name = "Dismay Fly",
     subtitle = "Skitterfly",
@@ -3342,7 +3269,6 @@ NS.RegisterNamedMob(193367, {
         { "Status", "Killable" },
     },
     summary = [=[Dismay Flies are skitterflies that spawn at the Cascades in Thaldraszus during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373549,
@@ -3370,7 +3296,7 @@ NS.RegisterNamedMob(193367, {
 -- === END: 193367 ===
 
 -- === ENTRY: 188725 ===
--- generated: 394b74fd563e
+-- generated: 294a863976c1
 NS.RegisterNamedMob(188725, {
     name = "Embertooth Spearhunter",
     subtitle = "Tarasek",
@@ -3384,7 +3310,6 @@ NS.RegisterNamedMob(188725, {
         { "Status", "Killable" },
     },
     summary = [=[Embertooth Spearhunters are tarasek located in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390245,
@@ -3417,7 +3342,7 @@ NS.RegisterNamedMob(188725, {
 -- === END: 188725 ===
 
 -- === ENTRY: 188948 ===
--- generated: 107858fe5f29
+-- generated: fbc803568697
 NS.RegisterNamedMob(188948, {
     name = "Embertooth Harvester",
     subtitle = "Tarasek",
@@ -3431,7 +3356,6 @@ NS.RegisterNamedMob(188948, {
         { "Status", "Killable" },
     },
     summary = [=[Embertooth Harvesters are tarasek located in a cave in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369157,
@@ -3464,7 +3388,7 @@ NS.RegisterNamedMob(188948, {
 -- === END: 188948 ===
 
 -- === ENTRY: 187426 ===
--- generated: 78d852e9ba1c
+-- generated: b380c86446df
 NS.RegisterNamedMob(187426, {
     name = "Embertooth Scavenger",
     subtitle = "Tarasek",
@@ -3478,7 +3402,6 @@ NS.RegisterNamedMob(187426, {
         { "Status", "Killable" },
     },
     summary = [=[Embertooth Scavengers are tarasek located in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381519,
@@ -3534,7 +3457,7 @@ NS.RegisterNamedMob(197032, {
 -- === END: 197032 ===
 
 -- === ENTRY: 193241 ===
--- generated: 61bb788278ce
+-- generated: 8efcbf033d58
 NS.RegisterNamedMob(193241, {
     name = "Lord Epochbrgl",
     subtitle = "Murloc",
@@ -3550,7 +3473,6 @@ NS.RegisterNamedMob(193241, {
     summary = [=[
         Lord Epochbrgl is a murloc located in a building in Temporal Conflux in Thaldraszus. He appears after activating an Unstable Time Rift.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394567,
@@ -3594,7 +3516,7 @@ NS.RegisterNamedMob(193241, {
 -- === END: 193241 ===
 
 -- === ENTRY: 191131 ===
--- generated: 9407aad09ecd
+-- generated: 83b9101d4d29
 NS.RegisterNamedMob(191131, {
     name = "Embertooth Vinewrangler",
     subtitle = "Tarasek",
@@ -3608,7 +3530,6 @@ NS.RegisterNamedMob(191131, {
         { "Status", "Killable" },
     },
     summary = [=[Embertooth Vinewranglers are tarasek located in a cave in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390245,
@@ -3662,7 +3583,7 @@ NS.RegisterNamedMob(205885, {
 -- === END: 205885 ===
 
 -- === ENTRY: 187475 ===
--- generated: f57d16e470c0
+-- generated: 2099354ae07c
 NS.RegisterNamedMob(187475, {
     name = "Eternal Sand",
     subtitle = "Sand elemental",
@@ -3676,7 +3597,6 @@ NS.RegisterNamedMob(187475, {
         { "Status", "Killable" },
     },
     summary = [=[Eternal Sands are sand elementals located at the Shifting Sands in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389497,
@@ -3698,7 +3618,7 @@ NS.RegisterNamedMob(187475, {
 -- === END: 187475 ===
 
 -- === ENTRY: 187445 ===
--- generated: 637fb0c4f372
+-- generated: bf5a397ef8dc
 NS.RegisterNamedMob(187445, {
     name = "Embertooth Pooltender",
     subtitle = "Tarasek",
@@ -3712,7 +3632,6 @@ NS.RegisterNamedMob(187445, {
         { "Status", "Killable" },
     },
     summary = [=[Embertooth Pooltenders are tarasek located in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371584,
@@ -3746,7 +3665,7 @@ NS.RegisterNamedMob(187445, {
 -- === END: 187445 ===
 
 -- === ENTRY: 208744 ===
--- generated: 8a6c82ef2094
+-- generated: 267ccaaf63ff
 NS.RegisterNamedMob(208744, {
     name = "Eye Stalk (Time Rifts)",
     subtitle = "Eye stalk",
@@ -3761,7 +3680,6 @@ NS.RegisterNamedMob(208744, {
         { "Status", "Killable" },
     },
     summary = [=[Eye Stalks are eye stalks located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418284,
@@ -3775,7 +3693,7 @@ NS.RegisterNamedMob(208744, {
 -- === END: 208744 ===
 
 -- === ENTRY: 206463 ===
--- generated: 49828b592322
+-- generated: b0b5e0f9ceb6
 NS.RegisterNamedMob(206463, {
     name = "Faceless One (Time Rifts)",
     subtitle = "N'raqi",
@@ -3789,7 +3707,6 @@ NS.RegisterNamedMob(206463, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Ones are n'raqi located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418350,
@@ -3803,7 +3720,7 @@ NS.RegisterNamedMob(206463, {
 -- === END: 206463 ===
 
 -- === ENTRY: 206179 ===
--- generated: 23efa504898f
+-- generated: 460a89868738
 NS.RegisterNamedMob(206179, {
     name = "Fel Defender (Time Rifts)",
     subtitle = "Felguard · Burning Legion",
@@ -3818,7 +3735,6 @@ NS.RegisterNamedMob(206179, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Defenders are felguard located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418257,
@@ -3834,7 +3750,7 @@ NS.RegisterNamedMob(206179, {
 -- === END: 206179 ===
 
 -- === ENTRY: 189072 ===
--- generated: 22145ea5af26
+-- generated: 996acff96207
 NS.RegisterNamedMob(189072, {
     name = "Ezrigeth",
     subtitle = "Proto-dragon · Primalists",
@@ -3852,7 +3768,6 @@ NS.RegisterNamedMob(189072, {
     summary = [=[
         Ezrigeth (or Erzigeth) is an earth proto-dragon who briefly attacks Alexstrasza along with Raszageth and Jadzigeth at the Ruby Lifeshrine in the Waking Shores. He then again accompanies Raszageth to disrupt Alexstrasza's ritual with the Mother Oathstone at Tyrhold in Thaldraszus but is dispatched by the adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386509,
@@ -3935,7 +3850,7 @@ NS.RegisterNamedMob(195007, {
 -- === END: 195007 ===
 
 -- === ENTRY: 192501 ===
--- generated: b8f6faef0329
+-- generated: 829fd231fe33
 NS.RegisterNamedMob(192501, {
     name = "Fetid Muckbinder",
     subtitle = "Gnoll",
@@ -3951,7 +3866,6 @@ NS.RegisterNamedMob(192501, {
     summary = [=[
         Fetid Muckbinders are gnolls located at the Fetid Encampment in Thaldraszus. They can be found empowering the Mucklings in the mud pools.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372441,
@@ -3965,7 +3879,7 @@ NS.RegisterNamedMob(192501, {
 -- === END: 192501 ===
 
 -- === ENTRY: 192507 ===
--- generated: 7aa1d07252c5
+-- generated: 0f4726bdc4a0
 NS.RegisterNamedMob(192507, {
     name = "Fetid Bruiser",
     subtitle = "Gnoll",
@@ -3979,7 +3893,6 @@ NS.RegisterNamedMob(192507, {
         { "Status", "Killable" },
     },
     summary = [=[Fetid Bruisers are gnolls located at the Fetid Encampment in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372397,
@@ -3993,7 +3906,7 @@ NS.RegisterNamedMob(192507, {
 -- === END: 192507 ===
 
 -- === ENTRY: 192500 ===
--- generated: f2a70331a7b9
+-- generated: 6907bfc5a215
 NS.RegisterNamedMob(192500, {
     name = "Fetid Slogger",
     subtitle = "Gnoll",
@@ -4009,7 +3922,6 @@ NS.RegisterNamedMob(192500, {
     summary = [=[
         Fetid Sloggers are gnolls located at the Fetid Encampment in Thaldraszus. Some are found brawling with each other, while others pass the time throwing rocks at the Captured Prey.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205157,
@@ -4028,7 +3940,7 @@ NS.RegisterNamedMob(192500, {
 -- === END: 192500 ===
 
 -- === ENTRY: 197413 ===
--- generated: 40587b4ac7f4
+-- generated: 0c34b08beca4
 NS.RegisterNamedMob(197413, {
     name = "Flame Blister",
     subtitle = "Fire elemental · Primalists",
@@ -4045,7 +3957,6 @@ NS.RegisterNamedMob(197413, {
     summary = [=[
         Flame Blisters are fire elementals summoned by the Primalists in the Serene Dreams Spa in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372093,
@@ -4103,7 +4014,7 @@ NS.RegisterNamedMob(206615, {
 -- === END: 206615 ===
 
 -- === ENTRY: 206146 ===
--- generated: 3731866b0bd3
+-- generated: 527facceb272
 NS.RegisterNamedMob(206146, {
     name = "Fel-Corrupted Kaldorei",
     subtitle = "Night elf",
@@ -4119,7 +4030,6 @@ NS.RegisterNamedMob(206146, {
     summary = [=[
         Fel-Corrupted Kaldorei are night elves from Azewrath located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418000,
@@ -4133,7 +4043,7 @@ NS.RegisterNamedMob(206146, {
 -- === END: 206146 ===
 
 -- === ENTRY: 206182 ===
--- generated: f3ce68d21fde
+-- generated: 5be26e08537b
 NS.RegisterNamedMob(206182, {
     name = "Fel-Touched Shu'halo",
     subtitle = "Tauren",
@@ -4147,7 +4057,6 @@ NS.RegisterNamedMob(206182, {
         { "Status", "Killable" },
     },
     summary = [=[Fel-Touched Shu'halo are tauren located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417640,
@@ -4161,7 +4070,7 @@ NS.RegisterNamedMob(206182, {
 -- === END: 206182 ===
 
 -- === ENTRY: 207094 ===
--- generated: 45617dc87601
+-- generated: a187ec1d5297
 NS.RegisterNamedMob(207094, {
     name = "Felbark the Defiler",
     subtitle = "Corrupted ancient",
@@ -4177,7 +4086,6 @@ NS.RegisterNamedMob(207094, {
     summary = [=[
         Felbark the Defiler is a fel-corrupted ancient located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401361,
@@ -4196,7 +4104,7 @@ NS.RegisterNamedMob(207094, {
 -- === END: 207094 ===
 
 -- === ENTRY: 206189 ===
--- generated: 435753748e0d
+-- generated: 4a7ca3513759
 NS.RegisterNamedMob(206189, {
     name = "Felbolg",
     subtitle = "Furbolg · Burning Legion",
@@ -4213,7 +4121,6 @@ NS.RegisterNamedMob(206189, {
     summary = [=[
         Felbolgs are fel-corrupted furbolgs from Azewrath located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417641,
@@ -4227,7 +4134,7 @@ NS.RegisterNamedMob(206189, {
 -- === END: 206189 ===
 
 -- === ENTRY: 206090 ===
--- generated: 31abf4f33885
+-- generated: 13247b63138d
 NS.RegisterNamedMob(206090, {
     name = "Felhound (Time Rifts)",
     subtitle = "Felhound",
@@ -4243,7 +4150,6 @@ NS.RegisterNamedMob(206090, {
     summary = [=[
         Felhounds are felhounds from Azewrath located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418082,
@@ -4262,7 +4168,7 @@ NS.RegisterNamedMob(206090, {
 -- === END: 206090 ===
 
 -- === ENTRY: 205612 ===
--- generated: 69e23a31c2e8
+-- generated: e7b7fd6ee6ab
 NS.RegisterNamedMob(205612, {
     name = "Field Despair Bot K156",
     subtitle = "Clockwork giant",
@@ -4278,7 +4184,6 @@ NS.RegisterNamedMob(205612, {
     summary = [=[
         Field Despair Bot K156 is a clockwork giant located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412408,
@@ -4294,7 +4199,7 @@ NS.RegisterNamedMob(205612, {
 -- === END: 205612 ===
 
 -- === ENTRY: 207279 ===
--- generated: f6c5cdac582f
+-- generated: 384e92f8f237
 NS.RegisterNamedMob(207279, {
     name = "Firehurt Launcher",
     subtitle = "Rocket",
@@ -4309,7 +4214,6 @@ NS.RegisterNamedMob(207279, {
     summary = [=[
         Firehurt Launchers are rockets summoned by Greaves in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414491,
@@ -4323,7 +4227,7 @@ NS.RegisterNamedMob(207279, {
 -- === END: 207279 ===
 
 -- === ENTRY: 205822 ===
--- generated: 7072ee93d244
+-- generated: 9b89ba162527
 NS.RegisterNamedMob(205822, {
     name = "Fishy Water Elemental",
     subtitle = "Water elemental · Krrrn Trr",
@@ -4340,7 +4244,6 @@ NS.RegisterNamedMob(205822, {
     summary = [=[
         Fishy Water Elementals are water elementals located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415433,
@@ -4359,7 +4262,7 @@ NS.RegisterNamedMob(205822, {
 -- === END: 205822 ===
 
 -- === ENTRY: 197036 ===
--- generated: 863e49e799d9
+-- generated: 7fb86911e717
 NS.RegisterNamedMob(197036, {
     name = "Fey Dreamwing (Thaldraszus)",
     subtitle = "Faerie dragon",
@@ -4373,7 +4276,6 @@ NS.RegisterNamedMob(197036, {
         { "Status", "Killable" },
     },
     summary = [=[Fey Dreamwings are faerie dragons located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373573,
@@ -4387,7 +4289,7 @@ NS.RegisterNamedMob(197036, {
 -- === END: 197036 ===
 
 -- === ENTRY: 207147 ===
--- generated: 7142fe9cc5a9
+-- generated: 120e51aae0b9
 NS.RegisterNamedMob(207147, {
     name = "Fel-Blessed Highborne",
     subtitle = "Night elf · Highborne",
@@ -4402,7 +4304,6 @@ NS.RegisterNamedMob(207147, {
         { "Status", "Killable" },
     },
     summary = [=[Fel-Blessed Highborne is a night elf located in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -4442,7 +4343,7 @@ NS.RegisterNamedMob(207147, {
 -- === END: 207147 ===
 
 -- === ENTRY: 207152 ===
--- generated: a9f5ef079af0
+-- generated: a08564b9ae06
 NS.RegisterNamedMob(207152, {
     name = "Fel Queen's Guard",
     subtitle = "Night elf",
@@ -4456,7 +4357,6 @@ NS.RegisterNamedMob(207152, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Queen's Guards are night elves located in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418256,
@@ -4497,7 +4397,7 @@ NS.RegisterNamedMob(207152, {
 -- === END: 207152 ===
 
 -- === ENTRY: 198471 ===
--- generated: a5739a28cdaa
+-- generated: d82c1489d04e
 NS.RegisterNamedMob(198471, {
     name = "Flame Boiler",
     subtitle = "Fire elemental",
@@ -4512,7 +4412,6 @@ NS.RegisterNamedMob(198471, {
         { "Status", "Killable" },
     },
     summary = [=[Flame Boilers are fire elementals located at Serene Dreams Spa in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -4528,7 +4427,7 @@ NS.RegisterNamedMob(198471, {
 -- === END: 198471 ===
 
 -- === ENTRY: 193330 ===
--- generated: 237ce64ccf30
+-- generated: e8fb99b6cc5d
 NS.RegisterNamedMob(193330, {
     name = "Galzuda",
     subtitle = "Scythid",
@@ -4542,7 +4441,6 @@ NS.RegisterNamedMob(193330, {
         { "Status", "Killable" },
     },
     summary = [=[Galzuda is a scythid that spawns at the Cascades in Thaldraszus during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391114,
@@ -4569,7 +4467,7 @@ NS.RegisterNamedMob(193330, {
 -- === END: 193330 ===
 
 -- === ENTRY: 189570 ===
--- generated: f7a73ca8667a
+-- generated: fb9bd5dd3249
 NS.RegisterNamedMob(189570, {
     name = "Garden Bullswog",
     subtitle = "Hornswog",
@@ -4583,7 +4481,6 @@ NS.RegisterNamedMob(189570, {
         { "Status", "Killable" },
     },
     summary = [=[Garden Bullswogs are hornswogs located at the Gardens of Unity in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378222,
@@ -4597,7 +4494,7 @@ NS.RegisterNamedMob(189570, {
 -- === END: 189570 ===
 
 -- === ENTRY: 194881 ===
--- generated: 6d208fb71ba0
+-- generated: be88d220911f
 NS.RegisterNamedMob(194881, {
     name = "Glyph Eater",
     subtitle = "Air elemental",
@@ -4613,7 +4510,6 @@ NS.RegisterNamedMob(194881, {
     summary = [=[
         Glyph Eaters are air elementals located at Algeth'era Court in Thaldraszus. They are only visible while under the effect of the Curious Glyph.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388706,
@@ -4627,7 +4523,7 @@ NS.RegisterNamedMob(194881, {
 -- === END: 194881 ===
 
 -- === ENTRY: 198112 ===
--- generated: 4eda4df3f833
+-- generated: 1dfdc3a38aa0
 NS.RegisterNamedMob(198112, {
     name = "Garden Winghunter",
     subtitle = "Ohuna",
@@ -4642,7 +4538,6 @@ NS.RegisterNamedMob(198112, {
         { "Status", "Killable" },
     },
     summary = [=[Garden Winghunters are ohuna located at Steelcliff Passage in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -4658,7 +4553,7 @@ NS.RegisterNamedMob(198112, {
 -- === END: 198112 ===
 
 -- === ENTRY: 205036 ===
--- generated: 25878dfb24cd
+-- generated: 0b23d9e997b9
 NS.RegisterNamedMob(205036, {
     name = "Gillidan",
     subtitle = "Murloc",
@@ -4674,7 +4569,6 @@ NS.RegisterNamedMob(205036, {
     summary = [=[
         Gillidan is a murloc version of Illidan Stormrage from Azmerloth. He is found at the Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394567,
@@ -4721,7 +4615,7 @@ NS.RegisterNamedMob(208227, {
 -- === END: 208227 ===
 
 -- === ENTRY: 204517 ===
--- generated: bc4ff19fecbc
+-- generated: dcdf039f4630
 NS.RegisterNamedMob(204517, {
     name = "Fuzani Lasher",
     subtitle = "Lasher",
@@ -4735,7 +4629,6 @@ NS.RegisterNamedMob(204517, {
         { "Status", "Killable" },
     },
     summary = [=[Fuzani Lashers are lashers located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389251,
@@ -4769,7 +4662,7 @@ NS.RegisterNamedMob(205859, {
 -- === END: 205859 ===
 
 -- === ENTRY: 205858 ===
--- generated: 982cad93930c
+-- generated: be62c1dad3d8
 NS.RegisterNamedMob(205858, {
     name = "Fuzani Sprite",
     subtitle = "Sprite",
@@ -4783,7 +4676,6 @@ NS.RegisterNamedMob(205858, {
         { "Status", "Killable" },
     },
     summary = [=[Fuzani Sprites are sprites located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414579,
@@ -4797,7 +4689,7 @@ NS.RegisterNamedMob(205858, {
 -- === END: 205858 ===
 
 -- === ENTRY: 197906 ===
--- generated: 54ab81cbfa15
+-- generated: 4abba8000ed1
 NS.RegisterNamedMob(197906, {
     name = "Flickering Ember",
     subtitle = "Fire elemental",
@@ -4811,7 +4703,6 @@ NS.RegisterNamedMob(197906, {
         { "Status", "Killable" },
     },
     summary = [=[Flickering Embers are fire elementals located in Emberslate Cavern in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392926,
@@ -4829,7 +4720,7 @@ NS.RegisterNamedMob(197906, {
 -- === END: 197906 ===
 
 -- === ENTRY: 192703 ===
--- generated: 23fbfd633d15
+-- generated: e1e08c50f9ef
 NS.RegisterNamedMob(192703, {
     name = "Forge-Keep Custodian",
     subtitle = "Refti",
@@ -4843,7 +4734,6 @@ NS.RegisterNamedMob(192703, {
         { "Status", "Killable" },
     },
     summary = [=[Forge-Keep Custodians are refti located in Tyrhold in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385419,
@@ -4885,7 +4775,7 @@ NS.RegisterNamedMob(192703, {
 -- === END: 192703 ===
 
 -- === ENTRY: 192700 ===
--- generated: d088e54a65ba
+-- generated: 4d42883d6a44
 NS.RegisterNamedMob(192700, {
     name = "Forge-Keep Sentinel",
     subtitle = "Refti",
@@ -4899,7 +4789,6 @@ NS.RegisterNamedMob(192700, {
         { "Status", "Killable" },
     },
     summary = [=[Forge-Keep Sentinels are refti located in Tyrhold in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385383,
@@ -4943,7 +4832,7 @@ NS.RegisterNamedMob(192700, {
 -- === END: 192700 ===
 
 -- === ENTRY: 193125 ===
--- generated: 5f8eb0f0b8c2
+-- generated: dcc701cc9a8e
 NS.RegisterNamedMob(193125, {
     name = "Goremaul the Gluttonous",
     subtitle = "Bear",
@@ -4957,7 +4846,6 @@ NS.RegisterNamedMob(193125, {
         { "Status", "Killable" },
     },
     summary = [=[Goremaul the Gluttonous is a bear located at Eclipse Lake in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394413,
@@ -4984,7 +4872,7 @@ NS.RegisterNamedMob(193125, {
 -- === END: 193125 ===
 
 -- === ENTRY: 188814 ===
--- generated: b36a87ac3372
+-- generated: 0f1c4e617720
 NS.RegisterNamedMob(188814, {
     name = "Greater Venomsprout",
     subtitle = "Lasher",
@@ -4998,7 +4886,6 @@ NS.RegisterNamedMob(188814, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Venomsprout is a lasher located in a cave in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 358447,
@@ -5042,7 +4929,7 @@ NS.RegisterNamedMob(202460, {
 -- === END: 202460 ===
 
 -- === ENTRY: 189228 ===
--- generated: 3db23f867295
+-- generated: 1d47f3c6fc6b
 NS.RegisterNamedMob(189228, {
     name = "Hailbringer Marauder",
     subtitle = "Primalists",
@@ -5056,7 +4943,6 @@ NS.RegisterNamedMob(189228, {
         { "Status", "Killable" },
     },
     summary = [=[Hailbringer Marauders are draenei and tauren located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386700,
@@ -5096,7 +4982,7 @@ NS.RegisterNamedMob(189228, {
 -- === END: 189228 ===
 
 -- === ENTRY: 195841 ===
--- generated: c625c1a54f27
+-- generated: b37077a84e96
 NS.RegisterNamedMob(195841, {
     name = "Grazing Cliffhorn",
     subtitle = "Argali",
@@ -5110,7 +4996,6 @@ NS.RegisterNamedMob(195841, {
         { "Status", "Killable" },
     },
     summary = [=[Grazing Cliffhorns are argali located in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -5124,7 +5009,7 @@ NS.RegisterNamedMob(195841, {
 -- === END: 195841 ===
 
 -- === ENTRY: 196426 ===
--- generated: 846cc9993bc3
+-- generated: 49ab28aeb59d
 NS.RegisterNamedMob(196426, {
     name = "Grotto Creeper",
     subtitle = "Tarantula",
@@ -5138,7 +5023,6 @@ NS.RegisterNamedMob(196426, {
         { "Status", "Killable" },
     },
     summary = [=[Grotto Creepers are tarantulas located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378768,
@@ -5154,7 +5038,7 @@ NS.RegisterNamedMob(196426, {
 -- === END: 196426 ===
 
 -- === ENTRY: 189229 ===
--- generated: d0e03daeb1b9
+-- generated: b7cb84de2956
 NS.RegisterNamedMob(189229, {
     name = "Hailbringer Theurgist",
     subtitle = "Jungle troll · Primalists",
@@ -5172,7 +5056,6 @@ NS.RegisterNamedMob(189229, {
     summary = [=[
         Hailbringer Theurgists are jungle trolls and night elves located in Gelikyr Overlook in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -5210,7 +5093,7 @@ NS.RegisterNamedMob(189229, {
 -- === END: 189229 ===
 
 -- === ENTRY: 184592 ===
--- generated: b23c30ad0f5c
+-- generated: 999ba027446a
 NS.RegisterNamedMob(184592, {
     name = "Hawthia Roc-Muncher",
     subtitle = "Harpy",
@@ -5224,7 +5107,6 @@ NS.RegisterNamedMob(184592, {
         { "Status", "Killable" },
     },
     summary = [=[Hawthia Roc-Muncher is a harpy located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385979,
@@ -5248,7 +5130,7 @@ NS.RegisterNamedMob(184592, {
 -- === END: 184592 ===
 
 -- === ENTRY: 190602 ===
--- generated: d5ac9ac47a78
+-- generated: f9ee93238b3a
 NS.RegisterNamedMob(190602, {
     name = "Hailstorm Warmonger",
     subtitle = "Primalists",
@@ -5261,7 +5143,6 @@ NS.RegisterNamedMob(190602, {
         { "Status", "Killable" },
     },
     summary = [=[Hailstorm Warmongers are draenei and tauren located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386700,
@@ -5301,7 +5182,7 @@ NS.RegisterNamedMob(190602, {
 -- === END: 190602 ===
 
 -- === ENTRY: 190603 ===
--- generated: c82f1febb4f3
+-- generated: 2e5c03d1f71b
 NS.RegisterNamedMob(190603, {
     name = "Hailstorm Iceshot",
     subtitle = "Primalists",
@@ -5314,7 +5195,6 @@ NS.RegisterNamedMob(190603, {
         { "Status", "Killable" },
     },
     summary = [=[Hailstorm Iceshots are jungle trolls and night elves located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -5352,7 +5232,7 @@ NS.RegisterNamedMob(190603, {
 -- === END: 190603 ===
 
 -- === ENTRY: 207278 ===
--- generated: ee16a23d89bf
+-- generated: 514d0309888e
 NS.RegisterNamedMob(207278, {
     name = "Greaves",
     subtitle = "Shredder",
@@ -5366,7 +5246,6 @@ NS.RegisterNamedMob(207278, {
         { "Status", "Destroyable" },
     },
     summary = [=[Greaves is a fel reaver-shredder located in Tyrhold Reservoir in Thaldraszus in Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414476,
@@ -5395,7 +5274,7 @@ NS.RegisterNamedMob(207278, {
 -- === END: 207278 ===
 
 -- === ENTRY: 207598 ===
--- generated: 80cb48fc0f92
+-- generated: 123e662bfd6f
 NS.RegisterNamedMob(207598, {
     name = "Great Glorious Alliance Cannoneer",
     subtitle = "Dwarf · Great Glorious Alliance",
@@ -5412,7 +5291,6 @@ NS.RegisterNamedMob(207598, {
     summary = [=[
         Great Glorious Alliance Cannoneers are dwarves located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398631,
@@ -5426,7 +5304,7 @@ NS.RegisterNamedMob(207598, {
 -- === END: 207598 ===
 
 -- === ENTRY: great_glorious_alliance_footman ===
--- generated: 2f9573eb7748
+-- generated: 38ad21434d4a
 NS.RegisterNamedMob("great_glorious_alliance_footman", {
     name = "Great Glorious Alliance Footman",
     subtitle = "Human · Great Glorious Alliance",
@@ -5442,7 +5320,6 @@ NS.RegisterNamedMob("great_glorious_alliance_footman", {
     summary = [=[
         Great Glorious Alliance Footmen are humans located in Tyrhold Reservoir in Thaldraszus and in the Warlands during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375719,
@@ -5479,7 +5356,7 @@ NS.RegisterNamedMob("great_glorious_alliance_footman", {
 -- === END: great_glorious_alliance_footman ===
 
 -- === ENTRY: 207581 ===
--- generated: 3d52027c0cda
+-- generated: 64da1870d90c
 NS.RegisterNamedMob(207581, {
     name = "Great Glorious Alliance Lieutenant",
     subtitle = "Human · Great Glorious Alliance",
@@ -5496,7 +5373,6 @@ NS.RegisterNamedMob(207581, {
     summary = [=[
         Great Glorious Alliance Lieutenants are humans located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417243,
@@ -5536,7 +5412,7 @@ NS.RegisterNamedMob(207581, {
 -- === END: 207581 ===
 
 -- === ENTRY: 207580 ===
--- generated: 5ac87c935689
+-- generated: 206042b52696
 NS.RegisterNamedMob(207580, {
     name = "Great Glorious Alliance Musketeer",
     subtitle = "Dwarf · Great Glorious Alliance",
@@ -5554,7 +5430,6 @@ NS.RegisterNamedMob(207580, {
     summary = [=[
         Great Glorious Alliance Musketeers are dwarves located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372460,
@@ -5586,7 +5461,7 @@ NS.RegisterNamedMob(207580, {
 -- === END: 207580 ===
 
 -- === ENTRY: 207579 ===
--- generated: 37f559841ee4
+-- generated: ec00d014eec4
 NS.RegisterNamedMob(207579, {
     name = "Great Glorious Alliance Paladin",
     subtitle = "Human · Great Glorious Alliance",
@@ -5604,7 +5479,6 @@ NS.RegisterNamedMob(207579, {
     summary = [=[
         Great Glorious Alliance Paladins are humans located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415304,
@@ -5636,7 +5510,7 @@ NS.RegisterNamedMob(207579, {
 -- === END: 207579 ===
 
 -- === ENTRY: 207386 ===
--- generated: f93db59ce24c
+-- generated: 6c95abf410a6
 NS.RegisterNamedMob(207386, {
     name = "Hand of the Lich King",
     subtitle = "Scourge",
@@ -5652,7 +5526,6 @@ NS.RegisterNamedMob(207386, {
     summary = [=[
         Hand of the Lich King is an individual from Azmourne located in Tyrhold Reservoir in Thaldraszus during Time Rifts. Serving the Lich King of the alternate timeline, the Hand bears the name and race of the adventurer that they are encountered by. After they are defeated, Azmourne's Corrupted Ashbringer is dropped on the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418024,
@@ -5676,7 +5549,7 @@ NS.RegisterNamedMob(207386, {
 -- === END: 207386 ===
 
 -- === ENTRY: 194068 ===
--- generated: 83bc7ca9471f
+-- generated: 6da29970742a
 NS.RegisterNamedMob(194068, {
     name = "Humid Drizzle",
     subtitle = "Water elemental",
@@ -5690,7 +5563,6 @@ NS.RegisterNamedMob(194068, {
         { "Status", "Killable" },
     },
     summary = [=[Humid Drizzles are water elementals located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376426,
@@ -5708,7 +5580,7 @@ NS.RegisterNamedMob(194068, {
 -- === END: 194068 ===
 
 -- === ENTRY: 192506 ===
--- generated: 22441ab976e7
+-- generated: 0ace5a052e64
 NS.RegisterNamedMob(192506, {
     name = "Hyena Tender",
     subtitle = "Gnoll",
@@ -5724,7 +5596,6 @@ NS.RegisterNamedMob(192506, {
     summary = [=[
         Hyena Tenders are gnolls located at the Fetid Encampment in Thaldraszus. They are keeping watch over the Scavenging Cubs. Some are mounted on Scavenger Matriarchs and others are seen occasionally shooting down Falcons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372560,
@@ -5743,7 +5614,7 @@ NS.RegisterNamedMob(192506, {
 -- === END: 192506 ===
 
 -- === ENTRY: 193229 ===
--- generated: 9174c2a5bc90
+-- generated: 4b3f1b44d0fd
 NS.RegisterNamedMob(193229, {
     name = "Henlare",
     subtitle = "Ohuna",
@@ -5757,7 +5628,6 @@ NS.RegisterNamedMob(193229, {
         { "Status", "Killable" },
     },
     summary = [=[Henlare is an ohuna located in the Flowing Forest in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394861,
@@ -5803,7 +5673,7 @@ NS.RegisterNamedMob(191451, {
 -- === END: 191451 ===
 
 -- === ENTRY: 187793 ===
--- generated: 3c01b30a0634
+-- generated: d196c4526835
 NS.RegisterNamedMob(187793, {
     name = "Hulking Wave",
     subtitle = "Water elemental",
@@ -5817,7 +5687,6 @@ NS.RegisterNamedMob(187793, {
         { "Status", "Killable" },
     },
     summary = [=[Hulking Waves are water elementals located at the Gardens of Unity in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388944,
@@ -5838,7 +5707,7 @@ NS.RegisterNamedMob(187793, {
 -- === END: 187793 ===
 
 -- === ENTRY: 196182 ===
--- generated: 85f53326503d
+-- generated: 27a498e484c8
 NS.RegisterNamedMob(196182, {
     name = "Highland Snapper",
     subtitle = "Turtle",
@@ -5854,7 +5723,6 @@ NS.RegisterNamedMob(196182, {
     summary = [=[
         Highland Snappers are turtles located at the Veiled Ossuary in Thaldraszus. They are often found near Highland Snapper Hatchlings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -5868,7 +5736,7 @@ NS.RegisterNamedMob(196182, {
 -- === END: 196182 ===
 
 -- === ENTRY: 196641 ===
--- generated: 9096d86a504d
+-- generated: 8b04788bfcfd
 NS.RegisterNamedMob(196641, {
     name = "Horned Flysnatcher",
     subtitle = "Hornswog",
@@ -5883,7 +5751,6 @@ NS.RegisterNamedMob(196641, {
         { "Status", "Killable" },
     },
     summary = [=[Horned Flysnatchers are hornswogs located in Misty Vale in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388747,
@@ -5899,7 +5766,7 @@ NS.RegisterNamedMob(196641, {
 -- === END: 196641 ===
 
 -- === ENTRY: 197414 ===
--- generated: ff78e957abf4
+-- generated: 6c878efa12d2
 NS.RegisterNamedMob(197414, {
     name = "Incensed Steamer",
     subtitle = "Water elemental",
@@ -5913,7 +5780,6 @@ NS.RegisterNamedMob(197414, {
         { "Status", "Killable" },
     },
     summary = [=[Incensed Steamers are water elementals located at Serene Dreams Spa in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381438,
@@ -5927,7 +5793,7 @@ NS.RegisterNamedMob(197414, {
 -- === END: 197414 ===
 
 -- === ENTRY: 195092 ===
--- generated: ca92cc2b820f
+-- generated: 74c2ef72d05e
 NS.RegisterNamedMob(195092, {
     name = "Hydraulic Eroder",
     subtitle = "Water elemental",
@@ -5941,7 +5807,6 @@ NS.RegisterNamedMob(195092, {
         { "Status", "Killable" },
     },
     summary = [=[Hydraulic Eroders are water elementals located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381438,
@@ -5959,7 +5824,7 @@ NS.RegisterNamedMob(195092, {
 -- === END: 195092 ===
 
 -- === ENTRY: 196286 ===
--- generated: 924d2840bba5
+-- generated: ad92a4fb79c6
 NS.RegisterNamedMob(196286, {
     name = "Highland Snapper Hatchling",
     subtitle = "Turtle",
@@ -5975,7 +5840,6 @@ NS.RegisterNamedMob(196286, {
     summary = [=[
         Highland Snapper Hatchlings are turtles located at the Veiled Ossuary in Thaldraszus. They are often found near Highland Snappers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -5989,7 +5853,7 @@ NS.RegisterNamedMob(196286, {
 -- === END: 196286 ===
 
 -- === ENTRY: 204412 ===
--- generated: 912b969e5016
+-- generated: 8125f0327d26
 NS.RegisterNamedMob(204412, {
     name = "Grrrmrrsh Hrrnglscrrrm",
     subtitle = "Murloc",
@@ -6005,7 +5869,6 @@ NS.RegisterNamedMob(204412, {
     summary = [=[
         Grrrmrrsh Hrrnglscrrrm is a murloc version of Grommash Hellscream from Azmerloth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 408749,
@@ -6024,7 +5887,7 @@ NS.RegisterNamedMob(204412, {
 -- === END: 204412 ===
 
 -- === ENTRY: 205889 ===
--- generated: ac556ea1a316
+-- generated: 44a4e2fdfcc2
 NS.RegisterNamedMob(205889, {
     name = "Haywire Harvester",
     subtitle = "Mechano-tank",
@@ -6040,7 +5903,6 @@ NS.RegisterNamedMob(205889, {
     summary = [=[
         Haywire Harvesters are mechano-tanks from A.Z.E.R.O.T.H. located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417808,
@@ -6059,7 +5921,7 @@ NS.RegisterNamedMob(205889, {
 -- === END: 205889 ===
 
 -- === ENTRY: 206010 ===
--- generated: a4fd303b773e
+-- generated: 1f8c5fc3c806
 NS.RegisterNamedMob(206010, {
     name = "Hungering Ghoul (Time Rifts)",
     subtitle = "Ghoul · Scourge",
@@ -6077,7 +5939,6 @@ NS.RegisterNamedMob(206010, {
     summary = [=[
         Hungering Ghouls are ghouls from Azmourne located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 416743,
@@ -6093,7 +5954,7 @@ NS.RegisterNamedMob(206010, {
 -- === END: 206010 ===
 
 -- === ENTRY: 209127 ===
--- generated: fea06ffe9794
+-- generated: 0855696ffd09
 NS.RegisterNamedMob(209127, {
     name = "Infernal Boulder",
     subtitle = "Infernal · Burning Legion",
@@ -6110,7 +5971,6 @@ NS.RegisterNamedMob(209127, {
     summary = [=[
         Infernal Boulders are infernals chipped off from Invading Infernals in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419510,
@@ -6129,7 +5989,7 @@ NS.RegisterNamedMob(209127, {
 -- === END: 209127 ===
 
 -- === ENTRY: 191201 ===
--- generated: 92d1edbc372e
+-- generated: b70cfa95ed1b
 NS.RegisterNamedMob(191201, {
     name = "Hill Hunter",
     subtitle = "Ohuna",
@@ -6143,7 +6003,6 @@ NS.RegisterNamedMob(191201, {
         { "Status", "Killable" },
     },
     summary = [=[Hill Hunters are ohuna located in South Hold Gate in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -6159,7 +6018,7 @@ NS.RegisterNamedMob(191201, {
 -- === END: 191201 ===
 
 -- === ENTRY: 191240 ===
--- generated: 85a7f0113d60
+-- generated: 6e475aee6b9d
 NS.RegisterNamedMob(191240, {
     name = "Hillside Forager",
     subtitle = "Bear",
@@ -6174,7 +6033,6 @@ NS.RegisterNamedMob(191240, {
         { "Status", "Killable" },
     },
     summary = [=[Hillside Foragers are bears located in South Hold Gate in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -6188,7 +6046,7 @@ NS.RegisterNamedMob(191240, {
 -- === END: 191240 ===
 
 -- === ENTRY: 193126 ===
--- generated: e7d635ddf12d
+-- generated: 37ccf2665164
 NS.RegisterNamedMob(193126, {
     name = "Innumerable Ruination",
     subtitle = "Fire elemental",
@@ -6202,7 +6060,6 @@ NS.RegisterNamedMob(193126, {
         { "Status", "Killable" },
     },
     summary = [=[Innumerable Ruination is a fire elemental located at the Temporal Conflux in the Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395012,
@@ -6234,7 +6091,7 @@ NS.RegisterNamedMob(193126, {
 -- === END: 193126 ===
 
 -- === ENTRY: 186367 ===
--- generated: 8c7bf1072b3b
+-- generated: c3e42fbef710
 NS.RegisterNamedMob(186367, {
     name = "Ko'jo",
     subtitle = "Red drakonid · Primalists",
@@ -6249,7 +6106,6 @@ NS.RegisterNamedMob(186367, {
         { "Status", "Killable" },
     },
     summary = [=[Ko'jo is a red drakonid located in a cave accessed through Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -6276,7 +6132,7 @@ NS.RegisterNamedMob(186367, {
 -- === END: 186367 ===
 
 -- === ENTRY: 207821 ===
--- generated: 762637a76a31
+-- generated: 4815a32211b9
 NS.RegisterNamedMob(207821, {
     name = "Kirkessen the Zealous (Time Rifts)",
     subtitle = "Lich · Scourge",
@@ -6293,7 +6149,6 @@ NS.RegisterNamedMob(207821, {
     summary = [=[
         Kirkessen the Zealous is a lich from Azmourne located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418178,
@@ -6312,7 +6167,7 @@ NS.RegisterNamedMob(207821, {
 -- === END: 207821 ===
 
 -- === ENTRY: 199192 ===
--- generated: bcab41a58cb2
+-- generated: 344deb0c81f1
 NS.RegisterNamedMob(199192, {
     name = "Isles Gryphon",
     subtitle = "Gryphon",
@@ -6326,7 +6181,6 @@ NS.RegisterNamedMob(199192, {
         { "Status", "Killable" },
     },
     summary = [=[Isles Gryphons are gryphons located on the floating isles around Veiled Ossuary in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387205,
@@ -6342,7 +6196,7 @@ NS.RegisterNamedMob(199192, {
 -- === END: 199192 ===
 
 -- === ENTRY: 207596 ===
--- generated: d9c39f0e5f55
+-- generated: 07bf2b179830
 NS.RegisterNamedMob(207596, {
     name = "Eviscerator Kintara",
     subtitle = "Orc · Blood Horde",
@@ -6359,7 +6213,6 @@ NS.RegisterNamedMob(207596, {
     summary = [=[
         Eviscerator Kintara is an orc from Warlands located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417185,
@@ -6398,7 +6251,7 @@ NS.RegisterNamedMob(207596, {
 -- === END: 207596 ===
 
 -- === ENTRY: 192383 ===
--- generated: 278a4623791d
+-- generated: ca42fff871f0
 NS.RegisterNamedMob(192383, {
     name = "Iridescent Peafowl",
     subtitle = "Peafowl",
@@ -6413,7 +6266,6 @@ NS.RegisterNamedMob(192383, {
         { "Status", "Killable" },
     },
     summary = [=[Iridescent Peafowl are peafowl located at the Wild Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -6453,7 +6305,7 @@ NS.RegisterNamedMob(194051, {
 -- === END: 194051 ===
 
 -- === ENTRY: 209204 ===
--- generated: 9ad915522bc4
+-- generated: 120c2fa9db7f
 NS.RegisterNamedMob(209204, {
     name = "Fel Lieutenant Koltharius",
     subtitle = "Night elf · Burning Legion",
@@ -6470,7 +6322,6 @@ NS.RegisterNamedMob(209204, {
     summary = [=[
         Fel Lieutenant Koltharius is an alternate version of Koltharius located in the Passage of Time in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418256,
@@ -6516,7 +6367,7 @@ NS.RegisterNamedMob(209204, {
 -- === END: 209204 ===
 
 -- === ENTRY: 207594 ===
--- generated: e565651183c2
+-- generated: 51567f220889
 NS.RegisterNamedMob(207594, {
     name = "High Interrogator Kilandrelle",
     subtitle = "High elf · Great Glorious Alliance",
@@ -6533,7 +6384,6 @@ NS.RegisterNamedMob(207594, {
     summary = [=[
         High Interrogator Kilandrelle is a high elf from the Warlands located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 403169,
@@ -6574,7 +6424,7 @@ NS.RegisterNamedMob(207594, {
 -- === END: 207594 ===
 
 -- === ENTRY: 206765 ===
--- generated: c93a4ff77d27
+-- generated: efaff2a80983
 NS.RegisterNamedMob(206765, {
     name = "Invading Infernal (Time Rifts)",
     subtitle = "Infernal · Burning Legion",
@@ -6591,7 +6441,6 @@ NS.RegisterNamedMob(206765, {
     summary = [=[
         Invading Infernal is an infernal from Azewrath located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419355,
@@ -6652,7 +6501,7 @@ NS.RegisterNamedMob(208514, {
 -- === END: 208514 ===
 
 -- === ENTRY: 207918 ===
--- generated: 67dd1e9ab949
+-- generated: 78ac4b594c53
 NS.RegisterNamedMob(207918, {
     name = "Klaxxi Amber Shaper",
     subtitle = "Mantid · Klaxxi",
@@ -6669,7 +6518,6 @@ NS.RegisterNamedMob(207918, {
     summary = [=[
         Klaxxi Amber Shapers are mantid from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417778,
@@ -6690,7 +6538,7 @@ NS.RegisterNamedMob(207918, {
 -- === END: 207918 ===
 
 -- === ENTRY: 207915 ===
--- generated: a28b1b7ff9b1
+-- generated: aa3a3c6868d2
 NS.RegisterNamedMob(207915, {
     name = "Klaxxi Assassin",
     subtitle = "Mantid · Klaxxi",
@@ -6707,7 +6555,6 @@ NS.RegisterNamedMob(207915, {
     summary = [=[
         Klaxxi Assassins are mantid from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418624,
@@ -6721,7 +6568,7 @@ NS.RegisterNamedMob(207915, {
 -- === END: 207915 ===
 
 -- === ENTRY: 207922 ===
--- generated: b573e029400b
+-- generated: d01454657779
 NS.RegisterNamedMob(207922, {
     name = "Klaxxi Blade Lord",
     subtitle = "Mantid · Klaxxi",
@@ -6738,7 +6585,6 @@ NS.RegisterNamedMob(207922, {
     summary = [=[
         Klaxxi Blade Lords are mantid from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417751,
@@ -6759,7 +6605,7 @@ NS.RegisterNamedMob(207922, {
 -- === END: 207922 ===
 
 -- === ENTRY: 207923 ===
--- generated: 54263778b6ea
+-- generated: 3491bcf6bcd5
 NS.RegisterNamedMob(207923, {
     name = "Klaxxi Monstrosity",
     subtitle = "Kunchong · Klaxxi",
@@ -6776,7 +6622,6 @@ NS.RegisterNamedMob(207923, {
     summary = [=[
         Klaxxi Monstrosities are kunchong from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395967,
@@ -6797,7 +6642,7 @@ NS.RegisterNamedMob(207923, {
 -- === END: 207923 ===
 
 -- === ENTRY: 207916 ===
--- generated: 3f25de1f6322
+-- generated: 8d7a8cb3a6bf
 NS.RegisterNamedMob(207916, {
     name = "Klaxxi Warrior (Time Rifts)",
     subtitle = "Mantid · Klaxxi",
@@ -6814,7 +6659,6 @@ NS.RegisterNamedMob(207916, {
     summary = [=[
         Klaxxi Warriors are mantid from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396355,
@@ -6828,7 +6672,7 @@ NS.RegisterNamedMob(207916, {
 -- === END: 207916 ===
 
 -- === ENTRY: 204451 ===
--- generated: 14653c8334a8
+-- generated: 8747c5669be7
 NS.RegisterNamedMob(204451, {
     name = "Krrrn Trr Cryomancer",
     subtitle = "Murloc · Krrrn Trr",
@@ -6845,7 +6689,6 @@ NS.RegisterNamedMob(204451, {
     summary = [=[
         Krrrn Trr Cryomancers are murlocs from Azmerloth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -6866,7 +6709,7 @@ NS.RegisterNamedMob(204451, {
 -- === END: 204451 ===
 
 -- === ENTRY: 205821 ===
--- generated: 8842622dfdb0
+-- generated: df36b6881c6b
 NS.RegisterNamedMob(205821, {
     name = "Krrrn Trr Pyromancer",
     subtitle = "Murloc · Krrrn Trr",
@@ -6883,7 +6726,6 @@ NS.RegisterNamedMob(205821, {
     summary = [=[
         Krrrn Trr Pyromancers are murlocs from Azmerloth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371313,
@@ -6904,7 +6746,7 @@ NS.RegisterNamedMob(205821, {
 -- === END: 205821 ===
 
 -- === ENTRY: 192718 ===
--- generated: bce8a43227d2
+-- generated: 508c8089b92d
 NS.RegisterNamedMob(192718, {
     name = "Maiden of Diligence",
     subtitle = "Titanic watcher",
@@ -6918,7 +6760,6 @@ NS.RegisterNamedMob(192718, {
         { "Status", "Killable" },
     },
     summary = [=[Maiden of Diligence is a titanic watcher located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393811,
@@ -6951,7 +6792,7 @@ NS.RegisterNamedMob(192718, {
 -- === END: 192718 ===
 
 -- === ENTRY: 187218 ===
--- generated: b5b9ec1d2051
+-- generated: bad87f80e96a
 NS.RegisterNamedMob(187218, {
     name = "Magmaclaw Raider",
     subtitle = "Tarasek · Primalists",
@@ -6966,7 +6807,6 @@ NS.RegisterNamedMob(187218, {
         { "Status", "Killable" },
     },
     summary = [=[Magmaclaw Raiders are tarasek found at South Hold Gate in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390169,
@@ -6984,7 +6824,7 @@ NS.RegisterNamedMob(187218, {
 -- === END: 187218 ===
 
 -- === ENTRY: 193414 ===
--- generated: 9f7e3818759a
+-- generated: 64df2f80048f
 NS.RegisterNamedMob(193414, {
     name = "Magmasworn Flameweaver",
     subtitle = "Primalists",
@@ -6997,7 +6837,6 @@ NS.RegisterNamedMob(193414, {
         { "Status", "Killable" },
     },
     summary = [=[Magmasworn Flameweavers are blood elves and night elves located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378012,
@@ -7031,7 +6870,7 @@ NS.RegisterNamedMob(193414, {
 -- === END: 193414 ===
 
 -- === ENTRY: 190420 ===
--- generated: 7d3f1eb6a7e3
+-- generated: c72fdc6782b8
 NS.RegisterNamedMob(190420, {
     name = "Magmasworn Rockcleaver",
     subtitle = "Orc · Primalists",
@@ -7047,7 +6886,6 @@ NS.RegisterNamedMob(190420, {
         { "Status", "Killable" },
     },
     summary = [=[Magmasworn Rockcleavers are orcs located in South Hold Gate in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -7087,7 +6925,7 @@ NS.RegisterNamedMob(190420, {
 -- === END: 190420 ===
 
 -- === ENTRY: 189538 ===
--- generated: 78df9a81bd88
+-- generated: 42b9f6161943
 NS.RegisterNamedMob(189538, {
     name = "Magmatalon",
     subtitle = "Proto-dragon · Primalists",
@@ -7103,7 +6941,6 @@ NS.RegisterNamedMob(189538, {
         { "Status", "Killable" },
     },
     summary = [=[Magmatalon is a proto-dragon located at South Hold Gate in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391982,
@@ -7131,7 +6968,7 @@ NS.RegisterNamedMob(189538, {
 -- === END: 189538 ===
 
 -- === ENTRY: 192720 ===
--- generated: ea4b7d05317c
+-- generated: 3682bd91ee10
 NS.RegisterNamedMob(192720, {
     name = "Maiden of Patience",
     subtitle = "Titanic watcher",
@@ -7145,7 +6982,6 @@ NS.RegisterNamedMob(192720, {
         { "Status", "Killable" },
     },
     summary = [=[The Maiden of Patience is a titanic watcher located at Tyrhold in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387740,
@@ -7188,7 +7024,7 @@ NS.RegisterNamedMob(192720, {
 -- === END: 192720 ===
 
 -- === ENTRY: 190212 ===
--- generated: 33f2fa5946b2
+-- generated: 87cfe5a1b187
 NS.RegisterNamedMob(190212, {
     name = "Magmasworn Lavablade",
     subtitle = "Dark Iron dwarf · Primalists",
@@ -7204,7 +7040,6 @@ NS.RegisterNamedMob(190212, {
         { "Status", "Killable" },
     },
     summary = [=[Magmasworn Lavablades are Dark Iron dwarves found at South Hold Gate in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378150,
@@ -7240,7 +7075,7 @@ NS.RegisterNamedMob(190212, {
 -- === END: 190212 ===
 
 -- === ENTRY: 193273 ===
--- generated: 1ea14ea87a73
+-- generated: 73ddcf486412
 NS.RegisterNamedMob(193273, {
     name = "Liskron the Dazzling",
     subtitle = "Peafowl",
@@ -7254,7 +7089,6 @@ NS.RegisterNamedMob(193273, {
         { "Status", "Killable" },
     },
     summary = [=[Liskron the Dazzling is a peafowl located in the Gardens of Unity in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394746,
@@ -7282,7 +7116,7 @@ NS.RegisterNamedMob(193273, {
 -- === END: 193273 ===
 
 -- === ENTRY: 190210 ===
--- generated: 3ba66db03fc3
+-- generated: 9e20edb121da
 NS.RegisterNamedMob(190210, {
     name = "Magmasworn Earthshaper",
     subtitle = "Jungle troll · Primalists",
@@ -7297,7 +7131,6 @@ NS.RegisterNamedMob(190210, {
         { "Status", "Killable" },
     },
     summary = [=[Magmasworn Earthshapers are jungle trolls located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379134,
@@ -7331,7 +7164,7 @@ NS.RegisterNamedMob(190210, {
 -- === END: 190210 ===
 
 -- === ENTRY: 196599 ===
--- generated: 0d317ba11fdc
+-- generated: f08899c5f88f
 NS.RegisterNamedMob(196599, {
     name = "Magmaticus",
     subtitle = "Fire revenant · Primalists",
@@ -7348,7 +7181,6 @@ NS.RegisterNamedMob(196599, {
     summary = [=[
         Magmaticus is a fire revenant that appears from the Primalist Reinforcement Portal in Emberslate Cavern in Thaldraszus, when Maldra Flametongue is closing the portal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391914,
@@ -7376,7 +7208,7 @@ NS.RegisterNamedMob(196599, {
 -- === END: 196599 ===
 
 -- === ENTRY: 206925 ===
--- generated: 5dda3a5ef6d4
+-- generated: d1f9b19f9c5e
 NS.RegisterNamedMob(206925, {
     name = "Fel-Watcher Mara",
     subtitle = "Titan watcher",
@@ -7392,7 +7224,6 @@ NS.RegisterNamedMob(206925, {
     summary = [=[
         Fel-Watcher Mara is a fel-corrupted titan watcher from Azewrath located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419337,
@@ -7413,7 +7244,7 @@ NS.RegisterNamedMob(206925, {
 -- === END: 206925 ===
 
 -- === ENTRY: 207592 ===
--- generated: 274d8b3502af
+-- generated: 62a0b73c1146
 NS.RegisterNamedMob(207592, {
     name = "Margosh the Smoker",
     subtitle = "Orc · Blood Horde",
@@ -7428,7 +7259,6 @@ NS.RegisterNamedMob(207592, {
         { "Status", "Killable" },
     },
     summary = [=[Margosh the Smoker is an orc located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415559,
@@ -7467,7 +7297,7 @@ NS.RegisterNamedMob(207592, {
 -- === END: 207592 ===
 
 -- === ENTRY: 206131 ===
--- generated: 1d72af7f3111
+-- generated: 3cc30fe5a169
 NS.RegisterNamedMob(206131, {
     name = "Meantron 7000",
     subtitle = "Blingtron",
@@ -7483,7 +7313,6 @@ NS.RegisterNamedMob(206131, {
     summary = [=[
         Meantron 7000 is a blingtron from A.Z.E.R.O.T.H. located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417675,
@@ -7538,7 +7367,7 @@ NS.RegisterNamedMob(184334, {
 -- === END: 184334 ===
 
 -- === ENTRY: 198343 ===
--- generated: 632ab3ac34d1
+-- generated: edf45e8bd912
 NS.RegisterNamedMob(198343, {
     name = "Malfunctioning Protector",
     subtitle = "Stone golem",
@@ -7552,7 +7381,6 @@ NS.RegisterNamedMob(198343, {
         { "Status", "Killable" },
     },
     summary = [=[Malfunctioning Protectors are stone golems located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393368,
@@ -7584,7 +7412,7 @@ NS.RegisterNamedMob(198343, {
 -- === END: 198343 ===
 
 -- === ENTRY: 193948 ===
--- generated: b0f13a510365
+-- generated: 3d00081ccbf8
 NS.RegisterNamedMob(193948, {
     name = "Mistyvale Mauler",
     subtitle = "Flightless",
@@ -7598,7 +7426,6 @@ NS.RegisterNamedMob(193948, {
         { "Status", "Killable" },
     },
     summary = [=[Mistyvale Maulers are blue drakonid and black drakonid located in the Misty Vale in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375363,
@@ -7659,7 +7486,7 @@ NS.RegisterNamedMob(196639, {
 -- === END: 196639 ===
 
 -- === ENTRY: 193311 ===
--- generated: 4ee77a80f52a
+-- generated: e2332a1b5c40
 NS.RegisterNamedMob(193311, {
     name = "Melkhop",
     subtitle = "Hornswog",
@@ -7673,7 +7500,6 @@ NS.RegisterNamedMob(193311, {
         { "Status", "Killable" },
     },
     summary = [=[Melkhop is a hornswog that spawns at the Cascades in Thaldraszus during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390934,
@@ -7694,7 +7520,7 @@ NS.RegisterNamedMob(193311, {
 -- === END: 193311 ===
 
 -- === ENTRY: 196624 ===
--- generated: 3733f89ed8c9
+-- generated: bd97b47d13c3
 NS.RegisterNamedMob(196624, {
     name = "Mistyvale Stonecarver",
     subtitle = "Black drakonid · Flightless",
@@ -7709,7 +7535,6 @@ NS.RegisterNamedMob(196624, {
         { "Status", "Killable" },
     },
     summary = [=[Mistyvale Stonecarvers are black drakonid located in Emberslate Cavern in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387398,
@@ -7744,7 +7569,7 @@ NS.RegisterNamedMob(196624, {
 -- === END: 196624 ===
 
 -- === ENTRY: 196634 ===
--- generated: 2087cfef4fec
+-- generated: f8d8314c4504
 NS.RegisterNamedMob(196634, {
     name = "Mistyvale Insurgent",
     subtitle = "Red dragonspawn · Flightless",
@@ -7759,7 +7584,6 @@ NS.RegisterNamedMob(196634, {
         { "Status", "Killable" },
     },
     summary = [=[Mistyvale Insurgents are red dragonspawn located in Emberslate Cavern in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391898,
@@ -7794,7 +7618,7 @@ NS.RegisterNamedMob(196634, {
 -- === END: 196634 ===
 
 -- === ENTRY: 202941 ===
--- generated: 8b3ff81ab5b2
+-- generated: 33d7150ebcf5
 NS.RegisterNamedMob(202941, {
     name = "Memory of a Master",
     subtitle = "Projection",
@@ -7808,7 +7632,6 @@ NS.RegisterNamedMob(202941, {
         { "Location", "Veiled Ossuary, Thaldraszus" },
     },
     summary = [=[Memory of a Master is a projection of the Lich King located in the Veiled Ossuary in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406765,
@@ -7851,7 +7674,7 @@ NS.RegisterNamedMob(202941, {
 -- === END: 202941 ===
 
 -- === ENTRY: 193973 ===
--- generated: 466701c0d8f9
+-- generated: cb7c44de5242
 NS.RegisterNamedMob(193973, {
     name = "Mistyvale Splashcaster",
     subtitle = "Blue dragonspawn · Flightless",
@@ -7866,7 +7689,6 @@ NS.RegisterNamedMob(193973, {
         { "Status", "Killable" },
     },
     summary = [=[Mistyvale Splashcasters are blue dragonspawn located in the Misty Vale in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391825,
@@ -7901,7 +7723,7 @@ NS.RegisterNamedMob(193973, {
 -- === END: 193973 ===
 
 -- === ENTRY: 202943 ===
--- generated: 7c7cd02cdd4b
+-- generated: 08da3751569c
 NS.RegisterNamedMob(202943, {
     name = "Memory of a Betrayer",
     subtitle = "Projection",
@@ -7915,7 +7737,6 @@ NS.RegisterNamedMob(202943, {
         { "Location", "Veiled Ossuary, Thaldraszus" },
     },
     summary = [=[Memory of a Betrayer is a projection of Neltharion located in the Veiled Ossuary in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406752,
@@ -7953,7 +7774,7 @@ NS.RegisterNamedMob(202943, {
 -- === END: 202943 ===
 
 -- === ENTRY: 202940 ===
--- generated: 3ef21e3127b0
+-- generated: efea529988d8
 NS.RegisterNamedMob(202940, {
     name = "Memory of a Traitorous Sister",
     subtitle = "Projection",
@@ -7970,7 +7791,6 @@ NS.RegisterNamedMob(202940, {
     summary = [=[
         Memory of a Traitorous Sister is a projection of Alexstrasza located in the Veiled Ossuary in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406260,
@@ -8016,7 +7836,7 @@ NS.RegisterNamedMob(202940, {
 -- === END: 202940 ===
 
 -- === ENTRY: 193969 ===
--- generated: 2b1092255ec8
+-- generated: 3ee9724f6385
 NS.RegisterNamedMob(193969, {
     name = "Mistyvale Firestarter",
     subtitle = "Red dragonspawn · Flightless",
@@ -8031,7 +7851,6 @@ NS.RegisterNamedMob(193969, {
         { "Status", "Killable" },
     },
     summary = [=[Mistyvale Firestarters are red dragonspawn located in the Misty Vale in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391898,
@@ -8066,7 +7885,7 @@ NS.RegisterNamedMob(193969, {
 -- === END: 193969 ===
 
 -- === ENTRY: 189243 ===
--- generated: 986eb3df5f92
+-- generated: 41298564560a
 NS.RegisterNamedMob(189243, {
     name = "Alora Mistbreeze",
     subtitle = "Tauren · Primalists",
@@ -8081,7 +7900,6 @@ NS.RegisterNamedMob(189243, {
         { "Status", "Killable" },
     },
     summary = [=[Alora Mistbreeze is a powerful Primalist tauren located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389474,
@@ -8124,7 +7942,7 @@ NS.RegisterNamedMob(189243, {
 -- === END: 189243 ===
 
 -- === ENTRY: 206132 ===
--- generated: 81a8e1ef8960
+-- generated: fadc57f4cfec
 NS.RegisterNamedMob(206132, {
     name = "Meantron Prototype",
     subtitle = "Blingtron",
@@ -8140,7 +7958,6 @@ NS.RegisterNamedMob(206132, {
     summary = [=[
         Meantron Prototype is a blingtron from A.Z.E.R.O.T.H. located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417675,
@@ -8175,7 +7992,7 @@ NS.RegisterNamedMob(206132, {
 -- === END: 206132 ===
 
 -- === ENTRY: 207539 ===
--- generated: 8e335bd724bd
+-- generated: 493f838b3a8e
 NS.RegisterNamedMob(207539, {
     name = "Mechanized Mekgineer Hologram",
     subtitle = "Projection",
@@ -8190,7 +8007,6 @@ NS.RegisterNamedMob(207539, {
     summary = [=[
         Mechanized Mekgineer Hologram is a projection of a leper gnome located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417784,
@@ -8214,7 +8030,7 @@ NS.RegisterNamedMob(207539, {
 -- === END: 207539 ===
 
 -- === ENTRY: 205037 ===
--- generated: f4e4eb695c51
+-- generated: e995e1cd8687
 NS.RegisterNamedMob(205037, {
     name = "Minion of Deathwingurlugull",
     subtitle = "Murloc",
@@ -8230,7 +8046,6 @@ NS.RegisterNamedMob(205037, {
     summary = [=[
         Minion of Deathwingurlugull is a murloc located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396856,
@@ -8278,7 +8093,7 @@ NS.RegisterNamedMob(198226, {
 -- === END: 198226 ===
 
 -- === ENTRY: 197438 ===
--- generated: 6adbc07b8f5c
+-- generated: 9edb57590203
 NS.RegisterNamedMob(197438, {
     name = "Mountainside Dapple",
     subtitle = "Vorquin",
@@ -8292,7 +8107,6 @@ NS.RegisterNamedMob(197438, {
         { "Status", "Killable" },
     },
     summary = [=[Mountainside Dapples are vorquin located at Shadow Pass in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -8311,7 +8125,7 @@ NS.RegisterNamedMob(197438, {
 -- === END: 197438 ===
 
 -- === ENTRY: 189244 ===
--- generated: 5db651aefaad
+-- generated: eae99d3cf8ae
 NS.RegisterNamedMob(189244, {
     name = "Morgg",
     subtitle = "Orc · Primalists",
@@ -8326,7 +8140,6 @@ NS.RegisterNamedMob(189244, {
         { "Status", "Killable" },
     },
     summary = [=[Morgg is an orc located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394770,
@@ -8354,7 +8167,7 @@ NS.RegisterNamedMob(189244, {
 -- === END: 189244 ===
 
 -- === ENTRY: 196176 ===
--- generated: 23effbf748f2
+-- generated: 8ef10a29edf3
 NS.RegisterNamedMob(196176, {
     name = "Mosshide Basilisk",
     subtitle = "Basilisk",
@@ -8368,7 +8181,6 @@ NS.RegisterNamedMob(196176, {
         { "Status", "Killable" },
     },
     summary = [=[Mosshide Basilisks are basilisks located at the Veiled Ossuary in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374719,
@@ -8396,7 +8208,7 @@ NS.RegisterNamedMob(196176, {
 -- === END: 196176 ===
 
 -- === ENTRY: 192640 ===
--- generated: 02c54efd323a
+-- generated: c61adb443596
 NS.RegisterNamedMob(192640, {
     name = "Mountain Herdstallion",
     subtitle = "Vorquin",
@@ -8410,7 +8222,6 @@ NS.RegisterNamedMob(192640, {
         { "Status", "Killable" },
     },
     summary = [=[Mountain Herdstallions are vorquin located at Rebellious Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -8424,7 +8235,7 @@ NS.RegisterNamedMob(192640, {
 -- === END: 192640 ===
 
 -- === ENTRY: 193668 ===
--- generated: 75923b644d4f
+-- generated: ea8b170bbcf4
 NS.RegisterNamedMob(193668, {
     name = "Lookout Mordren",
     subtitle = "Dark Iron dwarf · Primalists",
@@ -8439,7 +8250,6 @@ NS.RegisterNamedMob(193668, {
         { "Status", "Killable" },
     },
     summary = [=[Lookout Mordren is a Dark Iron dwarf found atop a tower at South Hold Gate in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394903,
@@ -8470,7 +8280,7 @@ NS.RegisterNamedMob(193668, {
 -- === END: 193668 ===
 
 -- === ENTRY: 197346 ===
--- generated: 2795d335ca59
+-- generated: 9a7c9f17f352
 NS.RegisterNamedMob(197346, {
     name = "Mudgatu",
     subtitle = "Ooze",
@@ -8484,7 +8294,6 @@ NS.RegisterNamedMob(197346, {
         { "Status", "Killable" },
     },
     summary = [=[Mudgatu is an ooze located in the Serene Dreams Spa in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390210,
@@ -8506,7 +8315,7 @@ NS.RegisterNamedMob(197346, {
 -- === END: 197346 ===
 
 -- === ENTRY: 192374 ===
--- generated: d1eebe0d7c7b
+-- generated: 9d15a7aa78b7
 NS.RegisterNamedMob(192374, {
     name = "Mountain Boghopper",
     subtitle = "Hornswog",
@@ -8520,7 +8329,6 @@ NS.RegisterNamedMob(192374, {
         { "Status", "Killable" },
     },
     summary = [=[Mountain Boghoppers are hornswogs located at the Wild Cliffs and Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378222,
@@ -8534,7 +8342,7 @@ NS.RegisterNamedMob(192374, {
 -- === END: 192374 ===
 
 -- === ENTRY: 192518 ===
--- generated: 8e9c812a6aec
+-- generated: 2126838ba1f0
 NS.RegisterNamedMob(192518, {
     name = "Muckling",
     subtitle = "Water elemental",
@@ -8551,7 +8359,6 @@ NS.RegisterNamedMob(192518, {
     summary = [=[
         Mucklings are water elementals located at the Fetid Encampment in Thaldraszus. They are being empowered by the nearby Fetid Muckbinders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377750,
@@ -8565,7 +8372,7 @@ NS.RegisterNamedMob(192518, {
 -- === END: 192518 ===
 
 -- === ENTRY: 195365 ===
--- generated: 723ef1462c2a
+-- generated: c36017c49f02
 NS.RegisterNamedMob(195365, {
     name = "Mountain Stonefang",
     subtitle = "Rockfang",
@@ -8579,7 +8386,6 @@ NS.RegisterNamedMob(195365, {
         { "Status", "Killable" },
     },
     summary = [=[Mountain Stonefangs are rockfangs located at Steelcliff Passage in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374029,
@@ -8598,7 +8404,7 @@ NS.RegisterNamedMob(195365, {
 -- === END: 195365 ===
 
 -- === ENTRY: 192377 ===
--- generated: 0754bb98bd64
+-- generated: b1f47563e8ba
 NS.RegisterNamedMob(192377, {
     name = "Mountainside Grizzly",
     subtitle = "Bear",
@@ -8612,7 +8418,6 @@ NS.RegisterNamedMob(192377, {
         { "Status", "Killable" },
     },
     summary = [=[Mountainside Grizzlies are bears located at the Wild Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -8636,7 +8441,7 @@ NS.RegisterNamedMob(192377, {
 -- === END: 192377 ===
 
 -- === ENTRY: 192379 ===
--- generated: d6bc0c676620
+-- generated: 40a8df41093e
 NS.RegisterNamedMob(192379, {
     name = "Mountain Scarab",
     subtitle = "Beetle",
@@ -8651,7 +8456,6 @@ NS.RegisterNamedMob(192379, {
         { "Status", "Killable" },
     },
     summary = [=[Mountain Scarabs are beetles located at Steelcliff Passage in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -8665,7 +8469,7 @@ NS.RegisterNamedMob(192379, {
 -- === END: 192379 ===
 
 -- === ENTRY: 195430 ===
--- generated: 3ff7a55a4796
+-- generated: 8f893be1be32
 NS.RegisterNamedMob(195430, {
     name = "Molkeej",
     subtitle = "Basilisk",
@@ -8679,7 +8483,6 @@ NS.RegisterNamedMob(195430, {
         { "Status", "Killable" },
     },
     summary = [=[Molkeej is a basilisk that spawns at the Steelcliff Passage in Thaldraszus during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392435,
@@ -8706,7 +8509,7 @@ NS.RegisterNamedMob(195430, {
 -- === END: 195430 ===
 
 -- === ENTRY: 204515 ===
--- generated: a382911cec1f
+-- generated: 9cb16d1df401
 NS.RegisterNamedMob(204515, {
     name = "MR-7 Gutcutter",
     subtitle = "Murloc · MR-7",
@@ -8723,7 +8526,6 @@ NS.RegisterNamedMob(204515, {
     summary = [=[
         MR-7 Gutcutters are murlocs from Azmerloth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414466,
@@ -8737,7 +8539,7 @@ NS.RegisterNamedMob(204515, {
 -- === END: 204515 ===
 
 -- === ENTRY: 205825 ===
--- generated: d7099ea359be
+-- generated: bad65955e602
 NS.RegisterNamedMob(205825, {
     name = "MR-7 Shadowflipper",
     subtitle = "Murloc · MR-7",
@@ -8754,7 +8556,6 @@ NS.RegisterNamedMob(205825, {
     summary = [=[
         MR-7 Shadowflippers are murlocs from Azmerloth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414468,
@@ -8768,7 +8569,7 @@ NS.RegisterNamedMob(205825, {
 -- === END: 205825 ===
 
 -- === ENTRY: 205824 ===
--- generated: 60c01f3c3a7d
+-- generated: 9c683ca54860
 NS.RegisterNamedMob(205824, {
     name = "MR-7 Tangler",
     subtitle = "Murloc · MR-7",
@@ -8785,7 +8586,6 @@ NS.RegisterNamedMob(205824, {
     summary = [=[
         MR-7 Tanglers are murlocs from Azmerloth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414463,
@@ -8799,7 +8599,7 @@ NS.RegisterNamedMob(205824, {
 -- === END: 205824 ===
 
 -- === ENTRY: 201549 ===
--- generated: 6240a7b2366f
+-- generated: 1ba6ed67de57
 NS.RegisterNamedMob(201549, {
     name = "Morlash",
     subtitle = "Lasher",
@@ -8813,7 +8613,6 @@ NS.RegisterNamedMob(201549, {
         { "Status", "Killable" },
     },
     summary = [=[Morlash is a lasher located in Tyrhold in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387290,
@@ -8879,7 +8678,7 @@ NS.RegisterNamedMob(190635, {
 -- === END: 190635 ===
 
 -- === ENTRY: 193735 ===
--- generated: 8ec5b28b1942
+-- generated: f00d8cd9eaa3
 NS.RegisterNamedMob(193735, {
     name = "Moth'go Deeploom",
     subtitle = "Hydra",
@@ -8893,7 +8692,6 @@ NS.RegisterNamedMob(193735, {
         { "Status", "Killable" },
     },
     summary = [=[Moth'go Deeploom is a hydra located in the Waking Shores and Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388696,
@@ -8960,7 +8758,7 @@ NS.RegisterNamedMob(197953, {
 -- === END: 197953 ===
 
 -- === ENTRY: 193210 ===
--- generated: bd2e219fc0a1
+-- generated: 91dd80961ded
 NS.RegisterNamedMob(193210, {
     name = "Phleep",
     subtitle = "Gnome",
@@ -8974,7 +8772,6 @@ NS.RegisterNamedMob(193210, {
         { "Status", "Killable" },
     },
     summary = [=[Phleep is a gnome located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 299502,
@@ -9007,7 +8804,7 @@ NS.RegisterNamedMob(193210, {
 -- === END: 193210 ===
 
 -- === ENTRY: 189733 ===
--- generated: b9a5853db8ff
+-- generated: eb0d1fd3ec2c
 NS.RegisterNamedMob(189733, {
     name = "Panicked Cliffhorn",
     subtitle = "Argali",
@@ -9023,7 +8820,6 @@ NS.RegisterNamedMob(189733, {
     summary = [=[
         Panicked Cliffhorns are argali located in the Passage of Time in Thaldraszus. Most are found fighting off Embertooth Spearhunters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -9037,7 +8833,7 @@ NS.RegisterNamedMob(189733, {
 -- === END: 189733 ===
 
 -- === ENTRY: 189521 ===
--- generated: 635e9e42870b
+-- generated: bd95c30b7e30
 NS.RegisterNamedMob(189521, {
     name = "Noble Winghunter",
     subtitle = "Ohuna",
@@ -9051,7 +8847,6 @@ NS.RegisterNamedMob(189521, {
         { "Status", "Killable" },
     },
     summary = [=[Noble Winghunters are ohuna located at the Gardens of Unity in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -9087,7 +8882,7 @@ NS.RegisterNamedMob(195310, {
 -- === END: 195310 ===
 
 -- === ENTRY: 193688 ===
--- generated: 3e3fd5322466
+-- generated: e13281e8672b
 NS.RegisterNamedMob(193688, {
     name = "Phenran",
     subtitle = "Titan watcher",
@@ -9101,7 +8896,6 @@ NS.RegisterNamedMob(193688, {
         { "Status", "Killable" },
     },
     summary = [=[Phenran is a titan watcher located in Tyrhold in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382025,
@@ -9148,7 +8942,7 @@ NS.RegisterNamedMob(193688, {
 -- === END: 193688 ===
 
 -- === ENTRY: 201550 ===
--- generated: 5b6226557b3b
+-- generated: 8fba45cbb961
 NS.RegisterNamedMob(201550, {
     name = "Overloading Defense Matrix",
     subtitle = "Titan orb",
@@ -9162,7 +8956,6 @@ NS.RegisterNamedMob(201550, {
         { "Status", "Killable" },
     },
     summary = [=[Overloading Defense Matrix is a titan orb located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385959,
@@ -9190,7 +8983,7 @@ NS.RegisterNamedMob(201550, {
 -- === END: 201550 ===
 
 -- === ENTRY: 205874 ===
--- generated: 3343dd5e690f
+-- generated: a8381d23fe26
 NS.RegisterNamedMob(205874, {
     name = "High Keeper Orendi",
     subtitle = "Titanic watcher",
@@ -9206,7 +8999,6 @@ NS.RegisterNamedMob(205874, {
     summary = [=[
         High Keeper Orendi is a titanic watcher located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387508,
@@ -9225,7 +9017,7 @@ NS.RegisterNamedMob(205874, {
 -- === END: 205874 ===
 
 -- === ENTRY: 205823 ===
--- generated: 3d985335284f
+-- generated: f78e532d0d98
 NS.RegisterNamedMob(205823, {
     name = "Murloc Gillbeater",
     subtitle = "Murhulk",
@@ -9241,7 +9033,6 @@ NS.RegisterNamedMob(205823, {
     summary = [=[
         Murloc Gillbeaters are murhulks from Azmerloth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414665,
@@ -9285,7 +9076,7 @@ NS.RegisterNamedMob(208535, {
 -- === END: 208535 ===
 
 -- === ENTRY: 205428 ===
--- generated: 42c48db97772
+-- generated: ee5ff72a4026
 NS.RegisterNamedMob(205428, {
     name = "Peeved",
     subtitle = "Gnomebot",
@@ -9299,7 +9090,6 @@ NS.RegisterNamedMob(205428, {
         { "Status", "Destroyable" },
     },
     summary = [=[Peeved is a gnomebot located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417738,
@@ -9342,7 +9132,7 @@ NS.RegisterNamedMob(208357, {
 -- === END: 208357 ===
 
 -- === ENTRY: 207593 ===
--- generated: b7cdb9b21c97
+-- generated: 6eeeccb996e4
 NS.RegisterNamedMob(207593, {
     name = "Sky-Commander Gadrius Orcbane",
     subtitle = "Human · Great Glorious Alliance",
@@ -9358,7 +9148,6 @@ NS.RegisterNamedMob(207593, {
     summary = [=[
         Sky-Commander Gadrius Orcbane is a human located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417396,
@@ -9399,7 +9188,7 @@ NS.RegisterNamedMob(207593, {
 -- === END: 207593 ===
 
 -- === ENTRY: 208211 ===
--- generated: 72d423d03aca
+-- generated: 7f1b2a19e74f
 NS.RegisterNamedMob(208211, {
     name = "Supreme General Pa'valak",
     subtitle = "Mantid",
@@ -9415,7 +9204,6 @@ NS.RegisterNamedMob(208211, {
     summary = [=[
         Supreme General Pa'valak is an alternate version of General Pa'valak from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418796,
@@ -9456,7 +9244,7 @@ NS.RegisterNamedMob(191202, {
 -- === END: 191202 ===
 
 -- === ENTRY: 193130 ===
--- generated: 972dbe2527f7
+-- generated: c2f25745572c
 NS.RegisterNamedMob(193130, {
     name = "Pleasant Alpha",
     subtitle = "Vorquin",
@@ -9470,7 +9258,6 @@ NS.RegisterNamedMob(193130, {
         { "Status", "Killable" },
     },
     summary = [=[Pleasant Alpha is a vorquin located in Pleasant Hill in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384629,
@@ -9503,7 +9290,7 @@ NS.RegisterNamedMob(193130, {
 -- === END: 193130 ===
 
 -- === ENTRY: 194656 ===
--- generated: 32b543b69fe8
+-- generated: 29b6df48a629
 NS.RegisterNamedMob(194656, {
     name = "Primalist Surgecrusher",
     subtitle = "Draenei · Primalists",
@@ -9519,7 +9306,6 @@ NS.RegisterNamedMob(194656, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Surgecrushers are draenei located in Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378129,
@@ -9567,7 +9353,7 @@ NS.RegisterNamedMob(197636, {
 -- === END: 197636 ===
 
 -- === ENTRY: 194219 ===
--- generated: 1283477bbd86
+-- generated: 47f74dd94e99
 NS.RegisterNamedMob(194219, {
     name = "Primal Waterspout",
     subtitle = "Water elemental",
@@ -9581,7 +9367,6 @@ NS.RegisterNamedMob(194219, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Waterspouts are water elementals located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 372862,
@@ -9599,7 +9384,7 @@ NS.RegisterNamedMob(194219, {
 -- === END: 194219 ===
 
 -- === ENTRY: 197185 ===
--- generated: 7f0e0bbec103
+-- generated: be4345a497c5
 NS.RegisterNamedMob(197185, {
     name = "Primalist Recruiter",
     subtitle = "Primalists",
@@ -9613,7 +9398,6 @@ NS.RegisterNamedMob(197185, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Recruiters are blood elves and night elves located in the Misty Vale in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378012,
@@ -9647,7 +9431,7 @@ NS.RegisterNamedMob(197185, {
 -- === END: 197185 ===
 
 -- === ENTRY: 194291 ===
--- generated: 96d7a7707f94
+-- generated: db1bea0277c9
 NS.RegisterNamedMob(194291, {
     name = "Primal Stonekin",
     subtitle = "Earth elemental · Primalists",
@@ -9663,7 +9447,6 @@ NS.RegisterNamedMob(194291, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Stonekin are earth elementals located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378454,
@@ -9683,7 +9466,7 @@ NS.RegisterNamedMob(194291, {
 -- === END: 194291 ===
 
 -- === ENTRY: 198723 ===
--- generated: 432578a079cd
+-- generated: d7f7f9aabb4c
 NS.RegisterNamedMob(198723, {
     name = "Primalist Floodweaver",
     subtitle = "Jungle troll · Primalists",
@@ -9699,7 +9482,6 @@ NS.RegisterNamedMob(198723, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Floodweavers are jungle trolls located in Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383084,
@@ -9717,7 +9499,7 @@ NS.RegisterNamedMob(198723, {
 -- === END: 198723 ===
 
 -- === ENTRY: 198725 ===
--- generated: a7d5cb0a7d2b
+-- generated: 30f403ebe27f
 NS.RegisterNamedMob(198725, {
     name = "Primalist Earthshaker",
     subtitle = "Orc · Primalists",
@@ -9733,7 +9515,6 @@ NS.RegisterNamedMob(198725, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Earthshakers are orcs located in Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -9753,7 +9534,7 @@ NS.RegisterNamedMob(198725, {
 -- === END: 198725 ===
 
 -- === ENTRY: 194303 ===
--- generated: b77b6af4a59d
+-- generated: 41085702e2cc
 NS.RegisterNamedMob(194303, {
     name = "Primalist Shardbreaker",
     subtitle = "Tauren · Primalists",
@@ -9769,7 +9550,6 @@ NS.RegisterNamedMob(194303, {
         { "Status", "Killable" },
     },
     summary = [=[Primalist Shardbreakers are tauren located in Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391915,
@@ -9814,7 +9594,7 @@ NS.RegisterNamedMob(195871, {
 -- === END: 195871 ===
 
 -- === ENTRY: 195322 ===
--- generated: 595d7cd19960
+-- generated: 84ef9c1c963b
 NS.RegisterNamedMob(195322, {
     name = "Qu'ruk the Time-Lost",
     subtitle = "Quilboar brute · Briarback tribe",
@@ -9829,7 +9609,6 @@ NS.RegisterNamedMob(195322, {
         { "Status", "Killable" },
     },
     summary = [=[Qu'ruk the Time-Lost is a quilboar brute located at the Temporal Conflux in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -9872,7 +9651,7 @@ NS.RegisterNamedMob(195322, {
 -- === END: 195322 ===
 
 -- === ENTRY: 189039 ===
--- generated: fc6fdee7b0d5
+-- generated: 7e4dea783e97
 NS.RegisterNamedMob(189039, {
     name = "Primordial Hail",
     subtitle = "Ice elemental",
@@ -9886,7 +9665,6 @@ NS.RegisterNamedMob(189039, {
         { "Status", "Killable" },
     },
     summary = [=[Primordial Hail is a large ice elemental located at Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394479,
@@ -9911,7 +9689,7 @@ NS.RegisterNamedMob(189039, {
 -- === END: 189039 ===
 
 -- === ENTRY: 189040 ===
--- generated: 47c035ffce80
+-- generated: 244c865044ad
 NS.RegisterNamedMob(189040, {
     name = "Provoked Geode",
     subtitle = "Earth elemental",
@@ -9925,7 +9703,6 @@ NS.RegisterNamedMob(189040, {
         { "Status", "Killable" },
     },
     summary = [=[Provoked Geodes are earth elementals located at Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378420,
@@ -9939,7 +9716,7 @@ NS.RegisterNamedMob(189040, {
 -- === END: 189040 ===
 
 -- === ENTRY: 199191 ===
--- generated: 609f69d5ddf7
+-- generated: 2a48b578db38
 NS.RegisterNamedMob(199191, {
     name = "Prowling Stonefang",
     subtitle = "Rockfang",
@@ -9953,7 +9730,6 @@ NS.RegisterNamedMob(199191, {
         { "Status", "Killable" },
     },
     summary = [=[Prowling Stonefangs are rockfangs located at the Wild Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -9967,7 +9743,7 @@ NS.RegisterNamedMob(199191, {
 -- === END: 199191 ===
 
 -- === ENTRY: 192684 ===
--- generated: fa2ff727cd5c
+-- generated: 77640c6923e6
 NS.RegisterNamedMob(192684, {
     name = "Ravenous Riversnapper",
     subtitle = "Frenzy",
@@ -9981,7 +9757,6 @@ NS.RegisterNamedMob(192684, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Riversnappers are frenzies located at Algeth'ar Academy in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388952,
@@ -10004,7 +9779,7 @@ NS.RegisterNamedMob(192684, {
 -- === END: 192684 ===
 
 -- === ENTRY: rebel_bruiser ===
--- generated: c863dbd974ff
+-- generated: 95a177989f81
 NS.RegisterNamedMob("rebel_bruiser", {
     name = "Rebel Bruiser",
     subtitle = "Flightless",
@@ -10017,7 +9792,6 @@ NS.RegisterNamedMob("rebel_bruiser", {
         { "Status", "Killable" },
     },
     summary = [=[Rebel Bruisers are drakonid located at the Rebellious Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -10070,7 +9844,7 @@ NS.RegisterNamedMob("rebel_bruiser", {
 -- === END: rebel_bruiser ===
 
 -- === ENTRY: 190579 ===
--- generated: 2da832bfb822
+-- generated: 44b8203ba1b8
 NS.RegisterNamedMob(190579, {
     name = "Primordial Wrath",
     subtitle = "Earth elemental",
@@ -10084,7 +9858,6 @@ NS.RegisterNamedMob(190579, {
         { "Status", "Killable" },
     },
     summary = [=[Primordial Wrath is an enormous earth elemental located at Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394443,
@@ -10111,7 +9884,7 @@ NS.RegisterNamedMob(190579, {
 -- === END: 190579 ===
 
 -- === ENTRY: 193815 ===
--- generated: 3d1437d75566
+-- generated: 23141732398d
 NS.RegisterNamedMob(193815, {
     name = "Rampaging Downpour",
     subtitle = "Water elemental · Primalists",
@@ -10126,7 +9899,6 @@ NS.RegisterNamedMob(193815, {
         { "Status", "Killable" },
     },
     summary = [=[Rampaging Downpours are water elementals located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388944,
@@ -10172,7 +9944,7 @@ NS.RegisterNamedMob(192252, {
 -- === END: 192252 ===
 
 -- === ENTRY: 192380 ===
--- generated: 21f3cee9dbd7
+-- generated: 9740af72095b
 NS.RegisterNamedMob(192380, {
     name = "Prismatic Monarch",
     subtitle = "Butterfly",
@@ -10191,7 +9963,6 @@ NS.RegisterNamedMob(192380, {
 
         One is being chased by Mova in the Emerald Enclave in Valdrakken during Who Are You?.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373526,
@@ -10246,7 +10017,7 @@ NS.RegisterNamedMob(205699, {
 -- === END: 205699 ===
 
 -- === ENTRY: 205680 ===
--- generated: d93bf59076bf
+-- generated: e83eaf081f56
 NS.RegisterNamedMob(205680, {
     name = "Pureblooded Cloud Serpent",
     subtitle = "Cloud serpent",
@@ -10262,7 +10033,6 @@ NS.RegisterNamedMob(205680, {
     summary = [=[
         Pureblooded Cloud Serpent is a cloud serpent from Ulderoth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414589,
@@ -10285,7 +10055,7 @@ NS.RegisterNamedMob(205680, {
 -- === END: 205680 ===
 
 -- === ENTRY: 205683 ===
--- generated: 6af146d81549
+-- generated: 7f6e9e039709
 NS.RegisterNamedMob(205683, {
     name = "Pureblooded Devilsaur",
     subtitle = "Devilsaur",
@@ -10301,7 +10071,6 @@ NS.RegisterNamedMob(205683, {
     summary = [=[
         Pureblooded Devilsaur is a devilsaur from Ulderoth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389572,
@@ -10327,7 +10096,7 @@ NS.RegisterNamedMob(205683, {
 -- === END: 205683 ===
 
 -- === ENTRY: 205681 ===
--- generated: 7c078c3589f6
+-- generated: 1ed91fb7868a
 NS.RegisterNamedMob(205681, {
     name = "Pureblooded Mammoth",
     subtitle = "Mammoth",
@@ -10343,7 +10112,6 @@ NS.RegisterNamedMob(205681, {
     summary = [=[
         Pureblooded Mammoth is a mammoth from Ulderoth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394833,
@@ -10366,7 +10134,7 @@ NS.RegisterNamedMob(205681, {
 -- === END: 205681 ===
 
 -- === ENTRY: 205682 ===
--- generated: 1aa4821e2c68
+-- generated: 784556a982de
 NS.RegisterNamedMob(205682, {
     name = "Pureblooded Proto-Drake",
     subtitle = "Proto-dragon",
@@ -10382,7 +10150,6 @@ NS.RegisterNamedMob(205682, {
     summary = [=[
         Pureblooded Proto-Drake is a proto-dragon from Ulderoth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 415055,
@@ -10434,7 +10201,7 @@ NS.RegisterNamedMob(193143, {
 -- === END: 193143 ===
 
 -- === ENTRY: 195403 ===
--- generated: 9b3570050c5e
+-- generated: 298a71ec151c
 NS.RegisterNamedMob(195403, {
     name = "Rampaging Wooly Ewe",
     subtitle = "Argali",
@@ -10450,7 +10217,6 @@ NS.RegisterNamedMob(195403, {
     summary = [=[
         Rampaging Wooly Ewes are argali that spawn at the Steelcliff Passage in Thaldraszus during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -10464,7 +10230,7 @@ NS.RegisterNamedMob(195403, {
 -- === END: 195403 ===
 
 -- === ENTRY: 197200 ===
--- generated: 5432bddea256
+-- generated: 22a2dc41ea23
 NS.RegisterNamedMob(197200, {
     name = "Rapid Wooly Ewe",
     subtitle = "Argali",
@@ -10478,7 +10244,6 @@ NS.RegisterNamedMob(197200, {
         { "Status", "Killable" },
     },
     summary = [=[Rapid Wooly Ewes are argali that spawn at the Steelcliff Passage in Thaldraszus during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396599,
@@ -10506,7 +10271,7 @@ NS.RegisterNamedMob(197200, {
 -- === END: 197200 ===
 
 -- === ENTRY: 199200 ===
--- generated: d2e61a4cdf2a
+-- generated: bf27cf133d06
 NS.RegisterNamedMob(199200, {
     name = "Restless Geode",
     subtitle = "Earth elemental",
@@ -10520,7 +10285,6 @@ NS.RegisterNamedMob(199200, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Geodes are earth elementals located in a cave southeast of Algeth'era in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378420,
@@ -10534,7 +10298,7 @@ NS.RegisterNamedMob(199200, {
 -- === END: 199200 ===
 
 -- === ENTRY: 196632 ===
--- generated: 139e003aa17b
+-- generated: 0db4db5874c4
 NS.RegisterNamedMob(196632, {
     name = "Reservoir Dapple",
     subtitle = "Vorquin",
@@ -10548,7 +10312,6 @@ NS.RegisterNamedMob(196632, {
         { "Status", "Killable" },
     },
     summary = [=[Reservoir Dapples are vorquin located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -10567,7 +10330,7 @@ NS.RegisterNamedMob(196632, {
 -- === END: 196632 ===
 
 -- === ENTRY: rebel_collier ===
--- generated: 44d8efcecb43
+-- generated: ac20b05891f3
 NS.RegisterNamedMob("rebel_collier", {
     name = "Rebel Collier",
     subtitle = "Drakonid · Flightless",
@@ -10582,7 +10345,6 @@ NS.RegisterNamedMob("rebel_collier", {
         { "Status", "Killable" },
     },
     summary = [=[Rebel Colliers are drakonid located at the Rebellious Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -10637,7 +10399,7 @@ NS.RegisterNamedMob("rebel_collier", {
 -- === END: rebel_collier ===
 
 -- === ENTRY: 195063 ===
--- generated: 381ffacd8142
+-- generated: 871cbcc83e76
 NS.RegisterNamedMob(195063, {
     name = "Rebel Conjurer",
     subtitle = "Blue dragonspawn · Flightless",
@@ -10652,7 +10414,6 @@ NS.RegisterNamedMob(195063, {
         { "Status", "Killable" },
     },
     summary = [=[Rebel Conjurers are blue dragonspawn located at the Rebellious Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382101,
@@ -10693,7 +10454,7 @@ NS.RegisterNamedMob(195063, {
 -- === END: 195063 ===
 
 -- === ENTRY: 199544 ===
--- generated: e94429fa780a
+-- generated: 7f242f66883d
 NS.RegisterNamedMob(199544, {
     name = "Reservoir Skyfeather",
     subtitle = "Gryphon",
@@ -10707,7 +10468,6 @@ NS.RegisterNamedMob(199544, {
         { "Status", "Killable" },
     },
     summary = [=[Reservoir Skyfeathers are gryphons located on the cliffs above Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387205,
@@ -10723,7 +10483,7 @@ NS.RegisterNamedMob(199544, {
 -- === END: 199544 ===
 
 -- === ENTRY: 197409 ===
--- generated: 258a3065d031
+-- generated: b542cf31ba3c
 NS.RegisterNamedMob(197409, {
     name = "Rhuzast the Tempest",
     subtitle = "Proto-dragon · Primalists",
@@ -10738,7 +10498,6 @@ NS.RegisterNamedMob(197409, {
         { "Status", "Killable" },
     },
     summary = [=[Rhuzast the Tempest is a proto-dragon located at Rhuzast's Roost in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394391,
@@ -10761,7 +10520,7 @@ NS.RegisterNamedMob(197409, {
 -- === END: 197409 ===
 
 -- === ENTRY: 187317 ===
--- generated: a950d9b65e47
+-- generated: 2b20543fcc28
 NS.RegisterNamedMob(187317, {
     name = "Restless Podling",
     subtitle = "Podling",
@@ -10775,7 +10534,6 @@ NS.RegisterNamedMob(187317, {
         { "Status", "Killable" },
     },
     summary = [=[Restless Podlings are podlings located in the Gardens of Unity in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385108,
@@ -10789,7 +10547,7 @@ NS.RegisterNamedMob(187317, {
 -- === END: 187317 ===
 
 -- === ENTRY: reservoir_invader ===
--- generated: 8f0b0d5a881f
+-- generated: 4f568aa584e1
 NS.RegisterNamedMob("reservoir_invader", {
     name = "Reservoir Invader",
     subtitle = "Primalists",
@@ -10802,7 +10560,6 @@ NS.RegisterNamedMob("reservoir_invader", {
         { "Status", "Killable" },
     },
     summary = [=[Reservoir Invaders are draenei and jungle trolls located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378129,
@@ -10847,7 +10604,7 @@ NS.RegisterNamedMob(186272, {
 -- === END: 186272 ===
 
 -- === ENTRY: 195064 ===
--- generated: 3ea2b04cac4d
+-- generated: f4eab7bf2aae
 NS.RegisterNamedMob(195064, {
     name = "Rebel Mender",
     subtitle = "Dragonspawn · Flightless",
@@ -10863,7 +10620,6 @@ NS.RegisterNamedMob(195064, {
         { "Status", "Killable" },
     },
     summary = [=[Rebel Menders are dragonspawn located at the Rebellious Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400120,
@@ -10909,7 +10665,7 @@ NS.RegisterNamedMob(195064, {
 -- === END: 195064 ===
 
 -- === ENTRY: 195062 ===
--- generated: bbdad5ab8a18
+-- generated: 0d0fba35232d
 NS.RegisterNamedMob(195062, {
     name = "Rebel Incinerator",
     subtitle = "Red dragonspawn · Flightless",
@@ -10924,7 +10680,6 @@ NS.RegisterNamedMob(195062, {
         { "Status", "Killable" },
     },
     summary = [=[Rebel Incinerators are red dragonspawn located at the Rebellious Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391798,
@@ -10970,7 +10725,7 @@ NS.RegisterNamedMob(195062, {
 -- === END: 195062 ===
 
 -- === ENTRY: 190605 ===
--- generated: 04a0b147c4b4
+-- generated: d2238fb17bfb
 NS.RegisterNamedMob(190605, {
     name = "Rockguard Cragshaper",
     subtitle = "Primalists",
@@ -10983,7 +10738,6 @@ NS.RegisterNamedMob(190605, {
         { "Status", "Killable" },
     },
     summary = [=[Rockguard Cragshapers are tauren and jungle trolls located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379134,
@@ -11021,7 +10775,7 @@ NS.RegisterNamedMob(190605, {
 -- === END: 190605 ===
 
 -- === ENTRY: 196571 ===
--- generated: 5d2de8561da3
+-- generated: 55519e40f825
 NS.RegisterNamedMob(196571, {
     name = "Reservoir Spadefoot",
     subtitle = "Hornswog",
@@ -11035,7 +10789,6 @@ NS.RegisterNamedMob(196571, {
         { "Status", "Killable" },
     },
     summary = [=[Reservoir Spadefeet are hornswogs located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378222,
@@ -11049,7 +10802,7 @@ NS.RegisterNamedMob(196571, {
 -- === END: 196571 ===
 
 -- === ENTRY: 205992 ===
--- generated: 2852dc23bd3d
+-- generated: 8006f3b652ab
 NS.RegisterNamedMob(205992, {
     name = "Risen Adventurer",
     subtitle = "Zombie · Scourge",
@@ -11066,7 +10819,6 @@ NS.RegisterNamedMob(205992, {
     summary = [=[
         Risen Adventurers are zombies from Azmourne located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417899,
@@ -11123,7 +10875,7 @@ NS.RegisterNamedMob(196616, {
 -- === END: 196616 ===
 
 -- === ENTRY: 189051 ===
--- generated: ff469d4d0807
+-- generated: f245ab9e7370
 NS.RegisterNamedMob(189051, {
     name = "Reservoir Darter",
     subtitle = "Skitterfly",
@@ -11137,7 +10889,6 @@ NS.RegisterNamedMob(189051, {
         { "Status", "Killable" },
     },
     summary = [=[Reservoir Darters are skitterflies located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373549,
@@ -11177,7 +10928,7 @@ NS.RegisterNamedMob(196652, {
 -- === END: 196652 ===
 
 -- === ENTRY: 193246 ===
--- generated: 6a895951a106
+-- generated: 32363794f9b5
 NS.RegisterNamedMob(193246, {
     name = "Matriarch Remalla",
     subtitle = "Salamanther",
@@ -11191,7 +10942,6 @@ NS.RegisterNamedMob(193246, {
         { "Status", "Killable" },
     },
     summary = [=[Matriarch Remalla is a salamanther located in Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388963,
@@ -11225,7 +10975,7 @@ NS.RegisterNamedMob(193246, {
 -- === END: 193246 ===
 
 -- === ENTRY: 193176 ===
--- generated: 3c29132197e9
+-- generated: 91bfb6f6b20c
 NS.RegisterNamedMob(193176, {
     name = "Sandana the Tempest",
     subtitle = "Air elemental",
@@ -11243,7 +10993,6 @@ NS.RegisterNamedMob(193176, {
 
         The mouth of the cave itself is blocked off by a rock wall that requires a miner to open.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389364,
@@ -11276,7 +11025,7 @@ NS.RegisterNamedMob(193176, {
 -- === END: 193176 ===
 
 -- === ENTRY: 196467 ===
--- generated: 29862adb9fff
+-- generated: f9d7ebf2376d
 NS.RegisterNamedMob(196467, {
     name = "Serene Fallingwater",
     subtitle = "Water elemental",
@@ -11290,7 +11039,6 @@ NS.RegisterNamedMob(196467, {
         { "Status", "Killable" },
     },
     summary = [=[Serene Fallingwaters are water elementals located in the Misty Vale in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381438,
@@ -11308,7 +11056,7 @@ NS.RegisterNamedMob(196467, {
 -- === END: 196467 ===
 
 -- === ENTRY: 190604 ===
--- generated: 34f6a6bd885e
+-- generated: 3272c44c9651
 NS.RegisterNamedMob(190604, {
     name = "Rockguard Warmonger",
     subtitle = "Primalists",
@@ -11321,7 +11069,6 @@ NS.RegisterNamedMob(190604, {
         { "Status", "Killable" },
     },
     summary = [=[Rockguard Warmongers are dwarves, orcs, and night elves located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378143,
@@ -11361,7 +11108,7 @@ NS.RegisterNamedMob(190604, {
 -- === END: 190604 ===
 
 -- === ENTRY: 197307 ===
--- generated: fecff2f51287
+-- generated: 6cd8f26b9ff3
 NS.RegisterNamedMob(197307, {
     name = "Scalewatch Captain",
     subtitle = "Drakonid · Flightless",
@@ -11376,7 +11123,6 @@ NS.RegisterNamedMob(197307, {
         { "Status", "Killable" },
     },
     summary = [=[Scalewatch Captains are drakonid located in the Scalewatch Caverns in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -11412,7 +11158,7 @@ NS.RegisterNamedMob(197307, {
 -- === END: 197307 ===
 
 -- === ENTRY: 195963 ===
--- generated: 2402efbc9654
+-- generated: 947b9ae4f9c9
 NS.RegisterNamedMob(195963, {
     name = "Roosting Gnasher",
     subtitle = "Proto-dragon",
@@ -11426,7 +11172,6 @@ NS.RegisterNamedMob(195963, {
         { "Status", "Killable" },
     },
     summary = [=[Roosting Gnashers are proto-dragons located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387049,
@@ -11440,7 +11185,7 @@ NS.RegisterNamedMob(195963, {
 -- === END: 195963 ===
 
 -- === ENTRY: 195979 ===
--- generated: bbd17593edcc
+-- generated: f6805c76eb1b
 NS.RegisterNamedMob(195979, {
     name = "Scalewatch Hunter",
     subtitle = "Proto-dragon",
@@ -11454,7 +11199,6 @@ NS.RegisterNamedMob(195979, {
         { "Status", "Killable" },
     },
     summary = [=[Scalewatch Hunters are proto-dragons located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386991,
@@ -11468,7 +11212,7 @@ NS.RegisterNamedMob(195979, {
 -- === END: 195979 ===
 
 -- === ENTRY: 196369 ===
--- generated: bbdd909e8202
+-- generated: 332da208e089
 NS.RegisterNamedMob(196369, {
     name = "Roosting Matriarch",
     subtitle = "Proto-dragon",
@@ -11482,7 +11226,6 @@ NS.RegisterNamedMob(196369, {
         { "Status", "Killable" },
     },
     summary = [=[Roosting Matriarchs are proto-dragons located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396572,
@@ -11548,7 +11291,7 @@ NS.RegisterNamedMob(192503, {
 -- === END: 192503 ===
 
 -- === ENTRY: 207808 ===
--- generated: 34d9dfd821b3
+-- generated: cc5f56baf42a
 NS.RegisterNamedMob(207808, {
     name = "Rotted Gladiator",
     subtitle = "Undead",
@@ -11562,7 +11305,6 @@ NS.RegisterNamedMob(207808, {
         { "Status", "Killable" },
     },
     summary = [=[Rotted Gladiator is an undead located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417937,
@@ -11586,7 +11328,7 @@ NS.RegisterNamedMob(207808, {
 -- === END: 207808 ===
 
 -- === ENTRY: 207812 ===
--- generated: 0cf463f1e27d
+-- generated: 00bb12351ce2
 NS.RegisterNamedMob(207812, {
     name = "Rotting Colossus",
     subtitle = "Flesh giant",
@@ -11600,7 +11342,6 @@ NS.RegisterNamedMob(207812, {
         { "Status", "Killable" },
     },
     summary = [=[Rotting Colossi are flesh giants located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417945,
@@ -11614,7 +11355,7 @@ NS.RegisterNamedMob(207812, {
 -- === END: 207812 ===
 
 -- === ENTRY: 206617 ===
--- generated: 090c3d87a4b5
+-- generated: d364075c20ae
 NS.RegisterNamedMob(206617, {
     name = "Rude Crude",
     subtitle = "Sludge beast",
@@ -11628,7 +11369,6 @@ NS.RegisterNamedMob(206617, {
         { "Status", "Killable" },
     },
     summary = [=[Rude Crudes are sludge beasts located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417498,
@@ -11666,7 +11406,7 @@ NS.RegisterNamedMob(205886, {
 -- === END: 205886 ===
 
 -- === ENTRY: 206861 ===
--- generated: 9e21a13bd569
+-- generated: 80d97f1de2bd
 NS.RegisterNamedMob(206861, {
     name = "Servant of Kruul",
     subtitle = "Werebear",
@@ -11684,7 +11424,6 @@ NS.RegisterNamedMob(206861, {
 
         They are using the special "Blight of the Grizzlemaw" appearance rewarded from The Highlord's Return during Legion Timewalking, which is normally obtained after slaying Highlord Kruul, hence their name.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419241,
@@ -11698,7 +11437,7 @@ NS.RegisterNamedMob(206861, {
 -- === END: 206861 ===
 
 -- === ENTRY: 207815 ===
--- generated: 17620a0f81de
+-- generated: 9fb82eb1ffa9
 NS.RegisterNamedMob(207815, {
     name = "Shackled Flames of the Betrayer",
     subtitle = "Ice elemental",
@@ -11714,7 +11453,6 @@ NS.RegisterNamedMob(207815, {
     summary = [=[
         Shackled Flames of the Betrayer are ice elementals located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418192,
@@ -11733,7 +11471,7 @@ NS.RegisterNamedMob(207815, {
 -- === END: 207815 ===
 
 -- === ENTRY: 183995 ===
--- generated: 24eef1167173
+-- generated: 50017d884417
 NS.RegisterNamedMob(183995, {
     name = "Screechflight Hexclaw",
     subtitle = "Harpy · Screechflight",
@@ -11748,7 +11486,6 @@ NS.RegisterNamedMob(183995, {
         { "Status", "Killable" },
     },
     summary = [=[Screechflight Hexclaws are harpies located in Bluefeather Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386107,
@@ -11774,7 +11511,7 @@ NS.RegisterNamedMob(183995, {
 -- === END: 183995 ===
 
 -- === ENTRY: 183954 ===
--- generated: 2c21d89871bd
+-- generated: a8fef686dcb6
 NS.RegisterNamedMob(183954, {
     name = "Screechflight Witherer",
     subtitle = "Harpy · Screechflight",
@@ -11789,7 +11526,6 @@ NS.RegisterNamedMob(183954, {
         { "Status", "Killable" },
     },
     summary = [=[Screechflight Witherers are harpies located in Bluefeather Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 386096,
@@ -11815,7 +11551,7 @@ NS.RegisterNamedMob(183954, {
 -- === END: 183954 ===
 
 -- === ENTRY: 193666 ===
--- generated: d3c949f35b35
+-- generated: 2f14a5887a64
 NS.RegisterNamedMob(193666, {
     name = "Rokmur",
     subtitle = "Rockfang",
@@ -11829,7 +11565,6 @@ NS.RegisterNamedMob(193666, {
         { "Status", "Killable" },
     },
     summary = [=[Rokmur is a rockfang located in Steelcliff Passage in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373947,
@@ -11852,7 +11587,7 @@ NS.RegisterNamedMob(193666, {
 -- === END: 193666 ===
 
 -- === ENTRY: 193376 ===
--- generated: 940ea1b6de81
+-- generated: b7da85ec7002
 NS.RegisterNamedMob(193376, {
     name = "Scythid Hunter",
     subtitle = "Scythid",
@@ -11866,7 +11601,6 @@ NS.RegisterNamedMob(193376, {
         { "Status", "Killable" },
     },
     summary = [=[Scythid Hunters are scythid that spawn at the Cascades in Thaldraszus during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375919,
@@ -11880,7 +11614,7 @@ NS.RegisterNamedMob(193376, {
 -- === END: 193376 ===
 
 -- === ENTRY: 197198 ===
--- generated: c23d79fd290d
+-- generated: a2228cdcf93b
 NS.RegisterNamedMob(197198, {
     name = "Scythid Stalker",
     subtitle = "Scythid",
@@ -11894,7 +11628,6 @@ NS.RegisterNamedMob(197198, {
         { "Status", "Killable" },
     },
     summary = [=[Scythid Stalkers are scythid that spawn at the Cascades in Thaldraszus during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377154,
@@ -11913,7 +11646,7 @@ NS.RegisterNamedMob(197198, {
 -- === END: 197198 ===
 
 -- === ENTRY: 208491 ===
--- generated: e1cc8e505bab
+-- generated: 38919fc07a0d
 NS.RegisterNamedMob(208491, {
     name = "Prophet Skitra (Time Rifts)",
     subtitle = "Aqir",
@@ -11929,7 +11662,6 @@ NS.RegisterNamedMob(208491, {
     summary = [=[
         Prophet Skitra is an aqir from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417623,
@@ -11957,7 +11689,7 @@ NS.RegisterNamedMob(208491, {
 -- === END: 208491 ===
 
 -- === ENTRY: 199555 ===
--- generated: a6062b902b43
+-- generated: 139a5fbcf543
 NS.RegisterNamedMob(199555, {
     name = "Skyfeather Matriarch",
     subtitle = "Gryphon",
@@ -11973,7 +11705,6 @@ NS.RegisterNamedMob(199555, {
     summary = [=[
         Skyfeather Matriarch is a gryphon who flies back and forth to two cliff ledges, pausing on one for a minute before flying back to the other, above Tyrhold Reservoir in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387205,
@@ -12001,7 +11732,7 @@ NS.RegisterNamedMob(199555, {
 -- === END: 199555 ===
 
 -- === ENTRY: 190663 ===
--- generated: 1fe0ca894d36
+-- generated: 5295626a3089
 NS.RegisterNamedMob(190663, {
     name = "Shadehide Mauler",
     subtitle = "Bear",
@@ -12015,7 +11746,6 @@ NS.RegisterNamedMob(190663, {
         { "Status", "Killable" },
     },
     summary = [=[Shadehide Maulers are bears located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -12029,7 +11759,7 @@ NS.RegisterNamedMob(190663, {
 -- === END: 190663 ===
 
 -- === ENTRY: 199507 ===
--- generated: 8267ca3c7438
+-- generated: c45f40cc4342
 NS.RegisterNamedMob(199507, {
     name = "Shifting Skitterfang",
     subtitle = "Tarantula",
@@ -12043,7 +11773,6 @@ NS.RegisterNamedMob(199507, {
         { "Status", "Killable" },
     },
     summary = [=[Shifting Skitterfangs are tarantulas located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377908,
@@ -12066,7 +11795,7 @@ NS.RegisterNamedMob(199507, {
 -- === END: 199507 ===
 
 -- === ENTRY: 206134 ===
--- generated: 6e90cc2e105a
+-- generated: b4bff379a0ed
 NS.RegisterNamedMob(206134, {
     name = "Slagnaros",
     subtitle = "Fire elemental",
@@ -12080,7 +11809,6 @@ NS.RegisterNamedMob(206134, {
         { "Status", "Killable" },
     },
     summary = [=[Slagnaros is a fire elemental located atop the tallest tower at Eon's Fringe in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 414793,
@@ -12122,7 +11850,7 @@ NS.RegisterNamedMob(206134, {
 -- === END: 206134 ===
 
 -- === ENTRY: 197436 ===
--- generated: 025095b7bc1b
+-- generated: c1e87666bf92
 NS.RegisterNamedMob(197436, {
     name = "Shadehide Forager",
     subtitle = "Bear",
@@ -12136,7 +11864,6 @@ NS.RegisterNamedMob(197436, {
         { "Status", "Killable" },
     },
     summary = [=[Shadehide Foragers are bears located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -12150,7 +11877,7 @@ NS.RegisterNamedMob(197436, {
 -- === END: 197436 ===
 
 -- === ENTRY: 199543 ===
--- generated: 6849911f3873
+-- generated: 25d6a019c7db
 NS.RegisterNamedMob(199543, {
     name = "Shifting Cavestalker",
     subtitle = "Tarantula",
@@ -12164,7 +11891,6 @@ NS.RegisterNamedMob(199543, {
         { "Status", "Killable" },
     },
     summary = [=[Shifting Cavestalkers are tarantulas located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256390,
@@ -12203,7 +11929,7 @@ NS.RegisterNamedMob(192384, {
 -- === END: 192384 ===
 
 -- === ENTRY: 192386 ===
--- generated: c486aa89e787
+-- generated: 1617156bb8ae
 NS.RegisterNamedMob(192386, {
     name = "Skulking Scythid",
     subtitle = "Scythid",
@@ -12218,7 +11944,6 @@ NS.RegisterNamedMob(192386, {
         { "Status", "Killable" },
     },
     summary = [=[Skulking Scythid are scythid located at Steelcliff Passage in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375919,
@@ -12232,7 +11957,7 @@ NS.RegisterNamedMob(192386, {
 -- === END: 192386 ===
 
 -- === ENTRY: 189750 ===
--- generated: 6b55be05abc5
+-- generated: 305ce7b52634
 NS.RegisterNamedMob(189750, {
     name = "Skittering Woodborer",
     subtitle = "Beetle",
@@ -12247,7 +11972,6 @@ NS.RegisterNamedMob(189750, {
         { "Status", "Killable" },
     },
     summary = [=[Skittering Woodborers are beetles located in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -12261,7 +11985,7 @@ NS.RegisterNamedMob(189750, {
 -- === END: 189750 ===
 
 -- === ENTRY: 195324 ===
--- generated: 6a7a6cb5d8f2
+-- generated: 54ad046194fa
 NS.RegisterNamedMob(195324, {
     name = "Shifting Falcon",
     subtitle = "Falcon",
@@ -12275,7 +11999,6 @@ NS.RegisterNamedMob(195324, {
         { "Status", "Killable" },
     },
     summary = [=[Shifting Falcons are falcons located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -12293,7 +12016,7 @@ NS.RegisterNamedMob(195324, {
 -- === END: 195324 ===
 
 -- === ENTRY: 199542 ===
--- generated: 81f7b55f9736
+-- generated: 90831fb6f9df
 NS.RegisterNamedMob(199542, {
     name = "Shifting Spawnling",
     subtitle = "Tarantula",
@@ -12307,7 +12030,6 @@ NS.RegisterNamedMob(199542, {
         { "Status", "Killable" },
     },
     summary = [=[Shifting Spawnlings are tarantulas located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168690,
@@ -12342,7 +12064,7 @@ NS.RegisterNamedMob(196498, {
 -- === END: 196498 ===
 
 -- === ENTRY: 204518 ===
--- generated: 312a8e8eafc2
+-- generated: 5e1239ed3c0f
 NS.RegisterNamedMob(204518, {
     name = "Sholazian Dreadsaber",
     subtitle = "Tiger",
@@ -12358,7 +12080,6 @@ NS.RegisterNamedMob(204518, {
     summary = [=[
         Sholazian Dreadsabers are tigers from Ulderoth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -12372,7 +12093,7 @@ NS.RegisterNamedMob(204518, {
 -- === END: 204518 ===
 
 -- === ENTRY: 205855 ===
--- generated: 3125dd6ca49a
+-- generated: 714be5fd8956
 NS.RegisterNamedMob(205855, {
     name = "Sholazian Rhino",
     subtitle = "Rhino",
@@ -12388,7 +12109,6 @@ NS.RegisterNamedMob(205855, {
     summary = [=[
         Sholazian Rhinos are rhinos from Ulderoth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375445,
@@ -12407,7 +12127,7 @@ NS.RegisterNamedMob(205855, {
 -- === END: 205855 ===
 
 -- === ENTRY: 205854 ===
--- generated: e1a2959a230d
+-- generated: 320d9a34529c
 NS.RegisterNamedMob(205854, {
     name = "Sholazian Roc",
     subtitle = "Eagle",
@@ -12423,7 +12143,6 @@ NS.RegisterNamedMob(205854, {
     summary = [=[
         Sholazian Rocs are eagles from Ulderoth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384366,
@@ -12437,7 +12156,7 @@ NS.RegisterNamedMob(205854, {
 -- === END: 205854 ===
 
 -- === ENTRY: 207924 ===
--- generated: 2a8edffa613c
+-- generated: 3fc46cf8781a
 NS.RegisterNamedMob(207924, {
     name = "Void Eater Shad'har",
     subtitle = "Void hound · Black Empire",
@@ -12454,7 +12173,6 @@ NS.RegisterNamedMob(207924, {
     summary = [=[
         Void Eater Shad'har is a void hound, an alternate version of Shad'har the Insatiable, from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404409,
@@ -12498,7 +12216,7 @@ NS.RegisterNamedMob(198430, {
 -- === END: 198430 ===
 
 -- === ENTRY: 189744 ===
--- generated: c507f369eb3e
+-- generated: 5d72542d09a3
 NS.RegisterNamedMob(189744, {
     name = "Shimmering Swallowtail",
     subtitle = "Butterfly",
@@ -12512,7 +12230,6 @@ NS.RegisterNamedMob(189744, {
         { "Status", "Killable" },
     },
     summary = [=[Shimmering Swallowtails are butterflies located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373526,
@@ -12566,7 +12283,7 @@ NS.RegisterNamedMob(198752, {
 -- === END: 198752 ===
 
 -- === ENTRY: 192534 ===
--- generated: 23ca92f837fb
+-- generated: 3c91eb744b60
 NS.RegisterNamedMob(192534, {
     name = "Stormshroud Matriarch",
     subtitle = "Storm drake",
@@ -12580,7 +12297,6 @@ NS.RegisterNamedMob(192534, {
         { "Status", "Killable" },
     },
     summary = [=[The Stormshroud Matriarch is a storm drake located at Stormshroud Peak in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396617,
@@ -12641,7 +12357,7 @@ NS.RegisterNamedMob(199190, {
 -- === END: 199190 ===
 
 -- === ENTRY: 197825 ===
--- generated: 680a639dfab8
+-- generated: b85600490445
 NS.RegisterNamedMob(197825, {
     name = "Steam Scarab",
     subtitle = "Beetle",
@@ -12655,7 +12371,6 @@ NS.RegisterNamedMob(197825, {
         { "Status", "Killable" },
     },
     summary = [=[Steam Scarabs are beetles located at the Serene Dreams Spa in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -12669,7 +12384,7 @@ NS.RegisterNamedMob(197825, {
 -- === END: 197825 ===
 
 -- === ENTRY: 189246 ===
--- generated: a96f258db36c
+-- generated: d7ee759d826b
 NS.RegisterNamedMob(189246, {
     name = "Karthis Sleetsong",
     subtitle = "Night elf · Primalists",
@@ -12684,7 +12399,6 @@ NS.RegisterNamedMob(189246, {
         { "Status", "Killable" },
     },
     summary = [=[Karthis Sleetsong is a night elf located in Gelikyr Overlook in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 371383,
@@ -12712,7 +12426,7 @@ NS.RegisterNamedMob(189246, {
 -- === END: 189246 ===
 
 -- === ENTRY: 195048 ===
--- generated: b59aff5df9b6
+-- generated: 385dc57c3110
 NS.RegisterNamedMob(195048, {
     name = "Sparring Vorquin",
     subtitle = "Vorquin",
@@ -12726,7 +12440,6 @@ NS.RegisterNamedMob(195048, {
         { "Status", "Killable" },
     },
     summary = [=[Sparring Vorquin are vorquin located at Eclipse Lake in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -12745,7 +12458,7 @@ NS.RegisterNamedMob(195048, {
 -- === END: 195048 ===
 
 -- === ENTRY: 191329 ===
--- generated: afdc606e86cb
+-- generated: 9e5e5e83f2b7
 NS.RegisterNamedMob(191329, {
     name = "Sleepless Fickleshell",
     subtitle = "Turtle",
@@ -12760,7 +12473,6 @@ NS.RegisterNamedMob(191329, {
         { "Status", "Killable" },
     },
     summary = [=[Sleepless Fickleshell is a turtle located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -12774,7 +12486,7 @@ NS.RegisterNamedMob(191329, {
 -- === END: 191329 ===
 
 -- === ENTRY: 196168 ===
--- generated: 1857b92a384d
+-- generated: 76d391dafa20
 NS.RegisterNamedMob(196168, {
     name = "Springs Heater",
     subtitle = "Fire elemental",
@@ -12788,7 +12500,6 @@ NS.RegisterNamedMob(196168, {
         { "Status", "Killable" },
     },
     summary = [=[Springs Heaters are fire elementals located at Serene Dreams Spa in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 383872,
@@ -12814,7 +12525,7 @@ NS.RegisterNamedMob(196168, {
 -- === END: 196168 ===
 
 -- === ENTRY: 197950 ===
--- generated: cd97a9523b8f
+-- generated: a8d9980f27fa
 NS.RegisterNamedMob(197950, {
     name = "Steelcliff Ohuna",
     subtitle = "Ohuna",
@@ -12828,7 +12539,6 @@ NS.RegisterNamedMob(197950, {
         { "Status", "Killable" },
     },
     summary = [=[Steelcliff Ohuna are ohuna located at Steelcliff Rampart in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -12844,7 +12554,7 @@ NS.RegisterNamedMob(197950, {
 -- === END: 197950 ===
 
 -- === ENTRY: 194937 ===
--- generated: 57c2d1fdf16b
+-- generated: c35fe28c1713
 NS.RegisterNamedMob(194937, {
     name = "Steam Scaulder",
     subtitle = "Water elemental · Primalists",
@@ -12861,7 +12571,6 @@ NS.RegisterNamedMob(194937, {
     summary = [=[
         Steam Scaulder are water elementals summoned by the Primalists in the Serene Dreams Spa in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381438,
@@ -12899,7 +12608,7 @@ NS.RegisterNamedMob(194935, {
 -- === END: 194935 ===
 
 -- === ENTRY: 201552 ===
--- generated: 7a8adfdad071
+-- generated: 5a6b6c7b9e6a
 NS.RegisterNamedMob(201552, {
     name = "Overseer Stonetongue",
     subtitle = "Refti",
@@ -12913,7 +12622,6 @@ NS.RegisterNamedMob(201552, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Stonetongue is a refti located in Tyrhold in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385419,
@@ -12961,7 +12669,7 @@ NS.RegisterNamedMob(201552, {
 -- === END: 201552 ===
 
 -- === ENTRY: 207097 ===
--- generated: 2e9a13489dcd
+-- generated: d0ec40915c2f
 NS.RegisterNamedMob(207097, {
     name = "Slayer (Time Rifts)",
     subtitle = "House cat",
@@ -12975,7 +12683,6 @@ NS.RegisterNamedMob(207097, {
         { "Status", "Killable" },
     },
     summary = [=[Slayer is a fel-corrupted house cat located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417023,
@@ -12989,7 +12696,7 @@ NS.RegisterNamedMob(207097, {
 -- === END: 207097 ===
 
 -- === ENTRY: 183989 ===
--- generated: 082061d86674
+-- generated: b5f505c82a12
 NS.RegisterNamedMob(183989, {
     name = "Slimy Leaper",
     subtitle = "Frog",
@@ -13003,7 +12710,6 @@ NS.RegisterNamedMob(183989, {
         { "Status", "Killable" },
     },
     summary = [=[Slimy Leapers are frogs located in Bluefeather Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388747,
@@ -13071,7 +12777,7 @@ NS.RegisterNamedMob(198604, {
 -- === END: 198604 ===
 
 -- === ENTRY: 192536 ===
--- generated: c186b225913c
+-- generated: 693a94db8b88
 NS.RegisterNamedMob(192536, {
     name = "Stormshroud Defender",
     subtitle = "Storm dragon",
@@ -13085,7 +12791,6 @@ NS.RegisterNamedMob(192536, {
         { "Status", "Killable" },
     },
     summary = [=[Stormshroud Defenders are storm dragons located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392701,
@@ -13104,7 +12809,7 @@ NS.RegisterNamedMob(192536, {
 -- === END: 192536 ===
 
 -- === ENTRY: 197552 ===
--- generated: 08598612ad97
+-- generated: 97db507ece22
 NS.RegisterNamedMob(197552, {
     name = "Temporally-Touched Butterfly",
     subtitle = "Butterfly",
@@ -13118,7 +12823,6 @@ NS.RegisterNamedMob(197552, {
         { "Status", "Killable" },
     },
     summary = [=[Temporally-Touched Butterflies are buttterfliess located at Eon's Fringe in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413211,
@@ -13132,7 +12836,7 @@ NS.RegisterNamedMob(197552, {
 -- === END: 197552 ===
 
 -- === ENTRY: 207288 ===
--- generated: 3a6c75c4b113
+-- generated: cf81ebd9e8cf
 NS.RegisterNamedMob(207288, {
     name = "Time-Charged Forgespawn",
     subtitle = "Fire elemental",
@@ -13148,7 +12852,6 @@ NS.RegisterNamedMob(207288, {
     summary = [=[
         The Time-Charged Forgespawn are fire elementals that were originally time-locked and took Finduin's weapon, found in the tower above the Everywhen Inn at Eon's Fringe in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377923,
@@ -13173,7 +12876,7 @@ NS.RegisterNamedMob(207288, {
 -- === END: 207288 ===
 
 -- === ENTRY: 191305 ===
--- generated: cadf4927a58e
+-- generated: 48a460f6053f
 NS.RegisterNamedMob(191305, {
     name = "The Great Shellkhan",
     subtitle = "Turtle",
@@ -13189,7 +12892,6 @@ NS.RegisterNamedMob(191305, {
     summary = [=[
         The Great Shellkhan is a turtle located in the Cascades in Thaldraszus. Initially found dormant, it is woken up by speaking with Patient Vaargo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389271,
@@ -13226,7 +12928,7 @@ NS.RegisterNamedMob(191305, {
 -- === END: 191305 ===
 
 -- === ENTRY: 193258 ===
--- generated: 0959a7af5d1e
+-- generated: 49e66d8c351d
 NS.RegisterNamedMob(193258, {
     name = "Tempestrian",
     subtitle = "Storm dragon · Primalists",
@@ -13241,7 +12943,6 @@ NS.RegisterNamedMob(193258, {
         { "Status", "Killable" },
     },
     summary = [=[Tempestrian is a storm dragon located atop Stormshroud Peak in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369442,
@@ -13271,7 +12972,7 @@ NS.RegisterNamedMob(193258, {
 -- === END: 193258 ===
 
 -- === ENTRY: 187324 ===
--- generated: 5ec3f850d026
+-- generated: b1d0b87d1604
 NS.RegisterNamedMob(187324, {
     name = "Time-Charged Hornswog",
     subtitle = "Hornswog",
@@ -13285,7 +12986,6 @@ NS.RegisterNamedMob(187324, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Charged Hornswogs are hornswogs located in the Flowing Forest in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378222,
@@ -13304,7 +13004,7 @@ NS.RegisterNamedMob(187324, {
 -- === END: 187324 ===
 
 -- === ENTRY: 202450 ===
--- generated: 1427c13c6812
+-- generated: dc4e1d7d2165
 NS.RegisterNamedMob(202450, {
     name = "Time Slime",
     subtitle = "Oozeling",
@@ -13319,7 +13019,6 @@ NS.RegisterNamedMob(202450, {
         { "Status", "Killable" },
     },
     summary = [=[Time Slimes are oozelings located just south of Eon's Fringe in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418573,
@@ -13347,7 +13046,7 @@ NS.RegisterNamedMob(202450, {
 -- === END: 202450 ===
 
 -- === ENTRY: 196911 ===
--- generated: a103f0445ef6
+-- generated: c621c433b3a3
 NS.RegisterNamedMob(196911, {
     name = "Sundered Shadetalon",
     subtitle = "Dracthyr · Sundered Flame",
@@ -13365,7 +13064,6 @@ NS.RegisterNamedMob(196911, {
     summary = [=[
         Sundered Shadetalons are dracthyr located in Dragonscale Basecamp in the Waking Shores and in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391642,
@@ -13390,7 +13088,7 @@ NS.RegisterNamedMob(196911, {
 -- === END: 196911 ===
 
 -- === ENTRY: 195366 ===
--- generated: 85d5ec95220d
+-- generated: a09cc4aa042b
 NS.RegisterNamedMob(195366, {
     name = "Swiftfoot Tallstrider",
     subtitle = "Hornstrider",
@@ -13405,7 +13103,6 @@ NS.RegisterNamedMob(195366, {
         { "Status", "Killable" },
     },
     summary = [=[Swiftfoot Tallstriders are hornstriders located at Steelcliff Passage in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374029,
@@ -13421,7 +13118,7 @@ NS.RegisterNamedMob(195366, {
 -- === END: 195366 ===
 
 -- === ENTRY: 189574 ===
--- generated: 793ffbb74707
+-- generated: 966c275567f1
 NS.RegisterNamedMob(189574, {
     name = "Terrace Stagbeetle",
     subtitle = "Beetle",
@@ -13435,7 +13132,6 @@ NS.RegisterNamedMob(189574, {
         { "Status", "Killable" },
     },
     summary = [=[Terrace Stagbeetles are beetles located at the Gardens of Unity in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -13449,7 +13145,7 @@ NS.RegisterNamedMob(189574, {
 -- === END: 189574 ===
 
 -- === ENTRY: 195359 ===
--- generated: 89e86bf2a922
+-- generated: 3ce7f11af56e
 NS.RegisterNamedMob(195359, {
     name = "Thornsided Basilisk",
     subtitle = "Basilisk",
@@ -13464,7 +13160,6 @@ NS.RegisterNamedMob(195359, {
         { "Status", "Killable" },
     },
     summary = [=[Thornsided Basilisks are basilisks located at Steelcliff Passage in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373521,
@@ -13501,7 +13196,7 @@ NS.RegisterNamedMob(203808, {
 -- === END: 203808 ===
 
 -- === ENTRY: 195380 ===
--- generated: 6e861616e8cf
+-- generated: 5ad43afa6083
 NS.RegisterNamedMob(195380, {
     name = "Thaldraszian Hoverbug",
     subtitle = "Beetle",
@@ -13515,7 +13210,6 @@ NS.RegisterNamedMob(195380, {
         { "Status", "Killable" },
     },
     summary = [=[Thaldraszian Hoverbugs are beetles located in the Rebellious Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -13529,7 +13223,7 @@ NS.RegisterNamedMob(195380, {
 -- === END: 195380 ===
 
 -- === ENTRY: 195635 ===
--- generated: e7d4cc7b9f67
+-- generated: 1b26d3e3c1f1
 NS.RegisterNamedMob(195635, {
     name = "Time-Charged Bear",
     subtitle = "Bear",
@@ -13543,7 +13237,6 @@ NS.RegisterNamedMob(195635, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Charged Bears are bears located in the Flowing Forest in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 379023,
@@ -13562,7 +13255,7 @@ NS.RegisterNamedMob(195635, {
 -- === END: 195635 ===
 
 -- === ENTRY: 207822 ===
--- generated: 174d980fca7d
+-- generated: 821bff7ef71b
 NS.RegisterNamedMob(207822, {
     name = "Lord Thassarian (alternate universe)",
     subtitle = "Human · Burning Legion",
@@ -13579,7 +13272,6 @@ NS.RegisterNamedMob(207822, {
     summary = [=[
         Lord Thassarian is an alternate version of Thassarian from Azewrath located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418122,
@@ -13605,7 +13297,7 @@ NS.RegisterNamedMob(207822, {
 -- === END: 207822 ===
 
 -- === ENTRY: 201664 ===
--- generated: 147152bef7f1
+-- generated: 6ff0e6fb8806
 NS.RegisterNamedMob(201664, {
     name = "Temporal Investi-gator",
     subtitle = "Crocolisk",
@@ -13621,7 +13313,6 @@ NS.RegisterNamedMob(201664, {
     summary = [=[
         Temporal Investi-gator is a crocolisk located in Eon's Fringe in Thaldraszus. To make him spawn, first complete Melly Teletone's questline starting with Time, Signature. After completing Feats Per Minute, head back to Everywhen Inn and talk to Melly to obtain Melly's Metronographer+++. Head downstairs to Bartender Bob and use the Metronographer, which summons Bartender Blob. Buy Infinitea from the ooze, then quickly head (30 seconds duration!) to the waterfall outside Eon's Fringe at and drink the tea there to summon a Time-Soaked Clock. Activating the clock summons the crocolisk.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385145,
@@ -13654,7 +13345,7 @@ NS.RegisterNamedMob(201664, {
 -- === END: 201664 ===
 
 -- === ENTRY: 193634 ===
--- generated: 8cbe14ae2373
+-- generated: dddeb6ba55c2
 NS.RegisterNamedMob(193634, {
     name = "Swog'ranka",
     subtitle = "Hornswog",
@@ -13668,7 +13359,6 @@ NS.RegisterNamedMob(193634, {
         { "Status", "Killable" },
     },
     summary = [=[Swog'ranka is a hornswog located in the Waking Shores and Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374389,
@@ -13691,7 +13381,7 @@ NS.RegisterNamedMob(193634, {
 -- === END: 193634 ===
 
 -- === ENTRY: 193240 ===
--- generated: 00472e6970de
+-- generated: e4a473371e7f
 NS.RegisterNamedMob(193240, {
     name = "Riverwalker Tamopo",
     subtitle = "Riverbeast",
@@ -13705,7 +13395,6 @@ NS.RegisterNamedMob(193240, {
         { "Status", "Killable" },
     },
     summary = [=[Riverwalker Tamopo is a riverbeast located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385363,
@@ -13726,7 +13415,7 @@ NS.RegisterNamedMob(193240, {
 -- === END: 193240 ===
 
 -- === ENTRY: 195400 ===
--- generated: 036c9291dc7d
+-- generated: 6f90b66d31a3
 NS.RegisterNamedMob(195400, {
     name = "Swarming Mountain Scarab",
     subtitle = "Beetle",
@@ -13742,7 +13431,6 @@ NS.RegisterNamedMob(195400, {
     summary = [=[
         Swarming Mountain Scarabs are beetles that spawn at the Steelcliff Passage in Thaldraszus during Grand Hunts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 393861,
@@ -13756,7 +13444,7 @@ NS.RegisterNamedMob(195400, {
 -- === END: 195400 ===
 
 -- === ENTRY: 187239 ===
--- generated: 348b357df1e9
+-- generated: 2c6cfd5a4637
 NS.RegisterNamedMob(187239, {
     name = "Time-Lost Sunseeker",
     subtitle = "High arakkoa",
@@ -13771,7 +13459,6 @@ NS.RegisterNamedMob(187239, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Sunseekers are high arakkoa located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387091,
@@ -13809,7 +13496,7 @@ NS.RegisterNamedMob(187239, {
 -- === END: 187239 ===
 
 -- === ENTRY: 197434 ===
--- generated: f202d52d3132
+-- generated: 80a546188a71
 NS.RegisterNamedMob(197434, {
     name = "Time-Touched Skitterfly",
     subtitle = "Skitterfly",
@@ -13823,7 +13510,6 @@ NS.RegisterNamedMob(197434, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Touched Skitterflies are skitterfliess located at Eon's Fringe in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 413211,
@@ -13837,7 +13523,7 @@ NS.RegisterNamedMob(197434, {
 -- === END: 197434 ===
 
 -- === ENTRY: 187540 ===
--- generated: 8365ec5a71ed
+-- generated: c15d2a6d3815
 NS.RegisterNamedMob(187540, {
     name = "Time-Lost Mudskipper",
     subtitle = "Murloc",
@@ -13851,7 +13537,6 @@ NS.RegisterNamedMob(187540, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Mudskippers are murlocs located in Shifting Sands in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373034,
@@ -13892,7 +13577,7 @@ NS.RegisterNamedMob(187540, {
 -- === END: 187540 ===
 
 -- === ENTRY: 197422 ===
--- generated: bfef9ccb2d26
+-- generated: 825b1eb48bc2
 NS.RegisterNamedMob(197422, {
     name = "Time-Touched Thresher",
     subtitle = "Thresher shark",
@@ -13906,7 +13591,6 @@ NS.RegisterNamedMob(197422, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Touched Falcons are thresher sharks located at Eon's Fringe in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389002,
@@ -13925,7 +13609,7 @@ NS.RegisterNamedMob(197422, {
 -- === END: 197422 ===
 
 -- === ENTRY: 187264 ===
--- generated: 09b436629235
+-- generated: aa1f9fffc7e4
 NS.RegisterNamedMob(187264, {
     name = "Time-Lost Briarback",
     subtitle = "Quilboar · Briarback tribe",
@@ -13941,7 +13625,6 @@ NS.RegisterNamedMob(187264, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Briarbacks are quilboar located in Shifting Sands in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387083,
@@ -13980,7 +13663,7 @@ NS.RegisterNamedMob(187264, {
 -- === END: 187264 ===
 
 -- === ENTRY: 187338 ===
--- generated: b9f64435b8bf
+-- generated: 0cf2d1763bee
 NS.RegisterNamedMob(187338, {
     name = "Time-Charged Salamanther",
     subtitle = "Salamanther",
@@ -13994,7 +13677,6 @@ NS.RegisterNamedMob(187338, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Charged Salamanthers are salamanthers located in the Flowing Forest in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -14015,7 +13697,7 @@ NS.RegisterNamedMob(187338, {
 -- === END: 187338 ===
 
 -- === ENTRY: 187244 ===
--- generated: b86eec2ad152
+-- generated: f7cbcee04f75
 NS.RegisterNamedMob(187244, {
     name = "Time-Lost Destroyer",
     subtitle = "Apexis guardian",
@@ -14029,7 +13711,6 @@ NS.RegisterNamedMob(187244, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Destroyers are Apexis guardians located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387508,
@@ -14050,7 +13731,7 @@ NS.RegisterNamedMob(187244, {
 -- === END: 187244 ===
 
 -- === ENTRY: 187265 ===
--- generated: 8ce1d3e05f17
+-- generated: e7ad08d41522
 NS.RegisterNamedMob(187265, {
     name = "Time-Lost Geomancer",
     subtitle = "Quilboar · Briarback tribe",
@@ -14065,7 +13746,6 @@ NS.RegisterNamedMob(187265, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Geomancers are quilboar located in Shifting Sands in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377435,
@@ -14099,7 +13779,7 @@ NS.RegisterNamedMob(187265, {
 -- === END: 187265 ===
 
 -- === ENTRY: 187258 ===
--- generated: bf63270d3e74
+-- generated: 2dac2d7f63c0
 NS.RegisterNamedMob(187258, {
     name = "Time-Lost Thunderhide",
     subtitle = "Thunder lizard",
@@ -14113,7 +13793,6 @@ NS.RegisterNamedMob(187258, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Thunderhides are thunder lizards located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392665,
@@ -14137,7 +13816,7 @@ NS.RegisterNamedMob(187258, {
 -- === END: 187258 ===
 
 -- === ENTRY: 187266 ===
--- generated: 2c5556dae915
+-- generated: d9d764a70c0b
 NS.RegisterNamedMob(187266, {
     name = "Time-Lost Chieftain",
     subtitle = "Quilboar brute · Briarback tribe",
@@ -14152,7 +13831,6 @@ NS.RegisterNamedMob(187266, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Chieftains are quilboar brutes located in Shifting Sands in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374898,
@@ -14197,7 +13875,7 @@ NS.RegisterNamedMob(187266, {
 -- === END: 187266 ===
 
 -- === ENTRY: 187677 ===
--- generated: d231bedbc555
+-- generated: f4da8ea7a18b
 NS.RegisterNamedMob(187677, {
     name = "Time-Lost Murhulk",
     subtitle = "Murhulk",
@@ -14212,7 +13890,6 @@ NS.RegisterNamedMob(187677, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Murhulks are murhulks located at the Shifting Sands in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387243,
@@ -14238,7 +13915,7 @@ NS.RegisterNamedMob(187677, {
 -- === END: 187677 ===
 
 -- === ENTRY: 187256 ===
--- generated: b9fe78f73a52
+-- generated: a0353f668797
 NS.RegisterNamedMob(187256, {
     name = "Time-Lost Raptor",
     subtitle = "Raptor",
@@ -14253,7 +13930,6 @@ NS.RegisterNamedMob(187256, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Raptors are raptors located at the Shifting Sands in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385145,
@@ -14276,7 +13952,7 @@ NS.RegisterNamedMob(187256, {
 -- === END: 187256 ===
 
 -- === ENTRY: 196690 ===
--- generated: 2abec6c16bd8
+-- generated: c54b4b7a8645
 NS.RegisterNamedMob(196690, {
     name = "Time-Touched Hare",
     subtitle = "Rabbit",
@@ -14290,7 +13966,6 @@ NS.RegisterNamedMob(196690, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Touched Hares are rabbits located at Eon's Fringe in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389002,
@@ -14309,7 +13984,7 @@ NS.RegisterNamedMob(196690, {
 -- === END: 196690 ===
 
 -- === ENTRY: 187262 ===
--- generated: 98945707c2cc
+-- generated: 6cd50f8f7573
 NS.RegisterNamedMob(187262, {
     name = "Time-Lost Devilsaur",
     subtitle = "Devilsaur",
@@ -14324,7 +13999,6 @@ NS.RegisterNamedMob(187262, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Devilsaurs are devilsaurs located at the Shifting Sands in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377961,
@@ -14346,7 +14020,7 @@ NS.RegisterNamedMob(187262, {
 -- === END: 187262 ===
 
 -- === ENTRY: 190584 ===
--- generated: 3919f88f8069
+-- generated: 2abed7995191
 NS.RegisterNamedMob(190584, {
     name = "Time-Lost Murloc",
     subtitle = "Murloc",
@@ -14360,7 +14034,6 @@ NS.RegisterNamedMob(190584, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Murlocs are murlocs located at the Shifting Sands in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377502,
@@ -14399,7 +14072,7 @@ NS.RegisterNamedMob(190584, {
 -- === END: 190584 ===
 
 -- === ENTRY: 187337 ===
--- generated: 9df0fea2ec98
+-- generated: e3ecbf3706e8
 NS.RegisterNamedMob(187337, {
     name = "Time-Charged Ohuna",
     subtitle = "Ohuna",
@@ -14413,7 +14086,6 @@ NS.RegisterNamedMob(187337, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Charged Ohuna are ohuna located in the Flowing Forest in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375201,
@@ -14434,7 +14106,7 @@ NS.RegisterNamedMob(187337, {
 -- === END: 187337 ===
 
 -- === ENTRY: 187232 ===
--- generated: 4e16df8c61cd
+-- generated: 7b2e3c5342be
 NS.RegisterNamedMob(187232, {
     name = "Time-Lost Bladewing",
     subtitle = "High arakkoa",
@@ -14448,7 +14120,6 @@ NS.RegisterNamedMob(187232, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Lost Bladewings are high arakkoa located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 387965,
@@ -14485,7 +14156,7 @@ NS.RegisterNamedMob(187232, {
 -- === END: 187232 ===
 
 -- === ENTRY: 187336 ===
--- generated: 937b6e0283b6
+-- generated: 78a0fbc062c8
 NS.RegisterNamedMob(187336, {
     name = "Time-Charged Vorquin",
     subtitle = "Vorquin",
@@ -14499,7 +14170,6 @@ NS.RegisterNamedMob(187336, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Charged Vorquin are vorquin located in the Flowing Forest in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -14523,7 +14193,7 @@ NS.RegisterNamedMob(187336, {
 -- === END: 187336 ===
 
 -- === ENTRY: 196684 ===
--- generated: 14aed3e022f9
+-- generated: b6e7fc90d304
 NS.RegisterNamedMob(196684, {
     name = "Time-Touched Falcon",
     subtitle = "Falcon",
@@ -14538,7 +14208,6 @@ NS.RegisterNamedMob(196684, {
         { "Status", "Killable" },
     },
     summary = [=[Time-Touched Falcons are falcons located at Eon's Fringe in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389002,
@@ -14557,7 +14226,7 @@ NS.RegisterNamedMob(196684, {
 -- === END: 196684 ===
 
 -- === ENTRY: 186464 ===
--- generated: d5c5efabfb01
+-- generated: 791039bb2a62
 NS.RegisterNamedMob(186464, {
     name = "Timeless Causality",
     subtitle = "Time elemental",
@@ -14571,7 +14240,6 @@ NS.RegisterNamedMob(186464, {
         { "Status", "Killable" },
     },
     summary = [=[The Timeless Causality is a time elemental located in the Temporal Conflux in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294493,
@@ -14589,7 +14257,7 @@ NS.RegisterNamedMob(186464, {
 -- === END: 186464 ===
 
 -- === ENTRY: 207818 ===
--- generated: 97fa44bd241b
+-- generated: 5a7a177cfe9f
 NS.RegisterNamedMob(207818, {
     name = "Uther (Time Rifts)",
     subtitle = "Human · Scourge",
@@ -14606,7 +14274,6 @@ NS.RegisterNamedMob(207818, {
     summary = [=[
         Uther is a human death knight from Azmourne located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418266,
@@ -14634,7 +14301,7 @@ NS.RegisterNamedMob(207818, {
 -- === END: 207818 ===
 
 -- === ENTRY: 194212 ===
--- generated: 2c2cb663fff3
+-- generated: 730c683caa28
 NS.RegisterNamedMob(194212, {
     name = "Unleashed Rubble",
     subtitle = "Earth elemental · Primalists",
@@ -14649,7 +14316,6 @@ NS.RegisterNamedMob(194212, {
         { "Status", "Killable" },
     },
     summary = [=[Unleashed Rubbles are earth elementals located at Tyrhold Reservoir in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378454,
@@ -14669,7 +14335,7 @@ NS.RegisterNamedMob(194212, {
 -- === END: 194212 ===
 
 -- === ENTRY: 196190 ===
--- generated: ea0e4c113f40
+-- generated: d5a04cf2f675
 NS.RegisterNamedMob(196190, {
     name = "Veiled Damselfly",
     subtitle = "Skitterfly",
@@ -14684,7 +14350,6 @@ NS.RegisterNamedMob(196190, {
         { "Status", "Killable" },
     },
     summary = [=[Veiled Damselflies are skitterflies located at Veiled Ossuary in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373549,
@@ -14700,7 +14365,7 @@ NS.RegisterNamedMob(196190, {
 -- === END: 196190 ===
 
 -- === ENTRY: 185562 ===
--- generated: a7f78a77e55d
+-- generated: e0e905444b4b
 NS.RegisterNamedMob(185562, {
     name = "Tithris",
     subtitle = "Bronze drakonid · Bronze dragonflight",
@@ -14718,7 +14383,6 @@ NS.RegisterNamedMob(185562, {
     summary = [=[
         Tithris is a bronze drakonid innkeeper located in the Roasted Ram in Valdrakken. After the events of A Curious Orb during Secrets of Azeroth, Tithris wanders off and Marinth replaces him. He attacked the adventurer in Tyrhold in Valdrakken but was defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 422610,
@@ -14764,7 +14428,7 @@ NS.RegisterNamedMob(185562, {
 -- === END: 185562 ===
 
 -- === ENTRY: 195417 ===
--- generated: 83e6ca5edd30
+-- generated: 9123539d840d
 NS.RegisterNamedMob(195417, {
     name = "Tsokorg",
     subtitle = "Beetle",
@@ -14778,7 +14442,6 @@ NS.RegisterNamedMob(195417, {
         { "Status", "Killable" },
     },
     summary = [=[Tsokorg is a beetle that spawns at the Steelcliff Passage in Thaldraszus during Grand Hunts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392416,
@@ -14823,7 +14486,7 @@ NS.RegisterNamedMob(194960, {
 -- === END: 194960 ===
 
 -- === ENTRY: 193388 ===
--- generated: 1ae9f8b70856
+-- generated: 49051e649142
 NS.RegisterNamedMob(193388, {
     name = "Towering Fickleshells",
     subtitle = "Turtle",
@@ -14840,7 +14503,6 @@ NS.RegisterNamedMob(193388, {
     summary = [=[
         Towering Fickleshells are turtles that spawn at the Cascades in Thaldraszus during Grand Hunts. They spawn in different sizes and on top of each other forming towers that spin around until attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392733,
@@ -14879,7 +14541,7 @@ NS.RegisterNamedMob(206156, {
 -- === END: 206156 ===
 
 -- === ENTRY: 191624 ===
--- generated: 914ea65f10b7
+-- generated: 9c29dc7a3878
 NS.RegisterNamedMob(191624, {
     name = "Tranquil Vorquin",
     subtitle = "Vorquin",
@@ -14894,7 +14556,6 @@ NS.RegisterNamedMob(191624, {
         { "Status", "Killable" },
     },
     summary = [=[Tranquil Vorquin are vorquin located at Eclipse Lake in Thaldraszus and the Waking Shores.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -14913,7 +14574,7 @@ NS.RegisterNamedMob(191624, {
 -- === END: 191624 ===
 
 -- === ENTRY: 206834 ===
--- generated: b5a4dd8df0f6
+-- generated: 180d00fbb5dc
 NS.RegisterNamedMob(206834, {
     name = "Ursoc the Destroyer",
     subtitle = "Bear",
@@ -14929,7 +14590,6 @@ NS.RegisterNamedMob(206834, {
     summary = [=[
         Ursoc the Destroyer is a fel-corrupted version of Ursoc from Azewrath found in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396805,
@@ -14957,7 +14617,7 @@ NS.RegisterNamedMob(206834, {
 -- === END: 206834 ===
 
 -- === ENTRY: 193146 ===
--- generated: 27b95da6dcf4
+-- generated: 3cc736634ba6
 NS.RegisterNamedMob(193146, {
     name = "Treasure-Mad Trambladd",
     subtitle = "Goblin · Dragonscale Expedition",
@@ -14972,7 +14632,6 @@ NS.RegisterNamedMob(193146, {
         { "Location", "Thaldraszus" },
     },
     summary = [=[Treasure-Mad Trambladd is a goblin located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395158,
@@ -15011,7 +14670,7 @@ NS.RegisterNamedMob(193146, {
 -- === END: 193146 ===
 
 -- === ENTRY: 205149 ===
--- generated: 7ce320fbf859
+-- generated: 3fea64437415
 NS.RegisterNamedMob(205149, {
     name = "Timestream Anomaly",
     subtitle = "Haunt",
@@ -15025,7 +14684,6 @@ NS.RegisterNamedMob(205149, {
         { "Status", "Killable" },
     },
     summary = [=[Timestream Anomalies are haunts located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 390210,
@@ -15039,7 +14697,7 @@ NS.RegisterNamedMob(205149, {
 -- === END: 205149 ===
 
 -- === ENTRY: 205856 ===
--- generated: 8b627f5c8aff
+-- generated: 8f0c6a563f91
 NS.RegisterNamedMob(205856, {
     name = "Un'Gorian Diemetradon",
     subtitle = "Diemetradon",
@@ -15055,7 +14713,6 @@ NS.RegisterNamedMob(205856, {
     summary = [=[
         Un'Gorian Diemetradons are diemetradons from Ulderoth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406215,
@@ -15069,7 +14726,7 @@ NS.RegisterNamedMob(205856, {
 -- === END: 205856 ===
 
 -- === ENTRY: 204458 ===
--- generated: 623f769f48f5
+-- generated: bd420cc158d5
 NS.RegisterNamedMob(204458, {
     name = "Un'Gorian Raptor",
     subtitle = "Ravasaur",
@@ -15085,7 +14742,6 @@ NS.RegisterNamedMob(204458, {
     summary = [=[
         Un'Gorian Raptors are ravasaurs from Ulderoth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385145,
@@ -15121,7 +14777,7 @@ NS.RegisterNamedMob(205857, {
 -- === END: 205857 ===
 
 -- === ENTRY: 205687 ===
--- generated: 217bb70cb468
+-- generated: 37bee836e3fe
 NS.RegisterNamedMob(205687, {
     name = "Unmarred Lasher",
     subtitle = "Lasher",
@@ -15135,7 +14791,6 @@ NS.RegisterNamedMob(205687, {
         { "Status", "Killable" },
     },
     summary = [=[Unmarred Lashers are lashers located in Tyrhold Reservoir in Thaldraszus during Time Rifts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412155,
@@ -15149,7 +14804,7 @@ NS.RegisterNamedMob(205687, {
 -- === END: 205687 ===
 
 -- === ENTRY: 207804 ===
--- generated: 51d9380d33f3
+-- generated: a4ebd8a55ca3
 NS.RegisterNamedMob(207804, {
     name = "Valhalas Vargul (Time Rifts)",
     subtitle = "Vargul",
@@ -15165,7 +14820,6 @@ NS.RegisterNamedMob(207804, {
     summary = [=[
         Valhalas Vargul are vargul from Azmourne located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417386,
@@ -15181,7 +14835,7 @@ NS.RegisterNamedMob(207804, {
 -- === END: 207804 ===
 
 -- === ENTRY: 207805 ===
--- generated: 27b422d776c2
+-- generated: 4384d84c4b64
 NS.RegisterNamedMob(207805, {
     name = "Vargul Mystic",
     subtitle = "Vargul",
@@ -15197,7 +14851,6 @@ NS.RegisterNamedMob(207805, {
     summary = [=[
         Vargul Mystics are vargul from Azmourne located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417220,
@@ -15213,7 +14866,7 @@ NS.RegisterNamedMob(207805, {
 -- === END: 207805 ===
 
 -- === ENTRY: 207286 ===
--- generated: 39eeed9ec299
+-- generated: a297dad64a78
 NS.RegisterNamedMob(207286, {
     name = "Un'Gorian Protohorn",
     subtitle = "Direhorn",
@@ -15227,7 +14880,6 @@ NS.RegisterNamedMob(207286, {
         { "Status", "Killable" },
     },
     summary = [=[Un'Gorian Protohorns are direhorns located in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375445,
@@ -15255,7 +14907,7 @@ NS.RegisterNamedMob(207286, {
 -- === END: 207286 ===
 
 -- === ENTRY: 194061 ===
--- generated: bc85094f3a3a
+-- generated: 6485c4cdce8d
 NS.RegisterNamedMob(194061, {
     name = "Wandering Cliffhorn",
     subtitle = "Argali",
@@ -15269,7 +14921,6 @@ NS.RegisterNamedMob(194061, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Cliffhorns are argali located in the Rebellious Cliffs and Misty Vale in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -15283,7 +14934,7 @@ NS.RegisterNamedMob(194061, {
 -- === END: 194061 ===
 
 -- === ENTRY: 196186 ===
--- generated: 369b7a3e56ae
+-- generated: dbf12e59a646
 NS.RegisterNamedMob(196186, {
     name = "Veiled Streamhopper",
     subtitle = "Frog",
@@ -15297,7 +14948,6 @@ NS.RegisterNamedMob(196186, {
         { "Status", "Killable" },
     },
     summary = [=[Veiled Streamhoppers are frogs located at the Veiled Ossuary in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 388747,
@@ -15354,7 +15004,7 @@ NS.RegisterNamedMob(191389, {
 -- === END: 191389 ===
 
 -- === ENTRY: 207816 ===
--- generated: 46a4e353680c
+-- generated: 9b5844d963bc
 NS.RegisterNamedMob(207816, {
     name = "Vereesa Windrunner (Time Rifts)",
     subtitle = "Darkfallen",
@@ -15370,7 +15020,6 @@ NS.RegisterNamedMob(207816, {
     summary = [=[
         Vereesa Windrunner is a Darkfallen, an alternate version of Vereesa Windrunner, from Azmourne located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418051,
@@ -15399,7 +15048,7 @@ NS.RegisterNamedMob(207816, {
 -- === END: 207816 ===
 
 -- === ENTRY: 205862 ===
--- generated: 879ddafcbadf
+-- generated: c47c6a0aea43
 NS.RegisterNamedMob(205862, {
     name = "Vorus'arak (Time Rifts)",
     subtitle = "Crypt lord · Scourge",
@@ -15416,7 +15065,6 @@ NS.RegisterNamedMob(205862, {
     summary = [=[
         Vorus'arak is a crypt lord from Azmourne located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418233,
@@ -15465,7 +15113,7 @@ NS.RegisterNamedMob(206643, {
 -- === END: 206643 ===
 
 -- === ENTRY: 206627 ===
--- generated: 129e6c75a2f2
+-- generated: 4a359811df59
 NS.RegisterNamedMob(206627, {
     name = "Walking Nightmare",
     subtitle = "C'Thrax · Black Empire",
@@ -15482,7 +15130,6 @@ NS.RegisterNamedMob(206627, {
     summary = [=[
         Walking Nightmares are C'Thraxxi from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385005,
@@ -15503,7 +15150,7 @@ NS.RegisterNamedMob(206627, {
 -- === END: 206627 ===
 
 -- === ENTRY: 207175 ===
--- generated: 44b654bd56cc
+-- generated: 9a7f4d5ad120
 NS.RegisterNamedMob(207175, {
     name = "Whispering Lurker",
     subtitle = "Troll",
@@ -15517,7 +15164,6 @@ NS.RegisterNamedMob(207175, {
         { "Status", "Killable" },
     },
     summary = [=[Whispering Lurkers are troll aberrations located in the Passage of Time in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 262308,
@@ -15545,7 +15191,7 @@ NS.RegisterNamedMob(207175, {
 -- === END: 207175 ===
 
 -- === ENTRY: 207171 ===
--- generated: ca280bafe218
+-- generated: ceee5e10c140
 NS.RegisterNamedMob(207171, {
     name = "Whispering Behemoth",
     subtitle = "Tauren",
@@ -15559,7 +15205,6 @@ NS.RegisterNamedMob(207171, {
         { "Status", "Killable" },
     },
     summary = [=[Whispering Behemoths are tauren aberrations located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419624,
@@ -15589,7 +15234,7 @@ NS.RegisterNamedMob(207171, {
 -- === END: 207171 ===
 
 -- === ENTRY: 183984 ===
--- generated: 008c4c2ec381
+-- generated: fc9552d6e37c
 NS.RegisterNamedMob(183984, {
     name = "The Weeping Vilomah",
     subtitle = "Roc",
@@ -15605,7 +15250,6 @@ NS.RegisterNamedMob(183984, {
     summary = [=[
         The Weeping Vilomah is a roc summoned by speaking to Boomhooch the Lost in a cave accessed from Bluefeather Cliffs in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 395239,
@@ -15641,7 +15285,7 @@ NS.RegisterNamedMob(183984, {
 -- === END: 183984 ===
 
 -- === ENTRY: 181432 ===
--- generated: d8bf2f4ec70d
+-- generated: 939fb8a08e77
 NS.RegisterNamedMob(181432, {
     name = "Vorquin (Thaldraszus)",
     subtitle = "Vorquin",
@@ -15655,7 +15299,6 @@ NS.RegisterNamedMob(181432, {
         { "Status", "Killable" },
     },
     summary = [=[Vorquin are vorquin located in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 392957,
@@ -15738,7 +15381,7 @@ NS.RegisterNamedMob(192468, {
 -- === END: 192468 ===
 
 -- === ENTRY: 205865 ===
--- generated: 496244924fbb
+-- generated: 25021a1ad87f
 NS.RegisterNamedMob(205865, {
     name = "Zal'kir the Chosen",
     subtitle = "Aqir caster",
@@ -15751,7 +15394,6 @@ NS.RegisterNamedMob(205865, {
         { "Location", "Ironormu's Vault, Thaldraszus" },
     },
     summary = [=[Zal'kir the Chosen is an aqir caster located in Ironormu's Vault in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418134,
@@ -15789,7 +15431,7 @@ NS.RegisterNamedMob(205865, {
 -- === END: 205865 ===
 
 -- === ENTRY: 196582 ===
--- generated: ac6831abb1fa
+-- generated: 642ce920648b
 NS.RegisterNamedMob(196582, {
     name = "Woolly Cliffgrazer",
     subtitle = "Argali",
@@ -15803,7 +15445,6 @@ NS.RegisterNamedMob(196582, {
         { "Status", "Killable" },
     },
     summary = [=[Woolly Cliffgrazers are argali located at the Veiled Ossuary in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375945,
@@ -15817,7 +15458,7 @@ NS.RegisterNamedMob(196582, {
 -- === END: 196582 ===
 
 -- === ENTRY: 208500 ===
--- generated: 4fd5e59d5622
+-- generated: 0ef7c9f94bbe
 NS.RegisterNamedMob(208500, {
     name = "Imperial Vizier Zor'lok (Time Rifts)",
     subtitle = "Mantid",
@@ -15833,7 +15474,6 @@ NS.RegisterNamedMob(208500, {
     summary = [=[
         Imperial Vizier Zor'lok is a mantid from Azq'roth located in Tyrhold Reservoir in Thaldraszus during Time Rifts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 417651,
@@ -15861,7 +15501,7 @@ NS.RegisterNamedMob(208500, {
 -- === END: 208500 ===
 
 -- === ENTRY: 192559 ===
--- generated: f125531e72dd
+-- generated: ded963d609ff
 NS.RegisterNamedMob(192559, {
     name = "Wooly Bellwether",
     subtitle = "Argali",
@@ -15875,7 +15515,6 @@ NS.RegisterNamedMob(192559, {
         { "Status", "Killable" },
     },
     summary = [=[Wooly Bellwethers are argali located at the Wild Cliffs in Thaldraszus.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375944,
@@ -15889,7 +15528,7 @@ NS.RegisterNamedMob(192559, {
 -- === END: 192559 ===
 
 -- === ENTRY: 199305 ===
--- generated: 785c051df1d6
+-- generated: 45b455fe16fd
 NS.RegisterNamedMob(199305, {
     name = "Agitator Zoralek",
     subtitle = "Black drakonid · Flightless",
@@ -15906,7 +15545,6 @@ NS.RegisterNamedMob(199305, {
     summary = [=[
         Agitator Zoralek is a black drakonid located in Scalewatch Caverns in Thaldraszus. He planned to use bombs to collapse the aqueduct bringing water to Valdrakken. Investigator Erima asks adventurers to kill him and take his detonator.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 412251,
@@ -15959,7 +15597,7 @@ NS.RegisterNamedMob(199305, {
 -- === END: 199305 ===
 
 -- === ENTRY: 193161 ===
--- generated: b13123bc8792
+-- generated: cae132d42060
 NS.RegisterNamedMob(193161, {
     name = "Woolfang",
     subtitle = "Rockfang",
@@ -15975,7 +15613,6 @@ NS.RegisterNamedMob(193161, {
     summary = [=[
         Woolfang is a rockfang that appears after petting a Wooly Lamb in Steelcliff Passage in Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 373946,
@@ -16008,7 +15645,7 @@ NS.RegisterNamedMob(193161, {
 -- === END: 193161 ===
 
 -- === ENTRY: 200673 ===
--- generated: e23316e5ea8b
+-- generated: 271cc52cfc6c
 NS.RegisterNamedMob(200673, {
     name = "Primal Tempest",
     subtitle = "Air elemental · Primalists",
@@ -16023,7 +15660,6 @@ NS.RegisterNamedMob(200673, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Tempests are air elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 399949,
@@ -16059,7 +15695,7 @@ NS.RegisterNamedMob(194798, {
 -- === END: 194798 ===
 
 -- === ENTRY: 195815 ===
--- generated: 0c1bf0708112
+-- generated: 28ecafb56ff0
 NS.RegisterNamedMob(195815, {
     name = "Primal Stone",
     subtitle = "Earth elemental · Primalists",
@@ -16074,7 +15710,6 @@ NS.RegisterNamedMob(195815, {
         { "Status", "Killable" },
     },
     summary = [=[Primal Stones are earth elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396069,
@@ -16101,7 +15736,7 @@ NS.RegisterNamedMob(195815, {
 -- === END: 195815 ===
 
 -- === ENTRY: 191654 ===
--- generated: bf9750448688
+-- generated: 187d80f7e8e7
 NS.RegisterNamedMob(191654, {
     name = "Rimebound Controller",
     subtitle = "Primalists",
@@ -16115,7 +15750,6 @@ NS.RegisterNamedMob(191654, {
         { "Status", "Killable" },
     },
     summary = [=[Rimebound Controllers are night elves and jungle trolls located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396786,
@@ -16167,7 +15801,7 @@ NS.RegisterNamedMob(191654, {
 -- === END: 191654 ===
 
 -- === ENTRY: 199667 ===
--- generated: f0ac15e22f3a
+-- generated: 00bfb3eb6f70
 NS.RegisterNamedMob(199667, {
     name = "Nimbulatus, Storm's Wrath",
     subtitle = "Air elemental",
@@ -16182,7 +15816,6 @@ NS.RegisterNamedMob(199667, {
     summary = [=[
         Nimbulatus, Storm's Wrath is an air elemental boss of the Storm's Fury event in the Primalist Future of Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398750,
@@ -16310,7 +15943,7 @@ NS.RegisterNamedMob(193533, {
 -- === END: 193533 ===
 
 -- === ENTRY: 194797 ===
--- generated: 04a32614abbe
+-- generated: 6c827a5867a9
 NS.RegisterNamedMob(194797, {
     name = "Hoary Icicle",
     subtitle = "Ice elemental · Primalists",
@@ -16326,7 +15959,6 @@ NS.RegisterNamedMob(194797, {
         { "Status", "Killable" },
     },
     summary = [=[Hoary Icicles are ice elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 375671,
@@ -16384,7 +16016,7 @@ NS.RegisterNamedMob(195816, {
 -- === END: 195816 ===
 
 -- === ENTRY: 199502 ===
--- generated: d80a2c48b850
+-- generated: df7a5dd501b4
 NS.RegisterNamedMob(199502, {
     name = "Glakis, Winter's Wrath",
     subtitle = "Ice elemental",
@@ -16399,7 +16031,6 @@ NS.RegisterNamedMob(199502, {
     summary = [=[
         Glakis, Winter's Wrath is an ice elemental boss of the Storm's Fury in the Primalist Future of Thaldraszus
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397809,
@@ -16485,7 +16116,7 @@ NS.RegisterNamedMob(195814, {
 -- === END: 195814 ===
 
 -- === ENTRY: 191661 ===
--- generated: 00faec06e0cf
+-- generated: 242a667c40cd
 NS.RegisterNamedMob(191661, {
     name = "Cragsworn Stoneshaper",
     subtitle = "Primalists",
@@ -16499,7 +16130,6 @@ NS.RegisterNamedMob(191661, {
         { "Status", "Killable" },
     },
     summary = [=[Cragsworn Stoneshapers are located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391915,
@@ -16544,7 +16174,7 @@ NS.RegisterNamedMob(191661, {
 -- === END: 191661 ===
 
 -- === ENTRY: 191680 ===
--- generated: 23643d53887d
+-- generated: e1375f93f841
 NS.RegisterNamedMob(191680, {
     name = "Cragsworn Conqueror",
     subtitle = "Primalists",
@@ -16558,7 +16188,6 @@ NS.RegisterNamedMob(191680, {
         { "Status", "Killable" },
     },
     summary = [=[Cragsworn Conquerors are located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396775,
@@ -16619,7 +16248,7 @@ NS.RegisterNamedMob(182395, {
 -- === END: 182395 ===
 
 -- === ENTRY: 201543 ===
--- generated: a4306b813359
+-- generated: 27130fc4eeb4
 NS.RegisterNamedMob(201543, {
     name = "Avalantus",
     subtitle = "Ice elemental",
@@ -16633,7 +16262,6 @@ NS.RegisterNamedMob(201543, {
         { "Status", "Killable" },
     },
     summary = [=[Avalantus is an ice elemental located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381765,
@@ -16660,7 +16288,7 @@ NS.RegisterNamedMob(201543, {
 -- === END: 201543 ===
 
 -- === ENTRY: 201147 ===
--- generated: 47390a6e4e23
+-- generated: 93a3449a82c2
 NS.RegisterNamedMob(201147, {
     name = "Cragsworn Colossus",
     subtitle = "Earth elemental",
@@ -16674,7 +16302,6 @@ NS.RegisterNamedMob(201147, {
         { "Status", "Killable" },
     },
     summary = [=[Cragsworn Colossi are earth elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396069,
@@ -16701,7 +16328,7 @@ NS.RegisterNamedMob(201147, {
 -- === END: 201147 ===
 
 -- === ENTRY: 197076 ===
--- generated: cf73dec398df
+-- generated: 62960b3f5308
 NS.RegisterNamedMob(197076, {
     name = "Summoned Primal Stone",
     subtitle = "Earth elemental · Primalists",
@@ -16716,7 +16343,6 @@ NS.RegisterNamedMob(197076, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Primal Stones are earth elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396041,
@@ -16749,7 +16375,7 @@ NS.RegisterNamedMob(197076, {
 -- === END: 197076 ===
 
 -- === ENTRY: 197060 ===
--- generated: 8403e9b394a3
+-- generated: 9106c9451ead
 NS.RegisterNamedMob(197060, {
     name = "Summoned Pebble",
     subtitle = "Earth elemental · Primalists",
@@ -16764,7 +16390,6 @@ NS.RegisterNamedMob(197060, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Pebbles are earth elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391660,
@@ -16782,7 +16407,7 @@ NS.RegisterNamedMob(197060, {
 -- === END: 197060 ===
 
 -- === ENTRY: 197075 ===
--- generated: 218e3b59651d
+-- generated: e6619ceb50cb
 NS.RegisterNamedMob(197075, {
     name = "Summoned Hoary Icicle",
     subtitle = "Ice elemental · Primalists",
@@ -16797,7 +16422,6 @@ NS.RegisterNamedMob(197075, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Hoary Icicles are ice elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391659,
@@ -16820,7 +16444,7 @@ NS.RegisterNamedMob(197075, {
 -- === END: 197075 ===
 
 -- === ENTRY: 201545 ===
--- generated: d74ca3dd9f33
+-- generated: 5fb62cf64e6d
 NS.RegisterNamedMob(201545, {
     name = "Shapemaster Za'lani",
     subtitle = "Jungle troll · Primalists",
@@ -16837,7 +16461,6 @@ NS.RegisterNamedMob(201545, {
     summary = [=[
         Shapemaster Za'lani is a rare elite jungle troll located in the center of the Primalist Future of Thaldraszus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396775,
@@ -16882,7 +16505,7 @@ NS.RegisterNamedMob(201545, {
 -- === END: 201545 ===
 
 -- === ENTRY: 197088 ===
--- generated: 26b1320adcd3
+-- generated: edf5af87929c
 NS.RegisterNamedMob(197088, {
     name = "Summoned Monstrous Monolith",
     subtitle = "Earth elemental · Primalists",
@@ -16897,7 +16520,6 @@ NS.RegisterNamedMob(197088, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Monstrous Monoliths are earth elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396069,
@@ -16925,7 +16547,7 @@ NS.RegisterNamedMob(197088, {
 -- === END: 197088 ===
 
 -- === ENTRY: 197087 ===
--- generated: 3a7f29b9d617
+-- generated: 009d4f510f87
 NS.RegisterNamedMob(197087, {
     name = "Summoned Colossal Glacier",
     subtitle = "Ice elemental · Primalists",
@@ -16940,7 +16562,6 @@ NS.RegisterNamedMob(197087, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Colossal Glaciers are ice elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381765,
@@ -16970,7 +16591,7 @@ NS.RegisterNamedMob(197087, {
 -- === END: 197087 ===
 
 -- === ENTRY: 201542 ===
--- generated: 3b9a033974ef
+-- generated: 48e7615ff697
 NS.RegisterNamedMob(201542, {
     name = "Tikarr Frostclaw",
     subtitle = "Tarasek",
@@ -16984,7 +16605,6 @@ NS.RegisterNamedMob(201542, {
         { "Status", "Killable" },
     },
     summary = [=[Tikarr Frostclaw is a rare tarasek located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396360,
@@ -17033,7 +16653,7 @@ NS.RegisterNamedMob(201542, {
 -- === END: 201542 ===
 
 -- === ENTRY: 197061 ===
--- generated: 898dd687719b
+-- generated: eaf7a3659b39
 NS.RegisterNamedMob(197061, {
     name = "Summoned Icicle",
     subtitle = "Ice elemental · Primalists",
@@ -17048,7 +16668,6 @@ NS.RegisterNamedMob(197061, {
         { "Status", "Killable" },
     },
     summary = [=[Summoned Icicles are ice elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391659,
@@ -17066,7 +16685,7 @@ NS.RegisterNamedMob(197061, {
 -- === END: 197061 ===
 
 -- === ENTRY: 194119 ===
--- generated: de0754f5fb32
+-- generated: 9a4e0665e841
 NS.RegisterNamedMob(194119, {
     name = "Stoneclaw Terror",
     subtitle = "Proto-dragon",
@@ -17080,7 +16699,6 @@ NS.RegisterNamedMob(194119, {
         { "Status", "Killable" },
     },
     summary = [=[Stoneclaw Terrors are proto-dragons located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396520,
@@ -17118,7 +16736,7 @@ NS.RegisterNamedMob(194119, {
 -- === END: 194119 ===
 
 -- === ENTRY: 199664 ===
--- generated: 677518339094
+-- generated: 8aa484a5c58b
 NS.RegisterNamedMob(199664, {
     name = "Seismodor, Earth's Wrath",
     subtitle = "Earth elemental",
@@ -17133,7 +16751,6 @@ NS.RegisterNamedMob(199664, {
     summary = [=[
         Seismodor, Earth's Wrath is an earth elemental boss of the Storm's Fury event in the Primalist Future of Thaldraszus. At roughly 50% health, the boss splits into Seis and Modor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 398447,
@@ -17168,7 +16785,7 @@ NS.RegisterNamedMob(199664, {
 -- === END: 199664 ===
 
 -- === ENTRY: 201562 ===
--- generated: 640e3b7657e5
+-- generated: cf5614b0d0d8
 NS.RegisterNamedMob(201562, {
     name = "Shardwing",
     subtitle = "Proto-dragon · Primalists",
@@ -17183,7 +16800,6 @@ NS.RegisterNamedMob(201562, {
         { "Status", "Killable" },
     },
     summary = [=[Shardwing is a rare elite proto-dragon located at the north end of the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394816,
@@ -17295,7 +16911,7 @@ NS.RegisterNamedMob(195813, {
 -- === END: 195813 ===
 
 -- === ENTRY: 194120 ===
--- generated: 6620751ffec4
+-- generated: 76e6145453db
 NS.RegisterNamedMob(194120, {
     name = "Vicious Rimefang",
     subtitle = "Proto-dragon",
@@ -17309,7 +16925,6 @@ NS.RegisterNamedMob(194120, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Rimefangs are proto-dragons located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397112,
@@ -17332,7 +16947,7 @@ NS.RegisterNamedMob(194120, {
 -- === END: 194120 ===
 
 -- === ENTRY: 191658 ===
--- generated: 12aaff684774
+-- generated: e9caac58de87
 NS.RegisterNamedMob(191658, {
     name = "Rimebound Subjugator",
     subtitle = "Primalists",
@@ -17346,7 +16961,6 @@ NS.RegisterNamedMob(191658, {
         { "Status", "Killable" },
     },
     summary = [=[Rimebound Subjugators are draenei and tauren located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377608,
@@ -17384,7 +16998,7 @@ NS.RegisterNamedMob(191658, {
 -- === END: 191658 ===
 
 -- === ENTRY: 201151 ===
--- generated: 71785189c001
+-- generated: 28595c281636
 NS.RegisterNamedMob(201151, {
     name = "Stormbound Colossus (Primalist Future)",
     subtitle = "Air elemental",
@@ -17398,7 +17012,6 @@ NS.RegisterNamedMob(201151, {
         { "Status", "Killable" },
     },
     summary = [=[Stormbound Colossi are air elementals located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 397110,
@@ -17428,7 +17041,7 @@ NS.RegisterNamedMob(201151, {
 -- === END: 201151 ===
 
 -- === ENTRY: 201152 ===
--- generated: 466cf70add45
+-- generated: bca35852937f
 NS.RegisterNamedMob(201152, {
     name = "Stormbound Sorcerer",
     subtitle = "Vulpera · Primalists",
@@ -17443,7 +17056,6 @@ NS.RegisterNamedMob(201152, {
         { "Status", "Killable" },
     },
     summary = [=[Stormbound Sorcerers are vulpera located in the Primalist Future.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 391380,

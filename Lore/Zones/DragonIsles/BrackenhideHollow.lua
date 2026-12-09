@@ -27,7 +27,7 @@ NS.RegisterNamedMob(186122, {
 -- === END: 186122 ===
 
 -- === ENTRY: 191926 ===
--- generated: f1d3c1381558
+-- generated: 5ba35b79f74c
 NS.RegisterNamedMob(191926, {
     name = "Fishface",
     subtitle = "Gnoll",
@@ -41,7 +41,6 @@ NS.RegisterNamedMob(191926, {
         { "Status", "Killable" },
     },
     summary = [=[Fishface is a gnoll located at Lost Kanniak in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384854,
@@ -64,7 +63,7 @@ NS.RegisterNamedMob(191926, {
 -- === END: 191926 ===
 
 -- === ENTRY: 185528 ===
--- generated: 234ccea7dbd9
+-- generated: d4b1cd610c26
 NS.RegisterNamedMob(185528, {
     name = "Trickclaw Mystic (Brackenhide Hollow)",
     subtitle = "Gnoll · Brackenhide clan",
@@ -79,7 +78,6 @@ NS.RegisterNamedMob(185528, {
         { "Status", "Killable" },
     },
     summary = [=[Trickclaw Mystics are gnolls located in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382249,
@@ -105,7 +103,7 @@ NS.RegisterNamedMob(185528, {
 -- === END: 185528 ===
 
 -- === ENTRY: 185529 ===
--- generated: 4fd828f8fcd3
+-- generated: 48fca55157ab
 NS.RegisterNamedMob(185529, {
     name = "Bracken Warscourge",
     subtitle = "Gnoll · Brackenhide",
@@ -121,7 +119,6 @@ NS.RegisterNamedMob(185529, {
         { "Status", "Killable" },
     },
     summary = [=[Bracken Warscourges are gnolls located at Lost Kanniak in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367481,
@@ -178,7 +175,7 @@ NS.RegisterNamedMob(186125, {
 -- === END: 186125 ===
 
 -- === ENTRY: 194469 ===
--- generated: 08da1b9c6379
+-- generated: 6139339bc0f2
 NS.RegisterNamedMob(194469, {
     name = "Fledgling Slasher",
     subtitle = "Gnoll",
@@ -192,7 +189,6 @@ NS.RegisterNamedMob(194469, {
         { "Status", "Killable" },
     },
     summary = [=[Fledgling Slashers are gnolls located in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367481,
@@ -208,7 +204,7 @@ NS.RegisterNamedMob(194469, {
 -- === END: 194469 ===
 
 -- === ENTRY: 185534 ===
--- generated: f74c6f661f9c
+-- generated: 384acde93e80
 NS.RegisterNamedMob(185534, {
     name = "Bonebolt Hunter (Brackenhide Hollow)",
     subtitle = "Gnoll · Brackenhide clan",
@@ -223,7 +219,6 @@ NS.RegisterNamedMob(185534, {
         { "Status", "Killable" },
     },
     summary = [=[Bonebolt Hunters are gnolls located at Lost Kanniak in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367521,
@@ -277,7 +272,7 @@ NS.RegisterNamedMob(186124, {
 -- === END: 186124 ===
 
 -- === ENTRY: 187033 ===
--- generated: f8c3f3675620
+-- generated: bc3726a5fd6b
 NS.RegisterNamedMob(187033, {
     name = "Stinkbreath",
     subtitle = "Gnoll · Brackenhide clan",
@@ -292,7 +287,6 @@ NS.RegisterNamedMob(187033, {
         { "Status", "Killable" },
     },
     summary = [=[Stinkbreath is a gnoll located in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385185,
@@ -322,7 +316,7 @@ NS.RegisterNamedMob(187033, {
 -- === END: 187033 ===
 
 -- === ENTRY: 185508 ===
--- generated: 36a213cdc57a
+-- generated: cd257bfb858a
 NS.RegisterNamedMob(185508, {
     name = "Claw Fighter (Brackenhide Hollow)",
     subtitle = "Gnoll · Brackenhide clan",
@@ -337,7 +331,6 @@ NS.RegisterNamedMob(185508, {
         { "Status", "Killable" },
     },
     summary = [=[Claw Fighters are gnolls located at Lost Kanniak in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367481,
@@ -358,7 +351,7 @@ NS.RegisterNamedMob(185508, {
 -- === END: 185508 ===
 
 -- === ENTRY: 186206 ===
--- generated: c97397cd2e4f
+-- generated: c8b3a6ee43ba
 NS.RegisterNamedMob(186206, {
     name = "Cruel Bonecrusher",
     subtitle = "Gnoll · Brackenhide clan",
@@ -373,7 +366,6 @@ NS.RegisterNamedMob(186206, {
         { "Status", "Killable" },
     },
     summary = [=[Cruel Bonecrushers are gnolls located at Lost Kanniak in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367481,
@@ -394,7 +386,7 @@ NS.RegisterNamedMob(186206, {
 -- === END: 186206 ===
 
 -- === ENTRY: 186191 ===
--- generated: 688077d3ed5c
+-- generated: c53ff58843c6
 NS.RegisterNamedMob(186191, {
     name = "Decay Speaker (Brackenhide Hollow)",
     subtitle = "Gnoll · Brackenhide clan",
@@ -409,7 +401,6 @@ NS.RegisterNamedMob(186191, {
         { "Status", "Killable" },
     },
     summary = [=[Decay Speakers are gnolls located in Lost Kanniak in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 382474,
@@ -433,7 +424,7 @@ NS.RegisterNamedMob(186191, {
 -- === END: 186191 ===
 
 -- === ENTRY: 186120 ===
--- generated: 1dff185e6c08
+-- generated: 1fa1b14c967c
 NS.RegisterNamedMob(186120, {
     name = "Treemouth",
     subtitle = "Corrupted ancient",
@@ -447,7 +438,6 @@ NS.RegisterNamedMob(186120, {
         { "Status", "Killable" },
     },
     summary = [=[Treemouth is a boss in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 376933,
@@ -582,7 +572,7 @@ NS.RegisterNamedMob(186120, {
 -- === END: 186120 ===
 
 -- === ENTRY: 186116 ===
--- generated: b5de712beb5a
+-- generated: 4c55f1ca9dce
 NS.RegisterNamedMob(186116, {
     name = "Gutshot",
     subtitle = "Gnoll · Brackenhide",
@@ -597,7 +587,6 @@ NS.RegisterNamedMob(186116, {
         { "Status", "Killable" },
     },
     summary = [=[Gutshot is a boss in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384827,
@@ -725,7 +714,7 @@ NS.RegisterNamedMob(186116, {
 -- === END: 186116 ===
 
 -- === ENTRY: 186242 ===
--- generated: 76930cceecd9
+-- generated: 1fafa9d9e32e
 NS.RegisterNamedMob(186242, {
     name = "Skulking Gutstabber",
     subtitle = "Gnoll · Brackenhide",
@@ -740,7 +729,6 @@ NS.RegisterNamedMob(186242, {
         { "Status", "Killable" },
     },
     summary = [=[Skulking Gutstabbers are gnolls located in Gutshot's Overlook in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 367481,
@@ -768,7 +756,7 @@ NS.RegisterNamedMob(186242, {
 -- === END: 186242 ===
 
 -- === ENTRY: 186208 ===
--- generated: 8efec583926b
+-- generated: b7afd21df2fc
 NS.RegisterNamedMob(186208, {
     name = "Rotbow Ranger",
     subtitle = "Gnoll · Brackenhide",
@@ -783,7 +771,6 @@ NS.RegisterNamedMob(186208, {
         { "Status", "Killable" },
     },
     summary = [=[Rotbow Rangers are gnolls located in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384899,
@@ -831,7 +818,7 @@ NS.RegisterNamedMob(186208, {
 -- === END: 186208 ===
 
 -- === ENTRY: 187192 ===
--- generated: 04ca965f13cc
+-- generated: 95959c2375af
 NS.RegisterNamedMob(187192, {
     name = "Rageclaw (Brackenhide Hollow)",
     subtitle = "Bear",
@@ -845,7 +832,6 @@ NS.RegisterNamedMob(187192, {
         { "Status", "Killable" },
     },
     summary = [=[Rageclaw is a bear located at Gutshot's Overlook in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385832,
@@ -871,7 +857,7 @@ NS.RegisterNamedMob(187192, {
 -- === END: 187192 ===
 
 -- === ENTRY: decaying_slime ===
--- generated: 6529d56b5a29
+-- generated: 76ca1737e955
 NS.RegisterNamedMob("decaying_slime", {
     name = "Decaying Slime",
     subtitle = "Ooze",
@@ -885,7 +871,6 @@ NS.RegisterNamedMob("decaying_slime", {
         { "Status", "Killable" },
     },
     summary = [=[Decaying Slimes are oozes summoned by Treemouth in the Rotwood in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378057,
@@ -906,7 +891,7 @@ NS.RegisterNamedMob("decaying_slime", {
 -- === END: decaying_slime ===
 
 -- === ENTRY: 194745 ===
--- generated: 8d020782b282
+-- generated: 3bef50ccb1a6
 NS.RegisterNamedMob(194745, {
     name = "Rotfang Hyena",
     subtitle = "Hyena",
@@ -920,7 +905,6 @@ NS.RegisterNamedMob(194745, {
         { "Status", "Killable" },
     },
     summary = [=[Rotfang Hyenas are hyenas summoned by Gutshot in Gutshot's Overlook in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 384531,
@@ -950,7 +934,7 @@ NS.RegisterNamedMob(194745, {
 -- === END: 194745 ===
 
 -- === ENTRY: 185691 ===
--- generated: 6b967c42bdc0
+-- generated: 6903203f33b6
 NS.RegisterNamedMob(185691, {
     name = "Vicious Hyena (Brackenhide Hollow)",
     subtitle = "Hyena",
@@ -964,7 +948,6 @@ NS.RegisterNamedMob(185691, {
         { "Status", "Killable" },
     },
     summary = [=[Vicious Hyenas are hyenas located in Brackenhide Hollow.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 368091,
@@ -985,7 +968,7 @@ NS.RegisterNamedMob(185691, {
 -- === END: 185691 ===
 
 -- === ENTRY: 186121 ===
--- generated: bf8ac97663aa
+-- generated: 14f601c88129
 NS.RegisterNamedMob(186121, {
     name = "Decatriarch Wratheye",
     subtitle = "Gnoll · Brackenhide",
@@ -1006,7 +989,6 @@ NS.RegisterNamedMob(186121, {
 
         Over time, Gnoll Mon-Ark took the leadership of the gnolls and after the death of Fyrakk, the World Tree Amirdrassil bloomed on the Dragon Isles. They expressed their belief that Wratheye would want to corrupt the world tree.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374186,

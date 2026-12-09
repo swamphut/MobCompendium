@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 69726 ===
--- generated: c5e7dcfb0e31
+-- generated: 54d3bccf0343
 NS.RegisterNamedMob(69726, {
     name = "Ritualist Aridian",
     subtitle = "Mogu",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(69726, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Aridian is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(69726, {
 -- === END: 69726 ===
 
 -- === ENTRY: 69728 ===
--- generated: ca9fcba7338a
+-- generated: eaa464a434e7
 NS.RegisterNamedMob(69728, {
     name = "Ritualist Bandril",
     subtitle = "Mogu",
@@ -61,7 +60,6 @@ NS.RegisterNamedMob(69728, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Bandril is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -90,7 +88,7 @@ NS.RegisterNamedMob(69728, {
 -- === END: 69728 ===
 
 -- === ENTRY: 67854 ===
--- generated: 51c1595f6949
+-- generated: edece52a7794
 NS.RegisterNamedMob(67854, {
     name = "Blue Eye",
     subtitle = "Beholder eye",
@@ -105,7 +103,6 @@ NS.RegisterNamedMob(67854, {
     summary = [=[
         Blue Eyes are beholder eyes that briefly spawn as a part of the Durumu the Forgotten encounter in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134122,
@@ -143,7 +140,7 @@ NS.RegisterNamedMob(67854, {
 -- === END: 67854 ===
 
 -- === ENTRY: 68222 ===
--- generated: acaf46b10db1
+-- generated: 9762e82b1d15
 NS.RegisterNamedMob(68222, {
     name = "Bow Fly Swarm",
     subtitle = "Firefly",
@@ -156,7 +153,6 @@ NS.RegisterNamedMob(68222, {
         { "Location", "Roost of Ji-Kun, Throne of Thunder" },
     },
     summary = [=[Bow Fly Swarms are swarms of fireflies found in the Roost of Ji-Kun in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134470,
@@ -172,7 +168,7 @@ NS.RegisterNamedMob(68222, {
 -- === END: 68222 ===
 
 -- === ENTRY: 69052 ===
--- generated: 23d9a96d2794
+-- generated: 67b2459098b9
 NS.RegisterNamedMob(69052, {
     name = "Azure Fog",
     subtitle = "Mistlurker",
@@ -186,7 +182,6 @@ NS.RegisterNamedMob(69052, {
         { "Status", "Killable" },
     },
     summary = [=[Azure Fogs are mistlurker located in Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136177,
@@ -214,7 +209,7 @@ NS.RegisterNamedMob(69052, {
 -- === END: 69052 ===
 
 -- === ENTRY: 69168 ===
--- generated: bf4652cf5968
+-- generated: 325eaa88fb4b
 NS.RegisterNamedMob(69168, {
     name = "Amani'shi Flame Caster (Throne of Thunder)",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -231,7 +226,6 @@ NS.RegisterNamedMob(69168, {
     summary = [=[
         Amani'shi Flame Casters are Amani forest trolls taking part to the Horridon's fight during the last door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fireball",
@@ -246,7 +240,7 @@ NS.RegisterNamedMob(69168, {
 -- === END: 69168 ===
 
 -- === ENTRY: 69909 ===
--- generated: c791607fdcf3
+-- generated: 86ea7842f7a0
 NS.RegisterNamedMob(69909, {
     name = "Amani'shi Flame Chanter",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -261,7 +255,6 @@ NS.RegisterNamedMob(69909, {
         { "Status", "Killable" },
     },
     summary = [=[Amani'shi Flame Chanters are Amani forest trolls located in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138607,
@@ -314,7 +307,7 @@ NS.RegisterNamedMob(69756, {
 -- === END: 69756 ===
 
 -- === ENTRY: 69492 ===
--- generated: 4ae3a9e92056
+-- generated: d12c6f85678d
 NS.RegisterNamedMob(69492, {
     name = "Blessed Loa Spirit",
     subtitle = "Varies",
@@ -333,7 +326,6 @@ NS.RegisterNamedMob(69492, {
 
         They are going to heal a boss that has the lowest HP.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 137303,
@@ -393,7 +385,7 @@ NS.RegisterNamedMob(69232, {
 -- === END: 69232 ===
 
 -- === ENTRY: 69051 ===
--- generated: ffe0bea57d3e
+-- generated: 25e3cb08c750
 NS.RegisterNamedMob(69051, {
     name = "Amber Fog",
     subtitle = "Mistlurker",
@@ -409,7 +401,6 @@ NS.RegisterNamedMob(69051, {
     summary = [=[
         Amber Fogs are mistlurkers that appear only during LFR and heroic modes. They are revealed by the yellow beams.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136175,
@@ -432,7 +423,7 @@ NS.RegisterNamedMob(69051, {
 -- === END: 69051 ===
 
 -- === ENTRY: 67858 ===
--- generated: 14c32aabfd6d
+-- generated: 36f0f39c0363
 NS.RegisterNamedMob(67858, {
     name = "Appraising Eye",
     subtitle = "Beholder eye",
@@ -447,7 +438,6 @@ NS.RegisterNamedMob(67858, {
     summary = [=[
         Appraising Eyes are beholder eyes that briefly spawn as a part of the Durumu the Forgotten encounter in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lingering Gaze",
@@ -483,7 +473,7 @@ NS.RegisterNamedMob(69169, {
 -- === END: 69169 ===
 
 -- === ENTRY: 69176 ===
--- generated: c445fcd5efff
+-- generated: 2356b35fbf88
 NS.RegisterNamedMob(69176, {
     name = "Amani'shi Beast Shaman",
     subtitle = "Forest troll · Amani'shi, Amani tribe",
@@ -500,7 +490,6 @@ NS.RegisterNamedMob(69176, {
     summary = [=[
         Amani'shi Beast Shaman are Amani forest trolls taking part to the fight of Horridon during the last door. They ride atop the powerful Amani Warbears and can be attacked once the Warbear has fallen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136480,
@@ -530,7 +519,7 @@ NS.RegisterNamedMob(69176, {
 -- === END: 69176 ===
 
 -- === ENTRY: 69177 ===
--- generated: e411243fda9c
+-- generated: 3541e5d02e16
 NS.RegisterNamedMob(69177, {
     name = "Amani Warbear",
     subtitle = "Bear · Amani tribe, Amani'shi",
@@ -547,7 +536,6 @@ NS.RegisterNamedMob(69177, {
     summary = [=[
         Amani Warbear are bears mounted by Amani'shi Beast Shaman. They take part to the fight of Horridon during the last door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Swipe",
@@ -562,7 +550,7 @@ NS.RegisterNamedMob(69177, {
 -- === END: 69177 ===
 
 -- === ENTRY: 70448 ===
--- generated: 3cda23267ae2
+-- generated: cd8d22e75cd9
 NS.RegisterNamedMob(70448, {
     name = "Ancient Python",
     subtitle = "Snake",
@@ -576,7 +564,6 @@ NS.RegisterNamedMob(70448, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Pythons are snakes located at the Grand Overlook in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139888,
@@ -595,7 +582,7 @@ NS.RegisterNamedMob(70448, {
 -- === END: 70448 ===
 
 -- === ENTRY: 69718 ===
--- generated: 6852dd212510
+-- generated: aa7c0b4b446f
 NS.RegisterNamedMob(69718, {
     name = "Ritualist Auton",
     subtitle = "Mogu",
@@ -609,7 +596,6 @@ NS.RegisterNamedMob(69718, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Auton is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -676,7 +662,7 @@ NS.RegisterNamedMob(69872, {
 -- === END: 69872 ===
 
 -- === ENTRY: 70586 ===
--- generated: 778941fc6e5d
+-- generated: 7189a55ac9d2
 NS.RegisterNamedMob(70586, {
     name = "Eternal Guardian (Throne of Thunder)",
     subtitle = "Mogu",
@@ -691,7 +677,6 @@ NS.RegisterNamedMob(70586, {
     summary = [=[
         Eternal Guardians are mogu ghosts dwelling in the Forgotten Depths of the Throne of Thunder. There are three guardians situated in front of three large bells around the depths, the guardians must be killed to ring the bells and activate Megaera.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140629,
@@ -714,7 +699,7 @@ NS.RegisterNamedMob(70586, {
 -- === END: 70586 ===
 
 -- === ENTRY: 68081 ===
--- generated: fb0570947b0a
+-- generated: 1f0fafb19f54
 NS.RegisterNamedMob(68081, {
     name = "Dam'ren",
     subtitle = "Quilen",
@@ -728,7 +713,6 @@ NS.RegisterNamedMob(68081, {
         { "Status", "Killable" },
     },
     summary = [=[Dam'ren is a quilen located in the Grand Courtyard of the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dead Zone",
@@ -755,7 +739,7 @@ NS.RegisterNamedMob(68081, {
 -- === END: 68081 ===
 
 -- === ENTRY: 70445 ===
--- generated: 32de2fd097bf
+-- generated: 0ec04a2deb88
 NS.RegisterNamedMob(70445, {
     name = "Stormbringer Draz'kil",
     subtitle = "Zandalari troll",
@@ -769,7 +753,6 @@ NS.RegisterNamedMob(70445, {
         { "Status", "Killable" },
     },
     summary = [=[Stormbringer Draz'kil is a Zandalari troll in Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139903,
@@ -792,7 +775,7 @@ NS.RegisterNamedMob(70445, {
 -- === END: 70445 ===
 
 -- === ENTRY: 68036 ===
--- generated: 640c9e925be1
+-- generated: 49d59318281e
 NS.RegisterNamedMob(68036, {
     name = "Durumu the Forgotten",
     subtitle = "Beholder",
@@ -806,7 +789,6 @@ NS.RegisterNamedMob(68036, {
         { "Status", "Killable" },
     },
     summary = [=[Durumu the Forgotten is a beholder and the seventh boss encounter in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 133765,
@@ -1140,7 +1122,7 @@ NS.RegisterNamedMob(68036, {
 -- === END: 68036 ===
 
 -- === ENTRY: 69731 ===
--- generated: f98ad6677e7c
+-- generated: d45dc802d147
 NS.RegisterNamedMob(69731, {
     name = "Ritualist Drashig",
     subtitle = "Mogu",
@@ -1154,7 +1136,6 @@ NS.RegisterNamedMob(69731, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Drashig is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -1183,7 +1164,7 @@ NS.RegisterNamedMob(69731, {
 -- === END: 69731 ===
 
 -- === ENTRY: 69727 ===
--- generated: 2ffcc9f24f0f
+-- generated: 93f5d0fdb07d
 NS.RegisterNamedMob(69727, {
     name = "Ritualist Drahvin",
     subtitle = "Mogu",
@@ -1197,7 +1178,6 @@ NS.RegisterNamedMob(69727, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Drahvin is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -1226,7 +1206,7 @@ NS.RegisterNamedMob(69727, {
 -- === END: 69727 ===
 
 -- === ENTRY: 69702 ===
--- generated: 0f3cb370e671
+-- generated: a86bf1299fd1
 NS.RegisterNamedMob(69702, {
     name = "Dark Ritualist (Throne of Thunder)",
     subtitle = "Mogu",
@@ -1240,7 +1220,6 @@ NS.RegisterNamedMob(69702, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Ritualists are mogu located in Halls of Flesh-Shaping in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -1280,7 +1259,7 @@ NS.RegisterNamedMob(69702, {
 -- === END: 69702 ===
 
 -- === ENTRY: 69870 ===
--- generated: 3efccc996e62
+-- generated: b29efd85f359
 NS.RegisterNamedMob(69870, {
     name = "Essence of Vita (Throne of Thunder)",
     subtitle = "Named Creature",
@@ -1291,7 +1270,6 @@ NS.RegisterNamedMob(69870, {
         { "Location", "Throne of Thunder" },
     },
     summary = [=[Essences of Vita are located in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138328,
@@ -1305,7 +1283,7 @@ NS.RegisterNamedMob(69870, {
 -- === END: 69870 ===
 
 -- === ENTRY: 70589 ===
--- generated: 7f652880089b
+-- generated: 7b92ff703725
 NS.RegisterNamedMob(70589, {
     name = "Cavern Burrower",
     subtitle = "Gyreworm",
@@ -1318,7 +1296,6 @@ NS.RegisterNamedMob(70589, {
         { "Location", "Forgotten Depths, Throne of Thunder" },
     },
     summary = [=[Cavern Burrowers are gyreworms located in the Forgotten Depths in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140618,
@@ -1342,7 +1319,7 @@ NS.RegisterNamedMob(70589, {
 -- === END: 70589 ===
 
 -- === ENTRY: 70688 ===
--- generated: 4b19caa1b22d
+-- generated: e8dddfdb7b9d
 NS.RegisterNamedMob(70688, {
     name = "Direhorn Spirit",
     subtitle = "Direhorn",
@@ -1355,7 +1332,6 @@ NS.RegisterNamedMob(70688, {
         { "Location", "Royal Amphitheater, Throne of Thunder" },
     },
     summary = [=[Direhorn Spirits are direhorns located in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140946,
@@ -1377,7 +1353,7 @@ NS.RegisterNamedMob(70688, {
 -- === END: 70688 ===
 
 -- === ENTRY: 69910 ===
--- generated: ff1cdc6f0a99
+-- generated: a06d13bb0262
 NS.RegisterNamedMob(69910, {
     name = "Drakkari Frost Warden",
     subtitle = "Ice troll · Drakkari tribe",
@@ -1394,7 +1370,6 @@ NS.RegisterNamedMob(69910, {
     summary = [=[
         Drakkari Frost Warden is an elite ice troll that can be found at the Ruined Approach inside the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138668,
@@ -1446,7 +1421,7 @@ NS.RegisterNamedMob(68341, {
 -- === END: 68341 ===
 
 -- === ENTRY: 69178 ===
--- generated: 7c36af216686
+-- generated: 87e7cfae628a
 NS.RegisterNamedMob(69178, {
     name = "Drakkari Frozen Warlord",
     subtitle = "Ice troll · Drakkari tribe",
@@ -1463,7 +1438,6 @@ NS.RegisterNamedMob(69178, {
     summary = [=[
         Drakkari Frozen Warlords are Drakkari ice trolls taking part in the fight of Horridon during the third door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mortal Strike",
@@ -1484,7 +1458,7 @@ NS.RegisterNamedMob(69178, {
 -- === END: 69178 ===
 
 -- === ENTRY: 68248 ===
--- generated: 09f57dc6aace
+-- generated: e23a276d7ff1
 NS.RegisterNamedMob(68248, {
     name = "Corpse Spider",
     subtitle = "Bone spider",
@@ -1500,7 +1474,6 @@ NS.RegisterNamedMob(68248, {
     summary = [=[
         Corpse Spiders can be found along the path leading up to the Roost of Ji-Kun in the Throne of Thunder. They dangle from the ceiling, dropping down on anyone who steps in the patches of webbing on the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cocoon",
@@ -1519,7 +1492,7 @@ NS.RegisterNamedMob(68248, {
 -- === END: 68248 ===
 
 -- === ENTRY: 69050 ===
--- generated: 3f1698eef259
+-- generated: dd5ede4f2634
 NS.RegisterNamedMob(69050, {
     name = "Crimson Fog",
     subtitle = "Mistlurker",
@@ -1533,7 +1506,6 @@ NS.RegisterNamedMob(69050, {
         { "Status", "Killable" },
     },
     summary = [=[Crimson Fogs are mistlurkers located in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136154,
@@ -1556,7 +1528,7 @@ NS.RegisterNamedMob(69050, {
 -- === END: 69050 ===
 
 -- === ENTRY: 67857 ===
--- generated: 324fde0014f2
+-- generated: bc639e282dfa
 NS.RegisterNamedMob(67857, {
     name = "Cross-Eye",
     subtitle = "Beholder eye",
@@ -1571,7 +1543,6 @@ NS.RegisterNamedMob(67857, {
     summary = [=[
         Cross-Eyes are beholder eyes that briefly spawn as a part of the Durumu the Forgotten encounter in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eye Sore",
@@ -1606,7 +1577,7 @@ NS.RegisterNamedMob(69013, {
 -- === END: 69013 ===
 
 -- === ENTRY: 69131 ===
--- generated: fd73cc324e4b
+-- generated: 8338efeeffe0
 NS.RegisterNamedMob(69131, {
     name = "Council of Elders",
     subtitle = "Troll",
@@ -1622,7 +1593,6 @@ NS.RegisterNamedMob(69131, {
     summary = [=[
         The Council of Elders is the third boss encounter in the Throne of Thunder. As its name suggests, this is a council fight consisting of representatives from each major troll tribe; Frost King Malakk (Drakkari representative), Kazra'jin (Amani representative), Sul the Sandcrawler (Farraki representative), and High Priestess Mar'li (Gurubashi representative). They are empowered by Gara'jal the Spiritbinder (Zandalari representative).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "The Spirit of Gara'jal",
@@ -1879,7 +1849,7 @@ NS.RegisterNamedMob(69131, {
 -- === END: 69131 ===
 
 -- === ENTRY: 69427 ===
--- generated: 153a97c6bdd6
+-- generated: 851a6d6935ea
 NS.RegisterNamedMob(69427, {
     name = "Dark Animus",
     subtitle = "Blood Golem",
@@ -1895,7 +1865,6 @@ NS.RegisterNamedMob(69427, {
     summary = [=[
         Dark Animus is the ninth boss encounter in the Throne of Thunder, and the last in the Halls of Flesh-Shaping portion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Powered by Anima",
@@ -2055,7 +2024,7 @@ NS.RegisterNamedMob(69427, {
 -- === END: 69427 ===
 
 -- === ENTRY: 68220 ===
--- generated: 0f3e0e175d02
+-- generated: f8a8ee0aab75
 NS.RegisterNamedMob(68220, {
     name = "Gastropod",
     subtitle = "Snail",
@@ -2074,7 +2043,6 @@ NS.RegisterNamedMob(68220, {
 
         These mobs have been nicknamed "LFR destroyers" thanks to the sheer number of player deaths they tend to leave behind on Raid Finder difficulty, as LFR players, especally new ones doing Throne of Thunder for the first time, are used to mindlessly mowing down trash mobs and tend to get caught unprepared by the one-shot kills.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134415,
@@ -2088,7 +2056,7 @@ NS.RegisterNamedMob(68220, {
 -- === END: 68220 ===
 
 -- === ENTRY: 69167 ===
--- generated: e107d7bf7d0a
+-- generated: a7903bfb4e8b
 NS.RegisterNamedMob(69167, {
     name = "Gurubashi Bloodlord",
     subtitle = "Jungle troll · Gurubashi tribe",
@@ -2105,7 +2073,6 @@ NS.RegisterNamedMob(69167, {
     summary = [=[
         Gurubashi Bloodlords are Gurubashi jungle trolls taking part to the fight of Horridon during the second door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rending Charge",
@@ -2120,7 +2087,7 @@ NS.RegisterNamedMob(69167, {
 -- === END: 69167 ===
 
 -- === ENTRY: 70249 ===
--- generated: 2cb896f19e9b
+-- generated: 8c4eac8ff9e2
 NS.RegisterNamedMob(70249, {
     name = "Focused Eye",
     subtitle = "Beholder eye",
@@ -2134,7 +2101,6 @@ NS.RegisterNamedMob(70249, {
         { "Status", "Killable" },
     },
     summary = [=[Focused Eyes are beholder eyes located in the Watcher's Sanctum in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139327,
@@ -2152,7 +2118,7 @@ NS.RegisterNamedMob(70249, {
 -- === END: 70249 ===
 
 -- === ENTRY: 69729 ===
--- generated: 5f11400a5228
+-- generated: 67fc4c09a9e4
 NS.RegisterNamedMob(69729, {
     name = "Ritualist Gond",
     subtitle = "Mogu",
@@ -2166,7 +2132,6 @@ NS.RegisterNamedMob(69729, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Gond is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -2195,7 +2160,7 @@ NS.RegisterNamedMob(69729, {
 -- === END: 69729 ===
 
 -- === ENTRY: 69164 ===
--- generated: 66b7c3f6dad0
+-- generated: 0d8fda74c771
 NS.RegisterNamedMob(69164, {
     name = "Gurubashi Venom Priest",
     subtitle = "Jungle troll · Gurubashi tribe",
@@ -2212,7 +2177,6 @@ NS.RegisterNamedMob(69164, {
     summary = [=[
         Gurubashi Venom Priests are Gurubashi tribe jungle trolls taking part to the fight of Horridon at the second door. They are a total of three during this phase.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Venom Bolt Volley",
@@ -2243,7 +2207,7 @@ NS.RegisterNamedMob(69164, {
 -- === END: 69164 ===
 
 -- === ENTRY: 69351 ===
--- generated: 9b7a50ca53c9
+-- generated: cc1dfa4a1d27
 NS.RegisterNamedMob(69351, {
     name = "Greater Cave Bat",
     subtitle = "Bat",
@@ -2257,7 +2221,6 @@ NS.RegisterNamedMob(69351, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Cave Bats are bats located in the Lair of Tortos in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136753,
@@ -2276,7 +2239,7 @@ NS.RegisterNamedMob(69351, {
 -- === END: 69351 ===
 
 -- === ENTRY: 68193 ===
--- generated: 34c754d0b289
+-- generated: 000cfa918b5c
 NS.RegisterNamedMob(68193, {
     name = "Fledgling",
     subtitle = "Teroclaw",
@@ -2291,7 +2254,6 @@ NS.RegisterNamedMob(68193, {
     summary = [=[
         Fledglings grow up from Hatchlings after they feed upon the yellow puddles of food that land on them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lay Egg",
@@ -2310,7 +2272,7 @@ NS.RegisterNamedMob(68193, {
 -- === END: 68193 ===
 
 -- === ENTRY: 68476 ===
--- generated: 5a7c7af20333
+-- generated: 031522452364
 NS.RegisterNamedMob(68476, {
     name = "Horridon",
     subtitle = "Direhorn",
@@ -2326,7 +2288,6 @@ NS.RegisterNamedMob(68476, {
     summary = [=[
         Horridon is the second boss encounter in the Throne of Thunder. It is a giant direhorn empowered by the Zandalari Beast Ward as an instrument of war, similar to Oondasta. The battle consists of battling the various troll tribes of Azeroth as much as the boss.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Triple Puncture",
@@ -2534,7 +2495,7 @@ NS.RegisterNamedMob(68476, {
 -- === END: 68476 ===
 
 -- === ENTRY: 68078 ===
--- generated: 1539d70fbf3c
+-- generated: 4e3a09f8366b
 NS.RegisterNamedMob(68078, {
     name = "Iron Qon",
     subtitle = "Mogu",
@@ -2550,7 +2511,6 @@ NS.RegisterNamedMob(68078, {
     summary = [=[
         Iron Qon is the tenth boss encounter in the Throne of Thunder. It is a tank and spank with numerous environment awareness mechanics.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Spear",
@@ -2752,7 +2712,7 @@ NS.RegisterNamedMob(68078, {
 -- === END: 68078 ===
 
 -- === ENTRY: 69734 ===
--- generated: a08449df0f2a
+-- generated: 598ac5e23318
 NS.RegisterNamedMob(69734, {
     name = "Ritualist Fendahl",
     subtitle = "Mogu",
@@ -2766,7 +2726,6 @@ NS.RegisterNamedMob(69734, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Fendahl is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -2839,7 +2798,7 @@ NS.RegisterNamedMob(69173, {
 -- === END: 69173 ===
 
 -- === ENTRY: 70153 ===
--- generated: c8d299026848
+-- generated: 7a61103a821c
 NS.RegisterNamedMob(70153, {
     name = "Fungal Growth (Throne of Thunder)",
     subtitle = "Bog beast",
@@ -2853,7 +2812,6 @@ NS.RegisterNamedMob(70153, {
         { "Status", "Killable" },
     },
     summary = [=[Fungal Growths are bog beasts found in the Forgotten Depths of the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140620,
@@ -2874,7 +2832,7 @@ NS.RegisterNamedMob(70153, {
 -- === END: 70153 ===
 
 -- === ENTRY: 70429 ===
--- generated: 1296dee4c671
+-- generated: 68f32a57f838
 NS.RegisterNamedMob(70429, {
     name = "Flesh'rok the Diseased",
     subtitle = "Saurok",
@@ -2888,7 +2846,6 @@ NS.RegisterNamedMob(70429, {
         { "Status", "Killable" },
     },
     summary = [=[Flesh'rok the Diseased is a saurok seen in Sewer Access Point in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139311,
@@ -2956,7 +2913,7 @@ NS.RegisterNamedMob(69899, {
 -- === END: 69899 ===
 
 -- === ENTRY: 69175 ===
--- generated: 131c6044963c
+-- generated: 24d74e6dedbd
 NS.RegisterNamedMob(69175, {
     name = "Farraki Wastewalker",
     subtitle = "Sand troll · Farraki tribe",
@@ -2973,7 +2930,6 @@ NS.RegisterNamedMob(69175, {
     summary = [=[
         Farraki Wastewalkers are sand trolls fighting during Horridon. There are a total of three appeared during the first door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Sunlight",
@@ -2994,7 +2950,7 @@ NS.RegisterNamedMob(69175, {
 -- === END: 69175 ===
 
 -- === ENTRY: 68192 ===
--- generated: 6fd2d3de8dc8
+-- generated: d7410e0116e5
 NS.RegisterNamedMob(68192, {
     name = "Hatchling",
     subtitle = "Teroclaw",
@@ -3010,7 +2966,6 @@ NS.RegisterNamedMob(68192, {
     summary = [=[
         Hatchlings are hatched from Young Egg of Ji-Kun on the lower platforms and soon after eating yellow puddles of food that land on them they grow into Fledglings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139296,
@@ -3036,7 +2991,7 @@ NS.RegisterNamedMob(68192, {
 -- === END: 68192 ===
 
 -- === ENTRY: 67859 ===
--- generated: f620fda39910
+-- generated: 17a5bc83c58d
 NS.RegisterNamedMob(67859, {
     name = "Hungry Eye",
     subtitle = "Beholder eye",
@@ -3051,7 +3006,6 @@ NS.RegisterNamedMob(67859, {
     summary = [=[
         Hungry Eyes are beholder eyes that briefly spawn as a part of the Durumu the Forgotten encounter in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Life Drain",
@@ -3064,7 +3018,7 @@ NS.RegisterNamedMob(67859, {
 -- === END: 67859 ===
 
 -- === ENTRY: 69905 ===
--- generated: 2490c246bbdd
+-- generated: ecf918e9e07d
 NS.RegisterNamedMob(69905, {
     name = "Gurubashi Berserker (Throne of Thunder)",
     subtitle = "Dire troll",
@@ -3081,7 +3035,6 @@ NS.RegisterNamedMob(69905, {
     summary = [=[
         Gurubashi Berserkers are trolls capable of turning into dire trolls found in the Ruined Approach in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138427,
@@ -3126,7 +3079,7 @@ NS.RegisterNamedMob(68291, {
 -- === END: 68291 ===
 
 -- === ENTRY: 69465 ===
--- generated: d3c0f6e39521
+-- generated: 4fa1a517643c
 NS.RegisterNamedMob(69465, {
     name = "Jin'rokh the Breaker (tactics)",
     subtitle = "Dire troll",
@@ -3140,7 +3093,6 @@ NS.RegisterNamedMob(69465, {
         { "Status", "Killable" },
     },
     summary = [=[Jin'rokh the Breaker is the first boss encounter in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Thundering Throw",
@@ -3332,7 +3284,7 @@ NS.RegisterNamedMob(69465, {
 -- === END: 69465 ===
 
 -- === ENTRY: 69069 ===
--- generated: e906ebca57d3
+-- generated: 9ea92e2f1b4d
 NS.RegisterNamedMob(69069, {
     name = "Living Fluid",
     subtitle = "Ooze",
@@ -3346,7 +3298,6 @@ NS.RegisterNamedMob(69069, {
         { "Status", "Killable" },
     },
     summary = [=[Living Fluids are oozelings located in the Saurok Creation Pit in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mutate Player",
@@ -3437,7 +3388,7 @@ NS.RegisterNamedMob(70202, {
 -- === END: 70202 ===
 
 -- === ENTRY: 69710 ===
--- generated: f01f192bdfb5
+-- generated: 9988774f8f9e
 NS.RegisterNamedMob(69710, {
     name = "Ritualist Kroll",
     subtitle = "Mogu",
@@ -3451,7 +3402,6 @@ NS.RegisterNamedMob(69710, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Kroll is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -3480,7 +3430,7 @@ NS.RegisterNamedMob(69710, {
 -- === END: 69710 ===
 
 -- === ENTRY: 69834 ===
--- generated: 18a94e00ac61
+-- generated: 332852212dd1
 NS.RegisterNamedMob(69834, {
     name = "Lightning Guardian",
     subtitle = "Mogu · Emperor's Shield",
@@ -3495,7 +3445,6 @@ NS.RegisterNamedMob(69834, {
         { "Status", "Killable" },
     },
     summary = [=[Lightning Guardians are mogu located at the Lightning Ascent in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140296,
@@ -3638,7 +3587,7 @@ NS.RegisterNamedMob(69712, {
 -- === END: 69712 ===
 
 -- === ENTRY: 69721 ===
--- generated: 9ece2d6baf03
+-- generated: 002d2d8a09d2
 NS.RegisterNamedMob(69721, {
     name = "Ritualist Jagaroth",
     subtitle = "Mogu",
@@ -3652,7 +3601,6 @@ NS.RegisterNamedMob(69721, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Jagaroth is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -3723,7 +3671,7 @@ NS.RegisterNamedMob(69382, {
 -- === END: 69382 ===
 
 -- === ENTRY: 69374 ===
--- generated: e23ba7070db5
+-- generated: 5088074e4fd6
 NS.RegisterNamedMob(69374, {
     name = "War-God Jalak",
     subtitle = "Zandalari troll",
@@ -3739,7 +3687,6 @@ NS.RegisterNamedMob(69374, {
     summary = [=[
         War-God Jalak is the master of Horridon and leader of the Zandalari Beast Ward. He takes part to the fight only if the life of Horridon is under 30% or if the four tribes have been called. He has disciples.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bestial Cry",
@@ -3785,7 +3732,7 @@ NS.RegisterNamedMob(69700, {
 -- === END: 69700 ===
 
 -- === ENTRY: 69716 ===
--- generated: 3dd988796e68
+-- generated: 7d93939878c0
 NS.RegisterNamedMob(69716, {
     name = "Ritualist Kitling",
     subtitle = "Mogu",
@@ -3799,7 +3746,6 @@ NS.RegisterNamedMob(69716, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Kitling is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -3855,7 +3801,7 @@ NS.RegisterNamedMob(70095, {
 -- === END: 70095 ===
 
 -- === ENTRY: 70243 ===
--- generated: 13580edffb9c
+-- generated: 57cb6e360693
 NS.RegisterNamedMob(70243, {
     name = "Archritualist Kelada",
     subtitle = "Mogu",
@@ -3871,7 +3817,6 @@ NS.RegisterNamedMob(70243, {
     summary = [=[
         Archritualist Kelada is a rare elite mogu and the one responsible for the Dark Animus. Occasionally the weekly quest will allow players to kill this mogu, which will start after killing the Dark Animus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139503,
@@ -3923,7 +3868,7 @@ NS.RegisterNamedMob(69012, {
 -- === END: 69012 ===
 
 -- === ENTRY: 69733 ===
--- generated: 3a2441e1b008
+-- generated: ed24024a20fe
 NS.RegisterNamedMob(69733, {
     name = "Ritualist Malus",
     subtitle = "Mogu",
@@ -3937,7 +3882,6 @@ NS.RegisterNamedMob(69733, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Malus is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -3966,7 +3910,7 @@ NS.RegisterNamedMob(69733, {
 -- === END: 69733 ===
 
 -- === ENTRY: 69153 ===
--- generated: 7772af2326e8
+-- generated: 190bb79daf86
 NS.RegisterNamedMob(69153, {
     name = "Living Sand",
     subtitle = "Sand elemental",
@@ -3982,7 +3926,6 @@ NS.RegisterNamedMob(69153, {
     summary = [=[
         Several Living Sands are summoned by Sul the Sandcrawler while he is possessing the spirit of Gara'jal in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136864,
@@ -4139,7 +4082,7 @@ NS.RegisterNamedMob(68065, {
 -- === END: 68065 ===
 
 -- === ENTRY: 69737 ===
--- generated: 79bb081974f2
+-- generated: e91aeab34cca
 NS.RegisterNamedMob(69737, {
     name = "Ritualist Mandrel",
     subtitle = "Mogu",
@@ -4153,7 +4096,6 @@ NS.RegisterNamedMob(69737, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Mandrel is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -4182,7 +4124,7 @@ NS.RegisterNamedMob(69737, {
 -- === END: 69737 ===
 
 -- === ENTRY: 69017 ===
--- generated: e8532f0be3b2
+-- generated: 53c7f1d70a41
 NS.RegisterNamedMob(69017, {
     name = "Primordius",
     subtitle = "Saurok",
@@ -4198,7 +4140,6 @@ NS.RegisterNamedMob(69017, {
     summary = [=[
         Primordius is the eighth boss encounter in the Throne of Thunder. The fight is a relatively simple DPS race compared to the rest of the fights in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Primordial Strike",
@@ -4339,7 +4280,7 @@ NS.RegisterNamedMob(69017, {
 -- === END: 69017 ===
 
 -- === ENTRY: 67875 ===
--- generated: 86f37d3121c6
+-- generated: 47b246da42de
 NS.RegisterNamedMob(67875, {
     name = "Mind's Eye (Throne of Thunder)",
     subtitle = "Beholder eye",
@@ -4354,7 +4295,6 @@ NS.RegisterNamedMob(67875, {
     summary = [=[
         Mind's Eyes are beholder eyes that briefly spawn as a part of the Durumu the Forgotten encounter in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Force of Will",
@@ -4389,7 +4329,7 @@ NS.RegisterNamedMob(69383, {
 -- === END: 69383 ===
 
 -- === ENTRY: 69735 ===
--- generated: 1263681c1f5d
+-- generated: b47278186f78
 NS.RegisterNamedMob(69735, {
     name = "Ritualist Ogri",
     subtitle = "Mogu",
@@ -4403,7 +4343,6 @@ NS.RegisterNamedMob(69735, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Ogri is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -4468,7 +4407,7 @@ NS.RegisterNamedMob(69132, {
 -- === END: 69132 ===
 
 -- === ENTRY: 69730 ===
--- generated: 3d0e9df3526a
+-- generated: 876007c7e84c
 NS.RegisterNamedMob(69730, {
     name = "Ritualist Ogron",
     subtitle = "Mogu",
@@ -4482,7 +4421,6 @@ NS.RegisterNamedMob(69730, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Ogron is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -4511,7 +4449,7 @@ NS.RegisterNamedMob(69730, {
 -- === END: 69730 ===
 
 -- === ENTRY: 70219 ===
--- generated: 75cbd765833f
+-- generated: e0faee6d4ee6
 NS.RegisterNamedMob(70219, {
     name = "Putrid Waste",
     subtitle = "Ooze",
@@ -4525,7 +4463,6 @@ NS.RegisterNamedMob(70219, {
         { "Status", "Killable" },
     },
     summary = [=[Putrid Wastes are oozes found in the Sewer Access Point in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139316,
@@ -4544,7 +4481,7 @@ NS.RegisterNamedMob(70219, {
 -- === END: 70219 ===
 
 -- === ENTRY: 70134 ===
--- generated: 1887963d23dd
+-- generated: 25628ff1c65b
 NS.RegisterNamedMob(70134, {
     name = "Nest Guardian",
     subtitle = "Teroclaw",
@@ -4559,7 +4496,6 @@ NS.RegisterNamedMob(70134, {
     summary = [=[
         Nest Guardians are powerful teroclaws, similar in look to Ji-Kun, that protect certain nests during heroic mode only. If left alone they will do an aoe attack that hurts all raid members and interrupts all spell casts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140640,
@@ -4582,7 +4518,7 @@ NS.RegisterNamedMob(70134, {
 -- === END: 70134 ===
 
 -- === ENTRY: 69719 ===
--- generated: 7638fa6d92bb
+-- generated: 7df347c3d673
 NS.RegisterNamedMob(69719, {
     name = "Ritualist Megara",
     subtitle = "Mogu",
@@ -4596,7 +4532,6 @@ NS.RegisterNamedMob(69719, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Megara is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -4625,7 +4560,7 @@ NS.RegisterNamedMob(69719, {
 -- === END: 69719 ===
 
 -- === ENTRY: 70232 ===
--- generated: 641cbd31f6a3
+-- generated: 7ac56c65fff2
 NS.RegisterNamedMob(70232, {
     name = "Muckbat",
     subtitle = "Bat",
@@ -4639,7 +4574,6 @@ NS.RegisterNamedMob(70232, {
         { "Status", "Killable" },
     },
     summary = [=[Muckbats are bats flying the ceiling in the sewers of Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Musk Spit",
@@ -4652,7 +4586,7 @@ NS.RegisterNamedMob(70232, {
 -- === END: 70232 ===
 
 -- === ENTRY: 70440 ===
--- generated: b8a93dba13f4
+-- generated: 04e350328665
 NS.RegisterNamedMob(70440, {
     name = "Monara",
     subtitle = "Independent",
@@ -4669,7 +4603,6 @@ NS.RegisterNamedMob(70440, {
 
         Occasionally the weekly quest will allow players to kill this spirit, which will replace the Soul-Fed Construct for that week.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139899,
@@ -4694,7 +4627,7 @@ NS.RegisterNamedMob(70440, {
 -- === END: 70440 ===
 
 -- === ENTRY: 69722 ===
--- generated: ced8be45128a
+-- generated: db119abaa4e3
 NS.RegisterNamedMob(69722, {
     name = "Ritualist Morok",
     subtitle = "Mogu",
@@ -4708,7 +4641,6 @@ NS.RegisterNamedMob(69722, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Morok is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -4737,7 +4669,7 @@ NS.RegisterNamedMob(69722, {
 -- === END: 69722 ===
 
 -- === ENTRY: 68080 ===
--- generated: 46819539280d
+-- generated: 1a20d87e494a
 NS.RegisterNamedMob(68080, {
     name = "Quet'zal",
     subtitle = "Quilen",
@@ -4751,7 +4683,6 @@ NS.RegisterNamedMob(68080, {
         { "Status", "Killable" },
     },
     summary = [=[Quet'zal is a quilen located in the Grand Courtyard in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcing Lightning",
@@ -4804,7 +4735,7 @@ NS.RegisterNamedMob(69452, {
 -- === END: 69452 ===
 
 -- === ENTRY: 69473 ===
--- generated: 55bc1c6e87a2
+-- generated: f3f2bd107bf2
 NS.RegisterNamedMob(69473, {
     name = "Ra-den (tactics)",
     subtitle = "Titanic watcher",
@@ -4820,7 +4751,6 @@ NS.RegisterNamedMob(69473, {
     summary = [=[
         Ra-den, the Fallen Keeper of Storms, is the thirteenth, heroic mode-only boss encounter of the Throne of Thunder raid. He only becomes available after Lei Shen is defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fatal Strike",
@@ -4982,7 +4912,7 @@ NS.RegisterNamedMob(69473, {
 -- === END: 69473 ===
 
 -- === ENTRY: 69699 ===
--- generated: 63d34c865a06
+-- generated: 45ec295f2138
 NS.RegisterNamedMob(69699, {
     name = "Massive Anima Golem",
     subtitle = "Blood Golem",
@@ -4995,7 +4925,6 @@ NS.RegisterNamedMob(69699, {
         { "Location", "Throne of Thunder" },
     },
     summary = [=[Massive Anima Golem is a blood golem located in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Matter Swap",
@@ -5016,7 +4945,7 @@ NS.RegisterNamedMob(69699, {
 -- === END: 69699 ===
 
 -- === ENTRY: 70507 ===
--- generated: 2dd5ae40ba04
+-- generated: a131cec08170
 NS.RegisterNamedMob(70507, {
     name = "Nether Wyrm",
     subtitle = "Mana wyrm",
@@ -5029,7 +4958,6 @@ NS.RegisterNamedMob(70507, {
         { "Location", "Forgotten Depths, Throne of Thunder" },
     },
     summary = [=[Nether Wyrms are mana wyrms summoned by Megaera in the Forgotten Depths in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nether Spike",
@@ -5048,7 +4976,7 @@ NS.RegisterNamedMob(70507, {
 -- === END: 70507 ===
 
 -- === ENTRY: 70594 ===
--- generated: d53b0be3ccea
+-- generated: 605677245e76
 NS.RegisterNamedMob(70594, {
     name = "Mist Lurker",
     subtitle = "Mistlurker",
@@ -5062,7 +4990,6 @@ NS.RegisterNamedMob(70594, {
         { "Status", "Killable" },
     },
     summary = [=[Mist Lurkers are mistlurkers located in the Forgotten Depths of the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140682,
@@ -5090,7 +5017,7 @@ NS.RegisterNamedMob(70594, {
 -- === END: 70594 ===
 
 -- === ENTRY: 68079 ===
--- generated: 2200efb88f0d
+-- generated: cbbba809b6a1
 NS.RegisterNamedMob(68079, {
     name = "Ro'shak",
     subtitle = "Quilen",
@@ -5104,7 +5031,6 @@ NS.RegisterNamedMob(68079, {
         { "Status", "Killable" },
     },
     summary = [=[Ro'shak is a quilen located at the Grand Courtyard in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Molten Overload",
@@ -5119,7 +5045,7 @@ NS.RegisterNamedMob(68079, {
 -- === END: 68079 ===
 
 -- === ENTRY: 70179 ===
--- generated: 6e4eea2f0ae4
+-- generated: 65688f3305b9
 NS.RegisterNamedMob(70179, {
     name = "Ritual Guard",
     subtitle = "Mogu",
@@ -5133,7 +5059,6 @@ NS.RegisterNamedMob(70179, {
         { "Status", "Killable" },
     },
     summary = [=[Ritual Guards are mogu located in the Halls of Flesh-Shaping on the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 137998,
@@ -5154,7 +5079,7 @@ NS.RegisterNamedMob(70179, {
 -- === END: 70179 ===
 
 -- === ENTRY: 69871 ===
--- generated: 31331bd979f6
+-- generated: 40ff062abeb9
 NS.RegisterNamedMob(69871, {
     name = "Sanguine Horror",
     subtitle = "Lava worm",
@@ -5167,7 +5092,6 @@ NS.RegisterNamedMob(69871, {
         { "Location", "Throne of Thunder" },
     },
     summary = [=[Sanguine Horrors are lava worms located in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lingering Energies",
@@ -5214,7 +5138,7 @@ NS.RegisterNamedMob(70224, {
 -- === END: 70224 ===
 
 -- === ENTRY: 69725 ===
--- generated: 6a5badbe28fe
+-- generated: 16e63de10534
 NS.RegisterNamedMob(69725, {
     name = "Ritualist Rill",
     subtitle = "Mogu",
@@ -5228,7 +5152,6 @@ NS.RegisterNamedMob(69725, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Rill is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -5257,7 +5180,7 @@ NS.RegisterNamedMob(69725, {
 -- === END: 69725 ===
 
 -- === ENTRY: 68313 ===
--- generated: 5c9dc01eb390
+-- generated: 76de38bd2a73
 NS.RegisterNamedMob(68313, {
     name = "Roaming Fog",
     subtitle = "Mistlurker",
@@ -5273,7 +5196,6 @@ NS.RegisterNamedMob(68313, {
     summary = [=[
         Roaming Fog creatures are found roaming the Watcher's Sanctum with "search lights" in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134668,
@@ -5309,7 +5231,7 @@ NS.RegisterNamedMob(69944, {
 -- === END: 69944 ===
 
 -- === ENTRY: 67855 ===
--- generated: dc52c21a88f1
+-- generated: 06519e506d18
 NS.RegisterNamedMob(67855, {
     name = "Red Eye",
     subtitle = "Beholder eye",
@@ -5324,7 +5246,6 @@ NS.RegisterNamedMob(67855, {
     summary = [=[
         Red Eyes are beholder eyes that briefly spawn as a part of the Durumu the Forgotten encounter in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ice Wall",
@@ -5343,7 +5264,7 @@ NS.RegisterNamedMob(67855, {
 -- === END: 67855 ===
 
 -- === ENTRY: 69736 ===
--- generated: c1f7696d97ea
+-- generated: 74a59433c12f
 NS.RegisterNamedMob(69736, {
     name = "Ritualist Rutan",
     subtitle = "Mogu",
@@ -5357,7 +5278,6 @@ NS.RegisterNamedMob(69736, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Rutan is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -5386,7 +5306,7 @@ NS.RegisterNamedMob(69736, {
 -- === END: 69736 ===
 
 -- === ENTRY: 69548 ===
--- generated: bf27c35d067e
+-- generated: 52b0132cbf36
 NS.RegisterNamedMob(69548, {
     name = "Shadowed Loa Spirit",
     subtitle = "Named Creature",
@@ -5403,7 +5323,6 @@ NS.RegisterNamedMob(69548, {
 
         They pursue a random player. If the spirit moves within 6 yards of its target, it instantly kills them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 137359,
@@ -5453,7 +5372,7 @@ NS.RegisterNamedMob(70308, {
 -- === END: 70308 ===
 
 -- === ENTRY: 68397 ===
--- generated: af12dc9d4eb9
+-- generated: b33fcbe2e70f
 NS.RegisterNamedMob(68397, {
     name = "Lei Shen (tactics)",
     subtitle = "Mogu",
@@ -5469,7 +5388,6 @@ NS.RegisterNamedMob(68397, {
     summary = [=[
         Lei Shen is the twelfth and final boss encounter in the Throne of Thunder on Looking for Raid and Normal Mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Conduits",
@@ -5712,7 +5630,7 @@ NS.RegisterNamedMob(68397, {
 -- === END: 68397 ===
 
 -- === ENTRY: 70240 ===
--- generated: bb5dac4f1226
+-- generated: abbd7bfa4cfb
 NS.RegisterNamedMob(70240, {
     name = "Shan'ze Celestial Shaper",
     subtitle = "Mogu · Shan'ze",
@@ -5729,7 +5647,6 @@ NS.RegisterNamedMob(70240, {
     summary = [=[
         Shan'ze Celestial Shapers, also known as the Hands of Shan Bu, are four mobs in the Throne of Thunder. Similar to how Shan Bu attempted to bend Niuzao to his will, these Mogu sorcerers appear to be attempting to shape the power of the August Celestials to their own purposes. When players defeat them, the essences of the four Celestials thank the heroes by aiding them in their battle with the Twin Empyreans.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Cosmic Strike",
@@ -5754,7 +5671,7 @@ NS.RegisterNamedMob(70240, {
 -- === END: 70240 ===
 
 -- === ENTRY: 69184 ===
--- generated: 1c8c012e4f53
+-- generated: 123de60b5a2e
 NS.RegisterNamedMob(69184, {
     name = "Risen Drakkari Warrior (Throne of Thunder)",
     subtitle = "Scourge troll · Drakkari tribe",
@@ -5771,7 +5688,6 @@ NS.RegisterNamedMob(69184, {
     summary = [=[
         Risen Drakkari Warriors are resurrected Drakkari ice trolls. They take part to the Horridon's fight during the third door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Uncontrolled Abomination",
@@ -5792,7 +5708,7 @@ NS.RegisterNamedMob(69184, {
 -- === END: 69184 ===
 
 -- === ENTRY: 69720 ===
--- generated: 059e12a1e767
+-- generated: e58123932500
 NS.RegisterNamedMob(69720, {
     name = "Ritualist Sirian",
     subtitle = "Mogu",
@@ -5806,7 +5722,6 @@ NS.RegisterNamedMob(69720, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Sirian is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -5835,7 +5750,7 @@ NS.RegisterNamedMob(69720, {
 -- === END: 69720 ===
 
 -- === ENTRY: 70430 ===
--- generated: 389a1f3cc5a3
+-- generated: f781806034f0
 NS.RegisterNamedMob(70430, {
     name = "Rocky Horror",
     subtitle = "Gemstone colossus",
@@ -5851,7 +5766,6 @@ NS.RegisterNamedMob(70430, {
     summary = [=[
         The Rocky Horror is an enormous gemstone colossi found the Forgotten Depths under the Throne of Thunder. The Rocky Horror walks along the water stream, and all trash mobs near it are removed if it is present.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Horrifying Roar",
@@ -5876,7 +5790,7 @@ NS.RegisterNamedMob(70430, {
 -- === END: 70430 ===
 
 -- === ENTRY: 70060 ===
--- generated: a3a7e29d49e6
+-- generated: 8d15c951445b
 NS.RegisterNamedMob(70060, {
     name = "Shadowed Voodoo Spirit",
     subtitle = "Troll",
@@ -5892,7 +5806,6 @@ NS.RegisterNamedMob(70060, {
     summary = [=[
         Shadowed Voodoo Spirits are the souls of the troll groups recently slain by the adventurers in the Throne of Thunder while inside the Ruined Approach. Gara'jal appears and pulls these spirits from their bodies when the entire group dies.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138966,
@@ -5906,7 +5819,7 @@ NS.RegisterNamedMob(70060, {
 -- === END: 70060 ===
 
 -- === ENTRY: 69185 ===
--- generated: 075e99558c2f
+-- generated: eafb08b28e7e
 NS.RegisterNamedMob(69185, {
     name = "Risen Drakkari Champion",
     subtitle = "Scourge troll · Drakkari tribe",
@@ -5923,7 +5836,6 @@ NS.RegisterNamedMob(69185, {
     summary = [=[
         Risen Drakkari Champions are resurrected Drakkari ice trolls. They take part in the Horridon's fight during the third door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Uncontrolled Abomination",
@@ -5944,7 +5856,7 @@ NS.RegisterNamedMob(69185, {
 -- === END: 69185 ===
 
 -- === ENTRY: 70227 ===
--- generated: 1e252e437e95
+-- generated: 1428406df1fa
 NS.RegisterNamedMob(70227, {
     name = "Skittering Spiderling (Throne of Thunder)",
     subtitle = "Spider",
@@ -5960,7 +5872,6 @@ NS.RegisterNamedMob(70227, {
     summary = [=[
         Skittering Spiderlings are small spiders found in the sewers of the Throne of Thunder. They come in large packs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139310,
@@ -5976,7 +5887,7 @@ NS.RegisterNamedMob(70227, {
 -- === END: 70227 ===
 
 -- === ENTRY: 70587 ===
--- generated: ace0e43b8bc4
+-- generated: e0f70ba3c946
 NS.RegisterNamedMob(70587, {
     name = "Shale Stalker",
     subtitle = "Shale spider",
@@ -5989,7 +5900,6 @@ NS.RegisterNamedMob(70587, {
         { "Location", "Forgotten Depths, Throne of Thunder" },
     },
     summary = [=[Shale Stalkers are shale spiders located in the Forgotten Depths of the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140616,
@@ -6028,7 +5938,7 @@ NS.RegisterNamedMob(70205, {
 -- === END: 70205 ===
 
 -- === ENTRY: 69709 ===
--- generated: 8001c1030c1b
+-- generated: 587c1fa6244c
 NS.RegisterNamedMob(69709, {
     name = "Ritualist Thal",
     subtitle = "Mogu",
@@ -6042,7 +5952,6 @@ NS.RegisterNamedMob(69709, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Thal is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -6098,7 +6007,7 @@ NS.RegisterNamedMob(70209, {
 -- === END: 70209 ===
 
 -- === ENTRY: 70341 ===
--- generated: ebf6fd29c82f
+-- generated: 510c7ddb014d
 NS.RegisterNamedMob(70341, {
     name = "Tormented Spirit (Throne of Thunder)",
     subtitle = "Ghost",
@@ -6112,7 +6021,6 @@ NS.RegisterNamedMob(70341, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Spirits are mogu ghosts located at the Grand Overlook in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139550,
@@ -6126,7 +6034,7 @@ NS.RegisterNamedMob(70341, {
 -- === END: 70341 ===
 
 -- === ENTRY: 67977 ===
--- generated: b0497d21613a
+-- generated: c77e0c3947e5
 NS.RegisterNamedMob(67977, {
     name = "Tortos",
     subtitle = "Dragon turtle",
@@ -6142,7 +6050,6 @@ NS.RegisterNamedMob(67977, {
     summary = [=[
         Tortos is the fourth boss encounter in the Throne of Thunder and the first part of the Forgotten Depths wing of the raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call of Tortos",
@@ -6245,7 +6152,7 @@ NS.RegisterNamedMob(69133, {
 -- === END: 69133 ===
 
 -- === ENTRY: 69352 ===
--- generated: 2e037e047f5e
+-- generated: 4b45bc549591
 NS.RegisterNamedMob(69352, {
     name = "Vampiric Cave Bat",
     subtitle = "Bat",
@@ -6259,7 +6166,6 @@ NS.RegisterNamedMob(69352, {
         { "Status", "Killable" },
     },
     summary = [=[Vampiric Cave Bats are bats found in the Lair of Tortos in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 135103,
@@ -6275,7 +6181,7 @@ NS.RegisterNamedMob(69352, {
 -- === END: 69352 ===
 
 -- === ENTRY: 69070 ===
--- generated: 21dd735ee806
+-- generated: 50166ed1ac2a
 NS.RegisterNamedMob(69070, {
     name = "Viscous Horror",
     subtitle = "Ooze",
@@ -6289,7 +6195,6 @@ NS.RegisterNamedMob(69070, {
         { "Status", "Killable" },
     },
     summary = [=[Viscous Horrors oozes located in Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Black Blood",
@@ -6548,7 +6453,7 @@ NS.RegisterNamedMob(68904, {
 -- === END: 68904 ===
 
 -- === ENTRY: 69172 ===
--- generated: c566c83782e0
+-- generated: 9d172b7ecf67
 NS.RegisterNamedMob(69172, {
     name = "Sul'lithuz Stonegazer",
     subtitle = "Basilisk",
@@ -6564,7 +6469,6 @@ NS.RegisterNamedMob(69172, {
     summary = [=[
         Sul'lithuz Stonegazer is a basilisk encountered in Throne of Thunder. They take part in Horridon's fight when the Farraki appear.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stone Gaze",
@@ -6606,7 +6510,7 @@ NS.RegisterNamedMob(69078, {
 -- === END: 69078 ===
 
 -- === ENTRY: 70276 ===
--- generated: 1224bac00b13
+-- generated: 5eecd7f5b230
 NS.RegisterNamedMob(70276, {
     name = "No'ku Stormsayer",
     subtitle = "Zandalari troll",
@@ -6622,7 +6526,6 @@ NS.RegisterNamedMob(70276, {
     summary = [=[
         No'ku Stormsayer is a rare elite Zandalari troll that can rarely be encountered at the Ruined Approach in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139508,
@@ -6659,7 +6562,7 @@ NS.RegisterNamedMob(70276, {
 -- === END: 70276 ===
 
 -- === ENTRY: 69738 ===
--- generated: 75bde462be0c
+-- generated: 9d425f2183af
 NS.RegisterNamedMob(69738, {
     name = "Ritualist Tetrap",
     subtitle = "Mogu",
@@ -6673,7 +6576,6 @@ NS.RegisterNamedMob(69738, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Tetrap is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -6702,7 +6604,7 @@ NS.RegisterNamedMob(69738, {
 -- === END: 69738 ===
 
 -- === ENTRY: 68024 ===
--- generated: 9a74786ccbd6
+-- generated: 8683f03362e5
 NS.RegisterNamedMob(68024, {
     name = "Wandering Eye",
     subtitle = "Beholder eye",
@@ -6716,7 +6618,6 @@ NS.RegisterNamedMob(68024, {
         { "Status", "Killable" },
     },
     summary = [=[Wandering Eyes are beholder eyes located in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 134005,
@@ -6732,7 +6633,7 @@ NS.RegisterNamedMob(68024, {
 -- === END: 68024 ===
 
 -- === ENTRY: 69821 ===
--- generated: 0ffb2c182468
+-- generated: 91b59edd9f2e
 NS.RegisterNamedMob(69821, {
     name = "Thunder Lord",
     subtitle = "Mogu · Emperor's Shield",
@@ -6747,7 +6648,6 @@ NS.RegisterNamedMob(69821, {
         { "Status", "Killable" },
     },
     summary = [=[Thunder Lords are mogu located in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140296,
@@ -6768,7 +6668,7 @@ NS.RegisterNamedMob(69821, {
 -- === END: 69821 ===
 
 -- === ENTRY: 69314 ===
--- generated: f57620463d6d
+-- generated: 66c1f3f76979
 NS.RegisterNamedMob(69314, {
     name = "Venomous Effusion",
     subtitle = "Jungle troll · Gurubashi tribe, Zandalari Invaders",
@@ -6785,7 +6685,6 @@ NS.RegisterNamedMob(69314, {
     summary = [=[
         Venomous Effusions are jungle trolls summoned by Gurubashi Venom Priests at the Royal Amphitheater in the Throne of Thunder. They create Living Poison.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136587,
@@ -6801,7 +6700,7 @@ NS.RegisterNamedMob(69314, {
 -- === END: 69314 ===
 
 -- === ENTRY: 69723 ===
--- generated: d24ebd2e7325
+-- generated: a6607d9fb354
 NS.RegisterNamedMob(69723, {
     name = "Ritualist Voord",
     subtitle = "Mogu",
@@ -6815,7 +6714,6 @@ NS.RegisterNamedMob(69723, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Voord is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -6844,7 +6742,7 @@ NS.RegisterNamedMob(69723, {
 -- === END: 69723 ===
 
 -- === ENTRY: 70238 ===
--- generated: 1e7911f794c0
+-- generated: 7d0f8bc2ecf8
 NS.RegisterNamedMob(70238, {
     name = "Unblinking Eye",
     subtitle = "Eye",
@@ -6858,7 +6756,6 @@ NS.RegisterNamedMob(70238, {
         { "Status", "Killable" },
     },
     summary = [=[Unblinking Eyes are eyes located in the Watcher's Sanctum in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139336,
@@ -6907,7 +6804,7 @@ NS.RegisterNamedMob(70246, {
 -- === END: 70246 ===
 
 -- === ENTRY: 67966 ===
--- generated: 5dad5e0f1cc1
+-- generated: d7ae926b5c46
 NS.RegisterNamedMob(67966, {
     name = "Whirl Turtle",
     subtitle = "Dragon turtle",
@@ -6923,7 +6820,6 @@ NS.RegisterNamedMob(67966, {
     summary = [=[
         Whirl Turtles are dragon turtles located in the Lair of Tortos in the Throne of Thunder during the Tortos encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spinning Shell",
@@ -6956,7 +6852,7 @@ NS.RegisterNamedMob(67966, {
 -- === END: 67966 ===
 
 -- === ENTRY: 69221 ===
--- generated: 8dcedabc240e
+-- generated: 90cb7d95a236
 NS.RegisterNamedMob(69221, {
     name = "Zandalari Dinomancer (Throne of Thunder)",
     subtitle = "Zandalari troll",
@@ -6969,7 +6865,6 @@ NS.RegisterNamedMob(69221, {
         { "Location", "Throne of Thunder" },
     },
     summary = [=[Zandalari Dinomancers are Zandalari trolls who take part in the Horridon boss encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 136797,
@@ -7008,7 +6903,7 @@ NS.RegisterNamedMob(69221, {
 -- === END: 69221 ===
 
 -- === ENTRY: 69927 ===
--- generated: e6d815068fb7
+-- generated: 079ed04a7284
 NS.RegisterNamedMob(69927, {
     name = "Zandalari Prelate",
     subtitle = "Zandalari troll · Zandalari Invaders, Zandalari prelates, Zandalari Empire",
@@ -7023,7 +6918,6 @@ NS.RegisterNamedMob(69927, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Prelates are Zandalari trolls found in the Lightning Promenade in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139223,
@@ -7058,7 +6952,7 @@ NS.RegisterNamedMob(69927, {
 -- === END: 69927 ===
 
 -- === ENTRY: 69390 ===
--- generated: f03b8772ce7b
+-- generated: 79d193558f36
 NS.RegisterNamedMob(69390, {
     name = "Zandalari Storm-Caller",
     subtitle = "Zandalari troll",
@@ -7073,7 +6967,6 @@ NS.RegisterNamedMob(69390, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Storm-Callers are Zandalari trolls present in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139206,
@@ -7122,7 +7015,7 @@ NS.RegisterNamedMob(69390, {
 -- === END: 69390 ===
 
 -- === ENTRY: 70557 ===
--- generated: 163ee87498d4
+-- generated: 45ed68ff7b1d
 NS.RegisterNamedMob(70557, {
     name = "Zandalari Prophet",
     subtitle = "Zandalari troll",
@@ -7136,7 +7029,6 @@ NS.RegisterNamedMob(70557, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Prophets are found in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140400,
@@ -7162,7 +7054,7 @@ NS.RegisterNamedMob(70557, {
 -- === END: 70557 ===
 
 -- === ENTRY: 69455 ===
--- generated: 61a63f2b7bbf
+-- generated: 6e7ed813636e
 NS.RegisterNamedMob(69455, {
     name = "Zandalari Water-Binder",
     subtitle = "Zandalari troll",
@@ -7176,7 +7068,6 @@ NS.RegisterNamedMob(69455, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Water-Binder is a Zandalari troll present in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 137099,
@@ -7204,7 +7095,7 @@ NS.RegisterNamedMob(69455, {
 -- === END: 69455 ===
 
 -- === ENTRY: 67856 ===
--- generated: 6259c0895d36
+-- generated: 3e6b6ffe7139
 NS.RegisterNamedMob(67856, {
     name = "Yellow Eye",
     subtitle = "Beholder eye",
@@ -7219,7 +7110,6 @@ NS.RegisterNamedMob(67856, {
     summary = [=[
         Yellow Eyes are beholder eyes that briefly spawn as a part of the Durumu the Forgotten encounter in the Throne of Thunder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bright Light",
@@ -7238,7 +7128,7 @@ NS.RegisterNamedMob(67856, {
 -- === END: 67856 ===
 
 -- === ENTRY: 69724 ===
--- generated: f07cfb36f32d
+-- generated: 702ff63f772f
 NS.RegisterNamedMob(69724, {
     name = "Ritualist Xeron",
     subtitle = "Mogu",
@@ -7252,7 +7142,6 @@ NS.RegisterNamedMob(69724, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Xeron is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -7281,7 +7170,7 @@ NS.RegisterNamedMob(69724, {
 -- === END: 69724 ===
 
 -- === ENTRY: 70230 ===
--- generated: 741fb9fc5c3d
+-- generated: b96b366a296a
 NS.RegisterNamedMob(70230, {
     name = "Zandalari Blade Initiate",
     subtitle = "Zandalari troll",
@@ -7295,7 +7184,6 @@ NS.RegisterNamedMob(70230, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Blade Initiate is a Zandalari troll present in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140049,
@@ -7315,7 +7203,7 @@ NS.RegisterNamedMob(70230, {
 -- === END: 70230 ===
 
 -- === ENTRY: 69911 ===
--- generated: 62ba892bfb7f
+-- generated: d3e399e98d98
 NS.RegisterNamedMob(69911, {
     name = "Zandalari Warlord",
     subtitle = "Zandalari troll",
@@ -7329,7 +7217,6 @@ NS.RegisterNamedMob(69911, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Warlords are Zandalari trolls found at the Ruined Approach in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140414,
@@ -7359,7 +7246,7 @@ NS.RegisterNamedMob(69911, {
 -- === END: 69911 ===
 
 -- === ENTRY: 69843 ===
--- generated: 5453ecb70234
+-- generated: 0c3381043f6b
 NS.RegisterNamedMob(69843, {
     name = "Zao'cho",
     subtitle = "Mogu · Emperor's Shield",
@@ -7376,7 +7263,6 @@ NS.RegisterNamedMob(69843, {
     summary = [=[
         Zao'cho is a mogu found in the Throne of Thunder. Zao'cho will replace the first Lightning Guardian and Thunder Lord if his weekly raid quest is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Electro Pulse",
@@ -7399,7 +7285,7 @@ NS.RegisterNamedMob(69843, {
 -- === END: 69843 ===
 
 -- === ENTRY: 69388 ===
--- generated: 5254d6c78085
+-- generated: 436d7748aacd
 NS.RegisterNamedMob(69388, {
     name = "Zandalari Spear-Shaper",
     subtitle = "Zandalari troll",
@@ -7413,7 +7299,6 @@ NS.RegisterNamedMob(69388, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari Spear-Shapers are Zandalari trolls present in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 137096,
@@ -7455,7 +7340,7 @@ NS.RegisterNamedMob(69388, {
 -- === END: 69388 ===
 
 -- === ENTRY: 69732 ===
--- generated: 15e422096164
+-- generated: 21decc8d6fec
 NS.RegisterNamedMob(69732, {
     name = "Ritualist Wirrn",
     subtitle = "Mogu",
@@ -7469,7 +7354,6 @@ NS.RegisterNamedMob(69732, {
         { "Status", "Killable" },
     },
     summary = [=[Ritualist Wirrn is seen in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138099,
@@ -7498,7 +7382,7 @@ NS.RegisterNamedMob(69732, {
 -- === END: 69732 ===
 
 -- === ENTRY: 69906 ===
--- generated: 8338c0942a0d
+-- generated: e2692fe9fda3
 NS.RegisterNamedMob(69906, {
     name = "Zandalari High Priest",
     subtitle = "Zandalari troll",
@@ -7512,7 +7396,6 @@ NS.RegisterNamedMob(69906, {
         { "Status", "Killable" },
     },
     summary = [=[Zandalari High Priests are found in the Throne of Thunder.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 139228,

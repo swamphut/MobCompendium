@@ -25,7 +25,7 @@ NS.RegisterNamedMob(9696, {
 -- === END: 9696 ===
 
 -- === ENTRY: 9263 ===
--- generated: 03ab5e659c8e
+-- generated: 8d59699aff98
 NS.RegisterNamedMob(9263, {
     name = "Firebrand Dreadweaver",
     subtitle = "Orc · Firebrand Legion",
@@ -40,7 +40,6 @@ NS.RegisterNamedMob(9263, {
         { "Status", "Killable" },
     },
     summary = [=[Firebrand Dreadweavers are orc spellcastes located in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16071,
@@ -64,7 +63,7 @@ NS.RegisterNamedMob(9263, {
 -- === END: 9263 ===
 
 -- === ENTRY: 9259 ===
--- generated: f061e9339c15
+-- generated: c265bed901c8
 NS.RegisterNamedMob(9259, {
     name = "Firebrand Grunt",
     subtitle = "Orc · Firebrand Legion",
@@ -79,7 +78,6 @@ NS.RegisterNamedMob(9259, {
         { "Status", "Killable" },
     },
     summary = [=[Firebrand Grunts are orcs located in Hordemar City in Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -105,7 +103,7 @@ NS.RegisterNamedMob(9259, {
 -- === END: 9259 ===
 
 -- === ENTRY: 10584 ===
--- generated: 7da0eeb28c26
+-- generated: 566f8d0a7919
 NS.RegisterNamedMob(10584, {
     name = "Urok Doomhowl",
     subtitle = "Ogre · Spirestone, Dark Horde",
@@ -124,7 +122,6 @@ NS.RegisterNamedMob(10584, {
 
         Urok cursed Warosh and stole his mojo.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16508,
@@ -189,7 +186,7 @@ NS.RegisterNamedMob(10584, {
 -- === END: 10584 ===
 
 -- === ENTRY: 10268 ===
--- generated: bf660fff7151
+-- generated: 6ba46c20e111
 NS.RegisterNamedMob(10268, {
     name = "Gizrul the Slavener",
     subtitle = "Worg",
@@ -207,7 +204,6 @@ NS.RegisterNamedMob(10268, {
 
         He is automatically summoned upon the death of his mate, Halycon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -264,7 +260,7 @@ NS.RegisterNamedMob(10221, {
 -- === END: 10221 ===
 
 -- === ENTRY: 9717 ===
--- generated: 7ed594959030
+-- generated: f4b26a7e7902
 NS.RegisterNamedMob(9717, {
     name = "Bloodaxe Summoner",
     subtitle = "Orc · Bloodaxe Legion",
@@ -279,7 +275,6 @@ NS.RegisterNamedMob(9717, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodaxe Summoners are orcs located in Hordemar City in Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15791,
@@ -311,7 +306,7 @@ NS.RegisterNamedMob(9717, {
 -- === END: 9717 ===
 
 -- === ENTRY: 10263 ===
--- generated: 276f0fc3f458
+-- generated: 642c7ed52710
 NS.RegisterNamedMob(10263, {
     name = "Burning Felguard",
     subtitle = "Felguard",
@@ -327,7 +322,6 @@ NS.RegisterNamedMob(10263, {
     summary = [=[
         Burning Felguard are felguard that can occasionally spawn from the portals of Scarshield Warlocks in Hordemar City in Lower Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16046,
@@ -355,7 +349,7 @@ NS.RegisterNamedMob(10263, {
 -- === END: 10263 ===
 
 -- === ENTRY: 9261 ===
--- generated: e1f2c6a887ba
+-- generated: b774c7d227e8
 NS.RegisterNamedMob(9261, {
     name = "Firebrand Darkweaver",
     subtitle = "Orc · Firebrand Legion",
@@ -370,7 +364,6 @@ NS.RegisterNamedMob(9261, {
         { "Status", "Killable" },
     },
     summary = [=[Firebrand Darkweavers are orcs located in Hordemar City in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16071,
@@ -406,7 +399,7 @@ NS.RegisterNamedMob(9261, {
 -- === END: 9261 ===
 
 -- === ENTRY: 9693 ===
--- generated: ca93e4975190
+-- generated: d70e41c2272a
 NS.RegisterNamedMob(9693, {
     name = "Bloodaxe Evoker",
     subtitle = "Orc · Bloodaxe Legion",
@@ -423,7 +416,6 @@ NS.RegisterNamedMob(9693, {
     summary = [=[
         Bloodaxe Evokers are orcs found in Hordemar City in Lower Blackrock Spire. They are part of the Bloodaxe Legion and specialize in damage-dealing fire and arcane spells.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13748,
@@ -460,7 +452,7 @@ NS.RegisterNamedMob(9693, {
 -- === END: 9693 ===
 
 -- === ENTRY: 9583 ===
--- generated: 1e3b890e1359
+-- generated: 6bf2b75599f1
 NS.RegisterNamedMob(9583, {
     name = "Bloodaxe Veteran",
     subtitle = "Orc · Bloodaxe Legion",
@@ -477,7 +469,6 @@ NS.RegisterNamedMob(9583, {
     summary = [=[
         Bloodaxe Veterans are orcs located in Hordemar City and the Chamber of Battle in Lower Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15615,
@@ -500,7 +491,7 @@ NS.RegisterNamedMob(9583, {
 -- === END: 9583 ===
 
 -- === ENTRY: 9708 ===
--- generated: 198a49a75bc4
+-- generated: 20c06e1e9767
 NS.RegisterNamedMob(9708, {
     name = "Burning Imp",
     subtitle = "Imp · Scarshield Legion",
@@ -515,7 +506,6 @@ NS.RegisterNamedMob(9708, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Imps are imps summoned by Scarshield Warlocks in Hordemar City in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11962,
@@ -529,7 +519,7 @@ NS.RegisterNamedMob(9708, {
 -- === END: 9708 ===
 
 -- === ENTRY: 9692 ===
--- generated: b49dba71de4d
+-- generated: 387411771370
 NS.RegisterNamedMob(9692, {
     name = "Bloodaxe Raider",
     subtitle = "Orc · Bloodaxe Legion",
@@ -546,7 +536,6 @@ NS.RegisterNamedMob(9692, {
     summary = [=[
         Bloodaxe Raiders are orcs located in Hordemar City and the Chamber of Battle in Lower Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -571,7 +560,7 @@ NS.RegisterNamedMob(9692, {
 -- === END: 9692 ===
 
 -- === ENTRY: 9260 ===
--- generated: abf6c68b41f5
+-- generated: 1c1b1bcc7a7f
 NS.RegisterNamedMob(9260, {
     name = "Firebrand Legionnaire",
     subtitle = "Orc · Firebrand Legion",
@@ -586,7 +575,6 @@ NS.RegisterNamedMob(9260, {
         { "Status", "Killable" },
     },
     summary = [=[Firebrand Legionnaires are orcs located in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3248,
@@ -621,7 +609,7 @@ NS.RegisterNamedMob(9260, {
 -- === END: 9260 ===
 
 -- === ENTRY: 9264 ===
--- generated: f7c9a37a5d3e
+-- generated: a3b415ddf89e
 NS.RegisterNamedMob(9264, {
     name = "Firebrand Pyromancer",
     subtitle = "Orc · Firebrand Legion",
@@ -635,7 +623,6 @@ NS.RegisterNamedMob(9264, {
         { "Location", "Lower Blackrock Spire" },
     },
     summary = [=[Firebrand Pyromancers are orcs located in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Shock",
@@ -666,7 +653,7 @@ NS.RegisterNamedMob(9264, {
 -- === END: 9264 ===
 
 -- === ENTRY: 9262 ===
--- generated: 8c54997163e3
+-- generated: de8490e70b50
 NS.RegisterNamedMob(9262, {
     name = "Firebrand Invoker",
     subtitle = "Orc · Firebrand Legion",
@@ -681,7 +668,6 @@ NS.RegisterNamedMob(9262, {
         { "Status", "Killable" },
     },
     summary = [=[Firebrand Invokers are orcs located in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12470,
@@ -722,7 +708,7 @@ NS.RegisterNamedMob(9262, {
 -- === END: 9262 ===
 
 -- === ENTRY: 9718 ===
--- generated: 9803b6f049a8
+-- generated: d0ef480180b8
 NS.RegisterNamedMob(9718, {
     name = "Ghok Bashguud",
     subtitle = "Orc · Bloodaxe Legion",
@@ -741,7 +727,6 @@ NS.RegisterNamedMob(9718, {
 
         He is located in the room before the bridge to Overlord Wyrmthalak's room, up the stairs from Halycon's lair, and can be found sleeping in a corner with two sleeping guards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -767,7 +752,7 @@ NS.RegisterNamedMob(9718, {
 -- === END: 9718 ===
 
 -- === ENTRY: 10376 ===
--- generated: a7d0592f57ed
+-- generated: d4634ccfb927
 NS.RegisterNamedMob(10376, {
     name = "Crystal Fang",
     subtitle = "Crystal spider",
@@ -783,7 +768,6 @@ NS.RegisterNamedMob(10376, {
     summary = [=[
         Crystal Fang is a rare crystal spider who spawns near Mother Smolderweb in the Skitterweb Tunnels in Lower Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16416,
@@ -797,7 +781,7 @@ NS.RegisterNamedMob(10376, {
 -- === END: 10376 ===
 
 -- === ENTRY: 9716 ===
--- generated: 2e6e89bb599d
+-- generated: 15545f007543
 NS.RegisterNamedMob(9716, {
     name = "Bloodaxe Warmonger",
     subtitle = "Orc · Bloodaxe Legion",
@@ -812,7 +796,6 @@ NS.RegisterNamedMob(9716, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodaxe Warmongers are orcs found in Hordemar City and the Storehouse in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -839,7 +822,7 @@ NS.RegisterNamedMob(9716, {
 -- === END: 9716 ===
 
 -- === ENTRY: 10261 ===
--- generated: 4dc4dfac8cd2
+-- generated: e2584d436a89
 NS.RegisterNamedMob(10261, {
     name = "Burning Felhound",
     subtitle = "Felhound",
@@ -855,7 +838,6 @@ NS.RegisterNamedMob(10261, {
     summary = [=[
         Burning Felhounds are felhounds summoned by Scarshield Warlocks in Hordemar City in Lower Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15980,
@@ -871,7 +853,7 @@ NS.RegisterNamedMob(10261, {
 -- === END: 10261 ===
 
 -- === ENTRY: 9258 ===
--- generated: 7e47c732581d
+-- generated: 5ae3c0d5ef19
 NS.RegisterNamedMob(9258, {
     name = "Scarshield Raider",
     subtitle = "Orc · Scarshield Legion",
@@ -888,7 +870,6 @@ NS.RegisterNamedMob(9258, {
     summary = [=[
         Scarshield Raiders are orcs found in the Hall of Blackhand and Hordemar City in Lower Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14030,
@@ -932,7 +913,7 @@ NS.RegisterNamedMob(9416, {
 -- === END: 9416 ===
 
 -- === ENTRY: 9196 ===
--- generated: fbded37bea4f
+-- generated: 17eb4a25b765
 NS.RegisterNamedMob(9196, {
     name = "Highlord Omokk",
     subtitle = "Ogre · Spirestone, Dark Horde",
@@ -951,7 +932,6 @@ NS.RegisterNamedMob(9196, {
 
         Marshal Maxwell and Warlord Goretooth both want Omokk killed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10101,
@@ -996,7 +976,7 @@ NS.RegisterNamedMob(9196, {
 -- === END: 9196 ===
 
 -- === ENTRY: 10220 ===
--- generated: a4cdd981571e
+-- generated: daf5dfa73e75
 NS.RegisterNamedMob(10220, {
     name = "Halycon",
     subtitle = "Worg · Bloodaxe Legion",
@@ -1013,7 +993,6 @@ NS.RegisterNamedMob(10220, {
     summary = [=[
         Halycon is a giant red and black worg owned by the Bloodaxe Legion. She produces the orcs' attack worgs with her mate Gizrul the Slavener — despite rumors of their origin being of demonic sources and supernatural works. Deep within lower Blackrock Spire she is housed with her brood of pups in Halycon's Nest and is heavily guarded by orcs and worgs alike.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13738,
@@ -1072,7 +1051,7 @@ NS.RegisterNamedMob(10220, {
 -- === END: 10220 ===
 
 -- === ENTRY: 9043 ===
--- generated: 3dfe255c9749
+-- generated: 578daef2baef
 NS.RegisterNamedMob(9043, {
     name = "Scarshield Grunt",
     subtitle = "Orc · Scarshield Legion",
@@ -1087,7 +1066,6 @@ NS.RegisterNamedMob(9043, {
         { "Status", "Killable" },
     },
     summary = [=[Scarshield Grunts are orcs located in the Hall of Blackhand in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14895,
@@ -1108,7 +1086,7 @@ NS.RegisterNamedMob(9043, {
 -- === END: 9043 ===
 
 -- === ENTRY: 9265 ===
--- generated: 2a5327aab4f8
+-- generated: 7b3c4a237157
 NS.RegisterNamedMob(9265, {
     name = "Smolderthorn Shadow Hunter",
     subtitle = "Forest troll · Smolderthorn tribe",
@@ -1123,7 +1101,6 @@ NS.RegisterNamedMob(9265, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderthorn Shadow Hunters are forest trolls found in Tazz'Alor in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15582,
@@ -1151,7 +1128,7 @@ NS.RegisterNamedMob(9265, {
 -- === END: 9265 ===
 
 -- === ENTRY: 9241 ===
--- generated: 97680fec5565
+-- generated: 4b9df728ab7f
 NS.RegisterNamedMob(9241, {
     name = "Smolderthorn Headhunter",
     subtitle = "Forest troll · Smolderthorn tribe",
@@ -1166,7 +1143,6 @@ NS.RegisterNamedMob(9241, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderthorn Headhunters are forest trolls found in Tazz'Alor in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16001,
@@ -1190,7 +1166,7 @@ NS.RegisterNamedMob(9241, {
 -- === END: 9241 ===
 
 -- === ENTRY: 9097 ===
--- generated: 7e211b0e44d2
+-- generated: 04aa97069835
 NS.RegisterNamedMob(9097, {
     name = "Scarshield Legionnaire",
     subtitle = "Orc · Scarshield Legion",
@@ -1207,7 +1183,6 @@ NS.RegisterNamedMob(9097, {
     summary = [=[
         Scarshield Legionnaires are orcs found in the Hall of Blackhand and Hordemar City in Lower Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15496,
@@ -1228,7 +1203,7 @@ NS.RegisterNamedMob(9097, {
 -- === END: 9097 ===
 
 -- === ENTRY: 9267 ===
--- generated: 5fad603c0c61
+-- generated: 03a548ef4345
 NS.RegisterNamedMob(9267, {
     name = "Smolderthorn Axe Thrower",
     subtitle = "Forest troll · Smolderthorn tribe",
@@ -1243,7 +1218,6 @@ NS.RegisterNamedMob(9267, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderthorn Axe Throwers are forest trolls found in Hordemar City in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11428,
@@ -1267,7 +1241,7 @@ NS.RegisterNamedMob(9267, {
 -- === END: 9267 ===
 
 -- === ENTRY: 9044 ===
--- generated: f6346b1ae14e
+-- generated: 7bd7c787cc74
 NS.RegisterNamedMob(9044, {
     name = "Scarshield Sentry",
     subtitle = "Orc · Scarshield Legion",
@@ -1282,7 +1256,6 @@ NS.RegisterNamedMob(9044, {
         { "Status", "Killable" },
     },
     summary = [=[Scarshield Sentries are orcs found in the Hall of Blackhand in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14443,
@@ -1308,7 +1281,7 @@ NS.RegisterNamedMob(9044, {
 -- === END: 9044 ===
 
 -- === ENTRY: 9596 ===
--- generated: dd55cdd9f609
+-- generated: 4150cacc9263
 NS.RegisterNamedMob(9596, {
     name = "Bannok Grimaxe",
     subtitle = "Orc · Firebrand Legion",
@@ -1325,7 +1298,6 @@ NS.RegisterNamedMob(9596, {
     summary = [=[
         Bannok Grimaxe is a rare orc found in Hordemar City in Lower Blackrock Spire. He drops the blacksmithing plans for the Arcanite Reaper. He can be found amongst the orcs in the lowest region, just before Mother Smolderweb.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15128,
@@ -1355,7 +1327,7 @@ NS.RegisterNamedMob(9596, {
 -- === END: 9596 ===
 
 -- === ENTRY: 9257 ===
--- generated: f8150fc849c0
+-- generated: 0ee412472d9c
 NS.RegisterNamedMob(9257, {
     name = "Scarshield Warlock",
     subtitle = "Orc · Scarshield Legion",
@@ -1374,7 +1346,6 @@ NS.RegisterNamedMob(9257, {
 
         They can summon Burning Imps.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15125,
@@ -1395,7 +1366,7 @@ NS.RegisterNamedMob(9257, {
 -- === END: 9257 ===
 
 -- === ENTRY: 9098 ===
--- generated: f46a9054a685
+-- generated: dafd4b5708d0
 NS.RegisterNamedMob(9098, {
     name = "Scarshield Spellbinder",
     subtitle = "Orc · Scarshield Legion",
@@ -1412,7 +1383,6 @@ NS.RegisterNamedMob(9098, {
     summary = [=[
         Scarshield Spellbinders are orcs found in the Hall of Blackhand and Hordemar City in Lower Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -1450,7 +1420,7 @@ NS.RegisterNamedMob(9098, {
 -- === END: 9098 ===
 
 -- === ENTRY: 9269 ===
--- generated: d2e9cb0c1ef3
+-- generated: 87d8b17d5de4
 NS.RegisterNamedMob(9269, {
     name = "Smolderthorn Seer",
     subtitle = "Forest troll · Smolderthorn tribe",
@@ -1465,7 +1435,6 @@ NS.RegisterNamedMob(9269, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderthorn Seers are forest trolls found in Tazz'Alor in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12492,
@@ -1496,7 +1465,7 @@ NS.RegisterNamedMob(9269, {
 -- === END: 9269 ===
 
 -- === ENTRY: 9268 ===
--- generated: 4923be03f188
+-- generated: 4112fd477654
 NS.RegisterNamedMob(9268, {
     name = "Smolderthorn Berserker",
     subtitle = "Dire troll · Smolderthorn tribe",
@@ -1513,7 +1482,6 @@ NS.RegisterNamedMob(9268, {
     summary = [=[
         Smolderthorn Berserkers are dire trolls found in Tazz'Alor and Chamber of Battle in Lower Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -1543,7 +1511,7 @@ NS.RegisterNamedMob(9268, {
 -- === END: 9268 ===
 
 -- === ENTRY: 9045 ===
--- generated: ceff6a6531e4
+-- generated: 84f2f929808e
 NS.RegisterNamedMob(9045, {
     name = "Scarshield Acolyte",
     subtitle = "Orc · Scarshield Legion",
@@ -1558,7 +1526,6 @@ NS.RegisterNamedMob(9045, {
         { "Status", "Killable" },
     },
     summary = [=[Scarshield Acolytes are orcs found in Hordemar City in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12039,
@@ -1582,7 +1549,7 @@ NS.RegisterNamedMob(9045, {
 -- === END: 9045 ===
 
 -- === ENTRY: 9239 ===
--- generated: 26ec0ba97833
+-- generated: 14162d5c9b08
 NS.RegisterNamedMob(9239, {
     name = "Smolderthorn Mystic",
     subtitle = "Forest troll · Smolderthorn tribe",
@@ -1599,7 +1566,6 @@ NS.RegisterNamedMob(9239, {
     summary = [=[
         Smolderthorn Mystics are forest trolls found in Hordemar City and Tazz'Alor in Lower Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15799,
@@ -1622,7 +1588,7 @@ NS.RegisterNamedMob(9239, {
 -- === END: 9239 ===
 
 -- === ENTRY: 16080 ===
--- generated: 8296b9824039
+-- generated: 3037b7e32cc5
 NS.RegisterNamedMob(16080, {
     name = "Mor Grayhoof",
     subtitle = "Tauren · Veiled Blade",
@@ -1643,7 +1609,6 @@ NS.RegisterNamedMob(16080, {
 
         Although the questline was removed in Cataclysm, players who have Brazier of Invocation can still summon him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hurricane",
@@ -1773,7 +1738,7 @@ NS.RegisterNamedMob(9218, {
 -- === END: 9218 ===
 
 -- === ENTRY: 9266 ===
--- generated: c3238d9200e9
+-- generated: 3ff855e89cc4
 NS.RegisterNamedMob(9266, {
     name = "Smolderthorn Witch Doctor",
     subtitle = "Forest troll · Smolderthorn tribe",
@@ -1788,7 +1753,6 @@ NS.RegisterNamedMob(9266, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderthorn Witch Doctors are forest trolls found in Tazz'Alor in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8262,
@@ -1816,7 +1780,7 @@ NS.RegisterNamedMob(9266, {
 -- === END: 9266 ===
 
 -- === ENTRY: 10601 ===
--- generated: c3f6041ca859
+-- generated: c922de982b93
 NS.RegisterNamedMob(10601, {
     name = "Urok Enforcer",
     subtitle = "Ogre · Spirestone clan",
@@ -1831,7 +1795,6 @@ NS.RegisterNamedMob(10601, {
         { "Status", "Killable" },
     },
     summary = [=[Urok Enforcers are ogres found in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15976,
@@ -1911,7 +1874,7 @@ NS.RegisterNamedMob(10177, {
 -- === END: 10177 ===
 
 -- === ENTRY: 9200 ===
--- generated: 29602f8cbd2e
+-- generated: 1a9edb5d2ca6
 NS.RegisterNamedMob(9200, {
     name = "Spirestone Reaver",
     subtitle = "Ogre · Spirestone clan",
@@ -1925,7 +1888,6 @@ NS.RegisterNamedMob(9200, {
         { "Location", "Lower Blackrock Spire" },
     },
     summary = [=[Spirestone Reavers are ogres found in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -1968,7 +1930,7 @@ NS.RegisterNamedMob(10375, {
 -- === END: 10375 ===
 
 -- === ENTRY: 10602 ===
--- generated: 62467f427cd9
+-- generated: 773f99e026ba
 NS.RegisterNamedMob(10602, {
     name = "Urok Ogre Magus",
     subtitle = "Ogre mage · Spirestone clan",
@@ -1983,7 +1945,6 @@ NS.RegisterNamedMob(10602, {
         { "Status", "Killable" },
     },
     summary = [=[Urok Ogre Magi are ogres found in Hordemar City in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15979,
@@ -2018,7 +1979,7 @@ NS.RegisterNamedMob(10602, {
 -- === END: 10602 ===
 
 -- === ENTRY: 9240 ===
--- generated: 3e7edeefd731
+-- generated: 29b6967ba1f6
 NS.RegisterNamedMob(9240, {
     name = "Smolderthorn Shadow Priest",
     subtitle = "Forest troll · Smolderthorn tribe",
@@ -2033,7 +1994,6 @@ NS.RegisterNamedMob(9240, {
         { "Status", "Killable" },
     },
     summary = [=[Smolderthorn Shadow Priests are forest trolls be found in Hordemar City in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15090,
@@ -2061,7 +2021,7 @@ NS.RegisterNamedMob(9240, {
 -- === END: 9240 ===
 
 -- === ENTRY: 9199 ===
--- generated: 9768472278f5
+-- generated: d9083a279b9d
 NS.RegisterNamedMob(9199, {
     name = "Spirestone Enforcer",
     subtitle = "Ogre · Spirestone clan",
@@ -2075,7 +2035,6 @@ NS.RegisterNamedMob(9199, {
         { "Location", "Lower Blackrock Spire" },
     },
     summary = [=[Spirestone Enforcers are ogres found in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15976,
@@ -2094,7 +2053,7 @@ NS.RegisterNamedMob(9199, {
 -- === END: 9199 ===
 
 -- === ENTRY: 9216 ===
--- generated: 5e5f607ab2cf
+-- generated: 1e3c04ac1a0e
 NS.RegisterNamedMob(9216, {
     name = "Spirestone Warlord",
     subtitle = "Ogre · Spirestone clan",
@@ -2109,7 +2068,6 @@ NS.RegisterNamedMob(9216, {
         { "Status", "Killable" },
     },
     summary = [=[Spirestone Warlord is an ogre found in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16171,
@@ -2139,7 +2097,7 @@ NS.RegisterNamedMob(9216, {
 -- === END: 9216 ===
 
 -- === ENTRY: 10374 ===
--- generated: 8f36d30ea33b
+-- generated: cd79b19dc8bd
 NS.RegisterNamedMob(10374, {
     name = "Spire Spider",
     subtitle = "Crystal spider",
@@ -2157,7 +2115,6 @@ NS.RegisterNamedMob(10374, {
 
         When a Spire Spider dies, four Spire Spiderlings will spawn from its corpse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16104,
@@ -2176,7 +2133,7 @@ NS.RegisterNamedMob(10374, {
 -- === END: 10374 ===
 
 -- === ENTRY: 10596 ===
--- generated: 4c82e53e64f6
+-- generated: 39d496148fdd
 NS.RegisterNamedMob(10596, {
     name = "Mother Smolderweb",
     subtitle = "Crystal spider",
@@ -2192,7 +2149,6 @@ NS.RegisterNamedMob(10596, {
     summary = [=[
         Mother Smolderweb is a crystal spider mini-boss found in Lower Blackrock Spire. She is notable for having been a quest objective, and currently as the guaranteed source of the Smolderweb Hatchling companion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16104,
@@ -2232,7 +2188,7 @@ NS.RegisterNamedMob(10596, {
 -- === END: 10596 ===
 
 -- === ENTRY: 9197 ===
--- generated: 37defc8eab2e
+-- generated: d899ac958a8b
 NS.RegisterNamedMob(9197, {
     name = "Spirestone Battle Mage",
     subtitle = "Ogre mage · Spirestone clan",
@@ -2247,7 +2203,6 @@ NS.RegisterNamedMob(9197, {
         { "Status", "Killable" },
     },
     summary = [=[Spirestone Battle Mages are ogre mages found in Hordemar City in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16170,
@@ -2268,7 +2223,7 @@ NS.RegisterNamedMob(9197, {
 -- === END: 9197 ===
 
 -- === ENTRY: 9198 ===
--- generated: e567d188d142
+-- generated: add94dbf9198
 NS.RegisterNamedMob(9198, {
     name = "Spirestone Mystic",
     subtitle = "Ogre · Spirestone clan",
@@ -2282,7 +2237,6 @@ NS.RegisterNamedMob(9198, {
         { "Location", "Lower Blackrock Spire" },
     },
     summary = [=[Spirestone Mystics are ogres found in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15659,
@@ -2313,7 +2267,7 @@ NS.RegisterNamedMob(9198, {
 -- === END: 9198 ===
 
 -- === ENTRY: 9236 ===
--- generated: 993a8943fd8c
+-- generated: a9353c5ef755
 NS.RegisterNamedMob(9236, {
     name = "Shadow Hunter Vosh'gajin",
     subtitle = "Forest troll · Dark Horde, Smolderthorn tribe",
@@ -2332,7 +2286,6 @@ NS.RegisterNamedMob(9236, {
 
         She is a former lover of Kilram, a troll blacksmith in Everlook. She gave him a scar on his face, calling it a "love tap".
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16098,
@@ -2370,7 +2323,7 @@ NS.RegisterNamedMob(9236, {
 -- === END: 9236 ===
 
 -- === ENTRY: 9201 ===
--- generated: 0d390f7e17cc
+-- generated: 4e9bd134052c
 NS.RegisterNamedMob(9201, {
     name = "Spirestone Ogre Magus",
     subtitle = "Ogre mage · Spirestone clan",
@@ -2384,7 +2337,6 @@ NS.RegisterNamedMob(9201, {
         { "Location", "Lower Blackrock Spire" },
     },
     summary = [=[Spirestone Ogre Magi are ogre mages found in Lower Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15979,
@@ -2410,7 +2362,7 @@ NS.RegisterNamedMob(9201, {
 -- === END: 9201 ===
 
 -- === ENTRY: 9217 ===
--- generated: 69688976aee5
+-- generated: 458358b54080
 NS.RegisterNamedMob(9217, {
     name = "Spirestone Lord Magus",
     subtitle = "Ogre mage · Spirestone clan",
@@ -2427,7 +2379,6 @@ NS.RegisterNamedMob(9217, {
     summary = [=[
         The Spirestone Lord Magus is an ogre residing in Mok'Doom in Lower Blackrock Spire. He spawns on the hill next to Highlord Omokk, leader of the Spirestone tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13901,
@@ -2478,7 +2429,7 @@ NS.RegisterNamedMob(9701, {
 -- === END: 9701 ===
 
 -- === ENTRY: 9736 ===
--- generated: a13943a3c2d4
+-- generated: fa163bc2a158
 NS.RegisterNamedMob(9736, {
     name = "Quartermaster Zigris",
     subtitle = "Orc · Bloodaxe Legion",
@@ -2497,7 +2448,6 @@ NS.RegisterNamedMob(9736, {
 
         He always drops 5 Major Healing Potions and 5 Major Mana Potions, he sometimes has the plans for Annihilator, and in his room there is occasionally a chest. Other than sometimes only having the potions and a few coins, he has one notable drop: the Worg Pup companion, which is a guaranteed drop. So while optional, he can be worth the time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15504,
@@ -2550,7 +2500,7 @@ NS.RegisterNamedMob(9736, {
 -- === END: 9736 ===
 
 -- === ENTRY: 9568 ===
--- generated: 793264c4b901
+-- generated: 793e2dcd8d6e
 NS.RegisterNamedMob(9568, {
     name = "Overlord Wyrmthalak",
     subtitle = "Black dragonspawn · General Drakkisath, Black dragonflight, Bloodaxe Legion",
@@ -2567,7 +2517,6 @@ NS.RegisterNamedMob(9568, {
     summary = [=[
         Overlord Wyrmthalak is the overlord and taskmaster of the lesser city of the Blackrock citadel. He receives his commands from General Drakkisath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,

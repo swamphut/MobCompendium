@@ -29,7 +29,7 @@ NS.RegisterNamedMob(171433, {
 -- === END: 171433 ===
 
 -- === ENTRY: 151331 ===
--- generated: c9114d62b2da
+-- generated: 8395d043ecbc
 NS.RegisterNamedMob(151331, {
     name = "Cellblock Sentinel",
     subtitle = "Drust construct",
@@ -42,7 +42,6 @@ NS.RegisterNamedMob(151331, {
         { "Location", "Torghast, Tower of the Damned" },
     },
     summary = [=[The Cellblock Sentinel is an Drust construct located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 293063,
@@ -77,7 +76,7 @@ NS.RegisterNamedMob(151331, {
 -- === END: 151331 ===
 
 -- === ENTRY: 153011 ===
--- generated: fed48a05ede1
+-- generated: b80bb19241f5
 NS.RegisterNamedMob(153011, {
     name = "Binder Baritas",
     subtitle = "Shade · Mawsworn",
@@ -92,7 +91,6 @@ NS.RegisterNamedMob(153011, {
         { "Status", "Killable" },
     },
     summary = [=[Binder Baritas is a shade located in Coldheart Interstitia in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297020,
@@ -124,7 +122,7 @@ NS.RegisterNamedMob(153011, {
 -- === END: 153011 ===
 
 -- === ENTRY: 171919 ===
--- generated: 064deefb2b9e
+-- generated: 6c8142d98c4a
 NS.RegisterNamedMob(171919, {
     name = "Ayeleth's Torturer",
     subtitle = "Maw guard · Mawsworn",
@@ -139,7 +137,6 @@ NS.RegisterNamedMob(171919, {
         { "Status", "Killable" },
     },
     summary = [=[Ayeleth's Torturer is a Maw guard located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292942,
@@ -173,7 +170,7 @@ NS.RegisterNamedMob(171919, {
 -- === END: 171919 ===
 
 -- === ENTRY: 165060 ===
--- generated: 992ad44e3d24
+-- generated: e4e0b2974789
 NS.RegisterNamedMob(165060, {
     name = "Animimic",
     subtitle = "Maw fog beast",
@@ -187,7 +184,6 @@ NS.RegisterNamedMob(165060, {
         { "Status", "Killable" },
     },
     summary = [=[Animimics are Maw fog beasts located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336556,
@@ -231,7 +227,7 @@ NS.RegisterNamedMob(154011, {
 -- === END: 154011 ===
 
 -- === ENTRY: 154128 ===
--- generated: 42a1f45ac5ec
+-- generated: db72d310b4da
 NS.RegisterNamedMob(154128, {
     name = "Blazing Elemental (Torghast)",
     subtitle = "Fire elemental",
@@ -245,7 +241,6 @@ NS.RegisterNamedMob(154128, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Elementals are fire elementals located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270246,
@@ -280,7 +275,7 @@ NS.RegisterNamedMob("ashen_phylactery", {
 -- === END: ashen_phylactery ===
 
 -- === ENTRY: 175123 ===
--- generated: 760d026a038e
+-- generated: 960736b7f0e1
 NS.RegisterNamedMob(175123, {
     name = "Warden Arkoban",
     subtitle = "Maw guard · Mawsworn",
@@ -296,7 +291,6 @@ NS.RegisterNamedMob(175123, {
         { "Status", "Killable" },
     },
     summary = [=[Warden Arkoban is a Maw guard located in Arkoban Hall in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321820,
@@ -338,7 +332,7 @@ NS.RegisterNamedMob(175123, {
 -- === END: 175123 ===
 
 -- === ENTRY: 170417 ===
--- generated: e2615b5c8205
+-- generated: 5e80d223e0f9
 NS.RegisterNamedMob(170417, {
     name = "Animated Stygia",
     subtitle = "Ooze",
@@ -353,7 +347,6 @@ NS.RegisterNamedMob(170417, {
         { "Status", "Killable" },
     },
     summary = [=[The Animated Stygia is an ooze found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332002,
@@ -379,7 +372,7 @@ NS.RegisterNamedMob(170417, {
 -- === END: 170417 ===
 
 -- === ENTRY: 173136 ===
--- generated: 954f80e99ee3
+-- generated: 8daf18d11dca
 NS.RegisterNamedMob(173136, {
     name = "Blightsmasher",
     subtitle = "Drust",
@@ -394,7 +387,6 @@ NS.RegisterNamedMob(173136, {
         { "Status", "Killable" },
     },
     summary = [=[Blightsmasher is a Drust brute found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336453,
@@ -440,7 +432,7 @@ NS.RegisterNamedMob(185665, {
 -- === END: 185665 ===
 
 -- === ENTRY: 170228 ===
--- generated: abab9d3cf835
+-- generated: b9ad699a4ba1
 NS.RegisterNamedMob(170228, {
     name = "Bone Husk",
     subtitle = "Bone wraith",
@@ -455,7 +447,6 @@ NS.RegisterNamedMob(170228, {
         { "Status", "Killable" },
     },
     summary = [=[The Bone Husk is a bone wraith found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 320657,
@@ -484,7 +475,7 @@ NS.RegisterNamedMob(170228, {
 -- === END: 170228 ===
 
 -- === ENTRY: 153015 ===
--- generated: 014e398826ad
+-- generated: f282fbe0b635
 NS.RegisterNamedMob(153015, {
     name = "Bound Soul (Torghast)",
     subtitle = "Shade · Mawsworn",
@@ -499,7 +490,6 @@ NS.RegisterNamedMob(153015, {
         { "Status", "Killable" },
     },
     summary = [=[Bound Souls are shades found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297047,
@@ -518,7 +508,7 @@ NS.RegisterNamedMob(153015, {
 -- === END: 153015 ===
 
 -- === ENTRY: 156022 ===
--- generated: 418ec66be993
+-- generated: f6fd30e8fe6b
 NS.RegisterNamedMob(156022, {
     name = "Bubbling Soulmass",
     subtitle = "Ooze",
@@ -532,7 +522,6 @@ NS.RegisterNamedMob(156022, {
         { "Status", "Killable" },
     },
     summary = [=[Bubbling Soulmasses are oozes found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304479,
@@ -546,7 +535,7 @@ NS.RegisterNamedMob(156022, {
 -- === END: 156022 ===
 
 -- === ENTRY: 154129 ===
--- generated: 96a650fa4a5e
+-- generated: 2fe09aeb3da9
 NS.RegisterNamedMob(154129, {
     name = "Burning Emberguard (Torghast)",
     subtitle = "Unbound fire elemental",
@@ -560,7 +549,6 @@ NS.RegisterNamedMob(154129, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Emberguards are unbound fire elementals found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270248,
@@ -606,7 +594,7 @@ NS.RegisterNamedMob(179281, {
 -- === END: 179281 ===
 
 -- === ENTRY: 156212 ===
--- generated: 9c6be3f5c22f
+-- generated: 115859f66796
 NS.RegisterNamedMob(156212, {
     name = "Coldheart Agent",
     subtitle = "Kyrian · Mawsworn",
@@ -624,7 +612,6 @@ NS.RegisterNamedMob(156212, {
     summary = [=[
         Coldheart Agents are Mawsworn kyrian found in Torghast, Tower of the Damned. They were originally only found in the Coldheart Interstitia wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305136,
@@ -643,7 +630,7 @@ NS.RegisterNamedMob(156212, {
 -- === END: 156212 ===
 
 -- === ENTRY: 173293 ===
--- generated: b2ebeaa806c7
+-- generated: 7fd6c55a0df1
 NS.RegisterNamedMob(173293, {
     name = "Lady Audat",
     subtitle = "Venthyr",
@@ -660,7 +647,6 @@ NS.RegisterNamedMob(173293, {
     summary = [=[
         Lady Audat is a venthyr found in Torghast, Tower of the Damned. She was originally only found in the Upper Reaches wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329404,
@@ -688,7 +674,7 @@ NS.RegisterNamedMob(173293, {
 -- === END: 173293 ===
 
 -- === ENTRY: 151814 ===
--- generated: b4096ebb07bc
+-- generated: 46eb89c33ea8
 NS.RegisterNamedMob(151814, {
     name = "Deadsoul Shade",
     subtitle = "Shade",
@@ -703,7 +689,6 @@ NS.RegisterNamedMob(151814, {
         { "Status", "Killable" },
     },
     summary = [=[Deadsoul Shades are located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294302,
@@ -717,7 +702,7 @@ NS.RegisterNamedMob(151814, {
 -- === END: 151814 ===
 
 -- === ENTRY: 151817 ===
--- generated: e91fe3787a8c
+-- generated: cea4101dc970
 NS.RegisterNamedMob(151817, {
     name = "Deadsoul Devil",
     subtitle = "Shade",
@@ -730,7 +715,6 @@ NS.RegisterNamedMob(151817, {
         { "Location", "Torghast, Tower of the Damned" },
     },
     summary = [=[Deadsoul Devils are shades located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294526,
@@ -754,7 +738,7 @@ NS.RegisterNamedMob(151817, {
 -- === END: 151817 ===
 
 -- === ENTRY: 152644 ===
--- generated: bd9dfe44e382
+-- generated: 8f0e5386d0ca
 NS.RegisterNamedMob(152644, {
     name = "Deadsoul Drifter",
     subtitle = "Shade · Mawsworn",
@@ -769,7 +753,6 @@ NS.RegisterNamedMob(152644, {
         { "Status", "Killable" },
     },
     summary = [=[Deadsoul Drifters are shades located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296447,
@@ -783,7 +766,7 @@ NS.RegisterNamedMob(152644, {
 -- === END: 152644 ===
 
 -- === ENTRY: 156226 ===
--- generated: df557324a573
+-- generated: d64430a7fafa
 NS.RegisterNamedMob(156226, {
     name = "Coldheart Binder",
     subtitle = "Kyrian · Mawsworn",
@@ -798,7 +781,6 @@ NS.RegisterNamedMob(156226, {
         { "Status", "Killable" },
     },
     summary = [=[Coldheart Binders are Mawsworn kyrian located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305136,
@@ -838,7 +820,7 @@ NS.RegisterNamedMob(156226, {
 -- === END: 156226 ===
 
 -- === ENTRY: 156159 ===
--- generated: fa07a645d918
+-- generated: 5df2b79bdebe
 NS.RegisterNamedMob(156159, {
     name = "Coldheart Javelineer",
     subtitle = "Kyrian · Mawsworn",
@@ -853,7 +835,6 @@ NS.RegisterNamedMob(156159, {
         { "Status", "Killable" },
     },
     summary = [=[Coldheart Javelineers are Mawsworn kyrian located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259220,
@@ -893,7 +874,7 @@ NS.RegisterNamedMob(156159, {
 -- === END: 156159 ===
 
 -- === ENTRY: 156219 ===
--- generated: b7903f87a285
+-- generated: cc1fe6a023ec
 NS.RegisterNamedMob(156219, {
     name = "Coldheart Scout",
     subtitle = "Kyrian · Mawsworn",
@@ -908,7 +889,6 @@ NS.RegisterNamedMob(156219, {
         { "Status", "Killable" },
     },
     summary = [=[Coldheart Scouts are Mawsworn kyrian located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 285335,
@@ -944,7 +924,7 @@ NS.RegisterNamedMob(156219, {
 -- === END: 156219 ===
 
 -- === ENTRY: 156237 ===
--- generated: ca54e99db5cc
+-- generated: 1c7830582a5a
 NS.RegisterNamedMob(156237, {
     name = "Imperator Dara",
     subtitle = "Kyrian · Mawsworn",
@@ -959,7 +939,6 @@ NS.RegisterNamedMob(156237, {
         { "Status", "Killable" },
     },
     summary = [=[Imperator Dara is a Mawsworn kyrian located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38572,
@@ -975,7 +954,7 @@ NS.RegisterNamedMob(156237, {
 -- === END: 156237 ===
 
 -- === ENTRY: 156213 ===
--- generated: 696d70df310b
+-- generated: 7bef3d76d3cb
 NS.RegisterNamedMob(156213, {
     name = "Coldheart Guardian",
     subtitle = "Kyrian · Mawsworn",
@@ -990,7 +969,6 @@ NS.RegisterNamedMob(156213, {
         { "Status", "Killable" },
     },
     summary = [=[Coldheart Guardians are Mawsworn kyrian located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304946,
@@ -1048,7 +1026,7 @@ NS.RegisterNamedMob(151818, {
 -- === END: 151818 ===
 
 -- === ENTRY: 156239 ===
--- generated: 09b6e19787aa
+-- generated: 8aa011f53286
 NS.RegisterNamedMob(156239, {
     name = "Dark Ascended Corrus",
     subtitle = "Kyrian · Forsworn",
@@ -1064,7 +1042,6 @@ NS.RegisterNamedMob(156239, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Ascended Corrus is a Forsworn kyrian located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304948,
@@ -1104,7 +1081,7 @@ NS.RegisterNamedMob(156239, {
 -- === END: 156239 ===
 
 -- === ENTRY: 157122 ===
--- generated: c812fd770229
+-- generated: a5ed1c619ed3
 NS.RegisterNamedMob(157122, {
     name = "Patrician Cromwell",
     subtitle = "Venthyr",
@@ -1119,7 +1096,6 @@ NS.RegisterNamedMob(157122, {
         { "Status", "Killable" },
     },
     summary = [=[Patrician Cromwell is a venthyr located in the Upper Reaches in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 328879,
@@ -1156,7 +1132,7 @@ NS.RegisterNamedMob(157122, {
 -- === END: 157122 ===
 
 -- === ENTRY: 165594 ===
--- generated: 0a688577266e
+-- generated: fad964caf2f6
 NS.RegisterNamedMob(165594, {
     name = "Coldheart Ambusher",
     subtitle = "Kyrian · Mawsworn",
@@ -1173,7 +1149,6 @@ NS.RegisterNamedMob(165594, {
     summary = [=[
         Coldheart Ambushers are Mawsworn kyrian found in the Coldheart Interstitia wing in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322725,
@@ -1196,7 +1171,7 @@ NS.RegisterNamedMob(165594, {
 -- === END: 165594 ===
 
 -- === ENTRY: 156157 ===
--- generated: 626082744bf7
+-- generated: a6ba4ed7c742
 NS.RegisterNamedMob(156157, {
     name = "Coldheart Ascendant",
     subtitle = "Kyrian · Mawsworn",
@@ -1214,7 +1189,6 @@ NS.RegisterNamedMob(156157, {
     summary = [=[
         Coldheart Ascendants are Mawsworn kyrian found in Torghast, Tower of the Damned. They were originally only found in the Coldheart Interstitia wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304948,
@@ -1237,7 +1211,7 @@ NS.RegisterNamedMob(156157, {
 -- === END: 156157 ===
 
 -- === ENTRY: 172021 ===
--- generated: e89d1fcdf685
+-- generated: 7b4ea36042d8
 NS.RegisterNamedMob(172021, {
     name = "Coldheart Automaton",
     subtitle = "Centurion · Mawsworn",
@@ -1252,7 +1226,6 @@ NS.RegisterNamedMob(172021, {
         { "Status", "Destroyable" },
     },
     summary = [=[Coldheart Automatons are centurions found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 189200,
@@ -1270,7 +1243,7 @@ NS.RegisterNamedMob(172021, {
 -- === END: 172021 ===
 
 -- === ENTRY: 173134 ===
--- generated: a1673116ea8a
+-- generated: 00d4e5a82bac
 NS.RegisterNamedMob(173134, {
     name = "Darksworn Goliath",
     subtitle = "Centurion · Mawsworn",
@@ -1288,7 +1261,6 @@ NS.RegisterNamedMob(173134, {
     summary = [=[
         The Darksworn Goliath is a centurion found in Torghast, Tower of the Damned. It was originally only found in the Coldheart Interstitia wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338638,
@@ -1314,7 +1286,7 @@ NS.RegisterNamedMob(173134, {
 -- === END: 173134 ===
 
 -- === ENTRY: 152500 ===
--- generated: 27822ac59296
+-- generated: 0381861e68ae
 NS.RegisterNamedMob(152500, {
     name = "Deadsoul Amalgam",
     subtitle = "Shade · Mawsworn",
@@ -1332,7 +1304,6 @@ NS.RegisterNamedMob(152500, {
     summary = [=[
         The Deadsoul Amalgam is a shade found in Torghast, Tower of the Damned. It was originally only found in the Mort'regar wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 279278,
@@ -1360,7 +1331,7 @@ NS.RegisterNamedMob(152500, {
 -- === END: 152500 ===
 
 -- === ENTRY: 152898 ===
--- generated: 786d49c40e36
+-- generated: 8508b8b72c5e
 NS.RegisterNamedMob(152898, {
     name = "Deadsoul Chorus",
     subtitle = "Shade · Mawsworn",
@@ -1378,7 +1349,6 @@ NS.RegisterNamedMob(152898, {
     summary = [=[
         Deadsoul Choruses are shades found in Torghast, Tower of the Damned. They were originally only found in the Mort'regar wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296839,
@@ -1394,7 +1364,7 @@ NS.RegisterNamedMob(152898, {
 -- === END: 152898 ===
 
 -- === ENTRY: 151815 ===
--- generated: e7fbbb22982e
+-- generated: a1f7ff431c03
 NS.RegisterNamedMob(151815, {
     name = "Deadsoul Echo",
     subtitle = "Shade · Mawsworn",
@@ -1412,7 +1382,6 @@ NS.RegisterNamedMob(151815, {
     summary = [=[
         Deadsoul Echoes are shades found in Torghast, Tower of the Damned. They were originally only found in the Mort'regar wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294401,
@@ -1433,7 +1402,7 @@ NS.RegisterNamedMob(151815, {
 -- === END: 151815 ===
 
 -- === ENTRY: 152517 ===
--- generated: 8fda84400a45
+-- generated: 7778be42be86
 NS.RegisterNamedMob(152517, {
     name = "Deadsoul Lifetaker",
     subtitle = "Wraith · Mawsworn",
@@ -1451,7 +1420,6 @@ NS.RegisterNamedMob(152517, {
     summary = [=[
         The Deadsoul Lifetaker is a wraith found in Torghast, Tower of the Damned. It was originally only found in the Mort'regar wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296190,
@@ -1467,7 +1435,7 @@ NS.RegisterNamedMob(152517, {
 -- === END: 152517 ===
 
 -- === ENTRY: 183931 ===
--- generated: 0ee62a61dc2c
+-- generated: 2deed9883d99
 NS.RegisterNamedMob(183931, {
     name = "Dominated Guardian (Torghast)",
     subtitle = "Automa · Mawsworn",
@@ -1483,7 +1451,6 @@ NS.RegisterNamedMob(183931, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Guardians are automa located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360856,
@@ -1509,7 +1476,7 @@ NS.RegisterNamedMob(183931, {
 -- === END: 183931 ===
 
 -- === ENTRY: 168098 ===
--- generated: 15d2b40d8a84
+-- generated: 358dd4eb7948
 NS.RegisterNamedMob(168098, {
     name = "Empowered Coldheart Agent",
     subtitle = "Kyrian · Mawsworn",
@@ -1524,7 +1491,6 @@ NS.RegisterNamedMob(168098, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Coldheart Agents are Mawsworn kyrian located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 305136,
@@ -1556,7 +1522,7 @@ NS.RegisterNamedMob(168098, {
 -- === END: 168098 ===
 
 -- === ENTRY: 155250 ===
--- generated: 08c793a7100d
+-- generated: f711b661ea65
 NS.RegisterNamedMob(155250, {
     name = "Decayspeaker",
     subtitle = "Gorm",
@@ -1571,7 +1537,6 @@ NS.RegisterNamedMob(155250, {
         { "Status", "Killable" },
     },
     summary = [=[Decayspeaker is a gorm located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 266144,
@@ -1589,7 +1554,7 @@ NS.RegisterNamedMob(155250, {
 -- === END: 155250 ===
 
 -- === ENTRY: 152508 ===
--- generated: 654be74bc9c9
+-- generated: 12ac73d79cc5
 NS.RegisterNamedMob(152508, {
     name = "Dusky Tremorbeast",
     subtitle = "Soul eater",
@@ -1606,7 +1571,6 @@ NS.RegisterNamedMob(152508, {
     summary = [=[
         The Dusky Tremorbeast is a soul eater located in Torghast, Tower of the Damned. Defeating this creature will leave behind an Anima Cell with the choice between The Tremorbeast Heart and Tremorbeast Tusk Anima powers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329563,
@@ -1655,7 +1619,7 @@ NS.RegisterNamedMob(152508, {
 -- === END: 152508 ===
 
 -- === ENTRY: 183983 ===
--- generated: fdcb56cb8801
+-- generated: f2066953089b
 NS.RegisterNamedMob(183983, {
     name = "Dominated Attendant",
     subtitle = "Attendant · Mawsworn",
@@ -1671,7 +1635,6 @@ NS.RegisterNamedMob(183983, {
         { "Status", "Killable" },
     },
     summary = [=[Dominated Attendants are attendants located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361016,
@@ -1695,7 +1658,7 @@ NS.RegisterNamedMob(183983, {
 -- === END: 183983 ===
 
 -- === ENTRY: 173238 ===
--- generated: e17f218fa298
+-- generated: 4eea2ce9e07e
 NS.RegisterNamedMob(173238, {
     name = "Deadsoul Strider",
     subtitle = "Maw fog beast",
@@ -1709,7 +1672,6 @@ NS.RegisterNamedMob(173238, {
         { "Status", "Killable" },
     },
     summary = [=[Deadsoul Strider is a Maw fog beast located in Mort'regar in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 339015,
@@ -1743,7 +1705,7 @@ NS.RegisterNamedMob(173238, {
 -- === END: 173238 ===
 
 -- === ENTRY: 155908 ===
--- generated: ecc6ac37e07d
+-- generated: f2e39db2646a
 NS.RegisterNamedMob(155908, {
     name = "Deathspeaker (Torghast)",
     subtitle = "Maw necromancer · Mawsworn",
@@ -1758,7 +1720,6 @@ NS.RegisterNamedMob(155908, {
         { "Status", "Killable" },
     },
     summary = [=[Deathspeaker is a Maw necromancer located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304075,
@@ -1795,7 +1756,7 @@ NS.RegisterNamedMob(155908, {
 -- === END: 155908 ===
 
 -- === ENTRY: 153885 ===
--- generated: 57e5ff1fa0ae
+-- generated: 3ab8409c05e0
 NS.RegisterNamedMob(153885, {
     name = "Deadsoul Shambler",
     subtitle = "Shade · Mawsworn",
@@ -1813,7 +1774,6 @@ NS.RegisterNamedMob(153885, {
     summary = [=[
         Deadsoul Shamblers are shades found in Torghast, Tower of the Damned. They were originally only found in the Mort'regar wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298844,
@@ -1836,7 +1796,7 @@ NS.RegisterNamedMob(153885, {
 -- === END: 153885 ===
 
 -- === ENTRY: 152656 ===
--- generated: d3975be33b43
+-- generated: 353443bd08a7
 NS.RegisterNamedMob(152656, {
     name = "Deadsoul Stalker",
     subtitle = "Shade · Mawsworn",
@@ -1851,7 +1811,6 @@ NS.RegisterNamedMob(152656, {
         { "Status", "Killable" },
     },
     summary = [=[Deadsoul Stalkers are shades found in the Mort'regar wing in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 296651,
@@ -1891,7 +1850,7 @@ NS.RegisterNamedMob(178427, {
 -- === END: 178427 ===
 
 -- === ENTRY: 184069 ===
--- generated: dfd385fb615f
+-- generated: d1c004383d75
 NS.RegisterNamedMob(184069, {
     name = "Dominated Excavator",
     subtitle = "Automa · Mawsworn",
@@ -1906,7 +1865,6 @@ NS.RegisterNamedMob(184069, {
         { "Status", "Destroyable" },
     },
     summary = [=[Dominated Excavators are automa found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359282,
@@ -1920,7 +1878,7 @@ NS.RegisterNamedMob(184069, {
 -- === END: 184069 ===
 
 -- === ENTRY: 183919 ===
--- generated: ac528a73de26
+-- generated: d29107d7b208
 NS.RegisterNamedMob(183919, {
     name = "Dominated Sentry",
     subtitle = "Automa · Mawsworn",
@@ -1935,7 +1893,6 @@ NS.RegisterNamedMob(183919, {
         { "Status", "Destroyable" },
     },
     summary = [=[Dominated Sentries are automa found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 360947,
@@ -1949,7 +1906,7 @@ NS.RegisterNamedMob(183919, {
 -- === END: 183919 ===
 
 -- === ENTRY: 183988 ===
--- generated: 218b93b496d2
+-- generated: 766667a0013a
 NS.RegisterNamedMob(183988, {
     name = "Empowered Attendant",
     subtitle = "Attendant · Mawsworn",
@@ -1964,7 +1921,6 @@ NS.RegisterNamedMob(183988, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Attendants are attendants found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 361016,
@@ -1988,7 +1944,7 @@ NS.RegisterNamedMob(183988, {
 -- === END: 183988 ===
 
 -- === ENTRY: 168003 ===
--- generated: 0dbf168801da
+-- generated: 526bc1f381ae
 NS.RegisterNamedMob(168003, {
     name = "Empowered Coldheart Ascendant",
     subtitle = "Kyrian · Mawsworn",
@@ -2005,7 +1961,6 @@ NS.RegisterNamedMob(168003, {
     summary = [=[
         Empowered Coldheart Ascendants are kyrian found in the Coldheart Interstitia wing in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304948,
@@ -2028,7 +1983,7 @@ NS.RegisterNamedMob(168003, {
 -- === END: 168003 ===
 
 -- === ENTRY: 168099 ===
--- generated: b97b1dadd681
+-- generated: 55851fe43a3d
 NS.RegisterNamedMob(168099, {
     name = "Empowered Coldheart Javelineer",
     subtitle = "Kyrian · Mawsworn",
@@ -2045,7 +2000,6 @@ NS.RegisterNamedMob(168099, {
     summary = [=[
         Empowered Coldheart Javelineers are kyrian found in the Coldheart Interstitia wing in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 259220,
@@ -2064,7 +2018,7 @@ NS.RegisterNamedMob(168099, {
 -- === END: 168099 ===
 
 -- === ENTRY: 168102 ===
--- generated: e799c1dddd81
+-- generated: 336fc1440e86
 NS.RegisterNamedMob(168102, {
     name = "Empowered Deadsoul Echo",
     subtitle = "Shade · Mawsworn",
@@ -2079,7 +2033,6 @@ NS.RegisterNamedMob(168102, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Deadsoul Echoes are shades found in the Mort'regar wing in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294401,
@@ -2100,7 +2053,7 @@ NS.RegisterNamedMob(168102, {
 -- === END: 168102 ===
 
 -- === ENTRY: 168101 ===
--- generated: 4e62dfd5938c
+-- generated: 7ed9f03f2320
 NS.RegisterNamedMob(168101, {
     name = "Empowered Deadsoul Shade",
     subtitle = "Shade · Mawsworn",
@@ -2115,7 +2068,6 @@ NS.RegisterNamedMob(168101, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Deadsoul Shades are shades found in the Mort'regar wing in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294302,
@@ -2129,7 +2081,7 @@ NS.RegisterNamedMob(168101, {
 -- === END: 168101 ===
 
 -- === ENTRY: 168005 ===
--- generated: 13bdaf6027f0
+-- generated: bf999f5d47f6
 NS.RegisterNamedMob(168005, {
     name = "Empowered Deadsoul Shambler",
     subtitle = "Shade · Mawsworn",
@@ -2146,7 +2098,6 @@ NS.RegisterNamedMob(168005, {
     summary = [=[
         Empowered Deadsoul Shamblers are shades found in the Mort'regar wing in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298844,
@@ -2169,7 +2120,7 @@ NS.RegisterNamedMob(168005, {
 -- === END: 168005 ===
 
 -- === ENTRY: 168002 ===
--- generated: e5d3640e9b53
+-- generated: a0c7dda4a5c2
 NS.RegisterNamedMob(168002, {
     name = "Empowered Mawsworn Shackler",
     subtitle = "Maw guard · Mawsworn",
@@ -2186,7 +2137,6 @@ NS.RegisterNamedMob(168002, {
     summary = [=[
         The Empowered Mawsworn Shackler is a Maw guard located in Skoldus Hall in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166766,
@@ -2209,7 +2159,7 @@ NS.RegisterNamedMob(168002, {
 -- === END: 168002 ===
 
 -- === ENTRY: 168109 ===
--- generated: f519980baf95
+-- generated: c42fdb51ed69
 NS.RegisterNamedMob(168109, {
     name = "Empowered Mawsworn Ritualist",
     subtitle = "Maw caster · Mawsworn",
@@ -2224,7 +2174,6 @@ NS.RegisterNamedMob(168109, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Mawsworn Ritualists are Maw casters located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304075,
@@ -2253,7 +2202,7 @@ NS.RegisterNamedMob(168109, {
 -- === END: 168109 ===
 
 -- === ENTRY: 168104 ===
--- generated: 1be67edd7bc6
+-- generated: f7c7f8a9ee2b
 NS.RegisterNamedMob(168104, {
     name = "Empowered Flameforge Master",
     subtitle = "Maw caster",
@@ -2267,7 +2216,6 @@ NS.RegisterNamedMob(168104, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Flameforge Masters are Maw casters located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270246,
@@ -2286,7 +2234,7 @@ NS.RegisterNamedMob(168104, {
 -- === END: 168104 ===
 
 -- === ENTRY: 168110 ===
--- generated: 77b33108d6b5
+-- generated: 86f10cba0684
 NS.RegisterNamedMob(168110, {
     name = "Empowered Imperial Duelist",
     subtitle = "Venthyr",
@@ -2300,7 +2248,6 @@ NS.RegisterNamedMob(168110, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Imperial Duelists are venthyr located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329977,
@@ -2314,7 +2261,7 @@ NS.RegisterNamedMob(168110, {
 -- === END: 168110 ===
 
 -- === ENTRY: 168105 ===
--- generated: 8d02e9e652bb
+-- generated: 983450add69e
 NS.RegisterNamedMob(168105, {
     name = "Empowered Mawsworn Flametender",
     subtitle = "Maw caster · Mawsworn",
@@ -2329,7 +2276,6 @@ NS.RegisterNamedMob(168105, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Mawsworn Flametenders are Maw casters located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275983,
@@ -2355,7 +2301,7 @@ NS.RegisterNamedMob(168105, {
 -- === END: 168105 ===
 
 -- === ENTRY: 168007 ===
--- generated: fd64ceb55f99
+-- generated: 346ca47dc705
 NS.RegisterNamedMob(168007, {
     name = "Empowered Mawsworn Soulbinder",
     subtitle = "Maw caster · Mawsworn",
@@ -2372,7 +2318,6 @@ NS.RegisterNamedMob(168007, {
     summary = [=[
         Empowered Mawsworn Soulbinders are Maw casters located in the Fracture Chambers in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329325,
@@ -2403,7 +2348,7 @@ NS.RegisterNamedMob(168007, {
 -- === END: 168007 ===
 
 -- === ENTRY: 183985 ===
--- generated: 494ad69d8943
+-- generated: 1353e541bed5
 NS.RegisterNamedMob(183985, {
     name = "Empowered Worldbreaker",
     subtitle = "Automa · Mawsworn",
@@ -2418,7 +2363,6 @@ NS.RegisterNamedMob(183985, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Worldbreakers are automa located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359743,
@@ -2437,7 +2381,7 @@ NS.RegisterNamedMob(183985, {
 -- === END: 183985 ===
 
 -- === ENTRY: 168107 ===
--- generated: 5909b0acbe4d
+-- generated: 242b161bbc92
 NS.RegisterNamedMob(168107, {
     name = "Empowered Mawsworn Interceptor",
     subtitle = "Maw guard · Mawsworn",
@@ -2453,7 +2397,6 @@ NS.RegisterNamedMob(168107, {
     summary = [=[
         The Empowered Mawsworn Interceptor is a Maw guard located in Skoldus Hall in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315802,
@@ -2493,7 +2436,7 @@ NS.RegisterNamedMob(168107, {
 -- === END: 168107 ===
 
 -- === ENTRY: 168004 ===
--- generated: cd54ec1ed551
+-- generated: a0bcd97b5ce1
 NS.RegisterNamedMob(168004, {
     name = "Empowered Imperial Consular",
     subtitle = "Venthyr",
@@ -2507,7 +2450,6 @@ NS.RegisterNamedMob(168004, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Imperial Consulars are venthyr located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329976,
@@ -2531,7 +2473,7 @@ NS.RegisterNamedMob(168004, {
 -- === END: 168004 ===
 
 -- === ENTRY: 168106 ===
--- generated: f22bdbc1287a
+-- generated: 1ce549455e6e
 NS.RegisterNamedMob(168106, {
     name = "Empowered Mawsworn Guard",
     subtitle = "Maw guard · Mawsworn",
@@ -2548,7 +2490,6 @@ NS.RegisterNamedMob(168106, {
     summary = [=[
         The Empowered Mawsworn Guard is a Maw guard located in Skoldus Hall in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -2572,7 +2513,7 @@ NS.RegisterNamedMob(168106, {
 -- === END: 168106 ===
 
 -- === ENTRY: 168108 ===
--- generated: c58d7ec37cd7
+-- generated: c4d85bbf5986
 NS.RegisterNamedMob(168108, {
     name = "Empowered Lumbering Creation",
     subtitle = "Husk",
@@ -2586,7 +2527,6 @@ NS.RegisterNamedMob(168108, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Lumbering Creations are husks located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322743,
@@ -2616,7 +2556,7 @@ NS.RegisterNamedMob(168108, {
 -- === END: 168108 ===
 
 -- === ENTRY: 168111 ===
--- generated: ff0e1f85d7c6
+-- generated: e845c2ff6b4f
 NS.RegisterNamedMob(168111, {
     name = "Empowered Imperial Curator",
     subtitle = "Venthyr",
@@ -2630,7 +2570,6 @@ NS.RegisterNamedMob(168111, {
         { "Status", "Killable" },
     },
     summary = [=[Empowered Imperial Curators are venthyr located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319447,
@@ -2651,7 +2590,7 @@ NS.RegisterNamedMob(168111, {
 -- === END: 168111 ===
 
 -- === ENTRY: 168001 ===
--- generated: 626e30fd01fa
+-- generated: 6a0be6f689f8
 NS.RegisterNamedMob(168001, {
     name = "Empowered Flameforge Enforcer",
     subtitle = "Maw guard · Mawsworn",
@@ -2668,7 +2607,6 @@ NS.RegisterNamedMob(168001, {
     summary = [=[
         Empowered Flameforge Enforcers are Maw guards found in the Soulforges wing in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308026,
@@ -2687,7 +2625,7 @@ NS.RegisterNamedMob(168001, {
 -- === END: 168001 ===
 
 -- === ENTRY: 183947 ===
--- generated: 500d53f62e34
+-- generated: 092d13ecf457
 NS.RegisterNamedMob(183947, {
     name = "Empowered Guardian",
     subtitle = "Automa · Mawsworn",
@@ -2702,7 +2640,6 @@ NS.RegisterNamedMob(183947, {
         { "Status", "Destroyable" },
     },
     summary = [=[Empowered Guardians are automa found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363540,
@@ -2733,7 +2670,7 @@ NS.RegisterNamedMob(183947, {
 -- === END: 183947 ===
 
 -- === ENTRY: 179080 ===
--- generated: 82db9a637ce1
+-- generated: 7fb47da2cb34
 NS.RegisterNamedMob(179080, {
     name = "Empowered Mawsworn Cremator",
     subtitle = "Maw caster · Mawsworn",
@@ -2750,7 +2687,6 @@ NS.RegisterNamedMob(179080, {
     summary = [=[
         Empowered Mawsworn Cremators are Maw casters found in the Adamant Vaults in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -2764,7 +2700,7 @@ NS.RegisterNamedMob(179080, {
 -- === END: 179080 ===
 
 -- === ENTRY: 178957 ===
--- generated: 2c24b00d5444
+-- generated: 7a1ff1ec9d31
 NS.RegisterNamedMob(178957, {
     name = "Empowered Mawsworn Soulwarden",
     subtitle = "Maw caster · Mawsworn",
@@ -2781,7 +2717,6 @@ NS.RegisterNamedMob(178957, {
     summary = [=[
         Empowered Mawsworn Soulwardens are Maw casters found in the Adamant Vaults in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -2812,7 +2747,7 @@ NS.RegisterNamedMob(178957, {
 -- === END: 178957 ===
 
 -- === ENTRY: 178964 ===
--- generated: 9ffc997cd482
+-- generated: 093adfddba83
 NS.RegisterNamedMob(178964, {
     name = "Empowered Mawsworn Woebringer",
     subtitle = "Maw caster · Mawsworn",
@@ -2829,7 +2764,6 @@ NS.RegisterNamedMob(178964, {
     summary = [=[
         Empowered Mawsworn Woebringers are Maw casters found in the Adamant Vaults in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351621,
@@ -2857,7 +2791,7 @@ NS.RegisterNamedMob(178964, {
 -- === END: 178964 ===
 
 -- === ENTRY: 171929 ===
--- generated: e20f4397d1fe
+-- generated: 840bd74878b1
 NS.RegisterNamedMob(171929, {
     name = "Errant Stoneborn",
     subtitle = "Stoneborn",
@@ -2871,7 +2805,6 @@ NS.RegisterNamedMob(171929, {
         { "Status", "Killable" },
     },
     summary = [=[Errant Stoneborn are stoneborn found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329908,
@@ -2891,7 +2824,7 @@ NS.RegisterNamedMob(171929, {
 -- === END: 171929 ===
 
 -- === ENTRY: 154015 ===
--- generated: 369bab844cb1
+-- generated: 217855392af0
 NS.RegisterNamedMob(154015, {
     name = "Escaped Ritualist",
     subtitle = "Kvaldir",
@@ -2905,7 +2838,6 @@ NS.RegisterNamedMob(154015, {
         { "Status", "Killable" },
     },
     summary = [=[Escaped Ritualists are kvaldir found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277040,
@@ -2921,7 +2853,7 @@ NS.RegisterNamedMob(154015, {
 -- === END: 154015 ===
 
 -- === ENTRY: 184043 ===
--- generated: 7473e28ae73d
+-- generated: 63a37a401b76
 NS.RegisterNamedMob(184043, {
     name = "Excavation Leader",
     subtitle = "Automa · Mawsworn",
@@ -2937,7 +2869,6 @@ NS.RegisterNamedMob(184043, {
         { "Status", "Destroyable" },
     },
     summary = [=[The Excavation Leader is an automa found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363780,
@@ -2961,7 +2892,7 @@ NS.RegisterNamedMob(184043, {
 -- === END: 184043 ===
 
 -- === ENTRY: 172005 ===
--- generated: c186a345fad1
+-- generated: 0d7319e5af5c
 NS.RegisterNamedMob(172005, {
     name = "Furrowed Colossus",
     subtitle = "Husk",
@@ -2975,7 +2906,6 @@ NS.RegisterNamedMob(172005, {
         { "Status", "Killable" },
     },
     summary = [=[Furrowed Colossi are husks located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329609,
@@ -3031,7 +2961,7 @@ NS.RegisterNamedMob(155945, {
 -- === END: 155945 ===
 
 -- === ENTRY: 157583 ===
--- generated: a457c59cc80b
+-- generated: 9962e5edf491
 NS.RegisterNamedMob(157583, {
     name = "Forge Keeper",
     subtitle = "Maw caster · Mawsworn",
@@ -3047,7 +2977,6 @@ NS.RegisterNamedMob(157583, {
         { "Status", "Killable" },
     },
     summary = [=[Forge Keepers are Maw casters located in the Soulforges in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270246,
@@ -3071,7 +3000,7 @@ NS.RegisterNamedMob(157583, {
 -- === END: 157583 ===
 
 -- === ENTRY: 155221 ===
--- generated: b2ddf78606f0
+-- generated: 04974458821e
 NS.RegisterNamedMob(155221, {
     name = "Faeleaf Tender",
     subtitle = "Sylvar",
@@ -3085,7 +3014,6 @@ NS.RegisterNamedMob(155221, {
         { "Status", "Killable" },
     },
     summary = [=[Faeleaf Tenders are sylvar located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7992,
@@ -3118,7 +3046,7 @@ NS.RegisterNamedMob(155225, {
 -- === END: 155225 ===
 
 -- === ENTRY: 155483 ===
--- generated: b4957c15193f
+-- generated: 46dcaae0c1c8
 NS.RegisterNamedMob(155483, {
     name = "Faeleaf Shimmerwing",
     subtitle = "Ardenmoth",
@@ -3135,7 +3063,6 @@ NS.RegisterNamedMob(155483, {
     summary = [=[
         The Faeleaf Shimmerwing is an ardenmoth located in Torghast, Tower of the Damned. Defeating this creature will leave behind an Anima Cell.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302543,
@@ -3156,7 +3083,7 @@ NS.RegisterNamedMob(155483, {
 -- === END: 155483 ===
 
 -- === ENTRY: 155219 ===
--- generated: 2d3c6fac69f0
+-- generated: 172e82fd392e
 NS.RegisterNamedMob(155219, {
     name = "Gormling Spitter",
     subtitle = "Gorm",
@@ -3169,7 +3096,6 @@ NS.RegisterNamedMob(155219, {
         { "Location", "Torghast, Tower of the Damned" },
     },
     summary = [=[Gormling Spitters are gormlings located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183263,
@@ -3183,7 +3109,7 @@ NS.RegisterNamedMob(155219, {
 -- === END: 155219 ===
 
 -- === ENTRY: 157634 ===
--- generated: 256dc9753f60
+-- generated: d45d40b21cea
 NS.RegisterNamedMob(157634, {
     name = "Flameforge Enforcer",
     subtitle = "Maw guard · Mawsworn",
@@ -3198,7 +3124,6 @@ NS.RegisterNamedMob(157634, {
         { "Status", "Killable" },
     },
     summary = [=[Flameforge Enforcers are Maw guards located in the Soulforges in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308026,
@@ -3221,7 +3146,7 @@ NS.RegisterNamedMob(157634, {
 -- === END: 157634 ===
 
 -- === ENTRY: 156134 ===
--- generated: b4eaa529e736
+-- generated: c0740b574a39
 NS.RegisterNamedMob(156134, {
     name = "Ghastly Charger",
     subtitle = "Skeletal horse",
@@ -3238,7 +3163,6 @@ NS.RegisterNamedMob(156134, {
     summary = [=[
         The Ghastly Charger is a skeletal horse located in Torghast, Tower of the Damned. Defeating this creature will leave behind an Anima Cell that grants a Spectral Bridle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329753,
@@ -3262,7 +3186,7 @@ NS.RegisterNamedMob(156134, {
 -- === END: 156134 ===
 
 -- === ENTRY: 154127 ===
--- generated: 3b1599e0d3c8
+-- generated: 9779a8bbbeda
 NS.RegisterNamedMob(154127, {
     name = "Fire Spirit (Torghast)",
     subtitle = "Fire spirit",
@@ -3276,7 +3200,6 @@ NS.RegisterNamedMob(154127, {
         { "Status", "Killable" },
     },
     summary = [=[Fire Spirits are fire pandaren spirits located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275789,
@@ -3290,7 +3213,7 @@ NS.RegisterNamedMob(154127, {
 -- === END: 154127 ===
 
 -- === ENTRY: 155216 ===
--- generated: 65c9e89a6c1c
+-- generated: 442780318a92
 NS.RegisterNamedMob(155216, {
     name = "Faeleaf Warden",
     subtitle = "Sylvar",
@@ -3304,7 +3227,6 @@ NS.RegisterNamedMob(155216, {
         { "Status", "Killable" },
     },
     summary = [=[Faeleaf Tenders are sylvar located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 173762,
@@ -3325,7 +3247,7 @@ NS.RegisterNamedMob(155216, {
 -- === END: 155216 ===
 
 -- === ENTRY: 156158 ===
--- generated: 4faaf7e0318a
+-- generated: 822d0f6ac165
 NS.RegisterNamedMob(156158, {
     name = "Adjutant Felipos",
     subtitle = "Kyrian · Mawsworn",
@@ -3343,7 +3265,6 @@ NS.RegisterNamedMob(156158, {
     summary = [=[
         Adjutant Felipos is a kyrian found in Torghast, Tower of the Damned. He was originally only found in the Coldheart Interstitia wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170751,
@@ -3364,7 +3285,7 @@ NS.RegisterNamedMob(156158, {
 -- === END: 156158 ===
 
 -- === ENTRY: 155215 ===
--- generated: abab40eb1700
+-- generated: b184f9accf25
 NS.RegisterNamedMob(155215, {
     name = "Faeleaf Lasher",
     subtitle = "Lasher",
@@ -3378,7 +3299,6 @@ NS.RegisterNamedMob(155215, {
         { "Status", "Killable" },
     },
     summary = [=[Faeleaf Lashers are lashers found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270404,
@@ -3392,7 +3312,7 @@ NS.RegisterNamedMob(155215, {
 -- === END: 155215 ===
 
 -- === ENTRY: 155239 ===
--- generated: c355428b9f31
+-- generated: bf9306ff4683
 NS.RegisterNamedMob(155239, {
     name = "Forest Father",
     subtitle = "Vorkai",
@@ -3406,7 +3326,6 @@ NS.RegisterNamedMob(155239, {
         { "Status", "Killable" },
     },
     summary = [=[The Forest Father is a vorkai found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324483,
@@ -3425,7 +3344,7 @@ NS.RegisterNamedMob(155239, {
 -- === END: 155239 ===
 
 -- === ENTRY: 179560 ===
--- generated: 5ac372211951
+-- generated: 09bcb3131a01
 NS.RegisterNamedMob(179560, {
     name = "Fragment of Troz'igal",
     subtitle = "Maw caster · Mawsworn",
@@ -3442,7 +3361,6 @@ NS.RegisterNamedMob(179560, {
     summary = [=[
         Fragments of Troz'igal are Maw casters summoned by Troz'igal the Oppressor in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354653,
@@ -3458,7 +3376,7 @@ NS.RegisterNamedMob(179560, {
 -- === END: 179560 ===
 
 -- === ENTRY: 169823 ===
--- generated: 70cf8e32779b
+-- generated: ca3f7b65e08c
 NS.RegisterNamedMob(169823, {
     name = "Gorm Behemoth",
     subtitle = "Gorm",
@@ -3473,7 +3391,6 @@ NS.RegisterNamedMob(169823, {
         { "Status", "Killable" },
     },
     summary = [=[The Gorm Behemoth is a gorm found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325782,
@@ -3521,7 +3438,7 @@ NS.RegisterNamedMob(155211, {
 -- === END: 155211 ===
 
 -- === ENTRY: 164351 ===
--- generated: b94be595cfaa
+-- generated: 919c53c0f7a8
 NS.RegisterNamedMob(164351, {
     name = "Fading Shade",
     subtitle = "Shade · Mawsworn",
@@ -3538,7 +3455,6 @@ NS.RegisterNamedMob(164351, {
     summary = [=[
         Fading Shades are shades found at the Fracture Chambers in Torghast, Tower of the Damned during The Recovery of Tyrande Whisperwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336257,
@@ -3552,7 +3468,7 @@ NS.RegisterNamedMob(164351, {
 -- === END: 164351 ===
 
 -- === ENTRY: 157099 ===
--- generated: 7230e2420dcf
+-- generated: 0ac12b2b91af
 NS.RegisterNamedMob(157099, {
     name = "Imperial Censor",
     subtitle = "Venthyr",
@@ -3567,7 +3483,6 @@ NS.RegisterNamedMob(157099, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Censors are venthyr located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329903,
@@ -3586,7 +3501,7 @@ NS.RegisterNamedMob(157099, {
 -- === END: 157099 ===
 
 -- === ENTRY: 154014 ===
--- generated: 558d52ea7488
+-- generated: 4332da4777f7
 NS.RegisterNamedMob(154014, {
     name = "Imprisoned Cabalist",
     subtitle = "Vargul",
@@ -3600,7 +3515,6 @@ NS.RegisterNamedMob(154014, {
         { "Status", "Killable" },
     },
     summary = [=[Imprisoned Cabalists are vargul located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272016,
@@ -3639,7 +3553,7 @@ NS.RegisterNamedMob(171432, {
 -- === END: 171432 ===
 
 -- === ENTRY: 155238 ===
--- generated: a84bf3096bb3
+-- generated: b7fff8487f71
 NS.RegisterNamedMob(155238, {
     name = "Guardian of the Leaf",
     subtitle = "Runestag",
@@ -3653,7 +3567,6 @@ NS.RegisterNamedMob(155238, {
         { "Status", "Killable" },
     },
     summary = [=[Guardians of the Leaf are runestags located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326400,
@@ -3682,7 +3595,7 @@ NS.RegisterNamedMob(155238, {
 -- === END: 155238 ===
 
 -- === ENTRY: 170418 ===
--- generated: 2b65da658a7e
+-- generated: 14249bac13bb
 NS.RegisterNamedMob(170418, {
     name = "Goxul the Devourer",
     subtitle = "Devourer",
@@ -3696,7 +3609,6 @@ NS.RegisterNamedMob(170418, {
         { "Status", "Killable" },
     },
     summary = [=[Goxul the Devourer is a devourer located in the Upper Reaches in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332291,
@@ -3730,7 +3642,7 @@ NS.RegisterNamedMob(170418, {
 -- === END: 170418 ===
 
 -- === ENTRY: 172255 ===
--- generated: 718464727bca
+-- generated: f18be2e2e372
 NS.RegisterNamedMob(172255, {
     name = "Gravestalker",
     subtitle = "Maw necromancer · Mawsworn",
@@ -3745,7 +3657,6 @@ NS.RegisterNamedMob(172255, {
         { "Status", "Killable" },
     },
     summary = [=[Gravestalker is a Maw necromancer located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304075,
@@ -3802,7 +3713,7 @@ NS.RegisterNamedMob(176579, {
 -- === END: 176579 ===
 
 -- === ENTRY: 157016 ===
--- generated: b1dc1f501206
+-- generated: 6175a262bbd5
 NS.RegisterNamedMob(157016, {
     name = "Imperial Archivist",
     subtitle = "Venthyr",
@@ -3817,7 +3728,6 @@ NS.RegisterNamedMob(157016, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Archivists are venthyr located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185493,
@@ -3836,7 +3746,7 @@ NS.RegisterNamedMob(157016, {
 -- === END: 157016 ===
 
 -- === ENTRY: 170414 ===
--- generated: 6e76939bb7f3
+-- generated: c486909622d3
 NS.RegisterNamedMob(170414, {
     name = "Howling Spectre",
     subtitle = "Death elemental",
@@ -3850,7 +3760,6 @@ NS.RegisterNamedMob(170414, {
         { "Status", "Killable" },
     },
     summary = [=[Howling Spectre is a death elemental located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 332165,
@@ -3879,7 +3788,7 @@ NS.RegisterNamedMob(170414, {
 -- === END: 170414 ===
 
 -- === ENTRY: 159755 ===
--- generated: 468d7b4acb97
+-- generated: 66d7aca66a2a
 NS.RegisterNamedMob(159755, {
     name = "The Grand Malleare",
     subtitle = "Charred behemoth · Mawsworn",
@@ -3895,7 +3804,6 @@ NS.RegisterNamedMob(159755, {
         { "Status", "Killable" },
     },
     summary = [=[The Grand Malleare is a charred behemoth located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 295985,
@@ -3955,7 +3863,7 @@ NS.RegisterNamedMob(173114, {
 -- === END: 173114 ===
 
 -- === ENTRY: 156245 ===
--- generated: 87db19cd87cf
+-- generated: 6ee17e892b88
 NS.RegisterNamedMob(156245, {
     name = "Grand Automaton (Torghast)",
     subtitle = "Centurion · Mawsworn",
@@ -3973,7 +3881,6 @@ NS.RegisterNamedMob(156245, {
     summary = [=[
         Grand Automatons are centurions found in Torghast, Tower of the Damned. They were originally only found in the Coldheart Interstitia wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276754,
@@ -3989,7 +3896,7 @@ NS.RegisterNamedMob(156245, {
 -- === END: 156245 ===
 
 -- === ENTRY: 157145 ===
--- generated: 393c0704aa5a
+-- generated: ad95164b3f5c
 NS.RegisterNamedMob(157145, {
     name = "Gravitas",
     subtitle = "Stoneborn",
@@ -4006,7 +3913,6 @@ NS.RegisterNamedMob(157145, {
     summary = [=[
         Gravitas is a stoneborn found in Torghast, Tower of the Damned. He was originally only found in the Upper Reaches wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270444,
@@ -4030,7 +3936,7 @@ NS.RegisterNamedMob(157145, {
 -- === END: 157145 ===
 
 -- === ENTRY: 157149 ===
--- generated: b40d6cea5bbb
+-- generated: 631c9978f9ac
 NS.RegisterNamedMob(157149, {
     name = "Heartseeker",
     subtitle = "Dredbat",
@@ -4047,7 +3953,6 @@ NS.RegisterNamedMob(157149, {
     summary = [=[
         Heartseeker is a dredbat found in Torghast, Tower of the Damned. He was originally only found in the Upper Reaches wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184371,
@@ -4086,7 +3991,7 @@ NS.RegisterNamedMob(169871, {
 -- === END: 169871 ===
 
 -- === ENTRY: 157102 ===
--- generated: f6c86a1af4a5
+-- generated: bf0d8193d85c
 NS.RegisterNamedMob(157102, {
     name = "Imperial Consular",
     subtitle = "Venthyr",
@@ -4100,7 +4005,6 @@ NS.RegisterNamedMob(157102, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Consulars are venthyr found in the Upper Reaches wing in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329976,
@@ -4124,7 +4028,7 @@ NS.RegisterNamedMob(157102, {
 -- === END: 157102 ===
 
 -- === ENTRY: 157094 ===
--- generated: 087c3f1e8861
+-- generated: c281d3bc3ec5
 NS.RegisterNamedMob(157094, {
     name = "Imperial Curator",
     subtitle = "Venthyr",
@@ -4138,7 +4042,6 @@ NS.RegisterNamedMob(157094, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Curators are venthyr found in the Upper Reaches wing in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 319447,
@@ -4159,7 +4062,7 @@ NS.RegisterNamedMob(157094, {
 -- === END: 157094 ===
 
 -- === ENTRY: 157003 ===
--- generated: 3fa444cd6bac
+-- generated: 64c43b5fc407
 NS.RegisterNamedMob(157003, {
     name = "Imperial Duelist",
     subtitle = "Venthyr",
@@ -4173,7 +4076,6 @@ NS.RegisterNamedMob(157003, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Duelists are venthyr found in the Upper Reaches wing in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329977,
@@ -4192,7 +4094,7 @@ NS.RegisterNamedMob(157003, {
 -- === END: 157003 ===
 
 -- === ENTRY: 157002 ===
--- generated: 776ff885a66d
+-- generated: 3d234a5f1ae8
 NS.RegisterNamedMob(157002, {
     name = "Imperial Enforcer",
     subtitle = "Venthyr",
@@ -4206,7 +4108,6 @@ NS.RegisterNamedMob(157002, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Enforcers are venthyr found in the Upper Reaches wing in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 271841,
@@ -4220,7 +4121,7 @@ NS.RegisterNamedMob(157002, {
 -- === END: 157002 ===
 
 -- === ENTRY: 155236 ===
--- generated: d652e0ee9657
+-- generated: e71456550a21
 NS.RegisterNamedMob(155236, {
     name = "Ironroot Strider",
     subtitle = "Tirnenn",
@@ -4234,7 +4135,6 @@ NS.RegisterNamedMob(155236, {
         { "Status", "Killable" },
     },
     summary = [=[Ironroot Striders are tirnenn found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278198,
@@ -4260,7 +4160,7 @@ NS.RegisterNamedMob(155236, {
 -- === END: 155236 ===
 
 -- === ENTRY: 175652 ===
--- generated: d46b5233fa8b
+-- generated: b3f73ebface3
 NS.RegisterNamedMob(175652, {
     name = "Lord of Woe",
     subtitle = "Tormenter · Mawsworn",
@@ -4275,7 +4175,6 @@ NS.RegisterNamedMob(175652, {
         { "Status", "Killable" },
     },
     summary = [=[Lords of Woe are located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292926,
@@ -4314,7 +4213,7 @@ NS.RegisterNamedMob(152875, {
 -- === END: 152875 ===
 
 -- === ENTRY: 153382 ===
--- generated: 6151f66b269c
+-- generated: 9dd9e0ef6408
 NS.RegisterNamedMob(153382, {
     name = "Maw of the Maw",
     subtitle = "Ooze",
@@ -4327,7 +4226,6 @@ NS.RegisterNamedMob(153382, {
         { "Location", "Torghast, Tower of the Damned" },
     },
     summary = [=[The Maw of the Maw is an ooze located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297966,
@@ -4359,7 +4257,7 @@ NS.RegisterNamedMob(153382, {
 -- === END: 153382 ===
 
 -- === ENTRY: 155251 ===
--- generated: f4523f1733e7
+-- generated: 599542926e1c
 NS.RegisterNamedMob(155251, {
     name = "Elder Longbranch",
     subtitle = "Tirnenn",
@@ -4372,7 +4270,6 @@ NS.RegisterNamedMob(155251, {
         { "Location", "Torghast, Tower of the Damned" },
     },
     summary = [=[Elder Longbranch is a tirnenn located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330573,
@@ -4407,7 +4304,7 @@ NS.RegisterNamedMob(155251, {
 -- === END: 155251 ===
 
 -- === ENTRY: 176577 ===
--- generated: 72d60ca047bf
+-- generated: b60f9c59dad5
 NS.RegisterNamedMob(176577, {
     name = "Mawsworn Cremator",
     subtitle = "Maw caster · Mawsworn",
@@ -4422,7 +4319,6 @@ NS.RegisterNamedMob(176577, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Cremators are Maw casters located in the Adamant Vaults in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351808,
@@ -4448,7 +4344,7 @@ NS.RegisterNamedMob(176577, {
 -- === END: 176577 ===
 
 -- === ENTRY: 153451 ===
--- generated: dbad58bd5a97
+-- generated: 86852bedae75
 NS.RegisterNamedMob(153451, {
     name = "Kosarus the Fallen",
     subtitle = "Ghoul",
@@ -4462,7 +4358,6 @@ NS.RegisterNamedMob(153451, {
         { "Location", "Torghast, Tower of the Damned" },
     },
     summary = [=[Kosarus the Fallen is a ghoul located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298160,
@@ -4496,7 +4391,7 @@ NS.RegisterNamedMob(153451, {
 -- === END: 153451 ===
 
 -- === ENTRY: 151128 ===
--- generated: 5f1cb917dfca
+-- generated: 291b9efcf972
 NS.RegisterNamedMob(151128, {
     name = "Lord of Locks",
     subtitle = "Maw guard · Mawsworn",
@@ -4512,7 +4407,6 @@ NS.RegisterNamedMob(151128, {
         { "Status", "Killable" },
     },
     summary = [=[The Lord of Locks is a Maw guard located in the Fracture Chambers in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292942,
@@ -4660,7 +4554,7 @@ NS.RegisterNamedMob(173407, {
 -- === END: 173407 ===
 
 -- === ENTRY: 171422 ===
--- generated: 18fc330a766c
+-- generated: 3fb47e1a534e
 NS.RegisterNamedMob(171422, {
     name = "Arch-Suppressor Laguas",
     subtitle = "Maw caster · Mawsworn",
@@ -4675,7 +4569,6 @@ NS.RegisterNamedMob(171422, {
         { "Status", "Killable" },
     },
     summary = [=[Arch-Suppressor Laguas is a Maw caster located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294526,
@@ -4710,7 +4603,7 @@ NS.RegisterNamedMob(171422, {
 -- === END: 171422 ===
 
 -- === ENTRY: 153878 ===
--- generated: ed8a666c24a5
+-- generated: e223a6b148c0
 NS.RegisterNamedMob(153878, {
     name = "Mawsworn Archer",
     subtitle = "Maw guard · Mawsworn",
@@ -4726,7 +4619,6 @@ NS.RegisterNamedMob(153878, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Archers are Maw guards located in Skoldus Hall in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329706,
@@ -4740,7 +4632,7 @@ NS.RegisterNamedMob(153878, {
 -- === END: 153878 ===
 
 -- === ENTRY: 155790 ===
--- generated: 0540117e1582
+-- generated: 704a4f6e2f2e
 NS.RegisterNamedMob(155790, {
     name = "Mawsworn Acolyte",
     subtitle = "Maw caster · Mawsworn",
@@ -4755,7 +4647,6 @@ NS.RegisterNamedMob(155790, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Acolytes are Maw casters located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -4787,7 +4678,7 @@ NS.RegisterNamedMob(155790, {
 -- === END: 155790 ===
 
 -- === ENTRY: 157017 ===
--- generated: 60778898e1c3
+-- generated: 9bc2e87848aa
 NS.RegisterNamedMob(157017, {
     name = "Lithic Watcher",
     subtitle = "Stoneborn",
@@ -4804,7 +4695,6 @@ NS.RegisterNamedMob(157017, {
     summary = [=[
         Lithic Watchers are stoneborn found in Torghast, Tower of the Damned. They were originally only found in the Upper Reaches wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329908,
@@ -4825,7 +4715,7 @@ NS.RegisterNamedMob(157017, {
 -- === END: 157017 ===
 
 -- === ENTRY: 185248 ===
--- generated: 4dcc9d510558
+-- generated: 357e76821314
 NS.RegisterNamedMob(185248, {
     name = "Lord of Spires",
     subtitle = "Charred behemoth · Mawsworn",
@@ -4840,7 +4730,6 @@ NS.RegisterNamedMob(185248, {
         { "Status", "Killable" },
     },
     summary = [=[The Lord of Spires is a charred behemoth found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297166,
@@ -4859,7 +4748,7 @@ NS.RegisterNamedMob(185248, {
 -- === END: 185248 ===
 
 -- === ENTRY: 164339 ===
--- generated: f98c23de562d
+-- generated: f870d2b5c071
 NS.RegisterNamedMob(164339, {
     name = "Mawsworn Bowman",
     subtitle = "Maw guard · Mawsworn",
@@ -4876,7 +4765,6 @@ NS.RegisterNamedMob(164339, {
     summary = [=[
         Mawsworn Bowmen are Maw guards found at the Fracture Chambers in Torghast, Tower of the Damned during The Recovery of Tyrande Whisperwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329706,
@@ -4920,7 +4808,7 @@ NS.RegisterNamedMob(176574, {
 -- === END: 176574 ===
 
 -- === ENTRY: 150958 ===
--- generated: f5bec602c154
+-- generated: f5daa96ab8c6
 NS.RegisterNamedMob(150958, {
     name = "Mawsworn Guard (Torghast)",
     subtitle = "Maw guard · Mawsworn",
@@ -4936,7 +4824,6 @@ NS.RegisterNamedMob(150958, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Guards are Maw guards located in Skoldus Hall in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 294165,
@@ -4968,7 +4855,7 @@ NS.RegisterNamedMob(150958, {
 -- === END: 150958 ===
 
 -- === ENTRY: mawsworn_shadestalker ===
--- generated: 0d36e776ef77
+-- generated: 22a45507490c
 NS.RegisterNamedMob("mawsworn_shadestalker", {
     name = "Mawsworn Shadestalker",
     subtitle = "Maw guard · Mawsworn",
@@ -4983,7 +4870,6 @@ NS.RegisterNamedMob("mawsworn_shadestalker", {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Shadestalkers are Maw guards located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329916,
@@ -5018,7 +4904,7 @@ NS.RegisterNamedMob("mawsworn_shadestalker", {
 -- === END: mawsworn_shadestalker ===
 
 -- === ENTRY: 155830 ===
--- generated: 5aa5775c5951
+-- generated: 68205c0a86fa
 NS.RegisterNamedMob(155830, {
     name = "Mawsworn Disciple",
     subtitle = "Maw caster · Mawsworn",
@@ -5036,7 +4922,6 @@ NS.RegisterNamedMob(155830, {
     summary = [=[
         Mawsworn Disciples are Maw casters located in the Fracture Chambers in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329325,
@@ -5060,7 +4945,7 @@ NS.RegisterNamedMob(155830, {
 -- === END: 155830 ===
 
 -- === ENTRY: 150965 ===
--- generated: b391edde3921
+-- generated: 6afb33434da0
 NS.RegisterNamedMob(150965, {
     name = "Mawsworn Shackler (Torghast)",
     subtitle = "Maw guard · Mawsworn",
@@ -5076,7 +4961,6 @@ NS.RegisterNamedMob(150965, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Shacklers are Maw guards located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166766,
@@ -5115,7 +4999,7 @@ NS.RegisterNamedMob(150965, {
 -- === END: 150965 ===
 
 -- === ENTRY: 176575 ===
--- generated: 875b4010d845
+-- generated: 8f73cf515d9e
 NS.RegisterNamedMob(176575, {
     name = "Mawsworn Soulwarden",
     subtitle = "Maw caster · Mawsworn",
@@ -5132,7 +5016,6 @@ NS.RegisterNamedMob(176575, {
     summary = [=[
         Mawsworn Soulwardens are Maw casters located in the Adamant Vaults in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -5189,7 +5072,7 @@ NS.RegisterNamedMob(176576, {
 -- === END: 176576 ===
 
 -- === ENTRY: 179434 ===
--- generated: 34df0fbd06ab
+-- generated: 0ca86b8359a3
 NS.RegisterNamedMob(179434, {
     name = "Mawsworn Doubtcaller",
     subtitle = "Kyrian · Mawsworn",
@@ -5207,7 +5090,6 @@ NS.RegisterNamedMob(179434, {
         Mawsworn Doubtcallers are Mawsworn kyrian located in Torghast, Tower of the Damned. If the Backup torment is active, a Doubtcaller will spawn alongside the layer boss on floor five.
         Backup: Torghast Bosses are granted a powerful ally to assist them in battle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354250,
@@ -5243,7 +5125,7 @@ NS.RegisterNamedMob(179434, {
 -- === END: 179434 ===
 
 -- === ENTRY: 157809 ===
--- generated: e95302825f20
+-- generated: 06ff44c614ef
 NS.RegisterNamedMob(157809, {
     name = "Mawsworn Darkcaster (Torghast)",
     subtitle = "Maw caster · Mawsworn",
@@ -5258,7 +5140,6 @@ NS.RegisterNamedMob(157809, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Darkcasters are Maw casters located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 347404,
@@ -5282,7 +5163,7 @@ NS.RegisterNamedMob(157809, {
 -- === END: 157809 ===
 
 -- === ENTRY: 157572 ===
--- generated: fe1217401b08
+-- generated: e80b5260b90d
 NS.RegisterNamedMob(157572, {
     name = "Mawsworn Firecaller",
     subtitle = "Maw caster",
@@ -5297,7 +5178,6 @@ NS.RegisterNamedMob(157572, {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Firecallers are maw casters located in the Soulforges in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275983,
@@ -5315,7 +5195,7 @@ NS.RegisterNamedMob(157572, {
 -- === END: 157572 ===
 
 -- === ENTRY: mawsworn_soulbinder ===
--- generated: b16315d2a96b
+-- generated: 7e2ad82a1816
 NS.RegisterNamedMob("mawsworn_soulbinder", {
     name = "Mawsworn Soulbinder",
     subtitle = "Maw caster · Mawsworn",
@@ -5330,7 +5210,6 @@ NS.RegisterNamedMob("mawsworn_soulbinder", {
         { "Status", "Killable" },
     },
     summary = [=[Mawsworn Soulbinders are Maw casters located in Torghast.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329325,
@@ -5365,7 +5244,7 @@ NS.RegisterNamedMob("mawsworn_soulbinder", {
 -- === END: mawsworn_soulbinder ===
 
 -- === ENTRY: 178374 ===
--- generated: 0c32ef2a4eac
+-- generated: 3fbc12053c4c
 NS.RegisterNamedMob(178374, {
     name = "Mawsworn Ripper",
     subtitle = "Maw guard · Mawsworn",
@@ -5383,7 +5262,6 @@ NS.RegisterNamedMob(178374, {
     summary = [=[
         Mawsworn Rippers are Maw guards appearing in the Runecarver's Oubliette in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329706,
@@ -5397,7 +5275,7 @@ NS.RegisterNamedMob(178374, {
 -- === END: 178374 ===
 
 -- === ENTRY: 178445 ===
--- generated: 4835ba0ff8ca
+-- generated: cdf20aeb4333
 NS.RegisterNamedMob(178445, {
     name = "Mawsworn Destructor",
     subtitle = "Maw caster · Mawsworn",
@@ -5415,7 +5293,6 @@ NS.RegisterNamedMob(178445, {
     summary = [=[
         Mawsworn Destructors are Maw casters appearing in the Runecarver's Oubliette in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 335680,
@@ -5429,7 +5306,7 @@ NS.RegisterNamedMob(178445, {
 -- === END: 178445 ===
 
 -- === ENTRY: 164343 ===
--- generated: a7b80b00a204
+-- generated: c7ac7405c7f6
 NS.RegisterNamedMob(164343, {
     name = "Mawsworn Debilitator",
     subtitle = "Maw guard · Mawsworn",
@@ -5446,7 +5323,6 @@ NS.RegisterNamedMob(164343, {
     summary = [=[
         Mawsworn Debilitators are Maw guards found at the Fracture Chambers in Torghast, Tower of the Damned during The Recovery of Tyrande Whisperwind.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 292910,
@@ -5462,7 +5338,7 @@ NS.RegisterNamedMob(164343, {
 -- === END: 164343 ===
 
 -- === ENTRY: 185436 ===
--- generated: 4ea0c2766383
+-- generated: 8579a6d42adf
 NS.RegisterNamedMob(185436, {
     name = "Remnant of Creation",
     subtitle = "Geomental",
@@ -5477,7 +5353,6 @@ NS.RegisterNamedMob(185436, {
         { "Status", "Killable" },
     },
     summary = [=[Remnants of Creation are geomentals located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 363964,
@@ -5503,7 +5378,7 @@ NS.RegisterNamedMob(185436, {
 -- === END: 185436 ===
 
 -- === ENTRY: 154020 ===
--- generated: 21efa2d9647d
+-- generated: b09adec516a0
 NS.RegisterNamedMob(154020, {
     name = "Prisonbreak Cursewalker",
     subtitle = "Kvaldir",
@@ -5517,7 +5392,6 @@ NS.RegisterNamedMob(154020, {
         { "Status", "Killable" },
     },
     summary = [=[Prisonbreak Cursewalkers are kvaldir located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277041,
@@ -5536,7 +5410,7 @@ NS.RegisterNamedMob(154020, {
 -- === END: 154020 ===
 
 -- === ENTRY: 177286 ===
--- generated: b2ee5aa7920e
+-- generated: df1950ac2f9f
 NS.RegisterNamedMob(177286, {
     name = "Phantasmic Amalgamation",
     subtitle = "Ooze",
@@ -5550,7 +5424,6 @@ NS.RegisterNamedMob(177286, {
         { "Status", "Killable" },
     },
     summary = [=[Phantasmic Amalgamations are oozelings located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 350180,
@@ -5573,7 +5446,7 @@ NS.RegisterNamedMob(177286, {
 -- === END: 177286 ===
 
 -- === ENTRY: 154131 ===
--- generated: 6cbb15c1123c
+-- generated: c868a54c7856
 NS.RegisterNamedMob(154131, {
     name = "Molten Fury (Torghast)",
     subtitle = "Fire elemental",
@@ -5587,7 +5460,6 @@ NS.RegisterNamedMob(154131, {
         { "Status", "Killable" },
     },
     summary = [=[Molten Furies are fire elementals located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270348,
@@ -5612,7 +5484,7 @@ NS.RegisterNamedMob(154131, {
 -- === END: 154131 ===
 
 -- === ENTRY: 155828 ===
--- generated: ca9a797c2108
+-- generated: 83bf717937db
 NS.RegisterNamedMob(155828, {
     name = "Runecarved Colossus",
     subtitle = "Husk",
@@ -5627,7 +5499,6 @@ NS.RegisterNamedMob(155828, {
         { "Status", "Killable" },
     },
     summary = [=[Runecarved Colossi are husks located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329609,
@@ -5655,7 +5526,7 @@ NS.RegisterNamedMob(155828, {
 -- === END: 155828 ===
 
 -- === ENTRY: 169173 ===
--- generated: 62d20988485b
+-- generated: 42c664e2c631
 NS.RegisterNamedMob(169173, {
     name = "Meatball's Tormentor",
     subtitle = "Charred behemoth · Mawsworn",
@@ -5670,7 +5541,6 @@ NS.RegisterNamedMob(169173, {
         { "Status", "Killable" },
     },
     summary = [=[Meatball's Tormentor is a charred behemoth located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297166,
@@ -5721,7 +5591,7 @@ NS.RegisterNamedMob(169173, {
 -- === END: 169173 ===
 
 -- === ENTRY: 156241 ===
--- generated: 6c4ddba2546e
+-- generated: 587a6c237120
 NS.RegisterNamedMob(156241, {
     name = "Monstrous Guardian",
     subtitle = "Steward · Mawsworn",
@@ -5738,7 +5608,6 @@ NS.RegisterNamedMob(156241, {
     summary = [=[
         Monstrous Guardians are very large and very angry stewards rarely encountered among the Mawsworn kyrian in the Coldheart Interstitia in Torghast, Tower of the Damned. When not in combat with players, they can be seen engaged in fisticuffs with Grand Automatons, Winged Automatons, or each other.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298073,
@@ -5764,7 +5633,7 @@ NS.RegisterNamedMob(156241, {
 -- === END: 156241 ===
 
 -- === ENTRY: 176573 ===
--- generated: b541cc247c52
+-- generated: 1f77c7a8e1f2
 NS.RegisterNamedMob(176573, {
     name = "Mawsworn Woebringer",
     subtitle = "Maw caster · Mawsworn",
@@ -5781,7 +5650,6 @@ NS.RegisterNamedMob(176573, {
     summary = [=[
         Mawsworn Woebringers are Maw casters located in the Adamant Vaults in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351621,
@@ -5802,7 +5670,7 @@ NS.RegisterNamedMob(176573, {
 -- === END: 176573 ===
 
 -- === ENTRY: 154018 ===
--- generated: 6a02454cf95d
+-- generated: 749613c01f30
 NS.RegisterNamedMob(154018, {
     name = "Prisonbreak Mauler",
     subtitle = "Kvaldir",
@@ -5815,7 +5683,6 @@ NS.RegisterNamedMob(154018, {
         { "Location", "Torghast, Tower of the Damned" },
     },
     summary = [=[Prisonbreak Maulers are kvaldir located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277043,
@@ -5836,7 +5703,7 @@ NS.RegisterNamedMob(154018, {
 -- === END: 154018 ===
 
 -- === ENTRY: 156023 ===
--- generated: 499b8fd59c11
+-- generated: b8bf7d437900
 NS.RegisterNamedMob(156023, {
     name = "Miniature Soulmass",
     subtitle = "Ooze",
@@ -5850,7 +5717,6 @@ NS.RegisterNamedMob(156023, {
         { "Status", "Killable" },
     },
     summary = [=[Miniature Soulmasses are oozes found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304479,
@@ -5864,7 +5730,7 @@ NS.RegisterNamedMob(156023, {
 -- === END: 156023 ===
 
 -- === ENTRY: 184010 ===
--- generated: b6fdf9b9bfde
+-- generated: d0196826f6c7
 NS.RegisterNamedMob(184010, {
     name = "Oracle of Torment",
     subtitle = "Automa · Mawsworn",
@@ -5880,7 +5746,6 @@ NS.RegisterNamedMob(184010, {
         { "Status", "Destroyable" },
     },
     summary = [=[The Oracle of Torment is an automa found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 359337,
@@ -5906,7 +5771,7 @@ NS.RegisterNamedMob(184010, {
 -- === END: 184010 ===
 
 -- === ENTRY: 154022 ===
--- generated: b2e656e1b29b
+-- generated: d9e9b92a9bdc
 NS.RegisterNamedMob(154022, {
     name = "Prisonbreak Packleader",
     subtitle = "Kvaldir",
@@ -5920,7 +5785,6 @@ NS.RegisterNamedMob(154022, {
         { "Status", "Killable" },
     },
     summary = [=[Prisonbreak Packleaders are kvaldir found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277035,
@@ -5934,7 +5798,7 @@ NS.RegisterNamedMob(154022, {
 -- === END: 154022 ===
 
 -- === ENTRY: 154016 ===
--- generated: 6164aee60ec1
+-- generated: f5c282315962
 NS.RegisterNamedMob(154016, {
     name = "Prisonbreak Soulmender",
     subtitle = "Kvaldir",
@@ -5948,7 +5812,6 @@ NS.RegisterNamedMob(154016, {
         { "Status", "Killable" },
     },
     summary = [=[Prisonbreak Soulmenders are kvaldir found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277036,
@@ -6013,7 +5876,7 @@ NS.RegisterNamedMob(154010, {
 -- === END: 154010 ===
 
 -- === ENTRY: 157118 ===
--- generated: 4f8317cc18e8
+-- generated: a5145d70120b
 NS.RegisterNamedMob(157118, {
     name = "Royal Advisor",
     subtitle = "Venthyr",
@@ -6030,7 +5893,6 @@ NS.RegisterNamedMob(157118, {
     summary = [=[
         Royal Advisors are venthyr found in Torghast, Tower of the Damned. They were originally only found in the Upper Reaches wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329904,
@@ -6083,7 +5945,7 @@ NS.RegisterNamedMob(176598, {
 -- === END: 176598 ===
 
 -- === ENTRY: 151329 ===
--- generated: 887b6dd2f4df
+-- generated: baecb2a6874f
 NS.RegisterNamedMob(151329, {
     name = "Warden Skoldus",
     subtitle = "Maw guard · Mawsworn",
@@ -6101,7 +5963,6 @@ NS.RegisterNamedMob(151329, {
     summary = [=[
         Warden Skoldus is a Maw guard level boss located on the sixth floor of Skoldus Hall in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321820,
@@ -6153,7 +6014,7 @@ NS.RegisterNamedMob(151329, {
 -- === END: 151329 ===
 
 -- === ENTRY: 179433 ===
--- generated: 455f56c831f2
+-- generated: bef9219e08c0
 NS.RegisterNamedMob(179433, {
     name = "Vault Aegis",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -6171,7 +6032,6 @@ NS.RegisterNamedMob(179433, {
     summary = [=[
         The Vault Aegis is a Mawsworn construct located in the Adamant Vaults, Coldheart Interstitia, and Mort'regar in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 351931,
@@ -6226,7 +6086,7 @@ NS.RegisterNamedMob(167485, {
 -- === END: 167485 ===
 
 -- === ENTRY: 157340 ===
--- generated: b32c137636ed
+-- generated: 503259bacc91
 NS.RegisterNamedMob(157340, {
     name = "Skeletal Remains",
     subtitle = "Skeleton · Mawsworn",
@@ -6242,7 +6102,6 @@ NS.RegisterNamedMob(157340, {
         { "Status", "Killable" },
     },
     summary = [=[Skeletal Remains are skeletons located in Torghast. Some are summoned by Gravestalker.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 303678,
@@ -6262,7 +6121,7 @@ NS.RegisterNamedMob(157340, {
 -- === END: 157340 ===
 
 -- === ENTRY: 179135 ===
--- generated: 84dc23a10f51
+-- generated: fdee7c84a946
 NS.RegisterNamedMob(179135, {
     name = "Sath'zuul",
     subtitle = "Nathrezim",
@@ -6279,7 +6138,6 @@ NS.RegisterNamedMob(179135, {
     summary = [=[
         Sath'zuul is a nathrezim located in Torghast, Tower of the Damned. Sometimes, she is disguised as a Coldheart Ascendant.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353763,
@@ -6330,7 +6188,7 @@ NS.RegisterNamedMob(172030, {
 -- === END: 172030 ===
 
 -- === ENTRY: 156142 ===
--- generated: 62c88a75e15b
+-- generated: 53b1f524efd8
 NS.RegisterNamedMob(156142, {
     name = "Seeker of Souls",
     subtitle = "Lich",
@@ -6347,7 +6205,6 @@ NS.RegisterNamedMob(156142, {
     summary = [=[
         The Seeker of Souls is a lich located in Torghast, Tower of the Damned. Defeating this creature will leave behind an Anima Cell with the choice between the Frostbite Wand and Icy Heartcrust Anima powers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304831,
@@ -6370,7 +6227,7 @@ NS.RegisterNamedMob(156142, {
 -- === END: 156142 ===
 
 -- === ENTRY: 176578 ===
--- generated: 8fbdbaa1bc35
+-- generated: 2794a8fe767c
 NS.RegisterNamedMob(176578, {
     name = "Vault Sentinel (Adamant Vaults)",
     subtitle = "Mawsworn construct · Mawsworn",
@@ -6388,7 +6245,6 @@ NS.RegisterNamedMob(176578, {
     summary = [=[
         The Vault Sentinel is a Mawsworn construct located in the Adamant Vaults in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 352215,
@@ -6416,7 +6272,7 @@ NS.RegisterNamedMob(176578, {
 -- === END: 176578 ===
 
 -- === ENTRY: 153165 ===
--- generated: 9582a4a01067
+-- generated: 1bf92e29338d
 NS.RegisterNamedMob(153165, {
     name = "Custodian Thonar",
     subtitle = "Maldraxxi abomination",
@@ -6432,7 +6288,6 @@ NS.RegisterNamedMob(153165, {
     summary = [=[
         Custodian Thonar is an abomination located in the Fracture Chambers in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 327461,
@@ -6477,7 +6332,7 @@ NS.RegisterNamedMob(153165, {
 -- === END: 153165 ===
 
 -- === ENTRY: 164447 ===
--- generated: a73b9c1f2381
+-- generated: ab98569e1e1c
 NS.RegisterNamedMob(164447, {
     name = "Skuld",
     subtitle = "Kyrian · Mawsworn",
@@ -6494,7 +6349,6 @@ NS.RegisterNamedMob(164447, {
     summary = [=[
         Skuld is a Mawsworn kyrian located in the Fracture Chambers in Torghast, Tower of the Damned. He was found draining anima from three Bound Souls before Shandris Feathermoon and the Maw Walker arrived at the scene.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 345552,
@@ -6522,7 +6376,7 @@ NS.RegisterNamedMob(164447, {
 -- === END: 164447 ===
 
 -- === ENTRY: 159190 ===
--- generated: 3026540cd0b9
+-- generated: e098d92211a2
 NS.RegisterNamedMob(159190, {
     name = "Synod",
     subtitle = "Stoneborn",
@@ -6536,7 +6390,6 @@ NS.RegisterNamedMob(159190, {
         { "Status", "Killable" },
     },
     summary = [=[Synod is a stoneborn located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 184381,
@@ -6596,7 +6449,7 @@ NS.RegisterNamedMob(152905, {
 -- === END: 152905 ===
 
 -- === ENTRY: 164476 ===
--- generated: 5f8efd9cac6f
+-- generated: 83cebf8a2722
 NS.RegisterNamedMob(164476, {
     name = "Tortured Amalgamation",
     subtitle = "Shade",
@@ -6612,7 +6465,6 @@ NS.RegisterNamedMob(164476, {
     summary = [=[
         The Tortured Amalgamation is a shade located in the Fracture Chambers in Torghast, Tower of the Damned. Created from a group of Night Elf Souls that were imprisoned within the tower, they were saved by the Maw Walker, who used the Soulkeeper Crystal to absorb them in order to weaken and defeat the shade.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 336601,
@@ -6640,7 +6492,7 @@ NS.RegisterNamedMob(164476, {
 -- === END: 164476 ===
 
 -- === ENTRY: 179526 ===
--- generated: 32f1cb6918d5
+-- generated: a2fdd014165d
 NS.RegisterNamedMob(179526, {
     name = "Troz'igal the Oppressor",
     subtitle = "Maw caster · Mawsworn",
@@ -6657,7 +6509,6 @@ NS.RegisterNamedMob(179526, {
     summary = [=[
         Troz'igal the Oppressor is a Maw caster located in the Adamant Vaults in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 354586,
@@ -6685,7 +6536,7 @@ NS.RegisterNamedMob(179526, {
 -- === END: 179526 ===
 
 -- === ENTRY: 173191 ===
--- generated: cea90f9ced04
+-- generated: 793e0d216ddb
 NS.RegisterNamedMob(173191, {
     name = "Soulstalker V'lara",
     subtitle = "Maw guard",
@@ -6700,7 +6551,6 @@ NS.RegisterNamedMob(173191, {
         { "Status", "Killable" },
     },
     summary = [=[Soulstalker V'lara is a Maw guard located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338865,
@@ -6728,7 +6578,7 @@ NS.RegisterNamedMob(173191, {
 -- === END: 173191 ===
 
 -- === ENTRY: 151333 ===
--- generated: d73b86747b0b
+-- generated: 4ab680adbe3b
 NS.RegisterNamedMob(151333, {
     name = "Sentinel Shard",
     subtitle = "Drust construct",
@@ -6744,7 +6594,6 @@ NS.RegisterNamedMob(151333, {
     summary = [=[
         Sentinel Shards are Drust constructs summoned by the Cellblock Sentinel in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270886,
@@ -6760,7 +6609,7 @@ NS.RegisterNamedMob(151333, {
 -- === END: 151333 ===
 
 -- === ENTRY: 159323 ===
--- generated: d84254c15d55
+-- generated: 79eb3126b95e
 NS.RegisterNamedMob(159323, {
     name = "Stoneward Trampler",
     subtitle = "Gargon",
@@ -6777,7 +6626,6 @@ NS.RegisterNamedMob(159323, {
     summary = [=[
         The Stoneward Trampler is a gargon found in Torghast, Tower of the Damned. It was originally only found in the Upper Reaches wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81008,
@@ -6798,7 +6646,7 @@ NS.RegisterNamedMob(159323, {
 -- === END: 159323 ===
 
 -- === ENTRY: 157083 ===
--- generated: b1f483330c9b
+-- generated: 3b9fe33c4b8c
 NS.RegisterNamedMob(157083, {
     name = "Stonewing Ravager",
     subtitle = "Dredbat",
@@ -6815,7 +6663,6 @@ NS.RegisterNamedMob(157083, {
     summary = [=[
         Stonewing Ravagers are dredbats found in Torghast, Tower of the Damned. They were originally only found in the Upper Reaches wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329929,
@@ -6834,7 +6681,7 @@ NS.RegisterNamedMob(157083, {
 -- === END: 157083 ===
 
 -- === ENTRY: 157109 ===
--- generated: 05fac44c34ea
+-- generated: 421c44b87624
 NS.RegisterNamedMob(157109, {
     name = "Vampire Bat",
     subtitle = "Vampire bat",
@@ -6848,7 +6695,6 @@ NS.RegisterNamedMob(157109, {
         { "Status", "Killable" },
     },
     summary = [=[Vampire Bats are vampire bats found in the Upper Reaches wing in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329929,
@@ -6862,7 +6708,7 @@ NS.RegisterNamedMob(157109, {
 -- === END: 157109 ===
 
 -- === ENTRY: 156015 ===
--- generated: 5d384c18fe8d
+-- generated: 41294edf081c
 NS.RegisterNamedMob(156015, {
     name = "Writhing Soulmass",
     subtitle = "Ooze",
@@ -6876,7 +6722,6 @@ NS.RegisterNamedMob(156015, {
         { "Location", "Torghast, Tower of the Damned" },
     },
     summary = [=[Writhing Soulmass is an ooze located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304479,
@@ -6894,7 +6739,7 @@ NS.RegisterNamedMob(156015, {
 -- === END: 156015 ===
 
 -- === ENTRY: 173051 ===
--- generated: d7ecd5efe4bd
+-- generated: 22aca6fc6f1f
 NS.RegisterNamedMob(173051, {
     name = "Suppressor Xelors",
     subtitle = "Maw caster · Mawsworn",
@@ -6910,7 +6755,6 @@ NS.RegisterNamedMob(173051, {
         { "Status", "Killable" },
     },
     summary = [=[Suppressor Xelors is a Maw caster located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304093,
@@ -6943,7 +6787,7 @@ NS.RegisterNamedMob(173051, {
 -- === END: 173051 ===
 
 -- === ENTRY: 170385 ===
--- generated: 66067b819786
+-- generated: ca7bffc1e344
 NS.RegisterNamedMob(170385, {
     name = "Writhing Misery",
     subtitle = "Manifestation",
@@ -6959,7 +6803,6 @@ NS.RegisterNamedMob(170385, {
     summary = [=[
         Writhing Misery is a manifestation located in Coldheart Interstitia in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326050,
@@ -7012,7 +6855,7 @@ NS.RegisterNamedMob(171431, {
 -- === END: 171431 ===
 
 -- === ENTRY: winged_automaton ===
--- generated: 173584d224fa
+-- generated: 206dd3c37e8d
 NS.RegisterNamedMob("winged_automaton", {
     name = "Winged Automaton",
     subtitle = "Centurion",
@@ -7026,7 +6869,6 @@ NS.RegisterNamedMob("winged_automaton", {
         { "Status", "Destroyable" },
     },
     summary = [=[Winged Automatons are centurions located in Coldheart Interstitia of Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 355226,
@@ -7069,7 +6911,7 @@ NS.RegisterNamedMob("winged_automaton", {
 -- === END: winged_automaton ===
 
 -- === ENTRY: 173405 ===
--- generated: 1a1051279978
+-- generated: ba025b1d2d84
 NS.RegisterNamedMob(173405, {
     name = "Deathspeaker Yutla",
     subtitle = "Maw necromancer · Mawsworn",
@@ -7084,7 +6926,6 @@ NS.RegisterNamedMob(173405, {
         { "Status", "Killable" },
     },
     summary = [=[Deathspeaker Yutla is a Maw necromancer located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 304075,
@@ -7118,7 +6959,7 @@ NS.RegisterNamedMob(173405, {
 -- === END: 173405 ===
 
 -- === ENTRY: 153174 ===
--- generated: 736a5d2b39bc
+-- generated: 6230cf419de5
 NS.RegisterNamedMob(153174, {
     name = "Watchers of Death",
     subtitle = "Shade",
@@ -7133,7 +6974,6 @@ NS.RegisterNamedMob(153174, {
         { "Status", "Killable" },
     },
     summary = [=[Watchers of Death are shades located in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330438,
@@ -7176,7 +7016,7 @@ NS.RegisterNamedMob(153174, {
 -- === END: 153174 ===
 
 -- === ENTRY: 169859 ===
--- generated: 466d627d7495
+-- generated: 69be9215949a
 NS.RegisterNamedMob(169859, {
     name = "Observer Zelgar",
     subtitle = "Soul seeker · Mawsworn",
@@ -7192,7 +7032,6 @@ NS.RegisterNamedMob(169859, {
         { "Status", "Killable" },
     },
     summary = [=[Observer Zelgar is a soul seeker located in the Soulforges in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330793,
@@ -7220,7 +7059,7 @@ NS.RegisterNamedMob(169859, {
 -- === END: 169859 ===
 
 -- === ENTRY: 179133 ===
--- generated: 13056d946581
+-- generated: 11be50cdfa83
 NS.RegisterNamedMob(179133, {
     name = "Vil'thras",
     subtitle = "Nathrezim",
@@ -7237,7 +7076,6 @@ NS.RegisterNamedMob(179133, {
     summary = [=[
         Vil'thras is a nathrezim located in Torghast, Tower of the Damned. While he normally appears as a nathrezim, he may sometimes appear as a disguised Mawsworn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 353573,
@@ -7279,7 +7117,7 @@ NS.RegisterNamedMob(179133, {
 -- === END: 179133 ===
 
 -- === ENTRY: 152995 ===
--- generated: 2a4817d5bac0
+-- generated: 2dd34b2420f6
 NS.RegisterNamedMob(152995, {
     name = "Warden of Souls",
     subtitle = "Soul eater · Mawsworn",
@@ -7297,7 +7135,6 @@ NS.RegisterNamedMob(152995, {
     summary = [=[
         The Warden of Souls is a soul eater located in the Coldheart Interstitia in Torghast, Tower of the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 297018,
@@ -7341,7 +7178,7 @@ NS.RegisterNamedMob(152995, {
 -- === END: 152995 ===
 
 -- === ENTRY: 155226 ===
--- generated: 4a618ed3940f
+-- generated: 6e604dbb5b58
 NS.RegisterNamedMob(155226, {
     name = "Verdant Keeper (Torghast)",
     subtitle = "Vorkai",
@@ -7355,7 +7192,6 @@ NS.RegisterNamedMob(155226, {
         { "Status", "Killable" },
     },
     summary = [=[Verdant Keepers are vorkai found in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 278175,
@@ -7383,7 +7219,7 @@ NS.RegisterNamedMob(155226, {
 -- === END: 155226 ===
 
 -- === ENTRY: 153552 ===
--- generated: fb5fbbf3cb8c
+-- generated: 83dac5f5d011
 NS.RegisterNamedMob(153552, {
     name = "Weeping Wraith (Torghast)",
     subtitle = "Spectre",
@@ -7397,7 +7233,6 @@ NS.RegisterNamedMob(153552, {
         { "Status", "Killable" },
     },
     summary = [=[Weeping Wraiths are spectres found in the Mort'regar wing in Torghast, Tower of the Damned.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 329863,
@@ -7411,7 +7246,7 @@ NS.RegisterNamedMob(153552, {
 -- === END: 153552 ===
 
 -- === ENTRY: 173080 ===
--- generated: aafe667db38e
+-- generated: d3f2825d1f70
 NS.RegisterNamedMob(173080, {
     name = "Wandering Death",
     subtitle = "Death elemental",
@@ -7428,7 +7263,6 @@ NS.RegisterNamedMob(173080, {
     summary = [=[
         Wandering Death is a death elemental found in Torghast, Tower of the Damned. It was originally only found in the Mort'regar wing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 330574,

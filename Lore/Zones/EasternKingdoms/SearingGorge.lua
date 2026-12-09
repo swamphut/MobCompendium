@@ -31,7 +31,7 @@ NS.RegisterNamedMob(49496, {
 -- === END: 49496 ===
 
 -- === ENTRY: 8338 ===
--- generated: 55fe36f0a399
+-- generated: a7d702fe52b6
 NS.RegisterNamedMob(8338, {
     name = "Dark Iron Marksman",
     subtitle = "Dark Iron dwarf",
@@ -47,7 +47,6 @@ NS.RegisterNamedMob(8338, {
     summary = [=[
         Dark Iron Marksmen are Dark Iron dwarves found in the Sea of Cinders in the Searing Gorge. Before the Cataclysm, they were found in the Dustfire Valley.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14443,
@@ -85,7 +84,7 @@ NS.RegisterNamedMob(8338, {
 -- === END: 8338 ===
 
 -- === ENTRY: 5839 ===
--- generated: 26d9fcebde22
+-- generated: c8d7f5e647c3
 NS.RegisterNamedMob(5839, {
     name = "Dark Iron Geologist",
     subtitle = "Dark Iron dwarf",
@@ -99,7 +98,6 @@ NS.RegisterNamedMob(5839, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Geologists are Dark Iron dwarves located in Grimesilt Dig Site in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8858,
@@ -130,7 +128,7 @@ NS.RegisterNamedMob(5839, {
 -- === END: 5839 ===
 
 -- === ENTRY: 47533 ===
--- generated: 761cd25bba5d
+-- generated: 62e42270c375
 NS.RegisterNamedMob(47533, {
     name = "Dark Iron Digmaster",
     subtitle = "Dark Iron dwarf",
@@ -144,7 +142,6 @@ NS.RegisterNamedMob(47533, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Digmasters are Dark Iron dwarves located in the Slag Pit in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5115,
@@ -162,7 +159,7 @@ NS.RegisterNamedMob(47533, {
 -- === END: 47533 ===
 
 -- === ENTRY: 8283 ===
--- generated: b605f1d84826
+-- generated: 5f50807a0a4d
 NS.RegisterNamedMob(8283, {
     name = "Slave Master Blackheart",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -179,7 +176,6 @@ NS.RegisterNamedMob(8283, {
     summary = [=[
         Slave Master Blackheart is a rare Dark Iron dwarf found in the Slag Pit in the Searing Gorge. According to the official World of Warcraft Atlas, he is rated as Uncommon rarity with a respawn timer of ~5-8 hours.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -202,7 +198,7 @@ NS.RegisterNamedMob(8283, {
 -- === END: 8283 ===
 
 -- === ENTRY: 47275 ===
--- generated: 8b289350da7c
+-- generated: df2bcf3cfdec
 NS.RegisterNamedMob(47275, {
     name = "Dark Iron Footman",
     subtitle = "Dark Iron dwarf",
@@ -216,7 +212,6 @@ NS.RegisterNamedMob(47275, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Footmen are Dark Iron dwarves located in the Cauldron in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -234,7 +229,7 @@ NS.RegisterNamedMob(47275, {
 -- === END: 47275 ===
 
 -- === ENTRY: 47462 ===
--- generated: 9473edafaa2a
+-- generated: d087fedb399e
 NS.RegisterNamedMob(47462, {
     name = "Archduke Calcinder",
     subtitle = "Flamewaker · Ragnaros, Twilight's Hammer",
@@ -251,7 +246,6 @@ NS.RegisterNamedMob(47462, {
     summary = [=[
         Archduke Calcinder is a flamewaker in the Slag Pit of the Searing Gorge who controls the Dark Iron dwarves in the area. He must be banished using the Consecrated Tripetricine in a Thorium Brotherhood quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11970,
@@ -318,7 +312,7 @@ NS.RegisterNamedMob(47462, {
 -- === END: 47462 ===
 
 -- === ENTRY: 50876 ===
--- generated: 5bd3e2b17c17
+-- generated: a6a31aa3af02
 NS.RegisterNamedMob(50876, {
     name = "Avis",
     subtitle = "Raptor",
@@ -332,7 +326,6 @@ NS.RegisterNamedMob(50876, {
         { "Status", "Killable" },
     },
     summary = [=[Avis is a small, rare raptor located at the Dustfire Valley in Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -374,7 +367,7 @@ NS.RegisterNamedMob(8504, {
 -- === END: 8504 ===
 
 -- === ENTRY: 47460 ===
--- generated: 2112b6d857f0
+-- generated: 520b6390ac45
 NS.RegisterNamedMob(47460, {
     name = "Twilight-Lord Arkkus",
     subtitle = "Night elf · Twilight's Hammer",
@@ -391,7 +384,6 @@ NS.RegisterNamedMob(47460, {
     summary = [=[
         Twilight-Lord Arkkus is a night elf emissary of the Twilight's Hammer found deep within the Slag Pit of Searing Gorge. He is visiting Overseer Maltorius.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18968,
@@ -416,7 +408,7 @@ NS.RegisterNamedMob(47460, {
 -- === END: 47460 ===
 
 -- === ENTRY: 8566 ===
--- generated: 8f7d35101b6c
+-- generated: dec8106cc2bc
 NS.RegisterNamedMob(8566, {
     name = "Dark Iron Lookout",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -431,7 +423,6 @@ NS.RegisterNamedMob(8566, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Lookouts are Dark Iron dwarves located at the Cauldron in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14443,
@@ -465,7 +456,7 @@ NS.RegisterNamedMob(8566, {
 -- === END: 8566 ===
 
 -- === ENTRY: 5844 ===
--- generated: 09c546d0dc01
+-- generated: 83c91f5bc8d0
 NS.RegisterNamedMob(5844, {
     name = "Dark Iron Slaver",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -480,7 +471,6 @@ NS.RegisterNamedMob(5844, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Slavers are Dark Iron dwarves found in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -531,7 +521,7 @@ NS.RegisterNamedMob(50948, {
 -- === END: 50948 ===
 
 -- === ENTRY: 47535 ===
--- generated: 68207433deaf
+-- generated: 7d087fe563d9
 NS.RegisterNamedMob(47535, {
     name = "Dark Blacksmith",
     subtitle = "Dark Iron dwarf",
@@ -545,7 +535,6 @@ NS.RegisterNamedMob(47535, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Blacksmiths are Dark Iron dwarves located in the Slag Pit in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6533,
@@ -564,7 +553,7 @@ NS.RegisterNamedMob(47535, {
 -- === END: 47535 ===
 
 -- === ENTRY: 5840 ===
--- generated: c8a2aa85b90a
+-- generated: 26e2ba000f97
 NS.RegisterNamedMob(5840, {
     name = "Dark Iron Steamsmith",
     subtitle = "Dark Iron dwarf",
@@ -578,7 +567,6 @@ NS.RegisterNamedMob(5840, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Steamsmiths are Dark Iron dwarves found around Pyrox Flats in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11983,
@@ -640,7 +628,7 @@ NS.RegisterNamedMob(5850, {
 -- === END: 5850 ===
 
 -- === ENTRY: 14636 ===
--- generated: e86bc8ae96c3
+-- generated: 6e5d3c50f557
 NS.RegisterNamedMob(14636, {
     name = "Dark Iron Pillamaster",
     subtitle = "Dark Iron dwarf",
@@ -656,7 +644,6 @@ NS.RegisterNamedMob(14636, {
     summary = [=[
         The Dark Iron Pillamaster can be found in the Dark Iron sleeping quarters of the Slag Pit in Searing Gorge. He spawns when a player who has recently stolen 20 Dark Iron Pillows on the quest Kill 'em With Sleep Deprivation leaves the immediate area. Upon killing him Pillamaster's Ornate Pillow will spawn on the ground next to his corpse. Looting it starts the quest Look at the Size of It!.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23417,
@@ -670,7 +657,7 @@ NS.RegisterNamedMob(14636, {
 -- === END: 14636 ===
 
 -- === ENTRY: 47276 ===
--- generated: 53159be5a972
+-- generated: d5a70cc944c0
 NS.RegisterNamedMob(47276, {
     name = "Dark Iron Excavator",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -685,7 +672,6 @@ NS.RegisterNamedMob(47276, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Excavators are Dark Iron dwarves located in the Cauldron in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8858,
@@ -704,7 +690,7 @@ NS.RegisterNamedMob(47276, {
 -- === END: 47276 ===
 
 -- === ENTRY: 47470 ===
--- generated: 4824ed70ecc3
+-- generated: 7da69ff9760e
 NS.RegisterNamedMob(47470, {
     name = "Cauldron Defender",
     subtitle = "Dark Iron dwarf",
@@ -720,7 +706,6 @@ NS.RegisterNamedMob(47470, {
     summary = [=[
         Cauldron Defenders are Dark Iron dwarves located in the Cauldron in the Searing Gorge during Operation: Stir the Cauldron.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6660,
@@ -734,7 +719,7 @@ NS.RegisterNamedMob(47470, {
 -- === END: 47470 ===
 
 -- === ENTRY: 47271 ===
--- generated: dde3d8a953b9
+-- generated: 7c1157f9c41b
 NS.RegisterNamedMob(47271, {
     name = "Dig-Boss Dinwhisker",
     subtitle = "Dark Iron dwarf",
@@ -748,7 +733,6 @@ NS.RegisterNamedMob(47271, {
         { "Status", "Killable" },
     },
     summary = [=[Dig-Boss Dinwhisker is a Dark Iron dwarf dig boss found in Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -781,7 +765,7 @@ NS.RegisterNamedMob(47271, {
 -- === END: 47271 ===
 
 -- === ENTRY: 5854 ===
--- generated: 60d587596225
+-- generated: 79708ba20b75
 NS.RegisterNamedMob(5854, {
     name = "Heavy War Golem",
     subtitle = "Stone golem",
@@ -795,7 +779,6 @@ NS.RegisterNamedMob(5854, {
         { "Status", "Killable" },
     },
     summary = [=[Heavy War Golems are stone golems that patrol Pyrox Flats in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12612,
@@ -844,7 +827,7 @@ NS.RegisterNamedMob(8279, {
 -- === END: 8279 ===
 
 -- === ENTRY: 26214 ===
--- generated: 3dcfddefa972
+-- generated: 31c5fbdac0af
 NS.RegisterNamedMob(26214, {
     name = "Frigid Lieutenant",
     subtitle = "Hydra · Abyssal Maw",
@@ -861,7 +844,6 @@ NS.RegisterNamedMob(26214, {
     summary = [=[
         The Frigid Lieutenant is a hydra located in the Searing Gorge. He can be summoned by touching an Ice Stone as part of the Midsummer Fire Festival.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3131,
@@ -885,7 +867,7 @@ NS.RegisterNamedMob(26214, {
 -- === END: 26214 ===
 
 -- === ENTRY: 47270 ===
--- generated: 3a7c8094287d
+-- generated: 1f083860e252
 NS.RegisterNamedMob(47270, {
     name = "Gravius Grimesilt",
     subtitle = "Dark Iron dwarf · Dark Iron clan, Twilight's Hammer",
@@ -902,7 +884,6 @@ NS.RegisterNamedMob(47270, {
     summary = [=[
         Gravius Grimesilt is a Dark Iron dwarf found at the Grimesilt Dig Site in the Searing Gorge. He is the one in charge of the dig site, working for the Twilight's Hammer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -937,7 +918,7 @@ NS.RegisterNamedMob(47270, {
 -- === END: 47270 ===
 
 -- === ENTRY: 47311 ===
--- generated: bfbb466e7ba1
+-- generated: 90bb33069b7b
 NS.RegisterNamedMob(47311, {
     name = "Minister Finister",
     subtitle = "Goblin",
@@ -953,7 +934,6 @@ NS.RegisterNamedMob(47311, {
     summary = [=[
         Minister Finister is a goblin located at Firewatch Ridge in the Searing Gorge. He is one of the three ministers holding objects used to create an artifact.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10452,
@@ -976,7 +956,7 @@ NS.RegisterNamedMob(47311, {
 -- === END: 47311 ===
 
 -- === ENTRY: 8637 ===
--- generated: bf147755522f
+-- generated: 565789ecff39
 NS.RegisterNamedMob(8637, {
     name = "Dark Iron Watchman",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -991,7 +971,6 @@ NS.RegisterNamedMob(8637, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Watchmen are Dark Iron dwarves found in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11976,
@@ -1013,7 +992,7 @@ NS.RegisterNamedMob(8637, {
 -- === END: 8637 ===
 
 -- === ENTRY: 5856 ===
--- generated: 3be1fd071a92
+-- generated: 6e82ebee54ae
 NS.RegisterNamedMob(5856, {
     name = "Glassweb Spider",
     subtitle = "Crystal spider",
@@ -1029,7 +1008,6 @@ NS.RegisterNamedMob(5856, {
     summary = [=[
         Glassweb Spiders are crystal spiders found in Searing Gorge. They are made of an incredible crystal-like material. Their legs, if not damaged when they're killed, make for wonderful conductors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -1060,7 +1038,7 @@ NS.RegisterNamedMob(5856, {
 -- === END: 5856 ===
 
 -- === ENTRY: 5846 ===
--- generated: 5c378aaca0ae
+-- generated: dbfd64e429f3
 NS.RegisterNamedMob(5846, {
     name = "Dark Iron Taskmaster",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -1075,7 +1053,6 @@ NS.RegisterNamedMob(5846, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Taskmasters are Dark Iron dwarves found in Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -1120,7 +1097,7 @@ NS.RegisterNamedMob(5846, {
 -- === END: 5846 ===
 
 -- === ENTRY: 5858 ===
--- generated: 6a04d88d9349
+-- generated: 0499d75a9c7e
 NS.RegisterNamedMob(5858, {
     name = "Greater Lava Spider",
     subtitle = "Lava spider",
@@ -1134,7 +1111,6 @@ NS.RegisterNamedMob(5858, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Lava Spiders are lava spiders found in Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11985,
@@ -1176,7 +1152,7 @@ NS.RegisterNamedMob(5855, {
 -- === END: 5855 ===
 
 -- === ENTRY: 9318 ===
--- generated: feffa8d068c4
+-- generated: 5881eda1ae3b
 NS.RegisterNamedMob(9318, {
     name = "Incendosaur",
     subtitle = "Diemetradon",
@@ -1194,7 +1170,6 @@ NS.RegisterNamedMob(9318, {
 
         The incendosaurs are a species of large crimson reptiles that reside deep underground in the Slag Pit in Searing Gorge. They used to inhabit the lowest reaches of the Slag Pit, but now roam the rocky reaches around Iron Summit. Their scales were previously highly sought after by the Thorium Brotherhood as a constituent in creating Fiery Flux.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9573,
@@ -1216,7 +1191,7 @@ NS.RegisterNamedMob(9318, {
 -- === END: 9318 ===
 
 -- === ENTRY: 14621 ===
--- generated: 8eee11c519dd
+-- generated: d442dc0f3ce0
 NS.RegisterNamedMob(14621, {
     name = "Overseer Maltorius",
     subtitle = "Dark Iron dwarf",
@@ -1232,7 +1207,6 @@ NS.RegisterNamedMob(14621, {
     summary = [=[
         Overseer Maltorius is a Dark Iron dwarf found deep in the Slag Pit of Searing Gorge. He is Dig-Boss Dinwhisker's boss and he himself answers to Archduke Calcinder. He has been seen communicating with Twilight-Lord Arkkus, a Twilight's Hammer emissary recently. It's unknown if he has joined them or is preparing to.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13323,
@@ -1297,7 +1271,7 @@ NS.RegisterNamedMob("molten_hatchling", {
 -- === END: molten_hatchling ===
 
 -- === ENTRY: 47553 ===
--- generated: 9f7df2de57f3
+-- generated: 9119ca37d5e2
 NS.RegisterNamedMob(47553, {
     name = "Rasha'krak",
     subtitle = "Bound fire elemental",
@@ -1313,7 +1287,6 @@ NS.RegisterNamedMob(47553, {
     summary = [=[
         Rasha'krak is a fire elemental found in the north western part of the Cauldron in the Searing Gorge. He is one of Archduke Calcinder's minions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10733,
@@ -1341,7 +1314,7 @@ NS.RegisterNamedMob(47553, {
 -- === END: 47553 ===
 
 -- === ENTRY: 47310 ===
--- generated: 04c70a136ae4
+-- generated: 2ccc1233ab78
 NS.RegisterNamedMob(47310, {
     name = "Minister Letherio",
     subtitle = "Blood elf",
@@ -1357,7 +1330,6 @@ NS.RegisterNamedMob(47310, {
     summary = [=[
         Minister Letherio is a blood elf located at Firewatch Ridge inside a cave in the Searing Gorge. He is one of the three ministers holding objects used to create an artifact.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18266,
@@ -1389,7 +1361,7 @@ NS.RegisterNamedMob(47310, {
 -- === END: 47310 ===
 
 -- === ENTRY: 8282 ===
--- generated: 09f0da217351
+-- generated: 1793374641dc
 NS.RegisterNamedMob(8282, {
     name = "Highlord Mastrogonde",
     subtitle = "Human · Twilight's Hammer",
@@ -1404,7 +1376,6 @@ NS.RegisterNamedMob(8282, {
         { "Status", "Killable" },
     },
     summary = [=[Highlord Mastrogonde is a rare human found in Firewatch Ridge in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13323,
@@ -1461,7 +1432,7 @@ NS.RegisterNamedMob(50946, {
 -- === END: 50946 ===
 
 -- === ENTRY: 5852 ===
--- generated: ea45a37352bf
+-- generated: 5ccead937d69
 NS.RegisterNamedMob(5852, {
     name = "Inferno Elemental",
     subtitle = "Unbound fire elemental",
@@ -1475,7 +1446,6 @@ NS.RegisterNamedMob(5852, {
         { "Status", "Killable" },
     },
     summary = [=[Inferno Elementals are unbound fire elementals found in Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10733,
@@ -1493,7 +1463,7 @@ NS.RegisterNamedMob(5852, {
 -- === END: 5852 ===
 
 -- === ENTRY: 5833 ===
--- generated: b50fbe6df181
+-- generated: d46e7a8f5fc0
 NS.RegisterNamedMob(5833, {
     name = "Margol the Rager",
     subtitle = "Thunder lizard",
@@ -1511,7 +1481,6 @@ NS.RegisterNamedMob(5833, {
 
         Mountaineer Pebblebitty's axe head is stuck in Margol's horn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15549,
@@ -1538,7 +1507,7 @@ NS.RegisterNamedMob(5833, {
 -- === END: 5833 ===
 
 -- === ENTRY: 8391 ===
--- generated: 172b089bc573
+-- generated: 687ab1b9cf7a
 NS.RegisterNamedMob(8391, {
     name = "Lathoric the Black",
     subtitle = "Dwarf",
@@ -1554,7 +1523,6 @@ NS.RegisterNamedMob(8391, {
     summary = [=[
         Lathoric the Black is a dwarf found deep within the Slag Pit in Searing Gorge. Lathoric is actually Dorius Stonetender, and has set up the player by faking his assassination. He betrayed his brother Curator Thorius by enslaving archaeologists sent to Searing Gorge from Ironforge, and the forcing them to work on the golem Obsidion. He had been corrupted by the Old Gods/Ragnaros, if that can explain his behavior.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32063,
@@ -1596,7 +1564,7 @@ NS.RegisterNamedMob(8391, {
 -- === END: 8391 ===
 
 -- === ENTRY: 47309 ===
--- generated: 479a2643af02
+-- generated: cae5d185212b
 NS.RegisterNamedMob(47309, {
     name = "Minister Kiyuubi",
     subtitle = "Broken",
@@ -1612,7 +1580,6 @@ NS.RegisterNamedMob(47309, {
     summary = [=[
         Minister Kiyuubi is a Broken located at Firewatch Ridge inside a cave in the Searing Gorge. He is one of the three ministers holding objects used to create an artifact.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79850,
@@ -1649,7 +1616,7 @@ NS.RegisterNamedMob(47309, {
 -- === END: 47309 ===
 
 -- === ENTRY: 8400 ===
--- generated: 9138a3302a7e
+-- generated: fa7cb9b7dbd6
 NS.RegisterNamedMob(8400, {
     name = "Obsidion",
     subtitle = "Golem",
@@ -1663,7 +1630,6 @@ NS.RegisterNamedMob(8400, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidion is a golem found along with Lathoric the Black deep in the Slag Pit in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84165,
@@ -1687,7 +1653,7 @@ NS.RegisterNamedMob(8400, {
 -- === END: 8400 ===
 
 -- === ENTRY: 8277 ===
--- generated: 5cf3fce56f04
+-- generated: 29e2817bc136
 NS.RegisterNamedMob(8277, {
     name = "Rekk'tilac",
     subtitle = "Lava spider",
@@ -1701,7 +1667,6 @@ NS.RegisterNamedMob(8277, {
         { "Status", "Killable" },
     },
     summary = [=[Rekk'tilac is a rare lava spider found in Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -1719,7 +1684,7 @@ NS.RegisterNamedMob(8277, {
 -- === END: 8277 ===
 
 -- === ENTRY: 5860 ===
--- generated: b2b63eaaad01
+-- generated: bfb7acfad221
 NS.RegisterNamedMob(5860, {
     name = "Twilight Dark Shaman",
     subtitle = "Twilight's Hammer",
@@ -1734,7 +1699,6 @@ NS.RegisterNamedMob(5860, {
     summary = [=[
         Twilight Dark Shaman are jungle trolls, tauren, and orcs located at Firewatch Ridge in Searing Gorge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11986,
@@ -1793,7 +1757,7 @@ NS.RegisterNamedMob(50846, {
 -- === END: 50846 ===
 
 -- === ENTRY: 47463 ===
--- generated: 31870ab6ffbf
+-- generated: c77cf4cf630a
 NS.RegisterNamedMob(47463, {
     name = "Searing Flamewraith",
     subtitle = "Unbound fire elemental",
@@ -1809,7 +1773,6 @@ NS.RegisterNamedMob(47463, {
     summary = [=[
         Searing Flamewraiths are unbound fire elementals located in the Searing Gorge. They are minions of Archduke Calcinder.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10733,
@@ -1831,7 +1794,7 @@ NS.RegisterNamedMob(47463, {
 -- === END: 47463 ===
 
 -- === ENTRY: 8281 ===
--- generated: 96000e40f0a6
+-- generated: 1f71ca438d85
 NS.RegisterNamedMob(8281, {
     name = "Scald",
     subtitle = "Fire elemental",
@@ -1844,7 +1807,6 @@ NS.RegisterNamedMob(8281, {
         { "Location", "Cauldron, Searing Gorge" },
     },
     summary = [=[Scald is a rare mob fire elemental found in the western part of Cauldron in Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11962,
@@ -1885,7 +1847,7 @@ NS.RegisterNamedMob(51048, {
 -- === END: 51048 ===
 
 -- === ENTRY: 8278 ===
--- generated: 9a404ecc44d7
+-- generated: bd447dbf6ad7
 NS.RegisterNamedMob(8278, {
     name = "Smoldar",
     subtitle = "Lava elemental",
@@ -1899,7 +1861,6 @@ NS.RegisterNamedMob(8278, {
         { "Status", "Killable" },
     },
     summary = [=[Smoldar is a rare lava elemental found in the Slag Pit cavern of Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5213,
@@ -1919,7 +1880,7 @@ NS.RegisterNamedMob(8278, {
 -- === END: 8278 ===
 
 -- === ENTRY: 8419 ===
--- generated: 981e45e3faa9
+-- generated: 633b0d1d1966
 NS.RegisterNamedMob(8419, {
     name = "Twilight Idolater",
     subtitle = "Human · Twilight's Hammer",
@@ -1934,7 +1895,6 @@ NS.RegisterNamedMob(8419, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Idolaters are humans located at Firewatch Ridge in Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9053,
@@ -1966,7 +1926,7 @@ NS.RegisterNamedMob(8419, {
 -- === END: 8419 ===
 
 -- === ENTRY: 5853 ===
--- generated: 7b8844dfaf9a
+-- generated: fabeb640bb65
 NS.RegisterNamedMob(5853, {
     name = "Tempered War Golem",
     subtitle = "Stone golem",
@@ -1979,7 +1939,6 @@ NS.RegisterNamedMob(5853, {
         { "Location", "Searing Gorge" },
     },
     summary = [=[Heavy War Golems are stone golems that patrol the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84165,
@@ -1999,7 +1958,7 @@ NS.RegisterNamedMob(5853, {
 -- === END: 5853 ===
 
 -- === ENTRY: 8280 ===
--- generated: 3b531238755f
+-- generated: f0b169063242
 NS.RegisterNamedMob(8280, {
     name = "Shleipnarr",
     subtitle = "Felsteed",
@@ -2013,7 +1972,6 @@ NS.RegisterNamedMob(8280, {
         { "Status", "Killable" },
     },
     summary = [=[Shleipnarr is a rare felsteed found in the eastern part of the Cauldron in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13321,
@@ -2078,7 +2036,7 @@ NS.RegisterNamedMob(51010, {
 -- === END: 51010 ===
 
 -- === ENTRY: 5857 ===
--- generated: 880e0b380e7e
+-- generated: e5617f9206b2
 NS.RegisterNamedMob(5857, {
     name = "Searing Lava Spider",
     subtitle = "Lava spider",
@@ -2092,7 +2050,6 @@ NS.RegisterNamedMob(5857, {
         { "Status", "Killable" },
     },
     summary = [=[Searing Lava Spider are lava spiders found in Pyrox Flats in the Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11962,
@@ -2110,7 +2067,7 @@ NS.RegisterNamedMob(5857, {
 -- === END: 5857 ===
 
 -- === ENTRY: 5861 ===
--- generated: 45199f0321e0
+-- generated: 3bd66863a98b
 NS.RegisterNamedMob(5861, {
     name = "Twilight Fire Guard",
     subtitle = "Twilight's Hammer",
@@ -2123,7 +2080,6 @@ NS.RegisterNamedMob(5861, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Fire Guards are night elves, humans, Forsaken, and dwarves found in Searing Gorge.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18968,

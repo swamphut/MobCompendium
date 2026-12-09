@@ -29,7 +29,7 @@ NS.RegisterNamedMob(100394, {
 -- === END: 100394 ===
 
 -- === ENTRY: 104423 ===
--- generated: db6333ed83eb
+-- generated: 476edb41cb8a
 NS.RegisterNamedMob(104423, {
     name = "Eredar Battle-Mage",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -47,7 +47,6 @@ NS.RegisterNamedMob(104423, {
     summary = [=[
         Eredar Battle-Mages are eredar that appeared at Legion Invasion locations. They also appear on Niskara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -95,7 +94,7 @@ NS.RegisterNamedMob(112461, {
 -- === END: 112461 ===
 
 -- === ENTRY: felsoul_magus ===
--- generated: 52e6aacf7812
+-- generated: 5a3cbf87e9ce
 NS.RegisterNamedMob("felsoul_magus", {
     name = "Felsoul Magus",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -114,7 +113,6 @@ NS.RegisterNamedMob("felsoul_magus", {
 
         They also appear in Suramar, Niskara, and Stormheim.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -150,7 +148,7 @@ NS.RegisterNamedMob("felsoul_magus", {
 -- === END: felsoul_magus ===
 
 -- === ENTRY: 110972 ===
--- generated: fdc639084aa1
+-- generated: f7b74786cfc4
 NS.RegisterNamedMob(110972, {
     name = "Brood Queen Aramis",
     subtitle = "Aranasi · Burning Legion",
@@ -165,7 +163,6 @@ NS.RegisterNamedMob(110972, {
         { "Status", "Killable" },
     },
     summary = [=[Brood Queen Aramis is an aranasi located on Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223843,
@@ -191,7 +188,7 @@ NS.RegisterNamedMob(110972, {
 -- === END: 110972 ===
 
 -- === ENTRY: 110996 ===
--- generated: def4682338bc
+-- generated: eca36d91c1c9
 NS.RegisterNamedMob(110996, {
     name = "Daughter of Mo'ena",
     subtitle = "Imp mother · Burning Legion",
@@ -206,7 +203,6 @@ NS.RegisterNamedMob(110996, {
         { "Status", "Killable" },
     },
     summary = [=[Daughters of Mo'ena are imp mothers located in Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223567,
@@ -225,7 +221,7 @@ NS.RegisterNamedMob(110996, {
 -- === END: 110996 ===
 
 -- === ENTRY: 109399 ===
--- generated: 34d8bd4b9f0e
+-- generated: 0d73822e272e
 NS.RegisterNamedMob(109399, {
     name = "Felsoul Jailer (Niskara)",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -239,7 +235,6 @@ NS.RegisterNamedMob(109399, {
         { "Location", "Niskara" },
     },
     summary = [=[Felsoul Jailers are jailers located in Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200502,
@@ -260,7 +255,7 @@ NS.RegisterNamedMob(109399, {
 -- === END: 109399 ===
 
 -- === ENTRY: 105803 ===
--- generated: 78cf61bb3d09
+-- generated: b96b406cd574
 NS.RegisterNamedMob(105803, {
     name = "Felscale Jailer",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -275,7 +270,6 @@ NS.RegisterNamedMob(105803, {
         { "Status", "Killable" },
     },
     summary = [=[Felscale Jailers are jailers located in western Niskara and in Felscale Cavern in Stormheim.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182217,
@@ -289,7 +283,7 @@ NS.RegisterNamedMob(105803, {
 -- === END: 105803 ===
 
 -- === ENTRY: 106318 ===
--- generated: e895c3fe3306
+-- generated: cd91d8162cce
 NS.RegisterNamedMob(106318, {
     name = "Lady Calindris",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -309,7 +303,6 @@ NS.RegisterNamedMob(106318, {
 
         During the Legion's third invasion of Azeroth, Calindris is confronted and slain on Niskara by a holy priest seeking to claim the staff.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211383,
@@ -379,7 +372,7 @@ NS.RegisterNamedMob(106318, {
 -- === END: 106318 ===
 
 -- === ENTRY: 102244 ===
--- generated: 36cb10a16fb0
+-- generated: 31a64f5cc769
 NS.RegisterNamedMob(102244, {
     name = "Felguard Sentry (Niskara)",
     subtitle = "Felguard · Burning Legion",
@@ -395,7 +388,6 @@ NS.RegisterNamedMob(102244, {
         { "Status", "Killable" },
     },
     summary = [=[Felguard Sentries are felguard located throughout Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209612,
@@ -438,7 +430,7 @@ NS.RegisterNamedMob(102244, {
 -- === END: 102244 ===
 
 -- === ENTRY: 109418 ===
--- generated: 665b42ec3872
+-- generated: b8e190ecdd22
 NS.RegisterNamedMob(109418, {
     name = "Carnivore",
     subtitle = "Felstalker · Burning Legion",
@@ -458,7 +450,6 @@ NS.RegisterNamedMob(109418, {
 
         He later appeared on Niskara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217138,
@@ -501,7 +492,7 @@ NS.RegisterNamedMob("anchoring_crystal", {
 -- === END: anchoring_crystal ===
 
 -- === ENTRY: 109445 ===
--- generated: a404c2b598d4
+-- generated: 600a6e9d3b06
 NS.RegisterNamedMob(109445, {
     name = "Fel Annihilator (Niskara)",
     subtitle = "Fel lord · Burning Legion",
@@ -516,7 +507,6 @@ NS.RegisterNamedMob(109445, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Annihilators are fel lords located in Niskara during The Fate of Hodir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187341,
@@ -530,7 +520,7 @@ NS.RegisterNamedMob(109445, {
 -- === END: 109445 ===
 
 -- === ENTRY: 101514 ===
--- generated: 2af107838e60
+-- generated: e7ae4ae401dd
 NS.RegisterNamedMob(101514, {
     name = "Eredar Portal-Lord",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -546,7 +536,6 @@ NS.RegisterNamedMob(101514, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Portal-Lords are man'ari eredar found in Niskara during Rescue Mission.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -565,7 +554,7 @@ NS.RegisterNamedMob(101514, {
 -- === END: 101514 ===
 
 -- === ENTRY: 101752 ===
--- generated: bf0bc2fd5a7d
+-- generated: f1a20babcd7e
 NS.RegisterNamedMob(101752, {
     name = "Felblade Defender",
     subtitle = "Felguard · Burning Legion",
@@ -580,7 +569,6 @@ NS.RegisterNamedMob(101752, {
         { "Status", "Killable" },
     },
     summary = [=[Felblade Defenders are felguard found in Niskara during Rescue Mission.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206355,
@@ -594,7 +582,7 @@ NS.RegisterNamedMob(101752, {
 -- === END: 101752 ===
 
 -- === ENTRY: 100748 ===
--- generated: f1064e13356b
+-- generated: 435b4ccdf251
 NS.RegisterNamedMob(100748, {
     name = "Felmaw Devourer",
     subtitle = "Felstalker · Burning Legion",
@@ -609,7 +597,6 @@ NS.RegisterNamedMob(100748, {
         { "Status", "Killable" },
     },
     summary = [=[Felmaw Devourers are felstalkers found in Niskara during Rescue Mission.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201681,
@@ -628,7 +615,7 @@ NS.RegisterNamedMob(100748, {
 -- === END: 100748 ===
 
 -- === ENTRY: 106145 ===
--- generated: 597c64b30776
+-- generated: e7a1fa762c67
 NS.RegisterNamedMob(106145, {
     name = "Felflame Trickster (Niskara)",
     subtitle = "Imp · Burning Legion",
@@ -644,7 +631,6 @@ NS.RegisterNamedMob(106145, {
         { "Status", "Killable" },
     },
     summary = [=[Felflame Tricksters are imps found in southeastern Niskara during Return of the Light.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182172,
@@ -658,7 +644,7 @@ NS.RegisterNamedMob(106145, {
 -- === END: 106145 ===
 
 -- === ENTRY: 109431 ===
--- generated: 59e19e0009ec
+-- generated: 9c05bd6ea973
 NS.RegisterNamedMob(109431, {
     name = "Eredar Warlock",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -673,7 +659,6 @@ NS.RegisterNamedMob(109431, {
         { "Status", "Killable" },
     },
     summary = [=[Eredar Warlocks are man'ari eredar found riding felbats in Niskara during The Fate of Hodir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180395,
@@ -713,7 +698,7 @@ NS.RegisterNamedMob(109176, {
 -- === END: 109176 ===
 
 -- === ENTRY: 110970 ===
--- generated: 8f6452de4833
+-- generated: f669e6721da0
 NS.RegisterNamedMob(110970, {
     name = "Mo'ena",
     subtitle = "Imp mother · Burning Legion",
@@ -728,7 +713,6 @@ NS.RegisterNamedMob(110970, {
         { "Status", "Killable" },
     },
     summary = [=[Mo'ena is an imp mother located in northern Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223567,
@@ -752,7 +736,7 @@ NS.RegisterNamedMob(110970, {
 -- === END: 110970 ===
 
 -- === ENTRY: 101778 ===
--- generated: 56cd842effc3
+-- generated: e7731382cd91
 NS.RegisterNamedMob(101778, {
     name = "Gorelix the Fleshripper",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -771,7 +755,6 @@ NS.RegisterNamedMob(101778, {
 
         During the events of Legion, Gorelix is confronted and slain on Niskara by a blood death knight seeking to claim the axe for themselves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203956,
@@ -837,7 +820,7 @@ NS.RegisterNamedMob(101778, {
 -- === END: 101778 ===
 
 -- === ENTRY: 102362 ===
--- generated: 666eb0882cc8
+-- generated: df7de5c9f20c
 NS.RegisterNamedMob(102362, {
     name = "Niskaran Jailer",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -852,7 +835,6 @@ NS.RegisterNamedMob(102362, {
         { "Status", "Killable" },
     },
     summary = [=[Niskaran Jailers are jailers located in western Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182217,
@@ -878,7 +860,7 @@ NS.RegisterNamedMob(102362, {
 -- === END: 102362 ===
 
 -- === ENTRY: 102245 ===
--- generated: 2d00b76947e5
+-- generated: c3a0d95488ee
 NS.RegisterNamedMob(102245, {
     name = "Niskaran Alchemist",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -893,7 +875,6 @@ NS.RegisterNamedMob(102245, {
         { "Status", "Killable" },
     },
     summary = [=[Niskaran Alchemists are wyrmtongues located in central Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206831,
@@ -924,7 +905,7 @@ NS.RegisterNamedMob(102245, {
 -- === END: 102245 ===
 
 -- === ENTRY: 106107 ===
--- generated: bca93f83822c
+-- generated: 716f036db920
 NS.RegisterNamedMob(106107, {
     name = "Captain Naranoth",
     subtitle = "Doomguard · Burning Legion",
@@ -941,7 +922,6 @@ NS.RegisterNamedMob(106107, {
     summary = [=[
         Captain Naranoth is a doomguard captain of the Burning Legion who oversees the prison cells aboard a Legion ship on Niskara. When Lady Calindris notices the presence of three intruders in the complex — a holy priest, Vindicator Boros and Jace Darkweaver — she sends Naranoth to stop them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211208,
@@ -995,7 +975,7 @@ NS.RegisterNamedMob(109433, {
 -- === END: 109433 ===
 
 -- === ENTRY: 101763 ===
--- generated: 01271d0cafe0
+-- generated: 0ee923ea9963
 NS.RegisterNamedMob(101763, {
     name = "Felsoul Swarmer",
     subtitle = "Felbat · Burning Legion",
@@ -1011,7 +991,6 @@ NS.RegisterNamedMob(101763, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Swarmers are felbats found on Niskara and at Felsoul Hold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 166347,
@@ -1030,7 +1009,7 @@ NS.RegisterNamedMob(101763, {
 -- === END: 101763 ===
 
 -- === ENTRY: 104566 ===
--- generated: 10d6aaf62361
+-- generated: 5b7a4bcf38eb
 NS.RegisterNamedMob(104566, {
     name = "Fiery Gaze of Zalinor",
     subtitle = "Guardian eye · Burning Legion",
@@ -1047,7 +1026,6 @@ NS.RegisterNamedMob(104566, {
     summary = [=[
         Fiery Gazes of Zalinor are guardian eyes located in central Niskara. They belong to Inquisitior Zalinor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218609,
@@ -1061,7 +1039,7 @@ NS.RegisterNamedMob(104566, {
 -- === END: 104566 ===
 
 -- === ENTRY: 102549 ===
--- generated: ae3f3be5b51f
+-- generated: c03d5daf04d3
 NS.RegisterNamedMob(102549, {
     name = "Niskaran Doombringer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1077,7 +1055,6 @@ NS.RegisterNamedMob(102549, {
         { "Status", "Killable" },
     },
     summary = [=[Niskaran Doombringers are eredar located throughout Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183345,
@@ -1096,7 +1073,7 @@ NS.RegisterNamedMob(102549, {
 -- === END: 102549 ===
 
 -- === ENTRY: 104374 ===
--- generated: d3fe2cead684
+-- generated: 3ce4fce2f9be
 NS.RegisterNamedMob(104374, {
     name = "Fiery Gaze of Qormaladon",
     subtitle = "Guardian eye · Burning Legion",
@@ -1113,7 +1090,6 @@ NS.RegisterNamedMob(104374, {
     summary = [=[
         Fiery Gazes of Qormaladon are guardian eyes located in Niskara. They belong to High Inquisitor Qormaladon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Explosion",
@@ -1126,7 +1102,7 @@ NS.RegisterNamedMob(104374, {
 -- === END: 104374 ===
 
 -- === ENTRY: 102861 ===
--- generated: b81dcf90df0b
+-- generated: 78bb09878b20
 NS.RegisterNamedMob(102861, {
     name = "Niskaran Houndmaster",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -1141,7 +1117,6 @@ NS.RegisterNamedMob(102861, {
         { "Status", "Killable" },
     },
     summary = [=[Niskaran Houndmasters are man'ari eredar located in central Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206727,
@@ -1162,7 +1137,7 @@ NS.RegisterNamedMob(102861, {
 -- === END: 102861 ===
 
 -- === ENTRY: 109420 ===
--- generated: 44050113f788
+-- generated: d7d435d20b51
 NS.RegisterNamedMob(109420, {
     name = "Overseer's Eye",
     subtitle = "Guardian eye · Burning Legion",
@@ -1177,7 +1152,6 @@ NS.RegisterNamedMob(109420, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer's Eyes are guardian eyes located in Niskara. They belong to the Overseer.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Gaze",
@@ -1190,7 +1164,7 @@ NS.RegisterNamedMob(109420, {
 -- === END: 109420 ===
 
 -- === ENTRY: 109419 ===
--- generated: a1c13dbcee9a
+-- generated: 240bc7e8cd9d
 NS.RegisterNamedMob(109419, {
     name = "The Overseer",
     subtitle = "Inquisitor · Burning Legion",
@@ -1210,7 +1184,6 @@ NS.RegisterNamedMob(109419, {
 
         He later reappeared on Niskara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203373,
@@ -1240,7 +1213,7 @@ NS.RegisterNamedMob(109419, {
 -- === END: 109419 ===
 
 -- === ENTRY: 104373 ===
--- generated: 21f421dd52cc
+-- generated: 8e3bde551f2f
 NS.RegisterNamedMob(104373, {
     name = "Icy Gaze of Qormaladon",
     subtitle = "Guardian eye · Burning Legion",
@@ -1257,7 +1230,6 @@ NS.RegisterNamedMob(104373, {
     summary = [=[
         Icy Gazes of Qormaladon are guardian eyes located in Niskara. They belong to High Inquisitor Qormaladon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Icy Gaze",
@@ -1270,7 +1242,7 @@ NS.RegisterNamedMob(104373, {
 -- === END: 104373 ===
 
 -- === ENTRY: 109706 ===
--- generated: 515746a01c35
+-- generated: 3fb7df46e3d6
 NS.RegisterNamedMob(109706, {
     name = "Hateful Corruptor",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -1285,7 +1257,6 @@ NS.RegisterNamedMob(109706, {
         { "Status", "Killable" },
     },
     summary = [=[Hateful Corruptors are jailers located in Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadow Manacles",
@@ -1304,7 +1275,7 @@ NS.RegisterNamedMob(109706, {
 -- === END: 109706 ===
 
 -- === ENTRY: 106147 ===
--- generated: 18d62ecf84e7
+-- generated: 679b2ba7c27a
 NS.RegisterNamedMob(106147, {
     name = "Felstalker Broodling (Niskara)",
     subtitle = "Felstalker · Burning Legion",
@@ -1319,7 +1290,6 @@ NS.RegisterNamedMob(106147, {
         { "Status", "Killable" },
     },
     summary = [=[Felstalker Broodlings are felstalkers located in western Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217975,
@@ -1333,7 +1303,7 @@ NS.RegisterNamedMob(106147, {
 -- === END: 106147 ===
 
 -- === ENTRY: 106606 ===
--- generated: ec0fbd24cdca
+-- generated: da5b3cda5843
 NS.RegisterNamedMob(106606, {
     name = "Image of Calindris",
     subtitle = "Projection · Burning Legion",
@@ -1350,7 +1320,6 @@ NS.RegisterNamedMob(106606, {
     summary = [=[
         Images of Calindris are projections summoned by Lady Calindris in Niskara during Return of the Light.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209359,
@@ -1369,7 +1338,7 @@ NS.RegisterNamedMob(106606, {
 -- === END: 106606 ===
 
 -- === ENTRY: 100836 ===
--- generated: 29f4e7520f33
+-- generated: 254571c3ff43
 NS.RegisterNamedMob(100836, {
     name = "Herald Xarbizuld",
     subtitle = "Doomguard",
@@ -1383,7 +1352,6 @@ NS.RegisterNamedMob(100836, {
         { "Status", "Killable" },
     },
     summary = [=[Herald Xarbizuld is a doomguard located on Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dread Blades",
@@ -1403,7 +1371,7 @@ NS.RegisterNamedMob(100836, {
 -- === END: 100836 ===
 
 -- === ENTRY: 101269 ===
--- generated: df68948c3036
+-- generated: 64fd9da6d2c4
 NS.RegisterNamedMob(101269, {
     name = "High Inquisitor Qormaladon",
     subtitle = "Inquisitor · Burning Legion",
@@ -1418,7 +1386,6 @@ NS.RegisterNamedMob(101269, {
         { "Status", "Killable" },
     },
     summary = [=[High Inquisitor Qormaladon is a Inquisitor located on Niskara. He has icy and fiery guardian eyes.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205660,
@@ -1434,7 +1401,7 @@ NS.RegisterNamedMob(101269, {
 -- === END: 101269 ===
 
 -- === ENTRY: soulchaser ===
--- generated: 37e77eece050
+-- generated: 714e0204698d
 NS.RegisterNamedMob("soulchaser", {
     name = "Soulchaser",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -1453,7 +1420,6 @@ NS.RegisterNamedMob("soulchaser", {
 
         He later appeared on Niskara.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182217,
@@ -1494,7 +1460,7 @@ NS.RegisterNamedMob(100749, {
 -- === END: 100749 ===
 
 -- === ENTRY: 110992 ===
--- generated: d09589603602
+-- generated: 8fc6caff0b82
 NS.RegisterNamedMob(110992, {
     name = "Rathak",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -1509,7 +1475,6 @@ NS.RegisterNamedMob(110992, {
         { "Status", "Killable" },
     },
     summary = [=[Rathak is a jailer located in central Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182217,
@@ -1535,7 +1500,7 @@ NS.RegisterNamedMob(110992, {
 -- === END: 110992 ===
 
 -- === ENTRY: 109402 ===
--- generated: fb9414e8a262
+-- generated: fcf6b7a73407
 NS.RegisterNamedMob(109402, {
     name = "Soulrage Inquisitor",
     subtitle = "Inquisitor · Burning Legion",
@@ -1550,7 +1515,6 @@ NS.RegisterNamedMob(109402, {
         { "Status", "Killable" },
     },
     summary = [=[Soulrage Inquisitors are inquisitors located in Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205660,
@@ -1573,7 +1537,7 @@ NS.RegisterNamedMob(109402, {
 -- === END: 109402 ===
 
 -- === ENTRY: 102304 ===
--- generated: 8727546fed99
+-- generated: 737f9e216280
 NS.RegisterNamedMob(102304, {
     name = "Inquisitior Zalinor",
     subtitle = "Inquisitor · Burning Legion",
@@ -1590,7 +1554,6 @@ NS.RegisterNamedMob(102304, {
     summary = [=[
         Inquisitior Zalinor is an inquisitor found next to a lava pool on Niskara. He holds the keystone that unlocks the shackles of Dagnar Stonebrow or Minerva Ravensorrow during The Dead and the Damned.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203373,
@@ -1621,7 +1584,7 @@ NS.RegisterNamedMob(102304, {
 -- === END: 102304 ===
 
 -- === ENTRY: 102241 ===
--- generated: 0aec55b70766
+-- generated: 41a38e058c37
 NS.RegisterNamedMob(102241, {
     name = "Voracious Felmaw",
     subtitle = "Felstalker · Burning Legion",
@@ -1637,7 +1600,6 @@ NS.RegisterNamedMob(102241, {
         { "Status", "Killable" },
     },
     summary = [=[Voracious Felmaws are felstalkers located in central Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201681,
@@ -1660,7 +1622,7 @@ NS.RegisterNamedMob(102241, {
 -- === END: 102241 ===
 
 -- === ENTRY: 109401 ===
--- generated: 5dd2d524c12f
+-- generated: 9195b3362dbd
 NS.RegisterNamedMob(109401, {
     name = "Soulrage Eye",
     subtitle = "Guardian eye · Burning Legion",
@@ -1676,7 +1638,6 @@ NS.RegisterNamedMob(109401, {
         { "Status", "Killable" },
     },
     summary = [=[Soulrage Eyes are guardian eyes located in Niskara.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213198,
@@ -1690,7 +1651,7 @@ NS.RegisterNamedMob(109401, {
 -- === END: 109401 ===
 
 -- === ENTRY: 106201 ===
--- generated: be0400304834
+-- generated: e972ce746868
 NS.RegisterNamedMob(106201, {
     name = "Commander Xovoth",
     subtitle = "Wrathguard · Burning Legion",
@@ -1707,7 +1668,6 @@ NS.RegisterNamedMob(106201, {
     summary = [=[
         Commander Xovoth is a wrathguard found in the northwestern part of the lower level of a Burning Legion ship on Niskara. He is locked in combat with Jace Darkweaver, who is soon joined by Vindicator Boros and a priest adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204087,

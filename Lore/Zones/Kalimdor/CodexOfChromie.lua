@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 226757 ===
--- generated: 021d9a7fae9c
+-- generated: 3488bd913acd
 NS.RegisterNamedMob(226757, {
     name = "Anubisath Conqueror (Codex of Chromie)",
     subtitle = "Anubisath",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(226757, {
         { "Status", "Killable" },
     },
     summary = [=[Anubisath Conquerors are anubisaths located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465881,
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(226757, {
 -- === END: 226757 ===
 
 -- === ENTRY: 230680 ===
--- generated: b7813f1e0761
+-- generated: f39ca5e218e8
 NS.RegisterNamedMob(230680, {
     name = "Brackenhide Blackfeather",
     subtitle = "Gnoll · Brackenhide",
@@ -47,7 +46,6 @@ NS.RegisterNamedMob(230680, {
         { "Status", "Killable" },
     },
     summary = [=[Brackenhide Blackfeathers are gnolls located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465615,
@@ -71,7 +69,7 @@ NS.RegisterNamedMob(230680, {
 -- === END: 230680 ===
 
 -- === ENTRY: 230686 ===
--- generated: 99aa00d3de1e
+-- generated: 95caa86d3d79
 NS.RegisterNamedMob(230686, {
     name = "Brackenhide Carrion Caller",
     subtitle = "Gnoll · Brackenhide",
@@ -86,7 +84,6 @@ NS.RegisterNamedMob(230686, {
         { "Status", "Killable" },
     },
     summary = [=[Brackenhide Carrion Callers are gnolls located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 378835,
@@ -102,7 +99,7 @@ NS.RegisterNamedMob(230686, {
 -- === END: 230686 ===
 
 -- === ENTRY: 230687 ===
--- generated: a9fc5f41d4b7
+-- generated: f7017bdf99c0
 NS.RegisterNamedMob(230687, {
     name = "Brackenhide Devourer",
     subtitle = "Gnoll · Brackenhide",
@@ -117,7 +114,6 @@ NS.RegisterNamedMob(230687, {
         { "Status", "Killable" },
     },
     summary = [=[Brackenhide Devourers are gnolls located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369788,
@@ -145,7 +141,7 @@ NS.RegisterNamedMob(230687, {
 -- === END: 230687 ===
 
 -- === ENTRY: 230672 ===
--- generated: a3485ca035e9
+-- generated: a418f39f7ac0
 NS.RegisterNamedMob(230672, {
     name = "Brackenhide Scavenger",
     subtitle = "Gnoll · Brackenhide",
@@ -160,7 +156,6 @@ NS.RegisterNamedMob(230672, {
         { "Status", "Killable" },
     },
     summary = [=[Brackenhide Scavengers are gnolls located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465609,
@@ -239,7 +234,7 @@ NS.RegisterNamedMob(231010, {
 -- === END: 231010 ===
 
 -- === ENTRY: 231130 ===
--- generated: 4e75471be205
+-- generated: b70531315a3d
 NS.RegisterNamedMob(231130, {
     name = "Dreadpit Doomlord",
     subtitle = "Fel lord · Burning Legion",
@@ -254,7 +249,6 @@ NS.RegisterNamedMob(231130, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadpit Doomlords are fel lord located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185512,
@@ -280,7 +274,7 @@ NS.RegisterNamedMob(231130, {
 -- === END: 231130 ===
 
 -- === ENTRY: 231107 ===
--- generated: 597895e8f35a
+-- generated: 667cb01050de
 NS.RegisterNamedMob(231107, {
     name = "Dreadpit Doomshrieker",
     subtitle = "Felbat · Burning Legion",
@@ -295,7 +289,6 @@ NS.RegisterNamedMob(231107, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadpit Doomshriekers are felbats located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465718,
@@ -309,7 +302,7 @@ NS.RegisterNamedMob(231107, {
 -- === END: 231107 ===
 
 -- === ENTRY: 231124 ===
--- generated: 5010be1a9f5c
+-- generated: 888a46c639ca
 NS.RegisterNamedMob(231124, {
     name = "Dreadpit Doomstalker",
     subtitle = "Felstalker · Burning Legion",
@@ -324,7 +317,6 @@ NS.RegisterNamedMob(231124, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadpit Doomstalkers are felstalkers located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 385023,
@@ -340,7 +332,7 @@ NS.RegisterNamedMob(231124, {
 -- === END: 231124 ===
 
 -- === ENTRY: 231134 ===
--- generated: f00ca3db4645
+-- generated: bb7cba8043f1
 NS.RegisterNamedMob(231134, {
     name = "Dreadpit Felhammer",
     subtitle = "Felguard · Burning Legion",
@@ -355,7 +347,6 @@ NS.RegisterNamedMob(231134, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadpit Felhammers are felguard located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465464,
@@ -374,7 +365,7 @@ NS.RegisterNamedMob(231134, {
 -- === END: 231134 ===
 
 -- === ENTRY: 231083 ===
--- generated: 66794a56d3d7
+-- generated: ce43fa16f3a3
 NS.RegisterNamedMob(231083, {
     name = "Fetid Oak",
     subtitle = "Corrupted ancient",
@@ -388,7 +379,6 @@ NS.RegisterNamedMob(231083, {
         { "Status", "Killable" },
     },
     summary = [=[Fetid Oaks are corrupted ancients located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 394622,
@@ -419,7 +409,7 @@ NS.RegisterNamedMob(231083, {
 -- === END: 231083 ===
 
 -- === ENTRY: 230682 ===
--- generated: d9f31c6c7cfa
+-- generated: 5205e260bd8e
 NS.RegisterNamedMob(230682, {
     name = "Ghoul of the Frozen Wastes",
     subtitle = "Ghoul · Scourge",
@@ -434,7 +424,6 @@ NS.RegisterNamedMob(230682, {
         { "Status", "Killable" },
     },
     summary = [=[Ghouls of the Frozen Wastes are ghouls located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -468,7 +457,7 @@ NS.RegisterNamedMob(226758, {
 -- === END: 226758 ===
 
 -- === ENTRY: 226487 ===
--- generated: 3edf7188c121
+-- generated: 09d905298392
 NS.RegisterNamedMob(226487, {
     name = "Hive'Ashi Swarmer (Codex of Chromie)",
     subtitle = "Silithid wasp",
@@ -482,7 +471,6 @@ NS.RegisterNamedMob(226487, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Ashi Swarmers are silithid wasps located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 401148,
@@ -498,7 +486,7 @@ NS.RegisterNamedMob(226487, {
 -- === END: 226487 ===
 
 -- === ENTRY: 230419 ===
--- generated: 363f2ea414f0
+-- generated: bb9c309c4735
 NS.RegisterNamedMob(230419, {
     name = "Hive'Ashi Worker (Codex of Chromie)",
     subtitle = "Beetle",
@@ -513,7 +501,6 @@ NS.RegisterNamedMob(230419, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Ashi Workers are beetles located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 406215,
@@ -527,7 +514,7 @@ NS.RegisterNamedMob(230419, {
 -- === END: 230419 ===
 
 -- === ENTRY: 228841 ===
--- generated: 7aead300ff43
+-- generated: a359bb39d3f4
 NS.RegisterNamedMob(228841, {
     name = "Kel'Thuzad (Codex of Chromie)",
     subtitle = "Lich",
@@ -541,7 +528,6 @@ NS.RegisterNamedMob(228841, {
         { "Status", "Killable" },
     },
     summary = [=[Kel'Thuzad is one of the possible bosses of the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464563,
@@ -572,7 +558,7 @@ NS.RegisterNamedMob(228841, {
 -- === END: 228841 ===
 
 -- === ENTRY: 226505 ===
--- generated: facba4242801
+-- generated: db73999843c0
 NS.RegisterNamedMob(226505, {
     name = "Obsidian Destroyer (Codex of Chromie)",
     subtitle = "Obsidian destroyer",
@@ -586,7 +572,6 @@ NS.RegisterNamedMob(226505, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Destroyers are obsidian destroyers located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465805,
@@ -607,7 +592,7 @@ NS.RegisterNamedMob(226505, {
 -- === END: 226505 ===
 
 -- === ENTRY: 231158 ===
--- generated: 107634714b09
+-- generated: 7379ab9db4b7
 NS.RegisterNamedMob(231158, {
     name = "Ossirian the Unscarred (Codex of Chromie)",
     subtitle = "Horusath",
@@ -622,7 +607,6 @@ NS.RegisterNamedMob(231158, {
         { "Status", "Killable" },
     },
     summary = [=[Ossirian the Unscarred is one of the possible bosses of the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466187,
@@ -677,7 +661,7 @@ NS.RegisterNamedMob(231158, {
 -- === END: 231158 ===
 
 -- === ENTRY: 231061 ===
--- generated: 2eb11c1b7269
+-- generated: 1bf367e1f8e3
 NS.RegisterNamedMob(231061, {
     name = "Phantasmal Bloodfang (Codex of Chromie)",
     subtitle = "Felbat",
@@ -691,7 +675,6 @@ NS.RegisterNamedMob(231061, {
         { "Status", "Killable" },
     },
     summary = [=[Phantasmal Bloodfangs are felbats summoned by Tichondrius in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465275,
@@ -719,7 +702,7 @@ NS.RegisterNamedMob(231061, {
 -- === END: 231061 ===
 
 -- === ENTRY: 225952 ===
--- generated: 9ab88159d94d
+-- generated: f9f4670b210f
 NS.RegisterNamedMob(225952, {
     name = "Qiraji Battleguard (Codex of Chromie)",
     subtitle = "Qiraji",
@@ -734,7 +717,6 @@ NS.RegisterNamedMob(225952, {
         { "Status", "Killable" },
     },
     summary = [=[Qiraji Battleguards are qiraji located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465815,
@@ -748,7 +730,7 @@ NS.RegisterNamedMob(225952, {
 -- === END: 225952 ===
 
 -- === ENTRY: 226503 ===
--- generated: f32c10e7817e
+-- generated: 5a5a065338f6
 NS.RegisterNamedMob(226503, {
     name = "Qiraji Gladiator (Codex of Chromie)",
     subtitle = "Qiraji gladiator",
@@ -762,7 +744,6 @@ NS.RegisterNamedMob(226503, {
         { "Status", "Killable" },
     },
     summary = [=[Qiraji Gladiators are qiraji gladiators located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 418119,
@@ -786,7 +767,7 @@ NS.RegisterNamedMob(226503, {
 -- === END: 226503 ===
 
 -- === ENTRY: 227177 ===
--- generated: acf42e7dc092
+-- generated: f60f6fed0eb4
 NS.RegisterNamedMob(227177, {
     name = "Scourge Abomination",
     subtitle = "Abomination · Scourge",
@@ -801,7 +782,6 @@ NS.RegisterNamedMob(227177, {
         { "Status", "Killable" },
     },
     summary = [=[Scourge Abominations are abominations located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419210,
@@ -820,7 +800,7 @@ NS.RegisterNamedMob(227177, {
 -- === END: 227177 ===
 
 -- === ENTRY: 227179 ===
--- generated: 401bb426ce38
+-- generated: 6a82a1f78660
 NS.RegisterNamedMob(227179, {
     name = "Scourge Gargoyle",
     subtitle = "Gargoyle · Scourge",
@@ -835,7 +815,6 @@ NS.RegisterNamedMob(227179, {
         { "Status", "Killable" },
     },
     summary = [=[Scourge Gargoyles are gargoyles located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 377900,
@@ -849,7 +828,7 @@ NS.RegisterNamedMob(227179, {
 -- === END: 227179 ===
 
 -- === ENTRY: 227180 ===
--- generated: aa3dec622cdb
+-- generated: cca8a8a62ed8
 NS.RegisterNamedMob(227180, {
     name = "Scourge Lord",
     subtitle = "Lich · Scourge",
@@ -864,7 +843,6 @@ NS.RegisterNamedMob(227180, {
         { "Status", "Killable" },
     },
     summary = [=[Scourge Lords are liches located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 381765,
@@ -892,7 +870,7 @@ NS.RegisterNamedMob(227180, {
 -- === END: 227180 ===
 
 -- === ENTRY: 227178 ===
--- generated: 13566f0133b5
+-- generated: d565e44c3bcc
 NS.RegisterNamedMob(227178, {
     name = "Scourge Risen",
     subtitle = "Ghoul · Scourge",
@@ -908,7 +886,6 @@ NS.RegisterNamedMob(227178, {
         { "Status", "Killable" },
     },
     summary = [=[Scourge Risen are ghouls located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 374865,
@@ -922,7 +899,7 @@ NS.RegisterNamedMob(227178, {
 -- === END: 227178 ===
 
 -- === ENTRY: 227174 ===
--- generated: 3474c6760656
+-- generated: 958e89a0c407
 NS.RegisterNamedMob(227174, {
     name = "Scourge Soulbinder (Codex of Chromie)",
     subtitle = "Skeletal mage · Scourge",
@@ -938,7 +915,6 @@ NS.RegisterNamedMob(227174, {
         { "Status", "Killable" },
     },
     summary = [=[Scourge Soulbinders are skeletal mages located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 389433,
@@ -952,7 +928,7 @@ NS.RegisterNamedMob(227174, {
 -- === END: 227174 ===
 
 -- === ENTRY: 230685 ===
--- generated: 3819f025c4a2
+-- generated: 4eb234f3d0bd
 NS.RegisterNamedMob(230685, {
     name = "Soul Weaver (Codex of Chromie)",
     subtitle = "Skeletal mage · Scourge",
@@ -967,7 +943,6 @@ NS.RegisterNamedMob(230685, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Weavers are skeletal mages located in the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457334,
@@ -983,7 +958,7 @@ NS.RegisterNamedMob(230685, {
 -- === END: 230685 ===
 
 -- === ENTRY: 231059 ===
--- generated: b728ebc21b59
+-- generated: 95ae04f0f20c
 NS.RegisterNamedMob(231059, {
     name = "Tichondrius (Codex of Chromie)",
     subtitle = "Nathrezim",
@@ -997,7 +972,6 @@ NS.RegisterNamedMob(231059, {
         { "Status", "Killable" },
     },
     summary = [=[Tichondrius is one of the possible bosses of the Codex of Chromie.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465266,
@@ -1046,7 +1020,7 @@ NS.RegisterNamedMob(231059, {
 -- === END: 231059 ===
 
 -- === ENTRY: 230684 ===
--- generated: 256f28e0285c
+-- generated: dd1da5756018
 NS.RegisterNamedMob(230684, {
     name = "Unstoppable Abomination (Codex of Chromie)",
     subtitle = "Abomination",
@@ -1062,7 +1036,6 @@ NS.RegisterNamedMob(230684, {
     summary = [=[
         Unstoppable Abominations are abominations summoned by Kel'Thuzad at the Scarab Wall in the Codex of Chromie.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468587,

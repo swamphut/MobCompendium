@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 11677 ===
--- generated: 80f129a15c9c
+-- generated: 633a1a9a8878
 NS.RegisterNamedMob(11677, {
     name = "Taskmaster Snivvle",
     subtitle = "Kobold · Whitewhisker",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(11677, {
     summary = [=[
         Taskmaster Snivvle is a Whitewhisker Kobold champion who claims the Coldtooth Mine at the beginning of every Alterac Valley battleground. He must be killed in order to claim the mine for your faction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16170,
@@ -98,7 +97,7 @@ NS.RegisterNamedMob(10987, {
 -- === END: 10987 ===
 
 -- === ENTRY: 13149 ===
--- generated: 717e3e01e3ce
+-- generated: 76aae24fa01e
 NS.RegisterNamedMob(13149, {
     name = "Syndicate Brigand",
     subtitle = "Human · Syndicate",
@@ -114,7 +113,6 @@ NS.RegisterNamedMob(13149, {
     summary = [=[
         Syndicate Brigands are neutral members of the Syndicate found in the Veiled Cleft in Alterac Valley. They and Syndicate Agents accompanied Syndicate Master Ryson.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12540,
@@ -153,7 +151,7 @@ NS.RegisterNamedMob(11602, {
 -- === END: 11602 ===
 
 -- === ENTRY: 11657 ===
--- generated: 61186405c117
+-- generated: 8142a49ac57e
 NS.RegisterNamedMob(11657, {
     name = "Morloch",
     subtitle = "Trogg · Irondeep",
@@ -170,7 +168,6 @@ NS.RegisterNamedMob(11657, {
     summary = [=[
         Morloch is a trogg champion who claims Irondeep Mine at the beginning of every Alterac Valley battleground. He must be killed in order to claim the mine for your faction. He is guarded by two randomly chosen Irondeep troggs, either an Irondeep Shaman or Irondeep Skullthumper.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11939,
@@ -206,7 +203,7 @@ NS.RegisterNamedMob(11605, {
 -- === END: 11605 ===
 
 -- === ENTRY: 11675 ===
--- generated: c67c0065c117
+-- generated: 150cf8f8ab81
 NS.RegisterNamedMob(11675, {
     name = "Snowblind Windcaller",
     subtitle = "Harpy · Snowblind harpies",
@@ -220,7 +217,6 @@ NS.RegisterNamedMob(11675, {
         { "Location", "Icewing Pass, Alterac Valley" },
     },
     summary = [=[Snowblind Windcallers are harpies located in the Icewing Pass area of Alterac Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6728,
@@ -241,7 +237,7 @@ NS.RegisterNamedMob(11675, {
 -- === END: 11675 ===
 
 -- === ENTRY: 10990 ===
--- generated: 368670adbdce
+-- generated: 0225b433ba3a
 NS.RegisterNamedMob(10990, {
     name = "Alterac Ram",
     subtitle = "Ram",
@@ -254,7 +250,6 @@ NS.RegisterNamedMob(10990, {
         { "Location", "Alterac Valley" },
     },
     summary = [=[Alterac Rams are rams found within the Alterac Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Charge (Physical)",
@@ -278,7 +273,7 @@ NS.RegisterNamedMob(10990, {
 -- === END: 10990 ===
 
 -- === ENTRY: 13151 ===
--- generated: 3eb38cadd484
+-- generated: 03f083c20021
 NS.RegisterNamedMob(13151, {
     name = "Syndicate Master Ryson",
     subtitle = "Human · Syndicate",
@@ -295,7 +290,6 @@ NS.RegisterNamedMob(13151, {
     summary = [=[
         Syndicate Master Ryson is a neutral member of the Syndicate found in the Veiled Cleft in Alterac Valley during Korrak's Revenge.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12540,
@@ -327,7 +321,7 @@ NS.RegisterNamedMob(13151, {
 -- === END: 13151 ===
 
 -- === ENTRY: 201615 ===
--- generated: c8a3b6bd6a9b
+-- generated: 180441368df6
 NS.RegisterNamedMob(201615, {
     name = "Elemental Projection",
     subtitle = "Projection · Orgrimmar",
@@ -344,7 +338,6 @@ NS.RegisterNamedMob(201615, {
     summary = [=[
         The Elemental Projection is created by Farseer Drek'Thar to duel the orc player in the Hall of the Frostwolf during A People in Need of Healing.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 404454,
@@ -426,7 +419,7 @@ NS.RegisterNamedMob(11604, {
 -- === END: 11604 ===
 
 -- === ENTRY: 10986 ===
--- generated: 29c940c50825
+-- generated: 9d3c89049866
 NS.RegisterNamedMob(10986, {
     name = "Snowblind Harpy",
     subtitle = "Harpy · Snowblind harpies",
@@ -440,7 +433,6 @@ NS.RegisterNamedMob(10986, {
         { "Location", "Icewing Pass, Alterac Valley" },
     },
     summary = [=[Snowblind Harpies are harpies located in the Icewing Pass area of Alterac Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3589,
@@ -454,7 +446,7 @@ NS.RegisterNamedMob(10986, {
 -- === END: 10986 ===
 
 -- === ENTRY: 603 ===
--- generated: 9da6f2f6e630
+-- generated: 6c3b9beee175
 NS.RegisterNamedMob(603, {
     name = "Grimtooth",
     subtitle = "Gnoll · Wildpaw tribe",
@@ -469,7 +461,6 @@ NS.RegisterNamedMob(603, {
         { "Status", "Killable" },
     },
     summary = [=[Grimtooth is a gnoll found in Alterac Valley, south of Frostwolf Keep.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16244,
@@ -510,7 +501,7 @@ NS.RegisterNamedMob(11603, {
 -- === END: 11603 ===
 
 -- === ENTRY: 11600 ===
--- generated: a13d04c778fc
+-- generated: 644c87b7e8ba
 NS.RegisterNamedMob(11600, {
     name = "Irondeep Shaman",
     subtitle = "Trogg · Irondeep",
@@ -527,7 +518,6 @@ NS.RegisterNamedMob(11600, {
     summary = [=[
         Irondeep Shaman are troggs found in the Irondeep Mine in Alterac Valley when neither side has control. The Irondeep champion Morloch is guarded by two random troggs, sometimes the Irondeep Shaman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15786,
@@ -553,7 +543,7 @@ NS.RegisterNamedMob(11600, {
 -- === END: 11600 ===
 
 -- === ENTRY: 11678 ===
--- generated: 48e43fe5b25a
+-- generated: 30aa8eaaa362
 NS.RegisterNamedMob(11678, {
     name = "Snowblind Ambusher",
     subtitle = "Harpy · Snowblind harpies",
@@ -567,7 +557,6 @@ NS.RegisterNamedMob(11678, {
         { "Location", "Icewing Pass, Alterac Valley" },
     },
     summary = [=[Snowblind Ambushers are harpies located in the Icewing Pass area of Alterac Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7159,
@@ -581,7 +570,7 @@ NS.RegisterNamedMob(11678, {
 -- === END: 11678 ===
 
 -- === ENTRY: 13150 ===
--- generated: 5d0d5579b5f9
+-- generated: b75521e6e5bc
 NS.RegisterNamedMob(13150, {
     name = "Syndicate Agent",
     subtitle = "Human · Syndicate",
@@ -597,7 +586,6 @@ NS.RegisterNamedMob(13150, {
     summary = [=[
         Syndicate Agents are neutral members of the Syndicate found in the Veiled Cleft in Alterac Valley. They and Syndicate Brigands accompanied Syndicate Master Ryson.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15582,
@@ -618,7 +606,7 @@ NS.RegisterNamedMob(13150, {
 -- === END: 13150 ===
 
 -- === ENTRY: 13959 ===
--- generated: 963eb08a8d95
+-- generated: f047196e399d
 NS.RegisterNamedMob(13959, {
     name = "Alterac Yeti",
     subtitle = "Yeti",
@@ -632,7 +620,6 @@ NS.RegisterNamedMob(13959, {
         { "Status", "Killable" },
     },
     summary = [=[The Alterac Yeti is a single elite yeti who appears in the Icewing Cavern in Alterac Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22479,
@@ -673,7 +660,7 @@ NS.RegisterNamedMob(10982, {
 -- === END: 10982 ===
 
 -- === ENTRY: 11838 ===
--- generated: 6778c4728e68
+-- generated: 78da6ad5b03b
 NS.RegisterNamedMob(11838, {
     name = "Wildpaw Mystic",
     subtitle = "Gnoll · Wildpaw tribe",
@@ -688,7 +675,6 @@ NS.RegisterNamedMob(11838, {
         { "Status", "Killable" },
     },
     summary = [=[Wildpaw Mystics are gnolls of the Wildpaw tribe found in Alterac Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37361,
@@ -714,7 +700,7 @@ NS.RegisterNamedMob(11838, {
 -- === END: 11838 ===
 
 -- === ENTRY: 11837 ===
--- generated: 7070088fe964
+-- generated: a3b57ee49d17
 NS.RegisterNamedMob(11837, {
     name = "Wildpaw Shaman",
     subtitle = "Gnoll · Wildpaw tribe",
@@ -729,7 +715,6 @@ NS.RegisterNamedMob(11837, {
         { "Status", "Killable" },
     },
     summary = [=[Wildpaw Shaman are gnolls of the Wildpaw tribe found in Alterac Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12557,
@@ -752,7 +737,7 @@ NS.RegisterNamedMob(11837, {
 -- === END: 11837 ===
 
 -- === ENTRY: 11839 ===
--- generated: e1317b7afd8f
+-- generated: 60ae52feac7e
 NS.RegisterNamedMob(11839, {
     name = "Wildpaw Brute",
     subtitle = "Gnoll · Wildpaw tribe",
@@ -767,7 +752,6 @@ NS.RegisterNamedMob(11839, {
         { "Status", "Killable" },
     },
     summary = [=[Wildpaw Brutes are gnolls of the Wildpaw tribe found in Alterac Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13737,
@@ -783,7 +767,7 @@ NS.RegisterNamedMob(11839, {
 -- === END: 11839 ===
 
 -- === ENTRY: 11840 ===
--- generated: 84e49fb9542a
+-- generated: 05af99eaa5fe
 NS.RegisterNamedMob(11840, {
     name = "Wildpaw Alpha",
     subtitle = "Gnoll · Wildpaw tribe",
@@ -798,7 +782,6 @@ NS.RegisterNamedMob(11840, {
         { "Status", "Killable" },
     },
     summary = [=[Wildpaw Alphas are gnolls of the Wildpaw tribe found in Alterac Valley.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -817,7 +800,7 @@ NS.RegisterNamedMob(11840, {
 -- === END: 11840 ===
 
 -- === ENTRY: 10991 ===
--- generated: 66efd508017d
+-- generated: 39dd64691b09
 NS.RegisterNamedMob(10991, {
     name = "Wildpaw Gnoll",
     subtitle = "Gnoll · Wildpaw tribe",
@@ -834,7 +817,6 @@ NS.RegisterNamedMob(10991, {
     summary = [=[
         Wildpaw Gnolls are gnolls located in Alterac Valley. Killing a Wildpaw Gnoll will result in +1 reputation with either the Stormpike Guard or the Frostwolf Clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3391,

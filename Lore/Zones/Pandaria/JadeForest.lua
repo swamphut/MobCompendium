@@ -167,7 +167,7 @@ NS.RegisterNamedMob(55507, {
 -- === END: 55507 ===
 
 -- === ENTRY: 54557 ===
--- generated: e8d83d0bb38b
+-- generated: ffeff22efb9d
 NS.RegisterNamedMob(54557, {
     name = "Amberglass Crab",
     subtitle = "Deepsea crab",
@@ -181,7 +181,6 @@ NS.RegisterNamedMob(54557, {
         { "Status", "Killable" },
     },
     summary = [=[Amberglass Crabs are deepsea crabs located at Pearlfin Village in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79174,
@@ -206,7 +205,7 @@ NS.RegisterNamedMob(54557, {
 -- === END: 54557 ===
 
 -- === ENTRY: 66932 ===
--- generated: e87abfe9a1cb
+-- generated: 7f12fb0b0d44
 NS.RegisterNamedMob(66932, {
     name = "Akkalou",
     subtitle = "Makrura",
@@ -222,7 +221,6 @@ NS.RegisterNamedMob(66932, {
     summary = [=[
         Akkalou is an elite makrura found off the coast north and slightly to the east of the Arboretum in the Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 83504,
@@ -277,7 +275,7 @@ NS.RegisterNamedMob(59796, {
 -- === END: 59796 ===
 
 -- === ENTRY: 54558 ===
--- generated: 540e02b75a6a
+-- generated: a0e02eafc1eb
 NS.RegisterNamedMob(54558, {
     name = "Bog Crocolisk",
     subtitle = "Crocolisk",
@@ -293,7 +291,6 @@ NS.RegisterNamedMob(54558, {
     summary = [=[
         The Bog Crocolisks are vicious crocolisks that live in Amberfly Bog in the Jade Forest. They are required to be slain for their eyes for a perfect consistency for the Dream Brew.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115054,
@@ -333,7 +330,7 @@ NS.RegisterNamedMob(56712, {
 -- === END: 56712 ===
 
 -- === ENTRY: 59769 ===
--- generated: a97e99fe8733
+-- generated: fb7ffdb3eaaf
 NS.RegisterNamedMob(59769, {
     name = "Bamboo Python",
     subtitle = "Snake",
@@ -347,7 +344,6 @@ NS.RegisterNamedMob(59769, {
         { "Status", "Killable" },
     },
     summary = [=[Bamboo Pythons are snakes located at Forest Heart in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116026,
@@ -415,7 +411,7 @@ NS.RegisterNamedMob(57237, {
 -- === END: 57237 ===
 
 -- === ENTRY: 66937 ===
--- generated: 2f4439bbec60
+-- generated: 70c8bc692312
 NS.RegisterNamedMob(66937, {
     name = "Akkalar",
     subtitle = "Makrura",
@@ -428,7 +424,6 @@ NS.RegisterNamedMob(66937, {
         { "Location", "Amberfly Bog, The Jade Forest" },
     },
     summary = [=[Akkalar is an elite makrura found on a beach south of Amberfly Bog in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79927,
@@ -526,7 +521,7 @@ NS.RegisterNamedMob(55589, {
 -- === END: 55589 ===
 
 -- === ENTRY: 63279 ===
--- generated: fb89167e2972
+-- generated: 30da5e1ac49e
 NS.RegisterNamedMob(63279, {
     name = "Bloodthirsty Saurok",
     subtitle = "Saurok",
@@ -542,7 +537,6 @@ NS.RegisterNamedMob(63279, {
     summary = [=[
         The Bloodthirsty Saurok is a saurok that spawns at the Circle of Bone in the Jade Forest during If These Stones Could Speak. It drops no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123938,
@@ -595,7 +589,7 @@ NS.RegisterNamedMob(59666, {
 -- === END: 59666 ===
 
 -- === ENTRY: 59756 ===
--- generated: 0f651d31d0a0
+-- generated: 0d23d637fa3f
 NS.RegisterNamedMob(59756, {
     name = "Chibee",
     subtitle = "Caterpillar",
@@ -609,7 +603,6 @@ NS.RegisterNamedMob(59756, {
         { "Status", "Killable" },
     },
     summary = [=[Chibee is a large caterpillar located at the Fox Grove in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39204,
@@ -625,7 +618,7 @@ NS.RegisterNamedMob(59756, {
 -- === END: 59756 ===
 
 -- === ENTRY: 59757 ===
--- generated: 87c50c3366ab
+-- generated: e19f57986e1f
 NS.RegisterNamedMob(59757, {
     name = "Duskstalker (owl)",
     subtitle = "Owl",
@@ -639,7 +632,6 @@ NS.RegisterNamedMob(59757, {
         { "Status", "Killable" },
     },
     summary = [=[Duskstalkers are owls found throughout Serpent's Heart and Fox Grove in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115132,
@@ -653,7 +645,7 @@ NS.RegisterNamedMob(59757, {
 -- === END: 59757 ===
 
 -- === ENTRY: doren ===
--- generated: 9d788fd536b4
+-- generated: a274ed67d106
 NS.RegisterNamedMob("doren", {
     name = "Doren",
     subtitle = "Stormwind",
@@ -668,7 +660,6 @@ NS.RegisterNamedMob("doren", {
     summary = [=[
         Doren is a human quest giver located in the Rebel Camp in Northern Stranglethorn as Lieutenant Doren.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22911,
@@ -801,7 +792,7 @@ NS.RegisterNamedMob("doren", {
 -- === END: doren ===
 
 -- === ENTRY: 63467 ===
--- generated: 8230de3bd83e
+-- generated: e050e6255000
 NS.RegisterNamedMob(63467, {
     name = "Enraged Treant",
     subtitle = "Treant",
@@ -815,7 +806,6 @@ NS.RegisterNamedMob(63467, {
         { "Status", "Killable" },
     },
     summary = [=[Enraged Treants are treants located in the Serenity Falls in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 123914,
@@ -858,7 +848,7 @@ NS.RegisterNamedMob(59356, {
 -- === END: 59356 ===
 
 -- === ENTRY: 59665 ===
--- generated: c3d9e69d0bd7
+-- generated: c39abd936930
 NS.RegisterNamedMob(59665, {
     name = "Crested Bandit Crane",
     subtitle = "Crane",
@@ -872,7 +862,6 @@ NS.RegisterNamedMob(59665, {
         { "Status", "Killable" },
     },
     summary = [=[Crested Bandit Cranes are cranes located near ponds and rivers in the lower central Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -909,7 +898,7 @@ NS.RegisterNamedMob(58231, {
 -- === END: 58231 ===
 
 -- === ENTRY: 104754 ===
--- generated: 8a914778f857
+-- generated: 1952cdc6e9d1
 NS.RegisterNamedMob(104754, {
     name = "Felspreader Imp",
     subtitle = "Imp · Burning Legion",
@@ -927,7 +916,6 @@ NS.RegisterNamedMob(104754, {
     summary = [=[
         Felspreader Imps are imps attacking Tian Monastery in the Jade Forest and the Chamber of Whispers on the Wandering Isle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207451,
@@ -960,7 +948,7 @@ NS.RegisterNamedMob(104754, {
 -- === END: 104754 ===
 
 -- === ENTRY: 56183 ===
--- generated: a41f54c0f1b1
+-- generated: df53dee3ae5a
 NS.RegisterNamedMob(56183, {
     name = "Engorged Crocolisk",
     subtitle = "Crocolisk",
@@ -974,7 +962,6 @@ NS.RegisterNamedMob(56183, {
         { "Status", "Killable" },
     },
     summary = [=[Engorged Crocolisks are crocolisks located in Lake Kittitata in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115054,
@@ -992,7 +979,7 @@ NS.RegisterNamedMob(56183, {
 -- === END: 56183 ===
 
 -- === ENTRY: 65882 ===
--- generated: 4d7382e6aa03
+-- generated: 64697c342731
 NS.RegisterNamedMob(65882, {
     name = "Master Engineer Cogswing",
     subtitle = "Gnome",
@@ -1008,7 +995,6 @@ NS.RegisterNamedMob(65882, {
     summary = [=[
         Master Engineer Cogswing is a gnome located at the Strongarm Airstrip in the Jade Forest. He's a mechanic specialized in gyrocopter upkeep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131074,
@@ -1033,7 +1019,7 @@ NS.RegisterNamedMob(65882, {
 -- === END: 65882 ===
 
 -- === ENTRY: 55565 ===
--- generated: 44a6d55cc18b
+-- generated: acb4679f9f50
 NS.RegisterNamedMob(55565, {
     name = "Crane Hunter",
     subtitle = "Fox",
@@ -1049,7 +1035,6 @@ NS.RegisterNamedMob(55565, {
     summary = [=[
         Crane Hunters are foxes located in Orchid Hollow, Shadybranch Pocket, Serpent's Heart, and east of Greenstone Village in the Jade Forest. They are accompanied by Fox Pups. They are occasionally locked in combat with Crested Bandit Cranes.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115959,
@@ -1129,7 +1114,7 @@ NS.RegisterNamedMob(59357, {
 -- === END: 59357 ===
 
 -- === ENTRY: 57232 ===
--- generated: 3cc5f48619e5
+-- generated: edf5527fd2f2
 NS.RegisterNamedMob(57232, {
     name = "Dappled Moth",
     subtitle = "Moth",
@@ -1145,7 +1130,6 @@ NS.RegisterNamedMob(57232, {
     summary = [=[
         Dappled Moths are infestive moths located in the un-instanced Scrollkeeper's Sanctum in the Jade Forest. They feed on paper and are required to be eliminated so the story writers can write books without them being endangered.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115997,
@@ -1196,7 +1180,7 @@ NS.RegisterNamedMob(50350, {
 -- === END: 50350 ===
 
 -- === ENTRY: 59351 ===
--- generated: 162f85fd1e88
+-- generated: fb95dd38406b
 NS.RegisterNamedMob(59351, {
     name = "Emerald Fenfly",
     subtitle = "Firefly",
@@ -1210,7 +1194,6 @@ NS.RegisterNamedMob(59351, {
         { "Status", "Killable" },
     },
     summary = [=[Emerald Fenflies are fireflies located in the Bamboo Wilds in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116258,
@@ -1226,7 +1209,7 @@ NS.RegisterNamedMob(59351, {
 -- === END: 59351 ===
 
 -- === ENTRY: 59112 ===
--- generated: 9d5212669d63
+-- generated: 9a0faff1b1e4
 NS.RegisterNamedMob(59112, {
     name = "Dawnfeather Flyer",
     subtitle = "Eagle",
@@ -1240,7 +1223,6 @@ NS.RegisterNamedMob(59112, {
         { "Status", "Killable" },
     },
     summary = [=[Dawnfeather Flyers are eagles perched around Dawn's Blossom in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115132,
@@ -1254,7 +1236,7 @@ NS.RegisterNamedMob(59112, {
 -- === END: 59112 ===
 
 -- === ENTRY: 63584 ===
--- generated: c664470de218
+-- generated: 41f0330a92b3
 NS.RegisterNamedMob(63584, {
     name = "Corrupted Crane",
     subtitle = "Crane",
@@ -1268,7 +1250,6 @@ NS.RegisterNamedMob(63584, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Cranes are cranes located near the Temple of the Jade Serpent in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -1303,7 +1284,7 @@ NS.RegisterNamedMob(66280, {
 -- === END: 66280 ===
 
 -- === ENTRY: 54896 ===
--- generated: b60f8b480f24
+-- generated: c883a754e6cb
 NS.RegisterNamedMob(54896, {
     name = "Glade Porcupine",
     subtitle = "Porcupine",
@@ -1317,7 +1298,6 @@ NS.RegisterNamedMob(54896, {
         { "Status", "Killable" },
     },
     summary = [=[Glade Porcupines are porcupines located in Paw'don Glade in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 113967,
@@ -1372,7 +1352,7 @@ NS.RegisterNamedMob(51078, {
 -- === END: 51078 ===
 
 -- === ENTRY: 56272 ===
--- generated: a0c136d97565
+-- generated: 6f9d2336636e
 NS.RegisterNamedMob(56272, {
     name = "Forest Prowler",
     subtitle = "Tiger",
@@ -1388,7 +1368,6 @@ NS.RegisterNamedMob(56272, {
     summary = [=[
         Forest Prowlers are tigers found around the Path of Enlightenment and Tigers' Wood in northwestern Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115083,
@@ -1402,7 +1381,7 @@ NS.RegisterNamedMob(56272, {
 -- === END: 56272 ===
 
 -- === ENTRY: 54936 ===
--- generated: fa1ec157c4ec
+-- generated: 0966e8e2172c
 NS.RegisterNamedMob(54936, {
     name = "Gormali Raider",
     subtitle = "Mogu · Gormali clan",
@@ -1420,7 +1399,6 @@ NS.RegisterNamedMob(54936, {
     summary = [=[
         Gormali Raiders are mogu who try to take over the Nectarbreeze Orchard in the Jade Forest by luring Nectarbreeze Farmers deeper from safety.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116070,
@@ -1471,7 +1449,7 @@ NS.RegisterNamedMob(50859, {
 -- === END: 50859 ===
 
 -- === ENTRY: 54559 ===
--- generated: 53d51543ac82
+-- generated: 066becaef013
 NS.RegisterNamedMob(54559, {
     name = "Glittering Amberfly",
     subtitle = "Firefly",
@@ -1487,7 +1465,6 @@ NS.RegisterNamedMob(54559, {
     summary = [=[
         Glittering Amberflies are fireflies located in the Amberfly Bog in the Jade Forest. They are slain for their wings that give color to the Dream Brew.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116160,
@@ -1507,7 +1484,7 @@ NS.RegisterNamedMob(54559, {
 -- === END: 54559 ===
 
 -- === ENTRY: 57330 ===
--- generated: 62ead6c2b874
+-- generated: e718aac2b112
 NS.RegisterNamedMob(57330, {
     name = "Final Doubt",
     subtitle = "Sha",
@@ -1521,7 +1498,6 @@ NS.RegisterNamedMob(57330, {
         { "Status", "Killable" },
     },
     summary = [=[Final Doubts are sha located at the Jade Temple Grounds in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126149,
@@ -1542,7 +1518,7 @@ NS.RegisterNamedMob(57330, {
 -- === END: 57330 ===
 
 -- === ENTRY: 59102 ===
--- generated: 3687c0935531
+-- generated: 62b27a9de978
 NS.RegisterNamedMob(59102, {
     name = "Forest Huntress",
     subtitle = "Tiger",
@@ -1556,7 +1532,6 @@ NS.RegisterNamedMob(59102, {
         { "Status", "Killable" },
     },
     summary = [=[Forest Huntresses are tigers found in northern Jade Forest. They hunt Smoky Porcupines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115083,
@@ -1643,7 +1618,7 @@ NS.RegisterNamedMob(54989, {
 -- === END: 54989 ===
 
 -- === ENTRY: 55016 ===
--- generated: 2e646de755d6
+-- generated: b6d75fc8cd22
 NS.RegisterNamedMob(55016, {
     name = "Subjugator Gormal",
     subtitle = "Mogu · Gormali clan",
@@ -1660,7 +1635,6 @@ NS.RegisterNamedMob(55016, {
     summary = [=[
         Subjugator Gormal is a Gormali mogu who subjugates the Captured Nectarbreeze Farmers. He's later slain during Maul Gormal with the assistance of Shao the Defiant along with the Nectarbreeze Militia by applying Taunted to take 300% more damage if the aggro is on them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116838,
@@ -1688,7 +1662,7 @@ NS.RegisterNamedMob(55016, {
 -- === END: 55016 ===
 
 -- === ENTRY: 54703 ===
--- generated: 73c475e364f9
+-- generated: b57865364607
 NS.RegisterNamedMob(54703, {
     name = "Gormali Incinerator",
     subtitle = "Mogu · Gormali clan",
@@ -1705,7 +1679,6 @@ NS.RegisterNamedMob(54703, {
     summary = [=[
         Gormali Incinerators are Gormali mogu who try to capture the Nectarbreeze Orchard in the Jade Forest by burning the place.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117720,
@@ -1743,7 +1716,7 @@ NS.RegisterNamedMob(59110, {
 -- === END: 59110 ===
 
 -- === ENTRY: 59753 ===
--- generated: 2ee4813fcc13
+-- generated: c85b40cee187
 NS.RegisterNamedMob(59753, {
     name = "Golden Tiger",
     subtitle = "Tiger",
@@ -1757,7 +1730,6 @@ NS.RegisterNamedMob(59753, {
         { "Status", "Killable" },
     },
     summary = [=[Golden Tiger is a tiger located at the Fox Grove in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115083,
@@ -1771,7 +1743,7 @@ NS.RegisterNamedMob(59753, {
 -- === END: 59753 ===
 
 -- === ENTRY: 59103 ===
--- generated: ecb40b0b94c2
+-- generated: 2503ca93f397
 NS.RegisterNamedMob(59103, {
     name = "Forest Cub",
     subtitle = "Tiger",
@@ -1785,7 +1757,6 @@ NS.RegisterNamedMob(59103, {
         { "Status", "Killable" },
     },
     summary = [=[Forest Cubs are tiger cubs located near Greenstone Village in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115973,
@@ -1799,7 +1770,7 @@ NS.RegisterNamedMob(59103, {
 -- === END: 59103 ===
 
 -- === ENTRY: 65650 ===
--- generated: 99aab4c65a41
+-- generated: 810599dace81
 NS.RegisterNamedMob(65650, {
     name = "Frenzied Caterpillar",
     subtitle = "Silkworm",
@@ -1815,7 +1786,6 @@ NS.RegisterNamedMob(65650, {
     summary = [=[
         Frenzied Caterpillars are silkworms located in the Widow's Wail in the Jade Forest. They sometimes spawn from destroyed Widow's Web.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129936,
@@ -1860,7 +1830,7 @@ NS.RegisterNamedMob(56829, {
 -- === END: 56829 ===
 
 -- === ENTRY: 66327 ===
--- generated: b3a9cc379f4f
+-- generated: 015a0e20b75c
 NS.RegisterNamedMob(66327, {
     name = "Garrosh'ar Shredder",
     subtitle = "Shredder",
@@ -1875,7 +1845,6 @@ NS.RegisterNamedMob(66327, {
         { "Status", "Destroyable" },
     },
     summary = [=[Garrosh'ar Shredders are goblin shredders located at Garrosh'ar Point in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131000,
@@ -1895,7 +1864,7 @@ NS.RegisterNamedMob(66327, {
 -- === END: 66327 ===
 
 -- === ENTRY: 55470 ===
--- generated: 21afd38c6a00
+-- generated: 0d4a6ca33955
 NS.RegisterNamedMob(55470, {
     name = "Hozen Groundpounder",
     subtitle = "Hozen · Forest Hozen",
@@ -1913,7 +1882,6 @@ NS.RegisterNamedMob(55470, {
     summary = [=[
         Hozen Groundpounders are hozen located in the Ascent of Swirling Winds and the Fertile Copse in the Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115006,
@@ -1961,7 +1929,7 @@ NS.RegisterNamedMob(55470, {
 -- === END: 55470 ===
 
 -- === ENTRY: 56240 ===
--- generated: 6dbd3bc99fc0
+-- generated: 6a592fd551a0
 NS.RegisterNamedMob(56240, {
     name = "Hozen Beastrunner",
     subtitle = "Hozen · Forest Hozen",
@@ -1976,7 +1944,6 @@ NS.RegisterNamedMob(56240, {
         { "Status", "Killable" },
     },
     summary = [=[Hozen Beastrunners are hozen located in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115062,
@@ -1990,7 +1957,7 @@ NS.RegisterNamedMob(56240, {
 -- === END: 56240 ===
 
 -- === ENTRY: 54930 ===
--- generated: d2e214db854d
+-- generated: 63c54c469723
 NS.RegisterNamedMob(54930, {
     name = "Greenwood Thief",
     subtitle = "Sprite",
@@ -2004,7 +1971,6 @@ NS.RegisterNamedMob(54930, {
         { "Status", "Killable" },
     },
     summary = [=[Greenwood Thieves are found at Tian Monastery in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115358,
@@ -2029,7 +1995,7 @@ NS.RegisterNamedMob(54930, {
 -- === END: 54930 ===
 
 -- === ENTRY: 56441 ===
--- generated: 3b7c83bf3816
+-- generated: e7a3da3178e4
 NS.RegisterNamedMob(56441, {
     name = "Shade of Ling Heartfist",
     subtitle = "Pandaren",
@@ -2046,7 +2012,6 @@ NS.RegisterNamedMob(56441, {
     summary = [=[
         The Shade of Ling Heartfist is a pandaren ghost that been corrupted by an ancient evil of darkness. It is the master of the Tortured Souls. The ghost disappears when defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116319,
@@ -2101,7 +2066,7 @@ NS.RegisterNamedMob(56401, {
 -- === END: 56401 ===
 
 -- === ENTRY: 65880 ===
--- generated: 0a99105edd83
+-- generated: aba8c37c2d97
 NS.RegisterNamedMob(65880, {
     name = "Morgus Grimhatchet",
     subtitle = "Dwarf",
@@ -2116,7 +2081,6 @@ NS.RegisterNamedMob(65880, {
     summary = [=[
         Morgus Grimhatchet is a dwarf death knight found at Strongarm Airstrip in the Jade Forest. He is an adventurer, a highly dangerous one with only loose affiliations to the Alliance, but a high-priority target for the Horde nonetheless. He has a pet ghoul named Alebrain and appears to specialize in frost magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chains of Ice",
@@ -2159,7 +2123,7 @@ NS.RegisterNamedMob(65880, {
 -- === END: 65880 ===
 
 -- === ENTRY: 59562 ===
--- generated: e5ec2c8ed564
+-- generated: 29c04fe7f25a
 NS.RegisterNamedMob(59562, {
     name = "Hozen Brawler",
     subtitle = "Hozen · Slingtail tribe",
@@ -2176,7 +2140,6 @@ NS.RegisterNamedMob(59562, {
     summary = [=[
         The Hozen Brawler is locked inside a Re-Inforced Jinyu Cage at the Slingtail Pits while players are on the quest Helping the Cause.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Basic melee",
@@ -2199,7 +2162,7 @@ NS.RegisterNamedMob(59562, {
 -- === END: 59562 ===
 
 -- === ENTRY: 62537 ===
--- generated: 49d26b62c243
+-- generated: 3128c2d52301
 NS.RegisterNamedMob(62537, {
     name = "Hozen Dangler",
     subtitle = "Hozen · Forest Hozen",
@@ -2217,7 +2180,6 @@ NS.RegisterNamedMob(62537, {
     summary = [=[
         Hozen Danglers are hozen located in the Fertile Copse in the Jade Forest. They can be found primarily hanging from the thick tree branches overhead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115041,
@@ -2259,7 +2221,7 @@ NS.RegisterNamedMob(54987, {
 -- === END: 54987 ===
 
 -- === ENTRY: 61546 ===
--- generated: a59ab6b52fd3
+-- generated: ea99300c748d
 NS.RegisterNamedMob(61546, {
     name = "Chief Gukgut",
     subtitle = "Hozen · Slingtail tribe, Forest Hozen",
@@ -2277,7 +2239,6 @@ NS.RegisterNamedMob(61546, {
     summary = [=[
         Chief Gukgut is the leader of the local Forest Hozen in southern Jade Forest. He is the mastermind behind the attacks on the Pearlfin tribe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114143,
@@ -2364,7 +2325,7 @@ NS.RegisterNamedMob(56404, {
 -- === END: 56404 ===
 
 -- === ENTRY: 104756 ===
--- generated: ac351ea5cb4f
+-- generated: e81acf7dc103
 NS.RegisterNamedMob(104756, {
     name = "Skola Greatsword",
     subtitle = "Vrykul · Tideskorn, Burning Legion",
@@ -2381,7 +2342,6 @@ NS.RegisterNamedMob(104756, {
     summary = [=[
         Skola Greatsword is a vrykul captain of the Tideskorn clan and hand of Lady Keletress, located at Tian Monastery in the Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187653,
@@ -2408,7 +2368,7 @@ NS.RegisterNamedMob(104756, {
 -- === END: 104756 ===
 
 -- === ENTRY: 66148 ===
--- generated: 6a8ddca07157
+-- generated: 747035cbba68
 NS.RegisterNamedMob(66148, {
     name = "Hozen Diver",
     subtitle = "Hozen",
@@ -2424,7 +2384,6 @@ NS.RegisterNamedMob(66148, {
     summary = [=[
         The Hozen Diver is a hozen found astern below deck in the Wreck of the Vanguard in Jade Forest. Stealing the Encoded Captain's Log from the boat.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130082,
@@ -2452,7 +2411,7 @@ NS.RegisterNamedMob(66148, {
 -- === END: 66148 ===
 
 -- === ENTRY: 55461 ===
--- generated: 95aaf6f1c9db
+-- generated: a9f9b0c33a10
 NS.RegisterNamedMob(55461, {
     name = "Grookin Reinforcement",
     subtitle = "Hozen · Grookin tribe",
@@ -2467,7 +2426,6 @@ NS.RegisterNamedMob(55461, {
         { "Status", "Killable" },
     },
     summary = [=[Grookin Reinforcements are hozen found in the Slingtail Pits in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114152,
@@ -2525,7 +2483,7 @@ NS.RegisterNamedMob(55084, {
 -- === END: 55084 ===
 
 -- === ENTRY: 67149 ===
--- generated: a8f3c3dd32b3
+-- generated: d6b41fc63285
 NS.RegisterNamedMob(67149, {
     name = "Grookin Outrunner",
     subtitle = "Hozen · Forest Hozen",
@@ -2540,7 +2498,6 @@ NS.RegisterNamedMob(67149, {
         { "Status", "Killable" },
     },
     summary = [=[Grookin Outrunners are hozen located in Grookin Hill the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -2559,7 +2516,7 @@ NS.RegisterNamedMob(67149, {
 -- === END: 67149 ===
 
 -- === ENTRY: 55368 ===
--- generated: 8cb4dee3bdb5
+-- generated: 27c6cfa2a111
 NS.RegisterNamedMob(55368, {
     name = "Widow Greenpaw",
     subtitle = "Pandaren",
@@ -2581,7 +2538,6 @@ NS.RegisterNamedMob(55368, {
 
         Those statues that could be turned were restored back into people. Panther statues remain at her house by the time of the awakening of the Dragon Isles, as described by Li Li Stormstout when she passed by the grove. She remarked that the widow likely became bitter or driven mad by grief after her husband died.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 103555,
@@ -2659,7 +2615,7 @@ NS.RegisterNamedMob(59312, {
 -- === END: 59312 ===
 
 -- === ENTRY: 58363 ===
--- generated: cbee5fa51c50
+-- generated: 3384aa0e5998
 NS.RegisterNamedMob(58363, {
     name = "Honeykeeper",
     subtitle = "Wasp",
@@ -2673,7 +2629,6 @@ NS.RegisterNamedMob(58363, {
         { "Status", "Killable" },
     },
     summary = [=[Honeykeepers are wasps located at the Arboretum in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129922,
@@ -2691,7 +2646,7 @@ NS.RegisterNamedMob(58363, {
 -- === END: 58363 ===
 
 -- === ENTRY: 59766 ===
--- generated: 758b8e3b97ff
+-- generated: dbdc0e1f08b5
 NS.RegisterNamedMob(59766, {
     name = "Hollow Bloom",
     subtitle = "Lasher",
@@ -2706,7 +2661,6 @@ NS.RegisterNamedMob(59766, {
         { "Status", "Killable" },
     },
     summary = [=[Hollow Blooms are lashers found at the Shadybranch Pocket in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115981,
@@ -2720,7 +2674,7 @@ NS.RegisterNamedMob(59766, {
 -- === END: 59766 ===
 
 -- === ENTRY: 56396 ===
--- generated: 15c9082bb064
+-- generated: 76f829b1ea96
 NS.RegisterNamedMob(56396, {
     name = "Hungry Bloodtalon",
     subtitle = "Hawk",
@@ -2736,7 +2690,6 @@ NS.RegisterNamedMob(56396, {
     summary = [=[
         Hungry Bloodtalons are hawks flying around Slicky Stream, Dookin' Grounds, and near Scenic Overlook in the Jade Forest. They can be seen swooping down on critters and devouring dead Grookin Whomper.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115132,
@@ -2754,7 +2707,7 @@ NS.RegisterNamedMob(56396, {
 -- === END: 56396 ===
 
 -- === ENTRY: 55236 ===
--- generated: 9046d1bcf4c0
+-- generated: e17086194bb7
 NS.RegisterNamedMob(55236, {
     name = "Jade Guardian (Jade Forest)",
     subtitle = "Jeweled panther",
@@ -2768,7 +2721,6 @@ NS.RegisterNamedMob(55236, {
         { "Status", "Killable" },
     },
     summary = [=[Jade Guardians are jeweled panthers located in Forest Heart in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115871,
@@ -2791,7 +2743,7 @@ NS.RegisterNamedMob(55236, {
 -- === END: 55236 ===
 
 -- === ENTRY: 61747 ===
--- generated: f80d45ec281a
+-- generated: 1df6c3ba32b3
 NS.RegisterNamedMob(61747, {
     name = "Jeweled Macaw",
     subtitle = "Parrot",
@@ -2804,7 +2756,6 @@ NS.RegisterNamedMob(61747, {
         { "Location", "Jade Forest" },
     },
     summary = [=[Jeweled Macaws are parrots located in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120471,
@@ -2822,7 +2773,7 @@ NS.RegisterNamedMob(61747, {
 -- === END: 61747 ===
 
 -- === ENTRY: 58811 ===
--- generated: c0828f9c4f66
+-- generated: b8513ef4b5b4
 NS.RegisterNamedMob(58811, {
     name = "Jade Snapping Turtle",
     subtitle = "Dragon turtle",
@@ -2838,7 +2789,6 @@ NS.RegisterNamedMob(58811, {
     summary = [=[
         Jade Snapping Turtles are dragon turtles found inhabiting the waters and the shore of Spiritsong River in the Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114965,
@@ -2852,7 +2802,7 @@ NS.RegisterNamedMob(58811, {
 -- === END: 58811 ===
 
 -- === ENTRY: 59768 ===
--- generated: 739b9e64c0b7
+-- generated: 7654819635bf
 NS.RegisterNamedMob(59768, {
     name = "Jadeglow Wasp",
     subtitle = "Firefly",
@@ -2866,7 +2816,6 @@ NS.RegisterNamedMob(59768, {
         { "Status", "Killable" },
     },
     summary = [=[Jadeglow Wasps are fireflies found in and around Forest Heart in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116010,
@@ -2882,7 +2831,7 @@ NS.RegisterNamedMob(59768, {
 -- === END: 59768 ===
 
 -- === ENTRY: 58943 ===
--- generated: 63c5fb0b5346
+-- generated: fe3bd02d85a4
 NS.RegisterNamedMob(58943, {
     name = "Hozen Gutripper",
     subtitle = "Hozen",
@@ -2899,7 +2848,6 @@ NS.RegisterNamedMob(58943, {
     summary = [=[
         Hozen Gutrippers are hozen located in the Fertile Copse and Tigers' Wood fighting against Battleworn Paratroopers in the Jade Forest. Occasionally, one charges at Jack Arrow, but Jack cleaves him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115006,
@@ -2933,7 +2881,7 @@ NS.RegisterNamedMob(58943, {
 -- === END: 58943 ===
 
 -- === ENTRY: 69946 ===
--- generated: 780d46de6492
+-- generated: 453f37d2ed36
 NS.RegisterNamedMob(69946, {
     name = "Hutia",
     subtitle = "Porcupine",
@@ -2947,7 +2895,6 @@ NS.RegisterNamedMob(69946, {
         { "Status", "Killable" },
     },
     summary = [=[Hutia is a porcupine spirit beast located in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 138477,
@@ -2970,7 +2917,7 @@ NS.RegisterNamedMob(69946, {
 -- === END: 69946 ===
 
 -- === ENTRY: 55555 ===
--- generated: f8ba40c7ab5a
+-- generated: ebd4a7cef97b
 NS.RegisterNamedMob(55555, {
     name = "Hozen Mudflinger",
     subtitle = "Hozen · Forest Hozen",
@@ -2986,7 +2933,6 @@ NS.RegisterNamedMob(55555, {
         { "Status", "Killable" },
     },
     summary = [=[Hozen Mudflingers are hozen located in the Fertile Copse and Tigers' Wood in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115030,
@@ -3004,7 +2950,7 @@ NS.RegisterNamedMob(55555, {
 -- === END: 55555 ===
 
 -- === ENTRY: 66213 ===
--- generated: 91835980db78
+-- generated: e55db4960905
 NS.RegisterNamedMob(66213, {
     name = "Koukou",
     subtitle = "Mushan",
@@ -3020,7 +2966,6 @@ NS.RegisterNamedMob(66213, {
     summary = [=[
         Koukou is a mushan found at Paw'don Glade in the Jade Forest. It belongs to the Applebloom family, but it got corrupted.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131089,
@@ -3050,7 +2995,7 @@ NS.RegisterNamedMob(66213, {
 -- === END: 66213 ===
 
 -- === ENTRY: shan_jitong ===
--- generated: 8fda949919d5
+-- generated: 0e52a6b0c4b0
 NS.RegisterNamedMob("shan_jitong", {
     name = "Shan Jitong",
     subtitle = "Mogu · Shan'ze clan",
@@ -3067,7 +3012,6 @@ NS.RegisterNamedMob("shan_jitong", {
     summary = [=[
         Shan Jitong is the leader of the mogu spiritclaws at the Terrace of Ten Thunders who attempt to summon spirits to embody the ancient mogu statues of the site. Their rituals were stopped by the spirit of Pei-Zhi and adventurers. When Pei-Zhi opened The Tan-Chao, Shan Jitong opened a portal to his location, captured him again, and shackled him to a Stonebound Colossus in the Seat of the Spirit Waker. The adventurer defeated the colossus, and Pei-Zhi dispelled Shan Jitong's shield, allowing the adventurer to kill him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 91997,
@@ -3134,7 +3078,7 @@ NS.RegisterNamedMob(59668, {
 -- === END: 59668 ===
 
 -- === ENTRY: 58694 ===
--- generated: 6feac472f582
+-- generated: 6cba1c4d2497
 NS.RegisterNamedMob(58694, {
     name = "Ink-Tipped Crane",
     subtitle = "Crane",
@@ -3149,7 +3093,6 @@ NS.RegisterNamedMob(58694, {
         { "Status", "Killable" },
     },
     summary = [=[Ink-Tipped Cranes are cranes found at the Jade Temple Grounds and the Arboretum in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -3163,7 +3106,7 @@ NS.RegisterNamedMob(58694, {
 -- === END: 58694 ===
 
 -- === ENTRY: 59774 ===
--- generated: 028e36a92be4
+-- generated: 35064b24f8f9
 NS.RegisterNamedMob(59774, {
     name = "Ivory Starling",
     subtitle = "Owl",
@@ -3177,7 +3120,6 @@ NS.RegisterNamedMob(59774, {
         { "Status", "Killable" },
     },
     summary = [=[Ivory Starlings are owls found flying to the south of Dawn's Blossom in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115853,
@@ -3191,7 +3133,7 @@ NS.RegisterNamedMob(59774, {
 -- === END: 59774 ===
 
 -- === ENTRY: 66153 ===
--- generated: 3ae47715fcaf
+-- generated: da18df7604a5
 NS.RegisterNamedMob(66153, {
     name = "Hozen Scavenger",
     subtitle = "Hozen",
@@ -3206,7 +3148,6 @@ NS.RegisterNamedMob(66153, {
         { "Status", "Killable" },
     },
     summary = [=[Hozen Scavengers are hozen located in the Wreck of the Vanguard in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130803,
@@ -3242,7 +3183,7 @@ NS.RegisterNamedMob(66153, {
 -- === END: 66153 ===
 
 -- === ENTRY: 57119 ===
--- generated: f7867f830f93
+-- generated: a2cc77d96555
 NS.RegisterNamedMob(57119, {
     name = "Hozen Ravager",
     subtitle = "Hozen · Slingtail tribe",
@@ -3259,7 +3200,6 @@ NS.RegisterNamedMob(57119, {
     summary = [=[
         Hozen Ravagers are hozen found at the Wreck of the Vanguard in the Jade Forest. They need to be slain to not steal or kill from the Vanguard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130803,
@@ -3311,7 +3251,7 @@ NS.RegisterNamedMob(57119, {
 -- === END: 57119 ===
 
 -- === ENTRY: 55509 ===
--- generated: 1521d6afd834
+-- generated: 13083173d52b
 NS.RegisterNamedMob(55509, {
     name = "Konk",
     subtitle = "Hozen · Forest Hozen",
@@ -3326,7 +3266,6 @@ NS.RegisterNamedMob(55509, {
         { "Status", "Killable" },
     },
     summary = [=[Konk is a hozen located in Nook of Konk of Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116831,
@@ -3346,7 +3285,7 @@ NS.RegisterNamedMob(55509, {
 -- === END: 55509 ===
 
 -- === ENTRY: 58945 ===
--- generated: 37bf328a81b2
+-- generated: 5d354ae8ef79
 NS.RegisterNamedMob(58945, {
     name = "Hozen Nibstabber",
     subtitle = "Hozen",
@@ -3360,7 +3299,6 @@ NS.RegisterNamedMob(58945, {
         { "Location", "Fertile Copse, Jade Forest" },
     },
     summary = [=[Hozen Nibstabbers are hozen located in the Fertile Copse in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115006,
@@ -3390,7 +3328,7 @@ NS.RegisterNamedMob(58945, {
 -- === END: 58945 ===
 
 -- === ENTRY: 50363 ===
--- generated: 9627f9082655
+-- generated: 9f79b10a3999
 NS.RegisterNamedMob(50363, {
     name = "Krax'ik",
     subtitle = "Mantid",
@@ -3406,7 +3344,6 @@ NS.RegisterNamedMob(50363, {
     summary = [=[
         Krax'ik is a rare mantid found in stealth at the top of a cliff in the Thunderwood in Jade Forest. Krax'ik is a pandarian champion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128933,
@@ -3540,7 +3477,7 @@ NS.RegisterNamedMob(50338, {
 -- === END: 50338 ===
 
 -- === ENTRY: 56304 ===
--- generated: 96cd7ab314e8
+-- generated: 500e4521f7e5
 NS.RegisterNamedMob(56304, {
     name = "Mist Creeper",
     subtitle = "Mistlurker",
@@ -3556,7 +3493,6 @@ NS.RegisterNamedMob(56304, {
     summary = [=[
         Mist Creepers are mistlurkers that wander around the Amberfly Bog in the Jade Forest. They are required to be slain for their heart in order to make Dream Brew for potency.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116217,
@@ -3593,7 +3529,7 @@ NS.RegisterNamedMob(56304, {
 -- === END: 56304 ===
 
 -- === ENTRY: 57396 ===
--- generated: 67eb47b36334
+-- generated: ae954e743933
 NS.RegisterNamedMob(57396, {
     name = "Lingering Doubt",
     subtitle = "Sha",
@@ -3609,7 +3545,6 @@ NS.RegisterNamedMob(57396, {
     summary = [=[
         Lingering Doubts are sha that corrupted the Jade Temple Grounds in the Jade Forest. They are assisting the Sha of Doubt to break the seals around the temple along with the Final Doubt. In order to contain the invasion they are killed in The Darkness Around Us.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126128,
@@ -3627,7 +3562,7 @@ NS.RegisterNamedMob(57396, {
 -- === END: 57396 ===
 
 -- === ENTRY: 56447 ===
--- generated: 2dcebbe72835
+-- generated: c50803e3cc80
 NS.RegisterNamedMob(56447, {
     name = "Muck Snapper",
     subtitle = "Dragon turtle",
@@ -3641,7 +3576,6 @@ NS.RegisterNamedMob(56447, {
         { "Status", "Killable" },
     },
     summary = [=[Muck Snappers are dragon turtles located in the Murky Bank in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115161,
@@ -3685,7 +3619,7 @@ NS.RegisterNamedMob(55550, {
 -- === END: 55550 ===
 
 -- === ENTRY: 65003 ===
--- generated: a67006a647b2
+-- generated: adf85ec5e6c7
 NS.RegisterNamedMob(65003, {
     name = "Martar the Not-So-Smart",
     subtitle = "Gnoll",
@@ -3702,7 +3636,6 @@ NS.RegisterNamedMob(65003, {
     summary = [=[
         Martar the Not-So-Smart is a gnoll who patrols in a circle in the open area between Sri-La Village and the Arboretum in the northeastern Jade Forest. He has a chance to drop Martar's Magnifying Glass, which summons him to aid you, as well as several Steamy Romance Novels.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79721,
@@ -3740,7 +3673,7 @@ NS.RegisterNamedMob(65003, {
 -- === END: 65003 ===
 
 -- === ENTRY: 55622 ===
--- generated: 38381e4fd4f3
+-- generated: b7123793103d
 NS.RegisterNamedMob(55622, {
     name = "Dook Ookem",
     subtitle = "Hozen",
@@ -3758,7 +3691,6 @@ NS.RegisterNamedMob(55622, {
 
         He wanted to be chief of the Grookin Hill hozen, but was slain by a Horde adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116845,
@@ -3819,7 +3751,7 @@ NS.RegisterNamedMob(59085, {
 -- === END: 59085 ===
 
 -- === ENTRY: 65883 ===
--- generated: 26c9bc8f013d
+-- generated: 19a02a3b5cb7
 NS.RegisterNamedMob(65883, {
     name = "Gyro-Mechanic Lavenderp",
     subtitle = "Gnome",
@@ -3835,7 +3767,6 @@ NS.RegisterNamedMob(65883, {
     summary = [=[
         Gyro-Mechanic Lavenderp is a gnome located at the Strongarm Airstrip in the Jade Forest. She's a mechanic specialized in gyrocopter upkeep.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131642,
@@ -3869,7 +3800,7 @@ NS.RegisterNamedMob(65883, {
 -- === END: 65883 ===
 
 -- === ENTRY: 59786 ===
--- generated: bce3b21c6306
+-- generated: a2a65ab65f60
 NS.RegisterNamedMob(59786, {
     name = "Lotus Crane",
     subtitle = "Crane",
@@ -3883,7 +3814,6 @@ NS.RegisterNamedMob(59786, {
         { "Status", "Killable" },
     },
     summary = [=[Lotus Cranes are cranes located in Shang's Valley in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -3897,7 +3827,7 @@ NS.RegisterNamedMob(59786, {
 -- === END: 59786 ===
 
 -- === ENTRY: 65628 ===
--- generated: f410cddebf06
+-- generated: db857f64d109
 NS.RegisterNamedMob(65628, {
     name = "Lord Oona",
     subtitle = "Hozen",
@@ -3915,7 +3845,6 @@ NS.RegisterNamedMob(65628, {
 
         He and his crew are a subject of many tales. They are said to have sailed all around the world, defeated kraken, and ventured to a deep underwater kingdom of the naga. Some say there are many Lord Oonas, and that when one dies, another hozen takes his place. In one tale, he drank an elixir of immortality and cannot be killed. In another one, the Oona are all ghosts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120213,
@@ -3943,7 +3872,7 @@ NS.RegisterNamedMob(65628, {
 -- === END: 65628 ===
 
 -- === ENTRY: 66750 ===
--- generated: b8fb33db7d3e
+-- generated: ce3aef9c4fb2
 NS.RegisterNamedMob(66750, {
     name = "Nurse Shark",
     subtitle = "Thresher shark",
@@ -3959,7 +3888,6 @@ NS.RegisterNamedMob(66750, {
     summary = [=[
         Nurse Sharks are thresher sharks located in the waters around the Jade Forest and eastern Krasarang Wilds. They are sometimes accompanied by Shark Pups.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131103,
@@ -3993,7 +3921,7 @@ NS.RegisterNamedMob(56199, {
 -- === END: 56199 ===
 
 -- === ENTRY: 59754 ===
--- generated: e573654b92ce
+-- generated: ff38e73ae7dc
 NS.RegisterNamedMob(59754, {
     name = "Mottled Caterpillar",
     subtitle = "Silkworm",
@@ -4007,7 +3935,6 @@ NS.RegisterNamedMob(59754, {
         { "Status", "Killable" },
     },
     summary = [=[Mottled Caterpillars are silkworms located in Fox Grove in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126026,
@@ -4043,7 +3970,7 @@ NS.RegisterNamedMob(61446, {
 -- === END: 61446 ===
 
 -- === ENTRY: 55790 ===
--- generated: adb6c2a607fd
+-- generated: 95d3c3ca03f6
 NS.RegisterNamedMob(55790, {
     name = "Raging Spirit Beast",
     subtitle = "Named Creature",
@@ -4057,7 +3984,6 @@ NS.RegisterNamedMob(55790, {
     summary = [=[
         Raging Beast Spirits are bear, tiger, and hawk spirits located in Tideview Thicket in the Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115549,
@@ -4104,7 +4030,7 @@ NS.RegisterNamedMob(66147, {
 -- === END: 66147 ===
 
 -- === ENTRY: 58219 ===
--- generated: a9d9a7f02ec6
+-- generated: e7e885cd5cd4
 NS.RegisterNamedMob(58219, {
     name = "Saltback Yearling",
     subtitle = "Dragon turtle",
@@ -4118,7 +4044,6 @@ NS.RegisterNamedMob(58219, {
         { "Status", "Killable" },
     },
     summary = [=[Saltback Yearlings are dragon turtles located at the Windward Isle in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126035,
@@ -4232,7 +4157,7 @@ NS.RegisterNamedMob(55454, {
 -- === END: 55454 ===
 
 -- === ENTRY: 56349 ===
--- generated: 1ab2ef750ad8
+-- generated: a15f2c2fc1eb
 NS.RegisterNamedMob(56349, {
     name = "Puckish Sprite",
     subtitle = "Sprite",
@@ -4248,7 +4173,6 @@ NS.RegisterNamedMob(56349, {
     summary = [=[
         Puckish Sprites are mischievous sprites that are carrying jade and drop three pieces of it on the ground when defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 105871,
@@ -4314,7 +4238,7 @@ NS.RegisterNamedMob(58230, {
 -- === END: 58230 ===
 
 -- === ENTRY: 59084 ===
--- generated: a041d3283189
+-- generated: 1f568330ebe1
 NS.RegisterNamedMob(59084, {
     name = "Pearly Tortoise",
     subtitle = "Dragon turtle",
@@ -4330,7 +4254,6 @@ NS.RegisterNamedMob(59084, {
     summary = [=[
         Pearly Tortoises are dragon turtles found in the Pearl Lake in the Jade Forest. They are required to be slain in Road Rations for their Tortoise Flanks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114965,
@@ -4348,7 +4271,7 @@ NS.RegisterNamedMob(59084, {
 -- === END: 59084 ===
 
 -- === ENTRY: 66622 ===
--- generated: a4e6e3bf9dc3
+-- generated: f4a6823dd482
 NS.RegisterNamedMob(66622, {
     name = "Rakira",
     subtitle = "Tiger",
@@ -4362,7 +4285,6 @@ NS.RegisterNamedMob(66622, {
         { "Status", "Killable" },
     },
     summary = [=[Rakira is a tiger located in a cave accessed from Shang's Valley in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131130,
@@ -4448,7 +4370,7 @@ NS.RegisterNamedMob(66617, {
 -- === END: 66617 ===
 
 -- === ENTRY: 58218 ===
--- generated: 53badc0d502b
+-- generated: 16100df6255d
 NS.RegisterNamedMob(58218, {
     name = "Saltback Turtle",
     subtitle = "Dragon turtle",
@@ -4462,7 +4384,6 @@ NS.RegisterNamedMob(58218, {
         { "Status", "Killable" },
     },
     summary = [=[Saltback Turtles are dragon turtles located at the Windward Isle in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115161,
@@ -4545,7 +4466,7 @@ NS.RegisterNamedMob(64359, {
 -- === END: 64359 ===
 
 -- === ENTRY: 65616 ===
--- generated: e189f63b227d
+-- generated: 806bce07dc73
 NS.RegisterNamedMob(65616, {
     name = "Orchard Needler",
     subtitle = "Wasp",
@@ -4561,7 +4482,6 @@ NS.RegisterNamedMob(65616, {
     summary = [=[
         The Orchard Needler is a wasp that is summoned at a clearing in the north part of the Arboretum in the Jade Forest during Needle Me Not. It drops no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129775,
@@ -4604,7 +4524,7 @@ NS.RegisterNamedMob(59667, {
 -- === END: 59667 ===
 
 -- === ENTRY: shanze_spiritclaw ===
--- generated: 6778a7be5540
+-- generated: c2966b26e413
 NS.RegisterNamedMob("shanze_spiritclaw", {
     name = "Shan'ze Spiritclaw",
     subtitle = "Mogu · Shan'ze",
@@ -4621,7 +4541,6 @@ NS.RegisterNamedMob("shanze_spiritclaw", {
     summary = [=[
         Shan'ze Spiritclaws are mogu found at the Terrace of Ten Thunders in the Jade Forest. During To Bridge Earth and Sky, they attack Pei-Zhi but are killed once his spell with The Tan-Chao is completed, the mogu are killed in an explosion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115510,
@@ -4657,7 +4576,7 @@ NS.RegisterNamedMob("shanze_spiritclaw", {
 -- === END: shanze_spiritclaw ===
 
 -- === ENTRY: 65635 ===
--- generated: a682c5d87009
+-- generated: faf86db06912
 NS.RegisterNamedMob(65635, {
     name = "Shadowfae Trickster",
     subtitle = "Sprite · Shadowfae",
@@ -4672,7 +4591,6 @@ NS.RegisterNamedMob(65635, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowfae Tricksters are sprites located on Windward Isle in the The Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130159,
@@ -4756,7 +4674,7 @@ NS.RegisterNamedMob(59770, {
 -- === END: 59770 ===
 
 -- === ENTRY: 66668 ===
--- generated: 1745679e0801
+-- generated: 15b6dc2b5ed7
 NS.RegisterNamedMob(66668, {
     name = "Sha-Infested Prowler",
     subtitle = "Tiger",
@@ -4772,7 +4690,6 @@ NS.RegisterNamedMob(66668, {
     summary = [=[
         Sha-Infested Prowlers are tigers found in Honeydew Glade in Jade Forest. They are Wary Forest Prowlers transformed by the sha unleashed by the Horde and Alliance conflict.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115083,
@@ -4859,7 +4776,7 @@ NS.RegisterNamedMob(50850, {
 -- === END: 50850 ===
 
 -- === ENTRY: 65613 ===
--- generated: 77fccbddf0b2
+-- generated: 361df068f90e
 NS.RegisterNamedMob(65613, {
     name = "Shadowfae Madcap",
     subtitle = "Sprite · Shadowfae",
@@ -4874,7 +4791,6 @@ NS.RegisterNamedMob(65613, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowfae Madcap is a sprite located on Windward Isle in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130178,
@@ -4894,7 +4810,7 @@ NS.RegisterNamedMob(65613, {
 -- === END: 65613 ===
 
 -- === ENTRY: 66423 ===
--- generated: 0ad599083302
+-- generated: a12f1a09fef9
 NS.RegisterNamedMob(66423, {
     name = "Sha Haunt",
     subtitle = "Sha",
@@ -4911,7 +4827,6 @@ NS.RegisterNamedMob(66423, {
     summary = [=[
         Sha Haunts are sha found at Garrosh'ar Point and Thunder Hold in the Jade Forest. They affected local soldiers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131627,
@@ -4934,7 +4849,7 @@ NS.RegisterNamedMob(66423, {
 -- === END: 66423 ===
 
 -- === ENTRY: 66928 ===
--- generated: 074aeef1c0e6
+-- generated: 80bdf0b09bb9
 NS.RegisterNamedMob(66928, {
     name = "Sha Shooter",
     subtitle = "Sha",
@@ -4948,7 +4863,6 @@ NS.RegisterNamedMob(66928, {
         { "Status", "Killable" },
     },
     summary = [=[Sha Shooters are sha located at Thunder Hold in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131532,
@@ -4985,7 +4899,7 @@ NS.RegisterNamedMob(60013, {
 -- === END: 60013 ===
 
 -- === ENTRY: 59104 ===
--- generated: aa4e49e8029a
+-- generated: 5f457803eb31
 NS.RegisterNamedMob(59104, {
     name = "Shrine Elk",
     subtitle = "Elk",
@@ -4999,7 +4913,6 @@ NS.RegisterNamedMob(59104, {
         { "Status", "Killable" },
     },
     summary = [=[Shrine Elks are elks found at the Shrine of the Dawn in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115848,
@@ -5013,7 +4926,7 @@ NS.RegisterNamedMob(59104, {
 -- === END: 59104 ===
 
 -- === ENTRY: 57389 ===
--- generated: 0c31f0ab76b1
+-- generated: c9cf9b348d94
 NS.RegisterNamedMob(57389, {
     name = "Shadow of Doubt",
     subtitle = "Sha",
@@ -5027,7 +4940,6 @@ NS.RegisterNamedMob(57389, {
         { "Status", "Killable" },
     },
     summary = [=[The Shadow of Doubt is a sha located in the Jade Temple Grounds in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 108918,
@@ -5104,7 +5016,7 @@ NS.RegisterNamedMob(56329, {
 -- === END: 56329 ===
 
 -- === ENTRY: 66424 ===
--- generated: 94e1b1a69352
+-- generated: 3ee190f61ac4
 NS.RegisterNamedMob(66424, {
     name = "Sha Harbinger",
     subtitle = "Sha",
@@ -5121,7 +5033,6 @@ NS.RegisterNamedMob(66424, {
     summary = [=[
         Sha Harbingers are sha summoned by the people's negative emotions at Garrosh'ar Point and Thunder Hold in the Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128872,
@@ -5148,7 +5059,7 @@ NS.RegisterNamedMob(66424, {
 -- === END: 66424 ===
 
 -- === ENTRY: 65614 ===
--- generated: 0b2bc16cfec8
+-- generated: bea71297e14c
 NS.RegisterNamedMob(65614, {
     name = "Seed of Doubt",
     subtitle = "Sha",
@@ -5162,7 +5073,6 @@ NS.RegisterNamedMob(65614, {
         { "Status", "Killable" },
     },
     summary = [=[Seed of Doubt is a sha located in the Widow's Wail in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130144,
@@ -5185,7 +5095,7 @@ NS.RegisterNamedMob(65614, {
 -- === END: 65614 ===
 
 -- === ENTRY: 55279 ===
--- generated: 969b9c970645
+-- generated: ee58513cfc1a
 NS.RegisterNamedMob(55279, {
     name = "Shan'ze Spiritbinder",
     subtitle = "Mogu · Shan'ze",
@@ -5202,7 +5112,6 @@ NS.RegisterNamedMob(55279, {
     summary = [=[
         Shan'ze Spiritbinders are mogu located in the Terrace of Ten Thunders in the Jade Forest. They summon Shan'ze Spirit Apparitions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115417,
@@ -5244,7 +5153,7 @@ NS.RegisterNamedMob(55279, {
 -- === END: 55279 ===
 
 -- === ENTRY: 56595 ===
--- generated: f6851a16d7fa
+-- generated: 82d15227bcb9
 NS.RegisterNamedMob(56595, {
     name = "Stonebound Colossus",
     subtitle = "Terracotta warrior · Stonebound",
@@ -5261,7 +5170,6 @@ NS.RegisterNamedMob(56595, {
     summary = [=[
         Stonebound Colossus is a terracotta warrior located in the Seat of the Spirit Waker in the Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114419,
@@ -5300,7 +5208,7 @@ NS.RegisterNamedMob(55288, {
 -- === END: 55288 ===
 
 -- === ENTRY: 56070 ===
--- generated: bcd968d2cc1d
+-- generated: 1e4d1643112b
 NS.RegisterNamedMob(56070, {
     name = "Silkwood Stalker",
     subtitle = "Bone spider",
@@ -5316,7 +5224,6 @@ NS.RegisterNamedMob(56070, {
     summary = [=[
         Silkwood Stalkers are bone spiders found in the Silkwood in the Jade Forest. They build webs and silk around trees and are required to be slain to avoid travelers from being endangered.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115878,
@@ -5334,7 +5241,7 @@ NS.RegisterNamedMob(56070, {
 -- === END: 56070 ===
 
 -- === ENTRY: 65840 ===
--- generated: fb5911376276
+-- generated: 34b3818bd145
 NS.RegisterNamedMob(65840, {
     name = "Strongarm Airman",
     subtitle = "Dwarf · Alliance air force",
@@ -5351,7 +5258,6 @@ NS.RegisterNamedMob(65840, {
     summary = [=[
         Strongarm Airmen are dwarves located at Strongarm Airstrip in the Jade Forest. They ride Skyfire Gyrocopters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call Airstrike",
@@ -5389,7 +5295,7 @@ NS.RegisterNamedMob(59745, {
 -- === END: 59745 ===
 
 -- === ENTRY: 58212 ===
--- generated: 8639a7d42e39
+-- generated: 818362dda86e
 NS.RegisterNamedMob(58212, {
     name = "Slitherscale Ripper",
     subtitle = "Saurok · Slitherscale tribe",
@@ -5404,7 +5310,6 @@ NS.RegisterNamedMob(58212, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherscale Rippers are saurok located on Windward Isle in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126120,
@@ -5432,7 +5337,7 @@ NS.RegisterNamedMob(58212, {
 -- === END: 58212 ===
 
 -- === ENTRY: 63536 ===
--- generated: 6c9d750b4f9f
+-- generated: ce7e0cf6c47d
 NS.RegisterNamedMob(63536, {
     name = "Slitherscale Lizard-Lord",
     subtitle = "Saurok · Slitherscale tribe",
@@ -5447,7 +5352,6 @@ NS.RegisterNamedMob(63536, {
         { "Status", "Killable" },
     },
     summary = [=[The Slitherscale Lizard-Lord is a saurok located on Windward Isle in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130471,
@@ -5522,7 +5426,7 @@ NS.RegisterNamedMob(58675, {
 -- === END: 58675 ===
 
 -- === ENTRY: 59785 ===
--- generated: fee3c1c3686e
+-- generated: 2a0c3582525c
 NS.RegisterNamedMob(59785, {
     name = "Singing Moth",
     subtitle = "Moth",
@@ -5538,7 +5442,6 @@ NS.RegisterNamedMob(59785, {
     summary = [=[
         Singing Moths are moths located in the Jade Forest. They are found in the areas between Nectarbreeze Orchard and Paw'don Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116034,
@@ -5552,7 +5455,7 @@ NS.RegisterNamedMob(59785, {
 -- === END: 59785 ===
 
 -- === ENTRY: 59744 ===
--- generated: f1b39bcdcf27
+-- generated: 2ee26a66cdbb
 NS.RegisterNamedMob(59744, {
     name = "Silverhorn Yearling",
     subtitle = "Stag",
@@ -5568,7 +5471,6 @@ NS.RegisterNamedMob(59744, {
     summary = [=[
         Silverhorn Yearlings are stags located in the Jade Forest. They are most commonly found in the reaches between Serpent's Heart and Paw'don Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115848,
@@ -5628,7 +5530,7 @@ NS.RegisterNamedMob(56650, {
 -- === END: 56650 ===
 
 -- === ENTRY: 59743 ===
--- generated: 5c99f907fdf4
+-- generated: 0dcd893a6ab5
 NS.RegisterNamedMob(59743, {
     name = "Silverhorn Stag",
     subtitle = "Stag",
@@ -5644,7 +5546,6 @@ NS.RegisterNamedMob(59743, {
     summary = [=[
         Silverhorn Stags are stags located in the Jade Forest. They are most commonly found in the reaches between Serpent's Heart and Paw'don Village.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115821,
@@ -5658,7 +5559,7 @@ NS.RegisterNamedMob(59743, {
 -- === END: 59743 ===
 
 -- === ENTRY: 66000 ===
--- generated: f3831bfe16cf
+-- generated: 28cd82f62a17
 NS.RegisterNamedMob(66000, {
     name = "Strongarm Ace",
     subtitle = "Dwarf · Alliance air force",
@@ -5673,7 +5574,6 @@ NS.RegisterNamedMob(66000, {
         { "Status", "Killable" },
     },
     summary = [=[Strongarm Aces are dwarves located in Strongarm Airstrip in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shrapnel Bomb",
@@ -5701,7 +5601,7 @@ NS.RegisterNamedMob(66000, {
 -- === END: 66000 ===
 
 -- === ENTRY: 63532 ===
--- generated: 22b1df66d772
+-- generated: a9a865239416
 NS.RegisterNamedMob(63532, {
     name = "Slitherscale Eggdrinker",
     subtitle = "Saurok · Slitherscale tribe",
@@ -5716,7 +5616,6 @@ NS.RegisterNamedMob(63532, {
         { "Status", "Killable" },
     },
     summary = [=[Slitherscale Eggdrinkers are saurok located on Windward Isle in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126117,
@@ -5738,7 +5637,7 @@ NS.RegisterNamedMob(63532, {
 -- === END: 63532 ===
 
 -- === ENTRY: 59788 ===
--- generated: 3bb0d889ff43
+-- generated: e8bde39397c6
 NS.RegisterNamedMob(59788, {
     name = "Spirit Darter",
     subtitle = "Faerie dragon",
@@ -5752,7 +5651,6 @@ NS.RegisterNamedMob(59788, {
         { "Status", "Killable" },
     },
     summary = [=[Spirit Darters are faerie dragons found in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 114967,
@@ -5771,7 +5669,7 @@ NS.RegisterNamedMob(59788, {
 -- === END: 59788 ===
 
 -- === ENTRY: 65881 ===
--- generated: 663cf979a32a
+-- generated: 3037864630bf
 NS.RegisterNamedMob(65881, {
     name = "Corporal Jackson Silver",
     subtitle = "Human",
@@ -5787,7 +5685,6 @@ NS.RegisterNamedMob(65881, {
     summary = [=[
         Corporal Jackson Silver is a human hunter serving under Captain Doren at Strongarm Airstrip in The Jade Forest. He is a marksman of the Alliance, so well-known that even General Nazgrim recognizes his name. This, of course, makes him a high-priority target for Horde forces.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129643,
@@ -5857,7 +5754,7 @@ NS.RegisterNamedMob(66898, {
 -- === END: 66898 ===
 
 -- === ENTRY: 68027 ===
--- generated: 18784e575c66
+-- generated: 8600d83e3e0f
 NS.RegisterNamedMob(68027, {
     name = "Sinister Needle",
     subtitle = "Sprite",
@@ -5873,7 +5770,6 @@ NS.RegisterNamedMob(68027, {
     summary = [=[
         Sinister Needles are sprites found up in the mountains east of Binan Village, at the border between the Jade Forest and Kun-Lai Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115358,
@@ -5898,7 +5794,7 @@ NS.RegisterNamedMob(68027, {
 -- === END: 68027 ===
 
 -- === ENTRY: 65906 ===
--- generated: 4f5ee935ceed
+-- generated: 86d3be506ea5
 NS.RegisterNamedMob(65906, {
     name = "Strongarm Laborer",
     subtitle = "Human",
@@ -5915,7 +5811,6 @@ NS.RegisterNamedMob(65906, {
     summary = [=[
         Strongarm Laborers are humans located at the Strongarm Airstrip in the Jade Forest. After the Horde took the base, they are found dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131066,
@@ -5978,7 +5873,7 @@ NS.RegisterNamedMob("thunder_hold_armsman", {
 -- === END: thunder_hold_armsman ===
 
 -- === ENTRY: 65841 ===
--- generated: c879f747a696
+-- generated: bfa27d972b8c
 NS.RegisterNamedMob(65841, {
     name = "Strongarm Private",
     subtitle = "Human",
@@ -5995,7 +5890,6 @@ NS.RegisterNamedMob(65841, {
     summary = [=[
         Strongarm Privates are humans located at the Strongarm Airstrip in the Jade Forest. After the Horde took the base, they are found dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131070,
@@ -6030,7 +5924,7 @@ NS.RegisterNamedMob(65841, {
 -- === END: 65841 ===
 
 -- === ENTRY: 65905 ===
--- generated: 141b2c9e6fea
+-- generated: c57e4c20e3a8
 NS.RegisterNamedMob(65905, {
     name = "Strongarm Lieutenant",
     subtitle = "Human",
@@ -6046,7 +5940,6 @@ NS.RegisterNamedMob(65905, {
     summary = [=[
         Strongarm Lieutenants are humans located in the Strongarm Airstrip in the Jade Forest. After the Horde took the base, they are found dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79732,
@@ -6085,7 +5978,7 @@ NS.RegisterNamedMob(65905, {
 -- === END: 65905 ===
 
 -- === ENTRY: 59742 ===
--- generated: 9c14b63c77ca
+-- generated: ab15a40dee5f
 NS.RegisterNamedMob(59742, {
     name = "Thunderfist Gorilla",
     subtitle = "Gorilla",
@@ -6099,7 +5992,6 @@ NS.RegisterNamedMob(59742, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderfist Gorillas are gorillas located in the Thunderwood in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116007,
@@ -6118,7 +6010,7 @@ NS.RegisterNamedMob(59742, {
 -- === END: 59742 ===
 
 -- === ENTRY: 58895 ===
--- generated: 0d77c71299ac
+-- generated: cee887c33a86
 NS.RegisterNamedMob(58895, {
     name = "Sungraze Behemoth",
     subtitle = "Mushan",
@@ -6135,7 +6027,6 @@ NS.RegisterNamedMob(58895, {
     summary = [=[
         Sungraze Behemoth is a mushan found on the Valley of the Four Winds side of the river that separates Jade Forest from it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130677,
@@ -6192,7 +6083,7 @@ NS.RegisterNamedMob("thunder_hold_cannoneer", {
 -- === END: thunder_hold_cannoneer ===
 
 -- === ENTRY: 65842 ===
--- generated: fa55f741ba7b
+-- generated: 94d9262d0405
 NS.RegisterNamedMob(65842, {
     name = "Strongarm Medic",
     subtitle = "Named Creature",
@@ -6206,7 +6097,6 @@ NS.RegisterNamedMob(65842, {
     summary = [=[
         Strongarm Medics are draenei, gnomes, worgen, and dwarves located in the Strongarm Airstrip in the Jade Forest. After the Horde took the base, they are found dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131068,
@@ -6243,7 +6133,7 @@ NS.RegisterNamedMob(65842, {
 -- === END: 65842 ===
 
 -- === ENTRY: 56444 ===
--- generated: c90a3f05860a
+-- generated: c1d7b9f93a43
 NS.RegisterNamedMob(56444, {
     name = "Tortured Spirit",
     subtitle = "Shade",
@@ -6259,7 +6149,6 @@ NS.RegisterNamedMob(56444, {
     summary = [=[
         Tortured Spirits are shades located in the Den of Sorrow in the Jade Forest. Anduin Wrynn can cleanse their soul revealing that they are jinyu spirits in Rest in Peace.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116293,
@@ -6290,7 +6179,7 @@ NS.RegisterNamedMob(56444, {
 -- === END: 56444 ===
 
 -- === ENTRY: 59747 ===
--- generated: fe1bfa0c9568
+-- generated: fa098936ca71
 NS.RegisterNamedMob(59747, {
     name = "Thunderfist Matriarch",
     subtitle = "Gorilla",
@@ -6304,7 +6193,6 @@ NS.RegisterNamedMob(59747, {
         { "Status", "Killable" },
     },
     summary = [=[Thunderfist Matriarchs are gorillas located in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116007,
@@ -6318,7 +6206,7 @@ NS.RegisterNamedMob(59747, {
 -- === END: 59747 ===
 
 -- === ENTRY: 56198 ===
--- generated: 646fda679fb7
+-- generated: ec985a7f16d1
 NS.RegisterNamedMob(56198, {
     name = "Thicket Stalker",
     subtitle = "Tiger",
@@ -6332,7 +6220,6 @@ NS.RegisterNamedMob(56198, {
         { "Status", "Killable" },
     },
     summary = [=[Thicket Stalkers are tigers located at Tideview Thicket in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115083,
@@ -6351,7 +6238,7 @@ NS.RegisterNamedMob(56198, {
 -- === END: 56198 ===
 
 -- === ENTRY: 56283 ===
--- generated: 552195b186f5
+-- generated: 7dc1c18bd06c
 NS.RegisterNamedMob(56283, {
     name = "Tigerfly",
     subtitle = "Firefly",
@@ -6365,7 +6252,6 @@ NS.RegisterNamedMob(56283, {
         { "Status", "Killable" },
     },
     summary = [=[Tigerflies are fireflies located in Tigers' Wood and Slicky Stream in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115087,
@@ -6411,7 +6297,7 @@ NS.RegisterNamedMob(58698, {
 -- === END: 58698 ===
 
 -- === ENTRY: 59787 ===
--- generated: 2a472ee17515
+-- generated: 7eb677f0d1d3
 NS.RegisterNamedMob(59787, {
     name = "Sunrise Crane",
     subtitle = "Crane",
@@ -6427,7 +6313,6 @@ NS.RegisterNamedMob(59787, {
     summary = [=[
         Sunrise Cranes are cranes located in the Woods of the Lost and near Camp Nooka Nooka in the Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115385,
@@ -6502,7 +6387,7 @@ NS.RegisterNamedMob("thunder_hold_soldier", {
 -- === END: thunder_hold_soldier ===
 
 -- === ENTRY: thunder_hold_laborer ===
--- generated: 19fe3844ac21
+-- generated: 8afa26563504
 NS.RegisterNamedMob("thunder_hold_laborer", {
     name = "Thunder Hold Laborer",
     subtitle = "Human",
@@ -6516,7 +6401,6 @@ NS.RegisterNamedMob("thunder_hold_laborer", {
         { "Status", "Killable" },
     },
     summary = [=[Thunder Hold Laborers are humans located at Thunder Hold in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Throw Bucket of Water",
@@ -6572,7 +6456,7 @@ NS.RegisterNamedMob(65843, {
 -- === END: 65843 ===
 
 -- === ENTRY: 66286 ===
--- generated: e6de2489c55a
+-- generated: 5f19b5ee0976
 NS.RegisterNamedMob(66286, {
     name = "Thunder Hold Mender",
     subtitle = "Named Creature",
@@ -6585,7 +6469,6 @@ NS.RegisterNamedMob(66286, {
         { "Status", "Killable" },
     },
     summary = [=[Thunder Hold Menders are located at the Thunder Hold in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 130436,
@@ -6621,7 +6504,7 @@ NS.RegisterNamedMob(66286, {
 -- === END: 66286 ===
 
 -- === ENTRY: 68026 ===
--- generated: 5028cea9ffeb
+-- generated: 33032feff152
 NS.RegisterNamedMob(68026, {
     name = "Summit Sprite",
     subtitle = "Sprite",
@@ -6637,7 +6520,6 @@ NS.RegisterNamedMob(68026, {
     summary = [=[
         Summit Sprites are sprites found up in the mountains east of Binan Village, at the border between the Jade Forest and Kun-Lai Summit.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115358,
@@ -6736,7 +6618,7 @@ NS.RegisterNamedMob(55238, {
 -- === END: 55238 ===
 
 -- === ENTRY: 59105 ===
--- generated: 33e31a7f13ed
+-- generated: 23621d21d21c
 NS.RegisterNamedMob(59105, {
     name = "Wandering Greenback",
     subtitle = "Crane",
@@ -6752,7 +6634,6 @@ NS.RegisterNamedMob(59105, {
     summary = [=[
         Wandering Greenbacks are cranes located in Dawn's Blossom and the Shrine of the Dawn in the Jade Forest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 23060,
@@ -6808,7 +6689,7 @@ NS.RegisterNamedMob(55290, {
 -- === END: 55290 ===
 
 -- === ENTRY: 65658 ===
--- generated: 1911b619081b
+-- generated: af9bb28fa8bb
 NS.RegisterNamedMob(65658, {
     name = "Widowspawn",
     subtitle = "Bone spider",
@@ -6822,7 +6703,6 @@ NS.RegisterNamedMob(65658, {
         { "Status", "Killable" },
     },
     summary = [=[Widowspawns are bone spiders found in the Widow's Wail in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89905,
@@ -6863,7 +6743,7 @@ NS.RegisterNamedMob(59311, {
 -- === END: 59311 ===
 
 -- === ENTRY: 56820 ===
--- generated: 58f483608bbb
+-- generated: aacb66e0f8e2
 NS.RegisterNamedMob(56820, {
     name = "Water Fiend",
     subtitle = "Water elemental",
@@ -6877,7 +6757,6 @@ NS.RegisterNamedMob(56820, {
         { "Status", "Killable" },
     },
     summary = [=[Water Fiends are water elementals located in the Fountain of the Everseeing in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 116004,
@@ -6921,7 +6800,7 @@ NS.RegisterNamedMob(50808, {
 -- === END: 50808 ===
 
 -- === ENTRY: 56655 ===
--- generated: eda3d4326fd6
+-- generated: 243d4aa010df
 NS.RegisterNamedMob(56655, {
     name = "Wild Huntress",
     subtitle = "Tiger",
@@ -6935,7 +6814,6 @@ NS.RegisterNamedMob(56655, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Huntresses are level 85 tigers found in the Bamboo Wilds of the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19615,
@@ -6979,7 +6857,7 @@ NS.RegisterNamedMob(56655, {
 -- === END: 56655 ===
 
 -- === ENTRY: 65653 ===
--- generated: 7755c5a3aba2
+-- generated: f38c4a9835f8
 NS.RegisterNamedMob(65653, {
     name = "Weeping Widow",
     subtitle = "Bone spider",
@@ -6993,7 +6871,6 @@ NS.RegisterNamedMob(65653, {
         { "Status", "Killable" },
     },
     summary = [=[Weeping Widows are bone spiders found in the Widow's Wail in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 129946,
@@ -7013,7 +6890,7 @@ NS.RegisterNamedMob(65653, {
 -- === END: 65653 ===
 
 -- === ENTRY: 62930 ===
--- generated: b834530bc3d4
+-- generated: a0862b171823
 NS.RegisterNamedMob(62930, {
     name = "Water Sprite",
     subtitle = "Sprite",
@@ -7031,7 +6908,6 @@ NS.RegisterNamedMob(62930, {
 
         When the Goblin Recovery Drone crashed on a small isle, the sprites looted its package. As they did so, several Ice Thorns fell off from their bodies on the ground.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 122301,
@@ -7049,7 +6925,7 @@ NS.RegisterNamedMob(62930, {
 -- === END: 62930 ===
 
 -- === ENTRY: 67071 ===
--- generated: acb6c84cb57b
+-- generated: c451c14ff7ca
 NS.RegisterNamedMob(67071, {
     name = "Wary Forest Prowler",
     subtitle = "Tiger",
@@ -7062,7 +6938,6 @@ NS.RegisterNamedMob(67071, {
         { "Location", "Jade Forest" },
     },
     summary = [=[Wary Forest Prowlers are tigers located in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ferocious Claw",
@@ -7075,7 +6950,7 @@ NS.RegisterNamedMob(67071, {
 -- === END: 67071 ===
 
 -- === ENTRY: 56653 ===
--- generated: fa09ca407ab5
+-- generated: 23f799545861
 NS.RegisterNamedMob(56653, {
     name = "Wild Prowler",
     subtitle = "Tiger",
@@ -7089,7 +6964,6 @@ NS.RegisterNamedMob(56653, {
         { "Status", "Killable" },
     },
     summary = [=[Wild Prowlers are tigers located in the Bamboo Wilds in the Jade Forest.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115083,
@@ -7365,7 +7239,7 @@ NS.RegisterNamedMob(63540, {
 -- === END: 63540 ===
 
 -- === ENTRY: 63538 ===
--- generated: 08641c253237
+-- generated: b04b7ed5bbea
 NS.RegisterNamedMob(63538, {
     name = "Windward Huntress",
     subtitle = "Tiger",
@@ -7381,7 +7255,6 @@ NS.RegisterNamedMob(63538, {
     summary = [=[
         Windward Huntresses are tigers located on Windward Isle in the Jade Forest. They are found in a cave surrounded by Young Windward Tigers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126108,

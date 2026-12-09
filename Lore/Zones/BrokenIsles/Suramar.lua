@@ -24,7 +24,7 @@ NS.RegisterNamedMob(115882, {
 -- === END: 115882 ===
 
 -- === ENTRY: 113102 ===
--- generated: 6194e0074133
+-- generated: 93bb3aae1598
 NS.RegisterNamedMob(113102, {
     name = "Addled Shrinekeeper",
     subtitle = "Banshee",
@@ -38,7 +38,6 @@ NS.RegisterNamedMob(113102, {
         { "Status", "Killable" },
     },
     summary = [=[Addled Shrinekeepers are banshees located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Devouring Shadows",
@@ -51,7 +50,7 @@ NS.RegisterNamedMob(113102, {
 -- === END: 113102 ===
 
 -- === ENTRY: 113043 ===
--- generated: d9960ffd8920
+-- generated: d36ba14e41ee
 NS.RegisterNamedMob(113043, {
     name = "Abyss Watcher",
     subtitle = "Darkglare · Burning Legion",
@@ -67,7 +66,6 @@ NS.RegisterNamedMob(113043, {
         { "Status", "Killable" },
     },
     summary = [=[Abyss Watchers are darkglares located in the Nighthold and its instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224982,
@@ -90,7 +88,7 @@ NS.RegisterNamedMob(113043, {
 -- === END: 113043 ===
 
 -- === ENTRY: 111216 ===
--- generated: b58f3692c950
+-- generated: 10095816a12e
 NS.RegisterNamedMob(111216, {
     name = "Ambervale Darter",
     subtitle = "Frog",
@@ -104,7 +102,6 @@ NS.RegisterNamedMob(111216, {
         { "Status", "Killable" },
     },
     summary = [=[Ambervale Darters are frogs located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poisonous Molt",
@@ -123,7 +120,7 @@ NS.RegisterNamedMob(111216, {
 -- === END: 111216 ===
 
 -- === ENTRY: aargoss ===
--- generated: 49fe839cabd5
+-- generated: f7ff6a11f983
 NS.RegisterNamedMob("aargoss", {
     name = "Aargoss",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -138,7 +135,6 @@ NS.RegisterNamedMob("aargoss", {
         { "Status", "Killable" },
     },
     summary = [=[Aargoss is an eredar in service to the Burning Legion.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231164,
@@ -186,7 +182,7 @@ NS.RegisterNamedMob("aargoss", {
 -- === END: aargoss ===
 
 -- === ENTRY: 112705 ===
--- generated: 18c57f044b93
+-- generated: f10cd48be0d7
 NS.RegisterNamedMob(112705, {
     name = "Achronos",
     subtitle = "Nightborne construct",
@@ -200,7 +196,6 @@ NS.RegisterNamedMob(112705, {
         { "Status", "Killable" },
     },
     summary = [=[Achronos is a nightborne construct located at the closed gates of the Nighthold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203761,
@@ -230,7 +225,7 @@ NS.RegisterNamedMob(112705, {
 -- === END: 112705 ===
 
 -- === ENTRY: 111197 ===
--- generated: 2ef67e601ca3
+-- generated: 6683ab61a732
 NS.RegisterNamedMob(111197, {
     name = "Anax",
     subtitle = "Toad",
@@ -244,7 +239,6 @@ NS.RegisterNamedMob(111197, {
         { "Status", "Killable" },
     },
     summary = [=[Anax is a giant toad located at Meredil in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221412,
@@ -273,7 +267,7 @@ NS.RegisterNamedMob(111197, {
 -- === END: 111197 ===
 
 -- === ENTRY: 106339 ===
--- generated: 453399dc8a28
+-- generated: a01d17fd8a13
 NS.RegisterNamedMob(106339, {
     name = "Abhorrent Artificer",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -288,7 +282,6 @@ NS.RegisterNamedMob(106339, {
         { "Status", "Killable" },
     },
     summary = [=[Abhorrent Artificers are wyrmtongues located in Felsoul Hold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blisterbomb",
@@ -314,7 +307,7 @@ NS.RegisterNamedMob(106339, {
 -- === END: 106339 ===
 
 -- === ENTRY: 101434 ===
--- generated: bdddd0d0c934
+-- generated: 56a76cd479f6
 NS.RegisterNamedMob(101434, {
     name = "Grand Summoner Abraxeton",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -334,7 +327,6 @@ NS.RegisterNamedMob(101434, {
 
         He is later in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11980,
@@ -374,7 +366,7 @@ NS.RegisterNamedMob(101434, {
 -- === END: 101434 ===
 
 -- === ENTRY: 109943 ===
--- generated: a0566817a05d
+-- generated: c24be23001de
 NS.RegisterNamedMob(109943, {
     name = "Ana-Mouz",
     subtitle = "Imp mother · Burning Legion",
@@ -388,7 +380,6 @@ NS.RegisterNamedMob(109943, {
         { "Location", "Suramar" },
     },
     summary = [=[Ana-Mouz can be found in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219254,
@@ -464,7 +455,7 @@ NS.RegisterNamedMob(109943, {
 -- === END: 109943 ===
 
 -- === ENTRY: 110438 ===
--- generated: 5781c4306689
+-- generated: af4af8ed6651
 NS.RegisterNamedMob(110438, {
     name = "Siegemaster Aedrin",
     subtitle = "Nightborne",
@@ -478,7 +469,6 @@ NS.RegisterNamedMob(110438, {
         { "Status", "Killable" },
     },
     summary = [=[Siegemaster Aedrin is a nightborne located in Moon Guard Stronghold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -578,7 +568,7 @@ NS.RegisterNamedMob(110438, {
 -- === END: 110438 ===
 
 -- === ENTRY: 115271 ===
--- generated: 778d6b3a6413
+-- generated: 7ce878eca5aa
 NS.RegisterNamedMob(115271, {
     name = "Ancient Shieldguard",
     subtitle = "Nightborne construct",
@@ -592,7 +582,6 @@ NS.RegisterNamedMob(115271, {
         { "Status", "Killable" },
     },
     summary = [=[Ancient Shieldguard is a nightborne construct located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217434,
@@ -621,7 +610,7 @@ NS.RegisterNamedMob(115271, {
 -- === END: 115271 ===
 
 -- === ENTRY: 113567 ===
--- generated: d0ec505ab0f2
+-- generated: 721fe5b524fe
 NS.RegisterNamedMob(113567, {
     name = "Ambushing Thirster",
     subtitle = "Withered",
@@ -635,7 +624,6 @@ NS.RegisterNamedMob(113567, {
         { "Status", "Killable" },
     },
     summary = [=[Ambushing Thirsters are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nether Touch",
@@ -650,7 +638,7 @@ NS.RegisterNamedMob(113567, {
 -- === END: 113567 ===
 
 -- === ENTRY: 102016 ===
--- generated: 90a0eb86ba43
+-- generated: da971f8d5dc5
 NS.RegisterNamedMob(102016, {
     name = "Ambushing Husk",
     subtitle = "Withered",
@@ -664,7 +652,6 @@ NS.RegisterNamedMob(102016, {
         { "Status", "Killable" },
     },
     summary = [=[Ambushing Husks are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shambling Surge",
@@ -677,7 +664,7 @@ NS.RegisterNamedMob(102016, {
 -- === END: 102016 ===
 
 -- === ENTRY: 106609 ===
--- generated: e397b134501e
+-- generated: 0f3be485f3c3
 NS.RegisterNamedMob(106609, {
     name = "Adolescent Stormwing",
     subtitle = "Storm drake",
@@ -691,7 +678,6 @@ NS.RegisterNamedMob(106609, {
         { "Status", "Killable" },
     },
     summary = [=[Adolescent Stormwings are storm drakes located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Storm Jolt",
@@ -704,7 +690,7 @@ NS.RegisterNamedMob(106609, {
 -- === END: 106609 ===
 
 -- === ENTRY: 104521 ===
--- generated: e0f82985b5d0
+-- generated: dee9fae49e9c
 NS.RegisterNamedMob(104521, {
     name = "Alteria",
     subtitle = "Nightborne",
@@ -718,7 +704,6 @@ NS.RegisterNamedMob(104521, {
         { "Status", "Killable" },
     },
     summary = [=[Alteria is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207199,
@@ -755,7 +740,7 @@ NS.RegisterNamedMob(104521, {
 -- === END: 104521 ===
 
 -- === ENTRY: 115954 ===
--- generated: 8158a413bb64
+-- generated: 4adb1bbc5129
 NS.RegisterNamedMob(115954, {
     name = "Valthis Ama'ran",
     subtitle = "Nightborne · Elisande, Felborne",
@@ -772,7 +757,6 @@ NS.RegisterNamedMob(115954, {
     summary = [=[
         Valthis Ama'ran directly serves Andaris Narassin and is the leader of the felborne stationed at the Felborne Outpost in Suramar. Unwilling to allow the felborne to advance any further First Arcanist Thalyssra has ordered his death.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231558,
@@ -844,7 +828,7 @@ NS.RegisterNamedMob(110906, {
 -- === END: 110906 ===
 
 -- === ENTRY: 114926 ===
--- generated: e6bac362b2d2
+-- generated: 3eb070b9ae83
 NS.RegisterNamedMob(114926, {
     name = "Arcane Sentinel",
     subtitle = "Nightborne construct",
@@ -859,7 +843,6 @@ NS.RegisterNamedMob(114926, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Sentinels are nightborne constructs found in Suramar City in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231250,
@@ -918,7 +901,7 @@ NS.RegisterNamedMob(114926, {
 -- === END: 114926 ===
 
 -- === ENTRY: 116068 ===
--- generated: 47db5042bac6
+-- generated: baf0885efae4
 NS.RegisterNamedMob(116068, {
     name = "Arm of the Magistrix",
     subtitle = "Nightborne construct · Elisande",
@@ -933,7 +916,6 @@ NS.RegisterNamedMob(116068, {
         { "Status", "Killable" },
     },
     summary = [=[The Arm of the Magistrix is a nightborne construct located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231255,
@@ -958,7 +940,7 @@ NS.RegisterNamedMob(116068, {
 -- === END: 116068 ===
 
 -- === ENTRY: 100100 ===
--- generated: 8050510c6975
+-- generated: f829f3807867
 NS.RegisterNamedMob(100100, {
     name = "Axetail Basilisk",
     subtitle = "Basilisk / Humanoid",
@@ -975,7 +957,6 @@ NS.RegisterNamedMob(100100, {
     summary = [=[
         Axetail Basilisks are basilisks located in Azuregale Cove in Suramar. Some are found dead, fed to Har'kess the Insatiable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -1067,7 +1048,7 @@ NS.RegisterNamedMob(99859, {
 -- === END: 99859 ===
 
 -- === ENTRY: 116029 ===
--- generated: b91b066538ea
+-- generated: 54cc4266a2ae
 NS.RegisterNamedMob(116029, {
     name = "Arcane Minion (Suramar)",
     subtitle = "Arcane elemental",
@@ -1084,7 +1065,6 @@ NS.RegisterNamedMob(116029, {
     summary = [=[
         Arcane Minions are arcane elementals located in Suramar. They are summoned by Arcshaper Thorendis and Duskwatch Conjurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 230941,
@@ -1098,7 +1078,7 @@ NS.RegisterNamedMob(116029, {
 -- === END: 116029 ===
 
 -- === ENTRY: 108005 ===
--- generated: 3200cf819c53
+-- generated: 862574959a76
 NS.RegisterNamedMob(108005, {
     name = "Arcane Protector (Suramar)",
     subtitle = "Arcane elemental",
@@ -1112,7 +1092,6 @@ NS.RegisterNamedMob(108005, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Protectors are arcane elementals located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219536,
@@ -1135,7 +1114,7 @@ NS.RegisterNamedMob(108005, {
 -- === END: 108005 ===
 
 -- === ENTRY: 99502 ===
--- generated: 858dd3822081
+-- generated: 183d787085f7
 NS.RegisterNamedMob(99502, {
     name = "Azuregale Zapper",
     subtitle = "Eel",
@@ -1149,7 +1128,6 @@ NS.RegisterNamedMob(99502, {
         { "Status", "Killable" },
     },
     summary = [=[The Azuregale Zapper can be found in Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203447,
@@ -1191,7 +1169,7 @@ NS.RegisterNamedMob(115553, {
 -- === END: 115553 ===
 
 -- === ENTRY: 100595 ===
--- generated: f42461dabce4
+-- generated: 2f765eaea25f
 NS.RegisterNamedMob(100595, {
     name = "Baelbug",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -1206,7 +1184,6 @@ NS.RegisterNamedMob(100595, {
         { "Status", "Killable" },
     },
     summary = [=[Baelbug is a wyrmtongue located at Felsoul Hold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223179,
@@ -1254,7 +1231,7 @@ NS.RegisterNamedMob(125875, {
 -- === END: 125875 ===
 
 -- === ENTRY: 112759 ===
--- generated: 12e5ccbeb73e
+-- generated: cb4b37a172bd
 NS.RegisterNamedMob(112759, {
     name = "Az'jatar",
     subtitle = "Naga brute · Sashj'tar",
@@ -1269,7 +1246,6 @@ NS.RegisterNamedMob(112759, {
         { "Status", "Killable" },
     },
     summary = [=[Az'jatar is a naga brute located at the Sashj'tar Ruins in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Deafening Roar",
@@ -1310,7 +1286,7 @@ NS.RegisterNamedMob(110727, {
 -- === END: 110727 ===
 
 -- === ENTRY: 104242 ===
--- generated: 7e2c8dd998bd
+-- generated: f82225e46e0e
 NS.RegisterNamedMob(104242, {
     name = "Azuregale Paddlefoot",
     subtitle = "Sea turtle",
@@ -1327,7 +1303,6 @@ NS.RegisterNamedMob(104242, {
     summary = [=[
         Azuregale Paddlefoot are sea turtles located in Azuregale Bay in Suramar. One is used to kill Sashj'tar naga with the Sealed Powder Kegs during Timing Is Everything.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80604,
@@ -1341,7 +1316,7 @@ NS.RegisterNamedMob(104242, {
 -- === END: 104242 ===
 
 -- === ENTRY: 109048 ===
--- generated: 93a574ee3f19
+-- generated: 5d8f865cdd52
 NS.RegisterNamedMob(109048, {
     name = "Arcane Engineer",
     subtitle = "Nightborne · Suramar",
@@ -1356,7 +1331,6 @@ NS.RegisterNamedMob(109048, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Engineers are nightborne located in Suramar. They summon Suramar Custodians.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -1381,7 +1355,7 @@ NS.RegisterNamedMob(109048, {
 -- === END: 109048 ===
 
 -- === ENTRY: 100192 ===
--- generated: 4d3c221e8aff
+-- generated: 46164d2b5b10
 NS.RegisterNamedMob(100192, {
     name = "Astoril",
     subtitle = "Nightborne",
@@ -1396,7 +1370,6 @@ NS.RegisterNamedMob(100192, {
         { "Status", "Killable" },
     },
     summary = [=[Astoril is a nightborne located at the Water Gardens of the Grand Promenade in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187221,
@@ -1464,7 +1437,7 @@ NS.RegisterNamedMob(103787, {
 -- === END: 103787 ===
 
 -- === ENTRY: 104576 ===
--- generated: 955218212f86
+-- generated: 128f1169d6fc
 NS.RegisterNamedMob(104576, {
     name = "Azuregale Eel",
     subtitle = "Eel",
@@ -1478,7 +1451,6 @@ NS.RegisterNamedMob(104576, {
         { "Status", "Killable" },
     },
     summary = [=[Azuregale Eels are eels located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167594,
@@ -1496,7 +1468,7 @@ NS.RegisterNamedMob(104576, {
 -- === END: 104576 ===
 
 -- === ENTRY: 116063 ===
--- generated: 829831f8d356
+-- generated: 09b32ee22b60
 NS.RegisterNamedMob(116063, {
     name = "Animated Spellbook",
     subtitle = "Flying tome",
@@ -1512,7 +1484,6 @@ NS.RegisterNamedMob(116063, {
     summary = [=[
         Animated Spellbooks are flying tomes found alongside Duskwatch Conjurers at the Grand Promenade in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231231,
@@ -1641,7 +1612,7 @@ NS.RegisterNamedMob(103518, {
 -- === END: 103518 ===
 
 -- === ENTRY: 113571 ===
--- generated: 647f9119b4bf
+-- generated: b09c194763ae
 NS.RegisterNamedMob(113571, {
     name = "Buried Hoarder",
     subtitle = "Withered",
@@ -1655,7 +1626,6 @@ NS.RegisterNamedMob(113571, {
         { "Status", "Killable" },
     },
     summary = [=[Buried Hoarders are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Withered Woe",
@@ -1689,7 +1659,7 @@ NS.RegisterNamedMob(105653, {
 -- === END: 105653 ===
 
 -- === ENTRY: 111921 ===
--- generated: 713a381aebcc
+-- generated: 0852471e31f8
 NS.RegisterNamedMob(111921, {
     name = "Buried Exile",
     subtitle = "Withered",
@@ -1703,7 +1673,6 @@ NS.RegisterNamedMob(111921, {
         { "Status", "Killable" },
     },
     summary = [=[Buried Exiles are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shambling Surge",
@@ -1810,7 +1779,7 @@ NS.RegisterNamedMob(105656, {
 -- === END: 105656 ===
 
 -- === ENTRY: 112909 ===
--- generated: ddb1e0dd7542
+-- generated: 23d53b65ead1
 NS.RegisterNamedMob(112909, {
     name = "Canyon Cloudwing",
     subtitle = "Hippogryph",
@@ -1824,7 +1793,6 @@ NS.RegisterNamedMob(112909, {
         { "Status", "Killable" },
     },
     summary = [=[Canyon Cloudwing is a hippogryph located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Swoop",
@@ -1841,7 +1809,7 @@ NS.RegisterNamedMob(112909, {
 -- === END: 112909 ===
 
 -- === ENTRY: 107717 ===
--- generated: f7f31dd3d987
+-- generated: d073e855adec
 NS.RegisterNamedMob(107717, {
     name = "Burning Chaplain",
     subtitle = "Shivarra · Burning Legion",
@@ -1856,7 +1824,6 @@ NS.RegisterNamedMob(107717, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Chaplains are shivarra found in Suramar City in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168985,
@@ -1966,7 +1933,7 @@ NS.RegisterNamedMob(99638, {
 -- === END: 99638 ===
 
 -- === ENTRY: 112489 ===
--- generated: 4ebb3198446a
+-- generated: 2f2d0315f5ce
 NS.RegisterNamedMob(112489, {
     name = "Callus",
     subtitle = "Nightborne · Suramar",
@@ -1981,7 +1948,6 @@ NS.RegisterNamedMob(112489, {
         { "Status", "Killable" },
     },
     summary = [=[Callus is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -2152,7 +2118,7 @@ NS.RegisterNamedMob(99882, {
 -- === END: 99882 ===
 
 -- === ENTRY: 113573 ===
--- generated: 79a3ad524b6b
+-- generated: f25c16267f02
 NS.RegisterNamedMob(113573, {
     name = "Cliffclutch Thornwitch",
     subtitle = "Harpy · Cliffclutch",
@@ -2167,7 +2133,6 @@ NS.RegisterNamedMob(113573, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffclutch Thornwitches are harpies located in Tel'anor in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -2260,7 +2225,7 @@ NS.RegisterNamedMob(105650, {
 -- === END: 105650 ===
 
 -- === ENTRY: 99506 ===
--- generated: 4f5bf4d97cf1
+-- generated: 1591cc529712
 NS.RegisterNamedMob(99506, {
     name = "Colossal Striper",
     subtitle = "Grouper",
@@ -2274,7 +2239,6 @@ NS.RegisterNamedMob(99506, {
         { "Status", "Killable" },
     },
     summary = [=[Colossal Stripers are groupers found in the waters of Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117892,
@@ -2292,7 +2256,7 @@ NS.RegisterNamedMob(99506, {
 -- === END: 99506 ===
 
 -- === ENTRY: 113307 ===
--- generated: cb02b407ebb9
+-- generated: f8d9b4ff01ee
 NS.RegisterNamedMob(113307, {
     name = "Chronowraith",
     subtitle = "Arcane wraith",
@@ -2307,7 +2271,6 @@ NS.RegisterNamedMob(113307, {
         { "Status", "Killable" },
     },
     summary = [=[Chronowraiths are arcane wraiths located in the Nighthold and its instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225412,
@@ -2321,7 +2284,7 @@ NS.RegisterNamedMob(113307, {
 -- === END: 113307 ===
 
 -- === ENTRY: 116076 ===
--- generated: 52e67019804e
+-- generated: 43961a914011
 NS.RegisterNamedMob(116076, {
     name = "Conjured Arcane Defender",
     subtitle = "Arcane elemental",
@@ -2335,7 +2298,6 @@ NS.RegisterNamedMob(116076, {
         { "Status", "Killable" },
     },
     summary = [=[Conjured Arcane Defenders are arcane elementals summoned by Duskwatch Conjurers in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232161,
@@ -2354,7 +2316,7 @@ NS.RegisterNamedMob(116076, {
 -- === END: 116076 ===
 
 -- === ENTRY: 113189 ===
--- generated: e5355c8223c5
+-- generated: 0299981481dd
 NS.RegisterNamedMob(113189, {
     name = "Coastal Snapper",
     subtitle = "Dragon turtle",
@@ -2368,7 +2330,6 @@ NS.RegisterNamedMob(113189, {
         { "Status", "Killable" },
     },
     summary = [=[Coastal Snappers are dragon turtles located at Sundered Shoals in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -2382,7 +2343,7 @@ NS.RegisterNamedMob(113189, {
 -- === END: 113189 ===
 
 -- === ENTRY: 105652 ===
--- generated: 6f4e2ab2ca85
+-- generated: 8487815edba6
 NS.RegisterNamedMob(105652, {
     name = "Confined Wind Serpent",
     subtitle = "Wind serpent",
@@ -2395,7 +2356,6 @@ NS.RegisterNamedMob(105652, {
         { "Location", "Menagerie, Suramar" },
     },
     summary = [=[The Confined Wind Serpent can be found in the Menagerie in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205061,
@@ -2421,7 +2381,7 @@ NS.RegisterNamedMob(105652, {
 -- === END: 105652 ===
 
 -- === ENTRY: 105728 ===
--- generated: 50953a0ffd82
+-- generated: 681a2cb97a1f
 NS.RegisterNamedMob(105728, {
     name = "Scythemaster Cil'raman",
     subtitle = "Fal'dorei",
@@ -2435,7 +2395,6 @@ NS.RegisterNamedMob(105728, {
         { "Status", "Killable" },
     },
     summary = [=[Scythemaster Cil'raman is a fal'dorei located in the Falanaar Tunnels in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call of the Brood",
@@ -2461,7 +2420,7 @@ NS.RegisterNamedMob(105728, {
 -- === END: 105728 ===
 
 -- === ENTRY: 104519 ===
--- generated: 3e5e57572f36
+-- generated: 9549843c16a8
 NS.RegisterNamedMob(104519, {
     name = "Colerian",
     subtitle = "Nightborne",
@@ -2476,7 +2435,6 @@ NS.RegisterNamedMob(104519, {
         { "Status", "Killable" },
     },
     summary = [=[Colerian is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207169,
@@ -2511,7 +2469,7 @@ NS.RegisterNamedMob(104519, {
 -- === END: 104519 ===
 
 -- === ENTRY: 98306 ===
--- generated: c095f4dfba7e
+-- generated: 0b4da1e9c1e9
 NS.RegisterNamedMob(98306, {
     name = "Cliffclutch Screecher",
     subtitle = "Harpy · Cliffclutch",
@@ -2526,7 +2484,6 @@ NS.RegisterNamedMob(98306, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffclutch Screechers are harpies located in Tel'anor and the Cliffclutch Roost in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -2592,7 +2549,7 @@ NS.RegisterNamedMob(109670, {
 -- === END: 109670 ===
 
 -- === ENTRY: 113127 ===
--- generated: e9f6aabf827f
+-- generated: 101e4201c46b
 NS.RegisterNamedMob(113127, {
     name = "Cliffwing Skytalon",
     subtitle = "Owl",
@@ -2606,7 +2563,6 @@ NS.RegisterNamedMob(113127, {
         { "Status", "Killable" },
     },
     summary = [=[Cliffwing Skytalons are owls found in western Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 171186,
@@ -2620,7 +2576,7 @@ NS.RegisterNamedMob(113127, {
 -- === END: 113127 ===
 
 -- === ENTRY: 114916 ===
--- generated: e218b2b21c35
+-- generated: 2a5505482125
 NS.RegisterNamedMob(114916, {
     name = "Combat Construct",
     subtitle = "Nightborne construct",
@@ -2636,7 +2592,6 @@ NS.RegisterNamedMob(114916, {
     summary = [=[
         Combat Constructs are nightborne constructs found at the Sanctum of Order in Suramar during Breaching the Sanctum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217434,
@@ -2692,7 +2647,7 @@ NS.RegisterNamedMob(99504, {
 -- === END: 99504 ===
 
 -- === ENTRY: 111651 ===
--- generated: 71b1c1965f4b
+-- generated: 78e27c228f87
 NS.RegisterNamedMob(111651, {
     name = "Degren",
     subtitle = "Nightborne",
@@ -2706,7 +2661,6 @@ NS.RegisterNamedMob(111651, {
         { "Status", "Killable" },
     },
     summary = [=[Degren is a nightborne found in the Gilded Market in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211000,
@@ -2787,7 +2741,7 @@ NS.RegisterNamedMob("dbynn", {
 -- === END: dbynn ===
 
 -- === ENTRY: 100864 ===
--- generated: 3669bb356580
+-- generated: 315943924a70
 NS.RegisterNamedMob(100864, {
     name = "Cora'kar",
     subtitle = "Naga lord · Sashj'tar",
@@ -2802,7 +2756,6 @@ NS.RegisterNamedMob(100864, {
         { "Status", "Killable" },
     },
     summary = [=[Cora'kar is a naga lord located in Muddledeep Cavern in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182347,
@@ -2850,7 +2803,7 @@ NS.RegisterNamedMob(100864, {
 -- === END: 100864 ===
 
 -- === ENTRY: 106349 ===
--- generated: 63c53660b5ac
+-- generated: ac9695236d00
 NS.RegisterNamedMob(106349, {
     name = "Damaged Spell Seeker Construct",
     subtitle = "Nightborne construct",
@@ -2866,7 +2819,6 @@ NS.RegisterNamedMob(106349, {
     summary = [=[
         Damaged Spell Seeker Constructs are nightborne constructs located at the Athenaeum in Suramar. They accompany Artificer Lothaire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -2885,7 +2837,7 @@ NS.RegisterNamedMob(106349, {
 -- === END: 106349 ===
 
 -- === ENTRY: 112016 ===
--- generated: a148f23c0927
+-- generated: 54b7e5872f31
 NS.RegisterNamedMob(112016, {
     name = "Corvelyn",
     subtitle = "Nightborne · House Stelleris",
@@ -2900,7 +2852,6 @@ NS.RegisterNamedMob(112016, {
         { "Status", "Killable" },
     },
     summary = [=[Corvelyn is a nightborne located in Moonlit Landing in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -2962,7 +2913,7 @@ NS.RegisterNamedMob(99653, {
 -- === END: 99653 ===
 
 -- === ENTRY: 111649 ===
--- generated: ae8d86d004b2
+-- generated: 3753f7261cdd
 NS.RegisterNamedMob(111649, {
     name = "Ambassador D'vwinn",
     subtitle = "Inquisitor · Burning Legion",
@@ -2977,7 +2928,6 @@ NS.RegisterNamedMob(111649, {
         { "Status", "Killable" },
     },
     summary = [=[Ambassador D'vwinn is an inquisitor found in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowfrost Shard",
@@ -3000,7 +2950,7 @@ NS.RegisterNamedMob(111649, {
 -- === END: 111649 ===
 
 -- === ENTRY: 97729 ===
--- generated: 98e57b718e91
+-- generated: aa80a9aeb493
 NS.RegisterNamedMob(97729, {
     name = "Disturbed Apparition",
     subtitle = "Spectre",
@@ -3014,7 +2964,6 @@ NS.RegisterNamedMob(97729, {
         { "Status", "Killable" },
     },
     summary = [=[Disturbed Apparitions are spectres located in Tel'anor in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215559,
@@ -3052,7 +3001,7 @@ NS.RegisterNamedMob(97729, {
 -- === END: 97729 ===
 
 -- === ENTRY: 106764 ===
--- generated: 4ad188f4c642
+-- generated: e3cda00dc1f4
 NS.RegisterNamedMob(106764, {
     name = "Darkfiend Despoiler",
     subtitle = "Satyr · Darkfiend",
@@ -3067,7 +3016,6 @@ NS.RegisterNamedMob(106764, {
         { "Status", "Killable" },
     },
     summary = [=[Darkfiend Despoilers are satyrs located in Dappled Hollow in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217124,
@@ -3090,7 +3038,7 @@ NS.RegisterNamedMob(106764, {
 -- === END: 106764 ===
 
 -- === ENTRY: verstok_darkbough ===
--- generated: ab225b38ee9f
+-- generated: 1f7ed0b418dc
 NS.RegisterNamedMob("verstok_darkbough", {
     name = "Verstok Darkbough",
     subtitle = "Night elf · Ashen",
@@ -3109,7 +3057,6 @@ NS.RegisterNamedMob("verstok_darkbough", {
 
         He first appears at Ashamane's Gate where he implored his master Delandros Shimmermoon to take immediate action. Delandros refuses and wants to protect his druids first, so Verstok rushes off to Ashamane's Fall to protect the Fangs of Ashamane. Once the demon threat is averted from Mistvale, the druid adventurer enters the Fall as Verstok grabs the Fangs and escapes, denying Algromon his prize. After the pit lord's death, Delandros sent the hero to track down Verstok and the Fangs. They did so and found Verstok in the Broken Cloister of the Temple of Fal'adora in Suramar, maddened and paranoid due to the power of the Fangs. The druid hero had to fight Verstok who refused to release the Fangs, escaping deeper into the Shattered Locus where he fell into Webmistress Shinaris' web trap. Once the fal'dorei was killed, Verstok was released, came to his senses, and released the Fangs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217364,
@@ -3162,7 +3109,7 @@ NS.RegisterNamedMob("verstok_darkbough", {
 -- === END: verstok_darkbough ===
 
 -- === ENTRY: 112325 ===
--- generated: b3b43a04d8b9
+-- generated: 8a713da58f12
 NS.RegisterNamedMob(112325, {
     name = "Dark Felstalker (Suramar)",
     subtitle = "Felstalker · Burning Legion",
@@ -3177,7 +3124,6 @@ NS.RegisterNamedMob(112325, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Felstalkers are felstalkers summoned by Grand Summoner Abraxeton in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 169883,
@@ -3223,7 +3169,7 @@ NS.RegisterNamedMob(111003, {
 -- === END: 111003 ===
 
 -- === ENTRY: 114914 ===
--- generated: 4ea1b5331733
+-- generated: 0fab4afca110
 NS.RegisterNamedMob(114914, {
     name = "Dalion",
     subtitle = "Nightborne · Duskwatch",
@@ -3240,7 +3186,6 @@ NS.RegisterNamedMob(114914, {
     summary = [=[
         Dalion is a nightborne and an objective of Breaching the Sanctum, he will appear at the entrance to the Sanctum of Order after the mana generators for the barrier have been destroyed and Andaris calls for him, he is accompanied by two Duskwatch Spellblockers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 230244,
@@ -3270,7 +3215,7 @@ NS.RegisterNamedMob(114914, {
 -- === END: 114914 ===
 
 -- === ENTRY: coryn ===
--- generated: a3cdc6d61036
+-- generated: e8cb80c62b33
 NS.RegisterNamedMob("coryn", {
     name = "Coryn",
     subtitle = "Nightborne · House Stelleris",
@@ -3285,7 +3230,6 @@ NS.RegisterNamedMob("coryn", {
         { "Status", "Killable" },
     },
     summary = [=[Coryn Stelleris is a nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -3340,7 +3284,7 @@ NS.RegisterNamedMob(112905, {
 -- === END: 112905 ===
 
 -- === ENTRY: 113184 ===
--- generated: bc160cb39f93
+-- generated: b917d0a827a2
 NS.RegisterNamedMob(113184, {
     name = "Cunning Bushtail",
     subtitle = "Fox",
@@ -3354,7 +3298,6 @@ NS.RegisterNamedMob(113184, {
         { "Status", "Killable" },
     },
     summary = [=[Cunning Bushtails are foxes found around Meredil in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79853,
@@ -3393,7 +3336,7 @@ NS.RegisterNamedMob(102999, {
 -- === END: 102999 ===
 
 -- === ENTRY: 113765 ===
--- generated: 4e65f192b218
+-- generated: 34c4d2ca32e0
 NS.RegisterNamedMob(113765, {
     name = "Doomguard Felbreather",
     subtitle = "Doomguard · Burning Legion",
@@ -3409,7 +3352,6 @@ NS.RegisterNamedMob(113765, {
     summary = [=[
         The Doomguard Felbreather can be found in the city of Suramar. It can be seen exhaling fel on some nightborne, transforming them into felborne.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185493,
@@ -3445,7 +3387,7 @@ NS.RegisterNamedMob(113765, {
 -- === END: 113765 ===
 
 -- === ENTRY: 110954 ===
--- generated: eae222e3a78f
+-- generated: 1e4e29f42653
 NS.RegisterNamedMob(110954, {
     name = "Leystalker Dro",
     subtitle = "Nightborne",
@@ -3459,7 +3401,6 @@ NS.RegisterNamedMob(110954, {
         { "Status", "Killable" },
     },
     summary = [=[Leystalker Dro is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218309,
@@ -3511,7 +3452,7 @@ NS.RegisterNamedMob(94282, {
 -- === END: 94282 ===
 
 -- === ENTRY: 106647 ===
--- generated: 075636dda961
+-- generated: bf1b7efe5952
 NS.RegisterNamedMob(106647, {
     name = "Dreadflame Swarmer",
     subtitle = "Felbat · Burning Legion",
@@ -3526,7 +3467,6 @@ NS.RegisterNamedMob(106647, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadflame Swarmers are felbats located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting Bite",
@@ -3543,7 +3483,7 @@ NS.RegisterNamedMob(106647, {
 -- === END: 106647 ===
 
 -- === ENTRY: 113052 ===
--- generated: ee6ebfe85a65
+-- generated: 9e685baf858d
 NS.RegisterNamedMob(113052, {
     name = "Dreadguard (Nighthold)",
     subtitle = "Doomguard",
@@ -3558,7 +3498,6 @@ NS.RegisterNamedMob(113052, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadguards are doomguard located in the Nighthold and its instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224995,
@@ -3577,7 +3516,7 @@ NS.RegisterNamedMob(113052, {
 -- === END: 113052 ===
 
 -- === ENTRY: 115594 ===
--- generated: 72a68c6009b6
+-- generated: dfe6e4ca071b
 NS.RegisterNamedMob(115594, {
     name = "Duskwatch Adjudicator",
     subtitle = "Nightborne · Duskwatch",
@@ -3593,7 +3532,6 @@ NS.RegisterNamedMob(115594, {
         { "Status", "Killable" },
     },
     summary = [=[The Duskwatch Adjudicators are nightborne found in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226069,
@@ -3644,7 +3582,7 @@ NS.RegisterNamedMob(115594, {
 -- === END: 115594 ===
 
 -- === ENTRY: 113707 ===
--- generated: 977030d96699
+-- generated: e6d0102bd240
 NS.RegisterNamedMob(113707, {
     name = "Duskwatch Astralite",
     subtitle = "Nightborne · Duskwatch",
@@ -3660,7 +3598,6 @@ NS.RegisterNamedMob(113707, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Astralites are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226687,
@@ -3710,7 +3647,7 @@ NS.RegisterNamedMob(113707, {
 -- === END: 113707 ===
 
 -- === ENTRY: 109782 ===
--- generated: f4a5d80f4097
+-- generated: 1a92560bc52f
 NS.RegisterNamedMob(109782, {
     name = "Arcanist Doralin",
     subtitle = "Nightborne · Suramar",
@@ -3725,7 +3662,6 @@ NS.RegisterNamedMob(109782, {
         { "Status", "Killable" },
     },
     summary = [=[Arcanist Doralin is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -3744,7 +3680,7 @@ NS.RegisterNamedMob(109782, {
 -- === END: 109782 ===
 
 -- === ENTRY: 97732 ===
--- generated: 6bbbf549915c
+-- generated: b28159754558
 NS.RegisterNamedMob(97732, {
     name = "Disturbed Spectre",
     subtitle = "Night elf · Highborne",
@@ -3760,7 +3696,6 @@ NS.RegisterNamedMob(97732, {
         { "Status", "Killable" },
     },
     summary = [=[Disturbed Spectres are night elf ghosts located in Tel'anor in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215552,
@@ -3802,7 +3737,7 @@ NS.RegisterNamedMob(97732, {
 -- === END: 97732 ===
 
 -- === ENTRY: 107333 ===
--- generated: cce41c2864d0
+-- generated: c76205509948
 NS.RegisterNamedMob(107333, {
     name = "Overseer Durant",
     subtitle = "Nightborne · Elisande",
@@ -3821,7 +3756,6 @@ NS.RegisterNamedMob(107333, {
 
         During the events of the Nightfallen rebellion, he accused Margaux of treason and had her executed on the spot, which sparked outrage among the rebels when the news was delivered to them. They quickly set about avenging Margaux's death and assassinated Durant shortly afterwards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -3848,7 +3782,7 @@ NS.RegisterNamedMob(107333, {
 -- === END: 107333 ===
 
 -- === ENTRY: 113633 ===
--- generated: 52f2db84b356
+-- generated: 1e861a567550
 NS.RegisterNamedMob(113633, {
     name = "Doomguard Executioner",
     subtitle = "Doomguard · Burning Legion",
@@ -3863,7 +3797,6 @@ NS.RegisterNamedMob(113633, {
         { "Status", "Killable" },
     },
     summary = [=[Doomguard Executioners are doomguard found in Suramar City in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185493,
@@ -3898,7 +3831,7 @@ NS.RegisterNamedMob(113633, {
 -- === END: 113633 ===
 
 -- === ENTRY: 106275 ===
--- generated: a83cbd24171d
+-- generated: 7d4323b68553
 NS.RegisterNamedMob(106275, {
     name = "Commander Domitille",
     subtitle = "Nightborne",
@@ -3916,7 +3849,6 @@ NS.RegisterNamedMob(106275, {
 
         She can be killed for Commander Domitille's Helm, which starts Zealot's Dues.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -3950,7 +3882,7 @@ NS.RegisterNamedMob(106275, {
 -- === END: 106275 ===
 
 -- === ENTRY: 111110 ===
--- generated: a0336a8025e0
+-- generated: 9087498e894e
 NS.RegisterNamedMob(111110, {
     name = "Downfall (felbat)",
     subtitle = "Felbat",
@@ -3966,7 +3898,6 @@ NS.RegisterNamedMob(111110, {
     summary = [=[
         Downfall is a felbat located high above Felsoul Hold in Suramar. It can only be battled by Havoc demon hunters, by giving Candrael's Charm to Candrael Twinshadow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221204,
@@ -3984,7 +3915,7 @@ NS.RegisterNamedMob(111110, {
 -- === END: 111110 ===
 
 -- === ENTRY: 106646 ===
--- generated: dded0f8dd7ae
+-- generated: be1732b7f4c7
 NS.RegisterNamedMob(106646, {
     name = "Dreadguard Sentry",
     subtitle = "Felguard · Burning Legion",
@@ -4001,7 +3932,6 @@ NS.RegisterNamedMob(106646, {
     summary = [=[
         The Dreadguard Sentry is a felguard found at Felsoul Hold in Suramar during stage 4 of Dark Whispers (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 170068,
@@ -4022,7 +3952,7 @@ NS.RegisterNamedMob(106646, {
 -- === END: 106646 ===
 
 -- === ENTRY: 115249 ===
--- generated: 9b3b83e6cea0
+-- generated: ad07ad83b7bd
 NS.RegisterNamedMob(115249, {
     name = "Duskwatch Auditor",
     subtitle = "Nightborne · Duskwatch",
@@ -4037,7 +3967,6 @@ NS.RegisterNamedMob(115249, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Auditors are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -4123,7 +4052,7 @@ NS.RegisterNamedMob(114767, {
 -- === END: 114767 ===
 
 -- === ENTRY: 111045 ===
--- generated: 5b0b62fd4451
+-- generated: 4b286c956f9a
 NS.RegisterNamedMob(111045, {
     name = "Drunken Reveler",
     subtitle = "Nightborne · Suramar",
@@ -4139,7 +4068,6 @@ NS.RegisterNamedMob(111045, {
         { "Status", "Killable" },
     },
     summary = [=[Drunken Revelers are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wild Punch",
@@ -4192,7 +4120,7 @@ NS.RegisterNamedMob(109657, {
 -- === END: 109657 ===
 
 -- === ENTRY: 106958 ===
--- generated: bb5e188f5221
+-- generated: 1b1fe0d11f58
 NS.RegisterNamedMob(106958, {
     name = "Dreadfall Infernal",
     subtitle = "Infernal · Burning Legion",
@@ -4209,7 +4137,6 @@ NS.RegisterNamedMob(106958, {
     summary = [=[
         The Dreadfall Infernal is an infernal that spawns at Felsoul Hold in Suramar during stage 5 of Dark Whispers (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 212376,
@@ -4228,7 +4155,7 @@ NS.RegisterNamedMob(106958, {
 -- === END: 106958 ===
 
 -- === ENTRY: duskwatch_defender ===
--- generated: ea9ab154e396
+-- generated: 7d0e35e39adf
 NS.RegisterNamedMob("duskwatch_defender", {
     name = "Duskwatch Defender",
     subtitle = "Nightborne · Duskwatch",
@@ -4243,7 +4170,6 @@ NS.RegisterNamedMob("duskwatch_defender", {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Defenders are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210868,
@@ -4270,7 +4196,7 @@ NS.RegisterNamedMob("duskwatch_defender", {
 -- === END: duskwatch_defender ===
 
 -- === ENTRY: 114910 ===
--- generated: fcdf0ebf4c3b
+-- generated: 0737c6303952
 NS.RegisterNamedMob(114910, {
     name = "Duskwatch Bladedancer",
     subtitle = "Nightborne · Duskwatch",
@@ -4285,7 +4211,6 @@ NS.RegisterNamedMob(114910, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Bladedancers are nightborne located in Suramar City during Breaching the Sanctum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214268,
@@ -4315,7 +4240,7 @@ NS.RegisterNamedMob(114910, {
 -- === END: 114910 ===
 
 -- === ENTRY: 116013 ===
--- generated: f1a6330d527a
+-- generated: 90263c506f66
 NS.RegisterNamedMob(116013, {
     name = "Duskwatch Punisher",
     subtitle = "Nightborne · Duskwatch",
@@ -4331,7 +4256,6 @@ NS.RegisterNamedMob(116013, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Punishers are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204227,
@@ -4389,7 +4313,7 @@ NS.RegisterNamedMob(116013, {
 -- === END: 116013 ===
 
 -- === ENTRY: 112671 ===
--- generated: 36e8995f886f
+-- generated: 959e493790d2
 NS.RegisterNamedMob(112671, {
     name = "Duskwatch Battle-Magus",
     subtitle = "Nightborne · Duskwatch",
@@ -4407,7 +4331,6 @@ NS.RegisterNamedMob(112671, {
     summary = [=[
         Duskwatch Battle-Magi are nightborne first seen in the Nighthold of Suramar City, its instance, as well as the Grand Promenade briefly during Down to Business.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231250,
@@ -4470,7 +4393,7 @@ NS.RegisterNamedMob(112671, {
 -- === END: 112671 ===
 
 -- === ENTRY: 116042 ===
--- generated: 3dc34aa5b818
+-- generated: 86204e55e124
 NS.RegisterNamedMob(116042, {
     name = "Duskwatch Infiltrator",
     subtitle = "Nightborne · Duskwatch",
@@ -4485,7 +4408,6 @@ NS.RegisterNamedMob(116042, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Infiltrators are nightborne located in the Crimson Thicket in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232060,
@@ -4544,7 +4466,7 @@ NS.RegisterNamedMob("duskwatch_outrider", {
 -- === END: duskwatch_outrider ===
 
 -- === ENTRY: 114472 ===
--- generated: d2d3e5beb24d
+-- generated: 2b68dd55ac2f
 NS.RegisterNamedMob(114472, {
     name = "Duskwatch Highblade",
     subtitle = "Nightborne · Duskwatch",
@@ -4560,7 +4482,6 @@ NS.RegisterNamedMob(114472, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Highblades are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214268,
@@ -4620,7 +4541,7 @@ NS.RegisterNamedMob(114472, {
 -- === END: 114472 ===
 
 -- === ENTRY: 115550 ===
--- generated: c857dbdedd1c
+-- generated: 9093deb02771
 NS.RegisterNamedMob(115550, {
     name = "Duskwatch Marauder",
     subtitle = "Nightborne · Duskwatch, Felborne",
@@ -4636,7 +4557,6 @@ NS.RegisterNamedMob(115550, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Marauders are felborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232212,
@@ -4673,7 +4593,7 @@ NS.RegisterNamedMob(115550, {
 -- === END: 115550 ===
 
 -- === ENTRY: 110418 ===
--- generated: 03cf7465f8da
+-- generated: 28e9ffb889f2
 NS.RegisterNamedMob(110418, {
     name = "Duskwatch Inquisitor",
     subtitle = "Nightborne · Duskwatch",
@@ -4690,7 +4610,6 @@ NS.RegisterNamedMob(110418, {
     summary = [=[
         Duskwatch Inquisitors are nightborne elves that can be found in the upper rooftops of Starcaller Retreat in the city of Suramar. They accompany Auditor Yvenne and can be killed for the quest Asset Security.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -4715,7 +4634,7 @@ NS.RegisterNamedMob(110418, {
 -- === END: 110418 ===
 
 -- === ENTRY: 114480 ===
--- generated: 5fe90990bcd5
+-- generated: aa74ceab1a50
 NS.RegisterNamedMob(114480, {
     name = "Duskwatch Observer",
     subtitle = "Nightborne · Duskwatch",
@@ -4732,7 +4651,6 @@ NS.RegisterNamedMob(114480, {
     summary = [=[
         Duskwatch Observers are nightborne located in Evermoon Commons and Evermoon Bazaar of Suramar City in Suramar. They are accompanied by Tamed Owls and Elemental Servants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -4776,7 +4694,7 @@ NS.RegisterNamedMob(114480, {
 -- === END: 114480 ===
 
 -- === ENTRY: 106032 ===
--- generated: bb12838a8a11
+-- generated: 55a1677e8010
 NS.RegisterNamedMob(106032, {
     name = "Duskwatch Battlemaster",
     subtitle = "Nightborne · Duskwatch",
@@ -4792,7 +4710,6 @@ NS.RegisterNamedMob(106032, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Battlemasters are nightborne located in Suramar City. They ride manasabers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -4842,7 +4759,7 @@ NS.RegisterNamedMob(106032, {
 -- === END: 106032 ===
 
 -- === ENTRY: 114924 ===
--- generated: 629434d6248c
+-- generated: c4d246383c8a
 NS.RegisterNamedMob(114924, {
     name = "Duskwatch Saberguard",
     subtitle = "Nightborne · Duskwatch",
@@ -4858,7 +4775,6 @@ NS.RegisterNamedMob(114924, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Saberguards are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -4890,7 +4806,7 @@ NS.RegisterNamedMob(114924, {
 -- === END: 114924 ===
 
 -- === ENTRY: 108096 ===
--- generated: dc97d9c967cb
+-- generated: c98f0c1f8570
 NS.RegisterNamedMob(108096, {
     name = "Duskwatch Scion",
     subtitle = "Nightborne · Duskwatch",
@@ -4905,7 +4821,6 @@ NS.RegisterNamedMob(108096, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Scions are nightborne found in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -4935,7 +4850,7 @@ NS.RegisterNamedMob(108096, {
 -- === END: 108096 ===
 
 -- === ENTRY: duskwatch_orbitist ===
--- generated: 82d59511b841
+-- generated: 4b382e1b540f
 NS.RegisterNamedMob("duskwatch_orbitist", {
     name = "Duskwatch Orbitist",
     subtitle = "Nightborne · Duskwatch",
@@ -4950,7 +4865,6 @@ NS.RegisterNamedMob("duskwatch_orbitist", {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Orbitists are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -5018,7 +4932,7 @@ NS.RegisterNamedMob("duskwatch_orbitist", {
 -- === END: duskwatch_orbitist ===
 
 -- === ENTRY: duskwatch_moonscythe ===
--- generated: 5928a4273885
+-- generated: 4446aff61059
 NS.RegisterNamedMob("duskwatch_moonscythe", {
     name = "Duskwatch Moonscythe",
     subtitle = "Nightborne · Duskwatch",
@@ -5033,7 +4947,6 @@ NS.RegisterNamedMob("duskwatch_moonscythe", {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Moonscythes are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -5090,7 +5003,7 @@ NS.RegisterNamedMob("duskwatch_moonscythe", {
 -- === END: duskwatch_moonscythe ===
 
 -- === ENTRY: duskwatch_executor ===
--- generated: 0ba297d6a90a
+-- generated: a98937a096cf
 NS.RegisterNamedMob("duskwatch_executor", {
     name = "Duskwatch Executor",
     subtitle = "Nightborne · Duskwatch",
@@ -5105,7 +5018,6 @@ NS.RegisterNamedMob("duskwatch_executor", {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Executors are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -5172,7 +5084,7 @@ NS.RegisterNamedMob("duskwatch_executor", {
 -- === END: duskwatch_executor ===
 
 -- === ENTRY: duskwatch_enforcer ===
--- generated: 916c3c273aba
+-- generated: 436de3dfe96b
 NS.RegisterNamedMob("duskwatch_enforcer", {
     name = "Duskwatch Enforcer",
     subtitle = "Nightborne · Duskwatch",
@@ -5187,7 +5099,6 @@ NS.RegisterNamedMob("duskwatch_enforcer", {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Enforcers are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -5217,7 +5128,7 @@ NS.RegisterNamedMob("duskwatch_enforcer", {
 -- === END: duskwatch_enforcer ===
 
 -- === ENTRY: 116050 ===
--- generated: adfab2f2558c
+-- generated: bcd87dd4b8c7
 NS.RegisterNamedMob(116050, {
     name = "Duskwatch Conjurer",
     subtitle = "Nightborne · Duskwatch",
@@ -5234,7 +5145,6 @@ NS.RegisterNamedMob(116050, {
     summary = [=[
         Duskwatch Conjurers are nightborne located in Suramar City. They summon Conjured Arcane Defenders and Arcane Minions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231053,
@@ -5266,7 +5176,7 @@ NS.RegisterNamedMob(116050, {
 -- === END: 116050 ===
 
 -- === ENTRY: 115562 ===
--- generated: 7bd742f8b884
+-- generated: 633c5dbbc7f6
 NS.RegisterNamedMob(115562, {
     name = "Duskwatch Felblade",
     subtitle = "Nightborne · Duskwatch, Felborne",
@@ -5282,7 +5192,6 @@ NS.RegisterNamedMob(115562, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Felblades are felborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232220,
@@ -5329,7 +5238,7 @@ NS.RegisterNamedMob(115562, {
 -- === END: 115562 ===
 
 -- === ENTRY: 113738 ===
--- generated: 81ca8c620297
+-- generated: cb226d049864
 NS.RegisterNamedMob(113738, {
     name = "Duskwatch Moonmage",
     subtitle = "Nightborne · Duskwatch",
@@ -5344,7 +5253,6 @@ NS.RegisterNamedMob(113738, {
         { "Status", "Killable" },
     },
     summary = [=[The Duskwatch Moonmages are nightborne found in Artisan's Gallery of Suramar City in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226407,
@@ -5408,7 +5316,7 @@ NS.RegisterNamedMob(103140, {
 -- === END: 103140 ===
 
 -- === ENTRY: 112675 ===
--- generated: c4b9a38c6bcc
+-- generated: 140056030d4c
 NS.RegisterNamedMob(112675, {
     name = "Duskwatch Sentinel",
     subtitle = "Nightborne · Duskwatch",
@@ -5424,7 +5332,6 @@ NS.RegisterNamedMob(112675, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Sentinels are nightborne located in Suramar City - inside the Nighthold and its instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224483,
@@ -5440,7 +5347,7 @@ NS.RegisterNamedMob(112675, {
 -- === END: 112675 ===
 
 -- === ENTRY: 116815 ===
--- generated: d4ec820d2b85
+-- generated: afd237be584d
 NS.RegisterNamedMob(116815, {
     name = "Duskwatch Spellblade",
     subtitle = "Nightborne · Duskwatch",
@@ -5455,7 +5362,6 @@ NS.RegisterNamedMob(116815, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Spellblades are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232665,
@@ -5480,7 +5386,7 @@ NS.RegisterNamedMob(116815, {
 -- === END: 116815 ===
 
 -- === ENTRY: 107661 ===
--- generated: 91a30d19eeca
+-- generated: 173dfe2e7a98
 NS.RegisterNamedMob(107661, {
     name = "Elemental Conjuration",
     subtitle = "Arcane elemental",
@@ -5494,7 +5400,6 @@ NS.RegisterNamedMob(107661, {
         { "Status", "Killable" },
     },
     summary = [=[Elemental Conjurations are arcane elementals summoned by Fal'dorei Conjurers in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213806,
@@ -5510,7 +5415,7 @@ NS.RegisterNamedMob(107661, {
 -- === END: 107661 ===
 
 -- === ENTRY: 115216 ===
--- generated: 36afebc0f548
+-- generated: d634209585ee
 NS.RegisterNamedMob(115216, {
     name = "Duskwatch Veteran",
     subtitle = "Nightborne · Duskwatch",
@@ -5525,7 +5430,6 @@ NS.RegisterNamedMob(115216, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Veterans are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214268,
@@ -5555,7 +5459,7 @@ NS.RegisterNamedMob(115216, {
 -- === END: 115216 ===
 
 -- === ENTRY: duskwatch_spell_fencer ===
--- generated: 639e4a23f08d
+-- generated: c352e8d99261
 NS.RegisterNamedMob("duskwatch_spell_fencer", {
     name = "Duskwatch Spell-Fencer",
     subtitle = "Nightborne · Duskwatch",
@@ -5570,7 +5474,6 @@ NS.RegisterNamedMob("duskwatch_spell_fencer", {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Spell-Fencers are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -5605,7 +5508,7 @@ NS.RegisterNamedMob("duskwatch_spell_fencer", {
 -- === END: duskwatch_spell_fencer ===
 
 -- === ENTRY: duskwatch_shroud ===
--- generated: 1f6d98829b0a
+-- generated: 467fb9a54e6b
 NS.RegisterNamedMob("duskwatch_shroud", {
     name = "Duskwatch Shroud",
     subtitle = "Nightborne · Duskwatch",
@@ -5620,7 +5523,6 @@ NS.RegisterNamedMob("duskwatch_shroud", {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Shrouds are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -5671,7 +5573,7 @@ NS.RegisterNamedMob("duskwatch_shroud", {
 -- === END: duskwatch_shroud ===
 
 -- === ENTRY: 109652 ===
--- generated: 391e9acd396e
+-- generated: 59f439d3825e
 NS.RegisterNamedMob(109652, {
     name = "Duskwatch Warpcaster",
     subtitle = "Nightborne · Duskwatch",
@@ -5687,7 +5589,6 @@ NS.RegisterNamedMob(109652, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Warpcasters are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -5746,7 +5647,7 @@ NS.RegisterNamedMob(109652, {
 -- === END: 109652 ===
 
 -- === ENTRY: 114912 ===
--- generated: 4e8a2f3b02d3
+-- generated: 7f1dea1d2b12
 NS.RegisterNamedMob(114912, {
     name = "Duskwatch Spellblocker",
     subtitle = "Nightborne · Duskwatch",
@@ -5761,7 +5662,6 @@ NS.RegisterNamedMob(114912, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Spellblockers are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224738,
@@ -5784,7 +5684,7 @@ NS.RegisterNamedMob(114912, {
 -- === END: 114912 ===
 
 -- === ENTRY: 115250 ===
--- generated: b5e8d28ec4f9
+-- generated: 8de5ddba6ea9
 NS.RegisterNamedMob(115250, {
     name = "Duskwatch Vanguard",
     subtitle = "Nightborne · Duskwatch",
@@ -5799,7 +5699,6 @@ NS.RegisterNamedMob(115250, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Vanguards are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -5832,7 +5731,7 @@ NS.RegisterNamedMob(115250, {
 -- === END: 115250 ===
 
 -- === ENTRY: 116360 ===
--- generated: fa105508e8ac
+-- generated: ba16747c9adc
 NS.RegisterNamedMob(116360, {
     name = "Duskwatch Scryer",
     subtitle = "Nightborne · Duskwatch",
@@ -5847,7 +5746,6 @@ NS.RegisterNamedMob(116360, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Scryers are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -5880,7 +5778,7 @@ NS.RegisterNamedMob(116360, {
 -- === END: 116360 ===
 
 -- === ENTRY: duskwatch_spellshield ===
--- generated: bef886d30bb7
+-- generated: 3493cf4aa05f
 NS.RegisterNamedMob("duskwatch_spellshield", {
     name = "Duskwatch Spellshield",
     subtitle = "Nightborne · Duskwatch",
@@ -5895,7 +5793,6 @@ NS.RegisterNamedMob("duskwatch_spellshield", {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Spellshields are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224738,
@@ -5918,7 +5815,7 @@ NS.RegisterNamedMob("duskwatch_spellshield", {
 -- === END: duskwatch_spellshield ===
 
 -- === ENTRY: 114769 ===
--- generated: dde40ea0f693
+-- generated: 305c4c8e228a
 NS.RegisterNamedMob(114769, {
     name = "Duskwatch Weaver",
     subtitle = "Nightborne · Duskwatch",
@@ -5934,7 +5831,6 @@ NS.RegisterNamedMob(114769, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Weavers are nightborne located in Suramar City and inside the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225847,
@@ -5962,7 +5858,7 @@ NS.RegisterNamedMob(114769, {
 -- === END: 114769 ===
 
 -- === ENTRY: 116554 ===
--- generated: 242a1fb4507e
+-- generated: 81234a9c5de4
 NS.RegisterNamedMob(116554, {
     name = "Duskwatch Sentry",
     subtitle = "Nightborne · Duskwatch",
@@ -5980,7 +5876,6 @@ NS.RegisterNamedMob(116554, {
     summary = [=[
         Duskwatch Sentries are nightborne located in Suramar City, and in the Moonlit Landing in the Court of Stars. In the court, they are accompanied by Mana Wyrms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -6023,7 +5918,7 @@ NS.RegisterNamedMob(116554, {
 -- === END: 116554 ===
 
 -- === ENTRY: 116555 ===
--- generated: 0c27ca0510fb
+-- generated: 2214cd5ffcf6
 NS.RegisterNamedMob(116555, {
     name = "Duskwatch Spellfury",
     subtitle = "Nightborne · Duskwatch",
@@ -6038,7 +5933,6 @@ NS.RegisterNamedMob(116555, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Spellfuries are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -6065,7 +5959,7 @@ NS.RegisterNamedMob(116555, {
 -- === END: 116555 ===
 
 -- === ENTRY: duskwatch_subjugator ===
--- generated: 129d534e6bf3
+-- generated: 22dc8f37553c
 NS.RegisterNamedMob("duskwatch_subjugator", {
     name = "Duskwatch Subjugator",
     subtitle = "Nightborne · Duskwatch",
@@ -6080,7 +5974,6 @@ NS.RegisterNamedMob("duskwatch_subjugator", {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Subjugators are nightborne located in Astravar Harbor in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -6146,7 +6039,7 @@ NS.RegisterNamedMob("duskwatch_subjugator", {
 -- === END: duskwatch_subjugator ===
 
 -- === ENTRY: 103932 ===
--- generated: 2b76a42c0b69
+-- generated: e809d77720ab
 NS.RegisterNamedMob(103932, {
     name = "Elder Trenchwalker",
     subtitle = "Sea giant · Trenchwalker",
@@ -6161,7 +6054,6 @@ NS.RegisterNamedMob(103932, {
         { "Status", "Killable" },
     },
     summary = [=[Elder Trenchwalker is a sea giant located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181536,
@@ -6186,7 +6078,7 @@ NS.RegisterNamedMob(103932, {
 -- === END: 103932 ===
 
 -- === ENTRY: 114772 ===
--- generated: db860051ec1d
+-- generated: 86a64a5a13c1
 NS.RegisterNamedMob(114772, {
     name = "Duskwatch Warden",
     subtitle = "Nightborne · Duskwatch",
@@ -6202,7 +6094,6 @@ NS.RegisterNamedMob(114772, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Wardens are nightborne located in Suramar City and inside the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225851,
@@ -6216,7 +6107,7 @@ NS.RegisterNamedMob(114772, {
 -- === END: 114772 ===
 
 -- === ENTRY: 114911 ===
--- generated: 0aa79adca1c6
+-- generated: ddc40dfa151d
 NS.RegisterNamedMob(114911, {
     name = "Duskwatch Warcaster",
     subtitle = "Nightborne · Duskwatch",
@@ -6231,7 +6122,6 @@ NS.RegisterNamedMob(114911, {
         { "Status", "Killable" },
     },
     summary = [=[Duskwatch Warcasters are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226687,
@@ -6262,7 +6152,7 @@ NS.RegisterNamedMob(114911, {
 -- === END: 114911 ===
 
 -- === ENTRY: 111870 ===
--- generated: 7f02f5112f48
+-- generated: dfa51eca3bcf
 NS.RegisterNamedMob(111870, {
     name = "Elemental Assistant",
     subtitle = "Arcane elemental",
@@ -6276,7 +6166,6 @@ NS.RegisterNamedMob(111870, {
         { "Status", "Killable" },
     },
     summary = [=[Elemental Assistants are arcane elementals found at Elor'shan in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221405,
@@ -6290,7 +6179,7 @@ NS.RegisterNamedMob(111870, {
 -- === END: 111870 ===
 
 -- === ENTRY: 108034 ===
--- generated: 648a3eef80ce
+-- generated: f92c20b1b0a7
 NS.RegisterNamedMob(108034, {
     name = "Fal'dorei Reaver",
     subtitle = "Fal'dorei",
@@ -6305,7 +6194,6 @@ NS.RegisterNamedMob(108034, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Reavers are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213620,
@@ -6319,7 +6207,7 @@ NS.RegisterNamedMob(108034, {
 -- === END: 108034 ===
 
 -- === ENTRY: 105753 ===
--- generated: 4758b5851790
+-- generated: da15718d0259
 NS.RegisterNamedMob(105753, {
     name = "Fal'dorei Devourer",
     subtitle = "Fal'dorei",
@@ -6334,7 +6222,6 @@ NS.RegisterNamedMob(105753, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Devourers are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213823,
@@ -6356,7 +6243,7 @@ NS.RegisterNamedMob(105753, {
 -- === END: 105753 ===
 
 -- === ENTRY: 113096 ===
--- generated: 34a987a7026a
+-- generated: bcf9343a0dff
 NS.RegisterNamedMob(113096, {
     name = "Eternal Priestess",
     subtitle = "Night elf",
@@ -6370,7 +6257,6 @@ NS.RegisterNamedMob(113096, {
         { "Status", "Killable" },
     },
     summary = [=[Eternal Priestesses are night elf ghosts located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Touch of Shadow",
@@ -6387,7 +6273,7 @@ NS.RegisterNamedMob(113096, {
 -- === END: 113096 ===
 
 -- === ENTRY: 107857 ===
--- generated: 469c99cb2a72
+-- generated: 2d92ed0fa337
 NS.RegisterNamedMob(107857, {
     name = "Fal'dorei Broodcaller",
     subtitle = "Fal'dorei",
@@ -6401,7 +6287,6 @@ NS.RegisterNamedMob(107857, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Broodcallers are fal'dorei located in Suramar. They summon Leyline Spiderlings.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213687,
@@ -6419,7 +6304,7 @@ NS.RegisterNamedMob(107857, {
 -- === END: 107857 ===
 
 -- === ENTRY: 99792 ===
--- generated: 3059c978c464
+-- generated: 68aa97a56763
 NS.RegisterNamedMob(99792, {
     name = "Elfbane",
     subtitle = "Ettin · Koralune",
@@ -6436,7 +6321,6 @@ NS.RegisterNamedMob(99792, {
     summary = [=[
         Elfbane is an ettin located at Koralune Manor in Suramar. He can be found smashing a nearby building with his club. The building is being defended by a group of Withered who are throwing stones down at the ettin. When Elfbane's club hits the structure, some of the Withered are sent falling to their deaths.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226737,
@@ -6474,7 +6358,7 @@ NS.RegisterNamedMob(99792, {
 -- === END: 99792 ===
 
 -- === ENTRY: 104844 ===
--- generated: 70d36caf902d
+-- generated: 5661a98d5221
 NS.RegisterNamedMob(104844, {
     name = "\"Old Wise\" Ewaye",
     subtitle = "Yeti",
@@ -6490,7 +6374,6 @@ NS.RegisterNamedMob(104844, {
     summary = [=[
         "Old Wise" Ewaye can be found in the Menagerie in the city of Suramar. He shares his habitat with the Bound Goats. According to Misty Monsters, he followed the nightborne willingly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226084,
@@ -6551,7 +6434,7 @@ NS.RegisterNamedMob(103502, {
 -- === END: 103502 ===
 
 -- === ENTRY: 105685 ===
--- generated: d3eb54dae272
+-- generated: bc629aca3d5e
 NS.RegisterNamedMob(105685, {
     name = "Fal'dorei Broodlord",
     subtitle = "Fal'dorei",
@@ -6566,7 +6449,6 @@ NS.RegisterNamedMob(105685, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Broodlords are fal'dorei located in Suramar. They summon Leyline Spiderlings.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213687,
@@ -6588,7 +6470,7 @@ NS.RegisterNamedMob(105685, {
 -- === END: 105685 ===
 
 -- === ENTRY: 102739 ===
--- generated: 78463e491f62
+-- generated: 9fb5435fa12f
 NS.RegisterNamedMob(102739, {
     name = "Eynar",
     subtitle = "Vrykul",
@@ -6604,7 +6486,6 @@ NS.RegisterNamedMob(102739, {
     summary = [=[
         Eynar is a vrykul located at Jandvik in Suramar. He carries a large staff or polearm with a blue lightning effect on the end of it. He can be found north of the entrance to Jandvik up on a ridge in front of a pedestal with some bones on it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204444,
@@ -6639,7 +6520,7 @@ NS.RegisterNamedMob(102739, {
 -- === END: 102739 ===
 
 -- === ENTRY: 113162 ===
--- generated: 7b02cd9e0621
+-- generated: 68a5a157de3b
 NS.RegisterNamedMob(113162, {
     name = "Fal'dorei Hunter",
     subtitle = "Fal'dorei",
@@ -6653,7 +6534,6 @@ NS.RegisterNamedMob(113162, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Hunters are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187191,
@@ -6676,7 +6556,7 @@ NS.RegisterNamedMob(113162, {
 -- === END: 113162 ===
 
 -- === ENTRY: 110381 ===
--- generated: 9321673b90cf
+-- generated: 8f88b538b2d1
 NS.RegisterNamedMob(110381, {
     name = "Fal'dorei Silkwitch",
     subtitle = "Fal'dorei",
@@ -6691,7 +6571,6 @@ NS.RegisterNamedMob(110381, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Silkwitches are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213836,
@@ -6713,7 +6592,7 @@ NS.RegisterNamedMob(110381, {
 -- === END: 110381 ===
 
 -- === ENTRY: 105785 ===
--- generated: 7753c0b58083
+-- generated: cd0a91b6a8f7
 NS.RegisterNamedMob(105785, {
     name = "Fal'dorei Conjurer",
     subtitle = "Fal'dorei",
@@ -6728,7 +6607,6 @@ NS.RegisterNamedMob(105785, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Conjurers are fal'dorei located in Suramar. They summon Elemental Conjurations.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213783,
@@ -6793,7 +6671,7 @@ NS.RegisterNamedMob(111012, {
 -- === END: 111012 ===
 
 -- === ENTRY: 112758 ===
--- generated: dfc5e0348d34
+-- generated: 43022c903962
 NS.RegisterNamedMob(112758, {
     name = "Auditor Esiel",
     subtitle = "Nightborne",
@@ -6807,7 +6685,6 @@ NS.RegisterNamedMob(112758, {
         { "Status", "Killable" },
     },
     summary = [=[Auditor Esiel is a nightborne located in [[Moonlit Landing] in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224743,
@@ -6846,7 +6723,7 @@ NS.RegisterNamedMob(112758, {
 -- === END: 112758 ===
 
 -- === ENTRY: 106698 ===
--- generated: ff0cfff57d31
+-- generated: e2d000787c86
 NS.RegisterNamedMob(106698, {
     name = "Eredar Doomweaver",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -6863,7 +6740,6 @@ NS.RegisterNamedMob(106698, {
     summary = [=[
         Eredar Doomweavers are man'ari eredar found at Felsoul Hold in Suramar during stage 1 of Dark Whispers (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202295,
@@ -6884,7 +6760,7 @@ NS.RegisterNamedMob(106698, {
 -- === END: 106698 ===
 
 -- === ENTRY: 106687 ===
--- generated: 2bd0bcc55e98
+-- generated: 2791d392fb8a
 NS.RegisterNamedMob(106687, {
     name = "Eredar Soul Binder",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -6901,7 +6777,6 @@ NS.RegisterNamedMob(106687, {
     summary = [=[
         Eredar Soul Binders are man'ari eredar found at Felsoul Hold in Suramar during stage 4 of Dark Whispers (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217809,
@@ -6967,7 +6842,7 @@ NS.RegisterNamedMob(112124, {
 -- === END: 112124 ===
 
 -- === ENTRY: 106660 ===
--- generated: 809300bc8914
+-- generated: 846503a8b695
 NS.RegisterNamedMob(106660, {
     name = "Fel Mongrel",
     subtitle = "Skeletal hound · Burning Legion",
@@ -6982,7 +6857,6 @@ NS.RegisterNamedMob(106660, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Mongrels are skeletal hounds found at Felsoul Hold in Suramar during Dark Whispers (quest).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201681,
@@ -7001,7 +6875,7 @@ NS.RegisterNamedMob(106660, {
 -- === END: 106660 ===
 
 -- === ENTRY: 116367 ===
--- generated: 54b447c86723
+-- generated: a0e4877df4f3
 NS.RegisterNamedMob(116367, {
     name = "Felborne Conspirator",
     subtitle = "Nightborne · Felborne",
@@ -7017,7 +6891,6 @@ NS.RegisterNamedMob(116367, {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Conspirators are felborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229912,
@@ -7035,7 +6908,7 @@ NS.RegisterNamedMob(116367, {
 -- === END: 116367 ===
 
 -- === ENTRY: 115692 ===
--- generated: 3518a604f845
+-- generated: 72d0b55a1921
 NS.RegisterNamedMob(115692, {
     name = "Felborne Collaborator",
     subtitle = "Nightborne · Felborne",
@@ -7051,7 +6924,6 @@ NS.RegisterNamedMob(115692, {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Collaborators are felborne located in Suramar City and Felborne Outpost in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203761,
@@ -7104,7 +6976,7 @@ NS.RegisterNamedMob(115692, {
 -- === END: 115692 ===
 
 -- === ENTRY: 116119 ===
--- generated: 6d0e4f6f3dee
+-- generated: 5428f6ce9a68
 NS.RegisterNamedMob(116119, {
     name = "Felborne Energist",
     subtitle = "Nightborne · Felborne",
@@ -7120,7 +6992,6 @@ NS.RegisterNamedMob(116119, {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Energists are felborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203761,
@@ -7155,7 +7026,7 @@ NS.RegisterNamedMob(116119, {
 -- === END: 116119 ===
 
 -- === ENTRY: felblade_protector ===
--- generated: 080f4be19739
+-- generated: 4137bba4968e
 NS.RegisterNamedMob("felblade_protector", {
     name = "Felblade Protector",
     subtitle = "Nightborne · Felborne",
@@ -7170,7 +7041,6 @@ NS.RegisterNamedMob("felblade_protector", {
         { "Status", "Killable" },
     },
     summary = [=[Felblade Protectors are felborne located in the Crimson Thicket in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231778,
@@ -7219,7 +7089,7 @@ NS.RegisterNamedMob("felblade_protector", {
 -- === END: felblade_protector ===
 
 -- === ENTRY: 115480 ===
--- generated: a8013f5af7b8
+-- generated: f692b7c1ed03
 NS.RegisterNamedMob(115480, {
     name = "Fel-Powered Sentinel",
     subtitle = "Nightborne construct · Suramar",
@@ -7236,7 +7106,6 @@ NS.RegisterNamedMob(115480, {
     summary = [=[
         Fel-Powered Sentinels are nightborne constructs located at Nyell's Workshop, Crimson Thicket, and Tel'anor in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240921,
@@ -7254,7 +7123,7 @@ NS.RegisterNamedMob(115480, {
 -- === END: 115480 ===
 
 -- === ENTRY: 105686 ===
--- generated: 51d5d766f3da
+-- generated: 6bbda11e5045
 NS.RegisterNamedMob(105686, {
     name = "Fal'dorei Webspinner",
     subtitle = "Fal'dorei",
@@ -7269,7 +7138,6 @@ NS.RegisterNamedMob(105686, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Webspinners are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 227228,
@@ -7291,7 +7159,7 @@ NS.RegisterNamedMob(105686, {
 -- === END: 105686 ===
 
 -- === ENTRY: 105623 ===
--- generated: 2fbdb7d6c6f2
+-- generated: b53cab20edb8
 NS.RegisterNamedMob(105623, {
     name = "Fal'dorei Slicer",
     subtitle = "Fal'dorei",
@@ -7306,7 +7174,6 @@ NS.RegisterNamedMob(105623, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Slicers are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213620,
@@ -7328,7 +7195,7 @@ NS.RegisterNamedMob(105623, {
 -- === END: 105623 ===
 
 -- === ENTRY: 97750 ===
--- generated: a2cee2b83b85
+-- generated: 93042cd83a36
 NS.RegisterNamedMob(97750, {
     name = "Latara Feathersong",
     subtitle = "Sentinels",
@@ -7345,7 +7212,6 @@ NS.RegisterNamedMob(97750, {
 
         There was potent magic in her bow, its string glowed with a pale light. Only a powerful force could pick it up. Thaedris asked the order leader helping him to retrieve her bow for him, which he believed was stolen by one of the restless spirits of Tel'anor. It turns out it was in the hands of Latara herself, who had also turned into a spectral spirit. The order leader granted her rest and brought the bow back to Thaedris. With Latara's release at long last, a great power enveloped one of the arrows left in her quiver.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215742,
@@ -7390,7 +7256,7 @@ NS.RegisterNamedMob(97750, {
 -- === END: 97750 ===
 
 -- === ENTRY: 105625 ===
--- generated: 2c8d2845b984
+-- generated: dfad30113d5f
 NS.RegisterNamedMob(105625, {
     name = "Fal'dorei Weaver",
     subtitle = "Fal'dorei",
@@ -7405,7 +7271,6 @@ NS.RegisterNamedMob(105625, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Weavers are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213663,
@@ -7427,7 +7292,7 @@ NS.RegisterNamedMob(105625, {
 -- === END: 105625 ===
 
 -- === ENTRY: 107856 ===
--- generated: 7b259ef98521
+-- generated: c900adb9f8ef
 NS.RegisterNamedMob(107856, {
     name = "Fal'dorei Webslinger",
     subtitle = "Fal'dorei",
@@ -7441,7 +7306,6 @@ NS.RegisterNamedMob(107856, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Webslingers are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 227228,
@@ -7459,7 +7323,7 @@ NS.RegisterNamedMob(107856, {
 -- === END: 107856 ===
 
 -- === ENTRY: 107888 ===
--- generated: 2f91943cf478
+-- generated: 056d9c0c5559
 NS.RegisterNamedMob(107888, {
     name = "Fal'dorei Widowmaker",
     subtitle = "Fal'dorei",
@@ -7473,7 +7337,6 @@ NS.RegisterNamedMob(107888, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Widowmakers are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217092,
@@ -7496,7 +7359,7 @@ NS.RegisterNamedMob(107888, {
 -- === END: 107888 ===
 
 -- === ENTRY: 115211 ===
--- generated: 26521819d00d
+-- generated: 598584f68a44
 NS.RegisterNamedMob(115211, {
     name = "Fel Cursethrower",
     subtitle = "Inquisitor · Burning Legion",
@@ -7511,7 +7374,6 @@ NS.RegisterNamedMob(115211, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Cursethrowers are inquisitors located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Expulse Shadows",
@@ -7532,7 +7394,7 @@ NS.RegisterNamedMob(115211, {
 -- === END: 115211 ===
 
 -- === ENTRY: 106644 ===
--- generated: f58bdbf0598b
+-- generated: 67119a63ecb9
 NS.RegisterNamedMob(106644, {
     name = "Felborn Overfiend",
     subtitle = "Overfiend · Burning Legion",
@@ -7549,7 +7411,6 @@ NS.RegisterNamedMob(106644, {
     summary = [=[
         The Felborn Overfiend is an overfiend summoned by Mephistroth to attack the warlock player in Felsoul Hold in Suramar during Dark Whispers (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217802,
@@ -7577,7 +7438,7 @@ NS.RegisterNamedMob(106644, {
 -- === END: 106644 ===
 
 -- === ENTRY: 108033 ===
--- generated: 1a341f3bea19
+-- generated: 608b667a72d5
 NS.RegisterNamedMob(108033, {
     name = "Fal'dorei Web Walker",
     subtitle = "Fal'dorei",
@@ -7591,7 +7452,6 @@ NS.RegisterNamedMob(108033, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Web Walkers are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213620,
@@ -7633,7 +7493,7 @@ NS.RegisterNamedMob(111006, {
 -- === END: 111006 ===
 
 -- === ENTRY: 108035 ===
--- generated: 457a4b66e74d
+-- generated: ef327d4f3a5d
 NS.RegisterNamedMob(108035, {
     name = "Fal'dorei Spiderling",
     subtitle = "Fal'dorei",
@@ -7647,7 +7507,6 @@ NS.RegisterNamedMob(108035, {
         { "Status", "Killable" },
     },
     summary = [=[Fal'dorei Spiderlings are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213758,
@@ -7661,7 +7520,7 @@ NS.RegisterNamedMob(108035, {
 -- === END: 108035 ===
 
 -- === ENTRY: 103497 ===
--- generated: 8c0d7889cdc5
+-- generated: 43fb33310c46
 NS.RegisterNamedMob(103497, {
     name = "Feathermane Hunter",
     subtitle = "Owlcat",
@@ -7678,7 +7537,6 @@ NS.RegisterNamedMob(103497, {
     summary = [=[
         Feathermane Hunters are owlcats found at the Feathermane Hunting Grounds in western Suramar. Only a small number of them are alive, as most of the pack have fallen prey to a hungry ettin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217030,
@@ -7739,7 +7597,7 @@ NS.RegisterNamedMob(110870, {
 -- === END: 110870 ===
 
 -- === ENTRY: 115210 ===
--- generated: b66a8d628e20
+-- generated: 5a25261bdb5b
 NS.RegisterNamedMob(115210, {
     name = "Fel Painmaiden",
     subtitle = "Sayaad · Burning Legion",
@@ -7754,7 +7612,6 @@ NS.RegisterNamedMob(115210, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Painmaidens are sayaad found at the Sanctum of Order in Suramar during Breaching the Sanctum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213486,
@@ -7778,7 +7635,7 @@ NS.RegisterNamedMob(115210, {
 -- === END: 115210 ===
 
 -- === ENTRY: 114868 ===
--- generated: bd6ba51b4567
+-- generated: 62e94efe5929
 NS.RegisterNamedMob(114868, {
     name = "Felborne Enforcer",
     subtitle = "Nightborne · Felborne",
@@ -7793,7 +7650,6 @@ NS.RegisterNamedMob(114868, {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Enforcers are felborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203761,
@@ -7834,7 +7690,7 @@ NS.RegisterNamedMob(114868, {
 -- === END: 114868 ===
 
 -- === ENTRY: felborne_marauder ===
--- generated: 6e8280e31223
+-- generated: 492f6243734f
 NS.RegisterNamedMob("felborne_marauder", {
     name = "Felborne Marauder",
     subtitle = "Nightborne · Felborne",
@@ -7849,7 +7705,6 @@ NS.RegisterNamedMob("felborne_marauder", {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Marauders are felborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 84391,
@@ -7879,7 +7734,7 @@ NS.RegisterNamedMob("felborne_marauder", {
 -- === END: felborne_marauder ===
 
 -- === ENTRY: 115515 ===
--- generated: e2f42b732628
+-- generated: 769e87310cb7
 NS.RegisterNamedMob(115515, {
     name = "Felborne Researcher",
     subtitle = "Nightborne · Felborne",
@@ -7894,7 +7749,6 @@ NS.RegisterNamedMob(115515, {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Researchers are felborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37628,
@@ -7924,7 +7778,7 @@ NS.RegisterNamedMob(115515, {
 -- === END: 115515 ===
 
 -- === ENTRY: felsoul_crusher ===
--- generated: 92491aef1edd
+-- generated: 18f23097e0b3
 NS.RegisterNamedMob("felsoul_crusher", {
     name = "Felsoul Crusher",
     subtitle = "Infernal · Burning Legion",
@@ -7939,7 +7793,6 @@ NS.RegisterNamedMob("felsoul_crusher", {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Crushers are infernals located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blazing Hellfire",
@@ -7962,7 +7815,7 @@ NS.RegisterNamedMob("felsoul_crusher", {
 -- === END: felsoul_crusher ===
 
 -- === ENTRY: 116225 ===
--- generated: a872088b838b
+-- generated: a41f72a19414
 NS.RegisterNamedMob(116225, {
     name = "Felborne Torturer",
     subtitle = "Nightborne · Felborne",
@@ -7977,7 +7830,6 @@ NS.RegisterNamedMob(116225, {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Torturers are felborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 39054,
@@ -8023,7 +7875,7 @@ NS.RegisterNamedMob(113634, {
 -- === END: 113634 ===
 
 -- === ENTRY: 101868 ===
--- generated: 3c8219a2e7e9
+-- generated: 16374f808cd3
 NS.RegisterNamedMob(101868, {
     name = "Felfire Basilisk",
     subtitle = "Basilisk",
@@ -8037,7 +7889,6 @@ NS.RegisterNamedMob(101868, {
         { "Status", "Killable" },
     },
     summary = [=[Felfire Basilisk are fel-corrupted basilisks located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214388,
@@ -8072,7 +7923,7 @@ NS.RegisterNamedMob(101868, {
 -- === END: 101868 ===
 
 -- === ENTRY: 95423 ===
--- generated: 06032984c13c
+-- generated: 3c2eb694eecc
 NS.RegisterNamedMob(95423, {
     name = "Felsoul Berserker",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -8087,7 +7938,6 @@ NS.RegisterNamedMob(95423, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Berserkers are mo'arg brutes located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Death Breath",
@@ -8123,7 +7973,7 @@ NS.RegisterNamedMob(111556, {
 -- === END: 111556 ===
 
 -- === ENTRY: 115519 ===
--- generated: ef78373fab40
+-- generated: da6ab487e84d
 NS.RegisterNamedMob(115519, {
     name = "Felborne Spellbreaker",
     subtitle = "Nightborne · Felborne",
@@ -8138,7 +7988,6 @@ NS.RegisterNamedMob(115519, {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Spellbreakers are felborne located in the Crimson Thicket in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240935,
@@ -8168,7 +8017,7 @@ NS.RegisterNamedMob(115519, {
 -- === END: 115519 ===
 
 -- === ENTRY: felborne_sorcerer ===
--- generated: d1ed6eff03b1
+-- generated: d90c762b4dc1
 NS.RegisterNamedMob("felborne_sorcerer", {
     name = "Felborne Sorcerer",
     subtitle = "Nightborne · Felborne",
@@ -8183,7 +8032,6 @@ NS.RegisterNamedMob("felborne_sorcerer", {
         { "Status", "Killable" },
     },
     summary = [=[Felborne Sorcerers are felborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203761,
@@ -8220,7 +8068,7 @@ NS.RegisterNamedMob("felborne_sorcerer", {
 -- === END: felborne_sorcerer ===
 
 -- === ENTRY: 111558 ===
--- generated: 761ee35322d4
+-- generated: 82d35fff9578
 NS.RegisterNamedMob(111558, {
     name = "Felgaze Doomseer",
     subtitle = "Inquisitor · Burning Legion",
@@ -8235,7 +8083,6 @@ NS.RegisterNamedMob(111558, {
         { "Status", "Killable" },
     },
     summary = [=[Felgaze Doomseers are inquisitors located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shadowfrost Shard",
@@ -8286,7 +8133,7 @@ NS.RegisterNamedMob(111013, {
 -- === END: 111013 ===
 
 -- === ENTRY: 116434 ===
--- generated: d8d5369e58ef
+-- generated: 7d6770959951
 NS.RegisterNamedMob(116434, {
     name = "Felguard Raider",
     subtitle = "Felguard · Burning Legion",
@@ -8303,7 +8150,6 @@ NS.RegisterNamedMob(116434, {
     summary = [=[
         Felguard Raiders are felguard found alongside Rozzeleth at Meredil in Suramar during Trial by Demonfire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209612,
@@ -8326,7 +8172,7 @@ NS.RegisterNamedMob(116434, {
 -- === END: 116434 ===
 
 -- === ENTRY: 110805 ===
--- generated: 39cf256dc40e
+-- generated: 5feb5d84b654
 NS.RegisterNamedMob(110805, {
     name = "Felsoul Corrupter",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -8341,7 +8187,6 @@ NS.RegisterNamedMob(110805, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Corrupters are man'ari eredar found at Felsoul Hold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202833,
@@ -8374,7 +8219,7 @@ NS.RegisterNamedMob(110805, {
 -- === END: 110805 ===
 
 -- === ENTRY: 108314 ===
--- generated: 114b50ad2ddd
+-- generated: fbf7e0b267b5
 NS.RegisterNamedMob(108314, {
     name = "Felsoul Ravener",
     subtitle = "Felstalker · Burning Legion",
@@ -8389,7 +8234,6 @@ NS.RegisterNamedMob(108314, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Raveners are felstalkers located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Contaminate",
@@ -8414,7 +8258,7 @@ NS.RegisterNamedMob(108314, {
 -- === END: 108314 ===
 
 -- === ENTRY: 113572 ===
--- generated: 5d85ed8d9c5f
+-- generated: 6f01443cf483
 NS.RegisterNamedMob(113572, {
     name = "Feral Souldrinker",
     subtitle = "Withered",
@@ -8428,7 +8272,6 @@ NS.RegisterNamedMob(113572, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Souldrinkers are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nether Touch",
@@ -8447,7 +8290,7 @@ NS.RegisterNamedMob(113572, {
 -- === END: 113572 ===
 
 -- === ENTRY: 116206 ===
--- generated: 8d26a809d546
+-- generated: db1e095a4c51
 NS.RegisterNamedMob(116206, {
     name = "Felsoul Wrathguard",
     subtitle = "Wrathguard · Burning Legion",
@@ -8462,7 +8305,6 @@ NS.RegisterNamedMob(116206, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Wrathguard are wrathguard located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,
@@ -8513,7 +8355,7 @@ NS.RegisterNamedMob(107720, {
 -- === END: 107720 ===
 
 -- === ENTRY: 98979 ===
--- generated: 91ba26914fed
+-- generated: 612f8ff3ba38
 NS.RegisterNamedMob(98979, {
     name = "Feral Scavenger",
     subtitle = "Withered",
@@ -8527,7 +8369,6 @@ NS.RegisterNamedMob(98979, {
         { "Status", "Killable" },
     },
     summary = [=[Feral Scavengers are withered located around Tel'anor in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215369,
@@ -8547,7 +8388,7 @@ NS.RegisterNamedMob(98979, {
 -- === END: 98979 ===
 
 -- === ENTRY: 111730 ===
--- generated: 53500b0fded5
+-- generated: 8f39e4968a58
 NS.RegisterNamedMob(111730, {
     name = "Felsworn Noble",
     subtitle = "Nightborne · Felborne",
@@ -8563,7 +8404,6 @@ NS.RegisterNamedMob(111730, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Nobles are felborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Streak",
@@ -8584,7 +8424,7 @@ NS.RegisterNamedMob(111730, {
 -- === END: 111730 ===
 
 -- === ENTRY: 115272 ===
--- generated: 78989bbf03e1
+-- generated: 2e5dfc9a55c7
 NS.RegisterNamedMob(115272, {
     name = "Felsworn Overseer",
     subtitle = "Nightborne · Felborne",
@@ -8599,7 +8439,6 @@ NS.RegisterNamedMob(115272, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Overseers are felborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231558,
@@ -8653,7 +8492,7 @@ NS.RegisterNamedMob(110999, {
 -- === END: 110999 ===
 
 -- === ENTRY: 99585 ===
--- generated: 71581ee607a2
+-- generated: 5544035968dd
 NS.RegisterNamedMob(99585, {
     name = "Feorias",
     subtitle = "Nightborne · Elisande, Burning Legion",
@@ -8670,7 +8509,6 @@ NS.RegisterNamedMob(99585, {
     summary = [=[
         Feorias is a nightborne leatherworker located in Evermoon Bazaar in Suramar City. He was responsible for exiling Stalriss Dawnrunner from the city.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224801,
@@ -8700,7 +8538,7 @@ NS.RegisterNamedMob(99585, {
 -- === END: 99585 ===
 
 -- === ENTRY: 100047 ===
--- generated: fb92376f0e75
+-- generated: b3fba1fabc94
 NS.RegisterNamedMob(100047, {
     name = "Felsoul Doomguard",
     subtitle = "Doomguard · Burning Legion",
@@ -8715,7 +8553,6 @@ NS.RegisterNamedMob(100047, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Doomguard are doomguard found at the Fel Breach in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 185493,
@@ -8741,7 +8578,7 @@ NS.RegisterNamedMob(100047, {
 -- === END: 100047 ===
 
 -- === ENTRY: 95329 ===
--- generated: b1c3fd98efad
+-- generated: f427469313ff
 NS.RegisterNamedMob(95329, {
     name = "Felsoul Fleshcarver",
     subtitle = "Felguard · Burning Legion",
@@ -8756,7 +8593,6 @@ NS.RegisterNamedMob(95329, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Fleshcarvers are felguard found at Felsoul Hold in Suramar during The Hunt (Suramar).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204114,
@@ -8782,7 +8618,7 @@ NS.RegisterNamedMob(95329, {
 -- === END: 95329 ===
 
 -- === ENTRY: 115014 ===
--- generated: e14bedd68463
+-- generated: 4faa1389b7cc
 NS.RegisterNamedMob(115014, {
     name = "Felsoul Imp",
     subtitle = "Imp · Burning Legion",
@@ -8798,7 +8634,6 @@ NS.RegisterNamedMob(115014, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Imps are imps found at the Felsoul Advance in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -8825,7 +8660,7 @@ NS.RegisterNamedMob(115014, {
 -- === END: 115014 ===
 
 -- === ENTRY: 95848 ===
--- generated: 585d4f4432cc
+-- generated: 0d8cd3b2f549
 NS.RegisterNamedMob(95848, {
     name = "Felsoul Ritualist",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -8840,7 +8675,6 @@ NS.RegisterNamedMob(95848, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Ritualists are man'ari eredar found at Felsoul Hold in Suramar during The Hunt (Suramar).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183345,
@@ -8854,7 +8688,7 @@ NS.RegisterNamedMob(95848, {
 -- === END: 95848 ===
 
 -- === ENTRY: 95314 ===
--- generated: 2e7e21a2587f
+-- generated: 2a1873818e62
 NS.RegisterNamedMob(95314, {
     name = "Felsoul Stalker",
     subtitle = "Felstalker · Burning Legion",
@@ -8869,7 +8703,6 @@ NS.RegisterNamedMob(95314, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Stalkers are felstalkers found at Felsoul Hold in Suramar during The Hunt (Suramar).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182566,
@@ -8890,7 +8723,7 @@ NS.RegisterNamedMob(95314, {
 -- === END: 95314 ===
 
 -- === ENTRY: 106375 ===
--- generated: fe56ea1c717e
+-- generated: d0008a88069d
 NS.RegisterNamedMob(106375, {
     name = "Felsoul Trickster",
     subtitle = "Imp · Burning Legion",
@@ -8906,7 +8739,6 @@ NS.RegisterNamedMob(106375, {
         { "Status", "Killable" },
     },
     summary = [=[Felsoul Tricksters are small imps found at Felsoul Hold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 180327,
@@ -8933,7 +8765,7 @@ NS.RegisterNamedMob(106375, {
 -- === END: 106375 ===
 
 -- === ENTRY: 102960 ===
--- generated: 764dd8d193e7
+-- generated: 23f8e760181a
 NS.RegisterNamedMob(102960, {
     name = "Glitterpool Heron",
     subtitle = "Crane",
@@ -8949,7 +8781,6 @@ NS.RegisterNamedMob(102960, {
     summary = [=[
         Glitterpool Herons are cranes found around Tel'anor and Oculeth's Workshop, and in the Grand Promenade of Suramari City in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115388,
@@ -8990,7 +8821,7 @@ NS.RegisterNamedMob(110931, {
 -- === END: 110931 ===
 
 -- === ENTRY: 99610 ===
--- generated: dd402352d4c9
+-- generated: c1844aa46c8b
 NS.RegisterNamedMob(99610, {
     name = "Garvrulg",
     subtitle = "Drogbar",
@@ -9006,7 +8837,6 @@ NS.RegisterNamedMob(99610, {
     summary = [=[
         Garvrulg is a drogbar located at the back of a cave in Tel'anor in Suramar. He is an exile of the Slatecrusher drogbar. He summons an Earthquake Totem.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204067,
@@ -9034,7 +8864,7 @@ NS.RegisterNamedMob(99610, {
 -- === END: 99610 ===
 
 -- === ENTRY: 111923 ===
--- generated: 41b507d1172b
+-- generated: b0a23c259d7b
 NS.RegisterNamedMob(111923, {
     name = "Forgotten Wretch",
     subtitle = "Withered",
@@ -9048,7 +8878,6 @@ NS.RegisterNamedMob(111923, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Wretches are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shambling Surge",
@@ -9061,7 +8890,7 @@ NS.RegisterNamedMob(111923, {
 -- === END: 111923 ===
 
 -- === ENTRY: 116223 ===
--- generated: f819176b0dd1
+-- generated: ed5e55438441
 NS.RegisterNamedMob(116223, {
     name = "Captain Fiora",
     subtitle = "Nightborne · Felborne",
@@ -9078,7 +8907,6 @@ NS.RegisterNamedMob(116223, {
     summary = [=[
         Captain Fiora is a felborne located at the Crimson Thicket in Suramar. She commands the local nightborne in hunting down exiles and escapees.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 230484,
@@ -9192,7 +9020,7 @@ NS.RegisterNamedMob(107312, {
 -- === END: 107312 ===
 
 -- === ENTRY: 112530 ===
--- generated: d1dddb701c2d
+-- generated: 37d27af2ca5e
 NS.RegisterNamedMob(112530, {
     name = "Garion",
     subtitle = "Nightborne · Suramar",
@@ -9207,7 +9035,6 @@ NS.RegisterNamedMob(112530, {
         { "Status", "Killable" },
     },
     summary = [=[Garion is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -9284,7 +9111,7 @@ NS.RegisterNamedMob(104226, {
 -- === END: 104226 ===
 
 -- === ENTRY: 104344 ===
--- generated: 84681abac924
+-- generated: dce312f67c81
 NS.RegisterNamedMob(104344, {
     name = "Gloryndel",
     subtitle = "Nightborne · Suramar",
@@ -9299,7 +9126,6 @@ NS.RegisterNamedMob(104344, {
         { "Status", "Killable" },
     },
     summary = [=[Gloryndel is a nightborne located at the Grand Promenade in Suramar City in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178118,
@@ -9348,7 +9174,7 @@ NS.RegisterNamedMob(102678, {
 -- === END: 102678 ===
 
 -- === ENTRY: 112972 ===
--- generated: 1c1b1334a289
+-- generated: e2e9deadba93
 NS.RegisterNamedMob(112972, {
     name = "Giant Thicketstomper",
     subtitle = "Ettin",
@@ -9362,7 +9188,6 @@ NS.RegisterNamedMob(112972, {
         { "Status", "Killable" },
     },
     summary = [=[Giant Thicketstompers are ettins located in the Crimson Thicket in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216342,
@@ -9376,7 +9201,7 @@ NS.RegisterNamedMob(112972, {
 -- === END: 112972 ===
 
 -- === ENTRY: fist_of_the_duskwatch ===
--- generated: cf76bd3bf952
+-- generated: 3daf673b6b01
 NS.RegisterNamedMob("fist_of_the_duskwatch", {
     name = "Fist of the Duskwatch",
     subtitle = "Nightborne · Duskwatch",
@@ -9391,7 +9216,6 @@ NS.RegisterNamedMob("fist_of_the_duskwatch", {
         { "Status", "Killable" },
     },
     summary = [=[Fists of the Duskwatch are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -9488,7 +9312,7 @@ NS.RegisterNamedMob(112433, {
 -- === END: 112433 ===
 
 -- === ENTRY: 95429 ===
--- generated: 8f3147cd18da
+-- generated: 7ad58e5bf335
 NS.RegisterNamedMob(95429, {
     name = "Fist of the Deceiver",
     subtitle = "Overfiend · Burning Legion",
@@ -9505,7 +9329,6 @@ NS.RegisterNamedMob(95429, {
     summary = [=[
         The Fist of the Deceiver is an overfiend located in Felsoul Hold in Suramar during The Hunt (Suramar).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 190697,
@@ -9526,7 +9349,7 @@ NS.RegisterNamedMob(95429, {
 -- === END: 95429 ===
 
 -- === ENTRY: 113570 ===
--- generated: d91aa64812fe
+-- generated: 844b1d93b259
 NS.RegisterNamedMob(113570, {
     name = "Forgotten Thirster",
     subtitle = "Withered",
@@ -9540,7 +9363,6 @@ NS.RegisterNamedMob(113570, {
         { "Status", "Killable" },
     },
     summary = [=[Forgotten Thirsters are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nether Touch",
@@ -9555,7 +9377,7 @@ NS.RegisterNamedMob(113570, {
 -- === END: 113570 ===
 
 -- === ENTRY: 112334 ===
--- generated: 37175fec425d
+-- generated: d5afaf0a83f8
 NS.RegisterNamedMob(112334, {
     name = "Frenzied Riverbug",
     subtitle = "Water strider",
@@ -9569,7 +9391,6 @@ NS.RegisterNamedMob(112334, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Riverbugs are water striders found in northwestern Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 37838,
@@ -9641,7 +9462,7 @@ NS.RegisterNamedMob(111408, {
 -- === END: 111408 ===
 
 -- === ENTRY: 110832 ===
--- generated: 3938569ad802
+-- generated: 50ed44537303
 NS.RegisterNamedMob(110832, {
     name = "Gorgroth",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -9656,7 +9477,6 @@ NS.RegisterNamedMob(110832, {
         { "Status", "Killable" },
     },
     summary = [=[Gorgroth is a mo'arg brute summoned by a Portal Key in Felsoul Hold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203956,
@@ -9686,7 +9506,7 @@ NS.RegisterNamedMob(110832, {
 -- === END: 110832 ===
 
 -- === ENTRY: 110042 ===
--- generated: f96a8b219dff
+-- generated: d0fb11fab38e
 NS.RegisterNamedMob(110042, {
     name = "Heartwood Stag",
     subtitle = "Stag",
@@ -9700,7 +9520,6 @@ NS.RegisterNamedMob(110042, {
         { "Status", "Killable" },
     },
     summary = [=[Heartwood Stags are stags located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hoof Stomp",
@@ -9786,7 +9605,7 @@ NS.RegisterNamedMob(103223, {
 -- === END: 103223 ===
 
 -- === ENTRY: 115241 ===
--- generated: d287b57395e9
+-- generated: 9dfd075fb553
 NS.RegisterNamedMob(115241, {
     name = "Captain Ilessa",
     subtitle = "Nightborne · Duskwatch",
@@ -9801,7 +9620,6 @@ NS.RegisterNamedMob(115241, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Ilessa is a nightborne located in Suramar. She is a named mob that can spawn for Lifelines.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214268,
@@ -9909,7 +9727,7 @@ NS.RegisterNamedMob(110955, {
 -- === END: 110955 ===
 
 -- === ENTRY: 95285 ===
--- generated: b80d8730ab29
+-- generated: c074731b7c76
 NS.RegisterNamedMob(95285, {
     name = "Fel Commander Igrius",
     subtitle = "Fel lord · Burning Legion",
@@ -9924,7 +9742,6 @@ NS.RegisterNamedMob(95285, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Commander Igrius is a fel lord located in Felsoul Hold at Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187341,
@@ -9953,7 +9770,7 @@ NS.RegisterNamedMob(95285, {
 -- === END: 95285 ===
 
 -- === ENTRY: 110043 ===
--- generated: e842d6202795
+-- generated: b8244e2e8560
 NS.RegisterNamedMob(110043, {
     name = "Heartwood Doe",
     subtitle = "Deer",
@@ -9968,7 +9785,6 @@ NS.RegisterNamedMob(110043, {
         { "Status", "Killable" },
     },
     summary = [=[Heartwood Does are deer located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214593,
@@ -9982,7 +9798,7 @@ NS.RegisterNamedMob(110043, {
 -- === END: 110043 ===
 
 -- === ENTRY: 102292 ===
--- generated: 5b3f52134685
+-- generated: 431ee8cbb957
 NS.RegisterNamedMob(102292, {
     name = "Grimwing the Devourer",
     subtitle = "Felbat · Burning Legion",
@@ -10001,7 +9817,6 @@ NS.RegisterNamedMob(102292, {
 
         She had massive fangs. Her lifeless head dripping with fel blood was described as the stuff of nightmares, and her petrified fel heart pulsed with fel magic rather than blood.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodletting Bite",
@@ -10018,7 +9833,7 @@ NS.RegisterNamedMob(102292, {
 -- === END: 102292 ===
 
 -- === ENTRY: 105759 ===
--- generated: 8cc638bbff9e
+-- generated: c2f0beadbf81
 NS.RegisterNamedMob(105759, {
     name = "High Mage of the Duskwatch",
     subtitle = "Nightborne · Duskwatch",
@@ -10033,7 +9848,6 @@ NS.RegisterNamedMob(105759, {
         { "Status", "Killable" },
     },
     summary = [=[High Mages of the Duskwatch are nightborne found in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -10077,7 +9891,7 @@ NS.RegisterNamedMob(105759, {
 -- === END: 105759 ===
 
 -- === ENTRY: 111389 ===
--- generated: 936473d87990
+-- generated: 3b45ad020ab3
 NS.RegisterNamedMob(111389, {
     name = "Great Sea Whale Shark",
     subtitle = "Whale shark",
@@ -10092,7 +9906,6 @@ NS.RegisterNamedMob(111389, {
     summary = [=[
         Great Sea Whale Sharks can be found in the Great Sea off the shores of Suramar. They sometimes swim up to the canals of the city.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221425,
@@ -10118,7 +9931,7 @@ NS.RegisterNamedMob(111389, {
 -- === END: 111389 ===
 
 -- === ENTRY: 105885 ===
--- generated: 177d8f2a92e6
+-- generated: 830446d3be1e
 NS.RegisterNamedMob(105885, {
     name = "Hungering Husk",
     subtitle = "Withered",
@@ -10133,7 +9946,6 @@ NS.RegisterNamedMob(105885, {
         { "Status", "Killable" },
     },
     summary = [=[Hungering Husks are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Withering Blight",
@@ -10197,7 +10009,7 @@ NS.RegisterNamedMob(111329, {
 -- === END: 111329 ===
 
 -- === ENTRY: 103214 ===
--- generated: 2bdf6be8f373
+-- generated: 7a0c1dedaffc
 NS.RegisterNamedMob(103214, {
     name = "Har'kess the Insatiable",
     subtitle = "Naga brute · Sashj'tar",
@@ -10214,7 +10026,6 @@ NS.RegisterNamedMob(103214, {
     summary = [=[
         Har'kess the Insatiable is a naga brute located in the Azuregale Cove of Suramar. He is surrounded by dead Axetail Basilisks and Jandvik Splintershields.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221314,
@@ -10262,7 +10073,7 @@ NS.RegisterNamedMob(103214, {
 -- === END: 103214 ===
 
 -- === ENTRY: 112444 ===
--- generated: f53e02f3714b
+-- generated: fc4599110dc9
 NS.RegisterNamedMob(112444, {
     name = "Highland Skyraptor",
     subtitle = "Eagle",
@@ -10276,7 +10087,6 @@ NS.RegisterNamedMob(112444, {
         { "Status", "Killable" },
     },
     summary = [=[Highland Skyraptors are eagles found in northwestern Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55079,
@@ -10315,7 +10125,7 @@ NS.RegisterNamedMob(108176, {
 -- === END: 108176 ===
 
 -- === ENTRY: 100948 ===
--- generated: fa6275c90780
+-- generated: 57d4fa4b28a7
 NS.RegisterNamedMob(100948, {
     name = "Jandvik Bonepiercer",
     subtitle = "Vrykul · Jandvik",
@@ -10331,7 +10141,6 @@ NS.RegisterNamedMob(100948, {
         { "Status", "Killable" },
     },
     summary = [=[Jandvik Bonepiercers are vrykul located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204492,
@@ -10357,7 +10166,7 @@ NS.RegisterNamedMob(100948, {
 -- === END: 100948 ===
 
 -- === ENTRY: 111530 ===
--- generated: 354ad95f4f17
+-- generated: 560fc0a1af3b
 NS.RegisterNamedMob(111530, {
     name = "Imperial Arcanist",
     subtitle = "Nightborne",
@@ -10372,7 +10181,6 @@ NS.RegisterNamedMob(111530, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Arcanists are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -10411,7 +10219,7 @@ NS.RegisterNamedMob(111530, {
 -- === END: 111530 ===
 
 -- === ENTRY: imperial_conjurer ===
--- generated: c2be9e8d8b1f
+-- generated: a21a04658924
 NS.RegisterNamedMob("imperial_conjurer", {
     name = "Imperial Conjurer",
     subtitle = "Nightborne",
@@ -10425,7 +10233,6 @@ NS.RegisterNamedMob("imperial_conjurer", {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Conjurers are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -10451,7 +10258,7 @@ NS.RegisterNamedMob("imperial_conjurer", {
 -- === END: imperial_conjurer ===
 
 -- === ENTRY: 107217 ===
--- generated: bff0ed0fbe06
+-- generated: 0d34e911b0bb
 NS.RegisterNamedMob(107217, {
     name = "Overseer Ingra",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -10466,7 +10273,6 @@ NS.RegisterNamedMob(107217, {
         { "Status", "Killable" },
     },
     summary = [=[Overseer Ingra is an eredar located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202277,
@@ -10514,7 +10320,7 @@ NS.RegisterNamedMob(107217, {
 -- === END: 107217 ===
 
 -- === ENTRY: 111527 ===
--- generated: d6737b0a6045
+-- generated: ee7af7387b67
 NS.RegisterNamedMob(111527, {
     name = "Imperial Spellbreaker",
     subtitle = "Nightborne · Suramar",
@@ -10532,7 +10338,6 @@ NS.RegisterNamedMob(111527, {
     summary = [=[
         Imperial Spellbreakers are nightborne located in the Athenaeum of Moon Guard Stronghold in Suramar. Some are standing in place, while others patrol the area with Mana Sabers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -10567,7 +10372,7 @@ NS.RegisterNamedMob(111527, {
 -- === END: 111527 ===
 
 -- === ENTRY: 107450 ===
--- generated: ceed44561468
+-- generated: b4c1d108e468
 NS.RegisterNamedMob(107450, {
     name = "Inquisitor Eye",
     subtitle = "Guardian eye · Burning Legion",
@@ -10582,7 +10387,6 @@ NS.RegisterNamedMob(107450, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Eyes are guardian eyes located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Detector",
@@ -10603,7 +10407,7 @@ NS.RegisterNamedMob(107450, {
 -- === END: 107450 ===
 
 -- === ENTRY: 99485 ===
--- generated: 71f1867a90d8
+-- generated: 50022a91961a
 NS.RegisterNamedMob(99485, {
     name = "Kozak the Afflictor",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -10620,7 +10424,6 @@ NS.RegisterNamedMob(99485, {
     summary = [=[
         Kozak the Afflictor is a jailer demon in service of the eredar Azoran located in the Halls of the Eclipse in Felsoul Hold in Suramar. He holds a key for Legion's command ship called the Lightbreaker. He is killed by order leaders sent by the Illidari demon hunter Lyana Darksorrow.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 183026,
@@ -10677,7 +10480,7 @@ NS.RegisterNamedMob(101073, {
 -- === END: 101073 ===
 
 -- === ENTRY: 102844 ===
--- generated: 647e635955c6
+-- generated: cdb9a12b72ce
 NS.RegisterNamedMob(102844, {
     name = "Commander Kel'tariss",
     subtitle = "Naga · Sashj'tar",
@@ -10692,7 +10495,6 @@ NS.RegisterNamedMob(102844, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Kel'tariss is a naga located at the Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frostbolt",
@@ -10722,7 +10524,7 @@ NS.RegisterNamedMob(102844, {
 -- === END: 102844 ===
 
 -- === ENTRY: 108188 ===
--- generated: 0b5e4ae78238
+-- generated: 97cd369f4bf7
 NS.RegisterNamedMob(108188, {
     name = "Imperial Arcbinder",
     subtitle = "Nightborne",
@@ -10737,7 +10539,6 @@ NS.RegisterNamedMob(108188, {
         { "Status", "Killable" },
     },
     summary = [=[Imperial Arcbinders are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -10793,7 +10594,7 @@ NS.RegisterNamedMob(108188, {
 -- === END: 108188 ===
 
 -- === ENTRY: jandvik_splintershield ===
--- generated: 9e43b17fbe21
+-- generated: f74005495127
 NS.RegisterNamedMob("jandvik_splintershield", {
     name = "Jandvik Splintershield",
     subtitle = "Vrykul · Jandvik vrykul",
@@ -10809,7 +10610,6 @@ NS.RegisterNamedMob("jandvik_splintershield", {
     summary = [=[
         Jandvik Splintershields are vrykul located in Jandvik in Suramar. Some are found dead, fed to Har'kess the Insatiable in Azuregale Cove. Others can be found patrolling the area with a pet Jandvik Ripfang by their side.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 126902,
@@ -10859,7 +10659,7 @@ NS.RegisterNamedMob("jandvik_splintershield", {
 -- === END: jandvik_splintershield ===
 
 -- === ENTRY: jandvik_runecaller ===
--- generated: c6fb1e17ea95
+-- generated: bd94bed9b7a2
 NS.RegisterNamedMob("jandvik_runecaller", {
     name = "Jandvik Runecaller",
     subtitle = "Vrykul · Jandvik",
@@ -10875,7 +10675,6 @@ NS.RegisterNamedMob("jandvik_runecaller", {
     summary = [=[
         Jandvik Runecallers are vrykul located in Suramar. Some are found patrolling the area, some standing guard, and others healing wounded Jandvik Splintershields.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204351,
@@ -10912,7 +10711,7 @@ NS.RegisterNamedMob("jandvik_runecaller", {
 -- === END: jandvik_runecaller ===
 
 -- === ENTRY: 100058 ===
--- generated: 03ca20bcf57f
+-- generated: 63bf3311318d
 NS.RegisterNamedMob(100058, {
     name = "Arcanist Kel'danath",
     subtitle = "Withered · Independent",
@@ -10928,7 +10727,6 @@ NS.RegisterNamedMob(100058, {
         { "Status", "Killable" },
     },
     summary = [=[Arcanist Kel'danath is a withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Desperate Strike",
@@ -10985,7 +10783,7 @@ NS.RegisterNamedMob(100058, {
 -- === END: 100058 ===
 
 -- === ENTRY: 100890 ===
--- generated: de564280de72
+-- generated: 910089364100
 NS.RegisterNamedMob(100890, {
     name = "Jandvik Ripfang",
     subtitle = "Wolf · Jandvik",
@@ -11001,7 +10799,6 @@ NS.RegisterNamedMob(100890, {
         { "Status", "Killable" },
     },
     summary = [=[Jandvik Ripfangs are wolves located in Jandvik in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131944,
@@ -11034,7 +10831,7 @@ NS.RegisterNamedMob(100890, {
 -- === END: 100890 ===
 
 -- === ENTRY: 99791 ===
--- generated: a95ccd2a4e60
+-- generated: 2de9cfd62ca4
 NS.RegisterNamedMob(99791, {
     name = "Koralune Ettin",
     subtitle = "Ettin · Koralune",
@@ -11051,7 +10848,6 @@ NS.RegisterNamedMob(99791, {
     summary = [=[
         Koralune Ettins are ettins located at Koralune Manor in Suramar. They are visually similar to the Starving Ettin with the exception that they do not have an owlkitten in their left hand.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Stomp",
@@ -11073,7 +10869,7 @@ NS.RegisterNamedMob(99791, {
 -- === END: 99791 ===
 
 -- === ENTRY: 103639 ===
--- generated: 1aa99907fe1b
+-- generated: b85ba57b289c
 NS.RegisterNamedMob(103639, {
     name = "Ivory Tufted Crane",
     subtitle = "Crane",
@@ -11089,7 +10885,6 @@ NS.RegisterNamedMob(103639, {
     summary = [=[
         Ivory Tufted Cranes are cranes found at the river between Feathermane Hunting Grounds, Moonfall Approach, and Irongrove Retreat in Suramar. They can be seen surrounded by juvenile Tufted Crane Chicks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115388,
@@ -11144,7 +10939,7 @@ NS.RegisterNamedMob(112068, {
 -- === END: 112068 ===
 
 -- === ENTRY: leyline_spiderling ===
--- generated: 48cd67f4d70a
+-- generated: d5e7a5ae7f9a
 NS.RegisterNamedMob("leyline_spiderling", {
     name = "Leyline Spiderling",
     subtitle = "Fal'dorei",
@@ -11160,7 +10955,6 @@ NS.RegisterNamedMob("leyline_spiderling", {
     summary = [=[
         Leyline Spiderlings are fal'dorei located in Suramar. Some of them are summoned by Fal'dorei Broodcallers and Fal'dorei Broodlords.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213758,
@@ -11185,7 +10979,7 @@ NS.RegisterNamedMob("leyline_spiderling", {
 -- === END: leyline_spiderling ===
 
 -- === ENTRY: 112531 ===
--- generated: da86ce5c6e00
+-- generated: 232f54af4369
 NS.RegisterNamedMob(112531, {
     name = "Leleyna",
     subtitle = "Nightborne · Suramar",
@@ -11200,7 +10994,6 @@ NS.RegisterNamedMob(112531, {
         { "Status", "Killable" },
     },
     summary = [=[Leleyna is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -11263,7 +11056,7 @@ NS.RegisterNamedMob(110844, {
 -- === END: 110844 ===
 
 -- === ENTRY: 107848 ===
--- generated: 084281b94498
+-- generated: 2a4a6551885d
 NS.RegisterNamedMob(107848, {
     name = "Lady Kyranith",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -11280,7 +11073,6 @@ NS.RegisterNamedMob(107848, {
     summary = [=[
         Lady Kyranith is a man'ari eredar summoned by the possessed Vargoth to deal with the Conjuror of the Tirisgarde in the Arcway Vaults in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 202861,
@@ -11303,7 +11095,7 @@ NS.RegisterNamedMob(107848, {
 -- === END: 107848 ===
 
 -- === ENTRY: 101076 ===
--- generated: 4fb08cf8b220
+-- generated: 9a18f44f362e
 NS.RegisterNamedMob(101076, {
     name = "Kyrtos",
     subtitle = "Felborne",
@@ -11317,7 +11109,6 @@ NS.RegisterNamedMob(101076, {
         { "Status", "Kilable" },
     },
     summary = [=[Kyrtos is a felborne located in the Den of the Demented at Felsoul Hold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 199598,
@@ -11418,7 +11209,7 @@ NS.RegisterNamedMob(104459, {
 -- === END: 104459 ===
 
 -- === ENTRY: 116421 ===
--- generated: edc11ea7f5ce
+-- generated: 931c4e589e6d
 NS.RegisterNamedMob(116421, {
     name = "Ley Line Channeler",
     subtitle = "Nightborne · Suramar",
@@ -11433,7 +11224,6 @@ NS.RegisterNamedMob(116421, {
         { "Status", "Killable" },
     },
     summary = [=[Ley Line Channelers are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -11507,7 +11297,7 @@ NS.RegisterNamedMob(107521, {
 -- === END: 107521 ===
 
 -- === ENTRY: 111871 ===
--- generated: 345555ef7a87
+-- generated: cd7b714ad707
 NS.RegisterNamedMob(111871, {
     name = "Ley Line Researcher",
     subtitle = "Nightborne · Suramar",
@@ -11522,7 +11312,6 @@ NS.RegisterNamedMob(111871, {
         { "Status", "Killable" },
     },
     summary = [=[Ley Line Researchers are nightborne found at Elor'shan in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -11632,7 +11421,7 @@ NS.RegisterNamedMob(115529, {
 -- === END: 115529 ===
 
 -- === ENTRY: 100237 ===
--- generated: f4480c717d8f
+-- generated: 8425d260c557
 NS.RegisterNamedMob(100237, {
     name = "Ley Line Hunter",
     subtitle = "Nightborne · Suramar",
@@ -11647,7 +11436,6 @@ NS.RegisterNamedMob(100237, {
         { "Status", "Killable" },
     },
     summary = [=[Ley Line Hunters are nightborne found at Elor'shan in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -11685,7 +11473,7 @@ NS.RegisterNamedMob(100237, {
 -- === END: 100237 ===
 
 -- === ENTRY: 99762 ===
--- generated: 7f7d39895bd9
+-- generated: 742e8549f686
 NS.RegisterNamedMob(99762, {
     name = "Legion Endbringer",
     subtitle = "Felguard · Burning Legion",
@@ -11700,7 +11488,6 @@ NS.RegisterNamedMob(99762, {
         { "Status", "Killable" },
     },
     summary = [=[Legion Endbringers are felguard located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Emblazoned Swipe",
@@ -11741,7 +11528,7 @@ NS.RegisterNamedMob(99762, {
 -- === END: 99762 ===
 
 -- === ENTRY: 113854 ===
--- generated: e1b2b7e8c33d
+-- generated: 29e2e4cf7d95
 NS.RegisterNamedMob(113854, {
     name = "Leycharged Eel",
     subtitle = "Eel",
@@ -11755,7 +11542,6 @@ NS.RegisterNamedMob(113854, {
         { "Status", "Killable" },
     },
     summary = [=[Leycharged Eels are eels found at the Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225291,
@@ -11778,7 +11564,7 @@ NS.RegisterNamedMob(113854, {
 -- === END: 113854 ===
 
 -- === ENTRY: 111869 ===
--- generated: 7bcce7bb14be
+-- generated: 0dceeb4ca102
 NS.RegisterNamedMob(111869, {
     name = "Leyline Hunter",
     subtitle = "Nightborne · Suramar",
@@ -11793,7 +11579,6 @@ NS.RegisterNamedMob(111869, {
         { "Status", "Killable" },
     },
     summary = [=[Leyline Hunters are nightborne found at Elor'shan in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -11824,7 +11609,7 @@ NS.RegisterNamedMob(111869, {
 -- === END: 111869 ===
 
 -- === ENTRY: 111872 ===
--- generated: dd66a7d605d1
+-- generated: 8d77fe2d1925
 NS.RegisterNamedMob(111872, {
     name = "Leyline Researcher",
     subtitle = "Nightborne · Suramar",
@@ -11839,7 +11624,6 @@ NS.RegisterNamedMob(111872, {
         { "Status", "Killable" },
     },
     summary = [=[Leyline Researchers are nightborne found at Elor'shan in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -11884,7 +11668,7 @@ NS.RegisterNamedMob(111872, {
 -- === END: 111872 ===
 
 -- === ENTRY: 99793 ===
--- generated: 879413080cd7
+-- generated: 7b26f86ea44c
 NS.RegisterNamedMob(99793, {
     name = "Leyscale Manalisk",
     subtitle = "Basilisk",
@@ -11900,7 +11684,6 @@ NS.RegisterNamedMob(99793, {
     summary = [=[
         Leyscale Manalisks are basilisks found at Ambervale and Moonwhisper Gulch in Suramar. They share spawn points with other nearby basilisks.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225291,
@@ -11930,7 +11713,7 @@ NS.RegisterNamedMob(99793, {
 -- === END: 99793 ===
 
 -- === ENTRY: 113205 ===
--- generated: 3d850b072e4e
+-- generated: a8a7e3128cc4
 NS.RegisterNamedMob(113205, {
     name = "Leyscarred Stag",
     subtitle = "Stag",
@@ -11944,7 +11727,6 @@ NS.RegisterNamedMob(113205, {
         { "Status", "Killable" },
     },
     summary = [=[Leyscarred Stags are stag located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hoof Stomp",
@@ -11957,7 +11739,7 @@ NS.RegisterNamedMob(113205, {
 -- === END: 113205 ===
 
 -- === ENTRY: 120454 ===
--- generated: 08f2f6bee14d
+-- generated: 9464496f5d56
 NS.RegisterNamedMob(120454, {
     name = "Magicus",
     subtitle = "Arcane elemental",
@@ -11971,7 +11753,6 @@ NS.RegisterNamedMob(120454, {
         { "Status", "Killable" },
     },
     summary = [=[Magicus is an arcane elemental that can be summoned by Glowing Fish Scale near Sha'leth.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -12030,7 +11811,7 @@ NS.RegisterNamedMob(113703, {
 -- === END: 113703 ===
 
 -- === ENTRY: 111273 ===
--- generated: bc1fd3540b32
+-- generated: 523ec77656a4
 NS.RegisterNamedMob(111273, {
     name = "Lowland Manashell",
     subtitle = "Dragon turtle",
@@ -12044,7 +11825,6 @@ NS.RegisterNamedMob(111273, {
         { "Status", "Killable" },
     },
     summary = [=[Lowland Manashells are dragon turtles located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -12058,7 +11838,7 @@ NS.RegisterNamedMob(111273, {
 -- === END: 111273 ===
 
 -- === ENTRY: 106351 ===
--- generated: ef80ababa6fa
+-- generated: b2d3792a5675
 NS.RegisterNamedMob(106351, {
     name = "Artificer Lothaire",
     subtitle = "Nightborne · Suramar",
@@ -12075,7 +11855,6 @@ NS.RegisterNamedMob(106351, {
     summary = [=[
         Artificer Lothaire is a nightborne located at the Athenaeum in Suramar. He is accompanied by Damaged Spell Seeker Constructs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Activate Constructs",
@@ -12125,7 +11904,7 @@ NS.RegisterNamedMob(106351, {
 -- === END: 106351 ===
 
 -- === ENTRY: 109803 ===
--- generated: 84b78e279454
+-- generated: a66c5fbb731c
 NS.RegisterNamedMob(109803, {
     name = "Leyscar Scuttler",
     subtitle = "Deepsea crab",
@@ -12139,7 +11918,6 @@ NS.RegisterNamedMob(109803, {
         { "Status", "Killable" },
     },
     summary = [=[Leyscar Scuttlers are deepsea crabs located in Sundered Shoals in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181386,
@@ -12170,7 +11948,7 @@ NS.RegisterNamedMob(109803, {
 -- === END: 109803 ===
 
 -- === ENTRY: 110656 ===
--- generated: 963217ac2036
+-- generated: adc8dae7e88c
 NS.RegisterNamedMob(110656, {
     name = "Arcanist Lylandre",
     subtitle = "Nightborne · Suramar",
@@ -12187,7 +11965,6 @@ NS.RegisterNamedMob(110656, {
     summary = [=[
         Arcanist Lylandre is a nightborne located in the Twilight Vineyards in Suramar. She is surrounded by her protective arcane, fel, fire, and frost crystals.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -12249,7 +12026,7 @@ NS.RegisterNamedMob(112906, {
 -- === END: 112906 ===
 
 -- === ENTRY: 116653 ===
--- generated: 6d4165fc9ea7
+-- generated: b2412c0925d8
 NS.RegisterNamedMob(116653, {
     name = "Loyalist Spectator",
     subtitle = "Nightborne · Suramar",
@@ -12264,7 +12041,6 @@ NS.RegisterNamedMob(116653, {
         { "Status", "Killable" },
     },
     summary = [=[Loyalist Spectators are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Blade",
@@ -12281,7 +12057,7 @@ NS.RegisterNamedMob(116653, {
 -- === END: 116653 ===
 
 -- === ENTRY: 106261 ===
--- generated: b0f41dc6cd70
+-- generated: 05bf7d9474cb
 NS.RegisterNamedMob(106261, {
     name = "Lunastre Spell-Fencer",
     subtitle = "Nightborne · House Lunastre",
@@ -12297,7 +12073,6 @@ NS.RegisterNamedMob(106261, {
         { "Status", "Killable" },
     },
     summary = [=[Lunastre Spell-Fencers are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Missiles",
@@ -12410,7 +12185,7 @@ NS.RegisterNamedMob(113702, {
 -- === END: 113702 ===
 
 -- === ENTRY: 111489 ===
--- generated: ad4a2f42b385
+-- generated: af7750931261
 NS.RegisterNamedMob(111489, {
     name = "Loyalist Sycophant",
     subtitle = "Nightborne",
@@ -12424,7 +12199,6 @@ NS.RegisterNamedMob(111489, {
         { "Location", "Suramar" },
     },
     summary = [=[Loyalist Sycophants are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -12503,7 +12277,7 @@ NS.RegisterNamedMob(93776, {
 -- === END: 93776 ===
 
 -- === ENTRY: 111699 ===
--- generated: e10272d0701c
+-- generated: 010d2c2d6466
 NS.RegisterNamedMob(111699, {
     name = "Loyalist Aristocrat",
     subtitle = "Nightborne · Suramar",
@@ -12519,7 +12293,6 @@ NS.RegisterNamedMob(111699, {
         { "Status", "Killable" },
     },
     summary = [=[Loyalist Aristocrats are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Barrage",
@@ -12536,7 +12309,7 @@ NS.RegisterNamedMob(111699, {
 -- === END: 111699 ===
 
 -- === ENTRY: 113125 ===
--- generated: 76572653e68c
+-- generated: 65cfc82a6c0f
 NS.RegisterNamedMob(113125, {
     name = "Lowland Hardshell",
     subtitle = "Dragon turtle",
@@ -12550,7 +12323,6 @@ NS.RegisterNamedMob(113125, {
         { "Status", "Killable" },
     },
     summary = [=[Lowland Hardshells are dragon turtles located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -12595,7 +12367,7 @@ NS.RegisterNamedMob(112367, {
 -- === END: 112367 ===
 
 -- === ENTRY: 113123 ===
--- generated: deb8a6946e72
+-- generated: 3abce1724513
 NS.RegisterNamedMob(113123, {
     name = "Leytouched Cliffquill",
     subtitle = "Porcupine",
@@ -12611,7 +12383,6 @@ NS.RegisterNamedMob(113123, {
     summary = [=[
         Leytouched Cliffquills are porcupines found in western Suramar. They have a rare chance to spawn instead of a Suramar Cliffquill.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225291,
@@ -12630,7 +12401,7 @@ NS.RegisterNamedMob(113123, {
 -- === END: 113123 ===
 
 -- === ENTRY: 115528 ===
--- generated: 5f5a8401b226
+-- generated: d87b6348faad
 NS.RegisterNamedMob(115528, {
     name = "Minor Pulsauron",
     subtitle = "Arcane elemental",
@@ -12644,7 +12415,6 @@ NS.RegisterNamedMob(115528, {
         { "Status", "Killable" },
     },
     summary = [=[Minor Pulsaurons are arcane elementals located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229958,
@@ -12670,7 +12440,7 @@ NS.RegisterNamedMob(115528, {
 -- === END: 115528 ===
 
 -- === ENTRY: 103527 ===
--- generated: fb88a899a7ae
+-- generated: ff50d04b5ba1
 NS.RegisterNamedMob(103527, {
     name = "Manascale Basilisk",
     subtitle = "Basilisk",
@@ -12685,7 +12455,6 @@ NS.RegisterNamedMob(103527, {
         { "Status", "Killable" },
     },
     summary = [=[Manascale Basilisks are basilisks located at Moonwhisper Gulch in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -12739,7 +12508,7 @@ NS.RegisterNamedMob(103326, {
 -- === END: 103326 ===
 
 -- === ENTRY: 108190 ===
--- generated: 12b64fe4310c
+-- generated: 3e84fb43cf2e
 NS.RegisterNamedMob(108190, {
     name = "Magisterial Sleuth",
     subtitle = "Nightborne · Suramar",
@@ -12754,7 +12523,6 @@ NS.RegisterNamedMob(108190, {
         { "Status", "Killable" },
     },
     summary = [=[Magisterial Sleuths are nightborne found at the Estate of the First Arcanist in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -12804,7 +12572,7 @@ NS.RegisterNamedMob(108190, {
 -- === END: 108190 ===
 
 -- === ENTRY: 102841 ===
--- generated: 4727d01f1cb3
+-- generated: f68bd3044ec4
 NS.RegisterNamedMob(102841, {
     name = "Commander Malt'his",
     subtitle = "Naga · Sashj'tar",
@@ -12819,7 +12587,6 @@ NS.RegisterNamedMob(102841, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Malt'his is a naga found in Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Coral Cut",
@@ -12847,7 +12614,7 @@ NS.RegisterNamedMob(102841, {
 -- === END: 102841 ===
 
 -- === ENTRY: 102127 ===
--- generated: 15105c4df1fc
+-- generated: d62405e6885c
 NS.RegisterNamedMob(102127, {
     name = "Menagerie Keeper",
     subtitle = "Nightborne",
@@ -12862,7 +12629,6 @@ NS.RegisterNamedMob(102127, {
         { "Status", "Killable" },
     },
     summary = [=[Menagerie Keepers are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Blade",
@@ -12887,7 +12653,7 @@ NS.RegisterNamedMob(102127, {
 -- === END: 102127 ===
 
 -- === ENTRY: 112497 ===
--- generated: 9ca6c9d78515
+-- generated: 1b4be836d1e3
 NS.RegisterNamedMob(112497, {
     name = "Maia the White",
     subtitle = "Wolf",
@@ -12903,7 +12669,6 @@ NS.RegisterNamedMob(112497, {
     summary = [=[
         Maia the White is a wolf located in Suramar. She can be found enjoying a freshly caught crane on a rock in the middle of a stream.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 131944,
@@ -12994,7 +12759,7 @@ NS.RegisterNamedMob(110024, {
 -- === END: 110024 ===
 
 -- === ENTRY: 110728 ===
--- generated: 343d994defd0
+-- generated: 688784d35c59
 NS.RegisterNamedMob(110728, {
     name = "Marina Sentry",
     subtitle = "Nightborne · Suramar",
@@ -13008,7 +12773,6 @@ NS.RegisterNamedMob(110728, {
         { "Location", "Suramar City, Suramar" },
     },
     summary = [=[Marina Sentries are nightborne found in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224738,
@@ -13046,7 +12810,7 @@ NS.RegisterNamedMob(103671, {
 -- === END: 103671 ===
 
 -- === ENTRY: 111653 ===
--- generated: 4a7bf27c34a6
+-- generated: 40a865028ac7
 NS.RegisterNamedMob(111653, {
     name = "Miasu",
     subtitle = "Nightborne · Felborne",
@@ -13061,7 +12825,6 @@ NS.RegisterNamedMob(111653, {
         { "Status", "Killable" },
     },
     summary = [=[Miasu is a felborne located in Midnight Court in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -13108,7 +12871,7 @@ NS.RegisterNamedMob(111653, {
 -- === END: 111653 ===
 
 -- === ENTRY: 103808 ===
--- generated: 8115610558fc
+-- generated: 3b44e4e599d2
 NS.RegisterNamedMob(103808, {
     name = "Managazer",
     subtitle = "Basilisk",
@@ -13126,7 +12889,6 @@ NS.RegisterNamedMob(103808, {
 
         Managazer is a basilisk located in Moonwhisper Gulch in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -13159,7 +12921,7 @@ NS.RegisterNamedMob(103808, {
 -- === END: 103808 ===
 
 -- === ENTRY: 112802 ===
--- generated: 819829e764a8
+-- generated: 823c94014626
 NS.RegisterNamedMob(112802, {
     name = "Mar'tura",
     subtitle = "Dragon turtle",
@@ -13173,7 +12935,6 @@ NS.RegisterNamedMob(112802, {
         { "Status", "Killable" },
     },
     summary = [=[Mar'tura is a dragon turtle located in the Sundered Shoals in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186189,
@@ -13206,7 +12967,7 @@ NS.RegisterNamedMob(112802, {
 -- === END: 112802 ===
 
 -- === ENTRY: 99789 ===
--- generated: fc3ba3886cff
+-- generated: d285a12e3324
 NS.RegisterNamedMob(99789, {
     name = "Mana-Corrupted Waterspawn",
     subtitle = "Unbound water elemental",
@@ -13220,7 +12981,6 @@ NS.RegisterNamedMob(99789, {
         { "Status", "Killable" },
     },
     summary = [=[Mana-Corrupted Waterspawns are unbound water elementals found near Tel'anor in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215666,
@@ -13238,7 +12998,7 @@ NS.RegisterNamedMob(99789, {
 -- === END: 99789 ===
 
 -- === ENTRY: 113185 ===
--- generated: f0eac1064be1
+-- generated: 4751a2658d0a
 NS.RegisterNamedMob(113185, {
     name = "Mana-Infused Bushtail",
     subtitle = "Fox",
@@ -13254,7 +13014,6 @@ NS.RegisterNamedMob(113185, {
     summary = [=[
         Mana-Infused Bushtails are foxes found around Meredil in Suramar. They have a rare chance to spawn instead of a Cunning Bushtail.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225291,
@@ -13278,7 +13037,7 @@ NS.RegisterNamedMob(113185, {
 -- === END: 113185 ===
 
 -- === ENTRY: 112336 ===
--- generated: a3ecb0476120
+-- generated: 7203bf0067d8
 NS.RegisterNamedMob(112336, {
     name = "Meredil Glider",
     subtitle = "Owl",
@@ -13292,7 +13051,6 @@ NS.RegisterNamedMob(112336, {
         { "Status", "Killable" },
     },
     summary = [=[Meredil Gliders are owls found around Meredil in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158506,
@@ -13311,7 +13069,7 @@ NS.RegisterNamedMob(112336, {
 -- === END: 112336 ===
 
 -- === ENTRY: 113126 ===
--- generated: 4d13b2c02980
+-- generated: b3d96b3b0854
 NS.RegisterNamedMob(113126, {
     name = "Meredil Lockjaw",
     subtitle = "Crocolisk",
@@ -13327,7 +13085,6 @@ NS.RegisterNamedMob(113126, {
     summary = [=[
         Meredil Lockjaws are crocolisks found at Meredil in Suramar. They have a rare chance to spawn instead of a Meredil Thrashmaw.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225291,
@@ -13346,7 +13103,7 @@ NS.RegisterNamedMob(113126, {
 -- === END: 113126 ===
 
 -- === ENTRY: 113190 ===
--- generated: 5036dfafa5a7
+-- generated: 6db4654d07c5
 NS.RegisterNamedMob(113190, {
     name = "Meredil Thrashmaw",
     subtitle = "Crocolisk",
@@ -13360,7 +13117,6 @@ NS.RegisterNamedMob(113190, {
         { "Status", "Killable" },
     },
     summary = [=[Meredil Thrashmaws are crocolisks found at Meredil in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -13401,7 +13157,7 @@ NS.RegisterNamedMob(110253, {
 -- === END: 110253 ===
 
 -- === ENTRY: 107318 ===
--- generated: 816929051fb9
+-- generated: e15259d15bed
 NS.RegisterNamedMob(107318, {
     name = "Guard Morgaine",
     subtitle = "Nightborne",
@@ -13418,7 +13174,6 @@ NS.RegisterNamedMob(107318, {
     summary = [=[
         Guard Morgaine is a nightborne located in Suramar. A collaborator with the demonic Burning Legion during their occupation of her homeland, Morgaine was slain by adventurers seeking to free an imprisoned child and others held captive by the forces of Elisande.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -13470,7 +13225,7 @@ NS.RegisterNamedMob(99213, {
 -- === END: 99213 ===
 
 -- === ENTRY: 112910 ===
--- generated: e4145fe9a128
+-- generated: 9c67b2b56e76
 NS.RegisterNamedMob(112910, {
     name = "Misthollow Hunter",
     subtitle = "Nightsaber",
@@ -13484,7 +13239,6 @@ NS.RegisterNamedMob(112910, {
         { "Status", "Killable" },
     },
     summary = [=[Misthollow Hunters are nightsabers located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217739,
@@ -13507,7 +13261,7 @@ NS.RegisterNamedMob(112910, {
 -- === END: 112910 ===
 
 -- === ENTRY: 108536 ===
--- generated: 551599779980
+-- generated: 95a7374979eb
 NS.RegisterNamedMob(108536, {
     name = "Monstrous Leycrawler",
     subtitle = "Deepsea crab",
@@ -13522,7 +13276,6 @@ NS.RegisterNamedMob(108536, {
     summary = [=[
         Monstrous Leycrawlers is a deepsea crab located in Falanaar in Suramar during Mglrgrs Of Our Grmlgrlr.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 172366,
@@ -13555,7 +13308,7 @@ NS.RegisterNamedMob(112424, {
 -- === END: 112424 ===
 
 -- === ENTRY: 110340 ===
--- generated: 6815cc4a82df
+-- generated: 2fcd70ebdb1f
 NS.RegisterNamedMob(110340, {
     name = "Myonix",
     subtitle = "Manasaber",
@@ -13571,7 +13324,6 @@ NS.RegisterNamedMob(110340, {
     summary = [=[
         Myonix is a large manasaber who dwells near the river in northern Suramar. She is a mother of four kittens, and will not hesitate to savagely defend them.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 219345,
@@ -13612,7 +13364,7 @@ NS.RegisterNamedMob(110340, {
 -- === END: 110340 ===
 
 -- === ENTRY: andaris_narassin ===
--- generated: 3d1f74bbc10a
+-- generated: 9797f78480dd
 NS.RegisterNamedMob("andaris_narassin", {
     name = "Andaris Narassin",
     subtitle = "Nightborne · Duskwatch, Felborne",
@@ -13629,7 +13381,6 @@ NS.RegisterNamedMob("andaris_narassin", {
     summary = [=[
         Andaris Narassin was a Felborne elf, and the new First Arcanist of the Duskwatch following Thalyssra's betrayal. She was the last obstacle of the Insurrection.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 229885,
@@ -13689,7 +13440,7 @@ NS.RegisterNamedMob("andaris_narassin", {
 -- === END: andaris_narassin ===
 
 -- === ENTRY: 106310 ===
--- generated: 0bdc5fdb1607
+-- generated: b4dac9c2c6b4
 NS.RegisterNamedMob(106310, {
     name = "Mornath's Custodian",
     subtitle = "Nightborne construct",
@@ -13702,7 +13453,6 @@ NS.RegisterNamedMob(106310, {
         { "Location", "Suramar" },
     },
     summary = [=[Mornath's Custodian is a nightborne construct located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Exposed Core",
@@ -13736,7 +13486,7 @@ NS.RegisterNamedMob(112423, {
 -- === END: 112423 ===
 
 -- === ENTRY: 107398 ===
--- generated: 86d3f48cb020
+-- generated: 1b51868b8422
 NS.RegisterNamedMob(107398, {
     name = "Moonfall Stalker",
     subtitle = "Fal'dorei",
@@ -13750,7 +13500,6 @@ NS.RegisterNamedMob(107398, {
         { "Status", "Killable" },
     },
     summary = [=[Moonfall Stalkers fal'dorei located in Suramar during Breaking the Seal.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165669,
@@ -13769,7 +13518,7 @@ NS.RegisterNamedMob(107398, {
 -- === END: 107398 ===
 
 -- === ENTRY: 112477 ===
--- generated: 8406ce022ef4
+-- generated: fcac539ade43
 NS.RegisterNamedMob(112477, {
     name = "Yorg Murkmouth",
     subtitle = "Sea giant",
@@ -13783,7 +13532,6 @@ NS.RegisterNamedMob(112477, {
         { "Status", "Killable" },
     },
     summary = [=[Yorg Murkmouth is a sea giant found in an unnamed cave in Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182706,
@@ -13819,7 +13567,7 @@ NS.RegisterNamedMob(112477, {
 -- === END: 112477 ===
 
 -- === ENTRY: 99749 ===
--- generated: 9f5be7bb7385
+-- generated: 1a90955f4349
 NS.RegisterNamedMob(99749, {
     name = "Moonlight Hunter",
     subtitle = "Nightsaber",
@@ -13833,7 +13581,6 @@ NS.RegisterNamedMob(99749, {
         { "Status", "Killable" },
     },
     summary = [=[Moonlight Hunters are nightsabers located near Meredil in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215084,
@@ -13865,7 +13612,7 @@ NS.RegisterNamedMob(99749, {
 -- === END: 99749 ===
 
 -- === ENTRY: 102796 ===
--- generated: 1070cd7ad4c9
+-- generated: 5138fae9fe20
 NS.RegisterNamedMob(102796, {
     name = "Siren Naz'jul",
     subtitle = "Naga · Sashj'tar",
@@ -13880,7 +13627,6 @@ NS.RegisterNamedMob(102796, {
         { "Status", "Killable" },
     },
     summary = [=[Siren Naz'jul is a naga located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Song of the Deep",
@@ -13924,7 +13670,7 @@ NS.RegisterNamedMob(112421, {
 -- === END: 112421 ===
 
 -- === ENTRY: 103827 ===
--- generated: be08ab6ea974
+-- generated: 293901fcab25
 NS.RegisterNamedMob(103827, {
     name = "King Morgalash",
     subtitle = "Sea giant · Trenchwalker",
@@ -13942,7 +13688,6 @@ NS.RegisterNamedMob(103827, {
     summary = [=[
         King Morgalash is a sea giant located at Azuregale Bay in Suramar. He is summoned by interacting with the Jandvik Banner.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218793,
@@ -13977,7 +13722,7 @@ NS.RegisterNamedMob(103827, {
 -- === END: 103827 ===
 
 -- === ENTRY: 110321 ===
--- generated: 1adb28bdc2cd
+-- generated: 7486ce58620a
 NS.RegisterNamedMob(110321, {
     name = "Na'zak the Fiend",
     subtitle = "Fal'dorei",
@@ -13993,7 +13738,6 @@ NS.RegisterNamedMob(110321, {
     summary = [=[
         Na'zak the Fiend is a fal'dorei world boss located within the Falanaar Tunnels of Suramar while the world quest Na'zak the Fiend (quest) is available. He is found dangling from the ceiling in the southwesternmost chamber and descends to the floor when attacked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corroding Spray",
@@ -14060,7 +13804,7 @@ NS.RegisterNamedMob(110321, {
 -- === END: 110321 ===
 
 -- === ENTRY: 103616 ===
--- generated: 871237f00d96
+-- generated: 036999ddfade
 NS.RegisterNamedMob(103616, {
     name = "Moonwhisper Stalker",
     subtitle = "Nightsaber",
@@ -14074,7 +13818,6 @@ NS.RegisterNamedMob(103616, {
         { "Status", "Killable" },
     },
     summary = [=[Moonwhisper Stalkers are nightsabers found in Moonwhisper Gulch in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215084,
@@ -14147,7 +13890,7 @@ NS.RegisterNamedMob(104894, {
 -- === END: 104894 ===
 
 -- === ENTRY: 105504 ===
--- generated: e806f25553b5
+-- generated: 05ab91e7a3dd
 NS.RegisterNamedMob(105504, {
     name = "Nightborne Accomplice",
     subtitle = "Nightborne · Suramar",
@@ -14162,7 +13905,6 @@ NS.RegisterNamedMob(105504, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Accomplices are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -14192,7 +13934,7 @@ NS.RegisterNamedMob(105504, {
 -- === END: 105504 ===
 
 -- === ENTRY: 99267 ===
--- generated: d529fbb36f90
+-- generated: 0199611ae7d7
 NS.RegisterNamedMob(99267, {
     name = "Nightborne Scion",
     subtitle = "Nightborne · Suramar",
@@ -14207,7 +13949,6 @@ NS.RegisterNamedMob(99267, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Scions are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -14260,7 +14001,7 @@ NS.RegisterNamedMob(99267, {
 -- === END: 99267 ===
 
 -- === ENTRY: 101821 ===
--- generated: f3aa7fd5683c
+-- generated: e3d46cf18fbe
 NS.RegisterNamedMob(101821, {
     name = "Nightborne Warpcaster",
     subtitle = "Nightborne · Suramar",
@@ -14275,7 +14016,6 @@ NS.RegisterNamedMob(101821, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Warpcasters are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -14321,7 +14061,7 @@ NS.RegisterNamedMob(101821, {
 -- === END: 101821 ===
 
 -- === ENTRY: 102969 ===
--- generated: 1c94cb4870b4
+-- generated: f6aa7dfe8f2f
 NS.RegisterNamedMob(102969, {
     name = "Nightborne Saboteur",
     subtitle = "Nightborne",
@@ -14335,7 +14075,6 @@ NS.RegisterNamedMob(102969, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Saboteurs are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Blade",
@@ -14383,7 +14122,7 @@ NS.RegisterNamedMob(102969, {
 -- === END: 102969 ===
 
 -- === ENTRY: 101784 ===
--- generated: ea7dc8232611
+-- generated: 3fc3bd2d04a4
 NS.RegisterNamedMob(101784, {
     name = "Nightborne Infiltrator",
     subtitle = "Nightborne",
@@ -14398,7 +14137,6 @@ NS.RegisterNamedMob(101784, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Infiltrators are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Blade",
@@ -14461,7 +14199,7 @@ NS.RegisterNamedMob(101784, {
 -- === END: 101784 ===
 
 -- === ENTRY: 115514 ===
--- generated: 19b987cfb031
+-- generated: c11a9d82b657
 NS.RegisterNamedMob(115514, {
     name = "Nightborne Archivist",
     subtitle = "Nightborne · Suramar",
@@ -14476,7 +14214,6 @@ NS.RegisterNamedMob(115514, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Archivist is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Night",
@@ -14493,7 +14230,7 @@ NS.RegisterNamedMob(115514, {
 -- === END: 115514 ===
 
 -- === ENTRY: 108930 ===
--- generated: 703b93199d10
+-- generated: e77651b3f261
 NS.RegisterNamedMob(108930, {
     name = "Nightborne Envoy (Suramar)",
     subtitle = "Nightborne · Felborne",
@@ -14508,7 +14245,6 @@ NS.RegisterNamedMob(108930, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Envoys are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -14583,7 +14319,7 @@ NS.RegisterNamedMob(107137, {
 -- === END: 107137 ===
 
 -- === ENTRY: 111303 ===
--- generated: 14ce2ee50158
+-- generated: 054363e9d689
 NS.RegisterNamedMob(111303, {
     name = "Nightborne Sage",
     subtitle = "Nightborne",
@@ -14598,7 +14334,6 @@ NS.RegisterNamedMob(111303, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Sages are nightborne located in Suramar City and in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225825,
@@ -14637,7 +14372,7 @@ NS.RegisterNamedMob(105837, {
 -- === END: 105837 ===
 
 -- === ENTRY: nightborne_eradicator ===
--- generated: e6a2ee2fcf61
+-- generated: 204668c53fbb
 NS.RegisterNamedMob("nightborne_eradicator", {
     name = "Nightborne Eradicator",
     subtitle = "Nightborne",
@@ -14653,7 +14388,6 @@ NS.RegisterNamedMob("nightborne_eradicator", {
     summary = [=[
         Nightborne Eradicator is a nightborne located at Moonfall Approach in Suramar. When the adventurer arrives at Moon Guard Stronghold, it gave Thalrenus Rivertree an opportunity to break free from the battle killing them in the process.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 210026,
@@ -14676,7 +14410,7 @@ NS.RegisterNamedMob("nightborne_eradicator", {
 -- === END: nightborne_eradicator ===
 
 -- === ENTRY: 101825 ===
--- generated: cb883dbac5cb
+-- generated: c9e1b97daf9d
 NS.RegisterNamedMob(101825, {
     name = "Nightborne Enforcer",
     subtitle = "Nightborne · Suramar",
@@ -14691,7 +14425,6 @@ NS.RegisterNamedMob(101825, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Enforcers are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bash",
@@ -14735,7 +14468,7 @@ NS.RegisterNamedMob(101825, {
 -- === END: 101825 ===
 
 -- === ENTRY: 111599 ===
--- generated: b539bfad72fd
+-- generated: 644487ec8167
 NS.RegisterNamedMob(111599, {
     name = "Nightborne Invader",
     subtitle = "Nightborne · Suramar",
@@ -14751,7 +14484,6 @@ NS.RegisterNamedMob(111599, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Invaders are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Blade",
@@ -14797,7 +14529,7 @@ NS.RegisterNamedMob(106919, {
 -- === END: 106919 ===
 
 -- === ENTRY: 105372 ===
--- generated: c7c5735bcb3b
+-- generated: 20bafa17d9e4
 NS.RegisterNamedMob(105372, {
     name = "Nightborne Steward",
     subtitle = "Nightborne",
@@ -14811,7 +14543,6 @@ NS.RegisterNamedMob(105372, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Stewards are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bash",
@@ -14833,7 +14564,7 @@ NS.RegisterNamedMob(105372, {
 -- === END: 105372 ===
 
 -- === ENTRY: 105918 ===
--- generated: c7fb881acc09
+-- generated: 212175fa9b82
 NS.RegisterNamedMob(105918, {
     name = "Nightborne Merchant",
     subtitle = "Nightborne · Suramar",
@@ -14848,7 +14579,6 @@ NS.RegisterNamedMob(105918, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Merchant is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Refracting Strike",
@@ -14873,7 +14603,7 @@ NS.RegisterNamedMob(105918, {
 -- === END: 105918 ===
 
 -- === ENTRY: 109199 ===
--- generated: 85a4459915e1
+-- generated: 81752211d1cf
 NS.RegisterNamedMob(109199, {
     name = "Nightborne Tempomancer",
     subtitle = "Nightborne · Suramar",
@@ -14888,7 +14618,6 @@ NS.RegisterNamedMob(109199, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Tempomancers are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Blade",
@@ -14913,7 +14642,7 @@ NS.RegisterNamedMob(109199, {
 -- === END: 109199 ===
 
 -- === ENTRY: 112442 ===
--- generated: f862c80a2a57
+-- generated: b5034fce14b4
 NS.RegisterNamedMob(112442, {
     name = "Nightborne Fox Hunter",
     subtitle = "Nightborne",
@@ -14929,7 +14658,6 @@ NS.RegisterNamedMob(112442, {
     summary = [=[
         Four Nightborne Fox Hunters spawn to attack Volpin the Fox in mid-western Suramar during Volpin the Elusive (quest). The player needs to kill them in order to defend the fox.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 140592,
@@ -14953,7 +14681,7 @@ NS.RegisterNamedMob(112442, {
 -- === END: 112442 ===
 
 -- === ENTRY: 101783 ===
--- generated: d9068484209e
+-- generated: 8d4acafc44e0
 NS.RegisterNamedMob(101783, {
     name = "Nightborne Siegecaster",
     subtitle = "Nightborne",
@@ -14968,7 +14696,6 @@ NS.RegisterNamedMob(101783, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Siegecasters are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -15033,7 +14760,7 @@ NS.RegisterNamedMob(101783, {
 -- === END: 101783 ===
 
 -- === ENTRY: 100778 ===
--- generated: a88126da8c62
+-- generated: ef586ee35315
 NS.RegisterNamedMob(100778, {
     name = "Nightborne Trapper",
     subtitle = "Nightborne",
@@ -15047,7 +14774,6 @@ NS.RegisterNamedMob(100778, {
         { "Status", "Killable" },
     },
     summary = [=[Nightborne Trappers are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Drain Future",
@@ -15145,7 +14871,7 @@ NS.RegisterNamedMob(93777, {
 -- === END: 93777 ===
 
 -- === ENTRY: 112345 ===
--- generated: a2c7832c5ee8
+-- generated: 4e474d12a5c9
 NS.RegisterNamedMob(112345, {
     name = "Noble Celebrant",
     subtitle = "Nightborne · Suramar",
@@ -15160,7 +14886,6 @@ NS.RegisterNamedMob(112345, {
         { "Status", "Killable" },
     },
     summary = [=[Noble Celebrant is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wild Punch",
@@ -15196,7 +14921,7 @@ NS.RegisterNamedMob(105480, {
 -- === END: 105480 ===
 
 -- === ENTRY: 105232 ===
--- generated: dc47852394a3
+-- generated: f0ea53d6ef09
 NS.RegisterNamedMob(105232, {
     name = "Oldus",
     subtitle = "Nightborne construct",
@@ -15210,7 +14935,6 @@ NS.RegisterNamedMob(105232, {
         { "Status", "Killable" },
     },
     summary = [=[Oldus is a nightborne construct found in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223579,
@@ -15245,7 +14969,7 @@ NS.RegisterNamedMob(105232, {
 -- === END: 105232 ===
 
 -- === ENTRY: 105481 ===
--- generated: 62652a8444d7
+-- generated: a6c184b389d6
 NS.RegisterNamedMob(105481, {
     name = "Oll'ison",
     subtitle = "Nightborne construct · Elisande, Burning Legion",
@@ -15260,7 +14984,6 @@ NS.RegisterNamedMob(105481, {
         { "Status", "Killable" },
     },
     summary = [=[Oll'ison is a nightborne construct located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223579,
@@ -15288,7 +15011,7 @@ NS.RegisterNamedMob(105481, {
 -- === END: 105481 ===
 
 -- === ENTRY: 110577 ===
--- generated: bd0312264e76
+-- generated: 37b991b69d15
 NS.RegisterNamedMob(110577, {
     name = "Oreth the Vile",
     subtitle = "Withered",
@@ -15304,7 +15027,6 @@ NS.RegisterNamedMob(110577, {
     summary = [=[
         Oreth the Vile is a withered located in Suramar. He stalks around a ruined house in Ambervale, occasionally leaping upon a nearby deceased withered and starts eating.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -15384,7 +15106,7 @@ NS.RegisterNamedMob(110577, {
 -- === END: 110577 ===
 
 -- === ENTRY: 107959 ===
--- generated: 172c9b909868
+-- generated: 14c2b93de319
 NS.RegisterNamedMob(107959, {
     name = "Orathiss",
     subtitle = "Fal'dorei",
@@ -15398,7 +15120,6 @@ NS.RegisterNamedMob(107959, {
         { "Status", "Killable" },
     },
     summary = [=[Orathiss is a fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223598,
@@ -15457,7 +15178,7 @@ NS.RegisterNamedMob(103677, {
 -- === END: 103677 ===
 
 -- === ENTRY: 107449 ===
--- generated: 4f49206c1353
+-- generated: 9e931a46357c
 NS.RegisterNamedMob(107449, {
     name = "Observant Inquisitor",
     subtitle = "Inquisitor · Burning Legion",
@@ -15472,7 +15193,6 @@ NS.RegisterNamedMob(107449, {
         { "Status", "Killable" },
     },
     summary = [=[Observant Inquisitors are inquisitors found in Suramar City in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203373,
@@ -15503,7 +15223,7 @@ NS.RegisterNamedMob(107449, {
 -- === END: 107449 ===
 
 -- === ENTRY: 112676 ===
--- generated: 56de836d9a7f
+-- generated: 83ec014a8225
 NS.RegisterNamedMob(112676, {
     name = "Nobleborn Warpcaster",
     subtitle = "Nightborne",
@@ -15518,7 +15238,6 @@ NS.RegisterNamedMob(112676, {
         { "Status", "Killable" },
     },
     summary = [=[Nobleborn Warpcasters are nightborne located in the Nighthold and its instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -15554,7 +15273,7 @@ NS.RegisterNamedMob(112676, {
 -- === END: 112676 ===
 
 -- === ENTRY: 107738 ===
--- generated: e114c0404700
+-- generated: 109ad89e7485
 NS.RegisterNamedMob(107738, {
     name = "Inquisitor Norvir",
     subtitle = "Inquisitor · Burning Legion",
@@ -15569,7 +15288,6 @@ NS.RegisterNamedMob(107738, {
         { "Status", "Killable" },
     },
     summary = [=[Inquisitor Norvir is an inquisitor located at Felsoul Hold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203373,
@@ -15625,7 +15343,7 @@ NS.RegisterNamedMob(111016, {
 -- === END: 111016 ===
 
 -- === ENTRY: 115518 ===
--- generated: fbc5903b575c
+-- generated: 31e0ecb254d5
 NS.RegisterNamedMob(115518, {
     name = "Master Artificer Nyell",
     subtitle = "Nightborne · Felborne",
@@ -15641,7 +15359,6 @@ NS.RegisterNamedMob(115518, {
         { "Status", "Killable" },
     },
     summary = [=[Master Artificer Nyell is a felborne located in Nyell's Workshop in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -15681,7 +15398,7 @@ NS.RegisterNamedMob(115518, {
 -- === END: 115518 ===
 
 -- === ENTRY: 105899 ===
--- generated: 75495c76b262
+-- generated: 4333bcdcdd77
 NS.RegisterNamedMob(105899, {
     name = "Oglok the Furious",
     subtitle = "Ettin",
@@ -15695,7 +15412,6 @@ NS.RegisterNamedMob(105899, {
         { "Status", "Killable" },
     },
     summary = [=[Oglok the Furious is an ettin located in the Crimson Thicket south-west of Jandvik in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aggravating Roar",
@@ -15722,7 +15438,7 @@ NS.RegisterNamedMob(105899, {
 -- === END: 105899 ===
 
 -- === ENTRY: 112665 ===
--- generated: 57c9f3d776d3
+-- generated: 0c367bc9561e
 NS.RegisterNamedMob(112665, {
     name = "Nighthold Protector",
     subtitle = "Nightborne construct",
@@ -15737,7 +15453,6 @@ NS.RegisterNamedMob(112665, {
         { "Status", "Killable" },
     },
     summary = [=[Nighthold Protectors are nightborne constructs located in the Nighthold and its instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224570,
@@ -15767,7 +15482,7 @@ NS.RegisterNamedMob(112665, {
 -- === END: 112665 ===
 
 -- === ENTRY: 106827 ===
--- generated: a9b09345c459
+-- generated: 8b5ac858bf09
 NS.RegisterNamedMob(106827, {
     name = "Pain Mistress Nikta",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -15784,7 +15499,6 @@ NS.RegisterNamedMob(106827, {
     summary = [=[
         Pain Mistress Nikta is a man'ari eredar who appears alongside Lady Tyrana to attack the warlock player in Felsoul Hold in Suramar during Dark Whispers (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211631,
@@ -15837,7 +15551,7 @@ NS.RegisterNamedMob(102495, {
 -- === END: 102495 ===
 
 -- === ENTRY: 104147 ===
--- generated: d5a7f8cf3388
+-- generated: 0c5e15c07934
 NS.RegisterNamedMob(104147, {
     name = "Nightmarish Grizzly",
     subtitle = "Bear",
@@ -15852,7 +15566,6 @@ NS.RegisterNamedMob(104147, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmarish Grizzly are bears found in the Dappled Hollow in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181346,
@@ -15931,7 +15644,7 @@ NS.RegisterNamedMob(103529, {
 -- === END: 103529 ===
 
 -- === ENTRY: 115880 ===
--- generated: d56c66a101da
+-- generated: 1064a39808e5
 NS.RegisterNamedMob(115880, {
     name = "Qui'mar",
     subtitle = "Fire elemental",
@@ -15945,7 +15658,6 @@ NS.RegisterNamedMob(115880, {
         { "Status", "Killable" },
     },
     summary = [=[Qui'mar is a fire elemental located in the Lunar Crucible in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232332,
@@ -15979,7 +15691,7 @@ NS.RegisterNamedMob(115880, {
 -- === END: 115880 ===
 
 -- === ENTRY: 109954 ===
--- generated: 534a9bac50ce
+-- generated: 900a48033d74
 NS.RegisterNamedMob(109954, {
     name = "Magister Phaedris",
     subtitle = "Nightborne · Suramar",
@@ -15994,7 +15706,6 @@ NS.RegisterNamedMob(109954, {
         { "Status", "Killable" },
     },
     summary = [=[Magister Phaedris is a nightborne located at the Lunastre Estate in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218843,
@@ -16111,7 +15822,7 @@ NS.RegisterNamedMob(109408, {
 -- === END: 109408 ===
 
 -- === ENTRY: 109509 ===
--- generated: fc31c522780c
+-- generated: c8038a7ca6c9
 NS.RegisterNamedMob(109509, {
     name = "Spellsinger Quiris",
     subtitle = "Nightborne",
@@ -16127,7 +15838,6 @@ NS.RegisterNamedMob(109509, {
     summary = [=[
         Spellsinger Quiris can be found at the Twilight Vineyards in the city of Suramar. He is encountered during A Big Score. While not an objective of the quest itself, he can see through disguises and will likely prevent the looting of the nearby Thousand-Year Arcwine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203761,
@@ -16177,7 +15887,7 @@ NS.RegisterNamedMob(113694, {
 -- === END: 113694 ===
 
 -- === ENTRY: 115469 ===
--- generated: 5fee6b965f42
+-- generated: ce7b471b4794
 NS.RegisterNamedMob(115469, {
     name = "Orlis",
     subtitle = "Nightborne construct",
@@ -16191,7 +15901,6 @@ NS.RegisterNamedMob(115469, {
         { "Status", "Killable" },
     },
     summary = [=[Orlis is a nightborne construct located in Crimson Thicket in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Discharge",
@@ -16219,7 +15928,7 @@ NS.RegisterNamedMob(115469, {
 -- === END: 115469 ===
 
 -- === ENTRY: 114873 ===
--- generated: 55f46fd4ef18
+-- generated: 988f02e99e32
 NS.RegisterNamedMob(114873, {
     name = "Palace Warden",
     subtitle = "Nightborne construct",
@@ -16233,7 +15942,6 @@ NS.RegisterNamedMob(114873, {
         { "Status", "Killable" },
     },
     summary = [=[Palace Wardens are nightborne constructs located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Detector",
@@ -16271,7 +15979,7 @@ NS.RegisterNamedMob(114873, {
 -- === END: 114873 ===
 
 -- === ENTRY: 106348 ===
--- generated: 6399c6914f16
+-- generated: e56c22eb65f3
 NS.RegisterNamedMob(106348, {
     name = "Overburdened Taskmaster",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -16286,7 +15994,6 @@ NS.RegisterNamedMob(106348, {
         { "Status", "Killable" },
     },
     summary = [=[Overburdened Taskmasters are wyrmtongues located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Retched Belch",
@@ -16335,7 +16042,7 @@ NS.RegisterNamedMob(105644, {
 -- === END: 105644 ===
 
 -- === ENTRY: 104810 ===
--- generated: 77eda5cfcd83
+-- generated: 41b2c5830e8d
 NS.RegisterNamedMob(104810, {
     name = "Penned Murloc",
     subtitle = "Murloc",
@@ -16348,7 +16055,6 @@ NS.RegisterNamedMob(104810, {
         { "Location", "Menagerie, Suramar" },
     },
     summary = [=[The Penned Murloc can be found in the Menagerie in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205061,
@@ -16367,7 +16073,7 @@ NS.RegisterNamedMob(104810, {
 -- === END: 104810 ===
 
 -- === ENTRY: 114739 ===
--- generated: 5aaab0a900f3
+-- generated: 5f2e1d487026
 NS.RegisterNamedMob(114739, {
     name = "Promenade Guard",
     subtitle = "Nightborne",
@@ -16382,7 +16088,6 @@ NS.RegisterNamedMob(114739, {
         { "Status", "Killable" },
     },
     summary = [=[Promenade Guards are nightborne located in Suramar City and inside the Nighthold and its instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Celerity Zone",
@@ -16399,7 +16104,7 @@ NS.RegisterNamedMob(114739, {
 -- === END: 114739 ===
 
 -- === ENTRY: 106810 ===
--- generated: df83f1d7bcb3
+-- generated: f8eb7831940d
 NS.RegisterNamedMob(106810, {
     name = "Quantum Devourer",
     subtitle = "Named Creature",
@@ -16410,7 +16115,6 @@ NS.RegisterNamedMob(106810, {
         { "Location", "Ruins of Elune'eth, Suramar" },
     },
     summary = [=[The Quantum Devourer is located at the Ruins of Elune'eth in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211932,
@@ -16453,7 +16157,7 @@ NS.RegisterNamedMob(108175, {
 -- === END: 108175 ===
 
 -- === ENTRY: 107846 ===
--- generated: 052a76e125be
+-- generated: 21623939aab2
 NS.RegisterNamedMob(107846, {
     name = "Pinchshank",
     subtitle = "Deepsea crab",
@@ -16469,7 +16173,6 @@ NS.RegisterNamedMob(107846, {
     summary = [=[
         Pinchshank is a deepsea crab found on the beach outside the Estate of the First Arcanist in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 128096,
@@ -16502,7 +16205,7 @@ NS.RegisterNamedMob(107846, {
 -- === END: 107846 ===
 
 -- === ENTRY: 110790 ===
--- generated: 00a00bd237e7
+-- generated: 0427c2afcda7
 NS.RegisterNamedMob(110790, {
     name = "Brood Guardian Phyx",
     subtitle = "Fal'dorei",
@@ -16516,7 +16219,6 @@ NS.RegisterNamedMob(110790, {
         { "Status", "Killable" },
     },
     summary = [=[Brood Guardian Phyx is a fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220377,
@@ -16535,7 +16237,7 @@ NS.RegisterNamedMob(110790, {
 -- === END: 110790 ===
 
 -- === ENTRY: 116012 ===
--- generated: ac4df6fcf384
+-- generated: 8c332cb1c71d
 NS.RegisterNamedMob(116012, {
     name = "Pesky Imp (Suramar)",
     subtitle = "Imp",
@@ -16551,7 +16253,6 @@ NS.RegisterNamedMob(116012, {
     summary = [=[
         Pesky Imps are imps summoned by Captain Fiora at the Crimson Thicket, and Overseer Ingra at the Grand Promenade in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -16565,7 +16266,7 @@ NS.RegisterNamedMob(116012, {
 -- === END: 116012 ===
 
 -- === ENTRY: 112412 ===
--- generated: 269a05421ab9
+-- generated: e7efa9cdd92a
 NS.RegisterNamedMob(112412, {
     name = "Psillych Spiderling",
     subtitle = "Bone spider",
@@ -16581,7 +16282,6 @@ NS.RegisterNamedMob(112412, {
     summary = [=[
         Psillych Spiderlings are small bone spiders found in the Falanaar Tunnels in Suramar during the Withered Army Training scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213758,
@@ -16595,7 +16295,7 @@ NS.RegisterNamedMob(112412, {
 -- === END: 112412 ===
 
 -- === ENTRY: 102840 ===
--- generated: 4f917ff4ec86
+-- generated: 99ad9d4afa78
 NS.RegisterNamedMob(102840, {
     name = "Commander Raz'jira",
     subtitle = "Naga · Sashj'tar",
@@ -16610,7 +16310,6 @@ NS.RegisterNamedMob(102840, {
         { "Status", "Killable" },
     },
     summary = [=[Commander Raz'jira is a naga found in Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Coral Cut",
@@ -16658,7 +16357,7 @@ NS.RegisterNamedMob(100780, {
 -- === END: 100780 ===
 
 -- === ENTRY: 103575 ===
--- generated: 0ed71ed0e7d1
+-- generated: 2871dac994d7
 NS.RegisterNamedMob(103575, {
     name = "Reef Lord Raj'his",
     subtitle = "Naga · Sashj'tar",
@@ -16675,7 +16374,6 @@ NS.RegisterNamedMob(103575, {
     summary = [=[
         Reef Lord Raj'his is a naga found in Azuregale Bay in Suramar. He is accompanied by a Sashj'tar Tidecaller and a Sashj'tar Scaleguard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221287,
@@ -16727,7 +16425,7 @@ NS.RegisterNamedMob(103575, {
 -- === END: 103575 ===
 
 -- === ENTRY: 111007 ===
--- generated: 90de2375681f
+-- generated: 5fe2519fb2d2
 NS.RegisterNamedMob(111007, {
     name = "Randril",
     subtitle = "Nightborne",
@@ -16742,7 +16440,6 @@ NS.RegisterNamedMob(111007, {
         { "Status", "Killable" },
     },
     summary = [=[Randril is a nightborne found in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220986,
@@ -16780,7 +16477,7 @@ NS.RegisterNamedMob(111007, {
 -- === END: 111007 ===
 
 -- === ENTRY: 110365 ===
--- generated: fea35e1c53be
+-- generated: 383939f63367
 NS.RegisterNamedMob(110365, {
     name = "Ruven",
     subtitle = "Nightborne · House Duskmere, Felborne",
@@ -16799,7 +16496,6 @@ NS.RegisterNamedMob(110365, {
 
         As a child, he was brash and full of pride, and his mother predicted that he would take great power for his own one day.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221598,
@@ -16851,7 +16547,7 @@ NS.RegisterNamedMob(110365, {
 -- === END: 110365 ===
 
 -- === ENTRY: 112789 ===
--- generated: 3ce527c909ac
+-- generated: 412a0aeaccac
 NS.RegisterNamedMob(112789, {
     name = "Ravenous Feaster",
     subtitle = "Withered",
@@ -16865,7 +16561,6 @@ NS.RegisterNamedMob(112789, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Feasters are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Withered Woe",
@@ -16900,7 +16595,7 @@ NS.RegisterNamedMob(107790, {
 -- === END: 107790 ===
 
 -- === ENTRY: 103183 ===
--- generated: e2c1708197cf
+-- generated: 871de171bbe9
 NS.RegisterNamedMob(103183, {
     name = "Rok'nash",
     subtitle = "Sea giant · Trenchwalker",
@@ -16915,7 +16610,6 @@ NS.RegisterNamedMob(103183, {
         { "Status", "Killable" },
     },
     summary = [=[Rok'nash is a sea giant located in Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220162,
@@ -16988,7 +16682,7 @@ NS.RegisterNamedMob(106526, {
 -- === END: 106526 ===
 
 -- === ENTRY: 116620 ===
--- generated: 248650635059
+-- generated: 002b84fa4733
 NS.RegisterNamedMob(116620, {
     name = "Rockclaw Bondservant",
     subtitle = "Makrura · Rockclaw",
@@ -17003,7 +16697,6 @@ NS.RegisterNamedMob(116620, {
         { "Status", "Killable" },
     },
     summary = [=[Rockclaw Bondservants are makrura summoned by the Sashj'tar Culinarian in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226052,
@@ -17017,7 +16710,7 @@ NS.RegisterNamedMob(116620, {
 -- === END: 116620 ===
 
 -- === ENTRY: 117355 ===
--- generated: 7def5b4a7b5e
+-- generated: fe007ca72ffc
 NS.RegisterNamedMob(117355, {
     name = "Torturer Relyn",
     subtitle = "Nightborne · Felborne",
@@ -17033,7 +16726,6 @@ NS.RegisterNamedMob(117355, {
         { "Status", "Killable" },
     },
     summary = [=[Torturer Relyn is a felborne located in the Crimson Thicket in Suramar. He serves Lexera.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 35913,
@@ -17065,7 +16757,7 @@ NS.RegisterNamedMob(117355, {
 -- === END: 117355 ===
 
 -- === ENTRY: 116257 ===
--- generated: 3a2908f08c81
+-- generated: c505ee193144
 NS.RegisterNamedMob(116257, {
     name = "Rozzeleth",
     subtitle = "Annihilan · Burning Legion",
@@ -17082,7 +16774,6 @@ NS.RegisterNamedMob(116257, {
     summary = [=[
         Rozzeleth is an annihilan who tried to flank the Nightfallen rebels at Meredil in Suramar and crush their army. He was killed along with his troops before he found the existence of Shal'Aran by the rebels led by Silgryn and an order leader. Already a powerful demon, Rozzeleth had absorbed a lot of Ancient Mana while stationed in Suramar. Severed from his fel form, his tusks hum with it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 186780,
@@ -17107,7 +16798,7 @@ NS.RegisterNamedMob(116257, {
 -- === END: 116257 ===
 
 -- === ENTRY: 105547 ===
--- generated: 6b3ca8a97d93
+-- generated: bfe482dcba57
 NS.RegisterNamedMob(105547, {
     name = "Rauren",
     subtitle = "Owlcat",
@@ -17125,7 +16816,6 @@ NS.RegisterNamedMob(105547, {
 
         The Feathermane became hunted, so the singing owlcat began tempting the surviving Feathermane kittens away.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -17185,7 +16875,7 @@ NS.RegisterNamedMob(93774, {
 -- === END: 93774 ===
 
 -- === ENTRY: 113568 ===
--- generated: 3652cca45468
+-- generated: 91f468683321
 NS.RegisterNamedMob(113568, {
     name = "Ravenous Husk",
     subtitle = "Withered",
@@ -17199,7 +16889,6 @@ NS.RegisterNamedMob(113568, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Husks are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shambling Surge",
@@ -17212,7 +16901,7 @@ NS.RegisterNamedMob(113568, {
 -- === END: 113568 ===
 
 -- === ENTRY: 99893 ===
--- generated: fbb287b6d986
+-- generated: b2118dc22be6
 NS.RegisterNamedMob(99893, {
     name = "Razortail Hammerhead",
     subtitle = "Hammerhead shark",
@@ -17226,7 +16915,6 @@ NS.RegisterNamedMob(99893, {
         { "Status", "Killable" },
     },
     summary = [=[Razortail Hammerheads are hammerhead sharks found in Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69203,
@@ -17240,7 +16928,7 @@ NS.RegisterNamedMob(99893, {
 -- === END: 99893 ===
 
 -- === ENTRY: 99584 ===
--- generated: 6c43484bd637
+-- generated: 2bbf3cb76f9c
 NS.RegisterNamedMob(99584, {
     name = "Ravenous Magehunter",
     subtitle = "Felhound · Burning Legion",
@@ -17256,7 +16944,6 @@ NS.RegisterNamedMob(99584, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Magehunters are felhounds found at Felsoul Hold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204885,
@@ -17284,7 +16971,7 @@ NS.RegisterNamedMob(99584, {
 -- === END: 99584 ===
 
 -- === ENTRY: 103185 ===
--- generated: 6a4823d49fff
+-- generated: aacee7cd2305
 NS.RegisterNamedMob(103185, {
     name = "Rok'nash Eel",
     subtitle = "Eel",
@@ -17299,7 +16986,6 @@ NS.RegisterNamedMob(103185, {
         { "Status", "Killable" },
     },
     summary = [=[Rok'nash Eels are eels found alongside Rok'nash at Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 167594,
@@ -17318,7 +17004,7 @@ NS.RegisterNamedMob(103185, {
 -- === END: 103185 ===
 
 -- === ENTRY: 112370 ===
--- generated: 79ba08bc5aac
+-- generated: b2c7f1e8dd10
 NS.RegisterNamedMob(112370, {
     name = "Ruins Recluse",
     subtitle = "Bone spider",
@@ -17332,7 +17018,6 @@ NS.RegisterNamedMob(112370, {
         { "Status", "Killable" },
     },
     summary = [=[Ruins Recluses are bone spiders found at the Crimson Thicket in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165669,
@@ -17358,7 +17043,7 @@ NS.RegisterNamedMob(112370, {
 -- === END: 112370 ===
 
 -- === ENTRY: 100999 ===
--- generated: 8487d1c83dac
+-- generated: 4453c9b6868f
 NS.RegisterNamedMob(100999, {
     name = "Sashj'tar Siren",
     subtitle = "Naga · Sashj'tar",
@@ -17373,7 +17058,6 @@ NS.RegisterNamedMob(100999, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Sirens are naga located in the Sashj'tar Ruins in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217188,
@@ -17424,7 +17108,7 @@ NS.RegisterNamedMob(100999, {
 -- === END: 100999 ===
 
 -- === ENTRY: 104638 ===
--- generated: c3ecd1fbd1d3
+-- generated: aa88c447be68
 NS.RegisterNamedMob(104638, {
     name = "Sashj'tar Harpooner",
     subtitle = "Naga · Sashj'tar",
@@ -17439,7 +17123,6 @@ NS.RegisterNamedMob(104638, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Harpooners are naga found in Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207064,
@@ -17464,7 +17147,7 @@ NS.RegisterNamedMob(104638, {
 -- === END: 104638 ===
 
 -- === ENTRY: 102819 ===
--- generated: 915361c0d159
+-- generated: e18cdfa2cb1a
 NS.RegisterNamedMob(102819, {
     name = "Sashj'tar Pincher",
     subtitle = "Deepsea crab · Sashj'tar",
@@ -17481,7 +17164,6 @@ NS.RegisterNamedMob(102819, {
     summary = [=[
         Sashj'tar Pinchers are deepsea crabs located Muddledeep Cavern in Suramar. They are accompanying Sashj'tar Stormcallers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181386,
@@ -17551,7 +17233,7 @@ NS.RegisterNamedMob(102685, {
 -- === END: 102685 ===
 
 -- === ENTRY: 99075 ===
--- generated: a893122ea49c
+-- generated: 9c6b7e28c0ae
 NS.RegisterNamedMob(99075, {
     name = "Sashj'tar Stormcaller",
     subtitle = "Naga · Sashj'tar",
@@ -17566,7 +17248,6 @@ NS.RegisterNamedMob(99075, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Stormcallers are naga located in Azuregale Cove and Muddledeep Cavern in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Bolt",
@@ -17613,7 +17294,7 @@ NS.RegisterNamedMob(99075, {
 -- === END: 99075 ===
 
 -- === ENTRY: 100998 ===
--- generated: 2580530ac58c
+-- generated: 0219ad8d6951
 NS.RegisterNamedMob(100998, {
     name = "Sashj'tar Myrmidon",
     subtitle = "Naga · Sashj'tar",
@@ -17629,7 +17310,6 @@ NS.RegisterNamedMob(100998, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Myrmidons are naga located in the Sashj'tar Ruins in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198374,
@@ -17682,7 +17362,7 @@ NS.RegisterNamedMob(100998, {
 -- === END: 100998 ===
 
 -- === ENTRY: 105739 ===
--- generated: 648f14949559
+-- generated: d7269c1d7ab3
 NS.RegisterNamedMob(105739, {
     name = "Sanaar",
     subtitle = "Fal'dorei",
@@ -17696,7 +17376,6 @@ NS.RegisterNamedMob(105739, {
         { "Status", "Killable" },
     },
     summary = [=[Sanaar is a fal'dorei located in Falanaar Tunnels in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -17775,7 +17454,7 @@ NS.RegisterNamedMob(105739, {
 -- === END: 105739 ===
 
 -- === ENTRY: 103610 ===
--- generated: a53848374889
+-- generated: 6fa62359d787
 NS.RegisterNamedMob(103610, {
     name = "Sashj'tar Collier",
     subtitle = "Naga · Sashj'tar",
@@ -17790,7 +17469,6 @@ NS.RegisterNamedMob(103610, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Colliers are naga located in Azuregale Bay of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Serpentine Lunge",
@@ -17827,7 +17505,7 @@ NS.RegisterNamedMob(104769, {
 -- === END: 104769 ===
 
 -- === ENTRY: 100950 ===
--- generated: e9dbb0439690
+-- generated: 17f931a36a03
 NS.RegisterNamedMob(100950, {
     name = "Sashj'tar Enchantress",
     subtitle = "Naga · Sashj'tar",
@@ -17843,7 +17521,6 @@ NS.RegisterNamedMob(100950, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Enchantresses are naga located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Brinebolt",
@@ -17881,7 +17558,7 @@ NS.RegisterNamedMob(100950, {
 -- === END: 100950 ===
 
 -- === ENTRY: 102828 ===
--- generated: 22e904cac53f
+-- generated: e60a0d4ac6a7
 NS.RegisterNamedMob(102828, {
     name = "Sashj'tar Sandcrusher",
     subtitle = "Naga brute · Sashj'tar",
@@ -17896,7 +17573,6 @@ NS.RegisterNamedMob(102828, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Sandcrushers are naga brutes found in Azuregale Cove in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217243,
@@ -17936,7 +17612,7 @@ NS.RegisterNamedMob(102828, {
 -- === END: 102828 ===
 
 -- === ENTRY: 100949 ===
--- generated: afd7f20bd8fa
+-- generated: ea084ba26a16
 NS.RegisterNamedMob(100949, {
     name = "Sashj'tar Lancer",
     subtitle = "Naga · Sashj'tar",
@@ -17952,7 +17628,6 @@ NS.RegisterNamedMob(100949, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Lancers are naga located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Impale",
@@ -17996,7 +17671,7 @@ NS.RegisterNamedMob(100949, {
 -- === END: 100949 ===
 
 -- === ENTRY: 102913 ===
--- generated: d8a7c5966cc5
+-- generated: 2b0e57e32fdc
 NS.RegisterNamedMob(102913, {
     name = "Sashj'tar Enforcer",
     subtitle = "Naga brute · Sashj'tar",
@@ -18011,7 +17686,6 @@ NS.RegisterNamedMob(102913, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Enforcers are naga brutes found in Sashj'tar Ruins in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217243,
@@ -18092,7 +17766,7 @@ NS.RegisterNamedMob(99770, {
 -- === END: 99770 ===
 
 -- === ENTRY: 103805 ===
--- generated: 2258d30856d7
+-- generated: 630e6679a5a6
 NS.RegisterNamedMob(103805, {
     name = "Sablehorn Doe",
     subtitle = "Deer",
@@ -18106,7 +17780,6 @@ NS.RegisterNamedMob(103805, {
         { "Status", "Killable" },
     },
     summary = [=[Sablehorn Does are deer located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214593,
@@ -18124,7 +17797,7 @@ NS.RegisterNamedMob(103805, {
 -- === END: 103805 ===
 
 -- === ENTRY: 104359 ===
--- generated: 6dbc3d10cae6
+-- generated: 1b5e6d13bdbe
 NS.RegisterNamedMob(104359, {
     name = "Tidemistress Sashj'tar",
     subtitle = "Naga · Sashj'tar",
@@ -18142,7 +17815,6 @@ NS.RegisterNamedMob(104359, {
     summary = [=[
         Tidemistress Sashj'tar is a naga located at various areas in Suramar, such as Jandvik (disguised as Toryl), Azuregale Bay & Sashj'tar Ruins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Lightning",
@@ -18185,7 +17857,7 @@ NS.RegisterNamedMob(104359, {
 -- === END: 104359 ===
 
 -- === ENTRY: 104829 ===
--- generated: 68ef7937d5dc
+-- generated: 92c321cd4f65
 NS.RegisterNamedMob(104829, {
     name = "Sashj'tar Scaleguard",
     subtitle = "Naga · Sashj'tar",
@@ -18201,7 +17873,6 @@ NS.RegisterNamedMob(104829, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Scaleguards are naga located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Icy Breath",
@@ -18226,7 +17897,7 @@ NS.RegisterNamedMob(104829, {
 -- === END: 104829 ===
 
 -- === ENTRY: 116489 ===
--- generated: 0af7f1375a88
+-- generated: 1bc29a1c2135
 NS.RegisterNamedMob(116489, {
     name = "Sashj'tar Culinarian",
     subtitle = "Naga · Sashj'tar",
@@ -18241,7 +17912,6 @@ NS.RegisterNamedMob(116489, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Culinarian is a naga located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232225,
@@ -18276,7 +17946,7 @@ NS.RegisterNamedMob(116489, {
 -- === END: 116489 ===
 
 -- === ENTRY: 106837 ===
--- generated: a43a52a41933
+-- generated: 57f51df6d5b6
 NS.RegisterNamedMob(106837, {
     name = "Sablehorn Stag",
     subtitle = "Stag",
@@ -18290,7 +17960,6 @@ NS.RegisterNamedMob(106837, {
         { "Status", "Killable" },
     },
     summary = [=[Sablehorn Stags are stags located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217023,
@@ -18330,7 +17999,7 @@ NS.RegisterNamedMob(106839, {
 -- === END: 106839 ===
 
 -- === ENTRY: 112341 ===
--- generated: 9235ffa9b881
+-- generated: 9f16eed98451
 NS.RegisterNamedMob(112341, {
     name = "Shal'dorei Sentry",
     subtitle = "Nightborne · Suramar",
@@ -18346,7 +18015,6 @@ NS.RegisterNamedMob(112341, {
         { "Status", "Killable" },
     },
     summary = [=[Shal'dorei Sentries are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Bolt",
@@ -18359,7 +18027,7 @@ NS.RegisterNamedMob(112341, {
 -- === END: 112341 ===
 
 -- === ENTRY: 115755 ===
--- generated: 5586f8d0378b
+-- generated: 3b77399f8a0a
 NS.RegisterNamedMob(115755, {
     name = "Scathing Felbeast",
     subtitle = "Skeletal hound",
@@ -18374,7 +18042,6 @@ NS.RegisterNamedMob(115755, {
         { "Status", "Killable" },
     },
     summary = [=[Scathing Felbeasts are skeletal hounds located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231774,
@@ -18417,7 +18084,7 @@ NS.RegisterNamedMob(105356, {
 -- === END: 105356 ===
 
 -- === ENTRY: 103929 ===
--- generated: f7ccc883b10d
+-- generated: 38ca1ae31849
 NS.RegisterNamedMob(103929, {
     name = "Sashj'tar Wave Breaker",
     subtitle = "Naga · Sashj'tar",
@@ -18432,7 +18099,6 @@ NS.RegisterNamedMob(103929, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Wave Breakers are naga located in Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13445,
@@ -18451,7 +18117,7 @@ NS.RegisterNamedMob(103929, {
 -- === END: 103929 ===
 
 -- === ENTRY: 113124 ===
--- generated: 2d1685f1b1e9
+-- generated: fe124e0c3b6e
 NS.RegisterNamedMob(113124, {
     name = "Screeching Hag-Sister",
     subtitle = "Harpy",
@@ -18465,7 +18131,6 @@ NS.RegisterNamedMob(113124, {
         { "Status", "Killable" },
     },
     summary = [=[Screeching Hag-Sisters are harpies located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194243,
@@ -18529,7 +18194,7 @@ NS.RegisterNamedMob(99524, {
 -- === END: 99524 ===
 
 -- === ENTRY: 103645 ===
--- generated: a046dda7e49b
+-- generated: ec204fce2a69
 NS.RegisterNamedMob(103645, {
     name = "Sashj'tar Tidecaller",
     subtitle = "Naga · Sashj'tar",
@@ -18544,7 +18209,6 @@ NS.RegisterNamedMob(103645, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Tidecallers is a naga located in Azuregale Cove in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Lightning Bolt",
@@ -18561,7 +18225,7 @@ NS.RegisterNamedMob(103645, {
 -- === END: 103645 ===
 
 -- === ENTRY: 114773 ===
--- generated: 61da45e06c29
+-- generated: b973ea478e1b
 NS.RegisterNamedMob(114773, {
     name = "Shal'dorei Naturalist",
     subtitle = "Nightborne",
@@ -18576,7 +18240,6 @@ NS.RegisterNamedMob(114773, {
         { "Status", "Killable" },
     },
     summary = [=[Shal'dorei Naturalists are nightborne located in Suramar and in Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225858,
@@ -18630,7 +18293,7 @@ NS.RegisterNamedMob(102837, {
 -- === END: 102837 ===
 
 -- === ENTRY: 103931 ===
--- generated: 0f8aaed6525b
+-- generated: 9bf7e8a88c8e
 NS.RegisterNamedMob(103931, {
     name = "Sashj'tar Wave Caller",
     subtitle = "Naga · Sashj'tar",
@@ -18645,7 +18308,6 @@ NS.RegisterNamedMob(103931, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Wave Callers are naga located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call Lightning",
@@ -18662,7 +18324,7 @@ NS.RegisterNamedMob(103931, {
 -- === END: 103931 ===
 
 -- === ENTRY: 109023 ===
--- generated: 988d07260695
+-- generated: 1a630721f55d
 NS.RegisterNamedMob(109023, {
     name = "Shadescale Flyeater",
     subtitle = "Mana wyrm",
@@ -18677,7 +18339,6 @@ NS.RegisterNamedMob(109023, {
         { "Status", "Killable" },
     },
     summary = [=[Shadescale Flyeaters are mana wyrms located in Suramar. They prey on Moonglow Locusts.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216960,
@@ -18695,7 +18356,7 @@ NS.RegisterNamedMob(109023, {
 -- === END: 109023 ===
 
 -- === ENTRY: 104522 ===
--- generated: a8dd833e39f1
+-- generated: 5bf6d9c91eb4
 NS.RegisterNamedMob(104522, {
     name = "Selenyi",
     subtitle = "Nightborne",
@@ -18709,7 +18370,6 @@ NS.RegisterNamedMob(104522, {
         { "Status", "Killable" },
     },
     summary = [=[Selenyi is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207300,
@@ -18741,7 +18401,7 @@ NS.RegisterNamedMob(104522, {
 -- === END: 104522 ===
 
 -- === ENTRY: 109054 ===
--- generated: acfcfef68aba
+-- generated: 20deccd45c70
 NS.RegisterNamedMob(109054, {
     name = "Shal'an",
     subtitle = "Withered",
@@ -18755,7 +18415,6 @@ NS.RegisterNamedMob(109054, {
         { "Status", "Killable" },
     },
     summary = [=[Shal'an is a withered located in Ambervale in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214337,
@@ -18893,7 +18552,7 @@ NS.RegisterNamedMob(112784, {
 -- === END: 112784 ===
 
 -- === ENTRY: 112321 ===
--- generated: e575ce1f2ea2
+-- generated: 62c057f6cb93
 NS.RegisterNamedMob(112321, {
     name = "Shal'dorei Peacekeeper",
     subtitle = "Nightborne · Suramar",
@@ -18909,7 +18568,6 @@ NS.RegisterNamedMob(112321, {
         { "Status", "Killable" },
     },
     summary = [=[Shal'dorei Peacekeepers are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Blade",
@@ -18934,7 +18592,7 @@ NS.RegisterNamedMob(112321, {
 -- === END: 112321 ===
 
 -- === ENTRY: 110949 ===
--- generated: 96bd832c4ed4
+-- generated: e9617ef9ffec
 NS.RegisterNamedMob(110949, {
     name = "Screeching Harridan",
     subtitle = "Harpy",
@@ -18948,7 +18606,6 @@ NS.RegisterNamedMob(110949, {
         { "Status", "Killable" },
     },
     summary = [=[Screeching Harridans are harpies located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 194616,
@@ -19004,7 +18661,7 @@ NS.RegisterNamedMob(103841, {
 -- === END: 103841 ===
 
 -- === ENTRY: 114771 ===
--- generated: 1c40ae0ac9b2
+-- generated: 2788d0f3ef92
 NS.RegisterNamedMob(114771, {
     name = "Shal'dorei Archmage",
     subtitle = "Nightborne",
@@ -19019,7 +18676,6 @@ NS.RegisterNamedMob(114771, {
         { "Status", "Killable" },
     },
     summary = [=[Shal'dorei Archmages are nightborne located in Suramar and in Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Blast",
@@ -19044,7 +18700,7 @@ NS.RegisterNamedMob(114771, {
 -- === END: 114771 ===
 
 -- === ENTRY: 103930 ===
--- generated: 669d3c10733b
+-- generated: 908a9716b750
 NS.RegisterNamedMob(103930, {
     name = "Sashj'tar Wave Crusher",
     subtitle = "Naga brute · Sashj'tar",
@@ -19059,7 +18715,6 @@ NS.RegisterNamedMob(103930, {
         { "Status", "Killable" },
     },
     summary = [=[Sashj'tar Wave Crushers are naga brutes located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Massive Crash",
@@ -19103,7 +18758,7 @@ NS.RegisterNamedMob(110998, {
 -- === END: 110998 ===
 
 -- === ENTRY: 114904 ===
--- generated: bfc259d8a670
+-- generated: 041cff5f1af5
 NS.RegisterNamedMob(114904, {
     name = "Soul Engine Jailer",
     subtitle = "Jailer (demon)",
@@ -19117,7 +18772,6 @@ NS.RegisterNamedMob(114904, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Engine Jailers are jailers located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232246,
@@ -19157,7 +18811,7 @@ NS.RegisterNamedMob(114904, {
 -- === END: 114904 ===
 
 -- === ENTRY: 112827 ===
--- generated: 1bc3b1d4a38b
+-- generated: cf1aec7bbba9
 NS.RegisterNamedMob(112827, {
     name = "Shieldscar Doe",
     subtitle = "Deer",
@@ -19171,7 +18825,6 @@ NS.RegisterNamedMob(112827, {
         { "Status", "Killable" },
     },
     summary = [=[Shieldscar Does are deer located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214593,
@@ -19185,7 +18838,7 @@ NS.RegisterNamedMob(112827, {
 -- === END: 112827 ===
 
 -- === ENTRY: 102243 ===
--- generated: ce22c5357a88
+-- generated: a710028f74c9
 NS.RegisterNamedMob(102243, {
     name = "Spell Seeker Construct",
     subtitle = "Nightborne construct",
@@ -19200,7 +18853,6 @@ NS.RegisterNamedMob(102243, {
         { "Status", "Killable" },
     },
     summary = [=[Spell Seeker Constructs are nightborne constructs located at the Athenaeum in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203886,
@@ -19223,7 +18875,7 @@ NS.RegisterNamedMob(102243, {
 -- === END: 102243 ===
 
 -- === ENTRY: 94180 ===
--- generated: 24e21ceb9e9d
+-- generated: 4f33bf8f6f27
 NS.RegisterNamedMob(94180, {
     name = "Sho'hallan",
     subtitle = "Withered",
@@ -19237,7 +18889,6 @@ NS.RegisterNamedMob(94180, {
         { "Status", "Killable" },
     },
     summary = [=[Sho'hallan is a withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Desperate Strike",
@@ -19262,7 +18913,7 @@ NS.RegisterNamedMob(94180, {
 -- === END: 94180 ===
 
 -- === ENTRY: 108027 ===
--- generated: deda59b64ed3
+-- generated: bbecf7a9fa95
 NS.RegisterNamedMob(108027, {
     name = "Webmistress Shinaris",
     subtitle = "Fal'dorei",
@@ -19278,7 +18929,6 @@ NS.RegisterNamedMob(108027, {
     summary = [=[
         Webmistress Shinaris is a fal'dorei located at the Shattered Locus in Suramar. She caught Verstok Darkbough into her web but was killed by the druid adventurer.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217385,
@@ -19303,7 +18953,7 @@ NS.RegisterNamedMob(108027, {
 -- === END: 108027 ===
 
 -- === ENTRY: 112825 ===
--- generated: aef201c5e182
+-- generated: 242715218cb5
 NS.RegisterNamedMob(112825, {
     name = "Shieldscar Stag",
     subtitle = "Moose",
@@ -19317,7 +18967,6 @@ NS.RegisterNamedMob(112825, {
         { "Status", "Killable" },
     },
     summary = [=[Shieldscar Stags are stags located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214593,
@@ -19338,7 +18987,7 @@ NS.RegisterNamedMob(112825, {
 -- === END: 112825 ===
 
 -- === ENTRY: 112756 ===
--- generated: ccd9e40dd589
+-- generated: 4d2f69a58cc7
 NS.RegisterNamedMob(112756, {
     name = "Sorallus",
     subtitle = "Fel lord · Burning Legion",
@@ -19353,7 +19002,6 @@ NS.RegisterNamedMob(112756, {
         { "Status", "Killable" },
     },
     summary = [=[Sorallus is a fel lord located in the Halls of the Eclipse of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soul Cleave",
@@ -19372,7 +19020,7 @@ NS.RegisterNamedMob(112756, {
 -- === END: 112756 ===
 
 -- === ENTRY: 115535 ===
--- generated: b46342aa8fdc
+-- generated: e6896f50f3cb
 NS.RegisterNamedMob(115535, {
     name = "Skulking Assassin",
     subtitle = "Nightborne",
@@ -19386,7 +19034,6 @@ NS.RegisterNamedMob(115535, {
         { "Status", "Killable" },
     },
     summary = [=[Skulking Assassins are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poisoned Blades",
@@ -19418,7 +19065,7 @@ NS.RegisterNamedMob(115535, {
 -- === END: 115535 ===
 
 -- === ENTRY: 102898 ===
--- generated: 9620ce77d546
+-- generated: 40170df5cad1
 NS.RegisterNamedMob(102898, {
     name = "Shivan Strifebringer",
     subtitle = "Shivarra · Burning Legion",
@@ -19434,7 +19081,6 @@ NS.RegisterNamedMob(102898, {
         { "Status", "Killable" },
     },
     summary = [=[Shivan Strifebringers are shivarra located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 168985,
@@ -19469,7 +19115,7 @@ NS.RegisterNamedMob(102898, {
 -- === END: 102898 ===
 
 -- === ENTRY: 105554 ===
--- generated: 9539516fd208
+-- generated: 5ae0c7c53578
 NS.RegisterNamedMob(105554, {
     name = "Shardmaiden",
     subtitle = "Crystal dryad",
@@ -19486,7 +19132,6 @@ NS.RegisterNamedMob(105554, {
     summary = [=[
         Shardmaidens are crystal dryads located in the Shattered Locus in Suramar. They are twisted by the magics unleashed by the failed arcan'dor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crystalline Bolt",
@@ -19539,7 +19184,7 @@ NS.RegisterNamedMob(111002, {
 -- === END: 111002 ===
 
 -- === ENTRY: 114869 ===
--- generated: cc2fc756564a
+-- generated: 8503f99a0723
 NS.RegisterNamedMob(114869, {
     name = "Soul Engine Executioner",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -19554,7 +19199,6 @@ NS.RegisterNamedMob(114869, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Engine Executioners are jailers located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Anguished Soul",
@@ -19595,7 +19239,7 @@ NS.RegisterNamedMob(114869, {
 -- === END: 114869 ===
 
 -- === ENTRY: 101900 ===
--- generated: a97eef6678cc
+-- generated: 50c1cf5f760f
 NS.RegisterNamedMob(101900, {
     name = "Sinister Shrieker",
     subtitle = "Felbat · Burning Legion",
@@ -19610,7 +19254,6 @@ NS.RegisterNamedMob(101900, {
         { "Status", "Killable" },
     },
     summary = [=[Sinister Shriekers are felbats located in Felsoul Hold in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Caustic Bite",
@@ -19640,7 +19283,7 @@ NS.RegisterNamedMob(101900, {
 -- === END: 101900 ===
 
 -- === ENTRY: 117155 ===
--- generated: 92d8821ed5d8
+-- generated: 6ad7fa53b045
 NS.RegisterNamedMob(117155, {
     name = "Duskrider Silaryn",
     subtitle = "Nightborne · Duskwatch, Felborne",
@@ -19655,7 +19298,6 @@ NS.RegisterNamedMob(117155, {
         { "Status", "Killable" },
     },
     summary = [=[Duskrider Silaryn is a felborne located at Meredil in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 232212,
@@ -19763,7 +19405,7 @@ NS.RegisterNamedMob(105632, {
 -- === END: 105632 ===
 
 -- === ENTRY: 114959 ===
--- generated: 73b1d594d5be
+-- generated: 723bcce4f400
 NS.RegisterNamedMob(114959, {
     name = "Soul Engine Hound",
     subtitle = "Felhound · Burning Legion",
@@ -19778,7 +19420,6 @@ NS.RegisterNamedMob(114959, {
         { "Status", "Killable" },
     },
     summary = [=[Soul Engine Hounds are felhound located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213486,
@@ -19819,7 +19460,7 @@ NS.RegisterNamedMob(103809, {
 -- === END: 103809 ===
 
 -- === ENTRY: 105613 ===
--- generated: ff8eb5288bc4
+-- generated: 15d9f45bf08e
 NS.RegisterNamedMob(105613, {
     name = "Shardback Skitterer",
     subtitle = "Shale spider",
@@ -19834,7 +19475,6 @@ NS.RegisterNamedMob(105613, {
         { "Status", "Killable" },
     },
     summary = [=[Shardback Skitterers are shale spiders found at the Shattered Locus in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86571,
@@ -19885,7 +19525,7 @@ NS.RegisterNamedMob(112005, {
 -- === END: 112005 ===
 
 -- === ENTRY: 115606 ===
--- generated: e85d5b84e836
+-- generated: 4bf75c2b5c3f
 NS.RegisterNamedMob(115606, {
     name = "Spell-Fencer Adept",
     subtitle = "Nightborne · Suramar",
@@ -19900,7 +19540,6 @@ NS.RegisterNamedMob(115606, {
         { "Status", "Killable" },
     },
     summary = [=[Spell-Fencer Adepts are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -19914,7 +19553,7 @@ NS.RegisterNamedMob(115606, {
 -- === END: 115606 ===
 
 -- === ENTRY: 104220 ===
--- generated: 242855d408fc
+-- generated: 66aa77294192
 NS.RegisterNamedMob(104220, {
     name = "Starving Ettin",
     subtitle = "Ettin",
@@ -19930,7 +19569,6 @@ NS.RegisterNamedMob(104220, {
     summary = [=[
         Starving Ettin is an ettin located in Feathermane Hunting Grounds in Suramar. He's holding a Lost Feathermane Kitten in his left hand. Upon dying, the ettin drops the owlkitten, which promptly despawns.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217076,
@@ -19994,7 +19632,7 @@ NS.RegisterNamedMob(110050, {
 -- === END: 110050 ===
 
 -- === ENTRY: 99779 ===
--- generated: 74e1d7e9fbfe
+-- generated: 28997cf9387f
 NS.RegisterNamedMob(99779, {
     name = "Stonespine Gazer",
     subtitle = "Basilisk",
@@ -20009,7 +19647,6 @@ NS.RegisterNamedMob(99779, {
         { "Status", "Killable" },
     },
     summary = [=[Stonespine Gazers are basilisks located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32906,
@@ -20036,7 +19673,7 @@ NS.RegisterNamedMob(99779, {
 -- === END: 99779 ===
 
 -- === ENTRY: 110703 ===
--- generated: f7a266485a31
+-- generated: f61200b34a6a
 NS.RegisterNamedMob(110703, {
     name = "Stillwater Chomper",
     subtitle = "Dragon turtle",
@@ -20050,7 +19687,6 @@ NS.RegisterNamedMob(110703, {
         { "Status", "Killable" },
     },
     summary = [=[Stillwater Chompers are dragon turtles located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 117892,
@@ -20084,7 +19720,7 @@ NS.RegisterNamedMob(113110, {
 -- === END: 113110 ===
 
 -- === ENTRY: 103540 ===
--- generated: 2a3fd7f94959
+-- generated: a7bc8bf58247
 NS.RegisterNamedMob(103540, {
     name = "Starclutch Screecher",
     subtitle = "Owl",
@@ -20097,7 +19733,6 @@ NS.RegisterNamedMob(103540, {
         { "Location", "Suramar" },
     },
     summary = [=[Starclutch Screechers are owls located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Howling Screech",
@@ -20110,7 +19745,7 @@ NS.RegisterNamedMob(103540, {
 -- === END: 103540 ===
 
 -- === ENTRY: 109055 ===
--- generated: c013cc64bdf4
+-- generated: ec316e331767
 NS.RegisterNamedMob(109055, {
     name = "Suramar Custodian",
     subtitle = "Nightborne construct",
@@ -20124,7 +19759,6 @@ NS.RegisterNamedMob(109055, {
         { "Status", "Killable" },
     },
     summary = [=[Suramar Custodians are nightborne constructs summoned by Arcane Engineers in the city of Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Suppress",
@@ -20167,7 +19801,7 @@ NS.RegisterNamedMob(110734, {
 -- === END: 110734 ===
 
 -- === ENTRY: 111992 ===
--- generated: 0291c899cdbc
+-- generated: 51b8db827777
 NS.RegisterNamedMob(111992, {
     name = "Stelleris Vigilant",
     subtitle = "Nightborne · House Stelleris",
@@ -20183,7 +19817,6 @@ NS.RegisterNamedMob(111992, {
         { "Status", "Killable" },
     },
     summary = [=[Stelleris Vigilants are nightborne located in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Blade",
@@ -20212,7 +19845,7 @@ NS.RegisterNamedMob(111992, {
 -- === END: 111992 ===
 
 -- === ENTRY: 109320 ===
--- generated: e97b9b50e6a2
+-- generated: 8057384dd710
 NS.RegisterNamedMob(109320, {
     name = "Starlight Saber",
     subtitle = "Nightsaber",
@@ -20228,7 +19861,6 @@ NS.RegisterNamedMob(109320, {
     summary = [=[
         The Starlight Saber is a nightsaber found guarding the Starlight Rose Cluster in western Suramar when Starlight Rose Cluster (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215056,
@@ -20242,7 +19874,7 @@ NS.RegisterNamedMob(109320, {
 -- === END: 109320 ===
 
 -- === ENTRY: 105884 ===
--- generated: 51bc7062e3d6
+-- generated: f969cca21c8a
 NS.RegisterNamedMob(105884, {
     name = "Spellwyrm",
     subtitle = "Mana wyrm",
@@ -20257,7 +19889,6 @@ NS.RegisterNamedMob(105884, {
         { "Status", "Killable" },
     },
     summary = [=[Spellwyrms are mana wyrms found in the Falanaar Tunnels in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213975,
@@ -20271,7 +19902,7 @@ NS.RegisterNamedMob(105884, {
 -- === END: 105884 ===
 
 -- === ENTRY: 115566 ===
--- generated: d1b1ef43bd15
+-- generated: ed50b7f67258
 NS.RegisterNamedMob(115566, {
     name = "Starving Felstalker",
     subtitle = "Felstalker",
@@ -20285,7 +19916,6 @@ NS.RegisterNamedMob(115566, {
         { "Status", "Killable" },
     },
     summary = [=[Starving Felstalkers are felstalkers found at Meredil in Suramar when Defending Shal'aran is up.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 203401,
@@ -20310,7 +19940,7 @@ NS.RegisterNamedMob(115566, {
 -- === END: 115566 ===
 
 -- === ENTRY: 109303 ===
--- generated: 14cbab742afd
+-- generated: 52dffb2c7aad
 NS.RegisterNamedMob(109303, {
     name = "Striped-Back Bullfrog",
     subtitle = "Frog",
@@ -20326,7 +19956,6 @@ NS.RegisterNamedMob(109303, {
     summary = [=[
         Striped-Back Bullfrogs are two frogs found guarding the Starlight Rose Cluster at in Suramar when Starlight Rose Cluster (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158537,
@@ -20349,7 +19978,7 @@ NS.RegisterNamedMob(109303, {
 -- === END: 109303 ===
 
 -- === ENTRY: 113122 ===
--- generated: 0a72af59acaf
+-- generated: 64aa95a98940
 NS.RegisterNamedMob(113122, {
     name = "Suramar Cliffquill",
     subtitle = "Porcupine",
@@ -20363,7 +19992,6 @@ NS.RegisterNamedMob(113122, {
         { "Status", "Killable" },
     },
     summary = [=[Suramar Cliffquills are porcupines found in western Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 115330,
@@ -20377,7 +20005,7 @@ NS.RegisterNamedMob(113122, {
 -- === END: 113122 ===
 
 -- === ENTRY: 106804 ===
--- generated: 5ddb36b82afd
+-- generated: 19128672ea1a
 NS.RegisterNamedMob(106804, {
     name = "Suramar Grizzly",
     subtitle = "Bear",
@@ -20391,7 +20019,6 @@ NS.RegisterNamedMob(106804, {
         { "Status", "Killable" },
     },
     summary = [=[Suramar Grizzlies are bears found in northwestern Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217041,
@@ -20407,7 +20034,7 @@ NS.RegisterNamedMob(106804, {
 -- === END: 106804 ===
 
 -- === ENTRY: 110702 ===
--- generated: e6bdde87ac95
+-- generated: 52c0837e216c
 NS.RegisterNamedMob(110702, {
     name = "Starclutch Swooper",
     subtitle = "Owl",
@@ -20423,7 +20050,6 @@ NS.RegisterNamedMob(110702, {
     summary = [=[
         Starclutch Swoopers are two owls found circling above the Huge Runescale Koi School at in Suramar when Huge Runescale Koi (quest) is up.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217049,
@@ -20439,7 +20065,7 @@ NS.RegisterNamedMob(110702, {
 -- === END: 110702 ===
 
 -- === ENTRY: 112603 ===
--- generated: e0545773781e
+-- generated: 27e07be60763
 NS.RegisterNamedMob(112603, {
     name = "Terrace Grove-Tender",
     subtitle = "Nightborne",
@@ -20454,7 +20080,6 @@ NS.RegisterNamedMob(112603, {
         { "Status", "Killable" },
     },
     summary = [=[Terrace Grove-Tenders are nightborne located inside the Nighthold and its instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225043,
@@ -20482,7 +20107,7 @@ NS.RegisterNamedMob(112603, {
 -- === END: 112603 ===
 
 -- === ENTRY: 101580 ===
--- generated: fbbadc66a6cf
+-- generated: 650aa73d6ce1
 NS.RegisterNamedMob(101580, {
     name = "Tanzanite Skitterer",
     subtitle = "Shale spider",
@@ -20496,7 +20121,6 @@ NS.RegisterNamedMob(101580, {
         { "Status", "Killable" },
     },
     summary = [=[Tanzanite Skitterers are shale spiders located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86570,
@@ -20519,7 +20143,7 @@ NS.RegisterNamedMob(101580, {
 -- === END: 101580 ===
 
 -- === ENTRY: 119081 ===
--- generated: 8a4edae09f81
+-- generated: 1b7d3904f732
 NS.RegisterNamedMob(119081, {
     name = "Nighthuntress Syrenne",
     subtitle = "Nightborne · Suramar, Unseen Path",
@@ -20539,7 +20163,6 @@ NS.RegisterNamedMob(119081, {
 
         However, in Patch 7.2.0, her additude towards them changed: The Huntmaster of the Unseen Path encounters her and D'Bynn after healing the latter to full health, where Syrenne enlists the hero's help on solving some clues involving a band of poachers in the Crimson Thicket. After their leader is defeated, Syrenne and D'Bynn both join the ranks of the Unseen Path.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arc Slash",
@@ -20639,7 +20262,7 @@ NS.RegisterNamedMob(119081, {
 -- === END: 119081 ===
 
 -- === ENTRY: 102415 ===
--- generated: dfcb5c24dc67
+-- generated: 1400f290aa69
 NS.RegisterNamedMob(102415, {
     name = "Suramar Skyhunter",
     subtitle = "Owl",
@@ -20654,7 +20277,6 @@ NS.RegisterNamedMob(102415, {
     summary = [=[
         Suramar Skyhunters are eagles found at Oculeth's Workshop and in the Menagerie in the city of Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163716,
@@ -20668,7 +20290,7 @@ NS.RegisterNamedMob(102415, {
 -- === END: 102415 ===
 
 -- === ENTRY: 99589 ===
--- generated: 7b727a11f004
+-- generated: 190c972093d1
 NS.RegisterNamedMob(99589, {
     name = "Syana",
     subtitle = "Nightborne · Elisande, Burning Legion",
@@ -20685,7 +20307,6 @@ NS.RegisterNamedMob(99589, {
     summary = [=[
         Syana is a nightborne leatherworker located in Evermoon Commons in Suramar City. She was responsible for exiling Stalriss Dawnrunner from the city.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214834,
@@ -20710,7 +20331,7 @@ NS.RegisterNamedMob(99589, {
 -- === END: 99589 ===
 
 -- === ENTRY: 101577 ===
--- generated: e625d19652e2
+-- generated: a7f70172966b
 NS.RegisterNamedMob(101577, {
     name = "Tanzanite Shatterer",
     subtitle = "Earth elemental",
@@ -20724,7 +20345,6 @@ NS.RegisterNamedMob(101577, {
         { "Status", "Killable" },
     },
     summary = [=[Tanzanite Shatterers are earth elementals located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215395,
@@ -20793,7 +20413,7 @@ NS.RegisterNamedMob(99588, {
 -- === END: 99588 ===
 
 -- === ENTRY: suramar_loyalist ===
--- generated: 97b8378a2beb
+-- generated: 984b2053e0f7
 NS.RegisterNamedMob("suramar_loyalist", {
     name = "Suramar Loyalist",
     subtitle = "Nightborne",
@@ -20807,7 +20427,6 @@ NS.RegisterNamedMob("suramar_loyalist", {
         { "Status", "Killable" },
     },
     summary = [=[Suramar Loyalists are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcing Crash",
@@ -20922,7 +20541,7 @@ NS.RegisterNamedMob(105292, {
 -- === END: 105292 ===
 
 -- === ENTRY: 104224 ===
--- generated: 7cdcfc2062b6
+-- generated: ffd58be290c5
 NS.RegisterNamedMob(104224, {
     name = "Suramar Snarler",
     subtitle = "Wolf",
@@ -20938,7 +20557,6 @@ NS.RegisterNamedMob(104224, {
     summary = [=[
         Suramar Snarlers are wolves located at and near Irongrove Retreat in Suramar. They have been spotted in three types of groups: lone prowler, sitting alone (see picture), and travelling in packs of three. Some can be seen attacking Sablehorn Does.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 196255,
@@ -21010,7 +20628,7 @@ NS.RegisterNamedMob(113195, {
 -- === END: 113195 ===
 
 -- === ENTRY: 101581 ===
--- generated: 0a13506b1642
+-- generated: aa40339eebfe
 NS.RegisterNamedMob(101581, {
     name = "Tanzanite Borer",
     subtitle = "Gyreworm",
@@ -21024,7 +20642,6 @@ NS.RegisterNamedMob(101581, {
         { "Status", "Killable" },
     },
     summary = [=[Tanzanite Borers are gyreworms located at Tel'anor in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215390,
@@ -21051,7 +20668,7 @@ NS.RegisterNamedMob(101581, {
 -- === END: 101581 ===
 
 -- === ENTRY: 103807 ===
--- generated: b2fc3dc258e9
+-- generated: 8d1c16cdd4f0
 NS.RegisterNamedMob(103807, {
     name = "Daelar Swiftmeadow",
     subtitle = "Nightborne",
@@ -21065,7 +20682,6 @@ NS.RegisterNamedMob(103807, {
         { "Status", "Killable" },
     },
     summary = [=[Daelar Swiftmeadow is a nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -21129,7 +20745,7 @@ NS.RegisterNamedMob(113278, {
 -- === END: 113278 ===
 
 -- === ENTRY: 102575 ===
--- generated: 2579e94898b0
+-- generated: 6a521e96213a
 NS.RegisterNamedMob(102575, {
     name = "Conjurer Thalerian",
     subtitle = "Nightborne",
@@ -21145,7 +20761,6 @@ NS.RegisterNamedMob(102575, {
     summary = [=[
         Conjurer Thalerian is a nightborne located in Starweaver's Sanctum in Suramar. He stole the Astromancer's Keystone from Syrana Starweaver's father's private study.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -21190,7 +20805,7 @@ NS.RegisterNamedMob(102575, {
 -- === END: 102575 ===
 
 -- === ENTRY: 110824 ===
--- generated: 1d1760b78bd0
+-- generated: 99f125df9cbd
 NS.RegisterNamedMob(110824, {
     name = "Tideclaw",
     subtitle = "Deepsea crab",
@@ -21206,7 +20821,6 @@ NS.RegisterNamedMob(110824, {
     summary = [=[
         Tideclaw is a deepsea crab found in Suramar, by the border to Azsuna and south of Sundered Shoals. To avoid any potential phasing problems, drag it to the shore in Suramar before killing it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220422,
@@ -21241,7 +20855,7 @@ NS.RegisterNamedMob(110824, {
 -- === END: 110824 ===
 
 -- === ENTRY: 101116 ===
--- generated: dc56f7e1bc98
+-- generated: c400c355558e
 NS.RegisterNamedMob(101116, {
     name = "Warpcaster Thwen",
     subtitle = "Nightborne",
@@ -21259,7 +20873,6 @@ NS.RegisterNamedMob(101116, {
 
         Oculeth has a low opinion of her, feeling that she took magic too lightly and didn't give its power the proper respect. He states she was a terrible student and likely knew she would ignore her circumstances, to lethal consequences.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -21416,7 +21029,7 @@ NS.RegisterNamedMob(110944, {
 -- === END: 110944 ===
 
 -- === ENTRY: 112804 ===
--- generated: cc025e5e410e
+-- generated: a58e91a82606
 NS.RegisterNamedMob(112804, {
     name = "Trained Shadescale",
     subtitle = "Mana wyrm",
@@ -21431,7 +21044,6 @@ NS.RegisterNamedMob(112804, {
         { "Status", "Killable" },
     },
     summary = [=[Trained Shadescales are mana wyrms located in the Nighthold in Suramar and its instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blink",
@@ -21448,7 +21060,7 @@ NS.RegisterNamedMob(112804, {
 -- === END: 112804 ===
 
 -- === ENTRY: 115607 ===
--- generated: 9031e1b26d89
+-- generated: 6a580dd9fb94
 NS.RegisterNamedMob(115607, {
     name = "Thoramir",
     subtitle = "Nightborne · Duskwatch",
@@ -21466,7 +21078,6 @@ NS.RegisterNamedMob(115607, {
     summary = [=[
         Thoramir is a nightborne located in Suramar City. He is a member of the Duskwatch and one of Aluriel's lieutenants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214226,
@@ -21525,7 +21136,7 @@ NS.RegisterNamedMob(102862, {
 -- === END: 102862 ===
 
 -- === ENTRY: 99304 ===
--- generated: 5e31fd47af83
+-- generated: d69905f3a338
 NS.RegisterNamedMob(99304, {
     name = "Trenchwalker Scavenger",
     subtitle = "Sea giant · Trenchwalker",
@@ -21540,7 +21151,6 @@ NS.RegisterNamedMob(99304, {
         { "Status", "Killable" },
     },
     summary = [=[Trenchwalker Scavengers are sea giants found in Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218077,
@@ -21581,7 +21191,7 @@ NS.RegisterNamedMob(99304, {
 -- === END: 99304 ===
 
 -- === ENTRY: 115526 ===
--- generated: 352faa70da42
+-- generated: 18df2333be62
 NS.RegisterNamedMob(115526, {
     name = "Arcshaper Thorendis",
     subtitle = "Nightborne",
@@ -21595,7 +21205,6 @@ NS.RegisterNamedMob(115526, {
         { "Status", "Killable" },
     },
     summary = [=[Arcshaper Thorendis is a nightborne located in Suramar. He summons Arcane Minions.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -21618,7 +21227,7 @@ NS.RegisterNamedMob(115526, {
 -- === END: 115526 ===
 
 -- === ENTRY: 112140 ===
--- generated: 743d4cba9486
+-- generated: cef1bf5a78d5
 NS.RegisterNamedMob(112140, {
     name = "Thudchop Trunksmasher",
     subtitle = "Ettin",
@@ -21634,7 +21243,6 @@ NS.RegisterNamedMob(112140, {
     summary = [=[
         Thudchop Trunksmasher is an ettin located in northern Suramar, where he damaged the leyline feed at Ley Station Moonfall. He must be killed to retrieve a critical part to repair it for Leyline Feed: Ley Station Moonfall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224667,
@@ -21657,7 +21265,7 @@ NS.RegisterNamedMob(112140, {
 -- === END: 112140 ===
 
 -- === ENTRY: 104404 ===
--- generated: 22781aff74f7
+-- generated: 112cd5fd528d
 NS.RegisterNamedMob(104404, {
     name = "Thicket Hunter",
     subtitle = "Nightsaber",
@@ -21671,7 +21279,6 @@ NS.RegisterNamedMob(104404, {
         { "Status", "Killable" },
     },
     summary = [=[Thicket Hunters are nightsabers located in Crimson Thicket in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217739,
@@ -21707,7 +21314,7 @@ NS.RegisterNamedMob(103817, {
 -- === END: 103817 ===
 
 -- === ENTRY: 105014 ===
--- generated: 83e42a5b9323
+-- generated: 32087499dea7
 NS.RegisterNamedMob(105014, {
     name = "Territorial Croaker",
     subtitle = "Frog",
@@ -21721,7 +21328,6 @@ NS.RegisterNamedMob(105014, {
         { "Status", "Killable" },
     },
     summary = [=[Territorial Croakers are frogs found at Meredil in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 158812,
@@ -21763,7 +21369,7 @@ NS.RegisterNamedMob(106690, {
 -- === END: 106690 ===
 
 -- === ENTRY: 114918 ===
--- generated: 7a5ba2b58055
+-- generated: e41c16ee792a
 NS.RegisterNamedMob(114918, {
     name = "Trained Mana Saber",
     subtitle = "Manasaber",
@@ -21779,7 +21385,6 @@ NS.RegisterNamedMob(114918, {
     summary = [=[
         Trained Mana Sabers are manasabers found at the Terrace of Order in Suramar during Breaching the Sanctum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217739,
@@ -21815,7 +21420,7 @@ NS.RegisterNamedMob(113198, {
 -- === END: 113198 ===
 
 -- === ENTRY: 108875 ===
--- generated: bb85bf670188
+-- generated: 690c9ab09a6d
 NS.RegisterNamedMob(108875, {
     name = "Vineyard Enforcer",
     subtitle = "Nightborne · Suramar",
@@ -21830,7 +21435,6 @@ NS.RegisterNamedMob(108875, {
         { "Status", "Killable" },
     },
     summary = [=[Vineyard Enforcers are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Knock down",
@@ -21889,7 +21493,7 @@ NS.RegisterNamedMob(121502, {
 -- === END: 121502 ===
 
 -- === ENTRY: 101256 ===
--- generated: 95ccc6e8fb7b
+-- generated: 05e13f3689d7
 NS.RegisterNamedMob(101256, {
     name = "Unsuspecting Wyrmtongue",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -21904,7 +21508,6 @@ NS.RegisterNamedMob(101256, {
         { "Status", "Killable" },
     },
     summary = [=[Unsuspecting Wyrmtongue is a wyrmtongue located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Blisterbomb",
@@ -21919,7 +21522,7 @@ NS.RegisterNamedMob(101256, {
 -- === END: 101256 ===
 
 -- === ENTRY: 99899 ===
--- generated: 031729407052
+-- generated: 7155324a9c2d
 NS.RegisterNamedMob(99899, {
     name = "Vicious Whale Shark",
     subtitle = "Whale shark",
@@ -21932,7 +21535,6 @@ NS.RegisterNamedMob(99899, {
         { "Location", "Azuregale Bay, Suramar" },
     },
     summary = [=[The Vicious Whale Shark can be in the waters of Azuregale Bay in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221425,
@@ -21972,7 +21574,7 @@ NS.RegisterNamedMob(99899, {
 -- === END: 99899 ===
 
 -- === ENTRY: 112067 ===
--- generated: c88864d801f9
+-- generated: b49884b710b3
 NS.RegisterNamedMob(112067, {
     name = "Volatile Leywraith",
     subtitle = "Arcane elemental",
@@ -21986,7 +21588,6 @@ NS.RegisterNamedMob(112067, {
         { "Status", "Killable" },
     },
     summary = [=[Volatile Leywraiths are arcane elementals located in Ley Station Aethenar in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165474,
@@ -22004,7 +21605,7 @@ NS.RegisterNamedMob(112067, {
 -- === END: 112067 ===
 
 -- === ENTRY: 115544 ===
--- generated: d58cf9aad7de
+-- generated: 37bf5eb7067c
 NS.RegisterNamedMob(115544, {
     name = "Unpowered Arcane Sentinel",
     subtitle = "Nightborne construct · Suramar",
@@ -22021,7 +21622,6 @@ NS.RegisterNamedMob(115544, {
     summary = [=[
         Unpowered Arcane Sentinels are nightborne constructs located in Nyell's Workshop in Suramar. They become active when Master Artificer Nyell channels the nearby pylon.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241041,
@@ -22044,7 +21644,7 @@ NS.RegisterNamedMob(115544, {
 -- === END: 115544 ===
 
 -- === ENTRY: 106825 ===
--- generated: 38bcc8822814
+-- generated: 8ef183c2924e
 NS.RegisterNamedMob(106825, {
     name = "Lady Tyrana",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -22061,7 +21661,6 @@ NS.RegisterNamedMob(106825, {
     summary = [=[
         Lady Tyrana is a man'ari eredar who appears alongside Pain Mistress Nikta to attack the warlock player in Felsoul Hold in Suramar during Dark Whispers (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217809,
@@ -22084,7 +21683,7 @@ NS.RegisterNamedMob(106825, {
 -- === END: 106825 ===
 
 -- === ENTRY: 107811 ===
--- generated: a189edc4f17c
+-- generated: 569b371e5f3f
 NS.RegisterNamedMob(107811, {
     name = "Vile Weaver",
     subtitle = "Fal'dorei",
@@ -22098,7 +21697,6 @@ NS.RegisterNamedMob(107811, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Weavers are fal'dorei located in Falanaar in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217342,
@@ -22116,7 +21714,7 @@ NS.RegisterNamedMob(107811, {
 -- === END: 107811 ===
 
 -- === ENTRY: 112757 ===
--- generated: cb5a6589b8af
+-- generated: 17500205d793
 NS.RegisterNamedMob(112757, {
     name = "Magistrix Vilessa",
     subtitle = "Nightborne",
@@ -22132,7 +21730,6 @@ NS.RegisterNamedMob(112757, {
     summary = [=[
         Magistrix Vilessa is a nightborne located on a rooftop of a building in Evermoon Commons of Suramar City in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207199,
@@ -22174,7 +21771,7 @@ NS.RegisterNamedMob(112757, {
 -- === END: 112757 ===
 
 -- === ENTRY: vineyard_warden ===
--- generated: 6dee300e5c0f
+-- generated: dcf904042a8f
 NS.RegisterNamedMob("vineyard_warden", {
     name = "Vineyard Warden",
     subtitle = "Nightborne · Suramar",
@@ -22189,7 +21786,6 @@ NS.RegisterNamedMob("vineyard_warden", {
         { "Status", "Killable" },
     },
     summary = [=[Vineyard Wardens are nightborne located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nether Suppression",
@@ -22245,7 +21841,7 @@ NS.RegisterNamedMob("vineyard_warden", {
 -- === END: vineyard_warden ===
 
 -- === ENTRY: 107855 ===
--- generated: 6c3ceb2d5ce6
+-- generated: 1611a09f880a
 NS.RegisterNamedMob(107855, {
     name = "Vindictive Spirit",
     subtitle = "Spectre",
@@ -22259,7 +21855,6 @@ NS.RegisterNamedMob(107855, {
         { "Status", "Killable" },
     },
     summary = [=[Vindictive Spirits are spectres located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Resonating Touch",
@@ -22274,7 +21869,7 @@ NS.RegisterNamedMob(107855, {
 -- === END: 107855 ===
 
 -- === ENTRY: 111174 ===
--- generated: 92e3c0d3e8df
+-- generated: 28241e316aa5
 NS.RegisterNamedMob(111174, {
     name = "Vaultwarden Umbra",
     subtitle = "Jailer (demon) · Burning Legion",
@@ -22294,7 +21889,6 @@ NS.RegisterNamedMob(111174, {
 
         He is later the target of the Uncrowned in Suramar where he serves Detheroc.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200502,
@@ -22322,7 +21916,7 @@ NS.RegisterNamedMob(111174, {
 -- === END: 111174 ===
 
 -- === ENTRY: 114876 ===
--- generated: e40ed8e1c00b
+-- generated: 844a239120e4
 NS.RegisterNamedMob(114876, {
     name = "Vengeful Wrathguard",
     subtitle = "Wrathguard · Burning Legion",
@@ -22339,7 +21933,6 @@ NS.RegisterNamedMob(114876, {
     summary = [=[
         Vengeful Wrathguard are wrathguard located around Waning Crescent and Starcaller Retreat in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,
@@ -22436,7 +22029,7 @@ NS.RegisterNamedMob(110785, {
 -- === END: 110785 ===
 
 -- === ENTRY: 108528 ===
--- generated: f43a37259d9c
+-- generated: ab75ebb16db8
 NS.RegisterNamedMob(108528, {
     name = "Vile Lurker",
     subtitle = "Fal'dorei",
@@ -22450,7 +22043,6 @@ NS.RegisterNamedMob(108528, {
         { "Status", "Killable" },
     },
     summary = [=[Vile Lurkers are fal'dorei located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 187191,
@@ -22473,7 +22065,7 @@ NS.RegisterNamedMob(108528, {
 -- === END: 108528 ===
 
 -- === ENTRY: 109950 ===
--- generated: 2de6b008c951
+-- generated: 3fa0114af5c2
 NS.RegisterNamedMob(109950, {
     name = "Unstable Illusion",
     subtitle = "Projection",
@@ -22489,7 +22081,6 @@ NS.RegisterNamedMob(109950, {
     summary = [=[
         Unstable Illusions are projections of moths, unicorns, and birds resembling pandaren phoenixes summoned by Magister Phaedris at the Lunastre Estate in Suramar. They will fixate on a random player.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218862,
@@ -22503,7 +22094,7 @@ NS.RegisterNamedMob(109950, {
 -- === END: 109950 ===
 
 -- === ENTRY: 103089 ===
--- generated: f08e057ec226
+-- generated: 93a2d424cb99
 NS.RegisterNamedMob(103089, {
     name = "Vorgos",
     subtitle = "Ered'ruin · Burning Legion",
@@ -22518,7 +22109,6 @@ NS.RegisterNamedMob(103089, {
         { "Status", "Killable" },
     },
     summary = [=[Vorgos is a doomguard located at the Arcway in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22665,
@@ -22577,7 +22167,7 @@ NS.RegisterNamedMob(101110, {
 -- === END: 101110 ===
 
 -- === ENTRY: 105486 ===
--- generated: f47502321022
+-- generated: 99a6c00a9267
 NS.RegisterNamedMob(105486, {
     name = "Withered Droll",
     subtitle = "Withered",
@@ -22591,7 +22181,6 @@ NS.RegisterNamedMob(105486, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Drolls are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Shambling Surge",
@@ -22657,7 +22246,7 @@ NS.RegisterNamedMob(106532, {
 -- === END: 106532 ===
 
 -- === ENTRY: 108942 ===
--- generated: aa1fd9d3305c
+-- generated: 7acbb8204d4f
 NS.RegisterNamedMob(108942, {
     name = "Withered Feaster",
     subtitle = "Withered",
@@ -22671,7 +22260,6 @@ NS.RegisterNamedMob(108942, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Feasters are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nether Touch",
@@ -22738,7 +22326,7 @@ NS.RegisterNamedMob(103549, {
 -- === END: 103549 ===
 
 -- === ENTRY: 116159 ===
--- generated: 1bc7f0eb625e
+-- generated: 721249bb39e2
 NS.RegisterNamedMob(116159, {
     name = "Wily Sycophant",
     subtitle = "Nightborne · Suramar",
@@ -22754,7 +22342,6 @@ NS.RegisterNamedMob(116159, {
         { "Status", "Killable" },
     },
     summary = [=[Wily Sycophants are nightborne located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215241,
@@ -22776,7 +22363,7 @@ NS.RegisterNamedMob(116159, {
 -- === END: 116159 ===
 
 -- === ENTRY: 112760 ===
--- generated: e17bd90fe873
+-- generated: 7cf154b1501d
 NS.RegisterNamedMob(112760, {
     name = "Volshax, Breaker of Will",
     subtitle = "Inquisitor · Burning Legion",
@@ -22791,7 +22378,6 @@ NS.RegisterNamedMob(112760, {
         { "Status", "Killable" },
     },
     summary = [=[Volshax, Breaker of Will is an inquisitor located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 214415,
@@ -22856,7 +22442,7 @@ NS.RegisterNamedMob(105676, {
 -- === END: 105676 ===
 
 -- === ENTRY: 107763 ===
--- generated: c38ecafbaaa4
+-- generated: 5274fbeeb020
 NS.RegisterNamedMob(107763, {
     name = "Withered Creeper",
     subtitle = "Withered",
@@ -22870,7 +22456,6 @@ NS.RegisterNamedMob(107763, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Creepers are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Desperate Strike",
@@ -22883,7 +22468,7 @@ NS.RegisterNamedMob(107763, {
 -- === END: 107763 ===
 
 -- === ENTRY: 98699 ===
--- generated: c64f03952dba
+-- generated: 91684ac46ad3
 NS.RegisterNamedMob(98699, {
     name = "Webbed Husk",
     subtitle = "Withered",
@@ -22898,7 +22483,6 @@ NS.RegisterNamedMob(98699, {
         { "Status", "Killable" },
     },
     summary = [=[Webbed Husks are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Withered Woe",
@@ -22917,7 +22501,7 @@ NS.RegisterNamedMob(98699, {
 -- === END: 98699 ===
 
 -- === ENTRY: 106119 ===
--- generated: 4272bd7b26f8
+-- generated: 983c62cab210
 NS.RegisterNamedMob(106119, {
     name = "Withered Captive",
     subtitle = "Withered",
@@ -22931,7 +22515,6 @@ NS.RegisterNamedMob(106119, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Captives are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213962,
@@ -22949,7 +22532,7 @@ NS.RegisterNamedMob(106119, {
 -- === END: 106119 ===
 
 -- === ENTRY: 110771 ===
--- generated: 4c61af6ef310
+-- generated: 5db8c275ed17
 NS.RegisterNamedMob(110771, {
     name = "Volatile Wraith",
     subtitle = "Arcane elemental",
@@ -22965,7 +22548,6 @@ NS.RegisterNamedMob(110771, {
     summary = [=[
         Volatile Wraiths are arcane elementals found in the Falanaar Tunnels in Suramar during the Withered Army Training scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220297,
@@ -23007,7 +22589,7 @@ NS.RegisterNamedMob(106808, {
 -- === END: 106808 ===
 
 -- === ENTRY: 112425 ===
--- generated: 6219d8befbe8
+-- generated: 8637c1149c48
 NS.RegisterNamedMob(112425, {
     name = "Volatile Wraithlord",
     subtitle = "Arcane elemental",
@@ -23023,7 +22605,6 @@ NS.RegisterNamedMob(112425, {
     summary = [=[
         The Volatile Wraithlord is an arcane elemental found in the Falanaar Tunnels in Suramar during the Withered Army Training scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 220297,
@@ -23042,7 +22623,7 @@ NS.RegisterNamedMob(112425, {
 -- === END: 112425 ===
 
 -- === ENTRY: 102413 ===
--- generated: 26ec13724eb7
+-- generated: 6c959adf138d
 NS.RegisterNamedMob(102413, {
     name = "Warp Dagger",
     subtitle = "Animated object",
@@ -23058,7 +22639,6 @@ NS.RegisterNamedMob(102413, {
     summary = [=[
         Warp Daggers are animated daggers found alongside Nightborne Warpcasters at the Warpwind Cliffs in Suramar.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217414,
@@ -23116,7 +22696,7 @@ NS.RegisterNamedMob(108623, {
 -- === END: 108623 ===
 
 -- === ENTRY: 110415 ===
--- generated: e48fde88e785
+-- generated: ca576b75a4ce
 NS.RegisterNamedMob(110415, {
     name = "Auditor Yvenne",
     subtitle = "Nightborne",
@@ -23132,7 +22712,6 @@ NS.RegisterNamedMob(110415, {
     summary = [=[
         Auditor Yvenne is a nightborne found in the Artisan's Gallery in the city of Suramar. She is located on the rooftop of a building in the Starcaller Retreat district, the upper level can be accessed by using a grappling post, she is also accompanied by two Duskwatch Inquisitors as she rifles through Arluin's secret stash.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224716,
@@ -23179,7 +22758,7 @@ NS.RegisterNamedMob(100014, {
 -- === END: 100014 ===
 
 -- === ENTRY: writhing_willbreaker ===
--- generated: 7679a8cefc6a
+-- generated: 18831e6f1b0b
 NS.RegisterNamedMob("writhing_willbreaker", {
     name = "Writhing Willbreaker",
     subtitle = "Merciless one · Sashj'tar",
@@ -23194,7 +22773,6 @@ NS.RegisterNamedMob("writhing_willbreaker", {
         { "Status", "Killable" },
     },
     summary = [=[Writhing Willbreakers are merciless ones located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mind Flay",
@@ -23211,7 +22789,7 @@ NS.RegisterNamedMob("writhing_willbreaker", {
 -- === END: writhing_willbreaker ===
 
 -- === ENTRY: 108197 ===
--- generated: 59ec6793d460
+-- generated: f34f5bdc3568
 NS.RegisterNamedMob(108197, {
     name = "Withered Leyhunter",
     subtitle = "Withered",
@@ -23225,7 +22803,6 @@ NS.RegisterNamedMob(108197, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Leyhunters are withered located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Detonation",
@@ -23244,7 +22821,7 @@ NS.RegisterNamedMob(108197, {
 -- === END: 108197 ===
 
 -- === ENTRY: 113850 ===
--- generated: 4446b0c62842
+-- generated: ec26f24be257
 NS.RegisterNamedMob(113850, {
     name = "Wyrmtongue Gorger",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -23259,7 +22836,6 @@ NS.RegisterNamedMob(113850, {
         { "Status", "Killable" },
     },
     summary = [=[Wyrmtongue Gorgers are wyrmtongues found in Suramar City.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192598,
@@ -23294,7 +22870,7 @@ NS.RegisterNamedMob(113850, {
 -- === END: 113850 ===
 
 -- === ENTRY: 99765 ===
--- generated: 9eecc5a490d0
+-- generated: c538dacbf232
 NS.RegisterNamedMob(99765, {
     name = "Wyrmtongue Toady",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -23309,7 +22885,6 @@ NS.RegisterNamedMob(99765, {
         { "Status", "Killable" },
     },
     summary = [=[Wyrmtongue Toadies are wyrmtongues located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192598,
@@ -23341,7 +22916,7 @@ NS.RegisterNamedMob(99765, {
 -- === END: 99765 ===
 
 -- === ENTRY: 113679 ===
--- generated: 16e208ea0c19
+-- generated: 2010f5468629
 NS.RegisterNamedMob(113679, {
     name = "Wrathguard Soulsplitter",
     subtitle = "Wrathguard · Burning Legion",
@@ -23356,7 +22931,6 @@ NS.RegisterNamedMob(113679, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Soulsplitters are wrathguard found in Suramar City in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,
@@ -23396,7 +22970,7 @@ NS.RegisterNamedMob(113679, {
 -- === END: 113679 ===
 
 -- === ENTRY: 114874 ===
--- generated: ed6f1d5b7675
+-- generated: ca7b23e14aaa
 NS.RegisterNamedMob(114874, {
     name = "Wyrmtongue Pilferer",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -23411,7 +22985,6 @@ NS.RegisterNamedMob(114874, {
         { "Status", "Killable" },
     },
     summary = [=[Wyrmtongue Pilferers are wyrmtongues located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192598,
@@ -23443,7 +23016,7 @@ NS.RegisterNamedMob(114874, {
 -- === END: 114874 ===
 
 -- === ENTRY: 115549 ===
--- generated: b5a33b0b95ac
+-- generated: f9be5b6e2896
 NS.RegisterNamedMob(115549, {
     name = "Workshop Tome",
     subtitle = "Flying tome",
@@ -23457,7 +23030,6 @@ NS.RegisterNamedMob(115549, {
         { "Status", "Killable" },
     },
     summary = [=[Workshop Tomes are flying tomes located in Nyell's Workshop in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217092,
@@ -23478,7 +23050,7 @@ NS.RegisterNamedMob(115549, {
 -- === END: 115549 ===
 
 -- === ENTRY: 98555 ===
--- generated: b600098e7bab
+-- generated: 424d7e51b608
 NS.RegisterNamedMob(98555, {
     name = "Withered Shambler",
     subtitle = "Withered",
@@ -23497,7 +23069,6 @@ NS.RegisterNamedMob(98555, {
 
         Several of them attacked Llorian.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 213988,
@@ -23515,7 +23086,7 @@ NS.RegisterNamedMob(98555, {
 -- === END: 98555 ===
 
 -- === ENTRY: 109188 ===
--- generated: f4b4d6ba84b8
+-- generated: fe468add47e0
 NS.RegisterNamedMob(109188, {
     name = "Withered Test Subject",
     subtitle = "Withered",
@@ -23529,7 +23100,6 @@ NS.RegisterNamedMob(109188, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Test Subjects are withered located in Falanaar in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215334,
@@ -23555,7 +23125,7 @@ NS.RegisterNamedMob(109188, {
 -- === END: 109188 ===
 
 -- === ENTRY: 106658 ===
--- generated: 8b5f037c580a
+-- generated: 337605c2a000
 NS.RegisterNamedMob(106658, {
     name = "Wyrmtongue Servant",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -23572,7 +23142,6 @@ NS.RegisterNamedMob(106658, {
     summary = [=[
         Wyrmtongue Servants are wyrmtongues located in Felsoul Hold in Suramar. During stage 1 of Dark Whispers (quest), a Wyrmtongue Servant spots the player and runs off to warn the others.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 188039,
@@ -23597,7 +23166,7 @@ NS.RegisterNamedMob(106658, {
 -- === END: 106658 ===
 
 -- === ENTRY: 99581 ===
--- generated: 5a7a758c279f
+-- generated: 4f711c5e47ab
 NS.RegisterNamedMob(99581, {
     name = "Wrathguard Fury",
     subtitle = "Wrathguard · Burning Legion",
@@ -23612,7 +23181,6 @@ NS.RegisterNamedMob(99581, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Furies are wrathguard located in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204082,
@@ -23700,7 +23268,7 @@ NS.RegisterNamedMob(113421, {
 -- === END: 113421 ===
 
 -- === ENTRY: 106657 ===
--- generated: f057e9b7dd02
+-- generated: 180ab6be4069
 NS.RegisterNamedMob(106657, {
     name = "Wrathguard Hellblade",
     subtitle = "Wrathguard · Burning Legion",
@@ -23715,7 +23283,6 @@ NS.RegisterNamedMob(106657, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Hellblades are wrathguard found at Felsoul Hold in Suramar during Dark Whispers (quest).]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201027,
@@ -23736,7 +23303,7 @@ NS.RegisterNamedMob(106657, {
 -- === END: 106657 ===
 
 -- === ENTRY: 113675 ===
--- generated: 37f19bf62813
+-- generated: 08b068c1431e
 NS.RegisterNamedMob(113675, {
     name = "Wyrmtongue Scribe",
     subtitle = "Wyrmtongue · Burning Legion",
@@ -23751,7 +23318,6 @@ NS.RegisterNamedMob(113675, {
         { "Status", "Killable" },
     },
     summary = [=[Wyrmtongue Scribes are wyrmtongues found at the Terrace of Enlightenment in Suramar.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 192598,

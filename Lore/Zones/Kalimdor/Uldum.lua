@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: amathet_zealot_uldum ===
--- generated: 51353b6b4e37
+-- generated: f2cb3a439ea6
 NS.RegisterNamedMob("amathet_zealot_uldum", {
     name = "Amathet Zealot (Uldum)",
     subtitle = "Tol'vir · Amathet",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob("amathet_zealot_uldum", {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Zealots are tol'vir located throughout eastern Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312413,
@@ -54,7 +53,7 @@ NS.RegisterNamedMob("amathet_zealot_uldum", {
 -- === END: amathet_zealot_uldum ===
 
 -- === ENTRY: 151800 ===
--- generated: 40a245308aa8
+-- generated: 51e7d6654db8
 NS.RegisterNamedMob(151800, {
     name = "Amathet Bowman",
     subtitle = "Tol'vir · Amathet",
@@ -70,7 +69,6 @@ NS.RegisterNamedMob(151800, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Bowmen are tol'vir located throughout eastern Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312973,
@@ -114,7 +112,7 @@ NS.RegisterNamedMob(151800, {
 -- === END: 151800 ===
 
 -- === ENTRY: 50063 ===
--- generated: d02ed0bb934c
+-- generated: fce99694ae4f
 NS.RegisterNamedMob(50063, {
     name = "Akma'hat",
     subtitle = "Uldum watcher",
@@ -127,7 +125,6 @@ NS.RegisterNamedMob(50063, {
         { "Location", "Uldum" },
     },
     summary = [=[Akma'hat is a rare elite boss mob in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 94946,
@@ -164,7 +161,7 @@ NS.RegisterNamedMob(50063, {
 -- === END: 50063 ===
 
 -- === ENTRY: 151610 ===
--- generated: db48948bde19
+-- generated: 5eb772bcc881
 NS.RegisterNamedMob(151610, {
     name = "Amathet Guardian",
     subtitle = "Tol'vir · Amathet",
@@ -180,7 +177,6 @@ NS.RegisterNamedMob(151610, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Guardians are tol'vir located throughout eastern Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312978,
@@ -212,7 +208,7 @@ NS.RegisterNamedMob(151610, {
 -- === END: 151610 ===
 
 -- === ENTRY: 157593 ===
--- generated: 8a1e4ed614cd
+-- generated: 410960aae899
 NS.RegisterNamedMob(157593, {
     name = "Amalgamation of Flesh",
     subtitle = "Fleshbeast · Black Empire",
@@ -227,7 +223,6 @@ NS.RegisterNamedMob(157593, {
         { "Status", "Killable" },
     },
     summary = [=[The Amalgamation of Flesh is a fleshbeast located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314868,
@@ -268,7 +263,7 @@ NS.RegisterNamedMob(157593, {
 -- === END: 157593 ===
 
 -- === ENTRY: 151858 ===
--- generated: 323ff88b0ed4
+-- generated: 5912cb926a91
 NS.RegisterNamedMob(151858, {
     name = "Amathet Chosen",
     subtitle = "Tol'vir · Amathet",
@@ -283,7 +278,6 @@ NS.RegisterNamedMob(151858, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Chosen are tol'vir located at the Tomb of the Sun King in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313085,
@@ -318,7 +312,7 @@ NS.RegisterNamedMob(151858, {
 -- === END: 151858 ===
 
 -- === ENTRY: 151880 ===
--- generated: 501327210297
+-- generated: 64d55c70a89c
 NS.RegisterNamedMob(151880, {
     name = "Amathet Suntouched",
     subtitle = "Tol'vir · Amathet",
@@ -336,7 +330,6 @@ NS.RegisterNamedMob(151880, {
     summary = [=[
         Amathet Suntouched are tol'vir located outside the Halls of Origination, Tomb of the Sun King, Cursed Landing, and Gate of Unending Cycles in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308969,
@@ -378,7 +371,7 @@ NS.RegisterNamedMob(151880, {
 -- === END: 151880 ===
 
 -- === ENTRY: 151799 ===
--- generated: d00421f0f969
+-- generated: f51c67a8aa53
 NS.RegisterNamedMob(151799, {
     name = "Amathet Excavator",
     subtitle = "Tol'vir · Amathet",
@@ -395,7 +388,6 @@ NS.RegisterNamedMob(151799, {
     summary = [=[
         Amathet Excavators are tol'vir located at the Tombs of the Precursors and Cursed Landing in Uldum during the Assault in Uldum. They are unearthing Titan Artifacts using air magic.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312973,
@@ -428,7 +420,7 @@ NS.RegisterNamedMob(151799, {
 -- === END: 151799 ===
 
 -- === ENTRY: 157034 ===
--- generated: 860865aa977a
+-- generated: 7054d0911132
 NS.RegisterNamedMob(157034, {
     name = "Amathet Slaver",
     subtitle = "Tol'vir · Amathet",
@@ -443,7 +435,6 @@ NS.RegisterNamedMob(157034, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Slavers are tol'vir located in the Steps of Fate in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312978,
@@ -473,7 +464,7 @@ NS.RegisterNamedMob(157034, {
 -- === END: 157034 ===
 
 -- === ENTRY: 160914 ===
--- generated: 727bcb18ca59
+-- generated: 6492a10ff3d6
 NS.RegisterNamedMob(160914, {
     name = "Abyssal Harbinger",
     subtitle = "N'raqi · Black Empire",
@@ -488,7 +479,6 @@ NS.RegisterNamedMob(160914, {
         { "Status", "Killable" },
     },
     summary = [=[Abyssal Harbingers are n'raqi located in Neferset in Uldum during Black Empire Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -530,7 +520,7 @@ NS.RegisterNamedMob(160914, {
 -- === END: 160914 ===
 
 -- === ENTRY: 158557 ===
--- generated: 179c71aba4ae
+-- generated: 53c3d05d0654
 NS.RegisterNamedMob(158557, {
     name = "Actiss the Deceiver",
     subtitle = "K'thir",
@@ -546,7 +536,6 @@ NS.RegisterNamedMob(158557, {
     summary = [=[
         Actiss the Deceiver is a k'thir located in the Lost City of the Tol'vir in Uldum. Actiss will attempt to summon Unstable Servants in sets of three.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314115,
@@ -587,7 +576,7 @@ NS.RegisterNamedMob(158557, {
 -- === END: 158557 ===
 
 -- === ENTRY: 161273 ===
--- generated: 118709683ed4
+-- generated: d56a131815e1
 NS.RegisterNamedMob(161273, {
     name = "Abyssal Spawn (Visions of N'Zoth)",
     subtitle = "Merciless one · Black Empire",
@@ -604,7 +593,6 @@ NS.RegisterNamedMob(161273, {
     summary = [=[
         Abyssal Spawn are merciless ones summoned by Corrupted Doomsayers, K'thir Doomsayers, K'thir Voidcaller, and Portalkeeper Jin'tashal in Uldum, the Vale of Eternal Blossoms, and the Vision of the Twisting Sands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313971,
@@ -618,7 +606,7 @@ NS.RegisterNamedMob(161273, {
 -- === END: 161273 ===
 
 -- === ENTRY: 151992 ===
--- generated: 0b11b2aa710c
+-- generated: 00a2c9cde42e
 NS.RegisterNamedMob(151992, {
     name = "Amathet Artificer",
     subtitle = "Tol'vir · Amathet",
@@ -635,7 +623,6 @@ NS.RegisterNamedMob(151992, {
     summary = [=[
         Amathet Artificers are tol'vir located at the Tombs of the Precursors in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312973,
@@ -669,7 +656,7 @@ NS.RegisterNamedMob(151992, {
 -- === END: 151992 ===
 
 -- === ENTRY: 152649 ===
--- generated: 64019f0ed601
+-- generated: f52a681839a8
 NS.RegisterNamedMob(152649, {
     name = "Amathet Devoted",
     subtitle = "Tol'vir · Amathet",
@@ -686,7 +673,6 @@ NS.RegisterNamedMob(152649, {
     summary = [=[
         Amathet Devoted are tol'vir located south of Surveyors' Outpost in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312973,
@@ -722,7 +708,7 @@ NS.RegisterNamedMob(152649, {
 -- === END: 152649 ===
 
 -- === ENTRY: 151943 ===
--- generated: 24821b75b688
+-- generated: 9765ad0f8763
 NS.RegisterNamedMob(151943, {
     name = "Amathet Hunter",
     subtitle = "Tol'vir · Amathet",
@@ -739,7 +725,6 @@ NS.RegisterNamedMob(151943, {
     summary = [=[
         Amathet Hunters are tol'vir located at Surveyors' Outpost in Uldum during the Assault in Uldum. They are accompanied by Tamed Dunerunners.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313085,
@@ -768,7 +753,7 @@ NS.RegisterNamedMob(151943, {
 -- === END: 151943 ===
 
 -- === ENTRY: amathet_lightblade ===
--- generated: 8f0287b1afb8
+-- generated: 0f698f54772f
 NS.RegisterNamedMob("amathet_lightblade", {
     name = "Amathet Lightblade",
     subtitle = "Tol'vir · Amathet",
@@ -783,7 +768,6 @@ NS.RegisterNamedMob("amathet_lightblade", {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Lightblades are tol'vir located throughout eastern Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313085,
@@ -838,7 +822,7 @@ NS.RegisterNamedMob("amathet_lightblade", {
 -- === END: amathet_lightblade ===
 
 -- === ENTRY: 152196 ===
--- generated: 5433582709d0
+-- generated: f2ee49f9ac88
 NS.RegisterNamedMob(152196, {
     name = "Amathet Unproven",
     subtitle = "Tol'vir · Amathet",
@@ -855,7 +839,6 @@ NS.RegisterNamedMob(152196, {
     summary = [=[
         Amathet Unproven are tol'vir located at Khartut's Tomb in Uldum during the Assault in Uldum. Here, at the Lightblade Training Grounds, they are trained by Lightblade Instructors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313085,
@@ -890,7 +873,7 @@ NS.RegisterNamedMob(152196, {
 -- === END: 152196 ===
 
 -- === ENTRY: amathet_sun_priest ===
--- generated: d54214a848e3
+-- generated: 34119683a890
 NS.RegisterNamedMob("amathet_sun_priest", {
     name = "Amathet Sun Priest",
     subtitle = "Tol'vir · Amathet",
@@ -905,7 +888,6 @@ NS.RegisterNamedMob("amathet_sun_priest", {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Sun Priests are tol'vir located throughout eastern Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313151,
@@ -962,7 +944,7 @@ NS.RegisterNamedMob("amathet_sun_priest", {
 -- === END: amathet_sun_priest ===
 
 -- === ENTRY: acolyte_of_nzoth ===
--- generated: 6110694bdc44
+-- generated: 81a22f11b5d2
 NS.RegisterNamedMob("acolyte_of_nzoth", {
     name = "Acolyte of N'Zoth",
     subtitle = "Black Empire",
@@ -977,7 +959,6 @@ NS.RegisterNamedMob("acolyte_of_nzoth", {
     summary = [=[
         Acolytes of N'Zoth are humans and orcs located in Uldum, Vale of Eternal Blossoms, and the Vision of the Twisting Sands. Some are riding Writhing Horrors.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313928,
@@ -1021,7 +1002,7 @@ NS.RegisterNamedMob("acolyte_of_nzoth", {
 -- === END: acolyte_of_nzoth ===
 
 -- === ENTRY: 152639 ===
--- generated: 17a2ecb5a284
+-- generated: 57669943f090
 NS.RegisterNamedMob(152639, {
     name = "Amathet Raider",
     subtitle = "Tol'vir · Amathet",
@@ -1036,7 +1017,6 @@ NS.RegisterNamedMob(152639, {
         { "Status", "Killable" },
     },
     summary = [=[Amathet Raiders are tol'vir located at the Cursed Landing in Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312978,
@@ -1065,7 +1045,7 @@ NS.RegisterNamedMob(152639, {
 -- === END: 152639 ===
 
 -- === ENTRY: 154576 ===
--- generated: 9531c2b7b5f8
+-- generated: 63dcaa429142
 NS.RegisterNamedMob(154576, {
     name = "Aqir Titanus",
     subtitle = "Aqir goliath",
@@ -1081,7 +1061,6 @@ NS.RegisterNamedMob(154576, {
     summary = [=[
         Aqir Titanus is an aqir goliath located at the Obelisk of the Sun in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314618,
@@ -1118,7 +1097,7 @@ NS.RegisterNamedMob(154576, {
 -- === END: 154576 ===
 
 -- === ENTRY: 154365 ===
--- generated: 80d91c0bb6f6
+-- generated: 12c869741a84
 NS.RegisterNamedMob(154365, {
     name = "Aqir Reaper",
     subtitle = "Aqir caster · Black Empire",
@@ -1135,7 +1114,6 @@ NS.RegisterNamedMob(154365, {
     summary = [=[
         Aqir Reapers are aqir casters located throughout the western part of Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313747,
@@ -1161,7 +1139,7 @@ NS.RegisterNamedMob(154365, {
 -- === END: 154365 ===
 
 -- === ENTRY: aqir_stinger ===
--- generated: 11050865aabf
+-- generated: 5def631506ca
 NS.RegisterNamedMob("aqir_stinger", {
     name = "Aqir Stinger",
     subtitle = "Aqir drone · Black Empire",
@@ -1178,7 +1156,6 @@ NS.RegisterNamedMob("aqir_stinger", {
     summary = [=[
         Aqir Stingers are aqir drones located throughout the western part of Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -1215,7 +1192,7 @@ NS.RegisterNamedMob("aqir_stinger", {
 -- === END: aqir_stinger ===
 
 -- === ENTRY: 162172 ===
--- generated: 2ade289b8ef5
+-- generated: a699c0f316a1
 NS.RegisterNamedMob(162172, {
     name = "Aqir Warcaster",
     subtitle = "Aqir caster",
@@ -1229,7 +1206,6 @@ NS.RegisterNamedMob(162172, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Warcasters are aqir casters located throughout the western part of Uldum during Assaults.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316216,
@@ -1264,7 +1240,7 @@ NS.RegisterNamedMob(162172, {
 -- === END: 162172 ===
 
 -- === ENTRY: 163114 ===
--- generated: 91901800c887
+-- generated: 8abeee0a08a8
 NS.RegisterNamedMob(163114, {
     name = "Aqir Hive Worker",
     subtitle = "Aqir caster",
@@ -1278,7 +1254,6 @@ NS.RegisterNamedMob(163114, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Hive Workers are aqir casters located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313747,
@@ -1350,7 +1325,7 @@ NS.RegisterNamedMob(46129, {
 -- === END: 46129 ===
 
 -- === ENTRY: 158491 ===
--- generated: c87d9e2cffa2
+-- generated: ec0fa2b5a71d
 NS.RegisterNamedMob(158491, {
     name = "Falconer Amenophis",
     subtitle = "Tol'vir · Black Empire",
@@ -1365,7 +1340,6 @@ NS.RegisterNamedMob(158491, {
         { "Status", "Killable" },
     },
     summary = [=[Falconer Amenophis is a tol'vir patrolling north of Neferset City in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313620,
@@ -1393,7 +1367,7 @@ NS.RegisterNamedMob(158491, {
 -- === END: 158491 ===
 
 -- === ENTRY: 154368 ===
--- generated: 08220c7a8353
+-- generated: 3a6d724bcdad
 NS.RegisterNamedMob(154368, {
     name = "Aqir Grub",
     subtitle = "Aqir",
@@ -1410,7 +1384,6 @@ NS.RegisterNamedMob(154368, {
     summary = [=[
         Aqir Grubs are aqir located at Ankhaten Harbor in Uldum during the Assault in Uldum. They will burst forth from the remains of Wastewander Hosts.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314117,
@@ -1433,7 +1406,7 @@ NS.RegisterNamedMob(154368, {
 -- === END: 154368 ===
 
 -- === ENTRY: aqir_scarab_uldum ===
--- generated: 6f63da1f6bec
+-- generated: a67fb24939a6
 NS.RegisterNamedMob("aqir_scarab_uldum", {
     name = "Aqir Scarab (Uldum)",
     subtitle = "Aqir scarab · Black Empire",
@@ -1450,7 +1423,6 @@ NS.RegisterNamedMob("aqir_scarab_uldum", {
     summary = [=[
         Aqir Scarabs are aqir scarabs located throughout western Uldum during Assaults. Some are summoned by Vuk'laz the Earthbreaker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -1496,7 +1468,7 @@ NS.RegisterNamedMob("aqir_scarab_uldum", {
 -- === END: aqir_scarab_uldum ===
 
 -- === ENTRY: 157143 ===
--- generated: fd1b1288f65f
+-- generated: 104bfb3f96d9
 NS.RegisterNamedMob(157143, {
     name = "Arid Bonepicker",
     subtitle = "Carrion bird",
@@ -1512,7 +1484,6 @@ NS.RegisterNamedMob(157143, {
     summary = [=[
         Arid Bonepickers are carrion birds located east of the Obelisk of the Stars in Uldum during the Assault in Uldum. These birds are led by Rotfeaster and can be found feasting on the remains of the Sand Pygmies that usually inhabit this area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275110,
@@ -1530,7 +1501,7 @@ NS.RegisterNamedMob(157143, {
 -- === END: 157143 ===
 
 -- === ENTRY: 162164 ===
--- generated: 00bc345d8975
+-- generated: a0b1fcb8b5b9
 NS.RegisterNamedMob(162164, {
     name = "Aqir Dominator",
     subtitle = "Aqir dominator · Black Empire",
@@ -1545,7 +1516,6 @@ NS.RegisterNamedMob(162164, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Dominators are aqir dominators located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317579,
@@ -1607,7 +1577,7 @@ NS.RegisterNamedMob(48239, {
 -- === END: 48239 ===
 
 -- === ENTRY: 157472 ===
--- generated: b22b193e10ec
+-- generated: a0954c930889
 NS.RegisterNamedMob(157472, {
     name = "Aphrom the Guise of Madness",
     subtitle = "N'raqi · Black Empire",
@@ -1624,7 +1594,6 @@ NS.RegisterNamedMob(157472, {
     summary = [=[
         Aphrom the Guise of Madness is a n'raqi located in Neferset City in Uldum. It is only present during Assault: The Black Empire (Uldum), and has a chance to spawn along with two other random rares after closing enough summoning rituals. The rituals are closed by killing the Acolytes of N'Zoth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314883,
@@ -1695,7 +1664,7 @@ NS.RegisterNamedMob("aqir_impaler", {
 -- === END: aqir_impaler ===
 
 -- === ENTRY: 151883 ===
--- generated: e7f037590e39
+-- generated: 831250a4668c
 NS.RegisterNamedMob(151883, {
     name = "Anaua",
     subtitle = "Falcon",
@@ -1709,7 +1678,6 @@ NS.RegisterNamedMob(151883, {
         { "Status", "Killable" },
     },
     summary = [=[Anaua is a falcon located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308969,
@@ -1748,7 +1716,7 @@ NS.RegisterNamedMob(151883, {
 -- === END: 151883 ===
 
 -- === ENTRY: 154578 ===
--- generated: b2c93fc7305b
+-- generated: 7d6f3ef97531
 NS.RegisterNamedMob(154578, {
     name = "Aqir Flayer",
     subtitle = "Aqir caster",
@@ -1762,7 +1730,6 @@ NS.RegisterNamedMob(154578, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Flayers are aqir casters located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -1808,7 +1775,7 @@ NS.RegisterNamedMob(154578, {
 -- === END: 154578 ===
 
 -- === ENTRY: aqir_goliath ===
--- generated: b6487fbe00e3
+-- generated: 66212324b02a
 NS.RegisterNamedMob("aqir_goliath", {
     name = "Aqir Goliath",
     subtitle = "Aqir goliath · Black Empire",
@@ -1825,7 +1792,6 @@ NS.RegisterNamedMob("aqir_goliath", {
     summary = [=[
         Aqir Goliaths are aqir goliaths located throughout the western part of Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316258,
@@ -1858,7 +1824,7 @@ NS.RegisterNamedMob("aqir_goliath", {
 -- === END: aqir_goliath ===
 
 -- === ENTRY: 158530 ===
--- generated: 17f5463f79df
+-- generated: 4e1257a72196
 NS.RegisterNamedMob(158530, {
     name = "Aqir Hive Guardian",
     subtitle = "Aqir goliath · Black Empire",
@@ -1873,7 +1839,6 @@ NS.RegisterNamedMob(158530, {
         { "Status", "Killable" },
     },
     summary = [=[Aqir Hive Guardians are aqir goliaths located in the Chamber of the Moon in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316258,
@@ -1904,7 +1869,7 @@ NS.RegisterNamedMob(158530, {
 -- === END: 158530 ===
 
 -- === ENTRY: 46041 ===
--- generated: f95626b9e852
+-- generated: 54717ce548fb
 NS.RegisterNamedMob(46041, {
     name = "Colossus of the Sun",
     subtitle = "Uldum watcher",
@@ -1919,7 +1884,6 @@ NS.RegisterNamedMob(46041, {
     summary = [=[
         The Colossus of the Sun is one of two giant statues (the other being the Colossus of the Moon) created to guard the artifacts that serve as the key to opening the chest containing the powerful Scepter of Orsis. They are both found initially buried to their chests in sand within the city of Orsis in Uldum, non-interactive until players attempt to take the artifacts from them. It is then they unbury themselves and become hostile.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85840,
@@ -1958,7 +1922,7 @@ NS.RegisterNamedMob(48199, {
 -- === END: 48199 ===
 
 -- === ENTRY: 160463 ===
--- generated: 8e52d8e97a96
+-- generated: 745fc23272cc
 NS.RegisterNamedMob(160463, {
     name = "Black Empire Conjurer",
     subtitle = "Black Empire",
@@ -1974,7 +1938,6 @@ NS.RegisterNamedMob(160463, {
     summary = [=[
         Black Empire Conjurers are night elves and jungle trolls located in Uldum and the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312680,
@@ -2017,7 +1980,7 @@ NS.RegisterNamedMob(160463, {
 -- === END: 160463 ===
 
 -- === ENTRY: 162147 ===
--- generated: 1141cc40de43
+-- generated: c48e4c86f285
 NS.RegisterNamedMob(162147, {
     name = "Corpse Eater",
     subtitle = "Aqir drone · Black Empire",
@@ -2032,7 +1995,6 @@ NS.RegisterNamedMob(162147, {
         { "Status", "Killable" },
     },
     summary = [=[Corpse Eater is an aqir drone located in Uldum. It can spawn Corpse Swarmers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316021,
@@ -2077,7 +2039,7 @@ NS.RegisterNamedMob(162147, {
 -- === END: 162147 ===
 
 -- === ENTRY: 160464 ===
--- generated: ef53824c6e5e
+-- generated: 95912d43597f
 NS.RegisterNamedMob(160464, {
     name = "Black Empire Assassin",
     subtitle = "Black Empire",
@@ -2090,7 +2052,6 @@ NS.RegisterNamedMob(160464, {
         { "Status", "Killable" },
     },
     summary = [=[Black Empire Assassins are gnomes and goblins located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -2130,7 +2091,7 @@ NS.RegisterNamedMob(160464, {
 -- === END: 160464 ===
 
 -- === ENTRY: 152757 ===
--- generated: 2a933b0dab63
+-- generated: d142383a4526
 NS.RegisterNamedMob(152757, {
     name = "Atekhramun",
     subtitle = "Scorpion",
@@ -2144,7 +2105,6 @@ NS.RegisterNamedMob(152757, {
         { "Status", "Killable" },
     },
     summary = [=[Atekhramun is a scorpion located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314866,
@@ -2215,7 +2175,7 @@ NS.RegisterNamedMob(46276, {
 -- === END: 46276 ===
 
 -- === ENTRY: 51760 ===
--- generated: dd37e8597921
+-- generated: 16d302ca792d
 NS.RegisterNamedMob(51760, {
     name = "Carrion Bird",
     subtitle = "Vulture",
@@ -2229,7 +2189,6 @@ NS.RegisterNamedMob(51760, {
         { "Status", "Killable" },
     },
     summary = [=[Carrion Birds are vultures found in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 55079,
@@ -2273,7 +2232,7 @@ NS.RegisterNamedMob(45353, {
 -- === END: 45353 ===
 
 -- === ENTRY: burbling_fleshbeast ===
--- generated: 6e8b9f847dca
+-- generated: eab0a3ba5777
 NS.RegisterNamedMob("burbling_fleshbeast", {
     name = "Burbling Fleshbeast",
     subtitle = "Fleshbeast · Black Empire",
@@ -2288,7 +2247,6 @@ NS.RegisterNamedMob("burbling_fleshbeast", {
         { "Status", "Killable" },
     },
     summary = [=[Burbling Fleshbeasts are fleshbeasts located in Uldum and the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312523,
@@ -2317,7 +2275,7 @@ NS.RegisterNamedMob("burbling_fleshbeast", {
 -- === END: burbling_fleshbeast ===
 
 -- === ENTRY: 47980 ===
--- generated: 6f803f6aed9d
+-- generated: ca08d14aad03
 NS.RegisterNamedMob(47980, {
     name = "Captain Cork",
     subtitle = "Human · Schnottz's crew",
@@ -2332,7 +2290,6 @@ NS.RegisterNamedMob(47980, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Cork is a human captain located aboard one of the ships at the Schnottz's Landing in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86738,
@@ -2361,7 +2318,7 @@ NS.RegisterNamedMob(47980, {
 -- === END: 47980 ===
 
 -- === ENTRY: 157087 ===
--- generated: 7df2322efdde
+-- generated: e2f33ed0a9b4
 NS.RegisterNamedMob(157087, {
     name = "Black Empire Thaumaturge",
     subtitle = "Black Empire",
@@ -2374,7 +2331,6 @@ NS.RegisterNamedMob(157087, {
         { "Status", "Killable" },
     },
     summary = [=[Black Empire Thaumaturges are night elves and jungle trolls located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312680,
@@ -2428,7 +2384,7 @@ NS.RegisterNamedMob(157087, {
 -- === END: 157087 ===
 
 -- === ENTRY: 160465 ===
--- generated: eea67cca9981
+-- generated: 086ac6df06fb
 NS.RegisterNamedMob(160465, {
     name = "Black Empire Beheader",
     subtitle = "Black Empire",
@@ -2444,7 +2400,6 @@ NS.RegisterNamedMob(160465, {
     summary = [=[
         Black Empire Beheaders are Kul Tiran humans and tauren located in Uldum and the Vale of Eternal Blossoms.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276109,
@@ -2528,7 +2483,7 @@ NS.RegisterNamedMob(100509, {
 -- === END: 100509 ===
 
 -- === ENTRY: 51217 ===
--- generated: 8ce0862d34c8
+-- generated: f79aab2730c9
 NS.RegisterNamedMob(51217, {
     name = "Cavorting Pygmy",
     subtitle = "Pygmy",
@@ -2543,7 +2498,6 @@ NS.RegisterNamedMob(51217, {
         { "Status", "Killable" },
     },
     summary = [=[Cavorting Pygmies are pygmies located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86699,
@@ -2588,7 +2542,7 @@ NS.RegisterNamedMob(47720, {
 -- === END: 47720 ===
 
 -- === ENTRY: 156565 ===
--- generated: 7058412af9ec
+-- generated: c2e05237c693
 NS.RegisterNamedMob(156565, {
     name = "Black Empire Summoner",
     subtitle = "Black Empire",
@@ -2604,7 +2558,6 @@ NS.RegisterNamedMob(156565, {
     summary = [=[
         Black Empire Summoners are night elves and jungle trolls located in Uldum and the Vision of the Twisting Sands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -2652,7 +2605,7 @@ NS.RegisterNamedMob(156565, {
 -- === END: 156565 ===
 
 -- === ENTRY: 162241 ===
--- generated: ab89c4c219c0
+-- generated: 1474109c81da
 NS.RegisterNamedMob(162241, {
     name = "Corrupted Thoughtstealer",
     subtitle = "K'thir · Black Empire",
@@ -2669,7 +2622,6 @@ NS.RegisterNamedMob(162241, {
     summary = [=[
         Corrupted Thoughtstealers are k'thir located in Uldum. They appear after killing K'thir Thoughtstealers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -2708,7 +2660,7 @@ NS.RegisterNamedMob(162241, {
 -- === END: 162241 ===
 
 -- === ENTRY: 162246 ===
--- generated: 7a30e67f506e
+-- generated: 4c38fc5f6d27
 NS.RegisterNamedMob(162246, {
     name = "Corrupted Dominator",
     subtitle = "N'raqi · Black Empire",
@@ -2723,7 +2675,6 @@ NS.RegisterNamedMob(162246, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Dominators are n'raqi located in Uldum. They appear after killing Faceless Dominators.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312680,
@@ -2767,7 +2718,7 @@ NS.RegisterNamedMob(162246, {
 -- === END: 162246 ===
 
 -- === ENTRY: 162249 ===
--- generated: 7226db85fdc9
+-- generated: e8cf87bb6432
 NS.RegisterNamedMob(162249, {
     name = "Corrupted Acolyte",
     subtitle = "Black Empire",
@@ -2782,7 +2733,6 @@ NS.RegisterNamedMob(162249, {
     summary = [=[
         Corrupted Acolytes are humans and orcs located in Uldum and the Vale of Eternal Blossoms. They appear after killing Acolytes of N'Zoth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313928,
@@ -2814,7 +2764,7 @@ NS.RegisterNamedMob(162249, {
 -- === END: 162249 ===
 
 -- === ENTRY: 159087 ===
--- generated: de844822868c
+-- generated: 4503a36417a8
 NS.RegisterNamedMob(159087, {
     name = "Corrupted Bonestripper",
     subtitle = "Grouper · Black Empire",
@@ -2831,7 +2781,6 @@ NS.RegisterNamedMob(159087, {
     summary = [=[
         Corrupted Bonestrippers are groupers located in the Vale of Eternal Blossoms and Uldum. They appear after killing N'Zoth Bonestrippers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314789,
@@ -2868,7 +2817,7 @@ NS.RegisterNamedMob(159087, {
 -- === END: 159087 ===
 
 -- === ENTRY: 158531 ===
--- generated: 934f831d7a2f
+-- generated: c32b8b8047ba
 NS.RegisterNamedMob(158531, {
     name = "Corrupted Neferset Guard",
     subtitle = "Tol'vir · Neferset tribe, Black Empire",
@@ -2885,7 +2834,6 @@ NS.RegisterNamedMob(158531, {
     summary = [=[
         Corrupted Neferset Guards are tol'vir located in Uldum. They appear after killing Voidwarped Nefersets.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -2958,7 +2906,7 @@ NS.RegisterNamedMob(162245, {
 -- === END: 162245 ===
 
 -- === ENTRY: 162254 ===
--- generated: 4181963ce5d1
+-- generated: b33bfed2e06c
 NS.RegisterNamedMob(162254, {
     name = "Corrupted Observer",
     subtitle = "Eye stalk · Black Empire",
@@ -2975,7 +2923,6 @@ NS.RegisterNamedMob(162254, {
     summary = [=[
         Corrupted Observers are eye stalks located in the Vale of Eternal Blossoms and Uldum. They appear after killing Foul Observers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -3013,7 +2960,7 @@ NS.RegisterNamedMob(162254, {
 -- === END: 162254 ===
 
 -- === ENTRY: 158632 ===
--- generated: 5afe5dc5302e
+-- generated: 9ef3c0ef6d7f
 NS.RegisterNamedMob(158632, {
     name = "Corrupted Fleshbeast",
     subtitle = "Fleshbeast · Black Empire",
@@ -3030,7 +2977,6 @@ NS.RegisterNamedMob(158632, {
     summary = [=[
         Corrupted Fleshbeasts are fleshbeasts located in Uldum and the Vale of Eternal Blossoms. They appear after killing Burbling Fleshbeast.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314863,
@@ -3069,7 +3015,7 @@ NS.RegisterNamedMob(158632, {
 -- === END: 158632 ===
 
 -- === ENTRY: 162290 ===
--- generated: 464bf3f7be12
+-- generated: 85ba29ef5eb1
 NS.RegisterNamedMob(162290, {
     name = "Corrupted Bloodseeker",
     subtitle = "Shark · Black Empire",
@@ -3084,7 +3030,6 @@ NS.RegisterNamedMob(162290, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Bloodseekers are sharks located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216263,
@@ -3111,7 +3056,7 @@ NS.RegisterNamedMob(162290, {
 -- === END: 162290 ===
 
 -- === ENTRY: 163112 ===
--- generated: 391c8bcff9a9
+-- generated: 76e828abc170
 NS.RegisterNamedMob(163112, {
     name = "Corrupt Egg Tender",
     subtitle = "Aqir caster · Black Empire",
@@ -3128,7 +3073,6 @@ NS.RegisterNamedMob(163112, {
     summary = [=[
         Corrupt Egg Tenders are aqir casters located in northwestern Uldum. They can usually be found in the Chamber of the Moon or at the Temple of Uldum where they are channeling Void power into egg clusters.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316222,
@@ -3164,7 +3108,7 @@ NS.RegisterNamedMob(163112, {
 -- === END: 163112 ===
 
 -- === ENTRY: 162251 ===
--- generated: e47da600b4d1
+-- generated: 4f585305ce12
 NS.RegisterNamedMob(162251, {
     name = "Corrupted Summoner",
     subtitle = "Black Empire",
@@ -3179,7 +3123,6 @@ NS.RegisterNamedMob(162251, {
     summary = [=[
         Corrupted Summoners are night elves and tauren located in Uldum. They appear after killing Black Empire Summoners.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312680,
@@ -3218,7 +3161,7 @@ NS.RegisterNamedMob(162251, {
 -- === END: 162251 ===
 
 -- === ENTRY: 162253 ===
--- generated: d67d88cd2011
+-- generated: a990c1b3bd24
 NS.RegisterNamedMob(162253, {
     name = "Corrupted Thaumaturge",
     subtitle = "Black Empire",
@@ -3233,7 +3176,6 @@ NS.RegisterNamedMob(162253, {
     summary = [=[
         Corrupted Thaumaturges are night elves and tauren located in Uldum and the Vale of Eternal Blossoms. They appear after killing Black Empire Thaumaturges.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312680,
@@ -3289,7 +3231,7 @@ NS.RegisterNamedMob(162253, {
 -- === END: 162253 ===
 
 -- === ENTRY: 158706 ===
--- generated: 7918675f936c
+-- generated: dc83e52bbeb9
 NS.RegisterNamedMob(158706, {
     name = "Corrupted Putrefaction",
     subtitle = "Ooze · Black Empire",
@@ -3306,7 +3248,6 @@ NS.RegisterNamedMob(158706, {
     summary = [=[
         Corrupted Putrefactions are oozes located in Uldum and the Vale of Eternal Blossoms. They appear after killing Oozing Putrefactions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277245,
@@ -3339,7 +3280,7 @@ NS.RegisterNamedMob(158706, {
 -- === END: 158706 ===
 
 -- === ENTRY: 162150 ===
--- generated: d05798fec526
+-- generated: ddbf8225845a
 NS.RegisterNamedMob(162150, {
     name = "Corpse Swarmers",
     subtitle = "Aqir drone · Black Empire",
@@ -3354,7 +3295,6 @@ NS.RegisterNamedMob(162150, {
         { "Status", "Killable" },
     },
     summary = [=[Corpse Swarmers are aqir drones summoned by the Corpse Eater in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316026,
@@ -3377,7 +3317,7 @@ NS.RegisterNamedMob(162150, {
 -- === END: 162150 ===
 
 -- === ENTRY: 162243 ===
--- generated: 4a99d05196da
+-- generated: f3b8a9717819
 NS.RegisterNamedMob(162243, {
     name = "Corrupted Mind Eater",
     subtitle = "N'raqi · Black Empire",
@@ -3392,7 +3332,6 @@ NS.RegisterNamedMob(162243, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Mind Eaters are n'raqi located in the Vale of Eternal Blossoms and Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312680,
@@ -3436,7 +3375,7 @@ NS.RegisterNamedMob(162243, {
 -- === END: 162243 ===
 
 -- === ENTRY: 162244 ===
--- generated: 22c2ea214c51
+-- generated: dc149009a5a2
 NS.RegisterNamedMob(162244, {
     name = "Corrupted Doomsayer",
     subtitle = "K'thir · Black Empire",
@@ -3453,7 +3392,6 @@ NS.RegisterNamedMob(162244, {
     summary = [=[
         Corrupted Doomsayers are k'thir located in the Vale of Eternal Blossoms and Uldum. They appear after killing K'thir Doomsayers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314033,
@@ -3498,7 +3436,7 @@ NS.RegisterNamedMob(162244, {
 -- === END: 162244 ===
 
 -- === ENTRY: 162247 ===
--- generated: bbce1d853152
+-- generated: 22461907ca05
 NS.RegisterNamedMob(162247, {
     name = "Corrupted Jailer",
     subtitle = "N'raqi · Black Empire",
@@ -3513,7 +3451,6 @@ NS.RegisterNamedMob(162247, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Jailers are n'raqi located in Uldum. They appear after killing Faceless Jailers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -3554,7 +3491,7 @@ NS.RegisterNamedMob(162247, {
 -- === END: 162247 ===
 
 -- === ENTRY: 156709 ===
--- generated: 77ded6ab3cb0
+-- generated: 17b94bb5ebef
 NS.RegisterNamedMob(156709, {
     name = "Corrupted Despoiler",
     subtitle = "N'raqi · Black Empire",
@@ -3571,7 +3508,6 @@ NS.RegisterNamedMob(156709, {
     summary = [=[
         Corrupted Despoilers are n'raqi located in the Vale of Eternal Blossoms and Uldum. They appear after killing Faceless Despoilers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 277250,
@@ -3606,7 +3542,7 @@ NS.RegisterNamedMob(156709, {
 -- === END: 156709 ===
 
 -- === ENTRY: 162252 ===
--- generated: 17d6f7131ed3
+-- generated: 7b4a5567b21c
 NS.RegisterNamedMob(162252, {
     name = "Corrupted Beheader",
     subtitle = "Black Empire",
@@ -3621,7 +3557,6 @@ NS.RegisterNamedMob(162252, {
     summary = [=[
         Corrupted Beheaders are Kul Tiran humans and tauren located in the Vale of Eternal Blossoms and Uldum. They appear after killing Black Empire Beheaders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276109,
@@ -3661,7 +3596,7 @@ NS.RegisterNamedMob(162252, {
 -- === END: 162252 ===
 
 -- === ENTRY: 162250 ===
--- generated: f14adbec2a38
+-- generated: fb3d933bfcff
 NS.RegisterNamedMob(162250, {
     name = "Corrupted Assassin",
     subtitle = "Black Empire",
@@ -3676,7 +3611,6 @@ NS.RegisterNamedMob(162250, {
     summary = [=[
         Corrupted Assassins are gnomes and goblins located in Uldum. They appear after killing Black Empire Assassins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -3785,7 +3719,7 @@ NS.RegisterNamedMob(47014, {
 -- === END: 47014 ===
 
 -- === ENTRY: 161125 ===
--- generated: 07dd6f0b1c38
+-- generated: 576e6c00c29b
 NS.RegisterNamedMob(161125, {
     name = "Cursed Falcon (Uldum)",
     subtitle = "Falcon",
@@ -3799,7 +3733,6 @@ NS.RegisterNamedMob(161125, {
         { "Status", "Killable" },
     },
     summary = [=[Cursed Falcons are falcons located in Uldum. They are summoned by Falconer Amenophis.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 256499,
@@ -3818,7 +3751,7 @@ NS.RegisterNamedMob(161125, {
 -- === END: 161125 ===
 
 -- === ENTRY: 158684 ===
--- generated: a234d802eea8
+-- generated: 40aff0e7b351
 NS.RegisterNamedMob(158684, {
     name = "Deranged Fleshbeast",
     subtitle = "Fleshbeast · Black Empire",
@@ -3834,7 +3767,6 @@ NS.RegisterNamedMob(158684, {
         { "Status", "Killable" },
     },
     summary = [=[Deranged Fleshbeasts are fleshbeasts located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313929,
@@ -3909,7 +3841,7 @@ NS.RegisterNamedMob(46617, {
 -- === END: 46617 ===
 
 -- === ENTRY: 47749 ===
--- generated: 6c95a08bce2e
+-- generated: c47ade34127b
 NS.RegisterNamedMob(47749, {
     name = "Dreadstalker (scorpid)",
     subtitle = "Scorpid",
@@ -3923,7 +3855,6 @@ NS.RegisterNamedMob(47749, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadstalker is a scorpid found in Neferset City in Uldum. He is the Scorpion-Lord Namkhare's pet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88876,
@@ -3937,7 +3868,7 @@ NS.RegisterNamedMob(47749, {
 -- === END: 47749 ===
 
 -- === ENTRY: 157121 ===
--- generated: 845d2e526903
+-- generated: 387ea8c17140
 NS.RegisterNamedMob(157121, {
     name = "Ekashim",
     subtitle = "Lion · Amathet",
@@ -3952,7 +3883,6 @@ NS.RegisterNamedMob(157121, {
         { "Status", "Killable" },
     },
     summary = [=[Ekashim is a lion located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308938,
@@ -3973,7 +3903,7 @@ NS.RegisterNamedMob(157121, {
 -- === END: 157121 ===
 
 -- === ENTRY: 162171 ===
--- generated: b89a96163de7
+-- generated: 93cce8c6906e
 NS.RegisterNamedMob(162171, {
     name = "Captain Dunewalker",
     subtitle = "Plague eruptor",
@@ -3987,7 +3917,6 @@ NS.RegisterNamedMob(162171, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Dunewalker is a plague eruptor located in the Chamber of the Sun in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69021,
@@ -4029,7 +3958,7 @@ NS.RegisterNamedMob(162171, {
 -- === END: 162171 ===
 
 -- === ENTRY: 158048 ===
--- generated: ac106eda0290
+-- generated: 8a3899453a65
 NS.RegisterNamedMob(158048, {
     name = "Disfigured Fleshbeast",
     subtitle = "Fleshbeast · Black Empire",
@@ -4044,7 +3973,6 @@ NS.RegisterNamedMob(158048, {
         { "Status", "Killable" },
     },
     summary = [=[Disfigured Fleshbeasts are fleshbeasts located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313929,
@@ -4140,7 +4068,7 @@ NS.RegisterNamedMob(46590, {
 -- === END: 46590 ===
 
 -- === ENTRY: 157600 ===
--- generated: a8e71471004f
+-- generated: 66f7f1dbcf87
 NS.RegisterNamedMob(157600, {
     name = "Emaciated Fleshbeast",
     subtitle = "Fleshbeast",
@@ -4154,7 +4082,6 @@ NS.RegisterNamedMob(157600, {
         { "Status", "Killable" },
     },
     summary = [=[Emaciated Fleshbeasts are fleshbeasts located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313971,
@@ -4179,7 +4106,7 @@ NS.RegisterNamedMob(157600, {
 -- === END: 157600 ===
 
 -- === ENTRY: 50064 ===
--- generated: f8ea36a7740a
+-- generated: 4df9b264a2b1
 NS.RegisterNamedMob(50064, {
     name = "Cyrus the Black",
     subtitle = "Tol'vir · Neferset tribe",
@@ -4194,7 +4121,6 @@ NS.RegisterNamedMob(50064, {
         { "Status", "Killable" },
     },
     summary = [=[Cyrus the Black is a Neferset tol'vir found around the river in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93589,
@@ -4224,7 +4150,7 @@ NS.RegisterNamedMob(50064, {
 -- === END: 50064 ===
 
 -- === ENTRY: 162248 ===
--- generated: d5fb9b4928ad
+-- generated: 69a399d28b6a
 NS.RegisterNamedMob(162248, {
     name = "Corrupted Watcher",
     subtitle = "Anubisath · Black Empire",
@@ -4239,7 +4165,6 @@ NS.RegisterNamedMob(162248, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Watchers are anubisaths located in Uldum. They appear after killing Voidwarped Watchers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -4274,7 +4199,7 @@ NS.RegisterNamedMob(162248, {
 -- === END: 162248 ===
 
 -- === ENTRY: 47385 ===
--- generated: 454e24d8c4e7
+-- generated: 71e36113ef39
 NS.RegisterNamedMob(47385, {
     name = "Decrepit Watcher",
     subtitle = "Uldum watcher",
@@ -4291,7 +4216,6 @@ NS.RegisterNamedMob(47385, {
     summary = [=[
         Decrepit Watchers are Uldum watchers located at Schnottz's Landing in Uldum. Others are half-buried and being dug out of the sand by Schnottz's Landing Laborers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87753,
@@ -4316,7 +4240,7 @@ NS.RegisterNamedMob(47385, {
 -- === END: 47385 ===
 
 -- === ENTRY: 51613 ===
--- generated: 81120b16f3cc
+-- generated: e0701614abbd
 NS.RegisterNamedMob(51613, {
     name = "Crown Technician (Uldum)",
     subtitle = "Forsaken · Crown Chemical Company",
@@ -4333,7 +4257,6 @@ NS.RegisterNamedMob(51613, {
     summary = [=[
         Crown Technicians are undead of the Crown Chemical Company found at the Gate of Unending Cycles in Uldum, guarding the Chemical Wagons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11978,
@@ -4383,7 +4306,7 @@ NS.RegisterNamedMob(46568, {
 -- === END: 46568 ===
 
 -- === ENTRY: 158633 ===
--- generated: 062b7706ae44
+-- generated: 1f68cdff043f
 NS.RegisterNamedMob(158633, {
     name = "Gaze of N'Zoth",
     subtitle = "Eye stalk · Black Empire",
@@ -4400,7 +4323,6 @@ NS.RegisterNamedMob(158633, {
     summary = [=[
         The Gaze of N'Zoth is an eye stalk located at the Akhenet Fields in Uldum when Assault: The Black Empire (Uldum) is active. Killing Foul Observers can also force spawn the Gaze.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -4438,7 +4360,7 @@ NS.RegisterNamedMob(158633, {
 -- === END: 158633 ===
 
 -- === ENTRY: 156568 ===
--- generated: 1bcb534141a3
+-- generated: dd72bc4e046c
 NS.RegisterNamedMob(156568, {
     name = "Faceless Despoiler",
     subtitle = "N'raqi · Black Empire",
@@ -4454,7 +4376,6 @@ NS.RegisterNamedMob(156568, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Despoilers are n'raqi located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276268,
@@ -4483,7 +4404,7 @@ NS.RegisterNamedMob(156568, {
 -- === END: 156568 ===
 
 -- === ENTRY: 160538 ===
--- generated: 0a93fbde428f
+-- generated: ab9eb7ae5e58
 NS.RegisterNamedMob(160538, {
     name = "Faceless Jailer",
     subtitle = "N'raqi · Black Empire",
@@ -4498,7 +4419,6 @@ NS.RegisterNamedMob(160538, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Jailers are n'raqi located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -4610,7 +4530,7 @@ NS.RegisterNamedMob(48490, {
 -- === END: 48490 ===
 
 -- === ENTRY: 47227 ===
--- generated: 75a16b91b633
+-- generated: 106b9c60a965
 NS.RegisterNamedMob(47227, {
     name = "Eternal Protector",
     subtitle = "Wraith",
@@ -4624,7 +4544,6 @@ NS.RegisterNamedMob(47227, {
         { "Status", "Killable" },
     },
     summary = [=[Eternal Protectors are wraiths located in the Ruins of Ammon in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Agony",
@@ -4641,7 +4560,7 @@ NS.RegisterNamedMob(47227, {
 -- === END: 47227 ===
 
 -- === ENTRY: 46278 ===
--- generated: fa51e588ebd8
+-- generated: ec8118381e3c
 NS.RegisterNamedMob(46278, {
     name = "Gorebite",
     subtitle = "Crocolisk",
@@ -4655,7 +4574,6 @@ NS.RegisterNamedMob(46278, {
         { "Status", "Killable" },
     },
     summary = [=[Gorebite is a crocolisk summoned during The Pit of Scales (quest) in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50433,
@@ -4674,7 +4592,7 @@ NS.RegisterNamedMob(46278, {
 -- === END: 46278 ===
 
 -- === ENTRY: 160550 ===
--- generated: 11b302555633
+-- generated: 3946f42bc5df
 NS.RegisterNamedMob(160550, {
     name = "Faceless Dominator",
     subtitle = "N'raqi · Black Empire",
@@ -4689,7 +4607,6 @@ NS.RegisterNamedMob(160550, {
         { "Status", "Killable" },
     },
     summary = [=[Faceless Dominators are n'raqi located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314107,
@@ -4718,7 +4635,7 @@ NS.RegisterNamedMob(160550, {
 -- === END: 160550 ===
 
 -- === ENTRY: 163259 ===
--- generated: aea7481d4ed6
+-- generated: e7cc705df38e
 NS.RegisterNamedMob(163259, {
     name = "Goliath Hatchling",
     subtitle = "Aqir goliath",
@@ -4732,7 +4649,6 @@ NS.RegisterNamedMob(163259, {
         { "Status", "Killable" },
     },
     summary = [=[Goliath Hatchlings are aqir goliaths that spawn from Goliath Eggs in the Ruins of Ammon in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aqiri Mind Toxin",
@@ -4761,7 +4677,7 @@ NS.RegisterNamedMob(163259, {
 -- === END: 163259 ===
 
 -- === ENTRY: 151609 ===
--- generated: bad9074a33e2
+-- generated: 77fd9f152031
 NS.RegisterNamedMob(151609, {
     name = "Sun Prophet Epaphos",
     subtitle = "Tol'vir · Amathet",
@@ -4778,7 +4694,6 @@ NS.RegisterNamedMob(151609, {
     summary = [=[
         Sun Prophet Epaphos is a tol'vir located south of Surveyors' Outpost in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309398,
@@ -4835,7 +4750,7 @@ NS.RegisterNamedMob(151609, {
 -- === END: 151609 ===
 
 -- === ENTRY: 47220 ===
--- generated: dd61129c37aa
+-- generated: 615e55380ec4
 NS.RegisterNamedMob(47220, {
     name = "Furious Specter",
     subtitle = "Wraith",
@@ -4849,7 +4764,6 @@ NS.RegisterNamedMob(47220, {
         { "Status", "Killable" },
     },
     summary = [=[Furious Specters are wraiths located in the Ruins of Ammon in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69633,
@@ -4874,7 +4788,7 @@ NS.RegisterNamedMob(47220, {
 -- === END: 47220 ===
 
 -- === ENTRY: executor_of_nzoth ===
--- generated: cc58b7708b03
+-- generated: be8e6fbcff3f
 NS.RegisterNamedMob("executor_of_nzoth", {
     name = "Executor of N'Zoth",
     subtitle = "Human · Black Empire",
@@ -4889,7 +4803,6 @@ NS.RegisterNamedMob("executor_of_nzoth", {
         { "Status", "Killable" },
     },
     summary = [=[The Executor of N'Zoth is a human located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309659,
@@ -4965,7 +4878,7 @@ NS.RegisterNamedMob(45586, {
 -- === END: 45586 ===
 
 -- === ENTRY: 51712 ===
--- generated: b0cd8c2f44c6
+-- generated: 7e6d3f11396c
 NS.RegisterNamedMob(51712, {
     name = "Ferndweller Wasp",
     subtitle = "Wasp",
@@ -4980,7 +4893,6 @@ NS.RegisterNamedMob(51712, {
         { "Status", "Killable" },
     },
     summary = [=[Ferndweller Wasps are wasps found along the Vir'naal River in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34392,
@@ -4996,7 +4908,7 @@ NS.RegisterNamedMob(51712, {
 -- === END: 51712 ===
 
 -- === ENTRY: 156890 ===
--- generated: 5d19ecfa125e
+-- generated: 346b9bd7d4b3
 NS.RegisterNamedMob(156890, {
     name = "Foul Observer",
     subtitle = "Eye stalk · Black Empire",
@@ -5011,7 +4923,6 @@ NS.RegisterNamedMob(156890, {
         { "Status", "Killable" },
     },
     summary = [=[Foul Observers are eye stalks located in the Akhenet Fields in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -5047,7 +4958,7 @@ NS.RegisterNamedMob(156890, {
 -- === END: 156890 ===
 
 -- === ENTRY: 53516 ===
--- generated: 1ea52d92530c
+-- generated: bff2384ed5a2
 NS.RegisterNamedMob(53516, {
     name = "Essence of Doubt",
     subtitle = "Air revenant",
@@ -5063,7 +4974,6 @@ NS.RegisterNamedMob(53516, {
     summary = [=[
         Essences of Doubt are air revenants that can be found at the Cloudtop Terrace in Uldum. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81574,
@@ -5148,7 +5058,7 @@ NS.RegisterNamedMob(163258, {
 -- === END: 163258 ===
 
 -- === ENTRY: 45949 ===
--- generated: 62f2f0b5f1b3
+-- generated: 912e867320cf
 NS.RegisterNamedMob(45949, {
     name = "Indentured Protector",
     subtitle = "Human",
@@ -5164,7 +5074,6 @@ NS.RegisterNamedMob(45949, {
     summary = [=[
         Indentured Protectors are human ghosts located in the Chamber of the Stars in Uldum. They are the spirits of would-be grave robbers (presumably, the Tormented Tomb-Robbers are their physical bodies) who have been cursed to guard the chamber as punishment. They appear after completion of Lessons From the Past. When the player loots motes of Suspended Starlight during By the Light of the Stars, any protectors nearby will become hostile and attack.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86085,
@@ -5190,7 +5099,7 @@ NS.RegisterNamedMob(45949, {
 -- === END: 45949 ===
 
 -- === ENTRY: 151813 ===
--- generated: dcb63d89ab01
+-- generated: 36fa91f6c02a
 NS.RegisterNamedMob(151813, {
     name = "Ivory Watcher",
     subtitle = "Uldum watcher · Amathet",
@@ -5206,7 +5115,6 @@ NS.RegisterNamedMob(151813, {
         { "Status", "Killable" },
     },
     summary = [=[Ivory Watchers are Uldum watchers located in Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308969,
@@ -5297,7 +5205,7 @@ NS.RegisterNamedMob(46281, {
 -- === END: 46281 ===
 
 -- === ENTRY: 160631 ===
--- generated: 29da689178ae
+-- generated: 266216cdbb26
 NS.RegisterNamedMob(160631, {
     name = "Hungering Miasma",
     subtitle = "Ooze · Black Empire",
@@ -5315,7 +5223,6 @@ NS.RegisterNamedMob(160631, {
     summary = [=[
         Hungering Miasma is an oozeling located at the Tahret Grounds in Uldum. In order to awaken the creature, you need to kite the nearby Maddening Bile and Oozing Putrefaction into it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314769,
@@ -5358,7 +5265,7 @@ NS.RegisterNamedMob(160631, {
 -- === END: 160631 ===
 
 -- === ENTRY: 47755 ===
--- generated: 26b60b285453
+-- generated: e2d369375f94
 NS.RegisterNamedMob(47755, {
     name = "Warlord Ihsenn",
     subtitle = "Human · Wastewander Bandits",
@@ -5375,7 +5282,6 @@ NS.RegisterNamedMob(47755, {
     summary = [=[
         Warlord Ihsenn is a human located at the Ruins of Ahmtul in Uldum. He is the ring leader of the Wastewander Bandits in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6434,
@@ -5397,7 +5303,7 @@ NS.RegisterNamedMob(47755, {
 -- === END: 47755 ===
 
 -- === ENTRY: 47567 ===
--- generated: a92019b4decf
+-- generated: 9ef85cc446dd
 NS.RegisterNamedMob(47567, {
     name = "Kavem the Callous",
     subtitle = "Tol'vir · Neferset tribe",
@@ -5412,7 +5318,6 @@ NS.RegisterNamedMob(47567, {
         { "Status", "Killable" },
     },
     summary = [=[Kavem the Callous is a tol'vir located in the Lost City of Tol'vir in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32064,
@@ -5461,7 +5366,7 @@ NS.RegisterNamedMob(47567, {
 -- === END: 47567 ===
 
 -- === ENTRY: 155531 ===
--- generated: 7220a6605b2b
+-- generated: d59aa11063a1
 NS.RegisterNamedMob(155531, {
     name = "Infested Wastewander Captain",
     subtitle = "Plague eruptor",
@@ -5475,7 +5380,6 @@ NS.RegisterNamedMob(155531, {
         { "Status", "Killable" },
     },
     summary = [=[Infested Wastewander Captain is a plague eruptor located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316278,
@@ -5518,7 +5422,7 @@ NS.RegisterNamedMob(155531, {
 -- === END: 155531 ===
 
 -- === ENTRY: 152197 ===
--- generated: 083da48ade0e
+-- generated: e86eaf59315c
 NS.RegisterNamedMob(152197, {
     name = "Kames, Blade of the Dawn",
     subtitle = "Tol'vir · Amathet",
@@ -5535,7 +5439,6 @@ NS.RegisterNamedMob(152197, {
     summary = [=[
         Kames, Blade of the Dawn is a tol'vir located at Khartut's Tomb in Uldum during the Assault in Uldum. Here, at the Lightblade Training Grounds, he oversees the Lightblade Instructors as they train the Amathet Unproven.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313085,
@@ -5587,7 +5490,7 @@ NS.RegisterNamedMob(152197, {
 -- === END: 152197 ===
 
 -- === ENTRY: 151995 ===
--- generated: bd31ac99bd29
+-- generated: 0887e3362784
 NS.RegisterNamedMob(151995, {
     name = "Hik-ten the Taskmaster",
     subtitle = "Tol'vir · Amathet",
@@ -5604,7 +5507,6 @@ NS.RegisterNamedMob(151995, {
     summary = [=[
         Hik-ten the Taskmaster is a tol'vir patrolling through Keset Pass in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312978,
@@ -5648,7 +5550,7 @@ NS.RegisterNamedMob(151995, {
 -- === END: 151995 ===
 
 -- === ENTRY: 152431 ===
--- generated: e250f1a5d0ad
+-- generated: 9e2340659879
 NS.RegisterNamedMob(152431, {
     name = "Kaneb-ti",
     subtitle = "Beetle",
@@ -5662,7 +5564,6 @@ NS.RegisterNamedMob(152431, {
         { "Status", "Killable" },
     },
     summary = [=[Kaneb-ti is a beetle summonable by placing Jeweled Scarab Figurine at the Scarab Shrine in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 275192,
@@ -5704,7 +5605,7 @@ NS.RegisterNamedMob(152431, {
 -- === END: 152431 ===
 
 -- === ENTRY: 47978 ===
--- generated: 8a647fc46fbc
+-- generated: e9ded1d07599
 NS.RegisterNamedMob(47978, {
     name = "Captain Kronkh",
     subtitle = "Human · Schnottz's crew",
@@ -5721,7 +5622,6 @@ NS.RegisterNamedMob(47978, {
     summary = [=[
         Captain Kronkh is a human captain located aboard one of the ships at the Schnottz's Landing in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 80983,
@@ -5763,7 +5663,7 @@ NS.RegisterNamedMob(48548, {
 -- === END: 48548 ===
 
 -- === ENTRY: 156572 ===
--- generated: b6f974f87dd1
+-- generated: 44245c8231ab
 NS.RegisterNamedMob(156572, {
     name = "K'thir Doomsayer",
     subtitle = "K'thir · Black Empire",
@@ -5778,7 +5678,6 @@ NS.RegisterNamedMob(156572, {
         { "Status", "Killable" },
     },
     summary = [=[K'thir Doomsayers are k'thir located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314033,
@@ -5838,7 +5737,7 @@ NS.RegisterNamedMob(160303, {
 -- === END: 160303 ===
 
 -- === ENTRY: 157134 ===
--- generated: f6c83833584b
+-- generated: 9f542eaf8f3d
 NS.RegisterNamedMob(157134, {
     name = "Ishak of the Four Winds",
     subtitle = "Elemental dragon",
@@ -5854,7 +5753,6 @@ NS.RegisterNamedMob(157134, {
     summary = [=[
         Ishak of the Four Winds is an elemental dragon located in Uldum. He flies around one of the lower spires near the entrance to the Vortex Pinnacle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 288057,
@@ -5890,7 +5788,7 @@ NS.RegisterNamedMob(157134, {
 -- === END: 157134 ===
 
 -- === ENTRY: 156655 ===
--- generated: 076e7f637431
+-- generated: 7c2429ee3a4b
 NS.RegisterNamedMob(156655, {
     name = "Korzaran the Slaughterer",
     subtitle = "Void revenant · Black Empire",
@@ -5905,7 +5803,6 @@ NS.RegisterNamedMob(156655, {
         { "Status", "Killable" },
     },
     summary = [=[Korzaran the Slaughterer is a void revenant located at Vir'naal River Delta in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 302594,
@@ -5985,7 +5882,7 @@ NS.RegisterNamedMob(156458, {
 -- === END: 156458 ===
 
 -- === ENTRY: 158970 ===
--- generated: a74174017de9
+-- generated: 84cd4f41f58d
 NS.RegisterNamedMob(158970, {
     name = "K'thir Thoughtstealer",
     subtitle = "K'thir · Black Empire",
@@ -6001,7 +5898,6 @@ NS.RegisterNamedMob(158970, {
         { "Status", "Killable" },
     },
     summary = [=[K'thir Thoughtstealers are k'thir located in Uldum and the Vale of Eternal Blossoms.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314113,
@@ -6049,7 +5945,7 @@ NS.RegisterNamedMob(158970, {
 -- === END: 158970 ===
 
 -- === ENTRY: 51713 ===
--- generated: 27ececd6fe77
+-- generated: 70c2bf12a8c6
 NS.RegisterNamedMob(51713, {
     name = "Longstrider Gazelle",
     subtitle = "Gazelle",
@@ -6064,7 +5960,6 @@ NS.RegisterNamedMob(51713, {
         { "Status", "Killable" },
     },
     summary = [=[Longstrider Gazelles are gazelles located near the Vir'naal River in central Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32019,
@@ -6082,7 +5977,7 @@ NS.RegisterNamedMob(51713, {
 -- === END: 51713 ===
 
 -- === ENTRY: 156567 ===
--- generated: bb5a4330e7ce
+-- generated: 25b86a8cb575
 NS.RegisterNamedMob(156567, {
     name = "Mind Eater",
     subtitle = "N'raqi · Black Empire",
@@ -6098,7 +5993,6 @@ NS.RegisterNamedMob(156567, {
         { "Status", "Killable" },
     },
     summary = [=[Mind Eaters are n'raqi located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312680,
@@ -6139,7 +6033,7 @@ NS.RegisterNamedMob(156567, {
 -- === END: 156567 ===
 
 -- === ENTRY: 48428 ===
--- generated: 31a11633c85d
+-- generated: eca5fc50e6bb
 NS.RegisterNamedMob(48428, {
     name = "Myzerian",
     subtitle = "Black dragon · Black dragonflight, Schnottz's crew",
@@ -6159,7 +6053,6 @@ NS.RegisterNamedMob(48428, {
 
         During Shroud of the Makers (quest), Myzerian is caught up in the explosion that kills most of the elite Schnottz troopers guarding the obelisk. While still flying, he obviously took some damage as he is both on fire and repeatedly dropping out of the sky. It is only in this weakened state that he can be killed, as it is impossible to kill him both in his visage and when he is at full health thanks to a full-heal self-buff that ticks every five seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 90075,
@@ -6236,7 +6129,7 @@ NS.RegisterNamedMob(48529, {
 -- === END: 48529 ===
 
 -- === ENTRY: 100556 ===
--- generated: c4ddc392d4f4
+-- generated: c4cd1dfdacd5
 NS.RegisterNamedMob(100556, {
     name = "Nader",
     subtitle = "Lightning revenant",
@@ -6252,7 +6145,6 @@ NS.RegisterNamedMob(100556, {
     summary = [=[
         Nader is a lightning revenant located at the Ruins of Ahmtul in Uldum. He attacked King Phaoris' people, who then sent a monk adventurer to defeat him.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198017,
@@ -6321,7 +6213,7 @@ NS.RegisterNamedMob(49832, {
 -- === END: 49832 ===
 
 -- === ENTRY: 152163 ===
--- generated: bfcf41b5133c
+-- generated: 5a0cd91e718d
 NS.RegisterNamedMob(152163, {
     name = "Menepthah the Warbringer",
     subtitle = "Tol'vir · Amathet",
@@ -6336,7 +6228,6 @@ NS.RegisterNamedMob(152163, {
         { "Status", "Killable" },
     },
     summary = [=[Menepthah the Warbringer is a tol'vir located in Vir'naal Oasis in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313085,
@@ -6379,7 +6270,7 @@ NS.RegisterNamedMob(152163, {
 -- === END: 152163 ===
 
 -- === ENTRY: 45202 ===
--- generated: 2db1d023f9fd
+-- generated: 39557f33794c
 NS.RegisterNamedMob(45202, {
     name = "Mangy Hyena",
     subtitle = "Hyena",
@@ -6396,7 +6287,6 @@ NS.RegisterNamedMob(45202, {
     summary = [=[
         The Mangy Hyenas are hyenas located around the Obelisk of the Stars in Uldum. Killing one gives players a quest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85415,
@@ -6414,7 +6304,7 @@ NS.RegisterNamedMob(45202, {
 -- === END: 45202 ===
 
 -- === ENTRY: 156637 ===
--- generated: d44c8b48f37d
+-- generated: cf7b6cadd0bc
 NS.RegisterNamedMob(156637, {
     name = "Lightblade Instructor",
     subtitle = "Tol'vir · Amathet",
@@ -6431,7 +6321,6 @@ NS.RegisterNamedMob(156637, {
     summary = [=[
         Lightblade Instructors are tol'vir located at Khartut's Tomb in Uldum during the Assault in Uldum. Here, at the Lightblade Training Grounds, they oversee the training of the Amathet Unproven.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313081,
@@ -6458,7 +6347,7 @@ NS.RegisterNamedMob(156637, {
 -- === END: 156637 ===
 
 -- === ENTRY: 154604 ===
--- generated: beae4913dd44
+-- generated: 0c770bd8ef43
 NS.RegisterNamedMob(154604, {
     name = "Lord Aj'qirai",
     subtitle = "Aqir goliath · Black Empire",
@@ -6473,7 +6362,6 @@ NS.RegisterNamedMob(154604, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Aj'qirai is an aqir goliath located in the Chamber of the Moon in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -6551,7 +6439,7 @@ NS.RegisterNamedMob(50491, {
 -- === END: 50491 ===
 
 -- === ENTRY: 47981 ===
--- generated: cab0c086b7aa
+-- generated: b3194e919b04
 NS.RegisterNamedMob(47981, {
     name = "Captain Margun",
     subtitle = "Human · Schnottz's crew",
@@ -6568,7 +6456,6 @@ NS.RegisterNamedMob(47981, {
     summary = [=[
         Captain Margun is a human captain located aboard one of the ships at the Schnottz's Landing in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6253,
@@ -6593,7 +6480,7 @@ NS.RegisterNamedMob(47981, {
 -- === END: 47981 ===
 
 -- === ENTRY: 159082 ===
--- generated: 93ed47312cd3
+-- generated: 3263c34cf91d
 NS.RegisterNamedMob(159082, {
     name = "N'Zoth Bonestripper",
     subtitle = "Grouper",
@@ -6607,7 +6494,6 @@ NS.RegisterNamedMob(159082, {
         { "Status", "Killable" },
     },
     summary = [=[N'Zoth Bonestrippers are groupers located in Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6016,
@@ -6632,7 +6518,7 @@ NS.RegisterNamedMob(159082, {
 -- === END: 159082 ===
 
 -- === ENTRY: 51676 ===
--- generated: 0f2be3452d0e
+-- generated: ef967f9ec0d3
 NS.RegisterNamedMob(51676, {
     name = "Marsh Serpent",
     subtitle = "Snake",
@@ -6647,7 +6533,6 @@ NS.RegisterNamedMob(51676, {
         { "Status", "Killable" },
     },
     summary = [=[Marsh Serpents are snakes located in Vir'naal River Delta in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -6683,7 +6568,7 @@ NS.RegisterNamedMob(51404, {
 -- === END: 51404 ===
 
 -- === ENTRY: 152040 ===
--- generated: d3c778ac7336
+-- generated: 6315947e8850
 NS.RegisterNamedMob(152040, {
     name = "Scoutmaster Moswen",
     subtitle = "Tol'vir · Amathet",
@@ -6700,7 +6585,6 @@ NS.RegisterNamedMob(152040, {
     summary = [=[
         Scoutmaster Moswen is a tol'vir found north of the Halls of Origination in Uldum during the assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308944,
@@ -6737,7 +6621,7 @@ NS.RegisterNamedMob(152040, {
 -- === END: 152040 ===
 
 -- === ENTRY: 157157 ===
--- generated: fb9dda12c5e8
+-- generated: b5c81b39a667
 NS.RegisterNamedMob(157157, {
     name = "Muminah the Incandescent",
     subtitle = "Tol'vir · Amathet",
@@ -6754,7 +6638,6 @@ NS.RegisterNamedMob(157157, {
     summary = [=[
         Muminah the Incandescent is a rare elite tol'vir of the Amathet tribe located at the Gate of Unending Cycles during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309398,
@@ -6830,7 +6713,7 @@ NS.RegisterNamedMob(50490, {
 -- === END: 50490 ===
 
 -- === ENTRY: 156455 ===
--- generated: 3074cc5f9d32
+-- generated: 83d464bafcc3
 NS.RegisterNamedMob(156455, {
     name = "Mind Worm",
     subtitle = "Larva",
@@ -6846,7 +6729,6 @@ NS.RegisterNamedMob(156455, {
     summary = [=[
         Mind Worms are larvae that spawn from Void Tears in Uldum and the Vale of Eternal Blossoms during Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314135,
@@ -6866,7 +6748,7 @@ NS.RegisterNamedMob(156455, {
 -- === END: 156455 ===
 
 -- === ENTRY: 48626 ===
--- generated: 1e749710e73e
+-- generated: 34067c40b1b5
 NS.RegisterNamedMob(48626, {
     name = "Neferset Raider",
     subtitle = "Tol'vir · Neferset tribe",
@@ -6881,7 +6763,6 @@ NS.RegisterNamedMob(48626, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Raiders are tol'vir located at the Tombs of the Precursors in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Hooked Net",
@@ -7000,7 +6881,7 @@ NS.RegisterNamedMob(48550, {
 -- === END: 48550 ===
 
 -- === ENTRY: 151878 ===
--- generated: ea589cdec39a
+-- generated: 40e5b94a5621
 NS.RegisterNamedMob(151878, {
     name = "Sun King Nahkotep",
     subtitle = "Tol'vir · Amathet tribe",
@@ -7017,7 +6898,6 @@ NS.RegisterNamedMob(151878, {
     summary = [=[
         Sun King Nahkotep is a tol'vir located at the Tomb of the Sun King in Uldum during the Assault in Uldum. He is the leader of the Amathet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 272274,
@@ -7060,7 +6940,7 @@ NS.RegisterNamedMob(151878, {
 -- === END: 151878 ===
 
 -- === ENTRY: 47722 ===
--- generated: 5d1dd3dd4626
+-- generated: 86b85519eace
 NS.RegisterNamedMob(47722, {
     name = "Neferset Armorer",
     subtitle = "Tol'vir · Neferset tribe",
@@ -7075,7 +6955,6 @@ NS.RegisterNamedMob(47722, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Armorers are tol'vir located in Neferset City in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86070,
@@ -7121,7 +7000,7 @@ NS.RegisterNamedMob(48263, {
 -- === END: 48263 ===
 
 -- === ENTRY: 47727 ===
--- generated: 03fc60d0ac66
+-- generated: d83d5636f2aa
 NS.RegisterNamedMob(47727, {
     name = "Neferset Blade Twister",
     subtitle = "Tol'vir · Neferset tribe",
@@ -7136,7 +7015,6 @@ NS.RegisterNamedMob(47727, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Blade Twisters are tol'vir located in Neferset City in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88844,
@@ -7154,7 +7032,7 @@ NS.RegisterNamedMob(47727, {
 -- === END: 47727 ===
 
 -- === ENTRY: 162181 ===
--- generated: ac40345c069b
+-- generated: df2e8188d5f3
 NS.RegisterNamedMob(162181, {
     name = "Hivemaster Nazzex",
     subtitle = "Aqir dominator",
@@ -7168,7 +7046,6 @@ NS.RegisterNamedMob(162181, {
         { "Status", "Killable" },
     },
     summary = [=[Hivemaster Nazzex is an aqir dominator located at the Temple of Uldum in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313957,
@@ -7238,7 +7115,7 @@ NS.RegisterNamedMob(48267, {
 -- === END: 48267 ===
 
 -- === ENTRY: 47742 ===
--- generated: d78cdb412b61
+-- generated: a3f71a03350a
 NS.RegisterNamedMob(47742, {
     name = "Scorpion-Lord Namkhare",
     subtitle = "Tol'vir · Neferset tribe",
@@ -7253,7 +7130,6 @@ NS.RegisterNamedMob(47742, {
         { "Status", "Killable" },
     },
     summary = [=[Scorpion-Lord Namkhare is a Neferset tol'vir located at Neferset City in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89424,
@@ -7281,7 +7157,7 @@ NS.RegisterNamedMob(47742, {
 -- === END: 47742 ===
 
 -- === ENTRY: 47760 ===
--- generated: 1ff9da1506b3
+-- generated: ddb50a6982e3
 NS.RegisterNamedMob(47760, {
     name = "Neferset Cursebringer",
     subtitle = "Tol'vir · Neferset tribe",
@@ -7296,7 +7172,6 @@ NS.RegisterNamedMob(47760, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Cursebringers are tol'vir located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Blood",
@@ -7339,7 +7214,7 @@ NS.RegisterNamedMob(45543, {
 -- === END: 45543 ===
 
 -- === ENTRY: 48627 ===
--- generated: a040b1a0fe8b
+-- generated: 16c0b0b2f324
 NS.RegisterNamedMob(48627, {
     name = "Neferset Looter",
     subtitle = "Tol'vir · Neferset tribe",
@@ -7354,7 +7229,6 @@ NS.RegisterNamedMob(48627, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Looters are tol'vir located at the Tombs of the Precursors in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6595,
@@ -7377,7 +7251,7 @@ NS.RegisterNamedMob(48627, {
 -- === END: 48627 ===
 
 -- === ENTRY: 152677 ===
--- generated: 044fe29c4e26
+-- generated: 83867f987979
 NS.RegisterNamedMob(152677, {
     name = "Nebet the Ascended",
     subtitle = "Tol'vir · Amathet",
@@ -7394,7 +7268,6 @@ NS.RegisterNamedMob(152677, {
     summary = [=[
         Nebet the Ascended is a tol'vir of the Amathet found at the Gate of Unending Cycles in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309059,
@@ -7527,7 +7400,7 @@ NS.RegisterNamedMob(46884, {
 -- === END: 46884 ===
 
 -- === ENTRY: 162196 ===
--- generated: f802e155d540
+-- generated: d143ca48c653
 NS.RegisterNamedMob(162196, {
     name = "Obsidian Annihilator",
     subtitle = "Obsidian destroyer · Black Empire",
@@ -7543,7 +7416,6 @@ NS.RegisterNamedMob(162196, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Annihilator is an obsidian destroyer located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315881,
@@ -7606,7 +7478,7 @@ NS.RegisterNamedMob(46315, {
 -- === END: 46315 ===
 
 -- === ENTRY: 158703 ===
--- generated: 9e8a98065fa1
+-- generated: d7d342f1c5fb
 NS.RegisterNamedMob(158703, {
     name = "Oozing Putrefaction",
     subtitle = "Ooze · Black Empire",
@@ -7622,7 +7494,6 @@ NS.RegisterNamedMob(158703, {
         { "Status", "Killable" },
     },
     summary = [=[Oozing Putrefactions are oozelings located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314117,
@@ -7675,7 +7546,7 @@ NS.RegisterNamedMob(162500, {
 -- === END: 162500 ===
 
 -- === ENTRY: 46646 ===
--- generated: a31a7f97e3f3
+-- generated: 1e9a10ca18f6
 NS.RegisterNamedMob(46646, {
     name = "Obsidian Colossus",
     subtitle = "Obsidian destroyer",
@@ -7689,7 +7560,6 @@ NS.RegisterNamedMob(46646, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Colossus is an obsidian destroyer located at the Ruins of Khintaset in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87988,
@@ -7717,7 +7587,7 @@ NS.RegisterNamedMob(46646, {
 -- === END: 46646 ===
 
 -- === ENTRY: 47741 ===
--- generated: 2e0e08c780c5
+-- generated: 94ce2ce3eb9e
 NS.RegisterNamedMob(47741, {
     name = "Neferset Venom Keeper",
     subtitle = "Tol'vir · Neferset tribe",
@@ -7732,7 +7602,6 @@ NS.RegisterNamedMob(47741, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Venom Keepers are tol'vir located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88867,
@@ -7783,7 +7652,7 @@ NS.RegisterNamedMob(49281, {
 -- === END: 49281 ===
 
 -- === ENTRY: 51675 ===
--- generated: 2e93b7646488
+-- generated: bf4d339742ed
 NS.RegisterNamedMob(51675, {
     name = "Oasis Crocolisk",
     subtitle = "Crocolisk",
@@ -7798,7 +7667,6 @@ NS.RegisterNamedMob(51675, {
         { "Status", "Killable" },
     },
     summary = [=[Oasis Crocolisks are crocolisks located in the Vir'naal River Delta in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -7857,7 +7725,7 @@ NS.RegisterNamedMob(47306, {
 -- === END: 47306 ===
 
 -- === ENTRY: 45205 ===
--- generated: 05cd7bb01e78
+-- generated: d5048ead15cd
 NS.RegisterNamedMob(45205, {
     name = "Sultan Oogah",
     subtitle = "Pygmy",
@@ -7873,7 +7741,6 @@ NS.RegisterNamedMob(45205, {
     summary = [=[
         Sultan Oogah is a pygmy leader of the local sand pygmies located in a camp in Uldum. He rides the hyena Skarf.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87341,
@@ -7900,7 +7767,7 @@ NS.RegisterNamedMob(45205, {
 -- === END: 45205 ===
 
 -- === ENTRY: 162160 ===
--- generated: 2a31817027f6
+-- generated: 074e15a1ae02
 NS.RegisterNamedMob(162160, {
     name = "Obsidian Destroyer (Uldum)",
     subtitle = "Obsidian destroyer · Black Empire",
@@ -7916,7 +7783,6 @@ NS.RegisterNamedMob(162160, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Destroyers are obsidian destroyers located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315892,
@@ -7932,7 +7798,7 @@ NS.RegisterNamedMob(162160, {
 -- === END: 162160 ===
 
 -- === ENTRY: 51759 ===
--- generated: c13078a1411d
+-- generated: dfaaade7a751
 NS.RegisterNamedMob(51759, {
     name = "Oathsworn Skinner",
     subtitle = "Tol'vir",
@@ -7947,7 +7813,6 @@ NS.RegisterNamedMob(51759, {
         { "Status", "Killable" },
     },
     summary = [=[Oathsworn Skinners are level 83-85 tol'vir found in Uldum and the Lost City of the Tol'vir.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 96098,
@@ -7966,7 +7831,7 @@ NS.RegisterNamedMob(51759, {
 -- === END: 51759 ===
 
 -- === ENTRY: 151897 ===
--- generated: 3ca634fe0730
+-- generated: 8d94f81e8fbc
 NS.RegisterNamedMob(151897, {
     name = "Sun Priestess Nubitt",
     subtitle = "Tol'vir · Amathet",
@@ -7983,7 +7848,6 @@ NS.RegisterNamedMob(151897, {
     summary = [=[
         Sun Priestess Nubitt is a tol'vir located at the Cursed Landing in Uldum during the assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312973,
@@ -8041,7 +7905,7 @@ NS.RegisterNamedMob(151897, {
 -- === END: 151897 ===
 
 -- === ENTRY: 47729 ===
--- generated: c124a05c0e83
+-- generated: 991787d3108e
 NS.RegisterNamedMob(47729, {
     name = "Neferset Savage",
     subtitle = "Tol'vir · Neferset tribe",
@@ -8056,7 +7920,6 @@ NS.RegisterNamedMob(47729, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Savages are tol'vir located in Neferset City in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mortal Strike",
@@ -8081,7 +7944,7 @@ NS.RegisterNamedMob(47729, {
 -- === END: 47729 ===
 
 -- === ENTRY: 47738 ===
--- generated: 638416718d3a
+-- generated: 2c1562ee4781
 NS.RegisterNamedMob(47738, {
     name = "Neferset Snake Charmer",
     subtitle = "Tol'vir · Neferset tribe",
@@ -8096,7 +7959,6 @@ NS.RegisterNamedMob(47738, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Snake Charmers are tol'vir located in Neferset City in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88863,
@@ -8119,7 +7981,7 @@ NS.RegisterNamedMob(47738, {
 -- === END: 47738 ===
 
 -- === ENTRY: 48625 ===
--- generated: 022f5750e51f
+-- generated: a7e15fc4f9b9
 NS.RegisterNamedMob(48625, {
     name = "Neferset Scryer",
     subtitle = "Tol'vir · Neferset tribe",
@@ -8134,7 +7996,6 @@ NS.RegisterNamedMob(48625, {
         { "Status", "Killable" },
     },
     summary = [=[Neferset Scryers are tol'vir located at the Tombs of the Precursors in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Impotence",
@@ -8185,7 +8046,7 @@ NS.RegisterNamedMob(46311, {
 -- === END: 46311 ===
 
 -- === ENTRY: 156457 ===
--- generated: 64847b1ac4c6
+-- generated: d96ec536093f
 NS.RegisterNamedMob(156457, {
     name = "Oozing Corruption",
     subtitle = "Ooze",
@@ -8201,7 +8062,6 @@ NS.RegisterNamedMob(156457, {
     summary = [=[
         Oozing Corruptions are oozes that spawn from Void Tears in Uldum and the Vale of Eternal Blossoms during Black Empire assaults.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314121,
@@ -8219,7 +8079,7 @@ NS.RegisterNamedMob(156457, {
 -- === END: 156457 ===
 
 -- === ENTRY: 158528 ===
--- generated: 404ab94655e7
+-- generated: 15525cbdfe0d
 NS.RegisterNamedMob(158528, {
     name = "High Guard Reshef",
     subtitle = "Tol'vir · Neferset tribe, Black Empire",
@@ -8234,7 +8094,6 @@ NS.RegisterNamedMob(158528, {
         { "Status", "Killable" },
     },
     summary = [=[High Guard Reshef is a tol'vir located in Neferset City in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 276268,
@@ -8271,7 +8130,7 @@ NS.RegisterNamedMob(158528, {
 -- === END: 158528 ===
 
 -- === ENTRY: 156078 ===
--- generated: ae68e795f5ef
+-- generated: b3363769ba07
 NS.RegisterNamedMob(156078, {
     name = "Magus Rehleth",
     subtitle = "Aqir caster · Black Empire",
@@ -8286,7 +8145,6 @@ NS.RegisterNamedMob(156078, {
         { "Status", "Killable" },
     },
     summary = [=[Magus Rehleth is an aqir caster present during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314796,
@@ -8326,7 +8184,7 @@ NS.RegisterNamedMob(156078, {
 -- === END: 156078 ===
 
 -- === ENTRY: 157120 ===
--- generated: d90ff46a07d7
+-- generated: ed8ac3858ed0
 NS.RegisterNamedMob(157120, {
     name = "Fangtaker Orsa",
     subtitle = "Tol'vir · Amathet",
@@ -8341,7 +8199,6 @@ NS.RegisterNamedMob(157120, {
         { "Status", "Killable" },
     },
     summary = [=[Fangtaker Orsa is a tol'vir located south of Surveyors' Outpost in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308944,
@@ -8382,7 +8239,7 @@ NS.RegisterNamedMob(157120, {
 -- === END: 157120 ===
 
 -- === ENTRY: 45321 ===
--- generated: d867838dcf62
+-- generated: 3f4273a940e6
 NS.RegisterNamedMob(45321, {
     name = "Riverbed Crocolisk",
     subtitle = "Crocolisk",
@@ -8396,7 +8253,6 @@ NS.RegisterNamedMob(45321, {
         { "Status", "Killable" },
     },
     summary = [=[Riverbed Crocolisks are crocolisks located along the Vir'naal River in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 48287,
@@ -8422,7 +8278,7 @@ NS.RegisterNamedMob(45321, {
 -- === END: 45321 ===
 
 -- === ENTRY: 47810 ===
--- generated: 97c156755d14
+-- generated: 472a0d0317b4
 NS.RegisterNamedMob(47810, {
     name = "Pyramid Watcher",
     subtitle = "Uldum watcher",
@@ -8436,7 +8292,6 @@ NS.RegisterNamedMob(47810, {
         { "Status", "Killable" },
     },
     summary = [=[Pyramid Watchers are Uldum watchers located in Neferset City in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87753,
@@ -8457,7 +8312,7 @@ NS.RegisterNamedMob(47810, {
 -- === END: 47810 ===
 
 -- === ENTRY: 157390 ===
--- generated: 372216dd46da
+-- generated: d0847b3a4d50
 NS.RegisterNamedMob(157390, {
     name = "R'oyolok the Reality Eater",
     subtitle = "N'raqi · Black Empire",
@@ -8472,7 +8327,6 @@ NS.RegisterNamedMob(157390, {
         { "Status", "Killable" },
     },
     summary = [=[R'oyolok the Reality Eater is a n'raqi located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314205,
@@ -8510,7 +8364,7 @@ NS.RegisterNamedMob(157390, {
 -- === END: 157390 ===
 
 -- === ENTRY: 157470 ===
--- generated: d0398938744e
+-- generated: f998d353e4a7
 NS.RegisterNamedMob(157470, {
     name = "R'aas the Anima Devourer",
     subtitle = "C'Thrax · Black Empire",
@@ -8525,7 +8379,6 @@ NS.RegisterNamedMob(157470, {
         { "Status", "Killable" },
     },
     summary = [=[R'aas the Anima Devourer is a C'Thrax located at Neferset City in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 250505,
@@ -8562,7 +8415,7 @@ NS.RegisterNamedMob(157470, {
 -- === END: 157470 ===
 
 -- === ENTRY: 158465 ===
--- generated: e32989cd8c29
+-- generated: 1cf2455a1416
 NS.RegisterNamedMob(158465, {
     name = "Poisonous Snake",
     subtitle = "Snake",
@@ -8576,7 +8429,6 @@ NS.RegisterNamedMob(158465, {
         { "Status", "Killable" },
     },
     summary = [=[Poisonous Snakes are snakes summoned by Fangtaker Orsa in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308949,
@@ -8613,7 +8465,7 @@ NS.RegisterNamedMob(156002, {
 -- === END: 156002 ===
 
 -- === ENTRY: 162142 ===
--- generated: 1ccc65efefad
+-- generated: 5adc310ef667
 NS.RegisterNamedMob(162142, {
     name = "Qho",
     subtitle = "Aqir scarab · Black Empire",
@@ -8630,7 +8482,6 @@ NS.RegisterNamedMob(162142, {
     summary = [=[
         Qho is an aqir scarab located between the Ruins of Ammon and the Obelisk of the Sun in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316047,
@@ -8667,7 +8518,7 @@ NS.RegisterNamedMob(162142, {
 -- === END: 162142 ===
 
 -- === ENTRY: 51671 ===
--- generated: cf8662ede2f1
+-- generated: 68a4719d9f72
 NS.RegisterNamedMob(51671, {
     name = "Rabid Hyena",
     subtitle = "Hyena",
@@ -8682,7 +8533,6 @@ NS.RegisterNamedMob(51671, {
         { "Status", "Killable" },
     },
     summary = [=[Rabid Hyenas are hyenas located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 85415,
@@ -8700,7 +8550,7 @@ NS.RegisterNamedMob(51671, {
 -- === END: 51671 ===
 
 -- === ENTRY: 162173 ===
--- generated: b6a1c326bff8
+-- generated: e834faf2de68
 NS.RegisterNamedMob(162173, {
     name = "R'krox the Runt",
     subtitle = "Aqir goliath · Black Empire",
@@ -8717,7 +8567,6 @@ NS.RegisterNamedMob(162173, {
     summary = [=[
         R'krox the Runt is an aqir goliath present during the assault in Uldum. It patrols along the Oasis of Vir'sar in north-western Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 315973,
@@ -8759,7 +8608,7 @@ NS.RegisterNamedMob(162173, {
 -- === END: 162173 ===
 
 -- === ENTRY: 151852 ===
--- generated: fda046b0ee83
+-- generated: 119012c54754
 NS.RegisterNamedMob(151852, {
     name = "Watcher Rehu",
     subtitle = "Uldum watcher",
@@ -8773,7 +8622,6 @@ NS.RegisterNamedMob(151852, {
         { "Status", "Killable" },
     },
     summary = [=[Watcher Rehu is an Uldum watcher located in the Steps of Fate in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314709,
@@ -8817,7 +8665,7 @@ NS.RegisterNamedMob(151852, {
 -- === END: 151852 ===
 
 -- === ENTRY: 156299 ===
--- generated: 140c14d13893
+-- generated: d04172e79ae0
 NS.RegisterNamedMob(156299, {
     name = "R'khuzj the Unfathomable",
     subtitle = "C'Thrax · Black Empire",
@@ -8832,7 +8680,6 @@ NS.RegisterNamedMob(156299, {
         { "Status", "Killable" },
     },
     summary = [=[R'khuzj the Unfathomable is a C'Thrax patroling Vir'naal Oasis in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314518,
@@ -8867,7 +8714,7 @@ NS.RegisterNamedMob(156299, {
 -- === END: 156299 ===
 
 -- === ENTRY: 158790 ===
--- generated: 4e7270c6417b
+-- generated: 12e152b1f0e1
 NS.RegisterNamedMob(158790, {
     name = "Black Warden Rhothkozz",
     subtitle = "N'raqi · Black Empire",
@@ -8882,7 +8729,6 @@ NS.RegisterNamedMob(158790, {
         { "Status", "Killable" },
     },
     summary = [=[Black Warden Rhothkozz is a n'raqi located in Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314930,
@@ -8935,7 +8781,7 @@ NS.RegisterNamedMob(158790, {
 -- === END: 158790 ===
 
 -- === ENTRY: 157592 ===
--- generated: 6044d094f9fe
+-- generated: 448c88d4cb68
 NS.RegisterNamedMob(157592, {
     name = "Ravenous Fleshbeast",
     subtitle = "Fleshbeast · Black Empire",
@@ -8950,7 +8796,6 @@ NS.RegisterNamedMob(157592, {
         { "Status", "Killable" },
     },
     summary = [=[Ravenous Fleshbeasts are fleshbeasts located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312523,
@@ -8978,7 +8823,7 @@ NS.RegisterNamedMob(157592, {
 -- === END: 157592 ===
 
 -- === ENTRY: 48043 ===
--- generated: 7776f5afa9a0
+-- generated: 100971e528f3
 NS.RegisterNamedMob(48043, {
     name = "Pygmy Thief",
     subtitle = "Pygmy",
@@ -8994,7 +8839,6 @@ NS.RegisterNamedMob(48043, {
     summary = [=[
         Pygmy Thieves are pygmies that can be found at the Tahret Grounds in Uldum. They form part of the pygmy stacks found there, consisting of a Pygmy Oaf at the bottom, a Pygmy Scout in the middle, and a Pygmy Thief at the top. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87341,
@@ -9031,7 +8875,7 @@ NS.RegisterNamedMob(49156, {
 -- === END: 49156 ===
 
 -- === ENTRY: 48040 ===
--- generated: a31a24f9596a
+-- generated: 2523880782f8
 NS.RegisterNamedMob(48040, {
     name = "Pygmy Oaf",
     subtitle = "Pygmy",
@@ -9047,7 +8891,6 @@ NS.RegisterNamedMob(48040, {
     summary = [=[
         Pygmy Oafs are pygmies that can be found at the Tahret Grounds in Uldum. They form part of the pygmy stacks found there, consisting of a Pygmy Oaf at the bottom, a Pygmy Scout in the middle, and a Pygmy Thief at the top. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86699,
@@ -9068,7 +8911,7 @@ NS.RegisterNamedMob(48040, {
 -- === END: 48040 ===
 
 -- === ENTRY: 48041 ===
--- generated: da9a19d18abc
+-- generated: c6aeb0cbb209
 NS.RegisterNamedMob(48041, {
     name = "Pygmy Scout (Uldum)",
     subtitle = "Pygmy",
@@ -9084,7 +8927,6 @@ NS.RegisterNamedMob(48041, {
     summary = [=[
         Pygmy Scouts are pygmies that can be found at the Tahret Grounds in Uldum. They form part of the pygmy stacks found there, consisting of a Pygmy Oaf at the bottom, a Pygmy Scout in the middle, and a Pygmy Thief at the top. They drop no loot.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79444,
@@ -9105,7 +8947,7 @@ NS.RegisterNamedMob(48041, {
 -- === END: 48041 ===
 
 -- === ENTRY: 47283 ===
--- generated: 7700373b9e3f
+-- generated: c6632706b340
 NS.RegisterNamedMob(47283, {
     name = "Sand Serpent",
     subtitle = "Snake",
@@ -9118,7 +8960,6 @@ NS.RegisterNamedMob(47283, {
         { "Location", "Uldum" },
     },
     summary = [=[Sand Serpents are snakes located near the Temple of Uldum in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 89905,
@@ -9132,7 +8973,7 @@ NS.RegisterNamedMob(47283, {
 -- === END: 47283 ===
 
 -- === ENTRY: schnottz_elite_trooper ===
--- generated: e3f75b872d1e
+-- generated: 7edea10cc34a
 NS.RegisterNamedMob("schnottz_elite_trooper", {
     name = "Schnottz Elite Trooper",
     subtitle = "Human · Schnottz's crew",
@@ -9147,7 +8988,6 @@ NS.RegisterNamedMob("schnottz_elite_trooper", {
         { "Status", "Killable" },
     },
     summary = [=[Schnottz Elite Troopers are humans located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93449,
@@ -9206,7 +9046,7 @@ NS.RegisterNamedMob(48629, {
 -- === END: 48629 ===
 
 -- === ENTRY: schnottz_overseer ===
--- generated: 747068d76ccb
+-- generated: 8f668058e11c
 NS.RegisterNamedMob("schnottz_overseer", {
     name = "Schnottz Overseer",
     subtitle = "Human · Schnottz's crew",
@@ -9221,7 +9061,6 @@ NS.RegisterNamedMob("schnottz_overseer", {
         { "Status", "Killable" },
     },
     summary = [=[Schnottz Overseers are humans located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32191,
@@ -9248,7 +9087,7 @@ NS.RegisterNamedMob("schnottz_overseer", {
 -- === END: schnottz_overseer ===
 
 -- === ENTRY: 151809 ===
--- generated: 375c0ecd7d21
+-- generated: 60d364b775b6
 NS.RegisterNamedMob(151809, {
     name = "Savannah Proudfang",
     subtitle = "Lion",
@@ -9264,7 +9103,6 @@ NS.RegisterNamedMob(151809, {
     summary = [=[
         Savannah Proudfangs are lions located in Uldum during the Assault in Uldum. Some are stealthed and others are napping.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 226052,
@@ -9287,7 +9125,7 @@ NS.RegisterNamedMob(151809, {
 -- === END: 151809 ===
 
 -- === ENTRY: 157146 ===
--- generated: 83eaae0711db
+-- generated: 4a8b78859b6b
 NS.RegisterNamedMob(157146, {
     name = "Rotfeaster",
     subtitle = "Vulture",
@@ -9303,7 +9141,6 @@ NS.RegisterNamedMob(157146, {
     summary = [=[
         Rotfeaster is a vulture located east of the Obelisk of the Stars in Uldum during the Assault in Uldum. This bird, along with a pack of Arid Bonepickers can be found feast on the remains of the Sand Pygmies that usually inhabit this area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308932,
@@ -9393,7 +9230,7 @@ NS.RegisterNamedMob("schnottz_bomber", {
 -- === END: schnottz_bomber ===
 
 -- === ENTRY: 48631 ===
--- generated: 6d93d8f1300b
+-- generated: 62ee0f3ce18a
 NS.RegisterNamedMob(48631, {
     name = "Schnottz Elite Infantryman",
     subtitle = "Human · Schnottz's crew",
@@ -9409,7 +9246,6 @@ NS.RegisterNamedMob(48631, {
         { "Status", "Killable" },
     },
     summary = [=[Schnottz Elite Infantrymen are humans located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93449,
@@ -9432,7 +9268,7 @@ NS.RegisterNamedMob(48631, {
 -- === END: 48631 ===
 
 -- === ENTRY: 157286 ===
--- generated: db18a5cefdd6
+-- generated: 86ce1d38cf70
 NS.RegisterNamedMob(157286, {
     name = "Saba-tok",
     subtitle = "Titanic watcher · Amathet",
@@ -9447,7 +9283,6 @@ NS.RegisterNamedMob(157286, {
         { "Status", "Killable" },
     },
     summary = [=[Saba-tok is a titanic watcher created by the Amathet. It appears during Assault: Amathet Advance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313085,
@@ -9477,7 +9312,7 @@ NS.RegisterNamedMob(157286, {
 -- === END: 157286 ===
 
 -- === ENTRY: 158477 ===
--- generated: a97eaa10695d
+-- generated: 7f2131b41b51
 NS.RegisterNamedMob(158477, {
     name = "Sandstone Burrower",
     subtitle = "Aqir scarab",
@@ -9493,7 +9328,6 @@ NS.RegisterNamedMob(158477, {
     summary = [=[
         Sandstone Burrowers are aqir scarabs located at the Obelisk of the Moon in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 317511,
@@ -9514,7 +9348,7 @@ NS.RegisterNamedMob(158477, {
 -- === END: 158477 ===
 
 -- === ENTRY: 151945 ===
--- generated: be83d49c7cdf
+-- generated: e66d89837654
 NS.RegisterNamedMob(151945, {
     name = "Scavenging Dunerunner",
     subtitle = "Hyena",
@@ -9528,7 +9362,6 @@ NS.RegisterNamedMob(151945, {
         { "Status", "Killable" },
     },
     summary = [=[Scavenging Dunerunners are hyenas located in eastern Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270424,
@@ -9590,7 +9423,7 @@ NS.RegisterNamedMob(51674, {
 -- === END: 51674 ===
 
 -- === ENTRY: 46979 ===
--- generated: d27a23995694
+-- generated: 6deed4fd82bd
 NS.RegisterNamedMob(46979, {
     name = "Schnottz Air Trooper",
     subtitle = "Human · Schnottz's crew",
@@ -9606,7 +9439,6 @@ NS.RegisterNamedMob(46979, {
         { "Status", "Killable" },
     },
     summary = [=[Schnottz Air Troopers are humans located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93449,
@@ -9629,7 +9461,7 @@ NS.RegisterNamedMob(46979, {
 -- === END: 46979 ===
 
 -- === ENTRY: 47803 ===
--- generated: b6c8722afdad
+-- generated: bac9eda3b48b
 NS.RegisterNamedMob(47803, {
     name = "Sand Scorpid",
     subtitle = "Scorpid",
@@ -9644,7 +9476,6 @@ NS.RegisterNamedMob(47803, {
         { "Status", "Killable" },
     },
     summary = [=[Sand Scorpids are scorpids found in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31289,
@@ -9733,7 +9564,7 @@ NS.RegisterNamedMob(48204, {
 -- === END: 48204 ===
 
 -- === ENTRY: 45190 ===
--- generated: 326a5ab9b04f
+-- generated: 8361410ca930
 NS.RegisterNamedMob(45190, {
     name = "Sand Pygmy",
     subtitle = "Pygmy",
@@ -9751,7 +9582,6 @@ NS.RegisterNamedMob(45190, {
 
         During the Assault in Uldum, the pygmies fall victim to a flock of Arid Bonepickers led by Rotfeaster.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 86699,
@@ -9776,7 +9606,7 @@ NS.RegisterNamedMob(45190, {
 -- === END: 45190 ===
 
 -- === ENTRY: 46993 ===
--- generated: 71e6a1122678
+-- generated: fd4187f762f9
 NS.RegisterNamedMob(46993, {
     name = "Schnottz Air Officer",
     subtitle = "Human · Schnottz's crew",
@@ -9792,7 +9622,6 @@ NS.RegisterNamedMob(46993, {
         { "Status", "Killable" },
     },
     summary = [=[Schnottz Air Officers are humans located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93449,
@@ -9848,7 +9677,7 @@ NS.RegisterNamedMob(45755, {
 -- === END: 45755 ===
 
 -- === ENTRY: 47730 ===
--- generated: 20e15de0cd9d
+-- generated: f9674b3102c6
 NS.RegisterNamedMob(47730, {
     name = "High Priest Sekhemet",
     subtitle = "Tol'vir",
@@ -9862,7 +9691,6 @@ NS.RegisterNamedMob(47730, {
         { "Status", "Killable" },
     },
     summary = [=[High Priest Sekhemet is a tol'vir found at Neferset City in Uldum. King Phaoris wants his death.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 79932,
@@ -9887,7 +9715,7 @@ NS.RegisterNamedMob(47730, {
 -- === END: 47730 ===
 
 -- === ENTRY: 157167 ===
--- generated: d231c5367475
+-- generated: 39c75893799b
 NS.RegisterNamedMob(157167, {
     name = "Champion Sen-mat",
     subtitle = "Tol'vir · Amathet",
@@ -9902,7 +9730,6 @@ NS.RegisterNamedMob(157167, {
         { "Status", "Killable" },
     },
     summary = [=[Champion Sen-mat is a tol'vir found in the Steps of Fate in Uldum during the assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308979,
@@ -9974,7 +9801,7 @@ NS.RegisterNamedMob(47190, {
 -- === END: 47190 ===
 
 -- === ENTRY: 162140 ===
--- generated: 3b6a4435b4b0
+-- generated: eb43b2937df0
 NS.RegisterNamedMob(162140, {
     name = "Skikx'traz",
     subtitle = "Aqir drone · Black Empire",
@@ -9989,7 +9816,6 @@ NS.RegisterNamedMob(162140, {
         { "Status", "Killable" },
     },
     summary = [=[Skikx'traz is an aqir drone present during the assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162951,
@@ -10025,7 +9851,7 @@ NS.RegisterNamedMob(162140, {
 -- === END: 162140 ===
 
 -- === ENTRY: 157033 ===
--- generated: 318748101ba2
+-- generated: 2710273bcaa7
 NS.RegisterNamedMob(157033, {
     name = "Slaver's Dunerunner",
     subtitle = "Hyena",
@@ -10039,7 +9865,6 @@ NS.RegisterNamedMob(157033, {
         { "Status", "Killable" },
     },
     summary = [=[Slaver's Dunerunners are hyenas located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -10063,7 +9888,7 @@ NS.RegisterNamedMob(157033, {
 -- === END: 157033 ===
 
 -- === ENTRY: 53530 ===
--- generated: 5e3d63e8cf29
+-- generated: f30ff089e8ce
 NS.RegisterNamedMob(53530, {
     name = "Shadow of Doubt (Uldum)",
     subtitle = "Unbound air elemental",
@@ -10079,7 +9904,6 @@ NS.RegisterNamedMob(53530, {
     summary = [=[
         Shadows of Doubt are unbound air elementals located at the Cloudtop Terrace in Uldum during Elemental Bonds: Doubt.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 101682,
@@ -10105,7 +9929,7 @@ NS.RegisterNamedMob(53530, {
 -- === END: 53530 ===
 
 -- === ENTRY: 151948 ===
--- generated: e31debda904a
+-- generated: 01378e48065c
 NS.RegisterNamedMob(151948, {
     name = "Senbu the Pridefather",
     subtitle = "Lion",
@@ -10119,7 +9943,6 @@ NS.RegisterNamedMob(151948, {
         { "Status", "Killable" },
     },
     summary = [=[Senbu the Pridefather is a lion located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309762,
@@ -10156,7 +9979,7 @@ NS.RegisterNamedMob(151948, {
 -- === END: 151948 ===
 
 -- === ENTRY: 45204 ===
--- generated: f2471b658e05
+-- generated: df002b30b99b
 NS.RegisterNamedMob(45204, {
     name = "Skarf",
     subtitle = "Hyena",
@@ -10170,7 +9993,6 @@ NS.RegisterNamedMob(45204, {
         { "Status", "Killable" },
     },
     summary = [=[Skarf is a hyena that Sultan Oogah rides as a mount in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44531,
@@ -10189,7 +10011,7 @@ NS.RegisterNamedMob(45204, {
 -- === END: 45204 ===
 
 -- === ENTRY: 161033 ===
--- generated: 474d09fb50d7
+-- generated: ab915c6b85d7
 NS.RegisterNamedMob(161033, {
     name = "Shadowmaw",
     subtitle = "Grouper · Black Empire",
@@ -10204,7 +10026,6 @@ NS.RegisterNamedMob(161033, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowmaw is a grouper swimming in Vir'naal Lake in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314726,
@@ -10242,7 +10063,7 @@ NS.RegisterNamedMob(161033, {
 -- === END: 161033 ===
 
 -- === ENTRY: 47982 ===
--- generated: 7fea41809d73
+-- generated: 353c6f426264
 NS.RegisterNamedMob(47982, {
     name = "Schnottz Sea Trooper",
     subtitle = "Human · Schnottz's crew",
@@ -10257,7 +10078,6 @@ NS.RegisterNamedMob(47982, {
         { "Status", "Killable" },
     },
     summary = [=[Schnottz Sea Troopers are humans located in Uldum. They use rapiers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13608,
@@ -10306,7 +10126,7 @@ NS.RegisterNamedMob(47291, {
 -- === END: 47291 ===
 
 -- === ENTRY: 156654 ===
--- generated: 5c56f13c01f3
+-- generated: 142c1f54d8d6
 NS.RegisterNamedMob(156654, {
     name = "Shol'thoss the Doomspeaker",
     subtitle = "K'thir · Black Empire",
@@ -10321,7 +10141,6 @@ NS.RegisterNamedMob(156654, {
         { "Status", "Killable" },
     },
     summary = [=[Shol'thoss the Doomspeaker is a k'thir located in the Pit of Scales in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314608,
@@ -10411,7 +10230,7 @@ NS.RegisterNamedMob(47067, {
 -- === END: 47067 ===
 
 -- === ENTRY: 160532 ===
--- generated: 93e4cfab7421
+-- generated: 748e6873f995
 NS.RegisterNamedMob(160532, {
     name = "Shoth the Darkened",
     subtitle = "Anubisath · Black Empire",
@@ -10426,7 +10245,6 @@ NS.RegisterNamedMob(160532, {
         { "Status", "Killable" },
     },
     summary = [=[Shoth the Darkened is an anubisath located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312854,
@@ -10478,7 +10296,7 @@ NS.RegisterNamedMob(160532, {
 -- === END: 160532 ===
 
 -- === ENTRY: 157476 ===
--- generated: f7310d92e86b
+-- generated: f739dd644e32
 NS.RegisterNamedMob(157476, {
     name = "Shugshul the Flesh Gorger",
     subtitle = "Fleshbeast · Black Empire",
@@ -10497,7 +10315,6 @@ NS.RegisterNamedMob(157476, {
 
         It has a chance to be spawned alongside two other rare elites (from a total pool of six) after enough players have completed the available summoning events in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314488,
@@ -10555,7 +10372,7 @@ NS.RegisterNamedMob(47221, {
 -- === END: 47221 ===
 
 -- === ENTRY: 163514 ===
--- generated: c632f8365630
+-- generated: 397c1b927e06
 NS.RegisterNamedMob(163514, {
     name = "Shadowbarb Stinger",
     subtitle = "Aqir drone",
@@ -10571,7 +10388,6 @@ NS.RegisterNamedMob(163514, {
     summary = [=[
         Shadowbarb Stingers are aqir drones that spawn after investigating Voidtouched Eggs at the Ruins of Khintaset and Temple of Uldum in Uldum during Match the Hatch.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298528,
@@ -10636,7 +10452,7 @@ NS.RegisterNamedMob(45302, {
 -- === END: 45302 ===
 
 -- === ENTRY: 162352 ===
--- generated: c52a3362aeb4
+-- generated: 84672c08861d
 NS.RegisterNamedMob(162352, {
     name = "Spirit of Dark Ritualist Zakahn",
     subtitle = "Tol'vir",
@@ -10652,7 +10468,6 @@ NS.RegisterNamedMob(162352, {
     summary = [=[
         The Spirit of Dark Ritualist Zakahn is a tol'vir ghost located within Murkdeep Cavern in Uldum during the Assault in Uldum. He is protected by a Ritual Guardian and an Unliving Ritual Guardian.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 69391,
@@ -10693,7 +10508,7 @@ NS.RegisterNamedMob(162352, {
 -- === END: 162352 ===
 
 -- === ENTRY: 151811 ===
--- generated: 991ba31d9991
+-- generated: 6858c717df23
 NS.RegisterNamedMob(151811, {
     name = "Suntouched Falcon",
     subtitle = "Falcon · Amathet",
@@ -10708,7 +10523,6 @@ NS.RegisterNamedMob(151811, {
         { "Status", "Killable" },
     },
     summary = [=[Suntouched Falcons are falcons located in Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308969,
@@ -10735,7 +10549,7 @@ NS.RegisterNamedMob(151811, {
 -- === END: 151811 ===
 
 -- === ENTRY: 157188 ===
--- generated: 570879bd5580
+-- generated: b02a683640e8
 NS.RegisterNamedMob(157188, {
     name = "The Tomb Widow",
     subtitle = "Spider",
@@ -10749,7 +10563,6 @@ NS.RegisterNamedMob(157188, {
         { "Status", "Killable" },
     },
     summary = [=[The Tomb Widow is a spider located at the Cursed Landing in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 265720,
@@ -10782,7 +10595,7 @@ NS.RegisterNamedMob(157188, {
 -- === END: 157188 ===
 
 -- === ENTRY: 162372 ===
--- generated: eb2e8cd4abf7
+-- generated: 5e82c7a533b1
 NS.RegisterNamedMob(162372, {
     name = "Spirit of Cyrus the Black",
     subtitle = "Tol'vir · Neferset tribe",
@@ -10799,7 +10612,6 @@ NS.RegisterNamedMob(162372, {
     summary = [=[
         The Spirit of Cyrus the Black is a tol'vir spirit located at the Pit of Scales in Uldum during Assault: Amathet.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 93589,
@@ -10857,7 +10669,7 @@ NS.RegisterNamedMob(159017, {
 -- === END: 159017 ===
 
 -- === ENTRY: 158636 ===
--- generated: 1ed15bff4abf
+-- generated: 862134970021
 NS.RegisterNamedMob(158636, {
     name = "The Grand Executor",
     subtitle = "Human · Black Empire",
@@ -10872,7 +10684,6 @@ NS.RegisterNamedMob(158636, {
         { "Status", "Killable" },
     },
     summary = [=[The Grand Executor is a human located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76622,
@@ -10916,7 +10727,7 @@ NS.RegisterNamedMob(158636, {
 -- === END: 158636 ===
 
 -- === ENTRY: 157164 ===
--- generated: 678e5ee3fcab
+-- generated: 8542751ef790
 NS.RegisterNamedMob(157164, {
     name = "Zealot Tekem",
     subtitle = "Tol'vir · Amathet",
@@ -10931,7 +10742,6 @@ NS.RegisterNamedMob(157164, {
         { "Status", "Killable" },
     },
     summary = [=[Zealot Tekem is a tol'vir found in the Trail of Devastation in Uldum during the assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308887,
@@ -10973,7 +10783,7 @@ NS.RegisterNamedMob(157164, {
 -- === END: 157164 ===
 
 -- === ENTRY: 51672 ===
--- generated: 691f88588c49
+-- generated: 531f43c82411
 NS.RegisterNamedMob(51672, {
     name = "Sweeping Winds",
     subtitle = "Unbound air elemental",
@@ -10988,7 +10798,6 @@ NS.RegisterNamedMob(51672, {
         { "Status", "Killable" },
     },
     summary = [=[Sweeping Winds are unbound air elementals located between Orsis and the Ruins of Ammon in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77500,
@@ -11002,7 +10811,7 @@ NS.RegisterNamedMob(51672, {
 -- === END: 51672 ===
 
 -- === ENTRY: 157170 ===
--- generated: cdb63f4a99dd
+-- generated: 5a9823a8400a
 NS.RegisterNamedMob(157170, {
     name = "Acolyte Taspu",
     subtitle = "Tol'vir · Amathet",
@@ -11019,7 +10828,6 @@ NS.RegisterNamedMob(157170, {
     summary = [=[
         Acolyte Taspu is a tol'vir located in the Chamber of the Stars in Uldum during the assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312973,
@@ -11061,7 +10869,7 @@ NS.RegisterNamedMob(157170, {
 -- === END: 157170 ===
 
 -- === ENTRY: 152657 ===
--- generated: 2ac7b50d7511
+-- generated: 8c4f2d28f3d1
 NS.RegisterNamedMob(152657, {
     name = "Tat the Bonechewer",
     subtitle = "Hyena",
@@ -11077,7 +10885,6 @@ NS.RegisterNamedMob(152657, {
     summary = [=[
         Tat the Bonechewer is a hyena located south of the Obelisk of the Sun in Uldum. Tat is accompanied by a pair of Scavenging Dunerunners.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16128,
@@ -11133,7 +10940,7 @@ NS.RegisterNamedMob(47801, {
 -- === END: 47801 ===
 
 -- === ENTRY: 152233 ===
--- generated: 06f44c259f9f
+-- generated: 608682986eb6
 NS.RegisterNamedMob(152233, {
     name = "Suntouched Ritualist",
     subtitle = "Tol'vir · Amathet",
@@ -11150,7 +10957,6 @@ NS.RegisterNamedMob(152233, {
     summary = [=[
         Suntouched Ritualists are tol'vir located in the Chamber of the Stars in Uldum during the Assault in Uldum. Four of them are powering a ritual with the Chosen Ascendant as focus. Once they are defeated, he too will die.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313028,
@@ -11184,7 +10990,7 @@ NS.RegisterNamedMob(152233, {
 -- === END: 152233 ===
 
 -- === ENTRY: 151960 ===
--- generated: 55fb8e96bd57
+-- generated: d3bade26e4dc
 NS.RegisterNamedMob(151960, {
     name = "Suntouched Acolyte",
     subtitle = "Tol'vir · Amathet",
@@ -11199,7 +11005,6 @@ NS.RegisterNamedMob(151960, {
         { "Status", "Killable" },
     },
     summary = [=[Suntouched Acolytes are tol'vir located throughout eastern Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 308969,
@@ -11243,7 +11048,7 @@ NS.RegisterNamedMob(151960, {
 -- === END: 151960 ===
 
 -- === ENTRY: spirit_drinker ===
--- generated: 2ca824ea5997
+-- generated: 9f52b98e332e
 NS.RegisterNamedMob("spirit_drinker", {
     name = "Spirit Drinker",
     subtitle = "N'raqi · Black Empire",
@@ -11258,7 +11063,6 @@ NS.RegisterNamedMob("spirit_drinker", {
         { "Status", "Killable" },
     },
     summary = [=[Spirit Drinkers are n'raqi located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 307887,
@@ -11314,7 +11118,7 @@ NS.RegisterNamedMob("spirit_drinker", {
 -- === END: spirit_drinker ===
 
 -- === ENTRY: 151807 ===
--- generated: 97b5d922af9e
+-- generated: af7d8730b357
 NS.RegisterNamedMob(151807, {
     name = "Tamed Dunerunner",
     subtitle = "Hyena · Amathet",
@@ -11329,7 +11133,6 @@ NS.RegisterNamedMob(151807, {
         { "Status", "Killable" },
     },
     summary = [=[Tamed Dunerunners are hyenas accompanying Amathet Hunters in Uldum during the Assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270424,
@@ -11374,7 +11177,7 @@ NS.RegisterNamedMob(46280, {
 -- === END: 46280 ===
 
 -- === ENTRY: 158568 ===
--- generated: d4a1bb11a4f3
+-- generated: 944a34d82dec
 NS.RegisterNamedMob(158568, {
     name = "Stellar Pylon",
     subtitle = "Crystal",
@@ -11390,7 +11193,6 @@ NS.RegisterNamedMob(158568, {
     summary = [=[
         Stellar Pylons are crystals summoned by Saba-tok and Nebet the Ascended in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309118,
@@ -11404,7 +11206,7 @@ NS.RegisterNamedMob(158568, {
 -- === END: 158568 ===
 
 -- === ENTRY: 163268 ===
--- generated: f59474fd0707
+-- generated: f2ee3f8f5d73
 NS.RegisterNamedMob(163268, {
     name = "Titanus Young",
     subtitle = "Aqir goliath · Black Empire",
@@ -11419,7 +11221,6 @@ NS.RegisterNamedMob(163268, {
         { "Status", "Killable" },
     },
     summary = [=[Titanus Young is an aqir goliath that hatches from the Titanus Egg in the Ruins of Ammon in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316258,
@@ -11457,7 +11258,7 @@ NS.RegisterNamedMob(163268, {
 -- === END: 163268 ===
 
 -- === ENTRY: 45765 ===
--- generated: 73ebb3e476cb
+-- generated: 55de15db1ed5
 NS.RegisterNamedMob(45765, {
     name = "Tormented Tomb-Robber",
     subtitle = "Skeleton",
@@ -11471,7 +11272,6 @@ NS.RegisterNamedMob(45765, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Tomb-Robbers are skeletons located in the Chamber of the Stars in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87354,
@@ -11493,7 +11293,7 @@ NS.RegisterNamedMob(45765, {
 -- === END: 45765 ===
 
 -- === ENTRY: 158594 ===
--- generated: ac2a62b88ca3
+-- generated: b0df113b4c0b
 NS.RegisterNamedMob(158594, {
     name = "Doomsayer Vathiris",
     subtitle = "K'thir · Black Empire",
@@ -11508,7 +11308,6 @@ NS.RegisterNamedMob(158594, {
         { "Status", "Killable" },
     },
     summary = [=[Doomsayer Vathiris is a k'thir located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 273544,
@@ -11542,7 +11341,7 @@ NS.RegisterNamedMob(158594, {
 -- === END: 158594 ===
 
 -- === ENTRY: 152788 ===
--- generated: bf8d16ccf397
+-- generated: 2d3e92831d6a
 NS.RegisterNamedMob(152788, {
     name = "Uat-ka the Sun's Wrath",
     subtitle = "Bound fire elemental",
@@ -11556,7 +11355,6 @@ NS.RegisterNamedMob(152788, {
         { "Status", "Killable" },
     },
     summary = [=[Uat-ka the Sun's Wrath is a bound fire elemental summoned by three Suntouched Amulets in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 309712,
@@ -11599,7 +11397,7 @@ NS.RegisterNamedMob(152788, {
 -- === END: 152788 ===
 
 -- === ENTRY: 157184 ===
--- generated: 451612f3e296
+-- generated: 3df40ef39701
 NS.RegisterNamedMob(157184, {
     name = "Tomb Spider",
     subtitle = "Spider",
@@ -11613,7 +11411,6 @@ NS.RegisterNamedMob(157184, {
         { "Status", "Killable" },
     },
     summary = [=[Tomb Spiders are spiders located at the Cursed Landing in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 34189,
@@ -11647,7 +11444,7 @@ NS.RegisterNamedMob(152768, {
 -- === END: 152768 ===
 
 -- === ENTRY: 47032 ===
--- generated: 6868a1583cf5
+-- generated: 190ed063da3a
 NS.RegisterNamedMob(47032, {
     name = "Titanic Guardian",
     subtitle = "Uldum watcher",
@@ -11662,7 +11459,6 @@ NS.RegisterNamedMob(47032, {
     summary = [=[
         The Titanic Guardian can be found on the ground level of the Chamber of the Sun in Uldum. Unless players activate it during the below quest, it remains immobile and non-interactive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87753,
@@ -11884,7 +11680,7 @@ NS.RegisterNamedMob("tolvir_scarab", {
 -- === END: tolvir_scarab ===
 
 -- === ENTRY: 151859 ===
--- generated: bf0cc87c5b0b
+-- generated: 657488f43b1c
 NS.RegisterNamedMob(151859, {
     name = "Tomb Scarab",
     subtitle = "Beetle",
@@ -11901,7 +11697,6 @@ NS.RegisterNamedMob(151859, {
     summary = [=[
         Tomb Scarabs are beetles located in Uldum during the Assault in Uldum. They are also found in the hallway leading from the Maker's Rise to the Vault of Lights in the Halls of Origination during The Halls of Origination.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 270686,
@@ -11943,7 +11738,7 @@ NS.RegisterNamedMob("unearthed_keeper", {
 -- === END: unearthed_keeper ===
 
 -- === ENTRY: 51673 ===
--- generated: 151fe5230c03
+-- generated: 9286063f949b
 NS.RegisterNamedMob(51673, {
     name = "Venomscale Spitter",
     subtitle = "Scorpid",
@@ -11961,7 +11756,6 @@ NS.RegisterNamedMob(51673, {
 
         They also appear during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 88876,
@@ -11975,7 +11769,7 @@ NS.RegisterNamedMob(51673, {
 -- === END: 51673 ===
 
 -- === ENTRY: 47726 ===
--- generated: 03abb37a71c6
+-- generated: dd16a8dd65ae
 NS.RegisterNamedMob(47726, {
     name = "Tiger",
     subtitle = "Tiger",
@@ -11989,7 +11783,6 @@ NS.RegisterNamedMob(47726, {
         { "Location", "Neferset City, Uldum" },
     },
     summary = [=[Tigers are tigers found in Neferset City in Uldum before the assault of the city.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44531,
@@ -12033,7 +11826,7 @@ NS.RegisterNamedMob(45905, {
 -- === END: 45905 ===
 
 -- === ENTRY: 160491 ===
--- generated: 73330d0640d7
+-- generated: fdaf889dc286
 NS.RegisterNamedMob(160491, {
     name = "Voidwarped Watcher",
     subtitle = "Anubisath · Black Empire",
@@ -12048,7 +11841,6 @@ NS.RegisterNamedMob(160491, {
         { "Status", "Killable" },
     },
     summary = [=[Voidwarped Watchers are anubisaths located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -12082,7 +11874,7 @@ NS.RegisterNamedMob(160491, {
 -- === END: 160491 ===
 
 -- === ENTRY: 159816 ===
--- generated: 773ede962b8e
+-- generated: dd5847d89561
 NS.RegisterNamedMob(159816, {
     name = "Ruinator Xok'nixx",
     subtitle = "Aqir goliath · Black Empire",
@@ -12099,7 +11891,6 @@ NS.RegisterNamedMob(159816, {
     summary = [=[
         Ruinator Xok'nixx is a large aqir goliath located in the Ruins of Ammon in Uldum during the Assault in Uldum. It is locked in combat with Ar'kali the Dervish and her Wastewander troops.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 298510,
@@ -12151,7 +11942,7 @@ NS.RegisterNamedMob(158707, {
 -- === END: 158707 ===
 
 -- === ENTRY: 158597 ===
--- generated: 74016dc6ffae
+-- generated: 6e7d69d3720d
 NS.RegisterNamedMob(158597, {
     name = "High Executor Yothrim",
     subtitle = "Human · Black Empire",
@@ -12168,7 +11959,6 @@ NS.RegisterNamedMob(158597, {
     summary = [=[
         High Executor Yothrim is a human located at the Vir'naal Dam in Uldum next to the Ny'alotha, the Waking City entrance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312666,
@@ -12204,7 +11994,7 @@ NS.RegisterNamedMob(158597, {
 -- === END: 158597 ===
 
 -- === ENTRY: 160970 ===
--- generated: 6e3f664363ad
+-- generated: 5440c765edb0
 NS.RegisterNamedMob(160970, {
     name = "Vuk'laz the Earthbreaker",
     subtitle = "Aqir goliath",
@@ -12221,7 +12011,6 @@ NS.RegisterNamedMob(160970, {
     summary = [=[
         Vuk'laz the Earthbreaker is an aqir goliath world boss located in the Ruins of Ahmtul in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314618,
@@ -12264,7 +12053,7 @@ NS.RegisterNamedMob(160970, {
 -- === END: 160970 ===
 
 -- === ENTRY: 162170 ===
--- generated: d03cc3a19701
+-- generated: c1e0e37c70c8
 NS.RegisterNamedMob(162170, {
     name = "Warcaster Xeshro",
     subtitle = "Aqir caster · Black Empire",
@@ -12279,7 +12068,6 @@ NS.RegisterNamedMob(162170, {
         { "Status", "Killable" },
     },
     summary = [=[Warcaster Xeshro is an aqir caster present during the assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314796,
@@ -12321,7 +12109,7 @@ NS.RegisterNamedMob(162170, {
 -- === END: 162170 ===
 
 -- === ENTRY: 154369 ===
--- generated: 334427c1b4e2
+-- generated: e46d6cf93a29
 NS.RegisterNamedMob(154369, {
     name = "Wastewander Host",
     subtitle = "Plague eruptor",
@@ -12337,7 +12125,6 @@ NS.RegisterNamedMob(154369, {
     summary = [=[
         Wastewander Hosts are plague eruptors located at Ankhaten Harbor in Uldum during the Assault in Uldum. Upon death, four Aqir Grubs will burst from their corpse.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314802,
@@ -12378,7 +12165,7 @@ NS.RegisterNamedMob(154369, {
 -- === END: 154369 ===
 
 -- === ENTRY: 162163 ===
--- generated: 85fb9fac3ac8
+-- generated: ba37be884aac
 NS.RegisterNamedMob(162163, {
     name = "High Priest Ytaessis",
     subtitle = "Aqir dominator",
@@ -12394,7 +12181,6 @@ NS.RegisterNamedMob(162163, {
     summary = [=[
         High Priest Ytaessis is an aqir dominator located at the Obelisk of the Sun in Uldum during the Assault in Uldum.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 314796,
@@ -12463,7 +12249,7 @@ NS.RegisterNamedMob(51193, {
 -- === END: 51193 ===
 
 -- === ENTRY: 155703 ===
--- generated: 754449e401ac
+-- generated: 1a1d9dd1abeb
 NS.RegisterNamedMob(155703, {
     name = "Anq'uri the Titanic",
     subtitle = "Aqir goliath · Black Empire",
@@ -12480,7 +12266,6 @@ NS.RegisterNamedMob(155703, {
     summary = [=[
         Anq'uri the Titanic is a large aqir goliath located in the Ruins of Ammon in Uldum during the Assault in Uldum. It is locked in combat with Ar'kali the Dervish and her Wastewander troops.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312693,
@@ -12514,7 +12299,7 @@ NS.RegisterNamedMob(155703, {
 -- === END: 155703 ===
 
 -- === ENTRY: 162619 ===
--- generated: b0ed6b908d6a
+-- generated: daf25f9882f0
 NS.RegisterNamedMob(162619, {
     name = "Void Wraith (void revenant)",
     subtitle = "Void revenant",
@@ -12528,7 +12313,6 @@ NS.RegisterNamedMob(162619, {
         { "Status", "Killable" },
     },
     summary = [=[Void Wraith is a void revenant located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316622,
@@ -12597,7 +12381,7 @@ NS.RegisterNamedMob(162501, {
 -- === END: 162501 ===
 
 -- === ENTRY: 157473 ===
--- generated: 05d95d04f1e3
+-- generated: 417afd9a2f2d
 NS.RegisterNamedMob(157473, {
     name = "Yiphrim the Will Ravager",
     subtitle = "K'thir",
@@ -12615,7 +12399,6 @@ NS.RegisterNamedMob(157473, {
 
         He has a chance to be spawned alongside two other rare elites (from a total pool of six) after enough players have completed the available summoning events in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -12651,7 +12434,7 @@ NS.RegisterNamedMob(157473, {
 -- === END: 157473 ===
 
 -- === ENTRY: 158595 ===
--- generated: 45c14bd71d89
+-- generated: 4e4e0c82daf5
 NS.RegisterNamedMob(158595, {
     name = "Thoughtstealer Vos",
     subtitle = "K'thir · Black Empire",
@@ -12666,7 +12449,6 @@ NS.RegisterNamedMob(158595, {
         { "Status", "Killable" },
     },
     summary = [=[Thoughtstealer Vos is a k'thir located in Akhenet Fields in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -12714,7 +12496,7 @@ NS.RegisterNamedMob(158595, {
 -- === END: 158595 ===
 
 -- === ENTRY: 156185 ===
--- generated: e9c2b40800b4
+-- generated: aa97a5d34a60
 NS.RegisterNamedMob(156185, {
     name = "Voidwarped Neferset",
     subtitle = "Tol'vir · Neferset tribe, Black Empire",
@@ -12729,7 +12511,6 @@ NS.RegisterNamedMob(156185, {
         { "Status", "Killable" },
     },
     summary = [=[Voidwarped Neferset are tol'vir located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -12795,7 +12576,7 @@ NS.RegisterNamedMob(158963, {
 -- === END: 158963 ===
 
 -- === ENTRY: 160499 ===
--- generated: 3ee7c274c9bd
+-- generated: 2ee1dd366227
 NS.RegisterNamedMob(160499, {
     name = "Writhing Horror",
     subtitle = "Serpent of N'Zoth · Black Empire",
@@ -12813,7 +12594,6 @@ NS.RegisterNamedMob(160499, {
     summary = [=[
         Writhing Horrors are serpents of N'Zoth located in Uldum and the Vale of Eternal Blossoms. They are ridden by an Acolyte of N'Zoth.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313966,
@@ -12833,7 +12613,7 @@ NS.RegisterNamedMob(160499, {
 -- === END: 160499 ===
 
 -- === ENTRY: 156186 ===
--- generated: ccd3d576ba6f
+-- generated: e5fb40d00d2a
 NS.RegisterNamedMob(156186, {
     name = "Voidwarped High Guard",
     subtitle = "Tol'vir · Neferset tribe, Black Empire",
@@ -12848,7 +12628,6 @@ NS.RegisterNamedMob(156186, {
         { "Status", "Killable" },
     },
     summary = [=[Voidwarped High Guards are tol'vir located in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312677,
@@ -12896,7 +12675,7 @@ NS.RegisterNamedMob(46279, {
 -- === END: 46279 ===
 
 -- === ENTRY: 162141 ===
--- generated: fbd65fb2ad07
+-- generated: a1abb2ecb814
 NS.RegisterNamedMob(162141, {
     name = "Zuythiz",
     subtitle = "Aqir caster · Black Empire",
@@ -12911,7 +12690,6 @@ NS.RegisterNamedMob(162141, {
         { "Status", "Killable" },
     },
     summary = [=[Zuythiz is an aqir caster present during the assault in Uldum.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 316093,
@@ -12946,7 +12724,7 @@ NS.RegisterNamedMob(162141, {
 -- === END: 162141 ===
 
 -- === ENTRY: 49148 ===
--- generated: f8f093537244
+-- generated: 83ba22366bcf
 NS.RegisterNamedMob(49148, {
     name = "Dark Ritualist Zakahn",
     subtitle = "Tol'vir · Neferset tribe",
@@ -12965,7 +12743,6 @@ NS.RegisterNamedMob(49148, {
 
         Years after his death in the Cataclysm, he returned as a ghost.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9081,
@@ -13000,7 +12777,7 @@ NS.RegisterNamedMob(49148, {
 -- === END: 49148 ===
 
 -- === ENTRY: 157469 ===
--- generated: abf4b65110dd
+-- generated: 483deb2dc4a1
 NS.RegisterNamedMob(157469, {
     name = "Zoth'rum the Intellect Pillager",
     subtitle = "N'raqi · Black Empire",
@@ -13017,7 +12794,6 @@ NS.RegisterNamedMob(157469, {
     summary = [=[
         Zoth'rum the Intellect Pillager is a n'raqi located at Neferset City in Uldum during Assault: The Black Empire (Uldum). The rare elite mob can spawn at , , or .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 312591,

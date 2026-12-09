@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 7078 ===
--- generated: eed55bcdcbef
+-- generated: 433eff2766da
 NS.RegisterNamedMob(7078, {
     name = "Cleft Scorpid",
     subtitle = "Scorpid",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(7078, {
         { "Status", "Killable" },
     },
     summary = [=[Cleft Scorpids are scorpids found in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 744,
@@ -32,7 +31,7 @@ NS.RegisterNamedMob(7078, {
 -- === END: 7078 ===
 
 -- === ENTRY: 7012 ===
--- generated: 16be63a1f9a4
+-- generated: 76a2daad3ec7
 NS.RegisterNamedMob(7012, {
     name = "Earthen Sculptor",
     subtitle = "Earthen",
@@ -46,7 +45,6 @@ NS.RegisterNamedMob(7012, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Sculptors are earthen found outside and inside the Temple Hall in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2602,
@@ -67,7 +65,7 @@ NS.RegisterNamedMob(7012, {
 -- === END: 7012 ===
 
 -- === ENTRY: 7076 ===
--- generated: 85de3cb0c78d
+-- generated: 942d87f1831c
 NS.RegisterNamedMob(7076, {
     name = "Earthen Guardian (Uldaman)",
     subtitle = "Earthen",
@@ -81,7 +79,6 @@ NS.RegisterNamedMob(7076, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Guardians are earthen found in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15576,
@@ -100,7 +97,7 @@ NS.RegisterNamedMob(7076, {
 -- === END: 7076 ===
 
 -- === ENTRY: 4863 ===
--- generated: 7ec6d68090a0
+-- generated: 826d891c09f3
 NS.RegisterNamedMob(4863, {
     name = "Jadespine Basilisk",
     subtitle = "Basilisk",
@@ -114,7 +111,6 @@ NS.RegisterNamedMob(4863, {
         { "Status", "Killable" },
     },
     summary = [=[Jadespine Basilisk is a basilisk found in the Stone Vault in Uldaman. It is Grimlok's pet.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3636,
@@ -133,7 +129,7 @@ NS.RegisterNamedMob(4863, {
 -- === END: 4863 ===
 
 -- === ENTRY: 7209 ===
--- generated: ab89836c789a
+-- generated: 78f6345af3dc
 NS.RegisterNamedMob(7209, {
     name = "Obsidian Shard",
     subtitle = "Stone guardian",
@@ -147,7 +143,6 @@ NS.RegisterNamedMob(7209, {
         { "Status", "Killable" },
     },
     summary = [=[Obsidian Shard is a stone guardian found in Echomok Cavern in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9941,
@@ -163,7 +158,7 @@ NS.RegisterNamedMob(7209, {
 -- === END: 7209 ===
 
 -- === ENTRY: 6910 ===
--- generated: e1988f901b06
+-- generated: 8e019ff6bd3c
 NS.RegisterNamedMob(6910, {
     name = "Revelosh",
     subtitle = "Trogg · Stonevault",
@@ -182,7 +177,6 @@ NS.RegisterNamedMob(6910, {
 
         He carries The Shaft of Tsol, half of the Staff of Prehistoria needed to summon Ironaya. The other half, the Gni'kiv Medallion, is in Baelog's Chest.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16006,
@@ -213,7 +207,7 @@ NS.RegisterNamedMob(6910, {
 -- === END: 6910 ===
 
 -- === ENTRY: eric_the_swift ===
--- generated: f9230d72e674
+-- generated: cef6726fbfae
 NS.RegisterNamedMob("eric_the_swift", {
     name = "Eric \"The Swift\"",
     subtitle = "Dwarf · The Lost Dwarves, Ironforge",
@@ -230,7 +224,6 @@ NS.RegisterNamedMob("eric_the_swift", {
     summary = [=[
         Eric "The Swift" (sometimes spelled Erik) is one of the Lost Dwarves. He is not as strong as his brothers Baelog or Olaf but instead favors speed in combat, charging into enemies to stun them with his helm, and provides utility for the trio with healing potions.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87278,
@@ -322,7 +315,7 @@ NS.RegisterNamedMob(7405, {
 -- === END: 7405 ===
 
 -- === ENTRY: 2748 ===
--- generated: 8418b67aa814
+-- generated: 4ccdeea4232d
 NS.RegisterNamedMob(2748, {
     name = "Archaedas (tactics)",
     subtitle = "Titanic watcher",
@@ -336,7 +329,6 @@ NS.RegisterNamedMob(2748, {
         { "Status", "Killable" },
     },
     summary = [=[Archaedas is a titan keeper and the last boss of Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Awaken Earthen Dwarf",
@@ -416,7 +408,7 @@ NS.RegisterNamedMob(2748, {
 -- === END: 2748 ===
 
 -- === ENTRY: 7228 ===
--- generated: 5e2b352c73f4
+-- generated: fc4e38b0ebf0
 NS.RegisterNamedMob(7228, {
     name = "Ironaya",
     subtitle = "Titanic watcher",
@@ -433,7 +425,6 @@ NS.RegisterNamedMob(7228, {
     summary = [=[
         Ironaya is an elite mini-boss found in the Map Chamber in Uldaman. Ironaya tries to guard the secrets of Uldaman from curious adventurers. She becomes available after activating a Keystone.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8374,
@@ -498,7 +489,7 @@ NS.RegisterNamedMob(7228, {
 -- === END: 7228 ===
 
 -- === ENTRY: 7397 ===
--- generated: 36623cad2633
+-- generated: 701759f866d1
 NS.RegisterNamedMob(7397, {
     name = "Earthen Stonecarver",
     subtitle = "Earthen",
@@ -512,7 +503,6 @@ NS.RegisterNamedMob(7397, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Stonecarvers are earthen found in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 2602,
@@ -533,7 +523,7 @@ NS.RegisterNamedMob(7397, {
 -- === END: 7397 ===
 
 -- === ENTRY: 7077 ===
--- generated: 973ab0aac196
+-- generated: fe11d230ccc3
 NS.RegisterNamedMob(7077, {
     name = "Earthen Hallshaper",
     subtitle = "Earthen",
@@ -547,7 +537,6 @@ NS.RegisterNamedMob(7077, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Hallshapers are earthen located in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10260,
@@ -561,7 +550,7 @@ NS.RegisterNamedMob(7077, {
 -- === END: 7077 ===
 
 -- === ENTRY: 7396 ===
--- generated: 2ca652dd84e9
+-- generated: 6bd45a025497
 NS.RegisterNamedMob(7396, {
     name = "Earthen Stonebreaker",
     subtitle = "Earthen",
@@ -575,7 +564,6 @@ NS.RegisterNamedMob(7396, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Stonebreaker can be found in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12057,
@@ -596,7 +584,7 @@ NS.RegisterNamedMob(7396, {
 -- === END: 7396 ===
 
 -- === ENTRY: 7023 ===
--- generated: 9177aca0381a
+-- generated: d33a8d46b31d
 NS.RegisterNamedMob(7023, {
     name = "Obsidian Sentinel",
     subtitle = "Stone keeper",
@@ -612,7 +600,6 @@ NS.RegisterNamedMob(7023, {
     summary = [=[
         Obsidian Sentinel is a stone keeper built by titans to help protect Uldaman from would-be invaders and to oversee daily operations while Ironaya and Archaedas slumber. Aoren Sunglow and Kand Sandseeker suspect that one of the Old Gods corrupted this keeper. Another keeper not yet corrupted is the Ancient Stone Keeper in the Temple Hall.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9941,
@@ -649,7 +636,7 @@ NS.RegisterNamedMob(7023, {
 -- === END: 7023 ===
 
 -- === ENTRY: 7011 ===
--- generated: 20165903f164
+-- generated: 99b6bd4a03e2
 NS.RegisterNamedMob(7011, {
     name = "Earthen Rocksmasher",
     subtitle = "Earthen",
@@ -663,7 +650,6 @@ NS.RegisterNamedMob(7011, {
         { "Status", "Killable" },
     },
     summary = [=[Earthen Rocksmashers are earthen found outside and inside the Temple Hall in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12057,
@@ -684,7 +670,7 @@ NS.RegisterNamedMob(7011, {
 -- === END: 7011 ===
 
 -- === ENTRY: baelog ===
--- generated: e5111ebbdf36
+-- generated: a9566bcfbbcd
 NS.RegisterNamedMob("baelog", {
     name = "Baelog",
     subtitle = "Dwarf · The Lost Dwarves, Ironforge",
@@ -701,7 +687,6 @@ NS.RegisterNamedMob("baelog", {
     summary = [=[
         Baelog is one of the Lost Dwarves. He is the muscle of the trio, favoring combat with his sword and bow, and can send his brothers into a frenzy with his battlecries, but wears down quickly and can't take as much punishment as Eric and Olaf.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 87281,
@@ -820,7 +805,7 @@ NS.RegisterNamedMob(7309, {
 -- === END: 7309 ===
 
 -- === ENTRY: 4854 ===
--- generated: 474afcb84803
+-- generated: ff0ac8eb7bde
 NS.RegisterNamedMob(4854, {
     name = "Grimlok",
     subtitle = "Trogg · Stonevault",
@@ -835,7 +820,6 @@ NS.RegisterNamedMob(4854, {
         { "Status", "Killable" },
     },
     summary = [=[Grimlok is a trogg mini-boss found in the Stone Vault in Uldaman. He keeps a pet Basilisk.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Bolt",
@@ -899,7 +883,7 @@ NS.RegisterNamedMob(4854, {
 -- === END: 4854 ===
 
 -- === ENTRY: 7206 ===
--- generated: 182df8eeeb8d
+-- generated: 04c8fe55c08c
 NS.RegisterNamedMob(7206, {
     name = "Ancient Stone Keeper",
     subtitle = "Stone keeper",
@@ -915,7 +899,6 @@ NS.RegisterNamedMob(7206, {
     summary = [=[
         The titans built the Stone keeper Ancient Stone Keeper to help protect Uldaman from would-be invaders and to oversee daily operations while Ironaya and Archaedas slumber. Another keeper yet corrupted is the Obsidian Sentinel in the Echomok Cavern.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 10094,
@@ -935,7 +918,7 @@ NS.RegisterNamedMob(7206, {
 -- === END: 7206 ===
 
 -- === ENTRY: 7291 ===
--- generated: 65f4d8dc2647
+-- generated: 6d496741ca2a
 NS.RegisterNamedMob(7291, {
     name = "Galgann Firehammer",
     subtitle = "Dark Iron dwarf · Shadowforge Senate, Dark Iron clan",
@@ -950,7 +933,6 @@ NS.RegisterNamedMob(7291, {
         { "Status", "Killable" },
     },
     summary = [=[Galgann Firehammer is an elite Dark Iron dwarf mini-boss found in Dig Three in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fire Nova",
@@ -1012,7 +994,7 @@ NS.RegisterNamedMob(7291, {
 -- === END: 7291 ===
 
 -- === ENTRY: 4853 ===
--- generated: f32a00804340
+-- generated: d2d79223d674
 NS.RegisterNamedMob(4853, {
     name = "Stonevault Geomancer",
     subtitle = "Trogg · Stonevault",
@@ -1027,7 +1009,6 @@ NS.RegisterNamedMob(4853, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevault Geomancers are troggs located near and in the Stone Vault in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14034,
@@ -1046,7 +1027,7 @@ NS.RegisterNamedMob(4853, {
 -- === END: 4853 ===
 
 -- === ENTRY: 4850 ===
--- generated: 880ca7655525
+-- generated: c15630b7b88a
 NS.RegisterNamedMob(4850, {
     name = "Stonevault Cave Lurker",
     subtitle = "Trogg · Stonevault",
@@ -1061,7 +1042,6 @@ NS.RegisterNamedMob(4850, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevault Cave Lurkers are troggs found in Dig Two and Map Chamber in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3583,
@@ -1087,7 +1067,7 @@ NS.RegisterNamedMob(4850, {
 -- === END: 4850 ===
 
 -- === ENTRY: 4861 ===
--- generated: 609b24b030b1
+-- generated: 4549612497bb
 NS.RegisterNamedMob(4861, {
     name = "Shrike Bat",
     subtitle = "Bat",
@@ -1101,7 +1081,6 @@ NS.RegisterNamedMob(4861, {
         { "Status", "Killable" },
     },
     summary = [=[Shrike Bats are bats found in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8281,
@@ -1115,7 +1094,7 @@ NS.RegisterNamedMob(4861, {
 -- === END: 4861 ===
 
 -- === ENTRY: 4852 ===
--- generated: edcf48fdb6bf
+-- generated: aba29279dc95
 NS.RegisterNamedMob(4852, {
     name = "Stonevault Oracle",
     subtitle = "Trogg · Stonevault",
@@ -1132,7 +1111,6 @@ NS.RegisterNamedMob(4852, {
     summary = [=[
         Stonevault Oracles are troggs found in the Hall of the Keepers, Dig Two, and Map Chamber in Uldaman.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5605,
@@ -1169,7 +1147,7 @@ NS.RegisterNamedMob(4852, {
 -- === END: 4852 ===
 
 -- === ENTRY: 4848 ===
--- generated: 486ed755d474
+-- generated: 59c8d0abef20
 NS.RegisterNamedMob(4848, {
     name = "Shadowforge Darkcaster",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1184,7 +1162,6 @@ NS.RegisterNamedMob(4848, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowforge Darkcasters are Dark Iron dwarves found in Dig Three in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11981,
@@ -1205,7 +1182,7 @@ NS.RegisterNamedMob(4848, {
 -- === END: 4848 ===
 
 -- === ENTRY: 7030 ===
--- generated: 80d660ec2792
+-- generated: 864743d9d88b
 NS.RegisterNamedMob(7030, {
     name = "Shadowforge Geologist",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1220,7 +1197,6 @@ NS.RegisterNamedMob(7030, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowforge Geologists are Dark Iron dwarves found in Echomok Cavern and Dig Three in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3356,
@@ -1245,7 +1221,7 @@ NS.RegisterNamedMob(7030, {
 -- === END: 7030 ===
 
 -- === ENTRY: 7321 ===
--- generated: f7b76adef4f8
+-- generated: 045f09e6d4c4
 NS.RegisterNamedMob(7321, {
     name = "Stonevault Flameweaver",
     subtitle = "Trogg · Stonevault",
@@ -1260,7 +1236,6 @@ NS.RegisterNamedMob(7321, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevault Flameweavers are troggs located in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7739,
@@ -1288,7 +1263,7 @@ NS.RegisterNamedMob(7321, {
 -- === END: 7321 ===
 
 -- === ENTRY: 7320 ===
--- generated: 3972512a0404
+-- generated: 731ca2363ac7
 NS.RegisterNamedMob(7320, {
     name = "Stonevault Mauler",
     subtitle = "Trogg · Stonevault",
@@ -1303,7 +1278,6 @@ NS.RegisterNamedMob(7320, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevault Maulers are troggs found outside and inside the Hall of the Crafters in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -1322,7 +1296,7 @@ NS.RegisterNamedMob(7320, {
 -- === END: 7320 ===
 
 -- === ENTRY: 4855 ===
--- generated: c8c1c0499df0
+-- generated: 9b3293e12988
 NS.RegisterNamedMob(4855, {
     name = "Stonevault Brawler",
     subtitle = "Trogg · Stonevault",
@@ -1337,7 +1311,6 @@ NS.RegisterNamedMob(4855, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevault Brawlers are troggs located near and in the Stone Vault in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1356,7 +1329,7 @@ NS.RegisterNamedMob(4855, {
 -- === END: 4855 ===
 
 -- === ENTRY: 7290 ===
--- generated: 13d45893341a
+-- generated: 25aaf91fe07f
 NS.RegisterNamedMob(7290, {
     name = "Shadowforge Sharpshooter",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1371,7 +1344,6 @@ NS.RegisterNamedMob(7290, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowforge Sharpshooters are Dark Iron dwarves found in Dig Three in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6685,
@@ -1390,7 +1362,7 @@ NS.RegisterNamedMob(7290, {
 -- === END: 7290 ===
 
 -- === ENTRY: 4847 ===
--- generated: 8151040fdaf5
+-- generated: 9f1ebdffb568
 NS.RegisterNamedMob(4847, {
     name = "Shadowforge Relic Hunter",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1405,7 +1377,6 @@ NS.RegisterNamedMob(4847, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowforge Relic Hunters are Dark Iron dwarves found in Echomok Cavern in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6726,
@@ -1429,7 +1400,7 @@ NS.RegisterNamedMob(4847, {
 -- === END: 4847 ===
 
 -- === ENTRY: 4860 ===
--- generated: 935d03517480
+-- generated: a310d3e85cdd
 NS.RegisterNamedMob(4860, {
     name = "Stone Steward",
     subtitle = "Stone guardian",
@@ -1442,7 +1413,6 @@ NS.RegisterNamedMob(4860, {
         { "Location", "Temple Hall, Uldaman" },
     },
     summary = [=[Stone Stewards are stone guardians found in the Temple Hall in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6524,
@@ -1456,7 +1426,7 @@ NS.RegisterNamedMob(4860, {
 -- === END: 4860 ===
 
 -- === ENTRY: 4857 ===
--- generated: 7c6119534234
+-- generated: 0cb537197de0
 NS.RegisterNamedMob(4857, {
     name = "Stone Keeper",
     subtitle = "Stone guardian",
@@ -1470,7 +1440,6 @@ NS.RegisterNamedMob(4857, {
         { "Status", "Killable" },
     },
     summary = [=[Stone Keepers are stone guardians found in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 9874,
@@ -1489,7 +1458,7 @@ NS.RegisterNamedMob(4857, {
 -- === END: 4857 ===
 
 -- === ENTRY: 24830 ===
--- generated: 9063adc3ded1
+-- generated: 701c0998b865
 NS.RegisterNamedMob(24830, {
     name = "Stonevault Pillager",
     subtitle = "Trogg · Stonevault",
@@ -1504,7 +1473,6 @@ NS.RegisterNamedMob(24830, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevault Pillagers are troggs located in the Hall of the Keepers in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1518,7 +1486,7 @@ NS.RegisterNamedMob(24830, {
 -- === END: 24830 ===
 
 -- === ENTRY: 4849 ===
--- generated: 4dd5ba4d4d5e
+-- generated: 97a7323fad62
 NS.RegisterNamedMob(4849, {
     name = "Shadowforge Archaeologist",
     subtitle = "Dark Iron dwarf · Shadowforge clan",
@@ -1533,7 +1501,6 @@ NS.RegisterNamedMob(4849, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowforge Archaeologists are Dark Iron dwarves located in Dig Three in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -1570,7 +1537,7 @@ NS.RegisterNamedMob(4849, {
 -- === END: 4849 ===
 
 -- === ENTRY: 7175 ===
--- generated: e7b19dac24e6
+-- generated: e4d33935339a
 NS.RegisterNamedMob(7175, {
     name = "Stonevault Ambusher",
     subtitle = "Trogg · Stonevault",
@@ -1585,7 +1552,6 @@ NS.RegisterNamedMob(7175, {
         { "Status", "Killable" },
     },
     summary = [=[Stonevault Ambushers are troggs located in the Hall of the Keepers and Map Chamber in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1656,7 +1622,7 @@ NS.RegisterNamedMob(6906, {
 -- === END: 6906 ===
 
 -- === ENTRY: 4851 ===
--- generated: c0a576714814
+-- generated: 4412b7fda88c
 NS.RegisterNamedMob(4851, {
     name = "Stonevault Rockchewer",
     subtitle = "Trogg · Stonevault",
@@ -1673,7 +1639,6 @@ NS.RegisterNamedMob(4851, {
     summary = [=[
         Stonevault Rockchewers are troggs found in the non-instanced area of Uldaman. They are mostly found in the North Common Hall and South Common Hall areas. They are members of the Stonevault group, found all over the ancient ruins. The troggs have been disturbed by the dwarves' explosives, used while mining. They now prevent any further exploration of the halls.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1691,7 +1656,7 @@ NS.RegisterNamedMob(4851, {
 -- === END: 4851 ===
 
 -- === ENTRY: 10120 ===
--- generated: f30620915ec3
+-- generated: e87ebbc36b1b
 NS.RegisterNamedMob(10120, {
     name = "Vault Warder",
     subtitle = "Stone guardian",
@@ -1705,7 +1670,6 @@ NS.RegisterNamedMob(10120, {
         { "Status", "Killable" },
     },
     summary = [=[Vault Warders are stone guardians found in Uldaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 5568,
@@ -1719,7 +1683,7 @@ NS.RegisterNamedMob(10120, {
 -- === END: 10120 ===
 
 -- === ENTRY: 7022 ===
--- generated: bacfee59739e
+-- generated: 6909b62ef739
 NS.RegisterNamedMob(7022, {
     name = "Venomlash Scorpid",
     subtitle = "Scorpid",
@@ -1733,7 +1697,6 @@ NS.RegisterNamedMob(7022, {
         { "Status", "Killable" },
     },
     summary = [=[Venomlash Scorpids are elite scorpids found in Uldaman. They can be tamed by a hunter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8257,

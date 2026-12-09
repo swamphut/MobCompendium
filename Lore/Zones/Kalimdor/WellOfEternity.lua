@@ -46,7 +46,7 @@ NS.RegisterNamedMob(54500, {
 -- === END: 54500 ===
 
 -- === ENTRY: 54747 ===
--- generated: bf902419a32b
+-- generated: 07cb2eb91b2f
 NS.RegisterNamedMob(54747, {
     name = "Eye of the Legion",
     subtitle = "Eye of Kilrogg",
@@ -62,7 +62,6 @@ NS.RegisterNamedMob(54747, {
     summary = [=[
         Eyes of the Legion are luminescent floating sentry eye mobs that guard the terrace of Azshara's Palace in the Well of Eternity.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fel Flames",
@@ -77,7 +76,7 @@ NS.RegisterNamedMob(54747, {
 -- === END: 54747 ===
 
 -- === ENTRY: 55503 ===
--- generated: 22fc2a462609
+-- generated: 563eecc887e9
 NS.RegisterNamedMob(55503, {
     name = "Legion Demon",
     subtitle = "Felguard",
@@ -94,7 +93,6 @@ NS.RegisterNamedMob(55503, {
     summary = [=[
         Legion Demons are felguard that guard certain points in Well of Eternity. The very first one at the start of the dungeon acts as a minor gear check, the last one can be found guarding the last portal energy focus.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 108479,
@@ -329,7 +327,7 @@ NS.RegisterNamedMob(54969, {
 -- === END: 54969 ===
 
 -- === ENTRY: 55085 ===
--- generated: caeee3e88371
+-- generated: 079983a84ec6
 NS.RegisterNamedMob(55085, {
     name = "Peroth'arn",
     subtitle = "Satyr · Highborne",
@@ -344,7 +342,6 @@ NS.RegisterNamedMob(55085, {
         { "Status", "Killable" },
     },
     summary = [=[Peroth'arn is the first boss to appear in the Well of Eternity instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 104939,
@@ -531,7 +528,7 @@ NS.RegisterNamedMob(56036, {
 -- === END: 56036 ===
 
 -- === ENTRY: 54612 ===
--- generated: 1c3f1f6ad1d2
+-- generated: d30cb79fe3d5
 NS.RegisterNamedMob(54612, {
     name = "Eternal Champion",
     subtitle = "Night elf · Highborne, Queen's Royal Guard",
@@ -551,7 +548,6 @@ NS.RegisterNamedMob(54612, {
 
         They are also found in The Deaths of Chromie scenario dropping Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102260,
@@ -587,7 +583,7 @@ NS.RegisterNamedMob(54728, {
 -- === END: 54728 ===
 
 -- === ENTRY: 55654 ===
--- generated: c82a0394ae7a
+-- generated: 749fb3c97e43
 NS.RegisterNamedMob(55654, {
     name = "Corrupted Arcanist",
     subtitle = "Night elf · Highborne",
@@ -607,7 +603,6 @@ NS.RegisterNamedMob(55654, {
 
         They also appear in The Deaths of Chromie scenario.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107865,
@@ -635,7 +630,7 @@ NS.RegisterNamedMob(55654, {
 -- === END: 55654 ===
 
 -- === ENTRY: 55656 ===
--- generated: e3923c54d34a
+-- generated: 103423f4662d
 NS.RegisterNamedMob(55656, {
     name = "Dreadlord Defender",
     subtitle = "Nathrezim · Burning Legion",
@@ -655,7 +650,6 @@ NS.RegisterNamedMob(55656, {
 
         They also appear during The Deaths of Chromie.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 107840,
@@ -708,7 +702,7 @@ NS.RegisterNamedMob(55762, {
 -- === END: 55762 ===
 
 -- === ENTRY: 54927 ===
--- generated: 33f21f73bbab
+-- generated: 721997b527d0
 NS.RegisterNamedMob(54927, {
     name = "Guardian Demon",
     subtitle = "Terrorguard",
@@ -723,7 +717,6 @@ NS.RegisterNamedMob(54927, {
     summary = [=[
         Guardian Demons are Terrorguard mobs that act as sentry barriers in Well of Eternity. If they catch you or one of your group members unstealthed, they will quickly wipe you and your group.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102561,
@@ -780,7 +773,7 @@ NS.RegisterNamedMob(55739, {
 -- === END: 55739 ===
 
 -- === ENTRY: 54884 ===
--- generated: 23acf6269bb9
+-- generated: 5e764e836c2b
 NS.RegisterNamedMob(54884, {
     name = "Enchanted Magus",
     subtitle = "Night elf · Queen's Royal Guard, Highborne",
@@ -798,7 +791,6 @@ NS.RegisterNamedMob(54884, {
     summary = [=[
         Queen Azshara commands two of her six Enchanted Magi to attack the players during her ecounter. When the players defeat an Enchanted Magus or enough time elapses, another two Magi enter combat. Each Enchanted Magi possesses one of three schools of magic. When the players defeat all of the Enchanted Magi, Queen Azshara retreats from combat and the players complete the encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102478,
@@ -865,7 +857,7 @@ NS.RegisterNamedMob(54884, {
 -- === END: 54884 ===
 
 -- === ENTRY: enchanted_highmistress ===
--- generated: 0631cb322030
+-- generated: 58034caf2fd2
 NS.RegisterNamedMob("enchanted_highmistress", {
     name = "Enchanted Highmistress",
     subtitle = "Night elf · Highborne, Queen's Royal Guard",
@@ -884,7 +876,6 @@ NS.RegisterNamedMob("enchanted_highmistress", {
 
         They also appear in The Deaths of Chromie dropping Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102263,
@@ -917,7 +908,7 @@ NS.RegisterNamedMob("enchanted_highmistress", {
 -- === END: enchanted_highmistress ===
 
 -- === ENTRY: 55510 ===
--- generated: e8fb0bf4316b
+-- generated: e6ff6b325c7d
 NS.RegisterNamedMob(55510, {
     name = "Abyssal Doombringer",
     subtitle = "Abyssal · Burning Legion",
@@ -935,7 +926,6 @@ NS.RegisterNamedMob(55510, {
     summary = [=[
         Abyssal Doombringers are abyssals that can be seen incinerating the night elven villages near the Shores of the Well in Well of Eternity. A single Abyssal Doombringer is fought.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 103992,
@@ -953,7 +943,7 @@ NS.RegisterNamedMob(55510, {
 -- === END: 55510 ===
 
 -- === ENTRY: 55519 ===
--- generated: b7ae8340aad4
+-- generated: e5745cf8a611
 NS.RegisterNamedMob(55519, {
     name = "Doomguard Annihilator",
     subtitle = "Terrorguard · Burning Legion",
@@ -973,7 +963,6 @@ NS.RegisterNamedMob(55519, {
 
         They also appear in The Deaths of Chromie dripping Sands of Time.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 248275,
@@ -1019,7 +1008,7 @@ NS.RegisterNamedMob(56002, {
 -- === END: 56002 ===
 
 -- === ENTRY: 54645 ===
--- generated: 69a5817c4603
+-- generated: 21007233622d
 NS.RegisterNamedMob(54645, {
     name = "Royal Handmaiden",
     subtitle = "Night elf",
@@ -1035,7 +1024,6 @@ NS.RegisterNamedMob(54645, {
     summary = [=[
         Royal Handmaidens are Highborne elven mobs walking the glass terrace of Azshara's Palace in Well of Eternity. They are Azshara's personal servants.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102233,
@@ -1081,7 +1069,7 @@ NS.RegisterNamedMob(56073, {
 -- === END: 56073 ===
 
 -- === ENTRY: 55453 ===
--- generated: 1fc794664761
+-- generated: 35b60d88790f
 NS.RegisterNamedMob(55453, {
     name = "Shadowbat",
     subtitle = "Bat",
@@ -1100,7 +1088,6 @@ NS.RegisterNamedMob(55453, {
 
         The Shadow Bat was used as mounts by the Highborne loyal to Queen Azshara and Sargeras in the War of the Ancients. These mounts could attack their targets with their claws and teeth, and seemed to disappear and reappear at random like ghosts. Varo'then led his soldiers, who rode these bats, against the Dragons. It wasn't until Malfurion, who was riding atop a dragon, threw a cloud of seeds which stuck onto the bats, that they were finally revealed. This helped the Dragons and their riders to fight their enemy, although the shadow bat creatures were still elusive and in high numbers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 103763,
@@ -1116,7 +1103,7 @@ NS.RegisterNamedMob(55453, {
 -- === END: 55453 ===
 
 -- === ENTRY: 54853 ===
--- generated: ce2068396194
+-- generated: ba2d38343f6e
 NS.RegisterNamedMob(54853, {
     name = "Queen Azshara (tactics)",
     subtitle = "Night elf",
@@ -1130,7 +1117,6 @@ NS.RegisterNamedMob(54853, {
         { "Status", "Defeatable" },
     },
     summary = [=[Queen Azshara is the second boss to appear in the Well of Eternity instance.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 102915,

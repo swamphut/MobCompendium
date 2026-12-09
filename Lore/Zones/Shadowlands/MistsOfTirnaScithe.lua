@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 173714 ===
--- generated: 49f4d350d371
+-- generated: 1101bcc6cac2
 NS.RegisterNamedMob(173714, {
     name = "Mistveil Nightblossom",
     subtitle = "Mandragora",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(173714, {
         { "Status", "Killable" },
     },
     summary = [=[Mistveil Nightblossoms are mandragoras located in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340279,
@@ -41,7 +40,7 @@ NS.RegisterNamedMob(173714, {
 -- === END: 173714 ===
 
 -- === ENTRY: 173720 ===
--- generated: 221b00f8fa7a
+-- generated: 0198b3c598d5
 NS.RegisterNamedMob(173720, {
     name = "Mistveil Gorgegullet",
     subtitle = "Ardenweald toad",
@@ -55,7 +54,6 @@ NS.RegisterNamedMob(173720, {
         { "Status", "Killable" },
     },
     summary = [=[Mistveil Gorgegullets are ardenweald toads located in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340305,
@@ -83,7 +81,7 @@ NS.RegisterNamedMob(173720, {
 -- === END: 173720 ===
 
 -- === ENTRY: 164926 ===
--- generated: f7aff7965f2a
+-- generated: 7501c2a3d123
 NS.RegisterNamedMob(164926, {
     name = "Drust Boughbreaker",
     subtitle = "Drust",
@@ -97,7 +95,6 @@ NS.RegisterNamedMob(164926, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Boughbreakers are Drust located in the Oaken Assembly in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324923,
@@ -151,7 +148,7 @@ NS.RegisterNamedMob(164501, {
 -- === END: 164501 ===
 
 -- === ENTRY: 166275 ===
--- generated: 5c81ce984345
+-- generated: 40a56c11cf37
 NS.RegisterNamedMob(166275, {
     name = "Mistveil Shaper",
     subtitle = "Sylvar",
@@ -165,7 +162,6 @@ NS.RegisterNamedMob(166275, {
         { "Status", "Killable" },
     },
     summary = [=[Mistveil Shapers are sylvar located in the Mistveil Tangle in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324776,
@@ -188,7 +184,7 @@ NS.RegisterNamedMob(166275, {
 -- === END: 166275 ===
 
 -- === ENTRY: 166276 ===
--- generated: d352a7d01371
+-- generated: 746e542a4905
 NS.RegisterNamedMob(166276, {
     name = "Mistveil Guardian",
     subtitle = "Vorkai",
@@ -202,7 +198,6 @@ NS.RegisterNamedMob(166276, {
         { "Status", "Killable" },
     },
     summary = [=[Mistveil Guardians are vorkai located in the Mistveil Tangle in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324859,
@@ -225,7 +220,7 @@ NS.RegisterNamedMob(166276, {
 -- === END: 166276 ===
 
 -- === ENTRY: 166299 ===
--- generated: 1a75b9383f7e
+-- generated: 1d941db80942
 NS.RegisterNamedMob(166299, {
     name = "Mistveil Tender",
     subtitle = "Sylvar",
@@ -239,7 +234,6 @@ NS.RegisterNamedMob(166299, {
         { "Status", "Killable" },
     },
     summary = [=[Mistveil Tenders are sylvar located in the Mistveil Tangle in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324859,
@@ -262,7 +256,7 @@ NS.RegisterNamedMob(166299, {
 -- === END: 166299 ===
 
 -- === ENTRY: 166304 ===
--- generated: a8711494e660
+-- generated: e9d8878052da
 NS.RegisterNamedMob(166304, {
     name = "Mistveil Stinger",
     subtitle = "Ardenmoth",
@@ -276,7 +270,6 @@ NS.RegisterNamedMob(166304, {
         { "Status", "Killable" },
     },
     summary = [=[Mistveil Stingers are ardenmoths located in the Mistveil Tangle in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325223,
@@ -299,7 +292,7 @@ NS.RegisterNamedMob(166304, {
 -- === END: 166304 ===
 
 -- === ENTRY: 164920 ===
--- generated: ebd9ee7c44af
+-- generated: 2b1f1077da9d
 NS.RegisterNamedMob(164920, {
     name = "Drust Soulcleaver",
     subtitle = "Drust",
@@ -314,7 +307,6 @@ NS.RegisterNamedMob(164920, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Soulcleavers are Drust located in the Oaken Assembly in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322569,
@@ -335,7 +327,7 @@ NS.RegisterNamedMob(164920, {
 -- === END: 164920 ===
 
 -- === ENTRY: 165251 ===
--- generated: 4ef7f9845fd1
+-- generated: 1ea02daed5bf
 NS.RegisterNamedMob(165251, {
     name = "Illusionary Vulpin",
     subtitle = "Vulpin",
@@ -349,7 +341,6 @@ NS.RegisterNamedMob(165251, {
         { "Status", "Killable" },
     },
     summary = [=[Illusionary Vulpin are vulpin located in Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321891,
@@ -370,7 +361,7 @@ NS.RegisterNamedMob(165251, {
 -- === END: 165251 ===
 
 -- === ENTRY: 163058 ===
--- generated: 25dd9c25c9cf
+-- generated: ebea027074dc
 NS.RegisterNamedMob(163058, {
     name = "Mistveil Defender",
     subtitle = "Vorkai",
@@ -385,7 +376,6 @@ NS.RegisterNamedMob(163058, {
         { "Status", "Killable" },
     },
     summary = [=[Mistveil Defenders are vorkai located in the Mistveil Tangle in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 324859,
@@ -423,7 +413,7 @@ NS.RegisterNamedMob(163058, {
 -- === END: 163058 ===
 
 -- === ENTRY: 164921 ===
--- generated: 37648b177fc9
+-- generated: d5199cd884b7
 NS.RegisterNamedMob(164921, {
     name = "Drust Harvester",
     subtitle = "Drust",
@@ -437,7 +427,6 @@ NS.RegisterNamedMob(164921, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Harvesters are Drust located in the Oaken Assembly in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322938,
@@ -458,7 +447,7 @@ NS.RegisterNamedMob(164921, {
 -- === END: 164921 ===
 
 -- === ENTRY: 165111 ===
--- generated: bb7c078ca3ef
+-- generated: 534e1a2defb0
 NS.RegisterNamedMob(165111, {
     name = "Drust Spiteclaw",
     subtitle = "Drust",
@@ -472,7 +461,6 @@ NS.RegisterNamedMob(165111, {
         { "Status", "Killable" },
     },
     summary = [=[Drust Spiteclaws are Drust located in the Oaken Assembly in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 323020,
@@ -564,7 +552,7 @@ NS.RegisterNamedMob(164567, {
 -- === END: 164567 ===
 
 -- === ENTRY: 166301 ===
--- generated: ec37712104eb
+-- generated: 6ce0748c146d
 NS.RegisterNamedMob(166301, {
     name = "Mistveil Stalker",
     subtitle = "Vulpin",
@@ -578,7 +566,6 @@ NS.RegisterNamedMob(166301, {
         { "Status", "Killable" },
     },
     summary = [=[Mistveil Stalkers are vulpin located in the Mistveil Tangle in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325021,
@@ -594,7 +581,7 @@ NS.RegisterNamedMob(166301, {
 -- === END: 166301 ===
 
 -- === ENTRY: 173655 ===
--- generated: 70a6be99b31a
+-- generated: 9fbba187def5
 NS.RegisterNamedMob(173655, {
     name = "Mistveil Matriarch",
     subtitle = "Veilwing",
@@ -608,7 +595,6 @@ NS.RegisterNamedMob(173655, {
         { "Status", "Killable" },
     },
     summary = [=[Mistveil Matriarch is a veilwing located in the Mistveil Tangle in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340189,
@@ -638,7 +624,7 @@ NS.RegisterNamedMob(173655, {
 -- === END: 173655 ===
 
 -- === ENTRY: 165560 ===
--- generated: 86db66f5097a
+-- generated: 796798790fe2
 NS.RegisterNamedMob(165560, {
     name = "Gormling Larva (Mists of Tirna Scithe)",
     subtitle = "Gorm",
@@ -654,7 +640,6 @@ NS.RegisterNamedMob(165560, {
     summary = [=[
         Gormling Larvae are gormlings summoned by Tred'ova in the Mists of Tirna Scithe. They will fixate on players that are marked by Tred'ova with Marked Prey.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326308,
@@ -670,7 +655,7 @@ NS.RegisterNamedMob(165560, {
 -- === END: 165560 ===
 
 -- === ENTRY: 165108 ===
--- generated: 741b5e574442
+-- generated: c0b12a541676
 NS.RegisterNamedMob(165108, {
     name = "Illusionary Clone",
     subtitle = "Projection",
@@ -686,7 +671,6 @@ NS.RegisterNamedMob(165108, {
     summary = [=[
         Illusionary Clones are faerie projections summoned by Mistcaller at the Mistveil Tangle in the Mists of Tirna Scithe.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321725,
@@ -712,7 +696,7 @@ NS.RegisterNamedMob(165108, {
 -- === END: 165108 ===
 
 -- === ENTRY: 167116 ===
--- generated: 6bfde008548b
+-- generated: 03f2ac84ef5a
 NS.RegisterNamedMob(167116, {
     name = "Spinemaw Reaver",
     subtitle = "Gorm flyer",
@@ -726,7 +710,6 @@ NS.RegisterNamedMob(167116, {
         { "Status", "Killable" },
     },
     summary = [=[Spinemaw Reavers are gorm flyer located at Tirna Scithe in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326092,
@@ -749,7 +732,7 @@ NS.RegisterNamedMob(167116, {
 -- === END: 167116 ===
 
 -- === ENTRY: 167113 ===
--- generated: f53eb7c1b195
+-- generated: def969c69726
 NS.RegisterNamedMob(167113, {
     name = "Spinemaw Acidgullet",
     subtitle = "Gorm",
@@ -763,7 +746,6 @@ NS.RegisterNamedMob(167113, {
         { "Status", "Killable" },
     },
     summary = [=[Spinemaw Acidgullets are gorm located at Tirna Scithe in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 325418,
@@ -779,7 +761,7 @@ NS.RegisterNamedMob(167113, {
 -- === END: 167113 ===
 
 -- === ENTRY: 167111 ===
--- generated: 8cb8fa84f062
+-- generated: 12528a6c3755
 NS.RegisterNamedMob(167111, {
     name = "Spinemaw Staghorn",
     subtitle = "Gorm",
@@ -793,7 +775,6 @@ NS.RegisterNamedMob(167111, {
         { "Status", "Killable" },
     },
     summary = [=[Spinemaw Staghorns are gorm located at Tirna Scithe in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 340544,
@@ -814,7 +795,7 @@ NS.RegisterNamedMob(167111, {
 -- === END: 167111 ===
 
 -- === ENTRY: 164517 ===
--- generated: 85b76b7c9268
+-- generated: e42df89ff2ed
 NS.RegisterNamedMob(164517, {
     name = "Tred'ova",
     subtitle = "Gorm",
@@ -828,7 +809,6 @@ NS.RegisterNamedMob(164517, {
         { "Status", "Killable" },
     },
     summary = [=[Tred'ova is the last boss of the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 322450,
@@ -940,7 +920,7 @@ NS.RegisterNamedMob(164517, {
 -- === END: 164517 ===
 
 -- === ENTRY: 172312 ===
--- generated: 9385e498bf59
+-- generated: 80f666479ea7
 NS.RegisterNamedMob(172312, {
     name = "Spinemaw Gorger",
     subtitle = "Gorm",
@@ -955,7 +935,6 @@ NS.RegisterNamedMob(172312, {
         { "Status", "Killable" },
     },
     summary = [=[Spinemaw Gorgers are gorm located at Tirna Scithe in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326021,
@@ -981,7 +960,7 @@ NS.RegisterNamedMob(172312, {
 -- === END: 172312 ===
 
 -- === ENTRY: 164929 ===
--- generated: e66834a2b89d
+-- generated: 1b57b854e1f5
 NS.RegisterNamedMob(164929, {
     name = "Tirnenn Villager",
     subtitle = "Tirnenn",
@@ -997,7 +976,6 @@ NS.RegisterNamedMob(164929, {
     summary = [=[
         Tirnenn Villagers are located in the Oaken Assembly in the Mists of Tirna Scithe. Some have been enslaved by Drust magic and will stay hostile until weakened.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 321968,
@@ -1035,7 +1013,7 @@ NS.RegisterNamedMob(164929, {
 -- === END: 164929 ===
 
 -- === ENTRY: 167117 ===
--- generated: eada2b30f607
+-- generated: 1c8c59aaebb3
 NS.RegisterNamedMob(167117, {
     name = "Spinemaw Larva",
     subtitle = "Gorm",
@@ -1049,7 +1027,6 @@ NS.RegisterNamedMob(167117, {
         { "Status", "Killable" },
     },
     summary = [=[Spinemaw Larvae are gormlings located at Tirna Scithe in the Mists of Tirna Scithe.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 326018,
@@ -1063,7 +1040,7 @@ NS.RegisterNamedMob(167117, {
 -- === END: 167117 ===
 
 -- === ENTRY: 172992 ===
--- generated: 461b0e5bb87d
+-- generated: 22c6debf708b
 NS.RegisterNamedMob(172992, {
     name = "Overgrown Hydra",
     subtitle = "Mandragora",
@@ -1079,7 +1056,6 @@ NS.RegisterNamedMob(172992, {
     summary = [=[
         Overgrown Hydras are mandragoras that spawn from Hydra Seeds at the Oaken Assembly in the Mists of Tirna Scithe during the Ingra Maloch encounter on Mythic difficulty. To get a Hydra Seed, at least one of the players in the party has to be of the Night Fae Covenant. This will give access to a secret area to the left just before the boss area which has these seeds along with mushrooms that give buffs. The Hydra Seed then has to be brought into the boss area, where it has to be hit 10 times by Droman Oulfarran's Tears of the Forest ability. This will then cause an Overgrown Hydra to spawn from the seed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 338359,

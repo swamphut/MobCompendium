@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 80678 ===
--- generated: 4adcd9308ba0
+-- generated: 41529e9e9b3a
 NS.RegisterNamedMob(80678, {
     name = "Black Iron Flame Reaver",
     subtitle = "Orc · Iron Horde, Black Iron",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(80678, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Flame Reavers are orcs located in the Spire Throne of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163057,
@@ -42,7 +41,7 @@ NS.RegisterNamedMob(80678, {
 -- === END: 80678 ===
 
 -- === ENTRY: 76179 ===
--- generated: 684a4c855158
+-- generated: 2d34168f6a2b
 NS.RegisterNamedMob(76179, {
     name = "Black Iron Grunt",
     subtitle = "Orc · Iron Horde, Black Iron",
@@ -57,7 +56,6 @@ NS.RegisterNamedMob(76179, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Grunts are orcs located in the Dragonspire Hall of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153832,
@@ -84,7 +82,7 @@ NS.RegisterNamedMob(76179, {
 -- === END: 76179 ===
 
 -- === ENTRY: 76935 ===
--- generated: f51b1bf1c16f
+-- generated: bb93338a3635
 NS.RegisterNamedMob(76935, {
     name = "Black Iron Drake-Keeper",
     subtitle = "Ogre · Iron Horde, Black Iron",
@@ -99,7 +97,6 @@ NS.RegisterNamedMob(76935, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Drake-Keepers are ogres located in the Furnace of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155356,
@@ -115,7 +112,7 @@ NS.RegisterNamedMob(76935, {
 -- === END: 76935 ===
 
 -- === ENTRY: 82429 ===
--- generated: 4bc77f240372
+-- generated: 83fe6ec1e9aa
 NS.RegisterNamedMob(82429, {
     name = "Black Iron Wyrm Rider",
     subtitle = "Orc · Iron Horde, Black Iron",
@@ -133,7 +130,6 @@ NS.RegisterNamedMob(82429, {
     summary = [=[
         Black Iron Wyrm Riders are orcs of the Black Iron union located in the Upper Blackrock Spire. They are mounted on adult dragons.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chain Pull",
@@ -173,7 +169,7 @@ NS.RegisterNamedMob(80347, {
 -- === END: 80347 ===
 
 -- === ENTRY: 84475 ===
--- generated: 8d0055f7dd66
+-- generated: ed49b0c9769e
 NS.RegisterNamedMob(84475, {
     name = "Black Iron Dreadweaver",
     subtitle = "Orc · Dragonmaw clan, Iron Horde, Black Iron",
@@ -191,7 +187,6 @@ NS.RegisterNamedMob(84475, {
     summary = [=[
         Black Iron Dreadweavers are orcs located in the Blackrock Stadium and Hall of Blackhand in Upper Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155587,
@@ -215,7 +210,7 @@ NS.RegisterNamedMob(84475, {
 -- === END: 84475 ===
 
 -- === ENTRY: 77036 ===
--- generated: e50668e93cb3
+-- generated: 2b33b3a119a4
 NS.RegisterNamedMob(77036, {
     name = "Black Iron Summoner",
     subtitle = "Orc · Dragonmaw clan, Iron Horde, Black Iron",
@@ -230,7 +225,6 @@ NS.RegisterNamedMob(77036, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Summoners are orcs located in the Blackrock Stadium of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155590,
@@ -259,7 +253,7 @@ NS.RegisterNamedMob(77036, {
 -- === END: 77036 ===
 
 -- === ENTRY: 76176 ===
--- generated: 976dae8ea0da
+-- generated: ab19bd629cda
 NS.RegisterNamedMob(76176, {
     name = "Black Iron Berserker",
     subtitle = "Orc · Iron Horde, Black Iron",
@@ -274,7 +268,6 @@ NS.RegisterNamedMob(76176, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Berserkers are orcs located in the Dragonspire Hall of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153909,
@@ -295,7 +288,7 @@ NS.RegisterNamedMob(76176, {
 -- === END: 76176 ===
 
 -- === ENTRY: 77033 ===
--- generated: e35cc02ecead
+-- generated: eb10458ee5fd
 NS.RegisterNamedMob(77033, {
     name = "Black Iron Siegebreaker",
     subtitle = "Ogre · Iron Horde, Black Iron",
@@ -310,7 +303,6 @@ NS.RegisterNamedMob(77033, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Siegebreakers are ogres located in the Hall of Blackhand of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 81173,
@@ -331,7 +323,7 @@ NS.RegisterNamedMob(77033, {
 -- === END: 77033 ===
 
 -- === ENTRY: 77037 ===
--- generated: 48b18a3acf71
+-- generated: 371e20dfcf6c
 NS.RegisterNamedMob(77037, {
     name = "Black Iron Elite",
     subtitle = "Orc · Dragonmaw clan, Iron Horde, Black Iron",
@@ -346,7 +338,6 @@ NS.RegisterNamedMob(77037, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Elites are orcs located in the Hall of Blackhand of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155584,
@@ -370,7 +361,7 @@ NS.RegisterNamedMob(77037, {
 -- === END: 77037 ===
 
 -- === ENTRY: 76151 ===
--- generated: 92f9088981e0
+-- generated: 1ccad5ff6dfc
 NS.RegisterNamedMob(76151, {
     name = "Black Iron Warcaster",
     subtitle = "Orc · Iron Horde, Black Iron",
@@ -385,7 +376,6 @@ NS.RegisterNamedMob(76151, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Warcasters are orcs located in the Dragonspire Hall of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153642,
@@ -404,7 +394,7 @@ NS.RegisterNamedMob(76151, {
 -- === END: 76151 ===
 
 -- === ENTRY: 76100 ===
--- generated: e646c63e0367
+-- generated: 9389fddb4216
 NS.RegisterNamedMob(76100, {
     name = "Black Iron Alchemist",
     subtitle = "Orc · Dragonmaw clan, Iron Horde, Black Iron",
@@ -419,7 +409,6 @@ NS.RegisterNamedMob(76100, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Alchemists are Dragonmaw orcs located in the Rookery of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155498,
@@ -433,7 +422,7 @@ NS.RegisterNamedMob(76100, {
 -- === END: 76100 ===
 
 -- === ENTRY: 84462 ===
--- generated: 3d8fc6fa2d3c
+-- generated: f457fcf7a99b
 NS.RegisterNamedMob(84462, {
     name = "Black Iron Veteran",
     subtitle = "Orc · Dragonmaw clan, Iron Horde, Black Iron",
@@ -451,7 +440,6 @@ NS.RegisterNamedMob(84462, {
     summary = [=[
         Black Iron Veterans are orcs located in the Blackrock Stadium and Hall of Blackhand of Upper Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155575,
@@ -472,7 +460,7 @@ NS.RegisterNamedMob(84462, {
 -- === END: 84462 ===
 
 -- === ENTRY: 76599 ===
--- generated: 0213036983d0
+-- generated: 0c1377d40a54
 NS.RegisterNamedMob(76599, {
     name = "Black Iron Groundshaker",
     subtitle = "Ogre · Iron Horde, Black Iron",
@@ -487,7 +475,6 @@ NS.RegisterNamedMob(76599, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Groundshakers are ogres located in Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154827,
@@ -501,7 +488,7 @@ NS.RegisterNamedMob(76599, {
 -- === END: 76599 ===
 
 -- === ENTRY: 76101 ===
--- generated: a04d8680f02a
+-- generated: fdb3b6a74475
 NS.RegisterNamedMob(76101, {
     name = "Black Iron Engineer",
     subtitle = "Orc · Dragonmaw clan, Iron Horde, Black Iron",
@@ -516,7 +503,6 @@ NS.RegisterNamedMob(76101, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Engineers are Dragonmaw orcs located in the Rookery of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155505,
@@ -532,7 +518,7 @@ NS.RegisterNamedMob(76101, {
 -- === END: 76101 ===
 
 -- === ENTRY: 82418 ===
--- generated: 31ffad6f6814
+-- generated: 981e4b2c25e7
 NS.RegisterNamedMob(82418, {
     name = "Black Iron Rageguard",
     subtitle = "Orc · Iron Horde, Black Iron, alternate Blackrock clan",
@@ -547,7 +533,6 @@ NS.RegisterNamedMob(82418, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Rageguards are orcs located on the bridge in the Molten Span in Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 165944,
@@ -577,7 +562,7 @@ NS.RegisterNamedMob(82418, {
 -- === END: 82418 ===
 
 -- === ENTRY: 76157 ===
--- generated: 5cf825217907
+-- generated: 6fab8eb1b40f
 NS.RegisterNamedMob(76157, {
     name = "Black Iron Leadbelcher",
     subtitle = "Orc · Iron Horde, Black Iron, Dragonmaw clan",
@@ -594,7 +579,6 @@ NS.RegisterNamedMob(76157, {
     summary = [=[
         Black Iron Leadbelchers are orcs located in the Dragonspire Hall of Upper Blackrock Spire. Some of them are from the Dragonmaw clan.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153981,
@@ -665,7 +649,7 @@ NS.RegisterNamedMob(76773, {
 -- === END: 76773 ===
 
 -- === ENTRY: 80649 ===
--- generated: cc760640bdaf
+-- generated: 6b572ecef8ed
 NS.RegisterNamedMob(80649, {
     name = "Black Iron Wyrmcaller",
     subtitle = "Orc · Iron Horde, Black Iron",
@@ -680,7 +664,6 @@ NS.RegisterNamedMob(80649, {
         { "Status", "Killable" },
     },
     summary = [=[Black Iron Wyrmcallers are orcs located in the Spire Throne of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 163007,
@@ -708,7 +691,7 @@ NS.RegisterNamedMob(80649, {
 -- === END: 80649 ===
 
 -- === ENTRY: 76585 ===
--- generated: 1c30c0c576b6
+-- generated: 3c47b30ab459
 NS.RegisterNamedMob(76585, {
     name = "Ragewing the Untamed",
     subtitle = "Proto-dragon",
@@ -724,7 +707,6 @@ NS.RegisterNamedMob(76585, {
     summary = [=[
         Ragewing the Untamed is a proto-dragon boss located in the Hall of Blackhand in Upper Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Engulfing Fire",
@@ -825,7 +807,7 @@ NS.RegisterNamedMob(82480, {
 -- === END: 82480 ===
 
 -- === ENTRY: 76413 ===
--- generated: 24efe9a2d9db
+-- generated: 3dfb3409ffee
 NS.RegisterNamedMob(76413, {
     name = "Orebender Gor'ashan",
     subtitle = "Orc · Iron Horde",
@@ -841,7 +823,6 @@ NS.RegisterNamedMob(76413, {
         { "Status", "Killable" },
     },
     summary = [=[Orebender Gor'ashan is the first boss in Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Power Conduit",
@@ -947,7 +928,7 @@ NS.RegisterNamedMob(76413, {
 -- === END: 76413 ===
 
 -- === ENTRY: 77120 ===
--- generated: 65650eff3a48
+-- generated: cbc6e438320b
 NS.RegisterNamedMob(77120, {
     name = "Warlord Zaela (tactics)",
     subtitle = "Orc",
@@ -961,7 +942,6 @@ NS.RegisterNamedMob(77120, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Zaela is the final boss of Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Destructive Smite",
@@ -1089,7 +1069,7 @@ NS.RegisterNamedMob(77120, {
 -- === END: 77120 ===
 
 -- === ENTRY: 77180 ===
--- generated: d1d445b1b8e4
+-- generated: 260195c76d97
 NS.RegisterNamedMob(77180, {
     name = "Emberscale Ironflight",
     subtitle = "Proto-dragon",
@@ -1106,7 +1086,6 @@ NS.RegisterNamedMob(77180, {
     summary = [=[
         Emberscale Ironflight are proto-drakes found in the Spire Throne and The Molten Span, Upper Blackrock Spire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 162905,
@@ -1226,7 +1205,7 @@ NS.RegisterNamedMob(76021, {
 -- === END: 76021 ===
 
 -- === ENTRY: 82556 ===
--- generated: f8606a2005ae
+-- generated: 51b51605f0d6
 NS.RegisterNamedMob(82556, {
     name = "Drakonid Monstrosity",
     subtitle = "Drakonid",
@@ -1243,7 +1222,6 @@ NS.RegisterNamedMob(82556, {
     summary = [=[
         Drakonid Monstrosities are drakonid located in Upper Blackrock Spire. They use Dragonmen Aberrations models. A few can be seen, from above, down in Hordemar City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 155037,
@@ -1319,7 +1297,7 @@ NS.RegisterNamedMob(76801, {
 -- === END: 76801 ===
 
 -- === ENTRY: 76181 ===
--- generated: 4e36e6a996fc
+-- generated: 7ca9c9ae60d2
 NS.RegisterNamedMob(76181, {
     name = "Ragemaw Worg",
     subtitle = "Worg · Iron Horde",
@@ -1334,7 +1312,6 @@ NS.RegisterNamedMob(76181, {
         { "Status", "Killable" },
     },
     summary = [=[Ragemaw Worgs are worgs located in Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154017,
@@ -1355,7 +1332,7 @@ NS.RegisterNamedMob(76181, {
 -- === END: 76181 ===
 
 -- === ENTRY: 77096 ===
--- generated: 76789d08c4fd
+-- generated: 77f77e73819d
 NS.RegisterNamedMob(77096, {
     name = "Vilemaw Hatchling",
     subtitle = "Rylak · Iron Horde",
@@ -1370,7 +1347,6 @@ NS.RegisterNamedMob(77096, {
         { "Status", "Killable" },
     },
     summary = [=[Vilemaw Hatchlings are rylaks located in Upper Blackrock Spire.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 161406,
@@ -1407,7 +1383,7 @@ NS.RegisterNamedMob(80098, {
 -- === END: 80098 ===
 
 -- === ENTRY: 77081 ===
--- generated: 35ed7695a40a
+-- generated: 49bf16ce76bc
 NS.RegisterNamedMob(77081, {
     name = "The Lanticore",
     subtitle = "Unknown",
@@ -1422,7 +1398,6 @@ NS.RegisterNamedMob(77081, {
     summary = [=[
         The Lanticore is a hydra-like creature that very rarely spawns in the Rookery in Upper Blackrock Spire. No one knows what deep part of Blackwing Descent the Lanticore was kept in, but it probably smelled pretty awful.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8269,
@@ -1445,7 +1420,7 @@ NS.RegisterNamedMob(77081, {
 -- === END: 77081 ===
 
 -- === ENTRY: 77927 ===
--- generated: d4d6f95cb11f
+-- generated: 04ab74732c5f
 NS.RegisterNamedMob(77927, {
     name = "Son of the Beast",
     subtitle = "Core hound",
@@ -1461,7 +1436,6 @@ NS.RegisterNamedMob(77927, {
     summary = [=[
         Son of the Beast is a core hound located at Upper Blackrock Spire. He is the end goal of Leeroy Jenkins. Killing him without Leeroy dying will award the commander Leeroy as a follower.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 157347,
@@ -1607,7 +1581,7 @@ NS.RegisterNamedMob(78775, {
 -- === END: 78775 ===
 
 -- === ENTRY: 76314 ===
--- generated: a83a6589d5ff
+-- generated: 6bcc5f5dd712
 NS.RegisterNamedMob(76314, {
     name = "Sentry Cannon",
     subtitle = "Cannon",
@@ -1623,7 +1597,6 @@ NS.RegisterNamedMob(76314, {
     summary = [=[
         Sentry Cannons are mounted cannons found at the Dragonspire Hall in Upper Blackrock Spire. They are neutral and unattackable at first, but nearby Black Iron Leadbelchers will attempt to activate them, turning them hostile and attackable.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 154178,

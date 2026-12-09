@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 29128 ===
--- generated: 32317bb692da
+-- generated: 0835382970ef
 NS.RegisterNamedMob(29128, {
     name = "Anub'ar Prime Guard",
     subtitle = "Crypt fiend · Anub'ar",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(29128, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Prime Guards are crypt fiends found in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54314,
@@ -76,7 +75,7 @@ NS.RegisterNamedMob(28922, {
 -- === END: 28922 ===
 
 -- === ENTRY: anubar_champion ===
--- generated: ec969c81badc
+-- generated: c2bc388ed327
 NS.RegisterNamedMob("anubar_champion", {
     name = "Anub'ar Champion",
     subtitle = "Crypt fiend · Anub'ar",
@@ -91,7 +90,6 @@ NS.RegisterNamedMob("anubar_champion", {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Champions are crypt fiends found in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 53394,
@@ -133,7 +131,7 @@ NS.RegisterNamedMob(29340, {
 -- === END: 29340 ===
 
 -- === ENTRY: 28733 ===
--- generated: a9e95700e2e9
+-- generated: 4758399aed39
 NS.RegisterNamedMob(28733, {
     name = "Anub'ar Shadowcaster",
     subtitle = "Crypt fiend · Anub'ar",
@@ -148,7 +146,6 @@ NS.RegisterNamedMob(28733, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Shadowcasters are crypt fiends found in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52534,
@@ -167,7 +164,7 @@ NS.RegisterNamedMob(28733, {
 -- === END: 28733 ===
 
 -- === ENTRY: 29217 ===
--- generated: f22148f94f89
+-- generated: d0eb287f27be
 NS.RegisterNamedMob(29217, {
     name = "Anub'ar Venomancer",
     subtitle = "Crypt fiend · Anub'ar",
@@ -184,7 +181,6 @@ NS.RegisterNamedMob(29217, {
     summary = [=[
         Anub'ar Venomancers are crypt fiend venomancers that can be found in Azjol-Nerub. They take part in the Anub'arak encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 53617,
@@ -211,7 +207,7 @@ NS.RegisterNamedMob(29217, {
 -- === END: 29217 ===
 
 -- === ENTRY: 28734 ===
--- generated: 47a2c2360214
+-- generated: e958637c4e26
 NS.RegisterNamedMob(28734, {
     name = "Anub'ar Skirmisher",
     subtitle = "Crypt fiend · Anub'ar",
@@ -226,7 +222,6 @@ NS.RegisterNamedMob(28734, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Skirmishers are crypt fiends found in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52540,
@@ -240,7 +235,7 @@ NS.RegisterNamedMob(28734, {
 -- === END: 28734 ===
 
 -- === ENTRY: 29120 ===
--- generated: d1c7101a40dd
+-- generated: f2fa6ac7ffa7
 NS.RegisterNamedMob(29120, {
     name = "Anub'arak (tactics)",
     subtitle = "Crypt lord",
@@ -254,7 +249,6 @@ NS.RegisterNamedMob(29120, {
         { "Status", "Defeatable" },
     },
     summary = [=[Anub'arak is the third and final boss of Azjol-Nerub, an instance in the Dragonblight.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Carrion Beetles",
@@ -398,7 +392,7 @@ NS.RegisterNamedMob(29120, {
 -- === END: 29120 ===
 
 -- === ENTRY: 29118 ===
--- generated: fa3d51fad7d3
+-- generated: 12baac14b52d
 NS.RegisterNamedMob(29118, {
     name = "Anub'ar Crypt Fiend",
     subtitle = "Crypt fiend",
@@ -411,7 +405,6 @@ NS.RegisterNamedMob(29118, {
         { "Location", "Azjol-Nerub" },
     },
     summary = [=[Anub'ar Crypt Fiend can be found in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Infected Wound",
@@ -428,7 +421,7 @@ NS.RegisterNamedMob(29118, {
 -- === END: 29118 ===
 
 -- === ENTRY: 28730 ===
--- generated: 710da9d4274c
+-- generated: bb5bb0cb0398
 NS.RegisterNamedMob(28730, {
     name = "Watcher Gashra",
     subtitle = "Crypt fiend",
@@ -443,7 +436,6 @@ NS.RegisterNamedMob(28730, {
         { "Status", "Killable" },
     },
     summary = [=[Watcher Gashra is one of the adds to Krik'thir the Gatewatcher in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52470,
@@ -473,7 +465,7 @@ NS.RegisterNamedMob(28730, {
 -- === END: 28730 ===
 
 -- === ENTRY: 28925 ===
--- generated: 0f5134020df0
+-- generated: 355fd6d79ba4
 NS.RegisterNamedMob(28925, {
     name = "Anub'ar Necromancer",
     subtitle = "Crypt fiend · Anub'ar",
@@ -488,7 +480,6 @@ NS.RegisterNamedMob(28925, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Necromancers are crypt fiends found in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 53334,
@@ -553,7 +544,7 @@ NS.RegisterNamedMob(29153, {
 -- === END: 29153 ===
 
 -- === ENTRY: 29335 ===
--- generated: ff25e6c32f78
+-- generated: 6f17f30971cb
 NS.RegisterNamedMob(29335, {
     name = "Anub'ar Webspinner",
     subtitle = "Crypt fiend · Anub'ar",
@@ -568,7 +559,6 @@ NS.RegisterNamedMob(29335, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Webspinners are crypt fiends found in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 54290,
@@ -589,7 +579,7 @@ NS.RegisterNamedMob(29335, {
 -- === END: 29335 ===
 
 -- === ENTRY: 28732 ===
--- generated: 8b11c84b4442
+-- generated: 1aec554f17f3
 NS.RegisterNamedMob(28732, {
     name = "Anub'ar Warrior",
     subtitle = "Crypt fiend · Anub'ar",
@@ -604,7 +594,6 @@ NS.RegisterNamedMob(28732, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Warriors are crypt fiends located in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49806,
@@ -637,7 +626,7 @@ NS.RegisterNamedMob(28732, {
 -- === END: 28732 ===
 
 -- === ENTRY: 29213 ===
--- generated: c4fd5a53b091
+-- generated: a0b77c17e44f
 NS.RegisterNamedMob(29213, {
     name = "Anub'ar Darter",
     subtitle = "Nerubian flyer",
@@ -651,7 +640,6 @@ NS.RegisterNamedMob(29213, {
         { "Location", "Azjol-Nerub" },
     },
     summary = [=[Anub'ar Darters can be found in Azjol-Nerub. They take part in the Anub'arak encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 59349,
@@ -665,7 +653,7 @@ NS.RegisterNamedMob(29213, {
 -- === END: 29213 ===
 
 -- === ENTRY: 28684 ===
--- generated: 0e8db8a742b6
+-- generated: 37907ba4fbe3
 NS.RegisterNamedMob(28684, {
     name = "Krik'thir the Gatewatcher",
     subtitle = "Nerubian sage · Undead Scourge",
@@ -683,7 +671,6 @@ NS.RegisterNamedMob(28684, {
     summary = [=[
         Krik'thir the Gatewatcher is the first boss of Azjol-Nerub. He is a nerubian sage under the command of Anub'Arak — a powerful servant of the Lich King. His main objective is to guard the gate that leads further into the ancient city.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Krik'thir's Watchers",
@@ -843,7 +830,7 @@ NS.RegisterNamedMob(28684, {
 -- === END: 28684 ===
 
 -- === ENTRY: 29216 ===
--- generated: 3afe6f22b5cd
+-- generated: 3b81953c3955
 NS.RegisterNamedMob(29216, {
     name = "Anub'ar Guardian",
     subtitle = "Crypt fiend · Anub'ar",
@@ -858,7 +845,6 @@ NS.RegisterNamedMob(29216, {
         { "Status", "Killable" },
     },
     summary = [=[Anub'ar Guardians can be found in Azjol-Nerub. They take part in the Anub'arak encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52532,
@@ -898,7 +884,7 @@ NS.RegisterNamedMob(29209, {
 -- === END: 29209 ===
 
 -- === ENTRY: 28731 ===
--- generated: ce47f8f49aad
+-- generated: b08f40aafcbc
 NS.RegisterNamedMob(28731, {
     name = "Watcher Silthik",
     subtitle = "Crypt fiend",
@@ -913,7 +899,6 @@ NS.RegisterNamedMob(28731, {
         { "Status", "Killable" },
     },
     summary = [=[Watcher Silthik resides in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52493,
@@ -999,7 +984,7 @@ NS.RegisterNamedMob(28736, {
 -- === END: 28736 ===
 
 -- === ENTRY: 28729 ===
--- generated: c2687def69d8
+-- generated: a9b346599849
 NS.RegisterNamedMob(28729, {
     name = "Watcher Narjil",
     subtitle = "Crypt fiend",
@@ -1014,7 +999,6 @@ NS.RegisterNamedMob(28729, {
         { "Status", "Killable" },
     },
     summary = [=[Watcher Narjil is one of the adds to Krik'thir the Gatewatcher in Azjol-Nerub.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 52524,

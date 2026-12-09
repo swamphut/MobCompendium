@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 226303 ===
--- generated: aa3b754826e8
+-- generated: 737beddbcb89
 NS.RegisterNamedMob(226303, {
     name = "Bael'Gar (Timewalking)",
     subtitle = "Molten giant",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(226303, {
     summary = [=[
         Bael'Gar is a molten giant found in Blackrock Depths at the southwestern end of the Dark Iron Highway.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 462974,
@@ -144,7 +143,7 @@ NS.RegisterNamedMob(226303, {
 -- === END: 226303 ===
 
 -- === ENTRY: 226306 ===
--- generated: 0b204e436f1d
+-- generated: 37d06f8d55e2
 NS.RegisterNamedMob(226306, {
     name = "Golem Lord Argelmach (Timewalking)",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -159,7 +158,6 @@ NS.RegisterNamedMob(226306, {
         { "Status", "Killable" },
     },
     summary = [=[Golem Lord Argelmach is a Dark Iron dwarf found in the Mold Foundry of Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 463821,
@@ -345,7 +343,7 @@ NS.RegisterNamedMob(226306, {
 -- === END: 226306 ===
 
 -- === ENTRY: 226316 ===
--- generated: c843819a09e5
+-- generated: 92f520b16f1b
 NS.RegisterNamedMob(226316, {
     name = "General Angerforge (Timewalking)",
     subtitle = "Dark Iron dwarf · Angerforge family, Dark Iron clan",
@@ -360,7 +358,6 @@ NS.RegisterNamedMob(226316, {
         { "Status", "Killable" },
     },
     summary = [=[General Angerforge is a Dark Iron dwarf located in the Lyceum of Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464426,
@@ -576,7 +573,7 @@ NS.RegisterNamedMob(226316, {
 -- === END: 226316 ===
 
 -- === ENTRY: 232244 ===
--- generated: f77f66d9be52
+-- generated: 020c3e5d54fe
 NS.RegisterNamedMob(232244, {
     name = "Anvilrage Artillerist",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -592,7 +589,6 @@ NS.RegisterNamedMob(232244, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Artillerists are Dark Iron dwarves located throughout .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 467424,
@@ -626,7 +622,7 @@ NS.RegisterNamedMob(232244, {
 -- === END: 232244 ===
 
 -- === ENTRY: 232245 ===
--- generated: c9c54bb4af77
+-- generated: bbc8792377a2
 NS.RegisterNamedMob(232245, {
     name = "Anvilrage Dragoon",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -642,7 +638,6 @@ NS.RegisterNamedMob(232245, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Dragoons are Dark Iron dwarves located in Shadowforge City and the Lyceum in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 467423,
@@ -676,7 +671,7 @@ NS.RegisterNamedMob(232245, {
 -- === END: 232245 ===
 
 -- === ENTRY: 232250 ===
--- generated: be43797c3fad
+-- generated: 736607a9d51c
 NS.RegisterNamedMob(232250, {
     name = "Anvilrage Enforcer (Timewalking)",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -691,7 +686,6 @@ NS.RegisterNamedMob(232250, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Enforcers are Dark Iron dwarves located throughout .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468370,
@@ -723,7 +717,7 @@ NS.RegisterNamedMob(232250, {
 -- === END: 232250 ===
 
 -- === ENTRY: 231561 ===
--- generated: 17b3f7fca473
+-- generated: 330a1ec95483
 NS.RegisterNamedMob(231561, {
     name = "Anvilrage Medic (Timewalking)",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -739,7 +733,6 @@ NS.RegisterNamedMob(231561, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Medics are Dark Iron dwarves located in the Lyceum in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466096,
@@ -771,7 +764,7 @@ NS.RegisterNamedMob(231561, {
 -- === END: 231561 ===
 
 -- === ENTRY: 231555 ===
--- generated: 9f180e1740cc
+-- generated: ea75aa053f68
 NS.RegisterNamedMob(231555, {
     name = "Anvilrage Officer (Timewalking)",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -787,7 +780,6 @@ NS.RegisterNamedMob(231555, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Officers are Dark Iron dwarves located in the Lyceum in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464426,
@@ -823,7 +815,7 @@ NS.RegisterNamedMob(231555, {
 -- === END: 231555 ===
 
 -- === ENTRY: 231563 ===
--- generated: 396b764ad93a
+-- generated: b3c2fdd1d8e4
 NS.RegisterNamedMob(231563, {
     name = "Anvilrage Rogue",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -839,7 +831,6 @@ NS.RegisterNamedMob(231563, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Rogues are Dark Iron dwarves located in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466234,
@@ -888,7 +879,7 @@ NS.RegisterNamedMob(231563, {
 -- === END: 231563 ===
 
 -- === ENTRY: 231557 ===
--- generated: c3b28e8746d2
+-- generated: ccc64a388fe9
 NS.RegisterNamedMob(231557, {
     name = "Anvilrage Sapper",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -903,7 +894,6 @@ NS.RegisterNamedMob(231557, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Sappers are Dark Iron dwarves located in the Lyceum in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466273,
@@ -954,7 +944,7 @@ NS.RegisterNamedMob(231556, {
 -- === END: 231556 ===
 
 -- === ENTRY: 232893 ===
--- generated: 5ae056bb3438
+-- generated: 34973c97e5ff
 NS.RegisterNamedMob(232893, {
     name = "Anvilrage Warden (Timewalking)",
     subtitle = "Dark Iron dwarf · Anvilrage",
@@ -970,7 +960,6 @@ NS.RegisterNamedMob(232893, {
         { "Status", "Killable" },
     },
     summary = [=[Anvilrage Wardens are Dark Iron dwarves located in Detention Block and the Lyceum in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 58460,
@@ -1019,7 +1008,7 @@ NS.RegisterNamedMob(232893, {
 -- === END: 232893 ===
 
 -- === ENTRY: 230219 ===
--- generated: dd86729dcc51
+-- generated: 0735b98124a0
 NS.RegisterNamedMob(230219, {
     name = "Arcanotron Mk. II",
     subtitle = "Golem · Dark Iron clan",
@@ -1034,7 +1023,6 @@ NS.RegisterNamedMob(230219, {
         { "Status", "Killable" },
     },
     summary = [=[Arcanotron Mk. II is a golem located in the Mold Foundry in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470020,
@@ -1075,7 +1063,7 @@ NS.RegisterNamedMob(230219, {
 -- === END: 230219 ===
 
 -- === ENTRY: 232902 ===
--- generated: efa1cda8ffcd
+-- generated: 4730bb82bbcb
 NS.RegisterNamedMob(232902, {
     name = "Bloodhound Mastiff (Timewalking)",
     subtitle = "Darkhound · Dark Iron clan",
@@ -1093,7 +1081,6 @@ NS.RegisterNamedMob(232902, {
     summary = [=[
         Bloodhound Mastiffs are darkhounds located in Detention Block and with in front of Shadowforge City in .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470228,
@@ -1150,7 +1137,7 @@ NS.RegisterNamedMob(229826, {
 -- === END: 229826 ===
 
 -- === ENTRY: 230799 ===
--- generated: 6f38f81ee231
+-- generated: 5c9eb84a57a8
 NS.RegisterNamedMob(230799, {
     name = "Burning Spirit (Timewalking)",
     subtitle = "Fire elemental",
@@ -1164,7 +1151,6 @@ NS.RegisterNamedMob(230799, {
         { "Status", "Killable" },
     },
     summary = [=[Burning Spirits are fire elementals summoned by in the Iron Hall in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464769,
@@ -1180,7 +1166,7 @@ NS.RegisterNamedMob(230799, {
 -- === END: 230799 ===
 
 -- === ENTRY: 232268 ===
--- generated: 175b47cad9cd
+-- generated: c0f33863c858
 NS.RegisterNamedMob(232268, {
     name = "Chiseled War Construct",
     subtitle = "Stone golem",
@@ -1194,7 +1180,6 @@ NS.RegisterNamedMob(232268, {
         { "Status", "Killable" },
     },
     summary = [=[Chiseled War Constructs are stone golems located in Hall of Crafting in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468579,
@@ -1225,7 +1210,7 @@ NS.RegisterNamedMob(232268, {
 -- === END: 232268 ===
 
 -- === ENTRY: 230992 ===
--- generated: 44c3150b35fb
+-- generated: e2bd9030c7b8
 NS.RegisterNamedMob(230992, {
     name = "Dark Iron Imperial Guard",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -1241,7 +1226,6 @@ NS.RegisterNamedMob(230992, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Iron Imperial Guards are Dark Iron dwarves located at the Imperial Seat in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465089,
@@ -1255,7 +1239,7 @@ NS.RegisterNamedMob(230992, {
 -- === END: 230992 ===
 
 -- === ENTRY: 226314 ===
--- generated: e8a3872d0ac5
+-- generated: f6aa4409f7b4
 NS.RegisterNamedMob(226314, {
     name = "Moira Bronzebeard (Timewalking)",
     subtitle = "Dwarf",
@@ -1269,7 +1253,6 @@ NS.RegisterNamedMob(226314, {
         { "Status", "Defeatable" },
     },
     summary = [=[Moira Bronzebeard is a dwarf located in Imperial Seat in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470603,
@@ -1333,7 +1316,7 @@ NS.RegisterNamedMob(226314, {
 -- === END: 226314 ===
 
 -- === ENTRY: 226307 ===
--- generated: 906d63f241cb
+-- generated: 59100c7fefd3
 NS.RegisterNamedMob(226307, {
     name = "Anger'rel (Timewalking)",
     subtitle = "Dark Iron dwarf",
@@ -1347,7 +1330,6 @@ NS.RegisterNamedMob(226307, {
         { "Status", "Killable" },
     },
     summary = [=[Anger'rel is a Dark Iron dwarf ghost located in Summoners' Tomb in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464347,
@@ -1378,7 +1360,7 @@ NS.RegisterNamedMob(226307, {
 -- === END: 226307 ===
 
 -- === ENTRY: 226302 ===
--- generated: dcc575eaea91
+-- generated: 8b4b1b2a8b38
 NS.RegisterNamedMob(226302, {
     name = "Ambassador Flamelash (Timewalking)",
     subtitle = "Flamewaker",
@@ -1392,7 +1374,6 @@ NS.RegisterNamedMob(226302, {
         { "Status", "Killable" },
     },
     summary = [=[Ambassador Flamelash is a flamewaker found in the Iron Hall in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470203,
@@ -1550,7 +1531,7 @@ NS.RegisterNamedMob(226302, {
 -- === END: 226302 ===
 
 -- === ENTRY: 232458 ===
--- generated: a16ce115c195
+-- generated: 35fc7826fdac
 NS.RegisterNamedMob(232458, {
     name = "Doomforge Arcanasmith (Timewalking)",
     subtitle = "Dark Iron dwarf · Doomforge",
@@ -1565,7 +1546,6 @@ NS.RegisterNamedMob(232458, {
         { "Status", "Killable" },
     },
     summary = [=[Doomforge Arcanasmiths are Dark Iron dwarves located in the Chamber of Enchantment in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400296,
@@ -1608,7 +1588,7 @@ NS.RegisterNamedMob(232458, {
 -- === END: 232458 ===
 
 -- === ENTRY: 232266 ===
--- generated: d3a125c6c02e
+-- generated: 5b0bc04f1031
 NS.RegisterNamedMob(232266, {
     name = "Doomforge Mechanic",
     subtitle = "Dark Iron dwarf · Doomforge",
@@ -1623,7 +1603,6 @@ NS.RegisterNamedMob(232266, {
         { "Status", "Killable" },
     },
     summary = [=[Doomforge Mechanics are Dark Iron dwarves located in Hall of Crafting in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468691,
@@ -1652,7 +1631,7 @@ NS.RegisterNamedMob(232266, {
 -- === END: 232266 ===
 
 -- === ENTRY: 230218 ===
--- generated: 85c68c470484
+-- generated: 407a0decfeb9
 NS.RegisterNamedMob(230218, {
     name = "Electron Mk. II",
     subtitle = "Stone golem · Dark Iron clan",
@@ -1667,7 +1646,6 @@ NS.RegisterNamedMob(230218, {
         { "Status", "Killable" },
     },
     summary = [=[Electron Mk. II is a stone golem located in Mold Foundry in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64238,
@@ -1706,7 +1684,7 @@ NS.RegisterNamedMob(230218, {
 -- === END: 230218 ===
 
 -- === ENTRY: 232269 ===
--- generated: f0089c82ca73
+-- generated: bb090680119f
 NS.RegisterNamedMob(232269, {
     name = "Fineous Darkvire (Timewalking)",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -1721,7 +1699,6 @@ NS.RegisterNamedMob(232269, {
         { "Status", "Killable" },
     },
     summary = [=[Fineous Darkvire is a Dark Iron dwarf located in the Hall of Crafting in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 468575,
@@ -1799,7 +1776,7 @@ NS.RegisterNamedMob(231411, {
 -- === END: 231411 ===
 
 -- === ENTRY: 231410 ===
--- generated: 7d7cfc76da5e
+-- generated: 5bc9990cdfee
 NS.RegisterNamedMob(231410, {
     name = "Fire Elemental (Timewalking)",
     subtitle = "Fire elemental",
@@ -1813,7 +1790,6 @@ NS.RegisterNamedMob(231410, {
         { "Status", "Killable" },
     },
     summary = [=[Fire Elementals are fire elementals summoned by in Summoners' Tomb in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464367,
@@ -1827,7 +1803,7 @@ NS.RegisterNamedMob(231410, {
 -- === END: 231410 ===
 
 -- === ENTRY: 230991 ===
--- generated: fc1c4eecff67
+-- generated: b50b3c242262
 NS.RegisterNamedMob(230991, {
     name = "Fireguard Destroyer (Timewalking)",
     subtitle = "Fire elemental",
@@ -1844,7 +1820,6 @@ NS.RegisterNamedMob(230991, {
     summary = [=[
         Fireguard Destroyers are fire elementals summoned by the Avatar of Ragnaros at the Imperial Seat in .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 465268,
@@ -1886,7 +1861,7 @@ NS.RegisterNamedMob(230994, {
 -- === END: 230994 ===
 
 -- === ENTRY: 230804 ===
--- generated: 6abf33adbc3c
+-- generated: fe6ede67ce6d
 NS.RegisterNamedMob(230804, {
     name = "Firestarter (Timewalking)",
     subtitle = "Unbound fire elemental",
@@ -1900,7 +1875,6 @@ NS.RegisterNamedMob(230804, {
         { "Status", "Killable" },
     },
     summary = [=[Firestarters are unbound fire elementals located in the Iron Hall in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464981,
@@ -1919,7 +1893,7 @@ NS.RegisterNamedMob(230804, {
 -- === END: 230804 ===
 
 -- === ENTRY: 230079 ===
--- generated: 7031ba6c2d00
+-- generated: c21d9c25b752
 NS.RegisterNamedMob(230079, {
     name = "Flame Geyser",
     subtitle = "Fire elemental",
@@ -1933,7 +1907,6 @@ NS.RegisterNamedMob(230079, {
         { "Status", "Killable" },
     },
     summary = [=[Flame Geysers are fire elementals located on the bridge to Shadowforge City in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 463473,
@@ -1956,7 +1929,7 @@ NS.RegisterNamedMob(230079, {
 -- === END: 230079 ===
 
 -- === ENTRY: 233203 ===
--- generated: 800e38b6e9a3
+-- generated: 1ba915c86e30
 NS.RegisterNamedMob(233203, {
     name = "Flamewalker",
     subtitle = "Flamewaker",
@@ -1971,7 +1944,6 @@ NS.RegisterNamedMob(233203, {
         { "Status", "Killable" },
     },
     summary = [=[Flamewalkers are flamewakers located in the Iron Hall in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470330,
@@ -2002,7 +1974,7 @@ NS.RegisterNamedMob(233203, {
 -- === END: 233203 ===
 
 -- === ENTRY: 229443 ===
--- generated: 06048027c12c
+-- generated: 53f664746f96
 NS.RegisterNamedMob(229443, {
     name = "Greater Obsidian Elemental (Timewalking)",
     subtitle = "Unbound earth elemental",
@@ -2016,7 +1988,6 @@ NS.RegisterNamedMob(229443, {
         { "Status", "Killable" },
     },
     summary = [=[Greater Obsidian Elementals are unbound earth elementals located in Detention Block in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400279,
@@ -2032,7 +2003,7 @@ NS.RegisterNamedMob(229443, {
 -- === END: 229443 ===
 
 -- === ENTRY: grim_patron_timewalking ===
--- generated: 5bdbf62f2f38
+-- generated: ec85d4e32f5b
 NS.RegisterNamedMob("grim_patron_timewalking", {
     name = "Grim Patron (Timewalking)",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -2047,7 +2018,6 @@ NS.RegisterNamedMob("grim_patron_timewalking", {
         { "Status", "Killable" },
     },
     summary = [=[Grim Patrons are Dark Iron dwarves located in Shadowforge City and the Grim Guzzler in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 14822,
@@ -2106,7 +2076,7 @@ NS.RegisterNamedMob("grim_patron_timewalking", {
 -- === END: grim_patron_timewalking ===
 
 -- === ENTRY: 232327 ===
--- generated: c65e500bfcfa
+-- generated: 374583c20ced
 NS.RegisterNamedMob(232327, {
     name = "Harbinger of Flames",
     subtitle = "Fire elemental",
@@ -2121,7 +2091,6 @@ NS.RegisterNamedMob(232327, {
         { "Status", "Killable" },
     },
     summary = [=[Harbingers of Flames are fire elementals located in the Lyceum in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464414,
@@ -2137,7 +2106,7 @@ NS.RegisterNamedMob(232327, {
 -- === END: 232327 ===
 
 -- === ENTRY: 232243 ===
--- generated: 1cbc52828f4e
+-- generated: f5b75a9c1c5a
 NS.RegisterNamedMob(232243, {
     name = "High Interrogator Gerstahn (Timewalking)",
     subtitle = "Human · Twilight's Hammer",
@@ -2152,7 +2121,6 @@ NS.RegisterNamedMob(232243, {
         { "Status", "Killable" },
     },
     summary = [=[High Interrogator Gerstahn is a human located in the Dark Iron Highway in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 469041,
@@ -2216,7 +2184,7 @@ NS.RegisterNamedMob(232243, {
 -- === END: 232243 ===
 
 -- === ENTRY: 232258 ===
--- generated: be3c03797825
+-- generated: d8c6e1929329
 NS.RegisterNamedMob(232258, {
     name = "Houndmaster Grebmar (Timewalking)",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -2231,7 +2199,6 @@ NS.RegisterNamedMob(232258, {
         { "Status", "Killable" },
     },
     summary = [=[Houndmaster Grebmar is a Dark Iron dwarf located at the gate to Shadowforge City in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 471573,
@@ -2273,7 +2240,7 @@ NS.RegisterNamedMob(232258, {
 -- === END: 232258 ===
 
 -- === ENTRY: 226313 ===
--- generated: a6fb29043605
+-- generated: 2be528068599
 NS.RegisterNamedMob(226313, {
     name = "Gloom'rel (Timewalking)",
     subtitle = "Dark Iron dwarf",
@@ -2287,7 +2254,6 @@ NS.RegisterNamedMob(226313, {
         { "Status", "Killable" },
     },
     summary = [=[Gloom'rel is a Dark Iron dwarf ghost located in Summoners' Tomb in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464358,
@@ -2316,7 +2282,7 @@ NS.RegisterNamedMob(226313, {
 -- === END: 226313 ===
 
 -- === ENTRY: 226309 ===
--- generated: f38c0f00bc5a
+-- generated: a53172049211
 NS.RegisterNamedMob(226309, {
     name = "Dope'rel (Timewalking)",
     subtitle = "Dark Iron dwarf",
@@ -2330,7 +2296,6 @@ NS.RegisterNamedMob(226309, {
         { "Status", "Killable" },
     },
     summary = [=[Dope'rel is a Dark Iron dwarf ghost located in Summoners' Tomb in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464371,
@@ -2361,7 +2326,7 @@ NS.RegisterNamedMob(226309, {
 -- === END: 226309 ===
 
 -- === ENTRY: 226310 ===
--- generated: 6d08dffce4a9
+-- generated: eae61167fdfe
 NS.RegisterNamedMob(226310, {
     name = "Doom'rel (Timewalking)",
     subtitle = "Dark Iron dwarf",
@@ -2375,7 +2340,6 @@ NS.RegisterNamedMob(226310, {
         { "Status", "Killable" },
     },
     summary = [=[Doom'rel is a Dark Iron dwarf ghost located in Summoners' Tomb in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464331,
@@ -2411,7 +2375,7 @@ NS.RegisterNamedMob(226310, {
 -- === END: 226310 ===
 
 -- === ENTRY: 226315 ===
--- generated: fed8839b8c8d
+-- generated: aaee9954046e
 NS.RegisterNamedMob(226315, {
     name = "Lord Roccor (Timewalking)",
     subtitle = "Lava elemental",
@@ -2425,7 +2389,6 @@ NS.RegisterNamedMob(226315, {
         { "Status", "Killable" },
     },
     summary = [=[Lord Roccor is a lava elemental found at the center of the Detention Block in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 462352,
@@ -2560,7 +2523,7 @@ NS.RegisterNamedMob(226315, {
 -- === END: 226315 ===
 
 -- === ENTRY: 226304 ===
--- generated: 2e9227bfd9c9
+-- generated: d2b7c2f90cc5
 NS.RegisterNamedMob(226304, {
     name = "Lord Incendius (Timewalking)",
     subtitle = "Fire elemental",
@@ -2576,7 +2539,6 @@ NS.RegisterNamedMob(226304, {
     summary = [=[
         Lord Incendius is a fire elemental found in Blackrock Depths on the bridge connecting the Dark Iron Highway to Shadowforge City.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 463492,
@@ -2704,7 +2666,7 @@ NS.RegisterNamedMob(226304, {
 -- === END: 226304 ===
 
 -- === ENTRY: the_seven_timewalking ===
--- generated: a6af61bb9d4f
+-- generated: 28ff718704b3
 NS.RegisterNamedMob("the_seven_timewalking", {
     name = "The Seven (Timewalking)",
     subtitle = "Dark Iron dwarf · Dark Iron clan",
@@ -2718,7 +2680,6 @@ NS.RegisterNamedMob("the_seven_timewalking", {
         { "Location", "Summoners' Tomb, Blackrock Depths" },
     },
     summary = [=[The Seven are a group of Dark Iron dwarf ghosts found in the Summoners' Tomb in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464347,
@@ -2964,7 +2925,7 @@ NS.RegisterNamedMob(229441, {
 -- === END: 229441 ===
 
 -- === ENTRY: 229447 ===
--- generated: cc7302731926
+-- generated: 0d8ab08f48de
 NS.RegisterNamedMob(229447, {
     name = "Living Magma",
     subtitle = "Ooze",
@@ -2978,7 +2939,6 @@ NS.RegisterNamedMob(229447, {
         { "Status", "Killable" },
     },
     summary = [=[Living Magma are oozes located in Detention Block in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 462348,
@@ -2994,7 +2954,7 @@ NS.RegisterNamedMob(229447, {
 -- === END: 229447 ===
 
 -- === ENTRY: 230216 ===
--- generated: 3f57fc79f5fc
+-- generated: 1649eff17622
 NS.RegisterNamedMob(230216, {
     name = "Magmatron Mk. II",
     subtitle = "Stone golem · Dark Iron clan",
@@ -3009,7 +2969,6 @@ NS.RegisterNamedMob(230216, {
         { "Status", "Killable" },
     },
     summary = [=[Magmatron Mk. II is a stone golem located in Mold Foundry in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 64238,
@@ -3058,7 +3017,7 @@ NS.RegisterNamedMob(230216, {
 -- === END: 230216 ===
 
 -- === ENTRY: 232894 ===
--- generated: 69ab50cbd31f
+-- generated: 12354cb7ec9b
 NS.RegisterNamedMob(232894, {
     name = "Manifested Dread",
     subtitle = "Orb",
@@ -3072,7 +3031,6 @@ NS.RegisterNamedMob(232894, {
         { "Status", "Killable" },
     },
     summary = [=[Manifested Dread are shadowy orbs summoned by High Interrogator Gerstahn in Dark Iron Highway in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 469038,
@@ -3113,7 +3071,7 @@ NS.RegisterNamedMob(229442, {
 -- === END: 229442 ===
 
 -- === ENTRY: 232593 ===
--- generated: 6e1936618ce9
+-- generated: 544274a87f53
 NS.RegisterNamedMob(232593, {
     name = "Phalanx (Timewalking)",
     subtitle = "Stone golem",
@@ -3125,7 +3083,6 @@ NS.RegisterNamedMob(232593, {
         { "Status", "Killable" },
     },
     summary = [=[Phalanx is a stone golem located in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470973,
@@ -3220,7 +3177,7 @@ NS.RegisterNamedMob(230807, {
 -- === END: 230807 ===
 
 -- === ENTRY: 232571 ===
--- generated: 2808e2c13dea
+-- generated: 2f412a86ebdb
 NS.RegisterNamedMob(232571, {
     name = "Pyromancer Loregrain (Timewalking)",
     subtitle = "Tauren · Twilight's Hammer",
@@ -3235,7 +3192,6 @@ NS.RegisterNamedMob(232571, {
         { "Status", "Killable" },
     },
     summary = [=[Pyromancer Loregrain is a tauren located in the Imperial Seat in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 408929,
@@ -3291,7 +3247,7 @@ NS.RegisterNamedMob(232571, {
 -- === END: 232571 ===
 
 -- === ENTRY: 232550 ===
--- generated: 6d04eeada30d
+-- generated: 6efcd02d7959
 NS.RegisterNamedMob(232550, {
     name = "Prototype Arcane Golem",
     subtitle = "Stone golem",
@@ -3305,7 +3261,6 @@ NS.RegisterNamedMob(232550, {
         { "Status", "Killable" },
     },
     summary = [=[Prototype Arcane Golem is a stone golem located in the Chamber of Enchantment in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470014,
@@ -3321,7 +3276,7 @@ NS.RegisterNamedMob(232550, {
 -- === END: 232550 ===
 
 -- === ENTRY: 232552 ===
--- generated: 125d28f77f09
+-- generated: 5b7c18bee989
 NS.RegisterNamedMob(232552, {
     name = "Prototype Electric Golem",
     subtitle = "Stone golem",
@@ -3335,7 +3290,6 @@ NS.RegisterNamedMob(232552, {
         { "Status", "Killable" },
     },
     summary = [=[Prototype Electric Golem is a stone golem located in the Chamber of Enchantment in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 463820,
@@ -3351,7 +3305,7 @@ NS.RegisterNamedMob(232552, {
 -- === END: 232552 ===
 
 -- === ENTRY: 232551 ===
--- generated: 5dcf27cf71df
+-- generated: c798f36375ad
 NS.RegisterNamedMob(232551, {
     name = "Prototype Fire Golem",
     subtitle = "Stone golem",
@@ -3365,7 +3319,6 @@ NS.RegisterNamedMob(232551, {
         { "Status", "Killable" },
     },
     summary = [=[Prototype Fire Golem is a stone golem located in the Chamber of Enchantment in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 467919,
@@ -3386,7 +3339,7 @@ NS.RegisterNamedMob(232551, {
 -- === END: 232551 ===
 
 -- === ENTRY: 232553 ===
--- generated: ae8031e0c8b7
+-- generated: 5638cc104682
 NS.RegisterNamedMob(232553, {
     name = "Prototype Toxic Golem",
     subtitle = "Stone golem",
@@ -3400,7 +3353,6 @@ NS.RegisterNamedMob(232553, {
         { "Status", "Killable" },
     },
     summary = [=[Prototype Toxic Golem is a stone golem located in the Chamber of Enchantment in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 463829,
@@ -3414,7 +3366,7 @@ NS.RegisterNamedMob(232553, {
 -- === END: 232553 ===
 
 -- === ENTRY: 233328 ===
--- generated: 4da6f46ea1c2
+-- generated: 599e846fd4ed
 NS.RegisterNamedMob(233328, {
     name = "Savage Bloodhound Mastiff",
     subtitle = "Darkhound",
@@ -3428,7 +3380,6 @@ NS.RegisterNamedMob(233328, {
         { "Status", "Killable" },
     },
     summary = [=[Savage Bloodhound Mastiffs are darkhounds located with in front of Shadowforge City in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 369241,
@@ -3485,7 +3436,7 @@ NS.RegisterNamedMob(232436, {
 -- === END: 232436 ===
 
 -- === ENTRY: 231554 ===
--- generated: 0c63c653bdab
+-- generated: 18986f6cca65
 NS.RegisterNamedMob(231554, {
     name = "Shadowforge Flame Keeper (Timewalking)",
     subtitle = "Dark Iron dwarf · Shadowforge clan, Dark Iron clan",
@@ -3500,7 +3451,6 @@ NS.RegisterNamedMob(231554, {
         { "Status", "Killable" },
     },
     summary = [=[Shadowforge Flame Keepers are Dark Iron dwarves located in the Lyceum in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464417,
@@ -3521,7 +3471,7 @@ NS.RegisterNamedMob(231554, {
 -- === END: 231554 ===
 
 -- === ENTRY: 226311 ===
--- generated: 37e7a2f4a377
+-- generated: 8f1e13d8d368
 NS.RegisterNamedMob(226311, {
     name = "Hate'rel (Timewalking)",
     subtitle = "Dark Iron dwarf",
@@ -3535,7 +3485,6 @@ NS.RegisterNamedMob(226311, {
         { "Status", "Killable" },
     },
     summary = [=[Hate'rel is a Dark Iron dwarf ghost located in Summoners' Tomb in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464363,
@@ -3569,7 +3518,7 @@ NS.RegisterNamedMob(226311, {
 -- === END: 226311 ===
 
 -- === ENTRY: 226312 ===
--- generated: 0624e2a1fa6c
+-- generated: 4233d14adbdc
 NS.RegisterNamedMob(226312, {
     name = "Seeth'rel (Timewalking)",
     subtitle = "Dark Iron dwarf",
@@ -3583,7 +3532,6 @@ NS.RegisterNamedMob(226312, {
         { "Status", "Killable" },
     },
     summary = [=[Seeth'rel is a Dark Iron dwarf ghost located in Summoners' Tomb in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464338,
@@ -3616,7 +3564,7 @@ NS.RegisterNamedMob(226312, {
 -- === END: 226312 ===
 
 -- === ENTRY: 229783 ===
--- generated: 70fb509cd8fe
+-- generated: 559835b5ee55
 NS.RegisterNamedMob(229783, {
     name = "Spawn of Bael'Gar (Timewalking)",
     subtitle = "Earth elemental",
@@ -3629,7 +3577,6 @@ NS.RegisterNamedMob(229783, {
         { "Location", "Dark Iron Highway, Blackrock Depths" },
     },
     summary = [=[Spawn of Bael'Gar are earth elementals summoned by Bael'Gar in Blackrock Depths.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 462968,
@@ -3645,7 +3592,7 @@ NS.RegisterNamedMob(229783, {
 -- === END: 229783 ===
 
 -- === ENTRY: 226305 ===
--- generated: 30607ff17b22
+-- generated: af8f02147c1d
 NS.RegisterNamedMob(226305, {
     name = "Emperor Dagran Thaurissan (Timewalking)",
     subtitle = "Dark Iron dwarf · Dark Iron clan, Ragnaros the Firelord",
@@ -3660,7 +3607,6 @@ NS.RegisterNamedMob(226305, {
         { "Status", "Killable" },
     },
     summary = [=[Emperor Dagran Thaurissan is the final boss of Blackrock Depths, located at the Imperial Seat.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Ironfoe",
@@ -3920,7 +3866,7 @@ NS.RegisterNamedMob(226305, {
 -- === END: 226305 ===
 
 -- === ENTRY: 230217 ===
--- generated: 2dbafd9d8c4a
+-- generated: 7430955fe244
 NS.RegisterNamedMob(230217, {
     name = "Toxitron Mk. II",
     subtitle = "Stone golem · Dark Iron clan",
@@ -3935,7 +3881,6 @@ NS.RegisterNamedMob(230217, {
         { "Status", "Killable" },
     },
     summary = [=[Toxitron Mk. II is a stone golem located in Mold Foundry in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 463829,
@@ -3982,7 +3927,7 @@ NS.RegisterNamedMob(230217, {
 -- === END: 230217 ===
 
 -- === ENTRY: 232463 ===
--- generated: 6a14d0250196
+-- generated: be4dc75dc106
 NS.RegisterNamedMob(232463, {
     name = "Twilight's Hammer Ambassador (Timewalking)",
     subtitle = "Human · Twilight's Hammer",
@@ -3998,7 +3943,6 @@ NS.RegisterNamedMob(232463, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight's Hammer Ambassadors are humans located in the Imperial Seat in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 466371,
@@ -4054,7 +3998,7 @@ NS.RegisterNamedMob(232569, {
 -- === END: 232569 ===
 
 -- === ENTRY: 232459 ===
--- generated: bbffa6a17367
+-- generated: acee3da970ec
 NS.RegisterNamedMob(232459, {
     name = "Weapon Technician (Timewalking)",
     subtitle = "Gnome",
@@ -4068,7 +4012,6 @@ NS.RegisterNamedMob(232459, {
         { "Status", "Killable" },
     },
     summary = [=[Weapon Technicians are gnomes located in the Hall of Crafting and Chamber of Enchantment in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 425998,
@@ -4093,7 +4036,7 @@ NS.RegisterNamedMob(232459, {
 -- === END: 232459 ===
 
 -- === ENTRY: 229444 ===
--- generated: 51447b001c1f
+-- generated: f8fb221bc203
 NS.RegisterNamedMob(229444, {
     name = "Son of Roccor",
     subtitle = "Unbound earth elemental",
@@ -4107,7 +4050,6 @@ NS.RegisterNamedMob(229444, {
         { "Status", "Killable" },
     },
     summary = [=[Sons of Roccor are unbound earth elementals summoned by in the Detention Block in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 400279,
@@ -4123,7 +4065,7 @@ NS.RegisterNamedMob(229444, {
 -- === END: 229444 ===
 
 -- === ENTRY: 232443 ===
--- generated: bf5a72b3a9b9
+-- generated: a5e512264001
 NS.RegisterNamedMob(232443, {
     name = "Twilight Bodyguard (Timewalking)",
     subtitle = "Twilight's Hammer",
@@ -4136,7 +4078,6 @@ NS.RegisterNamedMob(232443, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Bodyguards are humans and ogres located in Shadowforge City in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 396775,
@@ -4172,7 +4113,7 @@ NS.RegisterNamedMob(232443, {
 -- === END: 232443 ===
 
 -- === ENTRY: 232440 ===
--- generated: 238fa2a2e553
+-- generated: 36c5bf27394d
 NS.RegisterNamedMob(232440, {
     name = "Twilight Emissary (Timewalking)",
     subtitle = "Twilight's Hammer",
@@ -4185,7 +4126,6 @@ NS.RegisterNamedMob(232440, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Emissaries are humans and Dark Iron dwarves located in Shadowforge City in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 419229,
@@ -4223,7 +4163,7 @@ NS.RegisterNamedMob(232440, {
 -- === END: 232440 ===
 
 -- === ENTRY: 226308 ===
--- generated: 9a0fb67b8de4
+-- generated: 3ad53421df20
 NS.RegisterNamedMob(226308, {
     name = "Vile'rel (Timewalking)",
     subtitle = "Dark Iron dwarf",
@@ -4237,7 +4177,6 @@ NS.RegisterNamedMob(226308, {
         { "Status", "Killable" },
     },
     summary = [=[Vile'rel is a Dark Iron dwarf ghost located in Summoners' Tomb in .]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 464344,

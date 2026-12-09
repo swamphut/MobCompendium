@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 25087 ===
--- generated: 5a3c011a800a
+-- generated: 1c36cd3aab51
 NS.RegisterNamedMob(25087, {
     name = "Dawnblade Reservist",
     subtitle = "Blood elf · Dawnblade",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(25087, {
     summary = [=[
         Dawnblade Reservists are blood elf hunters manning The Bloodoath, The Dawnchaser and The Sin'loren in the waters north of Sun's Reach Harbor, and the Silvermoon's Pride moored to the docks of the harbor until its' recovery in phase four.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 32915,
@@ -42,7 +41,7 @@ NS.RegisterNamedMob(25087, {
 -- === END: 25087 ===
 
 -- === ENTRY: 25060 ===
--- generated: 85e43c7bb27d
+-- generated: a12bef3b641b
 NS.RegisterNamedMob(25060, {
     name = "Darkspine Myrmidon",
     subtitle = "Naga · Darkspine",
@@ -59,7 +58,6 @@ NS.RegisterNamedMob(25060, {
     summary = [=[
         Darkspine Myrmidons are male naga on the Greengill Coast of the Isle of Quel'Danas. Along with the Darkspine Sirens, the myrmidons are mind-controlling the resident murlocs, Greengill Slaves.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11971,
@@ -154,7 +152,7 @@ NS.RegisterNamedMob(25049, {
 -- === END: 25049 ===
 
 -- === ENTRY: 25033 ===
--- generated: 18d8b4fd946b
+-- generated: 0a29e5ded382
 NS.RegisterNamedMob(25033, {
     name = "Eredar Sorcerer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -171,7 +169,6 @@ NS.RegisterNamedMob(25033, {
     summary = [=[
         Eredar Sorcerers are man'ari eredar located in the Dead Scar of the Isle of Quel'Danas. Sorcerers are hostile to both players and the undead mobs in and around the Dead Scar and are typically in combat with the undead. They cannot be enslaved by a warlock.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45046,
@@ -217,7 +214,7 @@ NS.RegisterNamedMob(25027, {
 -- === END: 25027 ===
 
 -- === ENTRY: 145811 ===
--- generated: 879771c53f21
+-- generated: 60d065a269a3
 NS.RegisterNamedMob(145811, {
     name = "Blightgut",
     subtitle = "Mutated abomination · Scourge",
@@ -234,7 +231,6 @@ NS.RegisterNamedMob(145811, {
     summary = [=[
         Blightgut is a mutated abomination projection located at the Dead Scar near the East Sanctum of Eversong Woods during The Day Hope Died. He accompanied Arthas Menethil to the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 282676,
@@ -269,7 +265,7 @@ NS.RegisterNamedMob(145811, {
 -- === END: 145811 ===
 
 -- === ENTRY: 24978 ===
--- generated: ca3199a6c22e
+-- generated: 67b2da661775
 NS.RegisterNamedMob(24978, {
     name = "Dawnblade Summoner",
     subtitle = "Blood elf · Dawnblade",
@@ -290,7 +286,6 @@ NS.RegisterNamedMob(24978, {
 
         Four Dawnblade Summoners are channeling the Bloodcrystal for some as-yet unknown purpose.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44977,
@@ -362,7 +357,7 @@ NS.RegisterNamedMob(24978, {
 -- === END: 24978 ===
 
 -- === ENTRY: 25001 ===
--- generated: 3be653ae466b
+-- generated: 628a4449cdec
 NS.RegisterNamedMob(25001, {
     name = "Abyssal Flamewalker",
     subtitle = "Abyssal",
@@ -378,7 +373,6 @@ NS.RegisterNamedMob(25001, {
     summary = [=[
         Abyssal Flamewalkers are abyssals responsible for keeping the Dawning Square of the Isle of Quel'Danas under Burning Legion control. Like other demons on the isle, they are more afraid of the Emissary of Hate than adventurers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45227,
@@ -409,7 +403,7 @@ NS.RegisterNamedMob(25001, {
 -- === END: 25001 ===
 
 -- === ENTRY: 24882 ===
--- generated: 4b879e6e9aa6
+-- generated: e4707c6233ef
 NS.RegisterNamedMob(24882, {
     name = "Brutallus",
     subtitle = "Annihilan · Burning Legion",
@@ -433,7 +427,6 @@ NS.RegisterNamedMob(24882, {
 
         Brutallus later returns as a world boss on the Broken Shore.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "&nbsp;&nbsp;Meteor Slash",
@@ -577,7 +570,7 @@ NS.RegisterNamedMob(24882, {
 -- === END: 24882 ===
 
 -- === ENTRY: 37542 ===
--- generated: dda5ff436f4b
+-- generated: 98beee92d214
 NS.RegisterNamedMob(37542, {
     name = "Morlen Coldgrip",
     subtitle = "Human · The Scourge",
@@ -596,7 +589,6 @@ NS.RegisterNamedMob(37542, {
 
         He appears in the quest Thalorien Dawnseeker (quest).
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 50688,
@@ -629,7 +621,7 @@ NS.RegisterNamedMob(37542, {
 -- === END: 37542 ===
 
 -- === ENTRY: 25003 ===
--- generated: 8039a34081a5
+-- generated: 04ab16b9187b
 NS.RegisterNamedMob(25003, {
     name = "Emissary of Hate",
     subtitle = "Wrathguard · Burning Legion",
@@ -644,7 +636,6 @@ NS.RegisterNamedMob(25003, {
         { "Status", "Killable" },
     },
     summary = [=[The Emissary of Hate is a wrathguard located in the Dawning Square of the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12054,
@@ -673,7 +664,7 @@ NS.RegisterNamedMob(25003, {
 -- === END: 25003 ===
 
 -- === ENTRY: 24979 ===
--- generated: 26eeff8d6612
+-- generated: b587791909f6
 NS.RegisterNamedMob(24979, {
     name = "Dawnblade Marksman",
     subtitle = "Blood elf · Dawnblade",
@@ -688,7 +679,6 @@ NS.RegisterNamedMob(24979, {
         { "Status", "Killable" },
     },
     summary = [=[Dawnblade Marksmen are blood elf hunters in Dawnstar Village on the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45101,
@@ -732,7 +722,7 @@ NS.RegisterNamedMob(24979, {
 -- === END: 24979 ===
 
 -- === ENTRY: 24976 ===
--- generated: 0601a512cdcb
+-- generated: 76a364bc7ed8
 NS.RegisterNamedMob(24976, {
     name = "Dawnblade Blood Knight",
     subtitle = "Blood elf · Dawnblade",
@@ -749,7 +739,6 @@ NS.RegisterNamedMob(24976, {
     summary = [=[
         Dawnblade Blood Knights are blood elf Blood Knights located in Dawnstar Village on the Isle of Quel'Danas. They occasionally can be spotted mounted astride a .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13952,
@@ -827,7 +816,7 @@ NS.RegisterNamedMob(24976, {
 -- === END: 24976 ===
 
 -- === ENTRY: 25073 ===
--- generated: 797f517039e0
+-- generated: c705fbc1c34b
 NS.RegisterNamedMob(25073, {
     name = "Darkspine Siren",
     subtitle = "Naga · Darkspine",
@@ -844,7 +833,6 @@ NS.RegisterNamedMob(25073, {
     summary = [=[
         Darkspine Sirens are level 70 female naga on the Greengill Coast of the Isle of Quel'Danas. Along with the Darkspine Myrmidons, the sirens are mind-controlling the resident Greengill murlocs, Greengill Slaves with arcane orbs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3589,
@@ -879,7 +867,7 @@ NS.RegisterNamedMob(25073, {
 -- === END: 25073 ===
 
 -- === ENTRY: 24972 ===
--- generated: 34612fabb517
+-- generated: 6d278fae9d6e
 NS.RegisterNamedMob(24972, {
     name = "Erratic Sentry",
     subtitle = "Arcane guardian",
@@ -893,7 +881,6 @@ NS.RegisterNamedMob(24972, {
         { "Status", "Killable" },
     },
     summary = [=[Erratic Sentries are arcane guardians located on the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 45014,
@@ -961,7 +948,7 @@ NS.RegisterNamedMob(25161, {
 -- === END: 25161 ===
 
 -- === ENTRY: 37541 ===
--- generated: 5f0d682a7d47
+-- generated: bbd6760ddade
 NS.RegisterNamedMob(37541, {
     name = "Crypt Raider",
     subtitle = "Crypt fiend · Scourge",
@@ -978,7 +965,6 @@ NS.RegisterNamedMob(37541, {
     summary = [=[
         Crypt Raiders are crypt fiends located at the Dead Scar on the Isle of Quel'Danas during Thalorien Dawnseeker (quest). They accompany Morlen Coldgrip to attack Thalorien Dawnseeker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31600,
@@ -992,7 +978,7 @@ NS.RegisterNamedMob(37541, {
 -- === END: 37541 ===
 
 -- === ENTRY: 37539 ===
--- generated: f60a784b96cc
+-- generated: 92d5ed815e65
 NS.RegisterNamedMob(37539, {
     name = "Ghoul Invader",
     subtitle = "Ghoul · Scourge",
@@ -1009,7 +995,6 @@ NS.RegisterNamedMob(37539, {
     summary = [=[
         Ghoul Invaders are ghouls located at the Dead Scar on the Isle of Quel'Danas during Thalorien Dawnseeker (quest). They accompany Morlen Coldgrip to attack Thalorien Dawnseeker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38056,
@@ -1023,7 +1008,7 @@ NS.RegisterNamedMob(37539, {
 -- === END: 37539 ===
 
 -- === ENTRY: 24960 ===
--- generated: 130100b9d7a8
+-- generated: 2f1024f3e910
 NS.RegisterNamedMob(24960, {
     name = "Wretched Devourer",
     subtitle = "Wretched",
@@ -1037,7 +1022,6 @@ NS.RegisterNamedMob(24960, {
         { "Status", "Killable" },
     },
     summary = [=[Wretched Devourers are wretched located in the northwestern Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33390,
@@ -1102,7 +1086,7 @@ NS.RegisterNamedMob(25030, {
 -- === END: 25030 ===
 
 -- === ENTRY: 24999 ===
--- generated: 8f74146ce61f
+-- generated: 109a0d53b5bf
 NS.RegisterNamedMob(24999, {
     name = "Irespeaker",
     subtitle = "Shivarra · Burning Legion",
@@ -1119,7 +1103,6 @@ NS.RegisterNamedMob(24999, {
     summary = [=[
         Irespeakers are level 70 shivarra located in and around the Dawning Square of the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 18267,
@@ -1145,7 +1128,7 @@ NS.RegisterNamedMob(24999, {
 -- === END: 24999 ===
 
 -- === ENTRY: 24966 ===
--- generated: 15240840cdfb
+-- generated: ca7f6f51fe9e
 NS.RegisterNamedMob(24966, {
     name = "Wretched Fiend",
     subtitle = "Wretched",
@@ -1159,7 +1142,6 @@ NS.RegisterNamedMob(24966, {
         { "Status", "Killable" },
     },
     summary = [=[Wretched Fiends are wretched located on the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 29098,
@@ -1225,7 +1207,7 @@ NS.RegisterNamedMob(25132, {
 -- === END: 25132 ===
 
 -- === ENTRY: 37538 ===
--- generated: 44d2d650d7f3
+-- generated: b76b678fab13
 NS.RegisterNamedMob(37538, {
     name = "Scourge Zombie",
     subtitle = "Zombie · Scourge",
@@ -1242,7 +1224,6 @@ NS.RegisterNamedMob(37538, {
     summary = [=[
         Scourge Zombies are zombies located at the Dead Scar on the Isle of Quel'Danas during Thalorien Dawnseeker (quest). They accompany Morlen Coldgrip to attack Thalorien Dawnseeker.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 49861,
@@ -1282,7 +1263,7 @@ NS.RegisterNamedMob(25028, {
 -- === END: 25028 ===
 
 -- === ENTRY: 25031 ===
--- generated: e1dd89461251
+-- generated: b8a8b4e00c1a
 NS.RegisterNamedMob(25031, {
     name = "Pit Overlord",
     subtitle = "Annihilan · Burning Legion",
@@ -1299,7 +1280,6 @@ NS.RegisterNamedMob(25031, {
     summary = [=[
         Pit Overlords are elite annihilan in the Dead Scar of the Isle of Quel'Danas. They are hostile to both players and the undead mobs in the area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15284,
@@ -1332,7 +1312,7 @@ NS.RegisterNamedMob(25031, {
 -- === END: 25031 ===
 
 -- === ENTRY: 25002 ===
--- generated: 16b3c7580d80
+-- generated: 41e5d3959bf1
 NS.RegisterNamedMob(25002, {
     name = "Unleashed Hellion",
     subtitle = "Terrorguard · Burning Legion",
@@ -1349,7 +1329,6 @@ NS.RegisterNamedMob(25002, {
     summary = [=[
         Unleashed Hellions are terrorguards located in and around the Dawning Square of the Isle of Quel'Danas.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 31598,
@@ -1454,7 +1433,7 @@ NS.RegisterNamedMob(239864, {
 -- === END: 239864 ===
 
 -- === ENTRY: 240520 ===
--- generated: e7d7fb7e03f0
+-- generated: f61009598205
 NS.RegisterNamedMob(240520, {
     name = "Oozing Void",
     subtitle = "Ooze · Devouring Host",
@@ -1472,7 +1451,6 @@ NS.RegisterNamedMob(240520, {
     summary = [=[
         Oozing Voids are void oozes located on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1240586,
@@ -1513,7 +1491,7 @@ NS.RegisterNamedMob(240478, {
 -- === END: 240478 ===
 
 -- === ENTRY: 240601 ===
--- generated: 1e4e71d9a0f8
+-- generated: 3cd04aa13bb6
 NS.RegisterNamedMob(240601, {
     name = "Blightclaw",
     subtitle = "Harrower · Devouring Host",
@@ -1530,7 +1508,6 @@ NS.RegisterNamedMob(240601, {
     summary = [=[
         Blightclaw is a harrower located near Sun's Reach on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1269169,
@@ -1557,7 +1534,7 @@ NS.RegisterNamedMob(240601, {
 -- === END: 240601 ===
 
 -- === ENTRY: 240598 ===
--- generated: 45e3bec13184
+-- generated: 17e03b56a6be
 NS.RegisterNamedMob(240598, {
     name = "Latrunculon",
     subtitle = "Domanaar · Devouring Host",
@@ -1574,7 +1551,6 @@ NS.RegisterNamedMob(240598, {
     summary = [=[
         Latrunculon is a domanaar located in Dawnstar Village on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1269589,
@@ -1632,7 +1608,7 @@ NS.RegisterNamedMob(240599, {
 -- === END: 240599 ===
 
 -- === ENTRY: 240892 ===
--- generated: f0cd818d2f66
+-- generated: af8b7f092738
 NS.RegisterNamedMob(240892, {
     name = "Norkonahl the Looter",
     subtitle = "Void ethereal · Shadowguard",
@@ -1649,7 +1625,6 @@ NS.RegisterNamedMob(240892, {
     summary = [=[
         Norkonahl the Looter is a void ethereal located at Sun's Reach Sanctum on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266815,
@@ -1687,7 +1662,7 @@ NS.RegisterNamedMob(240892, {
 -- === END: 240892 ===
 
 -- === ENTRY: 251468 ===
--- generated: 4868d534e0d6
+-- generated: 6ab8ea5f23ab
 NS.RegisterNamedMob(251468, {
     name = "Listless Mana Wyrm",
     subtitle = "Mana wyrm",
@@ -1701,7 +1676,6 @@ NS.RegisterNamedMob(251468, {
         { "Status", "Killable" },
     },
     summary = [=[Listless Mana Wyrms are mana wyrms located in western Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Surge",
@@ -1714,7 +1688,7 @@ NS.RegisterNamedMob(251468, {
 -- === END: 251468 ===
 
 -- === ENTRY: 251460 ===
--- generated: 9c013dff3661
+-- generated: b7078a62abe2
 NS.RegisterNamedMob(251460, {
     name = "Lightscale Dragonhawk",
     subtitle = "Dragonhawk",
@@ -1728,7 +1702,6 @@ NS.RegisterNamedMob(251460, {
         { "Status", "Killable" },
     },
     summary = [=[Lightscale Dragonhawks are dragonhawks located on the Isle of Quel'Danas. Some killed clackers.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Beakflare",
@@ -1784,7 +1757,7 @@ NS.RegisterNamedMob(246221, {
 -- === END: 246221 ===
 
 -- === ENTRY: ezzorak ===
--- generated: a5aec258024c
+-- generated: 8e3a36cf3670
 NS.RegisterNamedMob("ezzorak", {
     name = "Ezzorak",
     subtitle = "Void dragon · Devouring Host",
@@ -1800,7 +1773,6 @@ NS.RegisterNamedMob("ezzorak", {
     summary = [=[
         Ezzorak is a void dragon located on the Isle of Quel'Danas when the Devouring Host invaded it. Once a red dragon, he and his brother Vaelgor were corrupted into void dragons. They can be found laying siege to Parhelion Plaza. The two were eventually slain within the Voidspire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Null Breath",
@@ -1813,7 +1785,7 @@ NS.RegisterNamedMob("ezzorak", {
 -- === END: ezzorak ===
 
 -- === ENTRY: 244094 ===
--- generated: 0630e7c05345
+-- generated: a5b68b373e68
 NS.RegisterNamedMob(244094, {
     name = "Corrupted Squallfin",
     subtitle = "Murloc · Devouring Host",
@@ -1830,7 +1802,6 @@ NS.RegisterNamedMob(244094, {
     summary = [=[
         Corrupted Squallfins are murlocs located in the Magisters' Park at the road leading to Greengill Coast on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 181533,
@@ -1850,7 +1821,7 @@ NS.RegisterNamedMob(244094, {
 -- === END: 244094 ===
 
 -- === ENTRY: 245749 ===
--- generated: 14e9082cf2a7
+-- generated: 33be31331062
 NS.RegisterNamedMob(245749, {
     name = "Pillaging Drifter",
     subtitle = "Siphoid · Devouring Host",
@@ -1867,7 +1838,6 @@ NS.RegisterNamedMob(245749, {
     summary = [=[
         Pillaging Drifters are siphoids located on the Isle of Quel'Danas during the assault by the Devouring Host. They fly around with stolen goods gathered by the Shadowguard.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251145,
@@ -1883,7 +1853,7 @@ NS.RegisterNamedMob(245749, {
 -- === END: 245749 ===
 
 -- === ENTRY: 242443 ===
--- generated: 43d74b75d92c
+-- generated: 5af1ad517ac3
 NS.RegisterNamedMob(242443, {
     name = "Malspawn Harbinger",
     subtitle = "Voidscythe · Devouring Host",
@@ -1900,7 +1870,6 @@ NS.RegisterNamedMob(242443, {
     summary = [=[
         Malspawn Harbinger is a voidscythe located at Silver Landing on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1269870,
@@ -1925,7 +1894,7 @@ NS.RegisterNamedMob(242443, {
 -- === END: 242443 ===
 
 -- === ENTRY: 244000 ===
--- generated: f9e6f88839c4
+-- generated: 3d45319a973c
 NS.RegisterNamedMob(244000, {
     name = "Hungry Voidtrapper",
     subtitle = "Voidwraith · Devouring Host",
@@ -1942,7 +1911,6 @@ NS.RegisterNamedMob(244000, {
     summary = [=[
         Hungry Voidtrappers are voidwraiths located on the Isle of Quel'Danas during the assault by the Devouring Host. They swarm the island during Wrath Unleashed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1270819,
@@ -1956,7 +1924,7 @@ NS.RegisterNamedMob(244000, {
 -- === END: 244000 ===
 
 -- === ENTRY: 244088 ===
--- generated: 8642ce44d347
+-- generated: e2ba1eba5f65
 NS.RegisterNamedMob(244088, {
     name = "Imperatus",
     subtitle = "Domanaar · Devouring Host",
@@ -1973,7 +1941,6 @@ NS.RegisterNamedMob(244088, {
     summary = [=[
         Imperatus is a domanaar located in the central structure of the Sunwell on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1269990,
@@ -2027,7 +1994,7 @@ NS.RegisterNamedMob(239904, {
 -- === END: 239904 ===
 
 -- === ENTRY: 240600 ===
--- generated: 2950daa78c7b
+-- generated: 68be1ad69a86
 NS.RegisterNamedMob(240600, {
     name = "The Wasting",
     subtitle = "Slime giant · Devouring Host",
@@ -2044,7 +2011,6 @@ NS.RegisterNamedMob(240600, {
     summary = [=[
         The Wasting is a slime giant patrolling around the central building in Dawnstar Village on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1269190,
@@ -2081,7 +2047,7 @@ NS.RegisterNamedMob(240600, {
 -- === END: 240600 ===
 
 -- === ENTRY: 240665 ===
--- generated: cd649f9571e9
+-- generated: 1d33cfb40dc8
 NS.RegisterNamedMob(240665, {
     name = "Voidborn Berserker",
     subtitle = "Ultradon · Devouring Host",
@@ -2098,7 +2064,6 @@ NS.RegisterNamedMob(240665, {
     summary = [=[
         Voidborn Berserkers are ultradons located on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 182868,
@@ -2119,7 +2084,7 @@ NS.RegisterNamedMob(240665, {
 -- === END: 240665 ===
 
 -- === ENTRY: 238186 ===
--- generated: be442f4270d8
+-- generated: 7dc7efa1c327
 NS.RegisterNamedMob(238186, {
     name = "Shadowguard Pillager",
     subtitle = "Void ethereal · Shadowguard",
@@ -2137,7 +2102,6 @@ NS.RegisterNamedMob(238186, {
     summary = [=[
         Shadowguard Pillagers are void ethereals located at Sun's Reach Sanctum on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470903,
@@ -2161,7 +2125,7 @@ NS.RegisterNamedMob(238186, {
 -- === END: 238186 ===
 
 -- === ENTRY: 245707 ===
--- generated: 6b5a8da08d19
+-- generated: 95513335d606
 NS.RegisterNamedMob(245707, {
     name = "Shadowguard Spoiler",
     subtitle = "Void ethereal · Shadowguard",
@@ -2178,7 +2142,6 @@ NS.RegisterNamedMob(245707, {
     summary = [=[
         Shadowguard Spoilers are void ethereals located at Sun's Reach Sanctum on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1221207,
@@ -2196,7 +2159,7 @@ NS.RegisterNamedMob(245707, {
 -- === END: 245707 ===
 
 -- === ENTRY: 245706 ===
--- generated: bd8fdb3d5309
+-- generated: 6f22e47a5253
 NS.RegisterNamedMob(245706, {
     name = "Shadowguard Fatestealer",
     subtitle = "Void ethereal · Shadowguard",
@@ -2213,7 +2176,6 @@ NS.RegisterNamedMob(245706, {
     summary = [=[
         Shadowguard Fatestealers are void ethereals located at Sun's Reach Sanctum on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 470903,
@@ -2257,7 +2219,7 @@ NS.RegisterNamedMob(251396, {
 -- === END: 251396 ===
 
 -- === ENTRY: 252465 ===
--- generated: 123d150e2a66
+-- generated: 77302c49f1bd
 NS.RegisterNamedMob(252465, {
     name = "Tarhu the Ransacker",
     subtitle = "Ethereal · Shadowguard",
@@ -2272,7 +2234,6 @@ NS.RegisterNamedMob(252465, {
         { "Status", "Killable" },
     },
     summary = [=[Tarhu the Ransacker is an ethereal located in the Magisters' Park on the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1266796,
@@ -2293,7 +2254,7 @@ NS.RegisterNamedMob(252465, {
 -- === END: 252465 ===
 
 -- === ENTRY: 251462 ===
--- generated: 38b176e66cb6
+-- generated: 1874343571b0
 NS.RegisterNamedMob(251462, {
     name = "Sunset Clacker",
     subtitle = "Hermit crab",
@@ -2307,7 +2268,6 @@ NS.RegisterNamedMob(251462, {
         { "Status", "Killable" },
     },
     summary = [=[Sunset Clackers are hermit crabs located on the Isle of Quel'Danas.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Snapping Slice",
@@ -2320,7 +2280,7 @@ NS.RegisterNamedMob(251462, {
 -- === END: 251462 ===
 
 -- === ENTRY: 246280 ===
--- generated: a54ee9f2053b
+-- generated: 15ac961d9636
 NS.RegisterNamedMob(246280, {
     name = "Twilight Saboteur (Isle of Quel'Danas)",
     subtitle = "Twilight's Blade",
@@ -2335,7 +2295,6 @@ NS.RegisterNamedMob(246280, {
     summary = [=[
         Twilight Saboteurs are located in Dawnstar Village on the Isle of Quel'Danas during the assault by the Devouring Host. Some are attacking Dawnstar Scholars while others channel Void energy into nearby Luminescent Wards.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 44311,
@@ -2353,7 +2312,7 @@ NS.RegisterNamedMob(246280, {
 -- === END: 246280 ===
 
 -- === ENTRY: 246302 ===
--- generated: 585ed7bb4d67
+-- generated: ba8e4de385dc
 NS.RegisterNamedMob(246302, {
     name = "Twilight Wrecker",
     subtitle = "Ogre · Twilight's Blade",
@@ -2370,7 +2329,6 @@ NS.RegisterNamedMob(246302, {
     summary = [=[
         Twilight Wreckers are ogres located in Dawnstar Village on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257774,
@@ -2395,7 +2353,7 @@ NS.RegisterNamedMob(246302, {
 -- === END: 246302 ===
 
 -- === ENTRY: vaelgor ===
--- generated: 933054e19c44
+-- generated: 22b0723eefcb
 NS.RegisterNamedMob("vaelgor", {
     name = "Vaelgor",
     subtitle = "Void dragon · Devouring Host",
@@ -2411,7 +2369,6 @@ NS.RegisterNamedMob("vaelgor", {
     summary = [=[
         Vaelgor is a void dragon located on the Isle of Quel'Danas when the Devouring Host invaded it. Once a red dragon, he and his brother Ezzorak were corrupted into void dragons. They can be found laying siege to Parhelion Plaza. The two were eventually slain within the Voidspire.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Null Breath",
@@ -2424,7 +2381,7 @@ NS.RegisterNamedMob("vaelgor", {
 -- === END: vaelgor ===
 
 -- === ENTRY: 244096 ===
--- generated: d6fc29fda312
+-- generated: 4c0187c64f78
 NS.RegisterNamedMob(244096, {
     name = "Void Manifestation (Isle of Quel'Danas)",
     subtitle = "Shadow elemental · Devouring Host",
@@ -2441,7 +2398,6 @@ NS.RegisterNamedMob(244096, {
     summary = [=[
         Void Manifestations are shadow elementals located in the Magisters' Park at the road leading to Greengill Coast on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 457902,
@@ -2491,7 +2447,7 @@ NS.RegisterNamedMob(246333, {
 -- === END: 246333 ===
 
 -- === ENTRY: 242421 ===
--- generated: a77aa63499be
+-- generated: 34cc8607f2e9
 NS.RegisterNamedMob(242421, {
     name = "Voidborn Infester",
     subtitle = "Dreadtick · Devouring Host",
@@ -2509,7 +2465,6 @@ NS.RegisterNamedMob(242421, {
     summary = [=[
         Voidborn Infesters are dreadticks located at Silver Landing on the Isle of Quel'Danas during the assault by the Devouring Host. They are found near the Malspawn Harbinger.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1247056,
@@ -2532,7 +2487,7 @@ NS.RegisterNamedMob(242421, {
 -- === END: 242421 ===
 
 -- === ENTRY: 242884 ===
--- generated: b7019763996e
+-- generated: 574816e84e67
 NS.RegisterNamedMob(242884, {
     name = "Voidborn Breacher",
     subtitle = "Voidwraith · Devouring Host",
@@ -2550,7 +2505,6 @@ NS.RegisterNamedMob(242884, {
     summary = [=[
         Voidborn Breacher are voidwraiths located on the Isle of Quel'Danas during the assault by the Devouring Host. They swarm the island during Wrath Unleashed.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251682,
@@ -2564,7 +2518,7 @@ NS.RegisterNamedMob(242884, {
 -- === END: 242884 ===
 
 -- === ENTRY: 244047 ===
--- generated: f3cc6ecbf4c5
+-- generated: 7b9203b5ec3e
 NS.RegisterNamedMob(244047, {
     name = "Void-Runed Disruptor",
     subtitle = "Voidcaller · Devouring Host",
@@ -2581,7 +2535,6 @@ NS.RegisterNamedMob(244047, {
     summary = [=[
         Void-Runed Disruptors are voidcallers located in the central structure of the Sunwell on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252095,
@@ -2606,7 +2559,7 @@ NS.RegisterNamedMob(244047, {
 -- === END: 244047 ===
 
 -- === ENTRY: 241590 ===
--- generated: b10180ec8c26
+-- generated: 902c226638c5
 NS.RegisterNamedMob(241590, {
     name = "Void-Slash Vanguard",
     subtitle = "Voidwalker · Devouring Host",
@@ -2623,7 +2576,6 @@ NS.RegisterNamedMob(241590, {
     summary = [=[
         Void-Slash Vanguard is a voidwalker located on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251645,
@@ -2754,7 +2706,7 @@ NS.RegisterNamedMob(252487, {
 -- === END: 252487 ===
 
 -- === ENTRY: 239390 ===
--- generated: 8b701a121323
+-- generated: ce098ace44a5
 NS.RegisterNamedMob(239390, {
     name = "Voidfront Linebreaker",
     subtitle = "Ultradon · Devouring Host",
@@ -2771,7 +2723,6 @@ NS.RegisterNamedMob(239390, {
     summary = [=[
         Voidfront Linebreakers are ultradons located on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1257563,
@@ -2789,7 +2740,7 @@ NS.RegisterNamedMob(239390, {
 -- === END: 239390 ===
 
 -- === ENTRY: 238855 ===
--- generated: ea50723b1857
+-- generated: 17d730f88831
 NS.RegisterNamedMob(238855, {
     name = "Voidfront Defiler",
     subtitle = "Voidwraith · Devouring Host",
@@ -2806,7 +2757,6 @@ NS.RegisterNamedMob(238855, {
     summary = [=[
         Voidfront Defilers are voidwraiths located on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251883,
@@ -2824,7 +2774,7 @@ NS.RegisterNamedMob(238855, {
 -- === END: 238855 ===
 
 -- === ENTRY: 243235 ===
--- generated: 2c23c7396bf1
+-- generated: d2dabd094159
 NS.RegisterNamedMob(243235, {
     name = "Voidstorm Bombardier",
     subtitle = "Voidwalker · Devouring Host",
@@ -2841,7 +2791,6 @@ NS.RegisterNamedMob(243235, {
     summary = [=[
         Voidstorm Bombardiers are voidwalkers located in Dawnstar Village and near the entrance to the Sunwell on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Wrath of Void",
@@ -2902,7 +2851,7 @@ NS.RegisterNamedMob(238874, {
 -- === END: 238874 ===
 
 -- === ENTRY: 236684 ===
--- generated: ce809f0aedd3
+-- generated: 0d3cd113a451
 NS.RegisterNamedMob(236684, {
     name = "Voidwake Behemoth",
     subtitle = "Ultradon · Devouring Host",
@@ -2919,7 +2868,6 @@ NS.RegisterNamedMob(236684, {
     summary = [=[
         Voidwake Behemoths are enormous ultradons located on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1277199,
@@ -2942,7 +2890,7 @@ NS.RegisterNamedMob(236684, {
 -- === END: 236684 ===
 
 -- === ENTRY: 238856 ===
--- generated: ad3f87e9714a
+-- generated: 3f00477bfd01
 NS.RegisterNamedMob(238856, {
     name = "Voidfront Pummeler",
     subtitle = "Voidwalker · Devouring Host",
@@ -2959,7 +2907,6 @@ NS.RegisterNamedMob(238856, {
     summary = [=[
         Voidfront Pummelers are voidwalkers located on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1252117,
@@ -2977,7 +2924,7 @@ NS.RegisterNamedMob(238856, {
 -- === END: 238856 ===
 
 -- === ENTRY: 241615 ===
--- generated: 72e90a4f2679
+-- generated: 271948b0edd8
 NS.RegisterNamedMob(241615, {
     name = "Voidborn Intruder",
     subtitle = "Voidwraith · Devouring Host",
@@ -2994,7 +2941,6 @@ NS.RegisterNamedMob(241615, {
     summary = [=[
         Voidborn Intruders are voidwraiths located on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251883,
@@ -3012,7 +2958,7 @@ NS.RegisterNamedMob(241615, {
 -- === END: 241615 ===
 
 -- === ENTRY: 241617 ===
--- generated: 48d5d16f7bb7
+-- generated: b2717173b981
 NS.RegisterNamedMob(241617, {
     name = "Voidmarked Berserker",
     subtitle = "Ultradon · Devouring Host",
@@ -3029,7 +2975,6 @@ NS.RegisterNamedMob(241617, {
     summary = [=[
         Voidborn Berserkers are ultradons located in the central structure of the Sunwell on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1248074,
@@ -3061,7 +3006,7 @@ NS.RegisterNamedMob(241617, {
 -- === END: 241617 ===
 
 -- === ENTRY: 244053 ===
--- generated: 299aac8b0077
+-- generated: 70943266793e
 NS.RegisterNamedMob(244053, {
     name = "Voidmarked Intruder",
     subtitle = "Voidwraith · Devouring Host",
@@ -3078,7 +3023,6 @@ NS.RegisterNamedMob(244053, {
     summary = [=[
         Voidmarked Intruders are voidwraiths located in the central structure of the Sunwell on the Isle of Quel'Danas during the assault by the Devouring Host.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1251883,

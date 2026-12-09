@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 10419 ===
--- generated: a8554b6fb1ca
+-- generated: ab4563e5d10a
 NS.RegisterNamedMob(10419, {
     name = "Risen Conjuror",
     subtitle = "Undead · Risen",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(10419, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Conjurors are undead mages located in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15063,
@@ -81,7 +80,7 @@ NS.RegisterNamedMob(10383, {
 -- === END: 10383 ===
 
 -- === ENTRY: 10385 ===
--- generated: 3a0ef2c86d19
+-- generated: f9eb8f9275e4
 NS.RegisterNamedMob(10385, {
     name = "Ghostly Citizen",
     subtitle = "Ghost",
@@ -100,7 +99,6 @@ NS.RegisterNamedMob(10385, {
 
         They were active even during the Burning Legion's third invasion and when the Silver Hand attacked the city.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16336,
@@ -123,7 +121,7 @@ NS.RegisterNamedMob(10385, {
 -- === END: 10385 ===
 
 -- === ENTRY: 10536 ===
--- generated: 7c4c43d59c25
+-- generated: ebffd306431f
 NS.RegisterNamedMob(10536, {
     name = "Plagued Maggot",
     subtitle = "Carrion grub",
@@ -138,7 +136,6 @@ NS.RegisterNamedMob(10536, {
     summary = [=[
         Plagued Maggots are critters spawned out of Supply Crates in Stratholme. They also appear as you try to pass one of the gates in Stratholme. Sometimes, they will glitch and spawn without a box being opened.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16449,
@@ -152,7 +149,7 @@ NS.RegisterNamedMob(10536, {
 -- === END: 10536 ===
 
 -- === ENTRY: 10381 ===
--- generated: ea50664e1045
+-- generated: 91643e04a327
 NS.RegisterNamedMob(10381, {
     name = "Ravaged Cadaver",
     subtitle = "Zombie",
@@ -168,7 +165,6 @@ NS.RegisterNamedMob(10381, {
     summary = [=[
         Ravaged Cadavers are zombies that wander Stratholme Main Gate. They are likely to spawn Broken Cadavers.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13446,
@@ -191,7 +187,7 @@ NS.RegisterNamedMob(10381, {
 -- === END: 10381 ===
 
 -- === ENTRY: 10813 ===
--- generated: b14ec08ba7ef
+-- generated: 34294e5245b1
 NS.RegisterNamedMob(10813, {
     name = "Balnazzar (tactics)",
     subtitle = "Nathrezim",
@@ -207,7 +203,6 @@ NS.RegisterNamedMob(10813, {
     summary = [=[
         Balnazzar, formerly under the guise of Saidan Dathrohan (Grand Crusader of the Scarlet Crusade), is the final boss in the Scarlet Bastion of Stratholme.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17287,
@@ -358,7 +353,7 @@ NS.RegisterNamedMob(11143, {
 -- === END: 11143 ===
 
 -- === ENTRY: 10997 ===
--- generated: edc85b7cb77c
+-- generated: e17d80c2a2a9
 NS.RegisterNamedMob(10997, {
     name = "Willey Hopebreaker",
     subtitle = "Undead · Risen",
@@ -375,7 +370,6 @@ NS.RegisterNamedMob(10997, {
     summary = [=[
         Willey Hopebreaker, previously known as a scarlet crusader Cannon Master Willey, is an undead of the Risen in Stratholme.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Scarlet Cannon",
@@ -428,7 +422,7 @@ NS.RegisterNamedMob(10997, {
 -- === END: 10997 ===
 
 -- === ENTRY: 10421 ===
--- generated: e05d367270c0
+-- generated: 5baf95d48f25
 NS.RegisterNamedMob(10421, {
     name = "Risen Defender",
     subtitle = "Undead · Risen",
@@ -443,7 +437,6 @@ NS.RegisterNamedMob(10421, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Defenders are undead warriors located in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15655,
@@ -457,7 +450,7 @@ NS.RegisterNamedMob(10421, {
 -- === END: 10421 ===
 
 -- === ENTRY: 10411 ===
--- generated: 91f026821242
+-- generated: be7227bdb73e
 NS.RegisterNamedMob(10411, {
     name = "Eye of Naxxramas",
     subtitle = "Shade · Scourge",
@@ -476,7 +469,6 @@ NS.RegisterNamedMob(10411, {
 
         Warlocks could cast a Detect Invisibility buff on party members, removing the element of surprise.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16380,
@@ -505,7 +497,7 @@ NS.RegisterNamedMob(10411, {
 -- === END: 10411 ===
 
 -- === ENTRY: 10382 ===
--- generated: 742749befb83
+-- generated: dd5dce6c429b
 NS.RegisterNamedMob(10382, {
     name = "Mangled Cadaver",
     subtitle = "Zombie · Scourge",
@@ -520,7 +512,6 @@ NS.RegisterNamedMob(10382, {
         { "Status", "Killable" },
     },
     summary = [=[Mangled Cadavers are zombies found throughout Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16143,
@@ -566,7 +557,7 @@ NS.RegisterNamedMob(10424, {
 -- === END: 10424 ===
 
 -- === ENTRY: 11032 ===
--- generated: 1a86c4295c96
+-- generated: 9ad50ac99129
 NS.RegisterNamedMob(11032, {
     name = "Commander Malor",
     subtitle = "Undead · Risen",
@@ -583,7 +574,6 @@ NS.RegisterNamedMob(11032, {
     summary = [=[
         Commander Malor, previously the scarlet crusader Malor the Zealous, is an undead member of the Risen found in Stratholme. When Balnazzar revealed himself, he, like the rest of the Scarlets in Stratholme, was killed and brought back as one of Balnazzar's Risen.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12734,
@@ -621,7 +611,7 @@ NS.RegisterNamedMob(11032, {
 -- === END: 11032 ===
 
 -- === ENTRY: 10558 ===
--- generated: 8d8dd9310c3b
+-- generated: 3e7b2853c4ba
 NS.RegisterNamedMob(10558, {
     name = "Hearthsinger Forresten",
     subtitle = "Human",
@@ -638,7 +628,6 @@ NS.RegisterNamedMob(10558, {
     summary = [=[
         Hearthsinger Forresten is an elite rare ghost located in Stratholme, in between the Main Gate and Service Entrance sides. He is the ghost of a traveling musician and is best known for dropping Piccolo of the Flaming Fire, a toy which causes nearby allies to dance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Enchanting Lullaby",
@@ -683,7 +672,7 @@ NS.RegisterNamedMob(10558, {
 -- === END: 10558 ===
 
 -- === ENTRY: 10811 ===
--- generated: 0812dbb85269
+-- generated: d1edf9aaaef1
 NS.RegisterNamedMob(10811, {
     name = "Instructor Galford",
     subtitle = "Undead · Risen",
@@ -700,7 +689,6 @@ NS.RegisterNamedMob(10811, {
     summary = [=[
         Instructor Galford is a mini-boss in Stratholme. Galford used to be known as Archivist Galford a mortal human adept at fire magic until Balnazzar slew the members of the Scarlet Crusade's Crimson Legion within Stratholme and raised them as the Risen, Galford was ultimately transformed as well.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 178786,
@@ -734,7 +722,7 @@ NS.RegisterNamedMob(10811, {
 -- === END: 10811 ===
 
 -- === ENTRY: ezra_grimm ===
--- generated: 330b2a8102ff
+-- generated: df8af043bc1d
 NS.RegisterNamedMob("ezra_grimm", {
     name = "Ezra Grimm",
     subtitle = "Undead · Scourge",
@@ -749,7 +737,6 @@ NS.RegisterNamedMob("ezra_grimm", {
         { "Status", "Killable (WoW),, Active (Lore)" },
     },
     summary = [=[Ezra Grimm is an undead found in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Flame Breath",
@@ -853,7 +840,7 @@ NS.RegisterNamedMob("ezra_grimm", {
 -- === END: ezra_grimm ===
 
 -- === ENTRY: 10425 ===
--- generated: 2e8e4b333e0f
+-- generated: f02f3884077e
 NS.RegisterNamedMob(10425, {
     name = "Risen Battle Mage",
     subtitle = "Undead · Risen",
@@ -868,7 +855,6 @@ NS.RegisterNamedMob(10425, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Battle Mages are undead mages located in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 33860,
@@ -894,7 +880,7 @@ NS.RegisterNamedMob(10425, {
 -- === END: 10425 ===
 
 -- === ENTRY: 10414 ===
--- generated: 4ad2204c6605
+-- generated: 3cb99ff555d6
 NS.RegisterNamedMob(10414, {
     name = "Patchwork Horror",
     subtitle = "Abomination · Scourge",
@@ -908,7 +894,6 @@ NS.RegisterNamedMob(10414, {
         { "Location", "Stratholme" },
     },
     summary = [=[Patchwork Horrors are abominations located in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 77978,
@@ -937,7 +922,7 @@ NS.RegisterNamedMob(10414, {
 -- === END: 10414 ===
 
 -- === ENTRY: 10808 ===
--- generated: 75a82136565d
+-- generated: 9eabf7127159
 NS.RegisterNamedMob(10808, {
     name = "Timmy the Cruel",
     subtitle = "Ghoul",
@@ -951,7 +936,6 @@ NS.RegisterNamedMob(10808, {
         { "Status", "Killable" },
     },
     summary = [=[Timmy the Cruel is an elite ghoul boss found in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Thrash",
@@ -1002,7 +986,7 @@ NS.RegisterNamedMob(10808, {
 -- === END: 10808 ===
 
 -- === ENTRY: 10388 ===
--- generated: f23bd5db637b
+-- generated: 7ee674a9367a
 NS.RegisterNamedMob(10388, {
     name = "Spiteful Phantom",
     subtitle = "Wraith · Scourge",
@@ -1017,7 +1001,6 @@ NS.RegisterNamedMob(10388, {
         { "Status", "Killable" },
     },
     summary = [=[Spiteful Phantoms are wraiths located in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12531,
@@ -1033,7 +1016,7 @@ NS.RegisterNamedMob(10388, {
 -- === END: 10388 ===
 
 -- === ENTRY: 10426 ===
--- generated: 2fcc939b4844
+-- generated: fcca5307d20f
 NS.RegisterNamedMob(10426, {
     name = "Risen Inquisitor",
     subtitle = "Undead · Risen",
@@ -1048,7 +1031,6 @@ NS.RegisterNamedMob(10426, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Inquisitors are undead priests found in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17165,
@@ -1076,7 +1058,7 @@ NS.RegisterNamedMob(10426, {
 -- === END: 10426 ===
 
 -- === ENTRY: 10384 ===
--- generated: 523e1dc60e59
+-- generated: 6df0c69e08bc
 NS.RegisterNamedMob(10384, {
     name = "Spectral Citizen",
     subtitle = "Human",
@@ -1092,7 +1074,6 @@ NS.RegisterNamedMob(10384, {
     summary = [=[
         Spectral Citizens are human ghosts who perished in Stratholme when it was devastated by Prince Arthas, but don't even seem to realize they are dead.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 16333,
@@ -1115,7 +1096,7 @@ NS.RegisterNamedMob(10384, {
 -- === END: 10384 ===
 
 -- === ENTRY: 10418 ===
--- generated: 2934ef41549c
+-- generated: 7b86f233bf48
 NS.RegisterNamedMob(10418, {
     name = "Risen Guardsman",
     subtitle = "Undead · Risen",
@@ -1130,7 +1111,6 @@ NS.RegisterNamedMob(10418, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Guardsmen are undead warriors located in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 6713,
@@ -1160,7 +1140,7 @@ NS.RegisterNamedMob(10418, {
 -- === END: 10418 ===
 
 -- === ENTRY: 11043 ===
--- generated: e998fad79a2a
+-- generated: 8794283775df
 NS.RegisterNamedMob(11043, {
     name = "Risen Monk",
     subtitle = "Undead · Risen",
@@ -1174,7 +1154,6 @@ NS.RegisterNamedMob(11043, {
         { "Location", "Scarlet Bastion, Stratholme Main Gate" },
     },
     summary = [=[Risen Monks can be found in the Scarlet Bastion of Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 76583,
@@ -1193,7 +1172,7 @@ NS.RegisterNamedMob(11043, {
 -- === END: 11043 ===
 
 -- === ENTRY: 10387 ===
--- generated: 01199f239a07
+-- generated: 78a1c569fd9f
 NS.RegisterNamedMob(10387, {
     name = "Vengeful Phantom",
     subtitle = "Wraith · Scourge",
@@ -1208,7 +1187,6 @@ NS.RegisterNamedMob(10387, {
         { "Status", "Killable" },
     },
     summary = [=[Vengeful Phantoms are wraiths located in Stratholme alongside the Unforgiven.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frost Shock",
@@ -1221,7 +1199,7 @@ NS.RegisterNamedMob(10387, {
 -- === END: 10387 ===
 
 -- === ENTRY: 10422 ===
--- generated: 7c6d792e4ade
+-- generated: 014ac3c2069d
 NS.RegisterNamedMob(10422, {
     name = "Risen Sorcerer",
     subtitle = "Undead · Risen",
@@ -1236,7 +1214,6 @@ NS.RegisterNamedMob(10422, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Sorcerers are undead mages located in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 13748,
@@ -1281,7 +1258,7 @@ NS.RegisterNamedMob(10422, {
 -- === END: 10422 ===
 
 -- === ENTRY: 11120 ===
--- generated: 966f3bc858b4
+-- generated: c691f6d65ea4
 NS.RegisterNamedMob(11120, {
     name = "Risen Hammersmith",
     subtitle = "Undead · Risen",
@@ -1298,7 +1275,6 @@ NS.RegisterNamedMob(11120, {
     summary = [=[
         The Risen Hammersmith is an undead human blacksmith found in Stratholme Main Gate. Before the Cataclysm, he was known as Crimson Hammersmith, until Balnazzar killed and raised him as one of the Risen. After the nathrezim taught the undead how to craft powerful demonic weaponry, Master Craftsman Wilhelm sent adventurers to defeat him before the weapons could fall in wrong hands.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17445,
@@ -1316,7 +1292,7 @@ NS.RegisterNamedMob(11120, {
 -- === END: 11120 ===
 
 -- === ENTRY: 10389 ===
--- generated: 966c690e7794
+-- generated: 9d2020fbb45a
 NS.RegisterNamedMob(10389, {
     name = "Wrath Phantom",
     subtitle = "Wraith · Scourge",
@@ -1331,7 +1307,6 @@ NS.RegisterNamedMob(10389, {
         { "Status", "Killable" },
     },
     summary = [=[Wrath Phantoms are wraiths located in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 7074,
@@ -1347,7 +1322,7 @@ NS.RegisterNamedMob(10389, {
 -- === END: 10389 ===
 
 -- === ENTRY: 11142 ===
--- generated: 72705b900e2c
+-- generated: 94a9cbadcb90
 NS.RegisterNamedMob(11142, {
     name = "Undead Postman",
     subtitle = "Human",
@@ -1360,7 +1335,6 @@ NS.RegisterNamedMob(11142, {
         { "Location", "Stratholme" },
     },
     summary = [=[Undead Postmen are human ghosts found in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Call of the Grave",
@@ -1400,7 +1374,7 @@ NS.RegisterNamedMob(10955, {
 -- === END: 10955 ===
 
 -- === ENTRY: 10420 ===
--- generated: 6166f23be344
+-- generated: c44a605adeaa
 NS.RegisterNamedMob(10420, {
     name = "Risen Initiate",
     subtitle = "Undead · Risen",
@@ -1415,7 +1389,6 @@ NS.RegisterNamedMob(10420, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Initiates are undead priests located in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15587,
@@ -1434,7 +1407,7 @@ NS.RegisterNamedMob(10420, {
 -- === END: 10420 ===
 
 -- === ENTRY: 10423 ===
--- generated: d76228c9bc65
+-- generated: 3d07e11b4434
 NS.RegisterNamedMob(10423, {
     name = "Risen Priest",
     subtitle = "Undead · Risen",
@@ -1449,7 +1422,6 @@ NS.RegisterNamedMob(10423, {
         { "Status", "Killable" },
     },
     summary = [=[Risen Priests are undead priests located in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15586,
@@ -1482,7 +1454,7 @@ NS.RegisterNamedMob(10423, {
 -- === END: 10423 ===
 
 -- === ENTRY: 10393 ===
--- generated: 8af75c1e70b5
+-- generated: 67997100d1ed
 NS.RegisterNamedMob(10393, {
     name = "Skul",
     subtitle = "Skeletal mage",
@@ -1500,7 +1472,6 @@ NS.RegisterNamedMob(10393, {
 
         Skul has an extremely infrequent spawn rate. He can spawn in the area near the Stratholme Courier and Fras Siabi or sometimes in the Festival Lane area.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 15230,
@@ -1571,7 +1542,7 @@ NS.RegisterNamedMob(10390, {
 -- === END: 10390 ===
 
 -- === ENTRY: 11054 ===
--- generated: 74590db821bd
+-- generated: bf4d119f5f5f
 NS.RegisterNamedMob(11054, {
     name = "Risen Rifleman",
     subtitle = "Undead · Risen",
@@ -1588,7 +1559,6 @@ NS.RegisterNamedMob(11054, {
     summary = [=[
         Risen Riflemen are undead located in Stratholme. They used to be living humans before the Cataclysm.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17353,
@@ -1621,7 +1591,7 @@ NS.RegisterNamedMob(10391, {
 -- === END: 10391 ===
 
 -- === ENTRY: 10516 ===
--- generated: ae6b103340d8
+-- generated: 6fb4496162c9
 NS.RegisterNamedMob(10516, {
     name = "The Unforgiven",
     subtitle = "Wraith · Scourge",
@@ -1636,7 +1606,6 @@ NS.RegisterNamedMob(10516, {
         { "Status", "Killable" },
     },
     summary = [=[The Unforgiven (known in life as Lylia) is an elite wraith located in Market Row in Stratholme.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Unrelenting Anguish",

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 61463 ===
--- generated: ab9b385c2133
+-- generated: e234399d4fd7
 NS.RegisterNamedMob(61463, {
     name = "Slagmaw",
     subtitle = "Lava worm",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(61463, {
         { "Status", "Killable" },
     },
     summary = [=[Slagmaw is a boss in Ragefire Chasm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119434,
@@ -56,7 +55,7 @@ NS.RegisterNamedMob(61463, {
 -- === END: 61463 ===
 
 -- === ENTRY: 61672 ===
--- generated: 184e25e175f2
+-- generated: d5cbb848e3e2
 NS.RegisterNamedMob(61672, {
     name = "Dark Shaman Acolyte",
     subtitle = "Orc · Dark Shaman",
@@ -70,7 +69,6 @@ NS.RegisterNamedMob(61672, {
         { "Location", "Ragefire Chasm" },
     },
     summary = [=[Dark Shaman Acolytes are level 14 elite orcs that can be found in Ragefire Chasm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119902,
@@ -93,7 +91,7 @@ NS.RegisterNamedMob(61672, {
 -- === END: 61672 ===
 
 -- === ENTRY: 61528 ===
--- generated: d96cdd92e3d5
+-- generated: ba9c672cfdb1
 NS.RegisterNamedMob(61528, {
     name = "Lava Guard Gordoth",
     subtitle = "Dire orc · Dark Shaman",
@@ -107,7 +105,6 @@ NS.RegisterNamedMob(61528, {
         { "Location", "Ragefire Chasm" },
     },
     summary = [=[Lava Guard Gordoth is a boss in Ragefire Chasm, driven insane by the Dark Shaman's experiments.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120024,
@@ -162,7 +159,7 @@ NS.RegisterNamedMob(61528, {
 -- === END: 61528 ===
 
 -- === ENTRY: 61666 ===
--- generated: 173e6991f4da
+-- generated: 4ff5a829b0a2
 NS.RegisterNamedMob(61666, {
     name = "Corrupted Houndmaster",
     subtitle = "Orc · Dark Shaman",
@@ -177,7 +174,6 @@ NS.RegisterNamedMob(61666, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Houndmasters are elite orcs found in Ragefire Chasm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120096,
@@ -209,7 +205,7 @@ NS.RegisterNamedMob(61666, {
 -- === END: 61666 ===
 
 -- === ENTRY: 61705 ===
--- generated: bd1026aa736c
+-- generated: 4ad60f5302c9
 NS.RegisterNamedMob(61705, {
     name = "Corrupted Flamecaller",
     subtitle = "Orc · Dark Shaman",
@@ -226,7 +222,6 @@ NS.RegisterNamedMob(61705, {
     summary = [=[
         Corrupted Flamecallers are elite orcs found in Ragefire Chasm. They can appear with both green and brown skin.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120112,
@@ -249,7 +244,7 @@ NS.RegisterNamedMob(61705, {
 -- === END: 61705 ===
 
 -- === ENTRY: 61408 ===
--- generated: edd254116900
+-- generated: 3b2d776c891d
 NS.RegisterNamedMob(61408, {
     name = "Adarogg",
     subtitle = "Hell hound",
@@ -262,7 +257,6 @@ NS.RegisterNamedMob(61408, {
         { "Location", "Ragefire Chasm" },
     },
     summary = [=[Adarogg is the first boss of Ragefire Chasm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119420,
@@ -301,7 +295,7 @@ NS.RegisterNamedMob(61408, {
 -- === END: 61408 ===
 
 -- === ENTRY: 61658 ===
--- generated: 5f08e5d91cbf
+-- generated: 0e94edb05782
 NS.RegisterNamedMob(61658, {
     name = "Mature Flame Hound",
     subtitle = "Hell hound",
@@ -314,7 +308,6 @@ NS.RegisterNamedMob(61658, {
         { "Location", "Ragefire Chasm" },
     },
     summary = [=[Mature Flame Hounds are hell hounds that can be found in Ragefire Chasm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120076,
@@ -350,7 +343,7 @@ NS.RegisterNamedMob(61644, {
 -- === END: 61644 ===
 
 -- === ENTRY: 61412 ===
--- generated: b7d74a7d7b24
+-- generated: cec5472b634f
 NS.RegisterNamedMob(61412, {
     name = "Dark Shaman Koranthal",
     subtitle = "Orc",
@@ -364,7 +357,6 @@ NS.RegisterNamedMob(61412, {
         { "Status", "Killable" },
     },
     summary = [=[Dark Shaman Koranthal is a boss in Ragefire Chasm and a member of the Dark Shaman.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 119300,
@@ -413,7 +405,7 @@ NS.RegisterNamedMob(61412, {
 -- === END: 61412 ===
 
 -- === ENTRY: 61657 ===
--- generated: 5476260f0d0c
+-- generated: 64165169544b
 NS.RegisterNamedMob(61657, {
     name = "Adolescent Flame Hound",
     subtitle = "Hell hound",
@@ -426,7 +418,6 @@ NS.RegisterNamedMob(61657, {
         { "Location", "Ragefire Chasm" },
     },
     summary = [=[Adolescent Flame Hounds are hell hounds found in Ragefire Chasm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120069,
@@ -440,7 +431,7 @@ NS.RegisterNamedMob(61657, {
 -- === END: 61657 ===
 
 -- === ENTRY: 61678 ===
--- generated: 62c0c8bfa22a
+-- generated: 96f1320bf268
 NS.RegisterNamedMob(61678, {
     name = "Corrupted Reaver",
     subtitle = "Orc · Dark Shaman",
@@ -455,7 +446,6 @@ NS.RegisterNamedMob(61678, {
         { "Status", "Killable" },
     },
     summary = [=[Corrupted Reavers are elite orcs found in Ragefire Chasm.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 120166,

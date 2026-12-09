@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 118723 ===
--- generated: 5c6784b97b56
+-- generated: 19de41cf7114
 NS.RegisterNamedMob(118723, {
     name = "Gazerax",
     subtitle = "Darkglare · Burning Legion",
@@ -19,7 +19,6 @@ NS.RegisterNamedMob(118723, {
         { "Status", "Killable" },
     },
     summary = [=[Gazerax is a darkglare located in the Emerald Archives in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239232,
@@ -47,7 +46,7 @@ NS.RegisterNamedMob(118723, {
 -- === END: 118723 ===
 
 -- === ENTRY: 118700 ===
--- generated: 6669f060ab47
+-- generated: a0d81d4dc5bc
 NS.RegisterNamedMob(118700, {
     name = "Felblight Stalker",
     subtitle = "Felhound · Burning Legion",
@@ -62,7 +61,6 @@ NS.RegisterNamedMob(118700, {
         { "Status", "Killable" },
     },
     summary = [=[Felblight Stalkers are felhounds located in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237577,
@@ -88,7 +86,7 @@ NS.RegisterNamedMob(118700, {
 -- === END: 118700 ===
 
 -- === ENTRY: 119542 ===
--- generated: 9976b3a51ee8
+-- generated: 18182761bcae
 NS.RegisterNamedMob(119542, {
     name = "Domatrax",
     subtitle = "Fel lord · Burning Legion",
@@ -103,7 +101,6 @@ NS.RegisterNamedMob(119542, {
         { "Status", "Killable" },
     },
     summary = [=[Domatrax is the third boss in Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Domatrax",
@@ -230,7 +227,7 @@ NS.RegisterNamedMob(119542, {
 -- === END: 119542 ===
 
 -- === ENTRY: 117193 ===
--- generated: ce9a84fba303
+-- generated: b1151319e8fd
 NS.RegisterNamedMob(117193, {
     name = "Agronox",
     subtitle = "Corrupted ancient",
@@ -244,7 +241,6 @@ NS.RegisterNamedMob(117193, {
         { "Status", "Killable" },
     },
     summary = [=[Agronox is the first boss in Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poisonous Spores",
@@ -359,7 +355,7 @@ NS.RegisterNamedMob(117193, {
 -- === END: 117193 ===
 
 -- === ENTRY: 118712 ===
--- generated: 4503c4c3d96f
+-- generated: 21135e0b1865
 NS.RegisterNamedMob(118712, {
     name = "Felstrider Enforcer",
     subtitle = "Fal'dorei · Burning Legion",
@@ -374,7 +370,6 @@ NS.RegisterNamedMob(118712, {
         { "Status", "Killable" },
     },
     summary = [=[Felstrider Enforcers are fal'dorei located in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236975,
@@ -398,7 +393,7 @@ NS.RegisterNamedMob(118712, {
 -- === END: 118712 ===
 
 -- === ENTRY: 118834 ===
--- generated: 0ac75606b6b9
+-- generated: d3b33b37219d
 NS.RegisterNamedMob(118834, {
     name = "Fel Portal Guardian",
     subtitle = "Entropic elemental",
@@ -415,7 +410,6 @@ NS.RegisterNamedMob(118834, {
     summary = [=[
         Fel Portal Guardians are entropic elementals summoned by Domatrax in the Sacristy of Elune in the Cathedral of Eternal Night.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241622,
@@ -453,7 +447,7 @@ NS.RegisterNamedMob(118703, {
 -- === END: 118703 ===
 
 -- === ENTRY: 118713 ===
--- generated: a3af7ab6aa06
+-- generated: 16ae24142f55
 NS.RegisterNamedMob(118713, {
     name = "Felstrider Orbcaster",
     subtitle = "Fal'dorei · Burning Legion",
@@ -469,7 +463,6 @@ NS.RegisterNamedMob(118713, {
         { "Status", "Killable" },
     },
     summary = [=[Felstrider Orbcasters are fal'dorei located in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239288,
@@ -556,7 +549,7 @@ NS.RegisterNamedMob(121553, {
 -- === END: 121553 ===
 
 -- === ENTRY: 120717 ===
--- generated: 6b062b8ccd56
+-- generated: 4e54dbb98a42
 NS.RegisterNamedMob(120717, {
     name = "Mistress Dominix",
     subtitle = "Sayaad · Burning Legion",
@@ -571,7 +564,6 @@ NS.RegisterNamedMob(120717, {
         { "Status", "Killable" },
     },
     summary = [=[Mistress Dominix is a sayaad located in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237577,
@@ -596,7 +588,7 @@ NS.RegisterNamedMob(120717, {
 -- === END: 120717 ===
 
 -- === ENTRY: 118704 ===
--- generated: 05936e0ec644
+-- generated: 9f578ff7cc33
 NS.RegisterNamedMob(118704, {
     name = "Dul'zak (Cathedral of Eternal Night)",
     subtitle = "Doomguard · Burning Legion",
@@ -613,7 +605,6 @@ NS.RegisterNamedMob(118704, {
     summary = [=[
         Dul'zak is a doomguard found to the left of the entrance at the Hall of the Moon in the Cathedral of Eternal Night. Going right immediately without killing him will cause him to start running around the hall in circles, flying back to his original spot every time he reaches the end of the hallway.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238653,
@@ -636,7 +627,7 @@ NS.RegisterNamedMob(118704, {
 -- === END: 118704 ===
 
 -- === ENTRY: 118724 ===
--- generated: 1ab5ed97daaf
+-- generated: 0534d85e10d4
 NS.RegisterNamedMob(118724, {
     name = "Helblaze Felbringer",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -652,7 +643,6 @@ NS.RegisterNamedMob(118724, {
         { "Status", "Killable" },
     },
     summary = [=[Helblaze Felbringers are man'ari eredar found in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237573,
@@ -675,7 +665,7 @@ NS.RegisterNamedMob(118724, {
 -- === END: 118724 ===
 
 -- === ENTRY: 119169 ===
--- generated: ce9a07b00b92
+-- generated: 49573df74d30
 NS.RegisterNamedMob(119169, {
     name = "Fulminating Lasher",
     subtitle = "Lasher",
@@ -692,7 +682,6 @@ NS.RegisterNamedMob(119169, {
     summary = [=[
         Fulminating Lashers are lashers found at the Twilight Grove in the Cathedral of Eternal Night, where they are also summoned during the fight with Agronox. They will fixate on a random player, exploding upon reaching them, killing themselves in the process.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238674,
@@ -718,7 +707,7 @@ NS.RegisterNamedMob(119169, {
 -- === END: 119169 ===
 
 -- === ENTRY: 118716 ===
--- generated: 809760adf446
+-- generated: 7b3fc547f9eb
 NS.RegisterNamedMob(118716, {
     name = "Bilespray Lasher",
     subtitle = "Lasher",
@@ -733,7 +722,6 @@ NS.RegisterNamedMob(118716, {
         { "Status", "Killable" },
     },
     summary = [=[Bilespray Lashers are lashers found at the Twilight Grove in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237324,
@@ -769,7 +757,7 @@ NS.RegisterNamedMob(120650, {
 -- === END: 120650 ===
 
 -- === ENTRY: 121392 ===
--- generated: 76bc1fabf943
+-- generated: 2dfba13b759a
 NS.RegisterNamedMob(121392, {
     name = "Biographical Animated Book",
     subtitle = "Flying tome",
@@ -785,7 +773,6 @@ NS.RegisterNamedMob(121392, {
     summary = [=[
         Biographical Animated Books are flying tomes summoned during the Thrashbite the Scornful encounter at the Emerald Archives in the Cathedral of Eternal Night on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242170,
@@ -804,7 +791,7 @@ NS.RegisterNamedMob(121392, {
 -- === END: 121392 ===
 
 -- === ENTRY: 121384 ===
--- generated: f123ea632e53
+-- generated: d085e6c44e1a
 NS.RegisterNamedMob(121384, {
     name = "Fictional Animated Book",
     subtitle = "Flying tome",
@@ -820,7 +807,6 @@ NS.RegisterNamedMob(121384, {
     summary = [=[
         Fictional Animated Books are flying tomes summoned during the Thrashbite the Scornful encounter at the Emerald Archives in the Cathedral of Eternal Night on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242170,
@@ -839,7 +825,7 @@ NS.RegisterNamedMob(121384, {
 -- === END: 121384 ===
 
 -- === ENTRY: 119157 ===
--- generated: 8b68fc301f55
+-- generated: 1a6c6d9f0d9e
 NS.RegisterNamedMob(119157, {
     name = "Felguard (Cathedral of Eternal Night)",
     subtitle = "Felguard · Burning Legion",
@@ -856,7 +842,6 @@ NS.RegisterNamedMob(119157, {
     summary = [=[
         Felguard are felguard summoned during the Domatrax encounter at the Sacristy of Elune in the Cathedral of Eternal Night on Heroic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237596,
@@ -872,7 +857,7 @@ NS.RegisterNamedMob(119157, {
 -- === END: 119157 ===
 
 -- === ENTRY: 118705 ===
--- generated: 2cae9c8018d8
+-- generated: 143207e07bab
 NS.RegisterNamedMob(118705, {
     name = "Nal'asha",
     subtitle = "Aranasi · Burning Legion",
@@ -887,7 +872,6 @@ NS.RegisterNamedMob(118705, {
         { "Status", "Killable" },
     },
     summary = [=[Nal'asha is an aranasi located in the Path of Illumination in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239052,
@@ -975,7 +959,7 @@ NS.RegisterNamedMob(118706, {
 -- === END: 118706 ===
 
 -- === ENTRY: 117194 ===
--- generated: f84f0bde84a3
+-- generated: 06531db55b67
 NS.RegisterNamedMob(117194, {
     name = "Thrashbite the Scornful",
     subtitle = "Mo'arg brute · Burning Legion",
@@ -990,7 +974,6 @@ NS.RegisterNamedMob(117194, {
         { "Status", "Killable" },
     },
     summary = [=[Thrashbite the Scornful is the second boss in Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Pulverizing Cudgel",
@@ -1104,7 +1087,7 @@ NS.RegisterNamedMob(117194, {
 -- === END: 117194 ===
 
 -- === ENTRY: 120716 ===
--- generated: 864632d94d63
+-- generated: 8e43b49e50a5
 NS.RegisterNamedMob(120716, {
     name = "Dreadspeaker Serilis",
     subtitle = "Inquisitor · Burning Legion",
@@ -1121,7 +1104,6 @@ NS.RegisterNamedMob(120716, {
     summary = [=[
         Dreadspeaker Serilis is an inquisitor located in the Chapel of Moonlight in the Cathedral of Eternal Night.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242704,
@@ -1148,7 +1130,7 @@ NS.RegisterNamedMob(120716, {
 -- === END: 120716 ===
 
 -- === ENTRY: 118717 ===
--- generated: c2eff922fe41
+-- generated: ecbba203fd11
 NS.RegisterNamedMob(118717, {
     name = "Helblaze Imp",
     subtitle = "Imp · Burning Legion",
@@ -1164,7 +1146,6 @@ NS.RegisterNamedMob(118717, {
         { "Status", "Killable" },
     },
     summary = [=[Helblaze Imps are imps located in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 239022,
@@ -1184,7 +1165,7 @@ NS.RegisterNamedMob(118717, {
 -- === END: 118717 ===
 
 -- === ENTRY: 120713 ===
--- generated: 1cb415a45c08
+-- generated: a1fd06dfddb6
 NS.RegisterNamedMob(120713, {
     name = "Wa'glur",
     subtitle = "Fel beast · Burning Legion",
@@ -1199,7 +1180,6 @@ NS.RegisterNamedMob(120713, {
         { "Status", "Killable" },
     },
     summary = [=[Wa'glur is a fel beast located in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237577,
@@ -1236,7 +1216,7 @@ NS.RegisterNamedMob(120713, {
 -- === END: 120713 ===
 
 -- === ENTRY: 120712 ===
--- generated: 7a6850b83711
+-- generated: f82c7fa6b9b1
 NS.RegisterNamedMob(120712, {
     name = "Larithia",
     subtitle = "Shivarra · Burning Legion",
@@ -1251,7 +1231,6 @@ NS.RegisterNamedMob(120712, {
         { "Status", "Killable" },
     },
     summary = [=[Larithia is a shivarra located in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241972,
@@ -1276,7 +1255,7 @@ NS.RegisterNamedMob(120712, {
 -- === END: 120712 ===
 
 -- === ENTRY: 120366 ===
--- generated: 18f37a080cb1
+-- generated: 9c396bdf3f3f
 NS.RegisterNamedMob(120366, {
     name = "Hellblaze Temptress",
     subtitle = "Sayaad",
@@ -1291,7 +1270,6 @@ NS.RegisterNamedMob(120366, {
         { "Status", "Killable" },
     },
     summary = [=[Hellblaze Temptresses are sayaad located in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 237391,
@@ -1323,7 +1301,7 @@ NS.RegisterNamedMob(120366, {
 -- === END: 120366 ===
 
 -- === ENTRY: 120715 ===
--- generated: b06394936a7a
+-- generated: 471be707891b
 NS.RegisterNamedMob(120715, {
     name = "Raga'yut",
     subtitle = "Imp mother · Burning Legion",
@@ -1338,7 +1316,6 @@ NS.RegisterNamedMob(120715, {
         { "Status", "Killable" },
     },
     summary = [=[Raga'yut is an imp mother located in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bitter Embrace",
@@ -1363,7 +1340,7 @@ NS.RegisterNamedMob(120715, {
 -- === END: 120715 ===
 
 -- === ENTRY: 120793 ===
--- generated: e60d22d7e55d
+-- generated: b2aa46eda56f
 NS.RegisterNamedMob(120793, {
     name = "Mephistroth (tactics)",
     subtitle = "Nathrezim · Burning Legion",
@@ -1378,7 +1355,6 @@ NS.RegisterNamedMob(120793, {
         { "Status", "Killable" },
     },
     summary = [=[Mephistroth is the last boss in Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Aegis of Aggramar",
@@ -1498,7 +1474,7 @@ NS.RegisterNamedMob(120793, {
 -- === END: 120793 ===
 
 -- === ENTRY: 118690 ===
--- generated: ad62ccef7ad7
+-- generated: aec1d2bbf481
 NS.RegisterNamedMob(118690, {
     name = "Wrathguard Invader (Cathedral of Eternal Night)",
     subtitle = "Wrathguard · Burning Legion",
@@ -1514,7 +1490,6 @@ NS.RegisterNamedMob(118690, {
         { "Status", "Killable" },
     },
     summary = [=[Wrathguard Invaders are wrathguard found at the Hall of the Moon in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236737,
@@ -1538,7 +1513,7 @@ NS.RegisterNamedMob(118690, {
 -- === END: 118690 ===
 
 -- === ENTRY: 121569 ===
--- generated: 7e1fdf332c90
+-- generated: 4e0194c65e08
 NS.RegisterNamedMob(121569, {
     name = "Vilebark Walker",
     subtitle = "Treant",
@@ -1552,7 +1527,6 @@ NS.RegisterNamedMob(121569, {
         { "Status", "Killable" },
     },
     summary = [=[Vilebark Walkers are treants found at the Twilight Grove in the Cathedral of Eternal Night.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242760,
@@ -1575,7 +1549,7 @@ NS.RegisterNamedMob(121569, {
 -- === END: 121569 ===
 
 -- === ENTRY: 119977 ===
--- generated: 741e9bfd63ab
+-- generated: 2f58bcdb62c9
 NS.RegisterNamedMob(119977, {
     name = "Stranglevine Lasher",
     subtitle = "Lasher",
@@ -1591,7 +1565,6 @@ NS.RegisterNamedMob(119977, {
     summary = [=[
         Stranglevine Lashers are lashers found at the Twilight Grove in the Cathedral of Eternal Night. They move very slowly.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238688,
@@ -1607,7 +1580,7 @@ NS.RegisterNamedMob(119977, {
 -- === END: 119977 ===
 
 -- === ENTRY: 119144 ===
--- generated: aaa619f3e6b1
+-- generated: 5d6a856a827e
 NS.RegisterNamedMob(119144, {
     name = "Succulent Lasher",
     subtitle = "Lasher",
@@ -1623,7 +1596,6 @@ NS.RegisterNamedMob(119144, {
     summary = [=[
         Succulent Lashers are lashers summoned by Agronox at the Twilight Grove in the Cathedral of Eternal Night on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 240061,
@@ -1639,7 +1611,7 @@ NS.RegisterNamedMob(119144, {
 -- === END: 119144 ===
 
 -- === ENTRY: 121364 ===
--- generated: 05533802e2a5
+-- generated: e2fc01460dd8
 NS.RegisterNamedMob(121364, {
     name = "Satirical Animated Book",
     subtitle = "Flying tome",
@@ -1655,7 +1627,6 @@ NS.RegisterNamedMob(121364, {
     summary = [=[
         Satirical Animated Books are flying tomes summoned during the Thrashbite the Scornful encounter at the Emerald Archives in the Cathedral of Eternal Night on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 242170,
@@ -1676,7 +1647,7 @@ NS.RegisterNamedMob(121364, {
 -- === END: 121364 ===
 
 -- === ENTRY: 121167 ===
--- generated: 71320f04c53e
+-- generated: a85964b7fb0d
 NS.RegisterNamedMob(121167, {
     name = "Searing Overfiend",
     subtitle = "Overfiend · Burning Legion",
@@ -1693,7 +1664,6 @@ NS.RegisterNamedMob(121167, {
     summary = [=[
         Searing Overfiends are overfiends summoned during the Domatrax encounter at the Sacristy of Elune in the Cathedral of Eternal Night on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 241607,
@@ -1707,7 +1677,7 @@ NS.RegisterNamedMob(121167, {
 -- === END: 121167 ===
 
 -- === ENTRY: 118802 ===
--- generated: 074b3193112a
+-- generated: 33d28f130ee4
 NS.RegisterNamedMob(118802, {
     name = "Hellblaze Mistress",
     subtitle = "Shivarra · Burning Legion",
@@ -1724,7 +1694,6 @@ NS.RegisterNamedMob(118802, {
     summary = [=[
         Hellblaze Mistresses are shivarra summoned during the Domatrax encounter at the Sacristy of Elune in the Cathedral of Eternal Night on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238315,
@@ -1738,7 +1707,7 @@ NS.RegisterNamedMob(118802, {
 -- === END: 118802 ===
 
 -- === ENTRY: 118801 ===
--- generated: 1b6f62422d6a
+-- generated: c57d00eccf4f
 NS.RegisterNamedMob(118801, {
     name = "Imp (Cathedral of Eternal Night)",
     subtitle = "Imp · Burning Legion",
@@ -1755,7 +1724,6 @@ NS.RegisterNamedMob(118801, {
     summary = [=[
         Imps are imps summoned during the Domatrax encounter at the Sacristy of Elune in the Cathedral of Eternal Night.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 238489,
@@ -1771,7 +1739,7 @@ NS.RegisterNamedMob(118801, {
 -- === END: 118801 ===
 
 -- === ENTRY: 117590 ===
--- generated: b7cb0485c8ff
+-- generated: 056c796e7b33
 NS.RegisterNamedMob(117590, {
     name = "Shadow of Mephistroth",
     subtitle = "Nathrezim · Burning Legion",
@@ -1788,7 +1756,6 @@ NS.RegisterNamedMob(117590, {
     summary = [=[
         Shadows of Mephistroth are projections summoned by Mephistroth at the Sacristy of Elune in the Cathedral of Eternal Night.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 236233,

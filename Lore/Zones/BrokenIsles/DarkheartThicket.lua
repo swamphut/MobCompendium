@@ -24,7 +24,7 @@ NS.RegisterNamedMob(95779, {
 -- === END: 95779 ===
 
 -- === ENTRY: 102277 ===
--- generated: 59ba559604e9
+-- generated: 9b98d288e5f8
 NS.RegisterNamedMob(102277, {
     name = "Deadeye Decoy",
     subtitle = "Projection",
@@ -38,7 +38,6 @@ NS.RegisterNamedMob(102277, {
         { "Status", "Killable" },
     },
     summary = [=[Deadeye Decoys are projections of Taintheart Deadeyes located in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201858,
@@ -72,7 +71,7 @@ NS.RegisterNamedMob(101679, {
 -- === END: 101679 ===
 
 -- === ENTRY: 101074 ===
--- generated: 79ab9752456a
+-- generated: f8bd3d7fca33
 NS.RegisterNamedMob(101074, {
     name = "Hatespawn Whelpling",
     subtitle = "Nightmare whelp · Emerald Nightmare",
@@ -88,7 +87,6 @@ NS.RegisterNamedMob(101074, {
         { "Status", "Killable" },
     },
     summary = [=[Hatespawn Whelplings are nightmare dragon whelps located in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Necrotic Rot",
@@ -103,7 +101,7 @@ NS.RegisterNamedMob(101074, {
 -- === END: 101074 ===
 
 -- === ENTRY: 96512 ===
--- generated: 48bd8b1500f2
+-- generated: 0d09df95a527
 NS.RegisterNamedMob(96512, {
     name = "Archdruid Glaidalis",
     subtitle = "Night elf",
@@ -117,7 +115,6 @@ NS.RegisterNamedMob(96512, {
         { "Status", "Killable" },
     },
     summary = [=[Archdruid Glaidalis is a night elf located at the Sanctum of G'Hanir, in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Nightfall",
@@ -255,7 +252,7 @@ NS.RegisterNamedMob(95766, {
 -- === END: 95766 ===
 
 -- === ENTRY: 99200 ===
--- generated: 48fa1b496734
+-- generated: 85df3e552fb2
 NS.RegisterNamedMob(99200, {
     name = "Dresaron",
     subtitle = "Nightmare dragon · Nightmare dragonflight",
@@ -270,7 +267,6 @@ NS.RegisterNamedMob(99200, {
         { "Status", "Killable" },
     },
     summary = [=[Dresaron is a dragon located at the Tainted Burrow, in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Breath of Corruption",
@@ -354,7 +350,7 @@ NS.RegisterNamedMob(100533, {
 -- === END: 100533 ===
 
 -- === ENTRY: 101641 ===
--- generated: b715f3568a1a
+-- generated: 1b56c088ed12
 NS.RegisterNamedMob(101641, {
     name = "Mythana",
     subtitle = "Nightsaber · Emerald Nightmare",
@@ -371,7 +367,6 @@ NS.RegisterNamedMob(101641, {
     summary = [=[
         Mythana is a nightsaber located at the Rotten Grotto in the Darkheart Thicket. She was once a resident of the place before being corrupted by the Emerald Nightmare.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mirror Image",
@@ -395,7 +390,7 @@ NS.RegisterNamedMob(101641, {
 -- === END: 101641 ===
 
 -- === ENTRY: 95772 ===
--- generated: c7f51a2344a4
+-- generated: 094c164679de
 NS.RegisterNamedMob(95772, {
     name = "Frenzied Nightclaw",
     subtitle = "Nightsaber",
@@ -409,7 +404,6 @@ NS.RegisterNamedMob(95772, {
         { "Status", "Killable" },
     },
     summary = [=[Frenzied Nightclaws are nightsabers located in and near the Rotten Grotto in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200620,
@@ -432,7 +426,7 @@ NS.RegisterNamedMob(95772, {
 -- === END: 95772 ===
 
 -- === ENTRY: 109908 ===
--- generated: a067b4b342af
+-- generated: 513bd7e73a0d
 NS.RegisterNamedMob(109908, {
     name = "Nightmare Abomination",
     subtitle = "Haunt",
@@ -449,7 +443,6 @@ NS.RegisterNamedMob(109908, {
     summary = [=[
         Nightmare Abominations are haunts located at the Sanctum of G'Hanir in Darkheart Thicket as part of the Archdruid Glaidalis encounter on mythic mode.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 198477,
@@ -483,7 +476,7 @@ NS.RegisterNamedMob(95769, {
 -- === END: 95769 ===
 
 -- === ENTRY: 95771 ===
--- generated: cbe0e6c3a990
+-- generated: 4b5f8b2b6be2
 NS.RegisterNamedMob(95771, {
     name = "Dreadsoul Ruiner",
     subtitle = "Night elf",
@@ -497,7 +490,6 @@ NS.RegisterNamedMob(95771, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadsoul Ruiners are night elves located in the Rotten Grotto of Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200642,
@@ -542,7 +534,7 @@ NS.RegisterNamedMob(111008, {
 -- === END: 111008 ===
 
 -- === ENTRY: 99362 ===
--- generated: 1abcd696011b
+-- generated: e5d9cdeae193
 NS.RegisterNamedMob(99362, {
     name = "Kudzilla",
     subtitle = "Mandragora",
@@ -556,7 +548,6 @@ NS.RegisterNamedMob(99362, {
         { "Status", "Killable" },
     },
     summary = [=[Kudzilla is a mandragora located behind a house past the Sanctum of G'Hanir in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204968,
@@ -587,7 +578,7 @@ NS.RegisterNamedMob(99362, {
 -- === END: 99362 ===
 
 -- === ENTRY: 100529 ===
--- generated: 21d550ab1134
+-- generated: 2bd7de4a2e76
 NS.RegisterNamedMob(100529, {
     name = "Hatespawn Slime",
     subtitle = "Ooze",
@@ -601,7 +592,6 @@ NS.RegisterNamedMob(100529, {
         { "Status", "Killable" },
     },
     summary = [=[Hatespawn Slimes are oozes found at the Tainted Burrow in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 228318,
@@ -622,7 +612,7 @@ NS.RegisterNamedMob(100529, {
 -- === END: 100529 ===
 
 -- === ENTRY: 100531 ===
--- generated: a4e8834834dd
+-- generated: ca5edbd3077d
 NS.RegisterNamedMob(100531, {
     name = "Bloodtainted Fury",
     subtitle = "Water elemental",
@@ -637,7 +627,6 @@ NS.RegisterNamedMob(100531, {
         { "Status", "Killable" },
     },
     summary = [=[Bloodtainted Furies are water elementals found at the Tainted Burrow in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201226,
@@ -661,7 +650,7 @@ NS.RegisterNamedMob(100531, {
 -- === END: 100531 ===
 
 -- === ENTRY: 100532 ===
--- generated: a76ee32ee7ad
+-- generated: 48444a092250
 NS.RegisterNamedMob(100532, {
     name = "Bloodtainted Burster",
     subtitle = "Water elemental",
@@ -677,7 +666,6 @@ NS.RegisterNamedMob(100532, {
     summary = [=[
         Bloodtainted Bursters are water elementals that spawn upon the death of a Bloodtainted Fury at the Tainted Burrow in Darkheart Thicket.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225562,
@@ -696,7 +684,7 @@ NS.RegisterNamedMob(100532, {
 -- === END: 100532 ===
 
 -- === ENTRY: 100527 ===
--- generated: 3de6d869a231
+-- generated: 02e7ba037d04
 NS.RegisterNamedMob(100527, {
     name = "Dreadfire Imp",
     subtitle = "Imp",
@@ -710,7 +698,6 @@ NS.RegisterNamedMob(100527, {
         { "Status", "Killable" },
     },
     summary = [=[Dreadfire Imps are imps found in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201399,
@@ -729,7 +716,7 @@ NS.RegisterNamedMob(100527, {
 -- === END: 100527 ===
 
 -- === ENTRY: 99365 ===
--- generated: 826ed848c866
+-- generated: b67e5c147144
 NS.RegisterNamedMob(99365, {
     name = "Taintheart Stalker",
     subtitle = "Satyr · Taintheart",
@@ -744,7 +731,6 @@ NS.RegisterNamedMob(99365, {
         { "Status", "Killable" },
     },
     summary = [=[Taintheart Stalkers are satyrs located in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201517,
@@ -758,7 +744,7 @@ NS.RegisterNamedMob(99365, {
 -- === END: 99365 ===
 
 -- === ENTRY: 99358 ===
--- generated: f87f9d2550a2
+-- generated: cfdd3b0c1d0f
 NS.RegisterNamedMob(99358, {
     name = "Rotheart Dryad",
     subtitle = "Dryad · Emerald Nightmare",
@@ -773,7 +759,6 @@ NS.RegisterNamedMob(99358, {
         { "Status", "Killable" },
     },
     summary = [=[Rotheart Dryads are Nightmare-corrupted dryads located in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Poison Spear",
@@ -792,7 +777,7 @@ NS.RegisterNamedMob(99358, {
 -- === END: 99358 ===
 
 -- === ENTRY: 99359 ===
--- generated: d823d676e331
+-- generated: 2e0fd6f0135f
 NS.RegisterNamedMob(99359, {
     name = "Rotheart Keeper",
     subtitle = "Keeper of the grove · Emerald Nightmare",
@@ -807,7 +792,6 @@ NS.RegisterNamedMob(99359, {
         { "Status", "Killable" },
     },
     summary = [=[Rotheart Keepers are Nightmare-corrupted keepers of the grove located in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Corrupted Infusion",
@@ -828,7 +812,7 @@ NS.RegisterNamedMob(99359, {
 -- === END: 99359 ===
 
 -- === ENTRY: 99366 ===
--- generated: 7b8560fde839
+-- generated: ccb81826df18
 NS.RegisterNamedMob(99366, {
     name = "Taintheart Summoner",
     subtitle = "Satyr · Taintheart",
@@ -843,7 +827,6 @@ NS.RegisterNamedMob(99366, {
         { "Status", "Killable" },
     },
     summary = [=[Taintheart Summoners are satyrs located in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Curse of Isolation",
@@ -860,7 +843,7 @@ NS.RegisterNamedMob(99366, {
 -- === END: 99366 ===
 
 -- === ENTRY: 99192 ===
--- generated: 95a85efb1363
+-- generated: 2a3178056217
 NS.RegisterNamedMob(99192, {
     name = "Shade of Xavius",
     subtitle = "Satyr",
@@ -879,7 +862,6 @@ NS.RegisterNamedMob(99192, {
 
         As Lea Stonepaw was conducting a cleansing ritual for the Spirit of Ursoc in his lair, the Shade of Xavius appeared and trapped the present druids from the Dreamgrove, corrupted and captured Ursoc, and empowered his disciple, Malithar, with the Claws of Ursoc. The shade sent Malithar against the druids and left the area to attend to his captive.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Festering Rip",
@@ -1033,7 +1015,7 @@ NS.RegisterNamedMob(99192, {
 -- === END: 99192 ===
 
 -- === ENTRY: 100539 ===
--- generated: ee72d5aa7fa5
+-- generated: 8024faa9ac09
 NS.RegisterNamedMob(100539, {
     name = "Taintheart Deadeye",
     subtitle = "Satyr · Taintheart",
@@ -1048,7 +1030,6 @@ NS.RegisterNamedMob(100539, {
         { "Status", "Killable" },
     },
     summary = [=[Taintheart Deadeyes are satyrs located in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201902,
@@ -1072,7 +1053,7 @@ NS.RegisterNamedMob(100539, {
 -- === END: 100539 ===
 
 -- === ENTRY: 103344 ===
--- generated: 8a1e306b59cf
+-- generated: 48a2fda44185
 NS.RegisterNamedMob(103344, {
     name = "Oakheart",
     subtitle = "Ancient",
@@ -1086,7 +1067,6 @@ NS.RegisterNamedMob(103344, {
         { "Status", "Killable" },
     },
     summary = [=[Oakheart is an ancient located at the Miasmic Gorge, in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crushing Grip",
@@ -1196,7 +1176,7 @@ NS.RegisterNamedMob(103344, {
 -- === END: 103344 ===
 
 -- === ENTRY: 101660 ===
--- generated: a30de42430de
+-- generated: fb1279c6333b
 NS.RegisterNamedMob(101660, {
     name = "Rage Rot",
     subtitle = "Fungal giant",
@@ -1210,7 +1190,6 @@ NS.RegisterNamedMob(101660, {
         { "Status", "Killable" },
     },
     summary = [=[Rage Rot is a fungal giant located in the Rotting Grotto in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 200817,
@@ -1239,7 +1218,7 @@ NS.RegisterNamedMob(101660, {
 -- === END: 101660 ===
 
 -- === ENTRY: 99360 ===
--- generated: 810f748f20e5
+-- generated: fd348cae6e23
 NS.RegisterNamedMob(99360, {
     name = "Vilethorn Blossom",
     subtitle = "Lasher",
@@ -1253,7 +1232,6 @@ NS.RegisterNamedMob(99360, {
         { "Status", "Killable" },
     },
     summary = [=[Vilethorn Blossoms are lashers found in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201123,
@@ -1267,7 +1245,7 @@ NS.RegisterNamedMob(99360, {
 -- === END: 99360 ===
 
 -- === ENTRY: 101991 ===
--- generated: 022b971129d8
+-- generated: f7a9e0daebb5
 NS.RegisterNamedMob(101991, {
     name = "Nightmare Dweller",
     subtitle = "Mistlurker",
@@ -1281,7 +1259,6 @@ NS.RegisterNamedMob(101991, {
         { "Status", "Killable" },
     },
     summary = [=[Nightmare Dwellers are mistlurkers found at the Miasmic Gorge in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204852,
@@ -1326,7 +1303,7 @@ NS.RegisterNamedMob(107288, {
 -- === END: 107288 ===
 
 -- === ENTRY: 100526 ===
--- generated: 272384eb71e6
+-- generated: 9879143b7d36
 NS.RegisterNamedMob(100526, {
     name = "Tormented Bloodseeker",
     subtitle = "Bat",
@@ -1340,7 +1317,6 @@ NS.RegisterNamedMob(100526, {
         { "Status", "Killable" },
     },
     summary = [=[Tormented Bloodseekers are bats found in Darkheart Thicket.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 201361,

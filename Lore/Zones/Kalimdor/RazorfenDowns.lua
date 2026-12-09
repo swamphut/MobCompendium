@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 74434 ===
--- generated: a558c1295acc
+-- generated: e29f21df631f
 NS.RegisterNamedMob(74434, {
     name = "Amnennar the Coldbringer",
     subtitle = "Lich · Scourge, Death's Head tribe, Splinterbone",
@@ -21,7 +21,6 @@ NS.RegisterNamedMob(74434, {
     summary = [=[
         Amnennar the Coldbringer is an elite lich boss found in Razorfen Downs, sitting atop the Spiral of Thorns, a mountain of massive spiked vines infested with his undead minions around a brazier burning with cold flames.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Frozen Bomb",
@@ -86,7 +85,7 @@ NS.RegisterNamedMob(74434, {
 -- === END: 74434 ===
 
 -- === ENTRY: 74435 ===
--- generated: ff1c6cd90418
+-- generated: 7ec1a5dea20f
 NS.RegisterNamedMob(74435, {
     name = "Mushlump",
     subtitle = "Mutated abomination",
@@ -100,7 +99,6 @@ NS.RegisterNamedMob(74435, {
         { "Status", "Killable" },
     },
     summary = [=[Mushlump is a mutated abomination in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Smackdown",
@@ -192,7 +190,7 @@ NS.RegisterNamedMob(75536, {
 -- === END: 75536 ===
 
 -- === ENTRY: 74490 ===
--- generated: 6cb60bcf63a8
+-- generated: bb1f80153b35
 NS.RegisterNamedMob(74490, {
     name = "Boneflayer Ghoul",
     subtitle = "Ghoul",
@@ -207,7 +205,6 @@ NS.RegisterNamedMob(74490, {
         { "Status", "Killable" },
     },
     summary = [=[Boneflayer Ghouls are ghouls located in the Murder Pens in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40505,
@@ -226,7 +223,7 @@ NS.RegisterNamedMob(74490, {
 -- === END: 74490 ===
 
 -- === ENTRY: 74583 ===
--- generated: dd9ac526b38b
+-- generated: c05399869fbc
 NS.RegisterNamedMob(74583, {
     name = "Festering Spiderling",
     subtitle = "Bone spider",
@@ -240,7 +237,6 @@ NS.RegisterNamedMob(74583, {
         { "Status", "Killable" },
     },
     summary = [=[Festering Spiderlings are bone spiders located in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151998,
@@ -274,7 +270,7 @@ NS.RegisterNamedMob(74953, {
 -- === END: 74953 ===
 
 -- === ENTRY: 74584 ===
--- generated: d69c886cb94e
+-- generated: b25fbcfa159c
 NS.RegisterNamedMob(74584, {
     name = "Plague-Rotted Webslinger",
     subtitle = "Bone spider",
@@ -288,7 +284,6 @@ NS.RegisterNamedMob(74584, {
         { "Status", "Killable" },
     },
     summary = [=[Plague-Rotted Webslingers are bone spiders located in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150485,
@@ -304,7 +299,7 @@ NS.RegisterNamedMob(74584, {
 -- === END: 74584 ===
 
 -- === ENTRY: 74411 ===
--- generated: ef81f8501e44
+-- generated: 15b72f9efba1
 NS.RegisterNamedMob(74411, {
     name = "Death's Head Necrolyte",
     subtitle = "Quilboar · Death's Head tribe",
@@ -324,7 +319,6 @@ NS.RegisterNamedMob(74411, {
         - Splinterbone Shadowcaster
         - Splinterbone Warrior
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 11443,
@@ -372,7 +366,7 @@ NS.RegisterNamedMob(74492, {
 -- === END: 74492 ===
 
 -- === ENTRY: 74488 ===
--- generated: 7b24fe7db68a
+-- generated: bb811226abd9
 NS.RegisterNamedMob(74488, {
     name = "Frozen Soul",
     subtitle = "Shade",
@@ -386,7 +380,6 @@ NS.RegisterNamedMob(74488, {
         { "Location", "Spiral of Thorns, Razorfen Downs" },
     },
     summary = [=[Frozen Souls are shades located in the Spiral of Thorns in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12531,
@@ -414,7 +407,7 @@ NS.RegisterNamedMob(74488, {
 -- === END: 74488 ===
 
 -- === ENTRY: 74412 ===
--- generated: 9eecff7ddd75
+-- generated: d43b9025afd4
 NS.RegisterNamedMob(74412, {
     name = "Aarux",
     subtitle = "Bone spider",
@@ -428,7 +421,6 @@ NS.RegisterNamedMob(74412, {
         { "Status", "Killable" },
     },
     summary = [=[Aarux is a bone spider in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150072,
@@ -487,7 +479,7 @@ NS.RegisterNamedMob(75331, {
 -- === END: 75331 ===
 
 -- === ENTRY: 74483 ===
--- generated: a39a85f1857d
+-- generated: 05079fc91dc6
 NS.RegisterNamedMob(74483, {
     name = "Death's Head Arachnomancer",
     subtitle = "Quilboar · Death's Head tribe",
@@ -506,7 +498,6 @@ NS.RegisterNamedMob(74483, {
 
         Arachnomancers grow giant spiders like thornweavers grow thorns. They are responsible for creating Aarux.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150528,
@@ -529,7 +520,7 @@ NS.RegisterNamedMob(74483, {
 -- === END: 74483 ===
 
 -- === ENTRY: 74950 ===
--- generated: 55507eb3c32c
+-- generated: f0bbd25e0e84
 NS.RegisterNamedMob(74950, {
     name = "Gelatanized Plague Gunk",
     subtitle = "Ooze",
@@ -542,7 +533,6 @@ NS.RegisterNamedMob(74950, {
         { "Location", "Spiral of Thorns, Razorfen Downs" },
     },
     summary = [=[Gelatanized Plague Gunk are oozes located in the Spiral of Thorns in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152144,
@@ -561,7 +551,7 @@ NS.RegisterNamedMob(74950, {
 -- === END: 74950 ===
 
 -- === ENTRY: 74548 ===
--- generated: c726ac1b3ad9
+-- generated: aa86445742b9
 NS.RegisterNamedMob(74548, {
     name = "Blazing Servitor",
     subtitle = "Unbound fire elemental",
@@ -575,7 +565,6 @@ NS.RegisterNamedMob(74548, {
         { "Status", "Killable" },
     },
     summary = [=[Blazing Servitors are unbound fire elementals located in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Inferno",
@@ -590,7 +579,7 @@ NS.RegisterNamedMob(74548, {
 -- === END: 74548 ===
 
 -- === ENTRY: 74478 ===
--- generated: 2b351d40e7e0
+-- generated: edc829906e30
 NS.RegisterNamedMob(74478, {
     name = "Death's Head Shadowmender",
     subtitle = "Quilboar · Death's Head tribe",
@@ -604,7 +593,6 @@ NS.RegisterNamedMob(74478, {
         { "Location", "Spiral of Thorns, Razorfen Downs" },
     },
     summary = [=[Death's Head Shadowmenders are located in the Spiral of Thorns in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150368,
@@ -632,7 +620,7 @@ NS.RegisterNamedMob(74478, {
 -- === END: 74478 ===
 
 -- === ENTRY: 74480 ===
--- generated: 6edd96538e11
+-- generated: 22ae999cdb39
 NS.RegisterNamedMob(74480, {
     name = "Splinterbone Shadowcaster",
     subtitle = "Skeleton · Splinterbone skeletons",
@@ -647,7 +635,6 @@ NS.RegisterNamedMob(74480, {
         { "Status", "Killable" },
     },
     summary = [=[Splinterbone Shadowcasters are skeletons located in Spiral of Thorns in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150385,
@@ -668,7 +655,7 @@ NS.RegisterNamedMob(74480, {
 -- === END: 74480 ===
 
 -- === ENTRY: 74371 ===
--- generated: c44d751b179e
+-- generated: e21722134b39
 NS.RegisterNamedMob(74371, {
     name = "Splinterbone Captain",
     subtitle = "Skeleton · Splinterbone",
@@ -684,7 +671,6 @@ NS.RegisterNamedMob(74371, {
         { "Status", "Killable" },
     },
     summary = [=[Splinterbone Captains are the elite of Amnennar's Splinterbone unit in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151008,
@@ -708,7 +694,7 @@ NS.RegisterNamedMob(74371, {
 -- === END: 74371 ===
 
 -- === ENTRY: 74902 ===
--- generated: eb294424874c
+-- generated: ba42ae79eca4
 NS.RegisterNamedMob(74902, {
     name = "Splinterbone Warrior",
     subtitle = "Skeleton · Splinterbone",
@@ -726,7 +712,6 @@ NS.RegisterNamedMob(74902, {
     summary = [=[
         Splinterbone Warriors are skeletal warriors located on the lowest level of the Spiral of Thorns in Razorfen Downs.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150332,
@@ -754,7 +739,7 @@ NS.RegisterNamedMob(74902, {
 -- === END: 74902 ===
 
 -- === ENTRY: 74379 ===
--- generated: 31a0e538091f
+-- generated: 665d3afc92a4
 NS.RegisterNamedMob(74379, {
     name = "Splinterbone Frostweaver",
     subtitle = "Skeleton · Splinterbone",
@@ -769,7 +754,6 @@ NS.RegisterNamedMob(74379, {
         { "Status", "Killable" },
     },
     summary = [=[Splinterbone Frostweavers are skeletons located in the Spiral of Thorns in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8364,
@@ -864,7 +848,7 @@ NS.RegisterNamedMob(8767, {
 -- === END: 8767 ===
 
 -- === ENTRY: 74489 ===
--- generated: 15f8dd8be544
+-- generated: e1b99da704b4
 NS.RegisterNamedMob(74489, {
     name = "Thorn Eater Ghoul",
     subtitle = "Ghoul",
@@ -879,7 +863,6 @@ NS.RegisterNamedMob(74489, {
         { "Status", "Killable" },
     },
     summary = [=[Thorn Eater Ghouls are ghouls found in the Murder Pens in Razorfen Downs.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22696,

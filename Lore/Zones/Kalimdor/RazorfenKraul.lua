@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 75590 ===
--- generated: 238857278649
+-- generated: 42734229ec78
 NS.RegisterNamedMob(75590, {
     name = "Enormous Bullfrog",
     subtitle = "Frog",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(75590, {
         { "Status", "Killable" },
     },
     summary = [=[Enormous Bullfrog is a frog located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152163,
@@ -39,7 +38,7 @@ NS.RegisterNamedMob(75590, {
 -- === END: 75590 ===
 
 -- === ENTRY: 74534 ===
--- generated: a029379fdb04
+-- generated: 10f12f269f7c
 NS.RegisterNamedMob(74534, {
     name = "Crystalline Behemoth",
     subtitle = "Colossus",
@@ -56,7 +55,6 @@ NS.RegisterNamedMob(74534, {
     summary = [=[
         The Crystalline Behemoth is a colossus located in Razorfen Kraul. It is being held by a Razorfen Rockscryer before the giant kills her. Crystalline Shardlings will split from it as it takes damage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152289,
@@ -130,7 +128,7 @@ NS.RegisterNamedMob(75588, {
 -- === END: 75588 ===
 
 -- === ENTRY: 75467 ===
--- generated: fb9dba32ecad
+-- generated: c83fca75c657
 NS.RegisterNamedMob(75467, {
     name = "Cave Bat",
     subtitle = "Bat",
@@ -145,7 +143,6 @@ NS.RegisterNamedMob(75467, {
         { "Status", "Killable" },
     },
     summary = [=[Cave Bats are bats located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151964,
@@ -161,7 +158,7 @@ NS.RegisterNamedMob(75467, {
 -- === END: 75467 ===
 
 -- === ENTRY: 75648 ===
--- generated: 0c21f19a2f26
+-- generated: a5ee8840a138
 NS.RegisterNamedMob(75648, {
     name = "Crystalline Shardling (Razorfen Kraul)",
     subtitle = "Colossus",
@@ -177,7 +174,6 @@ NS.RegisterNamedMob(75648, {
     summary = [=[
         Crystalline Shardlings are colossi located in Razorfen Kraul. They split off from the Crystalline Behemoth when it takes damage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152334,
@@ -236,7 +232,7 @@ NS.RegisterNamedMob(75437, {
 -- === END: 75437 ===
 
 -- === ENTRY: 75384 ===
--- generated: dde0aa927bda
+-- generated: 2de234fb7a1a
 NS.RegisterNamedMob(75384, {
     name = "Kraulshaped Monstrosity",
     subtitle = "Bog beast",
@@ -250,7 +246,6 @@ NS.RegisterNamedMob(75384, {
         { "Status", "Killable" },
     },
     summary = [=[Kraulshaped Monstrosities are bog beasts located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152282,
@@ -309,7 +304,7 @@ NS.RegisterNamedMob(75453, {
 -- === END: 75453 ===
 
 -- === ENTRY: 74669 ===
--- generated: c35296bb71a9
+-- generated: 4e6b41f06a1c
 NS.RegisterNamedMob(74669, {
     name = "Crystalfire Totem",
     subtitle = "Totem",
@@ -323,7 +318,6 @@ NS.RegisterNamedMob(74669, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalfire Totems are totems summoned by Razorfen Geomagus in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crystalfire Discharge",
@@ -359,7 +353,7 @@ NS.RegisterNamedMob(75429, {
 -- === END: 75429 ===
 
 -- === ENTRY: 75097 ===
--- generated: f0fcf1a1459b
+-- generated: b7f54b41a8e9
 NS.RegisterNamedMob(75097, {
     name = "Crystalline Shard",
     subtitle = "Geode",
@@ -373,7 +367,6 @@ NS.RegisterNamedMob(75097, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Shards are geodes located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 153173,
@@ -394,7 +387,7 @@ NS.RegisterNamedMob(75097, {
 -- === END: 75097 ===
 
 -- === ENTRY: 75152 ===
--- generated: ca49a930bce1
+-- generated: 7ce6745e86b0
 NS.RegisterNamedMob(75152, {
     name = "Death Speaker Jargba",
     subtitle = "Quilboar · Death's Head tribe",
@@ -409,7 +402,6 @@ NS.RegisterNamedMob(75152, {
         { "Status", "Killable" },
     },
     summary = [=[Death Speaker Jargba is a quilboar ghost during the Warlord Ramtusk encounter.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151218,
@@ -432,7 +424,7 @@ NS.RegisterNamedMob(75152, {
 -- === END: 75152 ===
 
 -- === ENTRY: 75001 ===
--- generated: dc8370296676
+-- generated: 34265daa8466
 NS.RegisterNamedMob(75001, {
     name = "Hunter Bonetusk",
     subtitle = "Quilboar · Razorfen tribe",
@@ -447,7 +439,6 @@ NS.RegisterNamedMob(75001, {
         { "Status", "Killable" },
     },
     summary = [=[Hunter Bonetusk is a quilboar found in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Volley",
@@ -510,7 +501,7 @@ NS.RegisterNamedMob(75001, {
 -- === END: 75001 ===
 
 -- === ENTRY: 75247 ===
--- generated: cb806392da93
+-- generated: 6e9f7d538650
 NS.RegisterNamedMob(75247, {
     name = "Groyat, the Blind Hunter",
     subtitle = "Bat",
@@ -526,7 +517,6 @@ NS.RegisterNamedMob(75247, {
     summary = [=[
         Groyat, the Blind Hunter is a giant albino bat in Razorfen Kraul. It appears that the reclusive Blind Hunter has at last surfaced from the darkest reaches of the cave to feed on the corpse of the recently slain Agathelos. Speculated to be blind as its name suggests, it emits sonic pulses to detect trespassers and prey.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Sonic Field",
@@ -552,7 +542,7 @@ NS.RegisterNamedMob(75247, {
 -- === END: 75247 ===
 
 -- === ENTRY: 76090 ===
--- generated: 3e006c600ec4
+-- generated: 9a4c3efd9d9f
 NS.RegisterNamedMob(76090, {
     name = "Blood-Branded Razorfen",
     subtitle = "Quilboar · Razorfen tribe",
@@ -570,7 +560,6 @@ NS.RegisterNamedMob(76090, {
     summary = [=[
         Blood-Branded Razorfens are quilboar located in Razorfen Kraul. They can spawn after triggering a Rope Trap. Some are mounted on Battle Boars.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150848,
@@ -588,7 +577,7 @@ NS.RegisterNamedMob(76090, {
 -- === END: 76090 ===
 
 -- === ENTRY: 75096 ===
--- generated: 2cbf2cf3c88e
+-- generated: df30cfa3c37b
 NS.RegisterNamedMob(75096, {
     name = "Crystalline Aberration",
     subtitle = "Geode · Razorfen tribe",
@@ -603,7 +592,6 @@ NS.RegisterNamedMob(75096, {
         { "Status", "Killable" },
     },
     summary = [=[Crystalline Aberrations are geodes located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 152745,
@@ -617,7 +605,7 @@ NS.RegisterNamedMob(75096, {
 -- === END: 75096 ===
 
 -- === ENTRY: 74552 ===
--- generated: 7e89061c089f
+-- generated: 29c06aa0a6e6
 NS.RegisterNamedMob(74552, {
     name = "Razorfen Huntmaster",
     subtitle = "Quilboar · Razorfen tribe",
@@ -633,7 +621,6 @@ NS.RegisterNamedMob(74552, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfen Huntmasters are quilboar located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150849,
@@ -654,7 +641,7 @@ NS.RegisterNamedMob(74552, {
 -- === END: 74552 ===
 
 -- === ENTRY: 74462 ===
--- generated: eb1f86591447
+-- generated: 1d50ba9eaf85
 NS.RegisterNamedMob(74462, {
     name = "Warlord Ramtusk",
     subtitle = "Quilboar · Razorfen tribe",
@@ -669,7 +656,6 @@ NS.RegisterNamedMob(74462, {
         { "Status", "Killable" },
     },
     summary = [=[Warlord Ramtusk is a quilboar in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Spirit Link Totem",
@@ -747,7 +733,7 @@ NS.RegisterNamedMob(74462, {
 -- === END: 74462 ===
 
 -- === ENTRY: 74555 ===
--- generated: 3fa76fd7d0a5
+-- generated: 68d15f06bbad
 NS.RegisterNamedMob(74555, {
     name = "Razorfen Hidecrusher",
     subtitle = "Quilboar · Razorfen tribe",
@@ -762,7 +748,6 @@ NS.RegisterNamedMob(74555, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfen Hidecrushers are quilboar located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151012,
@@ -780,7 +765,7 @@ NS.RegisterNamedMob(74555, {
 -- === END: 74555 ===
 
 -- === ENTRY: 74652 ===
--- generated: db20eb73ec92
+-- generated: eb43dcdc0c04
 NS.RegisterNamedMob(74652, {
     name = "Razorfen Thornbolt",
     subtitle = "Quilboar · Razorfen tribe",
@@ -795,7 +780,6 @@ NS.RegisterNamedMob(74652, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfen Thornbolts are quilboar located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150997,
@@ -919,7 +903,7 @@ NS.RegisterNamedMob(76494, {
 -- === END: 76494 ===
 
 -- === ENTRY: 74900 ===
--- generated: ad728d4bc43a
+-- generated: bb2c9a0a098e
 NS.RegisterNamedMob(74900, {
     name = "Kraulshaper Tukaar",
     subtitle = "Quilboar · Razorfen tribe",
@@ -934,7 +918,6 @@ NS.RegisterNamedMob(74900, {
         { "Status", "Killable" },
     },
     summary = [=[Kraulshaper Tukaar is a quilboar located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151838,
@@ -995,7 +978,7 @@ NS.RegisterNamedMob(75318, {
 -- === END: 75318 ===
 
 -- === ENTRY: 74554 ===
--- generated: ab7f3311c8d3
+-- generated: ab2335d16d29
 NS.RegisterNamedMob(74554, {
     name = "Razorfen Scarblade",
     subtitle = "Quilboar · Razorfen tribe",
@@ -1013,7 +996,6 @@ NS.RegisterNamedMob(74554, {
     summary = [=[
         Razorfen Scarblades are quilboar located in Razorfen Kraul. Some were defeated by Auld Stonespire near the entrance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150990,
@@ -1036,7 +1018,7 @@ NS.RegisterNamedMob(74554, {
 -- === END: 74554 ===
 
 -- === ENTRY: 74545 ===
--- generated: 12c862d76556
+-- generated: d6e7e5333bde
 NS.RegisterNamedMob(74545, {
     name = "Razorfen Geomagus",
     subtitle = "Quilboar · Razorfen tribe",
@@ -1051,7 +1033,6 @@ NS.RegisterNamedMob(74545, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfen Geomagi are quilboar located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150214,
@@ -1082,7 +1063,7 @@ NS.RegisterNamedMob(74545, {
 -- === END: 74545 ===
 
 -- === ENTRY: 75149 ===
--- generated: cacacf3d3a23
+-- generated: efc96030749a
 NS.RegisterNamedMob(75149, {
     name = "Aggem Thorncurse",
     subtitle = "Quilboar · Death's Head tribe",
@@ -1099,7 +1080,6 @@ NS.RegisterNamedMob(75149, {
     summary = [=[
         Aggem Thorncurse is a quilboar ghost found in Razorfen Kraul as part of the Warlord Ramtusk encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 151273,
@@ -1120,7 +1100,7 @@ NS.RegisterNamedMob(75149, {
 -- === END: 75149 ===
 
 -- === ENTRY: 4421 ===
--- generated: 9ca919647e74
+-- generated: fe1ef38530cc
 NS.RegisterNamedMob(4421, {
     name = "Charlga Razorflank",
     subtitle = "Quilboar · Razorfen tribe, Death's Head tribe",
@@ -1137,7 +1117,6 @@ NS.RegisterNamedMob(4421, {
     summary = [=[
         Charlga Razorflank is an elite quilboar boss found in Razorfen Kraul. She is the leader of the Razorfen tribe. Charlga is the figurehead and forward-facing leader the Death's Head tribe, but Amnennar the Coldbringer ultimately controls it.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Crystalline Command",
@@ -1226,7 +1205,7 @@ NS.RegisterNamedMob(4421, {
 -- === END: 4421 ===
 
 -- === ENTRY: 74549 ===
--- generated: 28acaa25c6fe
+-- generated: 08f764e40371
 NS.RegisterNamedMob(74549, {
     name = "Razorfen Stonechanter",
     subtitle = "Quilboar · Razorfen tribe",
@@ -1241,7 +1220,6 @@ NS.RegisterNamedMob(74549, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfen Stonechanters are quilboar located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150326,
@@ -1262,7 +1240,7 @@ NS.RegisterNamedMob(74549, {
 -- === END: 74549 ===
 
 -- === ENTRY: 74948 ===
--- generated: 3f5a6d4d5da8
+-- generated: 6266f80bf106
 NS.RegisterNamedMob(74948, {
     name = "Roogug",
     subtitle = "Quilboar · Razorfen tribe",
@@ -1277,7 +1255,6 @@ NS.RegisterNamedMob(74948, {
         { "Status", "Killable" },
     },
     summary = [=[Roogug is a quilboar in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bloodlust",
@@ -1385,7 +1362,7 @@ NS.RegisterNamedMob(75055, {
 -- === END: 75055 ===
 
 -- === ENTRY: 74551 ===
--- generated: c6a7e89bfe08
+-- generated: 8bc10521be25
 NS.RegisterNamedMob(74551, {
     name = "Razorfen Beast Stalker",
     subtitle = "Quilboar · Razorfen tribe",
@@ -1403,7 +1380,6 @@ NS.RegisterNamedMob(74551, {
     summary = [=[
         Razorfen Beast Stalkers are quilboar located in Razorfen Kraul. One was defeated by Auld Stonespire near the entrance.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150981,
@@ -1431,7 +1407,7 @@ NS.RegisterNamedMob(74551, {
 -- === END: 74551 ===
 
 -- === ENTRY: 74751 ===
--- generated: 3b7fe5d997f4
+-- generated: 549ef69bc456
 NS.RegisterNamedMob(74751, {
     name = "Solarshard Totem",
     subtitle = "Totem",
@@ -1445,7 +1421,6 @@ NS.RegisterNamedMob(74751, {
         { "Status", "Killable" },
     },
     summary = [=[Solarshard Totems are totems summoned by Razorfen Stonechanters in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150357,
@@ -1461,7 +1436,7 @@ NS.RegisterNamedMob(74751, {
 -- === END: 74751 ===
 
 -- === ENTRY: 74550 ===
--- generated: 00140c50fc94
+-- generated: 08c9ff4bce00
 NS.RegisterNamedMob(74550, {
     name = "Razorfen Kraulshaper",
     subtitle = "Quilboar · Razorfen tribe",
@@ -1476,7 +1451,6 @@ NS.RegisterNamedMob(74550, {
         { "Status", "Killable" },
     },
     summary = [=[Razorfen Kraulshapers are quilboar located in Razorfen Kraul.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 150540,

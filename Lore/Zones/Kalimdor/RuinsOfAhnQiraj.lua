@@ -45,7 +45,7 @@ NS.RegisterNamedMob(15521, {
 -- === END: 15521 ===
 
 -- === ENTRY: 15335 ===
--- generated: 6e9aa75a6775
+-- generated: 819a9ab6720c
 NS.RegisterNamedMob(15335, {
     name = "Flesh Hunter",
     subtitle = "Ooze",
@@ -58,7 +58,6 @@ NS.RegisterNamedMob(15335, {
         { "Location", "Ruins of Ahn'Qiraj" },
     },
     summary = [=[Flesh Hunters are oozes found in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25371,
@@ -124,7 +123,7 @@ NS.RegisterNamedMob(15327, {
 -- === END: 15327 ===
 
 -- === ENTRY: 15538 ===
--- generated: 85e2d892433c
+-- generated: e49041b506af
 NS.RegisterNamedMob(15538, {
     name = "Anubisath Swarmguard",
     subtitle = "Qiraji",
@@ -139,7 +138,6 @@ NS.RegisterNamedMob(15538, {
     summary = [=[
         Anubisath Swarmguards are qiraji found in both the Ruins and Temple of Ahn'Qiraj. They are summoned by Anubisath Guardians and Defenders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -153,7 +151,7 @@ NS.RegisterNamedMob(15538, {
 -- === END: 15538 ===
 
 -- === ENTRY: 15370 ===
--- generated: ede8a090256b
+-- generated: 54bc126dbdba
 NS.RegisterNamedMob(15370, {
     name = "Buru the Gorger",
     subtitle = "Silithid colossus",
@@ -167,7 +165,6 @@ NS.RegisterNamedMob(15370, {
         { "Status", "Killable" },
     },
     summary = [=[Buru the Gorger is a silithid colossus boss in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Eggs",
@@ -301,7 +298,7 @@ NS.RegisterNamedMob(15370, {
 -- === END: 15370 ===
 
 -- === ENTRY: 15369 ===
--- generated: bda7adb65ff0
+-- generated: b0f34d4a6fb4
 NS.RegisterNamedMob(15369, {
     name = "Ayamiss the Hunter",
     subtitle = "Silithid wasp",
@@ -315,7 +312,6 @@ NS.RegisterNamedMob(15369, {
         { "Status", "Killable" },
     },
     summary = [=[Ayamiss the Hunter is a silithid wasp boss in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fly",
@@ -386,7 +382,7 @@ NS.RegisterNamedMob(15369, {
 -- === END: 15369 ===
 
 -- === ENTRY: 15320 ===
--- generated: 0e2e00b5f76f
+-- generated: 335efa3cacfb
 NS.RegisterNamedMob(15320, {
     name = "Hive'Zara Soldier",
     subtitle = "Silithid reaver",
@@ -400,7 +396,6 @@ NS.RegisterNamedMob(15320, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Zara Soldiers are silithid reavers found in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22857,
@@ -419,7 +414,7 @@ NS.RegisterNamedMob(15320, {
 -- === END: 15320 ===
 
 -- === ENTRY: 15389 ===
--- generated: 2438073241ac
+-- generated: 8b074307d57d
 NS.RegisterNamedMob(15389, {
     name = "Captain Drenn",
     subtitle = "Qiraji · Ahn'Qiraj, C'Thun's forces",
@@ -434,7 +429,6 @@ NS.RegisterNamedMob(15389, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Drenn is a qiraji found in General's Terrace in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -470,7 +464,7 @@ NS.RegisterNamedMob(15389, {
 -- === END: 15389 ===
 
 -- === ENTRY: 15514 ===
--- generated: 8547caf924ad
+-- generated: 25e91f25f546
 NS.RegisterNamedMob(15514, {
     name = "Buru Egg",
     subtitle = "Egg",
@@ -486,7 +480,6 @@ NS.RegisterNamedMob(15514, {
     summary = [=[
         Buru Eggs spawn in the Ruins of Ahn'Qiraj during the fight with Buru the Gorger. When one is destroyed, a Hive'Zara Hatchling will be released.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 19593,
@@ -505,7 +498,7 @@ NS.RegisterNamedMob(15514, {
 -- === END: 15514 ===
 
 -- === ENTRY: 15319 ===
--- generated: f0009af958ee
+-- generated: cd8b09c42e63
 NS.RegisterNamedMob(15319, {
     name = "Hive'Zara Collector",
     subtitle = "Silithid worker",
@@ -519,7 +512,6 @@ NS.RegisterNamedMob(15319, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Zara Collectors are silithid workers found in Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 3589,
@@ -661,7 +653,7 @@ NS.RegisterNamedMob(15934, {
 -- === END: 15934 ===
 
 -- === ENTRY: 15537 ===
--- generated: 343e1d973f4d
+-- generated: 6c0c0d914e63
 NS.RegisterNamedMob(15537, {
     name = "Anubisath Warrior",
     subtitle = "Qiraji",
@@ -677,7 +669,6 @@ NS.RegisterNamedMob(15537, {
     summary = [=[
         Anubisath Warriors are qiraji found in both the Ruins and Temple of Ahn'Qiraj. They are summoned by Anubisath Guardians and Defenders.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -721,7 +712,7 @@ NS.RegisterNamedMob(15318, {
 -- === END: 15318 ===
 
 -- === ENTRY: 15505 ===
--- generated: 1bc0b1b0c8cd
+-- generated: e9df6a57bc31
 NS.RegisterNamedMob(15505, {
     name = "Canal Frenzy",
     subtitle = "Frenzy",
@@ -735,7 +726,6 @@ NS.RegisterNamedMob(15505, {
         { "Status", "Killable" },
     },
     summary = [=[Canal Frenzies are elite frenzies found in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 12097,
@@ -757,7 +747,7 @@ NS.RegisterNamedMob(15505, {
 -- === END: 15505 ===
 
 -- === ENTRY: 15323 ===
--- generated: b02cc556cf5f
+-- generated: 3ac2e66a9a6f
 NS.RegisterNamedMob(15323, {
     name = "Hive'Zara Sandstalker",
     subtitle = "Silithid reaver",
@@ -771,7 +761,6 @@ NS.RegisterNamedMob(15323, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Zara Sandstalkers are {elite silithid reavers found in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26381,
@@ -785,7 +774,7 @@ NS.RegisterNamedMob(15323, {
 -- === END: 15323 ===
 
 -- === ENTRY: 15462 ===
--- generated: 69d1c6f7d3b7
+-- generated: fee0b4c4e3d4
 NS.RegisterNamedMob(15462, {
     name = "Spitting Scarab",
     subtitle = "Beetle",
@@ -799,7 +788,6 @@ NS.RegisterNamedMob(15462, {
         { "Status", "Killable" },
     },
     summary = [=[Spitting Scarabs are beetles found in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 24334,
@@ -975,7 +963,7 @@ NS.RegisterNamedMob(15340, {
 -- === END: 15340 ===
 
 -- === ENTRY: 15336 ===
--- generated: 19e7114e0ed2
+-- generated: 8d23a090ff28
 NS.RegisterNamedMob(15336, {
     name = "Hive'Zara Tail Lasher",
     subtitle = "Silithid",
@@ -989,7 +977,6 @@ NS.RegisterNamedMob(15336, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Zara Tail Lashers are elite silithid found in Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25645,
@@ -1008,7 +995,7 @@ NS.RegisterNamedMob(15336, {
 -- === END: 15336 ===
 
 -- === ENTRY: 15348 ===
--- generated: 0ec57e4183d3
+-- generated: 8d3c954476d9
 NS.RegisterNamedMob(15348, {
     name = "Kurinnaxx",
     subtitle = "Sand reaver · C'Thun, Ahn'Qiraj",
@@ -1027,7 +1014,6 @@ NS.RegisterNamedMob(15348, {
 
         Deep in the marrow of the hive, the Horde led by Varok Saurfang faced Kurinnaxx when they raided the ruins.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 26527,
@@ -1099,7 +1085,7 @@ NS.RegisterNamedMob(15348, {
 -- === END: 15348 ===
 
 -- === ENTRY: 15391 ===
--- generated: d752a4fc1243
+-- generated: 8e4b7b53bf09
 NS.RegisterNamedMob(15391, {
     name = "Captain Qeez",
     subtitle = "Qiraji · Ahn'Qiraj, C'Thun's forces",
@@ -1116,7 +1102,6 @@ NS.RegisterNamedMob(15391, {
     summary = [=[
         Captain Qeez is a qiraji found in General's Terrace in the Ruins of Ahn'Qiraj. He is one of the bosses fought before the General Rajaxx encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1156,7 +1141,7 @@ NS.RegisterNamedMob(15391, {
 -- === END: 15391 ===
 
 -- === ENTRY: 15325 ===
--- generated: 1a90864821bc
+-- generated: 8f3951347028
 NS.RegisterNamedMob(15325, {
     name = "Hive'Zara Wasp",
     subtitle = "Silithid wasp",
@@ -1170,7 +1155,6 @@ NS.RegisterNamedMob(15325, {
         { "Status", "Killable" },
     },
     summary = [=[Hive'Zara Wasps are silithid wasps found in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25187,
@@ -1210,7 +1194,7 @@ NS.RegisterNamedMob(15527, {
 -- === END: 15527 ===
 
 -- === ENTRY: 15333 ===
--- generated: 68b6bc964136
+-- generated: 1a0ff32b0c32
 NS.RegisterNamedMob(15333, {
     name = "Silicate Feeder",
     subtitle = "Silithid larva",
@@ -1223,7 +1207,6 @@ NS.RegisterNamedMob(15333, {
         { "Location", "Ruins of Ahn'Qiraj" },
     },
     summary = [=[Silicate Feeders are silithid larvae found in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 17742,
@@ -1256,7 +1239,7 @@ NS.RegisterNamedMob(15343, {
 -- === END: 15343 ===
 
 -- === ENTRY: 15461 ===
--- generated: 1b1acce3c53c
+-- generated: ce9bf81fe242
 NS.RegisterNamedMob(15461, {
     name = "Shrieker Scarab",
     subtitle = "Beetle",
@@ -1274,7 +1257,6 @@ NS.RegisterNamedMob(15461, {
 
         Scarab Hatchlings are their spawn, and are much more docile (and quiet) than their parents.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 22886,
@@ -1293,7 +1275,7 @@ NS.RegisterNamedMob(15461, {
 -- === END: 15461 ===
 
 -- === ENTRY: 15339 ===
--- generated: 0701ec39308a
+-- generated: 9923818ae752
 NS.RegisterNamedMob(15339, {
     name = "Ossirian the Unscarred",
     subtitle = "Horusath · C'Thun, Ahn'Qiraj",
@@ -1308,7 +1290,6 @@ NS.RegisterNamedMob(15339, {
         { "Status", "Killable" },
     },
     summary = [=[Ossirian the Unscarred is a horusath and the last boss of the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Supreme Mode",
@@ -1503,7 +1484,7 @@ NS.RegisterNamedMob(15339, {
 -- === END: 15339 ===
 
 -- === ENTRY: general_rajaxx ===
--- generated: a656dc40a3dd
+-- generated: 16e13f4d864e
 NS.RegisterNamedMob("general_rajaxx", {
     name = "General Rajaxx",
     subtitle = "Qiraji · C'Thun, Ahn'Qiraj",
@@ -1522,7 +1503,6 @@ NS.RegisterNamedMob("general_rajaxx", {
 
         During the War of the Shifting Sands, the monstrous, towering Rajaxx commanded the qiraji and silithid in battle, swinging clawed limbs and shouting commands to his soldiers. During the war, he clashed with Fandral and Valstann Staghelm, the leaders of the night elf forces, and later personally executed Valstann by ripping him in two with his claws.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Captain Qeez",
@@ -1664,7 +1644,7 @@ NS.RegisterNamedMob("general_rajaxx", {
 -- === END: general_rajaxx ===
 
 -- === ENTRY: 15388 ===
--- generated: aaa572c269e1
+-- generated: 1315de13e5bc
 NS.RegisterNamedMob(15388, {
     name = "Major Pakkon",
     subtitle = "Qiraji · Ahn'Qiraj, C'Thun's forces",
@@ -1681,7 +1661,6 @@ NS.RegisterNamedMob(15388, {
     summary = [=[
         Major Pakkon is a qiraji found in General's Terrace in the Ruins of Ahn'Qiraj and is part of the General Rajaxx encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1719,7 +1698,7 @@ NS.RegisterNamedMob(15388, {
 -- === END: 15388 ===
 
 -- === ENTRY: 15387 ===
--- generated: b710d7d81254
+-- generated: f1dbb9d4935c
 NS.RegisterNamedMob(15387, {
     name = "Qiraji Warrior",
     subtitle = "Qiraji",
@@ -1734,7 +1713,6 @@ NS.RegisterNamedMob(15387, {
     summary = [=[
         Qiraji Warriors can be found in Ruins of Ahn'Qiraj. Killing them will give +10 reputation with Cenarion Circle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 8599,
@@ -1760,7 +1738,7 @@ NS.RegisterNamedMob(15387, {
 -- === END: 15387 ===
 
 -- === ENTRY: 15386 ===
--- generated: 3c4bdd421663
+-- generated: da09b55f1c43
 NS.RegisterNamedMob(15386, {
     name = "Major Yeggeth",
     subtitle = "Qiraji · Ahn'Qiraj, C'Thun's forces",
@@ -1775,7 +1753,6 @@ NS.RegisterNamedMob(15386, {
         { "Status", "Killable" },
     },
     summary = [=[Major Yeggeth is a qiraji located in General's Terrace in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1829,7 +1806,7 @@ NS.RegisterNamedMob(15168, {
 -- === END: 15168 ===
 
 -- === ENTRY: 15390 ===
--- generated: 9487294dcc2d
+-- generated: 0b24820a76d5
 NS.RegisterNamedMob(15390, {
     name = "Captain Xurrem",
     subtitle = "Qiraji · Ahn'Qiraj, C'Thun's forces",
@@ -1844,7 +1821,6 @@ NS.RegisterNamedMob(15390, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Xurrem is a qiraji located in General's Terrace in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1880,7 +1856,7 @@ NS.RegisterNamedMob(15390, {
 -- === END: 15390 ===
 
 -- === ENTRY: 15392 ===
--- generated: 72316d818b25
+-- generated: 1c15923c0dad
 NS.RegisterNamedMob(15392, {
     name = "Captain Tuubid",
     subtitle = "Qiraji · Ahn'Qiraj, C'Thun's forces",
@@ -1895,7 +1871,6 @@ NS.RegisterNamedMob(15392, {
         { "Status", "Killable" },
     },
     summary = [=[Captain Tuubid is a qiraji found in General's Terrace in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 25471,
@@ -1929,7 +1904,7 @@ NS.RegisterNamedMob(15392, {
 -- === END: 15392 ===
 
 -- === ENTRY: 15344 ===
--- generated: f44b26cb721e
+-- generated: f2bccd252b18
 NS.RegisterNamedMob(15344, {
     name = "Swarmguard Needler",
     subtitle = "Qiraji",
@@ -1944,7 +1919,6 @@ NS.RegisterNamedMob(15344, {
     summary = [=[
         Swarmguard Needlers can be found in Ruins of Ahn'Qiraj. Killing them will give +1 reputation with Cenarion Circle.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,
@@ -1958,7 +1932,7 @@ NS.RegisterNamedMob(15344, {
 -- === END: 15344 ===
 
 -- === ENTRY: 15385 ===
--- generated: 5e047b903174
+-- generated: 5af909d45557
 NS.RegisterNamedMob(15385, {
     name = "Colonel Zerran",
     subtitle = "Qiraji · Ahn'Qiraj, C'Thun's forces",
@@ -1973,7 +1947,6 @@ NS.RegisterNamedMob(15385, {
         { "Status", "Killable" },
     },
     summary = [=[Colonel Zerran is a qiraji located in General's Terrace in the Ruins of Ahn'Qiraj.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 40504,

@@ -54,7 +54,7 @@ NS.RegisterNamedMob(264576, {
 -- === END: 264576 ===
 
 -- === ENTRY: 263913 ===
--- generated: 90d6615c7f62
+-- generated: 839f0cdd4050
 NS.RegisterNamedMob(263913, {
     name = "Adjutant Mertei",
     subtitle = "Named Creature",
@@ -69,7 +69,6 @@ NS.RegisterNamedMob(263913, {
     summary = [=[
         Adjutant Mertei is a void ethereal located in Eversong Woods and Zul'Aman during Void Assaults. She is later encountered on Naigtal.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 1291278,

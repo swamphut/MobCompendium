@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 107287 ===
--- generated: 1cad7d32c77e
+-- generated: 6f1fb6359af5
 NS.RegisterNamedMob(107287, {
     name = "Arcane Enchantment",
     subtitle = "Arcane elemental",
@@ -18,7 +18,6 @@ NS.RegisterNamedMob(107287, {
         { "Status", "Killable" },
     },
     summary = [=[Arcane Enchantment is an arcane elemental located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burst of Magic",
@@ -37,7 +36,7 @@ NS.RegisterNamedMob(107287, {
 -- === END: 107287 ===
 
 -- === ENTRY: 116185 ===
--- generated: d91f4e848c2c
+-- generated: a1be27bf1079
 NS.RegisterNamedMob(116185, {
     name = "Attendant Keeper",
     subtitle = "Nightborne",
@@ -51,7 +50,6 @@ NS.RegisterNamedMob(116185, {
         { "Status", "Killable" },
     },
     summary = [=[Attendant Keeper is a nightborne located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224483,
@@ -67,7 +65,7 @@ NS.RegisterNamedMob(116185, {
 -- === END: 116185 ===
 
 -- === ENTRY: 111170 ===
--- generated: 37d701d8af5c
+-- generated: 32faa0f57833
 NS.RegisterNamedMob(111170, {
     name = "Astral Farseer",
     subtitle = "Nightborne",
@@ -81,7 +79,6 @@ NS.RegisterNamedMob(111170, {
         { "Status", "Killable" },
     },
     summary = [=[Astral Farseers are nightborne located in the Nightspire of the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Burst",
@@ -128,7 +125,7 @@ NS.RegisterNamedMob(111170, {
 -- === END: 111170 ===
 
 -- === ENTRY: 107232 ===
--- generated: 2ee58471d611
+-- generated: 636f503d66b5
 NS.RegisterNamedMob(107232, {
     name = "Beltheris",
     subtitle = "Nathrezim · Burning Legion",
@@ -147,7 +144,6 @@ NS.RegisterNamedMob(107232, {
 
         Beltheris is summoned by Gul'dan during his encounter in the Font of Night in the .
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208671,
@@ -380,7 +376,7 @@ NS.RegisterNamedMob("spellblade_aluriel", {
 -- === END: spellblade_aluriel ===
 
 -- === ENTRY: 112655 ===
--- generated: 0a00a8af055f
+-- generated: 7cb88b8f72b1
 NS.RegisterNamedMob(112655, {
     name = "Celestial Acolyte",
     subtitle = "Nightborne",
@@ -394,7 +390,6 @@ NS.RegisterNamedMob(112655, {
         { "Status", "Killable" },
     },
     summary = [=[Celestial Acolytes are nightborne located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224246,
@@ -423,7 +418,7 @@ NS.RegisterNamedMob(112655, {
 -- === END: 112655 ===
 
 -- === ENTRY: 111075 ===
--- generated: ab20ccbdf1ad
+-- generated: 4705adb640ba
 NS.RegisterNamedMob(111075, {
     name = "Chaotoid",
     subtitle = "Voidwalker",
@@ -437,7 +432,6 @@ NS.RegisterNamedMob(111075, {
         { "Status", "Killable" },
     },
     summary = [=[Chaotoids are voidwalkers located in the Arcing Depths and the Nightwell in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221158,
@@ -457,7 +451,7 @@ NS.RegisterNamedMob(111075, {
 -- === END: 111075 ===
 
 -- === ENTRY: 105295 ===
--- generated: 661430444ac3
+-- generated: d3950925479d
 NS.RegisterNamedMob(105295, {
     name = "Azagrim",
     subtitle = "Nathrezim · Burning Legion",
@@ -472,7 +466,6 @@ NS.RegisterNamedMob(105295, {
         { "Status", "Killable" },
     },
     summary = [=[Azagrim is a dreadlord summoned by Gul'dan at the Font of Night in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 208671,
@@ -504,7 +497,7 @@ NS.RegisterNamedMob(105295, {
 -- === END: 105295 ===
 
 -- === ENTRY: 104415 ===
--- generated: d5f6355bd4d4
+-- generated: 55b50ef3ac12
 NS.RegisterNamedMob(104415, {
     name = "Chronomatic Anomaly",
     subtitle = "Arcane elemental",
@@ -518,7 +511,6 @@ NS.RegisterNamedMob(104415, {
         { "Status", "Killable" },
     },
     summary = [=[Chronomatic Anomaly is the second boss of the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Passage of Time",
@@ -729,7 +721,7 @@ NS.RegisterNamedMob(104415, {
 -- === END: 104415 ===
 
 -- === ENTRY: 111225 ===
--- generated: b1ebb305c26d
+-- generated: 24755f872879
 NS.RegisterNamedMob(111225, {
     name = "Chaos Mage Beleron",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -744,7 +736,6 @@ NS.RegisterNamedMob(111225, {
         { "Status", "Killable" },
     },
     summary = [=[Chaos Mage Beleron is a man'ari eredar located at the Shattered Walkway in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221464,
@@ -758,7 +749,7 @@ NS.RegisterNamedMob(111225, {
 -- === END: 111225 ===
 
 -- === ENTRY: 115847 ===
--- generated: 7ddf31de9919
+-- generated: 4c9178d068ab
 NS.RegisterNamedMob(115847, {
     name = "Ariadne",
     subtitle = "Banshee",
@@ -771,7 +762,6 @@ NS.RegisterNamedMob(115847, {
         { "Location", "Arcing Depths, Nighthold" },
     },
     summary = [=[Ariadne is a banshee located in the Arcing Depths of the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Coalesce Souls",
@@ -798,7 +788,7 @@ NS.RegisterNamedMob(115847, {
 -- === END: 115847 ===
 
 -- === ENTRY: 112638 ===
--- generated: 1b555bb30f4c
+-- generated: b2c727685f90
 NS.RegisterNamedMob(112638, {
     name = "Astral Defender",
     subtitle = "Nightborne",
@@ -812,7 +802,6 @@ NS.RegisterNamedMob(112638, {
         { "Status", "Killable" },
     },
     summary = [=[Astral Defenders are nightborne located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224205,
@@ -840,7 +829,7 @@ NS.RegisterNamedMob(112638, {
 -- === END: 112638 ===
 
 -- === ENTRY: 103225 ===
--- generated: 1fc29f266d9c
+-- generated: 566d25a092ec
 NS.RegisterNamedMob(103225, {
     name = "Acidmaw Scorpid",
     subtitle = "Crystal scorpid",
@@ -857,7 +846,6 @@ NS.RegisterNamedMob(103225, {
     summary = [=[
         Acidmaw Scorpids are crystal scorpids located in Arcing Depths in the Nighthold. They also spawn in the Crystal Breach during the Skorpyron fight on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 204742,
@@ -895,7 +883,7 @@ NS.RegisterNamedMob(113554, {
 -- === END: 113554 ===
 
 -- === ENTRY: 104262 ===
--- generated: 470b94199cce
+-- generated: 3772e9486e91
 NS.RegisterNamedMob(104262, {
     name = "Burning Ember (Nighthold)",
     subtitle = "Entropic elemental",
@@ -911,7 +899,6 @@ NS.RegisterNamedMob(104262, {
     summary = [=[
         Burning Embers are entropic elementals summoned by Krosus at the Shattered Walkway in the Nighthold raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209006,
@@ -942,7 +929,7 @@ NS.RegisterNamedMob(104262, {
 -- === END: 104262 ===
 
 -- === ENTRY: 112092 ===
--- generated: 2e601dd89690
+-- generated: c09157311180
 NS.RegisterNamedMob(112092, {
     name = "Chaotic Sphere of Nature",
     subtitle = "Named Creature",
@@ -956,7 +943,6 @@ NS.RegisterNamedMob(112092, {
     summary = [=[
         Chaotic Spheres of Nature are summoned by Naturalist Tel'arn if he is the last to die during the High Botanist Tel'arn encounter at the Shal'dorei Terrace in the Nighthold on Mythic difficulty. They lose 4 % of their maximum health every 0.5 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218438,
@@ -979,7 +965,7 @@ NS.RegisterNamedMob(112092, {
 -- === END: 112092 ===
 
 -- === ENTRY: 111993 ===
--- generated: 6e4d04fead81
+-- generated: 12c71233f3cf
 NS.RegisterNamedMob(111993, {
     name = "Chaos Sphere",
     subtitle = "Named Creature",
@@ -993,7 +979,6 @@ NS.RegisterNamedMob(111993, {
     summary = [=[
         Chaos Spheres are summoned by Arcanist Tel'arn if Solarist Tel'arn is the first to die during the High Botanist Tel'arn encounter at the Shal'dorei Terrace in the Nighthold raid on Mythic difficulty. They lose 4 % of their maximum health every 0.5 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218438,
@@ -1016,7 +1001,7 @@ NS.RegisterNamedMob(111993, {
 -- === END: 111993 ===
 
 -- === ENTRY: 112664 ===
--- generated: ed1c418be144
+-- generated: d144bfd66755
 NS.RegisterNamedMob(112664, {
     name = "Arc Well",
     subtitle = "Named Creature",
@@ -1028,7 +1013,6 @@ NS.RegisterNamedMob(112664, {
         { "Status", "Destroyable" },
     },
     summary = [=[Arc Wells are summoned by Celestial Acolytes at the Astromancer's Rise in the Nighthold raid.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224323,
@@ -1042,7 +1026,7 @@ NS.RegisterNamedMob(112664, {
 -- === END: 112664 ===
 
 -- === ENTRY: 110965 ===
--- generated: c49c40fc6c91
+-- generated: b6887badc0c2
 NS.RegisterNamedMob(110965, {
     name = "Grand Magistrix Elisande (tactics)",
     subtitle = "Nightborne · Burning Legion",
@@ -1057,7 +1041,6 @@ NS.RegisterNamedMob(110965, {
         { "Status", "Killable" },
     },
     summary = [=[Elisande is a nightborne boss located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Time Stop",
@@ -1282,7 +1265,7 @@ NS.RegisterNamedMob(110965, {
 -- === END: 110965 ===
 
 -- === ENTRY: 105301 ===
--- generated: 28fff397f5d1
+-- generated: 6af6225b51ca
 NS.RegisterNamedMob(105301, {
     name = "Expedient Elemental",
     subtitle = "Arcane elemental",
@@ -1298,7 +1281,6 @@ NS.RegisterNamedMob(105301, {
     summary = [=[
         Expedient Elementals are arcane elementals summoned by Grand Magistrix Elisande in the Nightspire of the Nighthold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209568,
@@ -1321,7 +1303,7 @@ NS.RegisterNamedMob(105301, {
 -- === END: 105301 ===
 
 -- === ENTRY: 115853 ===
--- generated: 4f6852708fa8
+-- generated: 87c5864abcad
 NS.RegisterNamedMob(115853, {
     name = "Doomlash",
     subtitle = "Mandragora",
@@ -1335,7 +1317,6 @@ NS.RegisterNamedMob(115853, {
         { "Status", "Killable" },
     },
     summary = [=[Doomlash is a mandragora located in Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231454,
@@ -1353,7 +1334,7 @@ NS.RegisterNamedMob(115853, {
 -- === END: 115853 ===
 
 -- === ENTRY: 103758 ===
--- generated: b79881aa19f4
+-- generated: 56c28c4c8d27
 NS.RegisterNamedMob(103758, {
     name = "Star Augur Etraeus",
     subtitle = "Nightborne",
@@ -1370,7 +1351,6 @@ NS.RegisterNamedMob(103758, {
     summary = [=[
         Star Augur Etraeus is a boss in the Nighthold raid. He can also be encountered in the Court of Stars dungeon in the Jeweled Estate, where he brags of his alliance with the Burning Legion.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Grand Conjunction",
@@ -1546,7 +1526,7 @@ NS.RegisterNamedMob(103758, {
 -- === END: 103758 ===
 
 -- === ENTRY: 111295 ===
--- generated: e85ec8733926
+-- generated: e0aa4feb6d5c
 NS.RegisterNamedMob(111295, {
     name = "Domesticated Manasaber (Nighthold)",
     subtitle = "Manasaber",
@@ -1560,7 +1540,6 @@ NS.RegisterNamedMob(111295, {
         { "Status", "Killable" },
     },
     summary = [=[Domesticated Manasabers are manasabers located at the Shal'dorei Terrace in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225857,
@@ -1576,7 +1555,7 @@ NS.RegisterNamedMob(111295, {
 -- === END: 111295 ===
 
 -- === ENTRY: 108361 ===
--- generated: a3b08036c79a
+-- generated: ddfaa1b16849
 NS.RegisterNamedMob(108361, {
     name = "Crystalline Scorpid",
     subtitle = "Crystal scorpid",
@@ -1593,7 +1572,6 @@ NS.RegisterNamedMob(108361, {
     summary = [=[
         Crystalline Scorpids are crystal scorpids located in Arcing Depths in the Nighthold. They also spawn in the Crystal Breach during the Skorpyron fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 205289,
@@ -1644,7 +1622,7 @@ NS.RegisterNamedMob(104534, {
 -- === END: 104534 ===
 
 -- === ENTRY: 109088 ===
--- generated: b686aad7ef10
+-- generated: e64cc5d413ec
 NS.RegisterNamedMob(109088, {
     name = "Eye of the Void (Nighthold)",
     subtitle = "Eye",
@@ -1661,7 +1639,6 @@ NS.RegisterNamedMob(109088, {
     summary = [=[
         Eyes of the Void are eyes located in the Eternal Observatory in the Nighthold as part of the Star Augur Etraeus encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 216909,
@@ -1677,7 +1654,7 @@ NS.RegisterNamedMob(109088, {
 -- === END: 109088 ===
 
 -- === ENTRY: 116230 ===
--- generated: 5440c3af10af
+-- generated: dd21c5a48232
 NS.RegisterNamedMob(116230, {
     name = "Exotic Concubine",
     subtitle = "Gnome",
@@ -1693,7 +1670,6 @@ NS.RegisterNamedMob(116230, {
     summary = [=[
         The Exotic Concubine is one of Grand Magistrix Elisande's Tower Concubines. It is a gnome found in Elisande's Secret Quarters in the Nighthold, dancing naked.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Love Tap",
@@ -1710,7 +1686,7 @@ NS.RegisterNamedMob(116230, {
 -- === END: 116230 ===
 
 -- === ENTRY: 115905 ===
--- generated: 42c8278f5b9c
+-- generated: 0853b6d7f764
 NS.RegisterNamedMob(115905, {
     name = "Fel Soul",
     subtitle = "Nightborne",
@@ -1726,7 +1702,6 @@ NS.RegisterNamedMob(115905, {
     summary = [=[
         Fel Souls are nightborne souls summoned by Spellblade Aluriel in the Nighthold raid on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 230504,
@@ -1768,7 +1743,7 @@ NS.RegisterNamedMob(115905, {
 -- === END: 115905 ===
 
 -- === ENTRY: 106545 ===
--- generated: 131eae22471a
+-- generated: e78e7ee6249a
 NS.RegisterNamedMob(106545, {
     name = "Empowered Eye of Gul'dan",
     subtitle = "Eye of Kilrogg",
@@ -1784,7 +1759,6 @@ NS.RegisterNamedMob(106545, {
     summary = [=[
         Empowered Eyes of Gul'dan are eyes of Kilrogg summoned by Gul'dan at the Font of Night in the Nighthold raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 209291,
@@ -1805,7 +1779,7 @@ NS.RegisterNamedMob(106545, {
 -- === END: 106545 ===
 
 -- === ENTRY: 111112 ===
--- generated: 175d1050213b
+-- generated: 137436ff9672
 NS.RegisterNamedMob(111112, {
     name = "Ebulliant",
     subtitle = "Wisp",
@@ -1821,7 +1795,6 @@ NS.RegisterNamedMob(111112, {
     summary = [=[
         Ebulliants are wisps summoned by Fulminants at the Arcing Depths and Nightwell in the Nighthold raid on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221209,
@@ -1835,7 +1808,7 @@ NS.RegisterNamedMob(111112, {
 -- === END: 111112 ===
 
 -- === ENTRY: 111222 ===
--- generated: 40323ca08bba
+-- generated: 8674aad44514
 NS.RegisterNamedMob(111222, {
     name = "Demonic Essence",
     subtitle = "Named Creature",
@@ -1849,7 +1822,6 @@ NS.RegisterNamedMob(111222, {
     summary = [=[
         Demonic Essences are summoned when Soul Fragments of Azzinoth are killed during The Demon Within phase of the Gul'dan encounter at the Font of Night in the Nighthold raid on Mythic difficulty. They are immune to damage.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221436,
@@ -1863,7 +1835,7 @@ NS.RegisterNamedMob(111222, {
 -- === END: 111222 ===
 
 -- === ENTRY: 104537 ===
--- generated: 24d269d8971d
+-- generated: c6ab797fe038
 NS.RegisterNamedMob(104537, {
     name = "Fel Lord Kuraz'mal",
     subtitle = "Fel lord · Burning Legion",
@@ -1878,7 +1850,6 @@ NS.RegisterNamedMob(104537, {
         { "Status", "Killable" },
     },
     summary = [=[Fel Lord Kuraz'mal is a fel lord located in the Font of Night in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206675,
@@ -1892,7 +1863,7 @@ NS.RegisterNamedMob(104537, {
 -- === END: 104537 ===
 
 -- === ENTRY: 108591 ===
--- generated: 886f9c5fd99e
+-- generated: 58b461d34090
 NS.RegisterNamedMob(108591, {
     name = "Felsworn Spellguard",
     subtitle = "Nightborne · Felborne",
@@ -1907,7 +1878,6 @@ NS.RegisterNamedMob(108591, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Spellguards are felborne located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Rapid Pursuit",
@@ -1930,7 +1900,7 @@ NS.RegisterNamedMob(108591, {
 -- === END: 108591 ===
 
 -- === ENTRY: 116008 ===
--- generated: 6a2a0ec86e0f
+-- generated: 12091e32dc98
 NS.RegisterNamedMob(116008, {
     name = "Kar'zun",
     subtitle = "Fal'dorei",
@@ -1944,7 +1914,6 @@ NS.RegisterNamedMob(116008, {
         { "Status", "Killable" },
     },
     summary = [=[Kar'zun is a fal'dorei located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231005,
@@ -1985,7 +1954,7 @@ NS.RegisterNamedMob(116008, {
 -- === END: 116008 ===
 
 -- === ENTRY: 108802 ===
--- generated: 9351c554a2d0
+-- generated: f88f6f03a2c3
 NS.RegisterNamedMob(108802, {
     name = "Infinite Drakeling",
     subtitle = "Infinite drake · Infinite dragonflight",
@@ -2002,7 +1971,6 @@ NS.RegisterNamedMob(108802, {
     summary = [=[
         Infinite Drakelings are infinite drakes located in the Nighthold. They are Infinite Whelplings turned traitor.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Infinite Breath",
@@ -2054,7 +2022,7 @@ NS.RegisterNamedMob(111587, {
 -- === END: 111587 ===
 
 -- === ENTRY: 90544 ===
--- generated: 3a216618ae69
+-- generated: f11bd2976ab0
 NS.RegisterNamedMob(90544, {
     name = "Krosus",
     subtitle = "Doom lord · Burning Legion",
@@ -2072,7 +2040,6 @@ NS.RegisterNamedMob(90544, {
     summary = [=[
         Krosus is a massive doom lord, described as an amalgamation of fel species, summoned during the battle for the Broken Shore by alternate Gul'dan to kill Tirion Fordring. He later returned as the fourth boss of the Nighthold raid, where he was defeated.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Searing Brand",
@@ -2219,7 +2186,7 @@ NS.RegisterNamedMob(90544, {
 -- === END: 90544 ===
 
 -- === ENTRY: 111081 ===
--- generated: 4a09274efbb7
+-- generated: ba9b4f009788
 NS.RegisterNamedMob(111081, {
     name = "Fulminant",
     subtitle = "Air elemental",
@@ -2233,7 +2200,6 @@ NS.RegisterNamedMob(111081, {
         { "Status", "Killable" },
     },
     summary = [=[Fulminants are air elementals located in the Arcing Depths and the Nightwell in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Fulminate",
@@ -2256,7 +2222,7 @@ NS.RegisterNamedMob(111081, {
 -- === END: 111081 ===
 
 -- === ENTRY: 113012 ===
--- generated: 7190a2622165
+-- generated: 9b06f65ecf5b
 NS.RegisterNamedMob(113012, {
     name = "Felsworn Chaos-Mage",
     subtitle = "Nightborne · Felborne",
@@ -2271,7 +2237,6 @@ NS.RegisterNamedMob(113012, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Chaos-Mages are felborne located in Captain's Quarters in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211571,
@@ -2299,7 +2264,7 @@ NS.RegisterNamedMob(113012, {
 -- === END: 113012 ===
 
 -- === ENTRY: 114671 ===
--- generated: c787f635be5f
+-- generated: c8ed8a2caa2e
 NS.RegisterNamedMob(114671, {
     name = "Fragmented Time Particle",
     subtitle = "Arcane elemental",
@@ -2313,7 +2278,6 @@ NS.RegisterNamedMob(114671, {
         { "Status", "Killable" },
     },
     summary = [=[Fragmented Time Particles are arcane elementals located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chronomate",
@@ -2330,7 +2294,7 @@ NS.RegisterNamedMob(114671, {
 -- === END: 114671 ===
 
 -- === ENTRY: 111151 ===
--- generated: 31445b69f06a
+-- generated: f423c01c86e9
 NS.RegisterNamedMob(111151, {
     name = "Midnight Siphoner",
     subtitle = "Nightborne",
@@ -2344,7 +2308,6 @@ NS.RegisterNamedMob(111151, {
         { "Status", "Killable" },
     },
     summary = [=[Midnight Siphoners are nightborne located in the Nightspire of the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 225960,
@@ -2767,7 +2730,7 @@ NS.RegisterNamedMob(105503, {
 -- === END: 105503 ===
 
 -- === ENTRY: 107285 ===
--- generated: 90a96adcb49d
+-- generated: 5658c66ffba8
 NS.RegisterNamedMob(107285, {
     name = "Fiery Enchantment",
     subtitle = "Fire elemental",
@@ -2781,7 +2744,6 @@ NS.RegisterNamedMob(107285, {
         { "Status", "Killable" },
     },
     summary = [=[Fiery Enchantment is a fire elemental located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Bound in Flame",
@@ -2808,7 +2770,7 @@ NS.RegisterNamedMob(107285, {
 -- === END: 107285 ===
 
 -- === ENTRY: 112803 ===
--- generated: 1c7bfe03d9e5
+-- generated: 67f31936e340
 NS.RegisterNamedMob(112803, {
     name = "Astrologer Jarin",
     subtitle = "Nightborne",
@@ -2822,7 +2784,6 @@ NS.RegisterNamedMob(112803, {
         { "Status", "Killable" },
     },
     summary = [=[Astrologer Jarin is a nightborne located in Astromancer's Rise in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224560,
@@ -2851,7 +2812,7 @@ NS.RegisterNamedMob(112803, {
 -- === END: 112803 ===
 
 -- === ENTRY: 107237 ===
--- generated: 41ae50976e92
+-- generated: ec0bdfccd3e3
 NS.RegisterNamedMob(107237, {
     name = "Icy Enchantment",
     subtitle = "Ice elemental",
@@ -2865,7 +2826,6 @@ NS.RegisterNamedMob(107237, {
         { "Status", "Killable" },
     },
     summary = [=[Icy Enchantment is an ice elemental located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burst of Ice",
@@ -2910,7 +2870,7 @@ NS.RegisterNamedMob(113406, {
 -- === END: 113406 ===
 
 -- === ENTRY: 112712 ===
--- generated: 82b9b3dafaf6
+-- generated: f497f4dd465f
 NS.RegisterNamedMob(112712, {
     name = "Gilded Guardian",
     subtitle = "Nightborne construct",
@@ -2924,7 +2884,6 @@ NS.RegisterNamedMob(112712, {
         { "Status", "Killable" },
     },
     summary = [=[Gilded Guardian is a nightborne construct located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcburst",
@@ -2957,7 +2916,7 @@ NS.RegisterNamedMob(112712, {
 -- === END: 112712 ===
 
 -- === ENTRY: 113013 ===
--- generated: 185a7a97bcd4
+-- generated: cf838238e67e
 NS.RegisterNamedMob(113013, {
     name = "Felsworn Shadowblade",
     subtitle = "Nightborne · Felborne",
@@ -2972,7 +2931,6 @@ NS.RegisterNamedMob(113013, {
         { "Status", "Killable" },
     },
     summary = [=[Felsworn Shadowblades are felborne located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224970,
@@ -3006,7 +2964,7 @@ NS.RegisterNamedMob(110720, {
 -- === END: 110720 ===
 
 -- === ENTRY: 111554 ===
--- generated: 9af51b818e44
+-- generated: a41bd0c07dd5
 NS.RegisterNamedMob(111554, {
     name = "Felblaze Trickster",
     subtitle = "Imp · Burning Legion",
@@ -3023,7 +2981,6 @@ NS.RegisterNamedMob(111554, {
     summary = [=[
         Felblaze Tricksters are imps summoned by Summoner Xiv at the Shattered Walkway in the Nighthold raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 38981,
@@ -3044,7 +3001,7 @@ NS.RegisterNamedMob(111554, {
 -- === END: 111554 ===
 
 -- === ENTRY: 104596 ===
--- generated: 1e4367ce273d
+-- generated: 8ced1e75dc5a
 NS.RegisterNamedMob(104596, {
     name = "Scrubber",
     subtitle = "Nightborne construct",
@@ -3058,7 +3015,6 @@ NS.RegisterNamedMob(104596, {
         { "Status", "Killable" },
     },
     summary = [=[Scrubbers are summoned by Trilliax in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 207327,
@@ -3077,7 +3033,7 @@ NS.RegisterNamedMob(104596, {
 -- === END: 104596 ===
 
 -- === ENTRY: 111210 ===
--- generated: 4537d4e28851
+-- generated: 63867edf048b
 NS.RegisterNamedMob(111210, {
     name = "Searing Infernal (Nighthold)",
     subtitle = "Infernal · Burning Legion",
@@ -3092,7 +3048,6 @@ NS.RegisterNamedMob(111210, {
         { "Status", "Killable" },
     },
     summary = [=[The Searing Infernal is an infernal located in Elisande's Reach in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221333,
@@ -3115,7 +3070,7 @@ NS.RegisterNamedMob(111210, {
 -- === END: 111210 ===
 
 -- === ENTRY: 105299 ===
--- generated: 3c4b81131ca0
+-- generated: f106e0803e01
 NS.RegisterNamedMob(105299, {
     name = "Recursive Elemental",
     subtitle = "Arcane elemental",
@@ -3131,7 +3086,6 @@ NS.RegisterNamedMob(105299, {
     summary = [=[
         Recursive Elementals are arcane elementals summoned by Grand Magistrix Elisande in the Nightspire of the Nighthold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221864,
@@ -3154,7 +3108,7 @@ NS.RegisterNamedMob(105299, {
 -- === END: 105299 ===
 
 -- === ENTRY: 109151 ===
--- generated: e57fdaf798d9
+-- generated: c34a39a8d980
 NS.RegisterNamedMob(109151, {
     name = "Remnant of the Void (Nighthold)",
     subtitle = "Eye",
@@ -3170,7 +3124,6 @@ NS.RegisterNamedMob(109151, {
     summary = [=[
         Remnants of the Void are summoned by the Eyes of the Void as part of the Star Augur Etraeus encounter in the Eternal Observatory in the Nighthold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 217046,
@@ -3184,7 +3137,7 @@ NS.RegisterNamedMob(109151, {
 -- === END: 109151 ===
 
 -- === ENTRY: 111054 ===
--- generated: 4e8b44fd2d14
+-- generated: c83565866c5f
 NS.RegisterNamedMob(111054, {
     name = "Nightorb",
     subtitle = "Named Creature",
@@ -3198,7 +3151,6 @@ NS.RegisterNamedMob(111054, {
     summary = [=[
         Nightorbs are summoned by The Demon Within during the Gul'dan encounter at the Font of Night in the Nighthold raid on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206912,
@@ -3236,7 +3188,7 @@ NS.RegisterNamedMob(111054, {
 -- === END: 111054 ===
 
 -- === ENTRY: 111071 ===
--- generated: 3b13a6381f97
+-- generated: 58350bd3038f
 NS.RegisterNamedMob(111071, {
     name = "Pulsauron",
     subtitle = "Arcane elemental",
@@ -3253,7 +3205,6 @@ NS.RegisterNamedMob(111071, {
     summary = [=[
         Pulsaurons are arcane elementals located in the Arcing Depths and the Nightwell in the Nighthold. A shield constantly rotates around them, blocking all attacks from that direction.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221153,
@@ -3274,7 +3225,7 @@ NS.RegisterNamedMob(111071, {
 -- === END: 111071 ===
 
 -- === ENTRY: 111227 ===
--- generated: d2f1bef80ae2
+-- generated: 5c9901e6d46e
 NS.RegisterNamedMob(111227, {
     name = "Felweaver Pharamere",
     subtitle = "Man'ari eredar · Burning Legion",
@@ -3289,7 +3240,6 @@ NS.RegisterNamedMob(111227, {
         { "Status", "Killable" },
     },
     summary = [=[Felweaver Pharamere is a man'ari eredar located at the Shattered Walkway in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 222078,
@@ -3327,7 +3277,7 @@ NS.RegisterNamedMob(111227, {
 -- === END: 111227 ===
 
 -- === ENTRY: 116395 ===
--- generated: b4bee12bbc12
+-- generated: 27b9c6e468a6
 NS.RegisterNamedMob(116395, {
     name = "Nightwell Diviner",
     subtitle = "Nightborne",
@@ -3341,7 +3291,6 @@ NS.RegisterNamedMob(116395, {
         { "Status", "Killable" },
     },
     summary = [=[Nightwell Diviners are a pair of nightborne located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Celerity Zone",
@@ -3389,7 +3338,7 @@ NS.RegisterNamedMob(104326, {
 -- === END: 104326 ===
 
 -- === ENTRY: 112251 ===
--- generated: 2bf9d81b276e
+-- generated: 559531abd24b
 NS.RegisterNamedMob(112251, {
     name = "Putrid Sludge",
     subtitle = "Ooze",
@@ -3404,7 +3353,6 @@ NS.RegisterNamedMob(112251, {
         { "Status", "Killable" },
     },
     summary = [=[Putrid Sludges are oozes located in the Nightwell and Sludgerax's room in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Slime Pool",
@@ -3431,7 +3379,7 @@ NS.RegisterNamedMob(112251, {
 -- === END: 112251 ===
 
 -- === ENTRY: 111166 ===
--- generated: 45e876d7c993
+-- generated: ece489e01773
 NS.RegisterNamedMob(111166, {
     name = "Resolute Courtesan",
     subtitle = "Nightborne",
@@ -3445,7 +3393,6 @@ NS.RegisterNamedMob(111166, {
         { "Status", "Killable" },
     },
     summary = [=[Resolute Courtesans are nightborne located at the Nightspire in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221521,
@@ -3459,7 +3406,7 @@ NS.RegisterNamedMob(111166, {
 -- === END: 111166 ===
 
 -- === ENTRY: 116059 ===
--- generated: d859f4b58082
+-- generated: 0249994c050b
 NS.RegisterNamedMob(116059, {
     name = "Regal Cloudwing",
     subtitle = "Hippogryph",
@@ -3476,7 +3423,6 @@ NS.RegisterNamedMob(116059, {
     summary = [=[
         Regal Cloudwings are hippogryphs located in the Nighthold. They are summoned by Flightmaster Volnath.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Barbed Talons",
@@ -3495,7 +3441,7 @@ NS.RegisterNamedMob(116059, {
 -- === END: 116059 ===
 
 -- === ENTRY: 109804 ===
--- generated: f048523645ad
+-- generated: b91cd3432ecf
 NS.RegisterNamedMob(109804, {
     name = "Plasma Sphere",
     subtitle = "Named Creature",
@@ -3509,7 +3455,6 @@ NS.RegisterNamedMob(109804, {
     summary = [=[
         Plasma Spheres are summoned during the High Botanist Tel'arn encounter at the Shal'dorei Terrace in the Nighthold raid. They lose 4 % of their maximum health every 0.5 seconds.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218780,
@@ -3525,7 +3470,7 @@ NS.RegisterNamedMob(109804, {
 -- === END: 109804 ===
 
 -- === ENTRY: 109075 ===
--- generated: 7545c751c13e
+-- generated: 7028d1eada77
 NS.RegisterNamedMob(109075, {
     name = "Parasitic Lasher",
     subtitle = "Lasher",
@@ -3542,7 +3487,6 @@ NS.RegisterNamedMob(109075, {
     summary = [=[
         Parasitic Lashers are lashers that are summoned during the High Botanist Tel'arn encounter at the Shal'dorei Terrace in the Nighthold raid.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 218342,
@@ -3565,7 +3509,7 @@ NS.RegisterNamedMob(109075, {
 -- === END: 109075 ===
 
 -- === ENTRY: 111047 ===
--- generated: 50aeb18a05f0
+-- generated: ac047993b76e
 NS.RegisterNamedMob(111047, {
     name = "Parasitic Shadow Demon",
     subtitle = "Larva",
@@ -3581,7 +3525,6 @@ NS.RegisterNamedMob(111047, {
     summary = [=[
         Parasitic Shadow Demons are larvae summoned by The Demon Within during the Gul'dan encounter at the Font of Night in the Nighthold raid on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206847,
@@ -3950,7 +3893,7 @@ NS.RegisterNamedMob(102263, {
 -- === END: 102263 ===
 
 -- === ENTRY: 112255 ===
--- generated: f0c5c2a0e9e8
+-- generated: 534c8fef8cd1
 NS.RegisterNamedMob(112255, {
     name = "Sludgerax",
     subtitle = "Ooze",
@@ -3964,7 +3907,6 @@ NS.RegisterNamedMob(112255, {
         { "Status", "Killable" },
     },
     summary = [=[Sludgerax is an ooze located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 223710,
@@ -3985,7 +3927,7 @@ NS.RegisterNamedMob(112255, {
 -- === END: 112255 ===
 
 -- === ENTRY: 111022 ===
--- generated: 535fbc5e64a5
+-- generated: a76dc00d0656
 NS.RegisterNamedMob(111022, {
     name = "The Demon Within",
     subtitle = "Demon",
@@ -4001,7 +3943,6 @@ NS.RegisterNamedMob(111022, {
     summary = [=[
         The Demon Within manifests when the spirit of Sargeras tries to take control of Illidan Stormrage's body during the Gul'dan encounter in the Nighthold.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Soulsever",
@@ -4062,7 +4003,7 @@ NS.RegisterNamedMob(111022, {
 -- === END: 111022 ===
 
 -- === ENTRY: 116158 ===
--- generated: 69088413ece0
+-- generated: 940b6b276da2
 NS.RegisterNamedMob(116158, {
     name = "Tower Concubine",
     subtitle = "Nightborne",
@@ -4078,7 +4019,6 @@ NS.RegisterNamedMob(116158, {
     summary = [=[
         The Tower Concubines are male nightborne mates of Grand Magistrix Elisande. They are found in Elisande's Secret Quarters in the Nighthold, along with one Exotic Concubine.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Love Tap",
@@ -4095,7 +4035,7 @@ NS.RegisterNamedMob(116158, {
 -- === END: 116158 ===
 
 -- === ENTRY: 113321 ===
--- generated: ecdb01f675fc
+-- generated: 588b2acd150b
 NS.RegisterNamedMob(113321, {
     name = "Shambling Hungerer",
     subtitle = "Withered",
@@ -4109,7 +4049,6 @@ NS.RegisterNamedMob(113321, {
         { "Status", "Killable" },
     },
     summary = [=[Shambling Hungerers are withered located in the Arcing Depths in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Protective Shield",
@@ -4122,7 +4061,7 @@ NS.RegisterNamedMob(113321, {
 -- === END: 113321 ===
 
 -- === ENTRY: 108934 ===
--- generated: 25680a324271
+-- generated: 11c321c8f6b5
 NS.RegisterNamedMob(108934, {
     name = "Tainted Blood",
     subtitle = "Ooze",
@@ -4136,7 +4075,6 @@ NS.RegisterNamedMob(108934, {
         { "Status", "Killable" },
     },
     summary = [=[Tainted Bloods are oozes located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 206893,
@@ -4170,7 +4108,7 @@ NS.RegisterNamedMob(112956, {
 -- === END: 112956 ===
 
 -- === ENTRY: 115914 ===
--- generated: b6fa3be2ca4f
+-- generated: 40fd8652220f
 NS.RegisterNamedMob(115914, {
     name = "Torm the Brute",
     subtitle = "Ettin",
@@ -4186,7 +4124,6 @@ NS.RegisterNamedMob(115914, {
     summary = [=[
         Torm the Brute is an ettin located in the Arcing Depths of the , in front of the door to the Nightwell. He is only present during The Nighthold: Ettin Your Foot In The Door.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Boulder Strike",
@@ -4211,7 +4148,7 @@ NS.RegisterNamedMob(115914, {
 -- === END: 115914 ===
 
 -- === ENTRY: 112718 ===
--- generated: 965e02adc556
+-- generated: 361547f41069
 NS.RegisterNamedMob(112718, {
     name = "Sidereal Familiar",
     subtitle = "Arcane elemental",
@@ -4225,7 +4162,6 @@ NS.RegisterNamedMob(112718, {
         { "Status", "Killable" },
     },
     summary = [=[Sidereal Familiars are arcane elementals located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 224390,
@@ -4248,7 +4184,7 @@ NS.RegisterNamedMob(112718, {
 -- === END: 112718 ===
 
 -- === ENTRY: 104880 ===
--- generated: 97c8ff99e6f6
+-- generated: 7558b9f9b3fa
 NS.RegisterNamedMob(104880, {
     name = "Thing That Should Not Be",
     subtitle = "Faceless one",
@@ -4264,7 +4200,6 @@ NS.RegisterNamedMob(104880, {
     summary = [=[
         Thing That Should Not Be is a faceless one located in the Nighthold, summoned in phase 4 of the Star Augur Etraeus boss encounter.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Void Empowerment",
@@ -4289,7 +4224,7 @@ NS.RegisterNamedMob(104880, {
 -- === END: 104880 ===
 
 -- === ENTRY: 111070 ===
--- generated: 7ca6b2fd659e
+-- generated: 3d37fc9b90e9
 NS.RegisterNamedMob(111070, {
     name = "Soul Fragment of Azzinoth",
     subtitle = "Doomguard",
@@ -4305,7 +4240,6 @@ NS.RegisterNamedMob(111070, {
     summary = [=[
         Soul Fragments of Azzinoth are doomguard summoned by The Demon Within during the Gul'dan encounter at the Font of Night in the Nighthold raid on Mythic difficulty. Whenever one of them dies, a Demonic Essence will spawn.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221408,
@@ -4338,7 +4272,7 @@ NS.RegisterNamedMob(111070, {
 -- === END: 111070 ===
 
 -- === ENTRY: 108593 ===
--- generated: 251ec27786eb
+-- generated: 496b4bd49b08
 NS.RegisterNamedMob(108593, {
     name = "Sightless Watcher",
     subtitle = "Inquisitor · Burning Legion",
@@ -4353,7 +4287,6 @@ NS.RegisterNamedMob(108593, {
         { "Status", "Killable" },
     },
     summary = [=[Sightless Watchers are inquisitors located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Burning Soul",
@@ -4378,7 +4311,7 @@ NS.RegisterNamedMob(108593, {
 -- === END: 108593 ===
 
 -- === ENTRY: 112955 ===
--- generated: faaafec7bde1
+-- generated: 368ab1ccba16
 NS.RegisterNamedMob(112955, {
     name = "Shadescale Wyrm",
     subtitle = "Mana wyrm",
@@ -4393,7 +4326,6 @@ NS.RegisterNamedMob(112955, {
         { "Status", "Killable" },
     },
     summary = [=[The Shadescale Wyrm is a mana wyrm located at the Shal'dorei Terrace in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 211476,
@@ -4409,7 +4341,7 @@ NS.RegisterNamedMob(112955, {
 -- === END: 112955 ===
 
 -- === ENTRY: 104288 ===
--- generated: e53115dba457
+-- generated: 4a1a62753651
 NS.RegisterNamedMob(104288, {
     name = "Trilliax",
     subtitle = "Nightborne construct",
@@ -4424,7 +4356,6 @@ NS.RegisterNamedMob(104288, {
         { "Status", "Killable" },
     },
     summary = [=[Trilliax is the third boss of the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Arcane Seepage",
@@ -4796,7 +4727,7 @@ NS.RegisterNamedMob(103685, {
 -- === END: 103685 ===
 
 -- === ENTRY: 104676 ===
--- generated: 4c9c45709448
+-- generated: cbdaa93390e8
 NS.RegisterNamedMob(104676, {
     name = "Waning Time Particle",
     subtitle = "Arcane elemental",
@@ -4810,7 +4741,6 @@ NS.RegisterNamedMob(104676, {
         { "Status", "Killable" },
     },
     summary = [=[Waning Time Particles are arcane elementals located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Chronomate",
@@ -4827,7 +4757,7 @@ NS.RegisterNamedMob(104676, {
 -- === END: 104676 ===
 
 -- === ENTRY: 103224 ===
--- generated: ca246178a4bb
+-- generated: 843142c6331e
 NS.RegisterNamedMob(103224, {
     name = "Volatile Scorpid",
     subtitle = "Crystal scorpid",
@@ -4844,7 +4774,6 @@ NS.RegisterNamedMob(103224, {
     summary = [=[
         Volatile Scorpids are crystal scorpids located in Arcing Depths in the Nighthold. They also spawn in the Crystal Breach during the Skorpyron fight.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Boon of the Scorpid",
@@ -4888,7 +4817,7 @@ NS.RegisterNamedMob(111226, {
 -- === END: 111226 ===
 
 -- === ENTRY: 116004 ===
--- generated: 194c8b46f47f
+-- generated: 3ebb695751e6
 NS.RegisterNamedMob(116004, {
     name = "Flightmaster Volnath",
     subtitle = "Nightborne",
@@ -4904,7 +4833,6 @@ NS.RegisterNamedMob(116004, {
     summary = [=[
         Flightmaster Volnath is a nightborne located in Nighthold. As a flight master-like mob, he summons Regal Cloudwings.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 231006,
@@ -4927,7 +4855,7 @@ NS.RegisterNamedMob(116004, {
 -- === END: 116004 ===
 
 -- === ENTRY: 113128 ===
--- generated: 4247f208bd63
+-- generated: 69a2fab16098
 NS.RegisterNamedMob(113128, {
     name = "Withered Skulker (Nighthold)",
     subtitle = "Withered",
@@ -4941,7 +4869,6 @@ NS.RegisterNamedMob(113128, {
         { "Status", "Killable" },
     },
     summary = [=[Withered Skulkers are withered located in the Arcing Depths in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Mournful Howl",
@@ -4964,7 +4891,7 @@ NS.RegisterNamedMob(113128, {
 -- === END: 113128 ===
 
 -- === ENTRY: 104688 ===
--- generated: 1d81c3fd045a
+-- generated: b26bdc929525
 NS.RegisterNamedMob(104688, {
     name = "Voidling (Nighthold)",
     subtitle = "Fleshbeast",
@@ -4978,7 +4905,6 @@ NS.RegisterNamedMob(104688, {
         { "Status", "Killable" },
     },
     summary = [=[Voidlings are fleshbeasts located in the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 227492,
@@ -5002,7 +4928,7 @@ NS.RegisterNamedMob(104688, {
 -- === END: 104688 ===
 
 -- === ENTRY: 111164 ===
--- generated: b2a55ff14929
+-- generated: 401996bd6b70
 NS.RegisterNamedMob(111164, {
     name = "Twilight Stardancer",
     subtitle = "Nightborne",
@@ -5016,7 +4942,6 @@ NS.RegisterNamedMob(111164, {
         { "Status", "Killable" },
     },
     summary = [=[Twilight Stardancers are nightborne located in the Nightspire of the Nighthold.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 221589,
@@ -5046,7 +4971,7 @@ NS.RegisterNamedMob(111164, {
 -- === END: 111164 ===
 
 -- === ENTRY: 104536 ===
--- generated: b838a8f43c83
+-- generated: 466e291db7db
 NS.RegisterNamedMob(104536, {
     name = "Inquisitor Vethriz",
     subtitle = "Inquisitor · Burning Legion",
@@ -5063,7 +4988,6 @@ NS.RegisterNamedMob(104536, {
     summary = [=[
         Inquisitor Vethriz is an inquisitor located in the Font of Night in the Nighthold. He accompanies alternate Gul'dan during his final confrontation.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             name = "Dark Blast",
@@ -5092,7 +5016,7 @@ NS.RegisterNamedMob(104536, {
 -- === END: 104536 ===
 
 -- === ENTRY: 108144 ===
--- generated: aa41aa6b7afe
+-- generated: cad31d91f6f5
 NS.RegisterNamedMob(108144, {
     name = "Trilliax's Imprint",
     subtitle = "Nightborne construct",
@@ -5109,7 +5033,6 @@ NS.RegisterNamedMob(108144, {
     summary = [=[
         Trilliax's Imprints are nightborne constructs summoned by Trilliax in the Nighthold raid on Mythic difficulty.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 215066,

@@ -4,7 +4,7 @@
 local _, NS = ...
 
 -- === ENTRY: 157455 ===
--- generated: 16448090f2a5
+-- generated: f96a92065b99
 NS.RegisterNamedMob(157455, {
     name = "Dax Blitzblaster",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -20,7 +20,6 @@ NS.RegisterNamedMob(157455, {
         { "Status", "Killable" },
     },
     summary = [=[Dax Blitzblaster is a goblin located in Crapopolis during Beat The Crapopolis Outta Him!.]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313527,
@@ -44,7 +43,7 @@ NS.RegisterNamedMob(157455, {
 -- === END: 157455 ===
 
 -- === ENTRY: hired_scoundrel ===
--- generated: 9af0ba7026b7
+-- generated: 9c64cc8ae4ca
 NS.RegisterNamedMob("hired_scoundrel", {
     name = "Hired Scoundrel",
     subtitle = "Goblin · Bilgewater Cartel",
@@ -61,7 +60,6 @@ NS.RegisterNamedMob("hired_scoundrel", {
     summary = [=[
         Hired Scoundrels are goblins who accompany Trade Prince Gallywix at Hobart Grapplehammer's workshop in Crapopolis. They also appear with Gallywix in Tazavesh, the Veiled Market.
     ]=],
-    -- Abilities stay hidden as [Unobserved Ability] until witnessed in combat.
     abilities = {
         {
             spellID = 313476,
